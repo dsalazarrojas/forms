@@ -1,37 +1,38 @@
-# sports_t_shirt_order_form - Help Guide
+# Sports T-Shirt Order Form - Help Guide
+
 ## Purpose
-The sports t-shirt order form is designed to collect information from customers to place an order for sports t-shirts. This form helps the team management gather the necessary details for the order, including customer information, order details, and team-related information.
+This form lets a customer place an order for team sports t-shirts. It is filled out by the person ordering on behalf of themselves or their team and collects the customer's contact details, the team name, the shirt type, color, size, and quantity, plus any customization or delivery needs. The seller uses this information to prepare the order, send an invoice, and arrange printing or shipping.
 
 ## How To Complete This Form
+To complete this form, follow the steps below:
 
-1. **Customer Information**: Enter the customer's name, contact phone number, and email address in the respective fields. This information will help the team team contact the customer for any queries or updates.
-2. **Team Information**: Select the team name and enter their contact information, which includes their email address, phone number, and address.
-3. **Order Details**: Choose the color and size of the t-shirt, select the type of t-shirt (Hoodie or T-shirt), and enter the quantity of the t-shirts needed.
-4. **Additional Information**: Provide any additional notes for the order if required.
-5. **Confirm Order**: Review the order details and confirm them to proceed with the order.
+1. Enter the customer's name and an email address for the confirmation and invoice.
+2. Add a phone number if you want to be reached by phone about the order.
+3. Enter the team or organization the shirts are for and the order date.
+4. Select the shirt type, color, and size, then enter the quantity needed.
+5. If the shirts are customized, list the names, numbers, or logos to print.
+6. Provide a delivery address if the order ships, add any notes, and submit.
 
 ## Field-by-Field Explanation
 
-* **Customer Name**: A text field to enter the customer's name.
-* **Team Name**: A text field to enter the team name.
-* **Order Date**: A date field to select the order date.
-* **Order Time**: A time field to select the order time.
-* **T-Shirt Information**: A text field to enter any additional information about the t-shirt order.
-* **Shirt Color**: A dropdown menu to select the color of the t-shirt.
-* **Shirt Size**: A checkbox menu to select the size of the t-shirt.
-* **T-Shirt Type**: A checkbox menu to select the type of t-shirt (Hoodie or T-shirt).
-* **Quantity**: A numerical field to enter the quantity of t-shirts needed.
-* **Notes**: A text field for any additional notes for the order.
-* **Order Number**: A dropdown menu to select the order number.
-* **Team Contact**: A text field to enter the team contact person's name.
-* **Team Phone**: A text field to enter the team phone number.
-* **Team Email**: A text field to enter the team email address.
-* **Team Address**: A text field to enter the team address.
-* **Team City**: A text field to enter the team city.
-* **Team State**: A text field to enter the team state.
-* **Team Zip**: A text field to enter the team zip code.
-* **Team Notes**: A text field for any additional notes about the team.
-* **Player Names**: A text field to enter the names of players in the team.
-* **Order Confirmation**: A text field for any additional notes or confirmation about the order.
+* **Customer Name** (`customer_name`, `text`, required: true): Enter the name of the person placing the order.
+* **Contact Email** (`contact_email`, `email`, required: true): Enter the email address where we will send the order confirmation and invoice.
+* **Contact Phone** (`contact_phone`, `text`, required: false): Enter a phone number in case we need to reach you about the order.
+* **Team Or Organization Name** (`team_name`, `text`, required: true): Enter the name of the team, club, or organization the shirts are for.
+* **Order Date** (`order_date`, `date`, required: true): Select the date the order is being placed.
+* **T-Shirt Type** (`shirt_type`, `select_one`, required: true): Select the type of shirt you want to order.
+	+ Options: T-Shirt, Long Sleeve, Hoodie, Tank Top
+* **Shirt Color** (`shirt_color`, `select_one`, required: true): Select the shirt color you prefer.
+	+ Options: Black, White, Red, Navy, Royal Blue, Grey
+* **Shirt Size** (`shirt_size`, `select_one`, required: true): Select the size for this order.
+	+ Options: XS, S, M, L, XL, 2XL, 3XL
+* **Quantity** (`quantity`, `number`, required: true): Enter how many shirts you need in the selected size and color.
+* **Names Or Customization** (`player_names_or_customization`, `text`, required: false): List any names, numbers, or logos to be printed, if this order includes customization.
+* **Delivery Address** (`delivery_address`, `text`, required: false): Enter the address where the shirts should be delivered, if shipping is needed.
+* **Additional Notes** (`additional_notes`, `text`, required: false): Add any other details about the order.
 
-**Tips**: Ensure you fill out all required fields to avoid any delays or issues with the order. If you have any doubts or queries, contact the team management for assistance.
+## Before Publishing
+Before publishing this form, confirm that the color, size, and shirt-type options match what you actually stock, and decide how orders will be acknowledged and billed, since this form does not collect payment. State your estimated turnaround time and shipping or pickup options on the page so customers know what to expect, and avoid promising specific delivery dates unless you can commit to them. If the order includes customization, make it clear that names, numbers, or logos must be spelled exactly as the customer wants them printed. Protect the personal information collected and share it only with the staff who process orders.
+
+## Tips
+If you are ordering for a whole team, place separate entries for different sizes or colors so nothing gets mixed up. Double-check the spelling of any names or logos you submit for printing, because those appear exactly as entered.

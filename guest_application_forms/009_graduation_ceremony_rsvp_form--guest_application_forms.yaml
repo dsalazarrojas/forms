@@ -4,186 +4,102 @@ inputSchema:
     title: Graduation Ceremony RSVP Form
     pages:
     - id: 1
-      name: name
-      label: Graduation Ceremony Host
-      hint: null
+      name: guest_first_name
+      label: First Name
+      hint: Enter the guest's first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Graduation Date
-      hint: null
-      type: date
+      name: guest_last_name
+      label: Last Name
+      hint: Enter the guest's last name.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name
-      label: RSVP
-      hint: null
-      type: number
+      name: guest_email
+      label: Email Address
+      hint: Enter your email so we can send your RSVP confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: name
-      label: contact_name
-      hint: null
+      name: guest_phone
+      label: Phone Number
+      hint: Optional — enter a phone number in case we need to reach you about the ceremony.
       type: text
       options: []
       required: false
     - id: 5
-      name: name
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: name
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: name
-      label: attending
-      hint: null
+      name: attending
+      label: Will You Attend?
+      hint: Let us know whether you plan to join the ceremony in person.
       type: select_one
       options:
-      - Guest
-      - Family Member
-      - Other
-      required: false
-    - id: 8
-      name: name
-      label: attending_other
-      hint: null
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 6
+      name: party_size
+      label: Number of Guests in Your Party
+      hint: Include yourself. Please do not exceed the number of seats listed on your invitation.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: additional_guest_names
+      label: Names of Additional Guests
+      hint: List each additional guest's name so we can prepare name tags and seating.
       type: text
       options: []
       required: false
+    - id: 8
+      name: relationship_to_graduate
+      label: Your Relationship to the Graduate
+      hint: For example, family member, friend, or classmate's parent.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: name
-      label: guest_name
-      hint: null
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: List any allergies or dietary needs so the catering team can plan accordingly.
       type: text
       options: []
       required: false
     - id: 10
-      name: name
-      label: guest_relation
-      hint: null
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: For example, wheelchair seating, assistance with stairs, or hearing support.
       type: text
       options: []
       required: false
     - id: 11
-      name: name
-      label: message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: name
-      label: graduation_date
-      hint: null
+      name: ceremony_date
+      label: Ceremony Date
+      hint: Select the date of the ceremony you are responding for.
       type: date
       options: []
-      required: false
-    - id: 13
-      name: name
-      label: graduation_time
-      hint: null
+      required: true
+    - id: 12
+      name: ceremony_time
+      label: Ceremony Time
+      hint: Select the ceremony time shown on your invitation if there is more than one.
       type: time
       options: []
       required: false
+    - id: 13
+      name: ceremony_location
+      label: Ceremony Location
+      hint: Enter the venue name or address shown on your invitation.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: name
-      label: graduation_location
-      hint: null
+      name: comments
+      label: Questions or Well Wishes
+      hint: Add a short message for the graduate or the ceremony committee, or ask a question.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: name
-      label: message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: name
-      label: graduation_year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: name
-      label: form_filled_out
-      hint: null
-      type: select_multiple
-      options:
-      - Guest List
-      - RSVP Card
-      - Online RSVP
-      required: false
-    - id: 18
-      name: name
-      label: Online RSVP URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: name
-      label: RSVP Deadline
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: name
-      label: Confirmation Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: name
-      label: Cancel Deadline
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: name
-      label: Cancellation Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: name
-      label: Confirmation Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: name
-      label: Cancel Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: name
-      label: submit
-      hint: null
-      type: select_multiple
-      options:
-      - Submit
-      - Cancel
-      - Save as draft
       required: false

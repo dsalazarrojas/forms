@@ -1,192 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: innovation_project_evaluation_form
+    title: Innovation Project Evaluation Form
     pages:
     - id: 1
       name: project_name
       label: Project Name
-      hint: null
+      hint: The name of the project being evaluated
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: project_manager
-      label: project_manager
-      hint: Name of the project manager
+      label: Project Manager
+      hint: The person responsible for the project
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: project_category
+      label: Project Category
+      hint: The area the project belongs to
+      type: select_one
+      options:
+      - R&D
+      - Marketing
+      - Business Development
+      required: true
+    - id: 4
       name: project_start_date
-      label: project_start_date
-      hint: Select project start date
+      label: Project Start Date
+      hint: When the project began
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: project_end_date
+      label: Project End Date
+      hint: When the project is expected to finish
       type: date
       options: []
       required: false
-    - id: 4
-      name: innovation_type
-      label: innovation_type
-      hint: null
-      type: select_one
-      options:
-      - R\&D
-      - Marketing
-      - Business Development
-      required: false
-    - id: 5
-      name: evaluation_criterion
-      label: evaluation_criterion
-      hint: null
-      type: select_multiple
-      options:
-      - Effectiveness
-      - Efficiency
-      - Impact
-      required: false
     - id: 6
-      name: evaluation_method
-      label: evaluation_method
-      hint: null
-      type: select_one
-      options:
-      - Survey
-      - Interview
-      - Case Study
-      required: false
-    - id: 7
-      name: project_description
-      label: project_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: evaluation_scale
-      label: evaluation_scale
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: evaluation_result
-      label: evaluation_result
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
       name: project_status
-      label: project_status
-      hint: null
+      label: Project Status
+      hint: Current state of the project
       type: select_one
       options:
       - Active
       - Inactive
       - On Hold
-      required: false
+      required: true
+    - id: 7
+      name: project_description
+      label: Project Description
+      hint: Briefly describe the project and its goal
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: evaluation_criterion
+      label: Evaluation Criteria
+      hint: Choose all criteria used to judge the project
+      type: select_multiple
+      options:
+      - Effectiveness
+      - Efficiency
+      - Impact
+      required: true
+    - id: 9
+      name: evaluation_method
+      label: Evaluation Method
+      hint: How was the project evaluated?
+      type: select_one
+      options:
+      - Survey
+      - Interview
+      - Case Study
+      required: true
+    - id: 10
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate the project on a scale of 1 (poor) to 10 (excellent)
+      type: number
+      options: []
+      required: true
     - id: 11
-      name: project_start_date
-      label: project_start_date
-      hint: null
-      type: date
+      name: evaluation_comment
+      label: Evaluation Comments
+      hint: Explain the rating and highlight strengths or concerns
+      type: note
       options: []
       required: false
     - id: 12
-      name: project_start_time
-      label: project_start_time
-      hint: null
-      type: time
+      name: recommendation
+      label: Recommendation
+      hint: Recommended next steps, such as continue, adjust, or stop the project
+      type: note
       options: []
-      required: false
+      required: true
     - id: 13
-      name: project_end_date
-      label: project_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: project_end_time
-      label: project_end_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: phone
-      label: Phone
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Your name as the person completing the evaluation
       type: text
       options: []
-      required: false
-    - id: 17
-      name: note
-      label: Note
-      hint: null
-      type: note
+      required: true
+    - id: 14
+      name: evaluator_email
+      label: Evaluator Email
+      hint: Your email in case the review committee has follow-up questions
+      type: email
       options: []
-      required: false
-    - id: 18
-      name: comment
-      label: Comment
-      hint: null
-      type: note
+      required: true
+    - id: 15
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Today's date
+      type: date
       options: []
-      required: false
-    - id: 19
-      name: evaluation_comment
-      label: evaluation_comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: evaluation_recommendation
-      label: evaluation_recommendation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: project_manager_comment
-      label: project_manager_comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: project_manager_recommendation
-      label: project_manager_recommendation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: evaluation_criterion_comment
-      label: evaluation_criterion_comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: evaluation_criterion_recommendation
-      label: evaluation_criterion_recommendation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: evaluation_method_comment
-      label: evaluation_method_comment
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true

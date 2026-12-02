@@ -1,204 +1,145 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: electrical_safety_test_report_form
+    title: Electrical Safety Test Report Form
     pages:
     - id: 1
-      name: safety_test_results
-      label: Safety Test Results
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: electrical_systems_safety_status
-      label: Electrical Systems Safety Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: electrical_systems_description
-      label: Electrical Systems Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: test_location
       label: Test Location
-      hint: null
+      hint: Building, room, or asset location where testing was performed
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: equipment_description
+      label: Equipment or System Tested
+      hint: e.g., Panel DB-2, HVAC unit, portable appliance set
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: safety_test_date
+      label: Test Date
+      hint: Date testing was conducted
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: test_conducted_by
+      label: Tested By
+      hint: Full name of the qualified person who performed the test
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: electrical_systems_equipment
-      label: Electrical Systems Equipment
-      hint: null
+      name: test_conducted_by_title
+      label: Tester Qualification or Title
+      hint: e.g., Licensed Electrician, Certified Technician
       type: text
       options: []
       required: false
     - id: 6
-      name: safety_test_date
-      label: Safety Test Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: safety_test_time
-      label: Safety Test Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: test_conducted_by
-      label: Test Conducted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: electrical_systems_risk_assessment
-      label: Electrical Systems Risk Assessment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: electrical_systems_hazards
-      label: Electrical Systems Hazards
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: test_conducted_by_title
-      label: Test Conducted By Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: electrical_systems_evidence
-      label: Electrical Systems Evidence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: electrical_systems_references
-      label: Electrical Systems References
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: electrical_systems_other_comments
-      label: Other Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: electrical_systems_certification_required
-      label: Electrical Systems Certication Required
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: electrical_systems_test_frequency
-      label: Electrical Systems Test Frequency
-      hint: null
+      name: test_method
+      label: Test Method Used
+      hint: Select all methods applied during this test
       type: select_multiple
+      options:
+      - Visual Inspection
+      - Insulation Resistance
+      - Earth Continuity
+      - Polarity Check
+      - Functional Test
+      required: true
+    - id: 7
+      name: test_frequency
+      label: Test Frequency
+      hint: How often this asset is scheduled for testing
+      type: select_one
       options:
       - Daily
       - Monthly
       - Quarterly
       - Annually
+      - One-off
       required: false
-    - id: 18
-      name: electrical_systems_test_method
-      label: Electrical Systems Test Method
-      hint: null
-      type: select_multiple
-      options:
-      - Infrared
-      - Visual
-      - Audible
-      - Electrical Test
-      required: false
-    - id: 19
-      name: electrical_systems_test_results_status
-      label: Electrical Systems Test Status
-      hint: null
-      type: select_multiple
+    - id: 8
+      name: test_results_summary
+      label: Test Results Summary
+      hint: Briefly summarize measurements and observations
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: test_status
+      label: Overall Test Status
+      hint: Result for this test event
+      type: select_one
       options:
       - Pass
       - Fail
+      - Conditional Pass — Action Required
       - Not Tested
-      required: false
-    - id: 20
-      name: electrical_systems_notes
-      label: Electrical Systems Notes
-      hint: null
+      required: true
+    - id: 10
+      name: hazards_identified
+      label: Hazards or Defects Identified
+      hint: List any hazards found, or write None
       type: text
       options: []
       required: false
-    - id: 21
+    - id: 11
+      name: risk_level
+      label: Risk Level
+      hint: Your assessment of risk if left uncorrected
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: false
+    - id: 12
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: Repairs, replacements, or retests needed
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: certification_required
+      label: Certification or Re-test Required
+      hint: Does this result require formal certification or a follow-up test?
+      type: select_one
+      options:
+      - Yes — Certification Required
+      - Yes — Re-test Required
+      - 'No'
+      required: false
+    - id: 14
       name: test_report_date
-      label: Test Report Date
-      hint: null
+      label: Report Date
+      hint: Date this report was completed
       type: date
       options: []
-      required: false
-    - id: 22
-      name: test_reported_by
-      label: Test Reported By
-      hint: null
+      required: true
+    - id: 15
+      name: reported_by
+      label: Reported By
+      hint: Person completing this report, if different from tester
       type: text
       options: []
       required: false
-    - id: 23
-      name: electrical_systems_tester
-      label: Electrical Systems Tester
-      hint: null
+    - id: 16
+      name: reviewed_by
+      label: Reviewed By
+      hint: Supervisor or safety officer who reviewed the report
       type: text
       options: []
       required: false
-    - id: 24
-      name: electrical_systems_tester_title
-      label: Electrical Systems Tester Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: electrical_systems_reviewed_by
-      label: Electrical Systems Reviewed By
-      hint: null
+    - id: 17
+      name: additional_notes
+      label: Additional Notes
+      hint: References, instrument IDs, or supporting evidence locations
       type: text
       options: []
       required: false

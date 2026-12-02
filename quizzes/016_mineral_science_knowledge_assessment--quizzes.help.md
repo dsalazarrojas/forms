@@ -1,63 +1,36 @@
 # Mineral Science Knowledge Assessment - Help Guide
 
 ## Purpose
-This form is designed to assess your knowledge and practices in the field of mineral science. It covers various aspects, including your background, approaches to teaching, and engagement with students and the community.
+
+This quiz checks knowledge of basic mineral science concepts for middle-school, high-school, or introductory college earth-science students. It covers what defines a mineral, the Mohs hardness scale, and key diagnostic properties such as luster, streak, cleavage, composition, formation, and the rock-versus-mineral distinction. Instructors use the results to review misconceptions before a lab or unit test.
 
 ## How To Complete This Form
-1. Please answer each question honestly and thoroughly.
-2. Use the available options provided for select_multiple questions.
-3. Do not skip any questions, as they are all required.
-4. If you have any additional comments or feedback, use the "additional_comments" field at the end of the form.
+
+1. Enter your name and course or grade level.
+2. Read each question and choose the best single answer, except the formation question where you may select all that apply.
+3. Submit when finished — your instructor will score the quiz against the answer key and return feedback.
 
 ## Field-by-Field Explanation
 
-* **What is your background in mineral science?** (`introduction`, `text`, required)
-	+ This question is designed to understand your level of experience and knowledge in mineral science.
-* **What is your background in geology?** (`geology_background`, `text`, required)
-	+ This question helps to understand your understanding and application of geology principles.
-* **What courses in earth sciences have you taught?** (`earth_sciences_coursework`, `select_multiple`, required)
-	+ This question is to assess the breadth and depth of your teaching experience in earth sciences.
-* **How do you typically approach teaching mineral science?** (`teaching_approach`, `text`, required)
-	+ This question is to understand your teaching methodologies and approaches in mineral science.
-* **How do you measure student achievement in mineral science?** (`student_achievement`, `text`, required)
-	+ This question is to evaluate your methods of measuring student progress and achievement in mineral science.
-* **How do you assess student performance in mineral science?** (`student_assessment`, `text`, required)
-	+ This question is to understand how you evaluate student performance in mineral science.
-* **What is your process for remediating students in mineral science?** (`student_remediation_plan`, `text`, required)
-	+ This question is to understand how you support struggling students in mineral science.
-* **What support do you offer students in mineral science?** (`student_support`, `text`, required)
-	+ This question is to assess the level of support you provide to students in mineral science.
-* **How do you develop the curriculum for mineral science?** (`curriculum_developoment`, `text`, required)
-	+ This question is to understand how you create and refine the curriculum for mineral science.
-* **What tools do you use for assessing student performance in mineral science?** (`assessment_tool`, `select_multiple`, optional)
-	+ This question is to evaluate the tools and methods you use for assessing student performance.
-* **What feedback do you provide to students on their assessment performance?** (`feedback`, `text`, optional)
-	+ This question is to assess the level of feedback you provide to students on their performance.
-* **What grading standards do you follow in mineral science?** (`grading_standards`, `text`, required)
-	+ This question is to evaluate your adherence to grading standards in mineral science.
-* **What rubrics do you use in mineral science?** (`rubrics`, `select_multiple`, required)
-	+ This question is to understand the rubrics and criteria you use to evaluate student work.
-* **How do you engage students in mineral science?** (`student_engagement`, `text`, required)
-	+ This question is to assess your methods of engaging students in mineral science.
-* **What is the student attitude towards mineral science?** (`student_attitude`, `text`, required)
-	+ This question is to evaluate the student attitude and engagement in mineral science.
-* **What is your attitude towards mineral science?** (`teacher_attitude`, `text`, required)
-	+ This question is to understand your personal attitude and perspective towards mineral science.
-* **How do you engage teachers in mineral science?** (`teacher_engagement`, `text`, required)
-	+ This question is to assess your methods of engaging teachers in mineral science.
-* **What is your attitude towards teaching mineral science?** (`teacher_attitude`, `text`, required)
-	+ This question is to evaluate your personal attitude and perspective towards teaching mineral science.
-* **What role do you take in the mineral science departmental administration?** (`school_administration`, `text`, required)
-	+ This question is to understand your role and responsibilities in the department.
-* **What resources do you provide to students in mineral science?** (`school_resources`, `select_multiple`, required)
-	+ This question is to assess the resources and support you provide to students in mineral science.
-* **What is the school's attitude towards mineral science?** (`school_attitude`, `text`, required)
-	+ This question is to evaluate the school's attitude and support towards mineral science.
-* **How do you engage with the community in mineral science?** (`community_engagement`, `text`, required)
-	+ This question is to assess your methods of engaging with the community in mineral science.
-* **What tools do you use for assessing student performance in mineral science?** (`assessment_tool`, `text`, optional)
-	+ This question is to evaluate the tools and methods you use for assessing student performance.
-* **What feedback do you give to students on their assessment performance?** (`assessment_feedback`, `text`, optional)
-	+ This question is to assess the level of feedback you provide to students on their performance.
-* **Do you have any additional comments on mineral science?** (`additional_comments`, `text`, optional)
-	+ This question is for any further comments or suggestions you may have on mineral science.
+* **Your Name** (`participant_name`, text, required): How your result should be labeled.
+* **Course or Grade Level** (`course_or_grade`, text, optional): Helps the instructor sort results by class section.
+* **Which best defines a mineral?** (`q_definition`, select_one, required): Tests the five criteria for a mineral.
+* **Which scale is used to rank mineral hardness?** (`q_hardness_scale`, select_one, required): Identifies the Mohs scale.
+* **Which mineral is hardest on the Mohs scale?** (`q_hardest_mineral`, select_one, required): Diamond is 10; talc is 1.
+* **What does luster describe?** (`q_luster`, select_one, required): Reflection of light from the surface.
+* **What is a mineral streak test?** (`q_streak`, select_one, required): Powder color on unglazed porcelain.
+* **Which property describes a mineral breaking along flat planes?** (`q_cleavage`, select_one, required): Cleavage versus fracture.
+* **What is the chemical composition of quartz?** (`q_quartz_composition`, select_one, required): SiO2.
+* **Which process can form minerals?** (`q_formation`, select_multiple, required): More than one geologic process produces minerals.
+* **How does a rock differ from a mineral?** (`q_rock_vs_mineral`, select_one, required): Rock as aggregate versus mineral as single substance.
+* **Which mineral property is measured by comparing its weight to the weight of an equal volume of water?** (`q_specific_gravity`, select_one, required): Specific gravity.
+* **Additional Comments** (`additional_comments`, text, optional): Questions or notes for the instructor.
+
+## Tips
+
+* Read hints carefully — they point to distinguishing details without giving away the answer.
+* For the select-multiple question, consider each option independently; more than one is correct.
+
+## Before Publishing
+
+Verify the answer key against your course textbook or lab manual before assigning grades — the distractors above are plausible and should be checked against the curriculum you actually teach. This is a low-stakes knowledge check, not a certification or placement exam, so describe results as practice or review. If you record names, explain how scores will be used and whether they count toward a grade, and keep response data in a FERPA-appropriate location. Adjust the grade or course list to match your sections.

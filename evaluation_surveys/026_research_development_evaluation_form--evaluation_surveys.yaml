@@ -1,195 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: research_development_evaluation_form
+    title: Research and Development Project Evaluation
     pages:
     - id: 1
-      name: research_development_form
-      label: project_review
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Enter the name of the R&D project being evaluated
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: research_development_strengths
-      label: strengths
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 3
-      name: research_development_weaknesses
-      label: weaknesses
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 4
-      name: research_development_oppportunities
-      label: opportunities
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 5
-      name: next_steps_recommendations
-      label: next_steps
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Enter your name as the reviewer completing this evaluation
       type: text
       options: []
-      required: false
-    - id: 6
-      name: project_rating
-      label: project_rating
-      hint: null
-      type: number
+      required: true
+    - id: 3
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Enter the date of the review meeting or assessment
+      type: date
       options: []
-      required: false
-    - id: 7
-      name: project_rating_scale
-      label: rating_scale
-      hint: null
+      required: true
+    - id: 4
+      name: project_stage
+      label: Project Stage
+      hint: Select the current stage of the project in your development pipeline
       type: select_one
       options:
-      - 0-30
-      - 30-60
-      - 60-90
+      - Concept
+      - Prototype
+      - Pilot testing
+      - Scaling
+      - Wrapping up
+      required: true
+    - id: 5
+      name: technical_progress
+      label: Technical Progress
+      hint: Compare progress against the project's stated milestones
+      type: select_one
+      options:
+      - Ahead of plan
+      - On track
+      - Behind plan
+      required: true
+    - id: 6
+      name: budget_status
+      label: Budget Status
+      hint: Select how spending compares to the approved budget at this point
+      type: select_one
+      options:
+      - Under budget
+      - On budget
+      - Over budget
+      required: true
+    - id: 7
+      name: strengths
+      label: Strengths
+      hint: Optional - what is working well, such as team capability, early results, or market fit
+      type: text
+      options: []
       required: false
     - id: 8
-      name: evaluation_date
-      label: date
-      hint: null
-      type: date
+      name: weaknesses_or_risks
+      label: Weaknesses and Risks
+      hint: Optional - concerns such as technical hurdles, resource gaps, or timeline pressure
+      type: text
       options: []
       required: false
     - id: 9
-      name: evaluation_time
-      label: time
-      hint: null
-      type: time
+      name: opportunities
+      label: Opportunities
+      hint: Optional - potential applications, partnerships, or follow-on projects this work could unlock
+      type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: contact_email
-      hint: null
+      name: next_steps_recommendations
+      hint: Recommend whether to continue as planned, adjust scope or resources, or stop, with brief reasoning
+      label: Next Steps and Recommendations
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: overall_rating
+      label: Overall Rating
+      hint: Score the project's outlook from 1 (should be stopped) to 5 (strong candidate for continued investment)
+      type: number
+      options: []
+      required: true
+    - id: 12
+      name: contact_email
+      label: Contact Email
+      hint: Optional - email for questions about this evaluation
       type: email
       options: []
-      required: false
-    - id: 11
-      name: phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: evaluation_comment
-      label: evaluation_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: evaluation_comment_other
-      label: evaluation_comment_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: prophets
-      label: prophets
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: project_reporter
-      label: report
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: project_reviewer
-      label: reviewer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: project_rating_scale_2
-      label: rating_scale_2
-      hint: null
-      type: select_one
-      options:
-      - 0-30
-      - 30-60
-      - ประก
-      required: false
-    - id: 18
-      name: project_rating_scale_3
-      label: rating_scale_3
-      hint: null
-      type: select_one
-      options:
-      - 0-30
-      - 30-60
-      - 60-90
-      required: false
-    - id: 19
-      name: project_rating_scale_4
-      label: rating_scale_4
-      hint: null
-      type: select_one
-      options:
-      - 0-30
-      - 30-60
-      - 60-90
-      required: false
-    - id: 20
-      name: project_rating_scale_5
-      label: rating prophets_5
-      hint: null
-      type: select_one
-      options:
-      - 0-30
-      - 30-60
-      - 60-90
-      required: false
-    - id: 21
-      name: project_rating_scale_6
-      label: prophets_6
-      hint: null
-      type: select_one
-      options:
-      - 0-30
-      - 30-60
-      - 60-90
-      required: false
-    - id: 22
-      name: project_rating_scale_7
-      label: rating_scale_7
-      hint: null
-      type: select_one
-      options:
-      - 0-30
-      - 30-60
-      - 60-90
-      required: false
-    - id: 23
-      name: rating_scale_8
-      label: rating_scale_8
-      hint: null
-      type: select_one
-      options:
-      - ประก'
-      - Other
       required: false

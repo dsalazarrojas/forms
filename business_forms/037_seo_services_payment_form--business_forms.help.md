@@ -1,20 +1,21 @@
-# seo_services_payment_form - Help Guide
+# SEO Services Payment Form - Help Guide
 ## Purpose
-The seo_services_payment_form is designed for clients to provide payment information for SEO services they have opted for. This form ensures that all necessary details are collected accurately and efficiently, allowing for smooth payment processing.
+This form collects payment details for SEO services already agreed upon, so finance and account teams can match a payment to the correct client, services, and invoice. It is used by clients to report a payment they have made or are scheduling. The form captures who is paying, which services are covered, the amount and method, and any reference needed to reconcile the account.
 
 ## How To Complete This Form
-- Fill out the form completely, making sure to select all relevant fields.
-- Review the form carefully before submitting to ensure all required fields are filled out.
+Enter your name, email, and phone, then check all SEO services this payment covers. Enter the payment amount, method, and date, and add the invoice or reference number and billing address if available. Include any additional notes such as a purchase order number before submitting.
 
 ## Field-by-Field Explanation
-* **Client Name (Client Name, text, optional)**: Enter the client's name.
-* **Services Billed (Services Billed, select_multiple, required)**: Select all the SEO services you are paying for, such as Keyword Research, On-Page Optimization, and Off-Page Optimization.
-* **Payment Method (Payment Method, select_one, optional)**: Choose how you want to make the payment (Stripe, PayPal, or Bank Transfer).
-* **Payment Date (Payment Date, date, optional)**: Enter the date of the payment in MM/DD/YY format.
-* **Payment Amount (Payment Amount, number, optional)**: Enter the amount of the payment.
-* **Email (Email, email, optional)**: Enter the client's email address.
-* **Phone (Phone, text, optional)**: Enter the client's phone number.
-* **Address (Address, note, optional)**: Enter the client's address.
-* **Note (Note, note, optional)**: Add any additional notes or comments.
-* **Additional Services Billed (Additional Services Billed, select_multiple, required)**: Select any additional services you are paying for, such as Content Creation, Content Management, and Content Strategy.
-* **Note 2 (Note 2, note, optional)**: Add any additional comments or notes.
+* **Client Name** (`client_name`, text, required): Full name or company name on the account.
+* **Client Email** (`client_email`, email, required): Email for the payment receipt.
+* **Client Phone** (`client_phone`, text, optional): Phone for payment questions.
+* **SEO Services Being Paid For** (`services_billed`, select_multiple, required): Keyword Research, On-Page Optimization, Off-Page Optimization, Content Creation, Content Strategy, Link Building, Technical SEO Audit, Reporting and Analytics.
+* **Payment Amount** (`payment_amount`, number, required): Total amount paid, numbers only.
+* **Payment Method** (`payment_method`, select_one, required): Bank Transfer, Credit Card, PayPal, or Stripe.
+* **Payment Date** (`payment_date`, date, required): Date payment was made or is scheduled.
+* **Invoice or Reference Number** (`invoice_reference`, text, optional): Invoice or project reference to match the payment.
+* **Billing Address** (`billing_address`, text, optional): Address for the receipt.
+* **Additional Notes** (`additional_notes`, note, optional): PO number or other instructions.
+
+## Before Publishing
+This form records a payment notification; it does not itself process card payments or verify funds — actual payment is handled through your payment provider. Do not collect full card numbers, CVV codes, or bank credentials through this form; use a PCI-compliant checkout or invoicing link instead. Ensure the service list matches packages you currently sell and that invoice references are reconciled against your accounting system. Store payment data per your retention and privacy policy.

@@ -1,54 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: public_performance_stage_booking_form
+    title: Public Performance Stage Booking
     pages:
     - id: 1
       name: performance_request
-      label: Performance Request
-      hint: null
+      label: Event or Performance Title
+      hint: The working title we'll use on the calendar and marquee.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: performer_name
+      label: Performer or Group Name
+      hint: The act, band, troupe, or organization staging the performance.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: performance_type
+      label: Performance Type
+      hint: Pick the closest match so we assign the right crew and setup.
+      type: select_one
+      options:
+      - Live music
+      - Theater
+      - Dance
+      - Comedy
+      - Spoken word / poetry
+      - Other (described in notes)
+      required: true
+    - id: 4
       name: preferred_date
       label: Preferred Date
-      hint: null
+      hint: The date you'd like the stage - we'll confirm actual availability by email.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 5
       name: preferred_time
-      label: Preferred Time
-      hint: null
+      label: Show Start Time
+      hint: When the performance should begin, not when you arrive to load in.
       type: time
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 6
+      name: duration_hours
+      label: Estimated Duration
+      hint: How long the performance runs, including any intermission.
+      type: select_one
+      options:
+      - Up to 1 hour
+      - 1-2 hours
+      - 2-4 hours
+      - More than 4 hours
+      required: true
+    - id: 7
       name: technical_needs
       label: Technical Needs
-      hint: null
+      hint: Microphones, monitors, playback, lighting, or instruments you need us to provide.
       type: text
       options: []
       required: false
-    - id: 5
+    - id: 8
+      name: expected_audience
+      label: Expected Audience Size
+      hint: A rough headcount so we can plan seating within the room's safe capacity.
+      type: number
+      options: []
+      required: false
+    - id: 9
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: The person authorized to confirm details and sign the venue agreement.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 10
       name: contact_email
-      label: Contact E-Mail
-      hint: null
+      label: Contact Email
+      hint: Where the availability reply and booking confirmation will be sent.
       type: email
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 11
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: A number we can call on show week if anything changes.
       type: text
       options: []
-      required: false
+      required: true

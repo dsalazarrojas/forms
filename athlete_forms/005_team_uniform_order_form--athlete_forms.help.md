@@ -1,28 +1,19 @@
-# team_uniform_order_form - Help Guide
+# Team Uniform Order Form
+
 ## Purpose
-The team_uniform_order_form is used to collect information from customers to place a team uniform order. This form is designed to be completed by customers who want to order uniforms for their team. The form is intended to gather all necessary information to process the order accurately and efficiently.
+This form collects complete details to place a bulk uniform order for a sports team from a supplier or league outfitter. It is used by coaches, team managers, or parent volunteers who coordinate ordering on behalf of players. The form captures contact information, shipping details, team identity, and item-level specifics so the vendor can fulfill the order accurately without follow-up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the required information for "Order Information" on the first page.
-2. Provide personal details in the "Customer Info" section.
-3. Enter shipping information.
-4. Add any additional customer notes.
-5. Enter a valid email address.
-6. Enter your team's phone number.
-7. Add any additional information about your team.
+Provide the team name and league, then describe the uniforms you need including style, colors, and quantities per size. Enter the contact name, email, and shipping address where the completed order should be delivered. Add any notes about logos, player names, numbers, or timing needs, then review and submit.
 
 ## Field-by-Field Explanation
-* **Order Information** (Order Information, text, required): Enter the team uniform order details, including order type, quantity, and any other relevant information.
-* **Customer Info** (Customer Info, text, optional): Enter your personal details, such as name and contact information.
-* **Shipping Info** (Shipping Info, text, optional): Enter your shipping information, including shipping address and any other relevant details.
-* **Customer Notes** (Customer Notes, note, optional): Add any additional notes or comments about your order.
-* **Email** (Email, email, optional): Enter a valid email address where you can be reached.
-* **Phone** (Phone, text, optional): Enter your team's phone number where you can be reached.
-* **Team Info** (Team Info, text, optional): Add any additional information about your team, such as team name, jersey number, etc.
+* **Order Details** (`order_info`, text, required): Describe what you are ordering — jersey style or SKU, colors, and quantity per size including any player numbers or names to print. Be specific so the shop can quote and produce correctly.
+* **Contact Name** (`customer_info`, text, required): Full name of the organizer responsible for the order and for answering any sizing questions.
+* **Shipping Address** (`shipping`, text, required): Complete delivery address. Include street, city, state, ZIP and any school or facility name if shipping to a field or office.
+* **Additional Notes** (`customer_notes`, note, optional): Use for special instructions such as embroidery placement, rush deadlines, or budget notes. Leave blank if none.
+* **Email Address** (`email`, email, required): Confirmation and proofs will go here. Use an address you check regularly.
+* **Phone Number** (`phone`, text, optional): Best number to reach you during business hours if we need to clarify sizes or artwork.
+* **Team Name and League** (`team_info`, text, required): Enter the team name, age group/division, and league or organization so the order is labeled correctly on packing slips.
 
-## Tips
-- Make sure to fill in all the required fields to ensure accurate processing of your order.
-- Double-check your email address for correctness before submitting the form.
-- If you have any questions or concerns, feel free to contact us directly.
+## Before Publishing
+Tailor the options and quantities to your catalog — replace the free-text order field with a product table or variant picker if you sell specific SKUs, and add a payment link or PO field if you collect payment separately. This form does not calculate pricing, tax, or inventory; confirm totals and availability before promising delivery dates. If you handle youth teams, avoid collecting player ages or birthdates here unless your privacy policy covers that data.

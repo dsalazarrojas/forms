@@ -13,21 +13,21 @@ inputSchema:
     - id: 2
       name: patient_name
       label: Your Name
-      hint: Optional
+      hint: Optional; only if you would like to identify yourself.
       type: text
       options: []
       required: false
     - id: 3
       name: visit_date
       label: Date of Last Visit
-      hint: null
+      hint: The date of your most recent appointment, if you remember it.
       type: date
       options: []
       required: false
     - id: 4
       name: number_of_visits
-      label: How many times have you visited our office
-      hint: null
+      label: How Many Times Have You Visited Our Office
+      hint: Choose the range that best describes how many appointments you have had.
       type: select_one
       options:
       - First visit
@@ -46,7 +46,7 @@ inputSchema:
     - id: 6
       name: overall_satisfaction
       label: Overall Satisfaction with Our Office
-      hint: null
+      hint: Your overall impression of your visits to our office.
       type: select_one
       options:
       - Very Satisfied
@@ -57,8 +57,8 @@ inputSchema:
       required: true
     - id: 7
       name: would_recommend
-      label: Would you recommend our office to others
-      hint: null
+      label: Would You Recommend Our Office to Others
+      hint: Whether you would suggest our office to a friend or family member.
       type: select_one
       options:
       - Definitely yes
@@ -77,7 +77,7 @@ inputSchema:
     - id: 9
       name: office_cleanliness
       label: Office Cleanliness
-      hint: null
+      hint: How clean and well-maintained our office appeared.
       type: select_one
       options:
       - Excellent
@@ -89,7 +89,7 @@ inputSchema:
     - id: 10
       name: office_comfort
       label: Office Comfort and Atmosphere
-      hint: null
+      hint: How comfortable and welcoming the space felt.
       type: select_one
       options:
       - Excellent
@@ -101,7 +101,7 @@ inputSchema:
     - id: 11
       name: waiting_area
       label: Waiting Area Comfort
-      hint: null
+      hint: How comfortable the waiting room was. Choose "Not applicable" if you did not wait.
       type: select_one
       options:
       - Excellent
@@ -121,7 +121,7 @@ inputSchema:
     - id: 13
       name: front_desk_staff
       label: Front Desk Staff Friendliness
-      hint: null
+      hint: How welcoming the front desk team was.
       type: select_one
       options:
       - Excellent
@@ -133,7 +133,7 @@ inputSchema:
     - id: 14
       name: front_desk_helpfulness
       label: Front Desk Staff Helpfulness
-      hint: null
+      hint: How well the front desk answered your questions and handled requests.
       type: select_one
       options:
       - Excellent
@@ -145,7 +145,7 @@ inputSchema:
     - id: 15
       name: assistant_staff
       label: Assistant Staff Professionalism
-      hint: null
+      hint: Choose "Did not interact" if you did not see an assistant.
       type: select_one
       options:
       - Excellent
@@ -158,7 +158,7 @@ inputSchema:
     - id: 16
       name: billing_staff
       label: Billing Staff Helpfulness
-      hint: null
+      hint: How helpful the billing team was. Choose "Did not interact" if you did not speak with them.
       type: select_one
       options:
       - Excellent
@@ -178,7 +178,7 @@ inputSchema:
     - id: 18
       name: doctor_listening
       label: Doctor's Ability to Listen
-      hint: null
+      hint: Whether your chiropractor listened carefully to your concerns.
       type: select_one
       options:
       - Excellent
@@ -190,7 +190,7 @@ inputSchema:
     - id: 19
       name: doctor_explanation
       label: Doctor's Explanation of Treatment
-      hint: null
+      hint: How clearly your diagnosis and treatment plan were explained to you.
       type: select_one
       options:
       - Excellent
@@ -202,7 +202,7 @@ inputSchema:
     - id: 20
       name: doctor_knowledge
       label: Doctor's Knowledge and Expertise
-      hint: null
+      hint: Your impression of your chiropractor's knowledge and skill.
       type: select_one
       options:
       - Excellent
@@ -214,7 +214,7 @@ inputSchema:
     - id: 21
       name: doctor_bedside_manner
       label: Doctor's Bedside Manner
-      hint: null
+      hint: How respectful, patient, and caring your chiropractor was.
       type: select_one
       options:
       - Excellent
@@ -233,7 +233,7 @@ inputSchema:
     - id: 23
       name: symptom_improvement
       label: Improvement in Symptoms
-      hint: null
+      hint: How much your symptoms improved over the course of your care.
       type: select_one
       options:
       - Complete resolution
@@ -245,8 +245,8 @@ inputSchema:
       required: true
     - id: 24
       name: treatment_met_expectations
-      label: Did treatment meet your expectations
-      hint: null
+      label: Did Treatment Meet Your Expectations
+      hint: Whether the care you received matched what you expected.
       type: select_one
       options:
       - Exceeded expectations
@@ -257,7 +257,7 @@ inputSchema:
     - id: 25
       name: pain_relief
       label: Level of Pain Relief
-      hint: null
+      hint: How much pain relief you experienced from your treatment.
       type: select_one
       options:
       - Complete relief
@@ -288,7 +288,7 @@ inputSchema:
     - id: 28
       name: scheduling_ease
       label: Ease of Scheduling Appointments
-      hint: null
+      hint: How easy it was to book your appointments.
       type: select_one
       options:
       - Very easy
@@ -312,7 +312,7 @@ inputSchema:
     - id: 30
       name: appointment_availability
       label: Availability of Preferred Appointment Times
-      hint: null
+      hint: How often you could get an appointment at a time that worked for you.
       type: select_one
       options:
       - Always available
@@ -331,7 +331,7 @@ inputSchema:
     - id: 32
       name: value_for_money
       label: Value for Money
-      hint: null
+      hint: Whether the care you received was worth what you paid.
       type: select_one
       options:
       - Excellent value
@@ -343,7 +343,7 @@ inputSchema:
     - id: 33
       name: insurance_handling
       label: Insurance Claims Handling
-      hint: null
+      hint: How well your insurance claims were handled. Choose "Not applicable" if you did not use insurance.
       type: select_one
       options:
       - Excellent
@@ -362,7 +362,7 @@ inputSchema:
       required: false
     - id: 35
       name: interested_services
-      label: What additional services would interest you
+      label: What Additional Services Would Interest You
       hint: Select all that apply
       type: select_multiple
       options:
@@ -385,14 +385,14 @@ inputSchema:
       required: false
     - id: 37
       name: what_liked_most
-      label: What did you like most about our office
-      hint: null
+      label: What Did You Like Most About Our Office
+      hint: Tell us what stood out as positive, so we can keep doing it.
       type: text
       options: []
       required: false
     - id: 38
       name: what_needs_improvement
-      label: What areas need improvement
+      label: What Areas Need Improvement
       hint: Your suggestions
       type: text
       options: []
@@ -406,10 +406,10 @@ inputSchema:
       required: false
     - id: 40
       name: follow_up_permission
-      label: May we contact you about your feedback
-      hint: null
+      label: May We Contact You About Your Feedback
+      hint: Whether the office may follow up with you about the comments you shared.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

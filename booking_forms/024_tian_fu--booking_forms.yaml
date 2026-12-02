@@ -1,169 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: tian_fu_form
+    title: Air Freight Shipment Booking Form
     pages:
     - id: 1
-      name: shipping_info
-      label: Shipping Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: shipper_name
-      label: Shipper
-      hint: null
+      label: Shipper Full Name
+      hint: Person or company sending the shipment
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: shipper_phone
       label: Shipper Phone
-      hint: null
-      type: number
+      hint: Including country code, e.g. +86 10 1234 5678
+      type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: shipper_email
       label: Shipper Email
-      hint: null
+      hint: For booking confirmation and airway bill
       type: email
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: shipping_method
       label: Shipping Method
-      hint: null
+      hint: Select how the goods will be transported
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
+      - Air Freight
+      - Express Air
+      - Sea Freight
+      - Ground Transport
+      required: true
+    - id: 5
       name: shipping_date
-      label: Shipping Date
-      hint: null
+      label: Requested Shipping Date
+      hint: When you need the shipment to depart
       type: date
+      options: []
+      required: true
+    - id: 6
+      name: airline_name
+      label: Preferred Airline
+      hint: Leave blank if no preference
+      type: text
       options: []
       required: false
     - id: 7
-      name: airline_name
-      label: Airline Name
-      hint: null
+      name: flight_number
+      label: Flight Number
+      hint: If known; otherwise leave blank
       type: text
       options: []
       required: false
     - id: 8
-      name: flight_number
-      label: Flight Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: flight_time
-      label: Flight Time
-      hint: null
+      label: Preferred Flight Time
+      hint: Approximate departure time if known
       type: time
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Recipient Full Name
+      hint: Person receiving the shipment
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: customer_phone
-      label: Customer Phone
-      hint: null
+      label: Recipient Phone
+      hint: For delivery contact
       type: text
+      options: []
+      required: true
+    - id: 11
+      name: customer_email
+      label: Recipient Email
+      hint: For delivery notification
+      type: email
       options: []
       required: false
     - id: 12
-      name: customer_email
-      label: Customer Email
-      hint: null
+      name: order_number
+      label: Order or Reference Number
+      hint: Your internal order ID, if any
       type: text
       options: []
       required: false
     - id: 13
-      name: order_number
-      label: Order Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 15
       name: shipping_address
-      label: Shipping Address
-      hint: null
+      label: Delivery Address
+      hint: Full address including city and postal code
       type: note
+      options: []
+      required: true
+    - id: 14
+      name: payment_method
+      label: Payment Method
+      hint: How you will pay for shipping
+      type: select_one
+      options:
+      - Bank Transfer
+      - Credit Card
+      - PayPal
+      - Cash on Delivery
+      required: true
+    - id: 15
+      name: order_date
+      label: Order Date
+      hint: Date the order was placed
+      type: date
       options: []
       required: false
     - id: 16
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
+      name: shipping_status
+      label: Current Shipping Status
+      hint: Select all that currently apply
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Ready for Pickup
+      - In Transit
+      - Customs Hold
+      - Delivered
       required: false
     - id: 17
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
+      name: order_details
+      label: Shipment Details
+      hint: Contents, weight, dimensions, and special handling notes
+      type: note
       options: []
       required: false
     - id: 18
       name: remarks
-      label: Remarks
-      hint: null
+      label: Additional Remarks
+      hint: Any other instructions for the carrier
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: order_type
-      label: Order Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: shipping_status
-      label: Shipping Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: remarks2
-      label: Remarks 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: order_details
-      label: Order Details
-      hint: null
-      type: note
       options: []
       required: false

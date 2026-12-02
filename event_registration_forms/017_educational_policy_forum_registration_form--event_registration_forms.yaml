@@ -1,198 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: educational_policy_forum_registration_form
+    title: Educational Policy Forum Registration Form
     pages:
     - id: 1
+      name: forum_overview
+      label: About This Forum
+      hint: A half-day public forum bringing together educators, families, researchers, and policymakers for panel discussions and open breakouts on education policy. Organizer use - replace this note with the date, venue or video link, and agenda before publishing. Fields marked Required must be completed before you submit.
+      type: note
+      options: []
+      required: false
+    - id: 2
       name: first_name
       label: First Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      hint: Used on your name badge and check-in list.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: last_name
+      label: Last Name
+      hint: Helps staff find your registration quickly at check-in.
+      type: text
       options: []
       required: true
     - id: 4
+      name: email
+      label: Email
+      hint: Your confirmation, agenda, and any venue or schedule changes arrive here.
+      type: email
+      options: []
+      required: true
+    - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number (optional)
+      hint: Only used on forum day for last-minute changes.
       type: text
       options: []
       required: false
-    - id: 5
-      name: department
-      label: Department
-      hint: null
+    - id: 6
+      name: affiliation_type
+      label: Which Best Describes You?
+      hint: Pick the closest fit - it helps facilitators mix perspectives in each breakout.
       type: select_one
       options:
-      - Department of Education
-      - Department of Health
-      - Department of Research
-      required: true
-    - id: 6
-      name: role
-      label: Role
-      hint: null
-      type: select_multiple
-      options:
-      - Participant
-      - Presenter
-      - Organizer
+      - Teacher or school staff
+      - School or district administrator
+      - University faculty or researcher
+      - Policymaker or government staff
+      - Parent or community member
+      - Student
+      - Other
       required: true
     - id: 7
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: organization
+      label: School, District, or Organization (optional)
+      hint: Where you work or study, if you would like it shown on your badge.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 8
-      name: time_of_registration
-      label: Time of Registration
-      hint: null
-      type: time
-      options: []
+      name: attendance_mode
+      label: How You Will Attend
+      hint: In-person seats are limited; online attendees get live streams of every panel.
+      type: select_one
+      options:
+      - In person
+      - Online via livestream
       required: true
     - id: 9
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: educational_institution
-      label: Educational Institution
-      hint: null
-      type: select_one
-      options:
-      - University of A
-      - University of B
-      - University of C
-      required: true
-    - id: 11
-      name: event_title
-      label: Event Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 14
-      name: event_location
-      label: Event Location
-      hint: null
-      type: select_one
-      options:
-      - Location A
-      - Location B
-      - Location C
-      required: true
-    - id: 15
-      name: event_description
-      label: Event Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: participant_info
-      label: Participant Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: presenter_info
-      label: Presenter Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: attendee_info
-      label: Attendee Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: presenter_email
-      label: Presenter Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 20
-      name: presenter_phone
-      label: Presenter Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 22
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_title
-      label: Participant Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: participant_department
-      label: Participant Department
-      hint: null
-      type: select_one
-      options:
-      - Department of Education
-      - Department of Health
-      - Department of Research
-      required: true
-    - id: 25
-      name: participant_role
-      label: Participant Role
-      hint: null
+      name: breakout_sessions
+      label: Breakout Sessions You Want to Join
+      hint: Choose every topic you plan to attend - rooms are assigned by demand.
       type: select_multiple
       options:
-      - Participant
-      - Presenter
-      - Organizer
+      - Curriculum standards
+      - Assessment and testing
+      - Special education services
+      - Teacher recruitment and retention
+      - Education funding
+      - Technology in classrooms
       required: true
+    - id: 10
+      name: speaking_interest
+      label: Public Comment Interest
+      hint: The afternoon includes a moderated public-comment block with two minutes per speaker.
+      type: select_one
+      options:
+      - Yes, put me down to speak
+      - No thanks, attending to listen
+      required: false
+    - id: 11
+      name: question_for_panel
+      label: Question for the Panel (optional)
+      hint: Submitted questions guide the moderator's Q&A; not all questions can be read aloud.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Live captions, step-free access, sign-language interpretation, large-print agendas - anything that helps you take part fully.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: how_heard
+      label: How Did You Hear About This Forum?
+      hint: Pick all that apply so we know which outreach worked.
+      type: select_one
+      options:
+      - Education newsletter
+      - School or district announcement
+      - Social media
+      - Colleague or friend
+      - Other
+      required: false
+    - id: 14
+      name: comments
+      label: Anything Else We Should Know?
+      hint: Dietary needs if refreshments are served, arrival constraints, or questions for the organizers.
+      type: text
+      options: []
+      required: false

@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: introduction
       label: Welcome to this form
-      hint: null
+      hint: This form collects anonymous feedback about your experience at the Student Transfer Fair.
       type: note
       options: []
       required: false
@@ -20,42 +20,42 @@ inputSchema:
     - id: 3
       name: college_info
       label: How well was college information presented?
-      hint: null
+      hint: Comment on how clear, organized, and useful the college and program information was.
       type: text
       options: []
       required: false
     - id: 4
-      name: presenter_info
+      name: learned_from_event
       label: What did you learn from the event?
-      hint: null
+      hint: Summarize the most useful things you learned from the fair.
       type: text
       options: []
       required: false
     - id: 5
       name: event_info
       label: Were there any events or programs that stood out to you?
-      hint: null
+      hint: List any booths, sessions, or programs that stood out to you and why.
       type: text
       options: []
       required: false
     - id: 6
-      name: presenter_info
+      name: liked_about_presenters
       label: What did you like about the presenters?
-      hint: null
+      hint: Describe what the presenters did well, such as clarity, enthusiasm, or how they answered questions.
       type: text
       options: []
       required: false
     - id: 7
-      name: college_info
+      name: disliked_about_colleges
       label: What did you dislike about the colleges?
-      hint: null
+      hint: Describe anything that was confusing, missing, or unhelpful about the college information.
       type: text
       options: []
       required: false
     - id: 8
       name: overall_value
       label: Would you attend this event again?
-      hint: null
+      hint: Select the option that best reflects whether you would return.
       type: select_one
       options:
       - 'Yes'
@@ -65,7 +65,7 @@ inputSchema:
     - id: 9
       name: additional_comments
       label: Additional comments
-      hint: null
+      hint: "Optional: add anything else you would like the organizers to know."
       type: text
       options: []
       required: false

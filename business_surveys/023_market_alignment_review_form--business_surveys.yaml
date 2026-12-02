@@ -1,198 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: Market Alignment Review Form
+    title: "Market Alignment Review Form"
     pages:
     - id: 1
-      name: page_1
-      label: Product Information
-      hint: null
+      name: product_name
+      label: Product Name
+      hint: Enter the name of the product being reviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: competitor_info
-      label: competitor information
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Your name or role, if the review should be attributed to you.
       type: text
       options: []
       required: false
     - id: 3
-      name: strategy_info
-      label: strategy
-      hint: null
-      type: text
+      name: review_date
+      label: Review Date
+      hint: The date this review was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: market_info
-      label: market
-      hint: null
+      name: product_description
+      label: Product Description
+      hint: Briefly describe the product, its features, and the problem it solves.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: product_info
-      label: product
-      hint: null
+      name: target_market
+      label: Target Market
+      hint: Describe the customers or market segments the product serves.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: fit
-      label: product-market fit
-      hint: null
+      name: competitors
+      label: Key Competitors
+      hint: List the main competitors in this market, separated by commas.
       type: text
       options: []
       required: false
     - id: 7
-      name: challenges
-      label: challenges
-      hint: null
+      name: current_strategy
+      label: Current Strategy
+      hint: Summarize the product's current go-to-market or growth strategy.
       type: text
       options: []
       required: false
     - id: 8
-      name: recommendations
-      label: recommendations
-      hint: null
+      name: market_fit_rating
+      label: Product-Market Fit Rating
+      hint: Choose the rating that best describes how well the product fits its market.
+      type: select_one
+      options:
+      - Strong Fit
+      - Moderate Fit
+      - Weak Fit
+      - Unclear
+      required: true
+    - id: 9
+      name: fit_evidence
+      label: Evidence of Fit
+      hint: Examples of customer demand, traction, or feedback that support your rating.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: competitor_competitors
-      label: competitor competitors
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
       required: false
     - id: 10
-      name: competitor_info
-      label: competitor info
-      hint: null
-      type: select_one
-      options:
-      - competitor competitor1
-      - competitor competitor2
+      name: challenges
+      label: Key Challenges
+      hint: The main challenges or obstacles the product faces in the market.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: strategy_strategy
-      label: strategy strategy
-      hint: null
-      type: select_one
-      options:
-      - strategy Option 1
-      - strategy Option 2
-      required: false
-    - id: 12
-      name: market_market
-      label: market market
-      hint: null
-      type: select_one
-      options:
-      - market Option 1
-      - market Option 2
-      required: false
-    - id: 13
-      name: product_product
-      label: product product
-      hint: null
-      type: select_one
-      options:
-      - product Option 1
-      - product Option 2
-      required: false
-    - id: 14
-      name: fit_product
-      label: fit fit
-      hint: null
-      type: select_one
-      options:
-      - fit Option 1
-      - fit Option 2
-      required: false
-    - id: 15
-      name: challenges_challenge
-      label: challenges challenge
-      hint: null
-      type: select_one
-      options:
-      - challenge Option 1
-      - challenge Option 2
-      required: false
-    - id: 16
-      name: competitor_competitor
-      label: competitor competitor
-      hint: null
-      type: select_one
-      options:
-      - competitor Option 1
-      - competitor Option 2
-      required: false
-    - id: 17
-      name: recommendations_rec
-      label: recommendations rec
-      hint: null
-      type: select_one
-      options:
-      - rec Option 1
-      - rec Option 2
-      required: false
-    - id: 18
-      name: product_market
-      label: product market
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: product_fit
-      label: product fit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: challenges_fit
-      label: challenges fit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: competitor_market
-      label: competitor market
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: fit_product
-      label: fit product
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: competitor_strategy
-      label: competitor strategy
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: product_competitor
-      label: product competitor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: strategy_competitor
-      label: strategy competitor
-      hint: null
+      name: recommendations
+      label: Recommendations
+      hint: Recommended actions to improve the product's alignment with the market.
       type: text
       options: []
       required: false

@@ -1,90 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: sofa_cleaning_booking
+    title: Sofa Cleaning Booking Form
     pages:
     - id: 1
-      name: benefits
-      label: benefits
-      hint: null
+      name: customer_name
+      label: Your Name
+      hint: Enter your full name for this booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: equipment
-      label: equipment
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: Enter the best number to reach you about this booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: disinfectant_chemicals
-      label: disinfectant_chemicals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: customer_email
+      label: Email Address
+      hint: Enter your email for confirmation and updates.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: vacuuming_machine
-      label: vacuuming_machine
-      hint: null
-      type: select_one
-      options:
-      - Disinfectant Chemicals
-      - Vacuuming Machine
-      - Buffing Machine
-      required: false
-    - id: 5
-      name: chemical_spraying
-      label: spraying
-      hint: null
+      name: service_address
+      label: Service Address
+      hint: Enter the address where the sofas will be cleaned.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: leather_sofas
-      label: leather_sofas
-      hint: null
+      required: true
+    - id: 5
+      name: sofa_type
+      label: Sofa Type
+      hint: Select the type of sofa you need cleaned.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Fabric Sofa
+      - Leather Sofa
+      - Fabric and Leather Combination
+      - Other — Describe in Notes
+      required: true
+    - id: 6
+      name: number_of_sofas
+      label: Number of Sofas
+      hint: Enter the number of sofas and, if relevant, the number of seats.
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: stain_removal
-      label: stain_removal
-      hint: null
+      name: sofa_condition
+      label: Sofa Condition and Main Concerns
+      hint: Select the main reason you are booking this cleaning.
+      type: select_one
+      options:
+      - General Refresh and Dust Removal
+      - Stain Removal
+      - Pet Hair and Odor
+      - Food or Drink Spills
+      - Other — Describe in Notes
+      required: true
+    - id: 8
+      name: additional_services
+      label: Additional Services Requested
+      hint: Select any extra services you would like included.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: embedded_dust_mites
-      label: embedded_dust_mites
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      - Vacuuming and Dust Mite Treatment
+      - Stain Protection Coating
+      - Deodorizing
+      - Leather Conditioning
+      - None
       required: false
     - id: 9
-      name: fresh_look
-      label: fresh_look
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: preferred_date
+      label: Preferred Service Date
+      hint: Select the date you would prefer for the cleaning.
+      type: date
+      options: []
+      required: true
     - id: 10
-      name: food_particles
-      label: food_particles
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: preferred_time
+      label: Preferred Service Time
+      hint: Select the time window that works best for you.
+      type: time
+      options: []
+      required: false
+    - id: 11
+      name: access_notes
+      label: Access and Parking Notes
+      hint: Share building access, floor, elevator, or parking instructions.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: special_instructions
+      label: Special Instructions
+      hint: Add anything else we should know before the visit.
+      type: text
+      options: []
       required: false

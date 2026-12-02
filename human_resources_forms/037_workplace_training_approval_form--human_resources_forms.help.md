@@ -1,93 +1,34 @@
-# workplace_training_approval_form - Help Guide
+# Workplace Training Approval Form - Help Guide
 ## Purpose
-The workplace training approval form is used to request and track approval for training activities.
+This form lets employees request approval for workplace training, such as a course, conference, or certification, so that a manager or human resources can review it before any enrollment or cost is committed. The requester uses it to provide the training details, dates, cost, and justification their approver needs to make a decision. It collects the employee's name, work email, and department, the training's title, provider, type, location, duration, and cost, and a written justification.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
-
-1. Fill out the form accurately and thoroughly.
-2. Ensure that you only submit one request per form.
-3. Provide all necessary details, such as training type, location, duration, start and end dates, and other relevant information.
-4. Make sure to check the "Training Type" field to ensure you are selecting the correct type of training.
+1. Enter your Employee Name, Work Email, and Department so the request reaches the right approver.
+2. Give the Training Title and, if you have it, the Training Provider.
+3. Select the Training Type, then describe the objectives in Training Details.
+4. Enter the Training Start Date and Training End Date, plus the duration in hours and cost if known.
+5. Note where the training takes place in Training Location.
+6. Use the Justification field to explain how the training benefits your role or the team.
+7. Review your request before submitting, and be prepared to discuss it with your manager.
 
 ## Field-by-Field Explanation
-### 1. **Training Request** (`1`, `text`, required: `false`)
-The Training Request field is the initial description of the training activity you are requesting.
 
-### 2. **Training Details** (`2`, `text`, required: `false`)
-This field is for providing more details about the training activity, such as the objective and expected outcomes.
+* **Employee Name** (`Employee Name`, `text`, required): Your full name, as it should appear on the approval record.
+* **Work Email** (`Work Email`, `email`, required): Your work email, used to send the decision back to you.
+* **Department** (`Department`, `text`, optional): Your team or department, so the request reaches the appropriate approver.
+* **Training Title** (`Training Title`, `text`, required): The exact name of the course, conference, or program you are requesting.
+* **Training Provider** (`Training Provider`, `text`, optional): The organization, school, or instructor offering the training.
+* **Training Type** (`Training Type`, `select_one`, required): The format of the training: On-the-Job, Classroom, Online, Conference, or Other.
+* **Training Details** (`Training Details`, `text`, optional): A short description of the objectives and what you expect to learn or apply.
+* **Training Start Date** (`Training Start Date`, `date`, required): The date the training begins.
+* **Training End Date** (`Training End Date`, `date`, required): The date the training ends; use the same date for a single-day event.
+* **Training Duration (Hours)** (`Training Duration (Hours)`, `number`, optional): The total length of the training in hours, if known.
+* **Training Cost** (`Training Cost`, `number`, optional): The total cost in your local currency, including registration fees or travel.
+* **Training Location** (`Training Location`, `text`, optional): Where the training takes place, or Online for remote sessions.
+* **Justification** (`Justification`, `note`, optional): How the training supports your role, your goals, or the needs of your team.
 
-### 3. **Training Duration** (`3`, `number`, required: `false`)
-Enter the duration of the training in hours.
+Tips: The more specific your Training Details and Justification, the easier it is for an approver to say yes. Enter real dates and costs wherever you can. Submitting the form does not enroll you in anything - wait for approval before registering or paying.
 
-### 4. **Training Start Date** (`4`, `date`, required: `false`)
-Enter the start date of the training.
-
-### 5. **Training End Date** (`5`, `date`, required: `false`)
-Enter the end date of the training.
-
-### 6. **Approval Status** (`6`, `select_one`, required: `false`)
-Select the current status of your training request. Options are: Pending, Approved, Rejected.
-
-### 7. **Training Approver** (`7`, `select_one`, required: `false`)
-Identify the person who approved or rejected your training request. Options are: Yes, No.
-
-### 8. **Training Type** (`8`, `select_one`, required: `false`)
-Select the type of training you are requesting. Options are: On-the-Job, Outside of Work, Classroom.
-
-### 9. **Training Cost** (`9`, `number`, required: `false`)
-Enter the cost associated with the training.
-
-### 10. **Training Location** (`10`, `text`, required: `false`)
-Enter the location of the training.
-
-### 11. **Training Attendance** (`11`, `select_multiple`, required: `false`)
-Indicate if you attended the training. Options are: Attended, Not Attended, No Answer.
-
-### 12. **Training Notes** (`12`, `text`, required: `false`)
-Add any additional notes about the training activity.
-
-### 13. **Submitted By** (`13`, `email`, required: `false`)
-Enter the email of the person who submitted the training request.
-
-### 14. **Submitted On** (`14`, `date`, required: `false`)
-Enter the date when the training request was submitted.
-
-### 15. **Updated By** (`15`, `email`, required: `false`)
-Enter the email of the person who last updated the training request.
-
-### 16. **Updated On** (`16`, `date`, required: `false`)
-Enter the date when the training request was last updated.
-
-### 17. **Created By** (`17`, `email`, required: `false`)
-Enter the email of the person who created the training request.
-
-### 18. **Created On** (`18`, `date`, required: `false`)
-Enter the date when the training request was created.
-
-### 19. **Approval By** (`19`, `email`, required: `false`)
-Enter the email of the person who approved or rejected the training request.
-
-### 20. **Approved Date** (`20`, `date`, required: `false`)
-Enter the date when the training request was approved or rejected.
-
-### 21. **Approval Status** (`21`, `select_one`, required: `false`)
-Select the status of your approval after the review process. Options are: Pending, Approved, Rejected.
-
-### 22. **Training Type 2** (`22`, `select_one`, required: `false`)
-Select the second type of training. Options are: Yes, No.
-
-### 23. **Training Type 3** (`23`, `select_one`, required: `false`)
-Select the third type of training. Options are: Yes, No.
-
-### 24. **Training Type 4** (`24`, `select_one`, required: `false`)
-Select the fourth type of training. Options are: Yes, No.
-
-### 25. **Training Type 5** (`25`, `select_one`, required: `false`)
-Select the fifth type of training. Options are: Yes, No.
-
-## Tips
-- Make sure to provide accurate and thorough information.
-- Check your training request carefully before submitting it.
-- Ensure that you are selecting the correct training type and status.
-- If you need to update your training request, make sure to include all the necessary information.
+## Before publishing
+Approval forms carry employment-related information, so keep the guidance and expectations honest. Completing this form does not guarantee approval, does not enroll the employee in the training, and does not commit the company to covering the cost - say so clearly in your internal communications. Tell employees to wait for a decision before registering or paying, since some programs charge fees that may not be reimbursable. Confirm that the approval workflow (who reviews each request and how the decision is recorded) matches how your organization actually operates before linking this form. Limit the personal data collected to what the approval process needs, keep submitted records access-controlled, and check whether local employment-data rules or your company policy set retention limits for training records. If a requested training is mandatory for a role, note that separately rather than routing it through this approval form.

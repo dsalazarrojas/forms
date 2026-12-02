@@ -12,75 +12,130 @@
 inputSchema:
   type: object
   properties:
-    title: pilates_informed_consent_form
+    title: Pilates Informed Consent Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Info
-      hint: null
+      name: participant_full_name
+      label: Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
       required: true
     - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number where you can be reached.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: email_address
+      label: Email Address
+      hint: Enter an email address if you would like to receive studio communications.
+      type: text
+      options: []
+      required: false
+    - id: 5
       name: physical_condition
-      label: Participant Physical Condition
-      hint: null
+      label: Physical Condition
+      hint: Rate your overall physical condition today.
       type: select_one
       options:
       - Good
       - Fair
       - Poor
       required: true
-    - id: 3
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
+    - id: 6
+      name: pregnancy_status
+      label: Are You Pregnant?
+      hint: Select yes if you are currently pregnant or may be pregnant, as some Pilates exercises are modified for pregnancy.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 4
-      name: medical_condition
+    - id: 7
+      name: medical_conditions
       label: Medical Conditions
-      hint: null
+      hint: Select all conditions that apply to you. This helps the instructor adapt exercises to your needs.
       type: select_multiple
       options:
       - High Blood Pressure
       - Diabetes
+      - Heart Condition
+      - Joint or Back Injury
       - Other (Please specify)
       - None
       required: true
-    - id: 5
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: note
+    - id: 8
+      name: current_medications
+      label: Current Medications
+      hint: List any medications you are currently taking, if you are comfortable sharing them.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone to contact in case of an emergency.
+      type: text
       options: []
       required: true
-    - id: 6
+    - id: 10
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number for your emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: insurance_provider
       label: Insurance Provider
-      hint: null
+      hint: If you have health insurance, enter your provider's name.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 12
       name: emergency_instructions
       label: Emergency Instructions
-      hint: null
+      hint: Note any specific instructions for staff in an emergency, such as allergies or conditions.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 13
+      name: consent_acknowledgment
+      label: Consent Acknowledgment
+      hint: Select the option that reflects whether you agree to participate.
+      type: select_one
+      options:
+      - I understand the risks and agree to participate
+      - I do not consent to participate
+      required: true
+    - id: 14
+      name: participant_signature
+      label: Participant Signature
+      hint: Type your full name as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 15
       name: consent_date
       label: Consent Date
-      hint: null
+      hint: Select the date you are signing this consent form.
       type: date
       options: []
       required: true
-    - id: 9
-      name: instructor_consent
-      label: Instructor Consent
-      hint: null
+    - id: 16
+      name: instructor_name
+      label: Instructor Name
+      hint: Enter the name of the instructor witnessing this consent.
       type: text
       options: []
       required: true

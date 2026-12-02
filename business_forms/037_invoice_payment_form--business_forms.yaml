@@ -1,28 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: invoice_payment_form
+    title: Invoice Payment Submission Form
     pages:
     - id: 1
-      name: payment_amount
-      label: payment_amount
-      hint: null
+      name: invoice_number
+      label: Invoice Number
+      hint: The invoice number you are paying, shown at the top of the bill
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: invoice_amount
+      label: Invoice Amount
+      hint: The total amount due in USD
       type: number
       options: []
-      required: false
-    - id: 2
+      required: true
+    - id: 3
+      name: payer_name
+      label: Payer Name
+      hint: Name of the person or company making the payment
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: payer_email
+      label: Payer Email
+      hint: Email where the payment confirmation will be sent
+      type: email
+      options: []
+      required: true
+    - id: 5
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Payment Method
+      hint: How are you submitting this payment?
+      type: select_one
+      options:
+      - Credit card
+      - Debit card
+      - Bank transfer (ACH)
+      - Check
+      - PayPal
+      - Cash
+      required: true
+    - id: 6
+      name: transaction_reference
+      label: Transaction Reference
+      hint: Confirmation or reference number from your payment provider, if available
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: payment_date
+      label: Payment Date
+      hint: Date the payment was made or is scheduled for
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: billing_address
+      label: Billing Address
+      hint: Address associated with the payment, if different from the invoice
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: receipt_requested
+      label: Receipt Requested
+      hint: Would you like a receipt emailed to you?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 3
-      name: billing_address
-      label: billing_address
-      hint: null
+    - id: 10
+      name: notes
+      label: Notes
+      hint: Anything the accounts team should know about this payment
       type: text
       options: []
       required: false

@@ -1,172 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: Mathematics Assessment Prime Numbers
+    title: Prime Numbers Mathematics Assessment
     pages:
     - id: 1
-      name: prime_number_definition
-      label: What is the definition of a prime number
-      hint: null
+      name: prime_definition
+      label: What is a prime number?
+      hint: Write the definition in your own words. A prime number has exactly two factors.
       type: text
       options: []
       required: true
     - id: 2
-      name: example_question_1
-      label: Which of the following is a prime number?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: true
-    - id: 3
-      name: example_question_2
-      label: Which of the following is a NOT prime number?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: true
-    - id: 4
-      name: example_question_3
-      label: What is the greatest prime number?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: true
-    - id: 5
-      name: example_question_4
-      label: Write down your answer to this question
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: student_name
-      label: Student Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: student_grade
-      label: Student Grade
-      hint: null
+      name: smallest_prime
+      label: What is the smallest prime number?
+      hint: Remember, 1 is not prime because it has only one factor.
       type: number
       options: []
       required: true
-    - id: 8
-      name: example_question_5
-      label: What is the smallest prime number?
-      hint: null
+    - id: 3
+      name: which_is_prime
+      label: Which of the following numbers is prime?
+      hint: Check each number to see if it has exactly two factors.
+      type: select_one
+      options:
+      - Seven
+      - Nine
+      - Fifteen
+      - Twenty-Three
+      required: true
+    - id: 4
+      name: not_prime_selection
+      label: Select all of the following that are NOT prime numbers.
+      hint: A number is not prime when it has more than two factors.
+      type: select_multiple
+      options:
+      - Two
+      - Seven
+      - Nine
+      - Fourteen
+      - Nineteen
+      - Twenty-Five
+      required: true
+    - id: 5
+      name: greatest_single_digit_prime
+      label: What is the greatest prime number smaller than 10?
+      hint: The answer must be a single digit.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: two_prime_selection
+      label: Select the two numbers below that are prime.
+      hint: Exactly two of these six numbers are prime.
+      type: select_multiple
+      options:
+      - Eleven
+      - Twenty-One
+      - Twenty-Nine
+      - Thirty-Five
+      - Thirty-Nine
+      - Forty-One
+      required: true
+    - id: 7
+      name: is_51_prime
+      label: Is 51 a prime number?
+      hint: Try dividing 51 by 3 to check.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      - Other
+      required: true
+    - id: 8
+      name: first_three_primes_sum
+      label: What is the sum of the first three prime numbers?
+      hint: The first three primes are 2, 3, and 5.
+      type: number
+      options: []
       required: true
     - id: 9
-      name: example_question_6
-      label: Which of the following are NOT prime numbers?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
+      name: student_name
+      label: Student Name
+      hint: The student's full name.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: student_email
-      label: Student Email
-      hint: null
-      type: email
+      name: student_grade
+      label: Student Grade
+      hint: The student's grade level or class name.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: student_phone
-      label: Student Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: student_email_2
-      label: Student Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: student_phone_2
-      label: Student Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 16
       name: submission_date
       label: Submission Date
-      hint: null
+      hint: The date the assessment was submitted.
       type: date
       options: []
-      required: true
-    - id: 17
-      name: example_question_7
-      label: Example Question 7
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: true
-    - id: 18
-      name: example_question_8
-      label: Example Question 8
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: true
-    - id: 19
-      name: example_question_9
-      label: Example Question 9
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: true
-    - id: 20
-      name: example_question_10
-      label: Example Question 10
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: true
+      required: false
+    - id: 12
+      name: student_email
+      label: Student Email
+      hint: An email the teacher can use to return the scored result.
+      type: email
+      options: []
+      required: false

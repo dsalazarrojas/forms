@@ -1,195 +1,152 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_market_assessment_form
+    title: Real Estate Market Assessment Form
     pages:
     - id: 1
-      name: property_type
-      label: Property Type
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Name of the agent or analyst completing this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: assessor_email
+      label: Assessor Email
+      hint: For follow-up on this assessment.
+      type: email
+      options: []
+      required: false
+    - id: 3
+      name: property_address
+      label: Property Address
+      hint: Street address of the property being assessed.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: property_city_state
+      label: City and State
+      hint: e.g. Austin, TX.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: property_postal_code
+      label: Postal Code
+      hint: ZIP or postal code for market comparables.
       type: text
       options: []
       required: false
-    - id: 2
-      name: listing_type
-      label: Listing Type
-      hint: null
+    - id: 6
+      name: property_type
+      label: Property Type
+      hint: Select the type that best describes this property.
+      type: select_one
+      options:
+      - Single-Family Home
+      - Condo / Apartment
+      - Townhouse
+      - Multi-Family
+      - Commercial
+      - Land
+      required: true
+    - id: 7
+      name: listing_status
+      label: Listing Status
+      hint: Current market status of the property.
       type: select_one
       options:
       - Active
       - Pending
       - Sold
-      required: false
-    - id: 3
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: property_status
-      label: Property Status
-      hint: null
-      type: select_one
-      options:
-      - Act of sale
-      - Active
-      - Sold
-      required: false
-    - id: 5
-      name: property_use
-      label: Property Use
-      hint: null
-      type: select_multiple
-      options:
-      - Single
-      - Multi
-      - Mixed
-      required: false
-    - id: 6
-      name: property_size
-      label: Property Size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: property_bedrooms
-      label: Property Bedrooms
-      hint: null
-      type: number
-      options: []
-      required: false
+      - Off Market / Not Listed
+      required: true
     - id: 8
-      name: property_bathrooms
-      label: Property Bathrooms
-      hint: null
+      name: property_size
+      label: Living Area (sq ft)
+      hint: Finished interior area. Enter numbers only.
       type: number
       options: []
       required: false
     - id: 9
-      name: property_year_built
-      label: Property Year Built
-      hint: null
+      name: property_bedrooms
+      label: Bedrooms
+      hint: Number of bedrooms.
       type: number
       options: []
       required: false
     - id: 10
-      name: property_year_renovated
-      label: Property Year Renovated
-      hint: null
+      name: property_bathrooms
+      label: Bathrooms
+      hint: Number of bathrooms, e.g. 2 or 2.5.
       type: number
       options: []
       required: false
     - id: 11
-      name: property_lot_size
-      label: Property Lot Size
-      hint: null
+      name: property_year_built
+      label: Year Built
+      hint: Four-digit year, e.g. 1998.
       type: number
       options: []
       required: false
     - id: 12
-      name: property_lot_type
-      label: Property Lot Type
-      hint: null
-      type: text
+      name: property_lot_size
+      label: Lot Size (sq ft)
+      hint: Total lot area if known.
+      type: number
       options: []
       required: false
     - id: 13
-      name: property_address
-      label: Property Address
-      hint: null
-      type: text
-      options: []
+      name: property_condition
+      label: Property Condition
+      hint: Overall condition as observed or reported.
+      type: select_one
+      options:
+      - Excellent / Move-In Ready
+      - Good
+      - Fair — Minor Updates Needed
+      - Poor — Major Renovation Needed
       required: false
     - id: 14
-      name: property_city
-      label: Property City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: property_state
-      label: Property State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: property_country
-      label: Property Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: property_postal_code
-      label: Property Postal Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: market_trend
-      label: Market Trend
-      hint: null
+      label: Local Market Trend
+      hint: Your assessment of direction in this area over the last 3-6 months.
       type: select_one
       options:
       - Increasing
-      - Decreasing
       - Stable
+      - Decreasing
+      - Uncertain — Mixed Signals
       required: false
-    - id: 19
-      name: listing_price
-      label: Listing Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: sold_price
-      label: Sold Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
+    - id: 15
       name: market_condition
       label: Market Condition
-      hint: null
+      hint: Balance of supply and demand locally.
       type: select_one
       options:
-      - Hot
-      - Cold
-      - New
+      - Seller's Market
+      - Balanced Market
+      - Buyer's Market
       required: false
-    - id: 22
-      name: property_type_of_use
-      label: Property Type of Use
-      hint: null
-      type: text
+    - id: 16
+      name: listing_price
+      label: Listing Price
+      hint: Asking price if active or pending. Numbers only.
+      type: number
       options: []
       required: false
-    - id: 23
-      name: listing_agent
-      label: Listing Agent
-      hint: null
-      type: text
+    - id: 17
+      name: sold_price
+      label: Sold Price
+      hint: Final sale price if sold. Numbers only.
+      type: number
       options: []
       required: false
-    - id: 24
-      name: property_description
-      label: Property Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: property_additional_info
-      label: Property Additional Info
-      hint: null
+    - id: 18
+      name: comparable_notes
+      label: Comparables and Notes
+      hint: Recent comparable sales, days on market, or other context for this assessment.
       type: text
       options: []
       required: false

@@ -1,67 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: veterinary_release_form
+    title: Veterinary Treatment Consent and Records Release
     pages:
     - id: 1
       name: owner_name
-      label: owner_name
-      hint: null
+      label: Owner Name
+      hint: Full name of the pet owner completing this form.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: owner_phone
-      label: owner_phone
-      hint: null
+      label: Owner Phone
+      hint: Best phone number to reach the owner during treatment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: owner_email
-      label: owner_email
-      hint: null
+      label: Owner Email
+      hint: Email address for appointment and treatment updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: veterinarian_name
-      label: veterinarian_name
-      hint: null
+      name: pet_name
+      label: Pet Name
+      hint: Name of the pet this form applies to.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: pet_species
+      label: Pet Species
+      hint: Species of the pet, such as dog, cat, or bird.
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Bird
+      - Reptile
+      - Other
+      required: true
+    - id: 6
+      name: pet_breed
+      label: Pet Breed
+      hint: Breed of the pet, if known.
       type: text
       options: []
       required: false
-    - id: 5
-      name: medical_conditions
-      label: medical_conditions
-      hint: null
+    - id: 7
+      name: pet_age
+      label: Pet Age
+      hint: Age of the pet, for example "4 years" or "6 months".
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: veterinarian_name
+      label: Veterinarian or Clinic
+      hint: Name of the veterinarian or clinic receiving this authorization.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: known_conditions
+      label: Known Medical Conditions
+      hint: Select any medical conditions the pet has been diagnosed with.
       type: select_multiple
+      options:
+      - Hypothyroidism
+      - Cancer
+      - Diabetes
+      - Hypertension
+      - Allergies
+      - Dental disease
+      - Arthritis
+      - None known
+      - Other
+      required: false
+    - id: 10
+      name: current_medications
+      label: Current Medications
+      hint: List any medications the pet is currently taking, if any.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: consent_to_treat
+      label: Consent to Treatment
+      hint: I authorize the clinic to examine and treat the pet described above.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: release_records
+      label: Authorize Records Release
+      hint: I authorize the release of the pet's medical records to another provider if requested.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 6
-      name: medical_conditions
-      label: Select Medical Conditions
-      hint: null
-      type: select_one
-      options:
-      - hypothyroidism
-      - cancer
-      - diabetes
-      - hypertension
-      - neurodegenerative disorder
-      - neurodegenerative disorders
-      - medical conditions 1
-      - medical conditions 2
-      - medical conditions 3
-      - medical conditions 4
-      - medical conditions 5
-      - medical conditions 6
-      - medical conditions 7
-      - medical conditions 8
-      - medical conditions 9
-      - medical conditions 10
-      - medical conditions 11
-      - medical conditions 12
+    - id: 13
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone number of someone to reach if the owner is unavailable.
+      type: text
+      options: []
       required: false
+    - id: 14
+      name: owner_signature
+      label: Owner Signature
+      hint: Type your full name as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: signed_date
+      label: Date Signed
+      hint: Date the owner signed this form.
+      type: date
+      options: []
+      required: true

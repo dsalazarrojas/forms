@@ -1,110 +1,110 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: iso_container_inspection_checklist
+    title: ISO Container Inspection Checklist
     pages:
     - id: 1
-      name: general_info
-      label: General information
-      hint: null
-      type: note
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the container was inspected.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: container_condition
-      label: Container condition
-      hint: null
+      name: container_number
+      label: Container Number
+      hint: The 11-character ISO container number, e.g. MSCU 1234567.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: container_size_type
+      label: Container Size and Type
+      hint: Select the ISO size and type code, e.g. 20GP or 40HC.
       type: select_one
       options:
-      - Condition 1
-      - Condition 2
-      - Condition 3
-      required: false
-    - id: 3
-      name: handling_and_support
-      label: Handling and support
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - 20 ft General Purpose (20GP)
+      - 40 ft General Purpose (40GP)
+      - 40 ft High Cube (40HC)
+      - 20 ft Reefer
+      - 40 ft Reefer
+      - Open Top / Flat Rack / Other
+      required: true
     - id: 4
-      name: safety_features
-      label: Safety features
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person completing this checklist.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: security_features
-      label: Security features
-      hint: null
-      type: select_multiple
+      name: overall_condition
+      label: Overall Container Condition
+      hint: Your overall assessment after exterior and interior inspection.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Good — No visible defects
+      - Acceptable — Minor wear
+      - Damaged — Repair required
+      - Unserviceable — Do not use
+      required: true
     - id: 6
-      name: documentation_and_certification
-      label: Documentation and certification
-      hint: null
+      name: exterior_checks
+      label: Exterior Checks
+      hint: Tick each item you inspected and found satisfactory. Leave unchecked items to flag for follow-up.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Roof and top rails
+      - Side walls and corrugations
+      - Doors, hinges, and locking bars
+      - Corner castings and twist-lock pockets
+      - Understructure and cross members
+      - Markings, CSC plate, and seals
       required: false
     - id: 7
-      name: general_conditions
-      label: General conditions
-      hint: null
+      name: interior_checks
+      label: Interior Checks
+      hint: Tick each item you inspected and found satisfactory.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Floor and floor joints
+      - Interior walls and lining
+      - Light-leak test passed
+      - Odour and cleanliness
+      - Lashing rings and tie-down points
       required: false
     - id: 8
-      name: special_equipment
-      label: Special equipment
-      hint: null
-      type: select_multiple
+      name: doors_and_seals
+      label: Doors and Seals
+      hint: Result of the door operation and weathertightness check.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Doors operate correctly and seal
+      - Doors operate with minor issues
+      - Doors do not seal — repair needed
+      required: true
     - id: 9
-      name: other_items
-      label: Other items
-      hint: null
+      name: safety_and_csc
+      label: Safety and CSC Compliance
+      hint: CSC plate, next examination date, and safety markings.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - CSC plate present and legible
+      - Next examination date is current
+      - Safety markings and decals intact
+      - Hazard placard holders intact (if applicable)
       required: false
     - id: 10
+      name: deficiencies_found
+      label: Deficiencies and Corrective Actions
+      hint: Describe any damage, leaks, or defects found and the action required.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: remarks
-      label: Remarks
-      hint: null
-      type: note
+      label: Additional Remarks
+      hint: Any other observations, photo references, or attachments noted separately.
+      type: text
       options: []
       required: false

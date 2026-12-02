@@ -1,58 +1,25 @@
-# Volunteer_Credential_Upload_Form - Help Guide
+# Volunteer Credential Upload Form - Help Guide
+
 ## Purpose
-## How To Complete This Form
-## Field-by-Field Explanation
+This form collects proof of qualifications from volunteers before they begin serving, such as background checks, CPR and First Aid certifications, or professional licenses. The volunteer coordinator uses the responses to verify that every volunteer's paperwork is current and matches the requirements of their role. It also captures contact details so the coordinator can follow up if a document is missing or expired.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form fields carefully and make sure you have all the required information and attachments ready.
-2. Select the relevant option for "Volunteer_Credential_Upload_Form_1" (Yes/No) to indicate whether you are uploading credentials for a new or existing volunteer.
-3. Enter the necessary text or upload file for each of the remaining form fields, as required.
+1. Enter your full name and email, plus a phone number and organization if applicable.
+2. Select the credential types you are uploading.
+3. Enter the issue and expiration dates of your credential, if it has them.
+4. Provide the file name or upload link for your credential document.
+5. Add any notes about additional credentials, then submit.
 
 ## Field-by-Field Explanation
-* **Volunteer_Credential_Upload_Form_1** (`Volunteer_Credential_Upload_Form_1`, `select_one`, **required**):
-	+ This field is used to indicate whether you are uploading credentials for a new or existing volunteer. Select 'Yes' to indicate a new volunteer, or 'No' to indicate an existing volunteer.
-* **Volunteer_Credential_Upload_Form_2** (`Volunteer_Credential_Upload_Form_2`, `text`, **required**):
-	+ This field is used to enter the name or identifier of the volunteer, as required for verification purposes.
-* **Volunteer_Credential_Upload_Form_3** (`Volunteer_Credential_Upload_Form_3`, `date`, **required**):
-	+ This field is used to enter the date of the volunteer work or event, as required for record-keeping purposes.
-* **Volunteer_Credential_Upload_Form_4** (`Volunteer_Credential_Upload_Form_4`, `time`, **required**):
-	+ This field is used to enter the time of the volunteer work or event, as required for record-keeping purposes.
-* **Volunteer_Credential_Upload_Form_5** (`Volunteer_Credential_Upload_Form_5`, `email`, **required**):
-	+ This field is used to enter the email address of the volunteer, as required for communication purposes.
-* **Volunteer_Credential_Upload_Form_6** (`Volunteer_Credential_Upload_Form_6`, `text`, **required**):
-	+ This field is used to enter any additional comments or notes about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_7** (`Volunteer_Credential_Upload_Form_7`, `note`, **required**):
-	+ This field is used to enter any notes or comments about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_8** (`Volunteer_Credential_Upload_Form_8`, `number`, **required**):
-	+ This field is used to enter a numerical value or quantity related to the volunteer work or event, as required.
-* **Volunteer_Credential_Upload_Form_9** (`Volunteer_Credential_Upload_Form_9`, `number`, **required**):
-	+ This field is used to enter another numerical value or quantity related to the volunteer work or event, as required.
-* **Volunteer_Credential_Upload_Form_10** (`Volunteer_Credential_Upload_Form_10`, `text`, **required**):
-	+ This field is used to enter any additional information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_11** (`Volunteer_Credential_Upload_Form_11`, `text`, **required**):
-	+ This field is used to enter more information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_12** (`Volunteer_Credential_Upload_Form_12`, `text`, **required**):
-	+ This field is used to enter even more information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_13** (`Volunteer_Credential_Upload_Form_13`, `text`, **required**):
-	+ This field is used to enter even more information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_14** (`Volunteer_Credential_Upload_Form_14`, `text`, **required**):
-	+ This field is used to enter even more information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_15** (`Volunteer_Credential_Upload_Form_15`, `text`, **required**):
-	+ This field is used to enter even more information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_16** (`Volunteer_Credential_Upload_Form_16`, `text`, **required**):
-	+ This field is used to enter even more information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_17** (`Volunteer_Credential_Upload_Form_17`, `text`, **required**):
-	+ This field is used to enter even more information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_18** (`Volunteer_Credential_Upload_Form_18`, `text`, **required**):
-	+ This field is used to enter even more information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_19** (`Volunteer_Credential_Upload_Form_19`, `text`, **required**):
-	+ This field is used to enter even more information or details about the volunteer, as required.
-* **Volunteer_Credential_Upload_Form_20** (`Volunteer_Credential_Upload_Form_20`, `text`, **required**):
-	+ This field is used to enter even more information or details about the volunteer, as required.
+* **Volunteer Full Name**: The name that appears on your credential documents, so they can be matched to you.
+* **Email Address**: Where we will send a confirmation and any requests for a re-upload.
+* **Phone Number**: Optional, for quick follow-up about your documents.
+* **Organization or Program**: The group you are volunteering with, if your credential needs to be matched to a specific program.
+* **Credential Type**: All credential types you are submitting. Select every one that applies.
+* **Credential Issue Date**: When the credential was issued, if shown on the document.
+* **Credential Expiration Date**: When the credential expires. Expired credentials may be rejected until renewed.
+* **Upload a Copy of Your Credential**: The file name or link to your credential document in PDF, JPG, or PNG format.
+* **Additional Credential Notes**: Anything else the reviewer should know about your documents.
 
-## Tips
-* Make sure to fill in all required fields to ensure accurate and complete information.
-* Upload all necessary attachments or files to support your volunteer credentials.
-* Double-check your entries for accuracy and completeness before submitting the form.
+## Before Publishing
+Volunteer credentials often contain sensitive personal information such as license numbers, addresses, and health or background-check results. Before publishing, confirm that uploaded documents are stored securely, accessible only to authorized coordinators, and deleted or archived according to your data protection policy. Only request the credential types actually required for the volunteer role, and tell volunteers in advance what file formats and maximum file size are accepted. Expiration dates should be checked before each volunteer assignment rather than treated as a one-time verification.

@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: upspring_resource_collaborative_order_form
+    title: Upspring Resource Collaborative Order Form
     pages:
     - id: 1
       name: family_members
-      label: family_members
-      hint: null
+      label: Who lives in your household?
+      hint: Briefly describe each member, for example "two adults and one child (age 7)". This helps us match items like bedding and kitchen sets to your family.
       type: text
       options: []
       required: false
     - id: 2
       name: family_type
-      label: family_type
-      hint: null
+      label: Which best describes your household?
+      hint: Choose the closest fit so we can prepare appropriate items.
       type: select_one
       options:
       - Foster
@@ -21,102 +21,109 @@ inputSchema:
       - Family with minor children
       - Family with adult children
       - Family with adult and minor children
+      - Prefer not to say
       required: false
     - id: 3
       name: family_status
-      label: family_status
-      hint: null
-      type: select_multiple
+      label: What is your current housing situation?
+      hint: Shared only with the program team to prioritize requests. Choose "Prefer not to say" if you'd rather not answer.
+      type: select_one
       options:
-      - Homeless
+      - Housed
       - At risk of homelessness
-      - Homeless and at risk
-      - Not homeless
+      - Experiencing homelessness
+      - Temporary housing or shelter
       - In crisis
+      - Prefer not to say
       required: false
     - id: 4
       name: household_income
-      label: household_income
-      hint: null
-      type: number
-      options: []
+      label: Monthly household income range
+      hint: Used only to prioritize limited inventory. Ranges keep things private - choose "Prefer not to say" if you'd rather skip this.
+      type: select_one
+      options:
+      - Under $1,500
+      - $1,500 - $3,000
+      - $3,000 - $5,000
+      - Over $5,000
+      - Prefer not to say
       required: false
     - id: 5
       name: household_size
-      label: household_size
-      hint: null
+      label: How many people live in your household?
+      hint: Include yourself. We use this to size orders correctly.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: requested_items
-      label: requested_items
-      hint: null
+      label: What items does your household need most?
+      hint: Be as specific as you can - sizes, quantities, and any must-haves - so we can fulfill your order accurately.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: item_type
-      label: item_type
-      hint: null
+      label: What types of items are you requesting?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Bedding (Beds, Mattress, Box Springs)
-      - Kitchen items (Dishes, Pots and Pans, Utensils)
-      - Kitchen items
+      - Bedding (beds, mattresses, box springs)
+      - Kitchen items (dishes, pots and pans, utensils)
       - Linens
-      - Small appliances (Toaster, Hair Dryer, ect)
+      - Small appliances (toaster, hair dryer, etc.)
+      - Furniture
       - Other
-      required: false
+      required: true
     - id: 8
       name: item_condition
-      label: item_condition
-      hint: null
+      label: What condition of items can your household accept?
+      hint: Many donated items are pre-owned. Tell us what works for you so we don't offer anything unsuitable.
       type: select_one
       options:
-      - New
-      - Used
-      - Gently used
+      - New only
+      - Gently used is fine
+      - Any condition that is safe and clean
       - Other
-      required: false
+      required: true
     - id: 9
       name: pickup_location
-      label: pickup_location
-      hint: null
+      label: Which pickup location works best for you?
+      hint: If you chose Delivery below, just pick "No preference".
       type: select_one
       options:
-      - 1 - Eastside
-      - 2 - Northside
-      - 3 - Westside
-      - 4 - Other
+      - Eastside
+      - Northside
+      - Westside
+      - No preference
       required: false
     - id: 10
       name: pickup_method
-      label: pickup_method
-      hint: null
+      label: How would you like to receive your items?
+      hint: Delivery is available within our service area; otherwise choose Pickup.
       type: select_one
       options:
       - Delivery
       - Pickup
-      required: false
+      required: true
     - id: 11
       name: contact_name
-      label: contact_name
-      hint: null
+      label: Name of the person receiving the order
+      hint: The adult who will accept the delivery or pick up the items.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: contact_number
-      label: contact_number
-      hint: null
+      label: Phone number of the person receiving the order
+      hint: We use this to coordinate delivery times or pickup handoff.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Email address (optional)
+      hint: We'll send your order confirmation here if you provide one.
       type: email
       options: []
       required: false

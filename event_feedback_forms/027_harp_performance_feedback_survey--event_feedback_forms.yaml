@@ -12,113 +12,137 @@
 inputSchema:
   type: object
   properties:
-    title: harp_performance_feedback_survey
+    title: Harp Performance Feedback Survey
     pages:
     - id: 1
       name: harp_performance
-      label: Harp Performance
-      hint: null
+      label: Your Overall Impression
+      hint: In a sentence or two, what did you think of the harp performance overall?
       type: text
       options: []
       required: false
     - id: 2
       name: music_style
-      label: Music Style
-      hint: null
-      type: select_one
+      label: Music Styles Performed
+      hint: Select every style of music you heard during the performance.
+      type: select_multiple
       options:
-      - Harp Folk
-      - Harp Baroque
-      - Harp Pop
+      - Folk And Traditional
+      - Baroque And Classical
+      - Pop And Film Music
+      - Celtic And Irish
+      - Original Or Improvised Works
+      - Other
       required: false
     - id: 3
       name: performance_level
-      label: Performance Level
-      hint: null
-      type: select_multiple
+      label: Technical Skill Rating
+      hint: How would you rate the harpist's technical skill and accuracy?
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Excellent
+      - Very Good
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 4
       name: harp_tune
-      label: Harp Tune
-      hint: null
+      label: Favorite Piece Performed
+      hint: If one particular tune or piece stood out to you, name it here.
       type: text
       options: []
       required: false
     - id: 5
       name: event_details
-      label: Event Details
-      hint: null
+      label: Event Name Or Venue
+      hint: Which event or venue are you reviewing? For example, a spring recital or hotel lobby concert.
       type: text
       options: []
       required: false
     - id: 6
       name: music_performance
-      label: Music Performance
-      hint: null
+      label: Overall Performance Rating
+      hint: Considering everything you heard, how would you rate the performance?
       type: select_one
       options:
-      - Good
-      - Very Good
       - Excellent
-      required: false
+      - Very Good
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 7
       name: event_clarity
-      label: Event Clarity
-      hint: null
+      label: What Was Well Organized
+      hint: Select all parts of the event that ran smoothly.
       type: select_multiple
       options:
-      - Clarity
-      - Clarity 1
-      - Clarity 2
+      - Seating And Sightlines
+      - Sound Quality
+      - Program And Set List Information
+      - Pacing And Timing
+      - Introductions And Announcements
+      - None Of The Above
       required: false
     - id: 8
       name: harp_player
-      label: Harp Player
-      hint: null
+      label: Comments About The Performer
+      hint: Anything you would like the harpist to know, such as highlights, song requests, or encouragement.
       type: text
       options: []
       required: false
     - id: 9
       name: overall_satisfaction
       label: Overall Satisfaction
-      hint: null
+      hint: All things considered, how satisfied were you with the event?
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
     - id: 10
       name: event_atmosphere
-      label: Event Atmosphere
-      hint: null
+      label: Describe The Atmosphere
+      hint: Select all the words that describe the mood of the event.
       type: select_multiple
       options:
-      - Atmosphere
-      - Atmosphere 1
-      - Atmosphere 2
+      - Warm And Intimate
+      - Energetic And Lively
+      - Formal And Elegant
+      - Relaxed And Casual
+      - Noisy Or Distracting
       required: false
     - id: 11
       name: communication
-      label: Communication
-      hint: null
+      label: Would You Attend A Future Performance
+      hint: Based on this experience, would you come to another event by these organizers?
       type: select_one
       options:
-      - Good
-      - Very Good
-      - Excellent
+      - Definitely
+      - Probably
+      - Not Sure
+      - Probably Not
+      - Definitely Not
       required: false
     - id: 12
       name: harp_tune_quality
-      label: Harp Tune Quality
-      hint: null
+      label: Sound Quality At The Venue
+      hint: How well could you hear the harp from where you were seated?
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: false
+    - id: 13
+      name: follow_up_email
+      label: Email For Follow-Up
+      hint: Optional. Leave an email address only if you are happy for the organizers to contact you about your feedback.
+      type: email
+      options: []
       required: false

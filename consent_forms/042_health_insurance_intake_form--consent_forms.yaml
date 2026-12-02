@@ -5,92 +5,92 @@ inputSchema:
     pages:
     - id: 1
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Your full legal name as it appears on your identification.
       type: text
       options: []
       required: true
     - id: 2
       name: address
       label: Address
-      hint: null
+      hint: Your current home or mailing address.
       type: text
       options: []
       required: false
     - id: 3
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: The primary phone number where you can be reached.
       type: text
       options: []
       required: true
     - id: 4
-      name: name
-      label: Name
-      hint: null
+      name: relationship
+      label: Relationship to Patient
+      hint: If you are completing this for someone else, note your relationship, such as parent or guardian.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: insurance_provider
+      label: Insurance Provider
+      hint: The name of your health insurance carrier.
       type: text
       options: []
       required: true
     - id: 6
-      name: relationship
-      label: Relationship
-      hint: null
+      name: member_id
+      label: Insurance Member ID
+      hint: The member or subscriber ID shown on your insurance card.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
       name: medical_condition
-      label: Medical Condition
-      hint: null
+      label: Medical Conditions
+      hint: Current or ongoing medical conditions, illnesses, or disabilities.
       type: text
       options: []
       required: true
     - id: 8
       name: allergies
       label: Allergies
-      hint: null
+      hint: Any allergies or sensitivities you have.
       type: text
       options: []
       required: false
     - id: 9
       name: medications
-      label: Medications
-      hint: null
+      label: Current Medications
+      hint: Medications you currently take, including dosage and frequency.
       type: text
       options: []
       required: false
     - id: 10
       name: surgery_history
       label: Surgery History
-      hint: null
+      hint: Any surgeries or major medical procedures you have had.
       type: text
       options: []
       required: true
     - id: 11
       name: hospitalizations
       label: Hospitalizations
-      hint: null
+      hint: Any prior hospital stays or extended care admissions.
       type: text
       options: []
       required: true
     - id: 12
       name: medical_tests
       label: Medical Tests
-      hint: null
+      hint: Significant medical tests or procedures you have undergone.
       type: text
       options: []
       required: true
     - id: 13
       name: signature
-      label: signature
-      hint: null
+      label: Signature
+      hint: Sign to confirm the information provided is complete and accurate.
       type: text
       options: []
       required: true

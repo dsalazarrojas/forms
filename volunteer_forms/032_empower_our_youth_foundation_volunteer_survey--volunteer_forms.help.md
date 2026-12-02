@@ -1,96 +1,33 @@
-# empower-our-youth-foundation-volunteer-survey - Help Guide
+# Empower Our Youth Foundation Volunteer Survey - Help Guide
 ## Purpose
-This form is a volunteer survey designed to gather information from volunteers of the Empower Our Youth Foundation. The survey aims to understand volunteers' experiences, challenges, and suggestions for improvement.
+This survey gathers feedback from volunteers of the Empower Our Youth Foundation, the people who support our events, mentoring, tutoring, and fundraising. Volunteers fill it out so the foundation can understand what is working well and where to improve. It collects the volunteer's role and experience length, their ratings of the experience and staff support, the challenges they faced, and any suggestions for improvement.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Review each section to determine which questions are relevant to your experiences as a volunteer.
-2. For multiple-choice questions, select the answer that best reflects your opinion or experience.
-3. For open-ended text fields, provide a clear and concise answer that describes your thoughts and feelings.
-4. Navigate through the form using the provided links or buttons.
+- Fill out all required fields, denoted by an asterisk (\*).
+- Rate questions honestly based on your own experience as a volunteer.
+- For multi-select questions, choose all options that apply to you.
 
 ## Field-by-Field Explanation
-### Page 1: Volunteer Forms
-* **Volunteer Forms** (`volunteer_forms`, `select_multiple`, required: false): This question allows you to indicate if you have access to volunteer forms. Please select "Yes" if you have access to volunteer forms.
-* **Yes/No** (, `select_one`, required: false): 
-
-### Page 2: Youth Forms
-* **Youth Forms** (`youth_forms`, `select_multiple`, required: false): This question asks about your access to youth forms. Please select "Yes" if you have access to youth forms.
-
-### Page 3: Community Forms
-* **Community Forms** (`community_forms`, `text`, required: false): This field allows you to provide more information about the community forms, if necessary.
-
-### Page 4: Nonprofit oraganizations
-* **Nonprofit oraganizations** (`nonprofit_oraganizations`, `select_one`, required: false): This question asks about your affiliation with nonprofit organizations. Please select "Yes" if you are affiliated with a nonprofit organization.
-
-### Page 5: Forms
-* **Forms** (`forms`, `note`, required: false): This is an open-ended text field for providing any additional information about forms.
-
-### Page 6: Volunteer Forms
-* **Volunteer Forms** (`volunteer_forms`, `select_multiple`, required: false): This question asks about your access to volunteer forms. Please select "Yes" if you have access to volunteer forms.
-
-### Page 7: Survey Question 1
-* **Survey Question 1** (`survey_question_1`, `select_one`, required: false): This question asks about your experience with Survey Question 1. Please select "Yes" if you have experience with it.
-
-### Page 8: Survey Question 2
-* **Survey Question 2** (`survey_question_2`, `select_one`, required: false): This question asks about your experience with Survey Question 2. Please select "Yes" if you have experience with it.
-
-### Page 9: Survey Question 3
-* **Survey Question 3** (`survey_question_3`, `select_one`, required: false): This question asks about your experience with Survey Question 3. Please select "Yes" if you have experience with it.
-
-### Page 10: Survey Question 4
-* **Survey Question 4** (`survey_question_4`, `select_one`, required: false): This question asks about your experience with Survey Question 4. Please select "Yes" if you have experience with it.
-
-### Page 11: Survey Question 5
-* **Survey Question 5** (`survey_question_5`, `select_one`, required: false): This question asks about your experience with Survey Question 5. Please select "Yes" if you have experience with it.
-
-### Page 12: Survey Question 6
-* **Survey Question 6** (`survey_question_6`, `select_one`, required: false): This question asks about your experience with Survey Question 6. Please select "Yes" if you have experience with it.
-
-### Page 13: Survey Question 7
-* **Survey Question 7** (`survey_question_7`, `select_one`, required: false): This question asks about your experience with Survey Question 7. Please select "Yes" if you have experience with it.
-
-### Page 14: Survey Question 8
-* **Survey Question 8** (`survey_question_8`, `select_one`, required: false): This question asks about your experience with Survey Question 8. Please select "Yes" if you have experience with it.
-
-### Page 15: Survey Question 9
-* **Survey Question 9** (`survey_question_9`, `select_one`, required: false): This question asks about your experience with Survey Question 9. Please select "Yes" if you have experience with it.
-
-### Page 16: Survey Question 10
-* **Survey Question 10** (`survey_question_10`, `select_one`, required: false): This question asks about your experience with Survey Question 10. Please select "Yes" if you have experience with it.
-
-### Page 17: Survey Question 11
-* **Survey Question 11** (`survey_question_11`, `select_one`, required: false): This question asks about your experience with Survey Question 11. Please select "Yes" if you have experience with it.
-
-### Page 18: Survey Question 12
-* **Survey Question 12** (`survey_question_12`, `select_one`, required: false): This question asks about your experience with Survey Question 12. Please select "Yes" if you have experience with it.
-
-### Page 19: Survey Question 13
-* **Survey Question 13** (`survey_question_13`, `select_one`, required: false): This question asks about your experience with Survey Question 13. Please select "Yes" if you have experience with it.
-
-### Page 20: Survey Question 14
-* **Survey Question 14** (`survey_question_14`, `select_one`, required: false): This question asks about your experience with Survey Question 14. Please select "Yes" if you have experience with it.
-
-### Page 21: Survey Question 15
-* **Survey Question 15** (`survey_question_15`, `select_one`, required: false): This question asks about your experience with Survey Question 15. Please select "Yes" if you have experience with it.
-
-### Page 22: Survey Question 16
-* **Survey Question 16** (`survey_question_16`, `select_one`, required: false): This question asks about your experience with Survey Question 16. Please select "Yes" if you have experience with it.
-
-### Page 23: Survey Question 17
-* **Survey Question 17** (`survey_question_17`, `select_one`, required: false): This question asks about your experience with Survey Question 17. Please select "Yes" if you have experience with it.
-
-### Page 24: Survey Question 18
-* **Survey Question 18** (`survey_question_18`, `select_one`, required: false): This question asks about your experience with Survey Question 18. Please select "Yes" if you have experience with it.
-
-### Page 25: Survey Question 19
-* **Survey Question 19** (`survey_question_19`, `select_one`, required: false): This question asks about your experience with Survey Question 19. Please select "Yes" if you have experience with it.
-
-### Page 26: Survey Question 20
-* **Survey Question 20** (`survey_question_20`, `select_one`, required: false): This question asks about your experience with Survey Question 20. Please select "Yes" if you have experience with it.
+* **Full Name (Optional)**: Enter your name if you would like us to know who completed the survey. Leave it blank to stay anonymous.
+* **Volunteer Role**: Select the role that best describes how you volunteer, such as Event Volunteer, Mentor or Tutor, Administrative Support, or Fundraising.
+* **Length of Volunteering**: Select how long you have volunteered with the foundation, from under 6 months to more than 2 years.
+* **Overall Volunteer Experience**: Rate your overall experience from "Very Satisfied" to "Very Dissatisfied."
+* **Roles and Tasks Were Clear**: Select how much you agree that your role and tasks were clearly explained.
+* **Staff and Coordinator Support**: Rate the support you received from staff and coordinators.
+* **Contribution Made a Difference**: Select how much you agree that your contribution made a difference to the foundation.
+* **Challenges Faced**: Select all challenges you have faced, such as scheduling conflicts, unclear instructions, or not enough support.
+* **Training and Resources**: Select all training or resources that would help you most, such as mentor training, fundraising skills, or safeguarding and first aid.
+* **Likelihood to Recommend**: Select how likely you are to recommend volunteering with us to a friend.
+* **Suggestions for Improvement**: Share any suggestions for improving the volunteer experience. Optional.
+* **Email Address (Optional)**: Leave your email if you would like a member of the team to follow up with you.
 
 ## Tips
-* Please answer each question honestly and to the best of your ability.
-* If you have any difficulty navigating or understanding a question, feel free to ask for clarification.
-* The survey is designed to be completed at your own pace, and you can save your progress and come back later if needed.
+- Answer based on your own experience; every response helps the foundation improve.
+- You can complete the survey anonymously if you prefer.
+- Feel free to be specific in the Suggestions for Improvement field; concrete examples are the most helpful.
+
+## Before Publishing
+- Make clear whether the survey is anonymous. If you keep the name and email fields optional, tell volunteers they can skip them, and follow through by not linking responses to names.
+- If volunteers work with youth, the foundation's safeguarding policies still apply to how survey comments are handled, especially any that mention incidents or concerns. Route those through your usual safeguarding process.
+- Summarise the results before acting on them so improvements are based on actual responses, and share a short summary with volunteers to show their feedback was used.
+- Check that the privacy notice explains how survey responses are stored, who can access them, and how long they are kept.

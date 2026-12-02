@@ -1,190 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: creative_software_training_survey
+    title: Creative Software Training Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: participant_name
+      label: Participant Name
+      hint: Your name, if you would like to be identified in the feedback.
+      type: text
       options: []
       required: false
     - id: 2
-      name: overall_impact
-      label: Overall Impact
-      hint: null
-      type: number
+      name: email
+      label: Email
+      hint: Your email address if the trainer may follow up with you about your feedback.
+      type: email
       options: []
       required: false
     - id: 3
-      name: prophet
-      label: Prophet
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: course_topic
+      label: Course or Software Trained On
+      hint: The name of the creative software or course topic you trained on.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: training_level
-      label: Training Level
-      hint: null
-      type: select_multiple
-      options:
-      - Basic
-      - Intermediate
-      - Advanced
-      - Expert
+      name: training_date
+      label: Training Date
+      hint: The date you attended the training session, if you remember it.
+      type: date
+      options: []
       required: false
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: trainer
+      label: Trainer
+      hint: The name of your trainer, if you remember it.
+      type: text
       options: []
       required: false
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: rating
-      label: Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: training_satisfaction
-      label: Training Satisfaction
-      hint: null
+      name: training_format
+      label: Training Format
+      hint: Choose how the training was delivered.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - In-person
+      - Online live
+      - Self-paced online
       required: false
+    - id: 7
+      name: prior_experience
+      label: Experience Before Training
+      hint: Choose your level of experience with the software before the training.
+      type: select_one
+      options:
+      - None
+      - Basic
+      - Intermediate
+      - Advanced
+      required: false
+    - id: 8
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate your overall training experience, with 1 being poor and 5 being excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very good
+      - 5 - Excellent
+      required: true
+    - id: 9
+      name: content_relevance
+      label: Content Relevance
+      hint: Rate how relevant the training content was to your work, with 1 being poor and 5 being excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very good
+      - 5 - Excellent
+      required: true
+    - id: 10
+      name: instructor_effectiveness
+      label: Instructor Effectiveness
+      hint: Rate how effectively the instructor delivered the material, with 1 being poor and 5 being excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very good
+      - 5 - Excellent
+      required: true
+    - id: 11
+      name: pace_of_training
+      label: Pace of Training
+      hint: Choose how you felt about the speed of the training.
+      type: select_one
+      options:
+      - Too slow
+      - About right
+      - Too fast
+      required: true
     - id: 12
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
+      name: most_useful
+      label: Most Useful Part
+      hint: Tell us which part of the training you found most useful.
+      type: note
       options: []
       required: false
     - id: 13
-      name: suggestion
-      label: Suggestion
-      hint: null
-      type: text
+      name: what_to_improve
+      label: What to Improve
+      hint: Tell us what could have been better about the training.
+      type: note
       options: []
       required: false
     - id: 14
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: would_recommend
+      label: Would You Recommend
+      hint: Choose whether you would recommend this training to others.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 15
-      name: session_length
-      label: Session Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: topic
-      label: Topic
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: session_date
-      label: Session Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: session_time
-      label: Session Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: session_location
-      label: Session Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: trainer
-      label: Trainer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: co_trainer
-      label: Co-Trainer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: session_co_trainer
-      label: Session Co-Trainer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: session_topic
-      label: Session Topic
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: session_topic
-      label: Session Topic
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like the training team to know.
+      type: note
       options: []
       required: false

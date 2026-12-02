@@ -4,192 +4,119 @@ inputSchema:
     title: Shareholder Rights Knowledge Quiz
     pages:
     - id: 1
-      name: shareholder_rights_knowledge
-      label: shareholder_rights_knowledge
-      hint: null
+      name: participant_name
+      label: Your Name
+      hint: Optional. Add your name if this quiz is part of a class or training record.
       type: text
       options: []
       required: false
     - id: 2
-      name: shareholder_responsibilities
-      label: shareholder_responsibilities
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q1_ownership
+      label: What does owning a share of stock represent?
+      hint: Think about the relationship between a shareholder and the company.
+      type: select_one
+      options:
+      - Ownership in a company
+      - A loan to a company
+      - A guarantee of future profits
+      - A government tax credit
+      required: true
     - id: 3
-      name: investor_rights
-      label: investor_rights
-      hint: null
+      name: q2_voting
+      label: In most companies, what does owning common stock typically give you?
+      hint: Consider the rights attached to common shares.
       type: select_one
       options:
-      - Shareholder
-      - Investor
-      - Neither
-      required: false
+      - The right to vote on certain corporate matters
+      - A guaranteed seat on the board
+      - The right to set every employee's salary
+      - A fixed dividend every quarter
+      required: true
     - id: 4
-      name: corporate_team
-      label: corporate_team
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q3_dividend
+      label: What is a dividend?
+      hint: Dividends relate to how a company distributes its earnings.
+      type: select_one
+      options:
+      - A distribution of part of a company's earnings to shareholders
+      - A fee shareholders pay to place a trade
+      - A tax refund from the government
+      - A loan a shareholder makes to the company
+      required: true
     - id: 5
-      name: students_rights
-      label: students_rights
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q4_annual_meeting
+      label: Where do shareholders of most public companies typically vote on key issues?
+      hint: This happens on a recurring, official occasion.
+      type: select_one
+      options:
+      - At the annual shareholder meeting
+      - Every day through the stock exchange
+      - Only after paying an extra fee
+      - Never, voting is not part of owning stock
+      required: true
     - id: 6
-      name: online_responses
-      label: online_responses
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: q5_proxy
+      label: What is proxy voting?
+      hint: Many shareholders cannot attend meetings in person.
+      type: select_one
+      options:
+      - Voting by giving your authority to another person to vote for you
+      - Voting in person only, with no exceptions
+      - A type of cash dividend paid early
+      - Voting on behalf of the government
+      required: true
     - id: 7
-      name: time_responses
-      label: time_responses
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: q6_reports
+      label: Which of the following is typically a right of public company shareholders?
+      hint: Shareholders are usually entitled to certain information about the company.
+      type: select_one
+      options:
+      - Access to periodic financial reports
+      - Access to other shareholders' personal tax returns
+      - The right to audit the company's books at will
+      - A guaranteed annual return on investment
+      required: true
     - id: 8
-      name: responses_trackable
-      label: responses_trackable
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q7_board
+      label: Shareholder voting is commonly used to do which of the following?
+      hint: Consider who represents shareholders in running the company.
+      type: select_one
+      options:
+      - Elect the board of directors
+      - Set individual employee wages
+      - Approve every product a company launches
+      - Determine the daily stock price
+      required: true
     - id: 9
-      name: quiz_type
-      label: quiz_type
-      hint: null
+      name: q8_common_vs_preferred
+      label: How do common and preferred shareholders generally differ?
+      hint: Compare claims on dividends and assets against voting rights.
       type: select_one
       options:
-      - Multiple Choice
-      - Short Answer
-      - Essay
-      required: false
+      - Preferred shareholders usually rank higher on dividends and assets, while common shareholders typically hold voting rights
+      - They are completely identical in every way
+      - Preferred shareholders always control the board of directors
+      - Common shareholders have no rights at all
+      required: true
     - id: 10
-      name: investor_type
-      label: investor_type
-      hint: null
+      name: q9_transfer
+      label: Which of the following can a shareholder generally do with their shares?
+      hint: Think about how liquid stock ownership usually is.
       type: select_one
       options:
-      - Public
-      - Private
-      - Both
-      required: false
+      - Sell or transfer them
+      - Force the company to repurchase them on demand
+      - Use them to vote in any national election
+      - None of the above
+      required: true
     - id: 11
-      name: corporate_employees
-      label: corporate_employees
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: students_employees
-      label: students_employees
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: responses_submitted
-      label: responses_submitted
-      hint: null
-      type: select_multiple
+      name: q10_not_right
+      label: Which of the following is typically NOT a shareholder right?
+      hint: Some expectations are common but not actually guaranteed by share ownership.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: responses_time
-      label: responses_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: responses_trackable
-      label: responses_trackable
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: responses_submitted_by
-      label: responses_submitted_by
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submitted_at
-      label: submitted_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: completed_at
-      label: completed_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: responses_count
-      label: responses_count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: responses
-      label: responses
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: corporate_teams
-      label: corporate_teams
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: investor_teams
-      label: investor_teams
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: students
-      label: students
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: quiz_type
-      label: quiz_type
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Guaranteed dividends every year
+      - Voting on major corporate decisions
+      - Receiving a share of remaining assets if the company liquidates
+      - Access to annual financial reports
+      required: true

@@ -1,88 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: ppe_and_tools_inventory_form
+    title: PPE and Tools Inventory Form
     pages:
     - id: 1
-      name: form_details
-      label: form_details
-      hint: null
-      type: text
+      name: intro_note
+      label: PPE and Tools Inventory Record
+      hint: Use one submission per item type or storage location. Count what is physically present during the inventory check.
+      type: note
       options: []
       required: false
     - id: 2
-      name: ppe_category
-      label: ppe_category
-      hint: null
+      name: inventory_date
+      label: Inventory Date
+      hint: Select the date you performed the inventory count.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: location
+      label: Storage Location
+      hint: Choose where the items are stored. Select the closest location or choose Other and specify in notes.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: tool_name
-      label: tool_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Main Warehouse
+      - Workshop
+      - Field Site Store
+      - Office Storage
+      - Vehicle or Mobile Kit
+      - Other
+      required: true
     - id: 4
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: ppe_category
+      label: Category
+      hint: Select whether this entry is personal protective equipment or a tool.
+      type: select_one
+      options:
+      - Personal Protective Equipment (PPE)
+      - Hand Tool
+      - Power Tool
+      - Measuring or Testing Tool
+      - Consumable or Accessory
+      required: true
     - id: 5
-      name: description
-      label: description
-      hint: null
+      name: tool_name
+      label: Item Name
+      hint: Enter the common name of the item, for example Safety Glasses, Nitrile Gloves, Cordless Drill.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: serial_number
-      label: serial_number
-      hint: null
+      name: description
+      label: Description or Model
+      hint: Add model, size, or distinguishing details so similar items can be told apart.
       type: text
       options: []
       required: false
     - id: 7
-      name: manufacturer
-      label: manufacturer
-      hint: null
+      name: serial_number
+      label: Serial or Lot Number
+      hint: Enter the serial, lot, or batch number if marked on the item. Leave blank if not applicable.
       type: text
       options: []
       required: false
     - id: 8
-      name: location
-      label: location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: manufacturer
+      label: Manufacturer or Brand
+      hint: Enter the brand or manufacturer name as shown on the item or packaging.
+      type: text
+      options: []
       required: false
     - id: 9
+      name: quantity
+      label: Quantity on Hand
+      hint: Enter the count of usable items found. Do not include damaged or expired items — note those separately.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: condition_status
+      label: Condition
+      hint: Select the overall condition of the items in this entry.
+      type: select_one
+      options:
+      - Serviceable — Ready for Use
+      - Needs Inspection
+      - Damaged — Remove from Service
+      - Expired — Replace
+      required: true
+    - id: 11
+      name: assigned_tool
+      label: Assigned To
+      hint: Enter the person, crew, or department the items are assigned to. Leave blank for unassigned stock.
+      type: text
+      options: []
+      required: false
+    - id: 12
       name: asset_value
-      label: asset_value
-      hint: null
+      label: Unit Value (Optional)
+      hint: Enter the approximate value per item in your local currency for inventory valuation. Leave blank if not tracked.
       type: number
       options: []
       required: false
-    - id: 10
-      name: assigned_tool
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
+    - id: 13
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Notes
+      hint: Add anything relevant such as reorder needs, expiry dates, or storage concerns.
+      type: text
       options: []
       required: false

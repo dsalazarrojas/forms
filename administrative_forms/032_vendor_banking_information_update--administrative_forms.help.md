@@ -1,36 +1,11 @@
-# vendor_banking_information_update - Help Guide
 ## Purpose
-The vendor_banking_information_update form is used for updating vendor banking information.
 
-## How To Complete This Form
-1. Fill out all the required fields with accurate and up-to-date information.
-2. Review your answers carefully before submitting.
-3. Double-check for any errors or typos.
-4. Make sure to update all necessary fields to ensure that the information is correct.
+The Vendor Banking Information Update Form lets vendors submit changes to the bank account their payments are sent to. It is filled out by a vendor's authorized accounts contact, or by an accounts payable staff member on their behalf. The form collects the vendor's name, the new bank and account details, and a repeated entry of the account number so the accounts payable team can update payment records without typos.
 
-## Field-by-Field Explanation
-* **Vendor Name** (`vendor_name`, text, optional): This field is for the vendor's name.
-* **Banking Institution** (`banking_institution`, text, optional): This field is for the banking institution's name.
-* **Branch** (`branch`, text, optional): This field is for the branch's name.
-* **Account Number** (`account_number`, text, optional): This field is for the account number.
-* **Account Type** (`account_type`, text, optional): This field is for the account type.
-* **Routing Number** (`routing_number`, text, optional): This field is for the routing number.
-* **Bank Name** (`bank_name`, text, optional): This field is for the bank's name.
-* **Address** (`address`, text, optional): This field is for the bank's address.
-* **City** (`city`, text, optional): This field is for the city's name.
-* **State** (`state`, text, optional): This field is for the state's name.
-* **Zip** (`zip`, text, optional): This field is for the zip code.
-* **Email** (`email`, text, optional): This field is for the bank's email.
-* **Phone** (`phone`, text, optional): This field is for the bank's phone number.
-* **Fax** (`fax`, text, optional): This field is for the bank's fax number.
-* **Note** (`note`, text, optional): This field is for any additional comments or notes.
-* **Bank Account Type** (`bank_account_type`, text, optional): This field is for the type of bank account.
-* **Bank Account Number** (`bank_account_number`, text, optional): This field is for the bank account number.
-* **Bank Routing Number** (`bank_routing_number`, text, optional): This field is for the bank's routing number.
-* **Bank Branch** (`bank_branch`, text, optional): This field is for the bank branch.
-* **Bank Name** (`bank_name`, text, optional): This field is for the bank's name.
-* **Bank ABA** (`bank_aba`, text, optional): This field is for the bank's ABA number.
-* **Bank Account Status** (`bank_acount_status`, text, optional): This field is for the bank account status.
-* **Bank ABA Status** (`bank_aba_status`, text, optional): This field is for the bank's ABA status.
-* **Bank Routing Status** (`bank_routing_status`, text, optional): This field is for the bank's routing status.
-* **Bank Account Verification** (`bank_acount_verification`, text, optional): This field is for verifying the bank account.
+## Before publishing
+
+- This form collects sensitive financial information, including bank account and routing numbers. Serve the page over HTTPS, restrict response access to the accounts payable team, and require two-factor authentication on the account that stores submissions.
+- Treat every submitted change as a potential fraud target: before updating payment details, verify the request through a second channel, such as a call to the phone number already on file for the vendor.
+- Make clear to vendors that submitting the form is a request to update records, not proof the account is verified. Add a note that payments may be held until a test deposit or other verification is completed.
+- Keep the authorization response on file for audit purposes, and define how long the banking data is retained and when it is deleted.
+- Confirm with your finance team whether a signed authorization is also required before you rely on this form alone for a payment-details change.

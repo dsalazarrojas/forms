@@ -1,180 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: jet_lag_sleep_assessment
+    title: Jet Lag Sleep Assessment
     pages:
     - id: 1
-      name: day_1_hours
-      label: Day 1 Hours
-      hint: null
-      type: number
+      name: traveler_name
+      label: Your Name
+      hint: Enter your name so the results can be matched to you.
+      type: text
       options: []
       required: true
     - id: 2
-      name: day_2_hours
-      label: Day 2 Hours
-      hint: null
-      type: number
+      name: travel_date
+      label: Date of Travel
+      hint: Enter the date you crossed time zones (arrival date at destination).
+      type: date
       options: []
       required: true
     - id: 3
-      name: day_3_hours
-      label: Day 3 Hours
-      hint: null
-      type: number
-      options: []
+      name: direction_of_travel
+      label: Direction of Travel
+      hint: Choose whether you flew eastward or westward, or select round trip if both.
+      type: select_one
+      options:
+      - Eastward
+      - Westward
+      - Round trip
       required: true
     - id: 4
-      name: day_4_hours
-      label: Day 4 Hours
-      hint: null
+      name: time_zones_crossed
+      label: Number of Time Zones Crossed
+      hint: Enter the approximate number of time zones crossed on this trip.
       type: number
       options: []
       required: true
     - id: 5
-      name: day_5_hours
-      label: Day 5 Hours
-      hint: null
-      type: number
+      name: departure_time_home
+      label: Usual Bedtime at Home
+      hint: Enter your normal bedtime in your home time zone, for example 11:00 PM.
+      type: time
       options: []
-      required: true
+      required: false
     - id: 6
-      name: day_6_hours
-      label: Day 6 Hours
-      hint: null
+      name: sleep_hours_before_travel
+      label: Hours Slept the Night Before Travel
+      hint: Enter how many hours you slept the night before you traveled.
       type: number
       options: []
-      required: true
+      required: false
     - id: 7
-      name: day_7_hours
-      label: Day 7 Hours
-      hint: null
+      name: sleep_hours_night_1
+      label: Hours Slept — Night 1 After Arrival
+      hint: Enter the number of hours you slept on the first night after arriving.
       type: number
       options: []
       required: true
     - id: 8
-      name: day_8_hours
-      label: Day 8 Hours
-      hint: null
+      name: sleep_hours_night_2
+      label: Hours Slept — Night 2 After Arrival
+      hint: Enter the number of hours you slept on the second night.
       type: number
       options: []
       required: true
     - id: 9
-      name: day_9_hours
-      label: Day 9 Hours
-      hint: null
+      name: sleep_hours_night_3
+      label: Hours Slept — Night 3 After Arrival
+      hint: Enter the number of hours you slept on the third night.
       type: number
       options: []
-      required: true
+      required: false
     - id: 10
-      name: day_10_hours
-      label: Day 10 Hours
-      hint: null
-      type: number
-      options: []
+      name: daytime_sleepiness
+      label: Daytime Sleepiness Since Arrival
+      hint: Choose the level that best describes how sleepy you feel during the day.
+      type: select_one
+      options:
+      - None — alert as usual
+      - Mild — slightly tired but functioning well
+      - Moderate — noticeably tired, naps help
+      - Severe — very sleepy, hard to stay awake
       required: true
     - id: 11
-      name: day_11_hours
-      label: Day 11 Hours
-      hint: null
-      type: number
-      options: []
+      name: difficulty_falling_asleep
+      label: Difficulty Falling or Staying Asleep
+      hint: Select how much trouble you have had falling asleep or staying asleep since arrival.
+      type: select_one
+      options:
+      - No difficulty
+      - Mild difficulty
+      - Moderate difficulty
+      - Severe difficulty
       required: true
     - id: 12
-      name: day_12_hours
-      label: Day 12 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
+      name: other_symptoms
+      label: Other Symptoms You Have Noticed
+      hint: Select any symptoms you have experienced since travel. Choose all that apply.
+      type: select_multiple
+      options:
+      - None
+      - Headache
+      - Difficulty concentrating
+      - Irritability or mood change
+      - Stomach upset or appetite change
+      - Fatigue beyond sleepiness
+      required: false
     - id: 13
-      name: day_13_hours
-      label: Day 13 Hours
-      hint: null
-      type: number
+      name: caffeine_or_sleep_aid_use
+      label: Caffeine, Alcohol, or Sleep Aid Use
+      hint: Briefly describe any caffeine, alcohol, melatonin, or sleep aids used around this trip.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 14
-      name: day_14_hours
-      label: Day 14 Hours
-      hint: null
-      type: number
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else about your sleep or travel that may be relevant.
+      type: text
       options: []
-      required: true
-    - id: 15
-      name: day_15_hours
-      label: Day 15 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 16
-      name: day_16_hours
-      label: Day 16 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: day_17_hours
-      label: Day 17 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: day_18_hours
-      label: Day 18 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: day_19_hours
-      label: Day 19 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: day_20_hours
-      label: Day 20 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: day_21_hours
-      label: Day 21 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: day_22_hours
-      label: Day 22 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: day_23_hours
-      label: Day 23 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: day_24_hours
-      label: Day 24 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: day_25_hours
-      label: Day 25 Hours
-      hint: null
-      type: number
-      options: []
-      required: true
+      required: false

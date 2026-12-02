@@ -1,68 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: maternity_photoshoot_consultation_form
+    title: Maternity Photoshoot Consultation Form
     pages:
     - id: 1
-      name: photographer_details
-      label: Photographer Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as you would like it to appear on your booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_preferences
-      label: Client Preferences
-      hint: null
-      type: text
+      name: contact_info
+      label: Email Address
+      hint: We will send your consultation confirmation and package details to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: session_details
-      label: Session Details
-      hint: null
+      name: photographer_details
+      label: Preferred Photographer or Studio
+      hint: Name of the photographer or studio you would like to consult with, if you already have one in mind.
       type: text
       options: []
       required: false
     - id: 4
       name: photo_style
       label: Photo Style
-      hint: null
+      hint: Tell us which style you are drawn to, such as natural light, studio, lifestyle, or fine art.
       type: text
       options: []
       required: false
     - id: 5
-      name: session_date
-      label: Session Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: session_time
-      label: Session Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: session_length
-      label: Session Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: location
-      label: Location
-      hint: null
+      name: client_preferences
+      label: Your Vision and Preferences
+      hint: Describe the look and feel you want, including poses, outfits, props, and anyone else who will be photographed.
       type: text
       options: []
       required: false
+    - id: 6
+      name: session_details
+      label: Special Requests and Comfort Notes
+      hint: Share anything that helps us plan around you, such as mobility needs, modesty preferences, or breaks you would like built in.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: session_date
+      label: Preferred Session Date
+      hint: Pick the date you would like. Most maternity sessions photograph best between weeks 28 and 34.
+      type: date
+      options: []
+      required: false
+    - id: 8
+      name: session_time
+      label: Preferred Start Time
+      hint: Choose a start time. Late afternoon offers the softest light for outdoor sessions.
+      type: time
+      options: []
+      required: false
     - id: 9
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: session_length
+      label: Session Length in Hours
+      hint: Estimate how long you want the session to run. Most maternity sessions last one to two hours.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: location
+      label: Preferred Location
+      hint: Tell us where you would like to shoot, such as a studio, your home, or an outdoor spot you love.
       type: text
       options: []
       required: false

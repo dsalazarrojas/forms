@@ -1,35 +1,38 @@
-# medical_assistant_application_form - Help Guide
+# Medical Assistant Application Form - Help Guide
+
 ## Purpose
-The medical assistant application form is used to gather necessary information about your medical background and qualifications. This information will be used for administrative purposes to ensure the highest quality of service.
+
+This form is the first step in applying for a medical assistant position with our organization. It is filled out by job applicants to provide their contact details, experience, certifications, and education. The hiring team uses the responses to screen candidates and decide who will be invited to the next stage of the hiring process.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Fill out all required fields with your accurate and true information.
-2. Select the correct options for each field, especially for fields with multiple options.
-3. Double-check your inputs before submitting the form.
+
+1. Enter your first and last name, a valid email address, and a phone number where you can be reached.
+2. Optionally enter the exact position you are applying for.
+3. Select your years of relevant experience, your current certifications, and your highest education level.
+4. Select any additional languages you speak, and optionally list your most recent employer and a summary of your work history.
+5. Enter your earliest possible start date and, if you wish, tell us why you are interested in the position.
+6. Add any final comments, then submit the form.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, `text`, required): This is the first name of the person filling out the form.
-* **Last Name** (`last_name`, `text`, required): This is the last name of the person filling out the form.
-* **Email** (`email`, `email`, required): This is the email address of the person filling out the form.
-* **Phone** (`phone`, `text`, required): This is the phone number of the person filling out the form.
-* **Medical Assistant Application Form - Experience** (`medical_assistant_application_form_experience`, `text`, optional): This field is for you to describe your experience as a medical assistant.
-* **Medical School Attended** (`medical_school_attended`, `text`, optional): This field is for you to describe the medical school you attended.
-* **Medical Assistant Application Form - Education** (`medical_assistant_application_form_education`, `text`, optional): This field is for you to describe your education level, such as associate or bachelor's degree.
-* **Medical License Issued** (`medical_license_issued`, `date`, optional): This field is for you to enter the date of when your medical license was issued.
-* **Medical License Issued Date** (`medical_license_issued_date`, `date`, optional): This field is for you to enter the date your medical license was issued.
-* **Medical Language Proficiency** (`medical_language_proficiency`, `select_multiple`, optional): This field is for you to select the languages you are proficient in, such as English or Spanish.
-* **Medical Certifications** (`medical_certifications`, `select_multiple`, optional): This field is for you to select the certifications you have earned, such as BLS or ACLS.
-* **Medical Specialties** (`medical_specialties`, `select_multiple`, optional): This field is for you to select the medical specialties you have expertise in, such as general medicine or surgery.
-* **Medical Experience** (`medical_experience`, `select_multiple`, optional): This field is for you to select your level of experience, such as less than 1 year or 3-5 years.
-* **Medical Languages Spoken** (`medical_languages_spoken`, `select_multiple`, required): This field is for you to select the languages you can speak, such as English or Spanish.
-* **Medical Worked At** (`medical_worked_at`, `select_multiple`, required): This field is for you to select if you have worked as a medical assistant, and where you worked.
-* **Medical Certifications Earned** (`medical_certifications_earned`, `select_multiple`, required): This field is for you to select if you have earned any medical certifications.
-* **Medical Specialties Certified** (`medical_specialties_certified`, `select_multiple`, required): This field is for you to select if you are certified in any medical specialties.
-* **Medical Certifications Date** (`medical_certifications_date`, `date`, optional): This field is for you to enter the date you earned your medical certifications.
-* **Medical School Attended** (`medical_school_attended`, `text`, optional): This field is for you to enter the name of the medical school you attended.
-* **Medical Degree** (`medical_degree`, `text`, optional): This field is for you to enter your medical degree.
-* **Medical School Graduation Date** (`medical_school_graduation_date`, `date`, optional): This field is for you to enter the date you graduated from medical school.
-* **Medical License** (`medical_license`, `text`, optional): This field is for you to enter your medical license number.
-* **Medical License Number** (`medical_license_number`, `text`, optional): This field is for you to enter your medical license number.
-* **Medical Assistant Application Form - Education Level** (`medical_assistant_application_form_education_level`, `select_one`, required): This field is for you to select your education level, such as associate or bachelor's degree.
+
+- **First Name** / **Last Name** (text, required): Your name as it appears on official documents.
+- **Email Address** (email, required): Where the hiring team will send updates about your application.
+- **Phone Number** (text, required): A number where you can be reached during the hiring process.
+- **Position Applied For** (text, optional): The exact title of the position you are applying for, if it differs from the one that brought you here.
+- **Years of Experience** (select_one, required): Your relevant medical assistant experience, from less than a year to more than five years.
+- **Certifications** (select_multiple, required): The certifications you currently hold. Select all that apply, or "None yet" if you are not yet certified.
+- **Education Level** (select_one, required): The highest level of education you have completed.
+- **Languages Spoken** (select_multiple, optional): Additional languages you speak besides English. Select all that apply.
+- **Most Recent Employer** (text, optional): Your most recent employer, if any.
+- **Work History Summary** (text, optional): A summary of relevant clinical, administrative, or customer-facing experience.
+- **Desired Start Date** (date, optional): The earliest date you could start work.
+- **Why Do You Want to Work Here?** (text, optional): A short statement of your interest in the position and organization.
+- **Additional Comments** (text, optional): Anything else the hiring team should consider.
+
+## Before Publishing
+
+- Submitting this form is the first step of the hiring process only — it does not guarantee an interview or an offer of employment.
+- Education, certifications, and any claimed licenses will be verified before an offer is made; submitting inaccurate information may result in disqualification.
+- This form collects personal information such as name, contact details, and work history. Confirm that your privacy notice covers how applicant data is stored, who can see it, and how long it is retained.
+- Do not request protected health information, Social Security numbers, or payment details on this form — those are collected later through your official onboarding process, never on an application.
+- Any specific certification or licensure requirements for the role should be stated clearly in the job posting rather than implied by this form.

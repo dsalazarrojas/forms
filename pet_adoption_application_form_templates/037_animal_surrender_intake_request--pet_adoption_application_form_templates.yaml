@@ -34,28 +34,28 @@ inputSchema:
     - id: 5
       name: owner_city
       label: City
-      hint: null
+      hint: Your city
       type: text
       options: []
       required: true
     - id: 6
       name: owner_state
       label: State or Province
-      hint: null
+      hint: Your state or province
       type: text
       options: []
       required: true
     - id: 7
       name: owner_zip
       label: ZIP or Postal Code
-      hint: null
+      hint: Your ZIP or postal code
       type: text
       options: []
       required: true
     - id: 8
       name: request_date
       label: Request Date
-      hint: null
+      hint: The date you are submitting this request
       type: date
       options: []
       required: true
@@ -76,7 +76,7 @@ inputSchema:
     - id: 11
       name: animal_species
       label: Species
-      hint: null
+      hint: What kind of animal are you surrendering
       type: select_one
       options:
       - Dog
@@ -105,7 +105,7 @@ inputSchema:
     - id: 14
       name: animal_sex
       label: Sex
-      hint: null
+      hint: Whether the animal is male or female
       type: select_one
       options:
       - Male
@@ -128,12 +128,12 @@ inputSchema:
     - id: 17
       name: microchip_status
       label: Microchip Status
-      hint: null
+      hint: Does the animal have a microchip
       type: select_one
       options:
       - Yes - Have Number
       - Yes - Unknown Number
-      - 'False'
+      - No - No Microchip
       - Unknown
       required: true
     - id: 18
@@ -146,7 +146,7 @@ inputSchema:
     - id: 19
       name: spay_neuter_status
       label: Spay or Neuter Status
-      hint: null
+      hint: Has the animal been spayed or neutered
       type: select_one
       options:
       - Yes - Altered
@@ -157,7 +157,7 @@ inputSchema:
     - id: 20
       name: vaccination_status
       label: Vaccination Status
-      hint: null
+      hint: Is the animal's vaccination record current
       type: select_one
       options:
       - Current - Up to Date
@@ -168,7 +168,7 @@ inputSchema:
     - id: 21
       name: health_status
       label: Current Health Status
-      hint: null
+      hint: How would you describe the animal's health right now
       type: select_one
       options:
       - Healthy
@@ -194,33 +194,33 @@ inputSchema:
     - id: 24
       name: good_with_children
       label: Good with Children
-      hint: null
+      hint: Is the animal good with children
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unknown
       - Not Applicable
       required: true
     - id: 25
       name: good_with_dogs
       label: Good with Dogs
-      hint: null
+      hint: Is the animal good with other dogs
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unknown
       - Not Applicable
       required: true
     - id: 26
       name: good_with_cats
       label: Good with Cats
-      hint: null
+      hint: Is the animal good with cats
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unknown
       - Not Applicable
       required: true
@@ -262,21 +262,21 @@ inputSchema:
     - id: 32
       name: medical_records
       label: Do You Have Medical Records
-      hint: null
+      hint: Do you have medical records you can share
       type: select_one
       options:
       - Yes - Will Provide
-      - 'False'
+      - No - No Records
       - Some Records
       required: true
     - id: 33
       name: photos_available
       label: Do You Have Photos to Share
-      hint: null
+      hint: Do you have photos you can share with us
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 34
       name: urgency_level

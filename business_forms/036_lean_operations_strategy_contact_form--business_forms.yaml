@@ -1,73 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: lean_operations_strategy_contact_form
+    title: Lean Operations Strategy Consultation Request
     pages:
     - id: 1
-      name: form_submission
-      label: Form Submission
-      hint: null
+      name: contact_name
+      label: Your Name
+      hint: Full name for our follow-up
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Work Email
+      hint: We will reply here, e.g. name@company.com
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional — for a quicker scheduling call
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: company_name
       label: Company Name
-      hint: null
+      hint: Organization you represent
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: company_url
+      label: Company Website
+      hint: Optional — helps us understand your industry before we respond
       type: text
       options: []
       required: false
     - id: 6
-      name: company_url
-      label: Company URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: inquiry_type
-      label: Inquiry Type
-      hint: null
+      label: How Can We Help?
+      hint: Choose the engagement that best matches your need
       type: select_one
       options:
-      - Consult
-      - Process Improvement
-      - Strategy Support
+      - Lean Assessment
+      - Process Improvement Project
+      - Strategy and Coaching Support
+      - Training Request
+      - Other
+      required: true
+    - id: 7
+      name: focus_area
+      label: Focus Area
+      hint: Where do you want lean principles applied?
+      type: select_one
+      options:
+      - Manufacturing and Production
+      - Supply Chain and Logistics
+      - Office and Administrative Processes
+      - Service Delivery
+      - Not Sure — Need Guidance
       required: false
     - id: 8
       name: request_details
-      label: Request Details
-      hint: null
+      label: Describe Your Situation
+      hint: 2–4 sentences about the process, pain point, or goal
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: timeline
+      label: Desired Timeline
+      hint: When would you like to start or have this completed?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - As Soon as Possible
+      - Within 1–3 Months
+      - Within 6 Months
+      - Exploring Options
       required: false

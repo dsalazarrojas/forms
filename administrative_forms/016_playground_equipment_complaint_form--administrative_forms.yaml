@@ -1,89 +1,88 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: playground_equipment_complaint_form
+    title: Playground Equipment Safety Complaint Form
     pages:
     - id: 1
-      name: form_header
-      label: Form
-      hint: null
-      type: note
+      name: reporter_name
+      label: Your Name
+      hint: Full name for follow-up — or write Anonymous if you prefer not to be contacted
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: user_info
-      label: User Information
-      hint: null
+      name: reporter_contact
+      label: Contact Email or Phone
+      hint: How we can reach you about this complaint — leave blank if anonymous
       type: text
       options: []
       required: false
     - id: 3
-      name: equipment_problem
-      label: Problem with Equipment
-      hint: null
+      name: playground_location
+      label: Playground Location
+      hint: Park name and address or nearest intersection
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: problem_description
-      label: Description of Problem
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: report_date
-      label: Report Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: equipment_location
-      label: Equipment Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: equipment_type
       label: Equipment Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: equipment_condition
-      label: Equipment Condition
-      hint: null
+      hint: Which equipment is affected
       type: select_one
       options:
-      - Broken
-      - Damaged
-      - Intact
-      required: false
+      - Swing set
+      - Slide
+      - Climbing structure
+      - Seesaw or spring rider
+      - Monkey bars
+      - Other — describe in the details field
+      required: true
+    - id: 5
+      name: problem_description
+      label: Description of the Problem
+      hint: What is wrong, when you noticed it, and any hazard it creates
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: equipment_condition
+      label: Current Condition
+      hint: Best description of the equipment right now
+      type: select_one
+      options:
+      - Broken — unsafe to use
+      - Damaged — usable but needs repair
+      - Wear and tear — early signs of deterioration
+      - Other
+      required: true
+    - id: 7
+      name: hazard_level
+      label: How Urgent Is This?
+      hint: Helps maintenance prioritize — choose the closest match
+      type: select_one
+      options:
+      - Immediate danger — someone could be injured right now
+      - Needs repair soon — could become dangerous
+      - Minor — cosmetic or low risk
+      required: true
+    - id: 8
+      name: report_date
+      label: Date You Observed the Issue
+      hint: When you saw the problem
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: photos
-      label: Attach Photos
-      hint: null
+      name: photo_reference
+      label: Photo Reference
+      hint: If you have photos, describe them here and upload via the channel staff directs you to
       type: text
       options: []
       required: false
     - id: 10
-      name: submit
-      label: Submit
-      hint: null
+      name: additional_details
+      label: Additional Details
+      hint: Anything else that would help maintenance locate and fix the issue
       type: text
       options: []
       required: false

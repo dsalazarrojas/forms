@@ -1,34 +1,32 @@
 # Equipment Vibration Detector Order Form - Help Guide
 ## Purpose
-This form is intended for customers to order the equipment vibration detector product or inquire about its availability.
-## How To Complete This Form
-1. **Equipment Vibration Detector Form** (`equipment_vibration_detector_form`): Enter a brief description of what you are looking for or inquiring about.
-2. **Product Type** (`product_type`): Choose whether or not you are ordering a product (`Yes`/`No`).
-3. **Model Number** (`model_number`): Enter the model number of the product you are inquiring about.
-4. **Serial Number** (`serial_number`): Enter the serial number of the product.
-5. **Description** (`description`): Enter a detailed description of the product.
-6. **Order Date** (`order_date`): If you are ordering, please select the date you want the order to be processed by.
-7. **Quantity Ordered** (`quantity_ordered`): If you are ordering, enter the number of units you want to order.
-8. **Shipping Address** (`shipping_address`): Enter your shipping address.
-9. **Email Address** (`email_address`): Enter your email address.
-10. **Phone Number** (`phone_number`): Enter your phone number.
-11. **Customer Comments** (`customer_comments`): Enter any additional comments about your order.
-12. **Sales Person** (`sales_person`): Enter the sales person's name who handled your order.
-13. **Department** (`department`): Enter the department you are inquiring or ordering from.
-14. **Order Status** (`order_status`): Choose the status of the order (`Active`/`Inactive`).
-15. **Order Notes** (`order_notes`): Enter any further comments or notes about the order.
-16. **Shipping Method** (`shipping_method`): Choose whether or not you want to ship the product (`Yes`/`No`).
-17. **Equipment Type** (`equipment_type`): Enter the type of equipment you are inquiring or ordering.
-18. **Customer Name** (`customer_name`): Enter your name.
-19. **Contact Number** (`contact_number`): Enter your contact number.
-20. **Contact Email** (`contact_email`): Enter your contact email.
-21. **Order Notes** (`order_notes`): Enter any further comments or notes about the order.
-22. **Customer Comments** (`customer_comments`): Enter additional comments from the customer.
-23. **Delivery Date** (`delivery_date`): Enter the date you want the order to be delivered by.
-24. **Shipping City** (`shipping_city`): Enter the city where you want the product shipped to.
-25. **Equipment Specifications** (`equipment_specifications`): Enter detailed specifications about the equipment being ordered.
+Customers use this form to order an equipment vibration detector from the sales team or to inquire about one. It collects the customer's contact details, the product type and model they want, the quantity, and where the order should be shipped. The sales team uses the responses to prepare the order, confirm availability and pricing, and arrange delivery.
 
-## Tips
-- Please fill in all required fields to ensure accurate order processing.
-- Enter all fields clearly and accurately to avoid errors.
-- If you are unsure about any field, do not hesitate to contact the sales person or department for assistance.
+## How To Complete This Form
+Fill in your name, email, and phone number first so we can confirm the order. Select the product type and enter the exact model number and quantity you need. Provide the shipping address and city, then add any specifications or comments that will help us match the right product. Submit once you have reviewed your details.
+
+## Field-by-Field Explanation
+* **Customer Name**: Enter your full name or the name of your company.
+* **Email Address**: Enter the email where we should send order confirmation and updates.
+* **Phone Number**: Enter a phone number where we can reach you about the order.
+* **Product Type**: Select the type of vibration detector you want: Portable, Fixed, Wireless, or Replacement Parts.
+* **Model Number**: Enter the model number of the detector you want to order.
+* **Quantity**: Enter the number of units you want to order.
+* **Serial Number**: Enter the serial number if this order is for a specific existing unit, such as a replacement.
+* **Order Details**: Describe anything else we should know about what you need.
+* **Equipment Specifications**: Provide any specifications the detector must meet, such as measurement range or sensor type.
+* **Shipping Address**: Enter the full street address where the order should be delivered.
+* **Shipping City**: Enter the city, state, and ZIP or postal code for delivery.
+* **Shipping Method**: Select Standard, Express, or Store Pickup.
+* **Requested Delivery Date**: Select a requested delivery date, if you have a deadline.
+* **Order Comments**: Add any special instructions or comments about the order.
+
+## Before Publishing
+- Confirm the product type options and model list match what is actually available to sell, so the form does not accept orders for products you do not carry.
+- Decide which sales team member or mailbox receives each submission and how orders are confirmed before the form goes live.
+- Note that the form captures personal contact and delivery information; handle those responses in line with your privacy policy and tell customers how the information is used.
+
+# Tips
+* Double-check the model number and quantity before submitting; the form does not calculate pricing automatically.
+* Provide your exact shipping address and ZIP or postal code to avoid delivery delays.
+* Use the specifications field to describe any special requirements, such as mounting type or measurement range.

@@ -5,118 +5,123 @@ inputSchema:
     pages:
     - id: 1
       name: first_name
-      label: First Name
-      hint: null
+      label: Student First Name
+      hint: Enter the student's first name as it appears on their birth certificate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last Name
-      hint: null
+      label: Student Last Name
+      hint: Enter the student's last name as it appears on their birth certificate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Parent or Guardian Email
+      hint: We'll send the enrollment confirmation and class reminders to this email address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Best phone number to reach the parent or guardian during class hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: birthdate
-      label: Birthdate
-      hint: null
+      label: Student Date of Birth
+      hint: Used to verify age and place your student in the right class level.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: class_times
-      label: Class Times
-      hint: null
+      label: Preferred Class Day
+      hint: Choose the day of the week that works best for your family's schedule.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+      required: true
     - id: 7
       name: student_level
       label: Student Level
-      hint: null
+      hint: Pick the level that matches your student's current dance experience.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 8
+      name: classes
+      label: Classes Interested In
+      hint: Select all dance styles your student would like to try.
       type: select_multiple
       options:
-      - High
-      - Low
-      required: false
-    - id: 8
+      - Ballet
+      - Jazz
+      - Tap
+      - Hip-Hop
+      - Contemporary
+      - Lyrical
+      required: true
+    - id: 9
       name: registered_by
       label: Registered By
-      hint: null
+      hint: Who is completing this registration — a parent, the student, or studio staff?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: registered_on
-      label: Registered On
-      hint: null
-      type: date
-      options: []
+      - Parent or Guardian
+      - Student (18 or Older)
+      - Studio Staff
       required: false
     - id: 10
-      name: class_level
-      label: Class Level
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 11
-      name: classes
-      label: Classes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: payment_date
-      label: Payment Date
-      hint: null
+      name: registered_on
+      label: Registration Date
+      hint: Date the enrollment was completed. Studio staff can fill this in if it is not today.
       type: date
       options: []
       required: false
-    - id: 14
+    - id: 11
+      name: payment_method
+      label: Payment Method
+      hint: How will you pay the registration fee?
+      type: select_one
+      options:
+      - Credit Card
+      - Debit Card
+      - Bank Transfer
+      - Cash
+      - Check
+      required: false
+    - id: 12
+      name: payment_date
+      label: Payment Date
+      hint: Date the registration fee was paid.
+      type: date
+      options: []
+      required: false
+    - id: 13
       name: payment_amount
       label: Payment Amount
-      hint: null
+      hint: Registration fee amount in U.S. dollars, for example 150.00.
       type: number
       options: []
       required: false
-    - id: 15
+    - id: 14
       name: notes
       label: Notes
-      hint: null
+      hint: Add any details that help the studio serve your student, such as allergies or scheduling conflicts.
       type: note
       options: []
       required: false

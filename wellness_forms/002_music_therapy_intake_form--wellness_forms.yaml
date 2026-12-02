@@ -1,180 +1,152 @@
 inputSchema:
   type: object
   properties:
-    title: music_therapy_intake_form
+    title: Music Therapy Intake Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: client_name
+      label: Client's Full Name
+      hint: Enter the full name of the person beginning music therapy.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: client_dob
+      label: Client's Date of Birth
+      hint: Select the client's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: caregiver_name
+      label: Parent, Guardian, or Caregiver
+      hint: If the client is a child or requires assistance, enter the name of the adult completing this form on their behalf.
       type: text
       options: []
       required: false
     - id: 4
-      name: medication
-      label: Medication
-      hint: null
-      type: text
+      name: client_email
+      label: Client or Caregiver Email
+      hint: Enter an email address for scheduling and session updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: diagnosis
-      label: Diagnosis
-      hint: null
+      name: client_phone
+      label: Client or Caregiver Phone
+      hint: Enter a phone number where the client or caregiver can be reached.
       type: text
       options: []
       required: false
     - id: 6
-      name: allergies
-      label: Allergies
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the full name of the person to contact in an emergency during a session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: vital_signs
-      label: Vital Signs
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Select how the emergency contact is related to the client.
+      type: select_one
+      options:
+      - Parent/Guardian
+      - Spouse or Partner
+      - Sibling
+      - Adult child
+      - Friend
+      - Caregiver
+      - Other
+      required: true
     - id: 8
-      name: medication_allergies
-      label: Medication Allergies
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter a phone number where the emergency contact can be reached during a session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: relevant_health_information
+      label: Relevant Health Information
+      hint: Share any diagnosis or health condition that may affect sessions. Only include what you are comfortable sharing with the therapist.
       type: text
       options: []
       required: false
     - id: 10
-      name: music_therapy_goals
-      label: Music Therapy Goals
-      hint: null
+      name: medications
+      label: Current Medications
+      hint: List any current medications that may be relevant. This helps the therapist understand the client's overall care picture.
       type: text
       options: []
       required: false
     - id: 11
-      name: music_therapy_plan
-      label: Music Therapy Plan
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: Note any allergies that the therapist or venue should be aware of.
       type: text
       options: []
       required: false
     - id: 12
-      name: music_therapy_progress
-      label: Music Therapy Progress
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: access_support
+      label: Access or Mobility Support
+      hint: Select any support the client needs during sessions, such as help with mobility, hearing, or vision.
+      type: select_one
+      options:
+      - No support needed
+      - Mobility support
+      - Hearing support
+      - Visual support
+      - Other
+      required: true
     - id: 13
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: music_preferences
+      label: Music Preferences
+      hint: What kinds of music, artists, or sounds does the client enjoy? This helps shape the sessions.
       type: text
       options: []
       required: false
     - id: 14
-      name: contact_relationship
-      label: Contact Relationship
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: music_background
+      label: Music Experience
+      hint: Has the client had musical training or previous music therapy?
+      type: select_one
+      options:
+      - No prior experience
+      - Informal music background
+      - Formal music training
+      - Previous music therapy
+      required: true
     - id: 15
-      name: family_history
-      label: Family History
-      hint: null
+      name: therapy_goals
+      label: Music Therapy Goals
+      hint: What would the client or their family like music therapy to help with, for example communication, relaxation, movement, or mood?
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: patient_goals
-      label: Patient Goals
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: session_frequency
+      label: Desired Session Frequency
+      hint: How often would you like music therapy sessions to take place?
+      type: select_one
+      options:
+      - Once a week
+      - Twice a week
+      - Every other week
+      - Once a month
+      - Not sure yet
+      required: true
     - id: 17
-      name: patient_status
-      label: Patient Status
-      hint: null
-      type: text
+      name: consent_note
+      label: About Music Therapy
+      hint: Music therapy is delivered by a qualified music therapist. It complements medical care but does not replace a medical diagnosis or treatment. Your information is kept confidential and shared only as needed for your care.
+      type: note
       options: []
       required: false
     - id: 18
-      name: music_therapy_outcome
-      label: Music Therapy Outcome
-      hint: null
+      name: additional_info
+      label: Additional Information
+      hint: Add anything else you want the therapist to know before the first session.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: music_therapy_outcome_notes
-      label: Music Therapy Outcome Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_condition
-      label: Medical Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: music_therapy_frequency
-      label: Music Therapy Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: music_therapy_duration
-      label: Music Therapy Duration
-      hint: null
-      type: number
       options: []
       required: false

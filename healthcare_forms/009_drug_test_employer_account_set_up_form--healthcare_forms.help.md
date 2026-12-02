@@ -1,87 +1,36 @@
-# drug_test_employer_account_set_up_form - Help Guide
+# Drug Test Employer Account Setup Form - Help Guide
 ## Purpose
-The "drug_test_employer_account_set_up_form" is used to set up and configure drug testing accounts for employers. This form captures essential information to create a tailored testing protocol that suits the employer's needs.
+Employers setting up a workplace drug testing account use this form to provide their company and contact details and choose their testing preferences. It collects the employer and primary contact information, the test type and frequency, the start date, and the account type. The testing provider uses these details to create the account and begin scheduling tests.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Select the type of test that is required by your company (urine, saliva, or blood).
-2.  Choose the testing frequency (monthly, quarterly, biannually, or annually).
-3.  Provide the start date when you would like to begin taking this test.
-4.  Enter your contact information, including name, phone number, and email.
-5.  Enter your employer's contact information, including name, address, phone number, and email.
-6.  Optionally, add any notes or comments about your account.
-7.  Select the type of account (individual, group, or both).
-8.  Enter a password for your account.
-9.  Confirm your password.
-10.  Accept or reject the terms and conditions of the testing protocol.
-11.  Confirm your acceptance of the terms and conditions.
+1. Enter the employer's name, address, phone, and email.
+2. Enter the primary contact's name, phone, and email.
+3. Select the test type and how often testing will occur, then enter the start date.
+4. Choose the account type and enter an existing account number if you have one.
+5. Set a password for the account, add any comments, and confirm that you accept the terms and conditions.
 
 ## Field-by-Field Explanation
+* **Employer Name** (`employer_name`, text, required): Enter your company's legal name.
+* **Employer Address** (`employer_address`, text, required): Enter your company's street address.
+* **Employer Phone** (`employer_phone`, text, required): Enter your company's phone number.
+* **Employer Email** (`employer_email`, email, required): Enter the email address that should be used for this account.
+* **Primary Contact Name** (`contact_name`, text, required): Enter the name of the person who will manage this account.
+* **Primary Contact Phone** (`contact_phone`, text, required): Enter the primary contact's phone number.
+* **Primary Contact Email** (`contact_email`, email, required): Enter the primary contact's email address.
+* **Test Type** (`test_type`, select one, required): Select the type of drug test your organization uses.
+* **Testing Frequency** (`test_frequency`, select one, required): Select how often testing will occur.
+* **Testing Start Date** (`test_start_date`, date, required): Enter the date you want testing to begin.
+* **Account Type** (`account_type`, select one, required): Select whether this account covers an individual, a group, or both.
+* **Account Number** (`account_number`, text, optional): Enter your existing account number if you have one.
+* **Create a Password** (`password`, text, optional): Choose a strong password for the account. Do not reuse a password you use elsewhere.
+* **Confirm Password** (`confirm_password`, text, optional): Re-enter the password to confirm it.
+* **Additional Comments** (`comments`, text, optional): Add any notes or special instructions for setting up the account.
+* **Do You Accept the Terms and Conditions?** (`accept_terms`, select one, required): Select whether you accept the service terms and conditions.
 
-*   **account_setup**: This field allows you to provide a brief description or title for your account.
-    *   Type: `text`
-    *   Required: `false`
-*   **test_frequency**: Select the frequency at which you would like to take the drug tests.
-    *   Type: `number`
-    *   Required: `false`
-*   **test_type**: Choose the type of test that is required by your company.
-    *   Type: `select_one`
-    *   Options: `urine`, `saliva`, `blood`
-*   **test_frequency_hint**: This field provides a hint about the test frequency options.
-    *   Type: `select_multiple`
-    *   Options: `monthly`, `quarterly`, `biannually`, `annually`
-*   **test_start_date**: Select the date when you would like to begin taking this test.
-    *   Type: `date`
-    *   Required: `false`
-*   **contact_name**: Enter your name for contact purposes.
-    *   Type: `text`
-    *   Required: `false`
-*   **contact_phone**: Enter your phone number for contact purposes.
-    *   Type: `text`
-    *   Required: `false`
-*   **contact_email**: Enter your email address for contact purposes.
-    *   Type: `email`
-    *   Required: `false`
-*   **employer_name**: Enter your company's name.
-    *   Type: `text`
-    *   Required: `false`
-*   **employer_address**: Enter your company's address.
-    *   Type: `text`
-    *   Required: `false`
-*   **employer_phone**: Enter your company's phone number.
-    *   Type: `text`
-    *   Required: `false`
-*   **employer_email**: Enter your company's email address.
-    *   Type: `email`
-    *   Required: `false`
-*   **note**: Provide any additional comments or notes about your account.
-    *   Type: `note`
-    *   Required: `false`
-*   **note_hint**: This field provides a hint about the purpose of this field.
-    *   Type: `text`
-    *   Required: `false`
-*   **account_type**: Select the type of account (individual, group, or both).
-    *   Type: `select_one`
-    *   Options: `individual`, `group`, `both`
-*   **account_number**: Enter a unique account number for your company.
-    *   Type: `text`
-    *   Required: `false`
-*   **password**: Enter a password for your account.
-    *   Type: `text`
-    *   Required: `false`
-*   **confirm_password**: Confirm your password.
-    *   Type: `text`
-    *   Required: `false`
-*   **terms**: Accept or reject the terms and conditions of the testing protocol.
-    *   Type: `select_multiple`
-    *   Options: `accepted`, `rejected`
-*   **agree**: Accept or reject the agreement terms.
-    *   Type: `select_multiple`
-    *   Options: `accepted`, `rejected`
-*   **confirm_agree**: Confirm your acceptance of the agreement terms.
-    *   Type: `select_multiple`
-    *   Options: `accepted`, `rejected`
-*   **confirm_terms**: Confirm your acceptance of the terms and conditions.
-    *   Type: `select_multiple`
-    *   Options: `accepted`, `rejected`
+## Tips
+* Use the employer's legal name and a business email that is monitored, since account notices will be sent there.
+* Confirm the test type and frequency with the person who authorizes your program before submitting.
+* Use a unique, strong password for the account and never reuse a password from another service.
+
+## Before publishing
+Workplace drug testing is regulated, so this template must be reviewed by legal counsel before use to ensure it fits your program and complies with the laws and regulations that apply to your location and industry. Do not collect passwords or other credentials through a plain web form; if you keep these fields, the form and its storage must be secured accordingly and the data handled confidentially. Testing results and related employee data are sensitive, so document who can access submissions and how long they are retained. This form is a template and does not by itself make any testing program compliant.

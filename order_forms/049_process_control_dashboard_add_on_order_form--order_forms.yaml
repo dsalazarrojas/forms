@@ -1,186 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: process_control_dashboard_add_on_order_form
+    title: Process Control Dashboard Add-On Order Form
     pages:
     - id: 1
-      name: order_details
-      label: Order Details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the legal or operating name of the company placing this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_info
-      label: Customer Info
-      hint: null
+      name: contact_name
+      label: Contact Person
+      hint: Full name of the person managing this order and its installation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: payment_info
-      label: Payment Info
-      hint: null
-      type: text
+      name: contact_email
+      label: Work Email
+      hint: We will send the order confirmation and dashboard access details here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: delivery_info
-      label: Delivery Info
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: A direct number in case we need to clarify delivery or installation details.
       type: text
       options: []
       required: false
     - id: 5
+      name: current_system
+      label: Current Control System Platform
+      hint: Select the process control or SCADA platform your dashboard add-on must integrate with.
+      type: select_one
+      options:
+      - Rockwell / Allen-Bradley
+      - Siemens
+      - Emerson / DeltaV
+      - Honeywell
+      - Yokogawa
+      - ABB
+      - Aveva / Wonderware
+      - Other
+      required: true
+    - id: 6
+      name: dashboard_type
+      label: Dashboard Add-On Type
+      hint: Choose the dashboard module you are ordering.
+      type: select_one
+      options:
+      - Operator HMI Dashboard
+      - Plant Analytics Dashboard
+      - Remote Web or Mobile Dashboard
+      - Alarm and Event Dashboard
+      - KPI and Reports Dashboard
+      - Custom Build
+      required: true
+    - id: 7
+      name: license_count
+      label: Number of Licenses or Screens
+      hint: Enter how many operator seats or dashboard screens this order covers.
+      type: number
+      options: []
+      required: true
+    - id: 8
       name: technical_requirements
       label: Technical Requirements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: scheduling
-      label: Scheduling
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: order_status
-      label: Order Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: customer_confirmation
-      label: Customer Confirmation
-      hint: null
+      hint: Describe any integration needs, data sources, or I/O points the dashboard must connect to.
       type: text
       options: []
       required: false
     - id: 9
-      name: additional_info
-      label: Additional Info
-      hint: null
+      name: existing_site
+      label: Plant or Site Name
+      hint: Tell us which plant, line, or site the dashboard will be installed on, if known.
       type: text
       options: []
       required: false
     - id: 10
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
+      name: desired_delivery_date
+      label: Desired Delivery Date
+      hint: Select when you need the dashboard licensed and available.
+      type: date
       options: []
       required: false
     - id: 11
-      name: billing_info
-      label: Billing Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: installation_needed
+      label: Installation Support Needed
+      hint: Select how you want the add-on delivered.
+      type: select_one
+      options:
+      - Yes - remote installation
+      - Yes - on-site installation
+      - No - self-install
+      required: true
     - id: 12
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Street address for shipping any physical materials, such as licenses or gateway hardware.
       type: text
       options: []
       required: false
     - id: 13
-      name: notes
-      label: Notes
-      hint: null
+      name: po_number
+      label: Purchase Order Number
+      hint: Enter your PO number so your accounts payable team can match the invoice.
       type: text
       options: []
       required: false
     - id: 14
-      name: delivery_terms
-      label: Delivery Terms
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: Choose how this order will be paid.
+      type: select_one
+      options:
+      - Credit card
+      - Bank transfer (EFT)
+      - Invoice (net 30)
+      - Check
+      required: true
     - id: 15
-      name: order_total
-      label: Order Total
-      hint: null
-      type: number
+      name: billing_email
+      label: Billing Email
+      hint: Where invoices and payment receipts should be sent.
+      type: email
       options: []
       required: false
     - id: 16
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: delivery_date_time
-      label: Delivery Date/Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: payment_method
-      label: Payment Method
-      hint: Select all that apply
-      type: select_multiple
-      options:
-      - Cash
-      - Credit Card
-      - EFT
-      required: true
-    - id: 20
-      name: shipping_info
-      label: Shipping Info
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else our sales or technical team should know before processing this order.
       type: text
       options: []
       required: false
-    - id: 21
-      name: customer_note
-      label: Customer Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: sales_contact
-      label: Sales Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: tech_support
-      label: Tech Support
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: order_notes
-      label: Order Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: select_one
-      options:
-      - 30% down payment
-      - 50% down payment
-      - 60% down payment
-      required: true

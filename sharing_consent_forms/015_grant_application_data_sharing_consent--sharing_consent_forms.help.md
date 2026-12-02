@@ -14,10 +14,10 @@ To complete this form, follow these steps:
 ## Field-by-Field Explanation
 
 * **Grant Applicant Info** (`1`, `text`, required/optional): This field is intended for the grant applicant to provide general information about themselves.
-* **Do you share your data** (`2`, `select_one`, required/optional): This field asks if you are willing to share your data with the grant maker and other parties. Select one of the options: `True`, `False`, or `Not Specified`.
+* **Do you share your data** (`2`, `select_one`, required/optional): This field asks if you are willing to share your data with the grant maker and other parties. Select one of the options: Yes, No, or `Not Specified`.
 * **Sharing Information** (`3`, `text`, required/optional): This field is for providing additional information about what data you are willing to share.
 * **Grant Maker Info** (`4`, `text`, required/optional): This field is for providing general information about the grant maker.
-* **Consent Given** (`5`, `select_multiple`, required/optional): This field asks for confirmation of consent for data sharing. Select multiple options: `True`, `False`, or `Not Specified`.
+* **Consent Given** (`5`, `select_multiple`, required/optional): This field asks for confirmation of consent for data sharing. Select multiple options: Yes, No, or `Not Specified`.
 * **Email** (`6`, `email`, required/optional): This field is for entering your email address.
 
 ## Tips

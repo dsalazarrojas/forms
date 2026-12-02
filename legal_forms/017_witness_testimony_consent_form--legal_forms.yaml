@@ -1,213 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: witness_testimony_consent_form
+    title: Witness Testimony Consent Form
     pages:
     - id: 1
-      name: witness_information
-      label: Witness Information
-      hint: null
+      name: witness_name
+      label: Full Name
+      hint: Your full legal name as you would give in a statement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: witness_statement
-      label: Witness Statement
-      hint: null
+      name: witness_contact
+      label: Contact Information
+      hint: A phone number or email where you can be reached for follow-up questions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_method
-      label: Contact Method
-      hint: How do you wish to be contacted for any followup questions
+      label: Preferred Contact Method
+      hint: How you would like to be contacted for follow-up questions.
       type: select_one
       options:
       - Phone
       - Email
-      required: false
+      required: true
     - id: 4
-      name: date_and_time_of_statement
-      label: Date and Time of Statement
-      hint: Date and time of the statement
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: witness_statement_type
-      label: Witness Statement Type
-      hint: null
+      name: statement_type
+      label: Statement Type
+      hint: The type of statement you are providing.
       type: select_one
       options:
-      - Witness
+      - Witness Statement
       - Affidavit
       - Statement Under Oath
-      required: false
+      required: true
+    - id: 5
+      name: statement_summary
+      label: Witness Statement
+      hint: Summarize your account of the events you witnessed. You may attach a fuller written statement separately.
+      type: note
+      options: []
+      required: true
     - id: 6
-      name: witness_agreement
-      label: Witness Agreement
-      hint: null
+      name: statement_date
+      label: Date of Statement
+      hint: The date the statement is given.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: consent_acknowledgement
+      label: Consent Acknowledgements
+      hint: Select each item to confirm you understand the terms of giving this testimony.
       type: select_multiple
       options:
-      - I have read and understand the terms of this form.
-      - I am aware that this statement may be used as evidence
-      - I am aware that I may be required to appear in court
-      required: false
-    - id: 7
-      name: witness_declaration
-      label: Witness Declaration
-      hint: null
-      type: number
-      options: []
-      required: false
+      - I have read and understood the terms of this form.
+      - I am aware that this statement may be used as evidence.
+      - I am aware that I may be required to appear in court.
+      required: true
     - id: 8
+      name: electronic_signature
+      label: Electronic Signature
+      hint: Type your full legal name to sign this consent form.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: signature_date
       label: Signature Date
-      hint: Date of signature
+      hint: The date you signed this form.
       type: date
       options: []
-      required: false
-    - id: 9
-      name: signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: date_of_statement_signature_date
-      label: Date of Statement Signature Date
-      hint: Date of statement signature date
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: witness_signature
-      label: Witness Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: witness_statement_signature
-      label: Witness Statement Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: contact_method_signature
-      label: Contact Method Signature
-      hint: null
-      type: select_one
-      options:
-      - Phone
-      - Email
-      required: false
-    - id: 14
-      name: witness_declaration_agreement_signature
-      label: Witness Declaration Agreement Signature
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and understood the terms of this form.
-      - I am aware that this statement may be used as evidence.
-      - I am aware that I may be required to appear in court.
-      required: false
-    - id: 15
-      name: witness_information_signature
-      label: Witness Information Signature
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and understood the terms of this form.
-      - I am aware that this statement may be used as evidence.
-      - I am aware that I may be required to appear in court.
-      required: false
-    - id: 16
-      name: witness_signature
-      label: Witness Signature
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and understood the terms of this form.
-      - I am aware that this statement may be used as evidence.
-      - I am aware that I may be required to appear in court.
-      required: false
-    - id: 17
-      name: witness_declaration_agreement_signature
-      label: Witness Declaration Agreement Signature
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and understood the terms of this form.
-      - I am aware that this statement may be used as evidence.
-      - I am aware that I may be required to appear in court.
-      required: false
-    - id: 18
-      name: witness_agreement_signature
-      label: Witness Agreement Signature
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and understood the terms of this form.
-      - I am aware that this statement may be used as evidence.
-      - I am aware that I may be required to appear in court.
-      required: false
-    - id: 19
-      name: witness_testimony_consent_form_agreement
-      label: Witness Testimony Consent Form Agreement
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and understood the terms of this form.
-      - I am aware that this statement may be used as evidence.
-      - I am aware that I may be required to appear in court.
-      required: false
-    - id: 20
-      name: witness_statement_signature_date
-      label: Witness Statement Signature Date
-      hint: Date of statement signature date
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: witness_signature_date
-      label: Witness Signature Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: witness_testimony_consent_form_signature_date
-      label: Witness Testimony Consent Form Signature Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: contact_method_signature
-      label: Contact Method Signature
-      hint: null
-      type: select_one
-      options:
-      - Phone
-      - Email
-      required: false
-    - id: 24
-      name: date_of_statement
-      label: Date of Statement
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: statement_type_signature
-      label: Statement Type Signature
-      hint: null
-      type: select_multiple
-      options:
-      - Witness
-      - Affidavit
-      - Statement Under Oath
-      required: false
+      required: true

@@ -4,198 +4,172 @@ inputSchema:
     title: Dog Kennel Cleaning Checklist
     pages:
     - id: 1
-      name: dog_kennel_cleaning_checklist
-      label: kennel_details
-      hint: null
+      name: staff_name
+      label: Staff Member Name
+      hint: Enter your name so the cleaning record can be verified if needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: animal_type
-      label: animal_type
-      hint: null
-      type: select_one
-      options:
-      - Cat
-      - Dog
-      - Other
-      required: false
+      name: kennel_number
+      label: Kennel Number
+      hint: Enter the number or name of the kennel being cleaned.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: kennel_size
-      label: kennel_size
-      hint: null
-      type: select_multiple
-      options:
-      - Large
-      - Medium
-      - Small
-      required: false
-    - id: 4
-      name: cleaning_frequency
-      label: cleaning_frequency
-      hint: How often do you clean the kennel?
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Rarely
-      - Never
-      required: false
-    - id: 5
-      name: cleaning_supplies_used
-      label: cleaning_supplies_used
-      hint: null
-      type: select_multiple
-      options:
-      - Mop
-      - Broom
-      - Disinfectant
-      required: false
-    - id: 6
-      name: date_and_time
-      label: date_and_time
-      hint: null
+      name: cleaning_date
+      label: Cleaning Date
+      hint: Select the date this cleaning was completed.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: cleaning_shift
+      label: Cleaning Shift
+      hint: Select which shift you are completing the cleaning on.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      required: true
+    - id: 5
+      name: removed_soiled_bedding
+      label: Removed Soiled Bedding
+      hint: Check this off once all used or soiled bedding has been removed from the kennel.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
+    - id: 6
+      name: removed_food_bowls
+      label: Removed Food and Water Bowls
+      hint: Check this off once bowls have been taken out for washing.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
     - id: 7
+      name: swept_floors
+      label: Swept Floor
+      hint: Check this off once the kennel floor has been swept free of debris.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
+    - id: 8
+      name: washed_bowls
+      label: Washed and Sanitized Bowls
+      hint: Check this off once the food and water bowls have been washed and sanitized.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
+    - id: 9
+      name: disinfected_surfaces
+      label: Disinfected Surfaces
+      hint: Check this off once all kennel surfaces have been cleaned with approved disinfectant.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
+    - id: 10
+      name: fresh_water_provided
+      label: Fresh Water Provided
+      hint: Check this off once the dog has clean, fresh water.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
+    - id: 11
+      name: fresh_bedding_placed
+      label: Fresh Bedding Placed
+      hint: Check this off once clean, dry bedding has been placed in the kennel.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
+    - id: 12
+      name: checked_waste_disposal
+      label: Waste Disposed of Properly
+      hint: Check this off once animal waste has been disposed of in the designated area.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
+    - id: 13
+      name: checked_water_leaks
+      label: Checked for Water Leaks
+      hint: Check this off once you have inspected the kennel for leaks or standing water.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
+    - id: 14
+      name: checked_repairs
+      label: Checked for Damage or Repairs Needed
+      hint: Check this off once you have inspected gates, walls, and floors for damage.
+      type: select_one
+      options:
+      - Done
+      - Not applicable
+      required: true
+    - id: 15
+      name: cleaning_supplies_used
+      label: Cleaning Supplies Used
+      hint: Select the supplies you used during this cleaning.
+      type: select_multiple
+      options:
+      - Broom
+      - Mop
+      - Disinfectant
+      - Spray bottle
+      - Gloves
+      required: false
+    - id: 16
       name: time_spent_cleaning
-      label: time_spent_cleaning
-      hint: null
+      label: Time Spent Cleaning (Minutes)
+      hint: Enter approximately how many minutes the cleaning took.
       type: number
       options: []
       required: false
-    - id: 8
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+    - id: 17
+      name: issues_found
+      label: Issues or Repairs Needed
+      hint: Describe any damage, broken equipment, or problems found during cleaning.
       type: text
       options: []
       required: false
-    - id: 10
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 18
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
+      name: follow_up_needed
+      label: Follow-Up Needed
+      hint: Select Yes if a supervisor should review the issues found during cleaning.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 19
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other notes about the kennel or the cleaning completed.
+      type: text
       options: []
       required: false
     - id: 20
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 26
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: supervisor_review
+      label: Supervisor Initials
+      hint: Enter the initials of the supervisor who reviewed this cleaning record.
+      type: text
       options: []
       required: false

@@ -1,117 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_agency_membership_application_form
+    title: Real Estate Agency Membership Application
     pages:
     - id: 1
       name: company_name
-      label: Company Name
-      hint: null
+      label: Agency Name
+      hint: The legal name of your real estate agency as it appears on your business registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_person_name
-      label: Contact Person Name
-      hint: null
+      label: Primary Contact Name
+      hint: The person who will represent the agency to the association.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_person_email
-      label: Contact Person Email
-      hint: null
+      label: Contact Email
+      hint: The email address where membership notices and renewal reminders should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: address
       label: Agency Address
-      hint: null
+      hint: The street address of the agency's main office.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: website
       label: Agency Website
-      hint: null
+      hint: Your agency's website URL, if you have one.
       type: text
       options: []
       required: false
     - id: 6
       name: phone
       label: Agency Phone
-      hint: null
+      hint: The main phone number for the agency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: category
-      label: Category
-      hint: null
+      label: Primary Market
+      hint: Choose the market segment your agency mainly operates in.
       type: select_one
       options:
       - Commercial
       - Residential
       - Industrial
-      required: false
+      required: true
     - id: 8
-      name: subcategory
-      label: Subcategory
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: years_in_business
+      label: Years in Business
+      hint: How many years has the agency been operating?
+      type: number
+      options: []
       required: false
     - id: 9
+      name: number_of_agents
+      label: Number of Agents
+      hint: How many licensed agents currently work at the agency?
+      type: number
+      options: []
+      required: false
+    - id: 10
       name: membership_type
       label: Membership Type
-      hint: null
+      hint: Choose the membership category you are applying for.
       type: select_one
       options:
       - Full
       - Associate
       - Observer
-      required: false
-    - id: 10
-      name: membership_status
-      label: Membership Status
-      hint: null
+      required: true
+    - id: 11
+      name: referral_source
+      label: How Did You Hear About Us?
+      hint: Let us know how you learned about the association (optional).
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 11
-      name: application_date
-      label: Application Date
-      hint: null
-      type: date
-      options: []
+      - Another member
+      - Industry event
+      - Online search
+      - Advertisement
+      - Other
       required: false
     - id: 12
-      name: application_status
-      label: Application Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: application_date
+      label: Application Date
+      hint: The date this membership application is submitted.
+      type: date
       options: []
-      required: false
-    - id: 14
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      required: true
+    - id: 13
+      name: agree_to_code_of_conduct
+      label: Agree to Code of Conduct
+      hint: Do you agree to comply with the association's code of conduct and membership rules?
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 14
+      name: notes
+      label: Additional Notes
+      hint: Any additional information you would like the membership committee to consider.
+      type: note
+      options: []
       required: false

@@ -1,89 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: monthly_appointment_scheduling_form
+    title: Monthly Appointment Scheduling Form
     pages:
     - id: 1
-      name: schedule_date
-      label: Schedule Date
-      hint: null
-      type: date
+      name: full_name
+      label: Full Name
+      hint: Enter your full name
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: select_time
-      label: Select Time
-      hint: null
-      type: select_one
-      options:
-      - 08:00
-      - '600'
-      - '720'
-      - '840'
-      - '960'
-      - '1080'
-      - '1200'
-      required: false
+      name: email
+      label: Email Address
+      hint: Enter an email address to receive confirmation
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: schedule_note
-      label: Additional Note
-      hint: Optional additional note for your appointment
-      type: note
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached (optional)
+      type: text
       options: []
       required: false
     - id: 4
-      name: email_contact
-      label: Contact Email
-      hint: Enter email to receive confirmation of your appointment
-      type: email
-      options: []
-      required: false
+      name: appointment_type
+      label: Appointment Type
+      hint: Select the type of appointment you are scheduling
+      type: select_one
+      options:
+      - Consultation
+      - Follow-Up
+      - Review Meeting
+      - Other
+      required: true
     - id: 5
-      name: phone_number
-      label: Phone Number
-      hint: Optional phone number to reach you
-      type: text
+      name: preferred_date
+      label: Preferred Date
+      hint: Select your preferred date for this month's appointment
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: confirm_date
-      label: Confirm Schedule Date
-      hint: null
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred time for the appointment
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: alternative_date
+      label: Alternative Date
+      hint: Provide a backup date if your first choice is unavailable (optional)
       type: date
       options: []
       required: false
-    - id: 7
-      name: confirm_time
-      label: Confirm Time
-      hint: null
-      type: select_one
-      options:
-      - 08:00
-      - '600'
-      - '720'
-      - '840'
-      - '960'
-      - '1080'
-      - '1200'
-      required: false
     - id: 8
-      name: confirm_note
-      label: Confirm Additional Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: confirm_phone
-      label: Confirm Phone Number
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any details or requests for this appointment (optional)
       type: text
       options: []
       required: false
+    - id: 9
+      name: acknowledgement
+      label: Acknowledgement
+      hint: Confirm you understand this is a request and you will receive a confirmation
+      type: select_one
+      options:
+      - I understand and request this appointment
+      required: true

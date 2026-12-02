@@ -1,30 +1,30 @@
-# financial_authorization_form - Help Guide
+# Financial Authorization Form - Help Guide
+
 ## Purpose
-The financial authorization form is a document used to request approval for financial transactions. It is used to gather information about a transaction, including the type of transaction, amount, date, and other relevant details. This form is used to ensure that financial transactions are properly authorized and tracked within the organization.
+
+This form requests authorization for a financial transaction. It is used by employees or departments seeking approval for purchases, reimbursements, transfers, or contract payments, and by the finance or approving team that reviews and authorizes the request. The form collects requester details, transaction specifics, and the business justification needed to make a decision.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Select the type of transaction being authorized.
-2.  Enter the amount of the transaction.
-3.  Enter the date of the transaction.
-4.  Enter the date of authorization.
-5.  Enter your name.
-6.  Enter the name of the organization involved.
-7.  Enter your phone number.
-8.  Enter your email address.
-9.  Provide a brief description of the transaction.
-10. Provide a reason for the transaction.
+1. Enter your name, email, and department or organization so the reviewer can identify and contact you.
+2. Select the transaction type, enter the amount with currency, and provide the transaction date and when you need authorization.
+3. Identify the payee or vendor, describe the transaction and its business justification, add a phone number if you want faster follow-up, confirm the information is accurate, and submit.
 
 ## Field-by-Field Explanation
 
-*   **Transaction Type** (`transaction_type`, select_one, required: false): Select the type of transaction being authorized. Choose from the options: transaction type, Other.
-*   **Amount** (`amount`, number, required: false): Enter the amount of the transaction.
-*   **Date** (`date`, date, required: false): Enter the date of the transaction.
-*   **Authorization Date** (`authorization_date`, date, required: false): Enter the date of authorization.
-*   **Name** (`name`, text, required: false): Enter your name.
-*   **Organization** (`organization`, text, required: false): Enter the name of the organization involved.
-*   **Phone** (`phone`, text, required: false): Enter your phone number.
-*   **Email** (`email`, email, required: false): Enter your email address.
-*   **Description** (`description`, text, required: false): Provide a brief description of the transaction.
-*   **Reason** (`reason`, text, required: false): Provide a reason for the transaction.
+* **Requester Name** (`requester_name`, text, required): The person requesting authorization.
+* **Requester Email** (`requester_email`, email, required): For status updates and approval notifications.
+* **Department or Organization** (`department_or_organization`, text, optional): The unit associated with the transaction.
+* **Transaction Type** (`transaction_type`, select one, required): The category of transaction, such as purchase, reimbursement, or fund transfer.
+* **Transaction Amount** (`transaction_amount`, text, required): The amount including currency, for example 2,500 USD.
+* **Transaction Date** (`transaction_date`, date, required): When the transaction occurred or is expected to.
+* **Requested Authorization Date** (`authorization_date`, date, optional): The date by which you need a decision.
+* **Payee or Vendor** (`payee_or_vendor`, text, optional): The recipient of the payment.
+* **Transaction Description** (`transaction_description`, text, required): A brief description of what the payment is for.
+* **Business Justification** (`business_justification`, text, required): Why the transaction is necessary.
+* **Contact Phone** (`contact_phone`, text, optional): For follow-up questions from the reviewer.
+* **I Confirm This Information Is Accurate** (`authorization_acknowledgment`, select one, required): Your attestation that the information is true and complete to your knowledge.
+
+## Before Publishing
+
+Map transaction types and routing to your actual approval matrix — confirm who can authorize each type and threshold before collecting submissions, and set expectations about turnaround time. Handle any banking or payment details through your secure finance system, not through this form. Do not present a submitted form as proof of authorization — a transaction is only authorized after the designated approver acts through your formal process. Retain submissions according to your financial record-keeping and data-protection policies and link your privacy notice. This form does not provide legal or financial advice and does not by itself satisfy audit or regulatory requirements.

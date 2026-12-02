@@ -1,47 +1,32 @@
-# inventory_management_system_approval_form - Help Guide
+# Inventory Management System Approval Form - Help Guide
+
 ## Purpose
-The inventory management system approval form is a document used to request and manage inventory items. It requires approval from a manager or supervisor before items can be purchased or updated.
+This form requests approval to add, reorder, update, or dispose of inventory items. Employees use it to describe the item they need, how many, and why, and managers use the same form to record their approval. The completed form gives the organization a clear record of what was requested, who approved it, and when.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the date you are requesting or updating the inventory item.
-2. Enter the manager's name who will be approving the request.
-3. Select whether the item is active or inactive.
-4. Add any comments you would like to include with the request.
-5. Enter the approver's comments, if applicable.
-6. Fill in the status update, if any changes have been made to the status.
-7. Enter the submitter's name and contact information.
-8. Enter the approver's name and contact information, if applicable.
-9. Add any additional comments or notes about the request.
-10. Submit the form for approval.
+1. Enter the request date and choose the department that needs the item.
+2. Select the request type and, if an item number already exists, add it.
+3. Describe the item, the quantity needed, and the estimated purchase price if you know it.
+4. If the item already exists in inventory, set its current status.
+5. Enter your name and contact details as the requestor.
+6. Enter the name and contact details of the manager who will approve the request.
+7. Add the approval date and any comments from the requestor or the approver.
+8. Review the form before submitting so the approval can be processed without delay.
 
 ## Field-by-Field Explanation
+* **Request Date** (Date, Required): When the request is submitted.
+* **Department** (Select One, Required): Which department needs the item.
+* **Request Type** (Select One, Required): New item, reorder, update, disposal, or other.
+* **Item Number** (Text, Optional): The existing inventory item number, if any.
+* **Item Description** (Text, Required): What the item is and why it is needed.
+* **Quantity** (Number, Required): How many units are needed.
+* **Estimated Purchase Price** (Number, Optional): Cost per unit, if known.
+* **Current Status** (Select One, Optional): Active or inactive, if the item already exists.
+* **Requested By / Requestor Email / Requestor Phone** (Required / Required / Optional): Who is asking and how to reach them.
+* **Approved By / Approver Email / Approver Phone** (Required / Optional / Optional): The manager approving and their contact details.
+* **Approval Date** (Date, Optional): When the request was approved or declined.
+* **Comments** (Text, Optional): Notes from the requestor.
+* **Approver Comments** (Text, Optional): Notes from the approver.
 
-* **Date**: The date you are requesting or updating the inventory item. This is a required field.
-* **Manager's Name**: Enter the name of the manager who will be approving the request.
-* **Department**: Select whether the item is active or inactive.
-* **Request Type**: Select whether the item is a request or not.
-* **Item Number**: Enter the inventory item number, if applicable.
-* **Item Description**: Add a brief description of the inventory item, if applicable.
-* **Purchase Price**: Enter the purchase price of the inventory item, if applicable.
-* **Status**: Select the status of the inventory item, whether it is active or inactive.
-* **Notes**: Add any additional comments or notes about the request.
-* **Approver's Name**: Enter the name of the person approving the request.
-* **Approver's Email**: Enter the email address of the person approving the request.
-* **Approver's Phone**: Enter the phone number of the person approving the request.
-* **Approver's Signature**: Add a digital signature of the person approving the request.
-* **Submitter's Name**: Enter the name of the person submitting the request.
-* **Submitter's Email**: Enter the email address of the person submitting the request.
-* **Submitter's Phone**: Enter the phone number of the person submitting the request.
-* **Submitter's Signature**: Add a digital signature of the person submitting the request.
-* **Manager's Name**: Enter the name of the manager who is reviewing the request.
-* **Manager's Email**: Enter the email address of the manager who is reviewing the request.
-* **Manager's Phone**: Enter the phone number of the manager who is reviewing the request.
-* **Manager's Signature**: Add a digital signature of the manager who is reviewing the request.
-* **Approval Date**: The date the request was approved or declined.
-* **Comments**: Add any additional comments from the reviewer or approver.
-* **Approver's Comments**: Add any additional comments from the person approving the request.
-* **Status Update**: Enter any updates to the status of the request, if applicable.
-
-Please note that this form is for internal use and is intended for inventory management purposes only.
+## Before publishing
+This form records an approval within your organization; it is not a purchase order or a contract. Make sure a manager with the authority to approve spending will actually receive the submissions, and confirm the budget before any item is ordered. Keep this form internal and limit access to the purchase price and approver details it contains.

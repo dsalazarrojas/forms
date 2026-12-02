@@ -6,171 +6,175 @@ inputSchema:
     - id: 1
       name: project_title
       label: Project Title
-      hint: null
+      hint: A short, descriptive name for the quality improvement project.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: project_description
       label: Project Description
-      hint: null
+      hint: Summarize the problem the project addresses and the outcome you expect.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: project_category
       label: Project Category
-      hint: null
+      hint: The type of improvement (for example, process, safety, or customer service).
       type: text
       options: []
       required: false
     - id: 4
       name: project_start_date
       label: Project Start Date
-      hint: null
+      hint: The date the project is expected to begin.
       type: date
       options: []
       required: false
     - id: 5
       name: project_end_date
       label: Project End Date
-      hint: null
+      hint: The date the project is expected to finish.
       type: date
       options: []
       required: false
     - id: 6
       name: project_manager
       label: Project Manager
-      hint: null
+      hint: The name of the person responsible for delivering the project.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: project_manager_email
       label: Project Manager Email
-      hint: null
+      hint: The project manager's email for project correspondence.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: project_manager_phone
       label: Project Manager Phone
-      hint: null
+      hint: The project manager's direct phone number.
       type: text
       options: []
       required: false
     - id: 9
       name: project_manager_ext_phone
       label: Project Manager External Phone
-      hint: null
+      hint: Optional. An alternate phone number outside the main office line.
       type: text
       options: []
       required: false
     - id: 10
       name: project_manager_ext_email
       label: Project Manager External Email
-      hint: null
+      hint: Optional. An alternate or external email address for the project manager.
       type: text
       options: []
       required: false
     - id: 11
       name: project_status
       label: Project Status
-      hint: null
+      hint: The current status of the project.
       type: select_one
       options:
-      - Active
+      - Not Started
       - In Progress
       - Completed
       required: false
     - id: 12
       name: project_status_other
       label: Project Status Other
-      hint: null
+      hint: Describe any status that is not listed above.
       type: text
       options: []
       required: false
     - id: 13
       name: project_priority
       label: Project Priority
-      hint: null
-      type: number
-      options: []
+      hint: How important is this project compared with other work?
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
       required: false
     - id: 14
       name: project_team_size
       label: Project Team Size
-      hint: null
+      hint: The number of people expected to work on the project.
       type: number
       options: []
       required: false
     - id: 15
       name: project_budget
       label: Project Budget
-      hint: null
+      hint: The approved budget for the project, if one has been set.
       type: number
       options: []
       required: false
     - id: 16
       name: project_notes
       label: Project Notes
-      hint: null
+      hint: Any additional context reviewers should know about the project.
       type: note
       options: []
       required: false
     - id: 17
       name: team_member_name
       label: Team Member Name
-      hint: null
+      hint: The name of a key person on the project team.
       type: text
       options: []
       required: false
     - id: 18
       name: team_member_title
       label: Team Member Title
-      hint: null
+      hint: The team member's role or job title.
       type: text
       options: []
       required: false
     - id: 19
       name: team_member_email
       label: Team Member Email
-      hint: null
+      hint: The team member's email address.
       type: email
       options: []
       required: false
     - id: 20
       name: team_member_phone
       label: Team Member Phone
-      hint: null
+      hint: The team member's phone number.
       type: text
       options: []
       required: false
     - id: 21
       name: team_member_ext_phone
       label: Team Member External Phone
-      hint: null
+      hint: Optional. An alternate phone number for the team member.
       type: text
       options: []
       required: false
     - id: 22
       name: team_member_ext_email
       label: Team Member External Email
-      hint: null
+      hint: Optional. An alternate email address for the team member.
       type: text
       options: []
       required: false
     - id: 23
       name: team_member_notes
       label: Team Member Notes
-      hint: null
+      hint: Any notes about this team member's contribution.
       type: note
       options: []
       required: false
     - id: 24
       name: action_areas
       label: Action Areas
-      hint: null
+      hint: Select all areas this quality improvement plan will address.
       type: select_multiple
       options:
       - Quality
@@ -183,105 +187,110 @@ inputSchema:
     - id: 25
       name: action_areas_other
       label: Action Areas Other
-      hint: null
+      hint: List any action areas not shown above.
       type: text
       options: []
       required: false
     - id: 26
       name: action_description
       label: Action Description
-      hint: null
+      hint: Describe the specific actions your team will take to improve quality.
       type: text
       options: []
       required: false
     - id: 27
       name: action_owners
       label: Action Owners
-      hint: null
+      hint: Select who will be responsible for carrying out the actions.
       type: select_multiple
       options:
-      - Team
+      - Project team
       - Client
+      - Management
       - Other
       required: false
     - id: 28
       name: action_owners_other
       label: Action Owners Other
-      hint: null
+      hint: Name any other owner not listed above.
       type: text
       options: []
       required: false
     - id: 29
       name: action_start_date
       label: Action Start Date
-      hint: null
+      hint: The date the improvement actions begin.
       type: date
       options: []
       required: false
     - id: 30
       name: action_end_date
       label: Action End Date
-      hint: null
+      hint: The date the improvement actions are expected to finish.
       type: date
       options: []
       required: false
     - id: 31
       name: action_status
       label: Action Status
-      hint: null
+      hint: The current status of the improvement actions.
       type: select_one
       options:
-      - Active
+      - Not Started
       - In Progress
       - Completed
-      - Not Started
+      - On Hold
       required: false
     - id: 32
       name: action_status_other
       label: Action Status Other
-      hint: null
+      hint: Describe any status that is not listed above.
       type: text
       options: []
       required: false
     - id: 33
       name: action_priority
       label: Action Priority
-      hint: null
-      type: number
-      options: []
+      hint: How urgent are the improvement actions?
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
       required: false
     - id: 34
       name: action_team_size
       label: Action Team Size
-      hint: null
+      hint: The number of people assigned to the improvement actions.
       type: number
       options: []
       required: false
     - id: 35
       name: action_budget
       label: Action Budget
-      hint: null
+      hint: The budget set aside for the improvement actions, if any.
       type: number
       options: []
       required: false
     - id: 36
       name: action_budget_other
       label: Action Budget Other
-      hint: null
+      hint: Notes about budget sources or constraints for the actions.
       type: text
       options: []
       required: false
     - id: 37
       name: action_notes
       label: Action Notes
-      hint: null
+      hint: Any additional notes about the improvement actions.
       type: note
       options: []
       required: false
     - id: 38
-      name: submit
-      label: Submit
-      hint: null
-      type: text
+      name: review_and_submit
+      label: Review and Submit
+      hint: Review your answers, confirm all required fields are complete, then submit the request.
+      type: note
       options: []
       required: false

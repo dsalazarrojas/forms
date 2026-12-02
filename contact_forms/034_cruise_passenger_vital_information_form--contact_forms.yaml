@@ -12,180 +12,138 @@
 inputSchema:
   type: object
   properties:
-    title: cruise_passenger_vital_information_form
+    title: Cruise Passenger Vital Information Form
     pages:
     - id: 1
-      name: first_page
-      label: First page
-      hint: null
+      name: booking_reference
+      label: Booking or Reservation Number
+      hint: Ties your answers to the right reservation. Find it on your confirmation email.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: passenger_info
-      label: Passenger Information
-      hint: null
+      name: full_name
+      label: Passenger Full Name
+      hint: Must match your government ID exactly — mismatches are the most common cause of boarding delays.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used for identity verification and age-based rules.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: travel_info
-      label: Travel Information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Boarding documents and itinerary changes arrive here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: mobile_phone
+      label: Mobile Phone Number
+      hint: Include the country code so we can reach you abroad too.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: next_of_kin
-      label: Next Of Kin
-      hint: null
+      name: home_address
+      label: Home Address
+      hint: Your primary residence.
       type: text
       options: []
       required: false
     - id: 7
-      name: emergency_contact_info
-      label: Emergency Contact Info
-      hint: null
+      name: nationality
+      label: Nationality
+      hint: As shown on your travel documents.
       type: text
       options: []
       required: false
     - id: 8
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
+      name: passport_number
+      label: Passport Number
+      hint: Needed for international itineraries. Blank is fine for closed-loop domestic cruises, but confirm your itinerary's rules with the cruise line.
       type: text
       options: []
       required: false
     - id: 9
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
+      name: passport_expiration
+      label: Passport Expiration Date
+      hint: Many countries require six months of validity past your return date.
+      type: date
       options: []
       required: false
     - id: 10
-      name: emergency_contact_relationship_type
-      label: Emergency Contact Relationship Type
-      hint: null
+      name: cabin_number
+      label: Cabin Number
+      hint: If it has already been assigned.
       type: text
       options: []
       required: false
     - id: 11
-      name: emergency_contact_relationship_other
-      label: Emergency Contact Relationship Other
-      hint: null
-      type: text
+      name: sailing_date
+      label: Sailing Date
+      hint: The departure date shown on your confirmation.
+      type: date
       options: []
       required: false
     - id: 12
-      name: emergency_contact_relationship_other_info
-      label: Emergency Contact Relationship Other Info
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone ashore who can act on your behalf — not a fellow passenger.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: emergency_contact_relationship_type_other
-      label: Emergency Contact Relationship Type Other
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: How they relate to you.
+      type: select_one
+      options:
+      - Spouse or partner
+      - Parent
+      - Child
+      - Sibling
+      - Other relative
+      - Friend
+      - Other
+      required: true
     - id: 14
-      name: emergency_contact_relationship_type_other_info
-      label: Emergency Contact Relationship Type Other Info
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A number they answer day or night, with country code if outside our region.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Optional backup channel for urgent messages.
+      type: email
       options: []
       required: false
     - id: 16
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
+      name: dietary_restrictions
+      label: Dietary Restrictions or Allergies
+      hint: Shared with the dining team so they can accommodate you.
       type: text
       options: []
       required: false
     - id: 17
-      name: emergency_contact_number
-      label: Emergency Contact Number
-      hint: null
+      name: accessibility_or_medical_notes
+      label: Accessibility or Medical Notes
+      hint: Anything the crew should prepare for — mobility equipment, oxygen, severe allergies. Helps us stage assistance before you board.
       type: text
       options: []
       required: false
     - id: 18
-      name: emergency_contact_relationship_type_other_info_2
-      label: Emergency Contact Relationship Type Other Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: emergency_contact_relationship_type_other_info_other
-      label: Emergency Contact Relationship Type Other Info Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_contact_relationship_type_other_info_other_info
-      label: Emergency Contact Relationship Type Other Info Other Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_contact_relationship_type_other_info_other_info_2
-      label: Emergency Contact Relationship Type Other Info Other Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_contact_relationship_type_other_info_other_info_3
-      label: Emergency Contact Relationship Type Other Info Other Info 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_contact_address_2
-      label: Emergency Contact Address 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact_email_2
-      label: Emergency Contact Email 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: emergency_contact_number_2
-      label: Emergency Contact Phone 2
-      hint: null
+      name: travel_insurance_provider
+      label: Travel Insurance Provider
+      hint: Insurer and policy number if you have coverage. Speeds things up if medical care or trip interruption ever comes into play.
       type: text
       options: []
       required: false

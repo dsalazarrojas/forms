@@ -1,95 +1,107 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: plumbing_system_review_request_form
+    title: Plumbing System Review Request Form
     pages:
     - id: 1
-      name: request_form
-      label: request_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as the contact for this appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: issue_details
-      label: issue_details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where the plumber can reach you to confirm.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Enter an email for confirmation and appointment details.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: property_address
+      label: Property Address
+      hint: Enter the street address, city, and ZIP where the review will take place.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: plumbing_issue_category
+      label: Type of Plumbing Concern
+      hint: Select the category that best describes what you need reviewed.
+      type: select_one
+      options:
+      - Leaks or drips
+      - Drains or blockages
+      - Water heater or hot water
+      - Low water pressure
+      - Fixtures or toilets
+      - Preventive review / no current issue
+      required: true
+    - id: 6
+      name: requested_services
+      label: Services Requested
+      hint: Select all services you would like included in the review.
+      type: select_multiple
+      options:
+      - Leak detection and repair assessment
+      - Drain cleaning and camera inspection
+      - Pipe condition inspection
+      - Water heater inspection
+      - Fixture and toilet check
+      - Whole-system preventive review
+      required: false
+    - id: 7
+      name: issue_description
+      label: Describe the Issue or Request
+      hint: Briefly describe any symptoms, location in the property, and how long the issue has occurred.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 8
+      name: urgency
+      label: Urgency
+      hint: Choose how soon you need the review.
+      type: select_one
+      options:
+      - Routine — within 1-2 weeks
+      - Soon — within a few days
+      - Urgent — active leak or no water
+      required: true
+    - id: 9
+      name: preferred_inspection_date
+      label: Preferred Inspection Date
+      hint: Choose your preferred date for the appointment.
+      type: date
+      options: []
+      required: true
+    - id: 10
       name: preferred_inspection_time
-      label: preferred_inspection_time
-      hint: null
+      label: Preferred Time Window
+      hint: Select a preferred time window for the visit.
       type: time
       options: []
       required: false
-    - id: 4
-      name: preferred_inspection_date
-      label: preferred_inspection_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: issue_description
-      label: issue_description
-      hint: null
+    - id: 11
+      name: access_instructions
+      label: Property Access Instructions
+      hint: Note gate codes, parking, pets, or who will be on site to provide access.
       type: text
       options: []
       required: false
-    - id: 6
-      name: requested_services
-      label: requested_services
-      hint: null
-      type: select_multiple
-      options:
-      - Plumbing Service A
-      - Plumbing Service B
-      - Plumbing Service C
-      required: false
-    - id: 7
+    - id: 12
       name: preferred_contact_method
-      label: preferred_contact_method
-      hint: null
+      label: Preferred Contact Method
+      hint: Choose how you would like us to confirm the appointment.
       type: select_one
       options:
       - Phone
       - Email
       - SMS
-      required: false
-    - id: 8
-      name: contact_information
-      label: contact_information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: review_request_status
-      label: review_request_status
-      hint: null
-      type: select_multiple
-      options:
-      - Pending
-      - Accepted
-      - Rejected
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

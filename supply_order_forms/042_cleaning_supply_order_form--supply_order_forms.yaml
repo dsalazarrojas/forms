@@ -6,77 +6,77 @@ inputSchema:
     - id: 1
       name: section_header_order
       label: -- Order Information --
-      hint: null
+      hint: Start with the basics of this order.
       type: note
       options: []
       required: false
     - id: 2
       name: order_date
       label: Order Date
-      hint: Date this order is placed
+      hint: Enter the date this order is placed.
       type: date
       options: []
       required: true
     - id: 3
       name: order_id
       label: Order ID Number
-      hint: Internal reference number
+      hint: Optional. Your order or reference number, if one was already assigned.
       type: text
       options: []
       required: false
     - id: 4
       name: section_header_requester
       label: -- Requester Information --
-      hint: null
+      hint: Who is placing this order and where it should go.
       type: note
       options: []
       required: false
     - id: 5
       name: requester_name
       label: Requester Name
-      hint: Name of person placing order
+      hint: Enter the name of the person placing this order.
       type: text
       options: []
       required: true
     - id: 6
       name: requester_email
       label: Email Address
-      hint: For order confirmation
+      hint: Enter your email so we can send confirmation for this order.
       type: email
       options: []
       required: true
     - id: 7
       name: requester_phone
       label: Phone Number
-      hint: Contact number
+      hint: Optional. A phone number in case we need to reach you about this order.
       type: text
       options: []
       required: false
     - id: 8
       name: department
       label: Department/Location
-      hint: Which facility or area?
+      hint: Enter the department, building, or area that will receive these supplies.
       type: text
       options: []
       required: true
     - id: 9
       name: section_header_supplies
       label: -- Supplies to Order --
-      hint: null
+      hint: List each item you need, with quantity and unit.
       type: note
       options: []
       required: false
     - id: 10
       name: item_1_name
       label: Item 1 - Product Name
-      hint: Name of cleaning supply
+      hint: Enter the product name of the first item you need.
       type: text
       options: []
       required: true
     - id: 11
       name: item_1_type
       label: Item 1 - Type
-      hint: Category of product
+      hint: Select the category that best matches this item.
       type: select_one
       options:
       - Cleaning Chemicals
@@ -90,14 +90,14 @@ inputSchema:
     - id: 12
       name: item_1_quantity
       label: Item 1 - Quantity
-      hint: How many units?
+      hint: Enter how many units you need, for example 12.
       type: number
       options: []
       required: true
     - id: 13
       name: item_1_unit
       label: Item 1 - Unit of Measure
-      hint: Boxes, bottles, gallons, etc.
+      hint: Select the unit the quantity refers to, such as bottles or boxes.
       type: select_one
       options:
       - Boxes
@@ -111,21 +111,21 @@ inputSchema:
     - id: 14
       name: item_1_unit_cost
       label: Item 1 - Unit Cost
-      hint: Price per unit
+      hint: Optional. Enter the price per unit if you know it.
       type: number
       options: []
       required: false
     - id: 15
       name: item_2_name
       label: Item 2 - Product Name
-      hint: Name of cleaning supply
+      hint: Optional. Enter the product name of the second item you need.
       type: text
       options: []
       required: false
     - id: 16
       name: item_2_type
       label: Item 2 - Type
-      hint: Category of product
+      hint: Select the category that best matches this item.
       type: select_one
       options:
       - Cleaning Chemicals
@@ -139,56 +139,84 @@ inputSchema:
     - id: 17
       name: item_2_quantity
       label: Item 2 - Quantity
-      hint: How many units?
+      hint: Enter how many units you need.
       type: number
       options: []
       required: false
     - id: 18
-      name: item_3_name
-      label: Item 3 - Product Name
-      hint: Name of cleaning supply
-      type: text
-      options: []
+      name: item_2_unit
+      label: Item 2 - Unit of Measure
+      hint: Select the unit the quantity refers to, such as bottles or boxes.
+      type: select_one
+      options:
+      - Boxes
+      - Bottles
+      - Gallons
+      - Cases
+      - Rolls
+      - Count
+      - Other
       required: false
     - id: 19
-      name: item_3_quantity
-      label: Item 3 - Quantity
-      hint: How many units?
-      type: number
+      name: item_3_name
+      label: Item 3 - Product Name
+      hint: Optional. Enter the product name of the third item you need.
+      type: text
       options: []
       required: false
     - id: 20
-      name: additional_items
-      label: Additional Items
-      hint: List any other supplies needed
-      type: text
+      name: item_3_quantity
+      label: Item 3 - Quantity
+      hint: Enter how many units you need.
+      type: number
       options: []
       required: false
     - id: 21
+      name: item_3_unit
+      label: Item 3 - Unit of Measure
+      hint: Select the unit the quantity refers to, such as bottles or boxes.
+      type: select_one
+      options:
+      - Boxes
+      - Bottles
+      - Gallons
+      - Cases
+      - Rolls
+      - Count
+      - Other
+      required: false
+    - id: 22
+      name: additional_items
+      label: Additional Items
+      hint: Optional. List any other supplies you need beyond the items above.
+      type: text
+      options: []
+      required: false
+    - id: 23
       name: section_header_urgency
       label: -- Delivery and Urgency --
-      hint: null
+      hint: Where and when the supplies are needed.
       type: note
       options: []
       required: false
-    - id: 22
+    - id: 24
       name: delivery_address
       label: Delivery Address
-      hint: Where should items be delivered?
+      hint: Enter the building, room, or dock where the supplies should be delivered.
       type: text
       options: []
       required: true
-    - id: 23
+    - id: 25
       name: delivery_date_needed
       label: Date Needed By
-      hint: When do you need the supplies?
+      hint: Enter the date the supplies are needed by.
       type: date
       options: []
       required: true
-    - id: 24
+    - id: 26
       name: urgency_level
       label: Urgency Level
-      hint: How quickly do you need this?
+      hint: Select how quickly you need these supplies delivered.
       type: select_one
       options:
       - Standard - 1-2 weeks
@@ -196,62 +224,62 @@ inputSchema:
       - Rush - 1-2 days
       - Emergency - Same Day
       required: true
-    - id: 25
+    - id: 27
       name: section_header_budget
       label: -- Budget and Approval --
-      hint: null
+      hint: Accounting details and approval for this order.
       type: note
-      options: []
-      required: false
-    - id: 26
-      name: budget_code
-      label: Budget Code or Cost Center
-      hint: For accounting purposes
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: estimated_total_cost
-      label: Estimated Total Cost
-      hint: Approximate order total
-      type: number
       options: []
       required: false
     - id: 28
-      name: budget_approval
-      label: Is This Within Budget?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Pending Approval
-      required: true
+      name: budget_code
+      label: Budget Code or Cost Center
+      hint: Optional. Enter the budget code or cost center this order should be charged to.
+      type: text
+      options: []
+      required: false
     - id: 29
-      name: section_header_notes
-      label: -- Additional Information --
-      hint: null
-      type: note
+      name: estimated_total_cost
+      label: Estimated Total Cost
+      hint: Optional. Enter the estimated total cost of this order.
+      type: number
       options: []
       required: false
     - id: 30
-      name: special_requests
-      label: Special Requests or Specifications
-      hint: Any specific brands or types?
-      type: text
-      options: []
-      required: false
+      name: budget_approval
+      label: Is This Within Budget?
+      hint: Has someone approved this spend against the budget, or is it still pending?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Pending Approval
+      required: true
     - id: 31
-      name: preferred_vendor
-      label: Preferred Vendor
-      hint: Any preference for supplier?
-      type: text
+      name: section_header_notes
+      label: -- Additional Information --
+      hint: Anything else the order team should know.
+      type: note
       options: []
       required: false
     - id: 32
+      name: special_requests
+      label: Special Requests or Specifications
+      hint: Optional. Note specific brands, sizes, or specifications you need.
+      type: text
+      options: []
+      required: false
+    - id: 33
+      name: preferred_vendor
+      label: Preferred Vendor
+      hint: Optional. Enter a preferred vendor or supplier if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 34
       name: additional_notes
       label: Additional Notes
-      hint: Any other information
+      hint: Optional. Add any other information the order team should know.
       type: text
       options: []
       required: false

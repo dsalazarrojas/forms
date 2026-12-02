@@ -1,93 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: research_theory_submission_form
+    title: Research Theory Submission Form
     pages:
     - id: 1
       name: theory_title
-      label: Theory Title
-      hint: null
+      label: Theory or Paper Title
+      hint: Full title as it should appear in the program or proceedings.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: author_name
       label: Author Name
-      hint: null
+      hint: Primary author or presenter as it should appear publicly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: author_institution
-      label: Author Institution
-      hint: null
-      type: text
+      name: author_email
+      label: Author Email
+      hint: Contact email for correspondence about this submission.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: abstract
-      label: Abstract
-      hint: null
+      name: author_institution
+      label: Institution or Affiliation
+      hint: University, lab, or organization of the primary author.
       type: text
       options: []
       required: false
     - id: 5
-      name: manuscript
-      label: Manuscript
-      hint: null
+      name: co_authors
+      label: Co-Authors
+      hint: Additional authors, separated by commas. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 6
       name: subject_area
       label: Subject Area
-      hint: null
+      hint: Select the area that best fits this submission.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Natural sciences
+      - Social sciences
+      - Humanities
+      - Engineering and technology
+      - Interdisciplinary
+      - Other
+      required: true
     - id: 7
-      name: manuscript_file
-      label: Manuscript File
-      hint: null
+      name: abstract_text
+      label: Abstract
+      hint: Brief summary of the theory or argument, up to about 300 words.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
+      name: keywords
+      label: Keywords
+      hint: 3-5 keywords separated by commas.
+      type: text
       options: []
       required: false
     - id: 9
-      name: review_time
-      label: Review Time
-      hint: null
-      type: time
+      name: manuscript_link
+      label: Manuscript Link
+      hint: Link to the full document if available. Leave blank if submitting abstract only.
+      type: text
       options: []
       required: false
     - id: 10
-      name: reviewer_name
-      label: Reviewer Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: review
-      label: Review
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: submission_status
-      label: Submission Status
-      hint: null
+      name: presentation_preference
+      label: Presentation Preference
+      hint: How you would prefer to present if accepted.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Oral presentation
+      - Poster
+      - Either is fine
+      - Not presenting — submission only
       required: false

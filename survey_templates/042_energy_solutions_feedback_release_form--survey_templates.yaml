@@ -6,196 +6,107 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as the feedback author
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we can reach you about your feedback if needed
       type: email
       options: []
       required: true
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: phone
+      label: Phone Number
+      hint: Optional daytime phone for follow up
+      type: text
       options: []
       required: false
     - id: 5
-      name: permission_to_reuse_comments
-      label: Permission to Reuse Comments
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
+      name: service_date
+      label: Date Of Service Or Installation
+      hint: When the energy solution was provided
+      type: date
+      options: []
+      required: false
     - id: 6
-      name: permission_for_promotional_materials
-      label: Permission for Promotional Materials
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Maybe
+      name: feedback_comments
+      label: Your Feedback
+      hint: Describe your experience with the energy solution in your own words
+      type: text
+      options: []
       required: true
     - id: 7
-      name: permission_for_info_materials
-      label: Permission for Info Materials
-      hint: null
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Select the rating that best matches your experience
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
       required: false
     - id: 8
-      name: date
+      name: permission_to_reuse
+      label: Permission To Quote Your Feedback
+      hint: Allow us to quote your feedback with first name and last initial only
+      type: select_one
+      options:
+      - Yes You May Quote My Feedback
+      - No Do Not Quote My Feedback
+      required: true
+    - id: 9
+      name: promotional_use_consent
+      label: Consent For Promotional Use
+      hint: Allow use in brochures, website testimonials, or social posts
+      type: select_one
+      options:
+      - Yes I Consent to Promotional Use
+      - No I Do Not Consent
+      required: true
+    - id: 10
+      name: informational_use_consent
+      label: Consent For Informational Materials
+      hint: Allow use in case studies or informational handouts within our organization and to customers
+      type: select_one
+      options:
+      - Yes I Consent
+      - No I Do Not Consent
+      required: false
+    - id: 11
+      name: share_with_partners
+      label: Permission To Share With Energy Partners
+      hint: Allow sharing with vetted installation or utility partners for quality improvement
+      type: select_one
+      options:
+      - Yes You May Share With Partners
+      - No Do Not Share
+      required: false
+    - id: 12
+      name: attribution_preference
+      label: How Should We Attribute Your Quote
+      hint: Choose how you would like to be identified if quoted
+      type: select_one
+      options:
+      - First Name and Last Initial Only
+      - Anonymous
+      - Full Name
+      required: false
+    - id: 13
+      name: signature_date
       label: Date
-      hint: null
+      hint: Today's date as your signature date
       type: date
       options: []
       required: true
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: permission_to_reuse_comments_for_promotional_materials
-      label: Permission to Reuse Comments for Promotional Materials
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: permission_to_reuse_comments_for_info_materials
-      label: Permission to Reuse Comments for Info Materials
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: permission_to_reuse_comments_for_other_materials
-      label: Permission to Reuse Comments for Other Materials
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: other_materials
-      label: Other Materials
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: other_materials_description
-      label: Description of Other Materials
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: permission_to_share_with_other_organizations
-      label: Permission to Share with Other Organizations
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 20
-      name: permission_to_share_with_energy_providers
-      label: Permission to Share with Energy Providers
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: permission_to_share_with_other_groups
-      label: Permission to Share with Other Groups
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: other_groups
-      label: Other Groups
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: other_groups_description
-      label: Description of Other Groups
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: permission_to_share_with_customers
-      label: Permission to Share with Customers
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: permission_to_share_with_customers_description
-      label: Description of Customers
-      hint: null
-      type: note
-      options: []
-      required: false

@@ -1,206 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: unit_control_checklist
+    title: Unit Control Checklist
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: unit_name
+      label: Unit Name or Identifier
+      hint: Enter the name or code for the unit being reviewed
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: section_1
-      label: Section 1
-      hint: null
+      name: unit_location
+      label: Unit Location
+      hint: Enter the building, site, or area where the unit operates
       type: text
       options: []
       required: true
     - id: 3
-      name: unit_control_standards
-      label: Unit Control Standards
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date of this control check
+      type: date
+      options: []
       required: true
     - id: 4
-      name: task_management
-      label: Task Management
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: inspected_by
+      label: Inspected By
+      hint: Enter the name of the person performing the check
+      type: text
+      options: []
       required: true
     - id: 5
-      name: compliance_checklists
-      label: Compliance Checklists
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: review_processes
-      label: Review Processes
-      hint: null
+      name: unit_status
+      label: Unit Operational Status
+      hint: Select the current operational state of the unit
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Operational
+      - Degraded — still in service
+      - Out of service
+      - Under maintenance
+      required: true
+    - id: 6
+      name: control_standards_met
+      label: Control Standards Met
+      hint: Are the documented control standards being met?
+      type: select_one
+      options:
+      - Yes — all standards met
+      - Partially — minor gaps
+      - No — corrective action needed
       required: true
     - id: 7
-      name: unit_control_status
-      label: Unit Control Status
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: review_frequency
-      label: Review Frequency
-      hint: null
+      name: compliance_verified
+      label: Compliance Items Verified
+      hint: Have compliance checklist items been verified for this unit?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Yes — all items verified
+      - Partially verified
+      - Not yet verified
+      required: true
+    - id: 8
+      name: maintenance_up_to_date
+      label: Maintenance Up to Date
+      hint: Is scheduled maintenance current for this unit?
+      type: select_one
+      options:
+      - Yes — up to date
+      - Due soon
+      - Overdue
       required: true
     - id: 9
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: true
+      name: review_frequency
+      label: Review Frequency
+      hint: How often is this unit scheduled for control review?
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      - As needed
+      required: false
     - id: 10
-      name: review_time
-      label: Review Time
-      hint: null
-      type: time
+      name: next_review_date
+      label: Next Review Date
+      hint: Select the date for the next scheduled check
+      type: date
       options: []
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: assigned_user
-      label: Assigned
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: created_by
-      label: Created By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: modified_by
-      label: Modified By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: date
-      label: Date
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: time
-      label: Time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: unit_name
-      label: Unit Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: unit_status
-      label: Unit Status
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: unit_location
-      label: Unit Location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
       name: manager_name
-      label: Manager
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: Responsible Manager
+      hint: Enter the name of the manager responsible for this unit
+      type: text
+      options: []
       required: true
-    - id: 21
+    - id: 12
       name: manager_email
       label: Manager Email
-      hint: null
+      hint: Enter the manager's email for follow-up actions
       type: email
       options: []
-      required: true
-    - id: 22
-      name: manager_phone
-      label: Manager Phone
-      hint: null
+      required: false
+    - id: 13
+      name: corrective_actions
+      label: Corrective Actions or Comments
+      hint: Describe any issues found and actions required, if any
       type: text
       options: []
-      required: true
-    - id: 23
-      name: review_frequency_unit
-      label: Review Frequency Unit
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: review_date_unit
-      label: Review Date Unit
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: review_time_unit
-      label: Review Time Unit
-      hint: null
-      type: time
-      options: []
-      required: true
+      required: false

@@ -1,115 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: monologue_tournament_entry_form
+    title: Monologue Tournament Entry Form
     pages:
     - id: 1
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+      name: performer_name
+      label: Performer Full Name
+      hint: Enter the name to use on your competition badge and program.
+      type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We'll send your confirmation, performance time, and any schedule changes to this email.
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. A number the tournament coordinators can reach you at on event day.
       type: text
       options: []
       required: false
-    - id: 5
-      name: monologue
-      label: monologue
-      hint: null
+    - id: 4
+      name: monologue_title
+      label: Monologue Title
+      hint: Enter the title of the monologue you will perform.
       type: text
       options: []
       required: true
+    - id: 5
+      name: playwright
+      label: Playwright or Author
+      hint: Enter the name of the playwright or author who wrote the monologue.
+      type: text
+      options: []
+      required: false
     - id: 6
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: monologue_text
+      label: Monologue Text
+      hint: Paste the full text of the monologue so the judges can review the material.
+      type: text
+      options: []
       required: true
     - id: 7
-      name: description
-      label: description
-      hint: null
-      type: note
-      options: []
+      name: category
+      label: Category
+      hint: Choose the category that best fits your monologue.
+      type: select_one
+      options:
+      - Comedy
+      - Drama
+      - Classical
+      - Contemporary
+      - Original Work
       required: true
     - id: 8
-      name: submitted_at
-      label: submitted_at
-      hint: null
-      type: date
-      options: []
+      name: division
+      label: Age Division
+      hint: Select the division you are entering.
+      type: select_one
+      options:
+      - Youth
+      - Adult
+      - Open
       required: true
     - id: 9
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: submitted_time
-      label: submitted_time
-      hint: null
-      type: time
+      name: performance_length
+      label: Estimated Performance Length
+      hint: Enter how long the monologue runs, in minutes.
+      type: number
       options: []
       required: false
-    - id: 11
-      name: submitted_to
-      label: submitted_to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: submitted_at
-      label: submitted_at
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: submitted_at
-      label: submitted_at
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: form_submitted_at
-      label: form_submitted_at
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 10
+      name: notes
+      label: Notes
+      hint: Add anything the coordinators should know, such as stage directions, props, or scheduling requests.
+      type: note
+      options: []
       required: false

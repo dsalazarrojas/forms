@@ -4,181 +4,120 @@ inputSchema:
     title: Packaging Materials Testing Registration Form
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
-      type: text
+      name: testing_registration_intro
+      label: Packaging Materials Testing Registration
+      hint: Register a batch of packaging material for testing and tell us what your lab needs to check.
+      type: note
       options: []
       required: false
     - id: 2
-      name: name
-      label: full_name
-      hint: null
+      name: registrant_name
+      label: Registrant Name
+      hint: The name of the person registering the testing request. Required.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: The email address where the lab will send updates and the final report. Required.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone
+      hint: An optional contact number in case the lab needs to confirm details.
       type: text
       options: []
       required: false
     - id: 5
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
+      name: company_name
+      label: Company Name
+      hint: The company or organization requesting the test (optional).
+      type: text
       options: []
       required: false
     - id: 6
-      name: date_of_submission
-      label: date_of_submission
-      hint: null
-      type: date
+      name: material_name
+      label: Material or Product Name
+      hint: The name of the packaging material, for example "Laminated PET tray". Required.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: material_type
+      label: Material Type
+      hint: The main material family of the packaging. Required.
+      type: select_one
+      options:
+      - Paper and board
+      - Plastic
+      - Metal
+      - Glass
+      - Multi-layer
+      - Other
+      required: true
+    - id: 8
+      name: test_type
+      label: Test Type
+      hint: The type of testing you are registering for. Required.
+      type: select_one
+      options:
+      - Migration test
+      - Mechanical test
+      - Chemical analysis
+      - Shelf-life study
+      - Other
+      required: true
+    - id: 9
+      name: test_standard
+      label: Test Standard or Reference
+      hint: Any standard or internal method to test against, for example EN 1186 or a customer spec.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: test_type
-      label: test_type
-      hint: null
+    - id: 10
+      name: sample_quantity
+      label: Sample Quantity
+      hint: How many samples you are providing or expect to provide.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: samples_provided
+      label: Samples Provided?
+      hint: Have the samples already been sent to the lab? Required.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 8
-      name: location
-      label: location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: test_details
-      label: test_details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 12
-      name: submitted_to
-      label: submitted_to
-      hint: null
+      name: location
+      label: Testing Location
+      hint: The lab site or facility where the samples will be tested, if known.
       type: text
       options: []
       required: false
     - id: 13
-      name: submitted_at
-      label: submitted_at
-      hint: null
+      name: submission_date
+      label: Submission Date
+      hint: The date the registration is submitted (auto-filled where available).
       type: date
       options: []
       required: false
     - id: 14
-      name: submitted_by_at
-      label: submitted_by_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: submission_date
-      label: submission_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: submission_time
-      label: submission_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: submission_time_at
-      label: submission_time_at
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: submission_at
-      label: submission_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: submission_by_at
-      label: submission_by_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: submission_date_time
-      label: submission_date_time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: submission_date_time_at
-      label: submission_date_time_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: submission_time
-      label: submission_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: submission_date_at
-      label: submission_date_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: submission_by
-      label: submission_by
-      hint: null
+      name: notes
+      label: Notes
+      hint: Any additional instructions, batch numbers, or context for the lab.
       type: text
       options: []
       required: false
-    - id: 25
-      name: submission_at
-      label: submission_at
-      hint: null
+    - id: 15
+      name: submitted_to
+      label: Submitted To
+      hint: The lab or department this registration is addressed to (optional).
       type: text
       options: []
       required: false

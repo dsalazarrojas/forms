@@ -1,35 +1,39 @@
-# equipment_evaluation_form - Help Guide
+# Customer Equipment Satisfaction Survey - Help Guide
+
 ## Purpose
-The equipment_evaluation_form is used to gather customer feedback on the performance, reliability, and overall satisfaction of equipment or services provided. This form helps in identifying areas of improvement and ensuring that the equipment meets the customer's expectations.
+
+This survey collects your honest evaluation of equipment you have purchased or used, covering performance, reliability, value, and ease of use. Your ratings feed directly into our product selection and supplier reviews, and specific comments are shared with the relevant product team. It takes about three minutes — only the equipment name and an overall score are required.
 
 ## How To Complete This Form
-To complete this form accurately, follow these steps:
 
-1.  Enter the name of the equipment or item being evaluated.
-2.  Select the type of equipment or service being evaluated.
-3.  Provide a rating (1-5) for the performance of the equipment based on its functionality and quality.
-4.  Provide a rating (1-5) for the reliability of the equipment based on its durability and consistency.
-5.  Provide a rating (1-5) for the value for money rating of the equipment, considering its price and quality.
-6.  Provide a rating (1-5) for the ease of use of the equipment, considering how easy or difficult it is to operate.
-7.  Provide an overall rating (1-5) of the equipment based on your satisfaction.
-8.  Add any comments or feedback about the equipment or service.
-9.  Select the person assigned to evaluate the equipment, if applicable.
+1. Enter the equipment's name or model number from its label.
+2. Note the category it belongs to (tool, appliance, machine, and so on).
+3. Score performance, reliability, value for money, and ease of use on the 1–5 scale described in each hint.
+4. Give your bottom-line overall rating (required).
+5. Add comments with concrete examples — what failed, what impressed you.
+6. Answer the recommendation question last; it should reflect everything above.
 
 ## Field-by-Field Explanation
 
-* **Item name** (`item_name`, Text, Optional): Enter the name of the equipment or item being evaluated.
-* **Equipment type** (`equipment_type`, Text, Optional): Select the type of equipment or service being evaluated.
-* **Performance rating** (`performance_rating`, Number, Optional): Provide a rating (1-5) for the performance of the equipment based on its functionality and quality.
-* **Reliability rating** (`reliability_rating`, Number, Optional): Provide a rating (1-5) for the reliability of the equipment based on its durability and consistency.
-* **Value for money rating** (`value_rating`, Number, Optional): Provide a rating (1-5) for the value for money rating of the equipment, considering its price and quality.
-* **Ease of use** (`ease_of_use`, Number, Optional): Provide a rating (1-5) for the ease of use of the equipment, considering how easy or difficult it is to operate.
-* **Overall rating** (`overall_rating`, Number, Optional): Provide an overall rating (1-5) of the equipment based on your satisfaction.
-* **Comments** (`comments`, Text, Optional): Add any comments or feedback about the equipment or service.
-* **Assigned to** (`assigned_to`, Select One, Optional): Select the person assigned to evaluate the equipment, if applicable.
+* **Equipment Name or Model** (text, required): The exact model so we can match your feedback to the right product.
+* **Equipment Category** (text): The type of equipment, which routes your survey internally.
+* **Performance Rating (1-5)** (number): How well it does its primary job.
+* **Reliability Rating (1-5)** (number): Breakdowns, downtime, and consistency over time.
+* **Value for Money Rating (1-5)** (number): Price versus what you received.
+* **Ease of Use Rating (1-5)** (number): Setup, controls, and day-to-day handling.
+* **Overall Rating (1-5)** (number, required): Your combined verdict.
+* **Comments** (text): Specific examples supporting your scores.
+* **Would You Recommend This Equipment?** (select_one): Yes, probably, not sure, or no.
 
 ## Tips
 
-* Be honest and thorough while completing the form to provide valuable feedback.
-* Select the correct type of equipment or service being evaluated from the options provided.
-* Use the ratings scale consistently, for example, if you rate the performance as 4, then also rate the reliability and value for money as 4.
-* If you have any comments or feedback, please be specific and provide examples to support your ratings.
+* Rate each category independently — a reliable machine can still be poor value, and that difference is exactly what we need to see.
+* If the equipment failed early, say when and how in the comments; timelines matter more than adjectives.
+* One survey per piece of equipment, please — combined entries are hard to attribute.
+
+## Before publishing
+
+- Decide who reads low ratings (1–2) and how quickly; a satisfaction survey that never triggers follow-up trains customers to stop responding.
+- This survey is feedback collection, not a warranty claim or service request — publish the correct channel for repairs alongside it so urgent issues do not die in a survey queue.
+- Report results as aggregates; individual responses may contain identifiable opinions and should not be shared with suppliers verbatim without consent.
+- Keep the 1–5 scale wording identical everywhere this survey is reused so scores stay comparable across products and time.

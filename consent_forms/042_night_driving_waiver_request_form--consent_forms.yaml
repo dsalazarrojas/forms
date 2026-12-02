@@ -1,66 +1,137 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: Night_Driving_Waiver_Request_Form
+    title: Night Driving Waiver Request Form
     pages:
     - id: 1
-      name: night_driving_waiver_request
-      label: Night Driving Waiver Request
-      hint: null
-      type: select_multiple
-      options:
-      - Select an option
-      - Another Option
-      - Yet Another Option
-      required: false
+      name: driver_name
+      label: Driver Full Name
+      hint: The person whose restriction would be waived.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Confirms whether age-based rules such as graduated license curfews apply.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: license_number
+      label: Driver License Number
+      hint: Lets the reviewer verify your record and standing.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: phone_number
+      label: Phone Number
+      hint: For questions about your request or its conditions.
+      type: tel
+      options: []
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Where the written decision will be sent.
       type: email
       options: []
       required: false
     - id: 6
-      name: waiver
-      label: Waiver
-      hint: null
+      name: restriction_type
+      label: Current Restriction
+      hint: Which rule you are asking to have waived.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Graduated license nighttime curfew
+      - Employer no-night-driving policy
+      - Medical provider advisory
+      - Other (explain in comments)
+      required: true
     - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: waiver_reason
+      label: Reason for the Waiver
+      hint: The grounds reviewers can usually accept.
+      type: select_one
+      options:
+      - Travel to or from work
+      - School or classes
+      - Family caregiving
+      - Emergency response duties
+      - Other (explain in comments)
+      required: true
     - id: 8
-      name: submit
-      label: Submit
-      hint: null
+      name: requested_schedule
+      label: Requested Night Driving Schedule
+      hint: The exact days and hours you need to drive, e.g. 10 pm to midnight, Tuesday through Saturday.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: route_description
+      label: Typical Route
+      hint: Roads and approximate distance so the reviewer can judge the routes involved.
       type: text
       options: []
       required: false
+    - id: 10
+      name: safety_measures
+      label: Safety Measures You Commit To
+      hint: Check every measure you will follow while driving at night.
+      type: select_multiple
+      options:
+      - No passengers unless required
+      - No phone use while driving
+      - Well-lit planned routes
+      - Headlights and signals checked before each trip
+      - Rested before driving — no fatigued trips
+      required: true
+    - id: 11
+      name: risk_acknowledgment
+      label: Risk Acknowledgment
+      hint: Confirms you understand night driving carries higher crash risk.
+      type: select_one
+      options:
+      - I understand the higher risk of night driving and accept responsibility for trips under this waiver
+      - I do not accept
+      required: true
+    - id: 12
+      name: guardian_supervisor_name
+      label: Guardian or Supervisor Name
+      hint: Required when a parent, guardian, or employer must co-sign this request.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: additional_comments
+      label: Additional Comments
+      hint: Context the questions above did not capture.
+      type: note
+      options: []
+      required: false
+    - id: 14
+      name: driver_signature
+      label: Driver Signature
+      hint: Type your full name to sign this request and its acknowledgments.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: request_date
+      label: Date of Request
+      hint: When you submitted, so approvals can carry an expiry or review date.
+      type: date
+      options: []
+      required: true

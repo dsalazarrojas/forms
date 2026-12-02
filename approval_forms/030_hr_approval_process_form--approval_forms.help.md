@@ -1,40 +1,24 @@
-The purpose of the "hr_approval_process_form" is to facilitate the approval process for employee requests, ensuring that all necessary information is collected and processed efficiently. This form is designed to gather details from employees, such as their name, job title, department, request date, approver's name, email, and phone number, as well as any additional notes. It is crucial that this form is filled out accurately and completely to ensure that approvers have the necessary information to make informed decisions.
-
-## hr_approval_process_form - Help Guide
+# HR Approval Request Form - Help Guide
 
 ## Purpose
-The "hr_approval_process_form" is a crucial document used for employee requests, ensuring that all necessary information is collected and processed efficiently.
+This form lets employees route a request to an HR approver for review. It is used by staff to submit items that need approval and by managers or HR to track and respond. It collects employee identity, department, approver details, and a description of the request.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-* Please fill out all the required fields, marked as such.
-* Enter your employee name and job title.
-* Select your department from the available options.
-* Enter the date of your request.
-* Provide the name and email of the person you have designated to approve your request.
-* Enter your approver's phone number.
-* If you have any additional notes or comments, you can include them in the "Notes" field, but this is optional.
+1. Enter your name, job title, and department.
+2. Fill in the request date and the approver's name and email.
+3. Add a desired approval date and the approver's phone if known.
+4. Describe your request in the notes field and submit.
 
 ## Field-by-Field Explanation
-* **Employee Name** (`employee_name`, text, required): Enter your full name as it appears on your employee ID or badge.
-* **Job Title** (`job_title`, text, required): Enter your official job title as assigned by your department or manager.
-* **Department** (`department`, select_one, required): Select your department from the available options:
-	+ Marketing
-	+ Sales
-	+ Support
-	+ Finance
-	+ Human Resources
-* **Request Date** (`request_date`, date, required): Enter the date you submitted your request.
-* **Approver Name** (`approver_name`, text, required): Enter the name of the person designated to approve your request.
-* **Approver Email** (`approver_email`, email, required): Enter the email address of the approver.
-* **Approval Date** (`approval_date`, date, required): Enter the date the approval was given or expected to be given.
-* **Approver Phone** (`approver_phone`, text, required): Enter the phone number of the approver.
-* **Notes** (`notes`, text, optional): Enter any additional comments or notes about your request.
+* **Employee Name**: Your full name as it appears in HR records.
+* **Job Title**: Your current role.
+* **Department**: Select from Marketing, Sales, Support, Finance, Human Resources, or Operations.
+* **Request Date**: Date you are submitting the request.
+* **Approver Name**: Who should approve this request.
+* **Approver Email**: Work email of the approver.
+* **Desired Approval Date**: When you need a decision by (optional).
+* **Approver Phone**: Approver's phone if known (optional).
+* **Request Details and Notes**: Description of the request and any supporting details.
 
-## Tips
-* Double-check the department and approver's details to ensure accuracy.
-* Make sure to include any necessary dates, including the request date and approval date.
-* If you have any further questions or concerns, contact your HR department or manager.
-
-This form is designed to provide clear and concise information for both employees and approvers, ensuring that the approval process is efficient and well-organized.
+## Before publishing
+Route approvals according to your HR policy before publishing — confirm who can approve which request types and whether supporting documents are needed elsewhere. This form records a request; it does not itself grant employment approval or imply policy compliance. Limit access to employee and approver contact data, and follow your retention rules for HR records. Show expected response times next to the form so employees know when to follow up.

@@ -1,65 +1,26 @@
-# Workplace Incident Records Release Form - Help Guide
+# Workplace Incident Records Release Form — Help
+
 ## Purpose
-This form is for recording and documenting workplace incidents. It captures essential information about the incident, including date, location, nature, and resolution. The form helps track and manage incidents, ensuring accurate and thorough documentation.
-## How To Complete This Form
-To complete this form, follow these steps:
 
-* Review the incident details carefully and ensure you are reporting the incident accurately.
-* Fill in the required fields, including incident date, location, nature, and resolution.
-* Select the relevant options from the provided drop-down menus for incident nature, investigation, resolution, status, category, and priority.
-* Enter any relevant comments or additional information about the incident.
-* Sign and date your report to confirm that it has been completed and reviewed.
+This form records a workplace incident and tracks its release through review. The reporter documents what happened, when and where, who was involved, and whether there were injuries. The safety team, supervisor, or HR then adds the investigation, resolution, and corrective actions, and an authorized person records the review and release of the records at the end. It is an internal record-keeping tool, not a regulator-mandated filing.
 
-## Field-by-Field Explanation
-### Incident Description (1)
-* **Incident Description**: A text field to provide a clear and concise description of the incident.
-### Incident Date (2)
-* **Incident Date**: A date field to enter the date the incident occurred.
-### Incident Time (3)
-* **Incident Time**: A time field to enter the time the incident occurred.
-### Incident Location (4)
-* **Incident Location**: A text field to enter the location where the incident occurred.
-### Incident Nature (5)
-* **Incident Nature**: A drop-down menu to select the nature of the incident from the provided options.
-### Incident Investigation (6)
-* **Incident Investigation**: A drop-down menu to select the investigation type from the provided options.
-### Incident Report Date (7)
-* **Incident Report Date**: A date field to enter the date the incident was reported.
-### Incident Resolution (8)
-* **Incident Resolution**: A drop-down menu to select the resolution of the incident from the provided options.
-### Incident Status (9)
-* **Incident Status**: A drop-down menu to select the status of the incident from the provided options.
-### Incident Category (10)
-* **Incident Category**: A drop-down menu to select the category of the incident from the provided options.
-### Incident Priority (11)
-* **Incident Priority**: A drop-down menu to select the priority of the incident from the provided options.
-### Incident Reporter (12)
-* **Incident Reporter**: A text field to enter the name of the person who reported the incident.
-### Incident Supervisor (13)
-* **Incident Supervisor**: A text field to enter the name of the person supervising the incident.
-### Incident Safety Officer (14)
-* **Incident Safety Officer**: A text field to enter the name of the person responsible for safety.
-### Incident Comments (15)
-* **Incident Comments**: A text field to provide any additional comments or information about the incident.
-### Additional Comments (16)
-* **Additional Comments**: A text field to provide any further comments or information about the incident.
-### Reviewed By (17)
-* **Reviewed By**: A text field to enter the name of the person reviewing the incident.
-### Date Reviewed (18)
-* **Date Reviewed**: A date field to enter the date the incident was reviewed.
-### Verified By (19)
-* **Verified By**: A text field to enter the name of the person verifying the incident.
-### Date Verified (20)
-* **Date Verified**: A date field to enter the date the incident was verified.
-### Reported By (21)
-* **Reported By**: A text field to enter the name of the person who reported the incident.
-### Report Date (22)
-* **Report Date**: A date field to enter the date the incident was reported.
-### Review Date (23)
-* **Review Date**: A date field to enter the date the incident was reviewed.
-### Released By (24)
-* **Released By**: A text field to enter the name of the person releasing the incident.
-### Release Date (25)
-* **Release Date**: A date field to enter the date the incident was released.
+## Field-by-field guide
 
-Please note that all fields with a required attribute of "false" are optional.
+- **Incident Date, Incident Time, Incident Location** (required): When and where it happened. Location should be specific enough for someone who was not there to find it.
+- **Incident Description** (required): The most important field. Describe events factually and in order, and leave out opinions about who is to blame — that judgment belongs in the investigation, not the initial report.
+- **Incident Category** (required): Best match from the list. Choose Other only if none fit.
+- **Incident Nature** (required): Accident, near miss, unsafe condition, or unsafe act. A near miss is worth recording even though nothing was damaged.
+- **Incident Severity** (required): Rate the outcome (or potential outcome) honestly — Critical should be reserved for serious harm.
+- **Were Any Injuries Involved? / Describe the Injuries**: Answer Yes if anyone was hurt, however minor. If Yes, describe what happened clinically — the injury and who was affected, not personal details beyond what is needed.
+- **Reported By, Reporter Role or Title, Report Date** (required): Who filed the report and when, so it is traceable.
+- **Supervisor Notified**: Who was told about the incident, if anyone.
+- **Investigation Status, Investigation Findings, Resolution, Corrective Actions, Reviewed By, Date Reviewed, Released By, Release Date**: Official-use fields for the safety team, supervisor, or HR. The reporter normally leaves these blank.
+- **Comments**: Anything relevant that does not fit the other fields.
+
+## Before publishing
+
+- **Internal record, not a compliance filing**: Recording an incident in this form does not satisfy any regulator's reporting duty. If serious injuries or other events are legally reportable in your jurisdiction, run that reporting process separately and on time.
+- **Blame-free reporting**: State in your materials that the purpose is to understand and prevent, not to attribute blame. Reports written under that expectation are more complete and more accurate.
+- **Health information**: The injuries fields can capture health data. Keep them limited to what is operationally needed, restrict access to the responses, and retain records only as long as your organization's policy and applicable law allow.
+- **Release authority**: "Released By" should be restricted to named, authorized people. Decide who may release records (for example, HR or the safety manager) and communicate it internally, since releasing incident records can have legal consequences.
+- **Record retention**: Workplace incident records are often subject to retention requirements. Confirm how long you will keep them and how they will be disposed of before publishing.

@@ -1,119 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: pest_control_service_check_out_form
+    title: Pest Control Service Checkout Form
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: null
+      label: Customer First Name
+      hint: Enter the first name of the customer receiving the service.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Customer Last Name
+      hint: Enter the last name of the customer receiving the service.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Customer Email Address
+      hint: Enter the email where the receipt and service summary should be sent.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Customer Phone Number
+      hint: Enter the phone number including area code for service follow-up.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
       name: service_date
       label: Service Date
-      hint: null
+      hint: Select the date the pest control service was performed.
       type: date
       options: []
       required: true
     - id: 6
       name: service_time
       label: Service Time
-      hint: null
+      hint: Select the time the service was completed for record keeping.
       type: time
       options: []
       required: true
     - id: 7
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how the customer is paying for this visit.
       type: select_one
       options:
-      - Credit
-      - Debit
+      - Credit Card
+      - Debit Card
       - Cash
+      - Check
+      - Account Billing
       required: true
     - id: 8
       name: service_provider
-      label: Service Provider
-      hint: null
+      label: Service Provider or Technician Name
+      hint: Enter the full name of the technician who performed the service.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: notes
-      label: Notes
-      hint: null
+      label: Service Notes
+      hint: Note treatments applied, areas serviced, or follow-up instructions for the customer.
       type: note
       options: []
       required: false
     - id: 10
       name: total_charge
-      label: Total Charge
-      hint: null
+      label: Total Service Charge
+      hint: Enter the total charge for this visit in dollars, numbers only.
       type: number
       options: []
       required: true
     - id: 11
       name: payment_amount
-      label: Payment Amount
-      hint: null
+      label: Amount Paid Today
+      hint: Enter the amount the customer is paying at checkout.
       type: number
       options: []
       required: true
     - id: 12
       name: balance
-      label: Balance
-      hint: null
+      label: Remaining Balance
+      hint: Enter the remaining balance after today's payment, or 0 if paid in full.
       type: number
       options: []
-      required: true
+      required: false
     - id: 13
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Select the current payment status for this service visit.
       type: select_one
       options:
-      - Paid
-      - Partial
+      - Paid in Full
+      - Partial Payment
+      - Billed to Account
       required: true
     - id: 14
       name: customer_signature
-      label: Customer Signature
-      hint: null
-      type: select_multiple
-      options:
-      - Signature 1
-      - Signature 2
+      label: Customer Acknowledgment
+      hint: Type the customer's full name to confirm service was completed and charges were reviewed.
+      type: text
+      options: []
       required: true
     - id: 15
       name: service_provider_signature
-      label: Service Provider Signature
-      hint: null
-      type: select_multiple
-      options:
-      - Signature 1
-      - Signature 2
+      label: Technician Acknowledgment
+      hint: Type the technician's full name to confirm the service details and amounts are accurate.
+      type: text
+      options: []
       required: true

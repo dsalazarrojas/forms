@@ -1,39 +1,32 @@
-# Cultural Festival Vendor Intake Form - Help Guide
+# Cultural Festival Vendor Intake — Help Guide
+
 ## Purpose
-The Cultural Festival Vendor Intake Form is designed to gather information from vendors who want to participate in the cultural festival. This form aims to provide festival organizers with the necessary details to promote the vendors and their products effectively.
+This form is how artisans, food vendors, and performers apply to take part in the cultural festival. Organizers use it to build the vendor program listings, plan booth placement, and contact accepted vendors with next steps. You provide your business name, a description of what you sell or perform, your category, price range, and contact details.
 
 ## How To Complete This Form
-
-1. Fill in the required fields: vendor information, product description, price, and contact information.
-2. Add any additional product features that you want to showcase at the festival.
-3. Provide any social media links where your audience can find you online.
-4. Add any additional details about your products and yourself.
+1. Enter your business or vendor name exactly as you want it to appear in the festival program.
+2. Name the person organizers should contact, then add your email and phone number.
+3. Describe what you offer in two or three sentences and select every vendor category that fits.
+4. Optionally list the items you will feature, plus links to your website, social media, and product photos.
+5. Add your typical price range so visitors know what to expect.
 
 ## Field-by-Field Explanation
-### 1. **Vendor Information** (required)
-- **Vendor Info** (text): Please enter your name and any other information about yourself that you'd like to share with the festival organizers and audience.
-### 2. **Product Information** (required)
-- **Product-Info** (text): Describe your products in 2-3 sentences, including their type and any unique features.
-### 3. **Contact Information** (required)
-- **Contact Info** (text): Enter a valid email address and a 10-digit US phone number.
-### 4. **Product Features** (optional)
-- **Product Features** (select multiple): Choose any of the following options that describe your products: Cultural Food, Traditional Artisanal Products, Music, or Cultural Performers.
-### 5. **Social Media Links** (optional)
-- **Social Media Links** (select one): Choose one of the following options: Facebook, Instagram, or YouTube.
-### 6. **Image** (optional)
-- **Image** (text): You can add a brief description of your image or product.
-### 7. **Website** (optional)
-- **Website** (text): Enter your website URL.
-### 8. **Email** (required)
-- **Email** (email): Enter a valid email address.
-### 9. **Phone** (required)
-- **Phone** (text): Enter a 10-digit US phone number.
-### 10. **Address** (optional)
-- **Address** (text): Enter your business address.
-### 11. **Product Description** (optional)
-- **Product Description** (text): Describe your products in more detail, including their features and benefits.
-### 12. **Price** (optional)
-- **Price** (number): Enter the price of your product.
-### 13. **Additional Tips**
-- **Please make sure to fill in the required fields to ensure your vendor information is complete.**
-- **You can add any additional details that you think would be helpful for the festival organizers and audience to know.**
+*   **Business or Vendor Name** (`vendor_info`, text, required): The public name used in the program, maps, and announcements.
+*   **Contact Person** (`vendor_contact_info`, text, required): Who receives acceptance decisions and booth logistics.
+*   **Product Description** (`vendor_product_description`, text, required): A short summary of your offering; organizers may edit it into your listing.
+*   **Vendor Category** (`vendor_product_features`, select multiple, required): Where you fit in the festival layout and program — choose all that apply.
+*   **Menu or Product List** (`vendor_product_info`, text, optional): The specific items you plan to feature at your booth.
+*   **Social Media Link** (`vendor_social_media_links`, text, optional): The web address of your main profile, which may be linked from your listing.
+*   **Product Photos Link** (`vendor_image`, text, optional): A link to photos of your work or your logo for promotional use if you are accepted.
+*   **Website** (`vendor_website`, text, optional): Your business website, linked from your listing if provided.
+*   **Email Address** (`vendor_email`, email, required): Where application updates and booth information are sent.
+*   **Phone Number** (`vendor_phone`, text, required): For time-sensitive coordination before and during the festival.
+*   **Business Address** (`vendor_address`, text, optional): Your business or studio address, if you have one.
+*   **Typical Price Range** (`vendor_product_price`, text, optional): What most of your items cost, shown to help visitors plan their spending.
+
+## Before Publishing
+*   Submitting this form is an application, not a booth confirmation — acceptance, fees, and site assignments are communicated separately, and confirmation emails should say so.
+*   Food vendors are responsible for their own health-department permits and food-handling certifications; this form does not collect or verify permit numbers (add a field if your event requires proof up front).
+*   Edit the Vendor Category options to match your festival's actual programming zones before publishing.
+*   Photos and links submitted may be used in promotional materials — confirm you have the right to publish vendor images, and state that policy on your site.
+*   No fees are collected through this form; booth payments should be invoiced through your normal payment process after acceptance.

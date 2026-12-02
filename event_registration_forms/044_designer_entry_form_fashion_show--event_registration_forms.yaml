@@ -1,61 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: designer_entry_form_fashion_show
+    title: Fashion Show Designer Entry Form
     pages:
     - id: 1
       name: designer_info
-      label: Designers Info
-      hint: null
+      label: Designer Name And Background
+      hint: Your name plus a short bio — training, labels you have worked with, and any shows or stockists.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: organization
-      label: Organization
-      hint: null
+      label: Brand Or Fashion House
+      hint: The label the collection will show under, if different from your own name. Leave blank for independent entries.
       type: text
       options: []
       required: false
     - id: 3
       name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      label: Contact Email
+      hint: We send selection decisions and production schedules here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: availability
-      label: Availability
-      hint: null
+      label: Rehearsal And Show-Day Availability
+      hint: Which fitting, rehearsal, and show-day dates you can commit to. Selection depends on it.
       type: text
       options: []
       required: false
     - id: 5
       name: collection_name
       label: Collection Name
-      hint: null
+      hint: The title of the collection you are entering, plus its theme or inspiration in a sentence or two.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: num_looks
       label: Number Of Looks
-      hint: null
+      hint: How many complete looks you would bring to the runway. Most shows slot between 6 and 12 per designer.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: market_segment
       label: Market Segment
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: The category your collection is designed for.
+      type: select_one
+      options:
+      - Womenswear
+      - Menswear
+      - Kidswear
+      - Unisex
+      - Accessories & Footwear
+      - Bridal
+      - Other
+      required: true
     - id: 8
       name: sketches_and_images
-      label: Sketches And Images
-      hint: null
+      label: Lookbook Or Portfolio Links
+      hint: Links to sketches, lookbook, or past-show footage. This form does not accept file uploads, so share hosted links.
       type: text
       options: []
       required: false

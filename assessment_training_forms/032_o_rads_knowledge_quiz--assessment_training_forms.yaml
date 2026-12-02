@@ -1,186 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: o_rads_knowledge_quiz
+    title: O-RADS Knowledge Quiz
     pages:
     - id: 1
-      name: o_rads_training
-      label: o_rads_training
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter your full name as it should appear on the quiz record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: o_rads_definition
-      label: o_rads_definition
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: participant_email
+      label: Participant Email
+      hint: Enter an email where results can be sent, if applicable.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: o_rads_categories
-      label: o_rads_categories
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: o_rads_abbreviations
-      label: o_rads_abbreviations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: o_rads_terminology
-      label: o_rads_terminology
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: o_rads_clinical_scenario
-      label: o_rads_clinical_scenario
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: o_rads_clinical_scenario_time
-      label: o_rads_clinical_scenario_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: o_rads_knowledge_question
-      label: o_rads_knowledge_question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: o_rads_knowledge_question_answer
-      label: o_rads_knowledge_question_answer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: o_rads_knowledge_question_answer_type
-      label: o_rads_knowledge_question_answer_type
-      hint: null
+      name: role
+      label: Role or Training Level
+      hint: Choose the option that best describes your current role.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Medical student
+      - Radiology resident
+      - Sonographer
+      - Attending radiologist
+      - Other clinician
       required: false
-    - id: 11
-      name: o_rads_knowledge_question_note
-      label: o_rads_knowledge_question_note
-      hint: null
-      type: note
+    - id: 4
+      name: quiz_date
+      label: Quiz Date
+      hint: Select the date you are taking this quiz.
+      type: date
       options: []
+      required: true
+    - id: 5
+      name: what_does_o_rads_stand_for
+      label: What does O-RADS stand for?
+      hint: Choose the correct expansion of the abbreviation.
+      type: select_one
+      options:
+      - Ovarian-Adnexal Reporting and Data System
+      - Ovarian Assessment and Diagnostic System
+      - Ovarian Research and Detection Score
+      - Ovarian Anomaly and Risk Determination Scale
+      required: true
+    - id: 6
+      name: o_rads_purpose
+      label: What is the primary purpose of O-RADS?
+      hint: Select the best description of what O-RADS is designed to do.
+      type: select_one
+      options:
+      - Provide a standardized system for describing ovarian and adnexal lesions and their risk
+      - Measure ovarian hormone levels from blood tests
+      - Replace the need for any imaging in pelvic assessment
+      - Diagnose ovarian cancer without follow-up
+      required: true
+    - id: 7
+      name: o_rads_categories
+      label: Which O-RADS categories indicate higher suspicion? Select all that apply
+      hint: Check every category that reflects higher suspicion for malignancy.
+      type: select_multiple
+      options:
+      - O-RADS 4 — intermediate risk
+      - O-RADS 5 — high risk
+      - O-RADS 2 — almost certainly benign
+      - O-RADS 3 — low risk
+      required: true
+    - id: 8
+      name: lexicon_question
+      label: Which terms are part of the O-RADS ultrasound lexicon? Select all that apply
+      hint: Check terms that are actually used in the O-RADS lexicon.
+      type: select_multiple
+      options:
+      - Simple cyst
+      - Dermoid or mature cystic teratoma features
+      - Solid lesion with acoustic shadowing
+      - Random laboratory value with no imaging correlate
+      required: true
+    - id: 9
+      name: management_principle
+      label: How does management generally change as the O-RADS category increases?
+      hint: Choose the principle that best describes management by category.
+      type: select_one
+      options:
+      - Higher categories generally lead to more urgent or specialized follow-up and referral
+      - All categories are managed the same regardless of risk
+      - Higher categories mean imaging is no longer needed
+      - Category 5 lesions are always left without follow-up
+      required: true
+    - id: 10
+      name: clinical_scenario
+      label: A 34-year-old patient has a 3 cm simple cyst with no solid components on ultrasound. Which approach aligns with O-RADS guidance?
+      hint: Select the approach most consistent with a low-risk simple cyst.
+      type: select_one
+      options:
+      - Document as low-risk (O-RADS 2) and follow routine or conservative management per local protocol
+      - Classify as high risk and recommend immediate surgery without clinical correlation
+      - Ignore imaging features and base the category on the patient's age alone
+      - Report as indeterminate regardless of features to avoid a category
+      required: true
+    - id: 11
+      name: confidence_level
+      label: How confident are you in your O-RADS knowledge?
+      hint: Rate your confidence to help the instructor plan further teaching.
+      type: select_one
+      options:
+      - Not confident — need more instruction
+      - Somewhat confident
+      - Confident
+      - Very confident
       required: false
     - id: 12
-      name: o_rads_knowledge_question_note_2
-      label: o_rads_knowledge_question_note_2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: o_rads_education_training
-      label: o_rads_education_training
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: o_rads_education_training_2
-      label: o_rads_education_training_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: o_rads_education_training_3
-      label: o_rads_education_training_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: o_rads_education_training_4
-      label: o_rads_education_training_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: o_rads_education_training_5
-      label: o_rads_education_training_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: o_rads_education_training_6
-      label: o_rads_education_training_6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: o_rads_education_training_7
-      label: o_rads_education_training_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: o_rads_education_training_8
-      label: o_rads_education_training_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: o_rads_education_training_9
-      label: o_rads_education_training_9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: o_rads_education_training_10
-      label: o_rads_education_training_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: o_rads_education_training_11
-      label: o_rads_education_training_11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: o_rads_education_training_12
-      label: o_rads_education_training_12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: o_rads_review
-      label: o_rads_review
-      hint: null
+      name: comments
+      label: Comments or Questions About O-RADS
+      hint: Add any concepts you would like reviewed in the next session.
       type: text
       options: []
       required: false

@@ -1,81 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: pac
+    title: Service Request and Scheduling Form
     pages:
     - id: 1
       name: service_type
       label: Service Type
-      hint: null
+      hint: Select the service you are requesting.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Installation
+      - Maintenance or repair
+      - Inspection
+      - Consultation
+      - Other
+      required: true
     - id: 2
-      name: name
+      name: requester_name
       label: Full Name
-      hint: null
+      hint: Your full name so we can address your request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: requester_email
+      label: Email Address
+      hint: Where we send confirmation and updates about your request.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: requester_phone
+      label: Phone Number
+      hint: A phone number where we can reach you if needed. Optional.
       type: text
       options: []
       required: false
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: service_location
+      label: Service Location
+      hint: Select where the service should be provided.
+      type: select_one
+      options:
+      - At my home or business
+      - At a service center
+      - Remote or online
+      - Other
+      required: true
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: address
-      label: Address
-      hint: null
+      name: service_address
+      label: Service Address
+      hint: Street address where the service will be performed, if it is on-site.
       type: text
       options: []
       required: false
+    - id: 7
+      name: preferred_date
+      label: Preferred Date
+      hint: Select the date you would like the service to take place.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: preferred_time
+      label: Preferred Time
+      hint: Select a preferred time slot, if you have one. Optional.
+      type: time
+      options: []
+      required: false
     - id: 9
-      name: service_location
-      label: Service Location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: request_details
+      label: Request Details
+      hint: Describe the service or support you need so we can prepare.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: service_type
-      label: Service Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know before confirming your request.
+      type: note
+      options: []
       required: false

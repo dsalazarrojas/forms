@@ -1,40 +1,31 @@
 # Workforce Agility Benchmark Survey - Help Guide
+
 ## Purpose
-This guide will walk you through the purpose and completion instructions for the Workforce Agility Benchmark Survey.
+This survey measures how well employees and teams can adapt to change, so the organization can benchmark its workforce agility. Employees complete it to share how often they receive feedback, how effectively their team communicates and collaborates, and what helps or limits their ability to adapt. The results help leaders identify where training, tools, or processes should improve.
 
 ## How To Complete This Form
-1. Select the relevant sections to complete based on your role and position in the organization.
-2. Answer each question truthfully, as it relates to your experiences and perceptions.
-3. Use the provided options for multiple-choice questions to select the best response for your situation.
-4. If a question does not apply, please select "N/A" or "Not Applicable" as your answer.
+To fill out this survey, follow these steps:
+
+1. Optionally enter your department and role level to help group results. You may leave these blank.
+2. For each statement, choose how much you agree based on your recent experience.
+3. Select every option that applies for the multi-select questions about barriers and improvements.
+4. Rate your team's overall adaptability and add any comments you wish to share in the final field.
 
 ## Field-by-Field Explanation
 
-* **Employee Survey** (`employee_survey_intro`, `text`, required: false): This section is an introduction to the survey. Please read it carefully to understand the scope and purpose of the survey.
-* **Adaptability Scale** (`adaptability_scale`, `select_one`, required: false): This question asks you to rate your self-awareness of your ability to adapt. Choose the option that best represents your current adaptability level.
-* **Adaptability Question** (`employee_survey_adapt`, `select_one`, required: false): This question asks you to rate your self-awareness of your ability to adapt. Choose the option that best represents your current adaptability level.
-* **Agile Leadership** (`agile_leadership`, `select_multiple`, required: false): This question asks you to rate the effectiveness of agile leadership within your team. Choose the options that best represent your experiences.
-* **Team Dynamics** (`team_dynamics`, `number`, required: false): This question asks you to rate the overall team dynamics. Enter a numerical value to represent your rating.
-* **Communication Effectiveness** (`communication_effectiveness`, `text`, required: false): This question asks you to describe your experiences with communication within your team. Please provide a brief description.
-* **Feedback Frequency** (`feedback_frequency`, `number`, required: false): This question asks you to rate the frequency of feedback received from your team members. Enter a numerical value to represent your rating.
-* **Employee Survey Reporting** (`employee_survey_reporting`, `time`, required: false): This question asks you to estimate the time spent on employee surveys. Enter the estimated time in hours.
-* **Work-Life Balance** (`work_life_balance`, `text`, required: false): This question asks you to describe your current work-life balance. Please provide a brief description.
-* **Employee Survey Challenges** (`employee_survey_challenges`, `select_multiple`, required: false): This question asks you to identify the challenges you face in employee surveys. Choose the options that best represent your experiences.
-* **Employee Survey Developments** (`employee_survey_developments`, `select_multiple`, required: false): This question asks you to identify the developments you have experienced in employee surveys. Choose the options that best represent your experiences.
-* **Employee Survey Reporting Frequency** (`employee_survey_reporting_frequency`, `number`, required: false): This question asks you to rate the frequency of employee surveys. Enter a numerical value to represent your rating.
-* **Employee Survey Challenges Frequency** (`employee_survey_challenges_frequency`, `number`, required: false): This question asks you to rate the frequency of employee survey challenges. Enter a numerical value to represent your rating.
-* **Employee Survey Developments Frequency** (`employee_survey_developments_frequency`, `number`, required: false): This question asks you to rate the frequency of employee survey developments. Enter a numerical value to represent your rating.
-* **Employee Survey Adaptability** (`employee_survey_adaptability`, `select_multiple`, required: false): This question asks you to rate your self-awareness of your ability to adapt. Choose the options that best represent your experiences.
-* **Employee Survey Agility** (`employee_survey_agility`, `select_multiple`, required: false): This question asks you to rate the agility within your team. Choose the options that best represent your experiences.
-* **Employee Survey Adaptability Scale** (`employee_survey_adaptability_scale`, `select_one`, required: false): This question asks you to rate your self-awareness of your ability to adapt. Choose the option that best represents your current adaptability level.
-* **Employee Survey Agility Scale** (`employee_survey_agility_scale`, `select_one`, required: false): This question asks you to rate your self-awareness of your agility. Choose the option that best represents your current agility level.
-* **Employee Survey Challenges** (`employee_survey_challenges`, `select_multiple`, required: false): This question asks you to identify the challenges you face in employee surveys. Choose the options that best represent your experiences.
-* **Employee Survey Developments** (`employee_survey_developments`, `select_multiple`, required: false): This question asks you to identify the developments you have experienced in employee surveys. Choose the options that best represent your experiences.
-* **Employee Survey Reporting Frequency Scale** (`employee_survey_reporting_frequency_scale`, `select_one`, required: false): This question asks you to rate the frequency of employee surveys. Choose the option that best represents your current frequency.
-* **Employee Survey Challenges Frequency Scale** (`employee_survey_challenges_frequency_scale`, `select_one`, required: false): This question asks you to rate the frequency of employee survey challenges. Choose the option that best represents your current frequency.
-* **Employee Survey Developments Scale** (`employee_survey_developments_scale`, `select_one`, required: false): This question asks you to rate the frequency of employee survey developments. Choose the option that best represents your current frequency.
-* **Employee Survey Agility Reporting** (`employee_survey_agility_reporting`, `number`, required: false): This question asks you to estimate the time spent on agile reporting. Enter the estimated time in hours.
+* **Department** (`department`, `text`, optional): Enter the department you work in, used to group results.
+* **Your Role** (`role_level`, `select_one`, optional): Choose the role level that best describes you.
+* **I adapt quickly when my work changes.** (`adaptability`, `select_one`, required): Rate your own adaptability.
+* **I actively learn new skills to keep up with change.** (`continuous_learning`, `select_one`, required): Rate your commitment to learning.
+* **My leaders model agile and flexible ways of working.** (`agile_leadership`, `select_one`, required): Rate your leadership's agility.
+* **My team collaborates effectively on new or changing work.** (`team_collaboration`, `select_one`, required): Rate your team's collaboration.
+* **Communication within my team is clear and timely.** (`communication_effectiveness`, `select_one`, required): Rate your team's communication.
+* **How often do you receive useful feedback on your work?** (`feedback_frequency`, `select_one`, required): Choose how often you receive helpful feedback.
+* **My current workload leaves me a reasonable work-life balance.** (`work_life_balance`, `select_one`, required): Rate your work-life balance.
+* **What most limits your ability to adapt to change?** (`adaptation_barriers`, `select_multiple`, optional): Select the barriers you most often face.
+* **What would most help you work more flexibly?** (`flexibility_improvements`, `select_multiple`, optional): Select the improvements that would most help you.
+* **Overall, how would you rate your team's ability to adapt to change?** (`team_adaptability_rating`, `select_one`, required): Rate your team's overall adaptability.
+* **Additional Comments** (`additional_comments`, `text`, optional): Add any other comments about agility or adaptability.
 
-## Tips
-* Please answer each question honestly and to the best of your abilities.
-* If you have any questions or concerns, do not hesitate to contact your supervisor or HR representative.
+## Before Publishing
+This is an employee survey, so keep responses confidential and report results only in aggregate to protect individual employees. Clearly explain to employees how the data will be used and whether it is anonymous. Confirm the survey reflects your organization's actual priorities before distributing, and do not present the questions or results as a validated agility benchmark against published industry standards unless you have evidence to support that claim.

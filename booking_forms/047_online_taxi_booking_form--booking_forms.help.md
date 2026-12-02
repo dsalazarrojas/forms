@@ -1,33 +1,26 @@
-# online_taxi_booking_form - Help Guide
+# Online Taxi Booking Form - Help Guide
+
 ## Purpose
-This form is used to book a taxi online, allowing users to input necessary information such as date, time, fare, and payment details. 
+This form lets passengers book a taxi online by providing the details a dispatcher or driver needs to complete the trip. It is used by individuals and travelers who need a timed pickup between two locations without calling a dispatch center. The form collects passenger contact details, pickup and drop-off addresses, date and time, party and luggage information, and payment preference.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the relevant information for your taxi booking on each page.
-2. Fill out the required fields for each page.
+1. Enter your name and phone number so the driver can reach you, plus an email if you want a confirmation.
+2. Provide the pickup and drop-off addresses and the date, time, and number of passengers.
+3. Add luggage details, choose a vehicle preference and payment method, and include any special requests before submitting.
 
 ## Field-by-Field Explanation
+* **Passenger Full Name** (`passenger_name`, text, required): Name for the booking and driver display.
+* **Phone Number** (`phone`, text, required): Mobile number for day-of coordination. Double-check the number before submitting.
+* **Email Address** (`email`, email, optional): Receipt and confirmation only. You will still receive driver updates by phone.
+* **Pickup Location** (`pickup_location`, text, required): Complete starting address with building or entrance details if relevant.
+* **Drop-Off Location** (`dropoff_location`, text, required): Complete destination address.
+* **Pickup Date** (`pickup_date`, date, required): Day of travel in your local time zone.
+* **Pickup Time** (`pickup_time`, time, required): Planned pickup time. For airport pickups, consider your landing and baggage time.
+* **Number of Passengers** (`passengers`, number, required): All riders on the trip.
+* **Luggage Details** (`luggage`, text, optional): Helps assign a vehicle with enough trunk space.
+* **Vehicle Preference** (`vehicle_preference`, select_one, optional): If no specific vehicle is needed, choose "No Preference".
+* **Payment Method** (`payment_method`, select_one, required): Select how you intend to pay. Actual fare is confirmed by the dispatcher or meter.
+* **Special Requests** (`special_requests`, text, optional): Child seat, accessibility needs, or driver instructions.
 
-* **Title**: The title of your taxi booking.
-* **First Page**: Enter your pickup date and time.
-* **Second Page**: Enter your pickup and drop-off locations.
-* **Payment Page**: Enter your payment information.
-	+ **Payment Information**: Enter a brief description of your payment details.
-	+ **Payment Method**: Select whether you have a preferred payment method (Note: This field is currently a placeholder and requires further explanation).
-	+ **Payment Gateway**: Select whether you have a preferred payment gateway (Note: This field is currently a placeholder and requires further explanation).
-* **Payment Info**: Enter any additional payment information.
-* **Payment Method Select**: Select multiple payment methods for your taxi booking.
-* **Payment Gateway Select**: Select multiple payment gateways for your taxi booking.
-* **Date**: Enter the date of your taxi booking.
-* **Time**: Enter the time of your taxi booking.
-* **Fare**: Enter the fare for your taxi booking.
-* **Payment Amount**: Enter the payment amount for your taxi booking.
-* **Payment Currency**: Select the payment currency for your taxi booking.
-* **Email**: Enter your contact email.
-* **Phone**: Enter your contact phone number.
-
-## Tips
-- Make sure to fill out all required fields to ensure successful submission.
-- Review your form carefully before submitting to ensure all information is accurate.
+## Before Publishing
+Never collect full card numbers, CVV codes, or bank details through this form — handle all payments through your meter, payment terminal, or a PCI-compliant checkout and confirm the payment method at dispatch, not in form storage. Make clear that submission is a booking request, not a guaranteed dispatch: state your confirmation window, cancellation policy, waiting-time charges, and how fare estimates are calculated (meter, flat zone, or surge). Protect passenger contact and location data as sensitive personal data: limit access to dispatch staff and drivers on need-to-know, retain only as long as needed for the ride and receipt, and describe your data retention in your privacy notice. If you offer wheelchair-accessible or child-seat options, ensure you can actually fulfill them before listing them, and include a phone alternative for last-minute or accessibility bookings.

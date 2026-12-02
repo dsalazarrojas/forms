@@ -1,89 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: environmental inspection checklist
+    title: Environmental Systems Inspection Checklist
     pages:
     - id: 1
       name: facility_name
-      label: facility name
-      hint: null
+      label: Facility Name
+      hint: Enter the official name of the building or site inspected
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: building_age
-      label: building age
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection was performed
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: inspector_name
+      label: Inspector Name
+      hint: Name of the person conducting the inspection
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: building_age_years
+      label: Building Age (Years)
+      hint: Approximate age of the building
       type: number
       options: []
       required: false
-    - id: 3
-      name: electrical_systems
-      label: electrical systems
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: plumbing_systems
-      label: plumbing systems
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 5
-      name: fire_safety_systems
-      label: fire safety systems
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: electrical_systems_condition
+      label: Electrical Systems Condition
+      hint: Select the observed condition of electrical systems
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - Deficient
+      - Not Applicable
+      required: true
     - id: 6
-      name: water_supply_systems
-      label: water supply systems
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: plumbing_systems_condition
+      label: Plumbing Systems Condition
+      hint: Select the observed condition of plumbing
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - Deficient
+      - Not Applicable
+      required: true
     - id: 7
-      name: heating_and_cooling_systems
-      label: heating and cooling systems
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: water_supply_condition
+      label: Water Supply Condition
+      hint: Pressure, quality, and distribution observations
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - Deficient
+      - Not Applicable
+      required: true
     - id: 8
-      name: structural_systems
-      label: structural systems
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: hvac_condition
+      label: Heating and Cooling Systems Condition
+      hint: Select the observed condition of HVAC
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - Deficient
+      - Not Applicable
+      required: true
     - id: 9
-      name: electrical_systems_equipment
-      label: electrical systems equipment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: fire_safety_condition
+      label: Fire Safety Systems Condition
+      hint: Alarms, extinguishers, exits, and suppression
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - Deficient
+      - Not Applicable
+      required: true
     - id: 10
-      name: safety_procedures
-      label: safety procedures
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: structural_condition
+      label: Structural Systems Condition
+      hint: Walls, foundation, roof, and visible structure
+      type: select_one
+      options:
+      - Satisfactory
+      - Needs Attention
+      - Deficient
+      - Not Applicable
+      required: true
     - id: 11
-      name: emergency_procedures
-      label: emergency procedures
-      hint: null
+      name: deficiencies_found
+      label: Deficiencies or Hazards Found
+      hint: Briefly describe any deficiencies, hazards, or evidence of malfunction
       type: text
       options: []
       required: false
     - id: 12
-      name: facility_condition
-      label: facility condition
-      hint: null
+      name: recommended_actions
+      label: Recommended Follow-Up Actions
+      hint: What further investigation, repair, or referral is recommended?
       type: text
       options: []
       required: false
+    - id: 13
+      name: overall_assessment
+      label: Overall Facility Condition
+      hint: Select your overall assessment of the facility
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Requires Immediate Attention
+      required: true

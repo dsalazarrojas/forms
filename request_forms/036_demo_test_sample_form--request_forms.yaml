@@ -1,189 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: demo_test_sample_form
+    title: Product Demo Request Form
     pages:
     - id: 1
-      name: request_form
-      label: REQUEST FORM
-      hint: null
+      name: customer_header
+      label: -- Customer Information --
+      hint: Section heading. No action needed.
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: customer_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
       required: true
-    - id: 2
-      name: demo_type
-      label: demo type
-      hint: null
-      type: select_one
-      options:
-      - demo
-      - product
-      - other
-      required: false
     - id: 3
-      name: customer_details
-      label: customer details
-      hint: null
-      type: date
+      name: customer_email
+      label: Email Address
+      hint: Where we should send the demo confirmation and meeting link.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: customer_phone
-      label: customer phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Use this only if we need to reach you about scheduling.
       type: text
       options: []
       required: false
     - id: 5
-      name: customer_email
-      label: customer email
-      hint: null
-      type: email
+      name: company_name
+      label: Company Name
+      hint: The organization you represent (optional).
+      type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: customer_name
-      label: customer name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: product_details
-      label: product details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: demo_request
-      label: demo request
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: demo_time
-      label: demo time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: assigned tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 11
-      name: note
-      label: note
-      hint: null
+      name: demo_header
+      label: -- Demo Details --
+      hint: Section heading. No action needed.
       type: note
       options: []
       required: false
-    - id: 12
-      name: output_file
-      label: output file
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: form_id
-      label: form id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: category
-      label: category
-      hint: null
+    - id: 7
+      name: demo_type
+      label: Demo Type
+      hint: How would you like to see the product?
       type: select_one
       options:
-      - request forms
-      - other
-      required: false
-    - id: 15
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: demo_description
-      label: demo description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_note
-      label: customer note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: demo_notes
-      label: demo notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: other_notes
-      label: other notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: product_price
-      label: product price
-      hint: null
-      type: number
-      options: []
+      - Live walkthrough
+      - Recorded video
+      - Documentation or datasheet
+      - Other
       required: true
-    - id: 21
-      name: demo_price_range
-      label: demo price range
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
+    - id: 8
       name: product_details
-      label: product details
-      hint: null
+      label: Product of Interest
+      hint: Which product or feature would you like to see?
       type: text
       options: []
       required: false
-    - id: 23
-      name: demo_request_details
-      label: demo request details
-      hint: null
-      type: text
+    - id: 9
+      name: demo_date
+      label: Preferred Demo Date
+      hint: Your preferred day for the demo (optional).
+      type: date
       options: []
       required: false
-    - id: 24
-      name: demo_requested_products
-      label: demo requested products
-      hint: null
-      type: text
+    - id: 10
+      name: demo_time
+      label: Preferred Demo Time
+      hint: Your preferred time of day (optional).
+      type: time
       options: []
       required: false
-    - id: 25
-      name: demo_status
-      label: demo status
-      hint: null
-      type: select_one
-      options:
-      - pending
-      - done
+    - id: 11
+      name: demo_request
+      label: What Would You Like to See?
+      hint: Describe what you would like to learn or accomplish during the demo.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know before the demo.
+      type: note
+      options: []
       required: false

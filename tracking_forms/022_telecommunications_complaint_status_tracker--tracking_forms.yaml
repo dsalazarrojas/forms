@@ -4,220 +4,134 @@ inputSchema:
     title: Telecommunications Complaint Status Tracker
     pages:
     - id: 1
-      name: complaint_details
-      label: complaint_details
-      hint: null
-      type: note
+      name: complaint_reference
+      label: Complaint Reference Number
+      hint: Enter the complaint or ticket number assigned at intake
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
-      - In progress
-      required: false
+      name: customer_name
+      label: Customer Name
+      hint: Enter the full name of the customer who filed the complaint
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: customer_id
-      label: customer_id
-      hint: null
-      type: number
+      name: customer_contact
+      label: Customer Contact (Email or Phone)
+      hint: Enter the best email or phone number to reach the customer about this complaint
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: assigned_technician
-      label: Assigned technician
-      hint: null
-      type: select_one
-      options:
-      - Joe
-      - Jane
-      - John
-      required: false
-    - id: 5
       name: complaint_type
-      label: Complaint type
-      hint: null
-      type: select_multiple
-      options:
-      - Hardware
-      - Software
-      - Other
-      required: false
-    - id: 6
-      name: resolution_time
-      label: Resolution time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: last_updated_by
-      label: Last updated by
-      hint: null
+      label: Complaint Type
+      hint: Select the category that best describes the issue
       type: select_one
       options:
-      - Support team
-      - Customer
-      - Technician
-      required: false
-    - id: 8
-      name: customer_contact_info
-      label: Customer contact info
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
+      - Service Outage
+      - Slow or Intermittent Service
+      - Billing or Charges
+      - Equipment or Installation
+      - Customer Service Experience
+      - Other
+      required: true
+    - id: 5
       name: complaint_description
       label: Complaint Description
-      hint: null
-      type: note
+      hint: Briefly describe the issue in the customer's own words (2-4 sentences)
+      type: text
       options: []
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: Assigned tool
-      hint: null
-      type: select_one
-      options:
-      - Chatjimmy
-      - Other
-      required: false
-    - id: 11
-      name: complaint_priority
-      label: Complaint Priority
-      hint: null
+      required: true
+    - id: 6
+      name: date_received
+      label: Date Received
+      hint: Select the date the complaint was first received
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: priority
+      label: Priority
+      hint: Select the priority based on impact and urgency
       type: select_one
       options:
       - High
-      - Low
       - Medium
-      required: false
-    - id: 12
-      name: follow_up_status
-      label: Follow-up Status
-      hint: null
+      - Low
+      required: true
+    - id: 8
+      name: assigned_to
+      label: Assigned To
+      hint: Enter the name of the staff member or team responsible for resolution
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: status
+      label: Current Status
+      hint: Select the current status of the complaint
       type: select_one
       options:
-      - Done
-      - Not done
-      required: false
-    - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      - Open
+      - In Progress
+      - Waiting on Customer
+      - Resolved
+      - Closed
+      required: true
+    - id: 10
+      name: target_resolution_date
+      label: Target Resolution Date
+      hint: Select the date by which resolution is expected
+      type: date
       options: []
       required: false
-    - id: 14
-      name: follow_up_details
-      label: Follow-up details
-      hint: null
+    - id: 11
+      name: actual_resolution_date
+      label: Actual Resolution Date
+      hint: Select the date the complaint was actually resolved, if applicable
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: resolution_summary
+      label: Resolution Summary
+      hint: Briefly describe what was done to resolve the complaint (optional until resolved)
       type: text
       options: []
       required: false
-    - id: 15
-      name: resolution_date
-      label: Resolution date
-      hint: null
-      type: date
-      options: []
+    - id: 13
+      name: follow_up_required
+      label: Follow-Up Required?
+      hint: Select whether follow-up with the customer is still needed
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
-    - id: 16
+    - id: 14
       name: follow_up_date
-      label: Follow-up date
-      hint: null
+      label: Follow-Up Date
+      hint: Select the date for the next follow-up, if one is required
       type: date
       options: []
       required: false
-    - id: 17
-      name: follow_up_by
-      label: Follow-up by
-      hint: null
-      type: select_one
-      options:
-      - Support team
-      - Customer
-      - Technician
-      required: false
-    - id: 18
-      name: next_step
-      label: Next step
-      hint: null
-      type: select_one
-      options:
-      - Follow-up
-      - Resolve
-      - Done
-      required: false
-    - id: 19
-      name: resolution_status
-      label: Resolution status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
-      - In Progress
-      required: false
-    - id: 20
-      name: follow_up_frequency
-      label: Follow-up frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 21
-      name: follow_up_notes
-      label: Follow-up notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: complaint_status
-      label: Complaint Status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
-      - In Progress
-      required: false
-    - id: 23
-      name: customer_feedback
-      label: Customer feedback
-      hint: null
+    - id: 15
+      name: customer_satisfaction
+      label: Customer Satisfaction After Resolution
+      hint: Select the customer's reported satisfaction, if known
       type: select_one
       options:
       - Satisfied
-      - Unsatisfied
       - Neutral
+      - Dissatisfied
+      - Not Yet Contacted
       required: false
-    - id: 24
-      name: follow_up_by
-      label: Follow-up by
-      hint: null
-      type: select_one
-      options:
-      - Support team
-      - Customer
-      - Technician
-      required: false
-    - id: 25
-      name: follow_up_frequency
-      label: Follow-up frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
+    - id: 16
+      name: internal_notes
+      label: Internal Notes
+      hint: Add any internal notes about handling or lessons learned (not shared with the customer)
+      type: text
+      options: []
       required: false

@@ -1,92 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: piercing_request_form
+    title: Body Piercing Appointment Request Form
     pages:
     - id: 1
       name: piercing_request
-      label: piercing_request
-      hint: null
+      label: Request Details
+      hint: Briefly describe the piercing you want, e.g. "two lobe piercings" or "septum".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Your first and last name as it appears on your government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We use this to confirm your appointment and send aftercare instructions.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional second way for the studio to reach you about your request.
       type: text
       options: []
       required: false
     - id: 5
       name: date
-      label: Date
-      hint: null
+      label: Preferred Date
+      hint: The date you would like to come in. Final times are confirmed by the studio.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: time
-      label: Time
-      hint: null
+      label: Preferred Time
+      hint: Your preferred arrival time during studio hours; we will confirm availability.
       type: time
       options: []
       required: false
     - id: 7
       name: piercing_type
       label: Piercing Type
-      hint: null
+      hint: Name the piercing placement you want, e.g. earlobe, nostril, eyebrow, navel.
       type: text
       options: []
       required: false
     - id: 8
       name: desired_location
-      label: Desired Location
-      hint: null
+      label: Placement on Body
+      hint: Exact spot and side, e.g. "left nostril" or "upper right ear cartilage".
       type: text
       options: []
       required: false
     - id: 9
       name: reason
-      label: Reason
-      hint: null
+      label: Additional Notes
+      hint: Anything else the piercer should know, such as allergies, existing piercings, or jewelry preferences.
       type: note
       options: []
       required: false
     - id: 10
       name: contact_method
-      label: Contact Method
-      hint: null
+      label: Preferred Contact Method
+      hint: Choose one or more ways we may reach you about this request.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Phone call
+      - Text message
+      - Email
       required: false
     - id: 11
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Required if you selected phone call or text message above.
       type: text
       options: []
       required: false
     - id: 12
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Required if you selected email above; leave blank if it is the same as the address above.
       type: email
       options: []
       required: false

@@ -1,116 +1,100 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: Which_Joker_Portrayal_Are_You
+    title: Which Joker Portrayal Are You?
     pages:
     - id: 1
-      name: which_joker_portrayal_are_you
+      name: intro
       label: Which Joker Portrayal Are You?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      hint: Answer each question about how you react, then see which famous-style portrayal you match. This is just for fun.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: joker_name
-      label: jokers_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: chaos_reaction
+      label: A Plan of Yours Falls Apart at the Last Second
+      hint: Pick the response that sounds most like you.
+      type: select_one
+      options:
+      - Laugh it off and improvise
+      - Get quiet and plot my next move
+      - Turn it into a performance for everyone
+      - Walk away and start something new
+      required: true
     - id: 3
-      name: favorite_joker_character
-      label: favorite_joker_character
-      hint: null
+      name: room_vibe
+      label: Pick the Vibe You Would Bring to a Room
+      hint: Choose the energy you naturally carry.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Chaotic and unpredictable
+      - Calm but clearly in control
+      - Playful and theatrical
+      - Moody and intense
+      required: true
     - id: 4
-      name: why_joke
-      label: why_do_you_like_jokes
-      hint: null
-      type: select_multiple
+      name: challenge_response
+      label: Someone Challenges You Out of Nowhere
+      hint: Pick how you would most likely respond.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Make them the punchline
+      - Match their move with a bigger one
+      - Keep my cards close
+      - Turn the tension into a scene
+      required: true
     - id: 5
-      name: joke_style
-      label: joke_style
-      hint: null
+      name: humor_style
+      label: Which Style of Humor Do You Reach For Most?
+      hint: Select the one that fits you best.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Dark and ironic
+      - Sharp one-liners
+      - Silly and theatrical
+      - Deadpan
+      required: true
     - id: 6
-      name: personality_type
-      label: personality_type
-      hint: null
+      name: outfit_style
+      label: Your Ideal Outfit Says...
+      hint: Pick the look that feels most like you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Bold and loud
+      - Sharp and tailored
+      - Colorful and flashy
+      - Simple and understated
+      required: true
     - id: 7
-      name: joke_taste
-      label: joke_taste
-      hint: null
+      name: group_role
+      label: Which Role Fits You Best in a Group?
+      hint: Select the part you tend to play.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - The wildcard
+      - The strategist
+      - The entertainer
+      - The quiet observer
+      required: true
     - id: 8
-      name: favorite_joker_character
-      label: favorite_joker_character
-      hint: null
+      name: decision_driver
+      label: What Drives Your Decisions Most?
+      hint: Choose what matters most when you decide.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: joke_taste_2
-      label: joke_taste_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: favorite_joker_genre
-      label: favorite_joker_genre
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: favorite_joker_movie
-      label: favorite_joker_movie
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: favorite_joker_quote
-      label: favorite_joker_quote
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: jocker_genre
-      label: jocker_genre
-      hint: null
-      type: text
-      options: []
-      required: false
+      - A good punchline
+      - A plan that works
+      - The crowd's reaction
+      - My own code
+      required: true

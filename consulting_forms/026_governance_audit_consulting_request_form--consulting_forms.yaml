@@ -1,88 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: governance_audit_consulting_request_form
+    title: Governance Audit Consulting Request
     pages:
     - id: 1
-      name: form_title
-      label: Governance Audit Consulting Request Form
-      hint: null
+      name: organization_name
+      label: Company or Organization Name
+      hint: 'Enter the formal, registered name of the organization requesting the audit.'
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: contact_name
+      label: Contact Person Name
+      hint: 'The name of the person we should talk to about this request.'
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: 'Your work email for the initial reply and any follow-up questions.'
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: form_id
-      label: Form ID
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: 'A phone number if a call is useful; optional.'
       type: text
       options: []
       required: false
     - id: 5
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: form_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: audit_type
+      label: What type of review are you requesting?
+      hint: 'Choose the service that best matches your need.'
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Board and governance review
+      - Internal audit readiness
+      - Internal controls assessment
+      - Compliance framework review
+      - Advisory consultation
+      required: true
+    - id: 6
+      name: request_description
+      label: Describe Your Request
+      hint: 'What prompted this request and what outcome are you looking for? Keep it to a paragraph.'
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: timeframe
+      label: Preferred Start Timeframe
+      hint: 'Approximately when do you want this work to start?'
+      type: select_one
+      options:
+      - As soon as possible
+      - Within 1 month
+      - Within 3 months
+      - Just exploring
+      required: true
     - id: 8
-      name: client_name
-      label: Client Name
-      hint: null
+      name: industry
+      label: Industry
+      hint: 'Optional: note your sector (financial services, public, health, etc.) so we can gauge relevant standards.'
       type: text
       options: []
       required: false
     - id: 9
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
-      options: []
+      name: budget_band
+      label: Budget Band
+      hint: 'Optional: a rough budget range helps us tailor a proposal you won''t have to stretch.'
+      type: select_one
+      options:
+      - Under 5k
+      - 5k - 15k
+      - 15k - 50k
+      - 50k+
+      - Not sure yet
       required: false
     - id: 10
-      name: client_phone
-      label: Client Phone
-      hint: null
+      name: how_heard
+      label: How did you hear about us?
+      hint: 'Optional — helps us understand where our clients come from.'
       type: text
       options: []
       required: false
     - id: 11
-      name: submit
-      label: Submit
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: 'Optional: anything else we should know before the first call.'
       type: text
       options: []
       required: false
+    - id: 12
+      name: consent_to_contact
+      label: I agree to be contacted about my request
+      hint: 'Confirm that we may reply by email or phone regarding this request.'
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

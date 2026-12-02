@@ -1,40 +1,38 @@
-# Retail Brand Accelerator Registration Form - Help Guide
+# Retail Brand Accelerator Program Registration - Help Guide
+
 ## Purpose
-The retail brand accelerator registration form is designed to collect information from retail businesses interested in participating in the retail accelerator program.
+This registration form is how emerging retail brands apply to the accelerator program, which pairs founders with mentors, buyer introductions, and workshops on scaling from first sales to shelf placement. The founder shares who they are, what the brand sells, where the business stands today, and what they want out of the cohort. Program staff use submissions to screen applicants, match each brand to mentors with the right category experience, and build the session calendar around the cohort's stated goals. Applying is free and does not commit either side — selection decisions come after review.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill out the application form with accurate and truthful information about your retail business.
-2. Answer the questions on the different pages, providing details about your business.
-3. Ensure that you have the authority to complete this form on behalf of the business.
+1. Enter your full name as the founder who will attend sessions.
+2. Give your brand name exactly as it appears on products, plus your main website.
+3. Pick the business stage that best matches where you are today.
+4. Describe the two or three outcomes you want most from the program.
+5. Add the email we should use for application updates, and a phone number if you like.
+6. Tell us your product category, current sales channels, any stores carrying you, and where you operate.
+7. Answer the wholesale question, list retail partners if you have them, and note any prior programs or funding raised.
+8. Submit and watch for our review timeline email.
 
 ## Field-by-Field Explanation
 
-- **Application Form** (`1`, text, optional): This is the initial information about your business. Please provide a brief introduction to your business.
-* **Brand Details** (`2`, text, optional): Provide a brief description of your brand.
-* **Business Stage** (`3`, select_one, optional): Indicate if your business is currently participating in a business accelerator program.
-* **Goals** (`4`, text, optional): State your goals for your business.
-* **Email** (`5`, email, optional): Enter your email address. This will be used as a contact point for us.
-* **Phone** (`6`, text, optional): Enter your phone number.
-* **Business Type** (`7`, text, optional): Describe your business type.
-* **Business Model** (`8`, text, optional): Describe your business model.
-* **Retail Programs** (`9`, text, optional): List the retail programs you are currently participating in.
-* **Retail Location** (`10`, text, optional): Provide details about your retail location.
-* **Retail Type** (`11`, select_one, optional): Indicate if you are currently participating in retail programs.
-* **Retail Stage** (`12`, select_one, optional): Indicate if you are currently in a retail stage.
-* **Retail Goals** (`13`, text, optional): State your retail goals.
-* **Retail Program Stage** (`14`, select_one, optional): Indicate if you are currently participating in a retail program.
-* **Retail Programs Participated** (`15`, select_multiple, optional): List the retail programs you have participated in.
-* **Retail Partners** (`16`, text, optional): List your retail partners.
-* **Retail Programs Participated Details** (`17`, text, optional): Provide details about the retail programs you have participated in.
-* **Retail Programs Participated Duration** (`18`, number, optional): Enter the duration of your participation in retail programs.
-* **Retail Partners Participated** (`19`, select_multiple, optional): Indicate if you are currently participating in retail partners.
-* **Retail Partners Participated Details** (`20`, text, optional): Provide details about your retail partners.
-* **Retail Partners Participated Duration** (`21`, number, optional): Enter the duration of your participation in retail partners.
-* **Retail Accelerators Participated** (`22`, select_multiple, optional): Indicate if you are currently participating in retail accelerators.
-* **Retail Accelerators Participated Details** (`23`, text, optional): Provide details about the retail accelerators you have participated in.
-* **Retail Accelerators Participated Duration** (`24`, number, optional): Enter the duration of your participation in retail accelerators.
-* **Retail Programs Funds** (`25`, number, optional): Enter the funds received from retail programs.
+* **Founder Full Name** (Text): The primary founder or owner who will attend program sessions.
+* **Brand Name and Website** (Text): Your brand exactly as it appears on products or packaging, plus the URL of your main storefront or site.
+* **Business Stage** (Select One): Where the brand stands today; pick the closest fit — idea, pre-launch, under a year, one to three years, or more than three years selling.
+* **What You Want From the Program** (Text): The two or three outcomes that matter most to you, such as landing your first wholesale accounts or fixing margins.
+* **Email Address** (Email): Where we send application updates and interview invitations.
+* **Phone Number** (Text): Optional; used only if email bounces or interviews need quick rescheduling.
+* **Product Category** (Text): What you make or sell, such as apparel, home goods, beauty, food, or accessories.
+* **Sales Channels Today** (Text): Where revenue comes from now — your own site, pop-ups, markets, wholesale, or marketplaces.
+* **Current Retail Presence** (Text): Stores, boutiques, or chains that carry your products today, if any.
+* **Business Location** (Text): City and state or region where the brand operates.
+* **Do You Sell Wholesale Now?** (Select One): Whether other retailers buy your products at wholesale terms today.
+* **Retail Partners You Work With** (Text): Names of retailers, marketplaces, or distributor relationships in place or being negotiated.
+* **Previous Programs and Accelerators Completed** (Text): Any incubator, accelerator, grant program, or retail mentorship you have completed, with the year and one-line outcome.
+* **Outside Funding Raised to Date** (Number): Total grants, loans, or investment dollars raised so far, in USD; enter 0 if bootstrapped.
 
-Note: Some fields are marked as optional, but providing accurate and truthful information is essential for a thorough evaluation of your business. If you are unsure about any question, please contact us for clarification.
+## Before Publishing
+- Disclose the program's real terms before applications open: whether it takes equity, charges a fee, or offers stipends, so founders are not surprised after applying.
+- Publish your selection criteria and review timeline, and state clearly that submitting this form does not guarantee acceptance, mentorship, buyer introductions, or funding.
+- Say who sees the answers — mentors, judges, or partner retailers — because revenue channels and partner names are commercially sensitive for early brands.
+- If you promise buyer introductions, describe them accurately (how many, at what stage); do not imply guaranteed shelf placement at named retailers unless that is contractual.
+- Keep applications for one cohort cycle only unless applicants opt in to future consideration, then delete or ask again before reusing their data.

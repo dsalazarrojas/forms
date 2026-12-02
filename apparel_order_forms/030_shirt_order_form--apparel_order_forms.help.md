@@ -1,39 +1,37 @@
-# shirt_order_form - Help Guide
+# Shirt Order Form - Help Guide
+
 ## Purpose
-This form is used for customers to place an order for custom shirts.
+This form lets customers order custom printed shirts for personal, team, or event use. It is used by shoppers to specify size, color, design, quantity, and shipping details in one submission. Each order gives the print shop everything needed to confirm the job and deliver it without follow-up delays.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Enter your first name in the "First Name" field.
-2. Enter your last name in the "Last Name" field.
-3. Enter your email address in the "Email" field.
-4. Enter your phone number in the "Phone" field.
-5. Select your preferred shirt size in the "Shirt Size" field.
-6. Select your desired shirt color in the "Shirt Color" field. You may select multiple colors.
-7. Select your preferred payment method in the "Payment Method" field.
-8. Enter the payment amount in the "Payment Amount" field.
-9. Select your preferred shirt design in the "Shirt Design" field.
-10. Enter the quantity of the custom shirt you wish to order in the "Shirt Quantity" field.
-11. Enter your shipping address in the "Shipping Address" field.
-12. Enter your shipping city in the "Shipping City" field.
-13. Enter your shipping state in the "Shipping State" field.
-14. Enter your shipping zip code in the "Shipping Zip" field.
-15. Select the status of your payment in the "Payment Status" field.
+1. Enter your name, email, and optional phone number.
+2. Choose shirt size, color, design, and quantity, and add custom text if applicable.
+3. Select a payment method and enter the full shipping address plus any special instructions.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, text, required): Enter your first name.
-* **Last Name** (`last_name`, text, required): Enter your last name.
-* **Email** (`email`, email, required): Enter your email address.
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Shirt Size** (`shirt_size`, select_one, required): Select your preferred shirt size.
-* **Shirt Color** (`shirt_color`, select_multiple, required): Select your desired shirt color. You may select multiple colors.
-* **Payment Method** (`payment_method`, select_one, required): Select your preferred payment method.
-* **Payment Amount** (`payment_amount`, number, required): Enter the payment amount.
-* **Shirt Design** (`shirt_design`, select_one, required): Select your preferred shirt design.
-* **Shirt Quantity** (`shirt_quantity`, number, required): Enter the quantity of the custom shirt you wish to order.
-* **Shipping Address** (`shipping_address`, text, required): Enter your shipping address.
-* **Shipping City** (`shipping_city`, text, required): Enter your shipping city.
-* **Shipping State** (`shipping_state`, text, required): Enter your shipping state.
-* **Shipping Zip** (`shipping_zip`, text, required): Enter your shipping zip code.
-* **Payment Status** (`payment_status`, select_one, required): Select the status of your payment.
+* **First Name** (`first_name`, text, required): Your first name for the order.
+* **Last Name** (`last_name`, text, required): Your last name for the order.
+* **Email Address** (`email`, email, required): For confirmation and shipping updates. Use an address you check.
+* **Phone Number** (`phone`, text, optional): Only if you are open to a call about your order.
+* **Shirt Size** (`shirt_size`, select_one, required): XS, Small, Medium, Large, XL, 2XL, or 3XL. Check the size chart before ordering.
+* **Shirt Color** (`shirt_color`, select_one, required): Black, White, Navy, Gray, Red, Royal Blue, or Forest Green.
+* **Shirt Design or Style** (`shirt_design`, select_one, required): Classic Logo — Front Only, Logo Front and Back, Custom Text, or Photo/Graphic upload (we will email you for the file).
+* **Custom Text** (`custom_text`, text, optional): Exact wording if you selected Custom Text. Leave blank otherwise.
+* **Quantity** (`shirt_quantity`, number, required): Number of shirts in this size and color, e.g. 2. For multiple sizes, submit once per size/color.
+* **Payment Method** (`payment_method`, select_one, required): Credit or Debit Card, PayPal, Venmo, Cash on Pickup, or Invoice Me.
+* **Shipping Address** (`shipping_address`, text, required): Street address for delivery.
+* **City** (`shipping_city`, text, required): City for delivery.
+* **State or Province** (`shipping_state`, text, required): State, province, or region.
+* **Zip or Postal Code** (`shipping_zip`, text, required): Postal code for delivery.
+* **Order Notes** (`order_notes`, text, optional): Special instructions for printing or delivery timing.
+
+## Tips
+* Check the size chart — shirts are printed to order and exchanges may not be possible.
+* For multiple sizes or colors, submit one entry per combination so each line item is clear.
+* You will receive a proof by email for Custom Text or graphic orders before printing.
+
+## Before Publishing
+* **Inventory and pricing:** Replace sample colors, sizes, and designs with your actual catalog and link the current price list and size chart. State the production time and whether shipping or pickup fees apply.
+* **Payment security:** Do not collect card numbers, amounts, or payment status in this form. Route all payments to a secure checkout or invoice system and limit order access to fulfillment staff only.
+* **No payment promises:** Collecting a payment method does not guarantee fulfillment. Clarify refund, cancellation, and reprint policies before bulk orders, especially for personalized items.
+* **Privacy:** Use addresses and emails only for this order and shipping. Do not add customers to marketing lists without separate consent and handle address data per your retention policy.

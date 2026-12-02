@@ -4,72 +4,107 @@ inputSchema:
     title: Summer Camp Detailed Registration Form
     pages:
     - id: 1
-      name: name
-      label: Participant Name
-      hint: null
+      name: participant_name
+      label: Camper Full Name
+      hint: Enter the camper's full name as it should appear on name tags and certificates.
       type: text
       options: []
       required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: participant_age
+      label: Camper Age
+      hint: Enter the camper's age at the start of camp so we can place them in the right group.
+      type: number
       options: []
       required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: name
-      label: Parent Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: email
-      label: Email
-      hint: null
+      name: participant_email
+      label: Camper Email
+      hint: Optional. The camper's own email, if they have one and want camp updates sent to them.
       type: email
+      options: []
+      required: false
+    - id: 4
+      name: participant_phone
+      label: Camper Phone
+      hint: Optional. The camper's own phone number, if they carry one.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the full name of the parent or guardian responsible for the camper.
+      type: text
       options: []
       required: true
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: We'll send camp confirmations, forms, and schedule updates to this email address.
+      type: email
       options: []
       required: true
     - id: 7
-      name: camp_name
-      label: Camp Name
-      hint: null
+      name: parent_phone
+      label: Parent or Guardian Phone
+      hint: Best number to reach the parent or guardian during camp hours.
       type: text
       options: []
       required: true
     - id: 8
-      name: location
-      label: Location
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone other than the parent or guardian we can reach if no one answers the parent's phone.
       type: text
       options: []
       required: true
     - id: 9
-      name: dates_attending
-      label: Dates Attending
-      hint: null
-      type: date
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact listed above.
+      type: text
       options: []
       required: true
     - id: 10
-      name: times
-      label: Times
-      hint: null
-      type: time
+      name: camp_name
+      label: Camp Name
+      hint: Enter the name of the camp or session the camper is registering for.
+      type: text
       options: []
       required: true
+    - id: 11
+      name: camp_location
+      label: Camp Location
+      hint: Enter the camp address or the city and area where the camp is held.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: start_date
+      label: Camp Start Date
+      hint: The date the camp begins for your camper.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: dropoff_time
+      label: Daily Drop-off Time
+      hint: The time you plan to drop the camper off each day, if it differs from the camp schedule.
+      type: time
+      options: []
+      required: false
+    - id: 14
+      name: pickup_time
+      label: Daily Pickup Time
+      hint: The time you plan to pick the camper up each day, if it differs from the camp schedule.
+      type: time
+      options: []
+      required: false
+    - id: 15
+      name: notes
+      label: Medical or Dietary Notes
+      hint: Share anything camp staff must know, such as allergies, medications, dietary needs, or a medical condition.
+      type: note
+      options: []
+      required: false

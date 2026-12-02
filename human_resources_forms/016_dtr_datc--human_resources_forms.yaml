@@ -1,435 +1,315 @@
 inputSchema:
   type: object
   properties:
-    title: Dtr Datc
+    title: Daily Time Record - Attendance and Overtime Log
     pages:
     - id: 1
       name: time_in
-      label: Time-in
-      hint: null
+      label: Time In - Primary Entry
+      hint: Select the employee's clock-in time (HH:MM) for the primary entry of this record.
       type: select_one
       options:
-      - 08:00
-      - 09:00
-      - '600'
-      - '660'
-      - '720'
-      - '780'
-      - '840'
-      - '900'
-      - '960'
-      - '1020'
-      - '1080'
-      - '1140'
-      - '1200'
-      - '1260'
-      - '1320'
+      - '08:00'
+      - '09:00'
+      - '10:00'
+      - '11:00'
+      - '12:00'
+      - '13:00'
+      - '14:00'
+      - '15:00'
+      - '16:00'
+      - '17:00'
+      - '18:00'
+      - '19:00'
+      - '20:00'
+      - '21:00'
+      - '22:00'
       required: true
     - id: 2
       name: time_out
-      label: Time-out
-      hint: null
+      label: Time Out - Primary Entry
+      hint: Select the employee's clock-out time (HH:MM) for the primary entry of this record.
       type: select_one
       options:
-      - 08:00
-      - 09:00
-      - '600'
-      - '660'
-      - '720'
-      - '780'
-      - '840'
-      - '900'
-      - '960'
-      - '1020'
-      - '1080'
-      - '1140'
-      - '1200'
-      - '1260'
-      - '1320'
+      - '08:00'
+      - '09:00'
+      - '10:00'
+      - '11:00'
+      - '12:00'
+      - '13:00'
+      - '14:00'
+      - '15:00'
+      - '16:00'
+      - '17:00'
+      - '18:00'
+      - '19:00'
+      - '20:00'
+      - '21:00'
+      - '22:00'
       required: true
     - id: 3
       name: late
-      label: Late
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      - '11'
-      - '12'
-      - '13'
-      - '14'
-      - '15'
-      - '16'
-      - '17'
-      - '18'
-      - '19'
-      - '20'
+      label: Minutes Late - Primary Entry
+      hint: Enter how many minutes the employee arrived after the scheduled start for the primary entry. Enter 0 if they were on time.
+      type: number
+      options: []
       required: true
     - id: 4
       name: overtime
-      label: Overtime
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      - '11'
-      - '12'
-      - '13'
-      - '14'
-      - '15'
-      - '16'
-      - '17'
-      - '18'
-      - '19'
-      - '20'
+      label: Overtime Hours - Primary Entry
+      hint: Enter the number of overtime hours worked for the primary entry. Enter 0 if no overtime was worked.
+      type: number
+      options: []
       required: true
     - id: 5
       name: grooming
-      label: Grooming
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      - '11'
-      - '12'
-      - '13'
-      - '14'
-      - '15'
-      - '16'
-      - '17'
-      - '18'
-      - '19'
-      - '20'
+      label: Grooming Rating - Primary Entry
+      hint: Enter the grooming and appearance rating on the 1-20 scale used by your department (1 = must improve, 20 = exemplary).
+      type: number
+      options: []
       required: true
     - id: 6
       name: time_in_1
-      label: Time In 1
-      hint: null
+      label: Time In - Additional Entry 1
+      hint: Enter the employee's actual clock-in time (HH:MM) for additional entry 1.
       type: time
       options: []
       required: true
     - id: 7
       name: time_out_1
-      label: Time Out 1
-      hint: null
+      label: Time Out - Additional Entry 1
+      hint: Enter the employee's actual clock-out time (HH:MM) for additional entry 1.
       type: time
       options: []
       required: true
     - id: 8
       name: time_in_2
-      label: Time In 2
-      hint: null
+      label: Time In - Additional Entry 2
+      hint: Enter the employee's actual clock-in time (HH:MM) for additional entry 2.
       type: time
       options: []
       required: true
     - id: 9
       name: time_out_2
-      label: Time Out 2
-      hint: null
+      label: Time Out - Additional Entry 2
+      hint: Enter the employee's actual clock-out time (HH:MM) for additional entry 2.
       type: time
       options: []
       required: true
     - id: 10
       name: time_in_3
-      label: Time In 3
-      hint: null
+      label: Time In - Additional Entry 3
+      hint: Enter the employee's actual clock-in time (HH:MM) for additional entry 3.
       type: time
       options: []
       required: true
     - id: 11
       name: time_out_3
-      label: Time Out 3
-      hint: null
+      label: Time Out - Additional Entry 3
+      hint: Enter the employee's actual clock-out time (HH:MM) for additional entry 3.
       type: time
       options: []
       required: true
     - id: 12
       name: late_1
-      label: Late 1
-      hint: null
+      label: Minutes Late - Additional Entry 1
+      hint: Enter how many minutes after the scheduled start the employee arrived for additional entry 1. Enter 0 if they were on time.
       type: number
       options: []
       required: true
     - id: 13
       name: overtime_1
-      label: Overtime 1
-      hint: null
+      label: Overtime Hours - Additional Entry 1
+      hint: Enter the overtime hours worked for additional entry 1. Enter 0 if none was worked.
       type: number
       options: []
       required: true
     - id: 14
       name: grooming_1
-      label: Grooming 1
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      - '11'
-      - '12'
-      - '13'
-      - '14'
-      - '15'
-      - '16'
-      - '17'
-      - '18'
-      - '19'
-      - '20'
+      label: Grooming Rating - Additional Entry 1
+      hint: Enter the grooming and appearance rating on the 1-20 scale used by your department (1 = must improve, 20 = exemplary).
+      type: number
+      options: []
       required: true
     - id: 15
       name: late_2
-      label: Late 2
-      hint: null
+      label: Minutes Late - Additional Entry 2
+      hint: Enter how many minutes after the scheduled start the employee arrived for additional entry 2. Enter 0 if they were on time.
       type: number
       options: []
       required: true
     - id: 16
       name: overtime_2
-      label: Overtime 2
-      hint: null
+      label: Overtime Hours - Additional Entry 2
+      hint: Enter the overtime hours worked for additional entry 2. Enter 0 if none was worked.
       type: number
       options: []
       required: true
     - id: 17
       name: grooming_2
-      label: Grooming 2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      - '11'
-      - '12'
-      - '13'
-      - '14'
-      - '15'
-      - '16'
-      - '17'
-      - '18'
-      - '19'
-      - '20'
+      label: Grooming Rating - Additional Entry 2
+      hint: Enter the grooming and appearance rating on the 1-20 scale used by your department (1 = must improve, 20 = exemplary).
+      type: number
+      options: []
       required: true
     - id: 18
       name: late_3
-      label: Late 3
-      hint: null
+      label: Minutes Late - Additional Entry 3
+      hint: Enter how many minutes after the scheduled start the employee arrived for additional entry 3. Enter 0 if they were on time.
       type: number
       options: []
       required: true
     - id: 19
       name: overtime_3
-      label: Overtime 3
-      hint: null
+      label: Overtime Hours - Additional Entry 3
+      hint: Enter the overtime hours worked for additional entry 3. Enter 0 if none was worked.
       type: number
       options: []
       required: true
     - id: 20
       name: grooming_3
-      label: Grooming 3
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      - '11'
-      - '12'
-      - '13'
-      - '14'
-      - '15'
-      - '16'
-      - '17'
-      - '18'
-      - '19'
-      - '20'
+      label: Grooming Rating - Additional Entry 3
+      hint: Enter the grooming and appearance rating on the 1-20 scale used by your department (1 = must improve, 20 = exemplary).
+      type: number
+      options: []
       required: true
     - id: 21
       name: late_4
-      label: Late 4
-      hint: null
+      label: Minutes Late - Additional Entry 4
+      hint: Enter how many minutes after the scheduled start the employee arrived for additional entry 4. Enter 0 if they were on time.
       type: number
       options: []
       required: true
     - id: 22
       name: overtime_4
-      label: Overtime 4
-      hint: null
+      label: Overtime Hours - Additional Entry 4
+      hint: Enter the overtime hours worked for additional entry 4. Enter 0 if none was worked.
       type: number
       options: []
       required: true
     - id: 23
-      name: time_in
-      label: Time-in
-      hint: null
+      name: date_in
+      label: Time In Date - Primary Entry
+      hint: Enter the calendar date the employee clocked in for the primary entry.
       type: date
       options: []
       required: true
     - id: 24
-      name: time_out
-      label: Time-out
-      hint: null
+      name: date_out
+      label: Time Out Date - Primary Entry
+      hint: Enter the calendar date the employee clocked out for the primary entry.
       type: date
       options: []
       required: true
     - id: 25
-      name: time_in_1
-      label: Time In 1
-      hint: null
+      name: date_in_1
+      label: Time In Date - Day 1
+      hint: Enter the calendar date of the clock-in for recorded day 1.
       type: date
       options: []
       required: true
     - id: 26
-      name: time_out_1
-      label: Time Out 1
-      hint: null
+      name: date_out_1
+      label: Time Out Date - Day 1
+      hint: Enter the calendar date of the clock-out for recorded day 1.
       type: date
       options: []
       required: true
     - id: 27
-      name: time_in_2
-      label: Time In 2
-      hint: null
+      name: date_in_2
+      label: Time In Date - Day 2
+      hint: Enter the calendar date of the clock-in for recorded day 2.
       type: date
       options: []
       required: true
     - id: 28
-      name: time_out_2
-      label: Time Out 2
-      hint: null
+      name: date_out_2
+      label: Time Out Date - Day 2
+      hint: Enter the calendar date of the clock-out for recorded day 2.
       type: date
       options: []
       required: true
     - id: 29
-      name: time_in_3
-      label: Time In 3
-      hint: null
+      name: date_in_3
+      label: Time In Date - Day 3
+      hint: Enter the calendar date of the clock-in for recorded day 3.
       type: date
       options: []
       required: true
     - id: 30
-      name: time_out_3
-      label: Time Out 3
-      hint: null
+      name: date_out_3
+      label: Time Out Date - Day 3
+      hint: Enter the calendar date of the clock-out for recorded day 3.
       type: date
       options: []
       required: true
     - id: 31
-      name: time_in_4
-      label: Time In 4
-      hint: null
+      name: date_in_4
+      label: Time In Date - Day 4
+      hint: Enter the calendar date of the clock-in for recorded day 4.
       type: date
       options: []
       required: true
     - id: 32
-      name: time_out_4
-      label: Time Out 4
-      hint: null
+      name: date_out_4
+      label: Time Out Date - Day 4
+      hint: Enter the calendar date of the clock-out for recorded day 4.
       type: date
       options: []
       required: true
     - id: 33
-      name: time_in_5
-      label: Time In 5
-      hint: null
+      name: date_in_5
+      label: Time In Date - Day 5
+      hint: Enter the calendar date of the clock-in for recorded day 5.
       type: date
       options: []
       required: true
     - id: 34
-      name: time_out_5
-      label: Time Out 5
-      hint: null
+      name: date_out_5
+      label: Time Out Date - Day 5
+      hint: Enter the calendar date of the clock-out for recorded day 5.
       type: date
       options: []
       required: true
     - id: 35
-      name: time_in_6
-      label: Time In 6
-      hint: null
+      name: date_in_6
+      label: Time In Date - Day 6
+      hint: Enter the calendar date of the clock-in for recorded day 6.
       type: date
       options: []
       required: true
     - id: 36
-      name: time_out_6
-      label: Time Out 6
-      hint: null
+      name: date_out_6
+      label: Time Out Date - Day 6
+      hint: Enter the calendar date of the clock-out for recorded day 6.
       type: date
       options: []
       required: true
     - id: 37
-      name: time_in_7
-      label: Time In 7
-      hint: null
+      name: date_in_7
+      label: Time In Date - Day 7
+      hint: Enter the calendar date of the clock-in for recorded day 7.
       type: date
       options: []
       required: true
     - id: 38
-      name: time_out_7
-      label: Time Out 7
-      hint: null
+      name: date_out_7
+      label: Time Out Date - Day 7
+      hint: Enter the calendar date of the clock-out for recorded day 7.
       type: date
       options: []
       required: true
     - id: 39
-      name: time_in_8
-      label: Time In 8
-      hint: null
+      name: date_in_8
+      label: Time In Date - Day 8
+      hint: Enter the calendar date of the clock-in for recorded day 8.
       type: date
       options: []
       required: true
     - id: 40
-      name: time_out_8
-      label: Time Out 8
-      hint: null
+      name: date_out_8
+      label: Time Out Date - Day 8
+      hint: Enter the calendar date of the clock-out for recorded day 8.
       type: date
       options: []
       required: true

@@ -1,36 +1,37 @@
-# medical-procedure-assessment-form - Help Guide
+# Medical Procedure Assessment Form — Help Guide
+
 ## Purpose
-The medical-procedure-assessment-form is designed to collect relevant information about medical procedures performed on patients, ensuring accuracy and adherence to confidentiality and HIPAA standards.
+
+This form documents a structured pre-procedure assessment — who performed the review, when it was completed, the procedure and its indication, relevant history, medications, allergies, preparation checks, anesthesia plan, site, risk concerns, and the decision to proceed, modify, postpone, or cancel. It is used by clinical staff as an assessment record and handoff tool, not as the procedure note itself, and it captures only the information needed to support a safe, well-communicated plan.
 
 ## How To Complete This Form
-1. Ensure you have all necessary information about the patient and procedure before starting.
-2. Fill in the required fields (marked as "required" in the form).
-3. Use the provided options for select fields (e.g., medical condition, medical procedure).
-4. Be accurate and detailed in your entries.
+
+Complete the form at the time of the assessment using the chart as your source — do not copy an entire record into free-text fields. Verify consent, site, time-out, equipment, and labs/imaging where applicable by checking the preparation items that were actually completed, then select an outcome and describe follow-up so the next clinician knows what is expected.
 
 ## Field-by-Field Explanation
-- **Procedure Name** (1, text, required): Enter the name of the medical procedure performed.
-- **Patient Name** (2, text, required): Enter the name of the patient who underwent the procedure.
-- **Medical Record Number** (3, text, required): Enter the patient's medical record number (if applicable).
-- **Procedure Description** (4, text, required): Describe the procedure that was performed, including any relevant details.
-- **Medical Provider Name** (5, text, required): Enter the name of the medical provider who performed the procedure.
-- **Date** (6, date, required): Enter the date the procedure was performed.
-- **Time** (7, time, required): Enter the time the procedure was performed.
-- **Medical Condition** (8, select_one, required): Select the medical condition that led to the procedure.
-- **Allergies** (9, select_multiple, required): Select any allergies or sensitivities the patient has.
-- **Medical Procedure** (10, select_one, required): Select the medical procedure performed.
-- **Medical Test Result** (11, select_multiple, required): Enter any relevant test results related to the procedure.
-- **Medical History** (12, text, required): Describe the patient's medical history relevant to the procedure.
-- **Medication** (13, text, required): List any medications the patient was taking before or after the procedure.
-- **Patient Condition** (14, text, required): Describe the patient's condition before or after the procedure.
-- **Surgical Site** (15, select_one, required): Select the surgical site where the procedure was performed.
-- **Surgical Site 2** (16, select_multiple, required): Select any additional surgical sites where the procedure was performed.
-- **Anesthesia** (17, select_one, required): Select the type of anesthesia used during the procedure.
-- **Patient Medical Record** (18, text, required): Enter the patient's medical record number or any other relevant information.
-- **Procedure Status** (19, select_one, required): Select the status of the procedure (e.g., completed, pending).
-- **Surgical Site 3** (20, select_multiple, required): Select any additional surgical sites where the procedure was performed.
-- **Surgical Site 4** (21, select_multiple, required): Select any additional surgical sites where the procedure was performed.
-- **Medical Condition 2** (22, select_one, required): Select the patient's medical condition (if relevant).
-- **Medical Test Result 2** (23, select_multiple, required): Enter any relevant test results.
-- **Patient Medication** (24, text, required): List any medications taken by the patient before or after the procedure.
-- **Note** (25, text, required): Enter any additional notes about the procedure or patient.
+
+* **Assessor Name** (`assessor_name`, `text`, required): Clinician documenting this assessment.
+* **Assessor Role** (`assessor_role`, `text`, required): Professional role for accountability and routing.
+* **Assessment Date** (`assessment_date`, `date`, required): Date the assessment was documented.
+* **Procedure Name** (`procedure_name`, `text`, required): Exact procedure name being assessed.
+* **Procedure Date** (`procedure_date`, `date`, optional): Scheduled or actual procedure date.
+* **Indication for Procedure** (`indication_for_procedure`, `text`, required): One- to two-sentence reason for the procedure.
+* **Relevant Medical History** (`relevant_history`, `text`, optional): Focused history pertinent to procedural risk.
+* **Current Medications** (`current_medications`, `text`, optional): Meds that affect bleeding, sedation, or interaction risk.
+* **Allergies** (`allergies`, `text`, optional): Allergies and reactions, or No known allergies.
+* **Pre-Procedure Preparation Completed** (`preparation_completed`, `select_multiple`, optional): Checklist of verified steps; check only what was actually verified.
+* **Anesthesia Type** (`anesthesia_type`, `select_one`, optional): Planned or used anesthesia, or Not applicable if this is an assessment without anesthesia.
+* **Surgical or Procedure Site** (`surgical_site`, `text`, optional): Site and laterality in plain language when relevant.
+* **Patient Tolerance or Risk Concerns** (`patient_tolerance_concerns`, `text`, optional): Concerns such as frailty, anticoagulation, or anxiety that affect planning.
+* **Assessment Outcome** (`assessment_outcome`, `select_one`, required): Whether to proceed, modify, postpone, or cancel.
+* **Follow-Up Plan** (`follow_up_plan`, `text`, optional): Next steps, monitoring, or referrals.
+* **Additional Notes** (`additional_notes`, `text`, optional): Any other observations to retain with this record.
+
+## Before publishing
+
+This form is an internal assessment workflow and does not by itself establish medical necessity, informed consent, or regulatory compliance — keep the signed consent, operative note, and orders in their designated systems and do not imply that completing this checklist satisfies HIPAA, Joint Commission, or payer requirements. Store responses as protected health information with access limited to the care team, retain them per your medical-record policy, and ensure a clinician reviews any response that postpones or cancels a procedure before the patient is notified. Verify that the preparation checklist matches your facility's current site-marking and time-out policy rather than relying on the sample items verbatim, and remove any field your workflow does not need so staff are not prompted to enter duplicate data.
+
+## Tips
+
+* Keep free-text fields concise — this is a handoff summary, not a full history and physical.
+* Require only the outcome decision; make medications, allergies, and history optional with clear None/No known allergies guidance so staff are not forced to enter placeholders.

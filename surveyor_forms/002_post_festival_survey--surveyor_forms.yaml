@@ -1,69 +1,145 @@
 inputSchema:
   type: object
   properties:
-    title: post_festival_survey
+    title: Post-Festival Attendee Survey
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: attendee_name
+      label: Attendee Name
+      hint: Your name, if you are comfortable sharing it. Leave blank to stay anonymous.
       type: text
       options: []
       required: false
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: attendee_email
+      label: Attendee Email
+      hint: Only if you want to be contacted about your feedback or the next event.
       type: email
       options: []
       required: false
     - id: 3
-      name: date
-      label: Date
-      hint: null
+      name: festival_date
+      label: Festival Date Attended
+      hint: The day you attended, useful for multi-day events.
       type: date
       options: []
       required: false
     - id: 4
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: overall_experience
+      label: Overall Experience
+      hint: How would you rate the festival as a whole?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Fair
+      - Poor
+      required: true
     - id: 5
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: organization
+      label: Organization and Flow
+      hint: How well was the event organized — entry, scheduling, layout, and crowd flow?
+      type: select_one
+      options:
+      - Very well organized
+      - Well organized
+      - Average
+      - Poorly organized
+      - Very poorly organized
+      required: true
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: safety
+      label: Felt Safe at the Festival
+      hint: How safe did you feel during the event?
+      type: select_one
+      options:
+      - Very safe
+      - Somewhat safe
+      - Neutral
+      - Somewhat unsafe
+      - Very unsafe
+      required: true
+    - id: 7
+      name: food_drink
+      label: Food and Drink Options
+      hint: Rate the food and drink choices, or choose "Did not use" if you did not.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Fair
+      - Poor
+      - Did not use
+      required: false
+    - id: 8
+      name: vendors_activities
+      label: Vendors and Activities
+      hint: Rate the vendors, booths, and activities, or choose "Did not visit" if you did not.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Fair
+      - Poor
+      - Did not visit
+      required: false
+    - id: 9
+      name: entertainment
+      label: Entertainment and Performances
+      hint: Rate the music, performances, or entertainment you saw.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Fair
+      - Poor
+      required: false
+    - id: 10
+      name: highlight
+      label: Best Part of the Festival
+      hint: What did you enjoy most about your visit?
       type: text
       options: []
       required: false
-    - id: 7
-      name: first_name
-      label: Favorite Food
-      hint: null
+    - id: 11
+      name: improvement
+      label: What Could Be Improved
+      hint: What should the organizers change or fix for next year?
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: likelihood_return
+      label: Likelihood to Return Next Year
+      hint: How likely are you to attend again next year?
       type: select_one
       options:
-      - Pineapple
-      - Orange
-      - Pizza
-      - Pears
-      required: false
-    - id: 8
-      name: first_name
-      label: Favorite Color
-      hint: null
-      type: select_multiple
+      - Definitely will
+      - Probably will
+      - Might or might not
+      - Probably will not
+      - Definitely will not
+      required: true
+    - id: 13
+      name: recommend
+      label: Likelihood to Recommend to Others
+      hint: How likely are you to recommend this festival to friends or family?
+      type: select_one
       options:
-      - red
-      - blue
-      - green
-      - purple
+      - Definitely would
+      - Probably would
+      - Might or might not
+      - Probably would not
+      - Definitely would not
+      required: false
+    - id: 14
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like the organizers to know.
+      type: text
+      options: []
       required: false

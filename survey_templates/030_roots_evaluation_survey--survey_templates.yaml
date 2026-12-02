@@ -1,75 +1,56 @@
 inputSchema:
   type: object
   properties:
-    title: Roots Evaluation Survey
+    title: Roots Program Evaluation Survey
     pages:
     - id: 1
-      name: participant_feedback
-      label: participant_feedback
-      hint: null
+      name: intro
+      label: About This Survey
+      hint: This survey is for participants and volunteers of the Roots community gardening program. Your answers help us understand what worked and what to improve next season.
       type: note
       options: []
       required: false
     - id: 2
-      name: root_knowledge
-      label: root_knowledge
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: participant_feedback
+      label: Overall Experience
+      hint: Describe your overall experience with the Roots program this season, including what you enjoyed or found difficult.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: health_observations
-      label: health_observations
-      hint: null
+      name: root_knowledge
+      label: Root Care Knowledge
+      hint: Rate your current understanding of plant root care after taking part in the program.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
     - id: 4
-      name: management_challenges
-      label: management_challenges
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: health_observations
+      label: Root Health Observations
+      hint: Describe any root or plant health issues you noticed in the garden this season.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: root_health_observations
-      label: root_health_observations
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: root_management_challenges
-      label: root_management_challenges
-      hint: null
+      name: management_challenges
+      label: Management Challenges
+      hint: Select any challenges you encountered while managing the garden plots.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Pests
+      - Watering
+      - Soil Quality
+      - Limited Space
+      - Scheduling
+      - None
       required: false
-    - id: 7
-      name: root_knowledge
-      label: root_knowledge
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: root_health_observations
-      label: root_health_observations
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 6
+      name: future_suggestions
+      label: Suggestions for Next Season
+      hint: Share any suggestions for improving the program next season.
+      type: text
+      options: []
       required: false

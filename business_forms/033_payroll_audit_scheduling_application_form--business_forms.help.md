@@ -1,23 +1,29 @@
-# payroll_audit_scheduling_application_form - Help Guide
+# Payroll Audit Scheduling Request Form - Help Guide
+
 ## Purpose
-This form is used to collect information for payroll audits from employees. It is essential to complete this form accurately to ensure that the audit process is well-organized and efficient.
+This form lets managers and department leads request a scheduled payroll audit by specifying the department, type of audit needed, preferred dates, and the pay period to be reviewed. The audit team uses it to prioritize requests, confirm scope, and arrange the engagement.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your First Name in the "First Name" field.
-2. Enter your Last Name in the "Last Name" field.
-3. Enter your Email in the "Email" field in the format of `your_name@example.com`.
-4. Enter your Phone number in the "Phone" field.
-5. Select the reason for your audit request from the "Audit Request" dropdown menu.
-6. Choose a preferred date for the audit in the "Preferred Date" field. Please use the standard date format (YYYY-MM-DD).
-7. Optionally, you can provide additional details in the "Details" field about your audit request.
+1. Enter your name, department, and contact email and phone number.
+2. Choose the audit type and select your preferred date and an alternate date.
+3. Specify the pay period to be audited and add any details about scope or systems the auditors should know.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, text, required): Enter your first name as it appears on your identification documents.
-* **Last Name** (`last_name`, text, required): Enter your last name as it appears on your identification documents.
-* **Email** (`email`, email, required): Enter your email address in the format `your_name@example.com`.
-* **Phone** (`phone`, text, required): Enter your phone number in the standard format (###-###-####).
-* **Audit Request** (`audit_request`, select_one, required): Select the reason for your audit request from the dropdown menu.
-* **Preferred Date** (`preferred_date`, date, required): Choose a date for the audit in the standard format (YYYY-MM-DD).
-* **Details** (`details`, text, optional): If you have any additional information about your audit request, enter it here.
+* **Requester Name** (`requester_name`, text, required): Person submitting the audit request.
+* **Department** (`department`, text, required): Business unit or department to be audited.
+* **Email Address** (`email`, email, required): Contact for confirmation and scheduling.
+* **Phone Number** (`phone`, text, optional): For urgent scheduling follow-up.
+* **Audit Type Requested** (`audit_type`, select_one, required): Routine Payroll Review, Compliance Audit, Pre-Acquisition Due Diligence, Post-Incident Review, or Other.
+* **Preferred Audit Date** (`preferred_date`, date, required): First-choice date for the audit.
+* **Alternate Date** (`alternate_date`, date, optional): Second-choice date.
+* **Pay Period to Be Audited** (`pay_period`, text, required): Specific pay period or range under review.
+* **Additional Details** (`details`, text, optional): Scope, payroll systems, or special considerations.
+
+## Tips
+* Request audits well in advance of payroll deadlines so findings can be addressed before the next cycle.
+* Use the details field to flag sensitive areas such as recent system changes or known discrepancies.
+
+## Before Publishing
+* **This request does not guarantee an audit on the preferred date.** Scheduling depends on auditor availability and prioritization — confirm the engagement in writing before communicating dates to staff.
+* **Limit payroll data in the request itself.** Do not attach employee-level pay details to this form; the audit team will specify a secure method for sharing data if needed.
+* **The form does not itself ensure compliance.** A scheduled audit supports internal controls but does not by itself satisfy regulatory, tax, or labor-law requirements — retain audit reports for the period required by your retention policy.

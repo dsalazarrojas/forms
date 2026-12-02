@@ -15,73 +15,73 @@ inputSchema:
     title: Sub Gauge Class Registration
     pages:
     - id: 1
-      name: enroll_participant
-      label: Enroll Participant
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Enter the full name of the person enrolling in the class.
       type: text
       options: []
       required: true
     - id: 2
-      name: schedule_class_dates
-      label: Schedule Class Dates
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We will send a class confirmation to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: attendee_info
-      label: Attendee Info
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. Use this number if the instructor needs to reach you quickly.
       type: text
       options: []
       required: false
     - id: 4
-      name: select_one
-      label: Preferred Class Times
-      hint: null
-      type: select_one
-      options:
-      - value1
-      - value2
-      - value3
+      name: class_name
+      label: Class Name or Session
+      hint: Enter the name or session code of the class you are enrolling in.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: select_multiple
-      label: Additional Info 1
-      hint: null
-      type: select_multiple
-      options:
-      - value1
-      - value2
-      - value3
+      name: schedule_dates
+      label: Available Class Dates
+      hint: List the dates you are available to attend the class.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: select_multiple
-      label: Additional Info 2
-      hint: null
-      type: select_multiple
+      name: preferred_class_times
+      label: Preferred Class Times
+      hint: Select the time of day that works best for you.
+      type: select_one
       options:
-      - value1
-      - value2
-      - value3
-      required: false
+      - Weekday morning
+      - Weekday evening
+      - Weekend morning
+      - Weekend afternoon
+      required: true
     - id: 7
-      name: select_multiple
-      label: Additional Info 3
-      hint: null
-      type: select_multiple
+      name: experience_level
+      label: Experience Level
+      hint: Select your experience level so the instructor can prepare appropriately.
+      type: select_one
       options:
-      - value1
-      - value2
-      - value3
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Not sure
       required: false
     - id: 8
-      name: select_multiple
-      label: Additional Info 4
-      hint: More information can be added here.
-      type: select_multiple
-      options:
-      - value1
-      - value2
-      - value3
+      name: attendee_info
+      label: Additional Attendee Details
+      hint: Optional. Enter any other details about the participant that the instructor should know.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else about your registration or scheduling needs.
+      type: text
+      options: []
       required: false

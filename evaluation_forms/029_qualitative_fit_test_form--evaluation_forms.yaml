@@ -1,123 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: qualitative_fit_test_form
+    title: Respirator Qualitative Fit Test Record
     pages:
     - id: 1
-      name: respirator_type
-      label: Resoirator Type
-      hint: null
-      type: select_one
-      options:
-      - respirator a
-      - respirator b
-      - respirator c
-      required: false
+      name: employee_name
+      label: Employee Full Name
+      hint: The worker whose respirator fit is being tested.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: patient_gender
-      label: Patient Gender
-      hint: null
-      type: select_one
-      options:
-      - male
-      - female
-      - other
+      name: employee_id
+      label: Employee ID
+      hint: Your organization's employee number, if assigned.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: patient_size
-      label: Patient Size
-      hint: null
-      type: select_multiple
-      options:
-      - small
-      - medium
-      - large
+      name: job_role
+      label: Job Role or Department
+      hint: The role that requires respiratory protection, for example "Welding" or "Infection Prevention".
+      type: text
+      options: []
       required: false
     - id: 4
-      name: fit_test_result
-      label: Fit Test Result
-      hint: null
-      type: select_one
-      options:
-      - pass
-      - fail
-      required: false
-    - id: 5
-      name: respirator_size
-      label: Resoirator Size
-      hint: null
-      type: select_multiple
-      options:
-      - small
-      - medium
-      - large
-      required: false
-    - id: 6
-      name: patient_height
-      label: Patient Height
-      hint: null
-      type: select_multiple
-      options:
-      - small
-      - medium
-      - large
-      required: false
-    - id: 7
-      name: patient_weight
-      label: Patient Weight
-      hint: null
-      type: select_multiple
-      options:
-      - under 30kg
-      - 30 60kg
-      - over 60kg
-      required: false
-    - id: 8
-      name: medical_professional
-      label: Medical Professional
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: patient_name
-      label: Patient Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: patient_birthday
-      label: Patient Birthday
-      hint: null
+      name: test_date
+      label: Test Date
+      hint: When the fit test was performed.
       type: date
       options: []
-      required: false
-    - id: 11
-      name: patient_phone
-      label: Patient Phone
-      hint: null
+      required: true
+    - id: 5
+      name: respirator_type
+      label: Respirator Type
+      hint: The category of tight-fitting respirator being tested.
+      type: select_one
+      options:
+      - Filtering facepiece (e.g., N95)
+      - Elastomeric half-facepiece
+      - Elastomeric full-facepiece
+      - Other tight-fitting respirator
+      required: true
+    - id: 6
+      name: respirator_model
+      label: Make and Model
+      hint: Manufacturer and exact model of the respirator, for example "3M 8210". Fit results apply only to this model.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: patient_email
-      label: Patient Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      required: true
+    - id: 7
+      name: respirator_size
+      label: Respirator Size Tested
+      hint: The size worn during the test.
+      type: select_one
+      options:
+      - Small
+      - Medium / Regular
+      - Large
+      required: true
+    - id: 8
+      name: test_agent
+      label: Fit Test Agent Used
+      hint: The detection agent specified by your fit test protocol.
+      type: select_one
+      options:
+      - Bitrex (denatonium benzoate)
+      - Saccharin mist
+      - Irritant smoke
+      - Other protocol-specified agent
+      required: true
+    - id: 9
+      name: seal_check_completed
+      label: Pre-Test User Seal Check Performed
+      hint: Whether the wearer completed a user seal check immediately before the test exercises.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: fit_test_result
+      label: Overall Fit Test Result
+      hint: Pass means the wearer did not detect the test agent during any exercise.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      required: true
+    - id: 11
+      name: exercises_note
+      label: About the Exercise Battery
+      hint: Standard protocols include normal breathing, deep breathing, turning the head side to side, moving the head up and down, talking, bending at the waist, and grimacing. Follow your program's documented sequence.
       type: note
       options: []
       required: false
+    - id: 12
+      name: failure_details
+      label: Failure Details
+      hint: If the result was Fail, note which exercise detected leakage and any observations. Leave blank for a pass.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: next_steps
+      label: Next Steps Assigned
+      hint: For example, trying a different model or size, scheduling a retest, or restricting work requiring the respirator until a pass is achieved.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: respirator_model
-      label: Resoirator Model
-      hint: null
+      name: tester_name
+      label: Fit Test Administrator
+      hint: The trained person who conducted the test.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: employee_email
+      label: Employee Email
+      hint: Optional - only if you send employees a copy of their own record.
+      type: email
+      options: []
+      required: false
+    - id: 16
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else relevant, such as facial-hair considerations discussed or PPE compatibility notes.
       type: text
       options: []
       required: false

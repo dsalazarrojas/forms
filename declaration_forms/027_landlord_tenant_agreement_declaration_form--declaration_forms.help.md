@@ -1,82 +1,40 @@
-# Landlord Tenant Agreement Declaration Form - Help Guide
-## Purpose
+# Landlord Tenant Agreement Declaration Form — Help Guide
 
-This form is used to create a rental agreement between a landlord and tenant. It outlines the terms of the rental, including lease length, rent amount, and payment schedule. The form is completed by both the landlord and tenant to ensure a clear understanding of the rental terms and responsibilities.
+## Purpose
+This form records the key terms of a residential rental agreement between a landlord and tenant, including the parties, rental property, rent amount, security deposit, and lease dates. Both parties complete it to put their agreed terms in writing before or at the start of the tenancy. It is a declaration of the agreement's terms and is not a substitute for a lease agreement reviewed by a lawyer.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1.  Fill in the Rental Terms page with the relevant details about the rental, including lease length, rent amount, and payment schedule.
-2.  On the Tenant Details page, enter the tenant's information, including their name and contact information.
-3.  On the Landlord Details page, enter the landlord's information, including their name and contact information.
-4.  On the Lease Length page, select the length of the lease.
-5.  On the Move-in Date page, enter the date the tenant will move in.
-6.  On the Rent Frequency page, enter how often the rent is paid.
-7.  On the Rent Due Date page, enter the date the rent is due.
-8.  On the Security Deposit page, enter the security deposit amount.
-9.  On the Lease Start Date page, enter the start date of the lease.
-10. On the Lease End Date page, enter the end date of the lease.
-11. On the Lease Terms page, enter any additional terms or conditions of the lease.
-12. On the Tenant Signature page, select the tenant's signature option.
-13. On the Landlord Signature page, select the landlord's signature option.
-14. On the Lease Date page, enter the date the lease is signed.
-15. On the Move-in Date page, enter the date the tenant moves in.
-16. On the Rent Frequency page, enter how often the rent is paid.
-17. On the Rent Due Date page, enter the date the rent is due.
-18. On the Security Deposit Return page, enter the date the security deposit is returned.
-19. On the Lease End Date page, enter the end date of the lease.
-20. On the Lease Extension page, enter any lease extension terms or conditions.
+- Enter the full legal names and contact details of the tenant and the landlord.
+- Enter the full address of the rental property.
+- Record the lease start and end dates; leave the end date blank for a month-to-month tenancy.
+- Enter the monthly rent amount, the day of the month it is due, and the security deposit amount.
+- List any utilities included in the rent and any other agreed terms, such as pets or parking.
+- Both parties type their full names as signatures and enter today's date.
 
 ## Field-by-Field Explanation
+- **Tenant Full Name** (`tenant_full_name`, text, required): The full legal name of the primary tenant.
+- **Tenant Email** (`tenant_email`, email, required): The tenant's email address for correspondence.
+- **Tenant Phone** (`tenant_phone`, text, optional): A phone number where the tenant can be reached.
+- **Landlord Full Name** (`landlord_full_name`, text, required): The full legal name of the landlord or property owner.
+- **Rental Property Address** (`property_address`, text, required): The full address of the property being rented.
+- **Lease Start Date** (`lease_start_date`, date, required): The date the tenancy begins.
+- **Lease End Date** (`lease_end_date`, date, optional): The date the tenancy ends; leave blank for a month-to-month tenancy.
+- **Monthly Rent Amount** (`monthly_rent`, text, required): The rent amount in your local currency, for example 1200.
+- **Rent Due Date** (`rent_due_date`, text, required): The day of the month rent is due, for example the 1st.
+- **Security Deposit Amount** (`security_deposit`, text, required): The deposit amount agreed between the parties.
+- **Utilities Included in Rent** (`included_utilities`, text, optional): List utilities covered by the rent, such as water, electricity, or internet; enter "none" if utilities are not included.
+- **Additional Terms** (`additional_terms`, text, optional): Any other agreed terms, such as pets, parking, or maintenance responsibilities.
+- **Tenant Signature** (`tenant_signature`, text, required): The tenant types their full name to confirm the terms.
+- **Landlord Signature** (`landlord_signature`, text, required): The landlord types their full name to confirm the terms.
+- **Declaration Date** (`declaration_date`, date, required): Today's date when both parties sign.
 
-*   **Rental Terms**: 
-    *   This page is meant to collect the details of the rental agreement, including lease length, rent amount, and payment schedule.
-*   **Tenant Details**:
-    *   Enter the tenant's information, including their name and contact information.
-*   **Landlord Details**:
-    *   Enter the landlord's information, including their name and contact information.
-*   **Lease Length**: 
-    *   Select the length of the lease. For example, month-to-month, 6 months, 1 year, etc.
-*   **Move-in Date**:
-    *   Enter the date the tenant will move in.
-*   **Rent Frequency**:
-    *   Enter how often the rent is paid.
-*   **Rent Amount**:
-    *   Enter the rent amount.
-*   **Payment Schedule**:
-    *   This is a field for entering the payment schedule.
-*   **Security Deposit**:
-    *   Enter the security deposit amount.
-*   **Lease Start Date**:
-    *   Enter the start date of the lease.
-*   **Lease End Date**:
-    *   Enter the end date of the lease.
-*   **Lease Terms**:
-    *   Enter any additional terms or conditions of the lease.
-*   **Tenant Signature**:
-    *   Select the tenant's signature option.
-*   **Landlord Signature**:
-    *   Select the landlord's signature option.
-*   **Lease Date**:
-    *   Enter the date the lease is signed.
-*   **Move-in Date**:
-    *   Enter the date the tenant moves in.
-*   **Rent Frequency**:
-    *   Enter how often the rent is paid.
-*   **Rent Due Date**:
-    *   Enter the date the rent is due.
-*   **Security Deposit Return**:
-    *   Enter the date the security deposit is returned.
-*   **Lease End Date**:
-    *   Enter the end date of the lease.
-*   **Lease Extension**:
-    *   Enter any lease extension terms or conditions.
+## Tips
+- Both parties should review every entry before signing.
+- Confirm the property address and rent amount match the agreed terms exactly.
+- Keep a copy of the signed declaration for your records.
 
-**Tips**
-
-*   Make sure to review the form carefully before signing.
-*   Ensure all fields are completed accurately.
-*   Keep a copy of the signed form for reference.
-*   Review and update the form as necessary.
-*   Store the form securely and ensure access is restricted to authorized parties.
+## Before publishing
+- This declaration records agreed terms but is not a substitute for a lease agreement; have a lawyer review it before relying on it as a binding contract in your jurisdiction.
+- Check your local landlord-tenant laws — some places cap security deposits, require specific disclosures, or mandate written notice periods that this form may not cover.
+- Typed signatures may not meet legal signature requirements everywhere; confirm whether an in-person or witnessed signature is required.
+- Store the completed declarations securely, since they contain personal and financial information.

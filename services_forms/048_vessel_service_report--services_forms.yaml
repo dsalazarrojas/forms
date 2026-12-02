@@ -1,69 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: vessel_service_report
+    title: Vessel Service Report
     pages:
     - id: 1
-      name: vessel_type
-      label: vessel_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: vessel_name
+      label: Vessel Name
+      hint: Enter the name or identifier of the vessel being serviced.
+      type: text
+      options: []
+      required: true
     - id: 2
+      name: vessel_type
+      label: Vessel Type
+      hint: Select the type of vessel.
+      type: select_one
+      options:
+      - Sailboat
+      - Motorboat
+      - Fishing vessel
+      - Commercial cargo vessel
+      - Passenger vessel
+      - Other
+      required: true
+    - id: 3
       name: service_date
-      label: service_date
-      hint: null
+      label: Service Date
+      hint: Enter the date the service or maintenance was performed.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: service_time
-      label: service_time
-      hint: null
+      label: Service Start Time
+      hint: Optional. Enter the time the work began.
       type: time
       options: []
       required: false
-    - id: 4
+    - id: 5
       name: vessel_status
-      label: vessel_status
-      hint: null
+      label: Vessel Status After Service
+      hint: Choose the vessel's status once the work is complete.
       type: select_one
       options:
       - Active
       - Inactive
-      required: false
-    - id: 5
-      name: remarks
-      label: remarks
-      hint: null
-      type: note
-      options: []
-      required: false
+      - Awaiting parts
+      required: true
     - id: 6
       name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Assigned To
+      hint: Enter the name of the technician or crew member who performed the service.
+      type: text
+      options: []
+      required: true
     - id: 7
       name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: Tools or Equipment Used
+      hint: Optional. List any tools or equipment used during the service.
+      type: text
+      options: []
       required: false
     - id: 8
+      name: service_details
+      label: Service Details
+      hint: Describe the work performed, including parts replaced or problems found.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: remarks
-      label: remarks
-      hint: null
-      type: note
+      label: Remarks
+      hint: Optional. Add any other notes about the vessel's condition or next steps.
+      type: text
       options: []
       required: false

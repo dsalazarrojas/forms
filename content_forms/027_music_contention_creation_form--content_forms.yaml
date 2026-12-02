@@ -1,194 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: music_contention_creation_form
+    title: Music Content Creation Form
     pages:
     - id: 1
-      name: music_contention_form
-      label: music_contention_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: content_type
-      label: content_type
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 3
-      name: music_file
-      label: music_file
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: music_title
-      label: music_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: artist_name
-      label: artist_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: music_contention
-      label: music_contention
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: music_genre
-      label: music_genre
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 9
-      name: submit
-      label: submit
-      hint: null
+      name: content_intro
+      label: Content Overview
+      hint: Use this form to submit music content for creation or publication, including your track details, genre, and licensing information.
       type: note
       options: []
       required: false
-    - id: 10
-      name: music_file
-      label: music_file
-      hint: null
+    - id: 2
+      name: submitter_name
+      label: Your Name
+      hint: The name of the person submitting this music content.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: music_file2
-      label: music_file2
-      hint: null
+      required: true
+    - id: 3
+      name: submitter_email
+      label: Your Email
+      hint: We will use this to confirm your submission and discuss next steps.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: music_title
+      label: Music Title
+      hint: The title of the track or musical work you are submitting.
       type: text
       options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 5
       name: artist_name
-      label: artist_name
-      hint: null
+      label: Artist or Band Name
+      hint: The performing artist or band credited for this work.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: music_genre
+      label: Music Genre
+      hint: Select the genre that best describes this work.
+      type: select_one
+      options:
+      - Pop
+      - Rock
+      - Hip-Hop
+      - Electronic
+      - Classical
+      - Jazz
+      - Country
+      - R&B
+      - Other
+      required: true
+    - id: 7
+      name: content_type
+      label: Content Type
+      hint: What kind of content are you submitting?
+      type: select_one
+      options:
+      - Single Track
+      - Album
+      - EP
+      - Remix
+      - Music Video
+      required: true
+    - id: 8
+      name: content_description
+      label: Description
+      hint: Describe the track or content, including mood, influences, or anything notable.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: music_file_url
+      label: Music File Link
+      hint: A link where your audio or video file can be accessed for review.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: music_license
+      label: Music License
+      hint: Select the license that applies to this music.
+      type: select_one
+      options:
+      - Original Work - All Rights Reserved
+      - Creative Commons
+      - Public Domain
+      - Licensed from Rights Holder
+      required: true
+    - id: 11
+      name: artist_license
+      label: Artist License Confirmation
+      hint: Confirm that the artist has the rights to release this work.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: additional_files
+      label: Additional Files or Links
+      hint: Optional. Any other file links, artwork, lyrics, or supporting materials.
       type: text
       options: []
       required: false
     - id: 13
-      name: music_license
-      label: music_license
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 14
-      name: artist_license
-      label: artist_license
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 15
-      name: music_file3
-      label: music_file3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: music_file4
-      label: music_file4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: music_file5
-      label: music_file5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: music_file6
-      label: music_file6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: music_file7
-      label: music_file7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: music_file8
-      label: music_file8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: music_file9
-      label: music_file9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: music_file10
-      label: music_file10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: music_file11
-      label: music_file11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: music_file12
-      label: music_file12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: music_file13
-      label: music_file13
-      hint: null
+      name: submission_notes
+      label: Submission Notes
+      hint: Optional. Anything else the review team should know.
       type: text
       options: []
       required: false

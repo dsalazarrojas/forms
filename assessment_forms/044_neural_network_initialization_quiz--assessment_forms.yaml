@@ -1,76 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: neural_network_initialization_quiz
+    title: Neural Network Initialization Concepts Quiz
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: intro_note
+      label: About This Quiz
+      hint: Read this overview before you begin — it explains the quiz scope and how to answer
       type: note
       options: []
       required: false
     - id: 2
-      name: question_1
-      label: What is the main goal of weight initialization
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: respondent_name
+      label: Your Name
+      hint: Enter your full name for scoring and feedback
+      type: text
+      options: []
       required: false
     - id: 3
-      name: question_2
-      label: Which type of initialization is used for convolutional neural networks
-      hint: null
-      type: select_multiple
+      name: question_1_goal
+      label: What is the primary goal of weight initialization in neural networks?
+      hint: Choose the best answer
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Break symmetry so neurons learn different features
+      - Reduce the number of training epochs to zero
+      - Replace the need for an activation function
+      - Guarantee 100 percent accuracy on any dataset
+      required: true
     - id: 4
-      name: question_3
-      label: What is the main difference between Xavier-Glorot and Kaiming initialization
-      hint: null
+      name: question_2_cnn
+      label: Which initialization is most commonly recommended for convolutional layers with ReLU activations?
+      hint: Choose the best answer
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Kaiming (He) initialization
+      - All weights set to zero
+      - All weights set to one
+      - Random uniform between -100 and 100
+      required: true
     - id: 5
-      name: question_4
-      label: What is the effect of incorrect initialization on model performance
-      hint: null
+      name: question_3_xavier_vs_kaiming
+      label: What is the key difference between Xavier-Glorot and Kaiming initialization?
+      hint: Choose the best answer
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Xavier assumes linear or tanh activations; Kaiming accounts for ReLU's non-linearity
+      - They are identical and interchangeable
+      - Xavier is only for recurrent networks; Kaiming is only for transformers
+      - Xavier requires zero bias; Kaiming forbids bias terms
+      required: true
     - id: 6
-      name: question_5
-      label: Which initialization technique is most commonly used for recurrent neural
-        networks
-      hint: null
+      name: question_4_effect
+      label: What can happen if weights are poorly initialized?
+      hint: Choose the best answer
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Vanishing or exploding gradients that stall or destabilize training
+      - The network will automatically correct itself with no impact
+      - Only the test set accuracy is affected, not training
+      - The model will train faster but generalize less
+      required: true
     - id: 7
-      name: question_6
-      label: What is the role of initialization in hyperparameter tuning
-      hint: null
+      name: question_5_rnn
+      label: Which initialization approach is often used for recurrent neural networks to help preserve gradients over time?
+      hint: Choose the best answer
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Orthogonal initialization
+      - Constant zero initialization
+      - Setting all weights to 0.5
+      - Random initialization without scaling
+      required: true
     - id: 8
-      name: question_7
-      label: What is the impact of initialization on model interpretability
-      hint: null
+      name: question_6_hyperparam
+      label: How does initialization relate to hyperparameter tuning?
+      hint: Select all that apply
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - It interacts with learning rate and can affect convergence speed
+      - It narrows or widens the range of other hyperparameters that work well
+      - It makes hyperparameter tuning unnecessary
+      - It has no connection to optimization hyperparameters
+      required: true
+    - id: 9
+      name: question_7_interpretability
+      label: How does weight initialization affect model interpretability?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - It has little direct effect on interpretability; interpretability comes from architecture and explanation methods
+      - It can indirectly affect which features the model learns, but not in a directly interpretable way
+      - It makes the model's predictions fully explainable
+      - It determines the model's ethical fairness guarantees
+      required: false
+    - id: 10
+      name: confidence_level
+      label: How confident do you feel about neural network initialization after this quiz?
+      hint: Select the option that best reflects your confidence
+      type: select_one
+      options:
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      - Not at all confident
       required: false

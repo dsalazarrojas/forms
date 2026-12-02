@@ -1,24 +1,34 @@
-# tech_conference_entry_check_in - Help Guide
+# Tech Conference Entry Check-In - Help Guide
+
 ## Purpose
-This form is designed to collect information from attendees who are checking in for a tech conference. Please provide accurate and complete information for a seamless check-in process.
+
+This form is completed at the registration desk for each attendee arriving at the tech conference. A staff member or volunteer uses it to confirm who checked in, which pass they hold, and which badge number was issued, so the door count matches the badge inventory at the end of the day. It also records whether the attendee received their swag bag, consented to event photography, and acknowledged the code of conduct. One submission per attendee — do not batch groups on a single form.
 
 ## How To Complete This Form
-1. Fill out the form completely, ensuring all required fields are filled in.
-2. Make sure to enter a valid email address for contact information.
-3. Enter the correct check-in time and date, as this will help with event organization and scheduling.
+
+1. Ask the attendee for their name and the email they registered with; look up their ticket ID if they have it.
+2. Select the ticket type that matches their pass.
+3. Enter the badge number you are issuing them.
+4. Mark whether they received their swag bag.
+5. Ask about photography consent and show them the code of conduct before marking it acknowledged.
+6. Add any notes the floor team should know, then submit and hand over the badge.
 
 ## Field-by-Field Explanation
-* **Attendee Info** (`attendee_info`, `text`, optional): Enter a brief description of the attendee.
-* **Name** (`name`, `text`, optional): Enter the attendee's name.
-* **Email** (`email`, `email`, optional): Enter the attendee's email address to facilitate contact and communication.
-* **Phone** (`phone`, `text`, optional): Enter the attendee's phone number for further contact.
-* **Check In Time** (`check_in_time`, `time`, optional): Enter the time of check-in for accurate scheduling.
-* **Check In Date** (`check_in_date`, `date`, optional): Enter the date of check-in for accurate event organization.
-* **Event Details** (`event_details`, `text`, optional): Enter any additional event-specific information, such as the session or activity the attendee is attending.
-* **Badge Number** (`badge_number`, `number`, optional): Enter the assigned badge number for the attendee.
-* **Notes** (`notes`, `note`, optional): Enter any additional notes or comments about the attendee.
 
-## Tips
-* Please ensure you are checking in for the correct event and date.
-* If you are unsure about any field, please ask the event staff for assistance.
-* If you are checking in multiple people, please fill out this form for each attendee separately.
+* **Attendee's Full Name** (required): Matches the check-in to the registration list.
+* **Email Address** (required): The registration email — the fastest way to resolve duplicate or misspelled registrations.
+* **Ticket Or Registration ID**: Optional but speeds up lookup when two attendees share a name.
+* **Ticket Type** (required): General admission, speaker, sponsor or exhibitor, VIP, staff, or volunteer — this drives room access, so choose carefully.
+* **Badge Number** (required): Creates the audit trail between the person and the physical badge; needed if a badge is later reported lost.
+* **Swag Bag Received?**: Keeps giveaway inventory honest when supplies run low.
+* **Event Photography Consent?**: Records the attendee's choice about appearing in official photos and recap posts.
+* **Code Of Conduct Acknowledged?** (required): Must be marked Yes before a badge is handed over; if the attendee declines, call the event lead.
+* **Notes For Staff**: Accessibility needs, replacement badges, or anything unusual at the desk.
+
+## Before Publishing
+
+- This form is for on-site entry processing only — it does not register attendees or sell tickets, so link the actual registration page prominently wherever this form is published to staff.
+- Confirm the code-of-conduct document linked here is the current event version; the acknowledgment field is only meaningful if attendees can actually read it at the desk.
+- Photography-consent answers collected here are informal desk records; if your organization relies on written releases for marketing use, keep this field as a convenience flag and follow your standard release process.
+- Badge numbers must be unique per event — brief the desk team on the numbering range before doors open, since the form will not detect duplicates.
+- Decide how long check-in records are retained and say so in your privacy notice; the form collects personal contact data.

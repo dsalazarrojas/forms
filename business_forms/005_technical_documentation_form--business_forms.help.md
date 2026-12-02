@@ -1,26 +1,33 @@
-# technical_documentation_form - Help Guide
+# Technical Documentation Submission Form - Help Guide
+
 ## Purpose
-The technical_documentation_form is designed to collect relevant information about a project's details, business process, technical specifications, and team members. It's meant for project teams or stakeholders to document and track project status and details.
+This form is used by project teams and stakeholders to submit and log technical documentation for a project. It captures the project and document identity, version, author, current project stage, and a summary of the material so reviewers and future team members can locate and understand the documentation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form carefully and make sure you're providing accurate information.
-2. Fill out the "Project Details", "Business Process", and "Technical Specifications" sections with relevant details.
-3. Select the "Project Status" by choosing one of the options from the dropdown menu (Active, Inactive, On-hold, or Archived).
-4. Select team members who are involved with the project in the "Team Members" field, making sure to choose from at least one option.
-5. Enter the project's manager's name in the "Project Manager" field, if applicable.
+1. Enter the project name, document title, and version number.
+2. Choose the document type and the current project status.
+3. Enter the author name and a 2–3 sentence technical summary.
+4. Optionally list related systems, indicate if a review is requested, and provide a link or path to the document file.
+5. Review for accuracy and submit.
 
 ## Field-by-Field Explanation
-* **Project Details** (`project_details`, text, required/optional): Enter a brief description of the project, including its objective, scope, and any relevant background information.
-* **Business Process** (`business_process`, text, required/optional): Describe the business process or procedures related to the project.
-* **Technical Specifications** (`technical_specifications`, text, required/optional): Provide technical specifications or requirements related to the project.
-* **Technical Requirements** (`technical_requirements`, text, required/optional): Outline any technical requirements or constraints related to the project.
-* **Project Status** (`project_status`, select_one, required): Select the current status of the project (Active, Inactive, On-hold, or Archived).
-* **Team Members** (`team_members`, select_multiple, required): Choose team members involved with the project.
-* **Project Manager** (`project_manager`, text, required/optional): Enter the name of the project's manager, if applicable.
+* **Project Name** (`project_name`, text, required): Official project name.
+* **Document Title** (`document_title`, text, required): Title of the doc being logged.
+* **Document Type** (`document_type`, select_one, required): Requirements, Architecture, API, Manual, Deployment, or Other.
+* **Version Number** (`version_number`, text, required): Version string like 1.0 or 2.3.1.
+* **Author Name** (`author_name`, text, required): Person responsible for the content.
+* **Project Status** (`project_status`, select_one, required): Planning through Archived.
+* **Technical Summary** (`technical_summary`, text, required): What the document covers and why it matters.
+* **Related Systems or Components** (`related_systems`, text, optional): Services or modules referenced.
+* **Review Requested?** (`review_requested`, select_one, optional): Whether a reviewer should be assigned.
+* **Document Link or Location** (`document_link`, text, optional): URL or repo path.
 
 ## Tips
-- Make sure to provide accurate and comprehensive information in each field.
-- If a field has a dropdown menu, select the most suitable option that describes the project status or team members.
-- If you're unsure about any field, refer to your project documentation or team members for clarification.
+* Use a consistent versioning scheme and keep the link up to date so reviewers can find the current file.
+* Keep the summary factual and avoid pasting the entire document — link to the source instead.
+
+## Before publishing
+* Tailor the document-type list to your team — remove types you do not use and add any that are missing before sharing the form.
+* Do not collect internal file paths that are not accessible to reviewers; prefer links with controlled access. Restrict who can view submissions and retain them per your documentation retention policy.
+* This log does not itself certify technical accuracy or completeness — assign a reviewer when a formal sign-off is needed.
+

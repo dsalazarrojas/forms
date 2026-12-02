@@ -1,19 +1,32 @@
-# corporate_recovery_strategy_course_registration - Help Guide
+# Corporate Recovery Strategy Course Registration - Help Guide
 
 ## Purpose
-This form is used for course registration. It is intended for participants and/or their representatives to provide necessary information to secure a spot in the corporate recovery strategy course.
+
+This form registers a participant for one of the corporate recovery strategy course modules, which cover turnaround fundamentals, financial restructuring, operational recovery, crisis leadership, and post-recovery growth. It is completed by the attending professional or by an administrator enrolling on behalf of colleagues. It collects the participant's name and role, contact details, the chosen module and preferred start date, how many seats are needed, and any billing reference for invoicing.
 
 ## How To Complete This Form
-1. Fill out the form completely and accurately.
-2. Ensure that all required fields have been filled out.
-3. Review the form for any errors before submitting.
+
+1. Enter the attendee's full name and job title.
+2. Add the company name if the registration goes through an employer.
+3. Provide a work email address (required) and phone number (optional).
+4. Select the **Course Module** you want - each module runs as its own session.
+5. Pick your preferred cohort start date and say how many seats you need.
+6. Add a purchase order or billing reference if your finance team needs one on the invoice.
+7. Review everything in **Review Before Submitting**, then send.
 
 ## Field-by-Field Explanation
-* **Participants Name** (`participant_name`, text, optional): Enter the name of the participant(s) enrolling in the course.
-* **Company** (`company`, text, optional): If applicable, please enter the company name associated with the participant(s).
-* **Course Title** (`course_title`, text, optional): Enter the title of the course being registered for.
-* **Start Date** (`start_date`, date, optional): Enter the start date of the course.
-* **Email** (`email`, email, optional): Enter a valid email address for the participant(s) or their representative.
-* **Phone** (`phone`, text, optional): Enter a valid phone number for the participant(s) or their representative.
-* **Submit and Save** (`submit_and_save`, text, optional): Click to submit and save the registration once all required information has been entered.
-* **Confirm Registration** (`confirmation`, note, optional): This field will display a confirmation message once the registration is submitted.
+
+*   **Participant Full Name**: The attendee's name for the roster and completion certificate.
+*   **Job Title**: Helps instructors pitch content at the right seniority level.
+*   **Company**: The sponsoring organization, if any.
+*   **Work Email Address**: Required for confirmation, invoice copy, and pre-course materials.
+*   **Phone Number**: Optional; used only for urgent schedule changes.
+*   **Course Module Selection**: The specific module being booked, from turnaround fundamentals to growth planning.
+*   **Preferred Cohort Start Date**: Your first-choice date; the provider confirms the closest open cohort.
+*   **Number of Seats Needed**: One for solo attendees, more for team enrollments.
+*   **Purchase Order or Billing Reference**: PO number or cost-center code for invoicing.
+*   **Review Before Submitting**: Final check that name, email, and module are correct.
+
+## Before Publishing
+
+Publish fees, group-discount thresholds, and cancellation/refund terms next to this form so registrants and finance teams see them before submitting. State any assumed background knowledge per module (for example, the financial restructuring module assumes familiarity with cash-flow statements) to avoid mismatched expectations. Do not promise business outcomes: completing a recovery strategy course does not guarantee a successful turnaround, and marketing copy should not imply it does. If you issue completion certificates for continuing-education purposes, verify board eligibility before advertising credit. Registrant details are business contact data - describe storage, access, and retention in your privacy notice.

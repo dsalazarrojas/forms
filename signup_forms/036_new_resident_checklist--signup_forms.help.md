@@ -1,25 +1,28 @@
-# new_resident_checklist - Help Guide
+# New Resident Move-In Checklist - Help Guide
+
 ## Purpose
-The new_resident_checklist form is used to collect information about a new resident's details for the resident's records and to ensure a smooth transition into the building or community.
+The New Resident Move-In Checklist captures the contact details and move-in readiness of a new tenant. Property managers and front-desk staff complete it during check-in so that the resident's record, unit access, and utilities are set up before they take occupancy. The form collects the resident's name, unit number, move-in date, and contact information, plus confirmation that keys, utilities, and parking are arranged.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-1. Fill out the required fields (indicated by *) and the optional fields with relevant information.
-2. Ensure that the information provided is accurate and up-to-date.
-3. Review the form carefully before submitting it.
+To complete this form, fill in the resident's details and confirm each checklist item before the move-in date.
+1. Enter the resident's full name, unit number, and move-in date.
+2. Provide a valid email and phone number so building staff can reach the resident.
+3. Confirm each checklist item (keys, utilities, parking) by selecting Yes, No, or Not applicable.
+4. Review the form before submitting it.
 
 ## Field-by-Field Explanation
 
-* **New Resident Checklist 1** (New Resident Checklist, text, optional): This field allows you to provide a brief description of the resident's information.
-* **New Resident Checklist 2** (New Resident Checklist 2, text, optional): This field is used to provide additional information about the resident.
-* **Unit Number** (Unit Number, text, optional): This field is used to record the resident's unit or apartment number.
-* **Move-in Date** (Move-in Date, date, optional): This field is used to record the date the resident moved into the building or community.
-* **Resident Name** (Resident Name, text, optional): This field is used to record the resident's name.
-* **Resident Email** (Resident Email, email, optional): This field is used to record the resident's email address.
-* **Phone Number** (Phone Number, text, optional): This field is used to record the resident's phone number.
-* **Move-in Date 2** (Move-in Date 2, date, optional): This field is used to record the date the resident moved into the building or community (this field seems to be a duplicate of "Move-in Date").
+* **Resident Name** (Resident Name, text, required): Full legal name of the person moving in, as shown on the lease agreement.
+* **Unit Number** (Unit Number, text, required): Apartment or unit number assigned to this residence (for example, B-214).
+* **Move-in Date** (Move-in Date, date, required): The date the resident takes occupancy of the unit.
+* **Resident Email** (Resident Email, email, required): Primary email address for building announcements and utility account setup.
+* **Phone Number** (Phone Number, text, required): Best contact number for move-in coordination and building emergencies.
+* **Unit Keys and Access Fobs Received** (Unit Keys and Access Fobs Received, select one, required): Confirm the resident received all unit keys and access fobs.
+* **Utilities Arranged** (Utilities Arranged, select one, required): Confirm electricity, water, and internet service are set up for move-in.
+* **Parking Permit Arranged** (Parking Permit Arranged, select one, required): Confirm the resident received a parking permit or registered a vehicle.
 
-## Tips
-- Double-check the accuracy and completeness of the information provided.
-- If you're unsure about any field, contact the relevant authorities for clarification.
-- This form is not intended for duplicate or outdated records; ensure you only submit one form per new resident.
+## Before Publishing
+- Verify the checklist items match your building's actual move-in process; add or remove items before the form goes live.
+- The form collects personal data (name, unit, email, and phone number). Store it in your resident records system and apply your building's data protection and retention policy.
+- Confirm a working email and phone contact for each resident, since these are used for emergency and utility notifications.
+- Only submit one form per new resident to avoid duplicate records.

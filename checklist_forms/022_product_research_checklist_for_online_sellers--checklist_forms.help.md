@@ -1,43 +1,40 @@
-# product-research-checklist-for-online-sellers - Help Guide
+# Product Research Checklist For Online Sellers - Help Guide
 
 ## Purpose
 
-The purpose of this form is to help online sellers plan and prepare for product launch by gathering information about product research, target market, pricing, competition, launch planning, and budget. This form is designed to be used as a checklist to ensure that all necessary aspects of a product launch are considered before launching the product.
+This checklist helps online sellers decide whether a product idea is worth listing before money is spent on inventory. It is used by solo sellers and small e-commerce teams evaluating a new item for marketplaces such as Amazon or eBay or for their own webstore. It captures the product concept, target buyer, planned price range, competitor findings, sourcing method, intended sales channels, launch budget, and known risks in one place. The completed record becomes a go/no-go reference you can revisit as prices, trends, and competition change.
 
 ## How To Complete This Form
 
-To complete this form, please fill out the following fields, taking into account the specific requirements and options for each field.
+Work through the fields from top to bottom. The seller name, contact email, product idea, description, and target market are required so the research can be traced back to a specific product and person. The remaining fields can be filled in as your research progresses and updated later — use the "Research Areas Still To Complete" checkboxes to track what is left to investigate.
 
 ## Field-by-Field Explanation
 
-* **Product idea** (`product_idea`): Provide a brief description of your product, including its main features and benefits.
-* **Target market** (`target_market`): Identify your target audience, including their demographics, needs, and preferences.
-* **Product description** (`product_description`): Give a detailed description of your product, including its features, benefits, and unique selling points.
-* **Price range** (`price_range`): Specify the price range of your product, including the minimum and maximum prices.
-* **Competition research** (`competition_research`): Provide a brief summary of your research on the competition, including their pricing, features, and market presence.
-* **Product research checklist** (`product_research_checklist`): Select the topics that you want to research for your product, including Pricing strategy, Product features, Product benefits, Product positioning, Target audience, Market trends, Competition, and Other.
-* **Launch planning** (`launch_planning`): Indicate whether you have a plan for product launch, and if so, what kind of plan you have.
-* **Product launch plan** (`product_launch_plan`): Provide a detailed description of your product launch plan, including any specific details and timelines.
-* **Sourcing and launch** (`sourcing_and_launch`): Select the channels through which you plan to source and launch your product, including Amazon, eBay, Facebook, Instagram, and Other.
-* **Sourcing and launch plan** (`sourcing_and_launch_plan`): Provide a detailed description of your plan for sourcing and launching your product through the selected channels.
-* **Sourcing channel** (`sourcing_channel`): Choose the specific channel through which you plan to source and launch your product, including Amazon, eBay, Facebook, Instagram, and Other.
-* **Sourcing channel plan** (`sourcing_channel_plan`): Provide a detailed description of your plan for sourcing and launching your product through the selected channel.
-* **Launch channel** (`launch_channel`): Select the channels through which you plan to launch your product, including Amazon, eBay, Facebook, Instagram, and Other.
-* **Launch channel plan** (`launch_channel_plan`): Provide a detailed description of your plan for launching your product through the selected channel.
-* **Launch channel lead time** (`launch_channel_lead_time`): Specify the lead time for each launch channel, including the number of days or weeks between product launch and launch completion.
-* **Launch channel lead time plan** (`launch_channel_lead_time_plan`): Provide a detailed description of your plan for handling the lead time for each launch channel.
-* **Product launch date** (`product_launch_date`): Specify the date of product launch, if available.
-* **Product launch date plan** (`product_launch_date_plan`): Provide a detailed description of your plan for product launch, including any specific details and timelines.
-* **Product launch budget** (`product_launch_budget`): Specify the budget for product launch, including any costs associated with sourcing, marketing, and other expenses.
-* **Product launch budget plan** (`product_launch_budget_plan`): Provide a detailed description of your plan for managing the budget for product launch.
-* **Product launch risk** (`product_launch_risk`): Identify the potential risks associated with product launch, including market risks, competition risks, and other risks.
-* **Product launch risk plan** (`product_launch_risk_plan`): Provide a detailed description of your plan for mitigating the identified risks.
-* **Product launch review** (`product_launch_review`): Specify any reviews or feedback that you have received about your product, including positive and negative reviews.
-* **Product launch review plan** (`product_launch_review_plan`): Provide a detailed description of your plan for handling product reviews and feedback.
-* **Product launch review date** (`product_launch_review_date`): Specify the date when the first product review was received, if available.
+* **Seller Or Business Name** (`seller_name`): The store or business this research belongs to, useful when you evaluate several products at once.
+* **Contact Email** (`contact_email`): Where follow-up questions about this submission should go.
+* **Product Name Or Idea** (`product_idea`): A working name or one-line description of the product under consideration.
+* **Product Description** (`product_description`): What the product is, its key features, and the main benefit a buyer gets.
+* **Target Market** (`target_market`): The customer group you expect to sell to — be specific about who they are and why they would buy.
+* **Planned Price Range** (`price_range`): The retail price band you are considering, which you will sanity-check against competitors.
+* **Competition Notes** (`competition_notes`): Summary of competing products: their prices, ratings, and recurring complaints you could solve.
+* **Research Areas Still To Complete** (`research_topics`): Checkboxes for the research streams you have not finished yet, such as pricing strategy, supplier options, or regulations.
+* **Planned Sourcing Method** (`sourcing_channel`): How you intend to obtain inventory — manufacturer direct, wholesale, marketplace supplier, local supplier, handmade, or undecided.
+* **Intended Sales Channels** (`sales_channels`): The platforms where you plan to list the product.
+* **Target Launch Date** (`launch_date`): Your aiming point for having the product live, if you have one.
+* **Estimated Launch Budget** (`launch_budget`): Rough total for inventory, samples, and initial marketing spend.
+* **Known Risks Or Concerns** (`launch_risks`): The risk factors you have identified, such as supply delays, thin margins, or platform policy changes.
+* **Risk Mitigation Notes** (`risk_notes`): What you will do to reduce or respond to each risk you selected.
+* **Next Review Date** (`review_date`): When you will come back to confirm the research is still accurate before ordering stock.
 
 ## Tips
 
-* Be as detailed as possible when filling out the fields to ensure a comprehensive plan for product launch.
-* Review and update your plan regularly to account for any changes in market trends, competition, or other factors that may impact your product launch.
-* Consider seeking advice from experts or colleagues to ensure that your plan is thorough and effective.
+* Fill in the competition notes while you browse listings — note prices, review counts, and common complaints as you go.
+* Be honest in the risks section; a checklist that hides problems defeats its own purpose.
+* Update the form rather than starting over when circumstances change, so the decision history stays in one place.
+
+## Before publishing
+
+* Tailor the option lists to reality: keep only the sales channels and sourcing methods your business actually uses, and add any that are missing.
+* This checklist supports your own decision-making only. Completing it does not validate demand, clear regulatory requirements, or guarantee profitability — those depend on your own research and compliance checks.
+* State in your privacy notice how long contact emails and research submissions are retained and who can access them.
+* Keep supplier contracts, invoices, and detailed cost breakdowns out of this form; store them securely and reference them by link instead.

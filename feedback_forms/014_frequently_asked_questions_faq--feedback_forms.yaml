@@ -12,33 +12,55 @@
 inputSchema:
   type: object
   properties:
-    title: frequently_asked_questions_faq
+    title: FAQ Question Submission Form
     pages:
     - id: 1
-      name: common_inquiries
-      label: Common Inquiries
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name so we know who to address in our reply.
       type: text
       options: []
       required: true
     - id: 2
-      name: receive_answers
-      label: Receive Answers
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: We will send the answer to this address, so please double-check it.
+      type: email
       options: []
       required: true
     - id: 3
-      name: submit_question
-      label: Submit Question
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_topic
+      label: Question Topic
+      hint: Pick the area your question falls under so it reaches the team that can answer it.
+      type: select_one
+      options:
+      - Orders and Shipping
+      - Returns and Refunds
+      - Account and Login Help
+      - Product Information
+      - Billing and Payments
+      - Something Else
+      required: true
     - id: 4
-      name: submit_question
-      label: Submit
-      hint: null
+      name: question_summary
+      label: Question Summary
+      hint: State your main question in one short sentence, for example "How long do exchanges take?"
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: question_details
+      label: Question Details
+      hint: Optional but helpful - include an order number, error message, or anything else that adds context.
       type: text
       options: []
       required: false
+    - id: 6
+      name: faq_publish_consent
+      label: May We Publish This Question on the FAQ Page?
+      hint: Common questions get added anonymously to help other customers. Either way, you receive a direct reply.
+      type: select_one
+      options:
+      - Yes, You May Publish It Anonymously
+      - No, Please Reply To Me Only
+      required: true

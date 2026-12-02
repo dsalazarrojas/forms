@@ -4,190 +4,115 @@ inputSchema:
     title: Learning Platform Usability Questionnaire
     pages:
     - id: 1
-      name: survey_platform_use
-      label: How do you usually start a session on the platform
-      hint: null
+      name: session_start
+      label: How Do You Usually Start a Session on the Platform?
+      hint: Select the way you most often begin using the platform
       type: select_one
       options:
-      - Session Start
-      - Platform Home
-      - Content Page
-      - Search Bar
-      - Link
+      - From the Platform Home Page
+      - From a Direct Link or Bookmark
+      - From a Content Page
+      - Using the Search Bar
+      - Other
       required: true
     - id: 2
-      name: survey_content_use
-      label: How do you usually find content on the platform
-      hint: null
+      name: content_discovery
+      label: How Do You Usually Find Content on the Platform?
+      hint: Your most common way of locating learning materials
       type: select_one
       options:
-      - Content Search
-      - Content List
-      - Recommendations
       - Search Bar
+      - Browsing Content Library or Catalog
+      - Personalized Recommendations
+      - Instructor-Assigned Links
+      - Other
       required: true
     - id: 3
-      name: survey_navigation_use
-      label: How do you usually navigate on the platform
-      hint: null
+      name: navigation_method
+      label: How Do You Usually Navigate the Platform?
+      hint: Primary navigation pattern you use
       type: select_one
       options:
-      - Navigation Menu
+      - Main Navigation Menu
       - Search Bar
-      - Content Page
-      - Links
+      - Breadcrumbs or Content Links
+      - Browser History or Back Button
       required: true
     - id: 4
-      name: survey_platform_feature_use
-      label: What features do you usually use on the platform?
-      hint: null
+      name: features_used
+      label: Which Features Do You Use Most Often?
+      hint: Select all features you regularly use
       type: select_multiple
       options:
-      - Personalization
-      - Recommendations
-      - Search Bar
-      - Content Page
+      - Video Lessons
+      - Quizzes and Assessments
+      - Discussion Forums
+      - Progress Tracking and Dashboard
+      - Personalization and Recommendations
+      - Search
       required: false
     - id: 5
-      name: survey_content_quality_use
-      label: What content quality do you usually expect on the platform
-      hint: null
+      name: content_quality
+      label: How Would You Rate the Quality of Content on the Platform?
+      hint: Overall impression of accuracy, clarity, and production quality
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: true
     - id: 6
-      name: survey_content_relevance_use
-      label: How relevant is the content on the platform to your learning goals
-      hint: null
+      name: content_relevance
+      label: How Relevant Is the Content to Your Learning Goals?
+      hint: Select one
       type: select_one
       options:
       - Very Relevant
       - Somewhat Relevant
-      - Not at all
+      - Not Very Relevant
+      - Not at All Relevant
       required: true
     - id: 7
-      name: survey_learning_outcome_use
-      label: What do you think about learning outcomes on the platform
-      hint: null
+      name: learning_outcomes
+      label: The Platform Helps Me Achieve My Learning Goals
+      hint: How much you agree with this statement
       type: select_one
       options:
       - Strongly Agree
-      - Somewhat Agree
+      - Agree
       - Neither Agree nor Disagree
+      - Disagree
       - Strongly Disagree
       required: true
     - id: 8
-      name: survey_completion_rate_use
-      label: How often do you complete sessions on the platform?
-      hint: null
+      name: completion_frequency
+      label: How Often Do You Complete the Sessions You Start?
+      hint: Select the frequency that best describes you
       type: select_one
       options:
       - Almost Always
       - Often
       - Sometimes
       - Rarely
+      - Never
       required: true
     - id: 9
-      name: survey_satisfaction_use
-      label: How satisfied are you with the platform overall?
-      hint: null
+      name: overall_satisfaction
+      label: Overall, How Satisfied Are You with the Platform?
+      hint: Your overall experience
       type: select_one
       options:
       - Very Satisfied
       - Somewhat Satisfied
-      - Neither Satisfied nor Unsatisfied
-      - Very Unsatisfied
+      - Neither Satisfied nor Dissatisfied
+      - Somewhat Dissatisfied
+      - Very Dissatisfied
       required: true
     - id: 10
-      name: survey_comments_use
-      label: Do you have any additional comments about your experience with the platform?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: survey_email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: survey_phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: survey_additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: survey_why_quit
-      label: Why would you quit the platform
-      hint: null
-      type: select_multiple
-      options:
-      - Lack of Content
-      - Lack of Features
-      - Poor User Experience
-      - Technical Issues
-      - Other
-      required: false
-    - id: 15
-      name: survey_what_we_can_improve
-      label: What would we need to improve to make you stay
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: survey_who_contact
-      label: Who would you contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: survey_other_comments
-      label: Other comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: survey_recommendations
-      label: Have you recommended this platform to someone
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: survey_why_not_recommended
-      label: Why not recommended
-      hint: null
-      type: select_one
-      options:
-      - Lack of Content
-      - Lack of Features
-      - Poor User Experience
-      - Technical Issues
-      - No Interest
-      - Other
-      required: false
-    - id: 20
-      name: survey_improve_usability
-      label: How would you rate the usability of our platform?
-      hint: null
+      name: usability_rating
+      label: How Would You Rate the Usability of the Platform?
+      hint: How easy the platform is to use
       type: select_one
       options:
       - Very Easy
@@ -195,45 +120,60 @@ inputSchema:
       - Neither Easy nor Hard
       - Somewhat Hard
       - Very Hard
+      required: true
+    - id: 11
+      name: why_quit
+      label: What Might Cause You to Stop Using the Platform?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Lack of Relevant Content
+      - Missing Features
+      - Poor User Experience
+      - Technical Issues or Bugs
+      - Cost
+      - Other
       required: false
-    - id: 21
-      name: survey_improve_usability_comments
-      label: Improve Usability
-      hint: null
+    - id: 12
+      name: what_to_improve
+      label: What Should We Improve to Make You Stay?
+      hint: Your top suggestion for improvement
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: has_recommended
+      label: Have You Recommended This Platform to Someone?
+      hint: Select one
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 22
-      name: survey_improve_usability_reason
-      label: Why improve usability
-      hint: null
+    - id: 14
+      name: why_not_recommended
+      label: Why Have You Not Recommended the Platform?
+      hint: Only if you answered No above
       type: select_one
       options:
-      - Improve User Experience
-      - Improve Features
-      - Improve Content
-      - None
+      - Lack of Relevant Content
+      - Missing Features
+      - Poor User Experience
+      - Technical Issues
+      - No Opportunity Yet
+      - Other
       required: false
-    - id: 23
-      name: survey_improve_usability_comments
-      label: Improve Usability Comments
-      hint: null
-      type: note
+    - id: 15
+      name: contact_for_followup
+      label: Contact Email for Follow-Up (Optional)
+      hint: Leave blank to stay anonymous; only if you agree to be contacted about your feedback
+      type: email
       options: []
       required: false
-    - id: 24
-      name: survey_improve_usability_reason_comments
-      label: Improve Usability Reason
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: survey_improve_usability_reason_comments
-      label: Improve Usability Reason Comments
-      hint: null
-      type: note
+    - id: 16
+      name: additional_comments
+      label: Any Other Comments About Your Experience?
+      hint: Anything else you would like to share
+      type: text
       options: []
       required: false

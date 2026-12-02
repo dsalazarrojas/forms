@@ -41,13 +41,13 @@ inputSchema:
     - id: 6
       name: inspection_year
       label: Inspection Year
-      hint: Which year?
+      hint: Select the year the inspection is being performed.
       type: select_one
       options:
-      - '2026'
-      - '2025'
-      - '2024'
-      - '2023'
+      - 2026 Cycle
+      - 2025 Cycle
+      - 2024 Cycle
+      - 2023 Cycle
       required: true
     - id: 7
       name: vehicle_owner
@@ -345,11 +345,11 @@ inputSchema:
     - id: 36
       name: reinspection_required
       label: Reinspection Required
-      hint: Is follow-up needed?
+      hint: Whether a follow-up inspection is needed.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 37
       name: reinspection_date

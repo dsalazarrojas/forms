@@ -1,193 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: urban_redevelopment_impact_survey
+    title: Urban Redevelopment Impact Survey
     pages:
     - id: 1
       name: awareness
-      label: Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: impacts
-      label: Impacts
-      hint: null
-      type: select_multiple
-      options:
-      - impacts affecting business
-      - impacts affecting environment
-      - impacts affecting livability
-      - impacts affecting safety
-      - impacts affecting sustainability
-      - impacts affecting quality of life
-      - impacts affecting health
-      required: false
-    - id: 3
-      name: satisfaction
-      label: Satisfaction
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
+      label: Project Awareness
+      hint: Select how aware you are of the redevelopment project this survey is about.
       type: select_one
       options:
-      - very satisfied
-      - satisfied
-      - somewhat satisfied
-      - neutral
-      - somewhat dissatisfied
-      - very dissatisfied
+      - Not at all aware
+      - Somewhat aware
+      - Moderately aware
+      - Very aware
       required: true
-    - id: 5
+    - id: 2
+      name: impacts
+      label: Observed Impacts
+      hint: Select every area the project is affecting, based on your own experience.
+      type: select_multiple
+      options:
+      - Business
+      - Environment
+      - Livability
+      - Safety
+      - Sustainability
+      - Quality of Life
+      - Health
+      required: true
+    - id: 3
+      name: satisfaction
+      label: Overall Satisfaction
+      hint: Choose the rating that best describes your overall satisfaction with the project so far.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 4
       name: project_description
       label: Project Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: redeveloped_area_description
-      label: Redeveloped Area Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: project_completion_date
-      label: Project Completion Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: redeveloped_area_map
-      label: Redeveloped Area Map
-      hint: null
+      hint: In your own words, describe the redevelopment project as you understand it.
       type: note
       options: []
       required: false
-    - id: 12
+    - id: 5
+      name: redeveloped_area
+      label: Redeveloped Area
+      hint: Name the neighborhood or area where the project is located, if it is not clear from the project itself.
+      type: text
+      options: []
+      required: false
+    - id: 6
       name: comments
-      label: Comments
-      hint: null
-      type: text
+      label: Additional Comments
+      hint: Share any other feedback about the project's impact on your neighborhood, home, or business.
+      type: note
       options: []
       required: false
-    - id: 13
-      name: redeveloped_area_address
-      label: Redeveloped Area Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: redeveloped_area_city
-      label: Redeveloped Area City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: redeveloped_area_state
-      label: Redeveloped Area State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: redeveloped_area_zip
-      label: Redeveloped Area Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: project_manager
-      label: Project Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
+    - id: 7
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Enter your name only if you would like a response to your feedback.
       type: text
       options: []
       required: false
-    - id: 19
+    - id: 8
       name: contact_email
-      label: Contact E-mail
-      hint: null
+      label: Contact Email
+      hint: Enter your email address only if you would like to be contacted about your feedback.
       type: email
-      options: []
-      required: false
-    - id: 20
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: project_manager_email
-      label: Project Manager E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: project_manager_phone
-      label: Project Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: project_manager_title
-      label: Project Manager Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: project_manager_contact
-      label: Project Manager Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
       options: []
       required: false

@@ -1,187 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: toilet_training_checklist
+    title: Toilet Training Checklist
     pages:
     - id: 1
+      name: introduction
+      label: Daily Toilet Training Log
+      hint: Use this checklist once a day to record a child's toilet training progress at the daycare. Fill it out at the end of the day so the numbers reflect the full day.
+      type: note
+      options: []
+      required: false
+    - id: 2
       name: child_name
       label: Child Name
-      hint: null
+      hint: Enter the child's name as it appears on their file.
       type: text
       options: []
       required: true
-    - id: 2
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: true
     - id: 3
-      name: completed_date
-      label: Completed Date
-      hint: null
+      name: log_date
+      label: Date of Log Entry
+      hint: Select the date this log entry covers.
       type: date
       options: []
       required: true
     - id: 4
-      name: diaper_frequency
-      label: Diaper Frequency
-      hint: null
-      type: number
-      options: []
+      name: training_status
+      label: Training Status
+      hint: Choose the stage the child is currently at.
+      type: select_one
+      options:
+      - Just starting
+      - Uses the toilet with regular reminders
+      - Mostly independent
+      - Fully independent
       required: true
     - id: 5
-      name: accidents
-      label: Accidents
-      hint: null
-      type: number
-      options: []
-      required: true
+      name: readiness_signs
+      label: Readiness Signs Observed
+      hint: Select the readiness signs you saw today, if any.
+      type: select_multiple
+      options:
+      - Stays dry for longer stretches
+      - Shows interest in the toilet
+      - Communicates the need to go
+      - Pulls at a wet or dirty diaper
+      - Follows simple instructions about the toilet
+      - None observed today
+      required: false
     - id: 6
-      name: successful_flushes
-      label: Successful Flushes
-      hint: null
+      name: toilet_visits
+      label: Toilet Visits
+      hint: Enter how many times the child used the toilet or potty today.
       type: number
       options: []
       required: true
     - id: 7
-      name: pull_ups
-      label: Pull-Ups
-      hint: null
+      name: successful_uses
+      label: Successful Uses
+      hint: Enter how many of those visits ended with the child using the toilet successfully.
       type: number
       options: []
       required: true
     - id: 8
-      name: wipes
-      label: Wipes
-      hint: null
+      name: accidents
+      label: Accidents
+      hint: Enter how many accidents the child had today.
       type: number
       options: []
       required: true
     - id: 9
-      name: training_stages
-      label: Training Stages
-      hint: null
-      type: select_multiple
+      name: accident_timing
+      label: When Accidents Happened
+      hint: Optional. Note when accidents most often happened today to spot patterns.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: true
-    - id: 10
-      name: observation_notes
-      label: Observation Notes
-      hint: null
-      type: note
-      options: []
+      - During play
+      - At nap time
+      - During transitions
+      - No accidents today
+      - Other
       required: false
+    - id: 10
+      name: staff_assistance
+      label: Level of Staff Help
+      hint: Choose how much help the child needed today.
+      type: select_one
+      options:
+      - Full help
+      - Moderate help
+      - Verbal reminders only
+      - Independent
+      required: true
     - id: 11
-      name: parent_comments
-      label: Parent Comments
-      hint: null
-      type: text
+      name: pull_ups_used
+      label: Pull-Ups Used
+      hint: Enter how many pull-ups or diapers were used today.
+      type: number
       options: []
       required: false
     - id: 12
-      name: daycare_staff_notes
-      label: Daycare Staff Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: completed
-      label: Completed
-      hint: null
+      name: hand_washing
+      label: Hand Washing After Toilet
+      hint: Note whether the child washed their hands after using the toilet today.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - 'Yes'
+      - 'No'
+      - Not observed
+      required: false
+    - id: 13
+      name: parent_comments
+      label: Comments from Parents
+      hint: Record anything the parent shared about training at home.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: reason_for_not_completing
-      label: Reason for Not Completing
-      hint: null
+      name: staff_notes
+      label: Staff Observations
+      hint: Add observations about the child's progress, mood, or anything unusual.
       type: text
       options: []
       required: false
     - id: 15
-      name: date_not_completed
-      label: Date Not Completed
-      hint: null
-      type: date
+      name: follow_up_plan
+      label: Plan for Tomorrow
+      hint: Note any small goal or approach to keep for tomorrow so the routine stays consistent.
+      type: text
       options: []
       required: false
     - id: 16
       name: completed_by
       label: Completed By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: observations
-      label: Observations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: completed_date_time
-      label: Completed Date/Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: completed_by_user
-      label: Completed By User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: training_stages_notes
-      label: Training Stages Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: completed_by_time
-      label: Completed By Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: completed_date_time
-      label: Completed Date/Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: completed_by_user
-      label: Completed By User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: training_status
-      label: Training Status
-      hint: null
+      hint: Enter the name of the staff member who filled out this log.
       type: text
       options: []
       required: true

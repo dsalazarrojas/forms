@@ -1,29 +1,28 @@
-# kyc_form - Help Guide
+# Know Your Customer Verification Form - Help Guide
+
 ## Purpose
-The KYC form is used to collect customer details for identity verification and eligibility assessment.
+This Know Your Customer form collects identity details needed to verify a new customer's identity before opening an account or providing a service. It is used by applicants to provide personal and contact information and by compliance staff to perform identity checks. The form supports anti-money-laundering and account-setup workflows by gathering ID, address, and customer type in one place.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Start by filling in the customer details section (page 1).
-2. Provide a signature in the signature section (page 2).
-3. Enter your address in the address section (page 3).
-4. Enter your date of birth in the date of birth section (page 4).
-5. Indicate your nationality status (Yes/No) in the nationality section (page 5).
-6. Select your customer type (Yes/No) in the customer type section (page 6).
-7. Enter your contact details in the contact details section (page 7).
-8. Enter your customer ID number in the customer ID section (page 8).
+1. Enter your full legal name, date of birth, nationality, and residential address.
+2. Select your ID document type and enter its document number, then choose your customer type.
+3. Provide an email and optional phone for follow-up, review the declaration, and submit for verification.
 
 ## Field-by-Field Explanation
-- **Customer Details** (`customer_details`, text, required: false): This section is for entering your basic customer details. Please fill in this section with your name and any other relevant information.
-- **Signature** (`signature`, note, required: false): Please add your signature to this form as proof of your identity.
-- **Address** (`address`, text, required: false): Enter your current address for verification purposes.
-- **Date of Birth** (`date_of_birth`, date, required: false): Enter your date of birth in the format MM/DD/YYYY.
-- **Nationality** (`nationality`, select_multiple, required: false): Select your nationality status by choosing either "Yes" or "No".
-- **Customer Type** (`customer_type`, select_one, required: false): Choose your customer type by selecting either "Yes" or "No".
-- **Contact Details** (`contact_details`, text, required: false): Provide your contact details, such as phone number and email, for communication purposes.
-- **Customer ID** (`customer_id`, number, required: false): Enter your customer ID number for reference.
+* **Full Legal Name** (`full_name`, text, required): Your name exactly as it appears on your government-issued ID.
+* **Date of Birth** (`date_of_birth`, date, required): Your date of birth.
+* **Nationality** (`nationality`, text, required): Your nationality or country of citizenship.
+* **ID Document Type** (`id_type`, select_one, required): The ID you will present — passport, national ID card, driver's license, or other government-issued ID.
+* **ID Document Number** (`id_number`, text, required): The number from the selected ID document.
+* **Residential Address** (`address`, text, required): Your current home address as shown on proof of address, if requested.
+* **Customer Type** (`customer_type`, select_one, required): Whether you are applying as an individual, business entity, joint account, or other.
+* **Contact Email** (`contact_email`, email, required): An email where verification follow-up can reach you.
+* **Contact Phone** (`contact_phone`, text, optional): A phone number for additional contact, if needed.
+* **Declaration** (`declaration`, select_one, required): Confirm that the information you provided is true and complete.
+
+## Before Publishing
+This form collects highly sensitive personal data — handle it as confidential, transmit and store it encrypted, and retain it only as long as your compliance policy and applicable law require. Completing this form does not by itself verify identity or guarantee account approval; verification must be performed by your compliance team against official documents. Tailor the ID types and customer categories to the products and jurisdictions you actually serve, and do not add fields requesting passwords, full card numbers, or bank credentials. Where possible, collect ID numbers as masked or partial values and restrict access to the full record.
 
 ## Tips
-* Please ensure all fields are filled in correctly and accurately.
-* If you're unsure about any field, please refer to your internal documentation or contact your internal team for assistance.
-* This form is for identification and verification purposes only; do not use it for any other purpose.
+* Enter your ID number exactly as printed on the document to avoid verification delays.
+* Use an email you check regularly so you receive requests for supporting documents promptly.

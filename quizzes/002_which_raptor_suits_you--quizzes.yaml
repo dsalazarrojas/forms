@@ -1,93 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: which_raptor_suits_you
+    title: Which Raptor Suits You Quiz
     pages:
     - id: 1
-      name: intro_page
-      label: What is your name
-      hint: null
+      name: participant_name
+      label: What is your name?
+      hint: Optional - enter your name so we can personalize your result.
       type: text
       options: []
       required: false
     - id: 2
-      name: select_page
-      label: Which raptor
-      hint: null
+      name: activity_style
+      label: How do you prefer to spend your free time?
+      hint: Choose the activity that sounds most like you.
       type: select_one
       options:
-      - Raptor Alpha
-      - Raptor Beta
-      - Raptor Gamma
-      - Raptor Delta
-      required: false
+      - Watching from a quiet spot, taking it all in
+      - Moving fast and feeling the thrill of the chase
+      - Carefully planning my next move
+      - Soaring high and scanning for opportunity
+      required: true
     - id: 3
-      name: select_page
-      label: Which color
-      hint: null
-      type: select_multiple
+      name: approach_to_challenges
+      label: When faced with a challenge, what do you do?
+      hint: Select the approach that best describes you.
+      type: select_one
       options:
-      - Red
-      - Green
-      - Yellow
-      - Blue
+      - Strike quickly and decisively
+      - Wait patiently for the right moment
+      - Outsmart the problem with strategy
+      - Work together with my group
       required: true
     - id: 4
-      name: answer_page
-      label: What do you think?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: select_page
-      label: What is your favorite animal
-      hint: null
+      name: social_style
+      label: In social situations, how do you act?
+      hint: Choose the description that fits you best.
       type: select_one
       options:
-      - Dog
-      - Cat
-      - Bird
-      required: false
+      - Independent and self-reliant
+      - Prefer a close, trusted circle
+      - Comfortable leading the group
+      - Always part of a team
+      required: true
+    - id: 5
+      name: favorite_terrain
+      label: What kind of setting appeals to you most?
+      hint: Pick the landscape that feels most like home to you.
+      type: select_one
+      options:
+      - Open plains and grasslands
+      - Dense forests and woodlands
+      - High mountain ledges
+      - Wetlands and riverbanks
+      required: true
     - id: 6
-      name: number_page
-      label: What number
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: speed_vs_precision
+      label: Which do you value more?
+      hint: Choose the trait you admire the most.
+      type: select_one
+      options:
+      - Raw speed
+      - Pinpoint precision
+      - Endurance and patience
+      - Adaptability
+      required: true
     - id: 7
-      name: decimal_page
-      label: What decimal
-      hint: null
-      type: number
-      options: []
+      name: dream_raptor
+      label: Which raptor do you hope the quiz matches you with?
+      hint: This is just for fun - it does not change your result.
+      type: select_one
+      options:
+      - Peregrine Falcon
+      - Great Horned Owl
+      - Bald Eagle
+      - Red-tailed Hawk
       required: false
     - id: 8
-      name: date_page
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time_page
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: email_page
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone_page
-      label: Phone
-      hint: null
+      name: quiz_feedback
+      label: Any thoughts on this quiz?
+      hint: Optional - share what you thought of the quiz.
       type: text
       options: []
       required: false

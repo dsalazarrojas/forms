@@ -5,22 +5,22 @@ inputSchema:
     pages:
     - id: 1
       name: course_management_tools_inquiry
-      label: Course Management Tools Inquiry
-      hint: null
+      label: Inquiry Details
+      hint: Describe your question, problem, or feature request related to the course management tools.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: instructor_feedback
       label: Instructor Feedback
-      hint: null
+      hint: Use this section to share your experience and suggestions about the course management tools.
       type: note
       options: []
       required: false
     - id: 3
-      name: school_location
-      label: School Location
-      hint: null
+      name: school_location_inquiry
+      label: Location Question
+      hint: "Select Yes if your inquiry relates to a specific school location, then give the location below."
       type: select_one
       options:
       - 'Yes'
@@ -29,23 +29,26 @@ inputSchema:
     - id: 4
       name: platform_usage
       label: Platform Usage
-      hint: null
+      hint: Briefly describe how you use the course management tools, such as grading, posting assignments, or messaging students.
       type: text
       options: []
       required: false
     - id: 5
       name: feature_requests
       label: Feature Requests
-      hint: null
+      hint: Select any features you would like the tool to add.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Grading
+      - Assignments
+      - Discussions
+      - Analytics
+      - Other
       required: false
     - id: 6
       name: training_needs
       label: Training Needs
-      hint: null
+      hint: "Select Yes if you need training on a specific area of the platform, and tell us the area below."
       type: select_one
       options:
       - 'Yes'
@@ -53,52 +56,52 @@ inputSchema:
       required: false
     - id: 7
       name: follow_up_outreach
-      label: Follow Up Outreach
-      hint: null
+      label: Follow-Up Contact Method
+      hint: Select how you would like the support team to contact you about your inquiry.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone
       required: false
     - id: 8
       name: comments
       label: Comments
-      hint: null
+      hint: Use this space for anything else the support team should know about your request.
       type: note
       options: []
       required: false
     - id: 9
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address where the support team can reply to your inquiry.
       type: email
       options: []
-      required: false
+      required: true
     - id: 10
       name: phone
       label: Phone
-      hint: null
+      hint: Optional. Enter a phone number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 11
       name: school_name
       label: School Name
-      hint: null
+      hint: Enter the name of your school as it appears on official records.
       type: text
       options: []
       required: false
     - id: 12
       name: school_location
       label: School Location
-      hint: null
+      hint: Enter the city and state or country where your school is located.
       type: text
       options: []
       required: false
     - id: 13
       name: training_team
       label: Training Team
-      hint: null
+      hint: "Select Yes if you help train or onboard other instructors at your school."
       type: select_one
       options:
       - 'Yes'
@@ -107,98 +110,110 @@ inputSchema:
     - id: 14
       name: school_type
       label: School Type
-      hint: null
+      hint: Select the type of school you teach at.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Public
+      - Private
+      - Charter
+      - Homeschool
+      - Other
       required: false
     - id: 15
       name: platform_type
       label: Platform Type
-      hint: null
+      hint: Select the type of course management tool you use.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Web
+      - Mobile App
+      - Desktop Software
+      - Other
       required: false
     - id: 16
       name: training_area
       label: Training Area
-      hint: null
+      hint: Enter the subject or area you teach, such as math, science, or language arts.
       type: text
       options: []
       required: false
     - id: 17
       name: instructor_name
       label: Instructor Name
-      hint: null
+      hint: Enter your name so the support team knows who is making the inquiry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
       name: platform_version
       label: Platform Version
-      hint: null
+      hint: If you know it, enter the version of the course management tool you are using.
       type: text
       options: []
       required: false
     - id: 19
       name: school_size
       label: School Size
-      hint: null
+      hint: Select the approximate size of your school, which helps the team understand your context.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Under 300 students
+      - 300 to 1,000 students
+      - 1,000 to 5,000 students
+      - Over 5,000 students
       required: false
     - id: 20
       name: training_level
       label: Training Level
-      hint: null
+      hint: Select how experienced you are with the course management tools.
       type: select_one
       options:
-      - High
-      - Low
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
     - id: 21
       name: follow_up_method
-      label: Follow Up Method
-      hint: null
+      label: Follow-Up Method
+      hint: Select the method you prefer the team to use if further follow-up is needed.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone Call
+      - Video Call
       required: false
     - id: 22
       name: follow_up_time
-      label: Follow Up Time
-      hint: null
+      label: Preferred Follow-Up Time
+      hint: Select a general time of day you prefer to be contacted for follow-up.
       type: time
       options: []
       required: false
     - id: 23
       name: follow_up_frequency
-      label: Follow Up Frequency
-      hint: null
+      label: Follow-Up Frequency
+      hint: Select how often you would like progress updates about your inquiry.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Weekly
+      - Monthly
+      - Only When Needed
       required: false
     - id: 24
-      name: training_needs
-      label: Training Needs
-      hint: null
+      name: training_support_needed
+      label: Training Support Needed
+      hint: Select the training areas you would like support with.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Onboarding
+      - Feature Training
+      - Tech Support
+      - Curriculum Planning
       required: false
     - id: 25
-      name: comments
-      label: Comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any extra details you want the support team to know.
       type: note
       options: []
       required: false

@@ -4,189 +4,133 @@ inputSchema:
     title: Mineral Science Knowledge Assessment
     pages:
     - id: 1
-      name: introduction
-      label: What is your background in mineral science?
-      hint: Please provide a brief description of your background in mineral science.
+      name: participant_name
+      label: Your Name
+      hint: As you want it shown on the results
       type: text
       options: []
       required: true
     - id: 2
-      name: geology_background
-      label: What is your background in geology?
-      hint: Please provide a brief description of your background in geology.
+      name: course_or_grade
+      label: Course or Grade Level
+      hint: e.g., Earth Science 101, 8th Grade
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: earth_sciences_coursework
-      label: What courses in earth sciences have you taught?
-      hint: Please list the courses in earth sciences you have taught.
-      type: select_multiple
+      name: q_definition
+      label: Which best defines a mineral?
+      hint: Choose the description that matches all five mineral criteria
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Naturally occurring, inorganic, solid, definite chemical composition, ordered internal structure
+      - Any naturally occurring solid dug from the ground
+      - Any hard, shiny substance used in jewelry
+      - A rock that contains a useful metal
       required: true
     - id: 4
-      name: teaching_approach
-      label: How do you typically approach teaching mineral science?
-      hint: null
-      type: text
-      options: []
+      name: q_hardness_scale
+      label: Which scale is used to rank mineral hardness?
+      hint: One familiar ten-mineral scale
+      type: select_one
+      options:
+      - Mohs hardness scale
+      - Richter scale
+      - pH scale
+      - Beaufort scale
       required: true
     - id: 5
-      name: student_achievement
-      label: How do you measure student achievement in mineral science?
-      hint: Provide details on how you measure student achievement.
-      type: text
-      options: []
+      name: q_hardest_mineral
+      label: Which mineral is hardest on the Mohs scale?
+      hint: Rated 10 on Mohs
+      type: select_one
+      options:
+      - Diamond
+      - Quartz
+      - Talc
+      - Calcite
       required: true
     - id: 6
-      name: student_assessment
-      label: How do you assess student performance in mineral science?
-      hint: Please describe your methods of assessment.
-      type: text
-      options: []
+      name: q_luster
+      label: What does luster describe?
+      hint: How the surface interacts with light
+      type: select_one
+      options:
+      - How light reflects from the mineral surface
+      - The color of the mineral's powder
+      - The shape the mineral breaks into
+      - The density compared to water
       required: true
     - id: 7
-      name: student_remediation_plan
-      label: What is your process for remediating students in mineral science?
-      hint: null
-      type: text
-      options: []
+      name: q_streak
+      label: What is a mineral streak test?
+      hint: Think about the powder left behind
+      type: select_one
+      options:
+      - Color of the powder left when the mineral is rubbed on unglazed porcelain
+      - A line of crystals that forms as the mineral grows
+      - The way the mineral breaks along flat planes
+      - The glow seen under ultraviolet light
       required: true
     - id: 8
-      name: student_support
-      label: What support do you offer students in mineral science?
-      hint: Describe the support you provide to students.
-      type: text
-      options: []
+      name: q_cleavage
+      label: Which property describes a mineral breaking along flat planes?
+      hint: Flat, smooth breakage surfaces
+      type: select_one
+      options:
+      - Cleavage
+      - Fracture
+      - Streak
+      - Hardness
       required: true
     - id: 9
-      name: curriculum_developoment
-      label: How do you develop the curriculum for mineral science?
-      hint: Please provide details on how you develop the curriculum.
-      type: text
-      options: []
+      name: q_quartz_composition
+      label: What is the chemical composition of quartz?
+      hint: Two elements only
+      type: select_one
+      options:
+      - Silicon dioxide (SiO2)
+      - Calcium carbonate (CaCO3)
+      - Sodium chloride (NaCl)
+      - Iron oxide (Fe2O3)
       required: true
     - id: 10
-      name: assessment_tool
-      label: What tools do you use for assessing student performance in mineral science?
-      hint: List the tools you use.
+      name: q_formation
+      label: Which process can form minerals?
+      hint: Select all that apply
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Crystallization from magma
+      - Precipitation from water solution
+      - Formation under high pressure and temperature
+      - Weathering of older rocks into sediments
+      required: true
     - id: 11
-      name: feedback
-      label: What feedback do you provide to students in mineral science?
-      hint: Describe the feedback you give.
-      type: text
-      options: []
-      required: false
+      name: q_rock_vs_mineral
+      label: How does a rock differ from a mineral?
+      hint: One is a naturally occurring aggregate
+      type: select_one
+      options:
+      - A rock is an aggregate of one or more minerals; a mineral is a single substance
+      - Rocks are organic and minerals are inorganic
+      - Rocks are softer than minerals
+      - There is no difference — the words are interchangeable
+      required: true
     - id: 12
-      name: grading_standards
-      label: What grading standards do you follow in mineral science?
-      hint: null
-      type: text
-      options: []
+      name: q_specific_gravity
+      label: Which mineral property is measured by comparing its weight to the weight of an equal volume of water?
+      hint: Also called density comparison
+      type: select_one
+      options:
+      - Specific gravity
+      - Magnetism
+      - Effervescence
+      - Fluorescence
       required: true
     - id: 13
-      name: rubrics
-      label: What rubrics do you use in mineral science?
-      hint: List the rubrics.
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 14
-      name: student_engagement
-      label: How do you engage students in mineral science?
-      hint: Provide details on how you engage students.
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: student_attitude
-      label: What is the student attitude towards mineral science?
-      hint: Describe the student attitude.
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: teacher_attitude
-      label: What is your attitude towards mineral science?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: teacher_engagement
-      label: How do you engage teachers in mineral science?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: teacher_attitude
-      label: What is your attitude towards teaching mineral science?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: school_administration
-      label: What role do you take in the mineral science departmental administration?
-      hint: Please describe your role.
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: school_resources
-      label: What resources do you provide to students in mineral science?
-      hint: List the resources.
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 21
-      name: school_attitude
-      label: What is the school's attitude towards mineral science?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: community_engagement
-      label: How do you engage with the community in mineral science?
-      hint: Describe the community engagement.
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: assessment_tool
-      label: What tools do you use for assessing student performance in mineral science?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: assessment_feedback
-      label: What feedback do you give to students on their assessment performance?
-      hint: Describe the feedback.
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: additional_comments
-      label: Do you have any additional comments on mineral science?
-      hint: null
+      label: Additional Comments
+      hint: Any questions or notes for the instructor — optional
       type: text
       options: []
       required: false

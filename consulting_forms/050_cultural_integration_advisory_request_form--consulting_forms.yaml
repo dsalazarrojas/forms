@@ -12,75 +12,101 @@
 inputSchema:
   type: object
   properties:
-    title: cultural_integration_advisory_request_form
+    title: Cultural Integration Advisory Request
     pages:
     - id: 1
-      name: email
-      label: Email
-      hint: null
+      name: full_name
+      label: Your Full Name
+      hint: The name you would like our advisors to use when contacting you.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where we will send your advisory plan and session scheduling options.
+      type: email
       options: []
       required: true
     - id: 3
+      name: phone
+      label: Phone Number
+      hint: Include this only if you chose phone or video calls below.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: destination
+      label: Destination City and Country
+      hint: Where you are relocating to, e.g. Monterrey, Mexico or Lisbon, Portugal.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: date_of_arrival
-      label: Date of Arrival
-      hint: null
+      label: Arrival Date
+      hint: The date you arrived or plan to arrive in the destination country.
       type: date
       options: []
       required: true
-    - id: 4
-      name: support_needs
-      label: Support Needs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: follow_up_frequency
-      label: Follow-up Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Weekly
-      - Bi-Monthly
-      - Monthly
-      - Quarterly
-      required: true
     - id: 6
-      name: communication_method
-      label: Communication Method
-      hint: null
-      type: select_multiple
+      name: relocating_context
+      label: Who Is Relocating
+      hint: Helps us match you with the right advisor and family-support resources.
+      type: select_one
       options:
-      - Email
-      - Phone
-      - Mail
+      - Myself
+      - My family
+      - Me and my family together
+      - I am requesting on behalf of an employee or client
       required: true
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: support_areas
+      label: Areas Where You Need Support
+      hint: Select every area you would like advisory help with.
+      type: select_multiple
+      options:
+      - Language learning
+      - Daily-life orientation (housing, transport, banking)
+      - Workplace and business culture
+      - Schools and childcare
+      - Healthcare navigation
+      - Social customs and building local networks
+      required: true
     - id: 8
-      name: support_service
-      label: Support Service
-      hint: null
+      name: situation_details
+      label: Your Situation and Priorities
+      hint: Briefly describe your move and what you most need help with first.
       type: text
       options: []
       required: true
     - id: 9
-      name: support_service_details
-      label: Support Service Details
-      hint: null
+      name: follow_up_frequency
+      label: Preferred Follow-up Cadence
+      hint: How often you would like check-ins from your advisor.
+      type: select_one
+      options:
+      - Weekly
+      - Every two weeks
+      - Monthly
+      - Quarterly
+      - One-time session only
+      required: true
+    - id: 10
+      name: communication_method
+      label: Preferred Contact Methods
+      hint: Select all the ways we may reach you.
+      type: select_multiple
+      options:
+      - Email
+      - Phone call
+      - Video call
+      - In-person meeting
+      required: true
+    - id: 11
+      name: notes
+      label: Additional Notes
+      hint: Anything else the advisory team should know, such as accessibility needs or language preferences.
       type: text
       options: []
-      required: true
+      required: false

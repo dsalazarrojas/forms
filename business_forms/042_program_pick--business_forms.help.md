@@ -1,48 +1,44 @@
-# program_pick - Help Guide
+# Business Program Selection Form
+
 ## Purpose
-The "program_pick" form is designed to collect information about programs. It is used to input and store data for various programs, allowing you to categorize and track them effectively.
+
+This form collects a business program selection from an employee or participant who wants to enroll in a company-sponsored program. It is used by staff to indicate which program they want to join, their preferred format and timing, and who is sponsoring the request. Managers and program coordinators use the responses to verify eligibility and confirm enrollment.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
 
-1. Select the program type from the provided options.
-2. Input the name of the program.
-3. Enter the start and end dates of the program.
-4. Choose the program manager from the options.
-5. Add any additional notes or comments for the program.
-6. Enter the program's category and status.
-7. Input any other relevant information such as email, phone, location, and program notes.
+1. Enter your full name, work email, phone, company, and role.
+2. Select the program category and enter the exact program name you are choosing.
+3. Indicate your preferred format, start date, and location.
+4. Add your manager or sponsor contact if approval is required, select your current enrollment status, and describe your goals and any additional comments.
 
 ## Field-by-Field Explanation
-* **Program Type** (`program_type`): Select the type of program you are inputting data for.
-* **Program Name** (`program_name`): Input the name of the program.
-* **Start Date** (`program_start_date`): Enter the start date of the program.
-* **End Date** (`program_end_date`): Enter the end date of the program.
-* **Program Manager** (`program_manager`): Choose the program manager from the provided options.
-* **Notes** (`notes`): Add any additional notes or comments for the program.
-* **Email** (`email`): Enter the program's email address.
-* **Phone** (`phone`): Enter the program's phone number.
-* **Category** (`category`): Select the category of the program.
-* **Status** (`status`): Choose the status of the program.
-* **Comments** (`comments`): Add any additional comments for the program.
-* **Program Location** (`program_location`): Input the program's location.
-* **Program Status** (`program_status`): Choose the status of the program.
-* **Program Type 2** (`program_type_2`): Select the secondary type of the program.
-* **Program Status 2** (`program_status_2`): Choose the secondary status of the program.
-* **Program Type 3** (`program_type_3`): Select the tertiary type of the program.
-* **Program Location 2** (`program_location_2`): Input the secondary location of the program.
-* **Program Notes** (`program_notes`): Add any additional notes for the program.
-* **Program Notes 2** (`program_notes_2`): Add any additional secondary notes for the program.
-* **Program Phone 2** (`program_phone_2`): Enter the secondary phone number of the program.
-* **Program Email 2** (`program_email_2`): Enter the secondary email address of the program.
-* **Program Phone 3** (`program_phone_3`): Enter the tertiary phone number of the program.
-* **Program Email 3** (`program_email_3`): Enter the tertiary email address of the program.
-* **Program Comments** (`program_comments`): Add any additional comments for the program.
-* **Program Status 3** (`program_status_3`): Choose the tertiary status of the program.
-* **Program Status 4** (`program_status_4`): Choose the quaternary status of the program.
-* **Program Comments 2** (`program_comments_2`): Add any additional secondary comments for the program.
+
+* **Your Full Name** — Your full name. Required.
+* **Work Email** — Work email where the program decision will be sent. Required.
+* **Phone Number** — Phone where you can be reached about the selection. Optional.
+* **Company or Organization** — Your company or organization name. Required.
+* **Program Category** — Category such as Leadership Development, Operations, Sales, Technology, Finance, or HR. Required.
+* **Program Name** — Exact program name or a description if not listed. Required.
+* **Preferred Program Format** — In Person, Virtual, Hybrid, or Self-Paced. Optional.
+* **Preferred Start Date** — Your preferred start date. Optional, date.
+* **Preferred Location** — City or campus, if the program is location-specific. Optional.
+* **Your Role** — Your job title or role. Optional.
+* **Manager or Sponsor Name** — Manager or sponsor approving the selection. Optional.
+* **Manager or Sponsor Email** — Email of the approving manager or sponsor. Optional, email.
+* **Current Enrollment Status** — Whether you are requesting enrollment, waitlisted, or requesting a transfer. Required.
+* **Goals for Joining This Program** — What you hope to achieve. Optional.
+* **Additional Comments** — Any other relevant information. Optional.
+
+## Before publishing
+
+* **Selection is a request, not a guarantee:** Make clear that submitting this form does not automatically enroll the participant; enrollment depends on availability, prerequisites, and manager or coordinator approval.
+* **Keep the catalog accurate:** Replace the six category examples and the format options with your actual program list, and confirm start dates and locations match the current schedule before publishing. Remove any placeholder programs that are not offered.
+* **Approval routing:** If manager approval is required, route submissions to the listed manager and do not treat the form alone as authorization to incur costs.
+* **Privacy:** Applicant names, emails, and sponsor information should be visible only to program coordinators and approvers, not stored in a public sheet.
+* **No payment on this form:** If programs have fees, collect payment through your finance system, not through this selection form.
 
 ## Tips
-* Make sure to select the correct program type, manager, and status for accurate categorization and tracking.
-* Use the notes and comments fields to add any additional information that may not be covered by the other fields.
-* Double-check your input for accuracy to ensure that the data is up-to-date and correct.
+
+* Enter the program name exactly as it appears in the catalog to avoid matching delays.
+* If you need to change a previous selection, set the status to "Previously Enrolled — Requesting Transfer" and explain the change in the comments.
+* Provide a manager email only if your organization requires sponsor approval — otherwise leave it blank.

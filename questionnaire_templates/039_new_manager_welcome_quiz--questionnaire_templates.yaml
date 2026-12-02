@@ -1,76 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: new_manager_welcome_quiz
+    title: New Manager Onboarding Welcome Quiz
     pages:
     - id: 1
-      name: new_manager_welcome_quiz_page_1
-      label: What is your role?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: new_manager_welcome_quiz_page_1
+      name: job_title
       label: What is your job title?
-      hint: null
+      hint: Enter your official job title, such as Customer Support Manager or Product Manager.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: new_manager_welcome_quiz_description
-      label: How would you describe your leadership style?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: new_manager_welcome_quiz_page_2
-      label: How would you describe your leadership style?
-      hint: null
+      required: true
+    - id: 2
+      name: role
+      label: What best describes your new role?
+      hint: Choose the option that best describes your situation in this new role.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: new_manager_welcome_quiz_page_3
-      label: What is your biggest challenge as a new manager?
-      hint: null
+      - First-Time Manager
+      - New to the Team
+      - New to the Company
+      - Returning to Management
+      required: true
+    - id: 3
+      name: leadership_style
+      label: How would you describe your leadership style?
+      hint: Describe your approach to leadership, such as supportive, directive, or collaborative.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: new_manager_welcome_quiz_page_3
+      required: true
+    - id: 4
+      name: biggest_challenge
+      label: What is your biggest challenge as a new manager?
+      hint: Share your main concern or challenge, such as learning the team or adjusting to new processes.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: success_metrics
       label: How do you plan to measure success as a manager?
-      hint: null
+      hint: Select all the ways you plan to measure your success.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: new_manager_welcome_quiz_page_4
+      - Team Performance
+      - Project Completion
+      - Team Satisfaction
+      - Professional Development
+      required: true
+    - id: 6
+      name: direct_reports
       label: How many direct reports do you have?
-      hint: null
+      hint: Enter the number of people you directly manage.
       type: number
       options: []
-      required: false
-    - id: 8
-      name: new_manager_welcome_quiz_page_5
-      label: How do you prioritize your tasks?
-      hint: null
+      required: true
+    - id: 7
+      name: task_prioritization
+      label: How do you typically prioritize your tasks?
+      hint: Choose how you usually decide what to work on first.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: new_manager_welcome_quiz_page_6
+      - By Urgency
+      - By Importance
+      - By Deadline
+      - By Team Impact
+      required: true
+    - id: 8
+      name: communication_style
       label: What is your preferred communication style?
-      hint: null
+      hint: Describe your preferred approach, such as frequent updates, in-person meetings, or email.
       type: text
       options: []
-      required: false
+      required: true

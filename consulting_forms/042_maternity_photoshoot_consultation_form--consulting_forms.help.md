@@ -2,35 +2,39 @@
 
 ## Purpose
 
-The Maternity Photoshoot Consultation Form is designed to help photographers understand the client's preferences, session details, and other important information necessary for a successful photoshoot.
+This form lets expectant parents request a consultation with a maternity photographer and share the details that shape the session. You will tell us who you would like to work with, the style you have in mind, and when and where you would like to shoot. It also collects your name and email so we can confirm your consultation and follow up with package options. The more you share here, the more useful your consultation will be.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in the Photographer Details field with your name, contact information, and any relevant details.
-2. In the Client Preferences field, provide information about the client's expectations, concerns, or any specific requests.
-3. In the Session Details field, select a date and time for the photoshoot, and choose the length of the session.
-4. In the Photo Style field, choose a style or theme for the photoshoot.
-5. In the Session Location field, choose a location for the photoshoot.
-6. In the Contact Information field, provide any necessary contact information for the photographer and the client.
+1. Enter your full name and email address so we know who to reply to.
+2. If you already have a photographer or studio in mind, enter it under Preferred Photographer or Studio.
+3. Describe your photo style and overall vision, including poses, outfits, props, and anyone joining you.
+4. Add any special requests or comfort notes, such as mobility needs or modesty preferences.
+5. Choose your preferred session date, start time, length, and location. Estimates are fine — final details are confirmed together after the consultation.
 
 ## Field-by-Field Explanation
 
-* **Photographer Details (photographer_details, text, required: false)**: This is the field where you provide your name, contact information, and any other details the photographer would like to know.
-* **Client Preferences (client_preferences, text, required: false)**: This field is for the client to share their preferences, concerns, or any specific requests for the photoshoot.
-* **Session Details (session_details, text, required: false)**: This field is where you select a date and time for the photoshoot, and choose the length of the session in hours.
-* **Photo Style (photo_style, text, required: false)**: This field allows you to choose a style or theme for the photoshoot, such as natural, formal, or playful.
-* **Session Date (session_date, date, required: false)**: This field is for selecting a date for the photoshoot.
-* **Session Time (session_time, time, required: false)**: This field is for selecting a time for the photoshoot.
-* **Session Length (session_length, number, required: false)**: This field is for choosing the length of the session in hours.
-* **Location (location, text, required: false)**: This field is for choosing a location for the photoshoot.
-* **Contact Information (contact_info, text, required: false)**: This field is for providing any necessary contact information for the photographer and the client.
+* **Full Name (full_name, text, required)**: Your name as you would like it to appear on your booking.
+* **Email Address (contact_info, email, required)**: Where we send your consultation confirmation and package details.
+* **Preferred Photographer or Studio (photographer_details, text, optional)**: The photographer or studio you would like to consult with, if you have one in mind. Leave blank if you would like a recommendation.
+* **Photo Style (photo_style, text, optional)**: The style you are drawn to, such as natural light, studio, lifestyle, or fine art.
+* **Your Vision and Preferences (client_preferences, text, optional)**: The look and feel you want, including poses, outfits, props, and anyone else who will be photographed.
+* **Special Requests and Comfort Notes (session_details, text, optional)**: Anything that helps us plan around you, such as mobility needs, modesty preferences, or breaks during the session.
+* **Preferred Session Date (session_date, date, optional)**: The date you would like. Most maternity sessions photograph best between weeks 28 and 34.
+* **Preferred Start Time (session_time, time, optional)**: When you would like to start. Late afternoon offers the softest light for outdoor sessions.
+* **Session Length in Hours (session_length, number, optional)**: How long you want the session to run. Most maternity sessions last one to two hours.
+* **Preferred Location (location, text, optional)**: Where you would like to shoot — a studio, your home, or an outdoor spot you love.
 
 ## Tips
 
-* Make sure to fill out all required fields.
-* Double-check your contact information and session details.
-* Be as specific as possible in your preferences and preferences fields.
-* If you have any questions or concerns, feel free to contact us.
-* A well-filled-out form will help us deliver the best results for your photoshoot.
+* Not sure about a date or time yet? Give your best estimate — every detail can be adjusted after the consultation.
+* Browse a few portfolios first and note the styles you love; it makes the Photo Style answer much easier.
+* Mention anyone else joining the photos, such as a partner or other children, under Your Vision and Preferences.
+* Share comfort or accessibility needs openly — they help us plan a session that works for you.
+
+## Before Publishing
+
+* Review your deposit, rescheduling, and cancellation policies and link them near this form so clients see them before requesting a date.
+* Confirm the weeks 28–34 timing guidance matches how your photographers schedule maternity sessions, and adjust the field hint if yours differs.
+* State which locations you actually serve (studio cities, travel radius, seasonal outdoor spots) so clients pick realistic options.
+* If you offer hair, makeup, or gown rentals, mention them in your confirmation email — the form does not collect those choices.

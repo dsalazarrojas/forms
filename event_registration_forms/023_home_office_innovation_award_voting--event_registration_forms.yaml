@@ -1,47 +1,69 @@
 inputSchema:
   type: object
   properties:
-    title: home_office_innovation_award_voting
+    title: Home Office Innovation Award Vote
     pages:
     - id: 1
-      name: home_office_innovation_award_voting_form
-      label: Home Office Innovation Award Voting Form
-      hint: null
+      name: voter_name
+      label: Your Name
+      hint: Enter your full name so we can confirm you are an authorized voter in the Home Office.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: organization
-      label: Organization
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: department
+      label: Department or Team
+      hint: Select the department you belong to within the Home Office.
+      type: select_one
+      options:
+      - Policy and Strategy
+      - Digital and Data
+      - Workforce and Pay
+      - Finance
+      - Other
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Your official work email, used to verify your vote is recorded against your staff record.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: nominee_project
+      label: Nominee Project
+      hint: Choose the innovation project you want to vote for in this award round.
+      type: select_one
+      options:
+      - Digital Workflow Automation Pilot
+      - Remote Service Desk Rollout
+      - Staff Data Insights Dashboard
+      - Paperlight Contract Processing
+      - Other Innovation Project
+      required: true
+    - id: 5
+      name: innovation_category
+      label: Innovation Category
+      hint: Optional. Select the category the nominee should be judged under.
+      type: select_one
+      options:
+      - 'Service Transformation'
+      - 'Financial Savings'
+      - 'Staff Experience'
+      - 'Data and Reporting'
+      required: false
+    - id: 6
+      name: why_vote
+      label: Why Are You Voting for This Project?
+      hint: Optional, a short paragraph describing why the project deserves the award.
       type: text
       options: []
       required: false
-    - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+    - id: 7
+      name: vote_confirmation
+      label: Confirm Single Vote
+      hint: Confirm that this is your only vote for this award round.
+      type: select_one
+      options:
+      - 'Yes, this is my only valid vote.'
+      required: true

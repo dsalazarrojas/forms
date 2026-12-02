@@ -4,166 +4,95 @@ inputSchema:
     title: Design Services Dealer Questionnaire
     pages:
     - id: 1
-      name: customer_service_dealer
-      label: customer_service_dealer
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
       name: dealer_name
-      label: dealer_name
-      hint: null
+      label: Dealer Name
+      hint: Enter the name of the dealership or company completing this questionnaire.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: business_description
+      label: Business Description
+      hint: Briefly describe what your business does and the customers you serve.
       type: text
       options: []
       required: false
     - id: 3
-      name: design_service_type
-      label: design_service_type
-      hint: null
-      type: select_one
+      name: design_services_offered
+      label: Design Services Offered
+      hint: Select all design services your business currently offers.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Logo Design
+      - Web Design
+      - Print Design
+      - Branding
+      - Packaging
+      - Other
+      required: true
     - id: 4
-      name: design_service_type_service
-      label: design_service_type_service
-      hint: null
+      name: design_services_detail
+      label: Design Services Details
+      hint: Describe any design services you offer that are not listed above.
       type: text
       options: []
       required: false
     - id: 5
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: design_service_requirement
-      label: design_service_requirement
-      hint: null
+      name: services_required
+      label: Design Services Required
+      hint: Select the design services your business needs help with, such as color matching or logo creation.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Color Matching
+      - Logo Creation
+      - Vector File Conversion
+      - File Editing
+      - Brand Guidelines
+      - Other
+      required: false
+    - id: 6
+      name: services_required_detail
+      label: Design Services Required Details
+      hint: Describe any specific requirements not covered by the options above.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: design_service_requirement_service
-      label: design_service_requirement_service
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: preferred_communication_method
-      label: preferred_communication_method
-      hint: null
+      label: Preferred Communication Method
+      hint: How would you prefer to hear from us about your design services?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Email
+      - Phone
+      - Chat
+      - In-person
+      required: true
+    - id: 8
+      name: contact_email
+      label: Contact Email
+      hint: The email address we should use to reach your business.
+      type: email
+      options: []
+      required: true
     - id: 9
-      name: preferred_communication_method_service
-      label: preferred_communication_method_service
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number where we can reach you during business hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
+      name: contact_address
+      label: Contact Address
+      hint: The business address you want on file, if different from your service location.
+      type: text
       options: []
       required: false
     - id: 11
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: contact_address
-      label: contact_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_additional
-      label: contact_additional
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: dealer_service_type_service
-      label: dealer_service_type_service
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: dealer_description
-      label: dealer_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: dealer_service_requirement_service
-      label: dealer_service_requirement_service
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: dealer_preferred_communication_method
-      label: dealer_preferred_communication_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: dealer_preferred_communication_method_service
-      label: dealer_preferred_communication_method_service
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_email
-      label: dealer_contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: contact_phone
-      label: dealer_contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_address
-      label: dealer_contact_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: dealer_contact_additional
-      label: dealer_contact_additional
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details about your business or needs that we should know.
       type: text
       options: []
       required: false

@@ -1,142 +1,166 @@
 inputSchema:
   type: object
   properties:
-    title: idaho_bus_driver_evaluation_form
+    title: Idaho School Bus Driver Evaluation Form
     pages:
     - id: 1
-      name: bus_driver_id
-      label: Bus Driver
-      hint: null
+      name: driver_name
+      label: Driver Name
+      hint: The school bus driver being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: license_plate_number
-      label: License Plate Number
-      hint: null
+      name: employee_id
+      label: Employee or Contractor ID
+      hint: Internal identifier from your payroll or contractor records, if used.
       type: text
       options: []
       required: false
     - id: 3
-      name: date_last_inspection
-      label: Date Last Inspection
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: The supervisor or trainer completing this evaluation.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: evaluator_role
+      label: Evaluator Role
+      hint: In what capacity are you evaluating the driver?
+      type: select_one
+      options:
+      - Transportation supervisor
+      - District administrator
+      - Driver trainer
+      - Safety coordinator
+      required: true
+    - id: 5
+      name: observation_date
+      label: Observation Date
+      hint: The date you observed the driver's work.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
-      type: number
+      name: route_or_run
+      label: Route or Run Observed
+      hint: Route number, school name, or run description for the observed drive.
+      type: text
       options: []
       required: false
     - id: 7
-      name: vehicle_year_last_inspection
-      label: Vehicle Year Last Inspection
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: vehicle_type
-      label: Vehicle Type
-      hint: null
+      name: evaluation_type
+      label: Evaluation Type
+      hint: What prompted this evaluation?
       type: select_one
       options:
-      - Bus
-      - Car
-      - Truck
-      required: false
-    - id: 9
-      name: vehicle_license_number
-      label: License Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: vehicle_color
-      label: Vehicle Color
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: vehicle_registration_last_inspection
-      label: Vehicle Registration Last Inspection
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: vehicle_registration_status
-      label: Vehicle Registration Status
-      hint: null
-      type: select_multiple
+      - New-hire probationary review
+      - Annual performance review
+      - Post-incident re-evaluation
+      - Routine spot observation
+      required: true
+    - id: 8
+      name: pre_trip_inspection
+      label: Pre-Trip Inspection Practice
+      hint: Did the driver perform a thorough pre-trip inspection and document defects properly?
+      type: select_one
       options:
-      - Registered
-      - Unregistered
-      - Pending Registration
+      - Exceeds standard
+      - Meets standard
+      - Needs improvement
+      - Unsatisfactory
+      required: true
+    - id: 9
+      name: safe_driving_practices
+      label: Safe Driving Practices
+      hint: Speed control, following distance, mirror use, railroad-crossing procedure, and hazard awareness.
+      type: select_one
+      options:
+      - Exceeds standard
+      - Meets standard
+      - Needs improvement
+      - Unsatisfactory
+      required: true
+    - id: 10
+      name: student_management
+      label: Student Loading and Management
+      hint: Safe boarding and exiting, behavior management, and attention while students are on board.
+      type: select_one
+      options:
+      - Exceeds standard
+      - Meets standard
+      - Needs improvement
+      - Unsatisfactory
+      required: true
+    - id: 11
+      name: schedule_adherence
+      label: Route and Schedule Adherence
+      hint: Consistency of on-time arrivals and correct routing without rushing.
+      type: select_one
+      options:
+      - Exceeds standard
+      - Meets standard
+      - Needs improvement
+      - Unsatisfactory
+      required: true
+    - id: 12
+      name: vehicle_care
+      label: Vehicle Care and Cleanliness
+      hint: Condition of the bus interior, fueling routines, and prompt defect reporting.
+      type: select_one
+      options:
+      - Exceeds standard
+      - Meets standard
+      - Needs improvement
+      - Unsatisfactory
       required: false
     - id: 13
-      name: vehicle_weight_certified
-      label: Vehicle Weight Certified
-      hint: null
-      type: select_multiple
+      name: professionalism
+      label: Communication and Professionalism
+      hint: Interactions with students, parents, school staff, and the dispatch team.
+      type: select_one
       options:
-      - Certified
-      - Non-Certified
-      - Unknown
+      - Exceeds standard
+      - Meets standard
+      - Needs improvement
+      - Unsatisfactory
       required: false
     - id: 14
-      name: vehicle_weight_certification_status
-      label: Vehicle Weight Certification Status
-      hint: null
-      type: select_multiple
-      options:
-      - Certified
-      - Non-Certified
-      - Unknown
-      required: false
-    - id: 15
-      name: vehicle_inspection_type
-      label: Vehicle Inspection Type
-      hint: null
-      type: select_multiple
-      options:
-      - Inspections Performed
-      - No Inspections Performed
-      - Unknown
-      required: false
-    - id: 16
-      name: inspection_date
-      label: Inspection Date
-      hint: null
-      type: date
+      name: key_strengths
+      label: Key Strengths
+      hint: What does this driver do especially well? Give specific examples from the observation.
+      type: text
       options: []
+      required: true
+    - id: 15
+      name: improvement_areas
+      label: Areas for Improvement
+      hint: Describe specific behaviors to change or skills to strengthen, with examples.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: follow_up_actions
+      label: Follow-Up Actions
+      hint: Select any next steps agreed or assigned as a result of this evaluation.
+      type: select_multiple
+      options:
+      - No follow-up needed
+      - Coaching conversation scheduled
+      - Retraining module assigned
+      - Ride-along re-observation planned
+      - Referred to safety committee
       required: false
     - id: 17
-      name: vehicle_inspection_status
-      label: Vehicle Inspection Status
-      hint: null
-      type: select_multiple
+      name: overall_rating
+      label: Overall Rating
+      hint: Your summary judgment of this driver's observed performance.
+      type: select_one
       options:
-      - Passed
-      - Failed
-      - Not Tested
-      required: false
+      - Outstanding
+      - Above expectations
+      - Meets expectations
+      - Below expectations
+      - Unsatisfactory
+      required: true

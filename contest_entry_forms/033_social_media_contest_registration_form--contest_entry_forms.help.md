@@ -1,34 +1,30 @@
-# social_media_contest_registration_form - Help Guide
+# Social Media Contest Entry Registration - Help Guide
 
 ## Purpose
-This form is used to collect information about users who have entered a social media contest. It's used to track participation and engagement on different social media platforms. Please make sure you have entered the correct information before submitting the form.
+
+Followers who have entered one of our social media contests use this form to register their entry so it can be verified against the contest hashtag or post. You'll tell us which platform you entered on, how to find your profile, and where to reach you if you win. Entries that aren't registered here can't be matched during winner verification, even if they used the correct hashtag.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the social media platform you participated on.
-2. Fill in your name and user ID (if required).
-3. Enter your email address.
-4. If you participated on a social media platform, enter your handle or username.
-5. If relevant, indicate which contest you entered.
-6. Choose the date you participated in the contest.
-7. (Optional) Select the time you participated.
+1. Pick the **Platform** you entered on.
+2. Give us your **@Username** exactly as it appears on that platform, plus a **Profile Link** if your privacy settings hide your posts.
+3. Enter the **Contest Name or Code** from the announcement post and the **Date Entered**.
+4. Add your **Full Name** and **Email Address** — winners are notified by email only.
 
 ## Field-by-Field Explanation
 
-* **Facebook** (page 1, social_media_platform):
-	+ This field is a select-one field that asks if you participated on Facebook.
-* **Name** (page 1, name):
-	+ Enter your full name, as it appears on your profile.
-* **User ID** (page 1, username):
-	+ Enter your user ID or username, if it's required by the social media platform.
-* **Email** (page 1, email):
-	+ Enter your email address, as it's used for communication and registration.
-* **Social Media Handle** (page 1, social_media_handle):
-	+ If you participated on a social media platform, enter your handle or username.
-* **Contest** (page 1, contest):
-	+ If you participated in a specific contest, enter its name or code.
-* **Date Entered** (page 2, date_entered):
-	+ Choose the date you participated in the contest, in the format MM/DD/YYYY.
-* **Time Entered** (page 2, time_entered):
-	+ If relevant, select the time you participated in the contest, in the 24-hour format (HH:MM).
+* **Platform** (`social_media_platform`, select_one, required): Where you entered — Facebook, Instagram, X (Twitter), TikTok, YouTube, or LinkedIn.
+* **Full Name** (`name`, text, required): Your real name, used to confirm prize eligibility and ship physical prizes.
+* **@Username** (`social_media_handle`, text, required): Your handle on the chosen platform, written exactly as in your entry post.
+* **Profile Link** (`username`, text, optional): URL of your profile or entry post — needed if your account is private so we can view the entry.
+* **Email Address** (`email`, email, required): The only channel winners are notified through; check it after the closing date.
+* **Contest Name or Code** (`contest`, text, optional): The name or code shown in the contest announcement post.
+* **Date Entered** (`date_entered`, date, required): The day you posted your entry, so we can check it fell inside the entry window.
+* **Time Entered** (`time_entered`, time, optional): Rough time of your entry post — only matters for hourly prize drops.
+
+## Before Publishing
+
+- Confirm the entry window dates match the announcement post before publishing this form; mismatched windows are the top cause of disputed entries.
+- Each platform's own promotion rules apply — include the required disclaimer that the contest is not sponsored, endorsed, or administered by the platform.
+- Verify entrant handles manually against the hashtag feed before drawing winners; registration here confirms intent, not compliance with the entry rules.
+- Say in the announcement how long entrants' contact details are kept, and delete non-winner records once the stated retention period ends.

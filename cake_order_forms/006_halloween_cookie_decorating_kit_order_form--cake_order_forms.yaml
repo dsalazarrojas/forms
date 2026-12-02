@@ -1,71 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: halloween_cookie_decorating_kit_order_form
+    title: Halloween Cookie Decorating Kit Order Form
     pages:
     - id: 1
       name: holiday_theme
       label: Holiday Theme
-      hint: null
+      hint: Select the option that best describes holiday theme.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Classic Halloween
+      - Spooky Cute
+      - Harvest / Autumn
+      - Custom Theme
       required: false
     - id: 2
       name: cookie_type
       label: Cookie Type
-      hint: null
+      hint: Select the option that best describes cookie type.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Sugar Cookie
+      - Gingerbread
+      - Shortbread
+      - Gluten-Free Sugar
       required: false
     - id: 3
       name: quantity
       label: Quantity
-      hint: null
+      hint: Enter a number for quantity.
       type: number
       options: []
       required: false
     - id: 4
       name: color_scheme
       label: Color Scheme
-      hint: null
+      hint: Select the option that best describes color scheme.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Orange and Black
+      - Purple and Green
+      - Pastel Halloween
+      - Custom Colors
       required: false
     - id: 5
       name: decoration_type
       label: Decoration Type
-      hint: null
+      hint: Select the option that best describes decoration type.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Sprinkles and Icing
+      - Fondant Shapes
+      - Royal Icing Kit
+      - Mixed Decorations
       required: false
     - id: 6
       name: shipping
       label: Shipping
-      hint: null
+      hint: Select the option that best describes shipping.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Local Pickup
+      - Standard Shipping
+      - Express Shipping
       required: false
     - id: 7
       name: special_instructions
       label: Special Instructions
-      hint: null
+      hint: Read this information about special instructions before continuing.
       type: note
       options: []
       required: false
     - id: 8
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Enter your contact name.
       type: text
       options: []
       required: false

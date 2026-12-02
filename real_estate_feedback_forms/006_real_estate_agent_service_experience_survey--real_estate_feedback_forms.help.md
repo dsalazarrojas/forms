@@ -1,72 +1,31 @@
-<thinking>
+# Real Estate Agent Service Experience Survey - Help Guide
 
-**Purpose:**
-This form is designed to gather feedback from real estate agents about their experiences with our service. The form is used to assess their satisfaction with our service and gather suggestions for improvement. This information helps us understand areas of strength and weakness in our service, which informs our development and quality control processes. By providing honest and constructive feedback, you are contributing to our continuous improvement and helping us to better serve our clients in the future.
+## Purpose
+This survey asks clients to rate their experience working with one of our real estate agents, from first contact through the close of their transaction. Buyers, sellers, and renters fill it out so the agency can see where its agents are doing well and where service needs to improve. It collects ratings for communication, responsiveness, knowledge, professionalism, and overall experience, plus optional comments and contact details for follow-up.
 
-**How to Complete This Form:**
-To complete this form, please follow these steps:
+## How To Complete This Form
 
-1.  Select the applicable answer to each question regarding your experience with our service.
-2.  Enter your email address, name, company, position, department, and date.
-3.  Provide your feedback comments, suggestions, rating, and feedback score.
-4.  Confirm that you have submitted your feedback.
+1. Optionally enter the agent's name and the type of transaction they handled for you.
+2. Rate each part of your experience — first interaction, communication, responsiveness, knowledge, and professionalism.
+3. Rate your overall experience and tell us whether you would recommend our services.
+4. Add any feedback or suggestions in your own words, if you like.
+5. Optionally provide your name and email so we can follow up on your feedback.
 
-**Field-by-Field Explanation:**
+## Field-by-Field Explanation
 
-*   **First Interaction** (`1`, `select_multiple`, **required**): 
-    Please select all interactions that you experienced with our service.
-*   **Communication** (`2`, `select_multiple`, **required**): 
-    Please select your level of satisfaction with the communication you received from our service.
-*   **Response to Inquiries** (`3`, `select_multiple`, **required**): 
-    Please select the level of response time for your inquiries.
-*   **Service Quality** (`4`, `select_multiple`, **required**): 
-    Please select your level of satisfaction with the quality of our service.
-*   **Knowledge** (`5`, `select_multiple`, **required**): 
-    Please select the level of knowledge displayed by our service representatives.
-*   **Professionalism** (`6`, `select_multiple`, **required**): 
-    Please select the level of professionalism displayed by our service representatives.
-*   **Overall Experience** (`7`, `select_multiple`, **required**): 
-    Please select your overall experience with our service.
-*   **Would Recommend** (`8`, `select_multiple`, **required**): 
-    Would you recommend our service to others?
-*   **Additional Feedback** (`9`, `note`, **required**): 
-    Please provide any additional feedback or comments about your experience with our service.
-*   **Email** (`10`, `email`, **optional**): 
-    Please enter your email address for contact purposes.
-*   **Contact Number** (`11`, `text`, **optional**): 
-    Please enter your contact number for contact purposes.
-*   **Email** (`12`, `email`, **required**): 
-    Please enter your email address for feedback submission.
-*   **Contact Number** (`13`, `text`, **required**): 
-    Please enter your contact number for feedback submission.
-*   **Name** (`14`, `text`, **required**): 
-    Please enter your name for feedback submission.
-*   **Company** (`15`, `text`, **required**): 
-    Please enter your company name for feedback submission.
-*   **Position** (`16`, `text`, **required**): 
-    Please enter your position for feedback submission.
-*   **Department** (`17`, `text`, **required**): 
-    Please enter your department for feedback submission.
-*   **Date** (`18`, `date`, **required**): 
-    Please enter the date of your feedback submission.
-*   **Time** (`19`, `time`, **required**): 
-    Please enter the time of your feedback submission.
-*   **Duration** (`20`, `time`, **required**): 
-    Please enter the duration of your interaction with our service.
-*   **Comments** (`21`, `text`, **required**): 
-    Please enter any comments or feedback you have about your experience with our service.
-*   **Rating** (`22`, `number`, **required**): 
-    Please enter your rating of our service (1-5).
-*   **Feedback Score** (`23`, `number`, **required**): 
-    Please enter your feedback score.
-*   **Suggestions** (`24`, `text`, **required**): 
-    Please enter any suggestions you have for our service.
-*   **Submitted** (`25`, `date`, **required**): 
-    Please enter the date and time of your feedback submission.
+- **Agent Name** (`agent_name`, text, optional): Enter the name of the agent who helped you, if you remember.
+- **Transaction Type** (`transaction_type`, select_one, optional): Choose the kind of transaction your agent handled, e.g. buying, selling, or renting.
+- **First Interaction** (`first_interaction`, select_one, required): Rate your first contact with the team from Very Satisfied to Very Dissatisfied.
+- **Communication** (`communication`, select_one, required): Rate how well the agent kept you informed throughout the process.
+- **Response to Inquiries** (`response_to_inquiries`, select_one, required): Rate how quickly your questions were answered.
+- **Market Knowledge** (`knowledge`, select_one, required): Rate the agent's knowledge of the market and local area.
+- **Professionalism** (`professionalism`, select_one, required): Rate the agent's professionalism throughout the process.
+- **Overall Experience** (`overall_experience`, select_one, required): Rate your overall experience with the team.
+- **Would You Recommend Us?** (`would_recommend`, select_one, required): Tell us whether you would recommend our services to others.
+- **Additional Feedback** (`feedback`, text, optional): Share what we did well or where we could improve.
+- **Your Name** (`your_name`, text, optional): Optional — your name helps us follow up on your feedback.
+- **Your Email** (`your_email`, email, optional): Optional — we will only use this to follow up on your feedback.
 
-**Tips:**
+## Before publishing
 
-*   Please be honest and constructive with your feedback.
-*   Your input is invaluable in helping us improve our service.
-*   If you have any issues or concerns, please contact us so we can address them promptly.
-*   Your feedback is confidential and will only be used to improve our service.
+Feedback about a real estate experience can include sensitive details such as prices, addresses, and negotiation information, so treat responses as confidential and share them only with the team members who need them to improve. If you plan to quote or publish any feedback, remove names and personal details first and get permission from the respondent. Do not present individual ratings as proof of agency-wide quality or as endorsements by every client. This is a customer feedback form, not a certified or validated survey instrument, so avoid describing the rating scale as scientifically validated.

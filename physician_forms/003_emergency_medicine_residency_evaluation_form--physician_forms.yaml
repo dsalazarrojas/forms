@@ -4,177 +4,173 @@ inputSchema:
     title: Emergency Medicine Residency Evaluation Form
     pages:
     - id: 1
-      name: resident_name
-      label: resident_name
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Enter your name (the attending physician or supervisor completing this evaluation).
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_school_name
-      label: medical_school_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: evaluator_role
+      label: Evaluator Role
+      hint: Select your role.
+      type: select_one
+      options:
+      - Attending Physician
+      - Senior Resident
+      - Fellow
+      - Other
+      required: true
     - id: 3
-      name: rotation_name
-      label: rotation_name
-      hint: null
+      name: resident_name
+      label: Resident Name
+      hint: Enter the full name of the resident being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: date_of_evaluation
-      label: date_of_evaluation
-      hint: null
-      type: date
+      name: medical_school_name
+      label: Medical School Name
+      hint: Enter the name of the medical school the resident attends.
+      type: text
       options: []
       required: false
     - id: 5
-      name: resident_performance
-      label: resident_performance
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: post_graduate_year
+      label: Post-Graduate Year
+      hint: Select the resident's current training year.
+      type: select_one
+      options:
+      - PGY-1
+      - PGY-2
+      - PGY-3
+      - PGY-4
+      - PGY-5+
+      required: true
     - id: 6
-      name: resident_attendance
-      label: resident_attendance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: rotation_length
-      label: rotation_length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: rotation_start_date
-      label: rotation_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: rotation_end_date
-      label: rotation_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
       name: rotation_name
-      label: rotation_name_2
-      hint: null
+      label: Rotation Name
+      hint: Enter the name of the rotation being evaluated (for example, ED Core, Resuscitation, or Toxicologic Emergencies).
       type: text
       options: []
-      required: false
-    - id: 12
-      name: rotation_length
-      label: rotation_length_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
+      required: true
+    - id: 7
       name: rotation_start_date
-      label: rotation_start_date_2
-      hint: null
+      label: Rotation Start Date
+      hint: Select the first day of the rotation.
       type: date
       options: []
-      required: false
-    - id: 14
+      required: true
+    - id: 8
       name: rotation_end_date
-      label: rotation_end_date_2
-      hint: null
+      label: Rotation End Date
+      hint: Select the last day of the rotation.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: date_of_evaluation
+      label: Date of Evaluation
+      hint: Select today's date.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: clinical_knowledge_rating
+      label: Clinical Knowledge
+      hint: Rate the resident's medical knowledge and clinical reasoning.
+      type: select_one
+      options:
+      - Outstanding
+      - Above expectations
+      - Meets expectations
+      - Below expectations
+      - Unsatisfactory
+      required: true
+    - id: 11
+      name: patient_care_rating
+      label: Patient Care Skills
+      hint: Rate the resident's ability to assess, diagnose, and manage patients.
+      type: select_one
+      options:
+      - Outstanding
+      - Above expectations
+      - Meets expectations
+      - Below expectations
+      - Unsatisfactory
+      required: true
+    - id: 12
+      name: professionalism_rating
+      label: Professionalism
+      hint: Rate the resident's communication, ethics, and professional behavior.
+      type: select_one
+      options:
+      - Outstanding
+      - Above expectations
+      - Meets expectations
+      - Below expectations
+      - Unsatisfactory
+      required: true
+    - id: 13
+      name: attendance_rating
+      label: Attendance and Punctuality
+      hint: Rate the resident's attendance and reliability during the rotation.
+      type: select_one
+      options:
+      - Outstanding
+      - Above expectations
+      - Meets expectations
+      - Below expectations
+      - Unsatisfactory
+      required: true
+    - id: 14
+      name: teamwork_rating
+      label: Teamwork and Collaboration
+      hint: Rate how well the resident worked with nurses, staff, and other physicians.
+      type: select_one
+      options:
+      - Outstanding
+      - Above expectations
+      - Meets expectations
+      - Below expectations
+      - Unsatisfactory
+      required: true
     - id: 15
-      name: resident_name
-      label: resident_name_2
-      hint: null
+      name: strengths
+      label: Areas of Strength
+      hint: Describe the resident's key strengths during this rotation.
       type: text
       options: []
       required: false
     - id: 16
-      name: medical_school_name
-      label: medical_school_name_2
-      hint: null
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Describe specific areas where the resident should improve.
       type: text
       options: []
       required: false
     - id: 17
-      name: feedback
-      label: feedback_2
-      hint: null
+      name: resident_feedback
+      label: Additional Feedback
+      hint: Add any other comments about the resident's performance.
       type: text
       options: []
       required: false
     - id: 18
-      name: resident_attendance
-      label: resident_attendance_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_recommendation
+      label: Overall Recommendation
+      hint: Select your overall recommendation for the resident.
+      type: select_one
+      options:
+      - Exceeds program expectations
+      - Meets program expectations
+      - Needs improvement
+      - Does not meet program expectations
+      required: true
     - id: 19
-      name: resident_performance
-      label: resident_performance_2
-      hint: null
+      name: signature
+      label: Evaluator Signature
+      hint: Type your name to sign this evaluation.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: rotation_name_2
-      label: rotation_name_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: rotation_length
-      label: rotation_length_3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: rotation_start_date
-      label: rotation_start_date_3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: rotation_end_date
-      label: rotation_end_date_3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: resident_name
-      label: resident_name_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medical_school_name
-      label: medical_school_name_3
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

@@ -1,35 +1,36 @@
-# evaluation_models_assessment - Help Guide
+# Candidate Model Evaluation Form - Help Guide
+
 ## Purpose
-The evaluation models assessment form is used to evaluate the performance of different models and provide feedback on their performance.
+
+This form is used by data and engineering teams to evaluate a candidate AI or machine learning model before deciding whether to adopt it. It collects the evaluator's details, the model name and version, the intended use case, and ratings for accuracy, speed, reliability, and ease of use, along with the evaluation methods applied and an overall recommendation. The completed form becomes the written record of the evaluation, supporting the rollout decision and any later review.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the evaluation models form section with a brief title summarizing the evaluation.
-2. In the evaluation criteria section, describe the criteria you used to evaluate the models.
-3. Provide your comments on the models in the evaluation comments section.
-4. Select the date and time of the evaluation from the respective fields.
-5. Choose the strategies that were used during the evaluation from the evaluation strategies field.
-6. Select the models that were used during the evaluation from the evaluation models used field.
-7. Add any additional notes in the evaluation notes section.
+1. Enter your name and the evaluation date.
+2. Identify the model you are evaluating, including its name, version, and the purpose it would serve.
+3. Rate the model on accuracy, speed, reliability, and ease of use using the five-point scale.
+4. Select the methods you used to test the model and record your overall recommendation.
+5. Add any comments or follow-up actions, then submit the form.
 
 ## Field-by-Field Explanation
-- **Evaluation Models Form** (`evaluation_models_form`, text, optional): A brief title summarizing the evaluation.
-- **Evaluation Criteria 1** (`evaluation_criteria_1`, text, optional): Describe the criteria used to evaluate the models.
-- **Evaluation Criteria 2** (`evaluation_criteria_2`, text, optional): Describe the second set of criteria used to evaluate the models.
-- **Evaluation Comments** (`evaluation_comments`, text, optional): Provide comments on the models.
-- **Evaluation Date** (`evaluation_date`, date, optional): Select the date of the evaluation.
-- **Evaluation Time** (`evaluation_time`, time, optional): Select the time of the evaluation.
-- **Evaluation Strategies** (`evaluation_strategies`, select multiple, optional): Choose the strategies used during the evaluation.
-  • Select one or more strategies from the list.
-- **Evaluation Models Used** (`evaluation_models_used`, select one, optional): Choose the models used during the evaluation.
-  • Select one model from the list.
-- **Evaluation Notes** (`evaluation_notes`, note, optional): Add any additional notes on the evaluation.
-  • This field is a free text field where you can add any additional information.
 
-## Tips
-- Make sure to complete all the required fields.
-- Use the evaluation strategies and models used fields to provide specific information on the evaluation.
-- Use the evaluation date and time fields to ensure that the evaluation is properly dated and timed.
-- Use the evaluation comments field to provide detailed comments on the models.
-- Use the evaluation notes field to add any additional information that is not included in the other fields.
+* **Evaluator Name**: Who completed the evaluation, so others can follow up.
+* **Evaluation Date**: When the evaluation was performed.
+* **Model Name**: The name or identifier of the model under review.
+* **Model Version**: The specific version or build tested, if known.
+* **Evaluation Purpose**: What the model would be used for, which frames which criteria matter most.
+* **Accuracy Rating**: How correct the model's outputs were on your test cases.
+* **Speed and Latency Rating**: Whether response speed meets the requirements of the use case.
+* **Reliability Rating**: How consistently the model performed across repeated runs.
+* **Ease of Use Rating**: How straightforward the model is to integrate, configure, and maintain.
+* **Evaluation Methods Used**: The testing approaches behind your ratings, such as A/B testing or a benchmark dataset.
+* **Overall Recommendation**: Your final call: production-ready, acceptable with improvements, or not recommended.
+* **Comments and Findings**: Context on test conditions, strengths, and concerns.
+* **Follow-Up Actions**: Fixes, retests, or additional work needed before a decision.
+
+## Before Publishing
+
+- Do not present a single evaluator's ratings as an official certification of the model — label the form as an internal evaluation record and require sign-off from a decision owner.
+- Any accuracy or performance claims in the summary must be backed by the recorded evaluation methods and results; do not state benchmarks that were not actually run.
+- If the model processes sensitive, personal, or regulated data, confirm data handling and privacy requirements are covered before testing or rollout.
+- Keep completed evaluations on file as an audit trail and re-evaluate the model if the underlying data or requirements change.

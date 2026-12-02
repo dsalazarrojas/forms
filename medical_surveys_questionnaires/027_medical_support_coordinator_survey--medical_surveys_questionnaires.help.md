@@ -1,49 +1,39 @@
 # Medical Support Coordinator Survey - Help Guide
+
 ## Purpose
-The Medical Support Coordinator Survey is designed to collect feedback from patients and their families who have interacted with our Medical Support Team. The survey aims to gauge their experience and perceptions of our team's performance, helping us to identify areas for improvement and provide better services.
+Patients and family members who recently contacted a medical support team use this survey to rate their experience with the coordinator they spoke to. It measures response time, communication quality, how well the team took their medical needs into account, and overall satisfaction, so the support team can improve how it handles calls, chats, and visits. It collects optional contact details only when a follow-up is requested and does not ask for any medical history.
 
 ## How To Complete This Form
-1. Please complete each page of the survey, starting from the first page.
-2. For each question, select the option that best reflects your experience or perception.
-3. Be as specific as possible in your responses.
-4. If a question is not applicable, select "Not applicable" and provide a brief explanation in the "Additional Comments" field, if desired.
+1. Answer the rating questions about your interaction — each is a single best-fit choice, so pick the option that comes closest.
+2. Add optional comments about what went well and what could improve.
+3. If you want someone to contact you about your feedback, enter your contact details and choose how you prefer to be reached.
+4. Do not type sensitive medical details into the comment fields — they are not needed for this survey.
 
 ## Field-by-Field Explanation
+* **Survey Date**: The date you completed the survey. Leave blank to use today's date. Optional.
+* **First Name**: Optional — only needed if you request a follow-up.
+* **Last Name**: Optional — only needed if you request a follow-up.
+* **Email Address**: Only needed for a follow-up; it will not be used for anything else. Optional.
+* **Preferred Contact Method**: How you prefer to be reached — Email, Phone, Text message, or No preference. Optional.
+* **Type of Interaction**: Whether your interaction was a phone call, online chat, in-person visit, email, or other. Optional.
+* **Response Wait Time**: How long you waited before a team member responded. Required.
+* **Interaction Quality**: Rate the quality of the call, chat, or visit. Required.
+* **Team Member Knowledge**: How knowledgeable the team member seemed about your question. Required.
+* **Communication Effectiveness**: How clearly the team member communicated. Required.
+* **Medical Needs Addressed**: How well the team took your medical needs into account. Required.
+* **Overall Experience**: Your overall rating of the interaction. Required.
+* **Satisfaction With Support Team Member**: Overall satisfaction with the person you spoke with. Required.
+* **Likelihood to Recommend**: How likely you are to recommend the services to others. Required.
+* **What Went Well**: Anything that worked well. Optional.
+* **What Could Be Improved**: Suggestions for a better experience. Optional.
+* **Additional Comments**: Anything else you want to share. Please avoid sensitive medical details. Optional.
+* **Follow-Up Requested**: Whether a team member should contact you about your survey. Required.
+* **Issue Sensitivity**: Optional — how sensitive the issue you raised is; stays confidential.
+* **Follow-Up Frequency**: How often you would like to be contacted — Once, Only if urgent, or Not at all. Optional.
 
-### Page 1 - What was your experience with our Medical Support Team?
-* **What was your experience with our Medical Support Team** (`medical_support_coordinator_survey_form`, text, required): Share your detailed response to this question, providing specific examples or anecdotes that highlight your experience.
-* **How sensitive is your issue** (`medical_support_team_member_sensitivity`, number, required): Indicate how sensitive you feel about your issue, with options ranging from "Not sensitive at all" to "Very sensitive".
-* **How long did you have to wait for your call to be answered** (`medical_support_team_member_response_time`, time, optional): If applicable, provide the duration you had to wait for your call to be answered.
-* **How would you rate the quality of our call** (`call_quality`, select_multiple, required): Rate the quality of our call, with options ranging from "Very poor" to "Excellent".
-* **How confident are you that our support team had the necessary knowledge** (`medical_support_team_member_knowledge`, select_one, required): Indicate your level of confidence in our support team's knowledge, with options ranging from "Very confident" to "Not confident at all".
-* **How would you rate the communication effectiveness of our support team member** (`communication_effectiveness`, select_multiple, required): Rate the communication effectiveness of our support team member, with options ranging from "Very poor" to "Excellent".
-* **How quickly would you like to be contacted for follow-up on your issue** (`follow_up_contact`, select_multiple, required): Indicate your preferred frequency of follow-up contact, with options ranging from "Always" to "Never".
-* **How confident are you that we took your medical needs into account** (`medical_support_team_member_care_plan`, select_multiple, required): Indicate your level of confidence in our team's consideration of your medical needs, with options ranging from "Very confident" to "Not confident at all".
-* **Would you like to receive a follow-up call from us?** (`follow_up_call`, select_multiple, required): Indicate your preference for follow-up calls, with options ranging from "True" to "False".
-* **How likely are you to recommend our services to a friend or family member?** (`medical_support_team_member_care_plan`, number, required): Rate your likelihood of recommending our services, on a scale of 1-5.
-
-### Page 2-3
-
-* **How would you rate the knowledge of our support team member?** (`medical_support_team_member_knowledge`, select_multiple, required): Rate the knowledge of our support team member, with options ranging from "Very knowledgeable" to "Not confident at all".
-* **How satisfied are you with the support team member?** (`medical_support_team_member_satisfaction`, select_multiple, required): Indicate your level of satisfaction with the support team member, with options ranging from "Very satisfied" to "Not satisfied at all".
-* **Would you like to receive follow-up surveys?** (`follow_up_survey`, select_multiple, required): Indicate your preference for follow-up surveys, with options ranging from "True" to "False".
-* **How would you like to be contacted for follow-up?** (`follow_up_contact_details`, select_multiple, required): Select the preferred method of follow-up contact, with options ranging from "Email" to "Text message".
-
-### Page 3-4
-
-* **How long did you have to wait for your call to be answered?** (`medical_support_member_response_time`, time, optional): If applicable, provide the duration you had to wait for your call to be answered.
-* **Do you have any additional comments or feedback?** (`additional_comments`, note, optional): Share any additional comments or feedback you may have.
-* **How would you rate your overall satisfaction with our care team?** (`overall_satisfaction`, number, required): Rate your overall satisfaction with our care team, on a scale of 1-5.
-* **How would you like to be contacted?** (`contact_details`, select_multiple, required): Select the preferred method of contact, with options ranging from "Email" to "Text message".
-* **How often would you like to be contacted?** (`contact_frequency`, select_multiple, required): Indicate your preferred frequency of contact, with options ranging from "Always" to "Never".
-* **How sensitive is your issue to contact frequency?** (`medical_support_team_member_sensitivity`, select_multiple, required): Indicate the sensitivity of your issue to contact frequency, with options ranging from "Very sensitive" to "Not sensitive at all".
-* **How satisfied are you with your call?** (`medical_support_team_member_satisfaction`, select_multiple, required): Rate your level of satisfaction with your call, with options ranging from "Very satisfied" to "Not satisfied at all".
-
-## Tips
-
-* Please answer all questions to the best of your ability.
-* Be as specific as possible in your responses.
-* If you have any additional comments or feedback, use the "Additional Comments" field.
-* Thank you for taking the time to provide your feedback! Your input is invaluable to us.
-
-Note: This help guide is a general outline of the form and is not intended to be a comprehensive user manual. If you have any questions or need further clarification, please contact us.
+## Before Publishing
+- **This is a service-quality survey, not a medical assessment.** It collects opinions about support staff, not clinical outcomes, and nothing on it should be presented as a medical evaluation, diagnosis, or measure of care quality. Do not imply that responses are used to make clinical decisions.
+- **Health-related responses need protection.** Even without a medical-history field, patients may type condition details into comments. Decide who can view responses, how they are stored and retained, and whether they are ever linked back to the patient record. If your organization handles protected health information, review this form with your privacy/compliance team before going live.
+- **Contact details should be follow-up only.** The email, name, and preferred-contact fields are optional and must not be used for marketing or anything beyond the follow-up the respondent requested.
+- **Keep the optional fields optional.** Response wait time and the ratings are the only required fields; do not force people to give contact details they want to withhold, since that would stop patients from giving honest feedback.
+- **Offer a path to real help.** A survey is not support. Link or mention the normal channel for urgent concerns so respondents do not rely on this form for a medical response.

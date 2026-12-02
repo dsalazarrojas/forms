@@ -1,98 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: Fire Safety Check In Form
+    title: Fire Safety Drill Check-In
     pages:
     - id: 1
-      name: checkin_employee_form
-      label: Check in Employee Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: visitor_form
-      label: Visitor Check in
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: employee_form
-      label: Employee
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: date
-      label: Date
-      hint: null
+      name: check_in_date
+      label: Drill or Check-In Date
+      hint: Date the fire safety check or drill took place (MM/DD/YYYY)
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time
-      label: Time
-      hint: null
+      required: true
+    - id: 2
+      name: check_in_time
+      label: Check-In Time
+      hint: Time participants were accounted for
       type: time
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 3
       name: location
-      label: Location
-      hint: null
+      label: Building and Location
+      hint: Building, floor, and assembly point for the drill
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: drill_type
+      label: Type of Fire Safety Activity
+      hint: What kind of safety activity this was
+      type: select_one
+      options:
+      - Scheduled Drill
+      - Unannounced Drill
+      - Real Activation
+      - Training Session
+      required: true
+    - id: 5
+      name: organizer_name
+      label: Organizer Name
+      hint: Person who led or coordinated the drill
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: employees_accounted
+      label: Employees Accounted For
+      hint: Names or count of employees confirmed at assembly point
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: visitors_accounted
+      label: Visitors Accounted For
+      hint: Names or count of visitors confirmed; write None if no visitors
       type: text
       options: []
       required: false
     - id: 8
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: missing_persons
+      label: Missing or Unaccounted Persons
+      hint: List anyone not accounted for or write None
+      type: text
       options: []
       required: false
     - id: 9
-      name: fire_drill_status
-      label: Fire Drill Status
-      hint: null
-      type: select_one
+      name: fire_equipment_checked
+      label: Fire Equipment Checked
+      hint: Select each item you verified during this check-in
+      type: select_multiple
       options:
-      - On Site
-      - Off Site
+      - Fire Extinguishers
+      - Smoke Detectors
+      - Emergency Exits Clear
+      - Assembly Point Signage
+      - Alarm System
       required: false
     - id: 10
-      name: checkin_form
-      label: Check In Form
-      hint: null
-      type: select_multiple
+      name: drill_status
+      label: Overall Drill Status
+      hint: Outcome of the drill or check
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Completed Successfully
+      - Completed with Issues
+      - Incomplete — Follow-Up Required
+      required: true
     - id: 11
-      name: checkin_form
-      label: Check In Form
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: issues_noted
+      label: Issues or Observations
+      hint: Describe any blockages, equipment faults, or behavior concerns
+      type: text
+      options: []
       required: false
     - id: 12
-      name: checkin_form
-      label: Check In Form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: follow_up_action
+      label: Follow-Up Action Required
+      hint: Steps to resolve issues and who is responsible
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: contact_number
+      label: Emergency Contact Number
+      hint: Contact number for the organizer or safety officer on duty
+      type: text
+      options: []
       required: false

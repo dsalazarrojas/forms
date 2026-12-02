@@ -1,30 +1,25 @@
-# trail_visitor_check_in_form - Help Guide
+# Trail Visitor Check-In Form - Help Guide
+
 ## Purpose
-The "trail_visitor_check_in_form" is used to record visitor information for trailheads, providing a way to track and manage visitor data for trailhead management.
+This form is used by visitors to check in at a trailhead before starting their outing. It is completed by hikers, bikers, and other trail users and collects identity, party size, timing, and emergency-contact details so rangers can monitor usage and respond if a party does not return as expected.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the "Trailhead Name" field with the name of the trailhead where the visitor is currently visiting.
-2. Enter the "Contact Email" of the visitor, if available.
-3. Add the "Contact Phone" number of the visitor, if available.
-4. Select the "Trailhead Group" that the visitor is part of (e.g. Park Rangers, Park Management, Trail Maintenance).
-5. Enter the "Visit Start Time", which is the time the visitor started their visit.
-6. Specify the "Visit Duration" in minutes.
-7. Enter the "Visit Date", which is the date the visitor started their visit.
-8. Select the "Trail Type" that the visitor is engaging in during their visit (e.g. Hiking, Biking, Horseback riding, Other).
-9. If necessary, add any "Trailhead Comments" for reference.
-10. Finally, include any "Visitor Comments" in the space provided.
+Complete the form at the trailhead kiosk or online before you start. Enter your name and a phone number where you can be reached, the size of your group, the trail you plan to use, and your entry time and estimated duration. Add vehicle and emergency-contact details if applicable, then confirm you have read the trail rules and submit.
 
 ## Field-by-Field Explanation
 
-* **Trailhead Name** (`trailhead_name`, text, required): Enter the name of the trailhead the visitor is currently visiting.
-* **Contact Email** (`contact_email`, email, optional): Enter the email address of the visitor, if available.
-* **Contact Phone** (`contact_phone`, text, optional): Enter the phone number of the visitor, if available.
-* **Trailhead Group** (`trailhead_group`, select_one, optional): Select the trailhead group the visitor is part of (e.g. Park Rangers, Park Management, Trail Maintenance).
-* **Visit Start Time** (`visit_start_time`, time, optional): Enter the start time of the visitor's visit.
-* **Visit Duration** (`visit_duration`, number, optional): Enter the duration of the visit in minutes.
-* **Visit Date** (`visit_date`, date, optional): Enter the date the visitor started their visit.
-* **Trail Type** (`trail_type`, select_multiple, optional): Select one or more trail types the visitor is engaging in (e.g. Hiking, Biking, Horseback riding, Other).
-* **Trailhead Comments** (`trailhead_comments`, text, optional): Add any additional comments about the visitor's visit.
-* **Visitor Comments** (`visitor_comments`, text, optional): Include any comments or feedback from the visitor.
+* **Visitor Name** (`visitor_name`, text, required): Your full name for the trail register.
+* **Contact Email** (`contact_email`, email, optional): An email for follow-up about conditions or lost items.
+* **Contact Phone** (`contact_phone`, text, required): Mobile number you will carry on the trail.
+* **Party Size** (`party_size`, number, required): Total number of people in your group including yourself.
+* **Visit Date** (`visit_date`, date, required): The date of your visit.
+* **Entry Time** (`entry_time`, time, required): The time you are starting from the trailhead.
+* **Estimated Duration (hours)** (`estimated_duration`, number, optional): How long you expect to be out.
+* **Trail Name** (`trail_name`, text, required): The trail or trailhead you will use.
+* **Activity Type** (`activity_type`, select_one, required): The activity you plan to do (Hiking, Biking, Horseback Riding, Trail Running, Other).
+* **Vehicle Description** (`vehicle_description`, text, optional): Color, make, and plate of a vehicle left at the trailhead.
+* **Emergency Contact Name and Phone** (`emergency_contact`, text, optional): A contact not on the trail who can be reached in an emergency.
+* **Trail Rules Acknowledgement** (`acknowledgement`, select_one, required): Confirm you have read and will follow posted rules.
+
+## Before publishing
+This is an operational check-in record, not a permit or safety guarantee — it does not track your location on the trail and does not replace a trip plan shared with someone at home. Review your activity options and trail names to match the actual signed trails at this site. Store completed forms securely and retain only as long as your operating plan requires, then securely delete or archive; avoid collecting more contact detail than you need. If this is used on public land, confirm any required privacy notice is posted at the kiosk.

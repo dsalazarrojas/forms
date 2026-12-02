@@ -1,192 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: empowerment_movement_registration_form
+    title: Empowerment Workshop Series Registration Form
     pages:
     - id: 1
-      name: participant_information
-      label: Participant Information
-      hint: null
-      type: text
+      name: about_the_series
+      label: About the Workshop Series
+      hint: A season of free practical workshops on confidence, career, money, leadership, and wellbeing - open to everyone in the community. Organizer use - replace this note with your program name, dates, venue, and schedule before publishing. Fields marked Required must be completed before you submit.
+      type: note
       options: []
       required: false
     - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: first_name
+      label: First Name
+      hint: The name you would like us to use in sessions and on your name tag.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Helps us find your registration at check-in.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: pronouns
+      label: Pronouns (optional)
+      hint: Shown on your name tag only if you choose to share them here.
       type: text
       options: []
       required: false
-    - id: 4
-      name: workshop_date
-      label: Workshop Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 5
-      name: workshop_time
-      label: Workshop Time
-      hint: null
-      type: time
+      name: email
+      label: Email
+      hint: Session confirmations, reminders, and materials links are sent here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: address
-      label: Address
-      hint: null
+      name: phone
+      label: Phone Number (optional)
+      hint: For reminder texts or last-minute room changes, if you prefer texting.
       type: text
       options: []
       required: false
     - id: 7
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: participant_company
-      label: Participant Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: workshop_topic
-      label: Workshop Topic
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: additional_info
-      label: Additional Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: select_one
-      label: Select One
-      hint: null
+      name: age_group
+      label: Age Group
+      hint: Sessions are grouped loosely by age band when numbers allow - pick yours.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: select_multiple
-      label: Select Multiple
-      hint: null
+      - Under 18
+      - 18-24
+      - 25-39
+      - 40-59
+      - 60 and over
+      required: true
+    - id: 8
+      name: attendance_mode
+      label: How You Want to Attend
+      hint: Both modes cover the same material with the same facilitators.
+      type: select_one
+      options:
+      - In person
+      - Online via video call
+      required: true
+    - id: 9
+      name: workshops_of_interest
+      label: Workshops You Want to Attend
+      hint: Choose every topic that interests you - attend one or all.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Confidence and public speaking
+      - Career planning and job search
+      - Financial literacy basics
+      - Leadership in your community
+      - Wellbeing and stress management
+      - Starting your own project or business
       required: true
+    - id: 10
+      name: participation_history
+      label: Have You Joined Us Before?
+      hint: Helps facilitators pitch each session at the right level.
+      type: select_one
+      options:
+      - This is my first workshop series
+      - I have attended before
+      required: false
+    - id: 11
+      name: personal_goal
+      label: What Do You Hope to Get From the Series? (optional)
+      hint: One sentence helps facilitators shape examples toward what matters to the group.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: childcare_needed
+      label: Childcare During Sessions
+      hint: Free on-site childcare changes how many parents can attend - tell us if you would use it.
+      type: select_one
+      options:
+      - Yes, I would need childcare
+      - No thank you
+      required: false
     - id: 13
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Step-free access, captions, materials in large print or another language - anything that helps you take part fully.
+      type: text
       options: []
       required: false
     - id: 14
-      name: email2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: phone2
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: text_field
-      label: Text Field
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: decimal
-      label: Decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: integer
-      label: Integer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: note2
-      label: Note 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: select_one2
-      label: Select One 2
-      hint: null
+      name: updates_consent
+      label: Stay Updated After the Series
+      hint: Occasional emails about future workshops and community events - never shared or sold.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Yes, add me to the mailing list
+      - No thanks
       required: false
-    - id: 23
-      name: select_multiple2
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 24
-      name: text_field2
-      label: Text Field 2
-      hint: null
+    - id: 15
+      name: comments
+      label: Anything Else We Should Know?
+      hint: Schedule conflicts, questions about the program, or anything else worth telling the organizers.
       type: text
-      options: []
-      required: false
-    - id: 25
-      name: email3
-      label: Email 3
-      hint: null
-      type: email
       options: []
       required: false

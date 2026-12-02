@@ -1,192 +1,194 @@
 inputSchema:
   type: object
   properties:
-    title: monthly_payment_authorization_form
+    title: Monthly Recurring Payment Authorization
     pages:
     - id: 1
       name: monthly_payment_authorization
-      label: Monthly Payment Authorization
-      hint: null
+      label: Authorization Action
+      hint: Choose whether this is a new authorization, an update, or a cancellation.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - New Authorization
+      - Update Existing Authorization
+      - Cancel Existing Authorization
       required: true
     - id: 2
       name: member
-      label: Member
-      hint: null
+      label: Account Holder or Member Name
+      hint: Full name as it appears on the account being charged.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: service
-      label: Service
-      hint: null
+      label: Service(s) Covered by This Authorization
+      hint: Select all services this payment applies to.
       type: select_multiple
       options:
-      - Service 1
-      - Service 2
-      - Service 3
+      - Membership Dues
+      - Subscription Plan
+      - Utility or Service Fee
+      - Loan or Installment Payment
+      - Other (Explain in Notes)
       required: true
     - id: 4
       name: frequency
-      label: Frequency
-      hint: null
+      label: Payment Frequency
+      hint: How often the authorized amount will be charged.
       type: select_one
       options:
-      - Daily
-      - Weekly
       - Monthly
+      - Weekly
+      - Biweekly
       required: true
     - id: 5
       name: amount
-      label: Amount
-      hint: Enter the amount of the recurring payment
+      label: Authorized Monthly Amount
+      hint: Enter the exact amount to be charged each period, e.g., 49.99.
       type: number
       options: []
       required: true
     - id: 6
       name: date
-      label: Date
-      hint: null
+      label: First Payment Date
+      hint: Date of the first charge under this authorization (YYYY-MM-DD).
       type: date
       options: []
       required: true
     - id: 7
       name: end_date
-      label: End Date
-      hint: null
+      label: Authorization End Date or Until Canceled
+      hint: Enter the last scheduled payment date, or leave notes if ongoing until canceled.
       type: date
       options: []
-      required: true
+      required: false
     - id: 8
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Choose the account that will be charged each period.
       type: select_one
       options:
       - Credit Card
       - Debit Card
-      - ACH
+      - ACH Bank Transfer
       required: true
     - id: 9
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Additional Notes or Restrictions
+      hint: Optional. Include limits, invoice references, or special instructions.
+      type: text
       options: []
       required: false
     - id: 10
       name: email
-      label: Email
-      hint: null
+      label: Billing Email Address
+      hint: Receipts and failure notices will be sent here.
       type: email
       options: []
       required: true
     - id: 11
       name: phone
-      label: Phone
-      hint: null
+      label: Billing Phone Number
+      hint: Mobile or day phone where billing issues can be confirmed.
       type: text
       options: []
       required: true
     - id: 12
       name: address
-      label: Address
-      hint: null
+      label: Street Address
+      hint: Billing address on file for the payment method.
       type: text
       options: []
       required: true
     - id: 13
       name: city
       label: City
-      hint: null
+      hint: City for the billing address.
       type: text
       options: []
       required: true
     - id: 14
       name: state
-      label: State
-      hint: null
+      label: State or Province
+      hint: State, province, or region for the billing address.
       type: text
       options: []
       required: true
     - id: 15
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP or Postal Code
+      hint: Postal code for the billing address.
       type: text
       options: []
       required: true
     - id: 16
       name: country
       label: Country
-      hint: null
+      hint: Country for the billing address.
       type: text
       options: []
       required: true
     - id: 17
       name: authorization_date
       label: Authorization Date
-      hint: null
+      hint: Date you are signing this authorization (YYYY-MM-DD).
       type: date
       options: []
       required: true
     - id: 18
       name: authorized_by
-      label: Authorized By
-      hint: null
+      label: Authorized Signer's Full Name
+      hint: Person authorizing the recurring charge. Must match the account holder or have authority.
       type: text
       options: []
       required: true
     - id: 19
       name: authorized_title
-      label: Authorized Title
-      hint: null
+      label: Signer's Title or Relationship to Account
+      hint: e.g., Self, Account Holder, Office Manager, Authorized Representative.
       type: text
       options: []
-      required: true
+      required: false
     - id: 20
       name: authorized_email
-      label: Authorized Email
-      hint: null
+      label: Authorized Signer's Email
+      hint: Email of the person signing, if different from billing email.
       type: email
       options: []
-      required: true
+      required: false
     - id: 21
       name: authorized_phone
-      label: Authorized Phone
-      hint: null
+      label: Authorized Signer's Phone
+      hint: Phone of the person signing, if different from billing phone.
       type: text
       options: []
-      required: true
+      required: false
     - id: 22
       name: authorized_signature
-      label: Authorized Signature
-      hint: null
+      label: Electronic Signature — Type Your Full Legal Name
+      hint: Typing your name acts as your signature authorizing future charges.
       type: text
       options: []
       required: true
     - id: 23
       name: payment_terms
-      label: Payment Terms
-      hint: null
+      label: Payment Terms Acknowledgment
+      hint: Type 'I agree' to confirm you have read the recurring billing terms.
       type: text
       options: []
       required: true
     - id: 24
       name: payment_terms_date
-      label: Payment Terms Date
-      hint: null
+      label: Terms Acceptance Date
+      hint: Date you accepted the payment terms (YYYY-MM-DD).
       type: date
       options: []
       required: true
     - id: 25
       name: submission_id
-      label: Submission ID
-      hint: null
+      label: Internal Reference ID (Staff Use)
+      hint: Leave blank unless staff assigns an existing authorization number.
       type: text
       options: []
-      required: true
+      required: false

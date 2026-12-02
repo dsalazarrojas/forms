@@ -1,89 +1,98 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: newsletter_satisfaction_survey
+    title: Newsletter Satisfaction Survey
     pages:
     - id: 1
-      name: newsletter_satisfaction_survey
+      name: name
       label: What is your name
-      hint: null
+      hint: Optional - helpful if you would like us to follow up on your feedback.
       type: text
       options: []
       required: false
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Optional - only if you want a reply about your feedback.
       type: email
       options: []
       required: false
     - id: 3
-      name: satisfaction_score
-      label: Satisfaction score out of 5
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: newsletter_rating
+      label: Overall Satisfaction
+      hint: How satisfied are you with the newsletter overall?
+      type: select_one
+      options:
+      - 1 - Very dissatisfied
+      - 2 - Dissatisfied
+      - 3 - Neutral
+      - 4 - Satisfied
+      - 5 - Very satisfied
+      required: true
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      name: content_relevance
+      label: Content Relevance
+      hint: How relevant is the newsletter's content to your interests?
+      type: select_one
+      options:
+      - Very relevant
+      - Somewhat relevant
+      - Not very relevant
+      - Not relevant at all
       required: false
     - id: 5
-      name: email_type
-      label: Email type
-      hint: null
+      name: frequency_preference
+      label: Preferred Frequency
+      hint: How often would you like to receive the newsletter?
       type: select_one
       options:
-      - email
-      - other
-      required: true
+      - More often
+      - About the same
+      - Less often
+      - Please remove me from the list
+      required: false
     - id: 6
-      name: comments
-      label: Comments
-      hint: null
+      name: topics_of_interest
+      label: Topics of Interest
+      hint: Select the topics you enjoy most in the newsletter.
+      type: select_multiple
+      options:
+      - Product updates
+      - Industry news
+      - Tips and how-tos
+      - Company announcements
+      - Events and webinars
+      - Other
+      required: false
+    - id: 7
+      name: favorite_thing
+      label: What You Like Most
+      hint: What is your favorite part of the newsletter so far?
       type: text
       options: []
       required: false
-    - id: 7
-      name: email_client
-      label: Email client
-      hint: null
-      type: select_one
-      options:
-      - mailchimp
-      - mailchimp transactional
-      - mailchimp marketing
-      - mailchimp360
-      - other
-      required: true
     - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: biggest_improvement
+      label: What We Could Improve
+      hint: What would make the newsletter more useful to you?
+      type: text
       options: []
       required: false
     - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: overall_comments
+      label: Additional Comments
+      hint: Anything else you would like to share about the newsletter.
       type: text
       options: []
       required: false

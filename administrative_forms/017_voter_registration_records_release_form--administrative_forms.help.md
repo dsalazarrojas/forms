@@ -1,46 +1,32 @@
-# voter_registration_records_release_form - Help Guide
+# Voter Registration Records Release Request - Help Guide
+
 ## Purpose
-The voter registration records release form is used to request the release of voter registration records from our office. This form is designed to collect information from individuals or organizations requesting access to these records.
+This form collects a request to obtain voter registration records from the elections office. It is used by members of the public, researchers, and organizations seeking records for lawful purposes. The form gathers requester identity, contact information, a description of the records sought, intended use, and an agreement to comply with use restrictions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select whether you are an individual or an organization.
-2. Fill in your name.
-3. Enter your address.
-4. Choose your zip code from the provided options.
-5. Enter your date of birth.
-6. Enter your email address.
-7. Enter your phone number.
-8. (Optional) Enter your fax number.
-9. (Optional) Add any additional comments about your request.
-10. Click the "submit" button to complete and submit your request.
+1. Select your requester type and enter your full name and, if applicable, organization name.
+2. Enter your mailing address, email, and optional phone number.
+3. Describe the records you are requesting and your intended use.
+4. Select your identity verification method and confirm the records use agreement, then submit.
 
 ## Field-by-Field Explanation
 
-* **Individual or Organization** (Individual or Organization, select_one, required):
-This field asks you to select whether you are an individual or an organization requesting access to the voter registration records. Select "Individual" if you are a citizen requesting access to your own records, or "Organization" if you are representing a group or business seeking records.
-* **Name** (name, text, required):
-This field asks you to enter your full name as it appears on your identification.
-* **Address** (address, text, required):
-This field asks you to enter your current address as it appears on your identification.
-* **Zip Code** (zip_code, select_multiple, required):
-This field asks you to select your zip code from the provided options. Make sure to choose the correct zip code that corresponds to your address.
-* **Date of Birth** (date_of_birth, date, required):
-This field asks you to enter your date of birth as it appears on your identification. Use the format MM/DD/YYYY.
-* **Email** (email, email, required):
-This field asks you to enter your email address where you can be contacted about your request.
-* **Phone** (phone, text, required):
-This field asks you to enter your phone number where you can be reached about your request.
-* **Fax** (fax, text, optional):
-This field is for entering your fax number if you have one.
-* **Comments** (comments, note, optional):
-This field is for adding any additional comments or context to your request.
-* **Submit** (submit, text, required):
-This field is for submitting your request after filling out all other fields.
+* **Requester Type** (requester_type, select_one, required): Individual or Organization.
+* **Requester Full Name** (requester_full_name, text, required): Your legal name as shown on identification.
+* **Organization Name** (organization_name, text, optional): Required only if you are requesting on behalf of an organization.
+* **Mailing Address** (mailing_address, text, required): Complete address for official correspondence.
+* **Email Address** (email, email, required): Primary contact for questions about the request.
+* **Phone Number** (phone, text, optional): Alternate contact if needed.
+* **Records Requested** (records_requested, text, required): Specific records sought — for example, voter list for a county and election date range. Be as precise as possible.
+* **Intended Use of Records** (intended_use, text, required): Brief lawful purpose, such as academic research or campaign outreach.
+* **Identity Verification Method** (id_verification, select_one, required): In person with photo ID, Notarized request, or Other government-approved method.
+* **Records Use Agreement** (agreement, select_one, required): Affirmation that you will use records only for lawful, permitted purposes.
 
 ## Tips
 
-* Make sure to fill out all required fields to ensure your request is processed correctly.
-* Be accurate when entering your information to avoid delays in processing your request.
-* If you are representing an organization, you may need to provide additional documentation to support your request.
+* Be specific about the scope of records to avoid delays — include jurisdiction, date range, and format if known.
+* Do not include sensitive identifiers such as driver's license numbers, full Social Security numbers, or copies of IDs in this form; identity is verified separately per office instructions.
+
+## Before publishing
+
+This form only collects a request; it does not grant access to records, guarantee eligibility, or replace the elections office's verification and approval process. Voter registration records are subject to federal and state law governing access, use, and redisclosure — consult your elections office and legal counsel to confirm which records may be released, what fees apply, and which uses are prohibited before publishing. Do not imply that submission equals approval, and do not collect sensitive ID numbers or payment details on this form. Restrict access to submissions, publish your records-use and retention notice, and ensure the agreement wording matches your jurisdiction's actual requirements.

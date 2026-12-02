@@ -1,47 +1,36 @@
-# New Job Application Form - Help Guide
+# New Job Application Form — Help Guide
+
 ## Purpose
-The New Job Application Form is a tool for internal use by the organization to collect and process job applications.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+Collect a complete, review-ready application for one open role without asking candidates to repeat the same information. Candidates use it to submit their contact details, employment preferences, work authorization status, and relevant experience in one place. Recruiters then have a consistent, comparable set of applications to screen for the interview and assessment stage.
 
-1. Fill out the Applicant Details section with your personal and contact information.
-2. Enter your work experience in reverse chronological order, starting from the most recent first.
-3. Provide information about your education background.
-4. Add any relevant skills or qualifications you have.
-5. Upload any relevant documents, such as your resume or references.
-6. Review and confirm the submission details.
-7. Finally, confirm your submission by clicking the "Submit Application" button.
+## What it collects
 
-## Field-by-Field Explanation
+The template contains 12 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
 
-* **Applicant Details**: Enter your name, email address, and phone number in this section.
-* **Contact Information**: Enter your contact information, including your email address and phone number.
-* **Work Experience**: Enter your previous work experience in reverse chronological order, starting from the most recent first.
-* **Education Background**: Enter all relevant education information.
-* **Skills Section**: Enter any relevant skills or qualifications you have.
-* **References**: Enter any relevant references or contacts.
-* **Submission**: Upload your resume and any other relevant documents.
-* **Confirm Submission**: Review and confirm the submission details.
-* **Confirm Email Address**: Confirm your email address.
-* **Confirm Phone Number**: Confirm your phone number.
-* **Confirm Submit**: Confirm the submission.
-* **Confirm Job Title**: Enter the title of the job you are applying for.
-* **Confirm Job Type**: Confirm the type of job you are applying for.
-* **Confirm Job Status**: Confirm the status of your job application.
-* **Confirm Job Location**: Enter the location where you will work.
-* **Confirm Job Description**: Enter a brief description of the job.
-* **Confirm Responsibilities**: Enter the responsibilities of the job.
-* **Confirm Required Skills**: Enter any required skills for the job.
-* **Confirm Required Qualifications**: Enter any required qualifications for the job.
-* **Confirm Certifications**: Enter any certifications you have.
-* **Confirm Languages**: Enter any languages you are proficient in.
-* **Confirm Holidays**: Confirm the holidays or days off you require.
-* **Confirm Shifts**: Confirm the shifts or schedule you are available for.
-* **Confirm Wages**: Confirm your expected wages.
-* **Confirm Notes**: Enter any notes or comments about your application.
-* **Confirm Confirmation**: Enter a confirmation message or note.
-* **Confirm Rejection**: Enter a rejection message or note.
-* **Confirm Confirmation Message**: Enter a confirmation message or note about your application status.
-* **Confirm Application Status**: Confirm the status of your application.
-* **Confirm Application Notes**: Enter any notes or comments about your application status.
+## When to use it
+
+Use this as the first structured step in hiring, then route qualified applicants into your interview and assessment process.
+
+## Field guide
+
+- **Full name** (`full_name`): Enter the name you use on professional documents. Type: `text`; required.
+- **Email address** (`email`): Use an address you check regularly for application updates. Type: `email`; required.
+- **Phone number** (`phone`): Include country and area code. Type: `text`; required.
+- **Position you are applying for** (`position`): Enter the exact role title shown in the job posting. Type: `text`; required.
+- **Preferred work location** (`preferred_location`): Enter a city, office, or remote preference. Type: `text`; optional.
+- **Employment preference** (`employment_preference`): Select every arrangement you would consider. Type: `select_multiple`; required. Choices: Full-time, Part-time, Contract, Internship.
+- **Work authorization** (`work_authorization`): Choose the statement that best describes your status for this role. Type: `select_one`; required. Choices: Authorized to work, Sponsorship required, Not currently authorized.
+- **Available start date** (`available_start_date`): Choose the earliest date you could reasonably begin. Type: `date`; required.
+- **Relevant experience** (`experience_summary`): Summarize the experience most relevant to this role, including outcomes or responsibilities. Type: `text`; required.
+- **Resume link** (`resume_link`): Paste a shareable link to your resume or CV. Type: `text`; required.
+- **Portfolio or profile link** (`portfolio_link`): Optional: add a portfolio, LinkedIn profile, GitHub profile, or work sample. Type: `text`; optional.
+- **Application confirmation** (`accuracy_confirmation`): Confirm that the information submitted is accurate to the best of your knowledge. Type: `select_one`; required. Choices: I confirm.
+
+## Before publishing
+
+- Replace the position and location prompts with fixed options when hiring for known openings.
+- Link your privacy notice and define how long applicant information is retained.
+- Do not request protected or sensitive information unless your local hiring process legally requires it.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

@@ -1,31 +1,37 @@
-# reimbursement_timing_adjustment_consent_form - Help Guide
+# Reimbursement Timing Adjustment Consent Form — Help Guide
+
 ## Purpose
-This form is used for employees to request a change in the timing of their reimbursement.
+
+This form documents an employee's informed consent to shift the payment date of an approved expense reimbursement. It is used by the employee requesting the change and by the manager or finance team that must record the new timing. The form captures who is affected, which reimbursement is involved, the original and requested dates, the amount, and the reason, along with signatures confirming agreement.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in your Employee Name in the first field.
-2. Enter your Department in the second field.
-3. Select the Date Of Change in the third field.
-4. Enter the Timing Adjustment Amount in the fourth field.
-5. Provide a clear Reason For Change in the fifth field.
-6. Enter the Start Date of the new timing in the sixth field.
-7. Enter the End Date of the new timing in the seventh field.
-8. Sign the Manager Signature field with your manager's signature.
-9. Sign the Employee Signature field with your own signature.
-10. Sign the Department Head Signature field with the department head's signature.
-11. Finally, select the Date in the eleventh field.
+1. Enter your full name, employee ID if you have one, and your department.
+2. Identify the reimbursement by its expense-report or claim number and enter the originally scheduled payment date.
+3. Select the new requested payment date, enter the amount affected, and explain the reason for the change.
+4. Type your full name as your consent signature and enter the consent date.
+5. Provide your manager's name for review and submit. The manager will add their signature to indicate approval.
 
 ## Field-by-Field Explanation
-- **Employee Name** (Employee Name, text, required): Enter your full name as it appears on your official documents.
-  - **Department** (Department, text, required): Enter your department as it appears in the company directory.
-  - **Date Of Change** (Date Of Change, date, required): Select the date you are requesting the timing change to be effective from.
-  - **Timing Adjustment Amount** (Timing Adjustment Amount, number, required): Enter the amount of the timing adjustment you are requesting.
-  - **Reason For Change** (Reason For Change, text, required): Explain the reason for the timing adjustment, e.g., "Change in project scope" or "Client request".
-  - **Start Date** (Start Date, date, required): Enter the new start date of the timing adjustment.
-  - **End Date** (End Date, date, required): Enter the new end date of the timing adjustment.
-  - **Manager Signature** (Manager Signature, text, required): Sign with your manager's signature.
-  - **Employee Signature** (Employee Signature, text, required): Sign with your own signature.
-  - **Department Head Signature** (Department Head Signature, text, required): Sign with the department head's signature.
-  - **Date** (Date, date, required): Select the date you sign this form.
+
+- **Employee Full Name** (`text`, required): Your legal name as it appears in payroll/HR records.
+- **Employee ID** (`text`, optional): Your payroll or employee number, helpful for matching the record in finance systems.
+- **Department** (`text`, required): Your department or cost center (e.g., Marketing, Operations).
+- **Reimbursement Reference or Expense Report Number** (`text`, required): The claim or report number this timing change applies to — e.g., ER-2024-1842.
+- **Original Scheduled Reimbursement Date** (`date`, required): The pay date that was previously communicated or scheduled.
+- **Requested Adjusted Payment Date** (`date`, required): The new date you are asking the reimbursement to be paid.
+- **Reimbursement Amount Affected** (`number`, required): The dollar amount whose payment date is moving. Enter numbers only, e.g., 1250.00.
+- **Reason for Timing Change** (`text`, required): A short explanation, such as a payroll-cycle correction, administrative delay, or employee-requested deferral.
+- **Employee Signature (Type Full Name)** (`text`, required): Type your full name to show you understand and consent to the new timing.
+- **Manager Name** (`text`, required): Name of the manager reviewing the request.
+- **Manager Signature (Type Full Name)** (`text`, optional): Manager types their name to record approval. Leave blank if the manager will sign in a separate system.
+- **Consent Date** (`date`, required): Date the consent is given.
+
+## Before publishing
+
+- **Consent, not payroll authorization.** This form records agreement to a date change; it does not itself authorize payment or alter tax withholding, benefits, or wage-payment obligations. Route the approved form to payroll/finance for processing under your normal controls and have finance confirm the adjusted pay date in writing.
+- **No compliance guarantee.** Do not present this template as satisfying labor law, tax, or accounting rules on reimbursement timing in any jurisdiction. Timeliness requirements for expense reimbursement vary by location and policy — have HR/finance and, if needed, legal counsel review before publishing.
+- **Currency and amount handling.** Clarify the currency and whether the amount is gross or net of any deductions. The number field accepts digits only; state in instructions how to handle decimals and rounding.
+- **Retention and access.** Completed consents contain personal and financial information. Limit access to HR, payroll, and the employee's management chain, state how long you retain signed consents, and store them in your system of record — not as an email attachment.
+- **Signature scope.** A typed name in this form is an internal consent signal, not a qualified electronic signature and not a substitute for a payroll authorization signature where one is required. If your organization requires a formal authorization for pay-date changes, collect it through your approved e-signature or payroll platform and note that requirement on the form.
+- **Customize identifiers before publishing.** Update the reimbursement-reference example to match your expense system's numbering format, and remove or clarify the Employee ID field if you do not use one.

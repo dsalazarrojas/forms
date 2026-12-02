@@ -1,227 +1,171 @@
 inputSchema:
   type: object
   properties:
-    title: software_development_process_audit_form
+    title: Software Development Process Audit
     pages:
     - id: 1
-      name: software_development_process_audit_form_page_1
-      label: Software Development Process Audit
-      hint: null
-      type: note
+      name: audit_date
+      label: Audit Date
+      hint: Select the date of this audit
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: software_development_process_audit_form_1
-      label: What is the overall project goal
-      hint: null
+      name: auditor_name
+      label: Auditor Name
+      hint: Enter the name of the person conducting the audit
       type: text
       options: []
       required: true
     - id: 3
-      name: software_development_process_audit_form_2
-      label: Is the software development process well-defined
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
+      name: project_name
+      label: Project Name
+      hint: Enter the project or product being audited
+      type: text
+      options: []
       required: true
     - id: 4
-      name: software_development_process_audit_form_3
-      label: Is the team organized in an agile way
-      hint: null
+      name: project_phase
+      label: Project Phase
+      hint: Select the current phase of the project
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Planning / Requirements
+      - Design
+      - Development / Implementation
+      - Testing / QA
+      - Deployment / Maintenance
       required: true
     - id: 5
-      name: software_development_process_audit_form_4
-      label: Are project meetings regular and efficient
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: overall_goal
+      label: Overall Project Goal
+      hint: Briefly describe the project's main objective
+      type: text
+      options: []
       required: true
     - id: 6
-      name: software_development_process_audit_form_5
-      label: Is the team lead experienced in software development
-      hint: null
+      name: process_definition
+      label: How Well Defined Is the Development Process?
+      hint: Rate the clarity and documentation of the process
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Well defined and documented
+      - Partially defined
+      - Poorly defined / ad hoc
       required: true
     - id: 7
-      name: software_development_process_audit_form_6
-      label: Is continuous integration and continuous delivery (CI/CD) applied
-      hint: null
-      type: select_one
+      name: agile_practice
+      label: Agile Practices in Use
+      hint: Select the agile practices currently applied
+      type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - Scrum
+      - Kanban
+      - Sprint planning and retrospectives
+      - Continuous integration / delivery (CI/CD)
+      - None / waterfall
+      required: false
     - id: 8
-      name: software_development_process_audit_form_7
-      label: Is the team following the best practices of software development
-      hint: null
+      name: meeting_effectiveness
+      label: Are Project Meetings Regular and Effective?
+      hint: Select the option that best describes project meetings
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes — regular and effective
+      - Somewhat — regular but could be more effective
+      - No — irregular or ineffective
       required: true
     - id: 9
-      name: software_development_process_audit_form_8
-      label: Is the team lead able to make decisions quickly
-      hint: null
+      name: cicd_applied
+      label: Is CI/CD Applied?
+      hint: Is continuous integration and delivery in use?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes — fully in use
+      - Partially in use
+      - No — not in use
       required: true
     - id: 10
-      name: software_development_process_audit_form_9
-      label: Is the team able to adapt to changes in the project scope
-      hint: null
+      name: best_practices_followed
+      label: Are Development Best Practices Followed?
+      hint: Select whether the team follows coding and review best practices
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes — consistently
+      - Partially
+      - No — rarely or not at all
       required: true
     - id: 11
-      name: software_development_process_audit_form_10
-      label: Is the team able to adapt to changes in the project timeline
-      hint: null
+      name: adaptability
+      label: Ability to Adapt to Scope and Timeline Changes
+      hint: Rate the team's adaptability to changes
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Adapts well
+      - Adapts with some difficulty
+      - Struggles to adapt
       required: true
     - id: 12
-      name: software_development_process_audit_form_11
-      label: Is the team able to adapt to changes in the project resources
-      hint: null
+      name: risk_management
+      label: How Well Are Risks and Issues Managed?
+      hint: Rate the team's risk and issue management
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Managed effectively
+      - Managed with gaps
+      - Not managed effectively
       required: true
     - id: 13
-      name: software_development_process_audit_form_12
-      label: Is the team able to manage risks and issues effectively
-      hint: null
+      name: continuous_improvement
+      label: Continuous Learning and Improvement Process
+      hint: Does the team have a process for learning and improvement?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes — formal process (retros, reviews, training)
+      - Informal / ad hoc
+      - No process in place
       required: true
     - id: 14
-      name: software_development_process_audit_form_13
-      label: Does the team have a process for continuous learning and improvement
-      hint: null
+      name: progress_tracking
+      label: Progress Tracking and Measurement
+      hint: How does the team track and measure progress?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Clear metrics and dashboards
+      - Informal tracking
+      - No consistent tracking
       required: true
     - id: 15
-      name: software_development_process_audit_form_14
-      label: Is the team able to measure and track progress
-      hint: null
+      name: communication_effectiveness
+      label: Internal and Stakeholder Communication
+      hint: Rate communication within the team and with stakeholders
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Effective and timely
+      - Adequate with occasional gaps
+      - Ineffective — frequent misalignment
       required: true
     - id: 16
-      name: software_development_process_audit_form_15
-      label: Is the team able to adapt to changes in the project requirements
-      hint: null
+      name: conflict_management
+      label: Conflict and Disagreement Management
+      hint: How well does the team handle conflicts?
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - Managed constructively
+      - Sometimes unresolved
+      - Poorly managed
+      required: false
     - id: 17
-      name: software_development_process_audit_form_16
-      label: Is the team able to manage conflicts and disagreements among team members
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: key_findings
+      label: Key Findings
+      hint: Summarize the main observations from this audit
+      type: text
+      options: []
       required: true
     - id: 18
-      name: software_development_process_audit_form_17
-      label: Software Development Process Audit Form 17
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 19
-      name: software_development_process_audit_form_18
-      label: Is the team able to communicate effectively
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 20
-      name: software_development_process_audit_form_19
-      label: Is the team able to manage the project risks and issues
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 21
-      name: software_development_process_audit_form_20
-      label: Software Development Process Audit Form 20
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 22
-      name: software_development_process_audit_form_21
-      label: Is the team able to follow industry best practices
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 23
-      name: software_development_process_audit_form_22
-      label: Is the team able to manage changes in the project scope
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 24
-      name: software_development_process_audit_form_23
-      label: Software Development Process Audit Form 23
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 25
-      name: software_development_process_audit_form_24
-      label: Does the team lead communicate effectively with stakeholders
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
+      name: recommendations
+      label: Recommendations
+      hint: List recommended improvements or next steps
+      type: text
+      options: []
+      required: false

@@ -1,21 +1,24 @@
 inputSchema:
   type: object
   properties:
-    title: sales_behavior_assessment
+    title: Sales Behavior Self-Assessment
     pages:
     - id: 1
       name: sales_team
-      label: sales_team
-      hint: null
+      label: Sales Team
+      hint: Select the option that best describes sales team.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Inside Sales
+      - Field Sales
+      - Account Management
+      - Business Development
+      - Customer Success
       required: false
     - id: 2
       name: sales_person
-      label: sales_person
-      hint: null
+      label: Are You in a Sales Role?
+      hint: Select the option that best describes are you in a sales role?.
       type: select_one
       options:
       - 'Yes'
@@ -23,64 +26,64 @@ inputSchema:
       required: false
     - id: 3
       name: communication_skills
-      label: communication_skills
-      hint: null
+      label: Communication Skills Rating
+      hint: Enter a number for communication skills rating.
       type: number
       options: []
       required: false
     - id: 4
       name: sales_process
-      label: sales_process
-      hint: null
+      label: Sales Process Description
+      hint: Enter your sales process description.
       type: text
       options: []
       required: false
     - id: 5
       name: sales_strategy
-      label: sales_strategy
-      hint: null
+      label: Sales Strategy Description
+      hint: Enter your sales strategy description.
       type: text
       options: []
       required: false
     - id: 6
       name: customer_interaction
-      label: customer_interaction
-      hint: null
+      label: Customer Interaction Style
+      hint: Enter your customer interaction style.
       type: text
       options: []
       required: false
     - id: 7
       name: negotiation_skills
-      label: negotiation_skills
-      hint: null
+      label: Negotiation Skills Rating
+      hint: Enter a number for negotiation skills rating.
       type: number
       options: []
       required: false
     - id: 8
       name: closing_skills
-      label: closing_skills
-      hint: null
+      label: Closing Skills Rating
+      hint: Enter a number for closing skills rating.
       type: number
       options: []
       required: false
     - id: 9
       name: presentation_skills
-      label: presentation_skills
-      hint: null
+      label: Presentation Skills Rating
+      hint: Enter a number for presentation skills rating.
       type: number
       options: []
       required: false
     - id: 10
       name: business_acumen
-      label: business_acumen
-      hint: null
+      label: Business Acumen Rating
+      hint: Enter a number for business acumen rating.
       type: number
       options: []
       required: false
     - id: 11
       name: business_acumen_2
-      label: business_acumen_2
-      hint: null
+      label: Strategic Business Acumen Rating
+      hint: Enter a number for strategic business acumen rating.
       type: number
       options: []
       required: false

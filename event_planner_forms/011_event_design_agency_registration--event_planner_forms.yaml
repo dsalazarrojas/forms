@@ -1,72 +1,102 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: event_design_agency_registration_form
+    title: Event Design Agency Registration Form
     pages:
     - id: 1
-      name: event_planner_info
-      label: Event Planner Info
-      hint: null
+      name: agency_name
+      label: Agency Name
+      hint: Enter the name of your event design or event planning agency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: agency_details
-      label: Agency Details
-      hint: null
+      name: contact_name
+      label: Primary Contact Name
+      hint: Enter the name of the person we should talk to about your registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: services_offered
-      label: Services Offered
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address where registration confirmation should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: portfolio
-      label: Portfolio
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where the primary contact can be reached.
       type: text
       options: []
       required: false
     - id: 5
-      name: agency_experience
-      label: Agency Experience
-      hint: null
+      name: website
+      label: Website Or Portfolio URL
+      hint: Paste the link to your agency's website or online portfolio.
       type: text
       options: []
       required: false
     - id: 6
-      name: team_info
-      label: Team Info
-      hint: null
+      name: city_location
+      label: City And Country
+      hint: Enter the city and country where your agency is based.
       type: text
       options: []
       required: false
     - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: services_offered
+      label: Services Offered
+      hint: Select every service your agency provides.
+      type: select_multiple
+      options:
+      - Wedding Design
+      - Corporate Events
+      - Product Launches
+      - Private Parties
+      - Venue Styling
+      - Full Event Planning
+      - Other
+      required: true
     - id: 8
-      name: submit
-      label: Submit
-      hint: null
+      name: event_types
+      label: Preferred Event Types
+      hint: Select the kinds of events your agency specializes in.
+      type: select_multiple
+      options:
+      - Weddings
+      - Corporate Gatherings
+      - Galas and Fundraisers
+      - Conferences
+      - Private Celebrations
+      required: false
+    - id: 9
+      name: years_in_business
+      label: Years In Business
+      hint: Select how long your agency has been operating.
+      type: select_one
+      options:
+      - Less Than 1 Year
+      - 1 to 3 Years
+      - 4 to 10 Years
+      - More Than 10 Years
+      required: false
+    - id: 10
+      name: team_size
+      label: Team Size
+      hint: Select roughly how many people work at your agency.
+      type: select_one
+      options:
+      - Just Me
+      - 2 to 5 People
+      - 6 to 15 People
+      - More Than 15 People
+      required: false
+    - id: 11
+      name: additional_details
+      label: Additional Details
+      hint: Add anything else you want us to know about your agency or past projects.
       type: text
       options: []
       required: false

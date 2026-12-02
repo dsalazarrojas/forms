@@ -1,27 +1,34 @@
-# lease_agreement_consent_form - Help Guide
+# Lease Agreement Consent - Help Guide
+
 ## Purpose
-This form is used to obtain tenant consent for a lease agreement. It captures the tenant's contact information, address, and signatures, providing a record of their agreement and key details.
+
+This form records a tenant's formal consent to the terms of a specific lease agreement, together with the property, dates, and parties that consent covers. It is completed jointly by the tenant and the landlord or authorized property manager at lease signing so there is a dated record of who agreed to what. It captures identity and contact details for both parties, the lease term, an explicit acknowledgment of the lease document itself, and typed signatures from each side.
 
 ## How To Complete This Form
-1. Ensure you have all necessary documents and information ready before filling out the form.
-2. Fill out the form carefully, providing accurate and complete information in each field.
-3. Review each field for completeness and accuracy before submitting the form.
+
+1. Enter the tenant's full name, contact details, and current mailing address.
+2. Enter the landlord or property manager name and the full address of the rental property.
+3. Fill in the lease start and end dates exactly as they appear in the written agreement.
+4. Select the acknowledgment that matches the tenant's situation — only consent once the full lease has actually been read.
+5. Both parties type their names as signatures and enter the date signed.
 
 ## Field-by-Field Explanation
-* **Tenant Name** (`tenant_name`, text, required): Enter your full name as it appears on your identification.
-* **Contact Number** (`contact_number`, text, optional): Provide your contact number where you can be reached for communication.
-* **Email** (`email`, email, optional): Enter your email address for communication.
-* **Address** (`address`, text, required): Enter your current address.
-* **Landlord Name** (`landlord_name`, text, required): Enter the name of the landlord or property manager.
-* **Property Address** (`property_address`, text, required): Enter the address of the property you are leasing.
-* **Lease Start Date** (`lease_start_date`, date, optional): Enter the start date of the lease, if applicable.
-* **Lease End Date** (`lease_end_date`, date, optional): Enter the end date of the lease, if applicable.
-* **Tenant Signature** (`tenant_signature`, time, required): Sign the form to indicate your agreement.
-* **Landlord Signature** (`landlord_signature`, time, required): Sign the form to confirm your agreement with the tenant.
-* **Date Signed** (`date_signed`, date, optional): Date and time of when you signed the form.
-* **Notes** (`notes`, note, optional): Add any additional notes or comments about the agreement.
 
-## Tips
-* Ensure you review each field carefully before submitting the form.
-* Keep the form accurate and up-to-date to avoid confusion or disputes.
-* Store the form in a secure location to maintain confidentiality of the agreement.
+*   **Tenant Full Name**: Your name exactly as written in the lease, so this record matches the agreement.
+*   **Contact Number**: Optional number used only if we have questions about this consent record.
+*   **Email Address**: Where a copy of the completed record is sent.
+*   **Tenant Current Address**: Your current mailing address, which may differ from the rental unit.
+*   **Landlord Or Property Manager Name**: The party legally named as landlord in the agreement.
+*   **Property Address**: The street address of the unit the lease covers — one record per property.
+*   **Lease Start Date / Lease End Date**: The first and last day of the lease term as written; these anchor the consent to the correct term.
+*   **Lease Terms Acknowledgment**: Confirms whether you have read and consent to the full lease, need clarification first, or have not received it yet — never select consent if the document is incomplete.
+*   **Tenant Signature / Landlord Signature**: Typing your full legal name acts as your electronic signature on this record.
+*   **Date Signed**: The date both parties completed the form.
+*   **Questions Or Notes**: Clarifications requested, agreed amendments, or follow-up items.
+
+## Before publishing
+
+*   This form is a consent record, not the lease itself — always attach or link the complete written lease agreement, since the consent is meaningless without the document it refers to.
+*   Have counsel review it against your state or local landlord-tenant law; some jurisdictions require specific disclosures, wording, or wet-ink signatures for e-signatures to be valid.
+*   Do not collect Social Security numbers, bank details, or income documents through this form; run screening through your secure application process instead.
+*   Decide where signed records are stored and how long they are retained before publishing, and give tenants a copy at signing.

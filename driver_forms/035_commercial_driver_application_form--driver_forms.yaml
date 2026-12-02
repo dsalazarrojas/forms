@@ -41,7 +41,7 @@ inputSchema:
     - id: 6
       name: section_header_license_info
       label: -- License Information --
-      hint: null
+      hint: Your commercial driver's license and medical certification details
       type: note
       options: []
       required: false
@@ -103,7 +103,7 @@ inputSchema:
     - id: 13
       name: section_header_experience
       label: -- Driving Experience --
-      hint: null
+      hint: Your past commercial driving history
       type: note
       options: []
       required: false
@@ -156,7 +156,7 @@ inputSchema:
     - id: 18
       name: section_header_safety_record
       label: -- Safety Record --
-      hint: null
+      hint: Accidents, violations, and licensing history we need to review
       type: note
       options: []
       required: false
@@ -177,25 +177,25 @@ inputSchema:
     - id: 21
       name: dui_conviction
       label: DUI Conviction
-      hint: Any DUI in past 10 years
+      hint: Have you been convicted of a DUI in the past 10 years
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: license_suspension
       label: License Suspension
-      hint: Any suspensions or revocations
+      hint: Have you had a license suspension or revocation in the past 10 years
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: section_header_availability
       label: -- Availability --
-      hint: null
+      hint: Route, home time, and start date preferences
       type: note
       options: []
       required: false
@@ -233,34 +233,34 @@ inputSchema:
     - id: 27
       name: section_header_qualifications
       label: -- Qualifications --
-      hint: null
+      hint: Endorsements and security credentials you currently hold
       type: note
       options: []
       required: false
     - id: 28
       name: hazmat_certification
       label: HazMat Certification
-      hint: Do you have HazMat endorsement
+      hint: Do you currently hold a Hazardous Materials endorsement
       type: select_one
       options:
-      - Yes Current
-      - 'False'
+      - Yes, Currently Held
+      - 'No'
       - Willing to Obtain
       required: false
     - id: 29
       name: twic_card
       label: TWIC Card
-      hint: Transportation Worker ID
+      hint: Do you hold a Transportation Worker Identification Credential
       type: select_one
       options:
-      - Yes Current
-      - 'False'
-      - Not Required
+      - Yes, Currently Held
+      - 'No'
+      - Not Required for the Position
       required: false
     - id: 30
       name: section_header_references
       label: -- References --
-      hint: null
+      hint: A professional reference who can confirm your driving career
       type: note
       options: []
       required: false
@@ -288,7 +288,7 @@ inputSchema:
     - id: 34
       name: section_header_additional
       label: -- Additional Information --
-      hint: null
+      hint: Anything else you want us to consider
       type: note
       options: []
       required: false

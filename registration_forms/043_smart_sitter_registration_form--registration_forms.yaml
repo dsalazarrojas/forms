@@ -1,191 +1,158 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Smart Sitter Registration Form
     pages:
     - id: 1
-      name: client_information_form
-      label: Client Information Form
-      hint: null
+      name: client_full_name
+      label: Your Full Name
+      hint: Enter your name as the parent or guardian booking the care.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: emergency_contact_form
-      label: Emergency Contact Form
-      hint: null
-      type: text
+      name: client_email
+      label: Your Email Address
+      hint: Enter an email for booking confirmations and updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: service_details_form
-      label: Service Details
-      hint: null
+      name: client_phone
+      label: Your Phone Number
+      hint: Enter a phone number where you can be reached during the booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_method_form
-      label: Payment Method
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone the sitter should contact in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: service_agreement_form
-      label: Service Agreement
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter a phone number that works during the scheduled care time.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: client_service_agreement_form
-      label: Client Service Agreement
-      hint: null
+      name: emergency_contact_relation
+      label: Relationship to You
+      hint: For example, spouse, grandparent, or neighbor.
       type: text
       options: []
       required: false
     - id: 7
-      name: client_payment_method_form
-      label: Client Payment Method
-      hint: null
+      name: child_name
+      label: Child's Name
+      hint: Enter the first name of each child the sitter will care for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: emergency_contact_form
-      label: Emergency Contact
-      hint: null
-      type: text
+      name: child_age
+      label: Child's Age
+      hint: Enter the child's age in years, or in months for babies.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: client_preferences_form
-      label: Client Preferences
-      hint: null
+      name: child_medical_needs
+      label: Allergies or Medical Needs
+      hint: List any allergies, medications, or conditions the sitter must know about.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: service_preferences_form
-      label: Service Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: service_type
+      label: Type of Service
+      hint: Choose the kind of care you are booking.
+      type: select_one
+      options:
+      - One-time booking
+      - Regular weekly care
+      - Evening babysitting
+      - Overnight care
+      - Special event
+      required: true
     - id: 11
-      name: additional_services_form
-      label: Additional Services
-      hint: null
-      type: text
+      name: service_date
+      label: First Service Date
+      hint: Select the date the care should start.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: services_form
-      label: Services
-      hint: null
-      type: text
+      name: start_time
+      label: Start Time
+      hint: Select the time care should begin.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 13
-      name: client_notes_form
-      label: Client Notes
-      hint: null
-      type: text
+      name: end_time
+      label: End Time
+      hint: Optional — select the expected end time if you know it.
+      type: time
       options: []
       required: false
     - id: 14
-      name: service_notes_form
-      label: Service Notes
-      hint: null
+      name: service_location
+      label: Service Location
+      hint: Enter the full address where the care will take place.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: payment_notes_form
-      label: Payment Notes
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Share routines, bedtime, meals, or anything the sitter should know.
       type: text
       options: []
       required: false
     - id: 16
-      name: client_preferences_form
-      label: Client Preferences 2
-      hint: null
+      name: pets_in_home
+      label: Pets in the Home
+      hint: Optional — mention any pets the sitter should be aware of.
       type: text
       options: []
       required: false
     - id: 17
-      name: service_preferences_form
-      label: Service Preferences 2
-      hint: null
-      type: text
-      options: []
+      name: payment_method
+      label: Preferred Payment Method
+      hint: Choose how you prefer to pay, or skip if not decided yet.
+      type: select_one
+      options:
+      - Cash
+      - Bank transfer
+      - Payment app
+      - Other
       required: false
     - id: 18
-      name: emergency_contact_form
-      label: Emergency Contact 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agreement_accepted
+      label: I agree to the sitter's service terms
+      hint: Confirm that you have read and accept the sitter's rates, schedule, and cancellation terms.
+      type: select_one
+      options:
+      - 'Yes, I agree'
+      - 'No, I have questions'
+      required: true
     - id: 19
-      name: additional_services_form
-      label: Additional Services 2
-      hint: null
-      type: text
-      options: []
+      name: update_photos_consent
+      label: May the sitter share photos or updates during care?
+      hint: Choose whether the sitter may send you photos of activities during care.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 20
-      name: services_form
-      label: Services 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: client_notes_form
-      label: Client Notes 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: service_notes_form
-      label: Service Notes 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: payment_notes_form
-      label: Payment Notes 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: client_notes_form
-      label: Client Notes 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: client_preferences_form
-      label: Client Preferences 3
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the sitter should know before the booking.
       type: text
       options: []
       required: false

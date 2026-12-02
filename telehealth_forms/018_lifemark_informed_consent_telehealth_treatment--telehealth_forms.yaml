@@ -1,191 +1,105 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: Lifemark Informed Consent Telehealth Treatment
+    title: Lifemark Informed Consent for Telehealth Treatment
     pages:
     - id: 1
-      name: telehealth_form
-      label: telehealth_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: patient_informed_consent
-      label: patient_informed_consent
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: emergency_contacts
-      label: emergency_contacts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: mental_health_providers
-      label: mental_health_providers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: mental_health_provider_info
-      label: mental_health_provider_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: patient_privacy_rights
-      label: patient_privacy_rights
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: electronic_signature
-      label: electronic_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: patient_signature
-      label: patient_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Patient Full Name
+      hint: As it appears on your health record
       type: text
       options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 2
       name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: text
+      label: Date of Birth
+      hint: Used to verify your identity
+      type: date
       options: []
-      required: false
-    - id: 13
-      name: date_of_service
-      label: date_of_service
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: date_of_last_visit
-      label: date_of_last_visit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: time_of_last_visit
-      label: time_of_last_visit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: patient_gender
-      label: patient_gender
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: patient_age
-      label: patient_age
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
+      required: true
+    - id: 3
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Phone Number
+      hint: Best number for telehealth session contact
       type: text
       options: []
-      required: false
-    - id: 19
+      required: true
+    - id: 4
       name: contact_email
-      label: contact_email
-      hint: null
-      type: text
+      label: Email Address
+      hint: Where session links and forms will be sent
+      type: email
       options: []
-      required: false
-    - id: 20
+      required: true
+    - id: 5
       name: emergency_contact_name
-      label: emergency_contact_name
-      hint: null
+      label: Emergency Contact Name
+      hint: Person to contact in case of urgent concern during a session
       type: text
       options: []
-      required: false
-    - id: 21
+      required: true
+    - id: 6
       name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
+      label: Emergency Contact Phone
+      hint: Direct number for your emergency contact
       type: text
       options: []
-      required: false
-    - id: 22
+      required: true
+    - id: 7
       name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
+      label: Relationship to Emergency Contact
+      hint: E.g., spouse, parent, friend
       type: text
       options: []
-      required: false
-    - id: 23
-      name: mental_health_provider
-      label: mental_health_provider
-      hint: null
+      required: true
+    - id: 8
+      name: telehealth_understanding
+      label: Understanding of Telehealth
+      hint: Please confirm each statement to proceed
+      type: select_multiple
+      options:
+      - I understand telehealth involves remote care via video or phone and has benefits and limitations
+      - I understand technical issues may interrupt sessions and a backup plan will be discussed
+      - I understand I should be in a private location and not record sessions without permission
+      - I understand the same fees and cancellation policies apply as for in-person care
+      required: true
+    - id: 9
+      name: privacy_acknowledgement
+      label: Privacy and Confidentiality Acknowledgement
+      hint: How information is protected and its limits
+      type: select_multiple
+      options:
+      - I understand my information is kept confidential as required by applicable privacy laws
+      - I understand telehealth uses encrypted technology but no system is 100% secure
+      - I understand confidentiality may be limited if there is risk of harm, as required or permitted by law
+      required: true
+    - id: 10
+      name: consent_to_telehealth
+      label: Consent to Telehealth Treatment
+      hint: Your voluntary consent to receive care via telehealth
+      type: select_one
+      options:
+      - Yes, I consent to telehealth treatment and understand I may withdraw consent at any time
+      - No, I do not consent and wish to discuss in-person options
+      required: true
+    - id: 11
+      name: patient_signature
+      label: Patient or Substitute Decision-Maker Signature
+      hint: Type your full legal name as your signature
       type: text
       options: []
-      required: false
-    - id: 24
-      name: mental_health_provider_info
-      label: mental_health_provider_info
-      hint: null
-      type: text
+      required: true
+    - id: 12
+      name: signature_date
+      label: Date of Signature
+      hint: Today's date
+      type: date
       options: []
-      required: false
-    - id: 25
-      name: patient_privacy_rights_info
-      label: patient_privacy_rights_info
-      hint: null
+      required: true
+    - id: 13
+      name: witness_name
+      label: Witness or Clinician Name (If Applicable)
+      hint: Staff member present when consent was given
       type: text
       options: []
       required: false

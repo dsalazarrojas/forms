@@ -1,50 +1,38 @@
 # Retail Renewable Energy Adoption Application - Help Guide
+
 ## Purpose
-The Retail Renewable Energy Adoption Application form is designed to collect information from retail businesses interested in adopting renewable energy solutions.
+
+Retail business owners and managers use this application to register interest in adopting renewable energy, such as solar or efficiency upgrades, for their location. It collects the contact person's details, the business's name and location, the type and nature of the business, and the reasons the business is interested. The program team uses this information to assess fit and follow up with tailored guidance.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1.  Fill in your contact details, including your name, email, phone number, and email.
-2.  Provide your business details, such as business name, address, and type.
-3.  Specify your motivations for adopting renewable energy, which can be multiple select options such as Energy Efficiency, Cost Savings, Sustainability, Government Incentives, Community Expectations, and Other (please specify).
-4.  Enter your website, fax number, and business nature.
-5.  Provide more detailed business information, including number of employees, business owners, and business type.
+1. Enter your **First Name**, **Last Name**, **Email**, and an optional **Phone**.
+2. Add your **Role** in the business, if applicable.
+3. Provide the **Business Name**, **Business Address**, **City**, **State**, and **Zip Code**.
+4. Select the **Business Type**, describe the **Business Nature**, and note the **Number of Employees** if relevant.
+5. Add your **Business Website**, if you have one.
+6. Select your **Motivations** for pursuing renewable energy.
+7. Add anything else in **Additional Information**, then submit.
 
 ## Field-by-Field Explanation
 
-*   **Business Type** (`business_type`, select_one, required): Select the type of business you represent, which is a crucial field as it will help in providing tailored support and resources to aid in your transition to renewable energy.
-*   **Contact Details** (`contact_details`, text, not required): Enter your name, email, and phone number to get in touch with you.
-*   **Motivations** (`motivations`, select_multiple, not required): Specify your motivations for adopting renewable energy, which can be multiple select options such as Energy Efficiency, Cost Savings, Sustainability, Government Incentives, Community Expectations, and Other (please specify).
-*   **Contact Email** (`contact_email`, email, not required): Enter your email address to get in touch with you.
-*   **Phone** (`phone`, text, not required): Enter your phone number to get in touch with you.
-*   **Business Name** (`business_name`, text, not required): Enter your business name.
-*   **Business Address** (`business_address`, text, not required): Enter your business address.
-*   **Zip** (`business_zip`, text, not required): Enter your zip code.
-*   **City** (`business_city`, text, not required): Enter your city.
-*   **State** (`business_state`, text, not required): Enter your state.
-*   **Contact First Name** (`contact_first_name`, text, not required): Enter your first name.
-*   **Contact Last Name** (`contact_last_name`, text, not required): Enter your last name.
-*   **Role** (`role`, text, not required): Enter your role in the business.
-*   **Department** (`department`, text, not required): Enter your department in the business.
-*   **Title** (`title`, text, not required): Enter your title in the business.
-*   **Phone Ext.** (`phone_extension`, text, not required): Enter your phone extension.
-*   **Area Code** (`phone_area`, text, not required): Enter your area code.
-*   **Contact Phone** (`contact_phone`, text, not required): Enter your phone number to get in touch with you.
-*   **Fax** (`contact_fax`, text, not required): Enter your fax number.
-*   **Contact Website** (`contact_website`, text, not required): Enter your business website.
-*   **Contact Email** (`contact_email`, email, not required): Enter your email address to get in touch with you.
-*   **Business Nature** (`business_nature`, text, not required): Enter your business nature.
-*   **Employees** (`business_employees`, text, not required): Enter the number of employees in your business.
-*   **Owners** (`business_owners`, text, not required): Enter the number of owners in your business.
-*   **Business Type** (`business_type`, select_one, required): Select the type of business you represent, which is a crucial field as it will help in providing tailored support and resources to aid in your transition to renewable energy.
+* **First Name** (Required): Your first name.
+* **Last Name** (Required): Your last name.
+* **Email** (Required): Your email address for follow-up.
+* **Phone** (Optional): A phone number where you can be reached.
+* **Your Role** (Optional): Your role within the business, such as owner or manager.
+* **Business Name** (Required): The name of the retail business.
+* **Business Address** (Optional): The street address of the business.
+* **City** (Optional): The city where the business is located.
+* **State** (Optional): The state or province where the business is located.
+* **Zip Code** (Optional): The postal code of the business location.
+* **Business Type** (Required): The type of business you operate, such as retail or restaurant.
+* **Business Nature** (Optional): A short description of what the business does.
+* **Number of Employees** (Optional): Approximate employee count, if relevant.
+* **Business Website** (Optional): Your business website, if you have one.
+* **Motivations** (Required): Select all reasons your business is interested in renewable energy.
+* **Additional Information** (Optional): Anything else that will help us understand your needs.
 
-## Tips
+## Before Publishing
 
-*   Please ensure that all required fields are filled in before submitting the form.
-*   If you have any issues or concerns while filling out the form, please do not hesitate to contact us.
-*   The information collected through this form will be used to provide you with tailored support and resources to aid in your transition to renewable energy.
-*   Please note that the business type is a required field and must be selected from the given options.
-*   The other fields are optional and can be filled in as per your business's needs and preferences.
-
-Note: The provided YAML has several duplicate fields and typos. For example, `contact_details` and `contact_email` are both email fields. `contact_phone` and `phone` are also duplicate fields. It is essential to correct these before publishing the help guide.
+Confirm whether this application implies a commitment or is only an expression of interest, and state that up front so applicants know what happens next. Verify that any incentives or savings claims you make match what your program actually offers, and don't guarantee specific energy savings or returns. Assign a staff member to review and respond to submissions, and clarify any eligibility criteria such as business type or location before you collect applicants.

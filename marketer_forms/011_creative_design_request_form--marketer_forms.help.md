@@ -1,47 +1,40 @@
 # Creative Design Request Form - Help Guide
+
 ## Purpose
-The Creative Design Request Form is designed to collect information and preferences from the user for a creative design request. This includes general information such as form title and description, categorization, assigned tool, and output file.
+This form lets marketers and other requesters submit a design request to a creative or design team in a structured way. The requester describes the project, the type of design asset needed, and any deadlines, brand requirements, or references. The design team uses the responses to scope the work, assign it, and plan delivery.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the form title and description to provide a brief overview of the project.
-2. Select the category for the project from the options provided.
-3. Choose the assigned tool from the available options.
-4. Specify the output file for the project.
-5. Select the custom options that apply to the project.
-6. Decide how the project should be shared with or via other users.
-7. Fill in the synced with count, synced via count, synced at, and synced via fields with the relevant information.
-8. Finally, fill in the custom fields with any additional information required.
+1. Start with your name, email, and the project name so the design team can track and contact you about the request.
+2. Choose the type of design needed and write a clear description of the project.
+3. Include anything that affects how the work is done: brand guidelines, target audience, references, and technical specifications.
+4. Enter the delivery deadline you need. The team will confirm whether it is feasible, so a realistic date helps everyone.
+5. Submit the request. The design team will follow up on your email about scope and timing.
 
 ## Field-by-Field Explanation
-* **Form title** (1, text, required): Enter a brief title for the project.
-* **Description** (2, text, required): Provide a detailed description of the project.
-* **Category** (3, select_one, required): Select the category for the project from the options provided (Marketer Forms, Designer Forms, Manager Forms).
-* **Assigned Tool** (4, select_one, required): Choose the tool assigned to the project from the options provided (chatjimmy, tool1, tool2).
-* **Output File** (5, text, required): Specify the output file for the project.
-* **Custom Options** (6, select_multiple, required): Select the custom options that apply to the project.
-* **Embedded Code** (7, text, required): Enter any embedded code required for the project.
-* **Shared with** (8, select_multiple, required): Decide how the project should be shared with other users (Yes, No).
-* **Shared via** (9, select_multiple, required): Decide how the project should be shared via other users (Yes, No).
-* **Shared with count** (10, text, required): Enter the number of users shared with.
-* **Shared via count** (11, text, required): Enter the number of users shared via.
-* **Synced with count** (12, text, required): Enter the number of users synced with.
-* **Synced via count** (13, text, required): Enter the number of users synced via.
-* **Synced at** (14, date, required): Enter the date the project was synced with.
-* **Synced via** (15, select_one, required): Choose the synced via option (Google Drive, Dropbox, Box).
-* **Custom field 16** (16, text, required): Enter any additional information required for the project.
-* **Custom field 17** (17, text, required): Enter any additional information required for the project.
-* **Custom field 18** (18, text, required): Enter any additional information required for the project.
-* **Custom field 19** (19, text, required): Enter any additional information required for the project.
-* **Custom field 20** (20, text, required): Enter any additional information required for the project.
-* **Custom field 21** (21, text, required): Enter any additional information required for the project.
-* **Custom field 22** (22, text, required): Enter any additional information required for the project.
-* **Custom field 23** (23, text, required): Enter any additional information required for the project.
-* **Custom field 24** (24, text, required): Enter any additional information required for the project.
-* **Custom field 25** (25, text, required): Enter any additional information required for the project.
+- **Your Name**: The requester's full name.
+- **Your Email**: The requester's work email, used for updates and follow-up.
+- **Department Or Team**: The team requesting the design, for reporting and prioritization.
+- **Project Name**: A short, descriptive name used to track the request.
+- **Type Of Design Needed**: The category of asset - logo or branding, social media graphic, print material, web or banner ad, presentation or template, packaging, or other.
+- **Project Description**: What is needed, where it will be used, and what it should communicate.
+- **Target Audience**: Who the design should reach. Optional if not yet decided.
+- **Brand Guidelines Available**: Whether brand guidelines exist for this project.
+- **Brand Guidelines Or Assets Link**: A link to guidelines, logos, or approved assets, if available.
+- **Required Delivery Date**: When the finished design is needed.
+- **Priority Level**: How urgent the request is (low, normal, high, urgent).
+- **Budget Or Purchase Order Number**: A budget code or PO number, if your team uses one for design work.
+- **Reference Examples Or Inspiration**: Examples of designs you like, described or linked.
+- **File Formats Or Specifications**: Required sizes, formats, or technical specs, if specified.
+- **Additional Notes Or Requirements**: Any other details, constraints, or context.
+
+## Before Publishing
+Before sharing this form with your team:
+- **Agree on where requests go.** Decide who receives submissions, how they are triaged, and what the team does if a deadline is not feasible. Publish those expectations so requesters know what happens next.
+- **Match the design types to your actual services.** Edit the "Type Of Design Needed" options to reflect what your team really produces; remove categories you do not handle.
+- **Set expectations about scope.** Add your standard disclaimer that the form is a request, not a guarantee, and that the team will confirm scope, feasibility, and timelines before work begins.
+- **Decide what is confidential.** If requesters often attach unreleased campaign or product details, state how access is handled and who can see submissions.
 
 ## Tips
-* Please ensure that all required fields are completed before submitting the form.
-* If you're unsure about any field, please consult with the project lead or the form creator.
-* Double-check that all information is accurate and up-to-date before submitting the form.
+- Write the project description for someone who is seeing the request for the first time.
+- A realistic deadline and an honest priority level get better results than marking everything urgent.
+- Provide brand assets and references up front to avoid back-and-forth later.

@@ -5,8 +5,8 @@ inputSchema:
     pages:
     - id: 1
       name: company_information_section
-      label: -- Company Information --
-      hint: null
+      label: Company Information
+      hint: Complete this section with your company's basic details
       type: note
       options: []
       required: false
@@ -20,7 +20,7 @@ inputSchema:
     - id: 3
       name: company_type
       label: Type of Carrier Company
-      hint: null
+      hint: The kind of carrier operation you run
       type: select_one
       options:
       - Trucking Company
@@ -33,8 +33,8 @@ inputSchema:
     - id: 4
       name: company_established_date
       label: Year Company Established
-      hint: null
-      type: text
+      hint: The year the company was founded
+      type: number
       options: []
       required: true
     - id: 5
@@ -47,63 +47,63 @@ inputSchema:
     - id: 6
       name: company_city_state
       label: City and State
-      hint: null
+      hint: The city and state of your headquarters
       type: text
       options: []
       required: true
     - id: 7
       name: contact_information_section
-      label: -- Contact Information --
-      hint: null
+      label: Contact Information
+      hint: Who we should contact about loads and quotes
       type: note
       options: []
       required: false
     - id: 8
       name: primary_contact_name
       label: Primary Contact Name
-      hint: null
+      hint: Full name of your main contact
       type: text
       options: []
       required: true
     - id: 9
       name: primary_contact_title
       label: Contact Title
-      hint: null
+      hint: Their job title or role
       type: text
       options: []
       required: true
     - id: 10
       name: primary_contact_phone
       label: Primary Phone Number
-      hint: null
+      hint: A direct phone number
       type: text
       options: []
       required: true
     - id: 11
       name: primary_contact_email
       label: Primary Email Address
-      hint: null
+      hint: An email address we can reach you at
       type: email
       options: []
       required: true
     - id: 12
       name: secondary_contact_name
       label: Secondary Contact Name
-      hint: Optional
+      hint: Name of a second contact, if any
       type: text
       options: []
       required: false
     - id: 13
       name: secondary_contact_phone
       label: Secondary Contact Phone
-      hint: Optional
+      hint: Phone number for the second contact, if any
       type: text
       options: []
       required: false
     - id: 14
       name: operations_section
-      label: -- Operations Details --
-      hint: null
+      label: Operations Details
+      hint: Tell us about your fleet and what you haul
       type: note
       options: []
       required: false
@@ -125,7 +125,7 @@ inputSchema:
     - id: 16
       name: fleet_size
       label: Number of Vehicles in Fleet
-      hint: null
+      hint: Total number of vehicles in your fleet
       type: number
       options: []
       required: true
@@ -154,35 +154,35 @@ inputSchema:
     - id: 19
       name: operating_authority
       label: Federal Operating Authority Number
-      hint: If applicable
+      hint: Your federal operating authority number, if you have one
       type: text
       options: []
       required: false
     - id: 20
       name: certifications_section
-      label: -- Certifications and Insurance --
-      hint: null
+      label: Certifications and Insurance
+      hint: Share your registration and insurance details
       type: note
       options: []
       required: false
     - id: 21
       name: dot_number
       label: Department of Transportation (DOT) Number
-      hint: null
+      hint: Your USDOT number as listed by the FMCSA
       type: text
       options: []
       required: true
     - id: 22
       name: mc_number
       label: Motor Carrier (MC) Number
-      hint: If applicable
+      hint: Your motor carrier number, if you have one
       type: text
       options: []
       required: false
     - id: 23
       name: insurance_coverage
       label: General Liability Insurance Limit
-      hint: null
+      hint: Your general liability coverage limit
       type: select_one
       options:
       - $500,000
@@ -194,7 +194,7 @@ inputSchema:
     - id: 24
       name: hazmat_certified
       label: HazMat Certified?
-      hint: null
+      hint: Whether you are certified to haul hazardous materials
       type: select_one
       options:
       - 'Yes'
@@ -203,7 +203,7 @@ inputSchema:
     - id: 25
       name: additional_information
       label: Additional Information or Special Capabilities
-      hint: null
+      hint: Anything else a recruiter should know about your operation
       type: text
       options: []
       required: false

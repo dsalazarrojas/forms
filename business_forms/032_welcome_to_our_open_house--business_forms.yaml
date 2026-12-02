@@ -1,81 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: welcome_to_our_open_house
+    title: Open House Visitor Contact Form
     pages:
     - id: 1
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
+      name: contact_header
+      label: -- Your Contact Details --
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 2
+      name: attendee_name
+      label: Your name
+      hint: Name of the visitor attending the open house
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email address
+      hint: Where we can send information about the open house
       type: email
       options: []
-      required: false
-    - id: 3
-      name: phone
-      label: phone
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: address
-      label: address
-      hint: null
+      name: phone
+      label: Phone number
+      hint: Optional, in case we need to reach you quickly
       type: text
       options: []
       required: false
     - id: 5
-      name: message
-      label: message
-      hint: null
-      type: text
+      name: interest_header
+      label: -- About Your Interest --
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 6
-      name: contact_time
-      label: contact_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: contact_date
-      label: contact_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
       name: business_type
-      label: business_type
-      hint: null
+      label: Your business type
+      hint: What best describes your business, if this is a business open house
       type: select_one
       options:
       - Retail
       - Wholesale
+      - Professional services
       - Other
+      required: false
+    - id: 7
+      name: interests
+      label: What are you interested in?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Tour the facilities
+      - Product range
+      - Wholesale pricing
+      - Partnership opportunities
+      - Careers
+      required: false
+    - id: 8
+      name: preferred_contact_method
+      label: How would you like us to contact you?
+      hint: Choose your preferred follow-up method
+      type: select_one
+      options:
+      - Email
+      - Phone call
+      - No follow-up needed
       required: false
     - id: 9
       name: message
-      label: message
-      hint: null
-      type: note
+      label: Questions or comments
+      hint: Anything you would like us to prepare before the open house
+      type: text
       options: []
-      required: false
-    - id: 10
-      name: contact_method
-      label: contact_method
-      hint: null
-      type: select_multiple
-      options:
-      - Phone Call
-      - Email
-      - Meeting
       required: false

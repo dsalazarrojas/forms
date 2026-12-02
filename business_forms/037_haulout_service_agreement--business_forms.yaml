@@ -1,197 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: haulout_service_agreement
+    title: Vessel Haulout Service Agreement
     pages:
     - id: 1
-      name: general
-      label: General
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter the name of the vessel owner or authorized representative.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: customer_email
+      label: Customer Email
+      hint: Enter the best email for service updates and invoicing.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number where you can be reached on haulout day.
       type: text
       options: []
       required: false
-    - id: 2
-      name: vessel_details
-      label: vessel_details
-      hint: null
-      type: select_one
-      options:
-      - vessel name
-      - vessel type
-      required: false
-    - id: 3
-      name: haulout_details
-      label: haulout_details
-      hint: null
-      type: select_multiple
-      options:
-      - haulout type
-      - haulout date
-      - haulout time
-      required: false
     - id: 4
-      name: haulout_cost
-      label: haulout_cost
-      hint: null
-      type: number
+      name: vessel_name
+      label: Vessel Name
+      hint: Enter the vessel name as registered.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: vessel_status
-      label: vessel_status
-      hint: null
+      name: vessel_type
+      label: Vessel Type
+      hint: Select the type of vessel being hauled.
       type: select_one
       options:
-      - in held
-      - out docked
-      required: false
+      - Sailing Yacht
+      - Motor Yacht
+      - Houseboat
+      - Fishing Vessel
+      - Other
+      required: true
     - id: 6
-      name: haulout_status
-      label: haulout_status
-      hint: null
-      type: select_one
-      options:
-      - completed
-      - pending
+      name: vessel_length
+      label: Vessel Length
+      hint: Enter overall length, for example 32 ft or 10 m.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: remarks
-      label: remarks
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: vessel_type_options
-      label: vessel_type_options
-      hint: null
-      type: select_multiple
+      name: haulout_type
+      label: Haulout Service Requested
+      hint: Select the primary service for this haulout.
+      type: select_one
       options:
-      - sailing yacht
-      - houseboat
-      required: false
-    - id: 9
-      name: haulout_date_range
-      label: haulout_date_range
-      hint: null
+      - Full Haulout and Launch
+      - Bottom Cleaning and Inspection
+      - Winter Storage
+      - Repair and Maintenance
+      - Other
+      required: true
+    - id: 8
+      name: haulout_date
+      label: Requested Haulout Date
+      hint: Choose the preferred date for the haulout.
       type: date
       options: []
-      required: false
-    - id: 10
-      name: haulout_time_range
-      label: haulout_time_range
-      hint: null
+      required: true
+    - id: 9
+      name: haulout_time
+      label: Preferred Haulout Time
+      hint: Enter the preferred time window on the haulout day.
       type: time
       options: []
       required: false
-    - id: 11
-      name: vessel_size
-      label: vessel_size
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: haulout_cost_currency
-      label: haulout_cost_currency
-      hint: null
+    - id: 10
+      name: haulout_status
+      label: Current Request Status
+      hint: Select the current status of this request as known to you.
       type: select_one
       options:
-      - usd
-      - cad
+      - New Request
+      - Pending Confirmation
+      - Confirmed
+      - Completed
       required: false
-    - id: 13
-      name: haulout_cost_rate
-      label: haulout_cost_rate
-      hint: null
+    - id: 11
+      name: estimated_cost
+      label: Estimated Cost
+      hint: Enter the quoted or estimated cost, if known.
       type: number
       options: []
       required: false
-    - id: 14
-      name: haulout_cost_rate_currency
-      label: haulout_cost_rate_currency
-      hint: null
+    - id: 12
+      name: cost_currency
+      label: Currency
+      hint: Select the currency for the estimated cost.
       type: select_one
       options:
-      - usd
-      - cad
+      - USD
+      - CAD
+      - Other
       required: false
-    - id: 15
-      name: remarks2
-      label: remarks2
-      hint: null
+    - id: 13
+      name: special_instructions
+      label: Special Instructions or Remarks
+      hint: Add any details the yard should know, such as access needs or prior damage.
       type: note
       options: []
       required: false
-    - id: 16
-      name: remarks3
-      label: remarks3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: remarks4
-      label: remarks4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: remarks5
-      label: remarks5
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: remarks6
-      label: remarks6
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: remarks7
-      label: remarks7
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: remarks8
-      label: remarks8
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: remarks9
-      label: remarks9
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: remarks10
-      label: remarks10
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: remarks11
-      label: remarks11
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: remarks12
-      label: remarks12
-      hint: null
-      type: note
-      options: []
-      required: false
+    - id: 14
+      name: agreement_acknowledgment
+      label: Agreement Acknowledgment
+      hint: Confirm you have read the haulout terms and authorize the requested service.
+      type: select_one
+      options:
+      - I acknowledge and authorize the requested haulout service
+      - I need more information before authorizing
+      required: true

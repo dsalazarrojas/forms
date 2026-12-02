@@ -12,89 +12,150 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_support_volunteer_registration_form
+    title: Mental Health Support Volunteer Registration Form
     pages:
     - id: 1
-      name: volunteer_info
-      label: Volunteer Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: As it should appear on volunteer schedules and records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: availability
-      label: Availability
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Main channel for screening next steps and shift information.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: application_info
-      label: Application Information
-      hint: null
+      name: phone
+      label: Phone (optional)
+      hint: For time-sensitive coordination such as covering a shift.
       type: text
       options: []
       required: false
     - id: 4
-      name: organization_info
-      label: Organization Information
-      hint: null
-      type: text
-      options: []
+      name: availability
+      label: Your General Availability
+      hint: Select every block you could usually work; you can always decline individual shifts later.
+      type: select_multiple
+      options:
+      - Weekday mornings
+      - Weekday afternoons
+      - Weekday evenings
+      - Saturdays
+      - Sundays
       required: false
     - id: 5
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
+      name: time_commitment
+      label: Time Commitment You Prefer
+      hint: How much you realistically want to give — start small; you can always do more later.
+      type: select_one
+      options:
+      - One-off events only
+      - A few hours per month
+      - A regular weekly shift
       required: false
     - id: 6
-      name: submission
-      label: Submission
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: volunteer_areas
+      label: Volunteer Areas That Interest You
+      hint: Listening-line and peer-group roles require completing our training before you start.
+      type: select_multiple
+      options:
+      - Community awareness events
+      - Wellbeing workshops and setup help
+      - Listening line (after training)
+      - Peer support group co-facilitation (after extra training)
+      - Administrative support
+      - Fundraising and outreach
+      required: false
     - id: 7
-      name: confirm_volunteer_info
-      label: Confirm Volunteer Info
-      hint: null
+      name: application_info
+      label: Experience and Motivation
+      hint: Counseling coursework, caregiving, community volunteering, or lived experience all count — be specific about what you bring.
       type: text
       options: []
       required: false
     - id: 8
-      name: confirm_availability
-      label: Confirm Availability
-      hint: null
-      type: text
-      options: []
+      name: referral_source
+      label: How Did You Hear About Us?
+      hint: Optional — helps us focus future recruitment efforts.
+      type: select_one
+      options:
+      - Friend or family member
+      - Social media
+      - Our website
+      - Community center or place of worship
+      - School or university
+      - Other
       required: false
     - id: 9
-      name: confirm_application_info
-      label: Confirm Application Info
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact Name
+      hint: Someone we call if something happens to you during a shift or event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: confirm_organization_info
-      label: Confirm Organization Info
-      hint: null
+      name: emergency_phone
+      label: Emergency Contact Phone
+      hint: Daytime number for your emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: confirm_emergency_contact
-      label: Confirm Emergency Contact
-      hint: null
-      type: text
-      options: []
+      name: screening_consent
+      label: Interview and Reference Check
+      hint: Standard steps for all client-facing volunteer roles; choosing "discuss first" simply starts a conversation.
+      type: select_one
+      options:
+      - Yes, I am happy to complete an interview and provide references
+      - Yes, but I have questions first
       required: false
     - id: 12
-      name: submit_form
-      label: Submit
-      hint: null
+      name: training_readiness
+      label: Training Readiness
+      hint: All client-facing volunteers complete orientation before their first shift.
+      type: select_one
+      options:
+      - Yes — I can attend orientation and training before starting
+      - I need schedule details before I can commit
+      required: false
+    - id: 13
+      name: languages
+      label: Languages You Speak
+      hint: List all languages, including sign languages — helps us match volunteers to communities.
       type: text
       options: []
       required: false
+    - id: 14
+      name: crisis_note
+      label: This Form Is Not a Crisis Service
+      hint: Applications are reviewed during business hours. If you or someone you know needs urgent mental health support, contact local emergency services or a crisis line now.
+      type: note
+      options: []
+      required: false
+    - id: 15
+      name: confidentiality_agreement
+      label: Confidentiality Acknowledgment
+      hint: Volunteers protect participants' privacy and never replace professional care. Ask us anything before agreeing.
+      type: select_one
+      options:
+      - I understand and agree
+      - I would like more information before agreeing
+      required: true
+    - id: 16
+      name: submission
+      label: Typed Signature
+      hint: Typing your legal name acts as your electronic signature on this application.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: signature_date
+      label: Date Signed
+      hint: The date you submitted this application.
+      type: date
+      options: []
+      required: true

@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: lean_manufacturing_consultant_contact_form
+    title: Lean Manufacturing Consultant Contact Form
     pages:
     - id: 1
       name: user_input
-      label: User Input
-      hint: null
+      label: Your Name and Role
+      hint: Who is reaching out, e.g., Operations Manager or Plant Owner.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: company_name
       label: Company Name
-      hint: null
+      hint: The organization the consulting engagement would be for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: company_website
       label: Company Website
-      hint: null
+      hint: Helps the consultant understand your industry and products before the first call.
       type: text
       options: []
       required: false
     - id: 4
-      name: consultant_email
-      label: Consultant Email
-      hint: null
+      name: contact_email
+      label: Work Email Address
+      hint: Where the consultant sends availability and a short scoping agenda.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: consultant_phone
-      label: Consultant Phone
-      hint: null
+      name: contact_phone
+      label: Work Phone Number
+      hint: For the introductory call, if you prefer phone over email.
       type: text
       options: []
       required: false
     - id: 6
       name: consultant_note
-      label: Note
-      hint: null
+      label: Operational Challenge Description
+      hint: Describe your operation and what prompted this inquiry — bottlenecks, defects, excess inventory, long changeovers, or unclear flow.
       type: note
       options: []
       required: false
     - id: 7
-      name: potential_client_email
-      label: Potential Client Email
-      hint: null
+      name: stakeholder_email
+      label: Additional Stakeholder Email
+      hint: A colleague, such as a plant or quality manager, who should join the scoping call.
       type: email
       options: []
       required: false
     - id: 8
-      name: potential_client_phone
-      label: Potential Client Phone
-      hint: null
+      name: best_contact_time
+      label: Best Time to Reach You
+      hint: Your time zone and the windows when you can take a 30-minute call.
       type: text
       options: []
       required: false

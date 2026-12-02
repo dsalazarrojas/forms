@@ -1,180 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: mary-kay-beauty-profile-by-julie-potts
+    title: Mary Kay Beauty Profile by Julie Potts
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where to send your personalized product recommendations
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Best number for your beauty consultation follow-up
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: birth_date
-      label: Birth Date
-      hint: null
-      type: date
+      name: birthday_month
+      label: Birthday Month and Day
+      hint: Optional — for birthday offers only, no year needed (e.g. June 14)
+      type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: address_1
-      label: Address 1
-      hint: null
+      name: city_state
+      label: City and State
+      hint: Where you are located for local event invites
       type: text
       options: []
       required: false
     - id: 7
-      name: address_2
-      label: Address 2
-      hint: null
-      type: text
-      options: []
+      name: skin_type
+      label: Skin Type
+      hint: Choose the option closest to your skin today
+      type: select_one
+      options:
+      - Normal
+      - Dry
+      - Oily
+      - Combination
+      - Sensitive
+      - Not Sure
       required: false
     - id: 8
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
+      name: skin_concerns
+      label: Skin Concerns
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Fine Lines and Wrinkles
+      - Acne or Blemishes
+      - Uneven Tone or Dark Spots
+      - Redness or Sensitivity
+      - Dryness or Flaking
+      - Sun Protection
+      - None — Just Exploring
       required: false
     - id: 9
-      name: state
-      label: State
-      hint: null
+      name: current_routine
+      label: Current Skincare Routine
+      hint: Briefly describe what you use now, e.g. cleanser and moisturizer
       type: text
       options: []
       required: false
     - id: 10
-      name: zip_code
-      label: Zip Code
-      hint: null
-      type: text
-      options: []
+      name: product_interests
+      label: Products You Are Interested In
+      hint: Select all you would like to learn about
+      type: select_multiple
+      options:
+      - Skincare
+      - Makeup
+      - Fragrance
+      - Sun Care
+      - Men's Products
+      - Gifts
       required: false
     - id: 11
-      name: country
-      label: Country
-      hint: null
+      name: color_preferences
+      label: Color Preferences
+      hint: Foundation shade, lip or eye colors you usually wear, if known
       type: text
       options: []
       required: false
     - id: 12
-      name: business_owner
-      label: Business Owner
-      hint: null
-      type: text
-      options: []
+      name: how_heard
+      label: How Did You Find Julie Potts?
+      hint: e.g. Referral, Facebook, Event, Repeat Client
+      type: select_one
+      options:
+      - Referral from Friend or Family
+      - Social Media
+      - Event or Party
+      - Website or Search
+      - Repeat Client
+      - Other
       required: false
     - id: 13
-      name: business_name
-      label: Business Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How would you like Julie to follow up?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Text Message
+      - No Follow-Up — Browse Only
+      required: true
     - id: 14
-      name: business_email
-      label: Business Email
-      hint: null
-      type: email
+      name: beauty_profile_comments
+      label: Anything Else You Would Like Julie to Know?
+      hint: Allergies, sensitivities, or goals for your consultation
+      type: text
       options: []
       required: false
     - id: 15
-      name: business_phone
-      label: Business Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: social_media
-      label: Social Media
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: consultant_id
-      label: Consultant ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: consultant_name
-      label: Consultant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: consultant_email
-      label: Consultant Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: consultant_phone
-      label: Consultant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: beauty_profile_image
-      label: Beauty Profile Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: beauty_profile_document
-      label: Beauty Profile Document
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: beauty_profile_terms_and_conditions
-      label: Beauty Profile Terms and Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: beauty_profile_comments
-      label: Beauty Profile Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: beauty_profile_revisions
-      label: Beauty Profile Revisions
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent
+      label: Contact Consent
+      hint: I agree to be contacted about my beauty profile and Mary Kay products
+      type: select_one
+      options:
+      - Yes, Please Contact Me
+      - No, Do Not Contact Me
+      required: true

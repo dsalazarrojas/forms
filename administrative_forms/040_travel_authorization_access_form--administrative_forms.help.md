@@ -1,37 +1,28 @@
-# travel_authorization_access_form - Help Guide
+# Employee Travel Authorization Request - Help Guide
 
 ## Purpose
-The travel authorization access form is a tool for employees to request travel authorization.
+This form lets employees request advance approval for business travel. It is used by staff, supervisors, and finance reviewers to document who is traveling, where and when, the business justification, and contact information for approval follow-up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your employee details, including your name and any other relevant information.
-2. Select the travel dates for your trip.
-3. Choose the travel location(s) you plan to visit.
-4. Indicate the purpose of your travel (business or personal).
-5. Enter your employee email address.
-6. Provide your employee phone number.
+1. Enter your full name and department so approvers can identify you.
+2. Select your travel start and end dates; include travel days.
+3. Enter your primary destination city and country or state.
+4. Choose the purpose that best matches your trip and include any supporting event name in your justification if needed.
+5. Provide your work email and phone for notifications, then estimate total cost if known.
 
 ## Field-by-Field Explanation
-### Employee Details (1)
-* **Employee Details (1)** (`employee_details`, required/optional): Enter your employee's name and any other relevant information.
+* **Employee Full Name and Department** (`employee_details`, text, required): Your legal name and department exactly as in the directory.
+* **Travel Start Date** (`travel_start_date`, date, required): First calendar day of travel.
+* **Travel End Date** (`travel_end_date`, date, required): Last calendar day of travel.
+* **Travel Destination** (`travel_destination`, text, required): Primary city and state or country; add secondary stops in estimated cost notes if needed.
+* **Purpose of Travel** (`travel_purpose`, select_one, required): Select the category that best describes the business reason.
+* **Employee Email Address** (`employee_email`, email, required): Work email where approval or questions will be sent.
+* **Employee Phone Number** (`employee_phone`, text, optional): Best number to reach you during travel planning.
+* **Estimated Total Cost** (`estimated_cost`, number, optional): Rough total in your local currency; finance will confirm.
 
-### Travel Dates (2)
-* **Travel Dates (2)** (`travel_dates`, optional): Choose the dates of your trip. Please select one of the provided dates.
-
-### Travel Location (3)
-* **Travel Location (3)** (`travel_location`, optional): Choose the location(s) you plan to visit. You can select one or multiple locations.
-
-### Travel Purpose (4)
-* **Travel Purpose (4)** (`travel_purpose`, optional): Indicate the purpose of your trip (business or personal).
-
-### Employee Email (5)
-* **Employee Email (5)** (`employee_email`, optional): Enter your employee's email address.
-
-### Employee Phone (6)
-* **Employee Phone (6)** (`employee_phone`, optional): Enter your employee's phone number.
+## Before publishing
+Tailor the purpose options and cost field to your actual travel policy. This form does not itself confer travel approval or guarantee reimbursement, and it does not satisfy tax or visa requirements — route submissions through your manager and finance per your handbook. Update retention and approval routing before going live.
 
 ## Tips
-* Please ensure you understand the travel policy before completing this form.
-* If you have any issues or questions, contact your supervisor or HR representative.
+* Submit at least two weeks before departure when possible.
+* Keep destination formatting consistent (e.g., City, State/Country).

@@ -1,44 +1,38 @@
-# post_test_assessment_survey - Help Guide
+# Post-Test Assessment Survey - Help Guide
 ## Purpose
-This form is for participants to provide feedback on a training session they have attended. The feedback will help us improve our training programs and provide better services.
+This survey is for participants who have just completed a training session to share their feedback on the content, the trainer, and how the session was delivered. It collects ratings and comments on the session and the trainer, plus what could be improved for next time. The responses help the training team judge whether the session met its goals and make concrete adjustments to future training.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
 
-1. Answer the questions honestly and to the best of your ability.
-2. Be specific with your answers, providing as much detail as possible.
-3. Make sure to provide a unique email address for each training session.
+1. Enter the training session ID, the trainer's name, and the date of the session.
+2. Select the session format if you remember it.
+3. Rate the session and the trainer using the rating questions.
+4. Select what the trainer did well, and describe anything that could be improved.
+5. Add any other comments, and provide your email only if you are happy to be contacted.
+6. Review your answers and submit the survey.
 
 ## Field-by-Field Explanation
 
-* **How would you rate this training session?** (`training_session_rating`, number, required: false): This question is to rate the overall quality of the training session. Please choose a number from 1 to 5, where 1 is poor and 5 is excellent.
-* **How useful is this training session for your job?** (`training_session_usefulness`, number, required: false): This question is to rate how useful you found the training session for your job. Please choose a number from 1 to 5, where 1 is not useful at all and 5 is very useful.
-* **What did the trainer do well during the session?** (`trainer_performance`, select_multiple, required: false): This question is to provide feedback on what the trainer did well during the session. You can choose one or more options from the list.
-* **What could be improved in this training session?** (`areas_for_improvement`, text, required: false): This question is to provide feedback on what could be improved in the training session.
-* **What didn't work in this training session?** (`what_didnt_work`, text, required: false): This question is to provide feedback on what didn't work in the training session.
-* **What are your next steps after this training session?** (`next_steps`, text, required: false): This question is to provide feedback on what you plan to do next after the training session.
-* **How satisfied are you with this training session?** (`overall_satisfaction`, select_one, required: false): This question is to rate your overall satisfaction with the training session. Please choose one option from the list.
-* **What is your email address?** (`email`, email, required: false): This question is to collect your email address for future contact.
-* **What is your phone number?** (`phone`, text, required: false): This question is to collect your phone number for future contact.
-* **Any other comments?** (`comments`, text, required: false): This question is to provide any additional feedback or comments about the training session.
-* **What is the name of the trainer?** (`trainer_name`, text, required: false): This question is to provide the name of the trainer.
-* **Date of training session** (`training_date`, date, required: false): This question is to record the date of the training session.
-* **Start time of training session** (`training_start_time`, time, required: false): This question is to record the start time of the training session.
-* **End time of training session** (`training_end_time`, time, required: false): This question is to record the end time of the training session.
-* **Duration of training session** (`training_duration`, number, required: false): This question is to record the duration of the training session in hours.
-* **Length of training session** (`training_session_length`, number, required: false): This question is to record the length of the training session in minutes.
-* **How many participants were in the training session?** (`training_participants`, number, required: false): This question is to record the number of participants in the training session.
-* **Location of training session** (`training_session_location`, text, required: false): This question is to record the location of the training session.
-* **Materials used in the training session** (`training_materials`, text, required: false): This question is to record the materials used in the training session.
-* **Format of the training session** (`training_session_format`, select_one, required: false): This question is to rate the format of the training session. Please choose one option from the list.
-* **Type of the training session** (`training_session_type`, select_one, required: false): This question is to rate the type of the training session. Please choose one option from the list.
-* **Topic of the training session** (`training_session_topic`, text, required: false): This question is to record the topic of the training session.
-* **Objectives of the training session** (`training_session_objectives`, text, required: false): This question is to record the objectives of the training session.
-* **Outcomes of the training session** (`training_session_outcomes`, text, required: false): This question is to record the outcomes of the training session.
-* **How would you rate this trainer?** (`trainer_evaluation`, select_one, required: false): This question is to rate the quality of the trainer. Please choose one option from the list.
-* **What is the name of the trainer?** (`trainer_name`, text, required: false): This question is to record the name of the trainer.
-* **Training Session ID** (`training_session_id`, text, required: false): This question is to record the ID of the training session.
-* **Date of training session** (`training_session_date`, text, required: false): This question is to record the date of the training session.
-* **Session notes** (`session_notes`, text, required: false): This question is to record any additional notes about the training session.
+* **Training Session ID** (text, required): The ID or code assigned to your training session.
+* **Trainer Name** (text, required): The name of the trainer or facilitator who led the session.
+* **Training Date** (date, required): The date the training session took place.
+* **Session Format** (select_one, optional): How the session was delivered - online, in-person, or hybrid.
+* **Overall Satisfaction** (select_one, required): Pick the option that best matches your overall impression.
+* **Session Rating** (number, required): Rate the session from 1 (poor) to 5 (excellent).
+* **Usefulness Rating** (number, required): Rate how useful the session is for your job, from 1 (not useful at all) to 5 (very useful).
+* **Trainer Rating** (select_one, required): Pick the option that best matches the trainer's performance.
+* **Trainer Strengths** (select_multiple, required): What the trainer did well during the session. Select all that apply.
+* **What could be improved** (text, optional): Be as specific as you like - this helps us plan future sessions.
+* **Any other comments?** (text, optional): Anything else you would like the training team to know.
+* **Email Address** (email, optional): Provide this only if you are happy to be contacted about your feedback.
 
-Note: Please make sure to provide a unique email address for each training session.
+## Tips
+
+* Answer honestly and specifically - short comments like "too fast" are less actionable than "the slides advanced before I finished the exercise."
+* If you rate a session or trainer low, a brief note about why helps the team fix the right thing.
+* Only include your email if you want a follow-up; the survey works without it.
+* Don't worry about "right" answers - this is feedback on the training, not a test of what you learned.
+
+## Before publishing
+Before publishing this survey, decide whether responses will be anonymous. If you promise anonymity, do not require identifying fields such as a session ID or trainer name, and keep the email field optional. Be clear in your communications about who will see the feedback and what it will be used for. This survey collects participant opinions about a training session only - it does not evaluate or certify the participant's knowledge, performance, or completion of any qualification. If the responses are used for employment-related decisions, confirm that the survey's design and wording meet your organization's applicable policies.

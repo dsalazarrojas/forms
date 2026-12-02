@@ -1,222 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: lean-innovation-forum-registration-form
+    title: Lean Innovation Forum Registration
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: Enter first name
+      label: First Name
+      hint: Your given name, as it should appear on your badge.
       type: text
       options: []
       required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: first_name_2
+      label: Last Name
+      hint: Your family name for the badge and attendee list.
+      type: text
       options: []
       required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: first_name_2
-      label: Last name
-      hint: Enter last name
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: zip
-      label: Zip
-      hint: zip code
-      type: number
-      options: []
-      required: true
-    - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
-      name: event_type
-      label: Event type
-      hint: null
-      type: select_one
-      options:
-      - Innovation Forum
-      - Networking Session
-      - Conference
-      - Seminars
-      - Webinar
-      - Workshop
-      - Panel Discussion
-      - Pitch Competition
-      required: true
-    - id: 9
-      name: select_multiple_1
-      label: Select Multiple 1
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
-    - id: 10
-      name: select_one_2
-      label: Select One 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
-    - id: 11
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: select_multiple_2
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: select_multiple_3
-      label: Select Multiple 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: select_multiple_4
-      label: Select Multiple 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: select_multiple_5
-      label: Select Multiple 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: email_2
-      label: Email 2
-      hint: null
+      name: email
+      label: Email Address
+      hint: We send your confirmation, agenda updates, and venue details here.
       type: email
       options: []
       required: true
-    - id: 17
-      name: select_one_1
-      label: Select One 1
-      hint: null
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Optional — used only for day-of changes like room moves.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: organization
+      label: Company or Organization
+      hint: Where you work or study, shown on your badge if provided.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: role
+      label: Your Role
+      hint: Helps us tailor sessions and introductions.
+      type: select_one
+      options:
+      - Founder or Co-founder
+      - Product or Innovation Lead
+      - Investor
+      - Consultant
+      - Student
+      - Other
+      required: false
+    - id: 7
+      name: event_type
+      label: Primary Goal
+      hint: What you most want out of the forum.
+      type: select_one
+      options:
+      - Join the Sessions
+      - Network with Peers
+      - Scout Startups or Partners
+      - Pitch My Startup
+      - Volunteer
+      - Media Coverage
+      required: true
+    - id: 8
+      name: select_multiple_1
+      label: Topics of Interest
+      hint: Select every track you are likely to attend — this drives room assignments.
+      type: select_multiple
+      options:
+      - Lean Startup Methodology
+      - Customer Discovery
+      - MVP and Prototyping
+      - Product-Market Fit
+      - Innovation Accounting and Metrics
+      - Corporate Innovation
+      - Scaling Operations
+      required: true
+    - id: 9
+      name: select_one_2
+      label: Interested in Pitching?
+      hint: Pitch slots are limited and assigned separately — saying yes adds you to the review list.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
-    - id: 18
-      name: select_multiple_6
-      label: Select Multiple 6
-      hint: null
-      type: select_multiple
+      - Maybe Later
+      required: false
+    - id: 10
+      name: select_multiple_2
+      label: Attendance Day
+      hint: Which day of the forum you will join.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Day 1
+      - Day 2
+      - Both Days
       required: true
-    - id: 19
-      name: select_multiple_7
-      label: Select Multiple 7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: date_2
-      label: Date 2
-      hint: null
+    - id: 11
+      name: date
+      label: Session Date
+      hint: The calendar date your chosen day falls on, from the published schedule.
       type: date
       options: []
       required: true
-    - id: 21
-      name: time_2
-      label: Time 2
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 22
-      name: event_type_2
-      label: Event type 2
-      hint: null
+    - id: 12
+      name: select_multiple_3
+      label: First Time Attending?
+      hint: First-timers are invited to the welcome orientation.
       type: select_one
-      options:
-      - Innovation Forum
-      - Networking Session
-      - Conference
-      - Seminars
-      - Webinar
-      - Workshop
-      - Panel Discussion
-      - Pitch Competition
-      required: true
-    - id: 23
-      name: select_multiple_8
-      label: Select Multiple 8
-      hint: null
-      type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: true
-    - id: 24
+      required: false
+    - id: 13
+      name: note
+      label: Questions or Notes
+      hint: Dietary needs, accessibility requirements, or anything else organizers should know.
+      type: text
+      options: []
+      required: false
+    - id: 14
       name: note_2
-      label: Note 2
-      hint: null
+      label: What Happens Next
+      hint: You will receive a confirmation email with your badge QR code, the full agenda, and venue details about a week before the forum. Pitch applicants hear back within two weeks of registration closing.
       type: note
       options: []
       required: false
-    - id: 25
-      name: select_multiple_9
-      label: Select Multiple 9
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true

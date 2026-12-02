@@ -1,40 +1,30 @@
-# lash_studio_trial_session_appointment_form - Help Guide
+# Lash Studio Trial Session Appointment Form - Help Guide
+
 ## Purpose
-The **Lash Studio Trial Session Appointment Form** is designed for clients and saloons to communicate and plan a trial session. The form helps gather necessary information for a successful booking.
+This form lets clients request a trial session at a lash studio to preview extension styles and discuss care before booking a full set. It is used by new clients exploring lash services and by studio staff to match them with an artist, confirm availability, and flag any health concerns. The information collected covers contact details, scheduling preferences, desired style, and allergy or eye-health disclosures.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Review each field carefully to ensure you provide accurate and complete information.
-2. Select the correct options for your preferences and choices.
-3. Double-check that all required fields are filled in.
+Enter your full name, email, and phone number so the studio can confirm your appointment. Choose your preferred date and time and the expected session length, then select the lash style you want to preview. Disclose any allergies or eye conditions, pick a preferred studio location, note how you heard about the studio, add any questions, and confirm your consent regarding patch testing.
 
 ## Field-by-Field Explanation
+* **Trial Session Information** (`intro_note`, note, Optional): Read this before filling out the form.
+* **Full Name** (`client_name`, text, Required): Your full name for the booking.
+* **Email Address** (`client_email`, email, Required): Where confirmation and pre-appointment instructions will be sent.
+* **Phone Number** (`client_phone`, text, Required): Best number for scheduling follow-up.
+* **Preferred Date** (`session_date`, date, Required): Your first-choice date.
+* **Preferred Time** (`session_time`, time, Required): Your preferred time slot.
+* **Expected Session Length** (`session_duration`, select-one, Optional): 30, 45, 60, or 90 minutes.
+* **Desired Lash Style** (`lash_style`, select-one, Required): Natural, Classic, Volume, Hybrid, or Not Sure.
+* **Allergies or Sensitivities** (`allergies`, text, Optional): Adhesive or eye-related allergies and prior reactions.
+* **Eye Conditions** (`eye_conditions`, text, Optional): Recent infections, surgeries, or conditions the artist should know.
+* **Preferred Studio Location** (`studio_location`, select-one, Optional): Downtown, Uptown, or Either.
+* **How Did You Hear About Us** (`referral_source`, select-one, Optional): Social Media, Friend/Family, Search Engine, Walk-In, or Other.
+* **Additional Notes** (`additional_notes`, text, Optional): Questions or requests for the artist.
+* **Consent to Patch Test** (`consent`, select-one, Required): Consent to a patch test if recommended, or request contact first.
 
-* **Trial Session** (`id: 1`): Enter the trial session number to confirm the session.
-* **Client Preferences** (`id: 2`): Select your preferences for the session, such as "Yes" or "No" for certain services.
-* **Allergies** (`id: 3`): Enter any allergies or medical conditions that may affect the session.
-* **Saloon Details** (`id: 4`): Enter the saloon details, such as address or phone number.
-* **Lash Artist** (`id: 5`): Select whether a lash artist will be present during the session.
-* **Session Date** (`id: 6`): Enter the date of the session.
-* **Session Time** (`id: 7`): Enter the time of the session.
-* **Note** (`id: 8`): Leave a note for the saloon or lash technician.
-* **Email** (`id: 9`): Enter your email address for communication.
-* **Phone** (`id: 10`): Enter your phone number for communication.
-* **Saloon Location** (`id: 11`): Select whether the saloon is located in a certain area.
-* **Saloon Hours** (`id: 12`): Select whether the saloon has certain hours of operation.
-* **Saloon Services** (`id: 13`): Select the services offered by the saloon.
-* **Saloon Equipment** (`id: 14`): Select the equipment available at the saloon.
-* **Saloon Specialties** (`id: 15`): Select the specialties of the saloon.
-* **Saloon License** (`id: 16`): Select whether the saloon has a certain license.
-* **Saloon Certifications** (`id: 17`): Select the certifications held by the saloon.
-* **Saloon Insurance** (`id: 18`): Select whether the saloon has insurance.
-* **Saloon Payment Method** (`id: 19`): Select the payment method used by the saloon.
-* **Session Duration** (`id: 20`): Enter the expected duration of the session.
-* **Cancellation Fee** (`id: 21`): Enter a cancellation fee (if applicable).
-* **Client Signature** (`id: 22`): Sign the form to confirm your understanding and agreement.
-* **Saloon Signature** (`id: 23`): Sign the form to confirm the saloon's understanding and agreement.
-* **Saloon License Number** (`id: 24`): Enter the saloon's license number (if applicable).
-* **Saloon Address** (`id: 25`): Enter the saloon's address (if applicable).
+## Tips
+* If you have had reactions to adhesives or eye products before, mention them in detail so the artist can recommend a patch test.
+* Use Not Sure as your style if you want the artist to recommend options during the consultation.
 
-Note: This guide assumes that all fields are filled in correctly, and the saloon has reviewed and confirmed the information. It is essential to double-check all fields for accuracy and completeness before submitting the form.
+## Before publishing
+This form collects health-related disclosures for a cosmetic service. Handle allergy and health information securely and do not imply that the trial session is medically assessed or guaranteed to be reaction-free — outcomes depend on individual sensitivity and aftercare. Require the selected lash style and time options to match what the studio actually offers and update studio locations before going live. Make clear that a trial session does not obligate a full booking and that a patch test may be required at the studio's discretion. Confirm your cancellation, hygiene, and consent practices are presented separately from this scheduling form.

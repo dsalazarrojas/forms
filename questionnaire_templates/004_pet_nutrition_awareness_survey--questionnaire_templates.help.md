@@ -1,57 +1,29 @@
 # Pet Nutrition Awareness Survey - Help Guide
+
 ## Purpose
-This form is designed to collect information about pet owners' or caregivers' knowledge and practices regarding pet nutrition. It's meant to gauge their understanding of pet care and nutrition.
+This survey measures how much pet owners know about pet nutrition and how they actually feed their pets. A pet food brand or veterinary clinic uses the results to understand common feeding practices and to plan nutrition education materials. It collects the type and age of the respondent's pet, their feeding routine, current diet, nutrition knowledge, and any health concerns they track. The results help identify where owners could use clearer guidance.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1. Fill out the required fields (indicated by an asterisk \*):
-	* "Note" fields are not required but provide additional context or information.
-2. Enter the requested information in the corresponding fields:
-	* For "select_one" and "select_multiple" fields, choose one or multiple options as applicable.
-	* For "email" and "text" fields, enter the relevant information.
+1. Select the type of pet the survey is about and enter its age if you know it.
+2. Describe how your pet is fed and what it eats most often.
+3. Select the nutrition topics you know about and any health concerns you track.
+4. Rate how important nutrition is to you, tell us where you learn about it, and submit.
 
 ## Field-by-Field Explanation
 
-* **Main Page** (`Main Page`, `text`, not required): This is the introduction page to the survey. It does not require any input.
-* **Pet Info** (`Pet Info`, `text`, not required): Provide information about your pet, such as breed, age, and species.
-* **Feeding Habits** (`Feeding Habits`, `select_one`, not required): Choose how often you feed your pet:
-	+ 'Yes'
-	+ 'No'
-* **Nutrition Knowledge** (`Nutrition Knowledge`, `select_multiple`, not required): Select what you know about pet nutrition:
-	+ 'Yes'
-	+ 'No'
-* **Pet Health** (`Pet Health`, `select_one`, not required): Choose the current health status of your pet:
-	+ 'Yes'
-	+ 'No'
-* **Feeding Practices** (`Feeding Practices`, `select_multiple`, not required): Select how often you follow pet-specific feeding practices:
-	+ 'Yes'
-	+ 'No'
-* **Nutrition Importance** (`Nutrition Importance`, `select_one`, not required): Rate the importance of nutrition for your pet:
-	+ Very Important
-	+ Not Important
-* **Pet Care** (`Pet Care`, `select_multiple`, not required): Select your pet care habits:
-	+ 'Yes'
-	+ 'No'
-* **Survey Completion** (`Survey Completion`, `select_one`, not required): Confirm that you've completed the survey:
-	+ 'Yes'
-	+ 'No'
-* **Note** (`Note`, `text`, not required): Provide any additional comments or information about your pet or experience.
-* **Email** (`Email`, `email`, not required): Enter your email address for follow-up contact.
-* **Phone** (`Phone`, `text`, not required): Enter your phone number for follow-up contact.
-* **Date** (`Date`, `date`, not required): Enter the date (not sure if necessary, but could be useful for tracking).
-* **Time** (`Time`, `time`, not required): Enter the time (not sure if necessary, but could be useful for tracking).
-* **Age** (`Age`, `number`, not required): Enter your age or the age of your pet.
-* **Height** (`Height`, `number`, not required): Enter your or your pet's height.
-* **Weight** (`Weight`, `number`, not required): Enter your or your pet's weight.
-* **Blood Type** (`Blood Type`, `select_one`, not required): 
-* **Gender** (`Gender`, `select_one`, not required): 
-* **Occupation** (`Occupation`, `text`, not required): Enter your occupation for context.
-* **Country** (`Country`, `text`, not required): Enter your country of residence for context.
-* **Address** (`Address`, `text`, not required): Enter your address for follow-up contact.
-* **Note Text** (`Note Text`, `text`, not required): Provide any additional comments or information.
-* **Email** (`Email`, `email`, not required): Enter your email address for follow-up contact.
-* **Phone** (`Phone`, `text`, not required): Enter your phone number for follow-up contact.
+* **Pet Type** (`pet_type`, select_one, required): Select the type of pet this survey is about (Dog, Cat, Bird, or Other).
+* **Pet Age (Years)** (`pet_age`, number, optional): Enter your pet's age in years. Leave blank if you are not sure.
+* **Feeding Routine** (`feeding_routine`, select_one, required): Select how your pet is usually fed (Fixed Mealtimes, Free-Feeding, or Mixed).
+* **Current Diet Type** (`current_diet`, select_one, required): Select the type of food your pet eats most often (Commercial Dry Food, Commercial Wet Food, Raw or Home-Cooked, or Mixed).
+* **Nutrition Topics You Know About** (`nutrition_topics`, select_multiple, optional): Select the nutrition topics you feel informed about. Choose all that apply.
+* **Health Concerns You Track** (`health_concerns`, select_one, optional): Select any health concerns you monitor in your pet (Weight Management, Allergies or Sensitivities, Digestive Issues, or None).
+* **Importance of Pet Nutrition** (`nutrition_importance`, select_one, required): Select how important nutrition is to you when caring for your pet.
+* **Where You Learn About Pet Nutrition** (`info_source`, select_one, optional): Select the source you rely on most for pet nutrition information.
+* **Notes** (`notes`, note, optional): Add anything else about your pet's feeding or health that is relevant.
+* **Email (Optional)** (`email`, email, optional): Optional. Enter an email address if you are open to receiving follow-up about the survey results.
 
-Please note that some fields may not be required and can be left blank.
+## Before publishing
+- This survey gauges awareness only; it does not diagnose, treat, or provide veterinary or nutritional advice, so do not present any result as a health assessment.
+- If a respondent reports a health concern, plan to direct them to consult a veterinarian rather than acting on the survey alone.
+- Check with your veterinarian or product team that the diet and nutrition terms used match how they describe nutrition to owners.
+- Keep the email field optional and tell people how their answers and contact details will be used before they submit.

@@ -1,74 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: property_climate_consultant_contact_form
+    title: Property Climate Consultant Contact Form
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where the consultant can reply to you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number if you prefer to be contacted by phone. Optional.
       type: text
       options: []
       required: false
     - id: 5
-      name: property_details
-      label: property_details
-      hint: null
+      name: property_type
+      label: Property Type
+      hint: Select the type of property you own or manage.
+      type: select_one
+      options:
+      - Residential
+      - Commercial
+      - Multi-Family
+      - Industrial
+      - Agricultural
+      - Other
+      required: true
+    - id: 6
+      name: property_location
+      label: Property Location
+      hint: Enter the city and state or region of the property so the consultant can factor in local climate conditions.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 7
+      name: property_details
+      label: Property Description
+      hint: Describe the property, its age, size, and any climate concerns you have noticed.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: consulting_services
-      label: consulting_services
-      hint: null
+      label: Services of Interest
+      hint: Select all services you are interested in learning more about.
       type: select_multiple
       options:
-      - Climate Consulting
-      - Energy Audits
+      - Climate Risk Assessment
+      - Energy Audit
       - Sustainability Consulting
+      - Flood or Wildfire Resilience
       - Other
-      required: false
-    - id: 7
-      name: schedule_consultation
-      label: schedule_consultation
-      hint: null
+      required: true
+    - id: 9
+      name: consultation_date
+      label: Preferred Consultation Date
+      hint: Enter a date that would work for an initial consultation. Optional.
       type: date
       options: []
       required: false
-    - id: 8
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_multiple
+    - id: 10
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Select how you would like the consultant to reach you.
+      type: select_one
       options:
-      - chatjimmy
-      - other
+      - Email
+      - Phone
+      - Video Call
+      required: true
+    - id: 11
+      name: message
+      label: Additional Message
+      hint: Add any questions or context you want the consultant to know before the call. Optional.
+      type: text
+      options: []
       required: false

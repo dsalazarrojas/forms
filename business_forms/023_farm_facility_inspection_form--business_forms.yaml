@@ -1,162 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: farm_facility_inspection_form
+    title: Farm Facility Inspection Form
     pages:
     - id: 1
-      name: facility_details
-      label: Facility Details
-      hint: null
+      name: farm_name
+      label: Farm Name
+      hint: Legal or operating name of the farm.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: inspection_date
-      label: Inspection Date
-      hint: null
-      type: date
+      name: facility_address
+      label: Facility Address
+      hint: Street address, city, state, and ZIP of the facility.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: inspection_time
-      label: Inspection Time
-      hint: null
-      type: time
+      name: facility_location
+      label: Inspection Location Detail
+      hint: Which building, barn, or field area was inspected.
+      type: text
       options: []
       required: false
     - id: 4
-      name: facility_location
-      label: Facility Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: facility_type
       label: Facility Type
-      hint: null
+      hint: Select the category that best describes this facility.
       type: select_one
       options:
-      - Large Farm
-      - Small Farm
-      - Livestock Farm
-      - Other (please specify)
-      required: false
+      - Crop Production
+      - Livestock Housing
+      - Storage and Handling
+      - Processing Facility
+      - Other
+      required: true
+    - id: 5
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the inspection was conducted.
+      type: date
+      options: []
+      required: true
     - id: 6
+      name: inspection_time
+      label: Inspection Time
+      hint: Approximate start time of the inspection.
+      type: time
+      options: []
+      required: false
+    - id: 7
+      name: assigned_to
+      label: Inspector Name
+      hint: Full name of the person who performed the inspection.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: facility_status
       label: Facility Status
-      hint: null
-      type: select_multiple
+      hint: Overall operating status observed during inspection.
+      type: select_one
       options:
       - Active
       - Inactive
       - Under Renovation
       - Closed
-      required: false
-    - id: 7
+      required: true
+    - id: 9
       name: inspection_result
       label: Inspection Result
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      hint: Pass, conditional pass, or fail — with a brief summary.
       type: select_one
       options:
-      - Jane Doe
-      - John Doe
-      required: false
+      - Pass
+      - Conditional Pass — Corrective Action Required
+      - Fail
+      required: true
     - id: 10
-      name: farm_name
-      label: Farm Name
-      hint: null
+      name: comments
+      label: Findings and Corrective Actions
+      hint: Describe deficiencies, hazards, and required follow-up steps.
       type: text
       options: []
       required: false
     - id: 11
-      name: facility_address
-      label: Facility Address
-      hint: null
+      name: contact_number
+      label: Facility Contact Phone
+      hint: Phone number for the facility manager or owner.
       type: text
       options: []
       required: false
     - id: 12
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
+      name: contact_email
+      label: Facility Contact Email
+      hint: Email for sending the completed report.
+      type: email
       options: []
       required: false
     - id: 13
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: facility_phone
-      label: Facility Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: facility_fax
-      label: Facility Fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: facility_email
-      label: Facility Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
       name: facility_notes
-      label: Facility Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: facility_image
-      label: Facility Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: facility_document
-      label: Facility Document
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: facility_video
-      label: Facility Video
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: facility_audio
-      label: Facility Audio
-      hint: null
+      label: Additional Notes
+      hint: Any other observations or attachments referenced.
       type: text
       options: []
       required: false

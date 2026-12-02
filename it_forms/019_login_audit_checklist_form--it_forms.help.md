@@ -1,123 +1,26 @@
 # Login Audit Checklist Form - Help Guide
+
 ## Purpose
-The purpose of this form is to conduct a comprehensive review of login controls on a system. This form is used to ensure that all login controls are properly set up and functioning correctly.
+This checklist helps IT auditors document a review of login controls for a specific system or application. It is used during periodic security audits to verify authentication settings, account hygiene, and log review so gaps can be tracked and remediated. The form gathers auditor identity, scope, yes/no control checks, log review status, findings, follow-up actions, and an overall result.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the system's login controls and answer the questions on the form based on your findings.
-2. Answer the first three questions (it_forms_login_controls, login_controls_checked, and follow_up_actions) to determine the status of the login controls.
-3. Review the remaining questions on the form, answering each one based on your findings.
-4. Enter any comments or follow-up actions in the relevant fields.
-5. Update the form as necessary based on changes to the system's login controls.
+1. Enter your name, the audit date, the system or application being audited, and the responsible department or team.
+2. Answer each control question honestly based on the current configuration: MFA enforcement, password policy, failed-login monitoring, inactive account handling, and log review.
+3. Summarize any findings, list required follow-up actions with owners and dates, select the overall audit status, and submit.
 
 ## Field-by-Field Explanation
-### It Forms Login Controls
-* **Login Controls** (`it_forms_login_controls`, `select_multiple`): Check whether the login controls are functioning correctly.
-  * Options: Yes, No
-  * Hint: Check if the login controls are active and properly configured
+* **Auditor Name** (`auditor_name`, text, required): Who performed the audit.
+* **Audit Date** (`audit_date`, date, required): When the audit was conducted.
+* **System or Application Audited** (`system_name`, text, required): The in-scope system.
+* **Department or Team** (`department`, text, optional): Owner of the system.
+* **Is multi-factor authentication enabled for all users?** (`mfa_enabled`, select_one, required): Whether MFA is enforced.
+* **Has the password policy been reviewed for strength requirements?** (`password_policy_reviewed`, select_one, required): Whether policy requirements were checked.
+* **Is failed-login monitoring and lockout in place?** (`failed_login_monitoring`, select_one, required): Whether failures are logged and acted on.
+* **Are inactive accounts disabled or removed?** (`inactive_account_handling`, select_one, required): Handling of stale or terminated accounts.
+* **Have login logs been reviewed for anomalies?** (`log_review_status`, select_one, required): Outcome of log review.
+* **Summary of Findings** (`findings_summary`, text, optional): Gaps or risks found.
+* **Required Follow-Up Actions** (`follow_up_actions`, text, optional): Corrective steps, owners, due dates.
+* **Overall Audit Status** (`audit_status`, select_one, required): Pass, Pass with issues, or Fail.
 
-### Login Controls Checked
-* **Login Controls Checked** (`login_controls_checked`, `number`): Check if the login controls are checked.
-  * Options: (Not shown)
-  * Hint: Check if the login controls are checked by checking the corresponding box in the system's configuration menu
-
-### Follow Up Actions
-* **Follow Up Actions** (`follow_up_actions`, `select_one`): Check if follow-up actions are required.
-  * Options: Yes, No
-  * Hint: Check if follow-up actions are required based on the system's configuration
-
-### Login Controls Documented
-* **Login Controls Documented** (`login_controls_documented`, `number`): Check if the login controls are documented.
-  * Options: (Not shown)
-  * Hint: Check if the login controls are documented in the system's manual or documentation
-
-### Login Controls Verified
-* **Login Controls Verified** (`login_controls_verified`, `note`): Check if the login controls are verified.
-  * Options: (Not shown)
-  * Hint: Check if the login controls are verified by a third-party auditor
-
-### Login Controls Relevant
-* **Login Controls Relevant** (`login_controls_relevant`, `time`): Check if the login controls are relevant.
-  * Options: (Not shown)
-  * Hint: Check if the login controls are relevant to the system's functionality
-
-### Login Controls Reviewed
-* **Login Controls Reviewed** (`login_controls_reviewed`, `select_multiple`): Check if the login controls are reviewed.
-  * Options: Yes, No
-  * Hint: Check if the login controls are reviewed regularly
-
-### Login Controls Findings
-* **Login Controls Findings** (`login_controls_findings`, `select_multiple`): Check if any findings are reported.
-  * Options: Yes, No
-  * Hint: Check if any findings are reported and documented
-
-### Login Controls Status
-* **Login Controls Status** (`login_controls_status`, `select_one`): Check the status of the login controls.
-  * Options: Active, Inactive
-  * Hint: Check the status of the login controls in the system's configuration menu
-
-### Login Controls Comments
-* **Login Controls Comments** (`login_controls_comments`, `text`): Enter any comments on the login controls.
-  * Options: (Not shown)
-  * Hint: Enter any comments or observations about the login controls
-
-### Login Controls Last Updated
-* **Login Controls Last Updated** (`login_controls_last_updated`, `date`): Check the last update date of the login controls.
-  * Options: (Not shown)
-  * Hint: Check the last update date of the login controls in the system's configuration menu
-
-### Follow Up Action Comments
-* **Follow Up Action Comments** (`follow_up_action_comments`, `text`): Enter any comments on follow-up actions.
-  * Options: (Not shown)
-  * Hint: Enter any comments or observations about follow-up actions
-
-### Follow Up Action Last Updated
-* **Follow Up Action Last Updated** (`follow_up_action_last_updated`, `date`): Check the last update date of follow-up actions.
-  * Options: (Not shown)
-  * Hint: Check the last update date of follow-up actions in the system's configuration menu
-
-### Follow Up Action
-* **Follow Up Action** (`follow_up_action`, `text`): Enter any follow-up actions.
-  * Options: (Not shown)
-  * Hint: Enter any follow-up actions or tasks required for the login controls
-
-### Login Controls Relevant Last Updated
-* **Login Controls Relevant Last Updated** (`login_controls_relevant_last_updated`, `date`): Check the last update date of login controls relevant.
-  * Options: (Not shown)
-  * Hint: Check the last update date of login controls relevant in the system's configuration menu
-
-### Department
-* **Department** (`department`, `select_one`): Check if the login controls are part of a specific department.
-  * Options: Yes, No
-  * Hint: Check if the login controls are part of a specific department
-
-### System
-* **System** (`system`, `select_one`): Check if the login controls are part of a specific system.
-  * Options: Yes, No
-  * Hint: Check if the login controls are part of a specific system
-
-### Login Controls Last Updated
-* **Login Controls Last Updated** (`login_controls_last_updated`, `date`): Check the last update date of login controls.
-  * Options: (Not shown)
-  * Hint: Check the last update date of login controls in the system's configuration menu
-
-### Follow Up Action Status
-* **Follow Up Action Status** (`follow_up_action_status`, `select_one`): Check the status of follow-up actions.
-  * Options: Active, Inactive
-  * Hint: Check the status of follow-up actions in the system's configuration menu
-
-### Follow Up Action
-* **Follow Up Action** (`follow_up_action`, `text`): Enter any follow-up actions.
-  * Options: (Not shown)
-  * Hint: Enter any follow-up actions or tasks required for the login controls
-
-### Login Controls
-* **Login Controls** (`login_controls`, `text`): Enter any login controls or security measures.
-  * Options: (Not shown)
-  * Hint: Enter any login controls or security measures in place
-
-### Tips
-* This form is used to conduct a thorough audit of login controls.
-* Review the system's login controls regularly to ensure they are functioning correctly.
-* Update the form as necessary based on changes to the system's login controls.
+## Before publishing
+Align the checklist items with your organization's actual authentication standards and the specific system in scope; update the options if your environment uses alternative controls such as single sign-on, biometrics, or privileged access management. This form documents an internal review; it does not itself remediate findings and does not certify compliance with any framework such as SOC 2, ISO 27001, or NIST 800-63 unless that determination is made through your formal assessment process. Ensure completed audits are stored securely, access is restricted to authorized personnel, and any credentials, screenshots, or log excerpts attached through other channels are handled separately from this form. Schedule the next review date based on your audit cadence.

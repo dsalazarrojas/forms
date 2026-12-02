@@ -6,65 +6,65 @@ inputSchema:
     - id: 1
       name: project_details
       label: Project Details
-      hint: null
+      hint: Give your project a short name or description
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: smart_home_device
-      label: Smart Home Device
-      hint: null
+      label: Does This Project Include Smart Home Devices?
+      hint: Whether you're adding smart devices
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 3
       name: number_of_devices
       label: Number of Devices
-      hint: null
+      hint: Rough count of devices you plan to install
       type: number
       options: []
       required: false
     - id: 4
       name: device_price_range
-      label: Device Price Range
-      hint: null
+      label: Estimated Price per Device
+      hint: Approximate cost per device in your local currency
       type: number
       options: []
       required: false
     - id: 5
       name: installation_location
       label: Installation Location
-      hint: null
+      hint: Where the devices will be installed, such as a home or office
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: smart_home_budget
       label: Smart Home Budget
-      hint: null
+      hint: Total budget you'd like to work within
       type: number
       options: []
       required: false
     - id: 7
       name: project_start_date
       label: Project Start Date
-      hint: null
+      hint: When you expect to start
       type: date
       options: []
       required: false
     - id: 8
       name: project_end_date
       label: Project End Date
-      hint: null
+      hint: When you expect to finish
       type: date
       options: []
       required: false
     - id: 9
       name: smart_home_pros
-      label: Smart Home Pros
-      hint: null
+      label: Do You Want Smart Home Professionals Involved?
+      hint: Whether you'd like professional installation or help
       type: select_one
       options:
       - 'Yes'
@@ -73,16 +73,17 @@ inputSchema:
     - id: 10
       name: project_status
       label: Project Status
-      hint: null
+      hint: What stage your project is at
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Planning Stage
+      - Ready to Start
+      - In Progress
       required: false
     - id: 11
       name: contact_person
-      label: Contact Person
-      hint: null
+      label: Are You the Primary Contact for This Project?
+      hint: Whether you're the person to follow up with about the quote
       type: select_one
       options:
       - 'Yes'
@@ -91,21 +92,21 @@ inputSchema:
     - id: 12
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Best number to reach the contact person
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: email
       label: Email
-      hint: null
+      hint: Email for the quote and follow-up
       type: email
       options: []
-      required: false
+      required: true
     - id: 14
       name: message
       label: Message
-      hint: null
+      hint: Anything else about your project or budget
       type: text
       options: []
       required: false

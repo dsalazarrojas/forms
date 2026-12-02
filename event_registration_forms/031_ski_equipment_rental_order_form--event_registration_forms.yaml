@@ -1,118 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: ski_equipment_rental_order_form
+    title: Ski Equipment Rental Order Form
     pages:
     - id: 1
-      name: ski_equipment_rental_form
-      label: Ski Equipment Rental Form
-      hint: null
-      type: text
+      name: intro_note
+      label: Rental Reservation
+      hint: Reserve your gear before you arrive - we tune and size everything
+        the night before your first day. No payment is taken through this form;
+        you pay when you pick up.
+      type: note
       options: []
       required: false
     - id: 2
-      name: ski_shops
-      label: Ski Shops
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: rental_duration
-      label: Rental Duration
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Full Name
+      hint: The name for the reservation, matching your ID at pickup.
       type: text
       options: []
       required: true
-    - id: 9
+    - id: 3
       name: customer_email
-      label: Customer Email
-      hint: null
+      label: Email Address
+      hint: We send your confirmation, total quote, and pickup instructions
+        here.
       type: email
       options: []
       required: true
-    - id: 10
+    - id: 4
       name: customer_phone
-      label: Customer Phone
-      hint: null
+      label: Mobile Phone
+      hint: In case our fitter has questions about your sizes.
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 5
       name: rental_items
-      label: Rental Items
-      hint: null
+      label: Equipment Needed
+      hint: Select everything you want to reserve.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Skis with poles
+      - Snowboard
+      - Boots
+      - Helmet
+      - Jacket and pants package
       required: true
-    - id: 12
-      name: total_price
-      label: Total Price
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: payment_method
-      label: Payment Method
-      hint: null
+    - id: 6
+      name: skill_level
+      label: Skiing or Riding Level
+      hint: Helps us match you to the right gear, especially ski length and
+        boot flex.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never skied or ridden before
+      - Beginner (green runs)
+      - Intermediate (blue runs)
+      - Advanced (black runs and beyond)
       required: true
-    - id: 14
-      name: payment_details
-      label: Payment Details
-      hint: null
+    - id: 7
+      name: renter_height
+      label: Height
+      hint: Used to size skis, boards, and clothing - for example 175 cm or
+        5'9".
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: renter_weight
+      label: Weight
+      hint: Used to set ski binding release settings; our technician confirms
+        this at pickup. Optional if you are only reserving clothing.
       type: text
       options: []
       required: false
+    - id: 9
+      name: start_date
+      label: Rental Start Date
+      hint: Your first day on the snow.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: end_date
+      label: Rental End Date
+      hint: Your last day; gear is due back by 6 pm unless arranged otherwise.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: ski_shops
+      label: Pickup Location
+      hint: Where would you like to collect your gear?
+      type: select_one
+      options:
+      - Main Street shop (opens 7:30 am)
+      - Mountain base lodge counter (opens 8 am)
+      - Deliver to my lodging (evening before, local area only)
+      required: true
+    - id: 12
+      name: start_time
+      label: Preferred Pickup Time
+      hint: Roughly when you want to swing by; allow 20 minutes for fitting.
+      type: select_one
+      options:
+      - Early morning (before first lifts)
+      - Midday
+      - Late afternoon (day before your first day)
+      required: true
+    - id: 13
+      name: damage_waiver
+      label: Damage Waiver
+      hint: Covers accidental damage but not loss or theft; full terms at the
+        counter.
+      type: select_one
+      options:
+      - Yes, add the damage waiver
+      - No thanks
+      required: false
+    - id: 14
+      name: payment_method
+      label: How Would You Like to Pay?
+      hint: You pay at pickup or on delivery - nothing is charged now.
+      type: select_one
+      options:
+      - Card at pickup
+      - Cash at pickup
+      - Charge to my resort account
+      required: true
     - id: 15
       name: additional_comments
-      label: Additional Comments
-      hint: null
+      label: Notes or Special Requests
+      hint: Boot sizes if you know them, kids' gear, multi-person bookings, or
+        anything else.
       type: text
       options: []
       required: false

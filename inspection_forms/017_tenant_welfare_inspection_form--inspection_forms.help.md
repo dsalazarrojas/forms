@@ -1,64 +1,41 @@
 # Tenant Welfare Inspection Form - Help Guide
+
 ## Purpose
-This form is used to record and track the welfare and conditions of rental properties during regular inspections. It helps property management teams ensure that properties are well-maintained and address any issues promptly.
+This form is used by property managers and inspectors to record the outcome of a tenant welfare inspection, which checks both the condition of the property and the wellbeing of the tenant. It is filled out by the inspector during or right after the visit and captures the property condition, reported issues, any welfare concerns, and the action required. The record supports maintenance planning and follow-up visits, and helps flag tenants who may need additional support.
 
 ## How To Complete This Form
+To complete this form, follow the steps below:
 
-To complete this form, follow these steps:
-
-1. Select the relevant options for each field, using the following fields as guidance.
-2. Ensure that all required fields are completed, as indicated by the asterisk (\*) symbol.
-3. Enter the required information accurately and thoroughly.
+1. Enter the inspector's name, the inspection date, and the property address and unit.
+2. Enter the tenant's name and assess the overall condition of the property.
+3. Select any maintenance or safety issues found.
+4. Assess the welfare of the tenant, note whether the tenant was present, and describe any concerns.
+5. Select the action required and describe the specific actions planned.
+6. Set a follow-up date if one is scheduled, add any comments, and submit the form.
 
 ## Field-by-Field Explanation
 
-* **Rental Unit Conditions** (`tenant_welfare_inspection_form_page_1`, select_multiple):
-	+ Select one or multiple options from the list to indicate the overall condition of the rental unit.
-* **Tenant Welfare Visits** (tenant_welfare_visits, number):
-	+ Enter the number of welfare visits made during the inspection.
-* **Date of Last Inspection** (date_of_last_inspection, date):
-	+ Enter the date of the last inspection conducted.
-* **Findings** (findings, text):
-	+ Describe any notable findings or issues observed during the inspection.
-* **Action Planned** (action_planned, select_one):
-	+ Select whether an action is planned or not.
-* **Comments** (comments, text):
-	+ Add any additional comments or notes about the inspection.
-* **Next Inspection Date** (next_inspection_date, date):
-	+ Enter the date of the next scheduled inspection.
-* **Completed** (completed, text):
-	+ Add any relevant information about the inspection's completion.
-* **Follow-up Actions** (follow_up_actions, text):
-	+ List any follow-up actions or tasks assigned to maintenance teams.
-* **Follow-up Date** (follow_up_date, date):
-	+ Enter the date of the next follow-up inspection.
-* **Follow-up Status** (follow_up_status, select_one):
-	+ Select the status of the follow-up actions (Active or Inactive).
-* **Next Follow-up Date** (next_follow_up_date, date):
-	+ Enter the date of the next follow-up inspection.
-* **Next Follow-up Status** (next_follow_up_status, select_one):
-	+ Select the status of the next follow-up actions (Active or Inactive).
-* **Follow-up Comments** (follow_up_comments, text):
-	+ Add any comments or notes about the follow-up inspection.
-* **Follow-up Completed** (follow_up_completed, text):
-	+ Indicate whether the follow-up inspection is complete.
-* **Follow-up Comments 2** (follow_up_comments2, text):
-	+ Add any additional comments or notes about the follow-up inspection.
-* **Follow-up Status Comments** (follow_up_status_comments, text):
-	+ Add any comments or notes about the follow-up status.
-* **Tenant ID** (tenant_id, select_one):
-	+ Select whether the tenant is identified as a high-risk or low-risk tenant.
-* **Property ID** (property_id, text):
-	+ Enter any relevant property identification information.
-* **Completed By** (completed_by, text):
-	+ Identify the person completing the form.
-* **Date Completed** (date_completed, date):
-	+ Enter the date the form was completed.
-* **Comments 3** (comments3, text):
-	+ Add any additional comments or notes.
-* **Next Visit Status** (next_visit_status, select_one):
-	+ Select the status of the next visit (Active or Inactive).
-* **Next Visit Comments** (next_visit_comments, text):
-	+ Add any comments or notes about the next visit.
+* **Inspector Name** (`inspector_name`, `text`, required: true): Enter the name of the person completing the inspection.
+* **Inspection Date** (`inspection_date`, `date`, required: true): Select the date the inspection takes place.
+* **Property Address And Unit** (`property_address`, `text`, required: true): Enter the address and unit number of the property being inspected.
+* **Tenant Name** (`tenant_name`, `text`, required: true): Enter the name of the tenant who lives at the property.
+* **Property Condition** (`property_condition`, `select_one`, required: true): Select the overall condition of the property at the time of inspection.
+	+ Options: Good, Fair, Needs Repair, Poor
+* **Reported Issues** (`reported_issues`, `select_multiple`, required: false): Select any maintenance or safety issues found during the inspection.
+	+ Options: Plumbing, Electrical, Heating, Mould Or Damp, Security, Appliances, Other
+* **Welfare Concern Level** (`welfare_concern_level`, `select_one`, required: true): Select the level of welfare concern observed for the tenant.
+	+ Options: None, Minor Concern, Significant Concern, Urgent Concern
+* **Welfare Concerns Description** (`welfare_concerns_description`, `text`, required: false): Describe any welfare concerns observed, such as the tenant's health, safety, or wellbeing.
+* **Tenant Present** (`tenant_present`, `select_one`, required: true): Select whether the tenant was present and spoke with the inspector.
+	+ Options: Yes, No, Not Available
+* **Action Required** (`action_required`, `select_one`, required: true): Select the type of action needed following this inspection.
+	+ Options: No Action, Schedule Repair, Schedule Follow-Up Visit, Refer To Support Services, Emergency Response
+* **Actions Planned** (`actions_planned`, `text`, required: false): Describe the specific actions or repairs planned as a result of the inspection.
+* **Next Follow-Up Date** (`follow_up_date`, `date`, required: false): Select the date for the next visit or repair check, if scheduled.
+* **Comments** (`comments`, `text`, required: false): Add any additional observations or notes about the inspection.
 
-Note: Fields may have different requirements based on the selected options and other fields. Always ensure that all required fields are completed and that information is accurate and complete.
+## Before Publishing
+Before publishing this form, note that welfare concerns about a tenant's health, mental state, or safety involve sensitive personal information, so store the records securely, limit access to staff who need them, and follow your local data protection rules and any safeguarding procedures your organization has. This form records observations and is not a medical or mental-health assessment; if you believe a tenant is at immediate risk of harm, contact emergency services rather than relying on this form, and escalate serious concerns to the appropriate authorities or support services as required by law and policy. Decide who receives urgent-concern results immediately so they are not only read at the next review. Confirm the reported-issues list matches the maintenance categories your team actually uses.
+
+## Tips
+Fill out the form as soon as possible after the visit while details are fresh. If you record a welfare concern, be factual and describe what you observed rather than drawing conclusions, and note whether the tenant was willing to accept support.

@@ -1,57 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: estate_sale_early_access_registration
+    title: Estate Sale Early Access Registration
     pages:
     - id: 1
-      name: sale_details
-      label: sale_details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it should appear on the guest list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: attendee_details
-      label: attendee_details
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Enter the email where you want to receive your entry time confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Enter a mobile number where you can be reached on the day of the sale.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: early_access_appointments
-      label: early_access_appointments
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
       required: false
     - id: 4
-      name: capacity
-      label: capacity
-      hint: null
+      name: estate_sale_name
+      label: Estate Sale Name or Address
+      hint: Enter the estate sale you are requesting early access for, for example the street address or listing title.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: sale_date
+      label: Sale Date
+      hint: Select the first day of the estate sale you want to attend early.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: preferred_early_access_slot
+      label: Preferred Early Access Slot
+      hint: Choose the preview window you prefer. Final assignment depends on capacity.
+      type: select_one
+      options:
+      - Early Morning Preview (8:00 - 9:30 AM)
+      - Mid-Morning Preview (9:30 - 11:00 AM)
+      - Afternoon Preview (1:00 - 2:30 PM)
+      required: true
+    - id: 7
+      name: number_of_guests
+      label: Number of Guests Including Yourself
+      hint: Enter 1 if you are coming alone, or 2 if you are bringing one guest.
       type: number
       options: []
       required: false
-    - id: 5
-      name: registration_details
-      label: registration_details
-      hint: null
+    - id: 8
+      name: identification_type
+      label: How Will You Verify Your Identity at Check-In?
+      hint: Select the photo ID you will bring to verify your registration.
+      type: select_one
+      options:
+      - Driver's License
+      - State ID
+      - Passport
+      - Other Photo ID
+      required: false
+    - id: 9
+      name: accessibility_needs
+      label: Accessibility or Special Access Needs
+      hint: Tell us about any mobility or access needs so we can plan entry flow.
       type: text
       options: []
       required: false
-    - id: 6
-      name: sale_date
-      label: sale_date
-      hint: null
-      type: date
+    - id: 10
+      name: how_heard
+      label: How Did You Hear About This Sale?
+      hint: For example, EstateSales.net, social media, email newsletter, or signage.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: sale_time
-      label: sale_time
-      hint: null
-      type: time
+    - id: 11
+      name: terms_acknowledgment
+      label: Early Access Terms Acknowledgment
+      hint: Confirm you understand this is a request and entry is subject to organizer approval and capacity limits.
+      type: select_one
+      options:
+      - I understand this is a registration request and does not guarantee early access
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes for the Organizer
+      hint: Add anything the organizer should know about your request.
+      type: text
       options: []
       required: false

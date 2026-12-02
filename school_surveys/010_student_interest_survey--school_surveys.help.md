@@ -1,60 +1,29 @@
-<thinking>
-To create an effective user-facing help guide for the "Student Interest Survey" form, we need to consider the following:
-
-*   The form's purpose is to collect information about a student's interests and preferences regarding various school activities, clubs, and subjects.
-*   The form is likely designed to help school administrators and teachers understand students' interests to provide better support and resources.
-*   The form's layout and field structure suggest that it's a self-reporting exercise for students.
-*   To avoid duplication of efforts, we should ensure that this form is not used for other purposes, such as collecting feedback from parents or teachers.
-*   We should also be aware that some fields might be redundant or overlapping due to the form's design.
-
-Given these considerations, we can now create a user-friendly help guide for the "Student Interest Survey" form.
-
 # Student Interest Survey - Help Guide
 
 ## Purpose
-
-The Student Interest Survey is a self-reporting exercise designed to collect information about your interests and preferences regarding various school activities, clubs, and subjects. This information helps school administrators and teachers understand your needs and provide better support and resources.
+The Student Interest Survey collects student preferences about subjects, activities, clubs, and learning styles so teachers and administrators can plan lessons, events, and support more effectively. It is used by students to share what excites them and what help they would like, and by school staff to spot trends and tailor offerings across the school year. The survey is voluntary and focuses on interests, not performance.
 
 ## How To Complete This Form
-
-1.  To start, select the page you wish to complete. The form consists of two pages.
-2.  On the first page, select your interest in school activities such as school events, class parties, school sports, and school music.
-3.  On the second page, select your preferred subjects, including biology, chemistry, math, English, history, and physics.
-4.  For each question, select all that apply.
-5.  Be as specific as possible in your responses, as your answers will help school administrators and teachers make informed decisions about providing support and resources.
-6.  Make sure to review your answers carefully to ensure accuracy.
+1. Select your grade level to help staff understand interest by year group.
+2. Choose the subjects, activities, and clubs that interest you most — select all that apply in each question.
+3. Pick the learning style you enjoy most and briefly describe what you would like to explore this year.
+4. Indicate any support that would help you enjoy school more, add suggestions if you wish, and submit.
 
 ## Field-by-Field Explanation
-
-*   **School Activities** (`school_activities`): Select the school activities that interest you the most.
-*   **Class Parties** (`class_parties`): Select the class parties that interest you the most.
-*   **School Sports** (`school_sports`): Select the school sports that interest you the most.
-*   **School Music** (`school_music`): Select the school music that interests you the most.
-*   **School Events** (`school_events`): Select the school events that interest you the most.
-*   **Biology** (`biology`): Select the biology subjects that interest you the most.
-*   **Chemistry** (`chemistry`): Select the chemistry subjects that interest you the most.
-*   **Math** (`math`): Select the math subjects that interest you the most.
-*   **English** (`english`): Select the English subjects that interest you the most.
-*   **History** (`history`): Select the history subjects that interest you the most.
-*   **Physics** (`physics`): Select the physics subjects that interest you the most.
-*   **School Clubs** (`school_clubs`): Select the school clubs that interest you the most.
-*   **Class Parties** (`class_parties`): Select the class parties that interest you the most.
-*   **School Arts** (`school_arts`): Select the school arts that interest you the most.
-*   **Other** (`other`): Select the other sports that interest you the most.
-*   **Student Feedback** (`student_feedback`): Provide any additional feedback or suggestions you have regarding the school.
-*   **Student Interests** (`student_interests`): Select the student interests that interest you the most.
-*   **Student Expectations** (`student_expectations`): Select the student expectations that interest you the most.
-*   **Student Lessons** (`student_lessons`): Select the student lessons that interest you the most.
-*   **Student Interests 2** (`student_interests_2`): Select the student interests 2 that interest you the most.
-*   **Student Expectations 2** (`student_expectations_2`): Select the student expectations 2 that interest you the most.
-*   **Student Suggests** (`student_suggestions`): Provide any additional suggestions you have regarding the school.
-*   **Student Expectations 3** (`student_expectations_3`): Select the student expectations 3 that interest you the most.
-*   **Student Expectations 4** (`student_expectations_4`): Select the student expectations 4 that interest you the most.
-*   **Student Expectations 5** (`student_expectations_5`): Select the student expectations 5 that interest you the most.
+* **About This Survey** (`survey_intro`, note, optional): Orientation — no response needed.
+* **Grade Level** (`grade_level`, select_one, optional): Current grade from 6 to 12.
+* **Which subjects interest you most?** (`favourite_subjects`, select_multiple, required): Biology, Chemistry, Mathematics, English, History, Physics, Arts and Music, or Physical Education.
+* **Which school activities interest you most?** (`favourite_activities`, select_multiple, optional): Sports, music, art, science club, service, events, student government, or none.
+* **Are there clubs you would like to join?** (`clubs_interest`, select_multiple, optional): Sports, arts, debate, STEM, volunteering, music, or none.
+* **How do you most enjoy learning?** (`learning_style`, select_one, optional): Hands-on, discussion, quiet research, visual, or practice.
+* **What would you like to explore more this school year?** (`future_interests`, text, optional): Free-text curiosity or goals.
+* **What support would help you enjoy school more?** (`support_needed`, select_multiple, optional): Challenge, extra help, creativity, time for hobbies, guidance, or none.
+* **Any suggestions for the school?** (`suggestions`, text, optional): Ideas for lessons, events, or improvements.
 
 ## Tips
+* Select all options that fit — you are not limited to one interest per question.
+* Write suggestions in your own words; even one concrete idea is helpful for planning.
+* If an interest is not listed, mention it in the free-text fields so staff can consider it.
 
-*   Be as specific as possible in your responses.
-*   Review your answers carefully to ensure accuracy.
-*   If you have any questions or need clarification, please reach out to the school administrators or teachers.
-*   The information you provide will help school administrators and teachers make informed decisions about providing support and resources.
+## Before publishing
+Decide whether responses are anonymous or linked to a student record, tell students up front, and keep identifiable data access-controlled in line with your school's student-privacy policy. Do not use this interest survey to grade, rank, or evaluate students, and avoid presenting aggregated results as a measure of ability or satisfaction. Adapt subject, activity, and club options to your actual curriculum and offerings so students see relevant choices, and offer an alternative format for students who need it.

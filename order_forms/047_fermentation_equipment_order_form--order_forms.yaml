@@ -4,60 +4,93 @@ inputSchema:
     title: Fermentation Equipment Order Form
     pages:
     - id: 1
-      name: first_page
-      label: welcome
-      hint: null
+      name: contact_header
+      label: -- Order Contact Information --
+      hint: ""
       type: note
       options: []
       required: false
     - id: 2
       name: customer_name
-      label: name
-      hint: null
+      label: Your name
+      hint: Full name of the person placing the order
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: customer_company
-      label: company
-      hint: null
+      label: Company or brewery
+      hint: Business name, if you are ordering for a company
       type: text
       options: []
       required: false
     - id: 4
       name: customer_email
-      label: email
-      hint: null
+      label: Email address
+      hint: For order confirmation and delivery updates
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: customer_phone
-      label: phone
-      hint: null
+      label: Phone number
+      hint: In case we need to reach you about the order
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
+      name: equipment_header
+      label: -- Equipment Details --
+      hint: ""
+      type: note
+      options: []
+      required: false
+    - id: 7
       name: equipment_type
-      label: type
-      hint: null
+      label: Equipment type
+      hint: Which model are you ordering?
       type: select_one
       options:
       - FerroTank
       - FerroTank Pro
-      required: false
-    - id: 7
+      required: true
+    - id: 8
+      name: tank_size
+      label: Tank size
+      hint: Capacity you need for the unit
+      type: select_one
+      options:
+      - 50 L
+      - 100 L
+      - 200 L
+      - 500 L
+      - 1,000 L
+      required: true
+    - id: 9
+      name: quantity
+      label: Quantity
+      hint: How many units are you ordering
+      type: text
+      options: []
+      required: true
+    - id: 10
       name: equipment_name
-      label: name
-      hint: null
+      label: Tank or accessory name
+      hint: Specific model or accessory name, if it differs from the equipment type
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 11
       name: equipment_description
-      label: description
-      hint: null
+      label: Additional specifications
+      hint: Options, accessories, or custom requirements for your order
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: delivery_notes
+      label: Delivery notes
+      hint: Anything the logistics team should know about delivery
       type: text
       options: []
       required: false

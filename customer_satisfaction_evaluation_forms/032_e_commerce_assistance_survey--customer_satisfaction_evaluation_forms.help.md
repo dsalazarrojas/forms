@@ -1,24 +1,37 @@
-# e_commerce_assistance_survey - Help Guide
+# E-Commerce Support Experience Survey - Help Guide
+
 ## Purpose
-The e_commerce_assistance_survey form is designed to collect customer feedback on their experience with e-commerce services. This form gathers information on specific aspects of the e-commerce platform, including user input, email, phone number, rating, and other optional fields.
+
+This short survey measures how well our support team handled your recent e-commerce question or problem, from checkout issues to returns. It asks what you needed help with, which part of the store was involved, and how satisfied you were with the assistance you received. Responses go directly to the support team lead and are used to coach agents and fix recurring friction points.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide your user input in the designated field.
-2. Enter your email address in the Email field.
-3. If you have a phone number, enter it in the Phone field.
-4. Select your rating from the list of options in the Rating field.
-5. If applicable, enter the date and time of your interaction with the e-commerce platform.
-6. Add any additional notes or comments in the Note field (optional).
-7. If you have feedback on the e-commerce platform, enter it in the E-commerce field (optional).
+1. Describe what you needed help with in a sentence or two.
+2. Enter your email address so we can follow up if your feedback requires action.
+3. Rate the help you received using the five-point satisfaction scale.
+4. Add the date (and approximate time) of your interaction if you remember them.
+5. Tell us what we could have done better, and name the store area involved.
 
 ## Field-by-Field Explanation
-* **User Input** (`user_input`, text, required): Enter your personal experience or feedback about the e-commerce platform.
-* **Email** (`email_input`, email, required): Enter your email address to allow us to contact you for further assistance.
-* **Phone** (`phone_input`, text, optional): If you have a phone number, enter it to allow us to contact you more easily.
-* **Rating** (`rating_input`, select_one, required): Select one of the options to rate your overall experience with the e-commerce platform.
-* **Date** (`date_input`, date, optional): If you can remember the date of your interaction with the e-commerce platform, enter it.
-* **Time** (`time_input`, time, optional): If you can recall the time of your interaction with the e-commerce platform, enter it.
-* **Note** (`note_input`, note, optional): Add any additional notes or comments about your experience.
-* **E-commerce** (`e_commerce_input`, text, optional): If you have any feedback or suggestions on the e-commerce platform, enter it here.
+
+* **What Did You Need Help With?** (text, required): The question or problem you brought to support.
+* **Email Address** (email, required): Follow-up channel for actionable feedback.
+* **Phone Number** (text): Optional callback number.
+* **How Would You Rate the Help You Received?** (select_one, required): Very Satisfied through Very Dissatisfied.
+* **Date of Your Support Interaction** (date): When you contacted us.
+* **Approximate Time of Interaction** (time): Rough time of day; skip if unknown.
+* **What Could We Have Done Better?** (text): Open feedback for the support team lead.
+* **Store Area Involved** (text): Checkout, tracking, returns, product pages, account, and so on.
+
+## Tips
+
+* Mention any ticket or order number from your original conversation — it lets us connect your survey to the exact interaction.
+* Be candid in the improvement field; specific criticism changes processes, vague praise does not.
+* If your issue is still unresolved, say so plainly — unresolved issues flagged here get priority review.
+
+## Before publishing
+
+- Send this survey within 24–48 hours of a closed support conversation; response quality collapses after a week.
+- Decide whether ratings trigger alerts: a Very Dissatisfied score with no follow-up owner wastes the only signal that matters.
+- Keep the email field optional if you want higher completion rates from guest shoppers — but note you then cannot close the loop individually.
+- Store responses with the related ticket IDs so trends can be analyzed per store area over time.

@@ -1,37 +1,61 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: thanksgiving potluck invitation form
+    title: Thanksgiving Potluck RSVP
     pages:
     - id: 1
-      name: form
-      label: thanksgiving potluck invitation form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the name of the guest responding for this party.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form
-      label: rsvp details
-      hint: null
+      name: email
+      label: Email Address
+      hint: Enter an email where the host can send the address and any last-minute updates.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: will_attend
+      label: Will You Attend?
+      hint: Let the host know whether you can join the potluck.
+      type: select_one
+      options:
+      - Yes, I'll Be There
+      - No, I Can't Make It
+      required: true
+    - id: 4
+      name: number_of_guests
+      label: Number of Guests
+      hint: Select how many people are in your party, including yourself.
+      type: select_one
+      options:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+      - 5 or more
+      required: false
+    - id: 5
+      name: dish_to_bring
+      label: What Will You Bring?
+      hint: Tell the host what dish you plan to bring so they can balance the menu.
       type: text
       options: []
       required: false
-    - id: 3
-      name: form
-      label: additional details
-      hint: null
+    - id: 6
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: Optional. Note any allergies or dietary restrictions for your party.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: comments
+      label: Additional Comments
+      hint: Optional. Add any other notes for the host.
       type: text
       options: []
       required: false

@@ -1,184 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: sports_trading_card_royalty_tracking_checklist
+    title: Sports Trading Card Royalty Tracking Checklist
     pages:
     - id: 1
-      name: licensing_periods
-      label: Licensing Periods
-      hint: null
+      name: licensee_company_name
+      label: Licensee Company Name
+      hint: The card manufacturer or distributor whose royalty file you are reviewing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reporting_progress
-      label: Reporting Progress
-      hint: null
+      name: license_agreement_number
+      label: License Agreement Number
+      hint: The contract reference covering this royalty stream, if your office tracks
+        one.
       type: text
       options: []
       required: false
     - id: 3
-      name: royalty_payment_status
-      label: Royalty Payment Status
-      hint: null
+      name: athlete_or_property_name
+      label: Athlete Or Licensed Property
+      hint: The player, team, or property whose licensed image this royalty relates
+        to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: reporting_status_date
-      label: Reporting Status Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: reporting_status_time
-      label: Reporting Status Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: reporting_status
-      label: Reporting Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 7
-      name: payment_status
-      label: Payment Status
-      hint: null
+      name: reporting_quarter
+      label: Reporting Quarter
+      hint: Which quarter of the license year this checklist covers.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Q1 (January - March)
+      - Q2 (April - June)
+      - Q3 (July - September)
+      - Q4 (October - December)
+      required: true
+    - id: 5
+      name: reporting_year
+      label: Reporting Year
+      hint: The calendar year the quarter falls in.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: report_due_date
+      label: Report Due Date
+      hint: When the licensee's quarterly statement was contractually due.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: sales_report_status
+      label: Sales Report Received?
+      hint: Whether the quarterly sales statement arrived complete.
+      type: select_one
+      options:
+      - Received and complete
+      - Received but incomplete
+      - Not received
+      required: true
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: report_received_date
+      label: Report Received Date
+      hint: Leave blank if the report has not arrived yet.
+      type: date
       options: []
       required: false
     - id: 9
-      name: comments_additional
-      label: Additional Comments
-      hint: null
-      type: note
+      name: royalty_amount_reported
+      label: Royalty Amount Reported
+      hint: The royalty figure from the licensee's statement, in dollars.
+      type: number
       options: []
       required: false
     - id: 10
-      name: reporting_date
-      label: Reporting Date
-      hint: null
+      name: payment_status
+      label: Payment Status
+      hint: Where the actual money stands for this quarter.
+      type: select_one
+      options:
+      - Paid in full
+      - Partially paid
+      - Not received
+      - Under dispute
+      required: true
+    - id: 11
+      name: payment_date
+      label: Payment Date
+      hint: When the payment cleared, once it does.
       type: date
       options: []
       required: false
-    - id: 11
-      name: reporting_time
-      label: Reporting Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 12
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
+      name: audit_flags
+      label: Audit Flags
+      hint: Tick every issue noticed during the review. Choose none only when everything
+        checks out.
+      type: select_multiple
+      options:
+      - Statement submitted late
+      - Figures look inconsistent with prior quarters
+      - Product samples not provided
+      - Unauthorized use suspected
+      - No issues found
       required: false
     - id: 13
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: follow_up_action
+      label: Follow-Up Action Needed
+      hint: What happens next based on this review.
+      type: select_one
+      options:
+      - None
+      - Send reminder letter
+      - Request corrected statement
+      - Escalate to legal counsel
+      - Schedule audit call
+      required: true
     - id: 14
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: reviewed_by
+      label: Reviewed By
+      hint: The royalties team member completing this checklist.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
+      name: review_date
+      label: Review Date
+      hint: The day this checklist was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 16
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_title
-      label: Contact Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_name2
-      label: Contact Name2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_name3
-      label: Contact Name3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_name4
-      label: Contact Name4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_name5
-      label: Contact Name5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_name6
-      label: Contact Name6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_name7
-      label: Contact Name7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contact_name8
-      label: Contact Name8
-      hint: null
+      name: notes
+      label: Notes
+      hint: Context worth remembering next quarter, such as promised corrections or
+        staffing changes at the licensee.
       type: text
       options: []
       required: false

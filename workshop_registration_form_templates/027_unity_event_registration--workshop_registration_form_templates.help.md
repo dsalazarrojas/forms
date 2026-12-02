@@ -1,29 +1,30 @@
 # Unity Event Registration - Help Guide
+
 ## Purpose
-The Unity Event Registration form is used to collect information from users who want to attend or participate in Unity events. This form helps event organizers collect relevant details from attendees, such as their names, email addresses, and roles within the event.
+This registration collects attendee details for Unity community events such as workshops, conferences, meetups, and retreats. It is used by participants to reserve a place and by organizers to plan sessions, accessibility, and staffing. The form gathers contact information, role, session interests, and permissions in one place so check-in and programming run smoothly.
 
 ## How To Complete This Form
-1. Fill out the required fields:
-	* First name
-	* Email
-2. Select your interests and accessibility needs for the event
-3. Choose your role in the event (e.g., participant, organizer, or volunteer)
-4. Confirm your email address, name, and role
-5. Confirm your interest in attending the event
+Enter your full name, email, and optional phone, then select your role and organization if applicable. Choose the event format and mark session interests and dates you plan to attend. Add accessibility or dietary needs, an emergency contact, how you heard about the event, additional notes, photo consent, and confirm agreement to the code of conduct before submitting.
 
 ## Field-by-Field Explanation
-* **First Name** (`name`, `text`, required): Enter your first name as it appears on your official documents.
-* **Email** (`email`, `email`, required): Enter your official email address.
-* **Session Interests** (`attendee_session_interests`, `select_multiple`, optional): Select the sessions you are interested in attending by choosing 'Yes' for each relevant session.
-* **Accessibility Needs** (`accessibility_needs`, `select_multiple`, optional): Select any accessibility needs you have by choosing 'Yes' for each applicable need.
-* **Role** (`role`, `select_one`, optional): Choose your role in the event (e.g., participant, organizer, or volunteer).
-* **Event Type** (`event_type`, `select_one`, optional): If applicable, choose the type of event (e.g., conference, meetup, or workshop).
-* **Date** (`date`, `date`, optional): Enter the date of the event if it's been determined by the event organizer.
-* **Time** (`time`, `time`, optional): Enter the time of the event if it's been determined by the event organizer.
-* **Note** (`note`, `note`, optional): Add any additional comments or information about the event.
-* **Confirm Email** (`confirm_email`, `select_one`, optional): Confirm that your email address is correct.
-* **Confirm Name** (`confirm_name`, `text`, optional): Confirm your name as it appears on your official documents.
-* **Confirm Role** (`confirm_role`, `select_one`, optional): Confirm your role in the event.
-* **Confirm Event Type** (`confirm_event_type`, `select_one`, optional): Confirm the type of event.
-* **Confirm Date** (`confirm_date`, `select_one`, optional): Confirm the date of the event.
-* **Confirm Time** (`confirm_time`, `select_one`, optional): Confirm the time of the event.
+* **Full Name** (`full_name`, text, required): Name for badge and attendee list — use the name you want hosts to call you.
+* **Email Address** (`email`, email, required): Where confirmations and updates will be sent; check spelling carefully.
+* **Phone Number** (`phone`, text, optional): Optional day-of contact for logistics; leave blank if you prefer email.
+* **Your Role At the Event** (`attendee_role`, select one, required): Whether you attend as participant, volunteer, organizer, or speaker so staff can assign credentials.
+* **Organization or Community** (`organization`, text, optional): Group or congregation you represent, if any.
+* **Event Format You Are Joining** (`event_type_interest`, select one, optional): Workshop, conference, meetup, or retreat — helps route you to the right schedule.
+* **Session Interests** (`session_interests`, select multiple, optional): Check leadership, mindfulness, arts, community building, youth programs, or other areas that interest you.
+* **Dates You Plan to Attend** (`attendance_dates`, select multiple, optional): Full event or specific days; choose Specific Dates Noted in Comments if your schedule is split and explain in notes.
+* **Accessibility or Dietary Needs** (`accessibility_needs`, text, optional): Mobility, hearing, vision, dietary, or other accommodations that would help you participate — be as specific as you wish.
+* **Emergency Contact** (`emergency_contact`, text, optional): Name and phone of a contact available during event hours.
+* **How Did You Hear About This Event** (`how_heard`, select one, optional): Helps organizers understand outreach — choose the closest match.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else organizers should know, such as roommate requests or arrival time.
+* **Photo Consent** (`photo_consent`, select one, optional): Choose whether photos including you may be used in recaps and updates; you can withdraw later by contacting organizers.
+* **Agreement** (`agreement`, select one, required): You confirm information is accurate and you will follow the event code of conduct.
+
+## Before publishing
+Customize session topics, dates, and the code of conduct link to the specific Unity gathering before you publish — do not reuse a generic placeholder. Include your privacy notice explaining how contact and emergency details are stored and when they are deleted, and confirm that photo use is optional and revocable. Request only the data needed for this event, store responses with access limited to the organizing team, and provide a contact for accessibility questions. Do not imply affiliation with Unity Technologies or any other entity unless formally approved.
+
+## Tips
+* Register with the email you will check up to the event day so you receive schedule changes.
+* Use the notes field for partial attendance so staff can hold your place correctly.

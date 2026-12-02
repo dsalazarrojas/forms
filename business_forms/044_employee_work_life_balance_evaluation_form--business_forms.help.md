@@ -1,41 +1,30 @@
-# employee_work_life_balance_evaluation_form - Help Guide
-
+# Employee Work Life Balance Evaluation Form - Help Guide
 ## Purpose
-This form is designed to help management evaluate an employee's work-life balance, job satisfaction, and manager support. It gathers information on various aspects of the employee's job and work experience to provide valuable insights for employee development and well-being.
+This form collects employees' views on their work-life balance, job satisfaction, and the support they receive from their manager. HR and management use the responses to spot patterns — such as departments with high workloads or low flexibility — and to inform well-being and retention initiatives. Responses should be honest, since the goal is to understand the employee experience rather than to evaluate individual performance. One form is completed per employee per review period.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1.  Start by reviewing each page of the form, as each page corresponds to a specific aspect of your work experience.
-2.  For each field, provide your honest and detailed response, using the available scale or text boxes as necessary.
-3.  Be as accurate as possible when answering each question, as your responses will help management understand your job satisfaction and work-life balance.
-4.  If you have any additional comments or feedback, please use the "Comments" fields provided.
+1. Enter your organization, department, and job title.
+2. Enter your average weekly work hours.
+3. Rate your work-life balance, job satisfaction, and manager support on a scale from 1 to 10.
+4. Answer whether your workload is manageable and whether flexible scheduling is available.
+5. Add comments about challenges, manager support, and suggested improvements.
+6. Submit the form.
 
 ## Field-by-Field Explanation
 
-*   **Company Name** (`company_name`, text, required: false): Please provide the name of your company.
-*   **Role** (`role`, select_one, required: false): Choose the option that best describes your job role.
-*   **Job Title** (`job_title`, text, required: false): Enter your job title or position.
-*   **Work Hours** (`work_hours`, number, required: false): Enter your average work hours per week.
-*   **Job Satisfaction** (`job_satisfaction`, number, required: false): Rate your job satisfaction on a scale of 1-10.
-*   **Work-Life Balance** (`work_life_balance`, number, required: false): Rate your work-life balance on a scale of 1-10.
-*   **Work-Life Balance Comments** (`work_life_balance_comments`, note, required: false): Provide any additional comments or feedback on your work-life balance.
-*   **Manager Support** (`manager_support`, text, required: false): Enter any comments or feedback on your manager's support.
-*   **Employee Satisfaction** (`employee_satisfaction`, select_one, required: false): Choose the option that best describes your overall satisfaction.
-*   **Job Satisfaction Scale** (`job_satisfaction_scale`, number, required: false): Rate your job satisfaction on a scale of 1-10.
-*   **Employee Satisfaction Scale** (`employee_satisfaction_scale`, number, required: false): Rate your overall satisfaction on a scale of 1-10.
-*   **Work-Life Balance Scale** (`work_life_balance_scale`, number, required: false): Rate your work-life balance on a scale of 1-10.
-*   **Work-Life Balance Scale Comments** (`work_life_balance_scale_comments`, note, required: false): Provide any additional comments or feedback on your work-life balance scale.
-*   **Manager Support Comments** (`manager_support_comments`, note, required: false): Enter any comments or feedback on your manager's support.
-*   **Employee Satisfaction Comments** (`employee_satisfaction_comments`, note, required: false): Provide any additional comments or feedback on your overall satisfaction.
-*   **Work-Life Balance Comments** (`work_life_balance_comments`, note, required: false): Enter any comments or feedback on your work-life balance.
-*   **Job Satisfaction Comments** (`job_satisfaction_comments`, note, required: false): Provide any comments or feedback on your job satisfaction.
-*   **Work-Life Balance Scale Comments** (`work_life_balance_scale_comments`, note, required: false): Enter any comments or feedback on your work-life balance scale.
-*   **Manager Support Scale** (`manager_support_scale`, number, required: false): Rate your manager's support on a scale of 1-10.
-*   **Employee Satisfaction Scale** (`employee_satisfaction_scale`, number, required: false): Rate your overall satisfaction on a scale of 1-10.
-*   **Work-Life Balance Rating** (`work_life_balance_rating`, number, required: false): Rate your work-life balance on a scale of 1-10.
-*   **Job Satisfaction Rating** (`job_satisfaction_rating`, number, required: false): Rate your job satisfaction on a scale of 1-10.
-*   **Comments** (`comments`, note, required: false): Enter any additional comments or feedback.
+* **Company Name** (text): Enter the name of your organization.
+* **Department** (text): Optional. Enter the department you work in.
+* **Job Title** (text): Enter your job title or position.
+* **Average Work Hours per Week** (number): Enter your average number of work hours per week.
+* **Work-Life Balance Rating** (number): Rate your current work-life balance from 1 (very poor) to 10 (excellent).
+* **Job Satisfaction Rating** (number): Rate your overall job satisfaction from 1 (very dissatisfied) to 10 (very satisfied).
+* **Manager Support Rating** (number): Rate the support you receive from your manager from 1 (no support) to 10 (strong support).
+* **Is Your Workload Manageable?** (select one): Select whether you feel your current workload is manageable.
+* **Is Flexible Scheduling Available to You?** (select one): Select whether you have access to flexible scheduling or remote work options.
+* **Work-Life Balance Challenges** (note): Describe any challenges that make it hard to balance work and personal life.
+* **Manager Support Comments** (note): Add any feedback about the support you receive from your manager.
+* **Suggested Improvements** (note): Share suggestions that would improve your work-life balance or well-being.
+* **Additional Comments** (note): Add any other feedback about your work experience.
 
-By following these steps and explanations, you will be able to complete this form accurately and provide valuable insights for your management team.
+## Before publishing
+This form collects sensitive employee opinions, so submissions must be restricted to HR and the leaders responsible for well-being initiatives — never shared in a way that identifies individual respondents. If responses will be summarized for managers, report only aggregated results and make clear in the form's introduction whether responses are anonymous or confidential so employees answer candidly. This form is an internal well-being evaluation and does not substitute for a formal workplace risk assessment or a legally mandated survey, and it does not guarantee that requested changes will be implemented. Ensure participation is voluntary and that declining to respond has no effect on employment standing.

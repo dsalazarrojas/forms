@@ -1,79 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: general incident report form
+    title: General Incident Report Form
     pages:
     - id: 1
-      name: incident_details
-      label: Incident Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: incident_location
-      label: Incident Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: incident_date
-      label: Date
-      hint: null
+      label: Incident Date
+      hint: Select the date when the incident occurred.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 2
       name: incident_time
-      label: Time
-      hint: null
+      label: Incident Time
+      hint: Enter the approximate time the incident occurred.
       type: time
       options: []
-      required: false
-    - id: 5
-      name: witness_names
-      label: Witness Names
-      hint: Enter names of those involved
-      type: select_multiple
+      required: true
+    - id: 3
+      name: incident_location
+      label: Incident Location
+      hint: Enter the specific location where the incident happened.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: incident_type
+      label: Incident Type
+      hint: Choose the category that best describes the incident.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
+      - Injury or Illness
+      - Property Damage
+      - Near Miss
+      - Security Concern
+      - Environmental Issue
+      - Other
+      required: true
+    - id: 5
       name: incident_description
-      label: Description
-      hint: Briefly describe what happened
+      label: Description of Incident
+      hint: Describe what happened in chronological order, including what you observed.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: witnesses
+      label: Witnesses
+      hint: List names and contact details of anyone who saw the incident.
       type: text
       options: []
       required: false
     - id: 7
-      name: incident_notes
-      label: Notes
-      hint: Enter any additional notes about the incident
+      name: immediate_action
+      label: Immediate Action Taken
+      hint: Describe first aid, evacuation, or other steps taken right after the incident.
       type: text
       options: []
       required: false
     - id: 8
-      name: report_type
-      label: Report Type
-      hint: null
-      type: select_one
-      options:
-      - Emergency
-      - Non-emergency
-      required: false
-    - id: 9
       name: reported_by
       label: Reported By
-      hint: null
+      hint: Enter your full name as the person submitting this report.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: reported_by_email
+      label: Reporter Email
+      hint: Enter your email so the safety team can follow up.
       type: email
       options: []
-      required: false
+      required: true
     - id: 10
       name: reported_on
-      label: Reported On
-      hint: null
+      label: Report Date
+      hint: Date you are submitting this report.
       type: date
       options: []
-      required: false
+      required: true

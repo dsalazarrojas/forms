@@ -1,58 +1,89 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: creative_agency_contract_extension_form
+    title: Creative Agency Contract Extension Form
     pages:
     - id: 1
-      name: extension_request
-      label: extension_request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: contract_terms
-      label: contract_terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Name
+      hint: Enter the full name of the client or company requesting the extension
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: client_email
+      label: Client Email
+      hint: Enter the email where extension documents should be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: agency_contact
+      label: Agency Contact
+      hint: Enter the name of the agency representative managing the account
       type: text
       options: []
       required: false
     - id: 4
-      name: agency_terms
-      label: agency_terms
-      hint: null
-      type: text
+      name: original_contract_date
+      label: Original Contract Date
+      hint: Enter the date the current contract was signed
+      type: date
       options: []
       required: false
     - id: 5
+      name: current_end_date
+      label: Current End Date
+      hint: Enter the end date of the current agreement
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: requested_end_date
+      label: Requested New End Date
+      hint: Enter the proposed end date after the extension
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: extension_scope
+      label: Extension Scope
+      hint: Select the category that best describes the extension
+      type: select_one
+      options:
+      - Term extension only (same scope and rates)
+      - Additional deliverables or campaigns
+      - Revised scope or reduced deliverables
+      - Renewal with updated rates and terms
+      required: true
+    - id: 8
       name: deliverables
-      label: deliverables
-      hint: null
+      label: Deliverables and Services
+      hint: List the deliverables, campaigns, or services covered by the extension
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: additional_terms
+      label: Additional Terms or Conditions
+      hint: Note any changes to rates, revision limits, or ownership terms
       type: text
       options: []
       required: false
-    - id: 6
+    - id: 10
+      name: client_approval
+      label: Client Approval
+      hint: Indicate the client's position on the proposed extension terms
+      type: select_one
+      options:
+      - Client approves the extension as described
+      - Client requests changes before approving
+      - Client does not approve at this time
+      required: true
+    - id: 11
       name: review_date
-      label: review_date
-      hint: null
+      label: Review Meeting Date
+      hint: Enter the date when both parties will review the amended agreement
       type: date
       options: []
       required: false

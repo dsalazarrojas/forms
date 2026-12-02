@@ -1,114 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: protect_a_bed_surefit_new_dealer_application_net_30
+    title: Protect-A-Bed New Dealer Application
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the applicant's first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the applicant's last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter a business email where we can reach the applicant.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where the applicant can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: dealer_name
-      label: Dealer Name
-      hint: null
+      label: Business Name
+      hint: Enter the legal business name that will appear on the dealer account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Business Address
+      hint: Enter the street address of the business.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: city
       label: City
-      hint: null
+      hint: Enter the city where the business is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: state
-      label: State
-      hint: null
+      label: State or Province
+      hint: Enter the state or province.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP or Postal Code
+      hint: Enter the ZIP or postal code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: country
       label: Country
-      hint: null
+      hint: Select the country where the business operates.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - United States
+      - Canada
+      - Mexico
+      - United Kingdom
+      - Other
+      required: true
     - id: 11
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
+      name: business_type
+      label: Business Type
+      hint: Optional. Select the type of business you operate.
+      type: select_one
+      options:
+      - Retail store
+      - Online store
+      - Furniture or mattress store
+      - Department store
+      - Other
       required: false
     - id: 12
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
+      name: product_interest
+      label: Product Lines of Interest
+      hint: Optional. Select the product lines you would like to carry.
+      type: select_multiple
+      options:
+      - Mattress protectors
+      - Bedding accessories
+      - Pillows
+      - Kids products
+      - Other
       required: false
     - id: 13
-      name: time_of_birth
-      label: Time of Birth
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
       name: nda_signed
-      label: NDA Signed
-      hint: null
+      label: Distributor Agreement
+      hint: Confirm whether the applicant has reviewed the distributor agreement and terms.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
+      - Yes, I have reviewed the distributor agreement
+      - No, I have not reviewed it yet
+      required: true
+    - id: 14
       name: terms_condition
       label: Terms and Conditions
-      hint: null
-      type: note
-      options: []
-      required: false
+      hint: Select whether the applicant agrees to the dealer terms and conditions.
+      type: select_one
+      options:
+      - I agree to the terms and conditions
+      - I do not agree
+      required: true

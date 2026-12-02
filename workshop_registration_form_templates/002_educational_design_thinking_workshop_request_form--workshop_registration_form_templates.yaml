@@ -15,58 +15,75 @@ inputSchema:
     title: Educational Design Thinking Workshop Request Form
     pages:
     - id: 1
-      name: workshop_request_form
-      label: Workshop Request Form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your name, so we know who to contact about this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where we will send the workshop proposal and any scheduling questions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: dates
-      label: Dates
-      hint: null
+      name: school_name
+      label: School or Organization
+      hint: The school, district, or organization requesting the workshop.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: goals
-      label: Goals
-      hint: null
+      name: group_description
+      label: Group Description
+      hint: Optional. Tell us who will attend, such as a grade level or a specific class.
       type: text
       options: []
       required: false
     - id: 5
-      name: workshop_logistics
-      label: Workshop Logistics
-      hint: null
-      type: text
+      name: estimated_attendees
+      label: Estimated Number of Attendees
+      hint: How many students or participants you expect in the workshop.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: custom_questions
-      label: Custom Questions
-      hint: null
+      name: preferred_dates
+      label: Preferred Dates
+      hint: Give us a few dates that work, for example two weekdays in May.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: form_builder
-      label: Form Builder
-      hint: null
-      type: text
-      options: []
+      name: workshop_format
+      label: Preferred Format
+      hint: Optional. Select how you would like the workshop delivered.
+      type: select_one
+      options:
+      - In-Person
+      - Virtual
+      - Hybrid
       required: false
     - id: 8
-      name: organized_data_collection
-      label: Organized Data Collection
-      hint: null
-      type: text
+      name: workshop_goals
+      label: Workshop Goals
+      hint: Describe what you want participants to learn or take away from the workshop.
+      type: note
+      options: []
+      required: true
+    - id: 9
+      name: logistics
+      label: Logistics and Location
+      hint: Optional. Share the location, session length, room setup, or materials you have in mind.
+      type: note
+      options: []
+      required: false
+    - id: 10
+      name: additional_questions
+      label: Questions or Custom Requests
+      hint: Optional. Anything else you would like the facilitators to know or to prepare.
+      type: note
       options: []
       required: false

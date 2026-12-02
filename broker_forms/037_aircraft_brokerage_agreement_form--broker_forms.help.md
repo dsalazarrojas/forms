@@ -1,7 +1,7 @@
 # Aircraft Brokerage Agreement Form - Help Guide
 
 ## Purpose
-This form is used to document and outline the terms and conditions of the aircraft brokerage agreement between the broker and the client.
+This form documents the terms of an aircraft brokerage agreement between a broker (or brokerage firm) and a client who is buying, selling, or both. It is used at the start of an engagement to record the aircraft details, pricing, commission structure, and the responsibilities of each party. The form collects the broker's and client's contact and licensing details, the aircraft's identification, the agreed price and commission, and the terms around marketing, showings, earnest money, closing costs, and termination.
 
 ## How To Complete This Form
 
@@ -29,7 +29,7 @@ This form is used to document and outline the terms and conditions of the aircra
 *   **Aircraft Registration** (`aircraft_registration`): The N-number or tail number of the aircraft.
 *   **Aircraft Serial Number** (`aircraft_serial`): The manufacturer's serial number of the aircraft.
 *   **Listing Price (USD)** (`listing_price`): The asking price of the aircraft.
-*   **Minimum Acceptable Price (USD)** (`minimum_acceptable_price`): The lowest price the client is willing to pay.
+*   **Minimum Acceptable Price (USD)** (`minimum_acceptable_price`): For a seller, the lowest price they are willing to accept.
 *   **Commission Rate (%)** (`commission_rate`): The commission percentage paid to the broker or brokerage firm.
 *   **Commission Structure** (`commission_structure`): How the commission is calculated (Percentage of sale price, Fixed fee, Tiered structure, or Other).
 *   **Exclusive Agreement** (`exclusive_agreement`): Whether this agreement is exclusive or not.
@@ -47,6 +47,14 @@ This form is used to document and outline the terms and conditions of the aircra
 *   **Broker Signature** (`broker_signature`): A digital signature of the broker or brokerage firm.
 *   **Client Signature** (`client_signature`): A digital signature of the client.
 *   **Witness Signature** (`witness_signature`): An optional witness signature.
+
+## Before Publishing
+
+- This form records the parties' agreed terms but is not by itself a legally enforceable contract. Have the final agreement reviewed by an attorney familiar with aircraft brokerage in the governing jurisdiction before it is executed.
+- Confirm the broker's license number is valid for the jurisdiction where the transaction takes place, since aircraft brokerage may be subject to specific licensing or registration rules.
+- The "Client Type" field allows Buyer, Seller, or Both, but some fields only make sense for one side (for example, "Minimum Acceptable Price" applies to a seller). Make sure the pricing, commission, and disclosure fields fit the selected client type, or use separate versions of the form for each.
+- Aircraft transactions involve specific disclosures (maintenance history, airworthiness status, liens, and registration-country rules). Confirm these are reflected in the Disclosure Requirements field before the form is used.
+- The signatures here are typed acknowledgments. Verify whether the transaction requires a wet signature or notarization to be accepted for its intended purpose.
 
 **Tips:**
 

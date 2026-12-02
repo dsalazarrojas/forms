@@ -4,51 +4,54 @@ inputSchema:
     title: Intonation Patterns Assessment
     pages:
     - id: 1
-      name: main_page
-      label: main-page
-      hint: null
+      name: assessor_first_name
+      label: Assessor First Name
+      hint: Your first name, so results can be attributed correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: main_page_question_one
-      label: first-name
-      hint: null
+      name: assessor_last_name
+      label: Assessor Last Name
+      hint: Your last name, so results can be attributed correctly.
       type: text
       options: []
       required: true
     - id: 3
-      name: main_page_question_one
-      label: last-name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: main_page_question_one
-      label: email
-      hint: null
+      name: assessor_email
+      label: Assessor Email
+      hint: Your professional email address for follow-up questions.
       type: email
       options: []
       required: true
+    - id: 4
+      name: first_sentence
+      label: First Sentence
+      hint: Type the first sentence from the speech sample you are evaluating.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: main_page_question_two
-      label: first-sentence
-      hint: null
+      name: last_sentence
+      label: Last Sentence
+      hint: Type the last sentence from the speech sample you are evaluating.
       type: text
       options: []
       required: true
     - id: 6
-      name: main_page_question_two
-      label: last-sentence
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: first_sentence_structure
+      label: First Sentence Structure
+      hint: Choose the intonation pattern observed in the first sentence.
+      type: select_one
+      options:
+      - Intonation rise
+      - Intonation fall
+      - Even intonation
+      required: true
     - id: 7
-      name: main_page_question_two
-      label: first-sentence-sentence-structure
-      hint: null
+      name: last_sentence_structure
+      label: Last Sentence Structure
+      hint: Choose the intonation pattern observed in the last sentence.
       type: select_one
       options:
       - Intonation rise
@@ -56,19 +59,19 @@ inputSchema:
       - Even intonation
       required: true
     - id: 8
-      name: main_page_question_two
-      label: last-sentence-sentence-structure
-      hint: null
-      type: select_one
+      name: first_sentence_rhythm
+      label: First Sentence Rhythm
+      hint: Select the rhythm characteristics observed in the first sentence.
+      type: select_multiple
       options:
-      - Intonation rise
-      - Intonation fall
-      - Even intonation
+      - Natural
+      - Articulated
+      - Unarticulated
       required: true
     - id: 9
-      name: main_page_question_two
-      label: first-sentence-rhythm
-      hint: null
+      name: last_sentence_rhythm
+      label: Last Sentence Rhythm
+      hint: Select the rhythm characteristics observed in the last sentence.
       type: select_multiple
       options:
       - Natural
@@ -76,19 +79,20 @@ inputSchema:
       - Unarticulated
       required: true
     - id: 10
-      name: main_page_question_two
-      label: last-sentence-rhythm
-      hint: null
+      name: first_sentence_stress
+      label: First Sentence Stress
+      hint: Select the stress patterns observed in the first sentence.
       type: select_multiple
       options:
-      - Natural
-      - Articulated
-      - Unarticulated
+      - Primary
+      - Secondary
+      - Both
+      - Neither
       required: true
     - id: 11
-      name: main_page_question_three
-      label: first-sentence-stress
-      hint: null
+      name: last_sentence_stress
+      label: Last Sentence Stress
+      hint: Select the stress patterns observed in the last sentence.
       type: select_multiple
       options:
       - Primary
@@ -97,34 +101,33 @@ inputSchema:
       - Neither
       required: true
     - id: 12
-      name: main_page_question_three
-      label: last-sentence-stress
-      hint: null
-      type: select_multiple
-      options:
-      - Primary
-      - Secondary
-      - Both
-      - Neither
+      name: first_sentence_pitch
+      label: First Sentence Pitch
+      hint: Enter the measured pitch value for the first sentence, if available.
+      type: number
+      options: []
       required: true
     - id: 13
-      name: main_page_question_four
-      label: first-sentence-pitch
-      hint: null
+      name: last_sentence_pitch
+      label: Last Sentence Pitch
+      hint: Enter the measured pitch value for the last sentence, if available.
       type: number
       options: []
       required: true
     - id: 14
-      name: main_page_question_four
-      label: last-sentence-pitch
-      hint: null
-      type: number
-      options: []
+      name: first_sentence_volume
+      label: First Sentence Volume
+      hint: Select the volume level observed in the first sentence.
+      type: select_multiple
+      options:
+      - Low
+      - Medium
+      - High
       required: true
     - id: 15
-      name: main_page_question_four
-      label: first-sentence-volume
-      hint: null
+      name: last_sentence_volume
+      label: Last Sentence Volume
+      hint: Select the volume level observed in the last sentence.
       type: select_multiple
       options:
       - Low
@@ -132,19 +135,19 @@ inputSchema:
       - High
       required: true
     - id: 16
-      name: main_page_question_four
-      label: last-sentence-volume
-      hint: null
-      type: select_multiple
+      name: first_sentence_timing
+      label: First Sentence Timing
+      hint: Choose the timing characteristic observed in the first sentence.
+      type: select_one
       options:
-      - Low
-      - Medium
-      - High
+      - Onset
+      - Offset
+      - Sustained
       required: true
     - id: 17
-      name: main_page_question_five
-      label: first-sentence-timing
-      hint: null
+      name: last_sentence_timing
+      label: Last Sentence Timing
+      hint: Choose the timing characteristic observed in the last sentence.
       type: select_one
       options:
       - Onset
@@ -152,19 +155,19 @@ inputSchema:
       - Sustained
       required: true
     - id: 18
-      name: main_page_question_five
-      label: last-sentence-timing
-      hint: null
-      type: select_one
+      name: first_sentence_intonation
+      label: First Sentence Intonation Features
+      hint: Select the intonation features observed in the first sentence.
+      type: select_multiple
       options:
-      - Onset
-      - Offset
-      - Sustained
+      - Risen
+      - Fallen
+      - Level
       required: true
     - id: 19
-      name: main_page_question_six
-      label: first-sentence-intonation-features
-      hint: null
+      name: last_sentence_intonation
+      label: Last Sentence Intonation Features
+      hint: Select the intonation features observed in the last sentence.
       type: select_multiple
       options:
       - Risen
@@ -172,47 +175,23 @@ inputSchema:
       - Level
       required: true
     - id: 20
-      name: main_page_question_six
-      label: last-sentence-intonation-features
-      hint: null
-      type: select_multiple
-      options:
-      - Risen
-      - Fallen
-      - Level
-      required: true
+      name: first_sentence_syllable_notes
+      label: First Sentence Syllable Notes
+      hint: Note any syllable-level observations for the first sentence.
+      type: text
+      options: []
+      required: false
     - id: 21
-      name: main_page_question_seven
-      label: first-sentence-sentence-syllable
-      hint: null
+      name: last_sentence_syllable_notes
+      label: Last Sentence Syllable Notes
+      hint: Note any syllable-level observations for the last sentence.
       type: text
       options: []
       required: false
     - id: 22
-      name: main_page_question_seven
-      label: last-sentence-sentence-syllable
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: main_page_question_eight
-      label: first-sentence-syllable-features
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: main_page_question_eight
-      label: last-sentence-syllable-features
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: main_page_question_eight
-      label: first-sentence-syllable-features
-      hint: null
+      name: general_notes
+      label: General Notes
+      hint: Add any other observations about the sample or the session.
       type: text
       options: []
       required: false

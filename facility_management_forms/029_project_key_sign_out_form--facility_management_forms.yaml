@@ -1,83 +1,40 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Project Key Sign Out Form
     pages:
     - id: 1
-      name: project_key_sign_out_form
-      label: Project Key Sign Out Form
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Your full name as the person taking responsibility for this key.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_key_sign_out_form_project_name
-      label: Project Name
-      hint: null
+      name: department
+      label: Department
+      hint: The department or team you belong to.
       type: text
       options: []
       required: false
     - id: 3
-      name: project_key_sign_out_form_expected_return_date
-      label: Expected Return Date
-      hint: null
-      type: date
+      name: key_id
+      label: Key ID or Description
+      hint: The key's identification number, label, or a description that identifies it uniquely.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: project_key_sign_out_form_returned_date
-      label: Returned Date
-      hint: null
-      type: date
+      name: project_name
+      label: Project or Job Site Name
+      hint: The project or job site you are signing the key out for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: project_key_sign_out_form_project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - Cancelled
-      - On Hold
-      - In Progress
-      required: false
-    - id: 6
-      name: project_key_sign_out_form_project_location
-      label: Project Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: project_key_sign_out_form_project_type
-      label: Project Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: project_key_sign_out_form_job_site
-      label: Job Site
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: project_key_sign_out_form_facility
-      label: Facility
-      hint: null
+      name: key_area
+      label: Area the Key Unlocks
+      hint: The area or facility the key grants access to.
       type: select_one
       options:
       - Site Office
@@ -85,130 +42,87 @@ inputSchema:
       - Shop Floor
       - Other
       required: false
+    - id: 6
+      name: sign_out_date
+      label: Sign-Out Date
+      hint: Today's date - when you are taking the key.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: sign_out_time
+      label: Sign-Out Time
+      hint: The time you are taking the key.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: expected_return_date
+      label: Expected Return Date
+      hint: The date you expect to return the key.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: expected_return_time
+      label: Expected Return Time
+      hint: The approximate time you expect to return the key. Optional.
+      type: time
+      options: []
+      required: false
     - id: 10
-      name: project_key_sign_out_form_responsible_party
+      name: reason_for_use
+      label: Reason for Use
+      hint: Briefly explain what the key will be used for while it is signed out.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: responsible_party
       label: Responsible Party
-      hint: null
+      hint: Who is responsible for the key while it is out - yourself, your team, or a supervisor.
       type: select_one
       options:
       - Self
       - Team
       - Supervisor
       required: false
-    - id: 11
-      name: project_key_sign_out_form_accountability
-      label: Accountability
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - N/A
-      - Unknown
-      required: false
     - id: 12
-      name: project_key_sign_out_form_comments
-      label: Comments
-      hint: null
-      type: note
+      name: return_date
+      label: Return Date
+      hint: The date the key was actually returned. Complete this when returning it.
+      type: date
       options: []
       required: false
     - id: 13
-      name: project_key_sign_out_form_return_reason
-      label: Return Reason
-      hint: null
-      type: text
+      name: return_time
+      label: Return Time
+      hint: The time the key was actually returned.
+      type: time
       options: []
       required: false
     - id: 14
-      name: project_key_sign_out_form_returned_by
-      label: Returned By
-      hint: null
+      name: returned_to
+      label: Returned To
+      hint: The name of the person or location you returned the key to.
       type: text
       options: []
       required: false
     - id: 15
-      name: project_key_sign_out_form_return_to
-      label: Return To
-      hint: null
-      type: text
-      options: []
+      name: key_condition
+      label: Key Condition on Return
+      hint: Report the condition of the key when it comes back.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Needs Repair
+      - Lost
       required: false
     - id: 16
-      name: project_key_sign_out_form_return_to_location
-      label: Return To Location
-      hint: null
+      name: comments
+      label: Comments / Notes
+      hint: Any notes about the sign-out, the key, or follow-up needed.
       type: text
-      options: []
-      required: false
-    - id: 17
-      name: project_key_sign_out_form_returned_date_time
-      label: Returned Date/Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: project_key_sign_out_form_returned_by_party
-      label: Returned By Party
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: project_key_sign_out_form_returned_comments
-      label: Returned Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: project_key_sign_out_form_expected_return_date_time
-      label: Expected Return Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: project_key_sign_out_form_returned_date_time
-      label: Returned Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: project_key_sign_out_form_returned_status
-      label: Returned Status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - Cancelled
-      - On Hold
-      - In Progress
-      required: false
-    - id: 23
-      name: project_key_sign_out_form_returned_by_party
-      label: Returned By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: project_key_sign_out_form_returned_by_party_status
-      label: Returned By Status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - Cancelled
-      - On Hold
-      - In Progress
-      required: false
-    - id: 25
-      name: project_key_sign_out_form_comments
-      label: Comments
-      hint: null
-      type: note
       options: []
       required: false

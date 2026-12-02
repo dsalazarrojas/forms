@@ -1,68 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: tech_conference_entry_check_in
+    title: Tech Conference Entry Check-In
     pages:
     - id: 1
-      name: attendee_info
-      label: Attendee Info
-      hint: null
+      name: attendee_full_name
+      label: Attendee's Full Name
+      hint: The attendee's name exactly as it appears on their registration or ticket.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: The address used at registration — this is how we match walk-ins to the
+        attendee list.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: ticket_or_registration_id
+      label: Ticket Or Registration ID
+      hint: From the confirmation email or QR code, if the attendee has it handy.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: ticket_type
+      label: Ticket Type
+      hint: Select the pass this attendee is checking in with.
+      type: select_one
+      options:
+      - General admission
+      - Speaker
+      - Sponsor or exhibitor
+      - VIP
+      - Staff
+      - Volunteer
+      required: true
     - id: 5
-      name: check_in_time
-      label: Check In Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: check_in_date
-      label: Check In Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: badge_number
       label: Badge Number
-      hint: null
+      hint: The number printed on the badge being issued at the desk.
       type: number
       options: []
+      required: true
+    - id: 6
+      name: swag_bag_received
+      label: Swag Bag Received?
+      hint: Mark yes once the attendee has been handed their tote and printed materials.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
+    - id: 7
+      name: photo_consent
+      label: Event Photography Consent?
+      hint: May event photographers include this attendee in conference photos and
+        recaps?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 8
+      name: code_of_conduct_acknowledged
+      label: Code Of Conduct Acknowledged?
+      hint: Confirm the attendee has been shown or sent the conference code of conduct.
+        Required before handing over a badge.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: notes_for_staff
+      label: Notes For Staff
+      hint: Anything the desk should flag, such as accessibility seating needs or a
+        replacement badge.
+      type: text
       options: []
       required: false

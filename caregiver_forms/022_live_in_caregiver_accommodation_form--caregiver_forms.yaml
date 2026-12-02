@@ -1,208 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: live_in_caregiver_accommodation_form
+    title: Live-In Caregiver Accommodation Request Form
     pages:
     - id: 1
-      name: family_details
-      label: Family Details
-      hint: null
+      name: family_name
+      label: Family Name
+      hint: Enter the name of the family requesting accommodation for their live-in caregiver.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: caregiver_details
-      label: Caregiver Details
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: We will use this email to confirm the accommodation arrangements.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number where we can reach you about the accommodation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: availability
-      label: Availability
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: family_size
+      label: Family Size
+      hint: How many people live in the household?
+      type: select_one
+      options:
+      - 1-2 people
+      - 3-4 people
+      - 5 or more people
+      required: true
     - id: 5
-      name: accommodation_request
-      label: Accommodation Request
-      hint: null
-      type: text
-      options: []
+      name: family_languages
+      label: Languages Spoken at Home
+      hint: Select all languages commonly spoken in the household.
+      type: select_multiple
+      options:
+      - English
+      - Spanish
+      - Mandarin
+      - Other
       required: false
     - id: 6
       name: caregiver_requirements
       label: Caregiver Requirements
-      hint: null
+      hint: Select everything the caregiver should provide or be able to do.
       type: select_multiple
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - Experience with seniors
+      - Medical or nursing experience
+      - Non-smoker
+      - Valid driver's license
+      - Comfortable preparing meals
+      required: true
     - id: 7
-      name: contact_method
-      label: Contact Method
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 8
-      name: accommodation_neighborhood
-      label: Neighborhood
-      hint: null
-      type: select_one
-      options:
-      - neighborhood-1
-      - neighborhood-2
-      required: false
-    - id: 9
-      name: caregiver_shift
-      label: Caregiver Shift
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 10
-      name: family_language
-      label: Family Language
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 11
-      name: family_size
-      label: Family Size
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      required: false
-    - id: 12
       name: accommodation_type
       label: Accommodation Type
-      hint: null
+      hint: What kind of accommodation can you offer the caregiver?
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 13
-      name: accommodation_duration
-      label: Accommodation Duration
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 14
-      name: accommodation_frequency
-      label: Accommodation Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 15
+      - Private room with private bathroom
+      - Private room with shared bathroom
+      - Shared room
+      - Separate studio or apartment
+      required: true
+    - id: 8
       name: accommodation_neighborhood
-      label: Accommodation Neighborhood
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 16
-      name: accommodation_start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: accommodation_end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: accommodation_start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: accommodation_end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: accommodation_start_day
-      label: Start Day
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 21
-      name: accommodation_end_day
-      label: End Day
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 22
-      name: accommodation_start_time_of_day
-      label: Start Time of Day
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: accommodation_end_time_of_day
-      label: End Time of Day
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: accommodation_neighborhood
-      label: Neighborhood
-      hint: null
+      label: Neighborhood or Area
+      hint: Describe the neighborhood or area where the accommodation is located.
       type: text
       options: []
       required: false
-    - id: 25
-      name: accommodation_additional_info
+    - id: 9
+      name: accommodation_duration
+      label: Accommodation Duration
+      hint: How long do you expect the caregiver to stay?
+      type: select_one
+      options:
+      - Under 1 month
+      - 1-3 months
+      - 3-6 months
+      - 6 months or more
+      required: true
+    - id: 10
+      name: caregiver_shift
+      label: Preferred Caregiver Shift
+      hint: Select the shifts the caregiver will most often work.
+      type: select_multiple
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Overnight
+      required: false
+    - id: 11
+      name: accommodation_start_date
+      label: Accommodation Start Date
+      hint: The date the caregiver would move in.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: accommodation_end_date
+      label: Accommodation End Date
+      hint: The expected move-out date, if it is already known.
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: accommodation_request
+      label: Accommodation Details
+      hint: Describe the room, furnishings, or any other details the caregiver should know.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: additional_info
       label: Additional Information
-      hint: null
+      hint: Add any other expectations or notes about the live-in arrangement.
       type: text
       options: []
       required: false

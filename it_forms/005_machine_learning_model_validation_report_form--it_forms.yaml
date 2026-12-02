@@ -4,101 +4,146 @@ inputSchema:
     title: Machine Learning Model Validation Report Form
     pages:
     - id: 1
-      name: form_title
-      label: form_title
-      hint: null
+      name: report_title
+      label: Report Title
+      hint: Short, descriptive title for this validation report (e.g., "Churn Predictor v2 — Final Validation").
       type: text
       options: []
       required: true
     - id: 2
+      name: reporter_name
+      label: Your Name
+      hint: Full name of the person completing this validation report.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: reporter_email
+      label: Your Work Email
+      hint: Used to follow up with you if the review team has questions about this report.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: model_name
+      label: Model Name
+      hint: Name of the model being validated (e.g., "Customer Churn Predictor").
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: model_version
+      label: Model Version
+      hint: Version tag or commit reference for the model build (e.g., v2.3.1).
+      type: text
+      options: []
+      required: false
+    - id: 6
       name: model_type
-      label: select_one_model_type
-      hint: null
+      label: Model Type
+      hint: The machine learning task this model performs.
       type: select_one
       options:
       - regression
       - classification
       - clustering
+      - recommendation
+      - other
       required: true
-    - id: 3
+    - id: 7
+      name: validation_date
+      label: Validation Date
+      hint: The date the validation runs were performed.
+      type: date
+      options: []
+      required: true
+    - id: 8
       name: dataset_size
-      label: dataset_size
-      hint: null
+      label: Dataset Size
+      hint: Approximate size of the dataset used to train and evaluate the model.
+      type: select_one
+      options:
+      - small (under 10k rows)
+      - medium (10k-100k rows)
+      - large (over 100k rows)
+      required: true
+    - id: 9
+      name: dataset_source
+      label: Dataset Source
+      hint: Where the data came from (e.g., production database snapshot, partner export).
       type: text
       options: []
       required: false
-    - id: 4
+    - id: 10
       name: ml_framework
-      label: ml_framework
-      hint: null
+      label: Machine Learning Framework
+      hint: Framework used to build the model (e.g., scikit-learn, TensorFlow, PyTorch).
       type: text
       options: []
       required: false
-    - id: 5
+    - id: 11
       name: feature_engineering_method
-      label: select_multiple_feature_engineering_method
-      hint: null
+      label: Feature Engineering Methods
+      hint: Select all preprocessing techniques applied to the model's features.
       type: select_multiple
       options:
       - feature scaling
       - feature encoding
-      - feature selecting
+      - feature selection
+      - dimensionality reduction
+      - none applied
       required: true
-    - id: 6
+    - id: 12
       name: hyperparameters
-      label: hyperparameters
-      hint: null
-      type: number
+      label: Hyperparameters
+      hint: Comma-separated list of key hyperparameters and their values (e.g., "learning_rate=0.01, max_depth=5").
+      type: text
       options: []
       required: true
-    - id: 7
-      name: model_accuracy
-      label: model_accuracy
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: dataset_quality
-      label: dataset_quality
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 9
-      name: ml_model_evaluation
-      label: ml_model_evaluation
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: model_type
-      label: select_one_model_type
-      hint: null
+    - id: 13
+      name: primary_metric
+      label: Primary Performance Metric
+      hint: The metric used to judge how well the model performs.
       type: select_one
       options:
-      - regression
-      - classification
-      - clustering
+      - accuracy
+      - F1 score
+      - AUC-ROC
+      - precision / recall
+      - R-squared
+      - mean squared error
+      - other
       required: true
-    - id: 11
+    - id: 14
+      name: model_score
+      label: Model Performance Score
+      hint: Numeric result for the metric above (e.g., 0.94 for accuracy, 0.82 for F1).
+      type: number
+      options: []
+      required: true
+    - id: 15
+      name: dataset_quality
+      label: Dataset Quality Rating
+      hint: Rate the overall quality of the dataset on a scale of 0 to 1 (missing values, noise, labeling errors).
+      type: number
+      options: []
+      required: true
+    - id: 16
       name: model_evaluation_method
-      label: model_evaluation_method
-      hint: null
+      label: Evaluation Methods Used
+      hint: Select all validation approaches used to measure performance.
       type: select_multiple
       options:
-      - model selection
-      - model tuning
-      - model ensemble
-      required: false
-    - id: 12
-      name: dataset_size
-      label: select_one_dataset_size
-      hint: null
-      type: select_one
-      options:
-      - small
-      - medium
-      - large
+      - holdout validation
+      - k-fold cross-validation
+      - train-test split
+      - time-series backtesting
+      - live traffic evaluation
       required: true
+    - id: 17
+      name: validation_notes
+      label: Validation Notes
+      hint: Anything else the review team should know (data caveats, known limitations, open questions).
+      type: textarea
+      options: []
+      required: false

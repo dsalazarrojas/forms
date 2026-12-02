@@ -1,85 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: visual_art_creation_footage_consent_form
+    title: Visual Art Creation Footage Consent Form
     pages:
     - id: 1
       name: artist_name
-      label: Artist Name
-      hint: null
+      label: Full Name of Artist
+      hint: The person whose process and workspace are being recorded.
       type: text
       options: []
       required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: The fastest channel for questions, copies of this form, and any later withdrawal of permission.
       type: email
       options: []
       required: false
     - id: 3
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: Optional phone number for day-of-shooting coordination.
       type: text
       options: []
       required: false
     - id: 4
       name: project_details
-      label: Project Details
-      hint: null
+      label: Project This Footage Is For
+      hint: The exhibition, film, course, or campaign the material supports. Consent covers only this project.
       type: text
       options: []
       required: true
     - id: 5
       name: footage_description
-      label: Footage Description
-      hint: null
+      label: What Will Be Recorded
+      hint: What the cameras will see and when, e.g. "time-lapse of the mural painting, two afternoon sessions."
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: footage_capture_method
-      label: Footage Capture Method
-      hint: null
-      type: select_one
+      label: Recording Formats Approved
+      hint: Tick only the formats you accept.
+      type: select_multiple
       options:
-      - Photo
-      - Video
-      - Drawings/Sketches
-      - 3D Model
-      - Other
+      - Photography
+      - Video recording
+      - Audio recording
+      - Digitized sketches or scans
+      - 3D scanning
       required: false
     - id: 7
       name: consent
-      label: Consent
-      hint: null
+      label: Permitted Uses
+      hint: Where the recorded material may appear. Unticked uses stay off limits.
       type: select_multiple
       options:
-      - Photo
-      - Video
-      - Drawings/Sketches
-      - 3D Model
-      - Other
-      required: false
+      - Social media posts
+      - Gallery exhibitions and displays
+      - Promotional videos and trailers
+      - Educational materials and workshops
+      - Press and media distribution
+      - Artist's own portfolio with credit
+      required: true
     - id: 8
       name: release_date
-      label: Release Date
-      hint: null
+      label: Earliest Release Date
+      hint: Nothing publishes before this date — useful while a piece is unfinished or under embargo.
       type: date
       options: []
       required: false
     - id: 9
       name: expiration_date
-      label: Expiration Date
-      hint: null
+      label: Consent Expiration Date
+      hint: After this date the permission ends unless renewed. Leave blank for ongoing permission.
       type: date
       options: []
       required: false
     - id: 10
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Restrictions or Credit Requirements
+      hint: Conditions such as "credit me as @studiohandle" or "no close-ups of unfinished client work."
+      type: text
       options: []
       required: false
+    - id: 11
+      name: signature
+      label: Signature (Type Full Name)
+      hint: Typing your full legal name records your consent.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: signature_date
+      label: Date of Signature
+      hint: The date you signed this consent.
+      type: date
+      options: []
+      required: true

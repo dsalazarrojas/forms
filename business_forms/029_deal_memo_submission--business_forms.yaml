@@ -1,145 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: Deal Memo Submission
+    title: Deal Memo Submission Form
     pages:
     - id: 1
-      name: terms
-      label: Terms
-      hint: null
+      name: deal_title
+      label: Deal Title
+      hint: Give the deal a short, recognizable name, such as the customer or account name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: sales_contact
-      label: Sales Contact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: deal_type
+      label: Deal Type
+      hint: Select the kind of deal being recorded.
+      type: select_one
+      options:
+      - Sales
+      - Purchase
+      - Lease
+      required: true
     - id: 3
-      name: legal_contact
-      label: Legal Contact
-      hint: null
-      type: text
+      name: deal_value
+      label: Deal Value
+      hint: Enter the total value of the deal in dollars, if known.
+      type: number
       options: []
       required: false
     - id: 4
       name: deal_details
       label: Deal Details
-      hint: null
+      hint: Briefly describe what the deal covers, including products, services, or assets involved.
       type: text
       options: []
       required: false
     - id: 5
       name: deal_terms
       label: Deal Terms
-      hint: null
+      hint: Summarize the key terms of the deal, such as payment schedule, delivery dates, or renewal terms.
       type: text
       options: []
       required: false
     - id: 6
-      name: terms
-      label: Terms and Conditions
-      hint: null
+      name: acknowledgment_terms
+      label: Acknowledgment Terms
+      hint: State what the submitter is acknowledging, such as reviewing and agreeing to the attached terms and conditions.
       type: text
       options: []
       required: false
     - id: 7
       name: acknowledgment
-      label: Acknowledgment
-      hint: null
-      type: select_multiple
+      label: I Acknowledge the Terms
+      hint: Select Yes to confirm that you have reviewed and accept the terms described above.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 8
       name: acknowledgment_date
       label: Acknowledgment Date
-      hint: null
+      hint: Enter the date the terms were acknowledged in YYYY-MM-DD format.
       type: date
       options: []
       required: false
     - id: 9
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: submitted_on
-      label: Submitted On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: deal_value
-      label: Deal Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
       name: deal_status
       label: Deal Status
-      hint: null
-      type: select_multiple
+      hint: Select the current status of the deal.
+      type: select_one
       options:
       - Active
       - Inactive
-      required: false
-    - id: 13
-      name: deal_type
-      label: Deal Type
-      hint: null
-      type: select_one
-      options:
-      - Sales
-      - Purchase
-      - Lease
-      required: false
-    - id: 14
-      name: deal_terms_notes
-      label: Deal Terms Notes
-      hint: null
+      required: true
+    - id: 10
+      name: sales_contact
+      label: Sales Contact
+      hint: Enter the name and email of the sales contact responsible for this deal.
       type: text
       options: []
       required: false
-    - id: 15
-      name: acknowledgment_terms
-      label: Acknowledgment Terms
-      hint: null
+    - id: 11
+      name: legal_contact
+      label: Legal Contact
+      hint: Enter the name and email of the legal contact reviewing this deal, if one is assigned.
       type: text
       options: []
       required: false
-    - id: 16
-      name: deal_terms_notes
-      label: Deal Terms Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitted_by_user
+    - id: 12
+      name: submitted_by
       label: Submitted By
-      hint: null
+      hint: Enter the name of the person submitting this deal memo.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: submitted_by_user
+      label: Submitter Email Address
+      hint: Enter the email address of the person submitting the form.
       type: email
       options: []
-      required: false
-    - id: 18
+      required: true
+    - id: 14
       name: submission_date
       label: Submission Date
-      hint: null
+      hint: Enter the date this deal memo was submitted in YYYY-MM-DD format.
       type: date
       options: []
-      required: false
-    - id: 19
+      required: true
+    - id: 15
       name: submitted_time
       label: Submission Time
-      hint: null
+      hint: Enter the time the deal memo was submitted, if needed.
       type: time
       options: []
       required: false

@@ -1,45 +1,29 @@
-# driver_medical_evaluation_form - Help Guide
+# Driver Medical Evaluation Form - Help Guide
+
 ## Purpose
-The driver medical evaluation form is designed to collect necessary medical evaluation information from drivers. This information is vital for medical professionals to accurately assess the driver's fitness to operate a vehicle safely.
+This form collects information about a driver's medical evaluation for fitness to drive, including license details, examination outcome, and any restrictions or follow-up noted by the examining clinician. It is used by drivers, employers, or fleet managers to keep a consistent administrative record of evaluations. The form itself does not determine fitness to drive — that is determined by the qualified examiner and the licensing authority.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1.  Read through each page carefully, and ensure you understand the information requested before proceeding.
-2.  Fill out your full name, including first, middle, and any suffix (e.g., Jr., Sr., etc.) in the "driver's name" field.
-3.  Select the correct medical certification status for the "medical_certification" field.
-4.  Enter the date of your medical certification, if applicable, in the "medical_certification_date" field.
-5.  Enter the medical examination date, if applicable, in the "medical_exam_cert_date" field.
-6.  Enter the medical examination expiry date, if applicable, in the "medical_exam_cert_expiry" field.
-7.  Select the type of medical examination you completed in the "medical_exam_cert_type" field.
-8.  Enter the number of your medical examination certificate in the "medical_exam_cert_num" field.
-9.  Select the type of medical certification you hold in the "certification" field.
-10.  Enter the number of your medical certification in the "medical_cert_num" field.
-11.  Enter your license number in the "license_number" field.
-12.  Enter the date your license was issued in the "license_date" field.
-13.  Enter the date your license was issued in the "issue_date" field.
-14.  Enter the date your license expires in the "expiry_date" field.
-15.  Enter any medical conditions you have in the "medical_condition" field.
+Enter the driver's legal name, date of birth, and license information, then record the evaluation date, examiner name, and facility. Select the outcome documented by the examiner and add certificate details if a certificate was issued. Complete the vision and hearing sections as documented in the exam, disclose relevant conditions and medications accurately, and note any restrictions or required follow-up. The driver should review the entries and type their name to acknowledge the information provided is correct.
 
 ## Field-by-Field Explanation
-*   **driver's_name** (Text, Required): Enter your full name, including first, middle, and any suffix (e.g., Jr., Sr., etc.)
-*   **medical_certification** (Select one, Required): Select "True" if you hold a medical certification, "False" otherwise
-*   **medical_certification_date** (Date, Optional): Enter the date of your medical certification, if applicable
-*   **medical_exam_cert_date** (Date, Optional): Enter the date of your medical examination, if applicable
-*   **medical_exam_cert_expiry** (Date, Optional): Enter the expiry date of your medical examination, if applicable
-*   **medical_exam_cert_type** (Select one, Required): Select the type of medical examination you completed (Class 1, Class 2, Class 3)
-*   **medical_exam_cert_num** (Text, Optional): Enter the number of your medical examination certificate
-*   **certification** (Select one, Required): Select the type of medical certification you hold (Medical, Vision, Hearing)
-*   **medical_cert_num** (Text, Optional): Enter the number of your medical certification
-*   **license_number** (Text, Optional): Enter your license number
-*   **license_date** (Date, Optional): Enter the date your license was issued
-*   **issue_date** (Date, Optional): Enter the date your license was issued
-*   **expiry_date** (Date, Optional): Enter the date your license expires
-*   **medical_condition** (Text, Optional): Enter any medical conditions you have
+- **Information About This Form** (`introduction`, note, optional): Explains that this is an administrative record, not a medical certification.
+- **Driver Full Name** (`driver_full_name`, text, required): Legal name as on the license.
+- **Date of Birth** (`date_of_birth`, date, required): For identification.
+- **Driver License Number** (`license_number`, text, required): License identifier.
+- **License Class or Category** (`license_class`, select_one, required): Class of license held.
+- **Evaluation Date** (`evaluation_date`, date, required): Date the medical evaluation occurred.
+- **Examining Clinician or Provider Name** (`examiner_name`, text, required): Medical professional who conducted the evaluation.
+- **Examination Facility** (`exam_location`, text, optional): Clinic or practice location.
+- **Evaluation Outcome (Per Examiner)** (`certification_outcome`, select_one, required): Outcome as recorded by the examiner; do not alter a clinical determination.
+- **Medical Certificate Number** (`certificate_number`, text, optional): Number from any certificate issued at the visit.
+- **Certificate Expiry Date** (`certificate_expiry`, date, optional): Expiry date shown on the certificate.
+- **Vision Assessment** (`vision_assessment`, select_one, optional): Vision finding as documented in the exam.
+- **Hearing Assessment** (`hearing_assessment`, select_one, optional): Hearing finding as documented in the exam.
+- **Relevant Medical Conditions Disclosed** (`medical_conditions`, text, optional): Conditions disclosed or documented for review. Be factual.
+- **Current Medications** (`current_medications`, text, optional): Medications that may affect driving, or "None."
+- **Restrictions or Follow-Up Required** (`restrictions_or_followup`, text, optional): Restrictions, re-evaluation date, or referrals noted by the examiner.
+- **Driver Acknowledgment (Type Full Name)** (`driver_acknowledgment`, text, required): Typed name confirms the driver's entries are accurate to their knowledge. This is not a legal e-signature unless your system meets applicable requirements.
 
-## Tips
-
-*   Always select the correct date for each field, if applicable.
-*   Be accurate when filling out your medical certification and examination details.
-*   Review the form carefully to ensure all fields are complete before submission.
-*   If you are unsure about any field, consult the medical professional who completed the examination.
+## Before publishing
+This form is an information-collection tool, not a medical certification, diagnosis, or regulatory-compliance document — do not describe it as certifying fitness to drive or as meeting any specific DOT, DVLA, or other authority's requirements without qualified legal review. Have a licensed medical professional conduct the actual fitness determination and ensure any certificate issuance follows the correct jurisdictional process. Because the form handles sensitive health and license data, restrict access to authorized personnel, encrypt stored submissions, and publish a retention and deletion schedule. Allow drivers to request corrections to factual errors and do not use a typed name as a substitute for a legally required handwritten or qualified electronic signature.

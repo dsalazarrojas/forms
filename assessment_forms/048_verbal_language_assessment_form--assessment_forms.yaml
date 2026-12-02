@@ -1,182 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: verbal_language_assessment_form
+    title: Verbal Language Assessment Form
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
-      type: note
+      name: participant_name
+      label: Participant Name
+      hint: Enter the full name of the person being assessed
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: first_question
-      label: first_question
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this language assessment is performed
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: second_question
-      label: second_question
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the clinician, teacher, or assessor
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: third_question
-      label: third_question
-      hint: null
-      type: text
-      options: []
+      name: age_group
+      label: Age Group
+      hint: Select the participant's age group
+      type: select_one
+      options:
+      - Early childhood (3-5 years)
+      - Primary school (6-11 years)
+      - Adolescent (12-17 years)
+      - Adult (18+ years)
       required: false
     - id: 5
-      name: language_proficiency
-      label: language_proficiency
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
+      name: primary_language
+      label: Primary Language
+      hint: Enter the participant's primary or home language
+      type: text
+      options: []
       required: false
     - id: 6
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: note
+      name: referral_reason
+      label: Reason for Assessment
+      hint: Briefly describe why this language assessment is being conducted
+      type: text
       options: []
       required: false
     - id: 7
-      name: fourth_page
-      label: fourth_page
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: expressive_language
+      label: Expressive Language Skills
+      hint: Select the best description of spoken expression (vocabulary, sentence formation, storytelling)
+      type: select_one
+      options:
+      - Age appropriate
+      - Mild delay or difficulty
+      - Moderate delay or difficulty
+      - Significant delay or difficulty
+      - Not assessed
+      required: true
     - id: 8
-      name: fifth_page
-      label: fifth_page
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: receptive_language
+      label: Receptive Language Skills
+      hint: Select the best description of understanding spoken language and following directions
+      type: select_one
+      options:
+      - Age appropriate
+      - Mild difficulty
+      - Moderate difficulty
+      - Significant difficulty
+      - Not assessed
+      required: true
     - id: 9
-      name: sixth_page
-      label: sixth_page
-      hint: null
-      type: note
-      options: []
+      name: articulation
+      label: Articulation and Speech Clarity
+      hint: Select how clearly the participant's speech is understood by familiar and unfamiliar listeners
+      type: select_one
+      options:
+      - Easily understood by all listeners
+      - Occasionally unclear, familiar listeners understand
+      - Frequently unclear, even to familiar listeners
+      - Not assessed
       required: false
     - id: 10
-      name: seventh_page
-      label: seventh_page
-      hint: null
-      type: note
-      options: []
+      name: fluency
+      label: Fluency
+      hint: Select the observed fluency pattern during conversation
+      type: select_one
+      options:
+      - Fluent with no notable disfluencies
+      - Occasional hesitations or repetitions
+      - Frequent disfluencies or stuttering
+      - Not assessed
       required: false
     - id: 11
-      name: eighth_page
-      label: eighth_page
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: language_proficiency
+      label: Overall Language Proficiency
+      hint: Select the overall proficiency level based on this assessment
+      type: select_one
+      options:
+      - Advanced
+      - Intermediate
+      - Beginner
+      - Pre-verbal or emerging
+      required: true
     - id: 12
-      name: ninth_page
-      label: ninth_page
-      hint: null
-      type: note
+      name: observations
+      label: Assessor Observations
+      hint: Summarize key observations, strengths, and areas of concern from this session
+      type: text
       options: []
       required: false
     - id: 13
-      name: tenth_page
-      label: tenth_page
-      hint: null
-      type: note
+      name: recommendations
+      label: Recommendations and Next Steps
+      hint: List recommended supports, referrals, or follow-up activities
+      type: text
       options: []
       required: false
     - id: 14
-      name: eleventh_page
-      label: eleventh_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: twelfth_page
-      label: twelfth_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: thirteenth_page
-      label: thirteenth_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: fourteenth_page
-      label: fourteenth_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: fifteenth_page
-      label: fifteenth_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: sixteenth_page
-      label: sixteenth_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: seventeenth_page
-      label: seventeenth_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: eighteenth_page
-      label: eighteenth_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: nineteenth_page
-      label: nineteenth_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: twentieth_page
-      label: twentieth_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: twenty_first_page
-      label: twenty_first_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: twenty_second_page
-      label: twenty_second_page
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other relevant information, including caregiver input, if applicable
+      type: text
       options: []
       required: false

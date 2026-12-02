@@ -1,58 +1,38 @@
-# hardware_usage_monitoring_checklist_form - Help Guide
+# Hardware Usage Monitoring Checklist - Help Guide
+
 ## Purpose
-This form is designed for monitoring and tracking the usage and condition of equipment. It helps maintenance or asset managers to keep a record of equipment usage history, issues flagged, next user, and other relevant details.
+This checklist tracks shared hardware through every checkout-and-return cycle so managers know where each item is, who is responsible for it, and what shape it came back in. Warehouse staff, site leads, or team members filling it in create the paper trail that turns "someone borrowed the drill press chuck" into an accountable handover. Each record captures the asset's tag number, who used it, when it went out and came back, its return status, and its condition.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Review the form carefully to ensure you have all the necessary information.
-2. Fill out each field accurately and thoroughly.
-3. Make sure to select the correct options for fields with dropdown or checkbox options.
+1. Enter the asset tag or serial number printed on the item.
+2. Describe the hardware so the record is readable without looking it up.
+3. Fill in your name as the person responsible during this use.
+4. Record the date, plus check-out and return times if you have them.
+5. Select the current status — returned, still out, handed over, or missing.
+6. Inspect the item and tick everything you observe about its condition.
+7. Describe any damage or faults found, and add anything else in notes.
 
 ## Field-by-Field Explanation
-
-* **Equipment Tracking**: This field is optional, but it's used to track the equipment being monitored.
-	+ Type: text
-	+ Optional
-* **Usage History**: This field is used to record the usage history of the equipment, if any.
-	+ Type: text
-	+ Optional
-* **Issues Flagged**: This field is used to report any issues or problems with the equipment, if any.
-	+ Type: text
-	+ Optional
-* **Next User**: Choose the next user who will be using the equipment.
-	+ Type: select_one
-	+ Optional, but it's essential to select a valid user.
-* **date_used**: Enter the date the equipment was used.
-	+ Type: date
-	+ Optional
-* **time_used**: Enter the time the equipment was used.
-	+ Type: time
-	+ Optional
-* **usage_start_time**: Record the start time of equipment usage.
-	+ Type: date
-	+ Optional
-* **usage_end_time**: Record the end time of equipment usage.
-	+ Type: date
-	+ Optional
-* **equipment_type**: Choose the type of equipment being monitored.
-	+ Type: select_one
-	+ Optional, but it's essential to select a valid equipment type.
-* **usage_status**: Record the current status of the equipment usage (Active or Inactive).
-	+ Type: select_one
-	+ Optional
-* **equipment_condition**: Check for damage or wear and tear on the equipment.
-	+ Type: select_multiple
-	+ Optional
-* **notes**: Add any additional comments or notes about the equipment usage.
-	+ Type: note
-	+ Optional
-* **issue_description**: Check for issues or problems with the equipment (Broken or Not broken).
-	+ Type: select_multiple
-	+ Optional
+* **Asset tag or serial number** (`equipment_id`, text, required): Ties this usage record to the exact unit in your asset register.
+* **Hardware type or description** (`equipment_type`, text, required): Plain-language description of the item, useful when tags fall off.
+* **Who used the hardware** (`user_name`, text, required): The accountable person for this cycle — accountability is the whole point of the log.
+* **Date of use** (`date_used`, date, required): The day the hardware was checked out.
+* **Check-out time** (`usage_start_time`, time, optional): When the item left storage, helpful for high-turnover items.
+* **Return time** (`usage_end_time`, time, optional): When it came back, so turnaround times can be reviewed later.
+* **Current status** (`usage_status`, select_one, required): Whether the item is back in storage, still with the user, passed to someone else, or reported missing.
+* **Handed over to** (`handed_over_to`, text, optional): Name of the next user if custody transferred directly without returning to storage.
+* **Condition on return** (`equipment_condition`, select_multiple, required): What inspection revealed — tick all that apply, including "No issues found" when clean.
+* **Describe damage or faults** (`issue_description`, text, optional): Details behind any damage ticks: location on the item, severity, remaining functionality.
+* **Additional notes** (`notes`, text, optional): Missing cables, unusual working conditions, near-misses — context that helps the next user.
 
 ## Tips
+* Inspect the item at return while the user is present — disputes are much easier to settle face to face.
+* If you selected "Needs repair before next use", also tell your equipment manager directly rather than relying on this form alone.
+* Report missing items immediately; a same-day report makes recovery far more likely than a week-old one.
+* One record per checkout cycle keeps the usage history clean for utilization reviews.
 
-* Please ensure to fill out all relevant fields accurately and thoroughly.
-* If you are unsure about any field, refer to the form's purpose and instructions.
-* If you have any questions or concerns, contact your supervisor or the equipment manager.
+## Before publishing
+* Confirm the asset numbering used here matches your existing asset register so records join up cleanly.
+* Decide whether "Reported missing" should automatically notify security or management — build that routing before launch.
+* Consider adding mandatory photo references for any damage claims above a value your organization sets.
+* If items are calibrated tools, link this log to your calibration schedule — heavy use may shorten intervals.

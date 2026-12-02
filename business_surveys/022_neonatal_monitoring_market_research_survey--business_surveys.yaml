@@ -1,173 +1,189 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: neonatal_monitoring_market_research_survey
+    title: Neonatal Monitoring Market Research Survey
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: This survey asks healthcare professionals about their use of and purchasing decisions for neonatal monitoring devices.
       type: note
       options: []
       required: false
     - id: 2
-      name: introduction
-      label: What is this survey about
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: device_usage
-      label: How often do you use a neonatal monitoring device?
-      hint: null
-      type: select_multiple
+      label: How Often Do You Use a Neonatal Monitoring Device?
+      hint: Choose the option that best matches your typical usage.
+      type: select_one
       options:
       - Frequently
       - Occasionally
       - Rarely
       - Never
-      required: false
-    - id: 4
-      name: device_satisfaction
-      label: On a scale of 1-10, how satisfied are you with the neonatal monitoring
-        device you use?
-      hint: null
-      type: number
-      options: []
       required: true
-    - id: 5
-      name: device_satisfaction_details
-      label: Can you provide more details about your satisfaction with the neonatal
-        monitoring device?
-      hint: null
+    - id: 3
+      name: device_satisfaction
+      label: How Satisfied Are You With the Neonatal Monitoring Device You Use?
+      hint: Rate your overall satisfaction with the device.
+      type: select_one
+      options:
+      - Very Dissatisfied
+      - Dissatisfied
+      - Neutral
+      - Satisfied
+      - Very Satisfied
+      required: true
+    - id: 4
+      name: satisfaction_details
+      label: Satisfaction Details
+      hint: Optional. Tell us more about what you like or dislike about the device.
       type: text
       options: []
       required: false
-    - id: 6
+    - id: 5
       name: buying_cycle
-      label: On a scale of 1-10, how often do you buy a new neonatal monitoring device?
-      hint: null
-      type: number
+      label: How Often Does Your Organization Purchase New Neonatal Monitoring Devices?
+      hint: Choose the option that best matches your organization's buying pattern.
+      type: select_one
+      options:
+      - Every Year
+      - Every 2 to 3 Years
+      - Every 4 Years or More
+      - Only When Needed
+      required: true
+    - id: 6
+      name: buying_cycle_details
+      label: Buying Cycle Details
+      hint: Optional. Describe how your organization plans and makes these purchases.
+      type: text
       options: []
       required: false
     - id: 7
-      name: buying_cycle_details
-      label: Can you provide more details about your buying cycle with the neonatal
-        monitoring device?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: adoption_barriers
-      label: What barriers do you face when adopting a neonatal monitoring device?
-      hint: null
-      type: select_one
+      label: What Barriers Do You Face When Adopting a Neonatal Monitoring Device?
+      hint: Select every barrier that applies.
+      type: select_multiple
       options:
-      - Lack of awareness
       - Cost
-      - Regulatory
+      - Regulatory Approval
+      - Staff Training
+      - Lack of Awareness
+      - Compatibility With Existing Systems
       - Other
       required: true
-    - id: 9
+    - id: 8
       name: adoption_barriers_details
-      label: Can you provide more details about your adoption barriers with the neonatal
-        monitoring device?
-      hint: null
+      label: Barrier Details
+      hint: Optional. Provide more detail about the barriers you selected.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: device_characteristics
-      label: What are the key characteristics of the neonatal monitoring device you
-        use?
-      hint: null
+      label: What Characteristics Matter Most in the Device You Use?
+      hint: Optional. Select every characteristic that is important to you.
       type: select_multiple
       options:
       - Accuracy
-      - Ease of use
+      - Ease of Use
       - Cost
+      - Portability
+      - Integration With Hospital Systems
       - Other
       required: false
-    - id: 11
-      name: demographic_1
-      label: How many years of experience do you have in the healthcare industry?
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 12
-      name: demographic_2
-      label: What is your job title or role?
-      hint: null
+    - id: 10
+      name: healthcare_experience
+      label: How Many Years of Experience Do You Have in Healthcare?
+      hint: Give your best estimate of your total experience.
       type: select_one
       options:
-      - Respiratory Therapist
+      - Less Than 5 Years
+      - 5 to 10 Years
+      - 10 to 20 Years
+      - More Than 20 Years
+      required: true
+    - id: 11
+      name: job_role
+      label: Job Title or Role
+      hint: Select the role that best describes you.
+      type: select_one
+      options:
+      - Neonatologist
       - Nurse Practitioner
-      - Doctor
+      - Respiratory Therapist
+      - Neonatal Nurse
+      - Hospital Administrator
       - Other
       required: true
-    - id: 13
-      name: demographic_3
-      label: What is your level of authority in purchasing decisions?
-      hint: null
+    - id: 12
+      name: purchasing_authority
+      label: Level of Authority in Purchasing Decisions
+      hint: Rate how much influence you have over purchasing decisions.
       type: select_one
       options:
       - Low
       - Medium
       - High
       required: true
-    - id: 14
-      name: demographic_4
-      label: What is your level of expertise with neonatal monitoring devices?
-      hint: null
+    - id: 13
+      name: device_expertise
+      label: Level of Expertise With Neonatal Monitoring Devices
+      hint: Rate your own expertise with these devices.
       type: select_one
       options:
       - Beginner
       - Intermediate
       - Advanced
       required: true
-    - id: 15
-      name: demographic_5
-      label: What is your primary role in the organization?
-      hint: null
+    - id: 14
+      name: organization_size
+      label: Size of Your Healthcare Organization
+      hint: Select the range that best describes your organization.
       type: select_one
       options:
-      - Research
-      - Clinical
-      - Management
-      - Other
+      - Fewer Than 100 Employees
+      - 100 to 500 Employees
+      - 500 to 1,000 Employees
+      - More Than 1,000 Employees
+      required: true
+    - id: 15
+      name: annual_budget
+      label: Annual Budget for Neonatal Monitoring Devices
+      hint: Select the range that best describes your annual budget, or choose "Prefer Not to Say."
+      type: select_one
+      options:
+      - Under $50,000
+      - $50,000 to $150,000
+      - $150,000 to $300,000
+      - Over $300,000
+      - Prefer Not to Say
       required: true
     - id: 16
-      name: demographic_6
-      label: What is the size of your healthcare organization?
-      hint: null
+      name: devices_in_use
+      label: Neonatal Monitoring Devices Currently in Use
+      hint: Select the range that best describes how many devices your organization uses.
       type: select_one
       options:
-      - Less than 100
-      - 100-500
-      - 500-1000
-      - More than 1000
+      - 1 to 5
+      - 6 to 15
+      - 16 to 30
+      - More Than 30
       required: true
     - id: 17
-      name: demographic_7
-      label: What is your annual budget for neonatal monitoring devices?
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: demographic_8
-      label: How many neonatal monitoring devices do you currently use?
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: follow_up_question
-      label: Any follow-up question or concern?
-      hint: null
+      name: follow_up_comments
+      label: Additional Comments
+      hint: Optional. Share any other observations about neonatal monitoring devices.
       type: text
       options: []
       required: false

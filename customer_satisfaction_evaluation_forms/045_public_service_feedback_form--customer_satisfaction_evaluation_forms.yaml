@@ -1,98 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: public_service_feedback_form
+    title: Public Service Feedback Form
     pages:
     - id: 1
-      name: public_service_feedback
-      label: What did we do well
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: service_used
+      label: Which service did you use?
+      hint: Choose the public service your feedback is about.
+      type: select_one
+      options:
+      - Garbage and recycling
+      - Street and sidewalk maintenance
+      - Parks and recreation
+      - Water and sewer
+      - Building permits and inspections
+      - Public transportation
+      - Library services
+      - Other
+      required: true
     - id: 2
-      name: public_service_feedback
-      label: what could we improve
-      hint: null
-      type: note
+      name: location
+      label: Location of service
+      hint: Enter the address, neighborhood, or facility where you used the service.
+      type: text
       options: []
       required: false
     - id: 3
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: email
+      name: date_used
+      label: Date of service
+      hint: Enter the date you used the service.
+      type: date
       options: []
-      required: false
-    - id: 4
-      name: service_area
-      label: service_area
-      hint: null
-      type: select_multiple
-      options:
-      - Area 1
-      - Area 2
-      - Area 3
       required: true
-    - id: 5
-      name: contact_us
-      label: contact_us
-      hint: null
+    - id: 4
+      name: overall_rating
+      label: Overall rating
+      hint: Rate your overall experience with this service.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
+    - id: 5
+      name: satisfaction_level
+      label: Overall satisfaction
+      hint: Choose how satisfied you were with the way the service was delivered.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
       required: true
     - id: 6
-      name: feedback
-      label: feedback
-      hint: null
+      name: what_went_well
+      label: What went well?
+      hint: Tell us what the service did well.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: service_rating
-      label: service_rating
-      hint: null
-      type: number
+      name: what_could_improve
+      label: What could be improved?
+      hint: Tell us what did not meet your expectations.
+      type: text
       options: []
       required: false
     - id: 8
-      name: public_service_feedback
-      label: public_service_feedback
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: follow_up_requested
+      label: Would you like a follow-up?
+      hint: Choose whether you want our team to contact you about this feedback.
+      type: select_one
+      options:
+      - Yes, please contact me
+      - No, no response needed
+      required: true
     - id: 9
-      name: public_service_time
-      label: public_service_time
-      hint: null
-      type: time
+      name: contact_email
+      label: Contact email
+      hint: Enter your email only if you would like a reply. It will be used for this follow-up only.
+      type: email
       options: []
       required: false
     - id: 10
-      name: public_service_feedback_rating
-      label: public_service_feedback_rating
-      hint: null
-      type: number
+      name: contact_phone
+      label: Contact phone number
+      hint: Enter a phone number only if you prefer to be reached by phone.
+      type: text
       options: []
       required: false
     - id: 11
       name: additional_comments
-      label: additional_comments
-      hint: null
-      type: note
+      label: Additional comments
+      hint: Add any other details you think the department should know.
+      type: text
       options: []
-      required: false
-    - id: 12
-      name: public_service_satisfaction
-      label: public_service_satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

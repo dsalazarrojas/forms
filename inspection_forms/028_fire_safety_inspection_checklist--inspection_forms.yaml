@@ -1,222 +1,214 @@
 inputSchema:
   type: object
   properties:
-    title: fire_safety_inspection_checklist
+    title: Fire Safety Inspection Checklist
     pages:
     - id: 1
       name: facility_name
       label: Facility Name
-      hint: null
+      hint: Name of the building or site being inspected.
       type: text
       options: []
       required: true
     - id: 2
       name: facility_address
       label: Facility Address
-      hint: null
+      hint: Street address, city, and state of the facility.
       type: text
       options: []
       required: true
     - id: 3
       name: facility_phone
       label: Facility Phone
-      hint: null
+      hint: Main phone number for the facility.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: inspector_name
+      label: Inspector Name
+      hint: Name of the person performing the inspection.
       type: text
       options: []
       required: true
-    - id: 4
+    - id: 5
+      name: inspection_date
+      label: Inspection Date
+      hint: Date this inspection is performed.
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: fire_safety_supervisor
-      label: Fire Safety Supervisor
-      hint: null
+      label: Designated Fire Safety Supervisor
+      hint: Is a specific person assigned as the fire safety supervisor?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 5
-      name: panelboard
-      label: Panelboard
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 6
-      name: breakers_switches
-      label: Breakers Switches
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 7
-      name: circuit_breaker
-      label: Circuit Breaker
-      hint: null
-      type: select_multiple
+      name: exit_routes_clear
+      label: Exit Routes Clear
+      hint: Are all exit routes and corridors free of obstructions?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 8
-      name: fire_alarm_system
-      label: Fire Alarm System
-      hint: null
-      type: select_multiple
+      name: exit_signs_illuminated
+      label: Exit Signs Illuminated
+      hint: Are all exit signs visible and lit, including during a power outage?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 9
-      name: fire_pump
-      label: Fire Pump
-      hint: null
-      type: select_multiple
+      name: emergency_lighting_operational
+      label: Emergency Lighting Operational
+      hint: Does the emergency lighting along exit paths work?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 10
-      name: fire_water_supply_pump
-      label: Fire Water Supply Pump
-      hint: null
-      type: select_multiple
+      name: fire_alarm_system_operational
+      label: Fire Alarm System Operational
+      hint: Is the fire alarm system tested and working?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 11
-      name: fire_water_tank
-      label: Fire Water Tank
-      hint: null
-      type: select_multiple
+      name: smoke_detectors_functional
+      label: Smoke Detectors Functional
+      hint: Are smoke detectors present and in working order?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 12
-      name: water_flow_meter
-      label: Water Flow Meter
-      hint: null
-      type: select_multiple
+      name: fire_extinguishers_charged
+      label: Fire Extinguishers Charged
+      hint: Are extinguishers properly charged and within their service date?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 13
-      name: water_pump
-      label: Water Pump
-      hint: null
-      type: select_multiple
+      name: fire_extinguishers_accessible
+      label: Fire Extinguishers Accessible
+      hint: Are extinguishers mounted, visible, and not blocked?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 14
-      name: fire_extinguishing_systems
-      label: Fire Extinguishing Systems
-      hint: null
-      type: select_multiple
+      name: fire_extinguishers_inspected
+      label: Fire Extinguishers Inspected
+      hint: Were all extinguishers inspected within the last 12 months?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 15
-      name: fire_hydrant
-      label: Fire Hydrant
-      hint: null
-      type: select_multiple
+      name: sprinkler_system_operational
+      label: Sprinkler System Operational
+      hint: Is the automatic sprinkler system serviced and operational?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 16
-      name: sprinkler_system
-      label: Sprinkler System
-      hint: null
-      type: select_multiple
+      name: fire_hydrant_accessible
+      label: Fire Hydrant Accessible
+      hint: Is the nearest fire hydrant unobstructed and clearly marked?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 17
-      name: fire_pump
-      label: Fire Pump
-      hint: null
-      type: select_multiple
+      name: fire_doors_functional
+      label: Fire Doors Functional
+      hint: Do fire and smoke doors close and latch properly on their own?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 18
-      name: gas_pump
-      label: Gas Pump
-      hint: null
-      type: select_multiple
+      name: panelboards_accessible
+      label: Electrical Panelboards Accessible
+      hint: Are panelboards labeled, covered, and free of stored items?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 19
-      name: gas_meters
-      label: Gas Meters
-      hint: null
-      type: select_multiple
+      name: no_extension_cord_misuse
+      label: No Extension Cord Misuse
+      hint: Are extension cords absent from permanent use and overloaded outlets?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 20
-      name: gas_valves
-      label: Gas Valves
-      hint: null
-      type: select_multiple
+      name: flammable_storage_proper
+      label: Flammable Materials Stored Safely
+      hint: Are flammable liquids and materials stored in approved containers?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 21
-      name: fire_alarm
-      label: Fire Alarm
-      hint: null
-      type: select_multiple
+      name: evacuation_plan_posted
+      label: Evacuation Plan Posted
+      hint: Is an emergency evacuation plan posted in visible locations?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 22
-      name: fire_extinguisher
-      label: Fire Extinguisher
-      hint: null
-      type: select_multiple
+      name: fire_drill_conducted
+      label: Fire Drill Conducted
+      hint: Was a fire drill held within the last 12 months?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 23
-      name: smoke_detector
-      label: Smoke Detector
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: fire_hydrant
-      label: Fire Hydrant
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
       name: training_date
-      label: Training Date
-      hint: null
+      label: Last Fire Safety Training Date
+      hint: Date of the most recent staff fire safety training.
       type: date
       options: []
-      required: true
+      required: false
+    - id: 24
+      name: deficiencies_notes
+      label: Deficiencies Found
+      hint: List any items that failed the inspection.
+      type: text
+      options: []
+      required: false
+    - id: 25
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: Describe the actions needed to resolve each deficiency.
+      type: text
+      options: []
+      required: false

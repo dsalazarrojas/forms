@@ -4,159 +4,90 @@ inputSchema:
     title: Warranty Claim Form
     pages:
     - id: 1
-      name: warranty_claim_form
+      name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it appears on the purchase receipt.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it appears on the purchase receipt.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email_address
+      name: email
       label: Email Address
-      hint: null
+      hint: Where we will send updates about your claim.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone_number
+      name: phone
       label: Phone Number
-      hint: null
+      hint: The best phone number to reach you if needed.
       type: text
       options: []
       required: false
     - id: 5
-      name: product_serial_number
-      label: Product Serial Number
-      hint: null
-      type: text
+      name: purchase_date
+      label: Purchase Date
+      hint: The date you bought the product.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: problem_description
-      label: Problem Description
-      hint: null
+      name: purchase_location
+      label: Purchase Location
+      hint: The store or website where you bought the product.
       type: text
       options: []
       required: false
     - id: 7
-      name: claim_date
-      label: Claim Date
-      hint: null
-      type: date
+      name: product_name
+      label: Product Name
+      hint: The name of the product you are filing the claim for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: claim_time
-      label: Claim Time
-      hint: null
-      type: time
+      name: product_model
+      label: Product Model Or Number
+      hint: The model number printed on the product or its packaging.
+      type: text
       options: []
       required: false
     - id: 9
-      name: product_model
-      label: Product Model
-      hint: null
+      name: product_serial_number
+      label: Product Serial Number
+      hint: The serial number, usually found on a label on the product.
       type: text
       options: []
       required: false
     - id: 10
-      name: purchase_date
-      label: Purchase Date
-      hint: null
-      type: date
+      name: problem_description
+      label: Problem Description
+      hint: Describe the issue, when it started, and any troubleshooting you have already tried.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: purchase_time
-      label: Purchase Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: purchase_location
-      label: Purchase Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: warranty_provider
-      label: Warranty Provider
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: warranty_issue
-      label: Warranty Issue
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: claim_status
-      label: Claim Status
-      hint: null
+      name: desired_resolution
+      label: Desired Resolution
+      hint: Select what you would like the warranty to cover.
       type: select_one
       options:
-      - Pending
-      - Resolved
-      - Denied
-      required: false
-    - id: 16
-      name: reason_for_claim
-      label: Reason For Claim
-      hint: null
+      - Repair
+      - Replacement
+      - Refund
+      - Other
+      required: true
+    - id: 12
+      name: additional_details
+      label: Additional Details
+      hint: Anything else that may help us process your claim.
       type: text
-      options: []
-      required: false
-    - id: 17
-      name: resolution_note
-      label: Resolution Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: product_image
-      label: Product Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: customer_signature
-      label: Customer Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: claim_date
-      label: Claim Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: claim_time
-      label: Claim Time
-      hint: null
-      type: time
       options: []
       required: false

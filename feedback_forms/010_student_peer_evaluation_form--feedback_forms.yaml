@@ -5,78 +5,78 @@ inputSchema:
     pages:
     - id: 1
       name: student_id
-      label: Student Id
-      hint: null
+      label: Your Student ID
+      hint: Your student identification number, so your response can be verified.
       type: number
       options: []
       required: true
     - id: 2
-      name: teacher_name
-      label: teacher_name
-      hint: null
+      name: student_name
+      label: Your Name
+      hint: Your full name, so your instructor knows who submitted this evaluation.
       type: text
       options: []
       required: true
     - id: 3
-      name: peer_name
-      label: peer_name
-      hint: null
+      name: course_name
+      label: Course or Project
+      hint: The name of the course or group project this evaluation is about.
       type: text
       options: []
       required: true
     - id: 4
-      name: peer_rating
-      label: peer_rating
-      hint: null
-      type: number
+      name: teacher_name
+      label: Teacher or Instructor
+      hint: The name of the instructor who assigned this project.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: feedback
-      label: feedback
-      hint: null
+      name: peer_name
+      label: Peer Being Evaluated
+      hint: The full name of the classmate you are evaluating.
       type: text
       options: []
       required: true
     - id: 6
-      name: suggestions_for_improvement
-      label: suggestions_for_improvement
-      hint: null
-      type: text
+      name: contribution_rating
+      label: Contribution Rating
+      hint: Rate how much this peer contributed to the group work, from 1 (very little) to 5 (led the work).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: comments
-      label: comments
-      hint: null
-      type: text
+      name: quality_rating
+      label: Quality of Work Rating
+      hint: Rate the quality of this peer's work, from 1 (needs improvement) to 5 (excellent).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: rating
-      label: rating
-      hint: null
+      name: overall_rating
+      label: Overall Rating
+      hint: Your overall rating of this peer's performance, from 1 (poor) to 5 (outstanding).
       type: number
       options: []
       required: true
     - id: 9
-      name: overall_rating
-      label: overall_rating
-      hint: null
-      type: number
+      name: feedback
+      label: Feedback
+      hint: Describe what this peer did well and where they could improve. Be specific and constructive.
+      type: text
       options: []
       required: true
     - id: 10
-      name: peer_rating
-      label: peer_rating
-      hint: null
-      type: number
+      name: suggestions_for_improvement
+      label: Suggestions for Improvement
+      hint: Optional, specific suggestions to help this peer improve their work.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 11
       name: comments
-      label: comments
-      hint: null
+      label: Additional Comments
+      hint: Any other comments or observations about this peer's performance.
       type: text
       options: []
       required: false

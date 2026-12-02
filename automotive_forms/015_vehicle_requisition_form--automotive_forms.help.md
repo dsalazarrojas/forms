@@ -1,29 +1,22 @@
-# vehicle_requisition_form - Help Guide
+# Fleet Vehicle Requisition Request
+
 ## Purpose
-This form is designed to collect information about vehicles for requisition purposes in the automotive industry.
+This form requests a fleet vehicle for a work assignment, capturing who needs it, what type of vehicle is suitable, and when and why it is needed. It is used by employees or managers needing transportation and by the fleet coordinator who assigns and dispatches vehicles. Each submission covers one requisition for one assignment period.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the Vehicle Id (ID number of the vehicle).
-2. Enter the User Id (ID number of the user who requisitions the vehicle).
-3. Enter the Vehicle Name (name of the vehicle).
-4. Select the Vehicle Category (Sedan, SUV, or Truck).
-5. Select the Vehicle Type (Petrol, Diesel, or Electric).
-6. Enter the Vehicle Color (color of the vehicle).
-7. Select the Vehicle Status (Available, Not Available, or Reserved).
-8. If applicable, enter the Assigned Tool (tool associated with the vehicle).
+## How to Complete This Form
+Enter your name and department, then specify the preferred make and model, category, and acceptable powertrains. Indicate the urgency and the business purpose with the exact dates you need the vehicle, add any color or access preferences, and submit. Leave the reference ID for staff to complete and await fleet confirmation before assuming a vehicle is reserved.
 
 ## Field-by-Field Explanation
-* **Vehicle Id** (`Vehicle Id`, text, optional): Enter the ID number of the vehicle.
-* **User Id** (`User Id`, text, optional): Enter the ID number of the user who requisitions the vehicle.
-* **Vehicle Name** (`Vehicle Name`, text, optional): Enter the name of the vehicle.
-* **Vehicle Category** (`Vehicle Category`, select_one, optional): Select the category of the vehicle (Sedan, SUV, or Truck).
-* **Vehicle Type** (`Vehicle Type`, select_multiple, optional): Select the type of the vehicle (Petrol, Diesel, or Electric).
-* **Vehicle Color** (`Vehicle Color`, text, optional): Enter the color of the vehicle.
-* **Vehicle Status** (`Vehicle Status`, select_one, optional): Select the status of the vehicle (Available, Not Available, or Reserved).
-* **Assigned Tool** (`Assigned Tool`, text, optional): If applicable, enter the tool associated with the vehicle.
 
-## Tips
-* Please make sure to enter accurate and complete information to facilitate efficient vehicle requisitioning.
-* If you're unsure about any field, refer back to the form's purpose and the field explanations above.
+* **Requisition Reference ID (Staff Use)** (`vehicle_id`, text, optional): Leave blank; staff assigns the tracking number.
+* **Requestor Name and Department** (`user_id`, text, required): Your full name and cost center or team.
+* **Vehicle Requested — Make and Model** (`vehicle_name`, text, required): Preferred vehicle, e.g., Ford Transit.
+* **Vehicle Category Needed** (`vehicle_category`, select one, required): Sedan, SUV, Truck or Van, or Other.
+* **Preferred Powertrain** (`vehicle_type`, select multiple, optional): Petrol, Diesel, Hybrid, or Battery Electric.
+* **Color Preference (Optional)** (`vehicle_color`, text, optional): Desired color or any.
+* **Request Urgency** (`vehicle_status`, select one, required): Needed Immediately, Needed Within Two Weeks, or Planned — Future Reservation.
+* **Business Purpose and Dates Needed** (`assigned_tool`, text, required): Job details, destination, and start and end dates.
+
+## Before Publishing
+
+Map categories and powertrain options to your actual fleet and update urgency levels to match your dispatch SLA. Link to your driver eligibility, insurance, and fuel or charging policies, and clarify that submitting a requisition does not guarantee availability until fleet confirms. Restrict assignment and approval fields to fleet staff and retain requisitions per your fleet management and safety policy. Do not use this form to request vehicle maintenance — link to the separate maintenance workflow where appropriate.

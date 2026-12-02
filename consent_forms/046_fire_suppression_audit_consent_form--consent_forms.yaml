@@ -1,47 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: fire_suppression_audit_consent_form
+    title: Fire Suppression Audit Consent Form
     pages:
     - id: 1
       name: user_name
-      label: User Name
-      hint: null
+      label: Your Full Name
+      hint: Name of the person authorizing the audit, usually the owner or facility manager.
       type: text
       options: []
       required: true
     - id: 2
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: facility_name
+      label: Business or Facility Name
+      hint: The name the building or business is known by, so the auditor can match records.
       type: text
       options: []
       required: true
     - id: 3
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: contact_number
+      label: Phone Number
+      hint: A number reachable on the audit day in case the auditor needs access or information.
+      type: text
       options: []
       required: true
     - id: 4
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
+      name: contact_email
+      label: Email Address
+      hint: Used to send the audit confirmation and the written report afterward.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: auditor_details
-      label: Auditor Details
-      hint: null
+      name: contact_address
+      label: Audit Location Address
+      hint: Street address of the building where the suppression system is installed.
       type: text
       options: []
       required: true
     - id: 6
-      name: auditor_schedule
-      label: Schedule an Inspection
-      hint: null
+      name: system_type
+      label: Suppression System Type
+      hint: Choose the closest match. Pick Not sure if you are unsure; the auditor will verify on site.
+      type: select_one
+      options:
+      - Commercial kitchen hood
+      - Clean agent
+      - Dry chemical
+      - Water-based sprinkler
+      - Not sure
+      required: false
+    - id: 7
+      name: auditor_details
+      label: Assigned Auditor or Company
+      hint: If a specific inspector or company was assigned, enter their name and company. Leave blank if your provider assigns one.
       type: text
+      options: []
+      required: false
+    - id: 8
+      name: auditor_schedule
+      label: Preferred Audit Date and Time
+      hint: For example, Tuesday March 4, 9 to 11 AM. Add access notes such as loading dock hours or alarm-test windows.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: audit_consent
+      label: Audit Authorization
+      hint: Grants the auditor permission to enter the address above and inspect and test the suppression system on the scheduled date.
+      type: select_one
+      options:
+      - I authorize the audit
+      - I do not authorize the audit
+      required: true
+    - id: 10
+      name: signature
+      label: Signature
+      hint: Type your full legal name exactly as entered above. Typing your name acts as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: signature_date
+      label: Date Signed
+      hint: The date you gave this authorization.
+      type: date
       options: []
       required: true

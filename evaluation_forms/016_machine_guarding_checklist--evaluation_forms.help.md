@@ -1,75 +1,52 @@
 # Machine Guarding Checklist - Help Guide
+
 ## Purpose
-The Machine Guarding Checklist is a tool used to evaluate and document the safety and compliance of machine guarding systems in various industries. It helps users identify potential hazards and ensures that machinery is properly guarded to prevent accidents and injuries.
+
+The Machine Guarding Checklist is a routine inspection tool used by safety coordinators, maintenance staff, and shift supervisors to check that the guards, interlocks, electrical protections, and lockout/tagout controls on a machine are present and in working order. It collects the inspector's name and date, machine identification, pass/fail answers for each guarding requirement, and any corrective actions needed. The results give a facility a simple, repeatable record it can use to schedule repairs and track follow-ups between audits.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Review each field carefully and answer the questions honestly.
-* For select_multiple fields, choose all applicable options.
-* For select_one fields, select the most accurate answer.
-* For text fields, provide a brief description or answer.
+* Start with the inspector's name, the inspection date, and the machine or equipment ID so the record is traceable.
+* Work through the Yes/No/Not applicable items one at a time, physically looking at each guard and control where you can.
+* Answer "Not applicable" only when the item genuinely does not apply to this machine (for example, a machine with no point-of-operation hazard).
+* If you mark any item "No," describe what you found in the Corrective Actions field and name who will fix it.
+* Finish with the Overall Inspection Status and set a Follow-Up Date when repairs are outstanding.
 
 ## Field-by-Field Explanation
-### Machine Guarding Checklist
-* **Machine Guarding Checklist (id: 1)**: Enter your machine guarding checklist (or similar) title or description.
-* **Electrical Components (id: 2)**: List the electrical components used in the machine guarding system, such as power sources, wiring, and control systems.
-* **Electrical Components 2 (id: 11)**: Describe the electrical components used in the machine guarding system.
-* **Electrical Components 2 (id: 21)**: Describe the electrical components used in the machine guarding system.
-* **Installation Standards (id: 3)**: Select the standard for installation, such as ISO 5131 or ASME B11.6.
-* **Installation Standards 1 (id: 13)**: Describe the installation standards used in the machine guarding system.
-* **Installation Standards 2 (id: 22)**: Describe the installation standards used in the machine guarding system.
-* **Lockout/Tagout Systems (id: 4)**: List the lockout/tagout systems used in the machine guarding system, such as padlocks or valves.
-* **Lockout/Tagout Systems (id: 14)**: Describe the lockout/tagout systems used in the machine guarding system.
-* **Lockout/Tagout Systems 1 (id: 23)**: Describe the lockout/tagout systems used in the machine guarding system.
-* **Guard Systems (id: 5)**: List the guard systems used in the machine guarding system, such as fencing or guarding panels.
-* **Guard Systems 1 (id: 16)**: Describe the guard systems used in the machine guarding system.
-* **Guard Systems 2 (id: 25)**: Describe the guard systems used in the machine guarding system.
-* **Guard Components (id: 6)**: List the guard components used in the machine guarding system, such as guardrails or sensors.
-* **Guard Components 1 (id: 17)**: Describe the guard components used in the machine guarding system.
-* **Guard Components 2 (id: 24)**: Describe the guard components used in the machine guarding system.
-* **Guard Systems Design (id: 7)**: Select the design for the guard systems used, such as open or closed design.
-* **Guard Systems Design 1 (id: 18)**: Describe the guard systems design used in the machine guarding system.
-* **Guard Systems Design 2 (id: 28)**: Describe the guard systems design used in the machine guarding system.
-* **Safety Interlocks (id: 8)**: List the safety interlocks used in the machine guarding system, such as emergency stop or e-stop.
-* **Safety Interlocks 1 (id: 19)**: Describe the safety interlocks used in the machine guarding system.
-* **Safety Interlocks 2 (id: 29)**: Describe the safety interlocks used in the machine guarding system.
-* **Safety Signs (id: 9)**: List the safety signs used in the machine guarding system, such as hazard signs or warning signs.
-* **Safety Signs 1 (id: 20)**: Describe the safety signs used in the machine guarding system.
-* **Safety Signs 2 (id: 30)**: Describe the safety signs used in the machine guarding system.
-* **Electrical Components (id: 10)**: Describe the electrical components used in the machine guarding system.
-* **Electrical Components 1 (id: 11)**: Describe the electrical components used in the machine guarding system.
-* **Electrical Components 2 (id: 21)**: Describe the electrical components used in the machine guarding system.
-* **Lockout/Tagout Systems (id: 4)**: List the lockout/tagout systems used in the machine guarding system, such as padlocks or valves.
-* **Lockout/Tagout Systems 1 (id: 14)**: Describe the lockout/tagout systems used in the machine guarding system.
-* **Lockout/Tagout Systems 2 (id: 23)**: Describe the lockout/tagout systems used in the machine guarding system.
-* **Machine Guarding Checklist (id: 15)**: Describe the machine guarding checklist used in the machine guarding system.
-* **Machine Guarding Checklist 1 (id: 24)**: Describe the machine guarding checklist used in the machine guarding system.
-* **Machine Guarding Checklist 2 (id: 31)**: Describe the machine guarding checklist used in the machine guarding system.
-* **Guard Systems (id: 5)**: List the guard systems used in the machine guarding system, such as fencing or guarding panels.
-* **Guard Systems 1 (id: 16)**: Describe the guard systems used in the machine guarding system.
-* **Guard Systems 2 (id: 25)**: Describe the guard systems used in the machine guarding system.
-* **Lockout/Tagout Systems (id: 4)**: List the lockout/tagout systems used in the machine guarding system, such as padlocks or valves.
-* **Lockout/Tagout Systems 1 (id: 14)**: Describe the lockout/tagout systems used in the machine guarding system.
-* **Lockout/Tagout Systems 2 (id: 23)**: Describe the lockout/tagout systems used in the machine guarding system.
-* **Machine Guarding Checklist (id: 15)**: List the machine guarding checklist used in the machine guarding system.
-* **Machine Guarding Checklist 1 (id: 24)**: Describe the machine guarding checklist used in the machine guarding system.
-* **Machine Guarding Checklist 2 (id: 31)**: Describe the machine guarding checklist used in the machine guarding system.
-* **Installation Standards (id: 3)**: Select the standard for installation, such as ISO 5131 or ASME B11.6.
-* **Installation Standards 1 (id: 13)**: Describe the installation standards used in the machine guarding system.
-* **Installation Standards 2 (id: 22)**: Describe the installation standards used in the machine guarding system.
-* **Guard Components (id: 6)**: List the guard components used in the machine guarding system, such as guardrails or sensors.
-* **Guard Components 1 (id: 17)**: Describe the guard components used in the machine guarding system.
-* **Guard Components 2 (id: 24)**: Describe the guard components used in the machine guarding system.
-* **Guard Systems Design (id: 7)**: Select the design for the guard systems used, such as open or closed design.
-* **Guard Systems Design 1 (id: 18)**: Describe the guard systems design used in the machine guarding system.
-* **Guard Systems Design 2 (id: 28)**: Describe the guard systems design used in the machine guarding system.
+
+* **Inspector Name**: Your full name, so the record can be attributed to a specific person.
+* **Inspection Date**: The date you performed the inspection.
+* **Machine or Equipment ID**: The machine number, asset tag, or other identifier so results stay tied to the right equipment.
+* **Department or Location**: Where the machine sits (floor, department, work area) to help route the report.
+* **Machine Type or Model**: The make/model or a short description of the equipment.
+* **Is the point of operation guarded?**: Confirms the area where work happens (cutting, stamping, shearing) has a guard or device.
+* **Are power transmission parts guarded?**: Confirms belts, pulleys, chains, gears, and shafts are enclosed.
+* **Are other moving parts and pinch points guarded?**: Confirms rotating shafts, spindles, and nip points that can catch clothing or limbs are protected.
+* **Are guards securely fastened?**: Guards should be firmly attached and removable only with a tool, so they are not removed casually.
+* **Do guards prevent reaching into the danger zone?**: Verifies openings and guard distances keep hands and limbs away from moving parts.
+* **Are safety interlocks present and working?**: Power-operated guards should cut the machine off when opened.
+* **Does the machine stop if a guard is removed or opened?**: A functional interlock stops the machine when the guard is displaced.
+* **Are electrical components enclosed and grounded?**: Panels, junction boxes, and wiring should be properly enclosed and grounded.
+* **Is wiring in good condition?**: Look for frayed, exposed, or damaged conductors and loose connections.
+* **Is the emergency stop clearly marked and accessible?**: E-stop buttons must be reachable and unobstructed from the operating position.
+* **Are lockout/tagout procedures posted?**: Energy-control procedures for the machine should be available nearby.
+* **Does the machine have lockable energy-isolation points?**: Lockable disconnects for electrical, pneumatic, hydraulic, or mechanical energy.
+* **Are hazard and warning signs visible and legible?**: Guard, pinch-point, and electrical hazard signs should be readable.
+* **Is required PPE signage displayed?**: Signs telling workers what personal protective equipment to wear.
+* **Is the area around the machine clean and unobstructed?**: The work area should be free of clutter, spills, and material blocking access or egress.
+* **Corrective Actions Required**: Describe deficiencies and the actions planned to correct them.
+* **Person Responsible for Corrections**: Who owns completing the fixes.
+* **Follow-Up Date**: A target date to verify the corrections are done.
+* **Overall Inspection Status**: The summary result - Compliant, Non-compliant, or Needs follow-up.
+* **Inspector Notes or Signature**: Additional observations or sign-off.
 
 ## Tips
-* Make sure to review each field carefully and provide accurate answers.
-* If unsure about a specific field, refer to industry standards or consult with experts.
-* The form is designed to provide a general assessment, but it's not a substitute for official safety protocols or industry standards.
-* This form is meant to aid in ensuring machine guarding systems are safe and compliant with industry regulations.
-* If you find any errors or discrepancies in the form, please report them to [insert contact email]. 
 
-Note: There are 31 fields in this form, some of which have similar names but different ids.
+* Do a visual and, where safe, functional check rather than answering from memory - a guard that looks installed can still be loose or bypassed.
+* When a machine is taken out of service because of a failed item, record that in the corrective actions so it is not left ambiguous.
+* Keep completed checklists with your other safety records so trends (repeat failures, same machine) are easy to spot.
+* If you find an error in this form or a field that does not fit your machine, report it to [insert contact email].
+
+## Before Publishing
+
+This checklist is a self-audit aid, not a legal or regulatory certification. It does not replace a machine guarding assessment performed by a qualified safety professional, nor does it certify compliance with OSHA, ANSI, ISO, or any other standard, regulation, or insurance requirement. Before relying on this form for compliance or enforcement purposes, review it against the specific requirements that apply to your facility, jurisdiction, and machine types, and have a competent person verify the checklist itself is correct for your equipment. Lockout/tagout and machine-guarding rules carry serious liability, so only an authorized reviewer should sign off on the final record. Do not use this form as the sole basis for clearing a machine for operation.

@@ -1,37 +1,22 @@
-# false_alarm_incident_form - Help Guide
+# False Alarm Incident Report Form - Help Guide
 ## Purpose
-This form is used to document false alarms or non-occurrences that were initially reported as incidents. It helps to clarify the situation, gather information, and prevent unnecessary investigations or actions.
+This form documents false alarms where a system reported an incident that turned out not to be a real emergency. It is used by security, facilities, or operations staff to capture when and where the alarm occurred, what was reported versus what was actually found, and what follow-up is needed. The record helps track patterns and reduce unnecessary dispatches.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter a brief description of the false alarm or non-occurrence in the "Incident Description" field.
-2. Select the date and time of the incident using the "Incident Date" and "Incident Time" fields.
-3. Enter the location where the false alarm or non-occurrence occurred in the "Incident Location" field.
-4. Choose the type of false alarm or non-occurrence from the "Incident Type" field.
-5. Select the category and subcategory of the situation from the "Incident Category" and "Incident Subcategory" fields, respectively.
-6. Enter the name of the person who reported the false alarm or non-occurrence in the "Incident Reporter" field.
-7. Choose the status of the situation from the "Incident Status" field.
-8. Enter the priority of the situation using the "Incident Priority" field.
-9. Provide any additional comments about the situation in the "Incident Comments" field.
+Enter the date, time, and location of the alarm, then describe what was reported and what was found on verification. Select the alarm type and the most likely cause category, add any specific cause details, and record who reported and responded. Choose the current status and note any preventive steps before submitting.
 
 ## Field-by-Field Explanation
+* **Incident Date** (`incident_date`, `date`, required): When the alarm was triggered or reported.
+* **Incident Time** (`incident_time`, `time`, required): The time the alarm went off or the call came in.
+* **Incident Location** (`incident_location`, `text`, required): The building, floor, or address where the alarm occurred.
+* **What Happened** (`incident_description`, `text`, required): A short factual account of what was reported and what the check revealed.
+* **Alarm or System Type** (`alarm_type`, `select_one`, required): The system involved, such as intrusion, fire, panic, environmental, or other.
+* **Likely Cause Category** (`cause_category`, `select_one`, optional): The best available explanation - user error, equipment malfunction, environmental factor, testing activity, or unknown.
+* **Cause Details** (`cause_details`, `text`, optional): Specifics like sensor ID, door, or user action that triggered the alarm.
+* **Reported By** (`incident_reporter`, `text`, required): The person who reported or first responded to the alarm.
+* **Response and Action Taken** (`responder_action`, `text`, optional): How the alarm was verified, whether responders were dispatched, and how the system was reset.
+* **Current Status** (`incident_status`, `select_one`, required): Whether the report is under review, resolved, needs follow-up, or has been referred for maintenance.
+* **Preventive Measures** (`preventive_notes`, `text`, optional): Actions to reduce recurrence, such as additional training, signage, or equipment repair.
 
-* **False Alarm Incident Form** (Form Title): This is the title of the form.
-* **Incident Description** (incident_description): Enter a brief description of the false alarm or non-occurrence.
-* **Incident Date** (incident_date): Select the date of the false alarm or non-occurrence.
-* **Incident Time** (incident_time): Select the time of the false alarm or non-occurrence.
-* **Incident Location** (incident_location): Enter the location where the false alarm or non-occurrence occurred.
-* **Incident Type** (incident_type): Choose the type of false alarm or non-occurrence.
-* **Incident Category** (incident_category): Select the category of the situation.
-* **Incident Subcategory** (incident_subcategory): Select the subcategory of the situation.
-* **Incident Reporter** (incident_reporter): Enter the name of the person who reported the false alarm or non-occurrence.
-* **Incident Status** (incident_status): Choose the status of the situation.
-* **Incident Priority** (incident_priority): Enter the priority of the situation.
-* **Incident Comments** (incident_comments): Provide any additional comments about the situation.
-
-## Tips
-* Be as detailed as possible when describing the situation.
-* Use the correct category and subcategory to accurately classify the false alarm or non-occurrence.
-* Make sure to select the correct status and priority.
-* Use the "Incident Comments" field to add any additional context or information about the situation.
+## Before Publishing
+This form creates an internal incident record and does not replace dispatch logs or regulatory reporting. Before publishing, confirm who is authorized to file and review false-alarm reports and whether repeated alarms carry fees or reporting obligations in your jurisdiction. Keep descriptions factual and avoid assigning blame in the form itself; investigative findings belong in a separate review. Limit access to incident details to staff who need them and retain records per your security and privacy policy.

@@ -1,88 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_covid_19_compliance_questionnaire
+    title: Real Estate COVID-19 Showing Screening Questionnaire
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: This short screening is completed before an in-person property viewing. It protects buyers, sellers, and agents by confirming everyone can attend safely. It is self-reported and not a medical assessment.
       type: note
       options: []
-      required: true
+      required: false
     - id: 2
       name: contact_info
-      label: Contact Info
-      hint: null
+      label: Your Details
+      hint: The next three questions identify you so the listing agent can reach you about your showing appointment.
       type: note
       options: []
-      required: true
+      required: false
     - id: 3
       name: contact_method
-      label: Contact Method
-      hint: null
+      label: Your Role in This Showing
+      hint: Select the role that best describes you for this appointment.
       type: select_one
       options:
-      - buyer
-      - seller
-      - other
+      - Buyer
+      - Seller
+      - Tenant
+      - Real Estate Agent
+      - Other
       required: true
     - id: 4
       name: have_symptoms
-      label: Have you or any household member have any symptoms of COVID-19
-      hint: null
+      label: Symptoms in Your Household
+      hint: Select any symptoms you or anyone in your household has had in the last 48 hours. If none apply, select None of the above.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Fever or chills
+      - Cough
+      - Shortness of breath
+      - Sore throat
+      - New loss of taste or smell
+      - None of the above
       required: true
     - id: 5
       name: travel_history
-      label: Travel History
-      hint: null
+      label: Travel in the Last 14 Days
+      hint: Select everything that applies to you and your household over the past two weeks.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - No travel
+      - Travel within my local area
+      - Domestic travel outside my area
+      - International travel
+      - Travel by flight, cruise, or other mass transit
       required: true
     - id: 6
       name: contact_exposure
-      label: Have you or any household member been exposed to anyone with COVID-19
-      hint: null
+      label: Possible Exposure
+      hint: Select all that apply. Close contact means being within 6 feet for 15 minutes or more.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Close contact with someone who tested positive
+      - Living with someone awaiting test results
+      - Work or volunteering in a high-exposure setting
+      - None of the above
       required: true
     - id: 7
       name: travel_restrictions
-      label: Are there any travel restrictions that would prevent us from showing
-        the property
-      hint: null
+      label: Restrictions Affecting This Showing
+      hint: Choose the option that matches any rules or orders currently limiting access to the property.
       type: select_one
       options:
       - None
       - Yes - buyer is not allowed on property
-      - Yes - buyer is allowed in property but needs accompaniment by real estate
-        agent
+      - Yes - buyer is allowed in property but needs accompaniment by real estate agent
       - Yes - property is not open to buyer
       required: true
     - id: 8
       name: contact_request
-      label: Request to contact the buyer or seller
-      hint: null
+      label: Who Should the Agent Follow Up With?
+      hint: Pick the person the listing agent should contact about this screening and appointment.
       type: select_one
       options:
-      - buyer
-      - seller
-      - other
+      - Buyer
+      - Seller
+      - Real Estate Agent
+      - Other
       required: true
     - id: 9
       name: contact_request_other
-      label: Other (please specify)
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: If Other, Please Specify
+      hint: Only if you selected Other above - name the person or role the agent should contact.
+      type: text
+      options: []
       required: false
+    - id: 10
+      name: attendee_name
+      label: Your Full Name
+      hint: The name of the person attending the showing, so this screening can be matched to the appointment.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: attendee_email
+      label: Your Email Address
+      hint: Where the agent will confirm the appointment or discuss rescheduling based on these answers.
+      type: email
+      options: []
+      required: true

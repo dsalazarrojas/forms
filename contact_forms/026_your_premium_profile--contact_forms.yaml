@@ -1,109 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: your_premium_profile
+    title: Premium Member Profile Setup
     pages:
     - id: 1
       name: profile_header
       label: Your Profile
-      hint: null
+      hint: The details you enter here appear on your public premium member profile.
       type: note
       options: []
       required: false
     - id: 2
       name: profile_image
-      label: Profile Image
-      hint: null
+      label: Profile Image Link
+      hint: Paste a link to the photo you want displayed on your profile. A square headshot works best.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Your name exactly as you want it shown to potential clients.
       type: text
       options: []
       required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: The professional email address inquiries should go to.
       type: email
       options: []
       required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Include country code if you serve clients internationally.
       type: text
       options: []
       required: true
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Business Address
+      hint: Optional. Your office address, or the city and region you work in.
       type: text
       options: []
       required: false
     - id: 7
       name: organization
       label: Organization
-      hint: null
+      hint: Optional. The company or practice you represent, if any.
       type: text
       options: []
       required: false
     - id: 8
       name: profile_description
       label: Profile Description
-      hint: null
+      hint: Two or three sentences about what you do, who you serve, and what sets you apart.
       type: text
       options: []
       required: true
     - id: 9
       name: profile_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: Professional Category
+      hint: Your main field of work, such as design, consulting, construction, or healthcare.
+      type: text
+      options: []
       required: true
     - id: 10
       name: profile_tags
-      label: Tags
-      hint: null
+      label: Skills Tags
+      hint: Short keywords clients might search for, separated by commas.
       type: text
       options: []
       required: false
     - id: 11
       name: profile_links
-      label: Profile Links
-      hint: null
+      label: Portfolio or Website Links
+      hint: Links to your website, portfolio, or professional social profiles, separated by commas.
       type: text
       options: []
       required: false
     - id: 12
       name: profile_experience
-      label: Experience
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      label: Experience Summary
+      hint: How long you have worked in your field, plus notable roles, industries, or clients.
+      type: text
+      options: []
       required: true
     - id: 13
       name: profile_education
-      label: Education
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      label: Education and Certifications
+      hint: Optional. Degrees, licenses, or certifications relevant to your work.
+      type: text
+      options: []
       required: false
     - id: 14
       name: profile_language
-      label: Language
-      hint: null
+      label: Languages You Speak
+      hint: List each language with your proficiency, for example English (fluent), Spanish (conversational).
       type: text
       options: []
       required: true

@@ -1,225 +1,107 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
     title: Weekly Retail Performance Report
     pages:
     - id: 1
-      name: sales
-      label: Week Sales
-      hint: null
-      type: number
+      name: store_id
+      label: Store name or ID
+      hint: Use the standard identifier from your reporting system.
+      type: text
       options: []
       required: true
     - id: 2
-      name: transactions
-      label: Number Of Transactions
-      hint: null
-      type: number
+      name: week_ending
+      label: Week ending
+      hint: Choose the final day included in this report.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: foot_traffic
-      label: Foot Traffic
-      hint: null
+      name: manager_name
+      label: Prepared by
+      hint: Enter the manager responsible for this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: inventory_status
-      label: Inventory Status
-      hint: null
-      type: select_multiple
-      options:
-      - Store 1
-      - Store 2
-      - Store 3
-      required: false
+      name: net_sales
+      label: Net sales
+      hint: Enter sales after discounts and returns, using your standard currency.
+      type: decimal
+      options: []
+      required: true
     - id: 5
-      name: weekly_average_cost
-      label: Weekly Average Cost
-      hint: null
-      type: number
+      name: transaction_count
+      label: Transactions
+      hint: Enter the number of completed customer transactions.
+      type: integer
       options: []
       required: true
     - id: 6
-      name: weekly_average_price
-      label: Weekly Average Price
-      hint: null
-      type: number
+      name: sales_target
+      label: Sales target
+      hint: Enter the approved target for the same reporting period.
+      type: decimal
       options: []
-      required: false
+      required: true
     - id: 7
-      name: weekly_average_revenue
-      label: Weekly Average Revenue
-      hint: null
-      type: number
+      name: returns_total
+      label: Returns total
+      hint: Enter the value of returns processed during the week.
+      type: decimal
       options: []
       required: true
     - id: 8
-      name: weekly_retail_performance_index
-      label: Weekly Retail Performance Index
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      - Medium
-      required: false
+      name: labor_hours
+      label: Labor hours
+      hint: Enter total worked hours for store staff.
+      type: decimal
+      options: []
+      required: true
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: foot_traffic
+      label: Estimated foot traffic
+      hint: Enter the counter total or best documented estimate.
+      type: integer
       options: []
       required: false
     - id: 10
-      name: weekly_foot_traffic
-      label: Weekly Foot Traffic
-      hint: null
-      type: number
+      name: top_product
+      label: Top-selling product or category
+      hint: Include a product name, SKU, or category and why it performed well.
+      type: text
       options: []
       required: false
     - id: 11
-      name: weekly_sales
-      label: Weekly Sales
-      hint: null
-      type: number
+      name: stockouts
+      label: Important stockouts
+      hint: List unavailable items that affected sales, or enter none.
+      type: text
       options: []
       required: false
     - id: 12
-      name: weekly_transactions
-      label: Weekly Transactions
-      hint: null
-      type: number
+      name: operational_issues
+      label: Operational issues
+      hint: Describe staffing, equipment, merchandising, or customer-service issues.
+      type: text
       options: []
       required: false
     - id: 13
-      name: stores
-      label: Stores
-      hint: null
-      type: select_multiple
-      options:
-      - Store 1
-      - Store 2
-      - Store 3
-      - Store 4
-      required: false
+      name: actions_next_week
+      label: Actions for next week
+      hint: List specific actions, owners, and expected outcomes.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: store_name
-      label: Store Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: store_address
-      label: Store Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: store_phone
-      label: Store Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: store_email
-      label: Store Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: store_manager
-      label: Store Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: store_manager_email
-      label: Store Manager Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: store_manager_phone
-      label: Store Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: store_manager_ext
-      label: Store Manager Ext
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: store_manager_ext_email
-      label: Store Manager Ext Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: store_manager_ext_phone
-      label: Store Manager Ext Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: store_manager_ext_address
-      label: Store Manager Ext Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: store_manager_ext_phone_2
-      label: Store Manager Ext Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: store_manager_ext_email_2
-      label: Store Manager Ext Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 29
-      name: store_manager_ext_2
-      label: Store Manager Ext 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: store_manager_ext_2_2
-      label: Store Manager Ext 2 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: review_status
+      label: Review status
+      hint: Indicate whether the figures have been checked.
+      type: select_one
+      options:
+      - Draft
+      - Manager reviewed
+      - Final
+      required: true

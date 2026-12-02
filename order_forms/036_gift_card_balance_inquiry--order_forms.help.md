@@ -1,45 +1,31 @@
-<thinking>
-This guide is for users who want to submit a Gift Card Balance Inquiry form. The purpose of this form is to help us check the balance of a gift card. Please note that this form is for internal use only and not intended for public access.
+# Gift Card Balance Inquiry Help Guide
 
-Before proceeding, ensure that you have the necessary details about the gift card in question. If you have already submitted a similar form, please do not resubmit. Duplicate submissions might cause confusion and may delay the processing of your request.
-
-To complete this form, follow the steps below:
-## Gift Card Balance Inquiry - Help Guide
 ## Purpose
-The Gift Card Balance Inquiry form is designed to help us quickly and accurately check the balance of a gift card. This allows us to provide customers with up-to-date information about their gift card balances.
 
-## How To Complete This Form
-1. Enter the gift card number for the card you want to check the balance for. This can be found on the back or on the packaging of the gift card. You can also refer to our FAQs for more information on finding the gift card number.
-2. Enter the balance you think the card has, if known. This will help us narrow down our search and speed up the process.
-3. Provide the customer's name associated with the gift card. If you're checking the balance for yourself, you can enter your own name here.
-4. Enter the customer's email address or phone number, if available. This will help us reach out to the customer with any updates or questions we may have.
-5. Add any additional notes or comments about the gift card or the customer. This can be helpful for our team to understand the context of the inquiry.
-6. Review and submit the form. Make sure to double-check all fields for accuracy before submitting.
-7. Once submitted, our team will review the form and contact the customer with the balance or any updates we find.
+This form lets a customer request the current balance of their gift card. It is used by store staff or customer service representatives on behalf of a cardholder, who supplies their contact details and the gift card number printed on the card. The form collects the cardholder's name and preferred contact method so the balance can be sent back securely.
 
-## Field-by-Field Explanation
-* **Gift Card Balance** (`gift_card_balance`): Enter the balance you think the card has, if known.
-* **Gift Card Number** (`gift_card_number`): Enter the gift card number for the card you want to check the balance for. This can be found on the back or on the packaging of the gift card.
-* **Customer Name** (`customer_name`): Enter the customer's name associated with the gift card. If you're checking the balance for yourself, enter your own name here.
-* **Customer Email** (`customer_email`): Enter the customer's email address, if available.
-* **Customer Phone** (`customer_phone`): Enter the customer's phone number, if available.
-* **Gift Card Number Hint** (`gift_card_number_hint`): Enter any additional information about the gift card number, such as where you found it or any other relevant details.
-* **Customer Email Hint** (`customer_email_hint`): Enter any additional information about the customer's email address, such as where you got it from or any other relevant details.
-* **Customer Phone Hint** (`customer_phone_hint`): Enter any additional information about the customer's phone number, such as where you got it from or any other relevant details.
-* **Customer Note** (`customer_note`): Enter any additional notes or comments about the gift card or the customer. This can be helpful for our team to understand the context of the inquiry.
-* **Gift Card Note** (`gift_card_note`): Enter any additional information about the gift card, such as the type of card or any other relevant details.
-* **Balance** (`balance`): Enter the balance you think the card has, if known.
-* **Balance Hint** (`balance_hint`): Enter any additional information about the balance, such as how you arrived at that number or any other relevant details.
-* **Email** (`email`): Enter the customer's email address, if available.
-* **Email Hint** (`email_hint`): Enter any additional information about the customer's email address, such as where you got it from or any other relevant details.
-* **Phone** (`phone`): Enter the customer's phone number, if available.
-* **Phone Hint** (`phone_hint`): Enter any additional information about the customer's phone number, such as where you got it from or any other relevant details.
-* **Card Number** (`card_number`): Enter the gift card number for the card you want to check the balance for. This can be found on the back or on the packaging of the gift card.
-* **Card Number Hint** (`card_number_hint`): Enter any additional information about the gift card number, such as where you found it or any other relevant details.
+## How to complete this form
 
-## Tips
-* Please ensure that all fields are accurate and complete before submitting the form.
-* If you're unsure about any of the fields, feel free to ask our team for assistance.
-* We will review the form and contact the customer with the balance or any updates we find.
-* Duplicate submissions might cause confusion and may delay the processing of your request.
-* If you have already submitted a similar form, do not resubmit.
+1. Enter the cardholder's first and last name.
+2. Provide the email address where the balance should be sent. A phone number is optional but useful if the cardholder prefers to be called or texted.
+3. Enter the full gift card number from the back of the card, including any letters or dashes.
+4. If the card has a scratch-off PIN or security code, enter it so the system can confirm the card belongs to the inquirer.
+5. Choose how the cardholder wants to receive the balance, then add any notes if the card is damaged or needs special handling.
+6. Review the details and submit.
+
+## Field-by-field explanation
+
+- **Customer First Name / Last Name** (`customer_first_name` / `customer_last_name`): The name of the person requesting the balance. Used to confirm the inquiry and to locate the cardholder's record.
+- **Customer Email** (`customer_email`): Where the balance response will be sent. Required so we always have a working way to reply.
+- **Customer Phone** (`customer_phone`): Optional contact number, used only if the cardholder chooses to receive the balance by phone.
+- **Gift Card Number** (`gift_card_number`): The full number printed on the back or packaging of the card.
+- **Gift Card PIN** (`gift_card_pin`): The PIN or security code under the scratch-off panel, if the card has one. Not all cards include a PIN.
+- **Inquiry Date** (`inquiry_date`): The date the balance request is made.
+- **Preferred Way to Receive the Balance** (`preferred_response`): Email, phone call, or text message.
+- **Additional Notes** (`comments`): Optional context, such as a torn card or a request for a printed statement.
+
+## Before publishing
+
+- Do not print, log, or store full gift card numbers longer than necessary. Mask the card number in records and emails to reduce the risk of fraudulent use.
+- Verify the inquirer can confirm details only the real cardholder would know (such as the PIN or the card's purchase date) before disclosing a balance over the phone. A balance should never be shared with someone who cannot identify themselves as the cardholder.
+- If your store handles gift card data that includes card numbers or PINs, check with your payments or legal team about applicable card scheme and data-protection rules. This template does not make your gift card process compliant on its own.

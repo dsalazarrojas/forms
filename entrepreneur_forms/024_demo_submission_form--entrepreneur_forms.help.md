@@ -1,30 +1,34 @@
-# demo_submission_form - Help Guide
+# Product Demo Request Form - Help Guide
+
 ## Purpose
-This form is designed to collect demo submission data from entrepreneurs for the demo submission process.
+This form is how a business asks for a guided demonstration of the product before committing to anything. You share who you are, what kind of business you run, which demo format suits you, and when you would like the session. The sales team uses submissions to book your slot, assign someone who knows your industry, and prepare examples that match the tasks you care about. Requests are handled in order, and you will get a confirmation with the final time before anything is locked in.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your First Name in the "First Name" field.
-2. Enter your Last Name in the "Last Name" field.
-3. Enter your Email in the "Email" field, using the correct format for the email address (e.g., `example@example.com`).
-4. Enter your Phone number in the "Phone" field.
-5. Select a valid date in the "Date" field.
-6. Choose a time in the "Time" field.
-7. Enter the name of your Company in the "Company" field.
-8. Type a brief Message in the "Message" field.
-9. Select the tool you are assigned to use for the demo in the "Assigned Tool" field.
-10. (Optional) Select one or more categories that apply to your submission in the "Category" field.
+1. Enter your first and last name for the invitation.
+2. Give us your work email — confirmations, calendar invites, and demo links go there.
+3. Add your phone number if you want a backup contact on demo day; it is optional.
+4. Name the company you represent so we can tailor the walkthrough.
+5. Select the business categories that describe you.
+6. Choose your preferred format: live video walkthrough, pre-recorded video link, or in-person demonstration.
+7. Pick your ideal date and start time, noting your time zone if different from ours.
+8. Describe what you most want to see — specific tasks, problems, or features — then submit.
 
 ## Field-by-Field Explanation
-* **First Name** (`First Name`, text, required/optional): Enter your first name.
-* **Last Name** (`Last Name`, text, required/optional): Enter your last name.
-* **Email** (`Email`, email, required/optional): Enter your email address in the correct format (e.g., `example@example.com`).
-* **Phone** (`Phone`, text, required/optional): Enter your phone number.
-* **Date** (`Date`, date, required/optional): Select a valid date.
-* **Time** (`Time`, time, required/optional): Choose a valid time.
-* **Company** (`Company`, text, required/optional): Enter the name of your company.
-* **Message** (`Message`, text, required): Type a brief message.
-* **Assigned Tool** (`Assigned Tool`, select_one, required): Select the tool assigned to you for the demo.
-* **Category** (`Category`, select_multiple, required/optional): (Optional) Select one or more categories that apply to your submission.
-* **Category Option** (`Category Option`, text, required/optional): (Optional) Enter a specific category option.
+
+* **First Name** (Text): Your first name, so we address the invitation correctly.
+* **Last Name** (Text): Your last name.
+* **Work Email Address** (Email): Where we send your confirmation, calendar invite, and demo link.
+* **Phone Number** (Text): Optional; useful as a backup if the video connection fails on the day.
+* **Company Name** (Text): The business you represent, so we tailor examples to your world.
+* **Your Business Category** (Select Multiple): Select every category that fits; demos work best when examples match your industry.
+* **Preferred Demo Format** (Select One): How you would like to see the product demonstrated — live video, recorded link, or in person.
+* **Preferred Demo Date** (Date): Your ideal day for the session; we confirm within one business day.
+* **Preferred Time** (Time): Your preferred start time, including your time zone if you are outside ours.
+* **What Should the Demo Focus On?** (Text): The tasks, problems, or features you most want to see, plus team size if relevant.
+
+## Before Publishing
+- Confirm every demo format you list is actually offered today; remove options like in-person visits if they are limited to certain regions.
+- Publish your real response window (for example, one business day) and honor it — a demo form that goes quiet kills trust fast.
+- Say that requesting a demo creates no purchase obligation and involves no pricing commitment until quotes are shared separately.
+- State how submission details are used: to schedule and personalize the demo, and whether follow-up emails will come afterward, with a way to opt out.
+- If sessions are only available in certain languages or time zones, say so near the date field rather than letting requests land in gaps you cannot serve.

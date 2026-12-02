@@ -1,36 +1,41 @@
-# gala_dinner_lighting_booking_form - Help Guide
+# Gala Dinner Lighting Booking Form - Help Guide
+
 ## Purpose
-This form is used to book a gala dinner lighting service. It collects information required for arranging lighting for an event, including client details, event schedule, venue address, and other essential details.
+This form is used to book lighting for a gala dinner or formal event. An event organizer or event planner completes it to request a lighting package and provide the event date, venue, and contact details for the quote. It collects the client's contact information, the event date, venue details, the chosen lighting package, and agreement to the booking terms.
+
 ## How To Complete This Form
 To complete this form, follow these steps:
-1. Enter the relevant details of the client, such as their name or company name.
-2. Choose the event date on which the gala dinner will take place.
-3. Provide the address of the venue where the event will be held.
-4. Select a suitable lighting package from the options provided.
-5. Agree to the terms and conditions of the service.
-6. Enter your contact details, including your name, phone number, and email address.
-7. Provide any additional event details that may be relevant to the service.
+
+1. Enter the client name — your name or the organization booking the lighting.
+2. Enter the contact phone and email where you can be reached about the booking.
+3. Select the date the gala dinner will take place.
+4. Enter the venue name and full address.
+5. Select the lighting package you would like a quote for.
+6. Add any event details that affect the lighting, such as layout or stage size.
+7. Confirm that you have read and agree to the terms and conditions.
 
 ## Field-by-Field Explanation
-* **Client Details** (`Client Details`, `text`, required/optional): Enter the details of the client, such as company name or personal name.
-* **Event Date** (`Event Date`, `date`, required/optional): Choose the date on which the event will take place.
-* **Venue Address** (`Venue Address`, `text`, required/optional): Enter the address of the venue where the event will be held.
-* **Lighting Package** (`Lighting Package`, `select_one`, required/optional): Select a suitable lighting package from the options provided, which are:
-	+ Standard
-	+ Premium
-	+ Ultimate
-* **Terms and Agreement** (`Terms and Agreement`, `select_multiple`, required/optional): Select one or more of the options provided to show that you have read and agree to the terms and conditions. Options include:
-	+ I have read and agree to the terms and conditions.
-	+ Yes, I accept the terms and conditions.
-* **Contact Details** (`Contact Details`, `text`, required/optional): Enter your details, including your name, company name, or any other relevant information.
-* **Name** (`Name`, `text`, required/optional): Enter your name in case you want to be contacted directly regarding the event.
-* **Phone** (`Phone`, `text`, required/optional): Enter your phone number so that we can reach you for any further communication.
-* **Email** (`Email`, `email`, required/optional): Enter your email address so that we can send you any necessary information or updates.
-* **Address** (`Address`, `text`, required/optional): Enter your address if you want to be contacted at your workplace or office.
-* **Event Details** (`Event Details`, `text`, required/optional): Enter any additional details about the event that may be relevant to the service.
-* **Venue** (`Venue`, `text`, required/optional): Enter the name of the venue where the event will take place.
-* **Event Date** (`Event Date`, `date`, required/optional): Choose the date on which the event will take place.
+
+* **Client Name (text, required)**: Your name, or the company or organization booking the lighting.
+* **Contact Phone (text, required)**: Phone number for booking questions and event-day contact.
+* **Contact Email (email, required)**: Email for the booking confirmation and lighting quote.
+* **Event Date (date, required)**: The date the gala dinner will take place.
+* **Venue Name (text, required)**: Name of the venue hosting the gala dinner.
+* **Venue Address (text, required)**: Full address of the venue, used for site planning and equipment delivery.
+* **Lighting Package (select one, required)**: Choose Standard, Premium, or Ultimate.
+* **Event Details (text, optional)**: Any details that affect the lighting, such as room layout, stage size, or timing.
+* **Terms Agreement (select multiple, required)**: Confirm you have read and agree to the booking terms and conditions.
+
 ## Tips
-* Make sure to fill in all the required fields correctly to avoid any issues with the booking.
-* Double-check the details you provide before submission to ensure accuracy.
-* Contact us if you need any clarification or have any doubts about the form.
+- Provide the exact venue address so the lighting team can plan equipment access and delivery.
+- Share the event schedule (arrival, dinner, program) in the Event Details field so the lighting can be timed correctly.
+- Confirm the venue allows lighting installations before submitting, so the booking is not delayed.
+- Double-check your contact phone and email — they are how you will receive the quote.
+
+## Before publishing
+Before you publish this form, review the following:
+
+- **Venue and site access**: Lighting installation typically requires the venue's permission and access to power. Confirm with the venue what is allowed before you rely on this form to finalize the booking.
+- **Safety and compliance**: Do not state that the lighting rig will be "safe" or "approved" in this form. The lighting contractor must follow applicable electrical and event safety regulations for the venue, and the venue owner should confirm requirements with them directly.
+- **Quote and confirmation process**: Make clear whether this form only requests a quote or actually confirms the booking, and whether a deposit or signed agreement is needed to secure the date.
+- **Terms agreement**: The acceptance collected here is a booking acknowledgement, not a substitute for a reviewed contract. If you need legally binding terms, have the agreement reviewed by a lawyer before use.

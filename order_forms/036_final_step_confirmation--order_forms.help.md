@@ -1,32 +1,35 @@
-The purpose of the "final_step_confirmation" form is to collect and confirm important information regarding an order's completion, including customer details, payment methods, and order status. This form serves as the last step in the order process, ensuring that all necessary information is recorded and verified before an order is considered finalized. This form should be used when an order is already in progress, and the user needs to confirm its completion.
+# Order Completion Confirmation Form - Help Guide
+## Purpose
+This form is used by sales or fulfillment staff to record the final confirmation of an order — the payment method and terms, the payment and order status, and whether the customer approved. It captures the order number, customer name, order total, and the date of confirmation. It is the last step in the order workflow, so that only fully confirmed orders are marked complete.
 
 ## How To Complete This Form
-
 To complete this form, follow these steps:
 
-1. Fill out the form fields as they appear, ensuring that you have accurate and up-to-date information for each field.
-2. Select the appropriate options for "Payment Method" and "Order Status" to reflect the current state of the order.
-3. Choose "Customer Approval" options for each customer, indicating their approval status.
+1. Enter the order number, the customer's name, and the order total.
+2. Record how the customer paid and, if applicable, the agreed payment terms.
+3. Set the payment status, order status, and customer approval from the options provided.
+4. Enter today's date as the confirmation date and add any notes the team should keep.
+5. Double-check the order number and totals before submitting.
 
 ## Field-by-Field Explanation
-
-* **Customer Information (customer_info)**: Enter the customer's name and contact information.
-* **Payment Details (payment_details)**: Select the payment method used for the order (Credit Card, Bank Transfer, or Other).
-* **Order Confirmation (order_confirmation)**: A text field for additional comments or notes regarding the order.
-* **Order Summary (order_summary)**: A note field for a brief summary of the order.
-* **Customer Notes (customer_notes)**: Additional comments or notes from the customer.
-* **Payment Terms (payment_terms)**: Choose the payment terms used for the order (Net 30, Proforma, or Other).
-* **Payment Method (payment_method)**: Select the payment method used for the order.
-* **Payment Status (payment_status)**: Select the current payment status (Paid, Pending Payment, or Cancelled).
-* **Order Status (order_status)**: Choose the current order status (Completed, Cancelled, or Pending).
-* **Customer Approval (customer_approval)**: Select the approval status for each customer.
+* **Order Number** (1, text, required): The order number being confirmed.
+* **Customer Name** (2, text, required): Name of the customer for this order.
+* **Order Total** (3, number, required): The total amount of the order in your local currency.
+* **Payment Method** (4, select_one, required): How the customer paid — credit card, bank transfer, cash, or other.
+* **Payment Terms** (5, select_one, optional): Agreed terms such as Net 30 or Net 60. Leave blank if terms do not apply.
+* **Payment Status** (6, select_one, required): Paid, Pending Payment, or Cancelled. Only mark Paid once payment is confirmed.
+* **Order Status** (7, select_one, required): Completed, Cancelled, or Pending — the status of the order itself.
+* **Customer Approval** (8, select_one, required): Whether the customer has approved the order as delivered.
+* **Confirmation Date** (9, date, required): Today's date, when this confirmation is being recorded.
+* **Notes** (10, text, optional): Anything the team should note about this confirmation.
 
 ## Tips
+* Verify the order number and total against the order system before confirming — a wrong order number marks the wrong order complete.
+* Only select Paid after the payment has been confirmed with the payment provider; do not assume it based on a pending notification.
+* If the customer has declined, record the reason in the notes field so the team can follow up.
 
-* Make sure to select the correct payment method and order status for each order.
-* Use the "Order Confirmation" field for any additional comments or notes regarding the order.
-* Review the "Order Summary" field for a brief overview of the order.
-* Use the "Customer Notes" field for any additional information from the customer.
-* Verify the "Customer Approval" status for each customer to ensure accurate information.
-
-Please note that this form is designed to collect and confirm information for orders already in progress, so ensure that you have accurate and up-to-date information before completing the form.
+## Before Publishing
+* Limit who can mark an order Completed or a payment Paid, since these statuses change downstream reporting and invoicing.
+* Make clear that this form records confirmation only — it is not proof of payment or of order fulfillment, and staff should keep the supporting records.
+* Decide what happens to orders where payment is pending or the customer declines, and tell staff which status to use in each case.
+* Confirm the payment term options match the terms your business actually offers before publishing.

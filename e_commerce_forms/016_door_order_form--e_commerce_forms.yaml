@@ -1,198 +1,155 @@
 inputSchema:
   type: object
   properties:
-    title: door_order_form
+    title: Custom Door Order Form
     pages:
     - id: 1
       name: name
-      label: Enter Your Name
-      hint: null
+      label: Full Name
+      hint: Who this order is for, as it should appear on the invoice.
       type: text
       options: []
       required: true
     - id: 2
-      name: address
-      label: Enter Your Address
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We send your order confirmation and quote to this address.
+      type: email
       options: []
       required: true
     - id: 3
       name: phone_number
       label: Phone Number
-      hint: 555-1234
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 5
-      name: time_of_day
-      label: Time of Day
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 6
-      name: select_one
-      label: Select One
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 7
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
-    - id: 8
-      name: order_preference
-      label: Order Preference
-      hint: null
+      hint: For delivery scheduling questions, e.g. (555) 123-4567.
       type: text
       options: []
       required: true
+    - id: 4
+      name: address
+      label: Delivery Address
+      hint: Street, city, state, and ZIP code for the delivery location.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: customer_id
+      label: Customer ID (optional)
+      hint: Your account number from a previous order, if you have one.
+      type: number
+      options: []
+      required: false
+    - id: 6
+      name: door_type
+      label: Door Type
+      hint: Choose the style of door you need.
+      type: select_one
+      options:
+      - Interior Panel Door
+      - Exterior Entry Door
+      - French Door
+      - Sliding Patio Door
+      - Storm Door
+      required: true
+    - id: 7
+      name: material
+      label: Door Material
+      hint: Material the door slab is made from.
+      type: select_one
+      options:
+      - Solid Wood
+      - Engineered Wood
+      - Fiberglass
+      - Steel
+      - Aluminum
+      required: true
+    - id: 8
+      name: finish_color
+      label: Finish or Color Preference
+      hint: For example "primed white", "walnut stain", or "unpainted".
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: width_inches
+      label: Door Width (inches)
+      hint: Measure the existing door slab, not the frame. Standard sizes are 24-36 inches.
+      type: number
       options: []
       required: true
     - id: 10
-      name: date_of_order
-      label: Date of Order
-      hint: null
-      type: date
+      name: height_inches
+      label: Door Height (inches)
+      hint: Standard height is 80 inches; measure your opening if unsure.
+      type: number
       options: []
       required: true
     - id: 11
-      name: customer_id
-      label: Customer ID
-      hint: null
+      name: quantity
+      label: Quantity
+      hint: How many doors of this specification you are ordering.
       type: number
       options: []
       required: true
     - id: 12
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      name: glass_option
+      label: Glass Insert Option
+      hint: Glass panels built into the door slab.
       type: select_one
       options:
-      - Jimmy
-      - Sarah
-      - John
+      - No Glass
+      - Clear Glass
+      - Frosted Glass
+      - Decorative Glass
       required: true
     - id: 13
-      name: order_total
-      label: Order Total
-      hint: null
-      type: number
-      options: []
+      name: hardware_package
+      label: Hardware Package
+      hint: Handles, locks, and hinges supplied with the door.
+      type: select_one
+      options:
+      - None (door slab only)
+      - Handle Set Only
+      - Handleset With Deadbolt
+      - Full Hardware Kit
       required: true
     - id: 14
-      name: time_of_order
-      label: Time of Order
-      hint: null
-      type: time
+      name: preferred_delivery_date
+      label: Preferred Delivery Date
+      hint: When you would like the door delivered; custom orders may need extra lead time.
+      type: date
       options: []
       required: true
     - id: 15
+      name: fulfillment_option
+      label: Delivery or Pickup
+      hint: How you want to receive your order.
+      type: select_one
+      options:
+      - Home Delivery
+      - Store Pickup
+      - Home Delivery With Installation Quote
+      required: true
+    - id: 16
       name: payment_method
       label: Payment Method
-      hint: null
-      type: select_multiple
+      hint: How you plan to pay once your quote is confirmed.
+      type: select_one
       options:
       - Credit Card
       - PayPal
       - Bank Transfer
       required: true
-    - id: 16
-      name: order_notes
-      label: Order Notes
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 17
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Shipped
-      - Received
-      required: true
+      name: quoted_order_total
+      label: Quoted Order Total (USD)
+      hint: Leave blank if you have not received a quote yet; staff will confirm pricing.
+      type: number
+      options: []
+      required: false
     - id: 18
-      name: customer_notes
-      label: Customer Notes
-      hint: null
+      name: notes
+      label: Special Instructions
+      hint: Anything else we should know, such as swing direction (left/right hand) or gate access details.
       type: text
       options: []
-      required: true
-    - id: 19
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: true
-    - id: 20
-      name: order_type
-      label: Order Type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: order_notes_2
-      label: More Order Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: order_notes_3
-      label: More Order Notes 3
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: order_notes_4
-      label: More Order Notes 4
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: order_notes_5
-      label: More Order Notes 5
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

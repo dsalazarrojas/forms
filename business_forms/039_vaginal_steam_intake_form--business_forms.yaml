@@ -1,101 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: vaginal_steam_intake_form
+    title: Vaginal Steam Session Intake Form
     pages:
     - id: 1
-      name: patient_name
-      label: Patient Name
-      hint: null
+      name: client_name
+      label: Full Name
+      hint: Your name as you would like it to appear on your session record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: steam_duration
-      label: How long did you steam?
-      hint: null
-      type: number
+      name: intake_date
+      label: Date
+      hint: Date you are completing this form.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: frequency
-      label: How often do you steam?
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
+      name: email
+      label: Email Address
+      hint: Where we can send your appointment confirmation.
+      type: email
+      options: []
       required: false
     - id: 4
-      name: medical_condition
-      label: Do you have any medical conditions?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 5
-      name: steam_frequency
-      label: How many times a day do you steam?
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you about your appointment.
       type: text
       options: []
       required: false
-    - id: 6
-      name: time_of_day
-      label: Time of Day
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: null
+    - id: 5
+      name: date_of_birth
+      label: Date of Birth
+      hint: For identification in your client record.
       type: date
       options: []
       required: false
+    - id: 6
+      name: steam_experience
+      label: Have you had a vaginal steam session before?
+      hint: Select the option that applies.
+      type: select_one
+      options:
+      - Never - this is my first time
+      - Yes, once or twice
+      - Yes, regularly
+      required: true
+    - id: 7
+      name: reason_for_visit
+      label: Reason for Booking
+      hint: What brings you in today? Keep it brief.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: doctor_name
-      label: Doctor Name
-      hint: null
+      name: health_history
+      label: Relevant Health History
+      hint: List any conditions, recent procedures, or sensitivities that may be relevant to your comfort and safety.
       type: text
       options: []
       required: false
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: pregnancy_status
+      label: Are you currently pregnant, trying to conceive, or postpartum?
+      hint: Choose the status that applies. This helps us determine whether steaming is appropriate at this time.
+      type: select_one
+      options:
+      - Not pregnant and not trying to conceive
+      - Trying to conceive
+      - Currently pregnant
+      - Postpartum - within the last 8 weeks
+      - Postpartum - more than 8 weeks ago
+      - Prefer not to answer
+      required: true
     - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: contraception_iud
+      label: Do you currently use an IUD or other intrauterine device?
+      hint: Select yes or no.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Prefer not to answer
       required: false
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: allergies_sensitivities
+      label: Allergies or Sensitivities to Herbs or Essential Oils
+      hint: List any known allergies or write None.
       type: text
       options: []
       required: false
     - id: 12
-      name: doctor_phone
-      label: Doctor Phone
-      hint: null
+      name: consent_acknowledgement
+      label: Acknowledgement and Consent
+      hint: Confirm you have read the information below and consent to receive this wellness service.
+      type: select_one
+      options:
+      - I have read the information and consent to this voluntary wellness service
+      - I do not consent at this time
+      required: true
+    - id: 13
+      name: signature
+      label: Client Signature - Type Your Full Name
+      hint: Typing your full name serves as your signature for this intake.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: doctor_email
-      label: Doctor Email
-      hint: null
-      type: email
+      required: true
+    - id: 14
+      name: practitioner_notes
+      label: Practitioner Notes - Leave Blank
+      hint: For practitioner use only.
+      type: text
       options: []
       required: false

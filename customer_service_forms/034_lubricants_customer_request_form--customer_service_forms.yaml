@@ -1,100 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: lubricants_customer_request_form
+    title: Lubricants Customer Request Form
     pages:
     - id: 1
-      name: name
+      name: full_name
       label: Full Name
-      hint: null
+      hint: Your full name.
       type: text
       options: []
       required: true
     - id: 2
-      name: address
-      label: address
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Your company, if this request is on behalf of a business.
       type: text
       options: []
       required: false
     - id: 3
       name: email
-      label: email
-      hint: Enter email
+      label: Email
+      hint: Where we send the response to your request.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: contact
-      hint: null
+      label: Phone Number
+      hint: Optional. Used if we need to clarify your request by phone.
       type: text
       options: []
       required: false
     - id: 5
-      name: message
-      label: Message
-      hint: Enter a message
-      type: note
-      options: []
-      required: true
-    - id: 6
-      name: lubricants
-      label: Lubricants
-      hint: null
-      type: select_one
-      options:
-      - Lubricants 1
-      - Lubricants 2
-      required: true
-    - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: address
+      label: Delivery or Billing Address
+      hint: Address where products would be delivered or invoiced, if relevant.
+      type: text
       options: []
       required: false
+    - id: 6
+      name: lubricant_type
+      label: Lubricant Type
+      hint: The category of lubricant you are interested in.
+      type: select_one
+      options:
+      - Engine Oil
+      - Gear Oil
+      - Hydraulic Fluid
+      - Grease
+      - Industrial Oil
+      - Other
+      required: true
+    - id: 7
+      name: application
+      label: Application
+      hint: What the lubricant will be used for. Select all that apply.
+      type: select_multiple
+      options:
+      - Automotive
+      - Industrial Machinery
+      - Marine
+      - Agriculture
+      - Construction
+      - Other
+      required: false
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: quantity
+      label: Estimated Quantity
+      hint: Optional. Approximate quantity or volume you need.
+      type: text
       options: []
       required: false
     - id: 9
-      name: lubricant
-      label: Lubricant
-      hint: null
-      type: select_multiple
-      options:
-      - Lubricant 1
-      - Lubricant 2
-      - Lubricant 3
-      required: true
-    - id: 10
-      name: customer_service
-      label: Customer Service
-      hint: null
+      name: request_type
+      label: Request Type
+      hint: What kind of help you need.
       type: select_one
       options:
-      - Service 1
-      - Service 2
-      - Service 3
+      - Product Inquiry
+      - Price Quote
+      - Place Order
+      - Technical Support
+      - Returns
+      - Other
+      required: true
+    - id: 10
+      name: needed_by
+      label: Needed By
+      hint: Optional. When you need the product or response by.
+      type: date
+      options: []
       required: false
     - id: 11
-      name: customer
-      label: Customer
-      hint: null
-      type: select_multiple
-      options:
-      - Customer 1
-      - Customer 2
-      - Customer 3
-      required: false
-    - id: 12
-      name: product
-      label: Product
-      hint: null
+      name: request_details
+      label: Request Details
+      hint: Describe your request, including any specifications or questions.
       type: text
       options: []
+      required: true
+    - id: 12
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How you would prefer to hear back from us.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - No Preference
       required: false

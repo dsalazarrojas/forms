@@ -1,107 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: orphanage_donation_form
+    title: Orphanage Donation Form
     pages:
     - id: 1
+      name: donor_name
+      label: Donor Name
+      hint: Your full name.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: donor_email
+      label: Donor Email
+      hint: Where your donation receipt and updates should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: donor_phone
+      label: Donor Phone
+      hint: Best number to reach you if there is a question about the donation.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: donation_amount
       label: Donation Amount
-      hint: null
+      hint: The amount you are donating, in your local currency.
       type: number
       options: []
-      required: false
-    - id: 2
-      name: frequency
-      label: donation_frequency
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 5
+      name: donation_frequency
+      label: Donation Frequency
+      hint: Whether this is a one-time gift or a recurring donation.
+      type: select_one
       options:
+      - One-Time
       - Monthly
       - Quarterly
       - Yearly
-      required: false
-    - id: 3
+      required: true
+    - id: 6
       name: donation_date
       label: Donation Date
-      hint: null
+      hint: Date the donation is being made.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: payment_type
-      label: Payment Type
-      hint: null
+      name: payment_method
+      label: Payment Method
+      hint: How you plan to make the donation.
       type: select_one
       options:
       - Credit Card
       - Bank Transfer
+      - PayPal
       - Cash
+      - Other
+      required: true
+    - id: 8
+      name: dedication
+      label: Dedication
+      hint: Optional. Whether the donation honors or memorializes someone.
+      type: select_one
+      options:
+      - None
+      - In Honor Of
+      - In Memory Of
       required: false
     - id: 9
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - Online
-      - Offline
+      name: dedication_name
+      label: Dedication Name
+      hint: Optional. Name of the person the donation honors.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: donor_name
-      label: Donor Name
-      hint: null
+      name: orphanage_name
+      label: Orphanage or Program Name
+      hint: Optional. Which orphanage or program the donation is for, if more than one.
       type: text
       options: []
       required: false
     - id: 11
-      name: donor_relationship
-      label: Donor Relationship
-      hint: null
-      type: select_one
-      options:
-      - Friend
-      - Family
-      - Colleague
-      required: false
-    - id: 12
       name: donor_message
-      label: Donor Message
-      hint: null
+      label: Message to the Orphanage
+      hint: Optional. A note you would like the orphanage to receive with your gift.
       type: text
       options: []
       required: false
+    - id: 12
+      name: receipt_requested
+      label: Would You Like a Receipt?
+      hint: Whether you need a written receipt for the donation.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
     - id: 13
-      name: orphanage_name
-      label: Orphanage Name
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else you would like us to know.
       type: text
       options: []
       required: false

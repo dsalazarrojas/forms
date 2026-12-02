@@ -4,122 +4,123 @@ inputSchema:
     title: Custom Invoicing System Request Form
     pages:
     - id: 1
-      name: custom_invoicing_system_request_form_page1
-      label: System Type
-      hint: null
+      name: system_type
+      label: What kind of invoicing approach does your business need?
+      hint: Choose the option that best describes how you want invoices produced, such as ready-made accounting software or a fully custom system.
       type: select_one
       options:
-      - Accounting Software
-      - Manual Processing
-      - Automated Invoicing System
-      required: false
+      - Off-the-shelf accounting software
+      - Manual processing
+      - Custom automated invoicing system
+      required: true
     - id: 2
-      name: custom_invoicing_system_request_form_page1
-      label: Invoicing Frequency
-      hint: null
+      name: invoicing_frequency
+      label: How often does your business issue invoices?
+      hint: Select all that apply, such as daily for recurring sales or monthly for statements.
       type: select_multiple
       options:
       - Daily
       - Weekly
       - Monthly
-      required: false
+      - Per project
+      required: true
     - id: 3
-      name: custom_invoicing_system_request_form_page1
-      label: System Size
-      hint: null
+      name: system_size
+      label: How many invoices will the system handle?
+      hint: Estimate the volume, such as "50 per month" or "up to 5,000 invoices a year".
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: custom_invoicing_system_request_form_page1
-      label: System Complexity
-      hint: null
+      name: system_complexity
+      label: How complex should the system be?
+      hint: Choose Simple for a basic invoice generator or Complex for multi-currency, approvals, and automation.
       type: select_one
       options:
       - Simple
       - Complex
-      required: false
+      required: true
     - id: 5
-      name: custom_invoicing_system_request_form_page1
-      label: Number of Users
-      hint: null
+      name: number_of_users
+      label: How many people will use the system?
+      hint: Enter the number of staff who need access to create or review invoices.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: custom_invoicing_system_request_form_page1
-      label: User Experience
-      hint: null
+      name: user_experience
+      label: User experience expectations
+      hint: Describe how easy it must be to learn, such as self-service for staff with limited training.
       type: note
       options: []
       required: false
     - id: 7
-      name: custom_invoicing_system_request_form_page1
-      label: Business Needs
-      hint: null
+      name: business_needs
+      label: Key business needs
+      hint: Describe your main requirements, such as automatic numbering, payment tracking, or reports.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: custom_invoicing_system_request_form_page1
-      label: System Customization
-      hint: null
+      name: system_customization
+      label: Custom features you need
+      hint: List specific features, such as custom invoice layouts, tax handling, or approval workflows.
       type: text
       options: []
       required: false
     - id: 9
-      name: custom_invoicing_system_request_form_page1
-      label: Integration Requirements
-      hint: null
+      name: integration_requirements
+      label: Systems to integrate with
+      hint: List the tools the invoicing system must connect to, such as your accounting, CRM, or payment provider.
       type: text
       options: []
       required: false
     - id: 10
-      name: custom_invoicing_system_request_form_page1
-      label: System Security
-      hint: null
+      name: system_security
+      label: Security requirements
+      hint: Describe access controls or data protection needs, such as role-based access or encryption.
       type: text
       options: []
       required: false
     - id: 11
-      name: custom_invoicing_system_request_form_page1
-      label: Support Requirements
-      hint: null
+      name: support_requirements
+      label: Support and maintenance expectations
+      hint: Describe how you want issues handled, such as ongoing support, training, or a service contract.
       type: text
       options: []
       required: false
     - id: 12
-      name: custom_invoicing_system_request_form_page1
-      label: Custom Development
-      hint: null
+      name: custom_development
+      label: Custom development requirements
+      hint: Describe any bespoke development work, such as a special module or a report you need built.
       type: text
       options: []
       required: false
     - id: 13
-      name: custom_invoicing_system_request_form_page1
-      label: Testing and Quality Assurance
-      hint: null
+      name: testing_requirements
+      label: Testing and quality assurance needs
+      hint: Note how thoroughly the system should be tested, such as user acceptance testing before launch.
       type: text
       options: []
       required: false
     - id: 14
-      name: custom_invoicing_system_request_form_page1
-      label: Training and Documentation
-      hint: null
+      name: training_documentation
+      label: Training and documentation needs
+      hint: Describe who needs training and what documentation, such as user guides or videos, is required.
       type: text
       options: []
       required: false
     - id: 15
-      name: custom_invoicing_system_request_form_page1
-      label: Custom Invoicing System Request
-      hint: null
+      name: project_timeline
+      label: Expected timeline
+      hint: Enter when you need the system ready, such as a target launch month.
       type: text
       options: []
       required: false
     - id: 16
-      name: custom_invoicing_system_request_form_page1
-      label: Additional Comments
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Add any other details about your business or the invoicing system you have in mind.
       type: text
       options: []
       required: false

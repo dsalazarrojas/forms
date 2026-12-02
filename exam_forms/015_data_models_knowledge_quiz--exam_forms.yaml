@@ -4,213 +4,111 @@ inputSchema:
     title: Data Models Knowledge Quiz
     pages:
     - id: 1
-      name: question_type
-      label: What is your question type
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name.
+      type: text
+      options: []
       required: false
     - id: 2
-      name: answer_type
-      label: What is your answer type
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
+      name: respondent_email
+      label: Your Email
+      hint: Enter your email address so we can return your results.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: time
-      label: What is the time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: q_entity
+      label: 1. What does an entity in a data model represent?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - A real-world object or concept
+      - A single database query
+      - A column in a table
+      - A type of index
+      required: true
     - id: 4
-      name: question_number
-      label: Question number
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: q_relationship
+      label: 2. What does a relationship in an entity-relationship model describe?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - How two entities are connected
+      - A primary key's data type
+      - An index structure
+      - A query optimization
+      required: true
     - id: 5
-      name: correct_answer
-      label: Correct answer
-      hint: null
+      name: q_primary_key
+      label: 3. What is a primary key used for?
+      hint: Choose the best answer.
       type: select_one
       options:
-      - A
-      - B
-      - C
-      required: false
+      - Uniquely identifying each record in a table
+      - Storing foreign keys
+      - Speeding up every query
+      - Defining column data types
+      required: true
     - id: 6
-      name: correct_answer_type
-      label: Correct answer type
-      hint: null
+      name: q_foreign_key
+      label: 4. What is a foreign key?
+      hint: Choose the best answer.
       type: select_one
       options:
-      - A
-      - B
-      - C
-      required: false
+      - A field that references the primary key of another table
+      - A second primary key in the same table
+      - An index on a text column
+      - A unique constraint
+      required: true
     - id: 7
-      name: note
-      label: Additional notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: q_normalization
+      label: 5. What does normalization aim to achieve?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Reduce data redundancy and improve data integrity
+      - Increase the number of tables
+      - Encrypt all stored data
+      - Speed up every query
+      required: true
     - id: 8
-      name: email
-      label: Email address
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: q_one_to_many
+      label: 6. What is a one-to-many relationship?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - One record in table A can link to many records in table B
+      - One table stores many copies of the same record
+      - Many tables share a single primary key
+      - A relationship between a table and itself
+      required: true
     - id: 9
-      name: phone_number
-      label: Phone number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_derived_attribute
+      label: 7. Which of the following is an example of a derived attribute?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Age, when date of birth is stored
+      - A customer's name
+      - A product's price
+      - An order's primary key
+      required: true
     - id: 10
-      name: question_type_2
-      label: Another question type
-      hint: null
+      name: q_model_purpose
+      label: 8. What does a data model describe before a database is built?
+      hint: Choose the best answer.
       type: select_one
       options:
-      - A
-      - B
-      - C
-      required: false
+      - The structure, relationships, and rules of the data
+      - The final query results
+      - The server hardware
+      - The application's user interface
+      required: true
     - id: 11
-      name: correct_answer_2
-      label: Another correct answer
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 12
-      name: time_2
-      label: Another time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: question_number_2
-      label: Another question number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: correct_answer_2
-      label: Another correct answer
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 15
-      name: correct_answer_type_2
-      label: Another correct answer type
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 16
-      name: note_2
-      label: Another note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: email_2
-      label: Another email address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: phone_number_2
-      label: Another phone number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: question_type_3
-      label: Yet another question type
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 20
-      name: correct_answer_3
-      label: Yet another correct answer
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 21
-      name: time_3
-      label: Yet another time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: question_number_3
-      label: Yet another question number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: correct_answer_3
-      label: Yet another correct answer
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 24
-      name: correct_answer_type_3
-      label: Yet another correct answer type
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 25
-      name: note_3
-      label: Yet another note
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add any comments about the quiz or your answers.
       type: note
       options: []
       required: false

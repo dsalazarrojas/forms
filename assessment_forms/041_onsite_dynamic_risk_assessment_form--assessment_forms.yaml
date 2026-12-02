@@ -1,84 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: onsite_dynamic_risk_assessment_form
+    title: Onsite Dynamic Risk Assessment Form
     pages:
     - id: 1
-      name: onsite_header
-      label: onsite_header
-      hint: null
-      type: note
+      name: site_name
+      label: Site Name or Location
+      hint: Enter the name or address of the site being assessed
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: onsite_dynamic_risk_assessment_form_header
-      label: onsite_dynamic_risk_assessment_form_header
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this onsite assessment is performed
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: onsite_risk_assessment_form_header
-      label: onsite_risk_assessment_form_header
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person completing this assessment
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: onsite_risk_level
-      label: onsite_risk_level
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 5
-      name: onsite_risk_probability
-      label: onsite_risk_probability
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: onsite_risk_probability_frequency
-      label: onsite_risk_probability_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 7
-      name: onsite_risk_consequence
-      label: onsite_risk_consequence
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 8
-      name: onsite_risk_prevention
-      label: onsite_risk_prevention
-      hint: null
+      name: task_description
+      label: Task or Activity Being Assessed
+      hint: Briefly describe the work, event, or activity taking place onsite today
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: hazard_identified
+      label: Hazard Identified
+      hint: Describe the specific hazard observed (e.g., uneven ground, exposed wiring, crowd flow)
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: risk_level
+      label: Risk Level Before Controls
+      hint: Select the combined risk rating before any additional controls are applied
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      required: true
+    - id: 7
+      name: likelihood
+      label: Likelihood of Harm
+      hint: Select how likely harm is if no further action is taken
+      type: select_one
+      options:
+      - Unlikely
+      - Possible
+      - Likely
+      required: true
+    - id: 8
+      name: consequence
+      label: Consequence if Harm Occurs
+      hint: Select the most serious realistic consequence
+      type: select_one
+      options:
+      - Minor (first aid only)
+      - Moderate (medical attention or lost time)
+      - Major (severe injury or broader impact)
+      required: true
     - id: 9
-      name: onsite_dynamic_risk
-      label: onsite_dynamic_risk
-      hint: null
-      type: note
+      name: controls_in_place
+      label: Existing Controls in Place
+      hint: List controls already in place (e.g., barriers, signage, PPE, supervision)
+      type: text
       options: []
       required: false
     - id: 10
-      name: onsite_recommendations
-      label: onsite_recommendations
-      hint: null
+      name: additional_actions
+      label: Additional Actions Required
+      hint: Describe what must be done now to reduce risk (e.g., stop work, add barrier, reroute)
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: action_owner
+      label: Action Owner
+      hint: Enter the name of the person responsible for completing the additional actions
       type: text
       options: []
       required: false
+    - id: 12
+      name: residual_risk
+      label: Residual Risk After Actions
+      hint: Select the expected risk level once additional actions are complete
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      required: false
+    - id: 13
+      name: can_proceed
+      label: Can Work Proceed?
+      hint: Select whether work can safely continue under the controls described
+      type: select_one
+      options:
+      - Yes, proceed as planned
+      - Yes, with additional controls noted
+      - No, stop work and escalate
+      required: true

@@ -1,41 +1,34 @@
-# treasury_innovation_forum_registration_form - Help Guide
+# Treasury Innovation Forum Registration - Help Guide
+
 ## Purpose
-This form is used to register users for events held by the treasury innovation forum.
+This form registers finance and treasury professionals for the Treasury Innovation Forum, an annual event covering cash management, payments technology, and treasury risk topics. Forum organizers and the planning committee use it to collect attendee contact details, participation type, and session preferences so they can send confirmations, prepare badges, and plan seating and catering. The form collects name, organization, job title, work email, phone number, registration type, and optional session, dietary, accessibility, and outreach details.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Fill in your **First Name** and **Last Name** in the corresponding fields.
-2. Enter your **Organization** (if applicable).
-3. Specify your **Position** (if applicable).
-4. Provide your **Email** for communication purposes.
-5. Enter your **Phone Number** for contact.
-6. Select your registration type from the options: **Attendee**, **Speaker**, or **Exhibitor**.
-7. Choose your payment type from the options: **Online Payment**, **Offline Payment**, or **No Payment**.
-8. Select your payment method from the options: **Visa**, **Mastercard**, or **Amex**.
-9. Enter the **Event Date** and **Event Time** of the event you are registering for.
-10. Provide any additional notes in the **Note** field.
-11. Enter the **Event Category** and **Event Type** if applicable.
+1. Enter your first and last name, the organization you represent, and your job title.
+2. Provide a work email address and, if you like, a phone number where the organizing team can reach you.
+3. Select your registration type: **Attendee**, **Speaker**, **Exhibitor**, or **Sponsor**.
+4. If the agenda is already published, choose up to three sessions you plan to attend.
+5. Add any dietary requirements, accessibility needs, or additional comments in the optional fields.
+6. Review your answers and submit. The organizing team confirms your registration by email.
 
 ## Field-by-Field Explanation
-* **First Name**: Enter your personal first name.
-* **Last Name** (`last_name`): Enter your personal last name.
-* **Organization** (`organization`): Enter your organization's name (if applicable).
-* **Position** (`position`): Enter your job position (if applicable).
-* **Email** (`email`): Enter your email address for communication purposes.
-* **Phone Number** (`phone_number`): Enter your phone number for contact.
-* **Registration Type** (`registration_type`): Select your registration type from the options: **Attendee**, **Speaker**, or **Exhibitor**.
-* **Payment Type** (`payment_type`): Choose your payment type from the options: **Online Payment**, **Offline Payment**, or **No Payment**.
-* **Payment Method** (`payment_method`): Select your payment method from the options: **Visa**, **Mastercard**, or **Amex**.
-* **Event Date** (`event_date`): Enter the date of the event.
-* **Event Time** (`event_time`): Enter the time of the event.
-* **Note** (`note`): Provide any additional notes or comments.
-* **Event Category** (`event_category`): Enter the event category if applicable.
-* **Event Type** (`event_type`): Enter the event type if applicable.
-* **Payment Amount** (`payment_amount`): This field is not currently in use and has no purpose.
-* **Payment Method Note** (`payment_method_note`): This field is not currently in use and has no purpose.
+* **First Name**: Enter your legal first name as it should appear on your badge.
+* **Last Name**: Enter your legal last name as it should appear on your badge.
+* **Organization**: Enter the organization you represent, such as your company, bank, or agency.
+* **Job Title**: Enter your current title, such as Treasurer, CFO, or Finance Manager.
+* **Work Email**: Use a work email address. Confirmations and session materials are sent here.
+* **Phone Number**: Optional. A number where the organizing team can reach you during the forum.
+* **Registration Type**: Choose how you will take part. Attendees join sessions, Speakers present, Exhibitors staff a booth, and Sponsors support the forum.
+* **Sessions of Interest**: Optional. Select up to three sessions you plan to attend so the team can size the rooms.
+* **Dietary Requirements**: Optional. Note any food allergies or dietary restrictions.
+* **Accessibility Needs**: Optional. Describe any accommodations you need to participate fully.
+* **How Did You Hear About This Forum**: Optional. Helps the team evaluate which outreach channels work.
+* **Additional Comments**: Optional. Ask a question or add a note for the organizing team.
 
 ## Tips
-* Review the fields carefully to ensure you have selected the correct options.
-* If you are unsure about any field, refer to this help guide for clarification.
-* If you have any issues or questions, contact us for assistance.
+* Use a professional work email so you do not miss confirmation and session materials.
+* Review the registration type and sessions you selected before submitting.
+* If you are unsure about any field, refer to this guide or contact the organizing team.
+
+## Before Publishing
+Before you publish this form, confirm the forum's date, venue, and agenda so attendees only see accurate details, and verify the registration fee and payment process if tickets are paid. Decide how the organizer will handle the attendee list — for example, whether contact details will be shared with sponsors or exhibitors — and state that in the confirmation email if sharing is planned. If the event involves a public-sector or security audience, avoid implying any affiliation with or endorsement by a government body or central bank in the form's wording. Review any speaker or exhibitor agreements so registering through this form matches your internal speaking or sponsorship process, and retain attendee data only as long as you need it for the event.

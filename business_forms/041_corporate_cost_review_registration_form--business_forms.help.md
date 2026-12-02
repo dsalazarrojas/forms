@@ -1,35 +1,29 @@
-# corporate_cost_review_registration_form - Help Guide
+# Corporate Cost Review Registration Form - Help Guide
+
 ## Purpose
-This form is designed to gather essential information from companies for corporate cost reviews. It aims to collect data on company details, employee information, and status updates related to cost reviews. This form is a crucial tool for finance and management teams to track and evaluate cost-related matters within a company.
+
+This form registers a request for a corporate cost review. It is used by employees or managers who want finance or leadership to examine spending in a specific period or cost center, and by the reviewers who scope and schedule the work. The form collects company and requester details, the review period, cost categories, and the reason the review is being requested.
 
 ## How To Complete This Form
-To complete this form efficiently, follow these steps:
 
-* Enter the company's name in the "Company" field.
-* Provide the name of the employee who submitted the request in the "Employee" field (optional).
-* Enter the name of the manager in charge of the cost review in the "Manager" field.
-* Select the date of the request for the cost review in the "Request Date" field.
-* Update the status of the cost review in the "Status" field (Approved, Rejected, or Pending).
-* Attach any relevant supporting documents in the "Supporting Documents" field.
-* Select the finance reviewer's name from the drop-down list in the "Finance Reviewer" field.
-* Choose one or multiple management reviewers from the drop-down list in the "Management Reviewer" field (optional).
-* Mark the finance team's approval status in the "Finance Approved" field (Approved or Rejected).
-* Mark the management team's approval status in the "Management Approved" field (Approved or Rejected).
+1. Enter your company name, your name and email, and the manager overseeing the request.
+2. Fill in the request date, the review period, and any department or cost center the review should focus on.
+3. Select the cost categories to be reviewed, explain the reason for the request, and add any supporting details or preferred review format before submitting.
 
 ## Field-by-Field Explanation
-* **Company (Company)** (`text`, Required): Enter the name of the company requesting the cost review.
-* **Employee (Employee)** (`text`, Optional): Enter the name of the employee who submitted the request.
-* **Manager (Manager)** (`text`, Required): Enter the name of the manager in charge of the cost review.
-* **Request Date (Request Date)** (`date`, Required): Select the date the cost review request was submitted.
-* **Status (Status)** (`select_multiple`, Required): Update the status of the cost review (Approved, Rejected, or Pending).
-* **Supporting Documents (Supporting Documents)** (`note`, Required): Attach any supporting documents relevant to the cost review.
-* **Finance Reviewer (Finance Reviewer)** (`select_one`, Required): Select the finance reviewer's name from the drop-down list.
-* **Management Reviewer (Management Reviewer)** (`select_multiple`, Optional): Choose one or multiple management reviewers from the drop-down list.
-* **Finance Approved (Finance Approved)** (`select_one`, Required): Mark the finance team's approval status (Approved or Rejected).
-* **Management Approved (Management Approved)** (`select_one`, Required): Mark the management team's approval status (Approved or Rejected).
 
-## Tips
-* Ensure that all fields marked as "Required" are completed accurately and thoroughly.
-* Use the "Supporting Documents" field to attach any supporting files, such as excel spreadsheets or PDFs, that will aid in the cost review process.
-* If the "Finance Reviewer" field is not filled, the form will not be completed properly.
-* If the "Management Reviewer" field is not filled, the form will not be marked as completed.
+* **Company Name** (`company_name`, text, required): The legal name of the company requesting the review.
+* **Requester Name** (`requester_name`, text, required): The person submitting this registration.
+* **Requester Email** (`requester_email`, email, required): For confirmation and follow-up about the review.
+* **Department** (`department`, text, optional): The department or cost center in scope, if applicable.
+* **Manager Name** (`manager_name`, text, required): The manager who will oversee or approve this request.
+* **Request Date** (`request_date`, date, required): The date you are submitting the form.
+* **Review Period** (`review_period`, text, required): The fiscal period, quarter, or date range to be examined.
+* **Cost Categories Under Review** (`cost_categories`, select multiple, required): The spending areas to include, such as labor, facilities, technology, or marketing.
+* **Reason for Review** (`reason_for_review`, text, required): Why the review is needed at this time.
+* **Supporting Details** (`supporting_details`, text, optional): A summary of figures, variances, or references for reviewers. Do not include sensitive account numbers.
+* **Preferred Review Format** (`preferred_review_format`, select one, optional): How you would prefer the review to be conducted.
+
+## Before Publishing
+
+Map the cost categories and review format options to the scope your finance team actually reviews, and route submissions to the correct owners with a clear intake timeline. Explain how supporting documents should be shared — use your secure file-sharing process rather than collecting sensitive account or banking details in this form. This registration is a request for review, not an approval, budget decision, or certification of cost accuracy. Handle cost and contact data according to your data-protection and retention policies and link your privacy notice.

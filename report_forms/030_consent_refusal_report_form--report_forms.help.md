@@ -37,6 +37,8 @@ To complete this form, follow these steps:
 * **Client or Patient Name (6)**: The name of the individual who refused consent.
 * **Client or Patient ID (7)**: A unique identifier for the individual.
 * **Date of Birth (8)**: The date of birth of the individual for identification purposes.
+* **Date of Refusal (9)**: The date consent was refused.
+* **Time of Refusal (10)**: The time consent was refused.
 * **Location of Refusal (11)**: Where the refusal occurred.
 * **Type of Consent Refused (12)**: Select the type of consent refused (e.g., medical treatment, surgery, etc.).
 * **Other Consent Type (13)**: If **Other** was selected, provide a brief explanation of what type of consent was refused.
@@ -48,16 +50,24 @@ To complete this form, follow these steps:
 * **Was Information Provided (19)**: Indicate whether information about risks and benefits was provided.
 * **Did Client Demonstrate Understanding (20)**: Check whether the client or patient demonstrated understanding.
 * **Were Risks of Refusal Explained (21)**: Check whether risks of refusal were explained.
-* **Were Alternatives Offered (22)**: Check whether alternative options were provided.
-* **Were Witnesses Present (23)**: Indicate whether witnesses were present.
-* **Witness Names (24)**: If witnesses were present, list their names.
-* **Was Family Involved (25)**: Indicate whether family members were involved.
-* **Family Involvement Details (26)**: If family was involved, describe their role.
-* **Is Follow-Up Planned (27)**: Indicate whether follow-up is planned.
-* **Follow-Up Date (28)**: If follow-up is planned, schedule the follow-up date.
-* **Expected Impact of Refusal (29)**: Describe the expected consequences of the refusal.
-* **Reporter Signature (30)**: Sign your name as the person documenting the refusal.
-* **Was Supervisor Notified (31)**: Indicate whether supervisor was informed.
-* **Report Status (32)**: Select the current status of the report (e.g., submitted, under review, reviewed, action required, closed).
+* **Risks Explained Details (22)**: Describe which risks of refusal were discussed with the client or patient.
+* **Were Alternatives Offered (23)**: Check whether alternative options were provided.
+* **Alternatives Details (24)**: Describe the alternatives that were discussed.
+* **Were Witnesses Present (25)**: Indicate whether witnesses were present.
+* **Witness Names (26)**: If witnesses were present, list their names.
+* **Was Family Involved (27)**: Indicate whether family members were involved.
+* **Family Involvement Details (28)**: If family was involved, describe their role.
+* **Is Follow-Up Planned (29)**: Indicate whether follow-up is planned.
+* **Follow-Up Date (30)**: If follow-up is planned, schedule the follow-up date.
+* **Expected Impact of Refusal (31)**: Describe the expected consequences of the refusal.
+* **Reporter Signature (32)**: Sign your name as the person documenting the refusal.
+* **Was Supervisor Notified (33)**: Indicate whether supervisor was informed.
+* **Report Status (34)**: Select the current status of the report (e.g., submitted, under review, reviewed, action required, closed).
 
-Note: This help guide is for the user to understand the purpose and requirements of the form, as well as the specific fields and their corresponding explanations.
+## Before Publishing
+
+- This report documents that consent was refused and what the provider did in response. It does not constitute legal advice, and it does not by itself establish whether a refusal was valid under the law. Follow your facility's policy for documenting and escalating refusals.
+- If the capacity assessment indicates the client or patient lacks decision-making capacity, a refusal may not be valid and must be escalated through your organization's policy. Do not treat this report as resolving that question.
+- The form captures patient or client information, so treat it as a protected health record: store it in the clinical or client file, restrict access to authorized staff, and follow your retention policy.
+- A documented refusal does not end your duty of care. Make sure the follow-up, alternatives, and supervisor-notification fields reflect what was actually done, and continue to offer care within the limits the client has consented to.
+- If the refusal concerns life-sustaining treatment, follow your emergency and escalation procedures immediately; this form is a documentation tool and is not a substitute for those procedures.

@@ -1,186 +1,109 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: sales_recruitment_workshop_rsvp
+    title: Sales Recruitment Workshop RSVP
     pages:
     - id: 1
-      name: event_info
-      label: Event Info
-      hint: null
-      type: text
+      name: intro
+      label: About This RSVP
+      hint: Use this form to reserve your place at the upcoming sales recruitment workshop. It takes about two minutes to complete and helps us plan seating, materials, and follow-up.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: attendee_name
+      label: Full Name
+      hint: Enter your full name exactly as you would like it on the workshop name badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: submitter_info
-      label: submitter_info
-      hint: null
-      type: text
+      name: attendee_email
+      label: Email Address
+      hint: We will send your confirmation, the workshop agenda, and any last-minute updates to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: company_info
-      label: company name
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. A number where we can reach you on the day of the event if the schedule changes.
       type: text
       options: []
       required: false
     - id: 5
-      name: title
-      label: title name
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the name of the company you work for or represent, if applicable.
       type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: job_title
+      label: Job Title
+      hint: Enter your current job title or role, if you would like to include it.
+      type: text
       options: []
       required: false
     - id: 7
-      name: phone
-      label: phone number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attendance_choice
+      label: Will You Attend?
+      hint: Let us know whether you can join so we can reserve your spot.
+      type: select_one
+      options:
+      - Yes, I will attend
+      - Maybe, I will confirm later
+      - No, I cannot attend
+      required: true
     - id: 8
-      name: company_name
-      label: company name (2)
-      hint: null
-      type: text
-      options: []
+      name: session_choice
+      label: Session Choice
+      hint: Choose which session you plan to attend. The available options will be updated when the schedule is confirmed.
+      type: select_one
+      options:
+      - Morning session
+      - Afternoon session
+      - Full day
+      - I am not sure yet
       required: false
     - id: 9
-      name: title_name
-      label: title name (2)
-      hint: null
-      type: text
+      name: guest_count
+      label: Number of Guests
+      hint: Enter how many people from your team will attend with you, not including yourself. Enter 0 if you are attending alone.
+      type: number
       options: []
       required: false
     - id: 10
-      name: submitter_email
-      label: submitter email
-      hint: null
-      type: email
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Optional. Tell us about any dietary needs so we can plan refreshments and meals.
+      type: text
       options: []
       required: false
     - id: 11
-      name: submitter_phone
-      label: submitter phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: submitter_info_2
-      label: Submitter Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: company_details
-      label: company details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: event_details
-      label: event details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: additional_info
-      label: additional info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: select_one
-      label: select one
-      hint: null
+      name: contact_follow_up
+      label: Contact for Follow-Up
+      hint: Tell us whether you would like the recruitment team to contact you after the workshop about open sales roles.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
+      - Yes, please contact me
+      - No, thank you
       required: false
-    - id: 20
-      name: select_multiple
-      label: select multiple
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 21
-      name: decimal
-      label: decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: integer
-      label: integer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: text
-      label: text
-      hint: null
+    - id: 12
+      name: additional_questions
+      label: Questions or Comments
+      hint: Add any questions about the workshop, accessibility needs, or details you want the organizers to know.
       type: text
-      options: []
-      required: false
-    - id: 24
-      name: time_2
-      label: Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: note
-      hint: null
-      type: note
       options: []
       required: false

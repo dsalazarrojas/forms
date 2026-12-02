@@ -4,78 +4,95 @@ inputSchema:
     title: Economic Policy Consulting Contact Form
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your first name as it appears on official documents.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your family name as it appears on official documents.
       type: text
       options: []
       required: true
     - id: 3
-      name: name
-      label: email
-      hint: null
+      name: email
+      label: Email Address
+      hint: We will use this address to reply to your inquiry.
       type: email
       options: []
       required: true
     - id: 4
-      name: name
-      label: phone
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. Include your country code if you would like us to call you.
       type: text
-      options: []
-      required: true
-    - id: 5
-      name: name
-      label: organization
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: name
-      label: message
-      hint: null
-      type: note
       options: []
       required: false
+    - id: 5
+      name: organization
+      label: Organization or Institution
+      hint: The company, agency, or institution you represent, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: service_type
+      label: Type of Service Needed
+      hint: Which kind of engagement are you interested in?
+      type: select_one
+      options:
+      - Consulting
+      - Research
+      - Development
+      - Other
+      required: true
     - id: 7
-      name: name
-      label: date
-      hint: null
-      type: date
+      name: policy_topic
+      label: Policy Area or Topic
+      hint: For example, trade, fiscal policy, labor markets, or regulation.
+      type: text
       options: []
       required: true
     - id: 8
-      name: name
-      label: time
-      hint: null
-      type: time
+      name: timeline
+      label: Timeline
+      hint: When does this work need to be completed by?
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: message
+      label: How Can We Help?
+      hint: Describe your project, question, or the outcome you are looking for.
+      type: text
       options: []
       required: true
-    - id: 9
-      name: name
-      label: select_type
-      hint: null
+    - id: 10
+      name: preferred_contact_date
+      label: Preferred Contact Date
+      hint: Optional. A date that suits you for an initial conversation.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: preferred_contact_time
+      label: Preferred Contact Time
+      hint: Optional. A time that works for a call, if you gave a preferred date.
+      type: time
+      options: []
+      required: false
+    - id: 12
+      name: how_did_you_hear
+      label: How Did You Hear About Us?
+      hint: Optional. Helps us understand where our clients find us.
       type: select_one
       options:
-      - consulting
-      - research
-      - development
-      required: true
-    - id: 10
-      name: name
-      label: name
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Referral
+      - Search Engine
+      - Social Media
+      - Conference or Event
+      - Other
+      required: false

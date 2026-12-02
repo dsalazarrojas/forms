@@ -12,81 +12,68 @@
 inputSchema:
   type: object
   properties:
-    title: harbor_accident_incident_form
+    title: Harbor Accident and Incident Report
     pages:
     - id: 1
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: incident_type
-      label: incident_type
-      hint: null
+      label: Incident Type
+      hint: Select the option that best describes what happened.
       type: select_one
       options:
       - Accident
       - Incident
       - Near Miss
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: incident_date
-      label: incident_date
-      hint: null
+      label: Incident Date
+      hint: Enter the date the event occurred.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: incident_time
-      label: incident_time
-      hint: null
+      label: Incident Time
+      hint: Enter the time the event occurred, as close as you can estimate.
       type: time
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: incident_location
-      label: incident_location
-      hint: null
+      label: Incident Location
+      hint: Be specific, for example a berth number, pier, slip, or mooring area.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: incident_vessel_type
-      label: incident_vessel_type
-      hint: null
+      label: Vessel or Facility Type
+      hint: Select what was involved in the event.
       type: select_one
       options:
       - Vessel
       - Facility
       - Equipment
+      - Other
+      required: true
+    - id: 6
+      name: incident_cause
+      label: Probable Cause
+      hint: Describe what you believe caused the event, if known.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: incident_cause
-      label: incident_cause
-      hint: null
+      name: incident_injuries
+      label: Injuries or Damage
+      hint: Summarize any injuries or damage, or enter "None" if there were none.
       type: text
       options: []
       required: false
     - id: 8
-      name: incident_injuries
-      label: incident_injuries
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: incident_description_of_injuries
-      label: incident_description_of_injuries
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: incident_description
-      label: incident_description
-      hint: null
+      label: Detailed Description
+      hint: Walk through what happened from start to finish, including weather, tides, or other conditions that may have contributed.
       type: text
       options: []
-      required: false
+      required: true

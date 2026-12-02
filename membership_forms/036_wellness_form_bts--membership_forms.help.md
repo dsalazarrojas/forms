@@ -1,66 +1,33 @@
-# Wellness Form BTS - Help Guide
+# Wellness Membership Registration Form — Help Guide
+
 ## Purpose
-This form is used to collect information about users, their wellness, and preferences. It seems to be a duplicate or backup form to gather additional data.
+
+This form is completed by people registering for a wellness membership, such as access to classes, facilities, or a structured wellness program. It collects contact details, the membership type requested, and the goals and activity level that help staff recommend the right starting point. It also records any health conditions members want the team to keep in mind, and lets them choose when they prefer to be contacted about next steps.
 
 ## How To Complete This Form
-1. Fill out the form completely, following the instructions for each field.
-2. Enter your user name in the "User Input" field.
-3. Enter your email in the "email" field.
-4. Enter your phone number in the "phone" field.
-5. Select one option from the "Select One" field.
-6. Select multiple options from the "Select Multiple" field.
-7. Enter a note in the "Note" field.
-8. Fill out the "Form ID" field with the given information.
-9. Select the assigned tool from the "Assigned Tool" field.
-10. Select the category from the "Category" field.
-11. Enter a description in the "Description" field.
-12. Save the form to generate an output file.
-13. Repeat the process for the second part of the form.
+
+1. Enter your name, email, phone, and date of birth so your membership can be set up.
+2. Choose the membership type you are interested in.
+3. Share your primary goal, activity level, and any health conditions you want the team to consider.
+4. Tell us how you heard about the program and when you prefer to be contacted, then submit.
 
 ## Field-by-Field Explanation
 
-* **User Input** (`user_input`, text, not required): Enter your name as a user.
-* **email** (`email`, email, not required): Enter your email address.
-* **phone** (`phone`, text, not required): Enter your phone number.
-* **Select One** (`select_one`, select_one, not required): Select one option: 
-  + 'Yes'
-  + 'No'
-* **Select Multiple** (`select_multiple`, select_multiple, not required): Select multiple options: 
-  + 'Yes'
-  + 'No'
-* **Text** (`text`, text, not required): Enter any text.
-* **Integer** (`integer`, number, not required): Enter a whole number.
-* **Decimal** (`decimal`, number, not required): Enter a decimal number.
-* **Date** (`date`, date, not required): Enter a date.
-* **Time** (`time`, time, not required): Enter a time.
-* **Note** (`note`, note, not required): Enter a note or comment.
-* **Form ID** (`form_id`, text, not required): Enter the form ID.
-* **Assigned Tool** (`assigned_tool`, select_one, not required): Select the assigned tool: 
-  + 'Yes'
-  + 'No'
-* **Category** (`category`, select_one, not required): Select one category: 
-  + 'Yes'
-  + 'No'
-* **Description** (`description`, text, not required): Enter a description.
-* **Output File** (`output_file`, text, not required): Save the form to generate an output file.
-* **Assigned Tool 2** (`assigned_tool2`, select_one, not required): Select the assigned tool 2: 
-  + 'Yes'
-  + 'No'
-* **Category 2** (`category2`, select_one, not required): Select one category 2: 
-  + 'Yes'
-  + 'No'
-* **Description 2** (`description2`, text, not required): Enter a description 2.
-* **Output File 2** (`output_file2`, text, not required): Save the form to generate an output file 2.
-* **Select One 2** (`select_one2`, select_one, not required): Select one option 2: 
-  + 'Yes'
-  + 'No'
-* **Select Multiple 2** (`select_multiple2`, select_multiple, not required): Select multiple options 2: 
-  + 'Yes'
-  + 'No'
-* **Form ID 2** (`form_id2`, text, not required): Enter the form ID 2.
-* **Category 2** (`category2`, select_one, not required): Select one category 2: 
-  + 'Yes'
-  + 'No'
-* **Assigned Tool** (`assigned_tool`, select_one, not required): Select the assigned tool: 
-  + 'Yes'
-  + 'No'
+* **Full Name** — Your name as it appears on your ID.
+* **Email Address** — Where confirmations and program updates are sent.
+* **Phone Number** — The best number to reach you about your membership.
+* **Date of Birth** — Used to check age requirements and to match your record.
+* **Membership Type** — Basic, standard, premium, family, or corporate, depending on what you are applying for.
+* **Primary Wellness Goal** — What you most want to work toward, so the team can point you to the right activities.
+* **Current Activity Level** — Your typical activity level, used to suggest an appropriate starting point.
+* **Health Conditions to Consider** — Conditions you want staff to keep in mind when recommending activities. This is a courtesy disclosure, not a medical assessment.
+* **How Did You Hear About Us?** — Used to understand how the program is promoted.
+* **Preferred Contact Time** — When staff should reach you about next steps.
+* **Additional Comments** — Anything else you want the team to know.
+
+## Before publishing
+
+- Decide what is actually included in each membership type before the form goes live, and say so on your site; a registration form should not overpromise access or services that do not exist.
+- Wellness programs are not medical care. Make clear that health information shared here is for activity recommendations only and does not replace advice from a health professional.
+- Health details are sensitive. Tell applicants how their information is stored, who can see it, and follow your local data-protection rules.
+- Confirm what happens after someone submits — whether they receive a confirmation email, a billing step, or a scheduling call — so the form matches your real onboarding process.

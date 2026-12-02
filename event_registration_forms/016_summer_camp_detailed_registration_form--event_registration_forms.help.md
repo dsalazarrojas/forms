@@ -1,27 +1,39 @@
-# Summer Camp Detailed Registration Form - Help Guide
+# Summer Camp Detailed Registration Form — Help Guide
 
 ## Purpose
-This form is used to register participants for the Summer Camp. It collects essential information about the participant and their parent/guardian, including name, contact details, and camp-specific information such as camp name, location, and dates/times of attendance.
+
+This form registers a camper for summer camp and collects everything the staff need to run a safe, organized session. A parent or guardian provides the camper's details, their own contact information, an emergency contact, and the camp session details. The camp team uses these responses to place campers in groups, prepare name tags and schedules, and reach families during camp hours.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your name and contact information in the "Participant Name", "Email", and "Phone" fields.
-2. Enter your parent/guardian's name and contact information in the "Parent Name", "Email", and "Phone" fields.
-3. Select the correct "Camp Name" from the list.
-4. Enter the "Location" of the camp.
-5. Choose the dates you will be attending the camp using the "Dates Attending" field.
-6. Select the times you will be attending using the "Times" field.
+Enter the camper's full name and age first, then their own email and phone only if they have them and want updates sent directly to them. Add the parent or guardian's name, email, and phone — camp staff use these for confirmations and daily updates. Choose an emergency contact who is not the parent or guardian, with a working phone number. Enter the camp name and location, the date camp starts, and the daily drop-off and pickup times if they differ from the camp schedule. Finish with the Medical or Dietary Notes field for anything staff must know, such as allergies, medications, or a medical condition.
 
 ## Field-by-Field Explanation
 
-* **Participant Name** (`name`, `text`, required): Enter your full name as you would like it to appear on any camp materials (e.g., name tags, certificates).
-* **Email** (`email`, `email`, required): Enter your email address where you can be contacted regarding camp information and updates.
-* **Phone** (`phone`, `text`, required): Enter your phone number where you can be reached in case of emergencies or last-minute updates.
-* **Parent Name** (`name`, `text`, required): Enter the name of the person responsible for your care during the camp (e.g., parent, guardian, or authorized caregiver).
-* **Email** (`email`, `email`, required): Enter your parent/guardian's email address where they can be contacted regarding camp information and updates.
-* **Phone** (`phone`, `text`, required): Enter your parent/guardian's phone number where they can be reached in case of emergencies or last-minute updates.
-* **Camp Name** (`camp_name`, `text`, required): Select the name of the summer camp you are registered for.
-* **Location** (`location`, `text`, required): Enter the location of the camp (e.g., address, city, or state).
-* **Dates Attending** (`dates_attending`, `date`, required): Select the dates you will be attending the camp using the format MM/DD/YYYY.
-* **Times** (`times`, `time`, required): Select the times you will be attending the camp using the format HH:MM AM/PM.
+- **Camper Full Name (1)**: The camper's name as it should appear on name tags and certificates.
+- **Camper Age (2)**: The camper's age at the start of camp, used to place them in the right group.
+- **Camper Email (3)**: Optional. The camper's own email if they have one.
+- **Camper Phone (4)**: Optional. The camper's own phone number if they carry one.
+- **Parent or Guardian Name (5)**: The full name of the responsible parent or guardian.
+- **Parent or Guardian Email (6)**: Where camp confirmations and schedule updates are sent.
+- **Parent or Guardian Phone (7)**: The best number to reach the parent or guardian during camp hours.
+- **Emergency Contact Name (8)**: Someone to contact if the parent or guardian cannot be reached.
+- **Emergency Contact Phone (9)**: A working phone number for the emergency contact.
+- **Camp Name (10)**: The name of the camp or session being registered for.
+- **Camp Location (11)**: The camp address or the city and area where it is held.
+- **Camp Start Date (12)**: The date the camp begins for the camper.
+- **Daily Drop-off Time (13)**: The daily drop-off time if it differs from the camp schedule.
+- **Daily Pickup Time (14)**: The daily pickup time if it differs from the camp schedule.
+- **Medical or Dietary Notes (15)**: Allergies, medications, dietary needs, or a medical condition staff must know about.
+
+## Tips
+
+- Use the parent or guardian's email for the confirmation, since that is who camp staff usually need to reach first.
+- Make sure the emergency contact knows they are listed and can answer their phone during camp hours.
+- Keep medical or dietary notes brief but complete — staff will follow up directly if they need more detail.
+
+## Before Publishing
+
+- This form collects a minor's personal information and medical details, so it must be submitted by a parent or guardian — confirm you have that consent and keep responses private, sharing medical notes only with staff who need them to care for the camper.
+- Submitting this form does not replace the signed consent, medical, or liability forms a camp usually requires before a camper's first day; link or collect those separately as your camp's policy requires.
+- Verify the camp name, location, start date, and drop-off/pickup options match the actual session schedule before publishing so families are not registering for sessions that do not exist.

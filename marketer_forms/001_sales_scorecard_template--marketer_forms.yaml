@@ -4,209 +4,119 @@ inputSchema:
     title: Sales Scorecard Template
     pages:
     - id: 1
-      name: sales_scorecard
-      label: Sales Scorecard Template
-      hint: null
-      type: note
+      name: rep_name
+      label: Sales Representative Name
+      hint: Enter the full name of the salesperson being evaluated
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: scorecard_id
-      label: Scorecard ID
-      hint: null
+      name: review_period
+      label: Review Period
+      hint: Select the period this scorecard covers
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Annually
+      required: true
+    - id: 3
+      name: review_period_start
+      label: Period Start Date
+      hint: Select the first day of the review period
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: review_period_end
+      label: Period End Date
+      hint: Select the last day of the review period
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: manager_name
+      label: Reviewing Manager
+      hint: Enter the name of the manager completing this scorecard
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: revenue_target
+      label: Revenue Target
+      hint: Enter the revenue target for this period (numbers only, e.g. 50000)
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: revenue_achieved
+      label: Revenue Achieved
+      hint: Enter the actual revenue closed in this period
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: deals_closed
+      label: Deals Closed
+      hint: Enter the number of deals closed this period
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: pipeline_value
+      label: Current Pipeline Value
+      hint: Enter the total value of open opportunities in the pipeline
       type: number
       options: []
       required: false
-    - id: 3
-      name: scorecard_name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: scorecard_version
-      label: Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: scorecard_owner
-      label: Owner
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: scorecard_status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Archived
-      required: false
-    - id: 7
-      name: scorecard_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: scorecard_last_updated
-      label: Last Updated
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: scorecard_frequency
-      label: Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Monthly
-      - Quarterly
-      - Yearly
-      required: true
     - id: 10
-      name: scorecard_last_updated_by
-      label: Last Updated By
-      hint: null
+      name: activity_rating
+      label: Sales Activity Rating
+      hint: Rate overall sales activity (calls, meetings, follow-ups) for this period
       type: select_one
       options:
-      - Admin
-      - User
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
       required: true
     - id: 11
-      name: scorecard_frequency_notes
-      label: Frequency Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: skill_rating
+      label: Selling Skills Rating
+      hint: Rate core selling skills such as discovery, presentation, and closing
+      type: select_one
+      options:
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: true
     - id: 12
-      name: scorecard_status_notes
-      label: Status Notes
-      hint: null
+      name: strengths
+      label: Key Strengths
+      hint: Describe the representative's strongest performance areas this period
       type: text
       options: []
       required: false
     - id: 13
-      name: scorecard_date_notes
-      label: Date Notes
-      hint: null
+      name: improvement_areas
+      label: Areas for Improvement
+      hint: Describe specific areas where improvement is needed and next steps
       type: text
       options: []
       required: false
     - id: 14
-      name: scorecard_frequency_notes
-      label: Frequency Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: scorecard_last_updated_notes
-      label: Last Updated Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: scorecard_score
-      label: Score
-      hint: null
+      name: overall_score
+      label: Overall Score
+      hint: Enter an overall score from 1 to 100
       type: number
       options: []
-      required: false
-    - id: 17
-      name: scorecard_score_notes
-      label: Score Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: scorecard_target_score
-      label: Target Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: scorecard_target_score_notes
-      label: Target Score Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: scorecard_target_score_range
-      label: Target Score Range
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
       required: true
-    - id: 21
-      name: scorecard_target_score_range_notes
-      label: Target Score Range Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: scorecard_target_score_range_min
-      label: Target Score Range Min
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: scorecard_target_score_range_max
-      label: Target Score Range Max
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: scorecard_target_score_range_notes
-      label: Target Score Range Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: scorecard_target_score_range_notes_1
-      label: Target Score Range Notes 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: scorecard_target_score_range_notes_2
-      label: Target Score Range Notes 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: scorecard_target_score_range_notes_3
-      label: Target Score Range Notes 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: scorecard_target_score_range_notes_4
-      label: Target Score Range Notes 4
-      hint: null
+    - id: 15
+      name: next_period_goals
+      label: Goals for Next Period
+      hint: List 2-3 specific goals for the next review period
       type: text
       options: []
       required: false

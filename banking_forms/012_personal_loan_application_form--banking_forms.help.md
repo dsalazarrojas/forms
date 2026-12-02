@@ -1,37 +1,33 @@
-# ประก prophets form - Help Guide
+# Personal Loan Application Form
+
 ## Purpose
-This form is designed to collect information from customers seeking loan services. It includes fields for personal details, loan specifics, and other relevant data to help loan officers assess loan applications and make informed decisions.
+
+This form collects an initial inquiry from individuals interested in a personal loan. It is used by prospective borrowers to share contact information, loan amount, purpose, and basic financial context. The form gives a loan officer enough detail to start a conversation and does not itself approve or offer a loan.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in your personal details, including your first name, last name, and email address.
-2. Enter your phone number for contact purposes.
-3. Specify the loan amount you are seeking.
-4. Choose the loan term you are interested in (Six months, One year, or Two years).
-5. Select the loan rate you prefer (6.0, 8.0, or 10.0).
-6. Enter your date of birth and time of birth (if applicable).
-7. Add any additional notes or comments about your loan application.
-8. If applicable, select a category for your loan application.
+Provide your legal name, email, phone, and date of birth for identification. Enter the amount you are seeking, choose a purpose and preferred repayment term, and add employment status and monthly income if you wish. Review the acknowledgement before submitting.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, `text`, required/optional): Enter your first name as it appears on your identification documents.
-* **Last Name** (`last_name`, `text`, required/optional): Enter your last name as it appears on your identification documents.
-* **Email** (`email`, `email`, required/optional): Enter a valid email address for contact purposes.
-* **Phone** (`phone`, `text`, required/optional): Enter your phone number for contact purposes.
-* **Loan Amount** (`loan_amount`, `number`, required/optional): Enter the amount you are seeking as a loan.
-* **Loan Term** (`loan_term`, `select_multiple`, required/optional): Choose the loan term you are interested in (Six months, One year, or Two years).
-* **Loan Rate** (`loan_rate`, `select_one`, required/optional): Select the loan rate you prefer (6.0, 8.0, or 10.0).
-* **Date of Birth** (`date_of_birth`, `date`, required/optional): Enter your date of birth (if applicable).
-* **Time of Birth** (`time_of_birth`, `time`, required/optional): Enter your time of birth (if applicable).
-* **Note** (`note`, `note`, required/optional): Add any additional notes or comments about your loan application.
-* **Category** (`category`, `text`, required/optional): If applicable, select a category for your loan application.
-* **Assigned Tool** (`assigned_tool`, `text`, required/optional): Enter the tool you will be using for this loan application.
+* **First Name** (text, required): Legal first name as on your ID.
+* **Last Name** (text, required): Legal last name as on your ID.
+* **Email** (email, required): For application updates and document requests.
+* **Phone** (phone, required): Best daytime contact number.
+* **Date of Birth** (date, required): For identity verification; applicants must meet minimum age requirements.
+* **Requested Loan Amount** (number, required): How much you are applying for, numbers only, in local currency.
+* **Loan Purpose** (select_one, required): Debt Consolidation, Home Improvement, Medical Expenses, Education, Vehicle Purchase, or Other.
+* **Preferred Repayment Term** (select_one, required): 6, 12, 24, 36, or 60 months. Actual terms depend on credit review.
+* **Employment Status** (select_one, required): Employed Full-Time, Employed Part-Time, Self-Employed, Retired, or Unemployed.
+* **Gross Monthly Income** (number, optional): Before-tax monthly income. Helps with initial assessment.
+* **Additional Information** (text, optional): Anything else relevant at the inquiry stage.
+* **Accuracy and Privacy Acknowledgement** (select_one, required): Confirms your information is accurate and that this is an inquiry, not an approval.
+
+## Before Publishing
+
+Have this form reviewed by your compliance team before any live use. Do not present it as a loan offer, pre-approval, or guaranteed rate — all terms, rates, and eligibility depend on full underwriting and regulatory disclosures that this form alone does not provide. Do not ask for sensitive identifiers such as government ID numbers, bank account numbers, or passwords through this form. Store inquiries securely, limit access to authorized lending staff, and link to your privacy notice and credit-check disclosures near the submit button.
 
 ## Tips
 
-* Make sure to enter accurate and complete information for a successful loan application.
-* If you have any special requirements or considerations, please include them in the `Note` field.
-* If you are unsure about any field, please ask a loan officer for assistance.
-* This form is intended to help us process your loan application efficiently, so please fill it out thoroughly and accurately.
+* Double-check your contact information so the loan officer can reach you without delay.
+* Entering a realistic income figure helps the officer respond with the right product, but it does not guarantee any rate or approval.

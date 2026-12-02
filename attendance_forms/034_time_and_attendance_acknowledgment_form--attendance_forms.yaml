@@ -1,224 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: time_and_attendance_acknowledgment_form
+    title: Time and Attendance Policy Acknowledgment
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: employee_name
+      label: Employee Full Name
+      hint: Enter your full name as it appears in payroll records
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: timekeeping_policies
-      label: Timekeeping Policies
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID or badge number
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: confirmation
-      label: Confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 4
-      name: comments
-      label: Comments
-      hint: null
+      name: department
+      label: Department or Location
+      hint: Enter your department or worksite location
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: acknowledgment_date
+      label: Date of Acknowledgment
+      hint: Select the date you are signing this acknowledgment
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: submission_confirmation
-      label: Submission Confirmation
-      hint: null
+      name: work_schedule_understanding
+      label: I understand my assigned work schedule and that I am expected to report on time
+      hint: Select Yes to confirm or No if you need clarification
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - No, I need clarification
+      required: true
     - id: 6
-      name: submission_confirmation_2
-      label: Submission Confirmation 2
-      hint: null
+      name: clock_in_out_policy
+      label: I understand I must clock in and out using the designated system for all shifts
+      hint: Select Yes to confirm or No if you need clarification
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - No, I need clarification
+      required: true
     - id: 7
-      name: submission_confirmation_3
-      label: Submission Confirmation 3
-      hint: null
+      name: break_policy
+      label: I understand the meal and rest break policy for my location
+      hint: Select Yes to confirm or No if you need clarification
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - No, I need clarification
+      required: true
     - id: 8
-      name: submission_confirmation_4
-      label: Submission Confirmation 4
-      hint: null
+      name: overtime_policy
+      label: I understand I must obtain approval before working overtime
+      hint: Select Yes to confirm or No if you need clarification
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - No, I need clarification
+      required: true
     - id: 9
-      name: submission_confirmation_5
-      label: Submission Confirmation 5
-      hint: null
+      name: absence_reporting
+      label: I understand how to report an absence or late arrival
+      hint: Select Yes to confirm or No if you need clarification
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - No, I need clarification
+      required: true
     - id: 10
-      name: submission_confirmation_6
-      label: Submission Confirmation 6
-      hint: null
+      name: time_correction_policy
+      label: I understand the process for requesting corrections to my time record
+      hint: Select Yes to confirm or No if you need clarification
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - No, I need clarification
+      required: true
     - id: 11
-      name: submission_confirmation_7
-      label: Submission Confirmation 7
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: questions_or_concerns
+      label: Questions or Concerns About Timekeeping Policies
+      hint: Optional - describe any policy you would like clarified before this is filed
+      type: text
+      options: []
       required: false
     - id: 12
-      name: submission_confirmation_8
-      label: Submission Confirmation 8
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 13
-      name: submission_confirmation_9
-      label: Submission Confirmation 9
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 14
-      name: submission_confirmation_10
-      label: Submission Confirmation 10
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: submission_confirmation_11
-      label: Submission Confirmation 11
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: submission_confirmation_12
-      label: Submission Confirmation 12
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: submission_confirmation_13
-      label: Submission Confirmation 13
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: submission_confirmation_14
-      label: Submission Confirmation 14
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: submission_confirmation_15
-      label: Submission Confirmation 15
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 20
-      name: submission_confirmation_16
-      label: Submission Confirmation 16
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: submission_confirmation_17
-      label: Submission Confirmation 17
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: submission_confirmation_18
-      label: Submission Confirmation 18
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 23
-      name: submission_confirmation_19
-      label: Submission Confirmation 19
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: submission_confirmation_20
-      label: Submission Confirmation 20
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: submission_confirmation_21
-      label: Submission Confirmation 21
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: employee_signature
+      label: Electronic Signature
+      hint: Type your full name as your electronic signature confirming the above
+      type: text
+      options: []
+      required: true

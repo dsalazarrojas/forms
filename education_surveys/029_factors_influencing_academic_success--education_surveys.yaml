@@ -4,278 +4,261 @@ inputSchema:
     title: Factors Influencing Academic Success
     pages:
     - id: 1
-      name: study_habits
-      label: Study Habits
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: motivation
-      label: Motivation
-      hint: null
+      name: respondent_role
+      label: I Am a
+      hint: Choose the role that best describes you, so the results can be grouped.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Student
+      - Teacher or instructor
+      - Parent or guardian
+      - Other
+      required: true
+    - id: 2
+      name: education_level
+      label: Level of Study
+      hint: Optional; the level of education you are involved with, such as high school or university.
+      type: select_one
+      options:
+      - Primary school
+      - Secondary school
+      - High school
+      - College or university
+      - Graduate program
+      - Other
       required: false
     - id: 3
-      name: time_management
-      label: Time Management
-      hint: null
-      type: text
-      options: []
+      name: study_habits
+      label: Study Habits I Use Regularly
+      hint: Select all the study habits you actually use.
+      type: select_multiple
+      options:
+      - Scheduled study blocks
+      - Daily review of notes
+      - Active recall or practice tests
+      - Group study
+      - Using a planner or study app
+      - None of these
       required: false
     - id: 4
-      name: peer_pressure
-      label: Peer Pressure
-      hint: null
+      name: weekly_study_hours
+      label: Typical Weekly Study Hours
+      hint: About how many hours per week do you spend studying outside of class?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Less than 5 hours
+      - 5 to 10 hours
+      - 11 to 20 hours
+      - More than 20 hours
       required: false
     - id: 5
-      name: self_efficacy
-      label: Self Efficacy
-      hint: null
+      name: time_management
+      label: I Manage My Time Effectively
+      hint: Whether you feel you organize your study time well.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 6
-      name: family_support
-      label: Family Support
-      hint: null
+      name: motivation
+      label: I Feel Motivated to Do Well Academically
+      hint: Whether you feel driven to succeed in your studies.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 7
-      name: parent_pressure
-      label: Parent Pressure
-      hint: null
+      name: self_efficacy
+      label: I Believe I Can Succeed in My Studies
+      hint: Whether you are confident in your own ability to succeed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 8
-      name: teacher_support
-      label: Teacher Support
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: student_support
-      label: Student Support
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: financial_resources
-      label: Financial Resources
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: social_environment
-      label: Social Environment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: personal_interest
-      label: Personal Interest
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: academic_integrity
-      label: Academic Integrity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: time_commitment
-      label: Time Commitment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: peer_relationships
-      label: Peer Relationships
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
       name: self_regulation
-      label: Self Regulation
-      hint: null
+      label: I Can Stay Focused and Control Distractions
+      hint: Whether you can keep your attention on your work despite distractions.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: student_engagement
-      label: Student Engagement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: parent_involvement
-      label: Parent Involvement
-      hint: null
-      type: select_multiple
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 9
+      name: family_support
+      label: My Family Supports My Studies
+      hint: Whether family members encourage and support your academic work.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 10
+      name: teacher_support
+      label: My Teachers Are Available and Helpful
+      hint: Whether your teachers give you the help you need.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 11
+      name: peer_support
+      label: My Peers Support My Academic Effort
+      hint: Whether classmates or fellow students encourage your work.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 12
+      name: financial_resources
+      label: I Have the Resources I Need (Books, Computer, Internet)
+      hint: Whether you have the materials and access needed to study effectively.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 13
+      name: social_environment
+      label: My Surroundings Help Me Study
+      hint: Whether your home and study environment are quiet and supportive enough.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 14
+      name: academic_integrity
+      label: Academic Integrity Is Encouraged at My Institution
+      hint: Whether honesty and fair work are promoted where you study.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 15
+      name: personal_interest
+      label: I Am Interested in What I Study
+      hint: Whether the subjects themselves hold your interest.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 16
+      name: parent_involvement
+      label: My Parents or Guardians Are Involved in My Education
+      hint: Whether your parents or guardians take an active part in your schooling.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 17
+      name: engagement
+      label: I Participate Actively in Classes and Activities
+      hint: Whether you take part in class discussions and school activities.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 18
+      name: wellbeing
+      label: I Manage Stress and Pressure Well
+      hint: Whether you feel able to handle academic stress and pressure.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 19
-      name: teacher_support_quality
-      label: Teacher Support Quality
-      hint: null
-      type: text
-      options: []
+      name: biggest_factor
+      label: Which Factor Helps Your Academic Success Most?
+      hint: Choose the single factor that has helped you most.
+      type: select_one
+      options:
+      - Study habits
+      - Motivation
+      - Family support
+      - Teacher support
+      - Financial resources
+      - Peer support
+      - Other
       required: false
     - id: 20
-      name: self_confidence
-      label: Self Confidence
-      hint: null
-      type: text
-      options: []
+      name: biggest_obstacle
+      label: What Is Your Biggest Obstacle to Academic Success?
+      hint: Choose the factor that holds you back most, if any.
+      type: select_one
+      options:
+      - Lack of time
+      - Low motivation
+      - Family or personal responsibilities
+      - Financial difficulties
+      - Lack of teacher support
+      - Health or wellbeing
+      - None of these
+      - Other
       required: false
     - id: 21
-      name: peer_support
-      label: Peer Support
-      hint: null
+      name: suggestions
+      label: What Could Help You Succeed More?
+      hint: Anything schools, teachers, or families could do differently to support you.
       type: text
       options: []
       required: false
     - id: 22
-      name: academic_self_confidence
-      label: Academic Self Confidence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: teacher_support_facts
-      label: Teacher Support Facts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: teacher_support_facts_3
-      label: Teacher Support Facts 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: teacher_support_facts_4
-      label: Teacher Support Facts 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: teacher_support_facts_5
-      label: Teacher Support Facts 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: teacher_support_facts_6
-      label: Teacher Support Facts 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: teacher_support_facts_7
-      label: Teacher Support Facts 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: teacher_support_facts_8
-      label: Teacher Support Facts 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: teacher_support_facts_9
-      label: Teacher Support Facts 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: teacher_support_facts_10
-      label: Teacher Support Facts 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: teacher_support_facts_11
-      label: Teacher Support Facts 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: teacher_support_facts_12
-      label: Teacher Support Facts 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: teacher_support_facts_13
-      label: Teacher Support Facts 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: teacher_support_facts_14
-      label: Teacher Support Facts 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: teacher_support_facts_15
-      label: Teacher Support Facts 15
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like to share about what affects academic success.
       type: text
       options: []
       required: false

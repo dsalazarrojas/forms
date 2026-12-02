@@ -1,39 +1,30 @@
-# yonnired_brand_products--customer_service_forms - Help Guide
+# Yonnired Product Support Request - Help Guide
+
 ## Purpose
-This form is used for customer service interactions, and customers can fill it out to provide their details for support.
+
+Yonnired customers use this form to get help with an order, a product problem, or a billing question. It captures who you are, which purchase the issue concerns, what went wrong, and how you would ideally like it resolved. The support team replies within two business days, and refund or replacement requests go straight to the returns queue.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Review the form carefully and select the relevant fields that apply to your support issue.
-2. Fill out the required fields, which are usually marked as `required` in the form.
-3. Provide accurate and detailed information in each field to help the support team assist you better.
-4. Review your submission before submitting it to ensure all necessary information is provided.
+1. Enter your name and email so we can reach you about your request.
+2. Add your order number and purchase date if you have them; they let us pull up your purchase instantly.
+3. Pick the category that fits, write a subject line, and describe the issue with as much detail as you can.
+4. Tell us your preferred outcome, then submit.
 
 ## Field-by-Field Explanation
 
-* **Customer Service Fields 1** (`customer_service_fields`, text, not required): Please provide any relevant information about your support issue.
-* **Customer Service Fields 2** (`customer_service_fields_2`, text, not required): Enter any additional information about your support issue.
-* **Customer Info 1** (`customer_info`, text, not required): Provide your name, email, or order number.
-* **Payment Details 1** (`payment_details`, text, not required): If this relates to a payment issue, please provide any additional details about your payment.
-* **Order Total 1** (`order_total`, number, not required): Enter the total amount of the order or purchase.
-* **Customer Service Fields 3** (`customer_service_fields_3`, text, not required): Provide any other relevant information about your support issue.
-* **Payment Details 2** (`payment_details_2`, text, not required): If this relates to a payment issue, please provide any additional details about your payment.
-* **Customer Info 2** (`customer_info_2`, text, not required): Provide your name, email, or order number.
-* **Order Total 2** (`order_total_2`, number, not required): Enter the total amount of the order or purchase.
-* **Customer Service Fields 4** (`customer_service_fields_4`, text, not required): Please provide any other relevant information about your support issue.
-* **Payment Details 3** (`payment_details_3`, text, not required): If this relates to a payment issue, please provide any additional details about your payment.
-* **Customer Info 3** (`customer_info_3`, text, not required): Provide your name, email, or order number.
-* **Order Total 3** (`order_total_3`, number, not required): Enter the total amount of the order or purchase.
-* **Customer Service Fields 5** (`customer_service_fields_5`, text, not required): Provide any other relevant information about your support issue.
-* **Payment Details 4** (`payment_details_4`, text, not required): If this relates to a payment issue, please provide any additional details about your payment.
-* **Customer Info 4** (`customer_info_4`, text, not required): Provide your name, email, or order number.
-* **Order Total 4** (`order_total_4`, number, not required): Enter the total amount of the order or purchase.
-* **Customer Service Fields 6** (`customer_service_fields_6`, text, not required): Please provide any other relevant information about your support issue.
-* **Payment Details 5** (`payment_details_5`, text, not required): If this relates to a payment issue, please provide any additional details about your payment.
-* **Customer Info 5** (`customer_info_5`, text, not required): Provide your name, email, or order number.
-* **Order Total 5** (`order_total_5`, number, not required): Enter the total amount of the order or purchase.
-* **Customer Service Fields 7** (`customer_service_fields_7`, text, not required): Provide any other relevant information about your support issue.
+* **Full Name**: Your name, used when we reply and on any return paperwork.
+* **Email Address**: Where our response is sent.
+* **Order Number**: Optional. The number from your confirmation email or invoice, if your request relates to an order.
+* **Purchase Date**: Optional. When you bought the product, useful for warranty questions.
+* **Issue Category**: The topic that best fits, such as a shipping problem, a defective item, or a billing question.
+* **Subject**: A short summary of your request, shown to the first person who reads it.
+* **Describe Your Issue**: What happened, when it started, and anything you have already tried.
+* **Preferred Resolution**: Optional. The outcome you would like best, such as a replacement or store credit. We will confirm what is possible before acting.
 
-Note: Since all fields are not required and most of the fields are for general support purposes, you can choose the fields that are relevant to your support issue.
+## Before Publishing
+
+- Never ask customers to send full payment card numbers through this form; if a billing issue needs card verification, direct customers to your secure account portal or phone line instead.
+- Link your warranty, return-window, and refund policies next to this form so customers know what outcomes are available before they ask.
+- Assign an owner per Issue Category before launch so submissions never sit unread in a shared inbox.
+- Publish your response-time commitment alongside the form and track it; the two-business-day promise above should match your actual staffing.

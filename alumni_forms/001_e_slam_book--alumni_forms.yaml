@@ -1,90 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: e_slam_book
+    title: E-Slam Book Memories Form
     pages:
     - id: 1
-      name: form_id_1
-      label: form_id_1
-      hint: null
-      type: number
+      name: your_name
+      label: Your Name
+      hint: Enter your full name as you would like it to appear in the slam book
+      type: text
       options: []
       required: true
     - id: 2
-      name: contact_person
-      label: contact_person
-      hint: null
+      name: nickname
+      label: Nickname
+      hint: What did your friends call you on campus? (optional)
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter an email where classmates can reach you
+      type: email
       options: []
       required: false
     - id: 4
-      name: event_name
-      label: event_name
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
+      name: phone
+      label: Phone Number
+      hint: Share a contact number if you are comfortable (optional)
+      type: text
+      options: []
+      required: false
     - id: 5
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
+      name: batch_year
+      label: Batch or Graduation Year
+      hint: Enter your batch or graduation year (e.g., 2024)
+      type: text
       options: []
       required: true
     - id: 6
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
+      name: department
+      label: Department or Course
+      hint: Enter your department, major, or course of study
+      type: text
       options: []
       required: false
     - id: 7
-      name: description
-      label: description
-      hint: null
+      name: favorite_memory
+      label: Favorite Campus Memory
+      hint: Share a favorite memory from your time at the institution
       type: text
       options: []
       required: true
     - id: 8
-      name: location
-      label: location
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      required: true
+      name: message_to_juniors
+      label: Message to Juniors
+      hint: Leave a message or advice for future students (optional)
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: submitter
-      label: submitter
-      hint: null
+      name: friendship_type
+      label: How Would You Like to Stay in Touch?
+      hint: Select how you would like classmates to stay in touch
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Email
+      - Phone
+      - Social Media
+      - Reunion Events Only
+      required: false
+    - id: 10
+      name: share_consent
+      label: Share My Entry in the Alumni Slam Book
+      hint: Choose whether your entry may be shared with the alumni community
+      type: select_one
+      options:
+      - Yes, share my entry
+      - No, keep it private
       required: true

@@ -1,20 +1,31 @@
-# remote_work_agreement_extension_form - Help Guide
+# Remote Work Agreement Extension Request - Help Guide
+
 ## Purpose
-The "remote_work_agreement_extension_form" is used to request an extension to a remote work agreement.
+This form lets an employee formally request an extension to an existing remote work agreement. It is used by the employee to provide extension details and by their manager and HR to review and decide on the request. The form collects current agreement dates, the requested new end date, the work arrangement, and supporting context for approval.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in the required fields as needed, and provide a valid reason for the extension request.
-2. Select the remote work arrangement that you would like to extend from the options provided.
-3. Choose the approval status of your request from the options provided.
+1. Enter your full name, work email, department, and your manager's name.
+2. Fill in your current agreement's end date and the new extended end date you are requesting, plus the original agreement date if known.
+3. Select your remote work arrangement and briefly explain your reason for the extension.
+4. Review your entries, confirm the acknowledgement, and submit for manager review.
 
 ## Field-by-Field Explanation
-* **Remote Work Agreement** (`remote_work_agreement`, text, required): This field is where you can provide a valid reason for your extension request.
-* **Agreement Term** (`agreement_term`, number, required): Enter the term of the original agreement.
-* **Extension Request** (`extension_request`, text, required): This field is where you can provide a valid reason for the extension request.
-* **Remote Work Arrangement** (`remote_work_arrangement`, select_multiple, required): Select the remote work arrangement that you would like to extend from the provided options.
-* **Agreement Date** (`agreement_date`, date, required): Enter the date of the original agreement.
-* **Review Date** (`review_date`, date, required): Enter the review date of the original agreement.
-* **Manager Comment** (`manager_comment`, text, required): This field is for the manager to provide comments on your extension request.
-* **Employee Comment** (`employee_comment`, text, required): This field is for you to provide any additional comments on your extension request.
-* **Approval Status** (`approval_status`, select_one, required): Choose the approval status of your request from the provided options.
+* **Employee Name** (`employee_name`, text, required): Your full legal name as it appears in HR records.
+* **Work Email** (`employee_email`, email, required): Your work email for confirmation and follow-up.
+* **Department** (`department`, text, required): Your department or team name.
+* **Current Agreement End Date** (`current_agreement_end_date`, date, required): When your current remote work agreement is set to expire.
+* **Requested Extended End Date** (`requested_extended_end_date`, date, required): The new end date you are asking to extend to.
+* **Reason for Extension** (`extension_reason`, text, required): A brief explanation of why you need the extension.
+* **Remote Work Arrangement** (`remote_work_arrangement`, select_one, required): The schedule pattern you are requesting — fully remote, hybrid, or temporary remote.
+* **Original Agreement Date** (`agreement_date`, date, optional): When your current agreement was signed, if known.
+* **Requested Review Date** (`review_date`, date, optional): A suggested date for your manager to review the request.
+* **Manager Name** (`manager_name`, text, required): Your direct manager who will review the request.
+* **Additional Comments** (`employee_comments`, text, optional): Any extra context that may help the review.
+* **Acknowledgement** (`acknowledgement`, select_one, required): Confirm you understand the extension requires manager and HR approval.
+
+## Before Publishing
+This form is a request and review tool — it does not itself amend an employment agreement or create an entitlement to remote work. Route approved extensions to HR for record-keeping and ensure the arrangement complies with your organization's remote work policy, tax and location notification requirements, and any collective agreement. Keep submitted forms in a restricted HR system and do not use the form to collect sensitive personal data beyond what the approval workflow requires. Review the arrangement options to match the schedules your organization actually offers.
+
+## Tips
+* Submit extension requests before your current agreement expires to avoid a gap in coverage.
+* Be specific in your reason — for example, project needs, caregiving, or relocation — so your manager can assess the request.

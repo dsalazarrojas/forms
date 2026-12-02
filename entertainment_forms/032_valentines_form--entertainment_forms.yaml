@@ -1,149 +1,176 @@
 inputSchema:
   type: object
   properties:
-    title: valentines_form
+    title: Valentine's Day Celebration Preferences Form
     pages:
     - id: 1
       name: valentines_day
-      label: valentines
-      hint: null
+      label: Do You Celebrate Valentine's Day?
+      hint: Be honest - if you would rather skip the fanfare this year, say so here.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - 'We Keep It Low-Key'
+      required: true
     - id: 2
       name: merge_couples
-      label: merge_couples
-      hint: null
+      label: Your Name
+      hint: Whose preferences are these? Your valentine will be reading them.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: love_language
-      label: love_language
-      hint: null
+      label: How You Like to Receive Love
+      hint: Pick up to two - this steers the whole plan more than anything else on the page.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Quality Time
+      - Words of Affirmation
+      - Physical Touch
+      - Acts of Service
+      - Receiving Gifts
+      required: true
     - id: 4
       name: valentines_day_gifts
-      label: gifts
-      hint: null
+      label: Gifts That Would Make You Smile
+      hint: Check anything that genuinely appeals to you, including nothing at all.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Flowers
+      - Chocolates or Treats
+      - A Handwritten Card
+      - Jewelry
+      - An Experience We Do Together
+      - No Gift Needed This Year
+      required: true
     - id: 5
       name: merge_valentines_day
-      label: merge_valentines
-      hint: null
+      label: Preferred Dinner Time
+      hint: If we are eating out, when do you like our table booked?
       type: time
       options: []
       required: false
     - id: 6
       name: merge_love_letter
-      label: love_letter
-      hint: null
+      label: Card and Letter Style You Love
+      hint: What should the card sound like this year?
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Funny and Playful
+      - Heartfelt and Sincere
+      - Short and Sweet
+      - Poem or Verse
+      - Inside Jokes Only
       required: false
     - id: 7
       name: anniversary_date
-      label: anniversary
-      hint: null
+      label: Anniversary Date
+      hint: The date you two celebrate, if you have one worth planning around.
       type: date
       options: []
       required: false
     - id: 8
       name: merge_anniversary_date
-      label: anniversary_date
-      hint: null
+      label: How You Like to Mark Special Occasions
+      hint: Pick every style that sounds like you.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Dinner Out Somewhere Nice
+      - Weekend Getaway
+      - Home-Cooked Meal
+      - Cozy Movie Night In
       required: false
     - id: 9
       name: merged_valentines_day_anniversary
-      label: valentines_anniversary
-      hint: null
+      label: How to Use This Form
+      hint: Answer as yourself so your valentine can plan a date night you will actually enjoy. Swap forms and fill it out separately, then trade.
       type: note
       options: []
       required: false
     - id: 10
       name: merge_ideas
-      label: ideas
-      hint: null
+      label: Date Ideas You Have Been Wanting to Try
+      hint: Anything from a specific restaurant to pottery class - dream a little.
       type: text
       options: []
       required: false
     - id: 11
       name: valentines_day_ideas
-      label: Valentines Day Ideas
-      hint: null
+      label: Activities That Sound Fun to You
+      hint: Select everything that appeals - your valentine picks one.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Candlelit Dinner
+      - Cooking Class Together
+      - Live Music or Show
+      - Movie Marathon at Home
+      - Spa or Couples Massage
+      - Winter Walk or Ice Skating
+      required: true
     - id: 12
       name: valentines_day_message
-      label: message
-      hint: null
+      label: A Message for Your Valentine to Find
+      hint: A short note they can read on the day itself.
       type: text
       options: []
       required: false
     - id: 13
       name: merge_message
-      label: Merge Message
-      hint: null
+      label: Dietary Needs for the Meal
+      hint: Whatever the restaurant or home menu needs to accommodate.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - No Restrictions
+      - Vegetarian
+      - Vegan
+      - Gluten-Free
+      - Nut Allergy
+      - Dairy-Free
       required: false
     - id: 14
       name: merge_valentines_day_ideas
-      label: Merge Valentines Day Ideas
-      hint: null
+      label: Your Surprise Comfort Level
+      hint: Answer honestly - planners need this to get it right.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Love Big Surprises
+      - Prefer Low-Key Plans
+      - Tell Me the Plan Ahead of Time
+      - Surprise Me With Details Only
+      required: true
     - id: 15
       name: valentines_day_image
-      label: image
-      hint: null
+      label: Flower Favorites
+      hint: If flowers are on your list, which kind wins?
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Roses
+      - Tulips
+      - Peonies
+      - Wildflowers
+      - Any Blooms Are Fine
+      - Skip Flowers Please
       required: false
     - id: 16
       name: merge_image
-      label: Merge Image
-      hint: null
+      label: Restaurant or Venue Preference
+      hint: A place you have been wanting to go, or somewhere tried-and-true.
       type: text
       options: []
       required: false
     - id: 17
       name: anniversary_message
-      label: Anniversary Message
-      hint: null
+      label: A Memory From This Past Year You Loved
+      hint: Give your valentine a moment worth repeating.
       type: text
       options: []
       required: false
     - id: 18
       name: merge_report
-      label: report
-      hint: null
+      label: Anything Else Your Valentine Should Know
+      hint: Final thoughts, wishes, or hints that did not fit anywhere above.
       type: text
       options: []
       required: false

@@ -1,108 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: resident_assistant_training_evaluation_form
+    title: Resident Assistant Training Evaluation
     pages:
     - id: 1
-      name: training_evaluation_form
-      label: Training Evaluation Form
-      hint: null
+      name: trainee_name
+      label: Trainee Full Name
+      hint: The resident assistant whose training performance is being evaluated.
       type: text
       options: []
       required: true
     - id: 2
-      name: trainee_name
-      label: Trainee Name
-      hint: null
+      name: trainee_id
+      label: Trainee ID
+      hint: The student or staff ID used by your housing department, if one is assigned. Leave blank otherwise.
+      type: text
+      options: []
+      required: false
+    - id: 3
+      name: training_session_title
+      label: Training Session or Module Covered
+      hint: The specific session being evaluated, for example "Emergency Response Drill" or "Fall Pre-Service Week 2".
       type: text
       options: []
       required: true
-    - id: 3
-      name: trainee_id
-      label: Trainee ID
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 4
-      name: date_of_evaluation
-      label: Date of Evaluation
-      hint: null
-      type: date
-      options: []
+      name: training_level
+      label: Stage in Training Program
+      hint: Where this trainee currently sits in your department's training sequence.
+      type: select_one
+      options:
+      - Beginner (pre-service)
+      - Intermediate (in-service)
+      - Advanced (returning or lead RA)
       required: false
     - id: 5
+      name: date_of_evaluation
+      label: Date of Evaluation
+      hint: When this evaluation was completed.
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: time_of_evaluation
       label: Time of Evaluation
-      hint: null
+      hint: Optional - useful only if multiple evaluations happen on the same day.
       type: time
       options: []
       required: false
-    - id: 6
-      name: evaluation_comments
-      label: Evaluation Comments
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 7
-      name: training_level
-      label: Training Level
-      hint: null
+      name: emergency_procedures_readiness
+      label: Emergency Procedures Readiness
+      hint: How confidently and accurately the trainee handled scenarios such as fire alarms, lockouts, or welfare checks during training.
       type: select_one
       options:
-      - Beginner
-      - Intermediate
-      - Advanced
+      - Confident and accurate
+      - Needs a refresher session
+      - Not yet assessed
       required: false
     - id: 8
-      name: evaluation_scale
-      label: Evaluation Scale
-      hint: null
-      type: select_multiple
+      name: overall_performance
+      label: Overall Training Performance
+      hint: Your single best judgment of the trainee across all activities in this session.
+      type: select_one
       options:
       - Unsatisfactory
       - Needs Improvement
       - Satisfactory
       - Good
       - Excellent
-      required: false
+      required: true
     - id: 9
-      name: recommendations
-      label: Recommendations
-      hint: null
+      name: observations
+      label: Observations from Training
+      hint: What you saw the trainee do well or struggle with during exercises, discussions, or role-plays.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: development_recommendations
+      label: Development Recommendations
+      hint: Specific, actionable next steps for the trainee, such as shadowing a senior RA or redoing a scenario.
       type: text
       options: []
       required: true
-    - id: 10
-      name: action_taken
-      label: Action Taken
-      hint: null
+    - id: 11
+      name: follow_up_actions
+      label: Follow-Up Actions Agreed
+      hint: Any actions you or the trainee committed to as a result of this evaluation, if applicable.
       type: text
       options: []
       required: false
-    - id: 11
+    - id: 12
       name: action_due_date
-      label: Action Due Date
-      hint: null
+      label: Follow-Up Due Date
+      hint: When the agreed follow-up actions should be completed.
       type: date
       options: []
       required: false
-    - id: 12
-      name: trainee_rating
-      label: Trainee Rating
-      hint: null
-      type: select_multiple
-      options:
-      - 1-2
-      - '3'
-      - '4'
-      - '5'
-      required: false
     - id: 13
+      name: duty_readiness
+      label: Readiness for Independent Duty
+      hint: Whether the trainee can take on desk, on-call, or floor duties without direct supervision at this point.
+      type: select_one
+      options:
+      - Ready for full independent duty
+      - Ready with continued supervision
+      - Needs additional training first
+      required: true
+    - id: 14
       name: trainer_name
-      label: Trainer Name
-      hint: null
+      label: Trainer or Supervisor Name
+      hint: You, as the person completing this evaluation.
       type: text
       options: []
       required: true

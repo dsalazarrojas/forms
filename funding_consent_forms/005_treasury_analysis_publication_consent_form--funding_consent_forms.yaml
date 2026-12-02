@@ -1,122 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: treasury_analysis_publication_consent_form
+    title: Treasury Analysis Publication Consent Form
     pages:
     - id: 1
-      name: consent_to_publish
-      label: Consent to Publish
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
       name: name
       label: Name
-      hint: null
+      hint: Your full name as the person giving this consent.
       type: text
       options: []
       required: true
-    - id: 3
+    - id: 2
       name: email
       label: Email
-      hint: null
+      hint: Your email address, used to confirm this consent.
       type: email
       options: []
       required: true
-    - id: 4
-      name: publication_name
-      label: Publication Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: consent_type
-      label: Consent Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
+    - id: 3
       name: department
       label: Department
-      hint: null
+      hint: Select the department you belong to.
       type: select_one
       options:
       - Office of the Treasurer
       - Office of the General Manager
       - Office of the Financial Management
-      required: false
+      required: true
+    - id: 4
+      name: document_title
+      label: Document Title
+      hint: Title of the analysis, report, or data that this consent covers.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: consent_to_publish
+      label: Consent to Publish
+      hint: Do you consent to this material being published?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 6
+      name: publication_scope
+      label: What May Be Published
+      hint: Select everything you are authorizing to be published.
+      type: select_multiple
+      options:
+      - Report or analysis text
+      - Charts and tables
+      - Financial figures
+      - Your name as a contributor
+      - Direct quotes attributed to you
+      required: true
     - id: 7
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: publication_venue
+      label: Where It Will Appear
+      hint: Where the material is expected to be published, such as an annual report, website, or newsletter.
       type: text
       options: []
       required: false
     - id: 8
-      name: contact_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: date_of_publication
-      label: Date of Publication
-      hint: null
+      name: consent_effective_date
+      label: Consent Effective Date
+      hint: Date from which this consent applies.
       type: date
+      options: []
+      required: true
+    - id: 9
+      name: contact_person
+      label: Contact Person
+      hint: Name of the person to contact with questions about this publication, if different from yourself.
+      type: text
       options: []
       required: false
     - id: 10
-      name: publication_date
-      label: Publication Date
-      hint: null
-      type: date
+      name: contact_email
+      label: Contact Email
+      hint: Email address for the contact person, if different from your own.
+      type: email
       options: []
-      required: true
-    - id: 11
-      name: time_of_publication
-      label: Time of Publication
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 12
-      name: publication_status
-      label: Publication Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
       required: false
-    - id: 13
+    - id: 11
       name: comments
       label: Comments
-      hint: null
+      hint: Add any conditions or context about this consent, such as limits on use.
       type: text
       options: []
       required: false
-    - id: 14
+    - id: 12
       name: attachments
       label: Attachments
-      hint: null
+      hint: List any supporting documents you are providing with this consent, such as a reviewed draft.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - Office of the Treasurer
-      - Office of the General Manager
-      - Office of the Financial Management
       required: false

@@ -4,132 +4,131 @@ inputSchema:
     title: Environmental Lifestyle Choices Survey
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
-      type: text
+      name: intro
+      label: -- About This Survey --
+      hint: This survey asks about your daily habits and their environmental impact. It takes about 5 minutes and your answers are anonymous unless you choose to share contact details
+      type: note
       options: []
       required: false
     - id: 2
-      name: transportation
-      label: Transportation
-      hint: null
+      name: commute
+      label: How do you usually get to work or school?
+      hint: Your most common form of transport
       type: select_one
       options:
-      - Car
-      - Bike
+      - Driving Alone
+      - Carpooling
+      - Public Transit
+      - Cycling
       - Walking
+      - Working from Home
       - Other
-      required: false
+      required: true
     - id: 3
-      name: energy_usage
-      label: Energy Usage
-      hint: null
+      name: home_energy
+      label: Which energy sources does your home use?
+      hint: Select all that apply
       type: select_multiple
       options:
-      - Gas
-      - Electricity
-      - Water
-      required: false
+      - Electricity from the Grid
+      - Natural Gas
+      - Solar Panels
+      - Heating Oil
+      - Wood or Biomass
+      - Other
+      required: true
     - id: 4
-      name: food_choice
-      label: Food Choice
-      hint: null
+      name: diet
+      label: Which best describes your diet?
+      hint: Choose the option closest to how you usually eat
       type: select_one
       options:
+      - Omnivore
+      - Mostly Plant-Based
       - Vegetarian
       - Vegan
-      - Omnivore
       - Other
-      required: false
+      required: true
     - id: 5
-      name: home_energy
-      label: Home Energy Usage
-      hint: null
-      type: select_multiple
-      options:
-      - Gas
-      - Electricity
-      - Solar
-      required: false
-    - id: 6
       name: water_usage
-      label: Water Usage
-      hint: null
-      type: select_multiple
+      label: How would you rate your household water usage?
+      hint: For example, based on shower length, laundry, and outdoor watering
+      type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
+      - Not Sure
+      required: true
+    - id: 6
+      name: recycling
+      label: How often do you recycle and compost?
+      hint: Your typical recycling habits
+      type: select_one
+      options:
+      - Almost Always
+      - Sometimes
+      - Rarely
+      - Not Available in My Area
+      required: true
     - id: 7
-      name: education
-      label: Education
-      hint: null
-      type: select_one
-      options:
-      - High School
-      - College
-      - Post Graduate
-      required: false
-    - id: 8
-      name: community_engagement
-      label: Community Engagement
-      hint: null
-      type: select_one
-      options:
-      - Local events
-      - Online groups
-      - Both
-      required: false
-    - id: 9
       name: personal_values
-      label: Personal Values
-      hint: null
+      label: Which factors most influence your buying choices?
+      hint: Select all that apply
       type: select_multiple
       options:
-      - Environment
-      - Money
-      - Health
-      required: false
-    - id: 10
+      - Environmental Impact
+      - Price
+      - Health and Wellbeing
+      - Convenience
+      - Brand and Social Reputation
+      required: true
+    - id: 8
       name: sustainability
-      label: Sustainability
-      hint: null
+      label: How important is living sustainably to you?
+      hint: Your overall attitude
       type: select_one
       options:
-      - Very important
-      - Important
-      - Not important
-      required: false
+      - Very Important
+      - Somewhat Important
+      - Neutral
+      - Not Very Important
+      - Not Important
+      required: true
+    - id: 9
+      name: education
+      label: What is your highest level of education?
+      hint: Used only for grouping responses
+      type: select_one
+      options:
+      - High School or Less
+      - Some College
+      - Bachelor's Degree
+      - Postgraduate Degree
+      - Prefer Not to Say
+      required: true
+    - id: 10
+      name: community_engagement
+      label: How do you engage with environmental groups or events?
+      hint: Your level of community involvement
+      type: select_one
+      options:
+      - Local Events
+      - Online Groups
+      - Both Local and Online
+      - Not Currently Involved
+      required: true
     - id: 11
-      name: survey_questions
-      label: Survey Questions
-      hint: null
-      type: select_one
-      options:
-      - Short
-      - Long
-      - Other
-      required: false
-    - id: 12
-      name: demographic_info
-      label: Demographic Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: contact_email
+      label: Email Address (optional)
+      hint: Only if you are willing to be contacted for a follow-up interview
       type: email
       options: []
       required: false
-    - id: 14
+    - id: 12
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Anything else about your lifestyle choices you would like to share
       type: text
       options: []
       required: false

@@ -1,47 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_safety_inspection_checklist
+    title: Vehicle Safety Inspection Checklist
     pages:
     - id: 1
-      name: vehicle_safety_inspection_checklist
-      label: vehicle_safety_inspection_checklist
-      hint: null
-      type: note
+      name: vehicle_owner
+      label: Vehicle Owner or Driver Name
+      hint: Enter the full name of the owner or driver presenting the vehicle.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: vehicle_year
-      label: vehicle_year
-      hint: null
+      label: Vehicle Year
+      hint: Enter the model year, e.g., 2019.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: vehicle_make
-      label: vehicle_make
-      hint: null
+      label: Vehicle Make
+      hint: Enter the manufacturer, e.g., Toyota or Ford.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: vehicle_model
-      label: vehicle_model
-      hint: null
+      label: Vehicle Model
+      hint: Enter the model name, e.g., Camry or F-150.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: inspection_date
-      label: inspection_date
-      hint: null
-      type: date
+      name: license_plate
+      label: License Plate Number
+      hint: Enter the current license plate as shown on the vehicle.
+      type: text
       options: []
       required: false
     - id: 6
-      name: inspection_time
-      label: inspection_time
-      hint: null
-      type: time
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the safety inspection was performed.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the full name of the inspector or technician.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: brakes_condition
+      label: Brakes Condition
+      hint: Select the condition of the braking system.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs Attention
+      required: true
+    - id: 9
+      name: tires_condition
+      label: Tires and Wheels Condition
+      hint: Select the condition of tires and wheels, including tread and pressure.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs Attention
+      required: true
+    - id: 10
+      name: lights_condition
+      label: Lights and Signals Condition
+      hint: Select the condition of headlights, brake lights, and turn signals.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Needs Attention
+      required: true
+    - id: 11
+      name: overall_result
+      label: Overall Inspection Result
+      hint: Select the final outcome of this safety inspection.
+      type: select_one
+      options:
+      - Pass
+      - Conditional Pass
+      - Fail
+      required: true
+    - id: 12
+      name: inspector_notes
+      label: Inspector Notes
+      hint: Add any details about defects, repairs needed, or follow-up required.
+      type: text
       options: []
       required: false

@@ -1,38 +1,30 @@
-# performance_metrics_release_form - Help Guide
+# Performance Metrics Release Authorization
+
 ## Purpose
-The "performance_metrics_release_form" is a business form designed to collect project performance metrics. This form is intended to capture project outcomes, descriptions, ratings, and status updates to provide a comprehensive overview of project performance.
+This form authorizes the controlled release of project performance metrics to a defined audience. It is used by project managers, team leads, and department heads to document what is being shared, for which period, and with what sensitivity. It collects project identity, review period, status, a summary of the metrics, the audience and classification, and formal approval.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Select the appropriate option for "Project Outcome" (id: 1).
-2. Enter the project description in the "Project Description" field (id: 2).
-3. Select the employee name from the dropdown list, if applicable (id: 3).
-4. Rate the project's performance in the "Feedback Rating" field (id: 4).
-5. Enter the release date in the "Release Date" field (id: 5).
-6. Enter the performance rating in the "Performance Rating" field (id: 6).
-7. Select the project status (id: 7).
-8. Select whether the project has a team member (id: 8) and a project manager (id: 9).
-9. Enter the department in the "Department" field (id: 10).
-10. Enter the review date and review period in the "Review Date" and "Review Period" fields (ids: 11 and 12, respectively).
-11. Enter any feedback comments in the "Feedback Comments" field (id: 13).
-12. Select the project status update (id: 14).
-13. Select the release status (id: 15).
+## How to Complete This Form
+1. Enter the project name, description, department, and the name of the employee requesting the release.
+2. Specify the release date and the review period covered, choose the current project status, and summarize the key indicators being shared.
+3. Select an overall performance rating if one was assigned, choose the approved audience and the data sensitivity level, and enter the approving manager.
+4. Add reviewer comments that explain caveats or how to interpret the numbers, provide a contact email for questions, and submit for record-keeping.
 
 ## Field-by-Field Explanation
+- **Project Name** (text, required): Official project name as listed in your system.
+- **Project Description** (text, required): Short scope and deliverable summary.
+- **Requesting Employee Name** (text, required): Person authorizing the release.
+- **Department** (text, required): Owning department.
+- **Release Date** (date, required): Date the metrics are approved for release.
+- **Review Period** (date, optional): Start of the period covered.
+- **Review Period End Date** (date, optional): End of the period covered.
+- **Project Status** (select one, required): Active, completed, on hold, or cancelled.
+- **Metrics Summary** (text, required): KPIs being released such as on-time rate, defect rate, or satisfaction scores.
+- **Overall Performance Rating** (select one, optional): Rating from the last review.
+- **Approved Release Audience** (select multiple, required): Who may receive this release.
+- **Data Sensitivity Level** (select one, required): Public, internal only, confidential, or restricted.
+- **Approving Manager** (text, required): Manager who approves the release.
+- **Reviewer Comments** (text, optional): Caveats or interpretation guidance.
+- **Contact Email for Questions** (email, optional): Point of contact for the release.
 
-* **Project Outcome (id: 1, select_one)**: Select the outcome of the project, such as "Yes" or "No".
-* **Project Description (id: 2, text)**: Enter a brief description of the project.
-* **Employee Name (id: 3, text)**: Enter the name of the employee responsible for the project.
-* **Feedback Rating (id: 4, number)**: Rate the project's performance on a scale of 1-10.
-* **Release Date (id: 5, date)**: Enter the date the project was released.
-* **Performance Rating (id: 6, number)**: Rate the project's performance on a scale of 1-10.
-* **Project Status (id: 7, select_one)**: Select the current status of the project, such as "Active" or "Inactive".
-* **Team Member (id: 8, select_multiple)**: Select whether the project has a team member, such as "Yes" or "No".
-* **Project Manager (id: 9, select_one)**: Select whether the project has a project manager, such as "Yes" or "No".
-* **Department (id: 10, text)**: Enter the department responsible for the project.
-* **Review Date (id: 11, date)**: Enter the date the project was reviewed.
-* **Review Period (id: 12, date)**: Enter the review period for the project.
-* **Feedback Comments (id: 13, text)**: Enter any feedback comments for the project.
-* **Project Status Update (id: 14, select_one)**: Select the update status of the project, such as "Active" or "Inactive".
-* **Release Status (id: 15, select_one)**: Select the release status of the project, such as "Active" or "Inactive".
+## Before Publishing
+Release of performance data can affect reputation, contractual standing, and employment decisions — verify that the metrics are accurate, sourced from approved systems, and stripped of personally identifiable or client-confidential detail not approved for the chosen audience. Require explicit approval from the listed manager before distribution and log who received which version. Customize the sensitivity options to your actual information-classification policy, set a retention period for the authorization record, and ensure that any public release has been cleared through communications and, where needed, legal review.

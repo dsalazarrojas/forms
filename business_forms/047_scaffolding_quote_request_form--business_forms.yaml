@@ -12,47 +12,85 @@
 inputSchema:
   type: object
   properties:
-    title: scaffolding_quote_request_form
+    title: Scaffolding Quote Request
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: Enter your full name as the person requesting the quote
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter your company or organization name, if applicable
       type: text
       options: []
       required: false
     - id: 3
-      name: project_details
-      label: Project Details
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where you want the quote sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: scaffolding_required
-      label: Scaffolding Required
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter your phone number for clarifications about the quote
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: scaffolding_quote_details
-      label: Scaffolding Quote Details
-      hint: null
+      name: project_address
+      label: Project Address
+      hint: Enter the street address and city where scaffolding will be installed
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: project_type
+      label: Project Type
+      hint: Select the kind of project needing scaffolding
+      type: select_one
+      options:
+      - Residential Building
+      - Commercial Building
+      - Industrial Facility
+      - Renovation or Restoration
+      - Event or Temporary Structure
+      required: true
+    - id: 7
+      name: scaffolding_type
+      label: Scaffolding Type Needed
+      hint: Choose the scaffolding system you need or select Unsure
+      type: select_one
+      options:
+      - Tube and Coupler
+      - Frame or Fabricated
+      - System or Modular
+      - Suspended
+      - Unsure — Please Advise
+      required: true
+    - id: 8
+      name: dimensions_and_duration
+      label: Approximate Dimensions and Duration
+      hint: Enter height, length, and expected hire period, for example 12m x 20m for 6 weeks
       type: text
       options: []
       required: false
-    - id: 6
-      name: client_signature
-      label: Client Signature
-      hint: null
-      type: note
+    - id: 9
+      name: start_date
+      label: Desired Start Date
+      hint: Select when you would like scaffolding erected
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: additional_details
+      label: Additional Project Details
+      hint: Add access constraints, load requirements, or site considerations
+      type: text
       options: []
       required: false

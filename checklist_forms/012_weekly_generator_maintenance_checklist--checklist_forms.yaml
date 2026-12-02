@@ -1,212 +1,169 @@
 inputSchema:
   type: object
   properties:
-    title: weekly_generator_maintenance_checklist
+    title: Weekly Generator Maintenance Checklist
     pages:
     - id: 1
-      name: page_1
-      label: weekly_generator_maintenance_checklist
-      hint: null
+      name: generator_id_or_location
+      label: Generator ID Or Location
+      hint: Which unit you inspected — asset number or building location.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: generator_status
-      label: generator_status
-      hint: null
-      type: text
+      name: inspection_date
+      label: Inspection Date
+      hint: The day this weekly check was performed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: electrical_components_status
-      label: electrical_components_status
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: The person who actually performed the checks.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: gas_system_status
-      label: gas_system_status
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: weekly_run_test
+      label: Weekly Run Test Result
+      hint: Start the unit per the manufacturer's procedure outdoors with proper ventilation,
+        then record how it ran.
+      type: select_one
+      options:
+      - Ran normally
+      - Ran with problems
+      - Could not be started
+      - Not run this week
+      required: true
     - id: 5
-      name: cooling_system_status
-      label: cooling_system_status
-      hint: null
-      type: text
+      name: run_test_duration_minutes
+      label: Run Test Duration In Minutes
+      hint: How long the engine ran during the test, if it ran.
+      type: number
       options: []
       required: false
     - id: 6
-      name: control_system_status
-      label: control_system_status
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: oil_level_check
+      label: Oil Level Check
+      hint: Reading on the dipstick with the unit off and level.
+      type: select_one
+      options:
+      - Normal
+      - Low
+      - Overfull
+      required: true
     - id: 7
-      name: mechanical_system_status
-      label: mechanical_system_status
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: oil_leakage_observed
+      label: Oil Leakage Observed?
+      hint: Look under the unit and around seals and filters for fresh oil.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
-      name: generator_condition
-      label: generator_condition
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: coolant_level_check
+      label: Coolant Level Check
+      hint: Check the recovery tank only while the engine is cold.
+      type: select_one
+      options:
+      - Normal
+      - Low
+      - Overfull
+      required: true
     - id: 9
-      name: oil_level
-      label: oil_level
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: coolant_leakage_observed
+      label: Coolant Leakage Observed?
+      hint: Puddles, crusty residue, or drips around hoses and the radiator.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: oil_leakage
-      label: oil_leakage
-      hint: null
-      type: select_one
-      options:
-      - oil leakage no
-      - oil leakage yes
-      required: false
-    - id: 11
-      name: oil_color
-      label: oil_color
-      hint: null
-      type: select_multiple
-      options:
-      - oil color clear
-      - oil color cloudy
-      - oil color dull
-      required: false
-    - id: 12
-      name: oil_smell
-      label: oil_smell
-      hint: null
-      type: select_one
-      options:
-      - oil smell no
-      - oil smell yes
-      required: false
-    - id: 13
-      name: oil_temperature
-      label: oil_temperature
-      hint: null
-      type: select_one
-      options:
-      - oil temperature normal
-      - oil temperature high
-      - oil temperature low
-      required: false
-    - id: 14
-      name: oil_pressure
-      label: oil_pressure
-      hint: null
+      name: fuel_level_percent
+      label: Fuel Level Percent
+      hint: Tank gauge reading as a percentage.
       type: number
       options: []
-      required: false
-    - id: 15
-      name: electrical_component_status_1
-      label: electrical_component_status_1
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 11
+      name: fuel_leak_or_odor
+      label: Fuel Leak Or Strong Odor?
+      hint: Any smell of diesel or gasoline stronger than usual, or visible wetness
+        around the tank and lines.
+      type: select_one
       options:
-      - electrical component status 1 no
-      - electrical component status 1 yes
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: battery_condition
+      label: Battery Condition
+      hint: Terminals clean and tight, charger showing normal, no corrosion or swelling.
+      type: select_one
+      options:
+      - Good
+      - Corroded terminals
+      - Low charge indicated
+      - Not checked
+      required: true
+    - id: 13
+      name: control_panel_alarms
+      label: Control Panel Alarms Or Fault Codes?
+      hint: Any warning lights or fault codes showing on the controller.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: abnormal_noise_or_vibration
+      label: Abnormal Noise Or Vibration During Run?
+      hint: Anything beyond the normal steady sound of the engine.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Did not run
+      required: true
+    - id: 15
+      name: block_heater_operating
+      label: Block Heater Operating?
+      hint: Feel that the hose near the heater is warm, if the unit has one.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not equipped
       required: false
     - id: 16
-      name: electrical_component_status_2
-      label: electrical_component_status_2
-      hint: null
-      type: select_multiple
+      name: enclosure_condition
+      label: Enclosure And Surroundings Condition
+      hint: Vents clear, no stored items, debris, vegetation, or nesting animals against
+        the enclosure.
+      type: select_one
       options:
-      - electrical component status 2 no
-      - electrical component status 2 yes
-      required: false
+      - Clean and clear
+      - Debris or vegetation present
+      - Physical damage noted
+      required: true
     - id: 17
-      name: electrical_component_status_3
-      label: electrical_component_status_3
-      hint: null
-      type: select_multiple
-      options:
-      - electrical component status 3 no
-      - electrical component status 3 yes
+      name: corrective_actions_needed
+      label: Corrective Actions Needed
+      hint: Describe every problem found above and what needs to happen to fix it.
+        Leave blank only if everything passed.
+      type: text
+      options: []
       required: false
     - id: 18
-      name: electrical_component_status_4
-      label: electrical_component_status_4
-      hint: null
-      type: select_multiple
+      name: left_in_auto_mode
+      label: Generator Left Ready In Auto Mode?
+      hint: Confirm the controller was returned to auto so the unit will start on
+        its own in an outage.
+      type: select_one
       options:
-      - electrical component status 4 no
-      - electrical component status 4 yes
-      required: false
-    - id: 19
-      name: electrical_component_status_5
-      label: electrical_component_status_5
-      hint: null
-      type: select_multiple
-      options:
-      - electrical component status 5 no
-      - electrical component status 5 yes
-      required: false
-    - id: 20
-      name: electrical_component_status_6
-      label: electrical_component_status_6
-      hint: null
-      type: select_multiple
-      options:
-      - electrical component status 6 no
-      - electrical component status 6 yes
-      required: false
-    - id: 21
-      name: electrical_component_status_7
-      label: electrical_component_status_7
-      hint: null
-      type: select_multiple
-      options:
-      - electrical component status 7 no
-      - electrical component status 7 yes
-      required: false
-    - id: 22
-      name: electrical_component_status_8
-      label: electrical_component_status_8
-      hint: null
-      type: select_multiple
-      options:
-      - electrical component status 8 no
-      - electrical component status 8 yes
-      required: false
-    - id: 23
-      name: electrical_component_status_9
-      label: electrical_component_status_9
-      hint: null
-      type: select_multiple
-      options:
-      - electrical component status 9 no
-      - electrical component status 9 yes
-      required: false
-    - id: 24
-      name: electrical_component_status_10
-      label: electrical_component_status_10
-      hint: null
-      type: select_multiple
-      options:
-      - electrical component status 10 no
-      - electrical component status 10 yes
-      required: false
-    - id: 25
-      name: electrical_component_status_11
-      label: electrical_component_status_11
-      hint: null
-      type: select_multiple
-      options:
-      - electrical component status 11 no
-      - electrical component status 11 yes
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

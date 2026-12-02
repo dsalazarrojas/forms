@@ -4,187 +4,170 @@ inputSchema:
     title: Wedding Photography Intake Form
     pages:
     - id: 1
-      name: wedding_photography_form_fields
-      label: Wedding Photography Intake Form
-      hint: null
+      name: couple_names
+      label: Couple's Names
+      hint: Enter the names of the couple getting married.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the primary contact email for planning and confirming the photography details.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: wedding_details
-      label: Wedding Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you about your booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: date_of_event
-      label: Date of Event
-      hint: null
+      name: wedding_date
+      label: Wedding Date
+      hint: Select the date of the wedding.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: start_time
-      label: Start Time
-      hint: null
+      name: coverage_start
+      label: Coverage Start Time
+      hint: Select the time you would like photography coverage to begin.
       type: time
       options: []
       required: false
     - id: 6
-      name: end_time
-      label: End Time
-      hint: null
+      name: coverage_end
+      label: Coverage End Time
+      hint: Select the time you would like coverage to end.
       type: time
       options: []
       required: false
     - id: 7
-      name: photographer_details
-      label: Photographer Details
-      hint: null
+      name: venue_name
+      label: Venue Name
+      hint: Enter the name of the ceremony or reception venue.
       type: text
       options: []
       required: false
     - id: 8
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: venue_address
+      label: Venue Address
+      hint: Enter the venue's full address, including the city, so we can plan travel.
       type: text
       options: []
       required: false
     - id: 9
-      name: email
-      label: E-mail
-      hint: null
-      type: email
-      options: []
+      name: event_type
+      label: Event Type
+      hint: Select what part of the wedding we will be covering.
+      type: select_one
+      options:
+      - Ceremony only
+      - Reception only
+      - Ceremony and reception
+      - Other
       required: false
     - id: 10
       name: wedding_party_size
       label: Wedding Party Size
-      hint: null
+      hint: Enter the number of people in the wedding party, such as bridesmaids and groomsmen.
       type: text
       options: []
       required: false
     - id: 11
-      name: wedding_services
-      label: Wedding Services
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: guest_count
+      label: Estimated Guest Count
+      hint: Enter the estimated number of guests so we can plan the coverage.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: wedding_location
-      label: Wedding Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: services_desired
+      label: Photography Services Desired
+      hint: Select all the photography services you are interested in, or choose Other.
+      type: select_multiple
+      options:
+      - Engagement session
+      - Getting-ready coverage
+      - Ceremony coverage
+      - Reception coverage
+      - Group and family portraits
+      - Drone footage
+      - Additional photographer
+      - Online gallery
+      - Prints or album
+      - Other
+      required: true
     - id: 13
-      name: event_type
-      label: Event Type
-      hint: null
-      type: text
-      options: []
+      name: style_preference
+      label: Photography Style
+      hint: Select the style you prefer so we can match you with the right photographer.
+      type: select_one
+      options:
+      - Traditional and posed
+      - Candid and documentary
+      - Fine art
+      - Editorial
+      - Mix of styles
+      - Not sure yet
       required: false
     - id: 14
-      name: event_description
-      label: Event Description
-      hint: null
+      name: key_moments
+      label: Key Moments to Capture
+      hint: List any must-have moments or specific people you definitely want photographed.
       type: text
       options: []
       required: false
     - id: 15
-      name: special_requests
-      label: Special Requests
-      hint: null
+      name: vendor_restrictions
+      label: Venue or Vendor Restrictions
+      hint: Note any rules you know of, such as no flash photography or restricted areas at the venue.
       type: text
       options: []
       required: false
     - id: 16
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: special_requests
+      label: Special Requests
+      hint: Describe any specific shots, poses, or requests you have in mind.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: payment_status
-      label: Payment Status
-      hint: null
+      name: budget
+      label: Photography Budget
+      hint: Select the approximate budget you have in mind for photography. This helps us suggest the right package.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Under 1500
+      - 1500 to 3000
+      - 3000 to 5000
+      - 5000 or more
+      - Prefer not to say
       required: false
     - id: 18
-      name: payment_terms
-      label: Payment Terms
-      hint: null
+      name: how_you_heard
+      label: How Did You Hear About Us
+      hint: Tell us how you found us, for example Google, Instagram, or a friend's recommendation.
       type: text
       options: []
       required: false
     - id: 19
-      name: vendor_terms
-      label: Vendor Terms
-      hint: null
-      type: text
-      options: []
+      name: deposit_paid
+      label: Deposit Paid
+      hint: Select whether the booking deposit has been paid, if you have already agreed to one.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not yet agreed
       required: false
     - id: 20
-      name: vendor_contact
-      label: Vendor Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: vendor_address
-      label: Vendor Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: wedding_venue
-      label: Wedding Venue
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: wedding_services_offered
-      label: Wedding Services Offered
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: wedding_services_accepted
-      label: Wedding Services Accepted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
       name: notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Add any other details about your wedding or photography needs.
       type: text
       options: []
       required: false

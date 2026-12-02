@@ -1,69 +1,45 @@
-# rooftop_farming_survey - Help Guide
+# Rooftop Farming Experience Survey - Help Guide
+
 ## Purpose
-This form aims to gather insights from rooftop farming practitioners on their experiences, methods, and perspectives on the future of rooftop farming. Your input will help us better understand the challenges and opportunities in this emerging field and inform decision-making for urban planning and research.
+This survey collects first-hand experience from people who grow on rooftops: how they started, the methods and equipment they use, the challenges they hit, and what they think research and city planning should do next. It is aimed at active rooftop growers - hobbyists, market gardeners, and community projects alike - and takes about ten minutes. Responses are combined into an aggregate picture of the practice, which is shared with urban agriculture programs and researchers studying rooftop growing.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Read each question carefully and answer accordingly.
-2. Provide detailed answers to all required fields.
-3. Use the options provided for select fields to help you make your selection.
+1. Answer the open questions about your background, methods, challenges, benefits, and your views on community, research, and planning.
+2. Describe your setup: number of rooftop sites, their general location, farm type, total square footage, years farming, and equipment used.
+3. Answer the optional demographic and insurance questions - skip any you would rather not answer.
+4. If you are open to follow-up, pick a contact method and add your details in Contact Details; otherwise choose "No contact please".
 
 ## Field-by-Field Explanation
 
-* **What is your experience with rooftop farming? (grower_experience)**: This question helps us understand your background and expertise in rooftop farming.
-	+ Please provide a brief description of your experience with rooftop farming.
-* **What methods do you use for rooftop farming? (grower_methods)**: This question seeks to know your approach and techniques used in rooftop farming.
-	+ Please describe the methods you use for rooftop farming, including any specific practices or tools you employ.
-* **What are some of the biggest challenges you face with rooftop farming? (grower_challenges)**: This question helps us understand the obstacles you encounter in rooftop farming.
-	+ Provide a list of the biggest challenges you face with rooftop farming.
-* **What benefits do you see with rooftop farming? (benefits)**: This question helps us understand your perspective on the value of rooftop farming.
-	+ Describe the benefits you see in rooftop farming, including any positive outcomes or advantages.
-* **How do you see the community playing a role with rooftop farming? (community_programs)**: This question seeks to know your thoughts on community engagement and participation in rooftop farming.
-	+ Explain how you envision the community contributing to or benefiting from rooftop farming.
-* **How do you see research playing a role with rooftop farming? (research)**: This question helps us understand your views on the role of research in rooftop farming.
-	+ Describe the role you see research playing in rooftop farming, including any specific areas of focus.
-* **How will you use rooftop farming insights for urban planning? (urban_planning)**: This question seeks to know how you apply rooftop farming insights in urban planning.
-	+ Explain how you use or plan to use rooftop farming insights to inform urban planning decisions.
-* **Additional information (additional_information)**: This question allows you to provide any additional comments or information you think are relevant.
-	+ Provide any additional information you feel is pertinent to your experience with rooftop farming.
-* **How large is your rooftop farm? (rooftop_farm_size)**: This question seeks to know the size of your rooftop farm.
-	+ Enter the size of your rooftop farm in square feet.
-* **Where are your rooftop farms located? (rooftop_farm_locations)**: This question helps us understand the location of your rooftop farms.
-	+ Select the location(s) of your rooftop farms from the provided options.
-* **What type of rooftop farm do you have? (rooftop_farm_types)**: This question seeks to know the type of your rooftop farm.
-	+ Select the type of your rooftop farm from the provided options.
-* **What is your age? (grower_age)**: This question helps us understand your age in relation to your experience with rooftop farming.
-	+ Enter your age.
-* **How many years have you been doing rooftop farming? (years_in_rooftop_farming)**: This question seeks to know your experience in rooftop farming.
-	+ Enter the number of years you have been doing rooftop farming.
-* **What is your employment status? (grower_employment)**: This question helps us understand your employment situation related to rooftop farming.
-	+ Select your current employment status from the provided options.
-* **How many square feet of farm do you farm? (farm_size)**: This question seeks to know the size of your rooftop farm.
-	+ Enter the size of your rooftop farm in square feet.
-* **What is your highest level of education completed? (grower_education)**: This question helps us understand your educational background.
-	+ Select the level of education you have completed from the provided options.
-* **What language(s) do you speak? (grower_language)**: This question seeks to know your language proficiency.
-	+ Select the language(s) you speak from the provided options.
-* **How do you prefer to be contacted? (grower_contact_method)**: This question helps us understand your preferred communication method.
-	+ Select the method(s) you prefer to be contacted from the provided options.
-* **Do you have farm insurance? (rooftop_farm_insurance)**: This question seeks to know your insurance status.
-	+ Select whether or not you have farm insurance.
-* **What equipment do you use for rooftop farming? (rooftop_farm_equipment)**: This question helps us understand your equipment usage in rooftop farming.
-	+ Select the equipment you use from the provided options.
-* **Do you have any farm certifications? (rooftop_farming_certifications)**: This question seeks to know your certification status.
-	+ Select any farm certifications you have from the provided options.
-* **Which farm insurance provider do you use? (farm_insurance_provider)**: This question helps us understand your insurance provider.
-	+ Select the insurance provider you use from the provided options.
-* **What farm insurance coverage do you have? (farm_insurance_coverage)**: This question seeks to know your insurance coverage.
-	+ Select the insurance coverage you have from the provided options.
-* **Additional comments (additional_comments)**: This question allows you to provide any additional comments or information.
-	+ Provide any additional comments or information you feel are relevant to your experience with rooftop farming.
+* **About This Survey** (`introduction`, note): A short introduction to the survey's scope and length.
+* **What is your experience with rooftop farming?** (`grower_experience`, text, required): How you got started and what you grow today. A few sentences is plenty.
+* **What methods do you use for rooftop farming?** (`grower_methods`, text, required): Your main techniques - raised beds, containers, hydroponics, trellising, and so on.
+* **What are the biggest challenges you face with rooftop farming?** (`grower_challenges`, text, required): The obstacles that matter most to you, such as structural load limits, water access, wind exposure, permits, or cost.
+* **What benefits have you seen from rooftop farming?** (`benefits`, text, required): Outcomes you have actually experienced - harvest volume, building cooling, community interest, savings.
+* **How does or could your community play a role in your rooftop farm?** (`community_programs`, text, required): Volunteers, shared harvests, school visits, neighborhood support, or funding programs.
+* **What role could research play in rooftop farming?** (`research`, text, required): Topics you wish researchers would study, such as yields, growing substrates, or water use.
+* **How could rooftop farming insights inform urban planning?** (`urban_planning`, text, required): Zoning, incentives, building codes, or green-space policy you think should change based on your experience.
+* **Anything else about your rooftop farming experience?** (`additional_information`, text, optional): Details that did not fit the earlier questions.
+* **How many separate rooftop sites do you grow on?** (`rooftop_farm_size`, number, required): Count each building or roof as one site. Enter 1 if you grow on a single roof.
+* **Where are your rooftop farms located?** (`rooftop_farm_locations`, text, required): City, neighborhood, or area at a general level only - no street addresses.
+* **What type of rooftop farm do you have?** (`rooftop_farm_types`, select_one, required): The system covering most of your growing area: hydroponic, aquaponic, aeroponic, soil-based beds or containers, or mixed/other.
+* **What is your age?** (`grower_age`, number, optional): In years. Skip it if you prefer.
+* **How many years have you been rooftop farming?** (`years_in_rooftop_farming`, number, required): Whole years, rounded to the nearest year.
+* **What is your employment status?** (`grower_employment`, select_one, optional): Your situation outside the farm, including a prefer-not-to-say option.
+* **Roughly how many square feet is your total growing area?** (`farm_size`, number, required): Across all your rooftop sites combined - an estimate is fine.
+* **What is your highest level of education completed?** (`grower_education`, select_one, optional): Optional demographic question with a prefer-not-to-say option.
+* **What languages do you speak?** (`grower_language`, select_multiple, optional): Select all that apply; helps us offer the survey in more languages.
+* **How would you prefer to be contacted about this survey?** (`grower_contact_method`, select_multiple, optional): Email, phone, mail - or "No contact please" to keep your answers anonymous.
+* **Do you have farm insurance?** (`rooftop_farm_insurance`, select_one, optional): Any policy covering your rooftop farming activity, including Not sure.
+* **What equipment do you use for rooftop farming?** (`rooftop_farm_equipment`, select_multiple, optional): Irrigation, pumps and piping, greenhouse or hoophouse, raised beds or containers, hand tools, shade cloth, or other.
+* **Do you hold any farm certifications?** (`rooftop_farming_certifications`, select_multiple, optional): USDA Organic, Certified Naturally Grown, state or local certification, food safety (GAP), or None yet.
+* **What kind of provider covers your farm insurance?** (`farm_insurance_provider`, select_multiple, optional): Where your coverage comes from - national, regional, specialty farm insurer, a homeowners/business policy rider, or Not sure.
+* **What does your farm insurance cover?** (`farm_insurance_coverage`, select_multiple, optional): Liability, crop, property, equipment, or Not sure.
+* **Is there anything else you would like to tell us?** (`additional_comments`, text, optional): Open comment space for anything the survey missed.
+* **Contact Details** (`grower_contact_info`, text, optional): Only needed if you chose email, phone, or mail above - share the address or number we should use.
 
-## Tips
-
-* Please answer each question to the best of your ability.
-* Use specific examples or anecdotes to support your answers where possible.
-* If you have any difficulties or concerns while completing this form, please contact us.
-* This form is designed to be completed within a reasonable timeframe, so please be concise in your answers.
-* You can submit this form at your own pace and comfort.
+## Before Publishing
+- Insurance and certification answers are self-reported and unverified. Do not publish them as evidence that any specific grower holds specific coverage or credentials.
+- Report results in aggregate. Individual responses - especially those with contact details - should stay confidential to the survey team.
+- Participation is voluntary and every demographic question is skippable; say so in your invitation text so respondents know they can skip.
+- This survey documents experiences; it does not verify that any roof is structurally suitable for farming or that any setup meets local permit requirements. Do not present responses as safety or compliance guidance.

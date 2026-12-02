@@ -1,156 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: honorary_degree_recipient_voting_form
+    title: Honorary Degree Candidate Ballot Form
     pages:
     - id: 1
-      name: committee_member_1
-      label: Committee member 1 goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: committee_member_name
+      label: Your Name
+      hint: Full name of the committee member casting this ballot.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: committee_member_1_name
-      label: committee_member_1_name
-      hint: null
+      name: committee_member_title
+      label: Your Title or Department
+      hint: Your role at the institution, for the record.
       type: text
       options: []
       required: false
     - id: 3
-      name: committee_member_2
-      label: Committee member 2 goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: committee_member_2_name
-      label: committee_member_2_name
-      hint: null
+      name: candidate_name
+      label: Candidate Full Name
+      hint: The person being considered for the honorary degree.
       type: text
       options: []
+      required: true
+    - id: 4
+      name: candidate_field
+      label: Candidate's Field of Distinction
+      hint: Which area best describes the candidate's recognized work?
+      type: select_one
+      options:
+      - Alumni achievement
+      - Business or industry
+      - Public service or government
+      - Arts and humanities
+      - Sciences and medicine
+      - Education and scholarship
+      - Humanitarian or community service
+      - Other
       required: false
     - id: 5
-      name: committee_member_3
-      label: Committee member 3 goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: citation_summary
+      label: Achievement Summary
+      hint: In one or two sentences, state the accomplishment this nomination rests on.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: committee_member_3_name
-      label: committee_member_3_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: meets_eminence_standard
+      label: Meets Eminence Standard?
+      hint: Has the candidate achieved outstanding, widely recognized distinction in their field?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Unsure
+      required: true
     - id: 7
-      name: committee_member_4
-      label: Committee member 4 goals
-      hint: null
-      type: select_multiple
+      name: aligns_with_mission
+      label: Aligns With Institutional Values?
+      hint: Does honoring this candidate reflect the mission and values of the institution?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Unsure
+      required: true
     - id: 8
-      name: committee_member_4_name
-      label: committee_member_4_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: can_attend_commencement
+      label: Able to Attend Commencement?
+      hint: Based on the nomination materials, is the candidate expected to be available to accept the degree in person?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Unknown
+      required: true
     - id: 9
-      name: committee_member_5
-      label: Committee member 5 goals
-      hint: null
-      type: select_multiple
+      name: conflict_disclosure
+      label: Conflict of Interest to Disclose?
+      hint: Do you have a personal, financial, or family relationship with this candidate that should be disclosed before you vote?
+      type: select_one
       options:
-      - 'Yes'
       - 'No'
-      required: false
+      - 'Yes (explain in Rationale)'
+      required: true
     - id: 10
-      name: committee_member_5_name
-      label: committee_member_5_name
-      hint: null
+      name: recommendation
+      label: Your Recommendation
+      hint: How do you recommend the committee act on this nomination?
+      type: select_one
+      options:
+      - Strongly support
+      - Support
+      - Oppose
+      - Strongly oppose
+      required: true
+    - id: 11
+      name: rationale
+      label: Rationale and Disclosures
+      hint: Brief reasoning for your recommendation, plus details of any conflict you disclosed above.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: committee_member_6
-      label: Committee member 6 goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 12
-      name: committee_member_6_name
-      label: committee_member_6_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: committee_member_7
-      label: Committee member 7 goals
-      hint: null
-      type: select_multiple
+      name: confidentiality_acknowledgment
+      label: Confidentiality Understood?
+      hint: Select Yes to acknowledge that individual ballots stay confidential and results are reported only in aggregate to the chair.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 14
-      name: committee_member_7_name
-      label: committee_member_7_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: committee_member_8
-      label: Committee member 8 goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: committee_member_8_name
-      label: committee_member_8_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: notes
-      label: notes
-      hint: Additional Notes
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: committee_member_9
-      label: Committee member 9 goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: committee_member_9_name
-      label: committee_member_9_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

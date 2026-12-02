@@ -1,40 +1,37 @@
-# insurance_pre_assessment_tool - Help Guide
+# Insurance Pre-Assessment Intake Form - Help Guide
+
 ## Purpose
-The insurance_pre_assessment_tool is a form designed to collect information related to insurance claims in a systematic and organized manner.
+
+This intake form collects initial information from someone seeking a preliminary review of their insurance needs or an existing policy. It is used by agents and support staff to understand the requester's contact details, coverage type, current provider, and recent claim history before scheduling a full consultation. The form is a triage step that helps route the inquiry to the right specialist.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have all the necessary information and permissions to access the form.
-2. Review the form sections and fields to understand what information is being collected.
-3. Fill in the required information for each field, making sure to enter accurate and relevant details.
-4. Use the "Submit" button to save your completed form.
+1. Enter your name, email, and phone number so the reviewer can follow up.
+2. Select the insurance type and describe your current provider and any recent claims.
+3. Briefly describe what you would like the pre-assessment to cover and your preferred contact method.
+4. Confirm consent to be contacted and submit.
 
 ## Field-by-Field Explanation
 
-- **Contact Information** (`<name: contact_information>`, `text`, required/optional): Enter your contact information, including any relevant details about yourself or your organization.
-- **Insurance Type** (`<name: insurance_type>`, `select_one`, required/optional): Choose the type of insurance related to the claim, such as Home, Automotive, or Business.
-- **Insurance Information** (`<name: insurance_info>`, `note`, required/optional): Enter any additional insurance-related information that is not covered by other fields.
-- **Insurance Info Date** (`<name: insurance_info_date>`, `date`, required/optional): Enter the date related to the insurance claim.
-- **Insurance Info Time** (`<name: insurance_info_time>`, `time`, required/optional): Enter the time related to the insurance claim.
-- **Claim Number** (`<name: claim_number>`, `number`, required/optional): Enter the claim number, if applicable.
-- **Policy Number** (`<name: policy_number>`, `text`, required/optional): Enter the policy number, if applicable.
-- **Claim Date** (`<name: claim_date>`, `date`, required/optional): Enter the date of the claim.
-- **Claim Time** (`<name: claim_time>`, `time`, required/optional): Enter the time of the claim.
-- **Claim Status** (`<name: claim_status>`, `select_one`, required/optional): Choose the current status of the claim, such as Open or Closed.
-- **Claimant Information** (`<name: claimant_info>`, `text`, required/optional): Enter any additional information about the claimant.
-- **Claimant Info Date** (`<name: claimant_info_date>`, `date`, required/optional): Enter the date related to the claimant.
-- **Claimant Info Time** (`<name: claimant_info_time>`, `time`, required/optional): Enter the time related to the claimant.
-- **Claimant Info Location** (`<name: claimant_info_location>`, `text`, required/optional): Enter the location related to the claimant.
-- **Claimant Info Phone** (`<name: claimant_info_phone>`, `text`, required/optional): Enter the phone number of the claimant.
-- **Claimant Info Email** (`<name: claimant_info_email>`, `email`, required/optional): Enter the email of the claimant.
-- **Claimant Info Address** (`<name: claimant_info_address>`, `text`, required/optional): Enter the address of the claimant.
-- **Claimant Info City** (`<name: claimant_info_city>`, `text`, required/optional): Enter the city related to the claimant.
-- **Claimant Info State** (`<name: claimant_info_state>`, `text`, required/optional): Enter the state related to the claimant.
-- **Claimant Info Zip** (`<name: claimant_info_zip>`, `number`, required/optional): Enter the zip code related to the claimant.
-- **Claimant Info Country** (`<name: claimant_info_country>`, `text`, required/optional): Enter the country related to the claimant.
-- **Claimant Info Insurance Provider** (`<name: claimant_info_insurance_provider>`, `text`, required/optional): Enter the insurance provider related to the claimant.
-- **Insurance Provider** (`<name: insurance_provider>`, `text`, required/optional): Enter the insurance provider.
-- **Submit** (`<name: submit>`, `text`, required/optional): Click the "Submit" button to save your completed form.
+* **Your Full Name** (`contact_name`, text, required): Person completing the intake.
+* **Email Address** (`contact_email`, email, required): Best address for follow-up.
+* **Phone Number** (`contact_phone`, text, optional): Number where you can be reached.
+* **Type of Insurance** (`insurance_type`, select_one, required): Coverage category — Auto, Home, Health, Life, Business, or Other.
+* **Current Insurance Provider** (`insurance_provider`, text, optional): Current insurer or "None."
+* **Policy Number** (`policy_number`, text, optional): Existing policy number, if any. Only share this if you are comfortable; it is not required for an initial review.
+* **Have You Filed a Claim in the Past 3 Years?** (`claim_history`, select_one, optional): Yes or No.
+* **Date of Most Recent Claim** (`claim_date`, date, optional): When the most recent claim occurred.
+* **Claim Status** (`claim_status`, select_one, optional): Open, Closed — Paid, Closed — Denied, or Not Applicable.
+* **What Would You Like This Pre-Assessment to Cover?** (`coverage_needs`, note, optional): Goals for the review, such as coverage gaps or renewal comparison.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, optional): Email, Phone, or Either.
+* **I consent to be contacted about this pre-assessment request.** (`consent_to_contact`, select_one, required): Permission to follow up — select Yes.
 
-This help guide is designed to assist users in completing the insurance_pre_assessment_tool form accurately and efficiently. It covers each field in the form, providing a clear and concise explanation of what information to enter.
+## Tips
+
+* You do not need to provide a policy number to get an initial assessment — leave it blank if you prefer to share it later in a private consultation.
+* Be brief in the coverage needs field; a sentence or two is enough for routing.
+* If you filed multiple claims, note the most recent date here and mention the rest when the reviewer contacts you.
+
+## Before Publishing
+
+This is a preliminary intake — it does not provide insurance advice, a quote, a coverage determination, or an eligibility decision, and submitting it does not create an insurance contract. Do not ask for or store full payment details, Social Security numbers, or other sensitive identifiers in this form. Store policy numbers and contact details securely, limit access to staff who need them for follow-up, and handle submissions under applicable insurance privacy rules and your organization's retention policy. Include clear next steps after submission so requesters know when and how they will be contacted.

@@ -1,28 +1,30 @@
-# crop_insurance_quotation_form - Help Guide
+# Crop Insurance Quotation Request Form - Help Guide
+
 ## Purpose
-This form is used to generate a quote for crop insurance policies.
+
+This form collects the information an insurer or broker needs to prepare a crop insurance quotation for your farm. It is used by farmers, farm managers, and agricultural businesses who want an estimate of coverage options and premiums. The data gathered — farm location, crop type, acreage, production history, and coverage preferences — lets the provider tailor a quote without committing either party to a policy.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the name of your farm in the **Farm Name** field.
-2. Select the type of crop you are insuring from the **crop_type** dropdown menu.
-3. Select the type(s) of coverage you are interested in from the **coverage_type** dropdown menu.
-4. Enter the yield (or production amount) of the crop in the **Yield** field.
-5. Enter the price per unit of the crop in the **Price per Unit** field.
-6. If you have a specific region or location for your farm, enter it in the **Region** field.
-7. If you have any special instructions or contact information, enter it in the **Contact Details** field.
+
+Gather your recent production records, acreage figures, and any prior crop insurance documents before you start. Enter the farm and contact details, describe the crop and acreage you want to insure, select your preferred coverage type and level, and add any extra context about your operation. Review all entries for accuracy before submitting, since yield history and location directly affect the quoted price.
 
 ## Field-by-Field Explanation
-* **Farm Name** (Text, Required): Enter the name of your farm.
-* **crop_type** (Select One, Required): Choose the type of crop you are insuring (e.g. Corn, Soybean, etc.).
-* **coverage_type** (Select Multiple, Required): Choose the type of coverage you are interested in (e.g. Crop Insurance, etc.).
-* **Yield** (Number, Required): Enter the yield (or production amount) of the crop.
-* **Price per Unit** (Number, Required): Enter the price per unit of the crop.
-* **Region** (Text, Optional): Enter the specific region or location of your farm (optional).
-* **Farm Location** (Text, Optional): Enter the location of your farm (optional).
-* **Contact Details** (Text, Optional): Enter any special instructions or contact information.
 
-## Tips
-* Make sure to enter accurate and relevant information to get an accurate quote.
-* If you are unsure about any field, you can contact our customer support for assistance.
-* If you have any special circumstances or requirements for your crop insurance quote, please contact our support team for further assistance.
+* **Farm or Business Name** (text, required): Legal name of the farm or entity that would hold the policy.
+* **Applicant Full Name** (text, required): Your full legal name as the point of contact for this request.
+* **Contact Email** (email, required): Where the quotation and any clarifying questions will be sent.
+* **Contact Phone** (text, optional): Best number for follow-up calls about the quote.
+* **Farm Location** (text, required): County and state of the insured acreage — rating and eligibility vary by location.
+* **Primary Crop to Insure** (select_one, required): The crop you want quoted. Choose the closest match or "Other" and clarify in Additional Information.
+* **Total Acres to Insure** (number, required): Approximate acres to be covered under the quoted policy.
+* **Coverage Type Requested** (select_one, required): The insurance plan of interest. Select "Not Sure — Please Advise" if you want the provider's recommendation.
+* **Desired Coverage Level** (select_one, optional): Percentage of expected yield or revenue to insure. Higher levels cost more but cover more loss.
+* **Average Yield per Acre** (number, optional): Your average production history per acre, if available. Helps set the guarantee.
+* **Expected Price per Unit** (number, optional): Your expected market price per unit — used to estimate revenue guarantees.
+* **Crop Year** (number, required): The growing season you want to cover.
+* **Previous Crop Insurance Claims** (select_one, optional): Whether you have filed claims recently, which can affect underwriting.
+* **Additional Information** (text, optional): Anything else the underwriter should know, such as irrigation, organic practices, or double-cropping.
+
+## Before Publishing
+
+This form collects information for a quotation only — it does not bind coverage, guarantee a premium, or create an insurance contract. Actual eligibility, pricing, and terms depend on federal crop insurance rules, the insurer's underwriting, and the information you verify at application time. Do not present quoted figures as final prices or coverage commitments. Ensure the form is used over a secure connection, limit access to submitted data to authorized quoting staff, and replace placeholder crop or coverage lists with the products your agency actually offers. Applicants should confirm all details with a licensed agent before relying on any estimate.

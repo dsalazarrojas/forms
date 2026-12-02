@@ -16,12 +16,12 @@
 inputSchema:
   type: object
   properties:
-    title: 2020 Mtfa Bursary Application
+    title: MTFA Bursary Application
     pages:
     - id: 1
       name: section_header_personal
       label: '--- Personal Information ---'
-      hint: null
+      hint: This section collects the personal details needed to verify your identity.
       type: note
       options: []
       required: false
@@ -49,14 +49,14 @@ inputSchema:
     - id: 5
       name: date_of_birth
       label: Date of birth
-      hint: null
+      hint: Your date of birth as it appears on official documents.
       type: date
       options: []
       required: true
     - id: 6
       name: gender
       label: Gender
-      hint: null
+      hint: Select how you identify, or choose Prefer not to say.
       type: select_one
       options:
       - Male
@@ -74,14 +74,14 @@ inputSchema:
     - id: 8
       name: nationality
       label: Nationality
-      hint: null
+      hint: Your country or countries of citizenship.
       type: text
       options: []
       required: true
     - id: 9
       name: section_header_education
       label: '--- Educational Background ---'
-      hint: null
+      hint: This section collects your current academic details.
       type: note
       options: []
       required: false
@@ -102,7 +102,7 @@ inputSchema:
     - id: 12
       name: year_of_study
       label: Year of study
-      hint: null
+      hint: Your current year in the program.
       type: select_one
       options:
       - Freshman
@@ -122,28 +122,28 @@ inputSchema:
     - id: 14
       name: expected_graduation_date
       label: Expected graduation date
-      hint: null
+      hint: The month and year you expect to complete your program.
       type: date
       options: []
       required: true
     - id: 15
       name: section_header_application
       label: '--- Application Details ---'
-      hint: null
+      hint: This section covers the application itself, your finances, and supporting material.
       type: note
       options: []
       required: false
     - id: 16
       name: application_date
       label: Application date
-      hint: null
+      hint: The date you are submitting this application.
       type: date
       options: []
       required: true
     - id: 17
       name: application_type
       label: Type of application
-      hint: null
+      hint: Select whether this is a new application, a renewal, a transfer, or an amendment.
       type: select_one
       options:
       - New application
@@ -182,7 +182,7 @@ inputSchema:
     - id: 22
       name: employment_status
       label: Current employment status
-      hint: null
+      hint: Your current employment situation.
       type: select_one
       options:
       - Full-time employed

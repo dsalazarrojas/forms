@@ -1,69 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: procurement_planning_checklist_form
+    title: Procurement Planning Checklist
     pages:
     - id: 1
-      name: procurement_planning_checklist_form_page_1
-      label: procurement_planning_checklist
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: procurement_planning_checklist_form_page_2
-      label: procurement_process_steps
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: procurement_planning_checklist_form_page_3
-      label: procurement_process
-      hint: null
+      name: project_title
+      label: Project or Purchase Title
+      hint: Enter a short title for what you are procuring (e.g., Office Laptops Q2).
       type: text
       options: []
-      required: false
-    - id: 4
-      name: procurement_planning_checklist_form_page_4
-      label: purchasing_goods_services
-      hint: null
-      type: number
+      required: true
+    - id: 2
+      name: requester_name
+      label: Requester Name
+      hint: Enter the full name of the person submitting this checklist.
+      type: text
       options: []
-      required: false
-    - id: 5
-      name: procurement_planning_checklist_form_page_5
-      label: vendor_qualifications
-      hint: null
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Enter the department or cost center requesting the purchase.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: procurement_category
+      label: Procurement Category
+      hint: Select the category that best describes this purchase.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Supplies
+      - Services
+      - Equipment
+      - Construction
+      - Information Technology
+      - Other
+      required: true
+    - id: 5
+      name: estimated_budget
+      label: Estimated Budget
+      hint: Enter the estimated total cost in your local currency, numbers only.
+      type: number
+      options: []
+      required: true
     - id: 6
-      name: procurement_planning_checklist_form_page_6
-      label: purchasing_agreement
-      hint: null
+      name: required_delivery_date
+      label: Required Delivery Date
+      hint: Select the date by which the goods or services are needed.
       type: date
       options: []
       required: false
     - id: 7
-      name: procurement_planning_checklist_form_page_7
-      label: contract_review
-      hint: Review contract terms and conditions
-      type: text
-      options: []
-      required: false
+      name: sourcing_method
+      label: Vendor Sourcing Method
+      hint: Choose how vendors will be sourced for this procurement.
+      type: select_one
+      options:
+      - Existing Contract or Catalog
+      - Competitive Bid or Quote
+      - Sole Source Justification
+      - Request for Proposal
+      required: true
     - id: 8
-      name: procurement_planning_checklist_form_page_8
-      label: vendor_evaluation
-      hint: null
-      type: select_multiple
+      name: vendor_qualifications_met
+      label: Vendor Qualifications Verified
+      hint: Have the required vendor qualifications and certifications been verified?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Pending Review
+      required: true
+    - id: 9
+      name: contract_review_status
+      label: Contract Review Status
+      hint: Select the current status of the contract terms review.
+      type: select_one
+      options:
+      - Not Started
+      - In Review
+      - Approved
+      - Changes Requested
+      required: true
+    - id: 10
+      name: vendor_evaluation_complete
+      label: Vendor Evaluation Complete
+      hint: Has the vendor evaluation and scoring been completed?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partially Complete
+      required: true
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any notes on approvals, risks, or next steps (optional).
+      type: text
+      options: []
       required: false

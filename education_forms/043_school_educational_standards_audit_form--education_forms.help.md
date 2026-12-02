@@ -1,48 +1,40 @@
 # School Educational Standards Audit Form - Help Guide
+
 ## Purpose
-The School Educational Standards Audit Form is used to assess the quality and effectiveness of educational standards in schools.
+
+This form records a school audit against educational standards covering the curriculum, teaching quality, facilities, and student services. School administrators, district staff, or external auditors complete it during a site review to capture ratings and supporting notes for each area. The responses provide a consistent record of how well the school meets the standards being checked and what should be improved.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Review each section carefully to ensure that you have the necessary information.
-2.  For each section, answer the questions truthfully and accurately.
-3.  Be specific and provide detailed explanations for each answer.
-4.  Review your answers carefully to ensure that they reflect the actual status of the school's educational standards.
+1. Start with the **School Name**, optional **School ID or Code**, and **School Location**.
+2. Enter the **Audit Date** and your name as the **Auditor Name**.
+3. Note the **Curriculum Name** if a specific program is being reviewed.
+4. Give each of the four areas a rating: **Curriculum**, **Teaching**, **Facilities**, and **Student Services**.
+5. Add supporting notes for teaching, facilities, and student services with specific examples.
+6. Finish with an **Overall Findings** summary and any **Recommendations** for improvement.
 
 ## Field-by-Field Explanation
 
-*   **School ID** (`school_id`, Number, Required: No): Enter the unique ID of the school.
-*   **Curriculum Name** (`curriculum_name`, Text, Required: No): Enter the name of the curriculum.
-*   **Results** (`audit_results`, Text, Required: No): Enter a brief summary of the curriculum audit results.
-*   **Teaching Evaluation** (`teaching_evaluation`, Select One, Required: No): Evaluate the effectiveness of teaching methods and approaches used in the school.
-*   **Facilities Evaluation** (`facilities_evaluation`, Select One, Required: No): Evaluate the condition and status of the school's facilities.
-*   **Student Services Evaluation** (`student_services_evaluation`, Select One, Required: No): Evaluate the services provided to students.
-*   **Curriculum Audited** (`curriculum_audited`, Select Multiple, Required: No): List the curricula that have been audited.
-*   **Facilities Audited** (`facilities_audited`, Select Multiple, Required: No): List the facilities that have been audited.
-*   **Student Services Audited** (`student_services_audited`, Select Multiple, Required: No): List the student services that have been audited.
-*   **Curriculum Evaluation** (`curriculum_evaluation`, Select One, Required: No): Evaluate the effectiveness of the curriculum.
-*   **Facilities Evaluation** (`facilities_evaluation`, Select One, Required: No): Evaluate the condition and status of the facilities.
-*   **Student Services Evaluation** (`student_services_evaluation`, Select One, Required: No): Evaluate the services provided to students.
-*   **Teaching Methodology** (`teaching_methodology`, Text, Required: No): Describe the teaching methodology used in the school.
-*   **Teaching Materials** (`teaching_materials`, Text, Required: No): Describe the teaching materials used in the school.
-*   **Teaching Approach** (`teaching_approach`, Text, Required: No): Describe the teaching approach used in the school.
-*   **Facilities Condition** (`facilities_condition`, Text, Required: No): Describe the condition of the school's facilities.
-*   **Student Services Condition** (`student_services_condition`, Text, Required: No): Describe the condition of the student services provided by the school.
-*   **School Location** (`school_location`, Text, Required: No): Enter the school's location.
-*   **District Audited** (`district_audited`, Select Multiple, Required: No): List the districts that have been audited.
-*   **School District Audited** (`school_district_audited`, Select Multiple, Required: No): List the districts that have been audited.
-*   **School Region Audited** (`school_region_audited`, Select Multiple, Required: No): List the regions that have been audited.
-*   **Facilities Status** (`facilities_status`, Select One, Required: No): Evaluate the status of the facilities (Active or Inactive).
-*   **Facilities Status Notes** (`facilities_status_notes`, Text, Required: No): Enter any additional notes about the facilities status.
-*   **Facilities Status Notes 2** (`facilities_status_notes_2`, Text, Required: No): Enter any additional notes about the facilities status.
-*   **Facilities Status Notes 3** (`facilities_status_notes_3`, Text, Required: No): Enter any additional notes about the facilities status.
-</thinking>
+- **School Name** (`school_name`, text, required): The full name of the school being audited.
+- **School ID or Code** (`school_id`, number, optional): The school's internal identifier, if assigned.
+- **School Location** (`school_location`, text, optional): The city and state or region of the school.
+- **Audit Date** (`audit_date`, date, required): The date the audit was conducted.
+- **Auditor Name** (`auditor_name`, text, required): Who conducted the audit.
+- **Curriculum Name** (`curriculum_name`, text, optional): The curriculum program under review, if applicable.
+- **Curriculum Rating** (`curriculum_rating`, select, required): Whether the curriculum meets, partially meets, or does not meet the standards.
+- **Teaching Rating** (`teaching_rating`, select, required): Rating of teaching methods and delivery.
+- **Facilities Rating** (`facilities_rating`, select, required): Rating of the condition and adequacy of facilities.
+- **Student Services Rating** (`student_services_rating`, select, required): Rating of the support and services available to students.
+- **Teaching Notes** (`teaching_notes`, text, optional): Strengths or concerns observed in teaching.
+- **Facilities Notes** (`facilities_notes`, text, optional): Observations about the facilities.
+- **Student Services Notes** (`student_services_notes`, text, optional): Observations about student support services.
+- **Overall Findings** (`findings_summary`, text, optional): A summary of the key findings.
+- **Recommendations** (`recommendations`, text, optional): Actions recommended to close any gaps.
 
-## Tips
-*   Review the form carefully before starting the audit.
-*   Be specific and accurate when filling out the form.
-*   Ensure that you have all necessary information before completing the form.
-*   If unsure about any question, review the form instructions or seek guidance from a school administrator.
-*   Ensure that the form is completed truthfully and accurately.
-*   Review the form for completeness and consistency before submitting it.
+## Before Publishing
+
+- Decide which standard the ratings are measured against and publish or link that standard so everyone using the form is consistent.
+- This form records an internal assessment only; do not present its results as an official accreditation, certification, or regulatory approval unless that status was actually granted by the relevant authority.
+- Keep individual audit findings confidential and share only agreed summaries, since they may contain observations about specific staff or conditions.
+- Provide a consistent rubric for the rating options so different auditors interpret "Meets Standards" the same way.
+- Confirm who can view and edit responses, and how long audit records are retained.

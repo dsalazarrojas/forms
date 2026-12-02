@@ -1,37 +1,28 @@
-# partnership-agreement-verification-form - Help Guide
+# Partnership Agreement Verification Form - Help Guide
 
 ## Purpose
-This form is designed to verify and document the terms and conditions of a partnership agreement between two or more parties. It helps ensure that all parties involved are aware of their responsibilities, expectations, and obligations.
+This form records an internal verification that a partnership agreement on file matches the signed, executed version and its key terms. It is used by a partnership administrator, compliance reviewer, or legal designee who has access to the underlying documents. The form captures identifying information, term, a summary of material provisions, the verification outcome, and the attestation of the person who performed the review.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. **Review the partnership terms and conditions**: Carefully read the Partner Terms and Conditions section (Page 1) and ensure you understand the agreement's scope, duration, and any other relevant details.
-2. **Enter partnership details**: On Page 2, fill in the Partnership Duration field with the agreed-upon duration of the partnership.
-3. **Identify the involved parties**: On Page 3, select the relevant Option(s) from the Partnership Agreement Verification Form Parties field to indicate which parties are involved in the agreement.
-4. **Set start and end dates**: Enter the Start Date and End Date of the partnership on Page 4.
-5. **Add business address**: On Page 5, enter the business address of the partnership (optional).
-6. **List partner names**: On Page 6, enter the names of all partners involved (optional).
-7. **Verify partner signatures**: On Page 7, select the relevant Option(s) from the Partner Signatures field to indicate which partner(s) have signed the agreement.
-8. **Review the agreement**: On Page 8, use the Agreement Review field to note any changes, revisions, or concerns with the partnership agreement.
-9. **Sign the agreement**: On Page 9, select the relevant Option from the Agreement Signature field to indicate which partner has signed the agreement.
-10. **Date the agreement signature**: On Page 10, enter the date on which the agreement was signed.
-11. **Review and date the agreement**: On Page 11, enter the date on which the agreement was reviewed.
-12. **Upload the agreement file**: On Page 12, select the relevant Option from the Agreement File Upload field to indicate which type of file to upload (optional).
-13. **Upload the agreement**: On Page 13, upload the partnership agreement file.
+1. Enter the partnership name, partner names, business address, and the effective date of the agreement version you are verifying, then indicate whether the term is fixed or indefinite.
+2. Summarize the key terms and select a verification status of verified, discrepancies found, or unable to verify, adding comments where needed.
+3. Record your name, verification date, typed signature, and the file reference for the executed agreement you compared.
 
 ## Field-by-Field Explanation
-- **Partner Terms and Conditions** (`partner_terms_and_conditions`, text, required): Briefly describe the terms and conditions of the partnership, including its scope, duration, and any other relevant details.
-- **Partnership Duration** (`partnership_duration`, number, required): Enter the duration of the partnership in months or years.
-- **Partnership Agreement Verification Form Parties** (`partnership_agreement_verification_form_parties`, select_one, required): Select the party involved in the partnership agreement (e.g., Company A and Company B).
-- **Start Date** (`start_date`, date, required): Enter the date on which the partnership began.
-- **End Date** (`end_date`, date, required): Enter the date on which the partnership will end or has ended.
-- **Business Address** (`business_address`, text, optional): Enter the business address of the partnership (e.g., company headquarters).
-- **Partner Names** (`partner_names`, text, optional): List the names of all partners involved.
-- **Partner Signatures** (`partner_signatures`, select_multiple, optional): Select the partner(s) who have signed the partnership agreement.
-- **Agreement Review** (`agreement_review`, note, required): Briefly note any changes, revisions, or concerns with the partnership agreement.
-- **Agreement Signature** (`agreement_signature`, select_one, optional): Select the partner who has signed the agreement.
-- **Agreement Signature Date** (`agreement_signature_date`, date, required): Enter the date on which the agreement was signed.
-- **Agreement Review Date** (`agreement_review_date`, date, required): Enter the date on which the agreement was reviewed.
-- **Agreement File Upload** (`agreement_file_upload`, select_multiple, optional): Select the type of file to upload for the partnership agreement (e.g., PDF, Docx).
-- **Agreement Upload** (`agreement_upload`, text, optional): Upload a file containing the partnership agreement.
+* **Partnership or Business Name** (`partnership_name`, text, required): Legal name as written in the executed agreement.
+* **Partner Names** (`partner_names`, text, required): All partners or authorized representatives by full legal name.
+* **Business Address** (`business_address`, text, optional): Principal office on record.
+* **Agreement Effective Date** (`agreement_date`, date, required): Date this version of the agreement became effective.
+* **Partnership Duration** (`partnership_duration`, select_one, required): Nature of the term — fixed dates, indefinite, or as defined in the attached document.
+* **Start Date** (`start_date`, date, optional): First day of the fixed term, if applicable.
+* **End Date** (`end_date`, date, optional): Final day of a fixed term, if applicable.
+* **Key Terms Summary** (`key_terms_summary`, text, required): Concise cross-check of purpose, capital, profit share, and governance. Keep it factual and brief.
+* **Verification Status** (`verification_status`, select_one, required): Outcome after comparing the form data to the signed documents.
+* **Verification Comments** (`verification_comments`, text, optional): Details of discrepancies or missing items that prevent verification.
+* **Verifier Name** (`verifier_name`, text, required): Person conducting the review.
+* **Verification Date** (`verification_date`, date, required): When the comparison was completed.
+* **Verifier Signature** (`verifier_signature`, text, required): Typed full legal name attesting to the review performed.
+* **Agreement File Reference** (`agreement_reference`, text, optional): Identifier linking this verification to the filed agreement.
+
+## Before Publishing
+This form creates an internal verification record, not a legally binding instrument on its own — it does not form, amend, or validate a partnership, and it does not substitute for legal review by qualified counsel; state this limitation wherever the form is presented. Require that verifiers compare the submitted details against the fully executed agreement with all signatures, exhibits, and amendments before selecting "Verified," and retain the signed agreement alongside this record per your document-retention policy. Keep partnership addresses, capital terms, and profit-sharing details restricted to authorized reviewers, do not collect broader financial account numbers or tax IDs through this form, and ensure the typed signature step matches your organization's e-signature and approval authority rules.

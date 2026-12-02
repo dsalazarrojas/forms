@@ -1,63 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: personal-trainer-par-q-informed-concent
+    title: Personal Trainer PAR-Q and Informed Consent
     pages:
     - id: 1
-      name: questionnaire
-      label: Questionnaire
-      hint: null
-      type: note
+      name: client_name
+      label: Client Name
+      hint: Your full name.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: consent
-      label: Consent
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: date_of_birth
+      label: Date of Birth
+      hint: Your date of birth.
+      type: date
+      options: []
+      required: true
     - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: Best phone number to reach you for scheduling and updates.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
       label: Email
-      hint: null
+      hint: Email address for scheduling, records, and program communication.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: date
-      label: Date
-      hint: null
+      name: heart_condition
+      label: "Question 1: Heart Condition"
+      hint: Has your doctor ever said that you have a heart condition and that you should only do physical activity recommended by a doctor?
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 6
+      name: chest_pain_activity
+      label: "Question 2: Chest Pain During Activity"
+      hint: Do you feel pain in your chest when you do physical activity?
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 7
+      name: chest_pain_rest
+      label: "Question 3: Chest Pain at Rest"
+      hint: In the past month, have you had chest pain when you were not doing physical activity?
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 8
+      name: balance_dizziness
+      label: "Question 4: Dizziness or Balance"
+      hint: Do you lose your balance because of dizziness, or do you ever lose consciousness?
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 9
+      name: bone_joint_problem
+      label: "Question 5: Bone or Joint Problem"
+      hint: Do you have a bone or joint problem that could be made worse by a change in your physical activity?
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 10
+      name: blood_pressure_medication
+      label: "Question 6: Blood Pressure Medication"
+      hint: Is your doctor currently prescribing drugs for your blood pressure or heart condition?
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 11
+      name: other_reason
+      label: "Question 7: Other Reasons to Avoid Activity"
+      hint: Do you know of any other reason why you should not do physical activity?
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 12
+      name: health_notes
+      label: Health Notes
+      hint: If you answered Yes to any question, describe the details so your trainer can plan your program accordingly.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Name of the person to contact in an emergency during training.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number of your emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: consent_confirmation
+      label: Consent Confirmation
+      hint: I confirm that my answers are accurate and that I consent to participate in the training program as advised by my trainer.
+      type: select_one
+      options:
+      - "Yes, I agree"
+      - "No, I do not agree"
+      required: true
+    - id: 16
+      name: signature
+      label: Electronic Signature
+      hint: Type your full name as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: signature_date
+      label: Signature Date
+      hint: Today's date.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: text_area
-      label: Text Area
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: text
-      label: Text
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

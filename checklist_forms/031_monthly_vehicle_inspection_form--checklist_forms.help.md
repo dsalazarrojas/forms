@@ -1,54 +1,47 @@
-# monthly_vehicle_inspection_form - Help Guide
+# Monthly Vehicle Inspection Checklist — Help Guide
+
 ## Purpose
-The "monthly_vehicle_inspection_form" is designed to capture data for vehicle inspections, ensuring that all required fields are accurately filled out by the vehicle's owner or inspector to maintain a record of the vehicle's status and history.
+This checklist captures a monthly walk-around inspection so wear, leaks, and safety issues are caught between formal service visits instead of after they become breakdowns. Fleet supervisors use it to keep a dated condition record per vehicle, and owner-operators use it the same way for a single car or truck. Each submission records pass-or-fail results by system, any defects spotted, the odometer reading, and whether the vehicle stays in service.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
 
-*   Fill out the vehicle details section, which includes:
-    *   Vehicle Status: Select the vehicle's current status from the provided options (active or inactive).
-    *   Owner Name: Enter the name of the vehicle's owner.
-    *   Make Model Year: Enter the vehicle's make and model year.
-    *   VIN Number: Enter the Vehicle Identification Number (VIN) of the vehicle.
-    *   Vehicle License Number: Enter the vehicle's license plate number.
-*   Fill out the vehicle inspection data section, which includes:
-    *   Vehicle Color: Enter the vehicle's color (optional).
-    *   Vehicle Year: Enter the vehicle's year.
-    *   Vehicle Mileage: Enter the vehicle's current mileage.
-*   Fill out the vehicle condition section, which includes:
-    *   Vehicle Condition: Select the condition of the vehicle from the provided options (excellent, good, fair, or poor).
-*   Fill out the vehicle notes and media sections, which include:
-    *   Vehicle Notes: Enter any notes about the vehicle's condition.
-    *   Vehicle Photo: Attach a photo of the vehicle (optional).
-    *   Vehicle Video: Attach a video of the vehicle (optional).
-    *   Vehicle Audio: Attach an audio file of the vehicle (optional).
-*   Fill out the vehicle status and inspector sections, which include:
-    *   Vehicle Status Date: Enter the date of the vehicle's status.
-    *   Vehicle Status Time: Enter the time of the vehicle's status.
-    *   Vehicle Inspector: Enter the name of the vehicle inspector.
-    *   Vehicle Inspector Name: Enter the vehicle inspector's name (optional).
+1. Enter the date, your name, and the vehicle's identifying details.
+2. Record the current odometer reading.
+3. Walk the vehicle and mark each system pass, fail, or not applicable.
+4. Check lights, tires, brakes, fluids, wipers, horn, battery, belts, and seatbelts.
+5. Confirm the spare tire and jack are present and usable.
+6. Tick any defects you found from the list.
+7. Describe each defect: where it is, how bad it looks, and when it started.
+8. Give the vehicle an overall status for the coming month.
+9. Add follow-up notes for whoever schedules repairs.
 
 ## Field-by-Field Explanation
 
-*   **Vehicle Details**
-    *   <label>Vehicle Status</label> (`vehicle_status`, `select_one`, required/true): Select the vehicle's current status from the provided options (active or inactive).
-    *   <label>Owner Name</label> (`owner_name`, `text`, required/true): Enter the name of the vehicle's owner.
-    *   <label>Make Model Year</label> (`make_model_year`, `text`, required/true): Enter the vehicle's make and model year.
-    *   <label>VIN Number</label> (`vin_number`, `text`, required/true): Enter the Vehicle Identification Number (VIN) of the vehicle.
-    *   <label>Vehicle License Number</label> (`vehicle_license_number`, `text`, required/true): Enter the vehicle's license plate number.
-*   **Vehicle Inspection Data**
-    *   <label>Vehicle Color</label> (`vehicle_color`, `text`, required/false): Enter the vehicle's color (optional).
-    *   <label>Vehicle Year</label> (`vehicle_year`, `number`, required/true): Enter the vehicle's year.
-    *   <label>Vehicle Mileage</label> (`vehicle_mileage`, `number`, required/true): Enter the vehicle's current mileage.
-*   **Vehicle Condition**
-    *   <label>Vehicle Condition</label> (`vehicle_condition`, `select_multiple`, required/false): Select the condition of the vehicle from the provided options (excellent, good, fair, or poor).
-*   **Vehicle Notes and Media**
-    *   <label>Vehicle Notes</label> (`vehicle_notes`, `note`, required/false): Enter any notes about the vehicle's condition.
-    *   <label>Vehicle Photo</label> (`vehicle_photo`, `text`, required/true): Attach a photo of the vehicle (optional).
-    *   <label>Vehicle Video</label> (`vehicle_video`, `text`, required/false): Attach a video of the vehicle (optional).
-    *   <label>Vehicle Audio</label> (`vehicle_audio`, `text`, required/false): Attach an audio file of the vehicle (optional).
-*   **Vehicle Status and Inspector**
-    *   <label>Vehicle Status Date</label> (`vehicle_status_date`, `date`, required/true): Enter the date of the vehicle's status.
-    *   <label>Vehicle Status Time</label> (`vehicle_status_time`, `time`, required/true): Enter the time of the vehicle's status.
-    *   <label>Vehicle Inspector</label> (`vehicle_inspector`, `text`, required/true): Enter the name of the vehicle inspector.
-    *   <label>Vehicle Inspector Name</label> (`vehicle_inspector_name`, `text`, required/false): Enter the vehicle inspector's name (optional).
+* **Inspection date** (date, required): The day you walked around the vehicle.
+* **Inspector name** (text, required): Who performed the inspection, so questions about a result go to the right person.
+* **Vehicle make and model** (text, required): As shown on the registration.
+* **Vehicle year** (number, required): Model year of the vehicle inspected.
+* **License plate number** (text, required): Ties this record to the exact vehicle in a fleet.
+* **Odometer reading** (number, required): Current mileage, which puts every finding into usage context.
+* **Lights and signals** (choose one, required): Headlights, brake lights, turn signals, and hazard lights all working.
+* **Tire condition and pressure** (choose one, required): Tread depth, even wear, and pressures matching the door-jamb sticker.
+* **Brake function** (choose one, required): Firm pedal, no grinding or pulling during a low-speed stop.
+* **Fluid levels** (choose one, required): Oil, coolant, brake fluid, and washer fluid at proper levels with no visible leaks under the vehicle.
+* **Wipers and washers** (choose one, required): Blades clear the glass without streaking and sprayers aim correctly.
+* **Horn** (choose one, required): Sounds immediately and clearly.
+* **Battery condition** (choose one, required): Terminals clean and tight; no slow cranking on start-up.
+* **Belts and hoses** (choose one, required): No cracks, fraying, or soft spots you can see or pinch.
+* **Seatbelts** (choose one, required): Every belt latches, retracts, and locks as designed.
+* **Emergency equipment present** (choose one, optional): Spare tire inflated, jack and tools present, plus whatever your policy requires.
+* **Defects found** (choose any, required): Everything you noticed — body damage, a fluid leak, a warning light, an unusual noise — or tick none found.
+* **Defect details** (text, optional): For each defect: location on the vehicle, severity, and when you first noticed it.
+* **Overall status** (choose one, required): Whether the vehicle is safe to drive, needs attention before its next trip, or should be parked until repaired.
+* **Follow-up notes** (text, optional): Repairs to schedule, parts to order, or a re-check date.
+
+## Before Publishing
+
+- Align the check items with the vehicle manufacturer's maintenance schedule and your own fleet policy; add engine-size- or fuel-type-specific items where relevant.
+- This internal checklist does not replace any periodic technical inspection, emissions test, or commercial-vehicle inspection your jurisdiction requires — keep those on their legal schedule.
+- If you operate commercial vehicles, have your compliance contact map this form against the driver vehicle inspection reporting rules that apply to you before relying on it alone.
+- Decide the out-of-service workflow up front: who gets told, who keys the vehicle, and what re-inspection clears it.
+- Set a photo policy if you want evidence attached to defect reports, and say where photos are stored.

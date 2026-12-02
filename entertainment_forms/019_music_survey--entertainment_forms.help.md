@@ -1,33 +1,37 @@
-# music_survey - Help Guide
+# Music Listening Habits Survey - Help Guide
+
 ## Purpose
-The music_survey form collects information on users' music habits, preferences, and behavior, helping us better understand your relationship with music.
+
+This survey maps how our audience actually listens to music — genres, discovery channels, formats, spending, and live-event habits. Anyone who listens to music can complete it, and it takes about five minutes. We use the aggregated results to plan programming, playlists, events, and the platforms we publish on.
 
 ## How To Complete This Form
 
-1.  Please go through each page, starting with the first page "Introduction".
-2.  Read each field label carefully and fill in the required information.
-3.  You can choose from the provided options for select fields.
+1. Start by selecting every genre you listen to regularly, then tell us how often you listen overall.
+2. Answer the discovery and primary-listening questions so we know where audiences find new music.
+3. Add the optional detail questions — age, location, buying and sharing habits, and what would improve your experience.
+4. Submit. Only the two starred questions are required; everything else is optional but improves the picture.
 
 ## Field-by-Field Explanation
 
-*   **Introduction** (`1`, `note`, required: `false`): This is a brief introduction to the form. Please read it carefully before proceeding.
-*   **Music Genre** (`2`, `text`, required: `false`): Please choose a music genre that best describes your taste in music.
-*   **Artists List** (`3`, `select_multiple`, required: `false`): Select the artists you like from the provided list (artist1, artist2, artist3).
-*   **Frequency Of Use** (`4`, `select_one`, required: `false`): How often do you listen to music? Please select "often", "occasionally", "rarely", or "never".
-*   **Age Of User** (`5`, `number`, required: `false`): Please enter your age.
-*   **Favorite Band** (`6`, `select_one`, required: `false`): Choose your favorite band from the list (band1, band2, band3).
-*   **Favorite Song** (`7`, `text`, required: `false`): Enter the name of your favorite song.
-*   **Music Format** (`8`, `select_one`, required: `false`): Choose your preferred music format (mp3, wav, flac).
-*   **Social Media** (`9`, `select_multiple`, required: `false`): Select your social media preferences from the list (social1, social2, social3).
-*   **User Location** (`10`, `text`, required: `false`): Please enter your location.
-*   **Music Streaming** (`11`, `select_one`, required: `false`): Do you use music streaming services? Select "True" or "False".
-*   **Music Purchase** (`12`, `select_one`, required: `false`): Have you ever purchased music? Select "True" or "False".
-*   **Music Share** (`13`, `select_one`, required: `false`): Do you share your music with others? Select "True" or "False".
-*   **Music Recommend** (`14`, `select_one`, required: `false`): Do you recommend music to others? Select "True" or "False".
-*   **Music Survey Time** (`15`, `time`, required: `false`): Please enter the time you spent on this music survey.
+* **About This Survey** (`introduction`, note): What the survey is for, how long it takes, and how responses are handled.
+* **Favorite Genres** (`music_genre`, select_multiple, required): Every genre you listen to regularly — choose as many as apply.
+* **Where Do You Discover New Music?** (`artists_list`, select_multiple, optional): The sources that regularly surface artists you had not heard before.
+* **How Often Do You Listen to Music?** (`frequency_of_use`, select_one, required): Your typical weekly listening, including background play.
+* **Your Age** (`age_of_user`, number, optional): Used only to group answers into age brackets.
+* **Primary Way You Listen** (`favorite_band`, select_one, optional): The format covering most of your listening — streaming, YouTube, radio, vinyl, CDs, or downloads.
+* **Favorite Song Right Now** (`favorite_song`, text, optional): A current favorite as artist plus song title.
+* **Concerts Attended in Past Year** (`music_format`, select_one, optional): Ticketed live shows of any size over the last twelve months.
+* **Platforms Where You Follow Music Content** (`social_media`, select_multiple, optional): Where you follow artists or music pages socially.
+* **City and Country** (`user_location`, text, optional): For regional trend analysis, reported only in aggregate.
+* **Do You Pay for a Streaming Subscription?** (`music_streaming`, select_one, optional): Paid plan, free tier, or no streaming at all.
+* **Last Time You Bought Music** (`music_purchase`, select_one, optional): Most recent purchase of a recording in any physical or digital format.
+* **Do You Share Songs or Playlists With Others?** (`music_share`, select_one, optional): How often you pass music along to friends or followers.
+* **What Would Improve Your Listening Experience?** (`music_recommend`, select_one, optional): The single change that would most improve how you enjoy music.
 
-**Tips**
+## Before Publishing
 
-*   If you are unsure about any field, please refer to the provided options or seek further clarification.
-*   Please fill in the form accurately and honestly to help us better understand your music habits.
-*   If you have any questions or need assistance, feel free to contact us.
+- Publish your privacy stance before launch: state clearly whether the survey is anonymous, how long raw responses are kept, and that individual answers will not be shared.
+- Review the genre, platform, and format lists against your actual audience and market — these are starting points, not universal categories, and "Other" answers need somewhere to be reviewed.
+- If respondents may be under the age of digital consent in your region (13–16 depending on jurisdiction), either gate the age question or obtain guardian consent before collecting it.
+- Decide what respondents get in return (results summary, playlist, prize draw) and say so — surveys with a stated payoff get better completion rates.
+- If you later add an email field for follow-ups, update this guide's anonymity statement at the same time so the two never contradict each other.

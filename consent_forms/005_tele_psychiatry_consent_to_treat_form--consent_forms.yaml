@@ -12,55 +12,56 @@
 inputSchema:
   type: object
   properties:
-    title: tele-psychiatry-consent-to-treat-form
+    title: Telepsychiatry Consent to Treat Form
     pages:
     - id: 1
       name: consent_form_name
-      label: Patient Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: patient_identification_number
-      label: Patient ID Number
-      hint: null
+      label: Patient Full Name
+      hint: Your legal name as it appears on your identification documents.
       type: text
       options: []
       required: true
+    - id: 2
+      name: patient_identification_number
+      label: Patient ID Number
+      hint: The ID your provider assigned you, if one exists. New patients can leave this blank.
+      type: text
+      options: []
+      required: false
     - id: 3
       name: therapist_name
-      label: Therapist Name
-      hint: null
+      label: Therapist or Prescriber Name
+      hint: The licensed professional who will provide your care.
       type: text
       options: []
       required: true
     - id: 4
       name: treatment_goals
-      label: What are the patient\'s treatment goals?
-      hint: null
-      type: select_one
+      label: What do you hope to achieve through treatment?
+      hint: Select all that apply. You and your therapist will refine these together.
+      type: select_multiple
       options:
-      - Goal 1
-      - Goal 2
-      - Goal 3
-      - Goal 4
+      - Manage symptoms of anxiety or depression
+      - Build coping skills for daily stress
+      - Improve relationships or communication
+      - Work through grief or major life changes
       required: true
     - id: 5
       name: treatment_duration
-      label: What is the expected duration of the treatment?
-      hint: null
-      type: select_multiple
+      label: How long do you expect treatment to last?
+      hint: An initial estimate only. It can be adjusted at any time with your therapist.
+      type: select_one
       options:
-      - 1 week
-      - 2 weeks
-      - 3 weeks
-      - 4 weeks
+      - Less than 1 month
+      - 1-3 months
+      - 3-6 months
+      - More than 6 months
+      - To be decided with my therapist
       required: true
     - id: 6
       name: communication_plan
-      label: How would you like to communicate with your patient?
-      hint: null
+      label: Preferred method for appointment reminders
+      hint: How the clinic should send session reminders and schedule changes.
       type: select_one
       options:
       - Email
@@ -69,98 +70,100 @@ inputSchema:
       required: true
     - id: 7
       name: emergency_contacts
-      label: Emergency Contact Information
-      hint: null
+      label: Emergency Contact (name and phone)
+      hint: Someone the clinic can reach if you appear to be in crisis during a session.
       type: text
       options: []
       required: true
     - id: 8
       name: medical_conditions
-      label: Do you have any medical conditions?
-      hint: null
+      label: Do you have any of the following medical conditions?
+      hint: Select all that apply, or choose None.
       type: select_multiple
       options:
       - None
       - Heart condition
       - Diabetes
       - High blood pressure
+      - Other (describe under Current Medications)
       required: false
     - id: 9
       name: medication_information
-      label: Information about medications
-      hint: null
+      label: Current Medications
+      hint: List medications and doses, including supplements. Write None if this does not apply.
       type: text
       options: []
       required: false
     - id: 10
       name: insurance_info
-      label: Insurance Information
-      hint: null
+      label: Insurance Provider and Policy Number
+      hint: Exactly as shown on your insurance card, if you plan to bill insurance.
       type: text
       options: []
       required: false
     - id: 11
       name: payment_info
-      label: Payment Information
-      hint: null
+      label: Preferred Payment Method
+      hint: For example credit card, HSA card, or self-pay. Billing details are arranged separately.
       type: text
       options: []
       required: false
     - id: 12
-      name: contact_form_submitted
-      label: Contact Form Submitted?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 13
-      name: telepsychiatry_session
-      label: Telepsychiatry Session Information
-      hint: null
+      name: telepsychiatry_consent
+      label: Do you consent to receive psychiatric care through live video sessions?
+      hint: This is the core consent this form records. Selecting No ends this request.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: prior_telehealth_experience
+      label: Have you used telehealth services before?
+      hint: First-time users are offered a short technology check before the first session.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 14
       name: patient_availability
-      label: When will you be available for sessions?
-      hint: null
+      label: When are you generally available for sessions?
+      hint: Select every time window that usually works for you.
       type: select_multiple
       options:
       - Weekdays
+      - Evenings
       - Weekends
-      - Flexible
+      - Flexible or varies
       required: true
     - id: 15
       name: language_choices
       label: Would you like to communicate in a language other than English?
-      hint: null
+      hint: Interpretation support may be available. Ask your provider what they can offer.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
-      name: preferred_culture
-      label: Preferred Culture
-      hint: null
+      name: cultural_spiritual_needs
+      label: Cultural, Spiritual, or Personal Considerations
+      hint: Anything you would like your therapist to respect in your care. Optional.
       type: text
       options: []
       required: false
     - id: 17
       name: language_choices_other
-      label: If yes, what language would you like to communicate in?
-      hint: null
+      label: If yes, which language?
+      hint: The clinic will try to match you with a therapist or interpreter who speaks it.
       type: text
       options: []
       required: false
     - id: 18
       name: therapist_preferred_communication_methods
-      label: How would you like the therapist to contact you?
-      hint: null
+      label: How may your therapist contact you between sessions?
+      hint: Select every method you agree to. Routine messages stay brief and scheduling-focused.
       type: select_multiple
       options:
       - Phone
@@ -169,62 +172,62 @@ inputSchema:
       required: true
     - id: 19
       name: patient_understanding_of_informed_consent
-      label: Do you have an understanding of the informed consent document?
-      hint: null
+      label: I have read and understood the informed consent document.
+      hint: It covers confidentiality, its legal limits, and how your records are stored.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: informed_consent_signature
-      label: Informed Consent Signature
-      hint: null
+      label: Do you sign the informed consent document?
+      hint: Selecting Yes applies the patient name entered above as your signature.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: patient_understanding_of_treatment_terms
-      label: Do you have an understanding of the treatment terms and conditions?
-      hint: null
+      label: I have read and understood the treatment terms and conditions.
+      hint: These include fees, the cancellation policy, and what to expect in sessions.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: patient_understanding_of_benefits_and_risks
-      label: Do you have an understanding of the benefits and risks of treatment?
-      hint: null
+      label: I understand the benefits and risks of telepsychiatry.
+      hint: Including possible technology failures and the limits of remote assessment.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
-      name: informed_consent_printed_version_signature
-      label: Informed Consent Printed Version Signature
-      hint: null
+      name: printed_copy_requested
+      label: Would you like a printed or PDF copy of this consent for your records?
+      hint: A signed copy can be emailed or mailed to you after submission.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 24
       name: telepsychiatry_contract_signature
-      label: Telepsychiatry Contract Signature
-      hint: null
+      label: Do you sign this consent to treat?
+      hint: Selecting Yes applies the patient name entered above as your signature.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: patient_email
       label: Patient Email
-      hint: null
+      hint: Used for session links and documents. Provide one if you chose email reminders.
       type: email
       options: []
       required: false

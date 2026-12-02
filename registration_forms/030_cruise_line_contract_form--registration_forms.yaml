@@ -1,199 +1,169 @@
 inputSchema:
   type: object
   properties:
-    title: cruise_line_contract_form
+    title: Cruise Line Contract Form
     pages:
     - id: 1
       name: passenger_details
-      label: Passenger details
-      hint: null
+      label: Passenger Details
+      hint: Enter the full legal name and date of birth of each passenger, one per line.
       type: text
       options: []
       required: true
     - id: 2
-      name: payment_options
-      label: Payment options
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: passenger_count
+      label: Number of Passengers
+      hint: Enter the total number of passengers covered by this contract.
+      type: number
+      options: []
       required: true
     - id: 3
-      name: special_requests
-      label: Special requests
-      hint: null
-      type: text
+      name: travel_date
+      label: Travel Date
+      hint: Enter the date the cruise departs.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contract_terms
-      label: Contract terms
-      hint: null
-      type: text
+      name: travel_time
+      label: Travel Time
+      hint: Enter the scheduled departure time of the cruise.
+      type: time
       options: []
       required: true
     - id: 5
-      name: contract_signed
-      label: Contract signed
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      name: travel_details
+      label: Travel Details
+      hint: Enter the cruise ship name, itinerary, and any booking or reservation reference numbers.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: travel_date
-      label: Travel date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: travel_time
-      label: Travel time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
-      name: passenger_count
-      label: Passengers count
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 9
-      name: contract_value
-      label: Contract value
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 10
-      name: contract_signed_date
-      label: Contract signed date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: payment_method
-      label: Payment method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 12
-      name: payment_status
-      label: Payment status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 13
-      name: special_instructions
-      label: Special instructions
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Enter any special requests, such as dietary needs, accessibility requirements, or cabin preferences.
       type: text
       options: []
       required: false
-    - id: 14
-      name: travel_details
-      label: Travel details
-      hint: null
+    - id: 7
+      name: contract_terms
+      label: Contract Terms
+      hint: Paste or summarise the terms of the contract that the passenger has agreed to.
       type: text
       options: []
       required: true
-    - id: 15
+    - id: 8
       name: contract_terms_agreed
-      label: Contract terms agreed
-      hint: null
+      label: Contract Terms Agreed
+      hint: Confirm whether the passenger has agreed to the contract terms.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 16
+    - id: 9
       name: contract_signed_by
-      label: Contract signed by
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      label: Contract Signed By
+      hint: Enter the name of the person who signed the contract.
+      type: text
+      options: []
       required: true
-    - id: 17
-      name: travel_agency
-      label: Travel agency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 18
-      name: contract_signed_date_time
-      label: Contract signed date and time
-      hint: null
+    - id: 10
+      name: contract_signed_by_title
+      label: Signatory Title
+      hint: Enter the title of the signatory if they signed on behalf of a company or group.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: contract_signed_date
+      label: Contract Signed Date
+      hint: Enter the date the contract was signed.
       type: date
       options: []
       required: true
-    - id: 19
+    - id: 12
       name: contract_signed_time
-      label: Contract signed time
-      hint: null
+      label: Contract Signed Time
+      hint: Enter the time the contract was signed, if needed for your records.
       type: time
+      options: []
+      required: false
+    - id: 13
+      name: contract_value
+      label: Contract Value
+      hint: Enter the total value of the contract, before any discounts or fees.
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: contract_value_currency
+      label: Contract Value Currency
+      hint: Select the currency of the contract value.
+      type: select_one
+      options:
+      - USD
+      - EUR
+      - GBP
+      - CAD
+      - AUD
+      - Other
+      required: true
+    - id: 15
+      name: payment_method
+      label: Payment Method
+      hint: Select how the passenger paid for the booking.
+      type: select_one
+      options:
+      - Credit/Debit Card
+      - Bank Transfer
+      - PayPal
+      - Cash
+      - Other
+      required: true
+    - id: 16
+      name: payment_status
+      label: Payment Status
+      hint: Select the current status of the payment.
+      type: select_one
+      options:
+      - Paid
+      - Pending
+      - Partially Paid
+      - Refunded
+      required: true
+    - id: 17
+      name: payment_reference
+      label: Payment Reference
+      hint: Enter the payment or invoice reference number, if one exists.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: travel_agency
+      label: Travel Agency
+      hint: Enter the name of the travel agency issuing the contract.
+      type: text
+      options: []
+      required: true
+    - id: 19
+      name: travel_agency_contact
+      label: Travel Agency Contact
+      hint: Enter the agency contact person's name and phone or email.
+      type: text
       options: []
       required: true
     - id: 20
       name: travel_agency_address
-      label: Travel agency address
-      hint: null
+      label: Travel Agency Address
+      hint: Enter the registered address of the travel agency.
       type: text
       options: []
       required: false
     - id: 21
-      name: travel_agency_contact
-      label: Travel agency contact
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Add any other instructions or notes relevant to the contract.
       type: text
       options: []
-      required: true
-    - id: 22
-      name: contract_value_currency
-      label: Contract value currency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 23
-      name: payment_reference
-      label: Payment reference
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: contract_signed_by_title
-      label: Contract signed by title
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 25
-      name: contract_signed_date
-      label: Contract signed date
-      hint: null
-      type: date
-      options: []
-      required: true
+      required: false

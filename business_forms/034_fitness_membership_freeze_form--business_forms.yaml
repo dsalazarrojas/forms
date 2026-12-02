@@ -4,187 +4,111 @@ inputSchema:
     title: Fitness Membership Freeze Form
     pages:
     - id: 1
-      name: membership_freeze_form
-      label: Freeze Membership
-      hint: null
-      type: select_one
-      options:
-      - Fitness
-      - Non-Membership
-      required: false
+      name: member_name
+      label: Member Full Name
+      hint: Enter your full name as it appears on your membership.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: freeze_date
-      label: Freeze Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: reason_for_freeze
-      label: Reason
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: freeze_comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
       name: member_id
       label: Member ID
-      hint: null
-      type: number
+      hint: Enter the membership ID number printed on your membership card or in your account.
+      type: text
       options: []
-      required: false
-    - id: 6
-      name: member_name
-      label: Member Name
-      hint: null
+      required: true
+    - id: 3
+      name: member_email
+      label: Member Email
+      hint: Enter the email address on file so we can confirm the freeze in writing.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: member_phone
+      label: Member Phone
+      hint: Enter a phone number if you would like to be reached by phone.
       type: text
       options: []
       required: false
+    - id: 5
+      name: freeze_start_date
+      label: Freeze Start Date
+      hint: Select the date the membership freeze should begin.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: freeze_end_date
+      label: Freeze End Date
+      hint: Select the date the membership should resume. Check your membership agreement for the maximum freeze length.
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: freeze_status
-      label: Freeze Status
-      hint: null
+      name: freeze_reason
+      label: Reason for Freeze
+      hint: Select the reason that best describes why you need to pause your membership.
       type: select_one
       options:
-      - Active
-      - Frozen
-      required: false
+      - Injury or medical reasons
+      - Travel or vacation
+      - Financial hardship
+      - Personal reasons
+      - Other
+      required: true
     - id: 8
-      name: freeze_notes
-      label: Notes
-      hint: null
+      name: freeze_details
+      label: Freeze Details
+      hint: Provide any additional detail about your freeze request, for example your expected return date.
       type: text
       options: []
       required: false
     - id: 9
-      name: freeze_date_note
-      label: Freeze Date Note
-      hint: null
-      type: note
-      options: []
+      name: billing_during_freeze
+      label: Billing During Freeze
+      hint: Select whether you want billing paused for the freeze period. Review your agreement for the policy that applies.
+      type: select_one
+      options:
+      - Pause all payments
+      - Keep monthly payments
+      - Unsure
       required: false
     - id: 10
-      name: freeze_status_note
-      label: Freeze Status Note
-      hint: null
+      name: member_signature
+      label: Member Signature
+      hint: Sign to confirm that the freeze dates and terms above are correct. A typed signature may not be legally binding.
       type: note
       options: []
-      required: false
+      required: true
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: signature_date
+      label: Signature Date
+      hint: Select the date you are submitting this request.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: member_email
-      label: Member Email
-      hint: null
-      type: email
+      name: staff_name
+      label: Staff Member Handling Request
+      hint: "For front desk staff: enter the name of the staff member processing the request."
+      type: text
       options: []
       required: false
     - id: 13
-      name: member_phone
-      label: Member Phone
-      hint: null
-      type: text
-      options: []
+      name: freeze_status
+      label: Freeze Status
+      hint: "For staff: record the outcome of the request."
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Denied
       required: false
     - id: 14
-      name: frozen_by
-      label: Frozen By
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: freeze_date_start
-      label: Freeze Date Start
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: freeze_date_end
-      label: Freeze Date End
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: freeze_notes
-      label: Freeze Notes
-      hint: null
+      name: staff_comments
+      label: Staff Comments
+      hint: "For staff: add any notes about the approval, billing changes, or follow-up needed."
       type: text
-      options: []
-      required: false
-    - id: 18
-      name: freeze_status_notes
-      label: Freeze Status Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: member_status
-      label: Member Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Frozen
-      - Cancelled
-      required: false
-    - id: 21
-      name: member_notes
-      label: Member Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: freeze_by_status
-      label: Freeze By Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Cancelled
-      required: false
-    - id: 23
-      name: freeze_by_status_notes
-      label: Freeze By Status Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: freeze_by_notes
-      label: Freeze By Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: Notes
-      hint: null
-      type: note
       options: []
       required: false

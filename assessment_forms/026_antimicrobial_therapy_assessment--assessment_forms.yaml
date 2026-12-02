@@ -89,7 +89,7 @@ inputSchema:
     - id: 10
       name: antimicrobial_section
       label: -- Antimicrobial Therapy --
-      hint: null
+      hint: Details about the current antibiotic therapy.
       type: note
       options: []
       required: false
@@ -156,7 +156,7 @@ inputSchema:
     - id: 18
       name: therapy_appropriateness_section
       label: -- Therapy Appropriateness --
-      hint: null
+      hint: Rate whether the therapy is appropriate for this patient.
       type: note
       options: []
       required: false
@@ -285,18 +285,18 @@ inputSchema:
     - id: 31
       name: stewardship_interventions
       label: -- Stewardship Interventions --
-      hint: null
+      hint: Recommended next actions, if any.
       type: note
       options: []
       required: false
     - id: 32
       name: intervention_recommended
       label: Intervention Recommended
-      hint: Is stewardship intervention needed
+      hint: Is a stewardship intervention needed for this patient?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 33
       name: intervention_type

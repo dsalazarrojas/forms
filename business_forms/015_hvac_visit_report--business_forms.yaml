@@ -1,60 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: hvac_visit_report
+    title: HVAC Visit Report
     pages:
     - id: 1
-      name: tech_name
-      label: Tech Name
-      hint: null
+      name: technician_name
+      label: Technician Name
+      hint: Full name of the technician who performed the visit
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: visit_date
-      label: visit_date
-      hint: null
+      label: Visit Date
+      hint: Date the service visit was completed
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: service_type
-      label: service_type
-      hint: null
-      type: select_one
-      options:
-      - Service1
-      - Service2
-      - Service3
-      required: false
+      name: customer_name
+      label: Customer Name
+      hint: Name of the homeowner, business, or facility contact
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: service_notes
-      label: service_notes
-      hint: null
+      name: service_address
+      label: Service Address
+      hint: Street address where work was performed
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: repair_status
-      label: repair_status
-      hint: null
+      name: service_type
+      label: Service Type
+      hint: Primary reason for the visit
       type: select_one
       options:
-      - Complete
-      - Not Required
-      - In Progress
-      required: false
+      - Preventive Maintenance
+      - Repair / Troubleshooting
+      - Installation
+      - Inspection / Estimate
+      - Emergency Call
+      required: true
     - id: 6
-      name: customer_signature
-      label: customer_signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: equipment_type
+      label: Equipment Type Serviced
+      hint: Select the system worked on
+      type: select_one
+      options:
+      - Central Air Conditioner
+      - Furnace / Heating System
+      - Heat Pump
+      - Ductless Mini-Split
+      - Ventilation / Ductwork
+      - Thermostat / Controls
+      - Other
+      required: true
     - id: 7
-      name: tech_signature
-      label: tech_signature
-      hint: null
+      name: work_performed
+      label: Work Performed
+      hint: Summarize diagnostics, cleaning, repairs, or adjustments completed
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: parts_used
+      label: Parts Used or Replaced
+      hint: List parts and quantities, or write None
       type: text
       options: []
       required: false
+    - id: 9
+      name: repair_status
+      label: Repair Status
+      hint: Current status at the end of this visit
+      type: select_one
+      options:
+      - Completed — System Operational
+      - In Progress — Return Visit Required
+      - Completed — No Repair Needed
+      - Recommend Replacement — See Notes
+      required: true
+    - id: 10
+      name: recommendations
+      label: Recommendations and Next Steps
+      hint: Follow-up actions, maintenance tips, or replacement suggestions
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: customer_signature
+      label: Customer Acknowledgment (Type Full Name)
+      hint: Typing your name confirms you reviewed the work described
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: technician_signature
+      label: Technician Signature (Type Full Name)
+      hint: Technician attests the report is accurate to their knowledge
+      type: text
+      options: []
+      required: true

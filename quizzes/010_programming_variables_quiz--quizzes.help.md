@@ -1,34 +1,40 @@
-The form is designed to test the user's understanding of programming variables and their properties, such as data types and scopes. The form consists of multiple pages with questions that aim to gauge the user's knowledge in this area.
-
-Upon reviewing the form YAML, it appears that each page has a similar structure, with a label and a set of options for the user to choose from. The form does not seem to have any complex conditional logic or branching, which might indicate that the form is designed to be a simple knowledge assessment tool.
-
-However, upon closer inspection, it appears that there are multiple pages with similar labels and options, which might lead to user confusion. To minimize duplication, it would be best to merge these similar pages into a single page with multiple questions or sections.
-
-In any case, the form's purpose is to assess the user's knowledge of programming variables and their properties. The user will be presented with questions that ask them to identify the correct data type or scope of variables, which will help the form's designers or administrators evaluate their understanding of this programming concept.
-
-</thinking>
-
 # Programming Variables Quiz - Help Guide
 
 ## Purpose
-The Programming Variables Quiz is designed to test your knowledge of programming variables and their properties. The quiz consists of multiple pages with questions that aim to gauge your understanding of variables, data types, and scopes.
+This quiz assesses a learner's understanding of programming variables, including what they are, how data types work, and what variable scope means. It is intended for students who have completed an introductory lesson on variables and want to check their understanding before moving on. The questions cover core concepts such as the purpose of variables, common data types, scope, reassignment, and constants.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this quiz, follow these steps:
 
-* Read each question carefully and choose the correct answer from the provided options.
-* Make sure to review each page before proceeding to the next one.
-* If you're unsure of an answer, use the hints provided to help you make an informed decision.
+* Read each question carefully and choose the best answer from the provided options.
+* Some questions allow more than one answer (marked as "select all that apply").
+* Use the hint under each question if you are unsure, but try to answer on your own first.
+* Review your answers on the final page before submitting.
 
 ## Field-by-Field Explanation
 
-* **What are variables?** (`programming_variables_quiz_second_page`, type: text, required: false): A variable is a value that can be updated or modified.
-* **What is a data type?** (`programming_variables_quiz_third_page`, type: select_one, options: [Integer, Float, String, Boolean, Array], required: false): Choose the correct data type for the following variables (e.g., Int, Float, Char, etc.).
-* **What is a variable scope?** (`programming_variables_quiz_fourth_page`, type: select_multiple, options: [Global, Local, None], required: false): Choose the correct scope for each of the following variables (e.g., Global, Local, None).
-* **What is the purpose of a variable?** (`programming_variables_quiz_fifth_page`, type: note, required: false): A variable is used to store and manipulate data.
-* **What is the correct data type for the following?** (`programming_variables_quiz_sixth_page`, type: select_multiple, options: [Int, Float, Char, String, Double], required: false): Choose the correct data type for each of the following variables.
-* **Choose the correct data type for each of the following variables** (`programming_variables_quiz_seventh_page`, type: select_multiple, options: [Int, Float, Char, String, Double], required: false): This question is similar to the one above, with multiple variables to choose from.
-* **Choose the correct data type for each of the following variables** (`programming_variables_quiz_eighth_page`, type: select_multiple, options: [Int, Float, Char, String, Double], required: false): Another question with multiple variables to choose from.
-* **Choose the correct data type for each of the following variables** (`programming_variables_quiz_ninth_page`, type: select_multiple, options: [Int, Float, Char, String, Double], required: false): Yet another question with multiple variables to choose from.
+* **Programming Variables Quiz (`quiz_intro`, note)**: This is the quiz title page and does not require an answer. It explains how to complete the quiz.
+* **Which of the following best describes a variable? (`q_what_is_variable`, select_one, required)**: Choose the definition that best matches how variables are used in programming.
+* **What is a data type? (`q_data_type_definition`, select_one, required)**: Select the statement that best describes what a data type is.
+* **Which of the following are valid variable scopes in most programming languages? (`q_variable_scope`, select_multiple, required)**: Select all of the scopes that exist in common languages. Note that one of the options is not a real scope.
+* **What is the main purpose of a variable? (`q_purpose_variable`, select_one, required)**: Pick the option that describes the primary job of a variable.
+* **Which data type would you use to store a person's full name? (`q_type_name`, select_one, required)**: Choose the data type best suited to text such as a name.
+* **Which data type would you use to store a person's age? (`q_type_age`, select_one, required)**: Choose the data type best suited to a whole-number value.
+* **Which data type would you use for a true or false condition? (`q_type_boolean`, select_one, required)**: Choose the data type used for logical conditions.
+* **Which data type would you use to store a decimal number such as 3.14? (`q_type_decimal`, select_one, required)**: Choose the data type used for numbers with a decimal point.
+* **Which data type would you use to store a single character such as 'A'? (`q_type_char`, select_one, required)**: Choose the data type used for a single character.
+* **What does it mean for a variable to be local? (`q_local_scope`, select_one, required)**: Select the statement that correctly describes a local variable.
+* **What does it mean for a variable to be global? (`q_global_scope`, select_one, required)**: Select the statement that correctly describes a global variable.
+* **Which of the following is typically NOT considered a primitive data type? (`q_primitive_type`, select_one, required)**: Identify the option that is usually treated as a composite rather than a primitive type.
+* **What happens when you reassign a variable's value in most programming languages? (`q_reassign`, select_one, required)**: Choose what normally happens to the previous value.
+* **What is a constant? (`q_constant`, select_one, required)**: Select the option that best defines a constant.
+* **End of Quiz (`quiz_wrap_up`, note)**: This page marks the end of the quiz and does not require an answer.
 
-Note that the form's design and purpose are focused on assessing the user's knowledge of programming variables and their properties. The multiple pages with similar questions are likely due to the form's design limitations rather than a deliberate attempt to confuse the user. If you have any further questions or need clarification, please feel free to ask.
+Please answer every question. If you are unsure about an option, the hint next to each question will help you make an informed choice.
+
+## Before Publishing
+* **Technical accuracy**: Review the questions and answers against the language or teaching material you use, because some terms (such as which types are "primitive" and whether "block" scope applies) differ between languages. Adjust the options so the correct answers match what your course teaches.
+* **Hint strategy**: Hints are shown on the form and effectively give away the answer. If you want to use this quiz for formal assessment, remove or shorten the hints; if it is a practice quiz, keep them as learning aids.
+* **Scoring**: The form records answers but does not score them automatically. Decide how answers will be graded and whether the form should capture the learner's name or email so results can be returned to them.
+* **Accessibility**: Keep questions and options simple and avoid relying on code samples that screen readers cannot convey. Consider offering the quiz in plain text as well if you publish it publicly.
+* **Learner data**: If you collect student names or contact details for grading, store them securely and let learners know how the results will be used and retained.

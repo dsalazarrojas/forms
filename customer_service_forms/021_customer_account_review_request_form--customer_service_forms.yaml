@@ -1,79 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: customer_account_review_request_form
+    title: Customer Account Review Request
     pages:
     - id: 1
       name: customer_account_review_request_form
-      label: customer_account_review_request_form
-      hint: null
+      label: Your full name
+      hint: The name on the account, so we can locate your file quickly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_service_form
-      label: customer_service_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: service_quality_form
-      label: service_quality_form
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 4
-      name: communication_form
-      label: communication_form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
       name: customer_service_email
-      label: customer_service_email
-      hint: null
+      label: Email address
+      hint: We'll send our findings and any follow-up questions here.
       type: email
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 3
       name: customer_service_phone
-      label: customer_service_phone
-      hint: null
+      label: Phone number (optional)
+      hint: Add it if you'd prefer a call for anything we can't resolve by email.
       type: text
       options: []
       required: false
-    - id: 7
-      name: customer_service_form_request
-      label: customer_service_form_request
-      hint: null
+    - id: 4
+      name: customer_service_form
+      label: Account or member number
+      hint: Found at the top of your statement or in your online profile. Never share passwords or PINs here.
       type: text
+      options: []
+      required: true
+    - id: 5
+      name: service_quality_form
+      label: What kind of issue are you asking us to review?
+      hint: Pick the closest match so your request reaches the right specialist.
+      type: select_one
+      options:
+      - Billing or charge question
+      - Unexpected fee
+      - Service quality problem
+      - Contract or plan terms
+      - Correction to my records
+      - Other
+      required: true
+    - id: 6
+      name: customer_service_form_request
+      label: What would you like us to review?
+      hint: Describe what happened, when, and the outcome you're looking for - two or three sentences is plenty.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: form_request
+      label: When did the issue occur?
+      hint: Your best estimate is fine if you don't know the exact date.
+      type: date
       options: []
       required: false
     - id: 8
-      name: form_request
-      label: form_request
-      hint: null
-      type: text
+      name: service_form_comments
+      label: Amount in question (if this is about a charge)
+      hint: Numbers only, for example 49.99. Leave blank for non-billing issues.
+      type: number
       options: []
       required: false
     - id: 9
-      name: service_form_comments
-      label: service_form_comments
-      hint: null
+      name: additional_comments
+      label: Anything else we should know?
+      hint: Optional - reference numbers, prior conversations, or context that helps us understand the situation.
       type: text
       options: []
       required: false
     - id: 10
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
+      name: communication_form
+      label: An account specialist reviews every request in the order it was received and will contact you with the outcome - there's no need to submit this form twice.
+      hint: Information only - nothing to fill in here.
+      type: note
       options: []
       required: false

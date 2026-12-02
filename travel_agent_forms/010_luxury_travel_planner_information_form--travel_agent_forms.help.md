@@ -1,84 +1,33 @@
 # Luxury Travel Planner Information Form - Help Guide
 ## Purpose
-The Luxury Travel Planner Information Form is a comprehensive tool designed to gather essential information from travel agents and their clients for planning and executing luxury travel experiences. This form helps travel agents provide accurate and personalized services to their clients, ensuring a seamless and enjoyable journey.
+The Luxury Travel Planner Information Form collects the trip details a travel advisor needs to plan a bespoke, high-end journey. Travelers use it to share their destinations, travel dates, budget, accommodation preferences, and special requests in one place. It helps the advisor build an accurate itinerary without endless back-and-forth emails.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1.  **Please note that this form is for travel agents and their clients.** If you are not a travel agent or a client, please do not fill out this form.
-2.  As a travel agent, select "Yes" or "No" to indicate whether you are the travel agent handling the client's travel arrangements.
-3.  Enter the agency name if you are a travel agent.
-4.  Enter the client's name.
-5.  Enter the travel dates in the format `yyyy-mm-dd`.
-6.  Enter the departure date in the format `yyyy-mm-dd`.
-7.  Enter the destination of the travel.
-8.  Enter your budget for the travel.
-9.  Enter your email address.
-10. Enter your phone number.
-11. Enter any special requests or instructions for the travel agent.
-12. Select "Yes" or "No" to indicate whether you are the travel agent's contact person.
-13. Enter any comments or notes for the travel agent.
-14. Select "Yes" or "No" to indicate whether you are a travel agent.
-15. Select "Yes" or "No" to indicate whether you have a travel agent ID.
-16. Enter any special instructions for the travel agent.
-17. Select "Yes" or "No" to indicate whether you are the travel agent's contact person.
-18. Enter any comments for the travel agent.
-19. Select "Yes" or "No" to indicate whether you are the client's contact person.
+1. Give the trip a short name so it is easy to refer to later.
+2. Enter the traveler's full name and the best email and phone contact details.
+3. List the destinations or countries you are considering.
+4. Select the planned departure and return dates.
+5. Enter how many people will travel and the approximate total budget.
+6. Choose your accommodation preference and note any special requests.
+7. Add any other details that will help plan the trip, then submit.
 
 ## Field-by-Field Explanation
+* **Trip Name** (`travel_agent_forms`, text, optional): Give the request a short name, such as "Italy Anniversary Trip".
+* **Travel Agency** (`agency_name`, text, optional): Name the travel agency or advisor arranging the trip, if any.
+* **Client Name** (`client_name`, text, required): Enter the full name of the traveler planning this trip.
+* **Email Address** (`travel_agent_email`, email, required): Enter the best email address for planning updates and confirmations.
+* **Phone Number** (`travel_agent_phone`, text, optional): Enter a phone number where the traveler can be reached.
+* **Preferred Destination** (`destination`, text, required): List the destination or countries you are considering.
+* **Departure Date** (`departure_date`, date, required): Select the planned departure date.
+* **Return Date** (`travel_dates`, date, optional): Select the planned return date.
+* **Number of Travelers** (`number_of_travelers`, number, optional): Enter how many people will travel.
+* **Trip Budget** (`budget`, number, optional): Enter the approximate total budget for the trip.
+* **Accommodation Preference** (`accommodation_preference`, select_one, optional): Select the type of accommodation you prefer.
+* **Special Requests** (`special_requests`, text, optional): Note dietary needs, accessibility requirements, or celebrations to arrange.
+* **Additional Notes** (`travel_agent_note`, note, optional): Add any other details that will help plan the trip.
 
-*   **Travel Agent Forms**: This field is used to indicate whether you are the travel agent handling the client's travel arrangements. (Required/Optional)
-    *   *Type:* text, *Label*: Travel Agent Forms, *Hint*: null
-*   **Travel-Agent-Id**: This field is used to enter your travel agent ID. (Required/Optional)
-    *   *Type:* text, *Label*: Travel-Agent-Id, *Hint*: null
-*   **Agency Name**: Enter the agency name if you are a travel agent. (Required/Optional)
-    *   *Type:* text, *Label*: Agency Name, *Hint*: null
-*   **Client Name**: Enter the client's name. (Required/Optional)
-    *   *Type:* text, *Label*: Client Name, *Hint*: null
-*   **Travel Dates**: Enter the travel dates in the format `yyyy-mm-dd`. (Required/Optional)
-    *   *Type:* time, *Label*: Travel Dates, *Hint*: null
-*   **Departure Date**: Enter the departure date in the format `yyyy-mm-dd`. (Required/Optional)
-    *   *Type:* date, *Label*: Departure Date, *Hint*: null
-*   **Destination**: Enter the destination of the travel. (Required/Optional)
-    *   *Type:* text, *Label*: Destination, *Hint*: null
-*   **Budget**: Enter your budget for the travel. (Required/Optional)
-    *   *Type:* number, *Label*: Budget, *Hint*: null
-*   **Travel Agent Email**: Enter your email address. (Required/Optional)
-    *   *Type:* email, *Label*: Travel Agent Email, *Hint*: null
-*   **Travel Agent Phone**: Enter your phone number. (Required/Optional)
-    *   *Type:* text, *Label*: Travel Agent Phone, *Hint*: null
-*   **Travel Agent Note**: Enter any special notes or instructions for the travel agent. (Required/Optional)
-    *   *Type:* note, *Label*: Travel Agent Note, *Hint*: null
-*   **Client Note**: Enter any notes or comments for the client. (Required/Optional)
-    *   *Type:* note, *Label*: Client Note, *Hint*: null
-*   **Special Requests**: Enter any special requests or instructions for the travel agent. (Required/Optional)
-    *   *Type:* text, *Label*: Special Requests, *Hint*: null
-*   **Travel Agent**: Select "Yes" or "No" to indicate whether you are the travel agent handling the client's travel arrangements. (Required/Optional)
-    *   *Type:* select_one, *Label*: Travel Agent, *Hint*: null
-*   **Client Travel Agent**: Select "Yes" or "No" to indicate whether you are the travel agent's contact person. (Required/Optional)
-    *   *Type:* select_multiple, *Label*: Client Travel Agent, *Hint*: null
-*   **Travel Agent Comment**: Enter any comments or notes for the travel agent. (Required/Optional)
-    *   *Type:* text, *Label*: Travel Agent Comment, *Hint*: null
-*   **Client Comment**: Enter any comments or notes for the client. (Required/Optional)
-    *   *Type:* text, *Label*: Client Comment, *Hint*: null
-*   **Is Travel Agent**: Select "Yes" or "No" to indicate whether you are a travel agent. (Required/Optional)
-    *   *Type:* select_one, *Label*: Is Travel Agent, *Hint*: null
-*   **Is Travel Agent ID**: Select "Yes" or "No" to indicate whether you have a travel agent ID. (Required/Optional)
-    *   *Type:* select_one, *Label*: Is Travel Agent ID, *Hint*: null
-*   **Travel Agent ID**: Enter your travel agent ID. (Required/Optional)
-    *   *Type:* text, *Label*: Travel Agent ID, *Hint*: null
-*   **Client ID**: Enter the client's ID. (Required/Optional)
-    *   *Type:* text, *Label*: Client ID, *Hint*: null
-*   **Client Comment**: Enter any comments for the client. (Required/Optional)
-    *   *Type:* text, *Label*: Client Comment, *Hint*: null
-*   **Is Travel Agent Note**: Enter any special notes or instructions for the travel agent. (Required/Optional)
-    *   *Type:* text, *Label*: Is Travel Agent Note, *Hint*: null
-*   **Special Instructions**: Enter any special instructions for the travel agent. (Required/Optional)
-    *   *Type:* text, *Label*: Special Instructions, *Hint*: null
-
-## Tips
-
-*   Please fill out the form accurately and thoroughly to ensure that the travel agent can provide the best possible service.
-*   If you have any questions or concerns, please contact the travel agent directly.
-*   This form is for travel agents and their clients only. If you are not a travel agent or a client, please do not fill out this form.
+## Before Publishing
+- This form collects personal contact details and travel preferences, so confirm with your team who may access the submitted information and follow your existing data protection practices before going live.
+- Trip budgets are recorded in the form's chosen unit (for example, USD), so state the currency clearly in your confirmation email or page copy to avoid mismatched expectations.
+- Accommodation and special-request options reflect common luxury preferences; review the dropdown list against the properties your agency actually offers.
+- This form gathers trip information only — it does not book flights, hotels, or any travel services automatically.

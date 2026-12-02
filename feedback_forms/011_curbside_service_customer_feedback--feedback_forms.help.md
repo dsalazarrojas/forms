@@ -1,99 +1,34 @@
-# curbside_service_customer_feedback - Help Guide
+# Curbside Service Feedback Form
+
 ## Purpose
-This form is designed to collect customer feedback on curbside service experiences. It allows customers to provide ratings and comments on the service they received, which helps us improve our services and better meet customer needs.
 
-## How To Complete This Form
-To complete this form, follow the steps below:
+This form collects customer feedback on curbside service experiences, such as pickup or drop-off. Customers fill it out to rate the service, describe what worked or did not work, and optionally leave contact details so the business can follow up. It captures the type of service, the visit date and time, a service rating, and the customer's comments.
 
-1. Read the form carefully and ensure you have the necessary permissions to access the contact information of the customer.
-2. Select the relevant options for each field based on your experience.
-3. Provide detailed comments and feedback in the relevant fields.
-4. Ensure that you have formatted the date and time fields correctly.
+## How to Complete This Form
+
+Only the Service Rating field is required. Complete the rest when the details are available, and only provide your contact information if you want the business to be able to reach you about your feedback.
 
 ## Field-by-Field Explanation
-### 1. Contact Permission
-* `Contact Permission` (`contact_permission`, `select_multiple`, optional): This field allows you to indicate whether you have permission to access the contact information of the customer.
 
-### 2. Prophets Score
-* `Prophets Score` (`prophets_score`, `number`, optional): This field is used to rate the service provider's score. Please enter a numerical value between 1 and 10.
+* **Service Type**: The type of curbside service you received, such as curbside or another service.
+* **Service Provider**: The name of the person or location that provided the service, if you know it.
+* **Visit Date**: The date you used the curbside service.
+* **Visit Time**: The time you used the curbside service.
+* **Service Rating**: Your overall rating of the experience: Excellent, Good, Fair, or Poor. This is the only required field.
+* **Net Promoter Score (NPS)**: How likely you are to recommend the service to others, on a scale from 1 to 10.
+* **Comments**: What went well and what could be improved. Be as specific as you are comfortable being.
+* **Contact Permission**: Whether we have permission to contact you about your feedback. Choose No if you prefer not to be contacted.
+* **Customer Name**: Your name, if you want us to know who provided the feedback.
+* **Customer Phone**: A phone number where we can reach you if you granted contact permission.
+* **Customer Email**: An email address where we can reach you if you granted contact permission.
+* **Customer Address**: Optional. Only provide your address if it is relevant to the service you received.
 
-### 3. Contact Number
-* `Contact Number` (`contact_number`, `text`, optional): This field is used to enter the customer's contact number.
+## Before Publishing
 
-### 4. Service Rating
-* `Service Rating` (`service_rating`, `select_one`, optional): This field allows you to rate the service provider's performance. You can select one of the following options:
-	+ Excellent
-	+ Good
-	+ Fair
-	+ Poor
-
-### 5. Contact Email
-* `Contact Email` (`contact_email`, `email`, optional): This field is used to enter the customer's email address.
-
-### 6. Comments
-* `Comments` (`comments`, `text`, optional): This field is used to provide detailed comments and feedback on the service experience.
-
-### 7. Visit Date
-* `Visit Date` (`visit_date`, `date`, optional): This field is used to enter the date of the visit. Please format the date as `YYYY-MM-DD`.
-
-### 8. Visit Time
-* `Visit Time` (`visit_time`, `time`, optional): This field is used to enter the time of the visit. Please format the time as `HH:MM`.
-
-### 9. Service Type
-* `Service Type` (`service_type`, `select_one`, optional): This field allows you to select the type of service provided. You can choose one of the following options:
-	+ Curbside
-	+ Other
-
-### 10. Service Provider
-* `Service Provider` (`service_provider`, `text`, optional): This field is used to enter the name of the service provider.
-
-### 11. Customer Name
-* `Customer Name` (`customer_name`, `text`, optional): This field is used to enter the customer's name.
-
-### 12. Customer Phone
-* `Customer Phone` (`customer_phone`, `text`, optional): This field is used to enter the customer's phone number.
-
-### 13. Customer Email
-* `Customer Email` (`customer_email`, `email`, optional): This field is used to enter the customer's email address.
-
-### 14. Customer Address
-* `Customer Address` (`customer_address`, `text`, optional): This field is used to enter the customer's address.
-
-### 15. Employee Name
-* `Employee Name` (`employee_name`, `text`, optional): This field is used to enter the name of the employee who provided the service.
-
-### 16. Employee Phone
-* `Employee Phone` (`employee_phone`, `text`, optional): This field is used to enter the phone number of the employee who provided the service.
-
-### 17. Employee Email
-* `Employee Email` (`employee_email`, `email`, optional): This field is used to enter the email address of the employee who provided the service.
-
-### 18. Manager Name
-* `Manager Name` (`manager_name`, `text`, optional): This field is used to enter the name of the manager who was involved in the service.
-
-### 19. Manager Phone
-* `Manager Phone` (`manager_phone`, `text`, optional): This field is used to enter the phone number of the manager who was involved in the service.
-
-### 20. Manager Email
-* `Manager Email` (`manager_email`, `email`, optional): This field is used to enter the email address of the manager who was involved in the service.
-
-### 21. Department
-* `Department` (`department`, `text`, optional): This field is used to enter the department that provided the service.
-
-### 22. Job Title
-* `Job Title` (`job_title`, `text`, optional): This field is used to enter the job title of the employee who provided the service.
-
-### 23. Comments
-* `Comments` (`comments`, `text`, optional): This field is used to provide additional comments and feedback on the service experience.
-
-### 24. Rating Note
-* `Rating Note` (`rating_note`, `text`, optional): This field is used to provide additional feedback on the rating.
-
-### 25. Rating Note 2
-* `Rating Note 2` (`rating_note_2`, `text`, optional): This field is used to provide additional feedback on the rating.
+Decide who reviews these responses and how quickly customers can expect a reply, and note that on the form so expectations are clear. Only use the contact information a customer provides for follow-up on their feedback, not for marketing, unless you have separate consent. If you display responses publicly, redact any personal details such as names, phone numbers, or addresses first. This is a feedback form, not a formal complaint or dispute process, so make sure your published contact details point to the right channel for complaints if a customer raises one.
 
 ## Tips
 
-* Ensure that you have the necessary permissions to access the contact information of the customer.
-* Be concise and clear in your feedback to help us understand your experience.
-* If you're unsure about any field or have any questions, feel free to ask.
+- Be specific about what happened and when, so the business can investigate.
+- Only share your contact details if you actually want to be contacted.
+- If your experience was positive, mention the person or location that helped you.

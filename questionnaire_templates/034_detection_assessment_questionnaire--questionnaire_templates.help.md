@@ -1,48 +1,38 @@
-## Purpose
+# Detection Assessment Questionnaire - Help Guide
 
-The purpose of this form is to gather information about the detection process, including its primary goal, key performance indicators, process for tracking and monitoring results, key steps, role of the detection team, handling conflicts, reviewing and updating, and next steps.
+## Purpose
+This questionnaire helps consultants, quality leads, and managers assess how a team or organization runs its detection process - what it catches, how results are measured and tracked, and how the process improves over time. It covers the goal of the detection process, the KPIs used, the key steps and people involved, how disagreements are handled, and the benefits and challenges seen. The responses provide a structured view of the process that can feed into an improvement plan.
 
 ## How To Complete This Form
-
-1. Read each question carefully and answer them thoroughly.
-2. Select the correct options for each question.
-3. Enter any additional information or clarification in the corresponding text fields.
-4. Review your answers before submitting the form.
+1. Start with the overall goal of the detection process and the measures used to judge it.
+2. Describe how results are tracked and select the key stages of the process.
+3. Note the roles involved and how the team handles disagreements.
+4. Select how often the process is reviewed, plus the benefits and challenges observed.
+5. Finish by describing the planned next steps, then submit the questionnaire.
 
 ## Field-by-Field Explanation
 
-* **Introduction**: This is the introduction page of the form, which provides a brief background and overview of the detection process. You can write a short description of the detection process and its purpose here.
-* **What is the primary goal of this detection process?**: This question asks about the main objective of the detection process. Please provide a brief answer in the text field, describing the primary goal of the process.
-* **Question 1 Answer**: This is the answer to Question 1. Please enter a brief description of the primary goal of the detection process in this field.
-* **What are the key performance indicators (KPI) that are used to measure this detection process?**: This question asks you to select multiple KPIs used to measure the detection process. Please choose one or more options from the list provided.
-* **Question 2 Answer 1**: This is the answer to Question 2. Please select one option from the list that best describes the KPIs used to measure the detection process.
-* **Question 2 Answer 2**: This field is for any additional information or clarification regarding the KPIs used to measure the detection process.
-* **What is the process for tracking and monitoring the detection results?**: This question asks about the process of tracking and monitoring the detection results. Please select the date when this process is typically performed, even though it is not a required field.
-* **Question 3 Answer**: This is the answer to Question 3. Please enter any information about the process for tracking and monitoring the detection results.
-* **What are the key steps in the detection process?**: This question asks about the key steps in the detection process. Please choose multiple options from the list provided.
-* **Question 4 Answer 1**: This is the answer to Question 4. Please select one option from the list that best describes the key steps in the detection process.
-* **Question 4 Answer 2**: This field is for any additional information or clarification regarding the key steps in the detection process.
-* **What is the role of the detection team in the overall process?**: This question asks about the role of the detection team in the overall process. Please choose multiple options from the list provided.
-* **Question 5 Answer 1**: This is the answer to Question 5. Please select one option from the list that best describes the role of the detection team.
-* **Question 5 Answer 2**: This field is for any additional information or clarification regarding the role of the detection team.
-* **How do you handle conflicts between team members in the detection process?**: This question asks about how conflicts between team members are handled. Please choose multiple options from the list provided.
-* **Question 6 Answer 1**: This is the answer to Question 6. Please select one option from the list that best describes the method for handling conflicts.
-* **Question 6 Answer 2**: This field is for any additional information or clarification regarding the method for handling conflicts.
-* **How often is the detection process reviewed and updated?**: This question asks about the frequency of reviewing and updating the detection process. Please choose multiple options from the list provided.
-* **Question 7 Answer 1**: This is the answer to Question 7. Please select one option from the list that best describes the frequency of reviewing and updating the process.
-* **Question 7 Answer 2**: This field is for any additional information or clarification regarding the frequency of reviewing and updating the process.
-* **Who is involved in the detection process?**: This question asks about who is involved in the detection process. Please choose multiple options from the list provided.
-* **Question 8 Answer 1**: This is the answer to Question 8. Please select one option from the list that best describes the people involved in the detection process.
-* **Question 8 Answer 2**: This field is for any additional information or clarification regarding the people involved in the detection process.
-* **How do you handle disagreements between team members in the detection process?**: This question asks about how disagreements between team members are handled. Please choose multiple options from the list provided.
-* **Question 9 Answer 1**: This is the answer to Question 9. Please select one option from the list that best describes the method for handling disagreements.
-* **Question 9 Answer 2**: This field is for any additional information or clarification regarding the method for handling disagreements.
-* **What are the benefits of the detection process?**: This question asks about the benefits of the detection process. Please choose multiple options from the list provided.
-* **Question 10 Answer 1**: This is the answer to Question 10. Please select one option from the list that best describes the benefits of the detection process.
-* **Question 10 Answer 2**: This field is for any additional information or clarification regarding the benefits of the detection process.
-* **What are the challenges faced by the detection team?**: This question asks about the challenges faced by the detection team. Please choose multiple options from the list provided.
-* **Question 11 Answer 1**: This is the answer to Question 11. Please select one option from the list that best describes the challenges faced by the detection team.
-* **Question 11 Answer 2**: This field is for any additional information or clarification regarding the challenges faced by the detection team.
-* **What are the next steps in the detection process?**: This question asks about the next steps in the detection process. Please choose multiple options from the list provided.
-* **Question 12 Answer 1**: This is the answer to Question 12. Please select one option from the list that best describes the next steps in the detection process.
-* **Question 12 Answer 2**: This field is for any additional information or clarification regarding the next steps in the detection process.
+* **Detection Assessment Questionnaire**: A note explaining that this form assesses how a detection process is run, measured, and improved.
+* **Primary goal of the detection process**: In a sentence, what the detection process is meant to catch or achieve.
+* **Key performance indicators used**: The measures used to judge how well detection works - for example detection rate, false positive rate, or response time.
+* **How detection results are tracked**: How results are recorded and monitored, such as dashboards, logs, or review meetings.
+* **Key steps in the detection process**: The main stages, such as data collection, monitoring, triage, investigation, escalation, and reporting.
+* **Who is involved in the detection process**: The roles that take part, for example analysts, engineers, managers, or quality assurance.
+* **How disagreements are resolved**: How the team resolves conflicts or disagreements during detection and review.
+* **How often the process is reviewed**: How frequently the detection process is reviewed and updated, from monthly to rarely or never.
+* **Benefits observed**: The benefits the detection process has delivered, such as faster detection or fewer missed cases.
+* **Challenges faced**: The main challenges the team faces, such as false alarms, skill gaps, or tool limitations.
+* **Next steps**: The improvements or changes planned for the detection process.
+
+## Before publishing
+This is a generic assessment template, not a certification, benchmark, or audit tool, and it is not tied to any specific detection method, product, or industry. Before you make it live:
+- Replace or extend the example answer options so the terminology matches your field - fraud detection, quality inspection, network monitoring, and similar processes each have their own vocabulary.
+- Decide who completes the form and how the results are used, since that changes how the questions should be worded.
+- Confirm how responses are stored and shared, and apply your organization's data-handling rules if the form collects sensitive information.
+- Do not present the results as proof of regulatory compliance or industry certification; it is a self-assessment to guide improvement.
+
+## Tips
+* Answer in terms of the detection process as it actually runs today, not the intended design.
+* Give specific examples in the text fields so the assessment is useful.
+* Select all options that apply in the multiple-choice questions.
+* Complete the next-steps question so the assessment closes with concrete improvements.

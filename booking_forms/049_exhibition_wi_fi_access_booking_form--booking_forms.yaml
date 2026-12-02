@@ -1,75 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: exhibition_wi_fi_access_booking_form
+    title: Exhibition Wi-Fi Access Booking Form
     pages:
     - id: 1
-      name: title
-      label: Exhibition Wi-Fi Access Booking Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: event_name
-      label: event_name
-      hint: null
+      label: Event Name
+      hint: The exhibition or trade show requiring Wi-Fi access.
       type: text
-      options: []
-      required: false
-    - id: 3
-      name: event_start_date
-      label: event_start_date
-      hint: null
-      type: date
       options: []
       required: true
+    - id: 2
+      name: exhibitor_name
+      label: Exhibitor or Company Name
+      hint: As it appears in the exhibitor directory.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: booth_number
+      label: Booth or Stand Number
+      hint: Your assigned booth, stand, or hall location.
+      type: text
+      options: []
+      required: false
     - id: 4
-      name: event_end_date
-      label: event_end_date
-      hint: null
+      name: event_start_date
+      label: Event Start Date
+      hint: First day you need Wi-Fi access.
       type: date
       options: []
       required: true
     - id: 5
-      name: exhibitor_name
-      label: exhibitor_name
-      hint: null
-      type: text
+      name: event_end_date
+      label: Event End Date
+      hint: Last day you need Wi-Fi access.
+      type: date
       options: []
       required: true
     - id: 6
       name: device_details
-      label: device_details
-      hint: null
+      label: Device Details
+      hint: Number and type of devices, e.g. 2 laptops, 1 POS terminal, 3 phones.
       type: text
       options: []
       required: true
     - id: 7
-      name: usage_agreement
-      label: usage_agreement
-      hint: null
-      type: text
-      options: []
+      name: wi_fi_package
+      label: Wi-Fi Package Requested
+      hint: Choose the level that matches your expected usage.
+      type: select_one
+      options:
+      - Basic Browsing (email, web)
+      - Standard (presentations, video calls)
+      - High Bandwidth (streaming, large uploads, demos)
       required: true
     - id: 8
+      name: usage_agreement
+      label: Usage Agreement
+      hint: Confirm you have read the fair-use and security policy for the venue network.
+      type: select_one
+      options:
+      - I agree to the Wi-Fi fair-use and security policy
+      - I do not agree
+      required: true
+    - id: 9
       name: email
-      label: email
-      hint: null
+      label: Contact Email
+      hint: For network credentials and support updates.
       type: email
       options: []
       required: true
-    - id: 9
+    - id: 10
       name: phone
-      label: phone
-      hint: null
+      label: Contact Phone
+      hint: Optional mobile for on-site support during the event.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 11
       name: notes
-      label: notes
-      hint: null
+      label: Additional Notes
+      hint: Special requirements such as static IP, private SSID, or setup assistance.
       type: text
       options: []
       required: false

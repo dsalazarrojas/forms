@@ -1,34 +1,69 @@
-# messaging_coordination_survey - Help Guide
+# Team Messaging and Coordination Survey - Help Guide
+
 ## Purpose
-The "messaging_coordination_survey" form is designed to collect information for internal business messaging and coordination purposes. It helps to understand the effectiveness of current messaging and coordination tools, identify areas for improvement, and provide suggestions for better communication and collaboration.
+
+This survey maps how teams actually communicate day to day and pinpoints where messages get lost, delayed, or duplicated across the organization. It is completed by any employee who works with a team — individual contributors and managers alike. Responses cover which tool carries most daily messaging, how well current tools work, real examples of coordination failures, and concrete suggestions. The operations team uses the results to decide on tooling changes, channel conventions, and cross-team handoff fixes.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Start on the "Introduction" page, where you can provide a brief overview of your team's current messaging and coordination practices.
-2. Answer all required questions, which are marked with an asterisk (\*).
-3. For each question, provide as much detail as possible in the text fields.
-4. Select the correct option for the "messaging_tool" question.
-5. Enter your email address and phone number in the required fields.
+1. Read the introduction and privacy notes.
+2. Rate your messaging tools overall on a 1-5 scale (required).
+3. Name your team's primary messaging tool (required).
+4. Describe a recent real example of a message getting lost or duplicated.
+5. Tell us the one change that would most reduce miscommunication for you.
+6. List the channels your team uses daily and explain where cross-team handoffs break down.
+7. Add any specific tool or process suggestions, plus your team size and work setup.
+8. Leave contact details only if you are open to a follow-up conversation.
 
 ## Field-by-Field Explanation
-* **Introduction** (page 1): A brief overview of your team's current messaging and coordination practices.
-* **Tools Rating** (page 2): Rate the effectiveness of your current messaging and coordination tools. Please select a number from 1 to 10.
-* **Challenges** (page 3): List any challenges you are currently facing with messaging and coordination.
-* **Improvements** (page 4): Suggest any improvements you would like to see in your messaging and coordination practices.
-* **Communication** (page 5): Describe your current communication methods and frequency.
-* **Collaboration** (page 6): Describe your current collaboration methods and frequency.
-* **Suggestions** (page 7): Provide any suggestions for improving messaging and coordination.
-* **Team Size** (page 8): Estimate the size of your team.
-* **Team Location** (page 9): Describe your team's location.
-* **Messaging Tool** (page 10): Select the messaging tool you currently use.
-* **Email** (page 11): Enter your email address. (Required)
-* **Phone** (page 12): Enter your phone number. (Required)
-* **Notes** (page 13): Provide any additional comments or notes about your messaging and coordination practices.
+
+### 1. **About This Survey** (note)
+* Explains purpose, length, and that operations owns the results.
+
+### 2. **Current Messaging Tools Rating (1-5)** (required, number)
+* Overall effectiveness of your messaging tools: 1 is poor, 5 is excellent.
+
+### 3. **Coordination Challenges** (optional)
+* A recent concrete example of lost, delayed, or duplicated communication.
+
+### 4. **What Would Improve Coordination** (optional)
+* The single tools-or-habits change that would help you most.
+
+### 5. **How Your Team Communicates Today** (optional)
+* The channels your team actually uses daily and what each is for.
+
+### 6. **Cross-Team Collaboration** (optional)
+* How information reaches other teams and where that handoff fails.
+
+### 7. **Tool or Process Suggestions** (optional)
+* Specific tools, integrations, or process changes to consider.
+
+### 8. **Team Size** (number)
+* Number of people on your immediate team.
+
+### 9. **Team Work Setup** (optional)
+* Remote, hybrid, one office, or multiple sites.
+
+### 10. **Primary Messaging Tool** (required, select one)
+* The tool carrying most day-to-day messaging: Slack, Teams, Google Chat, Discord, consumer chat apps, email, or other.
+
+### 11. **Work Email** (optional)
+* Used only for follow-up questions about your answers.
+
+### 12. **Phone Number** (optional)
+* Only if you prefer discussing your feedback by phone.
+
+### 13. **Privacy Note** (note)
+* Individual responses stay with the operations team; reported results are summarized anonymously.
 
 ## Tips
-* Make sure to answer all required questions to ensure accurate results.
-* Provide as much detail as possible in the text fields.
-* Select the correct option for the "messaging_tool" question.
-* Double-check your email and phone number for accuracy.
-* Use this form for internal business communication and coordination purposes only.
+
+* Use a real recent example in the challenges field — specifics ("the launch checklist sat in DMs for three days") drive actual fixes.
+* Answer for what your team does today, not what policy says should happen.
+* If your team splits across several tools, name the one where most messages land as primary.
+
+## Before Publishing
+
+* Decide on anonymity before launch and say so in the invitation: candid criticism of tools only surfaces when people trust that individual responses will not be quoted back to their managers.
+* Make sure the primary-tool option list matches the tools actually licensed and used in your organization; add or remove options so no one is forced into "Other" unnecessarily.
+* Route results to a named owner with a review date — a coordination survey whose findings sit unread teaches employees that feedback changes nothing.

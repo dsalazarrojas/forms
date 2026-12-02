@@ -4,184 +4,138 @@ inputSchema:
     title: Daily Office Cleaning Checklist
     pages:
     - id: 1
-      name: office_cleaning_checklist
-      label: office_cleaning_checklist
-      hint: null
+      name: cleaner_name
+      label: Cleaner Name
+      hint: Enter your name as the person completing this checklist.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: cleaning_items
-      label: cleaning_items
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: cleaning_date
+      label: Cleaning Date
+      hint: Select the date the cleaning was performed.
+      type: date
+      options: []
       required: true
     - id: 3
-      name: cleaning_frequency
-      label: cleaning_frequency
-      hint: null
-      type: text
-      options: []
+      name: shift
+      label: Shift
+      hint: Select the shift during which the cleaning was completed.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Overnight
       required: false
     - id: 4
-      name: office_hours
-      label: office_hours
-      hint: null
-      type: time
+      name: office_location
+      label: Office Location
+      hint: Enter the office or area of the building being cleaned, for example Third floor or Main lobby.
+      type: text
       options: []
       required: true
     - id: 5
-      name: assigned_user
-      label: assigned_user
-      hint: null
+      name: empty_trash
+      label: Empty Trash and Recycling Bins
+      hint: Confirm the trash and recycling bins were emptied.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 6
-      name: created_at
-      label: created_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: updated_at
-      label: updated_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: completed_at
-      label: completed_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: clean_desk_surfaces
+      label: Clean Desk and Work Surfaces
+      hint: Confirm desks and work surfaces were wiped down.
       type: select_one
       options:
-      - Chatbot 1
-      - Chatbot 2
-      - Chatbot 3
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: wipe_shared_equipment
+      label: Wipe Shared Equipment
+      hint: Confirm shared items such as printers, phones, and door handles were wiped down.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: vacuum_floors
+      label: Vacuum Carpets and Floors
+      hint: Confirm the carpets and floors were vacuumed.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: mop_hard_floors
+      label: Mop Hard Floors
+      hint: Confirm hard floors were swept and mopped.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: clean_restrooms
+      label: Clean and Restock Restrooms
+      hint: Confirm the restrooms were cleaned and supplies restocked.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: clean_breakroom
+      label: Clean Kitchen and Breakroom
+      hint: Confirm the kitchen or breakroom surfaces, sink, and coffee area were cleaned.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: clean_windows_mirrors
+      label: Clean Interior Windows and Mirrors
+      hint: Confirm interior windows and mirrors were cleaned.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: office_location
-      label: office_location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: restock_supplies
+      label: Restock Cleaning Supplies
+      hint: Confirm cleaning supplies such as soap, paper towels, and toilet paper were restocked.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: office_name
-      label: office_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: report_issues
+      label: Report Maintenance or Supply Issues
+      hint: Confirm any damage, broken items, or supply shortages were reported to the supervisor.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 15
-      name: office_type
-      label: office_type
-      hint: null
+      name: issues_notes
+      label: Issues or Notes
+      hint: Describe any issues found during the shift, including tasks that could not be completed.
       type: text
       options: []
       required: false
     - id: 16
-      name: office_hours_start
-      label: office_hours_start
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: office_hours_end
-      label: office_hours_end
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: office_hours
-      label: office_hours
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: assigned_date
-      label: assigned_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: assigned_time
-      label: assigned_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: assigned_day
-      label: assigned_day
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: assigned_shift
-      label: assigned_shift
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: assigned_team
-      label: assigned_team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: assigned_user_name
-      label: assigned_user_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: notes
-      hint: null
+      name: supervisor_signoff
+      label: Supervisor Sign-Off
+      hint: "For the supervisor: sign to confirm this checklist was reviewed."
       type: note
       options: []
       required: false

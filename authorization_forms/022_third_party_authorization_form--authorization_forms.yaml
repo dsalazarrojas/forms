@@ -15,58 +15,130 @@ inputSchema:
     title: Third Party Authorization Form
     pages:
     - id: 1
-      name: third_party_authorization_form
-      label: Third Party Authorization
-      hint: null
+      name: authorizer_first_name
+      label: Authorizer First Name
+      hint: The person giving permission must enter their own first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: third_party_name
-      label: Third Party Name
-      hint: null
+      name: authorizer_last_name
+      label: Authorizer Last Name
+      hint: The person giving permission must enter their own last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: third_party_email
-      label: Third Party Email
-      hint: null
+      name: authorizer_phone
+      label: Authorizer Phone Number
+      hint: A phone number where the authorizer can be reached for verification.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: authorizer_email
+      label: Authorizer Email Address
+      hint: The email address associated with the account or record being authorized.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: third_party_address
-      label: Third Party Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: third_party_city
-      label: Third Party City
-      hint: null
+      name: third_party_name
+      label: Third Party Name
+      hint: The company or individual being authorized to receive information.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: third_party_province
-      label: Third Party Province
-      hint: null
-      type: text
+      name: third_party_email
+      label: Third Party Email
+      hint: The email address where the third party should receive the information.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: third_party_postal_code
-      label: Third Party Postal Code
-      hint: null
+      name: third_party_address
+      label: Third Party Street Address
+      hint: The third party's street address for mailing purposes.
       type: text
       options: []
       required: false
     - id: 8
-      name: third_party_phone
-      label: Third Party Phone
-      hint: null
+      name: third_party_city
+      label: Third Party City
+      hint: The city portion of the third party's mailing address.
       type: text
       options: []
       required: false
+    - id: 9
+      name: third_party_province
+      label: Third Party State or Province
+      hint: The state or province portion of the third party's mailing address.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: third_party_postal_code
+      label: Third Party Postal Code
+      hint: The postal or ZIP code of the third party's mailing address.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: third_party_phone
+      label: Third Party Phone Number
+      hint: A phone number for the third party.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: information_authorized
+      label: What Information May Be Shared?
+      hint: Describe exactly which records or information the third party is allowed to access or receive.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: purpose
+      label: Purpose of Authorization
+      hint: Why is the information being shared? For example, a background check or loan application.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: authorization_period
+      label: How Long Does This Authorization Last?
+      hint: Select how long the permission stays in effect.
+      type: select_one
+      options:
+      - One-time release
+      - 30 days
+      - 90 days
+      - 12 months
+      - Until I revoke it in writing
+      required: true
+    - id: 15
+      name: revocation_note
+      label: I Understand I Can Revoke This Authorization
+      hint: Select "Yes" to confirm you understand you can withdraw this permission at any time in writing.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: consent_confirmation
+      label: I Authorize the Release of the Information Listed Above
+      hint: Select "Yes" to formally authorize the sharing of the information you described.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 17
+      name: authorization_date
+      label: Date of Authorization
+      hint: The date this authorization is being given.
+      type: date
+      options: []
+      required: true

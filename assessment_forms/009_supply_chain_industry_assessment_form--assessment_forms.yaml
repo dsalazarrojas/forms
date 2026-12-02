@@ -1,102 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: supply_chain_industry_assessment_form
+    title: Supply Chain Industry Assessment Form
     pages:
     - id: 1
-      name: supply_chain_industry_assessment
-      label: supply_chain_industry_assessment
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the legal or trading name of the company being assessed
       type: text
       options: []
       required: true
     - id: 2
-      name: business_name
-      label: business_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: industry_sector
-      label: supply_chain_industry_sector
-      hint: null
+      label: Primary Industry Sector
+      hint: Select the sector that best describes the company's main activity
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Manufacturing
+      - Retail and Distribution
+      - Food and Beverage
+      - Pharmaceuticals and Healthcare
+      - Electronics and Technology
+      - Automotive
+      - Other
       required: true
-    - id: 4
+    - id: 3
       name: location
-      label: location
-      hint: null
+      label: Primary Operating Location
+      hint: Enter the city and country of the main facility or headquarters
       type: text
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: assessment_date
-      label: assessment_date
-      hint: null
+      label: Assessment Date
+      hint: Select the date the assessment is being conducted
       type: date
       options: []
       required: true
-    - id: 6
+    - id: 5
       name: contact_person
-      label: contact_person
-      hint: null
+      label: Contact Person Name
+      hint: Enter the name of the person responsible for supply chain operations
       type: text
+      options: []
+      required: true
+    - id: 6
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address of the contact person
+      type: email
       options: []
       required: true
     - id: 7
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Contact Phone
+      hint: Enter the phone number where the contact person can be reached
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
+      name: company_description
+      label: Brief Company Description
+      hint: In one or two sentences, describe what the company produces or distributes
+      type: text
       options: []
       required: false
     - id: 9
-      name: industry_type
-      label: industry_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: company_description
-      label: company_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: company_size
-      label: company_size
-      hint: null
+      label: Company Size
+      hint: Select the range that best matches total employee count
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Fewer Than 50 Employees
+      - 50 to 250 Employees
+      - 251 to 1,000 Employees
+      - More Than 1,000 Employees
       required: true
+    - id: 10
+      name: supply_chain_maturity
+      label: Supply Chain Maturity
+      hint: Select the statement that best describes current supply chain practices
+      type: select_one
+      options:
+      - Ad Hoc — Processes Are Informal and Reactive
+      - Developing — Some Documented Processes, Gaps Remain
+      - Managed — Documented and Measured Processes
+      - Optimized — Continuously Improved and Integrated
+      required: true
+    - id: 11
+      name: key_challenges
+      label: Key Supply Chain Challenges
+      hint: Select all challenges currently affecting operations
+      type: select_multiple
+      options:
+      - Supplier Reliability
+      - Transportation and Logistics Costs
+      - Inventory Management
+      - Demand Forecasting
+      - Regulatory or Customs Complexity
+      - Technology or Data Visibility
+      required: false
     - id: 12
       name: assessment_comments
-      label: assessment_comments
-      hint: null
+      label: Assessor Comments
+      hint: Add any observations, risks, or recommendations from this assessment
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: notes
-      label: notes
-      hint: null
-      type: note
       options: []
       required: false

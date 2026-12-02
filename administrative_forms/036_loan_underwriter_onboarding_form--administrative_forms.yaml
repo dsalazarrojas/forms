@@ -1,64 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: loan_underwriter_onboarding_form
+    title: Loan Underwriter Onboarding Form
     pages:
     - id: 1
-      name: new_loan_underwriter_form
-      label: New Loan Underwriter Form
-      hint: null
-      type: note
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on professional credentials.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: loan_underwriting_qualifications
-      label: Loan Underwriting Qualifications
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email
+      label: Work Email
+      hint: Enter your work email for onboarding correspondence.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: years_of_experience
-      label: Years of Experience
-      hint: null
-      type: number
+      name: phone
+      label: Phone Number
+      hint: Enter your daytime phone number.
+      type: text
       options: []
       required: false
     - id: 4
-      name: certification
-      label: Certification
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: years_of_experience
+      label: Years of Underwriting Experience
+      hint: Enter the number of years you have worked in loan underwriting.
+      type: number
+      options: []
+      required: true
     - id: 5
-      name: underwriting_training
-      label: Underwriting Training
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: prior_employer
+      label: Most Recent Employer
+      hint: Enter the name of your most recent employer in lending or underwriting.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: onboarding_status
-      label: Onboarding Status
-      hint: null
-      type: select_one
+      name: certifications
+      label: Professional Certifications
+      hint: Select all certifications you currently hold.
+      type: select_multiple
       options:
-      - Active
-      - Inactive
+      - Direct Endorsement (DE)
+      - Certified Underwriter
+      - NMLS Licensed
+      - Other Professional Certification
+      - None Currently
       required: false
     - id: 7
-      name: onboarding_completed
-      label: Onboarding Completed
-      hint: null
+      name: underwriting_training
+      label: Completed Training
+      hint: Select all onboarding or underwriting training you have completed.
+      type: select_multiple
+      options:
+      - Company Underwriting Policy Training
+      - Compliance and Fair Lending Training
+      - Systems and Tools Training
+      - None Yet
+      required: false
+    - id: 8
+      name: loan_types
+      label: Loan Types Qualified to Underwrite
+      hint: Select all loan types you are qualified to underwrite.
+      type: select_multiple
+      options:
+      - Conventional
+      - FHA
+      - VA
+      - USDA
+      - Jumbo
+      - Other
+      required: true
+    - id: 9
+      name: start_date
+      label: Proposed Start Date
+      hint: Select your proposed start date for underwriting duties.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: onboarding_status
+      label: Onboarding Status
+      hint: Select your current onboarding stage.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Application Submitted
+      - In Progress
+      - Pending Verification
+      - Completed
+      required: true
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context about availability, references, or special requirements.
+      type: text
+      options: []
       required: false

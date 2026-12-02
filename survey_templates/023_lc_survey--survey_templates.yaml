@@ -1,62 +1,48 @@
 inputSchema:
   type: object
   properties:
-    title: lc_survey
+    title: Survey Template Registration Form
     pages:
     - id: 1
-      name: form_title
-      label: title
-      hint: null
+      name: template_name
+      label: Template Name
+      hint: Give your survey template a clear, descriptive name.
       type: text
       options: []
       required: true
     - id: 2
-      name: form_description
-      label: description
-      hint: description of this form
+      name: template_description
+      label: Template Description
+      hint: Explain what this survey measures and who it is intended for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form_phone
-      label: phone
-      hint: null
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Enter the phone number of the survey owner so we can reach you with questions.
       type: text
       options: []
       required: false
     - id: 4
-      name: form_survey_type
-      label: survey type
-      hint: null
+      name: delivery_method
+      label: Delivery Method
+      hint: Select how respondents will take this survey.
       type: select_one
       options:
-      - phone
-      - physical
-      required: false
+      - Phone survey
+      - Physical paper survey
+      required: true
     - id: 5
-      name: form_category
-      label: category
-      hint: null
+      name: survey_category
+      label: Survey Category
+      hint: Select all categories that fit this survey template.
       type: select_multiple
       options:
-      - Survey Templates
+      - Customer Feedback
+      - Employee Engagement
+      - Event Evaluation
+      - Product Research
+      - Market Research
       - Other
-      required: false
-    - id: 6
-      name: form_category_1
-      label: category_1
-      hint: null
-      type: select_one
-      options:
-      - Template 1
-      - Template 2
-      required: false
-    - id: 7
-      name: form_category_2
-      label: category_2
-      hint: null
-      type: select_one
-      options:
-      - Template 3
-      - Template 4
-      required: false
+      required: true

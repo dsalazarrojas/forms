@@ -1,65 +1,76 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Giving Tree Participation Form
     pages:
     - id: 1
-      name: name
-      label: Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name so the giving tree coordinator can contact you about your participation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter a valid email address to receive updates and gift drop-off details.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: donation
-      label: Donation
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: participation_type
+      label: How Would You Like to Participate?
+      hint: Choose how you want to take part in the giving tree program.
+      type: select_one
+      options:
+      - Adopt a Gift Tag
+      - Make a Monetary Donation
+      - Volunteer to Wrap or Deliver
+      - Not Sure Yet
+      required: true
     - id: 4
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: gift_count
+      label: Number of Gift Tags
+      hint: If you are adopting gift tags, enter how many you would like to take.
+      type: number
       options: []
       required: false
     - id: 5
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: name
-      label: Name
-      hint: null
+      name: gift_preferences
+      label: Gift Preferences
+      hint: Note any preferences, such as a requested age range or gender listed on the tag, so we can match you with the right tags.
       type: text
       options: []
       required: false
-    - id: 7
-      name: donation
-      label: Donation
-      hint: null
+    - id: 6
+      name: donation_amount
+      label: Donation Amount
+      hint: If you are donating money, enter the amount in your local currency.
       type: number
       options: []
       required: false
+    - id: 7
+      name: drop_off_date
+      label: Gift Drop-Off Date
+      hint: Enter the date you plan to return the wrapped gift or drop off your donation.
+      type: date
+      options: []
+      required: false
     - id: 8
-      name: frequency
-      label: Frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Never
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the coordinator should know about your participation.
+      type: text
+      options: []
       required: false

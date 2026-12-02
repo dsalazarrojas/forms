@@ -1,35 +1,25 @@
-# emergency_contact_form_template - Help Guide
+# Emergency Contact Information Form - Help Guide
 ## Purpose
-The purpose of this form is to collect emergency contact information from owners or individuals who may need to be contacted in case of an emergency.
+This form collects the name, phone number, and address of a person or their representative, plus the details of the emergency contact we should reach if something happens. Organizations such as schools, gyms, workplaces, and youth programs use it during enrollment or sign-up. It collects your own contact information, your emergency contact's name and phone, and any notes staff should know when contacting them.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the "Emergency Contact Name" field with the owner's or individual's name.
-2. Enter the "Owner Phone" field with the owner's or individual's phone number.
-3. Enter the "Emergency Contact Name" field with the name of the emergency contact person (if applicable).
-4. Enter the "Owner Phone" field with the phone number of the emergency contact person (if applicable).
-5. Select the category of the emergency contact from the "Emergency Contact Category" dropdown (Fire, Police, or Medical).
-6. Add any additional information about the emergency contact in the "Emergency Contact Note" field (optional).
-7. Select the category of the owner/individual from the "Category" dropdown (Business or Residential).
-8. Enter the "Emergency Contact Address" field with the address of the emergency contact person (if applicable).
-9. Enter the "Emergency Contact City" field with the city of the emergency contact person (if applicable).
-10. Enter the "Emergency Contact State" field with the state of the emergency contact person (if applicable).
-11. Enter the "Emergency Contact Zip" field with the zip code of the emergency contact person (if applicable).
+1. Enter your full name, your phone number, and your email address.
+2. Provide your street address, city, state, and ZIP code.
+3. In the emergency contact fields, enter the name and phone number of the person to call in an emergency.
+4. Select how that person is related to you.
+5. Optionally, add notes with anything staff should know, and choose the priority for who to contact first.
 
 ## Field-by-Field Explanation
-* **Emergency Contact Name** (`emergency_contact_name`, `text`, required): Enter the name of the emergency contact person.
-* **Owner Phone** (`owner_phone`, `text`, required): Enter the phone number of the owner or individual.
-* **Emergency Contact Name** (`emergency_contact_name`, `text`, optional): Enter the name of the emergency contact person (if applicable).
-* **Owner Phone** (`owner_phone`, `text`, required): Enter the phone number of the owner or individual.
-* **Emergency Contact Category** (`emergency_contact_category`, `select_one`, optional): Select the category of the emergency contact (Fire, Police, or Medical).
-* **Emergency Contact Note** (`emergency_contact_note`, `text`, optional): Add any additional information about the emergency contact person.
-* **Emergency Contact Category** (`emergency_contact_category`, `select_one`, optional): Select the category of the owner/individual (Business or Residential).
-* **Emergency Contact Address** (`emergency_contact_address`, `text`, optional): Enter the address of the emergency contact person (if applicable).
-* **Emergency Contact City** (`emergency_contact_city`, `text`, optional): Enter the city of the emergency contact person (if applicable).
-* **Emergency Contact State** (`emergency_contact_state`, `text`, optional): Enter the state of the emergency contact person (if applicable).
-* **Emergency Contact Zip** (`emergency_contact_zip`, `text`, optional): Enter the zip code of the emergency contact person (if applicable).
-* **Relationship** (`emergency_contact_relationship`, `text`, optional): Enter the relationship between the owner/individual and the emergency contact person.
-* **Relationship** (`emergency_contact_relationship`, `text`, optional): This field is a duplicate of the previous "Relationship" field and is intended for redundancy. Please ignore this field.
-* **Emergency Contact Additional Info** (`emergency_contact_additional_info`, `text`, optional): Add any additional information about the emergency contact person.
-* **Category** (`category`, `select_one`, required): Select the category of the owner/individual (Business or Residential).
+* **Your Full Name** (text, required): The name of the person this record belongs to.
+* **Your Phone Number** (text, required): Your primary phone number.
+* **Your Email Address** (email, optional): An email where you can be reached.
+* **Your Street Address** (text, optional): The full street address on file.
+* **City, State, ZIP** (text, optional): The city, state, and ZIP portion of the address.
+* **Emergency Contact Name** (text, required): The person to contact in an emergency.
+* **Emergency Contact Phone** (text, required): The phone number of that contact.
+* **Contact Relationship** (select_one): The relationship of the contact - spouse or partner, parent, child, sibling, other relative, or friend.
+* **Emergency Contact Notes** (text, optional): Any notes staff should know, such as when the contact is available.
+* **Contact Priority** (select_one): Whether the emergency contact, 911, or a family member should be reached first.
+
+## Before Publishing
+Review how this information will be stored and who can see it before going live. Emergency and phone data is personally identifiable, so it should be stored securely and accessed only by people who may actually be contacting someone during an emergency. Do not display the forms on a public page, and be careful posting any of the fields (names, phone numbers, or addresses) anywhere visible. Tell respondents how long you keep the record and make sure they understand their contact may be reached during an emergency by signing up. This form collects contact information only - it is not a substitute for a public emergency service, so consider an on-page note telling visitors to always call 911 in a life-threatening emergency. If the form is used for minors, make sure the parent or guardian is the one filling it out rather than the participant.

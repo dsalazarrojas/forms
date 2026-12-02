@@ -1,43 +1,29 @@
 # Mortgage Payoff Statement Request Form - Help Guide
+
 ## Purpose
-The Mortgage Payoff Statement Request Form is used to gather information from customers to facilitate the request process for a mortgage payoff statement.
+
+This form is used by borrowers to request an official payoff statement for their mortgage. The lender or servicer uses the information to identify the loan, calculate the amount needed to satisfy the mortgage as of a specific date, and deliver the statement to the borrower. It is intended for mortgage account holders or their authorized representatives.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields:
-	* `customer_name`
-	* `customer_email`
-	* `customer_phone`
-	* `account_number`
-	* `mortgage_number`
-	* `pay_off_statement_request_date` (note: this is the date of the pay-off statement request)
-2. Choose the correct request type from the `pay_off_statement_request` field.
-3. Optionally, select the desired date and time for the pay-off statement request.
+Enter your name and contact email exactly as they appear on the mortgage account, then provide the property address and loan number. Select the reason for the request and the date for which the payoff should be calculated, choose a delivery method, and authorize the release. Sign with your legal name and date before submitting.
 
 ## Field-by-Field Explanation
-* **form_title**: This field is not required but is a good place to put the name of the form for reference.
-* **customer_name**: Enter the customer's name as it appears on their account.
-* **customer_email**: Enter the customer's email address.
-* **customer_phone**: Enter the customer's phone number.
-* **account_number**: Enter the customer's account number.
-* **mortgage_number**: Enter the customer's mortgage number.
-* **pay_off_statement_request_date**: Enter the date the pay-off statement request is being made (e.g. 2022-01-01). 
-* **pay_off_statement_request_date_2**: This field is for the second date of the pay-off statement request and is optional.
-* **loan_number**: This is the customer's loan number.
-* **mortgage_pay_off_statement_request**: Select "Yes" to request a pay-off statement.
-* **jotform_submission_id**: This is an automatically generated unique identifier and does not need to be filled in.
-* **page_number**: Enter the page number.
-* **mortgage_number**: Enter the mortgage number.
-* **pay_off_statement_request**: Select the type of pay-off statement request (e.g. Payoff Statement Request 1).
-* **loan_number**: Enter the loan number.
-* **submit**: Click this button to submit the form.
-* **date**: Enter the date of the pay-off statement request.
-* **time**: Enter the time of the pay-off statement request (note: only if the date field is filled in).
-* **select_one**: Select "Yes" or "No" for the pay-off statement request status.
-* **submit**: Click this button to submit the form.
 
-## Tips
-* Make sure to fill in all required fields.
-* If you are unsure of any information, contact the account holder.
-* The date and time fields are only required if the request type is selected as such.
+* **Borrower Name** (text, required): Enter the primary borrower's full legal name matching the mortgage documents.
+* **Borrower Email** (email, required): Enter the email where the payoff statement should be delivered.
+* **Borrower Phone** (text, optional): Enter a phone number if the servicer needs to clarify details.
+* **Property Address** (text, required): Enter the full street address, city, state, and ZIP of the mortgaged property.
+* **Loan Number** (text, required): Enter the loan number from your monthly statement. Double-check digits to avoid delays.
+* **Account Number** (text, optional): If your servicer uses a separate account number, enter it here; otherwise leave blank.
+* **Reason for Payoff Request** (select one, required): Choose Refinance, Property Sale, Early Payoff, or Other.
+* **Requested Payoff Date** (date, required): Select the effective payoff date. Interest is calculated through this date, so choose carefully.
+* **Delivery Method** (select one, required): Select Email, Mail, Fax, or Secure Portal based on how you want to receive the statement.
+* **Additional Instructions** (text, optional): Provide alternate mailing details or special handling notes, if needed.
+* **Authorization to Release Payoff Information** (select one, required): Select Yes to authorize the servicer to release payoff information to you at the contact above.
+* **Authorized Signature Name** (text, required): Type your full legal name as your electronic signature authorizing the request.
+* **Signature Date** (date, required): Select today's date.
+
+## Before publishing
+
+This form collects sensitive financial information — host it over HTTPS, limit access to authorized servicing staff, and do not store loan numbers longer than needed under your data retention policy. A payoff statement is an informational quote as of a specific date, not a guarantee that funds, fees, or recording costs will remain unchanged; include your standard disclaimer about per-diem interest, late fees, and expiration of the quote. Require identity verification before releasing payoff figures, especially for third-party requests, and remove any pre-filled loan numbers from the published template. Have compliance review the language for your jurisdiction before use, and do not imply regulatory approval or that submission guarantees loan satisfaction.

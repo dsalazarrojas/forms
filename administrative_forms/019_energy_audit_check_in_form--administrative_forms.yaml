@@ -1,198 +1,168 @@
 inputSchema:
   type: object
   properties:
-    title: energy_audit_check_in_form
+    title: Energy Audit Check-In Form
     pages:
     - id: 1
-      name: energy_audit_check_in_form
-      label: energy_audit_check_in_form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: building_name
-      label: building_name
-      hint: null
+      label: Building Name
+      hint: Enter the official name of the building being audited
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: building_address
+      label: Building Address
+      hint: Street address, city, and ZIP for the audit site
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: building_type
-      label: building_type
-      hint: null
+      label: Building Type
+      hint: Select the category that best describes this building
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Office
+      - Residential
+      - Mixed-Use
+      - Industrial
+      - Educational
+      - Healthcare
+      - Retail
+      - Other
+      required: true
+    - id: 4
+      name: building_square_footage
+      label: Approximate Square Footage
+      hint: Total conditioned area in square feet (numbers only)
+      type: number
+      options: []
       required: false
     - id: 5
-      name: building_square_footage
-      label: building_square_footage
-      hint: null
+      name: year_built
+      label: Year Built
+      hint: Four-digit year the building was originally constructed
       type: number
       options: []
       required: false
     - id: 6
-      name: building_age
-      label: building_age
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: number_of_floors
+      label: Number of Floors
+      hint: Above-grade floors served by HVAC
+      type: number
+      options: []
       required: false
     - id: 7
-      name: number_of_floors
-      label: number_of_floors
-      hint: null
+      name: number_of_units
+      label: Number of Units or Occupants
+      hint: Dwelling units, offices, or typical daily occupants
       type: number
       options: []
       required: false
     - id: 8
-      name: number_of_units
-      label: number_of_units
-      hint: null
-      type: number
+      name: owner_name
+      label: Building Owner Name
+      hint: Legal owner or authorized representative
+      type: text
       options: []
       required: false
     - id: 9
-      name: building_year_built
-      label: building_year_built
-      hint: null
-      type: date
+      name: manager_name
+      label: Building Manager Name
+      hint: Day-to-day contact for audit scheduling
+      type: text
       options: []
       required: false
     - id: 10
-      name: building_year_renovated
-      label: building_year_renovated
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: building_owner
-      label: building_owner
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Best email to send the audit schedule and report
       type: email
+      options: []
+      required: true
+    - id: 11
+      name: contact_phone
+      label: Contact Phone
+      hint: Mobile or office number where you can be reached on audit day
+      type: text
       options: []
       required: false
     - id: 12
-      name: building_manager
-      label: building_manager
-      hint: null
-      type: text
-      options: []
+      name: heating_system
+      label: Primary Heating System
+      hint: Main system used to heat the building
+      type: select_one
+      options:
+      - Forced Air Furnace
+      - Boiler / Radiators
+      - Heat Pump
+      - Electric Baseboard
+      - District Heating
+      - Other
       required: false
     - id: 13
-      name: building_contact_phone_number
-      label: building_contact_phone_number
-      hint: null
-      type: text
-      options: []
+      name: heating_fuel
+      label: Primary Heating Fuel
+      hint: Dominant fuel for heating
+      type: select_one
+      options:
+      - Natural Gas
+      - Electricity
+      - Oil
+      - Propane
+      - District Steam/Hot Water
+      - Other
       required: false
     - id: 14
-      name: building_notes
-      label: building_notes
-      hint: null
-      type: note
-      options: []
+      name: cooling_system
+      label: Primary Cooling System
+      hint: Main system used to cool the building
+      type: select_one
+      options:
+      - Central AC
+      - Heat Pump
+      - Chiller
+      - Window / PTAC Units
+      - None
+      - Other
       required: false
     - id: 15
-      name: building_energy_usage_data
-      label: building_energy_usage_data
-      hint: null
-      type: select_multiple
+      name: hot_water_system
+      label: Domestic Hot Water System
+      hint: How hot water is produced
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Tank Water Heater
+      - Tankless / On-Demand
+      - Boiler with Indirect Tank
+      - Heat Pump Water Heater
+      - District Hot Water
+      - Other
       required: false
     - id: 16
-      name: building_electricity_cost
-      label: building_electricity_cost
-      hint: null
-      type: number
-      options: []
+      name: utility_data_available
+      label: Utility Data Available
+      hint: Check all utility bills or interval data you can share with the auditor
+      type: select_multiple
+      options:
+      - Electricity Bills (12 months)
+      - Natural Gas Bills
+      - Oil / Propane Deliveries
+      - Water Bills
+      - None Available Yet
       required: false
     - id: 17
-      name: building_gas_cost
-      label: building_gas_cost
-      hint: null
-      type: number
+      name: audit_goals
+      label: Audit Goals and Known Concerns
+      hint: Drafts, high bills, comfort issues, or equipment you want checked
+      type: text
       options: []
       required: false
     - id: 18
-      name: building_oil_cost
-      label: building_oil_cost
-      hint: null
-      type: number
+      name: preferred_audit_date
+      label: Preferred Audit Date
+      hint: When the building will be accessible for walkthrough
+      type: date
       options: []
-      required: false
-    - id: 19
-      name: building_water_cost
-      label: building_water_cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: building_heating_source
-      label: building_heating_source
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: building_heating_fuel
-      label: building_heating_fuel
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: building_cooling_source
-      label: building_cooling_source
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: building_cooling_fuel
-      label: building_cooling_fuel
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: building_hot_water_source
-      label: building_hot_water_source
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: building_hot_water_fuel
-      label: building_hot_water_fuel
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

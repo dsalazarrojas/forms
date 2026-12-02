@@ -1,30 +1,39 @@
-# education-market-research-registration - Help Guide
+# Education Market Research Participant Registration - Help Guide
 ## Purpose
-This form is for registering participants in a market research study. It collects information about the participant's contact details, availability, and questions or comments they have about the research.
+Prospective participants register for an education market research study with this form. The research team uses it to confirm participation, schedule interviews or surveys, and understand who is taking part. It collects your name, contact details, your role in education, the time slots you are available, your preferred participation format, and your consent to be contacted about the study.
 
 ## How To Complete This Form
-To complete this form, simply fill in the required fields with your information. You will need to provide your contact details, confirm your availability, and answer any questions or provide comments about the research.
+To complete this form, follow these steps:
+
+1. Fill in the required fields with accurate and complete information.
+2. Review each field for any specific guidelines or constraints.
+3. Submit the form, then watch your email for a confirmation and scheduling request from the research team.
 
 ## Field-by-Field Explanation
 
-* **Participant Information** (`participant_info`, text, optional): Enter a brief description of yourself as a participant.
-* **Contact Details** (`contact_details`, text, optional): Enter your name, email, phone number, and address.
-* **Research Question** (`research_question`, text, optional): Enter any questions you have about the research.
-* **Participant Availability** (`participant_availability`, date, optional): Select a date and time when you are available to participate in the research.
-* **Follow-up Instructions** (`follow_up_instructions`, text, optional): Enter any instructions or guidance you need from the researcher.
-* **Participant Signup** (`participant_signup`, select_multiple, optional): Confirm whether you are a participant or not.
-* **Participant Name** (`participant_name`, text, optional): Enter your name.
-* **Research Institution** (`research_institution`, select_one, optional): Confirm whether the participant is a research institution or not.
-* **Participant Email** (`participant_email`, email, optional): Enter your email.
-* **Participant Phone** (`participant_phone`, text, optional): Enter your phone number.
-* **Participant Address** (`participant_address`, text, optional): Enter your address.
-* **Follow-up Questions** (`follow_up_questions`, text, optional): Enter any follow-up questions you have.
-* **Additional Comments** (`additional_comments`, text, optional): Enter any additional comments you have.
-* **Participant Questions** (`participant_questions`, text, optional): Enter any questions you have about the participant experience.
-* **Research Institution Questions** (`research_institution_questions`, text, optional): Enter any questions you have about the research institution.
-* **Research Question** (`research_question`, text, optional): Enter any questions you have about the research.
-* **Research Objective** (`research_objective`, text, optional): Enter the objective of the research.
-* **Research Methodology** (`research_methodology`, text, optional): Enter the methodology of the research.
-* **Research Schedule** (`research_schedule`, date, optional): Select a date and time for the research.
+* **Introduction** (1, note, optional):
+	+ A short note explaining what the form is for.
+* **Full Name** (2, text, required):
+	+ Enter your name so the research team can address you when scheduling.
+* **Email** (3, email, required):
+	+ Where we send study information and schedule your participation.
+* **Phone Number** (4, text, optional):
+	+ Optional. Only used if email is not reaching you about your participation.
+* **Which best describes you?** (5, select_one, required):
+	+ Choose the role that fits you. This helps the research team match you to the right study group.
+* **When are you available to participate?** (6, select_multiple, required):
+	+ Select all time slots that work for you. The team will pick one and confirm by email.
+* **How would you prefer to participate?** (7, select_one, optional):
+	+ Optional. Pick the format you are most comfortable with, or choose No Preference.
+* **I agree to be contacted about this study at the contact details I provided.** (8, select_one, required):
+	+ Read our participant information sheet before agreeing. You can change your mind at any time.
+* **Questions for the Research Team** (9, text, optional):
+	+ Optional. Ask anything about the study, what participation involves, or how your data will be used.
+* **Additional Comments** (10, text, optional):
+	+ Optional. Anything else the research team should know.
 
-Note: This form is for internal use and is not designed for public submission.
+## Before publishing
+- Research participation involves personal data. Confirm your study has the necessary ethics approval (for example, an institutional review board) and that participants see a consent process before any data is collected.
+- Collect only the personal data the study actually needs. Do not ask for unnecessary details such as home addresses, and keep responses confidential and de-identified when reporting results.
+- Tell participants in the participant information sheet how long their data will be kept, how to withdraw, and who to contact with questions. Include that in the confirmation email.
+- If the study may include participants under 16, add a guardian consent step and follow applicable child-data-protection rules in your jurisdiction.

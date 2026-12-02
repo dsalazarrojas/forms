@@ -4,186 +4,127 @@ inputSchema:
     title: Quality Benchmark Data Access Request Form
     pages:
     - id: 1
-      name: first_name
+      name: requestor_first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: requestor_last_name
+      label: Last Name
+      hint: Enter your last name.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: requestor_email
+      label: Work Email Address
+      hint: Enter the email we should use to respond to your request.
       type: email
       options: []
-      required: false
-    - id: 3
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - Department A
-      - Department B
-      - Department C
       required: true
     - id: 4
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter your current job title.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: company
-      label: Company
-      hint: null
+      name: company_name
+      label: Company or Organization
+      hint: Enter the name of your organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: date
-      label: Date
-      hint: null
+      name: department
+      label: Department
+      hint: Select the department that will use the data.
+      type: select_one
+      options:
+      - Quality Assurance
+      - Operations
+      - Engineering
+      - Product
+      - Data and Analytics
+      - Executive Leadership
+      - Other
+      required: true
+    - id: 7
+      name: data_purpose
+      label: Purpose of the Request
+      hint: Describe how the quality benchmark data will be used. Specific purposes are approved more quickly.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: data_sets_needed
+      label: Benchmark Data Sets Needed
+      hint: Select all benchmark data sets you need access to.
+      type: select_multiple
+      options:
+      - Product quality metrics
+      - Customer satisfaction benchmarks
+      - Operational performance
+      - Compliance and audit metrics
+      - Industry comparison data
+      - Other
+      required: true
+    - id: 9
+      name: date_range_start
+      label: Start Date
+      hint: Select the first date of the data range you need.
       type: date
       options: []
       required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: department_select_multiple
-      label: Department (Multiple)
-      hint: null
-      type: select_multiple
-      options:
-      - Department A
-      - Department B
-      - Department C
-      required: true
-    - id: 9
-      name: job_title_note
-      label: Job Title Note
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 10
-      name: company_phone
-      label: Company Phone
-      hint: null
-      type: text
+      name: date_range_end
+      label: End Date
+      hint: Select the last date of the data range you need.
+      type: date
       options: []
       required: false
     - id: 11
-      name: department_note
-      label: Department Note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: access_level
+      label: Access Level Needed
+      hint: Select the level of access your work requires.
+      type: select_one
+      options:
+      - View-only, aggregated
+      - View-only, detail
+      - Export to file
+      - Edit and maintain
+      required: true
     - id: 12
-      name: company_email
-      label: Company Email
-      hint: null
-      type: email
+      name: intended_audience
+      label: Who Will See the Data
+      hint: Describe who within your team or organization will have access to the data.
+      type: text
       options: []
       required: false
     - id: 13
-      name: department_phone
-      label: Department Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: approval_needed
+      label: Approval Status
+      hint: Confirm whether your manager or department head has approved this request.
+      type: select_one
+      options:
+      - 'Yes, approved'
+      - 'Pending approval'
+      - 'Not yet requested'
+      required: true
     - id: 14
-      name: job_title_email
-      label: Job Title Email
-      hint: null
-      type: email
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else that will help us evaluate your request.
+      type: text
       options: []
       required: false
     - id: 15
-      name: department_phone_note
-      label: Department Phone Note
-      hint: null
-      type: note
+      name: request_date
+      label: Date of Request
+      hint: Select today's date.
+      type: date
       options: []
-      required: false
-    - id: 16
-      name: department_email
-      label: Department Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: job_title_phone
-      label: Job Title Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: department_email_note
-      label: Department Phone Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: job_title_email
-      label: Job Title Phone Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: job_title_department_email
-      label: Job Title Department Phone Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: job_title_department_phone
-      label: Job Title Department Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - Department A
-      - Department B
-      - Department C
       required: true
-    - id: 23
-      name: department_email_note
-      label: Department Email Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: department_phone_note
-      label: Department Phone Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false

@@ -1,191 +1,111 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: vehicle_repair_form
+    title: Vehicle Repair Request Form
     pages:
     - id: 1
-      name: vehicle_repair_form_page_1
-      label: vehicle_repair_form_page_1_label
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: Enter your full name as the vehicle owner or authorized contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_repair_form_page_2
-      label: vehicle_repair_form_page_2_label
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter the best phone number to reach you about this repair.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: vehicle_repair_form_page_3
-      label: vehicle_repair_form_page_3_label
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Enter your email address for estimates and status updates.
+      type: email
       options: []
       required: false
     - id: 4
-      name: vehicle_repair_form_page_4
-      label: vehicle_repair_form_page_4_label
-      hint: null
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Enter the vehicle make (e.g., Toyota, Ford, Honda).
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: vehicle_repair_form_page_5
-      label: vehicle_repair_form_page_5_label
-      hint: null
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Enter the vehicle model (e.g., Camry, F-150, Civic).
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: vehicle_repair_form_page_6
-      label: vehicle_repair_form_page_6_label
-      hint: null
-      type: text
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the model year (e.g., 2019).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: vehicle_repair_form_page_7
-      label: vehicle_repair_form_page_7_label
-      hint: null
+      name: vin_or_plate
+      label: VIN or License Plate
+      hint: Enter the VIN or license plate number to identify the vehicle.
       type: text
       options: []
       required: false
     - id: 8
-      name: vehicle_repair_form_page_8
-      label: vehicle_repair_form_page_8_label
-      hint: null
-      type: text
+      name: mileage
+      label: Current Mileage
+      hint: Enter the current odometer reading.
+      type: number
       options: []
       required: false
     - id: 9
-      name: vehicle_repair_form_page_9
-      label: vehicle_repair_form_page_9_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: service_type
+      label: Service Type Requested
+      hint: Select the type of service you are requesting.
+      type: select_one
+      options:
+      - Diagnostic inspection
+      - Mechanical repair
+      - Electrical repair
+      - Body or collision repair
+      - Routine maintenance
+      - Other (describe below)
+      required: true
     - id: 10
-      name: vehicle_repair_form_page_10
-      label: vehicle_repair_form_page_10_label
-      hint: null
+      name: problem_description
+      label: Problem Description
+      hint: Describe the issue, symptoms, and when it occurs. Include any warning lights.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: vehicle_repair_form_page_11
-      label: vehicle_repair_form_page_11_label
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Drop-Off Date
+      hint: Select your preferred date to bring in the vehicle.
+      type: date
       options: []
       required: false
     - id: 12
-      name: vehicle_repair_form_page_12
-      label: vehicle_repair_form_page_12_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: authorization
+      label: Repair Authorization
+      hint: Confirm you authorize a diagnostic estimate before work begins.
+      type: select_one
+      options:
+      - I authorize diagnosis and request an estimate before additional work.
+      - I authorize diagnosis and pre-approve repairs up to a limit I will specify in notes.
+      required: true
     - id: 13
-      name: vehicle_repair_form_page_13
-      label: vehicle_repair_form_page_13_label
-      hint: null
+      name: estimated_budget
+      label: Estimated Budget or Limit
+      hint: If you have a budget or pre-approval limit, enter it (e.g., $500). Leave blank if none.
       type: text
       options: []
       required: false
     - id: 14
-      name: vehicle_repair_form_page_14
-      label: vehicle_repair_form_page_14_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: vehicle_repair_form_page_15
-      label: vehicle_repair_form_page_15_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: vehicle_repair_form_page_16
-      label: vehicle_repair_form_page_16_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: vehicle_repair_form_page_17
-      label: vehicle_repair_form_page_17_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: vehicle_repair_form_page_18
-      label: vehicle_repair_form_page_18_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: vehicle_repair_form_page_19
-      label: vehicle_repair_form_page_19_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: vehicle_repair_form_page_20
-      label: vehicle_repair_form_page_20_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: vehicle_repair_form_page_21
-      label: vehicle_repair_form_page_21_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: vehicle_repair_form_page_22
-      label: vehicle_repair_form_page_22_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: vehicle_repair_form_page_23
-      label: vehicle_repair_form_page_23_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: vehicle_repair_form_page_24
-      label: vehicle_repair_form_page_24_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: vehicle_repair_form_page_25
-      label: vehicle_repair_form_page_25_label
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details such as prior repairs, urgency, or loaner vehicle need.
       type: text
       options: []
       required: false

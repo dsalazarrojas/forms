@@ -1,40 +1,41 @@
-# in_flight_service_request_form - Help Guide
+# In-Flight Service Request Form - Help Guide
+
 ## Purpose
-The in_flight_service_request_form is a digital form used to capture customer information and feedback on in-flight services. This form aims to collect relevant data to improve the customer service experience.
+
+This form lets passengers report an in-flight service problem or request follow-up after flying with us. The customer experience team uses it to log concerns about catering, cabin comfort, entertainment, crew service, boarding, or baggage handling and to track each case through to a response. You will be asked for your booking details (name, flight number, travel date, seat), a description of what happened, and the outcome you are seeking.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Fill in your **Customer Info** (page 1) with your name and any relevant details.
-2.  Enter your **Flight Number** (page 1) to help our team track your issue.
-3.  Provide your **Passenger Name** (page 1) so we can address your concern.
-4.  Enter your **Email** (page 1) to receive updates on your request.
-5.  If you have a **Phone** (page 1), please include it for our follow-up communications.
-6.  Describe your **Issue Description** (page 2) to help our team understand your concern.
-7.  Choose the **Issue Priority** (page 2) to help us schedule our response accordingly:
-	*   **Critical:** Immediate attention is required for your safety or well-being.
-	*   **Urgent:** Our team needs to address your issue as soon as possible.
-	*   **Minor:** A response is requested but not urgent.
-8.  Select any **Issue Category** (page 2) that best fits your concern:
-	*   **Flight:** Issues related to the flight experience or service.
-	*   **Food and Beverage:** Concerns about in-flight food and beverage options or service.
-	*   **In-flight Experience:** Issues with the overall in-flight amenities or entertainment.
-	*   **Other:** If your concern doesn't fit into the above categories.
-9.  Finally, enter a brief message under **Submit Request** (page 2), so our team knows what to assist you with.
+1. Enter your **Passenger Full Name**, **Email Address**, and optionally **Phone Number** so we can reach you about your case.
+2. Provide the **Flight Number**, **Flight Date**, and **Seat Number** exactly as they appear on your boarding pass so we can locate the right cabin records.
+3. Select every **Issue Category** that applies to your concern.
+4. Rate the **Issue Priority**: Critical if safety or wellbeing was affected, Urgent if the problem disrupted your trip, Minor for general feedback.
+5. Describe what happened in **Issue Description**, including when during the flight it occurred and who was involved.
+6. Choose the **Desired Resolution** that would resolve the matter for you, then submit.
 
 ## Field-by-Field Explanation
-* **Customer Info**: Enter your personal details to help us reach you for follow-up.
-*   **Flight Number:** Provide the number of your flight for context.
-*   **Passenger Name**: Your full name for identification.
-*   **Email**: Ensure you receive updates on your issue.
-*   **Phone**: Optional for further communication.
-*   **Issue Description**: Briefly describe the issue you're experiencing.
-*   **Issue Priority**: Choose your issue's urgency for our response.
-*   **Issue Category**: Select the category best representing your issue.
-*   **Submit Request**: Enter a message for the issue you're reporting.
+
+* **Passenger Full Name** (text, required): The name on your booking, used to match your case to the reservation.
+* **Email Address** (email, required): Where we send status updates and our written response.
+* **Phone Number** (text, optional): Only needed if you would rather discuss the case by phone.
+* **Flight Number** (text, required): Identifies the specific flight, e.g. AA1234.
+* **Flight Date** (date, required): The date of travel, since flight numbers repeat daily.
+* **Seat Number** (text, optional): Helps crew and catering records pinpoint your cabin location.
+* **Issue Category** (select multiple, required): Tells us which service teams need to review your report.
+* **Issue Priority** (select one, required): Drives how quickly your case is queued for review.
+* **Issue Description** (text, required): A factual account of what happened; include times and names where you can.
+* **Desired Resolution** (select one, required): What outcome you are requesting, such as a refund, credit, or follow-up call.
 
 ## Tips
-- Please ensure all fields are accurate and relevant to your issue.
-- If you have any supporting documents or pictures, please attach them to help us better understand your concern.
-- You can also use the provided categories to help us narrow down the possible causes of your issue.
-- If you have further questions or concerns, please don't hesitate to contact us through this form or other channels.
+
+- Keep your description factual and specific; exact times and seat locations make investigations faster.
+- Have your booking reference handy in case our team needs to confirm details by email.
+- One submission per issue keeps cases traceable; submit a separate form for unrelated concerns.
+
+## Before Publishing
+
+- This form is not monitored in real time. Safety emergencies during a flight must be raised with the crew immediately; on the ground, use the airline's staffed contact channels instead of this form.
+- Publish a clear response-time expectation next to the form and route Critical-priority submissions to an actively staffed queue before launch.
+- Do not enter payment card numbers, frequent-flyer passwords, or government ID numbers anywhere on this form; agents will verify identity through secure channels if needed.
+- The Desired Resolution option is a request, not a commitment: any compensation follows the fare rules and the airline's published customer service policy, which should be linked beside the form.
+- Retain submissions per your privacy policy, restrict access to the customer experience team, and state how long records are kept.

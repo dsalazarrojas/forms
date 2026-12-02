@@ -1,34 +1,32 @@
-# time_certification_survey - Help Guide
+# Time Certification Survey — Help Guide
+
 ## Purpose
-This form is designed to collect information related to employee time certification. It is used to verify and track the time spent on projects or tasks by employees, ensuring that certification requirements are met.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form records an employee's verified work hours for a specific month and captures the signatures needed to close out the time certification process. It is filled out by the employee who worked the hours and then reviewed by their manager. The form collects the employee's name, the period being certified, total hours worked, confirmation that the record is accurate, and employee and manager comments and signatures.
 
-1. Select the employee you are certifying from the list of available options.
-2. Choose the time period for which you are certifying the employee's work hours.
-3. Enter the certification date, if applicable.
-4. Select the certification type from the list of available options.
-5. Enter the total number of certification hours completed.
-6. Add any additional notes about the certification.
-7. Review and sign the form, indicating that you have verified the information provided.
-8. Add any comments or feedback about the certification.
+## How to Complete This Form
 
-## Field-by-Field Explanation
+1. Enter the employee's full name.
+2. Select the month that contains the hours being certified.
+3. Enter the certification date — today's date is fine.
+4. Enter the total hours the employee worked in that month.
+5. Confirm that the recorded hours are accurate.
+6. Add any comments about overtime, time off, or exceptions.
+7. The employee types their full name to sign the certification.
+8. A manager reviews the record and, if approved, adds comments and signs.
 
-* **Employee** (`Employee`, select_multiple, required/optional): Select the employee whose time certification you are verifying. If you are not sure which employee, please do not select anyone.
-* **Time period** (`Time period`, select_one, required/optional): Choose the time period for which you are certifying the employee's work hours. This can be a specific month or quarter, depending on your organization's requirements.
-* **Certification Date** (`Certification Date`, date, required/optional): Enter the date of the certification, if applicable.
-* **Certification Type** (`Certification Type`, select_multiple, required): Choose the type of certification from the list of available options. This ensures that the certification requirements are met.
-* **Certification Hours** (`Certification Hours`, number, required): Enter the total number of certification hours completed by the employee.
-* **Notes** (`Notes`, text, required/optional): Add any additional notes about the certification.
-* **Manager Comments** (`Manager Comments`, text, required/optional): Enter any comments or feedback about the certification.
-* **Manager Signature** (`Manager Signature`, text, required): Review and sign the form, indicating that you have verified the information provided.
-* **Employee Comments** (`Employee Comments`, text, required/optional): Add any comments or feedback from the employee about the certification.
-* **Employee Signature** (`Employee Signature`, text, required): The employee's signature indicates that they have reviewed and agreed to the certification information. 
+## Field Guide
 
-## Tips
-* Make sure to select the correct employee and time period to ensure accurate certification.
-* Double-check the certification date and hours to ensure they match your records.
-* Use the notes and manager comments fields to provide additional context or feedback about the certification.
-* The manager's signature indicates that they have verified the information provided.
+* **Employee Name** — the full name of the employee whose time is being certified.
+* **Time Period** — the month that contains the hours being certified.
+* **Certification Date** — the date the certification is signed and submitted.
+* **Hours Worked** — the total hours the employee worked in the selected period.
+* **I Confirm These Hours Are Accurate** — answer No if any correction is still needed before certifying.
+* **Employee Comments** — optional context such as overtime, time off, or exceptions.
+* **Employee Signature** — typing your full name certifies that the reported hours are true and accurate.
+* **Manager Comments** — optional notes from the reviewing manager about discrepancies or approval conditions.
+* **Manager Approval Signature** — typed signature from the reviewing manager approving the certification.
+
+## Before Publishing
+
+Before you publish this form, confirm who is responsible for reviewing and approving certifications in your organization, and make sure submissions land with that person or team. Because the hours recorded here may feed payroll, billing, or compliance reporting, check with your finance or HR team about the level of detail they need — for example, whether hours must be broken out per project or task. Verify that typed electronic signatures are acceptable in your workflow, and adjust the month list if your organization tracks time by fiscal period rather than calendar month.

@@ -12,40 +12,98 @@
 inputSchema:
   type: object
   properties:
-    title: urgent_care_intake_form
+    title: Urgent Care Intake Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name as it appears on an ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: patient_birth_date
+      label: Date of Birth
+      hint: Enter the patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: insurance_info
-      label: Insurance Info
-      hint: null
+      name: contact_info
+      label: Phone Number
+      hint: Enter a phone number where the clinic can reach the patient.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: insurance_info
-      label: Insurance Info
-      hint: null
+      name: patient_address
+      label: Home Address
+      hint: Enter the patient's current home address.
       type: text
       options: []
       required: false
     - id: 5
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: email
+      label: Email Address
+      hint: Enter an email address for sending visit summaries, if available.
+      type: email
+      options: []
+      required: false
+    - id: 6
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Briefly describe the reason the patient is seeking care today.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: symptoms
+      label: Symptoms
+      hint: Describe the symptoms, when they started, and how severe they are.
       type: text
       options: []
       required: false
+    - id: 8
+      name: medical_history
+      label: Medical History
+      hint: List any chronic conditions, past surgeries, or ongoing treatments.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: medications
+      label: Current Medications
+      hint: List medications the patient currently takes, including doses if known.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: allergies
+      label: Allergies
+      hint: List any allergies, especially to medications.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: insurance_info
+      label: Insurance Provider and Policy Number
+      hint: Enter the insurance provider and policy or member number, if the patient has insurance.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: emergency_contact
+      label: Emergency Contact Name and Phone
+      hint: Enter the name and phone number of someone the clinic can contact in an emergency.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: consent
+      label: I Confirm the Information Provided Is Accurate
+      hint: Select Yes to confirm the information in this form is accurate to the best of the patient's knowledge.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

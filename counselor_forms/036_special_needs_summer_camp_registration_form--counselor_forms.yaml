@@ -1,86 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: special_needs_summer_camp_registration_form
+    title: Special Needs Summer Camp Registration
     pages:
     - id: 1
       name: contact_info
-      label: Contact Info
-      hint: null
+      label: Parent or Guardian Name and Contact
+      hint: Your full name, phone number, and email - the people we contact about your child's registration and during camp.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: medical_info
-      label: Medical Info
-      hint: null
+      label: Medications Taken During Camp Hours
+      hint: List each medication with dose and time, or write None. Our health supervisor follows up before the first day.
       type: text
       options: []
       required: false
     - id: 3
       name: allergies
       label: Allergies
-      hint: null
+      hint: Select everything your child is allergic to, including severity details in Medical Conditions if relevant.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Peanuts
+      - Tree nuts
+      - Dairy
+      - Eggs
+      - Gluten
+      - Insect stings
+      - Medications
+      - Other (describe below)
+      - No known allergies
+      required: true
     - id: 4
       name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      label: Medical Conditions and Diagnoses
+      hint: Conditions our staff should know about, such as asthma, epilepsy, ADHD, or autism spectrum diagnosis.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: emergency_contact
       label: Emergency Contact
-      hint: null
+      hint: Name, relationship to the child, and phone number of someone besides the parent who can pick up your child.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: special_needs
-      label: Special Needs
-      hint: null
+      label: Will Your Child Need Accommodations?
+      hint: Answer Yes if your child needs extra support to participate fully.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 7
       name: special_needs_info
-      label: Special Needs Info
-      hint: null
+      label: Describe the Accommodations Needed
+      hint: Required if you answered Yes - supports that help, communication style, sensory triggers, and calming strategies that work.
       type: text
       options: []
       required: false
     - id: 8
       name: camp_info
-      label: Camp Info
-      hint: null
+      label: Camper's Full Name and Date of Birth
+      hint: The child you are registering, exactly as on their insurance or ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Anything else that would help us give your child a great week.
       type: text
       options: []
       required: false
     - id: 10
       name: camp_experience
-      label: Camp Experience
-      hint: null
+      label: Previous Group Settings
+      hint: Has your child attended camp, daycare, or group programs before? Briefly describe how it went.
       type: text
       options: []
       required: false
     - id: 11
       name: previous_camp_experience
-      label: Previous Camp Experience
-      hint: null
+      label: Session Requested
+      hint: Which week or session you are registering for, e.g. Week 2 (July 14-18).
       type: text
       options: []
-      required: false
+      required: true

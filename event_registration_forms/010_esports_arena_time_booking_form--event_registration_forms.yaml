@@ -1,81 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: esports_arena_time_booking_form
+    title: Esports Arena Time Slot Booking Form
     pages:
     - id: 1
       name: user_input
-      label: user_input
-      hint: null
+      label: Full Name
+      hint: Name of the person booking the time slot.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: date_of_arrival
-      label: date_of_arrival
-      hint: null
+      label: Date of Visit
+      hint: Pick the day you want to use the arena.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: arrival_time
-      label: arrival_time
-      hint: null
+      label: Arrival Time
+      hint: Time you expect to arrive so we can hold your slot.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
       name: gaming_station
-      label: gaming_station
-      hint: null
+      label: Do You Need a Gaming Station?
+      hint: Choose Yes to reserve a station, or No if you're bringing your own setup.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 5
       name: gaming_station_type
-      label: gaming_station_type
-      hint: null
+      label: Gaming Station Type
+      hint: Pick the kind of station you want. Only answer if you chose Yes above.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - PC Station
+      - Console Station
+      - VR Station
       required: false
     - id: 6
       name: duration
-      label: duration
-      hint: null
+      label: Session Duration (Minutes)
+      hint: How long you want to book, in minutes. For example, 60 for one hour.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: additional_info
-      label: additional_info
-      hint: null
-      type: note
+      label: Anything Else We Should Know?
+      hint: Optional. Add game titles, team size, accessibility needs, or other requests.
+      type: text
       options: []
       required: false
     - id: 8
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We send your booking confirmation and any schedule changes here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Lets us reach you quickly on the day if something changes.
       type: text
       options: []
       required: false
     - id: 10
       name: confirm
-      label: confirm
-      hint: null
-      type: select_multiple
+      label: Have You Double-Checked Your Booking Details?
+      hint: Select Yes once your date, time, and station choice all look right.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true

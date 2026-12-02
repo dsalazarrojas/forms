@@ -1,195 +1,174 @@
 inputSchema:
   type: object
   properties:
-    title: equity_in_digital_access_survey
+    title: Equity in Digital Access Survey
     pages:
     - id: 1
-      name: school_participants
-      label: School participants count
-      hint: null
-      type: number
+      name: school_name
+      label: School Name
+      hint: Enter your school's official name.
+      type: text
       options: []
       required: true
     - id: 2
-      name: school_name
-      label: School name
-      hint: null
+      name: school_district
+      label: School District
+      hint: Enter the district your school belongs to.
       type: text
       options: []
       required: true
     - id: 3
       name: school_city
-      label: School city
-      hint: null
+      label: School City
+      hint: Enter the city where your school is located.
       type: text
       options: []
       required: true
     - id: 4
       name: school_state
-      label: School state
-      hint: null
+      label: School State
+      hint: Enter the state or province where your school is located.
       type: text
       options: []
       required: true
     - id: 5
       name: school_county
-      label: School county
-      hint: null
+      label: School County
+      hint: Enter the county or region where your school is located.
       type: text
       options: []
       required: true
     - id: 6
-      name: internet_quality
-      label: Internet quality
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: school_zip
+      label: School Zip Code
+      hint: Enter the ZIP code of the school.
+      type: number
+      options: []
       required: true
     - id: 7
-      name: device_access
-      label: Device access
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 8
-      name: barriers_to_connectivity
-      label: Barriers to connectivity
-      hint: null
+      name: school_country
+      label: School Country
+      hint: Choose the country where your school is located.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - United States
+      - Canada
+      - Mexico
+      - Other
+      required: true
+    - id: 8
+      name: participant_count
+      label: Estimated Participants
+      hint: Enter the total number of students and staff this survey covers.
+      type: number
+      options: []
       required: true
     - id: 9
-      name: device_type
-      label: Device type
-      hint: null
+      name: internet_quality
+      label: Internet Quality
+      hint: Choose the option that best describes your school's internet.
+      type: select_one
+      options:
+      - Reliable
+      - Unreliable
+      - No or very limited access
+      - Unknown
+      required: true
+    - id: 10
+      name: device_access
+      label: Devices Available to Students
+      hint: Select the ways students can access a device for learning.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: device_access_notes
-      label: Device access notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      - School-provided laptops or tablets
+      - Shared computer lab
+      - Bring-your-own device program
+      - Limited or no devices
+      required: true
     - id: 11
-      name: device_quality_notes
-      label: Device quality notes
-      hint: null
-      type: note
-      options: []
+      name: device_type
+      label: Primary Device Types
+      hint: Select the device types students mostly use.
+      type: select_multiple
+      options:
+      - Laptop
+      - Desktop
+      - Tablet
+      - Smartphone
+      - Chromebook
       required: false
     - id: 12
-      name: internet_access_notes
-      label: Internet access notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: barriers_to_connectivity
+      label: Main Barriers to Connectivity
+      hint: Choose the biggest barrier to connectivity your school faces.
+      type: select_one
+      options:
+      - No broadband coverage
+      - Cost of service
+      - Lack of devices
+      - Limited staff support
+      - Unknown
+      required: true
     - id: 13
-      name: barriers_notes
-      label: Barriers to connectivity notes
-      hint: null
-      type: note
+      name: internet_access_notes
+      label: Internet Access Notes
+      hint: Add any details about internet quality or availability.
+      type: text
       options: []
       required: false
     - id: 14
-      name: survey_notes
-      label: Survey notes
-      hint: null
-      type: note
+      name: device_access_notes
+      label: Device Access Notes
+      hint: Add any details about how students access devices.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 15
-      name: contact_email
-      label: Contact email
-      hint: null
-      type: email
+      name: device_quality_notes
+      label: Device Quality Notes
+      hint: Add any details about the condition or age of devices.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 16
-      name: contact_phone
-      label: Contact phone
-      hint: null
+      name: barriers_notes
+      label: Barriers Notes
+      hint: Add any details about the barriers your school faces.
       type: text
       options: []
-      required: true
+      required: false
     - id: 17
-      name: contact_person
-      label: Contact person
-      hint: null
+      name: survey_notes
+      label: Survey Notes
+      hint: Add any other context about this survey or your responses.
       type: text
       options: []
-      required: true
+      required: false
     - id: 18
-      name: contact_address
-      label: Contact address
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Enter the name and title of the person completing this survey.
       type: text
       options: []
       required: true
     - id: 19
-      name: school_district
-      label: School district
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email where we can follow up about this survey.
+      type: email
       options: []
       required: true
     - id: 20
-      name: school_zip
-      label: School zip
-      hint: null
-      type: number
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where we can reach you, if available.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 21
-      name: school_country
-      label: School country
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 22
-      name: school_city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: school_state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: school_county
-      label: County
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: school_city
-      label: City
-      hint: null
+      name: contact_address
+      label: Contact Address
+      hint: Enter the mailing address associated with this submission.
       type: text
       options: []
       required: false

@@ -4,203 +4,146 @@ inputSchema:
     title: Veterinary Patient Record Efficiency Survey
     pages:
     - id: 1
-      name: patient_record
-      label: Patient Record
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: This survey asks veterinary clinic staff about their experience with the patient record system. Your honest feedback helps us understand what works well and what needs improvement. It should take about 3 minutes.
+      type: note
       options: []
       required: false
     - id: 2
-      name: system_navigation
-      label: System Navigation
-      hint: null
+      name: role_at_clinic
+      label: Your Role at the Clinic
+      hint: Select the option that best describes your role so we can compare feedback across teams.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Veterinarian
+      - Veterinary Technician or Nurse
+      - Receptionist or Front Desk
+      - Practice Manager
+      - Other
+      required: true
     - id: 3
-      name: data_capture
-      label: Data Capture
-      hint: null
-      type: select_multiple
+      name: ease_of_navigation
+      label: Ease of Navigation
+      hint: How easy is it to move around the system and find what you need?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very Good
+      - Good
+      - Neither Good nor Poor
+      - Poor
+      - Very Poor
+      required: true
     - id: 4
-      name: search_functionality
-      label: Search Functionality
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: time_to_find_record
+      label: Time to Find a Patient Record
+      hint: On a typical day, how long does it take you to pull up a patient record?
+      type: select_one
+      options:
+      - Less than 1 minute
+      - 1 to 2 minutes
+      - More than 2 minutes
+      required: true
     - id: 5
-      name: system_integrations
-      label: System Integrations
-      hint: null
+      name: data_capture_issues
+      label: Data Capture Issues
+      hint: Select every problem you have encountered when entering or saving patient data. Choose all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Duplicate patient records
+      - Missing or incorrect fields
+      - Slow save times
+      - Data lost after saving
+      - I have not experienced issues
       required: false
     - id: 6
       name: data_quality
       label: Data Quality
-      hint: null
+      hint: How would you rate the accuracy and completeness of the patient data in the system?
       type: select_one
       options:
+      - Very Good
       - Good
+      - Neither Good nor Poor
       - Poor
-      required: false
+      - Very Poor
+      required: true
     - id: 7
-      name: form_design
-      label: Form Design
-      hint: null
-      type: select_multiple
+      name: search_functionality
+      label: Search Functionality
+      hint: How well does the search feature find the records you are looking for?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Good
+      - Good
+      - Neither Good nor Poor
+      - Poor
+      - Very Poor
       required: false
     - id: 8
-      name: user_experience
-      label: User Experience
-      hint: null
+      name: form_design
+      label: Form Design
+      hint: How clear and easy to use are the forms and data entry screens in the system?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Good
+      - Good
+      - Neither Good nor Poor
+      - Poor
+      - Very Poor
       required: false
     - id: 9
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 10
-      name: submission
-      label: Submission
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: review_process
-      label: Review Process
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: submission_process
-      label: Submission Process
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: data_submission
-      label: Data Submission
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: submission_review
-      label: Submission Review
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: submission_followup
-      label: Submission Followup
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: submission_followup_process
-      label: Submission Followup Process
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: system_support
-      label: System Support
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: system_updates
-      label: System Updates
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
       name: system_integrations
       label: System Integrations
-      hint: null
-      type: text
-      options: []
+      hint: Does the record system work well with your other tools, such as lab or pharmacy software?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
       required: false
-    - id: 20
+    - id: 10
+      name: system_support
+      label: System Support
+      hint: How responsive and helpful is the support team when you report a problem?
+      type: select_one
+      options:
+      - Very Good
+      - Good
+      - Neither Good nor Poor
+      - Poor
+      - Very Poor
+      required: false
+    - id: 11
       name: overall_satisfaction
       label: Overall Satisfaction
-      hint: null
+      hint: Overall, how satisfied are you with the patient record system?
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
+    - id: 12
+      name: what_works_well
+      label: What Works Well
+      hint: Tell us what the system does well and should not change.
       type: text
       options: []
       required: false
-    - id: 21
-      name: submission_satisfaction
-      label: Submission Satisfaction
-      hint: null
+    - id: 13
+      name: suggested_improvements
+      label: Suggested Improvements
+      hint: What would you most like to see changed or added to make your work easier?
       type: text
       options: []
       required: false
-    - id: 22
-      name: submission_followup_satisfaction
-      label: Submission Followup Satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submission_review_satisfaction
-      label: Submission Review Satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submission_process_satisfaction
-      label: Submission Process Satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submission_followup_process_satisfaction
-      label: Submission Followup Process Satisfaction
-      hint: null
-      type: text
+    - id: 14
+      name: thank_you
+      label: Thank You
+      hint: Thank you for your feedback. Your responses will be reviewed by the clinic management and software team.
+      type: note
       options: []
       required: false

@@ -1,32 +1,30 @@
-# post_festival_survey - Help Guide
+# Post-Festival Attendee Survey
 
 ## Purpose
 
-This form is designed to collect feedback and information from attendees after a festival or event. Your answers will help us better understand your experience and preferences. This will aid in improving future events and making sure that they are tailored to your needs.
+This survey gathers attendee feedback after a festival so the organizers can understand what worked, what did not, and what to change for next year. It is filled out by people who attended the event, ideally shortly after it ends. The form collects ratings of the overall experience, organization, safety, food and drink, vendors, and entertainment, plus the attendee's likelihood of returning and recommending the festival and open-ended comments.
 
-## How To Complete This Form
+## How to Complete
 
-1. Fill in your **First Name**, which will help us address any communication with you regarding your feedback.
-2. Provide your **Email** address so we can contact you if needed.
-3. Enter the **Date** and **Time** you attended the festival.
-4. Share any **Note** or comment you might have about the event.
-5. Optionally, provide your **Phone Number** for further contact.
-6. For the **Favorite Food** question, select your preferred food from the options: Pineapple, Orange, Pizza, or Pears.
-7. For the **Favorite Color** question, select all the colors that you like from the options: red, blue, green, or purple.
+Answer the rating questions based on your own visit. If you did not use the food or vendors, choose the "Did not use" or "Did not visit" option rather than skipping, so the results stay accurate. The open-ended questions are optional but the most useful part — be specific about what worked and what did not. Name and email are optional; leave them blank if you prefer to give anonymous feedback.
 
-## Field-by-Field Explanation
+### Field Guide
 
-* **First Name** (`First Name`, text): Enter your first name for us to address any communication with you.
-* **Email** (`Email`, email): Enter your email address so we can contact you if needed.
-* **Date** (`Date`, date): Enter the date you attended the festival.
-* **Time** (`Time`, time): Enter the time you attended the festival.
-* **Note** (`Note`, note): Share any note or comment about your experience.
-* **Phone** (`Phone`, text): Optionally, provide your phone number for further contact.
-* **Favorite Food** (`Favorite Food`, select_one): Select your preferred food from the options: Pineapple, Orange, Pizza, or Pears.
-* **Favorite Color** (`Favorite Color`, select_multiple): Select all the colors you like from the options: red, blue, green, or purple.
+- **Attendee Name** — Your name, if you are comfortable sharing it. Leave blank to stay anonymous.
+- **Attendee Email** — Only if you want to be contacted about your feedback or the next event.
+- **Festival Date Attended** — The day you attended, useful for multi-day events.
+- **Overall Experience** — Your overall rating of the festival. Required.
+- **Organization and Flow** — How well the event was organized, including entry, scheduling, layout, and crowd flow. Required.
+- **Felt Safe at the Festival** — How safe you felt during the event. Required.
+- **Food and Drink Options** — Rating of the food and drink, or "Did not use."
+- **Vendors and Activities** — Rating of the vendors, booths, and activities, or "Did not visit."
+- **Entertainment and Performances** — Rating of the music, performances, or entertainment you saw.
+- **Best Part of the Festival** — What you enjoyed most about your visit.
+- **What Could Be Improved** — What the organizers should change or fix for next year.
+- **Likelihood to Return Next Year** — How likely you are to attend again. Required.
+- **Likelihood to Recommend to Others** — How likely you are to recommend the festival to friends or family.
+- **Additional Comments** — Anything else the organizers should know.
 
-## Tips
+## Before publishing
 
-* Make sure to fill in all the required fields for us to better understand your feedback.
-* If you have any additional comments or suggestions, please use the **Note** field to share them.
-* If you have any other questions or concerns, feel free to contact us through the provided email or phone number.
+Decide whether feedback is anonymous and say so on the form — that changes how candid attendees will be. Treat the results as directional input, not a statistically valid measurement: responses come from whoever chooses to answer, so do not report response rates or satisfaction percentages as if they represented the whole crowd. Give special attention to any safety-related comments and route them to the people responsible for security and site management immediately. If you collect names or emails, store them separately from the ratings where possible, state who can see them, and delete them once the feedback has been reviewed. Set a response deadline so the organizers can close the loop while the event is still fresh.

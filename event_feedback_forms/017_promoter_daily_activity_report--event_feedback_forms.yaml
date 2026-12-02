@@ -1,106 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: promoter_daily_activity_report
+    title: Promoter Daily Activity Report
     pages:
     - id: 1
-      name: daily_activity
-      label: Daily Activity
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: The day this report covers - submit one report per working day.
+      type: date
+      options: []
+      required: true
+    - id: 2
+      name: promoter_name
+      label: Your Name
+      hint: The promoter submitting this report.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Work email your coordinator uses for follow-up questions about this report.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Optional - useful if your coordinator needs to reach you same-day.
       type: text
       options: []
       required: false
-    - id: 2
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - Event
-      - Non Event
-      required: true
-    - id: 3
-      name: activity_type
-      label: Activity Type
-      hint: null
-      type: select_one
-      options:
-      - On-Site
-      - Off-Site
-      - Hybrid
-      required: true
-    - id: 4
-      name: activity_location
-      label: Activity Location
-      hint: null
-      type: select_multiple
-      options:
-      - On-Site
-      - Off-Site
-      - Hybrid
-      - Other
-      - Unknown
-      required: true
     - id: 5
-      name: activity_details
-      label: Activity Details
-      hint: null
+      name: campaign_name
+      label: Campaign or Event Promoted
+      hint: Which campaign or event you were promoting today.
       type: text
       options: []
       required: true
     - id: 6
-      name: activity_duration
-      label: Activity Duration
-      hint: null
-      type: number
+      name: event_id
+      label: Event ID
+      hint: The reference code from your assignment schedule, if one was given. Leave blank otherwise.
+      type: text
       options: []
       required: false
     - id: 7
-      name: promoter_team
-      label: Promoter Team
-      hint: null
-      type: text
-      options: []
+      name: activity_location
+      label: Where Did You Promote Today?
+      hint: Select every location type you covered during the day.
+      type: select_multiple
+      options:
+      - On-site at the venue
+      - Nearby high-traffic area
+      - Campus or workplace
+      - Online and social channels
+      - Other (describe in notes)
       required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: hours_worked
+      label: Hours Worked
+      hint: Total hours worked today, including travel between spots but not commute home.
+      type: number
       options: []
       required: true
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: materials_distributed
+      label: Materials Distributed
+      hint: Approximate number of flyers, cards, or samples handed out. Estimate is fine.
+      type: number
       options: []
       required: false
     - id: 10
-      name: event_id
-      label: Event ID
-      hint: null
+      name: signups_collected
+      label: Sign-Ups or Leads Collected
+      hint: Count of QR scans, list sign-ups, or ticket referrals you generated today.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: activity_details
+      label: Summary of Today's Activity
+      hint: Short narrative - which spots you covered, when, and how crowds responded.
       type: text
       options: []
       required: true
-    - id: 11
-      name: event_notes
-      label: Event Notes
-      hint: null
-      type: note
-      options: []
-      required: true
     - id: 12
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: issues_encountered
+      label: Issues Encountered
+      hint: Weather problems, security restrictions, material shortages, or anything that limited your work. Leave blank if none.
+      type: text
       options: []
       required: false
     - id: 13
-      name: event_id_2
-      label: Event ID 2
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Suggestions, competitor observations, or anything else worth passing along.
       type: text
       options: []
       required: false

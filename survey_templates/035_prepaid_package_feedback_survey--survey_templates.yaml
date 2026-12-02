@@ -1,125 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: prepaid_package_feedback_survey
+    title: Prepaid Package Feedback Survey
     pages:
     - id: 1
       name: package_title
       label: Package Title
-      hint: null
+      hint: Enter the name or title of the prepaid package you purchased.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: purchase_reason
-      label: What was the reason for your purchase?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      name: purchase_date
+      label: Purchase Date
+      hint: Select the date you purchased the package, if you remember it.
+      type: date
+      options: []
       required: false
     - id: 3
+      name: purchase_reason
+      label: What was the reason for your purchase?
+      hint: Select all the reasons that apply.
+      type: select_multiple
+      options:
+      - Recommended by someone
+      - Saw an advertisement
+      - Competitive price
+      - Convenience
+      - Previous good experience
+      - Other
+      required: true
+    - id: 4
       name: satisfaction_rating
       label: How satisfied are you with this package?
-      hint: null
+      hint: Rate from 1 (very dissatisfied) to 5 (very satisfied).
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: repurchase_likelihood
+      label: How likely are you to buy this package again?
+      hint: Rate from 1 (very unlikely) to 5 (very likely).
       type: number
       options: []
       required: false
-    - id: 4
+    - id: 6
       name: improvement_suggestions
       label: What can we improve on?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: EMail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: contact_number
-      label: Contact Number
-      hint: null
+      hint: Describe anything that could have been better about the package.
       type: text
       options: []
       required: false
     - id: 7
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any other feedback about your experience with the package.
       type: text
       options: []
       required: false
     - id: 8
-      name: purchase_date
-      label: Purchase Date
-      hint: null
-      type: date
+      name: contact_name
+      label: Contact Name
+      hint: Enter your name if you are happy for us to follow up with you.
+      type: text
       options: []
       required: false
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: contact_email
+      label: Contact Email
+      hint: Enter your email if you are happy for us to contact you about your feedback.
+      type: email
       options: []
       required: false
     - id: 10
-      name: rating
-      label: Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: package_rating
-      label: Package Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: improvement_areas
-      label: Improvement Areas
-      hint: null
-      type: select_multiple
-      options:
-      - Area 1
-      - Area 2
-      - Area 3
-      - Area 4
-      required: false
-    - id: 14
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: zip_code
-      label: ZIP Code
-      hint: null
+      name: contact_number
+      label: Contact Number
+      hint: Enter your phone number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false

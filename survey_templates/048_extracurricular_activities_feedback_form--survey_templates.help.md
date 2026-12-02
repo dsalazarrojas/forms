@@ -1,81 +1,36 @@
-# extracurricular_activities_feedback_form - Help Guide
+# Extracurricular Activities Feedback Form - Help Guide
+
 ## Purpose
-This form is designed to collect feedback on extracurricular activities. It is intended to be completed by individuals who have participated in these activities.
+
+This form collects feedback on extracurricular activities from the people who took part in them, such as students and their families. It gathers the participant's name, the name of the activity, an overall rating, and a satisfaction rating, along with free-text comments and optional contact details. Program organizers use the results to see what worked well and where future sessions can improve.
 
 ## How To Complete This Form
-1. Please complete all required fields.
-2. For the rating fields, select all options that apply.
-3. For the date fields, enter the date in the correct format (MM/DD/YYYY).
-4. For the time fields, enter the time in the correct format (HH:MM).
-5. Enter your email address in the correct format (e.g., example@example.com).
-6. Fill out the form completely and honestly.
+
+1. Enter the participant's name and the name of the activity being reviewed.
+2. Write your overall feedback, describing what you liked, disliked, and what could improve.
+3. Rate the activity overall on the 1–5 scale, then rate how satisfied you were.
+4. Optionally add comments to explain your ratings, and your email or phone if you are happy to be contacted.
+5. Add the submission date if you want to record it, then submit the form.
 
 ## Field-by-Field Explanation
-### 2. participant_name (Text, Required)
-• Enter the name of the participant who is providing feedback.
 
-### 3. event_name (Text, Required)
-• Enter the name of the extracurricular activity being feedback on.
+### 1. Activity Information
+*   **Participant Name** (`participant_name`, text, required): The name of the person who took part.
+*   **Activity Name** (`event_name`, text, required): The extracurricular activity being reviewed.
+*   **Overall Feedback** (`feedback`, text, required): What you liked or disliked and how the activity could improve.
 
-### 4. feedback (Text, Required)
-• Provide a detailed description of your feedback on the activity.
+### 2. Ratings
+*   **How would you rate the activity overall?** (`rating`, select_one, required): 1 - Poor, 2 - Fair, 3 - Good, 4 - Very Good, or 5 - Excellent.
+*   **Rating Comments** (`rating_comment`, text, optional): Comments explaining your overall rating.
+*   **How satisfied were you with the activity?** (`satisfaction`, select_one, required): Very Dissatisfied through Very Satisfied.
+*   **Satisfaction Comments** (`satisfaction_comment`, text, optional): Comments explaining your satisfaction rating.
 
-### 5. rating (Select Multiple, Required)
-• Select all options that apply to rate the activity.
+### 3. Contact and Submission
+*   **Additional Comments** (`comments`, text, optional): Any other feedback about the activity or program.
+*   **Email** (`email`, email, optional): Your email, if you are happy to be contacted about your feedback.
+*   **Phone** (`phone`, text, optional): Your phone number, if you are happy to be contacted about your feedback.
+*   **Submission Date** (`submission_date`, date, optional): The date the feedback is submitted, if you want to record it.
 
-### 6. rating_comment (Text, Optional)
-• Provide additional comments on your rating.
+## Before Publishing
 
-### 7. comments (Text, Optional)
-• Provide any additional comments on the activity.
-
-### 8. rating_satisfied (Select Multiple, Required)
-• Select all options that apply to rate how satisfied you are.
-
-### 9. rating_satisfied_comment (Text, Optional)
-• Provide additional comments on your satisfaction.
-
-### 10. submission (Date, Required)
-• Enter the date you submitted the form.
-
-### 11. submission_time (Time, Required)
-• Enter the time you submitted the form.
-
-### 12. submission_date (Date, Required)
-• Enter the date you submitted the form.
-
-### 13. email (Email, Required)
-• Enter your email address.
-
-### 14. phone (Text, Optional)
-• Enter your phone number.
-
-### 16. comments_2 (Text, Optional)
-• Provide any additional comments on the activity.
-
-### 17. rating_satisfied_2 (Select Multiple, Required)
-• Select all options that apply to rate how satisfied you are.
-
-### 18. rating_satisfied_comment_2 (Text, Optional)
-• Provide additional comments on your satisfaction.
-
-### 19. submission_2 (Date, Required)
-• Enter the date you submitted the form.
-
-### 20. email_2 (Email, Required)
-• Enter your email address.
-
-### 21. phone_2 (Text, Optional)
-• Enter your phone number.
-
-### 23. comments_3 (Text, Optional)
-• Provide any additional comments on the activity.
-
-### 24. rating_satisfied_3 (Select Multiple, Required)
-• Select all options that apply to rate how satisfied you are.
-
-### 25. rating_satisfied_comment_3 (Text, Optional)
-• Provide additional comments on your satisfaction.
-
-### 25. submission (Text, Required)
-• Click the submit button to submit your feedback.
+Decide whether the feedback should be anonymous. Participant Name, Activity Name, Overall Feedback, and both ratings are required here; if you want to encourage honest, anonymous feedback, make the name field optional instead. If the feedback may come from children, review whether collecting names and contact details requires parental consent under the child privacy rules that apply to you, and avoid publishing any participant names with the feedback. Adjust the rating scale if your program uses a different one, and confirm that the email and phone fields are optional in your workflow — they are optional here so that no one is required to share contact details. Finally, state in your survey introduction how the feedback will be used.

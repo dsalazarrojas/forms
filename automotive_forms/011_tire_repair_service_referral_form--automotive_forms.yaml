@@ -1,188 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: tire_repair_service_referral_form
+    title: Tire Repair Service Referral Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Name of the customer being referred for tire repair.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: customer_email
+      label: Customer Email
+      hint: Email address for appointment and estimate updates.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Customer Phone
+      hint: Best number to reach the customer.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Four-digit model year of the vehicle.
+      type: number
+      options: []
+      required: true
     - id: 5
       name: vehicle_make
       label: Vehicle Make
-      hint: null
+      hint: Manufacturer of the vehicle, such as Toyota or Ford.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: vehicle_year
-      label: Year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
       name: vehicle_model
-      label: Model
-      hint: null
+      label: Vehicle Model
+      hint: Model of the vehicle, such as Camry or F-150.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: vehicle_color
+      label: Vehicle Color
+      hint: Color of the vehicle, for pickup identification.
       type: text
       options: []
       required: false
     - id: 8
-      name: repair_service
-      label: Repair Service
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: additional_services
-      label: Additional Services
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: vehicle_license_plate
+      label: License Plate
+      hint: Plate number and state, if available.
       type: text
       options: []
       required: false
-    - id: 11
-      name: submitted_by
-      label: Submitted By
-      hint: null
+    - id: 9
+      name: tire_issue
+      label: Tire Issue
+      hint: Select all issues that apply to the vehicle.
+      type: select_multiple
+      options:
+      - Flat or punctured tire
+      - Tread wear
+      - Sidewall damage
+      - Valve stem leak
+      - Wheel vibration
+      - Alignment problem
+      - Other
+      required: true
+    - id: 10
+      name: repair_service_needed
+      label: Repair Service Needed
+      hint: Select the service the customer is being referred for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Tire repair
+      - Tire replacement
+      - Tire rotation
+      - Wheel balance
+      - Wheel alignment
+      - Not sure - needs inspection
+      required: true
+    - id: 11
+      name: referral_source
+      label: Referral Source
+      hint: Who is making this referral?
+      type: select_one
+      options:
+      - Customer
+      - Dealership service center
+      - Insurance or towing partner
+      - Fleet program
+      - Other
+      required: true
     - id: 12
-      name: submitted_date
-      label: Submitter's Date
-      hint: null
+      name: preferred_date
+      label: Preferred Service Date
+      hint: Date the customer would like to come in.
       type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: form_completed_date
-      label: Form Completed Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: submitted_time
-      label: Time
-      hint: null
+      name: preferred_time
+      label: Preferred Time
+      hint: Approximate time that works best.
       type: time
       options: []
       required: false
-    - id: 15
-      name: referral
-      label: Referral
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: submitted
-      label: Submitted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
+    - id: 14
+      name: referral_notes
+      label: Referral Notes
+      hint: Any additional context the repair team should know.
       type: note
-      options: []
-      required: false
-    - id: 18
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: phone_number
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: vehicle_year
-      label: Year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: vehicle_color
-      label: Color
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: vehicle_license
-      label: License
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: vehicle_type
-      label: Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: vehicle_make
-      label: Make
-      hint: null
-      type: text
       options: []
       required: false

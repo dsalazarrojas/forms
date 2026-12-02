@@ -6,177 +6,181 @@ inputSchema:
     - id: 1
       name: patient_registration_form
       label: Patient Registration Form
-      hint: null
+      hint: Complete this section so the clinic has your current contact and health information on file.
       type: text
       options: []
       required: false
     - id: 2
       name: patient_name
-      label: Patient Name
-      hint: null
+      label: Patient Full Name
+      hint: Enter the patient's legal full name as listed on their ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_of_birth
       label: Date Of Birth
-      hint: null
+      hint: Enter the patient's date of birth so we can verify their record.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: age
       label: Age
-      hint: null
+      hint: Enter the patient's current age.
       type: number
       options: []
       required: false
     - id: 5
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: Enter the best phone number to reach the patient about their visit.
       type: text
       options: []
       required: false
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Home Address
+      hint: Enter the patient's current street address, city, and postal code.
       type: text
       options: []
       required: false
     - id: 7
       name: email
       label: Email
-      hint: null
+      hint: Used for appointment reminders, results, and clinic communication.
       type: email
       options: []
       required: false
     - id: 8
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Enter a secondary or primary phone that the clinic can call.
       type: text
       options: []
       required: false
     - id: 9
       name: medical_specialist
-      label: Medical Specialist
-      hint: null
+      label: Referring Or Primary Care Specialist
+      hint: Enter the name of the doctor or specialist who referred the patient, if any.
       type: text
       options: []
       required: false
     - id: 10
       name: medical_condition
-      label: Medical Condition
-      hint: null
+      label: Presenting Condition
+      hint: Briefly describe the ear, nose, or throat problem the patient is being seen for today.
       type: text
       options: []
       required: false
     - id: 11
       name: appointment_date
       label: Appointment Date
-      hint: null
+      hint: The scheduled date the patient will be seen.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: appointment_time
       label: Appointment Time
-      hint: null
+      hint: The scheduled time of the patient's appointment.
       type: time
       options: []
       required: false
     - id: 13
       name: assigned_provider
       label: Assigned Provider
-      hint: null
+      hint: Select the provider who will see the patient.
       type: select_one
       options:
-      - chatjimmy
-      - other
+      - Provider 1
+      - Provider 2
+      - Provider 3
       required: false
     - id: 14
       name: patient_condition
-      label: Patient Condition
-      hint: null
-      type: text
-      options: []
+      label: Estimated Patient Condition
+      hint: Select the level of the patient's condition today (e.g., Mild, Moderate, Severe).
+      type: select_one
+      options:
+      - Mild
+      - Moderate
+      - Severe
       required: false
     - id: 15
       name: medical_history
       label: Medical History
-      hint: null
+      hint: List past illnesses, surgeries, or ongoing conditions that may affect the visit.
       type: text
       options: []
       required: false
     - id: 16
       name: emergency_contact
       label: Emergency Contact
-      hint: null
+      hint: Enter the name and phone number of someone to contact in an emergency.
       type: text
       options: []
       required: false
     - id: 17
       name: medical_emergency
-      label: Medical Emergency
-      hint: null
+      label: Current Medical Emergency
+      hint: If a medical emergency this is — brain stroke, difficulty breathing etc. — call 911 instead of completing this form.
       type: text
       options: []
       required: false
     - id: 18
       name: allergy_medication
-      label: Allergy Medication
-      hint: null
+      label: Medication Allergies
+      hint: List any medications the patient is allergic to, or "none known."
       type: text
       options: []
       required: false
     - id: 19
       name: other_condition
-      label: Other Condition
-      hint: null
+      label: Other Health Conditions
+      hint: Note any other health issues (e.g. asthma, diabetes) that could affect ENT care.
       type: text
       options: []
       required: false
     - id: 20
       name: medical_history_additional_info
-      label: Medical History Additional Info
-      hint: null
+      label: Additional Medical History
+      hint: Add any other medical history details you feel are relevant.
       type: text
       options: []
       required: false
     - id: 21
       name: medical_notes
       label: Medical Notes
-      hint: null
+      hint: Clinic-only notes about this patient's care; leave blank if you are the patient.
       type: text
       options: []
       required: false
     - id: 22
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Any other information that may help with the consultation.
       type: text
       options: []
       required: false
     - id: 23
       name: patient_signature
       label: Patient Signature
-      hint: null
+      hint: Tick to certify that the information provided will be accurate; the patient will sign at check-in.
       type: note
       options: []
       required: false
     - id: 24
       name: date_of_last_visit
       label: Date Of Last Visit
-      hint: null
+      hint: The date the patient last visited this clinic, if known.
       type: date
       options: []
       required: false
     - id: 25
       name: date_of_next_visit
       label: Date Of Next Visit
-      hint: null
+      hint: The date scheduled for the patient's next follow-up visit.
       type: date
       options: []
       required: false

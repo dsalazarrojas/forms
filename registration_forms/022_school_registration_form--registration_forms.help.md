@@ -2,46 +2,43 @@
 
 ## Purpose
 
-The School Registration Form is used for students to register for a course. This form will ask for personal and course information to ensure that each student's data is accurate and up-to-date. Please fill out this form carefully to ensure that you do not duplicate or misrepresent your information.
+This form lets a student register for courses for an upcoming term at a school or learning center. Students use it to provide their personal details, student ID, grade level, and the courses they want to take, plus an emergency contact so the school can reach them. The registrar uses the submitted information to enroll the student, confirm schedules, and keep records up to date.
 
 ## How To Complete This Form
 
-1. Fill out your first name, last name, and email address on pages 1-3.
-2. Select your school ID from the dropdown list on page 4.
-3. Choose your class subjects on page 6.
-4. Enter the class date, class time, and student ID on pages 12, 13, and 18-20.
-5. Ensure that all required fields are filled out before submitting the form.
+1. Enter your first and last name, email, phone number, date of birth, and student ID.
+2. Choose your grade level and the term or semester you are registering for.
+3. Select every course you want to take this term.
+4. Add a class schedule preference and an emergency contact, if you have one.
+5. Enter today's date as the registration date, add any notes, then submit.
 
 ## Field-by-Field Explanation
 
-* **First Name** (1, required): Enter your first name as you would like it to appear on any official school records.
-* **Last Name** (2, required): Enter your last name as you would like it to appear on any official school records.
-* **Email** (3, required): Enter a valid email address that can be used to contact you.
-* **Phone** (4, required): Enter your phone number as you would like it to appear on any official school records.
-* **School ID** (5, optional): Select your school ID number from the dropdown list.
-* **Subjects** (6, optional): Choose the classes you are interested in taking by selecting multiple options from the list.
-* **Date** (7, optional): Enter the date you would like to register for the class (format: YYYY-MM-DD).
-* **Time** (8, required): Enter the time you would like to attend the class (format: HH:MM AM/PM).
-* **Note** (9, optional): Add any additional information or comments about your registration.
-* **Email** (10, optional): Enter an alternate email address that can be used to contact you.
-* **Phone** (11, optional): Enter an alternate phone number that can be used to contact you.
-* **Class ID** (12, required): Enter your class ID number.
-* **Class Time** (13, required): Enter the time of your class (format: HH:MM AM/PM).
-* **Class Subjects** (14, optional): Choose the classes you are taking by selecting multiple options from the list.
-* **Class Notes** (15, required): Add any additional information or comments about your class registration.
-* **Class Date** (16, required): Enter the date of your class (format: YYYY-MM-DD).
-* **Class Phone** (17, required): Enter your phone number as you would like it to appear on any official class records.
-* **Student ID** (18, required): Enter your student ID number.
-* **Student Time** (19, required): Enter the time of your student ID (format: HH:MM AM/PM).
-* **Student Subjects** (20, optional): Choose the classes you are taking by selecting multiple options from the list.
-* **Student Notes** (21, required): Add any additional information or comments about your student registration.
-* **Student Date** (22, required): Enter the date of your student registration (format: YYYY-MM-DD).
-* **Student Phone** (23, required): Enter your phone number as you would like it to appear on any official student records.
-* **Student Class ID** (24, required): Enter your student class ID number.
-* **Student Class Time** (25, required): Enter the time of your student class (format: HH:MM AM/PM).
+* **First Name** (`student_first_name`, text, required): Your first name as it appears on official school records.
+* **Last Name** (`student_last_name`, text, required): Your last name as it appears on official school records.
+* **Email Address** (`student_email`, email, required): Your registration confirmation is sent to this address.
+* **Phone Number** (`student_phone`, text, required): A phone number the registrar can use to reach you.
+* **Date of Birth** (`date_of_birth`, date): Used to confirm your enrollment records.
+* **Student ID Number** (`student_id`, text, required): Your school-assigned student ID, if you have one.
+* **Grade Level** (`grade_level`, select_one): The grade you are currently in. Choose "Other" if none of the listed grades apply.
+* **Courses You Are Registering For** (`course_selection`, select_multiple, required): Select all courses you would like to take this term.
+* **Preferred Class Schedule** (`class_schedule_preference`, select_one): When you prefer to attend your classes. Schedule availability may vary by course.
+* **Term / Semester** (`semester`, select_one, required): The term you are registering for.
+* **Emergency Contact Name** (`emergency_contact_name`, text): A person the school can contact if you cannot be reached.
+* **Emergency Contact Phone** (`emergency_contact_phone`, text): Phone number for your emergency contact.
+* **Registration Date** (`registration_date`, date, required): The date you are submitting this registration.
+* **Additional Information** (`registration_notes`, text): Anything else the registrar should know about your registration.
 
 ## Tips
 
-* Make sure to fill out all required fields carefully to ensure accurate and up-to-date information.
-* If you have any questions or issues with the form, please contact the school administration office.
-* Please review your information carefully before submitting the form to ensure that it is accurate and complete.
+* Double-check your name, student ID, and email before submitting, since these are used to match your records.
+* Review the course list to make sure you select every course you need; missing courses will delay your schedule.
+* Provide an emergency contact so the school has a way to reach a family member if needed.
+
+## Before Publishing
+
+* Update the course list and term options before each registration period so students cannot select courses that are no longer offered.
+* Confirm whether the courses listed are actually open for registration, and add any prerequisites or capacity notes to the form description.
+* This form collects student and emergency-contact information. Handle submissions in line with your school's student data policy, and limit access to the submitted records to staff who need them.
+* Decide whether fields such as Date of Birth and Emergency Contact are required for your workflow. If this form is used only for course selection, you may want to make them optional or remove them.
+* If the form is used by minors, check whether parental or guardian consent is required under your school's policy before a student submits.

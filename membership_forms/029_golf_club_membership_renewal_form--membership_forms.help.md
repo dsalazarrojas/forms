@@ -1,43 +1,31 @@
 # Golf Club Membership Renewal Form - Help Guide
+
 ## Purpose
-The Golf Club Membership Renewal Form is a tool for active golf club members to renew their membership with the club. This form is used to collect necessary information for the club's administration and management, ensuring that members' data is up-to-date and accurate.
+This form lets current golf club members request renewal of their membership for the next term. It is used by members and the membership office to confirm identity, select the correct membership category and term, and record payment and auto-renewal preferences. The information keeps handicap, access, and billing records accurate for the coming season.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select "Yes" or "No" to the "Membership Renewal" question to indicate your willingness to renew your membership.
-2. Enter your name in the "name" field.
-3. Enter your email address in the "email" field.
-4. Enter your phone number in the "phone" field.
-5. Choose your preferred payment method from the "Payment Method" dropdown menu.
-6. Enter any additional payment details in the "Payment Details" field.
-7. Enter any notes or comments about your membership in the "Note" field.
-8. Choose your category preference from the "Category" dropdown menu.
-9. Enter the name of the tool assigned to you in the "Assigned Tool" field (if applicable).
-10. Enter the output file in the "Output File" field (if applicable).
+Enter your name and membership number, then choose the membership category that matches your renewal and how long you want to renew for. Indicate whether you are confirming renewal now or want the office to contact you about a category change. Finish by selecting a payment method and adding any updates for handicaps or family members.
 
 ## Field-by-Field Explanation
 
-* **Membership Renewal**: This field allows you to indicate your willingness to renew your membership. Please select "Yes" if you wish to continue your membership, or "No" if you wish to cancel your membership.
-* **Name**: This field is for your name, which will be used for club records and communication.
-* **Email**: This field is for your email address, which will be used for official club communication.
-* **Phone**: This field is for your phone number, which will be used in case of emergencies or important updates.
-* **Payment Method**: This field allows you to choose how you wish to pay for your membership renewal. Please select from the available options.
-* **Payment Details**: If you have any specific payment details or requirements, enter them here.
-* **Note**: This field is for any additional notes or comments about your membership. Please use it to communicate any important details or questions with the club administration.
-* **Category**: This field allows you to choose a category for your membership. Please select from the available options.
-* **Assigned Tool**: This field is for the name of the tool assigned to you. If applicable, enter the name of the tool issued to you by the club.
-* **Output File**: This field is for any output file related to your membership. If applicable, enter the file name or location.
-* **Form ID**: This field is not currently used.
-* **Category**: This field is a duplicate of the "Category" field above.
-* **Description**: This field is not currently used.
-* **Form Category**: This field is not currently used.
-* **Assigned Tool**: This field is a duplicate of the "Assigned Tool" field above.
-* **Form Title**: This field is not currently used.
-* **Form Description**: This field is not currently used.
+* **Member Full Name** (`member_full_name`, text, required): Name on the membership account.
+* **Membership Number** (`membership_number`, text, optional): From your card or invoice — helps the office locate your record quickly.
+* **Contact Email Address** (`contact_email`, email, required): For receipts and renewal confirmation.
+* **Contact Phone Number** (`contact_phone`, text, optional): For urgent course or billing notices.
+* **Membership Category** (`membership_category`, select_one, required): The type of membership being renewed, from Individual to Social.
+* **Renewal Term** (`renewal_term`, select_one, required): Duration of this renewal — annual, half-year, or monthly rolling.
+* **Do You Intend to Renew at This Time?** (`intend_to_renew`, select_one, required): Confirming renewal now or requesting a call about options.
+* **Preferred Payment Method** (`payment_method`, select_one, optional): How you plan to pay the renewal fee.
+* **Automatic Renewal Consent** (`auto_renew_consent`, select_one, optional): Whether to auto-renew next term.
+* **Handicap or Playing Information Update** (`handicap_update`, note, optional): Changes to handicap or playing preferences.
+* **Family Members or Guests to Add** (`guest_or_family_additions`, note, optional): Names to add to a family or corporate plan.
+* **Additional Notes for the Membership Office** (`additional_notes`, note, optional): Anything else relevant to renewal.
+
+## Before Publishing
+
+Update the membership categories, terms, and fees to match your club's current schedule before publishing — do not list categories or prices you no longer offer. Make clear that submitting the form is a renewal request, not automatic activation, and describe when access and billing take effect. Store membership and payment information securely and do not collect full card numbers or bank credentials through this form; direct payers to your PCI-compliant payment portal or pro shop. Review the auto-renewal language with your treasurer so it matches your club's refund and cancellation policy, and include a link to the full membership terms.
 
 ## Tips
 
-* Please ensure that all required fields are filled out accurately and completely.
-* If you're unsure about any field or its purpose, please contact the club administration for clarification.
-* The form should only be filled out once a year, during the renewal period.
+* Renew before your current expiry date to avoid course access interruptions.
+* If you are unsure about category eligibility, choose "I wish to change category — please contact me" and let the office advise you.

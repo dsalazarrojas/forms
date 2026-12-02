@@ -1,53 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: music_label_showcase_slot_booking_form
+    title: Music Label Showcase Slot Booking Form
     pages:
     - id: 1
-      name: artists
-      label: artists
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: preferred_time_slots
-      label: preferred_time_slots
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: technical_requirements
-      label: technical_requirements
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: additional_info
-      label: additional_info
-      hint: null
-      type: note
+      name: artist_name
+      label: Artist / Act Name
+      hint: Your stage name or band name as it should appear in the programme.
+      type: text
       options: []
-      required: false
-    - id: 5
-      name: email
-      label: email
-      hint: null
+      required: true
+    - id: 2
+      name: contact_email
+      label: Contact Email
+      hint: The email where confirmations and schedule updates will be sent.
       type: email
       options: []
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Contact Phone
+      hint: A mobile number for day-of-show coordination.
+      type: text
+      options: []
       required: false
+    - id: 4
+      name: preferred_time_slots
+      label: Preferred Time Slots
+      hint: Choose up to two slots you prefer. Final assignment depends on availability.
+      type: select_multiple
+      options:
+      - Early Evening (5-7 PM)
+      - Prime Time (7-9 PM)
+      - Late Night (9-11 PM)
+      - No Preference
+      required: false
+    - id: 5
+      name: set_length
+      label: Set Length
+      hint: How long is your planned set?
+      type: select_one
+      options:
+      - 15 minutes
+      - 30 minutes
+      - 45 minutes
+      - 60 minutes
+      required: true
     - id: 6
-      name: phone
-      label: phone
-      hint: null
+      name: genre
+      label: Genre
+      hint: Select the genre that best describes your act.
+      type: select_one
+      options:
+      - Pop
+      - Hip-Hop / R&B
+      - Rock / Indie
+      - Electronic / Dance
+      - Jazz / Soul
+      - Other
+      required: false
+    - id: 7
+      name: technical_requirements
+      label: Technical Requirements
+      hint: Tick everything you need the venue to provide.
+      type: select_multiple
+      options:
+      - Microphones and stands
+      - DI box / Instrument input
+      - Backline (drums, amps)
+      - DJ decks / Controller
+      - Projector / Visuals
+      - Other (describe in notes)
+      required: false
+    - id: 8
+      name: additional_info
+      label: Additional Notes
+      hint: Links to music, special requests, or anything the booking team should know.
       type: text
       options: []
       required: false

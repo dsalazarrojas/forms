@@ -1,186 +1,139 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: customer_experience_dashboard_access_form
+    title: Customer Experience Dashboard Access Request Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: The person who will use the dashboard account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Work Email Address
+      hint: Your company-issued address; personal addresses cannot be provisioned.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: select_one
-      label: Select One
-      hint: null
+      name: department
+      label: Department or Team
+      hint: Which team you work on.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Customer Support
+      - Sales
+      - Marketing
+      - Product Management
+      - Data and Analytics
+      - Operations
+      - Other
+      required: true
+    - id: 4
+      name: role_title
+      label: Job Title
+      hint: Your current role, e.g. Support Specialist.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: select_multiple
-      label: Select Multiple
-      hint: null
+      name: employment_type
+      label: Employment Type
+      hint: Contractor and temporary accounts expire automatically.
+      type: select_one
+      options:
+      - Employee
+      - Contractor
+      - Intern
+      - Temporary Staff
+      required: true
+    - id: 6
+      name: manager_name
+      label: Approving Manager
+      hint: The manager who will approve this request.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: manager_email
+      label: Manager's Email Address
+      hint: Approval requests are sent here.
+      type: email
+      options: []
+      required: true
+    - id: 8
+      name: access_level
+      label: Access Level Requested
+      hint: Request the lowest level that meets your needs.
+      type: select_one
+      options:
+      - View Only
+      - Standard User - View and Saved Reports
+      - Analyst - Custom Queries and Exports
+      - Admin - User Management
+      required: true
+    - id: 9
+      name: dashboards_needed
+      label: Dashboards Needed
+      hint: Select every dashboard your work requires.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: date
-      label: Date
-      hint: null
+      - Customer Satisfaction Overview
+      - Ticket Volume and SLA
+      - NPS Trends
+      - Churn and Retention
+      - Agent Performance
+      - Executive Summary
+      required: true
+    - id: 10
+      name: business_justification
+      label: Business Justification
+      hint: What decisions or tasks require this access?
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: start_date
+      label: Access Start Date
+      hint: When you need the account active.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: end_date
+      label: Access End Date
+      hint: Required for contractors and temporary staff; optional for employees.
       type: date
       options: []
       required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: note_2
-      label: Note 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: note_3
-      label: Note 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: note_4
-      label: Note 4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: note_5
-      label: Note 5
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 13
-      name: note_6
-      label: Note 6
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: training_completed
+      label: Data Handling Training
+      hint: Annual customer-data training must be current before provisioning.
+      type: select_one
+      options:
+      - Completed - Certificate Available on Request
+      - Not Yet Completed
+      required: true
     - id: 14
-      name: note_7
-      label: Note 7
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: note_8
-      label: Note 8
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: note_9
-      label: Note 9
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: note_10
-      label: Note 10
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: note_11
-      label: Note 11
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: note_12
-      label: Note 12
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: note_13
-      label: Note 13
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: note_14
-      label: Note 14
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note_15
-      label: Note 15
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note_16
-      label: Note 16
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note_17
-      label: Note 17
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: note_18
-      label: Note 18
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: acceptable_use_acknowledgment
+      label: Acceptable Use Acknowledgment
+      hint: Confirms you have read the dashboard data usage policy.
+      type: select_one
+      options:
+      - I Acknowledge the Data Usage Policy
+      - I Have Not Read It Yet
+      required: true

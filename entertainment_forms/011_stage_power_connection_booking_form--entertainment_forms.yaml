@@ -1,64 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: stage_power_connection_booking_form
+    title: Stage Power Connection Booking
     pages:
     - id: 1
       name: event_name
       label: Event Name
-      hint: null
+      hint: The production this power booking belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: event_date
       label: Event Date
-      hint: null
+      hint: The day of the performance or event needing power.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: event_start_time
-      label: Event Start Time
-      hint: null
+      label: Power-On Time
+      hint: The time circuits must be live - usually earlier than doors or show start.
+      type: time
+      options: []
+      required: true
+    - id: 4
+      name: load_in_time
+      label: Load-In Time
+      hint: When your crew arrives and needs access to the connections.
       type: time
       options: []
       required: false
-    - id: 4
-      name: total_outlets
-      label: Total Outlets
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 5
-      name: watts_drawn
-      label: Watts Drawn
-      hint: null
-      type: number
-      options: []
+      name: connection_type
+      label: Connection Type
+      hint: How your equipment draws power, if known. Choose "Not sure" and the venue electrician will advise.
+      type: select_one
+      options:
+      - House wall outlets (120V)
+      - Stage drop boxes
+      - Cam-lock / company switch
+      - Portable distro
+      - Generator
+      - Not sure
       required: false
     - id: 6
-      name: voltage
-      label: Voltage
-      hint: null
+      name: total_outlets
+      label: Number of Circuits or Drops Needed
+      hint: How many separate outlet runs your setup requires.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
+      name: watts_drawn
+      label: Estimated Total Wattage
+      hint: Add up the wattage printed on your gear or in your technical rider.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: voltage
+      label: Voltage Required
+      hint: Pick what your equipment needs - most bands run everything at 120V.
+      type: select_one
+      options:
+      - 120V
+      - 208V single-phase
+      - 240V split-phase
+      - 480V three-phase
+      - Not sure - electrician will advise
+      required: true
+    - id: 9
       name: instructions
-      label: Instructions
-      hint: null
+      label: Equipment and Connection Notes
+      hint: Rigs, amps, LED walls, kitchen equipment, or anything unusual about your power draw.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 10
       name: event_contacts
-      label: Event Contacts
-      hint: null
-      type: select_multiple
-      options:
-      - Name
-      - Email
-      - Phone
-      required: false
+      label: On-Site Tech Lead
+      hint: Name and phone of the person responsible for connecting your equipment on the day.
+      type: text
+      options: []
+      required: true

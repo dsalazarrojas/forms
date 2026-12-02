@@ -49,3 +49,9 @@ To complete this form, please follow these steps:
 * If you have any doubts or questions, please contact your project manager or supervisor.
 * This form is intended for external users, so please do not use it if you already have access to the project BIM as an internal team member.
 * If you are submitting this form for multiple team members, please ensure that each team member's information is accurate and up-to-date.
+
+## Before publishing
+- This form collects personal details (name, email, phone), company information, and specifics about the project's BIM model, which can be commercially sensitive. Make sure the responses are stored securely, access is limited to the BIM/IT administrators who process requests, and your organization's data-handling policies are reflected in the form before it goes live.
+- Verify that the access levels, software platforms, and BIM component options in the form match what your project actually uses — for example, confirm whether your project works in Revit, Navisworks, or another platform, and update the list accordingly.
+- Decide in advance how the approval workflow works: the form captures a manager's email for notification, so make sure that notification is routed to the right person and that access is provisioned only after approval.
+- The security and NDA questions record the applicant's self-reported status; publishing the form does not by itself enforce those agreements. Confirm that your access provisioning process checks NDA status and security training before granting access, rather than relying on the applicant's answers alone.

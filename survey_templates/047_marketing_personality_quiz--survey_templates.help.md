@@ -1,41 +1,40 @@
-# marketing_personality_quiz - Help Guide
-## Purpose
+# Marketing Personality Quiz - Help Guide
 
-The "marketing_personality_quiz" form is designed to help marketers and businesses understand their marketing personality traits, customer behavior, and other related metrics. This form collects data on various aspects of marketing, including customer preferences, behavior, and satisfaction. The purpose of this form is to provide a comprehensive analysis of marketing personality and customer metrics, which can be used to develop targeted marketing strategies.
+## Purpose
+This quiz helps marketers, content teams, and business owners discover their natural marketing strengths and working style. By answering questions about how they approach campaigns, metrics, and teamwork, respondents get a fun self-assessment that groups them into archetypes like Strategist, Storyteller, Analyst, Connector, or Optimizer. Marketing leaders and freelancers use the results to understand team dynamics, assign work that plays to each person's strengths, and reflect on their own approach.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1. Start by reading through the form carefully and understanding the purpose of each section.
-2. Answer the questions honestly and accurately, based on your knowledge and experience.
-3. Select the options that best fit your answers for each field.
-4. Review your answers before submitting the form to ensure accuracy.
+1. Optionally enter your first name and email address so results can be personalized and sent to you.
+2. Select the option that best describes your marketing role.
+3. Work through the questions one at a time, choosing the answer that feels most like you - there are no right or wrong answers.
+4. For "Which Marketing Skills Are Your Strengths?" select all that apply.
+5. Review your answers before submitting to make sure they reflect how you actually work.
 
 ## Field-by-Field Explanation
 
-* **intro_question** (`intro_question`, text, required: false): This field is used to introduce yourself and provide some background information about your marketing role or experience.
-* **marketing_preferences** (`marketing_preferences`, select_one, required: false): Here, you can answer whether you prefer marketing strategies focused on product, brand, or customer satisfaction.
-* **customer_behavior** (`customer_behavior`, select_multiple, required: false): Select all the customer behaviors that apply to you, such as customer engagement, lead generation, and lead conversion.
-* **lead_generation** (`lead_generation`, select_one, required: false): Answer whether you have a lead generation strategy, and which specific channels you use for this purpose.
-* **tailored_strategies** (`tailored_strategies`, select_multiple, required: false): Select all the marketing strategies that apply to you, such as customer targeting, channel mix, and content creation.
-* **marketing_channels** (`marketing_channels`, select_one, required: false): Choose the marketing channels you use for your marketing efforts.
-* **customer_engagement** (`customer_engagement`, select_multiple, required: false): Select all the customer engagement activities that you perform, such as social media, email marketing, and customer service.
-* **target_audience** (`target_audience`, select_multiple, required: false): Select all the target audience groups that you cater to, such as demographics, preferences, and behaviors.
-* **marketing_strategy** (`marketing_strategy`, select_multiple, required: false): Select all the marketing strategies that apply to you, such as brand awareness, lead generation, and customer conversion.
-* **customer_satisfaction** (`customer_satisfaction`, select_multiple, required: false): Select all the customer satisfaction metrics that you track, such as customer retention, satisfaction, and engagement.
-* **customer_value_proposition** (`customer_value_proposition`, select_multiple, required: false): Select all the customer value propositions that apply to you, such as product value, customer experience, and brand value.
-* **marketing_personality** (`marketing_personality`, text, required: false): Write a brief description of your marketing personality and approach.
-* **lead_gen_channels** (`lead_gen_channels`, select_multiple, required: false): Select all the lead generation channels that you use, such as email, social media, and content marketing.
-* **target_marketing_channels** (`target_marketing_channels`, select_multiple, required: false): Select all the marketing channels that you target, such as demographics, firmographic, and firmographic data.
-* **marketing_strategy_channels** (`marketing_strategy_channels`, select_multiple, required: false): Select all the marketing strategy channels that apply to you, such as lead generation, channel mix, and content creation.
-* **marketing_channels_used** (`marketing_channels_used`, select_multiple, required: false): Select all the marketing channels that you use, such as email, social media, and content marketing.
-* **customer_value_proposition** (`customer_value_proposition`, text, required: false): Write a brief description of your customer value proposition.
-* **customer_satisfaction** (`customer_satisfaction`, select_multiple, required: false): Select all the customer satisfaction metrics that you track, such as customer retention, satisfaction, and engagement.
-* **customer_personality** (`customer_personality`, select_multiple, required: false): Select all the customer personality traits that apply to you, such as customer behavior, preferences, and demographics.
-* **marketing_personality_score** (`marketing_personality_score`, number, required: false): Enter a score for your marketing personality, based on your answers.
-* **customer_value_score** (`customer_value_score`, number, required: false): Enter a score for your customer value, based on your answers.
-* **customer_personality_score** (`customer_personality_score`, number, required: false): Enter a score for your customer personality, based on your answers.
-* **customer_engagement_score** (`customer_engagement_score`, number, required: false): Enter a score for your customer engagement, based on your answers.
-* **marketing_strategy_score** (`marketing_strategy_score`, number, required: false): Enter a score for your marketing strategy, based on your answers.
-* **customer_satisfaction_score** (`customer_satisfaction_score`, number, required: false): Enter a score for your customer satisfaction, based on your answers.
+* **First Name** (first_name, `text`, optional): Your first name, used to personalize your results. Leave blank if you prefer to stay anonymous.
+* **Email Address** (email_address, `email`, optional): Where your results will be sent if you want a copy. Not used for marketing unless you opt in separately.
+* **What Is Your Marketing Role?** (marketing_role, `select_one`, required): Your current role, which helps frame which archetype best matches you.
+* **What Excites You Most About a New Campaign?** (campaign_feeling, `select_one`, required): Your natural instinct for what draws you into a project.
+* **Which Work Style Describes Your Best Week?** (best_week, `select_one`, required): How you like to operate day to day.
+* **Which Metric Do You Watch First?** (favorite_metric, `select_one`, required): The number that matters most to you in your reports.
+* **How Do You Contribute to a Team?** (ideal_team_member, `select_one`, required): The role you naturally take when working with others.
+* **How Do You Handle a Struggling Campaign?** (struggling_campaign, `select_one`, required): Your instinct when results are not where you want them.
+* **Which Platform Feels Most Like Home?** (favorite_platform, `select_one`, required): The channel you know and enjoy best.
+* **What Is Your Primary Campaign Goal?** (campaign_goal, `select_one`, required): The outcome you care about most.
+* **Which Marketing Skills Are Your Strengths?** (marketing_strengths, `select_multiple`, required): Select every area where you feel confident.
+* **When Starting Something New, You Are Most Focused On...** (new_campaign_priority, `select_one`, required): Your first priority when a fresh project begins.
+* **Which Marketing Personality Best Describes You?** (personality_type, `select_one`, required): Your self-selected label. Compare it with your other answers to see if your self-perception matches your instincts.
 
-Note: The scores for the fields `marketing_personality_score`, `customer_value_score`, `customer_personality_score`, `customer_engagement_score`, `marketing_strategy_score`, and `customer_satisfaction_score` are intended to be subjective scores based on your answers and understanding of the marketing personality traits and customer metrics.
+## Tips
+* Answer quickly and honestly. Your first instinct usually reveals your style better than overthinking.
+* The quiz is self-assessment only; it does not measure skill level or predict job performance.
+* If you are taking it for a team exercise, ask everyone to complete it before comparing results so nobody's answers are influenced.
+
+## Before publishing
+* If this quiz collects email addresses, your privacy policy should state how they are stored and used, and the form should not imply they will be added to a mailing list without separate opt-in.
+* Avoid framing the archetype results as professional psychometric validation; describe them as a fun, informal self-assessment.
+* If you use the results for hiring or performance decisions, reconsider - a casual personality quiz is not a validated employment assessment tool.
+* Test the quiz on a few devices to confirm the result labels are shown clearly and the required questions flow naturally.

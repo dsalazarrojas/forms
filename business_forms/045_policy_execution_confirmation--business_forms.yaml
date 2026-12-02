@@ -1,42 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: policy_execution_confirmation
+    title: Policy Execution Confirmation Form
     pages:
     - id: 1
-      name: policy_execution_confirmation
-      label: policy_execution_confirmation
-      hint: null
+      name: policy_name
+      label: Policy Name or Number
+      hint: Enter the official name or reference number of the policy being confirmed
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: executed_by
-      label: executed_by
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Executed By
+      hint: Full name of the person who carried out the policy action
+      type: text
+      options: []
+      required: true
     - id: 3
       name: date_executed
-      label: date_executed
-      hint: null
+      label: Date Executed
+      hint: Date the policy action was carried out
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: time_executed
-      label: time_executed
-      hint: null
+      label: Time Executed
+      hint: Time the policy action was carried out
       type: time
       options: []
       required: false
     - id: 5
       name: executed_by_staff
-      label: executed_by_staff
-      hint: null
+      label: Executed by Staff Member?
+      hint: Was this action performed by a staff member as opposed to an external party?
       type: select_one
       options:
       - 'Yes'
@@ -44,68 +42,70 @@ inputSchema:
       required: true
     - id: 6
       name: staff_acknowledgment
-      label: staff_acknowledgment
-      hint: null
-      type: select_multiple
+      label: Staff Acknowledgment
+      hint: Staff member confirms they understand and have completed the required steps
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Acknowledged
+      - Not acknowledged
+      - Needs follow-up
       required: false
     - id: 7
       name: manager_acknowledgment
-      label: manager_acknowledgment
-      hint: null
-      type: select_multiple
+      label: Manager Acknowledgment
+      hint: Manager confirms the execution has been reviewed
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Approved
+      - Not approved
+      - Under review
       required: false
     - id: 8
       name: manager_acknowledgment_date
-      label: manager_acknowledgment_date
-      hint: null
+      label: Manager Review Date
+      hint: Date the manager reviewed and acknowledged the execution
       type: date
       options: []
-      required: true
+      required: false
     - id: 9
       name: executed_by_date
-      label: executed_by_date
-      hint: null
+      label: Sign-Off Date
+      hint: Date the executing person signed off on this confirmation
       type: date
       options: []
       required: false
     - id: 10
       name: executed_by_time
-      label: executed_by_time
-      hint: null
+      label: Sign-Off Time
+      hint: Time the executing person signed off
       type: time
       options: []
       required: false
     - id: 11
       name: staff_comment
-      label: staff_comment
-      hint: null
+      label: Staff Comments
+      hint: Describe what was done, any deviations, and supporting evidence
       type: note
       options: []
-      required: true
+      required: false
     - id: 12
       name: manager_comment
-      label: manager_comment
-      hint: null
+      label: Manager Comments
+      hint: Manager notes, conditions, or next steps after review
       type: note
       options: []
       required: false
     - id: 13
       name: execution_confirmation_form_completed_date
-      label: execution_confirmation_form_completed_date
-      hint: null
+      label: Form Completion Date
+      hint: Date this confirmation form was fully completed
       type: date
       options: []
-      required: false
+      required: true
     - id: 14
       name: execution_confirmation_form_completed_time
-      label: execution_confirmation_form_completed_time
-      hint: null
+      label: Form Completion Time
+      hint: Time this confirmation form was fully completed
       type: time
       options: []
       required: false

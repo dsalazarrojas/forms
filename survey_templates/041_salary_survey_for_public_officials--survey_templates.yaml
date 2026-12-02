@@ -4,46 +4,29 @@ inputSchema:
     title: Salary Survey For Public Officials
     pages:
     - id: 1
-      name: survey_intro
-      label: surveyIntro
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: respondent_role
+      label: Your Role
+      hint: Choose the option that best describes your position.
+      type: select_one
+      options:
+      - Executive
+      - Manager
+      - Public Administrator
+      - Elected Official
+      - Other
+      required: true
     - id: 2
-      name: role
-      label: role
-      hint: null
-      type: select_one
-      options:
-      - Executive
-      - Manager
-      - Public Administrator
-      - Other
-      required: false
-    - id: 3
-      name: job_type
-      label: jobType
-      hint: null
-      type: select_one
-      options:
-      - Executive
-      - Manager
-      - Public Administrator
-      - Other
-      required: false
-    - id: 4
       name: years_of_service
-      label: yearsOfService
-      hint: null
+      label: Years of Service
+      hint: How many years have you worked in the public sector?
       type: number
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: salary_range
-      label: salaryRange
-      hint: null
-      type: select_multiple
+      label: Current Salary Range
+      hint: Select the range that includes your current annual salary.
+      type: select_one
       options:
       - $40,000-$49,999
       - $50,000-$59,999
@@ -52,11 +35,11 @@ inputSchema:
       - $80,000-$89,999
       - $90,000-$99,999
       - $100,000+
-      required: false
-    - id: 6
+      required: true
+    - id: 4
       name: benefits
-      label: benefits
-      hint: null
+      label: Benefits You Receive
+      hint: Select all benefits included in your compensation package.
       type: select_multiple
       options:
       - Pension
@@ -65,181 +48,77 @@ inputSchema:
       - Flexible work arrangement
       - Other
       required: false
-    - id: 7
-      name: satisfaction
-      label: satisfaction
-      hint: null
-      type: select_multiple
+    - id: 5
+      name: salary_satisfaction
+      label: How satisfied are you with your current salary?
+      hint: Choose the option that best matches your view.
+      type: select_one
       options:
-      - High
-      - Medium
-      - Low
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 6
+      name: benefits_satisfaction
+      label: How satisfied are you with your benefits?
+      hint: Choose the option that best matches your view.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: false
+    - id: 7
+      name: job_security
+      label: How would you rate your job security?
+      hint: Choose the option that best matches your view.
+      type: select_one
+      options:
+      - Very secure
+      - Somewhat secure
+      - Not secure
       required: false
     - id: 8
-      name: job_satisfaction
-      label: jobSatisfaction
-      hint: null
-      type: text
-      options: []
+      name: compensation_fairness
+      label: Do you feel your compensation is fair compared with similar public-sector roles?
+      hint: Choose the option that best matches your view.
+      type: select_one
+      options:
+      - Yes, fair
+      - Somewhat fair
+      - No, not fair
+      - Not sure
       required: false
     - id: 9
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      name: pay_disclosure
+      label: Is your salary information publicly disclosed as part of your role?
+      hint: Relevant for public officials subject to pay-transparency rules.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: false
     - id: 10
-      name: additional_comments
-      label: additionalComments
-      hint: null
-      type: text
-      options: []
+      name: overall_satisfaction
+      label: Overall, how satisfied are you with your position?
+      hint: Choose the option that best matches your overall experience.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
       required: false
     - id: 11
-      name: job_performance
-      label: jobPerformance
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 12
-      name: benefits_performance
-      label: benefitsPerformance
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 13
-      name: salary_performance
-      label: salaryPerformance
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 14
-      name: overall_satisfaction
-      label: overallSatisfaction
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 15
-      name: job_security
-      label: jobSecurity
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 16
-      name: job_satisfaction
-      label: jobSatisfaction
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 17
-      name: job_satisfaction_level
-      label: jobSatisfactionLevel
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 18
-      name: benefits_satisfaction
-      label: benefitsSatisfaction
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 19
-      name: benefits_satisfaction_level
-      label: benefitsSatisfactionLevel
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 20
-      name: job_type_satisfaction
-      label: jobTypeSatisfaction
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 21
-      name: job_type_satisfaction_level
-      label: jobTypeSatisfactionLevel
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 22
-      name: job_employer_satisfaction
-      label: jobEmployerSatisfaction
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 23
-      name: role_satisfaction
-      label: roleSatisfaction
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 24
-      name: role_satisfaction_level
-      label: roleSatisfactionLevel
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 25
       name: comments
-      label: comments
-      hint: null
+      label: Additional Comments
+      hint: Any additional feedback you would like to share about compensation or benefits.
       type: text
       options: []
       required: false

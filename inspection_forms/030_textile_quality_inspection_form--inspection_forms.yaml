@@ -4,131 +4,147 @@ inputSchema:
     title: Textile Quality Inspection Form
     pages:
     - id: 1
-      name: page_1
-      label: page_1_label
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the person performing the inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: page_2
-      label: page_2_label
-      hint: null
-      type: note
+      name: inspection_date
+      label: Inspection Date
+      hint: Enter the date the inspection took place.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: inspection_time
+      label: Inspection Time
+      hint: Enter the time the inspection took place.
+      type: time
       options: []
       required: false
-    - id: 3
-      name: page_4
-      label: page_4_label
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
     - id: 4
-      name: page_4
-      label: page_5_label
-      hint: null
-      type: email
+      name: batch_number
+      label: Batch / Lot Number
+      hint: Enter the production batch or lot number being inspected.
+      type: text
       options: []
       required: true
     - id: 5
-      name: page_6
-      label: page_7_label
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: page_7
-      label: page_8_label
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: page_8
-      label: page_9_label
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 8
-      name: page_9
-      label: page_10_label
-      hint: null
+      name: fabric_type
+      label: Fabric Type
+      hint: Select the primary material of the textile.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Cotton
+      - Polyester
+      - Wool
+      - Linen
+      - Silk
+      - Blend
+      - Other
       required: true
-    - id: 9
-      name: page_10
-      label: page_12_label
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: product_type
+      label: Product Type
+      hint: Select how the textile is constructed or finished.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 10
-      name: page_11
-      label: page_11_label
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: page_11
-      label: page_12_label
-      hint: null
+      - Knitted
+      - Woven
+      - Nonwoven
+      - Finished garment
+      - Other
+      required: true
+    - id: 7
+      name: color_shade
+      label: Color / Shade
+      hint: Enter the color or shade name as listed on the order.
       type: text
       options: []
       required: false
-    - id: 12
-      name: page_13
-      label: page_14_label
-      hint: null
+    - id: 8
+      name: roll_length
+      label: Roll Length
+      hint: Enter the measured roll length in meters.
       type: number
       options: []
       required: false
+    - id: 9
+      name: fabric_width
+      label: Fabric Width
+      hint: Enter the measured fabric width in centimeters.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: fabric_weight
+      label: Fabric Weight
+      hint: Enter the fabric weight in grams per square meter (GSM).
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: overall_grade
+      label: Overall Grade
+      hint: Assign the overall quality grade based on the inspection standard in use.
+      type: select_one
+      options:
+      - Grade A
+      - Grade B
+      - Grade C
+      - Reject
+      required: true
+    - id: 12
+      name: defect_types
+      label: Defect Types Found
+      hint: Select the types of defects observed. Choose all that apply.
+      type: select_multiple
+      options:
+      - Stains
+      - Holes
+      - Color variation
+      - Pilling
+      - Seam defects
+      - Woven defects
+      - Other
+      required: true
     - id: 13
-      name: page_13
-      label: page_15_label
-      hint: null
-      type: date
+      name: defect_count
+      label: Number of Defects
+      hint: Enter the total number of defects counted on the inspected unit.
+      type: number
       options: []
       required: false
     - id: 14
-      name: page_15
-      label: page_16_label
-      hint: null
+      name: defect_description
+      label: Defect Description
+      hint: Describe the defects in detail, including their location on the fabric.
       type: text
       options: []
       required: false
     - id: 15
-      name: page_16
-      label: page_17_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: inspection_result
+      label: Inspection Result
+      hint: Record the pass or fail decision for this inspection.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Conditional pass
+      required: true
     - id: 16
-      name: page_17
-      label: page_18_label
-      hint: null
-      type: note
+      name: comments
+      label: Comments
+      hint: Add any additional observations or notes about the inspected textile.
+      type: text
       options: []
       required: false
     - id: 17
-      name: page_18
-      label: page_20_label
-      hint: null
-      type: text
+      name: inspector_email
+      label: Inspector Email
+      hint: Enter your work email address in case follow-up is needed.
+      type: email
       options: []
       required: false

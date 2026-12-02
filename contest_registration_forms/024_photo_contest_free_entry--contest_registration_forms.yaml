@@ -1,40 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: photo contest free entry
+    title: Free Photo Contest Entry Form
     pages:
     - id: 1
       name: registration_form
-      label: Registration Form
-      hint: null
+      label: Full Name
+      hint: As you want it displayed with your photo if it is selected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Photo Title
+      hint: The title of the photograph you are entering.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send entry confirmation and winner notifications here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if we cannot reach you by email before judging ends.
       type: text
       options: []
       required: false
     - id: 5
       name: category
       label: Category
-      hint: null
+      hint: Pick the one category your photo competes in.
       type: select_one
       options:
       - Portrait
@@ -43,75 +43,70 @@ inputSchema:
       - Street
       - Wildlife
       - Abstract
-      required: false
+      required: true
     - id: 6
       name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: date_of_entry
-      label: Date of Entry
-      hint: null
+      label: Date Of Birth
+      hint: Used only for youth-age eligibility checks. Adults may leave this blank.
       type: date
       options: []
       required: false
     - id: 8
       name: upload_photo
-      label: Upload Photo
-      hint: null
+      label: Link To Your Photo
+      hint: Paste a URL to your photo file or album, following the format and size limits in the contest rules.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: terms_and_conditions
-      label: Terms and Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and understand the terms and conditions.
-      - None
-      required: false
-    - id: 10
-      name: privacy_policy
-      label: Privacy Policy
-      hint: null
-      type: select_multiple
-      options:
-      - I accept the privacy policy.
-      - None
-      required: false
-    - id: 11
-      name: submission
-      label: Submission
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and agree to the submission guidelines.
-      - None
+      required: true
+    - id: 14
+      name: upload_additional_photo
+      label: Link To A Second Photo
+      hint: Optional. Only some categories allow two photos per entrant — check the rules first.
+      type: text
+      options: []
       required: false
     - id: 12
       name: photo_credit
-      label: Photo Credit
-      hint: null
+      label: How Should We Credit You?
+      hint: How your name appears wherever winning entries are shown.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Full Name
+      - First Name And Last Initial
+      - Social Media Handle (add it in the notes field)
+      - Do Not Credit Me Publicly
+      required: true
     - id: 13
       name: photo_copyright
-      label: Photo Copyright
-      hint: null
+      label: Copyright Or Watermark Notes
+      hint: Optional. Mention watermarks, registered copyrights, or restrictions on cropping or editing.
       type: text
       options: []
       required: false
-    - id: 14
-      name: upload_additional_photo
-      label: Upload Additional Photo
-      hint: null
-      type: text
-      options: []
-      required: false
+    - id: 11
+      name: submission
+      label: Original Work Confirmation
+      hint: Photos must be taken by you, not AI-generated, and not entered on behalf of someone else.
+      type: select_one
+      options:
+      - Yes, this photo is my own original work
+      - No, it does not meet the guidelines
+      required: true
+    - id: 9
+      name: terms_and_conditions
+      label: Contest Terms Agreement
+      hint: Read the linked contest terms before agreeing.
+      type: select_one
+      options:
+      - I have read and agree to the contest terms and conditions
+      - I do not agree
+      required: true
+    - id: 10
+      name: privacy_policy
+      label: Privacy Policy Acceptance
+      hint: Explains how your photo and contact details are stored and shown.
+      type: select_one
+      options:
+      - I accept the privacy policy
+      - I do not accept
+      required: true

@@ -13,49 +13,49 @@ inputSchema:
     - id: 2
       name: participant_first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 3
       name: participant_last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 4
       name: email
       label: Email Address
-      hint: null
+      hint: Use an address you check regularly so we can send you chit updates.
       type: email
       options: []
       required: true
     - id: 5
       name: phone
       label: Phone Number
-      hint: null
+      hint: Include your country code if calling from outside the country.
       type: text
       options: []
       required: true
     - id: 6
       name: address
       label: Address
-      hint: Street, city, state, zip
+      hint: Street, city, state, and zip code.
       type: text
       options: []
       required: false
     - id: 7
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to verify your identity for the chit application.
       type: date
       options: []
       required: false
     - id: 8
       name: age
       label: Age
-      hint: null
+      hint: Your age at the time of this application.
       type: number
       options: []
       required: false
@@ -69,7 +69,7 @@ inputSchema:
     - id: 10
       name: chit_amount
       label: Preferred Chit Amount
-      hint: null
+      hint: Select the chit amount you wish to subscribe to.
       type: select_one
       options:
       - 10,000
@@ -82,7 +82,7 @@ inputSchema:
     - id: 11
       name: chit_duration
       label: Preferred Duration
-      hint: null
+      hint: Choose how long the chit will run before it matures.
       type: select_one
       options:
       - 12 months
@@ -93,14 +93,14 @@ inputSchema:
     - id: 12
       name: monthly_payment
       label: Monthly Payment Amount
-      hint: null
+      hint: Enter the amount you will contribute each month toward the chit.
       type: number
       options: []
       required: true
     - id: 13
       name: prize_month_preference
       label: Preferred Prize Month
-      hint: When you want the prize
+      hint: Choose when you would like to receive the chit prize.
       type: select_one
       options:
       - Month 1
@@ -121,21 +121,21 @@ inputSchema:
     - id: 15
       name: nominee_name
       label: Nominee Name
-      hint: null
+      hint: Enter the full name of the person who will receive the chit if you cannot.
       type: text
       options: []
       required: true
     - id: 16
       name: nominee_relationship
       label: Relationship to Nominee
-      hint: null
+      hint: For example, spouse, parent, child, or business partner.
       type: text
       options: []
       required: true
     - id: 17
       name: nominee_contact
       label: Nominee Contact
-      hint: Phone or email
+      hint: A phone number or email where the nominee can be reached.
       type: text
       options: []
       required: false
@@ -149,7 +149,7 @@ inputSchema:
     - id: 19
       name: payment_method
       label: Preferred Payment Method
-      hint: null
+      hint: Select how you will make your monthly payments.
       type: select_one
       options:
       - Cash
@@ -161,21 +161,21 @@ inputSchema:
     - id: 20
       name: bank_name
       label: Bank Name
-      hint: If bank transfer
+      hint: Required if you pay by bank transfer or auto-debit.
       type: text
       options: []
       required: false
     - id: 21
       name: account_number
       label: Account Number
-      hint: null
+      hint: Required if you pay by bank transfer or auto-debit.
       type: text
       options: []
       required: false
     - id: 22
       name: payment_date
       label: Preferred Payment Date
-      hint: Day of month
+      hint: Enter the day of the month (1-31) you prefer to make payments.
       type: number
       options: []
       required: false
@@ -189,21 +189,21 @@ inputSchema:
     - id: 24
       name: guarantor_name
       label: Guarantor Name
-      hint: null
+      hint: Enter the full name of the person guaranteeing your chit.
       type: text
       options: []
       required: true
     - id: 25
       name: guarantor_contact
       label: Guarantor Contact
-      hint: Phone number
+      hint: A phone number where the guarantor can be reached.
       type: text
       options: []
       required: true
     - id: 26
       name: guarantor_address
       label: Guarantor Address
-      hint: null
+      hint: Street address, city, and postal code of your guarantor.
       type: text
       options: []
       required: false
@@ -217,7 +217,7 @@ inputSchema:
     - id: 28
       name: how_did_you_hear
       label: How Did You Hear About This Chit
-      hint: null
+      hint: Select how you learned about this chit scheme.
       type: select_one
       options:
       - Friend or family
@@ -228,24 +228,24 @@ inputSchema:
       required: false
     - id: 29
       name: previous_membership
-      label: Have you participated in a chit before
-      hint: null
+      label: Have you participated in a chit before?
+      hint: Select whether you have participated in a chit before.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 30
       name: special_requests
       label: Special Requests or Comments
-      hint: null
+      hint: Share any other details, preferences, or questions you have.
       type: text
       options: []
       required: false
     - id: 31
       name: terms_agreement
       label: I agree to the terms and conditions
-      hint: null
+      hint: You must agree to the terms and conditions to join the chit.
       type: select_one
       options:
       - Yes, I agree
@@ -254,14 +254,14 @@ inputSchema:
     - id: 32
       name: participant_signature
       label: Participant Signature
-      hint: Digital signature
+      hint: Type or draw your signature to confirm the details you provided.
       type: text
       options: []
       required: true
     - id: 33
       name: signup_date
       label: Date of Signup
-      hint: null
+      hint: Today's date, when you are submitting this form.
       type: date
       options: []
       required: true

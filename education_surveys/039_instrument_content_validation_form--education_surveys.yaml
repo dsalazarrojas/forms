@@ -4,201 +4,106 @@ inputSchema:
     title: Instrument Content Validation Form
     pages:
     - id: 1
-      name: instrument_name
-      label: instrument_name
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: instrument_scale
-      label: instrument_scale
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: reviewer_email
+      label: Reviewer Email
+      hint: Your email address
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: instrument_test
-      label: instrument_test
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: instrument_name
+      label: Instrument Name
+      hint: The title of the questionnaire or instrument under review
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: instrument_rating
-      label: instrument_rating
-      hint: null
-      type: number
+      name: instrument_description
+      label: Instrument Description
+      hint: A brief statement of what the instrument claims to measure
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: rating_scale
-      label: rating_scale
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
+      name: review_date
+      label: Review Date
+      hint: Today's date
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: rating_test
-      label: rating_test
-      hint: null
+      name: item_relevance
+      label: Item Relevance
+      hint: How relevant are the items overall to the construct being measured?
       type: select_one
       options:
-      - Good
-      - Fair
-      required: false
+      - Not relevant
+      - Somewhat relevant
+      - Quite relevant
+      - Highly relevant
+      required: true
     - id: 7
-      name: rating_item
-      label: rating_item
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: item_clarity
+      label: Item Clarity
+      hint: How clear and understandable are the items for the intended respondents?
+      type: select_one
+      options:
+      - Not clear
+      - Somewhat clear
+      - Mostly clear
+      - Very clear
+      required: true
     - id: 8
-      name: rating_scale_rating
-      label: rating_scale_rating
-      hint: null
+      name: item_comprehensiveness
+      label: Item Comprehensiveness
+      hint: Does the instrument cover all important aspects of the construct?
       type: select_one
       options:
-      - Good
-      - Fair
-      required: false
+      - Poorly
+      - Partially
+      - Mostly
+      - Fully
+      required: true
     - id: 9
-      name: item_name
-      label: item_name
-      hint: null
+      name: wording_appropriateness
+      label: Wording Appropriateness
+      hint: Are the item wordings appropriate for the target audience and free of bias?
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Excellent
+      required: true
+    - id: 10
+      name: scale_appropriateness
+      label: Response Scale Appropriateness
+      hint: Is the response scale (for example, the answer options) appropriate for the items?
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Excellent
+      required: true
+    - id: 11
+      name: suggested_revisions
+      label: Suggested Revisions
+      hint: List the specific items or wording you would change, and why
       type: text
       options: []
-      required: false
-    - id: 10
-      name: item_scale
-      label: item_scale
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: item_test
-      label: item_test
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 12
-      name: item_rating
-      label: item_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: test_name
-      label: test_name
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other feedback on the instrument
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: test_scale
-      label: test_scale
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: test_rating
-      label: test_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: rating_frequency
-      label: frequency_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: frequency_item
-      label: frequency_item
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: rating_scale_frequency
-      label: scale_rating_frequency
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 19
-      name: rating_test_frequency
-      label: test_rating_frequency
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 20
-      name: scale_name
-      label: scale_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: scale_test
-      label: scale_test
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: scale_rating
-      label: scale_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: item_frequency
-      label: item_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: item_test
-      label: item_test
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: item_rating
-      label: item_rating
-      hint: null
-      type: number
       options: []
       required: false

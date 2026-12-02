@@ -1,47 +1,30 @@
-# production_automation_grant_application_form - Help Guide
+# Production Automation Grant Application Form - Help Guide
+
 ## Purpose
-This form is for companies to submit applications for grants related to production automation projects. Only authorized representatives from companies should submit this form.
+
+The Production Automation Grant Application Form collects applications from companies seeking funding to adopt robotics, process automation, or machine vision in their production operations. It is used by business owners and project leads who are applying to a grant program and by the reviewing organization that evaluates eligibility and project merit. The form gathers company identity, project scope, funding requested, and a declaration of authority.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Enter your company's name.
-2. Provide your company's address.
-3. Enter your company's phone number.
-4. Add your contact email address.
-5. Choose the type of production automation project you are applying for (Robotics, Automation, or Machine Vision).
-6. Select the type of grant you are interested in (Grant 1, Grant 2, or Grant 3).
-7. Enter the project status (Active, Inactive, or On Hold).
-8. Choose the start date for your project.
-9. Choose the end date for your project.
-10. Add any additional project notes.
-11. Provide the name of the person assigned to this project.
-12. Confirm that you are submitting this form on behalf of your company.
-13. Enter the date you submitted this form.
+Enter your company name, address, and the contact person for this application, including email and phone. Select the automation focus area, provide a project title and description, and enter the grant amount requested with your proposed start and end dates. Indicate the current project status, which supporting documents you can provide, and confirm the declaration before submitting.
 
 ## Field-by-Field Explanation
 
-* **company_name** (Text, required): Enter your company's name.
-* **company_address** (Text, optional): Provide your company's address.
-* **company_phone** (Text, optional): Enter your company's phone number.
-* **contact_email** (Email, optional): Add your contact email address.
-* **production_type** (Select One, optional): Choose the type of production automation project you are applying for:
-	+ Robotics
-	+ Automation
-	+ Machine Vision
-* **grant_type** (Select Multiple, optional): Select the type of grant you are interested in:
-	+ Grant 1
-	+ Grant 2
-	+ Grant 3
-* **grant_amount** (Number, optional): Enter the grant amount (not applicable if you select "Grant 1").
-* **project_status** (Select One, optional): Choose the project status:
-	+ Active
-	+ Inactive
-	+ On Hold
-* **start_date** (Date, optional): Enter the start date for your project.
-* **end_date** (Date, optional): Enter the end date for your project.
-* **notes** (Note, optional): Add any additional project notes.
-* **assigned_to** (Text, optional): Provide the name of the person assigned to this project.
-* **submitted_by** (Text, required): Confirm that you are submitting this form on behalf of your company.
-* **date_submitted** (Date, required): Enter the date you submitted this form.
+- **Company Name** (`company_name`, text, required): Enter the legal name of the company applying for the grant.
+- **Company Address** (`company_address`, text, required): Enter the full business address of the applicant company.
+- **Contact Person Name** (`contact_name`, text, required): Enter the name of the person responsible for this application.
+- **Contact Email** (`contact_email`, email, required): Enter the email where grant correspondence should be sent.
+- **Contact Phone** (`contact_phone`, text, optional): Enter a phone number where the contact person can be reached.
+- **Automation Focus Area** (`production_type`, select one, required): Select the type of production automation this project covers.
+- **Project Title** (`project_title`, text, required): Enter a short title for the automation project.
+- **Project Description** (`project_description`, text, required): Briefly describe the project goals, technology to be adopted, and expected outcomes.
+- **Grant Amount Requested** (`grant_amount_requested`, number, required): Enter the total funding amount you are requesting, in your local currency.
+- **Proposed Start Date** (`project_start_date`, date, optional): Select the expected start date for the project.
+- **Proposed End Date** (`project_end_date`, date, optional): Select the expected completion date for the project.
+- **Current Project Status** (`current_status`, select one, optional): Select the current stage — planning, pilot, active, or on hold.
+- **Supporting Documents Available** (`supporting_documents`, select multiple, optional): Select which documents you can provide if requested, such as business registration or budget estimates.
+- **Declaration and Authorization** (`declaration`, select one, required): Confirm that the information is accurate and you are authorized to submit this application on behalf of the company.
+
+## Before Publishing
+
+Customize the automation focus areas and status options to match the grant program you are actually offering, and add eligibility criteria, deadlines, and required attachments specific to your program — do not imply government or third-party funding you do not administer. State clearly that submission is an application, not an award, and describe the review timeline and notification process. Because applications contain business and financial information, restrict access and define how long applications are retained. Have program or legal staff review the declaration language before use.

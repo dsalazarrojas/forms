@@ -1,75 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: prescreen_form
+    title: Client Prescreen Intake Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the client's legal first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the client's legal last name.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
-      type: text
+      label: Email Address
+      hint: Email for follow-up about the prescreen.
+      type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
-      type: text
+      label: Phone Number
+      hint: Best phone to reach the client. Include area code.
+      type: phone
       options: []
       required: true
     - id: 5
       name: reason_for_screening
-      label: Reason For Screening
-      hint: null
-      type: note
+      label: Reason for Screening
+      hint: Briefly describe why the prescreen is being requested.
+      type: text
       options: []
       required: true
     - id: 6
-      name: screening_info
-      label: Screening Information
-      hint: null
-      type: note
-      options: []
+      name: screening_type
+      label: Screening Type
+      hint: Choose the type of prescreen being requested.
+      type: select_one
+      options:
+      - Initial Eligibility Check
+      - Employment Prescreen
+      - Program Intake Prescreen
+      - Other
       required: true
     - id: 7
       name: date_of_screening
-      label: Date Of Screening
-      hint: null
+      label: Preferred Screening Date
+      hint: Choose your preferred date for the screening.
       type: date
       options: []
       required: true
     - id: 8
       name: time_of_screening
-      label: Time Of Screening
-      hint: null
+      label: Preferred Screening Time
+      hint: Select your preferred time. We will confirm availability.
       type: time
       options: []
       required: true
     - id: 9
-      name: prescreening_comments
-      label: Prescreening Comments
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 10
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Share any context, accommodations needed, or questions.
       type: text
       options: []
+      required: false
+    - id: 10
+      name: consent_acknowledgment
+      label: Consent to Be Contacted
+      hint: Confirm you agree to be contacted about this prescreen.
+      type: select_one
+      options:
+      - Yes, I agree to be contacted
+      - 'No'
       required: true

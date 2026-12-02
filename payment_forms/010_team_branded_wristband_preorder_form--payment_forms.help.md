@@ -1,33 +1,30 @@
-<thinking>
-
-To be honest, this form seems to be intended for collecting information to pre-order a team-branded wristband. I don't see any duplicate or irrelevant fields. Let's proceed to create the user-facing help guide.
-
 # Team Branded Wristband Preorder Form - Help Guide
 ## Purpose
-This form is used to collect information for a team-branded wristband preorder. Please fill out the form accurately to ensure a smooth and successful order process.
+This form collects preorders for custom, team-branded wristbands. Team organizers use it to place an order ahead of an event, choosing the color, sizes, and quantity, and providing contact details so the order can be confirmed and invoiced. The responses let the seller plan production and follow up with payment and delivery arrangements.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Choose your desired branded color for the wristband.
-2. Select the size(s) you need for your order.
-3. Enter the quantity of wristbands you need.
-4. Enter your email address and contact phone number so we can get in touch with you about your order.
-5. Provide a valid date for the event or occasion for which you're ordering the wristbands.
-6. If you have any additional information or special requests for your order, please type them in the "Additional Information" field.
+To complete this form, follow these steps:
+1. Enter your name and the email where you want the order confirmation and payment details sent.
+2. Add a phone number in case the seller needs to reach you.
+3. Enter your team or organization name to be printed on the wristbands.
+4. Choose the branded color and all sizes you need, then enter the total quantity.
+5. Provide the event date and any special requests, then submit.
 
 ## Field-by-Field Explanation
-* **Branded Color** (optional): Select the color of your team-branded wristband from the dropdown menu. Please choose from red, blue, or green.
-* **Wristband Size** (optional): Select the size(s) you need for your order. You can choose from Small, Medium, and Large.
-* **Quantity** (optional): Enter the number of wristbands you wish to order.
-* **Email** (optional): Enter a valid email address so we can get in touch with you about your order.
-* **Phone** (optional): Enter your contact phone number.
-* **Date** (optional): Enter the date for the event or occasion for which you're ordering the wristbands.
-* **Additional Information** (optional): If you have any additional information or special requests for your order, please type them in this field.
+* **Full Name** (required): Your full name.
+* **Email** (required): Where the order confirmation and payment details are sent.
+* **Phone** (required): Best number to reach you about your order.
+* **Team or Organization Name** (required): The name to be printed on the wristbands.
+* **Branded Color** (required): The color of the wristbands. If you need a custom color, choose Other and describe it in special requests.
+* **Wristband Size** (required): All sizes you need, such as Small, Medium, Large, or Child.
+* **Quantity** (required): The total number of wristbands you are ordering.
+* **Event Date** (optional): The date of the event so delivery can be planned around it.
+* **Special Requests** (optional): Custom text, an order deadline, or other details.
 
 ## Tips
-* Please ensure that you select the correct color and size(s) for your order.
-* Enter accurate and valid information in the "Email" and "Phone" fields to ensure we can contact you about your order.
-* If you have any special requests or questions, please don't hesitate to contact us.
+* Double-check the team name you enter, since it will be printed on every wristband.
+* Confirm your quantity and sizes before submitting, because changes after the order is placed may affect production.
+* If you need the wristbands by a specific date, mention it in the special requests field.
 
-Note: Please keep in mind that all fields are optional, except for the "Branded Color" and "Quantity" fields, which are required if you choose to order something.
+## Before publishing
+Set your pricing, minimum order quantity, and production timeline before the form goes live, and be clear in the form or on your site that this is a preorder with confirmation to follow. Do not promise a guaranteed delivery date in the form unless you can commit to it, and do not imply the form itself processes payments securely or is PCI-compliant. Collect payments through a separate secure processor rather than asking for card details in this form. State how you will use the contact information you collect and how long you will keep it, and confirm who responds to the order confirmations.

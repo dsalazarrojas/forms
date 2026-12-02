@@ -4,82 +4,85 @@ inputSchema:
     title: Touch Rugby Tournament Registration Form
     pages:
     - id: 1
-      name: tournament_info
-      label: Tournament Information
-      hint: null
+      name: tournament_name
+      label: Tournament Name
+      hint: Enter the name of the touch rugby tournament you are registering your team for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: team_name
+      label: Team Name
+      hint: Enter your team's name exactly as it should appear on the draw.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: team_members
       label: Team Members
-      hint: null
+      hint: List the full name of each registered player on the team.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: team_details
-      label: Team Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: registration_type
-      label: Registration Type
-      hint: null
+      name: division
+      label: Division
+      hint: Select the division you are entering.
       type: select_one
       options:
-      - Team 1
-      - Team 2
-      - Team 3
-      required: false
+      - Men's Open
+      - Women's Open
+      - Mixed
+      - Development
+      required: true
     - id: 5
+      name: registration_type
+      label: Registration Type
+      hint: Choose whether you are registering or just entering the organizers waitlist.
+      type: select_one
+      options:
+      - Full team entry
+      - Waitlist entry
+      required: true
+    - id: 6
       name: registration_fee
-      label: Registration Fee
-      hint: null
+      label: Registration Fee (USD)
+      hint: Enter the total registration fee, per the tournament fee schedule, or leave blank if paid later.
       type: number
       options: []
       required: false
-    - id: 6
+    - id: 7
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Enter the name of the person the tournament organizers should contact.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email where you can receive schedule and registration updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional — a phone number we can use on match day if we need to reach you quickly.
       type: text
       options: []
       required: false
     - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the organizers should know, such as player kit requests or late-arrival plans.
+      type: text
       options: []
       required: false
     - id: 11
       name: registration_type_details
-      label: Registration Type Details
-      hint: null
+      label: Registration Details
+      hint: Note any extra detail about your entry, such as how many players confirm so far.
       type: text
       options: []
       required: false

@@ -1,33 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: minor_consent_for_procedures
+    title: Parental Consent for Minor Medical or Dental Procedures
     pages:
     - id: 1
       name: minor_consent_for_procedures_page
-      label: Minor Consent For Procedures
-      hint: null
-      type: text
+      label: Consent Overview
+      hint: This form records a parent or legal guardian's permission for a medical or dental procedure on a minor. Complete every required field before the scheduled date.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
       name: parent_name
       label: Parent's Name
-      hint: null
+      hint: Full name of the parent completing this form, as it appears on your identification.
       type: text
       options: []
       required: true
     - id: 3
       name: signature
-      label: Signature
-      hint: null
+      label: Consent Statement
+      hint: By signing below, you confirm you are the parent or legal guardian and have authority to consent to this procedure.
       type: note
       options: []
       required: false
     - id: 4
       name: consent_details
-      label: Consent Details
-      hint: null
+      label: Type of Procedure
+      hint: Select the kind of procedure you are consenting to.
       type: select_one
       options:
       - Dental
@@ -36,154 +36,157 @@ inputSchema:
       required: true
     - id: 5
       name: school_camp_youth_program
-      label: School/Camp/Youth Program
-      hint: null
+      label: Associated Program
+      hint: Select any school, camp, or youth program setting that applies to this procedure. Leave blank if none applies.
       type: select_multiple
       options:
       - School
       - Camps
       - Youth Program
-      required: true
+      required: false
     - id: 6
       name: date
-      label: Date
-      hint: null
+      label: Today's Date
+      hint: The date you are completing this form.
       type: date
       options: []
       required: true
     - id: 7
       name: procedure_description
       label: Procedure Description
-      hint: null
+      hint: Briefly describe the procedure your child will receive, using the wording your provider gave you.
       type: text
       options: []
       required: true
     - id: 8
       name: parent_signature
       label: Parent Signature
-      hint: null
+      hint: Type your full name as the parent - this acts as your electronic signature.
       type: text
       options: []
       required: true
     - id: 9
       name: guardian_signature
       label: Guardian Signature
-      hint: null
+      hint: If a legal guardian other than the parent is consenting, they type their full name here. Leave blank otherwise.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
       name: date_of_signing
       label: Date of Signing
-      hint: null
+      hint: The date the parent or guardian signs this consent.
       type: date
       options: []
       required: true
     - id: 11
       name: name_of_child
-      label: Name of Child
-      hint: null
+      label: Child's Full Name
+      hint: Full legal name of the child receiving the procedure.
       type: text
       options: []
       required: true
     - id: 12
       name: birth_date
-      label: Birth Date
-      hint: null
+      label: Child's Date of Birth
+      hint: Your child's date of birth, used to verify their identity and age.
       type: date
       options: []
       required: true
     - id: 13
       name: name_of_guardian
-      label: Name of Guardian
-      hint: null
+      label: Legal Guardian's Name
+      hint: Full name of the legal guardian, if different from the parent above. Leave blank if not applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
       name: relationship
-      label: Relationship
-      hint: null
+      label: Relationship to Child
+      hint: How the guardian named above is related to the child (for example, grandmother, legal guardian). Leave blank if not applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 15
       name: guardian_phone
       label: Guardian Phone
-      hint: null
+      hint: Daytime phone number for the guardian named above, if applicable.
       type: text
       options: []
       required: false
     - id: 16
       name: guardian_email
       label: Guardian Email
-      hint: null
+      hint: Email address for the guardian named above, if applicable.
       type: email
       options: []
       required: false
     - id: 17
       name: emergency_contact_person
-      label: Emergency Contact Person
-      hint: null
+      label: Emergency Contact Name
+      hint: Person we should call if we cannot reach the parent or guardian during the procedure.
       type: text
       options: []
       required: true
     - id: 18
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: null
+      hint: How this emergency contact is related to your child.
       type: select_one
       options:
       - Mother
       - Father
       - Guardian
+      - Other family member
+      - Family friend
+      - Other
       required: true
     - id: 19
       name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      label: Alternate Emergency Contact Name
+      hint: Optional second person to call if the first emergency contact cannot be reached.
       type: text
       options: []
       required: false
     - id: 20
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Phone number for the primary emergency contact - required so staff can reach someone quickly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 21
       name: emergency_contact_email
       label: Emergency Contact Email
-      hint: null
+      hint: Optional email address for the primary emergency contact.
       type: email
       options: []
       required: false
     - id: 22
       name: school_camp_youth_program_address
-      label: School/Camp/Youth Program Address
-      hint: null
+      label: Program Address
+      hint: Address of the school, camp, or youth program, if the procedure happens there. Leave blank otherwise.
       type: text
       options: []
       required: false
     - id: 23
       name: procedure_description_part_2
-      label: Procedure Description Part 2
-      hint: null
+      label: Additional Instructions or Precautions
+      hint: Anything the provider should know - allergies, current medications, or special care instructions. Leave blank if none.
       type: text
       options: []
-      required: true
+      required: false
     - id: 24
       name: school_name
       label: School Name
-      hint: null
+      hint: Name of the school associated with this procedure, if you selected School above.
       type: text
       options: []
       required: false
     - id: 25
       name: date_of_procedure
       label: Date of Procedure
-      hint: null
+      hint: The date the procedure is scheduled to take place.
       type: date
       options: []
       required: true

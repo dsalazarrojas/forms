@@ -1,44 +1,38 @@
-# drivers_license_class_registration - Help Guide
+# Driver's License Class Registration - Help Guide
+
 ## Purpose
-This form is designed to collect information from students who want to register for a driver's license class. The form gathers general details, schedule preferences, payment information, and other relevant details to facilitate the registration process.
+Students use this form to register for a driver's education course at the driving school. It records who is enrolling, which course package fits their goal, when they can start, and how they plan to pay - everything the school needs to confirm a seat and match the student with an instructor. The school follows up by email with a schedule and a secure payment link; no payment happens through this form itself.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the **General Information** page with your basic details.
-2. On the **Schedule Preferences** page, select your preferred schedule options.
-3. Proceed to the **Payment Details** page to enter your payment information.
-4. Continue to the **Student Details** page to provide your student-specific information.
-5. Move on to the **Emergency Contact** page to enter your emergency contact details.
-6. Next, provide your **Driver License Details** on the respective page.
-7. Upload your required documents on the **Upload Documents** page.
-8. Enter your **Payment Status** and **Payment Method** on the subsequent page.
-9. Confirm your payment on the **Confirm Payment** page.
-10. Review and confirm your details on the **Confirm Details** page.
-11. Finally, select your **Course Selection** and upload your **Driver License** on the last two pages.
+1. Enter the student's full legal name, date of birth, email, and mobile number.
+2. Choose your course package and whether you already hold a learner's permit.
+3. Pick your preferred class schedule and the week you would like to start (plus a backup week).
+4. Add an emergency contact and list any documents you will bring to the first class.
+5. Choose a payment option - you will receive a secure payment link later - then submit.
 
 ## Field-by-Field Explanation
 
-* **General Information** (`id: 1`): Enter your general details, such as name, contact number, and email address.
-* **Schedule Preferences** (`id: 2`): Choose your preferred schedule options, such as class schedule and frequency.
-* **Payment Details** (`id: 3`): Enter your payment information, including payment method and amount.
-* **Student Details** (`id: 4`): Provide your student-specific information, such as student name and grade level.
-* **Emergency Contact** (`id: 5`): Enter your emergency contact details, including name and contact information.
-* **Driver License Details** (`id: 6`): Enter your driver's license details, including license number and expiration date.
-* **Upload Documents** (`id: 7`): Upload any required documents, such as ID and insurance card.
-* **Payment Status** (`id: 8`): Enter your payment status, confirming whether you've made a payment.
-* **Payment Method** (`id: 9`): Select your payment method, such as credit card or bank transfer.
-* **Confirm Payment** (`id: 10`): Confirm your payment details.
-* **Confirm Details** (`id: 11`): Review and confirm your details, including student information and schedule preferences.
-* **Course Selection** (`id: 12`): Select your preferred course schedule.
-* **Driver License** (`id: 13`): Upload your driver's license.
-* **Student Information** (`id: 14`): Provide any additional student information, such as grade level and school name.
-* **Schedule Date** (`id: 15`): Select the schedule date you prefer.
-* **Start Date** (`id: 16`): Select the start date you prefer.
+* **Student Full Name** (`text`, required): Legal name for enrollment records and the completion certificate.
+* **Preferred Class Schedule** (`select_one`, required): Evenings, afternoons, weekends, or flexible.
+* **How Would You Like to Pay?** (`select_one`, required): Payment preference only - a secure payment link comes later.
+* **Student Email Address** (`email`, required): For confirmation, scheduling, and the payment link.
+* **Emergency Contact** (`text`, required): Name, relationship, and phone number.
+* **Learner's Permit Number (If Issued)** (`text`, optional): Blank if not yet issued.
+* **Documents You Will Bring** (`text`, optional): Permit, photo ID, guardian consent form, and so on.
+* **Student Phone Number** (`text`, required): A reachable mobile number for lesson days.
+* **Coupon or Referral Code** (`text`, optional): Applied to your invoice before payment.
+* **Billing Name and Address (If Different)** (`text`, optional): For parents or employers paying on the student's behalf.
+* **Notes or Questions for Your Instructor** (`text`, optional): Experience level, nerves, accessibility needs.
+* **Course Package** (`select_one`, required): Teen full course, adult beginner, refresher, behind-the-wheel only, or theory only.
+* **Do You Already Hold a Learner's Permit?** (`select_one`, optional): Yes, No, or Applying now.
+* **Student Date of Birth** (`date`, required): Confirms age eligibility for the package.
+* **Preferred Start Week** (`date`, required): The Monday of your ideal first week.
+* **Backup Start Week** (`date`, optional): Second choice if your first pick is full.
 
-## Tips
+## Before Publishing
 
-* Please ensure that the information you provide is accurate and complete.
-* Use the upload document feature to attach any required documents.
-* Confirm your payment details carefully before proceeding.
-* Review your details carefully before submitting the form.
+- Never collect card or bank numbers through this form. Keep it as an intake step and process all payments through a secure checkout, as the payment question's hint already tells students.
+- Confirm your course packages match what your state's DMV or licensing authority actually approves, and avoid wording that implies state certification unless your school holds it.
+- Students under 18 need a parent or guardian's consent for enrollment and behind-the-wheel lessons - link your consent form here and mention it in the confirmation email.
+- State what happens next (confirmation timeline, cancellation policy, refund rules) on the hosting page so expectations are clear before someone submits.

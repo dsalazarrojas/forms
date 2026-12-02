@@ -1,34 +1,37 @@
-# The purpose of the **damaged_goods_refund_form** is to assist customers in requesting a refund for damaged goods they have received. This form is meant to collect relevant information to process the refund request efficiently.
-
-To complete this form, follow these steps:
+# Damaged Goods Refund Request Form - Help Guide
+## Purpose
+Customers who received a damaged or defective item use this form to request a refund or a replacement. The support team uses the information to locate the original order, verify the damage, and decide on the appropriate resolution. It collects your contact details, the product and order identifiers, a description of the damage, the resolution you prefer, and optional photo evidence to speed up the claim.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1.  Fill in your **Customer Name**, which is a required field that will be used to identify you.
-2.  Enter your **Email**, which is also a required field that will help us contact you regarding your refund request.
-3.  Provide your **Address**, which is not required but recommended in case you need to receive any replacements or communications regarding your refund.
-4.  Specify the name of the **Product Name** you are requesting a refund for.
-5.  Enter the **Order ID** for the purchase you are seeking a refund for.
-6.  Describe the **Damage Description** of the product you received.
-7.  Clearly state your **Refund Request**.
-8.  If applicable, attach any **Attachment** that supports your refund request (e.g., photos or videos of the damaged product).
-9.  Finally, provide your **Signature** as a form of acknowledgment.
+1. Fill in the required fields with accurate and complete information.
+2. Review each field for any specific guidelines or constraints.
+3. Attach photo evidence if you have it, then submit. Our team will confirm receipt by email.
 
 ## Field-by-Field Explanation
 
-*   **Customer Name**: This field is used to identify the customer requesting the refund.
-*   **Email**: This field is used to contact you regarding your refund request.
-*   **Address**: This field is optional but recommended for receiving any replacements or communications.
-*   **Product Name**: This field is used to identify the product you are requesting a refund for.
-*   **Order ID**: This field is used to track the original purchase order.
-*   **Damage Description**: This field is used to describe the damage to the product.
-*   **Refund Request**: This field is used to clearly state your refund request.
-*   **Attachment**: This field is used to attach supporting evidence for your refund request (e.g., photos or videos).
-*   **Signature**: This field is used as a form of acknowledgment of your request.
+* **Customer Name** (1, text, required):
+	+ Enter your full name as it appears on the order.
+* **Email** (2, email, required):
+	+ The address on your order, where we send updates about your request.
+* **Address** (3, text, optional):
+	+ Optional. Only needed if you prefer a replacement shipped to a different address.
+* **Product Name** (4, text, required):
+	+ Enter the exact name or model of the item that arrived damaged.
+* **Order ID** (5, text, required):
+	+ Enter the order number from your confirmation email so we can locate your purchase.
+* **Damage Description** (6, text, required):
+	+ Describe what arrived damaged or defective, including how the item looks or behaves.
+* **Resolution Requested** (7, text, required):
+	+ Tell us whether you want a refund or a replacement, and anything else we should know.
+* **Photo Evidence** (8, text, optional):
+	+ Optional. Paste a link to photos of the damaged item so we can verify the claim faster.
+* **Signature** (9, text, optional):
+	+ Type your full name to confirm the details above are accurate.
 
-## Tips
-
-*   Please ensure that all fields are filled in accurately and completely to ensure efficient processing of your refund request.
-*   If you have any supporting evidence, please attach it to the **Attachment** field.
-*   Be clear and concise in your **Refund Request** field to help us understand your needs better.
-*   If you have any further questions or concerns, please contact us directly.
+## Before publishing
+- Submitting this form is a refund request, not a guarantee. Do not claim that every submission results in a refund, and let customers know your decision will follow your posted refund policy.
+- Publish your refund policy and its timeframe clearly (for example, how long after delivery customers may report damage, and how many days a refund or replacement takes to process), and follow your jurisdiction's consumer-protection and return rules.
+- Advise customers in your policy to keep the damaged item and packaging until their claim is resolved, since some resolution paths require a return shipment.
+- Handle photo evidence securely: store uploaded images privately, share them only with staff handling the claim, and delete them once the claim closes. Use the email only for this claim, not for marketing.

@@ -1,28 +1,22 @@
-# shift close - Help Guide
+# Shift Close Report Form - Help Guide
 ## Purpose
-The Shift Close form is used to record and review shift-related data for employees. This includes recording sales, inventory, and other key metrics related to employee shifts.
+This form is used by store staff at the end of a shift to hand off a summary to the next team and to management. It is completed by the employee closing the register or the shift lead. The form captures where and when the shift occurred, who closed it, sales and refund totals, inventory observations, and any incidents or follow-up needed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the store name in the "Store Name" field.
-2. Enter the total sales amount in the "Total Sales" field.
-3. Enter the current inventory level in the "Inventory In" field.
-4. Enter the current inventory level after the shift in the "Inventory Out" field.
-5. Enter any total refunds made during the shift in the "Total Refunds" field.
-6. Enter your name as the employee who closed the shift in the "Employee Name" field.
-7. Enter your employee ID in the "Employee ID" field.
-8. Select the start and end dates of the shift in the "Shift Start" and "Shift End" fields, respectively.
-9. Enter any additional notes about the shift in the "Notes" field.
+1. Enter the store name, your name and ID, and the date and times of the shift.
+2. Record the total sales and any refunds, then add inventory notes and general shift notes before submitting.
 
 ## Field-by-Field Explanation
-* **Store Name** (`store_name`, text, optional): Enter the name of the store where the shift was worked.
-* **Total Sales** (`total_sales`, number, optional): Enter the total sales amount made during the shift.
-* **Inventory In** (`inventory_in`, number, optional): Enter the current inventory level at the start of the shift.
-* **Inventory Out** (`inventory_out`, number, optional): Enter the current inventory level after the shift.
-* **Total Refunds** (`total_refunds`, number, optional): Enter any total refunds made during the shift.
-* **Employee Name** (`employee_name`, text, optional): Enter your name as the employee who closed the shift.
-* **Employee ID** (`employee_id`, text, optional): Enter your employee ID number.
-* **Shift Start** (`shift_start`, date, optional): Select the start date and time of the shift.
-* **Shift End** (`shift_end`, date, optional): Select the end date and time of the shift.
-* **Notes** (`notes`, note, optional): Enter any additional notes about the shift.
+* **Store or Location Name** (`store_name`, text, required): The branch or store where the shift took place.
+* **Closing Employee Name** (`employee_name`, text, required): The person submitting this close report.
+* **Employee ID** (`employee_id`, text, optional): Your staff identification number for payroll and audit matching.
+* **Shift Date** (`shift_date`, date, required): The calendar date of the shift.
+* **Shift Start Time** (`shift_start_time`, time, optional): When your shift began.
+* **Shift End Time** (`shift_end_time`, time, optional): When your shift ended.
+* **Total Sales** (`total_sales`, number, required): The total sales recorded during this shift. Use the register or POS total.
+* **Total Refunds Issued** (`total_refunds`, number, optional): The sum of refunds processed. Enter 0 if none.
+* **Inventory Notes** (`inventory_notes`, text, optional): Stock issues, deliveries, shortages, or reorders the next shift should know about.
+* **Shift Notes** (`shift_notes`, text, optional): Incidents, customer issues, equipment problems, or other handover items.
+
+## Before publishing
+Align the money fields with your actual POS workflow — confirm whether totals include tax, discounts, and cash vs. card breakdowns, and whether staff should attach a register tape or screenshot. Restrict access to shift close submissions to managers and limit who can edit totals after submission; keep an immutable log if figures are tied to reconciliation. Add guidance on what counts as an inventory discrepancy versus a normal variance, and tell staff where to report urgent loss or safety events outside this form.

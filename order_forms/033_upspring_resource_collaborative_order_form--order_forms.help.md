@@ -1,97 +1,34 @@
-# upspring_resource_collaborative_order_form - Help Guide
+# UpSpring Resource Collaborative Order Form - Help Guide
 ## Purpose
-The "upspring_resource_collaborative_order_form" is a form designed to collect demographic information and emergency contact details from household members for resource ordering purposes.
+
+This form is used by households to request resources through the UpSpring Resource Collaborative, a program that distributes goods and services to families and individuals in need. It collects the primary contact's details, household composition, and income information so staff can confirm the household is eligible and prepare the right resources. It also records an emergency contact in case staff need to reach someone about the order.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your household information.
-2. Enter your first and last name.
-3. Provide your email address and phone number.
-4. Answer questions about your household income and type.
-5. For optional fields, provide details about your household members (if applicable).
-6. Add emergency contact information.
+1. Enter a household identifier if you use one, such as a family name and town.
+2. Provide the first and last name, email, and phone number of the primary contact person.
+3. Answer the eligibility questions: annual household income, household type, number of children, and the primary contact's date of birth.
+4. Enter the emergency contact's name, phone number, email (if they have one), and relationship to the household.
+5. Review your answers and submit. Only the fields marked as required are mandatory.
 
 ## Field-by-Field Explanation
-- **Household** (`household`, `text`, optional):
-  * This field allows you to enter any relevant details about your household. You can provide a brief description or a specific household name.
 
-- **First Name** (`first_name`, `text`, required):
-  * Enter the first name of the household member or primary contact person.
+* **Household Identifier**: Enter a name or label for this household, such as "Sanchez - Smithville", so we can keep records organized.
+* **First Name**: Enter the first name of the primary contact person for this household.
+* **Last Name**: Enter the last name of the primary contact person for this household.
+* **Email Address**: Provide a valid email so we can send order updates and confirmations.
+* **Phone Number**: Provide the best phone number to reach the primary contact, including the area code.
+* **Annual Household Income**: Enter the total annual income for your household, which helps us determine resource eligibility.
+* **Household Type**: Choose the category that best describes your household.
+* **Household Type Description**: If you selected "Other" above, briefly describe your household type.
+* **Number of Children**: Enter the number of children under 18 living in the household, if any.
+* **Primary Contact Date of Birth**: Enter the date of birth of the primary contact person, if required for eligibility.
+* **Emergency Contact First Name**: Enter the first name of the person we should reach in an emergency.
+* **Emergency Contact Last Name**: Enter the last name of the emergency contact person.
+* **Emergency Contact Phone**: Enter the phone number of the emergency contact, including the area code.
+* **Emergency Contact Email**: Provide an email for the emergency contact, if they have one.
+* **Emergency Contact Relationship**: Describe how the emergency contact is related to the primary contact, such as parent or sibling.
 
-- **Last Name** (`last_name`, `text`, required):
-  * Enter the last name of the household member or primary contact person.
+## Before Publishing
 
-- **Email** (`email`, `email`, optional):
-  * Enter the email address of the household member or primary contact person.
-
-- **Phone** (`phone`, `text`, optional):
-  * Enter the phone number of the household member or primary contact person.
-
-- **Household Income** (`household_income`, `text`, optional):
-  * Enter your household's current income.
-
-- **Household Type** (`household_type`, `select_one`, optional):
-  * Choose a category that best describes your household type:
-    - Family
-    - Single Adult
-    - Two-Adult
-    - Other
-  * If "Other" is selected, please enter a brief description of your household type in the **Household Type Other** field.
-
-- **Household Type Other** (`household_type_other`, `text`, optional):
-  * Enter the description of your household type (if "Other" was selected).
-
-- **Number of Children** (`number_of_children`, `number`, optional):
-  * Enter the number of children in the household (if applicable).
-
-- **Birth Date** (`birth_date`, `date`, optional):
-  * Enter the date of birth of the primary contact person or a household member (if applicable).
-
-- **Date of Birth** (`date_of_birth`, `date`, optional):
-  * Enter the date of birth of the primary contact person or a household member (if applicable).
-
-- **Household Member 1 First Name** (`household_member_1_first_name`, `text`, optional):
-  * Enter the first name of a household member.
-
-- **Household Member 1 Last Name** (`household_member_1_last_name`, `text`, optional):
-  * Enter the last name of a household member.
-
-- **Household Member 1 Email** (`household_member_1_email`, `email`, optional):
-  * Enter the email address of a household member.
-
-- **Household Member 1 Phone** (`household_member_1_phone`, `text`, optional):
-  * Enter the phone number of a household member.
-
-- **Household Member 2 First Name** (`household_member_2_first_name`, `text`, optional):
-  * Enter the first name of another household member (if applicable).
-
-- **Household Member 2 Last Name** (`household_member_2_last_name`, `text`, optional):
-  * Enter the last name of another household member (if applicable).
-
-- **Household Member 2 Email** (`household_member_2_email`, `email`, optional):
-  * Enter the email address of another household member (if applicable).
-
-- **Household Member 2 Phone** (`household_member_2_phone`, `text`, optional):
-  * Enter the phone number of another household member (if applicable).
-
-- **Emergency Reporting Date** (`emergency_reporting_date`, `date`, optional):
-  * Enter a date for emergency reporting purposes (if applicable).
-
-- **Emergency Contact First Name** (`emergency_contact_first_name`, `text`, optional):
-  * Enter the first name of an emergency contact person.
-
-- **Emergency Contact Last Name** (`emergency_contact_last_name`, `text`, optional):
-  * Enter the last name of an emergency contact person.
-
-- **Emergency Contact Email** (`emergency_contact_email`, `email`, optional):
-  * Enter the email address of an emergency contact person.
-
-- **Emergency Contact Phone** (`emergency_contact_phone`, `text`, optional):
-  * Enter the phone number of an emergency contact person.
-
-- **Emergency Contact Relationship** (`emergency_contact_relationship`, `text`, optional):
-  * Briefly describe the relationship between you and the emergency contact person.
-
-- **Household Income** (`household_income`, `text`, optional):
-  * Enter your household's current income.
+This form collects income, household composition, birth dates, and contact information, so publish a privacy notice explaining how this data is stored, who can access it, and how long it is kept. Confirm which fields are actually required for your eligibility review - for example, whether you need date of birth and income for every order or only certain programs. Keep the required set as small as possible to avoid discouraging households from applying. Assign a staff member to review submissions and respond within a set time frame, and make sure the emergency contact details are never used for marketing purposes.

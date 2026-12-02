@@ -12,47 +12,47 @@
 inputSchema:
   type: object
   properties:
-    title: life_skills_attendance_confirmation
+    title: Life Skills Workshop Attendance Confirmation
     pages:
     - id: 1
       name: session_details
-      label: Session Details
-      hint: null
+      label: Workshop Title
+      hint: Name of the life skills workshop as listed on the schedule
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: participant_info
-      label: Participant Information
-      hint: null
+      label: Participant Role
+      hint: For example student, volunteer, staff, or community member
       type: text
       options: []
       required: false
     - id: 3
       name: date_of_session
-      label: Date of Session
-      hint: null
+      label: Session Date
+      hint: Select the date the session was held
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: time_of_session
-      label: Time of Session
-      hint: null
+      label: Session Time
+      hint: Start time shown on the sign-in sheet
       type: time
       options: []
       required: false
     - id: 5
       name: location_of_session
-      label: Location of Session
-      hint: null
+      label: Session Location
+      hint: Room, building, or site where the session took place
       type: text
       options: []
       required: false
     - id: 6
       name: session_topics
-      label: Session Topics
-      hint: null
+      label: Session Topic
+      hint: Choose the primary life skill covered in this session
       type: select_one
       options:
       - Communication
@@ -62,41 +62,41 @@ inputSchema:
       - Conflict Resolution
       - Emotional Intelligence
       - Self-Awareness
-      required: false
+      required: true
     - id: 7
       name: participant_name
-      label: Participant Name
-      hint: null
+      label: Participant Full Name
+      hint: Enter your name as it should appear on the attendance record
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: participant_phone
-      label: Participant Phone
-      hint: null
+      label: Phone Number
+      hint: Best number to reach you if attendance needs verification
       type: text
       options: []
       required: false
     - id: 9
       name: participant_email
-      label: Participant Email
-      hint: null
+      label: Email Address
+      hint: We will send a copy of your confirmation to this address
       type: email
       options: []
       required: false
     - id: 10
       name: confirm_attendance
-      label: Confirm Attendance
-      hint: null
+      label: Did You Attend This Session?
+      hint: Select Yes if you were present for the full session
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 11
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Optional feedback or note for the facilitator
       type: text
       options: []
       required: false

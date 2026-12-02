@@ -1,25 +1,35 @@
-# email_sign_up_form - Help Guide
+# Email Newsletter Sign-Up Form - Help Guide
 
 ## Purpose
-This form is used for user sign-up or onboarding, allowing users to provide necessary information to complete their registration process.
+This form lets website visitors join your email newsletter list. Subscribers provide their name and email address, tell you which topics interest them, and give explicit consent to receive email communications. Marketing managers and community managers use the collected details to grow an engaged, permission-based mailing list for product updates, guides, and events.
 
 ## How To Complete This Form
 To complete this form, simply follow these steps:
 
-1. Enter your email address in the "email" field.
-2. Enter your name in the "user_name" field.
-3. Optionally, provide your phone number in the "phone" field.
-4. If applicable, select your preference from the "user_name" field with a dropdown list.
+1. Enter your full name in the "Full Name" field.
+2. Enter a valid email address in the "Email Address" field.
+3. Optionally, provide your phone number if you would also like text updates.
+4. Select any newsletter topics that interest you.
+5. Tell us how you heard about us, if you like.
+6. Confirm your consent to receive email communications by selecting "Yes" in the final question.
 
 ## Field-by-Field Explanation
 
-* **email** (`email`, `email`, required): Enter your email address that will be used for communication and login purposes. Please use a valid email address that you have access to.
-* **user_name** (user_name, `text`, optional): Enter your name as it would be displayed on our system. This field is not required but recommended for identification purposes.
-* **phone** (phone_number, `text`, optional): Enter your phone number if you prefer to be contacted through phone calls or SMS. This field is not required.
-* **user_name (Yes/No)** (user_name, `select_one`, optional): If you want to be contacted through phone or email, select "Yes" to be on our contact list. If not, select "No". This field is optional.
-* **user_name (Yes/No)** (user_name, `select_multiple`, optional): This field seems to be a duplicate of the previous one, but it's possible that it's intended for a different purpose. If you select "Yes" here, you will be contacted through both phone and email. Select "No" if you don't want to be contacted. This field is optional.
+* **Full Name** (full_name, `text`, required): Enter your first and last name as you would like them to appear on our mailing list.
+* **Email Address** (email_address, `email`, required): Use an email address you check regularly. Your confirmation email and all future newsletters are sent here, so double-check the spelling.
+* **Phone Number** (phone_number, `text`, optional): Provide this only if you would like to receive text updates in addition to email.
+* **What Interests You?** (newsletter_topics, `select_multiple`, optional): Pick every topic you want to receive. Leave blank if you are happy with general updates.
+* **How Did You Hear About Us?** (how_you_heard, `select_one`, optional): Helps us see which marketing channels bring in new subscribers.
+* **I Consent to Receive Email Communications** (email_consent, `select_one`, required): This is your official permission to add you to the list. Choose "Yes" to join, or "No" if you do not want any email from us.
 
 ## Tips
-* Make sure to enter a valid email address that you have access to.
-* If you have any issues with the form, contact our support team for assistance.
-* This form is for sign-up purposes only; do not use it for other purposes.
+* Make sure your email address is spelled correctly and that you have access to the inbox.
+* Check your spam or promotions folder if your confirmation email does not arrive.
+* You can unsubscribe at any time using the link at the bottom of any email we send.
+* This form is for newsletter sign-ups only; do not use it to collect sensitive personal information.
+
+## Before publishing
+* Review your privacy policy to confirm it explains how subscriber email addresses are stored and used, and link to it from this form.
+* Email consent is a legal requirement in many jurisdictions (such as GDPR and CAN-SPAM). Keep a record of each submission showing the "I Consent" answer, and make sure your list provider supports an easy unsubscribe flow.
+* If you intend to send automated or promotional messages, confirm with your email service provider that your sending practices match their acceptable-use rules.
+* Test the confirmation email before going live to make sure it arrives reliably and renders well on mobile.

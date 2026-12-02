@@ -1,127 +1,113 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: risk_assessment_approval_application_form
+    title: Risk Assessment Approval Application
     pages:
     - id: 1
-      name: risk_assessment_form
-      label: risk_assessment_form
-      hint: null
-      type: select_multiple
-      options:
-      - Mitigation Plans
-      - Risk Description
-      - Severity
-      - Risk Owner
-      - Risk Type
-      - Risk Level
-      required: false
+      name: applicant_name
+      label: Applicant Name
+      hint: Your full name.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: risk_level
-      label: risk_level
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
+      name: applicant_email
+      label: Applicant Email
+      hint: Where the review decision will be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: risk_owner
-      label: risk_owner
-      hint: null
-      type: select_one
-      options:
-      - Owner 1
-      - Owner 2
-      - Owner 3
-      required: false
+      name: department
+      label: Department or Business Unit
+      hint: Team submitting the assessment.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: risk_type
-      label: risk_type
-      hint: null
+      name: risk_title
+      label: Risk Title
+      hint: A short descriptive title for the risk.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: risk_description
-      label: risk_description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_category
+      label: Risk Category
+      hint: Select the category that best fits this risk.
+      type: select_one
+      options:
+      - Operational
+      - Financial
+      - Compliance and legal
+      - Reputational
+      - Technical and security
+      - Health and safety
+      - Other
+      required: true
     - id: 6
-      name: mitigation_plans
-      label: mitigation_plans
-      hint: null
+      name: risk_description
+      label: Risk Description
+      hint: What could happen, where, and what could cause it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: risk_assessment_status
-      label: risk_assessment_status
-      hint: null
+      name: likelihood
+      label: Likelihood
+      hint: How likely the risk is to occur before mitigation.
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
+      - Rare
+      - Unlikely
+      - Possible
+      - Likely
+      - Almost certain
+      required: true
     - id: 8
-      name: internal_approval
-      label: internal_approval
-      hint: null
+      name: impact
+      label: Potential Impact
+      hint: Severity if the risk were to occur.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Minimal
+      - Minor
+      - Moderate
+      - Major
+      - Severe
+      required: true
     - id: 9
-      name: assigned_date
-      label: assigned_date
-      hint: null
-      type: date
+      name: existing_controls
+      label: Existing Controls
+      hint: What is already in place to reduce this risk.
+      type: text
       options: []
       required: false
     - id: 10
-      name: assigned_time
-      label: assigned_time
-      hint: null
-      type: time
+      name: proposed_mitigation
+      label: Proposed Mitigation Plan
+      hint: Steps you propose to further reduce the risk, with responsible owners.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: email
+      name: risk_owner
+      label: Risk Owner
+      hint: Person responsible for monitoring this risk.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: assigned_team
-      label: assigned_team
-      hint: null
-      type: select_one
-      options:
-      - Team A
-      - Team B
-      - Team C
+      name: target_date
+      label: Target Completion Date
+      hint: When the mitigation plan should be completed.
+      type: date
+      options: []
       required: false
     - id: 13
-      name: assigned_note
-      label: assigned_note
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Supporting information or attachments to reference.
+      type: text
       options: []
       required: false

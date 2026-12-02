@@ -1,41 +1,26 @@
-# taylor_attili_photography - Help Guide
+# Wedding Photography Booking Contract - Help Guide
 ## Purpose
-The Taylor Attili Photography form is a comprehensive contract form designed to capture the details of a wedding photography service. This form is intended to outline the terms and conditions of the service, including the photographer's and client's information, services offered, and payment terms.
+This form books wedding photography services with Taylor Attili Photography. It is used by couples who have chosen a package and want to reserve their date, confirm venue details, and record payment preferences and any special requests. The form collects client contact information, wedding date and locations, package and add-on choices, and a signed agreement to the booking terms so both sides have a clear record.
 
 ## How To Complete This Form
-1. Fill out the "Photographer's Name" field with your full name.
-2. Enter the "Client Name" field with your client's name.
-3. Select the "Wedding Date" field with the date of the wedding.
-4. Choose the "Package Selected" field with the chosen package (Basic, Deluxe, or Platinum).
-5. Select the services you wish to offer from the "Services Selected" field (Portrait, Engagement, or Wedding).
-6. Enter your "Contact Number" field with a valid phone number.
-7. Enter your "Email" field with a valid email address.
-8. Sign the "Signature" field with your handwritten signature.
-9. Review and sign the "Review and Sign" field with your acceptance or decline of the contract.
+Enter the primary client name and, if applicable, your partner's name, then add your email and phone. Select the wedding date and ceremony time and enter the ceremony and reception venues. Choose your package and check any additional services you want, select a preferred payment method, and note any must-have shots or timeline details. Read the booking terms summary, choose your agreement, and type your full name and the signing date to submit.
 
 ## Field-by-Field Explanation
-* **Photographer's Name** (text, required): Enter your full name as the photographer.
-* **Client Name** (text, optional): Enter your client's name.
-* **Wedding Date** (date, optional): Enter the date of the wedding.
-* **Ceremony Time** (time, optional): Enter the time of the ceremony.
-* **Ceremony Location** (text, optional): Enter the location of the ceremony.
-* **Reception Location** (text, optional): Enter the location of the reception.
-* **Package Selected** (select_one, optional): Select the chosen package (Basic, Deluxe, or Platinum).
-* **Services Selected** (select_multiple, optional): Select the services you wish to offer (Portrait, Engagement, or Wedding).
-* **Contact Number** (text, optional): Enter a valid phone number.
-* **Email** (email, optional): Enter a valid email address.
-* **Signature** (note, optional): Sign with your handwritten signature.
-* **Review** (text, optional): Enter a review or comments.
-* **Review Date** (date, optional): Enter the date of the review.
-* **Reviewer's Signature** (text, optional): Sign with your handwritten signature.
-* **Payment Terms** (text, optional): Enter payment terms or conditions.
-* **Payment Terms Date** (date, optional): Enter the date of payment terms.
-* **Payment Terms Amount** (number, optional): Enter the payment amount.
-* **Payment Terms Method** (select_one, optional): Select the payment method (Check, Credit Card, or Bank Transfer).
-* **Payment Terms Terms** (text, optional): Enter any additional payment terms.
-* **Client's Signature** (text, optional): Sign with your handwritten signature.
-* **Photographer's Signature** (text, optional): Sign with your handwritten signature.
-* **Date** (date, optional): Enter the current date.
-* **Time** (time, optional): Enter the current time.
-* **Contract Review** (select_one, optional): Select "Accept" or "Decline" to review and sign the contract.
-* **Contract Review Date** (date, optional): Enter the date of the contract review.
+* **Client Full Name** (`client_name`, `text`, required): The primary client entering into the agreement.
+* **Partner Full Name** (`partner_name`, `text`, optional): The second client covered by the booking, if any.
+* **Email Address** (`email`, `email`, required): Where we will send the countersigned contract, invoice, and schedule updates.
+* **Phone Number** (`contact_number`, `text`, required): For timeline coordination and day-of contact.
+* **Wedding Date** (`wedding_date`, `date`, required): The date you are reserving.
+* **Ceremony Start Time** (`ceremony_time`, `time`, required): The scheduled start time so coverage can be planned.
+* **Ceremony Location** (`ceremony_location`, `text`, required): Venue name and city for the ceremony.
+* **Reception Location** (`reception_location`, `text`, optional): Venue for the reception if different from the ceremony.
+* **Package Selected** (`package_selected`, `select_one`, required): Choose Basic, Deluxe, or Platinum as described in your proposal.
+* **Additional Services** (`services_selected`, `select_multiple`, optional): Add-ons such as Engagement Session, Bridal Portrait Session, Second Photographer, or Album and Prints.
+* **Preferred Payment Method** (`payment_method`, `select_one`, optional): How you prefer to pay the deposit and balance.
+* **Special Requests and Notes** (`special_requests`, `text`, optional): Must-have shots, family combinations, restrictions, or other notes.
+* **Contract Agreement** (`contract_agreement`, `select_one`, required): Affirms you have read and agree to the terms summarized above, or asks us to contact you first.
+* **Client Signature** (`client_signature`, `text`, required): Type your full legal name as your electronic agreement to the booking.
+* **Signature Date** (`signature_date`, `date`, required): The date you signed.
+
+## Before Publishing
+This form collects a booking request and an acknowledgment of terms; it is not a substitute for a fully executed contract reviewed by a lawyer where one is needed. Before publishing, attach or link the complete booking terms covering fees, deposit and refund policy, cancellation and rescheduling, delivery timeline, image use rights, and liability limits, and keep them consistent with the package options shown here. Confirm pricing and date holds with the studio before treating a submission as a confirmed reservation, do not collect payment-card numbers directly in this form, and store signed bookings securely with clear retention rules. A typed name is an electronic acknowledgment within your system; if your jurisdiction requires a qualified electronic signature for enforceability, use a dedicated signing tool and note that requirement.

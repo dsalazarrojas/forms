@@ -1,89 +1,40 @@
 # Transport Service Release Industry Feedback Form - Help Guide
+
 ## Purpose
-This form is designed to collect feedback from partners about their experience with our transport service. We will use this feedback to improve and refine our service to better meet your needs.
+The Transport Service Release Industry Feedback Form collects partner feedback on the launch of our new transport service. Carriers, brokers, and other industry partners use it to rate the release, describe what went well or poorly, and suggest improvements. The team uses these responses to adjust the service and plan the next release.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
-
-1. Select your partner from the options in the "partner" field.
-2. Choose your partner type from the "partner type" field.
-3. Provide any comments or feedback in the "feedback" field.
-4. Enter the date of release of your transport service.
-5. Select a rating for the service you received.
-6. Enter any comments or suggestions you may have.
-7. Enter the date and time of review.
-8. Enter the date and time of release.
-9. Enter the review status.
-10. Enter any comments about your experience.
-11. Enter the date and time of feedback.
+1. Enter your company name and role so we can group responses by partner type.
+2. Share your feedback on the release and the date and time the service went live, if you know them.
+3. Rate your overall experience and your satisfaction with the service.
+4. Add suggestions, comments, and optional contact details, then submit.
 
 ## Field-by-Field Explanation
-- **Partner** (`partner`, select_one, required): Select the partner you are providing feedback about.
-  * Options: Option 1, Option 2, Option 3
+### Partner Company Name
+* **Partner Company Name** (`text`, optional): Enter the name of your company or the partner you represent.
+### Partner Type
+* **Partner Type** (`text`, optional): Describe your role, such as carrier, broker, or technology partner.
+### Feedback
+* **Feedback** (`note`, optional): Share your feedback on the release of our transport service.
+### Service Release Date
+* **Service Release Date** (`date`, optional): Enter the date the service was released or launched.
+### Service Release Time
+* **Service Release Time** (`time`, optional): Enter the time the service became available, if you know it.
+### Overall Rating
+* **Overall Rating** (`select_one`, required): Rate your experience with the service release on a scale from Excellent to Very Poor.
+### Overall Satisfaction
+* **Overall Satisfaction** (`select_one`, optional): Select how satisfied you are overall with the released service.
+### Suggestions for Improvement
+* **Suggestions for Improvement** (`text`, optional): Describe any changes that would make the service easier to use.
+### Additional Comments
+* **Additional Comments** (`text`, optional): Add anything else about your experience that was not covered above.
+### Email Address
+* **Email Address** (`email`, optional): If you are willing to be contacted about your feedback, enter your email.
+### Phone Number
+* **Phone Number** (`text`, optional): Enter a phone number if you are happy to discuss your feedback.
 
-  - **Partner Type** (`partner_type`, select_one, required): Select the type of partner you are providing feedback about.
-    * Options: value1, value2, value3
-
-  - **Feedback** (`feedback`, note, optional): Provide any comments or feedback about your experience with our transport service.
-
-  - **Release Date** (`release_date`, date, optional): Enter the date of release of your transport service.
-
-  - **Release Time** (`release_time`, time, optional): Enter the time of release of your transport service.
-
-  - **Rating** (`rating`, select_one, optional): Select a rating for the service you received.
-    * Options: value1, value2, value3
-
-  - **Comment** (`comment`, text, optional): Enter any comments or suggestions you may have.
-
-  - **Email** (`email`, email, optional): Enter your email address.
-
-  - **Phone** (`phone`, text, optional): Enter your phone number.
-
-  - **Rating Scale** (`rating_scale`, select_one, optional): Select a rating scale.
-    * Options: value1, value2, value3
-
-  - **Overall Satisfaction** (`overall_satisfaction`, select_one, optional): Select your overall satisfaction with the service.
-    * Options: value1, value2, value3
-
-  - **Suggestion** (`suggestion`, select_one, optional): Select any suggestions you may have.
-    * Options: value1, value2, value3
-
-  - **Internal Review** (`internal_review`, time, optional): Enter the internal review date and time.
-
-  - **External Review** (`external_review`, time, optional): Enter the external review date and time.
-
-  - **Internal Review Scale** (`internal_review_scale`, select_one, optional): Select the internal review scale.
-    * Options: value1, value2, value3
-
-  - **External Review Scale** (`external_review_scale`, select_one, optional): Select the external review scale.
-    * Options: value1, value2, value3
-
-  - **Review Status** (`review_status`, select_one, optional): Select the review status.
-    * Options: value1, value2, value3
-
-  - **Review Date** (`review_date`, date, optional): Enter the review date.
-
-  - **Review Time** (`review_time`, time, optional): Enter the review time.
-
-  - **Release Date Time** (`release_date_time`, date, optional): Enter the release date and time of your transport service.
-
-  - **Release Time Time** (`release_time_time`, time, optional): Enter the release time of your transport service.
-
-  - **Review Status** (`review_status`, select_one, optional): Select the review status.
-    * Options: value1, value2, value3
-
-  - **Comment** (`comment`, text, optional): Enter any comments about your experience.
-
-  - **Feedback Date** (`feedback_date`, date, optional): Enter the date of feedback.
-
-  - **Feedback Time** (`feedback_time`, time, optional): Enter the time of feedback.
-
-  - **Internal Review** (`internal_review`, time, optional): Enter the internal review date and time.
-
-  - **External Review** (`external_review`, time, optional): Enter the external review date and time.
-
-## Tips
-- Please be honest and thorough in your responses.
-- If you're unsure about any field, please contact us for clarification.
-- Please ensure that all fields are accurate and complete.
-- If you need to add more information, please use the "comment" field.
+## Before Publishing
+- Clarify that this is a feedback survey about the service launch, not a legal release or waiver, so respondents are not confused by the title.
+- Ask partners not to include confidential or proprietary information in their responses.
+- Tell respondents whether their answers will be anonymous and how the feedback will be used.
+- If you collect contact details, state that they are used only to follow up on the feedback and are not shared.

@@ -1,41 +1,37 @@
-# spring_deep_cleaning_checklist - Help Guide
+# Spring Deep Cleaning Checklist - Help Guide
 
 ## Purpose
-The Spring Deep Cleaning Checklist is a form designed to help users track and plan their spring cleaning activities, including specifying the season, location, and frequency of cleaning tasks. This form will aid users in organizing and managing their cleaning schedule effectively, making it easier to keep their living or working space clean and organized.
+
+This checklist tracks a seasonal deep clean of a home or small premises room by room, so nothing gets skipped and progress is visible. It is used by households, tenants preparing inspections, landlords between tenancies, and small offices doing a periodic reset. It records who cleaned, which rooms were covered, the specific kitchen, bathroom, and whole-home tasks completed, supplies that need restocking, and any problems discovered along the way. The finished record also sets up the next session with a planned frequency and date.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Select the season for which you want to plan your cleaning activities.
-2. Specify the location where the cleaning will take place.
-3. List the tasks you need to complete during the spring cleaning season.
-4. Add any additional notes for the cleaning activity.
-5. Select the tasks you've already completed from the list provided.
-6. Choose a date for refreshing or performing the cleaning activity.
-7. Select the frequency at which you'd like to perform the cleaning activity (e.g., Spring, Every 3 months, Quarterly, Bi-Annual, Annual).
-8. Input your preferred frequency of cleaning for the season.
-9. Add any additional notes related to your preferred frequency.
-10. Input the frequency for refreshing or performing the cleaning activity.
-11. Add any additional notes related to your seasonal frequency.
-12. Input any feedback or comments on your cleaning activity.
+Enter your name, the property or area, and the date first so the record is identifiable later. As you finish each area, check off the tasks actually completed rather than everything on the list — partial sessions are normal and honest checkboxes make the remainder obvious. Note any supplies that ran out while you are thinking about it, and describe anything worrying you found, such as mold or leaks, so it can be dealt with before the next clean.
 
 ## Field-by-Field Explanation
 
-* **Season** (1): Specify the season for which you want to plan your cleaning activities. For example, if it's a spring season, input "Spring."
-* **Location** (2): Enter the location where the cleaning will take place, such as your home, office, or specific room.
-* **Task List** (3): List the tasks you need to complete during the spring cleaning season, such as cleaning the floors, dusting the furniture, etc.
-* **Notes** (4): Add any additional notes for the cleaning activity, such as specific cleaning products or tools needed.
-* **Completed Tasks** (6): Select the tasks you've already completed from the list provided. This will help you track your progress and stay organized.
-* **Refresh Date** (7): Input the date for when you'd like to refresh or perform the cleaning activity. This will help you plan ahead and stay on schedule.
-* **Select a cleaning frequency** (8): Choose how frequently you'd like to perform the cleaning activity, such as Spring, Every 3 months, Quarterly, Bi-Annual, Annual.
-* **Seasonal Cleaning Frequency** (9): Input your preferred frequency of cleaning for the season.
-* **Seasonal Frequency Notes** (10): Add any additional notes related to your preferred frequency.
-* **Spring Cleaning Frequency Notes** (11): Add any additional notes related to your spring cleaning frequency.
-* **Refresh Frequency** (12): Input the frequency for refreshing or performing the cleaning activity.
-* **Seasonal Frequency** (13): Input your preferred frequency of cleaning for the season.
-* **Feedback** (14): Provide any feedback or comments on your cleaning activity.
-* **Seasonal Frequency Notes** (15): Add any additional notes related to your seasonal frequency.
-* **Seasonal Refresh Notes** (16): Add any additional notes related to your seasonal refresh.
-* **Seasonal Frequency Refresh Notes** (17): Add any additional notes related to your seasonal frequency refresh.
-* **Seasonal Frequency 2** (18): Input your preferred frequency of cleaning for the season.
+* **Cleaned By** (`cleaner_name`): Who did the work, useful when several people share the load across days.
+* **Property Or Area Cleaned** (`property_or_area`): The scope of this session, from one room to a whole building.
+* **Cleaning Date** (`clean_date`): When it happened.
+* **Rooms Covered** (`rooms_covered`): The areas included, from kitchen to outdoor spaces.
+* **Kitchen Tasks Completed** (`kitchen_tasks`): Degreasing, appliance cleaning, descaling, and sink sanitizing jobs.
+* **Bathroom Tasks Completed** (`bathroom_tasks`): Descaling, grout scrubbing, and ventilation jobs.
+* **Whole-Home Tasks Completed** (`general_tasks`): Windows, dusting, carpets, walls, decluttering, and laundry jobs.
+* **Supplies To Restock** (`supplies_needed`): Products and consumables that ran low, checked off in the moment.
+* **Issues Found While Cleaning** (`issues_found`): Damage, mold, leaks, or pests discovered that need separate action.
+* **Planned Frequency** (`frequency`): How often this deep clean repeats.
+* **Next Deep Clean Date** (`next_clean_date`): The already-scheduled follow-up, if one exists.
+* **Notes** (`notes`): Reminders for next time, such as which product finally shifted the limescale.
+
+## Tips
+
+* Work top to bottom per room — dust falls, so floors go last.
+* Ventilate while cleaning and never mix bleach with ammonia or acidic descalers; the combination produces dangerous fumes.
+* Photograph anything you find damaged or moldy before cleaning it, especially in rentals where deposits are at stake.
+
+## Before publishing
+
+* Add or remove task options to match the property types you clean — a holiday-let turnover list looks different from an owner-occupied home.
+* This checklist records completed work only; it does not certify hygiene standards or satisfy landlord or health-inspection requirements by itself.
+* If cleaners other than the property owner use this form, confirm they have safety guidance for chemical handling and ladder use, and that the form is not used to log injuries — route those to your incident process.
+* Keep client addresses out of shared copies of the form unless your storage is access-controlled.

@@ -1,37 +1,28 @@
-# hardware_inventory_checklist_form - Help Guide
+# Hardware Inventory Checklist Form - Help Guide
+
 ## Purpose
 
-The purpose of this form is to create a thorough hardware inventory of your organization's equipment and assets. It is intended to be used by administrative teams to ensure that all hardware items are cataloged and their information is accurately recorded.
+This form creates a consistent record for every hardware asset your organization owns, from laptops and monitors to servers and network gear. It is used by IT staff, office managers, and department leads to track what you have, where it is, and who is responsible for it. Each submission captures one item's identity, location, condition, and assignment so inventory stays accurate between audits.
 
 ## How To Complete This Form
 
-1. Navigate through the form pages to review and input information about each hardware item.
-2. Answer questions and input relevant details for each item, making sure to fill in all required fields.
-3. Use the provided fields to accurately represent the state of your hardware inventory.
+1. Enter the asset name and select its category, then provide the asset tag and serial number from the device label.
+2. Record where the item is stored and its current condition.
+3. If the item is assigned to a person, enter their name; add the purchase date and any warranty or maintenance notes before submitting.
+4. Submit one form per hardware item; update the entry when the item moves, changes owner, or changes condition.
 
 ## Field-by-Field Explanation
 
-* **Checklist** (`hardware_inventory_checklist_form_1`, text, not required):
-	+ This field is the starting point for your hardware inventory checklist. Enter a brief description of the hardware item, including its type, location, and any other relevant details.
-* **Page 2** (`hardware_inventory_form_page_2`, text, not required):
-	+ This field is a continuation of the hardware inventory checklist. Enter additional details about the hardware item, such as its model number, serial number, or any other relevant information.
-* **Page 3** (`hardware_inventory_form_page_3`, text, not required):
-	+ This field is another continuation of the hardware inventory checklist. Enter further details about the hardware item, such as its condition, usage, or any other relevant information.
-* **Page 4** (`hardware_inventory_form_page_4`, text, not required):
-	+ This field is another continuation of the hardware inventory checklist. Enter even more details about the hardware item, such as its maintenance history or any other relevant information.
-* **Page 5** (`hardware_inventory_form_page_5`, text, not required):
-	+ This field is another continuation of the hardware inventory checklist. Enter additional information about the hardware item, such as its accessories, manuals, or any other relevant details.
-* **Page 6** (`hardware_inventory_form_page_6`, text, not required):
-	+ This field is another continuation of the hardware inventory checklist. Enter more details about the hardware item, such as its condition, usage, or any other relevant information.
-* **Page 7** (`hardware_inventory_form_page_7`, text, not required):
-	+ This field is another continuation of the hardware inventory checklist. Enter additional details about the hardware item, such as its maintenance history, or any other relevant information.
-* **Page 8** (`hardware_inventory_form_page_8`, text, not required):
-	+ This field is another continuation of the hardware inventory checklist. Enter further details about the hardware item, such as its usage patterns, or any other relevant information.
-* **Page 9** (`hardware_inventory_form_page_9`, text, not required):
-	+ This field is the final page of the hardware inventory checklist. Enter any last minute details about the hardware item, such as its location or any other relevant information.
+* **Asset Name** (`asset_name`, text, required): The common name or model of the hardware (e.g., Dell Latitude 5540, HP LaserJet Pro M428).
+* **Asset Category** (`asset_category`, select_one, required): Choose the hardware type — Laptop, Desktop, Monitor, Printer, Server, Network Equipment, Peripheral, or Other.
+* **Asset Tag Number** (`asset_tag`, text, required): Your organization's internal tag or sticker number for tracking.
+* **Serial Number** (`serial_number`, text, optional): Manufacturer serial number; helps with warranty claims and theft recovery.
+* **Storage Location** (`location`, text, required): Building, floor, or room where the asset currently resides.
+* **Current Condition** (`condition`, select_one, required): New, Good, Fair, Needs Repair, or Retired.
+* **Assigned To** (`assigned_to`, text, optional): Person currently responsible for the device; leave blank for shared or stocked items.
+* **Purchase Date** (`purchase_date`, date, optional): When the asset was bought or received.
+* **Additional Notes** (`notes`, text, optional): Warranty expiry, included accessories, or maintenance history.
 
-## Tips
+## Before publishing
 
-* Make sure to accurately and thoroughly complete each field according to your organization's hardware inventory needs.
-* Double-check your entries for accuracy and consistency.
-* Review and update your hardware inventory regularly to reflect any changes to your organization's equipment and assets.
+Verify that the asset-tag scheme matches your organization's existing numbering — do not expose internal tags publicly if the form link will be shared outside IT. Review who can see assignment and location data and restrict access to authorized staff only. This checklist records what you observed; it does not certify the value, safety, or compliance of any device. Schedule periodic physical audits to confirm that form data matches what is actually on the shelves, and archive retired assets rather than deleting them so you retain a disposal history.

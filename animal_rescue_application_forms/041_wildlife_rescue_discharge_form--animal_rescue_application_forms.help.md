@@ -1,32 +1,26 @@
-# wildlife_rescue_discharge_form - Help Guide
+# Wildlife Rescue Discharge and Release Form - Help Guide
+
 ## Purpose
-The wildlife_rescue_discharge_form is designed to record the details of a rescued animal and its release from the wildlife rescue facility.
+
+This form documents the discharge of a wild animal from rehabilitation — whether released to habitat, transferred to another licensed facility, or recorded as deceased. It is used by rehabilitators and intake staff to create a single, auditable record of species, health status at discharge, and where the animal went.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Select the species of the animal being released (e.g. Mammal, Bird, Reptile).
-2. Enter the species name of the animal being released.
-3. Choose the status of the animal being released (e.g. Healthy, Injured, Sick).
-4. Enter the reason for releasing the animal.
-5. Select a release date and time for the animal.
-6. Enter the location where the animal will be released.
-7. If applicable, enter the name of the animal's guardian.
-8. If applicable, enter the phone number of the animal's guardian.
-9. If applicable, enter the email of the animal's guardian.
-10. Enter any additional comments or notes about the release.
+
+Complete the form on the day the animal leaves your care, using the intake case number and the most recent veterinary assessment. Select the correct class and discharge status, describe the release or transfer location with enough detail to be meaningful for reporting, and record who performed or authorized the discharge.
 
 ## Field-by-Field Explanation
 
-* **animal_id** (Number): Enter the identification number of the animal being released.
-* **species** (Text): Enter the species of the animal being released (e.g. Mammal, Bird, Reptile).
-* **species_id** (Select One): Select the species of the animal being released (e.g. Mammal, Bird, Reptile).
-* **species_name** (Text): Enter the name of the species of the animal being released.
-* **animal_status** (Select Multiple): Select the status of the animal being released (e.g. Healthy, Injured, Sick).
-* **discharge_reason** (Text): Enter the reason for releasing the animal.
-* **discharge_date** (Date): Enter the date and time the animal will be released.
-* **release_location** (Text): Enter the location where the animal will be released.
-* **guardian_name** (Text): Enter the name of the animal's guardian, if applicable.
-* **guardian_phone** (Text): Enter the phone number of the animal's guardian, if applicable.
-* **guardian_email** (Email): Enter the email of the animal's guardian, if applicable.
-* **notes** (Note): Enter any additional comments or notes about the release.
-* **release_location_other** (Text): Enter a custom location where the animal will be released if the default options do not apply.
+- **Animal ID** (`animal_id`, text, required): Case number from intake that links this discharge to the full care record.
+- **Species and Common Name** (`species_name`, text, required): Include scientific name if known to avoid ambiguity between similar species.
+- **Animal Class** (`animal_class`, select_one, required): Broad group for permits and reporting.
+- **Health Status at Discharge** (`health_status`, select_one, required): Outcome at the time of discharge as determined by qualified staff.
+- **Reason for Discharge** (`discharge_reason`, text, required): Factual basis, such as "flight capable, self-feeding, release criteria per protocol."
+- **Discharge Date** (`discharge_date`, date, required): Date of release, transfer, or death.
+- **Release Location** (`release_location`, text, required): Habitat-appropriate site that meets species and permit requirements. For transfers, record the receiving location instead and clarify in the next field.
+- **Released or Transferred By** (`release_observed_by`, text, required): Staff member accountable for the discharge decision.
+- **Receiving Party or Guardian Contact** (`receiving_contact`, text, optional): For transfers, the facility name and contact; for wild releases, enter "released to wild" or leave context in notes.
+- **Post-Release Instructions or Notes** (`post_release_notes`, text, optional): Band number, monitoring plan, or permit reference if applicable.
+
+## Before Publishing
+
+Wildlife rehabilitation is regulated — release decisions, handling, and possession require the correct permits, and this form does not replace professional wildlife or veterinary judgment. Before publishing, align the health statuses and location fields with your permits and reporting obligations, add your data-retention and chain-of-custody language, and ensure that location data for sensitive species is shared only with authorized agencies. Train staff that "Healthy — cleared for release" must reflect an actual assessment, not just the absence of visible injury.

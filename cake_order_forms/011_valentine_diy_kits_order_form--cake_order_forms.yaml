@@ -12,47 +12,50 @@
 inputSchema:
   type: object
   properties:
-    title: valentine diy kits order form
+    title: Valentine's Day DIY Baking Kit Order Form
     pages:
     - id: 1
       name: customer_info
-      label: customer info
-      hint: null
+      label: Your Full Name
+      hint: The name for the order. If the kit is a gift, add the recipient's name too so the box is addressed correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_info
-      label: contact info
-      hint: null
+      label: Email and Phone
+      hint: Where your confirmation, payment link, and delivery-day updates go. A phone number matters most on delivery day.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: product_info
-      label: product info
-      hint: null
+      label: Kits and Quantities
+      hint: Exactly what you are ordering, written out plainly — for example "2x Cupcake Decorating Kit, 1x Heart Cookie Kit." Check this season's menu for names and prices.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: payment_info
-      label: payment info
-      hint: null
-      type: text
-      options: []
+      label: Payment Method
+      hint: Choose how you will pay — a secure card payment link emailed to you, payment at pickup, or bank transfer. Never type card numbers into this form.
+      type: select_one
+      options:
+      - Card payment link by email
+      - Pay at pickup
+      - Bank transfer
       required: false
     - id: 5
       name: delivery_info
-      label: delivery info
-      hint: null
+      label: Delivery or Pickup Details
+      hint: For delivery, the full address with postcode and a safe place to leave the box. For pickup, write "pickup" plus your preferred day.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: order_info
-      label: order info
-      hint: null
+      label: Order Notes
+      hint: Preferred delivery date (February 12-14), allergy information, a gift message for the box lid, or access instructions.
       type: text
       options: []
       required: false

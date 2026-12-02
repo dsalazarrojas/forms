@@ -4,68 +4,44 @@ inputSchema:
     title: Process Reengineering Consultation Request Form
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: objectives
-      label: Objectives
-      hint: What are your current objectives?
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: challenges
-      label: Challenges
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: preferred_meeting_times
-      label: Preferred Meeting Times
-      hint: null
-      type: select_multiple
-      options:
-      - Morning
-      - Afternoon
-      - Any time
-      required: false
-    - id: 5
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Enter the name of the person our team should speak with.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_number
+      label: Contact Number
+      hint: A phone number where we can reach you about scheduling.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email_address
+      label: Email Address
+      hint: We will send the consultation confirmation and any materials to this address.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: objectives
+      label: Consultation Objectives
+      hint: Describe what you hope to achieve from the process reengineering consultation.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: challenges
+      label: Current Challenges
+      hint: Outline the bottlenecks, inefficiencies, or pain points you are facing in your processes.
       type: text
       options: []
       required: false
     - id: 6
-      name: preferred_meeting_time_range
-      label: Preferred Meeting Time Range
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
       name: preferred_meeting_day
       label: Preferred Meeting Day
-      hint: null
+      hint: Select the days of the week that work best for a consultation.
       type: select_multiple
       options:
       - Monday
@@ -76,36 +52,43 @@ inputSchema:
       - Saturday
       - Sunday
       required: false
-    - id: 10
+    - id: 7
+      name: preferred_meeting_times
+      label: Preferred Time of Day
+      hint: Choose when during the day you would prefer to meet.
+      type: select_multiple
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Any time
+      required: false
+    - id: 8
       name: preferred_meeting_duration
       label: Preferred Meeting Duration
-      hint: null
-      type: select_multiple
+      hint: How long would you like the initial consultation to last?
+      type: select_one
       options:
       - 30 minutes
       - 1 hour
       - 2 hours
-      - 3 hours
-      - 4 hours
-      - 5 hours
       - Other
       required: false
-    - id: 11
-      name: preferred_meeting_time
-      label: Preferred Meeting Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
+    - id: 9
       name: preferred_meeting_format
       label: Preferred Meeting Format
-      hint: null
-      type: select_multiple
+      hint: How would you like the consultation to take place?
+      type: select_one
       options:
       - In-person
       - Video conference
       - Phone
-      - Email
       - Other
+      required: false
+    - id: 10
+      name: additional_details
+      label: Additional Details
+      hint: Add any other context, background, or scheduling notes for our team.
+      type: text
+      options: []
       required: false

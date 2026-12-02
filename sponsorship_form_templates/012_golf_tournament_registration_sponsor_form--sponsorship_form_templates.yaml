@@ -1,68 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: golf_tournament_registration_sponsor_form
+    title: Golf Tournament Sponsor Registration
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: contact_name
+      label: Contact Person Name
+      hint: Enter the name of the person at your company who will manage the sponsorship.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_name
-      label: participant_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: participant_email
-      label: participant_email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where tournament organizers should send sponsorship materials and invoices.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: participant_phone
-      label: participant_phone
-      hint: null
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where organizers can reach you about the sponsorship.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: company_name
+      label: Company Name
+      hint: Enter the legal name of the company sponsoring the tournament.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: sponsor_info
-      label: Sponsor Information
-      hint: null
+      name: company_website
+      label: Company Website
+      hint: Enter the company's website so organizers can link to it in sponsor materials.
       type: text
       options: []
       required: false
     - id: 6
-      name: sponsor_name
-      label: sponsor_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: sponsorship_level
+      label: Sponsorship Level
+      hint: Select the sponsorship level you are applying for, or Other if your tournament uses different tiers.
+      type: select_one
+      options:
+      - Title sponsor
+      - Gold
+      - Silver
+      - Bronze
+      - In-kind donation
+      - Other
+      required: true
     - id: 7
-      name: sponsor_name
-      label: sponsor_name
-      hint: null
-      type: text
+      name: sponsorship_amount
+      label: Sponsorship Amount
+      hint: Enter the sponsorship amount in whole dollars, if known.
+      type: number
       options: []
       required: false
     - id: 8
-      name: sponsor_email
-      label: sponsor_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: sponsor_phone
-      label: sponsor_phone
-      hint: null
+      name: marketing_comments
+      label: Sponsorship Preferences
+      hint: Describe any benefits you expect, placement preferences, or branding details you want organizers to know.
       type: text
       options: []
       required: false
+    - id: 9
+      name: registration_acknowledgment
+      label: Acknowledgment
+      hint: Select each statement you agree to before submitting.
+      type: select_multiple
+      options:
+      - I confirm the sponsoring company has authorized this registration.
+      - I understand this registration is subject to tournament approval and payment terms.
+      required: true
+    - id: 10
+      name: signature_name
+      label: Authorized Representative Signature
+      hint: Enter the typed full name of the person authorized to register the sponsorship.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: signature_date
+      label: Signature Date
+      hint: Select today's date as the date of your signature.
+      type: date
+      options: []
+      required: true

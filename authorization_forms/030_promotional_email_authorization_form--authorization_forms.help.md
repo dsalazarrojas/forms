@@ -1,52 +1,28 @@
-# promotional_email_authorization_form - Help Guide
+# Promotional Email Authorization Form - Help Guide
+
 ## Purpose
-The promotional email authorization form is used to manage email preferences and other details for promotional communications.
+This form collects explicit permission to send promotional emails and records how the subscriber wants to be contacted. It is used by customers, subscribers, or website visitors who want to opt in to newsletters, product updates, and offers. The form captures contact details, content preferences, frequency, sharing consent, and a dated acknowledgment.
 
 ## How To Complete This Form
-1. Review the form and ensure you are not duplicating any existing records.
-2. Fill out the form with your personal details and preferences.
+1. Enter your full name and email address, then re-enter the email to confirm it matches.
+2. Select the types of updates you want and your preferred frequency; adjust data-sharing preference to reflect your choice.
+3. Check the consent acknowledgment, select today's date, and submit — you can unsubscribe later using the link in any promotional email.
 
 ## Field-by-Field Explanation
-- **Business Details** (`business_details`, text, optional): This field is for entering your business or company name.
-- **Email Preferences** (`email_preferences`, select_one, required): This field is for selecting your email preferences, which are:
-  - receive automated emails
-  - receive newsletter
-  - receive both
-  - no emails
-  - do not share
-- **Confirm Email** (`confirm_email`, email, required): This field is for confirming your email address.
-- **Confirm Email (Repeat)** (`confirm_email_repeat`, email, required): This field is for confirming your email address again.
-- **Phone Number** (`phone_number`, text, optional): This field is for entering your phone number.
-- **Date of Birth** (`date_of_birth`, date, optional): This field is for entering your date of birth.
-- **Time Zone** (`time_zone`, select_one, required): This field is for selecting your time zone, which are:
-  - est
-  - pst
-  - cdt
-  - edt
-  - cet
-  - gmt
-- **Marketing Outreach** (`marketing_outreach`, select_multiple, optional): This field is for selecting your marketing outreach preferences, which are:
-  - receive newsletter
-  - receive automated emails
-  - do not share
-- **Do Not Share** (`do_not_share`, select_one, required): This field is for selecting whether or not to share your information.
-- **Do Not Contact** (`do_not_contact`, select_one, optional): This field is for selecting whether or not to contact you.
-- **Do Not Share Outside** (`do_not_share_outside`, select_one, required): This field is for selecting whether or not to share your information outside the system.
-- **Do Share Outside** (`do_share_outside`, select_one, optional): This field is for selecting whether or not to share your information outside the system.
-- **Marketing Outreach 2** (`marketing_outreach_2`, select_multiple, optional): This field is for selecting your marketing outreach preferences, which are:
-  - receive newsletter
-  - receive automated emails
-  - do not share
-- **Do Not Share Outside 2** (`do_not_share_outside_2`, select_one, optional): This field is for selecting whether or not to share your information outside the system.
-- **Marketing Outreach (Repeat)** (`marketing_outreach_repeat`, select_multiple, required): This field is for selecting your marketing outreach preferences again.
-- **Do Not Share Outside (Repeat)** (`do_not_share_outside_repeat`, select_one, required): This field is for selecting whether or not to share your information outside the system.
-- **Time of Year** (`time_of_year`, time, optional): This field is for entering your time of year.
-- **Time Zone** (`timezone`, select_one, optional): This field is for selecting your time zone.
-- **Marketing Preferences (Repeat)** (`marketing_preferences_repeat`, select_multiple, required): This field is for selecting your marketing preferences again.
-- **Do Not Share Outside Repeat** (`do_not_share_outside_repeat`, select_one, required): This field is for selecting whether or not to share your information outside the system.
-- **Do Share Outside (Repeat)** (`do_share_outside_repeat`, select_one, optional): This field is for selecting whether or not to share your information outside the system.
-- **Time of Year (Repeat)** (`time_of_year_repeat`, time, optional): This field is for entering your time of year.
-- **Time Zone (Repeat)** (`timezone_repeat`, select_one, optional): This field is for selecting your time zone.
-- **Marketing Outreach (Repeat) Repeat** (`marketing_outreach_repeat_repeat`, select_multiple, optional): This field is for selecting your marketing outreach preferences again.
-- **Do Not Share Outside Repeat** (`do_not_share_outside_repeat`, select_one, required): This field is for selecting whether or not to share your information outside the system.
-- **Time Zone (Repeat) Repeat** (`timezone_repeat_repeat`, select_one, optional): This field is for selecting your time zone again.
+- **Full Name** (`full_name`, text, required): Your name as it should appear in communications.
+- **Email Address** (`email_address`, email, required): The address that will receive promotional messages.
+- **Confirm Email Address** (`confirm_email`, email, required): Re-enter the same address to catch typos.
+- **Phone Number** (`phone_number`, text, optional): Optional number for SMS updates if you offer them; leave blank otherwise.
+- **What Would You Like to Receive?** (`subscription_preferences`, select_multiple, required): Choose newsletter, product updates, special offers, or event invitations — select all that apply.
+- **Preferred Email Frequency** (`email_frequency`, select_one, optional): How often you prefer to hear from the sender.
+- **Consent Acknowledgment** (`consent_acknowledgment`, select_one, required): Confirmation that you agree to receive promotional emails and know you can opt out.
+- **Data Sharing Preference** (`data_sharing_preference`, select_one, required): Whether your contact information may be shared outside the organization.
+- **Date** (`signature_date`, date, required): Date the authorization was given.
+
+## Tips
+- Use an email you check regularly so you receive the confirmation message.
+- Select only the content types you actually want — you can update preferences later.
+- If you change your mind, use the unsubscribe link in any promotional email rather than submitting a duplicate form.
+
+## Before publishing
+This form is an opt-in consent record and must be paired with real compliance practices — do not treat it as legal proof of consent on its own. Ensure your email program honors the frequency and sharing choices, includes a clear unsubscribe mechanism in every promotional message, and complies with applicable anti-spam laws such as CAN-SPAM, CASL, or GDPR where relevant. Link to your privacy notice near the form, describe who counts as a "trusted partner" if sharing is offered, and do not pre-check consent. This template is not legal advice; have your consent language reviewed for your jurisdiction and audience.

@@ -15,39 +15,83 @@ inputSchema:
     title: Frozen Beverage Shop Payment Plan Enrollment
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the name of the customer enrolling in the payment plan.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: plan_info
-      label: Plan Information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We will send payment reminders and plan updates to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: billing_info
-      label: Billing Information
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Used to confirm your enrollment and send payment reminders. No text marketing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: plan_schedule
+      label: Payment Schedule
+      hint: Choose how often you would like to make a payment.
+      type: select_one
+      options:
+      - Weekly Payments
+      - Biweekly Payments
+      - Monthly Payments
+      required: true
     - id: 5
-      name: agreement
-      label: Agree to Terms and Conditions
-      hint: null
+      name: number_of_payments
+      label: Number of Payments
+      hint: Choose how many payments the plan will take to complete.
+      type: select_one
+      options:
+      - 3 payments
+      - 6 payments
+      - 12 payments
+      required: true
+    - id: 6
+      name: first_payment_date
+      label: First Payment Date
+      hint: The date your first payment is due. Later dates are spaced per your chosen schedule.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: billing_address
+      label: Billing Address
+      hint: The street address associated with your payment account.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: payment_method
+      label: How You Will Pay
+      hint: Tell us how the payments will be made so we can set up the plan correctly.
+      type: select_one
+      options:
+      - Card on file at the shop
+      - Pay in person at the counter
+      - Other arrangement
+      required: true
+    - id: 9
+      name: agree_to_terms
+      label: I Agree to the Payment Plan Terms
+      hint: The full plan terms, amounts, and cancellation policy are shown at the counter before you agree.
       type: select_one
       options:
       - I Agree
       - Do Not Agree
+      required: true
+    - id: 10
+      name: comments
+      label: Comments or Questions
+      hint: Optional. Add anything the shop should know about your enrollment.
+      type: text
+      options: []
       required: false

@@ -1,78 +1,41 @@
-# fitness_for_duty_form - Help Guide
+# Fitness for Duty Assessment Form - Help Guide
+
 ## Purpose
-This form is used to document an employee's fitness for duty, which means their ability to perform their job safely and without any physical or mental limitations.
+The Fitness for Duty Assessment Form is used by supervisors and occupational health staff to document an employee's ability to return to or continue work after an injury, illness, or absence. It records the employee's work status, the assessment outcome, any restrictions, and expected return date. The form collects employee and supervisor details, the date of any injury or illness, the fitness determination, restrictions, and confirmation signatures from both parties.
 
 ## How To Complete This Form
-To complete this form, simply fill in the required information about the employee's current status and any related medical conditions or injuries.
+To complete this form, follow these steps:
+
+1. Enter the employee's name, ID, and job title.
+2. Enter the supervisor's name and title, and the date of the assessment.
+3. Add the date of the injury or illness and the medical provider involved, if applicable.
+4. Choose the employee's current work status and the fitness determination.
+5. If the employee is not fit or has restrictions, describe the reason and list the restrictions.
+6. Enter the expected return-to-work date, if known, and any additional comments.
+7. Have the supervisor and employee confirm by typing their full names as signatures.
+8. Review the assessment and submit the form.
 
 ## Field-by-Field Explanation
-### 1. **employee_name** (employee_name, text, optional)
-Enter the name of the employee being assessed for fitness for duty.
 
-### 2. **employee_id** (employee_id, text, optional)
-Enter the ID number of the employee being assessed for fitness for duty.
+* **Employee Name** (`1`, `text`, required): Enter the full name of the employee being assessed.
+* **Employee ID** (`2`, `text`, required): Enter the employee's ID or payroll number.
+* **Job Title** (`3`, `text`, optional): Enter the employee's job title or position.
+* **Supervisor Name** (`4`, `text`, required): Enter the full name of the supervisor completing the assessment.
+* **Supervisor Title** (`5`, `text`, optional): Enter the supervisor's title or position.
+* **Assessment Date** (`6`, `date`, required): Enter the date this assessment is completed.
+* **Date of Injury or Illness** (`7`, `date`, optional): Enter the date of the injury or illness affecting fitness, if known.
+* **Medical Provider** (`8`, `text`, optional): Enter the name of the medical provider involved, if any.
+* **Current Work Status** (`9`, `select_one`, required): Choose the employee's current work status.
+* **Fitness Determination** (`10`, `select_one`, required): Choose the outcome of this assessment.
+* **Reason for Unfitness** (`11`, `text`, optional): Describe the reason if the employee is not fit for duty or has restrictions.
+* **Expected Return to Work Date** (`12`, `date`, optional): Enter the expected return date, if known.
+* **Work Restrictions** (`13`, `text`, optional): List any duty restrictions, such as lifting limits or no heavy machinery.
+* **Comments** (`14`, `text`, optional): Add any additional notes about the assessment.
+* **Supervisor Signature** (`15`, `text`, required): Type the supervisor's full name as confirmation of the assessment.
+* **Employee Signature** (`16`, `text`, required): Type the employee's full name to confirm they have reviewed this assessment.
 
-### 3. **supervisor_name** (supervisor_name, text, optional)
-Enter the name of the supervisor or person responsible for assessing the employee's fitness for duty.
+## Before publishing
 
-### 4. **date_of_injury** (date_of_injury, date, optional)
-Enter the date of the injury or medical condition that is affecting the employee's fitness for duty.
-
-### 5. **work_status** (work_status, select_one, optional)
-Select one of the following options:
-* available
-* not available
-* not at all
-
-### 6. **work_status_date** (work_status_date, date, optional)
-Enter the date on which the employee is expected to return to work, if applicable.
-
-### 7. **medical_provider** (medical_provider, text, optional)
-Enter the name and title of the medical provider who assessed the employee's fitness for duty.
-
-### 8. **medical_certification** (medical_certification, text, optional)
-Enter the medical certification or documentation number issued by the medical provider.
-
-### 9. **fitness_for_duty** (fitness_for_duty, select_one, optional)
-Select one of the following options:
-* fit
-* not fit
-* unable to determine
-
-### 10. **reason_for_unfitness** (reason_for_unfitness, text, optional)
-Enter the reason why the employee is unfit for duty.
-
-### 11. **return_to_work_date** (return_to_work_date, date, optional)
-Enter the date on which the employee is expected to return to work, if applicable.
-
-### 12. **comments** (comments, note, optional)
-Enter any additional comments or notes about the employee's fitness for duty.
-
-### 13. **supervisor_signature** (supervisor_signature, text, optional)
-Enter the signature of the supervisor or person responsible for assessing the employee's fitness for duty.
-
-### 14. **supervisor_name** (supervisor_name, text, optional)
-Enter the name of the supervisor or person responsible for assessing the employee's fitness for duty.
-
-### 15. **employee_signature** (employee_signature, text, optional)
-Enter the signature of the employee being assessed for fitness for duty.
-
-### 16. **date** (date, date, optional)
-Enter the date on which this form is being completed.
-
-### 17. **time** (time, time, optional)
-Enter the time on which this form is being completed.
-
-### 18. **supervisor_title** (supervisor_title, text, optional)
-Enter the title or position of the supervisor or person responsible for assessing the employee's fitness for duty.
-
-### 19. **employee_title** (employee_title, text, optional)
-Enter the title or position of the employee being assessed for fitness for duty.
-
-### 20. **employee_id** (employee_id, text, optional)
-Enter the ID number of the employee being assessed for fitness for duty.
-
-## Tips
-* Make sure to select the correct option for "work_status" to reflect the employee's current status.
-* If the employee is unfit for duty, be sure to enter the reason for unfitness.
-* Enter the correct signature of the supervisor and employee to indicate their agreement and understanding of the employee's fitness for duty.
+- Confirm the Fitness Determination options match your workplace's return-to-work categories, and update them if your policy uses different outcomes.
+- This form is a workplace documentation tool and is not a medical opinion or a substitute for an evaluation by a qualified health professional. Make sure your process requires the appropriate medical input before finalizing a fitness determination.
+- Review the restrictions field against your jurisdiction's occupational health and disability accommodation requirements, and store completed assessments securely since they contain employee health-related information.

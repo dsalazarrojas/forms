@@ -1,72 +1,73 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Employee Report Of Tip Form
     pages:
     - id: 1
-      name: first_page_form
-      label: employee_id
-      hint: null
+      name: employee_name
+      label: Full Name
+      hint: Enter your name as it appears on your employee records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: first_page_form
-      label: date
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID from your badge or pay stub.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: first_page_form
-      label: employee_name
-      hint: null
-      type: text
+      name: work_date
+      label: Date Worked
+      hint: Enter the date you worked the shift.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: first_page_form
-      label: total_tips
-      hint: null
-      type: text
+      name: shift_start
+      label: Shift Start Time
+      hint: Enter the time your shift began.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 5
-      name: second_page_form
-      label: tip_type
-      hint: null
-      type: text
+      name: shift_end
+      label: Shift End Time
+      hint: Enter the time your shift ended.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 6
-      name: second_page_form
-      label: shift_start
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: tip_source
+      label: Tip Source
+      hint: Select how the tips were received during this shift.
+      type: select_one
+      options:
+      - Cash
+      - Credit or debit card
+      - Other
+      required: true
     - id: 7
-      name: second_page_form
-      label: shift_end
-      hint: null
+      name: total_tips
+      label: Total Tips Earned
+      hint: Enter the total tip amount for the shift in dollars, for example 45.50.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: second_page_form
-      label: tip_status
-      hint: null
+      name: notes
+      label: Notes
+      hint: Optional. Add any details that help explain the tip total, such as a pooled-tip arrangement.
       type: text
       options: []
       required: false
+    - id: 9
+      name: declaration
+      label: I Confirm the Reported Amount Is Accurate
+      hint: Select Yes to confirm the tip amount reported is accurate. The form cannot be submitted with a No answer.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

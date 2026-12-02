@@ -1,248 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: follow_up_visit_form
+    title: Follow-Up Visit Form
     pages:
     - id: 1
       name: patient_name
-      label: patient name
-      hint: null
+      label: Patient Name
+      hint: Enter the full name of the patient being seen for this follow-up visit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: patient_age
-      label: patient age
-      hint: null
+      label: Patient Age
+      hint: Enter the patient's age in years.
       type: number
       options: []
       required: false
     - id: 3
       name: patient_condition
-      label: patient condition
-      hint: null
+      label: Patient Condition
+      hint: Enter the condition or diagnosis this follow-up visit is monitoring.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: medical_history
-      label: medical history
-      hint: null
+      label: Medical History
+      hint: List relevant past conditions, surgeries, or treatments that affect today's assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: medication_allergies
-      label: medication allergies
-      hint: null
+      label: Medication Allergies
+      hint: List all known medication allergies, or enter "None."
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: medical_procedure
-      label: medical procedure
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List the medications the patient is currently taking, including dose if known.
       type: text
       options: []
       required: false
     - id: 7
-      name: vital_signs
-      label: vital signs
-      hint: null
-      type: note
+      name: medical_procedure
+      label: Medical Procedure
+      hint: Note any procedure performed at the initial visit that this follow-up visit reviews.
+      type: text
       options: []
       required: false
     - id: 8
-      name: patient_status
-      label: patient status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: follow_up_notes
-      label: follow up notes
-      hint: null
-      type: text
+      name: vital_signs
+      label: Vital Signs
+      hint: Record today's blood pressure, heart rate, temperature, and other vital signs.
+      type: note
       options: []
       required: false
+    - id: 9
+      name: patient_status
+      label: Patient Status
+      hint: Choose the option that best describes the patient's condition at this follow-up.
+      type: select_one
+      options:
+      - Stable
+      - Stable, needs monitoring
+      - Improved
+      - Worsened
+      required: true
     - id: 10
-      name: next_visit
-      label: next visit
-      hint: null
-      type: date
+      name: follow_up_notes
+      label: Follow-Up Notes
+      hint: Note the patient's progress, symptoms, or any concerns raised during this visit.
+      type: text
       options: []
       required: false
     - id: 11
-      name: follow_up_doctor
-      label: follow up doctor
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: next_visit
+      label: Next Visit Date
+      hint: Enter the date of the next scheduled follow-up, if one is needed.
+      type: date
+      options: []
       required: false
     - id: 12
+      name: follow_up_doctor
+      label: Follow-Up Doctor
+      hint: Enter the name of the physician or provider responsible for this follow-up visit.
+      type: text
+      options: []
+      required: true
+    - id: 13
       name: follow_up_time
-      label: follow up time
-      hint: null
+      label: Next Visit Time
+      hint: Enter the time of the next scheduled visit, if one is scheduled.
       type: time
       options: []
       required: false
-    - id: 13
-      name: medical_history2
-      label: medical history 2
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 14
-      name: medication2
-      label: medication 2
-      hint: null
+      name: contact
+      label: Patient Contact
+      hint: Enter a phone number or email the practice can use to reach the patient about scheduling or results.
       type: text
       options: []
       required: false
     - id: 15
-      name: contact
-      label: contact
-      hint: null
+      name: physician_notes
+      label: Physician Notes
+      hint: Add any additional clinical notes from the treating physician.
       type: text
       options: []
       required: false
     - id: 16
-      name: physician_notes
-      label: physician notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: follow_up_visit_date
-      label: follow up visit date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: contact2
-      label: contact 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: follow_up_visit_time
-      label: follow up visit time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: doctor_notes
-      label: doctor notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
       name: nurse_name
-      label: nurse name
-      hint: null
+      label: Nurse Name
+      hint: Enter the name of the nurse who recorded vital signs or assisted with the visit.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: follow_up_doctor
-      label: follow up doctor
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: follow_up_doctor2
-      label: follow up doctor 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: follow_up_doctor3
-      label: follow up doctor 3
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: follow_up_doctor4
-      label: follow up doctor 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 26
-      name: follow_up_doctor5
-      label: follow up doctor 5
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 27
-      name: follow_up_doctor6
-      label: follow up doctor 6
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 28
-      name: follow_up_doctor7
-      label: follow up doctor 7
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 29
-      name: follow_up_visit_date2
-      label: follow up visit date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 30
-      name: follow_up_visit_time2
-      label: follow up visit time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 31
-      name: follow_up_visit_date3
-      label: follow up visit date 3
-      hint: null
-      type: date
       options: []
       required: false

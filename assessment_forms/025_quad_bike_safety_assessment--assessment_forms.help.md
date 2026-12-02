@@ -1,40 +1,45 @@
-# quad_bike_safety_assessment - Help Guide
+# Quad Bike Safety Assessment — Help Guide
+
 ## Purpose
-The quad bike safety assessment form is used to evaluate and document the safety of a quad bike, its rider, and the surrounding environment. It is designed to be completed by individuals responsible for managing or maintaining quad bike safety, such as operators, managers, or safety officers.
+
+This assessment records a point-in-time check of a quad bike, its rider, and the intended terrain to identify hazards and decide whether operation is safe. It is used by farm managers, safety officers, or instructors before assigning or operating a quad bike. It collects who and what was assessed, what checks and protective equipment were observed, the judged risk level, and the assessment outcome with recommended controls.
 
 ## How To Complete This Form
 
-1. Review each section carefully and answer all questions to ensure accurate and thorough completion.
-2. Enter your response to each question in the corresponding text field.
-3. Save your completed form for future reference or sharing with others.
+1. Enter the assessor, date, location, and vehicle identifier; add the rider name and experience if assessing a specific rider.
+2. Record training, protective equipment, vehicle condition, pre-ride checks, and intended terrain; describe any hazards you observed.
+3. Choose an overall risk level and outcome, list control measures or corrective actions, sign the assessment, and add any other notes.
 
 ## Field-by-Field Explanation
 
-* **Pre Ride Check** (`Pre Ride Check`, `text`, `false`): This section is used to check essential items before the rider starts the quad bike. Ensure all items are accounted for and functioning correctly before proceeding.
-* **Vehicle Safety Check** (`Vehicle Safety Check`, `text`, `false`): Provide information about the current state of the quad bike's safety features and equipment.
-* **Rider Wear Protection** (`Rider Wear Protection`, `text`, `false`): Describe the protective gear worn by the rider, such as helmets, gloves, and protective clothing.
-* **Vehicle Maintenance** (`Vehicle Maintenance`, `text`, `false`): Document the maintenance history and current condition of the quad bike.
-* **First Aid Kit** (`First Aid Kit`, `text`, `false`): Report the availability and contents of the first aid kit.
-* **Safety Instructor** (`Safety Instructor`, `text`, `false`): Identify any safety instructors or trainers who have provided guidance or education on quad bike safety.
-* **Emergency Procedure** (`Emergency Procedure`, `text`, `false`): Outline the emergency procedures in place, including evacuation plans and first aid protocols.
-* **Vehicle Inspection** (`Vehicle Inspection`, `text`, `false`): Describe the vehicle's current condition, including any issues or concerns.
-* **Rider Safety Check** (`Rider Safety Check`, `text`, `false`): Evaluate the rider's experience, skills, and attitude towards safety.
-* **Vehicle Equipment** (`Vehicle Equipment`, `text`, `false`): List the equipment and accessories available on the quad bike.
-* **Rider Equipment** (`Rider Equipment`, `text`, `false`): Document the equipment and accessories worn by the rider.
-* **Vehicle Operation** (`Vehicle Operation`, `text`, `false`): Describe the operational procedures and protocols for the quad bike.
-* **Rider Experience** (`Rider Experience`, `text`, `false`): Assess the rider's experience and skill level.
-* **Vehicle Condition** (`Vehicle Condition`, `text`, `false`): Evaluate the overall condition of the quad bike.
-* **Rider Attitude** (`Rider Attitude`, `text`, `false`): Assess the rider's attitude towards safety and risk-taking.
-* **Vehicle Safety** (`Vehicle Safety`, `text`, `false`): Evaluate the quad bike's safety features and systems.
-* **Rider Clothing** (`Rider Clothing`, `text`, `false`): Document the clothing and protective gear worn by the rider.
-* **Rider Training** (`Rider Training`, `text`, `false`): Record the training and education received by the rider on quad bike safety.
-* **Vehicle Licence** (`Vehicle Licence`, `text`, `false`): Verify the vehicle's registration and licensing status.
-* **Vehicle Insurance** (`Vehicle Insurance`, `text`, `false`): Confirm the vehicle's insurance coverage.
-* **Vehicle Registration** (`Vehicle Registration`, `text`, `false`): Validate the vehicle's registration status.
-* **Vehicle Safety Cert** (`Vehicle Safety Cert`, `text`, `false`): Check for any safety certifications or compliance checks.
+* **Assessor Name** (`assessor_name`, text, required): Person conducting the assessment.
+* **Assessment Date** (`assessment_date`, date, required): Date of the check.
+* **Assessment Location** (`location`, text, required): Site where the assessment took place.
+* **Vehicle Identifier** (`vehicle_identifier`, text, required): Registration, fleet ID, or other identifier.
+* **Rider Name** (`rider_name`, text, optional): Rider assessed, if applicable.
+* **Rider Experience Level** (`rider_experience`, select one, optional): Rider's experience with quad bikes.
+* **Rider Training Completed** (`rider_training`, select one, required): Whether recognized safety training has been completed.
+* **Protective Equipment Worn** (`protective_equipment`, select multiple, required): All PPE observed or available.
+* **Vehicle Condition** (`vehicle_condition`, select one, required): Overall condition at assessment.
+* **Pre-Ride Checks Completed** (`pre_ride_checks`, select multiple, required): Checks performed before operation.
+* **Intended Terrain** (`terrain_type`, select one, optional): Primary terrain for planned use.
+* **Hazards Identified** (`hazards_identified`, text, optional): Hazards such as slopes, loads, passengers, or obstacles.
+* **Overall Risk Level** (`risk_level`, select one, required): Judged risk for this rider and vehicle.
+* **Control Measures or Recommendations** (`control_measures`, text, optional): Actions to reduce risk, e.g., training or repairs.
+* **Assessment Outcome** (`assessment_outcome`, select one, required): Whether operation is safe, conditional, or not safe.
+* **Assessor Signature** (`assessor_signature`, text, required): Typed name confirming accuracy.
+* **Additional Notes** (`additional_notes`, text, optional): Other observations.
+
+## Before Publishing
+
+* **This is a routine operational check, not a certified vehicle inspection or compliance audit.** It does not certify that the quad bike meets any national standard, registration requirement, or manufacturer specification, and it does not guarantee safety. Where local law requires a qualified mechanic or inspector for road registration, rollover protection, or load limits, have that inspection done separately and do not present this form as a substitute.
+* **Quad bikes carry a high risk of serious injury, especially on slopes, with passengers, or at speed.** Treat a "Safe to Operate" outcome as conditional on the controls noted and on following the manufacturer's operator manual, local safety regulations, and terrain guidance. Require a helmet and appropriate PPE for every ride, prohibit passengers unless the vehicle is specifically designed for them, and prohibit operation by untrained or underage riders where local law restricts it.
+* **Act on "Not Safe" outcomes immediately.** If the outcome is Not Safe or Critical risk, remove the vehicle from service or restrict the rider until corrective actions are completed and re-assessed. The form alone does not make an unsafe combination safe.
+* **Keep records and review regularly.** Retain completed assessments, track whether control measures were actually implemented, and re-assess after incidents, vehicle changes, or at least annually. Restrict access to assessment records to authorized safety personnel.
+* **No legal or insurance guarantee.** Completing this assessment does not ensure compliance with workplace safety law or insurance requirements for your jurisdiction. Have your safety program reviewed by a qualified professional for your country or state.
 
 ## Tips
 
-1. Complete this form accurately and thoroughly to ensure reliable safety information.
-2. Review and update the form regularly to reflect changes in the quad bike, rider, or environment.
-3. Use the information collected to identify areas for improvement and develop targeted safety plans.
+* Walk around the vehicle and check controls, tyres, and brakes in person — do not complete pre-ride checks from memory.
+* Match the rider, vehicle, and terrain together; a capable rider on a poor vehicle or steep terrain may still be high risk.
+* Photograph hazards or issues noted and store them with the assessment outside this form for maintenance follow-up.

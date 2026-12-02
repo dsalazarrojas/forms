@@ -1,71 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: resort_visitor_information_form
+    title: Resort Visitor Information Form
     pages:
     - id: 1
-      name: guest_name
-      label: Guest Name
-      hint: null
+      name: visitor_full_name
+      label: Visitor Full Name
+      hint: Primary guest or main contact for this visit
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Email Address
+      hint: For booking confirmation and visit updates
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: For arrival coordination and on-site contact
       type: text
       options: []
       required: false
     - id: 4
-      name: date_of_visit
-      label: Date of Visit
-      hint: null
+      name: party_size
+      label: Party Size
+      hint: Total guests including the primary visitor
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: arrival_date
+      label: Arrival Date
+      hint: First day of your stay or day visit
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: departure_date
+      label: Departure Date
+      hint: Last day of your stay, or same as arrival for a day visit
       type: date
       options: []
       required: false
-    - id: 5
-      name: time_of_visit
-      label: Time of Visit
-      hint: null
+    - id: 7
+      name: arrival_time
+      label: Estimated Arrival Time
+      hint: Approximate time you expect to arrive
       type: time
       options: []
       required: false
-    - id: 6
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+    - id: 8
+      name: accommodation_type
+      label: Accommodation or Visit Type
+      hint: What kind of stay this is
       type: select_one
       options:
-      - chatjimmy
-      - chatjane
-      - chatjim
+      - Overnight stay (room or suite)
+      - Day visit (no overnight)
+      - Group or event booking
+      - Returning guest
+      required: true
+    - id: 9
+      name: purpose_of_visit
+      label: Purpose of Visit
+      hint: Select the main reason for your visit
+      type: select_one
+      options:
+      - Leisure / vacation
+      - Business or conference
+      - Family gathering or reunion
+      - Wedding or celebration
+      - Wellness or retreat
+      - Other
       required: false
-    - id: 8
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+    - id: 10
+      name: special_requests
+      label: Special Requests
+      hint: Accessibility needs, dietary restrictions, celebration notes, or room preferences
+      type: text
       options: []
       required: false
-    - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: text
+    - id: 11
+      name: how_heard
+      label: How Did You Hear About Us
+      hint: Optional — helps us improve our service
+      type: select_one
+      options:
+      - Returning guest
+      - Friend or family referral
+      - Online search or travel site
+      - Social media
+      - Travel agent
+      - Other
+      required: false
+    - id: 12
+      name: consent_note
+      label: Privacy Note
+      hint: We use this information only to manage your visit and will not share it outside the resort except as required for your stay
+      type: note
       options: []
       required: false

@@ -4,88 +4,87 @@ inputSchema:
     title: Tips And Advice Sharing Form
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: contributor_name
+      label: Your Name
+      hint: Optional. Include your name if you want to be credited for the tip.
       type: text
       options: []
       required: false
     - id: 2
-      name: tips_and_advice
-      label: Tips And Advice
-      hint: null
-      type: text
+      name: contributor_email
+      label: Your Email
+      hint: Optional. Used only if we need to follow up about your submission.
+      type: email
       options: []
       required: false
     - id: 3
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Information Forms
-      - Forms
-      - Questionnaires
-      - Surveys
-      - Quizzes
-      - Polls
-      - Tests
-      - Assessments
-      required: false
-    - id: 4
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: form_category
-      label: Form Category
-      hint: null
+      name: tip_category
+      label: What topic is this tip about?
+      hint: Pick the category that best fits your advice.
       type: select_one
       options:
-      - Information Forms
-      - Forms
-      - Questionnaires
-      - Surveys
-      - Quizzes
-      - Polls
-      - Tests
-      - Assessments
-      required: false
-    - id: 6
-      name: form_tags
-      label: Form Tags
-      hint: null
+      - Work and productivity
+      - Home and family
+      - Health and wellness
+      - Finance and budgeting
+      - Technology and tools
+      - Travel and leisure
+      - Other
+      required: true
+    - id: 4
+      name: tip_title
+      label: Short Title for Your Tip
+      hint: A catchy one-liner that tells readers what the tip covers.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: tip_content
+      label: Your Tip or Advice
+      hint: Explain the tip clearly, step by step, so someone can follow it without extra help.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: personal_experience
+      label: Have you tried this tip yourself?
+      hint: Let readers know whether this comes from your own experience.
+      type: select_one
+      options:
+      - Yes, I use this regularly
+      - Yes, I have tried it
+      - No, it's advice I've heard
       required: false
     - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: suggested_audience
+      label: Who would benefit most from this tip?
+      hint: 'Optional. Example: "Students studying for exams" or "Small business owners."'
       type: text
       options: []
       required: false
     - id: 8
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: credit_preference
+      label: How would you like to be credited?
+      hint: Choose whether your name appears next to the published tip.
+      type: select_one
+      options:
+      - Full name
+      - First name only
+      - Anonymous
+      required: true
     - id: 9
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: terms_agreement
+      label: Do you agree to let us publish this tip?
+      hint: You must accept so we can share your submission with the community.
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
+      required: true
     - id: 10
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else the editors should know about your tip.
+      type: text
       options: []
       required: false

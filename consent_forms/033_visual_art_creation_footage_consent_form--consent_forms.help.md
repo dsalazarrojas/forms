@@ -1,32 +1,36 @@
-# visual_art_creation_footage_consent_form - Help Guide
+# Visual Art Creation Footage Consent Form — Help Guide
+
 ## Purpose
-The purpose of this form is to collect the necessary information to obtain consent from artists to use their visual art creation footage.
+
+Artists use this form to give permission for their creative process to be photographed, filmed, or otherwise recorded, and for that material to be used by the requesting organization. It documents which project the footage supports, which recording formats are approved, and exactly which uses the artist allows. Galleries, schools, and production teams keep the signed form on file before any camera starts rolling.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in your Artist Name and Email (if applicable)
-2. Provide your Contact Number (if applicable)
-3. Enter the Project Details
-4. Describe the Footage you are submitting
-5. Specify the Footage Capture Method
-6. Select the type of consent you are giving
-7. If necessary, specify a Release Date and Expiration Date
-8. Add any Notes or comments (if necessary)
+1. Enter your full name and your preferred contact details.
+2. Name the project the footage is for, then describe what will be recorded — studio sessions, works in progress, interviews.
+3. Tick every recording format you approve and every use you permit.
+4. Set an earliest release date or an expiration date if you want limits; leave them blank for ongoing permission.
+5. Note any restrictions or credit requirements, then type your full name as your signature.
 
 ## Field-by-Field Explanation
-* **Artist Name (1)** (`text`, required): Enter your name as the artist submitting the visual art creation footage.
-* **Email (2)** (`email`, optional): If you have an email address associated with your artist name, enter it here. This will help us contact you if we need to discuss any further details.
-* **Contact Number (3)** (`text`, optional): If you have a contact number associated with your artist name, enter it here. This will help us contact you if we need to discuss any further details.
-* **Project Details (4)** (`text`, required): Enter a brief description of the project you are submitting the footage for.
-* **Footage Description (5)** (`text`, optional): Enter a description of the footage you are submitting. This can be as short or as long as you like.
-* **Footage Capture Method (6)** (`select_one`, optional): Select the method used to capture the footage, such as Photo, Video, Drawings/Sketches, or 3D Model.
-* **Consent (7)** (`select_multiple`, optional): Select the types of media you are giving consent to use, such as Photo, Video, Drawings/Sketches, or 3D Model.
-* **Release Date (8)** (`date`, optional): If you have a specific date in mind for when you would like to release the consent, enter it here.
-* **Expiration Date (9)** (`date`, optional): If you have an expiration date in mind for the consent, enter it here.
-* **Notes (10)** (`note`, optional): Add any additional comments or notes about the submission.
 
-## Tips
-* Ensure that you are providing accurate information about yourself and the project details.
-* Make sure to clearly describe the footage you are submitting.
-* Be specific about the types of media you are giving consent to use.
+* **Full Name of Artist** (`artist_name`, text, required): The person whose process and workspace are being recorded.
+* **Email** (`email`, email, optional): The fastest channel for questions, copies, and any later withdrawal of permission.
+* **Contact Number** (`contact_number`, text, optional): Optional phone number for day-of-shooting coordination.
+* **Project This Footage Is For** (`project_details`, text, required): The exhibition, film, course, or campaign the material supports. Consent covers only this project.
+* **What Will Be Recorded** (`footage_description`, text, required): What the cameras will see and when — e.g. "time-lapse of the mural painting, two afternoon sessions."
+* **Recording Formats Approved** (`footage_capture_method`, select_multiple, optional): Photography, video, audio, digitized sketches, or 3D scans. Tick only what you accept.
+* **Permitted Uses** (`consent`, select_multiple, required): Where the material may appear — social media, exhibitions, promotional video, educational materials, press, or your own credited portfolio.
+* **Earliest Release Date** (`release_date`, date, optional): Nothing publishes before this date — useful while a piece is unfinished or under embargo.
+* **Consent Expiration Date** (`expiration_date`, date, optional): After this date the permission ends unless renewed. Leave blank for ongoing permission.
+* **Restrictions or Credit Requirements** (`notes`, text, optional): Conditions such as "credit me as @studiohandle" or "no close-ups of unfinished client work."
+* **Signature (Type Full Name)** (`signature`, text, required): Typing your full legal name records your consent.
+* **Date of Signature** (`signature_date`, date, required): The date you signed this consent.
+
+## Before Publishing
+
+- Be clear about rights: this form records consent to be recorded and to specific uses — it does not transfer copyright in the footage or the artwork. If ownership of the recordings matters, attach an explicit rights agreement.
+- If the artwork is commissioned or owned by a client, obtain the owner's permission separately before recording it.
+- Artists under 18 cannot sign for themselves; a parent or guardian must complete this form.
+- State plainly that withdrawing consent applies going forward — material already published can be removed from controlled channels but not recalled from third parties who saved it.
+- Honor agreed credit lines in every published use; attribution obligations differ by jurisdiction, so only promise what you will deliver.

@@ -4,189 +4,199 @@ inputSchema:
     title: Parable Identification Quiz
     pages:
     - id: 1
-      name: first_page
-      label: First Page
-      hint: null
+      name: participant_name
+      label: Name (Optional)
+      hint: Leave blank to take the quiz anonymously.
       type: text
       options: []
       required: false
     - id: 2
-      name: select_one_page
-      label: Select One
-      hint: null
+      name: q1
+      label: "Question 1: A farmer scatters seed; some falls on the path, some on rocky ground, some among thorns, and some on good soil."
+      hint: Think about which parable is known for four kinds of soil.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - The Sower
+      - The Mustard Seed
+      - The Lost Sheep
+      - The Rich Fool
+      required: true
     - id: 3
-      name: select_multiple_page
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 4
-      name: date_page
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: time_page
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: note_page
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: email_page
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone_page
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: first_name
-      label: First Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: select_one_2_page
-      label: Select One 2
-      hint: null
+      name: q2
+      label: "Question 2: A traveler robbed on the road to Jericho is helped by a stranger from another region."
+      hint: Consider who stops to help the injured man.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 12
-      name: select_multiple_2_page
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
+      - The Good Samaritan
+      - The Prodigal Son
+      - The Unforgiving Servant
+      - The Persistent Widow
+      required: true
+    - id: 4
+      name: q3
+      label: "Question 3: A young man squanders his inheritance and is welcomed home by his father."
+      hint: This story is famous for a loving father and a returning son.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - The Prodigal Son
+      - The Rich Fool
+      - The Lost Coin
+      - The Two Debtors
+      required: true
+    - id: 5
+      name: q4
+      label: "Question 4: This parable compares the kingdom of heaven to a tiny seed that grows into a large plant where birds can nest."
+      hint: Think of the smallest seed mentioned in the Gospels.
+      type: select_one
+      options:
+      - The Mustard Seed
+      - The Sower
+      - The Ten Virgins
+      - The Hidden Treasure
+      required: true
+    - id: 6
+      name: q5
+      label: "Question 5: A shepherd leaves ninety-nine sheep to search for the single one that went missing."
+      hint: The focus is on the one sheep that was lost.
+      type: select_one
+      options:
+      - The Lost Sheep
+      - The Good Shepherd
+      - The Sheep and the Goats
+      - The Wise and Foolish Builders
+      required: true
+    - id: 7
+      name: q6
+      label: "Question 6: A woman loses one of her ten silver coins and searches her entire house until she finds it."
+      hint: Consider which parable features a searching woman.
+      type: select_one
+      options:
+      - The Lost Coin
+      - The Hidden Treasure
+      - The Pearl of Great Price
+      - The Great Banquet
+      required: true
+    - id: 8
+      name: q7
+      label: "Question 7: A servant whose enormous debt is forgiven refuses to forgive a much smaller debt owed to him."
+      hint: This story is about forgiveness between two servants.
+      type: select_one
+      options:
+      - The Unforgiving Servant
+      - The Two Debtors
+      - The Prodigal Son
+      - The Wheat and the Weeds
+      required: true
+    - id: 9
+      name: q8
+      label: "Question 8: A wealthy man plans to tear down his barns and build bigger ones, but his life ends that very night."
+      hint: The man's plans reveal where his treasure is.
+      type: select_one
+      options:
+      - The Rich Fool
+      - The Talents
+      - The Great Banquet
+      - The Sower
+      required: true
+    - id: 10
+      name: q9
+      label: "Question 9: Two men build houses, one on rock and one on sand; only the house on rock survives the storm."
+      hint: The difference is in the foundation.
+      type: select_one
+      options:
+      - The Wise and Foolish Builders
+      - The Ten Virgins
+      - The Good Samaritan
+      - The Persistent Widow
+      required: true
+    - id: 11
+      name: q10
+      label: "Question 10: Ten bridesmaids wait for the bridegroom; five bring extra oil for their lamps and five do not."
+      hint: Consider which half is prepared when the bridegroom arrives.
+      type: select_one
+      options:
+      - The Ten Virgins
+      - The Wheat and the Weeds
+      - The Two Debtors
+      - The Unforgiving Servant
+      required: true
+    - id: 12
+      name: q11
+      label: "Question 11: A merchant sells everything he owns to buy a single, extremely valuable pearl."
+      hint: One treasure is worth giving up everything else.
+      type: select_one
+      options:
+      - The Pearl of Great Price
+      - The Hidden Treasure
+      - The Rich Fool
+      - The Lost Sheep
+      required: true
     - id: 13
-      name: date_page
-      label: Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: q12
+      label: "Question 12: Two men go to the temple to pray — a proud Pharisee and a humble tax collector."
+      hint: This story contrasts how the two men pray.
+      type: select_one
+      options:
+      - The Pharisee and the Tax Collector
+      - The Two Debtors
+      - The Sheep and the Goats
+      - The Great Banquet
+      required: true
     - id: 14
-      name: time_page
-      label: Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: q13
+      label: "Question 13: While everyone slept, an enemy sowed weeds among the wheat in a farmer's field."
+      hint: The field contains two kinds of plants growing together.
+      type: select_one
+      options:
+      - The Wheat and the Weeds
+      - The Sower
+      - The Good Samaritan
+      - The Prodigal Son
+      required: true
     - id: 15
-      name: note_page
-      label: Note 2
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: q14
+      label: "Question 14: A man finds treasure buried in a field and joyfully sells everything he has to buy that field."
+      hint: The treasure is found by accident, but bought deliberately.
+      type: select_one
+      options:
+      - The Hidden Treasure
+      - The Pearl of Great Price
+      - The Talents
+      - The Lost Coin
+      required: true
     - id: 16
-      name: email_page
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: q15
+      label: "Question 15: Before a journey, a landowner entrusts money to his servants; they either invest it or bury it in the ground."
+      hint: This parable is about being entrusted with something valuable.
+      type: select_one
+      options:
+      - The Talents
+      - The Rich Fool
+      - The Unforgiving Servant
+      - The Ten Virgins
+      required: true
     - id: 17
-      name: phone_page
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q16
+      label: "Question 16: A widow keeps returning to an unjust judge until he finally grants her justice."
+      hint: The judge acts only because of her persistence.
+      type: select_one
+      options:
+      - The Persistent Widow
+      - The Lost Sheep
+      - The Unforgiving Servant
+      - The Two Debtors
+      required: true
     - id: 18
-      name: first_name_page
-      label: First Name 2
-      hint: null
+      name: quiz_feedback
+      label: Comments
+      hint: Optional — anything you would like to share about this quiz.
       type: text
       options: []
       required: false
     - id: 19
-      name: last_name_page
-      label: Last Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: date_page
-      label: Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: time_page
-      label: Time 3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: note_page
-      label: Note 3
-      hint: null
+      name: scoring_note
+      label: How Your Answers Are Checked
+      hint: Your answers are compared against the answer key in your study guide. This quiz is for self-assessment only and is not graded or stored by an instructor unless you choose to share it.
       type: note
-      options: []
-      required: false
-    - id: 23
-      name: email_page
-      label: Email 3
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: phone_page
-      label: Phone 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: last_name_page
-      label: Last Name 3
-      hint: null
-      type: text
       options: []
       required: false

@@ -1,180 +1,173 @@
 inputSchema:
   type: object
   properties:
-    title: professor_recommendation_form
+    title: Professor Recommendation Form
     pages:
     - id: 1
       name: student_name
-      label: student name
-      hint: null
+      label: Student Name
+      hint: The student's name exactly as it appears on their university ID or passport.
       type: text
       options: []
       required: true
     - id: 2
       name: student_id
-      label: student id
-      hint: null
+      label: Student ID
+      hint: The student's ID number as listed on their university ID or official records.
       type: number
       options: []
       required: true
     - id: 3
       name: professor_name
-      label: professor name
-      hint: null
+      label: Professor Name
+      hint: Your full name as the person writing the recommendation.
       type: text
       options: []
       required: true
     - id: 4
       name: relationship
-      label: relationship to student
-      hint: null
+      label: Relationship to Student
+      hint: Describe how you know the student, such as course professor, thesis advisor, or mentor.
       type: text
       options: []
       required: true
     - id: 5
       name: evaluation_date
-      label: evaluation date
+      label: Evaluation Date
       hint: 'Format: YYYY-MM-DD'
       type: date
       options: []
       required: false
     - id: 6
       name: recommendation
-      label: recommendation
-      hint: null
+      label: Recommendation
+      hint: Write a detailed recommendation highlighting the student's strengths, accomplishments, and fit for the opportunity.
       type: text
       options: []
       required: true
     - id: 7
       name: supporting_document
-      label: supporting document
-      hint: null
+      label: Supporting Document
+      hint: Note any document you are attaching with this recommendation, such as a resume, transcript, or work sample, since uploads are handled outside this form.
       type: note
       options: []
       required: false
     - id: 8
       name: submitter_name
-      label: submitters name
-      hint: null
+      label: Submitter Name
+      hint: Your full name, for verification and follow-up contact.
       type: text
       options: []
       required: true
     - id: 9
       name: submitter_email
-      label: submitters email
-      hint: null
+      label: Submitter Email
+      hint: Your email address so the program can reach you about the recommendation.
       type: email
       options: []
       required: true
     - id: 10
       name: submitter_phone
-      label: submitters phone
-      hint: null
+      label: Submitter Phone
+      hint: A phone number where you can be reached, if the program needs to follow up.
       type: text
       options: []
       required: false
     - id: 11
       name: submitter_institution
-      label: submitters institution
-      hint: null
+      label: Submitter Institution
+      hint: The university or organization where you currently teach.
       type: text
       options: []
       required: true
     - id: 12
       name: submitter_department
-      label: submitters department
-      hint: null
+      label: Submitter Department
+      hint: The department or program you belong to at your institution.
       type: text
       options: []
       required: false
     - id: 13
       name: submitter_position
-      label: submitters position
-      hint: null
+      label: Submitter Position
+      hint: Your academic position, such as Associate Professor or Lecturer.
       type: text
       options: []
       required: false
     - id: 14
       name: submitter_title
-      label: submitters title
-      hint: null
+      label: Submitter Title
+      hint: A professional title you hold beyond your position, if any.
       type: text
       options: []
       required: false
     - id: 15
       name: submitter_office_number
-      label: submitters office number
-      hint: null
+      label: Submitter Office Number
+      hint: Your office phone number, if the program may need to verify your identity.
       type: text
       options: []
       required: false
     - id: 16
       name: submitter_signature
-      label: submitters signature
-      hint: null
+      label: Submitter Signature
+      hint: Type your name as your electronic signature confirming you wrote this recommendation.
       type: text
       options: []
       required: false
     - id: 17
       name: submitter_comment
-      label: submitters comment
-      hint: null
+      label: Submitter Comment
+      hint: Optional additional comments about the student or their application.
       type: text
       options: []
       required: false
     - id: 18
       name: submitter_acknowledgement
-      label: submitters acknowledgement
-      hint: null
+      label: Submitter Acknowledgement
+      hint: Confirm you are submitting this recommendation voluntarily and are aware of the institution's policies on reference integrity.
       type: text
       options: []
       required: false
     - id: 19
       name: submitter_1_name
-      label: submitter 1 name
-      hint: null
+      label: Co-Submitter 1 Name
+      hint: Full name of a first co-submitter or second verifier, if the form supports multiple references.
       type: text
       options: []
       required: false
     - id: 20
       name: submitter_1_phone
-      label: submitter 1 phone
-      hint: null
+      label: Co-Submitter 1 Phone
+      hint: Phone number of the first co-submitter, if provided.
       type: text
       options: []
       required: false
     - id: 21
       name: submitter_2_name
-      label: submitter 2 name
-      hint: null
+      label: Co-Submitter 2 Name
+      hint: Full name of a second co-submitter or verifier, if applicable.
       type: text
       options: []
       required: false
     - id: 22
       name: submitter_2_phone
-      label: submitter 2 phone
-      hint: null
+      label: Co-Submitter 2 Phone
+      hint: Phone number of the second co-submitter, if provided.
       type: text
       options: []
       required: false
     - id: 23
       name: submitter_3_name
-      label: submitter 3 name
-      hint: null
+      label: Co-Submitter 3 Name
+      hint: Full name of a third co-submitter or verifier, if applicable.
       type: text
       options: []
       required: false
     - id: 24
       name: submitter_3_phone
-      label: submitter 3 phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitter_3_phone
-      label: submitter 3 phone
-      hint: null
+      label: Co-Submitter 3 Phone
+      hint: Phone number of the third co-submitter, if provided.
       type: text
       options: []
       required: false

@@ -1,90 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: kilkenny_ppn_online_training_survey
+    title: Kilkenny PPN Online Training Interest Survey
     pages:
     - id: 1
-      name: user_details
-      label: User Details
-      hint: null
+      name: group_name
+      label: Group or Organization Name
+      hint: The PPN member group you represent, if registering on its behalf.
       type: text
       options: []
       required: false
     - id: 2
-      name: course_selection
-      label: What type of online training do you want?
-      hint: null
+      name: training_topic
+      label: Training Topic of Interest
+      hint: Pick the topic your group most needs right now.
       type: select_one
       options:
-      - Option A
-      - Option B
-      - Option C
+      - Committee skills and governance
+      - Fundraising and grant applications
+      - Social media and communications
+      - Health and safety for community groups
+      - Planning and local government basics
       required: true
     - id: 3
-      name: course_type
-      label: What type of course do you want?
-      hint: null
+      name: delivery_format
+      label: Preferred Delivery Format
+      hint: How you would like the training delivered.
       type: select_one
       options:
-      - Online Course
-      - Face-to-Face
+      - Online live session
+      - Online self-paced
+      - Face-to-face
       required: true
     - id: 4
-      name: start_date
-      label: When would you like to start?
-      hint: null
+      name: earliest_start_date
+      label: Earliest Date You Could Start
+      hint: The soonest your group could take part - helps us schedule the first sessions.
       type: date
       options: []
       required: true
     - id: 5
-      name: end_date
-      label: When would you like to end?
-      hint: null
+      name: deadline_needed_by
+      label: Deadline, If Any
+      hint: Optional - leave blank unless you need the training before a specific event or funding round.
       type: date
       options: []
-      required: true
+      required: false
     - id: 6
-      name: training_location
-      label: What location would you like to attend?
-      hint: null
+      name: suitable_locations
+      label: Suitable Venues
+      hint: Select every venue that works for you; skip this if you prefer online delivery.
       type: select_multiple
       options:
-      - Location 1
-      - Location 2
-      - Location 3
-      required: true
+      - Kilkenny city centre
+      - Castlecomer
+      - Thomastown
+      - Callan
+      - Urlingford
+      required: false
     - id: 7
       name: preferred_time
-      label: What time of day do you prefer?
-      hint: null
-      type: time
-      options: []
+      label: Preferred Session Time
+      hint: When your group can realistically attend.
+      type: select_one
+      options:
+      - Weekday mornings
+      - Weekday afternoons
+      - Weekday evenings
+      - Saturdays
       required: true
     - id: 8
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: The person we should reply to about scheduling.
       type: text
       options: []
       required: true
     - id: 9
       name: contact_email
-      label: Contact E-mail
-      hint: null
+      label: Contact Email Address
+      hint: Where we will send session dates and joining instructions.
       type: email
       options: []
       required: true
     - id: 10
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Contact Phone Number
+      hint: Optional backup contact for last-minute changes.
       type: text
       options: []
       required: false
     - id: 11
       name: additional_comments
       label: Additional Comments
-      hint: null
-      type: note
+      hint: Tell us anything else - specific needs, topics within a theme, or accessibility requirements.
+      type: text
       options: []
       required: false

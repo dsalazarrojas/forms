@@ -1,201 +1,111 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: digital-platform-integration-contact-form
+    title: Digital Platform Integration Contact Form
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
+      name: your_name
+      label: Your Name
+      hint: Enter your full name so we know who to respond to.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Use an address you check regularly for updates about your request.
       type: email
       options: []
       required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
+      name: company
+      label: Company or Organization
+      hint: The organization the integration belongs to, if applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: integration_inquiry
-      label: Integration Inquiry
-      hint: null
-      type: text
-      options: []
+      name: integration_type
+      label: Integration Type
+      hint: Choose the option that best describes your request.
+      type: select_one
+      options:
+      - New integration request
+      - Troubleshoot existing integration
+      - Update or change an integration
+      - Other
       required: true
     - id: 5
-      name: submission_details
-      label: Submission Details
-      hint: null
+      name: source_platform
+      label: Source Platform
+      hint: The platform the data comes from, for example a CRM, form builder, or website.
       type: text
       options: []
       required: true
     - id: 6
-      name: comments
-      label: Comments
-      hint: null
+      name: target_platform
+      label: Target Platform
+      hint: The platform the data should be sent to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - Chat Jimmy
-      - John Doe
-      - Jane Doe
+      name: description
+      label: Describe the Issue or Request
+      hint: Explain what you are trying to accomplish or what is not working.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - jotform
-      required: true
+      name: expected_vs_actual
+      label: Expected vs. Actual Behavior
+      hint: What did you expect to happen, and what actually happened instead?
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_multiple
-      options:
-      - John Smith
-      - Jane Doe
+      name: error_details
+      label: Error Messages or Logs
+      hint: Paste any error text or status messages you saw. Do not include passwords or API keys.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: true
+      name: priority
+      label: Priority
+      hint: How urgent is this request for your team?
+      type: select_one
+      options:
+      - Low
+      - Normal
+      - High
+      - Urgent
+      required: false
     - id: 11
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: true
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How would you prefer us to reach you about this request?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Video call
+      required: false
     - id: 12
-      name: submitted_to
-      label: Submitted To
-      hint: null
-      type: select_one
-      options:
-      - IT Department
-      - Sales Department
-      required: true
-    - id: 13
-      name: submitted_by_tool
-      label: Submitted By Tool
-      hint: null
-      type: select_one
-      options:
-      - Custom Form
-      - Jotform
-      - Other
-      required: true
-    - id: 14
-      name: submitted_to_tool
-      label: Submitted To Tool
-      hint: null
-      type: select_one
-      options:
-      - Custom Form
-      - Jotform
-      required: false
-    - id: 15
-      name: submitted_to_tool_api_version
-      label: Submitted To Tool API version
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: submitted_to_tool_api_status
-      label: Submitted To Tool API status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submission_status
-      label: Submission Status
-      hint: null
-      type: select_one
-      options:
-      - New
-      - In Progress
-      - Done
-      required: false
-    - id: 19
-      name: submitted_by_tool_api_url
-      label: Submitted By Tool API URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submitted_to_tool_api_url
-      label: Submitted To Tool API URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitted_to_tool_api_version
-      label: Submitted To Tool API Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitted_to_tool_api_version_major
-      label: Submitted To Tool API major version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_to_tool_api_minor
-      label: Submitted To Tool API minor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitted_to_tool_api_patch
-      label: Submitted To Tool API patch
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted_to_tool_api_commit
-      label: Submitted To Tool API commit
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else that could help us resolve your request.
       type: text
       options: []
       required: false

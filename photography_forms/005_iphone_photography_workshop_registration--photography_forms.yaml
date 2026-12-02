@@ -1,167 +1,64 @@
 inputSchema:
   type: object
   properties:
-    title: IPhone-Photography-Workshop-Registration
+    title: Apple iPhone Photography Workshop Registration
     pages:
     - id: 1
-      name: session_time
-      label: Session Time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: attendee_details
-      label: Attendee Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it should appear on the workshop roster.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Enter the email where you want to receive confirmation and class materials.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter your phone number in case the instructor needs to reach you on the day of the workshop.
       type: text
       options: []
       required: false
     - id: 4
-      name: preferred_time
-      label: Preferred Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
       name: session_date
       label: Session Date
-      hint: null
+      hint: Select the date of the workshop session you plan to attend.
       type: date
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 5
       name: session_time
       label: Session Time
-      hint: null
+      hint: Select the start time of the workshop session.
       type: time
       options: []
-      required: false
-    - id: 10
-      name: preferred_session_time
-      label: Preferred Session Time
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 6
+      name: attendees_count
+      label: Number of Attendees
+      hint: Enter how many people are registering together, including yourself.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: experience_level
+      label: Photography Experience
+      hint: Select the option that best describes your experience with iPhone photography.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: preferred_session_date
-      label: Preferred Session Date
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: preferred_session_time
-      label: Preferred Session Time
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: attendee_list
-      label: Attendee List
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: attendee_list_2
-      label: Attendee List 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: attendee_list_3
-      label: Attendee List 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: attendee_list_4
-      label: Attendee List 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: attendee_list_5
-      label: Attendee List 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: attendee_list_6
-      label: Attendee List 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: attendee_list_7
-      label: Attendee List 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: attendee_list_8
-      label: Attendee List 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: attendee_list_9
-      label: Attendee List 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: attendee_list_10
-      label: Attendee List 10
-      hint: null
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 8
+      name: questions
+      label: Questions or Notes
+      hint: Add any questions, accessibility needs, or other notes for the instructor.
       type: text
       options: []
       required: false

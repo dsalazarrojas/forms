@@ -1,44 +1,35 @@
 # Halloween Costume Contest Voting Form - Help Guide
 ## Purpose
-The Halloween Costume Contest Voting Form is designed to collect user input for the Halloween costume contest. This form will help us understand user opinions and preferences on various aspects of the contest.
+
+This form collects ballots from guests at a Halloween costume contest so the organizers can tally who won. Voters use it to name the costume that deserves the top prize, pick any other costumes they enjoyed, and leave optional contact details in case a ballot is drawn or verification is needed. It is meant for attendees casting a vote, not for contestants registering their entry.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your first name in the "first_name" field.
-2. Fill in your last name in the "last_name" field.
-3. Enter your age in the "age" field.
-4. Select your best costume choice from the "best_costume" field.
-5. Select other costumes you liked from the "other_costumes" field.
-6. Choose a date for the contest from the "voting_date" field.
-7. Choose a time for the contest from the "voting_time" field.
-8. Enter any additional notes about the contest in the "notes" field.
-9. Enter your email address in the "email" field.
-10. Enter your phone number in the "phone_number" field.
-11. Select your best category choice from the "best_category" field.
-12. Select other characters you enjoyed from the "other_characters" field.
-13. Select your favorite color from the "favorite_color" field.
-14. Select your favorite haunted house from the "favorite_haunted_house" field.
-15. Select the least favorite haunted house from the "least_favorite_haunted_house" field.
-16. Select the least favorite costume from the "least_favorite_costume" field.
+1. **Enter your first and last name**: Add your name so the committee can verify your ballot. Leave both blank to vote anonymously.
+2. **Enter your email address**: Optional — only used if your ballot is drawn or the contest rules ask for a verifiable vote.
+3. **Enter your age**: Optional, for contest demographic reporting.
+4. **Choose the best costume**: Select the category that describes the costume you think should win the top prize.
+5. **Select other costumes you liked**: Optional — pick any other costume categories that caught your eye.
+6. **Pick the best entrant category**: Optional — tell us which group of entrants impressed you most.
+7. **Add any comments**: Optional — share any other feedback about the contest or the costumes.
 
 ## Field-by-Field Explanation
 
-* **first_name** (`first_name`, text, required): Enter your first name.
-* **last_name** (`last_name`, text, required): Enter your last name.
-* **age** (`age`, number, required): Enter your age.
-* **best_costume** (`best_costume`, select_one, required): Select your best costume.
-* **other_costumes** (`other_costumes`, select_multiple, required): Select other costumes you liked.
-* **voting_date** (`voting_date`, date, required): Choose a date for the contest.
-* **voting_time** (`voting_time`, time, required): Choose a time for the contest.
-* **notes** (`notes`, note, required): Enter any additional notes about the contest.
-* **email** (`email`, email, required): Enter your email address.
-* **phone_number** (`phone_number`, text, required): Enter your phone number.
-* **best_category** (`best_category`, select_one, required): Select your best category.
-* **other_characters** (`other_characters`, select_multiple, required): Select other characters you enjoyed.
-* **favorite_color** (`favorite_color`, select_multiple, required): Select your favorite color.
-* **favorite_haunted_house** (`favorite_haunted_house`, select_multiple, required): Select your favorite haunted house.
-* **least_favorite_haunted_house** (`least_favorite_haunted_house`, select_multiple, required): Select the least favorite haunted house.
-* **least_favorite_costume** (`least_favorite_costume`, select_multiple, required): Select the least favorite costume.
+* **First Name** (Optional): Your first name. Leave blank to vote anonymously.
+* **Last Name** (Optional): Your last name. Leave blank to vote anonymously.
+* **Email Address** (Optional): Only used to contact you if your ballot is drawn or the contest rules require a verifiable vote.
+* **Age** (Optional): Your age, for contest demographic reporting.
+* **Best Costume** (Required): Choose the costume that deserves the top prize.
+* **Other Costumes You Liked** (Optional): Select any other costumes that caught your eye.
+* **Best Entrant Category** (Optional): Pick the entrant category that impressed you most.
+* **Additional Comments** (Optional): Add any other feedback about the contest or the costumes.
 
-Note: This form is for internal use only and is not intended for public use. Please fill in the form carefully and accurately to ensure that your input is recorded correctly.
+## Before Publishing
+
+Before going live, replace the Best Costume and Other Costumes options with the actual prize categories your contest awards (for example, contestant names or entry numbers if you award per-entry prizes instead of category prizes). Decide whether ballots may be anonymous — if your rules require a verifiable vote, make First Name and Email Address required. If children are allowed to vote, consider how you will handle contact details and privacy for minors, and do not collect more information than your contest rules require.
+
+## Tips
+
+* Cast one ballot per person to keep the tally fair.
+* Re-check the prize categories before publishing so voters choose from the same options the judges use.
+* Keep optional fields optional — contact details should never be required for an anonymous vote.

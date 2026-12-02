@@ -1,54 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: environmentalimpactdisclosurereportform
+    title: Environmental Impact Disclosure Report Form
     pages:
     - id: 1
-      name: environmentalimpactdisclosurereportformpage
-      label: Environmental Impact Disclosure Report Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: environmentalimpactdisclosurereportformpage
-      label: Environmental Impact Disclosure Report Form Template
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: projectdetails
       label: Project Details
-      hint: null
+      hint: Describe the project, including its purpose and scope.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: companyinformation
+      label: Company Information
+      hint: The name and address of the company responsible for the project.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contactinformation
+      label: Contact Information
+      hint: The name and email or phone number of the contact person for this report.
       type: text
       options: []
       required: true
     - id: 4
-      name: companyinformation
-      label: Company Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contactinformation
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: projectlocation
       label: Project Location
-      hint: null
+      hint: The specific location of the project, such as an address or a site description.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 5
       name: projecttype
       label: Project Type
-      hint: null
+      hint: Choose the category that best describes the project.
       type: select_one
       options:
       - construction
@@ -60,50 +46,48 @@ inputSchema:
       - waste management
       - other
       required: true
-    - id: 8
+    - id: 6
       name: startdate
       label: Start Date
-      hint: null
+      hint: The date the project started.
       type: date
+      options: []
+      required: true
+    - id: 7
+      name: enddate
+      label: End Date
+      hint: The date the project ended or is expected to end. Leave blank if it is not yet known.
+      type: date
+      options: []
+      required: false
+    - id: 8
+      name: environmentalimpact
+      label: Environmental Impact
+      hint: Describe the project's actual or potential effects on the environment, such as on air, water, soil, or wildlife.
+      type: text
       options: []
       required: true
     - id: 9
-      name: enddate
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 10
-      name: environmentalimpact
-      label: Environmental Impact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
       name: measures
-      label: Measures
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: comments
-      label: Comments
-      hint: null
+      label: Mitigation Measures
+      hint: Describe any measures taken or planned to reduce the environmental impact, such as pollution controls or waste handling.
       type: text
       options: []
       required: false
-    - id: 13
+    - id: 10
       name: projectstatus
       label: Project Status
-      hint: null
+      hint: The current status of the project.
       type: select_one
       options:
       - active
       - completed
       - cancelled
       required: true
+    - id: 11
+      name: comments
+      label: Comments
+      hint: Any additional observations about the project or its environmental impact.
+      type: text
+      options: []
+      required: false

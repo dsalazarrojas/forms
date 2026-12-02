@@ -1,131 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: Sustaining Capex Expression Of Interest
+    title: Sustaining Capex Expression of Interest
     pages:
     - id: 1
+      name: project_name
+      label: Project name
+      hint: Enter a short name for the capital project.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: department
+      label: Department
+      hint: Optional. Choose the department proposing the project.
+      type: select_one
+      options:
+      - Operations
+      - Maintenance
+      - Engineering
+      - Facilities
+      - IT
+      - Other
+      required: false
+    - id: 3
       name: project_idea
-      label: project_idea
-      hint: null
+      label: Project description
+      hint: Describe what the project involves and what asset it will sustain.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: justification
+      label: Justification for the investment
+      hint: Explain why this expenditure is needed and why it should be approved now.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: estimated_budget
+      label: Estimated budget
+      hint: Enter the estimated total cost of the project.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: budget_category
+      label: Budget category
+      hint: Choose the category that best fits the expenditure.
+      type: select_one
+      options:
+      - Replacement
+      - Repair and maintenance
+      - Upgrade
+      - Regulatory requirement
+      - Other
+      required: true
+    - id: 7
+      name: business_case
+      label: What does this investment support?
+      hint: Select all the benefits this investment is expected to deliver.
+      type: select_multiple
+      options:
+      - Equipment replacement
+      - Reducing downtime
+      - Safety improvements
+      - Compliance
+      - Efficiency gains
+      - Extending asset life
+      required: true
+    - id: 8
+      name: cost_centre
+      label: Cost centre
+      hint: Optional. Enter the cost centre that would fund the project.
       type: text
       options: []
       required: false
-    - id: 2
-      name: budget
-      label: budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: justification
-      label: justification
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: department
-      label: department
-      hint: null
-      type: select_one
-      options:
-      - department A
-      - department B
-      required: false
-    - id: 5
-      name: business_case
-      label: business_case
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: cost_centre
-      label: cost_centre
-      hint: null
-      type: select_one
-      options:
-      - cost centre A
-      - cost centre B
-      required: false
-    - id: 7
-      name: justification
-      label: justification
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: business_case
-      label: business_case
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 9
-      name: project_idea
-      label: project_idea
-      hint: null
+      name: project_location
+      label: Project location
+      hint: Optional. Enter the site or building where the project will take place.
       type: text
       options: []
       required: false
     - id: 10
       name: project_team
-      label: project_team
-      hint: null
-      type: select_one
-      options:
-      - team A
-      - team B
-      required: false
-    - id: 11
-      name: project_location
-      label: project_location
-      hint: null
-      type: select_one
-      options:
-      - location A
-      - location B
-      required: false
-    - id: 12
-      name: project_status
-      label: project_status
-      hint: null
-      type: select_one
-      options:
-      - status A
-      - status B
-      required: false
-    - id: 13
-      name: budget_category
-      label: budget_category
-      hint: null
-      type: select_multiple
-      options:
-      - category1
-      - category2
-      - category3
-      required: false
-    - id: 14
-      name: project_justification
-      label: project_justification
-      hint: null
-      type: note
+      label: Project team or lead
+      hint: Optional. Enter the name of the person or team who will manage the project.
+      type: text
       options: []
       required: false
-    - id: 15
-      name: project_rationale
-      label: project_rationale
-      hint: null
+    - id: 11
+      name: expected_timeline
+      label: Expected start timing
+      hint: Optional. Choose when the project is expected to start.
       type: select_one
       options:
-      - rationale A
-      - rationale B
+      - Within 3 months
+      - 3 to 6 months
+      - 6 to 12 months
+      - More than 12 months
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional notes
+      hint: Optional. Add any other information reviewers should consider.
+      type: text
+      options: []
       required: false

@@ -1,67 +1,54 @@
-<thinking> 
-To create a user-facing help guide for this form, I'll first need to determine the purpose and scope of the "Content Engagement Monthly Metrics Report" form. Based on the input schema, it appears that this form is used to collect and analyze content engagement metrics for a specific month and year. This form likely serves as a means to track and report on various content-related metrics such as total content pieces published, social media posts, videos, and engagement metrics like likes, shares, comments, etc.
-
-To confirm, let's review the fields included in the form:
-
-* Report Month: A select-one field to choose the specific month (January 2026 to December 2026) for which the report is being generated.
-* Report Year: A required field to specify the year for which the report is being generated.
-* Prepared By: A text field to record the name of the person preparing the report.
-* Department: A select-one field to specify the department responsible for preparing the report (Marketing, Content, Social Media, Analytics, or Management).
-* Report Date: A date field to record the date the report was prepared.
-* Content-related fields (Total Content Pieces, Blog Posts, Social Media Posts, Videos, etc.): These fields seem to collect metrics related to content engagement, such as total content pieces published, blog posts, social media posts, and videos.
-* Engagement metrics (likes, shares, comments, etc.): These fields are likely used to track engagement on various social media platforms and content-related activities.
-* Key Insights, Recommendations, and Goals for Next Month: These fields are used to capture the report's author's analysis and recommendations for future improvements.
-
-The purpose of this form is to gather information for a comprehensive content engagement report that provides insights into content performance, engagement metrics, and areas for improvement. This report will serve as a reference for the department and individuals responsible for creating and publishing content.
-
-With this purpose and scope in mind, here is the user-facing help guide for this form:
-
 # Content Engagement Monthly Metrics Report - Help Guide
 ## Purpose
-The Content Engagement Monthly Metrics Report is a form used to collect and analyze content engagement metrics for a specific month and year. This report provides insights into content performance, engagement metrics, and areas for improvement.
+The Content Engagement Monthly Metrics Report collects the content and engagement numbers a marketing or content team needs to summarize how its content performed during a month. It records how much content was published, website traffic, social media and email engagement, conversions and leads, and the team's analysis of what worked and what to do next. A team member prepares it each month so leadership can track performance and set the next month's targets.
 
 ## How To Complete This Form
-1. Select the report month and year for which you want to generate the report.
-2. Choose the department responsible for preparing the report.
-3. Enter the date the report was prepared.
-4. Enter the number of content pieces published, blog posts, social media posts, and videos for the selected month.
-5. Enter engagement metrics for various social media platforms (likes, shares, comments, etc.).
-6. Enter any key insights you gained from analyzing the report.
-7. Provide recommendations for future improvements.
-8. Set goals for the next month.
+1. Select the report month and enter the report year, then enter your name, your department, and the date the report was prepared.
+2. Enter the volume of content published: total pieces, blog posts, social media posts, and videos.
+3. Enter the website metrics: total visits, unique visitors, page views, average time on page, and bounce rate.
+4. Enter the social and email engagement numbers for each platform your team tracks.
+5. Enter the conversion rate and number of leads generated.
+6. Name your top- and lowest-performing content, and enter the month-over-month growth percentage.
+7. Summarize key insights, your recommendations, and the goals for next month.
 
 ## Field-by-Field Explanation
 
-* **Report Month**: Select the specific month for which you want to generate the report. This field is required.
-* **Report Year**: Enter the year for which the report is being generated. This field is required.
-* **Prepared By**: Enter your name as the person preparing the report. This field is required.
-* **Department**: Select the department responsible for preparing the report. This field is required.
-* **Report Date**: Enter the date the report was prepared. This field is required.
-* **Total Content Pieces**: Enter the total number of content pieces published for the selected month. 
-*   **Blog Posts Published**: Enter the number of blog posts published.
-*   **Social Media Posts Published**: Enter the number of social media posts published.
-*   **Videos Published**: Enter the number of videos published.
-*   **Total Website Visits**: Enter the total website visits for the selected month.
-*   **Unique Visitors**: Enter the number of unique visitors.
-*   **Page Views**: Enter the total page views.
-*   **Average Time on Page**: Enter the average time in minutes spent on the page.
-*   **Bounce Rate**: Enter the percentage bounce rate.
-*   **Total Social Engagements**: Enter the total number of social engagements (likes, shares, comments, etc.).
-*   **Facebook Likes**: Enter the number of Facebook likes.
-*   **Facebook Shares**: Enter the number of Facebook shares.
-*   **Instagram Likes**: Enter the number of Instagram likes.
-*   **Instagram Comments**: Enter the number of Instagram comments.
-*   **Twitter Engagements**: Enter the total Twitter engagements (retweets, likes, etc.).
-*   **LinkedIn Engagements**: Enter the total LinkedIn engagements (reactions, comments, etc.).
-*   **Email Opens**: Enter the number of email opens.
-*   **Email Clicks**: Enter the number of email clicks.
-*   **Conversion Rate**: Enter the percentage conversion rate.
-*   **Leads Generated**: Enter the number of new leads.
-*   **Top Performing Content**: Briefly describe which content performed best.
-*   **Lowest Performing Content**: Briefly describe which content performed worst.
-*   **Month Over Month Growth**: Enter the percentage change from last month.
-*   **Key Insights**: Provide any key insights gained from analyzing the report.
-*   **Recommendations**: Provide recommendations for future improvements.
-*   **Goals for Next Month**: Enter your targets and goals for the next month.
+* **Report Month**: Select the month this report covers.
+* **Report Year**: Enter the year this report covers.
+* **Prepared By**: The name of the person preparing the report.
+* **Department**: The department preparing the report (Marketing, Content, Social Media, Analytics, or Management).
+* **Report Date**: The date the report was prepared.
+* **Total Content Pieces Published**: The number of content pieces published during the month.
+* **Blog Posts Published**: The number of blog posts published.
+* **Social Media Posts Published**: The number of social media posts published.
+* **Videos Published**: The number of videos published.
+* **Total Website Visits**: Total website traffic for the month.
+* **Unique Visitors**: The number of unique visitors.
+* **Page Views**: The total number of page views.
+* **Average Time on Page**: The average time, in minutes, spent on the page.
+* **Bounce Rate**: The percentage bounce rate.
+* **Total Social Engagements**: The total number of social engagements (likes, shares, comments, and similar).
+* **Facebook Likes**: The number of Facebook likes.
+* **Facebook Shares**: The number of Facebook shares.
+* **Instagram Likes**: The number of Instagram likes.
+* **Instagram Comments**: The number of Instagram comments.
+* **Twitter Engagements**: Total Twitter engagements (retweets and likes).
+* **LinkedIn Engagements**: Total LinkedIn engagements (reactions and comments).
+* **Email Opens**: The number of email opens.
+* **Email Clicks**: The number of email clicks.
+* **Conversion Rate**: The percentage conversion rate.
+* **Leads Generated**: The number of new leads.
+* **Top Performing Content**: A brief description of which content performed best.
+* **Lowest Performing Content**: A brief description of which content performed worst.
+* **Month Over Month Growth**: The percentage change from the previous month.
+* **Key Insights**: What the team learned from the data this month.
+* **Recommendations**: Actions recommended for the coming month.
+* **Goals for Next Month**: The targets for the next month.
 
-By following these steps and explanations, you should be able to generate a comprehensive content engagement report for your department. If you have any questions or need further assistance, please don't hesitate to reach out to us.
+## Before publishing
+
+* Report only numbers that come from your actual analytics sources (web analytics, social platform insights, and email tools). Do not estimate or fabricate figures — leadership decisions and targets will be based on this report.
+* Keep your metric definitions consistent from month to month (for example, what counts as a "unique visitor" or a "visit"), and state any definition changes clearly so the data stays comparable.
+* If this report is shared internally or externally, check whether the data is considered confidential and restrict access accordingly before publishing.
+* The platform breakdowns (Facebook, Instagram, Twitter, LinkedIn, email) should be updated to reflect the channels your team actually uses, and the report month list should be kept current as the year rolls over.
+* "Month over month growth" should be calculated from the same metric in the previous month; make sure the basis is clear so the percentage is not misinterpreted.

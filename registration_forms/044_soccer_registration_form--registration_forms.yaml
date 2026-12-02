@@ -1,47 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: Soccer Registration Form
+    title: Soccer Player Registration Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: player_first_name
+      label: Player First Name
+      hint: The first name of the player being registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: player_last_name
+      label: Player Last Name
+      hint: The last name of the player being registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: birth_date
       label: Birth Date
-      hint: null
+      hint: Used to place the player in the correct age division.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Name of the adult responsible for the player.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Parent or Guardian Email
+      hint: Where the team sends practice schedules and updates.
       type: email
       options: []
-      required: false
-    - id: 5
-      name: contact_phone_number
-      label: Contact Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: address
-      label: Address
-      hint: null
+      name: contact_phone_number
+      label: Parent or Guardian Phone Number
+      hint: A phone number where the team can reach the guardian.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: address
+      label: Home Address
+      hint: Home address used for league registration and records.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: jersey_size
+      label: Jersey Size
+      hint: Select the player's jersey size for this season.
+      type: select_one
+      options:
+      - Youth Small
+      - Youth Medium
+      - Youth Large
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      required: true

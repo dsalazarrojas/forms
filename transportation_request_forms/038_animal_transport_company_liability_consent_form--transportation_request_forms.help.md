@@ -29,7 +29,7 @@ To complete the form, please follow these steps:
 * **Pickup Date** (`pickup_date`, date, required): Enter the date of the pickup.
 * **Pickup Time** (`pickup_time`, time, required): Enter the time of the pickup.
 * **Transport Type** (`transport_type`, select_one, required): Choose the type of transport from the provided options.
-* **Species** (`special_requirements`, text, optional): Enter any special transport requirements.
+* **Special Transport Requirements** (`special_requirements`, text, optional): Enter any special transport requirements.
 * **Medical Conditions** (`medical_conditions`, text, optional): Enter any health issues or medical conditions of your pet.
 * **Current Medications** (`current_medications`, text, optional): Enter any medications your pet is currently taking.
 * **Allergies or Sensitivities** (`allergies_or_sensitivities`, text, optional): Enter any known allergies or sensitivities of your pet.
@@ -49,3 +49,11 @@ To complete the form, please follow these steps:
 - Review the form carefully before submitting it.
 - If you are unsure about any section, ask for clarification.
 - Ensure all required fields are filled in correctly.
+
+## Before publishing
+
+* **Have the waiver reviewed.** The liability waiver, risk acknowledgment, and care-standards agreements are legal documents. Have them reviewed by a qualified attorney before publishing, and confirm the form is filled out by the person with legal authority to sign for the animal (the owner or their authorized agent).
+* **Don't claim this form alone releases liability.** Consent and waiver fields do not, by themselves, make a release legally enforceable or exempt your company from applicable animal-welfare laws and professional care standards. State the actual limits of your liability policy, not a blanket release.
+* **Verify veterinary clearance is real.** The "Veterinary Clearance for Transport" answer is self-reported. If an animal is booked with "Pending" or "No," require the actual health documentation before transport rather than relying on the checkbox.
+* **Check route-specific requirements.** Cross-border, interstate, and air transport can require health certificates, import/export permits, or species-specific restrictions (especially for exotic animals). Confirm your transport types are compliant before offering them on this form.
+* **Keep records for the journey.** Retain the completed consent form, emergency contact, and veterinary information with the shipment so handlers and any authorities have them available during transport.

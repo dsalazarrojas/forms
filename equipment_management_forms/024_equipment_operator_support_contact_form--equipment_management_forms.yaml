@@ -1,188 +1,115 @@
+# Equipment Operator Support Contact Form
 inputSchema:
   type: object
   properties:
-    title: equipment_operator_support_contact_form
+    title: Equipment Operator Support Request Form
     pages:
     - id: 1
-      name: operator_info
-      label: Operator Info
-      hint: null
+      name: form_header
+      label: Equipment Operator Support Request
+      hint: Tell us about the machine problem and how to reach you - one submission per issue.
       type: text
       options: []
       required: false
     - id: 2
-      name: equipment_info
-      label: Equipment Info
-      hint: null
+      name: operator_name
+      label: Your name
+      hint: Who is reporting the problem, so follow-up questions go to the right person.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: support_type
-      label: Support Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_email
+      label: Email address
+      hint: Where status updates about your request will be sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: urgency_level
-      label: Urgency Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
+      name: contact_number
+      label: Phone number
+      hint: Optional, but lets the team call when a quick conversation beats email.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: file_upload_1
-      label: File Upload 1
-      hint: null
-      type: text
-      options: []
+      name: preferred_contact_method
+      label: Preferred contact method
+      hint: How should we reach you first?
+      type: select_one
+      options:
+      - Phone call
+      - Text message
+      - Email
       required: false
     - id: 6
-      name: file_upload_2
-      label: File Upload 2
-      hint: null
+      name: best_time_to_reach
+      label: Best time to reach you
+      hint: For example "2pm-4pm" or "after shift change at 5".
       type: text
       options: []
       required: false
     - id: 7
-      name: support_type_options
-      label: Support Type
-      hint: null
-      type: select_multiple
-      options:
-      - phone
-      - text
-      - email
-      - other
-      required: false
-    - id: 8
       name: equipment_id
-      label: Equipment ID
-      hint: null
-      type: number
+      label: Equipment ID or asset tag
+      hint: The number stamped on the machine that links this report to its service history.
+      type: text
       options: []
       required: false
+    - id: 8
+      name: equipment_type
+      label: Equipment type
+      hint: What kind of machine is it - forklift, excavator, conveyor, generator?
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: equipment_name
+      label: Make and model
+      hint: Helps the dispatcher bring the right parts and manuals.
       type: text
       options: []
       required: false
     - id: 10
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: support_details
-      label: Support Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: file_upload_3
-      label: File Upload 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: support_details_2
-      label: Support Details 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: operator_name
-      label: Operator Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: operator_contact_number
-      label: Operator Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: equipment_name
-      label: Equipment Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: equipment_location
-      label: Equipment Location
-      hint: null
+      label: Where the equipment is located
+      hint: Site, building, or area so nobody wastes a trip searching for the unit.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: equipment_type
-      label: Equipment Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: support_type_2
-      label: Support Type 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: support_description
-      label: Support Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
+      required: true
+    - id: 11
       name: equipment_condition
-      label: Equipment Condition
-      hint: null
+      label: Current equipment condition
+      hint: Pick the option that matches the machine's state right now.
+      type: select_one
+      options:
+      - Running with issues
+      - Partially functional
+      - Not operational
+      - Unsafe to operate
+      required: true
+    - id: 12
+      name: urgency_level
+      label: How urgent is this?
+      hint: Sets response priority - reserve Critical for safety risks or total work stoppage.
+      type: select_one
+      options:
+      - Low - schedule when convenient
+      - Medium - affecting productivity
+      - High - work stopped
+      - Critical - safety risk
+      required: true
+    - id: 13
+      name: support_description
+      label: Describe the problem
+      hint: Symptoms, when they started, error codes shown, and what you were doing when it happened.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: support_details_3
-      label: Support Details 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: file_upload_4
-      label: File Upload 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: file_upload_5
-      label: File Upload 5
-      hint: null
+      required: true
+    - id: 14
+      name: attachment_reference
+      label: Photo or file references
+      hint: Filenames of photos or documents you are sending with this request, if any.
       type: text
       options: []
       required: false

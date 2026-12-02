@@ -1,189 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: teacher_gift_certificate_order_form
+    title: Teacher Gift Certificate Order Form
     pages:
     - id: 1
-      name: first_name
-      label: first_name
-      hint: null
-      type: text
+      name: order_intro
+      label: Order Overview
+      hint: Use this form to order a gift certificate for a teacher. Provide your details, the teacher's information, and the certificate options you want.
+      type: note
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: last_name
-      hint: null
+      name: purchaser_first_name
+      label: Your First Name
+      hint: The first name of the person placing this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: teacher_name
-      label: teacher_name
-      hint: null
+      name: purchaser_last_name
+      label: Your Last Name
+      hint: The last name of the person placing this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: gift_certificate_type
-      label: gift_certificate_type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: purchaser_email
+      label: Your Email
+      hint: Your email address for the order confirmation and receipt.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: gift_certificate_value
-      label: gift_certificate_value
-      hint: null
-      type: number
+      name: purchaser_phone
+      label: Your Phone Number
+      hint: Optional. A phone number in case we need to contact you about this order.
+      type: text
       options: []
       required: false
     - id: 6
-      name: recipient_address
-      label: recipient_address
-      hint: null
+      name: teacher_name
+      label: Teacher Name
+      hint: The name of the teacher the gift certificate is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: recipient_city
-      label: recipient_city
-      hint: null
+      name: teacher_school_name
+      label: School Name
+      hint: The name of the school where the teacher works.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: recipient_state
-      label: recipient_state
-      hint: null
+      name: teacher_grade_level
+      label: Teacher's Grade Level or Subject
+      hint: Optional. The grade level or subject the teacher teaches, to help us route delivery.
       type: text
       options: []
       required: false
     - id: 9
-      name: recipient_postal_code
-      label: recipient_postal_code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: recipient_phone
-      label: recipient_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: teacher_school_name
-      label: teacher_school_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: teacher_email
-      label: teacher_email
-      hint: null
+      label: Teacher's Email
+      hint: The teacher's email address where the gift certificate can be sent.
       type: email
       options: []
       required: false
-    - id: 13
-      name: teacher_email_type
-      label: teacher_email_type
-      hint: null
+    - id: 10
+      name: gift_certificate_type
+      label: Gift Certificate Type
+      hint: Choose whether you want a digital certificate or a physical one.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Digital
+      - Physical
+      required: true
+    - id: 11
+      name: gift_certificate_value
+      label: Gift Certificate Value
+      hint: The dollar amount you want to load on the certificate.
+      type: number
+      options: []
+      required: true
+    - id: 12
+      name: gift_message
+      label: Gift Message
+      hint: A short message to include with the gift certificate.
+      type: text
+      options: []
       required: false
+    - id: 13
+      name: recipient_name
+      label: Recipient Name
+      hint: The name of the person or school office that should receive the certificate.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: teacher_school_name
-      label: teacher_school_name
-      hint: null
+      name: recipient_address
+      label: Delivery Address
+      hint: The street address for delivery. Leave blank if you will pick up the certificate.
       type: text
       options: []
       required: false
     - id: 15
-      name: teacher_email
-      label: teacher_email
-      hint: null
-      type: email
+      name: recipient_city
+      label: Delivery City
+      hint: The city for delivery.
+      type: text
       options: []
       required: false
     - id: 16
-      name: teacher_department
-      label: teacher_department
-      hint: null
+      name: recipient_state
+      label: Delivery State
+      hint: The state for delivery.
       type: text
       options: []
       required: false
     - id: 17
-      name: teacher_grade_level
-      label: teacher_grade_level
-      hint: null
+      name: recipient_postal_code
+      label: Delivery Postal Code
+      hint: The ZIP or postal code for delivery.
       type: text
       options: []
       required: false
     - id: 18
-      name: gift_message
-      label: gift_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
       name: order_date
-      label: order_date
-      hint: null
+      label: Order Date
+      hint: The date this order is being placed.
       type: date
       options: []
       required: false
-    - id: 20
-      name: order_time
-      label: order_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: gift_certificate_number
-      label: gift_certificate_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: gift_certificate_total_amount
-      label: gift_certificate_total_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: gift_certificate_message
-      label: gift_certificate_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
+    - id: 19
       name: order_comments
-      label: order_comments
-      hint: null
+      label: Order Comments
+      hint: Optional. Any special instructions or additional details about this order.
       type: text
       options: []
-      required: false
-    - id: 25
-      name: submit
-      label: submit
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

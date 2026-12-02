@@ -1,190 +1,169 @@
 inputSchema:
   type: object
   properties:
-    title: plumbing_services_billing_form
+    title: Plumbing Service Billing Record
     pages:
     - id: 1
       name: client_name
       label: Client Name
-      hint: null
+      hint: Full name of the client.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: service_type
-      label: Service Type
-      hint: null
-      type: select_one
-      options:
-      - Drain Cleaning
-      - Leaking Valve
-      - Leaking Water Heater
-      - Leaking Faucet
-      required: false
-    - id: 3
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - Bank Transfer
-      - Credit Card
-      - Check
-      required: false
-    - id: 4
-      name: service_date
-      label: Service Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: service_time
-      label: Service Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: total_charges
-      label: Total Charges
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: payment_method_other
-      label: Payment Method Other
-      hint: If not listed above, enter method used
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: Email
-      hint: null
+      name: client_email
+      label: Client Email
+      hint: Email address to send the invoice and receipt to, if available.
       type: email
       options: []
       required: false
+    - id: 3
+      name: client_phone
+      label: Client Phone
+      hint: Best phone number to reach the client about this job.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: service_address
+      label: Service Address
+      hint: Street address where the service was performed.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: service_city
+      label: City
+      hint: City where the service was performed.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: service_state
+      label: State
+      hint: State where the service was performed.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: service_zip
+      label: ZIP Code
+      hint: ZIP or postal code of the service address.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: service_date
+      label: Service Date
+      hint: Date the service was performed.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: service_time
+      label: Service Time
+      hint: Time of day the service was performed, if known.
+      type: time
+      options: []
+      required: false
+    - id: 10
+      name: service_type
+      label: Service Type
+      hint: Select the category that best describes the work performed.
+      type: select_one
+      options:
+      - Drain Cleaning
+      - Faucet Repair or Replacement
+      - Water Heater Repair or Installation
+      - Leaking Pipe Repair
+      - Toilet Repair or Installation
+      - Sewer Line Repair
+      - Fixture Installation
+      - Other
+      required: true
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: service_type_other
+      label: Other Service Details
+      hint: If you selected Other, describe the work here.
       type: text
       options: []
       required: false
     - id: 12
-      name: address
-      label: Address
-      hint: null
+      name: service_description
+      label: Work Performed
+      hint: Describe the work performed, including any parts or materials used.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: zip
-      label: Zip
-      hint: null
-      type: text
+      name: total_charges
+      label: Total Charges (USD)
+      hint: Total amount billed for the job before any payments.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 14
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: How the client paid for this service.
+      type: select_one
+      options:
+      - Cash
+      - Credit Card
+      - Bank Transfer
+      - Check
+      - Invoice to Client
+      required: true
     - id: 15
-      name: state
-      label: State
-      hint: null
-      type: text
+      name: payment_amount
+      label: Payment Received (USD)
+      hint: Amount received from the client so far.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 16
-      name: country
-      label: Country
-      hint: null
-      type: text
+      name: balance_due
+      label: Balance Due (USD)
+      hint: Remaining amount owed by the client, if any.
+      type: number
       options: []
       required: false
     - id: 17
-      name: comments
-      label: Comments
-      hint: null
+      name: assigned_technician
+      label: Assigned Technician
+      hint: The technician assigned to this job.
       type: text
       options: []
       required: false
     - id: 18
-      name: service_type_other
-      label: Service Type Other
-      hint: If not listed above, enter type of service
-      type: text
-      options: []
+      name: job_status
+      label: Job Status
+      hint: Current status of the job.
+      type: select_one
+      options:
+      - Scheduled
+      - In Progress
+      - Completed
+      - Overdue
       required: false
     - id: 19
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
+      name: due_date
+      label: Due Date
+      hint: Date the job or invoice is due, if applicable.
+      type: date
       options: []
       required: false
     - id: 20
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: text
+      name: completed_date
+      label: Completed Date
+      hint: Date the work was completed.
+      type: date
       options: []
       required: false
     - id: 21
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Complete
-      - Overdue
-      required: false
-    - id: 22
-      name: due_date
-      label: Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: completed_date
-      label: Completed Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: assigned_date
-      label: Assigned Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: assigned_user
-      label: Assigned User
-      hint: null
+      name: notes
+      label: Notes
+      hint: Any notes about the job or billing that are not captured above.
       type: text
       options: []
       required: false

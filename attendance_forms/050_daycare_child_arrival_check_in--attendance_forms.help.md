@@ -1,27 +1,24 @@
-# daycare_child_arrival_check_in - Help Guide
+# Daycare Child Arrival Check-In
+
 ## Purpose
-This form is used to track the details of a child's arrival at daycare, including the arrival time, caregiver information, and any notes related to the child's presence. It is intended to help daycare staff efficiently manage child arrival and departure processes. Ensure to only submit the form once for each child's arrival.
+This form records a single child's morning check-in at daycare, capturing who dropped the child off, when they arrived, and how to reach the caregiver during the day. It is used by front-desk staff and teachers to maintain an accurate attendance log, verify authorized adults, and note health or care instructions. Submit one form per child, per arrival — do not reuse it for multiple children.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the "Arrival Details" page.
-2. Fill in the necessary information for the child's arrival, including the "Arrival Time" and "Drop off Time" fields.
-3. If applicable, select whether the child is arriving with a "Caregiver".
-4. If the child is arriving with a caregiver, provide their name and phone number.
-5. Specify the relationship between the caregiver and the child.
-6. Add any additional "Notes" if necessary.
-7. Submit the form once you have entered all the required information.
+## How to Complete This Form
+Complete the form at the entrance with the staff member present. Enter the child's full name and your name exactly as registered, record the drop-off time, and confirm your relationship and contact number. Add any medication, allergy, or mood notes in the instructions field, then provide the expected pickup time if known and submit.
 
 ## Field-by-Field Explanation
 
-* **Arrival Details** (`arrival_details`, text, required): This page is where you provide general information about the child's arrival.
-* **Child** (`child`, select_one, optional): Select "Yes" if the child is arriving with a caregiver, otherwise, choose "No".
-* **Drop off Time** (`drop_off_time`, time, optional): Enter the time when the caregiver will drop off the child.
-* **Caregiver Name** (`caregiver_name`, text, optional): Enter the name of the caregiver accompanying the child.
-* **Phone Number** (`phone_number`, text, optional): Enter the phone number of the caregiver.
-* **Arrival Time** (`arrival_time`, time, optional): Enter the time the child arrives at the daycare.
-* **Relationship** (`caregiver_relationship`, select_one, optional): Select the relationship between the caregiver and the child (e.g., "Yes" for parent, "No" for other).
-* **Notes** (`notes`, note, optional): Add any additional notes related to the child's arrival.
-* **Pickup Time** (`pickup_time`, time, optional): Enter the time the child will be picked up.
-* **Child Name** (`child_name`, text, optional): Enter the name of the child.
+* **Welcome — Arrival Check-In** (`arrival_details`, note): Overview only. No input needed — confirms you are using the daily arrival form.
+* **Has the Child Taken Any Medication This Morning?** (`child`, select one, optional): Choose Yes if medication was administered today and describe it below; otherwise choose No.
+* **Drop-Off Time** (`drop_off_time`, time, required): Your observed handoff time. Use the center's clock.
+* **Name of Person Dropping Off** (`caregiver_name`, text, required): Full legal name of the adult present.
+* **Best Contact Phone for Today** (`phone_number`, text, required): Mobile number where you will answer until pickup.
+* **Arrival Time Verified by Staff** (`arrival_time`, time, optional): Staff-confirmed clock-in time. Parents may leave blank for staff to fill.
+* **Relationship to Child** (`caregiver_relationship`, select one, required): Select Parent, Legal Guardian, Grandparent, or Other Authorized Adult.
+* **Health, Mood, or Special Instructions for Today** (`notes`, text, optional): Free text for allergies, feeding, sleep, or behavior notes.
+* **Expected Pickup Time** (`pickup_time`, time, optional): Your planned collection time so staff can prepare the child.
+* **Child's Full Name** (`child_name`, text, required): First and last name as enrolled.
+
+## Before Publishing
+
+Customize the relationship options to match your authorized pickup list and local licensing rules. Add your privacy and retention notice for phone numbers and decide whether pickup times create a commitment or are estimates only. Do not use this check-in as a substitute for sign-out: require a separate verified pickup signature. Store these records securely and restrict access to classroom and office staff only, following your jurisdiction's child-care record-keeping requirements.

@@ -1,196 +1,149 @@
 inputSchema:
   type: object
   properties:
-    title: life_insurance_contract_form
+    title: Life Insurance Contract Form
     pages:
     - id: 1
-      name: basic_info
-      label: Basic Info
-      hint: null
+      name: insured_name
+      label: Insured Name
+      hint: Full legal name of the person whose life is being insured.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: applicant_info
-      label: Applicant Info
-      hint: null
-      type: text
+      name: insured_dob
+      label: Insured Date of Birth
+      hint: The date of birth of the insured person.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: insured_address
+      label: Insured Address
+      hint: Current home address of the insured person.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: insurance_type
-      label: Insurance Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number where the applicant can be reached.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: policy_type
-      label: Policy Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_email
+      label: Contact Email
+      hint: An email address for correspondence about the application.
+      type: email
+      options: []
       required: false
     - id: 6
-      name: policy_status
-      label: Policy Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: policy_owner_name
+      label: Policy Owner Name
+      hint: Name of the person who owns the policy, if different from the insured.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: policy_status_options
-      label: Policy Status Options
-      hint: null
-      type: select_multiple
+      name: policy_type
+      label: Policy Type
+      hint: Select the type of life insurance policy being requested.
+      type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Term Life
+      - Whole Life
+      - Universal Life
+      - Variable Life
+      - Group Life
+      - Other
+      required: true
     - id: 8
-      name: policy_terms
-      label: Policy Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: policy_effectiveness_date
-      label: Policy Effectiveness Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: policy_end_date
-      label: Policy End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: insurance_coverage
-      label: Insurance Coverage
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: policy_amount
-      label: Policy Amount
-      hint: null
+      name: coverage_amount
+      label: Coverage Amount
+      hint: The requested death benefit amount, in your local currency.
       type: number
       options: []
+      required: true
+    - id: 9
+      name: policy_term
+      label: Policy Term
+      hint: How long the coverage is intended to last, if the policy type has a term.
+      type: select_one
+      options:
+      - 10 Years
+      - 15 Years
+      - 20 Years
+      - 30 Years
+      - Whole of Life
+      - Not Applicable
       required: false
+    - id: 10
+      name: premium_frequency
+      label: Premium Payment Frequency
+      hint: How often premiums will be paid.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Semi-Annual
+      - Annual
+      required: true
+    - id: 11
+      name: effective_date
+      label: Policy Effective Date
+      hint: The date coverage is expected to begin.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: beneficiary_name
+      label: Beneficiary Name
+      hint: Full name of the person or entity designated to receive the benefit.
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: payment_schedule
-      label: Payment Schedule
-      hint: null
+      name: beneficiary_relationship
+      label: Beneficiary Relationship
+      hint: The relationship of the beneficiary to the insured, for example spouse, child, or trust.
       type: text
       options: []
       required: false
     - id: 14
-      name: premium_payment_frequency
-      label: Premium Payment Frequency
-      hint: null
+      name: disclosures_confirmed
+      label: I Confirm My Health Information Is Complete
+      hint: Confirm that the health and lifestyle information given in the application is complete and accurate.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 15
-      name: policy_owner_info
-      label: Policy Owner Info
-      hint: null
+      name: policy_notes
+      label: Policy Notes
+      hint: Any additional notes about the policy or application.
       type: text
       options: []
       required: false
     - id: 16
-      name: policy_holder_info
-      label: Policy Holder Info
-      hint: null
+      name: agent_name
+      label: Agent Name
+      hint: Name of the agent or advisor assisting with the application, if any.
       type: text
       options: []
       required: false
     - id: 17
-      name: beneficiary_info
-      label: Beneficiary Info
-      hint: null
+      name: signature
+      label: Signature
+      hint: Type your full name to confirm the application details are accurate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: address_info
-      label: Address Info
-      hint: null
-      type: text
+      name: signature_date
+      label: Signature Date
+      hint: The date this form was signed.
+      type: date
       options: []
-      required: false
-    - id: 19
-      name: payment_info
-      label: Payment Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: premium_info
-      label: Premium Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: premium_frequency
-      label: Premium Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
-      name: policy_status
-      label: Policy Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 25
-      name: policy_notes
-      label: Policy Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true

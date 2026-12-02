@@ -1,31 +1,32 @@
 # Online Appointment Form - Help Guide
+
 ## Purpose
-The Online Appointment Form is a customizable form designed to help you schedule appointments, manage customers, and track appointments with ease. It's perfect for businesses looking to streamline their customer management and appointment scheduling processes.
+This form lets a customer request an appointment with a business online. The customer provides their name and contact details, chooses the type of appointment, and selects a preferred date and time. The business uses the responses to book the slot, confirm it, and manage the schedule without back-and-forth phone calls.
 
 ## How To Complete This Form
-To get started, follow these steps:
-
-1. **Select a Category**: Choose a category for your appointment form from the dropdown menu. This will help you tailor the form to your specific business needs.
-2. Fill out the **Form Title**: Enter a title for your form that reflects your business name or purpose.
-3. **Customer Information**: Fill in the customer's name in the "Customer" field.
-4. **Appointments**: In the "Visitors," "Order pick ups," and "Manage your business more organized" fields, enter any additional information you need for managing appointments.
-5. **Manage Appointments**: Use the "Arrange customer appointments" and "Track appointments" fields to schedule and follow up on customer appointments.
+1. Enter your full name, email, and phone number. These are required so the business can confirm the appointment.
+2. Choose the type of appointment you are booking and select a preferred date and time.
+3. Add a note if you have specific needs, questions, or if your appointment type did not fit the options.
+4. Choose how you would like to be contacted about changes, then submit. The business will confirm the final slot.
 
 ## Field-by-Field Explanation
+- **Full Name**: The name of the person the appointment is for.
+- **Email Address**: The email where the confirmation is sent.
+- **Phone Number**: A phone number for last-minute changes or questions.
+- **Service Or Appointment Type**: The kind of appointment - consultation, check-up, repair service, order pickup, general appointment, or other.
+- **Preferred Appointment Date**: The date you would like to come in.
+- **Preferred Appointment Time**: Your preferred time for the appointment.
+- **Additional Notes**: Optional details about your needs or requests.
+- **Preferred Contact Method**: How you would like to be reached about scheduling changes.
 
-* **Category** (`Category`): Select a category for your appointment form from the dropdown menu. This will help you tailor the form to your specific business needs.
-* **Form Title** (`Form Title`): Enter a title for your form that reflects your business name or purpose.
-* **Description 1** (`Description`): A text field where you can add a brief description of your form.
-* **Description 2** (`Description`): Another text field for providing additional information about your form.
-* **Customer** (`Customer`): Enter the customer's name in this field.
-* **Visitors** (`Visitors`): Enter any information related to customer visits.
-* **Order pick ups** (`Order pick ups`): Enter any relevant information about order pickups.
-* **Manage your business more organized** (`Manage your business more organized`): Enter any additional information for managing appointments.
-* **Arrange customer appointments** (`Arrange customer appointments`): Schedule appointments with customers in this field.
-* **Track appointments** (`Track appointments`): Follow up on customer appointments in this field.
+## Before Publishing
+Before sharing this form with customers:
+- **Customize the appointment types.** Edit the "Service Or Appointment Type" options so they match the services or appointment kinds your business actually offers.
+- **Make confirmation automatic or explicit.** Decide whether the form creates a booking immediately or whether a staff member confirms first. If a confirmation step is required, tell customers when they will hear back.
+- **Set cancellation and late policy expectations.** Let customers know how to reschedule or cancel, and how far in advance changes must be made.
+- **Handle contact data with a clear purpose.** The form collects phone and email for scheduling; state how the data is used and kept so customers know it will not be used for marketing without consent.
 
 ## Tips
-* Make sure to tailor the form to your specific business needs by selecting the right category.
-* Customize the form title to reflect your business name or purpose.
-* Use the form fields to collect and manage customer information and appointments effectively.
-* Don't hesitate to add or remove fields as per your business requirements.
+- Provide a realistic preferred time; the business will confirm availability before finalizing.
+- Use the notes field for anything that affects the appointment, such as accessibility needs or items to bring.
+- Choose the contact method you actually check, since that is how you will be notified about changes.

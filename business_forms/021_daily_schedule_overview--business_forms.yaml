@@ -1,190 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: daily_schedule_overview
+    title: Daily Schedule Overview
     pages:
     - id: 1
-      name: schedule_priority
-      label: Schedule Priority
-      hint: null
-      type: number
+      name: schedule_date
+      label: Schedule Date
+      hint: Select the date this overview covers.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: schedule_meetings
-      label: Meetings
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: schedule_tasks
-      label: Tasks
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it should appear on the schedule.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: schedule_tasks
+      label: Tasks for Today
+      hint: List the key tasks you plan to complete today.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: schedule_notes
-      label: Notes
-      hint: null
-      type: note
+      name: meetings
+      label: Meetings and Appointments
+      hint: List meetings with time and attendee, e.g. '10:00 Stand-up with Design'.
+      type: text
       options: []
       required: false
     - id: 5
-      name: schedule_email
-      label: Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: schedule_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: schedule_time_off
-      label: Time Off
-      hint: null
+      name: schedule_priority
+      label: Overall Priority for the Day
+      hint: Choose the overall priority level for today.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - High
+      - Medium
+      - Low
+      required: false
+    - id: 6
+      name: schedule_time_off
+      label: Time Off Today
+      hint: Will you be away for part or all of today?
+      type: select_one
+      options:
+      - No time off
+      - Partial day off
+      - Full day off
+      required: false
+    - id: 7
+      name: schedule_start_time
+      label: Planned Start Time
+      hint: When do you plan to start work today?
+      type: time
+      options: []
       required: false
     - id: 8
-      name: schedule_early_start
-      label: Early Start
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: schedule_end_time
+      label: Planned End Time
+      hint: When do you plan to finish work today?
+      type: time
+      options: []
       required: false
     - id: 9
-      name: schedule_lunch_break
-      label: Lunch Break
-      hint: null
+      name: lunch_break
+      label: Lunch Break Planned
+      hint: Do you have a lunch break scheduled?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 10
-      name: schedule_late_finish
-      label: Late Finish
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: schedule_email
+      label: Contact Email
+      hint: Enter your work email for schedule questions.
+      type: email
+      options: []
       required: false
     - id: 11
-      name: schedule_others
-      label: Others
-      hint: null
-      type: note
+      name: schedule_phone
+      label: Contact Phone
+      hint: Enter your phone number for urgent schedule changes.
+      type: text
       options: []
       required: false
     - id: 12
-      name: schedule_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: schedule_phone_2
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: schedule_email_2
-      label: Email 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: schedule_email_3
-      label: Email 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: schedule_phone_3
-      label: Phone 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: schedule_email_4
-      label: Email 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: schedule_phone_4
-      label: Phone 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: schedule_email_5
-      label: Email 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: schedule_phone_5
-      label: Phone 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: schedule_email_6
-      label: Email 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: schedule_phone_6
-      label: Phone 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: schedule_email_7
-      label: Email 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: schedule_phone_7
-      label: Phone 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: schedule_email_8
-      label: Email 8
-      hint: null
+      name: schedule_notes
+      label: Notes
+      hint: Add any context, blockers, or handover notes for today.
       type: text
       options: []
       required: false

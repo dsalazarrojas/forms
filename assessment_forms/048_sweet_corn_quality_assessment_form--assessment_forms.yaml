@@ -4,79 +4,114 @@ inputSchema:
     title: Sweet Corn Quality Assessment Form
     pages:
     - id: 1
-      name: sweet_corn_quality_assessment_form_section
-      label: Sweet Corn Quality
-      hint: null
+      name: grader_name
+      label: Grader's name
+      hint: Optional. Enter the name of the person completing the assessment.
       type: text
       options: []
       required: false
     - id: 2
-      name: evaluation_date
-      label: Evaluation Date
-      hint: null
-      type: date
+      name: lot_id
+      label: Lot or field ID
+      hint: Optional. Enter the lot, field, or batch identifier being assessed.
+      type: text
       options: []
       required: false
     - id: 3
+      name: evaluation_date
+      label: Evaluation date
+      hint: Choose the date the assessment was performed.
+      type: date
+      options: []
+      required: true
+    - id: 4
       name: time_of_day
-      label: Time of Day
-      hint: null
+      label: Time of day
+      hint: Optional. Record the time the assessment was performed.
       type: time
       options: []
       required: false
-    - id: 4
+    - id: 5
       name: temperature
       label: Temperature
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: moisture_level
-      label: Moisture Level
-      hint: null
+      hint: Optional. Record the air temperature at evaluation time and the unit used.
       type: number
       options: []
       required: false
     - id: 6
-      name: sweetness
-      label: Sweetness
-      hint: null
+      name: moisture_level
+      label: Moisture level
+      hint: Optional. Record the moisture percentage if a measurement is taken.
       type: number
       options: []
       required: false
     - id: 7
-      name: size
-      label: Size
-      hint: null
+      name: sweetness
+      label: Sweetness (Brix)
+      hint: Optional. Record the Brix reading if a refractometer is used.
       type: number
       options: []
       required: false
     - id: 8
-      name: color
-      label: Color
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: kernel_size
+      label: Kernel size
+      hint: Choose the option that best matches the average kernel size.
+      type: select_one
+      options:
+      - Small
+      - Medium
+      - Large
+      required: true
     - id: 9
-      name: shape
-      label: Shape
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: kernel_color
+      label: Kernel color
+      hint: Choose the option that best matches the kernel color.
+      type: select_one
+      options:
+      - Yellow
+      - White
+      - Bicolor
+      - Other
+      required: true
     - id: 10
+      name: ear_shape
+      label: Ear shape
+      hint: Choose how uniform the ear shape is across the sample.
+      type: select_one
+      options:
+      - Uniform
+      - Slightly irregular
+      - Irregular
+      required: true
+    - id: 11
+      name: overall_condition
+      label: Overall condition
+      hint: Choose the rating that best matches the overall appearance and soundness of the sample.
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Excellent
+      required: true
+    - id: 12
       name: quality_score
-      label: Quality Score
-      hint: null
+      label: Quality score
+      hint: Assign an overall score from 0 to 100 based on your assessment.
       type: number
       options: []
+      required: true
+    - id: 13
+      name: defects
+      label: Defects observed
+      hint: Optional. Describe defects such as missing kernels, damage, or pest issues.
+      type: text
+      options: []
       required: false
-    - id: 11
+    - id: 14
       name: evaluation_notes
-      label: Evaluation Notes
-      hint: null
-      type: note
+      label: Evaluation notes
+      hint: Optional. Add any other observations about the sample.
+      type: text
       options: []
       required: false

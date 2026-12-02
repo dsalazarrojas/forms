@@ -5,133 +5,105 @@ inputSchema:
     pages:
     - id: 1
       name: night_shift_audit_form
-      label: night_shift_audit_form
-      hint: null
-      type: text
+      label: Night Shift Audit
+      hint: Complete this section after the night shift ends.
+      type: note
       options: []
       required: false
     - id: 2
       name: night_shift_activities
-      label: night_shift_activities
-      hint: null
+      label: Night Shift Activities
+      hint: Summarize the tasks completed during the shift.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: incidents
-      label: incidents
-      hint: null
+      label: Incident Status
+      hint: Choose the option that best describes any incident that occurred during the shift.
       type: select_one
       options:
-      - no incident
-      - incident reported
-      - incident investigation
-      - incident review
-      required: false
+      - No incident
+      - Incident reported
+      - Incident under investigation
+      - Incident under review
+      required: true
     - id: 4
-      name: supervisor_reviews
-      label: supervisor_reviews
-      hint: null
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened, including what was affected and when.
       type: text
       options: []
       required: false
     - id: 5
-      name: date_and_time_of_incident
-      label: date_and_time_of_incident
-      hint: null
-      type: date
+      name: incident_cause
+      label: Incident Cause
+      hint: What caused or contributed to the incident, if known.
+      type: text
       options: []
       required: false
     - id: 6
-      name: date_and_time_of_audit
-      label: date_and_time_of_audit
-      hint: null
-      type: date
+      name: incident_action_taken
+      label: Incident Action Taken
+      hint: The immediate steps taken in response to the incident.
+      type: text
       options: []
       required: false
     - id: 7
-      name: date_and_time_of_review
-      label: date_and_time_of_review
-      hint: null
-      type: date
+      name: incident_outcome
+      label: Incident Outcome
+      hint: How the incident was resolved or its current status.
+      type: text
       options: []
       required: false
     - id: 8
-      name: incident_description
-      label: incident_description
-      hint: null
-      type: text
+      name: date_and_time_of_incident
+      label: Date of Incident
+      hint: The date the incident occurred, if one was reported.
+      type: date
       options: []
       required: false
     - id: 9
-      name: incident_cause
-      label: incident_cause
-      hint: null
-      type: text
+      name: date_and_time_of_audit
+      label: Date of Audit
+      hint: The date this audit was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 10
-      name: incident_action_taken
-      label: incident_action_taken
-      hint: null
-      type: text
+      name: date_and_time_of_review
+      label: Date of Review
+      hint: The date the audit was reviewed, if it has been reviewed yet.
+      type: date
       options: []
       required: false
     - id: 11
-      name: incident_outcome
-      label: incident_outcome
-      hint: null
+      name: comments
+      label: Comments
+      hint: Any additional notes about the shift or the audit.
       type: text
       options: []
       required: false
     - id: 12
-      name: comments
-      label: comments
-      hint: null
+      name: supervisor_comments
+      label: Supervisor Comments
+      hint: Comments from the supervisor reviewing the shift.
       type: text
       options: []
       required: false
     - id: 13
-      name: supervisor_comments
-      label: supervisor_comments
-      hint: null
+      name: supervisor_action_taken
+      label: Supervisor Action Taken
+      hint: Any follow-up actions the supervisor has directed.
       type: text
       options: []
       required: false
     - id: 14
-      name: supervisor_action_taken
-      label: supervisor_action_taken
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: supervisor_comments
-      label: supervisor_comments_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
       name: supervisor_approval
-      label: supervisor_approval
-      hint: null
+      label: Supervisor Approval
+      hint: Whether the supervisor approves the audit record.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 17
-      name: supervisor_comments
-      label: supervisor_comments_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: supervisor_action_taken
-      label: supervisor_action_taken_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

@@ -1,60 +1,40 @@
-# thinking
-This form is designed to track kitchen quality control checks, which are essential for maintaining a safe and healthy food handling environment. The form is typically used by kitchen staff or management to evaluate the cleanliness, organization, and food safety standards of a kitchen during a visit. The form will help you identify areas that need improvement and provide a follow-up action plan to address any issues found.
-</thinking>
-
-# kitchen_quality_control_form - Help Guide
+# Kitchen Quality Control Form - Help Guide
 ## Purpose
-The kitchen quality control form is used to assess the kitchen environment, staff, and food handling practices to ensure a safe and healthy food handling environment.
+
+This form records a kitchen quality control inspection performed by kitchen staff or management during a visit. It is used to evaluate food handling practices, cleanliness, storage, and staff training so that issues can be identified and corrected. It collects the visit date, restaurant and manager names, an overall rating, a Yes/No checklist of kitchen standards, any issues found, and the actions taken.
 
 ## How To Complete This Form
-1. Enter the date of your visit in the "date_of_visit" field.
-2. In the "restaurant_name" field, type the name of the restaurant being visited.
-3. In the "kitchen_manager_name" field, type the name of the kitchen manager or responsible staff member.
-4. Evaluate the food standard as either "Excellent", "Good", "Fair", or "Poor" in the "food_standard_measured" field.
-5. Answer "Yes" or "No" for the following questions:
-   - "kitchen_area_inspected"
-   - "issues_found"
-   - "kitchen_staff_training"
-   - "food_handling_safety_certification"
-   - "food_temperature_check"
-   - "refigerated_storage"
-   - "food_labels_and_date_stamps"
-   - "food_handling_safety_practices"
-   - "waste_disposal"
-   - "cleanliness_standards"
-   - "proper_hand_washing"
-   - "food_storage"
-   - "food_temperature_checklist"
-   - "kitchen_hygiene"
-6. Answer "Yes" or "No" for the following questions:
-   - "pest_control_measures"
-7. Provide a brief action plan to address any issues found in the "action_taken" field.
-8. In the "follow_up_action" field, describe the follow-up action to be taken.
+
+1. Enter the date of the visit, the restaurant name, and the name of the kitchen manager or responsible staff member.
+2. Select an overall food standard rating.
+3. Answer each Yes/No checklist question based on what you observe during the inspection. If an item does not apply to this kitchen, record that in the Comments field.
+4. Select all issues found and describe the action taken to correct them.
+5. Optionally, add a follow-up action, the next visit date, and any additional comments.
 
 ## Field-by-Field Explanation
-* **kitchen_quality_control_form_page_1_label** (`kitchen_quality_control_form_page_1_label`, text, required): This is the first page of the form.
-* **date_of_visit** (date, optional): Enter the date of your visit.
-* **restaurant_name** (text, required): Type the name of the restaurant being visited.
-* **kitchen_manager_name** (text, required): Type the name of the kitchen manager or responsible staff member.
-* **food_standard_measured** (select_one, required): Evaluate the food standard as either "Excellent", "Good", "Fair", or "Poor".
-* **comments** (text, optional): Provide any additional comments about your visit.
-* **kitchen_area_inspected** (text, optional): Answer "Yes" or "No" if the kitchen area was inspected.
-* **issues_found** (select_multiple, required): Answer "Yes" or "No" for each issue found.
-* **action_taken** (text, required): Provide a brief action plan to address any issues found.
-* **follow_up_action** (text, optional): Describe the follow-up action to be taken.
-* **next_visit** (date, optional): Enter the date of the next visit.
-* **kitchen_staff_training** (select_multiple, required): Answer "Yes" or "No" if the kitchen staff was trained.
-* **food_handling_safety_certification** (select_multiple, optional): Answer "Yes" or "No" if the food handling safety certification is present.
-* **food_temperature_check** (select_multiple, required): Answer "Yes" or "No" for each temperature check.
-* **refigerated_storage** (select_multiple, required): Answer "Yes" or "No" if the refrigerator storage is adequate.
-* **food_labels_and_date_stamps** (select_multiple, optional): Answer "Yes" or "No" if food labels and date stamps are present.
-* **food_handling_safety_practices** (select_multiple, required): Answer "Yes" or "No" for each food handling safety practice.
-* **pest_control_measures** (select_multiple, optional): Answer "Yes" or "No" if pest control measures are in place.
-* **waste_disposal** (select_multiple, required): Answer "Yes" or "No" if waste disposal is proper.
-* **cleanliness_standards** (select_multiple, required): Answer "Yes" or "No" for each cleanliness standard.
-* **proper_hand_washing** (select_multiple, optional): Answer "Yes" or "No" if proper hand washing is observed.
-* **food_storage** (select_multiple, optional): Answer "Yes" or "No" if food storage is proper.
-* **food_temperature_checklist** (select_multiple, optional): Answer "Yes" or "No" if food temperature checklist is present.
-* **kitchen_hygiene** (select_multiple, optional): Answer "Yes" or "No" if kitchen hygiene is maintained.
-* **follow_up_action** (text, optional): Describe the follow-up action to be taken.
-* **next_visit** (date, optional): Enter the date of the next visit.
+
+* **Date of Visit** (date, required): Enter the date the kitchen inspection was performed.
+* **Restaurant Name** (text, required): Enter the name of the restaurant or kitchen being inspected.
+* **Kitchen Manager Name** (text, required): Enter the name of the kitchen manager or responsible staff member on site.
+* **Overall Food Standard Rating** (select one, required): Select the rating that best reflects the overall food handling standard observed.
+* **Staff have completed food safety training.** (select one, required): Answer Yes if staff show evidence of current food safety training.
+* **Food is stored and served at proper temperatures.** (select one, required): Answer Yes if hot and cold foods are held at safe temperatures.
+* **Refrigerated storage is clean and running at the correct temperature.** (select one, required): Answer Yes if refrigerators and freezers are clean and within safe temperature ranges.
+* **Food items are labeled and date-stamped.** (select one, required): Answer Yes if stored food is labeled with contents and dates.
+* **Staff follow proper hand-washing practices.** (select one, required): Answer Yes if staff are observed washing hands correctly and washing stations are stocked.
+* **Kitchen surfaces and equipment are clean and sanitized.** (select one, required): Answer Yes if work surfaces, equipment, and utensils are visibly clean.
+* **Pest control measures are in place.** (select one, required): Answer Yes if there are no signs of pests and pest control measures are active.
+* **Waste is disposed of properly.** (select one, required): Answer Yes if waste bins are managed, covered, and emptied regularly.
+* **Safe food handling practices are followed.** (select one, required): Answer Yes if practices prevent cross-contamination between raw and ready-to-eat foods.
+* **Which issues were found during the inspection?** (select multiple, required): Select all issues that apply from the checklist above.
+* **Action Taken** (text, required): Describe the immediate action taken to correct any issues found.
+* **Follow-Up Action** (text, optional): Describe any follow-up action planned after the inspection.
+* **Next Visit Date** (date, optional): Enter the date of the next scheduled inspection.
+* **Comments** (text, optional): Add any other observations from the inspection.
+
+## Before Publishing
+
+- This form documents the inspector's observations and does not by itself certify compliance with any specific food-safety regulation. Align the checklist items with the food-safety rules that apply to your location, and have inspectors refer to the relevant local regulations.
+- The checklist uses Yes/No answers, which cannot capture partial compliance. If partial compliance is common in your operation, consider adding a 'Needs Attention' option or a notes field for each item.
+- Corrective actions on this form are for internal quality control. Do not present 'Action Taken' as proof of regulatory sign-off.
+- Keep completed forms on file for the review period required by your organization and local regulations.

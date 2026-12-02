@@ -1,182 +1,152 @@
 inputSchema:
   type: object
   properties:
-    title: daily-restaurant-operations-report
+    title: Daily Restaurant Operations Sales Report
     pages:
     - id: 1
-      name: daily_restaurant_operations_report_template
-      label: Daily Restaurant Operations Report
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: sales_date
-      label: Sales Date
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Enter the date this daily report covers.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: restaurant_location
+      label: Restaurant Location
+      hint: Enter the address or name of the location this report covers.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: sales_captain
-      label: Sales Captain
-      hint: null
+      name: sales_region
+      label: Sales Region
+      hint: Enter the region the location belongs to, if your company tracks regions.
       type: text
       options: []
       required: false
     - id: 4
-      name: restaurant_location
-      label: Restaurant Location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: sales_captain
+      label: Sales Captain
+      hint: Enter the name of the shift's sales captain or lead.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: restaurant_location
-      label: Restaurant Location
-      hint: null
+      name: sales_cashier
+      label: Sales Cashier
+      hint: Enter the name of the cashier who ran the register.
       type: text
       options: []
       required: false
     - id: 6
-      name: sales_region
-      label: Sales Region
-      hint: null
+      name: sales_shift_manager
+      label: Shift Manager
+      hint: Enter the name of the manager on duty for this shift.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: sales_cashier
-      label: Sales Cashier
-      hint: null
+      name: restaurant_manager
+      label: Restaurant Manager
+      hint: Enter the name of the restaurant's store manager, if different from the shift manager.
       type: text
       options: []
       required: false
     - id: 8
-      name: sales_shift_manager
-      label: Sales Shift Manager
-      hint: null
+      name: restaurant_assistant_manager
+      label: Assistant Manager
+      hint: Enter the name of the assistant manager on duty, if applicable.
       type: text
       options: []
       required: false
     - id: 9
-      name: sales_restaurant_owner
-      label: Sales Restaurant Owner
-      hint: null
+      name: restaurant_superintendent
+      label: Restaurant Superintendent
+      hint: Enter the name of the area or district supervisor, if one is assigned.
       type: text
       options: []
       required: false
     - id: 10
-      name: restaurant_manager
-      label: Restaurant Manager
-      hint: null
-      type: text
+      name: shift_start_time
+      label: Shift Start Time
+      hint: Enter the time the shift started.
+      type: time
       options: []
       required: false
     - id: 11
-      name: restaurant_assistant_manager
-      label: Restaurant Assistant Manager
-      hint: null
-      type: text
+      name: shift_end_time
+      label: Shift End Time
+      hint: Enter the time the shift ended.
+      type: time
       options: []
       required: false
     - id: 12
-      name: restaurant_superintendent
-      label: Restaurant Superintendent
-      hint: null
-      type: text
+      name: total_shift_hours
+      label: Total Shift Hours
+      hint: Enter the total number of hours worked by all staff this shift.
+      type: number
       options: []
       required: false
     - id: 13
-      name: sales_cash_handling
-      label: Sales Cash Handling
-      hint: null
-      type: text
+      name: total_employees
+      label: Total Employees On Shift
+      hint: Enter the number of employees who worked this shift.
+      type: number
       options: []
       required: false
     - id: 14
-      name: sales_shift_cashier
-      label: Sales Shift Cashier
-      hint: null
-      type: text
+      name: cash_in
+      label: Cash In
+      hint: Enter the total cash received during the shift.
+      type: number
       options: []
       required: false
     - id: 15
-      name: sales_total_shift_hours
-      label: Sales Total Shift Hours
-      hint: null
+      name: cash_out
+      label: Cash Out
+      hint: Enter the total cash paid out (for example, petty cash or change) during the shift.
       type: number
       options: []
       required: false
     - id: 16
-      name: sales_shift_start_time
-      label: Sales Shift Start Time
-      hint: null
-      type: time
+      name: cash_remaining
+      label: Cash Remaining
+      hint: Enter the amount of cash left in the drawer at close of shift.
+      type: number
       options: []
       required: false
     - id: 17
-      name: sales_shift_end_time
-      label: Sales Shift End Time
-      hint: null
-      type: time
+      name: cash_handling_issues
+      label: Cash Handling Issues
+      hint: Note any discrepancies, overages, or shortages found during the count.
+      type: text
       options: []
       required: false
     - id: 18
-      name: sales_total_employees
-      label: Sales Total Employees
-      hint: null
+      name: tips
+      label: Tips Received
+      hint: Enter the total tips received during the shift.
       type: number
       options: []
       required: false
     - id: 19
-      name: sales_cash_in
-      label: Sales Cash In
-      hint: null
+      name: gross_sales
+      label: Gross Sales
+      hint: Enter total sales for the shift before discounts, taxes, or refunds.
       type: number
       options: []
-      required: false
+      required: true
     - id: 20
-      name: sales_cash_out
-      label: Sales Cash Out
-      hint: null
+      name: net_profit
+      label: Net Profit
+      hint: Enter the shift's net profit after costs, if your location reports it daily.
       type: number
       options: []
       required: false
     - id: 21
-      name: sales_cash_remaining
-      label: Sales Cash Remaining
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: sales_tips
-      label: Sales Tips
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: sales_shift_tips
-      label: Sales Shift Tips
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: sales_gross_sales
-      label: Sales Gross Sales
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: sales_net_profit
-      label: Sales Net Profit
-      hint: null
-      type: number
+      name: notes
+      label: Notes
+      hint: Add anything else about the shift, such as incidents or staffing notes.
+      type: text
       options: []
       required: false

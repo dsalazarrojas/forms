@@ -1,200 +1,174 @@
 inputSchema:
   type: object
   properties:
-    title: podcast_production_checklist_form
+    title: Podcast Production Checklist Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: episode_details
+      label: Episode Details
+      hint: Start by identifying the episode this checklist covers.
       type: note
       options: []
       required: false
     - id: 2
-      name: podcast_description
-      label: Podcast Description
-      hint: null
-      type: text
+      name: episode_number
+      label: Episode Number
+      hint: Enter the number of this episode in the series.
+      type: number
       options: []
       required: true
     - id: 3
-      name: target_audience
-      label: Target Audience
-      hint: null
-      type: select_one
-      options:
-      - General
-      - Specific
+      name: episode_title
+      label: Episode Title
+      hint: Enter the working title of the episode.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: episode_duration
-      label: Episode Duration
-      hint: null
-      type: number
+      name: recording_date
+      label: Recording Date
+      hint: Select the date the episode was recorded.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: release_schedule
-      label: Release Schedule
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
+      name: host_name
+      label: Host Name
+      hint: Enter the name of the host or co-host for this episode.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: podcast_length
-      label: Podcast Length
-      hint: null
-      type: number
+      name: guest_names
+      label: Guest Names
+      hint: If a guest appeared, list their name or names.
+      type: text
       options: []
       required: false
     - id: 7
+      name: production_checklist
+      label: Production Checklist
+      hint: Confirm that each production step has been completed before this episode moves forward.
+      type: note
+      options: []
+      required: false
+    - id: 8
+      name: recording_completed
+      label: Recording Completed
+      hint: Was the raw recording captured successfully with no missing segments?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: editing_completed
+      label: Editing Completed
+      hint: Has the episode been edited, including cuts, pacing, and cleanup?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: mixing_mastering_completed
+      label: Mixing and Mastering Completed
+      hint: Have audio levels, background noise, and loudness been normalized?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: content_review_completed
+      label: Content Review Completed
+      hint: Has someone listened through the final edit to check accuracy and quality?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: show_notes_completed
+      label: Show Notes Completed
+      hint: Have show notes and any chapter markers been written for this episode?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: producer_signoff
+      label: Producer Sign-Off
+      hint: Has the producer given final approval to publish this episode?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: release_details
+      label: Release Details
+      hint: Tell us how and when the episode will go live.
+      type: note
+      options: []
+      required: false
+    - id: 15
+      name: release_date
+      label: Release Date
+      hint: Select the date the episode is scheduled to go live.
+      type: date
+      options: []
+      required: true
+    - id: 16
+      name: release_time
+      label: Release Time
+      hint: Enter the scheduled time the episode goes live, if one is set.
+      type: time
+      options: []
+      required: false
+    - id: 17
       name: audio_format
       label: Audio Format
-      hint: null
+      hint: Select the format of the final exported audio file.
       type: select_one
       options:
       - MP3
       - WAV
-      required: false
-    - id: 8
-      name: audio_bitrate
-      label: Audio Bitrate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: podcast_cover_art
-      label: Podcast Cover Art
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: social_media
-      label: Social Media
-      hint: null
-      type: select_multiple
-      options:
-      - Facebook
-      - Twitter
-      - Instagram
-      required: false
-    - id: 11
-      name: podcast_host
-      label: Podcast Host
-      hint: null
-      type: select_one
-      options:
-      - Host
-      - Co-Host
-      - Guest
-      required: true
-    - id: 12
-      name: recording_equipment
-      label: Recording Equipment
-      hint: null
-      type: select_one
-      options:
-      - External
-      - Internal
-      required: false
-    - id: 13
-      name: recording_location
-      label: Recording Location
-      hint: null
-      type: select_one
-      options:
-      - Studio
-      - Home
-      - Other
-      required: false
-    - id: 14
-      name: podcast_release_date
-      label: Release Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: episode_number
-      label: Episode Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: episode_title
-      label: Episode Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: episode_description
-      label: Episode Description
-      hint: null
-      type: text
-      options: []
+      - AAC
       required: true
     - id: 18
-      name: podcast_tagline
-      label: Podcast Tagline
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: podcast_description
-      label: Podcast Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: podcast_category
       label: Podcast Category
-      hint: null
-      type: select_multiple
+      hint: Choose the category used in podcast directories, if applicable.
+      type: select_one
       options:
       - General
       - Entertainment
+      - News
+      - Business
+      - Education
+      - Technology
+      - Health and Fitness
+      - Other
       required: false
-    - id: 21
-      name: release_time
-      label: Release Time
-      hint: null
-      type: time
-      options: []
+    - id: 19
+      name: social_media_channels
+      label: Social Media Channels
+      hint: Select the platforms where this episode will be promoted.
+      type: select_multiple
+      options:
+      - Facebook
+      - X (Twitter)
+      - Instagram
+      - LinkedIn
+      - TikTok
+      - YouTube
       required: false
-    - id: 22
-      name: recording_date
-      label: Recording Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: episode_date
-      label: Episode Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 24
-      name: episode_time
-      label: Episode Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: recording_time
-      label: Recording Time
-      hint: null
-      type: time
+    - id: 20
+      name: publishing_notes
+      label: Publishing Notes
+      hint: Add anything else needed for publishing, such as scheduled promos or RSS notes.
+      type: textarea
       options: []
       required: false

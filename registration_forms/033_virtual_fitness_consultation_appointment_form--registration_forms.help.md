@@ -1,43 +1,55 @@
-# virtual_fitness_consultation_appointment_form - Help Guide
+# Virtual Fitness Consultation Appointment Form
+
 ## Purpose
-The virtual fitness consultation appointment form is designed to gather information from users to schedule a virtual appointment for a fitness consultation. This form will guide you through the process of filling out the form.
 
-## How To Complete This Form
-1. Fill out the User Info section with your name, email, and phone number.
-2. Choose an appointment time that suits you best in the Appointment Time section.
-3. Select the type of service you require in the Service Type section.
-4. Choose the services you want to book in the Services section.
-5. Enter the appointment date and time in the Appointment Date and Appointment Time sections.
-6. Provide additional information about the services you want to book in the Services Info section.
-7. Enter your payment information in the Payment Info section.
-8. Choose your payment method and confirm the payment status in the Payment Method and Payment Status sections.
-9. Provide any additional comments or information in the Client Message and Additional Message sections.
-10. Enter any additional details about the services you want to book in the Services Additional Details section.
-11. Finally, enter the appointment location and any additional notes or instructions in the Appointment Location, Appointment Address, Appointment Notes, and Appointment Instructions sections.
+This form books a one-on-one virtual fitness consultation with a coach or trainer. It is intended for anyone who wants an initial session to assess their fitness level, get guidance on training or nutrition, or plan a path toward a specific goal. The form collects your contact details, the focus of the consultation, your fitness background and goals, a preferred date, time, and video platform, and any health considerations the coach should be aware of.
 
-## Field-by-Field Explanation
+## How to Complete the Form
 
-* **User Info**: This is where you need to enter your name, email, and phone number.
-* **Appointment Time**: Choose an appointment time that suits you best.
-* **Service Type**: Select the type of service you require, such as Consultation, Coaching, Training, or Workout.
-* **Services**: Choose the services you want to book, such as Consultation, Coaching, Training, or Workout.
-* **Appointment Date**: Enter the date of the appointment.
-* **Appointment Time**: Confirm the time of the appointment.
-* **Services Info**: Provide additional information about the services you want to book.
-* **Client Info**: This is an optional section where you can provide any additional information about yourself.
-* **Additional Info**: This is an optional section where you can provide any additional information about your appointment.
-* **Payment Info**: Enter your payment information.
-* **Payment Method**: Choose your payment method, such as Card or Bank.
-* **Payment Status**: Confirm your payment status.
-* **Services Status**: Confirm the status of the services you want to book.
-* **Client Message**: Provide any message to the client.
-* **Additional Message**: This is an optional section where you can provide any additional message.
-* **Services Details**: Provide any additional details about the services you want to book.
-* **Services Additional Details**: This is an optional section where you can provide any additional details about the services you want to book.
-* **Appointment Location**: Choose the location of the appointment, such as Online or In-person.
-* **Appointment Address**: Enter the address of the appointment.
-* **Appointment Notes**: Provide any additional notes or instructions about the appointment.
-* **Appointment Instructions**: This is an optional section where you can provide any additional instructions about the appointment.
-* **Services Description**: Provide a brief description of the services you want to book.
-* **Services Duration**: Provide the duration of the services you want to book.
-* **Services Scheduling**: This is an optional section where you can provide any additional information about the scheduling of the services.
+Complete the fields in the order shown. Fields marked with an asterisk are required. After you submit, you will receive a confirmation with the session link and the exact time converted to your local time zone.
+
+### First Name and Last Name
+Required. Enter your name so the coach can address you during the session.
+
+### Email
+Required. The confirmation and video link are sent to this address. Double-check the spelling.
+
+### Phone
+Optional. Add a phone number only if you are comfortable being called to reschedule.
+
+### Consultation Focus
+Required. Choose the main purpose of the session (for example, a fitness assessment, nutrition guidance, or injury recovery planning) so the coach prepares the right material.
+
+### Primary Fitness Goal
+Optional. Select your main goal so the coach can tailor the session to it.
+
+### Experience Level and Current Activity Level
+Optional. These help the coach calibrate the session to your background. There are no wrong answers.
+
+### Health Considerations
+Optional. Describe any injuries, conditions, or limitations the coach should know about before the session. This information is used only to plan your session safely — it is not a medical assessment.
+
+### Preferred Consultation Date and Preferred Consultation Time
+Required. Choose your preferred day and time. The final time is confirmed by the coach after review.
+
+### Time Zone
+Required. Pick the time zone you will be in during the session so the confirmed time is shown correctly in your local time.
+
+### Preferred Video Platform
+Optional. Choose where you would like the session to run. Select "No Preference" if you do not mind.
+
+### Goals and Questions
+Optional. Share what you hope to get out of the consultation or specific questions you want answered.
+
+### How Did You Hear About Us?
+Optional. This helps us understand which channels work.
+
+### Booking Consent
+Required. Confirm that the information you provided is accurate and that this form books your consultation. If you select "No," the booking will not be made.
+
+## Before Publishing
+
+- The "Health Considerations" field is for planning a safe session, not a medical screening. The form and its coaches do not provide medical advice or diagnose conditions, so do not describe the consultation as medical care; clients with injuries or conditions should be told to consult a qualified health professional as needed.
+- Confirm the video platform, scheduling calendar, and time-zone handling are set up before publishing so that a submitted booking actually reaches the coach's calendar at the correct time.
+- The form asks for contact details and sensitive health notes. Decide how long you will retain submissions and who can access them, and keep health-related notes confidential.
+- Decide your rescheduling and cancellation policy before going live and communicate it in the confirmation email.

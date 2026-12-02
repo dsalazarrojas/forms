@@ -4,148 +4,120 @@ inputSchema:
     title: NGO Program Evaluation Data Consent Form
     pages:
     - id: 1
-      name: title
-      label: NGO Program Evaluation Data Consent Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: first_name
+      name: participant_first_name
       label: Participant First Name
-      hint: null
+      hint: Enter the first name of the person whose program data may be shared.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: participant_last_name
+      label: Participant Last Name
+      hint: Enter the last name of the person whose program data may be shared.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: email
+      name: participant_email
       label: Participant Email
-      hint: null
+      hint: Provide the email where the participant can be reached for follow-up questions about this consent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: program_participated
-      label: Participant Program Participated
-      hint: null
+      name: program_name
+      label: Program the Participant Took Part In
+      hint: Choose the NGO program the participant enrolled in or received services from.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Nutrition Program
+      - Education Support
+      - Health Outreach
+      - Vocational Training
+      - Women's Empowerment
+      - Other Program
+      required: true
     - id: 5
-      name: program_participated_other
-      label: Participant Program Participated Other (if not in list)
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: program_start_date
+      label: Program Start Date
+      hint: Select the date the participant began the program.
+      type: date
+      options: []
       required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
+      name: program_end_date
+      label: Program End Date
+      hint: Select the date the participant finished the program, if it has ended.
       type: date
       options: []
       required: false
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: location
-      label: Location
-      hint: null
+      name: program_location
+      label: Program Location
+      hint: Enter the city or site where the program took place.
       type: text
       options: []
       required: false
+    - id: 8
+      name: data_types_collected
+      label: Types of Data That May Be Shared
+      hint: Select all data categories the participant agrees may be used for evaluation, such as attendance, survey answers, or service records.
+      type: select_multiple
+      options:
+      - Attendance Records
+      - Survey and Questionnaire Answers
+      - Service or Outcome Records
+      - Demographic Information
+      - Photographs or Video
+      required: true
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
+      name: data_purpose
+      label: How the Data Will Be Used
+      hint: Describe how the evaluation data will be used, for example to measure program impact or improve future services.
       type: note
       options: []
       required: false
     - id: 10
       name: consent
-      label: Give consent for program evaluation data collection
-      hint: null
+      label: Consent to Data Collection and Sharing
+      hint: Choose Yes only if the participant agrees to have their program data collected and used for evaluation purposes.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 11
-      name: consent_other
-      label: Give consent for program evaluation data collection (other)
-      hint: null
+      name: consent_name
+      label: Name of Person Giving Consent
+      hint: Type the full name of the person confirming this consent. This acts as a digital signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: other_comments
-      label: Other comments
-      hint: null
-      type: note
+      name: consent_date
+      label: Date of Consent
+      hint: Select today's date as the date consent is given.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: nonprofit_name
-      label: Nonprofit Name
-      hint: null
+      name: contact_name
+      label: Contact Person Name
+      hint: Enter the name of the NGO staff member collecting this consent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: nonprofit_email
-      label: Nonprofit Email
-      hint: null
+      name: contact_email
+      label: Contact Person Email
+      hint: Provide the staff member's email for any consent-related questions.
       type: email
       options: []
       required: false
     - id: 15
-      name: nonprofit_phone
-      label: Nonprofit Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: nonprofit_comments
-      label: Nonprofit Comments
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add any notes about the participant's data preferences or questions raised about consent.
       type: note
-      options: []
-      required: false
-    - id: 17
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: created_at
-      label: Created At
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: date
       options: []
       required: false

@@ -1,52 +1,41 @@
 # Food Production Process Flow Checklist - Help Guide
+
 ## Purpose
-This form is used to document the production process, including production steps, dates, times, equipment used, employee names, and comments.
+This checklist documents a food production run from start to finish, so a facility can keep an accurate record of what was made, which steps were completed, who operated the line, and how the run was reviewed. It is used by production operators, team leads, and quality staff who need a single, traceable record for each batch. It collects the batch number, product, times, completed process steps, equipment, personnel, and a final review result with signature.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Start by reviewing the introduction page, which provides an overview of the production process.
-2. For each production phase, select the relevant production steps and equipment used.
-3. Enter the production date and time for each phase.
-4. Add employee names and signatures for each phase.
-5. Enter any comments or additional information for each phase.
-6. Review each phase and confirm that the production process was completed correctly.
+1. Enter the unique batch number and product name for the run in the "Production / Batch Number" and "Product Name" fields.
+2. Enter the date, start time, and end time for the run in the corresponding fields.
+3. Select every process step that was completed in the "Steps Completed" field.
+4. List the equipment used in the "Equipment Used" field, including serial numbers if you have them.
+5. Enter the name of the person who led the run in the "Operator Name" field, and any other team members in "Other Team Members".
+6. Record any deviations or issues in the "Deviations or Issues" field, or leave it blank if there were none.
+7. Select the outcome of the final review in the "Final Review Result" field.
+8. Enter the reviewer's name, type their signature, and enter the review date, then submit.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (`introduction_page`, note, optional): This page provides an overview of the production process and its purpose.
-* **Production Steps** (`production_steps_page`, select_one, optional): Select the relevant production steps for this phase of production.
-	+ **Production Steps** (`production_steps_page`, select_multiple, optional): Select at least 4 production steps for this phase of production.
-* **Production Date** (`production_date`, date, optional): Enter the production date for this phase of production.
-* **Production Time** (`production_time`, time, optional): Enter the production time for this phase of production.
-* **Equipment Used** (`equipment_used`, select_multiple, required): Select the equipment used for this phase of production.
-* **Employee Names** (`employee_names`, select_multiple, required): Select the employee(s) who worked on this phase of production.
-* **Employee Signatures** (`employee_signatures`, select_multiple, required): Select the employee(s) who signed off on this phase of production.
-* **Comments** (`comments`, note, optional): Enter any comments or additional information for this phase of production.
-* **Review** (`review`, select_one, required): Confirm that this phase of production was completed correctly.
-* **Production Number** (`production_number`, text, optional): Enter the production number for this phase of production.
-* **Production Date 2** (`production_date_2`, date, optional): Enter the production date for this phase of production.
-* **Production Time 2** (`production_time_2`, time, optional): Enter the production time for this phase of production.
-* **Equipment Serial Number** (`equipment_serial_num`, text, optional): Enter the equipment serial number for this phase of production.
-* **Production Number 2** (`production_number_2`, text, optional): Enter the production number for this phase of production.
-* **Employee Name 2** (`employee_name_2`, text, optional): Enter the employee name for this phase of production.
-* **Comments 2** (`comments_2`, note, optional): Enter any comments or additional information for this phase of production.
-* **Review 2** (`review_2`, select_one, required): Confirm that this phase of production was completed correctly.
-* **Comments 3** (`comments_3`, note, optional): Enter any comments or additional information for this phase of production.
-* **Production Date 3** (`production_date_3`, date, optional): Enter the production date for this phase of production.
-* **Production Number 3** (`production_number_3`, text, optional): Enter the production number for this phase of production.
-* **Employee Name 3** (`employee_name_3`, text, optional): Enter the employee name for this phase of production.
-* **Production Date 4** (`production_date_4`, date, optional): Enter the production date for this phase of production.
-* **Production Time 4** (`production_time_4`, time, optional): Enter the production time for this phase of production.
-* **Comments** (`comments`, note, optional): Enter any additional information for this phase of production.
+* **Introduction**: Read the guidance at the top before starting; complete the checklist during or right after the run.
+* **Production / Batch Number**: Enter the unique number assigned to this production run. Use the same number your facility uses for traceability.
+* **Product Name**: Enter the name of the product being produced.
+* **Production Date**: Enter the date the production run started.
+* **Start Time**: Enter the time the production run started.
+* **End Time**: Enter the time the production run finished.
+* **Steps Completed**: Select every step completed during the run, including receiving raw materials, mixing, cooking, cooling, filling, labeling, and cleaning.
+* **Equipment Used**: List the equipment or vessels used in this run, including serial numbers if available.
+* **Operator Name**: Enter the name of the person who led the production run.
+* **Other Team Members**: Enter the names of any other team members involved in the run.
+* **Deviations or Issues**: Describe any steps that did not go as planned, such as temperature or timing issues. Leave blank if none.
+* **Final Review Result**: Select the outcome of the review: Pass, Pass With Notes, or Needs Correction.
+* **Reviewer Name**: Enter the name of the person performing the final review.
+* **Reviewer Signature**: Type your full name as your signature to confirm the review is accurate.
+* **Review Date**: Enter the date the final review was completed.
+* **Additional Comments**: Add any other observations about this production run.
 
-## Tips
-
-* Make sure to select all relevant production steps and equipment used for each phase of production.
-* Confirm that the production process was completed correctly for each phase.
-* Enter accurate production dates and times.
-* Ensure that employee names and signatures are correct.
-* Use the "Comments" field to enter any additional information or explanations.
-* Review each phase carefully before submitting the form.
-* Make sure to enter the correct production number for each phase.
-* Review each phase again after completing the form to ensure that all required fields are filled out correctly.
+## Before publishing
+- This checklist is an internal production record, not a certificate of compliance or a food-safety audit. Do not present it as proof of regulatory approval by any agency.
+- Align the "Steps Completed" list and review questions with your facility's actual process flow and any applicable food-safety program (such as HACCP) before going live, and add or remove steps to match your real process.
+- Decide how long records must be retained and who may view them, since this form collects production and personnel data.
+- Confirm that the person acting as reviewer is authorized to sign off in your facility, and keep the "Final Review Result" field linked to your corrective-action process when it does not pass.

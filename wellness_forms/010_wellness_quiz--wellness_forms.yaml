@@ -1,206 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: Wellness Quiz
+    title: Wellness Self-Check Quiz
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
-      type: text
+      name: quiz_intro
+      label: About This Quiz
+      hint: A short, non-diagnostic self-reflection on daily wellness habits.
+      type: note
       options: []
       required: false
     - id: 2
-      name: demographic_info
-      label: User Demographics
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: well_be
-      label: Wellness Behaviors
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: sleep_habits
-      label: Sleep Habits
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: medication_use
-      label: Medication Use
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: mental_status
-      label: Mental Status
-      hint: null
+      name: sleep_hours
+      label: How Many Hours Do You Usually Sleep per Night?
+      hint: Your typical sleep over the past two weeks.
       type: select_one
       options:
-      - Depression
-      - Anxiety
-      - None
-      - Other
-      - Prefer Not to Say
+      - Less than 5 hours
+      - 5-6 hours
+      - 7-8 hours
+      - More than 8 hours
       required: false
-    - id: 7
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: health_risk_factors
-      label: Health Risk Factors
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: lifestyle_choices
-      label: Lifestyle Choices
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: sleep_patterns
-      label: Sleep Patterns
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: physical_health
-      label: Physical Health
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: mental_health
-      label: Mental Health
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: wellness_practices
-      label: Wellness Practices
-      hint: null
-      type: select_multiple
-      options:
-      - Regular Exercise
-      - Balanced Diet
-      - Mindfulness
-      - Meditation
-      - Stress Management
-      - None
-      - Other
-      - Prefer Not to Say
-      required: false
-    - id: 14
-      name: health_outcome
-      label: Health Outcome
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
+    - id: 3
       name: physical_activity
-      label: Physical Activity
-      hint: null
+      label: How Often Do You Do Physical Activity?
+      hint: Any movement — walking, sports, workouts, or active hobbies.
+      type: select_one
+      options:
+      - Daily
+      - A few times a week
+      - Once a week
+      - Rarely
+      - Never
+      required: false
+    - id: 4
+      name: stress_level
+      label: How Would You Rate Your Current Stress Level?
+      hint: Your general sense over the past two weeks.
       type: select_one
       options:
       - Low
       - Moderate
       - High
-      - Very High
-      - Prefer Not to Say
+      - Very high
       required: false
-    - id: 16
-      name: health_risk_factors
-      label: Health Risk Factors
-      hint: null
+    - id: 5
+      name: mood_check
+      label: How Has Your Mood Been Lately?
+      hint: Select the option that best fits your recent experience.
+      type: select_one
+      options:
+      - Mostly positive
+      - Balanced
+      - Often low
+      - Prefer not to answer
+      required: false
+    - id: 6
+      name: wellness_practices
+      label: Which Wellness Practices Do You Use Regularly?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Sedentary
-      - Smoking
-      - High Blood Pressure
-      - Diabetes
-      - Heart Disease
-      - None
+      - Regular exercise
+      - Balanced meals
+      - Consistent sleep schedule
+      - Mindfulness or meditation
+      - Time outdoors
+      - Staying connected with others
+      - None of these right now
       - Other
-      - Prefer Not to Say
       required: false
-    - id: 17
-      name: health_outcome
-      label: Health Outcome
-      hint: null
+    - id: 7
+      name: support_access
+      label: Do You Know Where to Find Support If You Need It?
+      hint: Such as a counselor, coach, clinic, or trusted person.
+      type: select_one
+      options:
+      - 'Yes'
+      - Not sure
+      - 'No'
+      required: false
+    - id: 8
+      name: what_to_improve
+      label: One Area You Would Like to Improve
+      hint: E.g., sleep, movement, stress, connection — whatever feels most useful.
       type: text
       options: []
       required: false
-    - id: 18
-      name: mental_health_score
-      label: Mental Health Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: physical_health_score
-      label: Physical Health Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: health_risk_factors_score
-      label: Health Risk Factors Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: welllness_score
-      label: Welllness Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: welllness_score_2
-      label: Welllness Score 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: welllness_score_3
-      label: Welllness Score 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: welllness_score_4
-      label: Welllness Score 4
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: welllness_score_5
-      label: Welllness Score 5
-      hint: null
-      type: number
+    - id: 9
+      name: additional_notes
+      label: Anything Else You Want to Note
+      hint: Optional — any context you want to remember about this check-in.
+      type: text
       options: []
       required: false

@@ -1,40 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: medical science liaison interview evaluation form
+    title: Medical Science Liaison Interview Evaluation Form
     pages:
     - id: 1
       name: interviewee_name
       label: Interviewee Name
-      hint: null
+      hint: Enter the full name of the candidate being interviewed.
       type: text
       options: []
       required: true
     - id: 2
       name: evaluation_date
       label: Evaluation Date
-      hint: null
+      hint: Select the date the interview and evaluation take place.
       type: date
       options: []
       required: true
     - id: 3
       name: score
-      label: Score
-      hint: null
+      label: Overall Score
+      hint: Enter the overall interview score using the team's scale (for example, 1 to 5).
       type: number
       options: []
       required: true
     - id: 4
       name: comments
-      label: Comments
-      hint: null
+      label: Interviewee Comments
+      hint: Record observations about the candidate's answers during the interview.
       type: text
       options: []
       required: false
     - id: 5
       name: evaluation_type
       label: Evaluation Type
-      hint: null
+      hint: "Select the role the candidate was evaluated for: Medical Science Liaison or Other."
       type: select_one
       options:
       - Medical Science Liaison
@@ -43,70 +43,70 @@ inputSchema:
     - id: 6
       name: evaluation_score_1_1
       label: Evaluation Score 1.1
-      hint: null
+      hint: "Rate the candidate's medical and scientific expertise relevant to the role (1 to 5)."
       type: number
       options: []
       required: true
     - id: 7
       name: evaluation_score_1_2
       label: Evaluation Score 1.2
-      hint: null
+      hint: "Rate how well the candidate discussed the company's products and clinical data (1 to 5)."
       type: number
       options: []
       required: true
     - id: 8
       name: evaluation_score_2_1
       label: Evaluation Score 2.1
-      hint: null
+      hint: "Rate the candidate's communication and presentation skills during the interview (1 to 5)."
       type: number
       options: []
       required: true
     - id: 9
       name: evaluation_score_2_2
       label: Evaluation Score 2.2
-      hint: null
+      hint: "Rate the candidate's ability to build rapport with healthcare professionals (1 to 5)."
       type: number
       options: []
       required: true
     - id: 10
-      name: field_10
-      label: Field 10
-      hint: null
+      name: performance_notes
+      label: Additional Performance Notes
+      hint: Use this space for any performance observations not captured by the numeric scores.
       type: text
       options: []
       required: false
     - id: 11
       name: evaluator_name
       label: Evaluator Name
-      hint: null
+      hint: Enter the name of the person conducting the evaluation.
       type: text
       options: []
       required: true
     - id: 12
-      name: comments
-      label: Comments
-      hint: null
+      name: evaluator_comments
+      label: Evaluator Comments
+      hint: Enter the evaluator's overall comments and observations from the session.
       type: text
       options: []
       required: false
     - id: 13
       name: email
       label: Evaluator Email
-      hint: null
+      hint: Enter the evaluator's email address for follow-up or record keeping.
       type: email
       options: []
       required: false
     - id: 14
       name: phone
       label: Evaluator Phone
-      hint: null
+      hint: Enter the evaluator's phone number, if follow-up contact may be needed.
       type: text
       options: []
       required: false
     - id: 15
-      name: comments
-      label: Comments
-      hint: null
+      name: evaluation_comments
+      label: Overall Evaluation Notes
+      hint: "Summarize the candidate's overall performance and any suggested next steps."
       type: text
       options: []
       required: false

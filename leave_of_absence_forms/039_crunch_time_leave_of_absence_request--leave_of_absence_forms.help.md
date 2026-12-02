@@ -1,43 +1,45 @@
-# crunch_time_leave_of_absence_request - Help Guide
+# Crunch Time Leave of Absence Request - Help Guide
+
 ## Purpose
-This form is designed to guide users through the necessary information required for a leave of absence request.
+The Crunch Time Leave of Absence Request lets employees request time off during a busy delivery period, when schedules are tight and work needs to be covered. It is filled out by the employee and reviewed by their manager. The form collects the employee's details, the type and dates of leave, the reason, and a plan for how their work will be covered while they are away.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the General Information page with your basic details.
-2. Select the type of leave you are requesting from the options provided.
-3. Enter the start and end dates of your leave.
-4. Provide a brief reason for your leave.
-5. Add any additional comments or notes if necessary.
-6. Specify the approval status and manager comments if necessary.
-7. Confirm manager approvals and status.
-8. Identify any team coverage and coverage details.
+1. Enter your full name and work email, and optionally your department and job title.
+2. Choose the type of leave and the start and end dates.
+3. Explain why you need the leave.
+4. Describe how your work will be covered while you are away, and name the person covering it if that is already arranged.
+5. Note any deadlines affected and submit the request for review.
 
 ## Field-by-Field Explanation
 
-* **General Information** (`1`, `text`, required: false): This section is for entering your basic details such as employee_name, department, job_title, and team_name.
-* **leave_type** (`2`, `select_one`, required: false): Select from the options: Vacation, Personal Leave, Sick Leave, or Other.
-* **start_date** (`3`, `date`, required: false): Enter the start date of your leave.
-* **end_date** (`4`, `date`, required: false): Enter the end date of your leave.
-* **reason** (`5`, `note`, required: false): Provide a brief reason for your leave.
-* **comments** (`6`, `note`, required: false): Add any additional comments or notes if necessary.
-* **approval_status** (`7`, `select_one`, required: false): Select from the options: Approved, Pending, or Rejected.
-* **manager_comments** (`8`, `note`, required: false): Enter manager comments if necessary.
-* **employee_name** (`9`, `text`, required: false): Enter your employee name.
-* **department** (`10`, `text`, required: false): Enter your department.
-* **job_title** (`11`, `text`, required: false): Enter your job title.
-* **team_name** (`12`, `text`, required: false): Enter your team name.
-* **manager_name** (`13`, `text`, required: false): Enter your manager name.
-* **manager_email** (`14`, `email`, required: false): Enter your manager's email.
-* **manager_phone** (`15`, `text`, required: false): Enter your manager's phone number.
-* **manager_approvals** (`16`, `select_multiple`, required: false): Confirm manager approvals.
-* **manager_status** (`17`, `select_one`, required: false): Select manager status: Approved, Pending, or Rejected.
-* **team_leader** (`18`, `select_one`, required: false): Select team leader: No One or Team Leader.
-* **comments** (`19`, `note`, required: false): Add any comments if necessary.
-* **employee_approvals** (`20`, `select_multiple`, required: false): Confirm employee approvals.
-* **coverage** (`21`, `select_one`, required: false): Select coverage: No Coverage or Team Leader.
-* **coverage_name** (`22`, `text`, required: false): Enter coverage name if team leader is selected.
-* **coverage_start** (`23`, `date`, required: false): Enter coverage start date if team leader is selected.
-* **coverage_end** (`24`, `date`, required: false): Enter coverage end date if team leader is selected.
-* **coverage_comments** (`25`, `note`, required: false): Add any coverage comments if necessary.
+* **Your Full Name** (`employee_name`, `text`, required): Your name as it appears on your employee record.
+* **Your Work Email** (`employee_email`, `email`, required): Where the approval decision is sent.
+* **Department** (`department`, `text`, optional): The department you work in.
+* **Job Title** (`job_title`, `text`, optional): Your current job title.
+* **Type of Leave** (`leave_type`, `select_one`, required): The kind of leave requested. Choose one:
+	+ Vacation
+	+ Personal Leave
+	+ Sick Leave
+	+ Family Leave
+	+ Other
+* **Leave Start Date** (`start_date`, `date`, required): The first day of your requested leave.
+* **Leave End Date** (`end_date`, `date`, required): The last day of your requested leave.
+* **Reason for Leave** (`reason`, `text`, required): Why you need the leave. Details help your manager review the request.
+* **How Work Will Be Covered** (`coverage_plan`, `text`, required): Who will handle your responsibilities, or how your tasks will be managed, while you are away.
+* **Person Covering Your Work** (`coverage_person`, `text`, optional): The colleague covering your work, if already arranged.
+* **Impact on Current Deadlines** (`deadline_impact`, `text`, optional): Upcoming deadlines or deliverables affected by this leave and your plan for them.
+* **Additional Comments** (`comments`, `text`, optional): Anything else your manager should consider when reviewing this request.
+
+## Tips
+
+* Submit your request as early as possible — leave during a crunch period needs time to approve and arrange coverage.
+* Be specific in the coverage plan; a named person makes approval much faster.
+* If you are requesting sick leave, check your employee handbook for whether documentation is required.
+
+## Before publishing
+
+- This form submits a request; it does not guarantee approval. State that leave is granted only after the manager confirms it, and tell employees how they will be notified.
+- Point employees to the current leave policy (how far in advance to apply, accrual, documentation requirements) rather than restating it in the form, so the form never drifts from policy.
+- Do not imply a legal entitlement to leave (such as FMLA or a specific statutory leave) unless the company actually offers it; keep the type options aligned with the categories your policy defines.
+- Keep this form internal to employees; leave reasons may contain sensitive personal information, so restrict access and follow your HR data-handling rules.

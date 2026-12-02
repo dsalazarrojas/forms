@@ -1,93 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: orthotic_device_consent_form
+    title: Orthotic Device Consent Form
     pages:
     - id: 1
       name: general_information
       label: General Information
-      hint: null
-      type: text
+      hint: Complete this section with the patient's details.
+      type: note
       options: []
       required: false
     - id: 2
-      name: patient_consent
-      label: Patient Consent
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 3
-      name: device_information
-      label: Device Information
-      hint: null
-      type: select_multiple
-      options:
-      - Walker
-      - Canes
-      - Other
-      required: true
-    - id: 4
-      name: medical_history
-      label: Medical History
-      hint: Please describe any medical conditions you may have.
+      name: patient_name
+      label: Patient Name
+      hint: Full name of the patient who will use the device.
       type: text
       options: []
       required: true
-    - id: 5
-      name: medication
-      label: Medication
-      hint: null
+    - id: 3
+      name: patient_consent
+      label: Patient Consent
+      hint: Choose I consent if you agree to the use of the orthotic device described below.
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
+    - id: 4
+      name: device_type
+      label: Device Type
+      hint: Select the type of orthotic device being used.
       type: select_multiple
       options:
-      - Medication 1
-      - Medication 2
+      - Walker
+      - Cane
+      - Crutches
+      - Other
+      required: true
+    - id: 5
+      name: device_details
+      label: Device Details
+      hint: Describe the specific device, how it is fitted, and what it is for.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: device_information
-      label: Device Information
-      hint: null
+      name: medical_history
+      label: Medical History
+      hint: Describe any medical conditions that may affect your use of an orthotic device.
       type: text
       options: []
       required: true
     - id: 7
+      name: medication
+      label: Medications
+      hint: List any medications you are currently taking.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Any additional comments or questions about the device.
+      type: text
       options: []
       required: false
-    - id: 8
-      name: patient_signature
-      label: Signature
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
     - id: 9
-      name: provider_signature
-      label: Provider Signature
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: patient_signature
+      label: Patient Signature
+      hint: Type your full name as your signature.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: date_signed
-      label: Date Signed
-      hint: null
-      type: date
+      name: provider_signature
+      label: Provider Signature
+      hint: The provider's typed full name as their signature.
+      type: text
       options: []
       required: true
     - id: 11
+      name: date_signed
+      label: Date Signed
+      hint: The date this consent form was signed.
+      type: date
+      options: []
+      required: true
+    - id: 12
       name: time_signed
       label: Time Signed
-      hint: null
+      hint: The time this consent form was signed.
       type: time
       options: []
       required: true

@@ -6,156 +6,153 @@ inputSchema:
     - id: 1
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Enter the date the impact occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: reported_by
       label: Reported By
-      hint: null
+      hint: Select whether the incident was reported by the marina, port authority, or boat crew.
       type: select_one
       options:
-      - marina
-      - port
-      - boat
-      required: false
+      - Marina
+      - Port
+      - Boat crew
+      required: true
     - id: 3
-      name: marina_name
-      label: marina
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter the name of the person who reported the incident.
       type: text
       options: []
       required: false
     - id: 4
+      name: marina_name
+      label: Marina Name
+      hint: Enter the name of the marina where the incident occurred.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: location
       label: Location
-      hint: null
+      hint: Enter the specific location, such as a berth, dock, or channel.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 6
       name: boat_type
       label: Boat Type
-      hint: null
+      hint: Select the type of boat affected by the incident.
       type: select_one
       options:
-      - sail
-      - power
-      - row
-      required: false
-    - id: 6
+      - Sail
+      - Power
+      - Row
+      required: true
+    - id: 7
       name: boat_name
       label: Boat Name
-      hint: null
+      hint: Enter the name or registration number of the affected boat.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 8
       name: incident_type
       label: Incident Type
-      hint: null
+      hint: Select the type of incident that occurred.
       type: select_one
       options:
-      - grounding
-      - docking
-      - collision
-      required: false
-    - id: 8
+      - Grounding
+      - Docking
+      - Collision
+      required: true
+    - id: 9
       name: description
       label: Description
-      hint: null
+      hint: Describe what happened and the conditions at the time of the impact.
       type: text
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 10
       name: impact_type
       label: Impact Type
-      hint: null
+      hint: Select the level of impact to the vessel or dock.
       type: select_one
       options:
-      - major
-      - minor
-      - moderate
-      required: false
-    - id: 10
+      - Minor
+      - Moderate
+      - Major
+      required: true
+    - id: 11
       name: severity
       label: Severity
-      hint: null
+      hint: Select the overall severity of the incident.
       type: select_one
       options:
-      - major
-      - minor
-      - moderate
-      required: false
-    - id: 11
+      - Minor
+      - Moderate
+      - Major
+      required: true
+    - id: 12
       name: comments
       label: Comments
-      hint: null
+      hint: Add any additional observations about the incident.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - marina
-      - port
-      - boat
       required: false
     - id: 13
+      name: assigned_to
+      label: Assigned To
+      hint: Select the team responsible for handling this incident.
+      type: select_one
+      options:
+      - Marina
+      - Port
+      - Boat crew
+      required: true
+    - id: 14
       name: status
       label: Status
-      hint: null
+      hint: Select the current status of this incident record.
       type: select_one
       options:
-      - new
-      - ongoing
-      - closed
-      required: false
-    - id: 14
-      name: follow_up_status
-      label: Follow Up Status
-      hint: null
-      type: select_one
-      options:
-      - new
-      - in progress
-      - completed
-      required: false
+      - New
+      - Ongoing
+      - Closed
+      required: true
     - id: 15
+      name: follow_up_status
+      label: Follow-up Status
+      hint: Select the status of the follow-up work.
+      type: select_one
+      options:
+      - New
+      - In Progress
+      - Completed
+      required: true
+    - id: 16
       name: follow_up_comments
-      label: Follow Up Comments
-      hint: null
+      label: Follow-up Comments
+      hint: Add notes about the follow-up actions taken.
       type: text
       options: []
       required: false
-    - id: 16
-      name: follow_up_assigned_to
-      label: Follow Up Assigned To
-      hint: null
-      type: select_one
-      options:
-      - marina
-      - port
-      - boat
-      required: false
     - id: 17
-      name: follow_up_status
-      label: Follow Up Status
-      hint: null
+      name: follow_up_assigned_to
+      label: Follow-up Assigned To
+      hint: Select the team assigned to complete the follow-up.
       type: select_one
       options:
-      - new
-      - in progress
-      - completed
-      required: false
+      - Marina
+      - Port
+      - Boat crew
+      required: true
     - id: 18
-      name: follow_up_comments
-      label: Follow Up Comments
-      hint: null
-      type: text
+      name: follow_up_due_date
+      label: Follow-up Due Date
+      hint: Enter the date the follow-up work should be completed.
+      type: date
       options: []
       required: false

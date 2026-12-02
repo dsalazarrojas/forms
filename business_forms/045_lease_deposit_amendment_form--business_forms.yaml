@@ -1,99 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: lease_deposit_amendment_form
+    title: Lease Deposit Amendment Agreement
     pages:
     - id: 1
-      name: landlord
-      label: Landlord
-      hint: null
+      name: landlord_name
+      label: Landlord Full Name
+      hint: Enter the full legal name of the landlord or authorized agent.
       type: text
       options: []
       required: true
     - id: 2
-      name: tenant
-      label: Tenant
-      hint: null
+      name: tenant_name
+      label: Tenant Full Name
+      hint: Enter the full legal name of the tenant as it appears on the lease.
       type: text
       options: []
       required: true
     - id: 3
-      name: deposit_amount
-      label: Deposit Amount
-      hint: null
-      type: number
+      name: property_address
+      label: Property Address
+      hint: Enter the street address and unit number covered by the lease.
+      type: text
       options: []
       required: true
     - id: 4
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: original_deposit_amount
+      label: Original Deposit Amount
+      hint: Enter the deposit amount in the current lease, numbers only.
+      type: number
+      options: []
+      required: true
     - id: 5
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
+      name: amended_deposit_amount
+      label: Amended Deposit Amount
+      hint: Enter the new agreed deposit amount, numbers only.
+      type: number
       options: []
       required: true
     - id: 6
-      name: payment_terms
-      label: Payment Terms
-      hint: null
+      name: payment_method
+      label: Payment Method for Difference
+      hint: Select how any additional deposit or refund will be paid.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Bank Transfer
+      - Cashier Check
+      - Personal Check
+      - Money Order
+      - Escrow Account
+      - No Payment Required
+      required: true
     - id: 7
-      name: deposit_refund
-      label: Deposit RefundchartInstance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: amended_terms
-      label: Amended Terms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: agreement_date
-      label: Agreement Date
-      hint: null
+      name: payment_date
+      label: Payment Due Date
+      hint: Select the date the amended amount is due.
       type: date
       options: []
       required: true
+    - id: 8
+      name: deposit_refund_terms
+      label: Deposit Refund Terms
+      hint: Briefly describe when and how the deposit will be refunded at lease end.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: amended_terms_summary
+      label: Summary of Amended Terms
+      hint: Summarize what is changing and what stays the same in plain language.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: landlord_confirmation
-      label: Landlord Confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: agreement_date
+      label: Amendment Agreement Date
+      hint: Select the date both parties agree to these amended terms.
+      type: date
+      options: []
       required: true
     - id: 11
-      name: tenant_confirmation
-      label: Tenant Confirmation
-      hint: null
+      name: landlord_confirmation
+      label: Landlord Confirmation
+      hint: Landlord confirms agreement to the amended terms listed above.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - I Agree to the Amended Terms
+      - I Do Not Agree
       required: true
     - id: 12
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: tenant_confirmation
+      label: Tenant Confirmation
+      hint: Tenant confirms agreement to the amended terms listed above.
+      type: select_one
+      options:
+      - I Agree to the Amended Terms
+      - I Do Not Agree
+      required: true
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any conditions, references to lease sections, or clarifications.
+      type: text
       options: []
       required: false

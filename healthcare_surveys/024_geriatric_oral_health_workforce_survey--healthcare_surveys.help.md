@@ -1,80 +1,40 @@
 # Geriatric Oral Health Workforce Survey - Help Guide
 
 ## Purpose
-This form is designed to collect information from healthcare workers about their experiences and perceptions of providing care to geriatric patients. The survey aims to understand the challenges and barriers faced by healthcare workers in providing care to geriatric patients, as well as their training needs and priorities in this area.
+This survey is used by health workforce researchers and oral health organizations to understand how dental professionals provide care to older adults. It collects basic professional details, whether and how often respondents work with patients aged 65 and over, and their training, confidence, and priorities in geriatric care. It also asks about the barriers professionals face and the resources or training they need. The results are used for workforce planning and continuing education decisions, not for individual performance review.
 
 ## How To Complete This Form
+To complete this survey, please follow these steps:
 
-To complete this form, please follow these steps:
-
-1. Please fill in your personal details (First Name, Last Name, Age, Email, Phone) in the "Personal Information" section.
-2. Answer questions about your experience working with geriatric patients, including whether you provide care to geriatric patients, your training in geriatric care, and your confidence and priority level in providing care to these patients.
-3. Describe any barriers you face when providing care to geriatric patients.
-4. Indicate whether you have received any geriatric care training or education.
-5. Select any additional barriers that you face when providing care to geriatric patients, and describe how you would address these barriers.
-6. Finally, provide any additional comments or suggestions for improving care to geriatric patients.
+1. Enter your professional details and years of experience.
+2. Answer the geriatric care questions based on your current or most recent practice.
+3. Select every barrier that applies and describe any needs or goals in the open-text fields.
 
 ## Field-by-Field Explanation
 
-### First Name (`first_name`, `text`, required)
-Enter your first name.
+* **Introduction**: Explains the purpose of the survey and that participation is voluntary and confidential.
+* **First Name**: Enter your first name so the survey team can identify your response.
+* **Last Name**: Enter your last name so the survey team can identify your response.
+* **Age**: Enter your age.
+* **Email**: Optional - enter your email address if you are happy to be contacted about follow-up questions.
+* **Phone**: Optional - enter your phone number if you are happy to be contacted by phone.
+* **Role**: Select the role that best describes your job (Dentist, Dental hygienist, Dental assistant, or Other).
+* **Years of Experience**: Enter the number of years you have worked in oral health.
+* **Hours Worked in the Last 14 Days**: Enter the number of hours you worked in the last 14 days.
+* **Do You Currently Provide Care to Older Adults?**: Select 'True' if a significant part of your work involves patients aged 65 and over.
+* **How Often Do You Provide Geriatric Care?**: Choose how often you care for older adult patients (Daily, Weekly, Monthly, or Rarely).
+* **Have You Received Formal Geriatric Care Training?**: Select 'True' if you have completed training or education specific to older adult care.
+* **How Confident Do You Feel Providing Geriatric Care?**: Rate your confidence in caring for older adult patients.
+* **How Important Is Geriatric Care to You?**: Rate how important providing geriatric care is in your work.
+* **Barriers to Geriatric Care**: Select all barriers that affect your ability to provide geriatric care.
+* **Barrier Details**: Describe the barriers you selected and how they affect your work, if you wish.
+* **Workforce Needs and Goals**: Describe the training, staffing, or resources that would help you provide better geriatric care.
+* **Additional Comments**: Share any other comments or suggestions about geriatric oral health care.
 
-### Last Name (`last_name`, `text`, required)
-Enter your last name.
+## Before Publishing
 
-### Age (`age`, `number`, required)
-Enter your age.
-
-### Email (`email`, `email`, required)
-Enter your email address.
-
-### Phone (`phone`, `text`, required)
-Enter your phone number.
-
-### Provide care to geriatric patients (`geriatric_care`, `select_one`, required)
-Check if you provide care to geriatric patients.
-
-### Barriers to care (`barriers`, `text`, required)
-Describe any barriers you face when providing care to geriatric patients.
-
-### Workforce needs and goals (`workforce_needs_goals`, `text`, required)
-Describe your needs and goals regarding geriatric care.
-
-### Training in geriatric care (`geriatric_training`, `select_multiple`, required)
-Indicate whether you have received any geriatric care training or education.
-
-### Type of oral health professional (`oral_health_professional`, `select_one`, required)
-Select your type of oral health professional (Dentist, Hygienist, Other).
-
-### Years of experience (`years_of_experience`, `number`, required)
-Enter your years of experience in geriatric care.
-
-### Hours worked last 14 days (`hours_worked_last_14_days`, `number`, required)
-Enter the number of hours you worked in geriatric care last 14 days.
-
-### Geriatric care education (`geriatric_care_education`, `select_multiple`, required)
-Indicate whether you have received any geriatric care education or training.
-
-### Confidence in geriatric care (`geriatric_care_confidence`, `select_multiple`, required)
-Select your level of confidence in providing care to geriatric patients (Very confident, Somewhat confident, Not at all confident).
-
-### Priority of geriatric care (`geriatric_care_priority`, `select_multiple`, required)
-Select your level of priority for geriatric care (Very important, Somewhat important, Not important at all).
-
-### Additional barriers (`geriatric_care_barriers`, `text`, required)
-Describe any additional barriers you face when providing care to geriatric patients.
-
-### Barriers - What (`prophets_barriers_what`, `text`, required)
-Describe the barriers you face when providing care to geriatric patients.
-
-### Barriers - Whom (`prophets_barriers_whom`, `text`, required)
-Describe whom you face barriers when providing care to geriatric patients.
-
-### Barriers - How (`prophets_barriers_how`, `text`, required)
-Describe how you address barriers when providing care to geriatric patients.
-
-### Barriers - What else (`prophets_barriers_what_else`, `select_multiple`, required)
-Select any additional barriers you face when providing care to geriatric patients.
-
-### Barriers - How else (`prophets_barriers_what_else_how`, `text`, required)
-Describe how you would address these additional barriers when providing care to geriatric patients.
+* **Confidentiality and reporting**: The survey collects names, age, and contact details alongside professional opinions. Confirm that published results are aggregated or de-identified and that individual responses cannot be traced to a person.
+* **Make contact fields optional**: Email and phone are optional by design. Do not make them required, so participants can respond without sharing contact information.
+* **Not a clinical assessment**: This survey measures professional experience and opinion. Do not present it as an assessment of care quality, patient outcomes, or clinical competence.
+* **Voluntary participation**: State clearly that participation is voluntary and that declining to take part will not affect a respondent's employment or standing.
+* **Explain data use**: Tell respondents how their responses will be used for workforce planning and who will see the data, and respect any local requirements for surveying health professionals.

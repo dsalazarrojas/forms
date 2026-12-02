@@ -1,105 +1,54 @@
 # Homeless Youth Education Access Survey - Help Guide
+
 ## Purpose
-This form is designed to collect information about the barriers and support needs of homeless youth in accessing education. The data collected will be used to inform the development of more effective support services for this population.
+
+This survey is used by a youth-serving program to learn what makes it hard for young people experiencing homelessness to stay in or return to school, and what kinds of support would help most. It collects whether the respondent is currently enrolled, the barriers they face, the supports they need, and how they prefer to be contacted if a program reaches out. It is voluntary and does not require identifying information, so it can be filled out by a youth directly or by a parent, guardian, or service provider on their behalf.
 
 ## How To Complete This Form
+
 To complete this form, please follow these steps:
 
-1. Answer all questions truthfully and to the best of your ability.
-2. If a question does not apply to your situation, please select "No" or leave the field blank.
-3. If you are unsure about any question, please contact your support worker for guidance.
-4. Please complete all required questions first before proceeding to optional sections.
+1. Select who is completing the survey.
+2. Enter your name or email only if you want to; both fields are optional.
+3. Answer the questions about enrollment, barriers, and supports from your own experience.
+4. Complete all required fields, denoted by an asterisk (\*) next to the field label.
+5. Choose how a program may contact you, or select "Do Not Contact Me" if you prefer not to be reached.
 
 ## Field-by-Field Explanation
-### Barriers to Education (1)
-* **Barriers to Education** (`Barriers to Education`, text, required): Please list any challenges or obstacles that prevent you from accessing education. This may include difficulties with transportation, lack of resources, or other barriers.
 
-### Support Needs (2)
-* **Support Needs** (`Support Needs`, select_one, required): Do you need any of the following types of support? Select all that apply.
-  * Yes
-  * No
+### 1. Who Is Completing This Survey? (\*)
+Select whether you are a youth experiencing homelessness, a parent or guardian, a service provider or shelter staff, or other.
 
-### Contact Preferences (3)
-* **Contact Preferences** (`Contact Preferences`, select_multiple, required): How do you prefer to be contacted?
-  * Yes
-  * No
+### 2. Your Name (Optional)
+Enter your name only if you are comfortable doing so. You can leave this blank and still submit the survey.
 
-### Barriers Section (4)
-* **Barriers Section** (`Barriers Section`, text, optional): Please provide more details about any additional barriers you are facing.
+### 3. Contact Email (Optional)
+Enter an email only if you would like a program to reach you about supports.
 
-### Support Section (5)
-* **Support Section** (`Support Section`, text, optional): Do you have any additional support needs that are not listed above?
+### 4. Currently Enrolled in School (\*)
+Select "Yes" if you are currently enrolled in any school program, or "No" if you are not.
 
-### Contact Section (6)
-* **Contact Section** (`Contact Section`, text, optional): How would you like to be contacted for support?
+### 5. Barriers to Education (\*)
+Select every challenge that has made it harder for you to continue your education, such as transportation problems, lack of a stable address, missing records, costs, lack of a safe place to study, health issues, or work responsibilities. Select "None" if you have not faced these barriers.
 
-### Barriers to Education 2 (7)
-* **Barriers to Education 2** (`Barriers to Education 2`, text, required): Please list any additional challenges or obstacles that prevent you from accessing education.
+### 6. Biggest Challenge
+In your own words, describe the biggest challenge to continuing your education. This helps the program understand your situation beyond the checklist.
 
-### Support Needs 2 (8)
-* **Support Needs 2** (`Support Needs 2`, select_multiple, required): Do you need any of the following types of support? Select all that apply.
-  * Yes
-  * No
+### 7. Support You Need (\*)
+Select the kinds of help that would make the biggest difference, such as help enrolling, transportation, supplies, tutoring, counseling, help getting records, or financial aid guidance.
 
-### Contact Preferences 2 (9)
-* **Contact Preferences 2** (`Contact Preferences 2`, select_multiple, required): How do you prefer to be contacted for support?
-  * Yes
-  * No
+### 8. How You Prefer to Be Contacted
+Select how a program may reach you, such as email, text, phone, through a support worker, or "Do Not Contact Me."
 
-### Barriers Section 2 (10)
-* **Barriers Section 2** (`Barriers Section 2`, text, optional): Please provide more details about any additional barriers you are facing.
+### 9. Best Time to Contact
+Choose the time of day that works best if a program reaches out to you.
 
-### Support Section 2 (11)
-* **Support Section 2** (`Support Section 2`, text, optional): Do you have any additional support needs that are not listed above?
+### 10. Additional Notes
+Add anything else you would like the program to know about your situation.
 
-### Contact Section 2 (12)
-* **Contact Section 2** (`Contact Section 2`, text, optional): How would you like to be contacted for support?
+## Before publishing
 
-### Barriers to Education 3 (13)
-* **Barriers to Education 3** (`Barriers to Education 3`, text, optional): Please list any additional challenges or obstacles that prevent you from accessing education.
-
-### Support Needs 3 (14)
-* **Support Needs 3** (`Support Needs 3`, text, optional): Do you have any additional support needs that are not listed above?
-
-### Contact Preferences 3 (15)
-* **Contact Preferences 3** (`Contact Preferences 3`, text, optional): How would you like to be contacted for support?
-
-### Barriers Section 3 (16)
-* **Barriers Section 3** (`Barriers Section 3`, text, optional): Please provide more details about any additional barriers you are facing.
-
-### Support Section 3 (17)
-* **Support Section 3** (`Support Section 3`, text, optional): Do you have any additional support needs that are not listed above?
-
-### Contact Section 3 (18)
-* **Contact Section 3** (`Contact Section 3`, text, optional): How would you like to be contacted for support?
-
-### Barriers to Education 4 (19)
-* **Barriers to Education 4** (`Barriers to Education 4`, text, optional): Please list any additional challenges or obstacles that prevent you from accessing education.
-
-### Support Needs 4 (20)
-* **Support Needs 4** (`Support Needs 4`, select_multiple, optional): Do you need any of the following types of support? Select all that apply.
-  * Yes
-  * No
-
-### Contact Preferences 4 (21)
-* **Contact Preferences 4** (`Contact Preferences 4`, select_multiple, optional): How do you prefer to be contacted for support?
-  * Yes
-  * No
-
-### Barriers Section 4 (22)
-* **Barriers Section 4** (`Barriers Section 4`, text, optional): Please provide more details about any additional barriers you are facing.
-
-### Support Section 4 (23)
-* **Support Section 4** (`Support Section 4`, text, optional): Do you have any additional support needs that are not listed above?
-
-### Contact Section 4 (24)
-* **Contact Section 4** (`Contact Section 4`, text, optional): How would you like to be contacted for support?
-
-### Barriers to Education 5 (25)
-* **Barriers to Education 5** (`Barriers to Education 5`, text, optional): Please list any additional challenges or obstacles that prevent you from accessing education.
-
-## Tips
-* Be honest and thorough in your responses.
-* If you have any questions or concerns, please contact your support worker for guidance.
-* Remember to complete all required questions before proceeding to optional sections.
-* Please provide any additional information that you feel is relevant to your situation.
+- This survey covers a vulnerable population and may be completed by minors. Do not make name or contact fields required, and state clearly that the survey is voluntary and that skipping identifying questions will not affect any services.
+- Housing status and education details are sensitive. Restrict access to the staff who act on the responses, and follow your organization's data protection rules before making the form live.
+- Do not imply that submitting the survey guarantees enrollment, financial aid, or any specific service; present it as a needs-assessment tool, not an application or eligibility determination.
+- Include a plain-language note about how responses will be used and how long they will be kept, and route crisis or safety disclosures to a support worker or crisis line rather than acting on them in the form.

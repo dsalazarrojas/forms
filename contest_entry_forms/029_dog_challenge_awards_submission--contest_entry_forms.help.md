@@ -1,40 +1,60 @@
-# dog_challenge_awards_submission - Help Guide
+# Dog Challenge Awards Entry - Help Guide
+
 ## Purpose
-The "dog_challenge_awards_submission" form is a submission form for a dog challenge or competition. Use this form to submit your dog's entry, providing necessary information about your dog and yourself.
+
+Dog owners and handlers use this form to enter their dog into the challenge's awards program. An entry captures who the dog and owner are, which award category they are competing in, a description of the trick or moment being nominated, and links to a photo or video for the judges. Organizers track each entry through judging with the status field and contact owners by email as results are decided.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the contest entry information, including the pet owner's details and the dog's characteristics.
-2. Provide photos and any additional supporting documentation for the entry.
-3. Choose the award category and program for your entry.
-4. Specify your contact information, including email and phone number.
-5. Review and submit the form once you have filled out all the required and optional fields.
+1. Enter your dog's **Name**, your **Owner Name**, and an **Email Address** you check during the contest.
+2. Add **Breed Or Mix** and, if you like, **Age In Years**.
+3. If a trainer or handler other than you prepared the entry, name them in **Trainer Or Handler**.
+4. Choose the one **Award Category** you want to compete in.
+5. Give your entry a short **Entry Title** and describe it in **Entry Description**.
+6. Paste a link to a clear photo in **Photo Link**; add a **Video Link** if the moment is better on film.
+7. Submit before the posted deadline — organizers update **Entry Status** after judging begins.
 
 ## Field-by-Field Explanation
 
-* **Contest Entry** (`contest_entry`, text, required/optional): Enter the title of the contest entry or a brief description of your dog's participation in the challenge.
-* **Pet Owner** (`pet_owner`, text, required/optional): Enter the name and relevant details of the pet's owner.
-* **Pet Photo** (`pet_photo`, text, required/optional): Upload or enter a link to a photo of the pet.
-* **Pet Breed** (`pet_breed`, text, required/optional): Enter the breed of the pet.
-* **Dog Name** (`dog_name`, text, required/optional): Enter the name of the dog.
-* **Contact Email** (`contact_email`, email, required/optional): Enter a valid email address for contact purposes.
-* **Contact Phone** (`contact_phone`, text, required/optional): Enter a phone number for contact purposes.
-* **Entry Details** (`entry_details`, text, required/optional): Enter any additional details about the entry.
-* **Submission Date** (`submission_date`, date, required/optional): Enter the date of submission.
-* **Submission Time** (`submission_time`, time, required/optional): Enter the time of submission.
-* **Submission Photo** (`submission_photo`, text, required/optional): Upload or enter a link to a photo of the submission.
-* **Award Program** (`award_program`, text, required/optional): Enter the award program associated with the entry.
-* **Award Category** (`award_category`, text, required/optional): Enter the category of the award.
-* **Event Organizer** (`event_organizer`, text, required/optional): Enter the name of the event organizer.
-* **Trainer** (`trainer`, text, required/optional): Enter the name of the trainer or handler.
-* **Pet Brand** (`pet_brand`, text, required/optional): Enter the brand of the pet.
-* **Entry Status** (`entry_status`, select_one, required/optional): Choose the status of the entry (e.g., "Option 1", "Option 2", "Option 3").
-* **Entry Comments** (`entry_comments`, text, required/optional): Enter any comments or remarks about the entry.
-* **Entry Photo** (`entry_photo`, text, required/optional): Upload or enter a link to a photo of the entry.
-* **Entry Video** (`entry_video`, text, required/optional): Upload or enter a link to a video of the entry.
-* **Entry Audio** (`entry_audio`, text, required/optional): Upload or enter a link to an audio file of the entry.
-* **Entry Document** (`entry_document`, text, required/optional): Upload or enter a link to a document related to the entry.
-* **Pet Age** (`pet_age`, number, required/optional): Enter the age of the pet.
-* **Pet Weight** (`pet_weight`, number, required/optional): Enter the weight of the pet.
-* **Pet Gender** (`pet_gender`, select_multiple, required/optional): Choose the gender of the pet (e.g., "Yes", "No").
+### Dog Name
+*   Text. Your dog's name for the program and results announcements. Required.
+
+### Owner Name
+*   Text. The owner or primary handler submitting the entry. Required.
+
+### Email Address
+*   Email. Confirmation and judge questions go here. Required.
+
+### Phone Number
+*   Text. Optional number for urgent entry questions only.
+
+### Breed Or Mix
+*   Text. Breed or mix description used in category lineups. Required.
+
+### Age In Years
+*   Number. Approximate age of your dog in whole years.
+
+### Trainer Or Handler
+*   Text. Credit for the trainer or handler if different from the owner.
+
+### Award Category
+*   Select one. Best Trick, Best Costume, Best Rescue Story, Agility Star, Best Buddies Pair, or Judges' Wildcard. Required.
+
+### Entry Title
+*   Text. A short headline for your nomination. Required.
+
+### Entry Description
+*   Text. What your dog does and why it deserves the award. Required.
+
+### Photo Link
+*   Text. URL to a clear photo of your dog that judges can open. Required.
+
+### Video Link
+*   Text. Optional URL to a short video of the entry moment.
+
+### Entry Status
+*   Select one. Judging stage: Submitted, Under Review, Finalist, Winner, or Not Selected. Set by organizers.
+
+## Before Publishing
+
+Confirm the Award Category list matches this year's official categories before launch, since renamed or retired categories cause misfiled entries. State the submission deadline prominently and decide whether entries may be edited after submission, then say so on the confirmation page. Check that you have the right to share submitted photos and videos — entries often include people besides the owner, so require entrants to confirm consent for anyone recognizable before you repost media publicly. Publish the judging criteria and how many finalists each category advances so entrants know how decisions are made, and keep judge deliberation notes out of any shared copies of this form's responses.

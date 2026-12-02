@@ -1,182 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: risk_exposure_adjustment_application_form
+    title: Risk Exposure Adjustment Application Form
     pages:
     - id: 1
-      name: exposure_limits
-      label: Exposure Limits
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter the full name of the person submitting the adjustment request
       type: text
       options: []
       required: true
     - id: 2
-      name: amounts
-      label: Amounts
-      hint: null
-      type: number
+      name: department_or_desk
+      label: Department or Trading Desk
+      hint: Enter the department or desk requesting the adjustment
+      type: text
       options: []
       required: true
     - id: 3
-      name: justification
-      label: Justification
-      hint: null
-      type: text
+      name: applicant_email
+      label: Applicant Email
+      hint: Enter the email where review decisions should be sent
+      type: email
       options: []
       required: true
     - id: 4
-      name: supporting_documents
-      label: Supporting Documents
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: current_exposure_limit
+      label: Current Exposure Limit
+      hint: Enter the current approved exposure limit (e.g., 500000)
+      type: number
+      options: []
       required: true
     - id: 5
-      name: risk_exposure_date
-      label: Risk Exposure Date
-      hint: null
-      type: date
+      name: requested_exposure_limit
+      label: Requested Exposure Limit
+      hint: Enter the new exposure limit you are requesting
+      type: number
       options: []
       required: true
     - id: 6
-      name: request_date
-      label: Request Date
-      hint: null
+      name: effective_date
+      label: Effective Date
+      hint: Enter the date the adjusted limit should take effect
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: supporting_document_1
-      label: Supporting Document 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: adjustment_reason
+      label: Reason for Adjustment
+      hint: Select the primary reason for requesting the change
+      type: select_one
+      options:
+      - Increased client demand
+      - New product or instrument coverage
+      - Market volatility management
+      - Temporary limit increase
+      - Permanent limit restructuring
+      - Other
+      required: true
     - id: 8
-      name: supporting_document_2
-      label: Supporting Document 2
-      hint: null
+      name: justification
+      label: Justification Details
+      hint: Explain the business rationale, expected duration, and risk controls in place
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: supporting_document_3
-      label: Supporting Document 3
-      hint: null
+      name: supporting_documents
+      label: Supporting Documents
+      hint: List documents you are attaching (e.g., risk analysis, approval memo, stress-test summary)
       type: text
       options: []
       required: false
     - id: 10
-      name: supporting_document_4
-      label: Supporting Document 4
-      hint: null
-      type: text
-      options: []
+      name: risk_approval_status
+      label: Risk Approval Status
+      hint: Select the current status of the risk team review
+      type: select_one
+      options:
+      - Pending review
+      - Conditionally approved
+      - Approved
+      - Declined
       required: false
     - id: 11
-      name: supporting_document_5
-      label: Supporting Document 5
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter the name of the risk reviewer, if assigned
       type: text
       options: []
       required: false
     - id: 12
-      name: supporting_document_6
-      label: Supporting Document 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: supporting_document_7
-      label: Supporting Document 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: supporting_document_8
-      label: Supporting Document 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: supporting_document_9
-      label: Supporting Document 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: supporting_document_10
-      label: Supporting Document 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: supporting_document_11
-      label: Supporting Document 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: supporting_document_12
-      label: Supporting Document 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: supporting_document_13
-      label: Supporting Document 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: supporting_document_14
-      label: Supporting Document 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: supporting_document_15
-      label: Supporting Document 15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: supporting_document_16
-      label: Supporting Document 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: supporting_document_17
-      label: Supporting Document 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: supporting_document_18
-      label: Supporting Document 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: supporting_document_19
-      label: Supporting Document 19
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any extra context reviewers should consider
       type: text
       options: []
       required: false

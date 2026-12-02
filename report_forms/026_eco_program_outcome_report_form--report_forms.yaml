@@ -4,127 +4,105 @@ inputSchema:
     title: Eco Program Outcome Report Form
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: program_name
+      label: Program Name
+      hint: The name of the eco program this report covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: program_id
-      label: program_id
-      hint: null
-      type: number
+      label: Program ID
+      hint: The internal identifier for the program, if your organization uses one.
+      type: text
       options: []
       required: false
     - id: 3
-      name: program_name
-      label: program_name
-      hint: null
+      name: reporting_period
+      label: Reporting Period
+      hint: The date range this report covers, for example January–March.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: outcome_1
-      label: outcome_1
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: report_date
+      label: Report Date
+      hint: The date this report is submitted.
+      type: date
+      options: []
       required: true
     - id: 5
+      name: outcome_1
+      label: Primary Outcome Achieved
+      hint: Choose the main outcome achieved during this period.
+      type: select_one
+      options:
+      - Waste reduced
+      - Energy saved
+      - Water conserved
+      - Emissions lowered
+      - Habitat restored
+      - Other
+      required: true
+    - id: 6
       name: outcome_1_description
-      label: outcome_1_description
-      hint: null
+      label: Describe the Primary Outcome
+      hint: Describe what was achieved, including measurable results where possible.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 7
       name: outcome_2
-      label: outcome_2
-      hint: null
+      label: Secondary Outcomes
+      hint: Select any additional outcomes achieved during this period.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: outcome_2_description
-      label: outcome_2_description
-      hint: null
-      type: text
-      options: []
+      - Waste reduced
+      - Energy saved
+      - Water conserved
+      - Emissions lowered
+      - Habitat restored
+      - None
       required: false
     - id: 8
-      name: supporting_evidence
-      label: Supporting Evidence
-      hint: null
-      type: note
+      name: outcome_2_description
+      label: Describe the Secondary Outcomes
+      hint: Describe the secondary outcomes and their results.
+      type: text
       options: []
       required: false
     - id: 9
-      name: challenges
-      label: challenges
-      hint: null
+      name: supporting_evidence
+      label: Supporting Evidence
+      hint: Note any documents, photos, or data files that support this report, and where they are stored.
       type: text
       options: []
       required: false
     - id: 10
-      name: outcome_1_evidence
-      label: outcome_1_evidence
-      hint: null
+      name: challenges
+      label: Challenges Encountered
+      hint: Describe any obstacles that limited the outcomes, and how they were addressed.
       type: text
       options: []
       required: false
     - id: 11
-      name: outcome_2_evidence
-      label: outcome_2_evidence
-      hint: null
+      name: lessons_learned
+      label: Lessons Learned
+      hint: What worked well and what would you do differently next period?
       type: text
       options: []
       required: false
     - id: 12
-      name: form_date
-      label: Form Date
-      hint: null
-      type: date
+      name: reporter_name
+      label: Reporter Name
+      hint: The name of the person submitting this report.
+      type: text
       options: []
       required: true
     - id: 13
-      name: form_time
-      label: Form Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: email
-      label: Email
-      hint: null
+      name: reporter_email
+      label: Reporter Email
+      hint: The email address where questions about this report should be sent.
       type: email
-      options: []
-      required: false
-    - id: 15
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: program_id
-      label: Program ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submit
-      label: Submit
-      hint: null
-      type: text
       options: []
       required: true

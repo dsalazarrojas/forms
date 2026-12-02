@@ -1,188 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: property_stay_extension_agreement_form
+    title: Property Stay Extension Agreement Form
     pages:
     - id: 1
-      name: property_stay_extension_agreement_form_properties
-      label: property_stay_extension_agreement_form_properties
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Street address of the property where the stay is being extended.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: property_stay_extension_agreement_form_property_manager
-      label: property_stay_extension_agreement_form_property_manager
-      hint: null
+      name: property_manager_name
+      label: Property Manager Name
+      hint: Name of the property manager or management company representative.
       type: text
       options: []
       required: true
     - id: 3
-      name: property_stay_extension_agreement_form_check_out_date
-      label: property_stay_extension_agreement_form_check_out_date
-      hint: null
-      type: date
+      name: property_owner_name
+      label: Property Owner or Landlord Name
+      hint: Name of the property owner or landlord agreeing to the extension.
+      type: text
       options: []
       required: true
     - id: 4
-      name: property_stay_extension_agreement_form_additional_charges
-      label: property_stay_extension_agreement_form_additional_charges
-      hint: null
+      name: guest_name
+      label: Guest or Tenant Name
+      hint: Name of the person whose stay is being extended.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: original_checkout_date
+      label: Original Check-Out Date
+      hint: The check-out date from the original reservation or agreement.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: extension_start_date
+      label: Extension Start Date
+      hint: The date the extension period begins.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: new_checkout_date
+      label: New Check-Out Date
+      hint: The new check-out date after the extension period ends.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: extension_reason
+      label: Reason for Extension
+      hint: Briefly explain why the stay is being extended. Optional.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: additional_charges
+      label: Additional Charges Apply?
+      hint: Select whether the extension adds any charges beyond the regular rate.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 5
-      name: property_stay_extension_agreement_form_property_landlord
-      label: property_stay_extension_agreement_form_property_landlord
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: property_stay_extension_agreement_form_signature_property_manager
-      label: property_stay_extension_agreement_form_signature_property_manager
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: property_stay_extension_agreement_form_signature_property_landlord
-      label: property_stay_extension_agreement_form_signature_property_landlord
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: property_stay_extension_agreement_form_date_of_extension
-      label: property_stay_extension_agreement_form_date_of_extension
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 9
-      name: property_stay_extension_agreement_form_date_of_check_out
-      label: property_stay_extension_agreement_form_date_of_check_out
-      hint: null
-      type: date
-      options: []
       required: true
     - id: 10
-      name: property_stay_extension_agreement_form_agreement_term
-      label: property_stay_extension_agreement_form_agreement_term
-      hint: null
-      type: text
+      name: additional_charges_rate
+      label: Extension Rate
+      hint: The daily or monthly rate charged for the extension period. Fill in only if additional charges apply.
+      type: number
       options: []
-      required: true
+      required: false
     - id: 11
-      name: property_stay_extension_agreement_form_additional_charges_amount
-      label: property_stay_extension_agreement_form_additional_charges_amount
-      hint: null
+      name: additional_charges_amount
+      label: Extra Charges Amount
+      hint: The total of any extra charges such as cleaning or utilities. Fill in only if additional charges apply.
       type: number
       options: []
-      required: true
+      required: false
     - id: 12
-      name: property_stay_extension_agreement_form_additional_charges_description
-      label: property_stay_extension_agreement_form_additional_charges_description
-      hint: null
+      name: additional_charges_description
+      label: Extra Charges Description
+      hint: Describe what the extra charges cover. Fill in only if additional charges apply.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: property_stay_extension_agreement_form_additional_charges_rate
-      label: property_stay_extension_agreement_form_additional_charges_rate
-      hint: null
+      name: tax_amount
+      label: Tax Amount
+      hint: Any tax applied to the extension and extra charges. Fill in only if applicable.
       type: number
       options: []
-      required: true
+      required: false
     - id: 14
-      name: property_stay_extension_agreement_form_additional_charges_tax
-      label: property_stay_extension_agreement_form_additional_charges_tax
-      hint: null
+      name: total_amount_due
+      label: Total Amount Due
+      hint: The total amount the guest owes for the extended stay.
       type: number
       options: []
       required: true
     - id: 15
-      name: property_stay_extension_agreement_form_total_amount_due
-      label: property_stay_extension_agreement_form_total_amount_due
-      hint: null
-      type: number
+      name: agreement_date
+      label: Agreement Date
+      hint: Today's date, when both parties sign this agreement.
+      type: date
       options: []
       required: true
     - id: 16
-      name: property_stay_extension_agreement_form_agreed_to
-      label: property_stay_extension_agreement_form_agreed_to
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: manager_signature
+      label: Property Manager Signature
+      hint: The property manager types their full name here to confirm agreement.
+      type: text
+      options: []
       required: true
     - id: 17
-      name: property_stay_extension_agreement_form_date_of_last_agreement
-      label: property_stay_extension_agreement_form_date_of_last_agreement
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 18
-      name: property_stay_extension_agreement_form_last_extension_date
-      label: property_stay_extension_agreement_form_last_extension_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 19
-      name: property_stay_extension_agreement_form_last_agreed_to
-      label: property_stay_extension_agreement_form_last_agreed_to
-      hint: null
+      name: owner_signature
+      label: Owner or Landlord Signature
+      hint: The property owner or landlord types their full name here to confirm agreement.
       type: text
-      options: []
-      required: false
-    - id: 20
-      name: property_stay_extension_agreement_form_property_details
-      label: property_stay_extension_agreement_form_property_details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: property_stay_extension_agreement_form_agreed_to_date
-      label: property_stay_extension_agreement_form_agreed_to_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: property_stay_extension_agreement_form_last_agreed_to
-      label: property_stay_extension_agreement_form_last_agreed_to
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: property_stay_extension_agreement_form_agreed_to_terms
-      label: property_stay_extension_agreement_form_agreed_to_terms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: property_stay_extension_agreement_form_agree
-      label: property_stay_extension_agreement_form_agree
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: property_stay_extension_agreement_form_additional_charges_total
-      label: property_stay_extension_agreement_form_additional_charges_total
-      hint: null
-      type: number
       options: []
       required: true

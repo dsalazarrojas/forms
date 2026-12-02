@@ -1,44 +1,124 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Podcast Production Survey
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: intro_note
+      label: About This Survey
+      hint: Brief overview — no response needed. Read before you begin.
       type: note
       options: []
       required: false
     - id: 2
-      name: show_details
-      label: show_details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: show_status
+      label: What Best Describes Your Podcast Today?
+      hint: Choose the stage that matches your current show.
+      type: select_one
+      options:
+      - Idea Stage — Planning My First Season
+      - New Show — Fewer Than 10 Episodes Published
+      - Active Show — Publishing Regularly
+      - Paused or On Hiatus — Planning to Return
+      - No Show Yet — Researching Production Help
+      required: true
     - id: 3
-      name: audience_details
-      label: audience_details
-      hint: null
-      type: text
+      name: episode_frequency
+      label: How Often Do You Publish or Plan to Publish?
+      hint: Select your target schedule, even if it varies sometimes.
+      type: select_one
+      options:
+      - Weekly
+      - Every Two Weeks
+      - Monthly
+      - Seasonally (Batches)
+      - Not Sure Yet
+      required: true
+    - id: 4
+      name: audience_size
+      label: Approximate Audience Size
+      hint: Choose the range for monthly downloads or listens.
+      type: select_one
+      options:
+      - Not Yet Launched
+      - Under 500
+      - 500 to 5,000
+      - 5,000 to 25,000
+      - Over 25,000
+      - Prefer Not to Share
+      required: false
+    - id: 5
+      name: primary_goal
+      label: Primary Goal for Your Podcast
+      hint: Pick the single goal that matters most right now.
+      type: select_one
+      options:
+      - Build an Audience
+      - Monetize or Attract Sponsors
+      - Support My Business or Brand
+      - Share Knowledge or Tell Stories
+      - Improve Production Quality
+      required: true
+    - id: 6
+      name: biggest_challenges
+      label: Biggest Production Challenges
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Planning Topics and Guests
+      - Recording Quality (Audio/Video)
+      - Editing and Post-Production
+      - Publishing and Distribution
+      - Promotion and Audience Growth
+      - Time and Scheduling
+      required: false
+    - id: 7
+      name: services_interested
+      label: Which Production Services Interest You?
+      hint: Select all services you would like to learn more about.
+      type: select_multiple
+      options:
+      - Recording Studio or Remote Recording Support
+      - Audio Editing and Mixing
+      - Show Notes and Transcription
+      - Cover Art and Branding
+      - Distribution and Analytics Setup
+      - None Right Now — Just Exploring
+      required: false
+    - id: 8
+      name: budget_range
+      label: Monthly Production Budget Range
+      hint: This helps us suggest realistic options. Choose the closest range.
+      type: select_one
+      options:
+      - Under $250
+      - $250 to $750
+      - $750 to $2,000
+      - Over $2,000
+      - Prefer Not to Share
+      required: false
+    - id: 9
+      name: timeline
+      label: When Do You Need Production Support?
+      hint: Choose the timeline that fits your next planned episode or season.
+      type: select_one
+      options:
+      - Immediately
+      - Within the Next Month
+      - Within 3 Months
+      - Just Researching for Now
+      required: false
+    - id: 10
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where we can send relevant resources. Use a work or personal email you check.
+      type: email
       options: []
       required: false
-    - id: 4
-      name: service_needs
-      label: service_needs
-      hint: null
+    - id: 11
+      name: additional_details
+      label: Tell Us More About Your Show
+      hint: Optional — share your show name, topic, or any specific questions (2–3 sentences is enough).
       type: text
       options: []
       required: false

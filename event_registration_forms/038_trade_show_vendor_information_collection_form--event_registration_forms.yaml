@@ -1,182 +1,164 @@
 inputSchema:
   type: object
   properties:
-    title: trade_show_vendor_information_collection_form
+    title: Trade Show Vendor Profile and Booth Request Form
     pages:
     - id: 1
-      name: vendor_name
-      label: Vendors Name
-      hint: null
+      name: company_name
+      label: Business Name
+      hint: The legal or trading name of your business, exactly as it should appear in the show program and signage.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_person
-      label: Contact Person
-      hint: null
+      label: Primary Contact Person
+      hint: The person organizers should reach with questions about your booth, billing, and move-in schedule.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Email address for your booth confirmation, invoice, and load-in instructions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: booth_number
-      label: Booth Number
-      hint: null
-      type: number
+      name: contact_phone
+      label: Contact Phone
+      hint: Daytime phone number, including extension if applicable.
+      type: text
       options: []
       required: false
     - id: 5
-      name: product_categories
-      label: Product Categories
-      hint: null
-      type: select_multiple
-      options:
-      - Electronics
-      - Clothing
-      - Furniture
-      - Home Goods
-      - None
+      name: website
+      label: Website
+      hint: Your business website or online storefront, if you have one.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: description
-      label: Description
-      hint: null
+      name: logo
+      label: Logo File Link
+      hint: Paste a link to a high-resolution logo file (PNG or JPG preferred) so we can feature your brand in printed materials.
       type: text
       options: []
       required: false
     - id: 7
-      name: contact_email
-      label: Contact E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: product_categories
+      label: Product Categories
+      hint: Select every category that fits what you plan to exhibit or sell.
+      type: select_multiple
+      options:
+      - Electronics & Technology
+      - Apparel & Accessories
+      - Home & Living
+      - Food & Beverage
+      - Health & Beauty
+      - Crafts & Artisan Goods
+      - Professional Services
+      - Other
+      required: true
     - id: 8
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: description
+      label: Products or Services Description
+      hint: One to three sentences describing what you will showcase, used for the show directory listing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: website
-      label: Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: logo
-      label: Logo
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: event_date
-      label: Event Date
-      hint: null
+      label: First Exhibit Date
+      hint: The first day your booth will be open. Leave blank for single-day shows where the date is already fixed.
       type: date
       options: []
       required: false
-    - id: 12
+    - id: 10
       name: event_start_time
-      label: Event Start Time
-      hint: null
+      label: Move-In Start Time
+      hint: The earliest time you need access to the exhibit hall on setup day.
       type: time
       options: []
       required: false
-    - id: 13
+    - id: 11
       name: event_end_time
-      label: Event End Time
-      hint: null
+      label: Setup Complete By
+      hint: The time by which your booth must be fully assembled and staffed-ready.
       type: time
       options: []
       required: false
-    - id: 14
-      name: booth_size
-      label: Booth Size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: vendor_type
-      label: Vendor Type
-      hint: null
-      type: select_one
-      options:
-      - Large
-      - Small
-      - None
-      required: false
-    - id: 16
-      name: vendor_status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - None
-      - Inactive
-      required: false
-    - id: 17
-      name: vendor_status_description
-      label: Status Description
-      hint: null
+    - id: 12
+      name: booth_number
+      label: Booth Number
+      hint: Assigned after your registration is confirmed. Leave blank if you have not been assigned one yet.
       type: text
       options: []
       required: false
-    - id: 18
-      name: payment_method
-      label: Payment Method
-      hint: null
+    - id: 13
+      name: booth_size
+      label: Booth Size (sq ft)
+      hint: Total floor space you are requesting, in square feet. A standard inline booth is typically 100 sq ft (10 x 10).
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: electrical_service
+      label: Electrical Service Needed
+      hint: Choose the power supply your display equipment requires. Details can go in Booth Requirements below.
       type: select_one
       options:
-      - Bank
-      - PayPal
+      - None needed
+      - Standard 120V outlet
+      - Dedicated circuit
+      - Multiple outlets (describe below)
+      required: false
+    - id: 15
+      name: booth_details
+      label: Booth Requirements
+      hint: Special requests such as Wi-Fi, extra chairs, corner location, or proximity to a specific aisle.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: booth_layout
+      label: Booth Layout Plan
+      hint: Describe your planned table, rack, and display arrangement, or paste a link to a layout drawing.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: vendor_type
+      label: Exhibitor Type
+      hint: Helps us tailor setup support and orientation materials for your situation.
+      type: select_one
+      options:
+      - First-time exhibitor
+      - Returning exhibitor
+      - Nonprofit or community organization
+      required: true
+    - id: 18
+      name: payment_method
+      label: Preferred Payment Method
+      hint: How you intend to pay the booth fee once we issue your invoice.
+      type: select_one
+      options:
       - Check
       - Credit Card
-      - Stripe
+      - Bank Transfer (ACH)
+      - PayPal
       required: false
     - id: 19
       name: payment_info
-      label: Payment Info
-      hint: null
+      label: Billing Contact or PO Number
+      hint: Name and email for the invoice, plus a purchase order number if your company requires one. Do not enter card or bank account numbers here.
       type: text
       options: []
       required: false
     - id: 20
-      name: booth_details
-      label: Booth Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: booth_layout
-      label: Booth Layout
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: additional_notes
       label: Additional Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: event_location
-      label: Event Location
-      hint: null
+      hint: Anything else organizers should know to prepare for your exhibit.
       type: text
       options: []
       required: false

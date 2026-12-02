@@ -1,71 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_purchase_approval_form
+    title: Real Estate Purchase Approval Request
     pages:
     - id: 1
       name: property_address
       label: Property Address
-      hint: null
+      hint: Enter the full street address, city, state, and ZIP for the property to be purchased.
       type: text
       options: []
       required: true
     - id: 2
       name: owner_contact_name
-      label: Owner Contact Name
-      hint: null
+      label: Seller or Owner Contact Name
+      hint: Enter the full legal name of the current owner or authorized seller representative.
       type: text
       options: []
       required: true
     - id: 3
       name: property_type
       label: Property Type
-      hint: null
+      hint: Select the category that best describes the property.
       type: select_one
       options:
       - Apartment
       - House
       - Land
+      - Commercial
       - Other
-      required: false
+      required: true
     - id: 4
       name: purchase_price
       label: Purchase Price
-      hint: null
+      hint: Enter the agreed purchase price in dollars, numbers only (e.g., 350000).
       type: number
       options: []
       required: true
     - id: 5
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how the purchase will be funded. Choose all that apply.
       type: select_multiple
       options:
       - Cash
       - Cheque
       - Online Banking
+      - Mortgage Financing
       required: false
     - id: 6
       name: payment_date
-      label: Payment Date
-      hint: null
+      label: Expected Closing or Payment Date
+      hint: Select the target date for closing or fund transfer.
       type: date
       options: []
       required: true
     - id: 7
       name: realtor_fee
-      label: Realtor Fee
-      hint: null
+      label: Realtor or Broker Fee
+      hint: Enter the agreed fee amount or percentage basis if applicable; leave blank if not applicable.
       type: number
       options: []
       required: false
     - id: 8
       name: property_status
-      label: Property Status
-      hint: null
+      label: Current Property Status
+      hint: Select the present listing or transaction status of the property.
       type: select_one
       options:
       - Active
+      - Under Contract
       - Sold
-      - Inactive
+      - Pending Approval
       required: false

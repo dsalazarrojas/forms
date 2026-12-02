@@ -1,113 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: high_rise_window_cleaning_quote_request
+    title: High-Rise Window Cleaning Quote Request
     pages:
     - id: 1
       name: window_cleaning_quote_request
-      label: High-Rise Window Cleaning Quote Request
-      hint: null
+      label: Quote Request Overview
+      hint: Provide your building's dimensions and service preferences so contractors can return an accurate quote.
       type: note
       options: []
-      required: true
+      required: false
     - id: 2
       name: project_type
-      label: Project Type
-      hint: null
+      label: Cleaning Scope
+      hint: Whether you need exterior glass, interior glass, or both cleaned.
       type: select_one
       options:
       - Exterior
       - Interior
+      - Both exterior and interior
       - Other
       required: true
     - id: 3
       name: building_height
-      label: Building Height
-      hint: null
+      label: Building Height (ft)
+      hint: Total height of the building in feet, from grade to roofline.
       type: number
       options: []
       required: true
     - id: 4
       name: building_width
-      label: Building Width
-      hint: null
+      label: Facade Width (ft)
+      hint: Width of the main glass facade in feet.
       type: number
       options: []
       required: true
     - id: 5
       name: building_story_count
-      label: Building Story Count
-      hint: null
+      label: Number of Stories
+      hint: Total floors in the building.
       type: number
       options: []
       required: true
     - id: 6
       name: building_floor_area
-      label: Building Floor Area
-      hint: null
+      label: Approximate Glass Area (sq ft)
+      hint: Estimated total window area to be cleaned, if known; give your best estimate otherwise.
       type: number
       options: []
-      required: true
+      required: false
     - id: 7
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: The person the contractor should speak with about scheduling and access.
       type: text
       options: []
       required: true
     - id: 8
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Where the written quote will be sent.
       type: email
       options: []
       required: true
     - id: 9
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: For site-visit coordination and follow-up questions.
       type: text
       options: []
       required: true
     - id: 10
       name: service_provider
-      label: Service Provider
-      hint: null
+      label: Preferred Access Method
+      hint: Tick every access method your building allows; contractors use this to plan equipment and crew.
       type: select_multiple
       options:
-      - Service Provider 1
-      - Service Provider 2
-      - Service Provider 3
+      - Rope access (abseiling)
+      - Suspended platform / swing stage
+      - Water-fed pole from ground
+      - Boom lift
       required: true
     - id: 11
       name: estimated_cost
-      label: Estimated Cost
-      hint: null
+      label: Approximate Budget (USD)
+      hint: Your target budget for this cleaning cycle, if you have one set.
       type: number
       options: []
-      required: true
+      required: false
     - id: 12
       name: payment_terms
-      label: Payment Terms
-      hint: null
+      label: Payment Methods Accepted
+      hint: Tick how your organization can pay contractors.
       type: select_multiple
       options:
-      - Cash
-      - Bank
-      - Other
-      - Credit
-      required: true
+      - Bank transfer
+      - Credit card
+      - Check
+      - Net-30 invoice
+      required: false
     - id: 13
       name: comments
-      label: Comments
-      hint: null
+      label: Site Notes and Constraints
+      hint: Anything affecting access or timing, such as loading dock hours, anchor condition, or tenant quiet hours.
       type: note
       options: []
       required: false
     - id: 14
       name: signature
-      label: Signature
-      hint: null
-      type: note
+      label: Signature (Type Your Full Name)
+      hint: Typing your name confirms the building details above are accurate to the best of your knowledge.
+      type: text
       options: []
       required: true

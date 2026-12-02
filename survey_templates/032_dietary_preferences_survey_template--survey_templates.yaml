@@ -1,232 +1,147 @@
 inputSchema:
   type: object
   properties:
-    title: dietary_preferences_survey_template
+    title: Event Catering Dietary Preferences Survey
     pages:
     - id: 1
-      name: first_page
-      label: survey_questions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: attendee_name
+      label: Your name
+      hint: Optional — include it so the planning team can follow up with you if needed.
+      type: text
+      options: []
       required: false
     - id: 2
-      name: first_question
-      label: First Question
-      hint: Please answer the following question
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: email
+      label: Email address
+      hint: Optional — we will only use it to confirm your meal details.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: first_question_answer
-      label: do_you_have_any_food_restrictions
-      hint: null
+      name: meal_context
+      label: What is this dietary profile for?
+      hint: Pick the situation so your answers are interpreted correctly.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Event catering
+      - Weekly meal delivery
+      - Office or shared meal
+      - Personal meal plan
+      - Other
+      required: true
     - id: 4
-      name: restriction_type
-      label: restriction_type
-      hint: null
-      type: select_one
+      name: dietary_restrictions
+      label: Which dietary restrictions or preferences apply to you?
+      hint: Select all that apply.
+      type: select_multiple
       options:
       - Vegetarian
       - Vegan
-      - Gluten-Free
-      - Dairy-Free
-      required: false
+      - Pescatarian
+      - Gluten-free
+      - Dairy-free or lactose intolerant
+      - Nut allergy
+      - Shellfish allergy
+      - Low sodium
+      - Halal
+      - Kosher
+      - Diabetic-friendly
+      - Other
+      - None
+      required: true
     - id: 5
-      name: first_question_answer
-      label: do_you_drink_alcohol
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: restriction_details
+      label: Tell us more about your restrictions
+      hint: For example, severity, cross-contamination concerns, or specific foods to always avoid.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: first_question_answer_2
-      label: do_you_take_supplements
-      hint: null
+      name: has_allergies
+      label: Do you have any food allergies?
+      hint: Answering yes is important for food safety.
       type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 7
-      name: supplements_type
-      label: Supplements Type
-      hint: null
-      type: select_multiple
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 7
+      name: allergy_details
+      label: Which foods are you allergic to?
+      hint: List each allergen and how severe the reaction is, if you are comfortable sharing.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: first_question_answer_2
-      label: do_you_have_any_food_allergies
-      hint: null
+      name: spice_tolerance
+      label: How do you feel about spicy food?
+      hint: Pick the option that best matches your preference.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - I love spicy food
+      - Moderate heat is fine
+      - Mild only
+      - No spicy food at all
       required: false
     - id: 9
-      name: food_allergy
-      label: Food Allergy
-      hint: null
+      name: meals_of_interest
+      label: Which meals matter most to you?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Breakfast
+      - Lunch
+      - Dinner
+      - Snacks
+      - Desserts
+      - Beverages
       required: false
     - id: 10
-      name: do_you_tolerate_spicy
-      label: Do You Tolerate Spicy
-      hint: null
-      type: select_one
+      name: preferred_beverages
+      label: What do you usually drink with meals?
+      hint: Select all that apply.
+      type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Water
+      - Soft drinks
+      - Juice
+      - Tea
+      - Coffee
+      - Beer or wine
+      - Other
       required: false
     - id: 11
-      name: do_you_prefer_breakfast
-      label: Do You Prefer Breakfast
-      hint: null
+      name: caffeine_level
+      label: How much caffeine do you prefer?
+      hint: Pick the level that fits your usual routine.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - None
+      - Low
+      - Moderate
+      - High
       required: false
     - id: 12
-      name: do_you_prefer_lunch
-      label: do_you_prefer_lunch
-      hint: null
+      name: portion_size
+      label: What portion size suits you best?
+      hint: Choose the size you would normally take at a meal.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Small
+      - Regular
+      - Large
       required: false
     - id: 13
-      name: do_you_prefer_dinner
-      label: do_you_prefer_dinner
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: disliked_foods
+      label: Are there any foods you strongly dislike?
+      hint: So they can be avoided even if they are not a formal restriction.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: do_you_prefer_snacks
-      label: Do You Prefer Snacks
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: do_you_prefer_dessert
-      label: do_you_prefer_dessert
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: do_you_prefer_beverages
-      label: Do You Prefer Beverages
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: do_you_prefer_caffeine
-      label: Do You Prefer Caffeine
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: do_you_prefer_sports
-      label: do_you_prefer_sports
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: do_you_prefer_recreation
-      label: Do You Prefer Recreation
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 20
-      name: do_you_prefer_social_activities
-      label: Do You Prefer Social Activities
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: do_you_prefer_travel
-      label: Do You Prefer Travel
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: do_you_prefer_outdoors
-      label: Do You Prefer Outdoors
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 23
-      name: do_you_prefer_hobbies
-      label: Do You Prefer Hobbies
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: do_you_prefer_learning
-      label: Do You Prefer Learning
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: do_you_prefer_culture
-      label: Do You Prefer Culture
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: other_notes
+      label: Any other notes for the kitchen or planning team?
+      hint: Space for anything not covered above.
+      type: text
+      options: []
       required: false

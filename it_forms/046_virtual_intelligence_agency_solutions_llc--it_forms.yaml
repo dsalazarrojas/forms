@@ -1,184 +1,136 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: virtual_intelligence_agency_solutions_llc_it_forms
+    title: IT Form Submission Request
     pages:
     - id: 1
-      name: form_id
-      label: form id
-      hint: null
+      name: requestor_name
+      label: Requestor Name
+      hint: Enter your full name so the IT team knows who submitted this request.
       type: text
       options: []
       required: true
     - id: 2
-      name: company_name
-      label: company name
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department you work in, if applicable.
       type: text
       options: []
       required: false
     - id: 3
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: assigned_tool
-      label: assigned tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - it forms
-      - Other
-      required: true
-    - id: 6
-      name: category
-      label: category
-      hint: null
-      type: select_multiple
-      options:
-      - it forms
-      - other
-      required: false
-    - id: 7
-      name: date_submitted
-      label: date submitted
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: time_submitted
-      label: time submitted
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: email
-      hint: null
+      name: requestor_email
+      label: Email Address
+      hint: Enter your work email address for follow-up.
       type: email
       options: []
       required: true
-    - id: 10
-      name: phone
-      label: phone
-      hint: null
+    - id: 4
+      name: requestor_phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached, if needed.
       type: text
+      options: []
+      required: false
+    - id: 5
+      name: form_name
+      label: Form Name
+      hint: Enter the name of the form you are submitting or requesting.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: form_description
+      label: Form Description
+      hint: Describe what this form is used for and what it collects.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: form_category
+      label: Form Category
+      hint: Select the category that best describes this form.
+      type: select_one
+      options:
+      - IT / Technical
+      - Human Resources
+      - Finance
+      - Operations
+      - Customer Support
+      - Other
+      required: true
+    - id: 8
+      name: assigned_tool
+      label: Assigned Tool
+      hint: Select the tool or platform where this form will live.
+      type: select_one
+      options:
+      - Internal System
+      - Google Forms
+      - Jotform
+      - Microsoft Forms
+      - Other
+      required: true
+    - id: 9
+      name: priority
+      label: Priority
+      hint: Select how urgent this request is.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Urgent
+      required: true
+    - id: 10
+      name: submission_date
+      label: Submission Date
+      hint: Select the date you are submitting this request.
+      type: date
       options: []
       required: true
     - id: 11
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: form_version
-      label: form version
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: created_by
-      label: created by
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: modified_by
-      label: modified by
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: created_at
-      label: created at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: modified_at
-      label: modified at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: created_by_name
-      label: created by name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: modified_by_name
-      label: modified by name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_version_id
-      label: form version id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: assigned_to
-      label: assigned to
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: submitted_by
-      label: submitted by
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: submission_date
-      label: submission date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
       name: form_status
-      label: form status
-      hint: null
-      type: text
-      options: []
+      label: Current Status
+      hint: Select the current status of this form, if known.
+      type: select_one
+      options:
+      - Submitted
+      - In Review
+      - In Progress
+      - Completed
+      - Rejected
       required: true
-    - id: 24
-      name: form_id
-      label: form id
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: user
-      label: user
-      hint: null
+    - id: 12
+      name: assigned_to
+      label: Assigned To
+      hint: Enter the name of the IT staff member handling this request, if already assigned.
       type: text
       options: []
       required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any extra context, links, or requirements that will help the IT team.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: information_confirmation
+      label: Information Confirmation
+      hint: Confirm that the details you provided are accurate.
+      type: select_one
+      options:
+      - I confirm the information above is accurate
+      - I need to correct or revise details with IT
+      required: true

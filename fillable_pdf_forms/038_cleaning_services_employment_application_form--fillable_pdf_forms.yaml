@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_header_personal
       label: -- Personal Information --
-      hint: null
+      hint: Your name and identification details
       type: note
       options: []
       required: false
@@ -41,14 +41,14 @@ inputSchema:
     - id: 6
       name: driver_license
       label: Driver's License Number
-      hint: null
+      hint: Optional — enter only if you have one
       type: text
       options: []
       required: false
     - id: 7
       name: section_header_contact
       label: -- Contact Information --
-      hint: null
+      hint: How the hiring team can reach you
       type: note
       options: []
       required: false
@@ -62,21 +62,21 @@ inputSchema:
     - id: 9
       name: city
       label: City
-      hint: null
+      hint: City where you currently live
       type: text
       options: []
       required: true
     - id: 10
       name: state
       label: State
-      hint: null
+      hint: State where you currently live
       type: text
       options: []
       required: true
     - id: 11
       name: zip_code
       label: ZIP Code
-      hint: null
+      hint: 5-digit ZIP code
       type: text
       options: []
       required: true
@@ -90,14 +90,14 @@ inputSchema:
     - id: 13
       name: email_address
       label: Email Address
-      hint: null
+      hint: Where we'll send application updates
       type: email
       options: []
       required: true
     - id: 14
       name: section_header_employment
       label: -- Employment History --
-      hint: null
+      hint: Tell us about your work history
       type: note
       options: []
       required: false
@@ -107,8 +107,8 @@ inputSchema:
       hint: Have you worked in cleaning before?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
       name: years_experience
@@ -127,7 +127,7 @@ inputSchema:
     - id: 18
       name: section_header_skills
       label: -- Skills and Qualifications --
-      hint: null
+      hint: Relevant skills, equipment, and training
       type: note
       options: []
       required: false
@@ -169,7 +169,7 @@ inputSchema:
     - id: 22
       name: section_header_availability
       label: -- Availability --
-      hint: null
+      hint: When you're available to work
       type: note
       options: []
       required: false
@@ -190,7 +190,7 @@ inputSchema:
     - id: 24
       name: available_times
       label: Available Times
-      hint: null
+      hint: Select every time block you can work
       type: select_multiple
       options:
       - Early Morning (6-9 AM)
@@ -202,25 +202,25 @@ inputSchema:
     - id: 25
       name: can_travel
       label: Can You Travel to Different Job Sites?
-      hint: null
+      hint: Are you willing to travel between job sites?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 26
       name: transportation
       label: Do You Have Reliable Transportation?
-      hint: null
+      hint: Do you have a dependable way to get to job sites?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 27
       name: section_header_background
       label: -- Background Information --
-      hint: null
+      hint: Consent and background details
       type: note
       options: []
       required: false
@@ -230,17 +230,17 @@ inputSchema:
       hint: Do you authorize a background check?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 29
       name: criminal_history
       label: Do You Have Any Criminal Convictions?
-      hint: null
+      hint: Answer honestly; most states restrict how this can be used
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 30
       name: criminal_explanation
@@ -252,7 +252,7 @@ inputSchema:
     - id: 31
       name: section_header_preferences
       label: -- Job Preferences --
-      hint: null
+      hint: What kind of role you're looking for
       type: note
       options: []
       required: false
@@ -284,14 +284,14 @@ inputSchema:
     - id: 35
       name: section_header_agreement
       label: -- Application Agreement --
-      hint: null
+      hint: Please review before submitting
       type: note
       options: []
       required: false
     - id: 36
       name: agree_application
       label: I certify that all information provided is true and accurate
-      hint: null
+      hint: Select "I Agree" to certify your answers are true and complete
       type: select_one
       options:
       - I Agree

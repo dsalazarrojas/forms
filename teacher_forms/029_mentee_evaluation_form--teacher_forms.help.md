@@ -1,36 +1,44 @@
-# mentee_evaluation_form - Help Guide
+# Mentee Evaluation Form - Help Guide
+
 ## Purpose
-The mentee evaluation form is used to record and track the progress and performance of mentees in various programs such as mentoring and project-based programs. This form helps mentors and administrators assess the mentees' progress, identify areas of improvement, and provide constructive feedback.
+
+This form lets mentors and program coordinators record a mentee's progress in a mentoring or project-based program. It captures who is being evaluated, the program they are working in, their current progress status, an overall rating, and written feedback. The completed form becomes part of the mentee's record and helps the mentor plan the next steps in the relationship.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the `title` field with a brief description of the mentee's program.
-2. Select the category of the program from the `category` dropdown menu.
-3. Provide a detailed description of the program in the `description` field.
-4. Write any additional comments you would like to make about the mentee's progress in the `comments` field.
-5. Select the current progress status of the mentee from the `progress_status` dropdown menu.
-6. Add any additional comments about the mentee's progress in the `progress_comments` field.
-7. Rate the mentee's performance on a scale of Excellent, Good, Fair, or Poor in the `rating` field.
-8. Enter the mentee's email address in the `email` field.
-9. Enter the mentee's phone number in the `phone` field (optional).
-10. Select who submitted the form (Mentor, Mentee, or Administrator) in the `submitted_by` dropdown menu.
-11. Select the date the form was submitted in the `submitted_date` field.
-12. Select the date the form was last updated in the `last_updated` field.
-13. Select who last updated the form (System, Mentor, or Administrator) in the `last_updated_by` dropdown menu.
+To complete the form, follow these steps:
+
+1.  Enter the name of the mentee being evaluated.
+2.  Select the program category and, if useful, add a short description of the program.
+3.  Choose the progress status and an overall rating for the mentee.
+4.  Write progress comments describing strengths and areas for improvement.
+5.  Optionally, add the mentee's email and phone number, plus any additional comments.
+6.  Tell us who is completing the evaluation and the date it is being submitted.
 
 ## Field-by-Field Explanation
 
-* **title** (text, required): Enter a brief description of the mentee's program.
-* **category** (select_one, required): Select the category of the program (e.g., mentoring, project, other).
-* **description** (text, required): Provide a detailed description of the program.
-* **comments** (text, required): Write any additional comments about the mentee's progress.
-* **progress_status** (select_one, required): Select the current progress status of the mentee (e.g., In Progress, On Track, Behind).
-* **progress_comments** (text, required): Add any additional comments about the mentee's progress.
-* **rating** (select_one, required): Rate the mentee's performance on a scale of Excellent, Good, Fair, or Poor.
-* **email** (email, required): Enter the mentee's email address.
-* **phone** (text, optional): Enter the mentee's phone number (optional).
-* **submitted_by** (select_one, required): Select who submitted the form (Mentor, Mentee, or Administrator).
-* **submitted_date** (date, required): Select the date the form was submitted.
-* **last_updated** (date, required): Select the date the form was last updated.
-* **last_updated_by** (select_one, required): Select who last updated the form (System, Mentor, or Administrator).
+*   **Evaluation Details** (`evaluation_header`, `note`): Section heading. No action needed.
+*   **Mentee Name** (`mentee_name`, `text`, required): The name of the mentee this evaluation is about.
+*   **Program Category** (`program_category`, `select_one`, required): Whether the program is mentoring, project-based, or something else.
+*   **Program Description** (`program_description`, `text`, optional): A short description of the program or project.
+*   **Progress Status** (`progress_status`, `select_one`, required): How the mentee is doing against their goals.
+*   **Overall Rating** (`rating`, `select_one`, required): A summary rating from Excellent to Poor.
+*   **Progress Comments** (`progress_comments`, `text`, required): Concrete examples of strengths and areas for improvement.
+*   **Additional Comments** (`form_comments`, `text`, optional): Anything else worth recording.
+*   **Mentee Email** (`mentee_email`, `email`, optional): The mentee's email address, if you have it.
+*   **Mentee Phone** (`mentee_phone`, `text`, optional): A contact number for the mentee.
+*   **Submitted By** (`submitted_by`, `select_one`, required): Who is filling out the evaluation (mentor, mentee, or administrator).
+*   **Evaluation Date** (`submitted_date`, `date`, required): The date the evaluation is submitted.
+
+## Tips
+
+*   Write comments with specific examples so the feedback is actionable.
+*   Keep the rating and the comments consistent with each other.
+*   If more than one mentor evaluates the same mentee, note the evaluator's name in the comments so the record is clear.
+
+## Before Publishing
+
+*   Mentee evaluations contain personal information. Restrict access to the people involved in the program and share the evaluation only with those who need it.
+*   In settings where evaluations inform grades, progress reviews, or employment decisions, be transparent about who will see the evaluation and how it will be used, and follow your institution's assessment policies.
+*   This form records feedback; it is not a formal grade or a standalone personnel decision. State that clearly if the evaluation is used informally.
+*   Set a retention policy for completed evaluations and archive or delete them in line with your program's rules.

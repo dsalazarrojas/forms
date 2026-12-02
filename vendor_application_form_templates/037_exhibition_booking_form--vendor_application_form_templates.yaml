@@ -1,118 +1,157 @@
 inputSchema:
   type: object
   properties:
-    title: Exhibition Booking Form
+    title: Exhibition Vendor Booking Form
     pages:
     - id: 1
-      name: vendor_name
-      label: vendor_name
-      hint: null
-      type: text
+      name: vendor_information
+      label: Vendor Information
+      hint: Tell us about your business and who we should contact.
+      type: note
       options: []
       required: false
     - id: 2
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
+      name: vendor_name
+      label: Business or Vendor Name
+      hint: Enter the name of your business or stall.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: vendor_type
+      label: Vendor Category
+      hint: Choose the category that best describes what your stall sells or offers.
+      type: select_one
+      options:
+      - Food and Beverage
+      - Art and Crafts
+      - Clothing and Accessories
+      - Health and Beauty
+      - Home and Garden
+      - Services
+      - Other
+      required: true
     - id: 4
-      name: stall_number
-      label: stall_number
-      hint: null
-      type: number
+      name: vendor_description
+      label: Products and Services Description
+      hint: Briefly describe what you will be selling or showcasing at the exhibition.
+      type: textarea
       options: []
-      required: false
+      required: true
     - id: 5
+      name: contact_name
+      label: Contact Person
+      hint: Enter the name of the person the organizers should contact.
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Email Address
+      hint: We will send booking confirmation and event updates to this email.
       type: email
       options: []
-      required: false
-    - id: 6
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: vendor_address
-      label: vendor_address
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: A phone number where organizers can reach you about your booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: event_location
-      label: event_location
-      hint: null
+      name: vendor_address
+      label: Business Address
+      hint: Enter your business mailing address for records and invoicing.
       type: text
       options: []
       required: false
     - id: 9
-      name: vendor_description
-      label: vendor_description
-      hint: null
-      type: text
+      name: booking_details
+      label: Booking Details
+      hint: Tell us which event you are booking and what you need at your stall.
+      type: note
       options: []
       required: false
     - id: 10
-      name: vendor_type
-      label: vendor_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: event_date
+      label: Event Date
+      hint: Select the date of the exhibition you are booking.
+      type: date
+      options: []
+      required: true
     - id: 11
-      name: vendor_type
-      label: vendor_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: setup_time
+      label: Arrival and Setup Time
+      hint: Enter the time you expect to arrive and begin setting up.
+      type: time
+      options: []
+      required: true
     - id: 12
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: event_location
+      label: Event Location
+      hint: Enter the name or address of the venue, if it is not already set.
+      type: text
       options: []
       required: false
     - id: 13
-      name: assigned_user
-      label: assigned_user
-      hint: null
+      name: stall_type
+      label: Stall Size
+      hint: Choose the stall size you would like to book.
+      type: select_one
+      options:
+      - Standard Stall (10x10)
+      - Double Stall (10x20)
+      - Premium Corner Stall
+      - Table Only
+      required: true
+    - id: 14
+      name: stall_number
+      label: Stall Number
+      hint: Enter a preferred or previously assigned stall number, if any.
+      type: number
+      options: []
+      required: false
+    - id: 15
+      name: utilities_needed
+      label: Services Needed
+      hint: Select any services or equipment you need at your stall.
+      type: select_multiple
+      options:
+      - Electricity
+      - Water
+      - Tables
+      - Chairs
+      - Wi-Fi
+      - Tent
+      required: false
+    - id: 16
+      name: special_requirements
+      label: Special Requirements
+      hint: Add any access, power, or setup needs organizers should know about.
+      type: textarea
+      options: []
+      required: false
+    - id: 17
+      name: agreement
+      label: Agreement
+      hint: Confirm the terms of your booking before submitting.
+      type: note
+      options: []
+      required: false
+    - id: 18
+      name: terms_acknowledged
+      label: Terms and Conditions Acknowledged
+      hint: Confirm that you have read and agree to the exhibition's vendor terms and conditions.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 14
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      required: true
+    - id: 19
+      name: booking_notes
+      label: Booking Notes
+      hint: Add any other notes about your booking request.
+      type: textarea
       options: []
       required: false

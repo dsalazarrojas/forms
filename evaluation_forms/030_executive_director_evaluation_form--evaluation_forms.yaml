@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: executive_director_evaluation_form
+    title: Executive Director Performance Evaluation
     pages:
     - id: 1
       name: executive_director_name
-      label: executive_director_name
-      hint: null
+      label: Executive Director Name
+      hint: Enter the full name of the executive director being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: job_title
-      label: job_title
-      hint: null
+      label: Your Role on the Board
+      hint: Enter your position, such as Board Chair, Treasurer, or At-Large Member, so reviewers know each evaluation's source.
       type: text
       options: []
       required: false
     - id: 3
       name: evaluation_date
-      label: evaluation_date
-      hint: null
+      label: Evaluation Date
+      hint: Enter the date you completed this evaluation.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: evaluation_time
-      label: evaluation_time
-      hint: null
+      label: Evaluation Time
+      hint: Enter the time of day you completed the evaluation, in HH:MM format.
       type: time
       options: []
       required: false
     - id: 5
       name: evaluation_score
-      label: evaluation_score
-      hint: null
+      label: Overall Evaluation Score
+      hint: Rate overall performance on a whole-number scale from 1 (does not meet expectations) to 10 (far exceeds expectations).
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: evaluation_comments
-      label: evaluation_comments
-      hint: null
-      type: note
+      label: Evaluation Comments
+      hint: Explain your score with specific examples from the review period — leadership, financial stewardship, staff management, and mission progress.
+      type: text
       options: []
       required: false
     - id: 7
       name: email
-      label: email
-      hint: null
+      label: Your Email
+      hint: Enter your email so the board chair can follow up with questions about your responses.
       type: email
       options: []
       required: false
     - id: 8
       name: phone
-      label: phone
-      hint: null
+      label: Your Phone Number
+      hint: Enter a phone number including area code, used only for follow-up clarification of this evaluation.
       type: text
       options: []
       required: false

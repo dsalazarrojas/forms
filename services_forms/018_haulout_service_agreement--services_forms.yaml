@@ -1,209 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: haulout_service_agreement
+    title: Haulout Service Agreement
     pages:
     - id: 1
-      name: form_heading
-      label: Form Heading
-      hint: null
+      name: vessel_name
+      label: Vessel Name
+      hint: The name of the boat or vessel being hauled out
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: vessel_type
-      label: What Type of Vessel
-      hint: null
+      label: Vessel Type
+      hint: What kind of vessel is this?
       type: select_one
       options:
       - Boat
       - Yacht
       - Sailboat
       - Ship
-      - Vessel
-      required: false
+      - Other
+      required: true
     - id: 3
       name: vessel_length
       label: Vessel Length
-      hint: null
+      hint: The overall length of the vessel in feet
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vessel_draft
-      label: Draft
-      hint: null
-      type: select_multiple
-      options:
-      - Less than 10 feet
-      - 10-20 feet
-      - 20-30 feet
-      - 30-40 feet
-      - More than 40 feet
-      required: false
-    - id: 5
-      name: vessel_width
-      label: Vessel Width
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
       name: vessel_beam
-      label: Vessel Beam
-      hint: null
+      label: Vessel Beam (Width)
+      hint: The width of the vessel at its widest point, in feet
       type: number
       options: []
-      required: false
-    - id: 7
-      name: vessel_draft_displacement
-      label: Vessel Draft Displacement
-      hint: null
+      required: true
+    - id: 5
+      name: vessel_draft
+      label: Vessel Draft
+      hint: How deep the vessel sits in the water, in feet
       type: number
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 6
       name: haulout_location
       label: Haulout Location
-      hint: null
+      hint: The marina or yard where the haulout will take place
       type: text
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 7
       name: haulout_date
       label: Haulout Date
-      hint: null
+      hint: The date the vessel will be hauled out
       type: date
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 8
       name: haulout_time
       label: Haulout Time
-      hint: null
+      hint: The scheduled time of the haulout
       type: time
       options: []
-      required: false
-    - id: 11
-      name: haulout_duration
-      label: Haulout Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: haulout_rate
-      label: Haulout Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
+      required: true
+    - id: 9
       name: haulout_services
       label: Haulout Services
-      hint: null
+      hint: Choose all the services you are requesting
       type: select_multiple
       options:
       - Haulout and Launching
-      - Haulout and Launching and Painting
-      - Haulout and Painting
-      - Haulout and Storage
-      required: false
-    - id: 14
-      name: haulout_comments
-      label: Haulout Comments
-      hint: null
-      type: note
+      - Bottom Painting
+      - Pressure Washing
+      - Storage
+      required: true
+    - id: 10
+      name: haulout_rate
+      label: Agreed Rate
+      hint: The rate agreed for the haulout, in the relevant currency
+      type: number
       options: []
-      required: false
-    - id: 15
-      name: contact_name
-      label: Contact Name
-      hint: null
+      required: true
+    - id: 11
+      name: owner_name
+      label: Vessel Owner Name
+      hint: The name of the person who owns the vessel
       type: text
       options: []
-      required: false
-    - id: 16
+      required: true
+    - id: 12
       name: contact_email
-      label: Contact E-mail
-      hint: null
+      label: Contact Email
+      hint: An email address for agreement correspondence
       type: email
       options: []
-      required: false
-    - id: 17
+      required: true
+    - id: 13
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: A phone number where the owner can be reached during the haulout
       type: text
       options: []
-      required: false
-    - id: 18
-      name: contact_address
-      label: Contact Address
-      hint: null
+      required: true
+    - id: 14
+      name: insurance_confirmation
+      label: The vessel is covered by a current insurance policy
+      hint: Confirm the vessel has active insurance before the haulout
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 15
+      name: owner_signature
+      label: Owner Signature
+      hint: Type the owner's full name to accept the service agreement
       type: text
       options: []
-      required: false
-    - id: 19
-      name: additional_services
-      label: Additional Services
-      hint: null
-      type: text
+      required: true
+    - id: 16
+      name: signature_date
+      label: Signature Date
+      hint: Today's date
+      type: date
       options: []
-      required: false
-    - id: 20
-      name: haulout_service_agreement
-      label: Haulout Service Agreement
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: vessel_status
-      label: Vessel Status
-      hint: null
-      type: select_one
-      options:
-      - In Haulout Process
-      - In Storage
-      - Under Contract
-      - Under Survey
-      - Out of Contract
-      required: false
-    - id: 22
-      name: haulout_status
-      label: Haulout Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Complete
-      - Pending
-      required: false
-    - id: 23
-      name: haulout_comments
-      label: Haulout Comments
-      hint: null
+      required: true
+    - id: 17
+      name: additional_notes
+      label: Additional Notes
+      hint: Any special requirements, such as access to the vessel or specific work areas
       type: note
-      options: []
-      required: false
-    - id: 24
-      name: vessel_type_2
-      label: Vessel Type
-      hint: null
-      type: select_multiple
-      options:
-      - Boat
-      - Yacht
-      - Sailboat
-      - Ship
-      - Vessel
-      required: false
-    - id: 25
-      name: vessel_width_2
-      label: Vessel Width
-      hint: null
-      type: number
       options: []
       required: false

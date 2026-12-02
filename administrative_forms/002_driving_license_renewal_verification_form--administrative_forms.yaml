@@ -1,94 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: driving_license_renewal_verification_form
+    title: Driving License Renewal Verification Form
     pages:
     - id: 1
-      name: applicant_info
-      label: Applicant Information
-      hint: null
+      name: applicant_name
+      label: Applicant Full Name
+      hint: Enter your full legal name as it appears on your current license.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: license_number
+      label: License Number
+      hint: Enter your driving license number exactly as printed.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: license_status
-      label: License Status
-      hint: null
+      label: Current License Status
+      hint: Select the current status of your driving license.
       type: select_one
       options:
       - Active
       - Expired
+      - Suspended
       - Cancelled
-      required: false
-    - id: 3
-      name: license_expiration_date
-      label: License Expiration Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: vehicle_info
-      label: Vehicle Information
-      hint: null
-      type: text
+      name: license_issue_date
+      label: License Issue Date
+      hint: Select the date your current license was issued.
+      type: date
       options: []
       required: false
     - id: 5
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
-      type: text
+      name: license_expiration_date
+      label: License Expiration Date
+      hint: Select the expiration date shown on your license.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: license_number
-      label: License Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: license_issue_date
-      label: License Issue Date
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth for identity verification.
       type: date
       options: []
       required: false
-    - id: 9
+    - id: 7
       name: address
-      label: Address
-      hint: null
+      label: Current Address
+      hint: Enter your current residential address on file for renewal correspondence.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: email
+      label: Email Address
+      hint: Enter an email where renewal updates can be sent.
+      type: email
+      options: []
+      required: false
+    - id: 9
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached about this verification.
       type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: vehicle_class
+      label: Vehicle Class
+      hint: Enter the vehicle class or category listed on your license, if applicable.
       type: text
       options: []
       required: false
-    - id: 12
-      name: license_status_confirmation
-      label: License Status Confirmation
-      hint: null
-      type: select_multiple
+    - id: 11
+      name: declaration
+      label: Accuracy Declaration
+      hint: Confirm that the information you have provided is true and accurate.
+      type: select_one
       options:
-      - I confirm that my license status is as reported above.
-      - I am unsure about my license status.
-      required: false
+      - I confirm the information is true and accurate
+      required: true

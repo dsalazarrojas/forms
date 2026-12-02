@@ -1,186 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: onboarding_a_new_client_request
+    title: New Client Onboarding Request
     pages:
     - id: 1
-      name: onboarding_a_new_client_request_page
-      label: onboarding_a_new_client_request_page
-      hint: null
+      name: company_name
+      label: Company or Client Name
+      hint: Legal name of the new client or business being onboarded
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: new_client_request_form
-      label: new_client_request_form
-      hint: null
+      name: primary_contact_name
+      label: Primary Contact Name
+      hint: Full name of the main contact for onboarding
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: client_name
-      label: client_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: client_email
-      label: client_email
-      hint: null
+      name: primary_contact_email
+      label: Primary Contact Email
+      hint: Work email for the primary contact
       type: email
       options: []
-      required: false
-    - id: 5
-      name: client_phone
-      label: client_phone
-      hint: null
+      required: true
+    - id: 4
+      name: primary_contact_phone
+      label: Primary Contact Phone
+      hint: Best phone number to reach the contact
       type: text
       options: []
+      required: true
+    - id: 5
+      name: industry
+      label: Industry
+      hint: Select the client's industry
+      type: select_one
+      options:
+      - Technology
+      - Professional Services
+      - Retail and E-Commerce
+      - Healthcare
+      - Finance
+      - Manufacturing
+      - Education
+      - Nonprofit
+      - Other
       required: false
     - id: 6
-      name: onboarding_date
-      label: onboarding_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: onboarding_time
-      label: onboarding_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: onboarding_address
-      label: onboarding_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: onboarding_notes
-      label: onboarding_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: onboarding_status
-      label: onboarding_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 11
-      name: onboarding_status_note
-      label: onboarding_status_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: assigned_date
-      label: assigned_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: onboarding_user
-      label: onboarding_user
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 16
-      name: onboarding_user_note
-      label: onboarding_user_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: new_client_request_form_note
-      label: new_client_request_form_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: onboarding_a_new_client_request_form_note
-      label: onboarding_a_new_client_request_form_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: onboarding_form_id
-      label: onboarding_form_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: client_form_data
-      label: client_form_data
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: onboarding_form_version
-      label: onboarding_form_version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: onboarding_form_category
-      label: onboarding_form_category
-      hint: null
+      name: services_requested
+      label: Services Requested
+      hint: Select all services the client needs
       type: select_multiple
       options:
-      - Business Forms
+      - Consulting
+      - Account Management
+      - Implementation and Setup
+      - Training
+      - Ongoing Support
+      - Marketing Services
       - Other
+      required: true
+    - id: 7
+      name: onboarding_goal
+      label: Primary Onboarding Goal
+      hint: In one or two sentences, what does the client most want to achieve?
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: desired_start_date
+      label: Desired Start Date
+      hint: When should onboarding ideally begin?
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: account_size
+      label: Expected Account Size
+      hint: Select the expected scope of the engagement
+      type: select_one
+      options:
+      - Small (1-10 users)
+      - Medium (11-50 users)
+      - Large (51-200 users)
+      - Enterprise (200+ users)
       required: false
-    - id: 23
-      name: onboarding_form_description
-      label: onboarding_form_description
-      hint: null
+    - id: 10
+      name: assigned_owner
+      label: Assigned Account Owner
+      hint: Internal owner who will lead this onboarding (if known)
       type: text
       options: []
       required: false
-    - id: 24
-      name: onboarding_form_assigned_tool
-      label: onboarding_form_assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: onboarding_form_output_file
-      label: onboarding_form_output_file
-      hint: null
+    - id: 11
+      name: priority
+      label: Priority Level
+      hint: How urgent is this onboarding?
+      type: select_one
+      options:
+      - Standard
+      - High
+      - Urgent
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Any context, referral source, or special requirements (optional)
       type: text
       options: []
       required: false

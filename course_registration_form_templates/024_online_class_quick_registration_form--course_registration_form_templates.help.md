@@ -1,39 +1,32 @@
 # Online Class Quick Registration Form - Help Guide
+
 ## Purpose
-The "Online Class Quick Registration Form" is designed to collect information from students for registering for online classes. This form is typically used on educational institutions' websites to gather details from students who want to join online courses. 
+
+This form lets a prospective student register quickly for an online course offered by an educational institution or instructor. The student uses it to share their contact details, pick a course type and start date, and indicate their subjects and level of interest. The institution uses the responses to confirm enrollment and send course access. The form collects the student's name and contact details, course format and topics, preferred start date and time, and enrollment method.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
 
-1. Fill in the required fields with your relevant information.
-2. Choose your preferred course type.
-3. Select the areas you're interested in.
-4. Choose how you'd like to register (Self, Assisted, or Coached).
-5. Select the topics you're interested in.
-6. Choose the facilitators and teachers you'd prefer.
-7. Select your level of expertise (Beginner, Intermediate, or Advanced).
-8. Finally, choose the duration of your course registration (Full-time or Part-time).
+1. Enter your full name and email address, and a phone number if you want to be reachable by phone.
+2. Choose the course type and select the subject areas you are interested in.
+3. Pick a preferred start date, and a time of day if you want live sessions.
+4. Tell us how you would like to enroll, and optionally add topics, your experience level, and your study commitment.
+5. Add any questions, then submit.
 
 ## Field-by-Field Explanation
-- **Student Name** (`student_name`, text, optional): Enter your full name as you'd like to be listed in the course registration records.
-- **Email Address** (`email`, email, optional): Enter your valid email address for communication.
-- **Phone Number** (`phone`, text, optional): Enter your phone number for any further communication.
-- **Date** (`date`, date, optional): Select the date of your course start or completion.
-- **Time** (`time`, time, optional): Choose the time of your course start or end.
-- **Additional Info** (`note`, note, optional): If you have any additional comments or information, please add them here.
-- **Course Type** (`select_one`, select, optional): Choose the type of course you're interested in: Class, Tutorial, or Workshop.
-- **Interested Areas** (`select_multiple`, select_multiple, required): Select the areas of interest (Math, Science, History, English, Computer Science).
-- **Start Date** (`date`, date, optional): Select the start date of your course.
-- **Start Time** (`time`, time, optional): Choose the start time of your course.
-- **Registration Method** (`select_one`, select, optional): Choose how you'd like to register: Self, Assisted, or Coached.
-- **Select Topics** (`select_multiple`, select_multiple, required): Select the topics of interest (Data, Algorithms, Database, Networking).
-- **Select Facilitators** (`select_multiple`, select_multiple, optional): Choose the facilitators you'd prefer (John, Mary, Doe).
-- **Select Teachers** (`select_one`, select, optional): Choose the teachers you'd prefer (Jane, Joe, Doe).
-- **End Date** (`date`, date, optional): Select the end date of your course.
-- **Select Level** (`select_one`, select, optional): Choose your level of expertise (Beginner, Intermediate, Advanced).
-- **Select Duration** (`select_one`, select, optional): Choose the duration of your course registration (Full-time or Part-time).
 
-## Tips
-- Please ensure you're selecting the correct options for each field.
-- Double-check that you've filled in all the required fields.
-- If you have any issues or questions, contact your educational institution's support team.
+* **Full Name**: Your name as it should appear in the course records.
+* **Email Address**: Where enrollment details and course links are sent.
+* **Phone Number**: Optional; for contacting you about course changes.
+* **Course Type**: The format you are registering for, such as a class, tutorial, or workshop.
+* **Areas of Interest**: The subjects you want to study.
+* **Preferred Start Date**: The date you would like the course to begin.
+* **Preferred Start Time**: Optional; the best time of day for live sessions.
+* **How Would You Like to Enroll?**: How much support you want, from self-paced to coached.
+* **Topics of Interest**: Optional; specific topics you want covered.
+* **Experience Level**: Optional; your current experience with the subject.
+* **Study Commitment**: Whether you plan to study full-time or part-time.
+* **Questions or Comments**: Optional; anything to ask before enrollment is confirmed.
+
+## Before Publishing
+
+This form is registration intake, so do not claim it reserves a seat or confirms a spot unless your enrollment process actually does that at submission time. The form does not collect payment, so if the course charges tuition, add a separate payment or invoicing step and make clear that this form alone does not complete enrollment. Student names, emails, and phone numbers are personal data, so store submissions securely and follow your institution's privacy policy when using them for communication. If the form mentions facilitators or instructors anywhere on the page, make sure they are current real staff, not placeholders.

@@ -1,26 +1,30 @@
-# exhibition_wi_fi_access_booking_form - Help Guide
+# Exhibition Wi-Fi Access Booking Form - Help Guide
+
 ## Purpose
-The exhibition Wi-Fi access booking form is used to collect information from exhibitors to book Wi-Fi access for their exhibition during the event.
+This form lets exhibitors reserve Wi-Fi access for their booth during a trade show or exhibition. It is completed by the exhibiting company and used by the venue or event IT team to provision network credentials, allocate bandwidth, and provide on-site support. It collects event details, booth location, dates of access, device information, and agreement to the venue's usage policy.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in the **Exhibition Title** field with the name of the exhibition you are booking Wi-Fi access for.
-2. Provide the **Event Name** where the exhibition will take place.
-3. Enter the **Event Start Date** and **Event End Date** when the exhibition will be held.
-4. Enter your **Exhibitor Name** and provide details about the devices you will use during the exhibition.
-5. Confirm that you have read and agree to the **Usage Agreement**.
-6. Enter your **Email** and **Phone Number** for contact purposes.
-7. Add any additional **Notes** if required.
+1. Enter the event name, your exhibitor or company name, and your booth or stand number.
+2. Select the start and end dates for which you need connectivity.
+3. Describe the devices you will connect and choose the Wi-Fi package that matches your expected usage.
+4. Confirm agreement to the fair-use and security policy.
+5. Provide an email for credentials and an optional phone for on-site support, then add any special requirements such as a static IP.
 
 ## Field-by-Field Explanation
-* **Exhibition Title** (title, text, required: false): Enter the name of the exhibition you are booking Wi-Fi access for.
-* **Event Name** (event_name, text, required: false): Enter the name of the event where the exhibition will take place.
-* **Event Start Date** (event_start_date, date, required: true): Enter the date when the event starts.
-* **Event End Date** (event_end_date, date, required: true): Enter the date when the event ends.
-* **Exhibitor Name** (exhibitor_name, text, required: true): Enter your name as the exhibitor.
-* **Device Details** (device_details, text, required: true): Provide details about the devices you will use during the exhibition.
-* **Usage Agreement** (usage_agreement, text, required: true): Confirm that you have read and agree to the usage agreement.
-* **Email** (email, email, required: true): Enter your email address for contact purposes.
-* **Phone** (phone, text, required: false): Enter your phone number for contact purposes.
-* **Notes** (notes, text, required: false): Add any additional information or notes about your booking.
+* **Event Name** — The exhibition requiring access. Required.
+* **Exhibitor or Company Name** — As listed in the exhibitor directory. Required.
+* **Booth or Stand Number** — Helps IT locate your area for support.
+* **Event Start Date** — First day of connectivity. Required.
+* **Event End Date** — Last day of connectivity. Required.
+* **Device Details** — Count and type of devices. Required.
+* **Wi-Fi Package Requested** — Choose Basic, Standard, or High Bandwidth. Required.
+* **Usage Agreement** — Required acknowledgment of venue network policy.
+* **Contact Email** — Receives network credentials. Required.
+* **Contact Phone** — For on-site troubleshooting.
+* **Additional Notes** — Special networking or setup needs.
+
+## Before publishing
+* Publish the fair-use and security policy this form references and state that shared venue Wi-Fi does not guarantee specific speeds, coverage, or uninterrupted service — exhibitors needing guaranteed service should be offered a dedicated line option.
+* State pricing (included vs. billed), credential delivery method, and the support window during build-up and show days.
+* Remind exhibitors that they are responsible for securing their own devices on a shared network and for not operating rogue hotspots if the venue prohibits them.
+* Keep network credentials tied to the exhibitor's booking only; revoke access after the end date and handle contact data per your privacy notice.

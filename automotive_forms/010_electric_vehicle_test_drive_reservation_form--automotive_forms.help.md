@@ -1,35 +1,35 @@
-# electric_vehicle_test_drive_reservation_form - Help Guide
+# Electric Vehicle Test Drive Reservation - Help Guide
 ## Purpose
-The electric_vehicle_test_drive_reservation_form is designed for customers to reserve a test drive for an electric vehicle. This form gathers relevant information from the customer, including their name, contact details, vehicle preferences, and other important details. It serves as a pre-registration step for potential customers who want to experience an electric vehicle before making a purchase.
+This form lets a prospective buyer reserve a test drive of an electric vehicle at a dealership. It collects the driver's contact details, the specific EV make and model they want to try, a preferred date and time, and the dealership location. It is a pre-registration step so the dealership can schedule staff and have the right vehicle ready before the customer arrives.
+
 ## How To Complete This Form
-To complete the form, follow these steps:
-1. Enter your name in the "Customer Name" field.
-2. Provide your email address in the "Customer Email" field.
-3. Enter your contact phone number in the "Contact Phone" field.
-4. Select your preferred vehicle make from the "Test Vehicle Make" dropdown list.
-5. Choose your preferred vehicle model from the "Test Vehicle Model" dropdown list.
-6. Schedule a test drive date and time in the "Test Drive Date" and "Test Drive Time" fields.
-7. Select a test drive location from a list of available options.
-8. Add any additional customer notes in the "Customer Notes" field.
-9. Choose your preferred sales representative from the "Sales Rep" dropdown list.
-10. Select your preferred contact method from the "Preferred Contact Method" dropdown list.
-11. Schedule the test drive timeframe in the "Test Drive Timeframe" field.
+To complete this form, follow these steps:
+
+1. Enter your full name, email, and phone number.
+2. Select the electric vehicle make and model you would like to test drive.
+3. Choose a test drive date, time, and dealership location.
+4. Select a sales representative if you have a preference.
+5. Confirm you will bring a valid driver's license.
+6. Choose how you want us to confirm the reservation.
+7. Add any notes about what you are looking for in a vehicle.
 
 ## Field-by-Field Explanation
 
-* **Enter Customer Name**: Enter your full name as it appears on your identification.
-* **Customer Email**: Enter your personal email address that you want us to use to contact you.
-* **Contact Phone**: Enter your phone number where you can be reached.
-* **Test Vehicle Make**: Select the make of the electric vehicle you would like to test drive.
-	+ Options: Audi, BMW, Mercedes, Toyota, Honda, Ford, Dodge, Tesla
-* **Test Vehicle Model**: Select the model of the electric vehicle you would like to test drive.
-	+ Options: A4, 5 series, GLE, CR-V, Accord, Focus, Charger, Model 3
-* **Test Drive Date**: Choose a date for the test drive.
-* **Test Drive Time**: Select a time for the test drive.
-* **Test Drive Location**: Choose a location for the test drive.
-* **Customer Notes**: Add any additional notes about your test drive preferences.
-* **Sales Rep**: Choose your preferred sales representative.
-	+ Options: Sales Rep 1, Sales Rep 2, Sales Rep 3, Sales Rep 4, Sales Rep 5
-* **Preferred Contact Method**: Select your preferred method of contact.
-	+ Options: Phone, Email, In Person
-* **Test Drive Timeframe**: Schedule the test drive timeframe.
+* **Customer Name**: Enter your full name as it appears on your driver's license.
+* **Customer Email**: We will send the confirmation and details to this address.
+* **Contact Phone**: Best number to reach you about the reservation.
+* **Vehicle Make**: Choose the electric vehicle make you would like to test drive (Audi, BMW, Mercedes-Benz, Toyota, Honda, Ford, Tesla, or Other).
+* **Vehicle Model**: Choose the electric model you would like to test drive (e-tron, i4, EQE, bZ4X, Prologue, Mustang Mach-E, Model 3, Model Y, or Not sure).
+* **Test Drive Date**: Choose the date you would like to test drive.
+* **Test Drive Time**: Choose the time that works best for you.
+* **Test Drive Location**: Select the dealership location for your test drive (Downtown showroom, North location, South location, or Airport location).
+* **Sales Representative**: If you have a preferred sales representative, select them.
+* **Valid Driver's License**: A valid driver's license is required for the test drive.
+* **Preferred Contact Method**: How would you like us to confirm the reservation (Phone, Email, or Text message).
+* **Customer Notes**: Anything we should know, such as range questions or a trade-in.
+
+## Before publishing
+- Verify the vehicle makes and models listed match the electric inventory actually available at your locations.
+- Update the Test Drive Location choices to your real dealership locations, and confirm insurance rules for allowing test drives at each.
+- Require staff to check the driver's license in person before handing over the vehicle; collecting a license confirmation here does not replace an on-site check.
+- Test the complete submission path, confirmation message, notification destination, and export with non-production data before sharing the public URL.

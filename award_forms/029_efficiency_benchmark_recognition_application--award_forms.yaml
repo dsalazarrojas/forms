@@ -1,101 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: efficiency_benchmark_recognition_application
+    title: Efficiency Benchmark Recognition Application
     pages:
     - id: 1
-      name: form_title
-      label: Efficiency Benchmark Recognition Application Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: form_description
-      label: Efficiency Benchmark Recognition Application Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: applicant_name
       label: Applicant Name
-      hint: null
+      hint: Enter the full name of the person or team being nominated
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 2
       name: organization_name
       label: Organization Name
-      hint: null
+      hint: Enter the organization the applicant represents
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: applicant_email
+      label: Applicant Email
+      hint: Enter the email where the applicant can be reached
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: applicant_phone
+      label: Applicant Phone
+      hint: Enter a contact phone number (optional)
       type: text
       options: []
       required: false
     - id: 5
-      name: nomination_details
-      label: Nomination Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: evidence
-      label: Evidence
-      hint: Upload evidence or provide a URL for evidence
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: applicant_consent
-      label: Applicant Consent
-      hint: The applicant must consent to being nominated
+      name: benchmark_category
+      label: Benchmark Category
+      hint: Select the category that best fits this nomination
       type: select_one
       options:
-      - I consent to being nominated for the Efficiency Benchmark Recognition Application
-      - 'No'
+      - Finance
+      - Operations
+      - Information Technology
+      - Sustainability
+      - Other
       required: true
+    - id: 6
+      name: nomination_details
+      label: Nomination Details
+      hint: Describe the efficiency improvement and its measurable impact
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: measurable_results
+      label: Measurable Results
+      hint: Include metrics, percentages, or before-and-after figures
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: submit
-      label: Submit
-      hint: null
+      name: evidence_link
+      label: Supporting Evidence
+      hint: Paste a URL or describe where evidence can be reviewed
       type: text
       options: []
       required: false
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: date_time
-      label: Date/Time
-      hint: null
+      name: nomination_date
+      label: Nomination Date
+      hint: Date this nomination is submitted
       type: date
       options: []
-      required: false
-    - id: 12
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Finance
-      - Operations
-      - IT
       required: true
-    - id: 13
-      name: category_description
-      label: Category Description
-      hint: Briefly describe the category
-      type: text
-      options: []
-      required: false
+    - id: 10
+      name: applicant_consent
+      label: Applicant Consent
+      hint: Confirm the applicant has agreed to be nominated
+      type: select_one
+      options:
+      - I confirm the applicant consents to this nomination
+      - Consent not yet obtained
+      required: true

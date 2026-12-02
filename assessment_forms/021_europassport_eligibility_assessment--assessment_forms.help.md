@@ -1,44 +1,32 @@
 # EuroPassport Eligibility Assessment - Help Guide
+
 ## Purpose
-The EuroPassport Eligibility Assessment form is designed to evaluate the eligibility of individuals for a EuroPassport. This form helps to collect necessary information to verify the applicant's details and assess their eligibility.
+This self-assessment gives you a quick sense of whether you might qualify for a European (EU or EEA) passport based on your nationality, residence history, and family background. Answer a few short questions and you will get a general indication of which pathways are worth exploring further. It is a screening tool, not an application, and it does not confirm or guarantee eligibility for any passport.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Fill in the User Input section with your personal details.
-2.  Select your nationality from the list in the Nationality section.
-3.  Provide your Passport Type (e.g., Full, Biometric, etc.).
-4.  Choose the countries you have resided in from the EU Country of Residence section.
-5.  Enter your date of birth in the Date of Birth field.
-6.  Fill in the Address fields (Address 1 and Address 2) with your current address, if applicable.
-7.  Provide any additional Contact Info, if necessary.
-8.  In the Follow-up section, indicate if you need any follow-up actions (e.g., phone call, email).
-9.  Choose the method for follow-up actions and indicate the follow-up date and time, if applicable.
+1. **Answer every question about your own situation** — the assessment is only as accurate as the details you provide.
+2. **If you are unsure about your residence permit or family nationality, select "Not sure"** rather than guessing; the result will flag those areas for follow-up.
+3. **Provide a valid contact email** so the assessment results can be sent to you.
+4. **Read the disclaimer** before submitting. Use the result as a starting point for research, not as a final answer.
 
 ## Field-by-Field Explanation
 
-*   **Nationality**: Select your country of nationality from the list.
-    *   Options: Irish, British, French, German, Spanish, Italian, Portuguese, Dutch, Belgian, Swedish, Danish, Norwegian, Finnish, Greek, Cypriot, Maltese, Cypriot (Dual), British Overseas, Other, Other (please specify)
-*   **Passport Type**: Choose the type of passport you possess.
-    *   Options: Full, Biometric, Biometric (with residence permit), Other, Other (please specify)
-*   **EU Country of Residence**: Choose the countries you have resided in.
-    *   Options: Ireland, United Kingdom, France, Germany, Spain, Italy, Portugal, Netherlands, Belgium, Sweden, Denmark, Norway, Finland, Greece, Cyprus, Malta
-*   **Date of Birth**: Enter your date of birth in the dd/mm/yyyy format.
-*   **Address 1**: Provide your current address (if applicable).
-*   **Address 2**: Provide any additional address information (if applicable).
-*   **Contact Info**: Fill in any additional contact information (if necessary).
-*   **Follow Up**: Indicate if you require any follow-up actions.
-    *   Options: True, False, Not applicable
-*   **Follow Up Method**: Choose the method for follow-up actions (e.g., phone call, email).
-    *   Options: Phone Call, Email, Other, Other (please specify)
-*   **Follow Up Date**: Choose the follow-up date.
-*   **Follow Up Time**: Choose the follow-up time.
-*   **Follow Up Remarks**: Provide any additional comments for follow-up actions.
-*   **Follow Up Actions**: Describe the follow-up actions to be taken.
-*   **Follow Up Comments**: Provide any additional comments for follow-up actions.
-*   **Follow Up Remarks 2**: Provide any additional comments for follow-up actions 2.
-*   **Follow Up Actions 2**: Describe the follow-up actions to be taken 2.
-*   **Follow Up Comments 2**: Provide any additional comments for follow-up actions 2.
-*   **Follow Up Remarks 3**: Provide any additional comments for follow-up actions 3.
-*   **Follow Up Actions 3**: Describe the follow-up actions to be taken 3.
-*   **Follow Up Comments 3**: Provide any additional comments for follow-up actions 3.
+* **Current Nationality** (select, required): The nationality or nationalities you hold today.
+* **Date of Birth** (date, required): Used to check age-based requirements for some pathways.
+* **Current Country of Residence** (select, required): The country where you currently live.
+* **Length of Residence** (select, required): How long you have lived in your current country of residence.
+* **Residence Permit** (select, required): Whether you hold residence or permanent-residence status there.
+* **Parent or Grandparent EU Nationality** (select, required): Whether a parent or grandparent holds or held a European passport — the basis of descent-based claims.
+* **Married or in a Civil Partnership With an EU Citizen** (select, required): Relevant to spousal pathways.
+* **Contact Email** (email, required): Where the results will be sent.
+* **Additional Information** (text, optional): Previous nationalities or residency history that may be relevant.
+* **About This Assessment** (note): A reminder that this tool is a general guide and not legal advice.
+
+## Tips
+* Keep your answers truthful — the assessment is meant to guide your own research, not to impress anyone.
+* If your result suggests a pathway, confirm the current rules with the relevant national authority before taking any action.
+* Rules change frequently and differ between countries; always check the official source.
+
+## Before publishing
+This form touches immigration and citizenship topics, so it must not be presented as official advice or as a submission to any passport authority. Keep the disclaimer visible: the assessment is a general screening tool, does not guarantee eligibility, and cannot replace verification with the relevant national authority or an immigration professional. Collect only the data needed for the screening, and do not store or share results beyond what is necessary to send them to the applicant.

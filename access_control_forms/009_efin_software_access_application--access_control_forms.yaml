@@ -1,71 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: efin_software_access_application
+    title: EFIN Software Access Application
     pages:
     - id: 1
       name: requestor_name
       label: Requestor Name
-      hint: null
+      hint: Enter the full name of the employee requesting access.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: request_date
       label: Request Date
-      hint: null
+      hint: Enter the date you are submitting this request.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: request_type
       label: Request Type
-      hint: null
+      hint: Select the software system this request is for.
       type: select_one
       options:
       - EFIN
       - FINIS
       - Other
-      required: false
+      required: true
     - id: 4
       name: software_access_required
       label: Software Access Required
-      hint: null
+      hint: List the software systems or modules you need access to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: reason
       label: Reason
-      hint: null
+      hint: Explain why you need this access, such as the tasks it supports.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: approver_name
       label: Approver Name
-      hint: null
+      hint: Enter the name of the manager or administrator who approves this access.
       type: text
       options: []
       required: false
     - id: 7
       name: approver_title
       label: Approver Title
-      hint: null
+      hint: Enter the job title of the approving manager.
       type: text
       options: []
       required: false
     - id: 8
       name: approver_email
       label: Approver Email
-      hint: null
+      hint: Enter the email address of the approving manager so they receive the approval request.
       type: email
       options: []
       required: false
     - id: 9
       name: request_status
       label: Request Status
-      hint: null
+      hint: Revised by the administrator to indicate the status of this request.
       type: select_one
       options:
       - Pending
@@ -75,49 +75,49 @@ inputSchema:
     - id: 10
       name: comments
       label: Comments
-      hint: null
+      hint: Add any other information that supports your request.
       type: text
       options: []
       required: false
     - id: 11
       name: approver_note
       label: Approver Note
-      hint: null
+      hint: Space for the approver to record their decision and conditions.
       type: text
       options: []
       required: false
     - id: 12
       name: approver_phone
       label: Approver Phone
-      hint: null
+      hint: Enter the phone number of the approving manager.
       type: text
       options: []
       required: false
     - id: 13
       name: approval_date
       label: Approval Date
-      hint: null
+      hint: Date the manager approved or denied this request.
       type: date
       options: []
       required: false
     - id: 14
       name: approval_time
       label: Approval Time
-      hint: null
+      hint: Time the manager recorded their decision.
       type: time
       options: []
       required: false
     - id: 15
       name: requestor_phone
       label: Requestor Phone
-      hint: null
+      hint: Enter your phone number in case the access team needs to verify details.
       type: text
       options: []
       required: false
     - id: 16
       name: approval_level
       label: Approval Level
-      hint: null
+      hint: Select the access level being granted for approved requests.
       type: select_one
       options:
       - User
@@ -127,49 +127,49 @@ inputSchema:
     - id: 17
       name: requestor_email
       label: Requestor Email
-      hint: null
+      hint: Enter your work email to receive the decisions on this request.
       type: email
       options: []
-      required: false
+      required: true
     - id: 18
       name: department
       label: Department
-      hint: null
+      hint: Enter the department you work in.
       type: text
       options: []
       required: false
     - id: 19
       name: approver_department
       label: Approver Department
-      hint: null
+      hint: Enter the department of the approving manager.
       type: text
       options: []
       required: false
     - id: 20
       name: location
       label: Location
-      hint: null
+      hint: Enter your office location or site.
       type: text
       options: []
       required: false
     - id: 21
       name: approval_comment
       label: Approval Comment
-      hint: null
+      hint: Additional context recorded by the approver about this request.
       type: text
       options: []
       required: false
     - id: 22
       name: requestor_location
       label: Requestor Location
-      hint: null
+      hint: Enter the office or site where the requestor works, if different from above.
       type: text
       options: []
       required: false
     - id: 23
       name: approver_level
       label: Approver Level
-      hint: null
+      hint: Select the seniority level of the approver for routing purposes.
       type: select_one
       options:
       - Junior
@@ -179,14 +179,7 @@ inputSchema:
     - id: 24
       name: approver_notes
       label: Approver Notes
-      hint: null
+      hint: Use this space for the approver's final notes and follow-up.
       type: text
-      options: []
-      required: false
-    - id: 25
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
       options: []
       required: false

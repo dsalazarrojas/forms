@@ -1,33 +1,37 @@
-# navy_flexible_spending_account_fsa_enrollment - Help Guide
+# Navy Flexible Spending Account Enrollment - Help Guide
+
 ## Purpose
-This form is used to collect personal and employment information for enrollment in a Flexible Spending Account (FSA) program.
+
+This form enrolls Navy personnel in the Flexible Spending Account (FSA) program during open enrollment or a new-hire/qualifying-life-event window. Eligible employees use it to choose which pre-tax accounts they want — a Health Care FSA, a Limited-Purpose FSA (usable with an HSA), a Dependent Care FSA, or any combination — and to state how much to withhold for the year. It collects your identity and employment details, your account selections, one combined annual election amount, and the plan-year dates that apply.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review each field carefully and ensure you have the necessary information before proceeding.
-2. Enter your personal details in the Personal Info page.
-3. Enter your employee ID and name.
-4. Enter your email address and phone number.
-5. Select your department and job title.
-6. Choose your account type (e.g., Flexible, Health, Dependent Care, Medical, or Transit).
-7. Enter your start and end dates for the FSA enrollment.
-8. Review and submit your form.
+1. Enter your employee ID, full name, and work email so payroll can match this election to your record.
+2. Select your department; add your job title if it has changed recently.
+3. Choose every FSA account you want under "Accounts To Enroll In."
+4. Enter your total annual election as a whole-dollar amount for the year.
+5. Fill in coverage start/end dates only if you are not using the standard January 1–December 31 plan year.
+6. Submit and watch your email for confirmation from the benefits office.
 
 ## Field-by-Field Explanation
-* **Personal Info** (`personal_info`, text, required/optional): Enter your personal details, including any relevant information about yourself.
-* **Employee ID** (`employee_id`, number, required/optional): Enter your employee ID number to link your personal info to your employment records.
-* **Name** (`name`, text, required/optional): Enter your full name as it appears on your personnel records.
-* **Email** (`email`, email, required/optional): Enter your work email address to receive FSA-related updates and notifications.
-* **Phone** (`phone`, text, required/optional): Enter your work phone number for contact purposes.
-* **Department** (`department`, select_one, required/optional): Choose your department from the provided options.
-* **Job Title** (`job_title`, text, required/optional): Enter your job title as it appears in your personnel records.
-* **Account Type** (`account_type`, select_multiple, required/optional): Choose the type of FSA account you are interested in (e.g., Flexible, Health, Dependent Care, Medical, or Transit).
-* **Start Date** (`start_date`, date, required/optional): Enter the date you would like to start your FSA enrollment.
-* **End Date** (`end_date`, date, required/optional): Enter the date you would like to end your FSA enrollment.
-* **Department** (`department`, select_one, required/optional): Choose your department for FSA purposes.
 
-Tips:
+* **Home Mailing Address**: Where printed benefits materials go; leave blank to use the address already on file.
+* **Employee ID** (required): Links your election to personnel records.
+* **Full Name** (required): Must match your personnel record or payroll cannot apply the deduction.
+* **Work Email** (required): Confirmation and plan documents are delivered here.
+* **Phone Number**: Optional daytime contact for benefits questions.
+* **Department** (required): Used to route your form to the right coordinator.
+* **Job Title**: Optional; helps verify eligibility when titles changed mid-year.
+* **Accounts To Enroll In** (required): Multi-select of Health Care FSA, Limited-Purpose FSA, and Dependent Care FSA.
+* **Total Annual Election** (required): Whole dollars withheld across all selected accounts combined for the year.
+* **Coverage Start Date / Coverage End Date**: Only needed for non-standard plan years, such as mid-year new hires.
 
-* Please ensure all fields are accurate and complete before submitting your form.
-* If you have any questions or concerns, please reach out to your HR or payroll representative for assistance.
+## Tips
+
+* Elect conservatively: FSAs are subject to annual IRS contribution limits and unused amounts may be forfeited after the run-out period, so check the current plan documents before choosing an amount.
+* If you want your combined election split unevenly between accounts (for example $2,000 health / $400 dependent care), enter the total here and email the split to your benefits coordinator — payroll will confirm the breakdown in writing.
+* Qualifying life events (marriage, birth, loss of other coverage) are usually the only way to change an election outside open enrollment.
+
+## Before publishing
+
+Publish this form with the current open-enrollment deadline and the year's IRS contribution limits visible nearby, since both change annually and this template does not track them. State clearly that submitting the form is a request to enroll — deductions take effect only after payroll confirms them in writing — and that the plan follows Section 125 rules administered by the benefits office; do not present the form itself as tax advice or as proof of eligible expenses. Confirm with counsel or your benefits administrator whether the "Navy" branding matches the sponsoring organization's approved name before going live. Finally, because the form collects employee ID numbers and home addresses, restrict who can view submissions and say how long they are retained.

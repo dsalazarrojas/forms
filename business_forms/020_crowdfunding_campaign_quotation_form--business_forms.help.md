@@ -1,32 +1,29 @@
-The purpose of this form is to gather information for a crowdfunding campaign quotation, which is used to create a quote for a customer who wants to start a crowdfunding campaign. This form is used to collect the details of the campaign, such as its title, target amount, target end date, and other relevant information.
+# Crowdfunding Campaign Quotation Form - Help Guide
 
-To complete this form, follow these steps:
-
-1. Fill in the required fields with the necessary information.
-2. For each field, make sure to enter accurate and relevant details.
-3. Review and submit the form once you have completed all the fields.
-
-# crowdfund_crowdfunding_campaign_quotation_form - Help Guide
 ## Purpose
-The crowdfund_crowdfunding_campaign_quotation_form is used to create a quote for a customer who wants to start a crowdfunding campaign.
+This form lets creators request a price quotation for services to launch a crowdfunding campaign. It is completed by the campaign owner and used by the service provider to estimate scope, timeline, and cost. It collects contact details, campaign basics such as name, type, funding goal and start date, the services required, and a short description of the project.
 
 ## How To Complete This Form
-1. Fill in the required fields with the necessary information.
-2. Review and submit the form once you have completed all the fields.
+1. Enter your name, email, and the working title of your campaign.
+2. Select the campaign type and enter your funding goal in local currency.
+3. Choose an expected duration and a desired start date.
+4. Tick every service you would like quoted — strategy, copy, video, design, marketing, or fulfillment.
+5. Describe your project and audience in a few sentences, add any useful links or questions, and submit.
 
 ## Field-by-Field Explanation
-* **campaign_info** (`1`, `text`, required/optional: false): Enter a short description of the campaign.
-* **campaign_name** (`2`, `text`, required/optional: false): Enter the name of the campaign.
-* **target_amount** (`3`, `number`, required/optional: false): Enter the target amount for the campaign.
-* **end_date** (`4`, `date`, required/optional: false): Enter the end date of the campaign.
-* **start_date** (`5`, `date`, required/optional: false): Enter the start date of the campaign.
-* **description** (`6`, `text`, required/optional: false): Enter a detailed description of the campaign.
-* **goal_amount** (`7`, `number`, required/optional: false): Enter the goal amount for the campaign.
-* **campaign_type** (`8`, `select_one`, required/optional: false): Select the type of campaign (option 1, option 2, or option 3).
-* **backers** (`9`, `number`, required/optional: false): Enter the number of backers for the campaign.
-* **goal_frequency** (`10`, `select_one`, required/optional: false): Select the goal frequency (option 1, option 2, or option 3).
+* **Your Full Name** — Who should receive the quotation. Required.
+* **Email Address** — For the quote and clarifying questions. Required.
+* **Campaign Name** — Working or final campaign title. Required.
+* **Campaign Type** — Reward, donation, equity, or subscription/membership. Required.
+* **Funding Goal** — Target raise amount, numbers only. Required.
+* **Campaign Duration** — Expected run length.
+* **Desired Start Date** — Target launch date.
+* **Services Needed** — Select all services to be quoted.
+* **Campaign Description** — What the project is, who it is for, and use of funds. Required.
+* **Additional Notes** — Prior campaign links, samples, or questions.
 
-## Tips
-* Make sure to enter accurate and relevant information for each field.
-* Review the form carefully before submitting it to ensure that all fields are complete and correct.
-* If you are unsure about any field, please contact your customer support team for assistance.
+## Before publishing
+* This form requests a quotation — it does not book services, guarantee funding success, or imply platform approval. State your quoting turnaround, what the quoted fee includes and excludes, and how long the quote remains valid.
+* Crowdfunding involves platform, payment, and — for equity — securities rules; do not imply regulatory approval or assured outcomes. Direct clients to platform terms and, for equity raises, to qualified legal and financial advice.
+* Fees quoted are estimates based on the information provided; actual costs may change after a discovery call. Make payment terms, revision rounds, and refund or cancellation policy explicit on the page.
+* Handle project descriptions and financial targets as confidential business information per your privacy notice.

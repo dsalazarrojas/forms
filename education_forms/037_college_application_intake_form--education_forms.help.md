@@ -1,7 +1,14 @@
 # College Application Intake Form - Help Guide
 
 ## Purpose
-The "College Application Intake Form" is a required form for students who are applying to college. This form is designed to gather information about the applicant's background, preferences, and application status.
+Admissions offices use this form to collect a first-round profile from prospective undergraduate applicants before an official application is filed. Applicants complete it to report their contact details, high school record, test scores, intended major, and application plans so the admissions team can pre-review eligibility and route the right follow-up materials. The form captures personal, academic, financial-aid-intent, and military-service information that informs initial outreach but is not a substitute for the official application.
+
+## Before publishing
+- This is an intake and pre-screening tool, not the official application: make sure applicants still submit their full application through your admissions portal (for example, the Common Application or your own portal), and say so clearly if the form is placed on a public page.
+- Review the "Yes, I Certify" statement against your institution's actual application terms so the form does not imply a signed, binding application or financial commitment. A typed acknowledgement here is a pre-screen attestation, not a legal signature.
+- Confirm the SAT/ACT and test-optional options match your published admissions policy, and decide whether making the financial-aid fields (FAFSA and CSS Profile status) optional is appropriate before publishing.
+- Student data, including date of birth, GPA, test scores, and military-service status, is sensitive: restrict who can view submissions, apply your institution's data-retention policy, and confirm any parental-consent or FERPA considerations if the form may be filled out by students under 18.
+- If fee waivers are requested through this form, link to the waiver criteria or review process so applicants know the request is evaluated rather than automatically approved.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:

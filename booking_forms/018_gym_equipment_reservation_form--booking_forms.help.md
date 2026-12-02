@@ -1,31 +1,31 @@
-# gym_equipment_reservation_form - Help Guide
+# Gym Equipment Reservation Form
+
 ## Purpose
-The **gym_equipment_reservation_form** is used to reserve gym equipment for a specific date and time.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form reserves a time slot for specific gym equipment — what you need, when you need it, and how to confirm the booking with you. It is used by gym members to request access to machines or training areas and by staff to manage availability, avoid double bookings, and prepare the floor. Each submission represents one reservation request for one date and time.
 
-1. Enter the reservation date in the format **MM/DD/YY** (e.g., 02/16/22).
-2. Enter the equipment ID number of the machine you wish to reserve.
-3. Select the start and end times for your reservation.
-4. Enter the name of the equipment being reserved.
-5. Enter your user ID, which is likely your account number or ID.
-6. Choose the current reservation status of the equipment.
-7. Add any notes about your reservation.
-8. Enter your email address.
-9. Enter your phone number.
-10. Confirm your reservation by selecting "Confirm" and add a note if needed.
+## How to Complete This Form
 
-## Field-by-Field Explanation
-* **Reservation Date**: Enter the date you wish to reserve the equipment.
-* **Equipment ID**: Enter the ID number of the machine you wish to reserve.
-* **Start Time**: Select the start time of your reservation.
-* **End Time**: Select the end time of your reservation.
-* **Equipment Name**: Enter the name of the equipment being reserved.
-* **User ID**: Enter your account ID or number.
-* **Reservation Status**: Choose the status of your reservation. Options are **Reserved** or **Available**.
-* **Notes**: Add any additional comments or information about your reservation.
-* **Email**: Enter your email address.
-* **Phone**: Enter your phone number.
-* **Confirm Reservation**: Select **Confirm** to confirm your reservation. If you selected "Not Confirm", add a note explaining why the reservation should not be confirmed.
-* **Confirm Reservation Note**: Add any additional comments or reasons why your reservation should not be confirmed.
+1. Enter your name, email address, and phone number so staff can confirm the reservation.
+2. Select the reservation date, start time, and end time.
+3. Select the equipment type you would like to reserve and, if your facility has multiple locations or zones, enter the preferred branch or area.
+4. Add any notes or accessibility needs that will help staff prepare, then submit.
+
+## Field-by-Field Guide
+
+- **Your Name** — Full name as it appears on your membership. Required.
+- **Email Address** — For confirmation and updates. Required.
+- **Phone Number** — Best number to reach you about this reservation. Optional.
+- **Reservation Date** — Date you would like to reserve equipment. Required.
+- **Start Time** — Time the reservation should begin. Required.
+- **End Time** — Time the reservation should end. Required.
+- **Equipment Type** — For example, treadmill, elliptical, rowing machine, strength machine, or free weights area. Required.
+- **Preferred Location or Branch** — Branch or training area if your facility has more than one. Optional.
+- **Notes or Accessibility Needs** — Any details that will help staff prepare. Optional.
+
+## Before Publishing
+
+- **Confirm reservations and publish usage rules.** This form is a request until your team or system confirms the slot. Post session-length limits, advance-notice requirements, no-show and cancellation policies, and any cleaning or check-in expectations so members know when a request becomes a confirmed reservation.
+- **Match equipment options to what you actually have.** Replace the general equipment list with your real inventory and zones, and remove ID-number or status fields that were never meant for members. Equipment is reserved as a time window; avoid exposing internal IDs or status toggles to customers.
+- **Handle accessibility needs with a clear follow-up path.** If a member notes an accessibility requirement, have staff follow up directly to confirm accommodations rather than treating the form field as a guarantee.
+- **Keep member data minimal.** Collect only what is needed to confirm the booking and contact the member about that slot, and retain reservation records only as long as your facility's booking and billing policies require.

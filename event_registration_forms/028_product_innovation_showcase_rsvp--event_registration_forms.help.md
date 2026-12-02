@@ -1,29 +1,31 @@
-# product_innovation_showcase_rsvp - Help Guide
+# Product Innovation Showcase RSVP - Help Guide
+
 ## Purpose
-This form is designed to collect RSVPs from attendees to a product innovation showcase event, gathering information about event details, session interests, and other relevant information.
+This form collects RSVPs for the product innovation showcase, a half-day event with live demos, a hands-on prototype lab, and a founder panel. Attendees use it to reserve a spot, say which sessions they plan to catch, and flag accessibility or dietary needs; the events team uses the answers to size rooms, order catering, and send joining instructions. It takes about two minutes and covers in-person and livestream attendance.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the **Event Details** section, providing the necessary information about the event you are interested in attending.
-2. Select the sessions you are interested in by choosing multiple options from the **Session Interests** field.
-3. If you have any special requirements, such as accessibility needs or dietary restrictions, please provide them in the **Special Requirements** field.
-4. Enter your **Email** address so we can contact you with event updates and information.
-5. Provide your **Phone** number (optional) if you prefer to be contacted by phone.
-6. Select the date and time of the event you plan to attend from the **Session Date** and **Session Time** fields.
-7. Finally, choose your RSVP type from the options provided in the **RSVP Type** field.
+1. Enter your name and email so we can send your confirmation, venue map, and any schedule changes.
+2. Choose how you are attending: in person, via the online livestream, or let us know you can no longer make it.
+3. Select every session you plan to attend so we can allocate rooms and seating.
+4. Tell us if you are bringing guests - demo-lab seats are limited and guests need their own spots.
+5. Add any accessibility or dietary needs, then tell us (optionally) how you heard about the event and whether you would like product news.
 
 ## Field-by-Field Explanation
-* **Event Details (event_details)**: This field is for providing information about the event you are interested in attending.
-* **Name (name)**: This field is for your name.
-* **Session Interests (session_interest)**: This is a multiple-choice field where you can select the sessions you are interested in attending.
-* **Special Requirements (special_requirements)**: If you have any special requirements, such as accessibility needs or dietary restrictions, please provide them in this field.
-* **Email (email)**: Please enter your email address so we can contact you with event updates and information.
-* **Phone (phone)**: This field is optional, but if you prefer to be contacted by phone, please provide your phone number.
-* **Session Date (session_date)**: Select the date of the event you plan to attend.
-* **Session Time (session_time)**: Select the time of the event you plan to attend.
-* **RSVP Type (rsvp_type)**: Choose your RSVP type from the provided options.
+* **About This Event**: A short organizer note describing the showcase; nothing to fill in.
+* **Full Name**: As it should appear on your attendee badge.
+* **Email Address**: Where your confirmation, venue map, and schedule changes are sent.
+* **Phone Number**: Optional; only used on showcase day for short-notice changes.
+* **Company and Role**: Optional; shown at the networking hour so others know who they are meeting.
+* **Attendance Plan**: In person, online livestream, or a cancellation notice.
+* **Sessions You Plan to Attend**: Opening keynote, live product demos, hands-on prototype lab, founder panel and Q&A, networking hour - select all that interest you.
+* **Are You Bringing Guests?**: Just you, or up to two guests who each need a seat.
+* **Accessibility or Dietary Needs**: Step-free access, captions, allergies, or anything else we should arrange.
+* **How Did You Hear About the Showcase?**: Optional planning question - invitation, colleague, social media, or newsletter.
+* **Product Updates Opt-In**: Separate from your RSVP confirmation; blank or "no thanks" means no marketing emails.
 
-## Tips
-* Please make sure to fill in all required fields to ensure your RSVP is processed correctly.
-* If you have any issues or questions while filling out this form, please contact us at [support contact info].
+## Before Publishing
+- Replace the session names in the options list with your final agenda titles and confirm each one is actually running before launch; RSVP data drives room sizing, so stale sessions produce wrong headcounts.
+- Decide the livestream delivery path now - virtual attendees get their join link from the confirmation email this form triggers, so test that flow before opening registration.
+- If catering reflects the dietary-needs answers, set a cutoff date for changes and say so on the confirmation page.
+- Only enable the product-updates opt-in if you have a working unsubscribe path; keep it clearly separate from transactional event emails.
+- Check the stated guest limit against real venue capacity, and publish the venue's actual step-free route rather than promising access generically.

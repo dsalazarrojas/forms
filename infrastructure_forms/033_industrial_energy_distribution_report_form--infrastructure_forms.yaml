@@ -4,193 +4,131 @@ inputSchema:
     title: Industrial Energy Distribution Report Form
     pages:
     - id: 1
+      name: report_date
+      label: Reporting Date
+      hint: The date this report is submitted.
+      type: date
+      options: []
+      required: true
+    - id: 2
+      name: facility_name
+      label: Facility Name
+      hint: The plant or facility this report covers.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: reported_by
+      label: Reported By
+      hint: Name of the person completing the report.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: energy_sources
       label: Energy Sources
-      hint: null
+      hint: Select all sources that supplied energy to the facility during the period.
       type: select_multiple
       options:
       - Utility
       - Generator
+      - Solar
       - Other
-      required: false
-    - id: 2
-      name: total_energy_distributed
-      label: Total Energy Distributed
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: operational_issues
-      label: Operational Issues
-      hint: Describe any issues with operational equipment
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: total_energy_capacity
-      label: Total Energy Capacity
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: peak_demand
-      label: Peak Demand
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: average_demand
-      label: Average Demand
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: energy_distribution_channels
-      label: Energy Distribution Channels
-      hint: null
+      name: distribution_channels
+      label: Distribution Channels
+      hint: The main channel used to distribute energy within the facility.
       type: select_one
       options:
       - Pipe
       - Wire
       - Other
-      required: false
+      required: true
+    - id: 6
+      name: total_energy_distributed
+      label: Total Energy Distributed
+      hint: Total energy delivered during the period, in kWh.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: total_energy_used
+      label: Total Energy Used
+      hint: Total energy consumed by facility loads during the period, in kWh.
+      type: number
+      options: []
+      required: true
     - id: 8
-      name: energy_transmission_capacity
-      label: Energy Transmission Capacity
-      hint: null
+      name: peak_demand
+      label: Peak Demand
+      hint: Highest instantaneous demand recorded during the period, in kW.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: average_demand
+      label: Average Demand
+      hint: Average demand over the period, in kW.
       type: number
       options: []
       required: false
-    - id: 9
-      name: energy_consumption_factors
+    - id: 10
+      name: system_capacity
+      label: System Capacity
+      hint: Installed energy distribution capacity, in kWh.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: consumption_factors
       label: Energy Consumption Factors
-      hint: null
+      hint: Select any factors that noticeably influenced energy consumption this period.
       type: select_multiple
       options:
       - Temperature
       - Humidity
+      - Production Volume
       - Other
       required: false
-    - id: 10
+    - id: 12
       name: operational_status
       label: Operational Status
-      hint: null
+      hint: Overall operating status of the distribution system at reporting time.
       type: select_one
       options:
       - Active
-      - Inactive
+      - Reduced Operation
       - Offline
-      required: false
-    - id: 11
-      name: maintenance_schedules
-      label: Maintenance Schedules
-      hint: null
-      type: select_multiple
-      options:
-      - Planned
-      - Unscheduled
-      required: false
-    - id: 12
-      name: operational_capacity
-      label: Operational Capacity
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 13
-      name: total_energy_returned
-      label: Total Energy Returned
-      hint: null
-      type: number
+      name: operational_issues
+      label: Operational Issues
+      hint: Describe any equipment or process issues that affected distribution this period.
+      type: text
       options: []
       required: false
     - id: 14
-      name: energy_returned_rate
-      label: Energy Returned Rate
-      hint: null
-      type: number
-      options: []
+      name: maintenance_completed
+      label: Maintenance Completed
+      hint: Select the type of maintenance carried out during the period.
+      type: select_multiple
+      options:
+      - None
+      - Planned
+      - Unscheduled
       required: false
     - id: 15
-      name: energy_consumption_rate
-      label: Energy Consumption Rate
-      hint: null
+      name: maintenance_cost
+      label: Maintenance Cost
+      hint: Total maintenance cost incurred during the period, in your reporting currency.
       type: number
       options: []
       required: false
     - id: 16
-      name: operational_performance
-      label: Operational Performance
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: maintenance_cost
-      label: Maintenance Cost
-      hint: Describe any maintenance cost associated with operational equipment
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: maintenance_schedules
-      label: Maintenance Schedules
-      hint: null
-      type: select_multiple
-      options:
-      - Planned
-      - Unscheduled
-      required: false
-    - id: 19
-      name: operational_issues
-      label: Operational Issues
-      hint: Describe any operational issues with equipment or process
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: comments
       label: Comments
-      hint: null
+      hint: Any additional notes for the operations or facilities team.
       type: text
-      options: []
-      required: false
-    - id: 21
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: created_date
-      label: Created Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: updated_date
-      label: Updated Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: total_energy_used
-      label: Total Energy Used
-      hint: null
-      type: number
       options: []
       required: false

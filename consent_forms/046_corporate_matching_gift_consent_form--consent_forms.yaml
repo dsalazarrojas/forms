@@ -1,43 +1,43 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_matching_gift_consent_form
+    title: Corporate Matching Gift Consent Form
     pages:
     - id: 1
       name: employer_name
-      label: employer_name
-      hint: null
+      label: Employer Name
+      hint: The company whose matching gift program will review this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: company_address
-      label: company_address
-      hint: null
+      label: Company Address
+      hint: Mailing address for the matching gifts office, if different from headquarters.
       type: text
       options: []
       required: false
     - id: 3
       name: employee_donor
-      label: employee_donor
-      hint: null
+      label: Submitted By
+      hint: Indicate whether you are the donor or a representative filing on the donor's behalf.
       type: select_one
       options:
-      - Company Representative
       - Donor
+      - Company Representative
       - Other
       required: false
     - id: 4
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: Helps HR confirm you are a current employee eligible for the program.
       type: text
       options: []
       required: false
     - id: 5
       name: business_category
-      label: business_category
-      hint: null
+      label: Organization Type
+      hint: The structure of the matching employer, such as a corporation or foundation.
       type: select_one
       options:
       - Corporation
@@ -46,74 +46,75 @@ inputSchema:
       required: false
     - id: 6
       name: gift_match_type
-      label: gift_match_type
-      hint: null
+      label: Match Type
+      hint: Select every arrangement your employer's program applies to this donation.
       type: select_multiple
       options:
-      - Matching Gifts
-      - Non-Matching Gifts
+      - Dollar-for-dollar match
+      - Partial or percentage match
+      - Fixed amount per donation
       - Other
       required: false
     - id: 7
       name: gift_amount
-      label: gift_amount
-      hint: null
+      label: Donation Amount
+      hint: Dollar value of your original gift that you are requesting be matched.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: gift_fiscal_year
-      label: gift_fiscal_year
-      hint: null
+      label: Gift Fiscal Year
+      hint: Four-digit fiscal year of the donation, since many programs cap matches per year.
       type: number
       options: []
       required: false
     - id: 9
       name: email
-      label: email
-      hint: null
+      label: Work Email Address
+      hint: Where the match confirmation will be sent.
       type: email
       options: []
       required: false
     - id: 10
       name: phone
-      label: phone
-      hint: null
+      label: Work Phone Number
+      hint: Alternate contact channel for the team reviewing this request.
       type: text
       options: []
       required: false
     - id: 11
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Requested only because some employers require it for identity verification.
       type: date
       options: []
       required: false
     - id: 12
       name: date_of_gift
-      label: date_of_gift
-      hint: null
+      label: Date of Donation
+      hint: When you made the original gift being matched.
       type: date
       options: []
       required: false
     - id: 13
       name: signature
-      label: signature
-      hint: null
-      type: note
+      label: Signature (Type Your Full Name)
+      hint: Your typed name confirms the details above are accurate and authorizes verification with your employer.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: signature_date
-      label: signature_date
-      hint: null
-      type: time
+      label: Signature Date
+      hint: The date you completed this authorization.
+      type: date
       options: []
       required: false
     - id: 15
       name: employer_match_program
-      label: employer_match_program
-      hint: null
-      type: text
+      label: Employer Match Program Details
+      hint: Any program conditions worth noting, such as minimum gift sizes or excluded nonprofits.
+      type: note
       options: []
       required: false

@@ -1,205 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: coronavirus_business_reopening_survey
+    title: COVID-19 Business Reopening Readiness Survey
     pages:
     - id: 1
-      name: business_status
-      label: business_status
-      hint: null
+      name: business_name
+      label: Business Name
+      hint: Legal or trading name of the business.
       type: text
       options: []
       required: true
     - id: 2
-      name: can_reopen
-      label: can_reopen
-      hint: null
-      type: select_one
-      options:
-      - Reopen
-      - Not Reopen
-      - Unknown
+      name: business_address
+      label: Business Address
+      hint: Street address where the business operates.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: need_help
-      label: need_help
-      hint: null
-      type: select_multiple
-      options:
-      - Government Assistance
-      - Financial Help
-      - Other
-      - None
+      name: business_city
+      label: City
+      hint: City where the business is located.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: business_state
+      label: State or Province
+      hint: State, province, or region.
+      type: text
       options: []
       required: true
-    - id: 6
-      name: phone
-      label: phone
-      hint: null
+    - id: 5
+      name: business_zip
+      label: ZIP or Postal Code
+      hint: Postal code for the business location.
       type: text
       options: []
       required: false
+    - id: 6
+      name: business_status
+      label: Current Business Status
+      hint: How the business is currently operating.
+      type: select_one
+      options:
+      - Fully Open
+      - Partially Open
+      - Temporarily Closed
+      - Permanently Closed
+      required: true
     - id: 7
+      name: can_reopen
+      label: Able to Reopen Under Current Guidelines?
+      hint: Whether reopening is feasible with present restrictions.
+      type: select_one
+      options:
+      - Yes — Ready to Reopen
+      - Yes — With Modifications
+      - 'No'
+      - Unsure
+      required: true
+    - id: 8
+      name: reopening_status
+      label: Reopening Status Detail
+      hint: More specific status of the reopening plan.
+      type: select_one
+      options:
+      - Planning to Reopen
+      - Already Reopened
+      - Delayed
+      - Not Planning to Reopen
+      required: false
+    - id: 9
       name: reopen_date
-      label: reopen_date
-      hint: null
+      label: Target Reopening Date
+      hint: Planned or actual reopening date, if known.
       type: date
       options: []
       required: false
-    - id: 8
-      name: reopen_time
-      label: reopen_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: reopening_status
-      label: reopening_status
-      hint: null
-      type: select_one
-      options:
-      - Reopened
-      - Closed
-      required: true
     - id: 10
-      name: government_help_needed
-      label: government_help_needed
-      hint: null
-      type: select_one
+      name: need_help
+      label: Types of Support Needed
+      hint: Select all categories where assistance would help.
+      type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - Government Assistance
+      - Financial Support
+      - Staffing or Training
+      - Health and Safety Guidance
+      - None Needed
+      required: false
     - id: 11
-      name: financial_help_needed
-      label: financial_help_needed
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 12
-      name: other_help_needed
-      label: other_help_needed
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 13
       name: need_emergency_loan
-      label: need_emergency_loan
-      hint: null
+      label: Emergency Loan Assistance Needed?
+      hint: Whether a low-interest or emergency loan would help.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 12
+      name: need_emergency_grant
+      label: Emergency Grant Assistance Needed?
+      hint: Whether a grant or forgivable aid would help.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 13
+      name: comments_business
+      label: Additional Comments on Business Impact
+      hint: Describe how the pandemic has affected operations or reopening plans.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: need_emergency_grant
-      label: need_emergency_grant
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: email
+      label: Contact Email
+      hint: Email for follow-up about this survey.
+      type: email
+      options: []
+      required: true
     - id: 15
-      name: need_emergency_liquidity
-      label: need_emergency_liquidity
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: need_emergency_insurance
-      label: need_emergency_insurance
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: need_emergency_other
-      label: need_emergency_other
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: comments_business
-      label: comments_business
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: comments_government
-      label: comments_government
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: business_id
-      label: business_id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: business_name
-      label: business_name
-      hint: null
+      name: phone
+      label: Contact Phone
+      hint: Phone number for follow-up, if different from business line.
       type: text
       options: []
-      required: true
-    - id: 22
-      name: business_address
-      label: business_address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: business_city
-      label: business_city
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: business_state
-      label: business_state
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: business_zip
-      label: business_zip
-      hint: null
-      type: number
-      options: []
-      required: true
+      required: false

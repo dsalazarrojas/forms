@@ -1,101 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: what_if_scenario_analysis_form
+    title: What-If Scenario Analysis Form
     pages:
     - id: 1
-      name: planning_scenarios
-      label: Planning Scenarios
-      hint: null
+      name: analyst_name
+      label: Analyst Name
+      hint: Enter the name of the person completing this analysis.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: compare_impacts
-      label: Compare Impacts
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: risk_factors
-      label: Risk Factors
-      hint: List of risk factors for this scenario
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
       required: true
-    - id: 4
-      name: mitigation_steps
-      label: Mitigation Steps
-      hint: List of steps to mitigate the risk
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
+    - id: 2
       name: scenario_name
       label: Scenario Name
-      hint: null
+      hint: Give this scenario a short, descriptive name, for example Market Demand Drops 20 Percent.
       type: text
       options: []
       required: true
-    - id: 6
-      name: scenario_type
-      label: Scenario Type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      - Type 3
-      required: false
-    - id: 7
+    - id: 3
       name: scenario_description
       label: Scenario Description
-      hint: null
+      hint: Describe the hypothetical situation in two to three sentences.
       type: text
       options: []
       required: true
+    - id: 4
+      name: scenario_category
+      label: Scenario Category
+      hint: Choose the category that best fits this what-if situation.
+      type: select_one
+      options:
+      - Financial
+      - Operational
+      - Market or customer
+      - Regulatory or legal
+      - Technology or supply chain
+      - Other
+      required: true
+    - id: 5
+      name: likelihood
+      label: Estimated Likelihood
+      hint: How likely is this scenario in the planning horizon?
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      required: true
+    - id: 6
+      name: impact_level
+      label: Estimated Impact If It Occurs
+      hint: How significant would the impact be if this scenario actually happens?
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Very high
+      required: true
+    - id: 7
+      name: affected_areas
+      label: Areas Most Affected
+      hint: Select all parts of the organization or project that would be affected.
+      type: select_multiple
+      options:
+      - Revenue or costs
+      - Staffing or capacity
+      - Customer experience
+      - Compliance or legal exposure
+      - Timeline or delivery
+      - Reputation
+      required: false
     - id: 8
-      name: impact
-      label: Impact
-      hint: null
-      type: number
+      name: key_assumptions
+      label: Key Assumptions Behind This Scenario
+      hint: List the assumptions this scenario depends on, for example demand, pricing, or supplier availability.
+      type: text
       options: []
       required: false
     - id: 9
-      name: time_frame
-      label: Time Frame
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 10
-      name: date_time
-      label: Date Time
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: scenario_location
-      label: Scenario Location
-      hint: null
+      name: mitigation_steps
+      label: Mitigation or Response Steps
+      hint: Describe what could be done now or quickly to reduce the likelihood or impact.
       type: text
       options: []
       required: false
-    - id: 12
-      name: team_members
-      label: Team Members
-      hint: List of team members involved
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 10
+      name: owner_and_timeframe
+      label: Owner and Timeframe
+      hint: Enter who should track this scenario and by when the next review or action is needed.
+      type: text
+      options: []
       required: false

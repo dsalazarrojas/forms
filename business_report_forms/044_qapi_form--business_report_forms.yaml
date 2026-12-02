@@ -1,92 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: qapi_form
+    title: QAPI Patient Visit Documentation Form
     pages:
     - id: 1
       name: form_section
-      label: form_section
-      hint: null
+      label: QAPI Program Area
+      hint: Which part of your QAPI plan this visit record supports, e.g. patient experience rounds or staff feedback.
       type: text
       options: []
       required: false
     - id: 2
       name: date_of_visit
-      label: date_of_visit
-      hint: null
+      label: Date of Visit
+      hint: Calendar date on which the visit took place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: time_of_visit
-      label: time_of_visit
-      hint: null
+      label: Time of Visit
+      hint: Approximate start time of the visit.
       type: time
       options: []
       required: false
     - id: 4
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Patient Name
+      hint: Full name of the patient who was visited.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: patient_dob
-      label: patient_dob
-      hint: null
+      label: Patient Date of Birth
+      hint: Date of birth, used to confirm the correct patient record.
       type: date
       options: []
       required: false
     - id: 6
       name: staff_member_name
-      label: staff_member_name
-      hint: null
+      label: Staff Member Name
+      hint: Name of the staff member who conducted or accompanied the visit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: staff_member_role
-      label: staff_member_role
-      hint: null
+      label: Staff Member Role
+      hint: Job title or discipline, e.g. registered nurse, social worker, chaplain.
       type: text
       options: []
       required: false
     - id: 8
       name: patient_room
-      label: patient_room
-      hint: null
+      label: Patient Room or Location
+      hint: Room number or other visit location, e.g. Room 214 or family common area.
       type: text
       options: []
       required: false
     - id: 9
       name: visit_type
-      label: visit_type
-      hint: null
+      label: Visit Type
+      hint: Setting in which the visit occurred.
       type: select_one
       options:
       - Home visit
       - Outpatient visit
       - Inpatient visit
-      required: false
+      required: true
     - id: 10
       name: visit_duration
-      label: visit_duration
-      hint: null
+      label: Visit Duration (Minutes)
+      hint: Total length of the visit in whole minutes.
       type: number
       options: []
       required: false
     - id: 11
       name: reason_for_visit
-      label: reason_for_visit
-      hint: null
+      label: Reason for Visit
+      hint: Purpose of the visit, e.g. routine wellness check-in, care assessment, or family care conference.
       type: text
       options: []
       required: false
     - id: 12
       name: staff_signature
-      label: staff_signature
-      hint: null
+      label: Staff Signature
+      hint: Enter your name to sign off on this visit record.
       type: text
       options: []
       required: false

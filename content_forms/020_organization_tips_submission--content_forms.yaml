@@ -1,185 +1,122 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: organization_tips_submission
+    title: Workplace Organization Tips Submission
     pages:
     - id: 1
-      name: first_name
-      label: first name
-      hint: null
-      type: text
+      name: about_tips_program
+      label: How Tips Are Used
+      hint: Our workplace team reviews submissions monthly. The best tips are featured in the internal newsletter and added to the shared productivity playbook.
+      type: note
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: last name
-      hint: null
+      name: submitter_name
+      label: Your Name
+      hint: So we can follow up with questions or credit you, depending on your choice below.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: We notify you here if your tip is featured.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: organization_name
-      label: organization name
-      hint: null
+      name: department_team
+      label: Department Or Team
+      hint: Optional — helps us see which areas the best ideas come from.
       type: text
       options: []
       required: false
     - id: 5
-      name: tip
-      label: tip
-      hint: null
+      name: role_title
+      label: Your Role
+      hint: Optional — gives readers context for your tip.
       type: text
       options: []
       required: false
     - id: 6
-      name: upload_file
-      label: upload file
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: tip_category
+      label: Tip Category
+      hint: Pick the area your tip improves.
+      type: select_one
+      options:
+      - Desk and workspace setup
+      - Time management
+      - Digital tools and automation
+      - Meeting efficiency
+      - Team communication
+      - File and document organization
+      - Other
+      required: true
     - id: 7
-      name: supporting_file
-      label: supporting file
-      hint: null
+      name: tip_title
+      label: Tip In One Line
+      hint: A short headline for your tip, like "Template every recurring meeting agenda".
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: submit
-      label: submit
-      hint: null
+      name: tip_details
+      label: The Full Tip
+      hint: Explain what someone should do, step by step, and what it improves.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: organization_id
-      label: organization id
-      hint: null
-      type: number
-      options: []
+      name: impact_estimate
+      label: How Much Time Or Hassle Does It Save?
+      hint: A rough estimate is fine.
+      type: select_one
+      options:
+      - Small but meaningful quality-of-life boost
+      - Up to 15 minutes a day
+      - 15 to 60 minutes a day
+      - Several hours a week
+      - Hard to quantify
       required: false
     - id: 10
-      name: tip_type
-      label: tip type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: tools_involved
+      label: Tools Involved
+      hint: Any apps, templates, or equipment your tip relies on.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: tip_type_option_1
-      label: tip type option 1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: example_link
+      label: Link To An Example
+      hint: Optional — a shared template, screenshot folder, or before-and-after example. Do not link anything containing confidential data.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: tip_type_option_2
-      label: tip type option 2
-      hint: null
-      type: select_multiple
+      name: credit_preference
+      label: How Should We Credit You?
+      hint: Applies when your tip is featured in the newsletter or playbook.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Credit me by full name and team
+      - First name only
+      - Keep me anonymous
       required: false
     - id: 13
-      name: submitted
-      label: submitted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: submitted_option_1
-      label: submitted option 1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: submitted_option_2
-      label: submitted option 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: organization_tips_submission_id
-      label: organization tips submission id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: user_id
-      label: user id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: user_name
-      label: user name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: organization
-      label: organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: role
-      label: role
-      hint: null
+      name: additional_notes
+      label: Anything Else?
+      hint: Context, caveats, or variations you have tried.
       type: text
       options: []
       required: false

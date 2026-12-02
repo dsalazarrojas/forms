@@ -4,98 +4,73 @@ inputSchema:
     title: System Programmatic Access Issue Report Form
     pages:
     - id: 1
-      name: form_title
-      label: System Programmatic Access Issue Report Form
-      hint: null
+      name: issue_title
+      label: Issue Title
+      hint: A short, descriptive summary of the problem you encountered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
-      label: it_forms
-      hint: null
+      label: Issue Category
+      hint: The type of system you were trying to access when the issue occurred.
       type: select_one
       options:
-      - IT Forms
+      - API access
+      - Authentication
+      - Integration
+      - Data retrieval
       - Other
-      required: false
+      required: true
     - id: 3
       name: description
-      label: description
-      hint: null
+      label: Detailed Description
+      hint: Explain what happened, what you were trying to do, and the steps that led to the issue.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form_description
-      label: description
-      hint: null
+      name: system_endpoint
+      label: System or Endpoint
+      hint: The system, service, or endpoint you were accessing when the issue occurred.
       type: text
       options: []
       required: false
     - id: 5
+      name: error_message
+      label: Error Message or Code
+      hint: Optional - any error message, status code, or response you received.
+      type: text
+      options: []
+      required: false
+    - id: 6
       name: form_priority
-      label: priority
-      hint: null
+      label: Priority
+      hint: How urgent the issue is for your work.
       type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
-    - id: 6
+      required: true
+    - id: 7
       name: form_submitter
-      label: submitter
-      hint: null
+      label: Your Name
+      hint: Your name so the IT team can follow up with you.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 8
       name: form_submitter_email
-      label: email
-      hint: null
+      label: Your Email
+      hint: An email address where the IT team can reach you about this issue.
       type: email
       options: []
-      required: false
-    - id: 8
-      name: form_submitter_phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 9
       name: form_comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: form_attachment
-      label: attachment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: form_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_submitter
-      label: submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: form_resolution
-      label: resolution
-      hint: null
+      label: Additional Comments
+      hint: Optional - anything else that may help diagnose the issue.
       type: text
       options: []
       required: false

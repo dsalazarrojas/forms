@@ -1,45 +1,35 @@
-# Virtual Classroom Registration Form - Help Guide
+# Virtual Classroom Registration Form — Help Guide
+
 ## Purpose
-The Virtual Classroom Registration Form is designed to collect relevant information from users for Virtual Classroom management.
 
-## How To Complete This Form
-- Please fill in the form with the required and optional fields as instructed.
-- Ensure all fields are accurate and complete.
-- Review your input before submitting to avoid errors.
+Register learners for a virtual class and surface timezone, readiness, experience, and accessibility needs before the session. It is filled out by each person who plans to attend, and it collects the details organizers need to build a reliable roster, confirm times in the right timezone, and send joining instructions and reminders after registration.
 
-## Field-by-Field Explanation
-- **User Input** (text, optional): Enter any additional comments or information about the virtual classroom or event.
-- **Name** (text, required): Enter your name.
-- **Email** (email, optional): Enter your email address.
-- **Phone Number** (text, optional): Enter your phone number.
-- **Event Date** (date, optional): Enter the date of the virtual classroom event.
-- **Event Time** (time, optional): Enter the time of the virtual classroom event.
-- **Classroom ID** (text, optional): Enter the ID of the virtual classroom.
-- **Classroom Name** (text, optional): Enter the name of the virtual classroom.
-- **Classroom Type** (text, optional): Enter the type of the virtual classroom.
-- **Student ID** (text, optional): Enter your student ID.
-- **Student Number** (text, optional): Enter your student number.
-- **Instructor ID** (text, optional): Enter the ID of the instructor.
-- **Instructor Name** (text, optional): Enter the name of the instructor.
-- **Course ID** (text, optional): Enter the ID of the course.
-- **Course Name** (text, optional): Enter the name of the course.
-- **Course Duration** (text, optional): Enter the duration of the course.
-- **Course Description** (text, optional): Enter a description of the course.
-- **Classroom Size** (text, optional): Enter the size of the virtual classroom.
-- **Classroom Capacity** (text, optional): Enter the capacity of the virtual classroom.
-- **Classroom Equipment** (text, optional): Enter the equipment of the virtual classroom.
-- **Classroom Room Type** (text, optional): Enter the type of the virtual classroom room.
-- **Classroom Address** (text, optional): Enter the address of the virtual classroom.
-- **Classroom Postal Code** (text, optional): Enter the postal code of the virtual classroom.
-- **Classroom City** (text, optional): Enter the city of the virtual classroom.
-- **Classroom Country** (text, optional): Enter the country of the virtual classroom.
-- **Student Attendance** (text, optional): Enter your attendance status as a student.
-- **Student Status** (text, optional): Enter your status as a student.
-- **Student Notes** (text, optional): Enter any notes related to your student status.
-- **Student Signature** (text, optional): Enter your signature as a student.
-- **Instructor Attendance** (text, optional): Enter your attendance status as an instructor.
-- **Instructor Signature** (text, optional): Enter your signature as an instructor.
+## What it collects
 
-## Tips
-- Double-check your inputs for accuracy and completeness.
-- Ensure you're filling out relevant fields based on your specific needs.
+The template contains 11 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
+
+## When to use it
+
+Use for instructor-led online sessions where organizers need a reliable roster and can send joining instructions after registration.
+
+## Field guide
+
+- **Participant name** (`full_name`): Enter the name to display on the class roster. Type: `text`; required.
+- **Email address** (`email`): Joining instructions and reminders will be sent here. Type: `email`; required.
+- **Organization or school** (`organization`): Optional: enter your employer, school, or group. Type: `text`; optional.
+- **Class or session** (`session_name`): Enter the course title and date you want to attend. Type: `text`; required.
+- **Current experience level** (`experience_level`): Choose the level that best matches the class topic. Type: `select_one`; required. Choices: New to the topic, Some experience, Regular user, Advanced.
+- **Timezone** (`timezone`): Include your UTC offset or nearest city so times can be confirmed. Type: `text`; required.
+- **Device readiness** (`device_readiness`): Confirm access to a supported device and stable connection. Type: `select_one`; required. Choices: Ready, Need setup guidance, Not sure.
+- **Learning goals** (`learning_goals`): Describe what you want to be able to do after the session. Type: `text`; required.
+- **Accessibility or participation needs** (`accessibility_needs`): Request captions, interpretation, breaks, materials, or another accommodation. Type: `text`; optional.
+- **Class reminders** (`reminder_consent`): Choose whether to receive logistical reminders for this registration. Type: `select_one`; required. Choices: Yes, send reminders, No reminders.
+- **Attendance terms** (`attendance_terms`): Confirm that you reviewed the cancellation and participation terms. Type: `select_one`; required. Choices: I agree.
+
+## Before publishing
+
+- Replace the session prompt with fixed dates or course options when the schedule is final.
+- Add attendance, recording, cancellation, and privacy terms.
+- Never place permanent meeting credentials directly in public form copy.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

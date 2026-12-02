@@ -1,193 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: tax_reconciliation_disclosure_consent_form
+    title: Tax Reconciliation Disclosure Consent Form
     pages:
     - id: 1
-      name: tax_reconciliation_disclosure_consent_form_page
-      label: Tax Reconciliation Disclosure Consent Form
-      hint: null
+      name: consent_intro
+      label: About This Consent
+      hint: This form records your consent to disclose tax information for reconciliation only. It does not file or amend a return.
       type: note
       options: []
       required: false
     - id: 2
-      name: client_name
-      label: client_name
-      hint: null
+      name: client_full_name
+      label: Client Full Name
+      hint: Legal name as it appears on your tax records
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: client_phone
-      label: phone
-      hint: null
-      type: text
+      name: client_email
+      label: Email Address
+      hint: Where we will send the reconciliation summary if needed
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: client_reported_address
-      label: reported_address
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: Best number to reach you about this reconciliation
       type: text
       options: []
       required: false
     - id: 5
-      name: client_physically_resides
-      label: physically_resides
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: reported_address
+      label: Reported Address
+      hint: Address on file for the tax period being reconciled
+      type: text
+      options: []
       required: true
     - id: 6
-      name: client_consent
-      label: consent
-      hint: null
+      name: physically_resides
+      label: Do You Currently Physically Reside at the Reported Address
+      hint: Select the statement that is accurate today
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes — I reside there
+      - No — I have moved
+      - No — This is a mailing or business address only
       required: true
     - id: 7
-      name: client_reported_tax_reported_year
-      label: reported_year
-      hint: null
+      name: tax_year
+      label: Tax Year
+      hint: Four-digit year being reconciled, for example 2023
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: client_reported_tax_reported_period
-      label: reported_period
-      hint: null
-      type: select_multiple
+      name: tax_period
+      label: Tax Period
+      hint: Which period within the tax year this reconciliation covers
+      type: select_one
       options:
-      - Jan 01/2023 to Dec 31/2023
-      - Feb 01/2024 to Mar 31/2024
-      - Apr 01/2023 to Jun 30/2023
+      - Full Year (January to December)
+      - First Half (January to June)
+      - Second Half (July to December)
+      - First Quarter
+      - Second Quarter
+      - Third Quarter
+      - Fourth Quarter
       required: true
     - id: 9
-      name: client_reported_tax_tax_amount
-      label: tax_amount
-      hint: null
+      name: reported_tax_amount
+      label: Reported Tax Amount
+      hint: Amount shown on the original filing for this period
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: client_reported_tax_revised_amount
-      label: revised_amount
-      hint: null
+      name: revised_tax_amount
+      label: Revised Tax Amount (if any)
+      hint: Corrected amount if a revision is being requested — leave blank if no change
       type: number
       options: []
       required: false
     - id: 11
-      name: client_reported_tax_tax_deductions
-      label: tax_deductions
-      hint: null
-      type: select_multiple
+      name: deductions_claimed
+      label: Were Deductions Claimed in the Original Filing
+      hint: Whether the original return included deductions for this period
+      type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'Yes'
+      - 'No'
+      - Unsure
       required: true
     - id: 12
-      name: client_reported_tax_revised_deductions
-      label: revised_deductions
-      hint: null
+      name: revised_deductions
+      label: Revised Deductions Amount (if any)
+      hint: Corrected deductions total if applicable
       type: number
       options: []
       required: false
     - id: 13
-      name: client_reported_tax_revised_tax_deductions
-      label: revised_tax_deductions
-      hint: null
-      type: number
-      options: []
+      name: refund_expected
+      label: Refund or Amount Owed
+      hint: What the original filing showed for this period
+      type: select_one
+      options:
+      - Refund Due to Me
+      - Amount Owed by Me
+      - No Refund or Amount Owed
+      - Unsure
       required: false
     - id: 14
-      name: client_reported_tax_revised_tax_refund
-      label: revised_tax_refund
-      hint: null
-      type: number
+      name: reconciliation_notes
+      label: Reconciliation Notes
+      hint: Briefly explain why you are requesting this reconciliation
+      type: text
       options: []
       required: false
     - id: 15
-      name: client_reported_tax_revised_tax_reconciliation_refund
-      label: revised_tax_reconciliation_refund
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: client_reported_tax_revised_tax_reconciliation_fee
-      label: revised_tax_reconciliation_fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: client_reported_tax_tax_refund
-      label: tax_refund
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: client_reported_tax_reported_refund
-      label: reported_refund
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: client_reported_tax_reconciliation_refund
-      label: reconciliation_refund
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: client_reported_tax_reconciliation_fee
-      label: reconciliation_fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: client_reported_tax_reported_tax_deductions
-      label: reported_tax_deductions
-      hint: null
-      type: select_multiple
+      name: disclosure_consent
+      label: Disclosure Consent
+      hint: I authorize disclosure of the tax information in this form to the preparer or firm named on this site for the sole purpose of reconciling the period above. I understand I can withdraw consent in writing.
+      type: select_one
       options:
-      - 'False'
-      - 'True'
-      required: true
-    - id: 22
-      name: client_reported_tax_reported_tax_refund
-      label: reported_tax_refund
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: client_reported_tax_reported_amount
-      label: reported_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: client_reported_tax_reported_tax_fee
-      label: reported_tax_fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: client_reported_tax_reported_tax
-      label: reported_tax
-      hint: null
-      type: select_multiple
-      options:
-      - 'False'
-      - 'True'
+      - I consent to disclosure for reconciliation as described
+      - I do not consent — do not proceed
       required: true

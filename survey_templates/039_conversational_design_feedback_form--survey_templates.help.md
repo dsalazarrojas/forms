@@ -1,6 +1,6 @@
 # Conversational Design Feedback Form - Help Guide
 ## Purpose
-This form is designed to collect feedback from users who have interacted with our bot to help us improve its performance and user experience.
+This form gathers feedback from people who have used a conversational bot or virtual assistant, so the product team can measure usability, conversation quality, error handling, and overall satisfaction. Respondents rate their experience across structured sections and add open comments about what worked and what did not. The results are used to prioritize design and engineering improvements to the bot, not to evaluate individual respondents.
 
 ## How To Complete This Form
 To complete this form, simply follow these steps:
@@ -39,3 +39,10 @@ To complete this form, simply follow these steps:
 * **What needs improvement (`areas_for_improvement`, text, optional)**: What areas our bot needs improvement in.
 * **Features you wish it had (`feature_requests`, text, optional)**: What features you would like to see in our bot.
 * **Additional Comments (`additional_comments`, text, optional)**: Any additional feedback or comments you would like to share.
+
+## Before Publishing
+* **Anonymity**: Your Name and Email Address are optional, so respondents can give feedback anonymously. Decide in advance whether the team will actually follow up using these fields, and say so on the form so respondents know what to expect.
+* **Required vs. optional balance**: The structured rating questions are required, which keeps the data complete, while open-text fields and the follow-up contact fields are optional so they do not discourage completion. Do not make the free-text fields required unless you genuinely need a response from every submission.
+* **Section clarity**: The section labels on the form (Experience Information, Usability, Conversation Quality, and so on) should match how you talk about the product internally so survey results are easy to map to design decisions.
+* **Data use and retention**: Tell respondents how their feedback will be used and how long responses (including any identifying details) are kept. If ratings or quotes will be shared publicly, note that comments may be quoted.
+* **Bias note**: Responses reflect one person's experience with one interaction and may not represent the whole user base, so treat individual answers as qualitative input rather than as statistically valid results.

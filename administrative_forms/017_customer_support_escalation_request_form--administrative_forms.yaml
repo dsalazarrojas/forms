@@ -1,119 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: customer_support_escalation_request_form
+    title: Customer Support Escalation Request Form
     pages:
     - id: 1
-      name: form_1
-      label: customer_support_escalation_request_form
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: Person submitting this escalation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_2
-      label: escalation_description
-      hint: null
-      type: text
+      name: requester_email
+      label: Your Email Address
+      hint: We will send status updates here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form_3
-      label: customer
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Name of the customer affected by the issue.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form_4
-      label: issue_type
-      hint: null
-      type: select_one
-      options:
-      - urgent
-      - critical
-      - informational
+      name: customer_email
+      label: Customer Email
+      hint: Customer contact for follow-up, if authorized.
+      type: email
+      options: []
       required: false
     - id: 5
-      name: form_5
-      label: support_request
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: issue_type
+      label: Issue Type
+      hint: Choose the best match for the support issue.
+      type: select_one
+      options:
+      - Technical Issue
+      - Billing or Account Issue
+      - Service Delay
+      - Product Defect
+      - Other
+      required: true
     - id: 6
-      name: form_6
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: priority
+      label: Priority Level
+      hint: How urgently does this need senior attention?
+      type: select_one
+      options:
+      - Low — Standard follow-up
+      - Medium — Needs attention within one business day
+      - High — Immediate attention required
+      - Critical — Service-impacting or time-sensitive
+      required: true
     - id: 7
-      name: form_7
-      label: attachment
-      hint: null
-      type: text
+      name: issue_date
+      label: Date Issue First Reported
+      hint: When did the customer first report this?
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: form_8
-      label: customer_email
-      hint: null
-      type: email
+      name: ticket_reference
+      label: Original Ticket or Case Reference
+      hint: If there is an existing ticket number, enter it here.
+      type: text
       options: []
       required: false
     - id: 9
-      name: form_9
-      label: support_email
-      hint: null
-      type: email
+      name: escalation_reason
+      label: Reason for Escalation
+      hint: Why does this need escalation? For example, missed SLA or repeat contact.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: form_10
-      label: support_phone
-      hint: null
+      name: issue_description
+      label: Detailed Issue Description
+      hint: What happened, steps already taken, and what the customer is requesting?
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: previous_support_actions
+      label: Prior Support Actions
+      hint: What has been tried so far by the support team?
       type: text
       options: []
       required: false
-    - id: 11
-      name: form_11
-      label: issue_date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 12
-      name: form_12
-      label: issue_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: form_13
-      label: priority
-      hint: null
-      type: select_one
-      options:
-      - low
-      - medium
-      - high
-      required: false
-    - id: 14
-      name: form_14
-      label: category
-      hint: null
-      type: select_multiple
-      options:
-      - administrative
-      - technical
-      - customer support
-      required: false
-    - id: 15
-      name: form_15
-      label: comments
-      hint: null
+      name: desired_outcome
+      label: Desired Outcome
+      hint: What resolution are you requesting from the escalation team?
       type: text
       options: []
       required: false

@@ -1,41 +1,28 @@
-# real_estate_transaction_summary - Help Guide
+# Real Estate Transaction Summary Form - Help Guide
+
 ## Purpose
-The "real_estate_transaction_summary" form is designed to collect detailed information on real estate sales and purchases. It's used to track and document transactional data, ensuring accurate and efficient processing of real estate deals.
+This form lets brokers and agents create a concise summary of a single real estate transaction for internal tracking and handoff. It is used by the responsible agent or transaction coordinator to capture property, price, status, and contact details after a contract is signed or closed. The form collects the facts needed to file, report, and reconcile the deal without retyping the full purchase agreement.
 
 ## How To Complete This Form
-1. Select the **Transaction Details** page.
-2. Fill in **transaction_details**, providing a brief description of the sale or purchase.
-3. Move on to **buyer_info**, entering the buyer's details, including their name, contact, and address.
-4. Enter the **property_details**, providing a description of the property, including its type and address.
-5. In **sale_info**, enter the sale's details, such as sale date and price.
-6. Select the sale type from **sale_type** and choose the type of property from **property_type**.
-7. Add any additional sale terms in **sale_terms**.
-8. Enter the buyer's name in **buyer_name** and the sale status in **sale_status**.
-9. Provide the property address in **property_address** and the agent's details in **agent_info**, including their name, email, and phone number.
-10. Enter the agency's details, such as their email and name.
-11. Complete the transaction date in **transaction_date**, the purchase price and sale price currencies in **purchase_price_currency** and **sale_price_currency**, respectively.
-12. Enter the total value of the transaction in **total_value**.
-13. Finally, enter the buyer's address in **buyer_address** and the transaction number in **transaction_number**.
+1. Enter the transaction number and the full property address, then select the property type and transaction type.
+2. Record the current deal status, contract price and currency, and the closing or expected closing date.
+3. Add buyer or tenant contact details if authorized, then enter the responsible agent, agent email, and brokerage, and note key terms in the summary.
 
 ## Field-by-Field Explanation
-* **Transaction Details (transaction_details)**: A brief description of the transaction.
-* **Buyer Info (buyer_info)**: The buyer's name, contact, and address.
-* **Property Details (property_details)**: A description of the property, including its type and address.
-* **Sale Info (sale_info)**: Sale date, price, and other sale details.
-* **Sale Type (sale_type)**: Choose the type of sale (Sale or Lease).
-* **Property Type (property_type)**: Choose the type of property (Residential, Commercial, or Industrial).
-* **Sale Terms (sale_terms)**: Any additional terms of the sale.
-* **Buyer Name (buyer_name)**: The buyer's name.
-* **Sale Status (sale_status)**: The status of the sale (Sold, Pending, or Expired).
-* **Property Address (property_address)**: The address of the property.
-* **Agent Info (agent_info)**: The agent's name, email, and phone number.
-* **Agent Email (agent_email)**: The agent's email address.
-* **Agency Info (agency_info)**: The agency's email address.
-* **Phone Number (phone_number)**: The buyer or agent's phone number.
-* **Transaction Number (transaction_number)**: The unique number assigned to the transaction.
-* **Sale Date (sale_date)**: The date of the sale.
-* **Purchase Price Currency (purchase_price_currency)**: The currency of the purchase price.
-* **Sale Price Currency (sale_price_currency)**: The currency of the sale price.
-* **Total Value (total_value)**: The total value of the transaction.
-* **Buyer Address (buyer_address)**: The buyer's address.
-* **Transaction Date (transaction_date)**: The date of the transaction.
+* **Transaction Number** (`transaction_number`, text, required): Your internal file or MLS identifier for this deal.
+* **Property Address** (`property_address`, text, required): Complete address of the subject property.
+* **Property Type** (`property_type`, select_one, required): Category that best matches the property being transacted.
+* **Transaction Type** (`sale_type`, select_one, required): Side and nature of the deal (buyer, seller, tenant, landlord).
+* **Transaction Status** (`sale_status`, select_one, required): Where the deal stands today. Update this as the deal progresses.
+* **Sale or Lease Price** (`sale_price`, number, required): Numeric contract price. Verify against the signed agreement before submitting.
+* **Currency** (`sale_price_currency`, select_one, required): Currency denomination for the price.
+* **Transaction Date** (`transaction_date`, date, required): Closing date for completed deals, expected closing date for pending deals.
+* **Buyer or Tenant Name** (`buyer_name`, text, optional): Legal name of the counterparty. Use N/A for a listing-side-only record.
+* **Buyer or Tenant Contact** (`buyer_contact`, text, optional): Phone or email. Only include contact you are authorized to share internally.
+* **Agent Name** (`agent_name`, text, required): Agent of record for this side.
+* **Agent Email** (`agent_email`, email, required): Business email for follow-up and commission processing.
+* **Brokerage or Agency Name** (`agency_name`, text, required): Brokerage holding the transaction file.
+* **Summary Notes** (`summary_notes`, text, optional): Brief factual notes on contingencies, concessions, or financing. Do not paste the full contract language.
+
+## Before Publishing
+This summary is an internal tracking worksheet, not a binding contract, disclosure, or settlement statement — require staff to verify every figure against the fully executed purchase agreement and closing disclosure before relying on it. Do not present this form as creating legal sufficiency or regulatory compliance; pair it with your brokerage's actual review and compliance checklist. Limit access to buyer contact and financial details to staff with a business need, retain completed summaries according to your brokerage's record-retention policy and state law, and avoid collecting more personal data than needed (do not ask for Social Security numbers, full bank details, or unrelated personal identifiers). If you add commission or escrow fields in the future, keep that data restricted and handle earnest-money information through your escrow process, not as free-text in this form.

@@ -14,42 +14,42 @@ inputSchema:
     - id: 2
       name: study_title
       label: Study Title
-      hint: null
+      hint: "Enter the official title of the research study."
       type: text
       options: []
       required: true
     - id: 3
       name: study_id
       label: Study ID
-      hint: null
+      hint: "Enter the study's official protocol or registration number."
       type: text
       options: []
       required: true
     - id: 4
       name: principal_investigator
       label: Principal Investigator
-      hint: null
+      hint: "Enter the name of the principal investigator responsible for the study."
       type: text
       options: []
       required: true
     - id: 5
       name: institution
       label: Institution or Facility
-      hint: null
+      hint: "Enter the hospital, university, or facility where the study is conducted."
       type: text
       options: []
       required: true
     - id: 6
       name: participant_name
       label: Participant Full Name
-      hint: null
+      hint: "Enter your full legal name."
       type: text
       options: []
       required: true
     - id: 7
       name: participant_role
       label: Your Role
-      hint: null
+      hint: "Select the role you hold in the clinical setting."
       type: select_one
       options:
       - Physician
@@ -66,7 +66,7 @@ inputSchema:
     - id: 8
       name: department
       label: Department or Unit
-      hint: null
+      hint: "Enter the department or unit where recordings will take place."
       type: text
       options: []
       required: true
@@ -94,7 +94,7 @@ inputSchema:
     - id: 11
       name: recording_locations
       label: Recording Locations
-      hint: null
+      hint: "List the specific locations where recording will take place."
       type: text
       options: []
       required: true
@@ -153,7 +153,7 @@ inputSchema:
     - id: 18
       name: data_access
       label: I Understand Who Will Have Access to Recordings
-      hint: null
+      hint: "Select Yes to confirm you know which team members can view the recordings."
       type: select_one
       options:
       - Yes I Understand
@@ -207,7 +207,7 @@ inputSchema:
     - id: 24
       name: voluntary_participation
       label: I Understand Participation Is Voluntary
-      hint: null
+      hint: "Select Yes to confirm you know participation is voluntary."
       type: select_one
       options:
       - Yes I Understand
@@ -225,7 +225,7 @@ inputSchema:
     - id: 26
       name: right_to_withdraw
       label: I Understand I Can Withdraw at Any Time
-      hint: null
+      hint: "Select Yes to confirm you know you can withdraw at any time."
       type: select_one
       options:
       - Yes I Understand
@@ -243,7 +243,7 @@ inputSchema:
     - id: 28
       name: contact_information
       label: I Have Contact Information for Questions
-      hint: null
+      hint: "Select Yes if you have the contact details for the research team."
       type: select_one
       options:
       - Yes I Have It
@@ -252,7 +252,7 @@ inputSchema:
     - id: 29
       name: questions_answered
       label: Have All Your Questions Been Answered
-      hint: null
+      hint: "Select the option that reflects whether all your questions were answered."
       type: select_one
       options:
       - Yes All Questions Answered
@@ -269,17 +269,17 @@ inputSchema:
     - id: 31
       name: copy_of_form
       label: Have You Received a Copy of This Form
-      hint: null
+      hint: "Select Yes if you received a copy of this consent form."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Will Receive Later
       required: true
     - id: 32
       name: participant_decision
       label: Your Decision
-      hint: null
+      hint: "Select your decision about participating in the study."
       type: select_one
       options:
       - I Agree to Participate
@@ -296,7 +296,7 @@ inputSchema:
     - id: 34
       name: signature_date
       label: Date of Signature
-      hint: null
+      hint: "Enter today's date, the date you are signing."
       type: date
       options: []
       required: true
@@ -317,7 +317,7 @@ inputSchema:
     - id: 37
       name: investigator_name
       label: Investigator Name
-      hint: null
+      hint: "Enter the full name of the investigator obtaining consent."
       type: text
       options: []
       required: true
@@ -331,7 +331,7 @@ inputSchema:
     - id: 39
       name: investigator_signature_date
       label: Date
-      hint: null
+      hint: "Enter the date the investigator signs the form."
       type: date
       options: []
       required: true

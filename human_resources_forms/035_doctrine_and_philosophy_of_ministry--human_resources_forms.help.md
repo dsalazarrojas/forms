@@ -1,47 +1,36 @@
 # Doctrine And Philosophy Of Ministry - Help Guide
+
 ## Purpose
-This form is used to collect information about the doctrine and philosophy of a ministry. It will help staff members provide input on the ministry's direction and focus.
+This form collects a staff member's or candidate's statement of doctrine and philosophy of ministry so the church's leadership can understand how they approach faith, teaching, and service. It is filled out by anyone joining or serving within the ministry, including paid staff, support staff, and volunteers. It gathers doctrinal convictions, ministry approach, focus areas, and relevant experience.
 
 ## How To Complete This Form
 To complete this form, follow the steps below:
 
-1. Enter the title of the doctrine and philosophy of the ministry in the "Form Title" field.
-2. Select the category of the doctrine and philosophy from the options provided in the "Form Category" field.
-3. Enter a brief description of the doctrine and philosophy in the "Form Description" field.
-4. Enter the email address of the person responsible for the doctrine and philosophy in the "Form Email" field.
-5. Enter the phone number of the person responsible for the doctrine and philosophy in the "Form Phone" field.
-6. Select a date for the doctrine and philosophy in the "Form Date" field.
-7. Select a time for the doctrine and philosophy in the "Form Time" field.
-8. Enter any additional notes in the "Form Note" field.
-9. Select the submit and cancel buttons to complete or cancel the form.
+1. Enter your full name and email address in the first two fields. These are required so leadership can follow up with you.
+2. Select your ministry role from the list provided.
+3. Write a brief statement of doctrine covering your core theological beliefs.
+4. Describe your philosophy of ministry and how you approach leading, discipling, and serving others.
+5. Select the focus areas where you feel most called to serve.
+6. Summarize any relevant experience or credentials.
+7. Select today's date as the submission date and add any final comments before submitting.
 
 ## Field-by-Field Explanation
 
-* **Form Title** (`form_title`, `text`, required: false): Enter a brief title of the doctrine and philosophy of the ministry.
-* **Form Category** (`form_category`, `select_one`, required: false): Select the category of the doctrine and philosophy from the options provided.
-	+ Options: HR, Finance, Other
-* **Form Description** (`form_description`, `text`, required: false): Enter a brief description of the doctrine and philosophy of the ministry.
-* **Form Email** (`form_email`, `email`, required: false): Enter the email address of the person responsible for the doctrine and philosophy.
-* **Form Phone** (`form_phone`, `text`, required: false): Enter the phone number of the person responsible for the doctrine and philosophy.
-* **Form Date** (`form_date`, `date`, required: false): Select a date for the doctrine and philosophy.
-* **Form Time** (`form_time`, `time`, required: false): Select a time for the doctrine and philosophy.
-* **Form Note** (`form_note`, `note`, required: false): Enter any additional notes about the doctrine and philosophy.
-* **Form Submit Button** (`form_submit_button`, `text`, required: false): Select this button to complete the form.
-* **Form Cancel Button** (`form_cancel_button`, `text`, required: false): Select this button to cancel the form.
-* **Form Required Note** (`form_required_note`, `note`, required: false): Enter any additional notes required for the doctrine and philosophy.
-* **Form Required Label** (`form_required_label`, `text`, required: false): Enter a label for the required notes.
-* **Form Required Hint** (`form_required_hint`, `text`, required: false): Enter a hint for the required notes.
-* **Form Required Type** (`form_required_type`, `select_one`, required: false): Select the type of the required notes from the options provided.
-* **Form Required Option** (`form_required_option`, `select_multiple`, required: false): Select multiple options for the required notes.
-* **Form Required Text** (`form_required_text`, `text`, required: false): Enter text for the required notes.
-* **Form Required Hint** (`form_required_hint`, `text`, required: false): Enter a hint for the required text.
-* **Form Required Note** (`form_required_note`, `note`, required: false): Enter any additional required notes.
-* **Form Required Email** (`form_required_email`, `email`, required: false): Enter the email address of the person responsible for the required notes.
-* **Form Required Phone** (`form_required_phone`, `text`, required: false): Enter the phone number of the person responsible for the required notes.
-* **Form Required Date** (`form_required_date`, `date`, required: false): Select a date for the required notes.
-* **Form Required Time** (`form_required_time`, `time`, required: false): Select a time for the required notes.
-* **Form Required Submit Button** (`form_required_submit_button`, `text`, required: false): Select this button to complete the required notes.
-* **Form Required Cancel Button** (`form_required_cancel_button`, `text`, required: false): Select this button to cancel the required notes.
+* **Full Name** (`full_name`, `text`, required: true): Enter your full legal name as it appears on your records.
+* **Email Address** (`email_address`, `email`, required: true): Enter the email address where we can reach you about this submission.
+* **Phone Number** (`phone_number`, `text`, required: false): Enter a phone number only if you prefer to be contacted by phone.
+* **Ministry Role** (`ministry_role`, `select_one`, required: true): Select the role that best describes your position within the ministry.
+	+ Options: Lead Pastor, Associate Pastor, Youth Ministry Leader, Worship Leader, Missions Coordinator, Outreach Coordinator, Support Staff, Volunteer
+* **Statement of Doctrine** (`statement_of_doctrine`, `text`, required: true): Briefly summarize your core doctrinal beliefs and theological convictions.
+* **Philosophy of Ministry** (`philosophy_of_ministry`, `text`, required: true): Describe your approach to ministry, including how you lead, disciple, and serve others.
+* **Ministry Focus Areas** (`ministry_focus_areas`, `select_multiple`, required: false): Select the areas where you feel most called to serve or focus.
+	+ Options: Evangelism, Discipleship, Worship, Teaching and Preaching, Pastoral Care, Community Outreach, Missions, Youth and Children
+* **Ministry Experience** (`ministry_experience`, `text`, required: false): Summarize relevant experience, training, or credentials, such as years in ministry, ordination, or degrees.
+* **Submission Date** (`submission_date`, `date`, required: true): Select the date you are submitting this form.
+* **Additional Comments** (`additional_comments`, `text`, required: false): Add anything else you would like the leadership to consider.
+
+## Before Publishing
+Before publishing this form, decide who will review the statements and how they will be stored. Doctrinal and philosophy statements contain personal beliefs, so store submissions in a private location and limit access to the reviewers who need them. If this form will be used as part of hiring decisions, have legal counsel review it first, because employment and religious-hiring laws vary by jurisdiction and not every role or situation allows doctrinal alignment to be used as a selection criterion. Do not publish or share a respondent's personal beliefs without their permission. Confirm the ministry role list matches your current positions, and remove any role that does not apply to your organization.
 
 ## Tips
-Please ensure that you have the necessary permissions to access and edit the doctrine and philosophy of the ministry before completing this form. If you are unsure, please check with your supervisor or the ministry's leadership.
+Answer the statement of doctrine and philosophy of ministry honestly and in your own words; there are no right answers beyond a genuine expression of your convictions. If you are unsure what is expected in a field, check with the leadership or HR contact before submitting.

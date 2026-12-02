@@ -5,217 +5,226 @@ inputSchema:
     pages:
     - id: 1
       name: quiz_start
-      label: quiz_start
-      hint: null
+      label: Symmetry Concepts Quiz
+      hint: This quiz checks your understanding of line symmetry and rotational symmetry. Answer each question and submit to see your result.
       type: note
       options: []
       required: false
     - id: 2
       name: question1_line_symmetry
-      label: Question 1 Line Symmetry
-      hint: null
+      label: A shape has line symmetry if it can be folded along a line so both halves match exactly.
+      hint: Think about folding a shape so the two sides line up perfectly.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 3
       name: question2_rotational_symmetry
-      label: Question 2 Rotational Symmetry
-      hint: null
-      type: select_multiple
+      label: A square has four lines of symmetry.
+      hint: Count how many fold lines leave both halves matching.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 4
       name: question3_line_symmetry
-      label: Question 3 Line Symmetry
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: A rectangle that is not a square has four lines of symmetry.
+      hint: Compare the rectangle with a square and count the fold lines.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 5
       name: question4_rotational_symmetry
-      label: Question 4 Rotational Symmetry
-      hint: null
-      type: number
-      options: []
-      required: false
+      label: The uppercase letter A has a vertical line of symmetry.
+      hint: Picture drawing a line down the middle of the letter A.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 6
       name: question5_symmetry_concept
-      label: Question 5 Symmetry Concept
-      hint: null
-      type: select_one
-      options:
-      - line
-      - rotational
-      required: false
+      label: Describe what it means for a shape to have rotational symmetry.
+      hint: Mention turning the shape about a central point by a fraction of a full turn.
+      type: text
+      options: []
+      required: true
     - id: 7
       name: question6_symmetry_type
-      label: Question 6 Symmetry Type
-      hint: null
-      type: select_multiple
-      options:
-      - line
-      - rotational
-      required: false
+      label: How many lines of symmetry does a regular hexagon have?
+      hint: A regular polygon has as many lines of symmetry as it has sides.
+      type: number
+      options: []
+      required: true
     - id: 8
       name: question7_answer_type
-      label: Question 7 Answer Type
-      hint: null
-      type: select_multiple
+      label: Which type of symmetry does a shape have if a half-turn of 180 degrees leaves it looking the same?
+      hint: A half-turn is one form of rotating a shape about its center.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Line symmetry
+      - Rotational symmetry
+      - No symmetry
+      required: true
     - id: 9
       name: question8_answer_type
-      label: Question 8 Answer Type
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Select all of the following shapes that have line symmetry.
+      hint: Choose every shape that can be folded along a line so both halves match.
+      type: select_multiple
+      options:
+      - Square
+      - Circle
+      - Isosceles triangle
+      - Scalene triangle
+      required: true
     - id: 10
       name: question9_line_symmetry_type
-      label: Question 9 Line Symmetry Type
-      hint: null
+      label: Select all shapes that have rotational symmetry of order greater than 1.
+      hint: A shape has rotational symmetry of order n if it maps onto itself n times during a full turn.
       type: select_multiple
       options:
-      - line type 1
-      - line type 2
-      - line type 3
-      required: false
+      - Circle
+      - Square
+      - Equilateral triangle
+      - Scalene triangle
+      required: true
     - id: 11
       name: question10_rotational_symmetry_type
-      label: Question 10 Rotational Symmetry Type
-      hint: null
-      type: select_multiple
-      options:
-      - rotational type 1
-      - rotational type 2
-      - rotational type 3
-      required: false
+      label: How many lines of symmetry does an isosceles triangle have?
+      hint: Count the fold lines that leave the two equal sides matching.
+      type: number
+      options: []
+      required: true
     - id: 12
       name: question11_line_symmetry_answer_type
-      label: Question 11 Line Symmetry Answer Type
-      hint: null
-      type: select_multiple
-      options:
-      - answer type 1
-      - answer type 2
-      - answer type 3
-      required: false
+      label: What is the order of rotational symmetry of a regular pentagon?
+      hint: The order equals the number of sides for a regular polygon.
+      type: number
+      options: []
+      required: true
     - id: 13
       name: question12_rotational_symmetry_answer_type
-      label: Question 12 Rotational Symmetry Answer Type
-      hint: null
-      type: select_multiple
+      label: A shape that looks identical after any amount of rotation has which property?
+      hint: Consider a shape that stays the same no matter how much you spin it.
+      type: select_one
       options:
-      - answer type 1
-      - answer type 2
-      required: false
+      - Infinite rotational symmetry
+      - Line symmetry only
+      - No symmetry
+      required: true
     - id: 14
       name: question13_line_symmetry_answer_type
-      label: Question 13 Line Symmetry Answer Type
-      hint: null
-      type: select_multiple
+      label: Every shape that has line symmetry also has rotational symmetry.
+      hint: Compare standalone line-symmetric shapes with those that also rotate onto themselves.
+      type: select_one
       options:
-      - answer type 1
-      - answer type 2
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 15
       name: question14_rotational_symmetry_answer_type
-      label: Question 14 Rotational Symmetry Answer Type
-      hint: null
-      type: select_multiple
+      label: A circle has infinitely many lines of symmetry.
+      hint: Think about how many diameters you can draw through a circle.
+      type: select_one
       options:
-      - answer type 1
-      - answer type 2
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 16
       name: question15_line_symmetry_answer_type
-      label: Question 15 Line Symmetry Answer Type
-      hint: null
-      type: select_multiple
-      options:
-      - answer type 1
-      - answer type 2
-      required: false
+      label: Name the term for a line that divides a shape into two mirror-image halves.
+      hint: This line is also called a fold or reflection line.
+      type: text
+      options: []
+      required: true
     - id: 17
       name: question17_line_answer_type
-      label: Question 17 Line Symmetry Answer Type
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Select all figures that have at least one line of symmetry.
+      hint: Choose every figure that can be divided into matching halves by a straight line.
+      type: select_multiple
+      options:
+      - Rhombus
+      - Circle
+      - Parallelogram
+      - Letter Z
+      required: true
     - id: 18
       name: question18_rotational_answer_type
-      label: Question 18 Rotational Symmetry Answer Type
-      hint: null
-      type: text
+      label: How many lines of symmetry does a regular octagon have?
+      hint: A regular octagon has eight equal sides and eight equal angles.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 19
       name: question19_line_answer_type
-      label: Question 19 Line Symmetry Answer Type
-      hint: null
+      label: Which letter has a vertical line of symmetry?
+      hint: Picture the letter split down the middle into two matching halves.
       type: select_one
       options:
-      - answer type 1
-      - answer type 2
-      required: false
+      - A
+      - B
+      - E
+      - G
+      required: true
     - id: 20
       name: question20_line_answer_type
-      label: Question 20 Line Symmetry Answer Type
-      hint: null
+      label: Select all letters that have a horizontal line of symmetry.
+      hint: Picture the letter split across a horizontal line into matching top and bottom halves.
       type: select_multiple
       options:
-      - answer type 1
-      - answer type 2
-      required: false
+      - B
+      - C
+      - E
+      - K
+      required: true
     - id: 21
       name: question21_line_answer_type
-      label: Question 21 Line Symmetry Answer Type
-      hint: null
-      type: select_multiple
-      options:
-      - answer type 1
-      - answer type 2
-      required: false
-    - id: 22
-      name: question22_rotational_answer_type
-      label: Question 22 Rotational Symmetry Answer Type
-      hint: null
-      type: select_multiple
-      options:
-      - answer type 1
-      - answer type 2
-      required: false
-    - id: 23
-      name: question23_line_answer_type
-      label: Question 23 Line Symmetry Answer Type
-      hint: null
+      label: Rotational symmetry of order 2 means a shape looks the same after half a turn.
+      hint: A half-turn is a rotation of 180 degrees.
       type: select_one
       options:
-      - answer type 1
-      - answer type 2
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 22
+      name: question22_rotational_answer_type
+      label: What is the smallest angle of rotational symmetry for a regular hexagon, in degrees?
+      hint: Divide a full turn by the number of sides of the regular hexagon.
+      type: number
+      options: []
+      required: true
+    - id: 23
+      name: question23_line_answer_type
+      label: A shape with rotational symmetry of order 4 looks identical after which rotation?
+      hint: Divide a full 360-degree turn into four equal parts.
+      type: select_one
+      options:
+      - 45 degrees
+      - 60 degrees
+      - 90 degrees
+      - 120 degrees
+      required: true
     - id: 24
       name: question24_rotational_answer_type
-      label: Question 24 Rotational Symmetry Answer Type
-      hint: null
+      label: Select all figures that have both line symmetry and rotational symmetry.
+      hint: Choose only figures that fold onto themselves and also rotate onto themselves.
       type: select_multiple
       options:
-      - answer type 1
-      - answer type 2
-      required: false
+      - Square
+      - Equilateral triangle
+      - Rectangle
+      - Circle
+      required: true
     - id: 25
       name: question25_line_answer_type
-      label: Question 25 Line Symmetry Answer Type
-      hint: null
-      type: select_multiple
+      label: An equilateral triangle has three lines of symmetry.
+      hint: Count the fold lines from each vertex to the midpoint of the opposite side.
+      type: select_one
       options:
-      - answer type 1
-      - answer type 2
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

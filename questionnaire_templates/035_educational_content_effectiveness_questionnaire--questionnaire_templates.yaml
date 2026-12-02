@@ -1,252 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: educational_content_effectiveness_questionnaire
+    title: Educational Content Effectiveness Questionnaire
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: About This Questionnaire
+      hint: This questionnaire helps our learning team understand how well the educational content meets learners' needs. It takes about 5 minutes to complete. Your responses are anonymous and will be used only to improve the materials.
       type: note
       options: []
       required: false
     - id: 2
-      name: educational_materials
-      label: educational_materials
-      hint: null
+      name: course_title
+      label: Which course or set of materials are you reviewing?
+      hint: Enter the name of the course, module, or training you are giving feedback on.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: material_formats
+      label: Which formats did you use?
+      hint: Select every format you engaged with for this course.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: educational_materials_0
-      label: educational_materials_0
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
+      - Video lessons
+      - Written guides
+      - Slide decks
+      - Quizzes and exercises
+      - Case studies
+      - Other
+      required: true
     - id: 4
-      name: educational_materials_1
-      label: educational_materials_1
-      hint: null
+      name: overall_rating
+      label: Overall, how would you rate the educational content?
+      hint: Choose the rating that best reflects your overall experience.
       type: select_one
       options:
-      - A
-      - B
-      - C
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: true
     - id: 5
-      name: educational_materials_2
-      label: educational_materials_2
-      hint: null
+      name: clarity_rating
+      label: How clear were the explanations in the materials?
+      hint: Rate how easy it was to follow the explanations and instructions.
       type: select_one
       options:
-      - A
-      - B
-      - C
-      required: false
+      - Very clear
+      - Mostly clear
+      - Somewhat unclear
+      - Very unclear
+      required: true
     - id: 6
-      name: comments
-      label: comments
-      hint: null
+      name: relevance_rating
+      label: How relevant was the content to your learning goals?
+      hint: Rate whether the material focused on what you actually needed to learn.
+      type: select_one
+      options:
+      - Highly relevant
+      - Mostly relevant
+      - Slightly relevant
+      - Not relevant
+      required: true
+    - id: 7
+      name: ease_of_understanding
+      label: How easy was the material to understand?
+      hint: Consider the pacing, vocabulary, and level of prior knowledge assumed.
+      type: select_one
+      options:
+      - Very easy
+      - Somewhat easy
+      - Neutral
+      - Somewhat difficult
+      - Very difficult
+      required: false
+    - id: 8
+      name: objective_progress
+      label: Did the materials help you achieve the stated learning objectives?
+      hint: Select the option that best matches how much the content supported your progress.
+      type: select_one
+      options:
+      - Yes, fully
+      - Partially
+      - 'No'
+      required: false
+    - id: 9
+      name: content_quantity
+      label: How did the amount of content feel?
+      hint: Tell us whether the volume of material was manageable.
+      type: select_one
+      options:
+      - Too much
+      - About right
+      - Too little
+      required: false
+    - id: 10
+      name: engagement_level
+      label: How engaging did you find the content?
+      hint: Rate how much the material held your attention.
+      type: select_one
+      options:
+      - Very engaging
+      - Somewhat engaging
+      - Neutral
+      - Not engaging
+      required: false
+    - id: 11
+      name: most_helpful_aspect
+      label: What was the most helpful part of the content?
+      hint: Describe the section, activity, or example that helped you most.
       type: text
       options: []
       required: false
-    - id: 7
-      name: rating
-      label: rating
-      hint: null
-      type: number
+    - id: 12
+      name: improvement_suggestions
+      label: What could be improved?
+      hint: Describe anything that was confusing, missing, or hard to follow.
+      type: text
       options: []
       required: false
-    - id: 8
-      name: educational_materials_3
-      label: educational_materials_3
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: true
-    - id: 9
-      name: educational_materials_4
-      label: educational_materials_4
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 10
-      name: educational_materials_5
-      label: educational_materials_5
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 11
-      name: educational_materials_6
-      label: educational_materials_6
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: true
-    - id: 12
-      name: educational_materials_7
-      label: educational_materials_7
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
     - id: 13
-      name: educational_materials_8
-      label: educational_materials_8
-      hint: null
+      name: recommendation
+      label: Would you recommend these materials to other learners?
+      hint: Select whether you would suggest this course to someone in a similar role.
       type: select_one
       options:
-      - A
-      - B
-      - C
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: false
     - id: 14
-      name: educational_materials_9
-      label: educational_materials_9
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 15
-      name: educational_materials_10
-      label: educational_materials_10
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: true
-    - id: 16
-      name: educational_materials_11
-      label: educational_materials_11
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 17
-      name: educational_materials_12
-      label: educational_materials_12
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 18
-      name: educational_materials_13
-      label: educational_materials_13
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 19
-      name: educational_materials_14
-      label: educational_materials_14
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 20
-      name: educational_materials_15
-      label: educational_materials_15
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 21
-      name: educational_materials_16
-      label: educational_materials_16
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 22
-      name: educational_materials_17
-      label: educational_materials_17
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: true
-    - id: 23
-      name: educational_materials_18
-      label: educational_materials_18
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 24
-      name: educational_materials_19
-      label: educational_materials_19
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 25
-      name: educational_materials_20
-      label: educational_materials_20
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 26
-      name: comments
-      label: comments
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Share any other thoughts about the content or your learning experience.
       type: text
       options: []
       required: false

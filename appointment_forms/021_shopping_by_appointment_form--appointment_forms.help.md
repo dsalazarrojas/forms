@@ -1,48 +1,28 @@
-# shopping_by_appointment_form - Help Guide
+# Shopping By Appointment Form
 
 ## Purpose
-This form is used to schedule a shopping appointment with a customer. It requires the customer's appointment preferences and details to be recorded accurately.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+This form lets customers book a dedicated shopping appointment so the store can prepare for their visit — gather requested items, free up a fitting room, or reserve an associate's time. Customers use it to choose a date and time, describe what they are looking for, and share any special requests. The store uses the collected details to confirm the booking and personalize the visit.
 
-1. Select the appointment option from the "Appointment Form" dropdown menu.
-2. Enter the session details in the "Session Details" field.
-3. Choose the start and end dates of the appointment.
-4. Specify the duration of the appointment.
-5. Optionally, add any additional notes or comments.
-6. Choose whether to include the customer on the shopping list.
-7. Select whether the customer has provided customer details.
-8. Enter the customer's contact number, email, and assigned user ID.
-9. Confirm the form status as Active or Inactive.
-10. Select the session type.
-11. Confirm the session status as Active or Inactive.
-12. Enter the customer ID and assigned user ID.
-13. Enter the customer's name, email, phone number, address, and notes.
-14. Optionally, add additional customer notes.
+## Field guide
 
-## Field-by-Field Explanation
+- **First Name / Last Name** (required): Who the appointment is for.
+- **Email Address** (required): Where the confirmation and any updates are sent.
+- **Phone Number** (required): For same-day scheduling changes or if you are running late.
+- **Preferred Appointment Date** (required): The day you want to shop.
+- **Preferred Appointment Time** (required): Your preferred start time — the store confirms the exact slot.
+- **How Long Would You Like?** (optional): How much time you want; helps staff schedule correctly.
+- **What Are You Shopping For?** (required): The purpose of the visit, so staff can prepare.
+- **Items Or Products Of Interest** (optional): Specific items, styles, or sizes to have ready.
+- **Preferred Staff Member** (optional): A specific associate if you want to work with someone you know.
+- **Special Requests Or Notes** (optional): Accessibility needs, budget range, or anything to prepare.
+- **How Did You Hear About Us?** (optional): Marketing insight; skip if not relevant.
+- **What Happens Next** (section note): Explains that a staff member confirms the appointment within one business day.
 
-* **Appointment Form** (`appointment_form`, `select_one`, required): Select the appointment option that best describes the reason for the appointment.
-* **Session Details** (`session_details`, `text`, required): Enter the details of the session, such as the purpose or description.
-* **Start Date** (`start_date`, `date`, required): Enter the start date of the appointment.
-* **End Date** (`end_date`, `date`, required): Enter the end date of the appointment.
-* **Duration** (`duration`, `number`, required): Enter the duration of the appointment.
-* **Notes** (`notes`, `note`, optional): Add any additional notes or comments about the appointment.
-* **Shopping List** (`shopping_list`, `select_multiple`, optional): Choose whether to include the customer on the shopping list.
-* **Customer Details** (`customer_details`, `select_one`, required): Select whether the customer has provided customer details.
-* **Contact Number** (`contact_number`, `text`, required): Enter the customer's contact number.
-* **Email** (`email`, `email`, required): Enter the customer's email.
-* **Assigned User** (`assigned_user`, `select_one`, required): Select whether to assign the appointment to a user.
-* **Form Status** (`form_status`, `select_one`, optional): Confirm the form status as Active or Inactive.
-* **Session Type** (`session_type`, `select_one`, required): Select the session type.
-* **Session Status** (`session_status`, `select_one`, optional): Confirm the session status as Active or Inactive.
-* **Customer ID** (`customer_id`, `number`, required): Enter the customer ID.
-* **Assigned User ID** (`assigned_user_id`, `number`, required): Enter the assigned user ID.
-* **Customer Name** (`customer_name`, `text`, optional): Enter the customer's name.
-* **Customer Email** (`customer_email`, `email`, optional): Enter the customer's email.
-* **Customer Phone** (`customer_phone`, `text`, optional): Enter the customer's phone number.
-* **Customer Address** (`customer_address`, `text`, optional): Enter the customer's address.
-* **Customer Notes** (`customer_notes`, `text`, optional): Add any additional customer notes.
-* **Customer Notes 1** (`customer_notes_1`, `text`, optional): Add any additional customer notes.
-* **Customer Notes 2** (`customer_notes_2`, `text`, optional): Add any additional customer notes.
+## Before publishing
+
+- Assign someone to check submissions and confirm each appointment; a booked slot no one confirms is a lost sale and a frustrated customer.
+- Decide how far ahead you can book and what the cancellation window is, and state it on the form or confirmation page.
+- Only collect phone and email because you will use them, and tell customers how they will be used in a short privacy note.
+- If appointments are by request rather than confirmed bookings, make that clear so customers do not assume a slot is locked in.
+- Keep the time field if your store staffs by shifts — it is the difference between "sometime Tuesday" and a specific schedule.

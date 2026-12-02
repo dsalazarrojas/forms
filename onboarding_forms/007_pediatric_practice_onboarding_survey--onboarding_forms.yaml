@@ -1,201 +1,188 @@
 inputSchema:
   type: object
   properties:
-    title: pediatric_practice_onboarding_survey
+    title: Pediatric Practice Onboarding Survey
     pages:
     - id: 1
       name: new_patient_details
       label: New Patient Details
-      hint: null
+      hint: Information about the child being registered.
       type: text
       options: []
       required: false
     - id: 2
+      name: patient_name
+      label: Patient Name
+      hint: Full name of the child being registered.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: date_of_birth
+      label: Date of Birth
+      hint: The child's date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 4
       name: new_parent_details
       label: New Parent Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: consent_details
-      label: Consent Details
-      hint: null
+      hint: Contact details for the parent or legal guardian.
       type: text
       options: []
       required: false
     - id: 5
-      name: patient_name
-      label: Patient Name
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Full name of the parent or legal guardian completing the form.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: parent_phone
+      label: Parent Phone
+      hint: Best phone number to reach the parent or guardian.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: contact_preferences
-      label: Contact Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: parent_email
+      label: Parent Email
+      hint: Email address for appointment reminders and practice updates.
+      type: email
+      options: []
       required: false
     - id: 8
-      name: medical_contact
-      label: Medical Contact
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: medical_contact_type
-      label: Medical Contact Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: medical_contact_number
-      label: Medical Contact Number
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Who the practice should contact in an emergency if the parent cannot be reached.
       type: text
       options: []
       required: false
-    - id: 11
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+    - id: 9
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Full name of the emergency contact.
       type: text
+      options: []
+      required: true
+    - id: 10
+      name: emergency_contact_number
+      label: Emergency Contact Number
+      hint: Phone number for the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: patient_notes
+      label: Patient Notes
+      hint: Any additional information the practice should know about the patient.
+      type: note
       options: []
       required: false
     - id: 12
-      name: emergency_contact_number
-      label: Emergency Contact Number
-      hint: null
+      name: medical_contact_name
+      label: Medical Contact Name
+      hint: Name of the child's primary care provider or referring provider, if known.
       type: text
       options: []
       required: false
     - id: 13
-      name: patient_notes
-      label: Patient Notes
-      hint: null
-      type: note
-      options: []
+      name: medical_contact_type
+      label: Medical Contact Type
+      hint: The type of provider listed as the medical contact.
+      type: select_one
+      options:
+      - Primary Care Physician
+      - Pediatrician
+      - Specialist
+      - Other
       required: false
     - id: 14
-      name: medical_group
-      label: Medical Group
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: medical_group_type
-      label: Medical Group Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
-      name: medical_contact_email
-      label: Medical Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: medical_contact_address
-      label: Medical Contact Address
-      hint: null
+      name: medical_contact_number
+      label: Medical Contact Number
+      hint: Phone number for the medical contact.
       type: text
       options: []
       required: false
+    - id: 15
+      name: medical_contact_email
+      label: Medical Contact Email
+      hint: Email address for the medical contact, if available.
+      type: email
+      options: []
+      required: false
+    - id: 16
+      name: medical_contact_address
+      label: Medical Contact Address
+      hint: Mailing address for the medical contact.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: contact_preferences
+      label: Contact Preferences
+      hint: How the parent or guardian prefers the practice to reach them. You can select more than one.
+      type: select_multiple
+      options:
+      - Email
+      - Phone
+      - Text Message
+      - Mail
+      required: true
     - id: 18
       name: contact_preferences_other
       label: Contact Preferences Other
-      hint: null
+      hint: Describe any other preferred way to be contacted.
       type: text
       options: []
       required: false
     - id: 19
-      name: consent_to_share
-      label: Consent to Share
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: contact_preferences_date
+      label: Contact Preferences Date
+      hint: The date these contact preferences were provided.
+      type: date
+      options: []
       required: false
     - id: 20
-      name: consent_to_share_reason
-      label: Consent to Share Reason
-      hint: null
+      name: consent_details
+      label: Consent Details
+      hint: Permission to share the patient's information.
       type: text
       options: []
       required: false
     - id: 21
-      name: consent_to_share_type
-      label: Consent to Share Type
-      hint: null
+      name: consent_to_share
+      label: Consent to Share Information
+      hint: Whether the parent or guardian consents to sharing the patient's information.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 22
-      name: consent_to_share_reason_other
-      label: Consent to Share Reason Other
-      hint: null
+      name: consent_to_share_type
+      label: Consent to Share Type
+      hint: Who the information may be shared with.
+      type: select_one
+      options:
+      - With Other Providers
+      - With Insurance
+      - With School
+      - With Legal Guardian
+      - Other
+      required: false
+    - id: 23
+      name: consent_to_share_reason
+      label: Consent to Share Reason
+      hint: Reason or details for sharing the information, if applicable.
       type: text
       options: []
       required: false
-    - id: 23
+    - id: 24
       name: consent_to_share_date
       label: Consent to Share Date
-      hint: null
+      hint: The date consent to share was given.
       type: date
-      options: []
-      required: false
-    - id: 24
-      name: contact_preferences_date
-      label: Contact Preferences Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: contact_preferences_time
-      label: Contact Preferences Time
-      hint: null
-      type: time
       options: []
       required: false

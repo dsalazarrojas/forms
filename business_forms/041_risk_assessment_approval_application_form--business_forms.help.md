@@ -1,52 +1,31 @@
-# risk_assessment_approval_application_form - Help Guide
+# Risk Assessment Approval Application - Help Guide
 ## Purpose
-This form is used to assess and manage risks within your business or organization. It allows you to identify, evaluate, and prioritize risks, and to make informed decisions about their mitigation and approval.
+This form requests approval for a documented risk assessment — describing a risk, its likelihood and potential impact, existing controls, and a proposed mitigation plan. It is used by project leads, department heads, and risk owners who need a decision from an approving manager or risk committee. The information supports a review of whether the risk is understood and whether the mitigation approach is proportionate and actionable.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the type of risk you are assessing (Mitigation Plans, Risk Description, Severity, Risk Owner, Risk Type, or Risk Level)
-2. Choose the relevant options for each of the selected risk types
-3. Provide a description of the risk
-4. Describe the plans for mitigating the risk
-5. Select the status of the risk assessment (Pending, Approved, or Rejected)
-6. Specify whether internal approval is required (True or False)
-7. If required, select the date and time of assignment
-8. Select the team to which the risk is assigned
-9. Add any additional comments or notes about the risk
+1. Enter your name, email, and department or business unit.
+2. Provide a concise risk title, select its category, and write a clear description of what could happen and what could cause it.
+3. Rate the likelihood and potential impact, describe existing controls, and outline your proposed mitigation plan with responsible owners.
+4. Identify the risk owner, set a target completion date, and add any additional comments or references to supporting documents.
 
 ## Field-by-Field Explanation
+* **Applicant Name** (`applicant_name`, text, required: true): Person submitting the application.
+* **Applicant Email** (`applicant_email`, email, required: true): For the review decision and follow-up.
+* **Department or Business Unit** (`department`, text, required: true): Team submitting the assessment.
+* **Risk Title** (`risk_title`, text, required: true): Short descriptive title.
+* **Risk Category** (`risk_category`, select_one, required: true): The risk domain — operational, financial, compliance, reputational, technical, or health and safety.
+* **Risk Description** (`risk_description`, text, required: true): What could happen, where, and contributing causes.
+* **Likelihood** (`likelihood`, select_one, required: true): How likely the risk is before mitigation.
+* **Potential Impact** (`impact`, select_one, required: true): Severity if the risk occurs.
+* **Existing Controls** (`existing_controls`, text, required: false): Measures already in place.
+* **Proposed Mitigation Plan** (`proposed_mitigation`, text, required: true): Steps to further reduce the risk, with owners.
+* **Risk Owner** (`risk_owner`, text, required: true): Person accountable for monitoring the risk.
+* **Target Completion Date** (`target_date`, date, required: false): When mitigation should be completed.
+* **Additional Comments** (`additional_comments`, text, required: false): Supporting information or references.
 
-* **Risk Assessment Form (Select Multiple)**: 
-    This field allows you to select the type of risk you are assessing. Choose one or more of the options (Mitigation Plans, Risk Description, Severity, Risk Owner, Risk Type, or Risk Level) that best fits the risk you are addressing.
-* **Risk Level (Select One)**: 
-    This field allows you to select the level of risk you are assessing (Low, Medium, High). This will help to prioritize and categorize the risk.
-* **Risk Owner (Select One)**: 
-    This field allows you to select the person or team responsible for the risk. Choose the owner who will be responsible for mitigating or managing the risk.
-* **Risk Type (Text)**: 
-    This field allows you to describe the type of risk (e.g., financial, operational, or strategic).
-* **Risk Description (Text)**: 
-    This field allows you to provide a detailed description of the risk.
-* **Mitigation Plans (Text)**: 
-    This field allows you to describe the plans or measures to mitigate or reduce the risk.
-* **Risk Assessment Status (Select One)**: 
-    This field allows you to select the status of the risk assessment (Pending, Approved, or Rejected). Choose the status that best represents the current state of the risk.
-* **Internal Approval (Select One)**: 
-    This field allows you to specify whether internal approval is required or not (True or False). Check this box if internal approval is needed for the risk.
-* **Assigned Date (Date)**: 
-    If internal approval is required, this field allows you to select the date and time of assignment.
-* **Assigned Time (Time)**: 
-    If internal approval is required, this field allows you to select the time of assignment.
-* **Assigned User (Email)**: 
-    If internal approval is required, this field allows you to select the user to whom the risk is assigned.
-* **Assigned Team (Select One)**: 
-    This field allows you to select the team to which the risk is assigned.
-* **Assigned Note (Note)**: 
-    This field allows you to add any additional comments or notes about the risk.
+## Before Publishing
+This form facilitates an internal risk review — it does not certify that a risk is fully mitigated, that controls are adequate, or that the activity is compliant with any standard or regulation, and must not be presented as providing such assurance. Route completed applications to the designated approver or committee and make clear who decides, what criteria are used, and the expected turnaround time. Keep risk records confidential with access limited to those who need them for governance and mitigation, and ensure approved mitigations are tracked to completion separately. Have the workflow reviewed by the team accountable for risk management to ensure it aligns with your organization's risk appetite and escalation process.
 
 ## Tips
-
-* Ensure that you have a clear understanding of the risk and the risk level before completing this form.
-* Make sure to fill out all required fields, even if internal approval is not required.
-* Double-check your selections before submitting the form.
-* If you are unsure about any field, consult with your risk assessment team or department.
+* Describe cause, event, and consequence together — for example "Vendor delay (cause) leads to late delivery (event) impacting client commitments (consequence)."
+* Assign a single clear owner for each mitigation action to avoid diffusion of responsibility.

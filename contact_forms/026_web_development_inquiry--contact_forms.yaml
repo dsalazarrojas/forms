@@ -1,158 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: web_development_inquiry
+    title: Web Development Inquiry Form
     pages:
     - id: 1
       name: name
-      label: John Doe
-      hint: null
+      label: Full Name
+      hint: Your name so we know who's reaching out.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We'll reply to this address about your inquiry.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number (Optional)
+      hint: Only if you'd like us to call you about the project.
       type: text
       options: []
       required: false
     - id: 4
       name: service
-      label: Service
-      hint: null
+      label: What Service Do You Need?
+      hint: Choose the service that best matches what you need.
       type: select_one
       options:
-      - Design
-      - Development
-      - Maintenance
+      - New website build
+      - Redesign of an existing site
+      - E-commerce setup
+      - Web app or custom development
+      - Maintenance and support
       - Consulting
-      required: false
+      required: true
     - id: 5
-      name: project_description
-      label: Project Description
-      hint: null
-      type: note
-      options: []
+      name: project_type
+      label: What Kind of Project Is It?
+      hint: Let us know what you're building, or choose "Other".
+      type: select_one
+      options:
+      - Business website
+      - E-commerce store
+      - Web app
+      - Landing page
+      - Blog or content site
+      - Other
       required: false
     - id: 6
-      name: project_status
-      label: Project Status
-      hint: null
+      name: project_description
+      label: Project Description
+      hint: Tell us about your project — what it should do, who it's for, and what you'd like it to achieve.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: budget_range
+      label: Approximate Budget
+      hint: A rough range helps us understand the project's scope.
       type: select_one
       options:
-      - In Progress
-      - In Maintenance
-      - Completed
-      - On Hold
-      - Canceled
+      - Under $1,000
+      - $1,000-$5,000
+      - $5,000-$15,000
+      - $15,000-$50,000
+      - Over $50,000
+      - Not sure yet
       required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: null
+    - id: 8
+      name: timeline
+      label: Target Timeline
+      hint: When would you like the project to start or be completed?
+      type: select_one
+      options:
+      - As soon as possible
+      - Within 1 month
+      - 1-3 months
+      - 3-6 months
+      - Flexible
+      required: false
+    - id: 9
+      name: launch_date
+      label: Target Launch Date (Optional)
+      hint: If you have a fixed launch date, select it here.
       type: date
       options: []
       required: false
-    - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 10
-      name: project_type
-      label: Project Type
-      hint: null
-      type: select_multiple
-      options:
-      - Website
-      - Mobile App
-      - E-commerce
-      - Landing Page
-      - Blog
-      required: false
-    - id: 11
-      name: project_location
-      label: Project Location
-      hint: null
-      type: select_one
-      options:
-      - USA
-      - Europe
-      - Asia
-      - Africa
-      - South America
-      required: false
-    - id: 12
-      name: project_budget
-      label: Project Budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: project_duration
-      label: Project Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: service_price
-      label: Service Price
-      hint: null
-      type: select_one
-      options:
-      - Free
-      - Hourly
-      - Project
-      - Package
-      required: false
-    - id: 15
-      name: service_price_details
-      label: Service Price Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Paid
-      - Unpaid
-      - Partially Paid
-      - On Hold
-      required: false
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Anything else we should know about your project or how to reach you.
       type: text
       options: []
       required: false

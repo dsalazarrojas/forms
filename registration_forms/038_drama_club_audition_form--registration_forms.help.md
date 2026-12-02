@@ -1,31 +1,30 @@
-# drama_club_audition_form - Help Guide
+# Drama Club Audition Registration Form - Help Guide
 
 ## Purpose
-The drama_club_audition_form is a registration form for individuals interested in joining the Drama Club. It captures personal details such as first and last name, email, and phone number. Users can select from various roles, submit their preferred time, and choose who submitted the form and when.
+This form registers people who want to audition for a role in the drama club. It is filled out by prospective members, or by a parent or guardian on behalf of a minor, and collects contact details, the roles they are interested in, their experience, and their preferred audition slot. The club uses the responses to schedule auditions and decide which roles to offer.
 
 ## How To Complete This Form
-
-1. Start by filling in your First Name and Last Name in the "First Name" and "Last Name" fields respectively.
-2. Enter your email address in the "Email" field. Make sure it is a valid email address.
-3. Select your preferred role within the club by clicking on the "Role" field. Options include Drama Club Manager, Drama Club Assistant, Actor, Dancer, Singer, Musician, or Other.
-4. If you wish, select the "Time" field and choose a valid time for your audition.
-5. You can choose who submitted the form by selecting from "John", "Jane", or "Jim" in the "Submitted By" field.
-6. Finally, click on the "Submission Date" and "Submission Time" fields and choose a valid date and time for submission.
+1. Enter your first and last name and a working email address so we can confirm your audition time.
+2. Select every role you are interested in trying out for.
+3. Choose your preferred audition date and, if you want a specific time, your preferred time slot.
+4. If you are under 18, ask a parent or guardian to confirm the guardian consent question.
+5. Add any experience or availability notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **First Name**: Enter your first name here.
-* **Last Name**: Enter your last name here.
-* **Email**: Enter a valid email address here.
-* **Role**: Select your preferred role within the club from the options provided.
-* **Time**: Select a valid time for your audition.
-* **Phone**: Enter your phone number here.
-* **Submitted By**: Select who submitted the form from the options provided.
-* **Submission Date**: Choose a valid date for submission.
-* **Submission Time**: Choose a valid time for submission.
-* **Drama Club ID**: Select your Drama Club ID from the options provided.
-* **Note**: Enter any notes or comments here.
-* **Note 1**, **Note 2**, ..., **Note 7**, **Note 8**: Enter any additional notes or comments here.
-* **Submission Form**: Select the submission form number from the options provided.
+* **First name** (`text`, required): Your first name.
+* **Last name** (`text`, required): Your last name.
+* **Email address** (`email`, required): Where we will send your audition time and results.
+* **Phone number** (`text`, optional): Optional number to reach you about the audition.
+* **Role preference** (`select_multiple`, required): Select all roles you are interested in.
+* **Previous experience** (`text`, optional): Describe any acting, singing, dance, or theater experience you have.
+* **Preferred audition date** (`date`, required): The date you would like to audition.
+* **Preferred audition time** (`time`, optional): Your preferred time slot, if you have one.
+* **Availability notes** (`text`, optional): Any schedule limits we should work around for your audition.
+* **Guardian consent** (`select_one`, optional): If you are under 18, a parent or guardian must consent to your participation.
+* **Emergency contact name** (`text`, optional): Someone the club can reach in an emergency during the audition.
+* **Emergency contact phone** (`text`, optional): The phone number of your emergency contact.
+* **Additional comments** (`text`, optional): Anything else you want the audition panel to know.
 
-Note: All fields with "1", "2", "3", etc. in the label and options are likely IDs and can be ignored by users.
+## Before publishing
+If the club accepts minors, you must obtain a parent or guardian's consent before the audition and follow your organization's rules for working with children and young people. Collect only the personal details the club actually needs, and tell applicants when they can expect to hear about audition results. Use the emergency contact information only in genuine emergencies during the audition. Make sure the guardian consent question is clearly worded and, if required by your rules, signed by the guardian rather than the minor.

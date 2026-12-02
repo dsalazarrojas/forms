@@ -1,58 +1,40 @@
-# farm_facility_inspection_form - Help Guide
+# Farm Facility Inspection Form - Help Guide
+
 ## Purpose
-The farm facility inspection form is a tool for collecting and documenting information about farm facilities. It is used to gather data on the facility's details, status, and other relevant information.
+
+This form records the results of an on-site inspection of a farm facility, such as a barn, storage building, or processing area. Farm managers, inspectors, and compliance staff use it to document the facility inspected, the date and findings, and any corrective actions required.
 
 ## How To Complete This Form
-1. Click on the form and select the "Facility Details" page.
-2. Fill out the required and optional fields on each page, following the provided explanations and guidelines.
-3. Review and submit the form when completed.
+
+1. Identify the farm and specific building or area inspected, including its address and type.
+2. Record the inspection date, time, and inspector name.
+3. Select the facility status and inspection result, then describe findings and required actions in detail.
+4. Provide contact information for follow-up and add any additional notes before submitting.
 
 ## Field-by-Field Explanation
-* **Facility Details** (`facility_details`, text, required)
-	+ This field is used to enter the general information about the facility, such as its name, location, and type.
-* **Inspection Date** (`inspection_date`, date, required)
-	+ This field is used to enter the date of the inspection.
-* **Inspection Time** (`inspection_time`, time, required)
-	+ This field is used to enter the time of the inspection.
-* **Facility Location** (`facility_location`, text, required)
-	+ This field is used to enter the facility's address.
-* **Facility Type** (`facility_type`, select_one, required)
-	+ This field is used to select the type of facility (Large Farm, Small Farm, Livestock Farm, or Other).
-* **Facility Status** (`facility_status`, select_multiple, required)
-	+ This field is used to select the facility's status (Active, Inactive, Under Renovation, or Closed).
-* **Inspection Result** (`inspection_result`, note, required)
-	+ This field is used to enter the result of the inspection.
-* **Comments** (`comments`, text, required)
-	+ This field is used to enter any comments or remarks about the facility.
-* **Assigned To** (`assigned_to`, select_one, required)
-	+ This field is used to select the person assigned to the facility.
-* **Farm Name** (`farm_name`, text, required)
-	+ This field is used to enter the name of the farm.
-* **Facility Address** (`facility_address`, text, required)
-	+ This field is used to enter the facility's address.
-* **Contact Number** (`contact_number`, text, required)
-	+ This field is used to enter the contact number of the facility.
-* **Contact Email** (`contact_email`, email, required)
-	+ This field is used to enter the email address of the facility.
-* **Facility Phone** (`facility_phone`, text, required)
-	+ This field is used to enter the facility's phone number.
-* **Facility Fax** (`facility_fax`, text, required)
-	+ This field is used to enter the facility's fax number.
-* **Facility Email** (`facility_email`, email, required)
-	+ This field is used to enter the email address of the facility.
-* **Facility Notes** (`facility_notes`, note, required)
-	+ This field is used to enter any notes or remarks about the facility.
-* **Facility Image** (`facility_image`, text, required)
-	+ This field is used to enter the URL of an image related to the facility.
-* **Facility Document** (`facility_document`, text, required)
-	+ This field is used to upload or enter the URL of a document related to the facility.
-* **Facility Video** (`facility_video`, text, required)
-	+ This field is used to enter the URL of a video related to the facility.
-* **Facility Audio** (`facility_audio`, text, required)
-	+ This field is used to enter the URL of an audio file related to the facility.
+
+* **Farm Name** (required): Operating name of the farm where the facility is located.
+* **Facility Address** (required): Full street address, city, state, and ZIP.
+* **Inspection Location Detail** (optional): Specific building, barn number, or field zone inspected.
+* **Facility Type** (required): Crop Production, Livestock Housing, Storage and Handling, Processing Facility, or Other.
+* **Inspection Date** (required): Date the walk-through occurred.
+* **Inspection Time** (optional): Approximate start time.
+* **Inspector Name** (required): Person who conducted the inspection.
+* **Facility Status** (required): Active, Inactive, Under Renovation, or Closed.
+* **Inspection Result** (required): Pass, Conditional Pass — Corrective Action Required, or Fail.
+* **Findings and Corrective Actions** (optional): Narrative of deficiencies, safety hazards, and steps to remediate.
+* **Facility Contact Phone** (optional): Manager or owner phone for follow-up.
+* **Facility Contact Email** (optional): Email for delivering the report.
+* **Additional Notes** (optional): Other observations, photo references, or document links.
 
 ## Tips
-- Please ensure that you have all the necessary information before filling out this form.
-- Review the form carefully and provide accurate information.
-- If you are unsure about any field, please ask your supervisor or colleague for clarification.
-- This form is designed to be filled out by authorized personnel only.
+
+* Be precise about location — a large farm may have multiple similar structures.
+* In Findings, note both what was observed and what is required to close the item.
+
+## Before publishing
+
+* This form documents an inspector's observations — it does not by itself certify regulatory compliance, food-safety clearance, or fitness for occupancy. Tie the result to your organization's formal inspection and sign-off process before acting on a Pass/Fail.
+* Keep inspection records secure and retain them for the period required by your insurer or regulator. Do not publish identifiable farm details or deficiencies without authorization.
+* Schedule and track corrective actions from Conditional Pass or Fail results separately; a single form submission does not automatically generate a follow-up work order.
+* Customize facility types and result categories to match the standards you actually inspect against, and ensure inspectors are qualified for the hazards present (e.g., confined spaces, livestock handling, chemical storage).

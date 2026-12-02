@@ -1,33 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: office_and_hangar_sublease_form
+    title: Office and Hangar Sublease Request Form
     pages:
     - id: 1
       name: sublease_request
-      label: office_and_hangar_sublease_request
-      hint: null
+      label: Sublease Request
+      hint: Describe what you are requesting to sublease, for example the office suite number and which hangar, and the purpose of the sublease.
       type: text
       options: []
       required: true
     - id: 2
       name: start_date
-      label: start_date
-      hint: null
+      label: Sublease Start Date
+      hint: Select the first day of the proposed sublease term.
       type: date
       options: []
       required: true
     - id: 3
       name: end_date
-      label: end_date
-      hint: null
+      label: Sublease End Date
+      hint: Select the last day of the proposed sublease term.
       type: date
       options: []
       required: true
     - id: 4
       name: rental_term
-      label: rental_term
-      hint: null
+      label: Rental Term
+      hint: Select how the sublease term is measured - Weeks, Months, or Years.
       type: select_one
       options:
       - Weeks
@@ -35,154 +35,97 @@ inputSchema:
       - Years
       required: true
     - id: 5
-      name: sublease_start_date
-      label: sublease_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: sublease_end_date
-      label: sublease_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: sublease_rental_term
-      label: sublease_rental_term
-      hint: null
-      type: select_one
-      options:
-      - Weeks
-      - Months
-      - Years
-      required: true
-    - id: 8
       name: tenant_name
-      label: tenant_name
-      hint: null
+      label: Tenant Name
+      hint: Enter the full legal name of the person or business entering the sublease.
       type: text
       options: []
       required: true
-    - id: 9
+    - id: 6
       name: company
-      label: company
-      hint: null
+      label: Company
+      hint: If the sublease is for a business, enter the company name.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: email
+      label: Email Address
+      hint: Enter the email address to use for all correspondence about this sublease.
+      type: email
+      options: []
+      required: true
+    - id: 8
+      name: phone
+      label: Phone Number
+      hint: Enter the phone number where you can be reached, including the area code.
+      type: phone
+      options: []
+      required: true
+    - id: 9
+      name: property_manager
+      label: Property Manager
+      hint: Enter the name of the property manager handling this sublease, if known.
       type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: sublease_agreement
+      label: Proposed Terms and Conditions
+      hint: Outline the key terms of the proposed sublease, such as rent, utilities, hangar access, and notice requirements.
+      type: text
       options: []
       required: true
     - id: 11
-      name: phone
-      label: phone
-      hint: null
+      name: tenant_acknowledgement
+      label: Tenant Acknowledgement
+      hint: Select this option to confirm that the information above is accurate and that you are authorized to submit this request.
+      type: select_one
+      options:
+      - I acknowledge that the information provided is accurate.
+      required: true
+    - id: 12
+      name: tenant_signature
+      label: Tenant Signature
+      hint: Type your full legal name to sign this request.
       type: text
       options: []
       required: true
-    - id: 12
-      name: property_manager
-      label: property_manager
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 13
-      name: tenant_signature
-      label: tenant_signature
-      hint: null
-      type: note
+      name: notes
+      label: Additional Notes
+      hint: Add any other information relevant to your sublease request.
+      type: text
       options: []
       required: false
     - id: 14
-      name: manager_signature
-      label: manager_signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
       name: approval
-      label: approval
-      hint: null
+      label: Sublease Approval
+      hint: Completed by the property manager - select Approved or Denied, or leave as Pending while the request is under review.
       type: select_one
       options:
+      - Pending
       - Approved
       - Denied
-      required: true
-    - id: 16
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      required: false
+    - id: 15
+      name: approval_reason
+      label: Approval Reason
+      hint: Completed by the property manager - briefly explain the approval or denial decision.
+      type: text
       options: []
       required: false
-    - id: 17
+    - id: 16
       name: approval_date
-      label: approval_date
-      hint: null
+      label: Approval Date
+      hint: Completed by the property manager - select the date the decision was made.
       type: date
       options: []
       required: false
-    - id: 18
-      name: approval_time
-      label: approval_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: approval_reason
-      label: approval_reason
-      hint: null
+    - id: 17
+      name: manager_signature
+      label: Property Manager Signature
+      hint: Completed by the property manager - type your full name to sign the decision.
       type: text
-      options: []
-      required: false
-    - id: 20
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: approval_signature
-      label: approval_signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: tenant_acknowledgement
-      label: tenant_acknowledgement
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 23
-      name: manager_acknowledgement
-      label: manager_acknowledgement
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 24
-      name: sublease_agreement
-      label: sublease_agreement
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: notes
-      label: notes
-      hint: null
-      type: note
       options: []
       required: false

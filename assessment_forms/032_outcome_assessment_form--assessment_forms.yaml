@@ -1,190 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: outcome_assessment_form
+    title: Program Outcome Assessment Form
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: program_name
+      label: Program or Project Name
+      hint: Enter the full name of the program, project, or initiative being assessed
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: outcome_assessment
-      label: outcome assessment
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person completing this assessment
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: assessment_period_start
+      label: Assessment Period Start Date
+      hint: Select the start date of the period covered by this assessment
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: assessment_period_end
+      label: Assessment Period End Date
+      hint: Select the end date of the period covered by this assessment
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: intended_outcomes
+      label: Intended Outcomes
+      hint: Briefly describe the 2-4 outcomes this program was designed to achieve
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: outcome_achieved
+      label: Were the intended outcomes achieved?
+      hint: Select the option that best describes overall achievement
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: program_name
-      label: program name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: start_date
-      label: start date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: end_date
-      label: end date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: outcome_assessment_form_outcome_effectiveness
-      label: outcome effectiveness
-      hint: null
+      - Fully achieved
+      - Partially achieved
+      - Not achieved
+      - Too early to determine
+      required: true
+    - id: 7
+      name: effectiveness_rating
+      label: Overall Effectiveness Rating
+      hint: Rate how effectively the program delivered its intended outcomes
       type: select_one
       options:
       - Very effective
       - Somewhat effective
       - Not very effective
       - Not at all effective
-      required: false
-    - id: 7
-      name: outcome_assessment_form_outcome_achievements
-      label: outcome achievements
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      required: true
     - id: 8
-      name: outcome_assessment_form_outcome_achievements_other
-      label: other (if applicable)
-      hint: null
-      type: text
+      name: effectiveness_scale
+      label: Effectiveness Score (1-5)
+      hint: Enter a number from 1 (not effective) to 5 (highly effective)
+      type: number
       options: []
       required: false
     - id: 9
-      name: outcome_assessment_form_outcome_impact
-      label: outcome impact
-      hint: null
+      name: key_achievements
+      label: Key Achievements
+      hint: List the most important results or milestones reached
       type: text
       options: []
       required: false
     - id: 10
-      name: outcome_assessment_form_outcome_benefits
-      label: outcome benefits
-      hint: null
+      name: positive_impacts
+      label: Positive Impacts and Benefits
+      hint: Describe who benefited and what changed as a result
       type: text
       options: []
       required: false
     - id: 11
-      name: outcome_assessment_form_outcome_adverse_effects
-      label: outcome adverse effects
-      hint: null
+      name: adverse_effects
+      label: Adverse Effects or Unintended Consequences
+      hint: Note any negative, unexpected, or harmful effects observed
       type: text
       options: []
       required: false
     - id: 12
-      name: outcome_assessment_form_outcome_recommendations
-      label: outcome recommendations
-      hint: null
+      name: sustainability
+      label: Sustainability of Outcomes
+      hint: Select whether the outcomes are likely to be sustained after the program ends
+      type: select_one
+      options:
+      - Likely sustained
+      - Uncertain
+      - Not sustained
+      - Not applicable yet
+      required: true
+    - id: 13
+      name: recommendations
+      label: Recommendations for Future Action
+      hint: Suggest specific improvements or next steps for future cycles
       type: text
       options: []
       required: false
-    - id: 13
-      name: outcome_assessment_form_outcome_sustainability
-      label: outcome sustainability
-      hint: null
-      type: select_one
-      options:
-      - Sustained
-      - Not sustained
-      required: false
     - id: 14
-      name: outcome_assessment_form_outcome_sustainability_other
-      label: other (if applicable)
-      hint: null
-      type: text
+      name: overall_rating
+      label: Overall Assessment Rating (1-5)
+      hint: Enter a number from 1 (poor) to 5 (excellent) for the overall assessment
+      type: number
       options: []
       required: false
     - id: 15
-      name: outcome_assessment_form_outcome_further_actions
-      label: outcome further actions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: outcome_assessment_form_outcome_next_steps
-      label: outcome next steps
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: outcome_assessment_form_outcome_notes
-      label: outcome notes
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context, caveats, or supporting evidence references
       type: note
-      options: []
-      required: false
-    - id: 18
-      name: outcome_assessment_form_outcome_additional_info
-      label: outcome additional info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: outcome_assessment_form_outcome_additional_info_other
-      label: other (if applicable)
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: outcome_assessment_form_outcome_assessment_rating
-      label: outcome assessment rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: outcome_assessment_form_outcome_impact_rating
-      label: outcome impact rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: outcome_assessment_form_outcome_effectiveness_rating
-      label: outcome effectiveness rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: outcome_assessment_form_outcome_achievment
-      label: outcome achievment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: outcome_assessment_form_outcome_beneficial_rating
-      label: outcome beneficial rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: outcome_assessment_form_outcome_adverse_effects_rating
-      label: outcome adverse effects rating
-      hint: null
-      type: number
       options: []
       required: false

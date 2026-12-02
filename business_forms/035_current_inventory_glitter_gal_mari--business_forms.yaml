@@ -1,56 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: current_inventory_glitter_gal_mari
+    title: Current Inventory Sheet
     pages:
     - id: 1
-      name: form_title
-      label: form_title
-      hint: null
-      type: text
+      name: introduction
+      label: Inventory Record
+      hint: Use this sheet to record each item you currently stock. Fill in one entry per product or SKU so counts stay easy to review and reorder.
+      type: note
       options: []
       required: false
     - id: 2
-      name: form_category
-      label: category
-      hint: null
+      name: item_name
+      label: Item Name
+      hint: Enter the name of the product or supply as it appears on the shelf and in your sales listings.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form_description
-      label: description
-      hint: null
+      name: sku
+      label: SKU or Product Code
+      hint: Enter the stock keeping unit or product code so the item can be matched to orders and listings.
       type: text
       options: []
       required: false
     - id: 4
-      name: form_assigned_tool
-      label: assigned_tool
-      hint: null
+      name: item_category
+      label: Category
+      hint: Choose the category that best fits this item.
       type: select_one
       options:
-      - chatjimmy
+      - Glitter and embellishments
+      - Craft paper and cardstock
+      - Adhesives
+      - Tools and supplies
+      - Packaging
       - Other
       required: false
     - id: 5
-      name: form_form_ids
-      label: form_ids
-      hint: null
+      name: supplier
+      label: Supplier or Vendor
+      hint: Enter the name of the supplier or vendor you buy this item from.
       type: text
       options: []
       required: false
     - id: 6
-      name: form_category
-      label: category
-      hint: null
+      name: current_stock
+      label: Quantity on Hand
+      hint: Enter the number of units currently in stock, counted in the unit you choose below.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: unit_of_measure
+      label: Unit of Measure
+      hint: Choose the unit you counted in so quantities stay consistent across entries.
+      type: select_one
+      options:
+      - Pieces
+      - Packs
+      - Jars
+      - Rolls
+      - Grams
+      - Other
+      required: false
+    - id: 8
+      name: reorder_level
+      label: Reorder Level
+      hint: Enter the minimum quantity at which you want to reorder this item.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: unit_cost
+      label: Cost per Unit
+      hint: Enter the amount you pay for one unit, in your local currency.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: storage_location
+      label: Storage Location
+      hint: Note where the item is stored, such as a shelf, bin, or drawer.
       type: text
       options: []
       required: false
-    - id: 7
-      name: form_description
-      label: description
-      hint: null
+    - id: 11
+      name: last_restocked
+      label: Last Restocked
+      hint: Select the date this item was last restocked.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: restock_notes
+      label: Notes
+      hint: Add any notes about reorder timing, seasonal demand, or stock issues.
       type: text
       options: []
       required: false

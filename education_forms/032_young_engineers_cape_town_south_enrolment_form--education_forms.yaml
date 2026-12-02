@@ -1,214 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: young_engineers_cape_town_south_enrolment_form
+    title: Young Engineers Cape Town South Enrolment Form
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Full Name
+      hint: The adult completing this enrolment. We will contact this person about classes, fees, and collection arrangements.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: child_name
+      label: Child's Full Name
+      hint: The child you are enrolling in the Young Engineers programme.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: age
-      label: Age
-      hint: null
+      label: Child's Age
+      hint: Enter your child's age in years. Our Cape Town South classes are designed for ages 5 to 14.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Used for enrolment confirmation, term newsletters, and venue updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Mobile Number
+      hint: Used for urgent messages such as venue changes or class cancellations.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: education_background
-      label: Education Background
-      hint: null
+      name: school_name
+      label: Child's School
+      hint: Optional. Helps us group children from the same school in the same class where possible.
       type: text
       options: []
       required: false
     - id: 7
-      name: education_level
-      label: Education Level
-      hint: null
+      name: grade_level
+      label: Child's Current Grade
+      hint: Choose the grade your child is in this year, so we place them in the right kit level.
       type: select_one
       options:
-      - High School Diploma
-      - Bachelor's Degree
-      - Master's Degree
-      required: false
+      - Grade R (ages 5-6)
+      - Grade 1-3
+      - Grade 4-7
+      - Grade 8 or higher
+      required: true
     - id: 8
-      name: work_experience
-      label: Work Experience
-      hint: null
+      name: prior_stem_experience
+      label: Previous STEM or Robotics Experience
+      hint: Optional. Tell us about any coding clubs, robotics classes, or building kits your child has used before.
       type: text
       options: []
       required: false
     - id: 9
-      name: availability
-      label: Availability
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: preferred_day
+      label: Preferred Class Day
+      hint: Pick the day that suits your family best. We confirm final schedules once numbers per day are known.
+      type: select_one
+      options:
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Saturday
+      required: true
     - id: 10
-      name: time_available
-      label: Time Available
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: preferred_time_slot
+      label: Preferred Time Slot
+      hint: Weekday classes run after school; Saturday classes run in the morning.
+      type: select_one
+      options:
+      - Weekday afternoons (15:00-16:30)
+      - Saturday mornings (09:00-10:30)
+      - Saturday midday (11:00-12:30)
+      required: true
     - id: 11
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: medical_notes
+      label: Allergies or Support Needs
+      hint: Optional. Anything our instructors should know, such as allergies, medical conditions, or learning support needs.
+      type: text
       options: []
       required: false
     - id: 12
-      name: confirm_name
-      label: Confirm Name
-      hint: null
+      name: media_consent
+      label: Photo and Video Consent
+      hint: May we photograph or film your child during activities and use those images in our newsletters and social media?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Yes, I give permission
+      - No, I do not give permission
+      required: true
     - id: 13
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: select_multiple
-      options:
-      - Name
-      - Surname
-      - Email
+      name: authorised_collectors
+      label: Adults Authorised to Collect Your Child
+      hint: List full names of anyone besides yourself who may collect your child after class, or write "Parent collection only".
+      type: text
+      options: []
       required: false
     - id: 14
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
-      type: select_multiple
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Optional. Helps us decide where to advertise future terms.
+      type: select_one
       options:
-      - Name
-      - Surname
-      - Phone
-      required: false
-    - id: 15
-      name: confirm_availability
-      label: Confirm Availability
-      hint: null
-      type: select_multiple
-      options:
-      - Availability
-      - Time Available
-      required: false
-    - id: 16
-      name: confirm_education_background
-      label: Confirm Education Background
-      hint: null
-      type: select_multiple
-      options:
-      - Education Background
-      - Other
-      required: false
-    - id: 17
-      name: confirm_education_level
-      label: Confirm Education Level
-      hint: null
-      type: select_multiple
-      options:
-      - High School Diploma
-      - Bachelor's Degree
-      - Master's Degree
-      required: false
-    - id: 18
-      name: confirm_work_experience
-      label: Confirm Work Experience
-      hint: null
-      type: select_multiple
-      options:
-      - Work Experience
-      - Other
-      required: false
-    - id: 19
-      name: confirm_note
-      label: Confirm Note
-      hint: null
-      type: select_multiple
-      options:
-      - Note
-      - Other
-      required: false
-    - id: 20
-      name: confirm_time_available
-      label: Confirm Time Available
-      hint: null
-      type: select_multiple
-      options:
-      - Availability
-      - Time Available
-      required: false
-    - id: 21
-      name: confirm_education_background_2
-      label: Confirm Education Background 2
-      hint: null
-      type: select_multiple
-      options:
-      - Education Background
-      - Other
-      required: false
-    - id: 22
-      name: confirm_education_level_2
-      label: Confirm Education Level 2
-      hint: null
-      type: select_multiple
-      options:
-      - Education Level
-      - Other
-      required: false
-    - id: 23
-      name: confirm_note_2
-      label: Confirm Note 2
-      hint: null
-      type: select_multiple
-      options:
-      - Note
-      - Other
-      required: false
-    - id: 24
-      name: confirm_name_2
-      label: Confirm Name 2
-      hint: null
-      type: select_multiple
-      options:
-      - Name
-      - Other
-      required: false
-    - id: 25
-      name: confirm_phone_2
-      label: Confirm Phone 2
-      hint: null
-      type: select_multiple
-      options:
-      - Phone
+      - School newsletter
+      - Facebook or Instagram
+      - Friend or family
+      - Saw a demo at a school event
       - Other
       required: false

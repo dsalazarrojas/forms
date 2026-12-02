@@ -1,42 +1,30 @@
-# lease_agreement_records_release_form - Help Guide
+# Lease Agreement Records Release Authorization - Help Guide
+
 ## Purpose
-The "lease_agreement_records_release_form" is used to request access to specific or all records related to a property or tenant.
+
+This form authorizes a landlord or property manager to release lease-related records to an authorized requester. It is used by current or former tenants who need copies of their lease agreement, addenda, renewals, or payment history for legal, financial, or relocation purposes. The form collects identity, property, and scope details so only the intended records are disclosed to the verified recipient.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
 
-1. Review the form fields carefully and ensure you have the necessary information to complete each field.
-2. Select the "access_records" field and choose the type of record you wish to access (e.g., "All Records" or "Specific Record").
-3. If you selected "Specific Record", enter the date range for the specific record you wish to access in the "specific_record_dates" field.
-4. Select the "landlord" field and choose the landlord who will be accessing the records.
-5. Select the "tenant" field and choose the tenants who will be accessed.
-6. Enter any necessary additional information in the "notes" field.
-7. Review your completed form for accuracy and completeness before submitting it.
+1. Enter your full legal name, authorization date, and the leased property address.
+2. Select whether you want all lease records or only specific documents, then choose the record type and explain your reason for the request.
+3. Provide your contact information and, if needed, a date range or tenant ID to help locate the file, then type your full name as electronic acknowledgment before submitting.
 
 ## Field-by-Field Explanation
 
-*   **tenant_details** (1, text, not required): This field is for you to enter your details if you are a tenant requesting access.
-*   **permission_date** (2, date, not required): This field is for the date you are requesting access to the records.
-*   **access_records** (3, select_multiple, required): This field allows you to select the type of record you wish to access. Choose from "All Records" or "Specific Record".
-*   **specific_record_dates** (4, text, not required): This field is for you to enter the date range if you selected "Specific Record".
-*   **signature** (5, note, not required): This field is for you to enter any additional comments or explanations.
-*   **signature_date** (6, date, not required): This field is for you to enter the date and time of your signature.
-*   **landlord** (7, select_one, required): This field allows you to select the landlord who will be accessing the records.
-*   **tenant** (8, select_multiple, required): This field allows you to select the tenants who will be accessed.
-*   **notes** (9, note, not required): This field is for you to enter any additional comments or explanations.
-*   **signature_date** (10, time, not required): This field is for you to enter the date and time of your signature.
-*   **tenant_email** (11, email, not required): This field is for the tenant's email address.
-*   **landlord_email** (12, email, not required): This field is for the landlord's email address.
-*   **tenant_phone** (13, text, not required): This field is for the tenant's phone number.
-*   **landlord_phone** (14, text, not required): This field is for the landlord's phone number.
-*   **tenant_address** (15, text, not required): This field is for the tenant's address.
-*   **landlord_address** (16, text, not required): This field is for the landlord's address.
-*   **record_type** (17, select_one, required): This field allows you to select the type of record you will be accessing (e.g., "Lease Agreement", "Lease Addendum", "Lease Renewal").
-*   **reason_for_access** (18, text, not required): This field is for you to enter the reason for the access request.
-*   **additional_comments** (19, text, not required): This field is for you to enter any additional comments or explanations.
-*   **tenant_id** (20, text, not required): This field is for the tenant's ID.
-*   **landlord_id** (21, text, not required): This field is for the landlord's ID.
-*   **property_address** (22, text, not required): This field is for the property address.
-*   **state** (23, text, not required): This field is for the state of the property.
-*   **city** (24, text, not required): This field is for the city of the property.
-*   **zip** (25, number, not required): This field is for the zip code of the property.
+- **Requester Full Name** (text, required): Your legal name matching the lease or authorization letter. This must match the tenant on file for release to be approved.
+- **Authorization Date** (date, required): Date you sign this authorization. Use today's date.
+- **Records Requested** (select one, required): Choose All Lease Records for the complete file or Specific Records Only to limit the scope.
+- **Date Range for Specific Records** (text, optional): Required only if you chose Specific Records Only. Enter a range like Jan 1, 2023 to Dec 31, 2023.
+- **Property Address** (text, required): Full street address, city, and state of the leased premises.
+- **Record Type** (select one, required): Lease Agreement, Lease Addendum, Lease Renewal, or Payment and Deposit History. Select the document type you need most urgently.
+- **Reason for Request** (text, required): Brief purpose such as loan application or attorney review. Helps the records team prioritize and verify legitimacy.
+- **Tenant Email Address** (email, required): Email where copies or verification questions will be sent.
+- **Tenant Phone Number** (text, optional): Phone with area code for identity verification if records are sensitive.
+- **Tenant Mailing Address** (text, optional): Current mailing address if you have moved from the leased property.
+- **Tenant or Lease ID** (text, optional): Lease or account number that speeds retrieval.
+- **Authorization Acknowledgment** (text, required): Type your full legal name to confirm you authorize this release. This acts as your electronic signature.
+
+## Before Publishing
+
+Verify identity before releasing any records — require matching government ID or lease credentials and log who approved the disclosure and when. This form is an authorization request, not a legal guarantee of release; local landlord-tenant law and your lease terms determine what must or may be disclosed, so have counsel review the workflow. Limit collection to the minimum needed for retrieval, transmit records through a secure channel rather than unencrypted email when possible, and set a retention and access log for signed authorizations in line with privacy requirements.

@@ -1,31 +1,29 @@
-# free_project_proposal - Help Guide
+# Free Project Proposal Request - Help Guide
+
 ## Purpose
-The free_project_proposal form is used to collect and present information for a business project proposal. It helps project managers create a structured format for gathering project details and stakeholder information.
+This form lets prospective clients request a free, no-obligation project proposal from your business. Freelancers, agencies, and consultants use it to collect the project concept, budget expectations, and timeline so they can decide whether to prepare a detailed proposal and estimate.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide a title for the project.
-2. Choose the current status of the project (Active or Inactive).
-3. Enter the name of the stakeholder(s) involved in the project.
-4. Specify the position(s) of the stakeholder(s).
-5. Enter the department(s) of the stakeholder(s).
-6. Enter the email address of the stakeholder(s).
-7. Enter the phone number of the stakeholder(s).
-8. Add any additional notes about the project.
+1. Enter the project title, the client or organization name, and your contact details so the team can respond.
+2. Describe the project type, goals, and scope in concrete terms and indicate budget range and desired dates.
+3. Tell us how you found us and add any supporting details before submitting — you will receive a confirmation and a follow-up about next steps.
 
 ## Field-by-Field Explanation
-- **Project Details** (`project_details`, text, optional): Enter a brief description or title of the project.
-- **Project Status** (`project_status`, select_one, optional): Choose the current status of the project (Active or Inactive).
-- **Stakeholder Name** (`stakeholder_name`, text, optional): Enter the name of the stakeholder(s) involved in the project.
-- **Stakeholder Position** (`stakeholder_position`, text, optional): Specify the position(s) of the stakeholder(s).
-- **Stakeholder Department** (`stakeholder_department`, text, optional): Enter the department(s) of the stakeholder(s).
-- **Stakeholder Email** (`stakeholder_email`, email, optional): Enter the email address of the stakeholder(s).
-- **Stakeholder Phone** (`stakeholder_phone`, text, optional): Enter the phone number of the stakeholder(s).
-- **Stakeholder Notes** (`stakeholder_notes`, note, optional): Add any additional notes about the project.
+- **Project Title** (`project_title`, text, required): Working title for the proposed work.
+- **Client or Organization Name** (`client_name`, text, required): Company or individual the proposal is for.
+- **Contact Person** (`contact_name`, text, required): Person authorized to discuss scope and budget.
+- **Contact Email** (`contact_email`, email, required): Email where the proposal and questions will be sent.
+- **Project Type** (`project_type`, select_one, required): Website or App, Branding and Design, Marketing Campaign, Consulting or Strategy, Event or Production, or Other.
+- **Project Description** (`project_description`, text, required): Goals, deliverables, and what success looks like — enough for scoping, not a full brief.
+- **Estimated Budget Range** (`estimated_budget`, select_one, optional): Budget band to help scope the proposal; choose Not sure yet if undecided.
+- **Desired Start Date** (`desired_timeline`, date, optional): Target start date.
+- **Desired Completion Date** (`deadline`, date, optional): Any fixed deadline.
+- **How Did You Hear About Us?** (`how_did_you_hear`, select_one, optional): Referral, Search Engine, Social Media, Previous Client, Advertisement, or Other.
+- **Additional Details** (`additional_details`, text, optional): Links, references, or constraints that will help the team estimate accurately.
 
 ## Tips
-- Make sure to fill in all required fields before submitting the form.
-- Use the correct format for email addresses and phone numbers.
-- If multiple stakeholders are involved, separate their information with commas.
-- Review and update the form regularly to ensure that project information is up-to-date.
+- Be specific in the description — a short paragraph about audience, deliverables, and must-haves is more useful than a one-line title.
+- If you do not have a firm budget, selecting a range still helps the team recommend a realistic scope.
+
+## Before Publishing
+This form offers a free proposal only — it does not guarantee acceptance, pricing, or delivery dates, so avoid promising a proposal turnaround or a fixed price before you have reviewed the submission. Route proposals to the correct owner, publish a clear review timeline and privacy notice covering how contact details are used, and do not collect payment information on this form. Customize Project Type and budget bands to your actual services and update the "how did you hear" options to match your real acquisition channels.

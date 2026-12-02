@@ -4,186 +4,116 @@ inputSchema:
     title: Sales Event Preparation Survey
     pages:
     - id: 1
-      name: sales_event_preparation_survey
-      label: sales_event_preparation_survey
-      hint: null
+      name: event_name
+      label: Sales Event Name
+      hint: Enter the official name of the sales event you are preparing.
       type: text
-      options: []
-      required: false
-    - id: 2
-      name: event_id
-      label: event_id
-      hint: null
-      type: number
       options: []
       required: true
-    - id: 3
-      name: event_name
-      label: event_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
+    - id: 2
       name: event_date
-      label: event_date
-      hint: null
+      label: Event Date
+      hint: Select the scheduled date of the sales event.
       type: date
       options: []
       required: true
-    - id: 5
+    - id: 3
       name: event_time
-      label: event_time
-      hint: null
+      label: Event Start Time
+      hint: Enter the planned start time (e.g., 09:00 or 9:00 AM).
       type: time
       options: []
       required: false
-    - id: 6
+    - id: 4
       name: event_venue
-      label: event_venue
-      hint: null
+      label: Event Venue or Location
+      hint: Enter the store, hall, or online platform where the event will be held.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 5
       name: sales_team
-      label: sales_team
-      hint: null
+      label: Responsible Sales Team
+      hint: Choose the team primarily responsible for this event.
       type: select_one
       options:
-      - Team A
-      - Team B
-      - Team C
-      required: false
-    - id: 8
+      - Team A — Retail
+      - Team B — Corporate
+      - Team C — Field Sales
+      - Cross-Team Collaboration
+      required: true
+    - id: 6
       name: sales_manager
-      label: sales_manager
-      hint: null
+      label: Sales Manager Name
+      hint: Enter the manager accountable for event readiness.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: event_coordinator
+      label: Event Coordinator Name
+      hint: Enter the day-of coordinator or leave blank if same as manager.
       type: text
       options: []
       required: false
+    - id: 8
+      name: readiness_rating
+      label: Overall Readiness Rating
+      hint: Rate how ready the event feels today on a 1–10 scale (1 = not ready, 10 = fully ready).
+      type: select_one
+      options:
+      - 1 — Not Started
+      - 2
+      - 3
+      - 4
+      - 5 — Half Ready
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10 — Fully Ready
+      required: true
     - id: 9
-      name: event_coordinator
-      label: event_coordinator
-      hint: null
+      name: readiness_details
+      label: What Is Most Ready and What Still Needs Work?
+      hint: In 2–3 sentences, name one area that is solid and one that needs attention.
       type: text
       options: []
       required: false
     - id: 10
-      name: sales_event_readiness
-      label: sales_event_readiness
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: priority_resources
+      label: Priority Resource Needs
+      hint: Select the resource category that needs the most attention right now.
+      type: select_one
+      options:
+      - Staffing and Training
+      - Inventory and Samples
+      - Marketing and Signage
+      - Technology and POS Setup
+      - Venue and Logistics
+      required: true
     - id: 11
-      name: sales_event_readiness_scale
-      label: sales_event_readiness_scale
-      hint: null
-      type: number
+      name: resource_details
+      label: Resource Details
+      hint: Briefly describe what is needed for the priority area above (e.g., two more cashiers, 100 flyers).
+      type: text
       options: []
       required: false
     - id: 12
-      name: sales_event_readiness_scale_max
-      label: sales_event_readiness_scale_max
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: sales_event_readiness_scale_min
-      label: sales_event_readiness_scale_min
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: sales_event_readiness_scale_comment
-      label: sales_event_readiness_scale_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: priority_resources
-      label: priority_resources
-      hint: null
+      name: planning_status
+      label: Planning Status
+      hint: Select the current stage of event planning.
       type: select_one
       options:
-      - High
-      - Low
-      - Medium
-      required: true
-    - id: 16
-      name: resource_allocation
-      label: resource_allocation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: resource_allocation_max
-      label: resource_allocation_max
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: resource_allocation_min
-      label: resource_allocation_min
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: resource_allocation_comment
-      label: resource_allocation_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: event_planning_status
-      label: event_planning_status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Completed
       - Not Started
+      - In Progress — On Track
+      - In Progress — At Risk
+      - Completed — Ready to Launch
       required: true
-    - id: 21
-      name: sales_event_readiness_score
-      label: sales_event_readiness_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: sales_event_readiness_score_comment
-      label: sales_event_readiness_score_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: event_planning_status_comment
-      label: event_planning_status_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: sales_event_readiness_scale_comment
-      label: sales_event_readiness_scale_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: resource_allocation_comment
-      label: resource_allocation_comment
-      hint: null
+    - id: 13
+      name: additional_comments
+      label: Additional Comments or Risks
+      hint: Optional — add any risks, dependencies, or questions for leadership.
       type: text
       options: []
       required: false

@@ -5,203 +5,158 @@ inputSchema:
     pages:
     - id: 1
       name: intro_page
-      label: intro
-      hint: null
+      label: About This Assessment
+      hint: Answer honestly based on your team's current practices. There are no right or wrong answers - the goal is to understand where you are today so improvements can be planned.
       type: note
       options: []
       required: true
     - id: 2
       name: team_size
-      label: team_size
-      hint: How large is your team?
+      label: Team Size
+      hint: Enter the total number of people on the team responsible for building and delivering software.
       type: number
       options: []
       required: true
     - id: 3
-      name: experience
-      label: experience
-      hint: null
+      name: devops_experience
+      label: DevOps Experience
+      hint: Choose how long your team has been applying DevOps practices like continuous delivery and infrastructure automation.
       type: select_one
       options:
-      - Automation
-      - Agile
-      - Scrum
-      - DevOps
+      - Less than 1 year
+      - 1 to 3 years
+      - 3 to 5 years
+      - More than 5 years
+      - Not sure
       required: true
     - id: 4
-      name: tools
-      label: tools
-      hint: null
+      name: tools_in_use
+      label: Tools Currently in Use
+      hint: Select all tools your team uses in the delivery pipeline. Leave out tools you have only evaluated or tried once.
       type: select_multiple
       options:
-      - Automation
-      - Agile
-      - Scrum
-      - DevOps
-      - Other
+      - Git version control
+      - CI/CD pipelines (Jenkins, GitLab CI, GitHub Actions)
+      - Containerization (Docker)
+      - Orchestration (Kubernetes)
+      - Infrastructure as code (Terraform, Ansible)
+      - Monitoring and alerting (Prometheus, Grafana)
+      - None of these
       required: true
     - id: 5
-      name: processes
-      label: processes
-      hint: null
+      name: ci_cd_practices
+      label: CI/CD Practices
+      hint: Select the automation practices that are actually running in your pipeline today.
       type: select_multiple
       options:
-      - CI/CD Pipelines
-      - Code Reviews
-      - Code Quality
-      - Code Security
-      - Other
+      - Automated builds on every commit
+      - Automated tests in the pipeline
+      - Automated deployments to production
+      - Rollback strategy on failed deploys
+      - Feature flags or canary releases
+      - None yet
       required: true
     - id: 6
-      name: culture
-      label: culture
-      hint: null
+      name: team_culture
+      label: Team Culture
+      hint: Select the descriptions that fit how your team collaborates today.
       type: select_multiple
       options:
-      - Collaborative
-      - Flexible
-      - Agile
-      - Customer-Focused
-      - Other
+      - Collaborative and cross-functional
+      - Blameless postmortems
+      - Shared on-call ownership
+      - Customer-focused priorities
+      - Experimentation and learning
+      - None of these
       required: true
     - id: 7
-      name: metrics
-      label: metrics
-      hint: null
+      name: delivery_metrics
+      label: Delivery Metrics Tracked
+      hint: Select the metrics your team currently measures to evaluate delivery performance.
       type: select_multiple
       options:
-      - Code Quality
-      - Deployment Frequency
-      - Lead Time
-      - Other
+      - Deployment frequency
+      - Lead time for changes
+      - Change failure rate
+      - Time to restore service
+      - None of these
       required: true
     - id: 8
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
+      name: infrastructure_as_code
+      label: Infrastructure as Code
+      hint: Choose how much of your infrastructure is managed through versioned, repeatable code.
+      type: select_one
+      options:
+      - Fully managed as code
+      - Partially managed as code
+      - Not yet
+      - Not sure
       required: true
     - id: 9
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      name: cloud_provider
+      label: Primary Infrastructure Environment
+      hint: Select where most of your workloads run today.
+      type: select_one
+      options:
+      - AWS
+      - Microsoft Azure
+      - Google Cloud
+      - On-premises
+      - Hybrid cloud
+      - Other
       required: true
     - id: 10
+      name: biggest_challenge
+      label: Biggest Challenge
+      hint: Choose the single area that most holds back your team's DevOps progress.
+      type: select_one
+      options:
+      - Tooling and automation
+      - Process and workflow
+      - Culture and team buy-in
+      - Skills and training
+      - Security and compliance
+      - Other
+      required: true
+    - id: 11
       name: additional_comments
-      label: additional_comments
-      hint: null
+      label: Additional Comments
+      hint: Optional. Add context about your environment, goals, or anything the assessment does not capture.
       type: text
       options: []
       required: false
-    - id: 11
-      name: name
-      label: name
-      hint: null
-      type: email
-      options: []
-      required: true
     - id: 12
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 13
-      name: phone
-      label: phone
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name so we can follow up with a tailored summary of your results.
       type: text
       options: []
       required: true
+    - id: 13
+      name: work_email
+      label: Work Email
+      hint: Enter your work email address where your readiness summary should be sent.
+      type: email
+      options: []
+      required: true
     - id: 14
-      name: location
-      label: location
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your role or title, for example DevOps Engineer or Engineering Manager.
       type: text
       options: []
       required: true
     - id: 15
       name: company
-      label: company
-      hint: null
+      label: Company
+      hint: Enter the name of the organization your team belongs to.
       type: text
       options: []
       required: true
     - id: 16
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: job_title
-      label: job_title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: role
-      label: role
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: additional_feedback
-      label: additional_feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: rating
-      label: rating
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: true
-    - id: 22
-      name: comment
-      label: comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: rating_reason
-      label: rating_reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: date
-      label: date
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date you are completing the assessment, so results can be tracked over time.
       type: date
       options: []
       required: true

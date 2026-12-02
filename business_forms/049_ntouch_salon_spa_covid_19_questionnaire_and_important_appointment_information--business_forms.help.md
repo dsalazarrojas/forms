@@ -1,44 +1,30 @@
-# ntouch_salon_spa_covid_19_questionnaire_and_important_appointment_information - Help Guide
+# Salon and Spa COVID-19 Client Questionnaire - Help Guide
+
 ## Purpose
-The form is designed to collect information from individuals visiting a salon and spa during the COVID-19 pandemic.
+Clients complete this short questionnaire before their salon or spa appointment so the shop can keep both guests and staff safe. It confirms who is coming, which service they booked, how they are feeling, and that they understand the arrival and cancellation rules. Answering honestly takes two minutes and helps the front desk prepare a safe, on-time visit.
 
 ## How To Complete This Form
-1. Begin by filling out the contact information section, which includes fields for first name, last name, street, email, and phone number.
-2. Fill out the appointment details, which include date and time of appointment.
-3. Provide any additional notes about your visit.
-4. Select one or multiple options from the list of choices for a customized experience.
-5. Review and submit the form once you have completed all the required and optional fields.
+* Book your details exactly as they appear on your appointment confirmation.
+* Answer the wellness questions truthfully on the day of your visit — rescheduling when unwell is always welcome and never penalized.
+* Read both policy acknowledgments before agreeing; they explain arrival timing and cancellation terms.
+* Mention any product allergies or skin sensitivities so your service provider can adjust.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, text, optional): Enter your first name.
-* **Last Name** (`last_name`, text, optional): Enter your last name.
-* **Street** (`street`, text, optional): Enter your street address.
-* **Email** (`email`, email, optional): Enter your email address.
-* **Phone** (`phone`, text, optional): Enter your phone number.
-* **Date** (`date`, date, optional): Select the date of your appointment.
-* **Time** (`time`, time, optional): Select the time of your appointment.
-* **Notes** (`note`, note, optional): Provide any additional notes about your visit.
-* **Select One** (`select_one`, select_one, optional): Select one option from the provided list.
-* **Select Multiple** (`select_multiple`, select_multiple, optional): Select multiple options from the list.
-* **Select Multiple 2** (`select_multiple_2`, select_multiple, optional): Select multiple options from the list.
-* **Select One 2** (`select_one_2`, select_one, optional): Select one option from the list.
-* **Select Multiple 3** (`select_multiple_3`, select_multiple, optional): Select multiple options from the list.
-* **Date 2** (`date_2`, date, optional): Select the date of your appointment.
-* **Time 2** (`time_2`, time, optional): Select the time of your appointment.
-* **Email 2** (`email_2`, email, optional): Enter your email address.
-* **Phone 2** (`phone_2`, text, optional): Enter your phone number.
-* **Notes 2** (`note_2`, note, optional): Provide any additional notes about your visit.
-* **Select One 3** (`select_one_3`, select_one, optional): Select one option from the list.
-* **Select Multiple 4** (`select_multiple_4`, select_multiple, optional): Select multiple options from the list.
-* **Select Multiple 5** (`select_multiple_5`, select_multiple, optional): Select multiple options from the list.
-* **Select One 4** (`select_one_4`, select_one, optional): Select one option from the list.
-* **Select One 5** (`select_one_5`, select_one, optional): Select one option from the list.
-* **Select Multiple 6** (`select_multiple_6`, select_multiple, optional): Select multiple options from the list.
-* **Select One 6** (`select_one_6`, select_one, optional): Select one option from the list.
-* **Select Multiple 7** (`select_multiple_7`, select_multiple, optional): Select multiple options from the list.
-* **Select One 7** (`select_one_7`, select_one, optional): Select one option from the list.
+* **Client Name / Email / Phone**: Who the appointment belongs to and how we reach you about it.
+* **Appointment Date**: The date of your scheduled visit.
+* **Service Type**: What you are coming in for, so the right station and time are prepared.
+* **Feeling Well Today**: A simple yes-or-no check on the day of your appointment.
+* **Symptom Check**: Common symptoms to confirm you are symptom-free today.
+* **Recent Exposure**: Whether you have had close contact with a diagnosed case recently.
+* **Reschedule Agreement**: Your commitment to move your booking if any answer above changes.
+* **Arrival Policy Acknowledgment**: Confirms you know to arrive at your appointment time and follow staff directions.
+* **Cancellation Policy Acknowledgment**: Confirms you understand the shop's cancellation and late-arrival terms.
+* **Product Allergies or Sensitivities**: Optional but valuable for color, nail, and skin services.
+* **Service Notes**: Anything else your provider should know before you arrive.
+* **Emergency Contact**: Optional person to reach during your visit.
 
-## Tips
-* Make sure to review all fields carefully before submitting the form.
-* If you have any questions or concerns, feel free to ask the salon and spa staff for assistance.
-* The form is designed to be completed in a way that makes it easy for you to provide accurate and clear information.
+## Before publishing
+* Review the screening questions against current local and national public-health guidance each season and retire items that no longer apply.
+* Answers here are self-reported observations, not a medical diagnosis — staff should never use them to offer health advice beyond rescheduling.
+* Follow whatever masking, capacity, or sanitation rules your local health authority has in force, and mirror them in the arrival policy text.
+* Treat completed questionnaires as confidential health information: store them securely, share only with staff who need them, and delete them once your retention window closes.

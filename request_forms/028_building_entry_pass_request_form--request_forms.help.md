@@ -50,3 +50,11 @@ To complete this form, please follow these steps:
 * **Acknowledgment**: Review and agree to the building rules and security procedures.
 
 Note: Some fields are not always required, but they are included in the form to ensure that visitors provide the necessary information for access management.
+
+## Before publishing
+- Verify the visitor's identity and purpose before approving access, and configure the workflow so the named host is notified to approve each visit.
+- Grant time-limited access that matches the requested visit window and frequency, and make sure every group member is listed individually so the entry log is complete.
+- Restrict special access areas (server room, lab, secured areas) by default and only approve them after verifying the visitor's clearance; never make these selectable without approval.
+- Decide how the NDA and background-check answers are used: route "Need details" and "Willing to sign" responses to your legal or security team, and require verified background checks before issuing ongoing access.
+- Keep visitor contact details and entry records private and follow your retention policy, since these are security records.
+- The acknowledgment question is not a substitute for a signed NDA; treat it only as confirmation that the visitor received the building rules.

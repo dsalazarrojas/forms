@@ -1,40 +1,33 @@
-# parent_teacher_meeting_form - Help Guide
+# Parent-Teacher Meeting Request Form - Help Guide
+
 ## Purpose
-The parent-teacher meeting form is designed to enable parents to report their child's progress, provide feedback, or schedule meetings with the teacher. This form helps teachers keep track of meeting requests and progress updates from parents.
+
+This form lets parents and guardians request a one-on-one meeting with their child's teacher instead of waiting for a scheduled conference day. School staff use it to match your request to the right teacher's calendar and to prepare for the conversation. It collects your contact details, the student and class involved, your preferred date and format, and a short summary of what you want to discuss.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields: 
-	* **Meeting Date**: Enter the date of the meeting.
-	* **Teacher Name**: Enter the name of the teacher who met with the parent.
-	* **Student Name**: Enter the name of the student.
-2. Optional fields can be used for additional context:
-	* **Meeting Time**: Enter the time of the meeting.
-	* **Parent Name**: Enter the name of the parent who attended the meeting.
-	* **Email**: Enter a contact email for the parent or teacher.
-	* **Student Grade**: Enter the student's current grade level.
-	* **Meeting Subject**: Enter a brief description of the meeting topic.
+1. Fill in your name, email, the student's name, grade, and the teacher you want to meet.
+2. Choose a preferred date and a time-of-day window. The school confirms the exact time by email, so pick a window rather than a precise minute.
+3. Select the main topic and describe briefly what you would like to discuss so the teacher can prepare.
+4. Request an interpreter in the language field if anyone attending needs one, then submit.
 
 ## Field-by-Field Explanation
-* **Meeting Date**: 
-	* The date of the meeting, in the format `YYYY-MM-DD`.
-* **Meeting Time**: 
-	* The time of the meeting, in the format `HH:MM AM/PM`.
-* **Teacher Name**: 
-	* The name of the teacher who met with the parent.
-* **Parent Name**: 
-	* The name of the parent who attended the meeting.
-* **Email**: 
-	* A contact email for the parent or teacher.
-* **Student Name**: 
-	* The name of the student.
-* **Student Grade**: 
-	* The student's current grade level.
-* **Meeting Subject**: 
-	* A brief description of the meeting topic.
 
-## Tips
-* Please ensure that you fill in all required fields accurately and thoroughly.
-* Use the optional fields to provide additional context or information that may be useful for the teacher or parent.
-* If you have any questions or concerns, please contact the teacher or school administration.
+* **Your Full Name** (text, required): So staff know who is requesting the meeting.
+* **Email Address** (email, required): Where the confirmation and any schedule changes are sent.
+* **Phone Number** (text, optional): A faster channel if the meeting has to move at short notice.
+* **Student Full Name** (text, required): Identifies which student the meeting concerns.
+* **Student Grade Level** (select one, required): Routes the request to the right part of the school.
+* **Class or Subject** (text, optional): Narrows the request when the concern is about one specific class.
+* **Teacher You Want to Meet** (text, required): The teacher whose calendar gets checked first.
+* **Preferred Meeting Date** (date, required): Your first-choice date.
+* **Preferred Time of Day** (select one, required): The school assigns an exact slot inside this window.
+* **Meeting Format** (select one, required): In person, phone, or video.
+* **Main Topic** (select one, required): Helps the teacher prepare materials in advance.
+* **What Would You Like to Discuss?** (text, required): A short summary; keep documents and records for the meeting itself.
+* **Interpreter Language Needed** (text, optional): Lets the school arrange interpretation before the meeting.
+* **Additional Notes** (text, optional): Alternative dates or other context.
+
+## Before Publishing
+
+Before this form goes live, confirm it points at a real scheduling process: someone must check teacher availability against requests and reply within a stated window, so publish that response commitment alongside the form. Remind families not to include medical diagnoses, legal documents, or other sensitive records in the discussion summary, since those belong in a private conversation with the school. Confirm how interpreter requests are fulfilled and how much lead time they need in your district. Submissions contain student information, so limit access to staff who schedule meetings, agree on a retention period, and delete requests once the meeting cycle is complete.

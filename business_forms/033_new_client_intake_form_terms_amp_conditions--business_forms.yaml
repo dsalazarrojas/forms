@@ -1,44 +1,96 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: new_client_intake_form_terms_amp_conditions
+    title: New Client Intake and Terms Acceptance Form
     pages:
     - id: 1
-      name: new_client_intake_form_terms_amp_conditions
-      label: new_client_intake_form_terms_amp_conditions
-      hint: null
+      name: client_name
+      label: Client Full Name
+      hint: Your full legal name or primary contact name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: business_form
-      label: business_form
-      hint: null
+      name: company_name
+      label: Company or Organization Name
+      hint: Legal entity name if this is a business engagement. Leave blank if individual.
       type: text
       options: []
       required: false
     - id: 3
-      name: business_forms
-      label: business_forms
-      hint: null
+      name: email
+      label: Email Address
+      hint: Primary email for engagement letters and invoices.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you about this matter.
       type: text
       options: []
       required: false
-    - id: 4
-      name: business_forms
-      label: business_forms
-      hint: null
+    - id: 5
+      name: service_type
+      label: Service Requested
+      hint: Choose the service you are engaging us for.
+      type: select_one
+      options:
+      - Consulting
+      - Design / Creative Services
+      - Marketing / Communications
+      - Legal / Professional Services
+      - Other
+      required: true
+    - id: 6
+      name: project_description
+      label: Brief Project Description
+      hint: In 2-3 sentences, describe what you need help with and your desired outcome.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: start_date
+      label: Desired Start Date
+      hint: When you would like work to begin.
+      type: date
+      options: []
+      required: false
+    - id: 8
+      name: referral_source
+      label: How Did You Hear About Us
+      hint: Referral, search, social media, or other source.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: terms_acknowledgment
+      label: Terms and Conditions Acknowledgment
+      hint: Confirm you have read, understood, and agree to the terms linked below.
+      type: select_one
+      options:
+      - I have read and agree to the Terms and Conditions
+      - I do not agree
+      required: true
+    - id: 10
+      name: client_signature
+      label: Client Signature
+      hint: Type your full legal name as acknowledgment. This confirms your acceptance above.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: signature_date
+      label: Date Signed
+      hint: Date you are signing this intake.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else you would like us to know before we prepare your engagement letter.
       type: text
       options: []
       required: false

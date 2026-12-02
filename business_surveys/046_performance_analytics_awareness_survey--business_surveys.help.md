@@ -1,38 +1,26 @@
 # Performance Analytics Awareness Survey - Help Guide
 ## Purpose
-The Performance Analytics Awareness Survey is designed to help users understand their current level of awareness about performance indicators, reporting methods, and data sources. The survey will help users identify areas where they need improvement in these areas and provide valuable insights for future development and optimization.
+This survey measures how well employees understand the performance metrics, reporting cadence, and data sources used in their team or department. Management and analytics teams use the results to find gaps in communication — such as people who do not know their key indicators or where their data comes from — and to improve how performance information is shared. The responses help tailor dashboards, reports, and meetings to what employees actually need.
 
 ## How To Complete This Form
-1. Select the relevant options for each field as instructed.
-2. Fill in the text fields with your thoughts and comments.
-3. Use the note fields to provide additional information or notes.
-4. Submit the form once you have completed all the required and optional fields.
+1. Enter the name of your team or department.
+2. Answer whether you know your team's key performance indicators and list the ones you know.
+3. Select how often performance is reported to you and the methods used.
+4. Say whether you know where your data comes from.
+5. Describe where you would like more clarity and any suggestions for improvement.
+6. Submit the form.
 
 ## Field-by-Field Explanation
-* **Business Screens** (`business_screens`, text, optional): This field is intended for you to provide any additional information about your business screens or any related context.
-* **Performance Indicators** (`performance_indicators`, select_one, optional): Here, you can select the performance indicators that apply to your work or organization. Please select one that is most relevant to your current role or department.
-	+ Performance Indicators 1: 
-	+ Performance Indicators 2: 
-	+ Performance Indicators 3: 
-* **Reporting Frequency** (`reporting_frequency`, time, optional): If you have a specific reporting frequency in mind, please select it from the available options or provide a custom time interval.
-* **Reporting Methods** (`reporting_methods`, select_multiple, optional): Choose the reporting methods you use or are familiar with. You can select multiple options.
-	+ Reporting Method 1: 
-	+ Reporting Method 2: 
-	+ Reporting Method 3: 
-* **Reporting Methods Note** (`reporting_methods_note`, note, optional): This is an open-ended field for you to add any notes or comments about your reporting methods.
-* **Reporting Frequency Awareness** (`reporting_frequency_awareness`, text, optional): Describe your current awareness of the reporting frequency in your organization or department.
-* **Performance Indicators Awareness** (`performance_indicators_awareness`, text, optional): Share your level of awareness about performance indicators in your organization or department.
-* **Reporting Methods Awareness** (`reporting_methods_awareness`, text, optional): Explain your current awareness of the reporting methods used in your organization or department.
-* **Data Source Awareness** (`data_source_awareness`, text, optional): Share your level of awareness about the data sources used in your organization or department.
-* **Reporting Channels** (`reporting_channels`, text, optional): List the reporting channels you use or are familiar with.
-* **Reporting Channels Awareness** (`reporting_channels_awareness`, text, optional): Describe your current awareness of the reporting channels used in your organization or department.
-* **Reporting Frequency Note** (`reporting_frequency_note`, note, optional): Add any notes or comments about your reporting frequency.
-* **Performance Indicators Note** (`performance_indicators_note`, note, optional): Add any notes or comments about your performance indicators.
-* **Reporting Methods Note** (`reporting_methods_note`, note, optional): Provide any notes or comments about your reporting methods.
-* **Reporting Channels Note** (`reporting_channels_note`, note, optional): Add any notes or comments about your reporting channels.
-* **Reporting Channels Awareness Note** (`reporting_channels_awareness_note`, note, optional): Add any notes or comments about your reporting channels awareness.
-* **Performance Indicators Awareness Note** (`performance_indicators_awareness_note`, note, optional): Add any notes or comments about your performance indicators awareness.
-* **Reporting Methods Awareness Note** (`reporting_methods_awareness_note`, note, optional): Provide any notes or comments about your reporting methods awareness.
-* **Data Source Awareness Note** (`data_source_awareness_note`, note, optional): Add any notes or comments about your data source awareness.
-* **Reporting Frequency Awareness Note** (`reporting_frequency_awareness_note`, note, optional): Add any notes or comments about your reporting frequency awareness.
-* **Reporting Channels Awareness Note** (`reporting_channels_awareness_note`, note, optional): Add any notes or comments about your reporting channels awareness.
+
+* **Team or Department Name** (text): Enter the name of the team or department you work in.
+* **Do You Know Your Team's Key Performance Indicators?** (select one): Select whether you know which metrics your team is measured against.
+* **Examples of Indicators You Know** (text): Optional. List the performance indicators you are aware of.
+* **How Often Is Performance Reported to You?** (select one): Select how often you receive performance updates or reports.
+* **How Do You Receive Performance Reports?** (select multiple): Select every way performance information is shared with you, such as dashboards, email, or meetings.
+* **Do You Know Where Your Data Comes From?** (select one): Select whether you know the systems or sources behind your performance data.
+* **Where Would You Like More Clarity?** (note): Describe the areas of performance reporting you would like to understand better.
+* **Improvement Suggestions** (note): Share ideas for making performance information easier to understand or more useful.
+* **Additional Comments** (note): Add any other feedback about performance reporting in your organization.
+
+## Before publishing
+This survey collects employees' perceptions of performance reporting, which can be sensitive. Keep submissions accessible only to the analytics or management team reviewing the results, and report findings in aggregate so individual responses cannot be identified. Be clear in the introduction about whether responses are anonymous or confidential so people answer honestly. The survey measures awareness and perception, not the actual quality of your performance data, so use it to guide communication improvements rather than to evaluate data accuracy or individual performance.

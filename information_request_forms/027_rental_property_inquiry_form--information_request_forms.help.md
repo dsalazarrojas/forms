@@ -1,53 +1,34 @@
 # Rental Property Inquiry Form - Help Guide
+
 ## Purpose
-The Rental Property Inquiry Form is designed to collect essential information about a rental property. This form helps the rental agent or property manager to gather details about the property, including its type, location, amenities, and rental terms. The form is used to provide an efficient and accurate way of communicating with clients who are interested in renting a property.
+People looking for a place to rent use this form to tell a property manager or landlord what they are searching for. It collects the renter's contact details, the type of property and location they want, the number of bedrooms, their monthly budget, and their preferred move-in date. This lets the manager match the inquiry against available units and respond with relevant options.
 
 ## How To Complete This Form
-To complete the Rental Property Inquiry Form, follow these steps:
-
-1. Select the rental property type by choosing from the available options.
-2. Provide the location of the property.
-3. Specify the number of bedrooms in the property.
-4. Select the amenities offered by the property.
-5. Choose the preferred move-in date for the property.
-6. Read and agree to the terms and conditions.
-7. Select the rental agent's information.
-8. Choose the client's information.
-9. Select the property type details.
-10. Provide a brief description of the property.
-11. Enter the location details of the property.
-12. Specify the terms and conditions of the rental.
-13. Select the property area in square feet or acres.
-14. Choose the price range of the property.
-15. Enter the rent amount.
-16. Select the property status.
-17. Enter the rental terms.
-18. Enter the rental agent's comments.
-19. Enter the client's comments (optional).
-20. Enter the client's email address (optional).
+1. Enter your name, email, and optionally a phone number so the manager can reply to you.
+2. Describe what you are looking for: property type, location, bedrooms, budget, and move-in date.
+3. Select any amenities you need, add a message or questions if you have them, and submit.
 
 ## Field-by-Field Explanation
 
-* **Rental Property Type (rental_property_type)**: Select the type of property you are inquiring about, either "Yes" or "No".
-* **Location (location)**: Enter the location of the property.
-* **Number of Bedrooms (number_of_bedrooms)**: Enter the number of bedrooms in the property.
-* **Amenities (amenities)**: Select the amenities offered by the property, either "Yes" or "No".
-* **Preferred Move-in Date (preferred_movein_date)**: Choose the desired move-in date for the property.
-* **Terms and Conditions (terms_and_conditions)**: Read and agree to the terms and conditions of the rental.
-* **Rental Agent Information (rental_agent_info)**: Select the rental agent's information, including their name, number, email, or phone number.
-* **Client Information (client_info)**: Choose the client's information, including their name, email, or phone number.
-* **Property Type (property_type)**: Select the type of property you are inquiring about, either "Yes" or "No".
-* **Preferred City (preferred_city)**: Select the preferred city for the property.
-* **Property Status (property_status)**: Select the status of the property, including "Available", "Lease Option", "Option to Rent", or "Under Contract".
-* **Property Type Details (property_type_details)**: Enter a brief description of the property type.
-* **Property Description (property_description)**: Provide a brief description of the property.
-* **Location Details (location_details)**: Enter the location details of the property.
-* **Terms and Conditions (terms_and_conditions)**: Read and agree to the terms and conditions.
-* **Property Area (property_area)**: Enter the area of the property in square feet or acres.
-* **Property Price Range (property_price_range)**: Select the price range of the property.
-* **Property Rent (property_rent)**: Enter the rent amount.
-* **Property Status (property_status)**: Select the status of the property.
-* **Rental Terms (rental_terms)**: Enter the terms and conditions of the rental.
-* **Rental Agent Comments (rental_agent_comments)**: Enter the rental agent's comments about the property.
-* **Client Comments (client_comments)**: Enter any comments or additional information from the client (optional).
-* **Client Email (client_email)**: Enter the client's email address (optional).
+* **Full Name** (`full_name`, text, required): Enter your name so the property manager knows who is inquiring.
+* **Email** (`email`, email, required): Available listings and answers are sent to this email address.
+* **Phone** (`phone`, text, optional): A number where the property manager can reach you.
+* **Property Type** (`property_type`, select_one, required): Select the type of rental you are looking for. Options are Apartment, House, Condo, Townhouse, Studio, Duplex, and Other.
+* **Preferred Location** (`preferred_location`, text, required): Enter the neighborhood, city, or area where you would like to rent.
+* **Number of Bedrooms** (`bedrooms`, select_one, required): Select the number of bedrooms you need.
+* **Monthly Budget** (`budget`, select_one, required): Select the monthly rent range you are comfortable with, from "Under $1,000" to "$3,001 and up", or "Flexible".
+* **Preferred Move-In Date** (`move_in_date`, date, required): Choose when you would like to move in.
+* **Desired Amenities** (`amenities`, select_multiple, optional): Select any amenities that matter to you. Options include Parking, In-Unit Laundry, Air Conditioning, Pet Friendly, Gym, Pool, and Furnished.
+* **Number of Occupants** (`occupants`, select_one, optional): Select how many people will be living in the unit.
+* **Message or Questions** (`message`, text, optional): Ask about availability, lease terms, or anything else about the property.
+
+## Before publishing
+- Keep the inquiry stage simple: do not ask for Social Security numbers, income, credit scores, or bank details here. Those are gathered later, through your standard application and screening process.
+- Review the questions so none could be used to filter renters based on protected characteristics such as race, religion, sex, national origin, family status, or disability. If you are unsure, have someone familiar with fair housing rules review the form.
+- Make sure each inquiry is routed to the person or inbox that actually handles rentals, and set expectations for how quickly you will respond.
+- Prospective renters' contact details are personal data, so restrict access to the responses and state how the information will be used.
+
+## Tips
+* Give a realistic budget range so you only hear about units you can afford.
+* Include the move-in date, since it is often the deciding factor in whether a unit fits your timeline.
+* Use the Message field to ask about lease length, pet policy, or whether utilities are included.

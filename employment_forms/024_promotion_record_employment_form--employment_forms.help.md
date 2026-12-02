@@ -1,56 +1,28 @@
-# promotion_record_employment_form - Help Guide
+# Employee Promotion Record Form - Help Guide
 ## Purpose
-This form is used to record and document promotions within an organization, ensuring consistency and accuracy in the promotion process.
+This form records an employee's promotion to a new position within an organization. Managers and HR staff complete it to document the new job title, effective date, pay change, and approval so the promotion is formal and consistent. It collects the employee's details, the new position, the reason, and the manager's approval, and records the employee's acknowledgement.
 
 ## How To Complete This Form
-1. Enter the employee's identifier in the "Employee Identifier" field.
-2. Enter the manager's name in the "Manager Name" field.
-3. Enter the new position the employee will be promoted to in the "New Position" field.
-4. Select the "Date of Effective Date" for the promotion.
-5. Provide a reason for the promotion in the "Reason for Promotion" field.
-6. Select the manager's approval status in the "Manager Approval" field.
-7. Select the employee's confirmation in the "Employee Confirmation" field.
-8. Select the manager's confirmation in the "Manager Confirmation" field.
-9. Enter the "Effective Date Approved" and "Date of Confirmation" fields.
-10. Select the "Promotion Date" field.
-11. Enter the "Pay Rate Change" field.
-12. (Optional) Provide a reason for termination in the "Reason for Termination" field.
-13. Select the manager's termination reason in the "Manager Termination Reason" field.
-14. (Optional) Enter the "Date of Termination" field.
-15. Select the termination reason in the "Termination Reason" field.
-16. Select the termination status in the "Termination Status" field.
-17. Enter the pay increase or decrease in the "Pay Increase" or "Pay Decrease" fields.
-18. Enter the pay rate in the "Pay Rate" field.
-19. Enter the reason for promotion in the "Reason for Promotion" field.
-20. Select the manager's approval status in the "Manager Approval Status" field.
-21. Select the employee's acknowledgement in the "Employee Acknowledgement" field.
-22. Select the manager's acknowledgement in the "Manager Acknowledgement" field.
-23. Select the promotion status in the "Promotion Status" field.
+1. Enter the employee's name, employee ID (if you have one), current position, and new position.
+2. Add the department and the promotion effective date.
+3. Give the reason for the promotion and note any pay change.
+4. Enter the approving manager's name and select the approval status.
+5. Confirm the employee has been notified, and add any extra comments, then submit.
 
 ## Field-by-Field Explanation
+* **Employee Name** (text, required): The name of the employee being promoted.
+* **Employee ID** (text, optional): The employee's identification or payroll number.
+* **Current Position** (text, required): The job title the employee holds now.
+* **New Position** (text, required): The job title the employee moves to.
+* **Department** (text, optional): The department or team the employee is in.
+* **Promotion Effective Date** (date): The date the new position takes effect.
+* **Reason for Promotion** (text, required): Why the promotion was given.
+* **Pay Change** (text, optional): New pay, or the amount it changes.
+* **Approving Manager Name** (text, required): Who is authorizing the promotion.
+* **Approval Status** (select_one): Approved, pending, or rejected.
+* **Confirmation Date** (date, optional): When the promotion was confirmed.
+* **Employee Acknowledgement** (select_one): Whether the employee has been notified.
+* **Additional Comments** (text, optional): Anything else for the HR record.
 
-* **Employee Identifier** (`employee_identifier`, `text`, required): Enter the employee's identifier, typically an employee ID or badge number.
-* **Manager Name** (`manager_name`, `text`, required): Enter the name of the manager who approved the promotion.
-* **New Position** (`new_position`, `text`, required): Enter the new position the employee will be promoted to.
-* **Date of Effective Date** (`date_of_effective_date`, `date`, required): Enter the date the promotion will take effect.
-* **Reason for Promotion** (`reason_for_promotion`, `text`, optional): Provide a brief reason for the promotion.
-* **Manager Approval** (`manager_approval`, `select_one`, required): Select the manager's approval status.
-* **Employee Confirmation** (`employee_confirmation`, `select_multiple`, required): Select the employee's confirmation options.
-* **Manager Confirmation** (`manager_confirmation`, `select_multiple`, required): Select the manager's confirmation options.
-* **Effective Date Approved** (`effective_date_approved`, `date`, required): Enter the date the promotion was approved.
-* **Date of Confirmation** (`date_of_confirmation`, `date`, required): Enter the date the promotion was confirmed.
-* **Promotion Date** (`promotion_date`, `date`, required): Enter the date the promotion was made official.
-* **Pay Rate Change** (`pay_rate_change`, `number`, required): Enter the pay rate change amount.
-* **Reason for Termination** (`reason_for_termination`, `text`, optional): (Optional) Provide a reason for termination.
-* **Manager Termination Reason** (`manager_termination_reason`, `select_one`, optional): (Optional) Select the manager's termination reason.
-* **Date of Termination** (`date_of_termination`, `date`, optional): (Optional) Enter the date of termination.
-* **Termination Reason** (`termination_reason`, `select_multiple`, optional): (Optional) Select the termination reason options.
-* **Termination Status** (`termination_status`, `select_one`, optional): (Optional) Select the termination status.
-* **Pay Increase** (`pay_increase`, `number`, required): Enter the pay increase amount.
-* **Pay Decrease** (`pay_decrease`, `number`, required): Enter the pay decrease amount.
-* **Pay Rate** (`pay_rate`, `number`, required): Enter the new pay rate.
-* **Reason for Promotion** (`reason_for_promotion`, `text`, required): Enter a brief reason for the promotion.
-* **Manager Approval Status** (`manager_approval_status`, `select_one`, optional): (Optional) Select the manager's approval status.
-* **Employee Acknowledgement** (`employee_acknowledgement`, `select_multiple`, required): Select the employee's acknowledgement options.
-* **Manager Acknowledgement** (`manager_acknowledgement`, `select_multiple`, required): Select the manager's acknowledgement options.
-* **Promotion Status** (`promotion_status`, `select_one`, required): Select the promotion status.
+## Before Publishing
+Before this form goes live, consider who is actually responsible for filling it out. A promotion record usually involves HR and the approving manager, so make sure the form ends up with the right person and that there is a defined approval workflow and sign-off, not just a status dropdown. Be careful about pay fields: pay change affects payroll records, so collect pay details from payroll systems or keep them separate if the form will be visible to people who should not see salary information. Do not claim that this form alone makes the promotion official - legal or union review, if required, is separate. If employee acknowledgement is used as a signature, confirm how you will obtain a legally valid acknowledgement rather than relying on a checkbox.

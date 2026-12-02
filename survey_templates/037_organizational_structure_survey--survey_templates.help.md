@@ -1,60 +1,33 @@
-# organizational_structure_survey - Help Guide
+# Organizational Structure Survey - Help Guide
 ## Purpose
-The "organizational_structure_survey" form is used to collect information about the organizational structure of a company. This includes understanding the reporting relationships, team members, and other internal structures.
+
+This survey collects information about how an organization is structured so HR teams, consultants, or managers can understand departments, team sizes, and reporting relationships. Employees complete it to describe their department, role, and reporting line. It collects department and role, team and department size, reporting arrangement, and optional notes about the organization chart.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Read each page carefully and understand what is being asked.
-2. Fill in the "prophets" field with the name of your department or team.
-3. Select the appropriate option for "prophets-role" based on the role or title of the person in your department.
-4. Choose the job titles for the people in your department in the "jobtitle" field.
-5. Enter the number of people in your department in the "department_headcount" field.
-6. Calculate and enter the percentage of headcount for your department in the "department_headcount_percentage" field.
-7. Enter the name and size of your team in the "team_structure" field.
-8. Fill in the size of your team in the "team_size" field.
-9. Choose your reporting manager in the "reporting_manager" field.
-10. Select the level of your reporting relationship in the "reporting_level" field.
-11. Choose the reporting path for your team in the "reporting_path" field.
-12. (Optional) Fill in any additional information about your organizational chart in the "org_chart" field.
-13. (Optional) Choose the type of your organizational chart in the "orgcharttype" field.
-14. (Optional) Choose the size of your organizational chart in the "org_chart_size" field.
-15. (Optional) Choose the level of complexity of your organizational chart in the "orgchartlevel" field.
-16. (Optional) Choose the scale of your organizational chart in the "orgcharts_scale" field.
-17. (Optional) Choose the type of your organizational chart in the "orgchartyype" field.
-18. (Optional) Choose the color of your organizational chart in the "orgchartcolor" field.
-19. (Optional) Choose the type of image to use for your organizational chart in the "orgchartimage" field.
-20. (Optional) Enter the URL of the image for your organizational chart in the "orgchartimageurl" field.
-21. (Optional) Choose the width and height of the image for your organizational chart in the "orgchartimage_width" and "orgchartimage_height" fields.
-22. (Optional) Choose the size of the image for your organizational chart in the "orgchartimagesize" field.
+1. Read the introduction, then select your department and the option that best describes your role.
+2. Select how many people are on your immediate team and, optionally, how many are in your department.
+3. Answer how you report to a manager and how many levels separate you from the head of the organization.
+4. Optionally, describe your team's structure and whether the organization maintains a formal org chart.
+5. Add any additional notes at the end if something is not covered by the questions.
 
 ## Field-by-Field Explanation
-* **prophets** (1): Enter the name of your department or team.
-* **prophets-role** (2): Select the role or title of the person in your department.
-* **jobtitle** (4): Choose the job titles for the people in your department.
-* **department_headcount** (5): Enter the number of people in your department.
-* **department_headcount_percentage** (6): Calculate and enter the percentage of headcount for your department.
-* **department_headcount_range** (7): (Optional) Enter any additional information about your department headcount.
-* **teamstructure** (8): Enter the name and size of your team.
-* **team_size** (9): Enter the size of your team.
-* **teamsizerange** (10): (Optional) Enter any additional information about your team size.
-* **reporting_manager** (11): Choose your reporting manager.
-* **reporting_level** (12): Select the level of your reporting relationship.
-* **reportingpath** (13): Choose the reporting path for your team.
-* **org_chart** (14): (Optional) Fill in any additional information about your organizational chart.
-* **orgcharttype** (15): (Optional) Choose the type of your organizational chart.
-* **orgcharts_size** (16): (Optional) Choose the size of your organizational chart.
-* **orgchartlevel** (17): (Optional) Choose the level of complexity of your organizational chart.
-* **orgcharts_scale** (18): (Optional) Choose the scale of your organizational chart.
-* **orgchartyype** (19): (Optional) Choose the type of your organizational chart.
-* **orgchartcolor** (20): (Optional) Choose the color of your organizational chart.
-* **orgchartimage** (21): (Optional) Choose the type of image to use for your organizational chart.
-* **orgchartimageurl** (22): (Optional) Enter the URL of the image for your organizational chart.
-* **orgchartimage_width** (23): (Optional) Choose the width of the image for your organizational chart.
-* **orgchartimage_height** (24): (Optional) Choose the height of the image for your organizational chart.
-* **orgchartimagesize** (25): (Optional) Choose the size of the image for your organizational chart.
 
-## Tips
-* Make sure to fill in all required fields before submitting the form.
-* Use the correct format for entering percentages and numbers.
-* If you are unsure about any field, refer to your company's internal documentation or seek assistance from your supervisor.
+* **Introduction** (note): A short message explaining the purpose of the survey.
+* **Which department or team do you work in?** (select one, required): Select the department that best matches your role, or choose Other.
+* **Which best describes your role?** (select one, required): Select the option that best matches your position.
+* **How many people are on your immediate team?** (select one, required): Count the people you work with most closely, including your manager.
+* **Approximately how many people are in your department?** (select one, optional): Give your best estimate if you are not sure.
+* **Do you have a direct manager?** (select one, required): Select the option that best describes who you report to.
+* **How many levels are there between you and the head of the organization?** (select one, optional): Count the number of reporting levels, excluding yourself.
+* **How would you describe your team's structure?** (select one, optional): Choose the structure that best fits how decisions flow in your team.
+* **Does your organization maintain a formal organization chart?** (select one, required): Select whether an official org chart exists and is kept current.
+* **Where can people find the organization chart?** (text, optional): Add a link, folder path, or location where the chart is stored.
+* **Any additional notes about the organizational structure?** (text, optional): Share anything else that would help map the structure.
+
+## Before Publishing
+
+- This survey captures employees' own understanding of the structure, which may not match official records. Combine the results with an authoritative source before mapping the organization.
+- The questions are about reporting relationships, not performance. Tell employees that responses are confidential and will not be used to evaluate individuals.
+- The reporting-level question can be confusing. Test it with a small group first and consider adding an example such as "an employee who reports to the CEO is one level below the head."
+- If you plan to publish the resulting org chart, confirm employees have agreed to have their names and positions shared internally.

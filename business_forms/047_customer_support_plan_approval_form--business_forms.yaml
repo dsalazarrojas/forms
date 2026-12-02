@@ -12,87 +12,86 @@
 inputSchema:
   type: object
   properties:
-    title: customer_support_plan_approval_form
+    title: Customer Support Plan Approval
     pages:
     - id: 1
-      name: plan_request
-      label: Plan Request
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person submitting the plan for approval
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: support_plans
-      label: Support Plans
-      hint: null
-      type: select_one
-      options:
-      - Plan A
-      - Plan B
-      - Plan C
-      required: false
+      name: requester_email
+      label: Requester Email
+      hint: Work email where approval updates will be sent
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: client_request_details
-      label: Client Request Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: support_plan_details
-      label: Support Plan Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: assigned_support_agent
-      label: Assigned Support Agent
-      hint: null
+      name: support_plan
+      label: Support Plan
+      hint: Select the plan tier being requested for approval
       type: select_one
       options:
-      - Support Agent A
-      - Support Agent B
+      - Basic Support
+      - Standard Support
+      - Premium Support
+      - Enterprise Support
+      required: true
+    - id: 4
+      name: client_request_details
+      label: Request Details
+      hint: Describe the scope, deliverables, and business reason for this plan
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: coverage_start_date
+      label: Coverage Start Date
+      hint: When support coverage should begin
+      type: date
+      options: []
       required: false
     - id: 6
-      name: approval_notes
-      label: Approval Notes
-      hint: null
+      name: assigned_support_agent
+      label: Assigned Support Agent
+      hint: Primary agent or team lead responsible for delivery
       type: text
       options: []
       required: false
     - id: 7
-      name: customer_signature
-      label: Customer Signature
-      hint: null
+      name: approval_notes
+      label: Approval Notes
+      hint: Conditions, scope changes, or justification for approval decision
       type: text
       options: []
       required: false
     - id: 8
+      name: customer_signature
+      label: Customer Acknowledgment
+      hint: Type your full name to acknowledge you have reviewed the plan terms
+      type: text
+      options: []
+      required: false
+    - id: 9
       name: approved_by
       label: Approved By
-      hint: null
+      hint: Name of the manager or authorized approver
       type: text
       options: []
       required: true
-    - id: 9
-      name: approved_on
-      label: Approved On
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+      name: approval_date
+      label: Approval Date
+      hint: Date the decision was recorded
+      type: date
       options: []
       required: true
     - id: 11
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
+      name: comments
+      label: Additional Comments
+      hint: Anything else the reviewer or requester should know
+      type: text
       options: []
       required: false

@@ -1,39 +1,56 @@
-# social_media_management_agreement - Help Guide
+# Social Media Management Agreement - Help Guide
+
 ## Purpose
-This form is used to document and manage agreements related to social media management services between businesses and their representatives. It collects essential details such as business names, contact information, agreement terms, and signatures.
+
+This form documents an agreement between a business and a social media agency or manager before services begin. It records both parties, the platforms covered, the scope of work, the fee, and the dates of the engagement. Both the business representative and the agency representative sign it to confirm they agree to the terms captured here.
 
 ## How To Complete This Form
-1. Fill out your business name in the "Business Name" field.
-2. Provide your name as the owner in the "Owner Name" field.
-3. Enter your contact email and phone number in the "Contact Email" and "Contact Phone" fields, respectively.
-4. Specify the start and end dates of the agreement in the "Start Date" and "End Date" fields.
-5. Select the social media platforms you'll be managing in the "Social Media Platforms" field.
-6. Enter any additional details or agreements in the "Agreement Term" field.
-7. Sign and date the agreement in the "Signature Date" field.
-8. Confirm that you've read and agree to the terms in the "Signed" field.
-9. Specify the status of the agreement in the "Agreement Status" field.
-10. If necessary, add any additional notes in the "Notes" field.
+
+1. Fill in the required fields, marked with an asterisk (*) after each label.
+2. Start with the business's legal name and the person authorized to sign on its behalf.
+3. Select every platform the agency will manage, and describe the services in the Scope of Services field.
+4. Enter the fee and any additional terms, if applicable.
+5. Both representatives type their names as signatures and select the acknowledgment checkboxes.
+6. Click submit to record the agreement.
 
 ## Field-by-Field Explanation
-* **Business Name**: Enter the name of your business.
-* **Owner Name**: Enter your name as the owner or representative of your business.
-* **Contact Email**: Enter your email address for contact purposes.
-* **Contact Phone**: Enter your phone number for contact purposes.
-* **Start Date**: Specify the start date of the agreement.
-* **End Date**: Specify the end date of the agreement.
-* **Social Media Platforms**: Select the social media platforms you'll be managing (e.g., Instagram, Facebook, Twitter, etc.).
-* **Agreement Term**: Enter any additional details or agreements specific to this management service.
-* **Signature Date**: Date and sign the agreement in this field.
-* **Signed**: Confirm that you've read and agree to the terms of the agreement.
-* **Agreement Status**: Specify the current status of the agreement (e.g., Signed and Agreed, Not Signed, Under review, etc.).
-* **Termination Date**: Specify the date of termination, if applicable.
-* **Notes**: Add any additional notes or comments relevant to the agreement.
-* **Business Name 2**: Enter the name of the second business involved, if applicable.
-* **Manager Name 2**: Enter the name of the second manager or representative, if applicable.
-* **Contact Email 2**: Enter the email address of the second business or representative, if applicable.
-* **Contact Phone 2**: Enter the phone number of the second business or representative, if applicable.
-* **Start Date 2**: Specify the start date of the second agreement, if applicable.
-* **End Date 2**: Specify the end date of the second agreement, if applicable.
-* **Agreement Term 2**: Enter any additional details or agreements specific to this second management service.
-* **Manager Signature 2**: Date and sign the second agreement in this field.
-* **Business Signature 2**: Date and sign the second agreement in this field.
+
+* **Business Name** (`business_name`, text, *required*):
+	+ Enter the legal name of the business contracting for social media management.
+* **Owner or Representative Name** (`owner_name`, text, *required*):
+	+ Enter the name of the owner or person authorized to sign for the business.
+* **Contact Email** (`contact_email`, email, *required*):
+	+ Enter the email address where the agency should send invoices and updates.
+* **Contact Phone** (`contact_phone`, text, *required*):
+	+ Enter a phone number where the agency can reach the business.
+* **Agreement Start Date** (`start_date`, date, *required*):
+	+ Select the date the management services begin.
+* **Agreement End Date** (`end_date`, date, *required*):
+	+ Select the date services end, or the end of the initial term.
+* **Platforms Covered by This Agreement** (`social_media_platforms`, select_multiple, *required*):
+	+ Select every platform the agency will manage on the business's behalf — for example, Instagram and TikTok.
+* **Scope of Services** (`scope_of_services`, text, *required*):
+	+ Describe exactly what the agency will do, such as content creation, scheduling, community management, or paid advertising.
+* **Monthly Fee** (`monthly_fee`, number, *optional*):
+	+ Enter the agreed monthly fee in whole dollars if a fixed retainer applies.
+* **Additional Terms** (`special_terms`, text, *optional*):
+	+ Note any special conditions, deliverables, or expectations not covered by the questions above.
+* **Account Manager Name** (`manager_name`, text, *required*):
+	+ Enter the name of the person who will manage the account at the agency.
+* **Agency Representative Signature** (`manager_signature`, text, *required*):
+	+ Enter the typed name of the agency representative. Typing your name serves as an electronic signature.
+* **Business Signature** (`business_signature`, text, *required*):
+	+ Enter the typed name of the business representative. Typing your name serves as an electronic signature.
+* **Signature Date** (`signature_date`, date, *required*):
+	+ Select the date this agreement is signed.
+* **Acknowledgment** (`agreement_acknowledgment`, select_multiple, *required*):
+	+ Select each statement you agree to before submitting.
+* **Additional Notes** (`additional_notes`, text, *optional*):
+	+ Add any other information relevant to the agreement.
+
+## Before Publishing
+
+- This form records an agreement but does not itself create a binding contract — it captures the terms for your record. Make sure the full agreement text (terms, liability, cancellation, intellectual property) lives in your actual contract and is sent to the business separately.
+- Typed signatures may not be legally sufficient in every jurisdiction. Confirm with your legal team whether a typed-name signature meets your needs or whether you need a handwritten signature or a formal e-signature service.
+- Review the platform list and remove any platform you do not actually offer before publishing, so businesses cannot select a service you will not provide.
+- The form collects business contact details and fee information, which is commercially sensitive. Restrict who can view submissions and do not expose them publicly.

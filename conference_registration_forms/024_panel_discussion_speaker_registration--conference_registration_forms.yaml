@@ -4,67 +4,78 @@ inputSchema:
     title: Panel Discussion Speaker Registration
     pages:
     - id: 1
-      name: speaker_name
-      label: Speaker Name
-      hint: null
-      type: text
+      name: introduction
+      label: About This Form
+      hint: Welcome to the panel discussion speaker registration. Complete this form so the conference organizers can confirm your participation and prepare your introduction for the event.
+      type: note
       options: []
       required: false
     - id: 2
-      name: speaker_topic
-      label: speaker_topic
-      hint: null
+      name: speaker_name
+      label: Speaker Name
+      hint: Enter your name as you would like it to appear in the program and on stage.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: speaker_brief_bio
-      label: Speaker Brief Bio
-      hint: null
-      type: text
+      name: speaker_email
+      label: Email Address
+      hint: Enter the email address where the organizing team can send session details and your speaker confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: speaker_headline
-      label: Speaker Headline
-      hint: null
+      name: speaker_title
+      label: Job Title
+      hint: Enter your current job title, for example "Director of Operations".
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: panel_topics
-      label: Select Topics
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: speaker_organization
+      label: Organization
+      hint: Optional. Enter the company or organization you represent.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: speaker_experience
-      label: Speaker Experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: speaker_image
-      label: Speaker Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: speaker_headline
       label: Speaker Headline
-      hint: null
+      hint: Write a one-line headline that summarizes your expertise, such as "Supply chain leader with 15 years in logistics".
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: speaker_brief_bio
+      label: Speaker Brief Bio
+      hint: Write a short bio of 1 to 2 paragraphs describing your background and areas of expertise. This will be used in the program and introduction.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: panel_topics
+      label: Panel Topics You Can Address
+      hint: Select all topics you are comfortable discussing on the panel.
+      type: select_multiple
+      options:
+      - Innovation and emerging trends
+      - Operational efficiency
+      - Customer experience
+      - Leadership and talent
+      - Sustainability and ESG
+      - Data and analytics
+      required: true
+    - id: 9
+      name: speaker_experience
+      label: Relevant Experience
+      hint: Briefly summarize your relevant experience, including past speaking engagements, panel appearances, or notable projects.
       type: text
       options: []
       required: false
-    - id: 9
-      name: speaker_brief_bio
-      label: Speaker Brief Bio
-      hint: null
+    - id: 10
+      name: headshot_url
+      label: Headshot Photo Link
+      hint: Optional. Paste a link to a professional headshot (for example a LinkedIn photo or shared file) that we may use in the program.
       type: text
       options: []
       required: false

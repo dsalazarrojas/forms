@@ -1,109 +1,31 @@
-> # Learning Platform Usability Questionnaire - Help Guide
+# Learning Platform Usability Questionnaire - Help Guide
+
 ## Purpose
-The Learning Platform Usability Questionnaire is designed to gather user feedback on the usability of a learning platform. It assesses users' experiences with starting and navigating the platform, content quality, relevance, and overall satisfaction. By completing this form, you will be providing valuable input to help us improve the platform's usability.
+This questionnaire collects usability feedback from learners who use an online learning platform. It covers how you start sessions, find and navigate content, which features you use, and how you rate content quality, relevance, learning outcomes, and overall satisfaction. Your responses help product and instructional teams prioritize improvements.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Answer each question according to your experience on the learning platform.
-2. Select the option that best describes your experience for each question.
-3. If you have any additional comments or feedback, please use the "Additional Comments" field.
-4. Review and submit your completed form.
+1. Answer the questions about how you start sessions, find content, and navigate the platform using the options that best match your habits.
+2. Rate content quality, relevance, learning outcomes, completion frequency, overall satisfaction, and usability on the scales provided.
+3. Tell us what might cause you to leave, what would make you stay, and whether you have recommended the platform, with reasons.
+4. Optionally leave a contact email if you agree to follow-up; otherwise leave it blank to stay anonymous, then add any final comments.
 
 ## Field-by-Field Explanation
+- **How Do You Usually Start a Session on the Platform?** (`session_start`, select_one, required): Most common entry point, e.g., home page or direct link.
+- **How Do You Usually Find Content on the Platform?** (`content_discovery`, select_one, required): Primary content discovery method.
+- **How Do You Usually Navigate the Platform?** (`navigation_method`, select_one, required): Main navigation pattern.
+- **Which Features Do You Use Most Often?** (`features_used`, select_multiple, optional): All regularly used features.
+- **How Would You Rate the Quality of Content on the Platform?** (`content_quality`, select_one, required): From Excellent to Poor.
+- **How Relevant Is the Content to Your Learning Goals?** (`content_relevance`, select_one, required): Very Relevant to Not at All Relevant.
+- **The Platform Helps Me Achieve My Learning Goals** (`learning_outcomes`, select_one, required): Agreement scale from Strongly Agree to Strongly Disagree.
+- **How Often Do You Complete the Sessions You Start?** (`completion_frequency`, select_one, required): Almost Always to Never.
+- **Overall, How Satisfied Are You with the Platform?** (`overall_satisfaction`, select_one, required): Five-point satisfaction scale.
+- **How Would You Rate the Usability of the Platform?** (`usability_rating`, select_one, required): From Very Easy to Very Hard.
+- **What Might Cause You to Stop Using the Platform?** (`why_quit`, select_multiple, optional): All applicable churn reasons.
+- **What Should We Improve to Make You Stay?** (`what_to_improve`, text, optional): Top suggestion in your own words.
+- **Have You Recommended This Platform to Someone?** (`has_recommended`, select_one, optional): Yes or No.
+- **Why Have You Not Recommended the Platform?** (`why_not_recommended`, select_one, optional): Reason, only if you have not recommended.
+- **Contact Email for Follow-Up** (`contact_for_followup`, email, optional): Leave blank to remain anonymous.
+- **Any Other Comments About Your Experience?** (`additional_comments`, text, optional): Free-text closing comments.
 
-* **How do you usually start a session on the platform (`survey_platform_use`)**: This question asks how you typically begin a session on the platform. Options include:
-	+ Session Start: You usually click on a session link or button.
-	+ Platform Home: You usually start on the platform's home page.
-	+ Content Page: You usually land on a specific content page.
-	+ Search Bar: You usually search for content on the platform.
-	+ Link: You usually click on a link within the platform.
-* **How do you usually find content on the platform (`survey_content_use`)**: This question asks how you usually locate content on the platform. Options include:
-	+ Content Search: You usually search for content using the search bar.
-	+ Content List: You usually browse a list of content on the platform.
-	+ Recommendations: You usually view recommendations from the platform.
-	+ Search Bar: You usually search for content using the search bar.
-* **How do you usually navigate on the platform (`survey_navigation_use`)**: This question asks how you usually move around on the platform. Options include:
-	+ Navigation Menu: You usually use the navigation menu to navigate.
-	+ Search Bar: You usually use the search bar to find content.
-	+ Content Page: You usually navigate through content pages.
-	+ Links: You usually click on links within the platform.
-* **What features do you usually use on the platform (`survey_platform_feature_use`)**: This question asks which features you usually use on the platform. Options include:
-	+ Personalization: You usually use features that adapt to your interests.
-	+ Recommendations: You usually view recommendations from the platform.
-	+ Search Bar: You usually search for content using the search bar.
-	+ Content Page: You usually view content pages.
-* **What content quality do you usually expect on the platform (`survey_content_quality_use`)**: This question asks what quality of content you usually expect on the platform. Options include:
-	+ High: You usually expect high-quality content.
-	+ Medium: You usually expect medium-quality content.
-	+ Low: You usually expect low-quality content.
-* **How relevant is the content on the platform to your learning goals (`survey_content_relevance_use`)**: This question asks how relevant you find the content on the platform to your learning goals. Options include:
-	+ Very Relevant: You usually find the content very relevant.
-	+ Somewhat Relevant: You usually find the content somewhat relevant.
-	+ Not at all: You usually do not find the content relevant.
-* **What do you think about learning outcomes on the platform (`survey_learning_outcome_use`)**: This question asks about your satisfaction with learning outcomes on the platform. Options include:
-	+ Strongly Agree: You usually strongly agree with learning outcomes.
-	+ Somewhat Agree: You usually somewhat agree with learning outcomes.
-	+ Neither Agree nor Disagree: You usually do not agree or disagree with learning outcomes.
-	+ Strongly Disagree: You usually strongly disagree with learning outcomes.
-* **How often do you complete sessions on the platform (`survey_completion_rate_use`)**: This question asks how often you complete sessions on the platform. Options include:
-	+ Almost Always: You usually complete sessions almost every time.
-	+ Often: You usually complete sessions often.
-	+ Sometimes: You usually complete sessions sometimes.
-	+ Rarely: You usually complete sessions rarely.
-* **How satisfied are you with the platform overall (`survey_satisfaction_use`)**: This question asks about your overall satisfaction with the platform. Options include:
-	+ Very Satisfied: You usually have a very positive experience.
-	+ Somewhat Satisfied: You usually have a somewhat positive experience.
-	+ Neither Satisfied nor Unsatisfied: You usually have an neutral experience.
-	+ Very Unsatisfied: You usually have a very negative experience.
-* **Do you have any additional comments or feedback (`survey_comments_use`)**: This question allows you to provide any additional comments or feedback about your experience on the platform.
-* **How would you rate the usability of our platform (`survey_improve_usability`)**: This question asks you to rate the usability of the platform. Options include:
-	+ Very Easy: You usually find the platform very easy to use.
-	+ Somewhat Easy: You usually find the platform somewhat easy to use.
-	+ Neither Easy nor Hard: You usually find the platform neither easy nor hard to use.
-	+ Somewhat Hard: You usually find the platform somewhat hard to use.
-	+ Very Hard: You usually find the platform very hard to use.
-* **Do you agree that we can improve the usability of our platform (`survey_improve_usability_reason`)**:
-	+ Improve User Experience: You usually agree that improving user experience is a priority.
-	+ Improve Features: You usually agree that improving features is a priority.
-	+ Improve Content: You usually agree that improving content is a priority.
-	+ None: You usually do not agree that any area needs improvement.
-* **Additional comments on how we can improve the platform (`survey_improve_usability_reason_comments`)**: This question allows you to provide additional comments on how we can improve the platform.
-* **Who would you contact to provide feedback (`survey_who_contact`)**: This question asks who you would contact to provide feedback on the platform.
-* **Other comments (`survey_other_comments`)**: This question allows you to provide any other comments or feedback about your experience on the platform.
-* **Have you recommended this platform to someone (`survey_recommendations`)**: This question asks whether you have recommended the platform to someone. Options include:
-	+ True: You have recommended the platform to someone.
-	+ False: You have not recommended the platform to someone.
-* **Why not recommended this platform (`survey_why_not_recommended`)**: This question asks why you have not recommended the platform. Options include:
-	+ Lack of Content: You usually do not recommend the platform due to content issues.
-	+ Lack of Features: You usually do not recommend the platform due to feature issues.
-	+ Poor User Experience: You usually do not recommend the platform due to user experience issues.
-	+ Technical Issues: You usually do not recommend the platform due to technical issues.
-	+ No Interest: You usually do not recommend the platform due to lack of interest.
-	+ Other: You usually do not recommend the platform for other reasons.
-* **How would you rate the usability of our platform (`survey_improve_usability`)**: This question asks you to rate the usability of the platform. Options include:
-	+ Very Easy: You usually find the platform very easy to use.
-	+ Somewhat Easy: You usually find the platform somewhat easy to use.
-	+ Neither Easy nor Hard: You usually find the platform neither easy nor hard to use.
-	+ Somewhat Hard: You usually find the platform somewhat hard to use.
-	+ Very Hard: You usually find the platform very hard to use.
-* **What would we need to improve to make you stay on the platform (`survey_what_we_can_improve`)**: This question asks what we would need to improve to make you stay on the platform. Please provide additional comments on this question.
-* **Who would you contact to provide feedback (`survey_who_contact`)**: This question asks who you would contact to provide feedback on the platform.
-* **Other comments (`survey_other_comments`)**: This question allows you to provide any other comments or feedback about your experience on the platform.
-* **Have you recommended this platform to someone (`survey_recommendations`)**: This question asks whether you have recommended the platform to someone. Options include:
-	+ True: You have recommended the platform to someone.
-	+ False: You have not recommended the platform to someone.
-* **Why not recommended this platform (`survey_why_not_recommended`)**: This question asks why you have not recommended the platform. Options include:
-	+ Lack of Content: You usually do not recommend the platform due to content issues.
-	+ Lack of Features: You usually do not recommend the platform due to feature issues.
-	+ Poor User Experience: You usually do not recommend the platform due to user experience issues.
-	+ Technical Issues: You usually do not recommend the platform due to technical issues.
-	+ No Interest: You usually do not recommend the platform due to lack of interest.
-	+ Other: You usually do not recommend the platform for other reasons.
-
-## Tips
-
-* Please answer each question honestly and to the best of your ability.
-* If you have any additional comments or feedback, please use the provided fields.
-* If you have any questions or concerns, please contact the platform administrators.
-* Thank you for taking the time to complete this form and provide feedback on the platform's usability!
+## Before Publishing
+This is a voluntary usability survey, not a controlled study or a measure of learning efficacy — present findings as self-reported perceptions and avoid implying statistical significance or learning-outcome certification. Keep responses anonymous by default; only contact respondents who explicitly provided an email for follow-up, and strip identifiers before sharing aggregated results. Do not collect sensitive personal data in open-text fields. If results will be published externally, obtain appropriate consent and ensure no individual can be re-identified from quoted comments.

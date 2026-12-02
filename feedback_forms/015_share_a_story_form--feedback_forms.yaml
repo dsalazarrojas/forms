@@ -1,79 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: share_a_story_form
+    title: Community Story Submission Form
     pages:
     - id: 1
-      name: social_worker_id
-      label: Social Worker Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: story
-      label: Story
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as you would like us to know you. We will only publish it if you say we may below.
       type: text
       options: []
       required: true
+    - id: 2
+      name: email_address
+      label: Email Address
+      hint: We use this to follow up about your story and confirm how it may be used. It is never published.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: feedback
-      label: Feedback
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional - only if you would rather we call than email about your story.
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: connection_to_services
+      label: Your Connection to Our Services
+      hint: Choose the option that best describes how you know our work.
+      type: select_one
+      options:
+      - I Received Services Here
+      - A Family Member Received Services Here
+      - I Am a Staff Member or Volunteer
+      - Community Partner or Supporter
+      - Other
       required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: story_title
+      label: Story Title
+      hint: Optional - give your story a short title, such as "The Home Visit That Changed Everything".
       type: text
       options: []
       required: false
     - id: 6
-      name: share
-      label: Share
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: story
+      label: Your Story
+      hint: Tell it in your own words - what happened, who helped, and what changed for you. Aim for one to five paragraphs.
+      type: text
+      options: []
       required: true
     - id: 7
-      name: date
-      label: Date
-      hint: null
+      name: experience_date
+      label: Approximate Date of Experience
+      hint: When the events in your story happened, roughly. Month and year is fine.
       type: date
       options: []
       required: false
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: categories
-      label: Categories
-      hint: null
+      name: story_themes
+      label: Story Themes
+      hint: Select every theme that fits, so editors can group stories on the website and in newsletters.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Service Experience
+      - Recovery and Progress
+      - Family Impact
+      - Staff Appreciation
+      - Community Connection
+      - Personal Journey
+      required: true
+    - id: 9
+      name: publishing_permission
+      label: How May We Share Your Story?
+      hint: We edit for length and clarity and will show you the edited version before anything goes public.
+      type: select_one
+      options:
+      - Publish Publicly With My Name
+      - Publish Publicly But Keep Me Anonymous
+      - Share Internally With Staff Only
       required: true

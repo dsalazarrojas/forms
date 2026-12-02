@@ -1,51 +1,52 @@
 inputSchema:
   type: object
   properties:
-    title: turn_over_form
+    title: Product Return Handover Form
     pages:
     - id: 1
       name: product_return_request
-      label: product_return_request
-      hint: null
+      label: Product to Return
+      hint: Name or SKU of the product you want to return, for example Wireless Headphones WH-2024
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: reason_for_return
-      label: reason_for_return
-      hint: null
+      label: Reason for Return
+      hint: Explain why you are returning it, for example wrong size, damaged in transit, or not as described
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: product_condition
-      label: product_condition
-      hint: null
+      label: Product Condition
+      hint: Select the condition that best matches the item today
       type: select_one
       options:
       - New
       - Used
       - Refurbished
       - Defective
+      - Damaged in shipping
       required: true
     - id: 4
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Customer Full Name
+      hint: Your full name as it appears on the order
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: customer_email
-      label: customer_email
-      hint: null
+      label: Customer Email
+      hint: Email where we should send return instructions and updates
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: customer_phone
-      label: customer_phone
-      hint: null
+      label: Customer Phone
+      hint: Phone number in case we need to clarify return details
       type: text
       options: []
       required: false

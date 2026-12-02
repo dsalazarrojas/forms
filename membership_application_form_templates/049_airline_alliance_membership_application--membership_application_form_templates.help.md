@@ -1,6 +1,6 @@
 # Airline Alliance Membership Application - Help Guide
 ## Purpose
-This guide is designed to assist airlines in completing the membership application form for the airline alliance of their choice. The purpose of this form is to gather essential information about your airline's current status and goals, ensuring a smooth membership application process.
+This application is completed by an airline seeking membership in a global airline alliance such as Star Alliance, SkyTeam, or Oneworld. It collects the airline's registration details, fleet and network statistics, safety certifications, financial standing, and the strategic rationale for joining, along with the authorized signatory. Alliance administrators use the submitted information to assess whether the applicant meets membership criteria before approving, deferring, or denying the application.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -15,7 +15,7 @@ To complete this form, follow these steps:
 
 * **Airline Name** (`airline_name`, text, required): This is the full name of your airline.
 *   **Airline Code** (`airline_code`, text, required): Enter your IATA code.
-*   **ICAO Code** (`icao_code`, text, required): Enter your IATA code identifier.
+*   **ICAO Code** (`icao_code`, text, required): Enter your ICAO three-letter identifier.
 *   **Country of Registration** (`country_of_registration`, text, required): Enter the country where your airline is registered.
 *   **Headquarters Address** (`headquarters_address`, text, required): Enter your main office address.
 *   **Website** (`website`, text, required): Enter your airline's website address.
@@ -50,4 +50,12 @@ To complete this form, follow these steps:
 *   **Document Types** (`document_types`, select_multiple, optional): Select the types of documents you are attaching: Financial statements, Safety certificates, Operating license, Fleet information, Route map, or Other.
 *   **Airline Authorized Signature** (`airline_signature`, text, required): Enter your digital signature.
 *   **Signatory Title** (`signature_title`, text, required): Enter your title.
-*   **Application Status** (`application_status`, select_one, required): Select your current application status: Submitted, Under review, Pending documentation, Approved, or Denied.
+* **Application Status** (`application_status`, select_one, required): Select your current application status: Submitted, Under review, Pending documentation, Approved, or Denied.
+
+## Before Publishing
+
+* **Confirm the alliance criteria are current**: Membership requirements for Star Alliance, SkyTeam, and Oneworld change over time — verify that the fleet, safety, and financial thresholds implied by this form match the alliance's published criteria before inviting airlines to apply.
+* **Correct the certification fields**: The IOSA Certified and IATA Member options must reflect verifiable statuses; require airlines to submit the current safety certificate as a supporting document, and let reviewers confirm it rather than trusting the applicant's self-reported selection.
+* **Set a clear document checklist**: The Supporting Documents and Document Types fields should map to what your review committee actually needs (financial statements, safety certificates, operating license); list required documents explicitly so applications aren't returned for missing paperwork.
+* **Define the status workflow**: Decide who changes the Application Status field and at what stage (receipt, completeness check, board review, decision), and name the single primary contact who will receive updates.
+* **Keep approval claims in scope**: Submitting this form starts a review — it does not guarantee membership. Make sure any text near the form says the alliance will evaluate the application against its criteria rather than implying automatic acceptance.

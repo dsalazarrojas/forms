@@ -1,99 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: scholarship_application_permission_form
+    title: Scholarship Application Permission Form
     pages:
     - id: 1
-      name: application_details
-      label: Application Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: applicant_name
-      label: applicant_name
-      hint: null
+      label: Full Name
+      hint: Enter your full name as it appears on official documents.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: applicant_email
-      label: applicant_email
-      hint: null
+      label: Email Address
+      hint: Enter an email address where we can contact you about your application.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: applicant_phone
+      label: Phone Number
+      hint: Optional - enter a phone number where we can reach you.
+      type: text
       options: []
       required: false
     - id: 4
-      name: applicant_phone
-      label: applicant_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: application_date
-      label: application_date
-      hint: null
+      label: Application Date
+      hint: Enter the date you submit this form.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: application_time
-      label: application_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: permissions
-      label: permissions
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 5
+      name: consent_share
+      label: I give permission for my application information to be shared with the scholarship selection committee.
+      hint: Select Yes if you agree to share your application information with the committee.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 9
-      name: permission_1
-      label: parent_permission
-      hint: null
+      required: true
+    - id: 6
+      name: consent_contact
+      label: I agree to be contacted about my application by email or phone.
+      hint: Select Yes if you agree to be contacted about your application.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: is_minor
+      label: Are you under 18 years old?
+      hint: Select Yes if you are under 18 so we know parent or guardian permission applies.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: parent_consent
+      label: Parent or Guardian Consent
+      hint: Select whether a parent or guardian gives permission for the application.
+      type: select_one
+      options:
+      - 'Yes, consent given'
+      - 'No, consent not given'
+      - Not applicable - applicant is 18 or older
+      required: true
+    - id: 9
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Optional - if a parent or guardian gives consent, enter their full name.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: permission_2
-      label: guardian_permission
-      hint: null
-      type: select_one
-      options:
-      - Option 3
-      - Option 4
-      required: false
-    - id: 11
-      name: other_permission
-      label: other_permission
-      hint: null
-      type: select_one
-      options:
-      - Option 5
-      - Option 6
-      required: false
-    - id: 12
-      name: other_permission
-      label: other_permission
-      hint: null
-      type: select_one
-      options:
-      - Option 7
-      - Option 8
+      name: notes
+      label: Additional Notes
+      hint: Optional - add any other information about this permission request.
+      type: note
+      options: []
       required: false

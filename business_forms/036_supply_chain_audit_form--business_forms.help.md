@@ -1,25 +1,31 @@
-# supply_chain_audit_form - Help Guide
+# Supply Chain Audit Form
+
 ## Purpose
-The supply_chain_audit_form is a tool for gathering information related to supply chain auditing processes.
+This form is for operations, procurement, or quality teams to document a structured audit of a supplier or internal supply chain segment. It is used before, during, or after a supplier review to capture who was audited, what was assessed, and what the compliance and risk findings were. Information collected includes supplier identity, audit scope, assessment areas, compliance status, risk rating, findings, and follow-up commitments.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Review the introduction page to understand the context and purpose of the form.
-2. Enter supplier information in the supplier_info field.
-3. In the assessment section, select all applicable options from the list.
-4. Choose the relevant compliance option.
-5. Enter detailed information about the supplier's performance in the performance field.
-6. Add any relevant notes or comments in the notes field.
+Start with the audit date, auditor name, and supplier details so the record can be traced later. Select the audit scope and check every assessment area you actually reviewed — do not check areas you did not examine. Record the compliance status and risk rating honestly, summarize findings with specific evidence, and list corrective actions with owners if required.
 
 ## Field-by-Field Explanation
-* **supplier_info** (text): Enter a brief description of the supplier, including their name, contact information, and any other relevant details.
-* **assessment** (select multiple): Evaluate the supplier's performance based on the provided options.
-* **compliance** (select one): Check the relevant compliance checkbox to indicate whether the supplier meets the required standards.
-* **performance** (text): Provide a detailed description of the supplier's performance, including any strengths or weaknesses.
-* **notes** (note): Add any additional comments or notes about the supplier, such as future actions or next steps.
+
+- **Audit Date**: When the audit took place. Use the calendar picker.
+- **Auditor Name**: Person who led or recorded the audit.
+- **Supplier Name**: Legal or trading name of the supplier.
+- **Supplier Contact Email**: Primary contact for follow-up; leave blank if not available.
+- **Audit Scope**: Which segment was audited. Choose "Full Supply Chain" only if end-to-end coverage was achieved.
+- **Areas Assessed**: Check all areas actually reviewed (sourcing, quality, inventory, delivery, ethical/environmental). Check multiple if needed.
+- **Compliance Status**: Overall finding. Use "Compliant With Minor Observations" when issues are low-risk and documented; use "Non-Compliant — Corrective Action Required" when remediation is needed.
+- **Risk Rating**: Auditor's judgment of supply chain risk from Low to Critical based on the evidence.
+- **Summary of Findings**: Concise summary of what was reviewed, what was compliant, and what gaps were found. Reference documents or lots inspected.
+- **Corrective Actions Required**: Specific actions, owners, and due dates. Write "None" if no actions are needed.
+- **Follow-Up Date**: When the corrective-action check or next audit is due.
+- **Auditor Signature**: Type your full name to confirm the record is accurate and complete.
+
+## Before publishing
+
+Tailor the scope, assessment areas, and rating scales to your actual audit standard (e.g., ISO 20400, internal SOP, or customer requirement) — this blank form does not itself certify compliance with any standard or regulation. Do not collect sensitive personal data beyond what the audit requires. Decide who may view completed audits, how long they are retained, and who signs off on corrective actions before sharing the form. If audits may support contractual or regulatory decisions, have the wording and retention policy reviewed by operations and legal stakeholders.
 
 ## Tips
-* Make sure to fill out all required fields.
-* Use the assessment and compliance sections to provide a detailed evaluation of the supplier.
-* Keep the performance and notes fields concise and clear.
-* Review the introduction page before starting the form to understand the context and purpose.
+
+- Attach or reference supporting evidence (photos, lot numbers, certificates) outside this form and keep the summary factual.
+- Use consistent definitions for Low/Medium/High/Critical across auditors so ratings are comparable over time.

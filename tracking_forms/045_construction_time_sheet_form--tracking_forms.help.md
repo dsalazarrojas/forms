@@ -38,3 +38,11 @@ To complete this form, follow these steps:
 * **Notes**: Enter any additional information.
 * **Employee Signature**: Sign and date your name in this field. (<em>Type full name as signature</em>)
 * **Supervisor Signature**: Sign and date your name in this field. (<em>Type full name as signature</em>)
+
+## Before Publishing
+
+* **Accurate hours are a wage obligation**: This form feeds payroll, so employees must enter actual hours worked, not estimated ones. Make clear on the form that the Employee Signature confirms the hours are true and correct, and that knowingly submitting false time can lead to discipline.
+* **Overtime classification needs a definition**: The Day X Overtime and Total Overtime Hours fields depend on how your company and local law define overtime (for example hours over 8 in a day or 40 in a week). Decide that rule before publishing and state it so the employee knows what counts as overtime.
+* **Totals should be verified**: The Total Regular, Total Overtime, and Total Hours fields are filled in by the employee. If your system cannot auto-calculate them, tell the employee to double-check the sums, and have the supervisor verify them against the daily entries before submitting to payroll.
+* **Supervisor approval is a control step**: The Supervisor Signature should confirm the listed hours were actually worked. Keep that field mandatory so no time sheet reaches payroll without an approver.
+* **Leave and per-diem fields vary by policy**: Vacation, sick, holiday, and per-diem hours only apply if your company offers those benefits. If you do not offer one of them, remove that field rather than leaving it ambiguous.

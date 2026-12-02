@@ -1,68 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: miller_travel_group_new_client_information
+    title: Miller Travel Group New Client Information
     pages:
     - id: 1
-      name: travel_client_info
-      label: Client Information
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: travel_type
-      label: travel_type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: travel_dates
-      label: travel_dates
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: travel_duration
-      label: travel_duration
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: client_phone_number
-      label: client_phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: client_email
-      label: client_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: special_requests
-      label: special_requests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: travel_notes
-      label: travel_notes
-      hint: null
+      name: introduction
+      label: About This Form
+      hint: Welcome to Miller Travel Group. Please provide your contact details and the basic outline of your upcoming trip so a travel advisor can get in touch and start planning your itinerary.
       type: note
       options: []
       required: false
-    - id: 9
+    - id: 2
+      name: client_full_name
+      label: Full Name
+      hint: Enter your first and last name as it appears on your travel documents.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: client_email
+      label: Email Address
+      hint: Enter the email address where you would like to receive quotes and booking confirmations.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: client_phone_number
+      label: Phone Number
+      hint: Enter your phone number including the country code, so your travel advisor can reach you directly.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: travel_type
-      label: travel_type
-      hint: null
+      label: Preferred Travel Type
+      hint: Select the main mode of travel you are planning for this trip.
       type: select_one
       options:
       - Flight
@@ -71,31 +43,52 @@ inputSchema:
       - Bus
       - Other
       required: true
-    - id: 10
+    - id: 6
       name: travel_destination
-      label: travel_destination
-      hint: null
+      label: Travel Destination
+      hint: Enter the city, region, or country you are traveling to.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: travel_start_date
+      label: Travel Start Date
+      hint: Enter the date your trip begins.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: travel_end_date
+      label: Travel End Date
+      hint: Enter the date your trip ends.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: travel_arrival_time
+      label: Arrival Time
+      hint: Optional. Enter your estimated arrival time if you already have transport booked.
+      type: time
+      options: []
+      required: false
+    - id: 10
+      name: traveler_count
+      label: Number of Travelers
+      hint: Enter the total number of people traveling, including yourself.
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: special_requests
+      label: Special Requests
+      hint: Optional. Tell us about any special requirements such as dietary needs, accessibility, or seating preferences.
       type: text
       options: []
       required: false
-    - id: 11
-      name: travel_start_date
-      label: travel_start_date
-      hint: null
-      type: date
-      options: []
-      required: true
     - id: 12
-      name: travel_end_date
-      label: travel_end_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: travel_arrival_time
-      label: travel_arrival_time
-      hint: null
-      type: time
+      name: travel_notes
+      label: Additional Notes
+      hint: Optional. Share any other details that will help us plan your trip.
+      type: text
       options: []
       required: false

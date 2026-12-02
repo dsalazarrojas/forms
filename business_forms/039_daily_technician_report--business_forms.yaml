@@ -1,196 +1,130 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
     title: Daily Technician Report
     pages:
     - id: 1
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: technician_name
+      label: Technician name
+      hint: Enter the full name of the technician completing this report.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: end_date
-      label: End Date
-      hint: null
+      name: report_date
+      label: Report date
+      hint: Choose the date the work was performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: technician
-      label: Technician
-      hint: null
-      type: text
+      name: start_time
+      label: Shift or start time
+      hint: Record the time the shift or first task began.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 4
-      name: maintenance_task
-      label: Maintenance Task
-      hint: null
+      name: work_location
+      label: Work location
+      hint: Enter the site, facility, or client location where the work was performed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      name: task_type
+      label: Task type
+      hint: Choose the category that best describes the work performed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Preventative maintenance
+      - Corrective repair
+      - Installation
+      - Inspection
+      - Emergency callout
+      - Other
+      required: true
+    - id: 6
+      name: task_description
+      label: Task description
+      hint: Describe the tasks and jobs performed during the day.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
+      name: equipment_serviced
+      label: Equipment serviced
+      hint: Enter the equipment unit, asset tag, or machine worked on, if any.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: subcategory
-      label: Subcategory
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: location
-      label: Location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: equipment_id
-      label: Equipment ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: equipment_type
-      label: Equipment Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
       name: serial_number
-      label: Serial Number
-      hint: null
+      label: Serial number
+      hint: Enter the equipment serial number if available.
       type: text
       options: []
       required: false
+    - id: 9
+      name: parts_used
+      label: Parts and materials used
+      hint: List any parts or materials used, including quantities.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: hours_worked
+      label: Hours worked
+      hint: Enter the total hours worked for this shift or job.
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: work_completed
+      label: Work completion status
+      hint: Choose the status that reflects how much of the work was finished.
+      type: select_one
+      options:
+      - Completed
+      - Partially completed
+      - Deferred
+      - Unable to complete
+      required: true
+    - id: 12
+      name: issues_found
+      label: Issues or defects found
+      hint: Describe any faults, defects, or problems discovered during the work.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: follow_up_needed
+      label: Follow-up needed
+      hint: Select Yes if further work, a return visit, or a repair order is required.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: model
-      label: Model
-      hint: null
+      name: safety_observations
+      label: Safety observations
+      hint: Note any hazards, near misses, or incidents observed and how they were handled.
       type: text
       options: []
       required: false
     - id: 15
-      name: prophets
-      label: Prophets
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: reviewer_name
+      label: Reviewer name
+      hint: Enter the name of the supervisor or lead reviewing this report.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: location_id
-      label: Location ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: technician
-      label: Technician
-      hint: null
+      name: additional_notes
+      label: Additional notes
+      hint: Add any other details relevant to the day's work or next steps.
       type: text
-      options: []
-      required: false
-    - id: 18
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: Notes
-      hint: null
-      type: note
       options: []
       required: false

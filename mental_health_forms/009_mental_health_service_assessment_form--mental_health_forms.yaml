@@ -12,231 +12,139 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_service_assessment_form
+    title: Mental Health Service Needs Assessment
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Full name of the client being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: mental_status
-      label: mental_status
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
+      name: client_reference
+      label: Client Reference Number
+      hint: The client's unique reference or ID used by your organization.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: treatment_goals
-      label: treatment_goals
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Name of the professional completing this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: service_history
-      label: service_history
-      hint: null
+      name: assessor_role
+      label: Assessor Role
+      hint: Your role or license type, for example psychologist, social worker, or counselor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: mental_health_professional
-      label: mental_health_professional
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
+      name: assessment_date
+      label: Assessment Date
+      hint: The date the assessment is completed.
+      type: date
+      options: []
       required: true
     - id: 6
-      name: mental_health_service
-      label: mental_health_service
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
+      name: presenting_concerns
+      label: Presenting Concerns
+      hint: Summarize the client's current concerns, symptoms, or reasons for seeking services.
+      type: text
+      options: []
       required: true
     - id: 7
-      name: service_frequency
-      label: service_frequency
-      hint: null
+      name: mental_status
+      label: Overall Mental Status
+      hint: Select the descriptor that best reflects the client's current presentation.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Stable
+      - Mild Distress
+      - Moderate Distress
+      - Severe Distress
+      - Crisis
       required: true
     - id: 8
-      name: service_duration
-      label: service_duration
-      hint: null
-      type: select_one
+      name: recommended_services
+      label: Recommended Services
+      hint: Select all services you are recommending for this client.
+      type: select_multiple
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Individual Therapy
+      - Group Therapy
+      - Medication Management
+      - Crisis Intervention
+      - Case Management
+      - Psychoeducation
       required: true
     - id: 9
-      name: treatment_goals_2
-      label: treatment_goals_2
-      hint: null
-      type: select_multiple
+      name: service_frequency
+      label: Service Frequency
+      hint: How often the client should receive services.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - Weekly
+      - Biweekly
+      - Monthly
+      - As Needed
+      required: true
     - id: 10
-      name: assessment_form
-      label: assessment_form
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: service_duration
+      label: Expected Service Duration
+      hint: The expected length of the treatment period.
+      type: select_one
+      options:
+      - Under 3 Months
+      - 3 to 6 Months
+      - 6 to 12 Months
+      - More Than 12 Months
+      required: true
     - id: 11
-      name: client_goals
-      label: client_goals
-      hint: null
+      name: treatment_goals
+      label: Treatment Goals
+      hint: Describe the goals the client and clinician agree on for treatment.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: service_history
+      label: Service History
+      hint: Note any relevant prior mental health services the client has received.
       type: text
       options: []
       required: false
-    - id: 12
-      name: assessment_frequency
-      label: assessment_frequency
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
     - id: 13
-      name: assessment_duration
-      label: assessment_duration
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
-    - id: 14
-      name: follow_up_plan
-      label: follow_up_plan
-      hint: null
+      name: support_system
+      label: Support System
+      hint: Briefly describe family, community, or other supports available to the client.
       type: text
       options: []
+      required: false
+    - id: 14
+      name: assessment_frequency
+      label: Reassessment Frequency
+      hint: How often the client's progress should be reassessed.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - At Treatment Milestones
       required: false
     - id: 15
-      name: mental_status_2
-      label: mental_status_2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
+      name: follow_up_plan
+      label: Follow-Up Plan
+      hint: Describe the planned next steps after this assessment.
+      type: text
+      options: []
+      required: false
     - id: 16
-      name: service_type
-      label: service_type
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
-    - id: 17
-      name: mental_health_service_2
-      label: mental_health_service_2
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 18
-      name: treatment_plan
-      label: treatment_plan
-      hint: null
+      name: clinician_notes
+      label: Clinician Notes
+      hint: Additional observations or recommendations that are not captured above.
       type: text
       options: []
       required: false
-    - id: 19
-      name: treatment_plan_2
-      label: treatment_plan_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: mental_status_2
-      label: mental_status_2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
-    - id: 21
-      name: assessment_form_2
-      label: assessment_form_2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
-    - id: 22
-      name: service_frequency_2
-      label: service_frequency_2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
-    - id: 23
-      name: mental_health_service_2
-      label: mental_health_service_2
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 24
-      name: assessment_frequency_2
-      label: assessment_frequency_2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
-    - id: 25
-      name: service_duration_2
-      label: service_duration_2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true

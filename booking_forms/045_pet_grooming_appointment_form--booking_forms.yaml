@@ -12,81 +12,120 @@
 inputSchema:
   type: object
   properties:
-    title: pet_grooming_appointment_form
+    title: Pet Grooming Appointment Form
     pages:
     - id: 1
-      name: pet_owner_info
-      label: pet_owner_info
-      hint: null
+      name: owner_name
+      label: Owner Full Name
+      hint: Your full name as the primary contact for this appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pet_type
-      label: pet_type
-      hint: null
-      type: select_one
-      options:
-      - Pet
-      - Dog
-      - Cat
-      required: false
+      name: phone
+      label: Phone Number
+      hint: Best number to confirm or reschedule the appointment.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: service_type
-      label: service_type
-      hint: null
-      type: select_one
-      options:
-      - Haircut
-      - Nails
-      - Bath
+      name: email
+      label: Email Address
+      hint: For appointment confirmation and reminders. We do not share your email.
+      type: email
+      options: []
       required: false
     - id: 4
-      name: appointment_time
-      label: appointment_time
-      hint: null
-      type: time
+      name: pet_name
+      label: Pet Name
+      hint: Name your pet responds to, as you would like it noted on the appointment card.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: appointment_date
-      label: appointment_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: pet_type
+      label: Pet Type
+      hint: Select the species you are bringing in.
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Small Animal (Rabbit, Guinea Pig, etc.)
+      - Other
+      required: true
     - id: 6
-      name: owner_contact
-      label: owner_contact
-      hint: null
+      name: pet_breed
+      label: Breed
+      hint: e.g., Labrador, Persian, Miniature Poodle — helps us estimate time and coat needs.
       type: text
       options: []
       required: false
     - id: 7
-      name: pet_info
-      label: pet_info
-      hint: null
+      name: pet_age_weight
+      label: Pet Age and Weight
+      hint: Approximate age and weight, e.g., '3 years, 18 lbs'. Helps with handling and product sizing.
       type: text
       options: []
       required: false
     - id: 8
-      name: pet_owner_relationship
-      label: pet_owner_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: service_type
+      label: Service Requested
+      hint: Choose the main grooming service you would like to book.
+      type: select_one
+      options:
+      - Full Groom (Bath, Haircut, Nails, Ears)
+      - Bath and Brush Only
+      - Nail Trim or Grind Only
+      - De-Shedding Treatment
+      - Puppy or Kitten Intro Groom
+      required: true
     - id: 9
-      name: pet_name
-      label: pet_name
-      hint: null
-      type: text
-      options: []
+      name: add_ons
+      label: Add-On Services
+      hint: Select any extras you would like. Leave blank if none.
+      type: select_multiple
+      options:
+      - Teeth Brushing
+      - Flea Treatment
+      - Anal Gland Expression
+      - Specialty Shampoo (Sensitive / Medicated)
+      - Paw Balm Treatment
       required: false
     - id: 10
-      name: service_details
-      label: service_details
-      hint: null
+      name: appointment_date
+      label: Preferred Appointment Date
+      hint: Choose your first-choice date. We will confirm availability by phone or email.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: appointment_time
+      label: Preferred Appointment Time
+      hint: First-choice time slot. You can note a second choice in the comments.
+      type: time
+      options: []
+      required: false
+    - id: 12
+      name: medical_notes
+      label: Medical or Behavioral Notes
+      hint: Allergies, skin conditions, medications, anxiety, bite history, or anything your groomer should know for safe handling.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: vaccination_current
+      label: Vaccinations Up to Date?
+      hint: Many salons require proof of current rabies and bordetella for dogs. Answer honestly.
+      type: select_one
+      options:
+      - Yes, Vaccinations Are Current
+      - Not Current — Will Provide Update Before Visit
+      - Unsure
+      required: false
+    - id: 14
+      name: special_instructions
+      label: Special Instructions
+      hint: Coat length preference, products to avoid, pickup instructions, or alternative date and time.
       type: text
       options: []
       required: false

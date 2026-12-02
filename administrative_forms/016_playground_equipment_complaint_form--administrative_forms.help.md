@@ -1,34 +1,35 @@
-# playground_equipment_complaint_form - Help Guide
+# Playground Equipment Safety Complaint Form — Help Guide
+
 ## Purpose
-This form is designed to collect information about complaints related to playground equipment. The purpose of this form is to gather details about problems or issues users experience with playground equipment, such as broken or damaged items, and to report them to the relevant authorities.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form lets parents, caregivers, and community members report a safety concern with playground equipment so parks staff can inspect and repair it. It is used by the public to flag hazards and by maintenance teams to prioritize work. It collects the playground location, the type of equipment, a description of the problem, the current condition and urgency, the observation date, and optional contact information for follow-up.
 
-1. Enter your name and contact information in the "User Information" field.
-2. Describe the problem with the equipment in the "Problem with Equipment" field.
-3. Provide a detailed description of the issue in the "Description of Problem" field.
-4. Choose the date you reported the issue in the "Report Date" field.
-5. Specify the location where the equipment is currently located in the "Equipment Location" field.
-6. Select the type of equipment that is experiencing the problem from the options provided in the "Equipment Type" field.
-7. Indicate the current condition of the equipment in the "Equipment Condition" field.
-8. Attach any photos or videos that demonstrate the issue in the "Attach Photos" field.
-9. Once you have completed all the necessary fields, click the "Submit" button to submit your complaint.
+## How to Complete This Form
+
+1. Enter your name and a contact method if you want follow-up; you may remain anonymous.
+2. Identify the playground by park name and address and select the type of equipment involved.
+3. Describe the problem, its hazard, and when you observed it, then choose the condition and urgency that best match.
+4. Note any photos you have and add other details that would help crews locate the equipment.
 
 ## Field-by-Field Explanation
 
-* **User Information (text)** (Required/Optional): Enter your name and contact information so that we can get in touch with you to follow up on your complaint.
-* **Problem with Equipment (text)** (Required/Optional): Describe the problem you are experiencing with the equipment, such as a broken or damaged item.
-* **Description of Problem (text)** (Required/Optional): Provide a detailed description of the issue, including any relevant details or circumstances surrounding the problem.
-* **Report Date (date)** (Required/Optional): Choose the date you reported the issue, as this will help us track the timeline of your complaint.
-* **Equipment Location (text)** (Required/Optional): Specify the location where the equipment is currently located, such as a specific playground or park.
-* **Equipment Type (text)** (Required/Optional): Select the type of equipment that is experiencing the problem from the options provided.
-* **Equipment Condition (select_one)** (Required/Optional): Choose the current condition of the equipment, such as Broken, Damaged, or Intact.
-* **Attach Photos (text)** (Required/Optional): Attach any photos or videos that demonstrate the issue, such as photos of the damaged equipment.
-* **Submit (text)** (Required/Optional): Once you have completed all the necessary fields, click this button to submit your complaint.
+* **Your Name** (`reporter_name`, text, required): For follow-up; write Anonymous if you prefer not to be identified.
+* **Contact Email or Phone** (`reporter_contact`, text, optional): How staff can reach you about the repair — leave blank if anonymous.
+* **Playground Location** (`playground_location`, text, required): Park name, address, or nearest intersection.
+* **Equipment Type** (`equipment_type`, select_one, required): Swing set, slide, climbing structure, seesaw/spring rider, monkey bars, or Other.
+* **Description of the Problem** (`problem_description`, text, required): What is wrong, when noticed, and the hazard it creates.
+* **Current Condition** (`equipment_condition`, select_one, required): Broken, Damaged, Wear and tear, or Other.
+* **How Urgent Is This?** (`hazard_level`, select_one, required): Immediate danger, needs repair soon, or minor.
+* **Date You Observed the Issue** (`report_date`, date, required): When you saw the problem.
+* **Photo Reference** (`photo_reference`, text, optional): Description of any photos; upload via the channel staff directs.
+* **Additional Details** (`additional_details`, text, optional): Anything else to help crews locate and fix the issue.
 
 ## Tips
-* Please be as descriptive as possible when filling out the form, especially in the "Description of Problem" field.
-* Attach photos or videos that clearly demonstrate the issue, such as before and after photos of the damage.
-* If you are reporting a problem with multiple equipment items, please fill out the form for each item separately.
-* If you are unsure about any of the fields, feel free to contact us and we will be happy to assist you.
+
+* Be specific about location — "north side, second swing from the left" is more useful than "the swings."
+* If the equipment poses an immediate danger, also alert on-site staff or the parks department by phone; do not rely solely on a form submission.
+* One form per equipment item keeps work orders clear and trackable.
+
+## Before Publishing
+
+This form collects safety reports; it does not guarantee an immediate repair or that the playground will be closed. Tell submitters how reports are reviewed, how quickly urgent hazards are triaged, and how they will be notified of the outcome. Do not require photos that show children, and avoid storing images of minors if your system uploads them. Route immediate-danger reports to an on-call contact rather than a general inbox, and make clear that this is not an emergency service — direct life-threatening situations to emergency services. Store contact information only for the follow-up purpose stated in your privacy notice and remove placeholder park names before publishing.

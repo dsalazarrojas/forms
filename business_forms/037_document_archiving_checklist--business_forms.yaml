@@ -1,88 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: document_archiving_checklist
+    title: Document Archiving Checklist
     pages:
     - id: 1
-      name: document_type
-      label: Document Type
-      hint: null
-      type: select_multiple
-      options:
-      - document-type
-      - Other
+      name: document_title
+      label: Document Title
+      hint: Exact title or file name of the document being archived.
+      type: text
+      options: []
       required: true
     - id: 2
+      name: document_type
+      label: Document Type
+      hint: Category that best describes the document.
+      type: select_one
+      options:
+      - Contract or Agreement
+      - Financial Record
+      - HR or Personnel Record
+      - Project or Technical File
+      - Correspondence
+      - Other
+      required: true
+    - id: 3
       name: date_archived
       label: Date Archived
-      hint: null
+      hint: Date the document was placed in the archive.
       type: date
       options: []
       required: true
-    - id: 3
-      name: storage_location
-      label: Storage Location
-      hint: null
-      type: select_one
-      options:
-      - storage-location
-      - Other
-      required: true
     - id: 4
-      name: retention_period
-      label: Retention Period
-      hint: null
-      type: number
+      name: archived_by
+      label: Archived By
+      hint: Full name of the person who archived the document.
+      type: text
       options: []
       required: true
     - id: 5
-      name: access_restrictions
-      label: Access Restrictions
-      hint: null
+      name: storage_location
+      label: Storage Location
+      hint: Where the archived copy is kept.
       type: select_one
       options:
-      - access-restrictions
+      - Physical Filing Room
+      - Off-Site Storage
+      - Company Drive or SharePoint
+      - Cloud Archive
       - Other
       required: true
     - id: 6
       name: storage_media
       label: Storage Media
-      hint: null
+      hint: Format in which the archived copy is stored.
       type: select_multiple
       options:
-      - storage-media
-      - Other
+      - Paper Original
+      - Scanned PDF
+      - Electronic File
+      - Microfilm or Microfiche
       required: false
     - id: 7
-      name: document_status
-      label: Document Status
-      hint: null
-      type: select_one
-      options:
-      - document-status
-      - Other
+      name: retention_period_value
+      label: Retention Period
+      hint: Number of units to retain (e.g., 7 for 7 years).
+      type: number
+      options: []
       required: true
     - id: 8
       name: retention_period_unit
       label: Retention Period Unit
-      hint: null
+      hint: Unit for the retention period above.
       type: select_one
       options:
-      - days
-      - months
-      - years
+      - Days
+      - Months
+      - Years
       required: true
     - id: 9
       name: retention_start_date
       label: Retention Start Date
-      hint: null
+      hint: Date from which the retention clock starts.
       type: date
       options: []
       required: true
     - id: 10
-      name: access_restrictions_other
-      label: Other Access Restriction
-      hint: null
-      type: note
+      name: access_restrictions
+      label: Access Restrictions
+      hint: Who may access this archived document.
+      type: select_one
+      options:
+      - Open to All Staff
+      - Restricted — Management Only
+      - Restricted — Legal and Compliance Only
+      - Confidential — Named Individuals Only
+      required: true
+    - id: 11
+      name: access_restriction_details
+      label: Access Restriction Details
+      hint: If restricted, list authorized roles or names; otherwise write None.
+      type: text
       options: []
+      required: false
+    - id: 12
+      name: document_status
+      label: Document Status
+      hint: Current state of the document in the archive.
+      type: select_one
+      options:
+      - Active
+      - Archived
+      - Superseded
+      - Pending Destruction Review
       required: true

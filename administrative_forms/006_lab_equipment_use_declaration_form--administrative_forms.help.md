@@ -1,48 +1,32 @@
-# lab_equipment_use_declaration_form - Help Guide
+# Lab Equipment Use Declaration Form
+
 ## Purpose
-The lab equipment use declaration form is used to declare the use of lab equipment in a laboratory setting. This form helps to track the usage and maintenance of lab equipment, ensuring that it is used correctly and safely.
+
+This form records a single use of laboratory equipment for traceability, maintenance planning, and safety compliance. It is used by students, technicians, and researchers to declare who used which instrument, when, for what purpose, and in what condition it was left. Supervisors and lab managers use the records to schedule calibration, track training, and follow up on issues.
 
 ## How To Complete This Form
 
-To complete this form, please follow the instructions below:
-
-1. Complete each page of the form, ensuring that all required fields are filled in.
-2. For each field, enter the required information as instructed.
-3. Review your answers for accuracy and completeness before submitting the form.
+Enter your name and email, the equipment name and ID, and the date and time of your session. Describe the purpose of use and select the procedure types and your safety-training status. Note the condition before and after use honestly, add any observations in the notes, type your legal name as your signature, and submit one form per session. If you are not yet authorized for independent use, coordinate with your supervisor before operating.
 
 ## Field-by-Field Explanation
 
-* **lab_equipment_use_declaration_form_1** (`text`, required: false): Enter a brief description of the lab equipment.
-* **lab_equipment_use_declaration_form_2** (`number`, required: true): Enter the usage frequency of the lab equipment (e.g., daily, weekly, monthly).
-* **lab_equipment_use_declaration_form_3** (`number`, required: true): Enter the number of users who use the lab equipment.
-* **lab_equipment_use_declaration_form_4** (`select_one`, required: true):
-	+ Select one of the options to specify the type of lab equipment (e.g., microscope, spectrophotometer, etc.).
-* **lab_equipment_use_declaration_form_5** (`time`, required: false): Enter the duration of use (e.g., hours, minutes, etc.).
-* **lab_equipment_use_declaration_form_6** (`note`, required: false): Enter any additional comments or notes about the lab equipment.
-* **lab_equipment_use_declaration_form_7** (`email`, required: true): Enter the email address of the person responsible for the lab equipment.
-* **lab_equipment_use_declaration_form_8** (`text`, required: false): Enter any other relevant information about the lab equipment.
-* **lab_equipment_use_declaration_form_9** (`date`, required: true): Enter the date of the last calibration or maintenance of the lab equipment.
-* **lab_equipment_use_declaration_form_10** (`select_multiple`, required: false):
-	+ Select multiple options to specify the types of experiments or procedures performed with the lab equipment.
-* **lab_equipment_use_declaration_form_11** (`select_one`, required: false):
-	+ Select one of the options to specify the type of maintenance required for the lab equipment (e.g., calibration, replacement, etc.).
-* **lab_equipment_use_declaration_form_12** (`text`, required: false): Enter any other relevant information about the lab equipment.
-* **lab_equipment_use_declaration_form_13** (`time`, required: false): Enter the expected duration of use for the lab equipment.
-* **lab_equipment_use_declaration_form_14** (`select_multiple`, required: true):
-	+ Select multiple options to specify the types of risks associated with the lab equipment (e.g., electrical shock, heat, etc.).
-* **lab_equipment_use_declaration_form_15** (`select_one`, required: true):
-	+ Select one of the options to specify the type of safety training required for the lab equipment (e.g., electrical, chemical, etc.).
-* **lab_equipment_use_declaration_form_16** (`date`, required: false): Enter the expected date of next calibration or maintenance.
-* **lab_equipment_use_declaration_form_17** (`text`, required: false): Enter any other relevant information about the lab equipment.
-* **lab_equipment_use_declaration_form_18** (`select_multiple`, required: false):
-	+ Select multiple options to specify the types of experiments or procedures performed with the lab equipment.
-* **lab_equipment_use_declaration_form_19** (`select_one`, required: true):
-	+ Select one of the options to specify the type of safety inspection required for the lab equipment (e.g., weekly, monthly, etc.).
-* **lab_equipment_use_declaration_form_20** (`number`, required: true): Enter the number of people trained on the lab equipment.
-* **lab_equipment_use_declaration_form_21** (`text`, required: false): Enter any other relevant information about the lab equipment.
-* **lab_equipment_use_declaration_form_22** (`date`, required: true): Enter the date of the last safety inspection.
-* **lab_equipment_use_declaration_form_23** (`note`, required: false): Enter any additional comments or notes about the lab equipment.
-* **lab_equipment_use_declaration_form_24** (`select_one`, required: true):
-	+ Select one of the options to specify the type of documentation required for the lab equipment (e.g., manual, certification, etc.).
-* **lab_equipment_use_declaration_form_25** (`select_multiple`, required: true):
-	+ Select multiple options to specify the types of risks associated with the lab equipment (e.g., electrical shock, heat, etc.).
+* **Lab Equipment Use Declaration** (note): Header — one submission per equipment session.
+* **Your Full Name** (text, required): Legal name of the operator.
+* **Email Address** (email, required): Institutional email for maintenance or training follow-up.
+* **Equipment Name** (text, required): Name as it appears on the instrument label.
+* **Equipment ID** (text, optional): Asset or inventory number if your lab assigns one.
+* **Date of Use** (date, required): Day the session occurred or is scheduled.
+* **Time of Use** (time, optional): Session start time.
+* **Duration** (text, optional): Approximate length (e.g., "1.5 hours").
+* **Purpose of Use** (text, required): Brief experiment or task description.
+* **Procedure Type** (select_multiple, optional): Check all that apply to this session.
+* **Safety Training Status** (select_one, required): Choose one. If supervised-only, ensure a qualified person is present.
+* **Supervisor or Lab Manager Name** (text, optional): Authorizing person if supervision was required.
+* **Condition Before Use** (select_multiple, optional): What you noticed before starting.
+* **Condition After Use** (select_one, required): Choose one summary of how you left the equipment.
+* **Additional Notes** (text, optional): Issues, consumables used, or handoff details.
+* **Your Signature** (text, required): Type your full legal name to attest safe and truthful use.
+
+## Before Publishing
+
+This form supports traceability — it does not replace hands-on safety training, equipment certification, or required inspections. Ensure users have completed the lab's safety training for each instrument before granting access, and keep training records separate. Use this data for scheduling calibration and maintenance but do not treat a typed name as a legally binding signature unless your institution's policy explicitly allows it. Require immediate verbal and written reporting of damage, contamination, or safety incidents outside this form, restrict access to the records to authorized staff, and retain declarations for the period your safety management plan or regulator requires. Adapt hazard language to the actual risks of the equipment in your lab.

@@ -1,28 +1,36 @@
-# smart_meter_remote_monitoring_consent_form - Help Guide
-## Purpose
+# Smart Meter Remote Monitoring Consent Form — Help Guide
 
-This form is used to collect remote monitoring consent from customers, ensuring that both the customer and the utility provider are aware of and agree to monitor the customer's utility usage.
+## Purpose
+Utility customers use this form to decide exactly which smart meter functions may run on their service — automatic readings, outage alerts, remote connect/disconnect, time-of-use billing, and anomaly alerts. It records your choice of how detailed the transmitted usage data should be, explains how the utility uses that data, and captures your explicit consent or refusal. The utility keeps it as proof of informed consent for remote monitoring.
 
 ## How To Complete This Form
-
-1. Fill out the form completely and accurately, ensuring all required fields are filled out.
-2. Provide your name and address in the "Customer Name" and "Customer Address" fields.
-3. Identify your utility provider in the "Utility Provider" field.
-4. Enter the start and end dates for monitoring in the "Monitor Start Date" and "Monitor End Date" fields, if applicable.
-5. Sign and date the form in the "Customer Signature" and "Utility Provider Signature" fields.
-6. Choose "Yes" or "No" to indicate your agreement to monitor your utility usage in the "Monitor Agreement" field.
-7. Optional: Provide a brief explanation for your monitor agreement decision in the "Monitor Agreement Explain" field.
-8. If necessary, add any additional notes in the "Utility Notes" field.
+1. Enter your **Full Name**, **Service Address**, **Account Number**, and **Utility Provider Name**.
+2. Optionally add a **Contact Email** and **Phone Number** for confirmations and alerts.
+3. Check every function under **Remote Functions to Enable** that you want activated.
+4. Choose your preferred **Usage Data Detail Level** — daily totals protect privacy most; 15-minute data enables the most features.
+5. Read **How Your Usage Data Is Used**, then answer the **Consent to Collect and Transmit Usage Data** question.
+6. Decide whether to receive **Program Offers and Energy Tips**.
+7. Review **Your Right to Withdraw Consent**, add any **Notes**, then sign with your legal name and enter the **Date Signed**.
 
 ## Field-by-Field Explanation
+- **Customer Full Name (required)**: The account holder giving or withholding consent.
+- **Service Address (required)**: Identifies the premises where the meter is installed.
+- **Utility Account Number (required)**: Links this consent to your exact meter and account.
+- **Utility Provider Name (required)**: The company operating the meter.
+- **Contact Email / Phone Number (optional)**: Enrollment confirmation, outage notices, and follow-up questions.
+- **Remote Functions to Enable (required, choose all that apply)**: The specific functions you authorize; anything unchecked stays off.
+- **Usage Data Detail Level (required)**: 15-minute intervals, hourly readings, or daily totals only.
+- **How Your Usage Data Is Used (informational)**: Billing, reliability, maintenance, voluntary programs; no sale of data; disclosure limited per the utility's privacy policy.
+- **Consent to Collect and Transmit Usage Data (required)**: Your yes/no decision on automatic readings; declining means manual meter reads are scheduled instead.
+- **Program Offers and Energy Tips (required)**: Controls whether usage-based marketing and suggestions are sent to you.
+- **Your Right to Withdraw Consent (informational)**: How to revoke later and what revocation does and does not affect.
+- **Additional Notes (optional)**: Meter-access instructions or questions.
+- **Customer Signature / Date Signed (required)**: Typing your legal name signs this consent.
 
-* **Customer Name** (text, required): Enter your full name as it appears on your identification.
-* **Customer Address** (text, optional): Enter your address, including street address, city, state, and zip code.
-* **Utility Provider** (text, required): Identify your utility provider (e.g., electricity, gas, water).
-* **Monitor Start Date** (date, optional): Enter the start date for monitoring, if applicable.
-* **Monitor End Date** (date, optional): Enter the end date for monitoring, if applicable.
-* **Customer Signature** (note, required): Sign and date this section to indicate your agreement to monitor.
-* **Utility Provider Signature** (note, required): Sign and date this section to indicate your agreement to monitor.
-* **Monitor Agreement** (select_one, required): Choose "Yes" to indicate your agreement to monitor your utility usage.
-* **Monitor Agreement Explain** (text, optional): Briefly explain your decision for monitoring or lack thereof.
-* **Utility Notes** (text, optional): Add any additional comments or notes regarding the form or your agreement.
+## Tips
+* If you opt out of automatic readings, expect periodic manual reads and estimated bills between visits.
+* Time-of-use programs can shift what you pay by hour — review current rates before enabling that function.
+* Keep your confirmation email or reference number with your utility paperwork in case settings need correcting later.
+
+## Before Publishing
+Have regulatory and privacy counsel review this template before deployment: smart meter data practices are regulated differently across jurisdictions — some regulators set specific consent language, opt-out procedures, data-retention limits, or granularity rules, and the utility's filed tariffs may govern which functions can be disabled at all. Confirm the data-use summary matches your actual published privacy policy word for word on the key points, since customers will rely on it. Make sure staff can honor the withdrawal process described here within the promised timeframe, and never present this form as affecting emergency service restoration or meter access rights that law reserves to the utility. This form records customer consent only — it does not modify service agreements, rates, or disconnection policies.

@@ -1,182 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: headcountRequisitionForm
+    title: Headcount Requisition Form
     pages:
     - id: 1
       name: company
-      label: company
-      hint: null
+      label: Company or Business Unit
+      hint: The company or business unit making the hiring request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: number_of_employees_needed
-      label: number_of_employees_needed
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: number_of_employees_currently_hired
-      label: number_of_employees_currently_hired
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
       name: department
-      label: department
-      hint: null
+      label: Department
+      hint: The department that needs the additional headcount.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: The title of the position you are requesting approval to fill.
       type: text
+      options: []
+      required: true
+    - id: 4
+      name: positions_needed
+      label: Number of Positions Requested
+      hint: How many employees you are requesting approval to hire for this role.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: current_team_size
+      label: Current Team Size
+      hint: The current number of employees in the department or team, if known.
+      type: number
       options: []
       required: false
     - id: 6
-      name: salary
-      label: salary
-      hint: null
+      name: proposed_salary
+      label: Proposed Salary or Range
+      hint: The base salary or compensation range you have in mind for the position.
       type: number
       options: []
       required: false
     - id: 7
-      name: reason_for_request
-      label: reason_for_request
-      hint: null
-      type: text
-      options: []
+      name: employment_type
+      label: Employment Type
+      hint: Select whether the position should be permanent or temporary.
+      type: select_one
+      options:
+      - Full-time
+      - Part-time
+      - Contract
+      - Temporary
       required: false
     - id: 8
-      name: additional_comments
-      label: additional_comments
-      hint: null
+      name: reason_for_request
+      label: Reason for Request
+      hint: Explain why the additional headcount is needed, such as workload, growth, or replacing a departure.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: submitted_to
-      label: submitted_to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: date_submitted
-      label: date_submitted
-      hint: null
+      name: requested_start_date
+      label: Requested Start Date
+      hint: When the position needs to be filled, if you have a target date.
       type: date
       options: []
       required: false
+    - id: 10
+      name: requester_name
+      label: Requester Name
+      hint: Your name, so the approver knows who submitted the request.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: requester_email
+      label: Requester Email
+      hint: Your work email, used to send the approval decision.
+      type: email
+      options: []
+      required: true
     - id: 12
-      name: time_submitted
-      label: time_submitted
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: confirm_submission
-      label: confirm_submission
-      hint: null
-      type: select_one
-      options:
-      - 'yes'
-      - 'no'
-      required: false
-    - id: 16
-      name: confirm_submission_hint
-      label: confirm_submission_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: email_hint
-      label: email_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: phone_hint
-      label: phone_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: confirm_submission_hint
-      label: confirm_submission_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitted_by_email
-      label: submitted_by_email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitted_to_title
-      label: submitted_to_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_to_name
-      label: submitted_to_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitted_to_email
-      label: submitted_to_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: submitted_to_phone
-      label: submitted_to_phone
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Any extra context for the approver, such as related projects or timing constraints.
       type: text
       options: []
       required: false

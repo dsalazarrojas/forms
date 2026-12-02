@@ -1,86 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: knowledge_transfer_audit_form
+    title: Knowledge Transfer Audit Form
     pages:
     - id: 1
-      name: knowledge_transfer_audit_form_page_1
-      label: knowledge_transfer_audit_form_page_1
-      hint: null
+      name: audit_title
+      label: Audit Title
+      hint: Enter a short title for this knowledge transfer audit (e.g., Finance Team Handover Q2).
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: knowledge_transfer_audit_form_page_2
-      label: knowledge_transfer_audit_form_page_2
-      hint: null
+      name: knowledge_type
+      label: Knowledge Type
+      hint: Select the primary type of knowledge being transferred.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Process Knowledge
+      - Technical Expertise
+      - Institutional History
+      - Client Relationships
+      - Compliance and Regulatory
+      required: true
     - id: 3
-      name: knowledge_transfer_audit_form_page_3
-      label: knowledge_transfer_audit_form_page_3
-      hint: null
+      name: transfer_owner
+      label: Transfer Owner
+      hint: Name of the person responsible for transferring the knowledge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: knowledge_transfer_audit_form_page_4
-      label: knowledge_transfer_audit_form_page_4
-      hint: null
+      name: transfer_date
+      label: Transfer Date
+      hint: Date the knowledge transfer activity took place or is scheduled.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: knowledge_transfer_audit_form_page_5
-      label: knowledge_transfer_audit_form_page_5
-      hint: null
+      name: transfer_time
+      label: Transfer Time
+      hint: Start time of the transfer session.
       type: time
       options: []
       required: false
     - id: 6
-      name: knowledge_transfer_audit_form_page_6
-      label: knowledge_transfer_audit_form_page_6
-      hint: null
+      name: knowledge_areas
+      label: Knowledge Areas Covered
+      hint: Select all knowledge areas addressed in this transfer.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Standard Operating Procedures
+      - Systems and Tools
+      - Key Contacts and Stakeholders
+      - Lessons Learned and Pitfalls
+      - Documentation and Resources
       required: false
     - id: 7
-      name: knowledge_transfer_audit_form_page_7
-      label: knowledge_transfer_audit_form_page_7
-      hint: null
+      name: transfer_summary
+      label: Transfer Summary
+      hint: Briefly describe what was transferred, the method used, and any challenges encountered.
       type: text
       options: []
       required: false
     - id: 8
-      name: knowledge_transfer_audit_form_page_8
-      label: knowledge_transfer_audit_form_page_8
-      hint: null
+      name: transfer_method
+      label: Primary Transfer Method
+      hint: How was the knowledge primarily transferred?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - One-on-One Mentoring
+      - Group Workshop or Training
+      - Written Documentation
+      - Job Shadowing
+      - Recorded Video or Walkthrough
+      required: true
     - id: 9
-      name: knowledge_transfer_audit_form_page_9
-      label: knowledge_transfer_audit_form_page_9
-      hint: null
-      type: select_multiple
+      name: effectiveness_rating
+      label: Effectiveness Rating
+      hint: How effective was this knowledge transfer overall?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Highly Effective
+      - Effective
+      - Somewhat Effective
+      - Ineffective
       required: false
     - id: 10
-      name: knowledge_transfer_audit_form_page_10
-      label: knowledge_transfer_audit_form_page_10
-      hint: null
+      name: follow_up_actions
+      label: Follow-Up Actions
+      hint: List any follow-up steps, gaps identified, or additional support needed.
       type: text
       options: []
       required: false

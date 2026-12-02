@@ -1,25 +1,26 @@
-# printing_quotation_request_form - Help Guide
+# Printing Quotation Request - Help Guide
+
 ## Purpose
-This form is used for creating printing quotation requests, which are used to gather information from end users for the purpose of providing a quote for printing services.
+
+This form lets customers request a price quote for printing services. It is used by the customer to describe paper size, orientation, quantity, and color needs, and by the print shop to prepare an accurate quotation and follow up.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
 
-1. Review the form carefully and ensure you are completing it for the correct purpose (creating a genuine quotation request).
-2. Answer each question carefully and accurately, providing as much detail as possible.
-3. If you are unsure about any field, refer to the "Field-by-Field Explanation" section for more information.
+1. Enter your name, email, and optional phone number so the shop can reach you.
+2. Select your paper size, orientation, and color mode, then enter the quantity needed.
+3. Add any details about paper stock, finishing, or delivery in the notes before submitting.
 
 ## Field-by-Field Explanation
-* **Paper size** (paper_size): This field allows you to select the size of the paper required for your printing needs. Select 'Yes' for standard sizes or 'No' if you need non-standard sizes.
-* **Paper orientation** (paper_orientation): This field is used to select the orientation of the paper required for your printing needs. Choose 'Yes' for standard orientations or 'No' if you need non-standard orientations.
-* **Quantity** (quantity): This field is required and asks for the number of prints you need. Please enter a numerical value.
-* **Color** (color): Select 'Yes' if you require color printing or 'No' if you need black and white printing.
-* **Customer name** (customer_name): This field is required and asks for the name of the customer.
-* **Customer email** (customer_email): This field is required and should be filled out with the customer's email address.
-* **Customer phone** (customer_phone): This field is required and should be filled out with the customer's phone number.
-* **Additional notes** (additional_notes): This field is optional and can be used to provide any additional information about your printing needs.
 
-## Tips
-* Please fill out all required fields.
-* Double-check your answers before submitting the form.
-* If you have any questions or concerns, contact our printing team for assistance.
+* **Customer Name** (`customer_name`, text, required): Name or company for the quotation header.
+* **Customer Email** (`customer_email`, email, required): Address where the quote will be sent.
+* **Customer Phone** (`customer_phone`, text, optional): Best number if clarification is needed.
+* **Paper Size** (`paper_size`, select one, required): A4, A3, Letter, or Custom (describe custom size in notes).
+* **Paper Orientation** (`paper_orientation`, select one, required): Portrait or Landscape.
+* **Quantity** (`quantity`, number, required): How many copies or sets you need.
+* **Color Mode** (`color_mode`, select one, required): Full Color (CMYK), Black and White, or Single Color.
+* **Additional Notes** (`additional_notes`, note, optional): Paper stock, finishing such as lamination or binding, file format, or delivery timeline.
+
+## Before Publishing
+
+Map the paper sizes and color modes to what your shop actually stocks and prices; add fields for paper stock weight, finishing options, or turnaround if those affect pricing. Make clear that submission requests a quote and does not place an order or lock in pricing — confirm that quotes are estimates subject to artwork review and availability. Set expectations for response time and how long quotes remain valid. Keep file uploads (if you add them later) to appropriate formats and scan for sensitive data before processing.

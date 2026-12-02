@@ -1,66 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: self_monitoring_behavior_form
+    title: Self-Monitoring Behavior Form
     pages:
     - id: 1
-      name: general_health
-      label: overall_health
-      hint: null
+      name: overall_health
+      label: How Would You Rate Your Overall Health?
+      hint: Choose the option that best describes your overall health right now.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 2
+      name: exercise_frequency
+      label: Physical Activity Frequency
+      hint: Choose how often you are physically active in a typical week.
+      type: select_one
+      options:
+      - Daily
+      - Several times a week
+      - Once a week
+      - Rarely or never
+      required: true
+    - id: 3
+      name: exercise_details
+      label: Types of Physical Activity
+      hint: List the activities you do, such as walking, running, cycling, or strength training.
       type: text
       options: []
       required: false
-    - id: 2
-      name: exercise_frequency
-      label: physical_activity
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: sleep_duration
-      label: sleep_hours
-      hint: null
+    - id: 4
+      name: sleep_hours
+      label: Average Hours of Sleep per Night
+      hint: Enter the average number of hours you sleep each night.
       type: number
       options: []
       required: true
-    - id: 4
-      name: mental_health
-      label: mental_wellness
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 5
       name: eating_habits
-      label: eating_habits
-      hint: null
+      label: Eating Habits
+      hint: Choose the option that best describes your eating habits in the last week.
       type: select_one
       options:
       - Healthy
+      - Mostly healthy
+      - Somewhat unhealthy
       - Unhealthy
-      required: false
+      required: true
     - id: 6
+      name: mental_wellness
+      label: Mental Well-Being This Week
+      hint: Choose the option that best describes your mental well-being over the past week.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 7
+      name: stress_level
+      label: Stress Level This Week
+      hint: Choose the option that best describes your overall stress level over the past week.
+      type: select_one
+      options:
+      - Low
+      - Moderate
+      - High
+      - Very high
+      required: true
+    - id: 8
+      name: stress_management
+      label: How Do You Manage Stress?
+      hint: Select the strategies you use to manage stress. Choose all that apply.
+      type: select_multiple
+      options:
+      - Exercise
+      - Meditation or mindfulness
+      - Talking to friends or family
+      - Hobbies
+      - Sleep or rest
+      - Not sure
+      required: false
+    - id: 9
       name: social_connections
-      label: social_connections
-      hint: null
+      label: Social Connections
+      hint: Select the people you regularly connect with. Choose all that apply.
       type: select_multiple
       options:
       - Friends
       - Family
       - Colleagues
+      - Community groups
       required: false
-    - id: 7
-      name: stress_management
-      label: stress_management
-      hint: Manage your stress
+    - id: 10
+      name: notes
+      label: Notes or Observations
+      hint: Add any notes about your behaviors or habits this week that you want to remember.
       type: text
-      options: []
-      required: false
-    - id: 8
-      name: self_awareness
-      label: self_awareness
-      hint: null
-      type: note
       options: []
       required: false

@@ -15,177 +15,177 @@ inputSchema:
     title: Listening Quiz
     pages:
     - id: 1
-      name: introduction
-      label: what-is-the-listening-quiz
-      hint: null
-      type: text
+      name: intro_note
+      label: Listening Quiz
+      hint: You will hear one audio recording. Listen carefully, then answer the questions below. You may play the recording twice.
+      type: note
       options: []
       required: false
     - id: 2
-      name: instructions
-      label: listening-quiz-instructions
-      hint: null
+      name: participant_name
+      label: Your Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: question_1
-      label: what-will-you-hear
-      hint: null
-      type: text
+      name: quiz_date
+      label: Quiz Date
+      hint: Select today's date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: question_2
-      label: listening-quiz-2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q1_topic
+      label: "1. What is the main topic of the recording?"
+      hint: Choose the option that best summarizes what the speakers are talking about.
+      type: select_one
+      options: [A school trip arrangement, A work meeting schedule, A family gathering plan, A travel booking]
+      required: true
     - id: 5
-      name: question_3
-      label: listening-quiz-3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q2_speaker_purpose
+      label: "2. What is the main purpose of the first speaker?"
+      hint: Listen for why the first speaker called or started the conversation.
+      type: select_one
+      options: [To cancel an event, To confirm details, To complain about a problem, To ask for directions]
+      required: true
     - id: 6
-      name: question_4
-      label: listening-quiz-4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q3_setting
+      label: "3. Where does this conversation most likely take place?"
+      hint: Consider the clues about the setting in the recording.
+      type: select_one
+      options: [In a shop, At a train station, In an office, On the phone]
+      required: true
     - id: 7
-      name: question_5
-      label: listening-quiz-5
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q4_time
+      label: "4. What time does the event start?"
+      hint: Listen for the specific time mentioned.
+      type: select_one
+      options: ["9:00 a.m.", "10:30 a.m.", "1:00 p.m.", "5:00 p.m."]
+      required: true
     - id: 8
-      name: question_6
-      label: listening-quiz-6
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q5_numbers
+      label: "5. How many people are expected to attend?"
+      hint: Listen for the number stated in the recording.
+      type: select_one
+      options: [About 12 people, About 20 people, About 25 people, About 40 people]
+      required: true
     - id: 9
-      name: question_7
-      label: listening-quiz-7
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q6_relationship
+      label: "6. What is the relationship between the two speakers?"
+      hint: Listen for how the speakers refer to each other.
+      type: select_one
+      options: [Teacher and student, Colleagues, Friends, Customer and shop assistant]
+      required: true
     - id: 10
-      name: question_8
-      label: listening-quiz-8
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q7_next_action
+      label: "7. What will the speakers do next?"
+      hint: Listen for the action planned at the end of the recording.
+      type: select_one
+      options: [Send an email, Meet in person, Call back later, Cancel the plan]
+      required: true
     - id: 11
-      name: question_9
-      label: listening-quiz-9
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q8_schedule
+      label: "8. Which detail is mentioned about the schedule?"
+      hint: Listen for the detail about timing or order of activities.
+      type: select_one
+      options: [The meeting starts earlier than planned, Lunch is provided, The location was changed, Everyone must arrive on time]
+      required: true
     - id: 12
-      name: question_10
-      label: listening-quiz-10
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q9_reason
+      label: "9. What reason is given for the change?"
+      hint: Listen for the explanation of why something changed.
+      type: select_one
+      options: [Bad weather, Transport problems, A scheduling conflict, Lack of staff]
+      required: true
     - id: 13
-      name: question_11
-      label: listening-quiz-11
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q10_problem
+      label: "10. What is the main problem discussed?"
+      hint: Listen for the issue the speakers are trying to solve.
+      type: select_one
+      options: [A booking was lost, The venue is too small, Tickets are too expensive, Someone is running late]
+      required: true
     - id: 14
-      name: question_12
-      label: listening-quiz-12
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q11_solution
+      label: "11. What solution do the speakers agree on?"
+      hint: Listen for the agreement they reach.
+      type: select_one
+      options: [Move the event to another day, Find a bigger venue, Refund the tickets, Ask more people to help]
+      required: true
     - id: 15
-      name: question_13
-      label: listening-quiz-13
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q12_opinion
+      label: "12. What is the second speaker's opinion?"
+      hint: Listen for how the second speaker feels about the plan.
+      type: select_one
+      options: [They think it is a good idea, They are not sure, They strongly disagree, They have no opinion]
+      required: true
     - id: 16
-      name: question_14
-      label: listening-quiz-14
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q13_price
+      label: "13. How much does the ticket cost?"
+      hint: Listen for the exact price mentioned.
+      type: select_one
+      options: ["$10", "$15", "$20", "$25"]
+      required: true
     - id: 17
-      name: question_15
-      label: listening-quiz-15
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q14_choice
+      label: "14. Which option do they choose?"
+      hint: Listen for which choice the speakers settle on.
+      type: select_one
+      options: [The cheaper option, The closer option, The earlier option, The larger option]
+      required: true
     - id: 18
-      name: question_16
-      label: listening-quiz-16
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q15_summary
+      label: "15. Which sentence best summarizes the recording?"
+      hint: Choose the summary that captures the main idea of the whole recording.
+      type: select_one
+      options: [Two people arrange and adjust the details of an event, Two people argue about a mistake, A person asks for help with directions, A shop advertises a sale]
+      required: true
     - id: 19
-      name: question_17
-      label: listening-quiz-17
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q16_instruction
+      label: "16. What instruction is given at the end?"
+      hint: Listen for the final instruction or reminder.
+      type: select_one
+      options: [Bring your ID, Arrive fifteen minutes early, Wear comfortable clothes, Call to confirm]
+      required: true
     - id: 20
-      name: question_18
-      label: listening-quiz-18
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q17_emotion
+      label: "17. How does the first speaker feel at the start?"
+      hint: Listen for the tone and emotion at the beginning.
+      type: select_one
+      options: [Nervous, Excited, Annoyed, Confused]
+      required: true
     - id: 21
-      name: question_19
-      label: listening-quiz-19
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q18_outcome
+      label: "18. What is the final outcome of the conversation?"
+      hint: Listen for how the conversation is resolved.
+      type: select_one
+      options: [The plan is confirmed with changes, The plan is cancelled, No decision is made, The speakers disagree]
+      required: true
     - id: 22
-      name: question_20
-      label: listening-quiz-20
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q19_detail
+      label: "19. Which small detail is true according to the recording?"
+      hint: Listen for the specific detail that matches the recording.
+      type: select_one
+      options: [The parking is free, The doors open at 8:30 a.m., Drinks are not allowed, The event lasts two hours]
+      required: true
     - id: 23
-      name: question_21
-      label: listening-quiz-21
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q20_final
+      label: "20. What should the listener remember most?"
+      hint: Choose the most important takeaway from the recording.
+      type: select_one
+      options: [The changed start time, The new location, The contact phone number, The name of the organizer]
+      required: true
     - id: 24
-      name: question_22
-      label: listening-quiz-22
-      hint: null
+      name: notes
+      label: Notes for the Teacher
+      hint: Optional. Add any notes about how you did on the quiz.
       type: text
       options: []
       required: false
     - id: 25
-      name: submit
-      label: submit-button
-      hint: null
-      type: text
+      name: submit_note
+      label: You're Done!
+      hint: Review your answers, then submit the quiz. You will see your score after submission.
+      type: note
       options: []
       required: false

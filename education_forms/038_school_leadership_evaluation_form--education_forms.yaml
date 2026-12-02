@@ -4,212 +4,149 @@ inputSchema:
     title: School Leadership Evaluation Form
     pages:
     - id: 1
-      name: school_rating
-      label: School Rating
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: evaluator_role
+      label: Your Role
+      hint: Select the role that best describes you at this school.
+      type: select_one
+      options:
+      - Teacher
+      - School Administrator
+      - Support Staff
+      - Other Staff
+      required: true
     - id: 2
-      name: school_rating
-      label: Leader Performance
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: leader_evaluated
+      label: Leader Being Evaluated
+      hint: Enter the name and role of the school leader you are evaluating.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: overall_environment
-      label: Overall Environment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: communication_skills
-      label: Communication Skills
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: problem_solving
-      label: Problem Solving
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: decision_making
-      label: Decision Making
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: leadership_development
-      label: Leadership Development
-      hint: null
+      name: rating_overall_leadership
+      label: Overall Leadership Effectiveness
+      hint: Rate the leader's overall performance in their role.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: strategic_planning
-      label: Strategic Planning
-      hint: null
-      type: select_multiple
-      options:
+      - Excellent
       - Good
       - Fair
-      required: false
-    - id: 9
-      name: leadership_skills
-      label: Leadership Skills
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: collaboration
-      label: Collaboration
-      hint: null
+      - Poor
+      - Very Poor
+      required: true
+    - id: 4
+      name: rating_communication
+      label: Communication
+      hint: Rate how clearly and consistently the leader communicates with staff.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: adaptability
-      label: Adaptability
-      hint: null
-      type: select_multiple
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
+    - id: 5
+      name: rating_decision_making
+      label: Decision Making
+      hint: Rate the quality and timeliness of the leader's decisions.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: problem_solving
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
+    - id: 6
+      name: rating_problem_solving
       label: Problem Solving
-      hint: null
-      type: select_multiple
+      hint: Rate how effectively the leader addresses problems as they arise.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: communication
-      label: Communication
-      hint: null
-      type: select_multiple
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
+    - id: 7
+      name: rating_strategic_planning
+      label: Strategic Planning
+      hint: Rate how well the leader plans ahead and sets direction for the school.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: time_management
-      label: Time Management
-      hint: null
-      type: select_multiple
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
+    - id: 8
+      name: rating_collaboration
+      label: Collaboration
+      hint: Rate how well the leader works with teachers, staff, and families.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: conflict_resolution
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
+    - id: 9
+      name: rating_adaptability
+      label: Adaptability
+      hint: Rate how well the leader adjusts to changing circumstances.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
+    - id: 10
+      name: rating_conflict_resolution
       label: Conflict Resolution
-      hint: null
-      type: select_multiple
+      hint: Rate how constructively the leader handles disagreements among staff.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: goals
-      label: Goals
-      hint: null
-      type: select_multiple
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
+    - id: 11
+      name: rating_time_management
+      label: Time Management
+      hint: Rate how well the leader prioritizes tasks and meets deadlines.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
+    - id: 12
       name: comments
       label: Comments
-      hint: null
+      hint: Add any comments that support your ratings.
       type: text
       options: []
       required: false
-    - id: 19
-      name: principal
-      label: Principal
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 13
+      name: improvement_suggestions
+      label: Suggestions for Improvement
+      hint: Suggest specific actions the leader could take to improve.
+      type: text
+      options: []
       required: false
-    - id: 20
-      name: vice_principal
-      label: Vice Principal
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: teacher
-      label: Teachers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: teacher
-      label: Teachers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: school_admin
-      label: School Admins
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: other_staff
-      label: Other Staff
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+    - id: 14
+      name: submission_date
+      label: Submission Date
+      hint: The date this evaluation is submitted.
+      type: date
+      options: []
+      required: true

@@ -1,23 +1,31 @@
-# delivery_schedule_form_template - Help Guide
+# Delivery Schedule — Help Guide
+
 ## Purpose
-This form template is used for creating and managing delivery schedules. It provides a basic structure for capturing essential information related to deliveries, such as delivery date, time, status, customer details, and more. The goal is to ensure consistent and accurate data entry for easy tracking and reporting.
+
+This form captures a single planned delivery so operations and the customer share the same date, time window, and status. It is used by dispatchers, warehouse staff, or account managers to schedule outbound deliveries and by customers to confirm where and when to expect their order. The form collects a reference ID, delivery timing, current status, and recipient contact information for coordination.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Click on the "Start Form" button to begin filling out the form.
-2. Provide the delivery date in the "Delivery Date" field. This should be the date when the delivery is expected or has taken place.
-3. Enter the delivery time in the "Delivery Time" field. This should be the time of day when the delivery is expected or has occurred.
-4. Select the current delivery status from the drop-down menu in the "Delivery Status" field. This indicates whether the delivery is active or inactive.
-5. Enter the customer's name in the "Customer Name" field.
-6. Enter the customer's email address in the "Customer EMail" field.
-7. Enter the customer's phone number in the "Customer Phone" field.
+1. Enter a delivery reference that ties to your order or shipment system, then set the delivery date, time window, and current status.
+2. Add the customer's full name, email for confirmations, and phone for day-of coordination.
+3. Keep the status current as the delivery moves from Scheduled through In Transit to Delivered, or update it to Delayed or Canceled if plans change.
 
 ## Field-by-Field Explanation
 
-* **Delivery Date**: A required date field where you should enter the delivery date.
-* **Delivery Time**: A required field to input the delivery time.
-* **Delivery Status**: A select-one field to indicate whether the delivery is active or inactive.
-* **Customer Name**: A field to enter the customer's name.
-* **Customer EMail**: A field to enter the customer's email address.
-* **Customer Phone**: A field to enter the customer's phone number.
+* **Delivery Reference** (required): Internal ID such as PO number, shipment ID, or route code. Example: "PO-2408-A."
+* **Delivery Date** (required): Planned arrival date.
+* **Delivery Time Window** (optional): Expected arrival window, e.g. "09:00–11:00." Use a clock time, not "morning."
+* **Delivery Status** (required): Scheduled, In Transit, Delivered, Delayed, or Canceled.
+* **Customer Full Name** (required): Delivery recipient.
+* **Customer Email Address** (required): For automated updates and proof-of-delivery receipts.
+* **Customer Phone Number** (optional): Mobile for driver contact or SMS alert.
+
+## Before Publishing
+
+Map the status values to your actual fulfillment workflow — for example, require drivers to set In Transit when loading and Delivered only after proof of delivery. This form schedules and records intent; it does not track real-time location or guarantee delivery by the listed time, so avoid promise language like "guaranteed delivery." Decide whether email or SMS notifications are triggered from this form and ensure you have consent for each channel. If you handle perishable, hazardous, or high-value goods, add handling fields rather than relying on this generic schedule. Retain completed schedules according to your operational retention policy.
+
+## Tips
+
+* Use the customer's preferred contact channel for day-of updates — a phone SMS for a missed window is more effective than email alone.
+* Keep one record per delivery stop; do not bundle multiple addresses into a single reference.
+* Update Delayed status promptly and include the new expected window in your customer message.

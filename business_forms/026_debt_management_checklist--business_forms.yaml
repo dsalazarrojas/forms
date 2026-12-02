@@ -1,98 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: debt_management_checklist
+    title: Debt Management Checklist
     pages:
     - id: 1
-      name: debt_management_form
-      label: debt_management_form
-      hint: null
-      type: text
+      name: checklist_overview
+      label: How to Use This Checklist
+      hint: Review each section and check off items as you complete them.
+      type: note
       options: []
       required: false
     - id: 2
       name: income_sources
-      label: income_sources
-      hint: null
+      label: Income Sources Reviewed
+      hint: List paychecks, freelance, benefits, or other income you have verified.
       type: text
       options: []
       required: false
     - id: 3
       name: financial_institutions
-      label: financial_institutions
-      hint: null
+      label: Lenders and Creditors Listed
+      hint: Name each bank, card issuer, or lender holding a debt.
       type: text
       options: []
       required: false
     - id: 4
       name: debt_amounts
-      label: debt_amounts
-      hint: null
+      label: Total Outstanding Debt (USD)
+      hint: Combined balance owed across all debts.
       type: number
       options: []
       required: false
     - id: 5
       name: payment_terms
-      label: payment_terms
-      hint: null
+      label: Payment Terms Reviewed
+      hint: Confirm you have read the terms for each debt.
       type: select_one
       options:
-      - Bank
-      - Credit Union
-      - Other
+      - All Terms Reviewed
+      - Some Terms Need Follow-Up
+      - Not Yet Reviewed
       required: false
     - id: 6
       name: payment_schedule
-      label: payment_schedule
-      hint: null
+      label: Payment Schedule
+      hint: How often you make payments across your debts.
       type: select_multiple
       options:
       - Monthly
       - Bi-Weekly
-      - Daily
       - Weekly
       - Quarterly
-      - Semi-Monthly
+      - Irregular
       required: false
     - id: 7
       name: payment_frequency
-      label: payment_frequency
-      hint: null
+      label: Number of Active Debts
+      hint: Count of separate debt accounts you are tracking.
       type: number
       options: []
       required: false
     - id: 8
       name: next_step
-      label: next_step
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: last_modified
-      label: last_modified
-      hint: null
+      label: Next Action Due Date
+      hint: When your next payment or review step is due.
       type: date
       options: []
       required: false
+    - id: 9
+      name: next_step_comment
+      label: Next Step Details
+      hint: Describe the specific action — e.g., call lender, set autopay, consolidate.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: last_modified_by
-      label: last_modified_by
-      hint: null
-      type: email
+      name: last_modified
+      label: Checklist Last Updated
+      hint: Date you last reviewed this checklist.
+      type: date
       options: []
       required: false
     - id: 11
-      name: next_step_comment
-      label: next_step_comment
-      hint: null
-      type: text
+      name: last_modified_by
+      label: Updated By (Email)
+      hint: Email of the person who last updated the checklist.
+      type: email
       options: []
       required: false
     - id: 12
       name: payment_term_length
-      label: payment_term_length
-      hint: null
+      label: Longest Repayment Term (Months)
+      hint: Months until the longest-running debt is scheduled to be paid off.
       type: number
       options: []
       required: false

@@ -1,51 +1,40 @@
-This form is intended for patients and their guardians to provide personal and medical information for music therapy treatment. It collects contact and medical history, medication and allergy information, emergency contacts, and progress tracking. The form is divided into several sections, each addressing a specific aspect of the patient's health and treatment.
+# Music Therapy Intake Form - Help Guide
 
-# music_therapy_intake_form - Help Guide
 ## Purpose
-This form is designed to gather necessary information about the patient and their medical history, contact details, and music therapy treatment goals and progress.
+This form collects the background information a music therapist needs before a client's first session. It is filled out by the client or, for children and clients who need assistance, by a parent, guardian, or caregiver. The form gathers contact details, relevant health information, music preferences, and the goals the client or family hopes to work toward.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Provide general information about the patient, including their contact details and medical history.
-2. List any medications the patient is currently taking.
-3. Report any allergies or medical conditions the patient may have.
-4. Record the patient's vital signs.
-5. Provide details about any medication allergies.
-6. Report the patient's medical history.
-7. Outline the patient's music therapy goals and plans.
-8. Document music therapy progress.
-9. List emergency contact information and their relationship to the patient.
-10. Provide the patient's family history.
-11. Record the patient's personal goals.
-12. Report the patient's current status.
-13. Evaluate the outcome of music therapy treatment.
-14. Record any outcome notes.
+1. **Complete the client details first**, including date of birth and a contact email, so sessions can be scheduled.
+2. **Share only what you are comfortable with** in the health information field. The therapist uses it to plan sessions safely; it is not a full medical history.
+3. **Describe the goals in everyday language** — for example "help my child relax," "improve communication," or "support movement after an injury." There is no right way to phrase it.
+4. **Provide an emergency contact** who can be reached during a session.
 
 ## Field-by-Field Explanation
 
-* **Patient Info** (`patient_info`, `text`, required/optional): Provide general information about the patient.
-* **Contact Details** (`contact_details`, `text`, required/optional): Enter the patient's contact details, such as address and phone number.
-* **Medical History** (`medical_history`, `text`, required/optional): Share the patient's medical history and any relevant conditions.
-* **Medication** (`medication`, `text`, required/optional): List any medications the patient is currently taking.
-* **Allergies** (`allergies`, `text`, required/optional): Report any allergies the patient has.
-* **Vital Signs** (`vital_signs`, `text`, required/optional): Record the patient's vital signs.
-* **Medication Allergies** (`medication_allergies`, `text`, required/optional): Specify any medication allergies.
-* **Medical History** (`medical_history`, `text`, required/optional): Provide additional medical history details.
-* **Music Therapy Goals** (`music_therapy_goals`, `text`, required/optional): Outline the patient's music therapy goals and plans.
-* **Music Therapy Plan** (`music_therapy_plan`, `text`, required/optional): Record the patient's music therapy treatment plan.
-* **Music Therapy Progress** (`music_therapy_progress`, `text`, required/optional): Document music therapy progress.
-* **Emergency Contact** (`emergency_contact`, `text`, required/optional): List emergency contact information.
-* **Contact Relationship** (`contact_relationship`, `text`, required/optional): Specify the relationship between the patient and the emergency contact.
-* **Family History** (`family_history`, `text`, required/optional): Provide the patient's family history.
-* **Patient Goals** (`patient_goals`, `text`, required/optional): Record the patient's personal goals.
-* **Patient Status** (`patient_status`, `text`, required/optional): Report the patient's current status.
-* **Music Therapy Outcome** (`music_therapy_outcome`, `text`, required/optional): Evaluate the outcome of music therapy treatment.
-* **Music Therapy Outcome Notes** (`music_therapy_outcome_notes`, `text`, required/optional): Record any outcome notes.
-* **Emergency Contact Relationship** (`emergency_contact_relationship`, `text`, required/optional): Specify the relationship between the patient and the emergency contact.
-* **Emergency Contact Name** (`emergency_contact_name`, `text`, required/optional): Enter the emergency contact's name.
-* **Emergency Contact Phone** (`emergency_contact_phone`, `text`, required/optional): Record the emergency contact's phone number.
-* **Medical Condition** (`medical_condition`, `text`, required/optional): Report the patient's medical condition.
-* **Music Therapy Frequency** (`music_therapy_frequency`, `number`, required/optional): Determine the frequency of music therapy sessions.
-* **Music Therapy Duration** (`music_therapy_duration`, `number`, required/optional): Specify the duration of music therapy treatment.
+* **Client's Full Name** (text, required): The name of the person beginning music therapy.
+* **Client's Date of Birth** (date, required): Used for session planning and records.
+* **Parent, Guardian, or Caregiver** (text, optional): The adult completing the form on behalf of a child or client who needs assistance.
+* **Client or Caregiver Email** (email, required): For scheduling and session updates.
+* **Client or Caregiver Phone** (text, optional): A reachable phone number.
+* **Emergency Contact Name** (text, required): Who to contact in an emergency during a session.
+* **Emergency Contact Relationship** (select, required): How the emergency contact is related to the client.
+* **Emergency Contact Phone** (text, required): Where the emergency contact can be reached during a session.
+* **Relevant Health Information** (text, optional): Diagnosis or conditions that may affect sessions.
+* **Current Medications** (text, optional): Medications that may be relevant to the therapist.
+* **Allergies** (text, optional): Allergies the therapist or venue should know about.
+* **Access or Mobility Support** (select, required): Any mobility, hearing, or visual support the client needs.
+* **Music Preferences** (text, optional): Music and sounds the client enjoys.
+* **Music Experience** (select, required): The client's prior musical background.
+* **Music Therapy Goals** (text, required): What the client or family hopes music therapy will help with.
+* **Desired Session Frequency** (select, required): How often sessions should take place.
+* **About Music Therapy** (note): Confirms the scope of music therapy and how information is handled.
+* **Additional Information** (text, optional): Anything else the therapist should know.
+
+## Tips
+* Answer in your own words — the therapist would rather work from what you actually want than from a "correct" answer.
+* Think about what a successful session looks like for you; that will feed directly into the goals field.
+* If the client is a child, note their favorite songs or sounds — it helps the therapist connect quickly.
+
+## Before publishing
+This form collects personal health information, so keep submissions confidential, store them securely, and share details only with the therapist and others directly involved in the client's care. Be clear that music therapy is delivered by a qualified therapist and does not replace a medical diagnosis, medical treatment, or emergency care. Do not present the form as a medical record or imply that completing it establishes any formal healthcare relationship.

@@ -1,55 +1,32 @@
-# rv_space_rental_application - Help Guide
+# RV Space Rental Application
+
 ## Purpose
 
-The RV Space Rental Application form is designed to collect information from potential tenants for a rental space. This includes background checks, lease signing information, and tenant status. Please fill out the form carefully to provide all required information.
+This form is used by a campground or RV park to collect the details it needs to review an application for a rental site, for both short-term stays and longer monthly arrangements. It is filled out by the prospective renter or a family member on their behalf. The form gathers the applicant's contact details, the type and length of their RV, occupancy, pets, requested arrival and departure dates, site preferences, and consent for a background check where the park requires one.
 
-## How To Complete This Form
+## How to Complete
 
-1. Fill out the Registration Form with your basic contact information.
-2. Select your lease signing status for the space.
-3. Choose your background check status, if applicable.
-4. Provide information about your background checks, if needed.
-5. Fill out the tenant information form with your details.
-6. Provide lease signing information, if applicable.
-7. Specify the status of your short-term guest.
-8. Provide information about your long-term guest.
-9. Specify the status of your long-term background checks.
-10. Fill out the tenant payment information.
-11. Specify the status of your long-term payment.
-12. Fill out the long-term rental form with your details.
-13. Specify the status of your short-term rental.
-14. Fill out the background checks form with your details.
+Fill the form out once per RV site you are applying for. Have the length and type of your RV handy — that is how the park matches you to a site that fits. Be honest about occupancy and pets, since park rules, utilities, and space all depend on them. The background check question is optional to answer now; if you prefer to discuss it, choose the "do not authorize" option and talk to the office. Type your full name in the signature field only after reviewing the park's rental terms.
 
-## Field-by-Field Explanation
+### Field Guide
 
-* **Registration Form** (`id: 1`, `type: text`, required: false): This is the first field in the form where you can fill out your basic contact information.
-* **Lease Signing** (`id: 2`, `type: text`, required: false): Choose your lease signing status, which is currently a simple "Yes" or "No" option.
-* **Short Term Registration** (`id: 3`, `type: select_multiple`, required: false): Select "Yes" if you are currently registered for short-term rental, otherwise select "No".
-* **Long Term Registration** (`id: 4`, `type: select_multiple`, required: false): Select "Yes" if you are currently registered for long-term rental, otherwise select "No".
-* **Background Checks** (`id: 5`, `type: select_multiple`, required: false): Choose your background checks status, which is currently a simple "Yes" or "No" option.
-* **Tenant Information** (`id: 6`, `type: text`, required: false): Fill out this form with your detailed tenant information.
-* **Lease Signing Information** (`id: 7`, `type: text`, required: false): Provide any additional lease signing information, if needed.
-* **Short Term Guest** (`id: 8`, `type: text`, required: false): Specify your short-term guest status.
-* **Long Term Guest** (`id: 9`, `type: text`, required: false): Provide information about your long-term guest.
-* **Background Checks Information** (`id: 10`, `type: text`, required: false): Provide any additional background checks information, if needed.
-* **Lease Signed** (`id: 11`, `type: text`, required: false): Fill out this form with your lease signed information.
-* **Lease Signed Information** (`id: 12`, `type: text`, required: false): Provide any additional lease signed information.
-* **Tenant Status** (`id: 13`, `type: text`, required: false): Specify your tenant status.
-* **Background Checks Status** (`id: 14`, `type: text`, required: false): Choose your background checks status.
-* **Lease End** (`id: 15`, `type: text`, required: false): Fill out this form with your lease end information.
-* **Lease End Information** (`id: 16`, `type: text`, required: false): Provide any additional lease end information.
-* **Short Term Status** (`id: 17`, `type: text`, required: false): Specify your short-term status.
-* **Long Term Status** (`id: 18`, `type: text`, required: false): Choose your long-term status.
-* **Long Term Status 2** (`id: 19`, `type: text`, required: false): Specify your long-term status again.
-* **Tenant Payment** (`id: 20`, `type: text`, required: false): Fill out this form with your tenant payment information.
-* **Long Term Payment** (`id: 21`, `type: text`, required: false): Provide information about your long-term payment.
-* **Short Term Payment** (`id: 22`, `type: text`, required: false): Specify your short-term payment status.
-* **Long Term Rental** (`id: 23`, `type: text`, required: false): Fill out this form with your long-term rental information.
-* **Short Term Rental** (`id: 24`, `type: text`, required: false): Provide information about your short-term rental status.
-* **Background Checks** (`id: 25`, `type: text`, required: false): Fill out this form with any additional background checks information.
+- **Applicant Full Name** — The person applying to rent the space. Required.
+- **Email Address** — Used for confirmation and communication about the application. Required.
+- **Phone Number** — Best number to reach you, with the area code. Required.
+- **RV Type** — The kind of vehicle or trailer you will bring, from Class A motorhomes to pop-up campers. Required.
+- **RV Length** — Overall length in feet so the park can match you to a suitable site. Required.
+- **RV License Plate** — The plate number of the RV or tow vehicle, if you have it handy.
+- **Number of Occupants** — How many people will stay at the site. Required.
+- **Pets** — Whether you are bringing a dog, cat, or other pets.
+- **Rental Type** — Short-term (nightly or weekly) or long-term (monthly or longer). Required.
+- **Arrival Date** — The date you plan to arrive. Required.
+- **Departure Date** — The date you plan to leave, if you know it yet.
+- **Site Preference** — Pull-through, back-in, full hookups, water and electric only, or no preference.
+- **Background Check Consent** — Whether you authorize a background check as part of the application. Required for parks that run checks; review your local requirements first.
+- **Emergency Contact** — Name and phone of someone to contact in an emergency.
+- **Accessibility or Special Needs** — Any accessibility requirements or special requests for the site.
+- **Applicant Signature (Typed Name)** — Your full name, typed to confirm the information is accurate and you have read the rental terms. Required.
 
-Tips
+## Before publishing
 
-* Please be honest and accurate when filling out this form.
-* Make sure to provide all required information.
-* If you are unsure about any field, you can ask your landlord or property manager for clarification.
+This application form is not the lease or rental contract — it only collects the information needed to review an application, so your published instructions should say that submitting it does not reserve a site or create a tenancy. Have your park's rental terms, deposit and fee schedule, and site rules reviewed by counsel and published alongside the form, and make sure arrival/departure dates and site fit (RV length, hookups) are verified before you confirm availability. If you use background checks, your consent question must comply with the fair credit reporting and notice requirements that apply in your jurisdiction, and you must not run a check without proper consent. Publish your pet and occupancy policies so applicants know the rules up front. Store applicant personal data securely, limit who can see it, and follow any state-specific landlord-tenant or mobile home park regulations that apply to your rental type.

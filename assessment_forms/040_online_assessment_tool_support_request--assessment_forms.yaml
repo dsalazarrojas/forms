@@ -1,67 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: online_assessment_tool_support_request
+    title: Online Assessment Tool Support Request
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Enter your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: issue_description
-      label: Issue Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: urgency_level
-      label: Urgency Level
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 4
-      name: platform_used
-      label: Platform Used
-      hint: null
-      type: select_multiple
-      options:
-      - Online Testing
-      - In-House Testing
-      - Other
-      required: false
-    - id: 5
-      name: issue_details
-      label: Issue Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where you want a reply
       type: email
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number (optional)
+      hint: Enter a phone number if you prefer a call back
       type: text
       options: []
       required: false
-    - id: 8
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 4
+      name: organization
+      label: Organization or School
+      hint: Enter your organization or institution name
+      type: text
       options: []
+      required: false
+    - id: 5
+      name: platform_used
+      label: Assessment Platform
+      hint: Select where you encountered the issue
+      type: select_one
+      options:
+      - Web Browser
+      - Mobile App
+      - Desktop App
+      - Other
+      required: true
+    - id: 6
+      name: issue_type
+      label: Issue Type
+      hint: Select the category that best describes your issue
+      type: select_one
+      options:
+      - Cannot Log In
+      - Assessment Will Not Load
+      - Scoring or Results Error
+      - Account or Access Problem
+      - Other Technical Issue
+      required: true
+    - id: 7
+      name: urgency_level
+      label: Urgency Level
+      hint: Choose how urgently you need help
+      type: select_one
+      options:
+      - Low — general question
+      - Medium — workflow delayed
+      - High — assessment blocked or data at risk
+      required: true
+    - id: 8
+      name: issue_description
+      label: Issue Description
+      hint: Describe what happened, the steps to reproduce it, and any error messages
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: steps_tried
+      label: Steps Already Tried
+      hint: List troubleshooting steps you have already attempted
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: device_browser
+      label: Device and Browser Details
+      hint: Enter device, operating system, and browser version
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: Select how you would like us to respond
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either
       required: false

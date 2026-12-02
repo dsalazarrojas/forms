@@ -1,81 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: grappling_event_registration
+    title: Grappling Event Registration Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Info
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your legal first name as shown on photo ID
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: first_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Your legal last name
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: participant_email
-      label: participant_email
-      hint: null
+      label: Email Address
+      hint: Confirmation and bracket updates will be sent here
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: participant_phone
+      label: Phone Number
+      hint: Mobile number for day-of-event contact
+      type: text
       options: []
       required: false
     - id: 5
-      name: participant_phone
-      label: participant_phone
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to verify age division and guardian consent requirement
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: experience_level
-      label: experience_level
-      hint: null
+      label: Experience Level
+      hint: Select your overall grappling experience
       type: select_one
       options:
-      - beginner
-      - intermediate
-      - advanced
-      required: false
+      - Beginner (less than 1 year)
+      - Intermediate (1-3 years)
+      - Advanced (3+ years)
+      required: true
     - id: 7
-      name: division
-      label: division
-      hint: null
-      type: select_multiple
+      name: weight_division
+      label: Weight Division
+      hint: Select the division you intend to compete in — weigh-ins confirm placement
+      type: select_one
       options:
-      - beginner
-      - intermediate
-      - advanced
-      required: false
+      - Rooster (under 127 lbs)
+      - Light Feather (127-141 lbs)
+      - Feather (142-154 lbs)
+      - Light (155-167 lbs)
+      - Middle (168-181 lbs)
+      - Medium Heavy (182-194 lbs)
+      - Heavy (195-208 lbs)
+      - Super Heavy (over 208 lbs)
+      required: true
     - id: 8
-      name: waiver_acceptance
-      label: waiver_acceptance
-      hint: null
-      type: note
+      name: gym_affiliation
+      label: Gym or Team Affiliation
+      hint: Name of your academy or team, or enter Independent
+      type: text
       options: []
       required: false
     - id: 9
-      name: event_details
-      label: event_details
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact Name and Phone
+      hint: Someone we can reach on the day of the event
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
+      name: waiver_acceptance
+      label: Waiver and Risk Acknowledgment
+      hint: You must accept the event waiver to participate
+      type: select_one
+      options:
+      - I have read, understand, and accept the event waiver and release of liability
+      - I do not accept — I understand I cannot compete
+      required: true
+    - id: 11
       name: participant_signature
-      label: participant_signature
-      hint: null
+      label: Participant Signature
+      hint: Type your full legal name as your signature
       type: text
       options: []
-      required: false
+      required: true

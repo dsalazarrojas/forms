@@ -1,35 +1,38 @@
-# volunteer_registration_form - Help Guide
+# Volunteer Registration Form - Help Guide
+
 ## Purpose
-The volunteer_registration_form is a form used to register volunteers for events. It gathers essential information from volunteers, including name, contact, event preferences, and availability, to efficiently allocate them to events.
+
+This form registers people who want to volunteer with your organization, capturing contact details and the opportunities they'd like to take on. Coordinators use the responses to assign volunteers to events, confirm schedules, and plan staffing around availability. It collects name and contact information, event type preference, availability dates, preferred shift, and any notes the volunteer wants to share.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
-1. Enter your First Name in the First Name field.
-2. Enter your Last Name in the Last Name field.
-3. Enter your Email in the Email field.
-4. Select your preferred Event Type from the Event Type dropdown list.
-5. Select all the Volunteer Groups you would like to join.
-6. Select the Volunteer Project you would like to join.
-7. Enter the Start Date of your availability in the Start Date field.
-8. Enter the End Date of your availability in the End Date field.
-9. Enter the Time of your availability in the Time field.
-10. Enter the Location of your preferred work in the Location field.
-11. Select your preferred Shift.
-12. Enter any additional Notes (if any).
-12. Enter any additional Notes (if any) in the Notes field.
+
+1. Enter your **First Name** and **Last Name**; both are required.
+2. Provide your **Email Address** so we can send your schedule and event details. Required.
+3. Add an optional **Phone Number** if you are comfortable being contacted by phone.
+4. Optionally enter your **Date of Birth** if a program you are joining requires a minimum age.
+5. Select the **Event Type** that best matches the opportunity you want: One-Time Event, Ongoing Program, Fundraiser, or Other.
+6. Choose your **Availability Start Date** — the first day you are free to help.
+7. Enter an **Availability End Date** if your availability is a fixed window.
+8. Select your **Preferred Shift** (Morning, Afternoon, or Evening) if you have one.
+9. Note a **Preferred Location** if you only want to volunteer in a specific area or site.
+10. Use **Notes** to mention relevant skills, accessibility needs, or anything else we should know.
 
 ## Field-by-Field Explanation
-* **First Name** (Text, Required): Enter your first name.
-* **Last Name** (Text, Required): Enter your last name.
-* **Email** (Email, Required): Enter your email address.
-* **Event Type** (Select One, Required): Choose the type of event you're interested in participating in.
-* **Volunteer Group** (Select Multiple, Required): Choose all the volunteer groups you'd like to join.
-* **Volunteer Project** (Select One, Required): Choose the project you'd like to work on.
-* **Start Date** (Date, Required): Enter the date you'd like to start volunteering.
-* **End Date** (Date, Required): Enter the date you'd like to end volunteering.
-* **Time** (Time, Required): Enter the time you're available to volunteer.
-* **Location** (Text, Optional): Enter the location where you'd like to volunteer.
-* **Shift** (Select One, Required): Choose your preferred shift.
-* **Notes** (Note, Optional): Enter any additional notes.
-* **Assigned Tool** (Text, Optional): Enter any assigned tools or equipment.
-* **Event ID** (Text, Optional): Enter the event ID (if you have one).
+
+* **First Name** (`first_name`): Your first name as it should appear on volunteer records. Required.
+* **Last Name** (`last_name`): Your family name. Required.
+* **Email Address** (`email`): Where we will send your schedule and event details. Required.
+* **Phone Number** (`phone`): Optional. Only used if we need to reach you the day of an event.
+* **Date of Birth** (`date_of_birth`): Optional, unless a program has a minimum-age requirement.
+* **Event Type** (`event_type`): One-Time Event, Ongoing Program, Fundraiser, or Other. Required.
+* **Availability Start Date** (`volunteer_event_start`): The first day you are available to volunteer. Required.
+* **Availability End Date** (`volunteer_event_end`): The last day of your availability, if it is a fixed window.
+* **Preferred Shift** (`volunteer_shift`): Morning, Afternoon, or Evening — the time of day that suits you best.
+* **Preferred Location** (`volunteer_event_location`): Optional — the area or site where you would prefer to volunteer.
+* **Notes** (`volunteer_notes`): Relevant skills, accessibility needs, or anything else we should know.
+
+## Before Publishing
+
+If your volunteers work with minors or vulnerable people, check whether your organization requires background checks or child-protection rules before you collect dates of birth — and keep the **Date of Birth** field optional unless a program genuinely has a minimum-age requirement. Review the **Event Type** and **Preferred Shift** options to make sure they match opportunities that are actually available, and update them whenever the schedule changes. Decide how long you need to keep responses and tell volunteers how you will use their contact information. If you plan to contact volunteers by phone, make that clear so people can choose whether to share a number.

@@ -12,96 +12,109 @@
 inputSchema:
   type: object
   properties:
-    title: internal_communication_form
+    title: Internal Communication Update Form
     pages:
     - id: 1
-      name: internal_update_form
-      label: internal_update_form
-      hint: null
+      name: employee_name
+      label: Your Full Name
+      hint: Enter your first and last name so your team knows who the message is from.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: internal_update_form
-      label: share_feedback
-      hint: null
+      name: department
+      label: Department or Team
+      hint: Enter the department or team you belong to, such as Sales, Engineering, or Human Resources.
       type: text
       options: []
       required: false
     - id: 3
-      name: internal_update_form
-      label: share_updates
-      hint: null
-      type: text
+      name: work_email
+      label: Work Email Address
+      hint: Provide the email where your team can reach you if they have follow-up questions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: internal_update_form
-      label: internal_feedback
-      hint: null
-      type: text
+      name: communication_date
+      label: Date of Communication
+      hint: Select the date you are submitting this update or message.
+      type: date
       options: []
       required: false
     - id: 5
-      name: internal_update_form
-      label: share_update
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: communication_type
+      label: Type of Communication
+      hint: Choose the category that best describes your message.
+      type: select_one
+      options:
+      - Project update
+      - Team announcement
+      - Feedback or suggestion
+      - Recognition
+      - Question
+      required: true
     - id: 6
-      name: internal_update_form
-      label: internal_update
-      hint: null
+      name: subject_line
+      label: Subject Line
+      hint: Write a short, clear subject that tells readers what this message is about.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: internal_update_form
-      label: internal_feedback
-      hint: null
+      name: message_body
+      label: Message Details
+      hint: Write the full message. Include what changed, why it matters, and any next steps.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: internal_update_form
-      label: update_internal
-      hint: null
-      type: text
-      options: []
+      name: intended_audience
+      label: Intended Audience
+      hint: Select who should see this message.
+      type: select_multiple
+      options:
+      - My team
+      - My direct manager
+      - Department leadership
+      - Entire company
       required: false
     - id: 9
-      name: internal_update_form
-      label: internal_communication
-      hint: null
-      type: text
-      options: []
+      name: priority_level
+      label: Priority Level
+      hint: Mark how urgently this message needs attention.
+      type: select_one
+      options:
+      - Low
+      - Normal
+      - High
+      - Urgent
       required: false
     - id: 10
-      name: internal_update_form
-      label: share_updates_and
-      hint: null
-      type: text
+      name: response_deadline
+      label: Response Needed By
+      hint: If a reply or action is required, select the date it is needed.
+      type: date
       options: []
       required: false
     - id: 11
-      name: internal_update_form
-      label: internal_feedback_and
-      hint: null
+      name: related_project
+      label: Related Project or Topic
+      hint: If this message relates to a specific project, initiative, or topic, name it here.
       type: text
       options: []
       required: false
     - id: 12
-      name: internal_update_form
-      label: updates_and_feedback
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any extra context that will help colleagues understand or act on the message.
       type: text
       options: []
       required: false
     - id: 13
-      name: internal_update_form
-      label: internal_update_form_13
-      hint: null
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Tell your team how to reach you with questions, such as email, phone, or chat.
       type: text
       options: []
       required: false

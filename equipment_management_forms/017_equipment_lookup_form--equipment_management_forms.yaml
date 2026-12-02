@@ -1,80 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_lookup_form
+    title: Equipment Lookup Request
     pages:
     - id: 1
       name: equipment_lookup
-      label: equipment_lookup
-      hint: null
+      label: What Do You Need This Equipment For?
+      hint: Briefly describe the job, class, or project the equipment is needed for, so staff can suggest alternatives if an exact match isn't found.
       type: text
       options: []
       required: false
     - id: 2
       name: equipment_details
-      label: equipment_details
-      hint: null
+      label: Equipment You Are Looking For
+      hint: Name or describe the item as specifically as you can — e.g. "18V cordless hammer drill" rather than just "drill".
       type: text
       options: []
       required: true
     - id: 3
       name: assigned_tool
-      label: assigned_tool
-      hint: null
+      label: Who Should the Equipment Be Assigned To?
+      hint: Pick the assignment you expect so staff know where the item should be logged if it's located.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Assigned to Me
+      - Assigned to My Team or Crew
+      - Assigned to Another Department
+      - Unknown or Not Applicable
       required: false
     - id: 4
       name: equipment_category
-      label: equipment_category
-      hint: null
+      label: Equipment Categories
+      hint: Select every category the item could fall under — this drives where the search happens.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Power Tools
+      - Test and Measurement Instruments
+      - Ladders and Access Equipment
+      - Personal Protective Equipment
+      - IT and Audiovisual
+      - Vehicles and Trailers
+      - Shop Machinery
+      - Other
       required: true
     - id: 5
       name: equipment_status
-      label: equipment_status
-      hint: null
+      label: Last Known Status
+      hint: The state the equipment was in when you last knew — this is what you're asking staff to verify, not a live availability feed.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Available and On the Shelf
+      - Checked Out or In Use
+      - Under Repair
+      - Missing or Unaccounted For
+      - Unknown
       required: false
     - id: 6
       name: equipment_type
-      label: equipment_type
-      hint: null
+      label: Ownership Types to Include
+      hint: Leave all selected to search everything, or narrow to specific ownership types only.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Organization-Owned
+      - Personally Owned by Staff
+      - Rented or Loaned
+      - Leased
+      - Contractor-Owned
       required: false
     - id: 7
       name: equipment_description
-      label: equipment_description
-      hint: null
+      label: Where You Last Used or Saw It
+      hint: Room, job site, vehicle, or event — anything that narrows down where the item might physically be.
       type: text
       options: []
       required: false
     - id: 8
       name: equipment_serial_number
-      label: equipment_serial_number
-      hint: null
+      label: Serial Number
+      hint: If you have it from a previous receipt, log sheet, or photo, enter it here — it's the fastest way to identify one exact unit.
       type: text
       options: []
       required: false
     - id: 9
       name: equipment_asset_tag
-      label: equipment_asset_tag
-      hint: null
+      label: Asset Tag Number
+      hint: The internal tag number printed on the equipment's ID label, if you know it.
       type: text
       options: []
       required: false

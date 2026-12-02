@@ -1,179 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: driver_medical_evaluation_form
+    title: Driver Medical Evaluation Form
     pages:
     - id: 1
       name: introduction
-      label: Driver Medical Evaluation Form
-      hint: null
+      label: Information About This Form
+      hint: This form collects information for a driver fitness review; it does not itself certify fitness to drive
       type: note
       options: []
       required: false
     - id: 2
-      name: name_first_last
-      label: driver's_name
-      hint: null
+      name: driver_full_name
+      label: Driver Full Name
+      hint: Legal name as it appears on your driver's license
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name_middle
-      label: driver's_middle
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: For identification only
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: name_suffix
-      label: driver's_suffix
-      hint: null
+      name: license_number
+      label: Driver License Number
+      hint: Number as printed on your license
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: medical_cert
-      label: medical_certification
-      hint: null
+      name: license_class
+      label: License Class or Category
+      hint: e.g., Class C, CDL Class A, or local equivalent
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Standard / Class C
+      - Commercial (CDL) Class A
+      - Commercial (CDL) Class B
+      - Motorcycle
+      - Other
+      required: true
     - id: 6
-      name: medical_cert_date
-      label: medical_certification_date
-      hint: null
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Date the medical evaluation was conducted
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: medical_cert_exp
-      label: medical_certification_expiry
-      hint: null
-      type: date
+      name: examiner_name
+      label: Examining Clinician or Provider Name
+      hint: Name of the medical professional conducting the evaluation
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: medical_exam
-      label: medical_exam_cert
-      hint: null
-      type: select_one
-      options:
-      - Passed
-      - Failed
+      name: exam_location
+      label: Examination Facility
+      hint: Clinic, hospital, or practice name and city
+      type: text
+      options: []
       required: false
     - id: 9
-      name: medical_exam_date
-      label: medical_exam_cert_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: certification_outcome
+      label: Evaluation Outcome (Per Examiner)
+      hint: Outcome as determined by the examiner at the time of the visit
+      type: select_one
+      options:
+      - Meets Requirements — No Restrictions Noted
+      - Meets Requirements — With Restrictions or Follow-Up Noted Below
+      - Does Not Meet Requirements at This Time
+      - Incomplete — Additional Information Needed
+      required: true
     - id: 10
-      name: medical_exam_exp
-      label: medical_exam_cert_expiry
-      hint: null
-      type: date
+      name: certificate_number
+      label: Medical Certificate Number
+      hint: If a certificate was issued, enter its number; otherwise leave blank
+      type: text
       options: []
       required: false
     - id: 11
-      name: medical_exam_cert_type
-      label: medical_exam_cert_type
-      hint: null
-      type: select_one
-      options:
-      - Class 1
-      - Class 2
-      - Class 3
-      required: false
-    - id: 12
-      name: medical_exam_cert_number
-      label: medical_exam_cert_num
-      hint: null
-      type: text
+      name: certificate_expiry
+      label: Certificate Expiry Date
+      hint: Expiry date shown on the certificate, if issued
+      type: date
       options: []
       required: false
-    - id: 13
-      name: medical_cert_type
-      label: certification_type
-      hint: null
+    - id: 12
+      name: vision_assessment
+      label: Vision Assessment
+      hint: Examiner's vision finding as documented in the exam
       type: select_one
       options:
-      - Medical
-      - Vision
-      - Hearing
+      - Meets Vision Requirements
+      - Meets With Corrective Lenses
+      - Does Not Meet — Referral Required
+      - Not Assessed in This Visit
+      required: false
+    - id: 13
+      name: hearing_assessment
+      label: Hearing Assessment
+      hint: Examiner's hearing finding as documented in the exam
+      type: select_one
+      options:
+      - Meets Hearing Requirements
+      - Meets With Hearing Aid
+      - Does Not Meet — Referral Required
+      - Not Assessed in This Visit
       required: false
     - id: 14
-      name: cert_date
-      label: cert_date
-      hint: null
-      type: date
+      name: medical_conditions
+      label: Relevant Medical Conditions Disclosed
+      hint: Conditions the driver has disclosed or the examiner has documented for review
+      type: text
       options: []
       required: false
     - id: 15
-      name: expiry_date
-      label: expiry_date
-      hint: null
-      type: date
+      name: current_medications
+      label: Current Medications
+      hint: List medications that may affect driving, or write None
+      type: text
       options: []
       required: false
     - id: 16
-      name: certification
-      label: certification
-      hint: null
-      type: select_one
-      options:
-      - Medical
-      - Vision
-      - Hearing
+      name: restrictions_or_followup
+      label: Restrictions or Follow-Up Required
+      hint: Any restrictions, re-test date, or specialist referral noted by the examiner
+      type: text
+      options: []
       required: false
     - id: 17
-      name: medical_cert_num
-      label: medical_cert_num
-      hint: null
+      name: driver_acknowledgment
+      label: Driver Acknowledgment (Type Full Name)
+      hint: Typing your name confirms the information you provided is accurate to your knowledge
       type: text
       options: []
-      required: false
-    - id: 18
-      name: cert_num
-      label: cert_num
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: license_number
-      label: license_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: license_date
-      label: license_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: issue_date
-      label: issue_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: license_issue_date
-      label: license_issue_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: medical_condition
-      label: medical_condition
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

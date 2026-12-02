@@ -1,6 +1,6 @@
 # City Hall Job Application Form - Help Guide
 ## Purpose
-This form is used to collect information from applicants interested in working with City Hall. The form is designed to help the applicant provide detailed information about their qualifications and background.
+City Hall hiring staff use this form to collect a job application from people applying for open positions with the city. It gathers the applicant's contact details, education, professional history, skills, references, and the legal acknowledgments required to move forward with a hire. Human resources reviews the completed form to screen applicants against the posted position requirements.
 
 ## How To Complete This Form
 1. Please answer all questions carefully and accurately.
@@ -114,3 +114,10 @@ This form is used to collect information from applicants interested in working w
 1. Please review each question carefully before submitting the form.
 2. If you need help or have any questions, please don't hesitate to ask.
 3. Ensure that all information is accurate and truthful.
+
+## Before publishing
+- Update the Department list and any required position titles so they match your municipality's current structure and open postings before publishing the form.
+- Review the form with your legal department: employment questions must not collect information that could be used for unlawful discrimination (for example, age, marital status, or disability), and any background check you run must comply with your local and national employment law.
+- Applicants may withdraw consent to a background check; decide in advance how your hiring team will handle that response so it does not become a disqualification on its own.
+- Tell applicants how their personal data will be stored and how long it will be kept, since public-sector hiring records may be subject to public-records requests.
+- Publish this form only against a real job posting so the position title and department answers are meaningful to the applicant.

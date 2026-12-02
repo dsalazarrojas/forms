@@ -1,99 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: weekly_activities_tracker_form
+    title: Weekly Activities Tracker Form
     pages:
     - id: 1
-      name: completed_projects
-      label: completed_projects
-      hint: null
-      type: number
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it should appear on the weekly summary.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: weekly_goal
-      label: weekly_goal
-      hint: null
-      type: number
+      name: email
+      label: Email Address
+      hint: Enter your work email address so your supervisor can follow up on this report.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: activity_hours
-      label: activity_hours
-      hint: null
-      type: number
+      name: week_start_date
+      label: Week Starting
+      hint: Select the Monday or first day of the week you are reporting on.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: activity_minutes
-      label: activity_minutes
-      hint: null
-      type: number
+      name: department
+      label: Department or Team
+      hint: Enter the department or team this report covers, for example Sales or Operations.
+      type: text
       options: []
       required: false
     - id: 5
-      name: weekly_activities
-      label: weekly_activities
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: weekly_goal
+      label: Weekly Goal
+      hint: Briefly describe the main goal or target you set for this week.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: project_status
-      label: project_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: activities_performed
+      label: Activities Performed This Week
+      hint: Summarize the key activities and tasks you worked on during the week.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: completed_activities
-      label: completed_activities
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: completed_projects
+      label: Projects or Deliverables Completed
+      hint: Enter the number of projects or deliverables you completed this week.
+      type: number
+      options: []
       required: false
     - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: activity_hours
+      label: Total Hours Worked
+      hint: Enter the total hours you spent on tracked activities this week.
+      type: number
       options: []
       required: false
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: project_status
+      label: Overall Project Status
+      hint: Select the status that best describes your active projects at week's end.
+      type: select_one
+      options:
+      - On Track
+      - At Risk
+      - Behind Schedule
+      - Completed
+      required: true
     - id: 10
-      name: phone
-      label: phone
-      hint: null
+      name: challenges
+      label: Challenges or Blockers
+      hint: Describe any obstacles that slowed your work this week. Enter None if there were no blockers.
       type: text
       options: []
       required: false
     - id: 11
-      name: weekly_activities_tracker_form_business_forms
-      label: weekly_activities_tracker_form_business_forms
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: next_week_plan
+      label: Plan for Next Week
+      hint: Briefly outline your priorities and planned activities for the coming week.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: weekly_activities_tracker_form_business_forms_1
-      label: weekly_activities_tracker_form_business_forms_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: notes
+      label: Additional Notes
+      hint: Add any other comments, requests for support, or context for your supervisor.
+      type: text
+      options: []
       required: false

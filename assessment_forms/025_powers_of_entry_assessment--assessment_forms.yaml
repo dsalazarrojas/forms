@@ -1,108 +1,99 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: powersOfEntryAssessment
+    title: Powers of Entry Assessment Form
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the full name of the officer or assessor completing this record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: site_info
-      label: site_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: site_entry_date
-      label: site_entry_date
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this entry assessment is conducted
       type: date
       options: []
-      required: false
-    - id: 4
-      name: site_entry_time
-      label: site_entry_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: entry_decision
-      label: entry_decision
-      hint: null
-      type: select_one
-      options:
-      - Decision to Enter
-      - Decision to Not Enter
-      - Decision to Enter but with Restrictions
-      required: false
-    - id: 6
-      name: entry_justification
-      label: entry_justification
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: site_issues
-      label: site_issues
-      hint: null
-      type: select_multiple
-      options:
-      - Issue 1
-      - Issue 2
-      - Issue 3
-      - Issue 4
-      - Issue 5
-      required: false
-    - id: 8
-      name: inspector_comments
-      label: inspector_comments
-      hint: null
+      required: true
+    - id: 3
+      name: site_address
+      label: Site Address
+      hint: Enter the full address of the premises subject to assessment
       type: text
       options: []
+      required: true
+    - id: 4
+      name: legal_authority
+      label: Legal Authority or Warrant Reference
+      hint: Cite the statute, order, or warrant that provides the power of entry, or write Not Applicable if this is a preparatory assessment
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: entry_purpose
+      label: Purpose of Entry
+      hint: Briefly describe the reason entry is being considered, e.g. inspection, investigation, or compliance check
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: entry_decision
+      label: Entry Decision
+      hint: Select the decision reached at this stage of the assessment
+      type: select_one
+      options:
+      - Proceed to Enter as Authorized
+      - Do Not Enter at This Time
+      - Enter with Restrictions or Conditions
+      - Defer — Seek Further Authority or Guidance
+      required: true
+    - id: 7
+      name: entry_justification
+      label: Justification for Decision
+      hint: Explain the factual and legal basis for the decision, including any proportionality or necessity considerations
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: site_issues
+      label: Site Issues or Risks Identified
+      hint: Select all issues or hazards present at the site that affect entry
+      type: select_multiple
+      options:
+      - Access Restrictions or Locked Premises
+      - Health or Safety Hazard
+      - Occupants Present — Consent or Objection Noted
+      - Vulnerable Persons on Site
+      - Evidence Preservation Concern
+      - Other — Describe in Comments
       required: false
     - id: 9
-      name: reviewer_comments
-      label: reviewer_comments
-      hint: null
+      name: inspector_comments
+      label: Inspector Observations
+      hint: Record any observations from the site visit or desk assessment that inform the decision
       type: text
       options: []
       required: false
     - id: 10
-      name: entry_decision_date
-      label: entry_decision_date
-      hint: null
-      type: date
+      name: reviewer_name
+      label: Reviewer or Supervisor Name
+      hint: Enter the name of the supervisor or legal reviewer who oversighted this assessment, if applicable
+      type: text
       options: []
       required: false
     - id: 11
-      name: entry_decision_time
-      label: entry_decision_time
-      hint: null
-      type: time
+      name: review_date
+      label: Review Date
+      hint: Select the date the assessment was reviewed or countersigned
+      type: date
       options: []
       required: false
     - id: 12
-      name: entry_justification_comments
-      label: entry_justification_comments
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any further conditions, safeguards, or follow-up actions required before or during entry
+      type: text
       options: []
       required: false

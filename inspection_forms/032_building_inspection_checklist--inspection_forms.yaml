@@ -6,35 +6,35 @@ inputSchema:
     - id: 1
       name: inspection_header
       label: -- Building Inspection Checklist --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 2
       name: inspection_date
       label: Inspection date
-      hint: null
+      hint: The date this inspection is performed.
       type: date
       options: []
       required: true
     - id: 3
       name: inspector_name
       label: Inspector name
-      hint: null
+      hint: The full name of the person performing the inspection.
       type: text
       options: []
       required: true
     - id: 4
       name: building_address
       label: Building address
-      hint: null
+      hint: The street address of the building being inspected.
       type: text
       options: []
       required: true
     - id: 5
       name: building_type
       label: Building type
-      hint: null
+      hint: Choose the category that best describes the building.
       type: select_one
       options:
       - Single-family home
@@ -49,14 +49,14 @@ inputSchema:
     - id: 6
       name: exterior_checklist
       label: -- Exterior Inspection --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 7
       name: roof_inspection
       label: Roof condition and integrity
-      hint: null
+      hint: Assess the roof's overall condition, including visible wear, damage, and age. Choose "Not accessible" if you cannot safely reach or see it.
       type: select_one
       options:
       - Pass - No issues
@@ -75,7 +75,7 @@ inputSchema:
     - id: 9
       name: foundation_inspection
       label: Foundation condition
-      hint: null
+      hint: Look for cracks, movement, or settlement around the foundation walls and floor slab.
       type: select_one
       options:
       - Pass - Solid foundation
@@ -87,14 +87,14 @@ inputSchema:
     - id: 10
       name: foundation_notes
       label: Foundation inspection notes
-      hint: null
+      hint: Describe any cracks, their size and location, or any signs of movement.
       type: text
       options: []
       required: false
     - id: 11
       name: siding_inspection
       label: Exterior siding and walls
-      hint: null
+      hint: Check for rot, cracking, peeling, or loose siding on the building's exterior.
       type: select_one
       options:
       - Pass - Good condition
@@ -106,7 +106,7 @@ inputSchema:
     - id: 12
       name: windows_doors_ext
       label: Windows and exterior doors
-      hint: null
+      hint: Check that exterior windows and doors open, close, and seal properly.
       type: select_one
       options:
       - Pass - Good seals and operation
@@ -118,7 +118,7 @@ inputSchema:
     - id: 13
       name: gutters_downspouts
       label: Gutters and downspouts
-      hint: null
+      hint: Check that gutters and downspouts are attached, clear, and drain away from the building.
       type: select_one
       options:
       - Pass - Clean and functional
@@ -130,7 +130,7 @@ inputSchema:
     - id: 14
       name: drainage_grading
       label: Drainage and grading
-      hint: null
+      hint: Check that the ground slopes away from the building and that water does not pool near the foundation.
       type: select_one
       options:
       - Pass - Good drainage
@@ -142,14 +142,14 @@ inputSchema:
     - id: 15
       name: interior_checklist
       label: -- Interior Inspection --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 16
       name: flooring_interior
       label: Interior flooring condition
-      hint: null
+      hint: Assess the condition of floors, including wear, damage, and trip hazards.
       type: select_one
       options:
       - Pass - Excellent condition
@@ -161,7 +161,7 @@ inputSchema:
     - id: 17
       name: walls_interior
       label: Interior walls and paint
-      hint: null
+      hint: Look for cracks, holes, stains, and any signs of water damage on interior walls.
       type: select_one
       options:
       - Pass - Good condition
@@ -173,7 +173,7 @@ inputSchema:
     - id: 18
       name: ceiling_interior
       label: Ceilings condition
-      hint: null
+      hint: Check ceilings for stains, sagging, or anything that suggests a leak or structural concern.
       type: select_one
       options:
       - Pass - Good condition
@@ -185,7 +185,7 @@ inputSchema:
     - id: 19
       name: doors_interior
       label: Interior doors and operation
-      hint: null
+      hint: Check that interior doors open, close, and latch properly.
       type: select_one
       options:
       - Pass - All doors function properly
@@ -197,7 +197,7 @@ inputSchema:
     - id: 20
       name: stairs_railings
       label: Stairs, railings, and safety
-      hint: null
+      hint: Check stairs, handrails, and guardrails for stability and safe condition.
       type: select_one
       options:
       - Pass - Safe and secure
@@ -209,7 +209,7 @@ inputSchema:
     - id: 21
       name: water_damage
       label: Evidence of water damage or leaks
-      hint: null
+      hint: Look for staining, warping, or moisture that indicates current or past leaks.
       type: select_one
       options:
       - None observed
@@ -221,7 +221,7 @@ inputSchema:
     - id: 22
       name: mold_mildew
       label: Mold or mildew presence
-      hint: null
+      hint: Look for visible mold or mildew growth. Any extensive growth or concern should be evaluated by a professional.
       type: select_one
       options:
       - None observed
@@ -233,7 +233,7 @@ inputSchema:
     - id: 23
       name: pest_damage
       label: Pest evidence or damage
-      hint: null
+      hint: Look for droppings, gnaw marks, or other signs of pests or infestation.
       type: select_one
       options:
       - None observed
@@ -245,14 +245,14 @@ inputSchema:
     - id: 24
       name: systems_checklist
       label: -- Systems Inspection --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 25
       name: electrical_system
       label: Electrical system condition
-      hint: null
+      hint: Assess the electrical panel, wiring, outlets, and visible fixtures. Mark hazards present if you see damaged wiring, exposed connections, or scorching.
       type: select_one
       options:
       - Pass - Safe and modern
@@ -264,7 +264,7 @@ inputSchema:
     - id: 26
       name: plumbing_system
       label: Plumbing system condition
-      hint: null
+      hint: Check visible pipes and fixtures for leaks, corrosion, and water pressure issues.
       type: select_one
       options:
       - Pass - Good condition
@@ -276,7 +276,7 @@ inputSchema:
     - id: 27
       name: hvac_system
       label: HVAC system condition
-      hint: null
+      hint: Assess the heating and cooling equipment, including its age, condition, and whether it needs servicing.
       type: select_one
       options:
       - Pass - Good working order
@@ -288,7 +288,7 @@ inputSchema:
     - id: 28
       name: water_heater
       label: Water heater condition
-      hint: null
+      hint: Assess the water heater's age, condition, and any signs of leakage or corrosion.
       type: select_one
       options:
       - Pass - Recent or new
@@ -300,14 +300,14 @@ inputSchema:
     - id: 29
       name: safety_features
       label: -- Safety Features --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 30
       name: fire_extinguishers
       label: Fire extinguishers present and accessible
-      hint: null
+      hint: Check that fire extinguishers are present, within reach, and not blocked or expired.
       type: select_one
       options:
       - Yes - Present and accessible
@@ -318,7 +318,7 @@ inputSchema:
     - id: 31
       name: smoke_detectors
       label: Smoke detectors operational
-      hint: null
+      hint: Verify that smoke detectors are present and, where possible, test that they work.
       type: select_one
       options:
       - Yes - All functioning
@@ -329,7 +329,7 @@ inputSchema:
     - id: 32
       name: emergency_exits
       label: Emergency exits marked and accessible
-      hint: null
+      hint: Check that emergency exits are clearly marked and not blocked.
       type: select_one
       options:
       - Yes - Clearly marked
@@ -340,14 +340,14 @@ inputSchema:
     - id: 33
       name: overall_assessment
       label: -- Overall Assessment --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 34
       name: overall_condition
       label: Overall building condition
-      hint: null
+      hint: Your overall assessment of the building's condition across all inspected areas.
       type: select_one
       options:
       - Excellent - Well maintained
@@ -359,7 +359,7 @@ inputSchema:
     - id: 35
       name: occupancy_safe
       label: Building safe for occupancy
-      hint: null
+      hint: Your overall judgment on whether the building is safe to occupy as found.
       type: select_one
       options:
       - Yes - Safe
@@ -371,7 +371,7 @@ inputSchema:
     - id: 36
       name: priority_repairs
       label: Priority repairs and recommendations
-      hint: null
+      hint: List the most important repairs in order of urgency, with the reason for each.
       type: text
       options: []
       required: true
@@ -385,7 +385,7 @@ inputSchema:
     - id: 38
       name: follow_up_needed
       label: Follow-up inspection needed
-      hint: null
+      hint: Whether a follow-up visit or a specialist evaluation is required.
       type: select_one
       options:
       - No - Pass inspection

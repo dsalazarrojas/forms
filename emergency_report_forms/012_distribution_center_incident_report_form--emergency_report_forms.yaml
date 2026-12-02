@@ -6,191 +6,118 @@ inputSchema:
     - id: 1
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Enter the date the incident occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Enter the time the incident occurred.
       type: time
       options: []
-      required: false
+      required: true
     - id: 3
-      name: incident_description
-      label: Incident Description
-      hint: Please provide a detailed description of the incident
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: incident_location
       label: Incident Location
-      hint: null
+      hint: Where in the facility did it happen? Include the zone, aisle, or bay if known.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: asset_affected
-      label: Asset Affected
-      hint: Select the asset affected
-      type: select_one
-      options:
-      - Warehouse 1
-      - Warehouse 2
-      required: false
-    - id: 6
-      name: employee_involved
-      label: Employee Involved
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: witness
-      label: Witness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 4
       name: incident_type
       label: Incident Type
-      hint: Select the type of incident that occurred
+      hint: Select the category that best describes what occurred.
       type: select_one
       options:
       - Equipment
       - Environmental
       - Human
-      required: false
-    - id: 9
-      name: incident_image
-      label: Incident Image
-      hint: null
+      - Safety
+      - Other
+      required: true
+    - id: 5
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened in order, including any equipment or materials involved.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: employee_involved
+      label: Employees Involved
+      hint: Optional. Enter the names of any employees directly involved in the incident.
       type: text
       options: []
       required: false
-    - id: 10
-      name: incident_video
-      label: Incident Video
-      hint: null
+    - id: 7
+      name: witnesses
+      label: Witnesses
+      hint: Optional. Enter the names of anyone who saw the incident, with a brief note on what they saw.
       type: text
       options: []
       required: false
-    - id: 11
-      name: incident_attachment
-      label: Incident Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: witness_attachment
-      label: Witness Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: asset_damage
-      label: Asset Damage
-      hint: Select the extent of asset damage
+    - id: 8
+      name: affected_area
+      label: Affected Area
+      hint: Optional. Select the area of the facility where the incident took place.
       type: select_one
       options:
+      - Warehouse 1
+      - Warehouse 2
+      - Loading Dock
+      - Yard
+      - Other
+      required: false
+    - id: 9
+      name: asset_damage
+      label: Asset Damage
+      hint: Optional. Select the extent of damage to equipment or product, if any.
+      type: select_one
+      options:
+      - None
       - Minor
       - Significant
       required: false
-    - id: 14
+    - id: 10
+      name: incident_priority
+      label: Incident Priority
+      hint: Select how urgent this incident is so it can be handled in the right order.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
+    - id: 11
       name: incident_status
       label: Incident Status
-      hint: Select the status of the incident
+      hint: Optional. Leave as New unless the incident has already been worked.
       type: select_one
       options:
       - New
       - In Progress
       - Resolved
       required: false
-    - id: 15
-      name: incident_comment
-      label: Incident Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
+    - id: 12
       name: incident_reporter
-      label: Incident Reporter
-      hint: null
+      label: Reported By
+      hint: Enter your name so we can follow up with questions if needed.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: incident_attachments
+      label: Supporting Files
+      hint: Optional. Paste a link to any relevant photos, videos, or documents.
       type: text
       options: []
       required: false
-    - id: 17
-      name: incident_review_status
-      label: Incident Review Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: asset_location_status
-      label: Asset Location Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: incident_report_date
-      label: Incident Report Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: incident_report_time
-      label: Incident Report Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: incident_priority
-      label: Incident Priority
-      hint: Select the level of priority for the incident
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 22
-      name: incident_attachment
-      label: Incident Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: witness_comment
-      label: Witness Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: asset_status
-      label: Asset Status
-      hint: Select the status of the asset
-      type: select_one
-      options:
-      - Available
-      - Not Available
-      - Unknown
-      required: false
-    - id: 25
-      name: witness
-      label: Witness
-      hint: null
+    - id: 14
+      name: incident_comment
+      label: Additional Comments
+      hint: Optional. Add any other details that will help with the investigation.
       type: text
       options: []
       required: false

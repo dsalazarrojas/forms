@@ -1,56 +1,63 @@
-<thinking>
+# Vehicle Information Request Form - Help Guide
 
-## Vehicle Information Request Form - Help Guide
+## Purpose
+The Vehicle Information Request Form lets customers ask for details about a specific vehicle, such as its specifications, history, or valuation. It is filled out by anyone who needs information about a vehicle they own, are buying, or are evaluating. The form collects your contact details and the vehicle's identifying information (year, make, model, and optional trim, VIN, and notes about what you need).
 
-### Purpose
-This form is designed to collect information about a vehicle from a requesting user. It will help us understand the user's vehicle preferences and requirements for any vehicle-related services or inquiries.
+## How To Complete This Form
 
-### How To Complete This Form
-To complete this form, follow the steps below:
+1. Enter your name and the email address where the vehicle information should be sent.
+2. Provide the vehicle's year, make, and model. The more fields you complete, the more accurate the result.
+3. Add optional details (color, transmission, engine, drive type, VIN) if you know them.
+4. Describe the specific information you need, then submit the form.
 
-1. Select the year of the vehicle you are inquiring about.
-2. Choose the make of the vehicle.
-3. Select the model of the vehicle (if known).
-4. Choose the color of the vehicle.
-5. Select the engine year of the vehicle.
-6. Choose the transmission type of the vehicle.
-7. Select the engine type of the vehicle.
-8. Choose the drive type of the vehicle.
-9. Enter your name, phone number, and email (if applicable).
-9. Enter any additional notes or comments about the vehicle (if applicable).
+## Field-by-Field Explanation
 
-### Field-by-Field Explanation
+* **Your Full Name** (`full_name`, `text`, required): The person requesting the vehicle information.
+* **Your Email Address** (`email`, `email`, required): Where the requested information is sent.
+* **Your Phone Number** (`phone`, `text`, optional): Used only if we need to clarify your request.
+* **Vehicle Year** (`vehicle_year`, `number`, required): The model year of the vehicle, for example 2018.
+* **Vehicle Make** (`vehicle_make`, `select_one`, required): The manufacturer. Choose one:
+	+ Toyota
+	+ Honda
+	+ Ford
+	+ Chevrolet
+	+ Nissan
+	+ Other
+* **Vehicle Model** (`vehicle_model`, `text`, required): The model name, such as Camry, Civic, or F-150.
+* **Trim Level** (`vehicle_trim`, `text`, optional): The trim or package name, such as LE, Sport, or Limited.
+* **Vehicle Color** (`vehicle_color`, `select_one`, optional): The exterior color. Choose one:
+	+ Black
+	+ White
+	+ Red
+	+ Blue
+	+ Green
+	+ Yellow
+	+ Gray
+* **Transmission Type** (`vehicle_transmission`, `select_one`, optional): The transmission, if known. Choose one:
+	+ Automatic
+	+ Manual
+	+ Semi-Automatic
+* **Engine Type** (`vehicle_engine_type`, `select_one`, optional): The fuel or engine type, if known. Choose one:
+	+ Gas
+	+ Diesel
+	+ Hybrid
+	+ Electric
+* **Drive Type** (`vehicle_drive_type`, `select_one`, optional): The drive configuration, if known. Choose one:
+	+ 2WD
+	+ 4WD
+	+ AWD
+* **VIN** (`vehicle_vin`, `text`, optional): The last 8 digits of the vehicle identification number, if available. This helps match the exact vehicle.
+* **Information Needed** (`request_notes`, `text`, optional): What you are looking for, such as specifications, history, or valuation.
 
-* **Vehicle Request Form**: This field is not visible to the user, it is a title for the form.
-* **Year**: Select the year of the vehicle you are inquiring about.
-	+ Please select the year from the options provided: 2016, 2017, 2018, 2019, 2020, 2021, 2022.
-* **Make**: Choose the make of the vehicle.
-	+ Select from the options: Toyota, Honda, Ford.
-* **Model**: Enter the model of the vehicle (if known).
-	+ This field is optional and can be left blank if not known.
-* **Color**: Select the color of the vehicle.
-	+ Choose from the options: Black, White, Red, Blue, Green, Yellow, Gray.
-* **Engine Year**: Select the engine year of the vehicle.
-	+ Please select from the options: 2016, 2017, 2018, 2019, 2020, 2021, 2022.
-* **Transmission**: Choose the transmission type of the vehicle.
-	+ Select from the options: Manual, Automatic, Semi-Automatic.
-* **Engine Type**: Select the engine type of the vehicle.
-	+ Choose from the options: Gas, Diesel, Electric.
-* **Drive Type**: Choose the drive type of the vehicle.
-	+ Select from the options: 2WD, 4WD, AWD.
-* **Requesting User Name**: Enter your name.
-	+ This field is required if you are requesting vehicle information on behalf of someone else.
-* **Requesting User Phone Number**: Enter your phone number.
-	+ This field is optional and can be left blank if not applicable.
-* **Requesting User Email**: Enter your email.
-	+ This field is optional and can be left blank if not applicable.
-* **Requesting User Notes**: Enter any additional comments or notes about the vehicle.
-	+ This field is optional and can be left blank if not applicable.
-* **Requesting User Vehicle Year**: Enter the year of the vehicle you are requesting information about.
-	+ This field is optional and can be left blank if not applicable.
+## Tips
 
-### Tips
+* The year, make, and model are required; the optional fields (trim, color, VIN) improve the accuracy of the information you receive.
+* If your make is not listed, choose "Other" and name it in the Information Needed field.
+* Provide a working email address, since that is where the results are delivered.
 
-* Please ensure that you select the correct options for each field to provide accurate information.
-* If you are unsure about any of the options, feel free to ask for assistance.
-* If you have any additional questions or concerns, please don't hesitate to contact us.
+## Before publishing
+
+- Describe what your information is based on (e.g., manufacturer specs, your own records) and be clear that it is provided as-is, not a certified vehicle history or appraisal report.
+- Do not claim or imply that your results come from a branded report service unless they actually do.
+- Treat VINs and contact details as personal data: limit access to staff, use the data only to fulfill requests, and follow your retention policy.
+- If you charge for this service, state the price and how payment is collected before the customer submits.

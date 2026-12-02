@@ -1,74 +1,45 @@
-# water_recycling_system_quotation_form - Help Guide
+# Water Recycling System Quotation Form - Help Guide
+
 ## Purpose
-This form is used for quoting a water recycling system, which helps in gathering all the necessary information from both the customer and the supplier to process a quotation. The form includes various fields to capture customer and supplier details, quotation details, and other relevant information.
+
+Sales and quoting staff use this form to prepare a quotation for a water recycling system. It collects the supplier details, the customer's site address and contact information, and the core quotation facts — issue date, due date, expected delivery date, total amount, and status. The form also gives space for notes, payment and delivery terms, and a list of attachments so the finished quotation can be sent to the customer with everything they need to review.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in the supplier information section:
-	* Select the supplier from the list provided.
-	* Enter the supplier's address, phone number, and email.
-2. Fill in the customer information section:
-	* Enter the customer's address, phone number, and email.
-	* Select the quotation details, such as the date and time.
-3. Fill in the quotation information section:
-	* Enter the quotation amount and notes.
-	* Select the quotation status (Active, Inactive, or Cancelled).
-4. Optionally, select the attachment and supplier comments fields if necessary.
-5. Click the "Form Submit" button to submit the form.
+1. Enter the supplier's name and address, and optionally their phone, email, and any comments from the supplier.
+2. Enter the customer's address, phone, and email, plus a contact person name if there is one.
+3. Set the quotation date, and optionally the time, the due date for the customer's response, and the expected delivery date.
+4. Enter the total quotation amount and select the quotation status.
+5. Add quotation details, notes, payment and delivery terms, and list any attachments.
+6. Review everything, then submit the quotation.
 
 ## Field-by-Field Explanation
 
-* **Quotation Form** (`id: 1`, `type: text`, required: false):
-	+ This field is the main form section header.
-* **Select A Supplier** (`id: 2`, `type: select_one`, required: false):
-	+ This field allows selecting the supplier from the list provided.
-* **Supplier Address** (`id: 3`, `type: text`, required: false):
-	+ Enter the supplier's address.
-* **Customer Address** (`id: 4`, `type: text`, required: false):
-	+ Enter the customer's address.
-* **Customer Contact** (`id: 5`, `type: text`, required: false):
-	+ Enter the customer's phone number.
-* **Quotation Details** (`id: 6`, `type: text`, required: false):
-	+ Enter the quotation details.
-* **Quotation Date** (`id: 7`, `type: date`, required: false):
-	+ Select the quotation date.
-* **Quotation Time** (`id: 8`, `type: time`, required: false):
-	+ Select the quotation time.
-* **Customer Phone** (`id: 9`, `type: text`, required: false):
-	+ Enter the customer's phone number.
-* **Quotation Amount** (`id: 10`, `type: number`, required: false):
-	+ Enter the quotation amount.
-* **Quotation Notes** (`id: 11`, `type: note`, required: false):
-	+ Enter any additional notes about the quotation.
-* **Customer Email** (`id: 12`, `type: email`, required: false):
-	+ Enter the customer's email.
-* **Quotation Status** (`id: 13`, `type: select_one`, required: false):
-	+ Select the quotation status (Active, Inactive, or Cancelled).
-* **Quotation Due Date** (`id: 14`, `type: date`, required: false):
-	+ Select the quotation due date.
-* **Quotation Delivery Date** (`id: 15`, `type: date`, required: false):
-	+ Select the quotation delivery date.
-* **Quotation Remarks** (`id: 16`, `type: text`, required: false):
-	+ Enter any remarks about the quotation.
-* **Quotation Terms** (`id: 17`, `type: note`, required: false):
-	+ Enter any terms about the quotation.
-* **Quotation Comments** (`id: 18`, `type: text`, required: false):
-	+ Enter any comments about the quotation.
-* **Supplier Comments** (`id: 19`, `type: text`, required: false):
-	+ Enter any comments from the supplier.
-* **Quotation Attachments** (`id: 20`, `type: select_multiple`, required: false):
-	+ Select whether attachments are included in the quotation.
-* **Supplier Name** (`id: 21`, `type: select_one`, required: false):
-	+ Select whether the supplier name is included in the quotation.
-* **Supplier Phone** (`id: 22`, `type: text`, required: false):
-	+ Enter the supplier's phone number.
-* **Supplier Address** (`id: 23`, `type: text`, required: false):
-	+ Enter the supplier's address.
-* **Supplier Email** (`id: 24`, `type: email`, required: false):
-	+ Enter the supplier's email.
-* **Form Submit** (`id: 25`, `type: text`, required: false):
-	+ Click to submit the form.
+### 1. Supplier Details
+*   **Supplier Name** (`supplier_name`, text, required): The name of the supplier providing the system.
+*   **Supplier Address** (`supplier_address`, text, required): The supplier's full business address.
+*   **Supplier Phone** (`supplier_phone`, text, optional): The supplier's phone number.
+*   **Supplier Email** (`supplier_email`, email, optional): The supplier's email for quotation correspondence.
+*   **Supplier Comments** (`supplier_comments`, text, optional): Comments from the supplier to accompany the quotation.
 
-This form is designed to collect all necessary information for quoting a water recycling system, and this help guide is intended to assist users in completing it efficiently and accurately.
+### 2. Customer Details
+*   **Customer Address** (`customer_address`, text, required): The customer's delivery or site address.
+*   **Customer Phone** (`customer_phone`, text, required): The customer's phone number.
+*   **Customer Email** (`customer_email`, email, required): The customer's email, where the quotation will be sent.
+*   **Customer Contact Person** (`customer_contact`, text, optional): The contact person's name if it differs from the account holder.
+
+### 3. Quotation Details
+*   **Quotation Date** (`quotation_date`, date, required): The date the quotation is issued.
+*   **Quotation Time** (`quotation_time`, time, optional): The time the quotation is issued, if recorded.
+*   **Quotation Due Date** (`quotation_due_date`, date, optional): The date by which the customer should respond.
+*   **Quotation Delivery Date** (`quotation_delivery_date`, date, optional): The expected delivery date for the system or materials.
+*   **Quotation Amount** (`quotation_amount`, number, required): The total amount quoted.
+*   **Quotation Status** (`quotation_status`, select_one, optional): The current status — Active, Inactive, or Cancelled.
+*   **Quotation Details** (`quotation_details`, text, optional): The system configuration or scope of work covered by the quotation.
+*   **Quotation Notes** (`quotation_notes`, note, optional): Additional notes for the customer.
+*   **Quotation Terms** (`quotation_terms`, note, optional): Payment and delivery terms that apply.
+*   **Quotation Attachments** (`quotation_attachments`, text, optional): A list of documents attached to the quotation.
+
+## Before Publishing
+
+This form produces a quotation, not a binding contract — confirm that the finished document clearly states that the quotation is an offer that becomes binding only when both parties sign a purchase agreement, and that pricing and terms are subject to final approval. Review the Quotation Status options (Active, Inactive, Cancelled) and replace them with statuses that match your sales workflow if needed, for example Pending, Accepted, or Declined. Decide which fields must be mandatory in your process: Supplier Name, Supplier Address, Customer Address, Customer Phone, Customer Email, Quotation Date, and Quotation Amount are required here, but you may want to require the due date or delivery date as well. Because the form stores customer contact details and addresses, check how that data is stored and retained and make sure your privacy notice explains the purpose.

@@ -1,65 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: political_contribution_form
+    title: Political Contribution Disclosure Form
     pages:
     - id: 1
-      name: political_activity
-      label: political_activity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: candidate_name
-      label: candidate_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: contributor_name
-      label: contributor_name
-      hint: null
+      label: Contributor Full Name
+      hint: Name of the individual or organization making the contribution.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 2
       name: contributor_address
-      label: contributor_address
-      hint: null
+      label: Contributor Address
+      hint: Street, city, state, and ZIP code.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contributor_email
+      label: Contributor Email
+      hint: Email for receipt and compliance correspondence.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contributor_phone
+      label: Contributor Phone
+      hint: Optional phone number for follow-up.
       type: text
       options: []
       required: false
     - id: 5
-      name: contributor_email
-      label: contributor_email
-      hint: null
-      type: email
+      name: candidate_or_committee
+      label: Candidate or Committee Receiving Contribution
+      hint: Name of the candidate, party, or political committee.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contribution_type
-      label: contribution_type
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - In-Kind
-      - Service
-      - Other
+      name: election_or_purpose
+      label: Election or Purpose
+      hint: For example, 2026 General Election or annual party support.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: amount_contributed
-      label: amount_contributed
-      hint: null
+      name: contribution_type
+      label: Contribution Type
+      hint: Select the form of your contribution.
+      type: select_one
+      options:
+      - Cash or check
+      - In-kind goods or services
+      - Other
+      required: true
+    - id: 8
+      name: contribution_amount
+      label: Contribution Amount
+      hint: Dollar amount contributed.
       type: number
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 9
       name: contribution_date
-      label: contribution_date
-      hint: null
+      label: Contribution Date
+      hint: Date the contribution was made or pledged.
       type: date
       options: []
+      required: true
+    - id: 10
+      name: employer_info
+      label: Employer and Occupation - If Required by Law
+      hint: Some jurisdictions require this for contributions above a threshold. Leave blank if not applicable.
+      type: text
+      options: []
       required: false
+    - id: 11
+      name: compliance_acknowledgement
+      label: Compliance Acknowledgement
+      hint: Confirm that this contribution complies with applicable laws and limits.
+      type: select_one
+      options:
+      - I confirm this contribution is made from my own funds, is voluntary, and complies with applicable contribution limits and rules
+      - I need more information before confirming
+      required: true

@@ -1,33 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: pre-assessment-questionnaire
+    title: Counseling Pre-Assessment Questionnaire
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your given name as it appears on identification.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: last-name
-      hint: Please enter your last name
+      label: Last Name
+      hint: Your family name as it appears on identification.
       type: text
       options: []
       required: true
     - id: 3
       name: date_of_birth
-      label: Date of birth
-      hint: null
+      label: Date of Birth
+      hint: Used to identify your record and confirm age-appropriate services.
       type: date
       options: []
       required: false
     - id: 4
       name: gender
-      label: gender
-      hint: null
+      label: Gender
+      hint: Shared only with your counselor. Prefer not to answer is an accepted choice.
       type: select_one
       options:
       - Female
@@ -37,165 +37,160 @@ inputSchema:
       required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: The best number for appointment reminders and urgent scheduling changes.
       type: text
       options: []
       required: true
     - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where intake confirmation and session information will be sent.
       type: email
       options: []
       required: true
     - id: 7
       name: address
-      label: Address
-      hint: Please enter your address
+      label: Home Address
+      hint: Street, city, and postal code - used for records and telehealth jurisdiction checks.
       type: text
       options: []
       required: true
     - id: 8
       name: emergency_contact_info
-      label: Emergency contact info
-      hint: null
+      label: Emergency Contact
+      hint: Name, relationship to you, and phone number of someone to contact in an emergency.
       type: text
       options: []
       required: true
     - id: 9
       name: medical_condition
-      label: Medical Condition
-      hint: null
+      label: Current Medical or Mental Health Conditions
+      hint: List diagnoses or conditions relevant to counseling, or write None known.
       type: text
       options: []
       required: true
     - id: 10
       name: medical_treatment
-      label: Medical Treatment
-      hint: null
+      label: Current Medications and Treatment
+      hint: Medications, therapy, or other treatment you are currently receiving, or write None.
       type: text
       options: []
       required: true
     - id: 11
       name: language_competency
-      label: Language Competency
-      hint: null
+      label: Comfort Communicating in English
+      hint: Briefly describe how comfortable you are speaking, listening, reading, and writing in English.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
       name: course_english_level
-      label: Course English Level
-      hint: null
+      label: Overall English Level
+      hint: Your own estimate of your everyday English ability.
       type: select_one
       options:
-      - Level 1
-      - Level 2
-      - Level 3
-      - Level 4
-      - Level 5
-      - Level 6
-      - Level 7
-      - Level 8
-      - Prefer not to answer
-      required: true
+      - Beginner
+      - Elementary
+      - Intermediate
+      - Advanced
+      - Fluent
+      - Native speaker
+      required: false
     - id: 13
       name: course_english_readiness
-      label: Course English Readiness
-      hint: null
+      label: Ready for Sessions Conducted Only in English?
+      hint: Answer based on whether you could fully participate without language support.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: false
     - id: 14
       name: other_languages_spoken
-      label: Other languages spoken
-      hint: null
+      label: Other Languages You Speak
+      hint: List every language you speak and roughly how well.
       type: text
       options: []
-      required: true
+      required: false
     - id: 15
       name: languages_spoken_at_home
-      label: Languages spoken at home
-      hint: null
+      label: Is a Language Other Than English Spoken at Home?
+      hint: This helps plan interpretation for family sessions or paperwork.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - 'Yes'
+      - 'No'
+      required: false
     - id: 16
       name: language_skill_proficiency
-      label: Language Skill Proficiency
-      hint: Please indicate your language skill proficiency level
+      label: Preferred Language for Sessions
+      hint: The language you would be most comfortable speaking in during counseling.
       type: text
       options: []
       required: false
     - id: 17
       name: language_learning_goals
-      label: language-learning-goals
-      hint: null
+      label: Anything Else About Your Language Needs
+      hint: For example, words or topics that are hard for you, or support that helped in the past.
       type: text
       options: []
-      required: true
+      required: false
     - id: 18
       name: prior_english_education
       label: Prior English Education
-      hint: Please enter your prior english education
+      hint: Schools, courses, or programs where you have studied English, and for how long.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
       name: english_language_assessment
-      label: English Language Assessment
-      hint: null
+      label: English Assessments Taken
+      hint: Select every kind of formal English assessment you have taken, or None.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - School or university English exams
+      - TOEFL
+      - IELTS
+      - Other standardized test
+      - None
+      required: false
     - id: 20
       name: english_language_assessment_date
-      label: English Language Assessment Date
-      hint: null
+      label: Date of Most Recent Assessment
+      hint: Leave blank if you have never taken a formal English assessment.
       type: date
       options: []
-      required: true
+      required: false
     - id: 21
       name: english_proficiency_exam
-      label: English Proficiency Exam
-      hint: null
+      label: Exam Scores or Results
+      hint: Optional - scores from any exam listed above, e.g. IELTS 6.5.
       type: text
       options: []
-      required: true
+      required: false
     - id: 22
       name: english_proficiency_date
-      label: English Proficiency Date
-      hint: null
+      label: Date of Most Recent Proficiency Exam
+      hint: Leave blank if this does not apply to you.
       type: date
       options: []
-      required: true
+      required: false
     - id: 23
       name: language_translation_assistance
-      label: Language Translation Assistance
-      hint: null
+      label: Interpreter or Translated Materials Needed?
+      hint: If yes, the office will arrange support before your first session at no extra cost where available.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 24
-      name: language_translation_assistance_date
-      label: Language Translation Assistance Date
-      hint: null
-      type: date
-      options: []
-      required: true
+      - 'Yes'
+      - 'No'
+      - Not sure yet
+      required: false
     - id: 25
       name: other_language_translation_assistance
-      label: Other Language Translation Assistance
-      hint: null
+      label: Languages Needing Interpretation
+      hint: Which language(s) you would need interpreted or translated, if any.
       type: text
       options: []
-      required: true
+      required: false

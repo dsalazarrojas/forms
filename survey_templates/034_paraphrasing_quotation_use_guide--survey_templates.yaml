@@ -1,142 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: paraphrasing_quotation_use_guide
+    title: Paraphrasing and Quotation Skills Feedback Survey
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: learner_name
+      label: Learner Name
+      hint: Your full name, so your instructor can return your feedback.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: paraphrasing_definition
-      label: paraphrasing_definition
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: quotation_use
-      label: quotation_use
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: learner_feedback
-      label: learner_feedback
-      hint: null
-      type: select_multiple
-      options:
-      - Strongly Agree
-      - Somewhat Agree
-      - Neither Agree Nor Disagree
-      - Somewhat Disagree
-      - Strongly Disagree
-      required: false
-    - id: 5
-      name: instructor_feedback
-      label: instructor_feedback
-      hint: null
-      type: select_one
-      options:
-      - Check
-      - Other
-      required: true
-    - id: 6
-      name: understanding_check
-      label: understanding_check
-      hint: null
-      type: select_multiple
-      options:
-      - Check
-      - Other
-      required: true
-    - id: 7
-      name: deliver_purpose
-      label: deliver_purpose
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: collect_feedback
-      label: collect_feedback
-      hint: null
-      type: select_multiple
-      options:
-      - Check
-      - Other
-      required: true
-    - id: 9
-      name: share_template
-      label: share_template
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: email
-      hint: null
+      name: learner_email
+      label: Email
+      hint: Your email address if you would like a copy of your responses.
       type: email
       options: []
       required: false
+    - id: 3
+      name: lesson_date
+      label: Lesson Date
+      hint: The date you completed the paraphrasing and quotation lesson.
+      type: date
+      options: []
+      required: false
+    - id: 4
+      name: paraphrasing_definition
+      label: What Is Paraphrasing?
+      hint: In your own words, write what it means to paraphrase a source.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: quotation_definition
+      label: When to Quote Instead
+      hint: Describe a situation where a direct quotation is the better choice than a paraphrase.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: paraphrasing_confidence
+      label: Confidence With Paraphrasing
+      hint: Rate how confident you feel about paraphrasing a passage on your own.
+      type: select_one
+      options:
+      - Very Confident
+      - Somewhat Confident
+      - Not Confident
+      required: true
+    - id: 7
+      name: quotation_confidence
+      label: Confidence With Quoting
+      hint: Rate how confident you feel about using direct quotations correctly.
+      type: select_one
+      options:
+      - Very Confident
+      - Somewhat Confident
+      - Not Confident
+      required: true
+    - id: 8
+      name: understanding_check
+      label: Which Is a Correct Paraphrase?
+      hint: Choose the example that correctly paraphrases rather than copies the source.
+      type: select_one
+      options:
+      - 'The study showed that plants grow faster with more light.'
+      - 'Research demonstrated that increased light accelerates plant growth.'
+      - '"Plants grow faster with more light," the study stated.'
+      required: true
+    - id: 9
+      name: learner_feedback
+      label: The Guide Helped Me Understand
+      hint: Tell us whether the lesson improved your understanding of when to paraphrase versus quote.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neither Agree Nor Disagree
+      - Disagree
+      - Strongly Disagree
+      required: true
+    - id: 10
+      name: instructor_feedback
+      label: Feedback for the Instructor
+      hint: Share anything you found confusing or helpful so the lesson can be improved.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other thoughts about the lesson or the feedback form.
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: additional_note
-      label: additional_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: email_note
-      label: email_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: phone_note
-      label: phone_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: additional_feedback
-      label: additional_feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: instructor_name
-      label: instructor_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: learner_name
-      label: learner_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: share_examples
+      label: Share Responses as Examples
+      hint: May your instructor share your (anonymized) responses with the class?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

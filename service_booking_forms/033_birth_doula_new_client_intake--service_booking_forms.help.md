@@ -1,6 +1,6 @@
 # Birth Doula New Client Intake - Help Guide
 ## Purpose
-This form is designed to collect information from new clients who are seeking doula services for their childbirth experience.
+This form collects information from people who want to begin working with a birth doula. It gathers contact details, pregnancy and maternity information, birth preferences, and the client's expectations for doula support so the doula can understand their needs before the first meeting. The completed form helps the doula tailor prenatal, labor, and postpartum support to the client's specific situation.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -16,7 +16,7 @@ To complete this form, follow these steps:
 
 * **Full Name** (`client_name`, `text`, required): Enter your full name.
 * **Phone Number** (`client_phone`, `text`, required): Enter your contact phone number.
-* **Email Address** (`client_email`, `text`, required): Enter your contact email address.
+* **Email Address** (`client_email`, `email`, required): Enter your contact email address.
 * **Partner Name and Phone** (`partner_info`, `text`, optional): If applicable, enter the name and phone number of your partner.
 * **Due Date** (`due_date`, `date`, required): Enter the expected date of birth.
 * **Weeks of Gestation** (`weeks_gestation`, `number`, required): Enter how many weeks pregnant you are.
@@ -31,9 +31,9 @@ To complete this form, follow these steps:
 * **Comfort Level with Medical Interventions** (`intervention_comfort_level`, `select_one`, required): Select how open you are to medical interventions.
 * **Who Will Be in Your Birth Team** (`birth_team_composition`, `text`, required): Enter who will be present during the birth.
 * **Cultural or Spiritual Needs** (`cultural_or_spiritual_needs`, `text`, optional): Enter any special cultural or spiritual needs.
-* **Important Considerations for Doula** (`dola_certification_importance`, `text`, required): Enter what matters most to you.
+* **Important Considerations for Doula** (`doula_certification_importance`, `text`, required): Enter what matters most to you.
 * **First Time Doula Client** (`first_time_doula_client`, `select_one`, required): Select whether this is your first time working with a doula.
-* **Expectations for Doula** (`dola_expectations`, `text`, required): Enter your expectations for the doula.
+* **Expectations for Doula** (`doula_expectations`, `text`, required): Enter your expectations for the doula.
 * **Desired Support Duration** (`support_duration`, `select_one`, required): Select when the doula should arrive and leave.
 * **Preferred Date to Begin Doula Services** (`start_date_preference`, `date`, optional): Enter when you would like to start the doula services.
 * **Interest in Postpartum Support** (`postpartum_support_interest`, `select_one`, optional): Select whether you are interested in postpartum support.
@@ -49,3 +49,10 @@ To complete this form, follow these steps:
 * If you are unsure about any of the questions, do not hesitate to ask for clarification.
 * The doula will use this information to tailor their support to your needs and preferences.
 * It is okay to change your answers or provide additional information as your needs and preferences evolve throughout your pregnancy, labor, and postpartum period.
+
+## Before publishing
+- A doula provides non-medical emotional and physical support, not clinical care. Make sure the form or your welcome materials state clearly that the doula does not give medical advice and does not replace care from an obstetrician, midwife, or other healthcare provider.
+- This form collects sensitive pregnancy, medical, and family data. Keep responses private, limit access to the doula and any support staff, and follow your local health-privacy requirements.
+- If a client indicates a high-risk pregnancy, confirm in your workflow that the doula discusses the client's care plan with their provider rather than making clinical judgments.
+- Customize the pain-coping and intervention questions to your own scope of practice, and be careful not to imply that selecting "Prefer Natural Birth" guarantees any particular birth outcome.
+- Confirm how consent to follow up is handled, and give the client a way to update or withdraw the information later if their needs change.

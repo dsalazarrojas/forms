@@ -1,185 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: cost_audit_support_request_form
+    title: Cost Audit Support Request Form
     pages:
     - id: 1
-      name: cost_audit_support_request_form_page_1
-      label: request_type
-      hint: null
+      name: request_type
+      label: Request Type
+      hint: Select whether you are requesting a cost audit review or general cost-related support.
       type: select_one
       options:
-      - cost audit
-      - support request
+      - Cost audit
+      - Support request
+      - Other
       required: true
     - id: 2
-      name: cost_audit_support_request_form_page_1
-      label: organization_name
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter the full name of your organization.
       type: text
       options: []
       required: true
     - id: 3
-      name: cost_audit_support_request_form_page_2
-      label: cost_category
-      hint: null
-      type: select_multiple
-      options:
-      - category a
-      - category b
-      - category c
+      name: requester_name
+      label: Your Name
+      hint: Enter your full name so we know who submitted this request.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: cost_audit_support_request_form_page_2
-      label: cost_estimate
-      hint: null
-      type: number
+      name: requester_email
+      label: Your Email
+      hint: We will use this address to follow up about your request.
+      type: email
       options: []
       required: true
     - id: 5
-      name: cost_audit_support_request_form_page_3
-      label: notes
-      hint: null
-      type: note
+      name: requester_phone
+      label: Your Phone
+      hint: Optional. Provide a number only if you would like to be reached by phone.
+      type: text
       options: []
       required: false
     - id: 6
-      name: cost_audit_support_request_form_page_3
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: cost_category
+      label: Cost Categories Involved
+      hint: Select every cost category this request relates to.
+      type: select_multiple
+      options:
+      - Labor
+      - Materials
+      - Equipment
+      - Software and IT
+      - Travel and expense
+      - Overhead
+      - Other
       required: true
     - id: 7
-      name: cost_audit_support_request_form_page_3
-      label: phone
-      hint: null
-      type: text
+      name: cost_estimate
+      label: Estimated Cost Amount
+      hint: Enter your best estimate of the cost or budget amount involved.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: audit_period_start
+      label: Audit Period Start Date
+      hint: Select the first day of the period this request covers.
+      type: date
       options: []
       required: false
-    - id: 8
-      name: cost_audit_support_request_form_page_4
-      label: submit
-      hint: null
-      type: time
-      options: []
-      required: true
     - id: 9
-      name: cost_audit_support_request_form_page_4
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: cost_audit_support_request_form_page_4
-      label: submitted_at
-      hint: null
+      name: audit_period_end
+      label: Audit Period End Date
+      hint: Select the last day of the period this request covers.
       type: date
+      options: []
+      required: false
+    - id: 10
+      name: request_description
+      label: Describe Your Request
+      hint: Explain what you need help with, including any context that would help us assist you.
+      type: text
       options: []
       required: true
     - id: 11
-      name: cost_audit_support_request_form_page_5
-      label: submitted_via
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: Choose how you would like us to follow up with you.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      required: false
     - id: 12
-      name: cost_audit_support_request_form_page_5
-      label: submitted_by_user
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: cost_audit_support_request_form_page_6
-      label: submitted_by_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: cost_audit_support_request_form_page_6
-      label: submitted_by_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: cost_audit_support_request_form_page_6
-      label: submitted_by_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: cost_audit_support_request_form_page_7
-      label: submitted_by_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: cost_audit_support_request_form_page_7
-      label: submitted_by_notes
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Add anything else we should know about your request.
       type: note
-      options: []
-      required: false
-    - id: 18
-      name: cost_audit_support_request_form_page_8
-      label: submitted_by_phone_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: cost_audit_support_request_form_page_8
-      label: submitted_by_email_1
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: cost_audit_support_request_form_page_9
-      label: submitted_by_notes_1
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: cost_audit_support_request_form_page_9
-      label: submitted_by_phone_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: cost_audit_support_request_form_page_10
-      label: submitted_by_email_2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: cost_audit_support_request_form_page_10
-      label: submitted_by_notes_2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: cost_audit_support_request_form_page_11
-      label: submitted_by_phone_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: cost_audit_support_request_form_page_11
-      label: submitted_by_email_3
-      hint: null
-      type: email
       options: []
       required: false

@@ -1,42 +1,28 @@
-# Routing Feedback Survey - Help Guide
+# Routing Feedback Survey — Help Guide
+
 ## Purpose
-The Routing Feedback Survey form is a tool to gather user feedback about their routing experience. This feedback will help us improve the performance and efficiency of our routing services.
+This survey collects feedback from delivery drivers and dispatch staff about the routes the routing system assigns. It is used by the routing and operations teams to find where directions fall short and to decide what to fix first. It captures the route number, an overall route rating, how well the system's directions performed, and specific notes about navigation problems or improvements.
 
 ## How To Complete This Form
-To provide valuable feedback, follow these steps:
-
-1. Make sure you've only submitted feedback if you haven't recently done so.
-2. Enter your name and any other necessary identifying information in the `User Name` field.
-3. Rate your overall experience with the options below:
-	* Good
-	* Fair
-	* Poor
-4. Provide any comments about your experience in the `Comments` field.
-5. Enter the route number in the `Route Number` field.
-6. Describe your experience in the `Route Description` field.
-7. Rate our system performance in the `System Performance` field.
-8. Suggest any improvements for our system in the `System Improvement` field.
-9. Provide any additional feedback in the `Feedback` field.
-10. Enter the date and time you submitted your feedback in the `Submitted At` field.
-11. Enter the name of the person or team that assigned you to the route in the `Assigned To` field.
+1. Enter the route or trip number you are giving feedback on, along with the date you ran it.
+2. Rate the route overall and rate how well the system's directions matched the road.
+3. Describe any wrong turns or confusing directions in the Navigation Issues field.
+4. Share what worked well and what you would change in the two comment fields.
+5. Use Additional Comments for anything else the routing team should know, then submit.
 
 ## Field-by-Field Explanation
+- **Reviewer Name** (text, optional): Your name, if you choose to share it.
+- **Route Number** (text, required): The route or trip number being reviewed.
+- **Route Date** (date, optional): The day the route was driven.
+- **Overall Route Rating** (select, required): Your overall impression of the route.
+- **Routing System Performance** (select, required): How well the directions matched the road.
+- **Navigation Issues** (text, optional): Wrong turns, confusing directions, or hard-to-find stops.
+- **What Went Well** (text, optional): Anything that worked especially well.
+- **Improvement Suggestions** (text, optional): Changes that would help on this route.
+- **Additional Comments** (text, optional): Anything else the team should know.
 
-* **User Name** (`user_name`, text, optional): Enter your name or any other identifying information you want to provide.
-* **Rating** (`rating`, number, optional): Rate your experience using the options below:
-	+ Good
-	+ Fair
-	+ Poor
-* **Comments** (`comments`, text, optional): Provide any comments about your experience.
-* **Route Number** (`route_number`, text, optional): Enter the number of the route you took.
-* **Route Description** (`route_description`, text, optional): Describe your experience in as much detail as you need.
-* **System Performance** (`system_performance`, select_one, optional): Rate our system performance:
-	+ Good
-	+ Fair
-	+ Poor
-* **System Improvement** (`system_improvement`, text, optional): Suggest any improvements for our system.
-* **Feedback** (`feedback`, text, optional): Provide any additional feedback about your experience.
-* **Submitted At** (`submitted_at`, date, optional): Enter the date and time you submitted your feedback.
-* **Submitted By** (`submitted_by`, text, optional): Enter the name of the person or team that assigned you to the route.
-* **Assigned To** (`assigned_to`, text, optional): Enter the name of the person or team that assigned you to the route.
-* **Comments** (`comments`, text, optional): This field is only here to help us remember any comments you made previously. You can add or edit these comments if you need to.
+## Before publishing
+- Decide how often you expect each driver to submit a survey. If you want one per route, say so in the intro so the same route is not rated repeatedly.
+- Confirm the Route Number format matches what drivers actually see in their dispatch app, so you can link each response to the right route record.
+- If you collect reviewer names, tell drivers in your announcement how the names are used and whether responses are anonymized before being shared.
+- Keep the rating wording consistent between Overall Route Rating and Routing System Performance so the results can be compared fairly.

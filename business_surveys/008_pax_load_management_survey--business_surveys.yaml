@@ -1,85 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: pax_load_management_survey
+    title: Flight Passenger Load Management Survey
     pages:
     - id: 1
       name: flight_number
       label: Flight Number
-      hint: null
+      hint: The airline flight code for this sector (for example, AA1234)
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: flight_date
       label: Flight Date
-      hint: null
+      hint: Scheduled date of departure
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: flight_time
-      label: Flight Time
-      hint: null
+      label: Departure Time
+      hint: Scheduled local departure time
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
       name: flight_type
       label: Flight Type
-      hint: null
+      hint: Whether this is a scheduled service, a charter, or a positioning flight
       type: select_one
       options:
-      - Flight
+      - Scheduled service
       - Charter
-      - Ferry
-      required: false
+      - Ferry (positioning)
+      required: true
     - id: 5
       name: flight_status
       label: Flight Status
-      hint: null
+      hint: Operational status of the flight when this survey was completed
       type: select_one
       options:
       - Scheduled
       - Departed
       - Arrived
       - Canceled
-      required: false
+      required: true
     - id: 6
       name: flight_number2
-      label: Flight Number 2
-      hint: null
+      label: Codeshare or Return Flight Number
+      hint: If this aircraft also flies a codeshare number or an associated return leg, enter it here
       type: text
       options: []
       required: false
     - id: 7
       name: passenger_type
-      label: Passenger Type
-      hint: null
+      label: Passenger Categories On Board
+      hint: Select every passenger category carried on this flight
       type: select_multiple
       options:
       - Adult
-      - Senior
       - Child
+      - Infant
+      - Senior
       required: false
     - id: 8
       name: aircraft_type
       label: Aircraft Type
-      hint: null
+      hint: Aircraft model operating this flight (for example, A320neo or 737-800)
       type: text
       options: []
       required: false
     - id: 9
       name: cargo_weight
       label: Cargo Weight
-      hint: null
+      hint: Total cargo load in kilograms; state the unit in Notes if you recorded pounds instead
       type: number
       options: []
       required: false
     - id: 10
       name: notes
       label: Notes
-      hint: null
-      type: note
+      hint: Anything that affects how these load figures should be read, such as offloads or unit changes
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: total_passengers
+      label: Total Passengers Carried
+      hint: Final boarded passenger count for this flight, not bookings held
+      type: number
+      options: []
+      required: true
+    - id: 12
+      name: seat_capacity
+      label: Available Seat Capacity
+      hint: Total sellable seats in the cabin configuration used on this flight
+      type: number
       options: []
       required: false

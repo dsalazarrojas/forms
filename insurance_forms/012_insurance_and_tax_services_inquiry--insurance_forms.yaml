@@ -5,29 +5,56 @@ inputSchema:
     pages:
     - id: 1
       name: first_name
-      label: first-name
-      hint: null
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: last_name
+      label: Last Name
+      hint: Enter your last name.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Provide an email for us to reply to your inquiry.
       type: email
       options: []
-      required: false
-    - id: 3
-      name: question
-      label: question
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_number
-      label: contact-number
-      hint: null
+      name: phone
+      label: Phone
+      hint: Provide a phone number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
+    - id: 5
+      name: service_of_interest
+      label: Which Service Are You Interested In?
+      hint: Select whether your inquiry is about insurance, tax services, or both.
+      type: select_one
+      options:
+      - Insurance
+      - Tax Services
+      - Both
+      required: true
+    - id: 6
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: Tell us how you would like to be reached. This is optional if you have no preference.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - No preference
+      required: false
+    - id: 7
+      name: question
+      label: Your Questions
+      hint: Describe your question so we can route it to the right specialist.
+      type: text
+      options: []
+      required: true

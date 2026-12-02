@@ -4,103 +4,161 @@ inputSchema:
     title: Employment Verification Form For Apartment Rental
     pages:
     - id: 1
-      name: applicant
-      label: applicant
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter the full name of the person applying to rent the apartment.
       type: text
       options: []
       required: true
     - id: 2
-      name: company_name
-      label: company name
-      hint: null
-      type: text
+      name: applicant_email
+      label: Applicant Email
+      hint: Provide the email where the applicant can be contacted about the rental application.
+      type: email
       options: []
       required: true
     - id: 3
-      name: job_title
-      label: job title
-      hint: null
+      name: property_address
+      label: Property Address Being Rented
+      hint: Enter the address of the apartment the applicant is applying for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: years_worked
-      label: years worked
-      hint: null
-      type: number
+      name: request_date
+      label: Date of Verification Request
+      hint: Select the date the verification was requested.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: salary
-      label: salary
-      hint: null
-      type: number
+      name: employee_name
+      label: Employee Name as Shown in Records
+      hint: Enter the applicant's name as it appears on the employer's payroll records.
+      type: text
       options: []
       required: true
     - id: 6
-      name: signature
-      label: signature
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the full legal name of the employer.
       type: text
       options: []
       required: true
     - id: 7
-      name: employment_start
-      label: employment start
-      hint: null
-      type: date
+      name: company_address
+      label: Company Address
+      hint: Enter the employer's work address.
+      type: text
       options: []
       required: false
     - id: 8
-      name: employment_end
-      label: employment end
-      hint: null
-      type: date
+      name: job_title
+      label: Job Title
+      hint: Enter the employee's current job title.
+      type: text
       options: []
       required: false
     - id: 9
-      name: employer_name
-      label: employer name
-      hint: null
-      type: text
-      options: []
+      name: employment_status
+      label: Employment Status
+      hint: Choose whether the employee currently works there, previously worked there, or was never employed there.
+      type: select_one
+      options:
+      - Currently Employed
+      - Formerly Employed
+      - Never Employed Here
       required: true
     - id: 10
-      name: employer_phone
-      label: employer phone
-      hint: null
-      type: text
+      name: employment_start_date
+      label: Employment Start Date
+      hint: Select the date the employee started working at the company.
+      type: date
       options: []
       required: true
     - id: 11
-      name: supervisor_name
-      label: supervisor name
-      hint: null
-      type: text
+      name: employment_end_date
+      label: Employment End Date
+      hint: Select the date employment ended, if the employee is no longer working there.
+      type: date
       options: []
       required: false
     - id: 12
-      name: supervisor_phone
-      label: supervisor phone
-      hint: null
+      name: employment_type
+      label: Employment Type
+      hint: Choose whether the position is full time, part time, contract, or temporary.
+      type: select_one
+      options:
+      - Full Time
+      - Part Time
+      - Contract
+      - Temporary
+      required: false
+    - id: 13
+      name: monthly_income
+      label: Gross Monthly Income
+      hint: Enter the employee's gross monthly income before taxes and deductions.
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: income_confirmed
+      label: Income Confirmed by Employer
+      hint: Confirm that the income amount above matches the employer's records.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
+      name: verifier_name
+      label: Verifier Name
+      hint: Enter the full name of the company representative completing this verification.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: verifier_title
+      label: Verifier Job Title
+      hint: Enter the verifier's position at the company, such as HR Manager or Payroll Clerk.
       type: text
       options: []
       required: false
-    - id: 13
-      name: employment_verification
-      label: employment verification
-      hint: null
+    - id: 17
+      name: verifier_email
+      label: Verifier Email
+      hint: Provide a company email for follow-up questions about this verification.
+      type: email
+      options: []
+      required: true
+    - id: 18
+      name: verifier_phone
+      label: Verifier Phone
+      hint: Enter a company phone number where the verifier can be reached.
+      type: text
+      options: []
+      required: true
+    - id: 19
+      name: verification_date
+      label: Date of Verification
+      hint: Select the date this verification is completed.
+      type: date
+      options: []
+      required: true
+    - id: 20
+      name: verification_result
+      label: Verification Result
+      hint: Choose the outcome of this verification for the landlord's records.
       type: select_one
       options:
-      - verified
-      - not verified
-      - pending
+      - Verified
+      - Not Verified
+      - Pending Further Review
       required: true
-    - id: 14
-      name: date_of_verification
-      label: date of verification
-      hint: null
-      type: date
+    - id: 21
+      name: comments
+      label: Comments
+      hint: Add any notes about the verification, such as a change in hours or a pending employment contract.
+      type: note
       options: []
       required: false

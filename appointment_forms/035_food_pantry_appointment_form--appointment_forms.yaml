@@ -1,68 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: food_pantry_appointment_form
+    title: Food Pantry Appointment Form
     pages:
     - id: 1
-      name: non_profit_organization
-      label: Non-profit Organization
-      hint: null
+      name: pantry_name
+      label: Food Pantry Name
+      hint: Select or enter the pantry you wish to visit.
       type: text
       options: []
       required: true
     - id: 2
-      name: name_of_food_pantry
-      label: Name of Food Pantry
-      hint: null
+      name: contact_full_name
+      label: Contact Full Name
+      hint: Enter the full name of the person picking up or coordinating the visit.
       type: text
       options: []
       required: true
     - id: 3
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Best number to confirm or adjust your appointment.
       type: text
       options: []
       required: true
     - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Email Address
+      hint: Optional. Confirmation can be sent here. Leave blank if you prefer phone only.
       type: email
       options: []
       required: false
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: date
-      label: Date
-      hint: null
+      name: appointment_date
+      label: Preferred Date
+      hint: Choose your first-choice date for the pantry visit.
       type: date
       options: []
       required: true
-    - id: 7
-      name: time
-      label: Time
-      hint: null
+    - id: 6
+      name: appointment_time
+      label: Preferred Time
+      hint: Choose your preferred time. Actual slot depends on pantry hours.
       type: time
+      options: []
+      required: true
+    - id: 7
+      name: household_size
+      label: Household Size
+      hint: Enter total number of people in your household, including yourself.
+      type: number
       options: []
       required: true
     - id: 8
       name: reason_for_visit
       label: Reason for Visit
-      hint: null
-      type: text
-      options: []
+      hint: Choose the best description for your visit.
+      type: select_one
+      options:
+      - Scheduled Food Pickup
+      - Emergency Assistance
+      - New Client Intake
+      - Donation Drop-Off Coordination
+      - Other
       required: true
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
+      name: referring_organization
+      label: Referring Organization
+      hint: If a nonprofit or agency referred you, enter its name. Otherwise write None.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Dietary restrictions, accessibility needs, or questions for pantry staff.
       type: text
       options: []
       required: false

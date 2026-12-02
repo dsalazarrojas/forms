@@ -4,70 +4,77 @@ inputSchema:
     title: Paid Leave Absence Form
     pages:
     - id: 1
-      name: paid_leave_absence_form
-      label: Paid Leave Absence Form
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: employee_name
+      label: Employee Full Name
+      hint: Enter your full name as it appears in your employment records.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: employee_id
+      label: Employee ID
+      hint: Optional. Enter your employee ID if you know it.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: description
-      label: Description
-      hint: Enter a brief description of your leave absence request
+      name: department
+      label: Department
+      hint: Optional. Enter the department or team you work in.
       type: text
       options: []
       required: false
     - id: 4
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email
+      label: Email
+      hint: Enter your work email so the request can be confirmed with you.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: form_ids
-      label: Form IDs
-      hint: null
+      name: leave_type
+      label: Leave Type
+      hint: Choose the type of paid leave you are requesting.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Vacation
+      - Sick leave
+      - Parental leave
+      - Personal leave
+      - Other
+      required: true
     - id: 6
-      name: output_file
-      label: Output File
-      hint: null
+      name: start_date
+      label: Leave Start Date
+      hint: Enter the first day of your absence.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: end_date
+      label: Leave End Date
+      hint: Enter the last day of your absence.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: reason
+      label: Reason for Leave
+      hint: Optional. Briefly explain the reason, or leave blank if you prefer not to share details.
       type: text
       options: []
       required: false
-    - id: 7
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 9
+      name: manager_name
+      label: Manager Name
+      hint: Optional. Enter the name of your manager or the person who should review this request.
+      type: text
+      options: []
       required: false
-    - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 10
+      name: notes
+      label: Additional Notes
+      hint: Optional. Add any details that will help HR or your manager process the request.
+      type: note
+      options: []
       required: false

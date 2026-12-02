@@ -6,83 +6,85 @@ inputSchema:
     - id: 1
       name: name
       label: Name
-      hint: null
+      hint: Enter the name you would like to appear on your membership badge and in the meetup directory.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter a valid email where we can send event invitations, reminders, and your membership confirmation.
       type: email
       options: []
       required: true
     - id: 3
       name: password
       label: Password
-      hint: null
+      hint: Create a password of at least 8 characters for your membership account.
       type: text
       options: []
       required: true
     - id: 4
       name: confirm_password
       label: Confirm Password
-      hint: null
+      hint: Re-enter your password exactly as you typed it above.
       type: text
       options: []
       required: true
     - id: 5
       name: interests
       label: Interests
-      hint: null
+      hint: Select the topics you would like to see at the meetup or hear presented.
       type: select_multiple
       options:
-      - Interest 1
-      - Interest 2
-      - prophets
-      - robotics
+      - AI and Machine Learning
+      - Web Development
+      - Cloud and DevOps
+      - Robotics
+      - Open Source
+      - Cybersecurity
       required: false
     - id: 6
       name: agree_terms
       label: Agree to Terms and Conditions
-      hint: null
+      hint: Members must accept the meetup's code of conduct to join. Choose Agree to continue.
       type: select_one
       options:
       - Agree
       - Disagree
-      required: false
+      required: true
     - id: 7
       name: phone
       label: Phone
-      hint: null
+      hint: Optional — add a number if you would like text reminders before events.
       type: text
       options: []
       required: false
     - id: 8
       name: confirm_phone
       label: Confirm Phone
-      hint: null
+      hint: Re-enter your phone number so we catch any typos. Only needed if you added a phone.
       type: text
       options: []
       required: false
     - id: 9
       name: address
       label: Address
-      hint: null
+      hint: Optional — a street address you are comfortable sharing in the member directory.
       type: text
       options: []
       required: false
     - id: 10
       name: city
       label: City
-      hint: null
+      hint: Optional — the city where you would be available to attend local meetups.
       type: text
       options: []
       required: false
     - id: 11
       name: state
       label: State
-      hint: null
+      hint: Choose the state where you would normally attend meetups.
       type: select_one
       options:
       - New York
@@ -91,29 +93,29 @@ inputSchema:
       required: false
     - id: 12
       name: zip
-      label: Zip
-      hint: null
+      label: Zip Code
+      hint: Optional — your postal code for the meetup city.
       type: text
       options: []
       required: false
     - id: 13
       name: join_date
       label: Join Date
-      hint: null
+      hint: The date your membership begins; today's date is used if blank.
       type: date
       options: []
       required: false
     - id: 14
       name: join_time
       label: Join Time
-      hint: null
+      hint: The time of day you create the membership, for the admin's records.
       type: time
       options: []
       required: false
     - id: 15
       name: meetup_days
       label: Meetup Days
-      hint: null
+      hint: Tell us any weekdays you'd most often be free; we can use this to schedule.
       type: text
       options: []
       required: false

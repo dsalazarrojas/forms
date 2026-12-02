@@ -1,7 +1,7 @@
 # Cleaning Checklist Form - Help Guide
 ## Purpose
 
-The Cleaning Checklist Form is a comprehensive cleaning report used to document the completion of various cleaning tasks across different areas of a property. The form is designed to be used by cleaning staff or inspectors to report on the status of each task, ensuring quality control and future reference.
+The Cleaning Checklist Form is a cleaning inspection report used to document the completion of cleaning tasks across different areas of a property. Cleaning staff and inspectors use it to record the status of every task — Completed, Not Applicable, or Needs Attention — along with start and end times and any issues, damage, or supply needs. The completed form serves as a quality-control record and a reference for future cleanings.
 
 ## How To Complete This Form
 
@@ -56,3 +56,10 @@ The Cleaning Checklist Form is a comprehensive cleaning report used to document 
 *   Report each task as accurately as possible.
 *   Document any issues or concerns for future reference.
 *   Sign the supervisor's signature if required.
+
+## Before Publishing
+- Review the task list so it matches the properties and cleaning services your business actually handles, and add or remove tasks rather than making staff choose between "Not Applicable" and "Needs Attention" for work outside their scope.
+- Use the "Issues or Damage Noted" field to record pre-existing damage at the property — a dated inspection record like this can help resolve disputes later, so make sure staff report concerns before cleaning begins.
+- The form records property addresses, times, and cleaning details. Keep completed records accessible only to the staff and supervisors who need them, and follow any data-protection rules that apply to your business.
+- Completing this checklist documents that tasks were performed; it does not certify that a property meets any health, sanitation, or regulatory standard. Do not imply otherwise in client communications.
+- If your records need the supervisor's approval to be valid, make the Supervisor Signature field required rather than optional before publishing.

@@ -1,30 +1,31 @@
-# rescue_application_form - Help Guide
+# Animal Rescue Adoption Application - Help Guide
 
 ## Purpose
-The <code>rescue_application_form</code> is a form used to record information about animal rescues. It is intended for individuals or organizations seeking to adopt a rescue animal. This form helps in providing critical information about the animal's condition, the adopter's details, and other relevant data required for the adoption process.
+This application is for individuals who want to adopt an animal from a rescue organization or shelter. It collects the applicant's contact details, the animal they are interested in, and information about their home environment. Rescue staff use the responses to assess whether the applicant can provide a safe and suitable home for the animal.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Start by filling in the required fields, such as "Adopts Application", "Animal", "Rescue Date" (if applicable), "Animal Type", "Contact Number", and "Adopter Signature".
-2. For the "Adopter Message" field, provide any additional information you'd like to share with the animal rescue team.
-3. Select the correct "Animal Type" for the animal you are interested in adopting.
-4. If applicable, select the "Rescue Date" when the animal was rescued.
-5. Fill in your contact details in the "Contact Details" field.
-6. If the animal has a distinct color, select it from the "Animal Color" options.
-7. If you are contacting from a specific location, select the correct "Rescue Location".
-8. Finally, confirm your "Adopter Signature" by selecting the correct option.
+1. Enter your full name, email address, and phone number.
+2. Provide the animal ID and select the animal type from the listing you are applying for.
+3. Describe your housing, household members, and pet ownership experience, and explain why you want to adopt.
+4. Select your preferred adoption location and type your full name as your signature to confirm the information is accurate.
 
 ## Field-by-Field Explanation
-* **Adopts Application** (`adopters_application`, text, required): This is the main application form for adopting a rescue animal. Provide your name and any relevant information.
-* **Animal** (`animal_id`, number, required): Enter the ID number of the animal you are interested in adopting.
-* **Rescue Date** (`rescue_date`, date, optional): If the animal was rescued, provide the date of the rescue.
-* **Contact Details** (`contact_details`, text, optional): Provide any additional contact information, such as address or phone number.
-* **Adopter Message** (`adopted_message`, text, optional): Share any additional information about yourself or the animal you are interested in adopting.
-* **Animal Type** (`animal_type`, select_one, required): Choose the type of animal you are interested in adopting. Options are "Dog", "Cat", "Other".
-* **Animal Color** (`animal_color`, select_multiple, optional): If the animal has a distinct color, select it from the options.
-* **Contact Number** (`contact_number`, text, required): Enter your contact number for follow-up communication.
-* **Adopter Details** (`adopted_details`, text, optional): Provide any additional details about yourself as an adopter.
-* **Rescue Location** (`rescue_location`, select_one, optional): If applicable, select the location where the animal was rescued.
-* **Adopter Signature** (`adopted_signature`, select_one, required): Confirm your signature by selecting the correct option.
-* **Assigned Tool** (`assigned_tool`, text, optional): This field is currently not required. However, you can provide any additional information about the assigned tool for the rescue operation.
+* **Applicant Name** (`applicant_name`, text, required): Your full legal name.
+* **Email Address** (`applicant_email`, email, required): A valid email for follow-up from the rescue team.
+* **Contact Number** (`contact_number`, text, required): The best phone number to reach you.
+* **Animal ID** (`animal_id`, text, required): The identifier of the animal you want to adopt, as shown in the shelter listing.
+* **Animal Type** (`animal_type`, select_one, required): Whether you are applying for a dog, cat, or other animal.
+* **Housing Type** (`housing_type`, select_one, required): The kind of home where the animal will live.
+* **Do You Have a Secure Outdoor Space?** (`has_yard`, select_one, required): Whether you have a secure yard or outdoor area.
+* **Household Members** (`household_members`, text, required): Who lives in your household, including adults, children, and other pets.
+* **Prior Pet Ownership Experience** (`adoption_experience`, text, optional): A brief description of your experience caring for animals.
+* **Why Do You Want to Adopt?** (`adopter_message`, text, required): Your motivation for adopting this animal.
+* **Preferred Adoption Location** (`rescue_location_preference`, select_one, optional): Where you would prefer to meet or collect the animal.
+* **Applicant Signature** (`adopter_signature`, text, required): Type your full name to confirm your information is accurate.
+
+## Before Publishing
+This application is a request — submission does not guarantee approval, and final placement decisions rest with the rescue organization after any required home checks or interviews. Update the animal IDs and listings before publishing so applicants reference real, available animals. Store applicant contact and household information securely and retain it only as long as your adoption process requires. Do not use this form to collect government IDs or payment details; adoption fees, if any, should be handled through a separate, secure process.
+
+## Tips
+* Be thorough in the household and experience fields — details help staff match you with the right animal.
+* Use the message field to mention work schedules or time at home, which helps assess care availability.

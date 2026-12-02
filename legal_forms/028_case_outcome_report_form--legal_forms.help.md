@@ -1,11 +1,5 @@
-<thinking>
-
 ## Purpose
-The Case Outcome Report Form is used to document and report on the outcome of a legal case. This form is a crucial tool for gathering and analyzing data on case outcomes, which can be used to inform decision-making, identify trends, and improve the efficiency and effectiveness of the legal system.
-
-This form is designed to provide a comprehensive record of the case details, including the case title, case type, case outcome, and any relevant settlement information. It also provides space to report on the key aspects of the case, including the damages awarded, judgment type, and the party involved's outcome.
-
-The form is intended to be used by legal professionals, such as lawyers and judges, to report on cases that have been resolved. It is a vital tool for tracking and analyzing case outcomes, which can help to identify areas for improvement in the legal system and inform future case management.
+Attorneys and legal operations staff use this form to record the final outcome of a resolved case, including the disposition, settlement or judgment details, party results, and any appeal status. It captures case identifiers, court information, the reporting attorney's details, and lessons learned so a firm or legal department can track trends across its matters. The form is an internal record-keeping and analysis tool for closed cases. It is not an official court filing and does not substitute for the court's own record of the disposition.
 
 ## How To Complete This Form
 
@@ -90,3 +84,10 @@ The form is intended to be used by legal professionals, such as lawyers and judg
 *   Ensure that all fields are filled in accurately and completely.
 *   Use this form to identify trends and areas for improvement in the legal system.
 *   Review and submit the form carefully before submitting it.
+
+## Before publishing
+- This is an internal case-tracking and analysis document, not an official court filing, a legal document of record, or legal advice. Do not present it as binding, and make clear it does not replace the court's own disposition record.
+- Case data (case number, title, party outcomes, settlement amounts, and appeal status) is sensitive: restrict access to authorized personnel, respect attorney-client confidentiality expectations, and redact or restrict sharing if the report is ever distributed outside the team.
+- Fields like "Does This Case Set Precedent" and "Compliance Status" are internal assessments, not court determinations — confirm the labels match how your firm actually uses these terms.
+- The Reporting Attorney Name and Attorney Signature Date are typed attestations on this form; verify your firm's standards for approving and signing matter reports.
+- Check whether your jurisdiction or practice area requires outcome reporting to courts, clients, or insurers, and align the Case Outcome, Settlement, and Appeal option lists with what your office actually tracks.

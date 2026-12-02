@@ -1,80 +1,69 @@
 inputSchema:
   type: object
   properties:
-    title: Sample Diversity And Inclusion Questions For Staff
+    title: Staff Diversity and Inclusion Survey
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: role_or_department
+      label: Role or department
+      hint: Optional. Helps us understand responses across the organization.
       type: text
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
+      name: age_range
+      label: Age range
+      hint: Optional. Choose the range that applies to you.
+      type: select_one
+      options:
+      - Under 25
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 or older
+      - Prefer not to say
       required: false
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
       name: ethnicity
-      label: Ethnicity
-      hint: null
+      label: Which best describes your ethnic background?
+      hint: Optional. Select the option you identify with most.
       type: select_one
       options:
-      - African American
+      - African American or Black
       - Asian
-      - Latino
-      - Native American
+      - Hispanic or Latino
+      - Native American or Alaska Native
       - White
-      - Other
-      required: false
-    - id: 7
-      name: gender_identity
-      label: Gender Identity
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
+      - Two or more races
       - Other
       - Prefer not to say
       required: false
-    - id: 8
-      name: disability_status
-      label: Disability Status
-      hint: null
+    - id: 4
+      name: gender_identity
+      label: How do you describe your gender identity?
+      hint: Optional. Select the option that fits you best.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Man
+      - Woman
+      - Non-binary
+      - Other
+      - Prefer not to say
       required: false
-    - id: 9
+    - id: 5
+      name: disability_status
+      label: Do you identify as a person with a disability?
+      hint: Optional. Your answer is used only to understand inclusion.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Prefer not to say
+      required: false
+    - id: 6
       name: language_spoken_at_home
-      label: Language Spoken At Home
-      hint: null
+      label: Which languages do you speak at home?
+      hint: Optional. Select all that apply.
       type: select_multiple
       options:
       - English
@@ -83,94 +72,39 @@ inputSchema:
       - Tagalog
       - French
       - Other
+      - Prefer not to say
       required: false
-    - id: 10
+    - id: 7
       name: highest_education_level
-      label: Highest Education Level
-      hint: null
+      label: What is your highest level of education?
+      hint: Optional. Choose the highest level you have completed.
       type: select_one
       options:
-      - High School
+      - High school or GED
       - Some college
-      - College
-      - Associate's
-      - Bachelor's
-      - Master's
-      - Doctoral
-      required: false
-    - id: 11
-      name: highest_education_field_of_study
-      label: Highest Education Field Of Study
-      hint: null
-      type: select_multiple
-      options:
-      - Arts
-      - Engineering
-      - Law
-      - Medicine
+      - Associate's degree
+      - Bachelor's degree
+      - Master's degree
+      - Doctoral degree
       - Other
+      - Prefer not to say
       required: false
-    - id: 12
-      name: staff_diversity_group
-      label: Staff Diversity Group
-      hint: null
-      type: select_multiple
-      options:
-      - African American
-      - Asian
-      - Latino
-      - Native American
-      - White
-      - Other
-      required: false
-    - id: 13
+    - id: 8
       name: work_status
-      label: Work Status
-      hint: null
+      label: What is your employment status?
+      hint: Optional. Select the option that applies to you.
       type: select_one
       options:
       - Full-time
       - Part-time
       - Contract
-      - Freelance
+      - Temporary
+      - Prefer not to say
       required: false
-    - id: 14
-      name: work_type
-      label: Work Type
-      hint: null
-      type: select_multiple
-      options:
-      - Administrative
-      - Clinical
-      - Research
-      - Other
-      required: false
-    - id: 15
-      name: staff_diversity_group_leadership_role
-      label: Staff Diversity Group Leadership Role
-      hint: null
-      type: select_multiple
-      options:
-      - Leader
-      - Participant
-      - Other
-      required: false
-    - id: 16
-      name: highest_education_field_of_study
-      label: Highest Education Field Of Study
-      hint: null
-      type: select_multiple
-      options:
-      - Arts
-      - Engineering
-      - Law
-      - Medicine
-      - Other
-      required: false
-    - id: 17
+    - id: 9
       name: work_shift
-      label: Work Shift
-      hint: null
+      label: Which shifts do you typically work?
+      hint: Optional. Select all that apply.
       type: select_multiple
       options:
       - Morning
@@ -178,60 +112,63 @@ inputSchema:
       - Evening
       - Night
       - Rotating
+      - Prefer not to say
       required: false
-    - id: 18
-      name: staff_diversity_group_leadership_role_other
-      label: Staff Diversity Group Leadership Role Other
-      hint: null
-      type: text
-      options: []
+    - id: 10
+      name: work_type
+      label: What type of work do you do?
+      hint: Optional. Select the area that best describes your role.
+      type: select_multiple
+      options:
+      - Administrative
+      - Clinical
+      - Research
+      - Technical
+      - Customer-facing
+      - Other
+      - Prefer not to say
       required: false
-    - id: 19
-      name: highest_education_level_other
-      label: Highest Education Level Other
-      hint: null
-      type: text
-      options: []
+    - id: 11
+      name: d_and_i_involvement
+      label: How involved are you in diversity and inclusion efforts?
+      hint: Optional. Select all that apply.
+      type: select_multiple
+      options:
+      - Employee resource group member
+      - ERG leader
+      - D&I training participant
+      - D&I committee member
+      - Not currently involved
+      - Other
       required: false
-    - id: 20
-      name: highest_education_major
-      label: Highest Education Major
-      hint: null
-      type: text
-      options: []
+    - id: 12
+      name: inclusion_sense
+      label: How included do you feel at work?
+      hint: Optional. Tell us how included you generally feel.
+      type: select_one
+      options:
+      - Very included
+      - Included
+      - Neutral
+      - Somewhat excluded
+      - Excluded
+      - Prefer not to say
       required: false
-    - id: 21
-      name: highest_education_field_of_study_other
-      label: Highest Education Field Of Study Other
-      hint: null
-      type: text
-      options: []
+    - id: 13
+      name: experienced_exclusion
+      label: In the past year, have you experienced or witnessed exclusion or discrimination at work?
+      hint: Optional. Select all that apply.
+      type: select_multiple
+      options:
+      - Yes, I have experienced it
+      - Yes, I have witnessed it
+      - 'No'
+      - Prefer not to say
       required: false
-    - id: 22
-      name: staff_diversity_group_leadership_role_other
-      label: Staff Diversity Group Leadership Role Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: highest_education_institution
-      label: Highest Education Institution
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: highest_education_degree
-      label: Highest Education Degree
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: highest_education_area_of_study
-      label: Highest Education Area Of Study
-      hint: null
+    - id: 14
+      name: additional_comments
+      label: Anything else you would like to share?
+      hint: Optional. Help us understand how to make the workplace more inclusive.
       type: text
       options: []
       required: false

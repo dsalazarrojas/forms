@@ -1,203 +1,208 @@
 inputSchema:
   type: object
   properties:
-    title: motorcycle_license_application_form
+    title: Motorcycle License Application
     pages:
     - id: 1
       name: basic_info
       label: First Name
-      hint: null
+      hint: Enter your legal first name as on your government ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Enter your legal last name as on your government ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter in YYYY-MM-DD format. Must meet the minimum age for the license class.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: address
-      label: Address
-      hint: null
+      label: Street Address
+      hint: Residential address where licensing correspondence will be sent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: city
       label: City
-      hint: null
+      hint: City for your residential address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: state
       label: State
-      hint: null
+      hint: Choose the state where you are applying.
       type: select_one
       options:
       - California
       - New York
       - Texas
-      required: false
+      - Other (Enter in Notes)
+      required: true
     - id: 7
       name: zip_code
-      label: Zip Code
-      hint: null
-      type: number
+      label: ZIP Code
+      hint: Five-digit ZIP code for your residential address.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Mobile or day phone where licensing staff can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Address where application updates and next steps will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 10
       name: rider_license_number
-      label: Rider License Number
-      hint: null
+      label: Existing Driver License Number (If Any)
+      hint: Enter your current driver license number, or leave blank if you do not have one.
       type: text
       options: []
       required: false
     - id: 11
       name: motorcycle_license_type
-      label: Motorcycle License Type
-      hint: null
+      label: Motorcycle License Class Requested
+      hint: Choose the class that matches your training and intended motorcycle type.
       type: select_one
       options:
-      - Class A
-      - Class B
-      - Class C
-      required: false
+      - Class M1 — Full Motorcycle
+      - Class M2 — Moped and Limited Motorcycle
+      - Endorsement Add-On to Current License
+      required: true
     - id: 12
       name: vehicle_class
-      label: Vehicle Class
-      hint: null
+      label: Vehicle Type(s) You Plan to Ride
+      hint: Select all that apply to your intended riding.
       type: select_multiple
       options:
-      - Motorcycle
-      - Motorhome
-      - Mopeds
+      - Standard Motorcycle
+      - Scooter
+      - Moped
+      - Three-Wheeled Motorcycle
       required: false
     - id: 13
       name: motorcycle_license_number
-      label: Motorcycle License Number
-      hint: null
+      label: Existing Motorcycle License Number (If Renewing or Transferring)
+      hint: Leave blank if this is your first motorcycle license application.
       type: text
       options: []
       required: false
     - id: 14
       name: motorcycle_license_issue_date
-      label: Motorcycle License Issue Date
-      hint: null
+      label: Existing Motorcycle License Issue Date (If Any)
+      hint: Date your current motorcycle license was issued (YYYY-MM-DD), if applicable.
       type: date
       options: []
       required: false
     - id: 15
       name: motorcycle_license_expiration_date
-      label: Motorcycle License Expiration Date
-      hint: null
+      label: Existing Motorcycle License Expiration Date (If Any)
+      hint: Expiration date on your current motorcycle license, if you have one.
       type: date
       options: []
       required: false
     - id: 16
       name: motorcycle_license_status
-      label: Motorcycle License Status
-      hint: null
-      type: select_multiple
+      label: Current Motorcycle License Status (If Any)
+      hint: Select the status of any existing motorcycle credential.
+      type: select_one
       options:
+      - No Existing License — First Time Applicant
       - Active
-      - Suspended
-      - Revoked
+      - Expired — Needs Renewal
+      - Suspended or Revoked
       required: false
     - id: 17
       name: insurance_policy_status
-      label: Insurance Policy Status
-      hint: null
-      type: select_multiple
+      label: Motorcycle Insurance Status
+      hint: Choose the status of insurance for the motorcycle you will ride.
+      type: select_one
       options:
-      - Active
-      - Expired
-      - Suspended
+      - Insured — Active Policy
+      - Will Insure Before Riding
+      - Not Yet Applicable — No Motorcycle Yet
       required: false
     - id: 18
       name: insurance_policy_issue_date
-      label: Insurance Policy Issue Date
-      hint: null
+      label: Insurance Policy Start Date (If Insured)
+      hint: Effective date of your current motorcycle insurance policy.
       type: date
       options: []
       required: false
     - id: 19
       name: insurance_policy_expiration_date
-      label: Insurance Policy Expiration Date
-      hint: null
+      label: Insurance Policy Expiration Date (If Insured)
+      hint: Expiration date of your current motorcycle insurance policy.
       type: date
       options: []
       required: false
     - id: 20
       name: vehicle_registration_date
-      label: Vehicle Registration Date
-      hint: null
+      label: Vehicle Registration Date (If Registered)
+      hint: Date your motorcycle was registered, if you already own one.
       type: date
       options: []
       required: false
     - id: 21
       name: vehicle_registration_status
       label: Vehicle Registration Status
-      hint: null
-      type: select_multiple
+      hint: Choose the current registration status for your motorcycle.
+      type: select_one
       options:
       - Registered
-      - Unregistered
-      - Cancelled
+      - Not Yet Registered
+      - Registration Pending
       required: false
     - id: 22
       name: vehicle_license_renewal_date
-      label: Vehicle License Renewal Date
-      hint: null
+      label: Planned License Renewal or Test Date
+      hint: If you have a scheduled knowledge or skills test, enter the date.
       type: date
       options: []
       required: false
     - id: 23
       name: vehicle_license_renewal_status
-      label: Vehicle License Renewal Status
-      hint: null
-      type: select_multiple
+      label: Where Are You in the Licensing Process?
+      hint: Choose the stage that best describes your application today.
+      type: select_one
       options:
-      - Renewed
-      - Expiring
-      - Not Due
+      - Ready to Schedule Tests
+      - Tests Scheduled
+      - Awaiting Results
+      - Renewal — Already Licensed
       required: false
     - id: 24
       name: vehicle_license_cancellation_date
-      label: Vehicle License Cancellation Date
-      hint: null
+      label: Prior Cancellation Date (If Any)
+      hint: If a prior motorcycle credential was canceled, enter the date. Otherwise leave blank.
       type: date
       options: []
       required: false
     - id: 25
       name: vehicle_license_cancellation_status
-      label: Vehicle License Cancellation Status
-      hint: null
-      type: select_multiple
+      label: Prior Cancellation Status (If Any)
+      hint: Select the status only if you had a prior cancellation; otherwise choose Not Applicable.
+      type: select_one
       options:
-      - Cancellation In Progress
+      - Not Applicable
+      - Cancellation in Progress
       - Cancellation Complete
       required: false

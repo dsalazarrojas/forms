@@ -1,36 +1,26 @@
-# rural_regeneration_residency_booking_form - Help Guide
+# Rural Regeneration Residency Booking Form - Help Guide
+
 ## Purpose
-This form is used to book a rural regeneration residency project. Please fill out the form completely and accurately to ensure a successful booking process.
+This form lets artists, researchers, and practitioners apply for a rural regeneration residency — a hosted stay tied to community and landscape projects in rural areas. It is used by applicants to describe their project, discipline, and preferred dates, and by hosts to review proposals, check availability, and coordinate placements. The project description links the residency to local regeneration goals.
 
 ## How To Complete This Form
-- First, select the preferred dates for your project. This will help us determine the availability of the residency space.
-- Next, provide details about your project, including project start date, project duration, project end date, project location, and project type (music, visual, or performance).
-- Then, enter your artist information, including your name, email, and phone number.
-- Finally, select the submission option that best suits your needs.
+Enter your contact details first, then provide your project title and a description that explains the rural connection. Select your discipline, preferred start date, and duration, and add a portfolio link if you have one. Include any budget estimates, site preferences, or access needs before submitting.
 
 ## Field-by-Field Explanation
-* **Booking Request** (`booking_request`, `text`, optional): This is a free-text field where you can provide any additional information about your project or request.
-* **Preferred Dates** (`preferred_dates`, `select_multiple`, optional): Select the dates you are interested in for your project. Please note that the availability of the dates will be determined by the residency space.
-* **Project Details** (`project_details`, `text`, optional): Provide a brief description of your project, including any relevant details that may help us understand your proposal.
-* **Project Start Date** (`project_start_date`, `date`, optional): Enter the date you plan to start your project on (if applicable).
-* **Project Start Time** (`project_start_time`, `time`, optional): Enter the time you plan to start your project on (if applicable).
-* **Project Duration** (`project_duration`, `select_one`, optional): Select the duration of your project (1 week, 2 weeks, or 3 weeks).
-* **Project End Date** (`project_end_date`, `date`, optional): Enter the date you plan to end your project on (if applicable).
-* **Project End Time** (`project_end_time`, `time`, optional): Enter the time you plan to end your project on (if applicable).
-* **Artist Statement** (`artist_statement`, `text`, optional): Enter a brief statement about your project and its significance.
-* **Project Image** (`project_image`, `text`, optional): Upload an image or video file to accompany your proposal.
-* **Artist Name** (`artist_name`, `text`, optional): Enter your name as the artist or submitter.
-* **Artist Email** (`artist_email`, `email`, optional): Enter your email address.
-* **Artist Phone** (`artist_phone`, `text`, optional): Enter your phone number.
-* **Project Budget** (`project_budget`, `number`, optional): Enter your project budget (if applicable).
-* **Project Location** (`project_location`, `text`, optional): Enter the location where your project will take place.
-* **Project Status** (`project_status`, `select_one`, optional): Select the current status of your project (approved, rejected, or pending).
-* **Project Notes** (`project_notes`, `note`, optional): Enter any additional notes or comments about your project.
-* **Project Type** (`project_type`, `select_one`, optional): Select the type of your project (music, visual, or performance).
-* **Project URL** (`project_url`, `text`, optional): Enter a URL related to your project (if applicable).
-* **Submit** (`submit`, `select_multiple`, optional): Select the submission option that best suits your needs (submit, submit and edit, or submit and save draft).
-* **Project Start Date 2** (`project_start_date_2`, `date`, optional): Enter the date you plan to start your project on (if applicable).
-* **Project Duration 2** (`project_duration_2`, `select_one`, optional): Select the duration of your project (1 week, 2 weeks, or 3 weeks).
-* **Project End Date 2** (`project_end_date_2`, `date`, optional): Enter the date you plan to end your project on (if applicable).
-* **Submitter Phone** (`submitter_phone`, `text`, optional): Enter the phone number of the submitter.
-* **Submitter Email** (`submitter_email`, `email`, optional): Enter the email address of the submitter.
+* **Applicant Full Name**: Your name for residency records. Required.
+* **Applicant Email**: For all correspondence about your application. Required.
+* **Applicant Phone**: Optional contact with country code if international.
+* **Project Title**: Short working title. Required.
+* **Project Description**: What you will do and how it relates to rural regeneration. Required.
+* **Artist or Practitioner Statement**: Background and motivation for this residency.
+* **Project Discipline**: Visual Arts, Music and Sound, Performance, Writing and Research, Film and Media, or Community Practice. Required.
+* **Preferred Start Date**: When you would like to begin. Required.
+* **Requested Duration**: 1 Week, 2 Weeks, 3 Weeks, or 1 Month. Required.
+* **Preferred End Date**: End date if known; otherwise calculated from start and duration.
+* **Preferred Residency Site**: Village or site preference, if any.
+* **Portfolio or Website URL**: Link to work samples.
+* **Project Budget Estimate**: Approximate budget in local currency, if known.
+* **Additional Notes**: Access needs, collaborators, or other host details.
+
+## Before publishing
+An application submitted here is not a confirmed residency — confirm selection criteria, capacity, dates, and any fees, stipends, or accommodation terms before promising placement. Do not imply accreditation, funding, or visa sponsorship you cannot provide, and clarify who covers travel, insurance, and materials. Handle applicant contact and portfolio data under your privacy policy, and state whether project outcomes will be shared publicly and with what consent. Verify site safety, access, and host-community agreements are current before opening bookings.

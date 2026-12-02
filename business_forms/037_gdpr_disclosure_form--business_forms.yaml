@@ -1,106 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: gdpr_disclosure_form
+    title: GDPR Privacy Disclosure Notice
     pages:
     - id: 1
-      name: user_information
-      label: User Information
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: how_information_will_be_used
-      label: How information will be used
-      hint: null
-      type: select_multiple
-      options:
-      - We will use the information to improve our services.
-      - We will sell your information to third parties.
-      - We will use the information for marketing purposes.
-      required: false
-    - id: 3
-      name: information_shall_be_shared
-      label: Information shall be shared
-      hint: null
-      type: select_multiple
-      options:
-      - With internal teams
-      - With external partners
-      - Both
-      required: false
-    - id: 4
-      name: data_collection
-      label: Data collection
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: data_retention
-      label: Data retention
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Legal name of the organization providing this privacy notice
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: data_subject_name
+      label: Your Full Name
+      hint: Your full name as the person whose personal data is being processed
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: data_subject_email
+      label: Your Email Address
+      hint: Email where you can be reached about your data rights
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: personal_data_collected
+      label: Categories of Personal Data Collected
+      hint: Select all types of personal data that apply to this processing
+      type: select_multiple
+      options:
+      - Contact details (name, email, phone)
+      - Account and transaction records
+      - Website usage and cookies
+      - Employment or application information
+      - Sensitive personal data (health, biometric, etc.)
+      required: true
+    - id: 5
+      name: purposes_of_processing
+      label: Purposes of Processing
+      hint: Select all purposes for which your data is being used
+      type: select_multiple
+      options:
+      - Service delivery and account administration
+      - Customer support and communications
+      - Product improvement and analytics
+      - Marketing with your consent
+      - Legal and regulatory compliance
+      required: true
     - id: 6
+      name: legal_basis
+      label: Legal Basis for Processing
+      hint: The lawful basis relied upon for processing your data
+      type: select_one
+      options:
+      - Consent
+      - Contract performance
+      - Legitimate interest
+      - Legal obligation
+      - Vital interests
+      required: true
+    - id: 7
+      name: data_recipients
+      label: Who Will Receive Your Data
+      hint: Select all categories of recipients who may receive your data
+      type: select_multiple
+      options:
+      - Internal authorized staff only
+      - Service providers under contract (processors)
+      - Legal or regulatory authorities when required
+      - No recipients beyond the controller
+      required: true
+    - id: 8
+      name: international_transfers
+      label: International Data Transfers
+      hint: Will your data be transferred outside the EEA or UK?
+      type: select_one
+      options:
+      - No international transfers
+      - Yes — with adequacy decision or standard contractual clauses
+      - Not applicable — processing is domestic only
+      required: true
+    - id: 9
+      name: retention_period
+      label: Data Retention Period
+      hint: How long your data will be kept before deletion or anonymization
+      type: select_one
+      options:
+      - Until the service relationship ends
+      - For a fixed period stated in our privacy policy
+      - As required by applicable law
+      - Until you withdraw consent
+      required: true
+    - id: 10
+      name: data_subject_rights
+      label: I Understand My Data Rights
+      hint: Confirm you have been informed of your rights including access, rectification, erasure, and objection
+      type: select_one
+      options:
+      - Yes, I have read and understand my rights
+      - I would like more information before proceeding
+      required: true
+    - id: 11
       name: contact_preferences
-      label: Contact Preferences
-      hint: null
+      label: Communication Preferences
+      hint: How you would like to receive privacy-related communications
       type: select_one
       options:
       - Email
       - Phone
-      - Both
-      - No Contact
-      - Yes Contact
-      required: false
-    - id: 7
-      name: data_storage
-      label: Data Storage
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: data_security
-      label: Data Security
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: data_transfer
-      label: Data Transfer
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: gdpr_policy
-      label: GDPR Policy
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: gdpr_contact
-      label: GDPR Contact
-      hint: null
-      type: email
-      options: []
+      - Either email or phone
+      - No marketing contact — transactional only
       required: false
     - id: 12
-      name: terms_and_conditions
-      label: Terms and Conditions
-      hint: null
+      name: dpo_contact
+      label: Data Protection Officer Contact
+      hint: Email address of the data protection officer for questions or complaints
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm you have read this disclosure and understand how your data will be handled
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I acknowledge I have read and understand this privacy disclosure
+      - I do not acknowledge — I need further clarification
+      required: true

@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_header_personal
       label: -- Personal Information --
-      hint: null
+      hint: Tell us about yourself.
       type: note
       options: []
       required: false
@@ -47,7 +47,7 @@ inputSchema:
     - id: 6
       name: section_header_contact
       label: -- Contact Information --
-      hint: null
+      hint: How we can reach you about the cleanup event.
       type: note
       options: []
       required: false
@@ -75,28 +75,28 @@ inputSchema:
     - id: 10
       name: city
       label: City
-      hint: null
+      hint: City where you live.
       type: text
       options: []
       required: true
     - id: 11
       name: state
       label: State/Province
-      hint: null
+      hint: Your state or province.
       type: text
       options: []
       required: true
     - id: 12
       name: zip_code
       label: ZIP/Postal Code
-      hint: null
+      hint: Your ZIP or postal code.
       type: text
       options: []
       required: true
     - id: 13
       name: section_header_volunteer
       label: -- Volunteer Information --
-      hint: null
+      hint: Tell us about your volunteer experience and interests.
       type: note
       options: []
       required: false
@@ -106,8 +106,8 @@ inputSchema:
       hint: Have you volunteered before?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: volunteer_history
@@ -133,7 +133,7 @@ inputSchema:
     - id: 17
       name: section_header_availability
       label: -- Availability --
-      hint: null
+      hint: When and how often you can help.
       type: note
       options: []
       required: false
@@ -171,7 +171,7 @@ inputSchema:
     - id: 21
       name: section_header_skills
       label: -- Skills and Abilities --
-      hint: null
+      hint: Let us know what you can contribute.
       type: note
       options: []
       required: false
@@ -200,7 +200,7 @@ inputSchema:
     - id: 24
       name: section_header_interests
       label: -- Interests and Roles --
-      hint: null
+      hint: What role you would like to take on.
       type: note
       options: []
       required: false
@@ -218,7 +218,7 @@ inputSchema:
     - id: 26
       name: section_header_other
       label: -- Additional Information --
-      hint: null
+      hint: Anything else we should know.
       type: note
       options: []
       required: false
@@ -245,23 +245,23 @@ inputSchema:
     - id: 29
       name: transportation_need
       label: Do You Need Transportation?
-      hint: null
+      hint: Select whether you need help getting to the cleanup site.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 30
       name: section_header_agreement
       label: -- Agreement and Waiver --
-      hint: null
+      hint: Review and confirm your agreement.
       type: note
       options: []
       required: false
     - id: 31
       name: agree_waiver
       label: I agree to the volunteer waiver and liability release
-      hint: null
+      hint: Select whether you agree to the volunteer waiver and liability release.
       type: select_one
       options:
       - I Agree
@@ -270,7 +270,7 @@ inputSchema:
     - id: 32
       name: agree_code_of_conduct
       label: I agree to follow the Code of Conduct
-      hint: null
+      hint: Select whether you agree to follow the volunteer Code of Conduct.
       type: select_one
       options:
       - I Agree

@@ -1,75 +1,31 @@
 # Homelessness Perception Among Students Survey - Help Guide
+
 ## Purpose
-This form is a survey designed to gather students' perceptions and experiences related to homelessness. It is intended to help educators and researchers understand the impact of homelessness on students.
+This survey gathers students' views on the causes and effects of homelessness and how it relates to student life. It is used by educators, researchers, and student organizations to understand awareness of homelessness and inform support programs. It collects basic demographic information, perceptions of common causes and effects, and an optional personal experience answer.
 
 ## How To Complete This Form
-1. Choose your age group from the drop-down menu.
-2. Answer each question with either "Yes" or "No" for yes or no.
-3. Select all that apply from the options list for each question.
+1. Answer the two demographic questions about your age group and student status.
+2. For each cause and effect statement, choose whether you think it is a cause or effect of homelessness: Yes, No, or Not Sure.
+3. Answer the personal experience question truthfully — it is voluntary and anonymous, and Prefer Not to Say is always an option.
+4. Use the Additional Comments box for anything else you would like to share.
 
 ## Field-by-Field Explanation
+* **Age Group** (`age_group`): Select your age group.
+* **Student Status** (`student_status`): Select whether you are a full-time student, part-time student, or not currently enrolled.
+* **Unemployment or Loss of Income** (`cause_unemployment`): Indicate whether you think unemployment or loss of income is a common cause of homelessness.
+* **Lack of Affordable Housing** (`cause_housing`): Indicate whether you think lack of affordable housing is a common cause of homelessness.
+* **Mental Health Issues** (`cause_mental_health`): Indicate whether you think mental health issues are a common cause of homelessness.
+* **Substance Use** (`cause_substance`): Indicate whether you think substance use is a common cause of homelessness.
+* **Family Conflict or Domestic Violence** (`cause_family_conflict`): Indicate whether you think family conflict or domestic violence is a common cause of homelessness.
+* **Difficulty Attending School** (`effect_academic`): Indicate whether you think homelessness affects a student's ability to attend or focus in school.
+* **Physical and Mental Health** (`effect_health`): Indicate whether you think homelessness affects students' physical or mental health.
+* **Social Isolation** (`effect_social`): Indicate whether you think homelessness makes it harder for students to connect with peers.
+* **Meeting Basic Needs** (`effect_basic_needs`): Indicate whether you think homelessness affects students' ability to meet basic needs like food and hygiene.
+* **Have You Experienced Housing Instability?** (`personal_experience`): Answer voluntarily. Select Yes if you have ever been without stable housing, No if you have not, or Prefer Not to Say.
+* **Additional Comments** (`comments`): Anything else you would like to share about homelessness and students.
 
-* **demographic info (1)** (`demographic_info`, select_one, required): This question asks for your age group.
-	+ Please choose your age group from the options: 18, 20, 24.
-* **home-cause-1 (2)** (`home_cause_1`, select_multiple, required): This question asks if you have been affected by homelessness in the following ways:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-cause-2 (3)** (`home_cause_2`, select_multiple, required): This question asks if you have been affected by homelessness in the following ways:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-effect-1 (4)** (`home_effect_1`, select_multiple, required): This question asks if you have experienced the following effects of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-effect-2 (5)** (`home_effect_2`, select_multiple, required): This question asks if you have experienced the following effects of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-effect-3 (6)** (`home_effect_3`, select_multiple, required): This question asks if you have experienced the following effects of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-effect-4 (7)** (`home_effect_4`, select_multiple, required): This question asks if you have experienced the following effects of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-effect-5 (8)** (`home_effect_5`, select_multiple, required): This question asks if you have experienced the following effects of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-effect-6 (9)** (`home_effect_6`, select_multiple, required): This question asks if you have experienced the following effects of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-cause-1 (10)** (`home_cause_1`, select_multiple, required): This question asks if you have experienced the following causes of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-cause-2 (11)** (`home_cause_2`, select_multiple, required): This question asks if you have experienced the following causes of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-cause-3 (12)** (`home_cause_3`, select_multiple, required): This question asks if you have experienced the following causes of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-cause-4 (13)** (`home_cause_4`, select_multiple, required): This question asks if you have experienced the following causes of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-cause-5 (14)** (`home_cause_5`, select_multiple, required): This question asks if you have experienced the following causes of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-* **home-cause-6 (15)** (`home_cause_6`, select_multiple, required): This question asks if you have experienced the following causes of homelessness:
-	+ Please select all that apply for yes or no:
-		- Yes
-		- No
-
-## Tips
-
-* Answer each question honestly and to the best of your knowledge.
-* Select all that apply for yes or no questions.
-* If you have any questions or concerns, please contact the survey administrator.
+## Before Publishing
+- **Ethics review**: If this survey is part of a research or institutional study, obtain approval from your school's ethics or institutional review board before administering it to students.
+- **Voluntary and anonymous**: State clearly that participation is voluntary and that individual responses will not be linked to identifying information.
+- **Support resources**: This survey covers a sensitive topic. Include contact information for local support services, such as counseling and housing assistance, that students can use if the questions raise concerns.
+- **Minors**: If respondents may be under 18, confirm the parental consent requirements that apply in your jurisdiction before collecting responses.

@@ -1,25 +1,26 @@
-</thinking>
-
-# resort_package_inquiry_form - Help Guide
+# Resort Package Inquiry Form - Help Guide
 ## Purpose
-The purpose of this form is to allow users to inquire about resort packages. By filling out this form, you will be able to specify your inquiry details, such as name, checkin and checkout dates, room type, number of guests, and any additional message or contact email. This form is used to gather information from users for resort package inquiries.
+This form lets prospective guests ask a resort for details about available stay packages before booking. It is used by travelers and the resort's reservations team to exchange trip preferences — dates, party size, room type, and package interests — so the team can reply with tailored availability, pricing, and inclusions. Each submission is an inquiry only; it does not hold dates or charge a deposit.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Click on "Submit" at the bottom of the form to send your inquiry details to our team.
-2. Fill out each field with the required information. Required fields are marked with an asterisk (\*).
-3. Review your information carefully before submitting.
+Enter your name, email, and optional phone, then choose your preferred check-in and check-out dates and number of guests. Select a room preference, check any packages you want to learn about, and choose a budget range to help the team recommend options. Add any celebrations, questions, or accessibility requests in the message field before submitting.
 
 ## Field-by-Field Explanation
-* **Inquiry Details** (Text, Optional): This field is for any additional comments or details about your inquiry. Please use this space to provide any relevant information to help us better understand your needs.
-* **Name** (Text, Optional): Please enter your name as you would like it to be displayed in our communication.
-* **Checkin Date** (Date, Optional): Select the date you would like to check in to the resort.
-* **Checkout Date** (Date, Optional): Select the date you would like to check out of the resort.
-* **Room Type** (Select One, Optional): Choose the type of room you are interested in booking:
-	+ 'Yes' for a specific type of room
-* **Room Types** (Select Multiple, Optional): Select multiple room types you are interested in booking:
-	+ 'Yes' for a specific room type
-* **Number of Guests** (Number, Optional): Enter the total number of guests in your party.
-* **Message** (Note, Optional): If you have any additional comments or requests, please include them here.
-* **Email** (Email, Optional): Enter your email address so we can contact you with more information.
+- **Full Name** (required): Lead guest for correspondence.
+- **Email Address** (required): Where package details and quotes will be sent.
+- **Phone Number** (optional): For faster follow-up if you are available by phone.
+- **Preferred Check-In Date** (required): First night you are considering.
+- **Preferred Check-Out Date** (required): Departure morning.
+- **Number of Guests** (required): Total travelers so bedding and occupancy can be matched.
+- **Room Preference** (required): Your first-choice room type — availability will be confirmed in the reply.
+- **Package Interest** (optional): Check any packages you want information about; leave blank for room-only rates.
+- **Budget Range per Night** (optional): Helps the team filter recommendations — not a quoted price.
+- **Message or Special Requests** (optional): Questions, anniversary or birthday notes, or accessibility needs.
+
+## Tips
+- Submit one inquiry per stay window; if you are comparing dates, note the alternative dates in the message field.
+- Include approximate ages of children only if room occupancy depends on it.
+- Watch for the reply within one business day and check spam folders for the quote.
+
+## Before publishing
+This form initiates an inquiry, not a reservation — availability, rates, and inclusions are confirmed only in a follow-up quote and booking. Replace the sample room types and package names with your actual inventory and confirm that seasonal pricing and blackout dates are reflected in whatever quote template your team uses. Do not collect payment card details here; move payment to a secure booking engine. Store inquiry data securely, limit access to the reservations team, and state how long inquiries are retained and how guests can opt out of marketing follow-up.

@@ -4,156 +4,92 @@ inputSchema:
     title: Voiceover Studio Session Booking Form
     pages:
     - id: 1
-      name: booking_info
-      label: booking_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: client_email
+      label: Client Email
+      hint: Where the studio will send booking confirmation.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: studio_address
-      label: studio_address
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional; used only for day-of session logistics.
       type: text
       options: []
       required: false
     - id: 4
-      name: start_date
-      label: start_date
-      hint: Select a date
-      type: date
+      name: production_name
+      label: Project Name
+      hint: Name of the production or project, if there is one.
+      type: text
       options: []
       required: false
     - id: 5
+      name: session_date
+      label: Session Date
+      hint: The date you'd like to record.
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: start_time
-      label: start_time
-      hint: Select a time
+      label: Start Time
+      hint: The time you'd like the session to start.
       type: time
       options: []
-      required: false
-    - id: 6
-      name: voice_actor
-      label: voice_actor
-      hint: Select a voice actor
-      type: select_one
-      options:
-      - Voice Actor 1
-      - Voice Actor 2
-      - Voice Actor 3
-      required: false
+      required: true
     - id: 7
-      name: end_date
-      label: end_date
-      hint: Select a date
-      type: date
+      name: end_time
+      label: End Time
+      hint: Estimated end time, if you know it.
+      type: time
       options: []
       required: false
     - id: 8
-      name: end_time
-      label: end_time
-      hint: Select a time
-      type: time
-      options: []
+      name: voice_actor
+      label: Voice Actor
+      hint: Choose a voice actor, or select no preference.
+      type: select_one
+      options:
+      - No Preference
+      - Maya Foster
+      - Daniel Reyes
+      - Sophie Nguyen
+      - Ethan Cole
+      - Other
       required: false
     - id: 9
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
+      name: session_type
+      label: What Do You Need?
+      hint: Select all services the session will use.
+      type: select_multiple
+      options:
+      - Recording
+      - Direction
+      - Script Read
+      - Editing
+      - Mixing
+      - ADR
+      - Live Session
       required: false
     - id: 10
-      name: client_email
-      label: client_email
-      hint: null
-      type: email
+      name: script_details
+      label: Script Details
+      hint: Brief description of the script or content being recorded.
+      type: text
       options: []
       required: false
     - id: 11
-      name: phone_number
-      label: phone_number
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the studio should know before the session.
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: studio_email
-      label: studio_email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: booking_status
-      label: booking_status
-      hint: Select a status
-      type: select_multiple
-      options:
-      - Pending
-      - Approved
-      - Declined
-      - Cancelled
-      required: false
-    - id: 14
-      name: studio_contact
-      label: studio_contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: additional_info
-      label: additional_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: studio_name
-      label: studio_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: studio_address
-      label: studio_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: studio_phone
-      label: studio_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: studio_email
-      label: studio_email
-      hint: null
-      type: email
       options: []
       required: false

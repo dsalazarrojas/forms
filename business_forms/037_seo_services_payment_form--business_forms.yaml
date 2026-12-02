@@ -1,91 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: seo_services_payment_form
+    title: SEO Services Payment Form
     pages:
     - id: 1
       name: client_name
       label: Client Name
-      hint: null
+      hint: Enter the full name or company name for the account.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: client_email
+      label: Client Email
+      hint: Enter the email where the payment receipt should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: client_phone
+      label: Client Phone
+      hint: Enter a phone number for payment questions.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
       name: services_billed
-      label: Services Billed
-      hint: null
+      label: SEO Services Being Paid For
+      hint: Select all services included in this payment.
       type: select_multiple
       options:
       - Keyword Research
       - On-Page Optimization
       - Off-Page Optimization
+      - Content Creation
+      - Content Strategy
+      - Link Building
+      - Technical SEO Audit
+      - Reporting and Analytics
       required: true
-    - id: 3
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Stripe
-      - PayPal
-      - Bank Transfer
-      required: false
-    - id: 4
-      name: payment_date
-      label: Payment Date
-      hint: MM/DD/YY
-      type: date
-      options: []
-      required: false
     - id: 5
       name: payment_amount
       label: Payment Amount
-      hint: Enter amount
+      hint: Enter the total amount being paid, numbers only.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: Select how you are making this payment.
+      type: select_one
+      options:
+      - Bank Transfer
+      - Credit Card
+      - PayPal
+      - Stripe
+      required: true
     - id: 7
-      name: phone
-      label: Phone
-      hint: Enter phone number
+      name: payment_date
+      label: Payment Date
+      hint: Select the date the payment was made or is scheduled.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: invoice_reference
+      label: Invoice or Reference Number
+      hint: Enter the invoice number or project reference, if known.
       type: text
       options: []
       required: false
-    - id: 8
-      name: address
-      label: Address
-      hint: Enter address
-      type: note
-      options: []
-      required: false
     - id: 9
-      name: note
-      label: Note
-      hint: Enter note
-      type: note
+      name: billing_address
+      label: Billing Address
+      hint: Enter the billing address for the receipt.
+      type: text
       options: []
       required: false
     - id: 10
-      name: services_billed_2
-      label: Additional Services Billed
-      hint: null
-      type: select_multiple
-      options:
-      - Content Creation
-      - Content Management
-      - Content Strategy
-      required: true
-    - id: 11
-      name: note_2
-      label: Note 2
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details about this payment, such as a PO number or special instructions.
       type: note
       options: []
       required: false

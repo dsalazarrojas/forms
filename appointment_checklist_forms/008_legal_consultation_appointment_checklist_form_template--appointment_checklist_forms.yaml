@@ -1,113 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: legal_consultation_appointment_checklist_form_template
+    title: Legal Consultation Appointment Checklist
     pages:
     - id: 1
-      name: client_contact_information
-      label: Client Contact Information
-      hint: null
+      name: client_name
+      label: Client Full Name
+      hint: Your name as it should appear on the consultation record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: appointment_details
-      label: Appointment Details
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: Best number to reach you about this appointment
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: client_email
+      label: Client Email
+      hint: For confirmation and follow-up materials
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: appointment_type
+      label: Appointment Type
+      hint: How would you like to meet?
       type: select_one
       options:
-      - In-person
-      - Phone
+      - In Person — Office
+      - Phone Call
       - Video Call
-      required: false
-    - id: 3
-      name: meeting_location
-      label: Meeting Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: meeting_date
-      label: Meeting Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: meeting_time
-      label: Meeting Time
-      hint: null
-      type: time
+      name: meeting_location
+      label: Preferred Office or Location
+      hint: If in person, preferred office; if remote, write N/A
+      type: text
       options: []
       required: false
     - id: 6
-      name: meeting_duration
-      label: Meeting Duration
-      hint: null
-      type: number
+      name: meeting_date
+      label: Preferred Consultation Date
+      hint: Your first choice for the appointment
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: client_name
-      label: Client Name
-      hint: null
-      type: text
+      name: meeting_time
+      label: Preferred Time
+      hint: e.g. 10:00 AM — we will confirm availability
+      type: time
       options: []
-      required: false
+      required: true
     - id: 8
-      name: client_phone
-      label: Client Phone
-      hint: null
+      name: consultation_topic
+      label: Consultation Topic
+      hint: Briefly state the area, e.g. Family Law, Business Formation, Estate Planning
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
+      name: attorney_name
+      label: Requested Attorney
+      hint: Leave blank if no preference
+      type: text
       options: []
       required: false
     - id: 10
-      name: attorney_name
-      label: Attorney Name
-      hint: null
-      type: text
-      options: []
+      name: checklist_documents
+      label: Documents You Will Bring
+      hint: Select all you plan to bring to the consultation
+      type: select_multiple
+      options:
+      - Photo ID
+      - Prior Correspondence or Contracts
+      - Court or Filing Documents
+      - Financial Statements
+      - Identification for Other Parties
+      - Other — Describe Below
       required: false
     - id: 11
-      name: attorney_contact_information
-      label: Attorney Contact Information
-      hint: null
+      name: checklist_questions
+      label: Questions to Ask During Consultation
+      hint: List the top questions you want answered, e.g. fees, timeline, next steps
       type: text
       options: []
       required: false
     - id: 12
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Any background the attorney should review before the meeting
+      type: text
       options: []
       required: false
     - id: 13
       name: follow_up_date
-      label: Follow-up Date
-      hint: null
+      label: Preferred Follow-Up Date
+      hint: If you already want a follow-up, choose a date
       type: date
       options: []
       required: false
     - id: 14
       name: follow_up_time
-      label: Follow-up Time
-      hint: null
+      label: Preferred Follow-Up Time
+      hint: e.g. 2:00 PM — optional
       type: time
       options: []
       required: false
     - id: 15
-      name: follow_up_location
-      label: Follow-up Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_acknowledgment
+      label: Acknowledgment
+      hint: I understand this form does not create an attorney-client relationship
+      type: select_one
+      options:
+      - I Understand and Wish to Proceed
+      required: true

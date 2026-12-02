@@ -1,52 +1,35 @@
-thinking
-The form is for registering for the Trade Fair Media Breakfast event. This form is used to capture the necessary information from attendees and guests to ensure that they are registered and accounted for. The fields are designed to collect relevant information for each attendee and guest, including their name, contact method, and media type. The form is required for all attendees and guests to provide accurate headcount for event organizers. 
-
-</thinking>
-
 # Trade Fair Media Breakfast RSVP - Help Guide
-## Purpose
 
-This form is designed to register attendees and guests for the Trade Fair Media Breakfast event. It is used to capture essential information from attendees and guests to ensure that they are registered and accounted for.
+## Purpose
+This form registers journalists, editors, and media representatives for the Trade Fair Media Breakfast, a networking event for press attending the fair. It is used by media relations staff to build the guest list, confirm headcount for catering, and prepare media accreditation. The form collects the attendee's contact details, media outlet and type, dietary requirements, and photo-consent so the event team can plan seating, food, and press coverage in advance.
 
 ## How To Complete This Form
-
-1. To begin, enter your name and email address in the required fields.
-2. Indicate whether you are attending the event by selecting "True" from the "Are you attending?" field.
-3. If you are attending, please indicate the number of guests you are bringing and enter their name(s) in the "Guest's Name" field(s).
-4. Choose the media type(s) you represent (Print, Digital, Social Media).
-5. Select your contact method (Phone, Email, None).
-6. If you are representing an organization, enter the organization name and job title.
-7. If you have a social media presence, enter the URL.
-8. If you have a photo release, indicate whether you grant permission for your photo to be taken.
-9. Enter any additional comments or notes.
-10. Finally, confirm whether you are registered for the event.
+Fill in your name and email first, then confirm whether you are attending. If you are bringing a guest or have dietary requirements, include those details, and finish with your media information and consent to event photography.
 
 ## Field-by-Field Explanation
 
-* **Name**: Enter your full name.
-* **Email**: Enter your professional email address.
-* **Are you attending?** (`True/False`): Select "True" if you are attending the event.
-* **Guest's Name**: Enter the name(s) of your guest(s).
-* **Guest's attending** (`True/False`): Select "True" for each guest you are bringing.
-* **Dietary**: Choose the dietary options that you require (Gluten-free, Vegan, Vegetarian, None).
-* **Special dietary needs**: Enter any special dietary needs you have.
-* **Number of guests**: Enter the number of guests you are bringing.
-* **Expected arrival time**: Enter the time you plan to arrive.
-* **Contact Method**: Choose your preferred contact method (Phone, Email, None).
-* **Contact Person**: Enter the name of the person you would like to be contacted.
-* **Organization**: Enter the name of your organization.
-* **Job Title**: Enter your job title.
-* **Prophets Name**: This field is likely meant to be a typo and is not relevant to the form.
-* **Media Type**: Choose the media type(s) you represent (Print, Digital, Social Media).
-* **Social Media**: Enter your social media URL.
-* **Social Media URL**: This field is likely a typo and is not relevant to the form.
-* **Photo URL**: This field is likely a typo and is not relevant to the form.
-* **Bio**: Enter a brief description of yourself.
-* **Photo Release**: Indicate whether you grant permission for your photo to be taken.
-* **Comments**: Enter any comments or notes you have.
-* **Company**: This field is likely a duplicate and is not relevant to the form.
-* **Job Title**: This field is likely a duplicate and is not relevant to the form.
-* **Contact Method**: This field is likely a duplicate and is not relevant to the form.
-* **Assigned Tool**: This field is likely a typo and is not relevant to the form.
+* **Name (Page 1)**: Enter your full name as you would like it on the guest list.
+* **Email (Page 1)**: Enter your professional email address for event updates.
+* **Are you attending? (Page 1)**: Select Yes if you will attend the breakfast.
+* **Number of Guests (Page 2)**: Enter how many guests you are bringing, if any.
+* **Guest's Name (Page 2)**: Enter the name of your guest so they are on the guest list.
+* **Dietary Requirements (Page 2)**: Select any dietary requirements so catering can accommodate you.
+* **Special Dietary Needs (Page 2)**: Describe any specific dietary needs not listed above.
+* **Expected Arrival Time (Page 2)**: Enter the time you plan to arrive so we can manage seating.
+* **Preferred Contact Method (Page 3)**: Select how you would like to receive confirmation and updates.
+* **Contact Person (Page 3)**: Enter the name of the person the event team should contact.
+* **Organization (Page 3)**: Enter the media outlet or organization you represent.
+* **Job Title (Page 3)**: Enter your job title at the organization.
+* **Media Type (Page 3)**: Select the type of media you represent.
+* **Social Media URL (Page 3)**: Enter the URL of your social media account if relevant to accreditation.
+* **Bio (Page 3)**: Enter a short bio the event team can use when introducing you.
+* **Photo Release (Page 4)**: Select Yes if you consent to event photos being published.
+* **Comments (Page 4)**: Add any questions or notes for the event team.
 
-Note: The fields with typos (e.g., "Prophets Name", "Social Media URL", "Photo URL", "Assigned Tool", "Company", "Job Title", "Contact Method") will not be included in the final form, as they are not relevant to the event registration process.
+## Before publishing
+The Photo Release field asks for consent to publish event photographs; make sure the wording matches how your event team will actually use photos (news coverage, social media, marketing) and keep the response on file. Any personal data collected here, such as contact details and dietary requirements, should be handled in line with your data protection policy and shared only with the staff who need it for the event. Confirm your guest-list cutoff and headcount deadline with the venue before sending invitations so RSVPs arrive in time.
+
+## Tips
+* Submit the form as early as possible so the event team can confirm your place and guest list.
+* Select None for dietary requirements if you have no special needs.
+* Only fill in the guest, social media, and bio fields when they apply to you.

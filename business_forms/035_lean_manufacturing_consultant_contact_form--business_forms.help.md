@@ -1,27 +1,26 @@
-This is a form designed to capture contact information and consultation preferences from potential clients or customers. The form is intended for business use, likely for sales or marketing purposes. To avoid duplication, it's essential to verify that the form is being filled out for the first time.
-
-</thinking>
-
 # Lean Manufacturing Consultant Contact Form - Help Guide
+
 ## Purpose
-The Lean Manufacturing Consultant Contact Form is a means of gathering information from potential clients or customers for consultations or services provided by the consultant. This form allows users to provide their contact details and specify their specific consultation requirements.
+
+The Lean Manufacturing Consultant Contact Form lets prospective clients reach out to a lean manufacturing consultancy to request information or book an initial conversation. It is used by operations managers, plant leaders, and business owners who want help with waste reduction, efficiency, or continuous improvement. The form collects contact details, company background, the type of support needed, and a description of the caller's goals.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in your First Name, Last Name, and Email address accurately.
-2. Enter your Company name and its Website (if applicable).
-3. Choose your preferred Consultant (Jim or Jane).
-4. Select the type of consultation you need (Consulting, Coaching, or Training).
-5. Indicate if you require on-site services (yes or no).
-6. Select the language in which you need service (yes or no).
+
+Enter your name, email, and phone, plus your company name and website if applicable. Choose a preferred consultant if you have one, select the types of support you are interested in, and indicate where you would like the service delivered. Describe your current challenges and goals in the final field before submitting.
 
 ## Field-by-Field Explanation
-* **First Name** (text, required): Enter your first name as it appears on your identification documents.
-* **Last Name** (text, required): Enter your last name as it appears on your identification documents.
-* **Email** (email, required): Enter your active and valid email address for communication.
-* **Company** (text, optional): If applicable, enter your company's name.
-* **Company Website** (text, optional): If you have a company website, enter the URL.
-* **Consultant** (select_one, optional): Choose between consulting options provided, Jim or Jane.
-* **Consultation Type** (select_multiple, optional): Select one or more of the provided consultation types, such as Consulting, Coaching, or Training.
-* **Service Location** (select_one, optional): Choose whether you need on-site services (yes or no).
-* **Service Language** (select_one, optional): Select the language in which you require service (yes or no).
+
+- **First Name** (`first_name`, text, required): Enter your first name.
+- **Last Name** (`last_name`, text, required): Enter your last name.
+- **Email Address** (`email`, email, required): Enter the email where the consultant should reply.
+- **Phone Number** (`phone`, text, optional): Enter a phone number where you can be reached, if you prefer a call back.
+- **Company Name** (`company`, text, optional): Enter the name of your company or organization.
+- **Company Website** (`company_website`, text, optional): Enter your company website address, if you have one.
+- **Preferred Consultant** (`consultant_preference`, select one, optional): Select the consultant you would like to work with, or choose No preference.
+- **Type of Support Needed** (`consultation_type`, select multiple, required): Select all types of support you are interested in — assessment, coaching, training, or implementation.
+- **Preferred Service Location** (`service_location`, select one, optional): Select whether you prefer on-site, remote, or either option.
+- **Tell Us About Your Needs** (`message`, text, required): Briefly describe your current challenges, goals, or what you hope to improve.
+
+## Before Publishing
+
+Update the consultant names and support options to match the services you actually offer, and remove any consultant who is no longer available. Clarify expected response time and that submitting the form is an inquiry, not a booked engagement or price quote. Do not add payment fields to this form; handle fees and contracts through your normal proposal process. If you serve multiple regions or languages, customize the location and language coverage rather than leaving generic options.

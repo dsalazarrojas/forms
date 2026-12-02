@@ -5,196 +5,215 @@ inputSchema:
     pages:
     - id: 1
       name: order_details
-      label: order_details
-      hint: null
+      label: Order Details
+      hint: Briefly describe the sampling equipment you are ordering and what it will be used for.
       type: text
       options: []
       required: true
     - id: 2
-      name: equipment_selected
-      label: equipment_selected
-      hint: null
+      name: equipment_type
+      label: Equipment Type
+      hint: Select the category of sampling equipment you need.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Sampling bags
+      - Sterile containers
+      - Swabs and wipes
+      - Thermometers
+      - Pipettes
+      - Sample coolers
+      - Other
+      required: true
     - id: 3
       name: sampling_tool_quantity
-      label: sample_quantity
-      hint: null
+      label: Quantity
+      hint: Enter the number of units you need for this order.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: sampling_tool_selected
-      label: sample_tool_selected
-      hint: null
+      label: Sampling Tool
+      hint: Select the specific sampling tool, or Other if it is not listed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Sterile bag
+      - Swab kit
+      - Sampling scoop
+      - Collection container
+      - Other
       required: true
     - id: 5
       name: lab_equipment_selected
-      label: lab_equipment_selected
-      hint: null
+      label: Lab Equipment
+      hint: Select any additional lab equipment included in this order.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Microscope slides
+      - Petri dishes
+      - Centrifuge tubes
+      - Gloves
+      - Labels
       required: false
     - id: 6
       name: sample_delivery_method
-      label: sample_delivery_method
-      hint: null
+      label: Delivery Method
+      hint: Select how the equipment should be delivered.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Standard shipping
+      - Expedited shipping
+      - Pickup
       required: true
     - id: 7
       name: order_date
-      label: order_date
-      hint: null
+      label: Order Date
+      hint: Enter the date the order is being placed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: delivery_date
-      label: delivery_date
-      hint: null
+      label: Delivery Date
+      hint: Enter the date the equipment needs to arrive.
       type: date
       options: []
       required: true
     - id: 9
       name: orderer
-      label: orderer
-      hint: null
-      type: email
+      label: Orderer Name
+      hint: Enter the full name of the person placing the order.
+      type: text
       options: []
       required: true
     - id: 10
       name: orderer_email
-      label: orderer_email
-      hint: null
+      label: Orderer Email
+      hint: Enter the email address for order confirmation and tracking.
       type: email
       options: []
       required: true
     - id: 11
       name: orderer_phone
-      label: orderer_phone
-      hint: null
+      label: Orderer Phone
+      hint: Enter a phone number in case there are questions about the order.
       type: text
       options: []
       required: true
     - id: 12
       name: shipping_address
-      label: shipping_address
-      hint: null
+      label: Shipping Address
+      hint: Enter the full street address where the equipment should be shipped.
       type: text
       options: []
       required: true
     - id: 13
-      name: orderer
-      label: orderer
-      hint: null
+      name: shipping_method
+      label: Shipping Method
+      hint: Select the shipping carrier or service for this order.
+      type: select_one
+      options:
+      - Standard
+      - Express
+      - Freight
+      required: true
+    - id: 14
+      name: delivery_notes
+      label: Delivery Notes
+      hint: Add any notes for the delivery, such as delivery hours or gate instructions.
       type: text
       options: []
       required: false
-    - id: 14
-      name: orderer_phone
-      label: orderer_phone
-      hint: null
+    - id: 15
+      name: order_comments
+      label: Order Comments
+      hint: Add any other comments or special instructions about the order.
       type: text
       options: []
-      required: true
-    - id: 15
-      name: shipping_method
-      label: shipping_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      required: false
     - id: 16
-      name: delivery_notes
-      label: delivery_notes
-      hint: null
+      name: orderer_company
+      label: Company Name
+      hint: Enter the company or facility the order is being placed for.
       type: text
       options: []
       required: false
     - id: 17
-      name: order_comments
-      label: order_comments
-      hint: null
+      name: orderer_department
+      label: Department
+      hint: Enter the department, such as Quality Control or Production, if applicable.
       type: text
       options: []
       required: false
     - id: 18
-      name: orderer_address
-      label: orderer_address
-      hint: null
+      name: delivery_status
+      label: Delivery Status
+      hint: Select the current status of the delivery.
+      type: select_one
+      options:
+      - Pending
+      - In Transit
+      - Delivered
+      required: true
+    - id: 19
+      name: payment_method
+      label: Payment Method
+      hint: Select how this order will be paid for.
+      type: select_one
+      options:
+      - Purchase order
+      - Credit card
+      - Invoice
+      required: true
+    - id: 20
+      name: budget_code
+      label: Budget Code
+      hint: Enter the budget or cost center code to charge this order to, if applicable.
       type: text
       options: []
       required: false
-    - id: 19
-      name: delivery_status
-      label: delivery_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 20
-      name: equipment_selected_2
-      label: equipment_selected_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 21
-      name: sampling_tool_selected_2
-      label: sampling_tool_selected_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: equipment_intended_use
+      label: Intended Use
+      hint: Describe what the equipment will be used to sample or test.
+      type: text
+      options: []
       required: false
     - id: 22
-      name: sample_quantity_2
-      label: sample_quantity_2
-      hint: null
-      type: number
-      options: []
+      name: sample_type
+      label: Sample Type
+      hint: Select the type of food samples the equipment will be used for.
+      type: select_multiple
+      options:
+      - Dairy
+      - Meat and poultry
+      - Produce
+      - Beverages
+      - Bakery
+      - Seafood
       required: false
     - id: 23
-      name: sample_delivery_method_2
-      label: sample_delivery_method_2
-      hint: null
+      name: quantity_confirmation
+      label: Quantity Confirmation
+      hint: Select Yes to confirm the quantities entered are correct.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Yes, quantities are correct
+      - No, I need to review
+      required: true
     - id: 24
-      name: delivery_date_2
-      label: delivery_date_2
-      hint: null
+      name: terms_agreement
+      label: Terms Agreement
+      hint: Select Yes to confirm you agree to the ordering terms and conditions.
+      type: select_one
+      options:
+      - Yes, I agree to the terms
+      - 'No'
+      required: true
+    - id: 25
+      name: submission_date
+      label: Submission Date
+      hint: Enter the date the order is submitted for processing.
       type: date
       options: []
-      required: false
-    - id: 25
-      name: shipping_method_2
-      label: shipping_method_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

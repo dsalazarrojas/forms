@@ -1,29 +1,28 @@
-# office_information_coordination_survey - Help Guide
+# Office Communication and Coordination Survey - Help Guide
+
 ## Purpose
-This form is designed to gather information about your office's current communication and coordination processes. It will help us understand how you currently work with your team and identify areas for improvement.
+This survey maps how information actually moves through your team: which tool everyone defaults to, where coordination breaks down, and what one change would help most. It is filled in by individual employees and team leads, and answers are reviewed by the operations or internal-communications team. The results decide where to standardize tools, cut meeting load, and fix handoff problems between departments.
 
 ## How To Complete This Form
-1. Please fill out the form completely and accurately.
-2. You can choose multiple options for the communication challenges and select one option for the communication tools.
-3. Leave the "improvement ideas" field for any additional comments or suggestions.
+1. Name your office or team, department, and approximate team size so responses can be grouped.
+2. Select every communication challenge you run into regularly and the tool your team relies on most.
+3. Add your improvement idea - especially the single change that would help most.
+4. Leave manager name, coordination contacts, and your email blank if you prefer; only the email is used for follow-up.
 
 ## Field-by-Field Explanation
 
-* **Office Name** (`office_name`, text, required/optional): Please enter your office or department name where you work.
-* **Communication Challenges** (`communication_challenges`, select_multiple, required/optional): Check all challenges that apply to your team:
-	+ Yes for challenges you experience
-	+ No for challenges you do not experience
-* **Communication Tools** (`communication_tools`, select_one, required/optional): Which of the following tools do you primarily use for communication?
-	+ Email
-	+ Slack
-	+ Teams
-* **Improvement Ideas** (`improvement_ideas`, note, required/optional): If you have any ideas for improving communication or coordination within your team, please list them here.
-* **Department** (`department`, text, required/optional): Enter the name of your department or team.
-* **Manager** (`manager`, text, required/optional): Enter the name of your manager or supervisor.
-* **Team Member Count** (`team_member_count`, number, required/optional): Enter the approximate number of people on your team.
-* **Team Member Names** (`team_member_names`, text, required/optional): List the names of all team members.
-* **Team Member Emails** (`team_member_emails`, text, required/optional): List the emails of all team members.
+* **Office or Team Name** (`office_name`, text, required): The office location or team name this feedback describes, such as "Austin office" or "Payments team".
+* **Communication Challenges** (`communication_challenges`, select_multiple, required): Every challenge that applies - scattered information, unclear ownership, too many meetings, slow cross-team responses, duplicated work, time zone or language barriers, or other.
+* **Primary Communication Tool** (`communication_tools`, select_one, required): The tool used most for day-to-day coordination, from email and chat platforms to phone and in-person meetings.
+* **Improvement Ideas** (`improvement_ideas`, text, optional): The one change that would most improve how information flows in your team. Concrete suggestions are acted on more often than general ones.
+* **Department** (`department`, text, required): The department or function you work in, so patterns can be compared across departments.
+* **Manager or Supervisor** (`manager`, text, optional): Only fill this in if you are comfortable doing so; it is not required.
+* **Team Size** (`team_member_count`, number, required): Approximate headcount of your immediate team.
+* **Key Coordination Contacts** (`team_member_names`, text, optional): First names of the people you coordinate with most across teams. First names only - no need for full directories.
+* **Your Work Email** (`team_member_emails`, email, optional): Used only if someone needs to follow up on your feedback. Leave blank to stay anonymous.
 
-## Tips
-* Please fill out the form as thoroughly as possible to help us gather accurate information.
-* If you have any questions or concerns, please contact your supervisor or HR representative.
+## Before Publishing
+- Say explicitly in your invitation whether responses are anonymous. If you track respondents, do not share individual answers with managers - honest answers depend on it.
+- This survey collects colleague names and work emails. Check your workplace privacy policy before collecting them, and collect only what you will actually use.
+- Use results for process improvement, not performance evaluation; publishing team-level summaries keeps trust in the survey.
+- If response rates differ sharply between departments, note that before comparing their scores - small teams skew easily.

@@ -1,210 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: pre_job_brief_template
+    title: Pre-Job Brief Form
     pages:
     - id: 1
       name: job_id
-      label: Job Id
-      hint: null
+      label: Job ID
+      hint: The job number or reference used to track this job.
       type: number
       options: []
       required: false
     - id: 2
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: A short title describing the work to be done.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
       name: job_type
-      label: job_type
-      hint: null
+      label: Job Type
+      hint: The kind of work being briefed.
       type: select_one
       options:
-      - Job Type 1
-      - Job Type 2
-      - Job Type 3
-      required: false
-    - id: 5
-      name: job_status
-      label: job_status
-      hint: null
-      type: select_multiple
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
-      required: false
-    - id: 6
+      - New installation
+      - Repair or maintenance
+      - Inspection
+      - Emergency call-out
+      - Other
+      required: true
+    - id: 4
       name: job_location
-      label: job_location
-      hint: null
+      label: Job Location
+      hint: The site or address where the job will be carried out.
       type: text
+      options: []
+      required: true
+    - id: 5
+      name: start_date
+      label: Start Date
+      hint: When the job is scheduled to begin.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: due_date
+      label: Due Date
+      hint: When the job is expected to be completed (optional).
+      type: date
       options: []
       required: false
     - id: 7
       name: job_description
-      label: job_description
-      hint: null
+      label: Job Description
+      hint: A summary of the work to be done, including the scope and key deliverables.
       type: note
       options: []
       required: false
     - id: 8
-      name: job_responsible
-      label: job_responsible
-      hint: null
+      name: responsible_person
+      label: Responsible Person
+      hint: The person accountable for this job.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: assigned_user
-      label: assigned_user
-      hint: null
-      type: select_one
-      options:
-      - User 1
-      - User 2
-      - User 3
+      label: Assigned Team Member
+      hint: The name of the person or crew assigned to carry out the job.
+      type: text
+      options: []
       required: false
     - id: 10
       name: job_priority
-      label: job_priority
-      hint: null
-      type: select_multiple
+      label: Priority
+      hint: How urgent this job is compared with other work.
+      type: select_one
       options:
-      - Priority 1
-      - Priority 2
-      - Priority 3
-      required: false
+      - Low
+      - Medium
+      - High
+      - Urgent
+      required: true
     - id: 11
-      name: job_notes
-      label: job_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: job_status
+      label: Status
+      hint: The current state of the job.
+      type: select_one
+      options:
+      - Not started
+      - In progress
+      - On hold
+      - Completed
+      - Cancelled
+      required: true
     - id: 12
-      name: assigned_date
-      label: assigned_date
-      hint: null
-      type: date
+      name: safety_notes
+      label: Safety Notes
+      hint: Any known hazards or safety precautions relevant to this job.
+      type: note
       options: []
       required: false
     - id: 13
-      name: job_comments
-      label: job_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: job_status_notes
-      label: job_status_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: job_due_date
-      label: job_due_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: job_status
-      label: job_status
-      hint: null
-      type: select_one
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
-      required: false
-    - id: 17
-      name: job_type_2
-      label: job_type_2
-      hint: null
-      type: select_multiple
-      options:
-      - Type 2 1
-      - Type 2 2
-      - Type 2 3
-      required: false
-    - id: 18
-      name: job_priority_2
-      label: job_priority_2
-      hint: null
-      type: select_multiple
-      options:
-      - Priority 2 1
-      - Priority 2 2
-      - Priority 2 3
-      required: false
-    - id: 19
-      name: job_notes_2
-      label: job_notes_2
-      hint: null
+      name: general_notes
+      label: General Notes
+      hint: Any other details or comments about the job.
       type: note
-      options: []
-      required: false
-    - id: 20
-      name: job_type_3
-      label: job_type_3
-      hint: null
-      type: select_multiple
-      options:
-      - Type 3 1
-      - Type 3 2
-      - Type 3 3
-      required: false
-    - id: 21
-      name: job_priority_3
-      label: job_priority_3
-      hint: null
-      type: select_multiple
-      options:
-      - Priority 3 1
-      - Priority 3 2
-      - Priority 3 3
-      required: false
-    - id: 22
-      name: job_notes_3
-      label: job_notes_3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: job_status_2
-      label: job_status_2
-      hint: null
-      type: select_one
-      options:
-      - Status 3
-      - Status 4
-      - Status 5
-      required: false
-    - id: 24
-      name: job_responsible_2
-      label: job_responsible_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: job_comments_2
-      label: job_comments_2
-      hint: null
-      type: text
       options: []
       required: false

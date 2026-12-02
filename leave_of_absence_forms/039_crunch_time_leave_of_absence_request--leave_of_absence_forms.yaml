@@ -1,198 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: crunch_time_leave_of_absence_request
+    title: Crunch Time Leave of Absence Request
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: employee_name
+      label: Your Full Name
+      hint: Enter your full name as it appears on your employee record.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_email
+      label: Your Work Email
+      hint: We will send the approval decision to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Optional. The department you work in.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
+      name: job_title
+      label: Job Title
+      hint: Optional. Your current job title.
+      type: text
+      options: []
+      required: false
+    - id: 5
       name: leave_type
-      label: leave_type
-      hint: Select from the options below
+      label: Type of Leave
+      hint: Choose the type of leave you are requesting.
       type: select_one
       options:
       - Vacation
       - Personal Leave
       - Sick Leave
+      - Family Leave
       - Other
-      required: false
-    - id: 3
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: reason
-      label: reason
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: comments
-      label: comments
-      hint: null
-      type: note
+      name: start_date
+      label: Leave Start Date
+      hint: The first day of your requested leave.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: approval_status
-      label: approval_status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Pending
-      - Rejected
-      required: false
-    - id: 8
-      name: manager_comments
-      label: manager_comments
-      hint: null
-      type: note
+      name: end_date
+      label: Leave End Date
+      hint: The last day of your requested leave.
+      type: date
       options: []
-      required: false
-    - id: 9
-      name: employee_name
-      label: employee_name
-      hint: null
+      required: true
+    - id: 8
+      name: reason
+      label: Reason for Leave
+      hint: Briefly explain why you need the leave. Details help your manager review the request.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: coverage_plan
+      label: How Work Will Be Covered
+      hint: Describe who will handle your responsibilities while you are away, or how your tasks will be managed.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: department
-      label: department
-      hint: null
+      name: coverage_person
+      label: Person Covering Your Work
+      hint: Optional. The name of the colleague who will cover your responsibilities, if already arranged.
       type: text
       options: []
       required: false
     - id: 11
-      name: job_title
-      label: job_title
-      hint: null
+      name: deadline_impact
+      label: Impact on Current Deadlines
+      hint: Optional. Note any upcoming deadlines or deliverables affected by this leave and your plan for them.
       type: text
       options: []
       required: false
     - id: 12
-      name: team_name
-      label: team_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: manager_name
-      label: manager_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: manager_email
-      label: manager_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: manager_phone
-      label: manager_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: manager_approvals
-      label: manager_approvals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: manager_status
-      label: manager_status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Pending
-      - Rejected
-      required: false
-    - id: 18
-      name: team_leader
-      label: team_leader
-      hint: null
-      type: select_one
-      options:
-      - No One
-      - Team Leader
-      required: false
-    - id: 19
       name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: employee_approvals
-      label: employee_approvals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: coverage
-      label: coverage
-      hint: null
-      type: select_one
-      options:
-      - No Coverage
-      - Team Leader
-      required: false
-    - id: 22
-      name: coverage_name
-      label: coverage_name
-      hint: null
+      label: Additional Comments
+      hint: Optional. Anything else your manager should consider when reviewing this request.
       type: text
-      options: []
-      required: false
-    - id: 23
-      name: coverage_start
-      label: coverage_start
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: coverage_end
-      label: coverage_end
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: coverage_comments
-      label: coverage_comments
-      hint: null
-      type: note
       options: []
       required: false

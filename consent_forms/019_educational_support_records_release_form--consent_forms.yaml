@@ -4,169 +4,127 @@ inputSchema:
     title: Educational Support Records Release Form
     pages:
     - id: 1
-      name: user_first_name
-      label: First Name
-      hint: null
+      name: student_first_name
+      label: Student First Name
+      hint: Enter the student's first name as it appears on their school records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: user_last_name
-      label: Last Name
-      hint: null
+      name: student_last_name
+      label: Student Last Name
+      hint: Enter the student's last name as it appears on their school records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: institution_name
-      label: Institution Name
-      hint: null
+      name: student_id
+      label: Student ID
+      hint: Enter the student's school ID number, if one is assigned.
       type: text
       options: []
       required: false
     - id: 4
-      name: institution_department
-      label: Department
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Student Date of Birth
+      hint: Enter the student's date of birth to help the school locate the correct records.
+      type: date
       options: []
       required: false
     - id: 5
-      name: student_id
-      label: Student ID
-      hint: null
+      name: releasing_institution
+      label: Records Currently Held By
+      hint: Enter the name of the school or institution that currently holds the records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: record_type
-      label: Record Type
-      hint: null
+      name: receiving_organization
+      label: Records Released To
+      hint: Enter the name of the organization or school that should receive the records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: records_release
-      label: Records Release
-      hint: null
-      type: select_multiple
-      options:
-      - Record of academic performance
-      - Record of attendance and participation
-      - Other (please specify)
-      required: false
-    - id: 8
-      name: record_retention
-      label: Record Retention
-      hint: null
+      name: purpose_of_release
+      label: Purpose of Release
+      hint: Select the reason the records are being released.
       type: select_one
       options:
-      - Immediate
-      - 6 months
-      - 1 year
-      - 2 years
-      - 3 years
-      - 5 years
-      - 10 years
-      - Forever
-      required: false
+      - Enrollment at another school
+      - Educational support services
+      - Evaluation or assessment
+      - Legal or administrative review
+      - Personal request
+      - Other
+      required: true
+    - id: 8
+      name: records_to_release
+      label: Records to Release
+      hint: Select all types of records you authorize the school to release.
+      type: select_multiple
+      options:
+      - Academic records and transcripts
+      - Attendance and participation records
+      - Special education records
+      - Behavioral or disciplinary records
+      - Assessment and evaluation records
+      - Other (specify below)
+      required: true
     - id: 9
-      name: release_date
-      label: Release Date
-      hint: null
-      type: date
+      name: records_details
+      label: Description of Other Records
+      hint: If you selected Other above, describe the additional records to be released.
+      type: text
       options: []
       required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: consent
-      label: Consent
-      hint: null
+      name: signer_relationship
+      label: I Am the Student or a Legal Representative
+      hint: State whether you are the student or a person authorized to act on their behalf.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - The student
+      - Parent or legal guardian
+      - Educational advocate
+      required: true
+    - id: 11
+      name: authorization_period
+      label: Authorization Valid For
+      hint: Choose how long this release authorization remains in effect.
+      type: select_one
+      options:
+      - Single release only
+      - Valid for 6 months
+      - Valid for 1 year
+      required: true
     - id: 12
-      name: signature
+      name: consent_acknowledgment
+      label: I Authorize the Release
+      hint: Answer Yes only if you understand and agree that the records listed above may be shared with the receiving organization.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: signer_signature
       label: Signature
-      hint: null
+      hint: Type your full legal name to sign this release authorization.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: date
-      label: Date
-      hint: null
+      required: true
+    - id: 14
+      name: signature_date
+      label: Date Signed
+      hint: Enter the date this authorization is signed.
       type: date
       options: []
-      required: false
-    - id: 14
-      name: institution_signature
-      label: Institution Signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 15
-      name: institution_name
-      label: Institution Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: institution_department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: institution_position
-      label: Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: institution_email
-      label: Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: institution_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: institution_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: institution_fax
-      label: Fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: institution_note
-      label: Note
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add any instructions or context about the records release.
       type: text
       options: []
       required: false

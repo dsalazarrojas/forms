@@ -1,31 +1,36 @@
-# legal_case_outcome_evaluation_form - Help Guide
+# Legal Case Outcome Review - Help Guide
+
 ## Purpose
-This form is used to evaluate the outcome of a legal case after it has been resolved. This helps in identifying areas of improvement and ensuring that best practices are followed for future cases.
+
+Law firms and in-house legal teams use this form to conduct an internal review of a matter after it has concluded, whether by judgment, settlement, mediation, arbitration, or the end of an advisory engagement. The reviewer records the practical outcome, how costs and fees compared to expectations, the client's expressed satisfaction, and lessons that should shape future matters of the same type. The completed reviews give firm management a consistent basis for post-mortem discussions and process improvement.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the Case ID of the legal case being evaluated.
-2. Select the type of case it was (Case Management, Litigation, Mediation, or Arbitration).
-3. Choose the outcome of the case (Positive, Negative, Neutral, or Unsatisfactory).
-4. Enter the case value or rating.
-5. Rate the client's attitude (Very Positive, Positive, Negative, or Unsatisfactory).
-6. Rate the lawyer's attitude (Very Positive, Positive, Negative, or Unsatisfactory).
-7. Rate the court procedure (Very Efficient, Efficient, Inefficient, or Not Applicable).
-8. Rate the court fees (Very High, High, Low, or Not Applicable).
-9. Rate the lawyer fees (Very High, High, Low, or Not Applicable).
-10. Write a brief description of your overall experience with the case.
-11. Add any additional comments about the case.
+1. Enter your internal matter number and, optionally, who handled the case.
+2. Select the matter type and the date it reached its final resolution.
+3. Choose the outcome category that best reflects the practical result.
+4. Record any final monetary value; leave blank or zero if none applies.
+5. Rate client satisfaction based on what the client actually communicated.
+6. Give your internal assessment of how well the team handled strategy, communication, and deadlines.
+7. Assess forum efficiency and how court costs and fees compared to expectations.
+8. Summarize lessons learned and add any additional notes.
 
 ## Field-by-Field Explanation
-* **Case ID** (1, number, required): This field is used to enter the unique identifier of the case being evaluated.
-* **Case Type** (2, select_one, required): This field is used to select the type of case it was (Case Management, Litigation, Mediation, or Arbitration).
-* **Outcome** (3, select_one, required): This field is used to rate the outcome of the case (Positive, Negative, Neutral, or Unsatisfactory).
-* **Case Value** (4, number, required): This field is used to enter the case value or rating.
-* **Client Attitude** (5, select_one, required): This field is used to rate the client's attitude (Very Positive, Positive, Negative, or Unsatisfactory).
-* **Lawyer Attitude** (6, select_one, required): This field is used to rate the lawyer's attitude (Very Positive, Positive, Negative, or Unsatisfactory).
-* **Court Procedure** (7, select_one, required): This field is used to rate the court procedure (Very Efficient, Efficient, Inefficient, or Not Applicable).
-* **Court Fees** (8, select_one, required): This field is used to rate the court fees (Very High, High, Low, or Not Applicable).
-* **Lawyer Fees** (9, select_one, required): This field is used to rate the lawyer fees (Very High, High, Low, or Not Applicable).
-* **Overall Experience** (10, text, required): This field is used to write a brief description of your overall experience with the case.
-* **Comments** (11, text, optional): This field is used to add any additional comments about the case.
+
+* **Case File or Matter Number**: Your internal identifier for this matter.
+* **Handling Attorney or Case Manager**: Optional attribution of primary responsibility.
+* **Matter Type**: Litigation, settlement, mediation, arbitration, or advisory work.
+* **Resolution Date**: When the matter definitively concluded.
+* **Case Outcome**: From fully favorable to unfavorable, judged on practical results.
+* **Final Monetary Value**: Settlement or judgment amount in whole currency units, if any.
+* **Client Satisfaction**: What the client expressed about result and process.
+* **Internal Handling Assessment**: Team performance on strategy, communication, and deadline management.
+* **Court or Forum Efficiency**: Scheduling smoothness and procedural burden of the forum itself.
+* **Court Costs vs Expectations**: Whether filing fees and forum costs matched expectations.
+* **Fees vs Budget**: Whether total fees tracked the original estimate.
+* **Summary and Lessons Learned**: What to repeat or change on similar matters.
+* **Additional Notes**: Any other context worth preserving.
+
+## Before Publishing
+
+Before publishing, decide who may submit reviews and restrict access accordingly: these entries can contain sensitive client information, so submissions must never include opposing-party details, settlement figures outside authorized summaries, or anything your confidentiality obligations prohibit storing. Discuss with firm management whether completed reviews should be treated as internal work product and set a retention period that matches your jurisdiction's record-keeping rules. This form is an internal quality-review tool only — it does not provide legal advice, does not evaluate any attorney's licensure or professional-responsibility compliance, and creates no rights for the client. If review results feed compensation or promotion decisions, have those criteria reviewed with your HR advisors first.

@@ -1,127 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: personal_information_vocabulary_quiz
+    title: Personal Information Vocabulary Quiz
     pages:
     - id: 1
-      name: first_name
-      label: First name
-      hint: null
+      name: student_name
+      label: Your Name
+      hint: Optional. Add your name if your teacher needs to know who completed the quiz.
       type: text
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: Last name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: street
-      label: Street
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: zip_code
-      label: Zip code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: select_one
-      label: Which option is correct?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      required: true
-    - id: 11
-      name: select_multiple
-      label: Which options are correct?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      required: true
-    - id: 12
-      name: note
-      label: Note
-      hint: null
+      name: quiz_intro
+      label: Personal Information Vocabulary Quiz
+      hint: Read each question and choose the best answer. Every question has exactly one correct answer.
       type: note
       options: []
       required: false
-    - id: 13
-      name: select_one
-      label: Select option
-      hint: null
+    - id: 3
+      name: q1_first_name
+      label: What Does the Term "First Name" Mean?
+      hint: Choose the answer that best matches the meaning.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
+      - Your family or last name
+      - The name given to you by your parents
+      - Your middle initial
+      - Your street address
       required: true
-    - id: 14
-      name: select_one
-      label: Select one
-      hint: null
+    - id: 4
+      name: q2_last_name
+      label: Which of These Is Usually Your "Last Name"?
+      hint: Think about how names are written on official documents.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
+      - Your given name
+      - Your family name or surname
+      - Your nickname
+      - Your postal code
+      required: true
+    - id: 5
+      name: q3_zip_code
+      label: What Is a Zip Code Used For?
+      hint: Choose the purpose that matches how postal services work.
+      type: select_one
+      options:
+      - To identify your email address
+      - To identify a postal delivery area
+      - To measure your height
+      - To choose a password
+      required: true
+    - id: 6
+      name: q4_street
+      label: The Word "Street" Refers To...
+      hint: Choose the definition that matches the word.
+      type: select_one
+      options:
+      - A type of official document
+      - A road in a town or city where people live
+      - An email address
+      - A telephone number
+      required: true
+    - id: 7
+      name: q5_country
+      label: Which Answer Is a Country Name?
+      hint: Choose the word that names a country.
+      type: select_one
+      options:
+      - Tokyo
+      - France
+      - Monday
+      - Fifth Avenue
+      required: true
+    - id: 8
+      name: q6_email
+      label: What Is an Email Address?
+      hint: Choose the definition that best matches the term.
+      type: select_one
+      options:
+      - A phone number you dial
+      - A digital address used to send and receive messages
+      - A street address
+      - A date of birth
+      required: true
+    - id: 9
+      name: q7_phone
+      label: A Phone Number Is Used To...
+      hint: Think about what you can do with a phone number.
+      type: select_one
+      options:
+      - Send letters by post
+      - Call or message someone
+      - Find a place on a map
+      - Write a story
+      required: true
+    - id: 10
+      name: q8_date
+      label: When You Write Your "Date of Birth," You Record...
+      hint: Choose the information that date of birth records.
+      type: select_one
+      options:
+      - The day, month, and year you were born
+      - Your age in years only
+      - The year you started school
+      - Today's date
+      required: true
+    - id: 11
+      name: q9_time
+      label: What Does "Appointment Time" Tell You?
+      hint: Choose the information an appointment time gives.
+      type: select_one
+      options:
+      - When something is scheduled to happen
+      - How long something lasts
+      - Where something takes place
+      - Who is attending
+      required: true
+    - id: 12
+      name: q10_personal_info
+      label: Which Item Is Personal Information?
+      hint: Choose the example that is personal information about a person.
+      type: select_one
+      options:
+      - Your full name and address
+      - A famous person's birthday
+      - The weather report
+      - A store's public phone number
+      required: true
+    - id: 13
+      name: notes_for_teacher
+      label: Notes for Your Teacher
+      hint: Optional. Ask a question or note anything your teacher should know.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: completion_note
+      label: Finished
+      hint: When you have answered all the questions, submit the quiz so your teacher can review your answers.
+      type: note
+      options: []
       required: false

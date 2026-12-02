@@ -1,95 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: franchise_training_material_request_form
+    title: Franchise Training Material Request Form
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_first_name
-      label: First Name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name
       type: text
       options: []
       required: true
     - id: 3
-      name: contact_last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: contact_email
-      label: Email
-      hint: null
+      name: email
+      label: Email Address
+      hint: Enter your email where we should send fulfillment updates
       type: email
       options: []
       required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number for follow-up about your request
+      type: text
+      options: []
+      required: false
     - id: 5
-      name: contact_phone
-      label: Phone
-      hint: null
+      name: franchise_location
+      label: Franchise Location
+      hint: Enter the franchise location or store number making the request
       type: text
       options: []
       required: true
     - id: 6
       name: material_type
       label: Material Type
-      hint: null
+      hint: Choose the type of training material you need
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Employee Handbook
+      - Operations Manual
+      - Safety Training Kit
+      - Sales and Service Guide
+      - Marketing and Brand Kit
+      - Other - Describe in Comments
       required: true
     - id: 7
-      name: material_urgency
-      label: Urgency
-      hint: null
+      name: delivery_format
+      label: Preferred Format
+      hint: How would you like to receive the materials
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Printed Copies
+      - Digital Files (PDF)
+      - Both Printed and Digital
       required: true
     - id: 8
-      name: goals
-      label: Goals
-      hint: null
-      type: text
-      options: []
+      name: urgency
+      label: Urgency
+      hint: When do you need these materials
+      type: select_one
+      options:
+      - Standard - Within 2 Weeks
+      - Priority - Within 1 Week
+      - Urgent - Within 2 Business Days
       required: true
     - id: 9
-      name: location
-      label: Location
-      hint: null
-      type: text
+      name: quantity_needed
+      label: Quantity Needed
+      hint: Enter the number of sets or copies you need
+      type: number
       options: []
-      required: true
+      required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: purpose
+      label: Purpose of Request
+      hint: Briefly describe why you need these materials such as new hire training or refresher
       type: text
       options: []
       required: false
     - id: 11
-      name: form_submit
-      label: Form Submit
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the address for printed materials if different from your franchise location
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: additional_documents
-      label: Additional Documents
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any other details that will help us fulfill your request
       type: text
       options: []
       required: false

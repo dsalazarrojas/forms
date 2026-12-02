@@ -1,204 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: rapid_sequence_intubation_quiz
+    title: Rapid Sequence Intubation Quiz
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name so your quiz results can be matched to you.
       type: text
       options: []
       required: true
     - id: 2
       name: email_address
       label: Email Address
-      hint: null
+      hint: Enter the email address where you would like your quiz results sent.
       type: email
       options: []
       required: true
     - id: 3
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: professional_role
+      label: Professional Role
+      hint: Choose the role that best describes your current clinical position.
+      type: select_one
+      options:
+      - Physician
+      - Nurse
+      - Paramedic
+      - Resident
+      - Medical Student
+      - Other
+      required: true
     - id: 4
-      name: rsi_knowledge
-      label: RSI Knowledge
-      hint: null
+      name: years_of_experience
+      label: Years of Clinical Experience
+      hint: Optional. Choose the range that matches your total clinical experience.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-3 years
+      - 4-7 years
+      - 8-15 years
+      - More than 15 years
+      required: false
+    - id: 5
+      name: practice_setting
+      label: Practice Setting
+      hint: Optional. Select the setting where you most often work.
+      type: select_one
+      options:
+      - Hospital Emergency Department
+      - Intensive Care Unit
+      - Prehospital / Ambulance
+      - Clinic or Office
+      - Educational Setting
+      - Other
+      required: false
+    - id: 6
+      name: rsi_training_completed
+      label: Formal RSI Training Completed
+      hint: Select whether you have completed formal training in rapid sequence intubation.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In Progress
+      required: true
+    - id: 7
+      name: rsi_knowledge_self_assessment
+      label: RSI Knowledge Self-Assessment
+      hint: Rate your current confidence in performing rapid sequence intubation.
       type: select_one
       options:
       - Excellent
+      - Good
       - Satisfactory
       - Needs Improvement
       required: true
-    - id: 5
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: medical_school
-      label: Medical School
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: simulation
-      label: Simulation
-      hint: null
-      type: select_multiple
-      options:
-      - Simulation 1
-      - Simulation 2
-      - Simulation 3
-      - Simulation 4
-      required: true
     - id: 8
-      name: course_number
-      label: Course Number
-      hint: null
+      name: quiz_score
+      label: Quiz Score
+      hint: Optional. Enter your score on the knowledge quiz if you are submitting your results.
       type: number
       options: []
-      required: true
+      required: false
     - id: 9
-      name: rsi_rating
-      label: RSI Rating
-      hint: null
-      type: select_one
-      options:
-      - 1-2
-      - 3-4
-      - 5-6
-      - 7-8
-      - 9-10
-      required: false
-    - id: 10
-      name: training_completed
-      label: Training Completed
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 11
       name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: medical_license
-      label: Medical License
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: emergency_number
-      label: Emergency Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: emergency_email
-      label: Emergency Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: course_completed
-      label: Course Completed
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 18
-      name: rsi_rating_scale
-      label: RSI Rating Scale
-      hint: null
-      type: select_one
-      options:
-      - 1-2
-      - 3-4
-      - 5-6
-      - 7-8
-      - 9-10
-      required: false
-    - id: 19
-      name: rsi_score
-      label: RSI Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: rsi_comment
-      label: RSI Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: rsi_recommendation
-      label: RSI Recommendation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: rsi_onsite_training
-      label: RSI Onsite Training
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - Not Completed
-      - In Progress
-      required: false
-    - id: 23
-      name: rsi_evaluation
-      label: RSI Evaluation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: rsi_additional_info
-      label: RSI Additional Info
-      hint: null
+      label: Comments or Feedback
+      hint: Optional. Share questions about the quiz or topics you would like covered in future material.
       type: text
       options: []
       required: false

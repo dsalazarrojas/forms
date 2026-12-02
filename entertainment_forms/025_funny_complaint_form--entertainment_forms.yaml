@@ -4,84 +4,73 @@ inputSchema:
     title: Funny Complaint Form
     pages:
     - id: 1
-      name: funny_complaint_form_title
-      label: Funny Complain Form Title
-      hint: null
+      name: funny_complaint_name
+      label: Your Name (The Injured Party)
+      hint: Please enter your name so our comedy patrol can send a formal apology (or a giggle). Leave blank to complain anonymously.
       type: text
       options: []
       required: false
     - id: 2
-      name: funny_complaint_form_description
-      label: Funny Complain Form Description
-      hint: null
-      type: text
+      name: funny_complaint_email
+      label: Your Email
+      hint: So we can follow up with a written apology and a coupon for one (1) free laugh. Optional.
+      type: email
       options: []
       required: false
     - id: 3
-      name: funny_complaint_form_category
-      label: Category
-      hint: null
+      name: funny_complaint_category
+      label: Category of Grievance
+      hint: Choose the category that best describes the tragedy you endured at our venue.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: funny_complaint_form_status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - A joke was far too funny
+      - Show ended too early
+      - Popcorn was too tempting
+      - Parking was too far from the fun
+      - Performer stole the spotlight
+      - Something else hilarious
       required: true
-    - id: 5
-      name: funny_complaint_form_status_note
-      label: Status Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: funny_complaint_form_customer
-      label: Customer
-      hint: null
+    - id: 4
+      name: funny_complaint_description
+      label: Describe the Outrage
+      hint: Tell us, in your own words, what happened. Please be as dramatic as you feel is necessary.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: funny_complaint_severity
+      label: Severity of Suffering
+      hint: Rate how deeply this incident has affected your enjoyment of the show.
+      type: select_one
+      options:
+      - Slightly Annoyed
+      - Moderately Offended
+      - Deeply Outraged
+      - Calling My Lawyer (Jokingly)
+      required: true
+    - id: 6
+      name: funny_complaint_resolution
+      label: Desired Resolution
+      hint: Let us know what would make things right again. No promises, but we will take every request seriously.
+      type: select_one
+      options:
+      - A sincere apology
+      - A refund in laughs
+      - A free snack
+      - A standing ovation
+      - Nothing, I just needed to vent
       required: false
     - id: 7
-      name: funny_complaint_form_complainant
-      label: Complainant
-      hint: null
+      name: funny_complaint_witnesses
+      label: Witnesses
+      hint: Name anyone who can confirm that they also found this situation funny. This is legally binding in the court of comedy.
       type: text
       options: []
       required: false
     - id: 8
-      name: funny_complaint_form_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 9
-      name: funny_complaint_form_status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: funny_complaint_form_status_note
-      label: Status Notes
-      hint: null
-      type: note
+      name: funny_complaint_notes
+      label: Additional Ramblings
+      hint: Anything else we should know? Rant away - we are listening with our best poker faces.
+      type: text
       options: []
       required: false

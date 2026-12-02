@@ -1,38 +1,30 @@
-# new_customer_set_up_form_template - Help Guide
+# New Customer Setup Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect necessary information from new customers to create their records in our system.
+
+This form collects the essential contact, address, and account information needed to create a new customer record in your system. It is used by sales, operations, or support staff when onboarding individuals or business accounts for the first time. The completed form provides a single, accurate source for the customer's identity, billing address, and communication preferences so the account can be set up without back-and-forth follow-up.
 
 ## How To Complete This Form
-1. Start by filling out all the pages of the form, ensuring that all required fields are completed.
-2. Review each page carefully before proceeding to the next.
-3. Double-check that all fields are filled out correctly, especially the required fields.
+
+Enter the customer's name exactly as it should appear on the account and indicate whether the account is for an individual or a business. Provide a valid email and phone number, fill in the full billing or primary address, select a preferred contact method, and add any extra context in the notes field. Double-check spelling and address details before submitting, since this information will be used for future correspondence and orders.
 
 ## Field-by-Field Explanation
-### Page 1: First Name (`id: 1`)
-* **First Name** (`first_name`, `text`, required/optional): Enter the customer's first name as it appears on their identification.
 
-### Page 1: Last Name (`id: 2`)
-* **Last Name** (`last_name`, `text`, required/optional): Enter the customer's last name as it appears on their identification.
+* **First Name** (text, required): Customer's first name as it should appear on the account.
+* **Last Name** (text, required): Customer's last name as it should appear on the account.
+* **Company Name** (text, optional): Legal business name — required for business accounts, leave blank for individual accounts.
+* **Customer Type** (select_one, required): Whether this is an individual or business account.
+* **Email Address** (email, required): Primary email for confirmations and account communications.
+* **Phone Number** (text, required): Best number for account-related contact.
+* **Street Address** (text, required): Billing or primary street address.
+* **City** (text, required): City for the address.
+* **State or Province** (text, required): State, province, or region.
+* **Postal or ZIP Code** (text, required): Postal code for the address.
+* **Country** (text, required): Country for the address.
+* **Preferred Contact Method** (select_one, optional): How the customer prefers to be reached.
+* **How Did You Hear About Us** (select_one, optional): Source that led the customer to your services.
+* **Additional Notes** (text, optional): Any other information helpful for setting up the account correctly.
 
-### Page 1: Company (`id: 3`)
-* **Company Name** (`company`, `text`, required/optional): If the customer is associated with a company, enter the company name.
+## Before Publishing
 
-### Page 1: Street Address (`id: 4`)
-* **Street Address** (`address`, `text`, required/optional): Enter the customer's street address.
-
-### Page 2: Email (`id: 5`)
-* **Email** (`email`, `email`, required/optional): Enter the customer's valid email address.
-
-### Page 2: Phone (`id: 6`)
-* **Phone** (`phone`, `text`, required/optional): Enter the customer's phone number.
-
-### Page 3: Customer Type (`id: 7`)
-* **Customer Type** (`customer_type`, `select_one`, required): Select the type of customer, either **Individual** or **Business**.
-
-### Page 3: Date of Birth (`id: 8`)
-* **Date of Birth** (`date_of_birth`, `date`, required/optional): Enter the customer's date of birth in YYYY-MM-DD format.
-
-## Tips
-* Ensure that all required fields are filled out accurately.
-* Double-check for any errors before proceeding to the next page.
-* If you need any help or have questions, feel free to contact our support team.
+Tailor required fields to your onboarding workflow — for example, decide whether a company name or formal address verification step is needed for business accounts versus individual accounts. Do not collect sensitive personal data such as government IDs, birthdates, or financial credentials on this setup form unless you have a specific, disclosed purpose and secure handling process. Store submitted customer data with access limited to staff who need it for account creation, provide a clear privacy notice, and confirm the published contact details and address fields match the regions you actually serve.

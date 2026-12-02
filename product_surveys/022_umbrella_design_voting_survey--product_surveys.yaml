@@ -1,137 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: umbrella_design_voting_survey
+    title: Umbrella Design Voting Survey
     pages:
     - id: 1
       name: design_concept
       label: Design Concept
-      hint: null
+      hint: Name or short description of the umbrella design being reviewed.
       type: text
       options: []
       required: true
     - id: 2
       name: rating
-      label: Rating
-      hint: null
+      label: Overall Rating (1-5)
+      hint: Rate the design overall, from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: true
     - id: 3
       name: vote
       label: Vote
-      hint: null
+      hint: Your vote on whether this design should move forward.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Approve
+      - Neutral
+      - Reject
+      required: true
     - id: 4
       name: feedback
       label: Feedback
-      hint: null
+      hint: Specific thoughts on what works well and what should change.
       type: text
       options: []
       required: true
     - id: 5
       name: color_rating
-      label: Color Rating
-      hint: null
+      label: Color Rating (1-5)
+      hint: Rate the color scheme of the design, from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: true
     - id: 6
       name: size_rating
-      label: Size Rating
-      hint: null
+      label: Size Rating (1-5)
+      hint: Rate the size of the design, from 1 (too small) to 5 (just right).
       type: number
       options: []
       required: true
     - id: 7
-      name: design_team_feedback
-      label: Design Team Feedback
-      hint: null
-      type: text
-      options: []
+      name: color_scheme
+      label: Preferred Color Scheme
+      hint: The color scheme you would most like to see on the final product.
+      type: select_one
+      options:
+      - Blue and White
+      - Red and Black
+      - Green and Gray
+      - Other
       required: true
     - id: 8
-      name: retailer_feedback
-      label: Retailer Feedback
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: product_team_feedback
-      label: Product Team Feedback
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 12
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 14
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 15
-      name: design_concept_rating
-      label: Design Concept Rating
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 16
-      name: rating_scale
-      label: Rating Scale
-      hint: null
-      type: select_multiple
-      options:
-      - Scale 1
-      - Scale 2
-      - Scale 3
-      required: true
-    - id: 17
-      name: design_concept_liking
-      label: Design Concept Liking
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
       name: overall_satisfaction
       label: Overall Satisfaction
-      hint: null
+      hint: How satisfied you are with the design overall.
       type: select_one
       options:
       - Satisfied
@@ -140,58 +71,52 @@ inputSchema:
       - Somewhat Dissatisfied
       - Very Dissatisfied
       required: true
-    - id: 19
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: number
+    - id: 9
+      name: comments
+      label: Comments
+      hint: Anything else you would like to share about the design.
+      type: text
       options: []
-      required: true
-    - id: 20
-      name: color_scheme
-      label: Color Scheme
-      hint: null
-      type: select_one
-      options:
-      - Scheme 1
-      - Scheme 2
-      - Scheme 3
-      required: true
-    - id: 21
-      name: design_concept_liking_scale
-      label: Design Concept Liking Scale
-      hint: null
-      type: number
+      required: false
+    - id: 10
+      name: design_team_feedback
+      label: Design Team Feedback
+      hint: Suggestions or constructive criticism for the design team.
+      type: text
       options: []
-      required: true
-    - id: 22
-      name: color_rating_scale
-      label: Color Rating Scale
-      hint: null
-      type: number
+      required: false
+    - id: 11
+      name: retailer_feedback
+      label: Retailer Feedback
+      hint: Thoughts from a retail perspective on how the design would sell.
+      type: text
       options: []
-      required: true
-    - id: 23
-      name: design_concept_liking_score
-      label: Design Concept Liking Score
-      hint: null
-      type: number
+      required: false
+    - id: 12
+      name: product_team_feedback
+      label: Product Team Feedback
+      hint: Suggestions or ideas for the product team.
+      type: text
       options: []
-      required: true
-    - id: 24
-      name: color_liking
-      label: Color Liking
-      hint: null
-      type: select_one
-      options:
-      - Liking 1
-      - Liking 2
-      - Liking 3
-      required: true
-    - id: 25
-      name: rating_score
-      label: Rating Score
-      hint: null
-      type: number
+      required: false
+    - id: 13
+      name: email
+      label: Email
+      hint: Email address if you are willing to be contacted about your feedback.
+      type: email
+      options: []
+      required: false
+    - id: 14
+      name: phone_number
+      label: Phone Number
+      hint: Phone number if you are willing to be contacted about your feedback.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: date
+      label: Survey Date
+      hint: The date you completed the survey.
+      type: date
       options: []
       required: true

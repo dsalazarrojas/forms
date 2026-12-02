@@ -1,188 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: meeting_confirmation_form
+    title: Meeting Confirmation Form
     pages:
     - id: 1
-      name: meeting_details
-      label: Meeting Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: attendee_details
-      label: Attendee Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: participant_status
-      label: Participant Status
-      hint: null
-      type: select_one
-      options:
-      - Confirmed
-      - Declined
-      - Pending
-      - No Response
-      required: false
-    - id: 4
-      name: participant_notes
-      label: Participant Notes
-      hint: null
+      name: intro_note
+      label: Confirm Your Meeting
+      hint: Use this form to confirm attendance, update your status, and provide contact details for the organizer.
       type: note
       options: []
       required: false
-    - id: 5
+    - id: 2
+      name: participant_name
+      label: Your Full Name
+      hint: Enter your full name as it should appear on the attendee list
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: participant_email
-      label: Participant Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where you want to receive meeting details and updates
       type: email
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 4
       name: participant_phone
-      label: Participant Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where the organizer can reach you if needed
       type: text
       options: []
       required: false
-    - id: 7
-      name: participant_date
-      label: Participant Date
-      hint: null
+    - id: 5
+      name: participant_status
+      label: Attendance Status
+      hint: Select whether you will attend, cannot attend, or are still deciding
+      type: select_one
+      options:
+      - Confirmed - I will attend
+      - Declined - I cannot attend
+      - Tentative - Pending confirmation
+      - No Response Yet
+      required: true
+    - id: 6
+      name: meeting_date
+      label: Meeting Date
+      hint: Select the date of the meeting you are confirming
       type: date
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: meeting_time
+      label: Meeting Time
+      hint: Select the scheduled start time for the meeting
+      type: time
+      options: []
+      required: true
     - id: 8
       name: meeting_location
       label: Meeting Location
-      hint: null
+      hint: Enter the location or video link for the meeting
       type: text
       options: []
       required: false
     - id: 9
-      name: meeting_time
-      label: Meeting Time
-      hint: null
-      type: time
+      name: meeting_title
+      label: Meeting Title or Purpose
+      hint: Enter the meeting name or a brief purpose, for example quarterly planning review
+      type: text
       options: []
       required: false
     - id: 10
-      name: meeting_duration
-      label: Meeting Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: participant_count
-      label: Participant Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: participant_status_label
-      label: Select Status
-      hint: null
-      type: select_one
-      options:
-      - Confirmed
-      - Declined
-      - Pending
-      - No Response
-      required: false
-    - id: 13
-      name: meeting_description
-      label: Meeting Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: participant_id
-      label: Participant Id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: meeting_date
-      label: Meeting Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: meeting_time_2
-      label: Meeting Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: participant_email_label
-      label: Participant Email Label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: participant_phone_label
-      label: Participant Phone Label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: participant_notes_label
-      label: Participant Notes Label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: meeting_location_label
-      label: Meeting Location Label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: participant_count_label
-      label: Participant Count Label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_status_label_2
-      label: Participant Status Label 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: meeting_duration_label
-      label: Meeting Duration Label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: meeting_description_label
-      label: Meeting Description Label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: participant_id_label
-      label: Participant Id Label
-      hint: null
+      name: participant_notes
+      label: Notes for the Organizer
+      hint: Add any questions, accessibility needs, or updates for the organizer
       type: text
       options: []
       required: false

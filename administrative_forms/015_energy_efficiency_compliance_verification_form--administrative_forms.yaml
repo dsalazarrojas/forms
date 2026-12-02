@@ -1,190 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: energy_efficiency_compliance_verification_form
+    title: Energy Efficiency Compliance Verification Form
     pages:
     - id: 1
-      name: user_info
-      label: user_info
-      hint: null
+      name: submitter_name
+      label: Submitter Full Name
+      hint: Person submitting or responsible for this verification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Email where questions about this submission should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: usage_info
-      label: usage_info
-      hint: null
+      name: organization
+      label: Organization or Facility
+      hint: Company, building, or site where the equipment is installed.
       type: text
       options: []
       required: false
     - id: 4
-      name: equipment_info
-      label: equipment_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: efficiency_standards
-      label: efficiency_standards
-      hint: null
-      type: select_multiple
-      options:
-      - Energy Star
-      - Energee
-      required: true
-    - id: 6
-      name: usage_data
-      label: usage_data
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: equipment_efficiency
-      label: equipment_efficiency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: equipment_model_number
-      label: equipment_model_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: equipment_serial_number
-      label: equipment_serial_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: manufacturer_part_number
-      label: manufacturer_part_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: model_number
-      label: model_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: manufacturer_part
-      label: manufacturer_part
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
       name: equipment_type
-      label: equipment_type
-      hint: null
+      label: Equipment Type
+      hint: Select the category of equipment being verified.
       type: select_one
       options:
       - HVAC
       - Lighting
       - Refrigeration
       - Water Heater
-      required: false
-    - id: 14
-      name: usage_start_date
-      label: usage_start_date
-      hint: null
-      type: date
+      - Appliance
+      - Other
+      required: true
+    - id: 5
+      name: equipment_model_number
+      label: Equipment Model Number
+      hint: Manufacturer model number as shown on the nameplate.
+      type: text
       options: []
       required: false
-    - id: 15
-      name: usage_end_date
-      label: usage_end_date
-      hint: null
-      type: date
+    - id: 6
+      name: equipment_serial_number
+      label: Equipment Serial Number
+      hint: Serial number from the equipment nameplate, if available.
+      type: text
       options: []
       required: false
-    - id: 16
+    - id: 7
       name: installation_date
-      label: installation_date
-      hint: null
+      label: Installation Date
+      hint: Date the equipment was installed or put into service.
       type: date
       options: []
       required: false
-    - id: 17
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: energy_efficiency_rating
-      label: energy_efficiency_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: energy_efficiency_rating_unit
-      label: energy_efficiency_rating_unit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: usage_rating
-      label: usage_rating
-      hint: null
+    - id: 8
+      name: compliance_standard
+      label: Compliance Standard
+      hint: Standard or program this verification relates to.
       type: select_one
       options:
-      - Excellent
-      - Very Good
-      - Good
-      - Fair
+      - ENERGY STAR
+      - Local Building Energy Code
+      - Utility Program Requirement
+      - Internal Efficiency Policy
+      - Other
       required: false
-    - id: 21
-      name: usage_rating_unit
-      label: usage_rating_unit
-      hint: null
+    - id: 9
+      name: certification_number
+      label: Certification or Reference Number
+      hint: Certificate, listing, or reference number if the equipment is certified.
       type: text
       options: []
       required: false
-    - id: 22
-      name: notes2
-      label: notes2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: energy_efficiency_certification
-      label: energy_efficiency_certification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
+    - id: 10
       name: cert_date
-      label: cert_date
-      hint: null
+      label: Certification Date
+      hint: Date certification was issued, if applicable.
       type: date
       options: []
       required: false
-    - id: 25
-      name: cert_number
-      label: cert_number
-      hint: null
+    - id: 11
+      name: verification_notes
+      label: Verification Notes
+      hint: Observations, measurements, or documents reviewed to support verification.
       type: text
       options: []
       required: false

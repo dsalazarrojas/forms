@@ -1,102 +1,114 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: customer_service_appointment_request_form
+    title: Customer Service Appointment Request
     pages:
     - id: 1
-      name: customer_service_form
-      label: Customer Service Form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: how_scheduling_works
+      label: How Scheduling Works
+      hint: Send us your preferred day and time and we will confirm your appointment by email or phone within one business day.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: appointment_date
-      label: appointment_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: appointment_time
-      label: appointment_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Your Name
+      hint: The name the appointment should be booked under.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: customer_email
+      label: Email Address
+      hint: We send your confirmation and any reschedule notices here.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: customer_phone
+      label: Phone Number
+      hint: In case we need to reach you quickly about your slot.
       type: text
       options: []
       required: false
     - id: 5
-      name: customer_phone
-      label: customer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: appointment_type
+      label: Appointment Type
+      hint: Choose how you would like to meet with our team.
+      type: select_one
+      options:
+      - In-person visit
+      - Phone call
+      - Video call
+      required: true
     - id: 6
-      name: service_request
-      label: service_request
-      hint: null
-      type: text
+      name: appointment_date
+      label: Preferred Date
+      hint: Your first-choice date; we will confirm availability before booking.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: available_hours
-      label: available_hours
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: preferred_hours
-      label: preferred_hours
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: preferred_time
-      label: preferred_time
-      hint: null
+      name: appointment_time
+      label: Preferred Time
+      hint: Your first-choice start time during our business hours.
       type: time
       options: []
+      required: true
+    - id: 8
+      name: availability_window
+      label: Backup Availability
+      hint: If your first choice is taken, when else could you meet?
+      type: select_one
+      options:
+      - Weekday mornings
+      - Weekday afternoons
+      - Weekday evenings
+      - Saturdays
+      - I am flexible
       required: false
+    - id: 9
+      name: service_type
+      label: Reason For Appointment
+      hint: Pick the topic so we assign the right specialist.
+      type: select_one
+      options:
+      - Billing question
+      - Product return or exchange
+      - Technical support
+      - Account update
+      - Warranty or repair
+      - Other
+      required: true
     - id: 10
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
+      name: service_request_description
+      label: What Do You Need Help With?
+      hint: A short description of the issue so the specialist can prepare before you arrive.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: customer_message
-      label: customer_message
-      hint: null
+      name: reference_number
+      label: Order Or Account Number
+      hint: Only if your appointment relates to an existing order or account.
       type: text
       options: []
       required: false
     - id: 12
-      name: service_request_description
-      label: service_request_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know, such as accessibility needs or documents to bring.
       type: text
       options: []
       required: false

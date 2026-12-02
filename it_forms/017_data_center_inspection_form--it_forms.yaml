@@ -1,218 +1,225 @@
 inputSchema:
   type: object
   properties:
-    title: data_center_inspection_form
+    title: Data Center Inspection Form
     pages:
     - id: 1
       name: user_data
-      label: user_data
-      hint: null
+      label: Inspector Name
+      hint: Name of the person completing the inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: inspection_date
+      label: Inspection Date
+      hint: The date the inspection was performed.
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: data_center_status
-      label: is_data_center_running
-      hint: null
+      label: Data Center Running?
+      hint: Whether the data center is currently running or shut down.
       type: select_one
       options:
-      - running
-      - not running
-      required: false
-    - id: 3
-      name: safety_equipment_checked
-      label: safety_equipment_checked
-      hint: null
-      type: select_multiple
-      options:
-      - fire safety system
-      - emergency exit signs
-      - fire extinguishers
-      required: false
+      - Running
+      - Not Running
+      required: true
     - id: 4
-      name: safety_equipment_notes
-      label: safety_equipment_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: electrical_equipment_checked
-      label: electrical_equipment_checked
-      hint: null
+      name: safety_equipment_checked
+      label: Safety Equipment Checked
+      hint: Select the safety equipment you checked during this inspection.
       type: select_multiple
       options:
-      - circuit breakers
-      - electrical panel boxes
-      - power distribution units
-      required: false
+      - Fire Extinguishers
+      - Emergency Exit Signs
+      - Fire Alarm System
+      - Fire Suppression System
+      - Emergency Lighting
+      required: true
+    - id: 5
+      name: safety_equipment_status
+      label: Safety Equipment Status
+      hint: Overall condition of the safety equipment.
+      type: select_one
+      options:
+      - Operational
+      - Needs Attention
+      - Not Applicable
+      required: true
     - id: 6
-      name: electrical_equipment_notes
-      label: electrical_equipment_notes
-      hint: null
+      name: safety_equipment_notes
+      label: Safety Equipment Notes
+      hint: Notes on anything unusual found during the safety check.
       type: note
       options: []
       required: false
     - id: 7
-      name: cooling_system_checked
-      label: cooling_system_checked
-      hint: null
+      name: electrical_equipment_checked
+      label: Electrical Equipment Checked
+      hint: Select the electrical equipment you checked during this inspection.
       type: select_multiple
       options:
-      - cooling towers
-      - chillers
-      - cooling systems
-      required: false
+      - Circuit Breakers
+      - Electrical Panel Boxes
+      - Power Distribution Units
+      - Uninterruptible Power Supply
+      required: true
     - id: 8
-      name: cooling_system_notes
-      label: cooling_system_notes
-      hint: null
+      name: electrical_equipment_status
+      label: Electrical Equipment Status
+      hint: Overall condition of the electrical equipment.
+      type: select_one
+      options:
+      - Operational
+      - Needs Attention
+      - Not Applicable
+      required: true
+    - id: 9
+      name: electrical_equipment_notes
+      label: Electrical Equipment Notes
+      hint: Notes on anything unusual found during the electrical check.
       type: note
       options: []
-      required: false
-    - id: 9
-      name: structural_equipment_checked
-      label: structural_equipment_checked
-      hint: null
-      type: select_multiple
-      options:
-      - structural support
-      - structural foundation
-      - structural walls
       required: false
     - id: 10
-      name: structural_equipment_notes
-      label: structural_equipment_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: environmental_equipment_checked
-      label: environmental_equipment_checked
-      hint: null
+      name: cooling_system_checked
+      label: Cooling System Checked
+      hint: Select the cooling equipment you checked during this inspection.
       type: select_multiple
       options:
-      - air quality monitors
-      - temperature monitors
-      - humidity monitors
-      required: false
+      - Chillers
+      - Cooling Towers
+      - Air Handling Units
+      - Humidity Controls
+      required: true
+    - id: 11
+      name: cooling_system_status
+      label: Cooling System Status
+      hint: Overall condition of the cooling system.
+      type: select_one
+      options:
+      - Operational
+      - Needs Attention
+      - Not Applicable
+      required: true
     - id: 12
-      name: environmental_equipment_notes
-      label: environmental_equipment_notes
-      hint: null
+      name: cooling_system_notes
+      label: Cooling System Notes
+      hint: Notes on anything unusual found during the cooling check.
       type: note
       options: []
       required: false
     - id: 13
-      name: security_equipment_checked
-      label: security_equipment_checked
-      hint: null
+      name: structural_equipment_checked
+      label: Structural Equipment Checked
+      hint: Select the structural items you checked during this inspection.
       type: select_multiple
       options:
-      - cameras
-      - alarms
-      - emergency exit signs
-      required: false
+      - Raised Floor Plates
+      - Racking System
+      - Ceiling Tiles
+      - Structural Walls
+      required: true
     - id: 14
-      name: security_equipment_notes
-      label: security_equipment_notes
-      hint: null
+      name: structural_equipment_status
+      label: Structural Equipment Status
+      hint: Overall condition of the structural equipment.
+      type: select_one
+      options:
+      - Operational
+      - Needs Attention
+      - Not Applicable
+      required: true
+    - id: 15
+      name: structural_equipment_notes
+      label: Structural Equipment Notes
+      hint: Notes on anything unusual found during the structural check.
       type: note
       options: []
-      required: false
-    - id: 15
-      name: general_equipment_checked
-      label: general_equipment_checked
-      hint: null
-      type: select_multiple
-      options:
-      - floor plates
-      - racking system
-      - data center equipment
       required: false
     - id: 16
-      name: general_equipment_notes
-      label: general_equipment_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: fire_safety_equipment_checked
-      label: fire_safety_equipment_checked
-      hint: null
+      name: environmental_equipment_checked
+      label: Environmental Equipment Checked
+      hint: Select the environmental monitoring equipment you checked.
       type: select_multiple
       options:
-      - fire sprinkler system
-      - fire safety equipment
-      - smoke detector
-      required: false
+      - Temperature Monitors
+      - Humidity Monitors
+      - Air Quality Monitors
+      - Leak Detection Sensors
+      required: true
+    - id: 17
+      name: environmental_equipment_status
+      label: Environmental Equipment Status
+      hint: Overall condition of the environmental equipment.
+      type: select_one
+      options:
+      - Operational
+      - Needs Attention
+      - Not Applicable
+      required: true
     - id: 18
-      name: fire_safety_equipment_notes
-      label: fire_safety_equipment_notes
-      hint: null
+      name: environmental_equipment_notes
+      label: Environmental Equipment Notes
+      hint: Notes on anything unusual found during the environmental check.
       type: note
       options: []
       required: false
     - id: 19
-      name: electrical_equipment_notes
-      label: electrical_equipment_notes
-      hint: null
+      name: security_equipment_checked
+      label: Security Equipment Checked
+      hint: Select the security equipment you checked during this inspection.
+      type: select_multiple
+      options:
+      - Security Cameras
+      - Alarm Systems
+      - Access Control Doors
+      - Exit Signs
+      required: true
+    - id: 20
+      name: security_equipment_status
+      label: Security Equipment Status
+      hint: Overall condition of the security equipment.
+      type: select_one
+      options:
+      - Operational
+      - Needs Attention
+      - Not Applicable
+      required: true
+    - id: 21
+      name: security_equipment_notes
+      label: Security Equipment Notes
+      hint: Notes on anything unusual found during the security check.
       type: note
       options: []
       required: false
-    - id: 20
-      name: electrical_equipment_status
-      label: electrical_equipment_status
-      hint: null
-      type: select_one
-      options:
-      - online
-      - offline
-      required: false
-    - id: 21
-      name: environmental_equipment_status
-      label: environmental_equipment_status
-      hint: null
-      type: select_one
-      options:
-      - online
-      - offline
-      required: false
     - id: 22
-      name: security_equipment_status
-      label: security_equipment_status
-      hint: null
-      type: select_one
+      name: general_equipment_checked
+      label: General Equipment Checked
+      hint: Select the general equipment you checked during this inspection.
+      type: select_multiple
       options:
-      - online
-      - offline
-      required: false
+      - Server Cabinets
+      - Cabling Infrastructure
+      - Patch Panels
+      - Server Hardware
+      required: true
     - id: 23
       name: general_equipment_status
-      label: general_equipment_status
-      hint: null
+      label: General Equipment Status
+      hint: Overall condition of the general equipment.
       type: select_one
       options:
-      - online
-      - offline
-      required: false
+      - Operational
+      - Needs Attention
+      - Not Applicable
+      required: true
     - id: 24
-      name: cooling_system_status
-      label: cooling_system_status
-      hint: null
-      type: select_one
-      options:
-      - online
-      - offline
-      required: false
-    - id: 25
-      name: structural_equipment_status
-      label: structural_equipment_status
-      hint: null
-      type: select_one
-      options:
-      - online
-      - offline
+      name: general_equipment_notes
+      label: General Equipment Notes
+      hint: Notes on anything unusual found during the general check.
+      type: note
+      options: []
       required: false

@@ -1,36 +1,36 @@
-# pre_job_brief_template - Help Guide
+# Pre-Job Briefing Form - Help Guide
+
 ## Purpose
-This form is intended to be used to collect key information about job-related activities, including company details, project descriptions, job status, job type, and assigned personnel.
+
+This form documents a pre-job briefing held before maintenance, installation, inspection, or repair work begins. Supervisors and crew leads use it to record the job description, work plan, assigned personnel, schedule, and the hazards and controls discussed so every worker starts with the same understanding of the task and its risks.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. **Enter company name**: This field is not required but provides context about the company associated with the job.
-2. **Job Description**: This field is also not required, but it helps to briefly describe the job or project in question.
-3. **Project Details**: Similar to Job Description, this field is not required and provides additional context for the job or project.
-4. **Job Status**: Select one of the options available (Active, Completed, or Cancelled) to indicate the current status of the job.
-5. **Job Type**: Choose the type of job (Sales, Service, Consulting, or Other) to categorize the job accurately.
-6. **Job Date**: Enter the date when the job was created or started.
-7. **Job Time**: Enter the time of day when the job was created or started.
-8. **Assigned User**: Select the user who is assigned to this job (John, Jane, or Jim).
-9. **Assigned Date**: Enter the date when the job was assigned to the selected user.
-10. **Notes**: This field is not required but can be used to store any additional comments or information about the job.
-11. **Email**: This is not a required field, but it can be used for internal communication or reference.
+1. Identify the company or worksite and describe the job and its scope.
+2. Select the job category and enter the scheduled date, time, and crew lead.
+3. Set the briefing status and record the hazards, controls, and PPE discussed, then provide a contact email for follow-up distribution.
 
 ## Field-by-Field Explanation
-* **Company Name**: A text input field to enter the name of the company associated with the job. 
-* **Job Description**: A text input field to briefly describe the job or project in question. 
-* **Project Details**: Similar to Job Description, this field provides additional context for the job or project. 
-* **Job Status**: Selects the current status of the job (Active, Completed, or Cancelled). 
-* **Job Type**: Categorizes the job (Sales, Service, Consulting, or Other) for easy reference. 
-* **Job Date**: Enters the date when the job was created or started. 
-* **Job Time**: Enters the time of day when the job was created or started. 
-* **Assigned User**: Selects the user assigned to the job (John, Jane, or Jim). 
-* **Assigned Date**: Enters the date when the job was assigned to the selected user. 
-* **Notes**: A text input field for storing any additional comments or information about the job. 
-* **Email**: An email input field for internal communication or reference purposes. 
+
+* **Company or Worksite Name** (required): Organization or location where the work occurs.
+* **Job or Task Description** (required): Concise statement of what will be done and the work area.
+* **Scope and Work Plan** (optional): Steps, equipment, materials, and sequence of work.
+* **Job Category** (required): Maintenance, Installation, Inspection, Repair, or Other.
+* **Scheduled Job Date** (required): Planned start date.
+* **Scheduled Start Time** (optional): Planned arrival or kickoff time.
+* **Crew Lead or Assigned Person** (required): Person accountable for the job and the briefing.
+* **Briefing Status** (required): Draft, Briefed — Ready to Start, In Progress, or Completed.
+* **Hazards and Controls Discussed** (optional): Safety topics covered — energy sources, fall hazards, lockout/tagout, PPE, emergency stops, and muster points. Be specific.
+* **Contact Email for Follow-Up** (optional): Supervisor or planner who should receive the completed brief.
 
 ## Tips
-* Be sure to fill in all required fields for accurate data collection.
-* The form is designed to be a template, so you can modify it as needed to suit your specific business needs.
-* If you have any questions or need assistance, please contact form@gic.mx.
+
+* Complete the briefing at the job site with the crew present — the form is a record of a conversation, not a substitute for one.
+* Update Briefing Status as the job progresses so the form reflects reality if reviewed later.
+
+## Before publishing
+
+* This form supports a safety briefing but does not by itself make a job safe or compliant. Require that jobs still follow your organization's safety plan, permits (hot work, confined space, energized electrical), and applicable OSHA or local regulations. A completed briefing does not authorize work that otherwise lacks a required permit.
+* Customize the job categories, hazard prompts, and PPE fields to match the hazards actually present in your operations. Remove or add fields so the form mirrors the briefing checklist your safety team uses.
+* Retain completed briefs for at least the period required by your safety and insurance policies, and store them where supervisors can retrieve them for incident review.
+* Review periodically that crew leads are qualified and that briefings are conducted in a language and format all workers understand.

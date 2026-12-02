@@ -1,75 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: it_support_check_in_form
+    title: IT Support Check-In Form
     pages:
     - id: 1
-      name: submit_request
-      label: Submit Request
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Full name of the person requesting IT support
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: problem_description
-      label: Problem Description
-      hint: null
+      name: email
+      label: Email Address
+      hint: Work email where we will send updates about your request
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: contact_number
+      label: Phone Number
+      hint: Best phone to reach you if we need more details
       type: text
       options: []
-      required: false
-    - id: 3
-      name: request_type
-      label: Request Type
-      hint: null
-      type: select_multiple
-      options:
-      - Technical Support
-      - General Support
-      - Equipment Support
-      - Other
       required: false
     - id: 4
-      name: priority
-      label: Priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
+      name: department
+      label: Department or Location
+      hint: Your department or office location for on-site support routing
+      type: text
+      options: []
       required: false
     - id: 5
-      name: due_date
-      label: Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: request_type
+      label: Request Type
+      hint: Choose the category that best fits your issue
+      type: select_one
+      options:
+      - Hardware — Computer, Printer, or Device
+      - Software or Application
+      - Network or Connectivity
+      - Account or Access
+      - Other
+      required: true
     - id: 6
-      name: submitter
-      label: Submitter
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: priority
+      label: Priority
+      hint: How urgently this issue affects your work
+      type: select_one
+      options:
+      - High — Cannot Work
+      - Medium — Partially Affected
+      - Low — General Question or Minor Issue
+      required: true
     - id: 7
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: problem_description
+      label: Problem Description
+      hint: Describe what you were doing, what happened, and any error messages
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: steps_tried
+      label: Steps Already Tried
+      hint: What you have already tried (e.g., restarted, checked cables, tried another browser)
+      type: text
       options: []
       required: false
     - id: 9
-      name: issue_summary
-      label: Issue Summary
-      hint: null
+      name: due_date
+      label: Date Needed By
+      hint: If this has a deadline, when do you need it resolved?
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: device_info
+      label: Device or System Affected
+      hint: Device name, asset tag, or system URL if known
       type: text
       options: []
+      required: false
+    - id: 11
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How you would like the support team to follow up
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - In Person
+      - Any Method
       required: false

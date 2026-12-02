@@ -1,38 +1,27 @@
 # Data Models Knowledge Quiz - Help Guide
 ## Purpose
-This form is designed to collect data on question types, correct answers, and other relevant information. Please use it to gather data on a specific subject area.
+This quiz tests a learner's understanding of core data modeling concepts, including entities, relationships, keys, and normalization. Instructors or course admins share it with students to check comprehension after a data modeling lesson. The form collects the student's name and email (optional), their answers to eight multiple-choice questions, and any comments.
 
 ## How To Complete This Form
-1. Review the form carefully to ensure you're filling out all required fields.
-2. Select a question type from the dropdown menu for each question.
-3. Choose the correct answer for each question.
-4. Enter the time it took to answer each question.
-5. Provide additional notes or comments if needed.
-6. Enter the email address and phone number of the person answering the questions.
+
+1. (Optional) Enter your name in the "Your Name" field.
+2. (Optional) Enter your email in the "Your Email" field.
+3. Answer each of the eight questions by choosing the best option.
+4. (Optional) Add any comments in the "Comments" field, then submit.
 
 ## Field-by-Field Explanation
-* **What is your question type** (`question_type`, select_one, required: false): Select a question type from the dropdown menu. This will help us understand the type of question being asked.
-* **What is your answer type** (`answer_type`, select_one, required: false): Choose the type of answer corresponding to the question type.
-* **What is the time** (`time`, time, required: false): Enter the time it took to answer the question. Note that this field only accepts time values in 24-hour format (HH:MM).
-* **Question number** (`question_number`, number, required: false): Enter the question number or identifier.
-* **Correct answer** (`correct_answer`, select_one, required: false): Select the correct answer for the question.
-* **Correct answer type** (`correct_answer_type`, select_one, required: false): Choose the type of correct answer.
-* **Additional notes** (`note`, note, required: false): Provide any additional comments or notes about the question or answer.
-* **Email address** (`email`, email, required: false): Enter the email address of the person answering the questions.
-* **Phone number** (`phone_number`, text, required: false): Enter the phone number of the person answering the questions.
-* **Another question type** (`question_type_2`, select_one, required: false): Select another question type from the dropdown menu.
-* **Another correct answer** (`correct_answer_2`, select_one, required: false): Select the correct answer for the next question.
-* **Another time** (`time_2`, time, required: false): Enter the time it took to answer the next question.
-* **Another question number** (`question_number_2`, number, required: false): Enter the question number or identifier for the next question.
-* **Another correct answer type** (`correct_answer_type_2`, select_one, required: false): Choose the type of correct answer for the next question.
-* **Another note** (`note_2`, note, required: false): Provide additional comments or notes about the next question or answer.
-* **Another email address** (`email_2`, email, required: false): Enter the email address of the person answering the next question.
-* **Another phone number** (`phone_number_2`, text, required: false): Enter the phone number of the person answering the next question.
-* **Yet another question type** (`question_type_3`, select_one, required: false): Select another question type from the dropdown menu.
-* **Yet another correct answer** (`correct_answer_3`, select_one, required: false): Select the correct answer for the next question.
-* **Yet another time** (`time_3`, time, required: false): Enter the time it took to answer the next question.
-* **Yet another question number** (`question_number_3`, number, required: false): Enter the question number or identifier for the next question.
-* **Yet another correct answer type** (`correct_answer_type_3`, select_one, required: false): Choose the type of correct answer for the next question.
-* **Yet another note** (`note_3`, note, required: false): Provide additional comments or notes about the next question or answer.
-* **Yet another email address** (`email_3`, email, required: false): Enter the email address of the person answering the next question.
-* **Yet another phone number** (`phone_number_3`, text, required: false): Enter the phone number of the person answering the next question.
+
+* **Your Name** (`respondent_name`, text, optional): The name of the person taking the quiz.
+* **Your Email** (`respondent_email`, email, optional): An email address to return results to.
+* **1. What does an entity in a data model represent?** (`q_entity`, select_one, required): The core concept being modeled.
+* **2. What does a relationship in an entity-relationship model describe?** (`q_relationship`, select_one, required): How entities connect to one another.
+* **3. What is a primary key used for?** (`q_primary_key`, select_one, required): The purpose of a primary key.
+* **4. What is a foreign key?** (`q_foreign_key`, select_one, required): How tables reference each other.
+* **5. What does normalization aim to achieve?** (`q_normalization`, select_one, required): The goal of normalization.
+* **6. What is a one-to-many relationship?** (`q_one_to_many`, select_one, required): Cardinality between two tables.
+* **7. Which of the following is an example of a derived attribute?** (`q_derived_attribute`, select_one, required): Attributes computed from stored values.
+* **8. What does a data model describe before a database is built?** (`q_model_purpose`, select_one, required): The role of a data model in design.
+* **Comments** (`comments`, note, optional): Any comments about the quiz or your answers.
+
+## Before Publishing
+Review each question and answer option for accuracy before publishing, since wrong answers can mislead learners. If the quiz is graded, decide the passing score and tell students how results will be returned, because the form itself does not calculate or report a score. If students must be identified for a grade, make the name and email fields required instead of optional. Do not present this quiz as an official certification or professional credential.

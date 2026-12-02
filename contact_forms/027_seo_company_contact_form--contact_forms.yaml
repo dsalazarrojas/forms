@@ -1,204 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: seo company contact form
+    title: SEO Services Inquiry Form
     pages:
     - id: 1
-      name: name
-      label: Contact Name
-      hint: null
+      name: full_name
+      label: Your Name
+      hint: Who we should address our reply to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Where your initial site review and follow-up questions go.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional, for people who prefer calls.
       type: text
       options: []
       required: false
     - id: 4
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: company
+      name: company_name
       label: Company Name
-      hint: null
+      hint: The business you want us to help grow.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: company_website
+      label: Website URL
+      hint: Your live site. Include the https:// so we can start crawling right away.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: location
-      label: Company Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: industry
       label: Industry
-      hint: null
+      hint: Assigns your inquiry to someone familiar with your market's search landscape.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - E-commerce
+      - SaaS and technology
+      - Healthcare
+      - Legal
+      - Finance and insurance
+      - Real estate
+      - Local services
+      - Education
+      - Travel and hospitality
+      - Other
+      required: false
+    - id: 7
+      name: services_needed
+      label: Services You're Interested In
+      hint: Check all that apply; nothing here locks you into anything.
+      type: select_multiple
+      options:
+      - Technical SEO audit
+      - Keyword research and content strategy
+      - On-page optimization
+      - Link building
+      - Local SEO
+      - E-commerce SEO
+      - Ongoing monthly retainer
+      - Recovery from a ranking drop
       required: false
     - id: 8
-      name: category
-      label: Job Category
-      hint: null
+      name: main_goals
+      label: Main Goals
+      hint: These become the success criteria we propose against.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - More organic traffic
+      - More leads or sales from search
+      - Rank for specific keywords
+      - Fix technical issues
+      - Improve local visibility
+      - Recover from a ranking drop
       required: false
     - id: 9
-      name: services
-      label: Services
-      hint: null
-      type: note
-      options: []
+      name: monthly_budget
+      label: Monthly Budget Range
+      hint: A planning figure, not a quote. It tells us whether to scope a project or a retainer.
+      type: select_one
+      options:
+      - Under $500
+      - '$500 - $1,000'
+      - '$1,000 - $2,500'
+      - '$2,500 - $5,000'
+      - Over $5,000
+      - Not sure yet
       required: false
     - id: 10
-      name: lead_source
-      label: Lead Source
-      hint: null
+      name: timeline
+      label: When Do You Want to Start?
+      hint: Sets reply urgency on our side.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Immediately
+      - Within 1 month
+      - In 1-3 months
+      - Just researching
       required: false
     - id: 11
-      name: lead_channel
-      label: Lead Channel
-      hint: null
+      name: current_seo_status
+      label: Current SEO Situation
+      hint: Tells us whether to start with basics or build on existing work.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Never invested in SEO
+      - Have worked with an agency before
+      - In-house team handles it now
+      - Currently working with another agency
       required: false
     - id: 12
-      name: lead_type
-      label: Lead Type
-      hint: null
+      name: how_found_us
+      label: How Did You Find Us?
+      hint: Purely internal marketing attribution.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Google search
+      - Referral from a colleague or friend
+      - Social media
+      - Blog post or article
+      - Event or webinar
+      - Other
       required: false
     - id: 13
-      name: lead_owner
-      label: Lead Owner
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: lead_status
-      label: Lead Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 15
-      name: lead_priority
-      label: Lead Priority
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: lead_created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: lead_updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: lead_created_by
-      label: Created By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: lead_updated_by
-      label: Updated By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: lead_created_in
-      label: Created In
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: lead_updated_in
-      label: Updated In
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: lead_created_at_timestamp
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: lead_updated_at_timestamp
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: lead_notes
-      label: Lead Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: custom_notes
-      label: Custom Notes
-      hint: null
-      type: note
+      name: message
+      label: Anything Else We Should Know
+      hint: Free space for context that didn't fit anywhere else.
+      type: text
       options: []
       required: false

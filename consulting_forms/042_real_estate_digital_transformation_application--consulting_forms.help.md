@@ -1,40 +1,33 @@
-# real_estate_digital_transformation_application - Help Guide
+# Real Estate Digital Transformation Application - Help Guide
+
 ## Purpose
-This form is designed to collect and document crucial information for real estate digital transformation projects. It will guide you through the process of providing all the necessary details for a successful project execution.
+
+This application is for real estate brokerages and property management firms that want help modernizing how they operate. It collects a snapshot of your business model, team size, current tools, operational pain points, and transformation goals so a consultant can scope an engagement before the first call. Owners, brokers, and operations leads fill it out when they are ready to explore a digital transformation project. Expect it to take about ten minutes; approximate answers are fine at this stage.
 
 ## How To Complete This Form
-To get started, click on the form fields to enter the required information.
+
+Answer from the perspective of the organization as a whole, not a single office or team unless that is how you operate. Fields marked required must be completed before you can submit. If a multiple-choice question does not fit your situation exactly, pick the closest option and explain the nuance in the final free-text field.
 
 ## Field-by-Field Explanation
 
-* **Project Details** (id: 1, name: project_details, label: Project Details, type: text, required: false): This field is the first step in collecting project details. Enter a brief description of the project, including its objective and scope.
-* **Lead Contact** (id: 2, name: lead_contact, label: Lead Contact, type: select_one, options: Yes, No, required: false): Choose whether you are the lead contact for this project, indicating your involvement.
-* **Budget** (id: 3, name: project_budget, label: Budget, type: number, required: false): Enter the estimated budget for your project, including all relevant expenses.
-* **Expected Return** (id: 4, name: expected_return, label: Expected Return, type: number, required: false): This field is not explicitly described, but it may be intended to capture expected revenue or profit from the project.
-* **Project Description** (id: 5, name: project_description, label: Project Description, type: text, required: false): Provide a detailed description of the project, including its objectives and scope.
-* **Business Goals** (id: 6, name: business_goals, label: Business Goals, type: select_multiple, options: Yes, No, required: false): Check the boxes to indicate the business goals that this project aims to achieve.
-* **Timeline** (id: 7, name: timeline, label: Timeline, type: date, required: false): Enter the expected start and end dates for your project.
-* **Team Size** (id: 8, name: team_size, label: Team Size, type: select_one, options: Yes, No, required: false): Indicate whether you have a team for this project.
-* **Communication Channels** (id: 9, name: communication_channels, label: Communication Channels, type: select_one, options: Yes, No, required: false): Choose the channels you will be using for communication.
-* **Project Status** (id: 10, name: project_status, label: Project Status, type: select_one, options: Active, Inactive, required: false): Select the current status of your project.
-* **Project Location** (id: 11, name: project_location, label: Project Location, type: select_one, options: Yes, No, required: false): Indicate whether the project is location-dependent.
-* **Expected Start Date** (id: 12, name: expected_start_date, label: Expected Start Date, type: date, required: false): Enter the expected start date of your project.
-* **Expected End Date** (id: 13, name: expected_end_date, label: Expected End Date, type: date, required: false): Enter the expected end date of your project.
-* **Project Manager** (id: 14, name: project_manager, label: Project Manager, type: text, required: false): Enter the name and contact information of your project manager.
-* **Team Experience** (id: 15, name: team_experience, label: Team Experience, type: text, required: false): Describe the experience of your team members, including their expertise and qualifications.
-* **Team Members** (id: 16, name: team_members, label: Team Members, type: text, required: false): List the names and qualifications of your team members.
-* **Budget Allocation** (id: 17, name: budget_allocation, label: Budget Allocation, type: number, required: false): Enter the budget allocation for your project, including all expenses.
-* **Expected Closeout Date** (id: 18, name: expected_closeout_date, label: Expected Closeout Date, type: date, required: false): Enter the expected closeout date of your project.
-* **Budget Allocated** (id: 19, name: budget_allocated, label: Budget Allocated, type: number, required: false): Enter the budget allocated for your project.
-* **Project Value** (id: 20, name: project_value, label: Project Value, type: number, required: false): Enter the value of your project.
-* **Expected Closeout Cost** (id: 21, name: expected_closeout_cost, label: Expected Closeout Cost, type: number, required: false): Enter the expected closeout cost of your project.
-* **Actual Closeout Cost** (id: 22, name: actual_closeout_cost, label: Actual Closeout Cost, type: number, required: false): Enter the actual closeout cost of your project.
-* **Project Closeout Status** (id: 23, name: project_closeout_status, label: Project Closeout Status, type: select_one, options: Active, Inactive, required: false): Select the current closeout status of your project.
-* **Project Closeout Date** (id: 24, name: project_closeout_date, label: Project Closeout Date, type: date, required: false): Enter the project closeout date.
-* **Closeout Comments** (id: 25, name: closeout_comments, label: Closeout Comments, type: text, required: false): Provide any additional comments about the project closeout.
+* **Organization Name** — Your company's full legal name as it should appear on the engagement proposal.
+* **Contact Person** — Whoever will coordinate scheduling and follow-up, typically the owner, broker of record, or operations lead.
+* **Work Email** — Used for your application status and meeting invitations. Use a monitored inbox, not a generic info@ alias if possible.
+* **Phone Number** — Optional. Helps if a quick clarifying call is easier than email.
+* **Company Website** — Lets the consultant review your public presence before the discovery call. Blank is acceptable if you don't have a site yet.
+* **Primary Business Model** — Choose where most revenue comes from. This shapes which systems the consultant evaluates first.
+* **Team Size** — Rough count of agents and staff who would use the new tools. Drives licensing and rollout recommendations.
+* **Tools You Use Today** — Check all that apply. Honest answers here prevent proposals built around software you already own.
+* **Biggest Operational Challenges** — Check the problems that cost you the most time or money today.
+* **Goals for the Transformation** — Check the outcomes you want first. These become the project's success criteria.
+* **Budget Range** — A planning estimate, not a commitment. "Not sure yet" is a valid answer.
+* **Desired Start Timeframe** — Helps the consultant plan availability. "Just exploring options" will not count against you.
+* **Anything Else We Should Know** — Free text for context that didn't fit above: acquisitions, compliance needs, prior technology projects.
 
-## Tips
+## Before publishing
 
-*   Make sure to provide accurate and comprehensive information for each field.
-*   Review the form carefully before submitting it.
-*   If you have any questions or need assistance, don't hesitate to reach out.
+* Confirm the budget range brackets match how your firm actually prices engagements; adjust the dollar bands before launch if they don't.
+* Review the challenge and goal options against your service catalog and delete any you cannot act on, so applicants never select something you don't offer.
+* Route submissions to a monitored consulting inbox and decide internally who responds within what timeframe — the form does not commit you to any response time on its own.
+* This form asks about internal operations and rough financial capacity. Add a link to your privacy policy near the submit button stating that application details are used only to prepare a proposal and are not shared outside your firm.
+* Do not edit the form to promise specific outcomes (for example, "we will cut your admin time by 40%"); keep goal-setting language on the applicant's side of the form.

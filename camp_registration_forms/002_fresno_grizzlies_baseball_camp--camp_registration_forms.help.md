@@ -1,33 +1,35 @@
-# fresno_grizzlies_baseball_camp - Help Guide
+# Fresno Grizzlies Youth Baseball Camp Registration - Help Guide
+
 ## Purpose
-The Fresno Grizzlies Baseball Camp is a program for children to learn and play baseball. This form is used to collect essential information from parents or guardians to ensure a safe and enjoyable experience for their child.
+
+This form registers a child for the Fresno Grizzlies youth baseball camp. Parents and guardians use it to give us their camper's name and date of birth, their own phone and email for day-of contact, and an alternate emergency contact who can pick the child up. It also collects medical notes staff should know about and confirms that the liability waiver has been signed. Camp staff use these answers to build age divisions and reach the right adult quickly if something happens on the field.
 
 ## How To Complete This Form
-1. Review each field carefully to understand the requirements.
-2. For the "Parent Given Form" field (form_1), select 'Yes' if the camp staff will be providing care and supervision for your child, or 'No' if the parent or guardian will be present during the camp activities.
-3. In the "Medical History" field (form_2), provide any medical conditions that may affect your child's ability to participate in the camp activities.
-4. For the "Medical Insurance" field (form_3), indicate whether you have medical insurance coverage for your child.
-5. Select the primary emergency contact person in the "Emergency Contact" field (form_4).
-6. Choose how you would like to be contacted (e.g., Home, Work, Other) in the "Contact Information" field (form_5).
-7. Enter your contact phone number in the "Contact Number" field (form_6).
-8. Provide your email address in the "Email Address" field (form_7).
-9. Indicate whether you have signed the waiver for your child's participation in the camp activities (form_8).
+
+1. Enter your child's full name and date of birth so they are placed in the correct age division.
+2. Add your own name, phone number, and email address as the primary contact for this registration.
+3. Choose how you would prefer to be reached during camp hours.
+4. List any medical conditions or allergies coaching staff should know about, or write None.
+5. Answer the health insurance question — a simple yes or no is enough.
+6. Give an emergency contact who is not the signing parent and is reachable during camp hours.
+7. Confirm that you have read and signed the liability waiver.
 
 ## Field-by-Field Explanation
-* **Parent Given Form** (form_1, select_multiple): 
-  + Select 'Yes' if the camp staff will be providing care and supervision for your child.
-  + Select 'No' if the parent or guardian will be present during the camp activities.
-* **Medical History** (form_2, text): 
-  + List any medical conditions that may affect your child's ability to participate in the camp activities.
-* **Medical Insurance** (form_3, select_one): 
-  + Indicate whether you have medical insurance coverage for your child.
-* **Emergency Contact** (form_4, select_multiple): 
-  + Select the primary emergency contact person for your child.
-* **Contact Information** (form_5, select_one): 
-  + Choose how you would like to be contacted (e.g., Home, Work, Other).
-* **Contact Number** (form_6, text): 
-  + Enter your contact phone number.
-* **Email Address** (form_7, email): 
-  + Provide your email address.
-* **Waiver** (form_8, select_one): 
-  + Indicate whether you have signed the waiver for your child's participation in the camp activities.
+
+* **Camper's Full Name** (required): Your child's name exactly as it should appear on the roster and name badge.
+* **Camper's Date Of Birth** (required): Determines which age division your child practices and plays in.
+* **Parent Or Guardian Name** (required): The adult authorizing this registration and signing the waiver.
+* **Contact Phone Number** (required): The number we call first during camp hours for schedule changes or injuries.
+* **Email Address** (required): Used for your confirmation email, the weekly schedule, and weather cancellations.
+* **Preferred Contact Method**: Whether we should try a call, text, or email first when time matters.
+* **Medical Conditions And Allergies**: Optional but strongly encouraged — asthma, allergies, recent injuries, or anything else staff should know. Write None if there is nothing to share.
+* **Does Your Child Have Health Insurance?**: Optional yes/no used only to speed up paperwork if emergency care is ever needed.
+* **Emergency Contact Name And Phone** (required): An adult other than the signing parent, reachable during camp hours, who is authorized to pick up your child.
+* **Liability Waiver Signed?** (required): Confirms the waiver has been read and signed. Campers cannot participate until a signed waiver is on file.
+
+## Before Publishing
+
+- Link the current-season liability waiver next to this form before publishing. The form only records whether the waiver was signed — it does not capture the signature itself, so a paper or e-signature copy must still be collected.
+- Do not present this form as a health screening or medical clearance. Medical answers are shared with coaching staff for safety planning only; the camp does not provide medical care through this form.
+- Session dates, times, and pricing are not collected here — make sure they are clearly stated on the page where this form appears.
+- Confirm the emergency-contact wording matches the camp's actual pickup policy before going live, since the form states that this contact is authorized to pick the camper up.

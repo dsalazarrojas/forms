@@ -1,46 +1,43 @@
-# home_insurance_hotel_reimbursement_claim_form - Help Guide
+# Home Insurance Hotel Stay Reimbursement Claim - Help Guide
+
 ## Purpose
-The home insurance hotel reimbursement claim form is a document used to gather information from claimants who have experienced a loss and are seeking reimbursement for hotel expenses related to the loss. This form is intended to be completed by the claimant and submitted to the insurance company for processing.
+This form is for policyholders who had to leave their home because of a covered event such as a fire or major water damage and are claiming hotel costs under their policy's additional living expenses coverage. You record who you are, which policy and adjuster the claim belongs to, what happened to your home, and exactly where and how long you stayed in a hotel. Your insurer uses these details, together with your receipts, to review the reimbursement request.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1.  Enter your personal information in the **Claimant Information** section.
-2.  Provide your name and contact information in the **Claimant Name**, **Claimant Address**, **Claimant City**, **Claimant State**, **Claimant Zip**, **Claimant E-mail**, and **Claimant Phone** sections.
-3.  Specify your relationship with the hotel in the **Claimant Description** section.
-4.  In the **Insurance Policy Number**, **Insurance Provider Name**, **Insurance Provider Phone**, and **Insurance Provider Address** sections, enter the relevant information related to your insurance policy.
-5.  In the **Adjuster Name**, **Adjuster Company**, **Adjuster Phone**, and **Adjuster E-mail** sections, enter the contact information of the adjuster assigned to your case.
-6.  Finally, enter the date you agreed to the terms and conditions of the policy in the **Agreed Date** section.
+1. Fill in your contact details so the claims team can reach you about this request.
+2. Provide your policy number, the date of loss, and a short description of why you could not stay at home.
+3. Enter the hotel's name, your check-in and check-out dates, the nights claimed, and the total amount.
+4. Answer the receipts question honestly, add any related expenses your policy may cover, and submit.
 
 ## Field-by-Field Explanation
 
-*   **Claimant Information**: This section is used to collect your personal details as the claimant.
-*   **Claimant Name**: Enter your name as it should be written on any official documents related to your claim.
-*   **Claimant Address**: Provide your mailing address.
-*   **Claimant City**: Enter the city where you reside.
-*   **Claimant State**: Select 'Yes' if you are in an agreed state or 'No' otherwise.
-*   **Claimant Zip**: Enter your zip code.
-*   **Claimant E-mail**: Enter your email address.
-*   **Claimant Phone**: Enter your phone number.
-*   **Date of Loss**: Enter the date of the incident that led to your claim.
-*   **Describe Loss**: Describe the circumstances surrounding your claim.
-*   **Attachments**: Attach any supporting documents or evidence related to your claim.
-*   **Agreed**: Select 'Yes' if you have agreed with the terms and conditions of the policy.
-*   **Agreed Date**: Enter the date you agreed to the terms and conditions.
-*   **Insurance Policy Number**: Enter the number of your policy with the insurance provider.
-*   **Insurance Provider Name**: Enter the name of your insurance provider.
-*   **Insurance Provider Phone**: Enter the phone number of your insurance provider.
-*   **Insurance Provider Address**: Enter the address of your insurance provider.
-*   **Adjuster Name**: Enter the name of the adjuster assigned to your case.
-*   **Adjuster Company**: Enter the company the adjuster works for.
-*   **Adjuster Phone**: Enter the phone number of the adjuster.
-*   **Adjuster E-mail**: Enter the email of the adjuster.
-*   **Agreed Date**: Enter the date you agreed to the terms and conditions of the policy.
+* **Full name** (text, required): The named policyholder or authorized claimant.
+* **Mailing address** (text, required): Where correspondence and reimbursement checks can be sent while you are displaced.
+* **Email address** (email, required): For claim updates and document requests.
+* **Phone number** (text, required): For time-sensitive questions during processing.
+* **Insurance provider name** (text, required): Company that issued your home policy.
+* **Policy number** (text, required): Links this request to your coverage; it is on your declarations page.
+* **Adjuster name and contact** (text, optional): Who is handling your claim, if one has been assigned yet.
+* **Date of loss** (date, required): When the damaging event occurred.
+* **What happened** (text, required): Briefly describe the event and why your home was not safe or practical to live in.
+* **Hotel name and address** (text, required): Where you stayed.
+* **Check-in and check-out dates** (dates, required): The exact span of the stay being claimed.
+* **Number of nights claimed** (number, required): Should match the dates above.
+* **Total amount claimed** (number, required): Room charges in US dollars, excluding incidentals your policy does not list.
+* **Do you have itemized receipts?** (Yes/No, required): Reimbursement normally requires the hotel's itemized folio, not just a card statement.
+* **Other expenses claimed** (text, optional): Extra costs such as increased meal or laundry expenses, if your policy includes them.
+* **Additional notes** (text, optional): Anything the processor should know, such as an extended stay already approved by phone.
 
-## Tips
+### Tips
 
-*   Make sure to fill out the form accurately and thoroughly to ensure a smooth processing of your claim.
-*   Attach any supporting documents or evidence related to your claim in the **Attachments** field.
-*   Enter the correct date of the incident that led to your claim in the **Date of Loss** field.
-*   If you have any questions or concerns while filling out this form, contact your insurance provider or adjuster for assistance.
+- Ask the hotel for an itemized folio at checkout; a summary printout speeds up processing considerably.
+- If your stay will run long, tell your adjuster before extending; many policies cap the number of days or the daily amount.
+- Submit this form as soon as you have your first night's receipt rather than waiting until you move back home.
+
+## Before Publishing
+
+- This form collects information only. It does not decide coverage, and submitting it does not guarantee reimbursement; eligibility, daily limits, and maximum days are determined solely by the terms of the customer's policy.
+- Confirm whether your insurer requires its own claim forms; present this document as a supplement that packages hotel details, never as a replacement for official claim filings.
+- State clearly how long you retain the personal and financial data collected here, and collect submissions only through secure channels.
+- Adjust the expense categories and documentation requirements to match the policies and jurisdictions you serve before making this form public.

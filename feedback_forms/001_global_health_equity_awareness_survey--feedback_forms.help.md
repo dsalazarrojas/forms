@@ -1,29 +1,25 @@
-# global_health_equity_awareness_survey - Help Guide
+# Global Health Equity Awareness Survey - Help Guide
 ## Purpose
-The global health equity awareness survey is designed to collect information from users on their overall awareness on various health equity topics. This form aims to provide a general understanding of the user's perspective on the current state of health equity in the community.
+This survey gathers feedback from community members about how aware they are of health equity issues and what barriers they face accessing health care. Community organizations and public health staff use the results to decide which topics to cover and which programs to prioritize. The survey collects demographic range, awareness level, topics of interest, and optional contact details for follow-up.
 
 ## How To Complete This Form
-To complete this form, please follow the instructions below:
+Most questions are multiple choice and take about 3–5 minutes. Answer from your own experience; there are no right or wrong answers. Questions marked optional may be skipped.
 
-* Please provide your general information, including your contact details.
-* Select the relevant option that best describes your current awareness on the health equity topics.
-* Provide any additional information you would like to share about your experience or concerns.
+*   **Age Range**: Select the age group that includes you.
+*   **Current Awareness of Health Equity**: Choose the option that best describes how informed you feel about health equity issues, such as fair access to health care, in your community.
+*   **Health Equity Topics of Interest**: Select every topic you would like to learn more about.
+*   **Where You Get Health Information**: Select all the sources you currently use to learn about health.
+*   **Ease of Finding Health Resources**: Rate how easy it is to find health services and resources where you live.
+*   **Barriers to Health Care**: Tell us whether you or someone close to you has had difficulty getting health care in the past year.
+*   **Types of Barriers**: If you answered yes, select the barriers you personally experienced.
+*   **Preferred Ways to Receive Health Information**: Select the formats that would be most useful to you.
+*   **Additional Comments**: Use this space for anything else you would like to share.
+*   **Email Address**: Optional. Enter your email only if you would like to be contacted about follow-up programs or survey results.
 
-## Field-by-Field Explanation
+## Before publishing
 
-* **General Information** (Page 1): This is the first page of the form. Please fill in your general information, including any necessary contact details.
-* **Contact Information** (Page 2): Please enter your email address and/or phone number. This will allow us to contact you if needed.
-* **Email** (Page 3): Please enter your email address. This will allow us to contact you if needed.
-* **Phone** (Page 4): Please enter your phone number. This will allow us to contact you if needed.
-* **Select Option** (Page 5): This page will allow you to choose the option that best describes your current awareness on the health equity topics. Please select one of the options provided.
-* **Select Multiple** (Page 6): This page will allow you to select multiple options that best describe your current awareness on the health equity topics. Please select all the options that apply.
-* **Date** (Page 7): This field is used to select a date. Please select a date from the calendar.
-* **Time** (Page 8): This field is used to select a time. Please select a time from the options provided.
-* **Additional Information** (Page 9): This is an open field for you to provide any additional information about your experience or concerns.
-* **Integer Field** (Page 10): This field is used to select an integer value. Please select a whole number.
-* **Decimal Field 1-10** (Pages 11-21): These fields are used to select decimal values. Please select decimal values between 0 and 10.
-* **Date 2** (Page 22): This field is used to select a date. Please select a date from the calendar.
-* **Time 2** (Page 23): This field is used to select a time. Please select a time from the options provided.
-* **Integer Field 2-4** (Pages 24-26): These fields are used to select integer values. Please select whole numbers. 
-
-Note: Some fields are optional and not required for submission.
+*   Decide in advance who will see individual responses. If your organization publishes results, report them as aggregate summaries only — individual answers may be sensitive (health status, insurance, discrimination).
+*   State clearly whether contact information is shared with partner organizations. The current form treats email as opt-in for follow-up only; update the hint text if you plan to use it differently.
+*   If the survey will be used for formal research, confirm whether it needs institutional review board (IRB) approval and a consent statement before collecting data.
+*   Do not describe the survey as a representative or statistically valid measure of community opinion — it is a convenience sample of the people who choose to respond.
+*   Review the data-retention and deletion practices of the form platform you use so respondent information is not kept longer than needed.

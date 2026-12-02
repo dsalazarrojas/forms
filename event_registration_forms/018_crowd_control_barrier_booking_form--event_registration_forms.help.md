@@ -1,35 +1,47 @@
-# crowd_control_barrier_booking_form - Help Guide
+# Crowd Control Barrier Booking Form - Help Guide
+
 ## Purpose
-This form is used to book and manage crowd control barrier events. It is a crucial tool for event organizers to provide necessary information about their events to the crowd control system.
+
+This form lets event organizers book crowd control barriers (safety barriers, stanchion lines, or fencing) for their event. It collects the event details, how many barriers are needed and where, and delivery and pickup arrangements so the rental team can confirm availability and schedule the drop-off. Use it for concerts, weddings, festivals, sporting events, or any gathering that needs crowd and access control.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the **Event Name** in the provided text field. This is the name of the event that you are booking the crowd control barrier for.
-2. Select the **Event Start Date** using the date input field in the format mm/dd/yyyy. This is the date and time when the event is scheduled to start.
-3. Choose the **Event Type** from the list of options provided. This could be a Ceremony, Wedding, Conference, Concert, or Other.
-4. Enter the **Event Location** in the provided text field. This is the address or location of where the event is being held.
-5. Enter the **Event Organizer's Name** in the provided text field. This is the name of the person or organization hosting the event.
-6. Enter the **Event Organizer's Email** in the provided email input field. This is the email address of the event's contact person.
-7. Enter the **Event Organizer's Phone Number** in the provided text field. This is the phone number of the event's contact person.
-8. Optionally, enter any **Notes** about the event in the provided text area. This is an optional field for event organizers to provide additional information about their event.
-9. Select the **Event Booking Status** from the list of options provided. This indicates whether the event is Available, Reserved, Booked, or Not Available.
-10. Select the **Booking User** from the list of options provided. This is the user that is booking the event.
-11. Optionally, enter any **Additional Notes** about the event in the provided text area. This is an optional field for users to provide additional information about their booking.
-12. Select the **Event Booking Status** from the list of options provided. This indicates the current status of the booking.
+1. Enter the event name, type, start and end dates, and the location where the barriers are needed.
+2. Give your best estimate of attendance and how many barriers you want to book.
+3. Describe the layout or purpose so we can recommend the right barrier type and quantity.
+4. Provide contact details for the person managing the booking.
+5. Choose delivery and pickup dates, and add any access instructions for the delivery crew.
+6. Review the dates and quantity before submitting — changes after confirmation may not be possible close to the event date.
 
 ## Field-by-Field Explanation
 
-* **Event Name (1)**: Enter the name of the event, e.g., "John Doe's Wedding".
-* **Event Start Date (2)**: Enter the date and time when the event is scheduled to start, e.g., "12/25/2024 09:00".
-* **Event Type (3)**: Choose the type of event from the list, e.g., "Wedding".
-* **Event Location (4)**: Enter the address or location of where the event is being held, e.g., "123 Main St, Anytown, USA".
-* **Event Organizer (5)**: Enter the name of the person or organization hosting the event, e.g., "Jane Doe".
-* **Event Organizer Email (6)**: Enter the email address of the event's contact person, e.g., "jane.doe@example.com".
-* **Event Organizer Phone (7)**: Enter the phone number of the event's contact person, e.g., "123-456-7890".
-* **Notes (8)**: Optionally, enter any additional notes about the event.
-* **Event Booking Status (9)**: Select the status of the booking, e.g., "Available".
-* **Additional Notes (10)**: Optionally, enter any additional notes about the booking.
-* **Event Booking Status (11)**: Select the current status of the booking.
-* **Booking User (12)**: Select the user who is booking the event.
-* **Event Booking Status (13)**: Select the current status of the booking.
+* **Event Name** (`event_name`, `text`, required): The name of your event.
+* **Event Type** (`event_type`, `select_one`, required): Concert, Wedding, Conference, Festival, Sporting Event, Parade or Demonstration, or Other.
+* **Event Start Date** (`event_start_date`, `date`, required): The day the event begins.
+* **Event End Date** (`event_end_date`, `date`, required): The day the event ends.
+* **Event Location** (`event_location`, `text`, required): The address or venue where the barriers are needed.
+* **Estimated Attendance** (`estimated_attendance`, `number`, required): Approximate number of people expected, so we can suggest the right barrier count.
+* **Number of Barriers Needed** (`barrier_quantity`, `number`, required): How many barriers you want to book.
+* **Barrier Layout or Purpose** (`barrier_layout`, `text`, required): For example, a crowd line, queue control, stage perimeter, or road closure.
+* **Contact Person Name** (`contact_name`, `text`, required): The person responsible for the booking.
+* **Contact Email** (`contact_email`, `email`, required): Where the booking confirmation is sent.
+* **Contact Phone** (`contact_phone`, `text`, required): A phone number for delivery-day questions.
+* **Organization Name** (`organization_name`, `text`, optional): The company or group booking the barriers, if applicable.
+* **Delivery Date** (`delivery_date`, `date`, required): When you want the barriers delivered.
+* **Pickup Date** (`pickup_date`, `date`, required): When the barriers should be collected.
+* **Delivery Instructions** (`delivery_instructions`, `text`, optional): Access notes, loading bays, or where the crew should drop the barriers.
+* **Additional Notes** (`additional_notes`, `text`, optional): Anything else our team should know.
+
+## Tips
+
+* Check that pickup is scheduled for after your event end date, otherwise barriers could be collected mid-event.
+* Measure your space or gate openings in advance and share measurements in the delivery instructions if access is tight.
+* Book as early as possible — barrier availability is limited around major event dates.
+
+## Before publishing
+
+* Review your barrier rental terms (minimum rental period, damage deposit, liability for placed barriers) and state them clearly to organizers before they book.
+* Confirm whether your team handles transport and on-site placement or whether the organizer is responsible, and say so in the form description.
+* For events involving public roads or large crowds, check whether local permits or street-closure approvals are required and note the organizer's responsibility to obtain them.
+* Set a sensible cutoff for booking changes so delivery scheduling stays reliable, and tell organizers what to do if they need to amend a booking.
+* This form collects contact and delivery data — add your privacy notice so organizers know how it is used and how long it is kept.

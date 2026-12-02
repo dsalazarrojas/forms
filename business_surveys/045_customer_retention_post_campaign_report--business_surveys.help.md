@@ -1,32 +1,27 @@
-# Customer Retention Post Campaign Report - Help Guide
+# Customer Retention Post Campaign Report
+
 ## Purpose
-This form is used to gather data on customer retention after a marketing or outreach campaign. It helps businesses or organizations track and evaluate the success of their campaign, making it possible to refine and improve future campaigns.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This report captures how a completed marketing or outreach campaign affected customer retention. Marketing and analytics staff use it to record the campaign's target segment, dates, and outcome metrics so the team can evaluate results and plan future campaigns. It collects the campaign identifier, target customer segment, retention, acquisition, engagement, and satisfaction figures.
 
-1. Ensure you have the necessary information about your campaign, including the campaign ID and start and end dates.
-2. Select the correct customer segment that the campaign targeted.
-3. Enter the campaign outcomes, including any notable events or results.
-4. Enter the customer retention rate, acquisition cost, engagement rate, and customer satisfaction rate, as relevant.
-5. Provide any additional comments or notes about the campaign, if needed.
+## Field guide
 
-## Field-by-Field Explanation
-* **Campaign ID** (`customer_retention_campaign_id`, `number`, optional): This field is used to input the unique identifier of the campaign. Please enter the campaign ID number.
-* **Customer Segment** (`customer_segment`, `text`, optional): This field is used to select the customer segment that the campaign targeted. Please choose the relevant segment from the options.
-* **Customer Segment ID** (`customer_segment_id`, `select_one`, optional): This field is used to input the ID of the customer segment selected.
-* **Start Date** (`start_date`, `date`, optional): This field is used to input the start date of the campaign.
-* **End Date** (`end_date`, `date`, optional): This field is used to input the end date of the campaign.
-* **Campaign Outcomes** (`campaign_outcomes`, `note`, optional): This field is used to input any notable events or results of the campaign.
-* **Customer Retention Rate** (`customer_retention_rate`, `number`, optional): This field is used to input the customer retention rate.
-* **Customer Acquisition Cost** (`customer_acquisition_cost`, `number`, optional): This field is used to input the customer acquisition cost.
-* **Customer Engagement Rate** (`customer_engagement_rate`, `number`, optional): This field is used to input the customer engagement rate.
-* **Customer Satisfaction Rate Goals** (`customer_satisfaction_rate_goals`, `number`, optional): This field is used to input the customer satisfaction rate.
-* **Customer Segment** (`customer_segment`, `text`, optional): This field is used to input the ID of the customer segment selected.
-* **Customer Segment ID** (`customer_segment_id`, `select_multiple`, optional): This field is used to input multiple IDs of the customer segment selected.
-* **Customer Retention Post Campaign Report** (`customer_retention_post_campaign_report`, `text`, optional): This field is used as the title of the form and is not editable.
+- **Campaign ID** — The unique identifier for the campaign you are reporting on (required).
+- **Customer Segment Targeted** — The customer group the campaign was aimed at, such as new customers or high-value accounts (required).
+- **Customer Segment ID** — Optional internal code your system uses for this segment, if your team tracks one.
+- **Campaign Start Date** — The date the campaign went live (required).
+- **Campaign End Date** — The date the campaign ended (required).
+- **Campaign Outcomes** — Optional description of notable results, events, or observations from the campaign.
+- **Customer Retention Rate (%)** — The percentage of targeted customers retained after the campaign ended (required).
+- **Customer Acquisition Cost** — Optional average cost to acquire each customer during the campaign.
+- **Customer Engagement Rate (%)** — Optional percentage of targeted customers who engaged with the campaign.
+- **Customer Satisfaction Rate Goal (%)** — Optional target satisfaction rate your team set for this campaign.
 
-## Tips
-- Double-check the campaign ID and dates for accuracy.
-- Ensure you are selecting the correct customer segment and ID for the campaign.
-- Provide clear and concise descriptions for campaign outcomes and customer satisfaction rates.
+The required fields are the minimum needed to file a usable report; the optional metrics are collected when the team has the data available.
+
+## Before publishing
+
+- Agree on how retention rate is measured (for example, the lookback window and who counts as "retained") so figures are comparable across campaigns and staff.
+- Report acquisition cost consistently — whether it is blended or channel-specific — so the number is not misread as a single average across all channels.
+- Do not present these figures as independently audited results; they are internal, self-reported metrics for planning purposes.
+- If campaign outcomes mention individual customer details, de-identify them before sharing the report externally.

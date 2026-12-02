@@ -1,70 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: liturgy_registration_form
+    title: Liturgy Registration Form
     pages:
     - id: 1
-      name: name
-      label: Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it to appear on the registration list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: email_address
+      label: Email Address
+      hint: Enter your email address for confirmation and updates about the liturgy.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event
-      label: Event
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter your phone number in case the organizer needs to reach you about the event.
       type: text
       options: []
       required: false
     - id: 4
-      name: time
-      label: Time
-      hint: null
+      name: liturgy_date
+      label: Liturgy Date
+      hint: Select the date of the liturgy you wish to attend.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: liturgy_time
+      label: Liturgy Time
+      hint: Select the scheduled time for the liturgy.
       type: time
       options: []
       required: false
-    - id: 5
-      name: phone
-      label: Phone
-      hint: null
+    - id: 6
+      name: parish_or_location
+      label: Parish or Location
+      hint: Enter the church or chapel where the liturgy will be held, if there are multiple options.
       type: text
       options: []
       required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: number_of_attendees
+      label: Number of Attendees
+      hint: Enter how many people you are registering, including yourself.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: role_or_participation
+      label: Role or Participation
+      hint: Select how you plan to participate, if applicable.
       type: select_one
       options:
-      - None
-      - chatjimmy
+      - Attendee
+      - Choir
+      - Reader
+      - Altar Server
+      - Volunteer
+      - Other
       required: false
     - id: 9
-      name: notes_tool
-      label: Notes
-      hint: null
-      type: note
+      name: special_requests
+      label: Special Requests or Notes
+      hint: Share any accessibility needs, seating requests, or other notes for the organizer.
+      type: text
       options: []
       required: false

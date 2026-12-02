@@ -1,92 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: restaurant_takeaway_order_form
+    title: Restaurant Takeaway Order Form
     pages:
     - id: 1
-      name: delivery_address
-      label: Delivery Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
       name: customer_name
       label: Customer Name
-      hint: Please enter customer name
+      hint: Your full name for the order.
       type: text
+      options: []
+      required: true
+    - id: 2
+      name: customer_phone
+      label: Customer Phone
+      hint: Phone number to reach you if we have questions about the order.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: customer_email
+      label: Customer Email
+      hint: Email address for your order confirmation.
+      type: email
       options: []
       required: false
     - id: 4
-      name: order_comments
-      label: Order Comments
-      hint: null
-      type: note
+      name: order_type
+      label: Order Type
+      hint: Would you like your order for pickup or delivery?
+      type: select_one
+      options:
+      - Pickup
+      - Delivery
+      required: true
+    - id: 5
+      name: delivery_address
+      label: Delivery Address
+      hint: Street address for delivery, if you chose delivery.
+      type: text
       options: []
       required: false
-    - id: 5
+    - id: 6
+      name: restaurant_name
+      label: Restaurant Name
+      hint: Restaurant you are ordering from, if you are ordering across multiple locations.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: order_date
+      label: Order Date
+      hint: Date you would like to receive the order.
+      type: date
+      options: []
+      required: false
+    - id: 8
+      name: pickup_time
+      label: Pickup or Delivery Time
+      hint: When would you like your order ready?
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: order_details
+      label: Order Details
+      hint: List the items you would like, including quantities and any customization.
+      type: text
+      options: []
+      required: true
+    - id: 10
       name: payment_method
       label: Payment Method
-      hint: null
-      type: select_multiple
+      hint: How will you pay for this order?
+      type: select_one
       options:
       - Cash
       - Card
       - Mobile Money
-      required: false
-    - id: 6
-      name: order_details
-      label: Order Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 11
-      name: order_notes
-      label: Order Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: restaurant_name
-      label: Restaurant Name
-      hint: null
+      name: order_comments
+      label: Special Requests
+      hint: Allergies, special requests, or notes for the kitchen.
       type: text
       options: []
       required: false

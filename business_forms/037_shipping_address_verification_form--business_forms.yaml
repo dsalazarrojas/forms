@@ -1,93 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: shipping_address_verification_form
+    title: Shipping Address Verification Form
     pages:
     - id: 1
-      name: address_1
-      label: street_address
-      hint: null
+      name: recipient_name
+      label: Recipient Name
+      hint: Full name of the person or business receiving the shipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: address_2
-      label: apartment_number
-      hint: null
+      name: street_address
+      label: Street Address
+      hint: Street number and name, including building or suite if needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: city
-      label: city
-      hint: null
+      name: apartment_suite
+      label: Apartment or Suite
+      hint: Apartment, suite, or unit number if applicable; otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 4
-      name: state
-      label: state
-      hint: null
+      name: city
+      label: City
+      hint: City for the shipping destination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: postal_code
-      label: zip
-      hint: null
+      name: state_province
+      label: State or Province
+      hint: State, province, or region.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: country
-      label: country
-      hint: null
+      name: postal_code
+      label: ZIP or Postal Code
+      hint: ZIP or postal code for the destination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: shipping_method_1
-      label: shipping_method
-      hint: null
+      name: country
+      label: Country
+      hint: Destination country.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: shipping_method
+      label: Shipping Method
+      hint: How the order should be shipped.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: shipping_method_2
-      label: shipping_method_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Standard
+      - Expedited
+      - Overnight
+      - International
+      required: true
     - id: 9
-      name: delivery_date
-      label: delivery_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: address_type
+      label: Address Type
+      hint: Whether this is a residential or business address.
+      type: select_one
+      options:
+      - Residential
+      - Business
+      - P.O. Box
+      required: true
     - id: 10
-      name: delivery_time
-      label: delivery_time
-      hint: null
-      type: time
+      name: delivery_instructions
+      label: Delivery Instructions
+      hint: Any instructions for the carrier (e.g., leave at front desk).
+      type: text
       options: []
       required: false
     - id: 11
-      name: email
-      label: email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Email for shipping updates and delivery confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 12
-      name: phone
-      label: phone
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number for delivery questions or issues.
       type: text
       options: []
       required: false

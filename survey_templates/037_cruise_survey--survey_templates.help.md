@@ -1,46 +1,29 @@
-<thinking>
+# Cruise Passenger Survey - Help Guide
 
-**Purpose:** This form is designed to collect information about passengers and their travel details for a cruise survey. The survey is intended to gather data on passenger demographics, travel plans, and other relevant information.
+## Purpose
+This survey collects passenger and sailing details from people who have booked a cruise. Passengers fill it out so the cruise line or travel agency knows who is traveling, which cruise they are on, what kind of cabin they have, and how the sailing is booked. The responses are used to coordinate pre-cruise updates, link passengers to the right sailing, and flag any special requests the crew should prepare for.
 
-**How To Complete This Form:**
+## How To Complete This Form
+Enter the main passenger's full name and a contact email, then identify your sailing with the cruise line, ship, departure port, and departure date. Add your cabin details if you have them, and select the passenger type and travel group type so the crew can prepare the right experience. Use the Special Requests box only for general needs such as "wheelchair-accessible cabin" or "vegetarian meals" - a crew member will collect the specific details separately.
 
-To complete this form, follow these steps:
+## Field-by-Field Explanation
+* **Passenger Full Name** (`passenger_name`, text, required): The name of the main passenger traveling, used to match this survey to the booking.
+* **Contact Email** (`email`, email, required): Where pre-cruise updates and follow-up questions will be sent.
+* **Cruise Line** (`cruise_line`, text, optional): The cruise line you are sailing with.
+* **Ship Name** (`ship_name`, text, optional): The name of the ship, if you know it, which helps identify the sailing.
+* **Departure Port** (`departure_port`, text, required): The port where the cruise begins.
+* **Departure Date** (`departure_date`, date, required): When the cruise departs, so the response is filed with the correct sailing.
+* **Cabin Number** (`cabin_number`, text, optional): Your assigned cabin number, if you already have one.
+* **Cabin Type** (`cabin_type`, multiple choice, optional): Whether the booking is an interior, ocean view, balcony, or suite.
+* **Passenger Type** (`passenger_type`, multiple choice, required): Whether the main passenger is an adult, senior, child, or infant, which affects onboard preparation.
+* **Travel Group Type** (`travel_type`, multiple choice, required): Whether the sailing is solo, a couple, a family, or a group.
+* **Travel Agent Name** (`travel_agent`, text, optional): The agent or agency that booked the cruise, if the booking was not made directly.
+* **Special Requests** (`special_requests`, free text, optional): General accessibility, dietary, or other needs the crew should know about. Keep it brief; the details are gathered separately.
+* **Comments** (`comments`, free text, optional): Anything else you would like to share about your sailing.
 
-1. Enter your passenger's name in the "Passenger Name" field.
-2. Enter the departure port in the "Departure Port" field.
-3. Enter the arrival port in the "Arrival Port" field.
-4. Enter the cruise line name in the "Cruise Line" field.
-5. Select a departure date in the "Departure Date" field.
-6. Select the departure time in the "Departure Time" field.
-7. Select the arrival date in the "Arrival Date" field.
-8. Select the arrival time in the "Arrival Time" field.
-9. Choose whether the passenger is a "Yes" or "No" answer for "Passenger Type".
-10. Select one of the options from the list for "Passenger Type Options" (e.g., Senior, Student, Infant).
-11. Enter any additional cabin information in the "Cabin Info" field.
-12. Select the travel type (Single, Couple, Group) for "Travel Type".
-13. Enter the travel agent's name in the "Travel Agent" field.
-14. Enter the passenger's email address in the "Email" field.
-
-**Field-by-Field Explanation:**
-
-* **Passenger Name**: Enter the name of the passenger you are submitting the survey for.
-* **Departure Port**: Enter the name of the port from which the passenger will be departing.
-* **Arrival Port**: Enter the name of the port at which the passenger will be arriving.
-* **Cruise Line**: Enter the name of the cruise line the passenger will be traveling with.
-* **Departure Date**: Select the date on which the passenger will depart.
-* **Departure Time**: Select the time of departure.
-* **Arrival Date**: Select the date on which the passenger will arrive.
-* **Arrival Time**: Select the time of arrival.
-* **Passenger Type**: Choose "Yes" if the passenger is a certain type or "No" otherwise.
-* **Passenger Type Options**: Select one of the available options for passenger type.
-* **Cabin Info**: Enter any additional information about the passenger's cabin.
-* **Travel Type**: Select the type of travel (Single, Couple, Group).
-* **Travel Agent**: Enter the name of the travel agent.
-* **Email**: Enter the passenger's email address.
-
-**Tips:**
-
-* Make sure to enter the correct departure and arrival ports.
-* Ensure that the passenger's name is spelled correctly.
-* Double-check the passenger's email address for accuracy.
-* If you are unsure about any of the fields, you can ask the travel agent for assistance.
+## Before Publishing
+* **Do not collect sensitive documents or payments.** This is a survey, not a booking or check-in. Do not add fields for passport numbers, government IDs, or credit card details, and make clear that the form does not reserve, change, or pay for anything.
+* **Keep passenger data restricted.** The form collects names, emails, and cabin details that are personal information. Allow only the crew or staff who need it to view responses, and follow your organization's data-retention rules.
+* **Handle special requests carefully.** Requests may reveal health or accessibility information. Do not require them, and note on the form that these details are only shared with the staff who need them to prepare the sailing.
+* **Be mindful of children's data.** If the survey may be completed for a child's booking, make sure you collect it from a parent or guardian and that doing so complies with your organization's policies on minors' data.
+* **Confirm what happens next.** Tell passengers when they will hear back (for example, if their departure date changes) and who to contact if they have questions, so the survey does not create an unanswered expectation.

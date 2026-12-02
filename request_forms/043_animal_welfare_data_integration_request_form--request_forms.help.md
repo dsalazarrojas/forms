@@ -47,3 +47,10 @@ To complete the form, please follow the steps below:
 * **Additional Information or Requirements**: Please provide any additional information or requirements we should know about.
 
 Please fill out this form carefully and accurately, and we will review your request and follow up with you to discuss further details.
+
+## Before publishing
+
+- Animal welfare data can include medical records, adoption histories, and contact information for people (adopters, fosters, staff). Confirm that you are authorized to share any third-party data you reference and that your data-sharing agreements cover the sources you name.
+- The "Privacy Compliance" answers (e.g., GDPR, HIPAA, CCPA) describe what *you* need, not what the recipient provides. Do not state or imply that submitting this form grants, certifies, or guarantees any regulatory compliance.
+- Verify your Data Security Requirements and Access Controls fields are clear enough that the integration team can scope a security review before any data is shared.
+- Make sure the requesting organization actually owns or is permitted to share the "Data Sources to Integrate" they list before the integration is scheduled.

@@ -1,37 +1,32 @@
-To ensure that this form is used correctly and effectively, the following internal reasoning should be applied:
-
-*   Ensure that this form is used for its intended purpose (donations for naturalization program).
-*   Check that the form is not being used for duplicate purposes, such as submitting a donation for the same naturalization program or event multiple times.
-
-</thinking>
-
-# Naturalization Program Support Donation Form - Help Guide
-==============================================
+# Naturalization Program Support Donation - Help Guide
 
 ## Purpose
 
-The naturalization program support donation form is designed to collect information from donors for the naturalization program. This form allows you to provide support to the program by making a donation. Please review the instructions below to ensure you complete the form accurately and effectively.
+This form collects charitable gifts that fund our naturalization support program, which pays for citizenship classes, study materials, and application fee assistance for aspiring citizens. Individual donors, families, and organizations use it to give one-time or recurring amounts and to say how they want to pay. It records the gift amount, frequency, payment method, and your contact details for receipts.
 
 ## How To Complete This Form
 
-1.  Complete all required fields (marked as `required` in the form).
-2.  Fill out the `donation_amount` field with the amount you wish to donate.
-3.  Select the `donation_frequency` field to indicate if this is a one-time or recurring donation.
-4.  In the `donor_type` field, select all that apply to describe the type of donor you are (e.g. individual, organization, etc.).
-5.  For the `payment_gateway` field, select the payment method you wish to use (if applicable).
-6.  Optionally, you can add any additional information in the `custom_fields` field.
-7.  Finally, submit the form by providing your contact information and email in the `contact_info` and `email` fields.
+1. Enter your **Full Name** (and **Organization** if giving on behalf of a group).
+2. Enter the **Donation Amount** and pick a **Donation Frequency** - one-time, monthly, quarterly, or annually.
+3. Choose your **Payment Method**; you will complete payment through that provider after submitting.
+4. Add your **Email Address** for the receipt, and optionally your phone number.
+5. Optionally add a dedication note or any additional details.
+6. Submit the form.
 
 ## Field-by-Field Explanation
 
-*   **Donor Info (donor_info)**: Please provide a brief description of yourself or your organization.
-*   **Donation Amount (donation_amount)**: Enter the amount you wish to donate to the naturalization program.
-*   **Donation Date (donation_date)**: Enter the date of the donation.
-*   **Donation Note (donation_note)**: If you have any additional information about your donation, please provide it here.
-*   **Donor Organization (donor_organization)**: If you are representing an organization, please provide the name and description of the organization.
-*   **Contact Info (contact_info)**: Provide your contact information so we can get in touch with you about your donation.
-*   **Email (email)**: Enter your email address so we can follow up on your donation.
-*   **Donation Frequency (donation_frequency)**: Select "Yes" for a one-time donation or "No" for a recurring donation.
-*   **Donor Type (donor_type)**: Select all that apply to describe the type of donor you are (e.g. individual, organization, etc.).
-*   **Payment Gateway (payment_gateway)**: If you wish to use a specific payment gateway (e.g. PayPal, Stripe, etc.), select "Yes" to indicate this.
-*   **Custom Fields (custom_fields)**: You can provide any additional information you feel is relevant to your donation here.
+*   **Full Name** (text, required): Name for the donation receipt.
+*   **Donation Amount** (number, required): Your gift in US dollars.
+*   **Donation Date** (date, optional): The date your gift takes effect.
+*   **Donation Note** (note, optional): A dedication or message with your gift.
+*   **Organization (if applicable)** (text, optional): Company, foundation, or community group name.
+*   **Phone Number** (text, optional): For calls about your gift or program updates.
+*   **Email Address** (email, required): Receipt delivery and impact updates.
+*   **Donation Frequency** (select one, required): One-time, monthly, quarterly, or annual giving.
+*   **Donor Type** (select multiple, required): All categories that describe the giver.
+*   **Payment Method** (select one, required): Credit card, PayPal, Stripe, or bank transfer.
+*   **Additional Details** (text, optional): Anything else we should know.
+
+## Before publishing
+
+Your donation supports citizenship classes and fee assistance; it is not legal advice and does not affect any individual's immigration case or application. Confirm this organization's tax-exempt status before implying deductibility in receipts, and have donors consult their own tax advisor. No card numbers are collected on this form itself - verify that each listed payment gateway is actually configured on your payment page before going live.

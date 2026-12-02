@@ -1,200 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: it_service_ticket_form
+    title: IT Service Request Form
     pages:
     - id: 1
-      name: submitter_name
-      label: Submitter Name
-      hint: null
+      name: full_name
+      label: Your Full Name
+      hint: Enter your full name so our IT team knows who submitted the request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: ticket_type
-      label: Ticket Type
-      hint: null
-      type: select_one
-      options:
-      - IT Service
-      - Non-IT Service
-      required: false
+      name: email
+      label: Work Email Address
+      hint: Enter your work email so we can send you updates about your ticket.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: contact_number
+      label: Contact Number
+      hint: Enter a phone number where you can be reached if email is not working.
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: department
+      label: Department or Team
+      hint: Enter the department or team you work in, if you know it.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: E-mail
-      hint: null
-      type: email
+      name: location
+      label: Office Location
+      hint: Enter your office location or room number if the issue involves physical equipment.
+      type: text
       options: []
       required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_multiple
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - IT Request Forms
-      - Other
-      required: false
-    - id: 10
-      name: status
-      label: Status
-      hint: null
+      name: ticket_type
+      label: Type of Request
+      hint: Choose the category that best describes your request.
       type: select_one
       options:
-      - Open
-      - In Progress
-      - Resolved
-      required: false
-    - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_multiple
-      options:
-      - User 1
-      - User 2
-      required: false
-    - id: 13
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: resolved_at
-      label: Resolved At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: resolved_by
-      label: Resolved By
-      hint: null
-      type: select_multiple
-      options:
-      - User 1
-      - User 2
-      required: false
-    - id: 17
+      - Hardware issue
+      - Software issue
+      - Account or access request
+      - Network or connectivity issue
+      - New equipment request
+      - Other
+      required: true
+    - id: 7
       name: priority
       label: Priority
-      hint: null
+      hint: Tell us how urgent this is. IT staff may adjust the priority when they review your request.
       type: select_one
       options:
-      - High
-      - Medium
       - Low
-      required: false
-    - id: 18
-      name: tags
-      label: Tags
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: notes
-      label: Notes
-      hint: null
+      - Medium
+      - High
+      - Urgent
+      required: true
+    - id: 8
+      name: subject
+      label: Request Subject
+      hint: Write a short summary of your issue or request, for example "Laptop will not start."
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: description
+      label: Description of the Issue
+      hint: Describe what is wrong, what you were doing when it happened, and any error messages you saw.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: device_info
+      label: Device Information
+      hint: Tell us which device you are using (make, model, operating system) if the issue involves hardware or software.
       type: text
       options: []
       required: false
-    - id: 20
-      name: submitter_name
-      label: Submitter Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitter_comments
-      label: Submitter Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_category
-      label: Submitter Category
-      hint: null
-      type: select_multiple
-      options:
-      - Category 1
-      - Category 2
-      required: false
-    - id: 25
-      name: submitter_company
-      label: Submitter Company
-      hint: null
-      type: text
+    - id: 11
+      name: preferred_time
+      label: Preferred Contact Time
+      hint: Pick a time when the IT team can reach you, if a specific time is convenient.
+      type: time
       options: []
       required: false

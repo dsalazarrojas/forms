@@ -12,54 +12,54 @@
 inputSchema:
   type: object
   properties:
-    title: newsletter-article-submission-form
+    title: Newsletter Article Submission Form
     pages:
     - id: 1
-      name: submit_article
-      label: Submit Article
-      hint: null
+      name: target_newsletter_issue
+      label: Target Newsletter Issue
+      hint: The upcoming issue or edition you would like this article to appear in. Leave blank if you have no preference.
       type: text
       options: []
       required: false
     - id: 2
-      name: article_submitter
-      label: Article Submitter
-      hint: null
+      name: submitter_affiliation
+      label: Submitter Role or Organization
+      hint: Your job title and organization, if you would like them noted alongside your submission.
       type: text
       options: []
       required: false
     - id: 3
       name: article_title
       label: Article Title
-      hint: null
+      hint: The headline exactly as it should appear in the newsletter.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: article_author
-      label: Article Author
-      hint: null
+      label: Author Name(s)
+      hint: The writer or writers who should be credited. Leave blank to credit the person submitting.
       type: text
       options: []
       required: false
     - id: 5
       name: article_content
       label: Article Content
-      hint: null
+      hint: Paste the complete article text here, including any subheadings you want to keep.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: submitter_name
       label: Submitter Name
-      hint: null
+      hint: Your full name, so the editorial team knows who to contact about this submission.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: submitter_email
       label: Submitter Email
-      hint: null
+      hint: The address where acceptance decisions, edit requests, and publication dates will be sent.
       type: email
       options: []
-      required: false
+      required: true

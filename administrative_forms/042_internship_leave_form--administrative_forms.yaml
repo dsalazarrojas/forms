@@ -1,77 +1,95 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: internship_leave_form
+    title: Internship Leave Request Form
     pages:
     - id: 1
-      name: request
-      label: Request
-      hint: null
+      name: intern_name
+      label: Intern Full Name
+      hint: Your full name as registered in the internship program
       type: text
       options: []
       required: true
     - id: 2
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
+      name: intern_id
+      label: Intern ID or Employee Number
+      hint: e.g. INT-2024-018 — leave blank if not assigned
+      type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
+      name: department
+      label: Department / Placement Area
+      hint: Where you are currently placed, e.g. Marketing, Finance, Lab
+      type: text
       options: []
       required: true
     - id: 4
-      name: reason
-      label: reason
-      hint: null
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Your direct supervisor who will review this request
       type: text
       options: []
       required: true
     - id: 5
       name: leave_type
-      label: leave_type
-      hint: null
-      type: select_multiple
+      label: Leave Type
+      hint: Choose the category that best fits your absence
+      type: select_one
       options:
-      - Leave Type 1
-      - Leave Type 2
-      - Leave Type 3
+      - Sick Leave
+      - Personal Leave
+      - Academic or Exam Leave
+      - Family Emergency
+      - Bereavement
+      - Other — Explain in Reason
       required: true
     - id: 6
-      name: end_reason
-      label: end_reason
-      hint: null
+      name: start_date
+      label: Leave Start Date
+      hint: First day you will be absent
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: end_date
+      label: Leave End Date
+      hint: Last day you will be absent; for a single day, use same as start date
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: reason
+      label: Reason for Leave
+      hint: Briefly explain the reason — 1-2 sentences is enough
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: handover_notes
+      label: Work Handover Notes
+      hint: What tasks are pending and who will cover them, if anyone
       type: text
       options: []
       required: false
-    - id: 7
-      name: comments
-      label: comments
-      hint: null
-      type: note
+    - id: 10
+      name: contact_phone
+      label: Contact Phone During Leave
+      hint: Number where you can be reached if needed
+      type: text
       options: []
       required: false
-    - id: 8
-      name: submit
-      label: submit
-      hint: null
-      type: select_one
-      options:
-      - Submit
-      - Cancel
+    - id: 11
+      name: contact_email
+      label: Contact Email
+      hint: Your best email for leave correspondence
+      type: email
+      options: []
       required: true
+    - id: 12
+      name: comments
+      label: Additional Comments
+      hint: Anything else the supervisor should know
+      type: text
+      options: []
+      required: false

@@ -1,195 +1,203 @@
 inputSchema:
   type: object
   properties:
-    title: electrical_installation_check_status
+    title: Electrical Installation Check Status
     pages:
     - id: 1
       name: electrical_installation_check_status
-      label: form-status
-      hint: null
+      label: Which checks were completed in this inspection?
+      hint: Select every part of the installation you actually inspected on this visit.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Visual inspection completed
+      - Panel inspection completed
+      - Distribution wiring inspected
+      - Grounding verified
+      - Testing complete, no issues found
+      - Follow-up visit required
       required: true
     - id: 2
       name: notes
-      label: additional-notes
-      hint: null
+      label: Inspection summary reminder
+      hint: Record a rating, any hazards, and comments for each section below while still on site.
       type: note
       options: []
-      required: true
+      required: false
     - id: 3
       name: electrical_panel_rating
-      label: electrical-panel-rating
-      hint: null
+      label: Main panel condition rating
+      hint: Enter 1 for good, 2 for fair, or 3 for poor condition of the main service panel.
       type: number
       options: []
       required: true
     - id: 4
       name: electrical_panel_rating_hazard
-      label: electrical-panel-rating-hazard
-      hint: null
+      label: Panel hazards found
+      hint: Describe any immediate safety hazards you saw in or around the main panel.
       type: text
       options: []
       required: false
     - id: 5
       name: electrical_panel_rating_comments
-      label: electrical-panel-rating-comments
-      hint: null
+      label: Panel condition notes
+      hint: Add observations about panel age, labeling, breaker condition, or workmanship.
       type: text
       options: []
       required: false
     - id: 6
       name: electrical_panel_rating_hazard_comments
-      label: electrical-panel-rating-hazard-comments
-      hint: null
+      label: Recommended corrective action
+      hint: State what repair or follow-up you recommend for the panel hazards listed above.
       type: text
       options: []
       required: false
     - id: 7
       name: electrical_panel_number
-      label: electrical-panel-number
-      hint: null
+      label: Panel ID or number
+      hint: Enter the identifier printed or labeled on the panel you inspected, such as LP-2 or Panel B.
       type: text
       options: []
       required: true
     - id: 8
       name: electrical_distribution_rating
-      label: electrical-distribution-rating
-      hint: null
+      label: Distribution system rating
+      hint: Rate the wiring, circuits, and subpanels fed by the main panel. Choose Good, Fair, Poor, or Not assessed.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Good
+      - Fair
+      - Poor
+      - Not assessed
       required: false
     - id: 9
       name: electrical_distribution_rating_hazard
-      label: electrical-distribution-rating-hazard
-      hint: null
+      label: Distribution hazards found
+      hint: Describe unsafe conditions in the distribution wiring, such as damaged insulation or overheated conductors.
       type: text
       options: []
       required: false
     - id: 10
       name: electrical_distribution_rating_comments
-      label: electrical-distribution-rating-comments
-      hint: null
+      label: Distribution notes
+      hint: Add any other observations about branch circuits, junction boxes, or load balance.
       type: text
       options: []
       required: false
     - id: 11
       name: electrical_panel_rating_hazard_hazards
-      label: electrical-panel-rating-hazard-hazards
-      hint: null
+      label: Types of panel hazards
+      hint: Select every kind of hazard present in the main panel.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Scorch marks or burning odor
+      - Corroded or loose connections
+      - Overloaded or double-tapped breakers
+      - Missing covers or knockouts
+      - Incorrect wire gauge
+      - Water or moisture intrusion
       required: false
     - id: 12
       name: electrical_panel_rating_hazard_hazards_comments
-      label: electrical-panel-rating-hazard-hazards-comments
-      hint: null
+      label: Panel hazard details
+      hint: Explain where each selected hazard is located inside the panel and how severe it is.
       type: text
       options: []
       required: false
     - id: 13
       name: electrical_distribution_rating_hazards
-      label: electrical-distribution-rating-hazards
-      hint: null
+      label: Distribution hazard locations
+      hint: List where each distribution hazard was found, such as the circuit, room, or device.
       type: text
       options: []
       required: false
     - id: 14
       name: electrical_distribution_rating_hazards_comments
-      label: electrical-distribution-rating-hazards-comments
-      hint: null
+      label: Distribution hazard details
+      hint: Describe the severity and likely cause of each listed distribution hazard.
       type: text
       options: []
       required: false
     - id: 15
       name: ground_level_rating
-      label: ground-level-rating
-      hint: null
+      label: Grounding system rating
+      hint: Rate the grounding electrodes, bonding, and ground-fault protection. Choose Good, Fair, Poor, or Not assessed.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Good
+      - Fair
+      - Poor
+      - Not assessed
       required: false
     - id: 16
       name: ground_level_rating_hazards
-      label: ground-level-rating-hazards
-      hint: null
+      label: Grounding hazards found
+      hint: Describe problems such as missing bonds, corroded ground rods, or ungrounded outlets.
       type: text
       options: []
       required: false
     - id: 17
       name: ground_level_rating_hazards_comments
-      label: ground-level-rating-hazards-comments
-      hint: null
+      label: Grounding notes
+      hint: Add measurements, test readings, or other grounding observations worth recording.
       type: text
       options: []
       required: false
     - id: 18
       name: electrical_installation_rating
-      label: electrical-installation-rating
-      hint: null
+      label: Overall installation result
+      hint: Give your final verdict for this check. Choose Pass, Pass with concerns, or Fail.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Pass
+      - Pass with concerns
+      - Fail
       required: true
     - id: 19
       name: electrical_installation_rating_hazards
-      label: electrical-installation-rating-hazards
-      hint: null
+      label: Installation-wide hazards
+      hint: Summarize hazards that affect the whole installation rather than one section.
       type: text
       options: []
       required: false
     - id: 20
       name: electrical_installation_rating_hazards_comments
-      label: electrical-installation-rating-hazards-comments
-      hint: null
+      label: Hazard priority and urgency
+      hint: Note which hazards need immediate attention and which can be scheduled for later repair.
       type: text
       options: []
       required: false
     - id: 21
       name: electrical_installation_rating_comments
-      label: electrical-installation-rating-comments
-      hint: null
+      label: Result explanation
+      hint: Briefly explain why you chose this overall result.
       type: text
       options: []
       required: false
     - id: 22
       name: electrical_installation_hazards
-      label: electrical-installation-hazards
-      hint: null
+      label: Other hazards observed
+      hint: Record anything unsafe that does not fit the panel, distribution, or grounding sections above.
       type: text
       options: []
       required: false
     - id: 23
       name: electrical_installation_hazards_comments
-      label: electrical-installation-hazards-comments
-      hint: null
+      label: Other hazard details
+      hint: Add location, severity, or photo references for the additional hazards you listed.
       type: text
       options: []
       required: false
     - id: 24
       name: electrical_installation_comments
-      label: electrical-installation-comments
-      hint: null
+      label: General installation notes
+      hint: Include context useful to the next electrician, such as access issues or equipment age.
       type: text
       options: []
       required: false
     - id: 25
       name: electrical_installation_check_notes
-      label: electrical-installation-check-notes
-      hint: null
+      label: Final inspector notes
+      hint: Summarize the outcome of the check and any next steps you agreed with the customer.
       type: text
       options: []
       required: false

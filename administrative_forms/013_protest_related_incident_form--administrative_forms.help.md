@@ -1,52 +1,38 @@
-</thinking>
+# Protest Incident Report Form - Help Guide
 
-# protest_related_incident_form - Help Guide
 ## Purpose
-The protest_related_incident_form is used to document incidents that may be related to protests. This form helps in collecting information about the incident, including its date, time, location, description, and any related persons. It also captures details about the protest, such as its date, time, location, description, and type. The form is used to gather information that will help in understanding the incidents and protests in a comprehensive manner.
+This form documents an incident that occurred in connection with a protest or public gathering, so an organization can keep an accurate record of what happened. Staff, volunteers, observers, and security or safety personnel use it to record the date, time, location, and description of the incident, who was involved, whether there was property damage or injury, and what was done about it. The completed report supports internal review, follow-up, and any decisions about contacting authorities or support services.
 
 ## How To Complete This Form
-1. Fill in the incident date and time.
-2. Enter the location of the incident.
-3. Provide a brief description of the incident.
-4. Choose the type of incident, if applicable.
-5. Select the related persons if any.
-6. Fill in the protest date and time.
-7. Enter the location of the protest.
-8. Provide a brief description of the protest.
-9. Choose the type of protest.
-10. Select the protestor attitude.
-11. Choose the incident outcome.
-12. Enter any other related persons.
-13. Enter any other incident details.
-14. Enter any other protest details.
-15. Enter the protestor attitude for other protest.
-16. Enter the incident outcome details.
-17. Enter the related outcome details.
-18. Enter the incident outcome other details.
+1. Fill the form out as soon as practical after the incident, while the details are fresh.
+2. Complete every required field, marked with an asterisk (*).
+3. Write the description factually and objectively — state what you observed, not what you assume.
+4. Only share identifying details for persons involved or witnesses when necessary and with permission; leave those fields blank if you cannot verify them.
+5. Review the report before submitting, and note anything still unknown rather than guessing.
 
 ## Field-by-Field Explanation
 
-* **Incident Date** (`incident_date`, date, required: false): Enter the date of the incident.
-* **Incident Time** (`incident_time`, time, required: false): Enter the time of the incident.
-* **Incident Location** (`incident_location`, text, required: false): Enter the location of the incident.
-* **Incident Description** (`incident_description`, text, required: false): Provide a brief description of the incident.
-* **Incident Type** (`incident_type`, select_one, required: false): Choose the type of incident, if applicable.
-* **Incident Type Other** (`incident_type_other`, text, required: false): Enter any other incident type details.
-* **Related Persons** (`related_persons`, select_multiple, required: false): Select any related persons.
-* **Protest Location** (`protest_location`, text, required: false): Enter the location of the protest.
-* **Protest Date** (`protest_date`, date, required: false): Enter the date of the protest.
-* **Protest Time** (`protest_time`, time, required: false): Enter the time of the protest.
-* **Protest Description** (`protest_description`, text, required: false): Provide a brief description of the protest.
-* **Protest Type** (`protest_type`, select_one, required: false): Choose the type of protest.
-* **Protestor Attitude** (`protester_attitude`, select_one, required: false): Select the protestor attitude.
-* **Incident Outcome** (`incident_outcome`, select_one, required: false): Choose the incident outcome.
-* **Incident Outcome Other** (`incident_outcome_other`, text, required: false): Enter any other incident outcome details.
-* **Related Outcome** (`related_outcome`, text, required: false): Enter the related outcome details.
-* **Protest Outcome** (`protest_outcome`, text, required: false): Enter the protest outcome details.
-* **Protest Type Other Outcome** (`protest_type_other_outcome`, text, required: false): Enter any other protest type outcome details.
-* **Incident Other** (`incident_other`, text, required: false): Enter any other incident details.
-* **Protest Other** (`protest_other`, text, required: false): Enter any other protest details.
-* **Protestor Attitude Other** (`protestor_attitude_other`, text, required: false): Enter any other protestor attitude details.
-* **Incident Type Other Outcome** (`incident_type_other_outcome`, text, required: false): Enter any other incident type outcome details.
-* **Protest Outcome Other** (`protest_outcome_other`, text, required: false): Enter any other protest outcome details.
-* **Related Persons Other** (`related_persons_other`, text, required: false): Enter any other related persons details.
+* **Reporter Name** (`1`, text, required): Your name, so follow-up questions can be directed correctly.
+* **Reporter Role or Affiliation** (`2`, text, optional): Your role, such as staff, observer, or volunteer.
+* **Reporter Email** (`3`, email, required): Where the record or any follow-up should be sent.
+* **Reporter Phone** (`4`, text, optional): Best number to reach you if more detail is needed.
+* **Incident Date** (`5`, date, required): Date the incident took place.
+* **Incident Time** (`6`, time, required): Approximate time the incident occurred.
+* **Incident Location** (`7`, text, required): Street address or a clear description of where the incident happened.
+* **Incident Description** (`8`, text, required): What happened, factually and in the order events occurred.
+* **Incident Type** (`9`, single-select, required): The category that best fits, such as property damage, physical injury, verbal altercation, harassment or threats, theft, or blocked access.
+* **Persons Involved** (`10`, text, optional): Who was involved, sharing only what is necessary and accurate, and avoiding unnecessary identifying details.
+* **Property Damaged?** (`11`, single-select, required): Whether any property was damaged during the incident.
+* **Injuries Reported?** (`12`, single-select, required): Whether anyone reported being injured.
+* **Were Police Notified?** (`13`, single-select, required): Whether law enforcement was notified about the incident.
+* **Were Emergency Services Called?** (`14`, single-select, optional): Whether medical or other emergency services attended.
+* **Were There Witnesses?** (`15`, single-select, required): Whether anyone else saw the incident.
+* **Witness Details** (`16`, text, optional): Contact details for witnesses, shared only with their permission.
+* **Related Protest or Event Name** (`17`, text, optional): If the incident happened during a known protest or event, name it.
+* **Related Protest Location** (`18`, text, optional): Where the related protest or gathering took place.
+* **Current Status of Report** (`19`, single-select, required): Where the report stands in your review process.
+* **Follow-Up Needed?** (`20`, single-select, required): Whether someone needs to follow up on this report.
+* **Additional Notes** (`21`, text, optional): Anything else that helps explain the incident or the context around it.
+
+## Before publishing
+Before you publish this form, decide who is allowed to view and edit reports and who can access reporter, witness, and persons-involved details, and restrict access accordingly. This form records an organization's internal account of events; it is not a police report, a legal record, or an official finding, so the help text and confirmation message must not claim otherwise, and submitting the form does not replace reporting an incident to the authorities if that is required or appropriate. Keep wording objective to avoid implying wrongdoing, and be aware that in some jurisdictions details about political gatherings are sensitive, so follow your local privacy and data-protection rules when storing this information.

@@ -1,184 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: cyber_competition_registration_form
+    title: Cyber Competition Team Registration
     pages:
     - id: 1
       name: participant_name
-      label: Participant Name
-      hint: null
+      label: Team Captain Name
+      hint: The person organizing this entry; confirmations and schedule changes go to them.
       type: text
       options: []
       required: true
     - id: 2
       name: company
-      label: Company
-      hint: null
+      label: School Or Organization
+      hint: Optional. Leave blank if you are competing independently.
       type: text
       options: []
       required: false
     - id: 3
       name: contact_email
-      label: Email
-      hint: example@domain.com
+      label: Email Address
+      hint: We send your registration confirmation, bracket assignments, and competition updates here.
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional. Only used for urgent changes on competition day.
       type: text
       options: []
       required: false
     - id: 5
       name: start_date
-      label: Start Date
-      hint: null
+      label: Team Captain Date Of Birth
+      hint: Used only for age-division eligibility checks.
       type: date
       options: []
-      required: true
+      required: false
     - id: 6
       name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      label: Competition Division
+      hint: Pick the division that matches your team. Organizers verify eligibility at check-in.
+      type: select_one
+      options:
+      - High School
+      - College Or University
+      - Professional
+      - Open Enthusiast
+      required: true
     - id: 7
       name: start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      label: Rules And Code Of Conduct Acknowledgment
+      hint: You must accept the official rules to compete. Read them via the link in the competition announcement before agreeing.
+      type: select_one
+      options:
+      - I agree to the rules and code of conduct
+      - I do not agree
+      required: true
     - id: 9
       name: team_size
       label: Team Size
-      hint: null
+      hint: Total number of competitors including the captain. Enter 1 for solo entries.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: team_name
       label: Team Name
-      hint: null
+      hint: The name under which you will compete. Solo competitors may enter their own name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: team_description
       label: Team Description
-      hint: null
+      hint: Optional. One or two sentences about your team's background or focus areas.
       type: text
       options: []
       required: false
     - id: 12
       name: participant_role
-      label: Participant Role
-      hint: null
+      label: Your Role On The Team
+      hint: Select the role that best describes you for this competition.
       type: select_one
       options:
       - Team Lead
       - Team Member
-      - Team Coach
+      - Coach Or Mentor
+      - Solo Competitor
       - Other
       required: true
-    - id: 13
-      name: participant_title
-      label: Participant Title
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 14
       name: participant_experience
-      label: Participant Experience
-      hint: null
+      label: Years Of Cybersecurity Or Programming Experience
+      hint: Your personal experience in whole years. Approximate is fine.
       type: number
       options: []
       required: false
     - id: 15
       name: participant_qualifications
-      label: Participant Qualifications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: team_experience
-      label: Team Experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: team_qualifications
-      label: Team Qualifications
-      hint: null
+      label: Relevant Certifications Or Achievements
+      hint: Optional. For example Security+, Network+, or prior CTF placements.
       type: text
       options: []
       required: false
     - id: 18
       name: team_technology_stack
-      label: Team Technology Stack
-      hint: null
+      label: Tools And Technology Stack
+      hint: Languages, platforms, and tools your team plans to use, so we can provision the right environment.
       type: text
       options: []
       required: true
     - id: 19
       name: submitter
-      label: Submitter
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 21
-      name: submitter_phone
-      label: Submitter Phone Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: submitter_name
-      label: Submitter Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: submitter_organization
-      label: Submitter Organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_title
-      label: Submitter Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitter_comments
-      label: Submitter Comments
-      hint: null
+      label: Additional Notes For The Organizers
+      hint: Optional. Anything else we should know about your entry, such as shared equipment needs.
       type: text
       options: []
       required: false

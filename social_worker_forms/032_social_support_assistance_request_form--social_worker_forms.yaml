@@ -16,50 +16,50 @@ inputSchema:
     pages:
     - id: 1
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Full name of the person requesting support.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: Best email address to reach you about this request.
       type: email
       options: []
       required: false
     - id: 3
       name: phone_number
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A phone number where you can be reached during the day.
       type: text
       options: []
       required: false
     - id: 4
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Contact Person
+      hint: If someone else should be contacted about this request, list their name here.
       type: text
       options: []
       required: false
     - id: 5
       name: address
       label: Address
-      hint: null
+      hint: Street address of the person requesting support, if relevant to the request.
       type: text
       options: []
       required: false
     - id: 6
       name: emergency_number
       label: Emergency Contact Number
-      hint: null
+      hint: A family member or friend who can be reached in an emergency.
       type: text
       options: []
       required: false
     - id: 7
       name: mental_health_condition
-      label: Mental Health Condition
-      hint: null
+      label: Mental Health Condition (if known)
+      hint: Select any conditions that apply. Leave blank if unknown or you prefer not to say.
       type: select_multiple
       options:
       - Depression
@@ -69,85 +69,81 @@ inputSchema:
       required: false
     - id: 8
       name: mental_health_crisis_description
-      label: Description
-      hint: null
+      label: Describe the Situation
+      hint: Briefly describe the current situation or crisis so staff can assess what support is needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: name_2
-      label: Name 2
-      hint: null
+      name: additional_info
+      label: Additional Information
+      hint: Anything else staff should know about this request.
       type: text
       options: []
       required: false
     - id: 10
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
+      name: department
+      label: Department or Program Requested
+      hint: The department or program the support is being requested from.
+      type: text
       options: []
       required: false
     - id: 11
-      name: phone_number_2
-      label: Phone Number 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: submit_request
-      label: Submit Request
-      hint: null
+      name: request_date
+      label: Request Date
+      hint: Date this request is submitted.
       type: date
       options: []
       required: true
-    - id: 14
-      name: additional_info
-      label: Additional Information
-      hint: Emacs here
+    - id: 12
+      name: submitter_name
+      label: Staff Member Submitting
+      hint: Name of the staff member entering this request.
       type: text
+      options: []
+      required: true
+    - id: 13
+      name: submitter_department
+      label: Submitting Department
+      hint: Department the submitting staff member belongs to.
+      type: select_multiple
+      options:
+      - Emergency Department
+      - Mental Health Department
+      - Social Worker Department
+      required: true
+    - id: 14
+      name: submitter_email
+      label: Staff Email
+      hint: Work email of the staff member submitting the request.
+      type: email
       options: []
       required: false
     - id: 15
-      name: jotform
-      label: Jotform
-      hint: null
+      name: submitter_phone
+      label: Staff Phone
+      hint: Work phone of the staff member submitting the request.
       type: text
       options: []
-      required: true
+      required: false
     - id: 16
-      name: reported_by
-      label: Reported By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
       name: report_date
       label: Report Date
-      hint: null
+      hint: Date the request was reported to the reviewing team.
       type: date
       options: []
       required: true
-    - id: 18
+    - id: 17
       name: reviewed_by
       label: Reviewed By
-      hint: null
+      hint: Name of the staff member who reviews the request.
       type: text
       options: []
-      required: true
-    - id: 19
+      required: false
+    - id: 18
       name: review_status
       label: Review Status
-      hint: null
+      hint: Current stage of the request in the review workflow.
       type: select_one
       options:
       - New Submission
@@ -155,111 +151,17 @@ inputSchema:
       - Submission Approved
       - Submission Declined
       required: true
-    - id: 20
+    - id: 19
       name: review_comments
       label: Review Comments
-      hint: null
+      hint: Notes from the reviewer about the decision.
       type: text
       options: []
       required: false
-    - id: 21
+    - id: 20
       name: followup
-      label: Follow-up
-      hint: null
+      label: Follow-Up Needed
+      hint: Any follow-up actions agreed or scheduled.
       type: text
       options: []
       required: false
-    - id: 22
-      name: submitter_department
-      label: Submitter Department
-      hint: null
-      type: select_multiple
-      options:
-      - Emergency Department
-      - Mental Health Department
-      - Social Worker Department
-      required: true
-    - id: 23
-      name: department_2
-      label: Department 2
-      hint: null
-      type: select_multiple
-      options:
-      - Mental Health Department
-      - Social Worker Department
-      required: true
-    - id: 24
-      name: submitter_name
-      label: Submitter Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 26
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 27
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 28
-      name: submit_date
-      label: Submit Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 29
-      name: review_status2
-      label: Review Status2
-      hint: null
-      type: select_one
-      options:
-      - Awaiting Review
-      - Approved
-      - Declined
-      required: true
-    - id: 30
-      name: submitter_department2
-      label: Submitter Department2
-      hint: null
-      type: select_multiple
-      options:
-      - Mental Health Department
-      - Social Worker Department
-      required: true
-    - id: 31
-      name: submitter_name2
-      label: Submitter Name2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 32
-      name: submitter_email2
-      label: Submitter Email2
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 33
-      name: submit_date2
-      label: Submit Date2
-      hint: null
-      type: date
-      options: []
-      required: true

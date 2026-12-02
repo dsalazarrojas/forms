@@ -1,95 +1,36 @@
-# physics_teaching_self_evaluation_form - Help Guide
+# Physics Teaching Self-Evaluation Form - Help Guide
+
 ## Purpose
-The physics_teaching_self_evaluation_form is a self-reflection tool for teachers to evaluate their teaching practices in the physics department. It helps identify areas of improvement and best practices in teaching physics.
+This form is a term-end self-reflection for physics teachers, covering the methods you used, how you assessed learning, how engaged students were, and what you need next. It is filled out by the teacher — not by students or observers — and takes about ten minutes. Answers feed your own goal-setting and, if your department shares them, help chairs plan professional development and equipment budgets. Honest answers are more useful than flattering ones.
 
 ## How To Complete This Form
-1. Answer each question truthfully and thoroughly.
-2. Select all applicable options for each question.
-3. Provide specific examples or anecdotes to support your answers.
-4. Review and revise your answers as needed.
+1. Enter your name, school, and the courses this reflection covers.
+2. Select the teaching methods and assessment approaches you actually relied on this term.
+3. Rate student engagement and back it up with one or two concrete examples.
+4. Describe your biggest challenge, pick the support you want, and set one or two goals for next term.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (1, text, required: false)
-	+ This field is a brief introduction to your teaching approach and philosophy.
-* **Teaching Methods** (2, select_one, required: false)
-	+ Select one of the following teaching methods:
-		- Hands-on experiments
-		- Lectures
-		- Class discussions
-* **Lesson Planning** (3, number, required: false)
-	+ Describe your lesson planning process, including how you structure your lessons, how you assess student progress, and how you adjust your teaching approach.
-* **Student Engagement** (4, select_multiple, required: false)
-	+ Select all applicable levels of student engagement:
-		- High
-		- Medium
-		- Low
-* **Student Outcomes** (5, text, required: false)
-	+ Describe the outcomes you have observed in your students, including any notable achievements or challenges.
-* **Teaching Styles** (6, select_multiple, required: false)
-	+ Select all applicable teaching styles:
-		- Traditional
-		- Innovative
-		- Interdisciplinary
-* **Classroom Environment** (7, text, required: false)
-	+ Describe the classroom environment, including any notable physical or social features.
-* **Student Support** (8, select_one, required: false)
-	+ Select one of the following:
-		- Yes
-		- No
-* **Lesson Length** (9, number, required: false)
-	+ Describe the typical length of your lessons.
-* **Teaching Style** (10, select_multiple, required: false)
-	+ Select all applicable teaching styles:
-		- Traditional
-		- Innovative
-* **Student Feedback** (11, text, required: false)
-	+ Describe how you gather and use student feedback.
-* **Teaching Approach** (12, select_multiple, required: false)
-	+ Select all applicable teaching approaches:
-		- Collaborative
-		- Competency-based
-* **Student Performance** (13, text, required: false)
-	+ Describe the performance of your students, including any notable achievements or challenges.
-* **Teaching Resources** (14, select_multiple, required: false)
-	+ Select all applicable teaching resources:
-		- Standard textbooks
-		- Technology-based
-* **Student Motivation** (15, select_one, required: false)
-	+ Select one of the following:
-		- High
-		- Low
-* **Classroom Management** (16, text, required: false)
-	+ Describe how you manage your classroom, including any notable strategies or challenges.
-* **Teacher Support** (17, select_multiple, required: false)
-	+ Select all applicable levels of teacher support:
-		- Yes
-		- No
-* **Lesson Plan** (18, text, required: false)
-	+ Describe your lesson plan, including any notable features or challenges.
-* **Student Progress** (19, text, required: false)
-	+ Describe the progress of your students, including any notable achievements or challenges.
-* **Teaching Strategy** (20, text, required: false)
-	+ Describe your teaching strategy, including any notable approaches or challenges.
-* **Student Feedback Frequency** (21, select_one, required: false)
-	+ Select one of the following:
-		- High
-		- Low
-* **Student Involvement** (22, select_multiple, required: false)
-	+ Select all applicable levels of student involvement:
-		- High
-		- Medium
-* **Teacher Availability** (23, text, required: false)
-	+ Describe your availability, including any notable challenges or strategies.
-* **Teaching Practice** (24, text, required: false)
-	+ Describe your teaching practice, including any notable approaches or challenges.
-* **Teaching Satisfaction** (25, select_one, required: false)
-	+ Select one of the following:
-		- High
-		- Low
+* **Teacher Name** (Teacher_Name, text, *): Your name as it should appear on the completed reflection.
+* **School Name** (School_Name, text, ): Optional — useful if the department shares reflections across campuses.
+* **Physics Courses Taught** (Physics_Courses_Taught, text, *): List the courses this reflection covers, for example AP Physics 1 and Conceptual Physics.
+* **Reflection Period** (Reflection_Period, text, ): Which term or school year does this cover?
+* **Teaching Methods Used** (Teaching_Methods_Used, select multiple, *): Select every method you relied on regularly this term.
+* **Share of Class Time Spent on Labs** (Share_of_Class_Time_Spent_on_Labs, select one, ): Roughly how much class time is hands-on experimental work?
+* **Assessment Methods Used** (Assessment_Methods_Used, select multiple, *): Select every way you measured student learning this term.
+* **Student Engagement Level** (Student_Engagement_Level, select one, *): Your honest overall read on how engaged students were.
+* **Evidence of Engagement** (Evidence_of_Engagement, text, ): Give one or two concrete examples that support your engagement rating.
+* **Biggest Instructional Challenge** (Biggest_Instructional_Challenge, text, *): What made teaching physics hardest this term — concepts, equipment, time, or something else?
+* **Support Wanted** (Support_Wanted, select multiple, ): Select anything that would meaningfully help you next term.
+* **Lab Safety Confidence** (Lab_Safety_Confidence, select one, ): How confident do you feel managing safety during experiments?
+* **Student Feedback Summary** (Student_Feedback_Summary, text, ): Summarize what students told you in surveys or conversations.
+* **Goals for Next Term** (Goals_for_Next_Term, text, *): One or two concrete changes you want to make in your teaching.
 
-## Tips
-- Be honest and thorough in your responses.
-- Review and revise your answers as needed.
-- Use specific examples or anecdotes to support your answers.
-- This form is meant to be a self-reflection tool, so take your time and think carefully about your teaching practices.
+Note: The fields marked with \* are required to be filled out. The fields without \* are optional.
+
+## Before Publishing
+- State clearly whether submissions go only to the teacher or are shared with the department chair — trust in a self-evaluation collapses if the audience is ambiguous.
+- This is a growth tool, not a performance appraisal; don't score it, rank teachers, or attach it to formal evaluations unless district policy explicitly says so.
+- Treat low Lab Safety Confidence answers as a prompt to offer safety training or a lab audit, never as grounds for discipline.
+- Set a completion window (for example, the last two weeks of term) so reflections land while the term is fresh.
+- Decide retention: reflections kept for one full cycle are usually enough unless teachers opt to carry goals forward.

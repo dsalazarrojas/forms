@@ -4,198 +4,124 @@ inputSchema:
     title: Indemnity Agreement Form
     pages:
     - id: 1
-      name: transaction_details
-      label: Transaction Details
-      hint: null
+      name: agreement_title
+      label: Agreement Title
+      hint: Give this agreement a short name for reference, for example the project or event it relates to.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: agreement_date
+      label: Agreement Date
+      hint: The date the parties agree to the terms.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: indemnitor_name
+      label: Indemnitor (Covering Party) Name
+      hint: The party who agrees to compensate the other party for covered losses.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: indemnitor_details
+      label: Indemnitor Contact Details
+      hint: Address or other contact details for the covering party.
       type: text
       options: []
       required: false
-    - id: 2
-      name: party_a
-      label: Party A
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: party_b
-      label: Party B
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: transaction_type
-      label: Transaction Type
-      hint: null
-      type: select_one
-      options:
-      - Service
-      - Product
-      required: false
     - id: 5
-      name: liability_clause
-      label: Liability Clause
-      hint: null
-      type: select_multiple
-      options:
-      - Unlimited
-      - Limited
-      - Specified
-      required: false
+      name: indemnitee_name
+      label: Indemnitee (Protected Party) Name
+      hint: The party whose covered losses the indemnitor agrees to pay for.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: indemnification_period
-      label: Indemnification Period
-      hint: null
-      type: date
+      name: indemnitee_details
+      label: Indemnitee Contact Details
+      hint: Address or other contact details for the protected party.
+      type: text
       options: []
       required: false
     - id: 7
-      name: responsible_party
-      label: Responsible Party
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      required: false
-    - id: 8
-      name: coverage_amount
-      label: Coverage Amount
-      hint: null
-      type: number
+      name: underlying_activity
+      label: Underlying Activity or Transaction
+      hint: The activity, event, or transaction the indemnity applies to, for example a rental, event, or service agreement.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: scope_of_indemnity
+      label: Losses Covered
+      hint: Select the types of losses the indemnitor agrees to cover.
+      type: select_multiple
+      options:
+      - Bodily injury claims
+      - Property damage claims
+      - Third-party claims
+      - Legal defense costs
+      - Financial losses
+      - Other
+      required: true
     - id: 9
-      name: coverage_period
-      label: Coverage Period
-      hint: null
-      type: time
+      name: indemnity_limit
+      label: Indemnity Limit
+      hint: Any cap on the amount covered, for example a dollar figure, or "unlimited" if there is no cap.
+      type: text
       options: []
       required: false
     - id: 10
-      name: notice_period
-      label: Notice Period
-      hint: null
-      type: number
+      name: indemnity_period
+      label: Indemnity Period
+      hint: When the indemnity starts and ends, for example "From signing until December 31, 2026."
+      type: text
       options: []
       required: false
     - id: 11
-      name: notice_type
-      label: Notice Type
-      hint: null
-      type: select_one
-      options:
-      - Written Notice
-      - Verbal Notice
-      required: false
-    - id: 12
-      name: notice_deadline
-      label: Notice Deadline
-      hint: null
-      type: date
+      name: governing_law
+      label: Governing Law and Jurisdiction
+      hint: The state or country whose law will interpret the agreement, if the parties have chosen one.
+      type: text
       options: []
       required: false
+    - id: 12
+      name: notice_requirements
+      label: How Claims Must Be Reported
+      hint: How the protected party must notify the indemnitor that a claim has come up.
+      type: select_one
+      options:
+      - Written notice
+      - Verbal notice
+      - Written notice within a set period
+      - No notice requirement specified
+      required: true
     - id: 13
-      name: liability_limit
-      label: Liability Limit
-      hint: null
-      type: number
+      name: additional_terms
+      label: Additional Terms and Conditions
+      hint: Any other clauses, conditions, or specifics the parties have agreed to.
+      type: text
       options: []
       required: false
     - id: 14
-      name: payment_terms
-      label: Payment Terms
-      hint: null
+      name: indemnitor_signature
+      label: Indemnitor Signature (Typed Name)
+      hint: Type the indemnitor's full name to acknowledge agreement to the terms above.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Online Payment
-      - Offline Payment
-      required: false
-    - id: 16
-      name: payment_deadline
-      label: Payment Deadline
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: cancellation_terms
-      label: Cancellation Terms
-      hint: null
+      name: indemnitee_signature
+      label: Indemnitee Signature (Typed Name)
+      hint: Type the indemnitee's full name to acknowledge agreement to the terms above.
       type: text
       options: []
-      required: false
-    - id: 18
-      name: cancellation_method
-      label: Cancellation Method
-      hint: null
-      type: select_one
-      options:
-      - Written Notification
-      - Verbal Notification
-      required: false
-    - id: 19
-      name: termination_clause
-      label: Termination Clause
-      hint: null
-      type: select_one
-      options:
-      - Unlimited
-      - Specified
-      required: false
-    - id: 20
-      name: termination_type
-      label: Termination Type
-      hint: null
-      type: select_one
-      options:
-      - Upon Written Notice
-      - Upon Verbal Notice
-      required: false
-    - id: 21
-      name: termination_date
-      label: Termination Date
-      hint: null
+      required: true
+    - id: 16
+      name: signing_date
+      label: Date Signed
+      hint: The date both parties sign the agreement.
       type: date
       options: []
-      required: false
-    - id: 22
-      name: termination_method
-      label: Termination Method
-      hint: null
-      type: select_one
-      options:
-      - Written Agreement
-      - Verbal Agreement
-      required: false
-    - id: 23
-      name: termination_period
-      label: Termination Period
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: contract_type
-      label: Contract Type
-      hint: null
-      type: select_one
-      options:
-      - Exclusive
-      - Non-Exclusive
-      required: false
-    - id: 25
-      name: contract_period
-      label: Contract Period
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

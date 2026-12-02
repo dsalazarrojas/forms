@@ -12,54 +12,84 @@
 inputSchema:
   type: object
   properties:
-    title: e_commerce_registration_form
+    title: E-Commerce Store Registration
     pages:
     - id: 1
       name: user_info
-      label: user_info
-      hint: null
+      label: Your Full Name
+      hint: The store owner or manager who will be our main contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_info
-      label: contact_info
-      hint: null
-      type: text
+      label: Email Address
+      hint: Used for your account, order alerts, and payout updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: billing_info
-      label: billing_info
-      hint: null
+      name: store_url
+      label: Existing Store or Social Page Link
+      hint: If you already sell somewhere online, paste the link. Leave blank if you're starting fresh.
       type: text
       options: []
       required: false
     - id: 4
       name: e_commerce_store_info
-      label: e_commerce_store_info
-      hint: null
+      label: Store Name
+      hint: The shop name customers will see. You can refine branding later.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: product_info
-      label: product_info
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: What Will You Sell?
+      hint: Select all categories that apply.
+      type: select_multiple
+      options:
+      - Fashion & apparel
+      - Electronics
+      - Home & garden
+      - Beauty & health
+      - Food & beverage
+      - Handmade & crafts
+      - Digital products
+      - Services
+      - Other
+      required: true
     - id: 6
-      name: agreement
-      label: agreement
-      hint: null
-      type: text
-      options: []
+      name: billing_info
+      label: Business Registration Type
+      hint: How your business is legally registered. Choose "Not yet registered" if you're just starting out.
+      type: select_one
+      options:
+      - Sole proprietorship
+      - LLC
+      - Corporation
+      - Partnership
+      - Not yet registered
+      - Other
       required: false
     - id: 7
       name: shipping_info
-      label: shipping_info
-      hint: null
-      type: text
-      options: []
+      label: How Will Orders Be Fulfilled?
+      hint: Pick your fulfillment plan; you can change this later.
+      type: select_one
+      options:
+      - I ship orders myself
+      - Dropshipping from suppliers
+      - Third-party logistics (3PL) warehouse
+      - Local pickup or local delivery only
+      - Digital delivery only
+      - Not sure yet
       required: false
+    - id: 8
+      name: agreement
+      label: Platform Terms Agreement
+      hint: Confirm you have read the seller terms and policies linked above the form.
+      type: select_one
+      options:
+      - I have read and accept the seller terms
+      - I do not accept
+      required: true

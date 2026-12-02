@@ -1,56 +1,37 @@
-# Voiceover Studio Session Booking Form - Help Guide
+# Voiceover Studio Session Booking Form — Help Guide
 ## Purpose
-
-This form is used to book a voiceover studio session with a voice actor. To complete this form, follow the steps below.
+Use this form to book a recording session at a voiceover studio. Clients request a date and time, choose a voice actor (or no preference), and describe the type of session they need. The studio uses the responses to schedule the booth and confirm the booking by email. Collecting the project name and script details up front helps the studio prepare the right setup.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1.  Fill out the required information, including the booking date, start time, voice actor, and other necessary details.
-2.  Ensure you have selected the correct voice actor for your session.
-3.  Enter your contact information for communication with the studio.
-4.  Review and submit your booking request.
+1. Enter your name, email, and an optional phone number.
+2. Pick your session date, start time, and an estimated end time if you know it.
+3. Choose a voice actor, or select no preference.
+4. Tell the studio what services you need and briefly describe the script.
+5. Add any notes, then submit your booking request.
 
 ## Field-by-Field Explanation
 
-*   **booking_info** (`booking_info`, `text`, required: false): 
-    Enter any additional information about your booking request.
-*   **client_name** (`client_name`, `text`, required: false): 
-    Please enter your name as the person booking the session.
-*   **studio_address** (`studio_address`, `text`, required: false): 
-    Enter the address of the studio where the session will take place.
-*   **start_date** (`start_date`, `date`, required: false): 
-    Select the date you would like the voiceover session to start on.
-*   **start_time** (`start_time`, `time`, required: false): 
-    Choose the time you would like the voiceover session to start at.
-*   **voice_actor** (`voice_actor`, `select_one`, required: false): 
-    Select the voice actor you would like to work with for your voiceover session.
-*   **end_date** (`end_date`, `date`, required: false): 
-    Select the end date for your voiceover session.
-*   **end_time** (`end_time`, `time`, required: false): 
-    Choose the end time for your voiceover session.
-*   **submit** (`submit`, `text`, required: false): 
-    Review and submit your booking request.
-*   **client_email** (`client_email`, `email`, required: false): 
-    Enter your email address for communication with the studio.
-*   **phone_number** (`phone_number`, `text`, required: false): 
-    Enter your phone number for communication with the studio.
-*   **studio_email** (`studio_email`, `text`, required: false): 
-    Enter the email address of the studio.
-*   **booking_status** (`booking_status`, `select_multiple`, required: false): 
-    Select the status of your booking request.
-*   **studio_contact** (`studio_contact`, `text`, required: false): 
-    Enter the contact information for the studio.
-*   **additional_info** (`additional_info`, `text`, required: false): 
-    Enter any additional information about your session.
-*   **notes** (`notes`, `note`, required: false): 
-    Enter any notes or comments about your session.
-*   **assigned_user** (`assigned_user`, `text`, required: false): 
-    Enter the name of the user assigned to your session.
-*   **studio_name** (`studio_name`, `text`, required: false): 
-    Enter the name of the studio.
-*   **studio_address** (`studio_address`, `text`, required: false): 
-    Enter the address of the studio.
-*   **studio_phone** (`studio_phone`, `text`, required: false): 
-    Enter the phone number of the studio.
-*   **studio_email** (`studio_email`, `text`, required: false): 
-    Enter the email address of the studio.
+* **Client Name** (`client_name`, text, Required): Enter your full name.
+* **Client Email** (`client_email`, email, Required): Enter the email where the studio will send confirmation.
+* **Phone Number** (`phone_number`, text, Optional): Enter a number for day-of session logistics.
+* **Project Name** (`production_name`, text, Optional): Enter the name of the production, if there is one.
+* **Session Date** (`session_date`, date, Required): Select the date you'd like to record.
+* **Start Time** (`start_time`, time, Required): Select the time the session should start.
+* **End Time** (`end_time`, time, Optional): Enter an estimated end time if you know it.
+* **Voice Actor** (`voice_actor`, select_one, Optional): Choose a voice actor, or select no preference.
+* **What Do You Need?** (`session_type`, select_multiple, Optional): Select all services the session will use.
+* **Script Details** (`script_details`, text, Optional): Briefly describe the script or content being recorded.
+* **Additional Notes** (`additional_notes`, text, Optional): Add anything else the studio should know.
+
+## Before publishing
+* This form collects contact details used to confirm bookings — keep submissions internal and never publish client email addresses.
+* Confirmed times are subject to studio availability; state your cancellation or rescheduling policy on the form or in the confirmation email.
+* If the studio has minimum booking durations or rates, mention them so clients can plan realistic session times.
+* If sessions are recorded, tell clients how recordings will be stored and who can access them.
+
+## Tips
+* Book as far ahead as possible — popular time slots fill quickly.
+* Provide a realistic end time so the studio can schedule around you.
+* Include script or direction details in the notes field so the studio can prepare ahead of the session.

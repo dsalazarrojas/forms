@@ -1,198 +1,153 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: hotel_evaluation_form
+    title: Hotel Stay Evaluation Form
     pages:
     - id: 1
-      name: stay_date
-      label: Stay Date
-      hint: null
-      type: date
+      name: guest_name
+      label: Guest Name
+      hint: Optional - include it only if you would like a personal response.
+      type: text
       options: []
       required: false
     - id: 2
-      name: check_out
-      label: Check Out
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: stay_duration
-      label: Stay Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: room_type
-      label: Room Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: room_number
-      label: prophets room numberประก
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: room_quality
-      label: Room Quality
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Poor
-      required: false
-    - id: 7
-      name: cleanliness
-      label: Cleanliness
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: amenities
-      label: Amenities
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: customer_service
-      label: Customer Service
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: value_for_money
-      label: Value for Money
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: will_return
-      label: Will Return
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: recommendation
-      label: Recommendation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Optional - where we send a reply if you ask for one.
       type: email
       options: []
       required: false
-    - id: 16
-      name: website
-      label: Website
-      hint: null
+    - id: 3
+      name: check_in_date
+      label: Check-In Date
+      hint: The date your stay began.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: check_out_date
+      label: Check-Out Date
+      hint: The date your stay ended.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: room_type
+      label: Room Type
+      hint: The category of room you stayed in.
+      type: select_one
+      options:
+      - Standard
+      - Deluxe
+      - Suite
+      - Family Room
+      - Accessible Room
+      - Other
+      required: true
+    - id: 6
+      name: room_number
+      label: Room Number
+      hint: Optional - helps us trace housekeeping and maintenance records.
       type: text
       options: []
       required: false
-    - id: 17
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
+    - id: 7
+      name: room_quality
+      label: Room Quality
+      hint: Overall condition of the room - bed, furniture, temperature, noise.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 8
+      name: cleanliness
+      label: Cleanliness
+      hint: How clean the room and bathroom were on arrival and during your stay.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 9
+      name: customer_service
+      label: Staff Service
+      hint: Helpfulness and courtesy of front desk, housekeeping, and restaurant staff.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 10
+      name: amenities_used
+      label: Amenities Used
+      hint: Select every facility you used during your stay.
+      type: select_multiple
+      options:
+      - Restaurant and Bar
+      - Room Service
+      - Pool
+      - Fitness Center
+      - Spa
+      - Wi-Fi
+      - Parking
+      - Business Center
+      - None
       required: false
-    - id: 18
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
+    - id: 11
+      name: value_for_money
+      label: Value for Money
+      hint: Was the price fair for what you received?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 12
+      name: will_return
+      label: Would Stay Again
+      hint: Would you book this hotel again for a future trip?
+      type: select_one
+      options:
+      - Definitely
+      - Probably
+      - Unsure
+      - Probably Not
+      - Definitely Not
       required: false
-    - id: 19
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submit
-      label: Submit
-      hint: null
+    - id: 13
+      name: recommend_to_others
+      label: Would Recommend to Others
+      hint: Would you suggest this hotel to friends or colleagues?
       type: select_one
       options:
       - 'Yes'
+      - Maybe
       - 'No'
       required: false
-    - id: 25
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 14
+      name: comments
+      label: Comments and Suggestions
+      hint: What stood out - good or bad - and what we could do better?
+      type: text
       options: []
       required: false

@@ -1,138 +1,144 @@
 inputSchema:
   type: object
   properties:
-    title: how_well_do_you_know_me_survey_template
+    title: How Well Do You Know Me Quiz
     pages:
-    - id: 1
-      name: get_to_know_me
-      label: How well do you know me?
-      hint: null
-      type: text
+    - id: 9
+      name: note_to_the_host
+      label: How This Quiz Works
+      hint: Answer each question about the person who sent you this quiz. Skip anything you genuinely don't know — honest guesses beat safe ones.
+      type: note
       options: []
       required: false
+    - id: 1
+      name: get_to_know_me
+      label: Your Name
+      hint: So the host knows who is taking the quiz.
+      type: text
+      options: []
+      required: true
     - id: 2
       name: best_friend_name
-      label: Best friend's name
-      hint: null
+      label: How Did We Meet?
+      hint: Describe where or how we first met, as precisely as you can.
       type: text
       options: []
       required: false
     - id: 3
       name: how_many_years
-      label: How many years have you known them?
-      hint: null
+      label: How Many Years Have We Known Each Other?
+      hint: Your best estimate, as a whole number.
+      type: number
+      options: []
+      required: false
+    - id: 6
+      name: how_much_money
+      label: On A Scale Of 1 To 10, How Well Do You Know Me?
+      hint: 1 means we barely met, 10 means you could write my biography.
       type: number
       options: []
       required: false
     - id: 4
       name: what_is_your_favorite_hobby
-      label: What is your favorite hobby?
-      hint: null
+      label: Which Hobby Do You Think Is My Favorite?
+      hint: Pick the one you believe tops my list.
       type: select_one
       options:
-      - reading
-      - hiking
-      - music
-      - sports
+      - Reading
+      - Hiking
+      - Music
+      - Sports
+      - Cooking
+      - Gaming
+      - Traveling
       required: false
     - id: 5
       name: what_do_you_think_is_my_favourite_food
-      label: What do you think is my favorite food?
-      hint: null
+      label: Which Of These Would I Order Anywhere?
+      hint: Select every dish you think I love — wrong guesses are half the fun.
       type: select_multiple
       options:
-      - pizza
-      - sushi
-      - steak
-      required: true
-    - id: 6
-      name: how_much_money
-      label: How much money did you spend on this quiz?
-      hint: null
-      type: number
-      options: []
+      - Pizza
+      - Sushi
+      - Steak
+      - Tacos
+      - Pasta
+      - Ice Cream
       required: false
-    - id: 7
-      name: date_of_last_encounter
-      label: Date of last encounter?
-      hint: null
-      type: date
+    - id: 12
+      name: how_much_money_spent_on_quiz
+      label: Guess How Many Siblings I Have
+      hint: Enter a number — no peeking at my profile.
+      type: number
       options: []
       required: false
     - id: 8
       name: time_of_last_encounter
-      label: Time of last encounter?
-      hint: null
+      label: What Time Do You Think I Wake Up?
+      hint: Take your best guess at my usual morning alarm.
       type: time
       options: []
       required: false
-    - id: 9
-      name: note_to_the_host
-      label: Note to the host
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: What's your email?
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: what_is_your_phone
-      label: What's your phone number?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: how_much_money_spent_on_quiz
-      label: How much money did you spend on this quiz?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: what_do_you_know_about_me
-      label: What do you know about me?
-      hint: null
-      type: text
+    - id: 7
+      name: date_of_last_encounter
+      label: When Did We Last See Each Other?
+      hint: The date of our most recent hangout, as far as you remember.
+      type: date
       options: []
       required: false
     - id: 14
       name: favorite_memory
-      label: Favorite memory?
-      hint: null
+      label: What Is Your Favorite Memory Of Us?
+      hint: One specific moment that sums up our friendship.
       type: text
       options: []
       required: false
     - id: 15
       name: favorite_place
-      label: Favorite place?
-      hint: null
+      label: Which Place Means The Most To Us?
+      hint: A city, spot, or regular hangout tied to our best times.
       type: text
       options: []
       required: false
     - id: 16
       name: best_time_spent_together
-      label: Best time spent together?
-      hint: null
+      label: Describe The Best Day We've Spent Together
+      hint: What we did and why it stuck with you.
       type: text
       options: []
       required: false
     - id: 17
       name: what_was_your_first_impression
-      label: What was your first impression of me?
-      hint: null
+      label: What Was Your First Impression Of Me?
+      hint: Be brave — the honest version from when we first met.
       type: text
       options: []
       required: false
     - id: 18
       name: most_interesting_habit
-      label: Most interesting habit?
-      hint: null
+      label: What's My Most Interesting Habit?
+      hint: The quirk you'd use to describe me to a stranger.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: what_do_you_know_about_me
+      label: What Do You Know About Me That Most People Don't?
+      hint: A fact, story, or detail that proves you really know me.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: email
+      label: Your Email
+      hint: Optional — only if you want your results sent back to you.
+      type: email
+      options: []
+      required: false
+    - id: 11
+      name: what_is_your_phone
+      label: Your Phone Number
+      hint: Optional — only needed if the host promised to call you with your score.
       type: text
       options: []
       required: false

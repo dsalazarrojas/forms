@@ -1,69 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: security_access_control_form
+    title: Security Access Control Request Form
     pages:
     - id: 1
-      name: access_request
-      label: Access Request
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name as it appears on your ID
       type: text
       options: []
       required: true
     - id: 2
-      name: access_level
-      label: Access Level
-      hint: null
-      type: select_one
-      options:
-      - Public
-      - Private
-      - Confidential
+      name: requester_email
+      label: Requester Email
+      hint: Work email where you will receive the decision
+      type: email
+      options: []
       required: true
     - id: 3
-      name: request_date
-      label: Request Date
-      hint: null
+      name: requester_department
+      label: Department or Organization
+      hint: Team, department, or company you represent
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: access_area
+      label: Area or System Requested
+      hint: Building, room, zone, or system you need access to
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: access_level
+      label: Access Level Requested
+      hint: Choose the minimum level needed for your duties
+      type: select_one
+      options:
+      - Visitor / Escorted
+      - Standard Employee
+      - Restricted Area
+      - Confidential / High Security
+      required: true
+    - id: 6
+      name: access_type
+      label: Access Type
+      hint: How access will be granted
+      type: select_one
+      options:
+      - Badge / Card
+      - Key
+      - PIN / Code
+      - Biometric
+      - Network / Digital Account
+      - Other
+      required: false
+    - id: 7
+      name: business_justification
+      label: Business Justification
+      hint: Why you need this access and what work it supports
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: access_start_date
+      label: Access Start Date
+      hint: First day access is needed
       type: date
       options: []
       required: true
-    - id: 4
-      name: security_officer
-      label: Security Officer
-      hint: null
-      type: select_multiple
-      options:
-      - John
-      - Jane
-      - Joe
-      required: true
-    - id: 5
-      name: security_officer_phone
-      label: Security Officer Phone
-      hint: null
+    - id: 9
+      name: access_end_date
+      label: Access End Date
+      hint: Leave blank for ongoing access; enter end date for temporary access
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: supervisor_name
+      label: Supervisor or Sponsor Name
+      hint: Manager who approves this request
       type: text
       options: []
       required: true
-    - id: 6
-      name: prophets_note
-      label: Prophets Note
-      hint: null
-      type: note
+    - id: 11
+      name: supervisor_email
+      label: Supervisor Email
+      hint: Approver's work email for verification
+      type: email
       options: []
       required: true
-    - id: 7
-      name: access_granted
-      label: Access Granted
-      hint: null
+    - id: 12
+      name: security_acknowledgment
+      label: Security Policy Acknowledgment
+      hint: Confirm you will follow access rules
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - I have read and will follow the security and access policies
+      - I need a copy of the policies before I can confirm
       required: true
-    - id: 8
-      name: additional_fields
-      label: Additional Fields
-      hint: null
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the security team should know
       type: text
       options: []
-      required: true
+      required: false

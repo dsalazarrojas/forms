@@ -6,42 +6,42 @@ inputSchema:
     - id: 1
       name: contributor_name
       label: Contributor Full Name
-      hint: null
+      hint: Enter the full name you want credited as the author of the submitted piece.
       type: text
       options: []
       required: true
     - id: 2
       name: mailing_address
       label: Mailing Address
-      hint: For potential royalty payments or physical copies
+      hint: Enter the address used for physical contributor copies or royalty payments if your piece is selected.
       type: text
       options: []
       required: true
     - id: 3
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional. Enter a phone number if you prefer the editors to reach you by phone instead of email.
       type: text
       options: []
       required: false
     - id: 4
       name: email_address
       label: Primary Email
-      hint: null
+      hint: Enter the email address where all editorial correspondence about this submission should be sent.
       type: email
       options: []
       required: true
     - id: 5
       name: submission_title
       label: Title of the Piece
-      hint: null
+      hint: Enter the exact title of the work you are submitting.
       type: text
       options: []
       required: true
     - id: 6
       name: submission_category
       label: Submission Category
-      hint: null
+      hint: "Select the category that best describes your work: Short Story, Flash Fiction, Poetry, or Personal Essay."
       type: select_one
       options:
       - Short Story
@@ -52,21 +52,21 @@ inputSchema:
     - id: 7
       name: core_themes
       label: Core Themes
-      hint: null
+      hint: List the themes or subject areas your piece explores, separated by commas, so editors can match it to the anthology focus.
       type: text
       options: []
       required: true
     - id: 8
       name: search_keywords
       label: Keywords (comma-separated)
-      hint: null
+      hint: Optional. Add three to five keywords so the piece can be catalogued and found easily.
       type: text
       options: []
       required: false
     - id: 9
       name: source_discovery
       label: How did you hear about this call for submissions?
-      hint: null
+      hint: Select how you learned about the call so the editors can evaluate their outreach.
       type: select_one
       options:
       - Social Media
@@ -78,32 +78,31 @@ inputSchema:
     - id: 10
       name: availability_for_edits
       label: Are you available for collaborative editing?
-      hint: Editors may suggest minor changes
+      hint: Select Yes if you are open to suggested edits from the editors before publication.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: author_statement
       label: Author Statement or Intent
-      hint: Tell us about the inspiration for this work
+      hint: Tell us about the inspiration for this work or your intent as the author.
       type: text
       options: []
       required: false
     - id: 12
       name: copyright_declaration
       label: I certify that I own the copyright to this work
-      hint: null
+      hint: "Select I certify to confirm this is your original work and you hold the rights needed to submit it."
       type: select_multiple
       options:
       - I certify
-      - Other
       required: true
     - id: 13
       name: date_of_submission
       label: Submission Date
-      hint: null
+      hint: Enter the date you are submitting this form.
       type: date
       options: []
       required: true

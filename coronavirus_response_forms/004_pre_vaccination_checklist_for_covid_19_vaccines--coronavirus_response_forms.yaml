@@ -12,40 +12,47 @@
 inputSchema:
   type: object
   properties:
-    title: pre_vaccination_checklist_for_covid_19_vaccines
+    title: Pre-Vaccination Checklist for COVID-19 Vaccines
     pages:
     - id: 1
-      name: patient_identification
-      label: Patient Identification
-      hint: null
-      type: select_multiple
-      options:
-      - Patient Name
-      - Date of Birth
-      - Patient ID
-      required: false
+      name: patient_name
+      label: Patient Full Name
+      hint: Your full legal name exactly as it appears on your identification.
+      type: text
+      options: []
+      required: true
     - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to match your record and confirm age-appropriate dosing.
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: medical_history
       label: Medical History
-      hint: null
+      hint: Briefly note conditions, past surgeries, bleeding disorders, or any prior fainting after injections.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 4
       name: allergies
       label: Allergies
-      hint: null
-      type: select_one
+      hint: Select all that apply, including reactions to any vaccine ingredient; leave blank if you have none.
+      type: select_multiple
       options:
       - Penicillin
       - Amoxicillin
       - Ibuprofen
       - Aspirin
+      - Polyethylene glycol (PEG)
+      - Polysorbate
+      - Other allergy not listed
       required: false
-    - id: 4
+    - id: 5
       name: vaccinations_received
       label: Vaccinations Received
-      hint: null
+      hint: Select every vaccine you have received before, including any prior COVID-19 doses.
       type: select_multiple
       options:
       - Flu (inactivated)
@@ -60,91 +67,87 @@ inputSchema:
       - HPV
       - COVID-19 Vaccine
       required: false
-    - id: 5
+    - id: 6
       name: medical_conditions
       label: Medical Conditions
-      hint: null
+      hint: Select all conditions a clinician should know about before vaccinating you.
       type: select_multiple
       options:
       - Heart disease
       - Lung disease
       - Kidney disease
       - Liver disease
-      - HIV/AIDS
+      - Weakened immune system
       - Cancer
-      required: false
-    - id: 6
-      name: medication
-      label: Medications
-      hint: null
-      type: select_multiple
-      options:
-      - Amoxicillin
-      - Prednisone
-      - Amlodipine
-      - Lisinopril
+      - Pregnancy
+      - None of these
       required: false
     - id: 7
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: select_multiple
-      options:
-      - Spouse
-      - Parent
-      - Child
-      - Friend
-      - Other
+      name: current_medications
+      label: Current Medications
+      hint: List prescription drugs, supplements, and blood thinners you currently take.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: next_of_contact
-      label: Next of Contact
-      hint: null
-      type: select_multiple
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: How your emergency contact is related to you (for example spouse, parent, or friend).
+      type: select_one
       options:
-      - Spouse
+      - Spouse or partner
       - Parent
       - Child
+      - Sibling
       - Friend
+      - Guardian
       - Other
       required: false
     - id: 9
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: The full name of the person to contact if there is an adverse event after your vaccination.
       type: text
       options: []
       required: false
     - id: 10
-      name: insurance
-      label: Insurance
-      hint: null
+      name: contact_number
+      label: Emergency Contact Phone Number
+      hint: A phone number staff can reach your emergency contact on during clinic hours.
       type: text
       options: []
       required: false
     - id: 11
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: insurance
+      label: Insurance
+      hint: Your insurer's name and member ID, or write "self-pay" if you are uninsured.
+      type: text
+      options: []
       required: false
     - id: 12
+      name: consent
+      label: Vaccination Consent
+      hint: Choose "I do not consent at this time" if you need more information before deciding.
+      type: select_one
+      options:
+      - I consent to receive the COVID-19 vaccine today
+      - I do not consent at this time
+      required: true
+    - id: 13
       name: consent_date
       label: Date of Consent
-      hint: null
+      hint: The date you gave your consent, usually today's date.
       type: date
       options: []
       required: false
-    - id: 13
-      name: consent_given_by
-      label: Consent Given By
-      hint: null
-      type: select_multiple
+    - id: 14
+      name: consent_provided_by
+      label: Consent Provided By
+      hint: Select yourself, or the guardian or representative consenting on your behalf.
+      type: select_one
       options:
-      - MD
-      - RN
-      - LPN
+      - Myself
+      - Parent or legal guardian
+      - Court-appointed legal guardian
+      - Other authorized representative
       required: false

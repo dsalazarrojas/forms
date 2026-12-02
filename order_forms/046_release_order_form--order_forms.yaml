@@ -15,93 +15,90 @@ inputSchema:
     title: Release Order Form
     pages:
     - id: 1
-      name: request_form
-      label: Request Form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter the name of the person or team requesting the release.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: release_details
-      label: Release Details
-      hint: null
+      name: request_reference
+      label: Order or Request Reference Number
+      hint: Enter the purchase order or internal request number for the order being released.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: release_status
-      label: Release Status
-      hint: null
+      name: release_details
+      label: Items or Documents to Release
+      hint: List the items, quantities, or documents included in this release.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: recipient_details
-      label: Recipient Details
-      hint: null
+      name: release_reason
+      label: Reason for Release
+      hint: Tell us why the order is being released, such as a customer pickup, stock transfer, or shipment.
       type: text
       options: []
       required: false
     - id: 5
-      name: release_authorization
-      label: Release Authorization
-      hint: null
+      name: recipient_name
+      label: Recipient Name
+      hint: Who will receive the released order, such as the customer, a carrier, or another location?
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: release_notes
-      label: Release Notes
-      hint: null
-      type: text
+      name: recipient_email
+      label: Recipient Email
+      hint: Enter an email so the recipient can receive confirmation and tracking details.
+      type: email
       options: []
       required: false
     - id: 7
-      name: request_to_receipt
-      label: Request to Receipt
-      hint: null
+      name: recipient_phone
+      label: Recipient Phone
+      hint: Provide the best phone number to reach the recipient about pickup or delivery.
       type: text
       options: []
       required: false
     - id: 8
-      name: date_of_release
-      label: Date of Release
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: release_date
-      label: Release Date
-      hint: null
+      label: Date of Release
+      hint: Select the date the order is scheduled to be released.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: release_time
+      label: Release Time
+      hint: Enter the time the release is scheduled, if a specific time has been arranged.
       type: text
       options: []
       required: false
     - id: 10
-      name: release_time
-      label: Release Time
-      hint: null
+      name: release_authorization
+      label: Release Authorized By
+      hint: Enter the name of the supervisor or manager who approved this release.
       type: text
       options: []
       required: false
     - id: 11
-      name: recipient_email
-      label: Recipient Email
-      hint: null
-      type: text
-      options: []
+      name: release_status
+      label: Release Status
+      hint: Choose the current status of this release request.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Released
+      - Cancelled
       required: false
     - id: 12
-      name: recipient_phone
-      label: Recipient Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: release_form_status
-      label: Release Form Status
-      hint: null
+      name: release_notes
+      label: Release Notes
+      hint: Add any extra instructions for the warehouse or logistics team handling the release.
       type: text
       options: []
       required: false

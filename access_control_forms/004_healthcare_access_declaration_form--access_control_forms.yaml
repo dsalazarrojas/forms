@@ -1,204 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: healthcare_access_declaration_form
+    title: Healthcare Facility Access Declaration
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: declarant_name
+      label: Full Name
+      hint: Your full legal name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: access_needs
-      label: Access Needs
-      hint: null
+      name: declarant_role
+      label: Your Role
+      hint: Choose the option that best describes your relationship to this visit.
       type: select_one
       options:
-      - Allergy
-      - Medication
-      - Condition
+      - Patient
+      - Visitor
+      - Staff
+      - Contractor
+      - Caregiver
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Phone Number
+      hint: Mobile number where you can be reached during this visit.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: insurance_info
-      label: Insurance Info
-      hint: null
-      type: select_multiple
-      options:
-      - Insurance Company A
-      - Insurance Company B
-      - Insurance Company C
+      name: contact_email
+      label: Email Address
+      hint: Email for visit confirmation and follow-up if needed.
+      type: email
+      options: []
       required: false
     - id: 5
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: facility_area
+      label: Facility or Area to Be Accessed
+      hint: 'Example: General ward, maternity, ICU waiting area, or outpatient clinic.'
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: healthcare_provider
-      label: Healthcare Provider
-      hint: null
+      name: access_date
+      label: Date of Access
+      hint: Date you intend to enter the facility.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: patient_visited
+      label: Patient Being Visited (If Applicable)
+      hint: Name of the patient you are visiting. Leave blank if you are the patient.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: medical_facility
-      label: Medical Facility
-      hint: null
-      type: select_one
-      options:
-      - Facility A
-      - Facility B
-      - Facility C
       required: false
     - id: 8
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: health_declaration
+      label: Health Screening Declaration
+      hint: Confirm you have no fever, contagious symptoms, or recent exposure that would require postponing the visit per posted facility policy.
+      type: select_one
+      options:
+      - I have no symptoms or recent exposure and am cleared to enter
+      - I have symptoms or exposure and request guidance from staff
+      required: true
     - id: 9
-      name: next_of_contact
-      label: Next of Contact
-      hint: null
+      name: access_needs
+      label: Accessibility or Support Needs
+      hint: Any mobility, sensory, or language support you need while on site. Write "none" if not needed.
       type: text
       options: []
       required: false
     - id: 10
-      name: healthcare_coordinator
-      label: Healthcare Coordinator
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name, relationship, and phone of someone to contact in an emergency during your visit.
       type: text
       options: []
       required: false
     - id: 11
-      name: medical_record
-      label: Medical Record
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: medical_record_number
-      label: Medical Record Number
-      hint: null
+      name: declaration_confirm
+      label: Declaration and Consent
+      hint: By typing your full name, you confirm the information is true and you agree to follow facility access and infection-control rules.
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: insurance_plan
-      label: Insurance Plan
-      hint: null
-      type: select_one
-      options:
-      - Plan A
-      - Plan B
-      - Plan C
-      required: false
-    - id: 14
-      name: insurance_group
-      label: Insurance Group
-      hint: null
-      type: select_multiple
-      options:
-      - Group A
-      - Group B
-      - Group C
-      required: false
-    - id: 15
-      name: coverage_start
-      label: Coverage Start
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: coverage_end
-      label: Coverage End
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Credit
-      - Debit
-      required: true
-    - id: 18
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Pending
-      - Closed
-      required: false
-    - id: 19
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: payment_frequency
-      label: Payment Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
       options: []
       required: true
-    - id: 22
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Bank Draft
-      - Bank Transfer
-      - Credit
-      required: false
-    - id: 23
-      name: note
-      label: Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false

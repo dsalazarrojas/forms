@@ -1,149 +1,139 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Internship Sponsor Application Form
     pages:
     - id: 1
-      name: sponsor_name
-      label: Sponsor Name
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Your full name, as the person applying for internship sponsorship.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: sponsor_email
-      label: Email
-      hint: null
+      name: applicant_email
+      label: Applicant Email
+      hint: Where the sponsorship decision and updates will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: sponsor_phone
-      label: Phone
-      hint: null
+      name: applicant_phone
+      label: Applicant Phone
+      hint: A phone number where the program can reach you.
       type: text
       options: []
       required: false
     - id: 4
       name: internship_start_date
       label: Internship Start Date
-      hint: null
+      hint: The date your internship is expected to begin.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: internship_end_date
       label: Internship End Date
-      hint: null
+      hint: The date your internship is expected to end.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: job_title
-      label: Job Title
-      hint: null
+      label: Internship Title
+      hint: The title of the internship you are seeking sponsorship for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: job_description
-      label: Job Description
-      hint: null
+      label: Internship Description
+      hint: Briefly describe the internship and your intended role and responsibilities.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: required_skills
-      label: Required Skills
-      hint: null
+      label: Skills You Can Offer
+      hint: Select every skill you have that is relevant to the internship.
       type: select_multiple
       options:
-      - Internship Sponsor Application Form
-      - Skill 1
-      - Skill 2
-      - Skill 3
-      - Skill 4
+      - Communication
+      - Research and analysis
+      - Programming
+      - Design
+      - Writing and editing
+      - Project management
+      - Data analysis
+      - Teamwork
+      - Other
       required: false
     - id: 9
-      name: preferred_communication_method
-      label: Preferred Communication Method
-      hint: null
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How you would prefer the program to contact you.
       type: select_one
       options:
       - Email
       - Phone
-      - In-person
-      required: false
+      - In person
+      required: true
     - id: 10
-      name: sponsor_location
-      label: Sponsor Location
-      hint: null
+      name: sponsor_organization
+      label: Sponsoring Organization
+      hint: The company or organization that would sponsor the internship.
       type: text
       options: []
       required: false
     - id: 11
-      name: sponsor_type
-      label: Sponsor Type
-      hint: null
+      name: sponsor_location
+      label: Sponsoring Organization Location
+      hint: The city and country where the sponsoring organization is based.
       type: text
       options: []
       required: false
     - id: 12
-      name: sponsor_experience
-      label: Sponsor Experience
-      hint: null
-      type: number
-      options: []
+      name: sponsor_type
+      label: Sponsor Type
+      hint: Select the type of organization offering the sponsorship.
+      type: select_one
+      options:
+      - Company
+      - Non-profit
+      - Government agency
+      - Educational institution
+      - Individual
+      - Other
       required: false
     - id: 13
-      name: job_opening_id
-      label: Job Opening ID
-      hint: null
-      type: number
+      name: sponsor_website
+      label: Sponsor Website
+      hint: The website of the sponsoring organization, if available.
+      type: text
       options: []
       required: false
     - id: 14
-      name: sponsor_name
-      label: Sponsor Name
-      hint: null
-      type: select_one
-      options:
-      - Sponsor 1
-      - Sponsor 2
-      - Sponsor 3
-      required: true
+      name: prior_experience_years
+      label: Prior Experience With Sponsor
+      hint: How many years of prior experience, if any, you have with this sponsor.
+      type: number
+      options: []
+      required: false
     - id: 15
-      name: sponsor_company
-      label: Sponsor Company
-      hint: null
+      name: motivation_statement
+      label: Motivation Statement
+      hint: Briefly explain why you are applying for this internship sponsorship.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: sponsor_website
-      label: Sponsor Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: sponsor_logo
-      label: Sponsor Logo
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: sponsor_phone
-      label: Sponsor Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: sponsor_email
-      label: Sponsor Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true

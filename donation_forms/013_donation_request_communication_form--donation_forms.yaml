@@ -1,57 +1,58 @@
 inputSchema:
   type: object
   properties:
-    title: donation_request_communication_form
+    title: Donation Request Communication Form
     pages:
     - id: 1
-      name: name
-      label: name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name, so we know who is submitting the request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: organization_name
+      label: Organization Name
+      hint: The organization you are requesting a donation for or on behalf of, if any.
+      type: text
       options: []
       required: false
     - id: 3
-      name: message
-      label: message
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Where we should reply about your donation request.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: name
-      label: name
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional - a number to reach you if email is not answered.
       type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: phone
-      hint: null
+      name: message
+      label: Message
+      hint: Describe your donation request, including how the funds will be used.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: donation_amount
-      label: donation_amount
-      hint: null
+      label: Donation Amount Requested
+      hint: The amount you are requesting, in your local currency.
       type: number
       options: []
       required: false
     - id: 7
       name: donation_frequency
-      label: donation_frequency
-      hint: null
+      label: Donation Frequency
+      hint: Whether you are requesting a one-time gift or a recurring contribution.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - One-Time
+      - Monthly
+      - Quarterly
+      - Annually
       required: false

@@ -4,193 +4,129 @@ inputSchema:
     title: Shift Handover Checklist
     pages:
     - id: 1
-      name: shift_handover_checklist
-      label: Shift Handover Checklist
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: handover_date
+      label: Handover Date
+      hint: The date the shift handover takes place.
+      type: date
+      options: []
+      required: true
     - id: 2
-      name: actions_taken
-      label: Actions Taken
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: next_shift_employee
-      label: Next Shift Employee
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
       name: shift_start_time
       label: Shift Start Time
-      hint: null
+      hint: When the outgoing shift began.
       type: time
       options: []
-      required: false
-    - id: 6
-      name: expected_end_time
-      label: Expected End Time
-      hint: null
+      required: true
+    - id: 3
+      name: shift_end_time
+      label: Shift End Time
+      hint: When the outgoing shift ends.
       type: time
+      options: []
+      required: true
+    - id: 4
+      name: outgoing_employee
+      label: Outgoing Employee
+      hint: Name of the employee finishing the shift.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: incoming_employee
+      label: Incoming Employee
+      hint: Name of the employee starting the next shift.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: supervisor_name
+      label: Supervisor On Duty
+      hint: Supervisor who oversaw the shift and the handover, if one was on duty.
+      type: text
       options: []
       required: false
     - id: 7
-      name: actual_end_time
-      label: Actual End Time
-      hint: null
-      type: time
+      name: tasks_completed
+      label: Tasks Completed
+      hint: Select all tasks that were completed during the shift.
+      type: select_multiple
+      options:
+      - Production or service target met
+      - Equipment and premises checked
+      - Stock and materials counted
+      - Logs and reports completed
+      - Cleaning completed
+      - Other - see notes
+      required: true
+    - id: 8
+      name: incidents_occurred
+      label: Incidents or Issues
+      hint: Did any incident, near-miss, or equipment issue occur during this shift?
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes - described below'
+      required: true
+    - id: 9
+      name: incident_details
+      label: Incident Details
+      hint: Describe any incidents, near-misses, or issues, and what was done about them.
+      type: text
       options: []
       required: false
-    - id: 8
-      name: shift_duration
-      label: Shift Duration
-      hint: null
+    - id: 10
+      name: pending_items
+      label: Pending Items for Next Shift
+      hint: Anything still open that the next shift must follow up on.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: equipment_status
+      label: Equipment Status
+      hint: Overall status of key equipment at handover.
+      type: select_one
+      options:
+      - Normal
+      - Needs Attention
+      - Out of Service
+      required: true
+    - id: 12
+      name: incoming_employee_confirmation
+      label: Incoming Employee Confirmation
+      hint: Confirm that the incoming employee received the handover briefing and understands the pending items.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 9
-      name: shift_start_date
-      label: Shift Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: expected_shift_end_date
-      label: Expected Shift End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: actual_shift_end_date
-      label: Actual Shift End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: next_shift_start_time
-      label: Next Shift Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 13
-      name: next_shift_end_time
-      label: Next Shift End Time
-      hint: null
-      type: time
+      name: incoming_employee_comments
+      label: Incoming Employee Comments
+      hint: Questions, concerns, or clarifications from the incoming employee after the briefing.
+      type: text
       options: []
       required: false
     - id: 14
-      name: next_shift_duration
-      label: Next Shift Duration
-      hint: null
+      name: supervisor_confirmation
+      label: Supervisor Sign-Off
+      hint: Confirm that the supervisor reviewed the handover and agrees it was completed correctly.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 15
-      name: comments
-      label: Comments
-      hint: null
+      name: supervisor_comments
+      label: Supervisor Comments
+      hint: Any comments from the supervisor about the shift or the handover.
       type: text
       options: []
       required: false
     - id: 16
-      name: next_shift_employee_comments
-      label: Next Shift Employee Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: employee_confirmation
-      label: Employee Confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: employee_confirmation_comments
-      label: Employee Confirmation Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: next_shift_employee
-      label: Next Shift Employee
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: next_shift_supervisor
-      label: Next Shift Supervisor
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: next_shift_supervisor_comments
-      label: Next Shift Supervisor Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: shift_supervisor_confirmation
-      label: Shift Supervisor Confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: shift_supervisor_comments
-      label: Shift Supervisor Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: handover_notes
       label: Handover Notes
-      hint: null
+      hint: Any other notes to keep on record for this handover.
       type: text
-      options: []
-      required: false
-    - id: 25
-      name: completed_by
-      label: Completed By
-      hint: null
-      type: email
       options: []
       required: false

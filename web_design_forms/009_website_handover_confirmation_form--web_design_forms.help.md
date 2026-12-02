@@ -1,39 +1,33 @@
 # Website Handover Confirmation Form - Help Guide
+
 ## Purpose
-The Website Handover Confirmation Form is a collection of fields to gather information about website handovers from a designer to a client. This form is used to ensure that all details are captured and that the handover process is properly documented.
+This form creates a shared written record that a website has moved from designer to client. It is used by freelance designers, agencies, and clients at site launch or account transfer to confirm what was delivered, where it is hosted, and who is responsible going forward. Both parties complete and retain a copy to prevent later disputes about scope or access.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-*   Fill out each field according to your role: designer, client, or team manager.
-*   Make sure to fill out all fields that are marked as required.
-*   Use the notes fields to add any additional information that is not captured in the other fields.
-*   Review your answers carefully before submitting the form.
+Enter the live website URL, transfer date and time, and the method used to hand over access. Add client and designer names and emails, then record hosting and domain details from your provider. Select the site status, check deliverables confirmed, describe next steps and the support window, add any outstanding comments, and have both client and designer select their confirmations.
 
 ## Field-by-Field Explanation
+* **Website URL** (`website_url`, text, required): Canonical URL being transferred, e.g. https://example.com.
+* **Transfer Date** (`transfer_date`, date, required): Day ownership and edit rights moved to the client.
+* **Transfer Time** (`transfer_time`, time, optional): Approximate time for audit purposes.
+* **Transfer Method** (`transfer_method`, select one, required): How access changed hands — CMS ownership transfer, registrar move, hosting handover, secure credential share, or other.
+* **Client Name** (`client_name`, text, required): Person now responsible for content, renewals, and permissions.
+* **Client Email** (`client_email`, email, required): Address where final files, logins, and documentation were sent — use a monitored inbox.
+* **Client Phone** (`client_phone`, text, optional): Optional escalation number for the first weeks after launch.
+* **Designer Name** (`designer_name`, text, required): Individual or studio handing over the site.
+* **Designer Email** (`designer_email`, email, optional): Contact for contracted post-handover support.
+* **Hosting Details** (`hosting_details`, text, optional): Host name, plan, renewal date, or a pointer to where those details are documented.
+* **Domain And DNS Details** (`domain_details`, text, optional): Registrar, expiry, and any DNS records the client must not change.
+* **Website Status At Handover** (`website_status`, select one, required): Live and verified, live with minor issues, staging awaiting review, or offline pending publish.
+* **Deliverables Confirmed** (`deliverables_confirmed`, select multiple, optional): Check source files, admin credentials, domain access, analytics, and training as applicable.
+* **Next Steps and Support Window** (`next_steps`, text, optional): Maintenance plan, renewal responsibilities, support hours, and response expectations.
+* **Additional Comments** (`additional_comments`, text, optional): Known bugs, pending content, or follow-up tasks both parties have acknowledged.
+* **Client Confirmation** (`client_confirmation`, select one, required): Client either confirms acceptance or flags that questions remain before accepting.
+* **Designer Confirmation** (`designer_confirmation`, select one, required): Designer either confirms all agreed deliverables are provided or notes that handover is incomplete.
 
-* **Website Handover Confirmation** (<website_handover_confirmation_form>, text, required): Enter a brief confirmation that the handover has occurred.
-* **Client Confirmation** (<client_confirmation>, select_multiple, optional): Select 'Yes' to confirm that the client has confirmed the handover or 'No' to indicate that the client has not confirmed yet.
-* **Designer Confirmation** (<designer_confirmation>, select_one, optional): Select 'Yes' to confirm that the designer has confirmed the handover or 'No' to indicate that the designer has not confirmed yet.
-* **Transfer Date** (<transfer_date, date, optional): Enter the date when the website transfer was confirmed.
-* **Transfer Time** (<transfer_time, time, optional): Enter the time when the website transfer was confirmed.
-* **Transfer Method** (<transfer_method, select_one, optional): Select how the website transfer was done (this field is not used in the provided YAML).
-* **Transfer Details** (<transfer_details, note, optional): Enter any additional details about the website transfer.
-* **Comments** (<comments, text, optional): Enter any comments about the handover process.
-* **Email Address** (<email_address, email, optional): Enter your email address.
-* **Phone Number** (<phone_number, text, optional): Enter your phone number.
-* **Website URL** (<website_url, text, optional): Enter the URL of the website that was transferred.
-* **Client Name** (<client_name, text, optional): Enter your client's name.
-* **Client Email** (<client_email, email, optional): Enter your client's email address.
-* **Client Phone** (<client_phone, text, optional): Enter your client's phone number.
-* **Client Website** (<client_website, text, optional): Enter your client's website URL.
-* **Designer Name** (<designer_name, text, optional): Enter the name of the designer who handed over the website.
-* **Designer Email** (<designer_email, email, optional): Enter the email address of the designer who handed over the website.
-* **Designer Phone** (<designer_phone, text, optional): Enter the phone number of the designer who handed over the website.
-* **Designer Website** (<designer_website, text, optional): Enter the website URL of the designer who handed over the website.
-* **Website Status** (<website_status, select_one, optional): Select the status of the website (Active or Inactive).
-* **New Website URL** (<new_website_url, text, optional): Enter the URL of the new website.
-* **New Domain** (<new_domain, text, optional): Enter the domain name of the new website.
-* **Hosting Details** (<hosting_details, note, optional): Enter any details about the website hosting.
-* **Next Steps** (<next_steps, note, optional): Enter any next steps that should be taken.
-* **Comments** (<comments, text, optional): Enter any comments about the handover process.
+## Before publishing
+Customize hosting, domain, and support language to your actual contract — do not promise unlimited fixes, uptime, or security guarantees beyond what you deliver. Send credentials via a password manager or other secure channel, never in the form itself or by plain email, and instruct the client to change and store them securely. Add your data-processing terms if analytics or user data transfers with the site, and note domain and hosting renewal ownership so the client does not lose the domain. Both parties should keep a PDF export of this confirmation with timestamps.
+
+## Tips
+* Verify the site loads on the client's network and credentials work before either party confirms.
+* List excluded items explicitly in comments so scope is unambiguous after handover.

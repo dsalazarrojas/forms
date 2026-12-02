@@ -4,185 +4,117 @@ inputSchema:
     title: Graphic Designer Referral Form
     pages:
     - id: 1
-      name: graphic_designer_referral_form_title
-      label: Graphic Designer Referral Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: graphic_designer_referral_form_name
+      name: referrer_name
       label: Your Name
-      hint: null
+      hint: Enter your full name as the person making the referral
       type: text
       options: []
       required: true
-    - id: 3
-      name: graphic_designer_referral_form_email
-      label: Email
-      hint: null
+    - id: 2
+      name: referrer_email
+      label: Your Email
+      hint: Enter your email so we can follow up about the referral
       type: email
       options: []
       required: true
+    - id: 3
+      name: referrer_phone
+      label: Your Phone
+      hint: Enter your phone number, if you are willing to be contacted
+      type: text
+      options: []
+      required: false
     - id: 4
-      name: graphic_designer_referral_form_phone
-      label: Phone
-      hint: null
+      name: referrer_company
+      label: Your Company or Organization
+      hint: Enter your company name or leave blank if independent
       type: text
       options: []
       required: false
     - id: 5
-      name: graphic_designer_referral_form_company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: relationship_to_designer
+      label: Relationship to Designer
+      hint: Select how you know the designer
+      type: select_one
+      options:
+      - Former Client
+      - Former Colleague or Manager
+      - Fellow Designer
+      - Friend or Family
+      - Other
+      required: true
     - id: 6
-      name: graphic_designer_referral_form_job_title
-      label: Job Title
-      hint: null
+      name: designer_name
+      label: Designer Name
+      hint: Enter the full name of the graphic designer you are referring
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: graphic_designer_referral_form_position
-      label: Position
-      hint: null
-      type: text
+      name: designer_email
+      label: Designer Email
+      hint: Enter the designer's email, if you have permission to share it
+      type: email
       options: []
       required: false
     - id: 8
-      name: graphic_designer_referral_form_industry
-      label: Industry
-      hint: null
+      name: designer_phone
+      label: Designer Phone
+      hint: Enter the designer's phone number, if you have permission to share it
       type: text
       options: []
       required: false
     - id: 9
-      name: graphic_designer_referral_form_job_type
-      label: Job Type
-      hint: null
-      type: select_one
-      options:
-      - Graphic Designer
-      - Web Designer
-      - UI/UX Designer
-      required: true
-    - id: 10
-      name: graphic_designer_referral_form_referral_date
-      label: Referral Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: graphic_designer_referral_form_recommendation
-      label: Recommendation
-      hint: null
-      type: note
+      name: designer_portfolio
+      label: Portfolio or Website
+      hint: Enter the URL for the designer's portfolio or website
+      type: text
       options: []
       required: false
+    - id: 10
+      name: designer_specialty
+      label: Designer Specialty
+      hint: Select the area that best describes their work
+      type: select_one
+      options:
+      - Brand and Identity
+      - Web and Digital
+      - Illustration
+      - Print and Editorial
+      - UI/UX
+      - Motion or Animation
+      - Generalist
+      required: false
+    - id: 11
+      name: recommendation_strength
+      label: How strongly do you recommend this designer?
+      hint: Choose the level that matches your experience
+      type: select_one
+      options:
+      - Highly recommend — exceptional work
+      - Recommend — strong work with minor caveats
+      - Recommend with reservations
+      required: true
     - id: 12
-      name: graphic_designer_referral_form_referral_name
-      label: Referral Name
-      hint: null
+      name: referral_message
+      label: Referral Message
+      hint: Describe the designer's strengths, projects, and why you recommend them
       type: text
       options: []
       required: true
     - id: 13
-      name: graphic_designer_referral_form_referral_title
-      label: Referral Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: graphic_designer_referral_form_company
-      label: Referral Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: graphic_designer_referral_form_phone
-      label: Referral Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: graphic_designer_referral_form_website
-      label: Referral Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: graphic_designer_referral_form_referral_message
-      label: Referral Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: graphic_designer_referral_form_referral_signature
-      label: Referral Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: graphic_designer_referral_form_referral_notes
-      label: Referral Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: graphic_designer_referral_form_referral_date_time
-      label: Referral Date-Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: graphic_designer_referral_form_referral_time
-      label: Referral Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: graphic_designer_referral_form_referral_status
-      label: Referral Status
-      hint: null
+      name: permission_to_share
+      label: Permission to Share Your Referral
+      hint: Confirm the designer knows you are referring them and you may be contacted
       type: select_one
       options:
-      - Pending
-      - In Progress
-      - Completed
+      - Yes, I have permission and may be contacted
+      - I have not yet confirmed with the designer
       required: true
-    - id: 23
-      name: graphic_designer_referral_form_referral_comments
-      label: Referral Comments
-      hint: null
-      type: text
+    - id: 14
+      name: referral_date
+      label: Referral Date
+      hint: Select today's date
+      type: date
       options: []
-      required: false
-    - id: 24
-      name: graphic_designer_referral_form_referral_date_time_ending
-      label: Referral Date-Time Ending
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: graphic_designer_referral_form_referral_submit
-      label: Referral Submit
-      hint: null
-      type: select_one
-      options:
-      - Submit
-      - Cancel
       required: true

@@ -4,183 +4,90 @@ inputSchema:
     title: Plant Operations Leadership Forum Registration
     pages:
     - id: 1
-      name: session_details
+      name: attendee_name
+      label: Attendee Name
+      hint: Enter your full name as you would like it to appear on your registration badge.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: attendee_email
+      label: Attendee Email
+      hint: We will send your confirmation, schedule, and forum updates to this email.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: attendee_company
+      label: Attendee Company
+      hint: Enter the name of the company or plant you represent.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: attendee_job_title
+      label: Attendee Job Title
+      hint: Enter your current job title so we can tailor the sessions to your role.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: attendee_phone
+      label: Attendee Phone
+      hint: Optional. Enter a phone number in case we need to reach you about last-minute schedule changes.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: session_interests
       label: Session Interests
-      hint: null
+      hint: Select the topic tracks you are most interested in attending.
       type: select_multiple
       options:
       - Agriculture
       - Energy
       - Environment
-      required: false
-    - id: 2
-      name: attendee_details
-      label: Attendee Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
+      - Safety
+      - Workforce Development
+      required: true
+    - id: 7
+      name: attendance_type
+      label: Attendance Type
+      hint: Select whether you will attend the forum in person or virtually.
+      type: select_one
+      options:
+      - In person
+      - Virtual
+      required: true
+    - id: 8
       name: accessibility_needs
       label: Accessibility Needs
-      hint: null
+      hint: Select any accommodation you will need to participate fully. If you need something else, choose Other and describe it below.
       type: select_one
       options:
       - Audio/Visual Assistance
       - Wheelchair Accessible
       - Other
-      required: false
-    - id: 4
-      name: attendee_name
-      label: Attendee Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: attendee_email
-      label: Attendee Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 6
-      name: attendee_company
-      label: Attendee Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: attendee_job_title
-      label: Attendee Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: attendee_phone
-      label: Attendee Phone
-      hint: null
-      type: text
-      options: []
+      - No accommodation needed
       required: false
     - id: 9
-      name: session_date
-      label: Session Date
-      hint: null
-      type: date
+      name: accessibility_other
+      label: Accessibility Details
+      hint: If you selected Other, describe the accommodation you need.
+      type: text
       options: []
       required: false
     - id: 10
-      name: session_time
-      label: Session Time
-      hint: null
-      type: time
+      name: dietary_needs
+      label: Dietary Needs
+      hint: Optional. Let us know about any dietary requirements for forum meals.
+      type: text
       options: []
       required: false
     - id: 11
-      name: session_duration
-      label: Session Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: note
-      label: Note
-      hint: Any additional notes?
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: note
-      label: Note
-      hint: Additional note
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: note
-      label: Note
-      hint: Any additional notes?
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: note
-      label: Note
-      hint: Notes?
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: note
-      label: Note
-      hint: Notes?
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: note
-      label: Note
-      hint: Additional Notes?
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: Note
-      hint: Any Additional Notes?
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note
-      label: Note
-      hint: Note?
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: Note
-      hint: Notes
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Add anything else the forum organizers should know about your registration.
       type: note
       options: []
       required: false

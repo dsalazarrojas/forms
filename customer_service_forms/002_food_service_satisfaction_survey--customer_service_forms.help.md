@@ -1,48 +1,37 @@
-The form "food_service_satisfaction_survey" is designed to collect feedback from customers about their experience with a food service. The form is part of a quality control process to ensure that the food service meets customer expectations and standards. This form should be used to gather feedback on the quality of the food, service, and overall experience.
+# Food Service Customer Satisfaction Survey - Help Guide
 
-## food_service_satisfaction_survey - Help Guide
 ## Purpose
-The "food_service_satisfaction_survey" form is used to collect feedback from customers on their experience with the food service. This form is part of the quality control process to ensure that the food service meets customer expectations and standards.
+
+This survey gathers diner feedback on a food service operation — the quality, appearance, and temperature of the food, plus service speed and staff attitude. It is filled out by customers at the end of their visit or meal, and results feed the operation's quality reviews. It takes under two minutes, and only three questions are required.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Answer the questions honestly and to the best of your ability.
-2. Select the relevant options that reflect your experience with the food service.
-3. Make sure to complete all required fields marked with an asterisk (\*) as they are necessary to ensure that your feedback is processed correctly.
+1. Rate food quality and appearance using the four-point scale.
+2. Rate service quality (required) and tell us whether your food arrived at the right temperature.
+3. Give your view on value for money.
+4. Rate staff attitude (required) and your overall satisfaction (required).
+5. Add any comments in your own words — specific details are the most useful.
 
 ## Field-by-Field Explanation
 
-* **Food Service Survey** (`food_service_survey`, text, optional): This field is a general question where you can provide any comments or feedback about your experience with the food service.
-* **Food Quality** (`food_quality`, select_one, optional): Select an option that best describes the quality of the food you received. The options are:
-	+ Excellent
-	+ Good
-	+ Fair
-	+ Poor
-* **Food Appearance** (`food_appearance`, select_multiple, optional): Select one or more options that best describe the appearance of the food you received. The options are:
-	+ Excellent
-	+ Good
-	+ Fair
-	+ Poor
-* **Service Quality** (`service_quality`, select_one, required\*): Select an option that best describes the quality of the service you received. The options are:
-	+ Excellent
-	+ Good
-	+ Fair
-	+ Poor
-* **Food Temperature** (`food_temperature`, number, optional): This field is for you to input the temperature of the food you received. Please note that you should enter a numerical value.
-* **Food Price** (`food_price`, number, optional): This field is for you to input the price of the food you received. Please note that you should enter a numerical value.
-* **Service Attitude** (`service_attitude`, select_one, required\*): Select an option that best describes the attitude of the service staff you interacted with. The options are:
-	+ Positive
-	+ Neutral
-	+ Negative
-* **Overall Satisfaction** (`overall_satisfaction`, select_one, required\*): Select an option that best describes your overall satisfaction with the food service. The options are:
-	+ Excellent
-	+ Good
-	+ Fair
-	+ Poor
+* **Additional Comments** (text): Open feedback — favorites, problems, suggestions.
+* **Food Quality** (select_one): Taste and freshness, from Excellent to Poor.
+* **Food Appearance** (select_one): Presentation when it reached you, from Excellent to Poor.
+* **Service Quality** (select_one, required): Order speed and accuracy, from Excellent to Poor.
+* **Food Temperature When Served** (select_one): Just right, lukewarm, cold-when-it-should-be-hot, or not applicable.
+* **Value for Money** (select_one): Price versus portion and quality.
+* **Staff Attitude** (select_one, required): Positive, neutral, or negative.
+* **Overall Satisfaction** (select_one, required): Your bottom-line rating of the visit.
 
 ## Tips
 
-* Make sure to answer all required fields as they are necessary for processing your feedback correctly.
-* You can provide additional comments or feedback in the "Food Service Survey" field.
-* If you have any further questions or concerns, please contact the food service staff.
+* Rate each aspect separately — great food served slowly should show that split clearly.
+* Mention what you ordered in the comments; "the fish was cold" is actionable, "food was cold" is not.
+* If something went wrong and you'd like a response, say so in the comments and include your contact details there.
+
+## Before publishing
+
+- Post the survey where customers actually finish their meals (table cards, receipt QR code) and keep it under two minutes or completion rates collapse.
+- Any comment mentioning food safety — illness, foreign objects, allergen mistakes — must be routed to a manager immediately, not left in a weekly report queue; make that routing explicit before launch.
+- Decide whether responses are anonymous; if you want follow-up capability, ask for contact details in the comments field rather than adding required identity fields.
+- Review results weekly with kitchen and floor staff together — appearance complaints usually belong to one team, temperature to the other.

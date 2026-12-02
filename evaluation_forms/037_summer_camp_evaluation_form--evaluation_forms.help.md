@@ -1,36 +1,48 @@
-# summer_camp_evaluation_form - Help Guide
+# Summer Camp Parent Evaluation Survey Form - Help Guide
+
 ## Purpose
-The summer camp evaluation form is designed to gather feedback and ratings from parents or guardians on their child's experience at the summer camp. This feedback is essential for the camp administrators to evaluate and improve the program.
+Parents and guardians complete this survey after their child finishes a summer camp session, rating the program, camper community, counselors, food, facilities, and value for money. It also captures the child's experience as reported at home, an overall verdict, and whether the family would recommend the camp to others. Camp directors use these results each season to adjust programming, staff training, and budgets, and to spot problems while they are still fixable. The form takes about five minutes and can be completed anonymously if you skip the contact fields.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review each field carefully and ensure you have the necessary information to answer each question accurately.
-2. For the rating fields (Program Quality, Fellow Campers, Counselors, Food, Facilities, Program Value, and Worth Attending), select one of the options provided:
-	* High: Excellent, met expectations
-	* Medium: Good, average
-	* Low: Fair, not met expectations
-	* Poor: Very poor, not recommended
-3. For the open-ended fields (Participant Feedback and Additional Comments), provide your honest feedback on your child's experience at the camp.
-4. For the contact information fields (Contact Information, First Name, Last Name, and Phone), enter your contact information if you would like to be contacted for further questions or clarification.
+Start by telling us which session your child attended, then work through the ratings — three are required (Program Quality, Overall Experience, and Would You Recommend) and the rest take seconds. The open-text fields matter most: your description of your child's experience often says more than any rating. Contact details are optional; leave them blank unless you want a direct reply.
 
 ## Field-by-Field Explanation
 
-* **Summer Camp Form** (Page 1)
-	+ **Participant Feedback**: Provide your general feedback on your child's experience at the camp. This could include positive or negative comments, suggestions, or areas for improvement.
-* **Participant Feedback**: This field allows you to share any feedback or comments about your child's experience at the camp. Keep it concise and clear, and avoid repeating information already provided in other fields.
-* **Rating - Program Quality**: Rate the quality of the summer camp program.
-* **Rating - Fellow Campers**: Rate the quality of the interactions and relationships between campers.
-* **Rating - Counselors**: Rate the quality of the camp counselors.
-* **Rating - Food**: Rate the quality of the food provided at the camp.
-* **Rating - Facilities**: Rate the quality of the camp facilities.
-* **Rating - Program Value**: Rate the overall value of the program.
-* **Rating - Worth Attending**: Rate how likely you would recommend the camp to others.
-* **Rating - Would Recommend**: Rate how likely you would recommend the camp to others.
-* **Additional Comments**: Provide any additional comments or suggestions for improvement.
-* **Contact Information**: If you would like to be contacted for further questions or clarification, enter your contact information here.
-* **First Name**: Enter your first name.
-* **Last Name**: Enter your last name.
-* **Phone**: Enter your phone number.
+* **Which Camp Session Did Your Child Attend?**
+	+ (`summer_camp_form`, text, optional): Enter the session name or dates, for example July Two-Week Overnight or Week 3 Day Camp.
+* **Your Child's Experience In Their Own Words**
+	+ (`participant_feedback`, text, optional): Describe how your child talked about camp - highlights, low points, and anything that changed at home afterward.
+* **Rate The Program Quality** *(required)*
+	+ (`rating_program_quality`, select_one, required): Consider activities, scheduling, and age-appropriateness: Excellent, Good, Fair, or Poor.
+* **Rate The Camper Community**
+	+ (`rating_fellow_campers`, select_one, optional): Consider how welcome and included your child felt: Excellent, Good, Fair, or Poor.
+* **Rate The Counselors**
+	+ (`rating_counselors`, select_one, optional): Consider supervision, warmth, fairness, and problem handling: Excellent, Good, Fair, or Poor.
+* **Rate The Food**
+	+ (`rating_food`, select_one, optional): Consider meals and snacks, including allergy accommodations: Excellent, Good, Fair, or Poor.
+* **Rate The Facilities**
+	+ (`rating_facilities`, select_one, optional): Consider sleeping areas, bathrooms, activity spaces, and cleanliness: Excellent, Good, Fair, or Poor.
+* **Rate The Value For Money**
+	+ (`rating_program_value`, select_one, optional): Considering the fee paid, judge whether your child got their money's worth: Excellent, Good, Fair, or Poor.
+* **Rate The Overall Experience** *(required)*
+	+ (`rating_worth_attending`, select_one, required): Your bottom-line judgment of the whole session: Excellent, Good, Fair, or Poor.
+* **Would You Recommend This Camp?** *(required)*
+	+ (`rating_would_recommend`, select_one, required): Answer as you would if another parent asked directly: Definitely Recommend, Probably Recommend, Probably Not, or Definitely Not.
+* **Additional Comments Or Suggestions**
+	+ (`additional_comments`, text, optional): Specific incidents, staff shout-outs, or changes you want next season.
+* **Your Email**
+	+ (`contact_info`, email, optional): Only needed if you would like the camp director to follow up with you.
+* **First Name**
+	+ (`contact_first_name`, text, optional): The parent or guardian's first name for replies.
+* **Last Name**
+	+ (`contact_last_name`, text, optional): The parent or guardian's last name.
+* **Phone Number**
+	+ (`phone`, text, optional): Provide only if you prefer a call over email.
 
-Note: If a field is not filled out, it will not be submitted as part of the form.
+## Tips
+- Answer from your child's account of events, not just drop-off impressions — both perspectives are welcome in the comments.
+- If something went wrong for your child, say so plainly in Additional Comments; specific reports get specific follow-up.
+- Ratings feed season summaries, so honest middling scores are more useful than polite perfect ones.
+
+## Before Publishing
+Send this within one week of session close while families still remember specifics, and state clearly whether responses are anonymous (they are whenever contact fields are left empty). Because feedback concerns minors, do not ask parents to submit children's personal details here beyond first names in free text, and store submissions where only program leadership can access them. If you plan to quote comments in brochures or on the website, obtain written permission from the parent first. Finally, close the loop: publish a short "you said, we changed" summary to participating families after each season, which raises response rates far more than any reminder email.

@@ -1,120 +1,41 @@
 # Durable Power Of Attorney Form - Help Guide
+
 ## Purpose
-This form is used to grant power of attorney to a designated individual or entity to manage your financial and medical affairs. By filling out this form, you will be authorizing someone to make decisions on your behalf and act as your representative in certain situations.
+This form collects the details needed to prepare a durable power of attorney, which lets you (the grantor) appoint a trusted person (the attorney-in-fact) to manage your financial, legal, real-estate, or health care affairs. It is filled out by the grantor, usually with the help of the appointed person or an advisor, and it records the grantor's identity, the appointed agent's contact information, the powers being granted, and the witness and notary details required for execution.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
+To complete this form, follow these steps:
 
-1. Provide your personal details:
-	* First Name: Enter your first name.
-	* Last Name: Enter your last name.
-	* Address: Enter your current address.
-	* City: Enter the city where you reside.
-	* State: Enter the state where you reside.
-	* Zip: Enter your zip code.
-	* Date Of Birth: Enter your date of birth in the format mm/dd/yyyy.
-	* Relationship Status: Select your relationship status (Single, Married, Domestic Partnership, or Common Law Partnership).
-2. Identify your beneficiary:
-	* Name Of Beneficiary: Enter the name of the person or entity that will benefit from this power of attorney.
-3. Select your attorney:
-	* Name Of Attorney: Enter the name of the person or entity that you are granting power of attorney to.
-4. Confirm your contact information:
-	* Email: Enter your email address.
-	* Phone: Enter your phone number.
-5. Identify witnesses:
-	* Name Of Witness 1: Enter the name of the first witness who will verify your identity.
-	* Signature Of Witness 1: Have the witness sign their name in the provided space.
-	* Name Of Witness 2: Enter the name of the second witness who will verify your identity.
-	* Signature Of Witness 2: Have the witness sign their name in the provided space.
-6. Confirm the document details:
-	* Date: Enter the date you are signing this document.
-	* Time: Enter the time you are signing this document.
-	* Document Version: Enter the version number of this document.
-	* Document Status: Select the status of this document (Draft, Published, Rejected, or Archived).
-	* Document Number: Enter a unique number for this document.
-	* Document Signed By: Enter the name of the person who signed this document.
-	* Date Of Signature: Enter the date you signed this document.
-	* Time Of Signature: Enter the time you signed this document.
-7. Finalize the document:
-	* Document Revision Date: Enter the date of any revisions made to this document.
-	* Document Revision Number: Enter the number of revisions made to this document.
-	* Document Revised By: Enter the name of the person who made any revisions.
-	* Document Approved By: Enter the name of the person who approved this document.
-	* Document Approved Date: Enter the date this document was approved.
-	* Document Approved Status: Select the status of this document (Approved, Draft, Rejected, or Archived).
-	* Document Version Number: Enter the version number of this document.
-	* Document Signed Date: Enter the date this document was signed.
-	* Document Signed By Name: Enter the name of the person who signed this document.
-	* Document Signed By Title: Enter the title of the person who signed this document.
-	* Document Revision Reason: Enter a reason for any revisions made to this document.
-	* Document Approved By Title: Enter the title of the person who approved this document.
-	* Document Signed By Name Title: Enter the title of the person who signed this document.
-	* Date Of Signature Date: Enter the date you signed this document.
-	* Time Of Signature Time: Enter the time you signed this document.
-	* Document Signed By Issuer: Enter the name of the person who issued this document.
-	* Document Signed Date Issuer: Enter the date this document was issued.
-	* Document Signed By Issuer Title: Enter the title of the person who issued this document.
-	* Document Revision Reason Issuer: Enter a reason for any revisions made to this document by the issuer.
-	* Document Approved Status Issuer: Select the status of this document (Approved, Draft, Rejected, or Archived) by the issuer.
+1. Enter your personal details as the grantor: first name, last name, address, city, state, ZIP code, and date of birth.
+2. Provide the full name, address, email, and phone number of the attorney-in-fact you are appointing.
+3. Select the areas of authority you are granting in "Powers Granted", and describe each granted power in the accompanying document.
+4. Set the "Effective Date" and, if you want the authority to end, the "Expiration Date".
+5. Have two witnesses provide their names and sign for your signature. Include notary information if your state requires notarization.
+6. Record the "Date Signed" when you and your witnesses sign the document.
 
 ## Field-by-Field Explanation
 
-* **First Name**: Enter your first name.
-* **Last Name**: Enter your last name.
-* **Address**: Enter your current address.
-* **City**: Enter the city where you reside.
-* **State**: Enter the state where you reside.
-* **Zip**: Enter your zip code.
-* **Date Of Birth**: Enter your date of birth in the format mm/dd/yyyy.
-* **Relationship Status**: Select your relationship status (Single, Married, Domestic Partnership, or Common Law Partnership).
-* **Name Of Beneficiary**: Enter the name of the person or entity that will benefit from this power of attorney.
-* **Name Of Attorney**: Enter the name of the person or entity that you are granting power of attorney to.
-* **Email**: Enter your email address.
-* **Phone**: Enter your phone number.
-* **Document Signed By**: Enter the name of the person who signed this document.
-* **Date Of Signature**: Enter the date you signed this document.
-* **Time Of Signature**: Enter the time you signed this document.
-* **Name Of Witness 1**: Enter the name of the first witness who will verify your identity.
-* **Signature Of Witness 1**: Have the witness sign their name in the provided space.
-* **Name Of Witness 2**: Enter the name of the second witness who will verify your identity.
-* **Signature Of Witness 2**: Have the witness sign their name in the provided space.
-* **Name Of Witness 3**: Enter the name of the third witness who will verify your identity.
-* **Signature Of Witness 3**: Have the witness sign their name in the provided space.
-* **Name Of Witness 4**: Enter the name of the fourth witness who will verify your identity.
-* **Signature Of Witness 4**: Have the witness sign their name in the provided space.
-* **Date**: Enter the date you are signing this document.
-* **Time**: Enter the time you are signing this document.
-* **Document Version**: Enter the version number of this document.
-* **Document Status**: Select the status of this document (Draft, Published, Rejected, or Archived).
-* **Document Number**: Enter a unique number for this document.
-* **Document Signed By**: Enter the name of the person who signed this document.
-* **Date Of Signature**: Enter the date you signed this document.
-* **Time Of Signature**: Enter the time you signed this document.
-* **Document Revision Date**: Enter the date of any revisions made to this document.
-* **Document Revision Number**: Enter the number of revisions made to this document.
-* **Document Revised By**: Enter the name of the person who made any revisions.
-* **Document Approved By**: Enter the name of the person who approved this document.
-* **Document Approved Date**: Enter the date this document was approved.
-* **Document Approved Status**: Select the status of this document (Approved, Draft, Rejected, or Archived).
-* **Document Version Number**: Enter the version number of this document.
-* **Document Signed Date**: Enter the date this document was signed.
-* **Document Signed By Name**: Enter the name of the person who signed this document.
-* **Document Signed By Title**: Enter the title of the person who signed this document.
-* **Document Revision Reason**: Enter a reason for any revisions made to this document.
-* **Document Approved By Title**: Enter the title of the person who approved this document.
-* **Document Signed By Name Title**: Enter the title of the person who signed this document.
-* **Date Of Signature Date**: Enter the date you signed this document.
-* **Time Of Signature Time**: Enter the time you signed this document.
-* **Document Signed By Issuer**: Enter the name of the person who issued this document.
-* **Document Signed Date Issuer**: Enter the date this document was issued.
-* **Document Signed By Issuer Title**: Enter the title of the person who issued this document.
-* **Document Revision Reason Issuer**: Enter a reason for any revisions made to this document by the issuer.
-* **Document Approved Status Issuer**: Select the status of this document (Approved, Draft, Rejected, or Archived) by the issuer.
+* **Grantor First Name** (`first_name`, `text`, required): Your first name, as the person granting the power of attorney.
+* **Grantor Last Name** (`last_name`, `text`, required): Your last name, as the person granting the power of attorney.
+* **Residential Address** (`address`, `text`, required): Your current street address.
+* **City** (`city`, `text`, required): The city where you reside.
+* **State** (`state`, `text`, required): The state where you reside.
+* **ZIP Code** (`zip`, `text`, required): Your postal code.
+* **Date Of Birth** (`date_of_birth`, `date`, required): Your date of birth, used to identify you as the grantor.
+* **Attorney-In-Fact Full Name** (`agent_name`, `text`, required): The full name of the person you are appointing to act on your behalf.
+* **Attorney-In-Fact Address** (`agent_address`, `text`, required): The mailing address of the person you are appointing.
+* **Attorney-In-Fact Email** (`agent_email`, `email`, required): A contact email for the person you are appointing.
+* **Attorney-In-Fact Phone** (`agent_phone`, `text`, required): A contact phone number for the person you are appointing.
+* **Powers Granted** (`powers_granted`, `select_multiple`, required): Select the areas of authority you are granting.
+* **Effective Date** (`effective_date`, `date`, required): The date this power of attorney takes effect.
+* **Expiration Date** (`expiration_date`, `date`, optional): The date the authority ends, if you want it to expire.
+* **Name Of Witness 1** (`name_of_witness_1`, `text`, required): The full name of the first witness to your signature.
+* **Signature Of Witness 1** (`signature_of_witness_1`, `note`, required): Have the first witness sign in the provided space.
+* **Name Of Witness 2** (`name_of_witness_2`, `text`, required): The full name of the second witness to your signature.
+* **Signature Of Witness 2** (`signature_of_witness_2`, `note`, required): Have the second witness sign in the provided space.
+* **Notary Public Name** (`notary_name`, `text`, required): The full name of the notary who will notarize the document.
+* **Notary Public Signature** (`notary_signature`, `note`, required): Have the notary sign and stamp in the provided space.
+* **Date Signed** (`execution_date`, `date`, required): The date you and your witnesses sign this document.
 
-## Tips
-* Please make sure to fill out all the required fields accurately and thoroughly.
-* Double-check the information before signing the document.
-* Make sure to have all the required witnesses sign the document in the provided spaces.
-* Keep a copy of this document for your records.
-* This document will be reviewed and verified by relevant authorities to ensure its authenticity and legitimacy.
-* If you have any questions or concerns, please contact the relevant authorities or a legal professional for guidance.
+## Before Publishing
+A durable power of attorney is a legally binding document, and requirements vary by state and by the type of authority granted. Before publishing or executing it, verify your state's rules on signing, witnessing, notarization, and whether the power of attorney is durable (surviving your incapacity). This form does not provide legal advice and should be reviewed by an attorney qualified in your state. Do not imply that this form creates legal validity on its own.

@@ -1,6 +1,6 @@
 # Birthday Party Checklist Form - Help Guide
 ## Purpose
-This form is designed to help you plan and organize a birthday party by guiding you through various stages of party planning, from guest list and invitations to decorations, food, and supplies.
+The Birthday Party Checklist Form helps the person organizing a birthday party plan and track every task from the guest list and invitations through food, decorations, activities, and final confirmations. Parents, hosts, and party planners use it to keep all arrangements in one place and see what still needs to be done before the event. It collects the party details, guest count and RSVP status, menu and cake plans, decoration and entertainment decisions, and the confirmation and backup-plan status for the day of the party.
 
 ## How To Complete This Form
 To complete this form, simply follow these steps:
@@ -80,3 +80,8 @@ To complete this form, simply follow these steps:
 	+ Type: text, Required: false
 
 By completing this form, you'll have a comprehensive overview of your party planning progress, allowing you to stay organized and ensure a stress-free party experience for all.
+
+## Before publishing
+- If the checklist will be shared with the whole family or a planning team, add a note about who owns each section so tasks are not double-booked — especially for food, decorations, and entertainment.
+- The emergency-plan question asks about backup plans for the day of the party; consider adding reminders about real safety considerations (allergy-free snacks, weather backup for outdoor venues, first-aid contact) to the final confirmation section before publishing.
+- Decide before launch whether this form is a personal planning tool or a shared planning record, and set access expectations accordingly — responses may contain the birthday person's name, address, and guest contact details if anyone fills those in.

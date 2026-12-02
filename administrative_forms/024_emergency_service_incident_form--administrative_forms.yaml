@@ -1,108 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_service_incident_form
+    title: Emergency Service Incident Report Form
     pages:
     - id: 1
-      name: incident_details
-      label: Incident Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: incident_type
-      label: incident_type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      - Type 3
-      required: false
-    - id: 3
-      name: incident_date
-      label: Incident Date
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Date you are submitting this report
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 2
+      name: incident_date
+      label: Incident Date
+      hint: When the incident occurred or was discovered
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Approximate time (e.g., 08:45)
       type: time
       options: []
       required: false
-    - id: 5
+    - id: 4
       name: location
-      label: Location
-      hint: null
+      label: Incident Location
+      hint: Address, building, floor, or area description
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: incident_type
+      label: Incident Type
+      hint: Select the category that best fits
+      type: select_one
+      options:
+      - Medical Emergency
+      - Fire / Smoke
+      - Police / Security
+      - Hazardous Material
+      - Natural Event / Weather
+      - Utility Failure
+      - Other
+      required: true
     - id: 6
       name: incident_description
       label: Incident Description
-      hint: null
+      hint: Factual, chronological account of what happened
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
+      name: services_dispatched
+      label: Services Dispatched or Notified
+      hint: Check all that were contacted
+      type: select_multiple
+      options:
+      - Emergency Medical Services
+      - Fire Department
+      - Police
+      - Hazardous Materials Team
+      - Utilities / Facilities
+      - None — Internal Handling Only
       required: false
     - id: 8
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: reported_by
+      label: Reported By
+      hint: Your name and role
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: reporter_phone
+      label: Reporter Phone
+      hint: Best number for follow-up
       type: text
       options: []
       required: false
     - id: 10
-      name: incident_reported_by
-      label: Reported By
-      hint: null
-      type: select_one
-      options:
-      - Reported 1
-      - Reported 2
-      - Reported 3
+      name: reporter_email
+      label: Reporter Email
+      hint: Email for incident follow-up
+      type: email
+      options: []
       required: false
     - id: 11
-      name: incident_status
-      label: incident_status
-      hint: null
-      type: select_one
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
+      name: persons_involved
+      label: Persons Involved or Affected
+      hint: Names or count; avoid sensitive details beyond what is needed
+      type: text
+      options: []
       required: false
     - id: 12
-      name: incident_category
-      label: incident_category
-      hint: null
+      name: injuries_reported
+      label: Injuries Reported
+      hint: Select the outcome for people on scene
       type: select_one
       options:
-      - Category 1
-      - Category 2
-      - Category 3
+      - No Injuries
+      - Minor Injuries Treated On Site
+      - Injuries Requiring Hospital Transport
+      - Fatalities Involved — Handled Per Protocol
+      - Unknown at Time of Report
       required: false
     - id: 13
-      name: incident_notes
-      label: Incident Notes
-      hint: null
-      type: note
+      name: incident_status
+      label: Current Status
+      hint: Where the incident stands
+      type: select_one
+      options:
+      - Active / Ongoing Response
+      - Stabilized — Monitoring
+      - Resolved / Closed
+      - Referred to Investigating Authority
+      required: false
+    - id: 14
+      name: immediate_actions
+      label: Immediate Actions Taken
+      hint: Evacuation, first aid, notifications, or containment steps
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: follow_up_needed
+      label: Follow-Up Needed
+      hint: Investigations, repairs, or notifications still required
+      type: text
       options: []
       required: false

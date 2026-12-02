@@ -1,85 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: delegate_health_assessment
+    title: Delegate Health Screening Assessment
     pages:
     - id: 1
-      name: delegate_health_assessment_page_1
-      label: patient_information
-      hint: null
+      name: screening_intro
+      label: About This Health Screening
+      hint: Please read this overview — this is a self-reported screening for event participation planning, not a medical diagnosis
       type: note
       options: []
       required: false
     - id: 2
-      name: patient_information_fields
-      label: patient
-      hint: null
-      type: select_multiple
-      options:
-      - Patient Information
-      - Medical History
-      - Medications
-      - Allergies
-      - Medical Conditions
-      - Medical Procedures
-      - Medical Devices
-      - Additional Medical History
+      name: delegate_name
+      label: Delegate Full Name
+      hint: Enter your full name as it appears on your ID
+      type: text
+      options: []
       required: true
     - id: 3
-      name: patient_questionnaires
-      label: questionnaires
-      hint: null
-      type: select_multiple
-      options:
-      - Patient Questionnaire 1
-      - Patient Questionnaire 2
-      - Patient Questionnaire 3
-      - Patient Questionnaire 4
-      - Patient Questionnaire 5
-      - Patient Questionnaire 6
-      - Patient Questionnaire 7
-      - Patient Questionnaire 8
-      - Patient Questionnaire 9
-      - Patient Questionnaire 10
+      name: delegate_email
+      label: Delegate Email
+      hint: Enter the email where we can send screening follow-up if needed
+      type: email
+      options: []
       required: true
     - id: 4
-      name: delegate_questionnaires
-      label: delegate_questionnaires
-      hint: null
-      type: select_multiple
-      options:
-      - Delegate Questionnaire 1
-      - Delegate Questionnaire 2
-      - Delegate Questionnaire 3
-      - Delegate Questionnaire 4
-      - Delegate Questionnaire 5
-      - Delegate Questionnaire 6
-      - Delegate Questionnaire 7
-      - Delegate Questionnaire 8
-      - Delegate Questionnaire 9
-      - Delegate Questionnaire 10
-      required: true
-    - id: 5
-      name: medical_history_3
-      label: medical_history_3
-      hint: null
-      type: time
+      name: delegate_phone
+      label: Delegate Phone
+      hint: Enter a mobile number where you can be reached during the event
+      type: text
       options: []
       required: false
+    - id: 5
+      name: event_details
+      label: Event and Arrival Date
+      hint: Enter the event name and your planned arrival date, e.g. "Annual Summit - 2026-09-15"
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: medical_history_2
-      label: medical_history_2
-      hint: null
-      type: select_one
+      name: current_symptoms
+      label: Do You Currently Have Any of the Following Symptoms?
+      hint: Select all that apply, or select none if you have no symptoms
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - No current symptoms
+      - Fever or chills in the last 48 hours
+      - Cough, shortness of breath, or sore throat
+      - Nausea, vomiting, or diarrhea
+      - Other symptoms you wish to disclose
       required: true
     - id: 7
-      name: medical_history_1
-      label: medical_history_1
-      hint: null
-      type: date
+      name: medical_conditions
+      label: Relevant Health Information to Support You During the Event
+      hint: Select any that you want the organizers to be aware of to support you, or select none
+      type: select_multiple
+      options:
+      - No relevant conditions to disclose
+      - Allergy (please specify in comments)
+      - Chronic condition such as asthma, diabetes, or hypertension
+      - Mobility or accessibility need
+      - Current medication that may be relevant in an emergency
+      required: false
+    - id: 8
+      name: emergency_contact
+      label: Emergency Contact Name and Phone
+      hint: Enter name and phone of someone we can contact on your behalf if needed
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: health_declaration
+      label: Health Declaration and Consent
+      hint: Confirm that your answers are accurate to the best of your knowledge and you consent to being contacted about health arrangements
+      type: select_one
+      options:
+      - I confirm my responses are accurate and I consent to follow event health guidelines
+      - I prefer not to confirm at this time
+      required: true
+    - id: 10
+      name: additional_notes
+      label: Additional Notes for the Health Team
+      hint: Optional - add allergy details, accommodation needs, or questions
+      type: text
       options: []
       required: false

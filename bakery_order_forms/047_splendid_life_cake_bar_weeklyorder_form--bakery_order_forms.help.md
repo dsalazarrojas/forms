@@ -1,25 +1,32 @@
-# splendid_life_cake_bar_weeklyorder_form - Help Guide
+# Splendid Life Cake Bar Weekly Order Form - Help Guide
+
 ## Purpose
-This form is for customers to place a weekly order at a bakery, providing essential information to ensure accurate order processing and smooth delivery.
+This form lets customers place a weekly cake order with Splendid Life Cake Bar for pickup or delivery at their chosen Houston-area store. Customers select their cake type and size, quantity, and preferred date and time, and provide contact and delivery details. The bakery uses it to schedule production and coordinate pickup or delivery.
 
 ## How To Complete This Form
-1. Fill out the form with all required information.
-2. Review each field carefully to ensure accuracy.
-3. Submit the completed form.
+1. Enter your name, email, and phone number so the bakery can confirm your order.
+2. Choose your bakery store location, desired pickup or delivery date, and preferred time.
+3. Select the cake type, size, and quantity, then enter the delivery address or write "Pickup" if collecting in store.
+4. Add any special instructions (such as allergies or writing on the cake) and submit.
 
 ## Field-by-Field Explanation
-* **Delivery Time** (date, required: false): Select the date for delivery. If left blank, the default delivery date will be used.
-* **Name** (text, required: false): Enter your name for communication purposes.
-* **Email** (email, required: false): Enter your email address for correspondence.
-* **Phone** (text, required: false): Enter your phone number for contact purposes.
-* **Order Date** (date, required: false): Select the date you'd like to order.
-* **Cake Type** (select_one, required: true): Choose the type of cake you'd like to order (e.g., Cheesecake, Tiramisu, Sorbet, or Ice Cream).
-* **Order Time** (time, required: false): Specify the time you'd like to order.
-* **Bakery Store** (select_multiple, required: true): Choose the bakery store location where you'd like to pick up or have the order delivered (e.g., Houston, The Woodlands, Spring Branch).
-* **Special Instructions** (note, required: false): Add any special instructions for the order.
-* **Order Notes** (note, required: false): Add any additional information for the baker.
-* **Cake Size** (select_one, required: true): Choose the size of the cake you'd like to order (e.g., Small, Medium, Large).
-* **Delivery Address** (select_multiple, required: true): Select the delivery address for the order (e.g., 123 Main St, 456 Elm St, 789 Oak St).
-* **Order Details** (text, required: false): Provide any additional details for the order.
-* **Bakery Store Location 1** (select_multiple, required: true, not explicitly labeled, but assumed to be the label for Bakery Store): Please select one or more of the bakery store locations to deliver or pick up.
-* **Bakery Store 2** is not explicitly labeled but assumed to be the label for Bakery Store Location 2, not explicitly listed in the YAML but assumed to be the label for one of the Bakery Store options, so I've kept it in for completeness sake.
+* **Your Name** (`customer_name`, text, required): Full name for the order.
+* **Email Address** (`customer_email`, email, required): Where the order confirmation will be sent.
+* **Phone Number** (`customer_phone`, text, optional): Best number for questions about your order.
+* **Bakery Store Location** (`bakery_store`, select_one, required): Houston, The Woodlands, or Spring Branch.
+* **Desired Pickup or Delivery Date** (`order_date`, date, required): Date you would like to receive the order.
+* **Preferred Pickup or Delivery Time** (`order_time`, time, optional): Your preferred time window.
+* **Cake Type** (`cake_type`, select_one, required): Cheesecake, Tiramisu, Sorbet Cake, or Ice Cream Cake.
+* **Cake Size** (`cake_size`, select_one, required): Small (serves 4-6), Medium (serves 8-10), or Large (serves 12-16).
+* **Quantity** (`quantity`, number, required): Number of cakes.
+* **Delivery Address** (`delivery_address`, text, required): Full street address, or "Pickup" if collecting in store.
+* **Special Instructions** (`special_instructions`, text, optional): Allergies, dietary needs, message on cake, or handling requests.
+* **Additional Order Notes** (`order_notes`, text, optional): Any other details for the bakery.
+
+## Tips
+* Order at least 48 hours ahead for weekly production scheduling; same-day requests may not be available.
+* Write "Pickup" clearly in the delivery address field if you are collecting in store, so the bakery does not schedule a delivery.
+* Include allergy information in Special Instructions — list specific allergens rather than writing "no allergens" generically.
+
+## Before publishing
+Set and display your ordering cutoff, lead time, and whether delivery is available for each store location. Confirm your allergen and cross-contamination policy — do not label items "allergen-free" unless your production process supports that claim. Verify that prices, serving sizes, and pickup/delivery windows are current, and connect this form to your notification step so customers receive a confirmation after submitting. Keep customer contact details private and do not reuse them for marketing without consent.

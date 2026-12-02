@@ -1,35 +1,30 @@
-<thinking>
-
-This form is designed to register farmers for a Regenerative Farming Program, which likely focuses on sustainable and environmentally friendly practices in farming. This form is meant for farmers who want to join this program to improve their farming techniques and gain access to resources, knowledge, and community support. The purpose of this form is to collect basic information about the farmer, such as their name, contact details, and experience level, to ensure they are qualified and interested in the program. It is essential to note that this form may have a duplicate or non-relevant submission if a farmer has already registered for this program.
-
-The form is divided into two main sections: farmer information and program details. The farmer information section includes fields for the farmer's name, farm details, experience level, program type, farm size, and contact information (email and phone). The program details section includes a field for the farmer to express their consent and agreement with the program's terms.
-
-To complete this form, follow the instructions below:
+# Regenerative Farming Program Registration - Help Guide
+## Purpose
+This form registers farmers who want to join the Regenerative Farming Program. It is filled out by farm owners and operators interested in adopting more sustainable soil, crop, or animal practices with program support. It collects basic farm information, farming experience, the program focus the farmer wants, and contact details so the program team can place them in the right cohort.
 
 ## How To Complete This Form
 
-1.  Fill in the required fields with accurate and valid information.
-2.  Ensure that you have selected the correct program type and farm size based on your current situation.
-3.  Enter your email address and phone number correctly.
-4.  Check the "Consent" field and select the correct option to indicate your agreement with the program's terms.
-5.  Review the information you have entered to ensure it is accurate before submitting the form.
+To complete this form, follow the steps below:
+
+1. Enter your name as it appears on official documents.
+2. Describe your farm, including its location, crops or livestock, and current practices.
+3. Select your farm size and how many years you have been farming.
+4. Choose the program focus you are most interested in (Soil Health, Crop, Animal, or Integrated).
+5. Provide an email address and phone number for program communications.
+6. Confirm that you agree to the program's participation terms.
+7. Optionally, add any questions or comments for the program team.
 
 ## Field-by-Field Explanation
 
-* **Form Title (program_title)** (`Text`, `Text`, required): This field is meant to be filled with your name or a descriptive title for your farm.
-* **Farmer Name (farmer_name)** (`Text`, `Text`, required): Enter your name as it appears on official documents.
-* **Farm Details (farm_details)** (`Text`, `Text`, required): Provide a brief description of your farm, including its location and type.
-* **Experience Level (experience_level)** (`Select One`, `Text`, optional): Indicate your level of experience in farming, from 0-5 years, 6-15 years, or more than 15 years.
-* **Program Type (program_type)** (`Select One`, `Text`, optional): Choose the type of program you are interested in, such as Soil, Crop, Animal, or Integrated.
-* **Farm Size (farm_size)** (`Select One`, `Text`, optional): Select the size of your farm, which may be Less than 5 acres, 5-10 acres, or More than 10 acres.
-* **Email (email)** (`Email`, `Email`, required): Enter your valid email address that you check regularly.
-* **Phone (phone)** (`Text`, `Text`, required): Enter your phone number with the correct format.
-* **Consent (consent)** (`Note`, `Select Multiple`, optional): Check the correct option to indicate your agreement with the program's terms.
-* **Agreement (agreement)** (`Select Multiple`, `Select Multiple`, optional): Select the correct option to confirm your agreement with the program's terms.
+* **Farmer Name**: Your name as it appears on official documents.
+* **Farm Details**: A description of your farm, including its location, primary crops or livestock, and current practices.
+* **Farm Size**: The approximate size of your farm in acres.
+* **Farming Experience**: How long you have been farming (0-5, 6-15, or more than 15 years).
+* **Program Focus**: The area you are most interested in: Soil Health, Crop, Animal, or Integrated.
+* **Email**: Where we will send program updates and session schedules.
+* **Phone**: A number where the program team can reach you.
+* **Program Agreement**: Your consent to the program's participation terms, which must be accepted to register.
+* **Questions or Comments**: Anything you would like the program team to know before you start.
 
-## Tips
-
-* Ensure that you have read and understood the program's terms before submitting this form.
-* If you are unsure about any field, refer to the program's documentation or seek guidance from the program administrators.
-* Double-check your entries for accuracy before submitting the form.
-* If you have any questions or need further assistance, contact the program administrators.
+## Before publishing
+Before making this form live, confirm that the participation terms the agreement field refers to are written and available to farmers (for example, posted on your site or sent with the confirmation email) so checking "I agree" counts as informed consent. Make sure the program schedule and contact details on the confirmation message are current, so accepted farmers actually hear back. If the program involves subsidies, grants, or certification claims, have a subject-matter expert review your materials first — this form only collects registrations and does not guarantee program acceptance, funding, or certification. Decide how long you will keep registration data under your privacy policy.

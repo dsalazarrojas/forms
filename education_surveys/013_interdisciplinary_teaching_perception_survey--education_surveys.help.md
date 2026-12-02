@@ -1,40 +1,36 @@
 # Interdisciplinary Teaching Perception Survey - Help Guide
 ## Purpose
-This guide is designed to provide an overview of the Interdisciplinary Teaching Perception Survey form. The purpose of this form is to collect information from educators on their perception of interdisciplinary teaching in their educational settings. The form is used to gather insights and opinions on the effectiveness, benefits, and challenges of interdisciplinary teaching.
+This survey gathers educators' perceptions of interdisciplinary teaching in their schools. It is intended for teachers, curriculum coordinators, and administrators who want to share how interdisciplinary approaches are working in their setting. It collects basic teaching background, awareness of interdisciplinary teaching, and views on its benefits, challenges, and overall effectiveness.
 
 ## How To Complete This Form
-1. Please select the category that best suits your educational setting.
-2. Provide a brief description of your educational setting.
-3. Enter your email address for correspondence.
-4. Select your department from the provided options.
-5. Enter your job title.
-6. Specify the number of years you have been in service.
-7. Select your teaching level from the provided options.
-8. List any departmentalization (if applicable).
-9. Provide comments on benefits and challenges of interdisciplinary teaching (if any).
-10. Provide comments on the effectiveness of interdisciplinary teaching (if any).
-11. Enter any additional comments on the form.
+To complete this survey, follow these steps:
+
+1. Fill in your information in the first section. Every field is optional except Teaching Level and Years of Teaching Experience, so you can stay anonymous if you prefer.
+2. In the second section, rate how familiar you are with interdisciplinary teaching.
+3. Select any benefits and challenges you have observed, and rate overall effectiveness.
+4. Use the comment fields to add detail about benefits, challenges, and effectiveness.
+5. Add anything else in Additional Comments and submit.
 
 ## Field-by-Field Explanation
 
-* **Form Title** (`form_title`): A brief title for the form that should clearly indicate the purpose of the survey.
-* **Category** (`category`): Please select the category that best suits your educational setting. This will help us understand the specific context of your response.
-* **Description** (`description`): Please provide a brief description of your educational setting.
-* **Comments** (`form_comments`): If you have any additional comments or observations, please feel free to share them.
-* **Email** (`email`): Please enter your email address for correspondence.
-* **Contact Number** (`contact_number`): You may enter your contact number for easy communication.
-* **Department** (`department`): Please select the department you belong to from the provided options.
-* **Job Title** (`job_title`): Please enter your job title.
-* **Years of Service** (`years_of_service`): Please specify the number of years you have been in service.
-* **Teaching Level** (`teaching_level`): Select your teaching level from the provided options.
-* **Departmentalization** (`departmentalization`): If applicable, list any departmentalization.
-* **Benefits** (`benefits`): Provide comments on benefits of interdisciplinary teaching (if any).
-* **Challenges** (`challenges`): Provide comments on challenges of interdisciplinary teaching (if any).
-* **Effectiveness** (`effectiveness`): Provide comments on the effectiveness of interdisciplinary teaching (if any).
-* **Additional Comments** (`form_comments`): You may enter any additional comments or observations.
-* **Teaching Level Comments** (`teaching_level_comments`): You may enter comments on teaching level.
-* **Department Comments** (`department_comments`): You may enter comments on departmentalization.
-* **Email Comments** (`email_comments`): You may enter comments on email.
-* **Contact Number Comments** (`contact_number_comments`): You may enter comments on contact number.
-* **Years of Service Comments** (`years_of_service_comments`): You may enter comments on years of service.
-* **Teaching Level 2** (`teaching_level_2`): Please enter comments on teaching level.
+* **Full Name** (`full_name`, text, optional): Your name, or leave blank to answer anonymously.
+* **Email Address** (`email`, email, optional): Only needed if you want a follow-up or a copy of the survey summary.
+* **Role or Job Title** (`role`, text, optional): Your position, such as Teacher, Curriculum Coordinator, or Administrator.
+* **Department or Subject Area** (`department`, text, optional): The department or subject area you teach in.
+* **Teaching Level** (`teaching_level`, select_one, required): Select the level you currently teach, such as Elementary School or Higher Education.
+* **Years of Teaching Experience** (`years_of_service`, number, required): Enter the number of years you have been teaching.
+* **How Familiar Are You With Interdisciplinary Teaching?** (`familiarity`, select_one, required): Choose the option that best matches your experience.
+* **What Benefits Have You Observed?** (`benefits`, select_multiple, optional): Select every benefit you have seen from interdisciplinary teaching, or choose "No benefits observed."
+* **What Challenges Have You Encountered?** (`challenges`, select_multiple, optional): Select every challenge that applies, or "No challenges encountered."
+* **How Effective Is Interdisciplinary Teaching?** (`effectiveness`, select_one, required): Rate its overall effectiveness in your setting.
+* **Comments on Benefits** (`benefits_comments`, text, optional): Add detail on any benefits you have observed.
+* **Comments on Challenges** (`challenges_comments`, text, optional): Describe challenges or obstacles you have faced.
+* **Comments on Effectiveness** (`effectiveness_comments`, text, optional): Add context about what has or has not worked well.
+* **Additional Comments** (`additional_comments`, text, optional): Anything else you want to share.
+
+## Before publishing
+- Keep name and email optional so respondents can answer anonymously; if you need to identify respondents, explain why and how the data will be used.
+- Check your school or district's research and survey policy before collecting data from staff, and follow any required approval or notification steps.
+- Do not publish responses in a way that can identify individual teachers unless you have their consent.
+- Decide in advance whether the summary will be shared with participants, and update the email field hint to match your actual follow-up practice.
+- This survey measures perception only; it is not a validated instrument and should not be used to evaluate teaching performance.

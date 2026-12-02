@@ -1,37 +1,43 @@
-# sustainable_product_self_assessment_questionnaire - Help Guide
+# Sustainable Product Self-Assessment Questionnaire — Help Guide
+
 ## Purpose
 
-The sustainable product self-assessment questionnaire is a tool used to collect information about the sustainable characteristics of a product. This form is meant to be used by product owners or stakeholders to evaluate the environmental impact and sustainability of their products.
+This questionnaire helps product owners, designers, or sustainability leads reflect on a single product's materials, manufacturing, packaging, and end-of-life options. It is used as an internal self-assessment to spot strengths, gaps, and improvement goals — not as an external audit. It collects product identity, material and energy details, and a self-rating with next-step goals.
 
 ## How To Complete This Form
 
-1.  Navigate to the sustainable product self-assessment questionnaire form.
-2.  Fill out the form according to your product’s characteristics.
+1. Identify the product and yourself: enter the product name, category, your name, and the assessment date.
+2. Work through materials, energy, packaging, lifespan, and end-of-life sections, selecting the options that match your product and entering percentages or certifications where known.
+3. Set one or two improvement goals and choose an overall self-rating that reflects the product as it stands today.
 
 ## Field-by-Field Explanation
 
-*   **Introduction**:
-    *   (`id: 1`, `name: introduction`, `type: text`, `required: false`): This section is an opportunity to briefly explain the product and its purpose.
-*   **Materials**:
-    *   (`id: 2`, `name: materials`, `type: select_multiple`, `options: [Yes, No]`, `required: false`): Select all materials used in the production of the product.
-*   **Material Impact**:
-    *   (`id: 3`, `name: material_impact`, `type: number`, `options: []`, `required: false`): Estimate the impact of materials on the environment (e.g., 1-5).
-*   **Material Impact**:
-    *   (`id: 4`, `name: material_impact`, `type: select_one`, `options: [Yes, No]`, `required: false`): Select the correct answer for the material impact question.
-*   **Manufacturing**:
-    *   (`id: 5`, `name: manufacturing`, `type: number`, `options: []`, `required: false`): Estimate the impact of manufacturing (e.g., 1-5).
-*   **Packaging**:
-    *   (`id: 6`, `name: packaging`, `type: select_multiple`, `options: [Yes, No]`, `required: false`): Select all materials used in the packaging of the product.
-*   **Packaging Impact**:
-    *   (`id: 7`, `name: packaging_1`, `type: select_one`, `options: [Yes, No]`, `required: false`): Select the correct answer for the packaging impact question.
-*   **End of Life**:
-    *   (`id: 8`, `name: end_of_life`, `type: note`, `options: []`, `required: false`): This is a note section where you can add any information regarding the product's end of life.
-*   **Notes**:
-    *   (`id: 9`, `name: notes`, `type: note`, `options: []`, `required: false`): Add any additional notes about the product.
+* **Product Name** (`product_name`, text, required): Full name of the product being assessed.
+* **Product Category** (`product_category`, select one, required): Best-fit category for the product.
+* **Assessor Name** (`assessor_name`, text, required): Person completing the assessment.
+* **Assessment Date** (`assessment_date`, date, required): When the assessment was done.
+* **Primary Materials Used** (`primary_materials`, select multiple, required): All materials that make up a significant share of the product.
+* **Estimated Recycled Content** (`recycled_content_percent`, number, optional): Approximate percent recycled content by weight, 0-100.
+* **Manufacturing Energy Source** (`manufacturing_energy`, select one, optional): Primary energy source in manufacturing.
+* **Packaging Type** (`packaging_type`, text, optional): Main packaging format.
+* **Is Packaging Recyclable or Compostable** (`packaging_recyclable`, select one, optional): Whether end users can recycle or compost the packaging.
+* **Expected Product Lifespan** (`product_durability`, select one, optional): Useful life under normal use.
+* **End-of-Life Options** (`end_of_life_options`, select multiple, optional): Available disposal or recovery routes for customers.
+* **Existing Certifications** (`sustainability_certifications`, text, optional): Third-party certifications, or "None" if not certified.
+* **Sustainability Improvement Goals** (`improvement_goals`, text, optional): One or two concrete next steps.
+* **Overall Sustainability Self-Rating** (`overall_rating`, select one, optional): Your current overall judgment.
+* **Additional Comments** (`additional_comments`, text, optional): Other supply-chain or next-step notes.
+
+## Before Publishing
+
+* **This is a self-assessment, not a certification or compliance claim.** Do not present results as a verified sustainability certification, eco-label, or regulatory compliance statement. If you need certified claims, pursue a recognized third-party program and label them separately.
+* **Avoid overstating recycled or recyclable content.** Only enter percentages you can support with supplier data, and note that "recyclable" depends on local facilities — do not promise that customers everywhere can recycle the product or its packaging.
+* **Use internally first.** Self-ratings are subjective; calibrate them with procurement, design, and supply-chain data before sharing externally, and make clear that scores reflect the assessor's judgment at a point in time.
+* **Keep certification fields accurate.** List only certifications you currently hold and can document; do not imply a product is certified because its category typically can be.
+* **Pair with action.** The value of this form is in the improvement goals — review them periodically and track whether changes were actually implemented.
 
 ## Tips
 
-*   Be as accurate as possible when answering the questions.
-*   If unsure about any answer, refer to your product’s documentation or ask your team members.
-*   Fill out the form as thoroughly as possible to get the most accurate results.
-*   If the form is completed incorrectly or incompletely, it may not be possible to use for sustainability reporting and assessments.
+* If you do not know recycled content or energy source, choose "Unknown" rather than guessing — accuracy matters more than completeness.
+* Attach supporting evidence (spec sheets, supplier statements) outside this form and reference them in Additional Comments.
+* Re-assess after material or supplier changes so the self-rating stays current.

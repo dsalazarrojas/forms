@@ -1,198 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: sustainable_grain_producer_registration
+    title: Sustainable Grain Producer Registration
     pages:
     - id: 1
-      name: registration_form
-      label: Registration Form
-      hint: null
+      name: farm_name
+      label: Farm Name
+      hint: Registered or operating name of your farm.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: farm_details
-      label: farm details
-      hint: null
+      name: producer_name
+      label: Producer Contact Name
+      hint: Full name of the primary contact for this registration.
       type: text
       options: []
       required: true
     - id: 3
-      name: sustainability_details
-      label: sustainability details
-      hint: null
-      type: text
+      name: producer_email
+      label: Producer Email
+      hint: Email where program updates and verification requests will be sent.
+      type: email
       options: []
       required: true
     - id: 4
-      name: certification_details
-      label: certification details
-      hint: null
+      name: producer_phone
+      label: Producer Phone
+      hint: Best phone number for follow-up.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: program_details
-      label: program details
-      hint: null
+      name: farm_location
+      label: Farm Location
+      hint: County and state (or region) where the farm is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: cooperative_details
-      label: cooperative details
-      hint: null
+      name: farm_size
+      label: Farm Size
+      hint: Total acreage in production (e.g., 250 acres).
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: buyer_details
-      label: buyer details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: crop_types
+      label: Grain and Crop Types
+      hint: Select all grains you produce.
+      type: select_multiple
+      options:
+      - Wheat
+      - Corn / Maize
+      - Rice
+      - Barley
+      - Oats
+      - Other
+      required: true
     - id: 8
-      name: producer_details
-      label: producer details
-      hint: null
-      type: text
-      options: []
+      name: sustainability_practices
+      label: Sustainability Practices
+      hint: Select the practices you currently use.
+      type: select_multiple
+      options:
+      - Organic Certified
+      - Regenerative Agriculture
+      - No-Till / Conservation Tillage
+      - Cover Cropping
+      - Integrated Pest Management
+      - Other
       required: true
     - id: 9
-      name: certification_workflow
-      label: certification workflow
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: farm_details
+      label: Farm Description
+      hint: Briefly describe your farm, soil management, and production approach.
+      type: note
+      options: []
       required: false
     - id: 10
-      name: farm_location
-      label: farm location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: certification_details
+      label: Certification Details
+      hint: List certifications held (e.g., USDA Organic, Non-GMO Project) and certifier name. Leave blank if none.
+      type: text
+      options: []
+      required: false
     - id: 11
-      name: farm_size
-      label: farm size
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: certification_date
+      label: Most Recent Certification Date
+      hint: Date of your latest certification or audit, if applicable.
+      type: date
+      options: []
       required: false
     - id: 12
-      name: crop_types
-      label: crop types
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: buyer_info
+      label: Primary Buyer or Cooperative
+      hint: Name of your main buyer, elevator, or cooperative, if any.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: production_area
-      label: production area
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: certification
-      label: certification
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: producer_email
-      label: producer email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: producer_phone
-      label: producer phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: producer_notes
-      label: notes
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else about your operation, program interest, or marketing needs.
       type: note
       options: []
       required: false
-    - id: 18
-      name: program
-      label: program
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: cooperative
-      label: cooperative
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: certification_date
-      label: certification date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 21
-      name: buyer
-      label: buyer
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: buyer_email
-      label: buyer email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: buyer_phone
-      label: buyer phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: submission_date
-      label: submission date
-      hint: null
-      type: date
-      options: []
-      required: true

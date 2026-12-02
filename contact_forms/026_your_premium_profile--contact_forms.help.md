@@ -1,31 +1,45 @@
-# your_premium_profile - Help Guide
+# Premium Member Profile Setup - Help Guide
+
 ## Purpose
-This form is designed to collect information about your professional profile, including your name, email, phone number, address, organization, profile image, profile description, category, experience, and language proficiency. This form is a mandatory section for all users to ensure that your profile is complete and up-to-date.
+
+Premium members use this form to create the professional profile that appears in our member directory. It collects your contact details, a description of your work, your category and experience, and the languages you speak, so potential clients can find and contact you. A complete, accurate profile is required for premium listings to go live.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-* Click on "Start" to begin filling out your profile.
-* Fill out the required fields: name, email, phone number, profile description, category, and language proficiency.
-* Upload a profile image by clicking on the "Choose File" button next to the "Profile Image" field.
-* Optionally, you can add your organization and address if applicable.
-* If you have any work experience, select "Yes" in the "Experience" field.
-* If you are proficient in one or more languages, select "Yes" for each language.
-* Once you have completed all the necessary fields, click "Submit" to save your profile.
+
+1. Enter your full name, email address, and phone number exactly as you want clients to see them.
+2. Add your business address and organization if you would like them displayed; both are optional.
+3. Write two or three sentences describing what you do, who you serve, and what sets you apart.
+4. State your professional category, add searchable skill tags, and include links to your website or portfolio.
+5. Summarize your experience and list any degrees, licenses, or certifications.
+6. List every language you speak with your proficiency level, then submit for review.
 
 ## Field-by-Field Explanation
-* **Your Profile**: This is the header section of the form, which displays a note to explain the purpose of the form.
-* **Profile Image**: Upload a profile image to display on your profile.
-* **Name**: Enter your full name as it appears on your business cards or official documents.
-* **Email**: Enter your professional email address.
-* **Phone**: Enter your professional phone number.
-* **Address**: Enter your office or work address (optional).
-* **Organization**: Enter your work organization or company name (optional).
-* **Profile Description**: Briefly describe your work experience, skills, and qualifications.
-* **Category**: Select "Yes" to indicate that this profile is related to your work or business.
-* **Tags**: Add any relevant tags to describe your expertise or skills.
-* **Profile Links**: Add any personal or professional links to your social media profiles or other online platforms (optional).
-* **Experience**: Select "Yes" for each area of experience, such as programming languages, frameworks, or industries.
-* **Education**: Select "Yes" for each level of education, such as degree or certification (optional).
-* **Language**: Select "Yes" for each language you are proficient in.
 
-Note: This form is mandatory to ensure that your profile is complete and up-to-date.
+* **Your Profile (profile_header, note)**: Reminder that these details appear on your public premium profile.
+* **Profile Image Link (profile_image, text, optional)**: A link to the photo shown on your profile; square headshots display best.
+* **Full Name (name, text, required)**: Your name as it should appear to potential clients.
+* **Email Address (email, email, required)**: Where client inquiries are sent.
+* **Phone Number (phone, text, required)**: Your contact number, with country code if relevant.
+* **Business Address (address, text, optional)**: Office address or the city and region you serve.
+* **Organization (organization, text, optional)**: The company or practice you represent, if any.
+* **Profile Description (profile_description, text, required)**: Two or three sentences on your work, your clients, and your strengths.
+* **Professional Category (profile_category, text, required)**: Your main field, such as design, consulting, construction, or healthcare.
+* **Skills Tags (profile_tags, text, optional)**: Comma-separated keywords clients might search for.
+* **Portfolio or Website Links (profile_links, text, optional)**: Links to your site, portfolio, or professional social profiles.
+* **Experience Summary (profile_experience, text, required)**: Years in your field plus notable roles, industries, or clients.
+* **Education and Certifications (profile_education, text, optional)**: Relevant degrees, licenses, or certifications.
+* **Languages You Speak (profile_language, text, required)**: Each language with proficiency, e.g., English (fluent), Spanish (conversational).
+
+## Tips
+
+* Write your description for a client who has never met you — avoid jargon and internal titles.
+* Choose tags from words real clients would type, not terms only insiders use.
+* Use a clear, well-lit headshot; profiles with photos receive noticeably more inquiries.
+* Keep your links current — a dead portfolio link undermines an otherwise strong profile.
+
+## Before Publishing
+
+* Decide which fields are displayed publicly versus kept private — confirm whether phone numbers and addresses are visible before this form goes live.
+* Set up a review step so new profiles are checked for accurate categories, working links, and appropriate images before appearing in the directory.
+* If members claim licenses or certifications in regulated fields, state that credentials are self-reported and not verified by you unless you have a verification process.
+* Tell members how to update their profile later, since outdated contact details cause missed inquiries.

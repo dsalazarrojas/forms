@@ -1,46 +1,36 @@
-# market_entry_research_consulting_contact_form - Help Guide
+# Market Entry Research Consulting Contact — Help Guide
+
 ## Purpose
-This form is designed to collect contact information and details from potential clients or partners for market entry research consulting services. The form helps the consulting team to understand the client's needs, preferences, and project status, facilitating efficient communication and project coordination.
+This inquiry form connects companies considering a new market with our market-entry research consulting team. It collects who you are, which market you are targeting, the type of research or advisory support you need, and where your planning currently stands. A consultant reviews each submission and replies with suggested next steps, an indicative scope, and a proposed time for a discovery call.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
-
-1. Select the contact person from the list provided.
-2. Enter a valid email address for contact.
-3. Enter a brief subject line summarizing the purpose of the contact.
-4. Enter a detailed message describing the consulting needs or project status.
-5. If required, attach relevant files (images, documents, or videos).
-6. Specify the project status (in progress, completed, or not started).
-7. Choose the file type (image, document, or video).
-8. Select the file size (small, medium, or large).
-9. Choose the file format (PDF, DOCX, or CSV).
+1. Enter your name, work email, and optionally a direct phone number.
+2. Tell us which company or organization you are writing on behalf of.
+3. Name the city, country, or region you are considering entering.
+4. Pick the service that best matches your need and the stage your project is at.
+5. Optionally note your timeline and how you would prefer we reply.
+6. Describe your goals and open questions in the message box, then submit.
 
 ## Field-by-Field Explanation
-- **Contact Person**: Choose the person you are contacting us for market entry research consulting services.
-  - Select one of the provided options: John Doe, Jane Doe, or Other.
-- **Email**: Enter a valid email address for us to respond to.
-  - This field is required.
-- **Subject**: Briefly describe the purpose of your contact or message.
-  - This field is optional.
-- **Message**: Provide detailed information about your consulting needs or project status.
-  - This field is required.
-- **Attach File**: Attach relevant files to support your message.
-  - This field is optional.
-  - Please upload files that match your selected file type and format.
-- **Project Status**: Specify the current status of your project.
-  - Select from: In Progress, Completed, or Not Started. This field is required.
-- **File Type**: Choose the type of file you attached.
-  - Select one of the options: Image, Document, or Video.
-  - This field is optional but relevant for file attachment guidance.
-- **File Size**: Specify the size of the attached file.
-  - Choose from: Small, Medium, or Large.
-  - This field is optional but helpful for file management purposes.
-- **File Format**: Choose the format of the attached file.
-  - Select one of the options: PDF, DOCX, or CSV.
-  - This field is optional but important for file compatibility.
+- **Your Name** (required): First and last name so our consultants know who they are replying to.
+- **Work Email** (required): The address we will use to send a response and proposed next steps.
+- **Phone Number** (optional): A direct line, only if you would rather talk by phone.
+- **Company or Organization** (required): The business considering the market entry; this shapes the research context.
+- **Target Market or Region** (required): The specific geography you want to enter, as narrow or broad as your thinking currently is.
+- **Service You Need Most** (required): The closest match to your need — feasibility research, competitor analysis, regulatory assessment, partner search, or "not sure yet."
+- **Where Your Project Stands** (required): From early exploration through launch-ready, so the first conversation is pitched at the right level.
+- **Desired Timeline** (optional): When you ideally want findings in hand or operations started.
+- **Your Goals and Questions** (required): What you want to learn, what research already exists internally, and the decisions this work should support.
+- **Preferred Reply Method** (optional): Email, phone call, or either.
 
 ## Tips
-- Ensure you provide valid and up-to-date contact information.
-- Be specific and clear in your message about your consulting needs or project status.
-- Attach relevant files if necessary to support your message.
-- If you are unsure about any field, contact our consulting team for clarification.
+- Name the specific geography rather than "international expansion" — it lets us prepare relevant examples before we reply.
+- Mention any internal research or data you already hold; it changes what we would propose.
+- Please do not include confidential financials or trade secrets in this form; sensitive material can be shared under NDA later in the process.
+
+## Before publishing
+- Confirm the inbox that receives submissions is monitored and set an internal service-level expectation (for example, first reply within two business days) before going live.
+- If several consultants or practice areas exist, edit the "Service You Need Most" options to match your actual offerings so routing is accurate.
+- This form is an inquiry channel only: submitting it does not create an engagement, and scope and fees must be agreed in a separate proposal or statement of work.
+- Do not collect confidential financials, customer lists, or trade secrets through this unencrypted web form — handle those under NDA after first contact.
+- If you add file upload or CRM integrations later, update this guide's field list so it keeps matching the live form.

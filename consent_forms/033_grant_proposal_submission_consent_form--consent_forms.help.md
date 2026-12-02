@@ -1,40 +1,28 @@
-# grant_proposal_submission_consent_form - Help Guide
+# Grant Proposal Submission Consent Form - Help Guide
+
 ## Purpose
-The grant_proposal_submission_consent_form is used to gather information for grant proposals submitted to the organization. It is completed by the grant applicant or their representative to provide context and requirements for the grant proposal.
+This form records an organization's formal submission of a grant proposal to a funder, along with authorization from the person filing it. It is completed by the staff member or representative authorized to submit on the organization's behalf. It captures the proposal's title, amount and grant period, applicant details, the type and purpose of the request, and a signed confirmation that the submitter is authorized to file it.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-* Read the form carefully and ensure you are submitting the correct form for the intended purpose.
-* Enter the grant amount and start and end dates of the grant proposal.
-* Provide the name and address of the organization submitting the grant proposal.
-* Enter the contact person's name, email, and phone number.
-* Select the type of grant proposal (yes/no).
-* Enter the purpose of the grant proposal.
+1. Enter the proposal title exactly as it appears on your application materials.
+2. Fill in the amount requested and the start and end dates of the proposed grant period.
+3. Provide your organization's legal name and mailing address, plus a contact person funders can reach.
+4. Select every grant category that applies, summarize the purpose and impact, and answer the authorization question.
 
 ## Field-by-Field Explanation
-### **Grant Amount** (`grant_amount`, Number, Optional)
-Enter the amount of the grant being requested.
-### **Grant Start Date** (`grant_start_date`, Date, Optional)
-Enter the start date of the grant.
-### **Grant End Date** (`grant_end_date`, Date, Optional)
-Enter the end date of the grant.
-### **Organization Name** (`organization_name`, Text, Optional)
-Enter the name of the organization submitting the grant proposal.
-### **Organization Address** (`organization_address`, Text, Optional)
-Enter the address of the organization submitting the grant proposal.
-### **Contact Person** (`contact_person`, Text, Optional)
-Enter the name of the person representing the organization.
-### **Contact Email** (`contact_email`, Email, Optional)
-Enter the email address of the contact person.
-### **Contact Phone** (`contact_phone`, Text, Optional)
-Enter the phone number of the contact person.
-### **Grant Type** (`grant_type`, Select Multiple, Optional)
-Select one or multiple types of grant proposals.
-### **Grant Purpose** (`grant_purpose`, Text, Optional)
-Enter a brief description of the grant proposal's purpose.
- 
-## Tips
-* Make sure to enter accurate and up-to-date information for each field.
-* Review the form carefully before submitting it.
-* If you have any questions or concerns, contact the organization's contact person.
+
+* **Proposal Title** (`grant_proposal_submission_consent_form`, text, required): The exact title used on your application so reviewers can match this record to your file.
+* **Amount Requested** (`grant_amount`, number, required): The total dollar amount you are asking the funder for.
+* **Grant Period Start** (`grant_start_date`, date, required): When funds would first be spent if awarded.
+* **Grant Period End** (`grant_end_date`, date, required): When the funded work is expected to be complete.
+* **Organization Name** (`organization_name`, text, required): The legal name of the applying organization, matching your registration documents.
+* **Organization Address** (`organization_address`, text, required): Mailing address including city, state or province, and postal code.
+* **Contact Person** (`contact_person`, text, required): Who reviewers should contact with questions during evaluation.
+* **Contact Email** (`contact_email`, email, required): A monitored inbox for all correspondence about this submission.
+* **Contact Phone** (`contact_phone`, text, not required): Daytime phone number including area code.
+* **Grant Type** (`grant_type`, select_multiple, required): Every category describing the request — program funding, capital project, research, general operating support, or scholarship/award.
+* **Purpose and Expected Impact** (`grant_purpose`, text, required): Two or three sentences on what the funds will accomplish and who benefits.
+* **Submission Authorization** (`submission_consent`, select_one, required): Your confirmation that you are authorized to submit this proposal for your organization.
+
+## Before Publishing
+Submitting this form does not guarantee funding or create any award obligation; make that clear wherever the form is promoted. Confirm the funder's deadline and whether they require attachments — budgets, board letters, audited financials — that this form does not collect, and link those requirements next to the form. Verify what proof of charitable status the funder needs before submission, since requirements differ by jurisdiction. Do not ask applicants to enter confidential information beyond what the funder actually reviews, and state how long submissions are retained.

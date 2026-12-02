@@ -15,30 +15,164 @@ inputSchema:
     title: Volunteer Intake Form
     pages:
     - id: 1
-      name: volunteer_intake_form_page_1
-      label: Event Details
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: event_details
-      label: event_details
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: volunteer_details
-      label: volunteer_details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: A contact email where we can reach you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number where we can reach you.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: address
+      label: Home Address
+      hint: Your current street address.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: city
+      label: City
+      hint: The city where you live.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: state
+      label: State
+      hint: The state where you live.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: zip
+      label: ZIP Code
+      hint: Your postal code.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: date_of_birth
+      label: Date Of Birth
+      hint: Your date of birth, used to confirm your age and for volunteer records.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: The name of someone to contact in case of an emergency.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: The phone number of your emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: event
+      label: Event You Are Volunteering For
+      hint: Enter the name of the event you are signing up to volunteer for.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: availability
+      label: Availability
+      hint: Select when you are available to volunteer.
+      type: select_multiple
+      options:
+      - Weekdays
+      - Weekends
+      - Mornings
+      - Afternoons
+      - Evenings
+      required: true
+    - id: 14
+      name: areas_of_interest
+      label: Areas Of Interest
+      hint: Select the tasks you would like to help with.
+      type: select_multiple
+      options:
+      - Event Setup
+      - Guest Services
+      - Registration
+      - Food Service
+      - Cleanup
+      - Other
+      required: false
+    - id: 15
+      name: experience
+      label: Volunteer Experience
+      hint: Let us know your level of volunteer experience.
+      type: select_one
+      options:
+      - First-Time
+      - Some Experience
+      - Experienced
+      required: false
+    - id: 16
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: Note any dietary restrictions so we can plan meals for you.
       type: text
       options: []
       required: false
+    - id: 17
+      name: shirt_size
+      label: T-Shirt Size
+      hint: Choose a T-shirt size if shirts are provided for volunteers.
+      type: select_one
+      options:
+      - XS
+      - S
+      - M
+      - L
+      - XL
+      - XXL
+      required: false
+    - id: 18
+      name: photo_consent
+      label: Photo Release Consent
+      hint: Do you consent to being photographed or filmed during the event for promotional materials?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 19
+      name: signature
+      label: Signature
+      hint: Sign to confirm the information you provided is accurate.
+      type: note
+      options: []
+      required: true
+    - id: 20
+      name: date
+      label: Date
+      hint: The date you are completing this form.
+      type: date
+      options: []
+      required: true

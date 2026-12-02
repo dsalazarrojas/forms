@@ -128,7 +128,7 @@ inputSchema:
       options:
       - Yes - scanned
       - Yes - not scanned
-      - 'False'
+      - 'No'
       - Unknown
       required: true
     - id: 16
@@ -163,7 +163,7 @@ inputSchema:
       hint: Injury status
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes - minor
       - Yes - moderate
       - Yes - severe
@@ -221,8 +221,8 @@ inputSchema:
       hint: Parasite control
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Will schedule
       required: true
     - id: 26
@@ -231,8 +231,8 @@ inputSchema:
       hint: Flea control
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not needed
       required: true
     - id: 27
@@ -254,7 +254,7 @@ inputSchema:
       options:
       - Yes - full set
       - Yes - limited
-      - 'False'
+      - 'No'
       required: true
     - id: 29
       name: source_information

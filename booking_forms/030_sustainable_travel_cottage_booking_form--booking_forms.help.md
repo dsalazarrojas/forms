@@ -1,34 +1,23 @@
-# sustainable_travel_cottage_booking_form - Help Guide
+# Sustainable Travel Cottage Booking Form - Help Guide
 
 ## Purpose
-This form is designed to help users book a stay at a sustainable travel cottage. The form collects essential information to facilitate a smooth and efficient booking process.
+This form lets travelers request a stay at a cottage marketed for sustainable travel. It is used by guests to provide party size, dates, arrival plans, and contact details so the host can confirm availability and share low-impact travel guidance. The host uses it to manage bookings and prepare the property.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Review the form carefully to ensure you provide accurate and complete information.
-2. Complete each field according to the explanations provided below.
+Enter the lead guest name and number of guests, then select check-in and check-out dates. Tell the host how you plan to arrive and any accommodation preferences, and provide an email for confirmation. Add any dietary, accessibility, or sustainability-related requests in the final notes field.
 
 ## Field-by-Field Explanation
+* **Guest Full Name**: Lead guest name for the booking. Required.
+* **Number of Guests**: Total people in your party. Required.
+* **Check-In Date**: Arrival date. Required.
+* **Check-Out Date**: Departure date. Required.
+* **Number of Nights**: Nights staying; optional if dates already given.
+* **How Will You Arrive?**: Train, bus, car, bicycle, or on foot — helps the host advise on low-impact options.
+* **Accommodation Preferences**: Select any preferences such as ground floor, low-impact cleaning, composting, or plastic-free.
+* **Payment Method**: Credit Card, Bank Transfer, or PayPal.
+* **Email Address**: Confirmation will be sent here. Required.
+* **Phone Number**: For arrival-day coordination.
+* **Additional Requests**: Dietary, accessibility, or other notes for the host.
 
-* **Booking Details** (`1`, `text`, required: false):
-    * This is the main booking information field. You can enter a brief description of your stay, including any special requests or requirements.
-* **Guest Details** (`2`, `text`, required: false):
-    * Provide information about yourself, such as your name and any other guests traveling with you.
-* **Dates** (`3`, `date`, required: false):
-    * Enter the dates of your stay, in the format of `mm/dd/yyyy`.
-* **Stay Length** (`4`, `number`, required: false):
-    * Enter the number of nights you plan to stay at the sustainable travel cottage.
-* **Arrival Method** (`5`, `select_one`, required: false):
-    * Choose how you would like to arrive at the cottage, such as 'Yes' for a guided tour or 'No' for self-guided arrival.
-* **Accommodation Preferences** (`6`, `select_multiple`, required: false):
-    * Select any accommodation preferences you have, such as 'Yes' for a private room or 'No' for a shared room.
-* **Payment Method** (`7`, `select_one`, required: false):
-    * Choose your preferred payment method, such as 'Yes' for credit card or 'No' for bank transfer.
-* **Comments** (`8`, `note`, required: false):
-    * Add any additional comments or notes about your stay, such as special requests or dietary restrictions.
-* **Email** (`9`, `email`, required: false):
-    * Enter your email address for communication purposes.
-* **Phone** (`10`, `text`, required: false):
-    * Provide your phone number for contact purposes.
+## Before publishing
+This is a booking request, not a guaranteed reservation — confirm availability and any deposit or cancellation terms before taking payment. If you market the cottage as "sustainable" or "eco," use only claims you can substantiate (certifications, energy source, waste practices) and avoid implying formal eco-certification you do not hold. Provide accurate arrival directions and do not require guests to use a specific transport mode. Handle contact details under your privacy policy and clarify whether sustainability preferences affect price or room assignment.

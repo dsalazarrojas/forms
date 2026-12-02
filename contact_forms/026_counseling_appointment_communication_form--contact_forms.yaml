@@ -1,71 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: counseling_appointment_communication_form
+    title: Counseling Appointment Communication Form
     pages:
     - id: 1
       name: form_title
-      label: counseling_appointment_communication_form
-      hint: null
+      label: Subject of Your Message
+      hint: A short summary, such as "Reschedule Thursday session" or "Billing question about last month."
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: name
-      label: client_name
-      hint: null
+      label: Your Full Name
+      hint: The name your appointment is booked under.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Used to reply to your message and send confirmations.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: date
-      label: appointment_date
-      hint: null
+      label: Appointment Date
+      hint: The date your message is about — an existing appointment or a date you'd like to request.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: time
-      label: time
-      hint: null
+      label: Preferred Time
+      hint: For new or rescheduled appointments, the time of day that works best for you.
       type: time
       options: []
       required: false
     - id: 6
       name: purpose
-      label: purpose_of_visit
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Reason for Message
+      hint: Pick the category that best fits so your message reaches the right staff member quickly.
+      type: select_one
+      options:
+      - Request an appointment
+      - Reschedule or cancel
+      - Billing question
+      - Records or paperwork
+      - General question
+      required: true
     - id: 7
       name: message
-      label: message
-      hint: null
+      label: Message Details
+      hint: Anything else the office should know. Please avoid detailed personal or health information — this channel is for scheduling matters.
       type: text
       options: []
       required: false
     - id: 8
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Phone Number
+      hint: A number the office can use if a phone reply is needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: preferred_contact
-      label: preferred_contact
-      hint: null
+      label: Preferred Reply Method
+      hint: How we may respond to you. If you choose Phone or Text Message, mention in your message whether voicemail or texts are okay.
       type: select_one
       options:
       - Email
       - Phone
       - Text Message
-      required: false
+      required: true

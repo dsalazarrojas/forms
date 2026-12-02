@@ -1,85 +1,41 @@
-# Capacity Planning Checklist - Help Guide
+# Data Backup and Recovery Strategy Checklist - Help Guide
 ## Purpose
-This form is designed to help organizations assess and document their capacity planning and backup strategy. It's used to gather information about the organization's infrastructure, backup systems, and disaster recovery procedures.
+This checklist helps IT staff and operations managers assess and document their organization's data backup and recovery setup — from storage capacity and server hardware to backup frequency, recovery objectives, and failover readiness. It collects current-state facts so that gaps are identified and turned into concrete improvement recommendations. Use it before an upgrade, after an incident, or as part of a regular review cycle.
 
 ## How To Complete This Form
-
-1. Fill out the form completely, providing all required information.
-2. Review each section carefully to ensure accuracy.
-3. Select the correct options from the drop-down menus.
-4. Enter numerical values in the correct format (e.g., numbers, percentages).
-5. Describe any improvements or recommendations in the "Recommendations for Improvement" field.
+1. Complete the organization information first so results can be attributed correctly.
+2. Enter current-state numbers (storage, utilization, growth, servers, server age) as best you know them; estimates are acceptable where exact figures are unknown.
+3. Answer each question based on what is actually in place today, not what is planned.
+4. Add specific, actionable improvements to "Recommendations for Improvement" at the end.
 
 ## Field-by-Field Explanation
 
-* **Organization Name** (4): Enter your organization's name as it should be displayed on the report.
-* **Department or Division** (5): Enter the department or division name associated with this assessment.
-* **Assessment Date** (6): Enter the date this assessment was completed.
-* **Assessor Name** (7): Enter your name as the assessor completing this form.
-* **Assessor Email** (8): Enter your email address for contact purposes.
-* **Current Storage Capacity (TB)** (10): Enter the total storage capacity in terabytes (TB).
-* **Current Storage Utilization (%)** (11): Enter the current storage utilization as a percentage.
-* **Estimated Monthly Data Growth (%)** (12): Enter the estimated monthly data growth rate as a percentage.
-* **Number of Servers** (14): Enter the total number of servers.
-* **Average Server Age (years)** (15): Enter the average age of the servers in years.
-* **Hardware Refresh Needed Soon?** (16): Select one of the options:
-	+ Yes, critical
-	+ Yes, planned
-	+ Maybe in 6 months
-	+ No, current
-* **Current Backup System in Place?** (18): Select one of the options:
-	+ Yes, comprehensive
-	+ Yes, partial
-	+ Basic backup
-	+ No
-* **Backup Frequency** (19): Select one of the options:
-	+ Real-time
-	+ Hourly
-	+ Daily
-	+ Weekly
-	+ Monthly
-	+ No regular backups
-* **Backup Storage Location** (20): Select all applicable options:
-	+ On-site
-	+ Off-site
-	+ Cloud storage
-	+ Multiple locations
-	+ Other
-* **Backup Testing Schedule** (21): Select one of the options:
-	+ Monthly tests
-	+ Quarterly tests
-	+ Annual tests
-	+ No regular testing
-* **Disaster Recovery Plan in Place?** (23): Select one of the options:
-	+ Yes, documented
-	+ Yes, informal
-	+ Partial plan
-	+ No
-* **Recovery Time Objective (RTO) Defined?** (24): Select one of the options:
-	+ Yes, minutes
-	+ Yes, hours
-	+ Yes, days
-	+ No
-* **Recovery Point Objective (RPO) Defined?** (25): Select one of the options:
-	+ Yes, minutes
-	+ Yes, hours
-	+ Yes, days
-	+ No
-* **Is Data Properly Classified by Criticality?** (27): Select one of the options:
-	+ Yes, fully classified
-	+ Partially classified
-	+ Not classified
-* **Critical Systems Identified?** (28): Select one of the options:
-	+ Yes, documented
-	+ Yes, informally
-	+ Not identified
-* **System Redundancy in Place?** (30): Select one of the options:
-	+ Yes, full redundancy
-	+ Yes, partial redundancy
-	+ No redundancy
-* **Failover Testing Completed?** (31): Select one of the options:
-	+ Yes, regularly
-	+ Yes, once
-	+ Planned
-	+ No
-* **Recommendations for Improvement** (32): Describe any needed improvements or recommendations.
+* **Organization Name**: Enter your organization's name as it should appear on the report.
+* **Department or Division**: Enter the department or division this assessment covers.
+* **Assessment Date**: Enter the date this assessment is completed.
+* **Assessor Name**: Enter your name as the person completing the form.
+* **Assessor Email**: Enter your email so results can be returned to you.
+* **Current Storage Capacity (TB)**: Enter total storage available in terabytes.
+* **Current Storage Utilization (%)**: Enter the percentage of storage currently in use.
+* **Estimated Monthly Data Growth (%)**: Enter the estimated monthly growth rate as a percentage, if known.
+* **Number of Servers**: Enter the total number of servers in scope.
+* **Average Server Age (years)**: Enter the average age of those servers in years.
+* **Hardware Refresh Needed Soon?**: Choose how urgently hardware needs replacing.
+* **Current Backup System in Place?**: Choose what level of backup exists today.
+* **Backup Frequency**: Choose how often backups run.
+* **Backup Storage Location**: Choose all locations where backups are stored.
+* **Backup Testing Schedule**: Choose how often backups are actually restored and tested.
+* **Disaster Recovery Plan in Place?**: Choose whether a written recovery plan exists.
+* **Recovery Time Objective (RTO) Defined?**: Choose the target time to restore service after an outage.
+* **Recovery Point Objective (RPO) Defined?**: Choose the maximum amount of data loss you can accept.
+* **Is Data Properly Classified by Criticality?**: Choose whether data is sorted by how important it is.
+* **Critical Systems Identified?**: Choose whether the systems that must keep running are documented.
+* **System Redundancy in Place?**: Choose the level of backup hardware or path redundancy in place.
+* **Failover Testing Completed?**: Choose whether failover has been tested.
+* **Recommendations for Improvement**: Describe the most important gaps and the actions to close them.
+
+## Before Publishing
+- This checklist captures a current-state snapshot. It does not guarantee that backups are restorable, so do not present a completed checklist as proof of disaster recovery readiness — only a tested restore can demonstrate that.
+- The form records infrastructure details (storage, servers, backup locations) that are sensitive. Limit access to IT staff and management who need the information, and do not publish completed assessments broadly.
+- Review the RTO, RPO, and redundancy options against your organization's actual targets before publishing, and add any internal targets the current choices do not cover.
+- Assign an owner to each "No" or partial answer so identified gaps translate into tracked follow-up actions rather than disappearing into a completed form.

@@ -12,96 +12,104 @@
 inputSchema:
   type: object
   properties:
-    title: Feedback for ssdp_graduate
+    title: SSDP Graduate Feedback Form
     pages:
     - id: 1
-      name: feedback_for_ssdp_graduate
-      label: Feedback
-      hint: null
+      name: reviewer_name
+      label: Your Name
+      hint: Your name, as the person providing feedback.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: comments
-      label: Comments
-      hint: null
+      name: reviewer_role
+      label: Your Relationship to the Graduate
+      hint: For example, supervisor, colleague, mentor, or community partner.
       type: text
       options: []
       required: false
     - id: 3
-      name: date_of_submission
-      label: Date of submission
-      hint: null
-      type: date
+      name: graduate_name
+      label: Graduate Being Reviewed
+      hint: Full name of the SSDP graduate this feedback is about.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: submitter_name
-      label: Submitter Name
-      hint: null
+      name: program_cohort
+      label: Program Cohort or Year
+      hint: The cohort or graduation year, if you know it.
       type: text
       options: []
       required: false
     - id: 5
-      name: submitted_by
-      label: Submitted by
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate the graduate's overall performance in the role or project you observed.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Below average
+      - 3 - Average
+      - 4 - Above average
+      - 5 - Excellent
+      required: true
     - id: 6
-      name: feedback_on
-      label: Feedback on
-      hint: null
+      name: strengths
+      label: Key Strengths
+      hint: Describe the graduate's strongest skills and contributions you observed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: peer_feedback
-      label: Peer Feedback
-      hint: null
+      name: areas_for_growth
+      label: Areas for Growth
+      hint: Suggest areas where the graduate could continue to develop.
       type: text
       options: []
       required: false
     - id: 8
-      name: date_of_submission_1
-      label: Date of submission 1
-      hint: null
-      type: date
-      options: []
+      name: skills_demonstrated
+      label: Skills Demonstrated
+      hint: Select the skills the graduate demonstrated in your work together.
+      type: select_multiple
+      options:
+      - Leadership
+      - Communication
+      - Program planning
+      - Advocacy
+      - Community organizing
+      - Facilitation
+      - Other
       required: false
     - id: 9
-      name: submitted_by_1
-      label: Submitted by 1
-      hint: null
+      name: impact_description
+      label: Impact Observed
+      hint: Give one or two concrete examples of the graduate's impact.
       type: text
       options: []
       required: false
     - id: 10
-      name: feedback_on_1
-      label: Feedback on 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: recommendation
+      label: Recommendation
+      hint: Would you recommend this graduate for future program roles or opportunities?
+      type: select_one
+      options:
+      - Yes, without reservations
+      - Yes, with reservations
+      - 'No'
+      required: true
     - id: 11
-      name: peer_feedback_1
-      label: Peer Feedback 1
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like the program team to know.
       type: text
       options: []
       required: false
     - id: 12
-      name: submitter_name_1
-      label: Submitter Name 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: submitted_by_1
-      label: Submitted by 1
-      hint: null
-      type: text
+      name: date_submitted
+      label: Date of Feedback
+      hint: The date this feedback was completed.
+      type: date
       options: []
       required: false

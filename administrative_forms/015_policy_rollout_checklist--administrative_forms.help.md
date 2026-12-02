@@ -1,27 +1,32 @@
-# policy_rollout_checklist - Help Guide
+# Policy Rollout Checklist - Help Guide
+
 ## Purpose
-The policy rollout checklist is a form used to track the status and progress of policy implementations. It collects information about new policies, their titles, descriptions, types, owners, statuses, due dates, completion dates, communication plans, and review cycles.
+This checklist tracks the rollout of a new or updated organizational policy. It is used by policy owners, compliance leads, and department managers to document what the policy covers and where it stands. The form collects the policy title and summary, category, owner, effective date, rollout status, timelines, communication approach, and review schedule.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the required fields, if any.
-2. For each field, provide accurate and relevant information about the policy rollout.
-3. Double-check the provided information before submitting.
+1. Enter the policy title, summary, category, owner, and effective date.
+2. Select the current rollout status and enter the tasks due date.
+3. Describe the communication plan and date, select the review cycle, and add any checklist notes.
 
 ## Field-by-Field Explanation
-- **New Policy** (`1`, `text`, optional): Enter the name of the new policy.
-- **Policy Title** (`2`, `text`, optional): Enter the title of the policy, briefly describing its purpose and scope.
-- **Policy Description** (`3`, `text`, optional): Enter a detailed description of the policy.
-- **Policy Type** (`4`, `select_one`, optional): Choose the type of policy, selecting from options 'Yes' or 'No'.
-- **Policy Owner** (`5`, `select_one`, optional): Indicate if the policy is owned by 'Yes' or 'No'.
-- **Policy Status** (`6`, `select_multiple`, optional): Choose the status of the policy from options Draft, In Development, Published, or Expired.
-- **Tasks Due Date** (`7`, `date`, optional): Enter the due date for tasks related to the policy in the format YYYY-MM-YY.
-- **Tasks Completed Date** (`8`, `date`, optional): Enter the date when tasks related to the policy were completed in the format YYYY-MM-YY.
-- **Communication Plan** (`9`, `text`, optional): Describe the plan for communicating with stakeholders.
-- **Communication Date** (`10`, `date`, optional): Enter the date when communication with stakeholders took place in the format YYYY-MM-YY.
-- **Review Cycle** (`11`, `text`, optional): Provide the review cycle for the policy.
+
+* **Policy Title** (policy_title, text, required): Official name as it will appear to staff.
+* **Policy Summary** (policy_description, text, required): One-to-two sentence scope and purpose.
+* **Policy Category** (policy_type, select_one, required): HR and Workplace, Compliance and Legal, IT and Security, Operations, or Other.
+* **Policy Owner** (policy_owner, text, required): Person or team accountable for implementation and updates.
+* **Effective Date** (effective_date, date, required): Date the policy becomes active.
+* **Rollout Status** (policy_status, select_one, required): Draft, Under Review, Approved, Published, or Archived.
+* **Tasks Due Date** (tasks_due_date, date, optional): Deadline for completing remaining rollout steps.
+* **Communication Plan** (communication_plan, text, optional): Channels for notifying staff, such as email, training, or intranet.
+* **Communication Date** (communication_date, date, optional): When notification happened or is planned.
+* **Review Cycle** (review_cycle, select_one, optional): Monthly, Quarterly, Annually, Every Two Years, or As Needed.
+* **Checklist Notes** (checklist_notes, text, optional): Risks, blockers, or follow-up actions.
 
 ## Tips
-* Be accurate and precise when filling out this form to ensure correct tracking and monitoring of policy rollouts.
-* Use the provided options for select and select_multiple fields to ensure consistency in data entry.
-* Check the form before submission to avoid errors and ensure all fields are filled out correctly.
+
+* Keep the summary plain and jargon-free so staff understand what changes.
+* Update the status as the rollout progresses rather than creating duplicate entries.
+
+## Before publishing
+
+This checklist organizes internal rollout tasks; it does not certify legal compliance or that staff have read and acknowledged the policy. Confirm that category and status options match your governance process and that effective dates are coordinated with training and communications before publishing. Restrict editing to authorized policy owners and retain completed checklists per your document-control policy. Have compliance or HR review the policy itself separately — this form tracks the rollout, not the policy's legal sufficiency.

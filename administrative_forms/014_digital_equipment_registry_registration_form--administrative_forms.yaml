@@ -1,79 +1,93 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: digital_equipment_registry_registration_form
+    title: Digital Equipment Registry Entry
     pages:
     - id: 1
       name: business_name
-      label: Business Name
-      hint: null
+      label: Business or Department Name
+      hint: Department or business unit that owns this equipment (e.g., IT, Marketing)
       type: text
       options: []
       required: false
     - id: 2
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Responsible Contact Name
+      hint: Full name of the person responsible for this device
       type: text
       options: []
       required: true
     - id: 3
-      name: location
-      label: Location
-      hint: null
-      type: text
+      name: contact_email
+      label: Responsible Contact Email
+      hint: Work email of the responsible contact for follow-up
+      type: email
       options: []
       required: true
     - id: 4
-      name: device_type
-      label: Device Type
-      hint: null
+      name: location
+      label: Equipment Location
+      hint: Building, room, or site where the device is currently placed
       type: text
       options: []
       required: true
     - id: 5
-      name: device_make
-      label: Device Make
-      hint: null
-      type: text
-      options: []
+      name: device_type
+      label: Device Type
+      hint: Select the category that best describes this equipment
+      type: select_one
+      options:
+      - Laptop
+      - Desktop
+      - Tablet
+      - Smartphone
+      - Printer / Scanner
+      - Network Device
+      - Other
       required: true
     - id: 6
-      name: device_model
-      label: Device Model
-      hint: null
+      name: device_make
+      label: Device Make
+      hint: Manufacturer, e.g., Dell, Apple, HP, Lenovo
       type: text
       options: []
       required: true
     - id: 7
-      name: device_serial
-      label: Device Serial
-      hint: null
+      name: device_model
+      label: Device Model
+      hint: Model number or name as shown on the device label
       type: text
       options: []
       required: true
     - id: 8
+      name: device_serial
+      label: Serial Number
+      hint: Unique serial number from the device or asset tag
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: device_description
       label: Device Description
-      hint: null
+      hint: Brief purpose or distinguishing features, e.g., "Reception check-in kiosk"
       type: text
       options: []
       required: false
-    - id: 9
+    - id: 10
       name: device_status
-      label: Status
-      hint: null
-      type: text
+      label: Current Status
+      hint: Operational state of the equipment right now
+      type: select_one
+      options:
+      - In Use
+      - Available — In Storage
+      - Under Maintenance
+      - Retired / Decommissioned
+      required: true
+    - id: 11
+      name: registration_date
+      label: Registration Date
+      hint: Date this entry is being created or updated
+      type: date
       options: []
       required: true

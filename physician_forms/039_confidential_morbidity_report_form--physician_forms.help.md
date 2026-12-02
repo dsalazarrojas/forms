@@ -1,6 +1,6 @@
 # Confidential Morbidity Report Form - Help Guide
 ## Purpose
-The purpose of this form is for healthcare providers to report morbidity data to public health departments. It collects demographic and clinical information about patients to facilitate accurate tracking and response to public health concerns.
+This form is for healthcare providers reporting patient morbidity information to a public health department, such as for reportable infectious diseases or other conditions of public health interest. It captures identifying and demographic patient details (initials, date of birth, address), clinical information (diagnosis, symptoms, hospitalization, outcome), and the reporting physician's certification. Public health staff use the submitted data for surveillance, contact tracing, and response decisions — so accuracy and completeness directly affect those efforts.
 
 ## How To Complete This Form
 1. Fill in the required fields marked with an asterisk (\*).
@@ -40,3 +40,11 @@ The purpose of this form is for healthcare providers to report morbidity data to
 - **Additional Clinical Notes** (`additional_notes`, text): Enter any additional information or context about the patient.
 - **Physician Certification** (`physician_signature`, select_one, \*): Select whether you certify this report.
 - **Signature Date** (`signature_date`, date, \*): Enter the date you signed this report.
+
+## Before Publishing
+
+* **Confirm the reportable-condition list with the health department**: The `Is This a Reportable Condition` field should reflect the health department's current reportable conditions. Verify the list and any reporting deadlines locally before using this form, and make sure the ICD-10 code field is validated against current codes.
+* **Protect patient confidentiality**: This form contains sensitive clinical and identifying data. Store completed reports securely, restrict access to authorized public health staff, and follow your organization's rules for sharing patient information; do not imply that using this form by itself makes transmission compliant.
+* **Clarify the reporting pathway**: Decide whether providers submit this directly to the health department or through a facility intermediary, and publish the correct submission instructions and contact so reports reach the right place quickly.
+* **Distinguish this from emergency reporting**: If immediate telephone reporting is required for certain conditions (for example, suspected outbreaks), state that requirement on the page linking to this form; a written form should not replace urgent direct notification where required.
+* **Don't overstate scope**: This form is a reporting template, not a substitute for a jurisdiction's official reporting form or legal requirements. Provide a disclaimer that providers must follow their local health authority's instructions.

@@ -6,281 +6,142 @@ inputSchema:
     - id: 1
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Your full name as you'd like it to appear in the conference
       type: text
       options: []
       required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: We'll send the conference link and updates to this address
       type: email
       options: []
       required: true
     - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: In case we need to reach you about the event
       type: text
       options: []
       required: true
     - id: 4
       name: event_date
       label: Event Date
-      hint: null
+      hint: The date of the virtual conference
       type: date
       options: []
       required: true
     - id: 5
       name: event_time
       label: Event Time
-      hint: null
+      hint: The time the conference is scheduled to start
       type: time
       options: []
       required: true
     - id: 6
       name: timezone
       label: Time Zone
-      hint: null
+      hint: The time zone your event times are set in
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Eastern Time (ET)
+      - Central Time (CT)
+      - Mountain Time (MT)
+      - Pacific Time (PT)
+      - Alaska Time (AKT)
+      - Hawaii-Aleutian Time (HST)
+      - Other
+      required: true
     - id: 7
       name: event_location
       label: Event Location
-      hint: null
+      hint: Conference URL or platform, if you already have it
       type: text
       options: []
       required: false
     - id: 8
       name: event_description
       label: Event Description
-      hint: null
+      hint: A short description of the conference, if known
       type: text
       options: []
       required: false
     - id: 9
       name: participant_consent
-      label: Participant Consent
-      hint: null
-      type: select_multiple
+      label: I Agree to Participate in This Virtual Conference
+      hint: Required to attend the event
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 10
       name: participant_consent_2
-      label: Participant Consent 2
-      hint: null
-      type: select_multiple
+      label: I Consent to My Email Address Being Shared With Other Participants
+      hint: Choose yes only if you want your email shared
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 11
       name: participant_consent_3
-      label: Participant Consent 3
-      hint: null
-      type: select_multiple
+      label: I Consent to My Phone Number Being Shared With Other Participants
+      hint: Choose yes only if you want your phone number shared
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 12
       name: participant_consent_4
-      label: Participant Consent 4
-      hint: null
-      type: select_multiple
+      label: I Consent to My Location Being Shared With Other Participants
+      hint: Choose yes only if you want your location shared
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 13
       name: participant_consent_5
-      label: Participant Consent 5
-      hint: null
-      type: select_multiple
+      label: I Consent to Event Details Being Shared With Other Participants
+      hint: Choose yes only if you want event details shared
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 14
       name: participant_consent_6
-      label: Participant Consent 6
-      hint: null
-      type: select_multiple
+      label: I Consent to My Name Being Shared With Other Participants
+      hint: Choose yes only if you want your name shared
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 15
       name: participant_consent_7
-      label: Participant Consent 7
-      hint: null
-      type: select_multiple
+      label: I Consent to Receiving Updates About This Conference
+      hint: Choose yes if you'd like to receive conference updates
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 16
       name: participant_consent_8
-      label: Participant Consent 8
-      hint: null
-      type: select_multiple
+      label: I Consent to Being Photographed or Recorded During the Conference
+      hint: Choose yes only if you agree to photos or recordings
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 17
-      name: participant_consent_9
-      label: Participant Consent 9
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: participant_consent_10
-      label: Participant Consent 10
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: participant_consent_11
-      label: Participant Consent 11
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: participant_consent_12
-      label: Participant Consent 12
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: participant_consent_13
-      label: Participant Consent 13
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: participant_consent_14
-      label: Participant Consent 14
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: participant_consent_15
-      label: Participant Consent 15
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: participant_consent_16
-      label: Participant Consent 16
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: participant_consent_17
-      label: Participant Consent 17
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 26
-      name: participant_consent_18
-      label: Participant Consent 18
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 27
-      name: participant_consent_19
-      label: Participant Consent 19
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 28
-      name: participant_consent_20
-      label: Participant Consent 20
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 29
-      name: participant_consent_21
-      label: Participant Consent 21
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 30
-      name: participant_consent_22
-      label: Participant Consent 22
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 31
-      name: participant_consent_23
-      label: Participant Consent 23
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 32
-      name: participant_consent_24
-      label: Participant Consent 24
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 33
       name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Assigned Conferencing Platform
+      hint: The video platform (for example, Zoom, Teams, or Webex) you were assigned to join with
       type: text
       options: []
       required: true

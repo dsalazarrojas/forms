@@ -1,99 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: socioeconomic_status_survey
+    title: Household Socioeconomic Status Survey
     pages:
     - id: 1
       name: household_income
-      label: household_income
-      hint: null
+      label: Annual Household Income (USD)
+      hint: Before-tax income from everyone in your household over the last 12 months. A close estimate is fine; this question is optional and reported only in broad ranges.
       type: number
       options: []
       required: false
     - id: 2
       name: household_size
-      label: household_size
-      hint: null
+      label: People in Household
+      hint: Total number of people, including yourself, who live in your home most of the year.
       type: number
       options: []
       required: false
     - id: 3
-      name: occupation
-      label: occupation
-      hint: null
+      name: main_earner_employment
+      label: Main Earner Employment Status
+      hint: The current work situation of the person who contributes the largest share of household income.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Employed full-time
+      - Employed part-time
+      - Self-employed
+      - Not currently employed
+      - Retired
+      - Prefer not to say
       required: false
     - id: 4
-      name: education_level
-      label: education_level
-      hint: null
+      name: education_levels
+      label: Education Levels in Household
+      hint: Select every level completed by adults in the household. Leave blank or choose Prefer not to say if you would rather not answer.
       type: select_multiple
       options:
-      - High
-      - Low
+      - Less than high school
+      - High school diploma or GED
+      - Some college or trade school
+      - Bachelor's degree
+      - Graduate or professional degree
+      - Prefer not to say
       required: false
     - id: 5
-      name: employment_status
-      label: employment_status
-      hint: null
+      name: income_stability
+      label: Income Stability Month to Month
+      hint: How predictable your household income is from one month to the next.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Very stable
+      - Mostly stable
+      - Varies somewhat
+      - Highly unpredictable
+      - Prefer not to say
       required: false
     - id: 6
-      name: income_frequency
-      label: income_frequency
-      hint: null
+      name: number_of_earners
+      label: Number of Earners
+      hint: How many household members brought in any income during the past 12 months, even part-time or seasonal work.
       type: number
       options: []
       required: false
     - id: 7
-      name: household_assets
-      label: household_assets
-      hint: null
+      name: dependents_under_18
+      label: Dependents Under Age 18
+      hint: Number of children or dependents under 18 living in the household.
       type: number
       options: []
       required: false
     - id: 8
-      name: education_field_of_study
-      label: education_field_of_study
-      hint: null
+      name: primary_occupation
+      label: Primary Occupation
+      hint: Job title or main kind of work of the main earner, for example registered nurse, electrician, or teacher.
       type: text
       options: []
       required: false
     - id: 9
-      name: occupation_field_of_study
-      label: occupation_field_of_study
-      hint: null
+      name: industry_of_work
+      label: Industry or Field of Work
+      hint: The industry the main earner works in, such as healthcare, construction, education, hospitality, or retail.
       type: text
       options: []
       required: false
     - id: 10
-      name: employment_field_of_study
-      label: employment_field_of_study
-      hint: null
+      name: biggest_financial_pressure
+      label: Biggest Financial Pressure
+      hint: In your own words, the cost that puts the most strain on your household right now, such as rent, childcare, medical bills, or debt payments.
       type: text
       options: []
       required: false
     - id: 11
-      name: education_level_of_education_field_of_study
-      label: education_level_of_education_field_of_study
-      hint: null
+      name: hard_to_cover_expenses
+      label: Expenses That Are Hard to Cover
+      hint: Select any basic expenses your household has struggled to pay in the last 12 months. Choose None of these if none apply.
       type: select_multiple
       options:
-      - High
-      - Low
+      - Rent or mortgage
+      - Utilities
+      - Food
+      - Healthcare or medications
+      - Transportation
+      - Childcare or eldercare
+      - Debt payments
+      - None of these
       required: false
     - id: 12
-      name: employment_status_of_employment_field_of_study
-      label: employment_status_of_employment_field_of_study
-      hint: null
+      name: emergency_expense_confidence
+      label: Confidence Covering an Unexpected Expense
+      hint: If an unexpected bill of about $400 came up this month, how confident are you that your household could pay it?
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      - Not at all confident
+      - Prefer not to say
       required: false

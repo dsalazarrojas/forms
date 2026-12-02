@@ -1,183 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: loan_repayment_declaration_form
+    title: Loan Repayment Declaration Form
     pages:
     - id: 1
-      name: loan_repayment_declaration
-      label: loan_repayment_declaration
-      hint: null
+      name: borrower_full_name
+      label: Borrower Full Name
+      hint: Enter the full legal name of the person responsible for repaying the loan.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: lender_info
-      label: lender_info
-      hint: null
-      type: text
+      name: borrower_email
+      label: Borrower Email
+      hint: Provide the email where repayment reminders and statements should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: payment_schedule
-      label: payment_schedule
-      hint: null
-      type: time
+      name: borrower_phone
+      label: Borrower Phone
+      hint: Enter a phone number where the borrower can be reached about the loan.
+      type: text
       options: []
       required: false
     - id: 4
-      name: loan_terms
-      label: loan_terms
-      hint: null
+      name: lender_name
+      label: Lender Name
+      hint: Enter the full name of the person or organization lending the money.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: loan_amount
-      label: loan_amount
-      hint: null
-      type: number
+      name: loan_reference
+      label: Loan Reference or Agreement Number
+      hint: Enter the reference number on the loan agreement, if there is one.
+      type: text
       options: []
       required: false
     - id: 6
-      name: loan_interest_rate
-      label: loan_interest_rate
-      hint: null
+      name: loan_amount
+      label: Total Loan Amount
+      hint: Enter the full amount borrowed, in your local currency.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: interest_rate
+      label: Annual Interest Rate
+      hint: Enter the agreed interest rate as a percentage, for example 5 for five percent. Leave blank if the loan is interest-free.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: loan_repayment_plan
-      label: loan_repayment_plan
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false
     - id: 8
-      name: loan_repayment_start_date
-      label: loan_repayment_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: repayment_frequency
+      label: Repayment Frequency
+      hint: Choose how often the borrower will make payments.
+      type: select_one
+      options:
+      - Weekly
+      - Biweekly
+      - Monthly
+      - Quarterly
+      - Lump Sum at Maturity
+      required: true
     - id: 9
-      name: loan_repayment_end_date
-      label: loan_repayment_end_date
-      hint: null
-      type: date
+      name: installment_amount
+      label: Amount per Payment
+      hint: Enter the amount due at each scheduled payment.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: lender_contact_info
-      label: lender_contact_info
-      hint: null
-      type: text
+      name: first_payment_date
+      label: First Payment Date
+      hint: Select the date the first repayment is due.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: borrower_contact_info
-      label: borrower_contact_info
-      hint: null
-      type: text
+      name: final_payment_date
+      label: Final Payment Date
+      hint: Select the date the loan is expected to be fully repaid.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: loan_documents
-      label: loan_documents
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Repayment Method
+      hint: Choose how the borrower will make payments.
+      type: select_one
+      options:
+      - Bank Transfer
+      - Cash
+      - Check
+      - Mobile Payment
+      required: true
     - id: 13
-      name: loan_notes
-      label: loan_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: declaration
+      label: Declaration of Repayment Commitment
+      hint: Confirm that the borrower acknowledges the repayment terms stated above.
+      type: select_one
+      options:
+      - I Agree
+      - I Do Not Agree
+      required: true
     - id: 14
-      name: loan_agreement
-      label: loan_agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: loan_sign_date
-      label: loan_sign_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: loan_sign_time
-      label: loan_sign_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: loan_signed_by
-      label: loan_signed_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: loan_reviewed_by
-      label: loan_reviewed_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: loan_signed_by_date
-      label: loan_signed_by_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: loan_signed_by_time
-      label: loan_signed_by_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: lender_signature
-      label: lender_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: borrower_signature
-      label: borrower_signature
-      hint: null
+      label: Borrower Signature
+      hint: Type the borrower's full name to sign and confirm this declaration.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: loan_signed_date
-      label: loan_signed_date
-      hint: null
+      required: true
+    - id: 15
+      name: borrower_signature_date
+      label: Borrower Signature Date
+      hint: Select the date the borrower signs this declaration.
       type: date
       options: []
-      required: false
-    - id: 24
-      name: loan_signed_by
-      label: loan_signed_by
-      hint: null
+      required: true
+    - id: 16
+      name: lender_signature
+      label: Lender Signature
+      hint: Type the lender's full name to confirm acceptance of this declaration.
       type: text
       options: []
-      required: false
-    - id: 25
-      name: loan_signed_by
-      label: loan_signed_by
-      hint: null
-      type: text
+      required: true
+    - id: 17
+      name: lender_signature_date
+      label: Lender Signature Date
+      hint: Select the date the lender signs this declaration.
+      type: date
+      options: []
+      required: true
+    - id: 18
+      name: notes
+      label: Additional Notes
+      hint: Add any notes about the repayment arrangement, such as a grace period or agreed adjustments.
+      type: note
       options: []
       required: false

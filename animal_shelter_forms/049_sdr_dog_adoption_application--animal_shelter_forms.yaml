@@ -1,117 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: sdr-dog-adoption-application
+    title: Dog Adoption Application
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter a valid email address for follow-up
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter the best phone number to reach you
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: address
-      label: Address
-      hint: null
+      label: Street Address
+      hint: Enter your street address
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: city
       label: City
-      hint: null
+      hint: Enter your city
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: state
-      label: State
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: State or Province
+      hint: Enter your state or province
+      type: text
+      options: []
+      required: true
     - id: 8
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP or Postal Code
+      hint: Enter your ZIP or postal code
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: dog_breed
+      label: Preferred Dog Breed or Type
+      hint: Select the breed or type you are interested in
+      type: select_one
+      options:
+      - Any Breed
+      - Labrador / Labrador Mix
+      - German Shepherd / Mix
+      - Poodle / Poodle Mix
+      - Chihuahua / Small Breed
+      - Other — Specify in Notes
+      required: true
+    - id: 10
+      name: dog_age
+      label: Preferred Dog Age
+      hint: Select the age range you would prefer
+      type: select_one
+      options:
+      - Puppy (under 1 year)
+      - Adult (1–7 years)
+      - Senior (8+ years)
+      - No Preference
+      required: true
+    - id: 11
+      name: housing_type
+      label: Housing Type
+      hint: Select where the dog will primarily live
+      type: select_one
+      options:
+      - House with Secure Yard
+      - Apartment
+      - Other
+      required: true
+    - id: 12
+      name: adoption_reason
+      label: Why Do You Want to Adopt?
+      hint: Briefly explain why you would like to adopt a dog
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: previous_pet_experience
+      label: Previous Pet Experience
+      hint: Describe any prior experience caring for dogs or other pets (optional)
       type: text
       options: []
       required: false
-    - id: 9
-      name: dog_breed
-      label: Dog Breed
-      hint: null
-      type: select_one
-      options:
-      - Poodle
-      - Chihuahua
-      - German Shepherd
-      - Golden Retriever
-      required: false
-    - id: 10
-      name: dog_age
-      label: Dog Age
-      hint: null
-      type: select_one
-      options:
-      - Puppy
-      - Adult
-      - Senior
-      required: false
-    - id: 11
-      name: adoption_date
-      label: Adoption Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: adoption_reason
-      label: Adoption Reason
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: special_needs
-      label: Special Needs
-      hint: null
-      type: select_multiple
-      options:
-      - Heart condition
-      - Allergies
-      - Other
-      required: false
     - id: 14
+      name: vet_reference
+      label: Veterinarian Reference
+      hint: Provide your current or previous veterinarian's name or clinic (if applicable)
+      type: text
+      options: []
+      required: false
+    - id: 15
       name: adoption_agreement
       label: Adoption Agreement
-      hint: null
-      type: select_multiple
+      hint: Please read and confirm the adoption terms
+      type: select_one
       options:
-      - I have read and agree to the terms of the adoption agreement
-      - I have read but do not agree to the terms of the adoption agreement
-      required: false
+      - I have read and agree to the adoption terms
+      - I have questions and would like to discuss the terms
+      required: true

@@ -1,47 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: preschool_enrollment_form
+    title: Preschool Enrollment Application Form
     pages:
     - id: 1
       name: family_info
-      label: Family Information
-      hint: null
+      label: Adults Authorized to Pick Up Your Child
+      hint: List each authorized adult and their relationship to the child.
       type: text
       options: []
       required: false
     - id: 2
       name: student_info
-      label: Student Information
-      hint: null
+      label: Allergies, Medical Conditions, or Care Notes
+      hint: Include food allergies, medications, or routines teachers should know about.
       type: text
       options: []
       required: false
     - id: 3
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Emergency Contact Name and Phone
+      hint: Someone other than a parent whom the school can reach if parents are unavailable.
       type: text
       options: []
       required: false
     - id: 4
       name: payment_info
-      label: Payment Information
-      hint: null
+      label: Tuition Questions or Billing Notes
+      hint: Use this for special arrangements such as split payments or employer billing.
       type: text
       options: []
       required: false
     - id: 5
       name: parent_info
-      label: Parent Information
-      hint: null
+      label: Second Parent or Guardian Name
+      hint: Leave blank if you are listing only one guardian.
       type: text
       options: []
       required: false
     - id: 6
       name: payment_type
-      label: Payment Type
-      hint: null
+      label: Preferred Payment Type
+      hint: How you plan to pay tuition once enrolled.
       type: select_one
       options:
       - Cash
@@ -51,141 +51,141 @@ inputSchema:
       required: false
     - id: 7
       name: credit_card_info
-      label: Credit Card Information
-      hint: null
+      label: Billing Address for Card Payments
+      hint: The street address your card statement uses. Do not enter your full card number here.
       type: text
       options: []
       required: false
     - id: 8
       name: payment_details
-      label: Payment Details
-      hint: null
+      label: Subsidy or Agency Payment Reference
+      hint: If a childcare subsidy or employer program pays part of tuition, provide the reference number.
       type: text
       options: []
       required: false
     - id: 9
       name: student_name
-      label: Student Name
-      hint: null
+      label: Child's Full Name
+      hint: First and last name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: student_dob
-      label: Student DOB
-      hint: null
+      label: Child's Date of Birth
+      hint: Used to confirm placement in the correct age group.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: student_grade
-      label: Student Grade
-      hint: null
+      label: Child's Age
+      hint: Age in years when the program begins.
       type: number
       options: []
-      required: false
+      required: true
     - id: 12
       name: payment_method
-      label: Payment Method
-      hint: null
+      label: Payment Frequency
+      hint: How often tuition payments will be made.
       type: select_one
       options:
-      - Credit
-      - Debit
-      - Online Banking
-      - Other
+      - Monthly
+      - Quarterly
+      - Semester
+      - Annual
       required: false
     - id: 13
       name: student_address
-      label: Student Address
-      hint: null
+      label: Child's Home Street Address
+      hint: ''
       type: text
       options: []
       required: false
     - id: 14
       name: student_city
-      label: Student City
-      hint: null
+      label: Child's Home City
+      hint: ''
       type: text
       options: []
       required: false
     - id: 15
       name: student_state
-      label: Student State
-      hint: null
+      label: Child's Home State
+      hint: ''
       type: text
       options: []
       required: false
     - id: 16
       name: student_zip
-      label: Student Zip
-      hint: null
+      label: Child's Home ZIP Code
+      hint: ''
       type: number
       options: []
       required: false
     - id: 17
       name: parent_name
-      label: Parent Name
-      hint: null
+      label: Parent or Guardian Full Name
+      hint: The enrolling parent or guardian.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
       name: parent_address
-      label: Parent Address
-      hint: null
+      label: Parent or Guardian Street Address
+      hint: ''
       type: text
       options: []
       required: false
     - id: 19
       name: parent_city
-      label: Parent City
-      hint: null
+      label: Parent or Guardian City
+      hint: ''
       type: text
       options: []
       required: false
     - id: 20
       name: parent_state
-      label: Parent State
-      hint: null
+      label: Parent or Guardian State
+      hint: ''
       type: text
       options: []
       required: false
     - id: 21
       name: parent_zip
-      label: Parent Zip
-      hint: null
+      label: Parent or Guardian ZIP Code
+      hint: ''
       type: number
       options: []
       required: false
     - id: 22
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Best Person to Contact About This Application
+      hint: Often the same as the enrolling parent or guardian.
       type: text
       options: []
       required: false
     - id: 23
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Used to send placement confirmation and enrollment paperwork.
       type: email
       options: []
-      required: false
+      required: true
     - id: 24
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: A daytime number the school can call with questions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 25
       name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_multiple
+      label: Registration Deposit Status
+      hint: Select where you are with the registration deposit today.
+      type: select_one
       options:
       - Paid
       - Partially Paid
-      - Not Paid
+      - Not Yet Paid
       required: false

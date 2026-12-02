@@ -1,96 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: seo_strategy_appointment_form
+    title: SEO Strategy Appointment Form
     pages:
     - id: 1
-      name: client_info
-      label: client_info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: business_name
+      label: Business Name
+      hint: Enter the legal or trading name of your business.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: business_website
+      label: Business Website
+      hint: Enter your website URL, for example https://example.com.
       type: text
       options: []
       required: false
-    - id: 2
-      name: preferred_contact_method
-      label: preferred_contact_method
-      hint: null
-      type: select_one
-      options:
-      - Email
-      - Phone
-      - Chat
-      - Text
-      required: false
-    - id: 3
-      name: preferred_time
-      label: preferred_time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 4
-      name: seo_service_request
-      label: seo_service_request
-      hint: null
-      type: select_multiple
-      options:
-      - keyword research
-      - link building
-      - content optimization
-      - local search
-      - technical audit
-      - link building setup
-      - keyword strategy
-      - onpage optimization
-      - offpage optimization
-      - website setup
+      name: business_type
+      label: Business Type or Industry
+      hint: Briefly describe what your business does, for example local bakery or B2B software.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: best_time_to_call
-      label: best_time_to_call
-      hint: null
-      type: date
+      name: email_address
+      label: Email Address
+      hint: Enter the email where you want appointment confirmations sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: business_name
-      label: business_name
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter your phone number if you prefer a call to confirm the appointment.
       type: text
       options: []
       required: false
     - id: 7
-      name: business_type
-      label: business_type
-      hint: null
-      type: text
-      options: []
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Choose how you would like the strategist to reach you.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Video call
       required: false
     - id: 8
-      name: business_url
-      label: business_url
-      hint: null
-      type: text
-      options: []
+      name: seo_services_needed
+      label: SEO Services Needed
+      hint: Select all services you would like to discuss in the strategy session.
+      type: select_multiple
+      options:
+      - Keyword Research
+      - Content Optimization
+      - Technical Audit
+      - Link Building
+      - Local Search
+      - On-Page Optimization
+      - Off-Page Optimization
+      - Analytics and Reporting
       required: false
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: Select the date you would prefer for the strategy session.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 10
-      name: phone
-      label: phone
-      hint: null
-      type: text
+      name: preferred_time
+      label: Preferred Appointment Time
+      hint: Select your preferred time for the session.
+      type: time
       options: []
       required: false
     - id: 11
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: goals_or_questions
+      label: Goals or Questions
+      hint: Briefly describe your SEO goals or any questions you want the strategist to address.
+      type: text
       options: []
       required: false

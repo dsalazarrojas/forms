@@ -1,29 +1,43 @@
 inputSchema:
   type: object
   properties:
-    title: halloween_candy_donation_form
+    title: Halloween Candy Donation Form
     pages:
     - id: 1
-      name: donation_location
-      label: Donation Location
-      hint: null
-      type: select_one
-      options:
-      - home
-      - store
-      - other
-      required: false
+      name: donor_name
+      label: Your Name
+      hint: Enter your name so we can thank you for the donation.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: number_of_children
-      label: Number of children
-      hint: null
-      type: number
+      name: email
+      label: Email Address
+      hint: Where we can send confirmation and thank-you details.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional, in case we need to arrange a pickup or dropoff.
+      type: text
       options: []
       required: false
-    - id: 3
+    - id: 4
+      name: donation_location
+      label: Donation Drop-Off Location
+      hint: Select where you plan to drop off the candy.
+      type: select_one
+      options:
+      - Home
+      - Store
+      - Other
+      required: true
+    - id: 5
       name: type_of_candy
-      label: Type of Candy
-      hint: null
+      label: Types of Candy
+      hint: Select the types of candy you are donating. You may choose more than one.
       type: select_multiple
       options:
       - M&M's
@@ -33,53 +47,39 @@ inputSchema:
       - Snickers
       - Skor
       - 3 Musketeers
-      required: false
-    - id: 4
+      required: true
+    - id: 6
       name: amount_of_candy
       label: Amount of Candy
-      hint: null
+      hint: Enter the amount you are donating, for example the number of bags or pounds.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: number_of_children
+      label: Number of Children Expected
+      hint: Optional - if you know how many children this donation will help, enter that number.
       type: number
       options: []
       required: false
-    - id: 5
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 8
-      name: comments
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: date
-      label: Date
-      hint: null
+      name: dropoff_date
+      label: Drop-Off Date
+      hint: Enter the date you plan to drop off the candy.
       type: date
+      options: []
+      required: true
+    - id: 9
+      name: dropoff_time
+      label: Drop-Off Time
+      hint: Enter an approximate drop-off time, if you have one.
+      type: time
       options: []
       required: false
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: comments
+      label: Comments or Questions
+      hint: Anything else the organizers should know, such as allergies in the group or special dropoff arrangements.
+      type: text
       options: []
       required: false

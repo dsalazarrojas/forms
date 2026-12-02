@@ -1,77 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: escalator_incident_form
+    title: Escalator Incident Report
     pages:
     - id: 1
-      name: incident_details
-      label: Incident Details
-      hint: null
+      name: incident_number
+      label: Incident Number
+      hint: Unique reference for this incident, if assigned
       type: text
       options: []
       required: false
     - id: 2
-      name: incident_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: reported_by
-      label: Reported By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: incident_status
-      label: Incident Status
-      hint: null
-      type: select_one
-      options:
-      - pending
-      - completed
-      - in progress
-      required: true
-    - id: 5
-      name: reported_on
-      label: Reported On
-      hint: null
+      name: incident_date
+      label: Date of Incident
+      hint: When the incident occurred
       type: date
       options: []
       required: true
-    - id: 6
-      name: incident_reported
-      label: Incident Reported
-      hint: null
+    - id: 3
+      name: incident_time
+      label: Time of Incident
+      hint: Approximate time the incident occurred
+      type: time
+      options: []
+      required: false
+    - id: 4
+      name: location
+      label: Escalator Location
+      hint: Building, floor, or bank where the escalator is located
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: escalator_identifier
+      label: Escalator ID or Model
+      hint: Asset number, model name, or manufacturer label
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: incident_type
-      label: Incident Type
-      hint: null
+      label: Type of Incident
+      hint: Choose the best category for what happened
       type: select_one
       options:
-      - mechanical
-      - electrical
-      - software
+      - Mechanical — unusual movement, stop, or noise
+      - Electrical — power, lighting, or control issue
+      - Entrapment or Fall
+      - Other — describe in the narrative
+      required: true
+    - id: 7
+      name: incident_status
+      label: Incident Status
+      hint: Current handling stage
+      type: select_one
+      options:
+      - Reported
+      - Under Investigation
+      - Resolved
+      - Referred for Repair
       required: true
     - id: 8
-      name: escalator_model
-      label: Escalator Model
-      hint: null
-      type: select_multiple
-      options:
-      - a
-      - b
-      - c
-      required: true
-    - id: 9
-      name: incident_number
-      label: Incident Number
-      hint: null
+      name: reported_by
+      label: Reported By
+      hint: Name of the person submitting this report
       type: text
       options: []
       required: true
+    - id: 9
+      name: incident_description
+      label: Description of What Happened
+      hint: What occurred, who was involved, and any injuries or damage
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: immediate_action
+      label: Immediate Action Taken
+      hint: Escalator stopped, area cordoned, first aid given, etc.
+      type: text
+      options: []
+      required: false

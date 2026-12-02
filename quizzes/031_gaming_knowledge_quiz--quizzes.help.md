@@ -1,61 +1,27 @@
-# gaming_knowledge_quiz - Help Guide
+# Gaming Knowledge Quiz - Help Guide
 ## Purpose
-This form is designed to collect information from users about their gaming habits and preferences. It includes questions about their favorite games, game genres, and other related details.
+This quiz is designed for event hosts, community managers, and streamers who want to run a fun video game trivia challenge for their audience. Participants answer a few multiple-choice knowledge questions about popular games, the NES, gaming terms, and the companies behind famous characters. It also collects the player's name, how long they have been gaming, the platforms they play on, and a quick self-assessment of their confidence, so organizers can group results by experience level.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. **Answer questions about your gaming habits**:
-	* For "what_is_your_favorite_game" and "what_is_your_favorite_game_genre", select your preferred game and game genre from the provided options.
-	* For "gaming_knowledge_quiz_answer_1" and "gaming_knowledge_quiz_answer_2", enter your answers to the corresponding questions.
-2. **Provide additional details**:
-	* "gamer_email" and "gamer_phone" are spaces to enter your email and phone number, respectively.
-	* "gamer_note" is a text field for any additional comments or notes you'd like to share.
-3. **Submit your response**:
-	* Click the "submit" button to send your completed form.
+1. Enter your name so we can attribute your quiz results.
+2. (Optional) Enter your email if you would like a copy of your results sent to you.
+3. Answer each multiple-choice trivia question honestly, selecting the one option you believe is correct.
+4. Share how confident you feel about your answers and any comments you have about the quiz.
 
 ## Field-by-Field Explanation
-- **what_is_your_favorite_game** (`what_is_your_favorite_game`, `select_one`, required: false):
-	* This question asks about your favorite game.
-	* Select the game that you enjoy playing the most.
-- **gaming_knowledge_quiz_answer_1** (`gaming_knowledge_quiz_answer_1`, `text`, required: false):
-	* This question asks about your answer to the previous question.
-	* Enter your answer to the question "what_is_your_favorite_game".
-- **what_is_your_favorite_game_genre** (`what_is_your_favorite_game_genre`, `select_multiple`, required: false):
-	* This question asks about your favorite game genre.
-	* Select the genres you enjoy the most (e.g., action, adventure, sports).
-- **gaming_knowledge_quiz_answer_2** (`gaming_knowledge_quiz_answer_2`, `number`, required: false):
-	* This question asks about your answer to the previous question.
-	* Enter a number or a value in response to the question "what_is_your_favorite_game_genre".
-- **game_score** (`game_score`, `number`, required: false):
-	* This question asks about your game score or rating.
-	* Enter a number that reflects your score or rating.
-- **game_time** (`game_time`, `time`, required: false):
-	* This question asks about how much time you spend playing games.
-	* Enter a time value in the format "HH:MM:SS" (e.g., "01:30:00").
-- **game_date** (`game_date`, `date`, required: false):
-	* This question asks about the date you started playing games.
-	* Enter a date in the format "YYYY-MM-DD" (e.g., "2022-01-01").
-- **gamer_email** (`gamer_email`, `email`, required: false):
-	* This question asks for your email address.
-	* Enter your email address for any communication.
-- **gamer_phone** (`gamer_phone`, `text`, required: false):
-	* This question asks for your phone number.
-	* Enter your phone number for any contact purposes.
-- **gamer_note** (`gamer_note`, `note`, required: false):
-	* This question asks for any additional comments or notes.
-	* Enter any comments, thoughts, or ideas related to gaming.
-- **quiz_category** (`quiz_category`, `select_one`, required: false):
-	* This question asks whether you're a part of a specific category.
-	* Select "Yes" or "No" to indicate your status.
-- **quiz_category_hint** (`quiz_category_hint`, `text`, required: false):
-	* This question asks for any additional information about your category.
-	* Enter any details related to your category selection.
-- **submit** (`submit`, `text`, required: false):
-	* This button sends your completed form.
-- **error_message** (`error_message`, `text`, required: false):
-	* This field displays any errors or messages.
-	* Check this field for any errors or warnings.
-- **completed_success_message** (`completed_success_message`, `text`, required: false):
-	* This field displays success messages.
-	* Check this field after submitting the form.
+
+* **What is your name?** (`player_name`): Enter your first and last name.
+* **What is your email address?** (`player_email`): Optional. Enter your email only if you want a copy of your results.
+* **How long have you been gaming?** (`gaming_experience`): Choose the range that best matches how long you have played video games.
+* **Which platforms do you play on?** (`gaming_platforms`): Select all the platforms you use to play games.
+* **Which of these is the best-selling video game of all time?** (`trivia_question_1`): Pick the single correct answer based on total copies sold.
+* **In which year was the Nintendo Entertainment System (NES) released in North America?** (`trivia_question_2`): Pick the correct year from the choices.
+* **What does the abbreviation RPG stand for?** (`trivia_question_3`): Select the meaning that matches this popular game genre.
+* **Which company created the character Mario?** (`trivia_question_4`): Select the studio that created this iconic character.
+* **How confident are you in your answers?** (`answer_confidence`): Choose how sure you feel about the questions you just answered.
+* **Have any comments about the quiz?** (`additional_comments`): Optional. Add any feedback or notes.
+
+## Before Publishing
+Before you make this quiz public, double-check the multiple-choice answers so the correct options match the current facts (for example, total sales figures for best-selling games change over time as new releases and re-releases come out). Decide in advance how you will score the quiz and whether participants will see the correct answers immediately or only receive a final score. Because the form collects names and optional email addresses, add a short privacy note on the quiz explaining how you will use that contact information, and do not require the email field unless you truly need it for follow-up. If you reuse this form for different events, update the question content to stay relevant to your audience rather than publishing a stale quiz.

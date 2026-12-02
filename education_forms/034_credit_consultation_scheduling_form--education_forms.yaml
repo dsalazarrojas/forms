@@ -1,158 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: credit_consultation_scheduling_form
+    title: Academic Credit Consultation Request
     pages:
     - id: 1
-      name: customer_name
-      label: customer_name
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: Identifies you and lets the advisor pull up your record.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: student_id
+      label: Student ID Number
+      hint: Optional. Speeds up record lookup if you already have one; new students can leave it blank.
       type: text
       options: []
       required: false
-    - id: 2
-      name: credit_type
-      label: credit_type
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Credit Card
-      - Loan
-      required: false
     - id: 3
-      name: schedule_date
-      label: schedule_date
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: Where your appointment confirmation and preparation checklist are sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: schedule_time
-      label: schedule_time
-      hint: null
-      type: time
+      name: phone_number
+      label: Phone Number
+      hint: Optional. A faster channel if your appointment needs to move.
+      type: text
       options: []
       required: false
     - id: 5
-      name: consultant_name
-      label: consultant_name
-      hint: null
+      name: program_or_major
+      label: Program or Major
+      hint: Routes you to the advisor for your program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consultation_topic
+      label: Consultation Topic
+      hint: Pick the one that best matches your situation.
+      type: select_one
+      options:
+      - Transferring credits from another school
+      - Degree progress check
+      - Credit recovery or summer courses
+      - Dual enrollment, AP, or IB credits
+      - Graduation requirements review
+      - Other
+      required: true
     - id: 7
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: sending_institution
+      label: Sending School or Institution
+      hint: Fill this in if you are discussing transfer credits.
+      type: text
       options: []
       required: false
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: customer_address
-      label: customer_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: schedule_location
-      label: schedule_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: schedule_date_time
-      label: schedule_date_time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: customer_id
-      label: customer_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: credit_consultation_status
-      label: credit_consultation_status
-      hint: null
-      type: select_one
-      options:
-      - Scheduled
-      - Completed
-      - Cancelled
-      required: false
-    - id: 16
-      name: schedule_start_time
-      label: schedule_start_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: customer_message
-      label: customer_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: schedule_end_time
-      label: schedule_end_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: schedule_duration
-      label: schedule_duration
-      hint: null
+      name: approximate_credits
+      label: Approximate Credits to Discuss
+      hint: Optional. A rough count helps the advisor estimate evaluation time.
       type: number
       options: []
       required: false
-    - id: 20
-      name: credit_consultation_id
-      label: credit_consultation_id
-      hint: null
+    - id: 9
+      name: preferred_date
+      label: Preferred Date
+      hint: Your first-choice date for the consultation. Weekdays only.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: preferred_time_window
+      label: Preferred Time of Day
+      hint: The advising office assigns an exact slot inside this window and confirms by email.
+      type: select_one
+      options:
+      - Morning (9 AM-12 PM)
+      - Early afternoon (12-2 PM)
+      - Late afternoon (2-5 PM)
+      required: true
+    - id: 11
+      name: meeting_format
+      label: Meeting Format
+      hint: How you would like to meet.
+      type: select_one
+      options:
+      - In person at the advising office
+      - Video call
+      - Phone call
+      required: true
+    - id: 12
+      name: transcript_ready
+      label: Do You Have an Unofficial Transcript Ready?
+      hint: Sharing one lets the advisor get much further in a first meeting.
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      - Not sure how to get one
+      required: false
+    - id: 13
+      name: questions_for_advisor
+      label: Questions for the Advisor
+      hint: Optional. What would you like prepared before your appointment?
       type: text
       options: []
       required: false
-    - id: 21
-      name: credit_consultation_date
-      label: credit_consultation_date
-      hint: null
-      type: date
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Alternative dates or anything else the advisor should know.
+      type: text
       options: []
       required: false

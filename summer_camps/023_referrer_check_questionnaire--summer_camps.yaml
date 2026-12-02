@@ -12,183 +12,131 @@
 inputSchema:
   type: object
   properties:
-    title: Referrer Check Questionnaire
+    title: Summer Camp Referrer Check Questionnaire
     pages:
     - id: 1
-      name: first_name
-      label: First name
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter the full name of the camp applicant being referenced
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last name
-      hint: null
+      name: applicant_program
+      label: Camp Program Applied For
+      hint: Enter the program or session the applicant applied to
       type: text
       options: []
       required: false
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: referrer_name
-      label: Referrer name
-      hint: Enter the name of the person who is referring this applicant
+      label: Referrer Name
+      hint: Enter your full name as the person providing the reference
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: referrer_email
+      label: Referrer Email
+      hint: Enter your email so camp staff can follow up if needed
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: referrer_phone
+      label: Referrer Phone
+      hint: Enter your phone number, if you are willing to be contacted
       type: text
       options: []
       required: false
     - id: 6
-      name: referrer_email
-      label: Referrer email
-      hint: Enter the email of the person who is referring this applicant
-      type: text
-      options: []
-      required: false
+      name: relationship_to_applicant
+      label: Relationship to Applicant
+      hint: Select how you know the applicant
+      type: select_one
+      options:
+      - Teacher or Coach
+      - Employer or Supervisor
+      - Youth Group or Camp Leader
+      - Family Friend
+      - Other
+      required: true
     - id: 7
-      name: referrer_phone
-      label: Referrer phone
-      hint: Enter the phone of the person who is referring this applicant
-      type: text
-      options: []
-      required: false
+      name: relationship_duration
+      label: How long have you known the applicant?
+      hint: Select the duration of your relationship
+      type: select_one
+      options:
+      - Less than 6 months
+      - 6 months to 1 year
+      - 1 to 3 years
+      - More than 3 years
+      required: true
     - id: 8
-      name: referee
-      label: Referee
-      hint: Enter a referee or reference contact person
+      name: applicant_strengths
+      label: What are the applicant's key strengths?
+      hint: Briefly describe strengths relevant to camp (e.g., teamwork, enthusiasm)
       type: text
       options: []
       required: false
     - id: 9
-      name: referee_email
-      label: Referee email
-      hint: Enter the email of the referee or reference contact person
-      type: text
-      options: []
-      required: false
+      name: behaviour_rating
+      label: How would you rate the applicant's behavior with peers?
+      hint: Choose the rating that best reflects your experience
+      type: select_one
+      options:
+      - Excellent — respectful and cooperative
+      - Good — generally positive
+      - Fair — sometimes needs guidance
+      - Concern — frequent difficulties with peers
+      required: true
     - id: 10
-      name: referee_phone
-      label: Referee phone
-      hint: Enter the phone of the referee or reference contact person
-      type: text
-      options: []
-      required: false
+      name: reliability_rating
+      label: How reliable and responsible is the applicant?
+      hint: Choose the rating that best reflects your experience
+      type: select_one
+      options:
+      - Excellent — always dependable
+      - Good — usually dependable
+      - Fair — sometimes needs reminders
+      - Concern — often unreliable
+      required: true
     - id: 11
-      name: referee_title
-      label: Referee title
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: suitability_for_camp
+      label: Is the applicant suitable for a communal summer camp environment?
+      hint: Consider living, sharing, and participating in group activities
+      type: select_one
+      options:
+      - Yes, highly suitable
+      - Yes, with minor support
+      - Unsure
+      - No, I have concerns
+      required: true
     - id: 12
-      name: referee_position
-      label: Referee position
-      hint: null
+      name: concerns_details
+      label: If you have any concerns, please explain
+      hint: Provide details if you selected Unsure or No above, otherwise leave blank
       type: text
       options: []
       required: false
     - id: 13
-      name: referee_company
-      label: Referee company
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Share any other information that would help the camp placement decision
       type: text
       options: []
       required: false
     - id: 14
-      name: referee_years
-      label: Referee years
-      hint: null
-      type: text
+      name: reference_date
+      label: Reference Date
+      hint: Enter the date you are completing this reference
+      type: date
       options: []
-      required: false
+      required: true
     - id: 15
-      name: referee_known
-      label: Known referee
-      hint: null
+      name: referrer_signature
+      label: Referrer Signature (typed name)
+      hint: Type your full name to confirm this reference is accurate
       type: text
       options: []
-      required: false
-    - id: 16
-      name: referee_reason
-      label: Referee reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: referee_comment
-      label: Referee comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: referee_signature
-      label: Referee signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: referee_check_date
-      label: Referee check date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: referee_check_time
-      label: Referee check time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: referee_check_status
-      label: Referee check status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: referee_check_result
-      label: Referee check result
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: referee_check_comment
-      label: Referee check comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: referee_check_date
-      label: Referee check date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: referee_check_time
-      label: Referee check time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true

@@ -4,113 +4,101 @@ inputSchema:
     title: Customer Retention Metrics Monitoring Form
     pages:
     - id: 1
-      name: customer_retention_metrics_form
-      label: Customer Retention Metrics
-      hint: null
-      type: text
+      name: introduction
+      label: About This Form
+      hint: Use this form to record your business's customer retention metrics for a reporting period. A marketing, customer success, or finance team member typically completes it so the business can track retention trends and act on them.
+      type: note
       options: []
       required: false
     - id: 2
-      name: customer_retention_rate
-      label: Customer Retention Rate
-      hint: null
-      type: number
+      name: reporting_period
+      label: Reporting Period
+      hint: Enter the period these metrics cover, for example "Q2 2025" or "January 2025".
+      type: text
       options: []
       required: true
     - id: 3
-      name: customer_satisfaction_level
-      label: Customer Satisfaction Level
-      hint: null
-      type: select_one
-      options:
-      - Very High
-      - High
-      - Low
-      required: true
-    - id: 4
-      name: average_order_value
-      label: Average Order Value
-      hint: null
-      type: number
+      name: reporting_owner
+      label: Reported By
+      hint: Optional. Enter the name of the person submitting these metrics.
+      type: text
       options: []
       required: false
+    - id: 4
+      name: customer_retention_rate
+      label: Customer Retention Rate
+      hint: Enter the percentage of customers retained over the period. For example, 85 for 85 percent.
+      type: number
+      options: []
+      required: true
     - id: 5
-      name: customer_acquisition_cost
-      label: Customer Acquisition Cost
-      hint: null
+      name: customer_churn_rate
+      label: Customer Churn Rate
+      hint: Enter the percentage of customers lost over the period. For example, 15 for 15 percent.
       type: number
       options: []
       required: false
     - id: 6
-      name: customer_lifetime_value
-      label: Customer Lifetime Value
-      hint: null
+      name: customer_return_rate
+      label: Customer Return Rate
+      hint: Enter the percentage of customers who returned to make another purchase during the period. For example, 40 for 40 percent.
       type: number
       options: []
       required: false
     - id: 7
-      name: customer_satisfaction_score
-      label: Customer Satisfaction Score
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Poor
-      required: true
+      name: customer_reactivation_rate
+      label: Customer Reactivation Rate
+      hint: Enter the percentage of inactive or lapsed customers who became active again during the period. For example, 12 for 12 percent.
+      type: number
+      options: []
+      required: false
     - id: 8
-      name: customer_return_rate
-      label: Customer Return Rate
-      hint: null
+      name: average_order_value
+      label: Average Order Value
+      hint: Enter the average amount spent per order during the period, in your local currency.
       type: number
       options: []
       required: false
     - id: 9
-      name: customer_service_level
-      label: Customer Service Level
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Poor
+      name: customer_lifetime_value
+      label: Customer Lifetime Value
+      hint: Enter the average total revenue expected from a customer over their relationship with your business.
+      type: number
+      options: []
       required: false
     - id: 10
-      name: customer_value_score
-      label: Customer Value Score
-      hint: null
-      type: select_one
-      options:
-      - Very High
-      - High
-      - Medium
-      - Low
+      name: customer_acquisition_cost
+      label: Customer Acquisition Cost
+      hint: Enter the average cost of acquiring a new customer during the period.
+      type: number
+      options: []
       required: false
     - id: 11
-      name: customer_engagement_score
-      label: Customer Engagement Score
-      hint: null
+      name: customer_satisfaction_level
+      label: Customer Satisfaction Level
+      hint: Select the overall satisfaction level of your customers during the period.
       type: select_one
       options:
       - Very High
       - High
       - Medium
       - Low
-      required: false
+      required: true
     - id: 12
-      name: customer_fulfillment_score
-      label: Customer Fulfillment Score
-      hint: null
+      name: customer_service_level
+      label: Customer Service Level
+      hint: Select how well your team served customers during the period.
       type: select_one
       options:
       - Excellent
       - Good
+      - Fair
       - Poor
       required: false
     - id: 13
-      name: customer_satisfaction_frequency
-      label: Customer Satisfaction Frequency
-      hint: null
+      name: customer_engagement_level
+      label: Customer Engagement Level
+      hint: Select the overall level of engagement customers showed with your brand during the period.
       type: select_one
       options:
       - Very High
@@ -119,90 +107,9 @@ inputSchema:
       - Low
       required: false
     - id: 14
-      name: customer_retention_rate
-      label: Customer Retention Rate
-      hint: null
-      type: number
+      name: comments
+      label: Additional Comments
+      hint: Optional. Add context about the numbers, such as campaigns, product changes, or data sources that affected these metrics.
+      type: text
       options: []
-      required: true
-    - id: 15
-      name: customer_return_rate
-      label: Customer Return Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: customer_reactivation_rate
-      label: Customer Reactivation Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: customer_value_rate
-      label: Customer Value Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: customer_satisfaction_score_rate
-      label: Customer Satisfaction Score Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: customer_fulfillment_score_rate
-      label: Customer Fulfillment Score Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: customer_engagement_score_rate
-      label: Customer Engagement Score Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: customer_return_score_rate
-      label: Customer Return Score Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: customer_reactivation_score_rate
-      label: Customer Reactivation Score Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: customer_value_score_rate
-      label: Customer Value Score Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: customer_satisfaction_level_rate
-      label: Customer Satisfaction Level Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: customer_retention
-      label: Customer Retention
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
       required: false

@@ -1,26 +1,21 @@
-# lost_and_found_form - Help Guide
+# Lost and Found Report
+
 ## Purpose
-The "Lost and Found Form" is used to document and track lost or found items within the organization. This form collects details about the item, its owner, and any contact information for the owner.
+This form is for anyone who has lost an item on site or found an item that belongs to someone else. The front desk or operations team uses it to log what the item is, where and when it was lost or found, and how to reach the reporter — so matches can be made and items returned promptly.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide a brief description of the lost or found item in the "Item Description" field.
-2. Select the type of item's owner from the "Owner Type" dropdown menu (Business, School, or Organization).
-3. Enter the location where the item was found in the "Found Location" field.
-4. Select the date and time when the item was found in the "Found Date" and "Found Time" fields.
-5. Provide any contact information for the item's owner in the "Contact Info" field.
+First indicate whether you are reporting a lost or found item, then describe the item and where the loss or discovery happened. Add the date and your contact information so staff can follow up. Be specific in descriptions; good detail is often what confirms a rightful owner.
 
 ## Field-by-Field Explanation
-* **Item Description** (`item_description`, text, optional): A brief description of the lost or found item.
-* **Owner Type** (`owner_type`, select_one, required): The type of entity that owns the item (Business, School, or Organization).
-* **Found Location** (`found_location`, text, optional): The location where the item was found.
-* **Found Date** (`found_date`, date, optional): The date when the item was found.
-* **Found Time** (`found_time`, time, optional): The time of day when the item was found.
-* **Contact Info** (`contact_info`, text, optional): Any contact information for the item's owner. 
+- **Are You Reporting a Lost or Found Item?** (`report_type`, select_one, required): Lost and found reports are matched against each other — this tells staff which side you are on.
+- **Item Description** (`item_description`, text, required): Color, brand, size, and any unique marks. Avoid including sensitive codes or passwords.
+- **Item Category** (`item_category`, select_one, optional): Broad grouping to speed up searching.
+- **Where Was It Lost or Found?** (`location_details`, text, required): Specific location — floor, room number, or outdoor area.
+- **Date Lost or Found** (`date_lost_found`, date, required): Calendar date of the event.
+- **Approximate Time** (`time_lost_found`, time, optional): Helps narrow down security footage or cleaning logs if needed.
+- **Your Name** (`reporter_name`, text, required): Person submitting the report.
+- **Contact Email or Phone** (`reporter_contact`, text, required): Preferred follow-up channel.
+- **Additional Details** (`additional_details`, text, optional): Proof-of-ownership hints, contents overview, or return preferences.
 
-## Tips
-* Be as detailed as possible when describing the item and providing contact information.
-* Make sure to select the correct owner type for accuracy.
-* Use the date and time fields to accurately report when the item was found.
-* If unsure about any field, ask for assistance or clarification from staff.
+## Before Publishing
+Lost and found data can be sensitive — require a proof-of-ownership check (description match, ID, or contents detail) before handing anything over, and never publish item details or reporter contacts publicly. Check that location options reflect real areas in your facility, and set a clear retention and disposal timeline for unclaimed items in your internal policy. Keep contact information access limited to the team that manages returns, and avoid collecting facility access codes or financial credentials in this form.

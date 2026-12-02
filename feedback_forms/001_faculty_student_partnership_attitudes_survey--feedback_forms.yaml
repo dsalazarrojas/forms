@@ -16,16 +16,16 @@ inputSchema:
     pages:
     - id: 1
       name: faculty_partnership
-      label: Faculty Partnership
-      hint: null
+      label: Faculty Partnership Experience
+      hint: Describe your overall experience working with students in faculty-student partnerships.
       type: text
       options: []
       required: false
     - id: 2
       name: student_collaboration
-      label: Student Collaboration
+      label: How Often Do You Collaborate with Students on Research?
       hint: How often do you engage in collaborative research projects with students?
-      type: select_multiple
+      type: select_one
       options:
       - Often
       - Occasionally
@@ -36,8 +36,8 @@ inputSchema:
     - id: 3
       name: satisfaction_support
       label: Satisfaction with Support
-      hint: null
-      type: radio
+      hint: How satisfied are you with the support you receive for faculty-student partnerships?
+      type: select_one
       options:
       - Satisfied
       - Neutral
@@ -46,22 +46,21 @@ inputSchema:
     - id: 4
       name: comfort_technology
       label: Comfort with Technology
-      hint: null
+      hint: Rate your comfort using collaboration technology, from 1 (not comfortable) to 5 (very comfortable).
       type: number
       options: []
       required: false
     - id: 5
       name: projects_last_year
       label: Projects in Last Year
-      hint: How many research projects have you collaborated with students on in the
-        past academic year?
+      hint: How many research projects have you collaborated with students on in the past academic year?
       type: number
       options: []
       required: true
     - id: 6
       name: office_hours_importance
       label: Importance of Office Hours
-      hint: null
+      hint: How important are office hours for your faculty-student partnerships?
       type: select_one
       options:
       - Very Important
@@ -72,31 +71,30 @@ inputSchema:
     - id: 7
       name: funded_projects
       label: Funded Projects
-      hint: Have you ever participated in a faculty-student collaborative project
-        that received funding or recognition?
-      type: checkbox
+      hint: Have you ever participated in a faculty-student collaborative project that received funding or recognition?
+      type: select_one
       options:
-      - Option A
-      - Option B
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: number_of_students
       label: Number of Students
-      hint: null
+      hint: How many students did you work with in the most recent academic year?
       type: number
       options: []
       required: true
     - id: 9
       name: best_aspect
       label: Best Aspect of Working with Students
-      hint: null
+      hint: What is the best part of working with students in partnerships?
       type: text
       options: []
       required: false
     - id: 10
       name: feedback_quality
       label: Feedback Quality
-      hint: null
+      hint: Rate the quality of feedback you receive from students, from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: false
@@ -110,8 +108,8 @@ inputSchema:
     - id: 12
       name: department_support
       label: Department Support
-      hint: null
-      type: select_multiple
+      hint: How satisfied are you with the support your department provides for faculty-student partnerships?
+      type: select_one
       options:
       - Highly Satisfied
       - Moderately Satisfied
@@ -122,107 +120,107 @@ inputSchema:
     - id: 13
       name: funding_source
       label: Funding Source
-      hint: null
+      hint: If applicable, list the funding sources that supported your faculty-student projects.
       type: text
       options: []
       required: false
     - id: 14
       name: collaboration_tools
       label: Collaboration Tools
-      hint: null
+      hint: List the tools you use to collaborate with students, such as shared documents, messaging, or project software.
       type: text
       options: []
       required: false
     - id: 15
       name: job_satisfaction
       label: Job Satisfaction
-      hint: null
+      hint: Rate your overall job satisfaction, from 1 (very dissatisfied) to 5 (very satisfied).
       type: number
       options: []
       required: false
     - id: 16
       name: recognition_frequency
       label: Recognition Frequency
-      hint: null
+      hint: Rate how often your faculty-student partnerships receive recognition, from 1 (never) to 5 (very often).
       type: number
       options: []
       required: false
     - id: 17
       name: autonomy_in_decision
       label: Autonomy in Decision-Making
-      hint: null
+      hint: Rate your autonomy in decisions about student partnerships, from 1 (none) to 5 (full).
       type: number
       options: []
       required: false
     - id: 18
       name: mentorship_relationship
-      label: Mentorship Relationship
-      hint: null
-      type: radio
+      label: Active Mentorship Relationship
+      hint: Do you have an active mentorship relationship with any students this year?
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 19
       name: mentorship_quality
       label: Mentorship Quality
-      hint: null
+      hint: Rate the quality of your mentorship relationships with students, from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: false
     - id: 20
       name: mentees_last_year
       label: Number of Mentees Last Year
-      hint: null
+      hint: How many students did you formally mentor in the past academic year?
       type: number
       options: []
       required: false
     - id: 21
       name: student_services_quality
       label: Student Services Quality
-      hint: null
+      hint: Rate the quality of student services that support partnerships, from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: false
     - id: 22
       name: advice_from_students
       label: Advice from Students
-      hint: null
+      hint: Rate how often you seek advice from students, from 1 (never) to 5 (very often).
       type: number
       options: []
       required: false
     - id: 23
       name: job_satisfaction_when_working_with_students
       label: Job Satisfaction When Working with Students
-      hint: null
+      hint: Rate your job satisfaction specifically when working with students, from 1 to 5.
       type: number
       options: []
       required: false
     - id: 24
       name: facilities_resources
       label: Facilities and Resources
-      hint: null
+      hint: Rate the facilities and resources available for faculty-student partnerships, from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: false
     - id: 25
       name: student_feedback_on_my_work
       label: Student Feedback on My Work
-      hint: null
+      hint: Rate how useful student feedback on your work is, from 1 (not useful) to 5 (very useful).
       type: number
       options: []
       required: false
     - id: 26
       name: diversity_in_projects
       label: Diversity in Projects
-      hint: null
+      hint: Rate how well diversity is represented in your faculty-student projects, from 1 (poorly) to 5 (very well).
       type: number
       options: []
       required: false
     - id: 27
       name: departmental_support
       label: Departmental Support
-      hint: null
+      hint: How satisfied are you with departmental support for faculty-student partnerships?
       type: select_one
       options:
       - Highly Satisfied
@@ -234,7 +232,7 @@ inputSchema:
     - id: 28
       name: feedback_from_students
       label: Feedback from Students
-      hint: null
+      hint: How satisfied are you with the feedback you receive from students?
       type: select_one
       options:
       - Highly Satisfied

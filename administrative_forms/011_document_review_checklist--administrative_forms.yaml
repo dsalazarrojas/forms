@@ -1,228 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: document_review_checklist
+    title: Document Review Checklist
     pages:
     - id: 1
-      name: document_review_form
-      label: Review the document for completeness
-      hint: null
+      name: document_title
+      label: Document Title
+      hint: Enter the full title of the document you are reviewing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: checklist_item_1
-      label: Review the document for completeness
-      hint: null
+      name: document_type
+      label: Document Type
+      hint: Select the type of document being reviewed.
       type: select_one
       options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
+      - Policy or Procedure
+      - Contract or Agreement
+      - Report
+      - Proposal
+      - Manual or Guide
+      - Other
+      required: true
     - id: 3
-      name: checklist_item_2
-      label: Review for completeness of attachments
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
+      name: review_date
+      label: Review Date
+      hint: Enter the date you completed this review.
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: checklist_item_3
-      label: Review for completeness of formatting
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter your full name as the person conducting the review.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: checklist_item_4
-      label: Review for completeness of content
-      hint: null
-      type: select_multiple
+      name: completeness_check
+      label: Content Completeness
+      hint: Confirm the document includes all required sections and information.
+      type: select_one
       options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
+      - Complete - No Gaps Found
+      - Minor Gaps - Needs Small Additions
+      - Incomplete - Major Content Missing
+      required: true
     - id: 6
-      name: checklist_item_5
-      label: Checklist Item 6
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: accuracy_check
+      label: Accuracy and Consistency
+      hint: Confirm facts, figures, and terminology are accurate and consistent throughout.
+      type: select_one
+      options:
+      - Accurate and Consistent
+      - Minor Inconsistencies Found
+      - Significant Errors Found
+      required: true
     - id: 7
-      name: checklist_item_6
-      label: Checklist Item 7
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: formatting_check
+      label: Formatting and Presentation
+      hint: Check headers, pagination, fonts, and layout against your template.
+      type: select_one
+      options:
+      - Meets Standards
+      - Minor Formatting Issues
+      - Requires Reformatting
+      required: true
     - id: 8
-      name: checklist_item_7
-      label: Checklist Item 8
-      hint: null
+      name: attachments_check
+      label: Attachments and References
+      hint: Confirm all referenced attachments, appendices, and citations are included.
       type: select_one
       options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
+      - All Attachments Included
+      - Some Attachments Missing
+      - No Attachments Required
+      required: true
     - id: 9
-      name: checklist_item_8
-      label: Checklist Item 9
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
-    - id: 10
-      name: checklist_item_9
-      label: Checklist Item 10
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
-    - id: 11
-      name: checklist_item_10
-      label: Checklist Item 11
-      hint: null
+      name: compliance_check
+      label: Compliance and Approval Requirements
+      hint: Confirm required approvals, signatures, or compliance statements are present.
       type: select_one
       options:
-      - Item 1
-      - Item 2
-      - Item 3
+      - All Requirements Met
+      - Pending Approval
+      - Requirements Not Met
+      required: true
+    - id: 10
+      name: overall_recommendation
+      label: Overall Recommendation
+      hint: Select your recommendation for this document.
+      type: select_one
+      options:
+      - Approve as Is
+      - Approve With Minor Revisions
+      - Return for Major Revisions
+      - Reject - Not Suitable
+      required: true
+    - id: 11
+      name: issues_found
+      label: Issues Found
+      hint: Describe any issues, errors, or missing items you identified.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: checklist_item_11
-      label: Checklist Item 12
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
-    - id: 13
-      name: checklist_item_12
-      label: Checklist Item 13
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
-    - id: 14
-      name: checklist_item_13
-      label: Checklist Item 14
-      hint: null
-      type: select_one
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
-    - id: 15
-      name: checklist_item_14
-      label: Checklist Item 15
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
-    - id: 16
-      name: checklist_item_15
-      label: Checklist Item 16
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
-    - id: 17
-      name: checklist_item_16
-      label: Checklist Item 17
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: checklist_item_17
-      label: Checklist Item 18
-      hint: null
+      name: reviewer_comments
+      label: Reviewer Comments
+      hint: Add any additional comments or suggestions for the author.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: checklist_item_18
-      label: Checklist Item 19
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
-    - id: 20
-      name: checklist_item_19
-      label: Checklist Item 20
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: checklist_item_20
-      label: Checklist Item 21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: checklist_item_21
-      label: Checklist Item 22
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
-      required: false
-    - id: 23
-      name: checklist_item_22
-      label: Checklist Item 23
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: checklist_item_23
-      label: Checklist Item 24
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: checklist_item_24
-      label: Checklist Item 25
-      hint: null
-      type: select_multiple
-      options:
-      - Item 1
-      - Item 2
-      - Item 3
       required: false

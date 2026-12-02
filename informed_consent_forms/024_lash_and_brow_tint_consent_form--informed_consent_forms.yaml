@@ -1,177 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: lash_and_brow_tint_consent_form
+    title: Lash and Brow Tint Consent Form
     pages:
     - id: 1
-      name: goals
-      label: Goals
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Your full name.
       type: text
+      options: []
+      required: true
+    - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: Your date of birth, used to match you to your salon records.
+      type: date
       options: []
       required: false
     - id: 3
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: medications
-      label: Medications
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: The email address where your salon can send appointment details.
+      type: email
       options: []
       required: false
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: A phone number where the salon can reach you.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: consent_1
-      label: Consent 1
-      hint: null
+      name: procedure_requested
+      label: Procedure Requested
+      hint: Choose the tinting service you are booking.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Lash tint
+      - Brow tint
+      - Lash and brow tint
       required: true
     - id: 6
-      name: consent_2
-      label: Consent 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: medical_conditions
+      label: Eye or Skin Conditions
+      hint: List any eye conditions, skin conditions, or recent surgery near your eyes that the technician should know about.
+      type: note
+      options: []
+      required: false
     - id: 7
-      name: consent_3
-      label: Consent 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: allergies
+      label: Allergies
+      hint: List any known allergies, especially to dyes, latex, or cosmetics.
+      type: note
+      options: []
+      required: false
     - id: 8
-      name: consent_4
-      label: Consent 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: medications
+      label: Medications
+      hint: List any medications that could affect your skin's sensitivity.
+      type: note
+      options: []
+      required: false
     - id: 9
-      name: consent_5
-      label: Consent 5
-      hint: null
+      name: pregnancy_status
+      label: Pregnancy Status
+      hint: Some salons offer guidance for tinting during pregnancy. Choose the option that applies to you.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
+      - Prefer not to say
+      required: false
     - id: 10
-      name: consent_6
-      label: Consent 6
-      hint: null
+      name: patch_test_completed
+      label: Patch Test Completed
+      hint: Confirm whether a patch test was completed at least 24 hours before this appointment.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 11
-      name: consent_7
-      label: Consent 7
-      hint: null
+      name: consent_confirmation
+      label: Consent Confirmation
+      hint: Confirm that you have read the tint information, understand the risks, and consent to the procedure.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - I agree and give my consent
+      - I do not agree
       required: true
     - id: 12
-      name: consent_8
-      label: Consent 8
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: consent_9
-      label: Consent 9
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: consent_10
-      label: Consent 10
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: consent_11
-      label: Consent 11
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: consent_12
-      label: Consent 12
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: consent_13
-      label: Consent 13
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: consent_14
-      label: Consent 14
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: consent_15
-      label: Consent 15
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: goals
-      label: Goals
-      hint: null
+      name: consent_signature
+      label: Full Name as Signature
+      hint: Type your full name to confirm that you are giving this consent.
       type: text
       options: []
       required: true
+    - id: 13
+      name: technician_name
+      label: Technician Name
+      hint: The name of the technician performing the tint, if known.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: appointment_date
+      label: Appointment Date
+      hint: The date of your tinting appointment.
+      type: date
+      options: []
+      required: false
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else you would like the technician to know before the procedure.
+      type: note
+      options: []
+      required: false

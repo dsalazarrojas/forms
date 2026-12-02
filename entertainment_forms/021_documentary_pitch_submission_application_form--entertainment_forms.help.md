@@ -1,46 +1,43 @@
-# Documentary Pitch Submission Application Form - Help Guide
+# Documentary Pitch Submission Application — Help Guide
+
 ## Purpose
-This form is for submitting documentary pitches to be reviewed and considered for collaboration or other opportunities.
+
+This form is how filmmakers submit documentary projects for review by our programming team. It is used by independent directors, producers, and production companies seeking development support, co-production, or distribution conversations. A submission captures the working title, a short pitch, genre, runtime target, current project status, and links to your pitch deck or trailer. Every pitch is read by a human reviewer, and submitters receive a response either way.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the "Documentary Pitch" field with a brief description of your documentary project, including its title, genre, and a concise overview.
-2. Enter your name and other contact information in the "Filmmaker Details" field, which will help the reviewer connect with you directly.
-3. In the "Supporting Materials" field, provide any relevant documents, scripts, or other materials that support your project. You may attach multiple files, each up to 20 MB in size.
-4. Review and agree to the terms in the "Agreement Form" field. This ensures that you understand and accept the guidelines and terms of the platform.
-5. Finally, upload any additional supporting materials in the "Additional Supporting Materials" field, which can be further explanations, references, or other relevant documents.
+1. Give your project's working title and your full name as the lead filmmaker.
+2. Add the email address where you want our response, plus an optional phone number for pitch calls.
+3. Note your production company or affiliation if one is attached to the project.
+4. Write the pitch itself: 150 words or less covering the logline, the subject, why the story matters now, and the takeaway for audiences.
+5. Pick the genre, target runtime, and the project's current status from the dropdowns.
+6. Paste public links to your pitch deck or trailer and any additional materials.
+7. Accept the submission terms and send.
 
 ## Field-by-Field Explanation
-* **Documentary Pitch** (1): A brief description of your documentary project, including its title, genre, and an overview. This should be a concise summary of your project.
-* **Filmmaker Details** (2): This field collects your name, email, and other contact information. Please make sure to fill it out correctly to ensure we can reach out to you for further discussion or updates.
-* **Supporting Materials** (3): Upload any relevant documents, scripts, or other materials that support your project. Please limit each file to 20 MB in size.
-* **Contact Information** (4): Enter your name and contact details, which will be used to connect with you directly.
-* **Contact Information 2** (5): A duplicate of the contact information field, please fill this out even if you've already filled out field 4. This ensures we have multiple points of contact.
-* **Agreement Form** (6): Review and agree to the terms of the platform. This ensures that you understand and accept the guidelines and terms.
-* **Supporting Materials 2** (7): A second field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 3** (8): A third field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 4** (9): A fourth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 5** (10): A fifth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 6** (11): A sixth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 7** (12): A seventh field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 8** (13): An eighth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 9** (14): A ninth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 10** (15): A tenth field for uploading more supporting materials, similar to field 3.
-* **Agreement Form 2** (16): A duplicate of the agreement form, please review and agree to it even if you've already filled out field 6.
-* **Supporting Materials 11** (17): An eleventh field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 12** (18): A twelfth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 13** (19): A thirteenth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 14** (20): A fourteenth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 15** (21): A fifteenth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 16** (22): A sixteenth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 17** (23): A seventeenth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 18** (24): An eighteenth field for uploading more supporting materials, similar to field 3.
-* **Supporting Materials 19** (25): A nineteenth field for uploading more supporting materials, similar to field 3.
+
+* **Project Title** (`project_title`, text, required): The working title of your documentary. Final titles can change later.
+* **Filmmaker Name** (`filmmaker_name`, text, required): Your full name as lead filmmaker or producer. This is who we address responses to.
+* **Email Address** (`email_address`, email, required): Where we send review decisions and follow-up questions.
+* **Phone Number** (`phone_number`, text, optional): Used only to schedule a live pitch call if your project advances.
+* **Production Company or Affiliation** (`production_company`, text, optional): The entity attached to the film, if any. Independent filmmakers can leave this blank.
+* **Documentary Pitch** (`documentary_pitch`, text, required): The heart of the submission — logline plus synopsis in 150 words or less.
+* **Genre** (`genre`, select_one, required): The closest subject-matter fit, from Social Issues to Travel & Culture.
+* **Target Runtime** (`target_runtime`, select_one, required): From shorts under 20 minutes to feature length over 70 minutes.
+* **Project Status** (`project_status`, select_one, required): Concept, in development, in production, or finished and seeking distribution.
+* **Pitch Deck or Trailer Link** (`pitch_deck_link`, text, optional): Public URL to your deck, sizzle reel, or trailer. The form cannot accept file uploads.
+* **Additional Materials Link** (`additional_materials_link`, text, optional): Optional public link to a script sample, treatment, or budget summary.
+* **Submission Terms Agreement** (`agreement_form`, select_one, required): Confirms you have read and accept the platform's submission terms.
 
 ## Tips
-- Make sure to fill out the form completely and correctly to avoid duplication of effort or unnecessary processing time.
-- Use clear and concise language when filling out the form, especially in the "Documentary Pitch" field.
-- Attach relevant and supporting materials that will aid in the review process.
-- Review and agree to the terms and conditions before submitting the form.
-- Ensure that your contact information is accurate and up-to-date to facilitate communication.
+
+* Lead with what makes your story urgent — reviewers read dozens of pitches a week.
+* Test all links in an incognito window before submitting; broken or login-gated links are the most common reason decks go unviewed.
+* One submission per project. If your project changes materially, email us rather than resubmitting.
+
+## Before publishing
+
+* Filmmakers submit original creative work here — publish clear submission terms stating that pitches are reviewed confidentially, are not used without permission, and that you cannot accept liability for similarity claims over unsolicited ideas. Without those terms published, do not enable this form.
+* Materials arrive as links only. If your review workflow needs actual files (full scripts, screeners), connect a file-upload service before publishing.
+* State your review timeline on the page (for example, "responses within six weeks") so filmmakers know when to follow up.
+* This form does not create any production agreement or funding commitment; make sure surrounding page copy doesn't promise either.

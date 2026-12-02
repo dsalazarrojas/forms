@@ -1,43 +1,28 @@
-# reasons_for_choosing_accounting_services - Help Guide
+# Why Clients Choose Our Accounting Services — Help Guide
+
 ## Purpose
-This form is designed to gather information from clients about their preferences and requirements for accounting services. This information will help the accounting services provider to understand the client's needs and provide tailored services that meet their expectations.
+The Why Clients Choose Our Accounting Services survey helps an accounting firm understand what attracted and retained its clients. It is used with new and existing clients to learn which services they value, why they selected the firm, and how they want to work together. The responses guide service design, messaging, and communication practices.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Review each field carefully and ensure that you provide accurate and relevant information.
-2. Complete all required fields (marked as required).
-3. Select the most suitable options for each field from the provided choices.
+## How to Complete This Form
+1. Enter your name, email, and business type or industry.
+2. Select the services that interest you and the single most important reason you chose the firm.
+3. Choose the service level and how and how often you prefer to communicate, then add any other detail before submitting.
 
 ## Field-by-Field Explanation
-- **Client Perspective** (`Client Perspective`, text, required): This field is an open-ended text field where you can describe your perspective or view on the accounting services you require.
-- **What services do you require?** (`What services do you require?`, select_multiple, required): Please select all the services that apply to you. The available options are:
-    - Yes: You require the selected service.
-    - No: You do not require the selected service.
-- **What level of service do you require?** (`What level of service do you require?`, select_one, required): Please select the level of service that best suits your needs. The available options are:
-    - High: High-level service with regular communication and frequent check-ins.
-    - Low: Low-level service with minimal communication and less frequent check-ins.
-- **How often do you prefer to communicate with us?** (`How often do you prefer to communicate with us?`, select_one, required): Please select how often you would like to communicate with us. The available options are:
-    - Option 1: Frequently.
-    - Option 2: Occasionally.
-    - Option 3: Rarely.
-- **How do you prefer to communicate with us?** (`How do you prefer to communicate with us?`, select_multiple, required): Please select all the communication methods that you prefer. The available options are:
-    - Yes: You prefer this communication method.
-    - No: You do not prefer this communication method.
-- **How often do you require our services?** (`How often do you require our services?`, select_one, required): Please select how often you need our services. The available options are:
-    - Yes: You require our services frequently.
-    - No: You do not require our services frequently.
-- **How often do you prefer to communicate with us?** (`How often do you prefer to communicate with us?`, select_one, optional): This field is optional and allows you to specify how often you prefer to communicate with us. The available options are:
-    - Yes: You prefer communication frequently.
-    - No: You do not prefer communication frequently.
-- **How do you prefer to communicate with us?** (`How do you prefer to communicate with us?`, select_multiple, optional): This field is optional and allows you to select all the communication methods that you prefer. The available options are:
-    - Yes: You prefer this communication method.
-    - No: You do not prefer this communication method.
-- **How often do you require our services?** (`How often do you require our services?`, select_one, optional): This field is optional and allows you to select how often you require our services. The available options are:
-    - Yes: You require our services frequently.
-    - No: You do not require our services frequently.
+- **Your Full Name** (`client_name`, text, required): Person completing the form.
+- **Your Email** (`client_email`, email, required): For follow-up only if you agree to be contacted.
+- **Business Type or Industry** (`business_type`, text, optional): Helps the firm group feedback by client segment.
+- **Which Services Interest You?** (`services_of_interest`, select_multiple, required): Bookkeeping, Tax Preparation, Payroll, Reporting, Advisory, or Audit Support — choose all that apply.
+- **Primary Reason for Choosing Us** (`primary_reason`, select_one, required): The one factor that mattered most (reputation, fees, responsiveness, expertise, convenience, referral, etc.).
+- **Level of Service You Expect** (`service_level`, select_one, required): Full Service, Collaborative, or Advisory Only.
+- **How Do You Prefer to Communicate?** (`communication_preference`, select_multiple, optional): Email, phone, video, in-person, or messaging app.
+- **How Often Do You Want Updates?** (`communication_frequency`, select_one, optional): Weekly, Monthly, Quarterly, or As Needed.
+- **Anything Else That Influenced Your Choice?** (`additional_reason`, text, optional): Any other context you want to share.
 
 ## Tips
-- Be honest and accurate when providing information.
-- If you have any questions or concerns, please contact us.
-- This form is designed to be completed by you, the client. If you are unsure about any field, please ask for clarification.
+- Answer from your actual experience — specifics like "your payroll follow-up was unusually thorough" are more actionable than general praise.
+- Choose only the services you genuinely need so the firm can match you to the right team.
+- Leave contact details consistent with how you want to be reached; the firm should honor the preferences you select.
+
+## Before publishing
+Replace service names, service-level descriptions, and example industries with your firm's real offerings — do not keep example text that does not match what you sell. Make clear how responses will be used (service improvement only, not marketing) and whether follow-up contact is optional; include a privacy notice and retention statement. This form collects preference information and does not imply any professional engagement, fee quote, or regulatory compliance — avoid language that promises outcomes or suggests a regulated service standard you have not verified.

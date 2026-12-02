@@ -1,116 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: helipad_helicopter_reservation_form
+    title: Helipad Helicopter Reservation Form
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: requester_name
+      label: Requester name
+      hint: Full name of the person or crew member making the reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: booking_info
-      label: Booking Info
-      hint: null
+      name: requester_company
+      label: Company or organization
+      hint: The operator or organization the flight belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: arrival_details
-      label: Arrival Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: departure_details
-      label: Departure Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: facilities
-      label: Facilities
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: venue
-      label: Venue
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: team_info
-      label: Team Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: email
-      label: Email
-      hint: null
+      label: Email address
+      hint: Where the helipad team should send confirmation and updates.
       type: email
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone number
+      hint: A number where you can be reached on the day of the flight.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: facilities
-      label: Facilities
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: venue
-      label: Venue
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: team
-      label: Team
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: date
-      label: Date
-      hint: null
+      required: true
+    - id: 5
+      name: aircraft_registration
+      label: Helicopter registration number
+      hint: The tail or registration number of the aircraft.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: aircraft_model
+      label: Aircraft model
+      hint: For example, R44, Bell 407, or AS350.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: arrival_date
+      label: Arrival date
+      hint: The date the helicopter will arrive at the helipad.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: arrival_time
+      label: Arrival time
+      hint: The planned time of arrival at the helipad.
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: departure_date
+      label: Departure date
+      hint: The date the helicopter will depart.
       type: date
       options: []
       required: false
-    - id: 14
-      name: time
-      label: Time
-      hint: null
+    - id: 10
+      name: departure_time
+      label: Departure time
+      hint: The planned time of departure from the helipad.
       type: time
       options: []
       required: false
+    - id: 11
+      name: flight_purpose
+      label: Purpose of the flight
+      hint: For example, passenger transfer, medical flight, maintenance, or sightseeing.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: passenger_count
+      label: Number of passengers
+      hint: How many passengers will be onboard, excluding crew.
+      type: number
+      options: []
+      required: false
+    - id: 13
+      name: refueling_needed
+      label: Is refueling required?
+      hint: Select Yes if the helicopter needs fuel at the helipad.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: facilities
+      label: Which facilities or services do you need?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Parking for support vehicle
+      - Hangar space
+      - Ground handling crew
+      - Passenger lounge
+      - Restroom access
+      - None
+      required: false
     - id: 15
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: special_requests
+      label: Special requests or notes
+      hint: Add anything else, such as weather concerns, time changes, or access instructions.
+      type: text
       options: []
       required: false

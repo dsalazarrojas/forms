@@ -1,50 +1,41 @@
-# Customer Visit Report Form - Help Guide
+# Customer Visit Report Form — Guide
+
 ## Purpose
-This form is used to document customer visits and gather feedback on the service provided.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form documents a customer visit after it happens, giving the team an accurate record of what was done, how the visit went, and what still needs follow-up. It is filled out by field staff, service technicians, and account managers after visiting a customer. The form collects the visit date, customer contact details, the reason for the visit, a summary of the service provided, the outcome, an observed satisfaction level, and any follow-up that is still pending.
 
-1. Select the "Visit Details" page.
-2. Enter the visit date in the "Visit Date" field.
-3. Select the visit time in the format "HH:MM:SS".
-4. Enter the customer's name in the "Customer Name" field.
-5. Enter the customer's contact number in the "Contact Number" field.
-6. Enter the customer's email address in the "Email" field.
-7. Select the service provided from the drop-down menu (Service A, Service B, or Service C).
-8. Enter any additional notes about the service provided in the "Service Notes" field.
-9. Rate the customer's overall experience from the options provided (Very Good, Good, Average, or Very Poor).
-10. Enter any additional comments or feedback in the "Additional Comments" field.
-11. Attach any relevant files or documents to the form using the "Attachments" field.
-12. Select the type of attachment (Attachment 1, Attachment 2, Attachment 3, or Attachment 4).
-13. Select the overall experience from the options provided (Very Good, Good, Average, or Very Poor).
-14. Indicate if you would recommend the service to the customer (True or False).
-15. Enter a brief explanation for your recommendation in the "Would Recommend Why" field.
-16. Enter a summary of the visit in the "Visit Summary" field.
-17. Enter any additional information about the visit in the "Additional Information" field.
-18. Enter any comments or feedback about the visit in the "Comments" field.
-19. Indicate if follow-up is required (True or False).
-20. Enter the date for follow-up in the format "YYYY-MM-DD".
+## How the form works
 
-## Field-by-Field Explanation
+The form is a single record per visit. Fill in the date and customer details, describe what was done, and record the outcome. If follow-up is required, note the target date and what it needs to cover so the work does not get dropped.
 
-* **Visit Details**: Enter a brief description of the visit.
-* **Visit Date**: Enter the date of the visit in YYYY-MM-DD format.
-* **Visit Time**: Enter the time of the visit in HH:MM:SS format.
-* **Customer Name**: Enter the customer's name.
-* **Contact Number**: Enter the customer's contact number.
-* **Email**: Enter the customer's email address.
-* **Service Provided**: Select the type of service provided from the drop-down menu.
-* **Service Notes**: Enter any additional notes about the service provided.
-* **Visit Rating**: Rate the customer's overall experience from the options provided.
-* **Additional Comments**: Enter any additional comments or feedback about the visit.
-* **Attachments**: Attach any relevant files or documents to the form.
-* **Attachment 1-4**: Attach specific files or documents related to the visit.
-* **Overall Experience**: Rate the customer's overall experience from the options provided.
-* **Would Recommend**: Indicate if you would recommend the service to the customer.
-* **Would Recommend Why**: Enter a brief explanation for your recommendation.
-* **Visit Summary**: Enter a summary of the visit.
-* **Additional Information**: Enter any additional information about the visit.
-* **Comments**: Enter any comments or feedback about the visit.
-* **Follow Up Required**: Indicate if follow-up is required.
-* **Follow Up Date**: Enter the date for follow-up in YYYY-MM-DD format.
+- One submission per visit. If a visit had several distinct jobs, add the details in the "summary of work" field.
+- The "customer's apparent satisfaction" field is a staff observation from the visit, not a formal customer survey, so it is labeled as such.
+- The internal notes field is intended for the team only and should not contain anything the customer has not already been told.
+
+## Before publishing
+
+- This report contains customer personal data (names, phones, and emails). Limit who can view submissions, and keep them for the retention period your company policy sets for visit records.
+- Do not include confidential customer data that is not needed for the report. If a visit surfaces sensitive information, keep a reference to where it is stored rather than pasting it into the notes.
+- The "customer's apparent satisfaction" is not a validated measurement. Do not use it as official satisfaction data in reporting; treat it as a field observation.
+- Assign an owner for follow-up. A report that says "follow-up required" but has nobody responsible is not tracked, so add the responsible person's name to the follow-up notes or a separate owner field.
+
+## Questions and response options
+
+Below is the full field list for this form.
+
+| Field | Label | Type |
+| --- | --- | --- |
+| visit_date | Visit date | Date |
+| visit_time | Visit start time | Time (optional) |
+| customer_name | Customer name | Text |
+| company_account | Company or account name | Text (optional) |
+| contact_phone | Contact phone | Text (optional) |
+| contact_email | Contact email | Email (optional) |
+| visit_purpose | Reason for the visit | Choice |
+| service_provided | Summary of the work or service provided | Text |
+| visit_outcome | How did the visit go? | Choice |
+| customer_satisfaction | Customer's apparent satisfaction | Choice (optional) |
+| follow_up_required | Is follow-up required? | Choice (Yes/No) |
+| follow_up_date | Target follow-up date | Date (optional) |
+| follow_up_notes | What does the follow-up need to cover? | Text (optional) |
+| internal_notes | Internal notes for the team | Text (optional) |

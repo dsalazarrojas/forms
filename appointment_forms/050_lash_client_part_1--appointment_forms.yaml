@@ -1,54 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: lash_client_part_1
+    title: Lash Extension Client Intake Form
     pages:
     - id: 1
-      name: client_name
-      label: Client Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Enter your email for appointment confirmations and aftercare instructions.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter your phone number in case we need to confirm or adjust your appointment.
       type: text
       options: []
       required: false
     - id: 4
-      name: date_of_visit
-      label: Date of Visit
-      hint: null
+      name: appointment_date
+      label: Preferred Appointment Date
+      hint: Select the date you would like for your lash appointment.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: time_of_visit
-      label: Time of Visit
-      hint: null
+      name: appointment_time
+      label: Preferred Appointment Time
+      hint: Select your preferred time for the appointment.
       type: time
       options: []
       required: false
     - id: 6
-      name: reason_for_visit
-      label: Reason for Visit
-      hint: null
+      name: service_requested
+      label: Service Requested
+      hint: Select the lash service you are booking.
+      type: select_one
+      options:
+      - Classic lash extensions
+      - Hybrid lash extensions
+      - Volume lash extensions
+      - Lash lift and tint
+      - Lash removal
+      - Consultation only
+      required: true
+    - id: 7
+      name: previous_lash_extensions
+      label: Have You Had Lash Extensions Before?
+      hint: Select the option that best describes your history with lash extensions.
+      type: select_one
+      options:
+      - Never had them
+      - Had them before, none currently
+      - Currently have extensions from another studio
+      required: false
+    - id: 8
+      name: allergies_or_sensitivities
+      label: Allergies or Sensitivities
+      hint: List any allergies to adhesives, latex, or eye products, or write None.
       type: text
       options: []
       required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+    - id: 9
+      name: additional_notes
+      label: Additional Notes
+      hint: Share anything else your lash artist should know, such as eye conditions or style preferences.
+      type: text
       options: []
       required: false

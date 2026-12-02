@@ -1,104 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: online-doctor-appointment-form
+    title: Online Doctor Appointment Request
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your legal last name
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email for appointment confirmation
       type: email
       options: []
       required: true
     - id: 4
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: Enter your mobile number for day-of contact if needed
+      type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: time
-      label: Time
-      hint: prophets to select a time in 24 hours format
-      type: time
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: Select your preferred date for the visit
+      type: date
       options: []
       required: true
     - id: 6
-      name: practice_name
-      label: Practice Name
-      hint: null
-      type: text
+      name: preferred_time
+      label: Preferred Appointment Time
+      hint: Select your preferred time in 24-hour format
+      type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: purpose_of_appointment
-      label: Purpose of Appointment
-      hint: null
-      type: text
-      options: []
+      name: visit_type
+      label: Visit Type
+      hint: Select whether you need an in-person or virtual visit
+      type: select_one
+      options:
+      - In Person
+      - Video Visit
+      - Phone Visit
       required: true
     - id: 8
-      name: assigned_practice
-      label: Assigned Practice
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Briefly describe symptoms or the purpose of the visit
+      type: text
+      options: []
       required: true
     - id: 9
-      name: assigned_doctor
-      label: Assigned Doctor
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: available_doctors
-      label: Available Doctors
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: selected_doctor
-      label: Select Doctor
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: selected_date
-      label: Selected Date
-      hint: null
-      type: date
+      name: preferred_doctor
+      label: Preferred Doctor or Clinician
+      hint: Enter preferred provider name, or write No Preference
+      type: text
       options: []
       required: false
-    - id: 13
-      name: selected_time
-      label: Selected Time
-      hint: null
-      type: time
+    - id: 10
+      name: insurance_info
+      label: Insurance Information
+      hint: Enter insurance plan name or indicate self-pay
+      type: text
       options: []
       required: false

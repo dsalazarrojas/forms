@@ -1,151 +1,162 @@
 inputSchema:
   type: object
   properties:
-    title: request_for_student_and_school_resources_funding_form
+    title: Student and School Resources Funding Request
     pages:
     - id: 1
       name: school_enrollment
       label: School Enrollment
-      hint: null
+      hint: Your school's enrollment category, such as elementary, middle, high, or K-12 combined.
       type: text
       options: []
       required: false
     - id: 2
       name: financial_situation
       label: Financial Situation
-      hint: null
+      hint: Briefly describe your school's current budget pressures in 2-3 sentences.
       type: text
       options: []
       required: false
     - id: 3
       name: school_resources
-      label: School Resources
-      hint: null
+      label: School Resources Needed
+      hint: List the specific resources you are requesting, e.g. textbooks, lab equipment, library books.
       type: text
       options: []
       required: false
     - id: 4
       name: school_location
       label: School Location
-      hint: null
+      hint: City and state where your school is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: total_students
       label: Total Students
-      hint: null
+      hint: Current number of enrolled students (whole number).
       type: number
       options: []
       required: false
     - id: 6
       name: student_to_faculty_ratio
       label: Student to Faculty Ratio
-      hint: null
+      hint: Select the range closest to your school's current ratio.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Under 10:1
+      - 10:1 to 15:1
+      - 16:1 to 20:1
+      - 21:1 to 25:1
+      - Over 25:1
       required: false
     - id: 7
       name: financial_support_needed
-      label: Financial Support Needed
-      hint: null
+      label: Areas Needing Support
+      hint: Select every area where funding is needed.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Classroom technology
+      - Textbooks and library materials
+      - Lab and art supplies
+      - Facility repairs
+      - Transportation
+      - Extracurricular program fees
+      - Teacher training
       required: false
     - id: 8
       name: financial_support_type
-      label: Financial Support Type
-      hint: null
+      label: Funding Type Requested
+      hint: The kind of support that would help most.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - One-time grant
+      - Recurring sponsorship
+      - Equipment donation
+      - Matching funds
+      - Emergency fund
+      required: true
     - id: 9
       name: amount_needed
       label: Amount Needed
-      hint: null
+      hint: Total US dollars requested (numbers only).
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: school_email
       label: School Email
-      hint: null
+      hint: Official school email address where we can send a response.
       type: email
       options: []
-      required: false
+      required: true
     - id: 11
       name: school_phone
       label: School Phone
-      hint: null
+      hint: Main office phone number, including area code.
       type: text
       options: []
       required: false
     - id: 12
       name: school_address
       label: School Address
-      hint: null
-      type: note
+      hint: Full street address of the school.
+      type: text
       options: []
       required: false
     - id: 13
       name: school_website
       label: School Website
-      hint: null
+      hint: Official website URL, if your school has one.
       type: text
       options: []
       required: false
     - id: 14
       name: school_facebook
-      label: School Facebook
-      hint: null
+      label: School Facebook Page
+      hint: Facebook page URL, if any.
       type: text
       options: []
       required: false
     - id: 15
       name: school_twitter
-      label: School Twitter
-      hint: null
+      label: School Twitter Account
+      hint: Twitter/X profile URL, if any.
       type: text
       options: []
       required: false
     - id: 16
       name: school_instagram
-      label: School Instagram
-      hint: null
+      label: School Instagram Account
+      hint: Instagram profile URL, if any.
       type: text
       options: []
       required: false
     - id: 17
       name: school_youtube
-      label: School YouTube
-      hint: null
+      label: School YouTube Channel
+      hint: YouTube channel URL, if any.
       type: text
       options: []
       required: false
     - id: 18
       name: school_other_social_media
-      label: School Other Social Media
-      hint: null
+      label: Other Social Media
+      hint: Any other public social media profile for the school.
       type: text
       options: []
       required: false
     - id: 19
       name: assigned_user
       label: Assigned User
-      hint: null
+      hint: Program staff use - the reviewer responsible for this request.
       type: text
       options: []
       required: false
     - id: 20
       name: notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Anything else that would help reviewers understand your request.
       type: note
       options: []
       required: false

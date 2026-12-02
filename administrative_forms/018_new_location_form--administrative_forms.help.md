@@ -1,30 +1,35 @@
-# new_location_form - Help Guide
+# New Business Location Registration Form — Help Guide
+
 ## Purpose
-This form is designed to collect information about a new location, including its name, address, contact details, and business or residential type.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form registers a new business location so operations, finance, and compliance can set it up correctly. It is used by managers or expansion teams adding a branch, store, office, or warehouse to the company footprint. It collects the new location's name, address, type, contact information, expected opening date, and the business reason for the addition.
 
-1. Enter the new location's name in the **Enter New Location Name** field.
-2. Provide the address of the new location in the **Enter Address** field.
-3. Enter the city of the new location in the **Enter City** field.
-4. Enter the postal code of the new location in the **Enter Postal Code** field.
-5. Select the country of the new location in the **Enter Country** field.
-6. If available, enter the contact phone number of the new location in the **Enter Contact Phone** field (if this field is not required for your submission).
-7. If available, enter the email address of the new location in the **Enter Contact E-mail** field (if this field is not required for your submission).
-8. Select the type of the new location as **Business**, **Residential**, or **Other** in the **Business Type** field.
-9. (Optional) Enter the reason for expansion and relocation in the **Expansion Reason** field.
-10. (Optional) Enter the reason for relocation in the **Relocation Reason** field.
+## How to Complete This Form
+
+1. Enter the new location's display name and its full street address, city, postal code, and country.
+2. Select the location type that best describes its primary use.
+3. Provide a contact phone and email for the location, then add the expected opening date, the reason for adding it, and any access details.
 
 ## Field-by-Field Explanation
-* **Enter New Location Name** (`new_location_name`, `text`, required): Enter the name of the new location.
-* **Enter Address** (`location_address`, `text`, required): Enter the address of the new location.
-* **Enter City** (`city`, `text`, required): Enter the city of the new location.
-* **Enter Postal Code** (`postal_code`, `text`, required): Enter the postal code of the new location.
-* **Enter Country** (`country`, `text`, required): Select the country of the new location.
-* **Enter Contact Phone** (`contact_phone`, `text`, optional): Enter the contact phone number of the new location (if available).
-* **Enter Email** (`email`, `text`, optional): Enter the email address of the new location (if available).
-* **Enter Contact E-mail** (`contact_email`, `text`, required): Enter the email address of the new location.
-* **Business Type** (`business_type`, `select_one`, required): Select the type of the new location as **Business**, **Residential**, or **Other**.
-* **Expansion Reason** (`expansion_reason`, `text`, optional): Enter the reason for expansion (if available).
-* **Relocation Reason** (`relocation_reason`, `text`, optional): Enter the reason for relocation (if available).
+
+* **New Location Name** (`location_name`, text, required): Branch, store, or office name as it should appear internally.
+* **Street Address** (`street_address`, text, required): Street and number.
+* **City** (`city`, text, required): City.
+* **Postal Code** (`postal_code`, text, required): Postal or ZIP code.
+* **Country** (`country`, text, required): Country.
+* **Location Type** (`location_type`, select_one, required): Retail store, office, warehouse/distribution, branch/service center, residential or mixed use, or Other.
+* **Contact Phone** (`contact_phone`, text, optional): Daytime number for the location.
+* **Contact Email** (`contact_email`, email, required): Correspondence email for setup questions.
+* **Expected Opening Date** (`opening_date`, date, optional): Planned open or move-in date — leave blank if not yet set.
+* **Reason for New Location** (`location_reason`, text, optional): Why the location is being added (expansion, relocation, new market).
+* **Additional Notes** (`additional_notes`, text, optional): Floor, suite, or access instructions.
+
+## Tips
+
+* Verify the address against a mapping service before submitting; address errors delay utility, licensing, and signage setup.
+* Submit one form per location — bundling multiple addresses into one form creates assignment confusion.
+* Confirm the contact email is monitored until opening day so compliance and facilities can reach the right person.
+
+## Before Publishing
+
+This form captures a registration request, not an approval, lease, or regulatory filing — make the review and approval workflow explicit alongside the form. Customize the location-type options to match your organization's actual property portfolio before publishing, and remove any placeholder business categories. Validate that the email collected is used only for location setup and handled per your privacy policy, and do not collect sensitive lease or financial account details through this form — handle those in the appropriate system with restricted access.

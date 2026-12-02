@@ -1,103 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: pcb_design_knowledge_quiz
+    title: PCB Design Knowledge Quiz
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
+      name: quiz_intro
+      label: About This Quiz
+      hint: Overview of what this quiz covers and how results are used
+      type: note
       options: []
       required: false
     - id: 2
-      name: question_1
-      label: what-is-pcb-design
-      hint: null
+      name: participant_background
+      label: Your Experience With PCB Design
+      hint: Select the option that best describes your background
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - No prior PCB design experience
+      - Have studied PCB theory but not designed a board
+      - Designed a simple board with guidance
+      - Designed multiple boards independently
+      required: true
     - id: 3
-      name: question_2
-      label: what-is-pcb-design-software
-      hint: null
-      type: select_multiple
+      name: pcb_definition
+      label: What Does PCB Stand For and What Is It?
+      hint: Select the best definition
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Printed Circuit Board - an insulating board with conductive pathways connecting components
+      - Power Control Box - a housing for batteries only
+      - Process Control Bulletin - a project management document
+      - Plastic Connector Board - a purely mechanical support with no electrical connections
+      required: true
     - id: 4
-      name: question_3
-      label: what-are-pcb-design-methodologies
-      hint: null
+      name: pcb_software
+      label: Which Tools Are Commonly Used for PCB Design?
+      hint: Select all that apply
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - KiCad
+      - Altium Designer
+      - Eagle / Fusion 360 Electronics
+      - Adobe Photoshop
+      required: true
     - id: 5
-      name: question_4
-      label: what-are-the-benefits-of-pcb-design
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pcb_layers
+      label: What Is a Common Consideration When Choosing Number of Layers?
+      hint: Select the most relevant factor
+      type: select_one
+      options:
+      - Signal integrity, routing density, and cost trade-offs
+      - The color of the solder mask
+      - The weight of the packaging box
+      - The language used in the schematic
+      required: true
     - id: 6
-      name: question_5
-      label: what-are-the-tools-used-in-pcb-design
-      hint: null
+      name: pcb_best_practices
+      label: Which Are Recognized Best Practices in PCB Layout?
+      hint: Select all good practices
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Keep trace lengths short for high-speed signals
+      - Provide adequate clearance and follow manufacturer design rules
+      - Use proper grounding and decoupling capacitors near ICs
+      - Route traces at sharp 90-degree angles without consideration
+      required: true
     - id: 7
-      name: question_6
-      label: what-are-the-challenges-in-pcb-design
-      hint: null
+      name: pcb_challenges
+      label: What Challenges Commonly Arise in PCB Design?
+      hint: Select all that you have encountered or studied
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Electromagnetic interference and crosstalk
+      - Thermal management for power components
+      - Component footprint mismatches and tight tolerances
+      - Choosing a font for the silkscreen only
       required: false
     - id: 8
-      name: question_7
-      label: what-are-the-best-practices-in-pcb-design
-      hint: null
+      name: pcb_mistakes
+      label: Which Mistakes Should Be Avoided in PCB Design?
+      hint: Select all common pitfalls
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Forgetting to add mounting holes or test points
+      - Ignoring design rule checks before fabrication
+      - Placing decoupling capacitors far from power pins
+      - Adding generous labels on the silkscreen for assembly
       required: false
     - id: 9
-      name: question_8
-      label: what-are-the-common-mistakes-in-pcb-design
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: question_9
-      label: conclusion
-      hint: null
+      name: pcb_learning_goal
+      label: What Would You Most Like to Improve in Your PCB Skills?
+      hint: Briefly describe one skill or topic you want to focus on next
       type: text
       options: []
       required: false
-    - id: 11
-      name: submit
-      label: Submit
-      hint: null
-      type: text
+    - id: 10
+      name: email
+      label: Email for Your Results
+      hint: Enter your email if you want a copy of your answers and resources
+      type: email
       options: []
       required: false

@@ -1,38 +1,36 @@
-# film production intake form - Help Guide
+# Film Production Intake Form
 
 ## Purpose
-This form is used to gather information about a film production project. It includes details about the project, crew availability, budget estimates, and other relevant production information. This form is designed to be completed by project leads, producers, or other stakeholders who need to provide project details to the production team.
+This form is how production companies and independent producers bring a project to us: it opens the conversation about shooting at our spaces. You tell us what kind of production you're planning, which spaces and departments you need, your dates, hours, and rough budget. Our production coordinator reviews each intake for feasibility, space availability, and cost fit, then replies with options and next steps. Submitting this intake starts scheduling conversations — it is not a confirmed booking or a filming permit.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the project details, including the title, project lead, and production company.
-2. Select all relevant crew members who are available for the project.
-3. Enter the budget estimates for the project.
-4. Choose the filming locations and dates for the project.
-5. Select the start time for the project.
-6. Add any additional notes about the project.
-7. Enter your email and phone number for communication.
-8. Choose the type of production (e.g., film, TV, commercial).
-9. Add any additional notes about the project.
-10. Set the submission date and time for the project.
+1. Identify your company and the project lead we should talk to, with email and a daytime phone number.
+2. Choose the "Production Type" that best fits, from feature films to photo shoots.
+3. Describe the project in "Project Overview": what you're shooting and what your scenes need from the spaces.
+4. Select every space you expect to use in "Spaces Needed" — you can refine after a site visit.
+5. List the departments coming on site so we can plan access, power, and safety coverage.
+6. Give your full "Filming Date Range" including prep or strike days, and your typical working hours.
+7. Enter an estimated budget in US dollars; a rough figure is fine and stays confidential.
+8. Use the notes field for treatment links, crew size estimates, parking, or special requirements.
 
 ## Field-by-Field Explanation
-- **Project Details** (`project_details`, `text`, required): This field is for entering the project's title, which will be used as a reference for the production team.
-- **Crew Availability** (`crew_availability`, `select_multiple`, required): Select all crew members who are available to work on the project. This will help the production team plan and schedule the project accordingly.
-- **Budget Estimates** (`budget_estimates`, `number`, required): Enter the estimated budget for the project in dollars.
-- **Filming Locations** (`filming_locations`, `select_multiple`, required): Choose the locations where the film will be shot.
-- **Filming Dates** (`filming_dates`, `date`, required): Enter the dates when the filming will take place.
-- **Filming Times** (`filming_times`, `select_one`, required): Select the start time for the project.
-- **Notes** (`notes`, `text`, required): Add any additional notes about the project that may be helpful for the production team.
-- **Email** (`email`, `email`, required): Enter your email address for communication with the production team.
-- **Phone** (`phone`, `text`, required): Enter your phone number for communication with the production team.
-- **Project Lead** (`project_lead`, `text`, required): Enter the name of the project lead.
-- **Production Company** (`production_company`, `text`, required): Enter the name of the production company.
-- **Production Type** (`production_type`, `select_one`, required): Choose the type of production (e.g., film, TV, commercial).
-- **Project Notes** (`project_notes`, `text`, required): Add any additional notes about the project.
-- **Production Notes** (`production_notes`, `text`, required): Add any additional notes about the project's production process.
-- **Submission Date** (`submission_date`, `date`, required): Set the date when the project will be submitted.
-- **Submission Time** (`submission_time`, `time`, required): Set the time when the project will be submitted.
+* **Production Company** (`production_company`, `text`, required): Who is producing the project; independents write "Independent".
+* **Project Lead** (`project_lead`, `text`, required): Our main contact for logistics and scheduling decisions.
+* **Email Address** (`email`, `email`, required): Where quotes, availability, and next steps are sent.
+* **Phone Number** (`phone`, `text`, required): For time-sensitive questions during business hours.
+* **Production Type** (`production_type`, `select_one`, required): The category of production, which drives pricing and requirements.
+* **Project Overview** (`project_details`, `text`, required): A short description of the shoot and its needs.
+* **Spaces Needed** (`filming_locations`, `select_multiple`, required): Every stage, interior, exterior, or location type you expect to use.
+* **Departments On Site** (`crew_availability`, `select_multiple`, optional): Which crews will work at the location, used to plan access and safety coverage.
+* **Filming Date Range** (`filming_dates`, `text`, required): First day through last day, including prep and strike if needed.
+* **Typical Shooting Window** (`filming_times`, `text`, required): Your expected daily working hours.
+* **Estimated Budget (USD)** (`budget_estimates`, `number`, required): Rough total budget, matched confidentially against suitable spaces.
+* **Additional Notes And Links** (`project_notes`, `text`, optional): Anything else — links to treatments, crew counts, parking, special effects.
 
-Note: Please make sure to fill in all required fields.
+## Tips
+* Include prep and strike days in your date range; discovering them later is the most common cause of scheduling conflicts.
+* Budget figures help us help you — an honest range gets a realistic proposal instead of options you can't afford.
+* Link a treatment or past reel in the notes field; coordinators prioritize intakes they can picture.
+
+## Before Publishing
+State clearly on the page that this intake is not a filming permit and does not replace any city or municipal permit your jurisdiction requires — productions still need those separately, and confusion here causes failed shoots. Publish your review turnaround (for example, two business days) so producers know when to expect a reply, and confirm someone monitors submissions during festival season when volumes spike. If you require certificates of insurance from productions before access, name the coverage limits now rather than after an intake has been approved. Finally, since this form accepts links but not file uploads, say so near the submit button so producers put treatment URLs in the notes field instead of hunting for an upload button.

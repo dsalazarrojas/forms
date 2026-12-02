@@ -1,187 +1,137 @@
 inputSchema:
   type: object
   properties:
-    title: global_health_equity_awareness_survey
+    title: Global Health Equity Awareness Survey
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: survey_intro
+      label: About This Survey
+      hint: Your responses help community organizations understand awareness of health equity issues. The survey is anonymous unless you choose to provide contact details.
       type: note
       options: []
       required: false
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: Please enter your email address
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: Please enter your phone number
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: select_option
-      label: Select Option
-      hint: null
+      name: age_group
+      label: Age Range
+      hint: Select the age group that includes you
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65 or older
       required: true
-    - id: 6
-      name: select_multiple
-      label: Select Multiple
-      hint: null
+    - id: 3
+      name: awareness_level
+      label: Current Awareness of Health Equity
+      hint: How would you rate your awareness of health equity issues in your community?
+      type: select_one
+      options:
+      - Very aware
+      - Somewhat aware
+      - Not very aware
+      - Not aware at all
+      required: true
+    - id: 4
+      name: topics_interested
+      label: Health Equity Topics of Interest
+      hint: Select all topics you would like to learn more about
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      - Access to health care
+      - Food security and nutrition
+      - Racial and ethnic health disparities
+      - Mental health services
+      - Maternal and infant health
+      - Environmental health risks
+      - Health insurance coverage
+      - Other
+      required: true
+    - id: 5
+      name: information_sources
+      label: Where You Get Health Information
+      hint: Select all the sources you currently use
+      type: select_multiple
+      options:
+      - Health care providers
+      - Local news
+      - Social media
+      - Community organizations
+      - Schools or employers
+      - Family and friends
+      - I do not currently seek this information
       required: false
+    - id: 6
+      name: resource_access
+      label: Ease of Finding Health Resources
+      hint: How easy is it to find health services and resources in your community?
+      type: select_one
+      options:
+      - Very easy
+      - Somewhat easy
+      - Somewhat difficult
+      - Very difficult
+      - Not sure
+      required: true
     - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: barriers_experienced
+      label: Barriers to Health Care
+      hint: Have you or someone close to you faced barriers getting health care in the past year?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Prefer not to say
+      required: true
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: barrier_types
+      label: Types of Barriers
+      hint: Select all barriers you have personally experienced
+      type: select_multiple
+      options:
+      - Cost of care
+      - Transportation
+      - Language barriers
+      - Lack of health insurance
+      - Long wait times
+      - Limited provider availability
+      - Discrimination or bias
+      - None of the above
       required: false
     - id: 9
-      name: note
-      label: Additional Information
-      hint: null
-      type: note
-      options: []
+      name: preferred_formats
+      label: Preferred Ways to Receive Health Information
+      hint: Select all formats you would find useful
+      type: select_multiple
+      options:
+      - Email newsletter
+      - Community workshops
+      - Social media posts
+      - Printed materials
+      - Text messages
+      - I prefer not to receive information
       required: false
     - id: 10
-      name: integer
-      label: Integer Field
-      hint: null
-      type: number
+      name: additional_comments
+      label: Additional Comments
+      hint: Share anything else about health equity in your community
+      type: text
       options: []
       required: false
     - id: 11
-      name: decimal
-      label: Decimal Field
-      hint: null
-      type: number
+      name: contact_note
+      label: Optional Contact Details
+      hint: Provide your email only if you would like to be contacted about follow-up programs or survey results.
+      type: note
       options: []
       required: false
     - id: 12
-      name: decimal
-      label: Decimal Field 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: decimal
-      label: Decimal Field 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: decimal
-      label: Decimal Field 4
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: decimal
-      label: Decimal Field 5
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: decimal
-      label: Decimal Field 6
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: decimal
-      label: Decimal Field 7
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: decimal
-      label: Decimal Field 8
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: decimal
-      label: Decimal Field 9
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: decimal
-      label: Decimal Field 10
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: date
-      label: Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: time
-      label: Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: integer
-      label: Integer Field 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: integer
-      label: Integer Field 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: integer
-      label: Integer Field 4
-      hint: null
-      type: number
+      name: email
+      label: Email Address
+      hint: Only if you would like to be contacted for follow-up
+      type: email
       options: []
       required: false

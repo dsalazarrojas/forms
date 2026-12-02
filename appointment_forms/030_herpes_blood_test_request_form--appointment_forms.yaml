@@ -1,151 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: herpes_blood_test_request_form
+    title: Herpes Blood Test Request Form
     pages:
     - id: 1
-      name: herpes_blood_test_request_form_page
-      label: herpes_blood_test_request_form
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter your full legal name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: blood_sample_details_1
-      label: blood_sample_details_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: patient_information_1
-      label: patient_information_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: patient_name_1
-      label: patient_name_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: date_of_birth_1
-      label: date_of_birth_1
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Use YYYY-MM-DD format for lab identification.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time_of_collection_1
-      label: time_of_collection_1
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: medical_condition_1
-      label: medical_condition_1
-      hint: null
-      type: select_one
-      options:
-      - HSV-1
-      - '2'
-      - '3'
-      required: false
-    - id: 8
-      name: blood_collection_method_1
-      label: blood_collection_method_1
-      hint: null
-      type: select_multiple
-      options:
-      - Blood
-      - Urine
-      - Saliva
-      required: false
-    - id: 9
-      name: consent_1
-      label: consent_1
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Undecided
-      required: false
-    - id: 10
-      name: contact_number_1
-      label: contact_number_1
-      hint: null
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Best number for the lab or clinic to reach you about this request.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: email_1
-      label: email_1
-      hint: null
+      required: true
+    - id: 4
+      name: email_address
+      label: Email Address
+      hint: Results and follow-up instructions will be sent here if you opt in.
       type: email
       options: []
       required: false
+    - id: 5
+      name: ordering_provider
+      label: Ordering Provider or Clinic
+      hint: If you have a referral, enter the clinician or clinic name. If self-requesting, write Self-request.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: test_requested
+      label: Test Requested
+      hint: Select the test you are requesting. Confirm with your clinician if unsure.
+      type: select_one
+      options:
+      - HSV-1 IgG Antibody Test
+      - HSV-2 IgG Antibody Test
+      - HSV-1 and HSV-2 Combined IgG Panel
+      - Unsure - Need Clinician Guidance
+      required: true
+    - id: 7
+      name: reason_for_testing
+      label: Reason for Testing
+      hint: Choose the best description for why you are requesting this test.
+      type: select_one
+      options:
+      - Current Symptoms
+      - Recent Possible Exposure
+      - Routine Screening
+      - Prenatal or Preconception Screening
+      - Follow-Up to Previous Test
+      - Other
+      required: true
+    - id: 8
+      name: symptom_onset_date
+      label: Symptom Onset Date
+      hint: If you have symptoms, enter when they began. Leave blank if not applicable.
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: preferred_collection_date
+      label: Preferred Collection Date
+      hint: Choose your preferred date for blood draw.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: preferred_collection_time
+      label: Preferred Collection Time
+      hint: Choose your preferred time. Actual time depends on lab availability.
+      type: time
+      options: []
+      required: false
+    - id: 11
+      name: collection_location
+      label: Preferred Collection Site
+      hint: Select where you would like the sample collected.
+      type: select_one
+      options:
+      - Primary Clinic Lab
+      - Partner Laboratory
+      - Other - Specify in Notes
+      required: true
     - id: 12
-      name: medical_provider_1
-      label: medical_provider_1
-      hint: null
+      name: insurance_or_payment
+      label: Payment Method
+      hint: How you plan to cover the test cost.
       type: select_one
       options:
-      - Clinics
-      - Labs
-      - '3'
-      required: false
+      - Insurance - Will Provide Details at Visit
+      - Self-Pay
+      - Need Financial Information
+      required: true
     - id: 13
-      name: medical_department_1
-      label: medical_department_1
-      hint: null
+      name: consent_acknowledgment
+      label: Consent Acknowledgment
+      hint: Confirm you understand this form requests testing and is not a diagnosis.
       type: select_one
       options:
-      - Dermatology
-      - '2'
-      - '3'
-      required: false
+      - I understand and consent to blood collection for the test I selected
+      - I need more information before consenting
+      required: true
     - id: 14
-      name: blood_type_1
-      label: blood_type_1
-      hint: null
-      type: select_one
-      options:
-      - Blood
-      - Plasma
-      required: false
-    - id: 15
-      name: blood_volume_1
-      label: blood_volume_1
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 16
-      name: test_request_reason_1
-      label: test_request_reason_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: additional_comments_1
-      label: additional_comments_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_person_1
-      label: contact_person_1
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything the clinic should know, e.g., fasting, medications, or questions.
       type: text
       options: []
       required: false

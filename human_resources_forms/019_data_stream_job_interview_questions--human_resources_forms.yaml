@@ -6,224 +6,120 @@ inputSchema:
     - id: 1
       name: candidate_name
       label: Candidate Name
-      hint: null
+      hint: Enter the full name of the candidate being interviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: job_title
-      label: Job Title
-      hint: null
+      name: position_title
+      label: Position Interviewing For
+      hint: Enter the job title the candidate is applying for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: company
-      label: Company
-      hint: null
+      name: interviewer_name
+      label: Interviewer Name
+      hint: Enter the name of the person conducting the interview.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
+      name: interview_date
+      label: Interview Date
+      hint: Enter the date the interview takes place.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
+      name: interview_round
+      label: Interview Round
+      hint: Select which round of the hiring process this interview is.
+      type: select_one
+      options:
+      - Phone screen
+      - Technical
+      - On-site
+      - Final panel
+      required: true
+    - id: 6
+      name: candidate_email
+      label: Candidate Email
+      hint: Optional. The candidate's email address for follow-up.
       type: email
       options: []
       required: false
-    - id: 6
-      name: linkedin
-      label: LinkedIn
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 7
-      name: twitter
-      label: Twitter
-      hint: null
+      name: linkedin_url
+      label: LinkedIn Profile
+      hint: Optional. A link to the candidate's LinkedIn profile.
       type: text
       options: []
       required: false
     - id: 8
-      name: github
-      label: GitHub
-      hint: null
+      name: resume_url
+      label: Resume or Portfolio Link
+      hint: Optional. A link to the candidate's resume, portfolio, or GitHub.
       type: text
       options: []
       required: false
     - id: 9
-      name: stack_overflow
-      label: Stack Overflow
-      hint: null
+      name: pipeline_experience
+      label: Data Pipeline Experience
+      hint: Ask the candidate to describe a data pipeline they have built, then record their answer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: personal_website
-      label: Personal Website
-      hint: null
+      name: streaming_knowledge
+      label: Streaming Concepts
+      hint: Ask how the candidate has worked with streaming platforms such as Kafka or Kinesis, then record the answer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: linkedin_url
-      label: LinkedIn URL
-      hint: null
+      name: problem_solving
+      label: Problem-Solving Approach
+      hint: Ask the candidate to walk through designing a system that ingests real-time events, then record the answer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: resume
-      label: Resume
-      hint: null
+      name: data_quality
+      label: Data Quality Handling
+      hint: Optional. Ask how the candidate handles missing or out-of-order data, then record the answer.
       type: text
       options: []
       required: false
     - id: 13
-      name: question_1
-      label: Question 1
-      hint: null
-      type: note
+      name: teamwork
+      label: Teamwork and Communication
+      hint: Optional. Ask about a time the candidate worked with engineers or analysts on a shared project.
+      type: text
       options: []
       required: false
     - id: 14
-      name: question_2
-      label: Question 2
-      hint: null
-      type: note
+      name: candidate_questions
+      label: Candidate Questions
+      hint: Optional. Note any questions the candidate asked about the role or the team.
+      type: text
       options: []
       required: false
     - id: 15
-      name: answer_1
-      label: Answer 1
-      hint: null
+      name: overall_notes
+      label: Overall Assessment Notes
+      hint: Record an overall impression and any next steps.
       type: text
       options: []
       required: false
     - id: 16
-      name: answer_2
-      label: Answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: question_3
-      label: Question 3
-      hint: null
+      name: recommendation
+      label: Recommendation
+      hint: Select the hiring recommendation based on this interview.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: answer_3
-      label: Answer 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: question_3
-      label: Question 3 Options
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 20
-      name: question_4
-      label: Question 4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: answer_4
-      label: Answer 4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: question_5
-      label: Question 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: answer_5
-      label: Answer 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: question_5
-      label: Question 5 Options
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 25
-      name: question_6
-      label: Question 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: answer_6
-      label: Answer 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: question_6
-      label: Question 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: answer_7
-      label: Answer 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: question_7
-      label: Question 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: answer_7
-      label: Answer 7
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Strong hire
+      - Hire
+      - Hold
+      - No hire
+      required: true

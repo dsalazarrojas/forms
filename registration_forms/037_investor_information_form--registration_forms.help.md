@@ -1,40 +1,28 @@
-# investor_information_form - Help Guide
+# Investor Information Form - Help Guide
+
 ## Purpose
-This form is used to collect and store investor information for [Insert purpose, e.g., record-keeping or reporting].
+This form collects the basic details a company needs to begin a conversation with a potential investor. Individuals and funds fill it out to register their interest, confirm how they plan to invest, and share their contact information, while the company uses it to keep track of inquiries and move conversations into due diligence. The form asks for identity, investor type, proposed amount, and investment status.
 
 ## How To Complete This Form
-1. Fill out the form with the required information:
-	* Enter your name in the "Investor Name" field.
-	* Enter your contact number in the "Contact Number" field.
-	* Enter your email address in the "Email" field.
-	* Enter your company name in the "Company Name" field (optional).
-2. Select your investment type from the options provided in the "Investment Type" field.
-3. Enter the investment amount in the "Investment Amount" field.
-4. Select your investment status from the options provided in the "Investment Status" field.
-5. If necessary, add additional comments in the "Additional Comments" and "Notes" fields.
+
+1. Enter the legal name, contact details, and company or fund name if you are investing on behalf of one.
+2. Select your investor type and confirm your accredited investor status as required by law.
+3. State the investment type and proposed amount, then note the source of funds before submitting.
 
 ## Field-by-Field Explanation
-* **Investor Name** (`investor_name`, `text`, required): Enter your name as an investor.
-* **Contact Number** (`contact_number`, `text`, required): Enter your contact number for us to reach you.
-* **Email** (`email`, `email`, required): Enter your email address for communication purposes.
-* **Company Name** (`company_name`, `text`, optional): Enter your company name if applicable.
-* **Investment Type** (`investment_type`, `select_one`, required): Select the type of investment you are making (e.g., venture capital, private equity, etc.).
-* **Investment Amount** (`investment_amount`, `number`, required): Enter the amount of investment.
-* **Investment Status** (`investment_status`, `select_one`, required): Select the status of your investment (e.g., Active, Inactive).
-* **Additional Comments** (`additional_comments`, `note`, optional): Enter any additional comments about your investment.
-* **Notes** (`notes`, `note`, optional): Enter any notes about your investment.
-* **Enter Investor Name** (`investor_name_hint`, `text`, required): [Duplicate of Investor Name field for clarity].
-* **Enter Contact Number** (`contact_number_hint`, `text`, required): [Duplicate of Contact Number field for clarity].
-* **Enter Email** (`email_hint`, `email`, required): [Duplicate of Email field for clarity].
-* **Enter Company Name** (`company_name_hint`, `text`, required): [Duplicate of Company Name field for clarity].
-* **Enter Investment Type** (`investment_type_hint`, `text`, optional): [Duplicate of Investment Type field for clarity].
-* **Enter Investment Amount** (`investment_amount_hint`, `text`, required): [Duplicate of Investment Amount field for clarity].
-* **Enter Investment Status** (`investment_status_hint`, `text`, required): [Duplicate of Investment Status field for clarity].
-* **Enter Option 1** (`investment_status_option_1_hint`, `text`, required): [Duplicate of Investment Status Option 1 field for clarity].
-* **Enter Option 2** (`investment_status_option_2_hint`, `text`, optional): [Duplicate of Investment Status Option 2 field for clarity].
 
-## Tips
-* Make sure to fill out all required fields accurately.
-* Use the correct format for email addresses (e.g., [name]@[domain]).
+* **Investor Name**: The legal name of the individual or entity investing. Required.
+* **Contact Number**: The best phone number to reach you. Required.
+* **Email Address**: Where investment documents and updates will be sent. Required.
+* **Company Name**: Your company or fund, if investing on behalf of one. Optional.
+* **Investor Type**: Whether you are an individual, angel, venture fund, private equity firm, corporation, or other. Required.
+* **Accredited Investor Status**: Whether you or your entity are an accredited investor under applicable securities laws. Required.
+* **Investment Type**: The form the investment would take — equity, convertible note, SAFE, debt, or other. Required.
+* **Proposed Investment Amount**: The amount you are considering investing. Required.
+* **Investment Status**: The current stage, from new inquiry to committed or declined. Required.
+* **Source of Funds**: Where the funds come from, such as personal savings or company revenue. Optional.
+* **Additional Comments**: Anything else you want the company to know. Optional.
 
-Please note that I removed the duplicated fields as they were not necessary for the form's functionality but were included in the provided YAML.
+## Before publishing
+
+This form deals with securities and money, so it does not make your offering compliant with any securities law on its own. Have your legal counsel review the form and your offering documents before you collect investor information, and verify that you may lawfully solicit the investors you target. Do not present this form as investment advice or as a guarantee of returns. If you ask about accredited investor status, follow the rules for verifying it under the relevant exemption, and keep the answers secure since they contain personal financial information. Consult a professional about data retention and any anti-money-laundering obligations that apply to you.

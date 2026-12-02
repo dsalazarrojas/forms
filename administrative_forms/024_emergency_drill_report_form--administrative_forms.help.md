@@ -1,32 +1,28 @@
-# emergency_drill_report_form - Help Guide
-
+# Emergency Drill Report Form - Help Guide
 ## Purpose
 
-The "emergency_drill_report_form" is a form designed to record information about emergency drill events, including the drill's status, category, location, and outcomes. This form is meant to facilitate the review and evaluation of emergency drills to ensure they are conducted efficiently and effectively.
+This form documents the results of a scheduled emergency drill so safety coordinators can review performance and close gaps. Use it after any fire, earthquake, lockdown, or severe-weather drill to record when and where the drill occurred, who participated, and what was observed. The report supports follow-up training and facility improvements.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Fill out your personal information (First Name, Last Name) in the first two fields.
-2. Answer the question about whether the emergency drill took place (Emergency Drill).
-3. Provide any comments or observations about the drill (Comments).
-4. Specify the outcome of the drill (Status).
-5. Select whether the drill was performed with specific tools or equipment (Assigned Tool).
-6. If applicable, specify the category of the drill (Category).
-7. Choose the team that was assigned to perform the drill (Assigned Team).
-8. If necessary, provide the date of the drill (Date).
+1. Enter your name, the drill type, location, and date; add the start time and participating group if known.
+2. Select the overall outcome and describe observations — what worked, what was delayed, and any equipment or communication issues.
+3. List corrective actions and the evaluator's name, then set the report submission date.
 
 ## Field-by-Field Explanation
 
-* **First Name** (text, required/optional): Enter your first name to identify yourself as the reporter of this emergency drill report.
-* **Last Name** (text, required/optional): Enter your last name to identify yourself as the reporter of this emergency drill report.
-* **Emergency Drill** (select one, required/optional): Check 'Yes' if the emergency drill took place, and 'No' otherwise.
-* **Location** (text, required/optional): Enter the location of the emergency drill event.
-* **Comments** (note, required/optional): Add any comments or observations about the drill here.
-* **Observations** (text, required/optional): Provide any additional information about the drill.
-* **Date** (date, required/optional): Enter the date of the emergency drill event, if required.
-* **Assigned Tool** (select one, required/optional): Check 'Yes' if specific tools were assigned for the drill, and 'No' otherwise.
-* **Category** (text, required/optional): Enter the category of the drill.
-* **Assigned Team** (select multiple, required/optional): Choose the team assigned to perform the drill.
-* **Status** (select one, required/optional): Select the status of the drill (Active or Inactive).
+* **Reporter Name** (required): The staff member or safety coordinator completing the report.
+* **Drill Type** (required): Fire Evacuation, Earthquake, Lockdown, Medical Emergency, Severe Weather, or Other.
+* **Drill Location** (required): Specific building, floor, or outdoor site.
+* **Drill Date** (required): When the drill was conducted.
+* **Drill Start Time** (optional): When the alarm or announcement began.
+* **Participants or Group Involved** (optional): Which team, floor, or building participated.
+* **Drill Outcome** (required): Completed Successfully, Completed with Issues, or Incomplete/Interrupted.
+* **Observations** (optional): Notes on evacuation time, accountability, communication, and equipment performance.
+* **Corrective or Follow-Up Actions** (optional): Retraining, signage, door repairs, or procedure updates needed.
+* **Evaluator or Supervisor Name** (optional): The person who observed or evaluated the drill.
+* **Report Date** (optional): When this report is filed.
+
+## Before publishing
+
+This form is an internal operational record — it is not a regulatory compliance certification and does not replace a formal incident report if an actual injury or hazardous-material event occurred during the drill. Confirm that drill procedures match your current emergency action plan and local fire or safety codes before publishing, and route completed reports only to authorized safety personnel with a defined retention period. Do not include medical or personal data beyond what is needed for attendance; store any photos or sign-in sheets separately with controlled access. Ensure participants know the schedule is a drill and that real emergencies require calling the designated emergency number immediately.

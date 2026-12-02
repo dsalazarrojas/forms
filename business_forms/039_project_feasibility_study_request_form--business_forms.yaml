@@ -1,73 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: project_feasibility_study_request_form
+    title: Project Feasibility Study Request Form
     pages:
     - id: 1
+      name: requester_name
+      label: Requester Name
+      hint: Your full name.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: Where we should send the feasibility review outcome.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: business_unit
+      label: Business Unit or Department
+      hint: The team sponsoring this project.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: project_title
       label: Project Title
-      hint: null
+      hint: A short, descriptive title for the proposed project.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: business_name
-      label: business_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 5
       name: project_description
-      label: project_description
-      hint: null
+      label: Project Description
+      hint: Summarize the purpose, scope, and expected outcomes in a few sentences.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: project_status
-      label: project_status
-      hint: null
+      required: true
+    - id: 6
+      name: feasibility_type
+      label: Type of Feasibility Study Requested
+      hint: Choose the focus area for the study.
       type: select_one
       options:
-      - active
-      - pending
-      - canceled
-      required: false
-    - id: 5
-      name: project_priority
-      label: project_priority
-      hint: null
-      type: select_multiple
-      options:
-      - high
-      - low
-      required: false
-    - id: 6
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Technical feasibility
+      - Financial and economic feasibility
+      - Operational feasibility
+      - Market feasibility
+      - Comprehensive study covering all areas
+      required: true
     - id: 7
-      name: end_date
-      label: End Date
-      hint: null
+      name: target_start_date
+      label: Target Start Date
+      hint: When you would like the project to begin if approved.
       type: date
       options: []
       required: false
     - id: 8
-      name: estimated_cost
-      label: Estimated Cost
-      hint: null
-      type: number
+      name: target_end_date
+      label: Target End Date
+      hint: Estimated completion date.
+      type: date
       options: []
       required: false
     - id: 9
-      name: project_owner
-      label: Project Owner
-      hint: null
+      name: estimated_budget
+      label: Estimated Budget
+      hint: Rough budget figure or range for the proposed work.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: key_stakeholders
+      label: Key Stakeholders
+      hint: People or teams whose input is important for the study.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: supporting_documents
+      label: Supporting Information
+      hint: List any documents, business cases, or data already available.
       type: text
       options: []
       required: false

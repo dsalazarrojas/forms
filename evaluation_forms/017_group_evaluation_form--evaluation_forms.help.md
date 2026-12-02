@@ -1,26 +1,13 @@
-# group_evaluate_form - Help Guide
+# Group Evaluation Form
+
 ## Purpose
-The "group_evaluate_form" is a form used to gather input from users on their group's performance, allowing for a thorough review of the group's overall standing.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form collects structured feedback on how a group or team performed on a project, from the perspective of its members or its supervisor. It gathers ratings on collaboration, communication, contribution balance, and goal achievement, plus space for open-ended strengths and improvement areas. The results help teams and their leads review what worked and what to change before the next project.
 
-1. Fill in the "Group Name" field with the name of your group.
-2. In the "Evaluate Manager" field, select "Yes" or choose the name of the manager of your group.
-3. Enter the "Evaluation Date" in the provided date field.
-4. Select the "Evaluate Time" in the provided time field.
-5. Optionally, add any additional notes about your evaluation in the "Evaluate Note" field.
-6. Enter your email address in the "Evaluate Email" field.
-7. Add any additional phone number information in the "Evaluate Phone" field.
-8. If you have any further comments, enter them in the "Evaluate Note" field.
+## How to fill it out
 
-## Field-by-Field Explanation
-- **Group Name** (`form_group_name`, `text`, required/optional): Enter the name of your group.
-- **Evaluate Manager** (`evaluate_manager`, `select_one`, required/optional): Select "Yes" if you are evaluating the manager, or choose the name of the manager of your group.
-- **Evaluate Manager** (`evaluate_manager`, `select_one`, required/optional): This field is a duplicate of "Evaluate Manager" field, intended for future expansion. 
-- **Evaluation Date** (`evaluation_date`, `date`, required/optional): Enter the date of your evaluation.
-- **Evaluate Time** (`evaluate_time`, `time`, required/optional): Select the time of your evaluation.
-- **Evaluate Note** (`evaluate_note`, `note`, required/optional): Add any additional comments or notes about your evaluation.
-- **Evaluate Email** (`form_evaluate_email`, `email`, required/optional): Enter your email address.
-- **Evaluate Phone** (`evaluate_phone`, `text`, required/optional): Enter any phone number information.
-- **Evaluate Note** (`evaluate_note`, `note`, required/optional): Add any additional comments or notes about your evaluation.
+Enter the name of the group being evaluated and your own name and role so the reviewer knows whose perspective this is. Rate the group on the four scales from 0 to 5, where 5 is the most positive — base your scores on the whole group's work, not just your own. In the two open fields, note concrete strengths and specific areas to improve, since these are what the review team acts on. Finish by entering today's date. The email field is optional and only needed if you are willing to discuss your feedback further.
+
+## Before publishing
+
+Decide whether evaluations are anonymous; if they are, remove the evaluator name and email fields so members feel safe giving honest feedback. Share the form only with the relevant group members or supervisors, not on a public link. If the rating scale changes, update the hint text so scores stay consistent with previous rounds. Have the team lead or organizer confirm they will review and act on the results before the form goes out.

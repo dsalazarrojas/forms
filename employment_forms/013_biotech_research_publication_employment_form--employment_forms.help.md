@@ -46,6 +46,9 @@ To complete this form, please follow the instructions below:
 * **Technical or Laboratory Skills** (`technical_skills`): Select relevant technical or laboratory skills, such as DNA sequencing, bioinformatics, or microscopy.
 * **Programming Languages** (`programming_languages`): Select languages you are proficient in, such as Python, R, or MATLAB.
 * **Professional Certifications** (`certifications`): Enter any relevant certifications you hold.
-* **Biohazard or Safety Training** (`biohazard_training`): Check whether you have current or expired biohazard or safety training.
+* **Biohazard or Safety Training** (`biohazard_training`): Select whether you have current or expired biohazard or safety training, or no training.
 * **Professional References** (`references`): Provide the names, titles, and contact information of 3 professional references.
 * **Certification** (`authorization`): Confirm that the information provided is true and complete by selecting the certification option.
+
+## Before Publishing
+This form collects personal and employment information (contact details, address, education, work history, and references), so before publishing it, make sure your hiring process complies with your local employment and privacy regulations, including how applicant data is stored, who can access it, and how long it is retained. Position the salary-expectations question as optional and make clear that answers do not determine eligibility. Because this form is for biotech research roles, do not imply that completing it certifies any medical, biosafety, or professional qualification — laboratory and safety training must be verified separately through your institution's procedures. Confirm that the reference information you collect is handled respectfully and that applicants are told what you will do with it.

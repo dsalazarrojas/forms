@@ -1,30 +1,27 @@
-# self_love_experience_rsvp - Help Guide
+# Self-Love Experience RSVP — Help Guide
+
 ## Purpose
-The self_love_experience_rsvp form is a simple online form designed to collect information from event attendees to streamline event organization and management.
+This RSVP form confirms attendance for the Self-Love Experience event. It is used by attendees to tell the organizers whether they will attend and to share guest, dietary, and accessibility details. The responses help the organizers plan capacity, seating, and catering so the event runs smoothly.
 
 ## How To Complete This Form
-To complete the self_love_experience_rsvp form, please follow these steps:
-
-1. Enter your First Name in the "First Name" field.
-2. Enter your Last Name in the "Last Name" field.
-3. Enter your Email address in the "Email" field.
-4. Enter your phone number in the "Phone" field.
-5. Select the date of the event in the "Event Date" field.
-6. Choose the start time of the event in the "Event Time" field.
-7. Choose the end time of the event in the "Event Time End" field.
-8. Select your RSVP status ("True", "False", or "Maybe") for the event in the "RSVP Status" field.
-9. Provide any special requests or comments in the "Special Requests" field.
-10. Confirm your RSVP status ("True", "False", or "Maybe") again in the "RSVP Status" field.
+1. Enter your first and last name so we can greet you at check-in.
+2. Provide an email address for your confirmation and any schedule updates, and a phone number if you want a back-up contact.
+3. Choose your RSVP response — let us know if you are attending, unsure, or unable to come.
+4. Optionally list any guests, dietary needs, and special requests.
+5. Review your answers and submit.
 
 ## Field-by-Field Explanation
-* **First Name** (Text): Enter your first name as it appears on your identification documents.
-* **Last Name** (Text): Enter your last name as it appears on your identification documents.
-* **Email** (Email): Enter your valid email address that we can use to contact you.
-* **Phone** (Text): Enter your phone number for easy contact.
-* **Event Date** (Date): Select the date of the event you are RSVP'ing for.
-* **Event Time** (Time): Choose the start time of the event.
-* **Event Time End** (Time): Choose the end time of the event.
-* **RSVP Status** (Select One): Choose your response to the event, "True", "False", or "Maybe".
-* **Special Requests** (Text): Provide any special requests or comments about the event.
-* **RSVP Status** (Select One): Confirm your RSVP status, "True", "False", or "Maybe", for accuracy and clarity.
-* **First Name 2** (Text): This field is currently not explained in the original YAML.
+- **First Name** (text, required): Your first name.
+- **Last Name** (text, required): Your last name.
+- **Email** (email, required): Where your confirmation and event updates are sent.
+- **Phone** (text, optional): A back-up contact number.
+- **RSVP Response** (select, required): Whether you will attend.
+- **Guest Details** (text, optional): Names of guests attending with you.
+- **Dietary Restrictions** (text, optional): Dietary needs for catering.
+- **Special Requests** (text, optional): Accessibility needs, questions, or other notes.
+
+## Before publishing
+- Set a clear RSVP deadline in your announcement and state it on the confirmation page so you have enough time to finalize capacity.
+- Confirm the venue's guest policy before inviting attendees to list guests — decide whether guests are allowed and whether there is a limit.
+- If the event includes food, ask for dietary restrictions early so catering can be arranged; follow up with anyone who marks a restriction you cannot accommodate.
+- Tell attendees how to change or cancel their RSVP if their plans change.

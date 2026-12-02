@@ -1,65 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: e_commerce_claim_form
+    title: Customer Order Claim Form
     pages:
     - id: 1
-      name: customer_information
-      label: Customer Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name as it appears on the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: order_details
-      label: Order Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: The email you used for the order. We will send claim updates here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: issue_description
-      label: Issue Description
-      hint: null
+      name: order_number
+      label: Order Number
+      hint: The order number from your confirmation email, such as ORD-123456.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: attachment
-      label: Attachment
-      hint: null
-      type: text
+      name: order_date
+      label: Order Date
+      hint: Optional. The date you placed the order, if you know it.
+      type: date
       options: []
       required: false
     - id: 5
       name: issue_type
       label: Issue Type
-      hint: null
+      hint: Choose the category that best describes the problem.
       type: select_one
       options:
       - Defective Product
       - Damaged Product
+      - Missing Item
+      - Wrong Item
       - Not as Described
       - Other
-      required: false
+      required: true
     - id: 6
-      name: attachment
-      label: Attachment
-      hint: null
+      name: issue_description
+      label: Describe the Issue
+      hint: Explain what happened and what you observed. The more detail you give, the faster we can help.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: photo_link
+      label: Photo or File Link
+      hint: Optional. Paste a link to photos of the damaged or defective item, or to any supporting documents. Do not email card or payment information.
       type: text
       options: []
       required: false
-    - id: 7
-      name: customer_signature
-      label: Customer Signature
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 8
-      name: sales_rep_signature
-      label: Sales Rep Signature
-      hint: null
-      type: note
+      name: preferred_resolution
+      label: Preferred Resolution
+      hint: Optional. Let us know how you would prefer to resolve this, and we will do our best.
+      type: select_one
+      options:
+      - Refund
+      - Replacement
+      - Store Credit
+      - No Preference
+      required: false
+    - id: 9
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else that will help us resolve your claim.
+      type: text
       options: []
       required: false

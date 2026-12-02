@@ -1,46 +1,31 @@
 # Online Summit Videos Purchase Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from customers who wish to purchase online summit videos. Please fill out this form accurately and completely to facilitate the purchase process.
+This form places an order for recordings of an online summit or conference. Buyers select a video package, confirm the amount to pay, and provide a delivery email for the access link. It is filled out by the person purchasing the videos, either for themselves or as a gift for another person.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill out the required fields marked with an asterisk (*) below. These fields are:
-	* Name
-	* Email
-	* Phone
-	* Terms
-	* Agree
-	* Submit
-2. For fields marked as optional, you can choose to fill them out or leave them blank.
-3. Read and agree to the terms and conditions by selecting "Yes" in the Terms field.
-4. Select "Yes" or "No" for video-specific fields such as format, resolution, quality, and tags.
-5. Click the "Submit" button to complete the form and submit your purchase request.
+1. **Enter the email you check regularly** — the receipt and video access link are delivered there.
+2. **Select the package you want** and enter the total amount shown for it so your order can be confirmed against the current prices.
+3. **If the videos are a gift**, enter the recipient's name so the access link is addressed correctly.
+4. **Read the license terms before agreeing.** The videos are for personal use and must not be copied, recorded, shared, or resold.
 
 ## Field-by-Field Explanation
 
-* **Online Summit Videos Purchase Form**: This is a header that indicates the form purpose.
-* **Name**: Please enter your name to associate it with your purchase request.
-* **Email**: Enter your email address to receive updates and notifications about your purchase.
-* **Phone**: Enter your phone number to contact you in case of any questions or issues.
-* **Terms**: Check "Yes" to agree to the terms and conditions of the purchase.
-* **Agree**: Check "Yes" to agree to the terms and conditions of the purchase.
-* **Submit**: Click this button to complete and submit your purchase request.
-* **Terms and Conditions**: This field is a detailed explanation of the terms and conditions, but it's not a required field.
-* **Video**: Please leave this field blank unless you are uploading a video.
-* **Video Terms**: Please leave this field blank unless you are uploading a video.
-* **Video Description**: This field is optional and can be used to provide a description of the video.
-* **Video Tags**: Please enter tags related to the video.
-* **Video Category**: Select "Yes" if the video belongs to a specific category.
-* **Video Submitter**: Select "Yes" if you are the video submitter.
-* **Video Price**: Enter the price of the video, if you are uploading a video.
-* **Video Duration**: Enter the duration of the video, if you are uploading a video.
-* **Video Format**: Select "Yes" if the video format is in a specific format.
-* **Video Resolution**: Select "Yes" if the video resolution is in a specific format.
-* **Video Quality**: Select the quality of the video, which can be "Good" or "Poor".
-* **Video File Size**: Enter the file size of the video, if you are uploading a video.
-* **Upload Video**: If you are uploading a video, enter the file name or URL.
-* **Video Description**: This field is optional and can be used to provide a description of the video.
-* **Video Tags**: Please enter tags related to the video.
-* **Video Category**: Select "Yes" if the video belongs to a specific category.
-* **Video Submitter**: Select "Yes" if you are the video submitter.
+* **Full Name** (text, required): Your name as it appears on the receipt.
+* **Email Address** (email, required): Where the receipt and access link are sent.
+* **Phone Number** (text, optional): A number where you can be reached about the order.
+* **Video Package** (select, required): Single Session, All-Access Pass, or All-Access Pass Plus.
+* **Total Amount to Pay** (number, required): The amount shown for your package, in US dollars.
+* **Gift Recipient** (text, optional): The name the access link should be addressed to if purchasing for someone else.
+* **License and Access** (note): How the videos are delivered and the rules for their use.
+* **I Agree to the License Terms** (select, required): Your explicit agreement to the license terms.
+* **Comments or Questions** (text, optional): Anything else about your order.
+
+## Tips
+* Double-check your email address — a typo here means you will not receive the videos.
+* Confirm the total matches the published price for the package you chose.
+* Keep your order confirmation email until you have downloaded or watched the videos.
+
+## Before publishing
+This form handles paid purchases, so make sure payments are processed securely and receipts are issued for every order. Do not make promises the seller cannot keep — state access periods and delivery details accurately, and describe the license clearly rather than claiming rights or permissions that are not provided. Collect only the contact details needed to deliver the videos, and do not ask for payment card numbers or other sensitive data in this form.

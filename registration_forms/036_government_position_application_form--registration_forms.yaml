@@ -1,68 +1,48 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: government_position_application_form
+    title: Government Position Application Form
     pages:
     - id: 1
       name: first_name
       label: First name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last name
-      hint: null
+      hint: Enter your last name.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_email
+      label: Email address
+      hint: Enter the email address where application updates should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Phone number
+      hint: Enter a phone number where you can be reached about your application.
       type: text
       options: []
       required: false
-    - id: 3
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: date_of_birth
-      label: Date of birth
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 5
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: contact_address
+      label: Mailing address
+      hint: Enter your current mailing address, if required for the position.
       type: text
       options: []
       required: false
     - id: 6
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: employment_status
-      label: Employment status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: experience_years
-      label: Experience years
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: position_qualified_for
-      label: Position qualified for
-      hint: null
+      name: position_applying_for
+      label: Position applying for
+      hint: Choose the position you are applying for.
       type: select_one
       options:
       - Government Analyst
@@ -73,11 +53,37 @@ inputSchema:
       - Government Technician
       - Government Translator
       - Government Writer
+      required: true
+    - id: 7
+      name: employment_status
+      label: Current employment status
+      hint: Choose your current employment situation.
+      type: select_one
+      options:
+      - Employed
+      - Unemployed
+      - Student
+      - Self-employed
+      - Retired
+      required: true
+    - id: 8
+      name: experience_years
+      label: Years of relevant experience
+      hint: Enter the number of years of work experience relevant to the position.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: education
+      label: Education
+      hint: Enter your highest level of education and field of study.
+      type: text
+      options: []
       required: false
     - id: 10
       name: skills
-      label: Skills
-      hint: List of relevant technical or language skills
+      label: Relevant skills
+      hint: Select the skills that are most relevant to the position.
       type: select_multiple
       options:
       - Accounting
@@ -89,18 +95,26 @@ inputSchema:
       - Marketing
       - Negotiation
       - Research
-      required: false
+      required: true
     - id: 11
-      name: resume_attachment
-      label: Resume Attachment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: education
-      label: Education
-      hint: null
+      name: resume_submission
+      label: Resume submission
+      hint: Describe how you will submit your resume (upload, a link, or by email).
       type: text
       options: []
       required: false
+    - id: 12
+      name: additional_qualifications
+      label: Additional qualifications
+      hint: List any certifications, clearances, or special qualifications relevant to the position.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: declaration
+      label: Declaration
+      hint: Confirm the information you provided is accurate and complete.
+      type: select_one
+      options:
+      - I confirm the information provided is accurate and complete
+      required: true

@@ -1,64 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: environmental_cleaning_form
+    title: Environmental Cleaning Service Record
     pages:
     - id: 1
       name: cleaning_details
       label: Cleaning Details
-      hint: null
+      hint: Briefly describe the cleaning tasks performed
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: work_date
       label: Work Date
-      hint: null
+      hint: Select the date the cleaning was performed
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: clean_time
-      label: Clean Time
-      hint: Time worked in minutes
+      label: Time Spent (Minutes)
+      hint: Enter total time worked in minutes
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: work_type
-      label: work type
-      hint: null
+      label: Service Type
+      hint: Select the type of cleaning service provided
       type: select_one
       options:
-      - Cleaning Crew
-      - Janitorial Services
-      - Disposal Services
-      required: false
+      - Routine Cleaning
+      - Deep Cleaning
+      - Disinfection Service
+      - Waste Disposal
+      - Other
+      required: true
     - id: 5
       name: clean_location
-      label: clean location
-      hint: null
+      label: Cleaning Location
+      hint: Enter the building, floor, or room where cleaning was done
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Add any observations, issues found, or supplies needed
+      type: text
       options: []
       required: false
     - id: 7
+      name: staff_name
+      label: Staff Name
+      hint: Enter the name of the person who performed the cleaning
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: contact_number
-      label: Contact Number
-      hint: null
+      label: Contact Phone
+      hint: Phone number where you can be reached if follow-up is needed
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 9
       name: contact_email
-      label: contact email
-      hint: null
+      label: Contact Email
+      hint: Email address for follow-up about this record
       type: email
       options: []
       required: false

@@ -1,71 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: intercompany_relationship_declaration_form
+    title: Intercompany Relationship Declaration Form
     pages:
     - id: 1
-      name: company_a
-      label: Company A
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: declarant_name
+      label: Your Full Name
+      hint: Full legal name of the employee submitting this declaration
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: company_b
-      label: Company B
-      hint: null
+      name: declarant_email
+      label: Your Work Email
+      hint: Work email where confirmation and follow-up can be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: job_title
+      label: Your Job Title
+      hint: Current position or role within the organization
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: department
+      label: Department or Business Unit
+      hint: Department or division where you currently work
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: related_entity
+      label: Related Company or Entity
+      hint: Legal name of the company or entity with which the relationship exists
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: relationship_type
+      label: Nature of Relationship
+      hint: Select the type of relationship you are disclosing
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
+      - Family Member Employed By or Owns Related Entity
+      - Personal Financial Interest or Ownership
+      - Board Membership or Advisory Role
+      - Prior Employment with Related Entity
+      - Other Material Relationship
+      required: true
+    - id: 7
+      name: relationship_details
+      label: Relationship Details
+      hint: Describe the relationship, including names, roles, ownership percentages, or dates where relevant
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: reporting_manager
+      label: Reporting Manager Name
+      hint: Full name of your direct manager or supervisor
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: potential_conflict
+      label: Potential Conflict of Interest
+      hint: Do you believe this relationship could create an actual or perceived conflict with your duties?
+      type: select_one
+      options:
+      - Yes — I believe a conflict or appearance of conflict exists
+      - No — I do not believe a conflict exists, but I am disclosing for transparency
+      - Unsure — I would like guidance
+      required: true
+    - id: 10
       name: declaration_date
       label: Declaration Date
-      hint: null
+      hint: Date you are submitting this declaration
       type: date
       options: []
-      required: false
-    - id: 4
-      name: declaration_time
-      label: Declaration Time
-      hint: null
-      type: time
+      required: true
+    - id: 11
+      name: mitigation_suggestion
+      label: Proposed Mitigation or Comments
+      hint: Any steps you suggest to manage the potential conflict, or additional context to add
+      type: text
       options: []
       required: false
-    - id: 5
-      name: employee
-      label: Employee
-      hint: null
+    - id: 12
+      name: acknowledgment
+      label: Declaration Accuracy Confirmation
+      hint: Confirm that the information provided is complete and accurate to the best of your knowledge
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: job_title
-      label: Job Title
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: reporting_manager
-      label: Reporting Manager
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: declaration_details
-      label: Declaration Details
-      hint: null
-      type: note
-      options: []
-      required: false
+      - I confirm this declaration is complete and accurate
+      - I need to amend this declaration before confirming
+      required: true

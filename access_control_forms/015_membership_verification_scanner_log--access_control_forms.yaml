@@ -1,85 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: membership_verification_scanner_log
+    title: Membership Verification Scanner Log
     pages:
     - id: 1
-      name: member_id
-      label: Member ID
-      hint: null
-      type: number
+      name: scan_date
+      label: Scan Date
+      hint: Date the membership was scanned
+      type: date
       options: []
       required: true
     - id: 2
-      name: scanner_id
-      label: Scanner ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: scan_date
-      label: Scan Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
       name: scan_time
       label: Scan Time
-      hint: null
+      hint: Time the scan was performed
       type: time
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: member_name
+      label: Member Full Name
+      hint: Name as shown on the membership card
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: member_id
+      label: Membership ID
+      hint: Number or barcode from the membership card or app
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: facility_id
-      label: Facility ID
-      hint: null
-      type: number
+      name: scanner_id
+      label: Scanner or Device ID
+      hint: Identifier for the scanner, tablet, or kiosk used
+      type: text
       options: []
       required: false
     - id: 6
-      name: member_name
-      label: Member Name
-      hint: null
+      name: facility_name
+      label: Facility or Location
+      hint: Gym, pool, club, or branch where the scan occurred
       type: text
       options: []
       required: true
     - id: 7
       name: scan_result
-      label: Scan Result
-      hint: null
+      label: Verification Result
+      hint: Outcome shown by the scanner
       type: select_one
       options:
-      - Pass
-      - Fail
-      - Unknown
-      required: false
+      - Verified — Access Granted
+      - Expired Membership
+      - Not Found
+      - Requires Staff Review
+      required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: staff_name
+      label: Staff Member on Duty
+      hint: Person who handled or witnessed the scan
       type: text
       options: []
       required: false
-    - id: 11
-      name: address
-      label: Address
-      hint: null
+    - id: 9
+      name: action_taken
+      label: Action Taken
+      hint: What was done after the scan
+      type: select_one
+      options:
+      - None — entry allowed
+      - Renewal offered
+      - Referred to front desk
+      - Access denied — explained reason
+      required: false
+    - id: 10
+      name: notes
+      label: Notes
+      hint: Scanner errors, card condition, or other observations
       type: text
       options: []
       required: false

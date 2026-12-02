@@ -13,17 +13,17 @@ This form is used to report incidents related to elder care neglect. It is essen
 7.  Provide a detailed description of the neglect in the `Neglect Description` field.
 8.  If applicable, enter the name of the staff member involved in the incident in the `Staff Member Involved` field.
 9.  Select the resident's status at the time of the incident from the options: `inpatient`, `outpatient`, or `emergency`.
-10. Indicate whether the facility responded to the incident from the options: `True`, `False`, or `pending`.
-11.  Select whether the incident was reported from the options: `True` or `False`.
+10. Indicate whether the facility responded to the incident from the options: Yes, No, or `pending`.
+11.  Select whether the incident was reported from the options: Yes or No.
 12.  If applicable, describe any injuries sustained by the resident in the `Resident Injuries` field.
 13.  Provide any witness information in the `Witness` field.
 14.  If applicable, describe the facility's investigation into the incident in the `Facility Investigation` field.
 15.  If applicable, provide any comments from the resident in the `Resident Comments` field.
 16.  If applicable, enter any comments from facility staff in the `Staff Comments` field.
 17.  Enter the date of the follow-up, if a follow-up is planned, in the `Follow Up Date` field.
-18.  Select the follow-up status from the options: `True`, `False`, or `pending`.
+18.  Select the follow-up status from the options: Yes, No, or `pending`.
 19.  If applicable, provide comments regarding the follow-up in the `Follow Up Comments` field.
-20.  Select whether the case is open or closed from the options: `True` or `False`.
+20.  Select whether the case is open or closed from the options: Yes or No.
 21.  Select the status of the case from the options: `active`, `inactive`.
 22.  Enter the name of the person who reported the incident in the `Reported By` field.
 23.  Enter the date when the incident was reported in the `Reported Date` field.

@@ -1,202 +1,94 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: Modpack Development Survey
+    title: Modpack Development Feedback Survey
     pages:
     - id: 1
-      name: satisfaction_survey
-      label: Satisfaction
-      hint: null
-      type: select_multiple
+      name: developer_role
+      label: What do you do in modpack development?
+      hint: Choose the role that best describes what you work on.
+      type: select_one
       options:
-      - Satisfied
-      - Dissatisfied
+      - Pack owner
+      - Pack developer
+      - Mod author
+      - Tester or QA
+      - Other
       required: true
     - id: 2
+      name: experience
+      label: How long have you been developing modpacks?
+      hint: Choose the range that best fits your overall experience.
+      type: select_one
+      options:
+      - Under 6 months
+      - 6 to 12 months
+      - 1 to 3 years
+      - More than 3 years
+      required: true
+    - id: 3
       name: development_challenges
-      label: development-challenges
-      hint: null
+      label: What challenges do you face during modpack development?
+      hint: Describe the biggest obstacles, such as mod compatibility, performance tuning, or configuration time.
       type: text
       options: []
       required: true
-    - id: 3
-      name: satisfaction_questions
-      label: Satisfaction-questions
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 4
-      name: satisfaction_comments
-      label: Satisfaction-comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: satisfaction_rating
+      label: How satisfied are you with the current modpack development process?
+      hint: Rate your overall experience with building and maintaining modpacks.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 5
-      name: development_challenges_comments
-      label: development-challenges-comments
-      hint: null
-      type: note
-      options: []
+      name: submission_satisfaction
+      label: How satisfied are you with the modpack submission process?
+      hint: If you have submitted a modpack for review or publication, rate that experience.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      - Have not submitted
       required: false
     - id: 6
       name: feature_ideas
-      label: feature-ideas
-      hint: null
+      label: What features or improvements would you like to see?
+      hint: Share ideas for tools, formats, or workflows that would make development easier.
       type: text
       options: []
       required: false
     - id: 7
-      name: feature_ideas_comments
-      label: feature-ideas-comments
-      hint: null
-      type: note
-      options: []
+      name: feature_idea_uploads
+      label: Do you have files or examples to attach to your feature idea?
+      hint: Select "Yes" if you plan to share files such as configs or logs with your idea.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 8
-      name: feature_ideas_uploads
-      label: feature-ideas-uploads
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: satisfaction_rating
-      label: satisfaction-rating
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: true
-    - id: 10
-      name: submission_comments
-      label: submission-comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: submission_rating
-      label: submission-rating
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 12
-      name: submission_comments
-      label: submission-comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: submission_uploads
-      label: submission-uploads
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: satisfaction_rating
-      label: satisfaction-rating-2
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 15
-      name: submission_rating_uploads
-      label: submission-rating-uploads
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 16
-      name: submission_rating_comments
-      label: submission-rating-comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: submission_rating_satisfaction
-      label: submission-rating-satisfaction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: submission_rating_satisfaction_comments
-      label: submission-rating-satisfaction-comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: submission_rating_satisfaction_uploads
-      label: submission-rating-satisfaction-uploads
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 20
-      name: satisfaction_rating_comments
-      label: satisfaction-rating-comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: satisfaction_rating_satisfaction
-      label: satisfaction-rating-satisfaction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: satisfaction_rating_uploads
-      label: satisfaction-rating-uploads
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 23
-      name: submission_rating_rating
-      label: submission-rating-rating
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: true
-    - id: 24
-      name: submission_rating_rating_uploads
-      label: submission-rating-rating-uploads
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 25
-      name: submission_rating_rating_comments
-      label: submission-rating-rating-comments
-      hint: null
-      type: note
+      name: additional_comments
+      label: Any other feedback?
+      hint: Add anything else you want the modpack team to know.
+      type: text
       options: []
       required: false

@@ -1,65 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: W9 Form
+    title: W-9 Information Request Form
     pages:
     - id: 1
-      name: w9_form_input
-      label: first_name
-      hint: null
+      name: legal_name
+      label: Legal Name
+      hint: Full legal name as shown on your tax return.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: last_name
-      hint: null
+      name: business_name
+      label: Business Name
+      hint: Disregarded entity or DBA name if different from legal name.
       type: text
       options: []
       required: false
     - id: 3
+      name: tax_classification
+      label: Federal Tax Classification
+      hint: Select the classification that matches your tax filing.
+      type: select_one
+      options:
+      - Individual / Sole Proprietor
+      - C Corporation
+      - S Corporation
+      - Partnership
+      - Trust or Estate
+      - Limited Liability Company
+      - Other
+      required: true
+    - id: 4
+      name: address
+      label: Street Address
+      hint: Mailing address for tax documents.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: city
+      label: City
+      hint: City for the mailing address.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: state
+      label: State
+      hint: Two-letter state abbreviation, for example CA or TX.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: zip_code
+      label: ZIP Code
+      hint: Five-digit ZIP code.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Email where we can send confirmation or follow-up.
       type: email
       options: []
       required: false
-    - id: 4
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: city
-      label: city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: state
-      label: state
-      hint: null
+    - id: 9
+      name: tin_type
+      label: Type of Tax ID Provided
+      hint: Indicate which tax ID type you will provide through the secure channel we specify.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 7
-      name: zip
-      label: zip
-      hint: null
-      type: number
+      - Social Security Number
+      - Employer Identification Number
+      - Individual Taxpayer Identification Number
+      required: true
+    - id: 10
+      name: certification
+      label: Certification
+      hint: Confirm the information is correct and you are a U.S. person for tax purposes, or note otherwise.
+      type: select_one
+      options:
+      - I certify the information on this form is correct and complete
+      required: true
+    - id: 11
+      name: signature
+      label: Signature
+      hint: Type your full legal name as an electronic signature.
+      type: text
       options: []
-      required: false
-    - id: 8
-      name: w9_date
-      label: date
-      hint: null
+      required: true
+    - id: 12
+      name: signature_date
+      label: Signature Date
+      hint: Date you signed this request.
       type: date
       options: []
-      required: false
+      required: true

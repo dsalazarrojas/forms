@@ -15,185 +15,114 @@ inputSchema:
     title: Sustainability Leadership Course Registration Form
     pages:
     - id: 1
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name as you would like it to appear on your course certificate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: goals
-      label: Goals
-      hint: null
+      name: email
+      label: Email Address
+      hint: We will send your enrollment confirmation and course materials to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional. A number we can reach you at for urgent course updates.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: preferences
-      label: Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Sustainability
-      - Leadership
-      - Other
       required: false
     - id: 4
-      name: course_details
-      label: Course Details
-      hint: null
+      name: organization
+      label: Organization or Employer
+      hint: Optional. Enter your employer or organization name if they are sponsoring or supporting your enrollment.
       type: text
       options: []
       required: false
     - id: 5
-      name: submission
-      label: Submission
-      hint: null
-      type: note
+      name: job_title
+      label: Job Title
+      hint: Optional. Your current role, if it is relevant to how you will apply sustainability leadership.
+      type: text
       options: []
       required: false
     - id: 6
-      name: review
-      label: Review
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: participant_confirmation
-      label: Participant Confirmation
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: submission_confirmation
-      label: Submission Confirmation
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: form_submitter
-      label: Form Submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: submitter_info
-      label: Submitter Info
-      hint: null
-      type: select_multiple
-      options:
-      - Name
-      - Phone
-      - Email
-      required: false
-    - id: 11
-      name: submitter_comments
-      label: Submitter Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: submitter_notes
-      label: Submitter Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: submitter_signature
-      label: Submitter Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: submitter_agreement
-      label: Submitter Agreement
-      hint: null
+      name: sustainability_experience
+      label: Sustainability Experience Level
+      hint: Choose the option that best describes your current familiarity with sustainability topics.
       type: select_one
       options:
-      - I agree
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 7
+      name: course_goals
+      label: What Do You Hope to Gain From This Course?
+      hint: Share the leadership or sustainability skills you most want to build; this helps us tailor group discussion.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: preferred_session
+      label: Preferred Course Session
+      hint: We use this to plan cohorts and scheduling.
+      type: select_one
+      options:
+      - Weekday mornings
+      - Weekday evenings
+      - Weekend mornings
+      - No preference
+      required: false
+    - id: 9
+      name: dietary_accessibility
+      label: Dietary or Accessibility Needs
+      hint: Select any that apply if the course includes in-person meals or on-site sessions.
+      type: select_multiple
+      options:
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Wheelchair accessible space
+      - None
+      required: false
+    - id: 10
+      name: referral_source
+      label: How Did You Hear About This Course?
+      hint: Helps us understand which outreach channels are working.
+      type: select_one
+      options:
+      - Word of mouth
+      - Social media
+      - Employer referral
+      - Email newsletter
+      - Search engine
+      required: false
+    - id: 11
+      name: contact_method
+      label: Preferred Contact Method
+      hint: Choose how you prefer to receive course updates.
+      type: select_multiple
+      options:
+      - Email
+      - Phone
+      required: true
+    - id: 12
+      name: enrollment_agreement
+      label: Enrollment Agreement
+      hint: You must agree to the enrollment terms to register.
+      type: select_one
+      options:
+      - I agree to the enrollment and cancellation terms
       - I disagree
-      required: false
-    - id: 15
-      name: submitter_date
-      label: Submitter Date
-      hint: null
+      required: true
+    - id: 13
+      name: registration_date
+      label: Registration Date
+      hint: Enter today's date to record when your registration was submitted.
       type: date
-      options: []
-      required: false
-    - id: 16
-      name: submitter_time
-      label: Submitter Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: submitter_ip
-      label: Submitter IP
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submitter_country
-      label: Submitter Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: submitter_state
-      label: Submitter State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submitter_city
-      label: Submitter City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitter_zip
-      label: Submitter Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitter_comments
-      label: Submitter Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: submitter_notes
-      label: Submitter Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_agreement_date
-      label: Submitter Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submitter_agreement_time
-      label: Submitter Agreement Time
-      hint: null
-      type: time
       options: []
       required: false

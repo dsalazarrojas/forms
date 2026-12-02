@@ -12,82 +12,82 @@
 inputSchema:
   type: object
   properties:
-    title: cultural_event_scrapbook_submission
+    title: Cultural Event Scrapbook Submission
     pages:
     - id: 1
       name: form_title
-      label: Form Title
-      hint: null
+      label: Event Name
+      hint: Which cultural event is this submission about?
       type: text
       options: []
       required: true
     - id: 2
       name: event_date
       label: Event Date
-      hint: yyyy-mm-dd
+      hint: When did the event take place?
       type: date
       options: []
       required: false
     - id: 3
       name: event_time
       label: Event Time
-      hint: "hh:mm AM/PM"
+      hint: Roughly what time did the event start?
       type: time
       options: []
       required: false
     - id: 4
       name: event_location
       label: Event Location
-      hint: null
+      hint: Venue or address where the event was held
       type: text
       options: []
       required: true
     - id: 5
       name: event_location_description
-      label: Event Location Description
-      hint: null
+      label: Location Details
+      hint: Anything that helps place the scene, e.g. "main hall, second floor"
       type: text
       options: []
       required: false
     - id: 6
       name: event_description
-      label: Event Description
-      hint: null
+      label: What Was the Event?
+      hint: One or two sentences describing the occasion for anyone who wasn't there
       type: text
       options: []
       required: false
     - id: 7
       name: story
-      label: Story
-      hint: null
+      label: Your Story
+      hint: Tell us what happened and what made the moment memorable
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: photos
       label: Photos
-      hint: null
+      hint: Paste a link to your photo album, or describe the images you are sharing
       type: text
       options: []
       required: false
     - id: 9
       name: reflections
       label: Reflections
-      hint: null
+      hint: What did the event mean to you or the community?
       type: text
       options: []
       required: false
     - id: 10
       name: submitted_by
       label: Submitted By
-      hint: null
+      hint: Your name as you would like it to appear in the scrapbook
       type: text
       options: []
       required: true
     - id: 11
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Anything else the organizers should know
       type: text
       options: []
-      required: true
+      required: false

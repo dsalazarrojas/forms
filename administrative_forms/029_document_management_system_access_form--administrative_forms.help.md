@@ -1,42 +1,24 @@
-# document_management_system_access_form - Help Guide
+# Document Management System Access Request
+
 ## Purpose
-This form is used to manage access to the document management system. It requires a unique ID, role, access level, and start and end dates for access.
+
+This form requests and authorizes access to the organization's document management system (DMS). It is submitted by the employee who needs access, endorsed by their manager, and provisioned by IT. The request specifies the access level, document categories, and duration needed so permissions follow the principle of least privilege.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your first name in the First name field.
-2. Enter your last name in the Last name field.
-3. Enter your email address in the Email field.
-4. Enter your phone number in the Phone field.
-5. Enter your user name in the User name field.
-6. Select your role from the Role menu. This will determine who has access to the system and what level of access they have.
-7. Select your access level from the Access level menu. This will determine how much access you have to the system.
-8. Enter your start date for access in the Start date field.
-9. Enter your end date for access in the End date field.
-10. Enter the ID of the tool being used in the Tool field.
-11. Enter any additional description in the Description field.
-12. Enter the ID of the assigned tool in the Assigned Tool field.
-13. Enter any additional description for the assigned tool in the Description 2 field.
-14. Enter the unique ID of the form in the ID field.
+Fill in your name, email, department, title, and manager, then select the access level and document categories you need and explain the business justification. Set the desired start date and, if the need is temporary, an end date. Confirm your training status and leave Manager Approval as Pending. Your manager will update the approval, and IT will add provisioning comments.
 
 ## Field-by-Field Explanation
 
-* **First name** (`first_name`, text, optional): Enter your first name.
-* **Last name** (`last_name`, text, optional): Enter your last name.
-* **Email** (`email`, email, optional): Enter your email address.
-* **Phone** (`phone`, text, optional): Enter your phone number.
-* **User name** (`user_name`, text, optional): Enter your user name.
-* **Role** (`role`, select_one, required): Select your role from the menu. This determines who has access to the system.
-* **Department** (`user_department`, text, optional): Enter your department.
-* **Date of birth** (`date_of_birth`, date, optional): Enter your date of birth.
-* **Job position** (`user_job_position`, text, optional): Enter your job position.
-* **Access level** (`access_level`, select_multiple, required): Select your access level from the menu. This determines how much access you have to the system.
-* **Start date** (`access_start_date`, date, optional): Enter your start date for access.
-* **End date** (`access_end_date`, date, optional): Enter your end date for access.
-* **Tool** (`assigned_tool`, text, optional): Enter the ID of the tool being used.
-* **Category** (`category`, text, optional): Enter the category of the tool.
-* **Description** (`description`, text, optional): Enter any additional description for the tool.
-* **ID** (`form_id`, number, required): Enter the unique ID of the form.
-* **Assigned Tool 2** (`assigned_tool_2`, text, optional): Enter the ID of the assigned tool.
-* **Description 2** (`description_2`, text, optional): Enter any additional description for the assigned tool.
+* **Requester Full Name / Work Email / Department / Job Title / Manager Name** — Identify the requester and the approver.
+* **Requested Access Level** — View Only, Edit and Upload, Approve and Publish, or Administrator; choose the minimum needed.
+* **Document Categories Needed** — Human Resources, Finance and Accounting, Legal and Compliance, Operations, Project Archives; check all that apply.
+* **Business Justification** — One or two sentences linking access to your duties (e - g., "Need Finance archives to close Q3 audit").
+* **Access Start Date / Access End Date** — Requested window; leave end date blank for ongoing access.
+* **Prior System Training** — Completed, Scheduled, or Need Assignment.
+* **Manager Approval** — Pending, Approved, or Not Approved (manager/IT only).
+* **IT Administrator Comments** — Provisioning notes, groups added, or conditions.
+
+## Before publishing
+
+Map the access levels and document categories to the actual roles and libraries in your DMS — rename options that do not exist and remove any category you do not expose. Enforce least privilege and time-bound access: default to View Only and to the shortest duration that meets the need, and require a separate review to elevate or extend. This request does not by itself grant access to regulated records (personnel files, financial, legal privilege); route those categories through the data owner in addition to the manager. Keep the completed form as the access audit trail, review entitlements on termination or transfer, and ensure IT provisioning is done only after both manager and training checks are confirmed.

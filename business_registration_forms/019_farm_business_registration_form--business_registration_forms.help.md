@@ -1,24 +1,26 @@
-# farm_business_registration_form - Help Guide
+# Farm Business Registration Form - Help Guide
+
 ## Purpose
-The purpose of this form is to register a farm business, collecting information about the farm's name, location, owner, contact details, email, phone number, business type, and products offered.
+
+This form registers a farm business with a local authority, cooperative, or support program. It is used by farm owners or operators who need to enroll for permits, funding eligibility, or marketing directories. The form collects business identity, location, contact, operating type, and products so the registrar can classify and contact the farm appropriately.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in your farm's name in the "Farm Business" field.
-2. Enter the farm's location in the "Location" field.
-3. Provide your name as the farm's owner in the "Owner" field.
-4. Fill in your contact information, including email address and phone number, in the "Contact" fields.
-5. Select your farm's business type from the "Business Type" options.
-6. Choose the products your farm offers from the "Farm Products" options.
-7. Provide additional business details in the "Business Details" field.
+
+1. Enter the farm business name and the owner's full name, then provide the farm's physical location.
+2. Add the farm email and phone number, select the business type, and choose all primary products that apply.
+3. Optionally describe the operation's scale and history, then review and submit for registration processing.
 
 ## Field-by-Field Explanation
-* **Farm Business** (`Farm Business`, text, required): Enter the name of your farm business.
-* **Location** (`Location`, text, required): Enter the physical location of your farm.
-* **Owner** (`Owner`, text, required): Enter your name as the farm's owner.
-* **Contact** (`Contact`, text, required): Enter your contact information, including phone number and email address.
-* **Email** (`Email`, email, required): Enter your farm's email address.
-* **Phone** (`Phone`, text, required): Enter your farm's phone number.
-* **Business Type** (`Business Type`, select one, optional): Choose one of the listed business types to categorize your farm.
-* **Farm Products** (`Farm Products`, select multiple, optional): Choose the products your farm offers.
-* **Business Details** (`Business Details`, text, optional): Enter additional information about your farm business.
+
+- **Farm Business Name** (text, required): Official or trading name as registered or as you wish it to appear in the directory.
+- **Owner or Applicant Full Name** (text, required): Legal name of the owner or authorized representative submitting the registration.
+- **Farm Location** (text, required): Street address or county and state if no street address exists. Be specific enough for service-area determination.
+- **Farm Email Address** (email, required): Email for confirmation and follow-up correspondence.
+- **Farm Phone Number** (text, required): Phone with area code for direct contact.
+- **Farm Business Type** (select one, required): Sole Proprietorship, Family Farm, Partnership, Cooperative, Corporation or LLC, or Other. Select the structure that matches your legal filing.
+- **Primary Farm Products** (select multiple, required): Crops and Grains, Vegetables and Fruits, Dairy, Livestock and Poultry, Organic and Specialty, or Agritourism or Education. Choose all that represent significant production.
+- **Business Description** (text, optional): One or two sentences on acreage, operation focus, and years active.
+
+## Before Publishing
+
+Confirm which agency or program this registration serves and align fields with their actual requirements — business type and product categories should match local agricultural classifications and eligibility rules. This form enrolls a business for record keeping; it does not itself confer licenses, certifications, or regulatory approval, so state that distinction clearly. Limit data to what the registrar needs, protect contact information per privacy policy, and set a retention and update cycle for annual renewal.

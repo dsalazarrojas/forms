@@ -6,101 +6,84 @@ inputSchema:
     - id: 1
       name: flower_paint_party_form
       label: Flower Paint Party Form
-      hint: null
-      type: text
+      hint: Order your fragrance flower arrangement ahead of a paint party, party, or celebration.
+      type: note
       options: []
       required: false
     - id: 2
-      name: customer_info
-      label: Customer Information
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: fragrance_list
-      label: Fragrance List
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name so we know who the order is for. Required.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: email
+      label: Email
+      hint: The email address where we will send the order confirmation.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
+      name: phone_number
+      label: Phone Number
+      hint: A number we can reach if we have questions about the order (optional).
+      type: text
       options: []
       required: false
     - id: 5
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
+      name: occasion
+      label: Occasion
+      hint: Select the occasion the arrangement is for, so we can style it to suit.
+      type: select_multiple
+      options:
+      - Birthday party
+      - Corporate event
+      - Bridal shower
+      - Private gathering
+      - Other celebration
       required: false
     - id: 6
-      name: order_details
-      label: Order Details
-      hint: null
+      name: fragrance_list
+      label: Fragrance List
+      hint: Write the fragrances you want, or list the scents you are considering and let us help you choose.
       type: text
       options: []
       required: false
     - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: quantity
+      label: Quantity
+      hint: How many pieces do you need for your party? Required.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: price_range
+      label: Price Range
+      hint: Suggest a budget range so we can prepare something that fits your expectations.
       type: text
       options: []
       required: false
     - id: 9
-      name: submit
-      label: Submit
-      hint: null
+      name: order_details
+      label: Order Details
+      hint: Describe the arrangement, colors, or delivery date you have in mind.
       type: text
       options: []
       required: false
     - id: 10
-      name: error_message
-      label: Error Message
-      hint: null
+      name: notes
+      label: Notes
+      hint: Anything else we should know, such as an allergen note, personalization, or special instructions.
       type: text
       options: []
       required: false
     - id: 11
-      name: success_message
-      label: Success Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: fragrance_name
-      label: Fragrance Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: price_range
-      label: Price Range
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: customer_id
-      label: Customer ID
-      hint: null
-      type: text
-      options: []
+      name: submit
+      label: Submit
+      hint: Select Submit to place your order, or Cancel to close the form.
+      type: select_one
+      options:
+      - Submit
+      - Cancel
       required: false

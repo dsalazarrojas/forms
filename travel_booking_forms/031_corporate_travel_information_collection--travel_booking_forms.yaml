@@ -1,195 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_travel_information_collection
+    title: Corporate Travel Request Form
     pages:
     - id: 1
-      name: travel_details
-      label: What is the trip purpose
-      hint: null
+      name: trip_purpose
+      label: What Is The Purpose Of This Trip?
+      hint: Describe the business reason for the trip.
       type: text
       options: []
       required: true
     - id: 2
       name: travel_destination
-      label: travel_destination
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      label: Travel Destination
+      hint: Enter the city and country you will travel to.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: travel_dates
-      label: travel dates
-      hint: null
+      name: departure_date
+      label: Departure Date
+      hint: Select the date you will depart.
       type: date
       options: []
       required: true
     - id: 4
+      name: return_date
+      label: Return Date
+      hint: Select the date you will return.
+      type: date
+      options: []
+      required: true
+    - id: 5
       name: travel_duration
-      label: travel_duration
-      hint: null
+      label: Travel Duration (Days)
+      hint: Enter the total number of days the trip will last.
       type: number
       options: []
       required: false
-    - id: 5
-      name: employee_details
-      label: employee details
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 6
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name.
       type: text
       options: []
       required: true
     - id: 7
-      name: email_address
-      label: email address
-      hint: null
-      type: email
+      name: contact_number
+      label: Contact Number
+      hint: Enter a phone number where you can be reached during the trip.
+      type: text
       options: []
       required: true
     - id: 8
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: email_address
+      label: Email Address
+      hint: Enter your work email address.
+      type: email
+      options: []
       required: true
     - id: 9
-      name: manager_details
-      label: manager details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: travel_reason
-      label: travel_reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: travel_funding
-      label: travel_funding
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 12
-      name: approval_status
-      label: approval_status
-      hint: null
+      name: department
+      label: Department
+      hint: Select the department you work in.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Sales
+      - Marketing
+      - Finance
+      - Engineering
+      - Human Resources
+      - Operations
+      - Other
+      required: true
+    - id: 10
+      name: funding_source
+      label: How Is This Trip Funded?
+      hint: Select where the funds for this trip come from.
+      type: select_one
+      options:
+      - Company budget
+      - Client or project budget
+      - Personal expenses to be reimbursed
+      - Other
+      required: true
+    - id: 11
+      name: approval_status
+      label: Approval Status
+      hint: Select the current approval status of this request.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Rejected
+      - On Hold
+      required: true
+    - id: 12
+      name: approver_name
+      label: Approver Name
+      hint: Enter the name of the person who will approve this trip.
+      type: text
+      options: []
       required: true
     - id: 13
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: approver_email
+      label: Approver Email
+      hint: Enter the approver's email address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 14
-      name: approver_comments
-      label: approver Comments
-      hint: null
-      type: note
+      name: approver_phone
+      label: Approver Phone
+      hint: Enter the approver's phone number, if needed.
+      type: text
       options: []
       required: false
     - id: 15
       name: approval_date
-      label: approval_date
-      hint: null
+      label: Approval Date
+      hint: Select the date the trip was approved, once approval happens.
       type: date
       options: []
       required: false
     - id: 16
-      name: travel_approver
-      label: travel_approver
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: approver_name
-      label: approver_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: approver_email
-      label: approver_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 19
-      name: approver_phone
-      label: approver_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: approver_department
-      label: approver_department
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 21
       name: approver_comments
-      label: approver_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: travel_coordinator
-      label: travel_coordinator
-      hint: null
+      label: Approver Comments
+      hint: Space for the approver to add notes or conditions.
       type: text
       options: []
       required: false
-    - id: 23
-      name: travel_coordinator_email
-      label: travel_coordinator_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: travel_coordinator_phone
-      label: travel_coordinator_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted_by
-      label: Submitted By
-      hint: null
+    - id: 17
+      name: comments
+      label: Comments
+      hint: Add any other comments for the travel team or approver.
       type: text
       options: []
       required: false

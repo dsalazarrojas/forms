@@ -1,47 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: gymnastics_enrollment_form
+    title: Gymnastics Class Enrollment
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: student_first_name
+      label: Gymnast First Name
+      hint: The first name of the child enrolling in gymnastics.
       type: text
       options: []
       required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: student_last_name
+      label: Gymnast Last Name
+      hint: The last name of the child enrolling in gymnastics.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: birth_date
+      label: Date of Birth
+      hint: The gymnast's date of birth, used to place them in the right age group.
+      type: date
       options: []
       required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Full name of the parent or guardian completing this enrollment.
       type: text
       options: []
       required: true
     - id: 5
-      name: birth_date
-      label: Birth Date
-      hint: null
-      type: date
+      name: email
+      label: Parent Email
+      hint: Where we'll send class confirmations, schedules, and updates.
+      type: email
       options: []
       required: true
     - id: 6
-      name: class_time
-      label: Class Time
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number to reach the parent or guardian.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: class_day
+      label: Preferred Class Day
+      hint: Pick the weekday that works best for the gymnast's class.
       type: select_one
       options:
       - Monday
@@ -50,64 +57,35 @@ inputSchema:
       - Thursday
       - Friday
       - Saturday
-      - Sunday
-      required: true
-    - id: 7
-      name: experience
-      label: Experience
-      hint: null
-      type: select_multiple
-      options:
-      - Level 1
-      - Level 2
-      - Level 3
       required: true
     - id: 8
-      name: note
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: experience
+      label: Experience Level
+      hint: The gymnast's current experience so we can place them in the right group.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: medical_conditions
+      label: Medical Conditions or Allergies
+      hint: Optional, but tell us about any injuries, allergies, or conditions the coaches should know about.
       type: text
       options: []
       required: false
     - id: 10
-      name: category
-      label: Category
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Optional, a name and phone number to reach if the parent or guardian cannot be contacted during class.
       type: text
       options: []
       required: false
     - id: 11
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Optional, special requests, scheduling preferences, or anything else the coaches should know.
       type: text
       options: []
       required: false

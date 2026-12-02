@@ -1,108 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: hardware_usage_monitoring_checklist_form
+    title: Hardware Usage Monitoring Checklist
     pages:
     - id: 1
       name: equipment_tracking
-      label: Equipment Tracking
-      hint: null
+      label: Hardware Usage Record
+      hint: Complete one record each time a piece of shared hardware is checked out and returned.
       type: text
       options: []
       required: false
     - id: 2
-      name: usage_history
-      label: Usage History
-      hint: null
+      name: equipment_id
+      label: Asset tag or serial number
+      hint: The identifier on the item itself, so usage history attaches to the right unit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: issues_flagged
-      label: Issues Flagged
-      hint: null
+      name: equipment_type
+      label: Hardware type or description
+      hint: What the item is, for example cordless drill, laptop, torque wrench, network switch.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: next_user
-      label: Next User
-      hint: null
-      type: select_one
-      options:
-      - User 1
-      - User 2
-      - User 3
-      required: false
+      name: user_name
+      label: Who used the hardware
+      hint: Full name of the person taking responsibility for the item during this use.
+      type: text
+      options: []
+      required: true
     - id: 5
       name: date_used
-      label: date_used
-      hint: null
+      label: Date of use
+      hint: Day the hardware was checked out.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: time_used
-      label: time_used
-      hint: null
+      name: usage_start_time
+      label: Check-out time
+      hint: Approximate time the item was taken from storage.
       type: time
       options: []
       required: false
     - id: 7
-      name: usage_start_time
-      label: usage_start_time
-      hint: null
-      type: date
+      name: usage_end_time
+      label: Return time
+      hint: Approximate time the item came back to storage.
+      type: time
       options: []
       required: false
     - id: 8
-      name: usage_end_time
-      label: usage_end_time
-      hint: null
-      type: date
+      name: usage_status
+      label: Current status
+      hint: Where the item stands as of this record.
+      type: select_one
+      options:
+      - Returned to storage
+      - Still checked out
+      - Handed to another user
+      - Reported missing
+      required: true
+    - id: 9
+      name: handed_over_to
+      label: Handed over to
+      hint: If another person took the item directly, record their name here.
+      type: text
       options: []
       required: false
-    - id: 9
-      name: equipment_type
-      label: equipment_type
-      hint: null
-      type: select_one
-      options:
-      - Equipment A
-      - Equipment B
-      required: false
     - id: 10
-      name: usage_status
-      label: usage_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 11
       name: equipment_condition
-      label: equipment_condition
-      hint: Check for damage, wear and tear
+      label: Condition on return
+      hint: Tick everything you observed when inspecting the returned item.
       type: select_multiple
       options:
-      - Damage
-      - Wear and tear
-      - None of the above
+      - No issues found
+      - Cosmetic damage
+      - Excessive wear
+      - Needs repair before next use
+      required: true
+    - id: 11
+      name: issue_description
+      label: Describe damage or faults
+      hint: What you saw, where on the item, and whether it still works despite it.
+      type: text
+      options: []
       required: false
     - id: 12
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Additional notes
+      hint: Anything else worth logging, such as missing accessories or unusual usage conditions.
+      type: text
       options: []
-      required: false
-    - id: 13
-      name: issue_description
-      label: issue_description
-      hint: null
-      type: select_multiple
-      options:
-      - Broken
-      - Not broken
       required: false

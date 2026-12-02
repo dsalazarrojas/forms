@@ -1,188 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: football_registration_form
+    title: Football Registration Form
     pages:
     - id: 1
-      name: player_info
-      label: Player Information
-      hint: null
-      type: text
+      name: player_info_header
+      label: -- Player Information --
+      hint: Section heading. No action needed.
+      type: note
       options: []
       required: false
     - id: 2
       name: first_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Enter the player's first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter the player's last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: birth_date
-      label: birth_date
-      hint: null
+      label: Date of Birth
+      hint: Use MM/DD/YYYY. This is used to place the player in the correct age group.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: team_name
-      label: team_name
-      hint: null
+      name: contact_email
+      label: Email Address
+      hint: Where should the coach send team updates and schedule changes?
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: contact_phone
+      label: Phone Number
+      hint: Best number to reach the player's parent or guardian.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: position
-      label: player_position
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 7
-      name: shirt_number
-      label: shirt_number
-      hint: null
-      type: number
+      name: team_position_header
+      label: -- Team and Position --
+      hint: Section heading. No action needed.
+      type: note
       options: []
       required: false
     - id: 8
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
+      name: team_name
+      label: Team Name
+      hint: Enter the name of the team the player is joining, if your league is team-based.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: emergency_name
-      label: emergency_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: position
+      label: Preferred Position
+      hint: Select the position the player would like to play.
+      type: select_one
+      options:
+      - Goalkeeper
+      - Defender
+      - Midfielder
+      - Forward
+      - No preference
+      required: true
     - id: 10
-      name: emergency_phone
-      label: emergency_phone
-      hint: null
-      type: text
+      name: shirt_number
+      label: Shirt Number
+      hint: Enter a preferred shirt number, or leave blank to be assigned one.
+      type: number
       options: []
       required: false
     - id: 11
+      name: player_status
+      label: Registration Status
+      hint: Select "New player" if this is the player's first season with the team, or "Returning player" if they have played before.
+      type: select_one
+      options:
+      - New player
+      - Returning player
+      required: true
+    - id: 12
+      name: emergency_header
+      label: -- Emergency Contact --
+      hint: Section heading. No action needed.
+      type: note
+      options: []
+      required: false
+    - id: 13
+      name: emergency_name
+      label: Emergency Contact Name
+      hint: Full name of the person to contact in an emergency.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: emergency_phone
+      label: Emergency Contact Phone
+      hint: Phone number where the emergency contact can be reached during practice and games.
+      type: text
+      options: []
+      required: true
+    - id: 15
       name: emergency_email
-      label: emergency_email
-      hint: null
+      label: Emergency Contact Email
+      hint: Email of the emergency contact (optional).
       type: email
       options: []
       required: false
-    - id: 12
-      name: team_manager
-      label: team_manager
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: player_status
-      label: player_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 14
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: submit
-      label: submit
-      hint: null
+    - id: 16
+      name: medical_notes
+      label: Medical Notes
+      hint: List any medical conditions, allergies, or injuries the coaching staff should be aware of.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: team
-      label: team
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 17
-      name: player_position_other
-      label: player_position_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: emergency_phone_extension
-      label: emergency_phone_extension
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: emergency_phone_country
-      label: emergency_phone_country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_phone_area_code
-      label: emergency_phone_area_code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_phone_number
-      label: emergency_phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_phone_extension
-      label: emergency_phone_extension
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: player_position_3
-      label: player_position_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: notes2
-      label: notes2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: notes3
-      label: notes3
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Share any other information about the player's experience, availability, or schedule.
       type: note
       options: []
       required: false

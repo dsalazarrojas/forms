@@ -1,59 +1,27 @@
-# healthcare_access_declaration_form - Help Guide
+# Healthcare Facility Access Declaration - Help Guide
 
 ## Purpose
-This form is used by patients to declare their access needs, insurance information, and payment terms for healthcare services.
+
+This form records a brief declaration from anyone entering a healthcare facility — patient, visitor, contractor, or staff — confirming who they are, where they need to go, and that they meet the facility's current access and health-screening requirements. It is used at reception or pre-registration to manage safe entry and trace visits if needed.
 
 ## How To Complete This Form
 
-1. Start by filling out the **Patient Info** section, which includes basic information about the patient.
-2. If necessary, provide more detailed medical history in the **Medical History** section.
-3. Specify your access needs in the **Access Needs** section by selecting one or more of the following: Allergy, Medication, or Condition.
-4. In the **Insurance Info** section, select your insurance provider and coverage plan.
-5. Provide additional contact information in the **Contact Info** section if required.
-6. Add healthcare provider information if assigned to you.
-7. Select your medical facility if necessary.
-8. Add emergency contact information if required.
-9. Add next of contact information if required.
-10. Add healthcare coordinator information if required.
-11. Provide medical record details if required.
-12. Add medical record number if required.
-13. Select your insurance plan if necessary.
-14. Select your insurance group if necessary.
-15. Add coverage start and end dates if required.
-16. Select your payment terms, which is mandatory.
-17. Add payment status if required.
-18. Add payment amount if required.
-19. Add payment frequency if required.
-20. Set your payment date, which is mandatory.
-21. Select your payment method if required.
-22. Add any additional notes if required.
-23. Add your email address if required.
-24. Add your phone number if required.
+Enter your name and contact details exactly as on your identification so staff can verify you at the door. Select your role and the area you need to access, provide the visit date, and answer the health screening declaration honestly according to the signs posted at entry. Type your full name in the final consent field to confirm the declaration.
 
 ## Field-by-Field Explanation
 
-* **Patient Info** (Patient Info, text, required): This section collects basic information about the patient.
-* **Medical History** (Medical History, text, optional): This section is optional and allows patients to provide more detailed information about their medical history.
-* **Access Needs** (Access Needs, select_one, required): This section is mandatory and allows patients to specify their access needs.
-* **Insurance Info** (Insurance Info, select_multiple, optional): This section allows patients to select their insurance provider and coverage plan.
-* **Contact Info** (Contact Info, text, optional): This section is optional and asks for additional contact information.
-* **Healthcare Provider** (Healthcare Provider, text, optional): This section is optional and asks for information about the patient's assigned healthcare provider.
-* **Medical Facility** (Medical Facility, select_one, optional): This section is optional and allows patients to select their medical facility.
-* **Emergency Contact** (Emergency Contact, text, optional): This section is optional and asks for emergency contact information.
-* **Next of Contact** (Next of Contact, text, optional): This section is optional and asks for next of contact information.
-* **Healthcare Coordinator** (Healthcare Coordinator, text, optional): This section is optional and asks for the patient's healthcare coordinator information.
-* **Medical Record** (Medical Record, date, optional): This section is optional and asks for the patient's medical record details.
-* **Medical Record Number** (Medical Record Number, text, optional): This section is optional and asks for the patient's medical record number.
-* **Insurance Plan** (Insurance Plan, select_one, optional): This section is optional and allows patients to select their insurance plan.
-* **Insurance Group** (Insurance Group, select_multiple, optional): This section is optional and allows patients to select their insurance group.
-* **Coverage Start** (Coverage Start, date, optional): This section is optional and asks for the start date of the patient's coverage.
-* **Coverage End** (Coverage End, date, optional): This section is optional and asks for the end date of the patient's coverage.
-* **Payment Terms** (Payment Terms, select_one, required): This section is mandatory and allows patients to select their payment terms.
-* **Payment Status** (Payment Status, select_multiple, optional): This section is optional and asks for the patient's payment status.
-* **Payment Amount** (Payment Amount, text, optional): This section is optional and asks for the payment amount.
-* **Payment Frequency** (Payment Frequency, number, optional): This section is optional and asks for the payment frequency.
-* **Payment Date** (Payment Date, date, mandatory): This section is mandatory and asks for the payment date.
-* **Payment Method** (Payment Method, select_one, optional): This section is optional and allows patients to select their payment method.
-* **Note** (Note, text, optional): This section is optional and allows patients to provide any additional notes.
-* **Email** (Email, email, optional): This section is optional and asks for the patient's email address.
-* **Phone** (Phone, text, optional): This section is optional and asks for the patient's phone number.
+- **Full Name** (`declarant_name`, text, required): Your legal name for the entry log.
+- **Your Role** (`declarant_role`, select_one, required): Helps staff apply the correct access rules for patients versus visitors and contractors.
+- **Phone Number** (`contact_phone`, text, required): Day-of-visit contact in case staff need to reach you.
+- **Email Address** (`contact_email`, email, optional): For visit confirmation or contact tracing follow-up if required.
+- **Facility or Area to Be Accessed** (`facility_area`, text, required): Specific ward, clinic, or building so access can be granted only where needed.
+- **Date of Access** (`access_date`, date, required): Calendar date of the planned entry.
+- **Patient Being Visited** (`patient_visited`, text, optional): If you are a visitor, the name of the patient. Patients leave this blank.
+- **Health Screening Declaration** (`health_declaration`, select_one, required): Your attestation regarding symptoms and exposure per current facility policy.
+- **Accessibility or Support Needs** (`access_needs`, text, optional): Mobility, interpreter, or other support so staff can prepare.
+- **Emergency Contact** (`emergency_contact`, text, optional): Someone to call if you need assistance while on site.
+- **Declaration and Consent** (`declaration_confirm`, text, required): Typed signature confirming the information is accurate and you will follow facility rules.
+
+## Before Publishing
+
+This form handles health-related attestations and must not promise medical clearance or compliance with any specific regulation such as HIPAA, ADA, or local infection-control codes. Before publishing, replace the generic health-screening options with your facility's current policy, add your privacy notice explaining how entry logs are stored and how long they are retained, restrict access to authorized staff, and have your compliance team review the wording. Do not collect more medical detail than necessary for access decisions, and provide an alternative (such as assisted paper entry) for visitors who cannot complete the digital form.

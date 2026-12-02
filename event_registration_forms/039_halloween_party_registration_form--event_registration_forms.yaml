@@ -1,40 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: halloween_party_registration_form
+    title: Halloween Party Registration Form
     pages:
     - id: 1
       name: name
       label: Participant Name
-      hint: null
+      hint: Enter the full name of the person attending, as it should appear on the check-in list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: We'll send your confirmation and any event updates to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name
-      label: Contact Name
-      hint: Please provide a name to be used for contact
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Who should we reach if something happens to you during the party? Optional but recommended.
       type: text
       options: []
       required: false
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: A mobile number we can use on event day if plans change.
       type: text
       options: []
       required: false
     - id: 5
       name: participants_count
       label: Number of participants
-      hint: null
+      hint: Total number of people in your group, including yourself.
       type: number
       options: []
-      required: false
+      required: true

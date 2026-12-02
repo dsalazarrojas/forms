@@ -38,9 +38,16 @@ To complete the Chinese Language Proficiency Assessment, please follow the steps
 * *Learning Goals*: Write a brief description of the student's learning goals.
 * *Primary Goal*: Select the student's primary goal for studying Chinese.
 * *Target Skills*: Select all applicable skills the student wants to improve.
+* *Test Preparation*: Select the proficiency test the student is preparing for, or No if they are not preparing for one.
 * *Assessment Reason*: Select the reason for the assessment (e.g., Course placement, Program admission, Scholarship application, Employment, Personal evaluation).
 * *Preferred Dialect*: Select the Chinese dialect the student is studying.
 * *Simplified or Traditional Characters*: Select the character system the student prefers.
+* *Writing Sample (self-introduction)*: Have the student write a brief self-introduction in Chinese, using characters if possible.
+* *Writing Sample (hobbies)*: Have the student write a short paragraph about their hobbies in Chinese characters.
 * *Additional Comments or Questions*: Write any other relevant information or questions.
 
-Note: This help guide is a general guide and may not cover every specific question or field. Please refer to the form instructions for specific guidance.
+## Before Publishing
+- This assessment collects self-reported background and skill ratings, not a certified proficiency score. Do not use its results as proof of an HSK, AP Chinese, IB Chinese, or OPI level — those require a formal test.
+- Placement and admission decisions should not rest on self-assessments alone. Pair the form with an interview or short placement check before assigning a course level.
+- Keep the test-preparation options (HSK, AP Chinese, IB Chinese, OPI, other) aligned with the tests your program actually recognizes, and remove any you do not accept.
+- The form collects student and parent contact details and may include a writing sample. Limit access to the teachers or coordinators who need it, and follow your school's rules for storing minors' information.

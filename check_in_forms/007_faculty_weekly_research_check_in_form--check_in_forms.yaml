@@ -1,181 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: <string>
+    title: Faculty Weekly Research Check-In Form
     pages:
     - id: 1
-      name: faculty_weekly_research_check_in_form
-      label: form_title
-      hint: null
+      name: faculty_name
+      label: Faculty Member Name
+      hint: Enter your name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: checkin_progress
-      label: checkin_progress
-      hint: null
-      type: text
+      name: check_in_date
+      label: Check-In Date
+      hint: Enter the date of this weekly check-in.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: weekly_update
-      label: weekly_update
-      hint: null
+      name: project_name
+      label: Research Project
+      hint: Enter the name of the project you are reporting on.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: research_obstacles
-      label: research_obstacles
-      hint: null
-      type: select_multiple
+      name: project_status
+      label: Project Status
+      hint: Select the current status of the research project.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - On track
+      - Behind schedule
+      - Blocked
+      - Completed
+      - Paused
+      required: true
     - id: 5
-      name: support_requested
-      label: support_requested
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: weekly_progress
+      label: Progress This Week
+      hint: Summarize what was accomplished on the project this week.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: additional_comments
-      label: additional_comments
-      hint: null
+      name: obstacles_encountered
+      label: Obstacles or Blockers
+      hint: Describe any challenges or obstacles you encountered this week, or enter "None."
       type: text
       options: []
       required: false
     - id: 7
-      name: department_update
-      label: department_update
-      hint: null
+      name: support_requested
+      label: Support Needed
+      hint: Describe any support you need from the research support team, or enter "None."
       type: text
       options: []
       required: false
     - id: 8
-      name: research_support_team
-      label: research_support_team
-      hint: null
+      name: planned_next_week
+      label: Plans for Next Week
+      hint: Outline the work you plan to focus on next week.
       type: text
       options: []
       required: false
     - id: 9
-      name: meeting_details
-      label: meeting_details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: project_status
-      label: project_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 11
-      name: meeting_attendance
-      label: meeting_attendance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: weekly_check_in
-      label: weekly_checkin
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: weekly_check_out
-      label: weekly_check_out
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: meeting_outcome
-      label: meeting_outcome
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: department_updates
-      label: department_updates
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: project_updates
-      label: project_updates
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: team_update
-      label: team_update
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: meeting_update
-      label: meeting_update
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: research_status
-      label: research_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: meeting_outcome
-      label: meeting_outcome
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: department_update
-      label: department_update
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: check_in_form
-      label: checkin_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: team_meeting
-      label: team_meeting
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: weekly_meeting_attendance
-      label: weekly_meeting_attendance
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other notes about your research or team that you want to share.
+      type: note
       options: []
       required: false

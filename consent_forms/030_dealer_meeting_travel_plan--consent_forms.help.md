@@ -1,57 +1,41 @@
-<thinking>
+# Dealer Meeting Travel Plan - Help Guide
 
-This form appears to be designed for capturing details about a meeting between a dealer and a customer. The purpose of this form is likely to record and store the necessary information about the meeting, including travel and meeting details, to facilitate efficient communication and decision-making within an organization.
-
-Before filling out this form, it's essential to ensure that all required fields are understood to avoid any confusion. Some fields may be optional, but it's still crucial to review their relevance and purpose to determine whether they need to be filled out.
-
-The form consists of various fields that cover different aspects of the meeting, such as travel and meeting dates, time, and location, as well as details about the meeting duration, cost, and accommodations. Each field has a specific label and type, which should be clearly understood before filling out the form.
-
-To complete this form, please follow these steps:
-
-1.  Determine the necessary fields to fill out based on your knowledge of the meeting.
-2.  Fill out the required fields first, as indicated by the "required" label.
-3.  Review the options for each field and select the relevant information.
-4.  Double-check your entries for accuracy and completeness.
-
-Now, here is the help guide for the "dealer_meeting_travel_plan" form in Markdown format:
-
-# dealer_meeting_travel_plan - Help Guide
 ## Purpose
+This form captures the full travel arrangement for a dealer attending an upcoming dealer meeting, so coordinators can approve costs and prepare logistics in one place. It is filled out by the attending dealer or their assistant and reviewed by the assigned coordinator. It records departure details, travel method and cost, meeting schedule and location, and hotel arrangements including meals and parking.
+
 ## How To Complete This Form
+1. Enter the meeting name, date, location, and start and end times first.
+2. Add your departure date and time, how you are traveling, and expected arrival.
+3. Estimate your travel cost and pick the currency; use Other Currency for codes not listed.
+4. If you are staying overnight, complete the hotel section, including meals and parking.
+
 ## Field-by-Field Explanation
-## Tips
 
-### Field-by-Field Explanation
+* **Departure Date** (`travel_date`, date, required): The day you leave for the meeting.
+* **Departure Time** (`travel_time`, time, not required): The time you plan to leave.
+* **Meeting Name** (`meeting_name`, text, required): Official name of the dealer meeting so plans are matched to the right event.
+* **Travel Method** (`travel_method`, select_multiple, not required): How you are getting there — drive, fly, train, or other. Select all that apply.
+* **Travel Distance (Miles)** (`travel_distance`, number, not required): One-way distance in miles, used for mileage reimbursement checks.
+* **Travel Duration (Hours)** (`travel_duration`, number, not required): Total door-to-door travel time in hours.
+* **Arrival Time** (`arrival_time`, time, not required): When you expect to reach the meeting city or venue.
+* **Meeting Location** (`meeting_location`, text, required): Venue name and street address.
+* **Meeting Date** (`meeting_date`, date, required): The date the meeting takes place.
+* **Meeting Start Time** (`meeting_start_time`, time, not required): When the meeting begins at the venue.
+* **Meeting End Time** (`meeting_end_time`, time, not required): When the meeting is scheduled to finish.
+* **Meeting Duration (Hours)** (`meeting_duration`, number, not required): Total length of the meeting in hours.
+* **Estimated Travel Cost** (`travel_cost`, number, not required): Total expected transport cost, entered in the currency chosen below.
+* **Travel Cost Currency** (`travel_cost_currency`, select_one, not required): Currency for the cost above — USD, EUR, JPY, CNY, or Other.
+* **Other Currency** (`travel_cost_other_currency`, text, not required): If you selected Other, enter the three-letter currency code.
+* **Hotel Name** (`hotel_name`, text, not required): Hotel where you will stay, if the trip includes an overnight.
+* **Hotel Location** (`hotel_location`, text, not required): City and address of the hotel.
+* **Room Service Needed** (`room_service`, select_one, not required): Whether you will need room service during your stay.
+* **Meals Included With Stay** (`meal_inclusion`, select_multiple, not required): Meals covered by your hotel rate or meeting package, if any.
+* **Parking Arrangement** (`parking_info`, select_multiple, not required): Parking planned at the venue or hotel — valet, self park, public parking, or none needed.
+* **Meeting Floor** (`meeting_floor`, select_multiple, not required): Floor where the meeting room is located.
+* **Other Floor Detail** (`meeting_floor_other`, text, not required): If you selected Other, the floor or room location.
+* **Room Service Notes** (`room_service_info`, text, not required): Dietary needs or preferred delivery times for room service.
+* **Additional Comments** (`comments`, text, not required): Anything else organizers should know about your trip.
+* **Assigned Coordinator** (`assigned_to`, text, not required): Staff member responsible for finalizing this plan.
 
-* **Travel Date** (`1`, `date`, required/optional): Enter the travel date for the meeting.
-* **Travel Time** (`2`, `time`, required/optional): Enter the travel time for the meeting.
-* **Meeting Name** (`3`, `text`, required/optional): Enter the name of the meeting.
-* **Travel Method** (`4`, `select_multiple`, required/optional): Choose one or more methods of travel (e.g., Drive, Fly, Train).
-* **Travel Distance** (`5`, `number`, required/optional): Enter the distance traveled for the meeting.
-* **Travel Duration** (`6`, `number`, required/optional): Enter the duration of the travel for the meeting.
-* **Arrival Time** (`7`, `time`, required/optional): Enter the arrival time for the meeting.
-* **Meeting Location** (`8`, `text`, required/optional): Enter the location of the meeting.
-* **Meeting Date** (`9`, `date`, required/optional): Enter the date of the meeting.
-* **Meeting Start Time** (`10`, `time`, required/optional): Enter the start time of the meeting.
-* **Meeting End Time** (`11`, `time`, required/optional): Enter the end time of the meeting.
-* **Meeting Duration** (`12`, `number`, required/optional): Enter the duration of the meeting.
-* **Travel Cost** (`13`, `number`, required/optional): Enter the cost of travel for the meeting.
-* **Travel Cost Currency** (`14`, `select_one`, required/optional): Choose the currency of the travel cost (e.g., USD, EUR, JPY, CNY).
-* **Travel Cost Other Currency** (`15`, `text`, required/optional): If the travel cost is in a different currency, enter it here.
-* **Hotel Name** (`16`, `text`, required/optional): Enter the name of the hotel where the meeting took place.
-* **Hotel Location** (`17`, `text`, required/optional): Enter the location of the hotel where the meeting took place.
-* **Room Service** (`18`, `select_multiple`, required/optional): Choose whether room service was provided (e.g., Yes, None).
-* **Meal Inclusion** (`19`, `select_multiple`, required/optional): Choose the meals included in the meeting (e.g., Breakfast, Lunch, Dinner).
-* **Parking Info** (`20`, `select_multiple`, required/optional): Choose the parking information (e.g., Valet, Self Park, Public Parking).
-* **Meeting Floor** (`21`, `select_multiple`, required/optional): Choose the floor of the meeting (e.g., First, Second, Other).
-* **Meeting Floor Other** (`22`, `text`, required/optional): If the meeting floor is other, enter it here.
-* **Room Service Info** (`23`, `text`, required/optional): Enter any additional information about the room service.
-* **Comments** (`24`, `text`, required/optional): Enter any comments about the meeting.
-* **Assigned To** (`25`, `text`, required/optional): Enter the person assigned to the meeting.
-
-### Tips
-
-* Review each field carefully to ensure accuracy and completeness.
-* Use the correct format for date and time fields.
-* Choose the correct options for select fields.
-* Double-check your entries for consistency and relevance.
+## Before Publishing
+This form plans and documents a trip; it does not book flights, rooms, or ground transport, and submitting it is not an approval to spend. State clearly whether estimated costs must match your travel and expense policy before the coordinator signs off, and customize the currency list to the markets your dealers actually cover. If your meetings are always at one venue, pre-fill the location and floor fields to reduce errors. Keep completed plans with expense reports so approvers can compare estimates against actual receipts.

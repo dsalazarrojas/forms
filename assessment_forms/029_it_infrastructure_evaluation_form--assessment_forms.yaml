@@ -1,215 +1,166 @@
 inputSchema:
   type: object
   properties:
-    title: it_infrastructure_evaluation_form
+    title: IT Infrastructure Evaluation Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Your name, as the person completing the evaluation.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: evaluation_date
+      label: Evaluation Date
+      hint: The date this evaluation is completed.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: organization
+      label: Organization or Department
+      hint: The organization or department whose infrastructure is being evaluated.
+      type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
       name: team_size
-      label: Team Size
-      hint: null
+      label: IT Team Size
+      hint: Approximate number of IT staff supporting the infrastructure.
       type: number
       options: []
       required: false
-    - id: 3
+    - id: 5
       name: team_distribution
       label: Team Distribution
-      hint: null
+      hint: How the IT team is spread across locations.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: team_location
-      label: Team Location
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: infrastructure_type
-      label: Infrastructure Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - All in One Location
+      - Multiple Locations
+      - Mostly Remote
+      - Hybrid
       required: false
     - id: 6
-      name: infrastructure_status
-      label: Infrastructure Status
-      hint: null
+      name: infrastructure_type
+      label: Infrastructure Type
+      hint: Select all types of infrastructure in use.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - On-Premises Servers
+      - Cloud Infrastructure (IaaS)
+      - Cloud Applications (SaaS)
+      - Networking and Firewalls
+      - Virtualization
+      - Storage and Backups
+      - End-User Devices
+      - Other
       required: false
     - id: 7
       name: technology_stack
       label: Technology Stack
-      hint: null
+      hint: The main platforms, operating systems, and tools in use.
       type: text
       options: []
       required: false
     - id: 8
-      name: security_standards
-      label: Security Standards
-      hint: null
-      type: select_multiple
+      name: infrastructure_status
+      label: Infrastructure Health
+      hint: Your overall assessment of the infrastructure's current health.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Healthy
+      - Mostly Healthy
+      - Needs Attention
+      - Critical Issues
       required: false
     - id: 9
-      name: backup_strategy
-      label: Backup Strategy
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: disaster_recovery
-      label: Disaster Recovery
-      hint: null
+      name: security_standards
+      label: Security Measures in Place
+      hint: Select all security measures currently applied.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Firewalls
+      - Endpoint Protection
+      - Multi-Factor Authentication
+      - Access Control
+      - Security Monitoring
+      - Patch Management
+      - Data Encryption
+      - None
       required: false
-    - id: 11
-      name: infrastructure_change
-      label: Infrastructure Change
-      hint: null
+    - id: 10
+      name: backup_strategy
+      label: Backup Strategy
+      hint: How the infrastructure is currently backed up.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Cloud Backups
+      - On-Premises Backups
+      - Hybrid (Cloud and On-Premises)
+      - No Formal Backup Strategy
+      required: false
+    - id: 11
+      name: disaster_recovery
+      label: Disaster Recovery Plan
+      hint: The current state of the disaster recovery plan.
+      type: select_one
+      options:
+      - In Place and Tested
+      - In Place but Not Tested
+      - In Development
+      - None
       required: false
     - id: 12
-      name: infrastructure_cost
-      label: Infrastructure Cost
-      hint: null
-      type: number
-      options: []
+      name: recent_changes
+      label: Recent Infrastructure Changes
+      hint: Whether significant infrastructure changes happened in the last six months.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - 'Unsure'
       required: false
     - id: 13
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: change_details
+      label: Change Details
+      hint: Describe the recent changes, if any.
+      type: text
       options: []
       required: false
     - id: 14
-      name: submission
-      label: Submission
-      hint: null
-      type: date
+      name: monthly_cost
+      label: Monthly Infrastructure Cost
+      hint: Approximate monthly cost of infrastructure, if known.
+      type: number
       options: []
       required: false
     - id: 15
-      name: evaluation_date
-      label: Evaluation Date
-      hint: null
-      type: date
+      name: identified_issues
+      label: Identified Issues
+      hint: Any problems, risks, or bottlenecks you observed.
+      type: text
       options: []
       required: false
     - id: 16
-      name: submit
-      label: Submit
-      hint: null
+      name: recommendations
+      label: Recommended Improvements
+      hint: Suggested actions to improve the infrastructure.
       type: text
       options: []
       required: false
     - id: 17
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: next_evaluation
+      label: Next Evaluation Date
+      hint: When the next evaluation is scheduled, if planned.
+      type: date
+      options: []
       required: false
     - id: 18
-      name: assigned_by
-      label: Assigned By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: evaluation_status
-      label: Evaluation Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: evaluation_comments
-      label: Evaluation Comments
-      hint: null
-      type: note
+      name: comments
+      label: Additional Comments
+      hint: Anything else relevant to the evaluation.
+      type: text
       options: []
-      required: false
-    - id: 22
-      name: evaluation_date
-      label: Evaluation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: next_evaluation
-      label: Next Evaluation
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: last_evaluation
-      label: Last Evaluation
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: evaluation_frequency
-      label: Evaluation Frequency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

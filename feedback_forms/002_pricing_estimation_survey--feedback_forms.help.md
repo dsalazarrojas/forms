@@ -1,40 +1,31 @@
-# pricing_estimation_survey - Help Guide
+# Pricing Estimation Survey - Help Guide
 ## Purpose
-The "pricing_estimation_survey" form is designed to collect user feedback on pricing-related topics, helping us understand your perceptions and improve our pricing strategies.
+The Pricing Estimation Survey collects customer views about whether a product or service is priced fairly. It asks for an overall rating, a comparison of the price against perceived value, and the dollar ranges a respondent would find acceptable. The results help the product and marketing teams understand current willingness to pay before adjusting pricing or planning discount structures.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Please answer the questions honestly and accurately based on your experience.
-2. Make sure to rate each section honestly and accurately.
+1. Rate the current price overall and how it matches the value you receive.
+2. Tell us how the price compares to what you expected.
+3. Optionally enter the lowest and highest prices you would find acceptable.
+4. Tell us whether you would purchase at the current price.
+5. Optionally answer the likelihood and price-sensitivity questions.
+6. Add any open comments you have and click "Submit".
 
 ## Field-by-Field Explanation
-* **Customer Rating** (`customer_rating`, Number): Rate your overall rating of our pricing.
-* **Price Range** (`price_range`, Text): Provide your estimated price range for the product/service.
-* **Rating Scale** (`rating_scale`, Select One): Choose how you perceive our pricing scale: Good or Fair.
-* **Price Point** (`price_point`, Number): Enter your estimated price point for the product/service.
-* **Rating Scale Point** (`rating_scale_point`, Select Multiple): Choose the scales that apply to your rating of our pricing: Good, Fair, or other options.
-* **Price Scale** (`price_scale`, Select Multiple): Choose whether our price is Yes or No.
-* **Price Range Point** (`price_range_point`, Text): Provide additional information on your price range.
-* **Rating Scale Point** (`rating_scale_point`, Select One): Choose the scale that best describes your rating of our pricing.
-* **Price Point Scale** (`price_point_scale`, Select One): Choose Yes or No for our price point.
-* **Submit Button 1** (`submit_button`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 2** (`submit_button_2`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 3** (`submit_button_3`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 4** (`submit_button_4`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 5** (`submit_button_5`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 6** (`submit_button_6`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 7** (`submit_button_7`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 8** (`submit_button_8`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 9** (`submit_button_9`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 10** (`submit_button_10`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 11** (`submit_button_11`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 12** (`submit_button_12`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 13** (`submit_button_13`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 14** (`submit_button_14`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 15** (`submit_button_15`, Select Multiple): Choose Yes or No for submitting your feedback.
-* **Submit Button 16** (`submit_button_16`, Select Multiple): Choose Yes or No for submitting your feedback.
+- **How do you rate the current price overall?** (select_one, required): Your general feeling about the price, from Very Reasonable to Very Expensive.
+- **How well does the price match the value you receive?** (select_one, required): Whether the price is fair relative to the quality you get.
+- **How does the price compare to what you expected?** (select_one, required): Shows whether the price matched your expectation.
+- **Lowest Price You Would Find Acceptable** (number, optional): The minimum fair price you would accept, used to bound the estimated range.
+- **Highest Price You Would Accept** (number, optional): The maximum you would still consider paying.
+- **Would you purchase or renew at the current price?** (select_one, required): Measures real demand at today's price.
+- **How likely are you to buy again?** (select_one, optional): A 1–5 likelihood rating for repeat purchases.
+- **How strongly does price affect your choice?** (select_one, required): How much price drives your buying decision.
+- **What would make the price feel fairer to you?** (text, optional): Open text about packaging, tiers, or discounts you would consider fair.
+- **Any Other Comments?** (text, optional): Anything else you'd like to share about pricing.
+- **What best describes how you use this product?** (select_one, optional): Personal versus business use helps interpretation.
+- **Thank You for Your Feedback** (note): Closing note confirming the survey has been completed.
 
-## Tips
-- Please be honest and accurate in your ratings.
-- Make sure to review each section carefully before submitting your feedback.
+## Before Publishing
+- Decide which product or product tier the survey refers to before you distribute it, and mention the product in your invitation so answers are not mixed between different pricing questions.
+- Consider a pilot launch to confirm the acceptable-price ranges make sense, before using the results to set pricing.
+- If you present the survey in multiple currencies, pick one and state it; otherwise the price ranges may be interpreted inconsistently.
+- Be transparent that this is an opinion survey, not a promise. Do not present results as a price commitment to customers.

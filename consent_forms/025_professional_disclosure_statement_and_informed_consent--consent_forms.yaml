@@ -12,82 +12,77 @@
 inputSchema:
   type: object
   properties:
-    title: professional disclosure statement and informed consent
+    title: Professional Disclosure and Informed Consent
     pages:
     - id: 1
       name: patient_name
-      label: Patient Name
-      hint: null
+      label: Patient name
+      hint: Enter the patient's full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: healthcare_provider_name
-      label: Healthcare Provider Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: date_of_birth
-      label: Date of Birth
-      hint: null
+      label: Patient date of birth
+      hint: Select the patient's date of birth.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: date_of_service
-      label: Date of Service
-      hint: null
+      label: Date of service
+      hint: Select the date of the consultation or service covered by this consent.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: provider_name
+      label: Healthcare provider name
+      hint: Enter the name of the healthcare provider.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: patient_signature
-      label: Patient Signature
-      hint: null
+      name: provider_title
+      label: Healthcare provider title
+      hint: Enter the provider's professional title or role.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: healthcare_provider_name
-      label: Healthcare Provider Signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_acknowledged
+      label: I have read the disclosure and consent to the services described
+      hint: Choose Yes only if you have read the disclosure and had your questions answered.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
-      name: healthcare_provider_title
-      label: Healthcare Provider Title
-      hint: null
+      name: patient_signature
+      label: Patient signature
+      hint: Type the patient's full name to sign.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: date
-      label: Date
-      hint: null
+      name: signature_date
+      label: Signature date
+      hint: Select the date the patient signed this form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: patient_name_check
-      label: Patient Name Check
-      hint: null
+      name: provider_signature
+      label: Healthcare provider signature
+      hint: Type the provider's full name to confirm the disclosure was reviewed with the patient.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: healthcare_provider_title_check
-      label: Healthcare Provider Title Check
-      hint: null
-      type: text
+      name: provider_signature_date
+      label: Provider signature date
+      hint: Select the date the provider signed this form.
+      type: date
       options: []
-      required: false
-    - id: 11
-      name: date_of_birth_check
-      label: Date of Birth Check
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

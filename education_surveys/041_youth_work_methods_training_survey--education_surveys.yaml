@@ -5,111 +5,77 @@ inputSchema:
     pages:
     - id: 1
       name: form_title
-      label: Youth Work Methods Training Survey Form helps youth-serving organizations
-        and trainers collect participant feedback, measure satisfaction, and gather
-        suggestions after youth work methods training sessions.
-      hint: null
+      label: About This Survey
+      hint: This survey collects feedback from participants after a youth work methods training session.
       type: note
       options: []
       required: false
     - id: 2
       name: form_description
       label: What is the youth work training session that this form refers to?
-      hint: null
+      hint: Enter the title of the training session you attended so your feedback can be matched to the right session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: training_session_date
       label: Training Session Date
-      hint: null
+      hint: Select the date the training session took place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Optional. Enter your full name if you are comfortable being identified; leave this blank to stay anonymous.
       type: text
       options: []
       required: false
     - id: 5
       name: organization
       label: Organization
-      hint: null
+      hint: Optional. Enter the organization you work with or represent.
       type: text
       options: []
       required: false
     - id: 6
       name: role
       label: Role
-      hint: null
+      hint: Optional. Enter your role, for example youth worker, coordinator, or trainer.
       type: text
       options: []
       required: false
     - id: 7
       name: session_notes
       label: Session Notes
-      hint: null
-      type: note
+      hint: Optional. Add any notes about the session or your experience during the training.
+      type: text
       options: []
       required: false
     - id: 8
       name: session_satisfaction
       label: How satisfied were you with the training session?
-      hint: null
+      hint: Choose the option that best reflects your overall satisfaction with the session.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 9
       name: suggestions
       label: Do you have any suggestions for improving the youth work methods training
         program?
-      hint: null
+      hint: Optional. Share suggestions for improving the youth work methods training program.
       type: text
       options: []
       required: false
     - id: 10
       name: participant_email
       label: Participant Email
-      hint: null
+      hint: Optional. Enter your email address if you would like to receive a summary or follow-up.
       type: email
-      options: []
-      required: false
-    - id: 11
-      name: form_category
-      label: Form Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: form_category
-      label: Form Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submitted_by
-      label: Submitted by
-      hint: null
-      type: text
       options: []
       required: false

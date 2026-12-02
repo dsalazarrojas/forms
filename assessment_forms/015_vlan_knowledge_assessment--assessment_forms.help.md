@@ -1,32 +1,27 @@
-<thinking>
+# VLAN Knowledge Assessment - Help Guide
 
-## vlan_knowledge_assessment - Help Guide
-
-To create a thorough VLAN knowledge assessment, follow this guide carefully.
+## Purpose
+This assessment tests a network administrator's or engineering trainee's understanding of VLAN concepts, from the purpose of VLANs to trunking and tagging. Trainers use the score to see how ready an engineer is to configure VLANs on real network equipment. The form collects the participant's identity plus their answers on core VLAN topics and their self-assessed confidence.
 
 ## How To Complete This Form
-
-1. Review the form carefully and answer all the required questions.
-2. For each question, choose the most accurate answer based on your knowledge.
-3. If you're unsure about a question, consider seeking clarification or additional resources.
-4. Double-check your answers before submitting.
+1. Enter your name and work email so your results can be matched to your record.
+2. Answer each multiple-choice question by selecting the single best option - there are no trick questions, and each has one correct answer.
+3. Rate your hands-on confidence with configuration at the "How comfortable are you configuring VLANs end to end?" field.
+4. Add optional notes about your experience, then submit.
+5. Take the assessment honestly and without reference material until you are done, since it measures your current knowledge rather than search skill.
 
 ## Field-by-Field Explanation
+* **Participant Name** (`participant_name`, `text`, required): Your name for the results record.
+* **Participant Email** (`participant_email`, `email`, required): Where results and follow-up can be sent.
+* **What is the primary purpose of a VLAN?** (`vlan_purpose`, `select_one`, required): Tests understanding of logical segmentation of broadcast domains.
+* **How is a VLAN different from a LAN?** (`vlan_lan_difference`, `select_one`, required): Distinguishes logical grouping of devices from physical network boundaries.
+* **Which of these is a benefit of using VLANs?** (`vlan_benefits`, `select_one`, required): Checks that you can identify what VLANs actually improve.
+* **What is the purpose of VLAN trunking?** (`vlan_trunking`, `select_one`, required): Confirms knowledge of carrying multiple VLANs over one link.
+* **Which protocol is used to tag frames as belonging to a VLAN?** (`vlan_tagging`, `select_one`, required): Tests recognition of IEEE 802.1Q.
+* **Which VLAN is normally the default management VLAN on many switches?** (`vlan_default_management`, `select_one`, required): Checks the common default management VLAN.
+* **How comfortable are you configuring VLANs end to end?** (`config_confidence`, `select_one`, required): Self-assessment of hands-on configuration comfort.
+* **Assessment Notes** (`assessment_notes`, `text`, optional): Context on your networking experience or any question you were unsure about.
+* **Additional Comments** (`additional_comments`, `text`, optional): Anything else to share with the trainer.
 
-* **What is the main purpose of VLAN configuration?** (`configuration_questions`, select_one): This question assesses your understanding of the primary function of VLANs.
-* **Network topology** (`network_topology`, text): Describe your knowledge of network topologies, including their benefits and challenges.
-* **VLAN setup** (`vlan_setup`, select_one): Choose the correct method for setting up a new VLAN in your network.
-* **Assessment results** (`assessment_results`, select_multiple): Indicate your confidence level in your VLAN knowledge, with options "Pass" or "Fail".
-* **Network issues** (`network_issues`, text): Describe any network-related problems you've encountered or expect to encounter.
-* **Additional comments** (`additional_comments`, text): Provide any extra information or thoughts about VLANs that are relevant to your assessment.
-* **Readiness** (`readiness`, select_one): Evaluate your readiness to implement VLANs in your network.
-* **Comments** (`network_comments`, text): Share any comments or observations about network-related topics.
-* **VLAN comments** (`vlan_knowledge_comments`, text): Discuss your thoughts and insights about VLANs.
-* **Config Comments** (`config_comments`, text): Share any thoughts or insights about network configuration.
-* **VLAN setup comments** (`vlan_setup_comments`, text): Discuss your experiences and insights about VLAN setup.
-* **Network topology comments** (`network_topo_comments`, text): Share your thoughts and insights about network topologies.
-* **Additional comments 2** (`additional_comments_2`, text): Provide extra information or thoughts about VLANs.
-* **Readiness comments** (`readiness_comments`, text): Share your reflections on your readiness to implement VLANs.
-* **Knowledge questions** (`knowledge_questions`, text): Ask or discuss any questions related to VLANs or network topology.
-
-This form is designed to evaluate your knowledge and understanding of VLANs. Please answer all questions honestly and provide thorough explanations where required.
+## Before Publishing
+Review the answer key before publishing to make sure only one option is definitively correct for each question, and adjust wording if your switches or vendor use different defaults, especially for the management-VLAN question. Decide how the assessment results are graded, who can see scores, and how long the answers and participant emails are retained. If the assessment is used for training or certification decisions, set a passing threshold in advance and share it. Avoid giving the impression that passing guarantees the participant is qualified to configure production networks unsupervised - treat it as a knowledge check only.

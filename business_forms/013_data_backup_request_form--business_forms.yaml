@@ -1,212 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: data_backup_request_form
+    title: Data Backup Request Form
     pages:
     - id: 1
-      name: request_frequency
-      label: backup_frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: intro_note
+      label: Data Backup Request
+      hint: Use this form to request a backup of business data. Requests are reviewed by the data management team and handled according to retention and availability schedules.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: data_needs
-      label: data_needs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: data_location
-      label: data_location
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as the person submitting this request.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where confirmation and delivery details should be sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: request_type
-      label: request_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number where the backup team can reach you about this request.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: backup_schedule
-      label: backup_schedule
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: contact_name
-      label: contact_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
       name: request_date
-      label: request_date
-      hint: null
+      label: Request Date
+      hint: This field shows when you are submitting the request. Update it if you are filing on behalf of a future date.
       type: date
       options: []
-      required: false
-    - id: 10
-      name: backup_frequency_1
-      label: weekly
-      hint: null
+      required: true
+    - id: 6
+      name: request_type
+      label: Request Type
+      hint: Choose whether this is a one-time backup, a scheduled recurring backup, or a restore from an existing backup.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - One-Time Backup
+      - Recurring Scheduled Backup
+      - Restore from Backup
+      - Backup Verification Check
+      required: true
+    - id: 7
+      name: data_location
+      label: Where Is the Data Stored?
+      hint: Describe where the data lives today, such as a server name, shared drive path, database, or cloud service.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: data_needs
+      label: What Data Needs to Be Backed Up?
+      hint: List the systems, folders, databases, or datasets to include. Be specific so the correct data is captured.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: backup_frequency
+      label: Backup Frequency
+      hint: For recurring requests, select how often the backup should run. Choose Not Applicable for one-time requests.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Not Applicable — One Time Only
+      required: true
+    - id: 10
+      name: backup_schedule
+      label: Preferred Backup Window
+      hint: Select a preferred time window for the backup to run. Production impact will be considered when scheduling.
+      type: select_one
+      options:
+      - Overnight (00:00–06:00)
+      - Business Hours
+      - Weekend Only
+      - No Preference
       required: false
     - id: 11
-      name: backup_frequency_2
-      label: monthly
-      hint: null
+      name: retention_requirement
+      label: Retention Requirement
+      hint: Indicate how long the backup should be retained, if you have a requirement. Otherwise choose Standard Policy.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Standard Policy
+      - 30 Days
+      - 90 Days
+      - 1 Year
+      - Longer Than 1 Year — Specify in Notes
       required: false
     - id: 12
-      name: backup_frequency_3
-      label: yearly
-      hint: null
+      name: urgency
+      label: Urgency
+      hint: Select the priority of this request. Urgent requests should also be raised directly with the backup team.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Routine
+      - High — Needed Within 48 Hours
+      - Urgent — Immediate Risk or Incident
+      required: true
     - id: 13
-      name: data_needs_1
-      label: data_location_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: data_needs_2
-      label: data_location_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: data_needs_3
-      label: data_location_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: data_needs_4
-      label: data_location_4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: backup_type_1
-      label: backup_type_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: backup_type_2
-      label: backup_type_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: backup_type_3
-      label: backup_type_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: backup_schedule_1
-      label: schedule_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: backup_schedule_2
-      label: schedule_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: contact_name_1
-      label: contact_name_1
-      hint: null
+      name: additional_notes
+      label: Additional Details
+      hint: Include any context such as project name, ticket reference, data sensitivity, or special handling instructions.
       type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_email_1
-      label: contact_email_1
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: contact_phone_1
-      label: contact_phone_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: request_date_1
-      label: request_date_1
-      hint: null
-      type: date
       options: []
       required: false

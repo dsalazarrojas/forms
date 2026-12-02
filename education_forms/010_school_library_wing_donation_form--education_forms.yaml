@@ -1,172 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: school_library_wing_donation_form
+    title: School Library Wing Donation Form
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: donor_name
-      label: Donor Name
-      hint: null
+      label: Full Name
+      hint: Enter your name as you would like it to appear on the donation receipt.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: donor_email
+      label: Email Address
+      hint: Enter your email so we can send your receipt and project updates.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: title
-      label: Title
-      hint: null
+      name: donor_phone
+      label: Phone Number
+      hint: Enter a phone number in case the school needs to contact you about your donation.
       type: text
       options: []
       required: false
     - id: 4
-      name: name
-      label: Name of Donor
-      hint: null
+      name: donor_address
+      label: Mailing Address
+      hint: Enter your mailing address if you would like a printed acknowledgment letter.
       type: text
       options: []
       required: false
     - id: 5
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
+      name: donation_amount
+      label: Donation Amount
+      hint: Enter the amount you are donating in your local currency.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: donation_frequency
+      label: Donation Frequency
+      hint: Select whether this is a one-time gift or a recurring donation.
+      type: select_one
+      options:
+      - One-time donation
+      - Monthly
+      - Quarterly
+      - Annual
+      required: true
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: recognition_preference
+      label: Recognition Preference
+      hint: Select how you would like your donation to be recognized.
+      type: select_one
+      options:
+      - Publicly recognize my donation
+      - Recognize my donation anonymously
+      - No recognition
+      required: true
     - id: 8
-      name: donor_address
-      label: Donor Address
-      hint: null
+      name: recognition_notes
+      label: Recognition Details
+      hint: Tell us how you would like to be recognized, for example on a plaque or in the school newsletter.
       type: text
       options: []
       required: false
     - id: 9
-      name: school_address
-      label: School Address
-      hint: null
+      name: dedication
+      label: Dedication
+      hint: Enter the name of a person or group you would like the donation to honor, if any.
       type: text
       options: []
       required: false
     - id: 10
-      name: project_name
-      label: Project Name
-      hint: null
+      name: school_name
+      label: School Name
+      hint: Enter the name of the school the library wing belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: project_description
-      label: Project Description
-      hint: null
+      name: school_district
+      label: School District
+      hint: Enter the school district if you know it.
       type: text
       options: []
       required: false
     - id: 12
-      name: donor_recognition
-      label: Donor Recognition
-      hint: null
+      name: designated_project
+      label: Designated Project
+      hint: Select how you would like your donation to be used.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Library wing construction
+      - Library books and resources
+      - Library technology
+      - Where it is needed most
+      required: true
     - id: 13
-      name: recognition_level
-      label: Recognition Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: false
-    - id: 14
-      name: project_update
-      label: Project Update
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 16
-      name: donation_amount
-      label: Donation Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: school_district
-      label: School District
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: school_city
-      label: School City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: school_zip
-      label: School Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: school_country
-      label: School Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: school_state
-      label: School State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: school_region
-      label: School Region
-      hint: null
+      name: comments
+      label: Comments or Questions
+      hint: Add any questions or notes for the school's fundraising team.
       type: text
       options: []
       required: false

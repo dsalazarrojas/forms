@@ -1,198 +1,180 @@
 inputSchema:
   type: object
   properties:
-    title: inventory_management_contract_form
+    title: Inventory Management Contract Form
     pages:
     - id: 1
-      name: first_page
-      label: First
-      hint: null
+      name: contract_title
+      label: Contract Title
+      hint: Enter a short descriptive title for this contract, such as the customer name and service period.
       type: text
       options: []
       required: true
     - id: 2
       name: inventory_info
-      label: inventory_info
-      hint: null
+      label: Inventory Information
+      hint: List the inventory items and quantities covered by this contract.
       type: text
       options: []
       required: true
     - id: 3
       name: inventory_location
-      label: inventory_location
-      hint: null
+      label: Inventory Location
+      hint: Select every location where the managed inventory is stored or used.
       type: select_multiple
-      options:
-      - '123'
-      - '456'
-      - '789'
+      options: [Warehouse A, Warehouse B, Distribution Center, Retail Storefront, Off-site Storage]
       required: true
     - id: 4
       name: start_date
-      label: start_date
-      hint: null
+      label: Contract Start Date
+      hint: Enter the date this contract goes into effect.
       type: date
       options: []
       required: true
     - id: 5
       name: end_date
-      label: end_date
-      hint: null
+      label: Contract End Date
+      hint: Enter the date this contract ends.
       type: date
       options: []
       required: true
     - id: 6
-      name: delivery_info
-      label: delivery_info
-      hint: null
+      name: delivery_requirements
+      label: Delivery Requirements
+      hint: Describe any special requirements for delivering or receiving the inventory.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
       name: customer_signature
-      label: customer_signature
-      hint: null
-      type: note
+      label: Customer Signature
+      hint: Type or sign your full legal name to accept the contract terms.
+      type: text
       options: []
       required: true
     - id: 8
       name: customer_info
-      label: customer_info
-      hint: null
+      label: Customer Type
+      hint: Select the type of customer entering this contract.
       type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      options: [Individual, Small Business, Corporation, Government Agency, Non-profit]
       required: true
     - id: 9
       name: contractor_signature
-      label: contractor_signature
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      label: Contractor Signature
+      hint: Type or sign your full legal name as the contractor to confirm the agreement.
+      type: text
+      options: []
       required: true
     - id: 10
       name: delivery_address
-      label: delivery_address
-      hint: null
+      label: Delivery Address
+      hint: Enter the street address where the inventory will be delivered.
       type: text
       options: []
       required: true
     - id: 11
       name: delivery_method
-      label: delivery_method
-      hint: null
+      label: Delivery Method
+      hint: Select how the inventory will be delivered.
       type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      options: [Truck, Rail, Air Freight, Third-party Courier, Customer Pickup]
       required: true
     - id: 12
-      name: delivery_info
-      label: delivery_info
-      hint: null
+      name: delivery_conditions
+      label: Delivery Conditions
+      hint: Select any conditions that apply to the inventory during delivery.
       type: select_multiple
-      options:
-      - '123'
-      - '456'
-      - '789'
-      required: true
+      options: [Fragile, Temperature-sensitive, Oversized, Hazardous, Standard handling]
+      required: false
     - id: 13
       name: contract_terms
-      label: contract_terms
-      hint: null
+      label: Contract Terms
+      hint: Enter or paste the full terms and conditions of this contract.
       type: text
       options: []
       required: true
     - id: 14
       name: contract_date
-      label: contract_date
-      hint: null
+      label: Contract Date
+      hint: Enter the date this contract was signed.
       type: date
       options: []
       required: true
     - id: 15
       name: payment_terms
-      label: payment_terms
-      hint: null
+      label: Payment Terms
+      hint: Describe how and when the contractor will be paid.
       type: text
       options: []
       required: true
     - id: 16
       name: payment_info
-      label: payment_info
-      hint: null
+      label: Payment Information
+      hint: Enter payment details such as rates, fees, or invoicing instructions.
       type: text
       options: []
-      required: true
+      required: false
     - id: 17
       name: contract_duration
-      label: contract_duration
-      hint: null
+      label: Contract Duration
+      hint: Enter the length of the contract, such as 12 months or "until project completion".
       type: text
       options: []
       required: true
     - id: 18
       name: contract_status
-      label: contract_status
-      hint: null
+      label: Contract Status
+      hint: Select the current status of this contract.
       type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      options: [Draft, Pending Signature, Active, Completed, Terminated]
       required: true
     - id: 19
       name: contract_notes
-      label: contract_notes
-      hint: null
+      label: Contract Notes
+      hint: Add any additional notes about the contract.
       type: text
       options: []
-      required: true
+      required: false
     - id: 20
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Customer Name
+      hint: Enter the full legal name of the customer or their company.
       type: text
       options: []
       required: true
     - id: 21
       name: customer_email
-      label: customer_email
-      hint: null
+      label: Customer Email
+      hint: Enter the email address where the customer can be reached.
       type: email
       options: []
       required: true
     - id: 22
       name: customer_phone
-      label: customer_phone
-      hint: null
+      label: Customer Phone
+      hint: Enter the customer's phone number.
       type: text
       options: []
       required: true
     - id: 23
       name: customer_address
-      label: customer_address
-      hint: null
+      label: Customer Address
+      hint: Enter the customer's billing or mailing address.
       type: text
       options: []
       required: true
     - id: 24
       name: contractor_name
-      label: contractor_name
-      hint: null
+      label: Contractor Name
+      hint: Enter your full legal name or your company name as the contractor.
       type: text
       options: []
       required: true
     - id: 25
       name: contractor_info
-      label: contractor_info
-      hint: null
+      label: Contractor Information
+      hint: Enter any additional details about the contractor, such as a license number or tax ID.
       type: text
       options: []
-      required: true
+      required: false

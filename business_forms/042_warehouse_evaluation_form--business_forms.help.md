@@ -1,29 +1,42 @@
-# warehouse_evaluation_form - Help Guide
+# Warehouse Service Evaluation Form
+
 ## Purpose
-The warehouse_evaluation_form is designed to gather feedback from customers about the quality of the warehouse services.
+
+This form collects post-visit feedback about a warehouse's service and facility condition. It is used by customers, vendors, or internal staff who recently interacted with the warehouse to rate staff helpfulness, timeliness, and overall service and to flag condition or safety observations. Operations managers use the responses to track service quality and prioritize improvements.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Rate the service you received by selecting one of the options on the first page.
-2. Provide your thoughts on the quality of service in the comments section.
-3. Select how you got to the warehouse from the options provided.
-4. Add any additional comments or feedback you'd like to share.
-5. Enter your email address and phone number for contact information.
+1. Enter your name, email, and optional phone number and identify the warehouse location and visit date.
+2. Rate overall service, service quality, staff helpfulness, and timeliness using the scale provided.
+3. Check all warehouse condition items that applied and describe what went well or could be improved.
+4. Indicate whether you would recommend the warehouse and whether we may contact you about your feedback.
 
 ## Field-by-Field Explanation
 
-* **rate_warehouse_services** (`rate_warehouse_services`, select_one, optional): Rate the service you received by selecting one of the three options: 1, 2, or 3.
-* **how_good_was_service** (`service_quality`, number, optional): Provide a numeric rating of the service quality, with higher numbers indicating better service.
-* **what_was_warehouse_condition** (`warehouse_condition`, select_multiple, optional): Select all that apply to describe the condition of the warehouse.
-* **comments** (`comment_section`, text, optional): Share your thoughts and feedback about the service you received.
-* **how_did_you_get_here** (`contact_info`, select_one, optional): Select how you got to the warehouse, or choose "Other" and provide a description.
-* **additional_comments** (`additional_comments`, note, optional): Add any additional feedback or comments you'd like to share.
-* **email** (`email`, email, optional): Enter your email address so we can follow up with you.
-* **phone** (`phone`, text, optional): Enter your phone number for contact purposes.
-* **rate_services_again** (`rating_2`, select_one, optional): Rate the service again, selecting one of the three options.
+* **Your Full Name** — Your full name. Required.
+* **Email Address** — Email for follow-up about your feedback. Required.
+* **Phone Number** — Optional phone for follow-up.
+* **Warehouse Location** — Warehouse name or address you are evaluating. Required.
+* **Date of Visit** — Date you visited or received service. Required, date.
+* **Overall Service Rating** — Excellent to Poor scale for your overall experience. Required.
+* **Service Quality Rating** — Excellent to Poor scale for service quality. Required.
+* **Warehouse Condition** — Check all that apply (clean, well lit, safe aisles, equipment condition, etc.). Optional, select multiple.
+* **Staff Helpfulness** — How helpful and courteous the staff were. Optional.
+* **Timeliness of Service** — Whether pickup, delivery, or order handling was on time. Optional.
+* **What Went Well or Could Be Improved?** — Open comment on what worked and what did not. Optional.
+* **Would You Recommend This Warehouse?** — Yes, No, or Not Sure. Optional.
+* **May We Contact You About Your Feedback?** — Permission for follow-up contact. Optional.
+
+## Before publishing
+
+* **Feedback is opinion, not an audit:** This form records subjective impressions of service and condition; it does not certify safety, regulatory compliance, or operational readiness. Route any "Safety Concern Noticed" response to your safety team for a formal inspection rather than treating the form as an inspection record.
+* **Do not promise outcomes:** The recommend and follow-up fields set expectations — explain how feedback is reviewed, who sees it, and the typical response time so submitters are not left assuming a complaint automatically triggers action.
+* **Privacy and access:** Limit access to evaluations to operations and quality reviewers; do not post identified feedback publicly without consent. Retain data per your records policy and allow anonymous follow-up if your process supports it.
+* **Customize before use:** Replace the example warehouse location hint with your actual site list or address format, confirm the condition checklist matches what you can act on, and set the visit-date window (e.g., past 30 days) you want to accept.
+* **Keep the right fields required:** Only the core identifiers and two overall ratings are required so a quick evaluation can still be submitted; adding more required fields will lower completion.
 
 ## Tips
-* Be honest and constructive in your feedback, as it will help us improve our services.
-* Make sure to select all that apply when rating the warehouse condition.
-* If you have any further questions or concerns, please don't hesitate to contact us.
+
+* Be specific in the comments — name the aisle, dock, time of day, or staff role rather than writing "everything was fine."
+* Check all condition items that applied, even if you also left a comment; the checklist is what managers aggregate for trends.
+* If you noticed a safety concern, submit promptly and use the contact preference so the team can follow up the same day.

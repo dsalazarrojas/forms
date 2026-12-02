@@ -4,245 +4,238 @@ inputSchema:
     title: Product Display Evaluation Survey
     pages:
     - id: 1
-      name: product_display
-      label: How would you rate the overall appearance of the product
-      hint: null
+      name: display_appearance_rating
+      label: Overall Appearance Rating
+      hint: Rate the overall appearance of the product display, from 1 (not at all appealing) to 5 (extremely appealing).
       type: select_one
       options:
-      - 1 - Not At All
-      - 2 - Somewhat
-      - 3 - Neutral
-      - 4 - Somewhat
-      - 5 - Strongly
+      - 1 - Not at all
+      - 2 - Slightly
+      - 3 - Moderately
+      - 4 - Very
+      - 5 - Extremely
       required: true
     - id: 2
-      name: product_display
-      label: Was this product well-matched to its surroundings
-      hint: null
-      type: select_multiple
+      name: display_surroundings_match
+      label: Fit With Surroundings
+      hint: Rate how well the product display fit in with its surroundings in the store.
+      type: select_one
       options:
-      - 1 - Not At All
-      - 2 - Somewhat
-      - 3 - Neutral
-      - 4 - Somewhat
-      - 5 - Strongly
+      - 1 - Not at all
+      - 2 - Slightly
+      - 3 - Moderately
+      - 4 - Very
+      - 5 - Extremely
       required: true
     - id: 3
-      name: product_display
-      label: How much do you feel the product display was eye-catching
-      hint: null
+      name: display_eye_catching
+      label: Eye-Catching Rating
+      hint: Rate how eye-catching the product display was, from 1 (not at all) to 5 (extremely).
       type: number
       options: []
       required: true
     - id: 4
-      name: product_display
-      label: How much did you find the product display helpful
-      hint: null
+      name: display_helpfulness
+      label: Helpfulness Rating
+      hint: Rate how helpful the product display was when making a purchasing decision, from 1 (not at all) to 5 (extremely).
       type: number
       options: []
       required: true
     - id: 5
-      name: product_display
-      label: What would you rate your overall experience with the product display
-      hint: null
+      name: display_experience_rating
+      label: Overall Display Experience
+      hint: Rate your overall experience with the product display, from 1 (very poor) to 5 (excellent).
       type: select_one
       options:
-      - 1 - Not At All
-      - 2 - Somewhat
-      - 3 - Neutral
-      - 4 - Somewhat
-      - 5 - Strongly
+      - 1 - Not at all
+      - 2 - Slightly
+      - 3 - Moderately
+      - 4 - Very
+      - 5 - Extremely
       required: true
     - id: 6
-      name: product_display
-      label: How would you rate the effectiveness of the product display
-      hint: null
+      name: display_effectiveness
+      label: Display Effectiveness
+      hint: Rate how effectively the product display communicated information about the product, from 1 (not at all) to 5 (extremely).
       type: select_one
       options:
-      - 1 - Not At All
-      - 2 - Somewhat
-      - 3 - Neutral
-      - 4 - Somewhat
-      - 5 - Strongly
+      - 1 - Not at all
+      - 2 - Slightly
+      - 3 - Moderately
+      - 4 - Very
+      - 5 - Extremely
       required: true
     - id: 7
-      name: product_display
-      label: Do you have any additional comments regarding the product display
-      hint: null
-      type: note
+      name: display_comments
+      label: Additional Display Comments
+      hint: Use this space for any other feedback or suggestions about the product display.
+      type: text
       options: []
       required: false
     - id: 8
-      name: product_display
-      label: What was the primary reason you visited this store
-      hint: null
+      name: visit_reason
+      label: Primary Reason for Visit
+      hint: Why did you visit the store today?
       type: select_one
       options:
-      - 1 - To purchase a product
-      - 2 - To gather information
-      - 3 - Other
-      - 4 - To meet a friend
-      - 5 - To grab a quick snack
+      - To purchase a product
+      - To gather information
+      - To meet a friend
+      - To grab a quick snack
+      - Other
       required: true
     - id: 9
-      name: product_display
-      label: How many times have you visited this store in the last 30 days
-      hint: null
+      name: visits_last_30_days
+      label: Store Visits in the Last 30 Days
+      hint: Enter how many times you have visited this store in the last 30 days.
       type: number
       options: []
       required: true
     - id: 10
-      name: product_display
-      label: Do you plan to visit this store again in the next 30 days
-      hint: null
+      name: plan_to_return
+      label: Plan to Return in the Next 30 Days
+      hint: Do you plan to visit this store again in the next 30 days?
       type: select_one
       options:
-      - 1 - Yes
-      - 2 - No
-      - 3 - Unsure
+      - 'Yes'
+      - 'No'
+      - Unsure
       required: false
     - id: 11
-      name: product_display
-      label: How likely are you to recommend this store to a friend
-      hint: null
-      type: select_multiple
+      name: recommend_likelihood
+      label: Recommendation Likelihood
+      hint: How likely are you to recommend this store to a friend?
+      type: select_one
       options:
-      - 1 - Not At All
-      - 2 - Somewhat
-      - 3 - Neutral
-      - 4 - Somewhat
-      - 5 - Strongly
+      - 1 - Not at all likely
+      - 2 - Slightly likely
+      - 3 - Moderately likely
+      - 4 - Very likely
+      - 5 - Extremely likely
       required: true
     - id: 12
-      name: product_display
-      label: How long have you been visiting this store
-      hint: null
-      type: select_multiple
+      name: patronage_length
+      label: Length of Patronage
+      hint: How long have you been visiting this store?
+      type: select_one
       options:
-      - 1 - Less than 6 months
-      - 2 - 6 to 12 months
-      - 3 - 1 to 2 years
-      - 4 - 2 to 5 years
-      - 5 - More than 5 years
+      - Less than 6 months
+      - 6 to 12 months
+      - 1 to 2 years
+      - 2 to 5 years
+      - More than 5 years
       required: true
     - id: 13
-      name: product_display
-      label: What time of day do you usually visit this store
-      hint: null
+      name: usual_visit_times
+      label: Usual Visit Times
+      hint: Select all times of day when you usually visit this store.
       type: select_multiple
       options:
-      - 1 - Early morning
-      - 2 - Late morning
-      - 3 - Early afternoon
-      - 4 - Late afternoon
-      - 5 - Evening
+      - Early morning
+      - Late morning
+      - Early afternoon
+      - Late afternoon
+      - Evening
       required: true
     - id: 14
-      name: product_display
-      label: What type of products do you usually purchase from this store
-      hint: null
+      name: products_purchased
+      label: Products Usually Purchased
+      hint: Select all types of products you usually purchase from this store.
       type: select_multiple
       options:
-      - 1 - Food
-      - 2 - Household items
-      - 3 - Clothing
-      - 4 - Electronics
-      - 5 - Other
+      - Food
+      - Household items
+      - Clothing
+      - Electronics
+      - Other
       required: true
     - id: 15
-      name: product_display
-      label: How often do you check this store
-      hint: null
-      type: select_multiple
+      name: visit_frequency
+      label: Visit Frequency
+      hint: How often do you visit this store?
+      type: select_one
       options:
-      - 1 - Daily
-      - 2 - Weekly
-      - 3 - Monthly
-      - 4 - Quarterly
-      - 5 - Less than monthly
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Less than monthly
       required: true
     - id: 16
-      name: product_display
-      label: How would you rate the overall experience of this store
-      hint: null
+      name: store_experience_rating
+      label: Overall Store Experience
+      hint: Rate your overall experience with this store, from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: true
     - id: 17
-      name: product_display
-      label: How likely are you to visit this store again
-      hint: null
+      name: return_likelihood
+      label: Likelihood to Return
+      hint: Rate how likely you are to visit this store again, from 1 (not at all) to 5 (extremely).
       type: number
       options: []
       required: true
     - id: 18
-      name: product_display
-      label: How likely are you to purchase a product from this store
-      hint: null
+      name: purchase_likelihood
+      label: Likelihood to Purchase
+      hint: Rate how likely you are to purchase a product from this store, from 1 (not at all) to 5 (extremely).
       type: number
       options: []
       required: true
     - id: 19
-      name: product_display
-      label: How would you rate the overall satisfaction of this store
-      hint: null
+      name: store_satisfaction
+      label: Overall Satisfaction
+      hint: Rate your overall satisfaction with this store, from 1 (very dissatisfied) to 5 (very satisfied).
       type: number
       options: []
       required: true
     - id: 20
-      name: product_display
-      label: How much do you trust this store
-      hint: null
+      name: store_trust
+      label: Trust Level
+      hint: Rate how much you trust this store, from 1 (not at all) to 5 (completely).
       type: number
       options: []
       required: true
     - id: 21
-      name: product_display
-      label: How often do you visit this store for a specific product
-      hint: null
+      name: specific_product_visits
+      label: Visits for a Specific Product
+      hint: How often do you visit this store specifically for a particular product? Rate from 1 (rarely) to 5 (very often).
       type: number
       options: []
       required: true
     - id: 22
-      name: product_display
-      label: What is the primary reason you visit this store
-      hint: null
+      name: visit_purpose
+      label: Primary Visit Purpose
+      hint: What is your primary purpose when you visit this store?
       type: select_one
       options:
-      - 1 - To get a product recommendation
-      - 2 - To get product information
-      - 3 - To check prices
-      - 4 - To get a product review
-      - 5 - Other
+      - To get a product recommendation
+      - To get product information
+      - To check prices
+      - To get a product review
+      - Other
       required: true
     - id: 23
-      name: product_display
-      label: What do you usually use to find this store
-      hint: null
+      name: discovery_method
+      label: How You Find the Store
+      hint: How do you usually find or reach this store?
       type: select_one
       options:
-      - 1 - Search Engine
-      - 2 - Social Media
-      - 3 - Email
-      - 4 - Referral
-      - 5 - Other
+      - Search engine
+      - Social media
+      - Email
+      - Referral
+      - Other
       required: true
     - id: 24
-      name: product_display
-      label: How likely are you to recommend this store to a friend
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: product_display
-      label: What is the best way to contact this store
-      hint: null
+      name: contact_method
+      label: Preferred Contact Method
+      hint: What is the best way to contact this store?
       type: select_one
       options:
-      - 1 - Phone call
-      - 2 - Email
-      - 3 - Social media
-      - 4 - Online form
-      - 5 - In store
+      - Phone call
+      - Email
+      - Social media
+      - Online form
+      - In store
       required: true

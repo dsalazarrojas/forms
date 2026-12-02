@@ -1,29 +1,24 @@
-# invoice_search_form - Help Guide
+# Invoice Search Form
+
 ## Purpose
-The invoice search form is a tool designed to assist you in finding specific invoices based on search parameters. This form allows you to input information to narrow down your search and quickly get the list of matched invoices.
+
+This form helps accounts staff and business owners quickly locate invoices in their system without opening every file. It is used by anyone who manages billing — bookkeepers, office managers, or finance teams — to filter by what they remember: a client name, invoice number, date range, or keyword. Fill in one or more fields and run the search to get a matching invoice list.
 
 ## How To Complete This Form
-1. To start, simply click on the 'Search' button.
-2. In the search parameters section, you can input one or more values for the following fields:
-3. Fill in the 'Client Name', 'Invoice Number', or 'Client Phone' fields with the information you're looking for.
-4. Optionally, select a start and/or end date for the time period you wish to search for.
-5. Press the 'Search' button after filling in all required fields to get the results.
+
+Enter whichever details you know; all fields are optional and you can combine them to narrow results. Use Keyword Search for a free-text term, or use Invoice Number or Client Name for an exact match. Set a Start Date and End Date to limit the range, then submit to view results. Leave fields blank rather than guessing.
 
 ## Field-by-Field Explanation
 
-* **Search** (text, required, optional): Enter the search term to find the invoices. This is the primary search field. You can input any keyword, phrase, or part of a phrase related to the invoice.
-* **Invoice Number** (text, optional): Enter the invoice number you're looking for. If you have the invoice number, this field is a quick way to narrow down your search.
-* **Client Name** (text, optional): Enter the name of the client whose invoice you're searching for.
-* **Client Phone** (text, optional): Enter the client's phone number. Be aware that this field requires a valid phone number format.
-* **Client Email** (email, optional): Enter the client's email address. Be sure to include the '@' symbol for a valid format.
-* **Start Date** (date, optional): Select the start date of the time period you wish to search for. This will help you find invoices from a specific date forward.
-* **End Date** (date, optional): Select the end date of the time period you wish to search for. This will help you find invoices up to a specific date.
-* **Client Phone** (text, optional): Enter the client's phone number. Be aware that this field requires a valid phone number format.
-* **Client Email** (email, optional): Enter the client's email address. Be sure to include the '@' symbol for a valid format.
-* **Client Name** (text, optional): Enter the name of the client whose invoice you're searching for.
+* **Keyword Search** (text, optional): Any word from the invoice description, line item, or notes.
+* **Invoice Date** (date, optional): A single exact date if you know when the invoice was issued.
+* **Invoice Number** (text, optional): The billing system's invoice identifier. Partial numbers work.
+* **Client Name** (text, optional): Name as stored in your invoicing system.
+* **Start Date** (date, optional): First day of the period you want to search. Pair with End Date for a range.
+* **End Date** (date, optional): Last day of the period. Must be on or after Start Date.
+* **Client Phone** (text, optional): Client's phone number on record.
+* **Client Email** (email, optional): Client's email on record.
 
-**Tips**
+## Before Publishing
 
-* You can leave some of the fields empty if you're not sure about or don't want to fill them in.
-* The search results will show invoices that match the criteria you've set.
-* You can always reset the form and start a new search by clicking on the 'Search' button.
+This is an internal search filter, not a payment or accounting record — it does not change invoice status, create credits, or prove payment. Confirm your invoice system is the source of truth and instruct users where search results appear (on-page list, download, or email). If you expose this to clients, restrict it so a client can only search their own invoices and never sees other clients' data. Keep date-range validation (end ≥ start) and remind staff to handle exported lists according to your data-retention and client-confidentiality policy.

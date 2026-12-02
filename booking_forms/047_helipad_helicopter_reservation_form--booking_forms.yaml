@@ -1,186 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: helipad_helicopter_reservation_form
+    title: Helipad Helicopter Reservation Form
     pages:
     - id: 1
-      name: booking_details
-      label: Booking Details
-      hint: null
-      type: text
+      name: reservation_intro
+      label: Helicopter Reservation Request
+      hint: Use this form to request a helicopter charter and helipad slot. All reservations are subject to aircraft availability, weather, and air-traffic approval.
+      type: note
       options: []
       required: false
     - id: 2
-      name: arrival_details
-      label: Arrival Details
-      hint: null
+      name: contact_person
+      label: Contact Name
+      hint: Enter the full name of the person responsible for this reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: departure_details
-      label: Departure Details
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter the best phone number for day-of-flight coordination, including country code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: facilities_venue
-      label: Facilities/Venue
-      hint: null
-      type: select_multiple
-      options:
-      - Facilities
-      - Venue
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where the booking confirmation and flight briefing will be sent.
+      type: email
+      options: []
       required: true
     - id: 5
       name: booking_date
-      label: Booking Date
-      hint: null
+      label: Flight Date
+      hint: Select your preferred flight date. Final scheduling depends on aircraft and helipad availability.
       type: date
       options: []
       required: true
     - id: 6
       name: booking_time
-      label: Booking Time
-      hint: null
+      label: Preferred Departure Time
+      hint: Enter your preferred departure time. Exact slot will be confirmed after air-traffic review.
       type: time
       options: []
       required: true
     - id: 7
-      name: facilities
-      label: Facilities
-      hint: null
-      type: select_multiple
+      name: trip_type
+      label: Trip Type
+      hint: Choose whether this is a one-way, round-trip, or multi-stop request.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - One Way
+      - Round Trip
+      - Multi-Stop Charter
+      required: true
     - id: 8
-      name: venue
-      label: Venue
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: departure_details
+      label: Departure Helipad or Location
+      hint: Enter the departure helipad name, airport, or address. Include city and any pad identifier.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: arrival_details
+      label: Destination Helipad or Location
+      hint: Enter the destination helipad name, airport, or address. For multi-stop trips, list all stops in order.
       type: text
       options: []
       required: true
     - id: 10
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
+      name: passenger_count
+      label: Number of Passengers
+      hint: Enter the total number of passengers, not including the pilot. Maximum depends on the aircraft assigned.
+      type: number
       options: []
       required: true
     - id: 11
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: luggage_details
+      label: Luggage and Cargo
+      hint: Describe expected luggage or cargo by weight and size so we can check weight and balance limits.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: note
-      options: []
+      name: purpose_of_flight
+      label: Purpose of Flight
+      hint: Briefly describe the purpose, such as business transfer, medical transport, aerial survey, or leisure.
+      type: select_one
+      options:
+      - Business Transfer
+      - Leisure or Tourism
+      - Medical or Emergency
+      - Aerial Work or Survey
+      - Cargo Transport
+      - Other
       required: false
     - id: 13
-      name: form_id
-      label: Form Id
-      hint: null
-      type: text
-      options: []
+      name: facilities_needed
+      label: Ground Services Needed
+      hint: Select any ground services you need at the helipad. Choose all that apply.
+      type: select_multiple
+      options:
+      - Fuel Service
+      - Ground Transport
+      - Hangar or Parking
+      - Catering
+      - Customs or Immigration Assistance
+      - No Additional Services
       required: false
     - id: 14
-      name: submission_details
-      label: Submission Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submission_status
-      label: Submission Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: submitter
-      label: Submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitter_location
-      label: Submitter Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitter_comment
-      label: Submitter Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_notes
-      label: Submitter Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitter_ip
-      label: Submitter IP
-      hint: null
+      name: special_requirements
+      label: Special Requirements or Notes
+      hint: Include accessibility needs, hazardous materials declarations, or any other details the crew should know.
       type: text
       options: []
       required: false

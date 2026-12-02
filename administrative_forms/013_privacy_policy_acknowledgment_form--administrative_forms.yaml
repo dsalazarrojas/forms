@@ -1,51 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: privacy_policy_acknowledgment_form
+    title: Privacy Policy Acknowledgment Form
     pages:
     - id: 1
-      name: form_title
-      label: Privacy Policy Acknowledgment Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it should appear on the acknowledgment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email_address
+      label: Email Address
+      hint: Email where a copy of your acknowledgment can be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: organization_name
+      label: Organization or Department
+      hint: Company, school, or program you are affiliated with, if applicable.
       type: text
       options: []
       required: false
-    - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Administrative Forms
-      - Other Categories
-      required: false
-    - id: 3
-      name: form_description
-      label: The Privacy Policy Acknowledgment Form helps businesses ensure that clients
-        are informed about their privacy practices and acknowledges their understanding
-        of the policy through simple form submission.
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 4
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      name: role_or_relationship
+      label: Role or Relationship
+      hint: Your role (e.g., Employee, Client, Volunteer, Parent) relevant to this policy.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: policy_version
+      label: Policy Version Acknowledged
+      hint: Select the version or effective date of the privacy policy you reviewed.
+      type: select_one
+      options:
+      - Current Version - 2026
+      - Prior Version - 2025
+      - I am not sure
+      required: true
     - id: 6
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: acknowledgment_date
+      label: Acknowledgment Date
+      hint: Date you reviewed the privacy policy.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: acknowledgment_statement
+      label: Acknowledgment Statement
+      hint: Confirm you have read and understood how your information will be handled.
+      type: select_one
+      options:
+      - I have read and understand the privacy policy
+      - I have read the policy and have questions
+      required: true
+    - id: 8
+      name: questions_or_concerns
+      label: Questions or Concerns
+      hint: Optional space to note any questions about the policy before acknowledging.
       type: text
       options: []
       required: false
+    - id: 9
+      name: signature
+      label: Signature (Type Full Name)
+      hint: Type your full name to record your acknowledgment.
+      type: text
+      options: []
+      required: true

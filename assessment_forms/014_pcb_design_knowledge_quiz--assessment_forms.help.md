@@ -1,32 +1,24 @@
-# pcb_design_knowledge_quiz - Help Guide
+# PCB Design Knowledge Quiz - Help Guide
+
 ## Purpose
-The "pcb_design_knowledge_quiz" form is a self-assessment tool for PCB design knowledge. It consists of 9 questions that cover various aspects of PCB design, from basic principles to best practices.
+This quiz helps learners check their understanding of printed circuit board (PCB) design fundamentals. It is used by students, hobbyists, or junior engineers before or after a workshop to surface gaps in knowledge. It collects background experience, answers to core concept questions, and a personal learning goal so instructors can tailor follow-up support.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Read each question carefully and answer according to your knowledge.
-2. For multiple-choice questions, select all applicable options.
-3. For open-ended questions, provide a clear and concise written answer.
-4. Review your answers before submitting the form.
+1. Read the overview and select your experience level honestly — this is a self-check, not a graded exam.
+2. Answer each question by choosing the best option. For "select all that apply" items, choose every correct choice you recognize.
+3. Optionally describe what you want to improve next and enter your email if you would like your results and recommended resources sent to you. Review your answers before submitting.
 
 ## Field-by-Field Explanation
+- **About This Quiz** (`quiz_intro`): Context on who this quiz is for and how answers will be used for learning, not certification.
+- **Your Experience With PCB Design** (`participant_background`): Helps interpret your results. Choose the level that matches your hands-on work.
+- **What Does PCB Stand For and What Is It?** (`pcb_definition`): Printed Circuit Board — an insulating substrate with etched copper traces that connect and support electronic components.
+- **Which Tools Are Commonly Used for PCB Design?** (`pcb_software`): KiCad, Altium Designer, and Eagle are standard ECAD tools; Photoshop is not.
+- **What Is a Common Consideration When Choosing Number of Layers?** (`pcb_layers`): Layer count balances signal integrity, routing density, manufacturability, and cost.
+- **Which Are Recognized Best Practices in PCB Layout?** (`pcb_best_practices`): Short high-speed traces, adequate clearances and DRC compliance, and proper grounding/decoupling are key practices.
+- **What Challenges Commonly Arise in PCB Design?** (`pcb_challenges`): Typical challenges include EMI/crosstalk, thermal management, and footprint or tolerance issues.
+- **Which Mistakes Should Be Avoided in PCB Design?** (`pcb_mistakes`): Common pitfalls are missing test points or mounting holes, skipping DRC, and poor decoupling placement.
+- **What Would You Most Like to Improve in Your PCB Skills?** (`pcb_learning_goal`): One or two sentences about your next focus area, e.g. "High-speed routing and impedance control."
+- **Email for Your Results** (`email`): Optional email to receive your answers and follow-up learning resources.
 
-* **Introduction** (`1`, `text`, required/optional): A brief introduction to the form and its purpose.
-* **What is PCB Design?** (`2`, `select_one`, required/optional): Choose the correct definition of PCB design from the options provided.
-* **What is PCB Design Software?** (`3`, `select_multiple`, required/optional): Select all software tools used in PCB design.
-* **What are PCB Design Methodologies?** (`4`, `select_multiple`, required/optional): Choose all methodologies used in PCB design.
-* **What are the Benefits of PCB Design?** (`5`, `text`, required/optional): Provide a brief description of the benefits of PCB design.
-* **What are the Tools Used in PCB Design?** (`6`, `select_multiple`, required/optional): Select all tools used in PCB design.
-* **What are the Challenges in PCB Design?** (`7`, `select_multiple`, required/optional): Choose all challenges faced in PCB design.
-* **What are the Best Practices in PCB Design?** (`8`, `select_multiple`, required/optional): Select all best practices followed in PCB design.
-* **What are the Common Mistakes in PCB Design?** (`9`, `select_multiple`, required/optional): Choose all common mistakes made in PCB design.
-* **Conclusion** (`10`, `text`, required/optional): Summarize your understanding of PCB design concepts in this field.
-* **Submit** (`11`, `text`, required/optional): Submit your answers to complete the form.
-
-## Tips
-
-* Take your time to read each question carefully and provide accurate answers.
-* Use the provided options as guidance, but feel free to add any relevant information you know.
-* The form is for informative purposes only and not for actual assessment or certification.
-* Review your answers before submitting to ensure accuracy and completeness.
+## Before publishing
+This is a general knowledge self-check, not a certification exam or a substitute for manufacturer design guidelines — do not label it as qualification or compliance proof. Verify the answer key against the tools and standards your course actually teaches (e.g., which ECAD package you use) and adjust any distractors that do not apply to your stack. If you plan to fabricate boards from this quiz flow, remind participants to run the manufacturer's DRC and electrical review separately. Explain retention if you store emails or scores.

@@ -1,45 +1,37 @@
-# Remote Work Accommodation Booking - Help Guide
+# Remote Work Accommodation Booking
+
 ## Purpose
-This form is used for booking a remote work accommodation for a company. It gathers information about the booking details, accommodation type, and status of the booking. It is essential for ensuring that all relevant details are captured accurately and consistently.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form is used to request and track a remote work accommodation, such as a serviced apartment, hotel room, or shared office space for an employee working away from their usual site. It is filled out by the employee requesting the booking and reviewed by a booking coordinator, who approves or rejects it. It collects the work period and stay dates, accommodation type and contact details, approval information, and confirmation that the booking terms were accepted.
 
-1. Enter your Company Id (if provided) in the **Company Id** field. If you don't have a Company Id, leave it blank.
-2. Enter your User Id (if provided) in the **User Id** field. If you don't have a User Id, leave it blank.
-3. Select the **Start Date** for your booking. This is the date when you plan to start your remote work.
-4. Select the **End Date** for your booking. This is the date when you plan to end your remote work.
-5. Select the **Checkin Date** for your booking. This is the date when you plan to start your remote work.
-6. Select the **Checkout Date** for your booking. This is the date when you plan to end your remote work.
-7. Choose the **Status** of your booking by selecting either **Active** or **Inactive**.
-8. In the **Booking Terms** field, add any additional terms or conditions related to your booking (optional).
-9. In the **Accommodation Type** field, select whether the accommodation has **Yes** or **No**.
-10. In the **Accommodation Details** field, provide any additional details about the accommodation (optional).
-11. Enter the **Accommodation Id** (if provided) in the **Accommodation Id** field. If you don't have an Accommodation Id, leave it blank.
-12. Enter the **Accommodation Name** (if provided) in the **Accommodation Name** field. If you don't have an Accommodation Name, leave it blank.
-13. Select the **Booking Status** by choosing either **Active** or **Inactive**.
-14. If your booking has been approved, select **Yes** for **Approved By**, and enter the date and name of the user who approved it in the **Approved On** and **Approved By User** fields.
-15. If your booking has been rejected, enter a reason for the rejection in the **Reason For Rejection** field (optional).
-16. If you have agreed to the booking terms, select **Yes** for **Terms Agreed**.
-17. Add any notes about your booking in the **Booking Notes** field (optional).
+## Field guide
 
-## Field-by-Field Explanation
-- **Company Id**: Enter your Company Id (if provided) for identification purposes.
-- **User Id**: Enter your User Id (if provided) for identification purposes.
-- **Start Date**: Select the date when you plan to start your remote work.
-- **End Date**: Select the date when you plan to end your remote work.
-- **Checkin Date**: Select the date when you plan to start your remote work.
-- **Checkout Date**: Select the date when you plan to end your remote work.
-- **Status**: Choose whether your booking is **Active** or **Inactive**.
-- **Booking Terms**: Add any additional terms or conditions related to your booking (optional).
-- **Accommodation Type**: Select whether the accommodation has **Yes** or **No**.
-- **Accommodation Details**: Provide any additional details about the accommodation (optional).
-- **Accommodation Id**: Enter your Accommodation Id (if provided) for identification purposes.
-- **Accommodation Name**: Enter your Accommodation Name (if provided) for identification purposes.
-- **Booking Status**: Choose whether your booking is **Active** or **Inactive**.
-- **Approved By**: If your booking has been approved, select **Yes** and enter the date and name of the user who approved it.
-- **Approved On**: Enter the date of approval.
-- **Approved By User**: Enter the name of the user who approved your booking.
-- **Reason For Rejection**: If your booking has been rejected, enter a reason for the rejection (optional).
-- **Terms Agreed**: If you have agreed to the booking terms, select **Yes**.
-- **Booking Notes**: Add any notes about your booking (optional).
+- **Company ID** — Optional — your company ID if one has been assigned.
+- **User ID** — Optional — your user ID if one has been assigned.
+- **Work Start Date** — Required — the date your remote work period begins.
+- **Work End Date** — Required — the date your remote work period ends.
+- **Check-in Date** — Required — the date you will arrive at the accommodation.
+- **Check-out Date** — Required — the date you will leave the accommodation.
+- **Booking Status** — Optional — set by the booking coordinator to track the request; submitters can leave it as Pending.
+- **Booking Terms** — Review the booking terms and conditions before confirming your stay.
+- **Accommodation Type** — Required — select the type of accommodation you are booking (apartment, serviced apartment, hotel room, shared office space, or house).
+- **Accommodation Name** — Optional — the name of the accommodation, such as a hotel, residence, or building.
+- **Accommodation ID** — Optional — the internal ID for the accommodation if you know it.
+- **Accommodation Details** — Optional — room configuration, amenities, or anything the coordinator should know.
+- **Accommodation Address** — Optional — the street address of the accommodation.
+- **Accommodation Phone** — Optional — the accommodation's phone number.
+- **Accommodation Email** — Optional — the accommodation's contact email.
+- **Approved By** — Reserved for the coordinator to enter who approved the booking.
+- **Approved On** — Reserved for the coordinator to enter the approval date.
+- **Reason for Rejection** — Reserved for the coordinator to explain why a booking was not approved.
+- **Terms Agreed** — Required — confirm that you have read and agree to the booking terms.
+- **Booking Notes** — Optional — any other notes or requests relevant to your booking.
+
+Fill in the required dates, accommodation type, and terms confirmation so the coordinator can process the request; use the optional fields to add the accommodation details they will need. Check that your work dates and check-in/check-out dates are consistent before submitting.
+
+## Before publishing
+
+- Publish your approval workflow and turnaround time so employees know when to expect confirmation, and make clear whether the Booking Status field is coordinator-managed, as it is here.
+- State your booking policy on deposits, costs, cancellation, and no-show charges before collecting requests. This form records a request but does not process payment.
+- Verify that check-in and check-out dates align with the accommodation's availability and your work dates; add validation so end and check-out dates cannot be earlier than start and check-in dates.
+- Confirm the Booking Terms field actually contains your current terms and conditions before going live, and check that the accommodation's contact details are kept up to date.

@@ -1,38 +1,40 @@
-# pop_up_event_declaration_form - Help Guide
+# Pop-Up Event Participant Declaration Form - Help Guide
+
 ## Purpose
-The pop-up_event_declaration_form is a form designed to collect information about participants in events. It gathers details about the participant, including their contact information and event details.
+
+This form registers a participant for a pop-up event — a market stall, retail takeover, food stand, or workshop — and records their formal declaration that the details they provided are accurate. Organizers of short-run, temporary events use it to collect who is attending, when, where, and under which agreements, all in one record. Participants complete it once per event; organizers keep it as the reference if questions come up later.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Enter the required information in each field as prompted.
-2. Make sure to provide accurate information for each field.
-3. Review your entries for any errors before submitting the form.
+1. Provide an **Emergency Contact for Event Day** with name and phone number.
+2. Enter your **Participant Name**, **Email**, and **Phone** — use contact details you can access during the event.
+3. Enter your **Date of Birth** (required) and **Mailing Address** (optional).
+4. Note any **Special Requirements or Notes** such as accessibility or equipment needs.
+5. Fill in the **Event Name**, **Start and End Dates**, and **Location**.
+6. Choose your **Event Format** from the four pop-up types.
+7. Write your **Declaration Statement** confirming your details are accurate.
+8. Tick every **Agreements** statement that applies before submitting.
 
 ## Field-by-Field Explanation
 
-### Participant Information
+* **Emergency Contact for Event Day** (`participant_information`): Required. Who organizers should call if something happens to you on site.
+* **Participant Name** (`participant_name`): Your full name as it should appear on badges, stall assignments, or sign-in sheets.
+* **Participant Email** (`participant_email`): Where setup times, confirmations, and last-minute changes are sent.
+* **Participant Phone** (`participant_phone`): Required. A number reachable on event day — plans change fast at pop-ups.
+* **Date of Birth** (`participant_date_of_birth`): Confirms eligibility for age-restricted events; otherwise used only for identification.
+* **Mailing Address** (`participant_address`): Optional. Only needed if passes, materials, or payments are mailed to you.
+* **Special Requirements or Notes** (`event_information`): Accessibility needs, power or table requests, allergies relevant to sampling, or other preparation notes.
+* **Event Name** (`event_name`): The official event title so your declaration is filed against the right date and venue.
+* **Event Start Date** (`event_start_date`): Your first day of participation.
+* **Event End Date** (`event_end_date`): Your last day; for one-day pop-ups this matches the start date.
+* **Event Location** (`event_location`): Venue name plus street address.
+* **Event Format** (`event_type`): Pop-up market stall, pop-up shop or retail takeover, food or beverage pop-up, or workshop or live demonstration.
+* **Declaration Statement** (`participant_declaration`): Your written confirmation that the information above is true and that you will follow venue rules and organizer instructions.
+* **Agreements** (`participant_agreement`): Select all that apply — accepting the terms and conditions, following safety rules, consenting to event photography for promotion, and receiving email updates. Photography consent matters only if you actually want your image used.
 
-* **Participant Name** (`participant_name`, text, **required**): Enter the full name of the participant as they will be known at the event.
-* **Participant E-mail** (`participant_email`, email, **required**): Provide the participant's email address.
-* **Participant Phone** (`participant_phone`, text, optional): Enter the participant's phone number (optional).
-* **Participant Date of Birth** (`participant_date_of_birth`, date, **required**): Enter the participant's date of birth in the standard date format.
-* **Participant Address** (`participant_address`, text, optional): Enter the participant's address (optional).
-* **Event Information** (`event_information`, text, optional): Enter any additional information about the event (optional).
+## Before Publishing
 
-### Event Information
-
-* **Event Name** (`event_name`, text, **required**): Enter the name of the event.
-* **Event Start Date** (`event_start_date`, date, **required**): Enter the start date of the event in the standard date format.
-* **Event End Date** (`event_end_date`, date, **required**): Enter the end date of the event in the standard date format.
-* **Event Location** (`event_location`, text, **required**): Enter the location where the event will take place.
-* **Event Type** (`event_type`, select_one, **required**): Select the type of event (Pop-up event or Non-pop-up event).
-* **Participant Declaration** (`participant_declaration`, text, **required**): Enter a brief statement declaring your participation in the event.
-* **Participant Agreement** (`participant_agreement`, select_multiple, **required**): Select the terms and conditions you agree to (I have read and agree to the terms and conditions or Other).
-
-## Tips
-
-* Make sure to provide accurate and complete information for each field.
-* Review your entries for any errors before submitting the form.
-* If you're unsure about any field, refer to the provided hints or contact the event organizer for clarification.
+* This declaration records participation and agreements — it is not a liability waiver, so have counsel review whether your event also needs a separate waiver or insurance certificate from participants.
+* Confirm permits, licenses (especially for food or beverage pop-ups), and venue authorization independently; a completed form does not make an event compliant with local rules.
+* Only include the photography-consent option if you genuinely intend to publish participant photos, and honor opt-outs in your promotional material.
+* State your cancellation and refund policy in the terms and conditions this form references, since participants are agreeing to them sight unseen.

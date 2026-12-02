@@ -1,152 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: photo_restoration_request_form
+    title: Photo Restoration Request Form
     pages:
     - id: 1
-      name: upload_image
-      label: Upload Image
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name
       type: text
       options: []
       required: true
     - id: 2
-      name: photo_date
-      label: Photo Date
-      hint: null
-      type: date
+      name: requester_email
+      label: Requester Email
+      hint: We'll send your estimate and updates here
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: photo_condition
-      label: Photo Condition
-      hint: null
-      type: select_multiple
-      options:
-      - good
-      - fair
-      - poor
+      name: requester_phone
+      label: Requester Phone
+      hint: A phone number we can reach you at if needed
+      type: text
+      options: []
       required: false
     - id: 4
-      name: restoration_request
-      label: Restoration Request
-      hint: null
-      type: note
+      name: photo_description
+      label: Photo Description
+      hint: Describe the photo and who or what is in it
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: photo_date
+      label: Approximate Photo Date
+      hint: When the photo was taken, if you know it
+      type: date
       options: []
       required: false
-    - id: 5
-      name: photo_upload
-      label: Photo Upload
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 6
-      name: image_details
-      label: Image Details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: image_upload_status
-      label: Image Upload Status
-      hint: null
+      name: photo_condition
+      label: Photo Condition
+      hint: Choose the condition that best describes the photo
       type: select_one
       options:
-      - uploaded
-      - processing
-      - failed
+      - Good — minor wear only
+      - Fair — visible damage or fading
+      - Poor — torn, stained, or badly faded
+      required: true
+    - id: 7
+      name: damage_description
+      label: Damage or Wear Description
+      hint: Describe any tears, stains, fading, cracks, or missing areas
+      type: text
+      options: []
       required: true
     - id: 8
-      name: image_resolution
-      label: Image Resolution
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: restoration_goals
+      label: Restoration Goals
+      hint: What should the restored photo look like? For example, remove scratches and restore color
+      type: text
+      options: []
       required: true
     - id: 9
-      name: project_deadline
-      label: Project Deadline
-      hint: null
-      type: date
+      name: photo_size
+      label: Original Photo Size
+      hint: Approximate dimensions, such as 4x6 inches, if you know them
+      type: text
       options: []
       required: false
     - id: 10
-      name: project_lead_contact
-      label: Project Lead Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: project_lead
-      label: Project Lead
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: photo_type
-      label: Photo Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: photo_description
-      label: Photo Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: photo_location
-      label: Photo Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: photo_size
-      label: Photo Size
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
       name: photo_orientation
       label: Photo Orientation
-      hint: null
+      hint: Is the original photo portrait or landscape?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Portrait (taller than wide)
+      - Landscape (wider than tall)
+      - Square
       required: false
-    - id: 17
+    - id: 11
+      name: delivery_format
+      label: Desired Delivery Format
+      hint: How would you like the restored photo delivered?
+      type: select_one
+      options:
+      - Digital File Only
+      - Digital File and Printed Copy
+      - Printed Copy Only
+      required: true
+    - id: 12
       name: project_deadline
       label: Project Deadline
-      hint: null
+      hint: The date you need the restored photo by, if there is one
       type: date
       options: []
       required: false
-    - id: 18
-      name: project_lead_email
-      label: Project Lead Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: project_lead_phone
-      label: Project Lead Phone
-      hint: null
-      type: text
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the restorer should know
+      type: note
       options: []
       required: false

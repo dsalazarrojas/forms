@@ -76,3 +76,12 @@ The purpose of this form is to obtain consent from patients for Point of Care (P
   * The signature of the parent or guardian if the patient is a minor
 * **Provider Signature**: Name of healthcare provider (required)
   * The name of the healthcare provider performing the test
+
+## Before Publishing
+
+- This form records the patient's consent for point-of-care COVID-19 testing; it does not replace a clinical assessment, the provider's duty to explain the test, or a physician's judgment about which test is appropriate.
+- Do not use this form to make claims about a test's accuracy or sensitivity. Point-of-care tests have known limitations, especially rapid antigen tests, and negative results do not rule out infection.
+- Consenting to share results with the health department is voluntary, but many jurisdictions also require positive results to be reported regardless. Check the mandatory reporting rules for your state or country before publishing.
+- For patients under the age of majority, consent must come from a parent or legal guardian, and the parent or guardian signature field should be completed.
+- This form is not proof of fitness to travel or to return to work. It only records consent and preferences; review the applicable travel or workplace requirements separately.
+- Store the completed form in the patient's medical record and secure it as protected health information.

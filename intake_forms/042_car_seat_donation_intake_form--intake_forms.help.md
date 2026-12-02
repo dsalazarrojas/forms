@@ -1,6 +1,6 @@
 # Car Seat Donation Intake Form - Help Guide
 ## Purpose
-This form is designed to gather information about the car seat you are donating, ensuring that the seat is safe and suitable for use in our program. Please answer all questions accurately and truthfully.
+Families and organizations donate used child car seats through this form so the program can decide whether a seat can be redistributed to a family in need. It collects the donor's contact information, the seat's type, brand, condition, age, and accident or recall history, and how the donor wants to hand it over (drop-off or pickup). The answers let staff screen each seat against safety and reuse criteria before accepting it.
 
 ## How To Complete This Form
 1. Please fill out the form completely and accurately.
@@ -46,6 +46,7 @@ This form is designed to gather information about the car seat you are donating,
 * **Drop-Off or Pickup** (Drop-Off or Pickup, select_one, required): How will you donate?
 * **Drop-Off Location** (Drop-Off Location, select_one, optional): Preferred location.
 * **Pickup Address** (Pickup Address, text, optional): If pickup needed.
+* **Preferred Pickup Date** (Preferred Pickup Date, date, optional): When for pickup?
 * **Preferred Pickup Time** (Preferred Pickup Time, time, optional): What time?
 * **Donation Receipt** (Donation Receipt, select_one, required): Do you need a receipt?
 * **Estimated Value** (Estimated Value, number, optional): For tax purposes.
@@ -61,3 +62,10 @@ This form is designed to gather information about the car seat you are donating,
 * Please review your answers carefully before submitting the form.
 * If you have any questions or concerns, contact us.
 * We appreciate your donation and your contribution to our program!
+
+## Before publishing
+- Car seats are safety-critical and age out. Use the Manufacturing Date and Expiration Date fields to reject any seat past its expiration or with an unknown date, and to confirm the seat has not been recalled or left in a moderate or severe accident before you accept it.
+- Decide your acceptance rules before publishing and apply them consistently: many programs refuse seats with cracked plastic, broken or missing parts, or a crash history. Point the Visible Damage, Missing Parts, and Accident History answers at a written policy so staff apply the same standard to every donation.
+- The Estimated Value field is filled in by the donor. Do not promise tax deduction amounts — issue a receipt that confirms the donation on the date received, and remind donors they are responsible for valuing used goods under IRS rules.
+- Donor contact details (phone, address, email) should be handled under your privacy policy and only used to arrange the pickup or drop-off and to confirm the donation.
+- If you offer pickup, make sure the Pickup Address and Preferred Pickup Date/Time fields are routed to the staff or volunteers who actually schedule pickups so donors get a confirmation.

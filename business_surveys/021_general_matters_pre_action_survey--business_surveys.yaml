@@ -5,63 +5,48 @@ inputSchema:
     pages:
     - id: 1
       name: general_matters_pre_action_survey
-      label: general_matters_pre_action_survey
-      hint: null
+      label: General Matters Pre-Action Survey
+      hint: This survey collects your input before the team moves forward with a proposed action or change. Answer honestly; there are no right or wrong answers.
       type: note
       options: []
       required: false
     - id: 2
       name: internal_change
-      label: internal_change
-      hint: null
+      label: Do You Anticipate Any Internal Changes?
+      hint: Select Yes if you expect staffing, structural, or procedural changes before the action can proceed; otherwise select No.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 3
       name: readiness_to_support
-      label: readiness_to_support
-      hint: null
-      type: select_multiple
+      label: How Ready Are You to Support This Action?
+      hint: Choose the option that best reflects your current level of support for moving forward.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very Ready
+      - Somewhat Ready
+      - Not Ready Yet
+      required: true
     - id: 4
       name: capture_concerns
-      label: capture_concerns
-      hint: null
-      type: note
+      label: What Concerns Do You Have?
+      hint: Describe any concerns about the proposed change and its impact on you, your team, or the organization.
+      type: text
       options: []
       required: false
     - id: 5
       name: readiness_to_change
-      label: readiness_to_change
-      hint: null
+      label: On a Scale of 1 to 10, How Ready Are You to Change?
+      hint: Enter a number from 1 (not ready) to 10 (fully ready to adapt).
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: readiness_to_support
-      label: readiness_to_support
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: capture_concerns
-      label: capture_concerns
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
       name: general_matters_pre_action_survey_notes
-      label: general_matters_pre_action_survey_notes
-      hint: null
+      label: Additional Notes
+      hint: Add anything else decision-makers should consider before the action is taken.
       type: text
       options: []
       required: false

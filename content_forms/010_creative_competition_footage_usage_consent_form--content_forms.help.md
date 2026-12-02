@@ -1,66 +1,68 @@
-# creative_competition_footage_usage_consent_form - Help Guide
+# Creative Competition Footage Usage Consent Form - Help Guide
 
 ## Purpose
-This form is used to capture consent and necessary information for a creative competition.
+This form records the consent of a filmmaker or creator whose competition footage an organizer wants to reuse for contests, festivals, or campaigns. The person submitting the form confirms the work is their own, chooses how and for how long the footage may be used, and documents any Creative Commons license or conditions that apply. Organizers use the completed form as a written record that they have permission to use the submission and can reach the creator about their consent.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in your user input (page 1).
-2. Provide a title for your submission (page 2).
-3. Upload your submission file (page 3).
-4. Specify the purpose of usage for your submission (page 4).
-5. Enter your email address (page 5).
-6. Enter your phone number (page 6).
-7. Choose the usage rights for your submission (page 7).
-8. Specify the duration of usage (page 8).
-9. Enter any notes on usage rights and usage agreement (page 9 and 10).
-10. Choose whether you accept or decline the usage agreement (page 11).
-11. Confirm your submission details (page 12).
+1. Add any optional notes about your submission (Additional Notes).
+2. Enter the title of your creative work (Submission Title).
+3. Attach the file for your submission (Submission File).
+4. Select the purposes for which your footage may be used (Usage Purpose).
+5. Provide your email address and, optionally, a phone number so the organizer can reach you.
+6. Choose the usage rights and the usage duration you are granting.
+7. Read the cancellation, submission, and usage agreement notes.
+8. Select a Creative Commons license if one applies to your work.
+9. Confirm the organizer's contact details.
+10. Enter the submission date, time, time zone, and location.
+11. Accept or decline the usage agreement, then confirm each statement before submitting.
 
 ## Field-by-Field Explanation
 
-* **User Input** (page 1, required: false): This field is for users to enter any additional information about their submission.
-* **Submission Title** (page 2, required: false): Enter a title for your submission.
-* **Submission File** (page 3, required: false): Upload your submission file.
-* **Usage Purpose** (page 4, required: false, type: select multiple):
-	+ **contests**: This is for submissions related to contests.
-	+ **festivals**: This is for submissions related to festivals.
-	+ **campaigns**: This is for submissions related to campaigns.
-* **Email** (page 5, required: false): Enter your email address.
-* **Phone Number** (page 6, required: false): Enter your phone number.
-* **Usage Rights** (page 7, required: false, type: select one):
-	+ **all**: This means the user has given consent for all types of usage.
-	+ **exclusive**: This means the user has given consent for exclusive usage.
-	+ **non exclusive**: This means the user has given consent for non-exclusive usage.
-* **Usage Duration** (page 8, required: false, type: select multiple):
-	+ **forever**: This means the submission can be used indefinitely.
-	+ **until terminated**: This means the submission can be used until it is terminated.
-	+ **until cancellation**: This means the submission can be used until it is cancelled.
-* **Cancellation** (page 9, required: false, type: note): Enter any notes on cancellation.
-* **Submission Agreement** (page 10, required: false, type: note): Enter any notes on submission agreement.
-* **Creative Commons License** (page 11, required: false, type: select one):
-	+ **any**: This means the user has given consent for any creative commons license.
-	+ **some**: This means the user has given consent for some creative commons licenses.
-	+ **none**: This means the user has not given consent for any creative commons licenses.
-* **Usage Agreement** (page 12, required: false, type: note): Enter any notes on usage agreement.
-* **Organizer Information** (page 13, required: false): Enter any information about the organizer.
-* **Organizer Name** (page 14, required: false): Enter the name of the organizer.
-* **Organizer Email** (page 15, required: false): Enter the organizer's email address.
-* **Organizer Phone** (page 16, required: false): Enter the organizer's phone number.
-* **Organizer Website** (page 17, required: false): Enter the organizer's website.
-* **Submission Date** (page 18, required: false): Enter the date of submission.
-* **Submission Time** (page 19, required: false): Enter the time of submission.
-* **Submission Time Zone** (page 20, required: false): Select the time zone of submission.
-* **Submission Location** (page 21, required: false): Enter the location of submission.
-* **Submission File** (page 22, required: false): Upload a file related to submission.
-* **Creative Commons License Notes** (page 23, required: false): Enter any notes on creative commons license.
-* **Usage Agreement Notes** (page 24, required: false): Enter any notes on usage agreement.
-* **Usage Agreement Acceptance** (page 25, required: false, type: select one):
-	+ **accepted**: This means the user has accepted the usage agreement.
-	+ **declined**: This means the user has declined the usage agreement.
-* **User Confirmation** (page 26, required: false, type: select multiple):
-	+ **confirmation 1**: This is the first confirmation.
-	+ **confirmation 2**: This is the second confirmation.
-	+ **confirmation 3**: This is the third confirmation.
-	+ **confirmation 4**: This is the fourth confirmation.
+* **Additional Notes** (page 1, optional): Optional details about your submission the organizer should know, such as credits, cast, or how the footage was created.
+* **Submission Title** (page 2, required): The title of the creative work you are submitting.
+* **Submission File** (page 3, required): Attach the file for your submission (video, image, or document).
+* **Usage Purpose** (page 4, required, select multiple): Select where you allow your footage to be shown or used.
+	+ **Contests**: Your footage may be used as part of contest programming or judging.
+	+ **Festivals**: Your footage may be screened or promoted at festivals.
+	+ **Campaigns**: Your footage may be used in marketing or promotional campaigns.
+* **Email** (page 5, required): We will use this address to confirm your submission and send you the usage agreement.
+* **Phone Number** (page 6, optional): Optional contact number in case the organizer needs to reach you about your submission.
+* **Usage Rights** (page 7, required, select one): Choose the scope of rights you are granting to the organizer.
+	+ **All rights granted**: You grant the organizer full rights to the footage for the selected purposes.
+	+ **Exclusive rights to the organizer**: Only the organizer may use the footage for the selected purposes.
+	+ **Non-exclusive rights to the organizer**: The organizer may use the footage, and you keep the right to license it elsewhere.
+* **Usage Duration** (page 8, optional, select multiple): Choose how long the organizer may use your footage.
+	+ **In perpetuity (forever)**: The footage may be used indefinitely.
+	+ **Until you terminate the agreement**: The footage may be used until you formally withdraw consent.
+	+ **Until either party cancels**: The footage may be used until the organizer or you cancel the agreement.
+* **Cancellation** (page 9, informational note): You may withdraw your consent in writing at any time by contacting the organizer. Withdrawal stops new uses of your footage but does not require removal of materials that have already been published or are in production.
+* **Submission Agreement** (page 10, informational note): By submitting, you confirm that the footage is your own work or that you have the rights to it, and that it does not infringe the rights of any third party.
+* **Creative Commons License** (page 11, optional, select one): If your work will be released under a Creative Commons license, choose the one that applies.
+	+ **Attribution (CC BY)**: Others may use and adapt the work if they credit you.
+	+ **Attribution-ShareAlike (CC BY-SA)**: Adaptations must be shared under the same license.
+	+ **Attribution-NoDerivs (CC BY-ND)**: Others may use the work but not adapt it.
+	+ **Attribution-NonCommercial (CC BY-NC)**: Use is limited to non-commercial purposes with credit.
+	+ **No Creative Commons license**: You are not applying a Creative Commons license to your work.
+* **Usage Agreement** (page 12, informational note): The usage agreement defines how, where, and for how long the organizer may use your footage. Review the agreement text provided by the organizer before accepting.
+* **Organizer Contact Notes** (page 13, optional): Any additional contact details or instructions for reaching the organizer.
+* **Organizer Name** (page 14, optional): Name of the organization or individual running the competition.
+* **Organizer Email** (page 15, optional): Email address to contact the organizer about your consent.
+* **Organizer Phone** (page 16, optional): Phone number to contact the organizer.
+* **Organizer Website** (page 17, optional): Website where the competition and its rules are published.
+* **Submission Date** (page 18, optional): The date this form is submitted.
+* **Submission Time** (page 19, optional): The time this form is submitted.
+* **Submission Time Zone** (page 20, optional): The time zone your submission time refers to.
+* **Submission Location** (page 21, optional): City and country where the footage was created or submitted.
+* **Creative Commons License Notes** (page 22, optional): If you selected a specific Creative Commons license, describe it here, including any attribution requirements.
+* **Usage Agreement Notes** (page 23, optional): Add any conditions or exceptions you want included in the usage agreement.
+* **Usage Agreement Acceptance** (page 24, required, select one): Do you accept the usage agreement as described for your submission?
+	+ **Accepted**: You accept the usage agreement.
+	+ **Declined**: You do not accept the usage agreement.
+* **User Confirmation** (page 25, required, select multiple): Confirm each statement before submitting your consent.
+	+ **I confirm my submission is my own original work.**
+	+ **I confirm I have the right to grant the usage rights selected above.**
+	+ **I understand my footage may be used for the purposes and duration I selected.**
+	+ **I understand I can withdraw consent by contacting the organizer.**
+
+## Before Publishing
+Before you make this form live, confirm that the competition's official rules match the usage rights, purposes, and duration offered on this form, and have a person authorized by the organizer review the consent wording. Keep completed forms as written records of consent for at least as long as the footage may be used, and make sure creators can reach the organizer to withdraw consent. This form documents permission but is not a substitute for a formal rights agreement or legal advice, so do not present it as one; have an attorney review the terms if the competition involves high-value or broadcast content.

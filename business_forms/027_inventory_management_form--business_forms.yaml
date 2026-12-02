@@ -1,91 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: inventory_management_form
+    title: Inventory Management Form
     pages:
     - id: 1
-      name: store_id
-      label: Store ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: employee_id
-      label: Employee ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: product_id
-      label: Product ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
       name: product_name
       label: Product Name
-      hint: null
+      hint: Enter the name of the product being recorded
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: product_sku
+      label: Product SKU
+      hint: Enter the stock keeping unit code for this product
       type: text
       options: []
       required: false
+    - id: 3
+      name: product_category
+      label: Product Category
+      hint: Select the category this product belongs to
+      type: select_one
+      options:
+      - Raw Materials
+      - Finished Goods
+      - Consumables
+      - Spare Parts
+      - Other
+      required: false
+    - id: 4
+      name: quantity_on_hand
+      label: Quantity on Hand
+      hint: Enter the current quantity available in stock
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: unit_of_measure
+      label: Unit of Measure
+      hint: Select the unit used to count this product
+      type: select_one
+      options:
+      - Each
+      - Box
+      - Kilogram
+      - Liter
+      - Meter
+      required: false
     - id: 6
-      name: product_description
-      label: Product Description
-      hint: null
+      name: storage_location
+      label: Storage Location
+      hint: Enter the aisle, shelf, or warehouse location
       type: text
       options: []
       required: false
     - id: 7
-      name: price
-      label: Price
-      hint: null
+      name: unit_price
+      label: Unit Price
+      hint: Enter the unit cost or selling price in your local currency
       type: number
       options: []
       required: false
     - id: 8
       name: reorder_point
       label: Reorder Point
-      hint: null
+      hint: Enter the quantity at which a reorder should be triggered
       type: number
       options: []
       required: false
     - id: 9
       name: reorder_quantity
       label: Reorder Quantity
-      hint: null
+      hint: Enter the quantity to order when stock reaches the reorder point
       type: number
       options: []
       required: false
     - id: 10
-      name: vendor
-      label: Vendor
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: supplier_name
+      label: Supplier Name
+      hint: Enter the name of the primary supplier for this product
+      type: text
+      options: []
       required: false
     - id: 11
-      name: supplier_id
-      label: Supplier ID
-      hint: null
-      type: number
+      name: last_updated_by
+      label: Last Updated By
+      hint: Enter the name of the person making this update
+      type: text
       options: []
       required: false
     - id: 12
-      name: supplier_name
-      label: Supplier Name
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any handling, expiration, or storage notes
       type: text
       options: []
       required: false

@@ -4,92 +4,90 @@ inputSchema:
     title: Student Needs Assessment Survey
     pages:
     - id: 1
-      name: student_needs_assessment_survey
-      label: what_is_the_most_challenging_part_of_your_current_program_of_study
-      hint: null
+      name: program_name
+      label: Your Program of Study
+      hint: Enter the program or course you are currently enrolled in.
       type: text
       options: []
       required: false
     - id: 2
-      name: student_needs_assessment_survey
-      label: how_do_students_really_feel_about_our_tutors
-      hint: null
+      name: challenges
+      label: What is the most challenging part of your program?
+      hint: Describe the biggest difficulty you currently face with your studies.
       type: text
       options: []
       required: false
     - id: 3
-      name: student_needs_assessment_survey
-      label: what_did_you_find_helpful_in_your_teaching_experience
-      hint: null
+      name: tutor_feedback
+      label: How do you feel about our tutors?
+      hint: Share honest feedback about your experience with tutors so far.
       type: text
       options: []
       required: false
     - id: 4
-      name: student_needs_assessment_survey
-      label: student_needs
-      hint: null
+      name: helpful_resources
+      label: What has been most helpful to you?
+      hint: Mention any tools, resources, or teaching approaches that have worked well.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: needs_help
+      label: Do you need additional support?
+      hint: Let us know whether you would benefit from extra support right now.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 6
+      name: support_areas
+      label: Which areas do you need support in?
+      hint: Select all that apply. Skip if you do not need support.
+      type: select_multiple
+      options:
+      - Academic tutoring
+      - Study skills and organization
+      - Time management
+      - Career guidance
+      - Mental health and well-being
+      - Financial aid and scholarships
+      - Technology or software access
+      required: false
+    - id: 7
+      name: learn_more_topics
+      label: What would you like to learn more about?
+      hint: Suggest topics, workshops, or tools you would find useful.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: updates_opt_in
+      label: Would you like to receive updates on new resources and tools?
+      hint: Choose whether you want occasional updates about available support.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 5
-      name: student_needs_assessment_survey
-      label: student_needs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: student_needs_assessment_survey
-      label: date_of_completion
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: student_needs_assessment_survey
-      label: time_of_completion
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: student_needs_assessment_survey
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 9
-      name: student_needs_assessment_survey
-      label: email
-      hint: null
+      name: email
+      label: Email Address (Optional)
+      hint: Only add your email if you are happy to be contacted about your responses.
       type: email
       options: []
       required: false
     - id: 10
-      name: student_needs_assessment_survey
-      label: phone
-      hint: null
+      name: phone
+      label: Phone Number (Optional)
+      hint: Only add a phone number if you are happy to be contacted that way.
       type: text
       options: []
       required: false
     - id: 11
-      name: student_needs_assessment_survey
-      label: what_would_you_like_to_learn_more_about
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else you would like the support team to know.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: student_needs_assessment_survey
-      label: do_you_want_to_receive_regular_updates_on_new_resources_and_tools
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -6,45 +6,70 @@ inputSchema:
     - id: 1
       name: student_name
       label: Student Name
-      hint: First and last name
+      hint: Enter the student's full first and last name.
       type: text
       options: []
       required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 3
-      name: phone
-      label: Phone
-      hint: 'Format: XXX-XXX-XXXX'
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: Enter the name of the parent or guardian submitting on the student's behalf, if applicable.
       type: text
       options: []
       required: false
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Enter a valid email address where we can reach you about the request.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: course
-      label: Course
-      hint: Select one course
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number in the format XXX-XXX-XXXX, if you would like to be contacted by phone.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: grade_level
+      label: Grade or Education Level
+      hint: Select the student's current grade or education level.
       type: select_one
       options:
-      - Math 101
-      - English 101
-      - Science 101
+      - Elementary school
+      - Middle school
+      - High school
+      - College or university
+      - Adult learner
+      - Other
       required: true
-    - id: 5
-      name: homework_question
-      label: Homework Question
-      hint: null
+    - id: 6
+      name: course_subject
+      label: Course or Subject
+      hint: Select the course or subject the student needs help with.
+      type: select_one
+      options:
+      - Math
+      - English
+      - Science
+      - History or social studies
+      - Foreign language
+      - Computer science
+      - Test preparation
+      - Other
+      required: true
+    - id: 7
+      name: topic_details
+      label: Specific Topic or Question
+      hint: Describe the specific homework question or topic the student needs help with, in as much detail as possible.
       type: text
       options: []
       required: true
-    - id: 6
-      name: tutor_preferred_language
-      label: Preferred Language
-      hint: Select all languages you can work with
+    - id: 8
+      name: preferred_language
+      label: Preferred Language for Tutoring
+      hint: Select the languages you would like the tutor to be able to work in.
       type: select_multiple
       options:
       - English
@@ -52,150 +77,48 @@ inputSchema:
       - French
       - Arabic
       - Chinese
+      - Other
       required: false
-    - id: 7
-      name: tutor_subject
-      label: Tutor Subject
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: message
-      label: Message
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: preferred_schedule
+      label: Preferred Schedule
+      hint: Enter the days and times that work best for tutoring sessions, if you have a preference.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      name: session_format
+      label: Preferred Session Format
+      hint: Select how you would like tutoring sessions to take place.
       type: select_one
       options:
-      - Student
-      - Tutor
-      - Both
-      required: true
+      - In person
+      - Online video session
+      - Either
+      required: false
     - id: 11
-      name: submitted_to
-      label: Submitted To
-      hint: null
+      name: how_heard
+      label: How Did You Hear About Us
+      hint: Select how you learned about our tutoring service, if you would like to share.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - School or teacher referral
+      - Friend or family
+      - Online search
+      - Social media
+      - Other
+      required: false
     - id: 12
-      name: submitted_on
-      label: Submitted On
-      hint: null
-      type: date
+      name: additional_message
+      label: Additional Message
+      hint: Add any other information that would help us match you with the right tutor.
+      type: text
       options: []
       required: false
     - id: 13
-      name: submitted_time
-      label: Submitted Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: updated_on
-      label: Updated On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: updated_time
-      label: Updated Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: created_by
-      label: Created By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: created_on
-      label: Created On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: created_time
-      label: Created Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: submitted_time
-      label: Submitted Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: updated_date
-      label: Updated Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: updated_time
-      label: Updated Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: assigned_group
-      label: Assigned Group
-      hint: null
+      name: consent_contact
+      label: Consent to Be Contacted
+      hint: Confirm that we may contact you by phone or email about this request.
       type: select_one
       options:
       - 'Yes'

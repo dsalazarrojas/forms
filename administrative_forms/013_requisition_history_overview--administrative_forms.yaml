@@ -1,89 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: requisition_history_overview
+    title: Requisition History Overview
     pages:
     - id: 1
-      name: requisition_date
-      label: Requisition Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
-      name: requisitioner
-      label: Requisitioner
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: requisition_number
       label: Requisition Number
-      hint: null
+      hint: Reference number from the original requisition.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: requisitioner_name
+      label: Requisitioner Name
+      hint: Person who submitted the original requisition.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Team or cost center for this requisition.
       type: text
       options: []
       required: false
     - id: 4
+      name: requisition_date
+      label: Original Requisition Date
+      hint: When the requisition was first submitted.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: requisition_type
+      label: Requisition Type
+      hint: Category of the original request.
+      type: select_one
+      options:
+      - Materials
+      - Services
+      - Equipment
+      - Other
+      required: false
+    - id: 6
       name: requisition_status
-      label: Requisition Status
-      hint: null
+      label: Current Status
+      hint: Latest status of this requisition.
       type: select_one
       options:
       - Approved
+      - Pending Approval
       - Denied
-      - Reopened
       - Cancelled
       - Closed
-      required: false
-    - id: 5
+      required: true
+    - id: 7
       name: requisition_amount
       label: Requisition Amount
-      hint: null
+      hint: Total value of the requisition.
       type: number
       options: []
       required: false
-    - id: 6
-      name: requisition_type
-      label: Requisition Type
-      hint: null
-      type: select_multiple
-      options:
-      - Material
-      - Service
-      required: false
-    - id: 7
-      name: approver
-      label: Approver
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 8
-      name: requisition_details
-      label: Requisition Details
-      hint: null
+      name: approver_name
+      label: Approver Name
+      hint: Person who last reviewed or approved it.
       type: text
       options: []
       required: false
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: requisition_details
+      label: Summary or Outcome
+      hint: Brief summary of what was requested and the final outcome.
+      type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: Email
-      hint: null
+      name: reviewer_email
+      label: Reviewer Email
+      hint: For questions about this history record.
       type: email
       options: []
       required: false
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: review_date
+      label: Review Date
+      hint: Date you are completing this overview.
+      type: date
       options: []
       required: false

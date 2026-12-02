@@ -1,197 +1,193 @@
 inputSchema:
   type: object
   properties:
-    title: volunteer_safety_checklist
+    title: Volunteer Safety Profile Checklist
     pages:
     - id: 1
-      name: first_name
-      label: first_name
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Volunteer coordinators use this checklist to record who to call in an emergency,
+        what health information responders should know, and whether you are prepared
+        for the site's hazards.
+      type: note
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: last_name
-      hint: null
+      name: volunteer_full_name
+      label: Volunteer Full Name
+      hint: Your full legal name as it should appear on site records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Address the coordinator can reach you at.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: phone_number
-      hint: null
-      type: number
+      label: Mobile Phone Number
+      hint: Number you carry while volunteering, including country code if applicable.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: emergency_contact_name
-      label: emergency_contact_name
-      hint: null
+      name: emergency_contact_name_1
+      label: Primary Emergency Contact Name
+      hint: Person we should call first if something happens to you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
+      name: emergency_contact_relationship_1
+      label: Relationship to Primary Contact
+      hint: E.g., parent, spouse, friend.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: medical_conditions
-      label: medical_conditions
-      hint: null
+      name: emergency_contact_phone_1
+      label: Primary Contact Phone
+      hint: Best daytime number for this contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: allergies
-      label: allergies
-      hint: null
+      name: emergency_contact_name_2
+      label: Secondary Emergency Contact Name
+      hint: Backup contact if the first cannot be reached.
       type: text
       options: []
       required: false
     - id: 9
-      name: safety_protocols
-      label: safety_protocols
-      hint: null
+      name: emergency_contact_relationship_2
+      label: Relationship to Secondary Contact
+      hint: E.g., sibling, roommate.
       type: text
       options: []
       required: false
     - id: 10
-      name: emergency_procedures
-      label: emergency_procedures
-      hint: null
+      name: emergency_contact_phone_2
+      label: Secondary Contact Phone
+      hint: Phone number for the backup contact.
       type: text
       options: []
       required: false
     - id: 11
-      name: medical_facility
-      label: medical_facility
-      hint: null
+      name: medical_conditions_relevant_to_service
+      label: Relevant Health Information
+      hint: Optional. Only include conditions a first responder would need to know (e.g.,
+        diabetes, epilepsy). Disclosure is voluntary.
       type: text
       options: []
       required: false
     - id: 12
-      name: nearest_emergency_contact
-      label: nearest_emergency_contact
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: Especially any that could cause a severe reaction on site (food, insect,
+        latex).
       type: text
       options: []
       required: false
     - id: 13
-      name: nearest_emergency_location
-      label: nearest_emergency_location
-      hint: null
+      name: medications_carried
+      label: Emergency Medications Carried
+      hint: Items like an inhaler or adrenaline auto-injector and where you keep them.
       type: text
       options: []
       required: false
     - id: 14
-      name: emergency_phone
-      label: emergency_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: first_aid_training_level
+      label: First Aid Training Level
+      hint: Highest current certification you hold.
+      type: select_one
+      options:
+      - None
+      - Basic first aid certificate
+      - Workplace or standard first aid
+      - Advanced or wilderness first aid
+      - Medical professional
+      required: true
     - id: 15
-      name: medical_supplies
-      label: medical_supplies
-      hint: null
-      type: select_multiple
+      name: cpr_status
+      label: CPR Certification Status
+      hint: Whether your CPR training is current.
+      type: select_one
       options:
-      - AED
-      - EpiPen
-      - First Aid Kit
-      - First Aid Training
-      - CPR
-      - Oxygen
-      - Gloves
-      - Mask
-      - Tourniquet
-      required: false
+      - Certified - current
+      - Certified - expired
+      - Not certified
+      required: true
     - id: 16
-      name: first_aid_kit
-      label: first_aid_kit
-      hint: null
+      name: first_aid_kit_access
+      label: First Aid Kit Access
+      hint: What equipment you can rely on during service.
       type: select_one
       options:
-      - Basic
-      - Advanced
-      - Both
-      required: false
+      - Personal kit I carry
+      - Site kit available
+      - Both personal and site kits
+      - Neither
+      required: true
     - id: 17
-      name: first_aid_training
-      label: first_aid_training
-      hint: null
+      name: site_hazards_reviewed
+      label: Site Hazards Reviewed
+      hint: Have you gone over the site's specific hazards with your coordinator?
       type: select_one
       options:
-      - Basic
-      - Advanced
-      - Both
-      required: false
+      - 'Yes'
+      - No - not yet
+      required: true
     - id: 18
-      name: oxygen_equipment
-      label: oxygen_equipment
-      hint: null
+      name: ppe_needed
+      label: Required PPE
+      hint: Protective equipment needed for your role.
       type: select_multiple
       options:
-      - Portable
-      - Inpatient
-      required: false
+      - Gloves
+      - High-visibility vest
+      - Hard hat
+      - Eye protection
+      - Face mask
+      - None required
+      required: true
     - id: 19
-      name: emergency_plan
-      label: emergency_plan
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: assembly_point_known
+      label: Assembly Point Known
+      hint: Do you know where to gather if the site is evacuated?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 20
-      name: emergency_contact_name_1
-      label: emergency_contact_name_1
-      hint: null
+      name: nearest_medical_facility
+      label: Nearest Hospital or Clinic
+      hint: Closest emergency department to your usual volunteering location, if known.
       type: text
       options: []
       required: false
     - id: 21
-      name: emergency_contact_phone_1
-      label: emergency_contact_phone_1
-      hint: null
-      type: text
+      name: safety_briefing_date
+      label: Safety Briefing Date
+      hint: Date of your most recent site safety briefing.
+      type: date
       options: []
       required: false
     - id: 22
-      name: emergency_contact_relationship_1
-      label: emergency_contact_relationship_1
-      hint: null
+      name: emergency_plan_acknowledgment
+      label: Emergency Plan Acknowledgment
+      hint: Type your full name to confirm you have read and understood the volunteer
+        emergency plan.
       type: text
       options: []
-      required: false
+      required: true
     - id: 23
-      name: emergency_contact_name_2
-      label: emergency_contact_name_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact_phone_2
-      label: emergency_contact_phone_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: emergency_contact_relationship_2
-      label: emergency_contact_relationship_2
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Anything else the coordinator should know about your safety or availability.
       type: text
       options: []
       required: false

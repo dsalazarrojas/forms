@@ -1,121 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: personal_protective_equipment_checklist_form
+    title: Personal Protective Equipment Daily Check
     pages:
     - id: 1
-      name: work_site_id
-      label: Work Site
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: work_site
+      label: Work Site or Location
+      hint: Site name or code where PPE is being checked
+      type: text
+      options: []
+      required: true
     - id: 2
+      name: work_date
+      label: Work Date
+      hint: Date of this PPE check (MM/DD/YYYY)
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: employee_name
+      label: Employee Name
+      hint: Full name of the person using the PPE
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: employee_id
       label: Employee ID
-      hint: null
-      type: number
+      hint: Staff or badge number for the employee
+      type: text
       options: []
       required: false
-    - id: 3
-      name: equipment_id
-      label: Equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: safety_equipment_provided
-      label: Is Safety Equipment Provided
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 5
-      name: safety_equipment_inspected
-      label: Is Safety Equipment Inspected
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: task_description
+      label: Task Being Performed
+      hint: Brief description of the work requiring PPE today
+      type: text
+      options: []
       required: false
     - id: 6
-      name: personal_equipment_list
-      label: Personal Equipment
-      hint: null
+      name: ppe_required
+      label: PPE Required for This Task
+      hint: Check every item required for today's task
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Hard Hat / Helmet
+      - Safety Glasses / Goggles
+      - High-Visibility Vest
+      - Gloves
+      - Steel-Toe Boots
+      - Hearing Protection
+      - Respirator / Dust Mask
+      - Fall Protection Harness
+      required: true
     - id: 7
-      name: is_worn
-      label: Is Worn
-      hint: null
+      name: ppe_provided
+      label: Was All Required PPE Provided
+      hint: Confirm whether every required item was available at start of shift
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Yes — All Provided
+      - No — Some Items Missing
+      required: true
     - id: 8
-      name: is_maintained
-      label: Is Maintained
-      hint: null
+      name: ppe_condition
+      label: PPE Condition at Start of Shift
+      hint: Overall condition of the PPE before work began
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Good — No Defects
+      - Acceptable — Minor Wear
+      - Poor — Needs Replacement
+      required: true
     - id: 9
-      name: is_checked_out
-      label: Is Checked Out
-      hint: null
+      name: ppe_worn_correctly
+      label: Was PPE Worn Correctly
+      hint: Observed during the check — was PPE fitted and worn properly
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Yes — Worn Correctly Throughout
+      - Partially — Corrected On Site
+      - No — Non-Compliant
+      required: true
     - id: 10
-      name: is_returned
-      label: Is Returned
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: deficiencies_noted
+      label: Deficiencies Noted
+      hint: Describe any missing, damaged, or ill-fitting items
+      type: text
+      options: []
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: What was done to fix deficiencies — replacements issued, retraining, etc.
+      type: text
       options: []
       required: false
     - id: 12
-      name: work_start_time
-      label: Work Start Time
-      hint: null
-      type: date
+      name: shift_start_time
+      label: Shift Start Time
+      hint: When the shift or task began
+      type: time
       options: []
       required: false
     - id: 13
-      name: work_finish_time
-      label: Work Finish Time
-      hint: null
+      name: shift_end_time
+      label: Shift End Time
+      hint: When the shift or PPE check ended
       type: time
       options: []
       required: false
     - id: 14
-      name: work_date
-      label: Work Date
-      hint: null
-      type: date
+      name: supervisor_name
+      label: Supervisor or Inspector Name
+      hint: Person who verified this PPE check
+      type: text
       options: []
-      required: false
+      required: true

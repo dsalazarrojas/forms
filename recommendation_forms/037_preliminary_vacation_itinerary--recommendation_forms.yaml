@@ -1,197 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: preliminary_vacation_itinerary
+    title: Preliminary Vacation Itinerary Form
     pages:
     - id: 1
-      name: client_id
-      label: client_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Name
+      hint: Enter the traveler's full name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: client_email
+      label: Contact Email
+      hint: Enter a valid email address so the travel agent can send you the draft itinerary.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: arrival_date
-      label: arrival_date
-      hint: null
-      type: date
+      name: client_phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached, if needed.
+      type: text
       options: []
       required: false
     - id: 4
-      name: departure_date
-      label: departure_date
-      hint: null
+      name: destination
+      label: Destination
+      hint: Tell us where you would like to go, for example "Barcelona, Spain."
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: arrival_date
+      label: Arrival Date
+      hint: Enter the date your trip begins.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: travel_type
-      label: travel_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 6
-      name: travel_agent
-      label: travel_agent
-      hint: null
+      name: departure_date
+      label: Departure Date
+      hint: Enter the date your trip ends.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: party_size
+      label: Number of Travelers
+      hint: Enter how many people will be traveling, including yourself.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: travel_type
+      label: Travel Type
+      hint: Choose the kind of trip you have in mind.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: travel_agent_note
-      label: travel_agent_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: travel_agent_email
-      label: travel_agent_email
-      hint: null
-      type: email
-      options: []
-      required: false
+      - Air
+      - Cruise
+      - Land tour
+      - Road trip
+      - Mixed or other
+      required: true
     - id: 9
-      name: travel_agent_phone
-      label: travel_agent_phone
-      hint: null
-      type: text
-      options: []
+      name: budget_range
+      label: Budget Range
+      hint: Select a rough budget range so we can suggest options that fit.
+      type: select_one
+      options:
+      - Budget-friendly
+      - Mid-range
+      - Luxury
+      - Flexible
       required: false
     - id: 10
-      name: client_message
-      label: client_message
-      hint: null
-      type: text
-      options: []
+      name: accommodation_preference
+      label: Accommodation Preference
+      hint: Choose your preferred type of lodging, if you have one.
+      type: select_one
+      options:
+      - Hotel
+      - Resort
+      - Vacation rental
+      - Hostel
+      - Not sure
       required: false
     - id: 11
-      name: client_message
-      label: client_message_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: hotel
-      label: hotel
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: hotel_note
-      label: hotel_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: hotel_email
-      label: hotel_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: hotel_phone
-      label: hotel_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: car_rental
-      label: car_rental
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: car_rental_note
-      label: car_rental_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: car_rental_email
-      label: car_rental_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: car_rental_phone
-      label: car_rental_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: activity
-      label: activity
-      hint: null
+      name: interests
+      label: Interests
+      hint: Select what you would like to do on your trip. Choose all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Beaches
+      - Culture and history
+      - Food and dining
+      - Outdoor adventure
+      - Nightlife
+      - Family-friendly activities
       required: false
-    - id: 21
-      name: activity_note
-      label: activity_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: activity_email
-      label: activity_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: activity_phone
-      label: activity_phone
-      hint: null
+    - id: 12
+      name: client_message
+      label: Special Requests or Notes
+      hint: Tell us anything else we should know, such as mobility needs, allergies, celebrations, or specific requests.
       type: text
       options: []
       required: false
-    - id: 24
-      name: activity_additional_info
-      label: activity_additional_info
-      hint: null
+    - id: 13
+      name: travel_agent_name
+      label: Travel Agent Name
+      hint: Enter the name of the travel agent preparing your itinerary, if one has already been assigned.
       type: text
-      options: []
-      required: false
-    - id: 25
-      name: client_signature
-      label: client_signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 26
-      name: agent_signature
-      label: agent_signature
-      hint: null
-      type: note
       options: []
       required: false

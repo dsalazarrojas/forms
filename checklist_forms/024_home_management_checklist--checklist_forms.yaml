@@ -1,188 +1,161 @@
 inputSchema:
   type: object
   properties:
-    title: home_management_checklist
+    title: Home Management Checklist
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: checklist_period
+      label: What period does this checklist cover?
+      hint: "Pick the routine cycle you are working through."
+      type: select_one
+      options:
+      - Weekly routine
+      - Monthly routine
+      - Quarterly deep clean
+      required: true
     - id: 2
-      name: household_tasks
-      label: Household Tasks
-      hint: null
-      type: text
+      name: period_start_date
+      label: Period starting
+      hint: "The first day of the week or month this checklist covers."
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: maintenance_scheduling
-      label: Maintenance Scheduling
-      hint: null
+      name: completed_by
+      label: Completed by
+      hint: "Who filled out this round of the checklist."
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: maintenance_tasks
-      label: Maintenance Tasks
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: kitchen_cleaned
+      label: Kitchen cleaned
+      hint: "Counters wiped, sink empty, stovetop and appliances wiped down."
+      type: select_one
+      options:
+      - Done
+      - Skipped
+      - Needs attention
+      required: true
     - id: 5
-      name: household_expenses
-      label: Household Expenses
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: bathrooms_cleaned
+      label: Bathrooms cleaned
+      hint: "Toilet, shower, sink, and mirrors scrubbed and restocked."
+      type: select_one
+      options:
+      - Done
+      - Skipped
+      - Needs attention
+      required: true
     - id: 6
-      name: household_members
-      label: Household Members
-      hint: null
-      type: text
-      options: []
+      name: floors_vacuumed_mopped
+      label: Floors vacuumed and mopped
+      hint: "All main rooms, including under furniture where reachable."
+      type: select_one
+      options:
+      - Done
+      - Skipped
+      - Needs attention
       required: false
     - id: 7
-      name: household_pets
-      label: Household Pets
-      hint: null
-      type: text
-      options: []
+      name: laundry_done
+      label: Laundry done
+      hint: "Wash, dry, and put away — not left sitting in baskets."
+      type: select_one
+      options:
+      - Done
+      - Skipped
+      - Needs attention
       required: false
     - id: 8
-      name: household_equipment
-      label: Household Equipment
-      hint: null
-      type: text
-      options: []
+      name: trash_and_recycling_out
+      label: Trash and recycling taken out
+      hint: "Bins emptied to the curb or collection point on time."
+      type: select_one
+      options:
+      - Done
+      - Skipped
+      - Needs attention
       required: false
     - id: 9
-      name: household_furniture
-      label: Household Furniture
-      hint: null
-      type: text
-      options: []
+      name: hvac_filter_checked
+      label: Air filter checked
+      hint: "Pull the HVAC filter and check if it still looks clean."
+      type: select_one
+      options:
+      - Checked and fine
+      - Needs replacement
+      - Not checked this period
       required: false
     - id: 10
-      name: household_decor
-      label: Household Decor
-      hint: null
-      type: text
-      options: []
+      name: smoke_alarm_test
+      label: Smoke alarm test
+      hint: "Press each alarm's test button until it sounds."
+      type: select_one
+      options:
+      - Tested and working
+      - Battery low or not sounding
+      - Not tested this period
       required: false
     - id: 11
-      name: household_plants
-      label: Household Plants
-      hint: null
-      type: text
-      options: []
+      name: water_leak_check
+      label: Water leak check
+      hint: "Look under sinks, around the water heater, and at appliance hoses."
+      type: select_one
+      options:
+      - No leaks found
+      - Leak or dampness noticed
+      - Not checked this period
       required: false
     - id: 12
-      name: household_waste
-      label: Household Waste
-      hint: null
+      name: maintenance_notes
+      label: Maintenance notes
+      hint: "Describe anything that needs repair, who you contacted, and when."
       type: text
       options: []
       required: false
     - id: 13
-      name: welcome
-      label: Welcome
-      hint: null
-      type: text
-      options: []
+      name: supplies_running_low
+      label: Supplies running low
+      hint: "Tick everything that should go on the next shopping list."
+      type: select_multiple
+      options:
+      - Dish soap
+      - Laundry detergent
+      - Paper towels and toilet paper
+      - Trash bags
+      - Cleaning products
+      - Toiletries
+      - Other
       required: false
     - id: 14
-      name: household_purpose
-      label: Household Purpose
-      hint: null
-      type: text
-      options: []
+      name: bills_status
+      label: Household bills status
+      hint: "Rent or mortgage, utilities, insurance, and subscriptions for this period."
+      type: select_one
+      options:
+      - All paid and current
+      - One or more pending
+      - Behind and needs a plan
       required: false
     - id: 15
-      name: notes
-      label: Notes
-      hint: null
+      name: budget_notes
+      label: Budget notes
+      hint: "Anything unusual this period — a big repair, a refund, a bill that jumped."
       type: text
       options: []
       required: false
     - id: 16
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: phone
-      label: Phone
-      hint: null
+      name: priorities_next_period
+      label: Top priorities for next period
+      hint: "The two or three things that must happen before the next checklist round."
       type: text
       options: []
       required: false
-    - id: 18
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: select_one
-      label: Select One
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
-    - id: 22
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
-      - D
-      - E
-      required: false
-    - id: 23
-      name: integer
-      label: Integer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: decimal
-      label: Decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: text
-      label: Text
-      hint: null
+    - id: 17
+      name: additional_notes
+      label: Additional notes
+      hint: "Anything else worth remembering about how this period went."
       type: text
       options: []
       required: false

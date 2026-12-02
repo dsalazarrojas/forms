@@ -1,37 +1,39 @@
-# youth_business_market_registration_form - Help Guide
+# Youth Business Market Registration — Help Guide
+
 ## Purpose
-This form is for registering a youth business in a market. It is designed to gather necessary information from both the organizers and participants of a youth business market.
+
+This form lets young entrepreneurs register to sell their products or services at a youth business market. It is completed by a parent or guardian on behalf of the youth participant and collects the participant's details, business information, preferred market date and location, and logistical needs. Organizers use the registrations to allocate stall space and plan the event.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide participant information: Enter your name and contact details in the "Participant Information" section.
-2. Enter business details: Provide the name of your business, market date and time, registration fee, and event organizer information.
-3. Select event specifics: Choose "Yes" or "No" for event organizer, business license, and participant count.
-4. Provide additional details: Fill in the "Event Description", "Event Location", and "Additional Participant Information" sections with specific details about your event.
-5. Select business category and additional info: Select the "Business Category" and provide additional information in the "Additional Info" and "Additional Info 2" sections.
+1. Enter the youth participant's name and age, plus the parent or guardian's name, email, and phone for all event communication.
+2. Describe the youth business: enter the business name, select its category, write a short description of what will be sold, and choose the preferred market date and location.
+3. Answer the logistical questions — prior participation, electricity and table needs — confirm parent or guardian consent, and add any final notes before submitting.
 
 ## Field-by-Field Explanation
-* **Participant Information (Participant Information, text, optional)**: Enter your name and any other relevant information.
-* **Business Name (text, optional)**: Enter the name of your youth business.
-* **Market Date (date, optional)**: Enter the date of the market.
-* **Market Time (time, optional)**: Enter the time of the market.
-* **Registration Fee (number, optional)**: Enter the registration fee for the market.
-* **Event Organizer (select_one, optional)**: Choose "Yes" if you are an event organizer.
-* **Contact Person (text, optional)**: Enter the contact person's name and contact details.
-* **Email (email, optional)**: Enter your email address.
-* **Phone (text, optional)**: Enter your phone number.
-* **Event Details (note, optional)**: Enter a description of your event in the text box.
-* **Business License (select_multiple, optional)**: Choose "Yes" if you have a business license.
-* **Participant Count (number, optional)**: Enter the number of participants.
-* **Business Type (select_multiple, optional)**: Choose "Yes" if your business type is relevant.
-* **Market Location (select_multiple, optional)**: Choose "Yes" if you are holding your market at a specific location.
-* **Event Description (text, optional)**: Enter a description of your event.
-* **Additional Participant Information (text, optional)**: Enter any additional participant information.
-* **Business Category (select_one, optional)**: Choose "Yes" if your business category is relevant.
-* **Additional Info (text, optional)**: Enter any additional information.
-* **Additional Info 2 (text, optional)**: Enter any more additional information.
-* **Participant Info 3 (text, optional)**: Enter any participant information.
-* **Participant Info 4 (text, optional)**: Enter any more participant information.
 
-Note: This guide is for reference only and does not include every field in this form.
+- **Participant Name** (`text`, required): The full name of the young person who will staff the stall.
+- **Participant Age** (`number`, required): The participant's age, used to verify eligibility for the youth market age range.
+- **Parent or Guardian Name** (`text`, required): The adult responsible for the registration and on-site supervision.
+- **Parent or Guardian Email** (`email`, required): Email for confirmations and pre-event instructions.
+- **Parent or Guardian Phone** (`text`, required): Phone for day-of contact or urgent updates.
+- **Youth Business Name** (`text`, required): The trading name of the youth business.
+- **Business Category** (`select_one`, required): The main type of goods or services offered.
+- **Business Description** (`text`, required): A brief description of what will be sold (eatalog, a few sentences).
+- **Preferred Market Date** (`date`, required): The date you wish to participate. Check the event calendar for available dates.
+- **Market Location Preference** (`select_one`, optional): Your preferred venue if the market runs at more than one site.
+- **Has the Participant Sold at This Market Before?** (`select_one`, optional): Whether this is a first or returning vendor — helps organizers balance new and returning participants.
+- **Do You Need Electricity at Your Stall?** (`select_one`, optional): Whether your stall requires power (for lighting, payment devices, etc.).
+- **Do You Need a Table Provided?** (`select_one`, optional): Whether the organizers should reserve a table for you.
+- **Parent or Guardian Consent** (`select_one`, required): Confirmation that the registering adult has authority to consent to the youth's participation.
+- **Additional Notes** (`text`, optional): Allergies, accessibility needs, or other information for the organizers.
+
+## Tips
+
+- Complete the business description clearly — organizers may use it in the printed program or online vendor list.
+- Register one form per youth business. If siblings run separate businesses, submit separate registrations.
+- Submitting this form holds a place in the registration queue; it does not guarantee a specific stall location.
+
+## Before publishing
+
+Confirm and publish the eligibility rules (age range, adult supervision requirement, and any business-type restrictions) alongside the form, and link to the market's terms, fee schedule, cancellation and weather policy, and photo-permission approach. Because this form collects children's information through a parent or guardian, limit access to organizer staff only, retain data only as long as needed for event planning, and do not publish participant names or business details publicly without explicit permission. Clearly state that submission is a registration request and that placement is confirmed by the organizers after review — the form itself is not an approval or license to sell.

@@ -4,19 +4,44 @@ inputSchema:
     title: Personal Finance Journal
     pages:
     - id: 1
-      name: income_source
-      label: income_source
-      hint: null
-      type: select_multiple
-      options:
-      - Income from Salary
-      - Income from Investments
-      - Income from Dividends
-      required: false
+      name: entry_date
+      label: Entry Date
+      hint: Enter the date of this journal entry.
+      type: date
+      options: []
+      required: true
     - id: 2
+      name: entry_type
+      label: Entry Type
+      hint: Select whether this entry records income or an expense.
+      type: select_one
+      options:
+      - Income
+      - Expense
+      required: true
+    - id: 3
+      name: amount
+      label: Amount
+      hint: Enter the amount of money for this entry.
+      type: number
+      options: []
+      required: true
+    - id: 4
+      name: income_source
+      label: Income Source
+      hint: Optional. Select the source if this is an income entry.
+      type: select_one
+      options:
+      - Salary
+      - Investments
+      - Dividends
+      - Freelance
+      - Other
+      required: false
+    - id: 5
       name: expense_category
-      label: expense_category
-      hint: null
+      label: Expense Category
+      hint: Optional. Select the category if this is an expense entry.
       type: select_one
       options:
       - Food
@@ -26,170 +51,33 @@ inputSchema:
       - Entertainment
       - Miscellaneous
       required: false
-    - id: 3
-      name: income_amount
-      label: income_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: expense_amount
-      label: expense_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 6
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
+      name: frequency
+      label: Recurring Frequency
+      hint: Optional. Select how often this income or expense recurs, if it is recurring.
+      type: select_one
+      options:
+      - One-time
+      - Daily
+      - Weekly
+      - Monthly
       required: false
     - id: 7
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
+      name: payment_method
+      label: Payment Method
+      hint: Optional. Select how the payment was made.
+      type: select_one
+      options:
+      - Cash
+      - Credit card
+      - Debit card
+      - Bank transfer
+      - Other
       required: false
     - id: 8
-      name: income_frequency
-      label: income_frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 9
-      name: expense_frequency
-      label: expense_frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 10
       name: notes
-      label: notes2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: notes
-      label: notes3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: notes
-      label: notes4
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: notes
-      label: notes5
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: notes
-      label: notes6
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: notes
-      label: notes7
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: notes
-      label: notes8
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: notes
-      label: notes9
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: notes
-      label: notes10
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: notes
-      label: notes11
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: notes
-      label: notes12
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: notes
-      label: notes13
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: notes
-      label: notes14
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: notes15
-      hint: null
+      label: Notes
+      hint: Add any context or details you want to remember about this entry.
       type: note
       options: []
       required: false

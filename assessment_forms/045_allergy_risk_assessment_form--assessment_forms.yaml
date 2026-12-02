@@ -121,7 +121,7 @@ inputSchema:
       hint: Any family asthma?
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes, one family member
       - Yes, multiple family members
       required: true
@@ -131,8 +131,8 @@ inputSchema:
       hint: Any family eczema?
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 15
       name: personal_history_asthma
@@ -140,7 +140,7 @@ inputSchema:
       hint: Do you have asthma?
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes, mild
       - Yes, moderate
       - Yes, severe
@@ -151,7 +151,7 @@ inputSchema:
       hint: Do you have eczema?
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes, past
       - Yes, current
       required: true
@@ -161,7 +161,7 @@ inputSchema:
       hint: Do you have hay fever?
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes, seasonal
       - Yes, perennial
       - Yes, both
@@ -191,7 +191,7 @@ inputSchema:
       hint: Have you had anaphylaxis?
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes, once
       - Yes, multiple times
       - Unknown
@@ -359,15 +359,13 @@ inputSchema:
     - id: 37
       name: assessor_signature
       label: Assessor Signature
-      hint: Provider confirmation
-      type: select_one
-      options:
-      - I certify this assessment is accurate
-      - Not yet signed
+      hint: Type the provider's full name to certify this assessment is accurate.
+      type: text
+      options: []
       required: true
     - id: 38
       name: assessment_date_signed
-      label: Assessment Date
+      label: Date Signed
       hint: Date signed
       type: date
       options: []

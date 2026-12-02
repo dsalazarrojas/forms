@@ -1,143 +1,156 @@
 inputSchema:
   type: object
   properties:
-    title: customer_churn_survey
+    title: Customer Churn Exit Survey
     pages:
     - id: 1
       name: contact_info
-      label: Contact Info
-      hint: null
+      label: Customer Tenure
+      hint: How long this customer was with us before cancelling, measured from first subscription start to cancellation date.
       type: select_one
       options:
-      - First Name
-      - Last Name
-      - Phone Number
-      - Email
+      - Less than 3 months
+      - 3 to 12 months
+      - 1 to 3 years
+      - More than 3 years
       required: false
     - id: 2
       name: reason_for_churn
-      label: Reason for Churn
-      hint: null
+      label: Contributing Factors
+      hint: Select every factor that contributed to the cancellation, not just the loudest complaint from the final call.
       type: select_multiple
       options:
-      - Poor Quality
-      - Lack of Features
-      - Cost
-      - Support
+      - Product quality issues
+      - Missing features
+      - Price or value concerns
+      - Support experience
+      - Competitor offer
+      - Business closed or changed direction
+      - Moved to an internal solution
       required: false
     - id: 3
       name: contact_frequency
-      label: Contact Frequency
-      hint: null
+      label: Support Tickets in Last 90 Days
+      hint: Whole number of support tickets this customer opened in their final three months. Enter 0 if none.
       type: number
       options: []
       required: false
     - id: 4
       name: last_contact_date
-      label: Last Contact Date
-      hint: null
+      label: Date of Final Interaction
+      hint: The date of your last conversation with the customer, whether that was the cancellation call or an earlier exchange.
       type: date
       options: []
       required: false
     - id: 5
       name: last_interaction
-      label: Last Interaction
-      hint: null
+      label: Time of Exit Conversation
+      hint: Approximate time the exit conversation took place, in 24-hour format.
       type: time
       options: []
       required: false
     - id: 6
       name: reason_for_leaving
-      label: Reason for Leaving
-      hint: null
+      label: Primary Reason for Leaving
+      hint: The single main driver of the cancellation, in the customer's own framing. Everything else is secondary detail.
       type: select_one
       options:
-      - No Longer Needed
-      - Dissatisfied with Quality
-      - Dissatisfied with Cost
+      - No longer needed
+      - Switched to a competitor
+      - Price
+      - Product gaps
+      - Support dissatisfaction
+      - Company shut down or merged
       - Other
       required: true
     - id: 7
       name: next_steps
-      label: Next Steps
-      hint: null
+      label: Retention Actions Taken
+      hint: Select every action you actually took or arranged during the exit conversation.
       type: select_multiple
       options:
-      - Review
-      - Improve
-      - Cancel
+      - Win-back offer presented
+      - Added feedback to product board
+      - Scheduled a follow-up call
+      - Downgrade offered instead of cancel
+      - No action appropriate
       required: true
     - id: 8
       name: customer_comments
-      label: Customer Comments
-      hint: null
+      label: About This Survey
+      hint: Completed by the support or account rep during or right after the cancellation conversation. It takes about five minutes.
       type: note
       options: []
       required: false
     - id: 9
       name: customer_feedback
-      label: Customer Feedback
-      hint: null
+      label: Positive Highlights Mentioned
+      hint: Anything the customer praised while leaving — this protects what works even as we lose the account.
       type: select_multiple
       options:
-      - Positive
-      - Negative
-      - Neutral
-      - Unhappy
+      - The core product
+      - The support team
+      - Ease of use
+      - The offboarding process
+      - None mentioned
       required: false
     - id: 10
       name: customer_satisfaction
-      label: Customer Satisfaction
-      hint: null
+      label: Dissatisfaction Areas
+      hint: Select every area the customer expressed dissatisfaction with. Choose the last option if they left satisfied.
       type: select_multiple
       options:
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
+      - Product reliability
+      - Value for money
+      - Support responsiveness
+      - Onboarding difficulty
+      - Billing problems
+      - Not applicable — left satisfied
       required: true
     - id: 11
-      name: customer_service_rep_name
-      label: Customer Service Rep Name
-      hint: null
+      name: winback_offers
+      label: Win-Back Offers Approved
+      hint: Which approved offers you extended, if any. Only select offers you are authorized to give.
       type: select_multiple
       options:
-      - John
-      - Jane
-      - Joe
-      required: true
+      - Discount for 3 months
+      - Plan downgrade
+      - Account pause
+      - Service credit
+      - None approved or presented
+      required: false
     - id: 12
       name: customer_service_rep_phone
-      label: Customer Service Rep Phone
-      hint: null
+      label: Your Direct Phone
+      hint: Your line, in case the customer asks for the person who handled their exit.
       type: text
       options: []
       required: false
     - id: 13
       name: customer_service_rep_email
-      label: Customer Service Rep Email
-      hint: null
+      label: Your Email
+      hint: Your address for any follow-up routed from this record.
       type: email
       options: []
       required: false
     - id: 14
       name: customer_service_rep_notes
-      label: Customer Service Rep Notes
-      hint: null
+      label: Privacy Reminder
+      hint: Record observations, not sensitive data — never enter payment card numbers, government IDs, health details, or verbatim personal information beyond what the answers require.
       type: note
       options: []
       required: false
     - id: 15
       name: customer_service_rep_comments
-      label: Customer Service Rep Comments
-      hint: null
+      label: Before You Submit
+      hint: Confirm the primary reason is selected, at least one retention action is recorded, and the tenure band matches the account history.
       type: note
       options: []
       required: false
     - id: 16
       name: manager_comments
-      label: Manager Comments
-      hint: null
+      label: Manager Review Process
+      hint: A manager reviews every exit record weekly. Competitive losses are flagged to product strategy; repeated price losses go to finance.
       type: note
       options: []
       required: false

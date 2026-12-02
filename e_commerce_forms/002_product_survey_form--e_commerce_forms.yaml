@@ -1,77 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: product_survey_form
+    title: Customer Product Satisfaction Survey
     pages:
     - id: 1
-      name: product_survey_form
-      label: Product Survey Form
-      hint: null
+      name: how_long_using_product
+      label: How Long Have You Used Our Products or Services?
+      hint: Select roughly how long you have been a customer, for example less than a month, 1-6 months, 6 months to a year, or over a year.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: how_long_using_product
-      label: How long have you been using our products/services?
-      hint: null
+      name: impression_on_competition
+      label: How Do We Compare to Our Competitors?
+      hint: Tell us how our products, pricing, and service compare with other brands you have tried.
       type: text
       options: []
       required: false
     - id: 3
-      name: impression_on_competition
-      label: What is your impression on how we compete with other competitors?
-      hint: null
+      name: satisfaction_with_product
+      label: Satisfaction Rating
+      hint: Rate your overall satisfaction on a scale of 1 (very unsatisfied) to 5 (very satisfied).
+      type: number
+      options: []
+      required: true
+    - id: 4
+      name: overall_experience
+      label: Overall Experience
+      hint: Describe your overall experience with our products and services in your own words.
       type: text
       options: []
       required: false
-    - id: 4
-      name: satisfaction_with_product
-      label: What is your satisfaction with the products/services we offer?
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 5
-      name: couple_more_questions
-      label: Are there a couple more questions you can think of?
-      hint: null
-      type: note
+      name: product_services_improvement
+      label: What Could We Improve?
+      hint: Tell us what you would change about our products or services.
+      type: text
       options: []
       required: false
     - id: 6
-      name: overall_experience
-      label: What was the overall experience you had?
-      hint: null
+      name: competitor_improvement
+      label: What Are Competitors Doing Well?
+      hint: Mention anything competitors do that you think we should adopt or match.
       type: text
       options: []
       required: false
     - id: 7
-      name: product_services_improvement
-      label: What can we improve in our products/services?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: competitor_products_services
-      label: What do you think we should improve in our competitor's products/services?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: product_survey_form_submit
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - Submit
-      - Cancel
-      required: true
-    - id: 10
       name: customer_feedback
-      label: Customer Feedback
-      hint: null
+      label: Additional Feedback
+      hint: Add any other feedback you want our team to know.
       type: text
       options: []
       required: false

@@ -1,45 +1,58 @@
-<thinking>
-To create a helpful guide for the "special_event_request_form" form, I need to consider the context and purpose of the form. This form seems to be used for requesting special events, likely for filming, photography, or other types of events that require specific locations or venues. It asks for general information about the event, such as location, date, time, and event type, as well as details about the event, like space requirements and host information. The form also collects information from the person submitting the request, including their name, email, phone number, and agreement to terms.
-
-Given this understanding, here's a draft of the help guide for the form, structured according to the requested format:
-
-# special_event_request_form - Help Guide
+# Special Event and Filming Location Request - Help Guide
 
 ## Purpose
-This form is designed to request a special event at a specific location, such as a film set, location scouting, or photo shoot. It's essential to provide detailed information about the event, including location, date, and event type, to ensure that the host understands what to expect.
+Producers, photographers, event organizers, and scouts use this form to request use of a venue for a film shoot, photo shoot, location scouting visit, or similar special event. It captures what you are filming or hosting, where and when, how many people are coming, and what equipment is arriving, so venue staff can judge feasibility and quote fees. The host-side contact fields let us coordinate directly with a venue contact you have already spoken to. Submitting this form is a request only — nothing is reserved until you receive written approval.
 
 ## How To Complete This Form
-
-* Read through each field carefully before starting to complete it, ensuring you understand the required information.
-* Enter accurate and complete details about the event, location, date, and event type.
-* Make sure to agree to the terms of service to complete and submit the form.
+1. Read the venue use terms linked at the top of the page.
+2. Describe your event: title, type, date, start time, headcount, and a concrete description including your end time.
+3. Add the requested location, space needs, and any equipment or vehicles coming with you.
+4. Give your contact details (and the venue contact's, if you have one), accept the terms, and submit.
 
 ## Field-by-Field Explanation
+* **Event or Production Title** (`special_event_form_fields`, `text`, required):
+	+ Working title used on schedules and paperwork.
+* **Requested Location** (`location`, `text`, required):
+	+ Venue name and street address. Be specific — "north parking lot" beats "the park".
+* **Event Date** (`date`, `date`, required):
+	+ Your primary date; list alternates under Additional Notes.
+* **Start Time** (`time`, `time`, required):
+	+ When access begins. Put the expected wrap time in the description.
+* **Expected Crew or Guest Count** (`venue`, `number`, required):
+	+ Everyone attending, including crew and talent. Drives fire-code and restroom planning.
+* **Organization or Production Company** (`email`, `text`, optional):
+	+ Your company or client, if applicable.
+* **On-Site Contact (Name and Phone)** (`phone`, `text`, optional):
+	+ The person present on the day if that is not you.
+* **Event Type** (`event_type`, `select_one`, required):
+	+ Film Set, Location Scouting, Photo Shoot, or Other.
+* **Admission Arrangement** (`payment`, `select_one`, required):
+	+ Whether attendees pay: free, ticketed, or donation-based. This is about *your* event's admission, not the location fee.
+* **Event Description** (`event_details`, `text`, required):
+	+ What actually happens on site, scene by scene or activity by activity, plus end time.
+* **Equipment and Vehicles** (`description`, `text`, optional):
+	+ Trucks, generators, drones, trailers — anything affecting parking, power, or permits.
+* **Space Requirements** (`space_requirements`, `text`, optional):
+	+ Areas needed, square footage, power, parking, load-in access.
+* **Preferred Space Type** (`space_type`, `select_one`, optional):
+	+ Restaurant, Gym, Park, Studio, or Other.
+* **Host or Venue Contact Name / Email / Phone** (`host_name`, `host_email`, `host_phone`, optional):
+	+ The venue-side person who has already expressed interest, so staff can loop them in.
+* **Your Name / Your Email / Your Phone** (`submitter_name`, `submitter_email`, `submitter_phone`):
+	+ Requester contact; email is required because approvals and fee quotes go there.
+* **Additional Notes** (`submitter_comment`, `text`, optional):
+	+ Alternate dates and anything else reviewers should know.
+* **Terms Acknowledgment** (`submitter_agreement`, `select_one`, required):
+	+ Acceptance of the venue use terms, including liability and restoration obligations.
 
-### Event Fields
-* **Event Type**: Select the type of event you're requesting (e.g., Film Set, Location Scouting, Photo Shoot).
-* **Location**: Provide the name or address of the location where the event will take place.
-* **Date**: Enter the date when the event is scheduled to happen.
-* **Time**: Enter the start and end times of the event.
-* **Space Requirements**: Describe any special space requirements, such as specific rooms or facilities needed.
-* **Space Type**: Choose the type of space needed (e.g., Restaurant, Gym, Park, Other).
-* **Event Details**: Add any additional details about the event that might be relevant.
+## Before Publishing
+- Link the actual venue use terms document at the top of the page — the acknowledgment question references it, and an agreement without readable terms protects no one.
+- State clearly that this form does not collect film permits, certificates of insurance, or road-closure requests; most municipalities require separate film permits for shoots in public spaces, and venues typically require proof of insurance before approval. List those requirements on the confirmation page.
+- Publish your fee schedule or state that fees are quoted after review — requesters cannot self-report what the location charges.
+- Set expectations for review turnaround (for example, 5 business days) and whether last-minute requests are ever considered.
+- For public-space events, note any neighbor-notification or noise-ordinance obligations the requester must handle.
 
-### Host Fields
-* **Host Name**: Enter the name of the person or company hosting the event.
-* **Host Email**: Enter the email of the person or company hosting the event.
-* **Host Phone**: Enter the phone number of the person or company hosting the event.
-
-### Submitter Fields
-* **Submitter Name**: Enter your name, as the person submitting the request.
-* **Submitter Email**: Enter your email address, for contact and follow-up purposes.
-* **Submitter Phone**: Enter your phone number, for contact and follow-up purposes.
-* **Submitter Comment**: Provide any additional comments or notes about the request.
-* **Submitter Agreement**: Check the box to agree to the terms of service.
-* **Submitter Terms**: Check the boxes for any terms and conditions you agree to.
-
-### Payment and Fee Fields
-* **Host Fee**: Enter any fees associated with hosting the event (e.g., rental fees).
-* **Event Fee**: Enter any fees associated with the event (e.g., permit fees).
-
-Please note that some fields may seem optional, but it's crucial to fill them out to ensure the host and other relevant parties have the required information to process your request. Complete the form carefully and accurately to help facilitate a smooth and successful event planning process.
+## Tips
+* Requests with specific locations, realistic headcounts, and complete equipment lists get approved faster.
+* Scouting visits are approved more readily than shoot days — scout first, then request the shoot date.
+* If your event is ticketed, expect to provide your own ticketing and crowd-management plan before approval.

@@ -1,45 +1,31 @@
-# test_drive_booking_form - Help Guide
+# Test Drive Booking Form — Help Guide
+
 ## Purpose
-The test_drive_booking_form is designed to collect information for a test drive booking, allowing users to book a test drive with a chosen vehicle, customer, and test drive status.
+
+This form books a test-drive appointment at a dealership. It is used by prospective buyers who want to drive a specific vehicle and by dealership staff who need contact details, vehicle interest, preferred time, and license confirmation to reserve a car and a sales associate.
 
 ## How To Complete This Form
-To complete the test_drive_booking_form, follow these steps:
 
-1. Fill in the **test_drive_booking_form** field with a short title for the test drive booking.
-2. Enter the **customer_name** field with the name of the person booking the test drive.
-3. Select a date and time for the test drive in the **test_drive_date** and **test_drive_hour** fields.
-4. Choose the vehicle brand from the **vehicle_id** field, which determines the vehicle for the test drive.
-5. Enter the customer's email address in the **customer_email** field.
-6. Enter the customer's phone number in the **customer_phone** field.
-7. Select the dealer ID from the **dealer_id** field, which determines the dealer or salesperson managing the test drive.
-8. Set the test drive status to **pending**, **completed**, or **cancelled** using the **test_drive_status** field.
-9. Add any additional notes about the test drive in the **test_drive_notes** field.
+1. Enter your full name, email, and phone so we can confirm your appointment.
+2. Tell us which vehicle you want to drive and your preferred dealership location.
+3. Choose your preferred date and time and confirm your driver license status.
+4. Add any notes about trade-ins, accessibility, or requests, then submit. The dealership will confirm your slot and what to bring.
 
 ## Field-by-Field Explanation
-- **test_drive_booking_form**: Enter a short title for the test drive booking.
-  (text, required: false)
-- **customer_name**: Enter the name of the person booking the test drive.
-  (text, required: false)
-- **test_drive_date**: Select a date for the test drive (e.g., MM/DD/YYYY).
-  (date, required: false)
-- **test_drive_hour**: Select a time for the test drive (e.g., 08:30 AM).
-  (time, required: false)
-- **vehicle_id**: Choose the vehicle brand for the test drive (e.g., Toyota).
-  (select_one, required: false)
-- **test_drive_time**: Select a time for the test drive (e.g., 08:30 AM).
-  (time, required: false)
-- **test_drive_notes**: Add any notes about the test drive.
-  (note, required: false)
-- **customer_email**: Enter the customer's email address.
-  (email, required: false)
-- **customer_phone**: Enter the customer's phone number.
-  (text, required: false)
-- **dealer_id**: Choose the dealer or salesperson managing the test drive (e.g., John Doe).
-  (select_one, required: false)
-- **test_drive_status**: Set the test drive status (e.g., pending, completed, cancelled).
-  (select_multiple, required: false)
 
-## Tips
-- Double-check the vehicle ID to ensure it matches the correct vehicle.
-- Verify the customer's contact information before proceeding.
-- Use the test drive status to keep track of the booking's progress.
+* **Full Name** (`customer_name`, text, required): As on your driver license.
+* **Email Address** (`customer_email`, email, required): For your booking confirmation.
+* **Phone Number** (`customer_phone`, text, required): For same-day updates from the dealership.
+* **Vehicle of Interest** (`vehicle_interest`, text, required): Model or trim you want to drive.
+* **Preferred Dealership** (`preferred_dealership`, select_one, optional): Choose a location or let us assign the closest one with availability.
+* **Preferred Date** (`test_drive_date`, date, required): First-choice day for the drive.
+* **Preferred Time** (`test_drive_time`, time, required): First-choice start time.
+* **Driver License Status** (`license_status`, select_one, required): Confirms you hold a valid license; permits may require staff to accompany.
+* **Additional Notes** (`additional_notes`, text, optional): Trade-in details, passengers, or preparation requests.
+
+## Before Publishing
+
+* **Require a valid license on the day.** State clearly that the driver must present a valid license and meet your minimum age before driving, and that the appointment may be rescheduled if documents are not shown. Do not collect license numbers through this form unless you have a secure, lawful need.
+* **This is a request, not a guaranteed vehicle hold.** Make clear that submission does not reserve a specific VIN or salesperson until staff confirms. Include your typical confirmation time, how you handle overbooking, and any deposit policy if applicable.
+* **Customize vehicle and location options.** Replace example dealership locations with your real addresses and ensure the vehicle field accepts any model you carry — avoid limiting customers to a handful of brand placeholders.
+* **Handle contact and timing data appropriately.** You collect name, email, and phone for appointment coordination only. Explain retention, who at the dealership sees the booking, and that you will not use the data for unrelated marketing without consent.

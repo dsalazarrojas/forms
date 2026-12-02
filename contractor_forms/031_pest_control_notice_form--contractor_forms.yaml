@@ -12,180 +12,180 @@
 inputSchema:
   type: object
   properties:
-    title: pest_control_notice_form
+    title: Pest Control Service Notice Form
     pages:
     - id: 1
       name: pest_control_notice_form
-      label: pest_control_notice_form
-      hint: null
+      label: Pest Control Service Notice
+      hint: Use this form to document a pest control service performed at a facility - what was treated, how, by whom, and with what result. Complete one notice per service visit.
       type: note
       options: []
       required: false
     - id: 2
       name: notice_date
-      label: notice_date
-      hint: null
+      label: Date of Notice
+      hint: The date this notice is being issued, which is usually the day the service was performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: facility_address
-      label: facility_address
-      hint: null
-      type: text
+      name: pest_control_time
+      label: Time of Service
+      hint: Approximate time the treatment started, so building occupants know when the area was last treated.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 4
-      name: pest_control_operator
-      label: pest_control_operator
-      hint: null
+      name: facility_name
+      label: Facility Name
+      hint: Name of the building or site where the pest control work took place.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: facility_manager
-      label: facility_manager
-      hint: null
+      name: facility_address
+      label: Facility Address
+      hint: Street address of the treated location, including suite, unit, or floor if applicable.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: pest_control_technician
-      label: pest_control_technician
-      hint: null
+      name: facility_manager
+      label: Facility Manager on Site
+      hint: Name of the facility contact who was present or oversaw this service visit.
       type: text
       options: []
       required: false
     - id: 7
-      name: pest_control_equipment
-      label: pest_control_equipment
-      hint: null
+      name: pest_control_operator
+      label: Pest Control Company or Operator
+      hint: Name of the licensed pest control company or certified operator responsible for the service.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: pest_control_method
-      label: pest_control_method
-      hint: null
+      name: pest_control_technician
+      label: Technician Who Performed the Service
+      hint: Name of the technician who carried out the treatment on site.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: pest_control_result
-      label: pest_control_result
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: target_pest
+      label: Target Pest
+      hint: Choose the pest this service visit was meant to address.
+      type: select_one
+      options:
+      - Rodents
+      - Cockroaches
+      - Ants
+      - Termites
+      - Bed bugs
+      - Wasps or hornets
+      - Stored product pests
+      - Other (describe in notes)
+      required: true
     - id: 10
-      name: facility_name
-      label: facility_name
-      hint: null
+      name: areas_treated
+      label: Areas Treated
+      hint: List the rooms, zones, or equipment that were treated, for example kitchen, loading dock, dumpster pad.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: facility_manager_signature
-      label: facility_manager_signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pest_control_method
+      label: Treatment Method Used
+      hint: Select the primary method applied during this visit.
+      type: select_one
+      options:
+      - Baiting
+      - Trapping
+      - Liquid residual spray
+      - Dust application
+      - Fumigation
+      - Exclusion work
+      - Monitoring only
+      - Other
+      required: true
     - id: 12
-      name: pest_control_technician_signature
-      label: pest_control_technician_signature
-      hint: null
+      name: pest_control_method_details
+      label: Products Applied
+      hint: Note the product names, formulations, or concentrations used, as recorded on the product label.
       type: text
       options: []
       required: false
     - id: 13
-      name: pest_control_operator_signature
-      label: pest_control_operator_signature
-      hint: null
+      name: pest_control_equipment
+      label: Equipment Used
+      hint: Describe any equipment used, such as bait stations, traps, sprayers, dusters, or monitoring devices.
       type: text
       options: []
       required: false
     - id: 14
-      name: pest_control_date
-      label: pest_control_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: pest_control_result
+      label: Outcome of This Visit
+      hint: Select the result observed at the end of the service.
+      type: select_one
+      options:
+      - No pest activity found
+      - Activity eliminated
+      - Activity reduced
+      - Activity still present
+      - Follow-up visit scheduled
+      required: true
     - id: 15
-      name: pest_control_time
-      label: pest_control_time
-      hint: null
-      type: time
+      name: pest_control_evidence
+      label: Evidence Observed
+      hint: Describe any signs of pest activity seen during inspection, such as droppings, gnaw marks, shed skins, or live sightings.
+      type: text
       options: []
       required: false
     - id: 16
-      name: pest_control_method_details
-      label: pest_control_method_details
-      hint: null
+      name: pest_control_recommendation
+      label: Recommendations and Re-entry Instructions
+      hint: Any steps the facility should take before staff return to the area, plus recommended follow-up actions or next service date.
       type: text
       options: []
       required: false
     - id: 17
-      name: pest_control_evidence
-      label: pest_control_evidence
-      hint: null
+      name: facility_manager_signature
+      label: Facility Manager Signature
+      hint: Signature of the facility manager acknowledging receipt of this notice.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: pest_control_recommendation
-      label: pest_control_recommendation
-      hint: null
+      name: pest_control_technician_signature
+      label: Technician Signature
+      hint: Signature of the technician confirming the service details above are accurate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
-      name: facility_manager_comment
-      label: facility_manager_comment
-      hint: null
+      name: pest_control_operator_signature
+      label: Operator Signature
+      hint: Signature of the certified operator, if different from the technician.
       type: text
       options: []
       required: false
     - id: 20
-      name: pest_control_comment
-      label: pest_control_comment
-      hint: null
+      name: facility_manager_comment
+      label: Facility Manager Comments
+      hint: Any observations or concerns from the facility side, such as sanitation issues or access problems.
       type: text
       options: []
       required: false
     - id: 21
-      name: pest_control_request
-      label: pest_control_request
-      hint: null
+      name: pest_control_comment
+      label: Technician Comments
+      hint: Anything the technician wants to add about site conditions encountered during the visit.
       type: text
       options: []
       required: false
     - id: 22
-      name: pest_control_approval
-      label: pest_control_approval
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: pest_control_denial
-      label: pest_control_denial
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: pest_control_reopened
-      label: pest_control_reopened
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: pest_control_notes
-      label: pest_control_notes
-      hint: null
+      label: Additional Notes
+      hint: Any other details worth recording about this service visit.
       type: text
       options: []
       required: false

@@ -1,137 +1,133 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: legal_compliance_workshop_attendance_form
+    title: Legal Compliance Workshop Attendance Form
     pages:
     - id: 1
-      name: registration_info
-      label: Registration Info
-      hint: null
+      name: attendee_name
+      label: Attendee Name
+      hint: Enter your full name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: organization
+      label: Organization
+      hint: Enter the name of the company or organization you represent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: attendance_info
-      label: Attendance Info
-      hint: null
-      type: number
+      name: job_role
+      label: Job Role or Title
+      hint: Enter your role or title at the organization.
+      type: text
       options: []
       required: false
     - id: 4
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: Enter a valid email where workshop materials and confirmations should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number in case we need to reach you about the workshop.
+      type: text
       options: []
       required: false
     - id: 6
-      name: location
-      label: Location
-      hint: null
-      type: text
+      name: workshop_date
+      label: Workshop Date
+      hint: Select the date of the workshop you are attending.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: organization
-      label: Organization
-      hint: null
-      type: text
+      name: workshop_time
+      label: Workshop Time
+      hint: Select the time the workshop begins.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 8
-      name: role
-      label: Role
-      hint: null
+      name: workshop_location
+      label: Workshop Location
+      hint: Enter the room, venue address, or virtual meeting link.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: select_one
-      label: Select One
-      hint: null
+      name: attendance_method
+      label: How Will You Attend?
+      hint: Choose whether you will join in person, online, or in a hybrid format.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: select_multiple
-      label: Select Multiple
-      hint: null
+      - In person
+      - Online
+      - Hybrid
+      required: true
+    - id: 10
+      name: reason_for_attending
+      label: Reason for Attending
+      hint: Choose the reason that best describes why you are attending.
+      type: select_one
+      options:
+      - Required for my role
+      - Professional development
+      - Personal interest
+      required: true
+    - id: 11
+      name: topics_of_interest
+      label: Topics of Interest
+      hint: Select the compliance topics you would most like to see covered. Choose all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Employment law
+      - Data protection and privacy
+      - Health and safety compliance
+      - Contract law
+      - Corporate governance
+      - Anti-bribery and corruption
+      required: false
+    - id: 12
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Enter any dietary requirements if you are attending in person.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Tell us about any accommodations you need, such as captions, seating, or materials in another format.
+      type: text
       options: []
       required: false
     - id: 14
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other information the organizers should know.
+      type: text
       options: []
       required: false
     - id: 15
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: registration_confirmation
+      label: Registration Confirmation
+      hint: Type your full name to confirm the registration details are accurate.
+      type: text
       options: []
-      required: false
-    - id: 16
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true

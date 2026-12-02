@@ -4,192 +4,92 @@ inputSchema:
     title: Food Hygiene Quiz
     pages:
     - id: 1
-      name: food_hygiene_quiz_questions
-      label: Food Hygiene Quiz Questions
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: food_hygiene_quiz_name
-      label: food_hygiene_quiz_name
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Name to display on the quiz score sheet.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: food_hygiene_quiz_date
-      label: food_hygiene_quiz_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: food_hygiene_quiz_time
-      label: food_hygiene_quiz_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: food_hygiene_quiz_email
-      label: food_hygiene_quiz_email
-      hint: null
+      required: true
+    - id: 2
+      name: participant_email
+      label: Participant Email
+      hint: Email address to receive the quiz result, if desired.
       type: email
       options: []
       required: false
-    - id: 6
-      name: food_hygiene_quiz_phone
-      label: food_hygiene_quiz_phone
-      hint: null
-      type: text
+    - id: 3
+      name: quiz_date
+      label: Quiz Date
+      hint: Date you are taking the quiz.
+      type: date
       options: []
-      required: false
-    - id: 7
-      name: food_hygiene_quiz_comments
-      label: food_hygiene_quiz_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: food_hygiene_quiz_score
-      label: food_hygiene_quiz_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: food_hygiene_quiz_results
-      label: food_hygiene_quiz_results
-      hint: null
+      required: true
+    - id: 4
+      name: question_storage_temperature
+      label: "Question 1: Safe Refrigerator Temperature"
+      hint: At what temperature should a refrigerator be kept to store food safely?
       type: select_one
       options:
-      - correct
-      - incorrect
-      - pending
+      - Below 5 degrees Celsius (41 degrees Fahrenheit)
+      - Between 10 and 15 degrees Celsius
+      - Room temperature
+      - No minimum temperature is needed
+      required: true
+    - id: 5
+      name: question_room_temperature_time
+      label: "Question 2: Food Left at Room Temperature"
+      hint: How long may cooked food sit at room temperature before it must be refrigerated?
+      type: select_one
+      options:
+      - Up to 2 hours
+      - Up to 4 hours
+      - Up to 8 hours
+      - Overnight is acceptable
+      required: true
+    - id: 6
+      name: question_cross_contamination
+      label: "Question 3: Preventing Cross-Contamination"
+      hint: Which practice best prevents cross-contamination in the kitchen?
+      type: select_one
+      options:
+      - Using separate chopping boards for raw meat and ready-to-eat food
+      - Wiping a cutting board with a damp cloth between uses
+      - Cooking all food on the highest heat setting
+      - Rinsing raw meat in the sink before cooking
+      required: true
+    - id: 7
+      name: question_hand_washing
+      label: "Question 4: When to Wash Hands"
+      hint: When should you wash your hands while preparing food?
+      type: select_one
+      options:
+      - Before handling food and after touching raw meat
+      - Only just before serving
+      - Only at the start of the day
+      - Only after eating
+      required: true
+    - id: 8
+      name: question_use_by_date
+      label: "Question 5: Use By Date"
+      hint: What does the 'use by' date on packaged food mean?
+      type: select_one
+      options:
+      - The food may be unsafe to eat after this date
+      - The date the food was packed
+      - The date the food must be frozen
+      - A suggested serving date
+      required: true
+    - id: 9
+      name: quiz_score
+      label: Quiz Score
+      hint: Your score out of the total questions, if your quiz system displays one.
+      type: number
+      options: []
       required: false
     - id: 10
-      name: food_hygiene_quiz_results_comments
-      label: food_hygiene_quiz_results_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: food_hygiene_quiz_results_score
-      label: food_hygiene_quiz_results_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: food_hygiene_quiz_results_score_max
-      label: food_hygiene_quiz_results_score_max
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: food_hygiene_quiz_results_score_min
-      label: food_hygiene_quiz_results_score_min
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: food_hygiene_quiz_results_status
-      label: food_hygiene_quiz_results_status
-      hint: null
-      type: select_multiple
-      options:
-      - completed
-      - pending
-      - cancelled
-      required: false
-    - id: 15
-      name: food_hygiene_quiz_results_status_comment
-      label: food_hygiene_quiz_results_status_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: food_hygiene_quiz_results_score_status
-      label: food_hygiene_quiz_results_score_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: food_hygiene_quiz_results_score_status_comment
-      label: food_hygiene_quiz_results_score_status_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: food_hygiene_quiz_results_correct
-      label: food_hygiene_quiz_results_correct
-      hint: null
-      type: select_multiple
-      options:
-      - correct
-      - incorrect
-      - pending
-      required: false
-    - id: 19
-      name: food_hygiene_quiz_results_correct_comments
-      label: food_hygiene_quiz_results_correct_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: food_hygiene_quiz_results_incorrect
-      label: food_hygiene_quiz_results_incorrect
-      hint: null
-      type: select_multiple
-      options:
-      - correct
-      - incorrect
-      - pending
-      required: false
-    - id: 21
-      name: food_hygiene_quiz_results_pending
-      label: food_hygiene_quiz_results_pending
-      hint: null
-      type: select_multiple
-      options:
-      - correct
-      - incorrect
-      - pending
-      required: false
-    - id: 22
-      name: food_hygiene_quiz_results_pending_comments
-      label: food_hygiene_quiz_results_pending_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: food_hygiene_quiz_results_correct_comments
-      label: food_hygiene_quiz_results_correct_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: food_hygiene_quiz_results_incorrect_comments
-      label: food_hygiene_quiz_results_incorrect_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: food_hygiene_quiz_results_pending_comments
-      label: food_hygiene_quiz_results_pending_comments
-      hint: null
+      name: comments
+      label: Comments or Feedback
+      hint: Any questions or feedback about the quiz.
       type: text
       options: []
       required: false

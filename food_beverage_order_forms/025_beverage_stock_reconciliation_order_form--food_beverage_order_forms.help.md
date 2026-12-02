@@ -1,41 +1,61 @@
 # Beverage Stock Reconciliation Order Form - Help Guide
+
 ## Purpose
-The Beverage Stock Reconciliation Order Form is designed to aid in the accurate counting and reconciliation of beverage stock for your bar, restaurant, or hospitality venue. The form covers all types of beverages, including alcohols, non-alcohols, and coffee/tea supplies.
+
+This form records a physical count of beverage stock for a bar, restaurant, or hospitality venue and compares it against the expected counts on record. It is completed by the manager or staff member responsible for inventory, at the location being counted. The form covers alcoholic and non-alcoholic beverages and coffee/tea supplies, captures damage, expiration, and unexplained loss, and ends with the list of items to reorder.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
-1. Fill out the Location Information section with the name of your venue, the manager's name and contact information, and the date and time of the count.
-2. For each type of alcohol, enter the current count of bottles in stock.
-3. For non-alcoholic beverages, enter the stock level or quantity.
-4. In the Damage and Loss Report section, list any damaged or expired items.
-5. In the Unexplained Loss or Shrinkage section, document any unexplained discrepancies in the inventory.
-6. In the Replenishment Orders section, list items that need to be reordered or replenished.
+
+1. Enter the location name, the manager's name and contact details, and the date and time of the count.
+2. Count each type of alcohol in stock and enter the current number of bottles.
+3. Enter the stock level for non-alcoholic beverages (sodas, juices, water) and the status of coffee and tea supplies.
+4. For the items you track with records, enter the expected count and note any variance in the discrepancy section.
+5. In the Damage and Loss Report, list any damaged, expired, or unaccounted-for items.
+6. In the Replenishment Orders section, list the items that need reordering and anything needed urgently, then submit.
 
 ## Field-by-Field Explanation
 
-* **Location or Establishment Name (2)**: Enter the name of your bar, restaurant, or hospitality venue.
-* **Manager or Supervisor Name (3)**: Enter the name of the person responsible for inventory management.
-* **Manager Email (4)**: Enter the email of the person responsible for inventory management.
-* **Manager Phone Number (5)**: Enter the phone number of the person responsible for inventory management.
-* **Reconciliation Date (6)**: Enter the date of the stock count.
-* **Reconciliation Time (7)**: Enter the time of the count (optional).
-* **Vodka Bottles - Current Count (9)**: Enter the current count of vodka bottles in stock.
-* **Gin Bottles - Current Count (10)**: Enter the current count of gin bottles in stock.
-* **Rum Bottles - Current Count (11)**: Enter the current count of rum bottles in stock.
-* **Whiskey Bottles - Current Count (12)**: Enter the current count of whiskey bottles in stock.
-* **Tequila Bottles - Current Count (13)**: Enter the current count of tequila bottles in stock.
-* **Wine Bottles - Current Count (14)**: Enter the total count of wine bottles in stock.
-* **Beer Cases or Units - Current Count (15)**: Enter the current count of beer units in stock.
-* **Fully Stocked, Adequate, Low Stock, or Out of Stock (27)**: Enter the current status of coffee and tea supplies.
-* **Damaged or Broken Items (29)**: List any damaged or broken items.
-* **Expired Items Found (30)**: List any expired items.
-* **Unexplained Loss or Shrinkage (31)**: Document any unexplained discrepancies in the inventory.
-* **Items Requiring Reorder (33)**: List items that need to be reordered or replenished.
-* **Items Needed Urgently (34)**: List items that need to be reordered ASAP.
-* **Preferred Supplier Contact (35)**: Enter the name or phone number of your usual supplier.
-* **Additional Notes or Comments (36)**: Enter any additional comments or observations.
+- **Location or Establishment Name**: The bar, restaurant, or hospitality venue being counted.
+- **Manager or Supervisor Name**: The person responsible for inventory at this location.
+- **Manager Email**: The email of the person responsible for inventory.
+- **Manager Phone Number**: The phone number of the person responsible for inventory.
+- **Reconciliation Date**: The date this stock count is being done.
+- **Reconciliation Time**: The time of day the count is taken.
+- **Alcoholic Beverages Count**: A section heading — enter the current bottle count for each type of alcohol below.
+- **Vodka Bottles - Current Count**: The current number of vodka bottles in stock.
+- **Gin Bottles - Current Count**: The current number of gin bottles in stock.
+- **Rum Bottles - Current Count**: The current number of rum bottles in stock.
+- **Whiskey Bottles - Current Count**: The current number of whiskey bottles in stock.
+- **Tequila Bottles - Current Count**: The current number of tequila bottles in stock.
+- **Wine Bottles - Current Count**: The total number of wine bottles in stock.
+- **Beer Cases or Units - Current Count**: The current number of beer cases or units in stock.
+- **Expected vs Actual Discrepancies**: A section heading — compare expected stock per your records with the actual counts above.
+- **Vodka/Gin/Whiskey Expected Count**: The count your records say should be in stock for that product.
+- **Vodka/Gin/Whiskey Variance or Notes**: Any discrepancy between the expected and actual count for that product.
+- **Non-Alcoholic Beverages Count**: A section heading — enter the current stock level for non-alcoholic beverages below.
+- **Soda or Soft Drinks - Stock Level**: The current number of soda or soft drink units in stock.
+- **Juices - Stock Level**: The current number of juice units in stock.
+- **Water - Stock Level**: The current number of bottled water units in stock.
+- **Coffee and Tea Supplies - Status**: The current stock status (Fully stocked, Adequate, Low stock, or Out of stock).
+- **Damage and Loss Report**: A section heading — record any damaged, expired, or unaccounted-for items below.
+- **Damaged or Broken Items**: Any beverages that are damaged or broken.
+- **Expired Items Found**: Any items found past their expiration date.
+- **Unexplained Loss or Shrinkage**: Any discrepancies that cannot be explained by sales or damage.
+- **Replenishment Orders**: A section heading — list the products that need to be reordered below.
+- **Items Requiring Reorder**: The products that need replenishing.
+- **Items Needed Urgently**: The products needed as soon as possible.
+- **Preferred Supplier Contact**: The name or phone number of your usual supplier.
+- **Additional Notes or Comments**: Any other inventory observations or notes.
+
+## Before publishing
+
+- Customize the alcohol and beverage product list to match the products your venue actually stocks; the categories here (vodka, gin, rum, whiskey, tequila, wine, beer) are examples, not a complete inventory.
+- If the venue serves alcohol, make sure the count process follows your jurisdiction's licensing and inventory-compliance rules, and keep the completed forms with your purchasing records.
+- Decide how damaged, expired, and unexplained-loss items are handled (for example, disposal or write-off procedures) and document that process for staff before sharing the form.
+- Test the form with a real count before using it in production, and confirm who should receive the reorder list when the form is submitted.
 
 ## Tips
-* Ensure that you accurately count and report all stock levels and discrepancies.
-* If a discrepancy is found, investigate the cause and document it in the relevant section.
-* Use this form as a reference guide for future stock counts and reconciliations.
+
+* Take the count at a consistent time of day so the results can be compared across reconciliation periods.
+* Use the same units (bottles, cases, or units) every time — mixed units make the counts hard to compare.
+* If you find a discrepancy, double-check the count before recording it, then note the likely cause in the variance field.

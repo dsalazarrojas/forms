@@ -1,193 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: de_escalation_skills_training_knowledge_test
+    title: De-Escalation Skills Knowledge Check
     pages:
     - id: 1
-      name: intro
-      label: Intro
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Enter your full name as it should appear on the completion record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: scenario
-      label: scenario
-      hint: null
-      type: text
+      name: participant_email
+      label: Email Address
+      hint: Enter the email where training results should be sent
+      type: email
       options: []
       required: true
     - id: 3
-      name: actions
-      label: actions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: de_escalation
-      label: de_escalation
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 5
-      name: communication
-      label: communication
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: conflict_resolution
-      label: conflict_resolution
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: de_escalation_skills
-      label: de_escalation_skills
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: training_outcome
-      label: training_outcome
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: submission_date
-      label: submission_date
-      hint: null
+      name: training_date
+      label: Training Completion Date
+      hint: Select the date you completed the de-escalation training
       type: date
       options: []
       required: true
+    - id: 4
+      name: q1_early_signs
+      label: Which behavior is an early sign that a situation may be escalating?
+      hint: Select the best answer
+      type: select_one
+      options:
+      - Pacing, raised voice, or tense body language
+      - Calm, open posture and steady voice
+      - Person explicitly says they feel safe and understood
+      required: true
+    - id: 5
+      name: q2_verbal_technique
+      label: Which verbal approach best supports de-escalation?
+      hint: Select the best answer
+      type: select_one
+      options:
+      - Use a calm, respectful tone and acknowledge the person's concerns
+      - Interrupt frequently to correct the person quickly
+      - Use sarcasm to lighten the mood
+      required: true
+    - id: 6
+      name: q3_nonverbal
+      label: Which nonverbal practices help reduce tension?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Maintaining a safe distance and open posture
+      - Making steady, non-threatening eye contact without staring
+      - Keeping hands visible and relaxed
+      required: true
+    - id: 7
+      name: q4_scenario_response
+      label: 'Scenario: A visitor is shouting about a long wait. What is the best initial response?'
+      hint: Select the best answer
+      type: select_one
+      options:
+      - Listen without interrupting, acknowledge the frustration, and offer clear next steps
+      - Raise your voice to establish control
+      - Ignore the person until they calm down on their own
+      required: true
+    - id: 8
+      name: q5_boundaries
+      label: When setting limits, which approach is most effective?
+      hint: Select the best answer
+      type: select_one
+      options:
+      - State the boundary clearly, explain the reason, and offer an alternative
+      - Issue an ultimatum without explanation
+      - Avoid setting any boundary to prevent conflict
+      required: true
+    - id: 9
+      name: q6_when_to_seek_help
+      label: When should you seek additional support or follow safety protocols?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - When you feel unsafe or threatened
+      - When the person has access to a weapon or is making threats
+      - When de-escalation attempts have not reduced risk
+      required: true
+    - id: 10
+      name: reflection
+      label: Briefly describe one de-escalation technique you plan to use in your role
+      hint: One or two sentences is enough, example acknowledging feelings before problem-solving
+      type: text
+      options: []
+      required: false
     - id: 11
-      name: submission_time
-      label: submission_time
-      hint: null
-      type: time
+      name: evaluator_name
+      label: Evaluator or Supervisor Name
+      hint: Enter the name of the person reviewing this check, if applicable
+      type: text
       options: []
       required: false
     - id: 12
-      name: email
-      label: email
-      hint: null
+      name: evaluator_email
+      label: Evaluator Email Address
+      hint: Enter the evaluator's email if review or follow-up is needed
       type: email
-      options: []
-      required: false
-    - id: 13
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: reviewer_comments
-      label: reviewer_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: reviewer_name
-      label: reviewer_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: reviewer_email
-      label: reviewer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: reviewer_phone
-      label: reviewer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: reviewer_title
-      label: reviewer_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: reviewer_department
-      label: reviewer_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submission_status
-      label: submission_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: reviewer_notes
-      label: reviewer_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: review_date
-      label: review_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: review_time
-      label: review_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: review_status
-      label: review_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submission_date_time
-      label: submission_date_time
-      hint: null
-      type: date
       options: []
       required: false

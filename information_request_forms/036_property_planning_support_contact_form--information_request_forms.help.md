@@ -1,34 +1,36 @@
-**Property Planning Support Contact Form - Help Guide**
+# Property Planning Support Contact Form - Help Guide
 
 ## Purpose
-The Property Planning Support Contact Form is a simple and intuitive form that allows users to submit their queries and requests related to property planning and support. This form is designed to gather essential information from users, enabling our team to provide prompt and efficient assistance.
+The Property Planning Support Contact Form lets property owners and developers ask the planning support team questions about their projects. Submitters describe their property, what type of planning support they need, and how to reach them. The team uses the information to respond with the relevant next steps for each request.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Please provide a brief description of your property planning concern or query in the **property_details** field.
-2. If you are contacting us for support, include your contact information in the **contact_info** field.
-3. If necessary, provide additional property details in the **property_details_1** field.
-4. If you wish to specify the type of property you are referring to, select one or multiple options from the **property_type** field.
-5. Indicate the location of the property using the **property_location** field.
-6. Choose the date of your submission from the calendar in the **submission_date** field.
-7. For further support, answer 'Yes' or 'No' to the following questions:
-	* Are you looking for property planning support? 
-	* Do you have any other questions or concerns regarding your property planning? 
+1. Enter your name and email so the team can reply to your request.
+2. Provide the property address and property type, if you know them.
+3. Describe your planning question or support request in as much detail as you can.
+4. Tell the team what you need help with, add comments if needed, and submit.
 
 ## Field-by-Field Explanation
+### Full Name
+* **Full Name** (`text`, required): Enter your full name so we know who to respond to.
+### Email Address
+* **Email Address** (`email`, required): We will send our response to this address.
+### Phone Number
+* **Phone Number** (`text`, optional): Use this number if you would prefer a phone response.
+### Property Address
+* **Property Address** (`text`, optional): Enter the street address of the property your question is about.
+### Property Type
+* **Property Type** (`select_multiple`, optional): Select one or more options that describe the property, such as Residential or Commercial.
+### Describe Your Request
+* **Describe Your Request** (`text`, required): Briefly describe your property planning question or support request.
+### What Do You Need Help With?
+* **What Do You Need Help With?** (`select_multiple`, optional): Select all that apply so we can route your request to the right team.
+### Preferred Contact Date
+* **Preferred Contact Date** (`date`, optional): Enter a date by which you would like us to contact you.
+### Additional Comments
+* **Additional Comments** (`text`, optional): Add anything else that will help us understand your request.
 
-* **property_details**: Provide a brief description of your property planning concern or query. This field is optional.
-* **contact_info**: Please enter your contact information so our team can get in touch with you.
-* **property_details_1**: If you have any additional property details, please enter them here.
-* **property_type**: Choose one or multiple options to indicate the type of property you are referring to. Select from:
-	+ option 1
-	+ option 2
-	+ option 3
-	+ option 4
-* **property_location**: Select one or multiple options to indicate the location of the property. Select from:
-	+ option 1
-	+ option 2
-* **submission_date**: Choose the date of your submission from the calendar.
-* **form_8**: Indicate if you are looking for property planning support by answering 'Yes' or 'No'.
-* **form_9**: Indicate if you have any other questions or concerns regarding your property planning by answering 'Yes' or 'No'.
+## Before Publishing
+- Make clear that submitting this form asks for support; it does not approve a project, permit, or planning application.
+- State how soon the team aims to respond so requesters know what to expect.
+- Collect only the details needed to answer the request, and tell people how their information will be used.
+- If your team handles zoning or permit questions, point requesters to any relevant local requirements rather than answering them in this form.

@@ -1,192 +1,175 @@
 inputSchema:
   type: object
   properties:
-    title: telecom-field-inspection-checklist
+    title: Telecom Field Inspection Checklist
     pages:
     - id: 1
-      name: site_details
-      label: Site Details
-      hint: null
+      name: site_name
+      label: Site Name
+      hint: Name of the telecom site being inspected, as listed on your work order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: inspector_details
-      label: Inspector Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: inspection_date
-      label: Inspection Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: issue_flags
-      label: Issue Flags
-      hint: null
-      type: select_multiple
+      name: site_type
+      label: Site Type
+      hint: Choose the type of structure or facility you inspected.
+      type: select_one
       options:
-      - Flag 1
-      - Flag 2
-      - Flag 3
-      required: false
-    - id: 5
-      name: issue_descriptions
-      label: Issue Descriptions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
+      - Cell Tower
+      - Rooftop / Monopole
+      - Remote Radio Unit (RRU) Site
+      - Repeater / DAS Site
+      - Microwave / Backhaul Site
+      - Equipment Shelter
+      - Other
+      required: true
+    - id: 3
       name: site_address
       label: Site Address
-      hint: null
+      hint: Full address or grid reference of the site so the record can be located later.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: location_details
+      label: Access and Location Notes
+      hint: Directions, access restrictions, or key hazards to reach the site (for example, locked gate, elevation, or terrain).
       type: text
       options: []
       required: false
+    - id: 5
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the inspection was carried out on site.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the inspector completing this checklist.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: inspector_details
+      label: Inspector ID or Team
+      hint: Employee ID, certification, or crew or team name, for the record.
       type: text
       options: []
       required: false
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: contact_number
+      label: Site Contact Number
+      hint: Phone number of the on-site contact, if one was present.
+      type: text
       options: []
       required: false
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: email
+      label: Site Contact Email
+      hint: Email address of the site owner or facility contact, if one was provided.
+      type: email
       options: []
       required: false
     - id: 10
-      name: photos
-      label: Photos
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: signature
-      label: Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: site_status
-      label: Site Status
-      hint: null
+      name: equipment_condition
+      label: Equipment Condition
+      hint: Overall condition of the inspected equipment after the walkthrough.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Pending
+      - Good
+      - Satisfactory
+      - Needs Attention
+      - Damaged
+      required: true
+    - id: 11
+      name: issue_flags
+      label: Issue Flags
+      hint: Select every issue you found during the inspection.
+      type: select_multiple
+      options:
+      - Antenna or Panel Damage
+      - Cabinet or Shelter Damage
+      - Cabling or Connector Fault
+      - Rust or Corrosion
+      - Power or Battery Fault
+      - Grounding or Bonding Issue
+      - Lightning Protection
+      - Unauthorized Access or Damage
+      - Housekeeping or Debris
+      - Other
+      required: true
+    - id: 12
+      name: issue_descriptions
+      label: Issue Descriptions
+      hint: Describe each flagged issue in enough detail to act on it, including location, extent, and photos taken.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: issue_status
-      label: Issue Status
-      hint: null
-      type: select_one
-      options:
-      - Flagged
-      - Reported
-      - Not Reported
-      required: false
-    - id: 14
       name: issue_priority
       label: Issue Priority
-      hint: null
+      hint: Rate how urgently each flagged issue needs follow-up.
       type: select_one
       options:
       - High
       - Medium
       - Low
       required: false
+    - id: 14
+      name: issue_status
+      label: Issue Status
+      hint: Current handling status of the flagged issues.
+      type: select_one
+      options:
+      - Open
+      - Reported
+      - Resolved
+      required: false
     - id: 15
-      name: site_type
-      label: Site Type
-      hint: null
+      name: issue_reporter
+      label: Issue Reporter
+      hint: Name of the person who reported the issues, if different from the inspector.
       type: text
       options: []
       required: false
     - id: 16
-      name: location_details
-      label: Location Details
-      hint: null
-      type: text
+      name: issue_reported_date
+      label: Issue Reported Date
+      hint: Date the issues were reported for follow-up.
+      type: date
       options: []
       required: false
     - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
+      name: site_status
+      label: Site Status
+      hint: Operational status of the site at the time of the inspection.
+      type: select_one
+      options:
+      - Active
+      - Inactive
+      - Pending
       required: false
     - id: 18
-      name: site_inspector_notes
-      label: Site Inspector Notes
-      hint: null
+      name: photos
+      label: Photo References
+      hint: File names or links for photos taken during the inspection, mapped to the issues above.
       type: text
       options: []
       required: false
     - id: 19
-      name: site_inspector_signature
-      label: Site Inspector Signature
-      hint: null
-      type: text
+      name: notes
+      label: Notes
+      hint: Any other observations, follow-up actions, or context not captured above.
+      type: note
       options: []
       required: false
     - id: 20
-      name: issue_inspector_notes
-      label: Issue Inspector Notes
-      hint: null
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Sign here to confirm the inspection was completed and the findings above are accurate.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: issue_inspector_signature
-      label: Issue Inspector Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: issue_reporter
-      label: Issue Reporter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: issue_reported_date
-      label: Issue Reported Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: site_inspected_date
-      label: Site Inspected Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: issue_resolved
-      label: Issue Resolved
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

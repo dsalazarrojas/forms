@@ -1,110 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: security_access_control_form
+    title: Security Access Control Request
     pages:
     - id: 1
-      name: user_request
-      label: user_request
-      hint: 'null'
-      type: text
+      name: intro_note
+      label: About This Request
+      hint: Use this form to request access to secured areas or systems. Provide accurate details so your request can be reviewed promptly.
+      type: note
       options: []
       required: false
     - id: 2
-      name: access_areas
-      label: access_areas
-      hint: null
-      type: select_multiple
-      options:
-      - '[ "Security Area 1"'
-      - '"Security Area 2"'
-      - '"Security Area 3" ]'
-      required: false
-    - id: 3
-      name: employee_id
-      label: employee_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: role
-      label: role
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter the full name of the person requesting access.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID number.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: role
+      label: Job Role or Title
+      hint: Enter your role, e.g., Analyst, Technician, Contractor.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: access_level
-      label: access_level
-      hint: null
-      type: select_one
-      options:
-      - '[ "Low"'
-      - '"Medium"'
-      - '"High" ]'
-      required: false
+      name: email
+      label: Email
+      hint: Enter the email where access decisions will be sent.
+      type: email
+      options: []
+      required: true
     - id: 6
-      name: access_duration
-      label: access_duration
-      hint: null
-      type: time
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number for urgent access questions.
+      type: text
       options: []
       required: false
     - id: 7
+      name: access_areas
+      label: Access Areas Requested
+      hint: Select all areas or systems you are requesting access to.
+      type: select_multiple
+      options:
+      - Building or Office Area
+      - Data Center or Server Room
+      - Laboratory
+      - Warehouse or Inventory Area
+      - Network or System Access
+      - Other
+      required: true
+    - id: 8
+      name: access_type
+      label: Access Type
+      hint: Select the type of access you need.
+      type: select_multiple
+      options:
+      - Physical Access
+      - Digital or System Access
+      - Remote Access
+      required: true
+    - id: 9
+      name: access_level
+      label: Access Level Requested
+      hint: Select the level of access you are requesting.
+      type: select_one
+      options:
+      - Read or View Only
+      - Standard
+      - Elevated or Administrative
+      required: true
+    - id: 10
+      name: access_reason
+      label: Reason for Access
+      hint: Briefly explain why you need this access and the work it supports.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: start_date
+      label: Access Start Date
+      hint: Select the date access should begin.
+      type: date
+      options: []
+      required: true
+    - id: 12
       name: end_date
-      label: end_date
-      hint: null
+      label: Access End Date
+      hint: Select the date access should end, or leave blank for ongoing access subject to review.
       type: date
       options: []
       required: false
-    - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: phone
-      hint: null
+    - id: 13
+      name: approving_manager
+      label: Approving Manager
+      hint: Enter the name of the manager who authorizes this access, if known.
       type: text
       options: []
       required: false
-    - id: 11
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 12
-      name: access_status
-      label: access_status
-      hint: null
-      type: select_multiple
-      options:
-      - '[ "Pending"'
-      - '"Approved"'
-      - '"Denied" ]'
-      required: false
-    - id: 13
-      name: access_type
-      label: access_type
-      hint: null
-      type: select_multiple
-      options:
-      - '[ "Physical"'
-      - '"Digital"'
-      - '"Other" ]'
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context for the reviewer, such as project name or prior access.
+      type: note
+      options: []
       required: false

@@ -1,30 +1,31 @@
-# electric_vehicle_maintenance_program_admission_form - Help Guide
+# Electric Vehicle Maintenance Program Admission Form
+
 ## Purpose
-This form is used to gather information from applicants for the electric vehicle maintenance program. The form is meant to collect relevant details about the applicant, their contact and professional information, vehicle specifics, and any maintenance certifications or work experience they may have.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form collects applications for admission to an electric vehicle maintenance training program. It is used by prospective students to provide their contact information, current EV ownership, desired program track, experience and education background, and a statement of interest, and by program administrators to review eligibility, place applicants in the appropriate cohort, and communicate admission decisions.
 
-1. Provide your **Applicant Information** on page 1. Enter your name, and any other relevant details.
-2. On page 2, enter your **Contact Information**. This should include any relevant contact details, such as phone number or email.
-3. On page 3, provide your **Professional Experience**. Describe your relevant work experience, especially in the electric vehicle maintenance industry.
-4. On page 4, provide **Vehicle Information**. Describe your vehicle and its electric components, including any relevant details about the model or make.
-5. On page 5, fill out **Electric Vehicle Details**. Provide any additional information about your electric vehicle, such as its battery type or charging capabilities.
-6. If applicable, list your **Maintenance Certifications** on page 6. Choose from the options provided, or type "Other" if your certification is not listed.
-7. On page 7, select your **Work Experience**. Choose from the options provided, or type "Other" if your experience is not listed.
-8. Finally, on page 8, select your **Education**. Choose from the options provided, or type "Other" if your education level is not listed.
+## How to Complete This Form
+
+1. Enter your name, email, and phone, then describe your electric vehicle make and model and its model year.
+2. Select the program track you are applying for, your prior experience level, current certifications, and highest education.
+3. Write a brief statement of interest explaining your goals, confirm the program agreement, and submit for review.
 
 ## Field-by-Field Explanation
-* **Applicant Information (Page 1)**: Enter your name as the primary applicant.
-* **Contact Information (Page 2)**: Enter any relevant contact details such as email or phone number.
-* **Professional Experience (Page 3)**: Describe relevant work experience, especially in the electric vehicle maintenance field.
-* **Vehicle Information (Page 4)**: Describe your vehicle, including its model, make, or any other relevant details.
-* **Electric Vehicle Details (Page 5)**: Provide any additional information about your electric vehicle.
-* **Maintenance Certifications (Page 6)**: Select any maintenance certifications you hold, or type "Other" if your certification is not listed.
-* **Work Experience (Page 7)**: Select your level of work experience in the electric vehicle maintenance industry, or type "Other" if your experience is not listed.
-* **Education (Page 8)**: Select your level of education, or type "Other" if your education level is not listed.
 
-## Tips
-- Be as detailed as possible when filling out the form, especially in areas that are required.
-- If unsure about any section, refer to the provided options.
-- Double-check that all required fields are filled out before submitting the form.
+- **Applicant Full Name** (text, required): Full name as it should appear on the application.
+- **Contact Email** (email, required): Email for admission updates.
+- **Contact Phone** (text, required): Best phone number to reach you.
+- **Electric Vehicle Make and Model** (text, required): Your EV make and model, or "Not yet owned."
+- **Vehicle Model Year** (number, optional): Model year or expected year.
+- **Program Track Applying For** (select_one, required): Foundational, high-voltage/battery, diagnostics, or fleet specialization.
+- **Prior Experience Level** (select_one, required): From no experience to professional technician.
+- **Current Certifications** (select_one, optional): Highest relevant certification held.
+- **Highest Education Completed** (select_one, optional): Education level.
+- **Statement of Interest** (text, required): Why you are applying and how you plan to use the training.
+- **Program Agreement** (select_one, required): Confirmation that information is accurate and admission is subject to review.
+
+## Before publishing
+
+- **Not a certification or employment guarantee:** This form is an application for admission to a training program. It does not confer certification, licensure, or job placement. Do not imply that completion guarantees employment or qualifies graduates for high-voltage work without additional supervised training and employer-specific safety authorization.
+- **Customize to your actual program:** Verify that program track names, experience and certification options, and admission criteria match what you actually offer and require. Add program dates, location, tuition or funding information, and prerequisites to the published description so applicants can self-screen before applying.
+- **Safety and prerequisites:** High-voltage EV service requires strict safety training. Explain any prerequisites (e.g., basic electrical safety, PPE requirements) and that hands-on modules will be conducted under supervision. State how applicant data will be used in the admissions process and how long it is retained.

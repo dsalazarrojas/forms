@@ -1,71 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: travel_advance_request_form
+    title: Employee Travel Advance Request Form
     pages:
     - id: 1
       name: employee_name
       label: Employee name
-      hint: null
+      hint: Your full name as it appears on payroll records
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: employee_id
       label: Employee ID
-      hint: null
+      hint: The ID number shown on your badge or pay stub
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: business_purpose
       label: Business purpose
-      hint: null
+      hint: One or two sentences on why the trip is needed, e.g. client visit, conference, or training
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: travel_start_date
       label: Travel start date
-      hint: null
+      hint: The day you depart
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: travel_end_date
       label: Travel end date
-      hint: null
+      hint: The day you return; must be the same as or later than the start date
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: travel_destination
       label: Travel destination
-      hint: null
+      hint: City and state, or city and country for international travel
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: travel_expense_estimate
       label: Estimated travel expenses
-      hint: null
+      hint: Your best estimate of total trip cost in dollars, covering transport, lodging, and meals
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: department
       label: Department
-      hint: null
+      hint: Select the department that will fund this trip
       type: select_one
       options:
       - Accounting
       - Finance
       - HR
-      required: false
+      required: true
     - id: 9
       name: form_status
-      label: Form status
-      hint: null
+      label: Request status
+      hint: Leave set to Open when you submit; Finance updates this to Pending Review or Closed as your request is processed
       type: select_one
       options:
       - Open
@@ -74,8 +74,8 @@ inputSchema:
       required: false
     - id: 10
       name: submitted_by
-      label: Submitted by
-      hint: null
+      label: First request for this trip?
+      hint: Choose Yes unless you are resubmitting a corrected copy of an earlier request for the same trip
       type: select_multiple
       options:
       - 'Yes'
@@ -83,8 +83,8 @@ inputSchema:
       required: false
     - id: 11
       name: approved_by
-      label: Approved by
-      hint: null
+      label: Supervisor approval received?
+      hint: Select Yes only if your supervisor has already approved this advance; otherwise select No and send their written approval to Finance
       type: select_multiple
       options:
       - 'Yes'
@@ -92,8 +92,8 @@ inputSchema:
       required: false
     - id: 12
       name: form_status_update
-      label: Form status update
-      hint: null
+      label: Notes for the approver
+      hint: Optional details Finance should know, such as shared lodging, a split itinerary, or a cost breakdown attachment
       type: text
       options: []
       required: false

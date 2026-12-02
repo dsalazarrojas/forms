@@ -1,26 +1,36 @@
 # Mold Exposure Assessment - Help Guide
 ## Purpose
-This form is designed to collect information about mold exposure in a property. It helps assess the presence and severity of mold growth in a given property, and guides you through the process of gathering essential details.
+This form collects information about possible mold exposure in a property so an assessment can be scheduled. It is filled out by a property owner, manager, or occupant who has noticed mold or received a complaint. The form collects the property location and type, a description of visible mold, occupant concerns, and contact details so the assessor can follow up and plan an inspection.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the Property Details, including any relevant information about the property.
-2. Provide the Property Location where the property is situated.
-3. Describe any concerns or issues related to the occupants of the property, such as health problems or complaints.
-4. Select the Property Type (Apartment, House, or Office) and confirm the property's age.
-5. Enter the occupant's details, including Last Name, First Name, and Email.
+1. Enter the property location and select the property type.
+2. Describe the occupant concerns, including any visible mold or odors you have noticed.
+3. Provide occupant contact details if you want the assessment outcome sent to them.
+4. Review your answers, then submit so the assessment can be scheduled.
 
 ## Field-by-Field Explanation
-* **Property Details (1)**: This field is optional and allows you to enter a brief description of the property.
-* **Property Location (2)**: Enter the address or location of the property.
-* **Occupant Concerns (3)**: Describe any health concerns or issues related to the property occupants.
-* **Property Type (4)**: Select the type of property (Apartment, House, or Office) from the dropdown list. Note that this field is optional.
-* **Occupant Details (5)**, **Last Name (6)**, **First Name (7)**, and **Email (8)**: These fields are optional and allow you to enter the occupant's personal information.
-* **Property Type (9)**: This field is a duplicate of field 4 and allows you to select the type of property.
-* **Property Age (10)**: Enter the age of the property, which is optional.
 
-## Tips
-* Please ensure that you provide accurate and truthful information to facilitate a thorough assessment.
-* Double-check the fields for completeness and correctness before submitting.
-* If you have any doubts or concerns, do not hesitate to seek assistance.
+### Property Information
+* **Property Description** (`property_description`, `text`, optional): Briefly describe the property and the area affected, such as the number of rooms or the specific rooms where mold is visible.
+* **Property Location** (`property_location`, `text`, required): Enter the full address or general location of the property.
+* **Property Type** (`property_type`, `select_one`, required): Select the type of property being assessed.
+* **Property Age** (`property_age`, `number`, optional): Enter the approximate age of the property in years, if known.
+* **Visible Mold Description** (`visible_mold_description`, `text`, optional): Describe where mold is visible, its appearance, and the approximate affected area.
+
+### Occupant Information
+* **Occupant Concerns** (`occupant_concerns`, `text`, required): Describe any concerns reported by occupants, such as visible mold, musty odors, or complaints. This form is not a medical assessment, so do not include diagnoses.
+* **Occupant Details** (`occupant_details`, `text`, optional): Enter the number of occupants and how long they have lived or worked in the property, if known.
+* **Occupant Last Name** (`occupant_last_name`, `text`, optional): Enter the last name of the primary occupant or contact person.
+* **Occupant First Name** (`occupant_first_name`, `text`, optional): Enter the first name of the primary occupant or contact person.
+* **Occupant Email** (`occupant_email`, `email`, optional): Enter the email address where the occupant or contact can receive the assessment outcome.
+
+### Tips
+* Provide as much detail as you can about where and how mold appears — this helps the assessor plan the inspection.
+* Do not attempt to diagnose health symptoms related to mold; describe concerns in plain terms and leave medical questions to qualified professionals.
+* Double-check the property address before submitting so the inspection goes to the right place.
+
+## Before Publishing
+* This form is an intake and screening tool only. It does not diagnose mold-related illness, and its responses should not be presented as medical advice or as proof of a health condition — refer health complaints to a qualified health professional.
+* Make sure the person reviewing submissions is qualified to perform or schedule mold assessments, and follow your local regulations on indoor air quality and mold inspection before collecting information.
+* Occupant details can be sensitive. If you collect information about symptoms or complaints, restrict who can view submissions and tell occupants how that information will be used.
+* Review your local building or health codes before scheduling inspections so the assessment process complies with requirements in your area.

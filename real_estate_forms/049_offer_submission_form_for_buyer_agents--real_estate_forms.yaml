@@ -1,189 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: offer-submission-form-for-buyer-agents
+    title: Offer Submission Form for Buyer Agents
     pages:
     - id: 1
-      name: offer_submission_form_for_buyer_agents_page
-      label: Buyer Agent Details
-      hint: null
+      name: buyer_name
+      label: Buyer Name
+      hint: Enter the full name of the buyer the offer is being submitted for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: contact-info
-      hint: null
+      name: buyer_address
+      label: Buyer Address
+      hint: Enter the buyer's current residential address, if known.
       type: text
       options: []
       required: false
     - id: 3
-      name: buyer_name
-      label: buyer-name
-      hint: null
+      name: buyer_phone
+      label: Buyer Phone
+      hint: Enter the phone number where the buyer can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: agent_email
-      label: agent-email
-      hint: null
+      label: Buyer Agent Email
+      hint: Enter the email address of the buyer agent submitting this offer so the listing side can confirm receipt.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: buyer_phone
-      label: buyer-phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: buyer_address
-      label: buyer-address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: agent_notes
-      label: agent-notes
-      hint: null
+      label: Buyer Agent Notes
+      hint: Add any notes from the buyer agent about the offer, such as contingencies or closing flexibility.
       type: note
       options: []
       required: false
-    - id: 8
-      name: submission_date
-      label: submission-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: submission_time
-      label: submission-time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
+    - id: 6
       name: offer_price
-      label: offer-price
-      hint: null
+      label: Offer Price
+      hint: Enter the total dollar amount the buyer is offering for the property.
       type: number
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 7
       name: offer_price_currency
-      label: offer-price-currency
-      hint: null
+      label: Offer Price Currency
+      hint: Enter the currency code for the offer price (for example, USD), if it is not clear from context.
       type: text
       options: []
       required: false
-    - id: 12
+    - id: 8
       name: offer_submitted_by
-      label: offer-submitted-by
-      hint: null
+      label: Offer Submitted By
+      hint: Select the role of the person who submitted this offer.
       type: select_one
       options:
       - Team Lead
       - Admin
       - Buyer Agent
-      required: false
-    - id: 13
-      name: team_name
-      label: team-name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: team_email
-      label: team-email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: team_phone
-      label: team-phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: team_address
-      label: team-address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: team_website
-      label: team-website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: team_notes
-      label: team-notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
+      required: true
+    - id: 9
       name: submission_status
-      label: submission-status
-      hint: null
-      type: select_multiple
+      label: Submission Status
+      hint: Select the current status of this submission. The team updates this after reviewing the offer.
+      type: select_one
       options:
       - Pending
       - Approved
       - Rejected
       required: false
-    - id: 20
-      name: submission_date_time
-      label: submission-date-time
-      hint: null
+    - id: 10
+      name: submission_date
+      label: Submission Date
+      hint: Enter the date this offer was submitted.
       type: date
       options: []
-      required: false
-    - id: 21
-      name: submitted_by
-      label: submitted-by
-      hint: null
-      type: select_one
-      options:
-      - Team Lead
-      - Admin
-      - Buyer Agent
-      required: false
-    - id: 22
-      name: submission_date_time_tz
-      label: submission-date-time-tz
-      hint: null
+      required: true
+    - id: 11
+      name: submission_time
+      label: Submission Time
+      hint: Enter the time this offer was submitted, if you know it.
       type: time
       options: []
       required: false
-    - id: 23
-      name: submission_time_z
-      label: submission-time-z
-      hint: null
+    - id: 12
+      name: team_name
+      label: Team Name
+      hint: Enter the name of the buyer agent's team or brokerage, if applicable.
       type: text
       options: []
       required: false
-    - id: 24
-      name: submission_date_z
-      label: submission-date-z
-      hint: null
+    - id: 13
+      name: team_email
+      label: Team Email
+      hint: Enter the team or brokerage email address for follow-up correspondence.
+      type: email
+      options: []
+      required: false
+    - id: 14
+      name: team_phone
+      label: Team Phone
+      hint: Enter the team or brokerage phone number.
       type: text
       options: []
       required: false
-    - id: 25
+    - id: 15
+      name: team_address
+      label: Team Address
+      hint: Enter the team or brokerage office address, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: team_website
+      label: Team Website
+      hint: Enter the team or brokerage website URL, if you want to share it.
+      type: text
+      options: []
+      required: false
+    - id: 17
       name: team_notes
-      label: team-notes
-      hint: null
+      label: Team Notes
+      hint: Add any notes from the team that should be reviewed along with this submission.
       type: note
       options: []
       required: false

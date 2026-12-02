@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: leadership_maturity_assessment_survey
+    title: Leadership Maturity Assessment Survey
     pages:
     - id: 1
       name: survey_header
-      label: Leadership Maturity Assessment Survey
-      hint: null
+      label: About This Survey
+      hint: Read this information about about this survey before continuing.
       type: note
       options: []
       required: false
     - id: 2
       name: section1
-      label: Section 1
-      hint: null
+      label: Leadership Context
+      hint: Select the option that best describes leadership context.
       type: select_one
       options:
       - 'Yes'
@@ -22,7 +22,7 @@ inputSchema:
     - id: 3
       name: question1
       label: What is your role in the organization?
-      hint: null
+      hint: Select the option that best describes what is your role in the organization?.
       type: select_one
       options:
       - CEO/Owner
@@ -31,8 +31,8 @@ inputSchema:
       required: false
     - id: 4
       name: question1_answer
-      label: Question 1
-      hint: null
+      label: Leadership Context Response
+      hint: Select the option that best describes leadership context response.
       type: select_one
       options:
       - 'Yes'
@@ -40,8 +40,8 @@ inputSchema:
       required: false
     - id: 5
       name: section2
-      label: Section 2
-      hint: null
+      label: Leadership Experience Level
+      hint: Select the option that best describes leadership experience level.
       type: select_one
       options:
       - 'Yes'
@@ -50,7 +50,7 @@ inputSchema:
     - id: 6
       name: question2
       label: What is your leadership style?
-      hint: null
+      hint: Select the option that best describes what is your leadership style?.
       type: select_one
       options:
       - Autocratic
@@ -59,8 +59,8 @@ inputSchema:
       required: false
     - id: 7
       name: question2_answer
-      label: Question 2
-      hint: null
+      label: Leadership Style Reflection
+      hint: Select the option that best describes leadership style reflection.
       type: select_one
       options:
       - 'Yes'
@@ -68,8 +68,8 @@ inputSchema:
       required: false
     - id: 8
       name: section3
-      label: Section 3
-      hint: null
+      label: Decision-Making Context
+      hint: Select the option that best describes decision-making context.
       type: select_one
       options:
       - 'Yes'
@@ -78,7 +78,7 @@ inputSchema:
     - id: 9
       name: question3
       label: How do you approach decision-making?
-      hint: null
+      hint: Select the option that best describes how do you approach decision-making?.
       type: select_one
       options:
       - Data-driven
@@ -87,8 +87,8 @@ inputSchema:
       required: false
     - id: 10
       name: question3_answer
-      label: Question 3
-      hint: null
+      label: Decision-Making Reflection
+      hint: Select the option that best describes decision-making reflection.
       type: select_one
       options:
       - 'Yes'
@@ -96,8 +96,8 @@ inputSchema:
       required: false
     - id: 11
       name: section4
-      label: Section 4
-      hint: null
+      label: Conflict Context
+      hint: Select the option that best describes conflict context.
       type: select_one
       options:
       - 'Yes'
@@ -106,7 +106,7 @@ inputSchema:
     - id: 12
       name: question4
       label: How do you handle conflicts?
-      hint: null
+      hint: Select the option that best describes how do you handle conflicts?.
       type: select_one
       options:
       - Avoids conflict
@@ -115,8 +115,8 @@ inputSchema:
       required: false
     - id: 13
       name: question4_answer
-      label: Question 4
-      hint: null
+      label: Conflict Reflection
+      hint: Select the option that best describes conflict reflection.
       type: select_one
       options:
       - 'Yes'
@@ -124,8 +124,8 @@ inputSchema:
       required: false
     - id: 14
       name: section5
-      label: Section 5
-      hint: null
+      label: Goal-Setting Context
+      hint: Select the option that best describes goal-setting context.
       type: select_one
       options:
       - 'Yes'
@@ -134,7 +134,7 @@ inputSchema:
     - id: 15
       name: question5
       label: What is your approach to goal setting?
-      hint: null
+      hint: Select the option that best describes what is your approach to goal setting?.
       type: select_one
       options:
       - Goal-oriented
@@ -143,8 +143,8 @@ inputSchema:
       required: false
     - id: 16
       name: question5_answer
-      label: Question 5
-      hint: null
+      label: Goal-Setting Reflection
+      hint: Select the option that best describes goal-setting reflection.
       type: select_one
       options:
       - 'Yes'
@@ -152,8 +152,8 @@ inputSchema:
       required: false
     - id: 17
       name: section6
-      label: Section 6
-      hint: null
+      label: Performance Review Context
+      hint: Select the option that best describes performance review context.
       type: select_one
       options:
       - 'Yes'
@@ -162,7 +162,7 @@ inputSchema:
     - id: 18
       name: question6
       label: How do you evaluate performance?
-      hint: null
+      hint: Select the option that best describes how do you evaluate performance?.
       type: select_one
       options:
       - Quantitative metrics
@@ -171,8 +171,8 @@ inputSchema:
       required: false
     - id: 19
       name: question6_answer
-      label: Question 6
-      hint: null
+      label: Performance Reflection
+      hint: Select the option that best describes performance reflection.
       type: select_one
       options:
       - 'Yes'
@@ -180,8 +180,8 @@ inputSchema:
       required: false
     - id: 20
       name: section7
-      label: Section 7
-      hint: null
+      label: Team Development Context
+      hint: Select the option that best describes team development context.
       type: select_one
       options:
       - 'Yes'
@@ -190,7 +190,7 @@ inputSchema:
     - id: 21
       name: question7
       label: How do you develop your team?
-      hint: null
+      hint: Select the option that best describes how do you develop your team?.
       type: select_one
       options:
       - Empowering
@@ -199,8 +199,8 @@ inputSchema:
       required: false
     - id: 22
       name: question7_answer
-      label: Question 7
-      hint: null
+      label: Team Development Reflection
+      hint: Select the option that best describes team development reflection.
       type: select_one
       options:
       - 'Yes'
@@ -208,8 +208,8 @@ inputSchema:
       required: false
     - id: 23
       name: section8
-      label: Section 8
-      hint: null
+      label: Feedback Context
+      hint: Select the option that best describes feedback context.
       type: select_one
       options:
       - 'Yes'
@@ -218,7 +218,7 @@ inputSchema:
     - id: 24
       name: question8
       label: What is your approach to feedback?
-      hint: null
+      hint: Select the option that best describes what is your approach to feedback?.
       type: select_one
       options:
       - Solicits feedback
@@ -227,8 +227,8 @@ inputSchema:
       required: false
     - id: 25
       name: question8_answer
-      label: Question 8
-      hint: null
+      label: Feedback Reflection
+      hint: Select the option that best describes feedback reflection.
       type: select_one
       options:
       - 'Yes'

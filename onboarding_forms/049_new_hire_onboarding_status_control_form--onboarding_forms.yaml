@@ -4,62 +4,72 @@ inputSchema:
     title: New Hire Onboarding Status Control Form
     pages:
     - id: 1
-      name: form_title
-      label: New Hire Onboarding Status Control Form
-      hint: null
+      name: new_hire_name
+      label: New Hire Name
+      hint: Full legal name of the employee starting onboarding.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: CATEGORY
-      hint: null
+      name: department
+      label: Department
+      hint: Select the team or department the new hire is joining.
       type: select_one
       options:
-      - Onboarding Forms
+      - Engineering
+      - Sales
+      - Marketing
+      - Finance
+      - Human Resources
+      - Operations
+      - Customer Support
       - Other
-      required: false
+      required: true
     - id: 3
-      name: form_description
-      label: DESCRIPTION
-      hint: null
+      name: start_date
+      label: Start Date
+      hint: The new hire's first working day.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: hiring_manager
+      label: Hiring Manager
+      hint: Name of the manager who will supervise the new hire.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: form_assigned_tool
-      label: ASSIGNED TOOL
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
+      required: true
     - id: 5
-      name: form_output_file
-      label: OUTPUT FILE
-      hint: null
-      type: text
+      name: work_email
+      label: Work Email
+      hint: Company email address assigned to the new hire, if available.
+      type: email
       options: []
       required: false
     - id: 6
-      name: form_id
-      label: FORM IDS
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: onboarding_status
+      label: Onboarding Status
+      hint: Select the current stage of the onboarding process.
+      type: select_one
+      options:
+      - Not Started
+      - Paperwork in Progress
+      - IT Setup Completed
+      - Benefits Enrolled
+      - Training Underway
+      - Onboarding Complete
+      required: true
     - id: 7
-      name: form_title
-      label: TITLE
-      hint: null
-      type: text
+      name: next_check_in_date
+      label: Next Check-In Date
+      hint: Date the next status check-in or follow-up is scheduled.
+      type: date
       options: []
       required: false
     - id: 8
-      name: form_description
-      label: DESCRIPTION
-      hint: null
+      name: notes
+      label: Notes
+      hint: Open items, blockers, or follow-ups for this new hire.
       type: text
       options: []
       required: false

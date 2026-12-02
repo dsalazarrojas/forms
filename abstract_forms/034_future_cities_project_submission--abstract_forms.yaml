@@ -1,79 +1,95 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: future-cities-project-submission
+    title: Future Cities Project Submission Form
     pages:
     - id: 1
       name: urban_innovation_proposal
       label: Urban Innovation Proposal
-      hint: null
+      hint: Give your project a working title and a one-line description of the innovative idea for your city.
       type: text
       options: []
       required: true
     - id: 2
       name: team_details
       label: Team Details
-      hint: null
+      hint: Name the lead organization and the people behind the proposal, with their roles.
       type: text
       options: []
       required: true
     - id: 3
       name: supporting_file
       label: Supporting File
-      hint: null
+      hint: Optional. Attach a file that backs up your idea, such as a concept PDF or sample design.
       type: text
       options: []
       required: false
     - id: 4
-      name: team_members
-      label: Team Members
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: university_hackathon_city_innovation
-      label: University/Hackathon/City Innovation
-      hint: null
+      name: team_size
+      label: Team Size
+      hint: How many people are working on this project?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Just Me
+      - '2 to 4'
+      - '5 to 10'
+      - More Than 10
+      required: true
+    - id: 5
+      name: project_origin
+      label: Project Origin
+      hint: Where does this idea come from? Select the option that best describes your submission.
+      type: select_one
+      options:
+      - University Project
+      - Hackathon Project
+      - City Innovation Program
+      - Community Group
+      - Other
       required: true
     - id: 6
-      name: innovation_proposal_date
-      label: Innovation Proposal Date
-      hint: null
+      name: proposal_date
+      label: Proposal Date
+      hint: The date this proposal was finalized.
       type: date
       options: []
       required: true
     - id: 7
-      name: innovation_proposal_time
-      label: Innovation Proposal Time
-      hint: null
+      name: proposal_time
+      label: Proposal Presentation Time
+      hint: Optional. The time your project is scheduled to present, if one is already set.
       type: time
       options: []
-      required: true
+      required: false
     - id: 8
       name: submission_description
       label: Submission Description
-      hint: null
+      hint: Explain how the idea would work in practice, who it helps, and how it could be tested.
       type: text
       options: []
       required: false
     - id: 9
       name: submission_files
-      label: Submission Files
-      hint: null
+      label: Supporting Files Upload
+      hint: Optional. Attach extra files such as renderings, data, or draft implementation plans.
       type: text
       options: []
       required: false
     - id: 10
-      name: submission_files_2
-      label: Submission Files 2
-      hint: null
+      name: project_demo_link
+      label: Project Demo or Video Link
+      hint: Optional. Paste a link to a working demo, video walkthrough, or portfolio page.
       type: text
       options: []
       required: false

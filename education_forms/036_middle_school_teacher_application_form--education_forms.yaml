@@ -12,95 +12,132 @@
 inputSchema:
   type: object
   properties:
-    title: middle_school_teacher_application_form
+    title: Middle School Teacher Application Form
     pages:
     - id: 1
-      name: applicant_info
-      label: Applicant Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Identifies your application throughout the hiring process.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: The primary channel for interview invitations.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: teaching_experience
-      label: What is your teaching experience?
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. For scheduling calls.
       type: text
       options: []
       required: false
     - id: 4
-      name: job_opening
-      label: Job Opening
-      hint: null
+      name: subject_sought
+      label: Subject You Want to Teach
+      hint: Routes your application to the right department head.
       type: select_one
       options:
-      - English Teacher - 1st-5th grade
-      - Math Teacher - 1st-5th grade
-      - Science Teacher - 1st-5th grade
-      required: false
+      - English / Language Arts
+      - Mathematics
+      - Science
+      - Social Studies
+      - Special Education
+      - Art
+      - Music
+      - Physical Education
+      - Other
+      required: true
     - id: 5
-      name: school_info
-      label: School Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: certification_status
+      label: Certification Status
+      hint: Where you stand with state teaching credentials today.
+      type: select_one
+      options:
+      - Fully certified
+      - Provisional or working toward certification
+      - Not yet certified
+      required: true
     - id: 6
-      name: available_days
-      label: What days of the week are you available to work?
-      hint: null
-      type: select_multiple
+      name: years_experience
+      label: Years of Classroom Experience
+      hint: Student teaching counts as its own category.
+      type: select_one
       options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      - Saturday
-      - Sunday
-      required: false
+      - None yet (student teaching only)
+      - Less than 2 years
+      - 2-5 years
+      - 6-10 years
+      - More than 10 years
+      required: true
     - id: 7
-      name: available_times
-      label: What hours are you available to work?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: education_background
-      label: Education Background
-      hint: null
-      type: select_multiple
+      name: highest_degree
+      label: Highest Degree Held or In Progress
+      hint: Pick the level you have finished or are currently completing.
+      type: select_one
       options:
-      - High School Diploma or Equivalent
-      - Bachelor's Degree or Higher
-      - Master's Degree or Higher
-      - Doctoral Degree
-      required: false
-    - id: 9
-      name: teaching_certifications
-      label: What teaching certifications do you hold?
-      hint: null
+      - Bachelor's degree
+      - Master's degree
+      - Doctorate
+      - Currently completing a degree
+      required: true
+    - id: 8
+      name: endorsements
+      label: Endorsements You Hold
+      hint: Select all that apply beyond your base certificate.
       type: select_multiple
       options:
       - Special Education
-      - Reading Endorsement
-      - English as Second Language
-      - Bilingual Endorsement
+      - English as a Second Language (ESL)
+      - Reading
+      - Bilingual Education
       - Gifted and Talented
-      - Teaching English as a Second Language (TEASL)
+      required: false
+    - id: 9
+      name: preferred_grades
+      label: Grades You Prefer to Teach
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - 6th grade
+      - 7th grade
+      - 8th grade
       required: false
     - id: 10
+      name: experience_summary
+      label: Experience Summary
+      hint: Where you taught, which subjects and grades, and anything notable such as curriculum design or coaching.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: personal_statement
       label: Personal Statement
-      hint: null
+      hint: Why you teach, and why this school specifically.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: start_date
+      label: Earliest Start Date
+      hint: When you could begin if offered the position.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: portfolio_link
+      label: Teaching Portfolio Link
+      hint: Optional. A URL to lesson plans, recordings, or a portfolio site.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: references
+      label: Professional References
+      hint: Optional at this stage. Names and contact details for two references are usually requested after screening.
       type: text
       options: []
       required: false

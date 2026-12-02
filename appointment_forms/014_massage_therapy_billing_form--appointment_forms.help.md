@@ -1,43 +1,31 @@
-# massage_therapy_billing_form - Help Guide
+# Massage Therapy Billing Form - Help Guide
+
 ## Purpose
-This form is used to record and bill patient information for massage therapy sessions.
+This form collects billing and session details for massage and physical therapy services so the studio can create accurate invoices and payment records. It is used by clients or front-desk staff to record who received treatment, what services were provided, and how payment will be handled. The information covers personal contact details, treatment dates and frequency, and payment type and amount.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the patient's name in the "patient_name" field.
-2. Enter the patient's date of birth in the "patient_dob" field.
-3. Enter the patient's email address in the "patient_email" field.
-4. (Optional) Enter the patient's phone number in the "patient_phone" field.
-5. Enter the patient's address in the "patient_address" field.
-6. Select the type of treatment the patient received in the "treatment_type" field.
-7. Enter the number of sessions the patient had in the "num_sessions" field.
-8. (Optional) Enter the duration of each session in the "session_duration" field.
-9. (Optional) Enter the frequency of sessions in the "session_frequency" field.
-10. Enter the start date of the treatment in the "treatment_start" field.
-11. (Optional) Add any notes about the treatment in the "treatment_notes" field.
-12. Select the payment method used by the patient in the "payment_method" field.
-13. Enter the payment amount received in the "payment_amount" field.
-14. Enter any additional payment notes in the "payment_notes" field.
+Fill in the top section with your full legal name, date of birth, email, phone, and mailing address exactly as they should appear on the invoice. Next, describe the treatments: select the type of service, enter the number of sessions and their duration and frequency, and choose the start date for this billing period. Finally, complete the payment section by selecting the payment type, entering the amount, indicating whether payment is online or in office, and adding any notes such as insurance claim numbers.
 
 ## Field-by-Field Explanation
-* **patient_name (Required)**: Enter the patient's name.
-* **patient_dob (Required)**: Enter the patient's date of birth.
-* **patient_email (Required)**: Enter the patient's email address.
-* **patient_phone (Optional)**: Enter the patient's phone number (if applicable).
-* **patient_address (Required)**: Enter the patient's address.
-* **treatment_type (Optional)**: Select the type of treatment the patient received (Massage, Physical Therapy, or Other).
-* **num_sessions (Required)**: Enter the number of sessions the patient had.
-* **session_duration (Optional)**: Enter the duration of each session.
-* **session_frequency (Optional)**: Enter the frequency of sessions (e.g., weekly, biweekly, etc.).
-* **treatment_start (Required)**: Enter the start date of the treatment.
-* **treatment_notes (Optional)**: Add any notes about the treatment.
-* **payment_type (Required)**: Select the payment type used (Cash, Credit Card, or Insurance).
-* **payment_amount (Required)**: Enter the payment amount received.
-* **payment_method (Required)**: Select the payment method used (Online, In-Office).
-* **payment_notes (Optional)**: Enter any additional payment notes.
+* **Client Name** (`patient_name`, text, Required): Your full legal name for the billing record.
+* **Date of Birth** (`patient_dob`, date, Required): Used to verify identity and match insurance records.
+* **Email Address** (`patient_email`, email, Required): Where invoices and receipts will be sent.
+* **Phone Number** (`patient_phone`, text, Optional): Best number for follow-up about this invoice.
+* **Mailing Address** (`patient_address`, text, Required): Street, city, state, and ZIP for the billing file.
+* **Treatment Type** (`treatment_type`, select-one, Optional): Choose Massage Therapy, Physical Therapy, or Other Therapeutic Service.
+* **Number of Sessions** (`num_sessions`, number, Required): Total sessions included in this bill.
+* **Session Duration** (`session_duration`, text, Optional): Length of each session, for example 60 minutes.
+* **Session Frequency** (`session_frequency`, text, Optional): How often sessions occurred, for example weekly.
+* **Treatment Start Date** (`treatment_start`, date, Required): Date of the first session in this billing period.
+* **Treatment Notes** (`treatment_notes`, note, Optional): Any clinical or scheduling notes the biller should know.
+* **Payment Type** (`payment_type`, select-one, Required): Cash, Credit Card, or Insurance.
+* **Payment Amount** (`payment_amount`, number, Required): Total amount due or already paid.
+* **Payment Location** (`payment_method`, select-multiple, Required): Online, In Office, or both if split.
+* **Additional Payment Notes** (`payment_notes`, text, Optional): Claim numbers, authorization codes, or instructions.
 
 ## Tips
-* Double-check the patient's information before submitting the form to ensure accuracy and prevent errors.
-* Make sure to fill out all required fields.
-* Use the "treatment_type" field to record the type of treatment received, if applicable.
+* Double-check name spelling and date of birth before submitting to avoid mismatched insurance claims.
+* If you select Insurance as the payment type, include the claim or authorization number in Additional Payment Notes.
+
+## Before publishing
+This form handles health-related and financial information. Store submissions securely and limit access to billing staff only; do not use it as a medical record or treatment authorization. No insurance reimbursement or HIPAA compliance is implied by the form itself — confirm your payment processing, email delivery, and storage meet your own privacy and data-handling obligations. If you accept insurance, add a disclaimer that submission does not guarantee coverage and that clients should verify benefits with their payer. Remove any fields you do not need and test that required fields match your actual billing workflow before going live.

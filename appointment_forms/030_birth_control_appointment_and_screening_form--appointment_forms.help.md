@@ -1,11 +1,3 @@
-<thinking>
-
-This help guide is designed to assist end-users in completing the "Birth Control Appointment And Screening Form" accurately and effectively. The form is intended to gather essential information from patients to better understand their reproductive health, medical history, and any potential concerns they may have. This guide will outline each section of the form, explaining its purpose, required fields, and how to complete it.
-
-Please note that the information gathered on this form will be used by healthcare providers to offer personalized care and guidance, so it's essential to provide accurate and honest answers. If you have any questions or concerns about the form, please don't hesitate to ask your healthcare provider for clarification.
-
-The form is divided into several sections, each focusing on different aspects of a patient's health and well-being. The following guide will walk you through each section, explaining what to expect and how to complete it:
-
 ## Purpose
 
 The purpose of this form is to gather information about your reproductive health, medical history, and lifestyle factors that may impact your health. This information will help your healthcare provider to:
@@ -58,14 +50,14 @@ The purpose of this form is to gather information about your reproductive health
 *   **Number of Previous Pregnancies**: Enter the total number of previous pregnancies.
 *   **Number of Living Children**: Enter the number of living children.
 *   **History of Miscarriage or Abortion**: Select one of the following options:
-    *   False
+    *   No
     *   True
     *   Prefer Not to Answer
 
 ### Section 4: Current Contraception
 
 *   **Currently Using Birth Control**: Select one of the following options:
-    *   True
+    *   Yes
     *   False
     *   Not Sure
 *   **Current Birth Control Method**: Select one of the following options:
@@ -119,7 +111,7 @@ The purpose of this form is to gather information about your reproductive health
 ### Section 6: Lifestyle Factors
 
 *   **Sexually Active**: Select one of the following options:
-    *   True
+    *   Yes
     *   False
     *   Prefer Not to Answer
 *   **Number of Sexual Partners**: Select one of the following options:
@@ -138,4 +130,10 @@ The purpose of this form is to gather information about your reproductive health
 *   **Contraception Goals**: Enter your priorities for birth control.
 *   **Additional Health Concerns**: Enter any additional health concerns you have.
 
-Please note that this guide is for informational purposes only and should not be considered as a substitute for professional medical advice. If you have any questions or concerns about the form, please consult your healthcare provider.
+## Before publishing
+- This form collects sensitive reproductive health information, so make sure it is hosted securely and that access is limited to the clinical staff who need it. Review your practice's privacy and data-retention obligations for patient health data before going live.
+- Do not make any of the health-related fields required in a way that forces a patient to answer against their wishes; the form already offers "Prefer Not to Answer" options, and patients should always be able to decline.
+- Confirm the birth control method options match the products and services your clinic actually offers, and update the list if your formulary changes.
+- This is a pre-visit screening form, not a prescription or a diagnosis. Make sure the published guide does not imply that completing the form guarantees a specific method or medical clearance — final decisions remain with the clinician at the appointment.
+
+Note: This guide is for informational purposes only and is not a substitute for professional medical advice. If you have questions about the form or your care, consult your healthcare provider.

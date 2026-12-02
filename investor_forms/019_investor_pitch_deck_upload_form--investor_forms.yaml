@@ -4,100 +4,73 @@ inputSchema:
     title: Investor Pitch Deck Upload Form
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person submitting the pitch deck.
       type: text
       options: []
       required: true
     - id: 2
       name: email
       label: Email
-      hint: null
-      type: text
+      hint: Enter a working email address so the investment team can reach you about this submission.
+      type: email
       options: []
       required: true
     - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: Enter a phone number if you want to be reached by phone. Optional.
       type: text
       options: []
       required: false
     - id: 4
-      name: pitch_deck
-      label: Pitch Deck
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: company_name
       label: Company Name
-      hint: null
+      hint: Enter the legal or operating name of the company.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: company_website
+      label: Company Website
+      hint: Enter your company's website URL, if you have one. Optional.
       type: text
       options: []
       required: false
     - id: 6
-      name: company_website
-      label: Company Website
-      hint: null
-      type: text
-      options: []
+      name: company_stage
+      label: Company Stage
+      hint: Select the company's current funding stage, if known. Optional.
+      type: select_one
+      options:
+      - Pre-Seed
+      - Seed
+      - Series A
+      - Series B
+      - Later Stage
       required: false
     - id: 7
+      name: pitch_deck
+      label: Pitch Deck Upload
+      hint: Attach your pitch deck file (PDF or presentation format). This is the main document the investment team will review.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: pitch_programs
       label: Pitch Programs
-      hint: null
+      hint: Select which program or team you are submitting the deck to. Choose all that apply.
       type: select_multiple
       options:
       - Pitch Accelerator
       - Venture Capital Team
       - Other
       required: true
-    - id: 8
-      name: deck_upload
-      label: Deck Upload
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 9
-      name: deck_upload_time
-      label: Deck Upload Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
       name: notes
       label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chat bob
-      required: true
-    - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chat bob
-      required: false
-    - id: 13
-      name: notes2
-      label: Notes 2
-      hint: null
+      hint: Add anything else the investment team should know about your submission, such as timing constraints or documents you plan to send later. Optional.
       type: text
       options: []
       required: false

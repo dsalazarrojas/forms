@@ -1,61 +1,33 @@
-# strength_empire_consult_form - Help Guide
+# Strength Empire Coaching Consultation Form - Help Guide
+
 ## Purpose
-The "strength_empire_consult_form" is designed to gather contact information and goal data from users. Fill out this form to provide accurate and relevant details for our team to assist you.
+
+This form collects what a prospective client needs to share before a Strength Empire coaching consultation. The client uses it to describe their goal, their timeline, and how they want to get started, plus their experience, availability, and any training history the coach should know about. The coach reviews the answers ahead of the call so the consultation is focused on the client's situation rather than basic intake. The form collects contact details, goal and commitment information, and optional health-adjacent notes about training history.
 
 ## How To Complete This Form
-1. Fill out the "Contact Info" section with your contact details (email, phone number, etc.).
-2. In the "Goal Object" field, describe your goal or what you want to achieve.
-3. In the "Goal Scope" field, specify the scope of your goal (short-term or long-term).
-4. If applicable, select the reasons you want to get started with your goal (personal, professional, financial, etc.).
-5. Indicate how long you're willing to work on your goal (in number of days or weeks).
-6. Enter your email address.
-7. Enter your phone number.
-8. Provide information about the lead source (if applicable).
-9. Add any additional lead information (if applicable).
-10. Leave any comments or additional information about your lead (if applicable).
+
+1. Enter your name and email address, and a phone number if you want to be reachable by phone.
+2. Describe your main goal in a sentence or two.
+3. Choose a short-term or long-term timeline, then tell us how you want to get started and why.
+4. Estimate how many weeks or months you can commit to the goal.
+5. Add your current training experience, typical weekly availability, and any history or injuries the coach should know about.
+6. Add any questions, then submit.
 
 ## Field-by-Field Explanation
-* **Contact Info (1)**: Enter your email address to help us contact you.
-	+ Type: `email`
-	+ Required: `false`
-* **Goal Object (2)**: Describe your goal or what you want to achieve.
-	+ Type: `text`
-	+ Required: `false`
-* **Goal Scope (3)**: Specify the scope of your goal (short-term or long-term).
-	+ Type: `text`
-	+ Required: `false`
-* **How do you want to get started? (4)**: Select one or more reasons for getting started with your goal.
-	+ Type: `select_multiple`
-	+ Required: `false`
-* **Why do you want to get started with this goal? (5)**: Select one or more reasons for getting started with your goal.
-	+ Type: `select_multiple`
-	+ Required: `false`
-* **Goal Scope (6)**: Specify the scope of your goal.
-	+ Type: `select_one`
-	+ Required: `false`
-* **How long are you willing to work on your goals? (7)**: Enter the number of days or weeks you're willing to work on your goal.
-	+ Type: `number`
-	+ Required: `false`
-* **Email (8)**: Enter your email address.
-	+ Type: `email`
-	+ Required: `false`
-* **Phone (9)**: Enter your phone number.
-	+ Type: `text`
-	+ Required: `false`
-* **Lead Source (10)**: Provide information about the lead source (if applicable).
-	+ Type: `text`
-	+ Required: `false`
-* **Lead Info (11)**: Enter additional lead information (if applicable).
-	+ Type: `text`
-	+ Required: `false`
-* **More Lead Info (12)**: Add any additional lead information (if applicable).
-	+ Type: `text`
-	+ Required: `false`
-* **Lead Comments (13)**: Leave comments or additional information about your lead (if applicable).
-	+ Type: `text`
-	+ Required: `false`
 
-## Tips
-* Be accurate and clear when filling out the form.
-* If unsure about any field, feel free to ask for clarification.
-* Each submission is a new entry; there's no need to duplicate your information.
+* **Full Name**: Your name, so the coach can prepare for the consultation.
+* **Email Address**: Where your consultation confirmation and follow-up are sent.
+* **Phone Number**: Optional; a number to reach you if scheduling changes.
+* **Your Main Goal**: What you want to achieve, such as building muscle, improving strength, or getting leaner.
+* **Goal Timeline**: Whether you are thinking short term or long term.
+* **How Do You Want to Get Started?**: How you prefer to begin (plan, help, or small steps).
+* **Why Do You Want to Get Started With This Goal?**: What is driving you toward the goal.
+* **How Long Are You Willing to Work on Your Goal?**: The weeks or months you can commit.
+* **Current Training Experience**: Your level of experience with strength training.
+* **Typical Weekly Availability**: Days and times you are usually free to train or meet.
+* **Training History or Injuries**: Past training, limitations, or injuries the coach should know about.
+* **Questions or Comments**: Anything you want to ask before the consultation.
+
+## Before Publishing
+
+This form collects contact details and health-adjacent information such as training history and injuries, so treat responses as confidential and only share them with the coaching team that needs them. If you use submissions for marketing follow-up, make sure you have consent for that contact and an easy way to unsubscribe, in line with your local privacy rules. Completing this form is an intake step only; it does not create a coaching agreement or guarantee specific results, so add a note on your page that the coach confirms the program before any commitment. Avoid any language promising specific outcomes, since results depend on the individual.

@@ -1,204 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: ready_to_assemble_furniture_evaluation_survey
+    title: Ready-to-Assemble Furniture Evaluation Survey
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: We use your answers to make our ready-to-assemble furniture easier to build. This survey takes about 3 minutes.
       type: note
       options: []
       required: false
     - id: 2
-      name: introduction
-      label: What type of product did you assemble?
-      hint: null
+      name: product_type
+      label: What type of furniture did you assemble?
+      hint: Choose the kind of product from the list. Pick Other if it is not listed.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Bookshelf
+      - Desk
+      - Bed Frame
+      - Wardrobe or Closet
+      - TV Stand
+      - Table
+      - Chair
+      - Dresser
+      - Other
+      required: true
     - id: 3
       name: product_name
       label: Product Name
-      hint: null
+      hint: The name or model number printed on the box or in the instructions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: issue_1
-      label: Issue 1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: issue_2
-      label: Issue 2
-      hint: null
+      name: assembly_difficulty
+      label: How difficult was the assembly?
+      hint: Choose the option that best matches your overall experience building the product.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Very Easy
+      - Easy
+      - Moderate
+      - Difficult
+      - Very Difficult
+      required: true
+    - id: 5
+      name: assembly_time
+      label: How long did the assembly take?
+      hint: Give your best estimate of the total time from opening the box to finishing.
+      type: select_one
+      options:
+      - Under 30 minutes
+      - 30 to 60 minutes
+      - 1 to 2 hours
+      - More than 2 hours
+      required: true
     - id: 6
-      name: issue_3
-      label: Issue 3
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: instructions_clarity
+      label: How clear were the assembly instructions?
+      hint: Rate how easy the printed or illustrated steps were to follow.
+      type: select_one
+      options:
+      - Very Clear
+      - Clear
+      - Somewhat Clear
+      - Confusing
+      - Very Confusing
+      required: true
     - id: 7
-      name: issue_4
-      label: Issue 4
-      hint: null
+      name: parts_fit
+      label: Did all the pieces and holes line up correctly?
+      hint: Tell us whether the panels, holes, and connectors aligned as expected.
+      type: select_one
+      options:
+      - Yes, everything fit perfectly
+      - Most pieces fit but some needed adjustment
+      - No, several pieces did not line up
+      required: true
+    - id: 8
+      name: issues_encountered
+      label: Which issues did you run into?
+      hint: Select all that apply. If nothing went wrong, choose No issues.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: assembly_instructions
-      label: Assembly Instructions
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Missing or damaged hardware
+      - Misaligned holes
+      - Stripped screws
+      - Damaged or scratched panels
+      - Unclear instructions
+      - No issues
+      required: true
     - id: 9
-      name: time_to_complete
-      label: Time to Complete
-      hint: null
-      type: time
-      options: []
+      name: missing_parts
+      label: Which parts were missing or damaged on arrival?
+      hint: Optional. Select all that apply, or choose the last option if nothing was missing.
+      type: select_multiple
+      options:
+      - Screws
+      - Bolts
+      - Cams and dowels
+      - Shelves or panels
+      - Hardware bag
+      - None, everything was included
       required: false
     - id: 10
       name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
+      label: Overall, how satisfied are you with the product?
+      hint: Consider the quality of the materials, the assembly experience, and how it looks when finished.
+      type: select_one
+      options:
+      - Very Dissatisfied
+      - Dissatisfied
+      - Neutral
+      - Satisfied
+      - Very Satisfied
+      required: true
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      name: would_recommend
+      label: Would you recommend this product to a friend?
+      hint: Optional. A simple yes, maybe, or no helps us understand overall sentiment.
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
       required: false
     - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: comments
+      label: Additional Comments
+      hint: Optional. Tell us anything else about the assembly experience or what we could improve.
+      type: text
       options: []
       required: false
     - id: 13
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Optional. Only if you want our support team to follow up about a problem with your order.
+      type: email
       options: []
-      required: false
-    - id: 14
-      name: comments_2
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: issue_5
-      label: Issue 5
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 16
-      name: issue_6
-      label: Issue 6
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: issue_7
-      label: Issue 7
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: issue_8
-      label: Issue 8
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: issue_9
-      label: Issue 9
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: issue_10
-      label: Issue 10
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 21
-      name: issue_11
-      label: Issue 11
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 22
-      name: issue_12
-      label: Issue 12
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: issue_13
-      label: Issue 13
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 24
-      name: issue_14
-      label: Issue 14
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: issue_15
-      label: Issue 15
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
       required: false

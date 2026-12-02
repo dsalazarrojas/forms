@@ -1,41 +1,30 @@
-<thinking>
-This form is intended to gather information from potential donors for the orphanage donation process. The purpose of this form is to collect donation amounts, contact information, and other relevant details to facilitate the orphanage's fundraising efforts. To prevent duplication, ensure that the form is filled out with unique data each time it is submitted.
+# Orphanage Donation Form - Help Guide
 
-This guide is for the orphanage_donation_form, a form designed to collect information from potential donors for the orphanage donation process. The form collects data on donation amounts, contact information, and other details necessary for the donation process. 
+## Purpose
+This form lets supporters make a donation to an orphanage or one of its programs, either as a one-time gift or a recurring contribution. Donors use it to provide their contact details, choose an amount, frequency, and payment method, and optionally dedicate the gift to someone or leave a message. The completed form gives the fundraising team what it needs to process the donation, send a receipt, and route any dedication or message to the right place.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Enter the donation amount you wish to donate.
-2. Choose the frequency of your donation (Monthly, Quarterly, Yearly).
-3. Select the date of your donation.
-4. Provide your contact information, including your name, email, and phone number.
-5. If desired, enter a message or any additional information you'd like to share with the orphanage.
-6. Select your preferred payment type (Credit Card, Bank Transfer, Cash).
-7. Indicate your preferred payment method (Online, Offline).
-8. Enter your donor name and relationship with the orphanage (e.g., Friend, Family, Colleague).
-9. Enter a message for the orphanage, if desired.
-10. Enter the name of the orphanage you are donating to.
+1. Enter the amount you wish to give in your local currency.
+2. Choose whether this is a one-time donation or a recurring one, and select your payment method.
+3. Complete every required field, marked with an asterisk (*).
+4. Only fill in the dedication fields if the donation is made in honor of or in memory of someone.
+5. Review the details before submitting. You will be guided to a secure payment page to complete the donation; do not enter card details anywhere else in this form.
 
 ## Field-by-Field Explanation
 
-* **Donation Amount** (Number): Enter the amount you wish to donate. This field is not required.
-* **Donation Frequency** (Select Multiple): Choose the frequency of your donation from the options provided (Monthly, Quarterly, Yearly). This field is not required.
-* **Donation Date** (Date): Select the date you wish to make the donation. This field is not required.
-* **Contact Name** (Text): Enter your name as you would like it to be displayed for the orphanage. This field is not required.
-* **Contact Email** (Email): Enter your email address. This field is not required.
-* **Contact Phone** (Text): Enter your phone number. This field is not required.
-* **Message** (Note): Enter any message you'd like to share with the orphanage. This field is not required.
-* **Payment Type** (Select One): Choose your preferred payment type from the options provided (Credit Card, Bank Transfer, Cash). This field is not required.
-* **Payment Method** (Select Multiple): Indicate your preferred payment method from the options provided (Online, Offline). This field is not required.
-* **Donor Name** (Text): Enter your name as the donor. This field is not required.
-* **Donor Relationship** (Select One): Choose your relationship with the orphanage from the options provided (Friend, Family, Colleague). This field is not required.
-* **Donor Message** (Text): Enter any message you'd like to share with the orphanage. This field is not required.
-* **Orphanage Name** (Text): Enter the name of the orphanage you are donating to. This field is not required.
+* **Donor Name** (`1`, text, required): Your full name.
+* **Donor Email** (`2`, email, required): Where your receipt and updates should be sent.
+* **Donor Phone** (`3`, text, required): Best number to reach you if there is a question about the donation.
+* **Donation Amount** (`4`, number, required): The amount you are donating, in your local currency.
+* **Donation Frequency** (`5`, single-select, required): Whether this is a one-time gift, or monthly, quarterly, or yearly recurring donation.
+* **Donation Date** (`6`, date, required): The date the donation is being made.
+* **Payment Method** (`7`, single-select, required): How you plan to pay, such as credit card, bank transfer, PayPal, or cash.
+* **Dedication** (`8`, single-select, optional): Whether the donation honors ("In Honor Of") or memorializes ("In Memory Of") someone, or has no dedication.
+* **Dedication Name** (`9`, text, optional): The name of the person the donation honors.
+* **Orphanage or Program Name** (`10`, text, optional): Which orphanage or program the donation is for, if you are donating to more than one.
+* **Message to the Orphanage** (`11`, text, optional): A note you would like the orphanage to receive with your gift.
+* **Would You Like a Receipt?** (`12`, single-select, optional): Whether you need a written receipt.
+* **Additional Comments** (`13`, text, optional): Anything else you would like us to know.
 
-## Tips
-
-* Be sure to fill out the form accurately and thoroughly to ensure that your donation is processed correctly.
-* If you have any questions or concerns, feel free to reach out to the orphanage directly.
-* Consider reaching out to the orphanage with a message if you have any specific requests or requirements for your donation.
+## Before publishing
+Before you publish this form, confirm the donation currency, any minimum amounts, and your refund and failed-payment policy, and state them next to the form. Never ask donors to type credit card numbers or other payment details into this form's text fields — process payments through a secure, PCI-compliant payment processor and redirect donors there to complete the transaction. Only claim tax deductibility if the organization actually qualifies, and describe your receipt process accurately. The form collects donor names, emails, phones, and dedication messages, so apply appropriate access controls, tell donors how long you will keep the data, and follow applicable privacy and data-protection rules.

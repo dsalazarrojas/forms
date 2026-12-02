@@ -1,36 +1,35 @@
-# employment_reference_assessment_form - Help Guide
+# Employment Reference Assessment Form - Help Guide
+
 ## Purpose
-The employment_reference_assessment_form is used to gather detailed information about an individual's professional references, which is vital for employment-related purposes. This form ensures that you have all the necessary details about your references, making it easier to make informed decisions.
+
+This form collects a structured employment reference from someone who has worked with a job candidate. It is used by hiring teams to verify a candidate's work history, working relationships, and overall suitability for a role. The referee — a former manager, colleague, or other professional contact — completes the form to provide a first-hand assessment that complements the candidate's application.
 
 ## How To Complete This Form
-1. Fill out the form completely and accurately.
-2. Ensure all required fields are filled in before submission.
-3. Review each field's description below to understand its purpose.
+
+1. Enter the candidate name, the position they applied for, and your own name, title, and organization.
+2. Describe your relationship to the candidate, how long you have known them, and your contact details.
+3. Provide an overall rating, note key strengths and any areas for development, and indicate whether you would recommend the candidate.
+4. Add any additional comments, then enter the date and type your name as confirmation.
 
 ## Field-by-Field Explanation
 
-* **Form Section 1** (ID: 1, Required: True): This field is the first section of the form where you provide the basic details about your employment history.
-* **Contact Details** (ID: 2, Required: True): Enter your contact information, including your name, address, phone number, and email, accurately and completely.
-* **Referee Name** (ID: 3, Required: True): Provide the name of your professional reference.
-* **Relationship** (ID: 4, Required: True): Specify your relationship with the reference, such as colleague, manager, or mentor.
-* **Contact Title** (ID: 5, Required: True): Enter the title or position of your reference.
-* **Email** (ID: 6, Required: True): Enter your reference's email address.
-* **Contact Phone** (ID: 7, Required: True): Enter your reference's phone number.
-* **Rating** (ID: 8, Required: True): Rate your reference's performance, using the scale provided (excellent, average, or below average).
-* **Comments** (ID: 9, Optional): Add any additional comments about your reference.
-* **Recommendations** (ID: 10, Required: True): List any recommendations for your reference.
-* **Additional Comments** (ID: 11, Optional): Add any further comments about your reference.
-* **Signature** (ID: 12, Required: True): Sign your name and date to confirm your submission.
-* **Referee Occupation** (ID: 13, Required: True): Enter your reference's occupation or job title.
-* **Referee Qualification** (ID: 14, Required: True): Provide details about your reference's qualifications or certifications.
-* **Referee Address** (ID: 15, Required: True): Enter your reference's address.
-* **Referee City** (ID: 16, Required: True): Enter your reference's city or location.
-* **Referee State** (ID: 17, Required: True): Enter your reference's state or province.
-* **Referee Country** (ID: 18, Required: True): Enter your reference's country.
-* **Referee Zip** (ID: 19, Required: True): Enter your reference's zip code.
-* **Referee Email** (ID: 20, Required: True): Enter your reference's email address.
-* **Referee Phone** (ID: 21, Required: True): Enter your reference's phone number.
-* **Referee Date of Last Contact** (ID: 22, Optional): Enter the date of your last contact with your reference.
-* **Referee Date of Last Contact Other** (ID: 23, Optional): Add any additional information about your last contact with your reference.
-* **Referee Last Contact Method** (ID: 24, Optional): Specify the method of your last contact with your reference.
-* **Referee Last Contact Details** (ID: 25, Optional): Add any additional details about your last contact with your reference.
+* **Candidate Full Name** (text, required): Full name of the candidate being referenced.
+* **Position Applied For** (text, required): Job title the candidate is seeking.
+* **Referee Full Name** (text, required): Your full name as the person providing the reference.
+* **Referee Job Title** (text, required): Your current job title or role.
+* **Referee Organization** (text, required): Company or organization where you work or worked with the candidate.
+* **Relationship to Candidate** (select_one, required): Direct Manager, Colleague, Client, Mentor, or Other.
+* **Referee Email** (email, required): Your email address.
+* **Referee Phone Number** (text, required): Your phone number including country or area code.
+* **How Long Have You Known the Candidate?** (select_one, required): Less Than 6 Months through More Than 3 Years.
+* **Overall Assessment of the Candidate** (select_one, required): Excellent through Below Average.
+* **Key Strengths** (text, required): Candidate's main strengths or standout qualities.
+* **Areas for Development** (text, optional): Where the candidate could improve, or "None."
+* **Would You Recommend This Candidate?** (select_one, required): Yes Without Reservation, Yes With Reservations, or No.
+* **Additional Comments** (text, optional): Any other relevant information.
+* **Date of Reference** (date, required): Date you are completing this reference.
+* **Referee Name as Signature** (text, required): Type your full name to confirm accuracy.
+
+## Before publishing
+
+Reference information is sensitive personal data. Limit access to the hiring team, store submissions securely, and inform referees how their information will be used and retained. Obtain the candidate's consent before contacting referees and avoid asking referees for information that would be unlawful to consider in hiring, such as protected characteristics. A typed name in the signature field records who completed the form; if your process requires a legally binding signature, use your organization's approved e-signature tool instead.

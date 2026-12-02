@@ -1,47 +1,41 @@
-# school_trip_attendance_form - Help Guide
+# School Trip Permission and Attendance Form - Help Guide
+
 ## Purpose
-The school trip attendance form is used to collect and track information for school events, including student attendance and permissions.
+This form lets parents and guardians grant or decline permission for a student's school trip and gives teachers the safety details they need for the day - emergency contacts, medical notes, and authorized pickup adults. Guardians complete one form per student before the school's deadline; teachers use the responses to build the attendance sheet, brief chaperones, and confirm every attending student has permission on file. Trip-specific logistics (destination, date, times) are posted by the school in the trip details section at the top of the form. Completion takes about five minutes per student.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the **Event ID** (a unique identifier for the event) in the designated field.
-2. Enter the **Event Name** of the trip in the corresponding field.
-3. Choose the **Trip Date** for the event from the calendar picker.
-4. Enter the **Student ID** of the student participating in the trip.
-5. Enter the **Name**, **Email**, and **Phone** of the student.
-6. Select the **Parent Permission Prophets** for the student.
-7. Select the **Student Permission Prophets** for the student.
-8. Enter the **Student Permission Notes** for any additional information.
-9. Choose the **Student Permission Status** (Allowed or Not Allowed).
-10. Enter the **Student Permission Expiration Date** if applicable.
-11. Choose the **Event Status** (Active or Inactive).
-12. Enter any additional **Notes** about the event or student.
+1. Read the trip details section at the top - destination, date, departure and return times, and what to bring.
+2. Enter your student's name, class, and (if you have it handy) their ID number.
+3. Add your name, relationship, email, and a phone number reachable during trip hours.
+4. Answer the permission decision - this is what goes on the official attendance list.
+5. If your student is attending, add an alternate emergency contact, any medical notes chaperones should know, and who may pick them up at return.
+6. Choose your photo preference, add any questions, and submit.
 
 ## Field-by-Field Explanation
 
-* **Event ID** (Required: True): A unique identifier for the event.
-* **Event Name** (Required: True): The name of the event.
-* **Trip Date** (Required: True): The date of the trip.
-* **Student ID** (Required: True): The student's unique identifier.
-* **Name** (Required: True): The student's name.
-* **Email** (Required: True): The student's email address.
-* **Phone** (Required: True): The student's phone number.
-* **Parent Permission Prophets** (Required: True): Select one or more options for parental permission.
-* **Student Permission Prophets** (Required: True): Select one or more options for student permission.
-* **Student Permission Notes** (Required: True): Additional notes for student permission.
-* **Student Permission Status** (Required: True): Choose whether the student is allowed or not allowed to attend.
-* **Student Permission Expiration Date** (Required: False): The date when student permission expires.
-* **Student Permission Status Expiration Date** (Required: False): The date when student permission status expires.
-* **Student Permission Remarks** (Required: False): Additional comments for student permission.
-* **Student Permission Presentation** (Required: False): The time of the student permission presentation.
-* **Student Permission Status Presentation** (Required: False): The time of the student permission status presentation.
-* **Student Permission Status Presentation Date** (Required: False): The date of the student permission status presentation.
-* **Student Permission Status Presentation Time** (Required: False): The time of the student permission status presentation.
-* **Notes** (Required: True): Additional notes about the event or student.
-* **Event Status** (Required: True): Choose whether the event is active or inactive.
-* **Event Status Reason** (Required: False): Additional reason for event status.
-* **Student Status** (Required: True): Choose whether the student is active or inactive.
-* **Student Status Notes** (Required: False): Additional notes for student status.
-* **Student Status Reason** (Required: False): Additional reason for student status.
-* **Notes Notes** (Required: False): Additional notes about the student status.
+* **Trip Details** (note): Posted by the school - destination, date, times, cost, and gear list. Nothing to fill in here.
+* **Student First Name / Last Name** (text, required): Identifies your student on the roster and trip-day attendance sheet.
+* **Class or Grade** (text, required): Routes the form to the right teacher.
+* **Student ID Number (optional)** (number): Speeds up record matching; fine to leave blank.
+* **Parent or Guardian Name** (text, required): The adult completing this form.
+* **Relationship to Student** (select_one, required): Confirms the responder can legally grant permission.
+* **Email** (email, required): Where itinerary changes and reminders are sent.
+* **Phone Number** (text, required): Reached during trip hours if plans change.
+* **Permission Decision** (select_one, required): Grants or declines attendance - teachers record exactly what you choose.
+* **Alternate Emergency Contact Name / Phone** (text): A second contact available on trip day; required before departure for attending students.
+* **Allergies, Medications, or Medical Notes** (text): Health information chaperones need; visible only to trip staff.
+* **Authorized Pickup Adults** (text): Adults besides you who may collect your student from the return point.
+* **Trip Photo Permission** (select_one): Whether your student may appear in school-use photos of the trip.
+* **Questions or Notes for the Teacher** (text): Anything else about attendance, health, or pickup.
+
+**Tips:**
+
+* Submit one form per attending student - siblings each need their own.
+* The alternate emergency contact should differ from the parent listed above; if it is the same person, note that in the questions field.
+* If you decline permission, skip the emergency-contact fields; only your decision and contact info are needed.
+
+## Before publishing
+* Check your district's policy on digital permission collection first - some districts require their own signed waiver alongside any online form, and this form does not replace whatever legal document your district mandates.
+* Paste real trip specifics into the top note (destination, date, times) before sharing, and set the submission deadline far enough ahead to finalize transport and chaperone ratios from the responses.
+* Medical notes and phone numbers are sensitive student data: limit response access to trip staff, follow your district's student-privacy rules, and delete responses after the trip per retention policy.
+* Honor photo permissions literally - students whose guardians declined must be excluded from published trip photos, so keep the opt-out list with whoever posts them.

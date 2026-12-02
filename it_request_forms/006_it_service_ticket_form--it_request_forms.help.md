@@ -1,57 +1,44 @@
-# it_service_ticket_form - Help Guide
+# IT Service Request Form - Help Guide
+
 ## Purpose
-The it_service_ticket_form is a form used for submitting requests related to IT services. It's a crucial tool for submitting and tracking IT service tickets.
+
+This form is used by employees to request IT support from the internal service desk, whether they need help fixing hardware or software, requesting access to an application, or ordering new equipment. The IT support team reviews each submission and works through the requests in priority order. The form collects your contact details, the type of request, how urgent it is, and a description of the problem so the right technician can pick it up quickly.
 
 ## How To Complete This Form
-To complete the it_service_ticket_form, follow these steps:
 
-1. Fill in the **Submitter Name** field with your name.
-2. Select the **Ticket Type** field to indicate whether the issue is related to IT services or not.
-3. Provide a brief description of the issue in the **Description** field.
-4. Enter your contact number in the **Contact Number** field.
-5. Enter your email address in the **E-mail** field.
-6. Select the **Assigned Tool** field to choose which tool will be used to resolve the issue.
-7. Choose the **Category** field to categorize the issue.
-8. Select the **Status** field to update the status of the issue.
-9. Add any additional comments in the **Comments** field.
-10. Choose the **Submitted By** field to select who submitted the issue.
-11. Fill in the **Submitted At** field with the date and time the issue was submitted.
-12. If necessary, update the issue status in the **Updated At** field.
-13. If the issue is resolved, fill in the **Resolved At** field with the date and time it was resolved.
-14. Select the **Resolved By** field to indicate who resolved the issue.
-15. Choose the **Priority** field to indicate the priority of the issue.
-16. Select the **Tags** field to add any relevant tags to the issue.
-17. Enter any additional notes about the issue in the **Notes** field.
-18. Fill in the **Submitter Name** field with your name (not required, but recommended).
-19. Enter your email address in the **Submitter Email** field (not required, but recommended).
-20. Enter your phone number in the **Submitter Phone** field (not required, but recommended).
-21. Add any additional comments about the issue in the **Submitter Comments** field (not required, but recommended).
-22. Select the **Submitter Category** field to categorize the issue submitter.
-23. Enter the name of your company in the **Submitter Company** field (not required).
+1. Enter your full name and work email address so the IT team can contact you about your request.
+2. Optionally add a phone number, your department, and your office location in case the issue involves physical equipment.
+3. Choose the type of request that best describes your issue.
+4. Indicate how urgent the request is — the IT team reviews and may adjust the priority.
+5. Write a short subject line that summarizes the issue.
+6. Describe the problem in as much detail as you can, including any error messages and what you were doing when it happened.
+7. If the issue involves a device, include the make, model, and operating system.
+8. If you have a preferred time to be contacted, select it, then submit the form.
 
 ## Field-by-Field Explanation
-- **Submitter Name** (text, required): Enter your name as the submitter of the issue.
-- **Ticket Type** (select_one, required): Select whether the issue is related to IT services or not.
-- **Description** (text, required): Briefly describe the issue you're experiencing.
-- **Contact Number** (text, required): Enter your contact number.
-- **E-mail** (email, required): Enter your email address.
-- **Date** (date, required): Enter the date the issue was submitted.
-- **Time** (time, required): Enter the time the issue was submitted.
-- **Assigned Tool** (select_multiple, required): Choose the tool that will be used to resolve the issue.
-- **Category** (select_multiple, required): Categorize the issue.
-- **Status** (select_one, required): Update the status of the issue.
-- **Comments** (text, optional): Add any additional comments about the issue.
-- **Submitted By** (select_multiple, required): Select who submitted the issue.
-- **Submitted At** (date, required): Enter the date and time the issue was submitted.
-- **Updated At** (date, optional): If necessary, update the issue status.
-- **Resolved At** (date, optional): If the issue is resolved, enter the date and time it was resolved.
-- **Resolved By** (select_multiple, optional): Indicate who resolved the issue.
-- **Priority** (select_one, optional): Indicate the priority of the issue.
-- **Tags** (select_multiple, optional): Add any relevant tags to the issue.
-- **Notes** (text, optional): Enter any additional notes about the issue.
-- **Submitter Name** (text, optional): Enter your name (recommended).
-- **Submitter Email** (email, optional): Enter your email address (recommended).
-- **Submitter Phone** (text, optional): Enter your phone number (recommended).
-- **Submitter Comments** (text, optional): Add any additional comments (recommended).
-- **Submitter Category** (select_multiple, optional): Categorize yourself as the submitter.
-- **Submitter Company** (text, optional): Enter the name of your company (not required).
+
+- **Your Full Name** (text, required): The name of the person submitting the request.
+- **Work Email Address** (email, required): Where the IT team will send updates about your ticket.
+- **Contact Number** (text, optional): A phone number to use if email is not working or a faster response is needed.
+- **Department or Team** (text, optional): Which part of the organization you work in, if known.
+- **Office Location** (text, optional): Where the affected equipment is located, for example a building and room number.
+- **Type of Request** (select_one, required): Choose the category that best matches your request:
+  - Hardware issue — problems with physical devices such as computers, monitors, or printers.
+  - Software issue — problems with applications, the operating system, or other programs.
+  - Account or access request — unlocking accounts, resetting passwords, or requesting access.
+  - Network or connectivity issue — problems with Wi-Fi, ethernet, or remote connections.
+  - New equipment request — ordering a new computer, monitor, or other device.
+  - Other — anything that does not fit the categories above.
+- **Priority** (select_one, required): How urgent the request is. IT staff may adjust this when they review it.
+- **Request Subject** (text, required): A one-line summary of the issue or request.
+- **Description of the Issue** (text, required): What is happening, what you expected, and any error messages you saw.
+- **Device Information** (text, optional): The make, model, and operating system of the affected device.
+- **Preferred Contact Time** (time, optional): A convenient time for the IT team to reach you.
+
+## Before Publishing
+
+- Submit one form per issue so each problem can be tracked as its own ticket — lumping several issues into one request slows down resolution.
+- Include error messages and device details in the description; the more specific you are, the faster the right technician can help.
+- Never include passwords or other login credentials in this form. IT staff will never ask you for your password, and any legitimate request for credentials should be treated as suspicious.
+- The priority you select helps the team sort work, but the service desk decides final handling order based on impact.
+- This form is for IT service requests only — report safety hazards, workplace incidents, or suspected security breaches through the escalation channels your organization has set up for them.

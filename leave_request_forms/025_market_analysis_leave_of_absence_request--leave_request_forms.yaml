@@ -12,54 +12,54 @@
 inputSchema:
   type: object
   properties:
-    title: market_analysis_leave_of_absence_request
+    title: Leave of Absence Request Form
     pages:
     - id: 1
-      name: market_analysis_leave_of_absence_request_page_1
-      label: market_analysis_leave_of_absence_request_page_1_label
-      hint: null
+      name: instructions
+      label: Leave Request Instructions
+      hint: Fill in the sections below to request a leave of absence. Your manager will review your request and may add comments.
       type: note
       options: []
       required: false
     - id: 2
-      name: market_analysis_leave_of_absence_request_page_2
-      label: employee_name
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Your name as it appears on your employee ID or personnel file.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: market_analysis_leave_of_absence_request_page_2
-      label: leave_start_date
-      hint: null
+      name: leave_start_date
+      label: Leave Start Date
+      hint: The date your leave begins.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: market_analysis_leave_of_absence_request_page_2
-      label: leave_end_date
-      hint: null
+      name: leave_end_date
+      label: Leave End Date
+      hint: The date your leave is scheduled to end.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: market_analysis_leave_of_absence_request_page_3
-      label: reason_for_leave
-      hint: null
+      name: reason_for_leave
+      label: Reason for Leave
+      hint: A brief explanation of why you're requesting leave, such as a family matter, medical appointment, or personal reason.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: market_analysis_leave_of_absence_request_page_4
-      label: return_date
-      hint: null
+      name: return_date
+      label: Return Date
+      hint: The date you plan to return to work. Leave blank if your return date isn't fixed yet.
       type: date
       options: []
       required: false
     - id: 7
-      name: market_analysis_leave_of_absence_request_page_5
-      label: manager_comments
-      hint: null
+      name: manager_comments
+      label: Manager Comments
+      hint: For your manager to add notes during review. Leave blank unless you're the reviewer.
       type: text
       options: []
       required: false

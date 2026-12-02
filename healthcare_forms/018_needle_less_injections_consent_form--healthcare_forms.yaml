@@ -15,182 +15,148 @@ inputSchema:
     title: Needle Less Injections Consent Form
     pages:
     - id: 1
-      name: patient_information
-      label: Patient Information
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter the patient's full legal name as shown on an identity document.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: procedure_details
-      label: Procedure Details
-      hint: null
+      name: patient_date_of_birth
+      label: Date Of Birth
+      hint: Enter the patient's date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: patient_phone
+      label: Patient Phone Number
+      hint: Enter a phone number where the patient can be reached if needed.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: consent
-      label: Consent
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false
     - id: 4
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
+      name: patient_email
+      label: Patient Email
+      hint: Enter an email address if the patient would like to receive a copy
+        of this form.
+      type: email
       options: []
       required: false
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: procedure_name
+      label: Procedure Or Treatment Name
+      hint: Enter the name of the treatment to be administered by needle-less
+        injection.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: physician_name
-      label: Physician Name
-      hint: null
+      name: injection_device
+      label: Injection Device Or Method
+      hint: Enter the specific needle-less injection device or method being used,
+        if applicable.
       type: text
       options: []
       required: false
+    - id: 7
+      name: medical_conditions
+      label: Relevant Medical Conditions
+      hint: List any medical conditions that could affect this treatment. Leave
+        blank if none.
+      type: note
+      options: []
+      required: false
     - id: 8
-      name: facility_name
-      label: Facility Name
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any known allergies, especially to medications or skin products.
+        Leave blank if none.
       type: text
       options: []
       required: false
     - id: 9
-      name: contact_info_physician
-      label: Contact Information
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List medications the patient currently takes, if any. Leave blank
+        if none.
       type: text
       options: []
       required: false
     - id: 10
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: pregnancy_status
+      label: Pregnancy Status (If Applicable)
+      hint: If this question applies to the patient, choose the most accurate
+        option.
+      type: select_one
+      options:
+      - Not pregnant
+      - Pregnant
+      - Prefer not to say
+      - Not applicable
+      required: false
+    - id: 11
+      name: risks_explained
+      label: Were The Risks And Benefits Explained To You?
+      hint: Confirm whether the provider discussed the risks, benefits, and alternatives
+        of this treatment with the patient before signing.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partially
+      required: true
+    - id: 12
+      name: consent_decision
+      label: Consent Decision
+      hint: Choose whether the patient gives consent to proceed with the procedure.
+      type: select_one
+      options:
+      - I consent to the procedure
+      - I do not consent
+      required: true
+    - id: 13
+      name: patient_signature
+      label: Patient Signature (Type Full Legal Name)
+      hint: Type the patient's full legal name to serve as the electronic signature
+        on this form.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date this consent form was signed.
+      type: date
+      options: []
+      required: true
+    - id: 15
+      name: provider_name
+      label: Physician Or Provider Name
+      hint: Enter the name of the licensed professional who will perform or supervise
+        the procedure.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: facility_name
+      label: Facility Name
+      hint: Enter the name of the clinic, office, or facility where the procedure
+        will take place.
       type: text
       options: []
       required: false
-    - id: 11
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: signature_physician
-      label: Signature
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 13
-      name: signature
-      label: Sign
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: signature_date_note
-      label: Signature Date
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: facility_name_note
-      label: Facility Name
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: contact_info_physician_note
-      label: Contact Info
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 17
-      name: contact_person_note
-      label: Contact Person
-      hint: null
-      type: note
+      name: facility_contact
+      label: Facility Contact Number
+      hint: Enter the phone number patients can use to reach the facility.
+      type: text
       options: []
       required: false
     - id: 18
-      name: contact_info_note
-      label: Contact Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: facility_name_note
-      label: Facility Name
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: physician_signature_note
-      label: Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: signature_date_note
-      label: Signature Date
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: contact_person_note
-      label: Contact Person
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: contact_info_physician_note
-      label: Contact Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: facility_name_note
-      label: Facility Name
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: contact_person_note
-      label: Contact Person
-      hint: null
+      name: additional_notes
+      label: Additional Notes Or Questions
+      hint: Add any additional notes, questions, or concerns. Leave blank if none.
       type: note
       options: []
       required: false

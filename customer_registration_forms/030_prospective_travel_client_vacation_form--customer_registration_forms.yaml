@@ -1,40 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: prospective_travel_client_vacation_form
+    title: Vacation Planning Client Intake
     pages:
     - id: 1
       name: name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Your first name as it appears on your government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: address
-      label: address
-      hint: null
+      label: Home Address
+      hint: Street, city, state, and ZIP — used for mailing documents and verifying identity at booking.
       type: text
       options: []
       required: false
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where we will send itinerary proposals and quotes.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Best number for quick questions while we plan your trip.
       type: text
       options: []
       required: false
     - id: 5
       name: travel_agency
-      label: travel_agency
-      hint: null
+      label: Working With Another Agency?
+      hint: Select Yes if another travel agency is already handling this trip, so we avoid duplicating bookings.
       type: select_one
       options:
       - 'Yes'
@@ -42,8 +42,8 @@ inputSchema:
       required: false
     - id: 6
       name: travel_agent
-      label: travel_agent
-      hint: null
+      label: Referred by One of Our Agents?
+      hint: Select Yes if a specific agent sent you here — mention their name in the comments below.
       type: select_one
       options:
       - 'Yes'
@@ -51,52 +51,58 @@ inputSchema:
       required: false
     - id: 7
       name: departure_date
-      label: departure_date
-      hint: null
+      label: Earliest Departure Date
+      hint: The earliest date you could leave. Approximate is fine if your dates are flexible.
       type: date
       options: []
       required: false
     - id: 8
       name: return_date
-      label: return_date
-      hint: null
+      label: Latest Return Date
+      hint: The latest date you must be home. Leave blank if your schedule is open.
       type: date
       options: []
       required: false
     - id: 9
       name: travel_type
-      label: travel_type
-      hint: null
+      label: Type of Trip You Have in Mind
+      hint: Select all that appeal to you — this shapes which packages we propose.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Beach Resort
+      - City Break
+      - Adventure and Outdoors
+      - Cruise
+      - Family Trip
+      - Honeymoon or Romance
+      - Guided Tour
+      - Not Sure Yet
       required: false
     - id: 10
       name: destination
-      label: destination
-      hint: null
+      label: Desired Destination
+      hint: A country, city, or region — or "open to suggestions" if you haven't decided.
       type: text
       options: []
       required: false
     - id: 11
       name: special_requests
-      label: special_requests
-      hint: null
-      type: note
+      label: Special Requests
+      hint: Dietary needs, mobility access, celebrations, room preferences, or anything else we should plan around.
+      type: text
       options: []
       required: false
     - id: 12
       name: comments
-      label: comments
-      hint: null
-      type: note
+      label: Anything Else We Should Know
+      hint: Budget range, travel companions, past trips you loved, or how you'd like us to contact you.
+      type: text
       options: []
       required: false
     - id: 13
       name: assigned_agent
-      label: assigned_agent
-      hint: null
+      label: Already Working With One of Our Agents?
+      hint: Select Yes if you have been in contact with one of our agents about this trip.
       type: select_one
       options:
       - 'Yes'

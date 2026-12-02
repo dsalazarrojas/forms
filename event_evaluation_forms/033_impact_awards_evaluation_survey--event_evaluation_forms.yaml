@@ -1,79 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: impact_awards_evaluation_survey
+    title: Impact Awards Evaluation Survey
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: attendee_name
+      label: Attendee Name
+      hint: Your name, if you are comfortable sharing it. This answer is optional.
       type: text
       options: []
       required: false
     - id: 2
-      name: participant
-      label: participant
-      hint: null
+      name: organization
+      label: Organization
+      hint: The organization you represent, if applicable.
       type: text
       options: []
       required: false
     - id: 3
-      name: evaluation_scale
-      label: evaluation_scale
-      hint: null
+      name: attendance_mode
+      label: How Did You Experience the Event?
+      hint: Tell us whether you attended in person or followed the event another way.
+      type: select_one
+      options:
+      - Attended in person
+      - Attended online
+      - Watched a recording
+      required: true
+    - id: 4
+      name: overall_event_rating
+      label: Overall Event Rating
+      hint: Rate the awards event from 1 (poor) to 5 (excellent).
       type: number
       options: []
-      required: false
-    - id: 4
-      name: participant_attendance
-      label: participant_attendance
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: event_awareness
-      label: event_awareness
-      hint: null
-      type: time
+      name: awards_clarity_rating
+      label: Awards Criteria Clarity
+      hint: How clear were the award categories and judging criteria? Rate 1 (unclear) to 5 (very clear).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: award_reciept
-      label: award_reciept
-      hint: null
+      name: program_awareness_rating
+      label: Awareness Before the Event
+      hint: Before this event, how aware were you of the impact awards program? Rate 1 (not aware) to 5 (fully aware).
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: received_award
+      label: Did You Receive an Award?
+      hint: Whether you or your organization received an award this year.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 7
-      name: impact_scale
-      label: impact_scale
-      hint: null
+      required: true
+    - id: 8
+      name: award_impact_rating
+      label: Impact of Receiving an Award
+      hint: If you received an award, how much impact has it had? Rate 1 (none) to 5 (major impact).
       type: number
       options: []
       required: false
-    - id: 8
-      name: participant_recommend
-      label: participant_recommend
-      hint: null
-      type: select_multiple
+    - id: 9
+      name: would_recommend
+      label: Would You Recommend Participation?
+      hint: Whether you would encourage others to apply for the impact awards.
+      type: select_one
       options:
       - 'Yes'
+      - Maybe
       - 'No'
-      required: false
-    - id: 9
-      name: participant_comment
-      label: participant_comment
-      hint: null
+      required: true
+    - id: 10
+      name: key_takeaways
+      label: Key Takeaways
+      hint: The most valuable or memorable part of the event for you.
       type: text
       options: []
       required: false
-    - id: 10
-      name: participant_rating
-      label: participant_rating
-      hint: null
-      type: number
+    - id: 11
+      name: improvement_suggestions
+      label: Suggested Improvements
+      hint: What could make the awards event better next year?
+      type: text
       options: []
       required: false
+    - id: 12
+      name: participate_again
+      label: Likelihood of Participating Again
+      hint: How likely are you to apply for or attend the awards next year?
+      type: select_one
+      options:
+      - Very likely
+      - Somewhat likely
+      - Unlikely
+      required: true

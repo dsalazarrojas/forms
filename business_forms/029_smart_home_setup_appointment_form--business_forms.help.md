@@ -1,30 +1,25 @@
-<thinking>
-This form is designed to help users set up their smart home systems by providing essential information for service providers. This form is intended to be completed once per appointment, and its purpose is to streamline the process of setting up smart home devices and scheduling appointments with service providers. It is crucial to ensure that the form is completed only once per appointment, to avoid duplication of effort and ensure consistency in the service provider's knowledge base. 
+# Smart Home Setup Appointment Form - Help Guide
 
-The following is the user-facing help guide for the "smart_home_setup_appointment_form".
-# smart_home_setup_appointment_form - Help Guide
 ## Purpose
-This form is used to set up smart home systems by providing essential information for service providers. It is designed to be completed once per appointment, ensuring that service providers have all the necessary details to complete the setup.
+
+This form books a visit for smart home installation or upgrade work. Customers use it to share when they are available, where the work will be done, and which devices are involved. The service team uses it to confirm the appointment, prepare equipment, and plan travel.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Select the "Form Details" page, which captures general information about the appointment.
-2. Choose the service provider from the options provided.
-3. Select the date and time of the appointment.
-4. Choose the smart device(s) to be installed or upgraded.
-5. Select the type of smart home setup required (Installation, Upgrade, or Other).
-6. Enter the address where the smart home setup will take place.
-7. Add any additional notes about the appointment.
+
+Provide your contact details and the address where the setup will take place, pick a preferred date and time, and check all devices you want included. Choose the service type that matches your need and add any access instructions or details about your current system. You will receive a confirmation with the final time and what to have ready on site.
 
 ## Field-by-Field Explanation
 
-* **Form Details** (1, text, Required: False): This field captures general information about the appointment. Provide a brief description of the purpose of the setup.
-* **Service Provider** (2, select_one, Required: False): Choose the service provider from the options provided. This will determine who will handle the smart home setup.
-* **Date** (3, date, Required: False): Select the date for the appointment. Make sure to choose a date that is convenient for both you and the service provider.
-* **Time** (4, time, Required: False): Choose the time for the appointment. Be mindful of the service provider's availability.
-* **Smart Device** (5, select_multiple, Required: False): Select the smart device(s) to be installed or upgraded. Choose all the devices that need to be set up.
-* **Smart Home Setup Type** (6, select_one, Required: False): Select the type of smart home setup required (Installation, Upgrade, or Other). This will guide the service provider's preparation for the setup.
-* **Address** (7, text, Required: False): Enter the address where the smart home setup will take place. Make sure to provide the correct address for the service provider's navigation.
-* **Notes** (8, note, Required: False): Add any additional notes about the appointment. This will help the service provider understand any specific requirements or concerns.
+* **Your Full Name** (`client_name`, text, required): Name for the booking.
+* **Email Address** (`contact_email`, email, required): Where confirmation is sent.
+* **Phone Number** (`contact_phone`, text, optional): For day-of contact.
+* **Preferred Date** (`appointment_date`, date, required): First-choice date.
+* **Preferred Time** (`appointment_time`, time, required): First-choice time.
+* **Service Address** (`service_address`, text, required): Installation location.
+* **Devices to Install or Upgrade** (`smart_devices`, select_multiple, required): Lighting, thermostat, locks/doorbell, cameras, voice hub, or Other.
+* **Service Type** (`setup_type`, select_one, required): New installation, Upgrade, Troubleshooting/Repair, or Consultation.
+* **Additional Notes** (`additional_notes`, text, optional): Gate codes, parking, existing hub brand, or constraints.
 
-Note: Please make sure to complete the form accurately and thoroughly to ensure a smooth experience for the service provider and yourself.
+## Before Publishing
+
+Submitting this form requests an appointment — it does not guarantee a specific time until your team confirms availability, so state your confirmation and cancellation window clearly. List which device brands and services you actually support to avoid implying broader compatibility. Do not ask for alarm codes or passwords in the form; collect sensitive access details by phone or at the door, and explain how address and contact data will be stored and for how long.

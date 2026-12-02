@@ -4,104 +4,117 @@ inputSchema:
     title: Intimacy Expectations Survey
     pages:
     - id: 1
-      name: relationship_expectations
-      label: Relationship Expectations
-      hint: null
-      type: select_multiple
-      options:
-      - Intimacy
-      - Other
-      required: false
-    - id: 2
-      name: communication_channels
-      label: Communication Channels
-      hint: null
+      name: relationship_status
+      label: Current Relationship Status
+      hint: Choose the description that best fits your current situation.
       type: select_one
       options:
-      - Email
-      - Phone
-      - Social Media
-      - Text
-      - Video
-      - Other
+      - Single
+      - Dating
+      - In a Committed Relationship
+      - Married or Partnered
+      - Prefer Not to Say
+      required: true
+    - id: 2
+      name: intimacy_areas_important
+      label: Which Areas of Intimacy Matter Most to You?
+      hint: Select all that apply. Choose the forms of closeness you value in a relationship.
+      type: select_multiple
+      options:
+      - Emotional Closeness
+      - Physical Affection (Non-Sexual)
+      - Sexual Intimacy
+      - Intellectual Connection
+      - Shared Activities and Quality Time
       required: false
     - id: 3
-      name: conflict_resolution
-      label: Conflict Resolution
-      hint: null
+      name: emotional_closeness_importance
+      label: How Important Is Emotional Closeness to You?
+      hint: Rate how much you value feeling emotionally understood and supported.
       type: select_one
       options:
-      - Direct
-      - Indirect
-      - Mediation
-      - Other
-      required: false
+      - Very Important
+      - Somewhat Important
+      - Neutral
+      - Less Important
+      - Not Important to Me
+      required: true
     - id: 4
-      name: intimacy_expectations
-      label: Intimacy Expectations
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: physical_affection_importance
+      label: How Important Is Physical Affection to You?
+      hint: Consider everyday gestures like holding hands, hugging, and cuddling.
+      type: select_one
+      options:
+      - Very Important
+      - Somewhat Important
+      - Neutral
+      - Less Important
+      - Not Important to Me
+      required: true
     - id: 5
-      name: emotional_intimacy
-      label: Emotional Intimacy
-      hint: null
-      type: number
-      options: []
+      name: preferred_communication
+      label: Preferred Way to Discuss Intimacy Needs
+      hint: How do you most comfortably talk about closeness and expectations with a partner?
+      type: select_one
+      options:
+      - Open and Direct Conversation
+      - Gradual Check-Ins Over Time
+      - Written Notes or Messages First
+      - With a Counselor or Mediator Present
+      - I Find This Difficult to Discuss
       required: false
     - id: 6
-      name: sexual_intimacy
-      label: Sexual Intimacy
-      hint: null
-      type: number
-      options: []
+      name: conflict_approach
+      label: Preferred Approach When Intimacy Expectations Differ
+      hint: Choose the approach you would most likely use if you and a partner want different things.
+      type: select_one
+      options:
+      - Talk It Through Directly Together
+      - Take Time to Reflect Then Reconnect
+      - Seek Guidance From a Trusted Third Party
+      - Adjust Expectations Individually
+      - Unsure
       required: false
     - id: 7
-      name: intimacy_expectations_scale
-      label: Intimacy Expectations Scale
-      hint: null
-      type: select_multiple
+      name: boundaries_comfort
+      label: How Comfortable Are You Setting Boundaries Around Intimacy?
+      hint: Boundaries include saying yes, no, or not now to different forms of closeness.
+      type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      - Very Low
-      - None
+      - Very Comfortable
+      - Somewhat Comfortable
+      - Neutral
+      - Somewhat Uncomfortable
+      - Very Uncomfortable
       required: false
     - id: 8
-      name: communication_channels_scale
-      label: Communication Channels Scale
-      hint: null
-      type: select_multiple
+      name: expectations_discussed
+      label: Have You Discussed Intimacy Expectations With Your Current or Recent Partner?
+      hint: Select the option that best describes your experience.
+      type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      - Very Low
-      - None
+      - Yes, Openly and Recently
+      - Yes, But Not Recently
+      - Briefly or Indirectly
+      - No, Not Yet
+      - Prefer Not to Answer
       required: false
     - id: 9
-      name: intimacy_expectations_scale
-      label: Intimacy Expectations Scale
-      hint: null
-      type: select_multiple
+      name: ideal_intimacy_frequency
+      label: Ideal Frequency of Intentional Quality Time Together
+      hint: Choose what feels ideal to you, understanding that schedules vary.
+      type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      - Very Low
-      - None
+      - Daily Intentional Time
+      - Several Times a Week
+      - Weekly
+      - A Few Times a Month
+      - No Specific Expectation
       required: false
     - id: 10
-      name: relationship_expectations
-      label: Relationship Expectations
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      - Very Low
-      - None
+      name: additional_expectations
+      label: Anything Else You Would Like a Partner to Understand?
+      hint: Optional — share any other expectations, values, or context you want to add. Leave blank if you prefer.
+      type: text
+      options: []
       required: false

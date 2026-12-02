@@ -12,180 +12,151 @@
 inputSchema:
   type: object
   properties:
-    title: self_assessment_tool_form
+    title: Student Study Habits Self-Assessment
     pages:
     - id: 1
-      name: self_assessment_form_1
-      label: Section 1
-      hint: Please answer the following questions
+      name: full_name
+      label: Full Name
+      hint: Optional. Leave blank to submit this self-assessment anonymously.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
-      name: self_assessment_form_2
-      label: Section 2
-      hint: null
+      name: course_or_class
+      label: Course or Class
+      hint: Which class is this self-assessment about? For example, Algebra I or Biology.
       type: text
       options: []
       required: true
     - id: 3
-      name: self_assessment_form_3
-      label: Section 3
-      hint: null
-      type: text
-      options: []
+      name: grade_level
+      label: Grade Level
+      hint: Choose the level that best describes where you are in school right now.
+      type: select_one
+      options:
+      - Middle School
+      - High School
+      - College or University
+      - Adult or Continuing Education
       required: true
     - id: 4
-      name: self_assessment_form_4
-      label: Section 4
-      hint: null
-      type: text
-      options: []
+      name: study_frequency
+      label: How Often Do You Study Outside Class?
+      hint: Pick the answer that matches a typical week, not your best week.
+      type: select_one
+      options:
+      - Every day
+      - Most days
+      - A few times a week
+      - Rarely
+      - Mainly right before tests
       required: true
     - id: 5
-      name: self_assessment_form_5
-      label: Section 5
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: study_settings
+      label: Where and How You Study Best
+      hint: Select all that apply so patterns in where you focus best become visible.
+      type: select_multiple
+      options:
+      - At a quiet desk
+      - At the library
+      - With background music
+      - In a study group
+      - Using flashcards or study apps
+      - Re-watching recorded lessons
+      required: false
     - id: 6
-      name: self_assessment_form_6
-      label: Section 6
-      hint: null
-      type: text
-      options: []
+      name: time_management
+      label: Time Management
+      hint: Be honest rather than modest. This is for your own benefit, not a grade.
+      type: select_one
+      options:
+      - Strong - I plan ahead and meet deadlines
+      - Adequate - I usually keep up but sometimes rush
+      - Needs work - I often run out of time or cram
       required: true
     - id: 7
-      name: self_assessment_form_7
-      label: Section 7
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: note_taking_method
+      label: Note-Taking Method
+      hint: Whichever one you actually use most in class, not the one you think you should use.
+      type: select_one
+      options:
+      - Structured notes (outlines or Cornell style)
+      - Summaries in my own words
+      - Highlighting or underlining
+      - Copying slides or board work
+      - I mostly do not take notes
+      required: false
     - id: 8
-      name: self_assessment_form_8
-      label: Section 8
-      hint: null
-      type: text
-      options: []
+      name: biggest_challenges
+      label: Biggest Study Challenges
+      hint: Select all that apply. Naming a challenge is the first step to fixing it.
+      type: select_multiple
+      options:
+      - Putting things off until the last minute
+      - Phone or social media distractions
+      - Staying motivated
+      - Understanding the material itself
+      - Test anxiety
+      - Not knowing how to ask for help
       required: true
     - id: 9
-      name: self_assessment_form_9
-      label: Section 9
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: strongest_skill
+      label: Strongest Learning Skill
+      hint: The one you rely on most when a subject gets difficult.
+      type: select_one
+      options:
+      - Reading and comprehension
+      - Memorizing facts
+      - Problem solving
+      - Writing
+      - Working with others
+      - Staying organized
+      required: false
     - id: 10
-      name: self_assessment_form_10
-      label: Section 10
-      hint: null
-      type: text
-      options: []
+      name: help_seeking
+      label: Asking for Help
+      hint: What do you actually do when you get stuck on an assignment?
+      type: select_one
+      options:
+      - I ask my teacher as soon as I am stuck
+      - I ask classmates first
+      - I look it up online on my own
+      - I wait and hope it clicks later
       required: true
     - id: 11
-      name: self_assessment_form_11
-      label: Section 11
-      hint: null
-      type: text
-      options: []
+      name: current_confidence
+      label: Confidence in This Course
+      hint: Your gut feeling about how the course is going for you right now.
+      type: select_one
+      options:
+      - Very confident
+      - Somewhat confident
+      - Unsure
+      - Struggling
       required: true
     - id: 12
-      name: self_assessment_form_12
-      label: Section 12
-      hint: null
+      name: term_goal
+      label: One Goal for This Term
+      hint: Make it specific and achievable, such as turning in every assignment on time or raising my quiz average one letter grade.
       type: text
       options: []
       required: true
     - id: 13
-      name: self_assessment_form_13
-      label: Section 13
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: support_wanted
+      label: Support You Would Find Helpful
+      hint: Select all you would genuinely take part in. Your teacher uses this to plan support.
+      type: select_multiple
+      options:
+      - One-on-one tutoring
+      - A regular study group
+      - Time-management or note-taking workshop
+      - Regular check-ins with my teacher or advisor
+      - None right now
+      required: false
     - id: 14
-      name: self_assessment_form_14
-      label: Section 14
-      hint: null
+      name: additional_comments
+      label: Anything Else You Want Your Teacher to Know
+      hint: Optional. Anything affecting your learning that the questions above did not cover.
       type: text
       options: []
-      required: true
-    - id: 15
-      name: self_assessment_form_15
-      label: Section 15
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: self_assessment_form_16
-      label: Section 16
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: self_assessment_form_17
-      label: Section 17
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: self_assessment_form_18
-      label: Section 18
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: self_assessment_form_19
-      label: Section 19
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: self_assessment_form_20
-      label: Section 20
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: self_assessment_form_21
-      label: Section 21
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: self_assessment_form_22
-      label: Section 22
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: self_assessment_form_23
-      label: Section 23
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: self_assessment_form_24
-      label: Section 24
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: self_assessment_form_25
-      label: Section 25
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

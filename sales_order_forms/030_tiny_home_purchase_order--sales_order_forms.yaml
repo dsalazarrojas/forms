@@ -4,75 +4,160 @@ inputSchema:
     title: Tiny Home Purchase Order
     pages:
     - id: 1
-      name: order_specifications
-      label: Order Specifications
-      hint: null
+      name: buyer_information
+      label: Buyer Information
+      hint: Start with the buyer's contact details for order documents.
       type: note
       options: []
       required: false
     - id: 2
-      name: pricing_info
-      label: Pricing Info
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: buyer_name
+      label: Full Name
+      hint: Enter the full name of the buyer placing the order.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: buyer_info
-      label: Buyer Information
-      hint: null
-      type: text
+      name: buyer_email
+      label: Email Address
+      hint: We will send order documents and payment details to this email.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: delivery_details
-      label: Delivery Details
-      hint: null
+      name: buyer_phone
+      label: Phone Number
+      hint: A phone number where we can reach you about the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
+      name: buyer_address
+      label: Mailing Address
+      hint: Your current mailing address for order paperwork.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: time
+      name: home_specifications
+      label: Home Specifications
+      hint: Choose the tiny home model, size, and package you are ordering.
+      type: note
       options: []
       required: false
     - id: 7
-      name: delivery_address
-      label: Delivery Address
-      hint: null
-      type: text
+      name: home_model
+      label: Home Model
+      hint: Choose the floor plan model you are ordering.
+      type: select_one
+      options:
+      - Studio Model
+      - One-Bedroom Model
+      - Two-Bedroom Model
+      - Custom Build
+      required: true
+    - id: 8
+      name: home_length
+      label: Home Length
+      hint: Select the length of the tiny home trailer.
+      type: select_one
+      options:
+      - 20 ft
+      - 24 ft
+      - 28 ft
+      - 32 ft
+      - Custom
+      required: true
+    - id: 9
+      name: package_level
+      label: Package Level
+      hint: Choose the build package and level of finishes.
+      type: select_one
+      options:
+      - Base
+      - Essential
+      - Premium
+      - Fully Custom
+      required: true
+    - id: 10
+      name: custom_specifications
+      label: Custom Specifications
+      hint: Describe any custom features, finishes, or layout changes requested.
+      type: textarea
       options: []
       required: false
-    - id: 8
-      name: total_cost
-      label: Total Cost
-      hint: null
+    - id: 11
+      name: pricing_and_payment
+      label: Pricing and Payment
+      hint: Record the agreed price, deposit, and payment method.
+      type: note
+      options: []
+      required: false
+    - id: 12
+      name: total_price
+      label: Total Purchase Price
+      hint: Enter the total agreed price of the tiny home, including options.
       type: number
       options: []
-      required: false
-    - id: 9
-      name: payment_info
-      label: Payment Info
-      hint: null
+      required: true
+    - id: 13
+      name: deposit_amount
+      label: Deposit Amount
+      hint: Enter the deposit paid to reserve the build.
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: payment_method
+      label: Payment Method
+      hint: Select how the deposit and balance will be paid.
+      type: select_one
+      options:
+      - Bank Transfer
+      - Credit Card
+      - Cashier's Check
+      - Financing
+      - Other
+      required: true
+    - id: 15
+      name: payment_terms
+      label: Payment Terms
+      hint: Enter the agreed schedule for the deposit and remaining balance.
       type: text
       options: []
       required: false
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
+    - id: 16
+      name: delivery
+      label: Delivery
+      hint: Tell us where and when the completed home should be delivered.
+      type: note
+      options: []
+      required: false
+    - id: 17
+      name: delivery_date
+      label: Delivery Date
+      hint: Select the target date for delivery of the completed home.
+      type: date
+      options: []
+      required: true
+    - id: 18
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the street address where the tiny home will be delivered and set up.
       type: text
+      options: []
+      required: true
+    - id: 19
+      name: delivery_notes
+      label: Delivery Notes
+      hint: Add access, site, or scheduling notes for the delivery crew.
+      type: textarea
+      options: []
+      required: false
+    - id: 20
+      name: order_notes
+      label: Order Notes
+      hint: Add any other notes or questions about the order.
+      type: textarea
       options: []
       required: false

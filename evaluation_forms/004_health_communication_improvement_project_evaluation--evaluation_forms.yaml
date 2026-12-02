@@ -1,192 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: health-communication-improvement-project-evaluation
+    title: Health Communication Improvement Project Evaluation
     pages:
     - id: 1
-      name: health_communication_improvement_project_evaluation_form_1
-      label: project-name
-      hint: null
+      name: project_name
+      label: Project name
+      hint: Enter the name of the health communication project being evaluated.
       type: text
       options: []
       required: true
     - id: 2
-      name: project_name
-      label: project-name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: project_name
-      label: project-name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: project_rating
-      label: project-rating
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: goals
-      label: goals
-      hint: null
-      type: select_multiple
-      options:
-      - Goal 1
-      - Goal 2
-      - Goal 3
-      required: true
-    - id: 7
-      name: suggestions
-      label: suggestions
-      hint: null
-      type: select_multiple
-      options:
-      - Suggestion 1
-      - Suggestion 2
-      - Suggestion 3
-      required: true
-    - id: 8
-      name: rating_1
-      label: rating-1
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 9
-      name: rating_2
-      label: rating-2
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 10
-      name: rating_3
-      label: rating-3
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 11
-      name: rating_4
-      label: rating-4
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 12
-      name: rating_5
-      label: rating-5
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: rating_6
-      label: rating-6
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: submission_review
-      label: submission-review
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - N/A
-      required: true
-    - id: 15
-      name: submission_review_yes
-      label: submission-review-yes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: submission_review_no
-      label: submission-review-no
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: submission_review_na
-      label: submission-review-na
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: submission_review_other
-      label: submission-review-other
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: submission_review_date
-      label: submission-review-date
-      hint: null
+      name: evaluation_date
+      label: Evaluation date
+      hint: Select the date this evaluation was completed.
       type: date
       options: []
       required: true
-    - id: 20
-      name: submission_review_time
-      label: submission-review-time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 21
-      name: submission_review_comments
-      label: submission-review-comments
-      hint: null
+    - id: 3
+      name: evaluator_name
+      label: Evaluator name
+      hint: Optional. Enter your name and role if you are comfortable doing so.
       type: text
       options: []
-      required: true
-    - id: 22
-      name: submission_review_file
-      label: submission-review-file
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: submission_review_file_name
-      label: submission-review-file-name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: submission_review_file_type
-      label: submission-review-file-type
-      hint: null
+      required: false
+    - id: 4
+      name: message_clarity
+      label: How clear were the health messages?
+      hint: Rate how easy the messages were for the audience to understand.
       type: select_one
       options:
-      - pdf
-      - docx
-      - xls
+      - 1 - Very unclear
+      - 2 - Unclear
+      - 3 - Neutral
+      - 4 - Clear
+      - 5 - Very clear
       required: true
-    - id: 25
-      name: submission_review_file_url
-      label: submission-review-file-url
-      hint: null
+    - id: 5
+      name: message_relevance
+      label: How relevant were the messages to the audience?
+      hint: Rate how well the messages addressed the audience's real needs and concerns.
+      type: select_one
+      options:
+      - 1 - Not at all relevant
+      - 2 - Slightly relevant
+      - 3 - Neutral
+      - 4 - Relevant
+      - 5 - Very relevant
+      required: true
+    - id: 6
+      name: audience_reach
+      label: How well did the project reach its intended audience?
+      hint: Rate how effectively the messages reached the people they were meant for.
+      type: select_one
+      options:
+      - 1 - Very poor
+      - 2 - Poor
+      - 3 - Fair
+      - 4 - Good
+      - 5 - Very good
+      required: true
+    - id: 7
+      name: goals_met
+      label: Which project goals were met?
+      hint: Select the goals the project successfully achieved.
+      type: select_multiple
+      options:
+      - Increase awareness
+      - Improve message clarity
+      - Expand audience reach
+      - Increase engagement
+      - Strengthen partnerships
+      required: true
+    - id: 8
+      name: feedback
+      label: Overall feedback
+      hint: Optional. Share your overall feedback on the project's strengths and weaknesses.
       type: text
       options: []
+      required: false
+    - id: 9
+      name: suggestions
+      label: Suggestions for improvement
+      hint: Optional. Suggest changes to improve the project in its next phase.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: follow_up_needed
+      label: Is follow-up needed?
+      hint: Choose Yes if the project needs follow-up work or a future review.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true

@@ -40,3 +40,11 @@ The Animal Surrender Form is a crucial tool for animal shelters to collect neces
 * **Number of Previous Homes**: How many owners before this.
 * **Special Instructions or Notes**: Any additional information that the shelter should know.
 * **I Confirm All Information is Accurate**: A confirmation that all provided information is accurate.
+
+## Before Publishing
+
+* Confirm your shelter's intake process before collecting forms: is there an appointment, surrender fee, or an owner consultation before the animal is accepted?
+* Keep medical, behavioral, and owner information confidential, and share it only with shelter staff and veterinarians responsible for the animal's care.
+* Decide whether surrendering owners should be offered alternatives first (rehoming assistance, low-cost care resources) before the surrender is finalized, and share those resources with owners who surrender for financial or housing reasons.
+* Verify with shelter leadership whether your state's animal control rules require an additional ownership transfer agreement on top of this form.
+* Check the microchip on intake, and ask the owner to confirm or update the registered contact details so the animal's chip record stays current.

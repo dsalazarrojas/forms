@@ -1,104 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: new_customer_investment_registration_form
+    title: New Customer Investment Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your identification
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on your identification
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email address for account communications
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about your registration
       type: text
       options: []
       required: true
     - id: 5
       name: investment_type
-      label: Investment Type
-      hint: null
+      label: Investment Type of Interest
+      hint: Select the investment category you want information about
       type: select_one
       options:
-      - Value 1
-      - Value 2
-      - Value 3
+      - Mutual Funds
+      - Stocks / Equities
+      - Bonds / Fixed Income
+      - Retirement Account (IRA / 401k)
+      - Managed Portfolio
+      - Other
       required: true
     - id: 6
-      name: investment_amount
-      label: Investment Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 7
-      name: investment_frequency
-      label: Investment Frequency
-      hint: null
-      type: select_multiple
+      name: investment_amount_range
+      label: Approximate Investment Amount
+      hint: Select the range that matches your planned initial investment
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Under $1,000
+      - $1,000 – $10,000
+      - $10,000 – $50,000
+      - $50,000 – $250,000
+      - Over $250,000
+      - Prefer not to say
+      required: false
+    - id: 7
+      name: investment_timeline
+      label: Investment Timeline
+      hint: Select how soon you plan to invest
+      type: select_one
+      options:
+      - Immediately
+      - Within 3 months
+      - Within 6–12 months
+      - Longer term / Exploring options
       required: false
     - id: 8
       name: date_of_birth
-      label: Date Of Birth
-      hint: null
+      label: Date of Birth
+      hint: Enter your date of birth for identity verification
       type: date
       options: []
       required: false
     - id: 9
-      name: time_of
-      label: Time Of Birth
-      hint: null
-      type: time
+      name: mailing_address
+      label: Mailing Address
+      hint: Enter your mailing address for account correspondence
+      type: text
       options: []
       required: false
     - id: 10
-      name: address
-      label: Address
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: category
-      label: Category
-      hint: null
+      name: how_did_you_hear
+      label: How Did You Hear About Us?
+      hint: Tell us how you learned about our investment services
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: true
+      - Referral from existing customer
+      - Online search
+      - Social media
+      - Event or presentation
+      - Other
+      required: false
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Share any questions or details that will help us prepare for your consultation
+      type: text
+      options: []
+      required: false

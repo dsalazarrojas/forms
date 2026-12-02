@@ -1,99 +1,32 @@
-# pre_vaccination_checklist_for_covid_19_vaccines - Help Guide
+# Pre-Vaccination Checklist for COVID-19 Vaccines - Help Guide
+
 ## Purpose
 
-This form is designed to collect information from patients about their medical history, allergies, and vaccination status before receiving the COVID-19 vaccine.
+This checklist collects the health background a vaccination team needs before giving a COVID-19 vaccine: identity, allergies, medical conditions, current medications, and prior vaccinations. It is completed by the person being vaccinated (or their guardian) at a clinic, pharmacy, workplace, or community vaccination event. It also records an explicit consent decision, the date of that consent, and who gave it, so staff have a single record to review before the dose is administered.
 
 ## How To Complete This Form
 
-1. Please answer all questions truthfully to provide a complete picture of your medical history.
-2. Select all relevant answers for each question.
-3. If you are unsure about any question, please consult your healthcare provider or contact your local health authority.
+1. Enter your full name and date of birth exactly as they appear on your ID.
+2. Work through the health questions - history, allergies, conditions, medications, and past vaccines - selecting all that apply.
+3. Provide an emergency contact name, relationship, and phone number.
+4. Add your insurance details, or write "self-pay" if you do not have coverage.
+5. Read the consent options carefully and record your decision and today's date. A parent, legal guardian, or authorized representative completes the consent section for anyone who cannot consent for themselves.
 
 ## Field-by-Field Explanation
 
-### 1. Patient Identification
-* **Patient Name** (`Patient Name`, string): Please enter your full name.
-* **Date of Birth** (`Date of Birth`, string): Enter your date of birth in the format MM/DD/YYYY.
-* **Patient ID** (`Patient ID`, string): Enter your patient ID number, if available.
+*   **Patient Full Name**: Your legal name, used to match this checklist to your vaccination record.
+*   **Date of Birth**: Confirms identity and age-appropriate dosing.
+*   **Medical History**: Free-text space for anything else clinically relevant, such as bleeding disorders or previous fainting after injections.
+*   **Allergies**: Multi-select including vaccine ingredients (PEG, polysorbate) because reactions to those ingredients matter most; leave blank if you have no allergies.
+*   **Vaccinations Received**: Every vaccine you have had before, including earlier COVID-19 doses, so staff can time doses correctly.
+*   **Medical Conditions**: Conditions such as heart or lung disease, immune suppression, cancer, or pregnancy that a clinician should weigh before vaccinating.
+*   **Current Medications**: Prescription drugs, supplements, and blood thinners, written in your own words since the list varies too much for checkboxes.
+*   **Emergency Contact Relationship / Name / Phone Number**: Who should be called if you have an adverse event, and how to reach them.
+*   **Insurance**: Insurer and member ID for billing, or "self-pay".
+*   **Vaccination Consent**: Your explicit yes-or-not-yet decision. "I do not consent at this time" stops the process without penalty.
+*   **Date of Consent**: The date the consent decision was made.
+*   **Consent Provided By**: Whether you consented yourself or a guardian or representative did so on your behalf.
 
-### 2. Medical History
-* **Medical History** (`Medical History`, text): Describe any pre-existing medical conditions or allergies you have.
+## Before Publishing
 
-### 3. Allergies
-* **Allergies** (`Allergies`, select_one): Select any allergies you have:
-	+ Penicillin
-	+ Amoxicillin
-	+ Ibuprofen
-	+ Aspirin
-
-### 4. Vaccinations Received
-* **Vaccinations Received** (`Vaccinations Received`, select_multiple): Select any vaccinations you have received:
-	+ Flu (inactivated)
-	+ MMR
-	+ Meningococcal
-	+ Diphtheria
-	+ Tetanus
-	+ Pertussis
-	+ Measles
-	+ Hepatitis A
-	+ Hepatitis B
-	+ HPV
-	+ COVID-19 Vaccine
-
-### 5. Medical Conditions
-* **Medical Conditions** (`Medical Conditions`, select_multiple): Select any medical conditions you have:
-	+ Heart disease
-	+ Lung disease
-	+ Kidney disease
-	+ Liver disease
-	+ HIV/AIDS
-	+ Cancer
-
-### 6. Medications
-* **Medications** (`Medications`, select_multiple): Select any medications you are currently taking:
-	+ Amoxicillin
-	+ Prednisone
-	+ Amlodipine
-	+ Lisinopril
-
-### 7. Emergency Contact
-* **Emergency Contact** (`Emergency Contact`, select_multiple): Select a person to contact in case of an emergency:
-	+ Spouse
-	+ Parent
-	+ Child
-	+ Friend
-	+ Other
-
-### 8. Next of Contact
-* **Next of Contact** (`Next of Contact`, select_multiple): Select a person to contact after the vaccination:
-	+ Spouse
-	+ Parent
-	+ Child
-	+ Friend
-	+ Other
-
-### 9. Contact Number
-* **Contact Number** (`Contact Number`, text): Enter the phone number of your emergency contact.
-
-### 10. Insurance
-* **Insurance** (`Insurance`, text): Describe your insurance coverage, if any.
-
-### 11. Consent
-* **Consent** (`Consent`, select_one): Confirm your consent for the vaccination:
-	+ 'True'
-	+ 'False'
-
-### 12. Date of Consent
-* **Date of Consent** (`Date of Consent`, date): Enter the date of consent.
-
-### 13. Consent Given By
-* **Consent Given By** (`Consent Given By`, select_multiple): Select the person who gave consent:
-	+ MD
-	+ RN
-	+ LPN
-
-## Tips
-
-* Please answer all questions truthfully to ensure accurate information is collected.
-* If you are unsure about any question, please consult your healthcare provider or contact your local health authority.
-* This form is intended to be used by healthcare professionals to assess your eligibility for the COVID-19 vaccine.
+This form is a screening and record-keeping aid only: it does not determine whether any individual should receive a vaccine, and eligibility decisions must be made by qualified clinical staff following the current public-health guidance in your area. Confirm the allergy and condition lists against the specific products you administer, update them as formulations change, and keep emergency protocols (including anaphylaxis treatment) in place at every vaccination site. Health information collected here is sensitive personal data - state who holds it, how long it is retained, and how it is protected before you publish, and verify guardian-consent rules for minors in your jurisdiction. Nothing in this form constitutes medical advice; direct clinical questions to the vaccinating clinician or the person's own healthcare provider.

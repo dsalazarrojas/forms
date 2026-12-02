@@ -1,7 +1,7 @@
 # Chronic Illness Lifestyle Support Evaluation Form - Help Guide
 
 ## Purpose
-The Chronic Illness Lifestyle Support Evaluation Form is designed to gather information from individuals living with chronic illnesses. It is used to assess your lifestyle habits, support system, and self-management practices.
+The Chronic Illness Lifestyle Support Evaluation Form collects information from people living with chronic conditions so that a wellness or support program can understand their needs. It gathers demographics, the condition and how long it has been present, current treatment, and lifestyle habits such as diet, activity, sleep, and stress. It also asks about the respondent's support system, self-management confidence, barriers to healthy living, and which types of support they would find most useful. The responses are used to shape support programs, not to diagnose or treat any condition.
 
 ## How To Complete This Form
 1. **Full Name**: Enter your full name, if you wish to do so. If you do not wish to share your name, you can leave it blank.
@@ -53,11 +53,14 @@ The Chronic Illness Lifestyle Support Evaluation Form is designed to gather info
 * **Barriers to Healthy Living** (`barriers_to_healthy_living`, select_multiple, required): Select all the barriers you face.
 * **Goals for Improvement** (`goals_for_improvement`, select_multiple, required): Choose all the areas you want to improve.
 * **Program Interest** (`program_interest`, select_one, required): Select how interested you are in support programs.
-* **Preferred Support Format** (`preferred_support_format`, select_multiple, required): Choose how you would like to receive support.
+* **Preferred Support Format** (`preferred_support_format`, select_multiple, optional): Choose how you would like to receive support.
 * **Quality of Life Rating** (`quality_of_life_rating`, select_one, required): Rate your current quality of life.
 * **Biggest Challenge** (`biggest_challenge`, text, optional): Describe your biggest daily challenge.
 * **Additional Support Needed** (`additional_support_needed`, text, optional): Describe any additional support you need.
 * **Additional Comments** (`additional_comments`, text, optional): Provide any other feedback.
+
+## Before publishing
+This form collects sensitive health information, so decide and document how it will be stored, who can access it, and when it will be deleted before you publish it. The email address is required for follow-up, so tell respondents why it is needed and do not use it for anything else. Make clear that this questionnaire is an evaluation tool, not a medical assessment: it does not diagnose conditions, replace treatment, or predict health outcomes, and you should not imply that completing it guarantees an improvement. If the results are used for research, include an informed-consent statement and follow the research-ethics rules that apply in your region. Give respondents a way to contact you (such as form@gic.mx) and to withdraw their answers if they change their mind.
 
 ## Tips
 * Please answer honestly and thoroughly.

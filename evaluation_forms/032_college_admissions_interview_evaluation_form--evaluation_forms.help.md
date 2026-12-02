@@ -1,7 +1,7 @@
 # College Admissions Interview Evaluation Form - Help Guide
 
 ## Purpose
-The College Admissions Interview Evaluation Form is a tool used by interviewers to assess the fitment of applicants to our institution. It helps evaluate the applicant's communication skills, intellectual curiosity, critical thinking, and other qualities that are essential for a successful college experience.
+The College Admissions Interview Evaluation Form is used by admissions interviewers to record their assessment of an applicant after an interview. It captures ratings of the applicant's communication skills, intellectual curiosity, critical thinking, and personal qualities, along with specific comments and a final admission recommendation. The results give the admissions committee a structured, comparable view of each applicant that complements the rest of their application file. Interviewers use this form to document their observations promptly, so ratings reflect the conversation while it is still fresh.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -56,3 +56,10 @@ To complete this form, follow these steps:
 * **Would You Advocate for Admission** (`would_advocate`, select_one, required): Recommend whether or not to admit the applicant (strongly advocate, advocate, neutral, have reservations, or do not recommend).
 * **Admission Recommendation** (`admit_recommendation`, select_one, required): Make a final decision about admitting the applicant (strong admit, admit, waitlist, deny).
 * **Additional Comments** (`additional_comments`, text, optional): Enter any other comments or observations about the applicant.
+
+## Before Publishing
+
+- Keep your comments factual and specific to the interview itself. Avoid speculating about a candidate's religion, health, family circumstances, or political views — none of that belongs in an evaluation and can create legal exposure for your institution.
+- This evaluation is an advisory record for your admissions committee, not a binding admissions decision. Check your admissions office policy before sharing ratings with anyone outside the review team.
+- Interview notes may be subject to disclosure if an applicant requests their records. Write comments you would be comfortable having the applicant read.
+- Ask interviewers to add the applicant's ID number and to submit the form within 48 hours of the interview, so each evaluation can be matched to the correct application file while the conversation is still fresh.

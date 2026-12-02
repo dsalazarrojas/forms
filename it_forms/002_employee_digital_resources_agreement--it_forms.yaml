@@ -4,115 +4,115 @@ inputSchema:
     title: Employee Digital Resources Agreement
     pages:
     - id: 1
-      name: assigned_tools
-      label: assigned_tools
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: employee_acknowledgment
-      label: employee_acknowledgment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Employee Name
+      hint: Enter your full name as it appears on your employment record.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_email
+      label: Employee Email
+      hint: Enter your work email address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: employee_phone
+      label: Employee Phone
+      hint: Enter a contact phone number, including the area code.
       type: text
       options: []
       required: false
     - id: 4
-      name: employee_email
-      label: employee_email
-      hint: null
-      type: email
+      name: company_department
+      label: Department
+      hint: Enter the department you work in.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: employee_phone
-      label: employee_phone
-      hint: null
+      name: location
+      label: Work Location
+      hint: Enter your primary work location, such as the office or site name.
       type: text
       options: []
       required: false
     - id: 6
-      name: company_department
-      label: company_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: assigned_resources
-      label: assigned_resources
-      hint: null
+      name: assigned_tools
+      label: Assigned Digital Tools
+      hint: Select the digital tools you are being granted access to. Choose all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Work email
+      - VPN access
+      - Collaboration suite
+      - Project management
+      - Cloud storage
+      - Internal portal
+      - Other
+      required: true
+    - id: 7
+      name: assigned_resources
+      label: Assigned Devices
+      hint: Select the devices assigned to you for work. Choose all that apply.
+      type: select_multiple
+      options:
+      - Laptop
+      - Desktop
+      - Mobile device
+      - Headset
+      - Monitor
+      - Other
+      required: true
+    - id: 8
+      name: employee_acknowledgment
+      label: Employee Acknowledgment
+      hint: By signing below, you confirm you understand and agree to the responsible use of company digital resources.
+      type: note
+      options: []
       required: false
     - id: 9
-      name: date_signed
-      label: date_signed
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: employee_agreement
+      label: Agreement to Company Policies
+      hint: Confirm that you agree to follow the company's IT, security, and data protection policies when using these resources.
+      type: select_one
+      options:
+      - Yes, I agree to follow the company's policies
+      - No, I have questions about the policies
+      required: true
     - id: 10
-      name: signature_date
-      label: signature_date
-      hint: null
+      name: date_signed
+      label: Date Signed
+      hint: Enter the date you are signing this agreement.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: manager_name
-      label: manager_name
-      hint: null
-      type: text
+      name: signature_date
+      label: Date Manager Approved
+      hint: Enter the date your manager approved this agreement. Leave blank until approval.
+      type: date
       options: []
       required: false
     - id: 12
-      name: manager_email
-      label: manager_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: manager_phone
-      label: manager_phone
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Enter the name of your manager or the approver for this agreement.
       type: text
       options: []
       required: false
-    - id: 14
-      name: date_signed_date_signed
-      label: date_signed_date_signed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 13
+      name: manager_email
+      label: Manager Email
+      hint: Enter your manager's work email address.
+      type: email
+      options: []
       required: false
-    - id: 15
-      name: employee_agreement
-      label: employee_agreement
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 14
+      name: manager_phone
+      label: Manager Phone
+      hint: Enter your manager's work phone number, including the area code.
+      type: text
+      options: []
       required: false

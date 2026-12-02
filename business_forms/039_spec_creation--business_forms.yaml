@@ -1,190 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: spec_creation
+    title: Product Spec Creation Form
     pages:
     - id: 1
-      name: product_name
-      label: Product Name
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name — the person submitting this spec.
       type: text
       options: []
       required: true
     - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: We will send status updates to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: product_name
+      label: Product Name
+      hint: The product or feature this spec describes.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: product_type
-      label: product_type
-      hint: null
+      label: Product Type
+      hint: Choose whether this spec covers a service or a physical product.
       type: select_one
       options:
       - Service
       - Product
       required: true
-    - id: 3
-      name: spec_name
-      label: Spec Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: spec_description
-      label: Spec Description
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 5
-      name: spec_status
-      label: Spec Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Complete
-      - Cancelled
+      name: spec_title
+      label: Spec Title
+      hint: A concise title for this specification.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: spec_priority
-      label: Spec Priority
-      hint: null
-      type: number
+      name: spec_description
+      label: Spec Description
+      hint: Summarize what the spec defines, in 2-4 sentences.
+      type: text
       options: []
       required: true
     - id: 7
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
+      name: spec_priority
+      label: Priority
+      hint: How urgent is this spec relative to other work?
+      type: select_one
+      options:
+      - Critical
+      - High
+      - Medium
+      - Low
       required: true
     - id: 8
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
+      name: spec_status
+      label: Spec Status
+      hint: Current state of this spec.
+      type: select_one
+      options:
+      - Draft
+      - In Review
+      - Approved
+      - Cancelled
       required: true
     - id: 9
-      name: updated_by
-      label: Updated By
-      hint: null
+      name: spec_version
+      label: Spec Version
+      hint: Version number for this spec, e.g. 1.0.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
+      name: requirements
+      label: Key Requirements
+      hint: List the must-have requirements or acceptance criteria.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 11
       name: assigned_to
       label: Assigned To
-      hint: null
-      type: select_multiple
-      options:
-      - John Doe
-      - Jane Doe
-      required: true
+      hint: The person or team responsible for drafting or reviewing this spec.
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: team_lead
+      label: Team Lead
+      hint: The lead who will approve or sign off on this spec.
+      type: text
       options: []
       required: false
     - id: 13
-      name: spec_version
-      label: Spec Version
-      hint: null
-      type: number
+      name: target_date
+      label: Target Completion Date
+      hint: When does this spec need to be finalized?
+      type: date
       options: []
-      required: true
+      required: false
     - id: 14
-      name: created_at_utc
-      label: Created At (UTC)
-      hint: null
-      type: date
+      name: related_links
+      label: Related Documents or Links
+      hint: Optional — links to designs, tickets, or prior specs.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 15
-      name: updated_at_utc
-      label: Updated At (UTC)
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: team_lead
-      label: Team Lead
-      hint: null
+      name: notes
+      label: Notes
+      hint: Any additional context reviewers should know.
       type: text
-      options: []
-      required: true
-    - id: 17
-      name: spec_created_at
-      label: Spec Created
-      hint: null
-      type: date
       options: []
       required: false
-    - id: 18
-      name: spec_updated_at
-      label: Spec Updated
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: assigned_by
-      label: Assigned By
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: updated_by_2
-      label: Updated By 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: spec_status_2
-      label: Spec Status 2
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Complete
-      - Cancelled
-      required: true
-    - id: 22
-      name: spec_description_2
-      label: Spec Description 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: spec_name_2
-      label: Spec Name 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: assigned_by_2
-      label: Assigned By 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: created_at_2
-      label: Created At 2
-      hint: null
-      type: date
-      options: []
-      required: true

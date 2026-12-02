@@ -1,34 +1,31 @@
-# real_estate_agent_contact_form - Help Guide
+# Real Estate Agent Contact Form - Help Guide
 ## Purpose
-The real_estate_agent_contact_form is designed to collect contact information and property details from real estate agents. It helps track and manage leads from agents, providing a structured way to collect and analyze data for real estate business operations.
+This form is used by people interested in buying, selling, or renting property to get in touch with a real estate agent. It collects your name and contact details, what kind of transaction you are interested in, the property type and location you prefer, your budget, and your timeline. The agent uses these details to respond to your inquiry and match you with suitable listings.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-* Fill out the fields as required and provide as much detail as possible.
+1. Enter your name and contact details so the agent can reach you.
+2. Select whether you are buying, selling, or renting, and choose the property type.
+3. Provide the address or preferred location, your budget, and your timeline.
+4. Describe what you are looking for, choose how you want to be contacted, then confirm your consent before submitting.
 
 ## Field-by-Field Explanation
-* **Property Type** (`Property Type`, `select_one`, required): Select the type of property (Residential, Commercial, or Industrial) to categorize the property.
-* **Property Status** (`Property Status`, `select_one`, required): Choose the current status of the property (Available, Rented, or Sold) to indicate its availability.
-* **Contact Method** (`Contact Method`, `select_multiple`, required): Select how the agent would like to be contacted (Phone, Email, or Message).
-* **Lead Source** (`Lead Source`, `select_one`, required): Specify the source of the lead (Agent, Online, Referral, Print, or Social).
-* **Realty Company** (`Realty Company`, `select_multiple`, required): Choose the realty company the agent works for (Realty Company 1, Realty Company 2, or Realty Company 3).
-* **Property Address** (`Property Address`, `text`, required): Enter the address of the property.
-* **Contact Name** (`Contact Name`, `text`, required): Enter the name of the contact person.
-* **Contact Email** (`Contact Email`, `email`, required): Enter the email address of the contact person.
-* **Contact Phone** (`Contact Phone`, `text`, required): Enter the phone number of the contact person.
-* **Property Location** (`Property Location`, `text`, required): Enter the location of the property.
-* **Property Type** (`Property Type`, `text`, required): Enter the type of property (e.g., house, apartment, etc.).
-* **Property Description** (`Property Description`, `text`, required): Enter a brief description of the property.
-* **Lead Status** (`Lead Status`, `select_one`, required): Specify the current status of the lead (New, Follow-up, Converted, or Expired).
-* **Follow-up Date** (`Follow-up Date`, `date`, required): Enter the date for the next follow-up action.
-* **Follow-up Time** (`Follow-up Time`, `time`, required): Enter the time for the next follow-up action.
-* **Agent Name** (`Agent Name`, `text`, required): Enter the name of the real estate agent.
-* **Agent Phone** (`Agent Phone`, `text`, required): Enter the phone number of the real estate agent.
-* **Agent Email** (`Agent Email`, `email`, required): Enter the email address of the real estate agent.
-* **Contact Request** (`Contact Request`, `note`, optional): Enter any additional contact requests.
-* **Additional Contact Request** (`Additional Contact Request`, `note`, optional): Enter any additional contact requests.
-* **Rental Information** (`Rental Information`, `text`, optional): Enter any rental information.
-* **Agent Information** (`Agent Information`, `text`, optional): Enter any agent information.
-* **Property Info** (`Property Info`, `text`, optional): Enter any property information.
-* **Property Details** (`Property Details`, `text`, optional): Enter any property details.
+* **Your Name** (`contact_name`, text, required): Enter your full name so the agent knows who to contact.
+* **Email Address** (`contact_email`, email, required): Enter your email address for replies and property updates.
+* **Phone Number** (`contact_phone`, text, optional): Enter a phone number where you can be reached.
+* **I Am Interested In** (`interest_type`, select one, required): Select whether you are looking to buy, sell, or rent.
+* **Property Type** (`property_type`, select one, required): Select the type of property you are interested in - Residential, Commercial, or Industrial.
+* **Property Address** (`property_address`, text, optional): Enter the address of the property you are interested in, if known.
+* **Preferred Location** (`property_location`, text, optional): Enter the area, city, or neighborhood you prefer.
+* **Budget Range** (`budget`, text, optional): Enter your budget so the agent can match you with suitable properties.
+* **Preferred Timeline** (`timeline`, select one, required): Select how soon you are looking to move or complete a transaction.
+* **Message** (`message`, text, required): Describe what you are looking for or any questions you have.
+* **Preferred Contact Method** (`preferred_contact_method`, select one, required): Select how you would like the agent to reach you - phone, email, or text message.
+* **Consent to Contact** (`consent_to_contact`, select one, required): Confirm that you agree to be contacted by the agent about your inquiry.
+
+## Before publishing
+This form collects personal contact information, so store responses in a system that limits access to the agents who handle the inquiries, and follow any rules that apply to real estate solicitation in your jurisdiction. Make sure the consent field is honest - it should reflect how you actually use the information, and do not share the details with third parties without separate consent. If you run marketing campaigns on this contact list, confirm your practices comply with your local spam and marketing regulations.
+
+## Tips
+* Be specific about the location and budget so the agent can send you relevant listings rather than a general search.
+* Give an accurate timeline - agents prioritize contacts who are ready to move.
+* The more detail in your message, the more useful the agent's response will be.

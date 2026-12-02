@@ -1,101 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: credit_report_hard_inquiry_dispute_request
+    title: Credit Report Hard Inquiry Dispute Request
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full legal name, exactly as it appears on your credit report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: Form Category
-      hint: null
-      type: select_one
-      options:
-      - Request Forms
-      - Credit Report Forms
-      - Other
-      required: false
+      name: email
+      label: Email Address
+      hint: Where we'll send updates about the status of your dispute.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: form_description
-      label: Form Description
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional, a phone number in case we need to reach you.
       type: text
       options: []
       required: false
     - id: 4
-      name: form_description
-      label: Description
-      hint: null
+      name: address
+      label: Mailing Address
+      hint: Your current mailing address, as it appears on your credit report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: document_upload
-      label: Document Upload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: authorizer
-      label: Authorizer
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Other
-      required: false
-    - id: 7
-      name: support_team
-      label: Support Team
-      hint: null
-      type: select_multiple
-      options:
-      - Team A
-      - Team B
-      - Team C
-      required: false
-    - id: 8
-      name: document_date
-      label: Date
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to verify your identity when we submit the dispute.
       type: date
       options: []
+      required: true
+    - id: 6
+      name: last_four_ssn
+      label: Last Four Digits of Social Security Number
+      hint: Optional, the last four digits are sometimes needed for identity verification.
+      type: text
+      options: []
       required: false
+    - id: 7
+      name: creditor_name
+      label: Company That Made the Inquiry
+      hint: The name of the company shown on your credit report for the hard inquiry.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: inquiry_date
+      label: Date of the Inquiry
+      hint: The date the hard inquiry appears on your credit report, if you can find it.
+      type: date
+      options: []
+      required: true
     - id: 9
-      name: document_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: routing_choice
-      label: Routing Choice
-      hint: null
-      type: select_multiple
+      name: reason_for_dispute
+      label: Reason for Disputing the Inquiry
+      hint: Select the reason that best matches why you are disputing this hard inquiry.
+      type: select_one
       options:
-      - Routing to C1
-      - Routing to C2
-      - Routing to C3
-      required: false
-    - id: 11
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+      - I did not authorize this inquiry
+      - I never applied for credit with this company
+      - This is not my account or application
+      - I was told this would not be a hard inquiry
+      - Other
+      required: true
+    - id: 10
+      name: description
+      label: Description of the Dispute
+      hint: Explain in your own words why the inquiry is inaccurate or unauthorized.
+      type: text
       options: []
-      required: false
-    - id: 12
-      name: file_upload
-      label: File Upload
-      hint: null
+      required: true
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional, anything else that will help us process your dispute.
       type: text
       options: []
       required: false

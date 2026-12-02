@@ -5,111 +5,118 @@ inputSchema:
     pages:
     - id: 1
       name: government_training_registration_form_1
-      label: Personal Information
-      hint: null
+      label: Full Name
+      hint: Enter your full legal name as it appears on your government ID.
       type: text
       options: []
       required: true
     - id: 2
       name: government_training_registration_form_2
-      label: Contact Information
-      hint: null
-      type: text
+      label: Email Address
+      hint: We'll use this address to send your registration confirmation and training materials.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: government_training_registration_form_3
-      label: Training Program Information
-      hint: null
+      label: Training Program Title
+      hint: Enter the name of the training program you are registering for.
       type: text
       options: []
       required: true
     - id: 4
       name: government_training_registration_form_4
       label: Additional Information
-      hint: null
+      hint: Add any details that will help the team process your registration.
       type: text
       options: []
       required: false
     - id: 5
       name: government_training_registration_form_5
       label: Training Location
-      hint: null
+      hint: Enter the city, building, or venue where the training will take place.
       type: text
       options: []
       required: true
     - id: 6
       name: government_training_registration_form_6
-      label: Emergency Contact Information
-      hint: null
+      label: Emergency Contact
+      hint: Enter the name and phone number of someone to contact in an emergency during training.
       type: text
       options: []
       required: false
     - id: 7
       name: government_training_registration_form_7
-      label: Certification
-      hint: null
+      label: Do you already hold this certification?
+      hint: Select whether you are currently certified in this training program.
       type: select_one
       options:
-      - Certified
-      - Not Certified
+      - Yes, I am certified
+      - No, I am not certified yet
       required: true
     - id: 8
       name: government_training_registration_form_8
       label: Comments
-      hint: null
-      type: note
+      hint: Add any comments or questions for the training coordinator.
+      type: text
       options: []
       required: false
     - id: 9
       name: government_training_registration_form_9
       label: Date of Birth
-      hint: null
+      hint: Enter your date of birth as it appears on your government ID.
       type: date
       options: []
       required: true
     - id: 10
       name: government_training_registration_form_10
       label: Training Hours
-      hint: null
+      hint: Enter the total number of training hours, for example 40.
       type: number
       options: []
       required: true
     - id: 11
       name: government_training_registration_form_11
       label: Training Hours Notes
-      hint: null
+      hint: Explain how the hours were completed if that is not obvious.
       type: text
       options: []
       required: false
     - id: 12
       name: government_training_registration_form_12
       label: Certification Date
-      hint: null
+      hint: Enter the date your certification was issued. Only needed if you are already certified.
       type: date
       options: []
-      required: true
+      required: false
     - id: 13
       name: government_training_registration_form_13
       label: Certification Number
-      hint: null
+      hint: Enter your certification number if you have one. Only needed if you are already certified.
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
       name: government_training_registration_form_14
-      label: Program Code
-      hint: null
+      label: Training Program Code
+      hint: Select the code for the program you are registering for. Contact the coordinator if yours is not listed.
       type: select_multiple
       options:
-      - Code 1
-      - Code 2
-      - Code 3
+      - 101 - Core Program
+      - 202 - Advanced Program
+      - 303 - Supervisor Program
       required: true
     - id: 15
       name: government_training_registration_form_15
-      label: Additional Information
-      hint: null
+      label: Registration Notes
+      hint: Use this space for anything else the training team should know.
       type: text
+      options: []
+      required: false
+    - id: 16
+      name: submit
+      label: Submit registration
+      hint: Review your information, then press submit to send your registration to the training office.
+      type: submit
       options: []
       required: false

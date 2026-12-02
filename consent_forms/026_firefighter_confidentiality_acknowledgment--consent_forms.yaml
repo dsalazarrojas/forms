@@ -4,71 +4,71 @@ inputSchema:
     title: Firefighter Confidentiality Acknowledgment
     pages:
     - id: 1
-      name: form_title
-      label: Firefighter Confidentiality Acknowledgment
-      hint: null
+      name: firefighter_name
+      label: Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Consent Forms
-      - Firefighter Forms
+      name: badge_number
+      label: Badge or Employee Number
+      hint: Enter your badge or employee number, if your department assigns one.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: department
+      label: Fire Department
+      hint: Enter the name of your fire department or station.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form_title
-      label: Firefighter Confidentiality Acknowledgment Form
-      hint: null
-      type: text
+      name: acknowledgment_date
+      label: Date of Acknowledgment
+      hint: Select today's date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: description
-      label: documents that firefighters have read understood and agreed to departmental
-        confidentiality requirements helping fire departments track policy acknowledgments
-        online
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: form_category
-      label: Category
-      hint: null
+      name: read_confidentiality_policy
+      label: I Have Read the Departmental Confidentiality Policy
+      hint: Confirm that you have read and understood the department's confidentiality policy.
       type: select_one
       options:
-      - Consent Forms
-      - Firefighter Forms
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 6
+      name: understand_obligations
+      label: I Understand My Confidentiality Obligations
+      hint: Confirm that you understand what the policy requires of you when handling sensitive information.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agree_to_policy
+      label: I Agree to Abide by the Confidentiality Policy
+      hint: Confirm that you agree to follow the policy in the course of your duties.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: questions
+      label: Questions or Concerns
+      hint: Note any questions about the policy you want answered before signing.
       type: text
       options: []
       required: false
     - id: 9
-      name: form_ids
-      label: Form IDs
-      hint: null
-      type: number
+      name: signature
+      label: Signature
+      hint: Type your full name here to act as your electronic signature.
+      type: text
       options: []
-      required: false
+      required: true

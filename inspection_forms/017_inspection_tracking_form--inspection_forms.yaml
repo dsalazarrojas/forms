@@ -1,79 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: inspection_tracking_form
+    title: Inspection Tracking Form
     pages:
     - id: 1
-      name: form_title
-      label: Inspection Tracking Form
-      hint: null
+      name: inspection_title
+      label: Inspection Title
+      hint: Enter a short title for this inspection, such as "Quarterly Fire Safety Check".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
+      name: inspection_type
+      label: Inspection Type
+      hint: Select the kind of inspection being performed.
       type: select_one
       options:
-      - Inspection Forms
-      - Tracking Forms
-      required: false
-    - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: form_id_59192
-      label: Form 59192
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: form_id_72066
-      label: Form 72066
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
+      - Equipment
+      - Facility
+      - Safety
+      - Quality
       - Other
-      required: false
-    - id: 7
-      name: created_at
-      label: Created At
-      hint: null
+      required: true
+    - id: 3
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection was performed.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the person who performed the inspection.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: location_or_asset
+      label: Location Or Asset Inspected
+      hint: Enter the facility, equipment, or item that was inspected.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: inspection_result
+      label: Overall Result
+      hint: Select the overall outcome of the inspection.
+      type: select_one
+      options:
+      - Pass
+      - Pass With Notes
+      - Fail
+      required: true
+    - id: 7
+      name: findings
+      label: Findings Or Observations
+      hint: Describe what was found during the inspection, including any issues or concerns.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: output_file
-      label: Output File
-      hint: null
-      type: note
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: Note any corrective measures taken to address issues found, if any.
+      type: text
       options: []
       required: false
     - id: 9
-      name: description
-      label: Description
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Select a date for re-inspection if follow-up is needed.
+      type: date
       options: []
       required: false
     - id: 10
-      name: input_file_1
-      label: Input File 1
-      hint: null
-      type: text
+      name: status
+      label: Tracking Status
+      hint: Select the current status of this inspection record.
+      type: select_one
+      options:
+      - Open
+      - In Progress
+      - Completed
+      - Closed
+      required: true
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other notes or context relevant to this inspection.
+      type: note
       options: []
       required: false

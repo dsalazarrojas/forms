@@ -1,25 +1,26 @@
-# family_child_photography_contract_template - Help Guide
+# Family and Child Photography Contract Template - Help Guide
+
 ## Purpose
-This form is designed to collect essential information from clients for a family and child photography session. It covers session details, client contact information, and terms and conditions.
+This contract template records the agreement between a family and a photographer before a family or child photo session. The parent or guardian completes it to confirm the session date and location, accept the studio's terms, and share contact details plus anything the photographer should know about the children involved. The photographer countersigns so both parties hold the same record of what was agreed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the **Session Details** field with the relevant information about the photography session.
-2. Read and agree to the **Terms And Conditions** to ensure you understand the agreement.
-3. Sign your name in the **Client Signature** field to confirm your understanding.
-4. Fill in your **Name**, **Contact**, **Address**, **Email**, and **Phone** fields with your personal contact information.
-5. Review the **Session Terms** field for any additional session-specific details.
-6. Fill in the **Photographer Details** field with any relevant information about the photographer.
+1. Enter the requested session date, time, and location.
+2. Read the full terms and conditions document that accompanies this form, then answer the Terms Acceptance question.
+3. Fill in your name, email, and phone so day-of coordination works smoothly.
+4. Add any child notes — allergies, nap windows, or must-have shots — then type your full name as your signature.
 
 ## Field-by-Field Explanation
-* **Session Details** (`session_details`, text, required: false): Enter the details of the photography session, including date, time, location, and any specific requirements.
-* **Terms And Conditions** (`terms_and_conditions`, text, required: false): Review and agree to the terms and conditions of the photography session.
-* **Client Signature** (`client_signature`, text, required: false): Sign your name to confirm your understanding of the terms and conditions.
-* **Name** (`name`, text, required: false): Enter your name.
-* **Contact** (`contact`, text, required: false): Enter your contact information, including any relevant phone numbers or email addresses.
-* **Address** (`address`, text, required: false): Enter your address.
-* **Email** (`email`, text, required: false): Enter your email address.
-* **Phone** (`phone`, text, required: false): Enter your phone number.
-* **Session Terms** (`session_terms`, text, required: false): Review any additional session-specific details.
-* **Photographer Details** (`photographer_details`, text, required: false): Enter any relevant information about the photographer, including their name, contact information, and experience.
+
+* **Session Date and Location** (`session_details`, text, required): When and where you want the session to happen; the studio confirms availability against this request.
+* **Terms Acceptance** (`terms_and_conditions`, select_one, required): Your confirmation that you read and accept the accompanying terms, covering payment, cancellation, and image usage.
+* **Client Signature (Type Full Name)** (`client_signature`, text, required): Typing your full legal name signs the contract on behalf of everyone attending.
+* **Client Name** (`name`, text, required): The parent or guardian booking the session.
+* **Emergency Contact (Session Day)** (`contact`, text, not required): Another adult we can reach during the session if you are unavailable.
+* **Mailing Address** (`address`, text, not required): Street address for invoices and delivered prints.
+* **Email Address** (`email`, email, required): Where your gallery link, invoice, and any rescheduling notices are sent.
+* **Phone Number** (`phone`, text, required): Mobile number for day-of-session coordination such as weather calls.
+* **Special Requests or Child Notes** (`session_terms`, text, not required): Allergies, nap windows, shyness, or specific shots you want captured.
+* **Photographer Countersignature (Type Full Name)** (`photographer_details`, text, not required): Studio-only confirmation that the photographer accepted these terms.
+
+## Before Publishing
+This template records an agreement but is not legal advice — have a local attorney review it before repeated commercial use, especially clauses covering image licensing and photographing minors. Always deliver the complete terms and conditions document alongside this form; the acceptance question is meaningless without the text it refers to. Keep signed copies for the duration your jurisdiction requires business records to be retained. If your studio shoots in clients' homes, add a section covering property damage and safe-working conditions for working with young children.

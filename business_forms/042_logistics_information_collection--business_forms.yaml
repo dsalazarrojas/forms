@@ -1,189 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: logistics_information_collection
+    title: Logistics Shipment Information Collection Form
     pages:
     - id: 1
-      name: shipment_details
-      label: Shipping Details
-      hint: null
+      name: shipment_reference
+      label: Shipment Reference Number
+      hint: Enter the carrier tracking number or internal reference for this shipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: shipper_name
+      label: Shipper Name
+      hint: Enter the full name of the sender or shipping company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: delivery_details
-      label: Delivery Details
-      hint: null
+      name: shipper_contact
+      label: Shipper Contact Details
+      hint: Enter shipper phone and email, e.g., +1 555-010-0000 and name@example.com.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: shipping_contact
-      label: Shipping Contact
-      hint: null
+      name: consignee_name
+      label: Consignee Name
+      hint: Enter the full name of the recipient or receiving company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: tracking_details
-      label: Tracking Details
-      hint: null
+      name: consignee_contact
+      label: Consignee Phone Number
+      hint: Enter the delivery contact phone with country code if needed.
       type: text
       options: []
       required: false
     - id: 6
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: number
+      name: origin_address
+      label: Origin Address
+      hint: Enter the full pickup or origin address including city and postal code.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: number
+      name: destination_address
+      label: Destination Address
+      hint: Enter the full delivery address including city and postal code.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: shipment_date
       label: Shipment Date
-      hint: null
-      type: number
+      hint: Select the date the shipment was handed to the carrier.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: shipment_time
-      label: Shipment Time
-      hint: null
-      type: number
+      name: expected_delivery_date
+      label: Expected Delivery Date
+      hint: Select the estimated delivery date provided by the carrier.
+      type: date
       options: []
       required: false
     - id: 10
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
+      name: shipment_weight
+      label: Shipment Weight
+      hint: Enter the total weight in kilograms, e.g., 12.5. Use numbers only.
+      type: number
       options: []
       required: false
     - id: 11
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
+      name: shipment_value
+      label: Declared Shipment Value
+      hint: Enter the declared value for insurance and customs. Use numbers only, without currency symbols.
+      type: number
       options: []
       required: false
     - id: 12
-      name: delivery_notes
-      label: Delivery Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: shipment_notes
-      label: Shipment Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: shipment_status
       label: Shipment Status
-      hint: null
+      hint: Select the current status of the shipment.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Pending
-      required: true
-    - id: 15
-      name: delivery_status
-      label: Delivery Status
-      hint: null
-      type: select_one
-      options:
+      - Pending Pickup
+      - In Transit
+      - Out for Delivery
       - Delivered
-      - Pending
-      - Inactive
       required: true
-    - id: 16
+    - id: 13
       name: delivery_type
       label: Delivery Type
-      hint: null
-      type: select_multiple
+      hint: Select the service level used for this shipment.
+      type: select_one
       options:
       - Standard
       - Express
       - Overnight
       required: true
-    - id: 17
-      name: delivery_location
-      label: Delivery Location
-      hint: null
+    - id: 14
+      name: carrier_name
+      label: Carrier or Service Provider
+      hint: Enter the carrier name, e.g., UPS, FedEx, DHL, or internal fleet.
       type: text
       options: []
       required: false
-    - id: 18
-      name: shipment_weight
-      label: Shipment Weight
-      hint: null
-      type: number
+    - id: 15
+      name: delivery_notes
+      label: Delivery Notes
+      hint: Add delivery instructions, access codes, or special handling notes. Optional.
+      type: text
       options: []
       required: false
-    - id: 19
-      name: shipment_volume
-      label: Shipment Volume
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: shipment_cost
-      label: Shipment Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: shipment_value
-      label: Shipment Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: delivery_cost
-      label: Delivery Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: delivery_value
-      label: Delivery Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: shipment_date_range
-      label: Shipment Date Range
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: delivery_date_range
-      label: Delivery Date Range
-      hint: null
-      type: date
+    - id: 16
+      name: shipment_notes
+      label: Shipment Notes
+      hint: Add any internal notes about contents, packing, or customs. Optional.
+      type: text
       options: []
       required: false

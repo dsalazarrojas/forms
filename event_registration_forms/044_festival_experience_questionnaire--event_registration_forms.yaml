@@ -4,181 +4,104 @@ inputSchema:
     title: Festival Experience Questionnaire
     pages:
     - id: 1
-      name: festival_experience_questionnaire_form
-      label: festival_experience_questionnaire_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: overall_experience
-      label: overall_experience
-      hint: null
+      label: Overall Experience
+      hint: How would you rate your overall experience at the festival?
       type: select_one
       options:
       - Very good
       - Somewhat good
       - Neutral
+      - Somewhat bad
       - Very bad
       required: true
-    - id: 3
-      name: date_and_time
-      label: date_and_time
-      hint: null
+    - id: 2
+      name: visit_date
+      label: Visit Date
+      hint: Which day of the festival did you attend?
       type: date
+      options: []
+      required: false
+    - id: 3
+      name: venue
+      label: Festival or Venue Name
+      hint: Which festival or venue did you attend?
+      type: text
       options: []
       required: true
     - id: 4
-      name: time_of_day
-      label: time_of_day
-      hint: null
-      type: time
+      name: favorite_performance
+      label: Favorite Performance
+      hint: Which performance or act was your favorite?
+      type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: staff_interaction
-      label: staff_interaction
-      hint: Who did you encounter during the festival?
+      name: favorite_artist
+      label: Favorite Artist
+      hint: Who was your favorite artist or performer?
       type: text
       options: []
       required: false
     - id: 6
-      name: staff_interaction
-      label: staff_interaction_2
-      hint: Were there any issues with staff during the festival?
+      name: staff_interaction_rating
+      label: Staff Interaction Rating
+      hint: How would you rate your interactions with festival staff?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
+    - id: 7
+      name: staff_praise
+      label: What Staff Did Well
+      hint: What did staff do well? Name anyone who stood out.
       type: text
       options: []
       required: false
-    - id: 7
-      name: venue
-      label: venue
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 8
-      name: venue_layout
-      label: venue_layout
-      hint: null
+      name: staff_improvement
+      label: Staff Improvement Areas
+      hint: Where could staff improve? Describe any issues you encountered.
       type: text
       options: []
       required: false
     - id: 9
-      name: overall_suggestion
-      label: overall_suggestion
-      hint: null
-      type: text
-      options: []
+      name: venue_layout_rating
+      label: Venue Layout Rating
+      hint: How was the venue layout, including signage, accessibility, and comfort?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: false
     - id: 10
-      name: staff_interaction_3
-      label: staff_interaction_3
-      hint: What would you do differently next time?
+      name: highlight
+      label: Festival Highlight
+      hint: What was the highlight of your festival experience?
       type: text
       options: []
       required: false
     - id: 11
-      name: staff_interaction_4
-      label: staff_interaction_4
-      hint: What did the staff do well?
+      name: improvement_suggestion
+      label: Suggestions for Next Year
+      hint: What would you change or improve for next year?
       type: text
       options: []
       required: false
     - id: 12
-      name: staff_interaction_5
-      label: staff_interaction_5
-      hint: What did the staff do poorly?
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: staff_interaction_6
-      label: staff_interaction_6
-      hint: Was there any staff who stood out as exceptional?
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: music_performance
-      label: music_performance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: music_performance_2
-      label: music_performance_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: music_performance_3
-      label: music_performance_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: artist
-      label: artist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: artist_2
-      label: artist_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: artist_3
-      label: Artist 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: overall_suggestion
-      label: overall_suggestion_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: overall_suggestion_2
-      label: overall_suggestion_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: overall_suggestion_3
-      label: overall_suggestion_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: overall_suggestion_4
-      label: overall_suggestion_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: overall_suggestion_5
-      label: overall_suggestion_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: overall_suggestion_6
-      label: overall_suggestion_6
-      hint: null
-      type: text
-      options: []
+      name: attend_again
+      label: Would You Attend Again?
+      hint: Would you attend this festival again?
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
       required: false

@@ -4,192 +4,125 @@ inputSchema:
     title: Game Tester Application Form
     pages:
     - id: 1
-      name: game_tester_application_form_fields
-      label: game_tester_application_form_fields
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your legal name as it would appear on a testing agreement.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We will use this to send you testing invitations and NDA documents.
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if we need to reach you about a testing session.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: target_game
+      label: Game You Want to Test
+      hint: If you are applying to test a specific title, name it here. Leave blank if open to any project.
       type: text
       options: []
       required: false
     - id: 5
-      name: game_title
-      label: game_title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: game_id
-      label: game_id
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: game_url
-      label: game_url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: platform
-      label: platform
-      hint: null
+      label: Preferred Platform
+      hint: The platform or platforms you are most comfortable testing on.
       type: select_one
       options:
       - PC
-      - XBOX
-      - PS4
-      - Switch
+      - Xbox
+      - PlayStation
+      - Nintendo Switch
+      - Mobile
       required: true
-    - id: 9
-      name: playtime
-      label: playtime
-      hint: null
+    - id: 6
+      name: gaming_experience
+      label: Years of Gaming Experience
+      hint: How many years you have been playing video games.
       type: number
       options: []
       required: true
-    - id: 10
-      name: experience
-      label: experience
-      hint: null
+    - id: 7
+      name: hours_per_week
+      label: Hours Available Per Week
+      hint: The number of hours you can realistically dedicate to testing each week.
       type: number
       options: []
       required: true
-    - id: 11
+    - id: 8
       name: availability
-      label: availability
-      hint: null
+      label: Availability
+      hint: When you are generally available to take on testing work.
       type: select_one
       options:
       - Weekdays
       - Weekends
+      - Evenings
       - Anytime
       required: true
-    - id: 12
-      name: preferred_playtime
-      label: preferred_playtime
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: language
-      label: language
-      hint: null
+    - id: 9
+      name: languages
+      label: Languages Spoken
+      hint: Select all languages you can read and write well enough to report bugs in.
       type: select_multiple
       options:
       - English
       - Spanish
       - French
       - German
-      - Chinese
       - Japanese
+      - Chinese
       - Korean
       - Russian
+      - Other
       required: false
+    - id: 10
+      name: gaming_equipment
+      label: Gaming Equipment
+      hint: List the hardware you own, e.g. a gaming PC, console models, or VR headset.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: gaming_setup
+      label: Gaming Setup Description
+      hint: Briefly describe your setup, including internet connection type if relevant for online testing.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: recent_game
+      label: Most Recently Played Game
+      hint: The last game you spent significant time playing.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: why_good_fit
+      label: Why Are You a Good Fit for This Role?
+      hint: Tell us about your attention to detail, bug-reporting experience, or testing history.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: notes
-      label: notes
-      hint: null
+      name: scheduling_conflicts
+      label: Scheduling Conflicts or Limitations
+      hint: Any time constraints, hardware limits, or availability issues we should know about.
       type: text
       options: []
       required: false
     - id: 15
-      name: date_first_applied
-      label: date_first_applied
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: date_last_applied
-      label: date_last_applied
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: last_played_game
-      label: last_played_game
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: most_recently_played_game
-      label: most_recently_played_game
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: how_many_hours_per_week
-      label: how_many_hours_per_week
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: how_many_years_playing_games
-      label: how_many_years_playing_games
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: gaming_equipment
-      label: gaming_equipment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: gaming_setup
-      label: gaming_setup
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: why_are_you_a_good_fit
-      label: why_are_you_a_good_fit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: why_won_t_fit
-      label: why_won_t_fit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: review_notes
-      label: review_notes
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else you want the recruiting team to know.
       type: text
       options: []
       required: false

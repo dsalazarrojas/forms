@@ -1,125 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: itw_inventory_form
+    title: ITW Inventory Request Form
     pages:
     - id: 1
-      name: form_group_1
-      label: first page
-      hint: null
+      name: requisition_overview
+      label: Requisition Overview
+      hint: Complete this section to start your inventory request.
       type: note
       options: []
       required: true
     - id: 2
-      name: group_2
-      label: second page
-      hint: Select multiple items
+      name: item_types_needed
+      label: Item Types Needed
+      hint: Select every category that applies to this request.
       type: select_multiple
       options:
-      - item1
-      - item2
-      - item3
-      - item4
-      - item5
-      - item6
-      - item7
+      - Spare parts
+      - Consumables
+      - Tooling
+      - Fasteners
+      - Safety equipment
+      - Raw materials
+      - Packaging supplies
       required: true
     - id: 3
-      name: group_2
-      label: third page
-      hint: null
+      name: request_type
+      label: Request Type
+      hint: Choose what this request is for.
       type: select_one
       options:
-      - item1
-      - item2
-      - item3
+      - New stock request
+      - Restock existing item
+      - Repair or replacement
       required: true
     - id: 4
-      name: group_2
-      label: fourth page
-      hint: null
+      name: preferred_delivery_time
+      label: Preferred Delivery Time
+      hint: The time of day you would like the items delivered, if it matters.
       type: time
       options: []
       required: false
     - id: 5
-      name: group_5
-      label: fifth page
-      hint: null
+      name: requested_delivery_date
+      label: Requested Delivery Date
+      hint: The date you need this item available.
       type: date
       options: []
       required: false
     - id: 6
-      name: group_6
-      label: email
-      hint: null
-      type: text
+      name: requester_email
+      label: Requester Email Address
+      hint: The email where order confirmation and follow-up questions will be sent.
+      type: email
       options: []
       required: true
     - id: 7
-      name: group_7
-      label: seventh page
-      hint: null
+      name: department_or_cost_center
+      label: Department or Cost Center
+      hint: The team or cost code this request will be charged to, if applicable.
       type: text
       options: []
       required: false
     - id: 8
-      name: group_8
-      label: eighth page
-      hint: null
+      name: estimated_unit_cost
+      label: Estimated Unit Cost
+      hint: Enter the approximate cost per unit, in dollars, if you know it.
       type: number
       options: []
       required: false
     - id: 9
-      name: group_9
-      label: ninth page
-      hint: null
+      name: item_name_and_purpose
+      label: Item Name and Purpose
+      hint: Describe the item you need, including the part or model number if you know it.
       type: text
       options: []
       required: true
     - id: 10
-      name: group_10
-      label: tenth page
-      hint: null
+      name: quantity_requested
+      label: Quantity Requested
+      hint: Enter the number of units you need in this order.
       type: number
       options: []
       required: true
     - id: 11
-      name: group_11
-      label: eleventh page
-      hint: null
+      name: approval_and_billing
+      label: Approval and Billing
+      hint: Provide the details below so your request can be routed for approval.
       type: note
       options: []
       required: false
     - id: 12
-      name: group_12
-      label: twelfth page
-      hint: null
+      name: billing_method
+      label: Billing Method
+      hint: Choose the billing route for these items.
       type: select_one
       options:
-      - item1
-      - item2
-      - item3
+      - Cost center
+      - Purchase order
+      - Internal invoice
       required: true
     - id: 13
-      name: group_13
-      label: thirteenth page
-      hint: null
+      name: preferred_supplier
+      label: Preferred Supplier
+      hint: Name the vendor you would prefer to source this item from, if you have one.
       type: text
       options: []
       required: true
     - id: 14
-      name: group_14
-      label: fourteenth page
-      hint: null
+      name: approver_email
+      label: Approver Email Address
+      hint: The email of the manager or department that must approve this request.
       type: email
       options: []
       required: true
     - id: 15
-      name: group_15
-      label: fifteenth page
-      hint: null
+      name: confirmation_methods
+      label: Confirmation Methods
+      hint: How you would like to be notified once this request is processed.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Text message
+      - In person
       required: false

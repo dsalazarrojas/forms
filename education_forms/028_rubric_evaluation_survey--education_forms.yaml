@@ -1,75 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: rubric_evaluation_survey
+    title: Student Project Rubric Evaluation Survey
     pages:
     - id: 1
-      name: performance
-      label: rubric_performance
-      hint: null
-      type: number
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Your full name as the person completing this evaluation.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: communication
-      label: rubric_communication
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: evaluator_role
+      label: Evaluator Role
+      hint: In what capacity are you evaluating this project?
+      type: select_one
+      options:
+      - Course instructor
+      - Teaching assistant
+      - Peer review panelist
+      - External judge or guest evaluator
+      required: true
     - id: 3
-      name: rubric_creativity
-      label: rubric_creativity
-      hint: null
-      type: number
+      name: student_name
+      label: Student Name
+      hint: The student whose project is being evaluated.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: collaboration
-      label: rubric_collaboration
-      hint: null
-      type: number
+      name: project_title
+      label: Project Title
+      hint: The title the student gave their project or presentation.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: rubric_evaluation
-      label: rubric_evaluation
-      hint: null
+      name: course_or_class
+      label: Course or Class
+      hint: Which course, class, or competition this project belongs to.
       type: text
       options: []
       required: false
     - id: 6
-      name: evaluation_comments
-      label: evaluation_comments
-      hint: Write a brief summary of the student's professional performance.
+      name: content_knowledge
+      label: Content Knowledge and Accuracy
+      hint: How well does the project demonstrate understanding of the subject matter?
+      type: select_one
+      options:
+      - '4 - Exemplary'
+      - '3 - Proficient'
+      - '2 - Developing'
+      - '1 - Beginning'
+      required: true
+    - id: 7
+      name: organization_clarity
+      label: Organization and Clarity
+      hint: Is the work logically structured and easy to follow from start to finish?
+      type: select_one
+      options:
+      - '4 - Exemplary'
+      - '3 - Proficient'
+      - '2 - Developing'
+      - '1 - Beginning'
+      required: true
+    - id: 8
+      name: creativity_originality
+      label: Creativity and Originality
+      hint: Does the project show fresh thinking, original ideas, or creative execution?
+      type: select_one
+      options:
+      - '4 - Exemplary'
+      - '3 - Proficient'
+      - '2 - Developing'
+      - '1 - Beginning'
+      required: true
+    - id: 9
+      name: collaboration_process
+      label: Collaboration and Process
+      hint: For group work, how well did the student contribute to teamwork and follow the process? Rate individual effort for solo projects.
+      type: select_one
+      options:
+      - '4 - Exemplary'
+      - '3 - Proficient'
+      - '2 - Developing'
+      - '1 - Beginning'
+      required: true
+    - id: 10
+      name: presentation_delivery
+      label: Presentation Delivery
+      hint: Only for projects presented live or on video — rate speaking pace, visuals, and audience engagement.
+      type: select_one
+      options:
+      - '4 - Exemplary'
+      - '3 - Proficient'
+      - '2 - Developing'
+      - '1 - Beginning'
+      - Not applicable (written project)
+      required: false
+    - id: 11
+      name: key_strengths
+      label: Key Strengths
+      hint: Describe the two or three strongest aspects of this project.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: priority_improvement
+      label: Priority Improvement
+      hint: Name the single change that would most improve this student's next project.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: overall_comments
+      label: Overall Comments
+      hint: Any further feedback, context, or encouragement for the student.
       type: text
       options: []
       required: false
-    - id: 7
-      name: rubric_score
-      label: rubric_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: rubric_score_range
-      label: rubric_score_range
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: rubric_weightage
-      label: rubric_weightage
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: rubric_weightage_range
-      label: rubric_weightage_range
-      hint: null
-      type: number
-      options: []
-      required: false
+    - id: 14
+      name: overall_recommendation
+      label: Overall Recommendation
+      hint: Where does this project land against the assignment expectations overall?
+      type: select_one
+      options:
+      - Exceeds expectations
+      - Meets expectations
+      - Approaching expectations
+      - Does not yet meet expectations
+      required: true

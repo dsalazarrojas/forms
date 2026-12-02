@@ -1,40 +1,37 @@
-# mental_health_service_assessment_form - Help Guide
+# Mental Health Service Needs Assessment - Help Guide
+
 ## Purpose
-The mental_health_service_assessment_form is a tool to assess an individual's mental health, their mental status and their needs. This form should only be filled by mental health professionals or authorized users.
+This form is for mental health professionals to record a structured needs assessment for a client at intake or when services change. It captures the client's identity, current presenting concerns, overall mental status, recommended services, and the frequency and duration of treatment planned. It also records treatment goals, service history, and the follow-up plan so the care team can track the assessment outcome and reassess progress.
 
 ## How To Complete This Form
-Before filling out this form, please ensure you understand the context and purpose of each question. The form is divided into several sections, each with its own set of questions. You can complete the form in a step-by-step manner, filling out one section at a time.
+1. Enter the client's name and reference number, along with your name and role, and the assessment date.
+2. Summarize the client's current concerns in the Presenting Concerns field.
+3. Select the descriptor that best matches the client's overall mental status.
+4. Select the services you recommend and how often and how long the client should receive them.
+5. Record the treatment goals you agree on, plus any relevant service history and support system.
+6. Finish with the reassessment frequency, follow-up plan, and any additional clinician notes.
 
 ## Field-by-Field Explanation
+* **Client Name** (`client_name`, `text`, required): Full name of the client being assessed.
+* **Client Reference Number** (`client_reference`, `text`, required): The client's unique reference or ID used by your organization.
+* **Assessor Name** (`assessor_name`, `text`, required): Name of the professional completing this assessment.
+* **Assessor Role** (`assessor_role`, `text`, required): Your role or license type, such as psychologist, social worker, or counselor.
+* **Assessment Date** (`assessment_date`, `date`, required): The date the assessment is completed.
+* **Presenting Concerns** (`presenting_concerns`, `text`, required): A summary of the client's current concerns, symptoms, or reasons for seeking services.
+* **Overall Mental Status** (`mental_status`, `select_one`, required): The descriptor that best reflects the client's current presentation.
+* **Recommended Services** (`recommended_services`, `select_multiple`, required): All services recommended for this client.
+* **Service Frequency** (`service_frequency`, `select_one`, required): How often the client should receive services.
+* **Expected Service Duration** (`service_duration`, `select_one`, required): The expected length of the treatment period.
+* **Treatment Goals** (`treatment_goals`, `text`, required): The goals the client and clinician agree on for treatment.
+* **Service History** (`service_history`, `text`, optional): Any relevant prior mental health services the client has received.
+* **Support System** (`support_system`, `text`, optional): Family, community, or other supports available to the client.
+* **Reassessment Frequency** (`assessment_frequency`, `select_one`, optional): How often the client's progress should be reassessed.
+* **Follow-Up Plan** (`follow_up_plan`, `text`, optional): The planned next steps after this assessment.
+* **Clinician Notes** (`clinician_notes`, `text`, optional): Additional observations or recommendations not captured above.
 
-* **Client Information** (`client_info`, `text`, required: false): This section is for you to provide any additional information about the client, if necessary.
-* **Mental Status** (`mental_status`, `select_one`, required: true): Please select the mental status of the client from the options provided.
-* **Treatment Goals** (`treatment_goals`, `text`, required: false): Describe the goals of the treatment for the client.
-* **Service History** (`service_history`, `text`, required: false): Provide any relevant information about the client's service history.
-* **Mental Health Professional** (`mental_health_professional`, `select_multiple`, required: true): Please select all the mental health professionals involved in the client's treatment.
-* **Mental Health Service** (`mental_health_service`, `select_one`, required: true): Please select the type of mental health service required by the client.
-* **Service Frequency** (`service_frequency`, `select_one`, required: true): Choose how often the client receives mental health services.
-* **Service Duration** (`service_duration`, `select_one`, required: true): Choose the duration of the mental health services required.
-* **Treament Goals 2** (`treatment_goals_2`, `select_multiple`, required: false): This field is not required but can be used to add extra information about the client's goals.
-* **Assessment Form** (`assessment_form`, `text`, required: false): This field is not required and is meant to be used as a space to fill in any additional comments or information.
-* **Client Goals** (`client_goals`, `text`, required: false): This field is not required and can be used to add extra information about the client's goals.
-* **Assessment Frequency** (`assessment_frequency`, `select_one`, required: true): Choose how often the client's mental health is assessed.
-* **Assessment Duration** (`assessment_duration`, `select_one`, required: true): Choose the duration of the mental health assessment.
-* **Follow-up Plan** (`follow_up_plan`, `text`, required: false): This field is for you to describe the follow-up plan for the client.
-* **Mental Status 2** (`mental_status_2`, `select_one`, required: true): Please select the current mental status of the client.
-* **Service Type** (`service_type`, `select_one`, required: true): Please select the type of mental health service required by the client.
-* **Mental Health Service 2** (`mental_health_service_2`, `select_multiple`, required: false): This field is not required but can be used to add extra information about the mental health services.
-* **Treatment Plan** (`treatment_plan`, `text`, required: false): This field is not required and can be used to add extra information about the treatment plan.
-* **Treatment Plan 2** (`treatment_plan_2`, `text`, required: false): This field is not required and can be used to add extra information about the treatment plan.
-* **Mental Status 2** (`mental_status_2`, `select_one`, required: true): Please select the current mental status of the client.
-* **Assessment Form 2** (`assessment_form_2`, `select_one`, required: true): Please select the assessment form used for the client.
-* **Service Frequency 2** (`service_frequency_2`, `select_one`, required: true): Please select the frequency of the mental health service.
-* **Mental Health Service 2** (`mental_health_service_2`, `select_multiple`, required: false): This field is not required but can be used to add extra information about the mental health services.
-* **Assessment Frequency 2** (`assessment_frequency_2`, `select_one`, required: true): Please select the frequency of the mental health assessment.
-* **Service Duration 2** (`service_duration_2`, `select_one`, required: true): Please select the duration of the mental health service.
-
-## Tips
-* Please answer all questions truthfully and accurately.
-* If you are unsure about any question, please consult with a mental health professional.
-* The form is for internal use only and should not be shared with anyone else.
-* Please fill out the form in a step-by-step manner, completing one section at a time.
+## Before publishing
+- This is a record-keeping and care-coordination tool, not a diagnostic instrument. It does not diagnose, and it does not prove or certify any treatment plan or level of care. Only qualified professionals should make clinical decisions from it.
+- If this form collects health information, you are likely subject to privacy and data-protection rules that apply in your jurisdiction (such as HIPAA in the United States). Confirm the form, its storage, and its access controls meet those requirements before collecting client data, and never ask for or store more identifying detail than you need.
+- Make sure the person completing the form understands that responses may be shared with the care team. Keep clinician notes separate from anything shared directly with the client if your workflow requires it.
+- Do not present the form as offering emergency mental health support. If a client is in crisis, route them to emergency services or a crisis line instead of relying on this form.
+- Decide who may submit and who may view responses before going live, and review completed assessments promptly.

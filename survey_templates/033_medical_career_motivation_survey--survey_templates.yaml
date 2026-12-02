@@ -4,242 +4,144 @@ inputSchema:
     title: Medical Career Motivation Survey
     pages:
     - id: 1
-      name: medical_career_influence
-      label: What motivated you to pursue a career in medicine
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: primary_education
-      label: What level of education did you complete or are you currently completing
-      hint: null
+      name: current_role
+      label: Current Role
+      hint: Select the role that best describes what you do in medicine today.
       type: select_one
       options:
-      - None
-      - High School
-      - Undergraduate
-      - Master's
-      - PhD
+      - Physician
+      - Resident or fellow
+      - Medical student
+      - Nurse
+      - Researcher
+      - Administrator
+      - Other
+      required: true
+    - id: 2
+      name: career_stage
+      label: Career Stage
+      hint: Select where you are in your medical career.
+      type: select_one
+      options:
+      - Student
+      - Early career
+      - Mid career
+      - Late career
+      - Retired
       required: false
     - id: 3
-      name: family_background
-      label: What kind of family background do you have?
-      hint: null
+      name: motivation_factors
+      label: What Motivated You to Pursue a Career in Medicine?
+      hint: Select all the reasons that influenced your decision to enter medicine.
       type: select_multiple
       options:
-      - None
-      - Biological
-      - Adoptive
-      - Foster
+      - Personal interest in science
+      - Desire to help others
+      - Family influence
+      - Financial stability
+      - Prestige
       - Other
-      required: false
+      required: true
     - id: 4
-      name: career_challenge
-      label: What are some of the biggest challenges you face in your career?
-      hint: null
+      name: strongest_motivation
+      label: What Was Your Strongest Motivation?
+      hint: Describe the single reason that most drove your decision to pursue medicine.
       type: text
       options: []
       required: false
     - id: 5
-      name: role_model
-      label: What role models do you have in your career?
-      hint: null
-      type: select_multiple
+      name: education_level
+      label: Highest Level of Education Completed
+      hint: Select the highest degree you have earned so far.
+      type: select_one
       options:
-      - None
-      - Physician
-      - Researcher
-      - Teacher
+      - High school
+      - Bachelor's degree
+      - Master's degree
+      - Medical degree
+      - PhD
       - Other
       required: false
     - id: 6
-      name: career_pursuit
-      label: Why do you pursue a career in medicine?
-      hint: null
-      type: select_one
+      name: key_influences
+      label: Who or What Influenced Your Career Choice?
+      hint: Select all the people or experiences that influenced your career choice.
+      type: select_multiple
       options:
-      - None
-      - Personal Interest
-      - Family Obligation
-      - Financial
-      - Social Impact
+      - A physician mentor
+      - A family member
+      - Personal experience with illness
+      - A teacher
+      - Books or media
       - Other
       required: false
     - id: 7
-      name: job_satisfaction
-      label: What job satisfaction do you have with your career in medicine?
-      hint: null
+      name: career_challenges
+      label: What Are the Biggest Challenges You Face in Your Career?
+      hint: Select all the challenges that most affect your work.
       type: select_multiple
       options:
-      - None
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
-      required: false
+      - Work-life balance
+      - Workload and hours
+      - Financial pressure
+      - Bureaucracy
+      - Emotional strain
+      - Career progression
+      - Other
+      required: true
     - id: 8
-      name: medical_field
-      label: In which field of medicine do you work?
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Primary Care
-      - Specialty Care
-      - Other
-      required: false
-    - id: 9
-      name: job_security
-      label: What kind of job security do you feel in your career?
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Very Secure
-      - Somewhat Secure
-      - Somewhat Insecure
-      - Very Insecure
-      required: false
-    - id: 10
-      name: education_influences
-      label: What are the most important factors influencing your decision to pursue
-        a medical career?
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Personal Interest
-      - Family Obligation
-      - Financial
-      - Social Impact
-      - Other
-      required: false
-    - id: 11
-      name: work_life_balance
-      label: What do you think is the most challenging part of working in medicine?
-      hint: null
+      name: biggest_challenge_detail
+      label: Describe Your Biggest Challenge
+      hint: Briefly describe the challenge that affects you most, if you would like to share it.
       type: text
       options: []
       required: false
+    - id: 9
+      name: career_satisfaction
+      label: How Satisfied Are You With Your Career in Medicine?
+      hint: Select the answer that best reflects your overall satisfaction.
+      type: select_one
+      options:
+      - Very satisfied
+      - Somewhat satisfied
+      - Neither satisfied nor dissatisfied
+      - Somewhat dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 10
+      name: job_security
+      label: How Secure Do You Feel in Your Current Role?
+      hint: Select how secure you feel about your position and prospects.
+      type: select_one
+      options:
+      - Very secure
+      - Somewhat secure
+      - Somewhat insecure
+      - Very insecure
+      required: false
+    - id: 11
+      name: growth_areas
+      label: Which Areas Would You Like to Grow In?
+      hint: Select all the areas where you want to develop your career.
+      type: select_multiple
+      options:
+      - Clinical skills
+      - Research
+      - Teaching
+      - Leadership or administration
+      - Other
+      required: false
     - id: 12
-      name: career_growth
-      label: What do you think are some areas where you would like to grow in your
-        career?
-      hint: null
+      name: satisfaction_improvements
+      label: What Would Most Improve Your Job Satisfaction?
+      hint: Describe one or two changes that would most improve your satisfaction at work.
       type: text
       options: []
       required: false
     - id: 13
-      name: job_satisfaction_growth
-      label: What areas would you like to see growth in your career?
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Clinical
-      - Teaching
-      - Research
-      - Administration
-      required: false
-    - id: 14
-      name: job_satisfaction_growth_2
-      label: What job satisfaction do you have with growth opportunities in your career?
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
-      required: false
-    - id: 15
-      name: role_models
-      label: Who is your role model in your career?
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Physician
-      - Researcher
-      - Teacher
-      - Other
-      required: false
-    - id: 16
-      name: career_satisfaction
-      label: How satisfied are you with your career in medicine?
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
-      required: false
-    - id: 17
-      name: job_satisfaction
-      label: How satisfied are you with job aspects of your career in medicine?
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
-      required: false
-    - id: 18
-      name: role_model
-      label: Who is your role model in medicine?
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other thoughts about motivation, challenges, or satisfaction in your medical career.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: job_security_2
-      label: What kind of job security do you feel in medicine?
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Very Secure
-      - Somewhat Secure
-      - Somewhat Insecure
-      - Very Insecure
-      required: false
-    - id: 20
-      name: education_influences_2
-      label: What are the most important factors influencing your education in medicine?
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Personal Interest
-      - Family Obligation
-      - Financial
-      - Social Impact
-      - Other
-      required: false
-    - id: 21
-      name: work_life_balance_2
-      label: What do you think is the most challenging part of your work life balance
-        in medicine?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: career_pursuit_2
-      label: What do you pursue in your career in medicine?
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Personal Interest
-      - Family Obligation
-      - Financial
-      - Social Impact
-      - Other
       required: false

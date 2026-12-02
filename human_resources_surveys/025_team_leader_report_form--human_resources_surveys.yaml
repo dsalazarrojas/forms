@@ -5,53 +5,53 @@ inputSchema:
     pages:
     - id: 1
       name: team_leader_report_form_page_1
-      label: team_leader_report
-      hint: null
+      label: Team Leader Report
+      hint: Use this form to submit the team leader's regular report on the team's current status and any updates the HR team should know about.
       type: note
       options: []
       required: false
     - id: 2
       name: team_leader_name
-      label: team_leader_name
-      hint: null
+      label: Team Leader Name
+      hint: Enter the full name of the team leader submitting this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: team_leader_email
-      label: team_leader_email
-      hint: null
+      label: Team Leader Email
+      hint: Enter the team leader's work email address so HR can confirm the report was received.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: team_leader_phone
-      label: team_leader_phone
-      hint: null
+      label: Team Leader Phone
+      hint: Enter a phone number where the team leader can be reached if follow-up is needed.
       type: text
       options: []
       required: false
     - id: 5
       name: team_leader_report_comments
-      label: team_leader_report_comments
-      hint: null
+      label: Report Comments
+      hint: Summarize the team's progress, any issues since the last report, and anything else HR should know.
       type: text
       options: []
       required: false
     - id: 6
       name: team_leader_report_status
-      label: team_leader_report_status
-      hint: null
+      label: Team Status
+      hint: "Select the current status of the team: Active, Not Active, or Unknown."
       type: select_one
       options:
       - Active
       - Not Active
       - Unknown
-      required: false
+      required: true
     - id: 7
       name: team_leader_report_progress
-      label: team_leader_report_progress
-      hint: null
+      label: Report Period Date
+      hint: Select the date this report covers or the date the team's status was last confirmed.
       type: date
       options: []
       required: false

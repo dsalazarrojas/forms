@@ -1,31 +1,36 @@
 # Maladministration Reporting Form - Help Guide
+
 ## Purpose
-This form is designed to allow users to report incidents or complaints in a structured and standardized way, helping to streamline the reporting process and facilitate effective communication.
+
+This form lets a member of the public report suspected maladministration by a public body, office, or official. The oversight body uses it to receive the report, understand what happened, and decide how to respond under its complaint-handling process. The form collects the reporter's contact details (optional), the person or department involved, the date, time and location of the incident, a detailed description, and the outcome the reporter is seeking.
 
 ## How To Complete This Form
-1. To complete this form, simply follow these steps:
-   - Read through the form carefully.
-   - Fill out each field as instructed.
-   - Make sure to complete all required fields.
-   - Review your form before submission to ensure accuracy.
+
+1. Enter your name, email, and phone if you want us to be able to contact you. You can leave them blank to report anonymously.
+2. Tell us your relationship to the matter and name the person, office, or department involved.
+3. Give the date, time, and location of the incident if you know them.
+4. Describe what happened in detail, including who was involved and what was said or done.
+5. Explain the impact on you or others and what outcome you would like.
+6. Say whether you have reported this before, add any supporting information, and confirm whether we may contact you, then submit.
 
 ## Field-by-Field Explanation
 
-* **incident_type** (select_one): Choose the type of incident or complaint you are reporting (e.g., Incident Report, Complaint Form).
-* **location** (text): Enter a brief description of the location where the incident occurred.
-* **incident_description** (text): Provide details about the incident or complaint, including what happened, when, and why.
-* **report_date** (date): Enter the date you are reporting the incident or complaint.
-* **incident_time** (time): Enter the time of the incident or complaint.
-* **reporter** (text): Enter your name or ID number.
-* **email** (email): Enter your email address for follow-up contact.
-* **reporting_status** (select_one): Choose the status of your report (e.g., New Report, In Review, Approved, Rejected).
-* **incident_status** (select_one): Choose the status of the incident (e.g., Active, Inactive).
-* **location_2** (text): Enter a brief description of the location where the incident occurred (if different from previous field).
-* **comments** (text): Provide any additional comments or details about the incident or complaint.
-* **submitted_by** (text): Enter your name or ID number (if different from previous field).
-* **submitted** (date): Enter the date you submitted the report.
-* **submit_time** (time): Enter the time you submitted the report.
-* **report_id** (text): Enter a unique identifier for your report (if provided by the system).
-* **report_status** (select_one): Choose the status of your report (e.g., Open, Closed).
+* **Your Name**: Optional; who is making the report. Leaving it blank submits an anonymous report.
+* **Your Relationship to the Matter**: How you are connected to the issue (affected person, reporter on behalf of someone else, witness, or prefer not to say).
+* **Email Address**: Optional; used only if you want updates by email.
+* **Phone Number**: Optional; used only if you choose to be contacted.
+* **Person or Office Involved**: The person or office you believe acted improperly.
+* **Department or Agency Involved**: The department or public body you believe is responsible.
+* **Date of the Incident**: When the conduct took place.
+* **Time of the Incident**: The time of day it happened, if known.
+* **Location**: Where the incident occurred.
+* **What Happened?**: A detailed account of the incident, including who was involved and what was said or done.
+* **Impact or Harm**: How the situation affected you or others.
+* **Desired Outcome**: What you would like to happen as a result.
+* **Have You Reported This Before?**: Whether you have already raised this matter elsewhere.
+* **Supporting Information**: Reference numbers, emails, dates, or documents that support the report.
+* **May We Contact You?**: Confirms whether staff may contact you for follow-up.
 
-Note: The fields with similar labels have been merged and explained together to avoid duplication.
+## Before Publishing
+
+Maladministration reports can contain allegations about individuals and sensitive personal data, so keep submissions confidential and make sure they are handled under your complaint-handling and data-protection policies. Because the name and email fields are optional, this form supports anonymous reporting; confirm your process can act on anonymous reports and be honest with reporters that a lack of contact details may limit follow-up. This form is complaint intake only; it does not constitute legal advice, and filing it does not guarantee that a formal investigation will be opened or that a particular outcome will follow. Where a report names an individual, ensure your procedure covers referrals to disciplinary or legal channels as appropriate.

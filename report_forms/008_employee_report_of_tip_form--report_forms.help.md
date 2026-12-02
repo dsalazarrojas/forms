@@ -1,39 +1,19 @@
-# Employee Report Of Tip Form - Help Guide
 ## Purpose
-This form is used to collect information from employees about their work shifts, including tips earned. The information collected will be used for internal purposes such as payroll or accounting.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+Employees use this form to report the tips they earned on a shift so payroll or accounting can record the amounts accurately. It is an internal record used for payroll and bookkeeping. It collects your name and employee ID, the shift you worked, the source and total amount of tips, and your confirmation that the reported amount is accurate.
 
-1. Enter your **employee ID** to identify you as the employee reporting your tips.
-2. Enter the **date** you worked the shift.
-3. Enter your **name** as it appears on your employee records.
-4. Enter the **total tips** you earned for the shift.
-5. For the shift where you earned tips, select the **tip type** (e.g. food, beverage, etc.).
-6. Enter the **shift start time** when your shift began.
-7. Enter the **shift end time** when your shift ended.
-8. Enter the **tip status** (e.g. approved, pending, etc.).
+## How to fill out this form
 
-## Field-by-Field Explanation
+- **Full Name** — Enter your name as it appears on your employee records.
+- **Employee ID** — Enter your employee ID from your badge or pay stub.
+- **Date Worked** — Enter the date you worked the shift.
+- **Shift Start Time** — Enter the time your shift began.
+- **Shift End Time** — Enter the time your shift ended.
+- **Tip Source** — Select how the tips were received during this shift, such as cash or card.
+- **Total Tips Earned** — Enter the total tip amount for the shift in dollars, for example 45.50.
+- **Notes** — Optional. Add any details that help explain the tip total, such as a pooled-tip arrangement.
+- **I Confirm the Reported Amount Is Accurate** — Select Yes to confirm the amount is accurate; the form cannot be submitted with a No answer.
 
-* **employee_id** (Text, Optional):
-	+ This field is used to identify you as the employee reporting your tips.
-* **date** (Text, Optional):
-	+ This field is used to record the date you worked the shift.
-* **employee_name** (Text, Optional):
-	+ This field is used to record your name as it appears on your employee records.
-* **total_tips** (Text, Optional):
-	+ This field is used to record the total tips you earned for the shift.
-* **tip_type** (Text, Optional):
-	+ This field is used to select the type of tip (e.g. food, beverage, etc.) you earned.
-* **shift_start** (Text, Optional):
-	+ This field is used to record the start time of your shift.
-* **shift_end** (Text, Optional):
-	+ This field is used to record the end time of your shift.
-* **tip_status** (Text, Optional):
-	+ This field is used to select the status of your tip (e.g. approved, pending, etc.).
+## Before publishing
 
-## Tips
-
-* Make sure to fill out the form completely and accurately to ensure that your information is recorded correctly.
-* If you have any questions or concerns, please contact your supervisor or HR representative.
+This form is for internal tip record-keeping, not a substitute for tax filings or your employer's formal payroll process. Tip-reporting requirements vary by jurisdiction, so confirm with your payroll or accounting team which amounts must be reported and how. Keep the responses stored securely and reconcile them against payroll records, and instruct employees that the reported amount must match their own records for the shift.

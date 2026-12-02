@@ -5,85 +5,85 @@ inputSchema:
     pages:
     - id: 1
       name: consent_header
-      label: -- Building Inspection Entry Consent --
-      hint: Authorization for building inspection access
+      label: Building Inspection Entry Consent
+      hint: Use this form to authorize access to a property for a scheduled building inspection.
       type: note
       options: []
       required: false
     - id: 2
       name: property_owner_name
       label: Property owner or landlord name
-      hint: null
+      hint: The name of the property owner or landlord granting access.
       type: text
       options: []
       required: true
     - id: 3
       name: property_address
       label: Property address
-      hint: null
+      hint: The full address of the property to be inspected.
       type: text
       options: []
       required: true
     - id: 4
       name: property_unit
       label: Unit number or apartment (if applicable)
-      hint: null
+      hint: The unit or apartment number, if the property is a multi-unit building.
       type: text
       options: []
       required: false
     - id: 5
       name: owner_email
       label: Email address
-      hint: null
+      hint: The property owner or landlord's email for inspection correspondence.
       type: email
       options: []
       required: true
     - id: 6
       name: owner_phone
       label: Phone number
-      hint: null
+      hint: The property owner or landlord's phone number.
       type: text
       options: []
       required: true
     - id: 7
       name: tenant_info
-      label: -- Tenant Information (if applicable) --
-      hint: null
+      label: Tenant Information (if applicable)
+      hint: Details about a tenant if one occupies the property.
       type: note
       options: []
       required: false
     - id: 8
       name: tenant_name
       label: Tenant name
-      hint: null
+      hint: The name of the tenant occupying the property, if applicable.
       type: text
       options: []
       required: false
     - id: 9
       name: tenant_contact
       label: Tenant contact information
-      hint: null
+      hint: The tenant's email address, if applicable.
       type: email
       options: []
       required: false
     - id: 10
       name: tenant_phone
       label: Tenant phone number
-      hint: null
+      hint: The tenant's phone number, if applicable.
       type: text
       options: []
       required: false
     - id: 11
       name: inspection_details
-      label: -- Inspection Details --
-      hint: null
+      label: Inspection Details
+      hint: What type of inspection is being performed and why.
       type: note
       options: []
       required: false
     - id: 12
       name: inspection_type
       label: Type of inspection
-      hint: null
+      hint: Select the kind of inspection that will take place.
       type: select_one
       options:
       - Routine maintenance inspection
@@ -100,77 +100,77 @@ inputSchema:
     - id: 13
       name: inspection_purpose
       label: Purpose of inspection
-      hint: null
+      hint: Describe why this inspection is being conducted.
       type: text
       options: []
       required: true
     - id: 14
       name: inspector_info
-      label: -- Inspector Information --
-      hint: null
+      label: Inspector Information
+      hint: Details about the person or company performing the inspection.
       type: note
       options: []
       required: false
     - id: 15
       name: inspector_name
       label: Inspector or inspection company name
-      hint: null
+      hint: The name of the inspector or the company performing the inspection.
       type: text
       options: []
       required: true
     - id: 16
       name: inspector_email
       label: Inspector email
-      hint: null
+      hint: The inspector's email address.
       type: email
       options: []
       required: true
     - id: 17
       name: inspector_phone
       label: Inspector phone number
-      hint: null
+      hint: The inspector's phone number.
       type: text
       options: []
       required: true
     - id: 18
       name: inspection_company
       label: Inspection company (if applicable)
-      hint: null
+      hint: The name of the inspection company, if different from the inspector.
       type: text
       options: []
       required: false
     - id: 19
       name: inspector_credentials
       label: Inspector license or credentials
-      hint: null
+      hint: The inspector's license number or credentials, if applicable.
       type: text
       options: []
       required: false
     - id: 20
       name: scheduling
-      label: -- Inspection Scheduling --
-      hint: null
+      label: Inspection Scheduling
+      hint: When the inspection is requested to take place.
       type: note
       options: []
       required: false
     - id: 21
       name: requested_date
       label: Requested inspection date
-      hint: null
+      hint: The date the inspection is requested.
       type: date
       options: []
       required: true
     - id: 22
       name: requested_time
       label: Requested inspection time
-      hint: null
+      hint: The time the inspection is requested.
       type: time
       options: []
       required: true
     - id: 23
       name: time_window
       label: Preferred time window
-      hint: null
+      hint: The time of day that works best for the inspection.
       type: select_one
       options:
       - Early morning (6am-9am)
@@ -182,7 +182,7 @@ inputSchema:
     - id: 24
       name: estimated_duration
       label: Estimated inspection duration
-      hint: null
+      hint: How long the inspection is expected to take.
       type: select_one
       options:
       - Under 30 minutes
@@ -194,15 +194,15 @@ inputSchema:
       required: false
     - id: 25
       name: access_arrangements
-      label: -- Access Arrangements --
-      hint: null
+      label: Access Arrangements
+      hint: How the inspector will get into the property.
       type: note
       options: []
       required: false
     - id: 26
       name: key_access
       label: How will inspector access the property?
-      hint: null
+      hint: Select the arrangement for the inspector to gain entry.
       type: select_one
       options:
       - Key provided
@@ -214,7 +214,7 @@ inputSchema:
     - id: 27
       name: required_presence
       label: Property owner/tenant presence required
-      hint: null
+      hint: Whether the owner or tenant needs to be present during the inspection.
       type: select_one
       options:
       - Yes, owner/tenant must be present
@@ -225,14 +225,14 @@ inputSchema:
     - id: 28
       name: access_restrictions
       label: Restricted areas or access limitations
-      hint: Off-limits areas, locked rooms, etc.
+      hint: Note any off-limits areas, locked rooms, or access limitations.
       type: text
       options: []
       required: false
     - id: 29
       name: pet_information
       label: Pets present on property
-      hint: null
+      hint: Whether pets are on the property and how they will be handled.
       type: select_one
       options:
       - Yes - Pets present
@@ -241,15 +241,15 @@ inputSchema:
       required: false
     - id: 30
       name: security_info
-      label: -- Security and Safety --
-      hint: null
+      label: Security and Safety
+      hint: Security systems and hazards the inspector should know about.
       type: note
       options: []
       required: false
     - id: 31
       name: security_system
       label: Security system present
-      hint: null
+      hint: Whether a security system is present and how it will be handled.
       type: select_one
       options:
       - Yes - Code will be provided
@@ -259,7 +259,7 @@ inputSchema:
     - id: 32
       name: hazardous_materials
       label: Hazardous materials or special hazards
-      hint: Mold, asbestos, etc.
+      hint: Note any known hazards, such as mold or asbestos.
       type: select_one
       options:
       - None known
@@ -272,25 +272,25 @@ inputSchema:
     - id: 33
       name: liability_coverage
       label: Inspector liability insurance
-      hint: null
+      hint: Whether the inspector has liability insurance coverage.
       type: select_one
       options:
       - Yes, proof provided
       - Yes, on file
-      - 'False'
+      - 'No'
       - Unknown
       required: false
     - id: 34
       name: consent_authorization
-      label: -- Consent and Authorization --
-      hint: null
+      label: Consent and Authorization
+      hint: Confirm your authorization for the inspection and related documentation.
       type: note
       options: []
       required: false
     - id: 35
       name: inspection_authorization
       label: I authorize the inspection to proceed
-      hint: null
+      hint: Select whether you authorize the inspection to proceed.
       type: select_one
       options:
       - Yes, authorized
@@ -300,7 +300,7 @@ inputSchema:
     - id: 36
       name: photography_consent
       label: Photo/video documentation authorization
-      hint: null
+      hint: Select whether photos or video may be taken during the inspection.
       type: select_one
       options:
       - Yes, authorized
@@ -310,7 +310,7 @@ inputSchema:
     - id: 37
       name: report_distribution
       label: Report distribution consent
-      hint: null
+      hint: Select who is authorized to receive the inspection report.
       type: select_one
       options:
       - Authorized to share with stated parties
@@ -320,16 +320,16 @@ inputSchema:
     - id: 38
       name: liability_acknowledgment
       label: I acknowledge property access and assume responsibility
-      hint: null
+      hint: Confirm you acknowledge the property access and any associated responsibilities.
       type: select_one
       options:
       - Yes, acknowledged
-      - 'False'
+      - 'No'
       required: true
     - id: 39
       name: additional_info
       label: Additional information or special requests
-      hint: null
+      hint: Any other information or special requests for the inspection.
       type: text
       options: []
       required: false

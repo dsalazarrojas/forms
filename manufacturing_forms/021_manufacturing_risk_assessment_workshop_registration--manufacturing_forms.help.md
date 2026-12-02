@@ -1,57 +1,28 @@
 # Manufacturing Risk Assessment Workshop Registration - Help Guide
 ## Purpose
-The form is designed to collect data for a Manufacturing Risk Assessment Workshop Registration. This data will help the organizers of the workshop to tailor the content and schedule according to the needs and interests of the participants.
+This form registers manufacturing professionals for a risk assessment workshop covering hazard identification and workplace risk controls. Organizers use it to collect attendee contact details, company information, and session preferences so they can plan capacity and tailor the content. The form collects the participant's name, email, company, job title, phone, preferred session, topics of interest, and any dietary needs or questions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-- Select your session choices by checking the boxes for the relevant options.
-- Provide your attendee details in the text field.
-- Select your risk level from the options provided.
-- Choose your session type.
-- Enter the date and time for the workshop (if applicable).
-- Add any additional notes if needed.
-- Select your additional session choices.
-- Choose your training provider(s).
-- Select your training type.
-- Identify risk factors relevant to you.
-- Select the workshop date and time (if applicable).
-- Choose your attendees.
-- Select the workshop type.
-- Add risk comments if needed.
-- Add additional training provider(s).
-- Add workshop comments if needed.
-- Identify additional risk factors.
-- Add additional attendees.
+
+1. Enter your full name in the "Full Name" field.
+2. Enter your work email in the "Email Address" field.
+3. Enter your company name in the "Company Name" field.
+4. (Optional) Enter your job title and phone number.
+5. Select your preferred session in the "Preferred Workshop Session" field.
+6. (Optional) Select the topics you most want to cover in the "Topics of Interest" field.
+7. (Optional) Add dietary requirements and any comments or questions, then submit.
 
 ## Field-by-Field Explanation
-- **Session Choices** (Select Multiple): Choose the sessions you are interested in attending by checking the boxes for the relevant options.
-  - Option 1: Select this to attend the first session.
-  - Option 2: Select this to attend the second session.
-  - Option 3: Select this to attend the third session.
-- **Attendee Details** (Text): Provide your name, company, and job title to help us get a better understanding of your background and interests.
-- **Risk Level** (Select One): Select your risk level as:
-  - Low: You have minimal risk exposure.
-  - Medium: You have moderate risk exposure.
-  - High: You have significant risk exposure.
-- **Session Type** (Select One): Choose the type of session that suits your needs.
-- **Date** (Date): Enter the date you would like to attend the workshop.
-- **Time** (Time): Enter the time you would like to attend the workshop.
-- **Note** (Note): Add any additional comments or notes about your interests or requirements.
-- **Additional Session Choices** (Select Multiple): Choose any additional sessions you would like to attend.
-- **Training Provider** (Select Multiple): Select the training provider(s) you would like to attend.
-- **Training Type** (Select One): Choose the type of training you would like to receive.
-- **Risk Factors** (Select Multiple): Identify the risk factors relevant to you.
-- **Workshop Date** (Date): Enter the date of the workshop.
-- **Workshop Time** (Time): Enter the time of the workshop.
-- **Attendees** (Select Multiple): Select the attendees you would like to attend with.
-- **Workshop Type** (Select One): Choose the type of workshop that suits your needs.
-- **Risk Comments** (Note): Add any risk comments or concerns.
-- **Additional Attendees** (Select Multiple): Identify any additional attendees you would like to invite.
-- **Training Location** (Select One): Choose the location of the training.
-- **Risk Comments** (Note): Add any additional risk comments or concerns.
-- **Additional Training Provider** (Select Multiple): Select any additional training provider(s).
-- **Workshop Comments** (Note): Add any comments about the workshop.
-- **Additional Risk Factors** (Select Multiple): Identify any additional risk factors.
-- **Additional Attendees** (Select Multiple): Identify any additional attendees you would like to invite.
-- **Additional Training Type** (Select One): Choose the additional type of training you would like to receive.
-- **Additional Risk Comments** (Note): Add any additional risk comments or concerns.
+
+* **Full Name** (`full_name`, text, required): Your name as it should appear on the registration.
+* **Email Address** (`email`, email, required): Your work email for registration confirmation.
+* **Company Name** (`company_name`, text, required): The company you work for.
+* **Job Title** (`job_title`, text, optional): Your role, such as safety coordinator or plant manager.
+* **Phone Number** (`phone`, text, optional): A phone number for urgent contact.
+* **Preferred Workshop Session** (`preferred_session`, select_one, required): The session you plan to attend.
+* **Topics of Interest** (`topics_of_interest`, select_multiple, optional): The risk assessment topics you most want to cover.
+* **Dietary Requirements** (`dietary_requirements`, text, optional): Any dietary needs if meals are provided.
+* **Comments or Questions** (`comments`, note, optional): Anything else the organizers should know.
+
+## Before Publishing
+State the workshop date, location, and cost (if any) in your invitation before asking people to register. Confirm the venue capacity and session room sizes so you do not overbook a session, and decide whether a waitlist is needed if a session fills. Tell registrants how confirmations will be sent and when to expect them. If the workshop covers regulatory topics, do not claim that attending makes a participant certified or compliant; describe it as training, not certification.

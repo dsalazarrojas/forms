@@ -1,55 +1,55 @@
-# professor_recommendation_form - Help Guide
+# Professor Recommendation Form - Help Guide
 
 ## Purpose
-This form is designed to collect information from professors who wish to recommend students for academic or professional opportunities. It is a crucial step in the evaluation process, providing valuable insights and recommendations from educators who have worked with the student.
+
+The Professor Recommendation Form collects a written letter of recommendation from a professor, advisor, or mentor who knows a student applying for an academic or professional opportunity. The professor uses this form to confirm the student's identity, describe their relationship to the student, and submit an honest evaluation of the student's strengths and fit. This form gathers the student's name and ID, the recommending professor's contact details, the written recommendation, and optional co-submitter verification information.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
+Complete this form after a student you feel you can genuinely recommend has asked you to write for them. You will describe your relationship to the student and write the recommendation based on your own experience teaching, advising, or supervising them.
 
-*   Ensure you have all necessary information and supporting documentation before starting.
-*   Fill in the student's name as it appears on their university ID or passport.
-*   Enter the student's ID number as it appears on their university ID or other official documents.
-*   Describe your relationship to the student (e.g., professor, advisor, mentor).
-*   Enter the date of your evaluation, if applicable. This is optional.
-*   Write a detailed recommendation for the student, highlighting their strengths and accomplishments.
-*   If necessary, upload supporting documentation for further reference.
-*   Enter your own name and position for verification purposes.
-*   Enter your institution or organization name and department for verification purposes.
-*   Enter your title and office number for contact information purposes.
-*   Optionally, add any further comments about your evaluation or the student.
-*   Finally, acknowledge that you are submitting this form and are aware of the institution's policies regarding academic integrity.
+1. Enter the **student name** and **student ID** exactly as they appear on the student's university ID or official records.
+2. Enter your **professor name** so the recipient knows who is writing the recommendation.
+3. Describe your **relationship to the student**, such as course professor, thesis advisor, or project mentor.
+4. Set the **evaluation date** to the date you are filling out the form, if known.
+5. Write a detailed **recommendation** that highlights the student's strengths, accomplishments, and suitability for the opportunity.
+6. In **supporting document**, note any material you are attaching, such as a resume or work sample, since file uploads are handled separately from this form.
+7. Enter your **submitter name**, **email**, and (optionally) **phone**, **institution**, **department**, **position** so the recipient can verify and reach you.
+8. Add your **signature**, any **comment**, and your **acknowledgement** of the institution's reference policy.
+9. Add **co-submitter** or secondary verifier names and phones only if the program you are applying to requires verification from additional references.
 
 ## Field-by-Field Explanation
 
-*   **student name** (Student Name, Text, Required): Enter the name of the student you are recommending.
-*   **student id** (Student ID, Number, Required): Enter the ID number as it appears on their university ID or other official documents.
-*   **professor name** (Professor's Name, Text, Required): Enter your name or title as it appears on your university ID or other official documents.
-*   **relationship to student** (Relationship to Student, Text, Required): Describe your relationship to the student (e.g., professor, advisor, mentor).
-*   **evaluation date** (Evaluation Date, Date, Optional): Enter the date of your evaluation, if applicable.
-*   **recommendation** (Recommendation, Text, Required): Write a detailed recommendation for the student, highlighting their strengths and accomplishments.
-*   **supporting document** (Supporting Document, Note, Optional): If necessary, upload supporting documentation for further reference.
-*   **submitters name** (Submitter's Name, Text, Required): Enter your name for verification purposes.
-*   **submitters email** (Submitter's Email, Email, Required): Enter your email address for verification purposes.
-*   **submitters phone** (Submitter's Phone, Text, Optional): Enter your phone number for contact information purposes.
-*   **submitters institution** (Submitter's Institution, Text, Required): Enter your institution or organization name for verification purposes.
-*   **submitters department** (Submitter's Department, Text, Optional): Enter your department for verification purposes.
-*   **submitters position** (Submitter's Position, Text, Optional): Enter your job title for contact information purposes.
-*   **submits title** (Submitter's Title, Text, Optional): Enter your title or position for verification purposes.
-*   **submits office number** (Submitter's Office Number, Text, Optional): Enter your office phone number for contact information purposes.
-*   **submits signature** (Submitter's Signature, Text, Optional): Enter your signature for verification purposes.
-*   **submits comment** (Submitter's Comment, Text, Optional): Optionally, add any further comments about your evaluation or the student.
-*   **submits acknowledgement** (Submitter's Acknowledgement, Text, Optional): Optionally, acknowledge that you are submitting this form and are aware of the institution's policies.
-*   **submitter 1 name** (Submitter 1 Name, Text, Optional): Enter the name of the first co-submitter or verifier.
-*   **submitter 1 phone** (Submitter 1 Phone, Text, Optional): Enter the phone number of the first co-submitter or verifier.
-*   **submitter 2 name** (Submitter 2 Name, Text, Optional): Enter the name of the second co-submitter or verifier.
-*   **submitter 2 phone** (Submitter 2 Phone, Text, Optional): Enter the phone number of the second co-submitter or verifier.
-*   **submitter 3 name** (Submitter 3 Name, Text, Optional): Enter the name of the third co-submitter or verifier.
-*   **submitter 3 phone** (Submitter 3 Phone, Text, Optional): Enter the phone number of the third co-submitter or verifier.
+### Student Name (<span class="code">student\_name</span>):
+The student's name exactly as it appears on their university ID or passport.
 
-## Tips
+### Student ID (<span class="code">student\_id</span>):
+The ID number as listed on the student's official records.
 
-*   Please ensure that all fields are filled in accurately and thoroughly, as this information will be used to support the student's application.
-*   If you are unsure about any field, please contact the relevant authorities or department for clarification.
-*   Remember to save your draft regularly to avoid losing any progress.
-*   If you are experiencing technical difficulties, please contact our support team for assistance.
+### Professor Name (<span class="code">professor\_name</span>):
+Your full name as the person writing the recommendation.
+
+### Relationship to Student (<span class="code">relationship</span>):
+How you know the student, such as course instructor, thesis advisor, or mentor.
+
+### Evaluation Date (<span class="code">evaluation\_date</span>):
+The date the recommendation is written, in YYYY-MM-DD format.
+
+### Recommendation (<span class="code">recommendation</span>):
+Your written evaluation of the student's strengths, accomplishments, and fit.
+
+### Supporting Document (<span class="code">supporting\_document</span>):
+Note any item you are attaching, such as a transcript or portfolio, since uploads happen outside this form.
+
+### Submitter Name, Email, Phone, Institution, Department, Position, Title, Office Number (<span class="code">submitter\_*</span>):
+Your contact and affiliation details used by the recipient to verify your identity and follow up.
+
+### Submitter Signature and Acknowledgement (<span class="code">submitter\_signature</span>, <span class="code">submitter\_acknowledgement</span>):
+Your electronic confirmation that you wrote the recommendation voluntarily and complied with the institution's reference policy.
+
+### Co-Submitter Fields (<span class="code">submitter\_1\_*</span>, <span class="code">submitter\_2\_*</span>, <span class="code">submitter\_3\_*</span>):
+Optional names and phones for additional verifiers when the program accepts more than one reference.
+
+## Before publishing
+
+Confirm with the program or admissions office which fields are required standard, since some recipients need the student ID and some do not. Keep the recommendation honest and based on first-hand academic experience; never promise acceptance or imply the student will be admitted. Do not share the student's name or records with anyone without their permission, and follow your institution's rules on academic references and records privacy. Explain to your submitters whether the content is kept confidential or will be shared with the student before they submit.

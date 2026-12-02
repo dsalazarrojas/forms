@@ -1,100 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: production_script_reading_booking_form
+    title: Production Script Reading Session Booking Form
     pages:
     - id: 1
       name: project_name
-      label: Project Name
-      hint: null
+      label: Production Company or Project Name
+      hint: Name of the company or project mounting the reading (e.g. "Riverbend Theater Ensemble" or "New Works Development Lab").
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_title
-      label: Contact Title
-      hint: null
+      label: Your Role on the Production
+      hint: Your job title, such as Director, Producer, Dramaturg, or Literary Manager.
       type: text
       options: []
       required: false
     - id: 3
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Full name of the person we should reach about this booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Primary email where the booking confirmation and schedule changes will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional daytime phone in case we need to reach you quickly about room or scheduling conflicts.
       type: text
       options: []
       required: false
     - id: 6
       name: script_type
-      label: Script Type
-      hint: null
+      label: Script Format
+      hint: What kind of script will be read?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Stage Play
+      - Screenplay
+      - TV Pilot Episode
+      - Musical
+      - Audio Drama
       required: false
     - id: 7
       name: script_name
-      label: Script Name
-      hint: null
+      label: Script Title
+      hint: Title of the script to be read.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: reading_type
-      label: Reading Type
-      hint: null
+      label: Reading Format
+      hint: How should the session be staged?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Closed Table Read
+      - Staged Reading with Scripts in Hand
+      - Virtual Table Read (Video Call)
       required: false
     - id: 9
       name: booking_date
-      label: Booking Date
-      hint: null
+      label: Preferred Reading Date
+      hint: Pick your first-choice date. We confirm availability within two business days.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: reading_time
-      label: Reading Time
-      hint: null
+      label: Preferred Start Time
+      hint: Time you would like actors called to begin the reading.
       type: time
       options: []
-      required: false
+      required: true
     - id: 11
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Secondary Contact Email
+      hint: Optional additional address (stage manager, co-producer, or playwright) to copy on the confirmation.
       type: email
       options: []
       required: false
     - id: 12
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Secondary Contact Phone
+      hint: Optional phone number for a second person involved in the production.
       type: text
       options: []
       required: false
     - id: 13
       name: script_version
-      label: Script Version
-      hint: null
+      label: Draft or Version Number
+      hint: Which draft will be read, if more than one exists (e.g. "Third draft, June revision").
       type: text
       options: []
       required: false

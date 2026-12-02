@@ -4,199 +4,119 @@ inputSchema:
     title: Data Verification Checklist
     pages:
     - id: 1
-      name: data_verification_checklist
-      label: Data Verification Checklist
-      hint: null
-      type: note
+      name: verifier_name
+      label: Verifier Name
+      hint: Enter the name of the person performing the verification.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: verify_data_entry
-      label: Verify Data Entry
-      hint: null
-      type: select_multiple
-      options:
-      - Verify Name
-      - Verify Contact
-      - Verify Date
-      required: false
+      name: verification_date
+      label: Verification Date
+      hint: Select the date the verification is performed.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: verify_data_integrity
-      label: Verify Data Integrity
-      hint: null
-      type: select_one
-      options:
-      - Verify Integrity
-      - Other
-      required: false
+      name: dataset_name
+      label: Dataset or Table Name
+      hint: Enter the name of the dataset, spreadsheet, or table being verified.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: minimize_errors
-      label: Minimize Errors
-      hint: null
-      type: select_one
-      options:
-      - Minimize
-      - Eliminate
-      - Reduce
-      required: false
+      name: records_checked
+      label: Number of Records Checked
+      hint: Enter how many records were reviewed during this verification.
+      type: number
+      options: []
+      required: true
     - id: 5
-      name: streamline_processes
-      label: Streamline Processes
-      hint: null
+      name: names_checked
+      label: Names Checked
+      hint: Confirm that names were checked for correct spelling and format. Choose Not Applicable if the dataset has no names.
       type: select_one
       options:
-      - Streamline
-      - Automate
-      - Optimize
+      - 'Yes'
+      - 'No'
+      - Not Applicable
       required: false
     - id: 6
-      name: review_data_entry
-      label: Review Data Entry
-      hint: null
-      type: select_multiple
+      name: contact_details_checked
+      label: Contact Details Checked
+      hint: Confirm that email addresses and phone numbers were checked for validity. Choose Not Applicable if not present.
+      type: select_one
       options:
-      - Review
-      - Verify
-      - Check
+      - 'Yes'
+      - 'No'
+      - Not Applicable
       required: false
     - id: 7
-      name: update_database
-      label: Update Database
-      hint: null
+      name: dates_checked
+      label: Dates Checked
+      hint: Confirm that dates were checked for correct format and accuracy. Choose Not Applicable if the dataset has no dates.
       type: select_one
       options:
-      - Update
-      - Refresh
-      - Synchronize
+      - 'Yes'
+      - 'No'
+      - Not Applicable
       required: false
     - id: 8
-      name: ensure_data_accuracy
-      label: Ensure Data Accuracy
-      hint: null
-      type: note
-      options: []
+      name: numeric_values_checked
+      label: Numeric Values Checked
+      hint: Confirm that amounts and numeric values were checked for accuracy. Choose Not Applicable if not present.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
       required: false
     - id: 9
-      name: verify_data_entry_process
-      label: Verify Data Entry Process
-      hint: null
+      name: duplicates_checked
+      label: Duplicate Records Checked
+      hint: Confirm that the dataset was checked for duplicate entries.
       type: select_one
       options:
-      - Verify
-      - Validate
-      - Confirm
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
-      name: review_data_integrity
-      label: Review Data Integrity
-      hint: null
-      type: select_multiple
+      name: missing_data_checked
+      label: Missing Data Checked
+      hint: Confirm that blank or incomplete fields were checked for.
+      type: select_one
       options:
-      - Review
-      - Check
-      - Verify
+      - 'Yes'
+      - 'No'
       required: false
     - id: 11
-      name: update_data_entries
-      label: Update Data Entries
-      hint: null
-      type: select_one
-      options:
-      - Update
-      - Refresh
-      - Revise
-      required: false
+      name: errors_found
+      label: Errors Found
+      hint: Enter how many errors were found during verification. Enter 0 if none.
+      type: number
+      options: []
+      required: true
     - id: 12
-      name: ensure_data_integrity
-      label: Ensure Data Integrity
-      hint: null
-      type: select_one
-      options:
-      - Ensure
-      - Maintain
-      - Verify
+      name: errors_corrected
+      label: Errors Corrected
+      hint: Enter how many of the errors found were corrected.
+      type: number
+      options: []
       required: false
     - id: 13
-      name: review_entry_data
-      label: Review Entry Data
-      hint: null
+      name: verification_status
+      label: Verification Status
+      hint: Select the overall status of this verification.
       type: select_one
       options:
-      - Review
-      - Check
-      - Verify
-      required: false
+      - Complete
+      - Complete With Issues
+      - Needs Follow-Up
+      required: true
     - id: 14
-      name: verify_data_entry_process
-      label: Verify Data Entry Process
-      hint: null
-      type: select_multiple
-      options:
-      - Verify
-      - Validate
-      - Confirm
-      required: false
-    - id: 15
-      name: ensure_data_entry_process
-      label: Ensure Data Entry Process
-      hint: null
-      type: note
+      name: verification_notes
+      label: Notes
+      hint: Describe any remaining issues or follow-up actions.
+      type: text
       options: []
-      required: false
-    - id: 16
-      name: streamline_data_management
-      label: Streamline Data Management
-      hint: null
-      type: select_one
-      options:
-      - Streamline
-      - Automate
-      - Optimize
-      required: false
-    - id: 17
-      name: minimize_data_errors
-      label: Minimize Data Errors
-      hint: null
-      type: select_multiple
-      options:
-      - Minimize
-      - Eliminate
-      - Reduce
-      required: false
-    - id: 18
-      name: review_data_integrity_process
-      label: Review Data Integrity Process
-      hint: null
-      type: select_multiple
-      options:
-      - Review
-      - Check
-      - Verify
-      required: false
-    - id: 19
-      name: ensure_data_entry_accuracy
-      label: Ensure Data Entry Accuracy
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: verify_data_entry_data
-      label: Verify Data Entry Data
-      hint: null
-      type: select_one
-      options:
-      - Verify
-      - Validate
-      - Confirm
-      required: false
-    - id: 21
-      name: review_entry_data
-      label: Review Entry Data
-      hint: null
-      type: select_multiple
-      options:
-      - Review
-      - Check
-      - Verify
       required: false

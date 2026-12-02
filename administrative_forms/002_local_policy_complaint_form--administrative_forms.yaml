@@ -15,46 +15,61 @@ inputSchema:
     title: Local Policy Complaint Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name so we can follow up on your complaint.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: grievance_description
-      label: Grievance Description
-      hint: Please describe your complaint in detail
+      name: email
+      label: Email Address
+      hint: We'll use this to acknowledge your complaint and reply.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: policy_involved
+      label: Policy or Issue Involved
+      hint: Which local policy, service, or decision does your complaint relate to?
       type: text
       options: []
-      required: false
-    - id: 3
-      name: complaint_submitted
-      label: Complaint Status
-      hint: null
+      required: true
+    - id: 4
+      name: complaint_description
+      label: Complaint Description
+      hint: Describe what happened, when, and why you believe a policy was not followed.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How would you like us to reach you?
       type: select_one
       options:
-      - Selected
-      - Not Selected
-      required: false
-    - id: 4
-      name: date_submitted
-      label: Date Submitted
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: time_submitted
-      label: Time Submitted
-      hint: null
-      type: time
-      options: []
+      - Email
+      - Phone
+      - Mail
       required: false
     - id: 6
-      name: contact_information
-      label: Contact Information
-      hint: Include contact information if available
+      name: incident_date
+      label: Date of Incident
+      hint: When did the issue you are complaining about happen?
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: resolution_requested
+      label: Requested Resolution
+      hint: Optional — what outcome would you like to see?
       type: text
+      options: []
+      required: false
+    - id: 8
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else you would like to add.
+      type: note
       options: []
       required: false

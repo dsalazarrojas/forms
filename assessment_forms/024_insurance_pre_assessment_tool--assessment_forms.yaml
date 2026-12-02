@@ -1,185 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: insurance_pre_assessment_tool
+    title: Insurance Pre-Assessment Intake Form
     pages:
     - id: 1
-      name: form_header
-      label: Insurance Pre Assessment Tool
-      hint: null
-      type: note
+      name: contact_name
+      label: Your Full Name
+      hint: Enter the name of the person completing this intake.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: contact_email
+      label: Email Address
+      hint: Enter the best email for follow-up about this pre-assessment.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 4
       name: insurance_type
-      label: Insurance Type
-      hint: null
+      label: Type of Insurance
+      hint: Select the type of coverage this inquiry relates to.
       type: select_one
       options:
-      - Home
-      - Automotive
-      - Business
-      required: false
-    - id: 4
-      name: insurance_info
-      label: Insurance Information
-      hint: null
-      type: note
-      options: []
-      required: false
+      - Auto
+      - Home and Property
+      - Health
+      - Life
+      - Business and Liability
+      - Other
+      required: true
     - id: 5
-      name: insurance_info_date
-      label: Insurance Info Date
-      hint: null
-      type: date
+      name: insurance_provider
+      label: Current Insurance Provider
+      hint: Enter your current insurer, or write None if you do not have coverage.
+      type: text
       options: []
       required: false
     - id: 6
-      name: insurance_info_time
-      label: Insurance Info Time
-      hint: null
-      type: time
+      name: policy_number
+      label: Policy Number
+      hint: Enter the policy number if you have one; leave blank if not applicable.
+      type: text
       options: []
       required: false
     - id: 7
-      name: claim_number
-      label: Claim Number
-      hint: null
-      type: number
-      options: []
+      name: claim_history
+      label: Have You Filed a Claim in the Past 3 Years?
+      hint: Select Yes or No.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 8
-      name: policy_number
-      label: Policy Number
-      hint: null
-      type: text
+      name: claim_date
+      label: Date of Most Recent Claim
+      hint: If you answered Yes above, select the date of the most recent claim.
+      type: date
       options: []
       required: false
     - id: 9
-      name: claim_date
-      label: Claim Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: claim_time
-      label: Claim Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
       name: claim_status
       label: Claim Status
-      hint: null
+      hint: Select the status of that claim.
       type: select_one
       options:
       - Open
-      - Closed
+      - Closed — Paid
+      - Closed — Denied
+      - Not Applicable
+      required: false
+    - id: 10
+      name: coverage_needs
+      label: What Would You Like This Pre-Assessment to Cover?
+      hint: Briefly describe what you would like help assessing, e.g., coverage gaps, renewal options.
+      type: note
+      options: []
+      required: false
+    - id: 11
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How should we follow up with you?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either
       required: false
     - id: 12
-      name: claimant_info
-      label: Claimant Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: claimant_info_date
-      label: Claimant Info Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: claimant_info_time
-      label: Claimant Info Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: claimant_info_location
-      label: Claimant Info Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: claimant_info_phone
-      label: Claimant Info Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: claimant_info_email
-      label: Claimant Info Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: claimant_info_address
-      label: Claimant Info Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: claimant_info_city
-      label: Claimant Info City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: claimant_info_state
-      label: Claimant Info State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: claimant_info_zip
-      label: Claimant Info Zip
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: claimant_info_country
-      label: Claimant Info Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: claimant_info_insurance_provider
-      label: Claimant Info Insurance Provider
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: insurance_provider
-      label: Insurance Provider
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_to_contact
+      label: I consent to be contacted about this pre-assessment request.
+      hint: Select Yes to allow follow-up.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

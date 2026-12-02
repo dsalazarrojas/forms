@@ -1,52 +1,34 @@
 # Feedback And Memories Form - Help Guide
+
 ## Purpose
 
-The "Feedback And Memories Form" is a tool for participants and organizers to share their thoughts, experiences, and stories about events, programs, or experiences. This form helps to:
-
-*   Gather feedback on the quality of the event or experience
-*   Collect personal stories and memories from participants
-*   Understand willingness to share their story publicly or with specific groups
+This form collects feedback and personal stories from people who took part in an event, program, or shared experience. Participants use it to rate their experience, share a memory in their own words, and give permission for how their story may be used. It collects a rating, a personal story, an optional testimonial and photo link, and an explicit choice about who can see the submission.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1.  Rate your experience by answering the "Experience Rating" question (Field 1).
-2.  Share your personal story in the "Personal Story" field (Field 2).
-3.  Indicate your consent to share your story publicly or with specific groups. You can answer "Yes" or "No" for each question:
-    *   "Share Publicly" (Field 9)
-    *   "Share with" (Field 10)
-    *   "Public and participants" (Field 12)
-    *   "Only participants" (Field 13)
-    *   "Private" (Field 14)
-    *   "Only organizers" (Field 15)
-4.  If you choose to share, provide the reason for your consent in the "Sharing Consent Reason" field (Field 4).
+1. Optionally enter your **Full Name** and **Email Address** if you are comfortable being identified or contacted. You can stay anonymous by leaving them blank.
+2. Rate your overall experience in **Experience Rating** on a scale of 1 to 5.
+3. Write your **Personal Story** — what you did, what it meant to you, and any moment you want to remember.
+4. If you are willing to be quoted, add a short **Testimonial**.
+5. If you have a photo you'd like to share, paste its link in **Photo Link**. Only share photos you own and that you're happy to make public.
+6. In **Who Can See Your Story?**, choose the audience you authorize: public, program participants, organizers only, or keep it private.
+7. Confirm in **I Agree to the Sharing Terms** that you understand how your story will be used.
 
 ## Field-by-Field Explanation
 
-*   **Experience Rating** (Field 1): Rate your experience on a scale of 1 to 5.
-*   **Personal Story** (Field 2): Share a brief story about your personal experience.
-*   **Sharing Consent** (Field 3): This field is not used in the form.
-*   **Sharing Consent Reason** (Field 4): This field is optional and allows you to provide a reason for your decision to share or not share your story.
-*   **Photo** (Field 5): You can attach a photo related to your experience.
-*   **Testimonial** (Field 6): You can write a testimonial about your experience.
-*   **Sharing Consent Agreement** (Field 7): This field is not used in the form.
-*   **Feedback Rating** (Field 8): Rate your feedback on a scale of 1 to 5.
-*   **Share Publicly** (Field 9): Choose whether to share your story publicly.
-*   **Share With** (Field 10): Select which groups you are willing to share your story with:
-    *   "Yes"
-    *   "No"
-*   **Public** (Field 11): This field is not used in the form.
-*   **Public and participants** (Field 12): This field is not used in the form.
-*   **Only participants** (Field 13): This field is not used in the form.
-*   **Private** (Field 14): This field is not used in the form.
-*   **Only organizers** (Field 15): This field is not used in the form.
-*   **Sharing Consent Agreement 2** (Field 16): This field is not used in the form.
-*   **Sharing Consent Reason 2** (Field 17): This field is not used in the form.
+* **Full Name** (optional): Your name, shown only if you choose to be identified.
+* **Email Address** (optional): A way for organizers to reach you about your story. Your email is not published.
+* **Experience Rating**: Your overall impression of the event or program, from 1 (poor) to 5 (excellent).
+* **Personal Story**: Your memory or reflection in your own words — this is the heart of the form.
+* **Testimonial** (optional): A short quotable sentence about the experience.
+* **Photo Link** (optional): A web link to a photo you're willing to share. Leave blank if you have none.
+* **Who Can See Your Story?**: The audience you authorize to see your story and testimonial.
+* **I Agree to the Sharing Terms**: Your explicit confirmation that you consent to the sharing choice you made above.
 
-**Tips**
+## Before Publishing
 
-*   Make sure to answer all questions clearly and honestly.
-*   Provide as much detail as possible in the "Personal Story" field.
-*   Choose the correct groups to share your story with, if you have consent to do so.
-*   If you have any issues or concerns, please contact the event organizers.
+- Review and approve the exact wording of the sharing terms before publishing, and make sure the consent question matches what you actually do with submissions.
+- Do not share a story beyond the audience the respondent authorized — if you might feature a story publicly, only use submissions marked "Publicly".
+- Stories may contain personal or sensitive details; give respondents the option to stay anonymous and keep contact details out of any public display.
+- If respondents may be minors, follow your organization's policy on parental consent before publishing their stories or photos.
+- Let respondents withdraw their consent later by providing a contact point, and honor those requests.

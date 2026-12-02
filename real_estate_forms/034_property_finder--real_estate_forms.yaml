@@ -1,148 +1,156 @@
 inputSchema:
   type: object
   properties:
-    title: Property Finder
+    title: Property Search Requirements Form
     pages:
     - id: 1
-      name: property_type
-      label: Property Type
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so the team can personalize property matches.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: location
-      label: Location
-      hint: null
+      name: email
+      label: Email
+      hint: Enter an email address where property matches can be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone
+      hint: Enter a phone number if you prefer to be contacted by phone.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: price_range
-      label: Price Range
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 4
-      name: property_size
-      label: Property Size
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: property_type
+      label: Property Types of Interest
+      hint: Select all property types you would like to see in your search results.
+      type: select_multiple
+      options:
+      - Single-Family Home
+      - Townhouse
+      - Condominium
+      - Apartment
+      - Land
+      - Multi-Unit Property
+      - Other
+      required: true
     - id: 5
-      name: num_bedrooms
-      label: Number of Bedrooms
-      hint: null
+      name: desired_location
+      label: Desired Location
+      hint: Enter the city, neighborhood, or area where you want to look.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: num_bathrooms
-      label: Number of Bathrooms
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: buy_or_rent
+      label: Buy or Rent
+      hint: Select whether you are looking to buy or rent a property.
+      type: select_one
+      options:
+      - Buy
+      - Rent
+      - Either
+      required: true
     - id: 7
-      name: num_bedrooms
-      label: Number of Bathrooms
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: budget_range
+      label: Budget Range
+      hint: Select the price range you are comfortable with. This helps filter results but is not a commitment.
+      type: select_one
+      options:
+      - Under $200,000
+      - $200,000 to $400,000
+      - $400,000 to $600,000
+      - $600,000 to $1,000,000
+      - Over $1,000,000
+      - Not Sure Yet
+      required: true
     - id: 8
-      name: num_bedrooms
-      label: Number of Stories
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: min_bedrooms
+      label: Minimum Bedrooms
+      hint: Select the minimum number of bedrooms you need.
+      type: select_one
+      options:
+      - Studio
+      - 1
+      - 2
+      - 3
+      - 4 or More
+      required: true
     - id: 9
-      name: square_footage
-      label: Square Footage
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: min_bathrooms
+      label: Minimum Bathrooms
+      hint: Select the minimum number of bathrooms you need.
+      type: select_one
+      options:
+      - 1
+      - 1.5
+      - 2
+      - 3 or More
+      required: true
     - id: 10
-      name: lot_size
-      label: Lot Size
-      hint: null
-      type: text
+      name: min_square_footage
+      label: Minimum Square Footage
+      hint: Enter the minimum interior square footage you are looking for, if you have one.
+      type: number
       options: []
       required: false
     - id: 11
-      name: year_built
-      label: Year Built
-      hint: null
+      name: lot_size_preference
+      label: Lot Size Preference
+      hint: Describe your preferred lot or yard size, such as a quarter acre or a small backyard.
       type: text
       options: []
       required: false
     - id: 12
-      name: year_renovated
-      label: Year Renovated
-      hint: null
-      type: text
+      name: year_built_preference
+      label: Minimum Year Built
+      hint: Enter the earliest year you would accept for a property, if it matters to you.
+      type: number
       options: []
       required: false
     - id: 13
-      name: property_status
-      label: Property Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: must_have_features
+      label: Must-Have Features
+      hint: List features that are essential, such as a garage, home office, updated kitchen, or good schools nearby.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: property_type
-      label: Property Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: move_in_date
+      label: Desired Move-In Date
+      hint: Enter when you would like to move in, so the team can focus on available properties.
+      type: date
+      options: []
       required: false
     - id: 15
-      name: property_use
-      label: Property Use
-      hint: null
-      type: select_multiple
+      name: financing_status
+      label: Financing Status
+      hint: Select your financing situation so the team knows which properties and steps to prioritize.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Pre-Approved
+      - Cash Buyer
+      - Need Financing
+      - Not Sure Yet
       required: false
     - id: 16
-      name: property_purpose
-      label: Property Purpose
-      hint: null
-      type: select_multiple
+      name: contact_preference
+      label: Contact Preference
+      hint: Select how you prefer to be contacted about properties.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Email
+      - Phone
+      - Text
+      required: true
     - id: 17
-      name: num_floors
-      label: Number of Floors
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: property_address
-      label: Property Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: street
-      label: Street
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else that would help the team find the right properties for you.
       type: text
       options: []
       required: false

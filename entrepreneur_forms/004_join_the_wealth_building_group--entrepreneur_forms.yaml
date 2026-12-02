@@ -12,112 +12,77 @@
 inputSchema:
   type: object
   properties:
-    title: join_the_wealth_building_group
+    title: Wealth Building Group Membership Application
     pages:
     - id: 1
-      name: member_details
-      label: member_details
-      hint: null
+      name: member_details_first_name
+      label: First Name
+      hint: Your first name, used on the member roster and meeting introductions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: goals
-      label: goals
-      hint: null
+      name: member_details_last_name
+      label: Last Name
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: consent
-      label: consent
-      hint: null
-      type: text
+      name: member_details_email
+      label: Email Address
+      hint: Where we send meeting links, agendas, and member updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: email
-      label: email
-      hint: null
+      name: member_details_phone
+      label: Phone Number
+      hint: Optional; useful for last-minute schedule changes or small-group meetups.
       type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: phone
-      hint: null
+      name: member_details_address
+      label: Street Address
+      hint: Only needed if you want mailed materials or to join a local chapter meetup.
       type: text
       options: []
       required: false
     - id: 6
-      name: member_details_first_name
-      label: first_name
-      hint: null
+      name: member_details_city
+      label: City
+      hint: Helps us point you toward in-person circles near you.
       type: text
       options: []
       required: false
     - id: 7
-      name: member_details_last_name
-      label: last_name
-      hint: null
+      name: member_details_state
+      label: State or Region
+      hint: Your state, province, or region.
       type: text
       options: []
       required: false
     - id: 8
-      name: member_details_email
-      label: Member Details Email
-      hint: null
+      name: member_details_zip
+      label: ZIP or Postal Code
+      hint: Used only for local chapter matching and mailed materials.
       type: text
       options: []
       required: false
     - id: 9
-      name: member_details_phone
-      label: Member Details Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: goals_goal
-      label: goal
-      hint: null
+      label: Your Wealth-Building Goals
+      hint: What you want to achieve in the next 12 months — saving a target amount, launching a side business, paying down debt, or investing basics.
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: consent_consent
-      label: Consent Consent
-      hint: null
+      label: Membership Terms and Privacy Consent
+      hint: Agreement to the group code of conduct, member communications, and the understanding that discussions are peer support, not licensed financial advice.
       type: select_one
       options:
       - I agree
       - I do not agree
-      required: false
-    - id: 12
-      name: member_details_address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: member_details_city
-      label: city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: member_details_state
-      label: state
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: member_details_zip
-      label: zip
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

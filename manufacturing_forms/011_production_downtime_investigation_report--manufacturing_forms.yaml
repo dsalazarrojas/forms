@@ -4,99 +4,112 @@ inputSchema:
     title: Production Downtime Investigation Report
     pages:
     - id: 1
-      name: root
-      label: Incident Details
-      hint: null
+      name: reporter_name
+      label: Reported By
+      hint: Your name and role, for example shift lead, supervisor, or maintenance engineer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: incident_date
-      label: incident_date
-      hint: null
+      label: Incident Date
+      hint: The date the downtime started.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: incident_time
-      label: incident_time
-      hint: null
+      label: Incident Time
+      hint: The time the downtime started.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
       name: incident_duration
-      label: Duration
-      hint: null
+      label: Duration of Downtime
+      hint: How long production was stopped, for example 1 hour 20 minutes.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: incident_details
-      label: Details
-      hint: null
+      name: department
+      label: Department or Area Affected
+      hint: The area that stopped, for example assembly line, packaging, or welding.
       type: text
       options: []
       required: false
     - id: 6
-      name: root
-      label: Causes
-      hint: null
+      name: equipment
+      label: Equipment or Line Involved
+      hint: The machine, line, or system that stopped.
       type: text
       options: []
       required: false
     - id: 7
-      name: possible_causes
-      label: possible_causes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: incident_details
+      label: Description of the Incident
+      hint: Describe what happened, what stopped, when it was noticed, and what was observed.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: actual_cause
-      label: Cause
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: root
-      label: Actions
-      hint: null
+      name: production_impact
+      label: Production Impact
+      hint: Units lost or delayed and any customer impact, if known.
       type: text
       options: []
       required: false
+    - id: 9
+      name: possible_causes
+      label: Possible Causes
+      hint: Select every cause that could explain the downtime at the time of reporting.
+      type: select_multiple
+      options:
+      - Equipment failure or breakdown
+      - Power outage
+      - Operator error
+      - Material or parts shortage
+      - Maintenance issue
+      - Software or control fault
+      - Safety incident
+      - Unknown
+      required: true
     - id: 10
-      name: actions_taken
-      label: Actions
-      hint: null
+      name: actual_cause
+      label: Actual Cause
+      hint: The cause confirmed during the investigation, once it is known.
       type: text
       options: []
       required: false
     - id: 11
-      name: root
-      label: Follow Up
-      hint: null
+      name: immediate_actions
+      label: Immediate Actions Taken
+      hint: What was done to get production running again.
       type: text
       options: []
       required: false
     - id: 12
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: root
-      label: Root Cause
-      hint: null
+      name: corrective_actions
+      label: Corrective Actions Planned
+      hint: Preventive or corrective actions agreed to avoid a repeat of the downtime.
       type: text
       options: []
       required: false
+    - id: 13
+      name: follow_up_owner
+      label: Follow-Up Owner
+      hint: Who is responsible for completing the corrective actions.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: investigation_status
+      label: Investigation Status
+      hint: Where the investigation currently stands.
+      type: select_one
+      options:
+      - In progress
+      - Root cause confirmed
+      - Closed
+      - Escalated
+      required: true

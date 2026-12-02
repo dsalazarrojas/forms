@@ -1,27 +1,28 @@
-# town_hall_meeting_reservation_form - Help Guide
+# Town Hall Meeting Reservation Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information for a town hall meeting reservation.
+
+This form lets staff and organizers reserve a venue for a town hall or all-hands meeting. It is used by the person arranging the event to request a specific room, date, and time and to tell facilities how many people to expect. The submission collects the organizer's contact, meeting details, and any setup needs so the reservation can be reviewed and confirmed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the meeting details (page 1).
-2. Enter the meeting location (page 1).
-3. List the meeting attendees (page 1).
-4. Select additional attendees to be included in the list (page 1).
-5. Choose a reservation date (page 1).
-6. Add any additional details about the attendees (page 1).
-7. Leave any notes about the meeting (page 1).
-8. Confirm the reservation status (page 2).
-9. Confirm attendance (page 2).
+1. Enter the meeting title and a short purpose or agenda description.
+2. Choose the location you are requesting and the date and start time.
+3. Enter the expected attendance and your name and email for confirmation.
+4. Add any AV, seating, or accessibility requirements and submit; you will receive a confirmation once the booking is approved.
 
 ## Field-by-Field Explanation
-* **Meeting Details** (`meeting_details`, text, required/optional): Enter a brief description of the meeting.
-* **Meeting Location** (`meeting_location`, text, required/optional): Enter the location of the meeting.
-* **Meeting Attendees** (`meeting_attendees`, text, required/optional): List the attendees of the meeting.
-* **Attendee List** (`attendee_list`, select_multiple, required/optional): Select the attendees who will be participating in the meeting.
-* **Reservation Date** (`reservation_date`, date, required/optional): Choose the date of the meeting reservation.
-* **Attendee Details** (`attendee_details`, text, required/optional): Add any additional information about the attendees.
-* **Notes** (`notes`, text, required/optional): Leave any additional notes about the meeting.
-* **Confirm Reservation** (`confirm_reservation`, select_one, required/optional): Confirm whether the meeting reservation has been made.
-* **Confirm Attendance** (`confirm_attendance`, select_one, required/optional): Confirm whether the attendees will be attending the meeting.
+
+* **Meeting Title** (`meeting_title`, text, required): The name or topic attendees will see on the calendar.
+* **Meeting Purpose** (`meeting_purpose`, text, required): One or two sentences on the goal or agenda of the town hall.
+* **Requested Location** (`meeting_location`, text, required): The specific hall, auditorium, or meeting room you want.
+* **Reservation Date** (`reservation_date`, date, required): Day of the meeting.
+* **Start Time** (`start_time`, time, required): When the meeting will begin.
+* **Expected Number of Attendees** (`expected_attendees`, number, required): Approximate headcount to plan seating and capacity.
+* **Requester Name** (`requester_name`, text, required): Your full name as the organizer.
+* **Requester Email** (`requester_email`, email, required): Email where confirmation and any follow-up questions will be sent.
+* **Special Requirements** (`special_requirements`, text, optional): AV equipment, microphone, catering, wheelchair access, or other setup needs.
+
+## Before publishing
+
+Submitting this form is a request, not a guaranteed booking — clearly state how and when requesters will receive confirmation and who to contact for urgent changes. Check the venue's capacity, availability, and house rules before approving, and publish setup or teardown windows so back-to-back bookings do not overlap. Keep organizer contact information private and use it only for reservation communication; avoid collecting unnecessary personal data from attendees in this form. If your organization requires accessibility accommodations, note the lead time needed to arrange them.

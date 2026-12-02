@@ -1,68 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: multiple_intelligence_survey
+    title: Multiple Intelligences Survey
     pages:
     - id: 1
-      name: intro
-      label: intro
-      hint: null
+      name: student_name
+      label: Your Name
+      hint: Your name, if you would like your results recorded.
       type: text
       options: []
       required: false
     - id: 2
-      name: questions
-      label: questions
-      hint: null
-      type: select_one
-      options:
-      - linguistic
-      - logical
-      - spatial
-      - intrapersonal
+      name: student_email
+      label: Your Email
+      hint: Email address if you want your results sent to you.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: time
-      label: time
-      hint: null
-      type: select_multiple
+      name: grade_level
+      label: Grade Level
+      hint: Select the grade level or setting where you study.
+      type: select_one
       options:
-      - morning
-      - afternoon
-      - evening
+      - Elementary School
+      - Middle School
+      - High School
+      - College
       required: false
     - id: 4
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: linguistic_statement
+      label: I Learn Best by Reading, Writing, and Telling Stories
+      hint: How well does this describe the way you learn?
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 5
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: logical_statement
+      label: I Learn Best by Solving Puzzles and Working With Numbers
+      hint: How well does this describe the way you learn?
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 6
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: spatial_statement
+      label: I Learn Best With Pictures, Diagrams, and Visual Organization
+      hint: How well does this describe the way you learn?
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 7
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: musical_statement
+      label: I Learn Best With Rhythm, Songs, and Music
+      hint: How well does this describe the way you learn?
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: kinesthetic_statement
+      label: I Learn Best by Moving, Building, and Hands-On Activities
+      hint: How well does this describe the way you learn?
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
+    - id: 9
+      name: interpersonal_statement
+      label: I Learn Best by Working With Others and Discussing Ideas
+      hint: How well does this describe the way you learn?
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
+    - id: 10
+      name: intrapersonal_statement
+      label: I Learn Best by Reflecting Quietly on My Own
+      hint: How well does this describe the way you learn?
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
+    - id: 11
+      name: naturalistic_statement
+      label: I Learn Best by Observing Nature and Organizing Living Things
+      hint: How well does this describe the way you learn?
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
+    - id: 12
+      name: comments
+      label: Additional Comments
+      hint: Any other thoughts about how you learn best.
+      type: text
       options: []
       required: false

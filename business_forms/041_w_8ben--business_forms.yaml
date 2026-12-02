@@ -1,196 +1,160 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: W 8Ben
+    title: Foreign Beneficiary Tax Status Form
     pages:
     - id: 1
-      name: business_name
-      label: Business Name
-      hint: null
+      name: legal_name
+      label: Legal Name
+      hint: Enter your full legal name exactly as it appears on your government-issued identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: country
-      label: Country
-      hint: null
+      name: is_foreign_person
+      label: Are You a Foreign Person?
+      hint: For US tax withholding purposes, this form is only for individuals who are not citizens or residents of the United States.
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: true
+    - id: 3
+      name: resident_country
+      label: Country of Tax Residence
+      hint: The country where you are considered a resident for tax purposes.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: address
-      label: Address
-      hint: null
+      name: citizenship_country
+      label: Country of Citizenship
+      hint: Optional - the country or countries where you hold citizenship.
       type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: business_type
-      label: Business Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: business_id
-      label: Business ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: w8ben_cert_no
-      label: W-8BEN Cert. No.
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: w8ben_cert_date
-      label: W-8BEN Cert. Date
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Your date of birth as shown on your identification.
       type: date
+      options: []
+      required: true
+    - id: 6
+      name: permanent_address
+      label: Permanent Residence Address
+      hint: Enter your permanent street address that is physically located outside the United States.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: permanent_city
+      label: Permanent Residence City
+      hint: The city of your permanent residence.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: permanent_country
+      label: Permanent Residence Country
+      hint: The country where your permanent address is located.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: mailing_address
+      label: Mailing Address If Different
+      hint: Only if your mailing address differs from your permanent residence address.
+      type: text
       options: []
       required: false
     - id: 10
-      name: w8ben_cert_issue_date
-      label: W-8BEN Issue Date
-      hint: null
-      type: date
+      name: foreign_tax_id
+      label: Foreign Tax Identification Number
+      hint: Optional - the tax identification number issued by your country of residence, if you have one.
+      type: text
       options: []
       required: false
     - id: 11
-      name: business_status
-      label: Business Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: reference_number
+      label: Account or Contract Reference
+      hint: Optional - the account, contract, or payment reference tied to this beneficiary.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: w8ben_issuer
-      label: W-8BEN Issuer
-      hint: null
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Optional - a number the payer can use to reach you about this form.
       type: text
       options: []
       required: false
     - id: 13
-      name: w8ben_cert_status
-      label: W-8BEN Cert. Status
-      hint: null
+      name: treaty_claim
+      label: Claim a Tax Treaty Benefit
+      hint: Select whether you intend to rely on a tax treaty between your country and the United States.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - "Yes - I intend to claim treaty benefits"
+      - "No - I do not claim treaty benefits"
+      required: true
     - id: 14
-      name: business_address
-      label: Business Address
-      hint: null
+      name: treaty_country
+      label: Treaty Country
+      hint: Optional - name the treaty country that applies to the benefit you are claiming.
       type: text
       options: []
       required: false
     - id: 15
-      name: w8ben_cert_number
-      label: W-8BEN Cert. Number
-      hint: null
+      name: treaty_article
+      label: Treaty Article and Income Type
+      hint: Optional - cite the treaty article and the income type you are claiming under.
       type: text
       options: []
       required: false
     - id: 16
-      name: w8ben_tax_year
-      label: W-8BEN Tax Year
-      hint: null
-      type: select_one
+      name: income_types
+      label: Income Types
+      hint: Select the types of income you expect to receive, or choose not applicable.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Dividends
+      - Interest
+      - Royalties
+      - Other income
+      - Not applicable
       required: false
     - id: 17
-      name: w8ben_cert_period
-      label: W-8BEN Cert. Period
-      hint: null
+      name: certification
+      label: Certification
+      hint: You must agree that the information above is accurate to process this statement.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I certify the information is accurate and complete
+      - I do not wish to complete the certification
+      required: true
     - id: 18
-      name: w8ben_cert_type
-      label: W-8BEN Cert. Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: signatory_name
+      label: Printed Name of Signer
+      hint: Enter your name as the person certifying this statement.
+      type: text
+      options: []
+      required: true
     - id: 19
-      name: w8ben_cert_country
-      label: W-8BEN Cert. Country
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: w8ben_cert_date_cert
-      label: W-8BEN Cert. Date (Cert.)
-      hint: null
+      name: certification_date
+      label: Certification Date
+      hint: The date you are submitting this form.
       type: date
       options: []
-      required: false
-    - id: 21
-      name: w8ben_cert_date_issuer
-      label: W-8BEN Cert. Date (Issuer)
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: w8ben_cert_issue_date_cert
-      label: W-8BEN Cert. Issue Date (Cert.)
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: w8ben_cert_issue_date_issuer
-      label: W-8BEN Cert. Issue Date (Issuer)
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: w8ben_cert_date_issuer
-      label: W-8BEN Cert. Date (Issuer)
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: w8ben_cert_status_issuer
-      label: W-8BEN Cert. Status (Issuer)
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      required: true

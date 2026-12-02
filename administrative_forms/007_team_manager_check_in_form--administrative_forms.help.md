@@ -1,30 +1,24 @@
-# team_manager_check_in_form - Help Guide
+# Team Manager Weekly Check-In - Help Guide
+
 ## Purpose
-The team manager check-in form is designed to facilitate team status updates and feedback during team check-ins. It helps team managers stay organized and ensure all team members are on the same page.
+This form structures a regular one-on-one or team check-in led by a manager. It is used by team leads and managers to record attendance, what was discussed, and next steps so follow-up stays consistent week to week. The completed form creates a short shared record that both manager and team can reference.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select all team members who need updates.
-2. Specify the date and time of the update.
-3. Provide a brief update note.
-4. Check in team members by selecting their status (On Track, Behind, or Unknown).
-5. Add any additional feedback or status note.
+Enter the date, time, manager name, and who attended, then choose the purpose of the check-in. Summarize topics discussed, progress since last time, and any blockers, and list action items with owners and due dates. Close by selecting the overall team status and scheduling the next check-in.
 
 ## Field-by-Field Explanation
-* **team_update** (Select Multiple, Required: False): Select all team members who need updates for this check-in.
-* **update_date** (Date, Required: False): Specify the date of the update (e.g., today's date or a future date for a scheduled update).
-* **update_time** (Time, Required: False): Specify the time of the update (e.g., morning or afternoon).
-* **update_note** (Note, Required: False): Provide a brief note about the update (e.g., what was discussed or accomplished).
-* **team_check_in** (Select One, Required: False): Check in team members by selecting their status (Team Lead, Team Member, or Team Admin).
-* **check_in_note** (Note, Required: False): Add any additional feedback or status note.
-* **feedback** (Text, Required: False): Provide any feedback or comments about the team's progress.
-* **team_status** (Select One, Required: True): Select the team's status (On Track, Behind, or Unknown).
-* **team_status_note** (Note, Required: False): Add any additional notes about the team's status.
+* **Check-In Date** (`check_in_date`, date, required): Date this check-in occurred.
+* **Check-In Time** (`check_in_time`, time, optional): Start time of the meeting.
+* **Manager Name** (`manager_name`, text, required): Person facilitating the check-in.
+* **Team Members Present** (`team_members_present`, text, required): Comma-separated names of attendees; note absentees if relevant.
+* **Purpose of Check-In** (`check_in_purpose`, select_one, required): Weekly Status Update, Project Kickoff, Performance Review, or Issue Resolution.
+* **Topics Discussed** (`topics_discussed`, text, required): 2–4 bullet-style sentences covering what was reviewed.
+* **Progress Summary** (`progress_summary`, text, optional): Concrete wins or completed tasks since last check-in.
+* **Blockers or Concerns** (`blockers`, text, optional): Anything slowing the team down and what help is needed.
+* **Action Items** (`action_items`, text, optional): Tasks agreed to, with owner initials and deadline (e.g., "Alex — draft Q3 plan by 6/10").
+* **Overall Team Status** (`overall_status`, select_one, required): On Track, At Risk, Behind Schedule, or Completed.
+* **Next Check-In Date** (`next_check_in_date`, date, optional): Set the follow-up so it appears on calendars.
+* **Additional Feedback** (`additional_feedback`, note, optional): Open space for kudos, morale notes, or process ideas.
 
-## Tips
-* Make sure to select all team members who need updates.
-* Be sure to specify a date and time for the update, if applicable.
-* Keep update notes brief and focused on the main points.
-* Check in team members accurately to ensure everyone is on the same page.
-* Use the feedback field for any additional comments or concerns.
+## Before Publishing
+This is an internal communication record, not a formal performance evaluation or HR action. Avoid putting sensitive personnel decisions or disciplinary language in the form itself — handle those through your HR system. Customize the purpose options and status levels to match your cadence (weekly, biweekly), and decide who can view submissions so feedback stays constructively shared within the team.

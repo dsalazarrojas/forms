@@ -1,38 +1,24 @@
 # Weightlifting Schedule Selection Form - Help Guide
+
 ## Purpose
-The Weightlifting Schedule Selection Form is designed to collect information from weightlifters to schedule their workouts. This form is used to help trainers understand each weightlifter's preferences and needs, allowing them to create a customized schedule that suits each individual.
+This form lets new and returning clients select a weightlifting schedule that fits their availability and goals. It is used by the gym or trainer to match trainees to time slots, frequency, and coaching focus. The form gathers contact information, experience level, preferred days and times, weekly frequency, goals, and start date.
 
 ## How To Complete This Form
-1.  Select your preferred lifting frequency from the options provided.
-2.  Choose your preferred lifting time from the options provided.
-3.  Select your preferred lifting day from the options provided.
-4.  Choose your preferred lifting time slot from the options provided.
-5.  If you have any additional comments, please provide them in the space below.
-6.  Sign and date the form to confirm your completion.
-7.  Select the status of your form completion.
+1. Enter your full name, email, and phone number.
+2. Select your experience level, the days you can train, your preferred time slot, and how many sessions per week you want.
+3. Choose your primary training goal, select a preferred start date, add any injuries or constraints, and submit.
 
 ## Field-by-Field Explanation
+* **Full Name** (`full_name`, text, required): As it should appear on the schedule.
+* **Email Address** (`email`, email, required): For confirmation and updates.
+* **Phone Number** (`phone`, text, optional): For schedule changes or questions.
+* **Weightlifting Experience Level** (`experience_level`, select_one, required): Helps the trainer assign the right group or program.
+* **Preferred Training Days** (`preferred_days`, select_multiple, required): Days you are regularly available.
+* **Preferred Time Slot** (`preferred_time_slot`, select_one, required): Window in which you prefer to train.
+* **Sessions Per Week** (`sessions_per_week`, select_one, required): Weekly frequency.
+* **Primary Training Goal** (`training_goal`, select_one, optional): Main outcome you are training for.
+* **Preferred Start Date** (`start_date`, date, required): When you would like to begin.
+* **Additional Notes or Limitations** (`additional_notes`, text, optional): Injuries, blackout dates, or other notes.
 
-*   **Weightlifting Schedule Selection Form** (`weightlifting_schedule_selection_form`, text): This is the title of the form.
-*   **Date** (`date`, date): Enter the date you would like to start your weightlifting schedule.
-*   **Time** (`time`, time): Choose the time of day you would like to work out.
-*   **Trainer Intake Form** (`trainer_intake_form`, text): Please provide any relevant information for your trainer.
-*   **Email Address** (`email_address`, email): Please enter your email address.
-*   **Phone Number** (`phone_number`, text): Enter your phone number.
-*   **Training Group** (`training_group`, select_multiple): Select the training group(s) you would like to join.
-*   **Other Training Group** (`training_group_other`, text): If you have a training group not listed, describe it here.
-*   **Training Group Capacity** (`training_group_capacity`, number): Enter the number of people in your training group.
-*   **Other Training Group Capacity** (`training_group_capacity_other`, text): If your training group capacity is not numeric, describe it here.
-*   **Notes** (`notes`, note): Please provide any additional information for your notes section.
-*   **Trainer Intake Form Notes** (`trainer_intake_form_notes`, note): Please provide any additional information for your trainer intake form notes.
-*   **Preferred Lifting Frequency** (`preferred_lifting_frequency`, select_one): Choose how often you would like to lift.
-*   **Preferred Lifting Time** (`preferred_lifting_time`, time): Choose the time of day you would like to work out.
-*   **Preferred Lifting Day** (`preferred_lifting_day`, select_one): Select the day of the week you would like to work out.
-*   **Preferred Lifting Time Slot** (`preferred_lifting_time_slot`, select_one): Choose your preferred time slot for your workout.
-*   **Preferred Lifting Day Slot** (`preferred_lifting_day_slot`, select_one): Select your preferred time slot for your workout.
-*   **Additional Comments** (`additional_comments`, text): Please provide any additional comments or information.
-*   **Participant Signature** (`participant_signature`, text): Sign and date this section to confirm your completion of this form.
-*   **Trainer Signature** (`trainer_signature`, text): Sign and date this section to confirm your completion of this form.
-*   **Trainer Intake Form Notes** (`trainer_intake_form_notes`, note): Provide any additional information for your trainer intake form notes.
-*   **Form Completion Status** (`form_completion_status`, select_one): Select the status of your form completion.
-*   **Other Form Completion Status** (`form_completion_status_other`, text): If your form completion status is not listed, describe it here.
+## Before publishing
+Confirm the days, time slots, and frequency options match the sessions you actually run, and update pricing or class-size limits posted alongside the form if they affect scheduling. This form collects scheduling preferences only; it does not guarantee placement in a specific session, and assignments should be confirmed individually after reviewing capacity. Do not interpret this form as medical clearance for weight training; participants with health concerns should consult a healthcare professional and follow your intake or waiver process for safety screening. Keep contact details limited to scheduling and session coordination.

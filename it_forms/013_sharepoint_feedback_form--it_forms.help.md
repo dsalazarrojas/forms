@@ -1,40 +1,35 @@
 # SharePoint Feedback Form - Help Guide
+
 ## Purpose
-This form is designed for users to provide feedback on SharePoint forms, helping the development team to improve the overall user experience and identify areas for enhancement.
+
+This form lets anyone who works with a SharePoint site or form submit structured feedback to the IT or web team. Users use it to report bugs, request features, or comment on usability, so the team can prioritize improvements with enough context to act. It collects the person's contact details (optional), the feedback category, the specific SharePoint location, a description of the experience, an overall rating, and consent to be contacted.
 
 ## How To Complete This Form
 
-1.  Fill out the form with your thoughts, suggestions, or comments on the SharePoint form you're using.
-2.  Select the "category" field to choose how you want to categorize your feedback (e.g., "IT Forms", "Other", or "Option 3").
-3.  Provide a brief description of your experience with the SharePoint form.
-4.  Rate your experience by selecting one or more options (Excellent, Satisfactory, Poor, or N/A).
-5.  If you have any additional comments or feedback, you can write them in the "feedback" field.
-6.  Enter your contact information (email address) so we can follow up with you.
-7.  Enter your contact phone number.
-8.  If applicable, provide the date and time of your interaction with the SharePoint form.
-9.  Click "submit" to send your feedback.
+1. Optionally enter your **Full Name** and **Email Address** so the team can follow up. These are not required, but without them the team cannot reply.
+2. Choose a **Feedback Category** that best matches your submission — "Bug Report", "Feature Request", "Usability Feedback", "Question", or "Other".
+3. In **SharePoint Location**, tell us exactly which site, page, or form your feedback refers to (for example, the site name and page URL).
+4. In **Describe Your Experience**, explain what you were trying to do and what happened. Include any error messages you saw — this helps the team reproduce the issue.
+5. Rate the form in **Overall Rating**.
+6. Use **Suggested Improvements** (optional) to describe what you'd like changed or added.
+7. If it helps, add the **Date of Interaction**.
+8. Choose **Can We Contact You?** to say whether the team may email you about your feedback.
 
 ## Field-by-Field Explanation
 
-* **category** (Select One): Choose the category that best describes your feedback (e.g., "IT Forms", "Other", or "Option 3").
-* **description** (Text): Provide a brief description of your experience with the SharePoint form.
-* **rating** (Select Multiple): Select one or more options to rate your experience (Excellent, Satisfactory, Poor, or N/A).
-* **feedback** (Note): Add any additional comments or feedback you have about the SharePoint form.
-* **contact info** (Email): Enter your email address so we can follow up with you.
-* **contact number** (Text): Enter your phone number.
-* **date** (Date): If applicable, provide the date of your interaction with the SharePoint form.
-* **time** (Time): If applicable, provide the time of your interaction with the SharePoint form.
-* **submit** (Text): Click to send your feedback.
-* **email** (Email): Enter your email address so we can follow up with you.
-* **other info** (Note): Add any other relevant information about your experience.
-* **assigned tool** (Select One): Select the tool assigned to you for the interaction (e.g., "Chatjimmy", "other", or "Option 3").
-* **output file** (Text): Enter the name of the output file.
-* **form ids** (Number): Enter the form ID (if required).
-* **category id** (Select One): Select the category ID for your feedback (e.g., "IT Forms", "Other", or "Option 3").
-* **description id** (Select One): Select the description ID for your feedback (e.g., "IT Forms", "Other", or "Option 3").
-* **title** (Text): Enter the title of the SharePoint form.
-* **category title** (Text): Enter the category title.
-* **description title** (Text): Enter the description title.
-* **form title** (Text): Enter the form title.
-* **form category** (Text): Enter the form category.
-* **form description** (Text): Enter the form description.
+* **Full Name** (optional): Your name, used only to follow up on your feedback.
+* **Email Address** (optional): A valid email address where the team can reach you.
+* **Feedback Category**: What type of feedback this is — bug, feature request, usability, question, or other.
+* **SharePoint Location**: The site, page, or form your feedback is about.
+* **Describe Your Experience**: What you were doing, what happened, and any errors you encountered.
+* **Overall Rating**: Your overall impression — Excellent, Good, Satisfactory, or Poor.
+* **Suggested Improvements** (optional): Concrete ideas for changes or new features.
+* **Date of Interaction** (optional): When you used the form, if it matters.
+* **Can We Contact You?**: Your consent for the team to reply by email.
+
+## Before Publishing
+
+- Publish the form on a SharePoint page your target users can actually reach, and link it where users would look for help.
+- Decide who owns the submissions (for example, a named IT mailbox or a SharePoint list) and set up a response or triage workflow before you share the link.
+- Treat the email address as personal data: store it only as long as needed to respond, and let users see your organization's privacy notice before they submit.
+- Do not add fields asking for credentials, personal identification numbers, or other sensitive information — this form is for product feedback only.

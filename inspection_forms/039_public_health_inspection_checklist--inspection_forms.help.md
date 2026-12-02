@@ -1,36 +1,30 @@
 # Public Health Inspection Checklist - Help Guide
 ## Purpose
-This form is used to gather information about a facility's compliance with public health regulations, including its previous inspection history. It's a crucial tool for public health authorities to conduct thorough assessments and ensure facilities are up to standard.
+This form lets public health inspectors record the identification details of a facility and pull up its prior inspection history before conducting an inspection. Health department staff use it to prepare for site visits by confirming the facility on record and reviewing any previous scores or critical violations. It collects the facility's name, type, and contact information, the date of the current inspection, and details about the facility's previous inspection history.
 
 ## How To Complete This Form
-To complete this form accurately, follow these steps:
-1. Enter the **facility name** and **date of inspection** at the top of the form.
-2. Answer **Yes/No** questions about the facility's previous inspection history, including:
-	* Whether the facility has had previous inspections (**facilities_previous_inspection**).
-	* Whether critical items were identified during the previous inspection (**facilities_previous_inspection_critical_items**).
-3. Enter any comments or scores related to critical items from previous inspections.
+To complete this form, follow these steps:
+1. Enter the Facility Name, Date of Inspection, Facility Type, and Facility Address at the top of the form.
+2. Add the Facility Phone and Facility Email if they are on file for the facility.
+3. Answer whether the facility has been inspected before. If it has, enter the Date of Previous Inspection and Previous Inspection Score.
+4. Indicate whether critical violations were documented at the previous inspection, then add any Comments on Inspection History to give context.
+5. Review the details for accuracy before submitting, since this record is used to prepare for the site visit.
 
 ## Field-by-Field Explanation
 
-* **Facility Name (facilty_name)**: Enter the name of the facility being inspected.
-* **Facility Address (facilty_address)**: Enter the address of the facility being inspected.
-* **Facility Phone (facilty_phone)**: Enter the phone number of the facility being inspected.
-* **Facility Email (facilty_email)**: Enter the email address of the facility being inspected.
-* **Facility Type (facilty_type)**: Select 'Yes' or 'No' to indicate whether this facility has had previous inspections.
-* **Facilities Previous Inspection (facilities_previous_inspection)**: Select 'Yes' or 'No' to indicate whether the facility has had previous inspections.
-* **Facilities Previous Inspection Date (facilities_previous_inspection_date)**: Enter the date of the facility's previous inspection if the facility has had one.
-* **Facilities Previous Inspection Score (facilities_previous_inspection_score)**: Enter the score from the facility's previous inspection, if applicable.
-* **Facilities Previous Inspection Comments (facilities_previous_inspection_comments)**: Enter any comments from the facility's previous inspection, if applicable.
-* **Facilities Previous Inspection Critical Items (facilities_previous_inspection_critical_items)**: Select 'Yes' or 'No' for each critical item identified during the previous inspection.
-* **Facilities Previous Inspection Critical Items Score (facilities_previous_inspection_critical_items_score)**: Enter the score for each critical item identified during the previous inspection.
-* **Facilities Previous Inspection Critical Items Comments (facilities_previous_inspection_critical_items_comments)**: Enter any comments related to critical items from the previous inspection.
-* **Facilities Previous Inspection Critical Items Scores (facilities_previous_inspection_critical_items_scores)**: Select 'Yes' or 'No' for each critical item identified during the previous inspection.
-* **Facilities Previous Inspection Critical Items Scores Score (facilities_previous_inspection_critical_items_scores_score)**: Enter the score for each critical item identified during the previous inspection.
-* **Facilities Previous Inspection Critical Items Scores Comments (facilities_previous_inspection_critical_items_scores_comments)**: Enter any comments related to critical items from the previous inspection.
+* **Facility Name** (`Facility Name`, `text`, required): The official name of the facility, as shown on its permit or license.
+* **Date of Inspection** (`Date of Inspection`, `date`, required): The date the inspection is being performed.
+* **Facility Type** (`Facility Type`, `select_one`, required): The kind of facility, such as Restaurant, Retail Food, Grocery Store, Childcare, School, or Other.
+* **Facility Address** (`Facility Address`, `text`, required): The street address of the facility being inspected.
+* **Facility Phone** (`Facility Phone`, `text`, optional): The primary phone number on file for the facility.
+* **Facility Email** (`Facility Email`, `email`, optional): The primary email address on file for the facility, if one is available.
+* **Has the Facility Been Inspected Before?** (`Has the Facility Been Inspected Before?`, `select_one`, required): Whether the facility has a prior inspection on record.
+* **Date of Previous Inspection** (`Date of Previous Inspection`, `date`, optional): When the most recent prior inspection took place; leave blank if there is no inspection history.
+* **Previous Inspection Score** (`Previous Inspection Score`, `number`, optional): The score or grade awarded at the most recent inspection, if one was given.
+* **Critical Violations at Previous Inspection** (`Critical Violations at Previous Inspection`, `select_one`, required): Whether critical violations were documented during the most recent inspection.
+* **Comments on Inspection History** (`Comments on Inspection History`, `note`, optional): Notes on prior findings, open violations, or context the inspector should know before starting.
 
-## Tips
+Tips: Record dates and scores exactly as they appear in the facility's inspection records. If the facility has never been inspected before, leave the previous-inspection fields blank rather than guessing. Double-check the spelling of the facility name and address so the record matches the facility's permit.
 
-* Make sure to answer all required fields accurately.
-* If the facility has had previous inspections, ensure you enter the correct scores and comments.
-* If the facility has not had previous inspections, select 'No' for all previous inspection fields.
-* Be thorough and complete in your assessment to ensure accurate scoring and comments.
+## Before publishing
+This form records inspection preparation information; completing it does not certify that a facility is compliant, and it should not be presented as an official inspection report or citation. Scores and violation details entered here are only as reliable as the records they come from, so verify them against the health department's own files before publishing any summary. If the form will be completed by facility operators rather than inspectors, do not imply that a submitted form replaces a formal inspection or inspection fee. Review your jurisdiction's public-health record rules before storing facility contact details or prior findings, and keep the completed records confidential and access-controlled. Confirm that any grade or scoring system you reference in help text matches the one your agency actually uses.

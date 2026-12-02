@@ -4,92 +4,79 @@ inputSchema:
     title: Workshop Knowledge Assessment Form
     pages:
     - id: 1
-      name: workshop_knowledge_assessment_form
-      label: participant_details
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter the full name of the participant being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_details
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: participant_details
-      label: email
-      hint: null
+      name: participant_email
+      label: Participant Email
+      hint: Enter the participant's email address so the assessment can be shared.
       type: email
       options: []
       required: false
-    - id: 4
-      name: participant_details
-      label: phone
-      hint: null
+    - id: 3
+      name: participant_phone
+      label: Participant Phone
+      hint: Optional — enter the participant's phone number.
       type: text
       options: []
       required: false
-    - id: 5
-      name: participant_details
-      label: session
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: participant_details
-      label: attended_session
-      hint: null
+    - id: 4
+      name: session_attended
+      label: Session Attended
+      hint: Select which session of the workshop the participant attended.
       type: select_one
       options:
       - Session 1
       - Session 2
       - Session 3
+      required: true
+    - id: 5
+      name: workshop_knowledge
+      label: Workshop Knowledge
+      hint: Assess what the participant learned, such as the key concepts they understood and skills they gained.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: session_consistency
+      label: Session Consistency
+      hint: Comment on how consistently the participant engaged across the session or sessions.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: session_outcomes
-      label: workshop_knowledge
-      hint: null
+      name: trainer_evaluation
+      label: Trainer Evaluation
+      hint: Provide feedback on the trainer's delivery, skills, and attitude.
       type: text
       options: []
       required: false
     - id: 8
-      name: session_outcomes
-      label: sessionistency
-      hint: null
+      name: trainer_feedback
+      label: Trainer Feedback
+      hint: Add any further comments about the trainer's performance.
       type: text
       options: []
       required: false
     - id: 9
-      name: trainer_evaluation
-      label: trainer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: trainer_evaluation
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: overall_evaluation
-      label: overall
-      hint: null
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate the participant's overall performance in the workshop.
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
+      - Needs Improvement
       required: true
-    - id: 12
+    - id: 10
       name: additional_comments
-      label: comments
-      hint: null
+      label: Additional Comments
+      hint: Add anything else about the participant's performance or the workshop.
       type: text
       options: []
       required: false

@@ -1,61 +1,38 @@
-# Economic Excellence Award Nomination Form - Help Guide
+# Economic Excellence Award Nomination Form
+
 ## Purpose
-The purpose of this form is to collect information for an Economic Excellence Award Nomination. It is used to gather details about the nominee and the nominator to facilitate the nomination process.
 
-## How To Complete This Form
+This form collects a formal nomination for an Economic Excellence award — who is being nominated, who is submitting the nomination, and the evidence behind it. It is used by colleagues, partners, or community members to put forward a person or organization for recognition in categories such as business growth, community economic impact, or sustainable development. Each submission is one nomination for one nominee in one award year.
 
-1. Select the "Award Category" to determine whether or not to submit a nomination.
-2. Fill out the "nominator" fields with your details if you are submitting the nomination. 
-   - If you are the nominee, fill out the "nominee" fields with your details.
-3. Enter the "Award Year" of the nomination.
-4. Complete any additional fields as required and relevant to your nomination.
+## How to Complete This Form
 
-## Field-by-Field Explanation
-- **Award Category**: This field determines whether or not to submit a nomination.
-  * `Award Category`: <select_one> field, with options "Yes" and "No" - select "Yes" to submit a nomination.
-- **Nominator Name**: This field is for your name as the nominator.
-  * `nominator_name`: <text> field, enter your full name.
-- **Nominator Organization**: This field is for your organization name as the nominator.
-  * `nominator_organization`: <text> field, enter your organization name.
-- **Nominator Job Title**: This field is for your job title as the nominator.
-  * `nominator_job_title`: <text> field, enter your job title.
-- **Nominator Email**: This field is for your email as the nominator.
-  * `nominator_email`: <email> field, enter your email address.
-- **Nominator Phone**: This field is for your phone number as the nominator.
-  * `nominator_phone`: <text> field, enter your phone number.
-- **Nominator Address**: This field is for your address as the nominator.
-  * `nominator_address`: <text> field, enter your address.
-- **Submittor Name**: This field is for your name as the submittor.
-  * `submittor_name`: <text> field, enter your name.
-- **Submittor Organization**: This field is for your organization name as the submittor.
-  * `submittor_organization`: <text> field, enter your organization name.
-- **Submittor Job Title**: This field is for your job title as the submittor.
-  * `submittor_job_title`: <text> field, enter your job title.
-- **Submittor Email**: This field is for your email as the submittor.
-  * `submittor_email`: <email> field, enter your email address.
-- **Submittor Phone**: This field is for your phone number as the submittor.
-  * `submittor_phone`: <text> field, enter your phone number.
-- **Submittor Address**: This field is for your address as the submittor.
-  * `submittor_address`: <text> field, enter your address.
-- **Award Year**: This field is for the year of the award.
-  * `award_year`: <number> field, enter the year.
-- **Nominee Name**: This field is for the nominee's name.
-  * `nominee_name`: <text> field, enter the nominee's name.
-- **Nominee Organization**: This field is for the nominee's organization.
-  * `nominee_organization`: <text> field, enter the nominee's organization name.
-- **Nominee Job Title**: This field is for the nominee's job title.
-  * `nominee_job_title`: <text> field, enter the nominee's job title.
-- **Nominee Email**: This field is for the nominee's email.
-  * `nominee_email`: <email> field, enter the nominee's email address.
-- **Nominee Phone**: This field is for the nominee's phone number.
-  * `nominee_phone`: <text> field, enter the nominee's phone number.
-- **Nominee Address**: This field is for the nominee's address.
-  * `nominee_address`: <text> field, enter the nominee's address.
-- **Supporting Materials**: This field is for any supporting materials that can be provided.
-  * `supporting_materials`: <text> field, enter any supporting materials.
-- **Supporting Materials URL**: This field is for any URL of supporting materials.
-  * `supporting_materials_url`: <text> field, enter the URL.
-- **Submittor Notes**: This field is for any additional comments from the submittor.
-  * `submittor_notes`: <text> field, enter any additional comments.
-- **Submittor Agreed**: This field determines if the submittor agreed to the submission.
-  * `submittor_agreed`: <select_one> field, with options "Yes" and "No".
+1. Select the award category and enter the award year.
+2. Enter the nominee's name, organization, and job title, plus email or phone only if you have permission to share them.
+3. Enter your own name, organization, job title, email, and phone so the committee can contact you.
+4. Write a concise summary of the nominee's key achievement, followed by supporting details and measurable evidence.
+5. Paste a link to any portfolio, report, or press coverage if available.
+6. Confirm the nominator declaration and submit.
+
+## Field-by-Field Guide
+
+- **Award Category** — The specific Economic Excellence category for this nomination. Required.
+- **Award Year** — Four-digit year of the award cycle. Required.
+- **Nominee Name** — Full name of the person or organization being nominated. Required.
+- **Nominee Organization** — Company or organization name of the nominee. Required.
+- **Nominee Job Title** — Current title or role of the nominee. Optional.
+- **Nominee Email / Nominee Phone** — Contact details for the nominee. Optional; include only with the nominee's permission.
+- **Your Name (Nominator)** — Your full name as the person submitting the nomination. Required.
+- **Your Organization / Your Job Title** — Your employer and role. Optional.
+- **Your Email** — Your email for committee follow-up. Required.
+- **Your Phone** — Your phone for follow-up questions. Optional.
+- **Summary of Achievement** — A few sentences capturing the nominee's key economic achievement. Required.
+- **Supporting Details and Evidence** — Measurable results, examples, or impact statements. Required.
+- **Link to Supporting Materials** — URL to reports, portfolios, or coverage. Optional.
+- **Nominator Declaration** — Confirmation that the information is accurate and you have permission to nominate. Required to submit.
+
+## Before Publishing
+
+- **Remove duplicate sections and fix labels before use.** This template previously had three near-identical contact blocks with misspelled labels (for example, "submittor") and Yes/No placeholders where award categories belonged. Review the hosted form to confirm only one nominator block and one nominee block appear, with correctly spelled labels.
+- **Handle nominee contact data with consent.** Only request a nominee's email or phone if the nominee has agreed to be nominated and to have that information shared with your committee. Limit access to nomination data to the review panel and retain it only for the award cycle.
+- **This form collects a nomination, not an official award determination.** Submitting a nomination does not guarantee review, shortlisting, or receipt of an award. Have your committee validate evidence against the published criteria before announcing recipients, and do not imply government or regulatory endorsement unless one formally exists.
+- **Set a clear deadline and eligibility rule.** Publish the nomination window, who may nominate, whether self-nominations are allowed, and how many nominations one person may submit, so the form matches the program rules you enforce.

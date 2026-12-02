@@ -1,45 +1,30 @@
-# equipment_inspection_check_in_form - Help Guide
+# Equipment Inspection Check-In Form — Help Guide
+
 ## Purpose
-The equipment inspection check-in form is used to record the details of an equipment inspection process.
+
+This form records the check-in inspection of equipment arriving for service, use, or return, so that condition, inspection outcome, and responsibility are documented in one place. It is used by technicians, supervisors, or equipment custodians at intake and collects equipment identity, observed condition, inspection result, and who performed the check.
 
 ## How To Complete This Form
-1. Select the type of equipment being inspected from the equipment type options.
-2. Choose the status of the equipment from the equipment status options.
-3. Describe the condition of the equipment.
-4. Enter the equipment serial number.
-5. Enter the date of purchase.
-6. Enter the last maintenance date for the equipment.
-7. Enter the next scheduled maintenance date for the equipment.
-8. Provide any relevant remarks about the equipment.
-9. Select any relevant personnel assigned to the equipment.
-10. Select anyone who checked the equipment.
-11. Enter the date and time the equipment was checked.
-12. Enter the time taken to check the equipment.
-13. Enter the location where the equipment was checked.
-14. Enter any additional remarks about the inspection.
+
+1. Identify the equipment by name or asset tag and select its type.
+2. Enter the serial number and describe the condition as you found it.
+3. Choose the inspection status and note where and when the check was performed and who did it.
+4. Add the next maintenance due date and any notes about defects or follow-up needed, then submit.
 
 ## Field-by-Field Explanation
-* **equipment_type** (`equipment_type`, select_one, required/optional): This field allows you to select the type of equipment being inspected.
-* **equipment_status** (`equipment_status`, select_multiple, required/optional): This field is for choosing the status of the equipment.
-* **condition** (`condition`, text, required/optional): Enter a description of the equipment's condition.
-* **serial_number** (`serial_number`, text, required/optional): Enter the serial number of the equipment.
-* **purchase_date** (`purchase_date`, date, required/optional): Enter the date the equipment was purchased.
-* **last_maintenance_date** (`last_maintenance_date`, date, required/optional): Enter the date of the last scheduled maintenance.
-* **next_maintenance_date** (`next_maintenance_date`, date, required/optional): Enter the date of the next scheduled maintenance.
-* **remarks** (`remarks`, note, required/optional): Provide any additional remarks about the equipment.
-* **assigned_to** (`assigned_to`, select_multiple, required/optional): Select any personnel assigned to the equipment.
-* **checked_by** (`checked_by`, select_multiple, required/optional): Select the personnel who checked the equipment.
-* **checked_date** (`checked_date`, date, required/optional): Enter the date the equipment was checked.
-* **checked_time** (`checked_time`, time, required/optional): Enter the time the equipment was checked.
-* **check_in_time** (`check_in_time`, time, required/optional): Enter the time the check-in process took.
-* **check_out_time** (`check_out_time`, time, required/optional): Enter the time the check-out process took.
-* **location** (`location`, text, required/optional): Enter the location where the equipment was checked.
-* **remarks_2** (`remarks_2`, note, required/optional): Enter any additional remarks about the equipment.
-* **remarks_3** (`remarks_3`, note, required/optional): Enter any additional remarks about the equipment.
-* **remarks_4** (`remarks_4`, note, required/optional): Enter any additional remarks about the equipment.
-* **remarks_5** (`remarks_5`, note, required/optional): Enter any additional remarks about the equipment.
-* **remarks_6** (`remarks_6`, note, required/optional): Enter any additional remarks about the equipment.
-* **remarks_7** (`remarks_7`, note, required/optional): Enter any additional remarks about the equipment.
-* **remarks_8** (`remarks_8`, note, required/optional): Enter any additional remarks about the equipment.
-* **remarks_9** (`remarks_9`, note, required/optional): Enter any additional remarks about the equipment.
-* **remarks_10** (`remarks_10`, note, required/optional): Enter any additional remarks about the equipment.
+
+- **Equipment Name or ID** (Text, Required): Asset tag, inventory number, or common name that uniquely identifies the item in your system.
+- **Equipment Type** (Select One, Required): Category used for routing and reporting, e.g., Machinery, Electrical, or Safety Equipment.
+- **Serial Number** (Text, Optional): Manufacturer's serial number for warranty and traceability.
+- **Condition on Arrival** (Text, Optional): What you observed at intake — clean, dirty, damaged, missing parts. Be specific enough to prevent later disputes.
+- **Inspection Status** (Select One, Required): The intake decision: Passed, Failed, Needs Maintenance, or Out of Service.
+- **Inspection Location** (Text, Optional): Where the check occurred, such as "Warehouse Bay 2" or "Building A Workshop."
+- **Inspected By** (Text, Required): Person accountable for the inspection findings.
+- **Inspection Date** (Date, Required): When the check-in inspection happened.
+- **Inspection Time** (Time, Optional): Time of day for shift or sequence tracking.
+- **Next Maintenance Due** (Date, Optional): Next scheduled service date, if one is known at check-in.
+- **Inspection Notes** (Text, Optional): Defects, corrective actions, or parts ordered. Record enough detail for the next person handling the equipment.
+
+## Before Publishing
+
+Decide which fields are mandatory for your workflow and whether photos or supporting checklists should be attached through a separate process — this form collects the intake record, not detailed repair diagnostics. Clarify who is authorized to mark equipment as Passed or Out of Service and where failed equipment should be segregated. This check-in does not certify ongoing safety or regulatory compliance; schedule formal inspections per manufacturer and safety requirements, and ensure only qualified personnel perform them. Retain records per your asset-management policy.

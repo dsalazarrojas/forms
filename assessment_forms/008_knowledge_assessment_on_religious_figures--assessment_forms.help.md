@@ -1,15 +1,32 @@
-# knowledge-assessment-on-religious-figures - Help Guide
-## Purpose
-This form is designed to collect data on end users' opinions or attitudes towards specific religious figures.
-## How To Complete This Form
-To complete this form, follow the instructions in the "How To Complete This Form" section above.
-## Field-by-Field Explanation
-* **form-questions**: This is a text field where users can provide their thoughts or opinions about religious figures.
-* **religious-leaders**: This field asks users to select whether they agree or disagree with the statement.
-* **form-sections**: This is a text field where users can provide additional information or context about their assessment.
-* **section-one**: This field is likely a placeholder for section one of a longer form, but in this simplified version, it's a text field.
-* **question-one**: This field asks users to answer a specific question about a religious figure.
-* **correct-answer**: This field requires users to select the correct answer from the provided options.
-* **score**: This is an optional field for users to input their own score or assessment.
+# Knowledge Assessment on Religious Figures - Help Guide
 
-**Tips**: Please answer all required fields (denoted by an asterisk \*) and provide as much information as possible to help with your assessment.
+## Purpose
+
+This assessment measures general knowledge of major religious figures and their historical roles across several traditions. It is used by instructors and study groups to benchmark baseline knowledge before a course on world religions or comparative history. The form collects the participant's identity and a short set of factual knowledge checks plus a self-rated confidence item.
+
+## How To Complete This Form
+
+1. Enter your name and the course or group context so your instructor can return feedback.
+2. Read each knowledge question carefully and select the single best answer. Do not search external sources if your instructor has asked for unaided responses.
+3. Rate your overall confidence and use the final comments field for any background or questions you want to discuss.
+
+## Field-by-Field Explanation
+
+* **Your Name** (`participant_name`, text, required): Your full name for scoring.
+* **Course or Context** (`assessment_context`, text, optional): Class or study group this assessment belongs to.
+* **Which figure is traditionally regarded as the founder of Buddhism?** (`question_one`, select_one, required): Factual check — select Siddhartha Gautama (the Buddha), Confucius, Laozi, or Zoroaster.
+* **Which religious figure led the Exodus as described in the Hebrew Bible?** (`question_two`, select_one, required): Factual check — Moses, Abraham, David, or Solomon.
+* **Who is regarded as the final prophet in Islam?** (`question_three`, select_one, required): Factual check — Muhammad, Jesus, Moses, or Buddha.
+* **Which figure is central to the concept of ahimsa in Jainism and influenced Gandhi?** (`question_four`, select_one, required): Factual check — Mahavira, Guru Nanak, Martin Luther, or Augustine.
+* **How confident are you in your answers above?** (`question_five`, select_one, optional): Self-rated confidence from Very Confident to Guessing.
+* **Additional Comments or Questions** (`additional_comments`, note, optional): Background, study context, or questions for follow-up discussion.
+
+## Tips
+
+* Answer based on what you know today — the confidence question helps instructors interpret results.
+* If you are unsure, choose your best guess rather than leaving a required question blank.
+* Use the comments field to note if a question was unclear or covered material you have not yet studied.
+
+## Before Publishing
+
+This is a general-knowledge check, not a measure of religious belief, commitment, or personal identity — avoid using scores to characterize participants' faith. Present all traditions respectfully and ensure questions are reviewed for factual accuracy by someone with subject-matter knowledge. Make clear whether the assessment is graded or formative, who will see results, and that participants may decline to answer any item. Do not add questions that ask respondents to state or rank their own religious affiliation unless you have a specific, disclosed purpose and consent.

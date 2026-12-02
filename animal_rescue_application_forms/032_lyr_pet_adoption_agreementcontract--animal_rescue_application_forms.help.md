@@ -1,21 +1,28 @@
-# lyr_pet_adoption_agreementcontract - Help Guide
+# LYR Pet Adoption Agreement and Contract - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information for pet adoption purposes. It's designed to capture essential details about the adoption process, pet history, and care requirements.
+This agreement form supports the LYR rescue adoption process for dogs and cats in the organization's care. It is used by prospective adopters and rescue staff to document adopter contact details, the specific pet requested, the home environment, the daily care plan, and formal acceptance of the adoption contract terms.
 
 ## How To Complete This Form
-1.  Fill in the required fields marked as `required: true` with accurate and complete information.
-2.  For fields with no specified hints, you can enter any additional information you think is relevant to the adoption process.
-3.  Review your entries for accuracy before submitting the form.
+1. Enter your legal name, email, and phone so staff can contact you.
+2. Identify the pet by name or Kennel ID as listed on the rescue site.
+3. Describe your home environment, household members, and any current pets.
+4. Explain your daily care commitment including feeding, exercise, and veterinary plans.
+5. Confirm your understanding of fees and policies, then sign by typing your full name.
 
 ## Field-by-Field Explanation
-* **Adoption Information (<name>: Adoption Information, <type>: text, required)**: Enter the name(s) of the pet you are interested in adopting and any additional information about the adoption process.
-* **Adoption History and Health (<name>: Adoption History and Health, <type>: text, required)**: Provide any relevant history about the pet, including medical conditions or previous living situations.
-* **Care Requirements (<name>: Care Requirements, <type>: text, required)**: Describe the environment and living arrangements you can provide for the pet, including space, nutrition, and socialization needs.
-* **Contract Agreement (<name>: Contract Agreement, <type>: text, required)**: Confirm that you have read and agree to the terms and conditions of the adoption, including any specific requirements or responsibilities.
-* **Rescue Information (<name>: Rescue Information, <type>: text, required)**: Enter any relevant information about the rescue organization or individual providing the pet, including their contact details.
-* **Additional Information (<name>: Additional Information, <type>: text, required)**: Provide any other relevant details not covered by previous fields, such as your personal or professional experience caring for animals.
- 
+* **Adopter Full Name** (`adopter_full_name`, text, required): Legal name for the contract.
+* **Adopter Email Address** (`adopter_email`, email, required): Primary contact email.
+* **Adopter Phone Number** (`adopter_phone`, text, required): Best phone to reach you.
+* **Pet Name or ID of Interest** (`pet_of_interest`, text, required): Exact pet identifier.
+* **Home Environment and Housing Type** (`home_environment`, text, required): Home type, yard access, household members, other pets.
+* **Care Commitment and Daily Plan** (`care_commitment`, text, required): Daily time, exercise, feeding, and vet care arrangements.
+* **Adoption Fee and Policy Acknowledgment** (`adoption_fee_ack`, select_one, required): Confirmation of understanding.
+* **Contract Agreement and Signature Intent** (`contract_agreement`, text, required): Typed signature indicating agreement.
+
+## Before publishing
+Customize fee amounts, return and rehoming clauses, spay or neuter requirements, and any breed-specific or local ordinance language to match your rescue's actual contract. This form records an agreement intent and does not itself create a legally enforceable contract without your organization's signed process and applicable law — have counsel review before use. Keep adopter data private and define retention.
+
 ## Tips
-- Double-check your entries for accuracy and completeness before submitting the form.
-- Ensure you have the necessary resources and space for the pet's care and well-being.
-- Consider attaching supporting documents, such as veterinary records or behavioral assessments, to provide a more comprehensive understanding of the pet's needs and history.
+* Be thorough about your home and schedule — it speeds approval.
+* Contact the rescue directly if you have fee or policy questions before signing.

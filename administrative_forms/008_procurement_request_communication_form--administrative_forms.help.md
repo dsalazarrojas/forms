@@ -1,38 +1,36 @@
-# procurement_request_communication_form - Help Guide
+# Procurement Request Form — Help Guide
+
 ## Purpose
-The Procurement Request Communication Form is designed to gather information about procurement requests from internal teams and stakeholders. This form helps streamline the procurement process by providing a clear and structured way to capture details about the request.
 
-## How To Complete This Form
+This form lets any employee submit a structured request for goods or services to the procurement team. It is used to communicate what is needed, why it is needed, and when it is needed so the request can be reviewed, approved, and sourced without back-and-forth. It collects request details, category, estimated cost, timing, and requester contact information.
 
-To complete this form, please follow these steps:
+## How to Complete This Form
 
-1. Provide a brief description of the procurement request in the **Request Details** field.
-2. Select the type of procurement request you are making by choosing one of the options in the **Procurement Type** field.
-3. If applicable, specify the procurement value and status in the **Procurement Value** and **Procurement Status** fields.
-4. Identify the category of goods or services requested in the **Procurement Category** field.
-5. Enter the name and contact information of the individual or team requesting the procurement in the **Procurement Requester** and **Procurement Contact** fields.
-6. Enter the email address of the procurement requester in the **Procurement Email** field.
-7. Optionally, provide any additional phone contact information in the **Procurement Phone** field.
-8. If necessary, include any additional notes about the request in the **Note** field.
+1. Give your request a clear title and describe the goods or services, quantities, and specifications in detail.
+2. Select the procurement type and category so the request is routed to the right buyer.
+3. Enter an estimated value and the date you need the items or services by.
+4. Add your name, department, and contact email, then explain the business justification.
 
 ## Field-by-Field Explanation
-- **Request Details**: A brief description of the procurement request, including what is being requested and any relevant context.
-  * This is the main area for describing the request, please keep it concise.
-- **Procurement Type**: The type of procurement request, either Goods or Service.
-  * This will help us understand what you need, and guide further processing.
-- **Procurement Value**: The monetary value or amount of the procurement request.
-  * If this is a service request, consider specifying a time-based value or other relevant details.
-- **Procurement Status**: The status of the procurement request, either Draft or Approved.
-  * This will help us track the progress of the request.
-- **Procurement Category**: The category or type of goods or services being requested.
-  * This will help us ensure the request goes to the correct department or team.
-- **Procurement Requester**: The name of the individual or team making the procurement request.
-  * This will help us address any questions or requests for clarification directly.
-- **Procurement Contact**: The contact person or contact information for the requester.
-  * This will help us establish a connection point for follow-up questions or requests.
-- **Procurement Email**: The email address of the requestor.
-  * This is the best way for us to reach out with any updates or questions.
-- **Procurement Phone**: Any additional phone contact information for the requester.
-  * This can be helpful for urgent or follow-up matters.
-- **Note**: Any additional notes or comments about the request.
-  * This can be useful for clarifying or tracking any issues that may arise.
+
+* **Request Title** (`request_title`, text, required): One-line summary that appears in approval queues.
+* **Detailed Description** (`request_details`, text, required): What you need, how many, and any specs or vendor preferences.
+* **Procurement Type** (`procurement_type`, select_one, required): Goods, Services, or both.
+* **Category** (`procurement_category`, select_one, required): The spend category — determines which buyer reviews it.
+* **Estimated Value** (`estimated_value`, text, optional): Approximate cost with currency. Leave blank if unknown and note that in the description.
+* **Needed By Date** (`needed_by_date`, date, optional): Required delivery or start date.
+* **Requester Name** (`requester_name`, text, required): Your full name.
+* **Department** (`requester_department`, text, required): Team or cost center.
+* **Contact Email** (`requester_email`, email, required): Where procurement will send questions and decisions.
+* **Contact Phone** (`requester_phone`, text, optional): For urgent clarification only.
+* **Business Justification** (`justification`, text, optional): Why the spend is needed and the impact of not approving it.
+
+## Tips
+
+* Attach specifications or vendor quotes in your follow-up email if the description field is not enough — do not paste long tables into the form.
+* One request per form keeps approvals and budgets clean; avoid bundling unrelated items.
+* Check whether a preferred supplier or blanket agreement already covers your need before submitting.
+
+## Before Publishing
+
+This form starts an internal review; submitting it is not an approval, purchase order, or commitment to buy. Route submissions to an authorized approver and, where required, through competitive bidding or budget verification — do not rely on the form itself to enforce spending controls. Update the category list to match your organization's actual chart of accounts so requests do not misroute. Limit access to completed requests to procurement and finance staff, and do not collect banking or payment details through this form — handle those in your procurement system.

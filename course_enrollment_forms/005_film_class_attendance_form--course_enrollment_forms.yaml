@@ -4,93 +4,48 @@ inputSchema:
     title: Film Class Attendance Form
     pages:
     - id: 1
-      name: session_id
-      label: Session Id
-      hint: null
-      type: number
+      name: student_name
+      label: Student Name
+      hint: Enter the full name of the student.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: student_id
-      label: Student Id
-      hint: null
-      type: number
+      name: student_email
+      label: Student Email
+      hint: Enter the student's email address, if available.
+      type: email
       options: []
       required: false
     - id: 3
-      name: student_name
-      label: Student Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: session_date
       label: Session Date
-      hint: null
+      hint: Enter the date of the class session.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: attendance_status
+      label: Attendance Status
+      hint: Select the student's attendance for this session.
+      type: select_one
+      options:
+      - Present
+      - Late
+      - Excused
+      - Absent
+      required: true
     - id: 5
-      name: session_time
-      label: Session Time
-      hint: null
-      type: time
+      name: film_title
+      label: Film Title
+      hint: Enter the title of the film shown during this session.
+      type: text
       options: []
       required: false
     - id: 6
-      name: session_start_time
-      label: Session Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: session_end_time
-      label: Session End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: feedback
+      name: session_feedback
       label: Session Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: attended
-      label: Attended
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: attended_all
-      label: Attended All
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: attended_partially
-      label: Attended Partially
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: attended_none
-      label: Attended None
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: feedback
-      label: Feedback
-      hint: null
+      hint: Rate the student's engagement or the session, if applicable.
       type: select_one
       options:
       - Excellent
@@ -98,36 +53,10 @@ inputSchema:
       - Fair
       - Poor
       required: false
-    - id: 14
-      name: attended_all
-      label: Did You Attend All Sessions?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: session_notes
-      label: Session Notes
-      hint: null
+    - id: 7
+      name: notes
+      label: Notes or Comments
+      hint: Add any notes about the student, the session, or the film.
       type: note
       options: []
-      required: false
-    - id: 16
-      name: film_notes
-      label: Film Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: session_comments
-      label: Session Comments
-      hint: null
-      type: select_multiple
-      options:
-      - Agreed
-      - Disagreed
-      - Neutral
       required: false

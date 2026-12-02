@@ -1,117 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: employee_mood_check_in_survey
+    title: Employee Mood Check-In Survey
     pages:
     - id: 1
       name: employee_survey
-      label: Employee Survey
-      hint: null
+      label: What is driving your mood today?
+      hint: One or two sentences on the biggest factor affecting your week, positive or negative
       type: text
       options: []
       required: false
     - id: 2
       name: mood_level
       label: How would you rate your current mood?
-      hint: null
+      hint: Scale of 1 to 5 — 1 means a rough day, 3 means okay, 5 means a great day
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: energy_level
       label: How would you rate your energy level?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is drained, 3 is average, 5 is fully energized
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: motivation_level
       label: How would you rate your motivation level?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is struggling to get started, 3 is steady, 5 is highly driven
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
       name: stress_level
       label: How would you rate your stress level?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is calm, 3 is busy but manageable, 5 is overwhelmed
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: support_system
-      label: How would you rate the support system?
-      hint: null
+      label: How supported do you feel at work?
+      hint: Consider your manager and teammates combined when answering
       type: select_one
       options:
-      - Good
-      - Not good
+      - Very supported
+      - Somewhat supported
       - Neutral
+      - Not very supported
       required: false
     - id: 7
       name: feedback
       label: Is there anything you would like to tell your team or manager?
-      hint: null
-      type: note
+      hint: Open message — what is helping, what is getting in the way, or anything worth raising now
+      type: text
       options: []
       required: false
     - id: 8
       name: manager_survey
       label: How would you rate your manager's performance?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is poor, 3 is adequate, 5 is excellent
       type: number
       options: []
       required: false
     - id: 9
       name: team_mood
       label: How would you rate your team's mood?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is tense, 3 is mixed, 5 is upbeat
       type: number
       options: []
       required: false
     - id: 10
       name: company_values
       label: How well do you understand our company values?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is unclear, 3 is somewhat clear, 5 is crystal clear
       type: number
       options: []
       required: false
     - id: 11
       name: job_fit
       label: How well do you fit in the organization?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is poor fit, 3 is acceptable, 5 is strong fit between your role and strengths
       type: number
       options: []
       required: false
     - id: 12
       name: work_life_balance
       label: How well is your work-life balance?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is unbalanced, 3 is workable, 5 is healthy
       type: number
       options: []
       required: false
     - id: 13
       name: career_development
       label: Do you see opportunities for career development within the company?
-      hint: null
+      hint: Answer based on real paths you could picture taking here
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not sure
       required: false
     - id: 14
       name: team_collaboration
       label: How would you rate your collaboration with your team members?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is siloed, 3 is uneven, 5 is seamless teamwork
       type: number
       options: []
       required: false
     - id: 15
       name: company_newsletter
       label: How do you like our company newsletter?
-      hint: null
-      type: select_multiple
+      hint: Pick the one answer that best matches how you feel
+      type: select_one
       options:
       - Like
       - Don't like
@@ -120,8 +121,8 @@ inputSchema:
     - id: 16
       name: company_events
       label: How do you feel about company events?
-      hint: null
-      type: select_multiple
+      hint: Pick the one answer that best matches how you feel
+      type: select_one
       options:
       - Like
       - Don't like
@@ -130,14 +131,14 @@ inputSchema:
     - id: 17
       name: training_and_development
       label: How would you rate the quality of our training and development opportunities?
-      hint: null
+      hint: Scale of 1 to 5 — 1 is poor, 3 is adequate, 5 is excellent
       type: number
       options: []
       required: false
     - id: 18
       name: diversity_inclusion
       label: How important is diversity and inclusion within the company?
-      hint: null
+      hint: How much the topic matters to you personally, not how well the company is doing
       type: select_one
       options:
       - Very important
@@ -148,8 +149,8 @@ inputSchema:
     - id: 19
       name: communication_channels
       label: How would you rate the communication channels?
-      hint: null
-      type: select_multiple
+      hint: Pick the one answer that best describes tools like email, chat, and meetings overall
+      type: select_one
       options:
       - Effective
       - Not effective
@@ -158,8 +159,8 @@ inputSchema:
     - id: 20
       name: manager_delegation
       label: How would you rate the level of delegation by your manager?
-      hint: null
-      type: select_multiple
+      hint: Pick the one answer that best describes how work comes to you
+      type: select_one
       options:
       - High
       - Low
@@ -168,8 +169,8 @@ inputSchema:
     - id: 21
       name: manager_availability
       label: How often do you see your manager?
-      hint: null
-      type: select_multiple
+      hint: Pick the frequency that best describes your typical contact, in person or remote
+      type: select_one
       options:
       - Often
       - Rarely
@@ -178,8 +179,8 @@ inputSchema:
     - id: 22
       name: team_support
       label: How would you rate the level of support from your team members?
-      hint: null
-      type: select_multiple
+      hint: Pick the one answer that best describes day-to-day backup from colleagues
+      type: select_one
       options:
       - High
       - Low
@@ -188,8 +189,8 @@ inputSchema:
     - id: 23
       name: work_safety
       label: How would you rate the safety and security of your workspace?
-      hint: null
-      type: select_multiple
+      hint: Physical safety and general security of where you usually work
+      type: select_one
       options:
       - Good
       - Bad
@@ -198,7 +199,7 @@ inputSchema:
     - id: 24
       name: job_satisfaction
       label: How satisfied are you with your job?
-      hint: null
+      hint: Overall satisfaction right now, considering everything together
       type: select_one
       options:
       - Satisfied
@@ -208,8 +209,8 @@ inputSchema:
     - id: 25
       name: open_communication
       label: How would you rate the open communication within the company?
-      hint: null
-      type: select_multiple
+      hint: Whether information flows honestly across teams and levels
+      type: select_one
       options:
       - Open
       - Closed

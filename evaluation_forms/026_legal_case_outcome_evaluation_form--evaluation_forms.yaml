@@ -1,110 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: legal_case_outcome_evaluation_form
+    title: Legal Case Outcome Review
     pages:
     - id: 1
       name: case_id
-      label: Case ID
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 2
-      name: case_type
-      label: Case Type
-      hint: null
-      type: select_one
-      options:
-      - Case Management
-      - Litigation
-      - Mediation
-      - Arbitration
-      required: true
-    - id: 3
-      name: outcome
-      label: Outcome
-      hint: null
-      type: select_one
-      options:
-      - Positive
-      - Negative
-      - Neutral
-      - Unsatisfactory
-      required: true
-    - id: 4
-      name: case_value
-      label: Case Value
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: client_attitude
-      label: Client Attitude
-      hint: null
-      type: select_one
-      options:
-      - Very Positive
-      - Positive
-      - Negative
-      - Unsatisfactory
-      required: true
-    - id: 6
-      name: lawyer_attitude
-      label: Lawyer Attitude
-      hint: null
-      type: select_one
-      options:
-      - Very Positive
-      - Positive
-      - Negative
-      - Unsatisfactory
-      required: true
-    - id: 7
-      name: court_procedure
-      label: Court Procedure
-      hint: null
-      type: select_one
-      options:
-      - Very Efficient
-      - Efficient
-      - Inefficient
-      - Not Applicable
-      required: true
-    - id: 8
-      name: court_fees
-      label: Court Fees
-      hint: null
-      type: select_one
-      options:
-      - Very High
-      - High
-      - Low
-      - Not Applicable
-      required: true
-    - id: 9
-      name: lawyer_fees
-      label: Lawyer Fees
-      hint: null
-      type: select_one
-      options:
-      - Very High
-      - High
-      - Low
-      - Not Applicable
-      required: true
-    - id: 10
-      name: overall_experience
-      label: Overall Experience
-      hint: null
+      label: Case File or Matter Number
+      hint: Your firm's or department's internal identifier for this matter.
       type: text
       options: []
       required: true
+    - id: 2
+      name: handling_attorney
+      label: Handling Attorney or Case Manager
+      hint: Who was primarily responsible for the matter. Leave blank if you prefer not to attribute the review.
+      type: text
+      options: []
+      required: false
+    - id: 3
+      name: case_type
+      label: Matter Type
+      hint: How the matter was primarily handled or resolved.
+      type: select_one
+      options:
+      - Litigation
+      - Settlement
+      - Mediation
+      - Arbitration
+      - Case Management / Advisory
+      required: true
+    - id: 4
+      name: resolution_date
+      label: Resolution Date
+      hint: When the matter was concluded - judgment entered, settlement executed, or engagement ended.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: case_outcome
+      label: Case Outcome
+      hint: The practical result of the matter, not just its technical disposition.
+      type: select_one
+      options:
+      - Fully favorable
+      - Largely favorable
+      - Mixed result
+      - Largely unfavorable
+      - Unfavorable
+      required: true
+    - id: 6
+      name: final_case_value
+      label: Final Monetary Value
+      hint: Total settlement or judgment amount in whole currency units. Enter 0 or leave blank if none.
+      type: number
+      options: []
+      required: false
+    - id: 7
+      name: client_satisfaction
+      label: Client Satisfaction
+      hint: How satisfied the client expressed themselves with the result and the process, based on your interactions.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 8
+      name: attorney_performance
+      label: Internal Handling Assessment
+      hint: How well the team managed strategy, communication, deadlines, and budget on this matter.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Needs improvement
+      required: true
+    - id: 9
+      name: court_efficiency
+      label: Court or Forum Efficiency
+      hint: How smoothly the forum itself ran - scheduling, delays, and procedural burden. Choose Not Applicable if the matter never reached a forum.
+      type: select_one
+      options:
+      - Very efficient
+      - Efficient
+      - Inefficient
+      - Not Applicable
+      required: false
+    - id: 10
+      name: court_costs_assessment
+      label: Court Costs vs Expectations
+      hint: Whether filing fees and related forum costs came in as expected. Choose Not Applicable if there were none.
+      type: select_one
+      options:
+      - Much higher than expected
+      - Somewhat higher than expected
+      - As expected
+      - Lower than expected
+      - Not Applicable
+      required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
+      name: attorney_fees_assessment
+      label: Fees vs Budget
+      hint: Whether fees spent on the matter tracked the original estimate or budget.
+      type: select_one
+      options:
+      - Significantly over budget
+      - Somewhat over budget
+      - On budget
+      - Under budget
+      required: false
+    - id: 12
+      name: lessons_learned
+      label: Summary and Lessons Learned
+      hint: What worked, what did not, and what should change on similar matters in the future.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: additional_comments
+      label: Additional Notes
+      hint: Anything else worth recording for future reference.
       type: text
       options: []
       required: false

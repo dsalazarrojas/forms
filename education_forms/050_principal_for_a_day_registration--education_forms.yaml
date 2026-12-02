@@ -12,40 +12,76 @@
 inputSchema:
   type: object
   properties:
-    title: Principal For A Day Registration
+    title: Principal for a Day Registration Form
     pages:
     - id: 1
-      name: school_name
-      label: school name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Enter the full name of the student who wants to participate.
       type: text
       options: []
+      required: true
+    - id: 2
+      name: participant_grade
+      label: Participant Grade
+      hint: Optional. Select the grade level the participant is in.
+      type: select_one
+      options:
+      - Elementary
+      - Middle School
+      - High School
+      - Other
       required: false
     - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: preferred_date
-      label: Preferred Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: consent
-      label: Consent
-      hint: null
+      name: school_name
+      label: School Name
+      hint: Enter the name of the school the participant attends.
       type: text
       options: []
+      required: true
+    - id: 4
+      name: email
+      label: Email Address
+      hint: Enter the email address where the program coordinator can send the registration confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: preferred_date
+      label: Preferred Date
+      hint: Choose the date you would like to participate, subject to availability.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: reason_interest
+      label: Why Do You Want to Participate?
+      hint: Optional. Tell us what excites you about being principal for a day.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Enter the name of the parent or guardian approving this participation.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: consent
+      label: Participation Consent
+      hint: I consent to the participant taking part in the Principal for a Day activity.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: photo_consent
+      label: Photo Consent
+      hint: Optional. Do you give permission for photos taken during the activity to be shared by the school?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false

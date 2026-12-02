@@ -1,98 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: <string>
+    title: Project Milestone Feedback Survey
     pages:
     - id: 1
-      name: customer_satisfaction
-      label: customer_satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      name: project_name
+      label: Business or Project Name
+      hint: The project this milestone belongs to.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: contact_info
-      label: contact_information
-      hint: null
+      name: milestone_name
+      label: Milestone Name
+      hint: The specific milestone that was reached or is being reviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: milestone_comments
-      label: milestone_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: milestone_description
-      label: milestone_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: date
-      label: date
-      hint: null
+      name: milestone_date
+      label: Milestone Date
+      hint: The date the milestone was reached.
       type: date
       options: []
+      required: true
+    - id: 4
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Rate your satisfaction with this milestone, from 1 (very dissatisfied) to 5 (very satisfied).
+      type: select_one
+      options:
+      - '1 – Very dissatisfied'
+      - '2'
+      - '3'
+      - '4'
+      - '5 – Very satisfied'
+      required: true
+    - id: 5
+      name: deliverables_status
+      label: Were Milestone Deliverables Completed as Expected?
+      hint: Whether the agreed deliverables for this milestone were met.
+      type: select_one
+      options:
+      - 'Yes'
+      - Partially
+      - 'No'
+      required: true
+    - id: 6
+      name: schedule_status
+      label: Schedule Status
+      hint: Optional — whether the milestone was reached on time.
+      type: select_one
+      options:
+      - Ahead of schedule
+      - On schedule
+      - Behind schedule
+      required: false
+    - id: 7
+      name: communication_quality
+      label: Communication Quality
+      hint: Optional — how well the team kept you informed around this milestone, from 1 (very poor) to 5 (excellent).
+      type: select_one
+      options:
+      - '1 – Very poor'
+      - '2'
+      - '3'
+      - '4'
+      - '5 – Excellent'
       required: false
     - id: 8
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: what_went_well
+      label: What Went Well?
+      hint: Optional — the aspects of this milestone you were happiest with.
+      type: text
       options: []
       required: false
     - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: what_could_improve
+      label: What Could Be Improved?
+      hint: Optional — where the team could do better at the next milestone.
+      type: text
       options: []
       required: false
     - id: 10
-      name: business_name
-      label: business_name
-      hint: null
+      name: milestone_comments
+      label: Milestone Comments
+      hint: Optional — any other feedback about this milestone or the overall project.
       type: text
       options: []
       required: false
     - id: 11
-      name: milestone_name
-      label: milestone_name
-      hint: null
-      type: text
-      options: []
+      name: follow_up_preference
+      label: Follow-Up Preference
+      hint: Whether you'd like to be contacted about this feedback or the next milestone.
+      type: select_one
+      options:
+      - 'Yes, please contact me'
+      - No follow-up needed
       required: false
     - id: 12
-      name: milestone_date
-      label: milestone_date
-      hint: null
-      type: date
+      name: contact_email
+      label: Contact Email
+      hint: Only needed if you'd like follow-up. We'll use this to reach you.
+      type: email
       options: []
       required: false
     - id: 13
-      name: milestone_time
-      label: milestone_time
-      hint: null
-      type: time
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional — an alternative way to reach you for follow-up.
+      type: text
       options: []
       required: false

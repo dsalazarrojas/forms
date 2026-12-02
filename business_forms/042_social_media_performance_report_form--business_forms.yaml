@@ -1,133 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: social_media_performance_report_form
+    title: Social Media Performance Report Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
+      name: report_prepared_by
+      label: Report Prepared By
+      hint: Name of the person compiling this performance report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: contact_email
+      label: Contact Email
+      hint: Email where questions about this report can be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: report_period_start
+      label: Reporting Period Start
+      hint: First date covered by this report.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: report_period_end
+      label: Reporting Period End
+      hint: Last date covered by this report.
+      type: date
+      options: []
+      required: true
+    - id: 5
       name: social_media_platforms
-      label: Social Media Platforms
-      hint: null
+      label: Platforms Included
+      hint: Check each platform covered in this reporting period.
       type: select_multiple
       options:
       - Instagram
       - Facebook
-      - Twitter
+      - X (Twitter)
       - TikTok
-      required: false
-    - id: 3
-      name: platform_selection
-      label: Which platform
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: metrics
-      label: Metrics
-      hint: null
-      type: select_multiple
-      options:
-      - engagement
-      - followers
-      - reach
-      - impressions
-      - clicks
-      - shares
-      - comments
-      - likes
-      - saves
-      - interactions
-      required: false
-    - id: 5
-      name: engagement
-      label: Engagement
-      hint: null
-      type: text
-      options: []
-      required: false
+      - LinkedIn
+      - YouTube
+      required: true
     - id: 6
       name: followers
-      label: Followers
-      hint: null
-      type: text
+      label: Total Followers
+      hint: Follower count at the end of the reporting period.
+      type: number
       options: []
       required: false
     - id: 7
       name: reach
-      label: Reach
-      hint: null
-      type: text
+      label: Total Reach
+      hint: Number of unique accounts that saw your content during the period.
+      type: number
       options: []
       required: false
     - id: 8
       name: impressions
-      label: Impressions
-      hint: null
-      type: text
+      label: Total Impressions
+      hint: Total times your content was displayed, including repeat views.
+      type: number
       options: []
       required: false
     - id: 9
-      name: clicks
-      label: Clicks
-      hint: null
-      type: text
+      name: engagement_rate
+      label: Engagement Rate
+      hint: Overall engagement rate as a percentage, e.g., 4.2. Leave blank if not calculated.
+      type: number
       options: []
       required: false
     - id: 10
-      name: shares
-      label: Shares
-      hint: null
-      type: text
+      name: clicks
+      label: Link Clicks
+      hint: Total clicks on links in your posts or profile during the period.
+      type: number
       options: []
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+      name: likes
+      label: Likes
+      hint: Total likes across all included platforms.
+      type: number
       options: []
       required: false
     - id: 12
-      name: likes
-      label: Likes
-      hint: null
-      type: text
+      name: comments
+      label: Comments
+      hint: Total comments received on your content.
+      type: number
       options: []
       required: false
     - id: 13
-      name: saves
-      label: Saves
-      hint: null
-      type: text
+      name: shares
+      label: Shares and Saves
+      hint: Combined shares, reposts, and saves during the period.
+      type: number
       options: []
       required: false
     - id: 14
-      name: interactions
-      label: Interactions
-      hint: null
+      name: key_insights
+      label: Key Insights and Next Steps
+      hint: Summarize what performed best, what underperformed, and what you will try next.
       type: text
       options: []
       required: false
     - id: 15
       name: additional_comments
       label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submit
-      label: Submit
-      hint: null
+      hint: Any other context, campaign names, or notes about data sources.
       type: text
       options: []
       required: false

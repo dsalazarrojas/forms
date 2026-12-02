@@ -1,79 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_check_engine_light_issue_report_form
+    title: Check Engine Light Issue Report
     pages:
     - id: 1
-      name: vehicle_check_engine_light_issue_report_form_1
-      label: vehicle_check_engine_light_issue_form_1
-      hint: null
+      name: reporter_name
+      label: Your Full Name
+      hint: Enter the name of the person reporting the issue
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_check_engine_light_issue_report_form_2
-      label: vehicle_check_engine_light_issue_report_form_2
-      hint: null
-      type: number
+      name: reporter_email
+      label: Email Address
+      hint: Enter the email where follow-up about this report should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: vehicle_check_engine_light_issue_report_form_3
-      label: vehicle_check_engine_light_issue_report_form_3
-      hint: null
-      type: number
+      name: reporter_phone
+      label: Phone Number
+      hint: Optional number for the shop to reach you about the diagnosis
+      type: text
       options: []
       required: false
     - id: 4
-      name: vehicle_check_engine_light_issue_report_form_4
-      label: vehicle_check_engine_light_issue_form_4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: vehicle_year_make_model
+      label: Vehicle Year, Make, and Model
+      hint: Example 2018 Toyota Camry LE
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: vehicle_check_engine_light_issue_report_form_5
-      label: vehicle_check_engine_light_issue_form_5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: vehicle_check_engine_light_issue_report_form_6
-      label: vehicle_check_engine_light_issue_report_form_6
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: vehicle_check_engine_light_issue_report_form_7
-      label: vehicle_check_engine_light_issue_form_7
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: vehicle_check_engine_light_issue_report_form_8
-      label: vehicle_check_engine_light_issue_report_form_8
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: vehicle_check_engine_light_issue_report_form_9
-      label: vehicle_check_engine_light_issue_form_9
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: vehicle_check_engine_light_issue_report_form_10
-      label: vehicle_check_engine_light_issue_form_10
-      hint: null
+      name: vin_or_license
+      label: VIN or License Plate Number
+      hint: Enter the VIN or plate so the vehicle can be identified in the shop system
       type: text
       options: []
       required: false
+    - id: 6
+      name: mileage
+      label: Current Mileage
+      hint: Enter the odometer reading as a number, without commas
+      type: number
+      options: []
+      required: false
+    - id: 7
+      name: check_engine_behavior
+      label: How Is the Check Engine Light Behaving?
+      hint: Select the option that best describes what you see
+      type: select_one
+      options:
+      - Steady on
+      - Flashing or blinking
+      - Came on then went off intermittently
+      required: true
+    - id: 8
+      name: other_warning_lights
+      label: Other Warning Lights On
+      hint: Select any other warning lights currently on
+      type: select_multiple
+      options:
+      - No other lights
+      - Oil pressure light
+      - Temperature or overheating light
+      - Battery or charging light
+      - Tire pressure light
+      required: false
+    - id: 9
+      name: symptoms
+      label: Symptoms You Have Noticed
+      hint: Select all symptoms you have experienced
+      type: select_multiple
+      options:
+      - No noticeable symptoms
+      - Rough idling or stalling
+      - Loss of power or poor acceleration
+      - Unusual sounds or smells
+      - Increased fuel consumption
+      required: true
+    - id: 10
+      name: when_issue_started
+      label: When Did You First Notice the Light?
+      hint: Select the approximate date the light first appeared
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: recent_service
+      label: Recent Service or Fueling Notes
+      hint: Briefly note any recent repairs, fueling, or events before the light appeared
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: urgency_and_contact
+      label: Preferred Next Step
+      hint: Select how you would like the shop to handle this report
+      type: select_one
+      options:
+      - Please contact me to schedule a diagnostic scan
+      - I will bring the vehicle in without an appointment
+      - For information only, no appointment needed now
+      required: true

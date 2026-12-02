@@ -1,188 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: valentine_giveaway_form
+    title: Valentine Giveaway Entry Form
     pages:
     - id: 1
-      name: participant_info
-      label: participant_info
-      hint: null
+      name: name
+      label: Full Name
+      hint: Enter the name you would like on your entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We will use this to notify you if you win. Enter an address you check regularly.
+      type: email
       options: []
       required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Provide a phone number if you would also like to be reachable by text or call.
       type: text
       options: []
       required: false
-    - id: 5
-      name: gift_card_details
-      label: gift_card_details
-      hint: null
-      type: select_multiple
+    - id: 4
+      name: enter_giveaway
+      label: Would You Like to Enter the Giveaway?
+      hint: Choose Yes to be entered into the Valentine's Day gift card drawing.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 5
+      name: gift_card_preference
+      label: Preferred Gift Card
+      hint: Select the type of gift card you would most like to receive if you win.
+      type: select_one
+      options:
+      - Coffee shop
+      - Restaurant
+      - Retail store
+      - Bookstore
+      - Movie theater
+      - No preference
       required: false
     - id: 6
-      name: gift_card_type
-      label: gift_card_type
-      hint: null
+      name: valentine_message
+      label: Valentine's Message
+      hint: Optional. Write a short message to a loved one; a few may be featured on our social media with your permission.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: promo_consent
+      label: May We Contact You About Future Promotions?
+      hint: Choose Yes if you would like to receive emails about upcoming promotions.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
-    - id: 7
-      name: gift_card_value
-      label: gift_card_value
-      hint: null
-      type: number
-      options: []
       required: true
     - id: 8
-      name: participant_number
-      label: participant_number
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 9
-      name: participant_details
-      label: participant_details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: lucky_winner
-      label: lucky_winner
-      hint: null
+      name: referral_source
+      label: How Did You Hear About This Giveaway?
+      hint: Select how you found out about the giveaway.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 11
-      name: participant_message
-      label: participant_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: winner_message
-      label: winner_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: participant_email
-      label: participant_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: winner_email
-      label: winner_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: gift_card_email
-      label: gift_card_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: lucky_winner_message
-      label: lucky_winner_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: participant_phone
-      label: participant_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: gift_card_phone
-      label: gift_card_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: lucky_winner_phone
-      label: lucky_winner_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: winner_phone
-      label: winner_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: gift_card_number
-      label: gift_card_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: gift_card_details
-      label: gift_card_details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: lucky_winner_number
-      label: lucky_winner_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: gift_card_value_1
-      label: gift_card_value_1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: gift_card_value_2
-      label: gift_card_value_2
-      hint: null
-      type: number
-      options: []
+      - Social media
+      - Email newsletter
+      - In-store or on-site
+      - Friend or family
+      - Other
       required: false

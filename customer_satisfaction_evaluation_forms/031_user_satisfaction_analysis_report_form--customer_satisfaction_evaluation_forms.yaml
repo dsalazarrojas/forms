@@ -1,66 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: user_satisfaction_analysis_report_form
+    title: User Satisfaction Feedback Report
     pages:
     - id: 1
-      name: report_form
-      label: User Satisfaction Analysis Report Form
-      hint: null
-      type: note
-      options: []
+      name: category
+      label: Area Your Feedback Covers
+      hint: Pick the part of the product or service this report is about.
+      type: select_one
+      options:
+      - Website Or App
+      - Customer Support
+      - Billing And Payments
+      - Product Quality
+      - Delivery Or Availability
+      - Other
       required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
+      name: satisfaction_rating
+      label: Overall Satisfaction
+      hint: Considering everything, how satisfied are you with that area right now?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
       required: true
     - id: 3
-      name: user_comments
-      label: Emacs Users Comments
-      hint: Please provide a brief description of the issue or concern you have with
-        your account.
-      type: text
-      options: []
-      required: true
+      name: experience_factors
+      label: What Shaped Your Rating
+      hint: Choose every factor that influenced your score.
+      type: select_multiple
+      options:
+      - Ease Of Use
+      - Speed And Reliability
+      - Staff Interactions
+      - Pricing
+      - Features
+      - Something Else
+      required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: user_comments
+      label: What Happened
+      hint: Describe your experience in a sentence or two — what you tried to do, what went wrong or went well, and when.
+      type: text
       options: []
       required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: category_2
-      label: Category 2
-      hint: null
+      name: account_issue
+      label: Does This Involve Your Own Account
+      hint: Helps us decide whether someone needs to look at your account directly.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
+      - Not Sure
+      required: false
+    - id: 6
+      name: desired_outcome
+      label: What Would Resolve This For You
+      hint: Pick the closest answer so we know what a good outcome looks like.
+      type: select_one
+      options:
+      - An Explanation
+      - A Fix To The Problem
+      - A Refund Or Credit
+      - A Call Back
+      - Nothing Specific
+      required: false
     - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 8
-      name: submit
-      label: Submit
-      hint: null
+      name: additional_comments
+      label: Anything Else
+      hint: Optional context — screenshots cannot be attached here, so describe what you would show.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 8
+      name: privacy_note
+      label: How We Handle Your Report
+      hint: Your report goes to the team responsible for the area you selected. We use it to fix problems and improve the service, not to evaluate individual customers. Reports are kept for 12 months.
+      type: note
+      options: []
+      required: false
+    - id: 9
+      name: email
+      label: Email Address
+      hint: Optional. Leave it only if you would like a reply from the team.
+      type: email
+      options: []
+      required: false
+    - id: 10
+      name: phone
+      label: Phone Number
+      hint: Optional. Only used if you ask for a call back in the resolution question above.
+      type: text
+      options: []
+      required: false

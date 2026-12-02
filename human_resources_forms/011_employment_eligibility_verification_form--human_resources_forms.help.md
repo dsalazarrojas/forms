@@ -1,57 +1,72 @@
-# employment_eligibility_verification_form - Help Guide
-
+# Employment Eligibility Verification Form - Help Guide
 ## Purpose
-The employment eligibility verification form is a tool used to verify the employment status of an individual. This form is used to gather information about an employee's employment history, including their name, Social Security number, date of birth, hire date, address, and other relevant details. The form helps employers and HR personnel to verify the employee's eligibility for benefits, tax credits, and other employment-related purposes.
+This form records an organization's review of an individual's identity and work authorization documents. It is completed by HR or management staff when a person is hired or when eligibility needs to be re-verified. It captures the person's identifying details, the documents reviewed, the verification date, and the outcome so the check is documented.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+To complete this form, follow these steps:
 
-1. Enter the employee's name in the "Employee Name" field.
-2. Enter the employee's Social Security number in the "Employee SSN" field.
-3. Enter the employee's date of birth in the "Date of Birth" field.
-4. Enter the employee's hire date in the "Hire Date" field.
-5. Enter the employee's address in the "Employee Address" field.
-6. Enter the name of the employer in the "Employer Name" field.
-7. Enter the company address of the employer in the "Company Address" field.
-8. Enter the date of the last verification in the "Date of Last Verification" field.
-9. Enter the name of the manager in the "Manager Name" field.
-10. Enter the manager's email in the "Manager Email" field.
-11. Enter the verification date in the "Verification Date" field.
-12. Select the reason for termination in the "Reason for Termination" field.
-13. Select the reason for separation in the "Reason for Separation" field.
-14. Enter the last verification result in the "Last Verification Result" field.
-15. Enter the reason for termination (if separated) in the "Reason for Termination (if Separated)" field.
-16. Enter the reason for separation (if separated) in the "Reason for Separation (if Separated)" field.
-17. Enter the employee ID number in the "Employee ID Number" field.
-18. Enter the reason for termination (if employer) in the "Reason for Termination (for Employer)" field.
-19. Enter the reason for separation (if employer) in the "Reason for Separation (for Employer)" field.
-20. Enter the reason for termination (if employee) in the "Reason for Termination (for Employee)" field.
-21. Enter the reason for separation (if employee) in the "Reason for Separation (for Employee)" field.
-22. Enter a last verification note in the "Last Verification Note" field (optional).
-23. Enter the last verification date in the "Last Verification Date" field.
+1. Enter the person's **Employee Name**, **Date of Birth**, and **Residential Address**.
+2. Enter the **Social Security Number** and **Employee ID Number** only if your process requires them.
+3. Enter the **Employer Name** and the **Verification Date**.
+4. Select the **Verification Result** based on the documents reviewed.
+5. Optionally list the **Documents Reviewed** and add any **Notes**.
+6. Enter the **Reviewer Name** of the staff member who performed the check, then submit.
 
 ## Field-by-Field Explanation
+- **Employee Name**: Enter the full legal name of the person being verified.
+  * Required: true
+  * Type: text
+  * Explanation: Identifies the person and links the record to the identity documents reviewed.
+- **Date of Birth**: Enter the date of birth shown on the identity document presented.
+  * Required: true
+  * Type: date
+  * Explanation: Confirms the person's identity against the presented document.
+- **Residential Address**: Enter the person's current residential address, including city, state, and ZIP or postal code.
+  * Required: true
+  * Type: text
+  * Explanation: Provides contact and identity information consistent with the review process.
+- **Social Security Number**: Optional. Enter only if your organization's verification process requires it. Provide the full nine-digit number as shown on the card.
+  * Required: false
+  * Type: text
+  * Explanation: Used only when your process requires it for verification or reporting.
+- **Employee ID Number**: Optional. Enter the person's internal employee or applicant ID if one has been assigned.
+  * Required: false
+  * Type: text
+  * Explanation: Links this record to internal personnel files.
+- **Employer Name**: Enter the name of the organization conducting the verification.
+  * Required: true
+  * Type: text
+  * Explanation: Records which organization performed the check.
+- **Verification Date**: Enter the date the eligibility documents were reviewed.
+  * Required: true
+  * Type: date
+  * Explanation: Establishes when the review took place.
+- **Verification Result**: Select the outcome of the eligibility review.
+  * Required: true
+  * Type: select_one
+  * Options: Verified, Not Verified, Pending Review
+  * Explanation: The overall outcome of the document review.
+- **Documents Reviewed**: Optional. List the identity and work authorization documents reviewed, such as a passport or resident card.
+  * Required: false
+  * Type: text
+  * Explanation: Documents what was examined to support the result.
+- **Reviewer Name**: Enter the name of the HR or management staff member who completed the verification.
+  * Required: true
+  * Type: text
+  * Explanation: Attributes the review to the responsible staff member.
+- **Notes**: Optional. Add any follow-up items, concerns, or context about this verification.
+  * Required: false
+  * Type: text
+  * Explanation: Space for information that affects how the record is handled.
 
-* **Employee Name** (Employee Name, text, required): Enter the name of the employee being verified.
-* **Employee SSN** (Employee SSN, number, required): Enter the employee's Social Security number.
-* **Date of Birth** (Date of Birth, date, required): Enter the employee's date of birth.
-* **Hire Date** (Hire Date, date, required): Enter the employee's hire date.
-* **Employee Address** (Employee Address, text, required): Enter the employee's address.
-* **Employer Name** (Employer Name, text, required): Enter the name of the employer.
-* **Company Address** (Company Address, text, required): Enter the company address of the employer.
-* **Date of Last Verification** (Date of Last Verification, date, required): Enter the date of the last verification.
-* **Manager Name** (Manager Name, text, required): Enter the name of the manager.
-* **Manager Email** (Manager Email, email, required): Enter the manager's email.
-* **Verification Date** (Verification Date, date, required): Enter the verification date.
-* **Reason for Termination** (Reason for Termination, text, required): Select the reason for termination.
-* **Reason for Separation** (Reason for Separation, text, required): Select the reason for separation.
-* **Last Verification Result** (Last Verification Result, select multiple, required): Select the last verification result.
-* **Reason for Termination (if Separated)** (Reason for Termination (if Separated), text, required): Enter the reason for termination (if separated).
-* **Reason for Separation (if Separated)** (Reason for Separation (if Separated), text, required): Enter the reason for separation (if separated).
-* **Employee ID Number** (Employee ID Number, text, required): Enter the employee ID number.
-* **Reason for Termination (if Employer)** (Reason for Termination (for Employer), text, required): Enter the reason for termination (if employer).
-* **Reason for Separation (if Employer)** (Reason for Separation (for Employer), text, required): Enter the reason for separation (if employer).
-* **Reason for Termination (if Employee)** (Reason for Termination (for Employee), text, required): Enter the reason for termination (if employee).
-* **Reason for Separation (if Employee)** (Reason for Separation (for Employee), text, required): Enter the reason for separation (if employee).
-* **Last Verification Note** (Last Verification Note, note, required): Enter a last verification note.
-* **Last Verification Date** (Last Verification Date, date, required): Enter the last verification date.
+## Before Publishing
+- This form is an internal record of a document review. It does not by itself establish legal work authorization, and it is not a substitute for any government form or verification program your jurisdiction requires (such as an I-9 or E-Verify). Do not present a completed form as proof of legal compliance.
+- Handle the Social Security Number with extra care. Collect it only if genuinely required, transmit and store it securely, restrict who can view it, and follow your organization's data-retention policy.
+- A "Not Verified" or "Pending Review" result should trigger a defined follow-up, such as asking for additional documents or consulting your legal counsel. State in your process who handles these cases.
+- Do not ask for documents beyond what your organization and applicable law allow, and treat all applicants consistently to avoid discrimination.
+- Limit submission of this form to trained HR or management staff.
+
+## Tips
+- Review original documents in person when possible, and note the document types in **Documents Reviewed**.
+- Complete the verification before or on the first day of work to avoid delays.
+- Keep the verification record with the person's personnel file and follow your retention schedule.

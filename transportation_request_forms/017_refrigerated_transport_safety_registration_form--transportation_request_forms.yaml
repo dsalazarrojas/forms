@@ -4,185 +4,139 @@ inputSchema:
     title: Refrigerated Transport Safety Registration Form
     pages:
     - id: 1
-      name: vehicle_registration
-      label: Vehicle Registration
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Legal name of the carrier or company responsible for the shipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: driver_details
-      label: Driver Details
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Full name of the person responsible for this registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: safety_inspection
-      label: Safety Inspection
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Email for safety and scheduling correspondence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vehicle_safety_rating
-      label: Vehicle Safety Rating
-      hint: null
-      type: number
+      name: contact_phone
+      label: Contact Phone
+      hint: Daytime phone number for urgent contact.
+      type: text
       options: []
       required: false
     - id: 5
-      name: vehicle_equipment_condition
-      label: Vehicle Equipment Condition
-      hint: null
+      name: company_address
+      label: Company Address
+      hint: Street address, city, and region of the operating company.
       type: text
       options: []
       required: false
     - id: 6
-      name: driver_experience
-      label: Driver Experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: safety_inspection_result
-      label: Safety Inspection Result
-      hint: null
+      name: vehicle_type
+      label: Vehicle Type
+      hint: Select the type of refrigerated vehicle.
       type: select_one
       options:
-      - Pass
-      - Fail
-      required: false
+      - Refrigerated Truck
+      - Refrigerated Van
+      - Refrigerated Trailer
+      - Other
+      required: true
+    - id: 7
+      name: vehicle_registration_number
+      label: Vehicle Registration Number
+      hint: License plate or fleet registration number.
+      type: text
+      options: []
+      required: true
     - id: 8
       name: vehicle_license_number
-      label: Vehicle License Number
-      hint: null
+      label: Vehicle License or Permit Number
+      hint: Operating license or permit number, if applicable.
       type: text
       options: []
       required: false
     - id: 9
-      name: vehicle_type
-      label: Vehicle Type
-      hint: null
-      type: select_one
-      options:
-      - Truck
-      - Van
-      - Train
-      - Boat
-      - Air
-      - Other
-      required: false
+      name: driver_name
+      label: Driver Name
+      hint: Full name of the assigned driver.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: transport_date
-      label: Transport Date
-      hint: null
-      type: date
+      name: driver_license_number
+      label: Driver License Number
+      hint: Valid driver license number.
+      type: text
       options: []
       required: false
     - id: 11
-      name: transport_time
-      label: Transport Time
-      hint: null
-      type: time
+      name: transport_date
+      label: Transport Date
+      hint: Scheduled date of the refrigerated transport.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: vehicle_registration_number
-      label: Vehicle Registration Number
-      hint: null
-      type: text
+      name: transport_time
+      label: Departure Time
+      hint: Planned departure time.
+      type: time
       options: []
       required: false
     - id: 13
-      name: company_name
-      label: Company Name
-      hint: null
+      name: cargo_type
+      label: Cargo Type
+      hint: What will be transported? E.g. fresh produce, dairy, pharmaceuticals.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: address
-      label: Address
-      hint: null
+      name: required_temperature
+      label: Required Temperature Range
+      hint: E.g. 2 to 4 °C, or -18 °C frozen. Include the unit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: refrigeration_unit_status
+      label: Refrigeration Unit Status
+      hint: Current condition of the refrigeration unit.
+      type: select_one
+      options:
+      - Operational — recently serviced
+      - Operational — service due
+      - Under maintenance
+      - Out of service
+      required: true
     - id: 16
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: safety_inspection_result
+      label: Safety Inspection Result
+      hint: Outcome of the most recent safety inspection.
+      type: select_one
+      options:
+      - Pass
+      - Conditional pass — minor issues noted
+      - Fail — corrective action required
+      required: true
     - id: 17
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: vehicle_status
-      label: Vehicle Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: remarks
-      label: Remarks
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: transport_vehicle
-      label: Transport Vehicle
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: transport_driver
-      label: Transport Driver
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: transport_details
-      label: Transport Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: transport_date
-      label: Transport Date
-      hint: null
+      name: safety_inspection_date
+      label: Safety Inspection Date
+      hint: Date the vehicle last passed inspection.
       type: date
       options: []
       required: false
-    - id: 25
-      name: transport_time
-      label: Transport Time
-      hint: null
-      type: time
+    - id: 18
+      name: remarks
+      label: Remarks
+      hint: Any additional details about cargo, route, or special handling.
+      type: text
       options: []
       required: false

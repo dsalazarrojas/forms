@@ -1,38 +1,42 @@
-# Data Solutions Excellence Award Nomination Form - Help Guide
+# Data Solutions Excellence Award Nomination Form — Help Guide
+
 ## Purpose
-The Data Solutions Excellence Award is an annual recognition of outstanding individuals or teams that have made significant contributions to the field of data solutions. The purpose of this form is to submit a nomination for an individual or team that has demonstrated exceptional data-driven solutions.
+Use this form to nominate an individual or team for the annual Data Solutions Excellence Award, which recognizes outstanding work in data engineering, analytics, governance, business intelligence, and team-driven data innovation. The form is filled out by the person making the nomination (the nominator) and collects their contact details, the nominee's identity and organization, the award category, and a written account of the nominee's achievements with optional supporting links. The award committee reviews the information you provide here to shortlist candidates and select winners, so accuracy and specificity matter.
 
 ## How To Complete This Form
 To complete this form, please follow the instructions below:
 
-1. Fill in your name and contact information in the **Nominator Details** section.
-2. Provide the name of the individual or team being nominated in the **Nominator Name** field.
-3. Enter the date of the event or project for which you are nominating the individual or team in the **Nomination Date** field.
-4. Select the category that best describes the award nominator category in the **Award Nominator Category** field.
-5. Choose the relationship between you and the individual or team being nominated in the **Nominator Relationship** field.
-6. Provide a description of the award nominator in the **Award Nominator Description** field.
-7. Enter the URL of the award nominator's image in the **Award Nominator Image URL** field.
-8. Enter the URL of the award nominator's organization in the **Award Nominator URL** field.
-9. Describe the achievements of the individual or team being nominated in the **Award Nominator Achievements** field.
-10. Enter any additional details about the achievements in the **Award Nominator Achievements Details** field.
-11. Enter the name of the individual or team's organization in the **Nominator Organization** field.
-12. Enter the URL of the individual or team's organization in the **Nominator Organisation URL** field.
+1. Start with your own details: name, email, and optional phone so the committee can contact you about the nomination.
+2. Enter the name and organization of the person or team you are nominating.
+3. Select the award category that best matches the nominee's work.
+4. Tell us how you know the nominee so the committee understands the basis of your recommendation.
+5. Write a short overview of the nominee and list their key achievements, adding specifics such as numbers, project scope, or timelines where you can.
+6. Optional: provide a public URL to the nominee's photo or logo and a supporting link such as a case study or project page.
+7. Review your submission and make sure every required field is complete before you send it.
 
 ## Field-by-Field Explanation
 
-* **Nominator Details**: Please fill in your name and contact information for the purpose of this nomination.
-* **Nominator Name**: The name of the individual or team being nominated.
-* **Nomination Date**: The date of the event or project for which you are nominating the individual or team.
-* **Award Nominator Category**: The category that best describes the award nominator.
-* **Nominator Relationship**: The relationship between you and the individual or team being nominated.
-* **Award Nominator Description**: A description of the award nominator.
-* **Award Nominator Image URL**: The URL of the award nominator's image.
-* **Award Nominator URL**: The URL of the award nominator's website.
-* **Nominator Achievements**: A description of the achievements of the individual or team being nominated.
-* **Award Nominator Achievements Details**: Additional details about the achievements of the individual or team being nominated.
-* **Award Nominator Organisation**: The name of the individual or team's organization.
-* **Nominator Organisation**: The name of your organization.
-* **Nominator Organisation URL**: The URL of your organization.
-* **Award Nominator Organisation URL**: The URL of the award nominator's organization.
+* **Your Name**: The full name of the person submitting the nomination.
+* **Your Email**: A working email address; the committee will use it to confirm receipt and ask clarifying questions.
+* **Your Phone**: Optional. A direct line where the committee can reach you.
+* **Your Organization**: Optional. The company or organization you work for.
+* **Your Job Title**: Optional. Your role at that organization.
+* **Your Organization's Website**: Optional. A public URL for your organization.
+* **Nominee Name**: The full name of the individual being nominated, or the team name if you are nominating a team.
+* **Nominee Organization**: Where the nominee works, or the team's home organization.
+* **Nominee Organization's Website**: Optional. A public URL for the nominee's organization or the project being recognized.
+* **Nomination Date**: The date you are submitting the nomination.
+* **Award Category**: Select the category that best fits the nominee's work. Choose the single closest match even if the work spans several areas.
+* **Your Relationship to the Nominee**: How you know the nominee — for example, colleague, manager, client, or industry peer.
+* **Nominee Overview**: A concise summary of who the nominee is and the work you are recognizing.
+* **Key Achievements**: The nominee's most significant accomplishments related to data solutions. Be specific about what was done and why it matters.
+* **Achievement Details**: Optional. Deeper specifics such as measurable outcomes, project scope, timeline, or impact figures that strengthen the nomination.
+* **Nominee Photo or Logo URL**: Optional. A public URL to a photo of the nominee or their team logo.
+* **Supporting Link**: Optional. A case study, portfolio, or project page that provides evidence for the nomination.
 
-Note: Please ensure that all fields are completed accurately and thoroughly, as the award committee will be using this information to review and consider your nomination.
+## Before Publishing
+- Confirm you have permission to submit a nomination on behalf of, or naming, the individual or team involved — do not nominate someone without a reasonable basis for the claims you make.
+- Do not include confidential, proprietary, or personally sensitive information in the nominee description, achievement details, or supporting links. Only reference work that is public or that the nominee has authorized you to describe.
+- Review the award category definitions before submitting; a nomination entered under the wrong category may not be considered.
+- Verify that any photo, logo, or supporting URL you provide is publicly accessible and current, as the committee and any public award materials may link to it.
+- Save a copy of your submission for your records; the form confirmation may be your only proof that the nomination was received.

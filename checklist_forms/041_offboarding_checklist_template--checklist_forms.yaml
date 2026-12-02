@@ -1,97 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: offboarding_checklist_template
+    title: Employee Offboarding Checklist
     pages:
     - id: 1
       name: company_info
-      label: Company Information
-      hint: null
+      label: Company Name and Department
+      hint: Company or business unit the employee worked for, including their department.
       type: text
       options: []
       required: false
     - id: 2
       name: reason_for_offboarding
       label: Reason for Offboarding
-      hint: null
+      hint: Why offboarding is happening, e.g. resignation, retirement, end of contract, or termination.
       type: text
       options: []
       required: true
     - id: 3
       name: date_last_login
-      label: Date of Last Login
-      hint: null
+      label: Date of Last System Login
+      hint: Last day the employee signed in to company systems; helps IT set the access cutoff.
       type: date
       options: []
       required: true
     - id: 4
       name: last_day_of_work
       label: Last Day of Work
-      hint: null
+      hint: Final day the employee is scheduled to work.
       type: date
       options: []
       required: true
     - id: 5
       name: notice_period
-      label: Notice Period
-      hint: null
+      label: Notice Period (Days)
+      hint: Number of days' notice given, per the employment agreement.
       type: number
       options: []
       required: true
     - id: 6
       name: reason_for_leaving
-      label: Reason for Leaving
-      hint: null
+      label: Employee's Stated Reason for Leaving
+      hint: The employee's own explanation for leaving, recorded in their words where possible.
       type: text
       options: []
       required: true
     - id: 7
       name: company_assets
-      label: Company Assets
-      hint: null
+      label: Company Assets to Return
+      hint: Select every item the employee still holds that must be handed back.
       type: select_multiple
       options:
       - Laptop
       - Smartphone
+      - Badge or Keys
       - Other
       required: false
     - id: 8
       name: asset_return_date
       label: Asset Return Date
-      hint: null
+      hint: Date the employee returned, or will return, the items selected above.
       type: date
       options: []
       required: false
     - id: 9
       name: asset_return_status
       label: Asset Return Status
-      hint: null
+      hint: Overall progress on getting all listed assets back.
       type: select_one
       options:
-      - Not Returned
-      - Returned
+      - Not Started
+      - In Progress
+      - Complete
       required: true
     - id: 10
       name: asset_return_condition
       label: Asset Return Condition
-      hint: null
+      hint: Condition of the returned items; describe any damage in the return notes.
       type: select_multiple
       options:
       - Excellent
+      - Good
       - Fair
       - Poor
+      - Damaged
       required: false
     - id: 11
       name: employee_id
       label: Employee ID
-      hint: null
+      hint: Internal payroll or HR number for the departing employee.
       type: number
       options: []
       required: true
     - id: 12
       name: offboarding_form_status
       label: Offboarding Form Status
-      hint: null
+      hint: Where this checklist stands overall right now.
       type: select_one
       options:
       - Completed
@@ -101,49 +105,49 @@ inputSchema:
     - id: 13
       name: notes
       label: Notes
-      hint: null
+      hint: Extra context about the departure that does not fit anywhere else.
       type: note
       options: []
       required: false
     - id: 14
       name: email_address
-      label: Email Address
-      hint: null
+      label: Work Email Address
+      hint: Company email account that will be deactivated during offboarding.
       type: email
       options: []
       required: true
     - id: 15
       name: contact_number
-      label: Contact Number
-      hint: null
+      label: Forwarding Contact Number
+      hint: Phone number to reach the employee after departure, if they agreed to share it.
       type: text
       options: []
       required: true
     - id: 16
       name: address
-      label: Address
-      hint: null
+      label: Mailing Address
+      hint: Address for final pay documents or forwarded mail, if the employee provided one.
       type: text
       options: []
       required: false
     - id: 17
       name: manager_info
-      label: Manager Information
-      hint: null
+      label: Manager Sign-Off Details
+      hint: Name of the approving manager and any remarks they added.
       type: text
       options: []
       required: false
     - id: 18
       name: team_info
-      label: Team Information
-      hint: null
+      label: Team Handover Details
+      hint: Which team the employee is leaving and who takes over their duties.
       type: text
       options: []
       required: false
     - id: 19
       name: asset_status
-      label: Asset Status
-      hint: null
+      label: Remaining Asset Location
+      hint: Where any not-yet-returned equipment currently sits.
       type: select_one
       options:
       - In Use
@@ -152,58 +156,61 @@ inputSchema:
       required: true
     - id: 20
       name: asset_condition
-      label: Asset Condition
-      hint: null
+      label: Asset Condition on Record
+      hint: Condition of the equipment as last logged by IT before this offboarding.
       type: select_multiple
       options:
       - Excellent
+      - Good
       - Fair
       - Poor
+      - Damaged
       required: false
     - id: 21
       name: asset_return_method
       label: Asset Return Method
-      hint: null
+      hint: How the items came back to the company.
       type: select_one
       options:
       - Mail
       - Courier
+      - In Person
       - Other
       required: false
     - id: 22
       name: asset_return_details
-      label: Asset Return Details
-      hint: null
+      label: Asset Return Notes
+      hint: Serial numbers, accessories included, or damage observed at return.
       type: text
       options: []
       required: false
     - id: 23
       name: asset_returned
-      label: Asset Returned
-      hint: null
+      label: All Assets Returned?
+      hint: Confirm whether every item listed above is back in company hands.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 24
       name: asset_return_date_details
-      label: Asset Return Date Details
-      hint: null
+      label: Return Date Context
+      hint: Explanation if returns happened on different dates or are still pending.
       type: text
       options: []
       required: false
     - id: 25
       name: offboarding_date
-      label: Offboarding Date
-      hint: null
+      label: Offboarding Completion Date
+      hint: Date HR marks the offboarding process as finished.
       type: date
       options: []
       required: true
     - id: 26
       name: reason_for_offboarding_details
-      label: Reason for Offboarding Details
-      hint: null
+      label: Additional Offboarding Details
+      hint: Anything else HR should know, such as rehire eligibility or open matters.
       type: text
       options: []
       required: true

@@ -1,37 +1,92 @@
-# machine_learning_engineer_survey - Help Guide
+# Machine Learning Engineer Skills Survey — Help Guide
+
 ## Purpose
-This form is designed to gather information about your experience and expertise as a machine learning engineer. The survey aims to collect data on your skills, experience, and knowledge in various areas related to machine learning.
+This survey maps the machine learning skills, tools, and professional activity of engineers on the team so leads can plan training, staffing, and knowledge-sharing. It is filled out by anyone doing ML work — engineers, researchers, and data scientists — and takes about ten minutes. Questions cover hands-on skill areas, frameworks and platforms, education and certifications, and how you keep up with the field. Results are used to find gaps worth investing in and experts worth consulting, not to rank individuals.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Review the questions carefully and select the relevant options for each field.
-2. Answer the questions honestly and accurately based on your experience and knowledge.
-3. Make sure to fill out all required fields, indicated by the "required" label.
+1. Start with your name and title so results can be attributed within the team.
+2. Select every checkbox that genuinely applies — over-selecting inflates the skills map and under-selecting hides expertise you could be asked to share.
+3. Estimate your years of experience; a whole number close enough is fine.
+4. Use the final comment field for anything the checkboxes miss.
 
 ## Field-by-Field Explanation
-* **general_info** (`general_info`, text, required): This field is for providing general information about yourself, such as your name, title, or any other relevant details.
-* **ml_skills** (`ml_skills`, select_multiple, not required): Please select all the machine learning skills you have experience with, such as Yes/No options for each skill.
-* **years_of_experience** (`years_of_experience`, number, not required): This field is for indicating your years of experience in machine learning, if applicable.
-* **ml_tools** (`ml_tools`, select_multiple, not required): Please select all the machine learning tools you use, such as Yes/No options for each tool.
-* **ml_frameworks** (`ml_frameworks`, select_multiple, not required): Please select all the machine learning frameworks you have experience with, such as Yes/No options for each framework.
-* **data_visualization_tools** (`data_visualization_tools`, select_multiple, not required): Please select all the data visualization tools you have experience with, such as Yes/No options for each tool.
-* **programming_languages** (`programming_languages`, select_multiple, not required): Please select all the programming languages you have experience with, such as Yes/No options for each language.
-* **machine_learning_models** (`machine_learning_models`, select_multiple, not required): Please select all the machine learning models you have experience with, such as Yes/No options for each model.
-* **ml_techniques** (`ml_techniques`, select_multiple, not required): Please select all the machine learning techniques you have experience with, such as Yes/No options for each technique.
-* **machine_learning_platforms** (`machine_learning_platforms`, select_multiple, not required): Please select all the machine learning platforms you have experience with, such as Yes/No options for each platform.
-* **ml_education** (`ml_education`, select_multiple, not required): Please select all the machine learning education courses or certifications you have completed, such as Yes/No options for each course.
-* **ml_publications** (`ml_publications`, select_multiple, not required): Please select all the machine learning publications you have contributed to, such as Yes/No options for each publication.
-* **ml_certifications** (`ml_certifications`, select_multiple, not required): Please select all the machine learning certifications you have earned, such as Yes/No options for each certification.
-* **ml_conferences** (`ml_conferences`, select_multiple, not required): Please select all the machine learning conferences you have attended, such as Yes/No options for each conference.
-* **ml_lectures** (`ml_lectures`, select_multiple, not required): Please select all the machine learning lectures you have attended, such as Yes/No options for each lecture.
-* **ml_blogs** (`ml_blogs`, select_multiple, not required): Please select all the machine learning blogs you have contributed to, such as Yes/No options for each blog.
-* **ml_websites** (`ml_websites`, select_multiple, not required): Please select all the machine learning websites you have created or contributed to, such as Yes/No options for each website.
-* **ml_forums** (`ml_forums`, select_multiple, not required): Please select all the machine learning forums you have participated in, such as Yes/No options for each forum.
-* **ml_books** (`ml_books`, select_multiple, not required): Please select all the machine learning books you have read or contributed to, such as Yes/No options for each book.
-* **ml_videos** (`ml_videos`, select_multiple, not required): Please select all the machine learning videos you have watched or created, such as Yes/No options for each video.
-* **ml_papers** (`ml_papers`, select_multiple, not required): Please select all the machine learning papers you have contributed to, such as Yes/No options for each paper.
-* **ml_apis** (`ml_apis`, select_multiple, not required): Please select all the machine learning APIs you have developed or used, such as Yes/No options for each API.
-* **ml_cloud** (`ml_cloud`, select_multiple, not required): Please select all the machine learning platforms or tools you have used on the cloud, such as Yes/No options for each platform.
-* **ml_other** (`ml_other`, text, not required): Please provide any other relevant information about your machine learning experience or expertise.
-* **ml_other_comments** (`ml_other_comments`, text, not required): Please provide any additional comments or feedback about your machine learning experience or expertise.
+### Your Name and Title
+Your full name and current role. Required so the skills map can point back to real people when a project needs your expertise.
+
+### Core ML Skill Areas
+The broad areas — supervised learning, deep learning, NLP, computer vision, and so on — where you have shipped or substantially contributed to real work.
+
+### Years of ML Experience
+Professional years working on ML problems. Research and part-time experience count proportionally.
+
+### ML Tools and Libraries
+The supporting tooling you have used in practice: experiment trackers, gradient boosting libraries, orchestration, containers.
+
+### Deep Learning Frameworks
+Where you actually write model code — PyTorch, TensorFlow/Keras, JAX, or ONNX Runtime.
+
+### Data Visualization Tools
+What you use to explore data and present results, from matplotlib to BI dashboards.
+
+### Programming Languages
+Languages you can be productive in for ML work today, not languages you once took a course in.
+
+### Model Types You Have Built
+Model families you have personally trained or fine-tuned, from linear baselines through transformer fine-tuning.
+
+### Techniques You Use Regularly
+Day-to-day methods like feature engineering, tuning, imbalance handling, and interpretability tooling.
+
+### ML Platforms
+Managed platforms where you have trained or deployed — SageMaker, Vertex AI, Azure ML, Databricks, or strictly on-premise.
+
+### Educational Background
+How you learned ML. Multiple selections are common; self-taught practitioners should absolutely check that box.
+
+### Publications and Writing
+Anything you have authored: peer-reviewed papers, workshop papers, blog posts, internal whitepapers. "None yet" is a valid answer.
+
+### Certifications Held
+Cloud and platform ML certifications that are currently valid.
+
+### Conferences Attended
+Events from the last two years, major conferences down to local meetups.
+
+### Speaking and Teaching
+Settings where you have presented ML material — conference talks, internal tech talks, guest lectures, tutorials.
+
+### Blog and Community Writing
+Where your public writing lives, if anywhere, including open-source documentation contributions.
+
+### Projects Published Online
+Public proof-of-work: portfolio sites, deployed demos, maintained repos, Kaggle entries.
+
+### Communities You Participate In
+Forums and chat communities where you actively ask or answer questions.
+
+### ML Books You Have Read
+Books read closely or kept as working references, not books merely purchased.
+
+### Video Courses and Talks You Follow
+Video-based learning used in the last year, such as Fast.ai or recorded conference talks.
+
+### Keeping Up With Research
+Your current habits for following new papers, from weekly arXiv reading to blog summaries only.
+
+### APIs Built or Consumed
+Serving patterns you have worked with: REST, gRPC, third-party AI APIs, streaming inference.
+
+### Cloud Services Used
+Infrastructure pieces behind your workloads: GPU instances, managed notebooks, serverless endpoints, object storage, vector databases.
+
+### Current Focus Area
+One or two sentences on what you are building right now, so leads know your active specialty.
+
+### Additional Comments
+Free-text space for niche skills, missing options, or support you would like — this feeds directly into training planning.
+
+## Before publishing
+- Review every option list before each survey cycle; this field moves fast and stale lists (missing the current generation of tools) produce misleading gaps.
+- Tell respondents explicitly whether results are visible to managers and that answers inform training plans, not performance reviews — people under-report skills they think will be held against them.
+- Do not publish individual response profiles; share the aggregate skills map and let people volunteer as experts for areas they flagged.
+- The name field makes this non-anonymous by design. If you want candid gap reporting, run an anonymous variant without field 1 instead of promising anonymity you cannot deliver.

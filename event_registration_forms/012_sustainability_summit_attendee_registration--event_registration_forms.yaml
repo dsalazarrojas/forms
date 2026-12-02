@@ -1,62 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: sustainability_summit_attendee_registration
+    title: Sustainability Summit Attendee Registration
     pages:
     - id: 1
       name: general_info
-      label: General Information
-      hint: null
+      label: Full Name
+      hint: Your name as it should appear on your badge and attendee list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: job_title
+      label: Job Title or Organization
+      hint: Optional — shown on your badge and helps organizers balance discussion groups.
       type: text
       options: []
       required: false
     - id: 3
-      name: activity_interests
-      label: Activity Interests
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_info
+      label: Email Address
+      hint: We send your confirmation, schedule changes, and venue or joining details here.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: dietary_needs
-      label: Dietary Needs
-      hint: null
-      type: select_multiple
+      name: attendance_format
+      label: Attendance Format
+      hint: How you will take part in the summit.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - In Person
+      - Virtual
+      required: true
     - id: 5
-      name: policy_consent
-      label: Policy Consent
-      hint: null
+      name: activity_interests
+      label: Session Tracks of Interest
+      hint: Select every track you are likely to attend — this drives room assignments.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Renewable Energy and Climate
+      - Circular Economy and Waste
+      - Sustainable Food and Agriculture
+      - Green Building and Transport
+      - ESG and Sustainable Finance
+      - Community Engagement and Policy
+      required: true
     - id: 6
-      name: email_preferences
-      label: Email Preferences
-      hint: null
+      name: dietary_needs
+      label: Dietary Requirements
+      hint: Select all that apply so we can plan catering. Choose "No Restrictions" if none.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - No Restrictions
+      - Vegetarian
+      - Vegan
+      - Gluten-Free
+      - Nut Allergy
+      - Halal
+      - Kosher
+      - Other
+      required: true
     - id: 7
+      name: policy_consent
+      label: Code of Conduct Acknowledgment
+      hint: The summit code of conduct is linked at the top of this page. Review it before agreeing.
+      type: select_one
+      options:
+      - I Agree
+      - I Do Not Agree
+      required: true
+    - id: 8
+      name: email_preferences
+      label: Email Updates
+      hint: Choose what you would like to hear about after registering.
+      type: select_one
+      options:
+      - Yes, send me program updates
+      - No, send only my registration confirmation
+      required: false
+    - id: 9
       name: policy_declaration
-      label: Policy Declaration
-      hint: null
+      label: Accessibility Needs or Other Notes
+      hint: Mobility access, captioning, or anything else organizers should prepare in advance.
       type: text
       options: []
       required: false

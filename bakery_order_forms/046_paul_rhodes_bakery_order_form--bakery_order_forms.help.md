@@ -1,28 +1,29 @@
-# paul_rhodes_bakery_order_form - Help Guide
+# Paul Rhodes Bakery Order Form
+
 ## Purpose
-The paul_rhodes_bakery_order_form is a form used to collect customer information and order details for Paul Rhodes' bakery. It is intended for customers to place orders, provide their contact information, and include any additional notes about their order.
+
+This form lets customers place a bakery order with Paul Rhodes Bakery for pickup. It is used by retail customers ordering bread, pastries, and other baked goods. The form collects contact details, pickup timing, and order specifics so the bakery can confirm availability and prepare the order.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the customer's name in the **customer_name** field.
-2. Enter the date of the order in the **order_date** field.
-3. Enter the time of the order in the **order_time** field.
-4. Describe the bakery order in the **bakery_order** field.
-5. Enter the customer's email address in the **customer_email** field.
-6. Enter the customer's phone number in the **customer_phone** field.
-7. If you have any additional information or notes about the order, enter them in the **order_notes** field.
+Enter your name, email, and phone so the bakery can confirm your order. Choose your preferred pickup date and time, then list the items and quantities you want with any dietary needs or special instructions.
 
 ## Field-by-Field Explanation
-- **customer_name** (text, optional): Enter the name of the person placing the order.
-- **order_date** (date, optional): Enter the date of the order.
-- **order_time** (time, optional): Enter the time of the order.
-- **bakery_order** (text, optional): Describe the order you are placing, including any specific products or items you would like to order.
-- **customer_email** (email, optional): Enter the customer's email address.
-- **customer_phone** (text, optional): Enter the customer's phone number.
-- **order_notes** (note, optional): If you have any additional information or notes about the order, enter them here.
+
+* **Your Name** (text, required): Name for the order and for pickup identification.
+* **Email** (email, required): For order confirmation and pickup updates.
+* **Phone** (phone, required): For same-day questions about availability or substitutions.
+* **Pickup Date** (date, required): Requested pickup date. Allow at least 48 hours for preparation.
+* **Pickup Time** (time, optional): Preferred window during opening hours. Final time is confirmed by the bakery.
+* **Order Details** (text, required): Items, flavors, sizes, and quantities (e.g., "2x sourdough, 1 dozen almond croissants").
+* **Dietary Requirements or Allergies** (text, optional): Allergies or needs such as nut-free or gluten-free requests.
+* **Special Instructions** (text, optional): Messages, slicing preferences, gift notes, or packaging requests.
+
+## Before Publishing
+
+Confirm pickup lead times, opening hours, and which items require advance ordering, and list them near the form. Update any allergy guidance to match what your kitchen can truly accommodate — do not promise allergen-free preparation if cross-contact is possible. This form is a request, not a confirmed order; state how and when the bakery confirms, handles substitutions if an item is unavailable, and stores customer contact data.
 
 ## Tips
-* Make sure to double-check your contact information for accuracy.
-* If you have any specific requests or requests for special items, make sure to include them in the **bakery_order** field.
-* If you have any questions or need assistance with your order, contact the bakery's support team.
+
+* Order early for weekends and holidays when popular items sell out.
+* Include quantities and sizes precisely to reduce back-and-forth confirmation.

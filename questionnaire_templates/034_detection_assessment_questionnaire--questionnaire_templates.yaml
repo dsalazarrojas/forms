@@ -15,299 +15,120 @@ inputSchema:
     title: Detection Assessment Questionnaire
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: assessment_intro
+      label: Detection Assessment Questionnaire
+      hint: Use this questionnaire to assess how a team or organization runs its detection process - what it catches, how it is measured, and how it improves.
       type: note
       options: []
       required: false
     - id: 2
-      name: question_1
-      label: What is the primary goal of this detection process?
-      hint: null
+      name: primary_goal
+      label: Primary goal of the detection process
+      hint: In a sentence, what is the detection process meant to catch or achieve?
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: question_1_answer
-      label: Question 1 Answer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: question_2
-      label: What are the key performance indicators (KPI) that are used to measure
-        this detection process?
-      hint: null
+      name: key_performance_indicators
+      label: Key performance indicators used
+      hint: Select the measures used to judge how well detection works.
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Detection rate
+      - False positive rate
+      - Response time
+      - Resolution time
+      - Case volume
+      - Cost per case
+      - Other
       required: false
-    - id: 5
-      name: question_2_answer_1
-      label: Question 2 Answer 1
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 6
-      name: question_2_answer_2
-      label: Question 2 Answer 2
-      hint: null
+    - id: 4
+      name: tracking_process
+      label: How detection results are tracked
+      hint: Describe how results are recorded and monitored, such as dashboards, logs, or review meetings.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: key_steps
+      label: Key steps in the detection process
+      hint: Select the main stages of the detection process.
+      type: select_multiple
+      options:
+      - Data collection
+      - Monitoring and alerts
+      - Triage
+      - Investigation
+      - Escalation
+      - Resolution
+      - Reporting
+      - Other
+      required: false
+    - id: 6
+      name: team_roles
+      label: Who is involved in the detection process
+      hint: Select the roles that take part in detection.
+      type: select_multiple
+      options:
+      - Analysts
+      - Engineers
+      - Managers
+      - Quality assurance
+      - Operations
+      - External partners
+      - Other
       required: false
     - id: 7
-      name: question_3
-      label: What is the process for tracking and monitoring the detection results?
-      hint: null
-      type: date
+      name: team_conflict_handling
+      label: How disagreements are resolved
+      hint: Describe how the team resolves conflicts or disagreements during detection and review.
+      type: text
       options: []
       required: false
     - id: 8
-      name: question_3_answer
-      label: Question 3 Answer
-      hint: null
-      type: text
-      options: []
+      name: review_frequency
+      label: How often the process is reviewed
+      hint: Select how frequently the detection process is reviewed and updated.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Twice a year
+      - Annually
+      - After each major incident
+      - Rarely or never
       required: false
     - id: 9
-      name: question_4
-      label: What are the key steps in the detection process?
-      hint: null
+      name: benefits_observed
+      label: Benefits observed
+      hint: Select the benefits the detection process has delivered so far.
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Faster detection
+      - Fewer missed cases
+      - Lower cost
+      - Better visibility
+      - Improved prevention
+      - Other
       required: false
     - id: 10
-      name: question_4_answer_1
-      label: Question 4 Answer 1
-      hint: null
-      type: select_one
+      name: challenges_faced
+      label: Challenges faced
+      hint: Select the main challenges the detection team faces.
+      type: select_multiple
       options:
-      - option 1
-      - option 2
+      - Too many false alarms
+      - Skill gaps
+      - Slow response
+      - Poor data quality
+      - Tool limitations
+      - Low team engagement
+      - Other
       required: false
     - id: 11
-      name: question_4_answer_2
-      label: Question 4 Answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: question_5
-      label: What is the role of the detection team in the overall process?
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 13
-      name: question_5_answer_1
-      label: Question 5 Answer 1
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 14
-      name: question_5_answer_2
-      label: Question 5 Answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: question_6
-      label: How do you handle conflicts between team members in the detection process?
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 16
-      name: question_6_answer_1
-      label: Question 6 Answer 1
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 17
-      name: question_6_answer_2
-      label: Question 6 Answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: question_7
-      label: How often is the detection process reviewed and updated?
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 19
-      name: question_7_answer_1
-      label: Question 7 Answer 1
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 20
-      name: question_7_answer_2
-      label: Question 7 Answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: question_8
-      label: Who is involved in the detection process?
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 22
-      name: question_8_answer_1
-      label: Question 8 Answer 1
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 23
-      name: question_8_answer_2
-      label: Question 8 Answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: question_9
-      label: How do you handle disagreements between team members in the detection
-        process?
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 25
-      name: question_9_answer_1
-      label: Question 9 Answer 1
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 26
-      name: question_9_answer_2
-      label: Question 9 Answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: question_10
-      label: What are the benefits of the detection process?
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 28
-      name: question_10_answer_1
-      label: Question 10 Answer 1
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 29
-      name: question_10_answer_2
-      label: Question 10 Answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: question_11
-      label: What are the challenges faced by the detection team?
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 31
-      name: question_11_answer_1
-      label: Question 11 Answer 1
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 32
-      name: question_11_answer_2
-      label: Question 11 Answer 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: question_12
-      label: What are the next steps in the detection process?
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 34
-      name: question_12_answer_1
-      label: Question 12 Answer 1
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 35
-      name: question_12_answer_2
-      label: Question 12 Answer 2
-      hint: null
+      name: next_steps
+      label: Next steps
+      hint: Describe the improvements or changes planned for the detection process.
       type: text
       options: []
       required: false

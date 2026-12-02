@@ -1,71 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: store_design_consultation_contact_form
+    title: Store Design Consultation Contact Form
     pages:
     - id: 1
-      name: store_design_consultation_contact_form
-      label: store_design_consultation_contact_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name so the design consultant knows who to contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: preferred_date_of_contact
-      label: preferred_date_of_contact
-      hint: null
+      label: Preferred Contact Date
+      hint: Date that works best for a consultation call or meeting
       type: date
       options: []
       required: false
     - id: 3
       name: preferred_time_of_contact
-      label: preferred_time_of_contact
-      hint: null
+      label: Preferred Contact Time
+      hint: Time of day you prefer to be contacted
       type: time
       options: []
       required: false
     - id: 4
       name: contact_method_preferred
-      label: contact_method_preferred
-      hint: null
+      label: Preferred Contact Method
+      hint: How you would like the consultant to reach you
       type: select_one
       options:
-      - call
-      - email
-      - text
-      - other
-      required: false
+      - Phone call
+      - Email
+      - Text message
+      - Video call
+      - Other
+      required: true
     - id: 5
       name: store_location_preferred
-      label: store_location_preferred
-      hint: null
+      label: Store Areas of Interest
+      hint: Select all areas you want design advice for
       type: select_multiple
       options:
-      - store front
-      - store back
-      - store entrance
+      - Storefront and window display
+      - Entrance and foyer
+      - Sales floor layout
+      - Checkout and service counter
+      - Backroom and storage
+      - Lighting and signage
       required: false
     - id: 6
       name: preferred_contact_language
-      label: preferred_contact_language
-      hint: null
+      label: Preferred Language
+      hint: Language you prefer for the consultation
       type: select_one
       options:
-      - english
-      - spanish
-      - french
+      - English
+      - Spanish
+      - French
+      - Other
       required: false
     - id: 7
       name: contact_details
-      label: contact_details
-      hint: null
-      type: note
+      label: Contact Details
+      hint: Phone number or email where we should reach you, and any availability notes
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: store_size
-      label: store_size
-      hint: null
+      label: Store Size
+      hint: Approximate size, for example 1200 sq ft or 110 sq m, including number of floors
       type: text
       options: []
       required: false

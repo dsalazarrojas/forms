@@ -1,63 +1,28 @@
-# study_group_communication_form - Help Guide
+# Study Group Communication Form - Help Guide
+
 ## Purpose
-This form is used to configure and manage study group communication settings and preferences.
+This form helps a student study group coordinate its meetings and communication in one place. A group member fills it out with the group name, their own contact details, the date, time, and location of the next session, and how often the group plans to meet. It also collects a preferred communication tool and any study resources to share. The organizer uses the responses to send meeting reminders, set up the group chat or board, and make sure everyone has the materials ahead of time.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the meeting information section with the necessary details.
-2. Select the meeting frequency and duration that suits your group's needs.
-3. Choose the tools and resources that will be used for communication.
-4. Add any additional resources and comments.
-5. Set the status of the resources and comment on them if necessary.
+Fill in the group name and your own name and email so the organizer can reach you. Choose the next meeting date, time, and location, and then pick how often and how long the group usually meets. If the group has not yet decided on a chat tool, leave that question for the organizer to suggest. Use the Group Members box to name anyone who should be invited, and add links or documents to the Resources field if you want the group to review them before the next session.
 
 ## Field-by-Field Explanation
-### 1. Meeting Info
-* **Meeting Info** (`meeting_info`, text, required/optional): Enter a brief description of the meeting, such as its purpose and agenda.
+* **Study Group Name** (`group_name`, text, required): The name of the group, so responses are filed under the right group if several classes use the same form.
+* **Your Name** (`member_name`, text, required): Who is submitting the form, so the organizer can follow up with the right person.
+* **Contact Email** (`email`, email, required): Where meeting reminders and group messages will be sent.
+* **Next Meeting Date** (`meeting_date`, date, required): The date of the next study session.
+* **Meeting Time** (`meeting_time`, time, required): The starting time of the next session.
+* **Meeting Location** (`location`, text, required): A room number for in-person meetings or the link for online meetings. Check that any link you enter is the one the whole group can join.
+* **How Often Does the Group Meet?** (`meeting_frequency`, multiple choice, optional): The usual rhythm of sessions, such as weekly or biweekly, which helps the organizer set up a standing schedule.
+* **Meeting Length** (`meeting_duration`, multiple choice, optional): How long a typical session lasts so members can plan their time.
+* **Preferred Communication Tool** (`communication_tool`, multiple choice, optional): The tool the group will use between meetings. Leave unselected if the group should decide together.
+* **Group Members** (`group_members`, free text, optional): Names or emails of everyone who should be invited, so no member is accidentally left out.
+* **Resources to Share** (`resources`, text, optional): Links or document names to review before the next meeting.
+* **Comments** (`comments`, free text, optional): Anything else about scheduling, discussion topics, or communication preferences.
 
-### 2. Meeting Date
-* **Meeting Date** (`meeting_date`, date, required/optional): Enter the date of the meeting. This can be in the format MM/DD/YYYY.
-
-### 3. Time
-* **Time** (`time`, time, required/optional): Select the time of the meeting. This can be a 24-hour format, such as 14:30 for 2:30 PM.
-
-### 4. Location
-* **Location** (`location`, text, required/optional): Enter the location of the meeting, such as a room number or a link to a virtual meeting room.
-
-### 5. Resources
-* **Resources** (`resources`, text, required/optional): Add any resources that will be used during the meeting, such as a document link or a list of necessary items.
-
-### 6. Comments
-* **Comments** (`comments`, text, required/optional): Leave any additional comments or notes about the meeting.
-
-### 7. Assigned Tool
-* **Assigned Tool** (`assigned_tool`, select_one, required/optional): Select the tool that will be used for communication. Options include: chatjimmy, trello, basecamp, asana, and redmine.
-
-### 8. Study Group Members
-* **Study Group Members** (`study_group_members`, select_multiple, required/optional): Select the members of the study group that will be using this form. Options include: user1, user2, user3, user4, user5, user6, user7, user8, user9, user10.
-
-### 9. Meeting Frequency
-* **Meeting Frequency** (`meeting_frequency`, select_one, required/optional): Select how often the meeting will take place. Options include: daily, weekly, biweekly, monthly, quarterly, and annually.
-
-### 10. Meeting Duration
-* **Meeting Duration** (`meeting_duration`, select_one, required/optional): Select the length of the meeting. Options include: 15, 30, 60, 90, and 120 minutes.
-
-### 11. Meeting Time
-* **Meeting Time** (`meeting_time`, time, required/optional): Select the time of the meeting. This can be a 24-hour format, such as 14:30 for 2:30 PM.
-
-### 12. Resource Info
-* **Resource Info** (`resource_info`, text, required/optional): Add any additional information about the resources, such as a brief description or instructions.
-
-### 13. Resource URL
-* **Resource Url** (`resource_url`, text, required/optional): Enter the URL of the resource, such as a link to a document or a website.
-
-### 14. Resource Comment
-* **Resource Comment** (`resource_comment`, text, required/optional): Leave any additional comments about the resource, such as its purpose or usage.
-
-### 15. Resource Status
-* **Resource Status** (`resource_status`, select_multiple, required/optional): Select the status of the resource, such as available, unavailable, or pending. Options include: available, unavailable, pending.
-
-### 16. Comments
-* **Comments** (`comments`, text, required/optional): Leave any additional comments about the form or the meeting, such as feedback or suggestions.
-
-Note: This help guide is for informational purposes and should be reviewed and approved by an administrator before being published.
+## Before Publishing
+* **Do not collect sensitive student data.** This form is for coordinating study sessions only. Do not add fields for grades, personal health information, or other protected student records, and make sure responses are visible only to the group organizer.
+* **Keep the roster private.** The Group Members field may contain student names and emails. Store it where only the organizer can view it, and do not publish the member list in a place the whole campus can see.
+* **Explain how the tool will be chosen.** If the group has not settled on a chat or video app, state in the form or the invitation who will decide and how (for example, majority vote at the first meeting), so members are not surprised by the choice.
+* **Verify meeting links before sending them.** A video link or room number that is wrong wastes a session. Include a note telling the submitter to double-check the location field.
+* **Follow your institution's student-privacy rules.** If this form is used for a course, confirm the collected contact details comply with your school's policies on student communication before publishing.

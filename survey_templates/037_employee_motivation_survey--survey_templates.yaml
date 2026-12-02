@@ -1,104 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: employee_motivation_survey
+    title: Employee Motivation Survey
     pages:
     - id: 1
-      name: motivation_score
-      label: Motivation Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: motivation_level
-      label: Motivation Level
-      hint: null
+      name: current_motivation
+      label: Current Motivation Level
+      hint: How would you rate your current level of motivation at work?
       type: select_one
       options:
+      - Very High
       - High
-      - Medium
+      - Neutral
       - Low
+      - Very Low
+      required: true
+    - id: 2
+      name: motivation_trend
+      label: Motivation Compared With Three Months Ago
+      hint: Compared with three months ago, is your motivation higher, the same, or lower?
+      type: select_one
+      options:
+      - Higher
+      - About the same
+      - Lower
       required: false
     - id: 3
-      name: engagement_level
-      label: Engagement Level
-      hint: null
+      name: key_motivators
+      label: Key Motivators
+      hint: Select the factors that most affect your motivation at work.
       type: select_multiple
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Recognition
+      - Career growth
+      - Compensation and benefits
+      - Work-life balance
+      - Team culture
+      - Leadership support
+      - Job autonomy
+      - Other
+      required: true
     - id: 4
-      name: motivation_type
-      label: Motivation Type
-      hint: null
+      name: biggest_motivation_gap
+      label: Biggest Motivation Gap
+      hint: Which factor currently hurts your motivation the most?
       type: select_one
       options:
-      - Self
-      - Team
-      - External
+      - Recognition
+      - Career growth
+      - Compensation and benefits
+      - Work-life balance
+      - Team culture
+      - Leadership support
+      - Job autonomy
+      - None
+      - Other
       required: false
     - id: 5
-      name: motivation_goal
-      label: Motivation Goal
-      hint: null
+      name: recognition_frequency
+      label: Recognition Frequency
+      hint: How often do you receive recognition for your work?
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Occasionally
+      - Rarely
+      - Never
+      required: false
+    - id: 6
+      name: motivation_improvement
+      label: What Would Improve Your Motivation?
+      hint: What is one thing the company could do to improve your motivation?
       type: text
       options: []
       required: false
-    - id: 6
-      name: motivation_time_frame
-      label: Motivation Time Frame
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 7
-      name: motivation_important
-      label: Motivation Important
-      hint: null
+      name: department
+      label: Department
+      hint: Select the department you work in, or prefer not to say.
       type: select_one
       options:
-      - Very Important
-      - Somewhat Important
-      - Not Important
-      required: false
-    - id: 8
-      name: motivation_important_reasons
-      label: Motivation Important Reasons
-      hint: null
-      type: select_multiple
-      options:
-      - Career Development
-      - Financial Gain
-      - Social Recognition
-      required: false
-    - id: 9
-      name: motivation_barometer
-      label: Motivation Barometer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: motivation_barometer_scale
-      label: Motivation Barometer Scale
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: motivation_score_scale
-      label: Motivation Score Scale
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: motivation_score
-      label: Motivation Score
-      hint: null
-      type: number
-      options: []
+      - Operations
+      - Sales
+      - Marketing
+      - Finance
+      - Human Resources
+      - Engineering
+      - Other
+      - Prefer not to say
       required: false

@@ -1,94 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: halloween decorating contest form
+    title: Halloween Home Decorating Contest Entry
     pages:
     - id: 1
       name: entry_details
-      label: entry details
-      hint: null
+      label: Display Name Or Theme
+      hint: The name judges and neighbors will see on the entry list, for example Witch's Greenhouse.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: first_name
-      label: first name
-      hint: null
+      label: First Name
+      hint: Contact person for this entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: last_name
-      label: last name
-      hint: null
+      label: Last Name
+      hint: Contact person's last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We send entry confirmation, judging schedules, and winner announcements here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if judges cannot locate your display.
       type: text
       options: []
       required: false
     - id: 6
       name: house_number
-      label: house number
-      hint: null
-      type: number
+      label: Street Number
+      hint: House or unit number where the display is set up, for example 141 or 7B.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: address_street
-      label: address street
-      hint: null
+      label: Street Name
+      hint: Street where judges will see the display.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: address_city
-      label: address city
-      hint: null
+      label: City
+      hint: City of the display location.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: address_state
-      label: address state
-      hint: null
+      label: State
+      hint: State of the display location.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: address_zip
-      label: address zip
-      hint: null
-      type: number
+      label: ZIP Code
+      hint: 5-digit ZIP code; ZIP+4 is also fine.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: entry_type
-      label: entry type
-      hint: null
+      label: Entry Category
+      hint: Pick the category that best fits your display. One category per entry.
       type: select_one
       options:
-      - front door
-      - back door
-      - window
-      - yard
-      - other
-      required: false
+      - Front Door
+      - Windows
+      - Yard Display
+      - Full House
+      - Balcony Or Apartment
+      - Other
+      required: true
     - id: 12
       name: entry_description
-      label: entry description
-      hint: null
+      hint: What visitors will see, including any lighting or sound effects. Shown on the public entry listing.
+      label: Describe Your Display
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: photo_link
+      label: Link To A Photo Of Your Display
+      hint: Optional but recommended — gives judges a backup view in bad weather.
       type: text
       options: []
       required: false
+    - id: 14
+      name: rules_acknowledgment
+      label: Contest Rules Acknowledgment
+      hint: Read the official rules linked in the contest announcement before agreeing.
+      type: select_one
+      options:
+      - I have read and agree to the contest rules
+      - I do not agree
+      required: true

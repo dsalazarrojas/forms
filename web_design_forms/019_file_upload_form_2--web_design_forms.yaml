@@ -1,99 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: file_upload_form_2
+    title: Web Design Project File Upload Form
     pages:
     - id: 1
-      name: file_type
-      label: select_one
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: client_name
+      label: Your Full Name
+      hint: Enter the name of the person sending the files.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: files
-      label: Select files
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: client_email
+      label: Your Email Address
+      hint: Enter the email address where we can confirm receipt, for example name@example.com.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: demand_details
-      label: demand details
-      hint: null
+      name: project_reference
+      label: Project Reference
+      hint: If these files belong to a specific project or request, enter its name or number.
       type: text
       options: []
       required: false
     - id: 4
-      name: specifications
-      label: specifications
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: file_type
+      label: File Type
+      hint: Select the kind of files you are uploading.
+      type: select_one
+      options:
+      - Logo
+      - Photos
+      - Documents
+      - Video
+      - Other
+      required: true
     - id: 5
-      name: file_specs
-      label: file_specs
-      hint: null
+      name: files
+      label: File Description
+      hint: Briefly describe what the files contain.
       type: text
       options: []
       required: false
     - id: 6
-      name: submit_button
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: demand_details
+      label: Purpose of the Files
+      hint: Explain what these files will be used for in the design work.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: file_uploads
-      label: File Uploads
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: specifications
+      label: File Specifications
+      hint: Note any required format, resolution, or file size limits.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: file_type
-      label: Filetype
-      hint: null
+      name: file_specs
+      label: Preferred File Formats
+      hint: List the formats that work best, such as PDF, PNG, or SVG.
       type: text
       options: []
       required: false
     - id: 9
-      name: file
-      label: File
-      hint: null
+      name: file_name
+      label: File Name
+      hint: Enter the name of the main file you are uploading.
       type: text
       options: []
       required: false
     - id: 10
-      name: file_name
-      label: Filename
-      hint: null
-      type: text
+      name: file_uploads
+      label: Number of Files
+      hint: Enter how many files you are sending.
+      type: number
       options: []
       required: false
     - id: 11
-      name: submit
-      label: Submit
-      hint: null
-      type: text
+      name: notes
+      label: Additional Notes
+      hint: Add any other instructions or questions for the design team.
+      type: note
       options: []
-      required: false
-    - id: 12
-      name: file_uploads_2
-      label: File Uploads 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

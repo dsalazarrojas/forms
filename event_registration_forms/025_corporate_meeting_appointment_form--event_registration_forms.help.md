@@ -1,32 +1,36 @@
 # Corporate Meeting Appointment Form - Help Guide
 ## Purpose
-The Corporate Meeting Appointment Form is used to register and schedule corporate meetings related to your job role. Please fill out this form to create a new meeting request.
+This form is used by employees and team leads to schedule an internal corporate meeting and request a slot from the person who manages the shared calendar. It collects who is requesting the meeting, the topic and location, the preferred date and time, and who should attend. The responses let the coordinator confirm availability, book the room or video link, and send calendar invites to everyone listed.
 
 ## How To Complete This Form
 To fill out this form, follow these steps:
-1. Enter the necessary meeting details such as the topic and location of the meeting.
-2. Select the date and time that you would like to have the meeting.
-3. Specify the duration of the meeting and the preferred location for the meeting.
-4. Add the attendees who will be joining the meeting.
-5. Choose a meeting topic and preferred meeting time that suits your needs.
-6. Select the available dates and times for the meeting.
-7. Review and submit the form.
+
+1. Enter your name and work email so we can confirm the request and send the invite.
+2. Give the meeting a topic and, if useful, a short description of what it should cover.
+3. Pick the date, start time, and estimated duration for the meeting.
+4. Enter the location - a room name, building, or video conference link.
+5. List everyone who should attend.
+6. Select the department that is requesting the meeting, then submit.
 
 ## Field-by-Field Explanation
-* **Meeting Details**: Enter a brief description of the meeting. This is a required field.
-* **Meeting Topic**: Enter a description of the meeting topic. This is a required field.
-* **Meeting Date**: Enter the date of the meeting in the format YYYY-MM-DD. This field is required.
-* **Meeting Time**: Enter the time of the meeting in the format HH:MM. This field is required.
-* **Meeting Duration**: Enter the duration of the meeting in minutes. This field is required.
-* **Meeting Location**: Enter the location of the meeting. This is a required field.
-* **Attendees**: Select the attendees who will be joining the meeting. You can select multiple attendees.
-* **Meeting Topic Preferences**: Select the topic of the meeting. You can select only one topic.
-* **Preferred Meeting Time**: Select a time slot for the meeting. You can select one time slot.
-* **Available Dates**: Select the dates that you are available for the meeting. You can select multiple dates.
-* **Preferred Meeting Time**: Select a time slot that you prefer for the meeting. You can select multiple time slots.
-* **Preferred Meeting Date**: Select a date that you prefer for the meeting. You can select multiple dates.
+
+* **Requester Name** (text, required): Your full name, so we know who requested the meeting.
+* **Requester Email** (email, required): Where the confirmation and calendar invite should be sent.
+* **Meeting Topic** (text, required): A short name for the meeting, such as 'Q3 Budget Review'.
+* **Meeting Details** (text, optional): A short description of what the meeting should cover.
+* **Meeting Date** (date, required): The date the meeting is scheduled for.
+* **Meeting Time** (time, required): The start time for the meeting.
+* **Meeting Duration** (number, optional): How long the meeting should last, in minutes.
+* **Meeting Location** (text, required): The room, building, or video link where the meeting will take place.
+* **Attendees** (text, required): List the names of everyone who should attend the meeting.
+* **Requesting Department** (select_one, required): The department or team that is scheduling the meeting.
 
 ## Tips
-* Make sure to enter the correct meeting location to ensure that all attendees can attend.
-* Double-check that you have selected the correct attendees and meeting topic.
-* Review your selections carefully before submitting the form to ensure that they are correct.
+
+* Check the shared calendar before submitting so the date and time you pick are still free.
+* Include everyone who needs to be there, but avoid adding people who are only loosely involved.
+* For virtual meetings, provide the video link in the location field so attendees have it in one place.
+* Keep the meeting topic clear and specific - attendees decide whether to prepare based on it.
+
+## Before publishing
+Before publishing this form, confirm who reviews the submitted requests and how fast they can confirm a slot, since the form is only the scheduling request - it does not automatically book rooms or send invites. Decide whether the attendee list and meeting details can be shared openly or should stay internal, and mention any internal data-handling rules in the confirmation email. Consider adding a note that meeting requests are confirmed only after the coordinator replies, so submitters do not treat the submission itself as a booking.

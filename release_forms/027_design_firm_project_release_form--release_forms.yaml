@@ -17,178 +17,87 @@ inputSchema:
     - id: 1
       name: project_name
       label: Project Name
-      hint: null
+      hint: The name of the project whose deliverables are being released.
       type: text
       options: []
       required: true
     - id: 2
       name: client_name
       label: Client Name
-      hint: null
+      hint: The client's full name or company name.
       type: text
       options: []
       required: true
     - id: 3
+      name: project_manager_name
+      label: Project Manager Name
+      hint: The project manager authorizing the release on behalf of the design firm.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: project_description
+      label: Project Description
+      hint: Briefly describe the work or deliverables being released to the client.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: project_status
       label: Project Status
-      hint: null
+      hint: Select the current status of the project.
       type: select_one
       options:
       - Active
       - Completed
       - Released
       required: false
-    - id: 4
-      name: project_description
-      label: Project Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: date_closed
-      label: Date Closed
-      hint: null
-      type: date
-      options: []
-      required: true
     - id: 6
-      name: project_manager_name
-      label: Project Manager Name
-      hint: null
+      name: release_version
+      label: Release Version
+      hint: The version of the deliverables being released (for example, v1.0).
       type: text
       options: []
       required: true
     - id: 7
-      name: client_signed_date
-      label: Client Signed Date
-      hint: null
+      name: release_date
+      label: Release Date
+      hint: The date the deliverables are formally released to the client.
       type: date
       options: []
       required: true
     - id: 8
-      name: project_manager_signed_date
-      label: Project Manager Signed Date
-      hint: null
-      type: date
+      name: release_notes
+      label: Release Notes
+      hint: Optional. Any notes about what's included in this release or how it was delivered.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: release_version
-      label: Release Version
-      hint: null
+      name: client_signature
+      label: Client Signature
+      hint: Type the client's full name as their electronic signature.
       type: text
       options: []
       required: true
     - id: 10
-      name: release_date
-      label: Release Date
-      hint: null
+      name: client_signed_date
+      label: Client Signed Date
+      hint: The date the client signs and accepts the release.
       type: date
       options: []
       required: true
     - id: 11
-      name: project_status_notes
-      label: Project Status Notes
-      hint: null
+      name: manager_signature
+      label: Project Manager Signature
+      hint: Type the project manager's full name as their electronic signature.
       type: text
       options: []
       required: true
     - id: 12
-      name: project_closed_notes
-      label: Project Closed Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: project_status_history
-      label: Project Status History
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: project_release_notes
-      label: Project Release Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: project_signed_date
-      label: Project Signed Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: project_manager_signed_date
-      label: Project Manager Signed Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 18
-      name: release_version_history
-      label: Release Version History
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: release_status_history
-      label: Release Status History
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: release_date_notes
-      label: Release Date Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: release_manager_signed_date
-      label: Release Manager Signed Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: release_version_notes
-      label: Release Version Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: signed_date
-      label: Signed Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 24
       name: manager_signed_date
-      label: Manager Signed Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: release_manager_signed_date
-      label: Release Manager Signed Date
-      hint: null
+      label: Project Manager Signed Date
+      hint: The date the project manager signs the release.
       type: date
       options: []
       required: true

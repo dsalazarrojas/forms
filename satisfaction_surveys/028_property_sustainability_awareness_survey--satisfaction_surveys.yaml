@@ -1,230 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: property_sustainability_awareness_survey
+    title: Property Sustainability Awareness Survey
     pages:
     - id: 1
-      name: property_sustainability_features
-      label: property_sustainability_features
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: knowledge_levels
-      label: knowledge_levels
-      hint: null
+      name: respondent_role
+      label: Your Relationship to the Property
+      hint: Select the option that best describes your connection to this property.
       type: select_one
       options:
-      - High
-      - Low
-      required: false
+      - Owner
+      - Renter
+      - Property Manager
+      - Other
+      required: true
+    - id: 2
+      name: property_sustainability_features
+      label: Current Sustainability Features
+      hint: Select all sustainability features that are currently present at this property.
+      type: select_multiple
+      options:
+      - Solar Panels
+      - Energy-Efficient Appliances
+      - Rainwater Harvesting
+      - Green or Cool Roof
+      - Electric Vehicle Charging
+      - Recycling Program
+      - None
+      - Other
+      required: true
     - id: 3
-      name: sustainability_barriers
-      label: sustainability_barriers
-      hint: null
-      type: select_multiple
+      name: knowledge_level
+      label: Knowledge of Sustainability Features
+      hint: Rate how knowledgeable you feel about sustainability features for properties.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very Knowledgeable
+      - Knowledgeable
+      - Somewhat Knowledgeable
+      - Not Knowledgeable
+      required: true
     - id: 4
-      name: sustainability_features_known
-      label: sustainability_features_known
-      hint: null
+      name: sustainability_barriers
+      label: Barriers to Sustainability
+      hint: Select all barriers that prevent you from adding or using more sustainability features.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Cost
+      - Lack of Information
+      - Not Applicable to My Property
+      - Landlord or Owner Restrictions
+      - Not Enough Time
+      - No Barriers
+      - Other
+      required: true
     - id: 5
-      name: sustainability_features_improvements
-      label: sustainability_features_improvements
-      hint: null
+      name: improvements_interest
+      label: Improvements of Interest
+      hint: Select all sustainability improvements you would be most interested in for this property.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Solar Panels
+      - Energy-Efficient Appliances
+      - Rainwater Harvesting
+      - Better Insulation
+      - Recycling or Composting Programs
+      - Not Sure
+      - Other
+      required: true
     - id: 6
-      name: knowledge_levels_improvements
-      label: knowledge_levels_improvements
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
+      name: comments
+      label: Additional Comments
+      hint: Add any other comments about sustainability at your property.
+      type: note
+      options: []
       required: false
     - id: 7
-      name: barriers_improvements
-      label: barriers_improvements
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: property_sustainability_features_improvement
-      label: property_sustainability_features_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: knowledge_levels_improvement
-      label: knowledge_levels_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 10
-      name: barriers_improvement
-      label: barriers_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: property_sustainability_knowledge
-      label: property_sustainability_knowledge
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: knowledge_improvements
-      label: knowledge_improvements
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: barriers_knowledge
-      label: barriers_knowledge
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: property_sustainability_barriers
-      label: property_sustainability_barriers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: barriers_knowledge_improvement
-      label: barriers_knowledge_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: property_sustainability_barriers_improvement
-      label: property_sustainability_barriers_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: sustainability_barriers_improvement
-      label: sustainability_barriers_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: knowledge_level_improvement
-      label: knowledge_level_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: false
-    - id: 19
-      name: knowledge_barriers_improvement
-      label: knowledge_barriers_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: property_sustainability_knowledge_improvement
-      label: property_sustainability_knowledge_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: property_sustainability_improvement
-      label: property_sustainability_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: sustainability_barriers_improvement_awareness
-      label: sustainability_barriers_improvement_awareness
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: property_knowledge
-      label: property_knowledge
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: sustainability_knowledge
-      label: sustainability_knowledge
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: sustainability_barriers
-      label: sustainability_barriers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_email
+      label: Email Address (Optional)
+      hint: Provide your email if you are willing to be contacted about sustainability programs. Leave blank to stay anonymous.
+      type: email
+      options: []
       required: false

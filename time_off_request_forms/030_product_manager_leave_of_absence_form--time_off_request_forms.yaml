@@ -1,115 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: product_manager_leave_of_absence_form
+    title: Product Manager Leave of Absence Request
     pages:
     - id: 1
-      name: product_manager_leave_of_absence_form_page
-      label: Product Manager Leave Of Absence Form
-      hint: null
+      name: employee_name
+      label: Full Name
+      hint: Your full name as shown in your employee records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: manager_details
-      label: manager_details
-      hint: null
-      type: text
+      name: employee_email
+      label: Work Email
+      hint: Your work email so we can send you the request status.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: time_off_request
-      label: time_off_request
-      hint: null
+      name: manager_name
+      label: Manager's Name
+      hint: Name of the manager who needs to approve this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: leave_type
+      label: Type of Leave
+      hint: Choose the kind of leave you are requesting.
+      type: select_one
+      options:
+      - Vacation
+      - Sick Leave
+      - Personal Leave
+      - Family or Medical Leave
+      - Other
+      required: true
     - id: 5
-      name: end_date
-      label: end_date
-      hint: null
+      name: start_date
+      label: First Day of Leave
+      hint: The date your leave begins.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: reason_for_leave
-      label: reason_for_leave
-      hint: null
-      type: text
+      name: end_date
+      label: Last Day of Leave
+      hint: The date you will return to work.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: time_off_request_duration
-      label: time_off_request_duration
-      hint: null
-      type: number
+      name: reason_for_leave
+      label: Reason for Leave
+      hint: Optional - a brief reason. You can leave this blank if you prefer.
+      type: text
       options: []
       required: false
     - id: 8
-      name: time_off_request_type
-      label: time_off_request_type
-      hint: null
-      type: select_multiple
-      options:
-      - vacation
-      - sick
-      - other
+      name: handoff_plan
+      label: Handoff Plan
+      hint: Optional - who will cover your responsibilities and how the handoff will work.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: time_off_request_frequency
-      label: time_off_request_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - daily
-      - weekly
-      - biweekly
-      - monthly
-      - quarterly
-      - yearly
+      name: contact_during_leave
+      label: Point of Contact While on Leave
+      hint: Optional - a colleague who can answer questions while you are away.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: time_off_request_status
-      label: time_off_request_status
-      hint: null
-      type: select_one
-      options:
-      - open
-      - approved
-      - denied
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional - anything else your manager or HR should know.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: time_off_request_start_time
-      label: time_off_request_start_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: time_off_request_end_time
-      label: time_off_request_end_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: time_off_request_duration
-      label: time_off_request_duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: time_off_request_note
-      label: time_off_request_note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: acknowledgement
+      label: Acknowledgement
+      hint: Do you confirm the details are accurate and that you have discussed this leave with your manager?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

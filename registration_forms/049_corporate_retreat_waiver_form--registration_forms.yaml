@@ -15,294 +15,188 @@ inputSchema:
     title: Corporate Retreat Waiver Form
     pages:
     - id: 1
-      name: participant_information_form
-      label: Participant Information Form
-      hint: null
-      type: text
+      name: section_participant_information
+      label: -- Participant Information --
+      hint: Start here by entering your contact details.
+      type: note
       options: []
       required: false
     - id: 2
-      name: waiver_form
-      label: Waiver Form
-      hint: null
+      name: participant_name
+      label: Full Name
+      hint: Enter your legal name as it appears on company records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emergency_contact_form
-      label: Emergency Contact Form
-      hint: null
-      type: text
+      name: participant_email
+      label: Work Email Address
+      hint: Enter the email address where you can be reached during the retreat.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: emergency_contact
-      label: Emergency Contact
-      hint: Provide emergency contact information
+      name: participant_phone
+      label: Mobile Phone Number
+      hint: Enter the mobile number you will have with you during the retreat.
       type: text
       options: []
       required: false
     - id: 5
-      name: risk_acknowledgement
-      label: Risk Acknowledgement
-      hint: Read and acknowledge the risk acknowledgement form
+      name: company_name
+      label: Company / Organization
+      hint: Enter the company or organization that employs you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: risk_acknowledgement_form
-      label: Risk Acknowledgement Form
-      hint: null
+      name: department_team
+      label: Department or Team
+      hint: Enter the department or team you belong to, if applicable.
       type: text
       options: []
       required: false
     - id: 7
-      name: medical_information_form
-      label: Medical Information Form
-      hint: null
-      type: text
+      name: section_emergency_contact
+      label: -- Emergency Contact --
+      hint: Provide someone we can reach in an emergency during the retreat.
+      type: note
       options: []
       required: false
     - id: 8
-      name: medical_information
-      label: Medical Information
-      hint: Provide medical information
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the full name of a person to contact if you are injured or unwell.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: allergies
-      label: Allergies
-      hint: List any allergies
-      type: text
-      options: []
-      required: false
+      name: emergency_contact_relationship
+      label: Relationship to You
+      hint: Choose how this person is related to you.
+      type: select_one
+      options:
+      - Spouse or Partner
+      - Parent
+      - Sibling
+      - Child
+      - Friend
+      - Other
+      required: true
     - id: 10
-      name: medical_conditions
-      label: Medical Conditions
-      hint: List any medical conditions
+      name: emergency_contact_phone
+      label: Emergency Contact Phone Number
+      hint: Enter the phone number of your emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: medications
-      label: Medications
-      hint: List any medications
-      type: text
+      name: section_medical_information
+      label: -- Medical Information --
+      hint: Share only the medical details that retreat staff may need to know.
+      type: note
       options: []
       required: false
     - id: 12
-      name: participant_medical_form
-      label: Participant Medical Form
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any allergies staff should know about, or enter 'None'.
       type: text
       options: []
       required: false
     - id: 13
-      name: medical_form
-      label: Medical Form
-      hint: null
+      name: medical_conditions
+      label: Medical Conditions
+      hint: List any medical conditions that could affect your participation, or enter 'None'.
       type: text
       options: []
       required: false
     - id: 14
-      name: medical_declaration
-      label: Medical Declaration
-      hint: Provide medical declaration information
+      name: medications
+      label: Medications
+      hint: List any medications you take that staff may need to know about.
       type: text
       options: []
       required: false
     - id: 15
-      name: insurance_provider
-      label: Insurance Provider
-      hint: List your insurance provider
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: List any dietary restrictions or food allergies so meals can be planned.
       type: text
       options: []
       required: false
     - id: 16
-      name: participant_insurance_form
-      label: Participant Insurance Form
-      hint: null
-      type: text
+      name: section_insurance
+      label: -- Health Insurance --
+      hint: Provide your health insurance details in case medical care is needed.
+      type: note
       options: []
       required: false
     - id: 17
       name: insurance_provider
       label: Insurance Provider
-      hint: List your insurance provider
+      hint: Select your primary health insurance provider, if you have one.
       type: select_one
       options:
+      - Blue Cross Blue Shield
       - Aetna
-      - Blue Cross
-      - Blue Cross/Blue Shield
-      - Blue Shield
+      - Cigna
+      - UnitedHealthcare
+      - Kaiser Permanente
       - Other
       required: false
     - id: 18
-      name: participant_insurance
-      label: Participant Insurance
-      hint: null
+      name: insurance_member_id
+      label: Insurance Member ID
+      hint: Enter your policy or member ID number, if you know it.
       type: text
       options: []
       required: false
     - id: 19
-      name: participant_insurance_number
-      label: Participant Insurance Number
-      hint: Provide participant insurance number
-      type: text
+      name: section_waiver_acknowledgement
+      label: -- Waiver and Acknowledgements --
+      hint: Read each statement carefully before confirming.
+      type: note
       options: []
       required: false
     - id: 20
-      name: participant_insurance_provider
-      label: Participant Insurance Provider
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_acknowledgement
+      label: Risk Acknowledgment
+      hint: Retreat activities carry inherent risks, including the possibility of injury. Confirm that you understand and accept them.
+      type: select_one
+      options:
+      - Yes, I acknowledge and accept the risks described
+      - No, I have questions about the risks described
+      required: true
     - id: 21
-      name: participant_insurance_provider_form
-      label: Participant Insurance Provider Form
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: liability_release_agreement
+      label: Liability Release Agreement
+      hint: You must agree to release the organizers from liability for injuries sustained during retreat activities to participate.
+      type: select_one
+      options:
+      - Yes, I agree to the liability release
+      - No, I do not agree
+      required: true
     - id: 22
-      name: participant_insurance_plan
-      label: Participant Insurance Plan
-      hint: null
-      type: text
-      options: []
+      name: photo_consent
+      label: Photo Consent
+      hint: Retreat organizers may take photos. Choose whether they may use images of you.
+      type: select_one
+      options:
+      - Yes, photos of me may be used
+      - No, please do not photograph me
       required: false
     - id: 23
-      name: participant_insurance_plan_form
-      label: Participant Insurance Plan Form
-      hint: null
+      name: declaration_signature
+      label: Participant Signature
+      hint: Type your full legal name to serve as your signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 24
-      name: emergency_contact
-      label: Emergency Contact
-      hint: Provide emergency contact information
-      type: text
+      name: signature_date
+      label: Signature Date
+      hint: Enter today's date.
+      type: date
       options: []
-      required: false
-    - id: 25
-      name: emergency_contact_relationship
-      label: Relationship
-      hint: null
-      type: select_multiple
-      options:
-      - Spouse
-      - Child
-      - Parent
-      - Sibling
-      - Other
-      - Friend
-      - Other (friend)
-      required: false
-    - id: 26
-      name: emergency_contact_number
-      label: Emergency Contact Number
-      hint: Provide emergency contact number
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: participant_declaration
-      label: Participant Declaration
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: participant_declaration_form
-      label: Participant Declaration Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: participant_signing_officer
-      label: Participant Signing Officer
-      hint: Sign this form
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: participant_signing_officer_title
-      label: Participant Signing Officer Title
-      hint: Provide participant signing officer title
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: participant_signing_officer_sign
-      label: Participant Signing Officer Sign
-      hint: Sign participant signing officer
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: participant_signing_officer_form
-      label: Participant Signing Officer Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: participant_declaration_agreement
-      label: Participant Declaration Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: participant_declaration_agreement_form
-      label: Participant Declaration Agreement Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: risk_management
-      label: Risk Management
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: risk_management_form
-      label: Risk Management Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 37
-      name: participant_risk_acknowledge
-      label: Participant Risk Acknowledge
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 38
-      name: participant_risk_acknowledge_form
-      label: Participant Risk Acknowledge Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 39
-      name: participant_risk_acknowledge_agreement
-      label: Participant Risk Acknowledge Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 40
-      name: participant_risk_acknowledge_agreement_form
-      label: Participant Risk Acknowledge Agreement Form
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

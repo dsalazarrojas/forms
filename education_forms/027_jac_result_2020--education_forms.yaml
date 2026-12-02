@@ -1,196 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: jac Result 2020
+    title: JAC 2020 Board Result Inquiry Form
     pages:
     - id: 1
-      name: education_form
-      label: education form
-      hint: null
+      name: student_full_name
+      label: Student Full Name
+      hint: Your name exactly as printed on your JAC 2020 admit card.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: section1
-      label: section1
-      hint: null
+      name: exam_class
+      label: Examination Class
+      hint: Which JAC 2020 examination are you asking about?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Class 10 (Matric)
+      - Class 12 (Intermediate)
+      required: true
     - id: 3
-      name: section1_1
-      label: section1_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: section1_2
-      label: section1 2
-      hint: null
+      name: roll_code
+      label: Roll Code
+      hint: The roll code shown on your admit card.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: section1_3
-      label: section1 3
-      hint: null
-      type: time
+      required: true
+    - id: 4
+      name: roll_number
+      label: Roll Number
+      hint: The roll number shown on your admit card.
+      type: text
       options: []
-      required: false
-    - id: 6
-      name: section1_4
-      label: section1 4
-      hint: section 1 4
+      required: true
+    - id: 5
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used only to verify we are checking the right student's record.
       type: date
+      options: []
+      required: true
+    - id: 6
+      name: school_name
+      label: School Name
+      hint: The school through which you appeared for the examination.
+      type: text
       options: []
       required: false
     - id: 7
-      name: section1_5
-      label: section1 5
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: request_type
+      label: What Do You Need?
+      hint: Choose the reason for this inquiry.
+      type: select_one
+      options:
+      - Look up my result details
+      - Request a duplicate copy of my result statement
+      - Report an error in my subject marks
+      - Something else
+      required: true
     - id: 8
-      name: section1_6
-      label: section1 6
-      hint: null
-      type: number
+      name: error_details
+      label: Error Details
+      hint: If you reported an error, name the subject and describe what looks wrong compared to your answer sheet records.
+      type: text
       options: []
       required: false
     - id: 9
-      name: section1_7
-      label: section1 7
-      hint: null
-      type: note
+      name: contact_email
+      label: Contact Email
+      hint: Where we should send your result information or response.
+      type: email
       options: []
       required: false
     - id: 10
-      name: section2
-      label: section2
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional phone number in case we need to reach you quickly about your request.
       type: text
       options: []
       required: false
     - id: 11
-      name: section2_1
-      label: section2 1
-      hint: null
+      name: admit_card_confirmation
+      label: Details Match Admit Card?
+      hint: Select Yes to confirm the name, roll code, and roll number above match your admit card exactly.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 12
-      name: section2_2
-      label: section2 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: section2_3
-      label: section2 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: section2_4
-      label: section2 4
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: section2_5
-      label: section2 5
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: section3
-      label: section3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: section3_1
-      label: section3 1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: section3_2
-      label: section3 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: section3_3
-      label: section3 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: section3_4
-      label: section3 4
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: section3_5
-      label: section3 5
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: section4
-      label: section4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: section4_1
-      label: section4 1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: section4_2
-      label: section4 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: section4_3
-      label: section4 3
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Anything else we should know about your request.
       type: text
       options: []
       required: false

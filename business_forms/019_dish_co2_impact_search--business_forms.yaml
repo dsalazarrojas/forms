@@ -1,78 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: dish-co2-impact-search
+    title: Dish CO2 Impact Search
     pages:
     - id: 1
-      name: dish_name
-      label: Dish Name
-      hint: null
-      type: text
+      name: intro_note
+      label: Dish CO2 Impact Search
+      hint: Estimate the climate impact of a menu dish by describing its ingredients. Results are for planning comparison only and depend on the assumptions you enter.
+      type: note
       options: []
       required: false
     - id: 2
-      name: cuisine
-      label: Cuisine
-      hint: null
+      name: dish_name
+      label: Dish Name
+      hint: Enter the name of the dish you want to estimate, for example Grilled Chicken Salad.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: ingredient_list
-      label: Ingredient List
-      hint: null
-      type: text
-      options: []
+      name: cuisine
+      label: Cuisine Type
+      hint: Select the cuisine category that best matches the dish. Choose Other if it does not fit the options.
+      type: select_one
+      options:
+      - Mediterranean
+      - Asian
+      - American
+      - European
+      - Latin American
+      - Other
       required: false
     - id: 4
-      name: ingredient_quantity
-      label: Ingredient Quantity
-      hint: null
-      type: number
+      name: ingredient_list
+      label: Main Ingredients
+      hint: List the main ingredients in the dish, separated by commas. Include the highest-impact items first.
+      type: text
       options: []
       required: true
     - id: 5
-      name: ingredient_unit
-      label: Ingredient Unit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: ingredient_sourcing
-      label: Ingredient Sourcing
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: calculation_options
-      label: Calculation Options
-      hint: null
-      type: select_multiple
-      options:
-      - High Impact
-      - Medium Impact
-      - Low Impact
-      required: true
-    - id: 8
-      name: estimated_co2
-      label: Estimated CO2 Impact
-      hint: null
+      name: ingredient_quantity
+      label: Total Ingredient Quantity
+      hint: Enter the approximate total weight or volume of the listed ingredients for one serving.
       type: number
       options: []
       required: true
+    - id: 6
+      name: ingredient_unit
+      label: Quantity Unit
+      hint: Choose the unit that matches the quantity you entered.
+      type: select_one
+      options:
+      - Grams (g)
+      - Kilograms (kg)
+      - Ounces (oz)
+      - Pounds (lb)
+      required: true
+    - id: 7
+      name: ingredient_sourcing
+      label: Ingredient Sourcing
+      hint: Indicate the typical sourcing for the main ingredients. This affects transport and production assumptions.
+      type: select_one
+      options:
+      - Mostly Local or Seasonal
+      - Mixed Local and Imported
+      - Mostly Imported
+      - Unknown
+      required: false
+    - id: 8
+      name: calculation_options
+      label: Impact Scope
+      hint: Choose the scope of the estimate you want. Broader scopes include more of the supply chain and usually give higher figures.
+      type: select_one
+      options:
+      - Ingredients Only
+      - Ingredients plus Transport
+      - Full Life Cycle (Ingredients, Transport, Preparation)
+      required: true
     - id: 9
       name: unit_of_measure
-      label: Unit of Measure
-      hint: null
-      type: text
-      options: []
+      label: Preferred Result Unit
+      hint: Choose how you would like the result displayed.
+      type: select_one
+      options:
+      - kg CO2e per Serving
+      - g CO2e per Serving
+      - kg CO2e per kg of Food
       required: false
     - id: 10
-      name: co2_emissions_reduction_per_unit
-      label: CO2 Emissions Reduction per Unit
-      hint: null
+      name: additional_context
+      label: Additional Context
+      hint: Add anything that affects the estimate, such as organic certification, specific suppliers, or cooking method.
       type: text
       options: []
       required: false

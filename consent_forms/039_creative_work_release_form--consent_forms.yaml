@@ -12,89 +12,117 @@
 inputSchema:
   type: object
   properties:
-    title: creative_work_release_form
+    title: Creative Work Release and Rights Transfer Form
     pages:
     - id: 1
       name: work_title
       label: Work Title
-      hint: null
+      hint: The title of the finished creative work being released to the client.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: work_description
       label: Work Description
-      hint: null
+      hint: Describe the piece so it can be identified without ambiguity - medium, size, format, edition number, or file type.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: client_name
-      label: Client Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: date_of_creation
-      label: Date Of Creation
-      hint: null
+      label: Date of Creation
+      hint: When the work was completed. If creation spanned multiple dates, use the completion date.
       type: date
+      options: []
+      required: true
+    - id: 4
+      name: artist_name
+      label: Artist Full Name
+      hint: The legal name of the creator releasing the work, as it should appear on the record.
+      type: text
       options: []
       required: true
     - id: 5
-      name: release_date
-      label: Release Date
-      hint: null
-      type: date
+      name: client_name
+      label: Client Full Name
+      hint: The legal name of the person or business receiving the work.
+      type: text
       options: []
       required: true
     - id: 6
-      name: client_signature
-      label: Client Signature
-      hint: null
+      name: client_email
+      label: Client Email Address
+      hint: Where the countersigned copy of this release will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: client_phone
+      label: Client Phone Number
+      hint: Optional daytime phone number for follow-up questions about the release.
       type: text
       options: []
       required: false
-    - id: 7
-      name: artist_signature
-      label: Artist Signature
-      hint: null
+    - id: 8
+      name: client_address
+      label: Client Mailing Address
+      hint: Optional; include if a physical copy of the work or paperwork will be shipped.
       type: text
       options: []
+      required: false
+    - id: 9
+      name: rights_transferred
+      label: Rights Being Released
+      hint: Choose what the artist is granting to the client with this release.
+      type: select_one
+      options:
+      - Full ownership and all rights transfer to the client
+      - Client receives usage rights; artist retains ownership and copyright
+      - Client receives a one-time or limited-use license
+      - Other arrangement described in the notes below
       required: true
-    - id: 8
-      name: date_signed
-      label: Date Signed
-      hint: null
+    - id: 10
+      name: payment_status
+      label: Payment Status
+      hint: Confirm the agreed payment for the work as of this release.
+      type: select_one
+      options:
+      - Paid in full
+      - Partially paid - balance due on delivery
+      - No payment involved (gift or collaboration)
+      required: true
+    - id: 11
+      name: release_date
+      label: Release Date
+      hint: The date the work is handed over or delivered to the client.
       type: date
       options: []
       required: true
-    - id: 9
-      name: client_address
-      label: Client Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: client_phone
-      label: Client Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 12
       name: artist_statement
-      label: Artist Statement
-      hint: null
+      label: Artist Statement or Notes
+      hint: Optional context about the piece, care instructions, or details of any special arrangement.
       type: text
       options: []
       required: false
+    - id: 13
+      name: artist_signature
+      label: Artist Signature
+      hint: The artist types their full legal name to sign this release.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: client_signature
+      label: Client Signature
+      hint: The client types their full legal name to accept delivery and the terms above.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: date_signed
+      label: Date Signed
+      hint: The date both parties completed this form.
+      type: date
+      options: []
+      required: true

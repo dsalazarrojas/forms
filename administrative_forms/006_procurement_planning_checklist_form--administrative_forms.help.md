@@ -1,29 +1,25 @@
-# procurement_planning_checklist_form - Help Guide
+# Procurement Planning Checklist Form - Help Guide
+
 ## Purpose
-The procurement planning checklist form is designed to guide users through the procurement planning process, helping them collect necessary information and make informed decisions.
+This form is used by staff to plan an upcoming procurement before soliciting suppliers. It is completed by the requester or department lead and captures what will be procured, the estimated budget, supplier-selection progress, the planned method and timeline, and payment terms so approvers can review readiness.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. **Answer the questions on each page carefully, making sure to choose the correct options that apply to your procurement planning situation.**
-2. **Move to the next page when you have finished with the previous one.**
-3. **Submit the form when you have filled out all the necessary fields.**
+Enter your name, department, and a short procurement title, then select the category and enter the estimated budget if known. Indicate your supplier-selection status, choose the planned procurement and payment methods and schedule, add a timeline and approver if known, and include any additional notes before submitting for review.
 
 ## Field-by-Field Explanation
-### Page 1: supplier_selection (ID 1)
-* **supplier_selection** (`Supplier Selection`, optional): Select the suppliers you are planning to work with. You can choose multiple suppliers if necessary.
 
-### Page 2: supplier_information (ID 2)
-* **supplier_information** (`Supplier Information`, optional): Decide whether you have or do not have the necessary supplier information.
+* **Requester Name** (`requester_name`, text, required): Person submitting the plan.
+* **Department** (`department`, text, required): Department or unit requesting procurement.
+* **Procurement Title** (`procurement_title`, text, required): Short description of what will be procured.
+* **Procurement Category** (`procurement_category`, select_one, required): Goods, Services, Works or Construction, Consulting Services, or Other.
+* **Estimated Budget** (`estimated_budget`, number, optional): Estimated total cost.
+* **Supplier Selection Status** (`supplier_selection_status`, select_one, required): Not yet started, Market research in progress, Suppliers shortlisted, or Supplier selected.
+* **Planned Procurement Method** (`procurement_method`, select_one, optional): Competitive bidding, Request for proposal, Direct purchase, Framework agreement, or Other.
+* **Planned Timeline** (`planned_timeline`, text, optional): Expected start or milestones.
+* **Planned Payment Method** (`payment_method`, select_one, optional): Bank transfer, Purchase order, Corporate card, Installment payments, or Other.
+* **Payment Schedule** (`payment_schedule`, select_one, optional): One-time on delivery, Milestone-based, Monthly installments, Quarterly payments, or To be determined.
+* **Approver Name** (`approver_name`, text, optional): Who will approve the plan.
+* **Additional Notes** (`additional_notes`, text, optional): Context, risks, or requirements.
 
-### Page 3: contact_details (ID 3)
-* **contact_details** (`Contact Details`, optional): Enter any contact details you have for the suppliers selected on Page 1.
-
-### Page 4: planning_steps (ID 4)
-* **planning_steps** (`Planning Steps`, optional): Select the planning steps that apply to your procurement planning.
-
-### Page 5: payment_methods (ID 5)
-* **payment_methods** (`Payment Methods`, required): Decide on the payment methods you will use for the procurement. This is a required field.
-
-### Page 6: payment_schedule (ID 6)
-* **payment_schedule** (`Payment Schedule`, optional): Select the payment schedule that applies to your procurement planning.
+## Before publishing
+This is an internal planning checklist, not a purchase order, contract, or approval to spend — actual procurement must still follow your organization's purchasing policy, competition thresholds, and authorization workflow. Verify that categories, procurement methods, and payment options match the methods your finance and procurement teams actually support, and do not present the form as compliant with any public-procurement statute. Keep budget and supplier information within authorized personnel and retain plans only per your records policy.

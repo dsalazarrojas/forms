@@ -1,163 +1,163 @@
 inputSchema:
   type: object
   properties:
-    title: structural_development_assessment_form
+    title: Structural Development Assessment Form
     pages:
     - id: 1
-      name: site_evaluation
-      label: Site Evaluation
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: The name of the construction project being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: structural_development_status
-      label: Structural Development Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 3
-      name: construction_type
-      label: Construction Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
       name: project_location
       label: Project Location
-      hint: null
+      hint: The site address or location reference for the project.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: date_of_structural_evaluation
-      label: Date of Structural Evaluation
-      hint: null
+      required: true
+    - id: 3
+      name: assessor_name
+      label: Assessor Name
+      hint: Name of the person completing this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: assessment_date
+      label: Assessment Date
+      hint: The date the site assessment was performed.
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: site_visit_time
       label: Site Visit Time
-      hint: null
+      hint: Optional — the time of day the site visit took place.
       type: time
       options: []
       required: false
-    - id: 7
-      name: site_visit_date
-      label: Site Visit Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: structural_development_team_members
-      label: Structural Development Team Members
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: structural_development_issues
-      label: Structural Development Issues
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: site_evaluations
-      label: Site Evaluations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: findings
-      label: Findings
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: site_visit_frequency
-      label: Site Visit Frequency
-      hint: null
+    - id: 6
+      name: construction_type
+      label: Construction Type
+      hint: The category of construction taking place on the project.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
+      - Residential
+      - Commercial
+      - Industrial
+      - Infrastructure
+      - Renovation
+      - Other
+      required: true
+    - id: 7
+      name: construction_phase
+      label: Construction Phase
+      hint: The phase the project was in at the time of the assessment.
+      type: select_one
+      options:
+      - Foundation
+      - Framing
+      - Rough-in
+      - Finishing
+      - Pre-handover
+      - Post-handover
+      required: true
+    - id: 8
       name: construction_status
       label: Construction Status
-      hint: null
+      hint: How the project is tracking against its schedule.
+      type: select_one
+      options:
+      - On schedule
+      - Ahead of schedule
+      - Behind schedule
+      - On hold
+      - Completed
+      required: true
+    - id: 9
+      name: construction_materials
+      label: Construction Materials
+      hint: Optional — select the main structural materials used on the project.
+      type: select_multiple
+      options:
+      - Concrete
+      - Steel
+      - Timber
+      - Masonry
+      - Glass
+      - Composite
+      - Other
+      required: false
+    - id: 10
+      name: observed_conditions
+      label: Observed Structural Conditions
+      hint: Select all conditions observed during the visit, or "No visible defects" if none were seen.
+      type: select_multiple
+      options:
+      - No visible defects
+      - Cracks in concrete or masonry
+      - Water damage or leaks
+      - Corrosion or rust
+      - Settlement or movement
+      - Damaged structural members
+      - Other
+      required: false
+    - id: 11
+      name: site_visit_notes
+      label: Site Visit Notes
+      hint: Describe what was observed during the site visit, including any concerns about the structure.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: issues_identified
+      label: Issues Identified
+      hint: Optional — select any issues noted during the visit, or "None" if there were none.
+      type: select_multiple
+      options:
+      - Safety hazard
+      - Material defect
+      - Workmanship concern
+      - Design discrepancy
+      - Schedule risk
+      - None
+      required: false
+    - id: 13
+      name: team_members_present
+      label: Team Members Present
+      hint: Optional — names of the site or project team members present during the assessment.
       type: text
       options: []
       required: false
     - id: 14
       name: project_start_date
       label: Project Start Date
-      hint: null
+      hint: Optional — the date construction on the project began.
       type: date
       options: []
       required: false
     - id: 15
-      name: project_finish_date
-      label: Project Finish Date
-      hint: null
+      name: expected_finish_date
+      label: Expected Project Finish Date
+      hint: Optional — the currently expected completion date for the project.
       type: date
       options: []
       required: false
     - id: 16
-      name: structural_development_phase
-      label: Structural Development Phase
-      hint: null
+      name: follow_up_required
+      label: Follow-Up Required?
+      hint: Whether any follow-up action is needed as a result of this assessment.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 17
-      name: structural_development_stage
-      label: Structural Development Stage
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: construction_type
-      label: Construction Type
-      hint: null
-      type: text
+      name: follow_up_due_date
+      label: Follow-Up Due Date
+      hint: Only needed if you answered "Yes" above — the date by which follow-up should be completed.
+      type: date
       options: []
-      required: false
-    - id: 19
-      name: structural_development_method
-      label: Structural Development Method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: construction_materials
-      label: Construction Materials
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

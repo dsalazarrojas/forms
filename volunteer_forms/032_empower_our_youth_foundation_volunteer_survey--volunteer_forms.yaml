@@ -1,224 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: empower-our-youth-foundation-volunteer-survey
+    title: Empower Our Youth Foundation Volunteer Survey
     pages:
     - id: 1
-      name: volunteer_forms
-      label: Volunteer Forms
-      hint: null
+      name: full_name
+      label: Full Name (Optional)
+      hint: Enter your name if you would like us to know who completed the survey. Leave blank to stay anonymous.
       type: text
       options: []
       required: false
     - id: 2
-      name: youth_forms
-      label: Youth Forms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: community_forms
-      label: Community Forms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: nonprofit_oraganizations
-      label: Nonprofit oraganizations
-      hint: null
+      name: volunteer_role
+      label: Volunteer Role
+      hint: Select the role that best describes how you volunteer with us.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Event Volunteer
+      - Mentor or Tutor
+      - Administrative Support
+      - Fundraising
+      - Other
+      required: true
+    - id: 3
+      name: years_volunteering
+      label: Length of Volunteering
+      hint: Select how long you have volunteered with the foundation.
+      type: select_one
+      options:
+      - Less than 6 Months
+      - 6 to 12 Months
+      - 1 to 2 Years
+      - More than 2 Years
+      required: true
+    - id: 4
+      name: experience_rating
+      label: Overall Volunteer Experience
+      hint: Rate your overall experience volunteering with us.
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
     - id: 5
-      name: forms
-      label: Forms
-      hint: null
+      name: tasks_clear
+      label: Roles and Tasks Were Clear
+      hint: Select how much you agree that your role and tasks were clearly explained.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
+    - id: 6
+      name: staff_support
+      label: Staff and Coordinator Support
+      hint: Rate the support you received from staff and coordinators.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very Poor
+      required: true
+    - id: 7
+      name: impact_felt
+      label: Contribution Made a Difference
+      hint: Select how much you agree that your contribution made a difference.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
+    - id: 8
+      name: challenges
+      label: Challenges Faced
+      hint: Select all challenges you have faced as a volunteer.
+      type: select_multiple
+      options:
+      - Scheduling Conflicts
+      - Unclear Instructions
+      - Not Enough Support
+      - Not Enough Volunteers
+      - Training Gaps
+      - None
+      - Other
+      required: true
+    - id: 9
+      name: training_interest
+      label: Training and Resources
+      hint: Select all training or resources that would help you most.
+      type: select_multiple
+      options:
+      - Mentor Training
+      - Fundraising Skills
+      - Youth Engagement
+      - Safeguarding or First Aid
+      - None
+      - Other
+      required: false
+    - id: 10
+      name: recommend
+      label: Likelihood to Recommend
+      hint: Select how likely you are to recommend volunteering with us to a friend.
+      type: select_one
+      options:
+      - Very Likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Very Unlikely
+      required: true
+    - id: 11
+      name: suggestions
+      label: Suggestions for Improvement
+      hint: Share any suggestions for improving the volunteer experience.
       type: note
       options: []
       required: false
-    - id: 6
-      name: volunteer_forms
-      label: Volunteer Forms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: survey_question_1
-      label: Survey Question 1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: survey_question_2
-      label: Survey Question 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: survey_question_3
-      label: Survey Question 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: survey_question_4
-      label: Survey Question 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: survey_question_5
-      label: Survey Question 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 12
-      name: survey_question_6
-      label: Survey Question 6
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: survey_question_7
-      label: Survey Question 7
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: survey_question_8
-      label: Survey Question 8
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: survey_question_9
-      label: Survey Question 9
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: survey_question_10
-      label: Survey Question 10
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: survey_question_11
-      label: Survey Question 11
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: survey_question_12
-      label: Survey Question 12
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: survey_question_13
-      label: Survey Question 13
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: survey_question_14
-      label: Survey Question 14
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: survey_question_15
-      label: Survey Question 15
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: survey_question_16
-      label: Survey Question 16
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: survey_question_17
-      label: Survey Question 17
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: survey_question_18
-      label: Survey Question 18
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: survey_question_19
-      label: Survey Question 19
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_email
+      label: Email Address (Optional)
+      hint: Leave your email if you would like a member of our team to follow up with you.
+      type: email
+      options: []
       required: false

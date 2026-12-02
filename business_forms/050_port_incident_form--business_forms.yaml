@@ -12,98 +12,103 @@
 inputSchema:
   type: object
   properties:
-    title: port_incident_form
+    title: Port Operations Incident Report
     pages:
     - id: 1
       name: incident_summary
       label: Incident Summary
-      hint: null
+      hint: One-line summary, e.g., 'Forklift contact with container at Berth 2'
       type: text
       options: []
       required: true
     - id: 2
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Date the incident occurred, format YYYY-MM-DD
       type: date
       options: []
       required: true
     - id: 3
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Approximate time using 24-hour format, e.g., '14:35'
       type: time
       options: []
       required: true
     - id: 4
       name: incident_location
       label: Incident Location
-      hint: null
+      hint: Terminal, berth, warehouse, or gate where it occurred, e.g., 'Terminal B, Berth 2'
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: incident_what_happened
-      label: What Happened
-      hint: Provide a brief description of the incident.
+      label: Description of What Happened
+      hint: Factual sequence of events in 3-5 sentences, no speculation
       type: text
       options: []
       required: true
     - id: 6
       name: incident_cause
-      label: Incident Cause
-      hint: null
+      label: Suspected Cause
+      hint: Initial observation only, e.g., 'Equipment failure, weather, human factor — under review'
       type: text
       options: []
       required: false
     - id: 7
       name: incident_effects
-      label: Effects
-      hint: null
+      label: Effects and Impact
+      hint: Injuries, damage, delays, or environmental impact, e.g., 'No injuries; 45-min berth delay'
       type: text
       options: []
       required: false
     - id: 8
       name: incident_status
-      label: Status
-      hint: null
+      label: Current Status
+      hint: Select the current handling stage
       type: select_one
       options:
-      - Open
-      - Closed
+      - Open — Under Review
+      - Under Investigation
+      - Closed — Resolved
       required: true
     - id: 9
       name: incident_responded
-      label: Responded
-      hint: null
+      label: Responding Services
+      hint: Check all teams that responded on site
       type: select_multiple
       options:
-      - Emergency Services
-      - Logistics Services
-      - Security Services
+      - Emergency Medical Services
+      - Port Security
+      - Harbor Master / Marine Operations
+      - Fire and Rescue
+      - Environmental Response
       required: false
     - id: 10
       name: incident_comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Follow-up actions, witnesses, or reference numbers
       type: text
       options: []
       required: false
     - id: 11
       name: incident_reported_by
       label: Reported By
-      hint: null
-      type: select_one
-      options:
-      - User 1
-      - User 2
+      hint: Name and organization of the person filing this report
+      type: text
+      options: []
       required: true
     - id: 12
       name: incident_reported_by_role
-      label: Reported By Role
-      hint: null
-      type: select_multiple
+      label: Reporter Role
+      hint: Your role in relation to the incident
+      type: select_one
       options:
-      - Manager
-      - Worker
+      - Port Operations Supervisor
+      - Terminal Operator
+      - Security Officer
+      - Harbor Master
+      - Contractor
+      - Witness / Observer
       required: true

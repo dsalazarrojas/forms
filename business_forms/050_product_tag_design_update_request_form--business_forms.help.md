@@ -1,23 +1,22 @@
-# product_tag_design_update_request_form - Help Guide
+# Product Tag Design Update Request - Help Guide
 ## Purpose
-The purpose of this form is to collect information for updating the product tags' design. This form is intended for product teams to submit updates on product tags, specifying which tags need changes, the priority of these updates, and any supporting files that may be relevant.
+This form lets product and marketing teams request updates to a product tag's design before printing or listing. It is used by product managers, merchandisers, and packaging coordinators who need to change copy, imagery, colors, or layout. The form collects the tag identifier, priority, specific changes needed, and links to reference files so the design team can produce an accurate proof without back-and-forth.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the product tag that needs an update.
-2. Specify the priority of the update (high, medium, or low).
-3. If necessary, attach a file that supports your request.
-4. Select the type of changes needed for the product tag (color, image, text, background, or icon).
-5. Enter any additional file information if required.
-6. Submit the form.
+1. Enter the Request Title, Product Tag Identifier, and Product Name, then select the Design Priority.
+2. Describe the required changes in Detailed Change Description, select the Types of Tag Changes Needed, and note any Reference Files.
+3. Paste the Asset Link, set the Requested Completion Date, and submit for design review.
 
 ## Field-by-Field Explanation
-- **Product Tag** (`product_tag`, `text`, not required): Enter the product tag that needs an update.
-- **Product Name** (`product_name`, `text`, not required): Enter the name of the product associated with the tag.
-- **Design Priority** (`design_priority`, `select_one`, not required): Specify the priority of the update (high, medium, or low).
-- **File** (`file`, `note`, not required): If you need to attach a file to support your request, upload it here. This field is not required but recommended for clarity.
-- **File Description** (`file_description`, `text`, not required): If you attached a file, provide a brief description of what it is and why it's relevant.
-- **Tag Changes** (`tag_changes`, `select_multiple`, not required): Select the type of changes needed for the product tag (color, image, text, background, or icon).
-- **File Upload** (`file_upload`, `text`, not required): If you attached a file, enter the file's name for easier identification.
-- **Priority** (`priority`, `number`, not required): Enter a numeric value to further specify the priority of the update (1, 2, or 3 for low, medium, and high respectively).
+* **Request Title** (`request_title`, text, required): Short descriptive title for tracking (e.g., Q3 Tag Color Correction).
+* **Product Tag Identifier** (`product_tag_identifier`, text, required): Tag ID, SKU, or barcode of the tag to update.
+* **Product Name** (`product_name`, text, required): Catalog product name associated with the tag.
+* **Design Priority** (`design_priority`, select_one, required): Low, Medium, High, or Urgent.
+* **Reference Files or Mockups** (`reference_files`, note, optional): Notes about mockups or brand guidelines. Use the Asset Link field for actual file locations.
+* **Detailed Change Description** (`change_description`, text, required): Precise instructions for designers — include exact copy, color codes, image references, and placement.
+* **Types of Tag Changes Needed** (`tag_change_types`, select_multiple, required): Color, Image or Photography, Text or Copy, Background, Icon or Logo, or Layout or Size.
+* **Asset Link or File Location** (`asset_link`, text, optional): URL or shared-drive path to supporting files.
+* **Requested Completion Date** (`requested_completion_date`, date, optional): Deadline for proof or final deliverable.
+
+## Before Publishing
+Connect the Asset Link field to your actual file-sharing workflow (e.g., allow only company-drive links) and confirm that design priority levels map to real turnaround commitments. Clarify proof-approval steps and who signs off before printing to avoid costly reprints. This form is a design request and does not automatically schedule printing or guarantee color accuracy on press — require a physical or digital proof approval before production.

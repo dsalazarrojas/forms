@@ -1,203 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: retail_media_network_partner_registration
+    title: Retail Media Network Partner Registration
     pages:
     - id: 1
       name: company_name
       label: Company Name
-      hint: null
+      hint: Legal name of the business applying to partner
       type: text
       options: []
       required: true
     - id: 2
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Primary Contact Name
+      hint: Full name of the person managing this partnership inquiry
       type: text
       options: []
       required: true
     - id: 3
-      name: company_address
-      label: Company Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Work email where we can reach you, e.g. name@company.com
       type: email
       options: []
       required: true
+    - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional — direct phone line for follow-up
+      type: text
+      options: []
+      required: false
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: company_website
+      label: Company Website
+      hint: Main website URL, including https://
       type: text
       options: []
       required: true
     - id: 6
-      name: partner_proposal
-      label: Partnership Proposal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: business_type
       label: Business Type
-      hint: null
+      hint: Choose the category that best describes your company
       type: select_one
       options:
       - Brand
       - Agency
-      - Tech Provider
+      - Technology Provider
+      - Retailer
+      - Other
       required: true
-    - id: 8
+    - id: 7
       name: company_description
       label: Company Description
-      hint: null
+      hint: 2–3 sentences about what you do and who you serve
       type: text
       options: []
       required: true
-    - id: 9
-      name: company_website
-      label: Company Website
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: social_media_links
-      label: Social Media Links
-      hint: null
-      type: select_multiple
-      options:
-      - Facebook goals
-      - Facebook posts
-      - Instagram posts
-      required: true
-    - id: 11
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 12
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: business_name
-      label: Business Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: partner_since
-      label: Partner Since
-      hint: null
+    - id: 8
+      name: industry_sector
+      label: Industry Focus
+      hint: Primary vertical where you operate most
       type: select_one
       options:
-      - Never
-      - Less than 6 months
-      - More than 6 months
-      - Over a year
+      - Retail and E-commerce
+      - Consumer Packaged Goods
+      - Technology
+      - Media and Entertainment
+      - Finance
+      - Health and Wellness
+      - Other
       required: false
-    - id: 15
-      name: sales_contact
-      label: Sales Contact
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
+    - id: 9
       name: company_size
       label: Company Size
-      hint: null
-      type: select_multiple
-      options:
-      - Less than 10
-      - 10 to 50
-      - 50 to 200
-      - More than 200
-      required: true
-    - id: 17
-      name: employee_range
-      label: Employee Range
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: industry_sector
-      label: Industry Sector
-      hint: null
+      hint: Approximate number of employees
       type: select_one
       options:
-      - E-commerce
-      - Entertainment
-      - Finance
-      - Health
-      - Media & Entertainment
-      - Retail
-      - Technology
-      required: true
-    - id: 19
-      name: sales_channel
-      label: Sales Channel
-      hint: null
+      - 1-10
+      - 11-50
+      - 51-200
+      - 201-1,000
+      - 1,000+
+      required: false
+    - id: 10
+      name: partnership_goals
+      label: Partnership Goals
+      hint: What do you hope to achieve as a retail media partner? Select all that apply
       type: select_multiple
       options:
-      - Social Media
-      - Email
-      - Phone
-      - Online Advertising
-      - Offline Advertising
-      required: true
-    - id: 20
-      name: marketing_channel
-      label: Marketing Channel
-      hint: null
-      type: select_multiple
-      options:
-      - Social Media
-      - Email
-      - Phone
-      - Online Advertising
-      - Offline Advertising
-      required: true
-    - id: 21
-      name: communication_channel
-      label: Communication Channel
-      hint: null
-      type: select_multiple
-      options:
-      - Email
-      - Phone
-      - Chat
-      - Phone call
-      required: true
-    - id: 22
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - another person
-      required: true
-    - id: 23
-      name: company_size_profits
-      label: Company Size (prophets)
-      hint: null
-      type: number
+      - Audience Monetization
+      - Campaign Management
+      - Measurement and Analytics
+      - Off-Site Media Activation
+      - Creative and Content
+      - Other
+      required: false
+    - id: 11
+      name: current_retail_partners
+      label: Current Retail Media Experience
+      hint: Briefly describe any existing retail media networks you work with
+      type: text
       options: []
-      required: true
+      required: false
+    - id: 12
+      name: partnership_proposal
+      label: Why Do You Want to Partner With Us?
+      hint: In a few sentences, explain the value you would bring to the network
+      type: text
+      options: []
+      required: false

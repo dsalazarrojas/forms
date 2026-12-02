@@ -1,53 +1,31 @@
-# incident_injury_reporting_form_template - Help Guide
+# Workplace Incident and Injury Report Form - Help Guide
 ## Purpose
-This form is designed to gather information about incidents that resulted in injuries, allowing for a structured reporting process and facilitating communication among relevant parties.
+This form documents workplace incidents and injuries — when and where something happened, who was affected, and what was done immediately afterward. It is used by employees, supervisors, and safety coordinators to create a timely factual record for internal review and follow-up. The form collects the essential details needed to investigate causes and decide next steps.
 
 ## How To Complete This Form
-
-1.  To report an incident, start by selecting the appropriate page (1).
-2.  Enter the details about the accident that occurred. This can include, but is not limited to, descriptions of what happened.
-3.  Enter the date and time the incident occurred. This helps establish a timeline for reference purposes.
-4.  Indicate the location where the accident took place.
-5.  Provide any witness details, if applicable.
-6.  Identify who reported the incident.
-7.  Enter any relevant comments about the reporting officer's role in the process.
-8.  Finally, enter any additional details regarding the witness's account.
+1. Enter the date of the report and the date and time the incident occurred.
+2. Record the location and the type of incident, then write a clear, step-by-step description of what happened.
+3. Identify the injured person if any, describe the injury and any first aid or medical care provided, and list witnesses with contact details.
+4. Enter your name as the reporter, the supervisor or manager notified, and any immediate corrective action taken to make the area safe.
 
 ## Field-by-Field Explanation
+* **Report Date** (`report_date`, date, required: true): The day you are submitting this report.
+* **Incident Date** (`incident_date`, date, required: true): When the incident happened.
+* **Incident Time** (`incident_time`, time, required: false): Approximate time of the incident.
+* **Location of Incident** (`location`, text, required: true): The specific place — building, floor, room, or site.
+* **Type of Incident** (`incident_type`, select_one, required: true): Category such as injury, near miss, property damage, or exposure.
+* **Description of What Happened** (`incident_description`, text, required: true): Factual account in sequence, including equipment or materials involved; avoid opinions about fault.
+* **Name of Injured Person** (`injured_person_name`, text, required: false): Full name, or N/A if no one was injured.
+* **Nature and Extent of Injury** (`injury_description`, text, required: false): What the injury was and which body part was affected.
+* **First Aid or Medical Treatment Provided** (`treatment_provided`, text, required: false): Care given, by whom, and whether outside medical attention was sought.
+* **Witnesses** (`witnesses`, text, required: false): Names and contact details of witnesses.
+* **Reported By** (`reported_by_name`, text, required: true): The person completing the report.
+* **Supervisor or Manager Notified** (`supervisor_name`, text, required: true): Who was informed about the incident.
+* **Immediate Corrective Action Taken** (`corrective_action`, text, required: false): Steps taken to secure the area or prevent recurrence.
 
-*   **Accident**:
-    `accident` (text, required/optional)
-    Briefly describe the incident that resulted in the injury.
-*   **Incident Date**:
-    `incident_date` (date, required/optional)
-    Enter the date the incident occurred in the format MM/DD/YYYY.
-*   **Incident Time**:
-    `incident_time` (time, required/optional)
-    Enter the time of day the incident occurred in the format HH:MM AM/PM.
-*   **Location**:
-    `location` (text, required/optional)
-    Provide the address or a description of the location where the incident took place.
-*   **Incident Details**:
-    `incident_details` (text, required/optional)
-    Add any additional context or details about the accident that are relevant to the report.
-*   **Injured Person**:
-    `injured_person` (text, required/optional)
-    Identify the individual who was injured, including their name, if applicable.
-*   **Witness**:
-    `witness` (text, required/optional)
-    Describe the witnesses to the incident, including their number and any identifying details.
-*   **Reporting Officer**:
-    `reporting_officer` (text, required/optional)
-    Enter the name of the person or department that reported the incident.
-*   **Supervisor**:
-    `supervisor` (text, required/optional)
-    Identify the supervisor or manager who oversaw the incident or its aftermath.
-*   **Witness Details**:
-    `witness_details` (text, required/optional)
-    Add any additional information from the witness, such as their account of the incident.
-*   **Reporting Officer Comments**:
-    `reporting_officer_comments` (text, required/optional)
-    Enter any comments or notes from the reporting officer about the incident and the reporting process.
-*   **Reporting Officer’s Comments (Witness)**:
-    `reporting_officer_comments` (text, required/optional)
-    This field is not explicitly mentioned in the provided YAML structure, so it seems to be a duplicate field, likely intended for the witness's comments. However, it is not recommended to be used.
+## Before Publishing
+This form creates an internal factual record — it does not determine legal liability, workers' compensation outcomes, or regulatory compliance on its own, and must not be presented as satisfying OSHA or other reporting requirements. Keep completed reports confidential and limit access to safety, HR, and management staff who need them; store them securely with a defined retention period. Advise filers to seek prompt medical attention for injuries and to report serious incidents through the employer's official safety channel in addition to this form. Review the field set with your safety or legal advisor to align with your organization's incident-investigation workflow.
+
+## Tips
+* Write facts you observed, not conclusions about cause or blame — investigators will determine that separately.
+* File the report as soon as possible while details are fresh; add a supplemental note later if new information emerges.

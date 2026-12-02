@@ -1,60 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: office_check_out_form
+    title: Office Check Out Form
     pages:
     - id: 1
-      name: office_check_out_date
-      label: office_check_out_date
-      hint: null
+      name: staff_name
+      label: Staff Name
+      hint: Full name of the person checking out
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: staff_email
+      label: Staff Email
+      hint: Work email for confirmation and follow-up
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: office_location
+      label: Office Location
+      hint: Building, floor, or room being checked out
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: check_out_date
+      label: Check Out Date
+      hint: Date you are checking out of the office
       type: date
       options: []
-      required: false
-    - id: 2
-      name: staff_id
-      label: staff_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: customer_id
-      label: customer_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: office_id
-      label: office_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 5
       name: check_out_time
-      label: check_out_time
-      hint: null
+      label: Check Out Time
+      hint: Time you are leaving or handing over the space
       type: time
       options: []
-      required: false
+      required: true
     - id: 6
       name: check_out_reason
-      label: check_out_reason
-      hint: null
+      label: Reason for Check Out
+      hint: Briefly explain why you are checking out (e.g., end of day, travel, reassignment)
       type: text
       options: []
       required: false
     - id: 7
-      name: staff_name
-      label: staff_name
-      hint: null
+      name: items_returned
+      label: Items Returned or Secured
+      hint: List keys, badges, equipment, or files you are returning or securing
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: handover_notes
+      label: Handover Notes
+      hint: Any notes for the next person using the space
       type: text
       options: []
       required: false

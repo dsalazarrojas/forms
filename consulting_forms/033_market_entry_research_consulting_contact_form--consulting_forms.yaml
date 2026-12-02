@@ -1,111 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: market_entry_research_consulting_contact_form
+    title: Market Entry Research Consulting Contact
     pages:
     - id: 1
-      name: contact_form
-      label: Contact Form
-      hint: null
+      name: your_name
+      label: Your Name
+      hint: First and last name so our consultants know who they are replying to.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: select_one
-      options:
-      - John Doe
-      - Jane Doe
-      - Other
       required: true
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+    - id: 2
+      name: work_email
+      label: Work Email
+      hint: The best email address for our team to send a response and proposed next steps.
       type: email
       options: []
       required: true
-    - id: 4
-      name: subject
-      label: Subject
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Include a direct line only if you would rather discuss by phone.
       type: text
       options: []
       required: false
-    - id: 6
-      name: message
-      label: Message
-      hint: null
+    - id: 4
+      name: company_name
+      label: Company or Organization
+      hint: The organization on whose behalf you are seeking market-entry research.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: target_market
+      label: Target Market or Region
+      hint: The city, country, or region you are considering entering, e.g. Germany or Southeast Asia.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: service_needed
+      label: Service You Need Most
+      hint: Choose the closest match. If you are unsure, pick the last option and describe it in your message.
+      type: select_one
+      options:
+      - Market entry feasibility research
+      - Competitor and market landscape analysis
+      - Regulatory and market-access assessment
+      - Distributor or partner search
+      - Not sure yet - need guidance
       required: true
     - id: 7
-      name: file
-      label: Attach File
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: project_stage
+      label: Where Your Project Stands
+      hint: Helps us pitch the first conversation at the right level of detail.
+      type: select_one
+      options:
+      - Just exploring the idea
+      - Actively researching the market
+      - Business plan in progress
+      - Ready to commit and launch
+      required: true
     - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: timeline
+      label: Desired Timeline
+      hint: When you would ideally have findings or be operating in the new market.
+      type: select_one
+      options:
+      - As soon as possible
+      - Within 1-3 months
+      - Within 3-6 months
+      - Six months or more away
+      - Flexible
       required: false
     - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: message
+      label: Your Goals and Questions
+      hint: Describe what you want to learn about the market, research already done, and the questions you need answered.
+      type: text
       options: []
-      required: false
-    - id: 10
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_multiple
-      options:
-      - In Progress
-      - Completed
-      - Not Started
       required: true
-    - id: 11
-      name: file_type
-      label: File Type
-      hint: null
-      type: select_multiple
+    - id: 10
+      name: preferred_reply_method
+      label: Preferred Reply Method
+      hint: How you would like our consultants to reach you first.
+      type: select_one
       options:
-      - Image
-      - Document
-      - Video
-      required: false
-    - id: 12
-      name: file_size
-      label: File Size
-      hint: null
-      type: select_multiple
-      options:
-      - Small
-      - Medium
-      - Large
-      required: false
-    - id: 13
-      name: file_format
-      label: File Format
-      hint: null
-      type: select_multiple
-      options:
-      - PDF
-      - DOCX
-      - CSV
+      - Email
+      - Phone call
+      - Either is fine
       required: false

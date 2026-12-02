@@ -1,68 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: customer_incident_form
+    title: Customer Incident Report
     pages:
     - id: 1
-      name: customer_incident_form
-      label: customer_incident_form
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: incident_type
+      label: Incident Type
+      hint: Pick the category that best fits what happened.
+      type: select_one
+      options:
+      - Service Outage Or Delay
+      - Billing Error
+      - Product Defect Or Damage
+      - Delivery Problem
+      - Staff Conduct Concern
+      - Data Or Privacy Concern
+      - Other
+      required: true
     - id: 2
+      name: severity
+      label: Severity
+      hint: Judge by customer impact, not by how upset the customer is.
+      type: select_one
+      options:
+      - Critical - Customer Cannot Use The Service At All
+      - Major - A Core Feature Is Affected
+      - Minor - An Inconvenience With A Workaround
+      - Low - Cosmetic Or Informational Only
+      required: true
+    - id: 3
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Customer Name
+      hint: The affected customer's full name.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: customer_email
-      label: customer_email
-      hint: null
+      label: Customer Email
+      hint: Used for status updates and resolution confirmation.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: incident_description
-      label: incident_description
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: incident_date
-      label: incident_date
-      hint: null
-      type: date
+      name: customer_phone
+      label: Customer Phone
+      hint: Optional. Include if the customer asked to be called back.
+      type: text
       options: []
       required: false
     - id: 6
+      name: incident_date
+      label: Date Of Incident
+      hint: When the incident happened, not when it was reported.
+      type: date
+      options: []
+      required: true
+    - id: 7
       name: incident_time
-      label: incident_time
-      hint: null
+      label: Time Of Incident
+      hint: Approximate is fine. Leave blank if the customer could not say.
       type: time
       options: []
       required: false
-    - id: 7
-      name: customer_phone
-      label: customer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 8
-      name: customer_service_agent
-      label: customer_service_agent
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reported_via
+      label: Reported Via
+      hint: The channel the customer used to reach us.
+      type: select_one
+      options:
+      - Phone
+      - Email
+      - Live Chat
+      - In Person
+      - Social Media
+      required: true
     - id: 9
-      name: issue_resolution
-      label: issue_resolution
-      hint: null
+      name: incident_description
+      label: What Happened
+      hint: Facts only — what the customer experienced, in what order, and any error messages verbatim.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: customer_impact
+      label: Impact On The Customer
+      hint: What the customer could not do or lost because of this incident.
       type: text
       options: []
       required: false
+    - id: 11
+      name: immediate_action
+      label: Actions Taken During Contact
+      hint: What you already tried or promised — checks run, workarounds offered, expectations set.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: issue_resolution
+      label: Current Status
+      hint: Where the incident stands when you log it.
+      type: select_one
+      options:
+      - Resolved During Contact
+      - Escalated To Tier 2 Support
+      - Escalated To Engineering Or Operations
+      - Awaiting Customer Response
+      - Unresolved - Needs Owner
+      required: true
+    - id: 13
+      name: follow_up_needed
+      label: Follow-Up Needed
+      hint: If yes, note who owns it and the due date in the actions field above.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 14
+      name: customer_service_agent
+      label: Logged By
+      hint: Your name, as the agent recording this incident.
+      type: text
+      options: []
+      required: true

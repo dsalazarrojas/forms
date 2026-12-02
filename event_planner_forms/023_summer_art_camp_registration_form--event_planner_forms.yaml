@@ -1,116 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: summer_art_camp_registration_form
+    title: Summer Art Camp Registration Form
     pages:
     - id: 1
-      name: summer_camp_session
-      label: summer_camp_session
-      hint: null
-      type: number
+      name: introduction
+      label: Camp Registration
+      hint: Use this form to register a camper for the summer art camp. A parent or guardian fills it out and can add the emergency contact and any medical needs before submitting.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
+      name: camp_session
+      label: Camp Session
+      hint: Choose which camp session the camper will attend.
+      type: select_one
+      options:
+      - Session 1
+      - Session 2
+      - Session 3
+      - Session 4
+      - Full summer
       required: true
     - id: 3
-      name: phone_number
-      label: phone_number
-      hint: null
+      name: camper_name
+      label: Camper Name
+      hint: Enter the camper's full name as it should appear on their registration.
       type: text
       options: []
       required: true
     - id: 4
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 5
-      name: art_medium
-      label: art_medium
-      hint: null
-      type: select_one
-      options:
-      - painting
-      - drawing
-      - sculpture
-      - music
-      - dance
-      - other
-      required: true
-    - id: 6
-      name: date
-      label: date
-      hint: null
+      name: camper_birthdate
+      label: Camper Birth Date
+      hint: Enter the camper's date of birth so they can be placed in the right age group.
       type: date
       options: []
       required: true
+    - id: 5
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the name of the parent or guardian registering the camper.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: Enter an email where camp updates and confirmations should be sent.
+      type: email
+      options: []
+      required: true
     - id: 7
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: parent_phone
+      label: Parent or Guardian Phone
+      hint: Enter a phone number the camp can reach during the day.
+      type: text
       options: []
       required: true
     - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: art_medium
+      label: Preferred Art Medium
+      hint: Choose the main medium the camper wants to work with.
+      type: select_one
+      options:
+      - Painting
+      - Drawing
+      - Sculpture
+      - Mixed media
+      - Photography
+      - Printmaking
+      - Other
+      required: true
     - id: 9
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
+      name: other_activities
+      label: Other Interests
+      hint: Optional. Select any other camp activities the camper is interested in.
+      type: select_multiple
+      options:
+      - Crafts
+      - Cartooning
+      - Pottery
+      - Nature art
+      - Group projects
+      - Other
       required: false
     - id: 10
-      name: assigned_tool_label
-      label: assigned_tool_label
-      hint: null
-      type: text
-      options: []
+      name: skill_level
+      label: Experience Level
+      hint: Optional. Choose the camper's experience so activities can be grouped well.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
     - id: 11
-      name: category
-      label: category
-      hint: null
+      name: medical_needs
+      label: Allergies or Medical Needs
+      hint: Optional. List any allergies, medications, or medical needs the camp staff should know about. This information is kept confidential.
       type: text
       options: []
       required: false
     - id: 12
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Enter the name and phone number of someone to contact in an emergency.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: output_file
-      label: output_file
-      hint: null
+      name: pickup_authorization
+      label: Authorized Pickups
+      hint: Optional. Enter the names of anyone besides the parent or guardian who may pick up the camper.
       type: text
       options: []
       required: false
     - id: 14
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: category
-      label: category
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Add any other information the camp should know about the camper.
       type: text
       options: []
       required: false

@@ -1,65 +1,23 @@
-# Management Consulting Forum Registration Form - Help Guide
+# Management Consulting Forum Registration Form
+
 ## Purpose
-This form is designed to gather registration information from users for a management consulting forum. The goal is to ensure that all necessary details are collected in a clear and concise manner.
+This form registers attendees for a management consulting forum, such as a conference, summit, or industry networking event. It is filled out by the person attending and collects their contact details, their attendee category, the sessions and topics they care about, and logistics like days attended and dietary needs. It gives the event organizers everything needed to confirm the registration and plan seating, catering, and programming.
 
-## How To Complete This Form
-To complete this form, follow the instructions below:
+## Field guide
+- **Full Name**: Enter your full name as you would like it on your registration badge.
+- **Job Title**: Enter your current title, such as Principal Consultant or Managing Partner.
+- **Organization**: Enter the consulting firm or company you represent.
+- **Email Address**: Enter the email where we should send your registration confirmation.
+- **Phone Number**: Optional. Enter a number where we can reach you during the forum.
+- **Attendee Type**: Choose which registration category applies to you.
+- **Preferred Session Track**: Select the track you plan to attend most.
+- **Topics of Interest**: Mark the topics you want to hear about.
+- **Forum Days Attending**: Select which day or days you will attend.
+- **Attendance Format**: Choose how you will attend the forum.
+- **Dietary Requirements**: Mark any dietary needs so we can arrange catering.
+- **Networking Interests**: Mark the kind of connections you are hoping to make.
+- **Special Requests or Notes**: Add any access, dietary, or scheduling requests.
+- **Registration Policy Acknowledgment**: Confirm you have read the registration and cancellation policy.
 
-1. Fill out the User Info section with your contact information, including your email, phone number, and any additional details you'd like to share.
-2. In the Registration Info section, select your preferred options, date, and time. You can also add any additional notes or comments you'd like to include.
-3. Make sure to review your entries carefully before submitting the form.
-
-## Field-by-Field Explanation
-
-* **User Info** (User Info): 
-	+ This section collects your contact information, including your name, email, phone number, and additional details about yourself.
-* **Contact Info** (Contact Info): 
-	+ Enter your contact information, including your email address and phone number.
-* **Registration Info** (Registration Info): 
-	+ Select your preferred options, date, and time for the management consulting forum.
-* **Additional Notes** (Additional Notes): 
-	+ Enter any additional notes or comments you'd like to include.
-* **Additional Details** (Additional Details): 
-	+ Enter any additional details about yourself that you'd like to share.
-* **Email** (Email): 
-	+ Enter your email address. This field is required for communication purposes.
-* **Phone** (Phone): 
-	+ Enter your phone number. This field is optional.
-* **Date** (Date): 
-	+ Enter your preferred date for the management consulting forum.
-* **Time** (Time): 
-	+ Enter your preferred time for the management consulting forum.
-* **Select One** (Select One): 
-	+ Select one of the available options for the management consulting forum.
-* **Select Multiple** (Select Multiple): 
-	+ Select multiple options for the management consulting forum. This field is optional.
-* **Select Text** (Select Text): 
-	+ Select one of the available options for the management consulting forum.
-* **Select Date** (Select Date): 
-	+ Enter your preferred date for the management consulting forum.
-* **Select Time** (Select Time): 
-	+ Enter your preferred time for the management consulting forum.
-* **Email 2** (Email 2): 
-	+ Enter your email address. This field is optional.
-* **Phone 2** (Phone 2): 
-	+ Enter your phone number. This field is optional.
-* **Text Field** (Text Field): 
-	+ Enter any text information you'd like to share.
-* **Integer Field** (Integer Field): 
-	+ Enter a whole number value.
-* **Decimal Field** (Decimal Field): 
-	+ Enter a decimal value.
-* **Date Field** (Date Field): 
-	+ Enter your preferred date for the management consulting forum.
-* **Time Field** (Time Field): 
-	+ Enter your preferred time for the management consulting forum.
-* **Check Box** (Check Box): 
-	+ Select one or multiple options for the management consulting forum.
-* **Check Box Group** (Check Box Group): 
-	+ Enter any text information you'd like to share.
-* **Radio Box** (Radio Box): 
-	+ Select one of the available options for the management consulting forum.
-* **Select One 2** (Select One 2): 
-	+ Select one of the available options for the management consulting forum.
-
-Note: This form is designed to be user-friendly and easy to complete. If you have any questions or need further clarification, please don't hesitate to ask.
+## Before publishing
+Before you publish this form, confirm the attendee categories, session tracks, dates, and pricing match your actual event program — incorrect options create wrong registrations. If you are not running this event yourself, verify the organizer's privacy policy so you can state how contact details, dietary, and access information will be stored and shared with venues or caterers. Attach your real cancellation and refund policy, and do not present registration as accreditation or certification; it only confirms attendance.

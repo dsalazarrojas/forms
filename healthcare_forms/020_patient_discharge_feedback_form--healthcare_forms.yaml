@@ -5,8 +5,8 @@ inputSchema:
     pages:
     - id: 1
       name: patient_discharge
-      label: Patient Discharge
-      hint: null
+      label: Was Your Discharge Handled As Planned?
+      hint: Select Yes if you were discharged when and how you expected, or No if there was a delay or an unexpected change.
       type: select_one
       options:
       - 'Yes'
@@ -14,171 +14,172 @@ inputSchema:
       required: false
     - id: 2
       name: rating
-      label: Rating
-      hint: null
+      label: Overall Care Rating
+      hint: Rate your overall care during this stay from 1 (poor) to 10 (excellent).
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: reason_for_admission
       label: Reason for Admission
-      hint: null
+      hint: Briefly describe why you were admitted, for example a planned surgery, an illness, or an injury.
       type: text
       options: []
       required: false
     - id: 4
       name: discharge_status
-      label: Discharge Status
-      hint: null
+      label: How Was the Discharge Arranged?
+      hint: Choose the type of discharge from your stay.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Planned
+      - Unplanned
+      - Against medical advice (AMA)
       required: false
     - id: 5
       name: discharge_date
       label: Discharge Date
-      hint: null
+      hint: The date you were formally discharged from the hospital.
       type: date
       options: []
       required: false
     - id: 6
       name: care_team
       label: Care Team
-      hint: null
+      hint: The department or team that provided your care, for example Cardiology or General Medicine.
       type: text
       options: []
       required: false
     - id: 7
       name: care_coordinator
-      label: Care Coordinator
-      hint: null
+      label: Discharge Coordinator
+      hint: The name of the nurse or coordinator who prepared your discharge.
       type: text
       options: []
       required: false
     - id: 8
       name: feedback
-      label: Feedback
-      hint: null
+      label: Overall Feedback
+      hint: Describe your overall experience of the discharge process, including what went well and what could be improved.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: discharge_location
       label: Discharge Location
-      hint: null
+      hint: Where you went after leaving the hospital, for example home, a rehabilitation center, or a care home.
       type: text
       options: []
       required: false
     - id: 10
       name: discharge_instructions
       label: Discharge Instructions
-      hint: null
+      hint: Summarize the instructions you received about medicines, activity limits, and wound care, and note whether they were clear.
       type: text
       options: []
       required: false
     - id: 11
       name: patient_comments
       label: Patient Comments
-      hint: null
+      hint: Any additional comments about your stay or discharge that you would like to share.
       type: text
       options: []
       required: false
     - id: 12
       name: provider_comments
       label: Provider Comments
-      hint: null
+      hint: Optional comments from the care team about the discharge, kept for internal review.
       type: text
       options: []
       required: false
     - id: 13
       name: signature
       label: Provider Signature
-      hint: null
+      hint: The completed, signed discharge form should be retained in the patient's medical record.
       type: note
       options: []
       required: false
     - id: 14
       name: date
-      label: Date
-      hint: null
+      label: Signature Date
+      hint: The date the discharge form was signed.
       type: date
       options: []
       required: false
     - id: 15
       name: time
-      label: Time
-      hint: null
+      label: Signature Time
+      hint: The time the discharge form was signed.
       type: time
       options: []
       required: false
     - id: 16
       name: email
-      label: Email
-      hint: null
+      label: Your Email
+      hint: Your email address if you are happy to be contacted about your feedback.
       type: email
       options: []
       required: false
     - id: 17
       name: phone
-      label: Phone
-      hint: null
+      label: Your Phone
+      hint: Your phone number if you are happy to be contacted about your feedback.
       type: text
       options: []
       required: false
     - id: 18
       name: patient_phone
       label: Patient Phone
-      hint: null
+      hint: The phone number where the patient can be reached after discharge.
       type: text
       options: []
       required: false
     - id: 19
       name: patient_email
       label: Patient Email
-      hint: null
+      hint: The email address where the patient can receive follow-up information.
       type: email
       options: []
       required: false
     - id: 20
       name: care_team_name
-      label: Care Team Name
-      hint: null
+      label: Staff Member Name
+      hint: The name of a specific staff member you would like to recognize or mention.
       type: text
       options: []
       required: false
     - id: 21
       name: care_team_role
-      label: Care Team Role
-      hint: null
+      label: Staff Member Role
+      hint: The role of that staff member, for example nurse, doctor, or physiotherapist.
       type: text
       options: []
       required: false
     - id: 22
       name: discharge_diagnosis
       label: Discharge Diagnosis
-      hint: null
+      hint: The primary diagnosis recorded at discharge, as stated on your discharge summary.
       type: text
       options: []
       required: false
     - id: 23
       name: patient_condition
-      label: Patient Condition
-      hint: null
+      label: Condition at Discharge
+      hint: Briefly describe how the patient was doing at discharge, for example stable, improving, or requiring ongoing support.
       type: text
       options: []
       required: false
     - id: 24
       name: follow_up_appointment
-      label: Follow Up Appointment
-      hint: null
+      label: Follow-Up Appointment Date
+      hint: The date of the scheduled follow-up appointment, if one was arranged.
       type: date
       options: []
       required: false
     - id: 25
       name: follow_up_time
-      label: Follow Up Time
-      hint: null
+      label: Follow-Up Appointment Time
+      hint: The time of the scheduled follow-up appointment, if one was arranged.
       type: time
       options: []
       required: false

@@ -1,42 +1,31 @@
-# medical_device_follow_up_form - Help Guide
+# Medical Device Follow-Up Form - Help Guide
 ## Purpose
-The medical device follow-up form is designed to gather information about the status of a medical device, including its condition, feedback, and follow-up details. This form is used to track the progress of medical devices that have been returned or require ongoing monitoring.
+This form helps healthcare providers track the status of medical devices that are prescribed, rented, or loaned to patients, and to record each follow-up interaction with the patient. Clinical or office staff complete it during a phone call or visit to log how the device is working, whether it was returned, and when the next check-in should happen. It collects the device name and serial number, a patient identifier, the device's current condition, the patient's reported feedback, and follow-up scheduling details.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this form, please follow these steps:
 
-1. Click on the "Form Start" page to begin the form.
-2. Enter the patient ID, which is a unique identifier for the patient.
-3. Enter the name of the medical device that needs follow-up.
-4. Select the "Feedback Date" using the calendar tool.
-5. Provide a brief description of the feedback you have for the device.
-6. Rate the device's status using the provided options (Active, Non-Active, or Pending).
-7. Select the follow-up date for the next checkup.
-8. Enter any follow-up notes or comments.
-9. Choose the follow-up status (Active, Non-Active, or Pending).
-10. Enter any follow-up comments or notes.
-11. Enter the name of the doctor who will be performing the follow-up.
-12. Enter the follow-up date and time.
-13. Review and submit the form.
+* Fill in the device name and serial number first so the report is tied to a specific unit, then the patient identifier and the date of this follow-up.
+* Select the device condition and describe in Patient Feedback what the patient reports, using their words as much as possible.
+* If the device has been returned, answer Yes and enter the return date.
+* Choose whether another follow-up is needed and, if so, set the next follow-up date and leave any notes for the staff member who will handle it.
+* Review the form before submitting and make sure you have entered your own name as the staff member completing it.
 
 ## Field-by-Field Explanation
-* **Form Start** (`1`, `number`, required): This page marks the beginning of the form.
-* **Patient Id** (`2`, `number`, required): Enter the patient's unique identifier.
-* **Device Name** (`3`, `text`, required): Enter the name of the medical device that requires follow-up.
-* **Feedback Date** (`4`, `date`, required): Select the date of the feedback using the calendar tool.
-* **Feedback** (`5`, `text`, required): Describe your feedback for the device.
-* **Rating** (`6`, `number`, required): Rate the device's status using the provided options (Active, Non-Active, or Pending).
-* **Follow Up Date** (`7`, `date`, required): Select the date for the next follow-up.
-* **Follow Up Notes** (`8`, `text`, required): Enter any follow-up notes or comments.
-* **Medical Device Status** (`9`, `select_one`, not required): Choose the current status of the device.
-* **Device Returned** (`10`, `select_multiple`, not required): Select whether the device has been returned.
-* **Additional Comments** (`11`, `text`, not required): Enter any additional comments.
-* **Patient Comments** (`12`, `text`, not required): Enter any comments from the patient.
-* **Doctor Comments** (`13`, `text`, not required): Enter any comments from the doctor.
-* **Follow Up Status** (`14`, `select_one`, not required): Choose the follow-up status.
-* **Follow Up Comments** (`15`, `text`, not required): Enter any follow-up comments.
-* **Follow Up Doctor** (`16`, `text`, not required): Enter the doctor's name.
-* **Follow Up Time** (`17`, `time`, required): Enter the follow-up time.
-* **Follow Up Date** (`18`, `date`, required): Select the date for the next follow-up.
+* **Device Name** (`1`, text, required): The name or model of the medical device being followed up.
+* **Device Serial Number** (`2`, text, optional): The serial number of the exact device unit, if available.
+* **Patient Identifier** (`3`, text, required): The patient's medical record or account number, never their full name.
+* **Follow-Up Date** (`4`, date, required): The date this follow-up takes place.
+* **Device Condition** (`5`, select, required): How the device is currently working, from Working Well to Not In Use.
+* **Patient Feedback** (`6`, text, required): What the patient reports about how the device is working.
+* **Was the Device Returned?** (`7`, select, required): Whether the device has been returned to the clinic or supplier.
+* **Return Date** (`8`, date, optional): The date the device was returned, if applicable.
+* **Overall Device Rating** (`9`, select, optional): The patient's overall experience with the device, rated from Poor to Excellent.
+* **Is a Follow-Up Needed?** (`10`, select, required): Whether another check-in is scheduled.
+* **Next Follow-Up Date** (`11`, date, optional): The date of the next scheduled follow-up, if any.
+* **Follow-Up Notes** (`12`, text, optional): Instructions or observations for the staff member handling the next follow-up.
+* **Staff Member Name** (`13`, text, required): The name of the staff member completing this follow-up.
+* **Additional Comments** (`14`, text, optional): Any other details relevant to this device follow-up.
 
-Note: This form is designed to be completed by healthcare professionals to track the progress of medical devices. If you are not authorized to complete this form, please do not attempt to do so.
+## Before publishing
+This form is an internal tracking tool and does not replace your organization's required adverse-event or device-malfunction reporting obligations, which still apply whenever a device harms a patient or fails during use. Completing or submitting this form does not provide medical advice and does not change a patient's treatment plan, so escalate any device concerns to qualified clinical staff rather than treating a form entry as a resolution. Because it holds patient identifiers and device information, collect only the minimum data needed, keep identifiers separate from any published material, and follow your organization's privacy and data-retention policy. Do not present this form as evidence of regulatory compliance, device approval, or insurance coverage.

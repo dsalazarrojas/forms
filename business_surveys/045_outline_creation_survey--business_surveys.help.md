@@ -1,104 +1,53 @@
 # Outline Creation Survey - Help Guide
+
 ## Purpose
-The "Outline Creation Survey" form is a tool used to gather information for creating outlines in a business context. It helps users define and organize their outline structure, content, and submission status. This form is used by business users to create outlines for their projects or documents.
+This survey collects the requirements and source content needed to build an outline for a business project or document. People who need an outline fill it in to describe the project, choose how the outline should be structured, and provide the content to be organized. The person or team preparing the outline uses these answers to deliver a structure that matches the requested order, element types, and completion date.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the category of your project or document.
-2. Provide a brief description of your outline creation needs.
-3. Choose the structure type for your outline (Hierarchical or Linear).
-4. Select the type and number of elements you need in your outline.
-5. Determine the order and positioning of elements in your outline.
-6. Add any additional notes or comments about your outline.
-7. Specify the tool assigned to your outline creation process.
-8. Set the submission status of your outline.
-9. Provide details about the user who submitted and updated the outline.
+1. Briefly introduce the project or document the outline will support.
+2. Select the category that best fits the project.
+3. Describe the outline you need and the topics it should cover.
+4. State the main purpose of the outline.
+5. Choose the structure type, and specify the number, type, order, and positioning of elements.
+6. Provide the content you want organized into an outline.
+7. Add any notes and name the tool you prefer for the finished outline.
+8. Enter the date by which you would like the outline completed.
 
 ## Field-by-Field Explanation
 
-### Introduction (id: 1)
-* Label: Introduction
-* Description: Briefly introduce your project or document.
+* **Project Introduction** (page 1, optional): Briefly introduce the project or document this outline will support.
+* **Category** (page 2, required, select one): Choose the category that best describes the project or document.
+	+ **General Business**
+	+ **Marketing**
+	+ **Operations**
+	+ **Finance**
+	+ **Human Resources**
+	+ **Other**
+* **Description** (page 3, required): Describe the outline you need and what topics it should cover.
+* **Purpose** (page 4, required): State the main purpose of the outline and what readers should take away from it.
+* **Structure Type** (page 5, optional, select multiple): Choose how the outline should be organized.
+	+ **Hierarchical**: Main topics branch into subtopics and levels.
+	+ **Linear**: Topics follow a single top-to-bottom sequence.
+* **Number of Elements** (page 6, optional): Enter how many major sections or elements the outline should contain.
+* **Element Type** (page 7, optional, select multiple): Select the types of elements you want included in the outline.
+	+ **Paragraphs**
+	+ **Headings**
+	+ **Images**
+	+ **Tables**
+	+ **Other**
+* **Element Order** (page 8, optional, select multiple): Choose how the elements should be ordered within the outline.
+	+ **In the order provided**
+	+ **By importance**
+	+ **Chronological**
+	+ **Alphabetical**
+* **Element Positioning** (page 9, optional, select multiple): Select how the elements should be positioned in the layout.
+	+ **Left**
+	+ **Right**
+	+ **Center**
+* **Content Outline** (page 10, required): Paste or describe the content that should be organized into an outline.
+* **Notes** (page 11, informational): Add any additional notes or comments about your outline. If you want the outline created in a specific tool or format, say so here or in the Preferred Tool field.
+* **Preferred Tool** (page 12, optional): Name the tool you would like the outline created in, such as Microsoft Word, Google Docs, or a presentation tool.
+* **Desired Completion Date** (page 13, optional): The date by which you would like the outline completed.
 
-### Category (id: 2)
-* Label: Category
-* Description: Select the category of your project or document (e.g., General Business).
-
-### Description (id: 3)
-* Label: Description
-* Description: Provide a brief description of your outline creation needs.
-
-### Purpose (id: 4)
-* Label: Purpose
-* Description: State the main purpose of your outline.
-
-### Structure Type (id: 5)
-* Label: Structure Type
-* Description: Choose between Hierarchical or Linear structure types for your outline.
-
-### Number of Elements (id: 6)
-* Label: Number of Elements
-* Description: Specify the number of elements you want to include in your outline.
-
-### Element Type (id: 7)
-* Label: Element Type
-* Description: Select the types of elements you want to include in your outline (e.g., Paragraphs, Headings, Images, Other).
-
-### Element Order (id: 8)
-* Label: Element Order
-* Description: Choose how you want the elements to be ordered in your outline (Alphabetical, Random, Sequential).
-
-### Element Positioning (id: 9)
-* Label: Element Positioning
-* Description: Select how you want the elements positioned in your outline (Left, Right, Center).
-
-### Content Outline (id: 10)
-* Label: Content Outline
-* Description: Provide the content for your outline.
-
-### Notes (id: 11)
-* Label: Notes
-* Description: Add any additional notes or comments about your outline.
-
-### Assigned Tool (id: 12)
-* Label: Assigned Tool
-* Description: Specify the tool assigned to your outline creation process.
-
-### Submission Status (id: 13)
-* Label: Submission Status
-* Description: Set the submission status of your outline (Published, In Progress).
-
-### Submitted By (id: 14)
-* Label: Submitted By
-* Description: Specify the user who submitted the outline.
-
-### Submitted At (id: 15)
-* Label: Submitted At
-* Description: Record the date and time when the outline was submitted.
-
-### Updated By (id: 16)
-* Label: Updated By
-* Description: Specify the user who updated the outline.
-
-### Updated At (id: 17)
-* Label: Updated At
-* Description: Record the date and time when the outline was last updated.
-
-### Created By (id: 18)
-* Label: Created By
-* Description: Specify the user who created the outline.
-
-### Created At (id: 19)
-* Label: Created At
-* Description: Record the date and time when the outline was created.
-
-### Last Updated (id: 20)
-* Label: Last Updated
-* Description: Record the date and time when the outline was last updated.
-
-### Submission Date Range (id: 21)
-* Label: Submission Date Range
-* Description: Specify the date range for submitting the outline.
-
-This help guide should provide users with a clear understanding of the "outline_creation_survey" form's purpose, how to complete it, and what each field means, making it easier for them to fill out the form accurately and efficiently.
+## Before Publishing
+Confirm who is responsible for preparing the outlines so submissions are routed to the right person, and set an expected turnaround time that matches the Desired Completion Date field. The Element Order and Element Positioning options describe layout preferences, so preview a finished outline before adopting them in a shared template to make sure they render as expected. If submissions are reviewed before use, decide whether the responder or the reviewer sets the completion date and document that on the form.

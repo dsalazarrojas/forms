@@ -1,68 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: falling_object_incident_form
+    title: Falling Object Incident Report
     pages:
     - id: 1
       name: incident_description
-      label: Incident Description
-      hint: null
+      label: Incident Summary
+      hint: Provide a brief summary of what happened
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: location
-      label: incident_location
-      hint: null
+      name: incident_location
+      label: Incident Location
+      hint: Enter the exact location (building, floor, area, or coordinates)
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Select the date the incident occurred
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Enter the time the incident occurred
       type: time
       options: []
       required: false
     - id: 5
       name: falling_object_type
-      label: Falling Object Type
-      hint: null
+      label: Object That Fell
+      hint: Describe the object (e.g., tool, material, debris, equipment part)
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: falling_object_weight
+      label: Estimated Weight
+      hint: Enter the estimated weight and unit (e.g., 2 kg, 5 lbs) if known
       type: text
       options: []
       required: false
-    - id: 6
-      name: falling_object_weight
-      label: Falling Object Weight
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 7
-      name: object_position
-      label: Object Position
-      hint: null
+      name: fall_height
+      label: Height of Fall
+      hint: Enter the approximate distance the object fell
       type: text
       options: []
       required: false
     - id: 8
-      name: incident_description2
-      label: Incident Description
-      hint: null
+      name: injuries_or_damage
+      label: Injuries or Property Damage
+      hint: Describe any injuries, near-miss outcome, or damage caused (write None if no harm)
       type: text
       options: []
       required: false
     - id: 9
-      name: location_details
-      label: Location Details
-      hint: null
+      name: witness_information
+      label: Witness Name and Contact
+      hint: Enter witness name and contact information, if available
       type: text
       options: []
       required: false
+    - id: 10
+      name: immediate_actions
+      label: Immediate Actions Taken
+      hint: Describe first aid, area secured, or hazard removed after the incident
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter the full name of the person submitting this report
+      type: text
+      options: []
+      required: true

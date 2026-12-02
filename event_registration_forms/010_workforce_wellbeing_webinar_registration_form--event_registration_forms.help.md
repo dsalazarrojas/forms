@@ -1,117 +1,58 @@
-<thinking>
-This form is designed for registering attendees for a workforce wellbeing webinar. It collects personal and professional information from attendees to better understand their needs and preferences. Before filling out this form, please ensure that you have not already registered for the same webinar. If you're unsure about any field, refer to this help guide for clarification.
+# Workforce Wellbeing Webinar Registration Form
 
-To complete this form, follow these steps:
+## Purpose
 
-1. Fill out each field completely and accurately.
-2. Use the correct format for date and time inputs.
+This form registers you for the workforce wellbeing webinar, a one-hour online session covering practical, everyday strategies for managing stress, improving sleep, and building healthier work habits. It is intended for employees who have been invited to the webinar or who work at an organization that is running it. The form collects your contact details, your preferred session and time zone, and a few optional details (job title, department, topics of interest) so the organizers can send you the correct calendar link, tailor the content and Q&A, and follow up with relevant resources afterward.
 
-The following sections explain each field in detail.
+## How to Complete the Form
+
+Fill in your details in the order shown. Fields marked with an asterisk are required. Most questions take a minute or two; if you do not have an answer for an optional field, leave it blank.
 
 ### First Name
-**First Name** (`first_name`, `text`, required: false)
-This field is for your personal first name.
+Required. Enter your first name as it appears on your registration confirmation.
 
 ### Last Name
-**Last Name** (`last_name`, `text`, required: false)
-This field is for your personal last name.
+Required. Enter your last name as it appears on your registration confirmation.
 
-### Email
-**Email** (`email`, `text`, required: false)
-This is your professional email address.
+### Work Email
+Required. This is where we send the webinar link, calendar invite, reminders, and any follow-up resources. Double-check the spelling before submitting.
+
+### Phone (Optional)
+Only include a phone number if you are comfortable being contacted by phone about last-minute schedule changes. Otherwise, leave it blank.
 
 ### Company
-**Company** (`company`, `text`, required: false)
-This is your company name.
-
-### Department
-**Department** (`department`, `text`, required: false)
-This field is for your department information.
+Optional. Add your employer only if your organization is running or paying for this webinar and needs to track attendance by company.
 
 ### Job Title
-**Job Title** (`job_title`, `text`, required: false)
-This field is for your job title.
+Optional. Including your job title helps the presenters tailor their examples to the audience. It is not used for any employment-related purpose.
+
+### Department
+Optional. This helps organizers understand which teams are attending. It is not a required field.
+
+### Preferred Session
+Required. Choose the session you plan to attend (morning, afternoon, or evening). The exact start time is confirmed after registration, so if you are flexible, select "No Preference."
 
 ### Time Zone
-**Time Zone** (`time_zone`, `select_one`, required: false)
-Select your time zone from the options provided.
+Required. Pick the time zone you will be in during the webinar. This ensures the session time we send you is shown in your local time.
 
-### Date
-**Date** (`date`, `date`, required: false)
-Enter the date in the correct format.
+### Topics You Would Like Covered
+Optional. Select all topics that interest you. The organizers use these choices to prioritize content and allocate Q&A time.
 
-### Time
-**Time** (`time`, `time`, required: false)
-Enter the time in the correct format.
+### Questions You Would Like Us to Address
+Optional. Type a short note about anything specific you hope the webinar covers. A few words is enough.
 
-### Phone
-**Phone** (`phone`, `text`, required: false)
-This field is for your phone number.
+### Accessibility Needs
+Optional. If you need captions, a sign-language interpreter, or any other accommodation to participate fully, describe it here. These requests are handled confidentially.
 
-### Job Description
-**Job Description** (`job_description`, `text`, required: false)
-This field is for a brief description of your job.
+### How Did You Hear About This Webinar?
+Optional. Picking an option helps the organizers understand which outreach channels work best.
 
-### Job Function
-**Job Function** (`job_function`, `text`, required: false)
-This field is for your job function.
+### Contact Consent
+Required. Confirm that we may email you the webinar link, reminders, and follow-up resources. If you select "No," you will not receive the webinar link by email, so check your invitation for alternate access instructions.
 
-### Job Category
-**Job Category** (`job_category`, `text`, required: false)
-This field is for your job category.
+## Before Publishing
 
-### Manager
-**Manager** (`manager`, `text`, required: false)
-This field is for your manager's name.
-
-### Reporting Manager
-**Reporting Manager** (`reporting_manager`, `text`, required: false)
-This field is for your reporting manager's name.
-
-### Job Family
-**Job Family** (`job_family`, `text`, required: false)
-This field is for your job family.
-
-### Job Grade
-**Job Grade** (`job_grade`, `text`, required: false)
-This field is for your job grade.
-
-### Manager Title
-**Manager Title** (`manager_title`, `text`, required: false)
-This field is for your manager's title.
-
-### Team
-**Team** (`team`, `text`, required: false)
-This field is for your team information.
-
-### Job Group
-**Job Group** (`job_group`, `text`, required: false)
-This field is for your job group.
-
-### Location
-**Location** (`location`, `text`, required: false)
-This field is for your location.
-
-### Region
-**Region** (`region`, `text`, required: false)
-This field is for your region.
-
-### Country
-**Country** (`country`, `text`, required: false)
-This field is for your country.
-
-### Language
-**Language** (`language`, `text`, required: false)
-This field is for your native language.
-
-### Company Code
-**Company Code** (`company_code`, `text`, required: false)
-This field is for your company code.
-
-### Tips
-
-* Ensure that you fill out each field completely and accurately.
-* If you're unsure about any field, refer to this help guide for clarification.
-* If you have any questions or need assistance, reach out to the event organizers.
-
-Note: This help guide will help you complete the <b>workforce_wellbeing_webinar_registration_form</b> accurately and effectively.
+- Confirm the session times listed in the "Preferred Session" options match the actual webinar schedule, and verify the time zone mapping before going live — an attendee who is sent a wrong local start time cannot join on time.
+- The webinar is educational content about everyday wellbeing, not medical advice or a substitute for care. Make sure the marketing copy and invitation do not imply that attending provides treatment for a medical condition.
+- The form collects work email addresses and a few optional personal details. Decide (and document) how long you will retain the data and who can access it, and handle accessibility or question submissions confidentially.
+- Reconcile the "Contact Consent" question with your organization's email and privacy policies. If you plan to send marketing or promotional messages beyond the webinar itself, separate opt-in consent is required for that use.

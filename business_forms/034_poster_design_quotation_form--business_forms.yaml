@@ -1,200 +1,132 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: poster_design_quotation_form
+    title: Poster Design Quotation Request
     pages:
     - id: 1
-      name: client_details
-      label: Client Details
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Enter your full name
       type: text
       options: []
       required: true
     - id: 2
-      name: design_details
-      label: Design Details
-      hint: null
-      type: text
+      name: client_email
+      label: Client Email
+      hint: Enter your email address for the quotation response
+      type: email
       options: []
       required: true
     - id: 3
-      name: quotation_details
-      label: Quotation Details
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: Enter your phone number
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: submission_details
-      label: Submission Details
-      hint: null
+      name: company_name
+      label: Company or Organization
+      hint: Enter your company or organization name, if applicable
       type: text
       options: []
       required: false
     - id: 5
-      name: designer_details
-      label: Designer Details
-      hint: null
-      type: text
-      options: []
+      name: poster_type
+      label: Poster Type
+      hint: Select the type of poster you need designed
+      type: select_one
+      options:
+      - Event Poster
+      - Marketing / Promotional Poster
+      - Educational / Informational Poster
+      - Product Poster
+      - Other
       required: true
     - id: 6
-      name: client_requirements
-      label: Client Requirements
-      hint: Please provide any additional requirements
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: quotation_status
-      label: Quotation Status
-      hint: null
+      name: poster_size
+      label: Poster Size
+      hint: Select the desired poster size
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Rejected
+      - A3 (297 x 420 mm)
+      - A2 (420 x 594 mm)
+      - A1 (594 x 841 mm)
+      - Custom Size
       required: true
+    - id: 7
+      name: quantity
+      label: Estimated Quantity
+      hint: How many printed copies or design variations do you need?
+      type: select_one
+      options:
+      - 1 design
+      - 2-3 variations
+      - 4 or more variations
+      required: false
     - id: 8
-      name: payment_details
-      label: Payment Details
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: design_style
+      label: Preferred Design Style
+      hint: Describe or select the style you have in mind
+      type: select_one
+      options:
+      - Modern / Minimal
+      - Bold / Illustrative
+      - Vintage / Retro
+      - Corporate / Clean
+      - No preference — designer recommendation
+      required: false
     - id: 9
-      name: additional_requirements
-      label: Additional Requirements
-      hint: Additional requirements
-      type: text
-      options: []
+      name: format_required
+      label: Required File Format
+      hint: Select the file formats you need delivered
+      type: select_multiple
+      options:
+      - Print-ready PDF
+      - JPG / PNG
+      - Editable source (AI / PSD)
+      - Other
       required: false
     - id: 10
-      name: submission_notes
-      label: Submission Notes
-      hint: Submission notes
+      name: content_details
+      label: Poster Content and Requirements
+      hint: Describe the text, images, and key message for the poster
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: designer_comments
-      label: Designer Comments
-      hint: Designer comments
-      type: text
+      name: deadline
+      label: Needed By Date
+      hint: When do you need the finished design?
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: client_comments
-      label: Client Comments
-      hint: Client comments
-      type: text
-      options: []
+      name: budget_range
+      label: Budget Range
+      hint: Select your estimated budget for this project
+      type: select_one
+      options:
+      - Under $100
+      - $100 - $300
+      - $300 - $600
+      - Over $600
+      - Not sure — please advise
       required: false
     - id: 13
-      name: submission_status
-      label: Submission Status
-      hint: null
+      name: delivery_preference
+      label: Delivery Preference
+      hint: How should the quotation be delivered?
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Rejected
-      required: true
+      - Email
+      - Phone call
+      - In-person meeting
+      required: false
     - id: 14
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Rejected
-      required: true
-    - id: 15
-      name: client_signature
-      label: Client Signature
-      hint: Client signature
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details the designer should know
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: designer_signature
-      label: Designer Signature
-      hint: Designer signature
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submission_confirmation
-      label: Submission Confirmation
-      hint: Submission confirmation
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: quotation_confirmation
-      label: Quotation Confirmation
-      hint: Quotation confirmation
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: payment_confirmation
-      label: Payment Confirmation
-      hint: Payment confirmation
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submission_confirmation_date
-      label: Submission Confirmation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: quotation_confirmation_date
-      label: Quotation Confirmation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: payment_confirmation_date
-      label: Payment Confirmation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: submission_confirmation_time
-      label: Submission Confirmation Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: quotation_confirmation_time
-      label: Quotation Confirmation Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: payment_confirmation_time
-      label: Payment Confirmation Time
-      hint: null
-      type: time
       options: []
       required: false

@@ -1,36 +1,78 @@
-# effective_questioning_workshop_registration - Help Guide
+# Effective Questioning Workshop Registration - Help Guide
+
 ## Purpose
-The "Effective Questioning Workshop Registration" form is designed to register participants for workshops, collect their information, and manage payment details. This form is used to organize and track workshop registrations, ensuring that participants are accurately accounted for and payment methods are recorded.
+
+This form registers participants for the Effective Questioning workshop, a hands-on session on asking clearer, more productive questions. Teachers, coaches, managers, and other professionals use it to sign up, choose a session, and share their learning goals. The information is used to confirm attendance, arrange catering and venue access, and send pre-workshop materials.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Ensure you have all the required participant information, including name, email, phone number, and participant role.
-2. Fill in the participant's name, email address, and phone number in the corresponding fields.
-3. Select the participant's role and attendance status from the dropdown menus.
-4. Provide any additional participant notes, if necessary.
-5. Enter the workshop date, time, and name in the respective fields.
-6. Choose the payment method and status from the dropdown menu.
-7. Fill in the payment terms and amount, if applicable.
+
+Enter your contact details and, optionally, your organization and role. Choose your preferred session, rate your current experience with questioning techniques, and tell us what you want to learn. Select a payment method, indicate whether we may photograph the session, and confirm the registration terms before submitting.
 
 ## Field-by-Field Explanation
-* **Participant Info** (`participant_info`, `text`, required/optional): This field is for collecting general information about the participant. Enter the participant's name, email address, and phone number here.
-* **Workshop Date** (`workshop_date`, `date`, required/optional): Enter the date of the workshop.
-* **Workshop Time** (`workshop_time`, `time`, required/optional): Enter the time of the workshop.
-* **Participant Name** (`participant_name`, `text`, required/optional): Enter the participant's name.
-* **Participant Email** (`participant_email`, `email`, required/optional): Enter the participant's email address.
-* **Participant Phone** (`participant_phone`, `text`, required/optional): Enter the participant's phone number.
-* **Participant Notes** (`participant_notes`, `note`, required/optional): Add any additional notes about the participant, if necessary.
-* **Payment Method** (`payment_method`, `text`, required/optional): Select the payment method used by the participant.
-* **Payment Terms** (`payment_terms`, `text`, required/optional): Enter any payment terms or conditions, if applicable.
-* **Payment Status** (`payment_status`, `select_one`, required/optional): Choose the participant's payment status from the dropdown menu.
-* **Payment Amount** (`payment_amount`, `number`, required/optional): Enter the payment amount, if applicable.
-* **Participant ID** (`participant_id`, `text`, required/optional): Enter a unique participant ID, if necessary.
-* **Workshop Name** (`workshop_name`, `text`, required/optional): Enter the name of the workshop.
-* **Workshop Start Date** (`workshop_start_date`, `date`, required/optional): Enter the start date of the workshop.
-* **Workshop End Date** (`workshop_end_date`, `date`, required/optional): Enter the end date of the workshop.
-* **Workshop Time** (`workshop_time`, `time`, required/optional): Enter the time of the workshop.
-* **Workshop Address** (`workshop_address`, `text`, required/optional): Enter the address of the workshop location.
-* **Workshop Notes** (`workshop_notes`, `note`, required/optional): Add any notes about the workshop.
-* **Participant Status** (`participant_status`, `select_one`, required/optional): Choose the participant's status from the dropdown menu.
-* **Participant Role** (`participant_role`, `select_multiple`, required/optional): Select the participant's role from the dropdown menu.
-* **Participant Attendance** (`participant_attendance`, `select_multiple`, required/optional): Choose the participant's attendance status from the dropdown menu.
+
+* **Full Name** (1):
+  * Type: text
+  * Required: true
+  * Purpose: Enter your full name as it should appear on your registration.
+* **Email Address** (2):
+  * Type: email
+  * Required: true
+  * Purpose: Enter the email for your registration confirmation and workshop materials.
+* **Phone Number** (3):
+  * Type: text
+  * Required: false
+  * Purpose: Optionally enter a phone number for last-minute workshop updates.
+* **Organization or Company** (4):
+  * Type: text
+  * Required: false
+  * Purpose: Enter the company, school, or organization you represent, if any.
+* **Job Role** (5):
+  * Type: text
+  * Required: false
+  * Purpose: Enter your role or title so we can tailor the examples.
+* **Session Preference** (6):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select which workshop session you would like to attend.
+* **Experience With Questioning Techniques** (7):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select how experienced you already are with structured questioning.
+* **What Do You Hope to Learn?** (8):
+  * Type: text
+  * Required: false
+  * Purpose: Tell us the situations where you want to ask better questions.
+* **Dietary Requirements** (9):
+  * Type: text
+  * Required: false
+  * Purpose: Enter any dietary requirements for the workshop catering.
+* **Accessibility Needs** (10):
+  * Type: text
+  * Required: false
+  * Purpose: Enter any accessibility needs so we can arrange the venue and materials.
+* **Payment Method** (11):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select how you plan to pay for the workshop.
+* **Consent to Workshop Photographs** (12):
+  * Type: select_one
+  * Required: false
+  * Purpose: Select whether we may photograph or record the session for future materials.
+* **I Agree to the Registration Terms** (13):
+  * Type: select_one
+  * Required: true
+  * Purpose: Confirm you have read and agree to the registration and cancellation terms.
+* **Additional Comments** (14):
+  * Type: text
+  * Required: false
+  * Purpose: Add anything else the organizers should know.
+
+## Tips
+
+* Register early — sessions fill up and attendance is capped.
+* Share your learning goals in detail; the facilitators use them to pick real examples.
+* Keep the confirmation email handy; it includes the venue, schedule, and what to bring.
+
+## Before publishing
+
+Confirm session dates, times, and capacity with the venue before going live, and list the workshop fee and your cancellation and refund policy on the registration page. If you photograph or record sessions, make the consent field's use explicit and explain how the media will be used, in line with your privacy policy. Handle dietary and accessibility requests discreetly and only share them with the relevant venue and catering staff. Keep workshop outcome claims modest — the session teaches questioning techniques and does not award a professional certification or guarantee career results.

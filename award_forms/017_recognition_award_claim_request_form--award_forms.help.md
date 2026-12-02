@@ -1,27 +1,31 @@
-# recognition_award_claim_request_form - Help Guide
+# Recognition Award Claim Request Form
+
 ## Purpose
-The recognition award claim request form is a tool for employees to submit requests for recognition and rewards for their outstanding work and contributions.
+
+This form lets employees submit a claim for a recognition award based on recent outstanding work. It is used by the employee making the claim and reviewed by a recognition committee or manager. The form collects award category, a justification narrative, and supporting evidence so reviewers can evaluate merit consistently.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Determine if your work has already been recognized or rewarded through other means within the past [X] months. If yes, do not submit this form.
-2. Choose the correct Award Type from the dropdown menu:
-	* Select 'Yes' if you believe your work deserves recognition and reward
-	* Select 'No' if you do not believe your work merits recognition and reward at this time
-3. Write a brief justification for your request, explaining why you believe your work should be recognized and rewarded.
-4. Upload supporting documents as needed to further support your claim. You may upload up to 4 separate documents for this form.
+Enter your name, email, and department so the committee can verify eligibility. Select the award category that best fits your achievement and note when the work occurred. Write a concise justification focused on what you did, how you did it, and the results, add any links or references that support your claim, and indicate whether the same work has already been recognized.
 
 ## Field-by-Field Explanation
 
-* **Award Type** (`award_type`, select_one, required: false): Choose 'Yes' if you believe your work deserves recognition and reward, or 'No' if you do not believe it does.
-* **Justification** (`justification`, text, required: false): Write a brief explanation of why you believe your work should be recognized and rewarded. This should include specific details and achievements.
-* **Supporting Documents** (`supporting_documents`, text, required: false): Upload up to 4 supporting documents to further justify your claim. These can include, but are not limited to, project reports, testimonials, or emails from colleagues.
+* **Your Full Name** (text, required): Your name as it should appear on correspondence about this claim.
+* **Work Email** (email, required): Where reviewers will send questions or the decision.
+* **Department or Team** (text, required): Your organizational unit for eligibility checks.
+* **Award Category** (select_one, required): Employee of the Month, Outstanding Service, Innovation, Leadership Excellence, Team Collaboration, Customer Impact, or Other.
+* **Achievement Period** (text, optional): Month or quarter of the accomplishment.
+* **Justification — Why This Work Deserves Recognition** (text, required): 3–6 sentences covering your contribution and its impact. Be specific; avoid repeating the category name.
+* **Impact or Results** (text, optional): Measurable outcomes if available.
+* **Supporting Document Link** (text, optional): URL to evidence such as a report, testimonial, or project summary.
+* **Reference or Endorser** (text, optional): A colleague or manager who can confirm the details.
+* **Prior Recognition for This Work** (select_one, optional): Whether this achievement was already awarded in the past year.
+
+## Before Publishing
+
+Align award categories with your actual recognition program and link to the eligibility rules near the form. Decide who may claim — self-nomination only or manager-assisted — and how you handle claims for work already awarded to avoid double recognition. This submission is a request, not a guarantee of an award; state the review timeline and that all claims are evaluated against published criteria. Supporting links may contain sensitive internal data, so limit access to reviewers and retain submissions per your HR records policy.
 
 ## Tips
-* Ensure that your work has not already been recognized or rewarded within the past [X] months before submitting this form.
-* Be concise and specific when writing your justification, providing details about your achievements and contributions.
-* Upload relevant supporting documents to strengthen your claim.
-* If you have any questions or concerns, please do not hesitate to reach out to the recognition committee.
-* Please ensure all fields are completed before submitting the form.
-* Note that this form is not intended for duplicate requests.
+
+* Focus your justification on outcomes for the team, customer, or organization rather than effort alone.
+* Attach or link evidence rather than pasting long reports into the text field.

@@ -1,41 +1,78 @@
-# property_investor_form_template - Help Guide
+# Property Investor Registration Form - Help Guide
+
 ## Purpose
-The purpose of this form is to provide a detailed description of a property, its status, and contact information for the investor. This form ensures that all relevant property information is captured accurately and consistently.
+
+This form is used by property investors to register a property they own or are acquiring with an agency or investment group. Investors provide their contact information, the property address, its type and current status, and their investment goal. The information is used to match the property with buyers, tenants, or partners and to start the appropriate process.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the property details, including the type, value, and status of the property.
-2. Select the contact person and their email, phone number, and cell number.
-3. Fill in the contact address and property address.
-4. Select the agency handling the property.
-5. Fill in any additional property documents and terms and conditions.
-6. Sign and date the form to confirm the submission.
+Enter your contact details and the address of the property you are registering, then select the property type, current status, and your investment goal. Note any documents you can provide, review the terms and conditions, and sign and date the form. Submit it to open a file for your property.
 
 ## Field-by-Field Explanation
 
-* **property_investor_form** (1): A text field to enter a brief description of the property.
-* **contact_details** (2): A text field to enter the contact details of the person filling out the form.
-* **property_details** (3): A text field to enter a brief description of the property.
-* **contact_address** (4): A text field to enter the address of the contact person.
-* **property_address** (5): A text field to enter the address of the property.
-* **property_value** (6): A numerical field to enter the value of the property.
-* **property_type** (7): A dropdown list to select the type of property (e.g. house, apartment, commercial building).
-* **property_status** (8): A dropdown list to select the status of the property (e.g. available, sold, rented).
-* **property_agent** (9): A dropdown list to select the agent handling the property (e.g. agent1, agent2).
-* **property_investor_agency** (10): A multi-select list to select the agencies handling the property.
-* **property_documents** (11): A text field to enter any additional property documents.
-* **property_terms** (12): A text field to enter any terms and conditions.
-* **contact_person** (13): A text field to enter the name of the contact person.
-* **contact_email** (14): An email field to enter the email address of the contact person.
-* **contact_phone** (15): A text field to enter the phone number of the contact person.
-* **contact_cell** (16): A text field to enter the cell number of the contact person.
-* **contact_fax** (17): A text field to enter the fax number of the contact person.
-* **property_notes** (18): A text field to enter any additional property notes.
-* **agent_notes** (19): A text field to enter any agent notes.
-* **contact_notes** (20): A text field to enter any contact notes.
-* **property_notes** (21): A text field to enter any property notes.
-* **terms_and_conditions** (22): A multi-select list to select whether terms and conditions apply.
-* **sign_date** (23): A date field to enter the date the form was signed.
-* **sign_signature** (24): A text field to enter the signature of the person signing the form.
-* **sign_date_signed** (25): A date field to enter the date the form was signed.
+* **Full Name** (1):
+  * Type: text
+  * Required: true
+  * Purpose: Enter your full name as it appears on the registration.
+* **Email Address** (2):
+  * Type: email
+  * Required: true
+  * Purpose: Enter the email for correspondence about this registration.
+* **Phone Number** (3):
+  * Type: text
+  * Required: true
+  * Purpose: Enter a phone number where we can reach you about your property.
+* **Company or Investment Group** (4):
+  * Type: text
+  * Required: false
+  * Purpose: Enter the company or group you invest through, if any.
+* **Property Address** (5):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the address of the property you are registering.
+* **Property Type** (6):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select the type of property you are registering.
+* **Estimated Property Value** (7):
+  * Type: number
+  * Required: false
+  * Purpose: Enter your current estimate of the property value; this is not an appraisal.
+* **Property Status** (8):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select the current status of the property.
+* **Investment Goal** (9):
+  * Type: select_one
+  * Required: false
+  * Purpose: Select your main goal for this property, if you have one.
+* **Listing Agency or Brokerage** (10):
+  * Type: text
+  * Required: false
+  * Purpose: Enter an agency you would like to work with, if you already have one in mind.
+* **Supporting Documents** (11):
+  * Type: text
+  * Required: false
+  * Purpose: List any documents you plan to provide, such as a title report or inspection.
+* **I Agree to the Terms and Conditions** (12):
+  * Type: select_one
+  * Required: true
+  * Purpose: Confirm you have read and agree to the terms and conditions.
+* **Signature** (13):
+  * Type: text
+  * Required: true
+  * Purpose: Type your full name as your signature.
+* **Date Signed** (14):
+  * Type: date
+  * Required: true
+  * Purpose: Enter the date you are submitting this registration.
+
+## Tips
+
+* Have the property address and any documents ready before you start so the form goes quickly.
+* The estimated property value is for reference only; a formal appraisal is a separate step.
+* If you represent a company, add the company name so the file is attributed correctly.
+
+## Before publishing
+
+This registration form collects information about a property and its owner; submitting it does not create a purchase, listing, or representation agreement, so state that clearly on the page. Do not promise investment returns or present estimated property values as appraisals, and confirm any brokerage or investment claims match your actual licenses and disclosures. Keep the owner's contact and property information private and handle it in line with your privacy policy and any applicable real estate regulations.

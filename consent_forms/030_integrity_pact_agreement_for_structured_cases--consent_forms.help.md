@@ -1,57 +1,41 @@
-# integrity-pact-agreement-for-structured-cases - Help Guide
+# Integrity Pact Agreement For Structured Cases - Help Guide
+
 ## Purpose
-This form is used to obtain the integrity-pact-agreement-for-structured-cases from individuals who will be accessing structured cases.
+This form records a signed integrity commitment from anyone given access to structured case records or involved in a related procurement, consultancy, or advisory engagement. The signer confirms who they are and which organization they represent, identifies the specific case or project covered, and acknowledges the anti-bribery, confidentiality, and consequences terms before access is granted. Administrators use the completed record as evidence that the commitment was made — and by whom — before credentials or files are released.
 
 ## How To Complete This Form
-1. Fill in the case name.
-2. Fill in the project name.
-3. Fill in the case date.
-4. Select the current status of the case.
-5. Select the type of agreement.
-6. Fill in any comments (if necessary).
-7. Fill in the submitter's email address.
-8. Fill in the submitter's phone number.
-9. Fill in the submitter's name.
-10. Fill in the submitter's title.
-11. Fill in the submitter's role.
-12. Fill in the submitter's department.
-13. Fill in the submitter's organization.
-14. Fill in the submitter's location.
-15. Fill in the submitter's job title.
-16. Fill in the submitter's employee ID.
-17. Select the agreement signatory.
-18. Fill in the signatory's name.
-19. Fill in the signatory's title.
-20. Fill in the signatory's department.
-21. Fill in the signatory's organization.
-22. Fill in the signatory's location.
-23. Fill in the signatory's job title.
-24. Fill in the signatory's employee ID.
+1. Enter your name, title or role, organization, and (optionally) your department.
+2. Provide a work email so administrators can reach you about this commitment.
+3. Select what the pact covers: case record access, procurement participation, a consultancy engagement, or other.
+4. Name the exact case, project, or tender reference the pact applies to, and enter the effective date.
+5. Work through the three acknowledgments: anti-bribery, confidentiality, and consequences of violations. Choose "I need this explained" on any item you want walked through before signing.
+6. Declare any conflict of interest in the disclosure field, or state that there are none.
+7. Add comments if needed, then type your full legal name and the date to sign.
 
 ## Field-by-Field Explanation
+- **Signer Name** (`text`, required): The individual making the commitment.
+- **Signer Title Or Role** (`text`, required): Clarifies in what capacity you are signing.
+- **Organization** (`text`, required): Who you represent — internal staff enter their employer.
+- **Department Or Unit** (`text`, optional): Narrows the record to your team when useful.
+- **Signer Email** (`email`, required): Contact point tied to the signed record.
+- **Agreement Scope** (`select_one`, required): What activity the pact governs.
+- **Case Or Project Reference** (`text`, required): Ties the commitment to one identifiable matter instead of a blanket promise.
+- **Effective Date** (`date`, required): When the commitment starts.
+- **Anti-Bribery Acknowledgment** (`select_one`, required): Your confirmation that you understand bribery and improper advantages are prohibited.
+- **Confidentiality Acknowledgment** (`select_one`, required): Your confirmation that case information stays confidential and is used only for the authorized purpose.
+- **Conflict Of Interest Disclosure** (`text`, optional): Where you declare any interest that could bias your involvement.
+- **Consequences Acknowledgment** (`select_one`, required): Confirms you understand violations can end access and lead to contractual, employment, or legal action.
+- **Comments** (`text`, optional): Anything else worth recording.
+- **Signature** (`text`, required): Typing your full legal name signs the pact.
+- **Signature Date** (`date`, required): When you signed.
 
-* **case_name** (`case_name`, `text`, required): The name of the structured case.
-* **project_name** (`project_name`, `text`, required): The name of the project related to the case.
-* **case_date** (`case_date`, `date`, required): The date the case was last updated.
-* **project_date** (`project_date`, `date`, required): The date the project was last updated.
-* **case_status** (`case_status`, `select_one`, required): Select the current status of the case.
-* **agreement_type** (`agreement_type`, `select_one`, required): Select the type of agreement.
-* **comments** (`comments`, `text`, optional): Enter any comments (if necessary).
-* **submitter_email** (`submitter_email`, `email`, optional): The submitter's email address.
-* **submitter_phone** (`submitter_phone`, `text`, optional): The submitter's phone number.
-* **submitter_name** (`submitter_name`, `text`, optional): The submitter's name.
-* **submitter_title** (`submitter_title`, `text`, optional): The submitter's title.
-* **submitter_role** (`submitter_role`, `text`, optional): The submitter's role.
-* **submitter_department** (`submitter_department`, `text`, optional): The submitter's department.
-* **submitter_organization** (`submitter_organization`, `text`, optional): The submitter's organization.
-* **submitter_location** (`submitter_location`, `text`, optional): The submitter's location.
-* **submitter_job_title** (`submitter_job_title`, `text`, optional): The submitter's job title.
-* **submitter_employee_id** (`submitter_employee_id`, `text`, optional): The submitter's employee ID.
-* **agreement_signatory** (`agreement_signatory`, `select_multiple`, required): Select the agreement signatory.
-* **signatory_name** (`signatory_name`, `text`, optional): The signatory's name.
-* **signatory_title** (`signatory_title`, `text`, optional): The signatory's title.
-* **signatory_department** (`signatory_department`, `text`, optional): The signatory's department.
-* **signatory_organization** (`signatory_organization`, `text`, optional): The signatory's organization.
-* **signatory_location** (`signatory_location`, `text`, optional): The signatory's location.
-* **signatory_job_title** (`signatory_job_title`, `text`, optional): The signatory's job title.
-* **signatory_employee_id** (`signatory_employee_id`, `text`, optional): The signatory's employee ID.
+## Tips
+- Be specific in the case or project reference — vague references make it hard for administrators to match your pact to the right access request.
+- If you are unsure whether something counts as a conflict of interest, describe it in the disclosure field and let the administrator decide.
+- Keep a copy of your submission confirmation; you may be asked to show it when access is provisioned.
+
+## Before Publishing
+- Have legal counsel review the pact wording referenced by the acknowledgments — this form records an acknowledgment but does not itself constitute a complete integrity-pact contract, and requirements differ by jurisdiction and sector.
+- Where your policy requires a countersigned formal agreement, use this form only as the intake step and follow up with the formal document.
+- Do not collect government ID numbers, financial account details, or employee IDs through this form; the fields above deliberately avoid them.
+- Retain completed pacts according to your records-retention policy, since they contain personal contact information and conflict disclosures.

@@ -1,30 +1,25 @@
 # Smart Meter Data Export Request Form - Help Guide
 ## Purpose
 
-The Smart Meter Data Export Request Form is used to collect information for data export requests from smart meters. This form is used to gather essential details about the user's data export preferences.
+This form lets utility customers request an export of their smart meter usage data. Use it when you need a copy of your consumption history for personal records, an energy audit, or a third-party analysis. It collects your account identifier, the time period you need, and how you would like the file delivered.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Enter your name (first and last name)
-2. Provide your contact email address
-3. Enter your phone number
-4. Select the type of data you would like to export (e.g., all data, last 30 days, last 30 days with usage)
-5. Select a date for the meter reading (optional)
-6. Select a date for export (optional)
+1. Enter your account holder name, email, and meter or account number so the data can be matched securely.
+2. Choose the data period — All available, Last 30 days, Last 90 days, or a Custom range — and fill in start and end dates only if Custom is selected.
+3. Select a preferred file format and add any delivery notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **Smart Meter Data Export Request** (`smart_meter_data_export_request_form`, text, optional): This field is a general description of your data export request.
-* **First Name** (`smart_meter_data_export_request_form_first_name`, text, optional): Please enter your first name.
-* **Last Name** (`smart_meter_data_export_request_form_last_name`, text, optional): Please enter your last name.
-* **Email** (`smart_meter_data_export_request_form_email`, email, optional): Enter a valid email address where we can contact you.
-* **Phone** (`smart_meter_data_export_request_form_phone`, text, optional): Enter your phone number.
-* **Export Type** (`smart_meter_data_export_request_form_select_type`, select multiple, optional): Choose from the options:
-	+ export all data
-	+ export last 30 days
-	+ export last 30 days with usage
-* **Meter Read Date** (`smart_meter_data_export_request_form_date`, date, optional): Please select a date for the meter reading (this is optional).
-* **Export Date** (`smart_meter_data_export_request_form_date`, date, optional): Please select a date for the export (this is optional).
-* **Date of Birth** (`smart_meter_data_export_request_form_date`, date, optional): Please select a date of birth (this is optional).
+* **Account Holder Name** (required): Name exactly as it appears on the utility bill.
+* **Email Address** (required): Where the export or download link will be sent; confirm it matches the account contact.
+* **Phone Number** (optional): For verification if the email cannot be matched.
+* **Meter or Account Number** (required): The identifier printed on your meter or statement.
+* **Data to Export** (required): All available data, Last 30 days, Last 90 days, or Custom date range.
+* **Start Date / End Date** (optional): Required only when Custom date range is chosen.
+* **Preferred File Format** (optional): CSV for analysis, Excel for tables, or PDF for a readable report.
+* **Additional Notes** (optional): Delivery preferences or questions for the support team.
+
+## Before publishing
+
+Utility usage data is personal information — verify the requester's identity before releasing any export and send files only to the email on file or through a secure customer portal, not as an open attachment to an unverified address. State the expected processing time and how long a download link remains valid, and avoid retaining exports longer than your data-retention policy requires. Customize the meter/account lookup instructions for your utility's statement layout, and note that this request covers historical usage data only — it does not change meter settings or billing. Limit collection to what is needed for fulfillment; do not ask for date of birth or other sensitive identifiers that are not required to locate the account.

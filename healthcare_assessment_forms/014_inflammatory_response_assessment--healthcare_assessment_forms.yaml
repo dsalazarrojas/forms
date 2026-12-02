@@ -15,177 +15,100 @@ inputSchema:
     title: Inflammatory Response Assessment
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter the patient's full name as it appears on their medical record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date Of Birth
+      hint: Enter the patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: symptoms_and_history
-      label: Symptoms and History
-      hint: null
+      name: medical_record_number
+      label: Medical Record Number
+      hint: Enter the patient's medical record number so this information can be filed correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: health_conditions
-      label: Health Conditions
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Enter a contact email for questions about the assessment.
+      type: email
       options: []
       required: false
     - id: 5
-      name: medications
-      label: Medications
-      hint: null
-      type: text
+      name: phone
+      label: Phone
+      hint: Enter a contact phone number for questions about the assessment.
+      type: tel
       options: []
       required: false
     - id: 6
-      name: allergies
-      label: Allergies
-      hint: null
+      name: current_symptoms
+      label: Current Symptoms
+      hint: List the symptoms the patient is currently experiencing, such as redness, swelling, heat, or pain in a specific area.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: medical_record_number
-      label: Medical Record Number
-      hint: null
+      name: symptom_location
+      label: Affected Area
+      hint: Describe where on the body the symptoms are located.
       type: text
       options: []
       required: false
     - id: 8
-      name: contact_preference
-      label: Contact Preference
-      hint: null
+      name: symptom_duration
+      label: How Long Symptoms Have Been Present
+      hint: Describe how long the symptoms have lasted, such as a few hours, days, or weeks.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: submit
-      label: Submit
-      hint: null
+      name: recent_injury_or_trigger
+      label: Possible Trigger Or Injury
+      hint: Note any recent injury, infection, or event that may be related to the symptoms.
       type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: Email
-      hint: null
+      name: existing_health_conditions
+      label: Existing Health Conditions
+      hint: List any ongoing medical conditions the patient has, such as diabetes or autoimmune disorders.
       type: text
       options: []
       required: false
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List any medications the patient is taking, including those for inflammation or pain.
       type: text
       options: []
       required: false
     - id: 12
-      name: medical_record_number
-      label: Medical Record Number
-      hint: null
+      name: known_allergies
+      label: Known Allergies
+      hint: List any allergies, especially to medications, that the care team should know about.
       type: text
       options: []
       required: false
     - id: 13
-      name: symptoms
-      label: Symptoms
-      hint: null
+      name: past_reactions
+      label: Previous Inflammatory Reactions
+      hint: Describe any past episodes of similar symptoms or reactions.
       type: text
       options: []
       required: false
     - id: 14
-      name: symptoms_1
-      label: Symptoms 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: symptoms_2
-      label: Symptoms 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: symptoms_3
-      label: Symptoms 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: symptoms_4
-      label: Symptoms 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: symptoms_5
-      label: Symptoms 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: symptoms_6
-      label: Symptoms 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: symptoms_7
-      label: Symptoms 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: symptoms_8
-      label: Symptoms 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: allergies
-      label: Allergies
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_condition_1
-      label: Medical Condition 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_condition_2
-      label: Medical Condition 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medical_condition_3
-      label: Medical Condition 3
-      hint: null
+      name: additional_notes
+      label: Additional Notes For The Care Team
+      hint: Add any other information the care team should consider.
       type: text
       options: []
       required: false

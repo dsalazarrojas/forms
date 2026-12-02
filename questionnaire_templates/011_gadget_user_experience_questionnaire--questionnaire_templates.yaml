@@ -5,132 +5,153 @@ inputSchema:
     pages:
     - id: 1
       name: intro
-      label: introduction
-      hint: null
+      label: About the Questionnaire
+      hint: This questionnaire collects feedback about your experience with a gadget or electronic device
       type: note
       options: []
       required: false
     - id: 2
-      name: device_satisfaction
-      label: device_satisfaction
-      hint: null
-      type: number
+      name: product_name
+      label: Product Name
+      hint: The name of the gadget or product you are reviewing
+      type: text
       options: []
       required: true
     - id: 3
-      name: usage_habits
-      label: usage_habits
-      hint: null
+      name: product_category
+      label: Product Category
+      hint: What type of product is it?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Smartphone
+      - Tablet
+      - Smartwatch
+      - E-reader
+      - Gaming console
+      - Camera
+      - Wearable
+      - Smart home device
+      - Audio device
+      - Other
       required: true
     - id: 4
-      name: improvement_opportunities
-      label: improvement_opportunities
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: device_manufacturer
+      label: Manufacturer or Brand
+      hint: The brand or manufacturer of the product
+      type: text
+      options: []
       required: true
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: device_model
+      label: Device Model
+      hint: The exact model, if you know it
+      type: text
       options: []
       required: false
     - id: 6
-      name: product_name
-      label: product_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
       name: product_version
-      label: product_version
-      hint: null
+      label: Product Version
+      hint: Software or firmware version, if known
       type: text
       options: []
+      required: false
+    - id: 7
+      name: usage_frequency
+      label: Usage Frequency
+      hint: How often do you use this gadget?
+      type: select_one
+      options:
+      - Several times a day
+      - Once a day
+      - Several times a week
+      - Once a week
+      - Less than once a week
       required: true
     - id: 8
-      name: device_type
-      label: device_type
-      hint: null
-      type: select_multiple
+      name: usage_duration
+      label: Typical Time per Use
+      hint: How long do you typically use it at a time?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Under 15 minutes
+      - 15-30 minutes
+      - 30-60 minutes
+      - More than an hour
       required: false
     - id: 9
-      name: usage_frequency
-      label: usage_frequency
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: usage_habits
+      label: Main Use
+      hint: What do you mainly use it for?
+      type: select_one
+      options:
+      - Work
+      - Entertainment
+      - Communication
+      - Fitness and health
+      - Photography
+      - Gaming
+      - Home automation
+      - Other
+      required: true
     - id: 10
-      name: usage_duration
-      label: usage_duration
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: device_satisfaction
+      label: Overall Satisfaction
+      hint: How satisfied are you with the product overall?
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 11
       name: user_experience
-      label: user_experience
-      hint: null
+      label: What You Like Most
+      hint: What do you like most about the product?
       type: text
       options: []
       required: false
     - id: 12
-      name: product_description
-      label: product_description
-      hint: null
-      type: text
-      options: []
+      name: improvement_opportunities
+      label: Areas for Improvement
+      hint: What could be improved? Select all that apply
+      type: select_multiple
+      options:
+      - Battery life
+      - Durability
+      - Ease of setup
+      - Software and apps
+      - Screen or display
+      - Speed and performance
+      - Size and portability
+      - Price
+      - Customer support
+      - Other
       required: false
     - id: 13
-      name: device_model
-      label: device_model
-      hint: null
+      name: product_description
+      label: Overall Experience
+      hint: Describe your overall experience with the product
       type: text
       options: []
       required: false
     - id: 14
-      name: device_serial_number
-      label: device_serial_number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: product_category
-      label: product_category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
       name: user_title
-      label: user_title
-      hint: null
+      label: User Role
+      hint: What best describes you as a user?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: device_manufacturer
-      label: device_manufacturer
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Consumer or home user
+      - Professional or work use
+      - Student
+      - Developer or hobbyist
+      - Other
+      required: false
+    - id: 15
+      name: email
+      label: Email Address
+      hint: Your email, if you would like to be contacted about your feedback
+      type: email
+      options: []
+      required: false

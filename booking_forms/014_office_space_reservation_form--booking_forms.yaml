@@ -1,88 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: office_space_reservation_form
+    title: Office Space Reservation Form
     pages:
     - id: 1
-      name: office_space_reservation
-      label: office_space_reservation
-      hint: null
-      type: note
+      name: requester_name
+      label: Your Name
+      hint: Full name of the person requesting the space.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: requester_email
+      label: Email
+      hint: Confirmation will be sent here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: requester_phone
+      label: Phone
+      hint: Best number for day-of contact.
+      type: phone
       options: []
       required: false
     - id: 4
-      name: name
-      label: name
-      hint: null
+      name: department
+      label: Department or Team
+      hint: Your department or visiting organization.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: reservation_date
+      label: Reservation Date
+      hint: Date you need the space.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
+      name: start_time
+      label: Start Time
+      hint: When your booking should begin.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: space
-      label: space
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: end_time
+      label: End Time
+      hint: When your booking ends, including cleanup.
+      type: time
+      options: []
+      required: true
     - id: 8
       name: space_type
-      label: space_type
-      hint: null
+      label: Space Type
+      hint: Choose the single best match.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Meeting Room
+      - Private Office
+      - Open Workspace
+      - Conference Room
+      - Event Space
+      required: true
     - id: 9
-      name: room_capacity
-      label: room_capacity
-      hint: null
+      name: attendee_count
+      label: Number of Attendees
+      hint: How many people will use the space.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: description
-      label: description
-      hint: null
+      name: purpose
+      label: Purpose of Reservation
+      hint: Brief description, e.g., client meeting, team workshop.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
+      name: equipment_needed
+      label: Equipment Needed
+      hint: Select any equipment you need. Leave empty if none.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Projector
+      - Whiteboard
+      - Video Conference
+      - Catering Allowed
+      - Other
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Accessibility needs or setup requests.
+      type: text
+      options: []
       required: false

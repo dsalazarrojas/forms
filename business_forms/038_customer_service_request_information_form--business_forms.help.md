@@ -1,54 +1,31 @@
-This form is for customers to submit a service request to the customer service team. The form is split into three pages, each containing a specific set of fields. The fields are designed to gather information about the customer, their request, and any attachments or additional comments they would like to include.
-
-To fill out the form, please follow the steps below.
-
-## customer_service_request_information_form - Help Guide
+# Customer Service Request Form
 
 ## Purpose
-
-This form is designed for customers to submit a service request to the customer service team. The information collected will be used to help the team understand and resolve the request efficiently.
+This form is for customers who need help from a support team — whether placing a service request, asking about an order, reporting an issue, or seeking technical assistance. It collects contact details, the nature and priority of the request, and a clear description so the team can triage and respond efficiently. Anyone needing customer service can submit one request per issue through this form.
 
 ## How To Complete This Form
-
-- Start by filling out the fields on the first page, which includes customer information.
-- Proceed to the second page to provide more detailed information about the request.
-- If additional comments or attachments are necessary, use the fields on the second page.
-- Review and submit the form once you have filled out all required fields.
+Start with your name and email so we can follow up, then choose the request type and priority that match your situation. Write a concise subject and a detailed description that includes any order or reference numbers. Tell us how you would like to be contacted and add any extra context that will help resolve the request on the first reply.
 
 ## Field-by-Field Explanation
 
-### First Page
-* **Customer Information** (`title`, `text`, `required`): Please fill out the customer's name, phone number, and any other relevant details.
-* **Contact Phone** (`title`, `text`, `required`): Enter the customer's contact phone number.
+- **Customer Name**: Your full name.
+- **Customer Email**: Email for updates and resolution notices.
+- **Customer Phone**: Optional phone if a call-back would be helpful.
+- **Company Name**: Your organization if the request is on behalf of a business.
+- **Request Type**: Service Request, Order Inquiry, Order Issue/Return, Technical Support, or General Question.
+- **Priority**: Low, Normal, High, or Urgent — use Urgent only when service is significantly impacted.
+- **Subject**: One-line summary of the request.
+- **Description**: Full details of the issue or question; include order numbers, dates, and steps already tried.
+- **Preferred Contact Method**: Whether you prefer follow-up by email, phone, or either.
+- **Order or Reference Number**: Related order, invoice, or ticket number if you have one.
+- **Attachment Note**: Describe any file you want to share; attach it through the support channel indicated after submission.
+- **Additional Comments**: Anything else that will help us help you.
 
-### Second Page
-* **Problem Description** (`title`, `text`, `required`): Briefly describe the problem or issue the customer is experiencing.
-* **Request Type** (`title`, `select_one`, `required`): Select one of the following options:
-	+ Service Request
-	+ Order Inquiry
-	+ Order Issue
-* **Request Category** (`title`, `select_multiple`, `required`): Select one or more of the following options:
-	+ Service Request
-	+ Order Inquiry
-	+ Order Issue
-* **Request Date** (`title`, `date`, `required`): Enter the date of the request.
-* **Request Time** (`title`, `time`, `required`): Enter the time of the request.
-* **Requester** (`title`, `text`, `required`): Enter the customer's name.
-* **Requester Email** (`title`, `email`, `required`): Enter the customer's email address.
-* **Requester Phone** (`title`, `text`, `required`): Enter the customer's phone number.
-* **Requester Location** (`title`, `text`, `required`): Enter the customer's location.
-* **Requester Company** (`title`, `text`, `required`): Enter the customer's company name.
-* **Additional Comments** (`title`, `text`, `required`): Enter any additional comments or information about the request.
-* **Additional Notes** (`title`, `text`, `required`): Enter any additional notes or details about the request.
-* **File Attachment** (`title`, `note`, `required`): Upload a file attachment if necessary.
-* **File Attachment 2** (`title`, `note`, `required`): Upload another file attachment if necessary.
+## Before publishing
 
-### Third Page
-* **Service Request** (`title`, `text`, `required`): Describe the service request.
-* **Service Request Description** (`title`, `text`, `required`): Briefly describe the service request.
+Set clear response-time expectations and publish your support hours so customers know when to expect a reply. Route submissions to the correct queue based on request type and protect customer contact information with appropriate access controls. Do not promise resolution timelines or refunds through the form text itself — those depend on review. If you collect order numbers or other sensitive data, explain how long submissions are retained and who can access them.
 
 ## Tips
 
-- Please fill out all required fields to ensure that the customer service team can efficiently process your request.
-- If you have any attachments or additional comments, please upload them or include them in the form.
-- Review your form before submitting it to ensure that all fields are completed correctly.
+- One issue per submission helps the team respond faster than bundling multiple unrelated requests together.
+- Include the order or reference number up front to avoid a round-trip asking for it.

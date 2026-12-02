@@ -1,95 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: ประก prophets form
+    title: Personal Loan Application Form
     pages:
     - id: 1
       name: first_name
-      label: first name
-      hint: null
+      label: First Name
+      hint: As it appears on your government ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last name
-      hint: null
+      label: Last Name
+      hint: As it appears on your government ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: We will send application updates to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
-      type: text
+      label: Phone
+      hint: Best daytime number to reach you.
+      type: phone
       options: []
-      required: false
+      required: true
     - id: 5
+      name: date_of_birth
+      label: Date of Birth
+      hint: For identity verification. Must be 18 or older.
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: loan_amount
-      label: loan amount
-      hint: null
+      label: Requested Loan Amount
+      hint: Amount you are applying for, in your local currency. Numbers only.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: loan_purpose
+      label: Loan Purpose
+      hint: Primary reason for the loan.
+      type: select_one
+      options:
+      - Debt Consolidation
+      - Home Improvement
+      - Medical Expenses
+      - Education
+      - Vehicle Purchase
+      - Other
+      required: true
+    - id: 8
+      name: loan_term
+      label: Preferred Repayment Term
+      hint: Choose the term you are considering. Final terms depend on underwriting.
+      type: select_one
+      options:
+      - 6 months
+      - 12 months
+      - 24 months
+      - 36 months
+      - 60 months
+      required: true
+    - id: 9
+      name: employment_status
+      label: Employment Status
+      hint: Current employment situation.
+      type: select_one
+      options:
+      - Employed Full-Time
+      - Employed Part-Time
+      - Self-Employed
+      - Retired
+      - Unemployed
+      required: true
+    - id: 10
+      name: monthly_income
+      label: Gross Monthly Income
+      hint: Before-tax income. Used only for initial assessment.
       type: number
       options: []
       required: false
-    - id: 6
-      name: loan_term
-      label: loan term
-      hint: null
-      type: select_multiple
-      options:
-      - Six months
-      - One year
-      - Two years
-      required: false
-    - id: 7
-      name: loan_rate
-      label: loan rate
-      hint: null
-      type: select_one
-      options:
-      - '6.0'
-      - '8.0'
-      - '10.0'
-      required: false
-    - id: 8
-      name: date_of_birth
-      label: date of birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time_of_birth
-      label: time of birth
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 11
-      name: category
-      label: category
-      hint: null
+      name: additional_notes
+      label: Additional Information
+      hint: Anything else you want the loan officer to know at this stage.
       type: text
       options: []
       required: false
     - id: 12
-      name: assigned_tool
-      label: assigned tool
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_acknowledgement
+      label: Accuracy and Privacy Acknowledgement
+      hint: I confirm my information is accurate and I understand this is an inquiry,
+        not a loan approval.
+      type: select_one
+      options:
+      - I confirm and agree
+      required: true

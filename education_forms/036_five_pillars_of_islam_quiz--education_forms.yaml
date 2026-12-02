@@ -15,96 +15,112 @@ inputSchema:
     title: Five Pillars Of Islam Quiz
     pages:
     - id: 1
-      name: five_pillars_of_islam_quiz_1
-      label: Five Pillars of Islam
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: five_pillars_of_islam_quiz_2
-      label: Islam and the Five Pillars
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: five_pillars_of_islam_quiz_3
+      name: first_pillar
       label: What is the first pillar of Islam?
-      hint: null
+      hint: The first pillar is the declaration of faith.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 4
-      name: five_pillars_of_islam_quiz_4
+      - Shahada (Declaration of Faith)
+      - Salah (Prayer)
+      - Zakat (Almsgiving)
+      - Sawm (Fasting)
+      required: true
+    - id: 2
+      name: second_pillar
       label: What is the second pillar of Islam?
-      hint: null
+      hint: The second pillar involves daily ritual prayer.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 5
-      name: five_pillars_of_islam_quiz_5
+      - Salah (Prayer)
+      - Shahada (Declaration of Faith)
+      - Hajj (Pilgrimage)
+      - Zakat (Almsgiving)
+      required: true
+    - id: 3
+      name: third_pillar
       label: What is the third pillar of Islam?
-      hint: null
+      hint: The third pillar is the giving of charity from wealth.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 6
-      name: five_pillars_of_islam_quiz_6
+      - Zakat (Almsgiving)
+      - Sawm (Fasting)
+      - Shahada (Declaration of Faith)
+      - Salah (Prayer)
+      required: true
+    - id: 4
+      name: fourth_pillar
       label: What is the fourth pillar of Islam?
-      hint: null
+      hint: The fourth pillar is the fast observed during Ramadan.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 7
-      name: five_pillars_of_islam_quiz_7
+      - Sawm (Fasting)
+      - Hajj (Pilgrimage)
+      - Zakat (Almsgiving)
+      - Salah (Prayer)
+      required: true
+    - id: 5
+      name: fifth_pillar
       label: What is the fifth pillar of Islam?
-      hint: null
+      hint: The fifth pillar is the pilgrimage made to Mecca.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - Hajj (Pilgrimage)
+      - Sawm (Fasting)
+      - Shahada (Declaration of Faith)
+      - Zakat (Almsgiving)
+      required: true
+    - id: 6
+      name: fasting_month
+      label: During which month do Muslims observe Sawm?
+      hint: The fast is kept during a specific month of the Islamic calendar.
+      type: select_one
+      options:
+      - Ramadan
+      - Shawwal
+      - Dhul-Hijjah
+      - Muharram
+      required: true
+    - id: 7
+      name: zakat_practice
+      label: What does Zakat require of Muslims?
+      hint: Zakat is one of the acts of worship tied to wealth.
+      type: select_one
+      options:
+      - Giving a portion of wealth to those in need
+      - Praying five times each day
+      - Fasting from dawn to sunset
+      - Traveling to Mecca once in a lifetime
+      required: true
     - id: 8
-      name: five_pillars_of_islam_quiz_8
-      label: Five Pillars Of Islam Quiz 8
-      hint: null
-      type: select_multiple
+      name: hajj_location
+      label: Where is the Hajj pilgrimage performed?
+      hint: The Hajj takes place in a single holy city.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - Mecca (Makkah)
+      - Medina
+      - Jerusalem
+      - Cairo
+      required: true
     - id: 9
-      name: five_pillars_of_islam_quiz_9
-      label: Five Pillars Of Islam Quiz 9
-      hint: null
-      type: select_multiple
+      name: salah_frequency
+      label: How many times a day do Muslims perform Salah?
+      hint: The daily prayers follow a fixed schedule.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - Five times
+      - Three times
+      - Twice
+      - Once
+      required: true
     - id: 10
-      name: five_pillars_of_islam_quiz_10
-      label: Five Pillars Of Islam Quiz 10
-      hint: null
-      type: select_multiple
+      name: shahada_meaning
+      label: What is the Shahada?
+      hint: The Shahada is the statement that marks a person as a Muslim.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      - The declaration of faith in one God and Muhammad as His messenger
+      - A daily prayer ritual
+      - A form of charitable giving
+      - A pilgrimage to a holy site
+      required: true

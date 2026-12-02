@@ -1,36 +1,27 @@
-# vehicle_entry_and_exit_log - Help Guide
+# Vehicle Entry and Exit Log - Help Guide
 ## Purpose
-The vehicle_entry_and_exit_log form is used to record vehicle entry and exit events, including dates, times, locations, and other relevant information.
+
+This log records vehicles moving in and out of a facility, campus, or controlled site. Guards, reception staff, or site managers use it to track license plates, driver names, entry and exit times, gates, and visit purpose for security and audit needs. It creates a time-stamped trail that can be reconciled at the end of a shift.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the entry date and time of the vehicle in the respective fields.
-2. Select the type of vehicle (e.g., yes/no) using the "Vehicle Type" field.
-3. Enter the vehicle's ID or select "No" if not applicable.
-4. Enter the location where the vehicle entered the site.
-5. Enter the time when the vehicle exited the site.
-6. Select the location where the vehicle exited the site.
-7. Add any additional notes or comments about the event.
-8. Select the assigned tool used for the vehicle entry and exit (e.g., chatjimmy).
-9. Optionally, provide a description of the event (e.g., description 1, description 2, description 3).
+1. Log the entry: select the entry date and time, choose the vehicle type, and enter the plate number, driver name, and gate.
+2. Add the purpose of the visit so later reviewers understand why the vehicle was on site.
+3. When the vehicle leaves, complete the exit date, time, and gate. Add the operator name and any notes about cargo, passengers, or issues before submitting.
 
 ## Field-by-Field Explanation
 
-* **Entry Date** (`entry_date`, date): Enter the date when the vehicle entered the site.
-* **Entry Time** (`entry_time`, time): Enter the time when the vehicle entered the site.
-* **Vehicle Type** (`vehicle_type`, select_one): Select the type of vehicle (e.g., yes/no).
-* **Vehicle ID** (`vehicle_id`, select_multiple): Enter the vehicle's ID or select "No" if not applicable.
-* **Entry Location** (`entry_location`, text): Enter the location where the vehicle entered the site.
-* **Exit Location** (`exit_location`, text): Enter the location where the vehicle exited the site.
-* **Exit Date** (`exit_date`, date): Enter the date when the vehicle exited the site.
-* **Exit Time** (`exit_time`, time): Enter the time when the vehicle exited the site.
-* **Operator ID** (`operator_id`, select_one): Select the ID of the operator performing the vehicle entry and exit (e.g., yes/no).
-* **Notes** (`notes`, note): Add any additional notes or comments about the event.
-* **Assigned Tool** (`assigned_tool`, select_one): Select the tool assigned for the vehicle entry and exit (e.g., chatjimmy).
-* **Form ID** (`form_ids`, number): Enter a unique ID for the form (optional).
-* **Output File** (`output_file`, text): Enter a file name or path for output (optional).
-* **Category** (`category`, select_one): Select a category for the event (e.g., Administrative Forms, Other).
-* **Description** (`description`, text): Enter a description of the event (optional).
-* **Description 2** (`description_2`, text): Enter a description 2 of the event (optional).
-* **Description 3** (`description_3`, text): Enter a description 3 of the event (optional).
+* **Entry Date / Entry Time** (required): When the vehicle crossed the entry checkpoint.
+* **Vehicle Type** (required): Car, Van, Truck, Motorcycle, Bus, or Other.
+* **License Plate or Vehicle ID** (required): Plate number or fleet identifier.
+* **Driver Name** (required): Full name of the person driving.
+* **Entry Gate or Location** (required): Specific gate, barrier, or building entrance.
+* **Purpose of Visit** (optional): Delivery, maintenance, visitor, contractor, etc.
+* **Exit Date / Exit Time** (optional): Complete when the vehicle exits; leave blank while still on site.
+* **Exit Gate or Location** (optional): Gate used to leave, if different from entry.
+* **Security Operator or Attendant** (optional): Staff member completing the log entry.
+* **Notes** (optional): Cargo, acompanhantes, discrepancies, or incidents observed.
+
+## Before publishing
+
+This log may contain personal data (names, plates) — restrict access to security and authorized managers, define how long records are kept, and avoid publishing the log publicly. Customize gate names to match your site and decide whether to require exit logging for every entry or allow open entries during a shift. Do not use this form as a sole safety system for hazardous areas; pair it with signage, barriers, and verification that drivers are authorized to enter. Review entries for completeness at shift handover and reconcile any vehicle that entered but has no recorded exit.

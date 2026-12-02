@@ -1,98 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: Document_Reader_And_Form_Filler
+    title: Document Scanning and Form Digitization Request
     pages:
     - id: 1
-      name: main_page
-      label: Main_Page
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person submitting this request
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: extracted_data
-      label: Extracted_Data
-      hint: null
+      name: department
+      label: Department
+      hint: Your department or office requesting the service
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form_fields
-      label: Form_Fields
-      hint: null
+      name: email
+      label: Email Address
+      hint: Work email where status updates will be sent
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Daytime phone for questions about your documents
       type: text
       options: []
       required: false
-    - id: 4
-      name: select_one
-      label: Select_One
-      hint: null
+    - id: 5
+      name: document_type
+      label: Document Type
+      hint: Choose the kind of documents you need digitized
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 5
-      name: select_multiple
-      label: Select_Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Paper Forms
+      - Scanned PDFs
+      - Photographs or Images
+      - Mixed Documents
+      - Other
       required: true
     - id: 6
-      name: text
-      label: Text
-      hint: null
-      type: text
+      name: number_of_pages
+      label: Approximate Number of Pages
+      hint: Estimated total pages to be scanned or digitized
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: integer
-      label: Integer
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: services_needed
+      label: Services Needed
+      hint: Check all services you need for these documents
+      type: select_multiple
+      options:
+      - Scan to PDF
+      - OCR Text Extraction
+      - Form Field Data Entry
+      - File Naming and Organization
+      - Secure Shredding After Digitization
+      required: true
     - id: 8
-      name: decimal
-      label: Decimal
-      hint: null
-      type: number
-      options: []
+      name: output_format
+      label: Preferred Output Format
+      hint: How you would like the finished files delivered
+      type: select_one
+      options:
+      - Searchable PDF
+      - Excel Spreadsheet
+      - Word Document
+      - Original Format Plus CSV
       required: false
     - id: 9
-      name: date
-      label: Date
-      hint: null
+      name: due_date
+      label: Date Needed By
+      hint: Deadline for delivery of digitized documents
       type: date
       options: []
       required: false
     - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: delivery_method
+      label: Delivery Method
+      hint: How you would like to receive the completed files
+      type: select_one
+      options:
+      - Email
+      - Shared Drive Folder
+      - Secure Download Link
+      - Physical Media
       required: false
     - id: 11
-      name: select_multiple_2
-      label: Select_Multiple_2
-      hint: null
-      type: select_multiple
+      name: confidentiality
+      label: Confidentiality Level
+      hint: Choose the sensitivity level so proper handling can be applied
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Public
+      - Internal Only
+      - Confidential — Limited Access
+      - Highly Confidential
+      required: true
     - id: 12
-      name: email
-      label: E-mail
-      hint: null
-      type: email
+      name: special_instructions
+      label: Special Instructions
+      hint: Any handling notes, naming conventions, or access restrictions
+      type: text
       options: []
       required: false

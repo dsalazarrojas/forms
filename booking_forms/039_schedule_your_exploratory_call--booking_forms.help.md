@@ -1,23 +1,30 @@
-# Schedule_Your_Exploratory_Call - Help Guide
-## Purpose
-This form is used to schedule an exploratory call with a potential client or partner. Please use this form to input your details and preferences for the call.
+# Schedule Your Exploratory Call Form — Help Guide
 
-## How To Complete This Form
-To complete this form, simply fill out the required and optional fields as needed. You can skip any fields you don't feel are necessary for the call. Please make sure to input accurate information, especially for your email address and phone number.
+## Purpose
+
+This form lets prospective clients or partners request an introductory exploratory call. It is used by individuals who want to discuss a potential project, service, or collaboration and need to propose a date, time, and topic. The host uses the request to confirm availability, send a calendar invite, and prepare for the conversation.
+
+## How to Complete This Form
+
+1. Enter your full name, email address, and optional phone number and company so the host can personalize the invite and reach you if needed.
+2. Describe what you would like to discuss and choose your preferred date, time, and time zone, adding an alternate slot if you have one.
+3. Note how you heard about us, add any additional context or questions, confirm consent to be contacted about the call, and submit.
 
 ## Field-by-Field Explanation
-* **Name** (`name`, `text`, required: false): Please input your name as you would like to be addressed during the call.
-* **Email** (`email`, `email`, required: false): Enter your email address where you can be reached for the call.
-* **Phone** (`phone`, `text`, required: false): Input your phone number where you can be reached during the call.
-* **Date** (`date`, `date`, required: false): Choose a date for the call.
-* **Time** (`time`, `time`, required: false): Choose a time for the call.
-* **Time Zone** (`time_zone`, `select_one`, required: false): Select your time zone from the options provided.
-* **Schedule Call** (`exploratory_call_form_submit`, `text`, required: false): Confirm whether to schedule the call or not.
-* **Cancel Call** (`exploratory_call_form_cancel`, `select_one`, required: false): Choose whether to cancel the call or not. (This field is for internal use only, please use "No" if you do not want to schedule the call.)
-* **Additional Information** (`exploratory_call_form_additional_information`, `note`, required: false): You can add any additional information you would like to mention before or after the call.
-* **Introduction** (`exploratory_call_form_introduction`, `note`, required: false): Add a brief introduction for the call.
-* **Conclusion** (`exploratory_call_form_conclusion`, `note`, required: false): Add a brief conclusion for the call.
-* **Notes** (`exploratory_call_form_notes`, `note`, required: false): You can add any notes or comments about the call.
-* **Next Steps** (`exploratory_call_form_next_steps`, `note`, required: false): Add any next steps or follow-up actions after the call.
-* **Additional Notes** (`exploratory_call_form_additional_notes`, `note`, required: false): Add any additional notes or comments.
-* **Scheduling Preferences** (`exploratory_call_form_scheduling_preferences`, `note`, required: false): Add any preferences or requirements for scheduling the call.
+
+* **Full Name** (`full_name`, text, required): How you would like to be addressed on the call.
+* **Email Address** (`email`, email, required): Where the calendar invite and call link will be sent.
+* **Phone Number** (`phone`, text, optional): For last-minute scheduling updates.
+* **Company or Organization** (`company`, text, optional): Helps the host prepare relevant context.
+* **What Would You Like to Discuss?** (`call_topic`, text, required): Brief goals for the call.
+* **Preferred Date** (`preferred_date`, date, required): First-choice date.
+* **Preferred Time** (`preferred_time`, time, required): Desired start time.
+* **Time Zone** (`time_zone`, select_one, required): Your local time zone for accurate scheduling.
+* **Alternate Date and Time** (`alternate_date`, text, optional): Backup slot if the first choice is taken.
+* **How Did You Hear About Us?** (`referral_source`, text, optional): Referral source.
+* **Additional Context or Questions** (`additional_context`, text, optional): Anything else to know before the call.
+* **I Consent to Being Contacted to Schedule This Call** (`consent`, select_one, required): Confirms you want to be contacted about this request.
+
+## Before Publishing
+
+Clarify on the page that hosts this form whether the call is free, how long it lasts, and what happens afterward (e.g., proposal, no-obligation follow-up) so expectations are accurate. Keep time-zone handling explicit — confirm the final time in both the host’s and the guest’s zones in the calendar invite to avoid missed calls. Do not imply that submitting the form guarantees a specific slot; state that a confirmation email or invite secures the booking. Handle contact details per your privacy policy and retain them only as long as needed for scheduling.

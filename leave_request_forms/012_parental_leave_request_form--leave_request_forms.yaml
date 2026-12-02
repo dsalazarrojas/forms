@@ -1,147 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: parental_leave_request_form
+    title: Parental Leave Request Form
     pages:
     - id: 1
-      name: parental_leave_request_form_page_1
-      label: request_details
-      hint: null
+      name: employee_full_name
+      label: Employee Full Name
+      hint: Enter your full name as it appears in your employment records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: parental_leave_request_form_page_1
-      label: leave_reason
-      hint: null
-      type: text
+      name: employee_email
+      label: Work Email Address
+      hint: Enter your work email so the leave team can confirm receipt of your request.
+      type: email
       options: []
       required: true
     - id: 3
-      name: parental_leave_request_form_page_1
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 4
-      name: parental_leave_request_form_page_1
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: parental_leave_request_form_page_1
-      label: parental_leave_duration
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 6
-      name: parental_leave_request_form_page_1
-      label: leave_type
-      hint: null
-      type: select_one
-      options:
-      - Parental Leave
-      - Adoption Leave
-      required: true
-    - id: 7
-      name: parental_leave_request_form_page_1
-      label: leave_type_details
-      hint: Select the type of parental leave you are requesting.
+      name: department
+      label: Department or Team
+      hint: Enter the department or team you work in.
       type: text
       options: []
       required: false
-    - id: 8
-      name: parental_leave_request_form_page_1
-      label: leave_request_status
-      hint: null
+    - id: 4
+      name: leave_type
+      label: Type of Parental Leave
+      hint: Select the type of parental leave you are requesting.
       type: select_one
       options:
-      - Open
-      - In Progress
-      - Approved
+      - Maternity Leave
+      - Paternity Leave
+      - Adoption Leave
+      - Family Care Leave
       required: true
-    - id: 9
-      name: parental_leave_request_form_page_1
-      label: manager_approval
-      hint: null
-      type: select_one
-      options:
-      - Approve
-      - Disapprove
-      required: true
-    - id: 10
-      name: parental_leave_request_form_page_1
-      label: request_date
-      hint: null
+    - id: 5
+      name: leave_start_date
+      label: Leave Start Date
+      hint: Select the first day your leave will begin.
       type: date
       options: []
       required: true
-    - id: 11
-      name: parental_leave_request_form_page_1
-      label: request_date_note
-      hint: Select the date and time of the request.
+    - id: 6
+      name: leave_end_date
+      label: Leave End Date
+      hint: Select the last day of your leave.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: leave_duration_weeks
+      label: Expected Leave Duration (Weeks)
+      hint: Enter the total length of your leave in weeks.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: expected_return_date
+      label: Expected Return Date
+      hint: Select the date you plan to return to work, if different from the day after your leave ends.
       type: date
       options: []
       required: false
+    - id: 9
+      name: leave_details
+      label: Additional Details
+      hint: Describe your leave plan or any details your manager should know about your request.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: work_coverage_plan
+      label: Work Coverage Plan
+      hint: List any handover notes or colleagues who will cover your responsibilities while you are away.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: supporting_document
+      label: Supporting Document (Optional)
+      hint: If your leave policy requires documentation, note the document name here or describe what you will provide.
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: parental_leave_request_form_page_1
-      label: manager_comment
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Provide a name and phone number your team can reach in case of an emergency during your leave.
       type: text
       options: []
       required: false
     - id: 13
-      name: parental_leave_request_form_page_1
-      label: employee_comment
-      hint: null
+      name: employee_comments
+      label: Comments
+      hint: Add any other information that will help process your request.
       type: text
       options: []
       required: false
     - id: 14
-      name: parental_leave_request_form_page_1
-      label: manager_approval_note
-      hint: Add any additional comments for the request.
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: parental_leave_request_form_page_1
-      label: approval_status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Disapproved
-      required: true
-    - id: 16
-      name: parental_leave_request_form_page_1
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: parental_leave_request_form_page_1
-      label: attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: parental_leave_request_form_page_1
-      label: attachment_name
-      hint: Attach a file for your manager to review.
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: parental_leave_request_form_page_1
-      label: attachment_comment
-      hint: Add any comments for the attachment.
-      type: text
+      name: request_submission_date
+      label: Request Submission Date
+      hint: Select the date you are submitting this request.
+      type: date
       options: []
       required: false

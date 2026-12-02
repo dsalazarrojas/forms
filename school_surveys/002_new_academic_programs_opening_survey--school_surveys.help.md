@@ -1,44 +1,39 @@
-# compose - Help Guide
+# New Academic Programs Opening Survey - Help Guide
 ## Purpose
-The "compose" form is a tool used to collect information about individual schools or educational institutions. It is intended to provide a structured way to gather and store data about various aspects of a school's characteristics and contact details.
+This survey gathers the planning details a school or department needs before launching a new academic program. It is completed by deans, department chairs, program coordinators, or other staff responsible for proposing the program. The form collects the proposed program's title and degree level, start date, expected first-year enrollment, rationale, hosting department, faculty and budget readiness, and a contact for the planning team, so the institution can evaluate and prepare for the opening.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Select the course of study from the dropdown list provided in the "course of study" field.
-2. Enter the expected start date of the program in the "expected start date" field.
-3. Enter the school's contact information, including:
-	* Email
-	* Contact number
-	* School name
-	* Location
-	* Program of study
-4. Provide details about the school's graduation date and field of study.
-5. For the second school, repeat the same process as steps 2-4.
+1. Enter your institution's name and your role within it.
+2. Describe the proposed program: its title, degree level, and hosting department.
+3. Set the proposed start date and estimate the first-year enrollment.
+4. Explain why the program is being offered.
+5. Indicate where you stand on faculty and budget.
+6. Note any approval or accreditation steps you are aware of, then add your contact email.
 
 ## Field-by-Field Explanation
-* **course of study** (`1`, `select_one`, required: false): Choose the course of study that the school offers.
-* **expected start date** (`2`, `date`, required: false): Enter the expected start date of the program.
-* **email** (`3`, `email`, required: false): Enter the school's contact email.
-* **contact number** (`4`, `text`, required: false): Enter the school's contact number.
-* **school name** (`5`, `text`, required: false): Enter the name of the school.
-* **location** (`6`, `text`, required: false): Enter the location of the school.
-* **program of study** (`7`, `text`, required: false): Enter the program of study offered by the school.
-* **graduation date** (`8`, `date`, required: false): Enter the graduation date of the program.
-* **degree** (`9`, `select_one`, required: false): Select "Yes" if the school offers a degree, "No" otherwise.
-* **field of study** (`10`, `text`, required: false): Enter the field of study offered by the school.
-* **contact person** (`11`, `text`, required: false): Enter the contact person's name.
-* **contact address** (`12`, `text`, required: false): Enter the contact address.
-* **contact number** (`13`, `text`, required: false): Enter the contact number.
-* **contact email** (`14`, `email`, required: false): Enter the contact email.
-* **school url** (`15`, `text`, required: false): Enter the school's URL.
-* **school description** (`16`, `text`, required: false): Enter a brief description of the school.
-* **expected graduation date** (`17`, `date`, required: false): Enter the expected graduation date of the program.
-* **contact phone2** (`18`, `text`, required: false): Enter an alternate contact phone number.
-* **contact email2** (`19`, `email`, required: false): Enter an alternate contact email.
-* **field of study 2** (`20`, `text`, required: false): Enter an alternate field of study.
-* **expected start date 2** (`21`, `date`, required: false): Enter the expected start date of the second program.
-* **graduation date 2** (`22`, `date`, required: false): Enter the graduation date of the second program.
-* **school name 2** (`23`, `text`, required: false): Enter the name of the second school.
-* **contact number 2** (`24`, `text`, required: false): Enter an alternate contact number.
-* **contact email 2** (`25`, `email`, required: false): Enter an alternate contact email.
+
+* **Institution Name** (`institution_name`, text, required): The full name of your school or institution.
+* **Your Role** (`respondent_role`, text, required): Your position at the institution.
+* **Proposed Program Title** (`program_title`, text, required): The name planned for the new academic program.
+* **Degree Level** (`degree_level`, single choice, required): The level of the proposed program, from certificate to doctorate.
+* **Proposed Start Date** (`proposed_start_date`, date, required): When you hope to enroll the first cohort.
+* **Expected First-Year Enrollment** (`expected_enrollment`, number, required): The estimated number of students in the first cohort.
+* **Reasons For Offering** (`rationale`, text, required): Why the program is being opened, including demand and institutional goals.
+* **Hosting Department** (`department`, text, required): The department or faculty that will house the program.
+* **Faculty Availability** (`faculty_readiness`, single choice, required): Whether current faculty can cover the program or hiring is needed.
+* **Budget Status** (`budget_status`, single choice, required): Where funding stands, from secured to not yet approved.
+* **Accreditation And Approval Notes** (`accreditation_notes`, text, optional): Any approvals or accreditation requirements the program must meet.
+* **Target Students** (`target_students`, text, optional): Who the program is designed for.
+* **Contact Email** (`contact_email`, email, required): An email where the planning team can reach the respondent.
+* **Additional Notes** (`additional_notes`, text, optional): Any other details about the proposed program.
+
+## Before publishing
+This survey captures institutional planning information, so share it only with the people evaluating the new program — an internal academic committee, the registrar, or the finance office — and keep responses private with an invite-only link. The form records information only: filling it in does not approve the program, secure funding, or satisfy any accreditation or regulatory requirement, and it must not be presented as a submission to an accrediting body or government authority. If responses will be seen by anyone outside the planning team, say so up front and state how long they will be kept.
+
+## Tips
+* Have the program's title, level, and start date settled before you begin so the survey takes only a few minutes.
+* Be realistic about enrollment and budget — the estimate drives planning decisions.
+* List known approval steps in the accreditation field rather than leaving it blank.
+* If more than one person is contributing, agree on who submits the final response.

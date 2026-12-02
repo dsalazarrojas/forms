@@ -1,56 +1,27 @@
-This form is for collecting feedback on the impact of various teams and team leads on operations. It is designed to help understand the effectiveness of each team's engagement and the perceived impact they have on the organization. The form is meant to be completed by team members and team leads, and should only be filled out once. 
-
-To ensure consistency and avoid duplicate entries, please check the form's "id" field (located at the top right corner of the form) to see if it has already been completed. If it has, please do not re-fill it out.
-
-# operations_advisory_impact_survey_form - Help Guide
+# Operations Advisory Impact Survey - Help Guide
 ## Purpose
-
-The operations advisory impact survey form is designed to collect feedback from teams and team leads on their engagement and perceived impact on operations. This feedback will help to improve communication, collaboration, and overall performance.
+This survey collects feedback from team members and team leads about the impact of operations advisory engagements on their work. It measures how helpful an engagement was, what worked well, and where future engagements could improve. The results help the organization decide which advisory efforts to repeat, adjust, or scale. Responses are meant to be submitted once per engagement and are gathered from the people who actually took part.
 
 ## How To Complete This Form
-
-1.  Review each page carefully and enter information as prompted.
-2.  Make sure to enter information accurately and completely.
-3.  For fields marked as required, please ensure that you enter the requested information.
+1. Select your role and enter the name of the team or department the engagement was about.
+2. Choose the main focus of the engagement and rate its impact on a scale from 1 to 10.
+3. Share what went well and any suggestions for improvement.
+4. Add the engagement date if you know it, and provide an email address only if you are open to follow-up.
+5. Select whether you would recommend this engagement to other teams.
+6. Submit the form.
 
 ## Field-by-Field Explanation
 
-*   **advisory engagement** (`advisory_engagement`, `text`, **required/optional**: false): Enter a brief description of the team's advisory engagement.
-*   **team members** (`team_members`, `number`, **required/optional**: false): Enter the number of team members involved in the advisory engagement.
-*   **perceived impact** (`perceived_impact`, `number`, **required/optional**: false): Enter the perceived impact of the team's advisory engagement on operations, on a scale of 1 to 10.
-*   **suggestions** (`suggestions`, `note`, **required/optional**: false): Enter any suggestions or comments about the team's advisory engagement.
-*   **additional comments** (`additional_comments`, `note`, **required/optional**: false): Enter any additional comments about the team's advisory engagement.
-*   **date** (`date`, `date`, **required/optional**: false): Enter the date of the team's advisory engagement.
-*   **time** (`time`, `time`, **required/optional**: false): Enter the time of the team's advisory engagement.
-*   **email address** (`email_address`, `text`, **required/optional**: false): Enter the email address of the team's point of contact.
-*   **phone number** (`phone_number`, `text`, **required/optional**: false): Enter the phone number of the team's point of contact.
-*   **team leads** (`team_leads`, `text`, **required/optional**: false): Enter the names of team leads involved in the advisory engagement.
-*   **team members 2** (`team_members_2`, `number`, **required/optional**: false): Enter the number of team members involved in the advisory engagement 2.
-*   **perceived impact 2** (`perceived_impact_2`, `number`, **required/optional**: false): Enter the perceived impact of the team's advisory engagement on operations 2, on a scale of 1 to 10.
-*   **suggestions 2** (`suggestions_2`, `note`, **required/optional**: false): Enter any suggestions or comments about the team's advisory engagement 2.
-*   **date 2** (`date`, `date`, **required/optional**: false): Enter the date of the team's advisory engagement 2.
-*   **time 2** (`time`, `time`, **required/optional**: false): Enter the time of the team's advisory engagement 2.
-*   **email address 2** (`email_address`, `text`, **required/optional**: false): Enter the email address of the team's point of contact 2.
-*   **phone number 2** (`phone_number`, `text`, **required/optional**: false): Enter the phone number of the team's point of contact 2.
-*   **team leads 2** (`team_leads`, `text`, **required/optional**: false): Enter the names of team leads involved in the advisory engagement 2.
-*   **team members 3** (`team_members_3`, `number`, **required/optional**: false): Enter the number of team members involved in the advisory engagement 3.
-*   **perceived impact 3** (`perceived_impact_3`, `number`, **required/optional**: false): Enter the perceived impact of the team's advisory engagement on operations 3, on a scale of 1 to 10.
-*   **suggestions 3** (`suggestions_3`, `note`, **required/optional**: false): Enter any suggestions or comments about the team's advisory engagement 3.
-*   **additional comments 2** (`additional_comments`, `note`, **required/optional**: false): Enter any additional comments about the team's advisory engagement 2.
-*   **date 3** (`date`, `date`, **required/optional**: false): Enter the date of the team's advisory engagement 3.
-*   **time 3** (`time`, `time`, **required/optional**: false): Enter the time of the team's advisory engagement 3.
-*   **email address 3** (`email_address`, `text`, **required/optional**: false): Enter the email address of the team's point of contact 3.
-*   **phone number 3** (`phone_number`, `text`, **required/optional**: false): Enter the phone number of the team's point of contact 3.
-*   **team leads 2** (`team_leads`, `text`, **required/optional**: false): Enter the names of team leads involved in the advisory engagement 2.
+* **Your Role** (select one): Select the role that best describes you, such as team member, team lead, manager, or other.
+* **Team or Department Name** (text): Enter the name of the team or department the advisory engagement was about.
+* **Engagement Focus** (select one): Select the main area the engagement addressed, such as process improvement, team collaboration, or performance reporting.
+* **Perceived Impact Rating** (number): Rate the engagement's impact on operations from 1 (no impact) to 10 (very strong impact).
+* **What Went Well** (note): Describe what worked well during the engagement so it can be repeated.
+* **Suggestions for Improvement** (note): Share suggestions for making future engagements more effective.
+* **Additional Comments** (note): Add any other feedback you would like the organizers to see.
+* **Engagement Date** (date): Optional. Enter the date of the advisory engagement if you know it.
+* **Follow-Up Email** (email): Optional. Provide an email address only if you are open to a follow-up conversation about your feedback.
+* **Would You Recommend This Engagement?** (select one): Select "Yes," "No," or "Not sure" to indicate whether you would recommend this type of engagement to other teams.
 
-## Tips
-
-*   Please enter accurate and complete information for each field.
-*   For fields marked as required, please ensure that you enter the requested information.
-*   If you have any further questions or concerns, please contact the form administrator.
-
-Note: This guide assumes that the form's "id" field is not visible to the end user, and therefore, they cannot be able to see if the form has already been completed. If this is not the case, please adjust the guide accordingly. 
-
-This guide provides a general explanation of the form's fields and purpose. It does not cover any potential business logic or validation rules that may be applied to the form. 
-
-Please let me know if you need further adjustments.
+## Before publishing
+This is an internal evaluation form, so keep submissions accessible only to the operations or program team that reviews engagement outcomes and avoid exposing individual responses across the organization. If you plan to summarize results publicly, aggregate the data and remove any details that could identify a specific respondent. Anonymous or confidential reporting is a fair expectation to set in the form's introduction so respondents answer honestly. Do not describe this as a formal performance review of individuals — it evaluates engagements, not people, and framing it otherwise can cause defensiveness and skew responses.

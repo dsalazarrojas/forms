@@ -1,46 +1,48 @@
 # Birthday Wish List Template - Help Guide
-## Purpose
 
-This template is designed to help you create a list of gift ideas for your special day. It will help you specify your preferences, including budget, gift style, and interests, and provide a list of specific items you'd like to receive as gifts.
+## Purpose
+This template is for anyone putting together a birthday wish list to share with friends, family, and coworkers. It collects the birthday person's details, their budget and gift-style preferences, up to five specific wish-list items, and any experiences or special requests, so gift-givers can pick something they will actually enjoy. It also lets the birthday person choose who the list is shared with. The result is a ready-to-send wish list that takes the guesswork out of gift-giving.
 
 ## How To Complete This Form
-
-1. Enter your name, birthday date, age, email address, and phone number in the Birthday Person Information section.
-2. Choose your budget range, gift style, and interests in the Gift Preferences section.
-3. Add up to 5 items to your wish list, including descriptions, price ranges, and links to purchase.
-4. Specify up to 3 experiences you'd like to have.
-5. Add any special requests, such as charitable donation preferences or allergies/restrictions.
-6. Choose who to share your wish list with and add any additional notes.
+1. Enter your name, birthday date, age, and contact details in the Birthday Person Information section.
+2. In Gift Preferences, choose a budget range, gift styles, and enter your interests and hobbies, plus any sizes or colors that help givers choose.
+3. In Wish List Items, add up to five items, with descriptions, price ranges, and purchase links.
+4. Add up to three experiences you would enjoy, and any special requests such as a charitable donation wish or things to avoid.
+5. Choose who the wish list is shared with and add any sharing notes, then submit.
 
 ## Field-by-Field Explanation
 
-* **Full Name**: Enter your full name as it appears on your ID or driver's license.
-* **Birthday Date**: Enter the date of your birthday in MM/DD/YYYY format.
-* **Age Turning**: Enter your current age.
-* **Email Address**: Enter your contact email address.
-* **Phone Number**: Enter your phone number (optional).
-* **Budget Range**: Choose a budget range that works for you.
-* **Gift Style Preferences**: Choose the types of gifts you prefer.
-* **Interests and Hobbies**: Specify your interests and hobbies.
-* **Wish Item 1**: Add the first item you'd like to receive as a gift.
-* **Wish Item 1 Description**: Describe the item in detail.
-* **Wish Item 1 Price Range**: Enter the approximate price of the item.
-* **Wish Item 1 Link**: Enter a link to purchase the item (optional).
-* **Wish Item 2**: Add the second item you'd like to receive as a gift.
-* **...**: Repeat the process for up to 5 wish items.
-* **Experience Wish 1**: Specify an experience you'd like to have.
-* **Experience Wish 2**: Specify another experience you'd like to have.
-* **Experience Wish 3**: Specify a third experience you'd like to have.
-* **Charitable Donation Wish**: Specify a charitable cause you're interested in supporting.
-* **Gift Recipient Details**: Add any special instructions for gifts.
-* **Allergies or Restrictions**: Specify any allergies or restrictions you have.
-* **Share This Wish List**: Choose who to share your wish list with.
-* **Notes for Sharing**: Add any additional notes when sharing your wish list.
+* **Full Name**: Enter the name of the person whose wish list this is.
+* **Birthday Date**: Enter the birthday date.
+* **Age Turning**: Enter the age the birthday person is turning.
+* **Email Address**: Enter a contact email.
+* **Phone Number**: Optional contact number.
+* **Budget Range Preferences**: Choose a comfortable gift price range, from under 25 dollars to 500 dollars plus, or any amount.
+* **Gift Style Preferences**: Select the types of gifts you like, such as practical items, experiences, technology, fashion, or handmade gifts.
+* **Size and Measurements**: Enter any clothing or shoe sizes that help givers choose the right fit.
+* **Color Preferences**: Enter favorite colors.
+* **Interests and Hobbies**: Describe what you are passionate about, so givers can pick something personal.
+* **Wish Item 1**: The first thing you would like to receive.
+* **Item 1 Description**: Details about the item so givers can find the exact version.
+* **Item 1 Price Range**: The approximate cost of the item.
+* **Item 1 Store Link**: A link to where the item can be purchased.
+* **Wish Item 2 through Wish Item 5**: The same name, description, price, and link details for up to four more items. Leave blank any items you do not need.
+* **Experience Wish 1, 2, and 3**: Experiences you would enjoy instead of physical gifts, such as a dinner, a trip, or a class.
+* **Charitable Donation Wish**: A cause you care about, if you would like gifts to be donated to it.
+* **Any Details for Gift Givers**: Special instructions for people buying gifts.
+* **Allergies or Restrictions**: Anything gift-givers should avoid, such as food allergies or scent restrictions.
+* **Share This Wish List**: Choose who can see the list - everyone, link only, specific people, or private.
+* **Notes for Sharing**: Any message to include when the wish list is shared.
+
+## Before publishing
+This is a personal wish-list template, not a gift-registry guarantee. Before you make it live:
+- Confirm that the budget ranges match your currency and typical gift prices, since the example options are in dollars.
+- If you publish this as a public form, remember the wish list may be visible to anyone with the link; advise users not to include sensitive information in the items or notes.
+- The allergies and restrictions field can collect health information. If you store responses, handle that data carefully and limit who can see it.
+- Decide how shared lists are delivered to gift-givers and how the birthday person's contact details are protected.
 
 ## Tips
-
-* Be specific when adding items to your wish list to help gift-givers understand what you'd like.
-* Consider adding links to websites or online marketplaces where the items can be purchased.
-* Share your wish list with your loved ones to make gift-giving more enjoyable and meaningful.
-* If you have any allergies or restrictions, be sure to specify them in the Allergies or Restrictions field.
-* If you'd like to share your wish list with specific people, enter their names or email addresses in the Share This Wish List field.
+* Be specific about items - include brand, model, size, and a link when you can.
+* Give a realistic budget range so givers know what to look for.
+* Mention allergies or things to avoid so givers can steer clear.
+* Check the sharing option before submitting so the list goes only where you want it to go.

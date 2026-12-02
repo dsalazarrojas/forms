@@ -1,6 +1,6 @@
 # Cheque Requisition Form - Help Guide
 ## Purpose
-The purpose of this form is to request a cheque payment for a specific amount to a payee for a particular purpose.
+This form is how an employee requests a company cheque be issued to a specific payee for a stated purpose, such as a vendor payment, refund, or reimbursement. It captures who is requesting the payment, the payee's details, the amount and currency, the budget account to charge, and the supporting documents that justify the expense. It also tracks the approval trail from the requester's supervisor to finance, and records how the cheque should be delivered so payments are reviewed and released in a controlled way.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
@@ -98,10 +98,18 @@ To complete this form, please follow these steps:
 	+ Not yet submitted
 * **Requester Signature** (30, select_one, required): Certify that this request is accurate:
 	+ Yes, I certify
-	+ False
+	+ No
 * **Cheque Pickup Method** (31, select_one, required): Select how you would like to receive the cheque:
 	+ Pick up in person
 	+ Mail to payee
 	+ Internal mail
 	+ Courier
 * **Tracking Notes** (32, text, optional): Enter any additional notes for finance use only.
+
+## Before Publishing
+
+* **Set an approval path**: Decide who completes the Supervisor Approval and Finance Approval fields and in what order. Do not let a requester approve their own payment — both approvers should be separate from the requester for separation of duties.
+* **Define the tax workflow**: The Tax Implications field collects whether a 1099 or other tax form applies. Confirm with finance which answer triggers a tax-form workflow and who follows up, so the information isn't collected and then ignored.
+* **Require supporting documents before payment**: The Supporting Documents field allows "Will provide later" — state a policy that cheques are only released once required documents (invoice, PO, contract) are attached, and tell requesters what counts as sufficient proof.
+* **Validate account and budget codes**: The Account to Charge and Budget Code fields should be checked against your chart of accounts before the cheque is cut; list the correct codes near the form or validate them so a wrong code doesn't delay or misroute a payment.
+* **Keep the form internal**: This form is for company staff requesting payments, not for payees or the public. Do not expose it on a public site, since it contains employee IDs, budget codes, and payment routing details.

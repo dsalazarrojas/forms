@@ -1,109 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: voc_waste_gas_maintenance_checklist
+    title: VOC Waste Gas System Maintenance Checklist
     pages:
     - id: 1
-      name: page_1
-      label: First Page
-      hint: null
+      name: completed_by
+      label: Completed By
+      hint: Your name, so the maintenance record shows who verified the system.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: inspection_date
+      label: Date of Inspection
+      hint: The day you physically walked down the system.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: system_unit_id
+      label: System or Unit Identifier
+      hint: Asset tag or unit number from the equipment label (e.g., "VG-02 scrubber line").
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: components_inspected
+      label: Components Inspected
+      hint: Select every subsystem you checked during this visit.
+      type: select_multiple
+      options:
+      - Dampers and valves
+      - Blower / fan assembly
+      - Filter or adsorption media beds
+      - Ductwork and connections
+      - Pressure gauges and flow sensors
+      required: true
+    - id: 5
+      name: activities_performed
+      label: Maintenance Activities Performed
+      hint: Tick only the tasks you actually carried out; leave empty for visual-only inspections.
+      type: select_multiple
+      options:
+      - Replace filter / adsorption media
+      - Clean intake screens and dampers
+      - Lubricate fan bearings
+      - Tighten or reseal duct connections
+      - Calibrate gauges and flow sensors
+      required: false
+    - id: 6
+      name: inlet_reading
+      label: Inlet Reading (If Metered)
+      hint: VOC concentration or pressure entering the system, with units; enter "not metered" if none.
       type: text
       options: []
       required: false
-    - id: 2
-      name: gas_system_inspection
-      label: Inspect Gas System Components
-      hint: null
-      type: select_one
-      options:
-      - Valve 1
-      - Valve 2
-      - Valve 3
-      required: false
-    - id: 3
-      name: page_2
-      label: Maintenance Activities
-      hint: null
-      type: select_multiple
-      options:
-      - Maintenance Activity 1
-      - Maintenance Activity 2
-      - Maintenance Activity 3
-      required: false
-    - id: 4
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: page_3
-      label: Page 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: facility_email
-      label: Facility Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 7
-      name: facility_phone
-      label: Facility Phone
-      hint: null
+      name: outlet_reading
+      label: Outlet / Stack Reading (If Metered)
+      hint: Reading downstream of treatment, with units, so performance can be compared over time.
       type: text
       options: []
       required: false
     - id: 8
-      name: submit_button
-      label: Submit
-      hint: null
+      name: findings_corrective_actions
+      label: Findings and Corrective Actions
+      hint: Abnormal wear, leaks, noise, out-of-range readings, and what you fixed or deferred.
       type: text
       options: []
       required: false
     - id: 9
-      name: facility_email_2
-      label: Facility Email 2
-      hint: null
-      type: email
+      name: additional_comments
+      label: Additional Comments
+      hint: Parts to order, next-check interval, or operating conditions worth remembering.
+      type: text
       options: []
       required: false
     - id: 10
-      name: facility_phone_2
-      label: Facility Phone 2
-      hint: null
-      type: text
+      name: facility_email
+      label: Facility Contact Email
+      hint: Where follow-up questions about this record should go.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 11
-      name: submit_button_2
-      label: Submit Button 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: gas_inlet
-      label: Gas Inlet
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: gas_outlet
-      label: Gas Outlet
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: page_4
-      label: Additional Comments
-      hint: null
+      name: facility_phone
+      label: Facility Contact Phone
+      hint: Daytime number for urgent questions from the reviewer.
       type: text
       options: []
       required: false

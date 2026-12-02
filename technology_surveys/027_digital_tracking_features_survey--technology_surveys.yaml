@@ -1,104 +1,166 @@
 inputSchema:
   type: object
   properties:
-    title: digital_tracking_features_survey
+    title: Digital Tracking Features Survey
     pages:
     - id: 1
-      name: tracking_preferences
-      label: Tracking Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: introduction
+      label: Introduction
+      hint: This survey gathers your views on the digital tracking features built
+        into websites and apps, such as location tracking, activity monitoring, and
+        behavioral data collection. Your answers help product and privacy teams understand
+        what users find acceptable, what concerns them, and how tracking should work.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: privacy_preferences
-      label: Privacy Preferences
-      hint: null
-      type: select_multiple
+      name: familiarity
+      label: How familiar are you with digital tracking features?
+      hint: Choose the option that best matches how much you know about how websites
+        and apps track your activity.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Not familiar at all
+      - Slightly familiar
+      - Moderately familiar
+      - Very familiar
+      required: true
     - id: 3
-      name: acceptable_use_cases
-      label: Acceptable Use Cases
-      hint: null
+      name: tracking_features_used
+      label: Which tracking features have you encountered?
+      hint: Select all of the tracking features you have come across while using websites
+        or apps.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Location tracking
+      - App usage and activity tracking
+      - Fitness and health activity tracking
+      - Browsing history tracking
+      - Purchase behavior tracking
+      - Social media engagement tracking
+      - None of these
+      - Not sure
+      required: true
     - id: 4
-      name: data_retention
-      label: Data Retention
-      hint: null
-      type: select_multiple
+      name: comfort_level
+      label: Overall, how comfortable are you with companies tracking your online
+        activity?
+      hint: Rate your general level of comfort with having your online behavior tracked.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very comfortable
+      - Somewhat comfortable
+      - Neutral
+      - Somewhat uncomfortable
+      - Very uncomfortable
+      required: true
     - id: 5
-      name: feature_requests
-      label: Feature Requests
-      hint: null
-      type: select_multiple
+      name: privacy_preference
+      label: Which describes your preference for data collection?
+      hint: Choose the option that best matches how you prefer companies to collect
+        your data.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Only with clear, informed consent
+      - Only with the ability to opt out easily
+      - Data may be collected if it improves my experience
+      - Data may be collected for any purpose
+      - No data collection should be allowed
       required: false
     - id: 6
-      name: user_experience
-      label: User Experience
-      hint: null
+      name: acceptable_use_cases
+      label: For which purposes is tracking acceptable to you?
+      hint: Select all the reasons you consider acceptable for a company to track
+        your activity.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Improving product quality and features
+      - Personalized content recommendations
+      - Targeted advertising
+      - Security and fraud prevention
+      - Account and service verification
+      - Research and analytics
+      - None of these
       required: false
     - id: 7
-      name: data_collection
-      label: Data Collection
-      hint: null
-      type: select_multiple
+      name: data_retention
+      label: How long should companies be allowed to keep your tracking data?
+      hint: Choose the option that best matches how long you think your data should
+        be stored.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Not stored at all
+      - Less than 30 days
+      - 1 to 6 months
+      - Up to one year
+      - As long as needed
+      - Not sure
       required: false
     - id: 8
-      name: tracking_features
-      label: Tracking Features
-      hint: null
-      type: select_multiple
+      name: transparency_importance
+      label: How important is it that companies explain what they track and why?
+      hint: Rate how important clear explanations of tracking are to you.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very important
+      - Somewhat important
+      - Neutral
+      - Somewhat unimportant
+      - Not important at all
       required: false
     - id: 9
-      name: feature_requests
-      label: Feature Requests
-      hint: null
-      type: select_multiple
+      name: opt_out_experience
+      label: How easy is it to turn tracking off when you want to?
+      hint: Describe your experience finding and using opt-out or privacy controls.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very easy
+      - Somewhat easy
+      - Difficult
+      - Very difficult
+      - I have never tried
       required: false
     - id: 10
-      name: tracking_preferences
-      label: Tracking Preferences
-      hint: null
-      type: select_multiple
+      name: impact_perception
+      label: Overall, does tracking improve or worsen your experience online?
+      hint: Choose the option that best reflects how tracking affects your experience
+        as a user.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Improves it a lot
+      - Improves it somewhat
+      - No real difference
+      - Worsens it somewhat
+      - Worsens it a lot
       required: false
     - id: 11
-      name: user_feedback
-      label: User Feedback
-      hint: null
+      name: feature_requests
+      label: Which controls or features would you most want?
+      hint: Select all of the privacy and tracking controls you would like to see
+        offered.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - A single button to disable all tracking
+      - Clear plain-language explanations of what is tracked
+      - Ability to view and download my data
+      - Ability to delete my data
+      - Granular per-feature toggles
+      - Reminders when tracking settings change
+      - None of these
+      required: false
+    - id: 12
+      name: user_feedback
+      label: Additional feedback about tracking
+      hint: Optional. Use this space to share any other thoughts about digital tracking
+        and privacy.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: contact_email
+      label: Email address (optional)
+      hint: If you would like to be contacted about your feedback, enter your email.
+        Leave blank if you prefer not to be contacted.
+      type: email
+      options: []
       required: false

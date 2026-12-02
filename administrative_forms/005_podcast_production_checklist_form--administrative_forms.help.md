@@ -1,44 +1,28 @@
-</thinking>
+# Podcast Production Checklist Form
 
-# podcast_production_checklist_form - Help Guide
 ## Purpose
-The **podcast_production_checklist_form** is a checklist for podcast production tasks. It's used to gather information about the production team, recording equipment, audio editing software, and other essential details for releasing a podcast episode. This form is designed to help you ensure that all necessary steps are taken before releasing a podcast episode.
+
+This form tracks a single podcast episode through production from recording to release. It is used by hosts, producers, and editors to record who is involved, what equipment and software were used, which post-production tasks are done, and whether music and content rights are cleared, so nothing is missed before publishing. Each submission covers one episode.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
 
-1. Select each question carefully, making sure to answer all required fields.
-2. Provide accurate and clear responses for each field.
-3. Submit the form when you're finished.
+Enter the episode title and the people on the production team, then check the equipment, software, and post-production tasks that apply. Confirm the music and content-rights status, select the planned release date and distribution channels, and set the episode status to reflect where it is in the pipeline. Add any blockers or review notes, then submit and update the status again when the episode moves to the next stage.
 
 ## Field-by-Field Explanation
-### Main Page (1)
-* **Main Page**: A placeholder page for the form header.
-### Production Team (2)
-* **Production Team**: Check if a production team is involved in this podcast episode. This field helps us determine if the production team is responsible for producing the episode.
-### Recording Equipment (3)
-* **Recording Equipment**: Select the recording equipment used for this podcast episode. This field helps us identify if external or internal equipment was used.
-### Audio Editing Software (4)
-* **Audio Editing Software**: Choose the audio editing software used for this podcast episode. This field ensures we know the tool used for post-production.
-### Post-Production Process (5)
-* **Post-Production Process**: Select the post-production processes applied to this podcast episode. This field helps us identify if the episode went through any post-production processes.
-### Music License (6)
-* **Music License**: Check if music license is required for this podcast episode. This field ensures we have the necessary licenses for copyrighted music.
-### Content Rights (7)
-* **Content Rights**: Select the content rights for this podcast episode. This field helps us understand the content ownership and usage.
-### Distribution Channels (8)
-* **Distribution Channels**: Choose the distribution channels for this podcast episode. This field helps us identify where the episode will be released.
-### Release Date (9)
-* **Release Date**: Enter the release date for this podcast episode. This field ensures we schedule the release correctly.
-### Release Time (10)
-* **Release Time**: Enter the release time for this podcast episode. This field helps us schedule the release time accurately.
-### Release Day (11)
-* **Release Day**: Check if the release date is on a specific day of the week. This field helps us plan the release day.
-### Release Weekday (12)
-* **Release Weekday**: Check if the release date is on a weekday. This field helps us identify if the release day is a weekday.
-### Release Month (13)
-* **Release Month**: Select the release month for this podcast episode. This field helps us plan the release month.
-### Release Year (14)
-* **Release Year**: Select the release year for this podcast episode. This field ensures we have the correct release year.
-### Release Note (15)
-* **Release Note**: Enter any additional notes or comments about this podcast episode. This field is for any other important information about the release.
+
+* **Episode Title** (text, required): Working or final title. Keep it consistent with your editorial calendar.
+* **Production Team** (text, optional): Names or roles (e.g., "Maya — host, Jon — edit").
+* **Recording Equipment Used** (select_multiple, optional): Check all that were used. Choose "Other" for rental or borrowed gear.
+* **Audio Editing Software** (select_one, optional): Primary editor. Choose "Other" if using a tool not listed.
+* **Post-Production Tasks Completed** (select_multiple, optional): Check each task actually finished, not just planned.
+* **Music License Status** (select_one, required): Select one. Do not mark as verified until you have the license in hand.
+* **Content Rights Status** (select_one, required): Select one. Keep guest releases and permission emails on file.
+* **Distribution Channels** (select_multiple, optional): Every platform where this episode will go live.
+* **Planned Release Date** (date, required): Target date. Adjust if rights or edits are still pending.
+* **Planned Release Time** (time, optional): Target time in your local timezone. Used to coordinate promotion.
+* **Episode Status** (select_one, required): Single current stage in the pipeline.
+* **Production Notes** (text, optional): Blockers, review feedback, or handoff notes for the next person.
+
+## Before Publishing
+
+This is a production tracking checklist, not a legal clearance. Verify that any music, clips, or guest content are actually licensed or released before you publish — checking a box here does not create permission. Keep copies of licenses and guest releases, credit music as required, and confirm your hosting platform's content and advertising policies. If you use AI-generated content or music, disclose it where your distributor requires it. Set who may move an episode to "Ready to publish" and require a final quality-check listen before release.

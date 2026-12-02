@@ -1,49 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: idta_form_template
+    title: Training Enrollment and Declaration Form
     pages:
     - id: 1
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: name
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter your full name as it should appear on the enrollment record
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: For enrollment confirmation and course updates
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: description
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you about scheduling
       type: text
       options: []
       required: false
     - id: 4
-      name: color_scheme
-      label: color_scheme
-      hint: null
+      name: program_name
+      label: Program or Course Name
+      hint: E.g., IDTA Dance Certification, Instructor Training, Workshop Series
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: enrollment_level
+      label: Enrollment Level
+      hint: Choose the level you are enrolling in
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 5
-      name: heading
-      label: heading
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Instructor Certification
+      - Other
+      required: true
     - id: 6
-      name: declaration_of_accuracy
-      label: declaration_of_accuracy
-      hint: null
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: When you would like to begin
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: experience_summary
+      label: Relevant Experience Summary
+      hint: Briefly describe your background relevant to this program (2-3 sentences)
       type: text
       options: []
       required: false
+    - id: 8
+      name: declaration_of_accuracy
+      label: I Declare the Information Provided Is Accurate and Complete
+      hint: You must confirm to submit your enrollment
+      type: select_one
+      options:
+      - Yes, I declare the information is accurate
+      required: true

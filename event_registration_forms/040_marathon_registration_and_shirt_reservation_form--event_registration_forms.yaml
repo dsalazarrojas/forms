@@ -1,156 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: marathon-registration-and-shirt-reservation-form
+    title: Marathon Registration and Shirt Reservation Form
     pages:
     - id: 1
-      name: first_name
-      label: first_name
-      hint: null
-      type: text
+      name: form_intro
+      label: Marathon Registration
+      hint: Register a participant for the marathon event and reserve their race shirt. Have your details ready — the form takes a few minutes to complete.
+      type: note
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: last_name
-      hint: null
+      name: first_name
+      label: First name
+      hint: The participant's first name, as it should appear on their race number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: last_name
+      label: Last name
+      hint: The participant's last name, as it should appear on their race number.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email address
+      hint: Where race confirmation, updates, and results will be sent, for example runner@example.com.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: participant_name
-      label: participant_name
-      hint: null
+      name: phone
+      label: Phone number
+      hint: A number where event staff can reach you on race day, for example 1 555 123 4567.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: shirt_size
-      label: shirt_size
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: date_of_birth
+      label: Date of birth
+      hint: The participant's date of birth in YYYY-MM-DD format, used to assign the correct age category.
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: gender
-      label: gender
-      hint: null
+      name: race_category
+      label: Race category
+      hint: Which event the participant is entering.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 5K
+      - 10K
+      - Half marathon
+      - Full marathon
+      required: true
     - id: 8
-      name: shirt_color
-      label: shirt_color
-      hint: null
-      type: select_multiple
+      name: shirt_size
+      label: Shirt size
+      hint: The race shirt size reserved for the participant.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - XS
+      - S
+      - M
+      - L
+      - XL
+      - XXL
+      required: true
     - id: 9
-      name: age
-      label: age
-      hint: null
-      type: number
-      options: []
+      name: shirt_style
+      label: Shirt style
+      hint: Choose the shirt cut, if the event offers both fits.
+      type: select_one
+      options:
+      - Unisex
+      - Women's fit
+      - Not sure
       required: false
     - id: 10
-      name: t_shirt_size
-      label: t-shirt_size
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: t_shirt_color
-      label: t-shirt_color
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: t_shirt_design
-      label: t-shirt_design
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: participant_name
-      label: participant_name
-      hint: null
+      name: emergency_contact_name
+      label: Emergency contact name
+      hint: Full name of the person to contact if something happens during the event.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: participant_age
-      label: participant_age
-      hint: null
-      type: number
+      required: true
+    - id: 11
+      name: emergency_contact_phone
+      label: Emergency contact phone
+      hint: A working phone number for the emergency contact, for example 1 555 987 6543.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: participant_gender
-      label: participant_gender
-      hint: null
+      required: true
+    - id: 12
+      name: emergency_contact_relationship
+      label: Relationship to participant
+      hint: How the emergency contact is related to the participant.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Spouse or partner
+      - Parent
+      - Sibling
+      - Friend
+      - Other
       required: false
-    - id: 16
-      name: shirt_type
-      label: shirt_type
-      hint: null
+    - id: 13
+      name: dietary_requirements
+      label: Dietary requirements
+      hint: Select any dietary needs for the post-race meal or aid stations, if the event provides them.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Halal
+      - Kosher
+      - No special requirements
+      - Other
       required: false
-    - id: 17
-      name: participant_diet
-      label: participant_diet
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: participant_occupation
-      label: participant_occupation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: emergency_contact_name
-      label: emergency_contact_name
-      hint: Please enter the emergency contact's name
+    - id: 14
+      name: comments
+      label: Comments
+      hint: Anything the organizers should know, such as medical notes for race staff or logistics questions.
       type: text
       options: []
       required: false

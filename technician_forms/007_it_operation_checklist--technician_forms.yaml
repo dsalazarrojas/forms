@@ -1,224 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: it_operation_checklist
+    title: IT Operation Checklist
     pages:
     - id: 1
-      name: check_status
-      label: check_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: technician_name
+      label: Your Name
+      hint: Enter the name of the technician performing this check.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: power_on_off
-      label: power_on_off
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: check_date
+      label: Date of Check
+      hint: Select the date this check is being performed.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: network_connections
-      label: network_connections
-      hint: null
-      type: number
+      name: system_hostname
+      label: System or Server Name
+      hint: Enter the hostname or IP address of the machine you are checking.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: ram_usage
-      label: ram_usage
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: cpu_usage
-      label: cpu_usage
-      hint: null
+      name: system_status
+      label: System Status
+      hint: Select Operational if the system is running normally, Degraded if performance or features are impaired, or Down if it is unavailable.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: disk_space
-      label: disk_space
-      hint: null
-      type: select_multiple
+      - Operational
+      - Degraded
+      - Down
+      required: true
+    - id: 5
+      name: power_state
+      label: Power State
+      hint: Confirm whether the machine is currently powered on. Select Unknown if you cannot confirm.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Powered On
+      - Powered Off
+      - Unknown
+      required: true
+    - id: 6
+      name: cpu_usage
+      label: CPU Usage (%)
+      hint: Enter the current CPU usage as a percentage between 0 and 100.
+      type: number
+      options: []
+      required: true
     - id: 7
+      name: ram_usage
+      label: RAM Usage (%)
+      hint: Enter the current memory usage as a percentage between 0 and 100.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: free_disk_space
+      label: Free Disk Space (GB)
+      hint: Enter the amount of free space remaining on the system drive, in gigabytes.
+      type: number
+      options: []
+      required: true
+    - id: 9
       name: system_time
-      label: system_time
-      hint: null
+      label: System Time
+      hint: Enter the current system time. This helps verify that the machine clock is correctly synchronized.
       type: time
       options: []
       required: false
-    - id: 8
-      name: operating_system
-      label: operating_system
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 9
-      name: installed_apps
-      label: installed_apps
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 10
-      name: user_accounts
-      label: user_accounts
-      hint: null
-      type: select_multiple
+      name: operating_system
+      label: Operating System
+      hint: Select the operating system installed on this machine.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Windows
+      - Linux
+      - macOS
+      - Other
+      required: true
     - id: 11
-      name: system_updates
-      label: system_updates
-      hint: null
+      name: network_status
+      label: Network Connectivity
+      hint: Select Connected if the machine can reach the network, Degraded if traffic is slow or partial, or Disconnected if it cannot connect.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Connected
+      - Degraded
+      - Disconnected
+      required: true
     - id: 12
-      name: network_speed
-      label: network_speed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: network_protocols
-      label: network_protocols
-      hint: null
+      name: firewall_status
+      label: Firewall Status
+      hint: Confirm whether the firewall is active on this machine.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: network_interfaces
-      label: network_interfaces
-      hint: null
+      - Enabled
+      - Disabled
+      required: true
+    - id: 13
+      name: pending_updates
+      label: Pending Updates
+      hint: Select all types of pending system updates. Choose None only if the system is fully up to date.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Security
+      - Feature
+      - Driver
+      - None
+      required: true
+    - id: 14
+      name: backup_status
+      label: Backup Status
+      hint: Select Up to Date if the latest backup completed successfully, Overdue if it is late, or No Backup Configured if none exists.
+      type: select_one
+      options:
+      - Up to Date
+      - Overdue
+      - No Backup Configured
+      required: true
     - id: 15
-      name: network_adapters
-      label: network_adapters
-      hint: null
-      type: select_multiple
+      name: recent_reboot
+      label: Rebooted in the Last 7 Days
+      hint: Select Yes if this machine has been rebooted within the last seven days, otherwise select No.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 16
-      name: network_address
-      label: network_address
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: server_status
-      label: server_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 18
-      name: system_status
-      label: system_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 19
-      name: system_uptime
-      label: system_uptime
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: system_reboot
-      label: system_reboot
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: user_login
-      label: user_login
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: network_firewall
-      label: network_firewall
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: system_patches
-      label: system_patches
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: system_backups
-      label: system_backups
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: system_patches
-      label: system_patches
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any observations, error messages, or recommended follow-up actions for the next technician.
+      type: text
+      options: []
       required: false

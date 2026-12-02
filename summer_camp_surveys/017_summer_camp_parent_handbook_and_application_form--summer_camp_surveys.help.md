@@ -1,43 +1,89 @@
-# summer_camp_parent_handbook_and_application_form - Help Guide
-## Purpose
-## How To Complete This Form
-## Field-by-Field Explanation
-## Tips
+# Summer Camp Parent Handbook and Application Form - Help Guide
 
 ## Purpose
-This form is for parents and guardians of children attending a summer camp.
+
+This form registers a child for summer camp and collects everything the camp staff need to care for them: parent and camper details, the session being attended, medical and allergy information, emergency contacts, and signed consent for photos and pickup. It is filled out by a parent or legal guardian, not by the child. The information collected goes directly into the camp's records and is used by counselors, the kitchen, and the health office during the session.
 
 ## How To Complete This Form
-- Please fill out the form completely and accurately, providing the required information.
-- Review each field carefully to ensure you are providing the correct information.
+
+1. Fill out every required field. Medical and allergy information is read by the health office and kitchen staff, so be complete even if the answer is "None."
+2. Choose the session your child will attend before submitting, since sessions may have separate registration lists and capacity limits.
+3. Name an emergency contact who can actually be reached during camp hours, and confirm they know they are listed.
+4. Have the parent or guardian read the camp handbook, then sign and date the form.
 
 ## Field-by-Field Explanation
-### Camp Info
-* **Camp Info (1)**: 
-	+ Enter the name of the camp your child will be attending.
-* **Contact Info (2)**: 
-	+ Enter your personal contact details (name, email, phone number) so we can reach out to you with updates and important information.
-* **Medical Info (3)**: 
-	+ Provide any relevant medical information or allergies we should be aware of.
-* **Emergency Contact (4)**: 
-	+ Enter the name and contact information of an emergency contact person we can reach out to in case of an emergency.
-* **Emergency Contact Info (5)**: 
-	+ Provide more detailed contact information for the emergency contact person, including their phone number and relationship to your child.
-* **Camp Details (6)**: 
-	+ Enter any additional details about the camp your child will be attending, such as the address or any other relevant information.
-* **Camp Location (7)**: 
-	+ Enter the location of the summer camp your child will be attending.
-* **Dates Attending (8)**: 
-	+ Enter the dates your child will be attending the summer camp.
-* **Dates Info (9)**: 
-	+ Enter any additional information about the dates of attendance.
-* **Camper Info (10)**: 
-	+ Enter your child's name, age, and any other relevant information about them.
-* **Medical Info (11)**: 
-	+ Enter any medical information or allergies your child has.
-* **Emergency Contact Info (12)**: 
-	+ Enter any additional information about the emergency contact person, such as their relationship to your child.
+
+### Parent or Guardian Contact
+
+**Parent or Guardian Full Name** (text, required)
+Enter the name of the parent or guardian completing this application.
+
+**Parent or Guardian Email** (email, required)
+Enter the email address where the camp can send updates and confirmations.
+
+**Parent or Guardian Phone** (text, required)
+Enter the best phone number to reach you during camp hours.
+
+### Camper Details
+
+**Camper Full Name** (text, required)
+Enter the full name of the child who will attend camp.
+
+**Camper Age** (number, required)
+Enter the camper's age at the time camp begins.
+
+**Camp Session** (select_one, required)
+Select which session your child will attend.
+
+**Camp Location** (text, optional)
+Enter the camp site or campus your child will attend, if the camp has more than one location.
+
+### Health and Dietary Information
+
+**Allergies** (text, required)
+List any food, insect, medication, or other allergies camp staff must know about, or enter "None."
+
+**Medical Conditions and Medications** (text, required)
+List any medical conditions, such as asthma, diabetes, or seizures, and any medications the camper takes during camp hours.
+
+**Dietary Restrictions** (text, optional)
+Enter any dietary restrictions or preferences beyond allergies that the kitchen should accommodate.
+
+### Emergency and Safety Information
+
+**Emergency Contact Name** (text, required)
+Enter the full name of a person to contact if camp staff cannot reach you.
+
+**Emergency Contact Phone** (text, required)
+Enter a phone number where the emergency contact can be reached during camp hours.
+
+**Relationship to Camper** (text, required)
+Describe how the emergency contact is related to the camper, for example grandparent or aunt.
+
+**Photo and Video Release** (select_one, required)
+Select "Yes" to allow the camp to use photos or video of your child in camp materials and social media.
+
+**Authorized Pickup Contacts** (text, optional)
+List any other adults you authorize to pick up your child, other than yourself.
+
+### Sign and Submit
+
+**Parent or Guardian Signature** (text, required)
+Sign to confirm the information is accurate and that you have read the camp handbook.
+
+**Date Signed** (date, required)
+Enter today's date.
+
+## Before Publishing
+
+- This application captures medical and allergy details about a child, so your camp's health office must receive these answers before the first day of the session — do not publish the form without a process for reviewing them on arrival day.
+- The photo and video release asks for a parent's consent separately from registration. Confirm the wording matches your camp's actual media policy, and keep it as an opt-in rather than assuming consent.
+- Verify that your authorized-pickup process (ID checks at sign-out) matches the "Authorized Pickup Contacts" field, or staff may accept names that were never verified.
+- Confirm the form's consent language aligns with your state's rules on camp health records and emergency medical treatment authorization for minors, and keep the completed forms for the record-keeping window your state requires.
+- Review allergy and medical questions once a year before the season — health information changes fast for children, and stale details are worse than a blank form.
 
 ## Tips
-- Please double-check the information you enter for accuracy.
-- If you have any questions or concerns about the form, contact us at [form@gic.mx](mailto:form@gic.mx).
+
+- Submit one form per camper, even for siblings, so each child's medical record stays separate.
+- Check your email after submitting — the camp usually sends a confirmation with any remaining forms to complete.
+- Keep a copy of your answers for your own records, especially the medical and emergency contact sections.

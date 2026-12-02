@@ -1,127 +1,155 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: prophets
+    title: Purchasing Department Material Requisition Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
+      name: requisition_details_section
+      label: Requisition Details
+      hint: Tell us who is requesting the materials and where they are needed.
       type: note
       options: []
       required: false
     - id: 2
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: requisition_date
+      label: Requisition Date
+      hint: Select the date you are submitting the request.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: location
-      label: Location
-      hint: null
+      name: requisition_number
+      label: Requisition Number
+      hint: Optional. Enter your internal requisition number if one has been assigned.
       type: text
       options: []
       required: false
     - id: 4
-      name: equipment_description
-      label: Equipment Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: department
       label: Department
-      hint: null
+      hint: Enter the department that needs the materials.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: location
+      label: Delivery Location
+      hint: Enter where the materials should be delivered or used.
+      type: text
+      options: []
+      required: true
     - id: 6
       name: requisitioner
       label: Requisitioner
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: Enter the name of the person requesting the materials.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: department_head
-      label: Department Head
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: material_details_section
+      label: Material Details
+      hint: Describe the materials you need and the estimated quantities and costs.
+      type: note
+      options: []
       required: false
     - id: 8
       name: material_type
       label: Material Type
-      hint: null
+      hint: Select the category that best fits the materials you need.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Office Supplies
+      - Equipment
+      - Raw Materials
+      - Maintenance and Repair Items
+      - IT and Software
+      - Other
+      required: true
     - id: 9
       name: material_description
       label: Material Description
-      hint: null
+      hint: Describe the specific materials, including brand, model, or part number if known.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: quantity
       label: Quantity
-      hint: null
+      hint: Enter the number of units needed.
       type: number
       options: []
-      required: false
+      required: true
     - id: 11
       name: unit_price
-      label: Unit Price
-      hint: null
+      label: Estimated Unit Price
+      hint: Optional. Enter the estimated price per unit if you know it.
       type: number
       options: []
       required: false
     - id: 12
       name: total_cost
-      label: Total Cost
-      hint: null
+      label: Estimated Total Cost
+      hint: Optional. Enter the estimated total cost of the request.
       type: number
       options: []
       required: false
     - id: 13
-      name: requisition_date
-      label: Requisition Date
-      hint: null
+      name: required_by_date
+      label: Required By Date
+      hint: Optional. Select the date the materials are needed by.
       type: date
       options: []
       required: false
     - id: 14
-      name: approved_by
-      label: Approved By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: approval_section
+      label: Approval
+      hint: This section records who reviews and approves the request.
+      type: note
+      options: []
       required: false
     - id: 15
-      name: comments
-      label: Comments
-      hint: null
+      name: department_head
+      label: Department Head
+      hint: Enter the name of the department head responsible for this request.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: approved_by
+      label: Approved By
+      hint: Optional. For the approver to enter their name after the request is reviewed.
       type: text
       options: []
       required: false
-    - id: 16
-      name: attachment
-      label: Attachment
-      hint: null
+    - id: 17
+      name: approval_date
+      label: Approval Date
+      hint: Optional. Select the date the request was approved.
+      type: date
+      options: []
+      required: false
+    - id: 18
+      name: comments
+      label: Comments
+      hint: Optional. Add any notes about the request for the purchasing team.
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: supporting_documents
+      label: Supporting Documents
+      hint: Optional. List any documents you will provide, such as quotes or specifications.
       type: text
       options: []
       required: false

@@ -4,81 +4,140 @@ inputSchema:
     title: High School Scholarship Application Form
     pages:
     - id: 1
-      name: personal_details
-      label: personal_details
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: Your full legal name as it appears on your school records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: academic_achievements
-      label: academic_achievements
-      hint: null
+      name: student_email
+      label: Student Email
+      hint: Where the scholarship committee will send decisions and updates.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: grade_level
+      label: Grade Level
+      hint: Select your current grade level.
       type: select_one
       options:
       - 9th
       - 10th
       - 11th
       - 12th
-      required: false
-    - id: 3
-      name: extracurricular_activities
-      label: extracurricular_activities
-      hint: null
-      type: select_multiple
-      options:
-      - Band
-      - Debate Team
-      - Football
-      - Volleyball
-      required: false
+      required: true
     - id: 4
-      name: community_service
-      label: community_service
-      hint: null
-      type: number
+      name: school_name
+      label: School Name
+      hint: The name of the high school you currently attend.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: phone_number
+      label: Phone Number
+      hint: A phone number where the committee can reach you. Optional.
+      type: text
       options: []
       required: false
-    - id: 5
-      name: community_service
-      label: community_service
-      hint: null
-      type: select_multiple
-      options:
-      - Volunteer
-      - Tutoring
-      - Mentoring
-      required: false
     - id: 6
-      name: awards
-      label: awards
-      hint: null
+      name: intended_major
+      label: Intended Field of Study
+      hint: What you plan to study in college, if you have decided. Optional.
       type: text
       options: []
       required: false
     - id: 7
-      name: awards
-      label: awards
-      hint: null
-      type: select_one
-      options:
-      - National Honor Society
-      - School President
-      required: false
-    - id: 8
-      name: financial_need
-      label: financial_need
-      hint: null
+      name: gpa
+      label: Grade Point Average (GPA)
+      hint: Your cumulative GPA, if you know it. Optional.
       type: number
       options: []
       required: false
+    - id: 8
+      name: extracurricular_activities
+      label: Extracurricular Activities
+      hint: Select the activities you are involved in at school or in your community.
+      type: select_multiple
+      options:
+      - Band or music
+      - Debate team
+      - Football
+      - Volleyball
+      - Student council
+      - Art or drama club
+      - Robotics
+      - Theater
+      required: false
     - id: 9
-      name: references
-      label: references
-      hint: null
+      name: community_service_hours
+      label: Community Service Hours
+      hint: Approximate number of community service hours you have completed. Optional.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: community_service_activities
+      label: Community Service Activities
+      hint: Select the types of community service you have done.
+      type: select_multiple
+      options:
+      - Volunteering
+      - Tutoring
+      - Mentoring
+      - Fundraising
+      - Other
+      required: false
+    - id: 11
+      name: awards
+      label: Awards and Honors
+      hint: List any awards, honors, or recognitions you have received. Optional.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: personal_statement
+      label: Personal Statement
+      hint: Tell the committee about your goals, challenges, and why you are a good fit for this scholarship.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: reference_name
+      label: Reference Name
+      hint: Name of a teacher, counselor, or other adult who can speak to your character. Optional.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: reference_email
+      label: Reference Email
+      hint: Email of the person you listed as a reference. Optional.
+      type: email
+      options: []
+      required: false
+    - id: 15
+      name: reference_relationship
+      label: Reference Relationship
+      hint: Select how you know the person you listed as a reference.
       type: select_one
       options:
-      - Parent 1
-      - Parent 2
-      - Parent 3
+      - Teacher
+      - School counselor
+      - Coach
+      - Employer
+      - Community leader
+      required: false
+    - id: 16
+      name: family_income
+      label: Estimated Family Income
+      hint: Optional. Used only to assess financial need for the scholarship.
+      type: select_one
+      options:
+      - Low income
+      - Middle income
+      - Upper income
+      - Prefer not to say
       required: false

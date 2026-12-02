@@ -1,51 +1,28 @@
-# retro-sports-shirts-order-form - Help Guide
+# Retro Sports Shirts Order Form - Help Guide
+
 ## Purpose
-This form is used to order retro sports shirts. It is divided into several fields that ask for necessary information to process your order. Please fill out the form carefully to ensure your order is processed correctly.
+This form takes orders for retro sports shirt designs, capturing buyer contact, shipping, design choice, size, quantity, and payment preference. It is used by customers ordering shirts and by the shop team picking, packing, and charging orders.
 
 ## How To Complete This Form
-To complete this form, simply fill out the fields on each page as prompted. You will have the option to move on to the next page once you have completed all required fields on the current page.
+1. Enter your full name, email, and shipping address.
+2. Select the retro design and your size from the size chart.
+3. Enter quantity and choose a payment method.
+4. Add any gift or delivery notes, then confirm details before submitting.
 
 ## Field-by-Field Explanation
-### Customer Name
-* **Customer Name**: This is the field to enter your name as it appears on your identification.
-*   Required: No, but recommended for order fulfillment.
-*   Type: Text
+* **Customer Full Name** (`customer_name`, text, required): Name on the order.
+* **Email Address** (`customer_email`, email, required): For confirmation and tracking updates.
+* **Phone Number** (`phone`, text, optional): For delivery questions if needed.
+* **Shipping Address** (`shipping_address`, text, required): Complete delivery address.
+* **Shirt Design** (`shirt_design`, select_one, required): Vintage design you want.
+* **Shirt Size** (`shirt_size`, select_one, required): Use the published measurements.
+* **Quantity** (`quantity`, number, required): Number of shirts in this design and size.
+* **Payment Method** (`payment_method`, select_one, required): Select one method; you will be directed to payment processing.
+* **Order Notes** (`order_notes`, text, optional): Gift or delivery instructions.
 
-### Shipping Address
-* **Shipping Address**: This is the field to enter your shipping address, where your order will be delivered.
-*   Required: No, but recommended for order fulfillment.
-*   Type: Text
-
-### Shirt Size
-* **Shirt Size**: Choose the size of the shirt you want to order. Options are small, large, and medium.
-*   Required: Yes
-*   Type: Select One
-
-### Order Date
-* **Order Date**: This is the date you would like to have your order fulfilled by.
-*   Required: No
-*   Type: Date
-
-### Payment Method
-* **Payment Method**: Choose how you would like to pay for your order. Options are Credit card, PayPal, and Bank transfer.
-*   Required: Yes
-*   Type: Select Multiple
-
-### Email
-* **Email**: Enter your email address so we can contact you about your order.
-*   Required: No
-*   Type: Email
-
-### Phone
-* **Phone**: Enter your phone number so we can contact you about your order.
-*   Required: No
-*   Type: Text
-
-### Order Note
-* **Order Note**: This is a field for any additional notes or messages about your order.
-*   Required: No
-*   Type: Note
+## Before publishing
+Link design names and availability to your real inventory and ensure size charts are accurate. The form collects payment preference but does not itself process a charge — wire it to your payment gateway. Confirm shipping rates, taxes, and return policy are current for each destination before going live.
 
 ## Tips
-* If you are unsure about any field, try to fill it out as accurately as possible.
-* If you have any questions or need further assistance, contact us directly.
+* Order a size up if you are between sizes on vintage cuts.
+* Place separate line items as separate submissions if you want multiple designs or sizes.

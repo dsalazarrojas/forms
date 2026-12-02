@@ -1,35 +1,28 @@
-# Preschool Package Registration Form - Help Guide
+# Preschool Program Registration Form - Help Guide
+
 ## Purpose
-This form is used to register a student for a preschool package, capturing essential details about the student and their parent.
+
+This form registers a child for a preschool package and collects the family and program details needed to confirm eligibility and placement. It is used by parents or guardians to apply for a specific package and by admissions staff to verify age, contact the family, and plan classroom assignments.
 
 ## How To Complete This Form
-- Fill out each field carefully and accurately.
-- Provide the required information for each field.
-- Double-check your answers before submitting the form.
+
+Have your child's birth date and your contact details ready before you begin. Enter names exactly as they appear on official records, select the package you want, and list any medical information the school needs for daily care. Provide at least one emergency contact other than yourself and review all entries before submitting.
 
 ## Field-by-Field Explanation
-- **Parent Name** (`parent_name`, `text`, required/optional): Enter the parent's full name.
-- **Contact Number** (`contact_number`, `text`, required/optional): Enter the parent's contact number.
-- **Session Type** (`session_type`, `select_one`, required/optional): Select the type of session the student will attend (Session A, Session B, or Session C).
-- **Session Date** (`session_date`, `date`, required/optional): Enter the date of the session.
-- **Session Time** (`session_time`, `time`, required/optional): Enter the time of the session.
-- **Student Name** (`student_name`, `text`, required/optional): Enter the student's full name.
-- **Parent Email** (`parent_email`, `email`, required/optional): Enter the parent's email address.
-- **Parent Number** (`parent_number`, `text`, required/optional): Enter any additional parent number or identifier.
-- **Student DOB** (`student_dob`, `date`, required/optional): Enter the student's date of birth.
-- **Channel Finding** (`channel_finding`, `text`, required/optional): Describe how the parent found out about the preschool package.
-- **Student Name** (`student_name`, `text`, required/optional): Enter the student's full name (second entry for confirmation).
-- **Preferred Channel** (`preferred_channel`, `select_multiple`, required/optional): Select the preferred channels for communication (Parent Portal, Parent App, Website, Social Media, or Other).
-- **Student Gender** (`student_gender`, `text`, required/optional): Enter the student's gender.
-- **Student Age** (`student_age`, `number`, required/optional): Enter the student's age.
-- **Student School** (`student_school`, `text`, required/optional): Enter the student's school.
-- **Student Class** (`student_class`, `text`, required/optional): Enter the student's class.
-- **Student Grade** (`student_grade`, `text`, required/optional): Enter the student's grade.
-- **Student Section** (`student_section`, `text`, required/optional): Enter the student's section.
-- **Student Image** (`student_image`, `text`, required/optional): Upload or enter the student's image URL.
-- **Student Image URL** (`student_image_url`, `text`, required/optional): Enter the student's image URL.
-- **Parent Image** (`parent_image`, `text`, required/optional): Upload or enter the parent's image URL.
-- **Parent Image URL** (`parent_image_url`, `text`, required/optional): Enter the parent's image URL.
-- **Channel Finding** (`channel_finding`, `text`, required/optional): Describe how the parent found out about the preschool package.
-- **Preferred Session** (`preferred_session`, `text`, required/optional): Enter the preferred session for the student.
-- **Notes** (`notes`, `note`, required/optional): Enter any additional notes or comments for the student's registration.
+
+- **Parent or Guardian Full Name** (`parent_name`, text, required): Primary contact responsible for enrollment and billing.
+- **Parent Email Address** (`parent_email`, email, required): Where confirmations, invoices, and school communications will be sent.
+- **Parent Phone Number** (`parent_phone`, text, required): Best number to reach you during school hours.
+- **Child Full Name** (`student_name`, text, required): Child's legal name for enrollment records.
+- **Child Date of Birth** (`student_dob`, date, required): Used to check age cutoffs for the selected package.
+- **Child Age on Start Date** (`student_age`, text, optional): Helpful for classroom grouping if the birthday is close to a cutoff.
+- **Preschool Package** (`package_selection`, select_one, required): The enrollment option you prefer. Staff will confirm availability.
+- **Session Preference** (`session_preference`, text, optional): Desired start term or date, such as "August 2026" or "Mid-year January."
+- **Allergies and Medical Notes** (`allergies_medical`, text, optional): Health information relevant to classroom safety and meals. Write "none" if there are none.
+- **Emergency Contact (Other Than Parent)** (`emergency_contact`, text, required): A backup person the school can call if you are unreachable.
+- **Authorized Pickup Persons** (`pickup_authorization`, text, optional): People you authorize to collect your child. Update this with the school office if it changes.
+- **How Did You Hear About Us?** (`how_heard`, text, optional): Helps the school understand outreach, and does not affect admission.
+
+## Before Publishing
+
+This form collects children's personal data, which is sensitive and subject to privacy regulations (such as FERPA, COPPA, or local equivalents). Before publishing, add your privacy notice, data-retention and deletion schedule, and consent language, limit access to enrolled staff only, and remove any field you do not actually use. Confirm age cutoffs and package availability match your current catalog, and connect the form to a secure enrollment workflow rather than storing data in an open spreadsheet.

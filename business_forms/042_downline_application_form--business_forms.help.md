@@ -1,34 +1,38 @@
-# downline_application_form - Help Guide
+# Downline Distributor Application Form - Help Guide
 
 ## Purpose
-The downline application form is a tool used to gather information from individuals or organizations interested in becoming downliners, or those who sell products or services directly under the company.
+
+This form collects applications from individuals who want to join a direct-sales or network-marketing organization as a downline distributor. It is completed by prospective distributors and gathers contact details, sponsor information, business interests, and background so the sponsoring organization can review and decide whether to approve the application. Use it when someone is referred by an existing distributor or finds the opportunity directly and wants to enroll.
 
 ## How To Complete This Form
-1. Fill out all required fields. Required fields are marked with an asterisk (\*) and are crucial for processing your application.
-2. Enter your first name in the First Name field. This will be used for identification purposes.
-3. Enter your last name in the Last Name field. This will be used for identification purposes.
-4. Enter your email address in the Email field. This will be used for communication and correspondence.
-5. Enter your phone number in the Phone field. This will be used for communication and contact purposes.
-6. Select one of the available options in the Business Type field: Service, Product, or Other. This will categorize your business under the company.
-7. Enter a brief description of your business in the Business Details field. This will help the company understand your business better.
-8. Enter your business contact address in the Contact Address field. This will be used for communication and correspondence.
-9. Enter your business name in the Business Name field. This will be used for identification purposes.
+
+1. Enter your first and last name, email address, and phone number so the organization can verify your identity and contact you.
+2. If you were referred by an existing distributor, enter their name and distributor ID in the sponsor fields. If no one referred you, leave those fields blank.
+3. Choose the business interest that best matches what you plan to do — product sales, service referrals, team building, or another focus.
+4. Write a brief background statement describing your experience and why you want to join.
+5. Enter your registered business name only if you operate under one; otherwise leave it blank.
+6. Provide your full mailing address for shipping and account correspondence.
+7. Read the distributor terms carefully and select your agreement choice before submitting.
 
 ## Field-by-Field Explanation
-- **First Name** (Text, *): Enter your first name here.
-- **Last Name** (Text, *): Enter your last name here.
-- **Email** (Email, *): Enter your valid email address for communication.
-- **Phone** (Text, *): Enter your phone number for contact purposes.
-- **Business Type** (Select One, *): Choose a category for your business: Service, Product, or Other.
-- **Business Details** (Text, *): Enter a brief description of your business.
-- **Contact Address** (Text, *): Enter your business contact address.
-- **Business Name** (Text, *): Enter your business name for identification purposes.
 
-## Tips
-- Ensure all fields are filled out to avoid delays in processing your application.
-- Please ensure that the email address you provide is valid and active.
-- If you have any issues or concerns, please contact the company for assistance.
+* **First Name**: Enter your first name as it appears on your government-issued ID.
+* **Last Name**: Enter your last name as it appears on your government-issued ID.
+* **Email Address**: Enter your primary email address for application updates and account correspondence.
+* **Phone Number**: Enter your mobile or daytime phone number including area code.
+* **Sponsor or Upline Name**: Enter the name of the person who referred you, if applicable. Leave this blank if you were not referred.
+* **Sponsor ID**: Enter your sponsor's distributor ID if you have it. Leave blank if you do not know it.
+* **Business Interest**: Choose the area that best describes your planned focus — Product Sales, Service Referrals, Recruiting and Team Building, or Other.
+* **Tell Us About Your Background**: Briefly describe your relevant experience, skills, or motivation for joining. Two to four sentences is enough.
+* **Business Name**: If you operate under a registered business name, enter it here. Otherwise leave it blank.
+* **Mailing Address**: Enter your full mailing address for account and shipping correspondence.
+* **Agreement to Terms**: Confirm that you have read the distributor agreement and understand this application does not guarantee acceptance.
 
-Please note that the asterisk (*) indicates a required field. 
+## Before publishing
 
-This help guide is designed to be easy to follow and understand, and it should be easy to complete the form. If you have any questions or concerns, please don't hesitate to contact the company.
+- **Describe the program honestly and link the real terms.** Replace any generic "distributor terms" reference with your actual compensation plan, enrollment fee (or confirm there is none), renewal requirements, and refund or cancellation policy. Include a direct link to the official distributor agreement on your site.
+- **No income or success claims.** This form must not promise earnings, rank advancement, or business success. If you display testimonials or income examples elsewhere, they must be typical and substantiated, and this form itself should not imply that joining guarantees any outcome. Do not use it to imply regulatory approval of the business model.
+- **Sponsor verification:** Decide whether sponsor IDs will be validated at submission or during manual review, and how unreferred applicants (no sponsor) are assigned. Configure that logic before the form goes live.
+- **Tax and eligibility data:** Check whether you need to collect a tax ID, date of birth, or age confirmation for distributor eligibility in your jurisdiction. If so, add those fields intentionally and explain why you need them — do not collect sensitive IDs you will not use.
+- **Privacy and retention:** This form collects contact and business-interest data. Explain how you will use it, how long you will keep it, and how applicants can request deletion, consistent with your privacy policy.
+

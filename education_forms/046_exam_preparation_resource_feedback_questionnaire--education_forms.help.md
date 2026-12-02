@@ -1,38 +1,13 @@
-# exam_preparation_resource_feedback_questionnaire - Help Guide
+# Exam Preparation Resource Feedback Questionnaire
+
 ## Purpose
-The purpose of this form is to gather feedback from students on the resources and materials provided for an exam preparation course. Your input will help improve the course resources and provide a more effective learning experience for future students.
 
-## How To Complete This Form
-- Ensure you are a student of the institution before submitting feedback.
-- Select the correct role for your position at the educational institution in the "What is your role at the educational institution?" field.
-- Choose all relevant study materials from the list in the "What study materials have you used for this course?" field.
-- For the "How useful were the resources provided?" field, enter a number between 0 and 5, where 0 is very dissatisfied and 5 is very satisfied.
-- For the "On a scale of 0-5, how satisfied are you with the resources provided?" field, enter a number between 0 and 5.
-- Enter any additional feedback you may have for the educators in the "Do you have any additional feedback for the educators?" field.
-- Enter your email address in the "Email" field, if you would like to be contacted for further questions or discussions.
-- Enter your phone number in the "Phone" field, if you would like to be contacted via phone.
-- Enter the date you submitted the form in the "Date" field.
-- Enter the time you submitted the form in the "Time" field.
-- Enter any additional comments or suggestions in the "Additional comments or suggestions" field.
+This questionnaire collects feedback from students and staff on the resources and materials provided for an exam preparation course. The results help educators see which study materials students actually use, how useful those materials are, and what is missing. Course coordinators review the responses to improve the resources for future exam cycles.
 
-## Field-by-Field Explanation
-- **What is your role at the educational institution?** (`role 1`, `role 2`, `role 3`, required: false): Select the correct role that you hold at the educational institution from the list.
-  - This field helps us understand your perspective and position within the institution.
-- **What study materials have you used for this course?** (`study material 1`, `study material 2`, `study material 3`, required: false): Select all relevant study materials from the list.
-  - This field helps us understand what resources you used for the course.
-- **How useful were the resources provided?** (`number`, required: false): On a scale of 0-5, rate how useful you found the resources provided.
-  - This field helps us understand your satisfaction with the resources.
-- **On a scale of 0-5, how satisfied are you with the resources provided?** (`number`, required: false): On a scale of 0-5, rate your satisfaction with the resources provided.
-  - This field helps us understand your satisfaction with the resources.
-- **Do you have any additional feedback for the educators?** (`note`, required: false): Enter any additional feedback or suggestions you may have for the educators.
-  - This field is open for you to provide any comments or suggestions.
-- **Email** (`email`, required: false): Enter your email address if you would like to be contacted for further questions or discussions.
-  - This field is optional, but it helps us reach out to you if needed.
-- **Phone** (`text`, required: false): Enter your phone number if you would like to be contacted via phone.
-  - This field is optional, but it helps us reach out to you if needed.
-- **Date** (`date`, required: false): Enter the date you submitted the form.
-  - This field helps us track when you submitted the form.
-- **Time** (`time`, required: false): Enter the time you submitted the form.
-  - This field helps us track when you submitted the form.
-- **Additional comments or suggestions** (`text`, required: false): Enter any additional comments or suggestions you may have.
-  - This field is open for you to provide any additional comments or suggestions.
+## How to fill it out
+
+Start by selecting your role so the review team understands whose perspective the feedback comes from. Name the course or exam the feedback refers to, then select every study material you actually used while preparing. Rate how useful the resources were and their overall quality using the 0–5 scale, where 5 is the most positive. If you were missing something that would have helped, mention it in the relevant field. Optional feedback for the educators and an email address for follow-up can be added at the end — the email field is only needed if you want to be contacted.
+
+## Before publishing
+
+Confirm the study material options match the resources your course actually provides, and update them whenever new materials are added. Decide whether this feedback should be anonymous; if so, remove or mark the email field as strictly optional and let students know no identifying data is required. Route completed submissions to the person responsible for course resources so the feedback is actually reviewed. If you change the rating scale, update the hint text and any reporting so the scores remain consistent.

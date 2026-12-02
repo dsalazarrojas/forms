@@ -1,42 +1,45 @@
-<thinking>
-This form is designed to record the transfer of wildlife eggs from one location to another. The purpose of this form is to gather information about the egg transfer process, including the conservation location, egg weight, transfer date, and other relevant details. Before starting the form, please note that you should only submit information for a single egg transfer record at a time.
+# Wildlife Egg Transfer Record Form - Help Guide
+## Purpose
 
-To fill out this form, follow these steps:
-
-1. Ensure you are filling out the form for the correct transfer event.
-2. Enter the **Conservation Location**, which is the location where the egg was collected or transferred from.
-3. Enter the **Egg Weight** of the egg, which is its weight in units of your choice (e.g., grams, kilograms, or pounds).
-4. Enter the **Transfer Date** of the egg, which is the date of transfer in the format MM/DD/YYYY.
-5. Choose the **Egg Condition** of the egg from the options: Healthy, Damaged, or Unknown.
-6. Select the **Assigned User** from the options provided, or choose "Other" and enter the name of the assigned user.
-7. Optionally, provide additional information in **Notes**, **Email**, and **Phone** fields.
-8. Fill out **Conservation Location 2**, **Egg Weight 2**, and other relevant details for a second egg transfer record, if applicable.
-9. Ensure all required fields are filled in for each egg transfer record before submitting.
-
-## wildlife_egg_transfer_record_form - Help Guide
+This form records the transfer of a wildlife egg from its donor site to a receiving conservation facility. Conservation and hatchery staff use it to document the species, origin and destination, egg measurements, transfer date and time, and condition at handoff. The records support husbandry tracking, permit reporting, and coordination between facilities.
 
 ## How To Complete This Form
 
-To complete this form, follow the steps above and ensure you fill out each field accurately and completely.
+To complete this form, follow these steps:
+
+1. Confirm you are recording a single transfer event, and note the species if it is known.
+2. Enter the donor location where the egg came from and the conservation location receiving it.
+3. Weigh the egg and record its weight in grams; measure length and width in millimeters if you have the tools.
+4. Enter the transfer date and, if recorded, the time of transfer.
+5. Note the condition of the egg as healthy, damaged, or unknown.
+6. Optionally add a contact email and phone for the receiving facility and any notes.
+7. Review the entry and submit one form per transfer.
 
 ## Field-by-Field Explanation
 
-* **Conservation Location**: Enter the location where the egg was collected or transferred from.
-* **Egg Weight**: Enter the weight of the egg in units of your choice (e.g., grams, kilograms, or pounds).
-* **Transfer Date**: Enter the date of transfer in the format MM/DD/YYYY.
-* **Egg Condition**: Choose the condition of the egg from the options: Healthy, Damaged, or Unknown.
-* **Transfer Time**: Enter the time of transfer, if known.
-* **Assigned User**: Select the user assigned to this transfer record from the options provided, or choose "Other" and enter the name of the assigned user.
-* **Notes**: Provide any additional information about the transfer record, if applicable.
-* **Email**: Enter the email address of the contact person, if applicable.
-* **Phone**: Enter the phone number of the contact person, if applicable.
-* **Conservation Location 2**: Enter the location where the second egg was collected or transferred from, if applicable.
-* **Egg Weight 2**: Enter the weight of the second egg in units of your choice, if applicable.
-* **Transfer Date 2**: Enter the date of transfer for the second egg in the format MM/DD/YYYY, if applicable.
-* **Egg Condition 2**: Choose the condition of the second egg from the options: Healthy, Damaged, or Unknown, if applicable.
-* **Notes 2**: Provide any additional information about the second transfer record, if applicable.
-* **Email 2**: Enter the email address of the contact person for the second egg, if applicable.
-* **Phone 2**: Enter the phone number of the contact person for the second egg, if applicable.
-* **Transfer Time 2**: Enter the time of transfer for the second egg, if applicable.
+* **Species**: The common name of the species, if known. Leave it blank only if the species truly cannot be identified.
+* **Donor Location**: The site or facility the egg was collected from, such as a nest site or source hatchery.
+* **Conservation Location**: The receiving facility or conservation site the egg is being transferred to.
+* **Egg Weight**: The egg's weight in grams at transfer time.
+* **Egg Length**: Optional. The egg's length in millimeters.
+* **Egg Width**: Optional. The egg's width in millimeters.
+* **Transfer Date**: The date the egg moved from the donor location.
+* **Transfer Time**: Optional. The time of transfer if your facility records it.
+* **Egg Condition**: Your assessment of the egg at handoff — healthy, damaged, or unknown if it cannot be examined closely.
+* **Contact Email**: Optional. The email of the person at the receiving facility who should be notified about this transfer.
+* **Contact Phone**: Optional. A phone number for the person coordinating the transfer.
+* **Notes**: Optional space for handling conditions, container details, or a tracking number.
 
-Please fill out the form accurately and completely, and submit only one egg transfer record at a time.
+Tips:
+
+* Use consistent units (grams for weight, millimeters for length and width) so records can be compared over time.
+* Weigh and measure the egg before transport and note the condition again at arrival if possible.
+* Do not handle eggs more than necessary — record the measurements you can take without stressing the egg.
+
+## Before publishing
+
+- Check with your organization whether egg transfers require state or federal wildlife permits. This form documents transfers but does not grant, replace, or satisfy any permit requirement — keep it alongside the permits your facility actually holds.
+- State the measurement units in the field hints (grams and millimeters) so records from different staff stay consistent for reporting.
+- Store this data where only authorized conservation staff can see it; egg transfer details can be sensitive for protected species.
+- Do not publish specific nest or donor site locations publicly. If the form feeds a public view, remove the location fields from that view before publishing.
+- Tell staff to record the egg condition honestly, including "Unknown" when they cannot assess it, so downstream husbandry decisions are not based on assumptions.

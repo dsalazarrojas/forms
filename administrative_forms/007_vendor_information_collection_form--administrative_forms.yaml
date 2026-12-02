@@ -1,77 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: vendor_information_collection_form
+    title: Vendor Information Collection Form
     pages:
     - id: 1
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: company_name
+      label: Company or Vendor Name
+      hint: Legal business name as it appears on contracts or invoices.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_name
-      label: contact_name
-      hint: null
+      label: Primary Contact Name
+      hint: Full name of the person we should contact about this vendor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: company_name
-      label: company_name
-      hint: null
-      type: text
+      name: email
+      label: Contact Email
+      hint: Business email where purchase orders and questions should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: street_address
-      label: street_address
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Include country code if outside your region.
       type: text
       options: []
       required: false
     - id: 5
-      name: postal_code
-      label: postal_code
-      hint: null
+      name: street_address
+      label: Street Address
+      hint: Street, suite, and city for deliveries or site visits.
       type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: postal_code
+      label: Postal Code
+      hint: ZIP or postal code for the address above.
+      type: text
       options: []
       required: false
     - id: 7
       name: business_description
-      label: business_description
-      hint: null
+      label: Business Description
+      hint: One or two sentences describing what the vendor does.
       type: text
       options: []
       required: false
     - id: 8
       name: services_offered
-      label: services_offered
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: phone_number
-      label: phone_number
-      hint: null
+      label: Primary Services or Products
+      hint: List the main services or products you provide, separated by commas.
       type: text
       options: []
       required: false
+    - id: 9
+      name: tax_id_type
+      label: Tax or Vendor ID Type
+      hint: Select the type of identifier you will provide on file.
+      type: select_one
+      options:
+      - EIN
+      - VAT Number
+      - Other Tax ID
+      - Not Applicable
+      required: false
     - id: 10
-      name: date
-      label: date
-      hint: null
+      name: submission_date
+      label: Submission Date
+      hint: Date you are submitting or updating this information.
       type: date
       options: []
       required: false

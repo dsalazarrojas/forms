@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -6,70 +17,95 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your employee record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on your employee record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Enter your work email so the committee can reach you about your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Optional. Provide a number in case we need to reach you outside email.
       type: text
       options: []
       required: false
     - id: 5
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: department
+      label: Department or Team
+      hint: Enter the department or team you currently work in.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter your current job title.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: job_title
-      label: Job Title 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: years_at_org
+      label: Time at This Organization
+      hint: Select how long you have worked here.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1 to 3 years
+      - 4 to 6 years
+      - More than 6 years
+      required: true
     - id: 8
-      name: job_title
-      label: Job Title 3
-      hint: null
+      name: motivation
+      label: Why Do You Want to Join?
+      hint: Describe what motivates you to serve on the HR Transformation Committee.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: job_title
-      label: Job Title 4
-      hint: null
+      name: relevant_skills
+      label: Skills and Experience
+      hint: Describe the skills or experience you would bring to the committee, such as change management, communication, or analytics.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: job_title
-      label: Job Title 5
-      hint: null
+      name: time_availability
+      label: Time Availability
+      hint: Select roughly how many hours per month you can contribute to committee work.
+      type: select_one
+      options:
+      - 1 to 3 hours
+      - 3 to 5 hours
+      - More than 5 hours
+      - Not sure yet
+      required: true
+    - id: 11
+      name: manager_approval
+      label: Manager Support
+      hint: Has your manager agreed to support your participation on the committee?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not yet discussed
+      required: false
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else that would help us consider your application.
       type: text
       options: []
       required: false

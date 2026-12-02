@@ -1,113 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: seed_requisition_form
+    title: Seed Requisition Form
     pages:
     - id: 1
-      name: user
-      label: User
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Person requesting seeds for planting or distribution.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: seed_source
-      label: Seed source
-      hint: null
+      name: department_or_project
+      label: Department or Project
+      hint: Team, farm, nursery, or project this request is for.
       type: text
       options: []
       required: false
     - id: 3
       name: seed_type
-      label: Seed type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Seed Type or Variety
+      hint: Crop, species, or variety name, e.g., Maize — Hybrid 501.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
+      name: seed_source
+      label: Preferred Seed Source
+      hint: Supplier, seed bank, or internal stock you prefer, if any.
+      type: text
       options: []
       required: false
     - id: 5
+      name: quantity
+      label: Quantity Requested
+      hint: Number of units you are requesting.
+      type: number
+      options: []
+      required: true
+    - id: 6
       name: unit_of_measurement
-      label: Unit of measurement
-      hint: null
+      label: Unit of Measurement
+      hint: Unit for the quantity above.
       type: select_one
       options:
-      - kg
-      - lbs
-      - g
-      - oz
-      required: false
-    - id: 6
-      name: seed_description
-      label: Seed description
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Kilograms (kg)
+      - Grams (g)
+      - Pounds (lbs)
+      - Ounces (oz)
+      - Packets
+      - Bags
+      required: true
     - id: 7
-      name: seed_request_date
-      label: Seed request date
-      hint: null
-      type: date
+      name: purpose
+      label: Intended Use
+      hint: Briefly describe the planting purpose, e.g., trial plot, field production, community distribution.
+      type: text
       options: []
       required: false
     - id: 8
-      name: seed_request_time
-      label: Seed request time
-      hint: null
-      type: time
+      name: date_needed
+      label: Date Needed
+      hint: When you need the seeds delivered or available for pickup.
+      type: date
       options: []
       required: false
     - id: 9
-      name: assigned_to
-      label: Assigned to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: delivery_location
+      label: Delivery Location
+      hint: Where the seeds should be delivered or where you will collect them.
       type: text
       options: []
       required: false
+    - id: 10
+      name: contact_email
+      label: Contact Email
+      hint: Email for updates about this requisition.
+      type: email
+      options: []
+      required: false
     - id: 11
-      name: seed_request_number
-      label: Seed request number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: form_submitted
-      label: Form submitted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: submission_date
-      label: Submission date
-      hint: null
-      type: date
+      name: comments
+      label: Additional Comments
+      hint: Any special handling, treatment, or certification needs.
+      type: text
       options: []
       required: false

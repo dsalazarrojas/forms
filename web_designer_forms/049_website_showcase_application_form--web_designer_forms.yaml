@@ -4,183 +4,101 @@ inputSchema:
     title: Website Showcase Application Form
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter your full name as you want it displayed next to your site.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: website_details
-      label: Website Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: portfolio_items
-      label: Portfolio Items
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: submit_button
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: user_email
-      label: Email
-      hint: null
+      name: applicant_email
+      label: Contact Email
+      hint: Enter the email we should use to contact you about your application.
       type: email
       options: []
-      required: false
-    - id: 7
-      name: user_phone
-      label: Phone
-      hint: null
+      required: true
+    - id: 3
+      name: portfolio_url
+      label: Portfolio or Studio URL
+      hint: Enter your main portfolio link, if you have one; leave blank if not applicable.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 4
       name: website_url
-      label: Website URL
-      hint: null
+      label: Website URL for Showcase
+      hint: Enter the full URL of the site you want to showcase, starting with https://
       type: text
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 5
       name: website_name
       label: Website Name
-      hint: null
+      hint: Enter the name or title of the site as it appears in the browser tab.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: tagline
-      label: Tagline
-      hint: null
+      required: true
+    - id: 6
+      name: website_category
+      label: Website Category
+      hint: Choose the category that best fits the site.
+      type: select_one
+      options:
+      - Portfolio and Personal
+      - Small Business
+      - E-Commerce
+      - Nonprofit or Community
+      - Blog or Publication
+      - Education or Course Site
+      required: true
+    - id: 7
+      name: site_description
+      label: Short Description
+      hint: In 2–3 sentences, describe what the site does and who it serves.
       type: text
       options: []
+      required: true
+    - id: 8
+      name: design_tools
+      label: Primary Design Tools Used
+      hint: Select the main tools or platform used to build this site.
+      type: select_multiple
+      options:
+      - Figma or Sketch
+      - Webflow
+      - WordPress
+      - Framer
+      - Custom Code (HTML/CSS/JS)
+      - Other
       required: false
-    - id: 11
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: submit_date
-      label: Submit Date
-      hint: null
+    - id: 9
+      name: launch_date
+      label: Launch or Last Redesign Date
+      hint: Approximate date the site went live or was last redesigned.
       type: date
       options: []
       required: false
-    - id: 14
-      name: submit_time
-      label: Submit Time
-      hint: null
-      type: time
+    - id: 10
+      name: showcase_reason
+      label: Why Should This Site Be Featured?
+      hint: In a few sentences, explain what makes the design, story, or results stand out.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: submit_note
-      label: Submit Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: assignee
-      label: Assignee
-      hint: null
+      required: true
+    - id: 11
+      name: consent_to_feature
+      label: Permission to Feature
+      hint: Confirm you have rights to share this site and its screenshots.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: output_file_path
-      label: Output File Path
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: submitter
-      label: Submitter
-      hint: null
+      - Yes, I Have Permission and Can Provide Screenshots
+      - I Have Permission but Need Help With Screenshots
+      - I Need to Confirm Permission First
+      required: true
+    - id: 12
+      name: additional_links
+      label: Additional Links (Optional)
+      hint: Add case study, behind-the-scenes article, or social links separated by commas.
       type: text
       options: []
       required: false

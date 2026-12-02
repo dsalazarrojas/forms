@@ -1,207 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: new_matter_form
+    title: New Matter Intake Form
     pages:
     - id: 1
-      name: new_matter_form_page_1
-      label: new_matter_form_page_1
-      hint: null
+      name: matter_title
+      label: Matter Title
+      hint: Enter a brief, descriptive name for the matter.
       type: text
       options: []
       required: true
     - id: 2
       name: business_name
-      label: business_name
-      hint: null
+      label: Company or Client Name
+      hint: Enter the name of the business or client the matter belongs to.
       type: text
       options: []
       required: true
     - id: 3
       name: contact_name
-      label: contact_name
-      hint: null
+      label: Contact Name
+      hint: Enter the full name of the person responsible for this matter.
       type: text
       options: []
       required: true
     - id: 4
-      name: matter_number
-      label: matter_number
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Contact Email
+      hint: Enter the email address of the contact person.
       type: email
       options: []
       required: true
-    - id: 6
+    - id: 5
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Contact Phone
+      hint: Enter a phone number where the contact can be reached.
       type: text
       options: []
-      required: true
-    - id: 7
+      required: false
+    - id: 6
       name: client_address
-      label: client_address
-      hint: null
+      label: Client Address
+      hint: Enter the mailing address of the client or business.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 7
+      name: matter_number
+      label: Matter Number
+      hint: Enter the reference number assigned to this matter, if one exists.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: case_number
-      label: case_number
-      hint: null
-      type: text
-      options: []
+      name: matter_type
+      label: Matter Type
+      hint: Choose the type of matter being opened.
+      type: select_one
+      options:
+      - Business formation
+      - Contract review
+      - Regulatory compliance
+      - Transaction
+      - Dispute
+      - Licensing
+      - Other
       required: true
     - id: 9
-      name: matter_type
-      label: matter_type
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: matter_description
+      label: Matter Description
+      hint: Describe the matter, its background, and what outcome is expected.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: matter_status
-      label: matter_status
-      hint: null
-      type: select_multiple
+      name: matter_priority
+      label: Priority
+      hint: Choose the urgency of this matter.
+      type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - High
+      - Medium
+      - Low
       required: true
     - id: 11
-      name: assigned_user
-      label: assigned_user
-      hint: null
+      name: matter_status
+      label: Status
+      hint: Choose the current status of the matter.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - New
+      - In progress
+      - Pending information
+      - Closed
       required: true
     - id: 12
-      name: created_by
-      label: created_by
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: assigned_user
+      label: Assigned To
+      hint: Enter the name of the person assigned to handle this matter.
+      type: text
+      options: []
       required: true
     - id: 13
-      name: updated_by
-      label: updated_by
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: start_date
+      label: Start Date
+      hint: Enter the date work on this matter begins.
+      type: date
+      options: []
       required: true
     - id: 14
-      name: date_created
-      label: date_created
-      hint: null
+      name: deadline_date
+      label: Deadline
+      hint: Enter the date by which the matter should be resolved, if known.
       type: date
       options: []
-      required: true
+      required: false
     - id: 15
-      name: date_updated
-      label: date_updated
-      hint: null
-      type: date
+      name: related_case_number
+      label: Related Case or Reference Number
+      hint: Enter any related case, filing, or reference number.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 16
-      name: matter_description
-      label: matter_description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
       name: matter_notes
-      label: matter_notes
-      hint: null
+      label: Notes
+      hint: Add any additional context, instructions, or background for the team.
       type: text
       options: []
-      required: true
-    - id: 18
-      name: matter_status_description
-      label: matter_status_description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: contact_address
-      label: contact_address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: matter_priority
-      label: matter_priority
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 21
-      name: matter_category
-      label: matter_category
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 22
-      name: matter_subtype
-      label: matter_subtype
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 23
-      name: matter_subcategory
-      label: matter_subcategory
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 24
-      name: matter_type
-      label: matter_type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: matter_number
-      label: matter_number
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

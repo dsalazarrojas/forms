@@ -1,26 +1,29 @@
-# counseling_appointment_authorization_form - Help Guide
+# Counseling Appointment Authorization Form - Help Guide
+
 ## Purpose
-The counseling appointment authorization form is designed to collect necessary information from clients for counseling sessions. This form includes details such as client contact information, session dates and times, and a consent statement.
+This form authorizes the scheduling of a counseling appointment and documents the client's consent to participate. It is used by individuals seeking counseling services and by office staff to book the session with the right counselor and contact method. The collection covers personal contact details, preferred date and time, session type, and a signed authorization.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the client's information (client_info).
-2. Enter the client's name (client_name).
-3. Provide the client's contact information (client_contact).
-4. Schedule the session date (session_date) and time (session_time).
-5. Enter the session details (session_details).
-6. Select the consent option (consent) to indicate whether you consent to participate or decline.
-7. If required, sign your name (client_signature) in the space provided.
+Enter your full legal name and contact information and choose how you prefer to be contacted. Select your preferred session date, time, and session type, and note any counselor preference or brief reason for the visit if you are comfortable sharing it. Finally, confirm your authorization and consent, type your full name as an electronic signature, and select the signature date.
 
 ## Field-by-Field Explanation
-* **Client Info**: A text field to input general information about the client.
-* **Client Name**: Enter the name of the client, as it should match the name provided in the client_info field.
-* **Client Contact**: A text field to input contact information (e.g., phone number, email, or address) for the client.
-* **Session Date**: A date field to schedule the session date. Please ensure it is in the correct format (YYYY-MM-DD).
-* **Session Time**: A time field to schedule the session time. Please ensure it is in the correct format (HH:MM AM/PM).
-* **Session Details**: A text field to provide further details about the session.
-* **Consent**: Select one of the two options to indicate whether you consent to participate or decline.
-* **Client Signature**: A text field for the client to sign their name. If required, please provide a signature.
+* **About This Authorization** (`intro_note`, note, Optional): Explains what this authorization covers.
+* **Client Full Name** (`client_name`, text, Required): Your legal name for scheduling and records.
+* **Email Address** (`client_email`, email, Required): Where confirmations and intake instructions will be sent.
+* **Phone Number** (`client_phone`, text, Optional): Best number for scheduling follow-up.
+* **Preferred Contact Method** (`preferred_contact`, select-one, Optional): Email, Phone, or Either.
+* **Preferred Session Date** (`session_date`, date, Required): Your first-choice date.
+* **Preferred Session Time** (`session_time`, time, Required): Your preferred time.
+* **Session Type** (`session_type`, select-one, Required): Individual, Couples, Family, Group, or Initial Consultation.
+* **Counselor Preference** (`counselor_preference`, text, Optional): Name a counselor or write no preference.
+* **Reason for Visit** (`reason_for_visit`, text, Optional): Brief, general description of what you would like to discuss.
+* **Authorization and Consent** (`consent`, select-one, Required): Authorize scheduling and consent to participate, or request contact first.
+* **Electronic Signature** (`client_signature`, text, Required): Type your full legal name to sign.
+* **Signature Date** (`signature_date`, date, Required): Date of signing.
 
-Please note that the client signature field is not required by default, but its requirement may be specified by the administrator or counselor.
+## Tips
+* Keep the Reason for Visit brief and general; detailed history can be shared privately with your counselor.
+* Double-check your email and preferred contact method so confirmation reaches you.
+
+## Before publishing
+This form collects health-related and personal information and includes an authorization and consent. Store submissions securely, limit access to scheduling and clinical staff, and do not describe the form as providing a diagnosis, treatment guarantee, or legal authorization for disclosure to third parties. The form itself does not create a therapist-client relationship or guarantee assignment to a specific counselor. Review your consent language with your own policies and, where applicable, relevant privacy obligations, and make clear how clients can withdraw or change their request before services begin. If minors may use this form, adjust the signature and guardian-consent requirements to match your practice policies.

@@ -4,204 +4,189 @@ inputSchema:
     title: Psychiatrist Interview Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Full legal name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: select_multiple
-      options:
-      - item1
-      - item2
-      - item3
-      required: false
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to confirm identity and age
+      type: date
+      options: []
+      required: true
     - id: 3
       name: assessment_date
       label: Assessment Date
-      hint: null
+      hint: Date of the interview
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: symptoms
-      label: Symptoms
-      hint: null
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Main concern that brought the patient to this interview
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: medication_allergies
-      label: Medication Allergies
-      hint: null
+      name: current_symptoms
+      label: Current Symptoms
+      hint: Symptoms the patient is experiencing now
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: patient_status
-      label: Patient Status
-      hint: null
+      name: symptom_duration
+      label: Symptom Duration
+      hint: How long the current symptoms have been present
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      - Less than 1 month
+      - 1-3 months
+      - 3-6 months
+      - More than 6 months
       required: true
     - id: 7
-      name: mental_status
-      label: Mental Status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: assessment_outcome
-      label: Assessment Outcome
-      hint: null
+      name: mood
+      label: Mood
+      hint: The patient's reported or observed mood
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Euthymic
+      - Depressed
+      - Anxious
+      - Irritable
+      - Elevated
+      - Mixed
+      required: true
+    - id: 8
+      name: sleep_pattern
+      label: Sleep Pattern
+      hint: How the patient describes their sleep
+      type: select_one
+      options:
+      - Insomnia
+      - Hypersomnia
+      - Restless sleep
+      - Normal
       required: true
     - id: 9
-      name: treatment_plan
-      label: Treatment Plan
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: appetite
+      label: Appetite
+      hint: Change in appetite compared with usual
+      type: select_one
+      options:
+      - Decreased
+      - Increased
+      - Unchanged
+      required: true
     - id: 10
-      name: follow_up
-      label: Follow Up
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: suicidal_ideation
+      label: Suicidal Ideation Screen
+      hint: Screen for risk; any active answer requires follow-up per clinic protocol
+      type: select_one
+      options:
+      - None
+      - Passive thoughts of death
+      - Self-harm without suicidal intent
+      - Active thoughts without a plan
+      - Active thoughts with a plan
+      required: true
     - id: 11
-      name: psychiatrist_name
-      label: Psychiatrist Name
-      hint: null
+      name: substance_use
+      label: Substance Use
+      hint: Alcohol, tobacco, or drug use relevant to the presentation, or None
       type: text
       options: []
       required: false
     - id: 12
-      name: psychiatrist_license
-      label: Psychiatrist License
-      hint: null
+      name: medical_history
+      label: Medical History
+      hint: Relevant past and current medical conditions, or None
       type: text
       options: []
       required: false
     - id: 13
-      name: patient_relationship
-      label: Patient Relationship
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      name: medication_allergies
+      label: Medication Allergies
+      hint: List any known medication allergies, or None
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: patient_contact_info
-      label: Patient Contact Info
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: Medications and doses the patient takes, or None
       type: text
       options: []
       required: false
     - id: 15
-      name: patient_notes
-      label: Patient Notes
-      hint: null
+      name: psychiatric_history
+      label: Psychiatric History
+      hint: Previous diagnoses, hospitalizations, or treatments, or None
       type: text
       options: []
       required: false
     - id: 16
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: family_history
+      label: Family History
+      hint: Mental health conditions in close family members, or None
       type: text
       options: []
       required: false
     - id: 17
-      name: patient_family_history
-      label: Patient Family History
-      hint: null
+      name: mental_status_exam
+      label: Mental Status Exam
+      hint: Appearance, speech, thought process, affect, judgment, and insight observed
       type: text
       options: []
       required: false
     - id: 18
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: assessment_outcome
+      label: Assessment Outcome
+      hint: How this interview's findings were classified
+      type: select_one
+      options:
+      - Diagnosis established
+      - Diagnosis deferred
+      - Referral needed
+      - No psychiatric condition identified
+      required: true
     - id: 19
-      name: medication_allergies
-      label: Medication Allergies
-      hint: null
+      name: treatment_plan
+      label: Treatment Plan
+      hint: Recommended treatment, including medication, therapy, or referrals
       type: text
       options: []
       required: false
     - id: 20
-      name: medical_procedure
-      label: Medical Procedure 2
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Next scheduled appointment, if any
+      type: date
       options: []
       required: false
     - id: 21
-      name: patient_status
-      label: Patient Status 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 22
-      name: mental_status_2
-      label: Mental Status 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: assessment_outcome_2
-      label: Assessment Outcome 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 24
-      name: psychiatrist_name_2
-      label: Psychiatrist Name 2
-      hint: null
+      name: psychiatrist_name
+      label: Psychiatrist Name
+      hint: Full name of the psychiatrist completing the interview
       type: text
       options: []
-      required: false
-    - id: 25
-      name: patient_relationship_2
-      label: Patient Relationship 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      required: true
+    - id: 22
+      name: psychiatrist_license
+      label: License Number
+      hint: Medical license number of the psychiatrist
+      type: text
+      options: []
+      required: true
+    - id: 23
+      name: signature_date
+      label: Date Signed
+      hint: Today's date
+      type: date
+      options: []
       required: true

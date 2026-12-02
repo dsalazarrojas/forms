@@ -1,133 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: pos_setup_request_form
+    title: Point of Sale System Setup Request Form
     pages:
     - id: 1
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
       name: business_name
-      label: business_name
-      hint: null
+      label: Business Name
+      hint: The registered name of the business requesting the POS setup.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: contact_person
+      label: Contact Person
+      hint: Name of the person the IT team should coordinate with for this request.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: address
-      label: address
-      hint: null
-      type: text
+      name: email
+      label: Contact Email
+      hint: A working email where the IT team can send setup confirmations and documentation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Contact Phone Number
+      hint: The best number to reach you during business hours.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: contact_person
-      label: contact_person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: store_name
-      label: store_name
-      hint: null
+      label: Store Name
+      hint: The name of the store or outlet where the POS system will be installed.
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 6
       name: store_address
-      label: store_address
-      hint: null
+      label: Store Address
+      hint: Street address where the POS hardware will be installed.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: city
+      label: City
+      hint: The city where the store is located.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: state
+      label: State or Province
+      hint: Optional if your location does not use states.
       type: text
       options: []
       required: false
     - id: 9
-      name: city
-      label: city
-      hint: null
+      name: zip_code
+      label: Zip or Postal Code
+      hint: The store's zip or postal code for service dispatch.
       type: text
       options: []
       required: false
     - id: 10
-      name: state
-      label: state
-      hint: null
+      name: country
+      label: Country
+      hint: The country where the store is located.
       type: text
       options: []
       required: false
     - id: 11
-      name: country
-      label: country
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pos_type
+      label: POS System Type
+      hint: Choose POS for a standard register setup, or EPOS if you need electronic point of sale with inventory and reporting features.
+      type: select_one
+      options:
+      - POS
+      - EPOS
+      required: true
     - id: 12
-      name: zip_code
-      label: zip_code
-      hint: null
-      type: text
+      name: equipment_count
+      label: Number of Registers
+      hint: How many registers or terminals need to be set up at this store?
+      type: number
       options: []
       required: false
     - id: 13
       name: setup_date
-      label: setup_date
-      hint: null
+      label: Preferred Setup Date
+      hint: Pick a date for the technician visit. Please allow at least two business days for scheduling.
       type: date
       options: []
-      required: false
+      required: true
     - id: 14
       name: setup_time
-      label: setup_time
-      hint: null
+      label: Preferred Setup Time
+      hint: The time window that works best; the technician will confirm the exact arrival time.
       type: time
       options: []
       required: false
     - id: 15
       name: setup_duration
-      label: setup_duration
-      hint: null
+      label: Estimated Setup Duration (Hours)
+      hint: Roughly how long you expect the installation to take, in hours.
       type: number
       options: []
       required: false
     - id: 16
-      name: equipment_count
-      label: equipment_count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: pos_type
-      label: pos_type
-      hint: null
-      type: select_one
-      options:
-      - POS
-      - EPOS
-      required: false
-    - id: 18
       name: setup_issues
-      label: setup_issues
-      hint: null
+      label: Known Setup Issues
+      hint: Select anything you have already noticed so the technician can come prepared with the right parts or fixes.
       type: select_multiple
       options:
       - Hardware issues
@@ -135,52 +121,45 @@ inputSchema:
       - Hardware/Software issues
       - Configuration issues
       required: false
-    - id: 19
-      name: comments
-      label: comments
-      hint: null
-      type: note
+    - id: 17
+      name: store_manager
+      label: Store Manager Name
+      hint: The manager on site who can provide access to the premises on setup day.
+      type: text
       options: []
       required: false
-    - id: 20
+    - id: 18
+      name: store_manager_email
+      label: Store Manager Email
+      hint: Used for scheduling and on-the-day coordination with the store manager.
+      type: email
+      options: []
+      required: false
+    - id: 19
       name: submitter
-      label: submitter
-      hint: null
+      label: Submitted By
+      hint: Your full name, so we know who to confirm the request with.
+      type: text
+      options: []
+      required: true
+    - id: 20
+      name: submitter_role
+      label: Your Role
+      hint: For example, Owner, Store Manager, or IT Coordinator.
       type: text
       options: []
       required: false
     - id: 21
-      name: submitter_role
-      label: submitter_role
-      hint: null
-      type: text
+      name: comments
+      label: Additional Comments
+      hint: Anything else the IT team should know before the technician visit.
+      type: note
       options: []
       required: false
     - id: 22
-      name: submitter_email
-      label: submitter_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: store_manager
-      label: store_manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: store_manager_email
-      label: store_manager_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
       name: notes
-      label: notes
-      hint: null
+      label: Internal Notes
+      hint: Optional notes for the IT team. Leave blank if this does not apply to you.
       type: note
       options: []
       required: false

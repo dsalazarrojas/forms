@@ -1,6 +1,6 @@
 # Appliance And Furniture Feedback - Help Guide
 ## Purpose
-This guide will walk you through the Appliance And Furniture Feedback form, which is designed to collect feedback from customers on their experience with our products.
+Customers who have purchased an appliance or furniture item use this form to share their experience with the product and the purchase process. It collects product identification details (category, type, brand, model, purchase date and price) along with ratings for quality, value, appearance, functionality, durability, ease of use, and customer service. The feedback team uses the responses and comments to spot product issues, improve future designs, and route warranty or support cases. The form is a feedback and research tool, not a warranty claim or order-processing form.
 
 ## How To Complete This Form
 To complete this form, simply follow the instructions below:
@@ -27,7 +27,7 @@ To complete this form, simply follow the instructions below:
 * **Purchase Location (10)**: Where did you purchase the product (e.g. In-store, Online, etc.).
 * **Store Location (11)**: The location of the store where you purchased the product (if in-store, optional).
 * **Price Paid (12)**: The price you paid for the product.
-* **Ownership Duration (13)**: How long you have owned the product (e.g. Less than 1 month, 6 months to 1 year, etc.).
+* **How Long Have You Owned This Product (13)**: How long you have owned the product (e.g. Less than 1 month, 6 months to 1 year, etc.).
 * **Overall Satisfaction (14)**: Rate your overall satisfaction with the product.
 * **Quality Rating (15)**: Rate the quality of the product.
 * **Value for Money (16)**: Rate how well the product met your expectations in terms of value.
@@ -45,7 +45,14 @@ To complete this form, simply follow the instructions below:
 * **Assembly Experience (28)**: Rate your experience with assembling the product (if applicable).
 * **Would Recommend (29)**: Would you recommend this product to others.
 * **Would Buy Again (30)**: Would you buy this product again.
-* **Comparison to Competitors (31)**: How does this product compare to others in the market.
-* **Photos Attached (32)**: Do you have photos of the product you can attach.
+* **How Does It Compare to Competitors (31)**: How does this product compare to others in the market.
+* **Do You Have Photos to Share (32)**: Do you have photos of the product you can attach.
 * **Additional Comments (33)**: Any additional comments or feedback you have about the product.
-* **Follow-up Contact (34)**: Would you be willing to be contacted for follow-up questions or discussion.
+* **May We Contact You for Follow-Up (34)**: Would you be willing to be contacted for follow-up questions or discussion.
+
+## Before publishing
+- Tell respondents how their feedback will be used (product improvement, support routing, or marketing) and link to your privacy policy before they submit, since the form collects name, email, phone, and purchase details.
+- Only use contact details for follow-up when the respondent selects "Yes" on the May We Contact You for Follow-Up field; do not add respondents to marketing lists without separate consent.
+- If respondents share photos or report a broken or malfunctioning product, do not republish photos or imply a replacement without prior permission — route those responses to your support or warranty team instead.
+- Consider whether making Price Paid and the customer's name required will discourage responses; optional is usually better for a public survey.
+- If minors might submit feedback, confirm your policy on collecting their data, and keep the Feedback Date optional or auto-filled if it is not something a respondent should have to enter.

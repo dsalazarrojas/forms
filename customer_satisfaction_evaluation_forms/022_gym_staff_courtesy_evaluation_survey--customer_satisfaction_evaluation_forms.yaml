@@ -1,237 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: gym_staff_courtesy_evaluation_survey
+    title: Gym Staff Courtesy Survey
     pages:
     - id: 1
-      name: introduction
-      label: What is the purpose of this form?
-      hint: null
-      type: text
+      name: visit_date
+      label: Date Of Your Visit
+      hint: The day you interacted with our staff. Roughly right is fine.
+      type: date
       options: []
       required: false
     - id: 2
-      name: staff_interaction
-      label: How would you rate your interaction with the staff?
-      hint: null
+      name: visit_time
+      label: Time Of Day You Visited
+      hint: This routes your feedback to the right shift.
       type: select_one
       options:
-      - Very Good
-      - Good
-      - Fair
-      - Poor
+      - Morning (Open To Noon)
+      - Afternoon (Noon To 5 PM)
+      - Evening (5 PM To Close)
       required: false
     - id: 3
+      name: staff_area
+      label: Which Team Members Did You Interact With
+      hint: Choose every area where you spoke with someone.
+      type: select_multiple
+      options:
+      - Front Desk
+      - Personal Trainers
+      - Group Class Instructors
+      - Childcare Team
+      - Cleaning And Maintenance
+      - Cafe Or Pro Shop
+      required: false
+    - id: 4
       name: staff_friendliness
-      label: How friendly were the staff?
-      hint: null
+      label: How Friendly Were They
+      hint: From a warm welcome to being ignored entirely.
       type: select_one
       options:
       - Very Friendly
       - Somewhat Friendly
       - Not Very Friendly
-      - Not at all Friendly
+      - Not At All Friendly
       required: false
-    - id: 4
+    - id: 5
       name: staff_helpfulness
-      label: How helpful were the staff?
-      hint: null
+      label: How Helpful Were They
+      hint: Did they actually solve what you came to sort out?
       type: select_one
       options:
       - Very Helpful
       - Somewhat Helpful
       - Not Very Helpful
-      - Not at all Helpful
-      required: false
-    - id: 5
-      name: staff_response_time
-      label: How long did the staff take to respond to your questions?
-      hint: null
-      type: select_one
-      options:
-      - Less than 1 minute
-      - 1-2 minutes
-      - 2-5 minutes
-      - More than 5 minutes
+      - Not At All Helpful
       required: false
     - id: 6
-      name: staff_quality
-      label: How would you rate the quality of service from the staff?
-      hint: null
+      name: staff_knowledge
+      label: How Knowledgeable Were They
+      hint: Could they answer your questions about memberships, classes, or equipment without guessing?
       type: select_one
       options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
+      - Very Knowledgeable
+      - Somewhat Knowledgeable
+      - Not Very Knowledgeable
+      - Not At All Knowledgeable
       required: false
     - id: 7
-      name: staff_willingness_to_help
-      label: How willing were the staff to help you?
-      hint: null
+      name: staff_response_time
+      label: How Quickly Were You Helped
+      hint: How long you waited before someone attended to you.
       type: select_one
       options:
-      - Very Willing
-      - Somewhat Willing
-      - Not Very Willing
-      - Not at all Willing
+      - Under 1 Minute
+      - 1-2 Minutes
+      - 2-5 Minutes
+      - More Than 5 Minutes
       required: false
     - id: 8
-      name: staff_punctuality
-      label: How punctual were the staff?
-      hint: null
+      name: issue_handled
+      label: If You Raised A Problem Was It Resolved
+      hint: For example, a billing question, a broken machine, or a booking mix-up.
       type: select_one
       options:
-      - Very Punctual
-      - Somewhat Punctual
-      - Not Very Punctual
-      - Not at all Punctual
+      - 'Yes, Fully Resolved'
+      - Partially Resolved
+      - 'No'
+      - I Did Not Raise Any Problem
       required: false
     - id: 9
       name: overall_experience
-      label: Overall, how would you rate your experience with the staff?
-      hint: null
+      label: Overall Impression Of Our Staff
+      hint: All interactions combined, how did the team come across?
       type: select_one
       options:
       - Very Good
       - Good
-      - Somewhat Good
-      - Not Very Good
-      - Not at all Good
-      required: false
-    - id: 10
-      name: staff_suggestion
-      label: Do you have any suggestions for the staff?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: staff_response_time_satisfied
-      label: How long did it take the staff to respond to your suggestions?
-      hint: null
-      type: select_one
-      options:
-      - Less than 1 day
-      - 1-3 days
-      - 3-7 days
-      - More than 7 days
-      required: false
-    - id: 12
-      name: staff_response_time_unsatisified
-      label: How long did it take the staff to respond to your unsatisfied comments?
-      hint: null
-      type: select_one
-      options:
-      - Less than 1 day
-      - 1-3 days
-      - 3-7 days
-      - More than 7 days
-      required: false
-    - id: 13
-      name: staff_improvement_area
-      label: Which area of the staff needs improvement?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: staff_improvement_other
-      label: Is there anything else you would like to add about the staff?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: staff_rating
-      label: How would you rate the overall quality of our staff?
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
       - Fair
       - Poor
+      - Very Poor
       required: false
-    - id: 16
+    - id: 10
       name: staff_recommendation
-      label: How likely are you to recommend our gym to a friend or family member?
-      hint: null
+      label: Would You Recommend Our Gym
+      hint: Based partly on how you are treated here, how likely are you to recommend us to a friend or family member?
       type: select_one
       options:
       - Very Likely
       - Somewhat Likely
       - Not Very Likely
-      - Not at all Likely
+      - Not At All Likely
       required: false
-    - id: 17
-      name: staff_employees
-      label: How many employees interacted with you?
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - 2-3
-      - 4-5
-      - More than 5
-      required: false
-    - id: 18
-      name: staff_interaction_length
-      label: How long did the staff interaction last?
-      hint: null
-      type: select_one
-      options:
-      - Less than 1 minute
-      - 1-2 minutes
-      - 2-5 minutes
-      - More than 5 minutes
-      required: false
-    - id: 19
-      name: staff_impression
-      label: What is your overall impression of the staff?
-      hint: null
+    - id: 11
+      name: staff_suggestion
+      label: Praise Or Suggestions For The Team
+      hint: Name a moment that stood out — good or bad — and what we could do differently. Specific examples help us coach better than general comments.
       type: text
       options: []
       required: false
-    - id: 20
-      name: staff_impression_reason
-      label: Reason for your impression
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: staff_suggestion_improvement
-      label: Suggestions for improvement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: staff_feedback
-      label: Any feedback?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: staff_rating_score
-      label: What score would you give this staff?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: staff_impression_score
-      label: What score would you give the overall service quality of the staff?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: staff_recommendation_score
-      label: How likely are you to recommend this gym to a friend or family member?
-      hint: null
-      type: number
+    - id: 12
+      name: email
+      label: Email Address
+      hint: Optional. Leave it only if you would like a manager to follow up on your feedback.
+      type: email
       options: []
       required: false

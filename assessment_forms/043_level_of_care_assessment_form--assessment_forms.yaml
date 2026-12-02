@@ -1,195 +1,184 @@
 inputSchema:
   type: object
   properties:
-    title: level_of_care_assessment_form
+    title: Level of Care Assessment Form
     pages:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Full legal name of the patient being assessed.
       type: text
       options: []
       required: true
     - id: 2
       name: patient_dob
-      label: Patient Dob
-      hint: null
+      label: Patient Date of Birth
+      hint: The patient's date of birth.
       type: date
       options: []
       required: true
     - id: 3
-      name: patient_condition
-      label: Patient Condition
-      hint: null
+      name: primary_condition
+      label: Primary Condition
+      hint: The main condition or diagnosis that requires care.
       type: text
       options: []
       required: true
     - id: 4
       name: medical_history
       label: Medical History
-      hint: null
+      hint: Relevant past medical history that affects care planning.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: care_level
-      label: Care Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: true
-    - id: 6
-      name: care_level_options
-      label: Care Level Options
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 7
-      name: rehabilitation_program
-      label: Rehabilitation Program
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 8
-      name: rehabilitation_program_options
-      label: Rehabilitation Program Options
-      hint: null
-      type: select_multiple
-      options:
-      - Occupational Therapy
-      - Speech Therapy
-      - Physical Therapy
-      required: false
-    - id: 9
-      name: discharge_date
-      label: Discharge Date
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: The date the assessment was completed.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: mobility_level
+      label: Mobility Level
+      hint: The patient's ability to move around, transfer, and reposition.
+      type: select_one
+      options:
+      - Independent
+      - Needs Assistance
+      - Requires Full Assistance
+      required: true
+    - id: 7
+      name: daily_living_assistance
+      label: Daily Living Assistance
+      hint: Level of help needed with eating, dressing, bathing, and toileting.
+      type: select_one
+      options:
+      - Independent
+      - Minimal Assistance
+      - Moderate Assistance
+      - Extensive Assistance
+      required: true
+    - id: 8
+      name: cognitive_status
+      label: Cognitive Status
+      hint: The patient's current level of orientation and cognitive function.
+      type: select_one
+      options:
+      - Alert and Oriented
+      - Mild Impairment
+      - Moderate Impairment
+      - Severe Impairment
+      required: true
+    - id: 9
+      name: behavioral_support
+      label: Behavioral Support Needed
+      hint: Level of supervision required for behaviors that could put the patient or others at risk.
+      type: select_one
+      options:
+      - None
+      - Mild
+      - Moderate
+      - Severe
+      required: true
     - id: 10
-      name: signature
-      label: Signature
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: nursing_services_needed
+      label: Nursing Services Needed
+      hint: Select the skilled nursing services the patient currently requires. Choose all that apply.
+      type: select_multiple
+      options:
+      - Medication Management
+      - Wound Care
+      - Injections or IV Therapy
+      - Skilled Observation
+      - None of These
+      required: false
     - id: 11
-      name: facility_name
-      label: Facility Name
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: rehabilitation_needs
+      label: Rehabilitation Needs
+      hint: Select the therapies the patient needs. Choose all that apply.
+      type: select_multiple
+      options:
+      - Physical Therapy
+      - Occupational Therapy
+      - Speech Therapy
+      - None
+      required: false
     - id: 12
-      name: facility_address
-      label: Facility Address
-      hint: null
-      type: text
-      options: []
+      name: recommended_level_of_care
+      label: Recommended Level of Care
+      hint: Your professional recommendation for the level of care the patient needs.
+      type: select_one
+      options:
+      - Skilled Nursing
+      - Intermediate Care
+      - Standard Care
+      - Not Yet Determined
       required: true
     - id: 13
-      name: facility_city
-      label: Facility City
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: anticipated_stay
+      label: Anticipated Stay
+      hint: How long the patient is expected to remain in this level of care.
+      type: select_one
+      options:
+      - Short-Term
+      - Long-Term
+      - Transitional
+      - Not Determined
+      required: false
     - id: 14
-      name: facility_state
-      label: Facility State
-      hint: null
+      name: discharge_planning_notes
+      label: Discharge Planning Notes
+      hint: Notes on the expected next setting or discharge plan.
       type: text
       options: []
-      required: true
+      required: false
     - id: 15
-      name: facility_zip
-      label: Facility Zip
-      hint: null
+      name: assessment_notes
+      label: Assessment Notes
+      hint: Additional observations that support the recommendation.
       type: text
       options: []
-      required: true
+      required: false
     - id: 16
-      name: facility_telephone
-      label: Facility Telephone
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Your full name as the professional completing this assessment.
       type: text
       options: []
       required: true
     - id: 17
-      name: healthcare_provider_name
-      label: Healthcare Provider Name
-      hint: null
+      name: assessor_title
+      label: Assessor Title
+      hint: Your professional title, for example RN, LPN, MD, or social worker.
       type: text
       options: []
       required: true
     - id: 18
-      name: healthcare_provider_title
-      label: Healthcare Provider Title
-      hint: null
+      name: assessor_license_number
+      label: Assessor License Number
+      hint: Your professional license number, if your organization requires it on this form.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
-      name: healthcare_provider_license
-      label: Healthcare Provider License
-      hint: null
+      name: facility_name
+      label: Facility Name
+      hint: The name of the facility where the patient is being assessed.
       type: text
       options: []
       required: true
     - id: 20
-      name: healthcare_provider_facility
-      label: Healthcare Provider Facility
-      hint: null
+      name: facility_telephone
+      label: Facility Telephone
+      hint: A phone number where the facility can be reached.
       type: text
       options: []
-      required: true
-    - id: 21
-      name: healthcare_provider_telephone
-      label: Healthcare Provider Telephone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: level_of_care
-      label: Level Of Care
-      hint: null
-      type: select_one
-      options:
-      - Skilled
-      - Intermediate
-      - Standard
-      required: true
-    - id: 23
-      name: level_of_care_options
-      label: Level Of Care Options
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
       required: false
-    - id: 24
-      name: discharge_status
-      label: Discharge Status
-      hint: null
+    - id: 21
+      name: assessor_signature
+      label: Assessor Signature
+      hint: Type your full name to confirm the assessment is complete and accurate.
       type: text
-      options: []
-      required: true
-    - id: 25
-      name: discharge_date
-      label: Discharge Date
-      hint: null
-      type: date
       options: []
       required: true

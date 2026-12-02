@@ -17,7 +17,7 @@ inputSchema:
       - id: 1
         name: section_header_respondent
         label: -- About You --
-        hint: null
+        hint: Tell us a little about yourself.
         type: note
         options: []
         required: false
@@ -38,7 +38,7 @@ inputSchema:
       - id: 4
         name: age_group
         label: Age Group
-        hint: null
+        hint: Select the range that includes your age
         type: select_one
         options:
           - 18-25
@@ -65,7 +65,7 @@ inputSchema:
       - id: 7
         name: section_header_drink
         label: -- About the Drink --
-        hint: null
+        hint: Identify the drink you're evaluating.
         type: note
         options: []
         required: false
@@ -101,14 +101,14 @@ inputSchema:
       - id: 11
         name: section_header_initial
         label: -- First Impression --
-        hint: null
+        hint: How did the drink come across at first glance?
         type: note
         options: []
         required: false
       - id: 12
         name: appearance_appeal
         label: Was the Appearance Appealing
-        hint: null
+        hint: Rate how the drink looked
         type: select_one
         options:
           - Very appealing
@@ -127,7 +127,7 @@ inputSchema:
       - id: 14
         name: aroma_satisfaction
         label: Was the Smell Appealing
-        hint: null
+        hint: Rate how the drink smelled
         type: select_one
         options:
           - Very appealing
@@ -139,7 +139,7 @@ inputSchema:
       - id: 15
         name: section_header_taste
         label: -- Taste Assessment --
-        hint: null
+        hint: Rate how the drink tastes.
         type: note
         options: []
         required: false
@@ -177,7 +177,7 @@ inputSchema:
       - id: 19
         name: tartness
         label: Is There an Appropriate Level of Tartness
-        hint: null
+        hint: Rate the tart or sour level
         type: select_one
         options:
           - Much too tart
@@ -212,7 +212,7 @@ inputSchema:
       - id: 22
         name: section_header_comparison
         label: -- Comparison & Preferences --
-        hint: null
+        hint: How does this drink stack up against others?
         type: note
         options: []
         required: false
@@ -238,21 +238,21 @@ inputSchema:
       - id: 25
         name: unique_aspect
         label: What Makes This Drink Unique or Special
-        hint: null
+        hint: Anything that stands out about it
         type: text
         options: []
         required: false
       - id: 26
         name: section_header_purchase
         label: -- Purchase Intent --
-        hint: null
+        hint: Would you reach for this drink again?
         type: note
         options: []
         required: false
       - id: 27
         name: repurchase_likelihood
         label: Would You Buy This Drink Again
-        hint: null
+        hint: Rate your likelihood to repurchase
         type: select_one
         options:
           - Definitely would buy
@@ -264,7 +264,7 @@ inputSchema:
       - id: 28
         name: recommend_likelihood
         label: Would You Recommend This to Friends
-        hint: null
+        hint: Rate your likelihood to recommend
         type: select_one
         options:
           - Definitely would recommend
@@ -283,7 +283,7 @@ inputSchema:
       - id: 30
         name: section_header_feedback
         label: -- Additional Feedback --
-        hint: null
+        hint: Anything else you'd like to share.
         type: note
         options: []
         required: false
@@ -304,7 +304,7 @@ inputSchema:
       - id: 33
         name: additional_comments
         label: Any Other Comments or Feedback
-        hint: null
+        hint: Anything else you'd like to add
         type: text
         options: []
         required: false

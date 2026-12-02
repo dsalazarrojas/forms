@@ -1,78 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: flooring_measurement_appointment_form
+    title: Flooring Measurement Appointment Form
     pages:
     - id: 1
-      name: schedule_date
-      label: Schedule Date
-      hint: null
-      type: date
+      name: customer_name
+      label: Customer Name
+      hint: Your full name as it should appear on the appointment.
+      type: text
       options: []
       required: true
     - id: 2
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A number where the measurement team can reach you on the appointment day.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: For appointment confirmation and the measurement summary.
       type: email
       options: []
       required: true
+    - id: 4
+      name: service_address
+      label: Service Address
+      hint: Where the measurements will be taken, including unit or floor if applicable.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: measurement_services
-      label: Measurement Services
-      hint: null
+      name: flooring_types
+      label: Flooring Types to Measure
+      hint: Select all materials you want measured.
       type: select_multiple
       options:
       - Carpet
       - Hardwood
       - Vinyl
       - Tile
+      - Laminate
       - Other
-      required: false
+      required: true
     - id: 6
       name: measurement_date
-      label: Measurement Date
-      hint: null
+      label: Preferred Measurement Date
+      hint: Choose your first-choice date. We will confirm availability.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: measurement_time
-      label: Measurement Time
-      hint: null
-      type: time
-      options: []
+      label: Preferred Measurement Time
+      hint: Select a window that works for access to the property.
+      type: select_one
+      options:
+      - Morning (8 AM - 12 PM)
+      - Afternoon (12 PM - 4 PM)
+      - Evening (4 PM - 7 PM)
+      - Flexible
       required: false
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: property_access_notes
+      label: Property Access and Notes
+      hint: Gate codes, parking instructions, pets on site, or areas to prioritise.
+      type: text
       options: []
-      required: false
-    - id: 9
-      name: measurement_services_list
-      label: Measurement Services List
-      hint: null
-      type: select_multiple
-      options:
-      - Carpet
-      - Hardwood
-      - Vinyl
-      - Tile
-      - Other
       required: false

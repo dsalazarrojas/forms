@@ -48,4 +48,19 @@ The Community Service Waiver Form is a document that requires participants to pr
 * **Guardian First Name** (`guardian_first_name`, `text`, `optional`): If the participant is under 18, enter the guardian's first name.
 * **Guardian Last Name** (`guardian_last_name`, `text`, `optional`): If the participant is under 18, enter the guardian's last name.
 * **Guardian Signature** (`guardian_signature`, `text`, `optional`): If the participant is under 18, sign as the guardian.
-* **Guardian Date** (`guardian_date`, `text`, `optional`): If the participant is under 18, enter the date of the guardian's signature.
+* **Guardian Date** (`guardian_date`, `date`, `optional`): If the participant is under 18, enter the date of the guardian's signature.
+
+## Before Publishing
+
+- This form is a legal document for a volunteer activity, and it also collects minors' and adults' medical information. Have a lawyer familiar with your location review the waiver language before you use it — this template does not guarantee legal protection, and waivers for minors are treated differently from adult waivers in many jurisdictions.
+- If your activity works with people under 18, make sure your organization has a child-safety and background-check policy in place, and keep the guardian section completed for every minor participant. Do not accept a minor's own signature in place of a parent or guardian's.
+- Decide how you will handle the "No" answers to the waiver questions (for example, liability release or medical treatment consent) — a "No" should route the participant to a coordinator, not be silently accepted.
+- Protect the health and medical information this form collects: store it securely, limit who can see it, and tell participants how long you will keep it and how it will be disposed of.
+- Be clear about who is taking photos and where they may be published; do not use photos of anyone who chose "No" on the photo and video release.
+
+## Tips
+
+- Review the waiver questions with a parent or guardian before signing if you are under 18.
+- Have your emergency contact's up-to-date phone number ready before you start.
+- Answer the medical questions even if you think nothing applies — write "None" rather than leaving them blank.
+- Keep a copy of your signed form for your own records.

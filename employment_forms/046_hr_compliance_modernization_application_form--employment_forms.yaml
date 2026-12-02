@@ -4,206 +4,116 @@ inputSchema:
     title: HR Compliance Modernization Application Form
     pages:
     - id: 1
-      name: project_details
-      label: Project Details
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_goals
-      label: Project Goals
-      hint: null
+      name: applicant_email
+      label: Work Email
+      hint: Enter your work email so the compliance team can reach you.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: applicant_role
+      label: Your Role
+      hint: Enter your job title, such as HR Generalist or Compliance Lead.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: modernization_goal
+      label: Overall Modernization Goal
+      hint: Describe what you want the compliance modernization effort to achieve.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: current_process
+      label: Current Process Description
+      hint: Briefly describe how the HR compliance process works today.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: compliance_gaps
+      label: Compliance Gaps Or Risks
+      hint: List the specific compliance gaps, risks, or pain points the modernization should address.
       type: text
       options: []
       required: false
-    - id: 3
-      name: project_timeline
-      label: Project Timeline
-      hint: null
+    - id: 7
+      name: target_timeline
+      label: Proposed Timeline
+      hint: Select your planned start date for the modernization effort.
       type: date
       options: []
       required: false
-    - id: 4
-      name: project_budget
-      label: Project Budget
-      hint: null
+    - id: 8
+      name: estimated_budget
+      label: Estimated Budget
+      hint: Enter the estimated budget in your local currency for the modernization project.
       type: number
       options: []
       required: false
-    - id: 5
-      name: project_resources
-      label: Project Resources
-      hint: null
+    - id: 9
+      name: required_resources
+      label: Resources Needed
+      hint: Select the resources the project will require.
       type: select_multiple
       options:
       - HR teams
-      - consultants
-      - compliance leaders
-      required: false
-    - id: 6
-      name: project_phases
-      label: Project Phases
-      hint: null
-      type: select_one
-      options:
-      - Phase 1
-      - Phase 2
-      - Phase 3
-      - Phase 4
-      - Phase 5
-      required: false
-    - id: 7
-      name: project_review
-      label: Project Review
-      hint: null
-      type: select_one
-      options:
-      - Regularly
-      - As Needed
-      - Quarterly
-      required: false
-    - id: 8
-      name: project_comments
-      label: Project Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - In Progress
-      - Cancelled
+      - External consultants
+      - Compliance leaders
+      - IT support
       required: false
     - id: 10
-      name: user_name
-      label: User Name
-      hint: null
-      type: text
-      options: []
+      name: proposed_phase
+      label: Proposed Project Phase
+      hint: Indicate which phase of the modernization this application covers.
+      type: select_one
+      options:
+      - Discovery
+      - Design
+      - Implementation
+      - Testing
+      - Rollout
+      - Ongoing
       required: false
     - id: 11
-      name: user_email
-      label: User Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: user_phone
-      label: User Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: project_lead
-      label: Project Lead
-      hint: null
-      type: select_one
-      options:
-      - Project Manager
-      - Team Lead
-      - HR Generalist
-      required: false
-    - id: 14
-      name: project_notes
-      label: Project Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: project_attachments
-      label: Project Attachments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: project_attachment_type
-      label: Attachment Type
-      hint: null
-      type: select_one
-      options:
-      - Document
-      - Image
-      required: false
-    - id: 17
-      name: attachment_description
-      label: Attachment Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: attachment_data
-      label: Attachment Data
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: attachment_url
-      label: Attachment URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: project_tags
-      label: Project Tags
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: user_tags
-      label: User Tags
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: project_priority
-      label: Project Priority
-      hint: null
+      name: priority
+      label: Priority
+      hint: Select how urgent this modernization is.
       type: select_one
       options:
       - Low
       - Medium
       - High
       required: false
-    - id: 23
-      name: project_deadline
-      label: Project Deadline
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: project_estimated_time
-      label: Project Estimated Time
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: project_review_cycle
-      label: Project Review Cycle
-      hint: null
+    - id: 12
+      name: review_cadence
+      label: Desired Review Cadence
+      hint: Select how often the project should be reviewed.
       type: select_one
       options:
-      - Regular
-      - As Needed
+      - Weekly
+      - Monthly
       - Quarterly
-      required: true
+      required: false
+    - id: 13
+      name: supporting_documentation
+      label: Supporting Documentation
+      hint: Provide a filename or link to any supporting documents, such as current policies or audit findings.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other context the review board should consider.
+      type: text
+      options: []
+      required: false

@@ -1,198 +1,159 @@
 inputSchema:
   type: object
   properties:
-    title: virtual_fitness_consultation_appointment_form
+    title: Virtual Fitness Consultation Appointment Form
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
       required: true
     - id: 2
-      name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: time
+      name: last_name
+      label: Last Name
+      hint: Enter your last name.
+      type: text
       options: []
       required: true
     - id: 3
-      name: service_type
-      label: Service Type
-      hint: null
-      type: select_one
-      options:
-      - Consultation
-      - Coaching
-      - Training
-      - Workout
-      required: false
+      name: email
+      label: Email
+      hint: The consultation link and confirmation will be sent to this address.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: services
-      label: Services
-      hint: null
-      type: select_multiple
-      options:
-      - Consultation
-      - Coaching
-      - Training
-      - Workout
+      name: phone
+      label: Phone
+      hint: Optional. A number where you can be reached if we need to reschedule.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: appointment_date
-      label: Appointment Date
-      hint: null
-      type: date
-      options: []
+      name: consultation_type
+      label: Consultation Focus
+      hint: Select the main focus of your consultation so we can match you with the right coach.
+      type: select_one
+      options:
+      - Fitness Assessment
+      - Nutrition Guidance
+      - Strength and Conditioning
+      - Injury Recovery Plan
+      - General Fitness Consultation
+      - Other
       required: true
     - id: 6
-      name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: time
-      options: []
-      required: true
+      name: fitness_goal
+      label: Primary Fitness Goal
+      hint: Optional. Choose your main goal so we can prepare for the session.
+      type: select_one
+      options:
+      - Weight Management
+      - Build Muscle
+      - Improve Endurance
+      - General Health
+      - Rehab and Recovery
+      - Other
+      required: false
     - id: 7
-      name: services_info
-      label: Services Info
-      hint: null
-      type: note
-      options: []
-      required: true
+      name: experience_level
+      label: Experience Level
+      hint: Optional. Let us know how long you have been training.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: false
     - id: 8
-      name: client_info
-      label: Client Info
-      hint: null
-      type: note
-      options: []
+      name: current_activity_level
+      label: Current Activity Level
+      hint: Optional. Describe how active you are most weeks.
+      type: select_one
+      options:
+      - Sedentary
+      - Lightly Active
+      - Active
+      - Very Active
       required: false
     - id: 9
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: note
+      name: health_considerations
+      label: Health Considerations
+      hint: Optional. Note any injuries, conditions, or limitations your coach should be aware of before the session.
+      type: text
       options: []
       required: false
     - id: 10
-      name: payment_info
-      label: Payment Info
-      hint: null
-      type: note
+      name: preferred_date
+      label: Preferred Consultation Date
+      hint: Select your preferred day for the consultation.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: preferred_time
+      label: Preferred Consultation Time
+      hint: Select your preferred time of day.
+      type: time
+      options: []
+      required: true
+    - id: 12
+      name: time_zone
+      label: Time Zone
+      hint: Pick the time zone you will be in during the consultation so we confirm the correct local time.
       type: select_one
       options:
-      - Card
-      - Bank
-      - Cash
-      required: false
-    - id: 12
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
+      - UTC-8 (Pacific Time)
+      - UTC-7 (Mountain Time)
+      - UTC-6 (Central Time)
+      - UTC-5 (Eastern Time)
+      - UTC+0 (Greenwich Mean Time)
+      - UTC+1 (Central European Time)
+      - UTC+5:30 (India Standard Time)
+      - UTC+8 (China Standard Time)
+      - UTC+9 (Japan Standard Time)
+      - UTC+10 (Australian Eastern Time)
       required: true
     - id: 13
-      name: payment_status
-      label: Payment Status
-      hint: null
+      name: preferred_platform
+      label: Preferred Video Platform
+      hint: Optional. Choose where you would like the session to take place.
       type: select_one
       options:
-      - Paid
-      - Unpaid
+      - Zoom
+      - Google Meet
+      - Microsoft Teams
+      - Phone Call
+      - No Preference
       required: false
     - id: 14
-      name: services_status
-      label: Services Status
-      hint: null
-      type: select_one
-      options:
-      - Done
-      - Pending
-      - Cancelled
+      name: goals_and_questions
+      label: Goals and Questions
+      hint: Optional. Share what you hope to get out of the consultation, or questions you want answered.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: client_message
-      label: Client Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: additional_message
-      label: Additional Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: services_details
-      label: Services Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: services_additional_details
-      label: Services Additional Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: appointment_location
-      label: Appointment Location
-      hint: null
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Optional. Helps us improve our outreach.
       type: select_one
       options:
-      - Online
-      - In-person
+      - Social Media
+      - Search Engine
+      - Friend or Family
+      - Existing Client
+      - Advertisement
+      - Other
       required: false
-    - id: 20
-      name: appointment_address
-      label: Appointment Address
-      hint: null
-      type: text
-      options: []
+    - id: 16
+      name: booking_consent
+      label: Booking Consent
+      hint: Confirm that the information you provided is accurate and that this form books your consultation.
+      type: select_one
+      options:
+      - Yes, I Confirm
+      - No, I Do Not Confirm
       required: true
-    - id: 21
-      name: appointment_notes
-      label: Appointment Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: appointment_instructions
-      label: Appointment Instructions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: services_description
-      label: Services Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: services_duration
-      label: Services Duration
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: services_scheduling
-      label: Services Scheduling
-      hint: null
-      type: text
-      options: []
-      required: false

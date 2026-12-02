@@ -1,36 +1,27 @@
-# fuel_expense_reimbursement_intake_form - Help Guide
+# Fuel Expense Reimbursement Intake Form - Help Guide
+
 ## Purpose
-The fuel expense reimbursement form is used for submitting fuel-related expenses for reimbursement. This form collects relevant information about the expense, including date, mileage, and fuel type, to process your request.
+This form is used by employees to request reimbursement for fuel purchased for approved business travel. It is used by the employee to document the trip, date, fuel type, and cost, and by finance or a manager to verify the business purpose and process payment. The form collects the employee's identity, the purchase details, and a description of the business reason for the expense.
 
 ## How To Complete This Form
-1. Ensure you are submitting for a genuine fuel expense.
-2. Choose the correct purpose for your fuel expense (Personal, Business, or Both).
-3. Attach a receipt for your fuel expense.
-4. Complete the form with your actual employee name and ID.
-5. Select the department you belong to (if applicable).
+Enter your name, ID, and department as shown in HR records, then fill in the fuel purchase date, fuel type, and amount exactly as shown on your receipt. Select the business purpose that best fits, describe the trip in one sentence, and add the receipt reference before submitting. Attach the actual receipt through the method your organization specifies — do not paste card numbers into the form.
 
 ## Field-by-Field Explanation
-- **Fuel Date** (`fuel_expense_date`, date, required: false): This is the date of your fuel expense.
-  - Please enter the date you purchased or used fuel for your expense.
-- **Mileage** (`mileage`, number, required: false): This is the total mileage used for your expense.
-  - Enter the total number of miles your vehicle was used for your fuel expense.
-- **Odometer Reading** (`odometer_reading`, number, required: false): This is the odometer reading of your vehicle before and after the expense.
-  - Enter the odometer reading before and after your fuel expense to calculate the mileage.
-- **Fuel Type** (`fuel_type`, select_one, required: false): This is the type of fuel you used.
-  - Choose the type of fuel you used for your expense (Gasoline, Diesel, or Alternative).
-- **Amount** (`amount`, number, required: false): This is the amount spent on your fuel expense.
-  - Enter the total amount spent on your fuel expense.
-- **Purpose** (`purpose`, select_multiple, required: false): This is the purpose of your fuel expense.
-  - Choose the purpose of your fuel expense (Personal, Business, or Both).
-- **Reimbursement Request** (`reimbursement_request`, text, required: false): This is a request for reimbursement.
-  - Briefly describe the expense you are requesting reimbursement for.
-- **Receipt Attachment** (`receipt_attachment`, text, required: false): This is a receipt attachment for your expense.
-  - Attach a receipt for your fuel expense.
-- **Employee Name** (`employee_name`, text, required: false): This is your employee name.
-  - Enter your actual employee name.
-- **Employee ID** (`employee_id`, number, required: false): This is your employee ID.
-  - Enter your actual employee ID.
-- **Department** (`department`, select_multiple, required: false): This is the department you belong to.
-  - If applicable, select the department you belong to (Human Resources, Operations, or Engineering).
+* **Employee Name** (`employee_name`, text, required): Full name for payment and audit records.
+* **Employee ID** (`employee_id`, text, required): Payroll or HR identifier.
+* **Department** (`department`, select_one, required): Department to be charged.
+* **Fuel Purchase Date** (`fuel_expense_date`, date, required): Date on the receipt.
+* **Fuel Type** (`fuel_type`, select_one, required): Gasoline, diesel, or alternative.
+* **Amount Paid** (`amount`, number, required): Total on the receipt, numbers only.
+* **Miles Driven for Business** (`mileage`, number, optional): Business miles if your policy reimburses by mileage as well as fuel cost; leave blank if not applicable.
+* **Odometer Reading at Fill-Up** (`odometer_reading`, number, optional): Only if your fleet policy requires an odometer log.
+* **Business Purpose** (`purpose`, select_one, required): Category that explains why the trip was necessary.
+* **Reimbursement Description** (`reimbursement_request`, text, required): One-sentence context such as destination and meeting.
+* **Receipt Reference** (`receipt_reference`, text, required): Receipt number or file reference so finance can match the claim to the receipt.
 
-Note: Some fields are not required, but please ensure you fill out all relevant fields for accurate processing of your reimbursement request.
+## Tips
+* Submit one form per fuel purchase; do not bundle multiple receipts into the Amount field.
+* Keep the original receipt until reimbursement is confirmed, even though you only enter the reference here.
+
+## Before Publishing
+This form initiates a reimbursement request; it does not itself approve payment or certify tax compliance. Verify that the department list matches your cost-center structure, decide whether you require both odometer and mileage entries or only one, and communicate the receipt-attachment method and retention period before publishing. Do not collect full payment card numbers or bank details in this form — handle those through your secure expense or payroll system. Make clear that personal fuel use should not be submitted here and that personal and commuting miles are handled under your separate travel policy.

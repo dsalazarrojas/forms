@@ -4,82 +4,158 @@ inputSchema:
     title: Park Supervision Checklist
     pages:
     - id: 1
-      name: park_inspections
-      label: Park Inspections
-      hint: null
+      name: section_header_report
+      label: -- Report Details --
+      hint: When and where the check took place
       type: note
       options: []
       required: false
     - id: 2
-      name: hazards_reported
-      label: Hazards Reported
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: park_name
+      label: Park or Site Name
+      hint: Name of the park or site being checked
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: photos_collected
-      label: Photos Collected
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Your name
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: notes_collected
-      label: Notes Collected
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 5
-      name: staff_contractor_photos
-      label: Staff or Contractor Photos
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: staff_contractor_notes
-      label: Staff or Contractor Notes
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 7
-      name: date
+      name: check_date
       label: Date
-      hint: null
+      hint: Today's date
       type: date
       options: []
-      required: false
-    - id: 8
-      name: time
+      required: true
+    - id: 5
+      name: check_time
       label: Time
-      hint: null
+      hint: Time of the check
       type: time
       options: []
+      required: true
+    - id: 6
+      name: section_header_playground
+      label: -- Playground and Equipment --
+      hint: Confirm these items during your walk-through
+      type: note
+      options: []
       required: false
+    - id: 7
+      name: playground_inspected
+      label: Playground and Equipment Inspected for Hazards
+      hint: Select "Yes" after a visual inspection
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: components_secure
+      label: No Loose or Damaged Components
+      hint: Swings, slides, and fasteners are secure
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: location
-      label: Location
-      hint: null
-      type: text
+      name: section_header_grounds
+      label: -- Grounds and Facilities --
+      hint: Check the public areas and buildings
+      type: note
       options: []
       required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: walkways_clear
+      label: Walkways and Paths Clear of Debris and Hazards
+      hint: No obstructions, litter, or tripping hazards
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: restrooms_checked
+      label: Restrooms Clean and Stocked
+      hint: Confirm supplies are available
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: trash_emptied
+      label: Trash Receptacles Emptied and Not Overflowing
+      hint: Note any bins that need attention in the comments
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: signage_ok
+      label: Signage Present and Legible
+      hint: Rules, hours, and safety signs are visible
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: section_header_safety
+      label: -- Safety and Follow-Up --
+      hint: Report anything that needs action
+      type: note
+      options: []
+      required: false
+    - id: 15
+      name: hazards_reported
+      label: Hazards Found Were Reported to the Appropriate Channel
+      hint: Select "Yes" after filing any hazard reports
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: incidents_recorded
+      label: Any Incidents Were Recorded and Handled Per Procedure
+      hint: Select "Yes" after following your incident process
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 17
+      name: hazards_details
+      label: Hazard Details
+      hint: Describe any hazards found and how they were handled
       type: text
       options: []
       required: false
+    - id: 18
+      name: comments
+      label: Comments
+      hint: Anything the next shift should know
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: section_header_signoff
+      label: -- Sign-Off --
+      hint: Confirm the checklist is complete
+      type: note
+      options: []
+      required: false
+    - id: 20
+      name: supervisor_signature
+      label: Supervisor Signature
+      hint: Type your full name to sign
+      type: text
+      options: []
+      required: true

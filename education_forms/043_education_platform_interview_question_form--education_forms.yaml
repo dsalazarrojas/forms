@@ -5,157 +5,137 @@ inputSchema:
     pages:
     - id: 1
       name: candidate_name
-      label: candidate_name
-      hint: null
+      label: Candidate Full Name
+      hint: Enter your full name as you would like it shown on your application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: email
-      hint: null
+      name: contact_email
+      label: Email Address
+      hint: Enter the email address where the interview team can contact you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where you can be reached for interview scheduling.
       type: text
       options: []
       required: false
     - id: 4
-      name: select_one
-      label: what_is_your_current_location
-      hint: null
+      name: current_location
+      label: Current Location
+      hint: Select the region where you are currently based.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      - North America
+      - Latin America
+      - Europe
+      - Africa
+      - Middle East
+      - Asia
+      - Oceania
+      required: true
     - id: 5
-      name: select_multiple
-      label: what_skills_are_you_familiar_with
-      hint: null
+      name: relevant_skills
+      label: Skills You Are Familiar With
+      hint: Select all the skills you have experience with.
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      - option 6
+      - Lesson planning
+      - Classroom management
+      - Curriculum design
+      - Educational technology
+      - Assessment and testing
+      - Special education
       required: false
     - id: 6
       name: education_background
-      label: what_is_your_education_background
-      hint: null
+      label: Education Background
+      hint: Describe your education, including degrees, certifications, and the institutions you attended.
       type: text
       options: []
       required: false
     - id: 7
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
+      name: current_job_title
+      label: Current Job Title
+      hint: Enter your current job title, if you are employed.
+      type: text
       options: []
       required: false
     - id: 8
-      name: time_of_day
-      label: time_of_day
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: experience_level
+      label: Level of Experience
+      hint: Select the level of experience that best describes you.
+      type: select_one
+      options:
+      - Student or new graduate
+      - Entry level (0-2 years)
+      - Mid level (3-5 years)
+      - Senior level (6+ years)
+      required: true
     - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: select_multiple
-      label: what_is_your_level_of_experience
-      hint: null
+      name: languages_spoken
+      label: Languages You Speak
+      hint: Select all the languages you can work in.
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      - option 6
+      - English
+      - Spanish
+      - French
+      - German
+      - Mandarin
+      - Arabic
+      - Other
       required: false
+    - id: 10
+      name: english_proficiency
+      label: English Proficiency
+      hint: Select the level of English proficiency that best describes your speaking and writing.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Fluent or native
+      required: true
     - id: 11
-      name: date_of_application
-      label: date_of_application
-      hint: null
-      type: date
-      options: []
+      name: area_of_expertise
+      label: Area of Expertise
+      hint: Select the subject areas you can teach or support.
+      type: select_multiple
+      options:
+      - Mathematics
+      - Science
+      - Languages
+      - Humanities
+      - Computer science
+      - Arts and music
       required: false
     - id: 12
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: teaching_availability
+      label: Preferred Availability
+      hint: Select the times of day you are generally available.
+      type: select_multiple
+      options:
+      - Mornings
+      - Afternoons
+      - Evenings
+      - Weekends
       required: false
     - id: 13
-      name: phone_number
-      label: phone_number
-      hint: null
+      name: interview_notes
+      label: Additional Notes
+      hint: Add any other information you want the interview team to know about you.
       type: text
       options: []
       required: false
     - id: 14
-      name: select_one
-      label: what_is_your_current_job_title
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 15
-      name: select_multiple
-      label: what_is_your_language
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 16
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: application_date
+      label: Application Date
+      hint: Select the date you are submitting this form.
+      type: date
       options: []
-      required: false
-    - id: 17
-      name: select_one
-      label: what_is_your_level_of_english_proficiency
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 18
-      name: select_multiple
-      label: what_is_your_area_of_expertise
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      - option 6
       required: false

@@ -1,33 +1,28 @@
-# credit_repair_application_form - Help Guide
+# Credit Repair Service Application - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from individuals applying for credit repair services. By filling out this form, you will be able to provide personalized recommendations for improving your credit score and reducing debt.
+This form collects the information a credit repair company needs to open a new client file and assess your current credit situation. It is filled out by individuals (or business owners) who want help disputing inaccuracies on their credit report, understanding their score, or planning how to improve their credit. The information gathered here is used to verify your identity against the credit bureaus, understand your financial goals, and prepare a personalized service agreement.
 
 ## How To Complete This Form
-1. Fill out the form with your information as requested.
-2. Ensure all required fields are completed before submitting the form.
-3. Double-check your information for accuracy before submitting.
+1. Fill out each required field with your current information.
+2. For your credit score, enter the most recent score you have seen; an estimate is acceptable.
+3. Review your answers for accuracy before submitting, since identity details such as your name, address, and date of birth are used to match you to your credit file.
 
 ## Field-by-Field Explanation
-- **Full Name** (`full_name`, text, required): Enter your full name as it appears on your government-issued ID.
-- **Email** (`email`, email, required): Enter your email address to contact you regarding your application.
-- **Phone Number** (`phone_number`, text, required): Enter your phone number where you can be reached.
-- **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth in the format MM/DD/YYYY.
-- **Address** (`address`, text, required): Enter your current address.
-- **Employment Status** (`employment_status`, select_one, required): Choose your current employment status from the options provided.
-- **Income** (`income`, number, required): Enter your annual income.
-- **Loan Amount** (`loan_amount`, number, required): Enter the amount you are looking to repair your credit for.
-- **Credit Score** (`credit_score`, number, required): Enter your current credit score.
-- **Loan Terms** (`loan_terms`, select_multiple, required): Choose the loan terms you are interested in (e.g., 30, 60, 90 days).
-- **Credit Agency** (`credit_agency`, text, required): Enter the credit agency you have a relationship with.
-- **Client ID** (`client_id`, text, optional): If you have a client ID with the credit agency, enter it here.
-- **Client Type** (`client_type`, select_one, required): Choose whether your account is for personal or business purposes.
-- **Loan Terms Note** (`loan_terms_note`, note, optional): If you have any additional information about your loan terms, enter it here.
-- **Loan Amount Note** (`loan_amount_note`, note, optional): If you have any additional information about your loan amount, enter it here.
-- **Credit Score Note** (`credit_score_note`, note, optional): If you have any additional information about your credit score, enter it here.
-- **Credit Agency Note** (`credit_agency_note`, note, optional): If you have any additional information about your credit agency, enter it here.
-- **Employment Status Note** (`employment_status_note`, note, optional): If you have any additional information about your employment status, enter it here.
-- **Loan Terms Note** (`loan_terms_note`, note, optional): If you have any additional information about your loan terms, enter it here.
-- **Client ID Note** (`client_id_note`, note, optional): If you have any additional information about your client ID, enter it here.
-- **Loan Amount Note** (`loan_amount_note`, note, optional): If you have any additional information about your loan amount, enter it here.
-- **Credit Score Note** (`credit_score_note`, note, optional): If you have any additional information about your credit score, enter it here.
-- **Credit Agency Note** (`credit_agency_note`, note, optional): If you have any additional information about your credit agency, enter it here.
+- **Full Name** (`full_name`, text, required): Enter your full legal name as it appears on your government-issued ID.
+- **Email Address** (`email`, email, required): Enter the email address where you want to receive updates about your application.
+- **Phone Number** (`phone_number`, text, required): Enter the phone number where you can be reached during business hours.
+- **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth; this helps the credit bureaus match you to the correct credit file.
+- **Current Mailing Address** (`address`, text, required): Enter your current street address, city, state, and ZIP code.
+- **Employment Status** (`employment_status`, select_one, optional): Select the option that best describes your current work situation.
+- **Monthly Gross Income** (`income`, number, optional): Optional. Enter your approximate monthly income before taxes to give context to your financial situation.
+- **Current Credit Score** (`credit_score`, number, required): Enter the credit score you most recently saw. If you are not sure, give your best estimate.
+- **Credit Bureau Used** (`credit_bureau`, select_one, optional): Select the bureau whose report or score you are referencing, if you know it.
+- **Primary Credit Goal** (`primary_goal`, select_one, required): Select what you most want help with so we can tailor your service plan.
+- **Application Type** (`client_type`, select_one, required): Choose whether this application is for your personal credit file or a business credit file.
+
+## Before Publishing
+- Credit repair is a regulated activity in the United States (Credit Repair Organizations Act, "CROA"). This form collects intake data but does not by itself constitute your CROA-required written contract, which must include your 3-day right to cancel. Make sure your service agreement is prepared separately and reviewed by a qualified attorney.
+- Do not guarantee or promise any specific credit score increase, removal of items, or credit outcome. State clearly in your marketing and intake materials that results vary and that credit repair cannot fix accurate, verifiable negative information.
+- Never collect Social Security numbers or full account numbers through this public form. If you need them to pull a credit report, gather them through a secure, encrypted channel and only with the consumer's written consent, in line with the Fair Credit Reporting Act.
+- This form collects personal financial information. Store responses securely, restrict access to staff who need it, and follow your local data privacy requirements (including any breach-notification rules) when handling this data.

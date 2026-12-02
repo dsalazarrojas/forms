@@ -1,96 +1,88 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: new_location_form
+    title: New Business Location Registration Form
     pages:
     - id: 1
-      name: new_location_name
-      label: Enter New Location Name
-      hint: null
+      name: location_name
+      label: New Location Name
+      hint: Display or branch name for the new location
       type: text
       options: []
       required: true
     - id: 2
-      name: location_address
-      label: Enter Address
-      hint: null
+      name: street_address
+      label: Street Address
+      hint: Street and number of the new location
       type: text
       options: []
       required: true
     - id: 3
       name: city
-      label: Enter City
-      hint: null
+      label: City
+      hint: City where the location is situated
       type: text
       options: []
       required: true
     - id: 4
       name: postal_code
-      label: Enter Postal Code
-      hint: null
+      label: Postal Code
+      hint: Postal or ZIP code
       type: text
       options: []
       required: true
     - id: 5
       name: country
-      label: Enter Country
-      hint: null
+      label: Country
+      hint: Country of the new location
       type: text
       options: []
       required: true
     - id: 6
-      name: contact_phone
-      label: Enter Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: location_type
+      label: Location Type
+      hint: Primary use of the new location
+      type: select_one
+      options:
+      - Retail store
+      - Office
+      - Warehouse or distribution
+      - Branch or service center
+      - Residential or mixed use
+      - Other
+      required: true
     - id: 7
-      name: email
-      label: Enter Email
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number where staff at the location can be reached
       type: text
       options: []
       required: false
     - id: 8
       name: contact_email
-      label: Enter Contact E-mail
-      hint: null
+      label: Contact Email
+      hint: Email for correspondence about this location
       type: email
       options: []
       required: true
     - id: 9
-      name: business_type
-      label: Business Type
-      hint: null
-      type: select_one
-      options:
-      - Business Type
-      - Residential
-      - Other
-      required: true
+      name: opening_date
+      label: Expected Opening Date
+      hint: When you plan to open or move into the location
+      type: date
+      options: []
+      required: false
     - id: 10
-      name: expansion_reason
-      label: Expansion Reason
-      hint: null
+      name: location_reason
+      label: Reason for New Location
+      hint: Briefly describe why this location is being added (e.g., expansion, relocation, new market)
       type: text
       options: []
       required: false
     - id: 11
-      name: relocation_reason
-      label: Relocation Reason
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Floor, suite, access instructions, or other details
       type: text
       options: []
       required: false

@@ -1,64 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: scanner_usage_feedback_form
+    title: Scanner Usage Feedback Survey
     pages:
     - id: 1
       name: user_name
-      label: Enter user name
-      hint: null
+      label: Your Name
+      hint: So we can associate this feedback with you and follow up if needed.
       type: text
       options: []
       required: true
     - id: 2
-      name: scanner_type
-      label: Scanner type
-      hint: null
-      type: select_multiple
-      options:
-      - flatbed scanner
-      - handheld scanner
-      - standalone scanner
-      required: true
-    - id: 3
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: rating
-      label: Rating
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: comment
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: contact
-      label: Contact
-      hint: null
+      label: Email Address
+      hint: We may send follow-up questions about the issues you describe.
       type: email
       options: []
       required: true
-    - id: 7
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional - only if you prefer to be called about your feedback.
       type: text
       options: []
       required: false
+    - id: 4
+      name: scanner_type
+      label: Scanner Type Used
+      hint: Pick the type of scanner your feedback covers. Submit one form per scanner type.
+      type: select_one
+      options:
+      - Flatbed scanner
+      - Handheld scanner
+      - Standalone kiosk scanner
+      required: true
+    - id: 5
+      name: device_location
+      label: Where The Scanner Is Used
+      hint: This helps us tell apart problems that only show up in certain environments.
+      type: select_one
+      options:
+      - Office
+      - Home
+      - Warehouse or production floor
+      - Retail counter
+      - Other
+      required: false
+    - id: 6
+      name: usage_frequency
+      label: How Often You Use It
+      hint: Roughly how often you use this scanner.
+      type: select_one
+      options:
+      - Daily
+      - A few times a week
+      - A few times a month
+      - Rarely
+      required: false
+    - id: 7
+      name: rating
+      label: Overall Satisfaction 1 To 5
+      hint: Rate the scanner overall, where 1 means very dissatisfied and 5 means very satisfied.
+      type: number
+      options: []
+      required: true
     - id: 8
-      name: assigned_to
-      label: Assigned to
-      hint: null
+      name: feedback
+      label: What Worked And What Did Not
+      hint: Describe setup, scan quality, speed, software, and any problems you have run into.
       type: text
       options: []
       required: true
+    - id: 9
+      name: improvement_suggestion
+      label: One Improvement You Would Suggest
+      hint: If we could change one thing about this scanner, what should it be?
+      type: text
+      options: []
+      required: false

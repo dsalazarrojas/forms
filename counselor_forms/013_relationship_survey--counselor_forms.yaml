@@ -1,287 +1,144 @@
 inputSchema:
   type: object
   properties:
-    title: relationship_survey
+    title: Couples Counseling Relationship Survey
     pages:
     - id: 1
       name: relationship_survey
-      label: Relationship Survey
-      hint: null
+      label: Your Full Name
+      hint: The partner completing this survey. Each partner submits their own copy separately.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: partner_1_name
-      label: Partner 1 Name
-      hint: null
-      type: text
+      name: partner_1_age
+      label: Your Age
+      hint: Optional - helps your counselor tailor examples and exercises.
+      type: number
       options: []
       required: false
     - id: 3
-      name: partner_1_age
-      label: Partner 1 Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
       name: partner_2_name
-      label: Partner 2 Name
-      hint: null
+      label: Partner's Full Name
+      hint: The person you are in the relationship with.
       type: text
+      options: []
+      required: true
+    - id: 4
+      name: partner_2_age
+      label: Partner's Age
+      hint: Optional - your best estimate is fine if you are unsure.
+      type: number
       options: []
       required: false
     - id: 5
-      name: partner_2_age
-      label: Partner 2 Age
-      hint: null
+      name: how_long
+      label: How Long Have You Been Together?
+      hint: Count the whole relationship, including any breaks.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-3 years
+      - 4-7 years
+      - 8-15 years
+      - More than 15 years
+      required: true
+    - id: 6
+      name: relationship_status
+      label: Current Relationship Status
+      hint: Pick the closest match.
+      type: select_one
+      options:
+      - Dating exclusively
+      - Engaged
+      - Married
+      - Long-term partners, not married
+      - Separated
+      - Divorced, considering reconciliation
+      - It's complicated
+      - Other
+      required: true
+    - id: 7
+      name: relationship_satisfaction
+      label: Overall Relationship Satisfaction
+      hint: How satisfied are you with the relationship as it is today?
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 8
+      name: relationship_satisfaction_2
+      label: Satisfaction Score (1-10)
+      hint: Optional - rate today's relationship from 1 (miserable) to 10 (excellent). Your counselor uses this to track change over time.
       type: number
       options: []
       required: false
-    - id: 6
-      name: how_long
-      label: How long have you been together?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      required: false
-    - id: 7
-      name: relationship_status
-      label: Relationship Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      required: false
-    - id: 8
-      name: relationship_satisfaction
-      label: Relationship Satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
     - id: 9
       name: reasons_for_relationship_satisfaction
-      label: Reasons for Relationship Satisfaction
-      hint: null
+      label: What Works Well
+      hint: Select every strength you see in the relationship right now.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
+      - Communication
+      - Trust
+      - Shared goals and values
+      - Physical affection and intimacy
+      - Humor and friendship
+      - Parenting teamwork
+      - Money management
+      - Support during hard times
+      - Quality time together
       required: false
     - id: 10
       name: relationship_problems
-      label: Relationship Problems
-      hint: null
+      label: Main Challenges Right Now
+      hint: Select everything currently causing tension, or None currently.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      required: false
+      - Communication breakdowns
+      - Trust or jealousy
+      - Money disagreements
+      - Parenting differences
+      - Intimacy concerns
+      - Work-life balance
+      - Household responsibilities
+      - Extended family involvement
+      - Alcohol or substance use
+      - None currently
+      required: true
     - id: 11
       name: how_to_improve
-      label: How to Improve
-      hint: null
+      label: What You'd Most Like to Improve First
+      hint: One or two sentences on the change that would matter most to you.
       type: text
       options: []
       required: false
     - id: 12
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      name: comments_2
+      label: Previous Counseling Experience
+      hint: Have either of you attended counseling before - together or individually?
+      type: select_one
+      options:
+      - Yes, together
+      - Yes, individually
+      - Yes, both
+      - 'No'
       required: false
     - id: 13
-      name: relationship_satisfaction_2
-      label: Relationship Satisfaction 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: relationship_status_2
-      label: Relationship Status 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      required: false
-    - id: 15
-      name: partner_1_relationship_satisfaction
-      label: Partner 1 Relationship Satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 16
-      name: partner_2_relationship_satisfaction
-      label: Partner 2 Relationship Satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 17
-      name: reasons_for_partner_1_relationship_satisfaction
-      label: Reasons for Partner 1 Relationship Satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      required: false
-    - id: 18
-      name: reasons_for_partner_2_relationship_satisfaction
-      label: Reasons for Partner 2 Relationship Satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      required: false
-    - id: 19
-      name: partner_1_relationship_problems
-      label: Partner 1 Relationship Problems
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      required: false
-    - id: 20
-      name: partner_2_relationship_problems
-      label: Partner 2 Relationship Problems
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      required: false
-    - id: 21
-      name: comments_2
-      label: Comments 2
-      hint: null
+      name: comments
+      label: Goals for Counseling
+      hint: What do you hope is different after counseling? Be as specific as you can.
       type: text
       options: []
       required: false
-    - id: 22
-      name: relationship_satisfaction_3
-      label: Relationship Satisfaction 3
-      hint: null
-      type: number
+    - id: 21
+      name: relationship_status_2
+      label: Anything Else Your Counselor Should Know
+      hint: Optional - context about your situation, major recent events, or concerns about starting counseling.
+      type: text
       options: []
-      required: false
-    - id: 23
-      name: relationship_status_3
-      label: Relationship Status 3
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      required: false
-    - id: 24
-      name: partner_1_relationship_satisfaction_3
-      label: Partner 1 Relationship Satisfaction 3
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 25
-      name: partner_2_relationship_satisfaction_3
-      label: Partner 2 Relationship Satisfaction 3
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
       required: false

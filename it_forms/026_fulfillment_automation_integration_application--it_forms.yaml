@@ -4,198 +4,104 @@ inputSchema:
     title: Fulfillment Automation Integration Application
     pages:
     - id: 1
-      name: integration_request
-      label: Integration Request
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: vendor_info
-      label: Vendor Info
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Full name of the person requesting this integration.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: requester_email
+      label: Your Work Email
+      hint: Used to send you updates about this integration request.
+      type: email
+      options: []
+      required: true
     - id: 3
+      name: company_name
+      label: Company Name
+      hint: The company that owns the brand or stores being connected.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: ecommerce_brand
       label: Ecommerce Brand
-      hint: null
+      hint: The brand or online store that will use this integration (e.g., "Acme Apparel").
       type: text
       options: []
-      required: false
-    - id: 4
-      name: logistics_details
-      label: Logistics Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: integration_type
-      label: Type
-      hint: null
+      name: vendor_info
+      label: Vendor or Platform to Connect
+      hint: The fulfillment provider, warehouse system, or logistics platform to integrate with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: integration_url
-      label: URL
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: integration_type
+      label: Integration Type
+      hint: What kind of connection you are applying for.
+      type: select_one
+      options:
+      - order sync
+      - inventory sync
+      - shipping and tracking
+      - returns management
+      - multi-system data sync
+      - other
+      required: true
     - id: 7
-      name: integration_username
-      label: Username
-      hint: null
-      type: text
+      name: integration_description
+      label: What Should This Integration Do?
+      hint: Describe the workflow you need, for example how orders should flow and what data must stay in sync.
+      type: textarea
       options: []
-      required: false
+      required: true
     - id: 8
-      name: integration_password
-      label: Password
-      hint: null
+      name: integration_url
+      label: API Documentation or Endpoint URL
+      hint: A link to the vendor's API docs or endpoint, if you have it.
       type: text
       options: []
       required: false
     - id: 9
-      name: api_keys
-      label: API Keys
-      hint: null
+      name: authentication_method
+      label: Authentication Method
+      hint: How the integration will authenticate with the vendor system.
+      type: select_one
+      options:
+      - API key
+      - OAuth
+      - basic auth (username and password)
+      - not sure yet
+      - other
+      required: true
+    - id: 10
+      name: integration_username
+      label: Account Username (Optional)
+      hint: The vendor account username for this integration, if you have it. Do not enter passwords here — they will be handled securely.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: api_credentials
-      label: API Credentials
-      hint: null
-      type: select_multiple
-      options:
-      - API User
-      - API Password
-      - API Key
       required: false
     - id: 11
-      name: api_credentials_2
-      label: API Credentials 2
-      hint: null
-      type: select_multiple
-      options:
-      - API Key
-      - API Secret
-      - API Token
+      name: integration_notes
+      label: Additional Details
+      hint: Anything else the integration team should know, such as volume estimates or deadlines.
+      type: textarea
+      options: []
       required: false
     - id: 12
-      name: api_credentials_3
-      label: API Credentials 3
-      hint: null
-      type: select_multiple
-      options:
-      - API User
-      - API Password
-      - API Token
-      required: false
-    - id: 13
-      name: integration_status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 14
-      name: integration_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: integration_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: integration_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: integration_request_id
-      label: Request ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: integration_request_date
+      name: requested_date
       label: Request Date
-      hint: null
+      hint: Today's date.
       type: date
       options: []
-      required: false
-    - id: 19
-      name: integration_request_time
-      label: Request Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: assigned_tool
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: assigned_user
-      label: User
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - johndoe
-      - janedoe
-      required: false
-    - id: 22
-      name: integration_priority
-      label: Priority
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 23
-      name: integration_due_date
-      label: Due Date
-      hint: null
+      required: true
+    - id: 13
+      name: preferred_go_live_date
+      label: Preferred Go-Live Date
+      hint: When you would like the integration to be live, if you have a target date.
       type: date
       options: []
-      required: false
-    - id: 24
-      name: integration_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: integration_status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Done
-      - Active
       required: false

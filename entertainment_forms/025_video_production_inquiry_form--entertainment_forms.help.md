@@ -1,35 +1,42 @@
-# video_production_inquiry_form - Help Guide
+# Video Production Inquiry — Help Guide
+
 ## Purpose
-This form is used to gather information for video production projects.
+
+This form is how clients request a quote and availability from a video production team. It is used by businesses, artists, event organizers, and content creators planning commercials, corporate videos, music videos, documentaries, or social media content. You describe the video you want made, pick the production type and formats, share a budget range and timeline, and add links to references. The producer replies with a tailored proposal, questions, or a scheduling call.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the project title and description.
-2. Enter the URL of the project (if applicable).
-3. Enter the name of the contact person.
-4. Enter the contact email.
-5. Enter the contact phone number.
-6. Select the production type (e.g., 2D, 3D, 360).
-7. Select the video format (e.g., 2D, 3D, 360).
-8. Enter the budget for the project.
-9. Enter the expected delivery date for the project.
-10. Enter the current project status (if applicable).
+1. Give the project a working title, then describe what you want produced — goal, audience, rough length, must-haves.
+2. Paste any reference links: example videos, style boards, your website, or existing footage.
+3. Tell us who you are: name, email, and optionally a phone number.
+4. Choose the type of production that best matches your project.
+5. Select which video formats you need (most projects only need standard 2D).
+6. Share a budget range if you have one — "Not sure yet" is a perfectly good answer.
+7. Add a hard deadline date if one exists, and pick your general timeline.
 
 ## Field-by-Field Explanation
-- **Project Title** (`project_title`, text, required): Enter the title of the project.
-- **Project Description** (`project_description`, text, required): Enter a brief description of the project.
-- **Project URL** (`project_url`, text, optional): Enter the URL of the project (if applicable).
-- **Client Name** (`contact_name`, text, optional): Enter the name of the client.
-- **Contact Email** (`contact_email`, email, optional): Enter the email address of the contact person.
-- **Contact Phone** (`contact_phone`, text, optional): Enter the phone number of the contact person.
-- **Production Type** (`production_type`, text, required): Select the type of production (e.g., 2D, 3D, 360).
-- **Video Format** (`video_format`, select_multiple, required): Select the video format (e.g., 2D, 3D, 360).
-- **Budget** (`budget`, text, optional): Enter the budget for the project.
-- **Delivery Date** (`delivery_date`, date, required): Enter the expected delivery date for the project.
-- **Project Status** (`project_status`, text, optional): Enter the current status of the project (if applicable).
+
+* **Working Project Title** (`project_title`, text, optional): A short handle for the project so we can refer to it consistently. TBD is fine at this stage.
+* **What Do You Want Produced?** (`project_description`, text, required): The core of your inquiry — what the video is for, who it speaks to, how long it should run, and anything it absolutely must include.
+* **Reference Links** (`project_url`, text, optional): Public URLs to videos or styles you like. References cut days off pre-production back-and-forth.
+* **Your Name** (`contact_name`, text, required): Who we address the proposal to.
+* **Email Address** (`contact_email`, email, required): Where the quote and follow-up questions go.
+* **Phone Number** (`contact_phone`, text, optional): For clients who prefer talking through details live.
+* **Type of Production** (`production_type`, select_one, required): Commercial, corporate/training, music video, documentary/film, event coverage, social content, animation, or other.
+* **Video Formats Needed** (`video_format`, select_multiple, optional): Standard 2D, 3D/stereoscopic, or 360°/VR — pick all that apply; leave blank if unsure and we'll recommend.
+* **Estimated Budget Range** (`budget`, select_one, optional): Six ranges from under $2,500 to over $50,000, plus "Not sure yet."
+* **Hard Deadline (If Any)** (`delivery_date`, date, optional): A fixed finish-by date tied to a premiere, air date, or launch.
+* **How Soon Do You Need the Final Video?** (`project_status`, select_one, optional): Your general timeline, from within 2 weeks to flexible/exploring.
 
 ## Tips
-- Make sure to fill in all required fields.
-- Double-check your information before submitting the form.
-- If you're unsure about any field, contact the project manager for clarification.
+
+* The more specific your description, the more accurate the first quote — vague inquiries get wide price ranges.
+* Budget honesty saves rounds of revision: a range tells us what's realistic for crews, locations, and animation time.
+* Make sure reference links are public; private or expired links get skipped.
+
+## Before publishing
+
+* Replies based on this inquiry are estimates, not contracts — make sure your follow-up quotes state scope, revision counts, and payment terms in writing before any work starts.
+* The form collects client contact details; publish a privacy note covering how inquiry data is stored and for how long.
+* There is no file upload on this form — clients share materials by link only. If you want briefs and assets uploaded directly, attach a file-upload service before publishing.
+* State your usual response window (for example, two business days) near the form so clients know when to expect a reply.

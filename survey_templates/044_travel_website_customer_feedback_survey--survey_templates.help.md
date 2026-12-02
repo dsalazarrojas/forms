@@ -1,29 +1,27 @@
 # Travel Website Customer Feedback Survey - Help Guide
+
 ## Purpose
-This form is designed to gather your thoughts and opinions about our travel website. Your feedback will help us improve your experience and provide better services in the future.
+This survey collects feedback from customers who booked travel through a travel website. It asks about the type of trip, how the booking was made, ease of use of the site, what worked well, and what could be improved, so the website team can prioritize fixes and enhance the booking experience.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Read each question carefully and answer honestly.
-2. Select one or multiple options for each field, depending on your experience.
-3. Fill in any text fields as requested.
-4. Submit your feedback by clicking the "Submit" button.
+Answer each question honestly based on your most recent booking. Select one option for single-choice questions and all that apply for multi-select questions. The contact field is optional and only needed if you want a follow-up. Submit once when finished.
 
 ## Field-by-Field Explanation
+* **Type of Travel Booked** — Domestic, international, business, leisure, or other. Required.
+* **How Did You Book?** — Primary channel: website, agency, mobile app, or phone. Required.
+* **Destination** — City or country you traveled to.
+* **When Did You Travel?** — Approximate date of your trip.
+* **Overall Travel Satisfaction** — Rating from very satisfied to very dissatisfied. Required.
+* **Website Experience Rating** — How you rate using the website itself. Required.
+* **What Did You Like Most?** — Check all helpful features: search, pricing, content, navigation, support.
+* **What Could Be Improved?** — Check any frustrating areas: search, pricing clarity, speed, accuracy, support.
+* **Suggestions for Improvement** — Your open-ended ideas for making the experience better.
+* **How Likely Are You to Recommend Us?** — Likelihood of recommending the site to others.
+* **Email Address** — Optional, only if you want us to follow up on your feedback.
 
-* **introduction** (`introduction`, `note`, required: false): This is a brief welcome message to introduce the survey.
-* **how_did_you_book_your_travel** (`travel_type`, `select_one`, required: false): Please select the type of travel you booked (domestic, international, or other).
-* **how_did_you_book_your_travel** (`travel_booking_method`, `select_multiple`, required: false): Select all the ways you booked your travel (direct, agency, online, or offline).
-* **when_did_you_travel** (`travel_dates`, `date`, required: false): If you remember, please enter the dates of your travel.
-* **where_did_you_travel_to** (`travel_destination`, `text`, required: false): Write the name of the city or location you traveled to.
-* **how_did_you_feel_about_your_travel** (`travel_experience`, `select_one`, required: false): Please rate your experience (very satisfactory, satisfactory, neutral, or dissatisfactory).
-* **how_did_you_feel_about_your_website_experience** (`website_experience`, `select_one`, required: false): Rate your experience with our website (very satisfactory, satisfactory, neutral, or dissatisfactory).
-* **what_feature_do_you_like_most_about_your_website** (`website_feature`, `select_multiple`, required: false): Select the features you liked most about our website (design, content, or navigation).
-* **what_feature_do_you_dislike_most_about_your_website** (`website_feature_2`, `select_multiple`, required: false): Select the features you disliked most about our website (design, content, or navigation).
-* **website_improvement_suggestions** (`website_feature_3`, `text`, required: false): If you have any suggestions for improvement, write them down here.
-* **email** (`email`, `email`, required: false): Enter your email address so we can contact you back.
-* **phone** (`phone`, `text`, required: false): Enter your phone number so we can contact you back.
-* **how_did_you_feel_about_your_travel_website** (`website_experience_2`, `select_one`, required: false): Rate your experience with our travel website (very satisfactory, satisfactory, neutral, or dissatisfactory).
-* **what_do_you_like_most_about_your_website** (`website_feature`, `select_multiple`, required: false): Select the features you like most about our website (design, content, or navigation).
-* **what_do_you_dislike_most_about_your_website** (`website_feature_2`, `select_multiple`, required: false): Select the features you dislike most about our website (design, content, or navigation).
+## Before Publishing
+Make clear that the survey is for website and service improvement and that leaving contact details is optional and implies consent to be contacted once about the feedback. Do not promise discounts or rewards in the form unless you have a fulfillment process in place. Keep responses aggregated and anonymous where possible, and store any email addresses separately with access limited to the customer-insights team. Review the destination and date fields to ensure they match the trip data your site actually collects, so feedback can be linked to real bookings if the respondent opts in.
+
+## Tips
+* If you had more than one recent trip, answer for the most recent one unless the survey asks otherwise.
+* Use the open-ended suggestions field for details that the checkbox options do not cover.

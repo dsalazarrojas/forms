@@ -1,30 +1,25 @@
-# corporate_tax_audit_request_application_form - Help Guide
+# Corporate Tax Audit Request Form - Help Guide
+
 ## Purpose
-The corporate tax audit request application form is used to collect information for corporate tax audit requests. This form is typically completed by users to provide details about the audit request, including category, description, supporting documents, defined audit periods, authorized contact, contact phone, assigned tool, notes, and submitted by.
+This form is used by a company to request that an accounting firm or internal audit team conduct a corporate tax audit for a defined period. It is completed by finance staff or an authorized representative and collects company identity, the audit period and scope, available supporting documents, and a contact for follow-up.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Select the category of the audit request from the options provided.
-2. Provide a detailed description of the audit request.
-3. Select the supporting documents relevant to the audit request.
-4. Define the audit periods for the request.
-5. Enter the authorized contact person's email address.
-6. Enter the authorized contact person's phone number.
-7. Select the tool assigned to the audit request.
-8. Add any additional notes about the audit request.
-9. Select who submitted the request (Finance Team, Auditor, or Accounting Firm).
+1. Enter the company's legal name and tax identification number.
+2. Select the start and end dates of the period to be audited and describe the scope.
+3. Check all supporting documents you can provide.
+4. Enter the authorized contact's name, email, and phone, and add any deadlines or special notes.
 
 ## Field-by-Field Explanation
+* **Company Legal Name** (text, required): The entity name as registered for tax purposes.
+* **Tax Identification Number** (text, optional): The ID your jurisdiction uses for tax filings; leave blank if you prefer to share it via a secure channel.
+* **Audit Period Start Date** (date, required): First day of the fiscal period under review.
+* **Audit Period End Date** (date, required): Last day of that period.
+* **Audit Scope** (text, required): What should be audited — e.g., corporate income tax, VAT, specific subsidiaries.
+* **Supporting Documents Available** (select_multiple, optional): Documents you can attach or deliver to the auditors.
+* **Authorized Contact Name** (text, required): Person the audit team should coordinate with.
+* **Authorized Contact Email** (email, required): Email for that contact.
+* **Authorized Contact Phone** (text, optional): Phone for that contact.
+* **Additional Notes** (text, optional): Deadlines, prior auditor context, or handling instructions.
 
-* **Title** (`title`, text, not required): This is the title of the corporate tax audit request application form. It should be descriptive and accurately reflect the purpose of the form.
-* **Category** (`category`, select_one, not required): Choose a category for the audit request from the options provided. This will help organize the requests in the system.
-* **Description** (`description`, text, not required): Provide a detailed description of the audit request. This should include any relevant information about the request.
-* **Supporting Documents** (`supporting_documents`, select_multiple, not required): Select the supporting documents relevant to the audit request from the options provided.
-* **Defined Audit Period** (`defined_audit_periods`, date, not required): Define the audit periods for the request.
-* **Authorized Contact** (`authorized_contact`, email, not required): Enter the authorized contact person's email address.
-* **Contact Phone** (`contact_phone`, text, not required): Enter the authorized contact person's phone number.
-* **Assigned Tool** (`assigned_tool`, select_one, not required): Select the tool assigned to the audit request from the options provided.
-* **Notes** (`notes`, note, not required): Add any additional notes about the audit request.
-* **Submitted By** (`submitted_by`, select_one, not required): Select who submitted the request (Finance Team, Auditor, or Accounting Firm).
+## Before Publishing
+This form initiates a request — it does not itself constitute a tax filing, guarantee an audit outcome, or create an auditor-client engagement until your firm confirms it. Route submissions only to staff authorized to handle tax-sensitive material, store them with the same confidentiality as tax returns, and avoid collecting full tax IDs in plain form fields if your jurisdiction restricts their handling. Have a qualified professional confirm scope and period before work begins, and note your standard engagement terms and fee arrangement separately so requesters do not assume submission alone starts billable work.

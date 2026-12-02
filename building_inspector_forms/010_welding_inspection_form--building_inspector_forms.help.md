@@ -1,40 +1,26 @@
-# welding_inspection_form - Help Guide
+# Welding Inspection Report Form - Help Guide
 ## Purpose
-The welding inspection form is used to inspect welds or welders and provide a report of the inspection. This form is optional and allows you to record information about the weld or welder, including inspection date, time, welder's name, number, and ID number. The form also includes fields for production process, welder's type, rating, and comments.
+This form records the results of a weld inspection on a construction, fabrication, or maintenance job. It is used by welding inspectors and quality staff to document who performed the weld, where and when it was inspected, which process and joint were examined, how it was inspected, and whether it was accepted or needs repair. The report creates a traceable record for project files and follow-up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the date of inspection from the calendar picker.
-2. Choose the time of inspection from the time picker.
-3. Enter the welder's name in the text field.
-4. Enter the welder's number in the text field.
-5. Enter the welder's ID number in the text field.
-6. Select the production process from the dropdown list.
-7. Select the welder's type from the dropdown list.
-8. Choose the welder's rating from the multi-select list.
-9. Enter any comments or notes about the inspection in the text field.
-10. Sign and date each signature field (welder supervisor, production supervisor, and quality control supervisor).
+Enter the inspection date, time, project name, and location, then identify the welder and the joint or weld ID. Select the welding process and the inspection method you used, choose the overall result, and check any defects observed. Add notes and photos referenced, then sign as the inspector; add a supervisor signature only if your procedure requires a second review.
 
 ## Field-by-Field Explanation
-* **Welding Inspect Form 1**: This is the title of the form.
-* **Inspection Date**: This field is used to record the date of inspection. You can select the date from the calendar picker.
-* **Inspection Time**: This field is used to record the time of inspection. You can choose the time from the time picker.
-* **Welders Name**: This field is used to record the name of the welder.
-* **Welders Number**: This field is used to record the welder's number.
-* **Welders ID Number**: This field is used to record the welder's ID number.
-* **Production Process**: This field is used to record the production process used for the weld. You can select from the dropdown list: Saw, Drill, Laser, Weld, or Other.
-* **Welders ID**: This field is used to record the welder's ID.
-* **Welder Type**: This field is used to record the welder's type. You can select from the dropdown list: MIG, MAG, FCA, FCAW, SECO, or SEF.
-* **Welders Rating**: This field is used to record the welder's rating. You can select multiple options from the multi-select list: Poor, Fair, Good, or Excellent.
-* **Welders Comments**: This field is used to record any comments or notes about the inspection.
-* **Inspection Comments**: This field is used to record any comments or notes about the inspection.
-* **Welder Supervisor Signature**: This field is used to record the signature of the welder supervisor.
-* **Production Supervisor Signature**: This field is used to record the signature of the production supervisor.
-* **Quality Control Supervisor Signature**: This field is used to record the signature of the quality control supervisor.
+* **Inspection Date** (`inspection_date`, `date`, required): The calendar date the inspection was carried out.
+* **Inspection Time** (`inspection_time`, `time`, required): The time the inspection started.
+* **Project or Job Name** (`project_name`, `text`, required): The project or work order so the report can be filed correctly.
+* **Inspection Location** (`location`, `text`, required): The site, shop, or structure where the weld is located.
+* **Welder Name** (`welder_name`, `text`, required): The person who performed the weld being inspected.
+* **Welder ID or Certification Number** (`welder_id_number`, `text`, optional): The qualification or ID number if your program tracks it.
+* **Welding Process** (`welding_process`, `select_one`, required): Choose from SMAW, GMAW (MIG), FCAW, GTAW (TIG), SAW, or Other.
+* **Joint or Weld ID** (`joint_identification`, `text`, required): The drawing, spool, or joint identifier for traceability.
+* **Inspection Method** (`inspection_method`, `select_one`, required): The technique used, such as Visual, Magnetic Particle, Dye Penetrant, Ultrasonic, or Radiographic.
+* **Inspection Result** (`inspection_result`, `select_one`, required): The disposition of the weld, including Re-Inspect After Repair when applicable.
+* **Defects Observed** (`defects_observed`, `select_multiple`, optional): Check any defects found; leave as No Defects when none are present.
+* **Inspection Notes** (`inspection_notes`, `text`, optional): Measurements, acceptance criteria referenced, photo numbers, or repair instructions.
+* **Inspector Name** (`inspector_name`, `text`, required): The qualified individual who performed the inspection.
+* **Inspector Signature** (`inspector_signature`, `text`, required): Type your full name to attest that the information is accurate to the best of your knowledge.
+* **Supervisor Signature** (`supervisor_signature`, `text`, optional): Second signature when your quality procedure requires independent review.
 
-## Tips
-* Make sure to fill out the form accurately and thoroughly.
-* Review each field carefully before submitting.
-* Sign each signature field to confirm that you have reviewed and inspected the weld or welder.
-* Keep the form up-to-date and accurate to ensure continuity and consistency in the inspection process.
+## Before Publishing
+This form is an internal inspection record and does not by itself certify code or regulatory compliance. Before publishing, align the process, method, and result options with the welding code or specification that governs the job, and make clear who is qualified to inspect and sign. Require that acceptance criteria, repair procedures, and re-inspection steps are taken from the approved project documents, and ensure reports are reviewed by the responsible engineer or quality authority before they are treated as formal acceptance. Retain reports and any referenced photos per your document retention policy.

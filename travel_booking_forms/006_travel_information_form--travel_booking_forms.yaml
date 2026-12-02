@@ -1,200 +1,181 @@
 inputSchema:
   type: object
   properties:
-    title: travel_information_form
+    title: Corporate Travel Information Form
     pages:
     - id: 1
-      name: travel_dates
-      label: Travel Dates
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
-      name: destination_city
-      label: destination_city
-      hint: null
+      name: employee_name
+      label: Traveler Full Name
+      hint: Enter your full name as it appears on your travel documents.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: employee_email
+      label: Work Email Address
+      hint: Enter the email address where travel confirmations should be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: destination_country
-      label: destination_country
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: employee_phone
+      label: Work Phone Number
+      hint: Enter a phone number where you can be reached during the trip.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: travel_mode
-      label: travel_mode
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: department
+      label: Department
+      hint: Enter your department or team so the booking is charged to the right cost center.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: travel_reason
-      label: travel_reason
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: departure_date
+      label: Departure Date
+      hint: Enter the date you will leave your home or office location.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: travel_group
-      label: travel_group
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: return_date
+      label: Return Date
+      hint: Enter the date you expect to return.
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: travel_arrival_time
-      label: travel_arrival_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: travel_duration
-      label: travel_duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: travel_currency
-      label: travel_currency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: travel_hotel_reservation
-      label: hotel_reservation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: travel_meeting_details
-      label: meeting_details
-      hint: null
+      name: destination_city
+      label: Destination City
+      hint: Enter the city you are traveling to.
       type: text
+      options: []
+      required: true
+    - id: 8
+      name: destination_country
+      label: Destination Country
+      hint: Enter the country you are traveling to.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: purpose_of_trip
+      label: Purpose of Trip
+      hint: Select the main reason for the trip so the right booking policy applies.
+      type: select_one
+      options:
+      - Client meeting
+      - Conference or trade show
+      - Training or certification
+      - Site visit
+      - Team event
+      - Other
+      required: true
+    - id: 10
+      name: travel_mode_preference
+      label: Travel Mode Preference
+      hint: Select how you would like to travel to the destination.
+      type: select_one
+      options:
+      - Air
+      - Rail
+      - Car rental
+      - Personal vehicle
+      - Other
+      required: true
+    - id: 11
+      name: estimated_arrival_time
+      label: Estimated Arrival Time
+      hint: Enter your expected arrival time at the destination, if it affects the hotel booking.
+      type: time
       options: []
       required: false
     - id: 12
-      name: travel_meeting_location
-      label: meeting_location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: hotel_required
+      label: Is a Hotel Booking Required?
+      hint: Tell the travel coordinator whether you need hotel accommodation.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: travel_meeting_duration
-      label: meeting_duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: travel_meal_preferences
-      label: meal_preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: travel_meeting_attendees
-      label: meeting_attendees
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: travel_meeting_agenda
-      label: meeting_agenda
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: travel_meeting_notes
-      label: meeting_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: travel_return_date
-      label: return_date
-      hint: null
+      name: hotel_check_in
+      label: Hotel Check-In Date
+      hint: Enter the date you need the hotel from, if a booking is required.
       type: date
       options: []
       required: false
+    - id: 14
+      name: hotel_check_out
+      label: Hotel Check-Out Date
+      hint: Enter the date you will leave the hotel, if a booking is required.
+      type: date
+      options: []
+      required: false
+    - id: 15
+      name: hotel_area_preference
+      label: Hotel Area Preference
+      hint: Enter a preferred neighborhood or area of the destination city, if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: meal_preferences
+      label: Meal Preferences
+      hint: Select any dietary or meal preferences so the coordinator can note them on the booking.
+      type: select_multiple
+      options:
+      - Standard
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Halal
+      - Kosher
+      - Other
+      required: false
+    - id: 17
+      name: business_meetings
+      label: Will You Have Business Meetings?
+      hint: Answer Yes if meetings are scheduled during the trip.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 18
+      name: meeting_details
+      label: Meeting Details
+      hint: Describe the meetings, including dates, locations, and who you are meeting.
+      type: text
+      options: []
+      required: false
     - id: 19
-      name: travel_return_time
-      label: return_time
-      hint: null
-      type: time
+      name: accessibility_needs
+      label: Accessibility or Other Needs
+      hint: Note any accessibility, mobility, or other special requirements the coordinator should arrange.
+      type: text
       options: []
       required: false
     - id: 20
-      name: travel_additional_info
-      label: additional_info
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of a contact person in case of an emergency during the trip.
       type: text
       options: []
       required: false
     - id: 21
-      name: travel_language
-      label: language
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of your emergency contact.
+      type: text
+      options: []
       required: false
     - id: 22
-      name: travel_currency
-      label: currency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: travel_currency_amount
-      label: currency_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: travel_meeting_start
-      label: meeting_start
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: travel_meeting_end
-      label: meeting_end
-      hint: null
-      type: date
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information the travel coordinator should know about this trip.
+      type: text
       options: []
       required: false

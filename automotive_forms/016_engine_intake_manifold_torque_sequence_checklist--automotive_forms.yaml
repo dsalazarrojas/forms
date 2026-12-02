@@ -1,94 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: engine_intake_manifold_torque_sequence_checklist
+    title: Engine Intake Manifold Torque Sequence Checklist
     pages:
     - id: 1
-      name: engine_intake_torque_procedures
-      label: Engine Intake Torque Procedures
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: manifold_type
-      label: Manifold Type
-      hint: null
-      type: select_one
-      options:
-      - standard
-      - tuned
-      - custom
-      required: false
-    - id: 3
-      name: sequence_torque
-      label: Sequence Torque
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: torque_sequence_notes
-      label: Torque Sequence Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: date_performed
-      label: Date Performed
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
       name: technician_name
-      label: Technician's Name
-      hint: null
+      label: Technician Name
+      hint: Enter the full name of the technician performing the work.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 2
       name: shop_name
       label: Shop Name
-      hint: null
+      hint: Enter the workshop or dealership where the work is performed.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: vehicle_number
-      label: Vehicle Number
-      hint: null
+      required: true
+    - id: 3
+      name: work_date
+      label: Work Date
+      hint: Select the date this torque procedure was performed.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: vehicle_identifier
+      label: Vehicle Identifier
+      hint: Enter the license plate, VIN, or stock number for the vehicle.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: serial_number
-      label: Serial Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 5
       name: engine_type
       label: Engine Type
-      hint: null
+      hint: Enter the engine designation, e.g., 2.0L I4 or 5.7L V8.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: manifold_type
+      label: Manifold Type
+      hint: Select the type of intake manifold being installed or serviced.
+      type: select_one
+      options:
+      - Standard
+      - Tuned
+      - Custom
+      - Performance Aftermarket
+      required: true
+    - id: 7
+      name: torque_specification
+      label: Torque Specification
+      hint: Enter the specified torque value including units, e.g., 18 Nm or 13 ft-lb.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: torque_wrench_calibrated
+      label: Torque Wrench Calibrated?
+      hint: Confirm the wrench used was within its calibration date.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: sequence_completed
+      label: Torque Sequence Completed in Correct Order?
+      hint: Confirm each bolt was tightened in the manufacturer-specified sequence.
+      type: select_one
+      options:
+      - 'Yes'
+      - No — Rework Required
+      required: true
+    - id: 10
+      name: gasket_condition
+      label: Gasket Condition
+      hint: Select the condition of the intake manifold gasket.
+      type: select_one
+      options:
+      - New Gasket Installed
+      - Reused — Good Condition
+      - Reused — Replace Soon
+      - Damaged — Replaced
+      required: true
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: technician_notes
+      label: Technician Notes
+      hint: Add any observations, deviations, or follow-up needed for this job.
+      type: text
       options: []
       required: false
     - id: 12
-      name: engine_intake_manifold_torque_sequence_checklist_form_submitted
-      label: Engine Intake Manifold Torque Sequence Checklist Form Submitted
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: quality_check_signature
+      label: Quality Check Signature (Type Full Name)
+      hint: Type your full name to confirm the checklist was completed accurately.
+      type: text
+      options: []
+      required: true

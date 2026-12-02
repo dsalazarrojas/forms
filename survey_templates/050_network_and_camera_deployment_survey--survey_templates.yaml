@@ -1,202 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: Network And Camera Deployment Survey
+    title: Network and Camera Deployment Survey
     pages:
     - id: 1
-      name: site_details
-      label: Site Details
-      hint: null
+      name: site_name
+      label: Site Name
+      hint: The location or building where equipment will be deployed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: site_address
-      label: site_address
-      hint: null
+      label: Site Address
+      hint: Full street address including city and state.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: camera_location
-      label: camera_location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: site_contact_name
+      label: Site Contact Name
+      hint: Person on site who can provide access and answer questions.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: camera_type
-      label: camera_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: network_type
-      label: network_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: network_speed
-      label: network_speed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: cable_type
-      label: cable_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: cable_length
-      label: cable_length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: install_time
-      label: install_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: install_date
-      label: install_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: email_contact
-      label: contact_email
-      hint: null
+      name: site_contact_email
+      label: Site Contact Email
+      hint: Best email to reach the site contact.
       type: email
       options: []
       required: false
-    - id: 13
-      name: phone_contact
-      label: contact_phone
-      hint: null
+    - id: 5
+      name: site_contact_phone
+      label: Site Contact Phone
+      hint: Best phone number to reach the site contact.
       type: text
       options: []
       required: false
-    - id: 14
-      name: site_contact
-      label: site_contact
-      hint: null
-      type: text
-      options: []
+    - id: 6
+      name: camera_locations
+      label: Where Will Cameras Be Installed?
+      hint: Select all locations that apply.
+      type: select_multiple
+      options:
+      - Building entrance
+      - Lobby or reception
+      - Hallways or corridors
+      - Parking area
+      - Perimeter or exterior
+      - Server or equipment room
+      - Other
       required: false
-    - id: 15
-      name: site_manager
-      label: site_manager
-      hint: null
+    - id: 7
+      name: camera_type
+      label: Camera Type Needed
+      hint: Select all types required for this site.
+      type: select_multiple
+      options:
+      - Dome camera
+      - Bullet camera
+      - PTZ camera
+      - Thermal camera
+      - Other
+      required: false
+    - id: 8
+      name: network_type
+      label: Network Connection Type
+      hint: How cameras will connect at this site.
+      type: select_multiple
+      options:
+      - Wired Ethernet
+      - Wi-Fi
+      - Fiber
+      - Cellular
+      - Existing network
+      required: false
+    - id: 9
+      name: network_speed
+      label: Available Network Speed
+      hint: Approximate upload/download if known.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Under 10 Mbps
+      - 10 - 50 Mbps
+      - 50 - 100 Mbps
+      - Over 100 Mbps
+      - Unknown
       required: false
-    - id: 16
-      name: facility_manager
-      label: facility_manager
-      hint: null
+    - id: 10
+      name: cable_type
+      label: Cable Type
+      hint: Type of cabling available or planned for this site.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Cat5e
+      - Cat6
+      - Fiber optic
+      - Coaxial
+      - Not yet cabled
       required: false
-    - id: 17
-      name: network_admin
-      label: network_admin
-      hint: null
-      type: select_multiple
+    - id: 11
+      name: cable_length_estimate
+      label: Estimated Total Cable Length
+      hint: Approximate total length in meters or feet — your best guess is fine.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: planned_install_date
+      label: Planned Installation Date
+      hint: When you would like installation to begin.
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: power_availability
+      label: Power Availability at Camera Locations
+      hint: Whether power is already available where cameras will go.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Power available at all locations
+      - Power available at some locations
+      - No power yet — needs to be added
+      - Unknown
       required: false
-    - id: 18
-      name: cable_admin
-      label: cable_admin
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: install_status
-      label: install_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: comments
-      label: comments
-      hint: null
-      type: note
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else about the site, access, or deployment needs.
+      type: text
       options: []
-      required: false
-    - id: 21
-      name: site_notes
-      label: site_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: camera_notes
-      label: camera_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: site_status
-      label: site_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
       required: false

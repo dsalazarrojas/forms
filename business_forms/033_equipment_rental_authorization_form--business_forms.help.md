@@ -1,28 +1,28 @@
-# equipment_rental_authorization_form - Help Guide
+# Equipment Rental Authorization Form - Help Guide
 
 ## Purpose
-The Equipment Rental Authorization Form is used to obtain authorization for the rental of company equipment. This form is completed by the customer to provide information about the equipment being rented, such as the rental date, equipment description, type, term, term length, and status. The form also captures the customer's signature, ensuring that the customer acknowledges the rental terms and conditions.
+
+This form authorizes the rental of company equipment to a customer or internal requester. It is used by the person taking responsibility for the equipment and by the rental desk or manager who approves and tracks the transaction. It collects requester contact, equipment details, rental dates, term, and an acknowledgment of responsibility.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the rental date for the equipment being rented.
-2. Provide a detailed description of the equipment being rented.
-3. Select the equipment type from the list of options provided.
-4. Choose the rental term that applies to the equipment (e.g., short-term, long-term, etc.).
-5. Enter the length of the rental term (optional).
-6. Select the current status of the equipment (e.g., available, in use, etc.).
-7. Sign and date the form to acknowledge that you have read and understand the rental terms and conditions.
+Enter your name, email, and phone, then describe the equipment you need including model, quantity, and accessories. Select the equipment type and the rental term that matches your start and end dates, choose pickup or delivery, and read the terms carefully before checking the acknowledgment and typing your signature. If manager approval is required, add the authorizer's name before submitting.
 
 ## Field-by-Field Explanation
 
-* **Rental Date** (id: 1, <name>): Enter the date when the equipment is to be delivered or taken in for rental. This is the starting date of the rental period.
-* **Equipment Description** (id: 2, <name>): Provide detailed information about the equipment being rented, including its brand, model, and any other relevant details.
-* **Equipment Type** (id: 3, <name>): Select the type of equipment from the list of options provided. This helps us ensure that the correct equipment is matched with the correct rental agreement.
-* **Rental Term** (id: 4, <name>): Choose the rental term that applies to the equipment. This could be short-term (e.g., a day or week), long-term (e.g., a month or year), or another term specified by the company.
-* **Rental Term Length** (id: 5, <name>): If you selected a rental term, you can optionally specify its length. For example, if you chose long-term, you can enter the exact number of months or years.
-* **Equipment Status** (id: 6, <name>): Select the current status of the equipment from the list of options provided. This helps us track whether the equipment is available, in use, or not available for rental.
-* **Customer Signature** (id: 7, <name>): Please sign and date this form to acknowledge that you have read and understand the rental terms and conditions.
+* **Requester Full Name** (`requester_name`, text, required): Person who will be responsible for the equipment during the rental.
+* **Requester Email** (`requester_email`, email, required): Where confirmation and return instructions will be sent.
+* **Requester Phone** (`requester_phone`, text, optional): For coordination of pickup, delivery, or return.
+* **Equipment Type** (`equipment_type`, select_one, required): General category — Heavy Machinery, Power Tools, Audio/Visual, Vehicles/Trailers, or Other.
+* **Equipment Description** (`equipment_description`, text, required): Specific items, models, quantities, and accessories.
+* **Rental Start Date** (`rental_start_date`, date, required): First day of the rental period.
+* **Rental End Date** (`rental_end_date`, date, required): Expected return date.
+* **Rental Term** (`rental_term`, select_one, required): Daily, Weekly, Monthly, or Custom dates.
+* **Pickup or Delivery** (`pickup_method`, select_one, optional): Whether you will pick up or need delivery.
+* **Authorization Acknowledgment** (`authorization_acknowledgment`, select_one, required): Confirm you accept the rental terms and responsibility for the equipment.
+* **Authorizer Name** (`authorizer_name`, text, optional): Manager or agent who approved the rental if required by policy.
+* **Customer Signature** (`authorizer_signature`, text, required): Type your full name as acknowledgment of the terms.
 
-## Tips
-Please ensure that all fields are completed accurately and thoroughly to avoid delays in processing the rental request. If you are unsure about any of the fields, please contact us for assistance.
+## Before Publishing
+
+This form captures authorization intent and is not a binding rental contract on its own — attach or link your actual rental agreement, fee schedule, damage and liability terms, and insurance requirements, and have those reviewed by counsel. Verify identity before releasing equipment, inspect and document condition at handoff and return with photos if possible, and clarify late-return, damage, and loss charges. The typed-name field is an acknowledgment; it is not a legal e-signature unless you add a proper signing solution. Store renter data securely and define how long rental records are retained.

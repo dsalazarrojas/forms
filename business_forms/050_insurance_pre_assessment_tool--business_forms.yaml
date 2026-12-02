@@ -1,202 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: insurance_pre_assessment_tool
+    title: Insurance Pre-Assessment Intake
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: applicant_full_name
+      label: Full Name
+      hint: Enter your full legal name
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: insurance_type
-      label: Insurance Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Select your date of birth for rating purposes
       type: date
       options: []
       required: false
-    - id: 4
-      name: age
-      label: Age
-      hint: null
-      type: number
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Enter the email where results and follow-up should be sent
+      type: email
       options: []
-      required: false
-    - id: 5
-      name: contact_info
-      label: Contact Info
-      hint: null
+      required: true
+    - id: 4
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number where you can be reached
       type: text
       options: []
       required: false
+    - id: 5
+      name: insurance_type
+      label: Insurance Type Needed
+      hint: Select the type of insurance you want assessed
+      type: select_one
+      options:
+      - Health
+      - Life
+      - Auto
+      - Homeowners or Renters
+      - Business or Commercial
+      - Other
+      required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: current_provider
+      label: Current Insurance Provider
+      hint: Enter your current insurer if you have one; leave blank if none
+      type: text
       options: []
       required: false
     - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: current_policy_number
+      label: Current Policy Number
+      hint: Enter your existing policy number if you have one
+      type: text
       options: []
       required: false
     - id: 8
-      name: insurance_provider
-      label: Insurance Provider
-      hint: null
+      name: current_policy_status
+      label: Current Policy Status
+      hint: Choose the status of your current coverage
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - No Current Coverage
+      - Active
+      - Expired
+      - Pending Renewal
       required: false
     - id: 9
-      name: insurance_deductible
-      label: Insurance Deductible
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: insurance_coverage
-      label: Insurance Coverage
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: coverage_type
-      label: Coverage Type
-      hint: null
+      name: desired_coverage_level
+      label: Desired Coverage Level
+      hint: Select the level of coverage you are considering
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Basic
+      - Standard
+      - Premium
+      - Not Sure - Need Recommendation
+      required: true
+    - id: 10
+      name: coverage_priorities
+      label: Coverage Priorities
+      hint: Check what matters most to you in a policy
+      type: select_multiple
+      options:
+      - Lower Monthly Premium
+      - Lower Deductible
+      - Broader Coverage
+      - Faster Claims Handling
+      - Bundling Discounts
+      required: false
+    - id: 11
+      name: preferred_deductible
+      label: Preferred Deductible (USD)
+      hint: Select your preferred deductible amount
+      type: select_one
+      options:
+      - $500
+      - $1,000
+      - $2,500
+      - $5,000
+      - No Preference
       required: false
     - id: 12
-      name: premium
-      label: Premium
-      hint: null
+      name: monthly_budget
+      label: Monthly Budget (USD)
+      hint: Enter the monthly amount you are comfortable paying for premiums
       type: number
       options: []
       required: false
     - id: 13
-      name: start_date
-      label: Start Date
-      hint: null
+      name: desired_start_date
+      label: Desired Coverage Start Date
+      hint: Select when you would like the new coverage to begin
       type: date
       options: []
-      required: false
+      required: true
     - id: 14
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
+      name: additional_details
+      label: Additional Details
+      hint: Add any health, property, vehicle, or business details that affect coverage, or questions for the advisor
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: policy_period
-      label: Policy Period
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: policy_start_date
-      label: Policy Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: policy_end_date
-      label: Policy End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: coverage_area
-      label: Coverage Area
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: coverage_type_2
-      label: Coverage Type 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: policy_number
-      label: Policy Number
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 22
-      name: coverage_status
-      label: Coverage Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 23
-      name: policy_start_date_2
-      label: Policy Start Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: policy_end_date_2
-      label: Policy End Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: coverage_area_2
-      label: Coverage Area 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -1,186 +1,172 @@
 inputSchema:
   type: object
   properties:
-    title: dog_kennel_cleaning_checklist
+    title: Dog Kennel Cleaning Checklist
     pages:
     - id: 1
-      name: dog_kennel_cleaning_checklist
-      label: dog_kennel_cleaning_checklist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: kennel_location
-      label: kennel_location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: cleaning_area
-      label: cleaning_area
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: cleaning_frequency
-      label: cleaning_frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: cleaning_schedule
-      label: cleaning_schedule
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: note
-      label: note
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: This checklist is used by kennel staff to record that each dog's kennel
+        or run was cleaned, disinfected, and restocked during a shift. Completing
+        it keeps animals healthy and gives supervisors a clear record of what was
+        done and when.
       type: note
       options: []
       required: false
-    - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: phone
-      hint: null
+    - id: 2
+      name: kennel_id
+      label: Kennel or run number
+      hint: Enter the number or name of the kennel or run that was cleaned, so each
+        unit can be tracked individually.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: veterinarian
-      label: veterinarian
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: veterinary_clinic
-      label: veterinary_clinic
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: cleaning_supplies
-      label: cleaning_supplies
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: cleaning_equipment
-      label: cleaning_equipment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: disinfectant
-      label: disinfectant
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: kennel_cleaning_status
-      label: kennel_cleaning_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
       required: true
-    - id: 15
-      name: next_cleaning_date
-      label: next_cleaning_date
-      hint: null
+    - id: 3
+      name: cleaning_date
+      label: Date of cleaning
+      hint: Enter the date the kennel was cleaned.
       type: date
+      options: []
+      required: true
+    - id: 4
+      name: shift
+      label: Shift
+      hint: Select the shift during which the cleaning was completed.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      required: true
+    - id: 5
+      name: cleaned_by
+      label: Cleaned by (staff name)
+      hint: Enter the name of the staff member who performed the cleaning.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: task_remove_waste
+      label: Removed waste and soiled bedding
+      hint: Confirm that all waste and soiled bedding were removed from the kennel.
+      type: select_one
+      options:
+      - Completed
+      - Not completed
+      - Not applicable
+      required: true
+    - id: 7
+      name: task_scrub_surfaces
+      label: Scrubbed floors and surfaces
+      hint: Confirm that floors, walls, and surfaces were scrubbed with a suitable
+        cleaning solution.
+      type: select_one
+      options:
+      - Completed
+      - Not completed
+      - Not applicable
+      required: true
+    - id: 8
+      name: task_rinse
+      label: Rinsed surfaces
+      hint: Confirm that all surfaces were rinsed after scrubbing to remove cleaning
+        residue.
+      type: select_one
+      options:
+      - Completed
+      - Not completed
+      - Not applicable
+      required: true
+    - id: 9
+      name: task_disinfect
+      label: Disinfected kennel
+      hint: Confirm that the kennel was disinfected with an approved disinfectant
+        at the correct dilution.
+      type: select_one
+      options:
+      - Completed
+      - Not completed
+      - Not applicable
+      required: true
+    - id: 10
+      name: task_dry
+      label: Allowed surfaces to dry
+      hint: Confirm that surfaces were left to dry before the dog returned to the
+        kennel.
+      type: select_one
+      options:
+      - Completed
+      - Not completed
+      - Not applicable
+      required: true
+    - id: 11
+      name: task_fresh_bedding
+      label: Added fresh bedding
+      hint: Confirm that clean, dry bedding was placed in the kennel.
+      type: select_one
+      options:
+      - Completed
+      - Not completed
+      - Not applicable
+      required: true
+    - id: 12
+      name: task_food_water
+      label: Refilled food and water bowls
+      hint: Confirm that fresh food and water were provided.
+      type: select_one
+      options:
+      - Completed
+      - Not completed
+      - Not applicable
+      required: true
+    - id: 13
+      name: task_restock_supplies
+      label: Restocked cleaning supplies
+      hint: Confirm that supplies such as disinfectant, gloves, and bags were restocked
+        for the next shift.
+      type: select_one
+      options:
+      - Completed
+      - Not completed
+      - Not applicable
+      required: true
+    - id: 14
+      name: disinfectant_used
+      label: Disinfectant used
+      hint: Enter the name of the disinfectant used so it can be recorded for each
+        kennel.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: issues_noted
+      label: Issues or repairs noted
+      hint: Optional. Note any damage, drainage problems, or other issues found while
+        cleaning.
+      type: text
       options: []
       required: false
     - id: 16
-      name: completed_by
-      label: completed_by
-      hint: null
-      type: text
-      options: []
+      name: supervisor_review
+      label: Supervisor review
+      hint: Select 'Completed' only if a supervisor has reviewed this cleaning record.
+        Leave as 'Pending' otherwise.
+      type: select_one
+      options:
+      - Completed
+      - Pending
       required: false
     - id: 17
-      name: completed_date
-      label: completed_date
-      hint: null
-      type: date
+      name: reviewed_by
+      label: Reviewed by (supervisor name)
+      hint: Enter the name of the supervisor who reviewed the record, if applicable.
+      type: text
       options: []
       required: false
     - id: 18
-      name: last_updated
-      label: last_updated
-      hint: null
+      name: review_date
+      label: Review date
+      hint: Enter the date the record was reviewed by a supervisor, if applicable.
       type: date
-      options: []
-      required: false
-    - id: 19
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: assigned_by
-      label: assigned_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: assigned_date
-      label: assigned_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitted_date
-      label: submitted_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submitted_tool
-      label: submitted_tool
-      hint: null
-      type: text
       options: []
       required: false

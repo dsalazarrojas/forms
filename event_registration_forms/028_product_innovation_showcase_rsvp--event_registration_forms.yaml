@@ -1,74 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: product_innovation_showcase_rsvp
+    title: Product Innovation Showcase RSVP
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
+      name: intro_note
+      label: About This Event
+      hint: Join us for a half-day showcase of new products and prototypes -
+        live demos, a founder panel, and time to meet the teams behind them.
+      type: note
       options: []
       required: false
     - id: 2
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Your name as it should appear on your attendee badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: session_interest
-      label: session_interest
-      hint: Select the sessions you are interested in
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: email
+      label: Email Address
+      hint: We send your confirmation, the venue map, and any schedule changes
+        here.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: special_requirements
-      label: special_requirements
-      hint: null
+      name: phone
+      label: Phone Number (optional)
+      hint: Only used on showcase day if plans change at short notice.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: company_role
+      label: Company and Role
+      hint: Optional. Helps other attendees know who they are meeting at the
+        networking hour.
       type: text
       options: []
       required: false
-    - id: 7
-      name: session_date
-      label: Session Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: session_time
-      label: Session Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
+    - id: 6
       name: rsvp_type
-      label: RSVP Type
-      hint: Select the RSVP type
+      label: Attendance Plan
+      hint: Let us know how you are joining.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Attending in person
+      - Joining the online livestream
+      - Can no longer attend
+      required: true
+    - id: 7
+      name: session_interest
+      label: Sessions You Plan to Attend
+      hint: Select everything you would like to catch so we can size the rooms.
+      type: select_multiple
+      options:
+      - Opening keynote
+      - Live product demos
+      - Hands-on prototype lab
+      - Founder panel and Q&A
+      - Networking hour
+      required: true
+    - id: 8
+      name: guest_count
+      label: Are You Bringing Guests?
+      hint: Seats in the demo lab are limited, so tell us who is coming with
+        you.
+      type: select_one
+      options:
+      - Just me
+      - Me plus 1 guest
+      - Me plus 2 guests
+      required: true
+    - id: 9
+      name: special_requirements
+      label: Accessibility or Dietary Needs
+      hint: Step-free access, captions, allergies, or anything else that will
+        make the day work better for you.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: referral_source
+      label: How Did You Hear About the Showcase?
+      hint: Optional - it helps us plan future invitations.
+      type: select_one
+      options:
+      - Email invitation
+      - Colleague or friend
+      - Social media
+      - Newsletter
+      required: false
+    - id: 11
+      name: updates_opt_in
+      label: Product Updates Opt-In
+      hint: Entirely optional and unrelated to your RSVP confirmation.
+      type: select_one
+      options:
+      - Yes, email me occasional product news
+      - No thanks, just my event details
       required: false

@@ -12,213 +12,118 @@
 inputSchema:
   type: object
   properties:
-    title: notes_and_bookmarks_collection
+    title: Notes and Bookmarks Collection
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: note_title
+      label: Note or Bookmark Title
+      hint: Enter a short title that makes this note or bookmark easy to find later.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: Category
-      hint: null
+      name: entry_type
+      label: Entry Type
+      hint: Choose whether you are saving a written note or a bookmark link.
       type: select_one
       options:
-      - Business Forms
-      - Information Forms
-      required: false
+      - Note
+      - Bookmark (Link)
+      - Other
+      required: true
     - id: 3
-      name: form_description
-      label: Description
-      hint: null
+      name: content
+      label: Description or Content
+      hint: Write the note text, or a short description of the link you are saving.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form_links
-      label: Links
-      hint: null
+      name: link_url
+      label: Link or URL
+      hint: If you are saving a bookmark, paste the full web address here, for example https://example.com/article.
       type: text
       options: []
       required: false
     - id: 5
-      name: form_notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: category
+      label: Category
+      hint: Choose the area this belongs to so it is easy to sort and retrieve.
+      type: select_one
+      options:
+      - Research
+      - Reference
+      - Client
+      - Marketing
+      - Operations
+      - Finance
+      - Other
+      required: true
     - id: 6
-      name: form_tags
+      name: tags
       label: Tags
-      hint: null
-      type: text
-      options: []
+      hint: Select one or more keywords that describe this item, such as Follow-up or Reference.
+      type: select_multiple
+      options:
+      - Important
+      - Follow-Up
+      - Reference
+      - Client
+      - Inspiration
+      - Personal
       required: false
     - id: 7
-      name: form_priority
+      name: priority
       label: Priority
-      hint: null
+      hint: Set how urgent or important this item is compared with your other entries.
       type: select_one
       options:
-      - Low
       - High
-      required: false
+      - Medium
+      - Low
+      required: true
     - id: 8
-      name: form_tag_priority
-      label: Tag Priority
-      hint: null
+      name: status
+      label: Status
+      hint: Track whether this entry still needs action or is already handled.
       type: select_one
       options:
-      - Low
-      - High
+      - Open
+      - In Progress
+      - Done
       required: false
     - id: 9
-      name: form_due_date
+      name: due_date
       label: Due Date
-      hint: null
+      hint: Enter the date by which this should be actioned, if it has a deadline.
       type: date
       options: []
       required: false
     - id: 10
-      name: form_status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
+      name: assigned_to
+      label: Assigned To
+      hint: Enter the name of the person who should handle or review this item, if anyone.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: form_assigned_tool
-      label: Assigned
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add any follow-up notes, context, or feedback about this entry.
       type: text
       options: []
       required: false
     - id: 12
-      name: form_created_at
-      label: Created
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: form_updated_at
-      label: Updated
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: form_tags
-      label: Tags
-      hint: null
-      type: select_multiple
-      options:
-      - Tag1
-      - Tag2
-      - Tag3
-      - Tag4
-      required: false
-    - id: 15
-      name: form_owners
-      label: Owners
-      hint: null
-      type: select_multiple
-      options:
-      - Owner1
-      - Owner2
-      - Owner3
-      required: false
-    - id: 16
-      name: form_comments
-      label: Comments
-      hint: null
+      name: submitter_name
+      label: Your Name
+      hint: Enter your name so others can see who saved this item.
       type: text
       options: []
       required: false
-    - id: 17
-      name: form_priority_1
-      label: Priority 1
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - High
-      required: false
-    - id: 18
-      name: form_priority_2
-      label: Priority 2
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - High
-      required: false
-    - id: 19
-      name: form_priority_3
-      label: Priority 3
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - High
-      required: false
-    - id: 20
-      name: form_priority_4
-      label: Priority 4
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - High
-      required: false
-    - id: 21
-      name: form_priority_5
-      label: Priority 5
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - High
-      required: false
-    - id: 22
-      name: form_priority_6
-      label: Priority 6
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - High
-      required: false
-    - id: 23
-      name: form_priority_7
-      label: Priority 7
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - High
-      required: false
-    - id: 24
-      name: form_priority_8
-      label: Priority 8
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - High
-      required: false
-    - id: 25
-      name: form_priority_9
-      label: Priority 9
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - High
+    - id: 13
+      name: submitter_email
+      label: Your Email
+      hint: Enter your email if you want to be contacted about this entry or included in the collection.
+      type: email
+      options: []
       required: false

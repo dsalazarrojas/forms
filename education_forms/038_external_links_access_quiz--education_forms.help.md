@@ -1,60 +1,30 @@
-# external_links_access_quiz - Help Guide
+# External Link Safety Quiz - Help Guide
 ## Purpose
-The external_links_access_quiz form is designed to assess user understanding of secure and non-secure external links. This form will evaluate users' knowledge of key concepts related to online safety and security.
+This quiz assesses how well students or staff can recognize secure versus non-secure external links before clicking them. It is used in digital-safety training to measure understanding of common warning signs, such as https, padlock icons, and suspicious email links. The results help instructors see which topics need more review.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
-
-1. Answer each question carefully, considering the options provided.
-2. Ensure that you provide accurate and relevant information for each question.
-3. Review your answers before submitting the form to ensure accuracy and completeness.
+1. Enter your name and email if your instructor asked you to include them.
+2. Answer each multiple-choice question based on what you learned in the training.
+3. For questions that say "Select all that apply," choose every option you believe is correct.
+4. Add any comments you have, then submit the quiz.
 
 ## Field-by-Field Explanation
-
-* **User Info** (`user_info`, text, optional): This field is for users to provide any additional information they deem relevant to the assessment.
-* **External Link Info** (`external_link_info`, text, optional): This field is for users to provide any additional information about the external link being assessed.
-* **Quiz Question 1** (`quiz_question`, select_multiple, optional): This field presents a multiple-choice question about what a secure link looks like.
-	+ Options:
-		+ A secure link has a lock icon next to it
-		+ Another option
-* **How Do I Find a Secure Link** (`quiz_question_1`, select_one, optional): This field presents a single-choice question about how to find a secure link.
-	+ Options:
-		+ Find a lock icon next to it
-		+ Find the https in the address bar
-		+ Another option
-* **What is a Non-Secure Link** (`quiz_question_2`, select_one, optional): This field presents a single-choice question about what a non-secure link looks like.
-	+ Options:
-		+ A non-secure link does not have a lock icon next to it
-		+ Another option
-* **External Link URL** (`external_link_url`, text, optional): This field is for users to provide the URL of the external link being assessed.
-* **External Link Title** (`external_link_title`, text, optional): This field is for users to provide a title for the external link.
-* **External Link Description** (`external_link_description`, text, optional): This field is for users to provide a description of the external link.
-* **Secure Link URL** (`external_link_url`, text, optional): This field is for users to provide the URL of the secure link.
-* **Quiz Question 1 1** (`quiz_question_1_1`, select_one, optional): This field presents a single-choice question about Quiz Question 1.
-	+ Options:
-		+ Option 1
-		+ Option 2
-* **Quiz Question 1 1 1** (`quiz_question_1_1_1`, select_multiple, optional): This field presents a multiple-choice question about Quiz Question 1 1.
-	+ Options:
-		+ Option 1
-		+ Option 2
-* **Secure Link Info** (`quiz_info`, text, optional): This field is for users to provide any additional information about a secure link.
-* **Quiz Question 2** (`quiz_question_2`, select_multiple, optional): This field presents a multiple-choice question about Quiz Question 2.
-	+ Options:
-		+ Option 1
-		+ Option 2
-		+ Option 3
-* **External Link URL 1** (`external_link_info`, text, optional): This field is for users to provide the URL of the external link.
-* **Secure Link URL 1** (`external_link_url`, text, optional): This field is for users to provide the URL of the secure link.
-* **Notes 1** (`notes_1`, note, optional): This field is for users to provide any additional notes or comments.
-* **Submit** (`submit`, text, required): This field is for users to submit their completed form.
-* **Quiz Info 1** (`quiz_info_1`, text, optional): This field is for users to provide any additional information about Quiz Info 1.
-* **Secure Link Title** (`external_link_title`, text, optional): This field is for users to provide a title for the secure link.
-* **Secure Link Description** (`external_link_description`, text, optional): This field is for users to provide a description of the secure link.
-* **Notes 2** (`notes_2`, note, optional): This field is for users to provide any additional notes or comments.
+* **Participant Name** (optional): Your full name, if your instructor asked you to include it.
+* **Participant Email** (optional): Your email address so your instructor can send you your quiz result.
+* **Signs of a Secure Link** (required): Select all signs that indicate a link is secure.
+* **Warning Sign of a Non-Secure Link** (required): Choose the option that describes a link that may not be secure.
+* **How to Check a Link Before Clicking** (required): Choose the quickest way to check a link's destination before clicking.
+* **Meaning of HTTPS** (required): Choose what the "s" in "https" stands for.
+* **Dealing With a Suspicious Link** (required): Choose the safest action when you see a suspicious link.
+* **Checking Links in Email** (required): Choose the correct habit for checking external links in email messages.
+* **Link Types Covered in Training** (optional): Select all link types you have been trained to identify.
+* **Comments** (optional): Any questions or comments about the quiz or the material covered.
 
 ## Tips
-- Please answer each question carefully and accurately.
-- If you're unsure about a question, try to answer based on your best knowledge.
-- Review your answers before submitting the form to ensure accuracy and completeness.
-- If you need help or have questions, feel free to ask your instructor or administrator.
+* Hovering over a link before clicking shows the real destination address, which is a fast way to spot mismatches.
+* If you are unsure of an answer, pick the option that keeps your device and information safest.
+* Ask your instructor if you have questions after submitting rather than clicking a link you are not sure about.
+
+## Before publishing
+Set an answer key and decide whether the quiz is graded, part of a completion requirement, or purely informational before sending it out. Browser security indicators change over time, so have someone with IT or security experience review the quiz answers to confirm the guidance is still current. Do not present this quiz as a cybersecurity certification or as evidence of compliance with any security standard, and make sure results are stored only as long as your course needs them. If you collect emails, follow your school or organization's privacy policy, and coordinate with the IT help desk so learners know who to report suspicious links to.

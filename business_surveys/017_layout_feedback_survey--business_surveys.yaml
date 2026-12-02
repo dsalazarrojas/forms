@@ -1,82 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: layout_feedback_survey
+    title: Store Layout Feedback Survey
     pages:
     - id: 1
-      name: page_1
-      label: layout_feedback_survey
-      hint: null
+      name: store_location
+      label: Store or Location Visited
+      hint: Branch name or address so feedback is routed to the right store team.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: page_2
-      label: layout_feedback
-      hint: null
-      type: select_one
-      options:
-      - Not at all
-      - Somewhat
-      - Very much
+      name: visit_date
+      label: Visit Date
+      hint: When you shopped at this location.
+      type: date
+      options: []
       required: false
     - id: 3
-      name: page_3
-      label: feedback_1
-      hint: null
+      name: ease_of_navigation
+      label: Ease of Getting Around the Store
+      hint: How easy it was to move between departments and find your way.
+      type: select_one
+      options:
+      - Very Easy
+      - Easy
+      - Neutral
+      - Difficult
+      - Very Difficult
+      required: true
+    - id: 4
+      name: product_findability
+      label: Finding the Products You Came For
+      hint: Whether you could locate items without help.
+      type: select_one
+      options:
+      - Found Everything Myself
+      - Found Most Items Myself
+      - Needed Staff Help
+      - Could Not Find What I Wanted
+      required: true
+    - id: 5
+      name: layout_issues
+      label: Layout Problems Noticed
+      hint: Select every problem you ran into during your visit.
       type: select_multiple
       options:
-      - Please select all that apply
-      - Select all that apply
-      required: false
-    - id: 4
-      name: page_4
-      label: rating
-      hint: On a scale of 1-5
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: page_5
-      label: feedback_2
-      hint: null
-      type: text
-      options: []
+      - Crowded or Narrow Aisles
+      - Confusing Signage
+      - Poor Checkout Placement
+      - Blocked Walkways or Pallets
+      - Poor Lighting
+      - Hard-to-Reach Shelves
       required: false
     - id: 6
-      name: page_6
-      label: layout_feedback_2
-      hint: null
-      type: text
+      name: overall_rating
+      label: Overall Layout Rating (1-5)
+      hint: Rate the store layout overall, where 1 is poor and 5 is excellent.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: page_7
-      label: feedback_3
-      hint: null
-      type: note
+      name: suggestions
+      label: Layout Suggestions
+      hint: Concrete changes that would make the store easier to shop.
+      type: text
       options: []
       required: false
     - id: 8
-      name: page_8
-      label: contact_info
-      hint: null
+      name: contact_info
+      label: Email Address
+      hint: Only if you are happy for the store team to follow up on your feedback.
       type: email
       options: []
       required: false
     - id: 9
-      name: page_9
-      label: additional_comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else about your visit worth telling the store team.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: page_10
-      label: layout_feedback_3
-      hint: null
-      type: select_multiple
-      options:
-      - ประก
-      - Other
       required: false

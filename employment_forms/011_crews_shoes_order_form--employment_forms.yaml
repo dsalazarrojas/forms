@@ -1,150 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: crews_shoes_order_form
+    title: Crews Shoes Order Form
     pages:
     - id: 1
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Your full name
+      hint: As it appears on the employee roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Work email
+      hint: Order confirmations and shipping updates go here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Daytime phone number
+      hint: Optional. Only used if there is a question about fit or availability.
       type: text
       options: []
       required: false
     - id: 4
       name: date
-      label: order_date
-      hint: null
+      label: Request date
+      hint: Today's date; orders are batched at the end of each month.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: order_note
-      label: order_note
-      hint: null
+      label: Special instructions for this order
+      hint: Optional. Fit problems with previous pairs, orthotic needs, or slip-resistance requirements.
       type: note
       options: []
       required: false
     - id: 6
-      name: size
-      label: employee_size
-      hint: null
-      type: number
-      options: []
+      name: shoe_width
+      label: Shoe width
+      hint: Choose Standard unless you know you need a different width.
+      type: select_one
+      options:
+      - Narrow
+      - Standard
+      - Wide
       required: false
     - id: 7
       name: order_type
-      label: order_type
-      hint: null
+      label: What kind of order is this?
+      hint: Choose one. Damaged-on-duty replacements may require an incident report.
       type: select_one
       options:
-      - New
-      - Replacement
-      - Repair
-      - Other
-      required: false
+      - New pair (annual allowance)
+      - Replacement (worn out)
+      - Replacement (damaged on duty)
+      - Size exchange (unworn pair being returned)
+      required: true
     - id: 8
-      name: status
-      label: order_status
-      hint: null
-      type: select_multiple
+      name: payment_method
+      label: How will this order be paid for?
+      hint: Company allowance covers one pair per year; anything above it is payroll-deducted.
+      type: select_one
       options:
-      - New
-      - Open
-      - In Progress
-      - Done
-      required: false
+      - Fully covered by company allowance
+      - Allowance plus payroll deduction for the difference
+      - Employee pays full cost through payroll deduction
+      required: true
     - id: 9
-      name: manager_note
-      label: manager_note
-      hint: null
+      name: supervisor_approval
+      label: Supervisor approval
+      hint: Enter your supervisor's name and the approval date. Leave blank if approval is still pending.
       type: note
       options: []
       required: false
     - id: 10
-      name: employee_notes
-      label: employee_notes
-      hint: null
-      type: note
+      name: delivery_location
+      label: Where should the shoes be delivered?
+      hint: Work site address or "hold for pickup at main office".
+      type: text
       options: []
       required: false
     - id: 11
       name: order_comments
-      label: order_comments
-      hint: null
+      label: Anything else we should know about this order?
+      hint: Optional. Use this for anything not covered above.
       type: note
       options: []
       required: false
     - id: 12
       name: shoe_type
-      label: shoe_type
-      hint: null
+      label: What style of work shoe do you need?
+      hint: Pick the style that matches your role's dress code and floor conditions.
       type: select_one
       options:
-      - Dress
-      - Athletic
-      - Boots
-      - Sandals
-      - Sneakers
-      required: false
+      - Slip-resistant sneakers
+      - Work boots
+      - Service clogs
+      - Office-appropriate dress shoes
+      - Athletic trainers
+      required: true
     - id: 13
       name: color
-      label: shoe_color
-      hint: null
+      label: Preferred color
+      hint: Black is stocked most reliably; other colors may add 2–3 weeks.
       type: select_one
       options:
       - Black
       - White
       - Brown
-      - Red
-      - Blue
-      - Green
-      - Yellow
-      - Other
+      - Navy
+      - Grey
+      - No preference
       required: false
     - id: 14
       name: brand
-      label: shoe_brand
-      hint: null
+      label: Preferred brand
+      hint: Subject to availability under the program catalog.
       type: select_one
       options:
       - Converse
       - Vans
       - Adidas
       - Nike
-      - Others
+      - Shoes for Crews
+      - No preference
       required: false
     - id: 15
       name: quantity
-      label: quantity_ordered
-      hint: null
+      label: Number of pairs
+      hint: Most employees order one pair; the annual allowance covers a single pair.
       type: number
       options: []
-      required: false
+      required: true
     - id: 16
       name: employee_id
-      label: employee_id
-      hint: null
+      label: Employee ID number
+      hint: Found on your badge or pay stub; used to check your allowance balance.
       type: number
       options: []
-      required: false
+      required: true
     - id: 17
       name: shoe_size
-      label: shoe_size
-      hint: null
+      label: Shoe size
+      hint: US sizing, including half sizes (for example, 9.5).
       type: number
       options: []
-      required: false
+      required: true

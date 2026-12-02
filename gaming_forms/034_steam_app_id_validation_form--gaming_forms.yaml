@@ -4,23 +4,59 @@ inputSchema:
     title: Steam App ID Validation Form
     pages:
     - id: 1
-      name: user_profile
-      label: user_profile
-      hint: null
+      name: steam_profile_link
+      label: Steam Profile URL
+      hint: Paste the URL of the Steam profile that owns or operates this app (for example, https://steamcommunity.com/id/yourname).
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: steam_app_id
-      label: steam_app_id
-      hint: null
+      label: Steam App ID
+      hint: Enter the numeric App ID of the game. You can find it in the game's Steam store URL after steamapps/app/.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: validation_evidence
-      label: validation_evidence
-      hint: null
+      name: game_title
+      label: Game Title
+      hint: Enter the name of the game exactly as it appears on its Steam store page.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: account_role
+      label: Your Role
+      hint: Choose the role you hold in relation to this app.
+      type: select_one
+      options:
+      - Game Developer
+      - Publisher
+      - Community Moderator
+      - Player
+      required: true
+    - id: 5
+      name: validation_reason
+      label: Validation Reason
+      hint: Choose why you need this App ID validated.
+      type: select_one
+      options:
+      - Ownership verification
+      - Marketing or press material
+      - Tournament or event eligibility
+      - Other
+      required: true
+    - id: 6
+      name: contact_email
+      label: Contact Email
+      hint: We will send the validation result to this address.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: additional_evidence
+      label: Additional Evidence
+      hint: Paste links to public evidence such as a developer page, press kit, or store listing that supports your request.
       type: note
       options: []
       required: false

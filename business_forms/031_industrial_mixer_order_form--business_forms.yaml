@@ -1,84 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_mixer_order_form
+    title: Industrial Mixer Order Form
     pages:
     - id: 1
-      name: customer_details
-      label: Customer Details
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter your full name or the name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: mixer_type
-      label: Mixer Type
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
-      required: false
+      name: customer_email
+      label: Customer Email
+      hint: Enter the email where the order confirmation should be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: mixer_size
-      label: Mixer Size
-      hint: null
-      type: select_multiple
-      options:
-      - Small
-      - Medium
-      - Large
+      name: company_name
+      label: Company Name
+      hint: Enter your company or organization name. Leave blank if ordering as an individual.
+      type: text
+      options: []
       required: false
     - id: 4
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number for delivery and order questions.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: mixer_type
+      label: Mixer Type
+      hint: Select the mixer technology you need. Refer to the product sheet if you are unsure.
+      type: select_one
+      options:
+      - Ribbon Mixer
+      - Paddle Mixer
+      - Planetary Mixer
+      - High Shear Mixer
+      - Conical Screw Mixer
+      required: true
+    - id: 6
+      name: mixer_capacity
+      label: Mixer Capacity
+      hint: Choose the working capacity that matches your batch size.
+      type: select_one
+      options:
+      - 50 L
+      - 100 L
+      - 250 L
+      - 500 L
+      - 1000 L
+      - Custom
+      required: true
+    - id: 7
       name: order_quantity
       label: Order Quantity
-      hint: null
+      hint: Enter the number of mixers you want to order.
       type: number
       options: []
-      required: false
-    - id: 5
-      name: shipping_details
-      label: Shipping Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: customer_requirements
-      label: Customer Requirements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 8
       name: delivery_window
-      label: Delivery Window
-      hint: null
+      label: Requested Delivery Date
+      hint: Choose your preferred delivery date. We will confirm availability based on lead time.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: select_multiple
-      options:
-      - 30 days
-      - 60 days
-      - Net 30
-      required: false
+      required: true
     - id: 9
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the full delivery address, including city, state, and postal code, plus any access instructions.
+      type: text
+      options: []
+      required: true
+    - id: 10
       name: billing_details
-      label: Billing Details
-      hint: null
+      label: Billing Address
+      hint: Enter the billing address if different from shipping. Leave blank if the same.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 11
+      name: payment_terms
+      label: Payment Terms
+      hint: Choose the payment schedule you are requesting. Final terms are subject to credit review.
+      type: select_one
+      options:
+      - Net 30
+      - Net 60
+      - Payment on Delivery
+      - Advance Payment
+      required: true
+    - id: 12
+      name: customer_requirements
+      label: Special Requirements
+      hint: Describe voltage, material grade, hygienic finish, or other specifications that affect the build.
+      type: text
+      options: []
+      required: false
+    - id: 13
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Add any other details, such as site contact or forklift availability at delivery.
+      type: text
       options: []
       required: false

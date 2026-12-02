@@ -1,56 +1,31 @@
-<thinking>
-
-To determine if this form is suitable for production and if there are any potential issues that need to be addressed, let's analyze the given YAML fields. The form appears to be a simple, straightforward peer evaluation form used to collect feedback and ratings from students about their peers. 
-
-- Required fields are: student_id, teacher_name, peer_name, feedback, rating, overall_rating, and peer_rating. This suggests that these fields are essential for the form's purpose.
-- Optional fields are: peer_rating, suggestions_for_improvement, comments, and comments. These fields might be useful for collecting additional, non-essential information.
-- There are no validation rules specified, so it's assumed that the form will only be filled out by authorized users.
-- A minor concern is that the form seems to be collecting feedback in two different fields (feedback and comments), which might lead to redundant data entry and potential confusion for users. However, it's possible that this is intended to allow users to provide both brief feedback and more detailed comments.
-
-Overall, the form appears to be a good start, but it might benefit from some additional guidance for users to ensure they understand its purpose and how to complete it effectively.
-
 # Student Peer Evaluation Form - Help Guide
+
 ## Purpose
-This form is used by students to evaluate their peers in a class setting. It's designed to gather feedback and ratings about a peer's performance in a particular class or project.
+
+This form lets students evaluate a classmate's contribution to a group project or presentation. It collects the evaluator's and peer's identities, the course the work belongs to, and numeric ratings for contribution, quality, and overall performance. The written feedback field captures specific strengths and areas for improvement that the instructor can use to give the peer a fair and useful review.
 
 ## How To Complete This Form
-To get the most out of this form, follow these steps:
 
-1. Enter the **Student ID** of the peer you're evaluating. This is a required field and should be the student's unique identifier.
-2. Enter the name of the **teacher who assigned this project or class**. This is also a required field.
-3. Enter the name of the **peer you're evaluating**. This is a required field.
-4. Provide **feedback** about your peer's performance, focusing on what they did well and areas for improvement. This is a required field.
-5. If you have any **suggestions for improvement**, enter them in this field. This is an optional field, so feel free to provide feedback or not.
-6. If you have any additional comments, enter them in the **comments** field. This is an optional field.
-7. Provide a **rating** for your peer's overall performance. This is a required field.
-8. Provide a **peer rating** for your peer's overall performance. This is a required field.
-9. Provide an **overall rating** for your peer's overall performance. This is a required field.
+1. Enter your student ID and name so your instructor knows who submitted the evaluation.
+2. Name the course or project, the teacher who assigned it, and the peer you are evaluating.
+3. Give numeric ratings from 1 to 5 for the peer's contribution, the quality of their work, and your overall impression.
+4. Write concrete feedback describing what the peer did well and where they could improve.
+5. Add suggestions or additional comments if you have anything else to share.
 
 ## Field-by-Field Explanation
-* **Student Id**: 
-  • Type: number
-  • Description: Enter the student's unique identifier.
-* **Teacher Name**: 
-  • Type: text
-  • Description: Enter the name of the teacher who assigned this project or class.
-* **Peer Name**: 
-  • Type: text
-  • Description: Enter the name of the peer being evaluated.
-* **Feedback**: 
-  • Type: text
-  • Description: Provide feedback about your peer's performance, focusing on what they did well and areas for improvement.
-* **Suggestions for Improvement**: 
-  • Type: text
-  • Description: If you have any suggestions for improvement, enter them here.
-* **Comments**: 
-  • Type: text
-  • Description: If you have any additional comments, enter them here.
-* **Rating**: 
-  • Type: number
-  • Description: Provide a rating for your peer's overall performance.
-* **Overall Rating**: 
-  • Type: number
-  • Description: Provide an overall rating for your peer's performance.
-* **Peer Rating**: 
-  • Type: number
-  • Description: Provide a rating for your peer's overall peer performance.
+
+* **Your Student ID**: Your student identification number, so your response can be verified.
+* **Your Name**: Your full name, so your instructor knows who submitted this evaluation.
+* **Course or Project**: The name of the course or group project this evaluation is about.
+* **Teacher or Instructor**: The name of the instructor who assigned this project.
+* **Peer Being Evaluated**: The full name of the classmate you are evaluating.
+* **Contribution Rating**: Rate how much this peer contributed to the group work, from 1 (very little) to 5 (led the work).
+* **Quality of Work Rating**: Rate the quality of this peer's work, from 1 (needs improvement) to 5 (excellent).
+* **Overall Rating**: Your overall rating of this peer's performance, from 1 (poor) to 5 (outstanding).
+* **Feedback**: Describe what this peer did well and where they could improve. Be specific and constructive.
+* **Suggestions for Improvement**: Optional, specific suggestions to help this peer improve their work.
+* **Additional Comments**: Any other comments or observations about this peer's performance.
+
+## Before Publishing
+
+Remind students to keep all comments respectful and focused on the peer's work rather than their personality. Decide in advance whether evaluations are shared with the peer or kept confidential for instructor review only, and say so clearly in the instructions. Ratings use a 1 to 5 scale, so the number fields will accept any whole number; confirm your school's policy on anonymous or signed peer feedback before collecting responses, and handle the data according to your institution's privacy rules.

@@ -5,195 +5,154 @@ inputSchema:
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
-      type: text
+      label: Introduction
+      hint: This survey asks oral health professionals about their work with older adults, their training, and the barriers they face. Your responses support workforce planning and training decisions. Participation is voluntary and your answers will be treated confidentially.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name so the survey team can identify your response.
       type: text
       options: []
       required: true
     - id: 3
-      name: name
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name so the survey team can identify your response.
       type: text
       options: []
       required: true
     - id: 4
       name: age
-      label: age
-      hint: null
+      label: Age
+      hint: Enter your age.
       type: number
       options: []
       required: true
     - id: 5
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Optional - enter your email address if you are happy to be contacted about follow-up questions.
       type: email
       options: []
-      required: true
+      required: false
     - id: 6
       name: phone
-      label: phone
-      hint: null
+      label: Phone
+      hint: Optional - enter your phone number if you are happy to be contacted by phone.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: geriatric_care
-      label: geriatric_care
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 8
-      name: barriers
-      label: barriers
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: workforce_needs_goals
-      label: workforce_needs_goals
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: geriatric_training
-      label: geriatric_training
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 11
       name: oral_health_professional
-      label: oral_health_professional
-      hint: null
+      label: Role
+      hint: Select the role that best describes your job.
       type: select_one
       options:
       - Dentist
-      - Hygienist
+      - Dental hygienist
+      - Dental assistant
       - Other
       required: true
-    - id: 12
+    - id: 8
       name: years_of_experience
-      label: years_of_experience
-      hint: null
+      label: Years of Experience
+      hint: Enter the number of years you have worked in oral health.
       type: number
       options: []
+      required: true
+    - id: 9
+      name: hours_worked_last_14_days
+      label: Hours Worked in the Last 14 Days
+      hint: Enter the number of hours you worked in the last 14 days.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: geriatric_care
+      label: Do You Currently Provide Care to Older Adults?
+      hint: Select 'True' if a significant part of your work involves patients aged 65 and over.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: geriatric_care_frequency
+      label: How Often Do You Provide Geriatric Care?
+      hint: Choose how often you care for older adult patients.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      required: false
+    - id: 12
+      name: geriatric_training
+      label: Have You Received Formal Geriatric Care Training?
+      hint: Select 'True' if you have completed training or education specific to older adult care.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
-      name: hours_worked_last_14_days
-      label: hours_worked_last_14_days
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: geriatric_care_education
-      label: geriatric_care_education
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 15
       name: geriatric_care_confidence
-      label: geriatric_care_confidence
-      hint: null
-      type: select_multiple
+      label: How Confident Do You Feel Providing Geriatric Care?
+      hint: Rate your confidence in caring for older adult patients.
+      type: select_one
       options:
       - Very confident
       - Somewhat confident
+      - Not very confident
       - Not at all confident
       required: true
-    - id: 16
+    - id: 14
       name: geriatric_care_priority
-      label: geriatric_care_priority
-      hint: null
-      type: select_multiple
+      label: How Important Is Geriatric Care to You?
+      hint: Rate how important providing geriatric care is in your work.
+      type: select_one
       options:
       - Very important
       - Somewhat important
+      - Not very important
       - Not important at all
       required: true
+    - id: 15
+      name: barriers
+      label: Barriers to Geriatric Care
+      hint: Select all barriers that affect your ability to provide geriatric care.
+      type: select_multiple
+      options:
+      - Communication challenges
+      - Mobility or positioning issues
+      - Patient refusal or anxiety
+      - Time constraints
+      - Insurance or funding limits
+      - Lack of training
+      - None
+      required: true
+    - id: 16
+      name: barriers_details
+      label: Barrier Details
+      hint: Describe the barriers you selected and how they affect your work, if you wish.
+      type: text
+      options: []
+      required: false
     - id: 17
-      name: geriatric_care_barriers
-      label: geriatric_care_barriers
-      hint: null
+      name: workforce_needs_goals
+      label: Workforce Needs and Goals
+      hint: Describe the training, staffing, or resources that would help you provide better geriatric care.
       type: text
       options: []
       required: true
     - id: 18
-      name: geriatric_care_barriers_what
-      label: geriatric_care_barriers_what
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Share any other comments or suggestions about geriatric oral health care.
       type: text
       options: []
-      required: true
-    - id: 19
-      name: prophets_barriers
-      label: prophets_barriers
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 20
-      name: geriatric_care_barriers_why
-      label: prophets_barriers_why
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: geriatric_care_barriers_whom
-      label: prophets_barriers_whom
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: geriatric_care_barriers_how
-      label: prophets_barriers_how
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: geriatric_care_barriers_what_else
-      label: prophets_barriers_what_else
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: geriatric_care_barriers_what_else
-      label: prophets_barriers_what_else
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 25
-      name: geriatric_care_barriers_what_else_how
-      label: prophets_barriers_what_else_how
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

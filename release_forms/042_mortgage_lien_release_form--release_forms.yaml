@@ -4,68 +4,133 @@ inputSchema:
     title: Mortgage Lien Release Form
     pages:
     - id: 1
-      name: title
-      label: Release Forms
-      hint: null
+      name: borrower_name
+      label: Borrower Name
+      hint: Enter the full name of the borrower as it appears on the mortgage documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
+      name: borrower_address
+      label: Borrower Address
+      hint: Enter the mailing address of the borrower.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Enter the street address of the property covered by the mortgage.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: description
-      label: A Mortgage Lien Release Form is a template for verifying loan repayments
-        in real estate.
-      hint: null
-      type: note
+      name: legal_description
+      label: Legal Description of Property
+      hint: Enter the legal description of the property if one is on file, or note where it can be found.
+      type: text
       options: []
       required: false
     - id: 5
-      name: form_ids
-      label: FORM_IDS
-      hint: null
-      type: number
+      name: loan_number
+      label: Loan or Mortgage Account Number
+      hint: Enter the account number on the mortgage being released.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: prophetschartinstance
-      label: Description
-      hint: null
-      type: note
+      name: origination_date
+      label: Loan Origination Date
+      hint: Enter the date the loan was originated.
+      type: date
       options: []
       required: false
     - id: 7
-      name: output_file
-      label: OUTPUT_FILE
-      hint: null
+      name: payoff_date
+      label: Loan Payoff Date
+      hint: Enter the date the loan was paid in full.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: original_loan_amount
+      label: Original Loan Amount
+      hint: Enter the original principal amount of the loan.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: payoff_amount
+      label: Payoff Amount
+      hint: Enter the total amount paid to satisfy the loan, including interest and fees.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: mortgagee_name
+      label: Mortgagee (Lender) Name
+      hint: Enter the name of the lender holding the mortgage.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: instrument_number
+      label: Recorded Document or Instrument Number
+      hint: Enter the recording number of the original mortgage if you have it.
       type: text
       options: []
       required: false
-    - id: 8
-      name: assigned_tool
-      label: ASSIGNED_TOOL
-      hint: null
+    - id: 12
+      name: recording_county
+      label: County Where Mortgage Was Recorded
+      hint: Enter the county where the mortgage was recorded.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: reason_for_release
+      label: Reason for Release
+      hint: Select why the lien is being released.
       type: select_one
       options:
-      - chatjimmy
-      - other
+      - Loan paid in full
+      - Loan refinanced
+      - Loan modified
+      - Error in recording
+      - Other
+      required: true
+    - id: 14
+      name: authorized_signer
+      label: Authorized Signatory Name
+      hint: Enter the name of the person authorized to sign the release on behalf of the lender.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: signer_title
+      label: Authorized Signatory Title
+      hint: Enter the title or role of the signatory (for example, Loan Servicing Manager).
+      type: text
+      options: []
       required: false
-    - id: 9
-      name: title
-      label: Mortgage Lien Release Form
-      hint: null
+    - id: 16
+      name: release_date
+      label: Release Date
+      hint: Enter the date the release is signed.
+      type: date
+      options: []
+      required: true
+    - id: 17
+      name: notary_details
+      label: Notary or Witness Details
+      hint: Enter notary or witness names if notarization or witnessing is required for the release.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: comments
+      label: Additional Comments
+      hint: Add any other details needed to complete or process the release.
       type: text
       options: []
       required: false

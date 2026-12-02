@@ -4,110 +4,125 @@ inputSchema:
     title: Puppy Adoption Consent Form
     pages:
     - id: 1
-      name: name
-      label: Adopter Name
-      hint: null
+      name: adopter_name
+      label: Adopter Full Name
+      hint: Enter the full legal name of the person adopting the puppy.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: address
-      label: Adopter Address
-      hint: null
+      name: adopter_address
+      label: Home Address
+      hint: Enter your street address. The shelter uses this to verify your home situation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: city
-      label: City
-      hint: null
+      name: adopter_city
+      label: City and State
+      hint: Enter the city and state where the puppy will live.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
+      name: adopter_phone
       label: Phone
-      hint: null
+      hint: Enter the phone number where the shelter can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email
+      name: adopter_email
       label: Email
-      hint: null
+      hint: Enter your email address for adoption paperwork and follow-up.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: name
-      label: Name
-      hint: null
+      name: dog
+      label: Dog ID or Name
+      hint: Enter the ID or name of the puppy you are applying to adopt, as shown by shelter staff.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: relation
-      label: Relation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: dog_id
-      label: Dog
-      hint: null
+      name: housing_type
+      label: Housing Type
+      hint: Select the type of home the puppy will live in.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
+      - House with Yard
+      - House without Yard
+      - Apartment
+      - Condo
+      - Other
+      required: true
+    - id: 8
+      name: existing_pets
+      label: Existing Pets
+      hint: List any other pets in your home, including their species and ages, or enter "None."
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: children_in_home
+      label: Children in Home
+      hint: Are there any children living in or regularly visiting the home?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: previous_dog_ownership
+      label: Previous Dog Ownership
+      hint: Have you owned a dog before?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: adoption_date
-      label: Adoption Date
-      hint: null
-      type: date
+      name: veterinarian_reference
+      label: Veterinarian Reference
+      hint: Enter the name and phone number of the veterinarian who will care for the puppy, if you have one.
+      type: text
       options: []
       required: false
     - id: 12
-      name: adoption_term
-      label: Adoption Term
-      hint: null
-      type: select_one
-      options:
-      - 6 months
-      - 1 year
-      - 2 years
-      required: false
-    - id: 13
-      name: adoption_status
-      label: Adoption Status
-      hint: null
-      type: select_one
-      options:
-      - Adopted
-      - Pending
-      required: false
-    - id: 14
-      name: adoption_terms
-      label: Adoption Terms
-      hint: null
+      name: reason_for_adoption
+      label: Reason for Adoption
+      hint: Tell the shelter why you want to adopt this puppy and what its daily life will be like.
       type: text
       options: []
+      required: true
+    - id: 13
+      name: preferred_adoption_date
+      label: Preferred Adoption Date
+      hint: Enter the date you would like to take the puppy home, if you have a preference.
+      type: date
+      options: []
       required: false
+    - id: 14
+      name: agreement
+      label: Adoption Agreement
+      hint: Select "Yes" to confirm you understand the adoption terms, including the return policy, and will provide proper care.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
+      name: signature
+      label: Signature
+      hint: Sign to confirm the information you provided is accurate and true.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: date_signed
+      label: Date Signed
+      hint: Enter today's date.
+      type: date
+      options: []
+      required: true

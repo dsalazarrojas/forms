@@ -1,32 +1,30 @@
-# event_listing_support_request - Help Guide
+# Event Listing Support Request
+
 ## Purpose
-This form is used to request support for events that are not displaying properly. Fill out this form to report any issues you've encountered with an event in the system.
+This form is for event organisers and promoters to report problems with how an event appears in our listings directory — listings that don't show up, wrong dates or venues, broken ticket links, or duplicates. It's used by anyone responsible for an event's listing, from first-time organisers to venue marketing teams. Each request tells us which event is affected, what went wrong, and how to reach you while we fix it. The listings team works through requests in order and replies by email.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide the name of the event experiencing the issue.
-2. Enter the date of the event, including the month, day, and year (e.g., 2022-07-26).
-3. Enter the time of the event.
-4. Enter the name of the contact person or representative.
-5. Describe the support needs you have regarding the event.
-6. Enter the contact email address, which will be used to contact you about your issue.
-7. Enter the contact phone number, which will be used to contact you about your issue.
-8. Enter a brief description of the issue or concern you have with the event.
+1. Name the event exactly as it appears (or should appear) in the listing.
+2. Give the event's scheduled date so we can locate it fast; add the time only if it's part of the problem.
+3. Choose what went wrong under "What Went Wrong" — the closest category is enough.
+4. Describe what you expected versus what you see, including the listing's web address if you have it.
+5. Tell us who you are and give an email address for updates.
+6. Add a phone number only if the issue is urgent.
 
 ## Field-by-Field Explanation
-
-* **Event Name**: <label> Event Name</label> (`event_name`, `text`, required: false): Enter the name of the event that is experiencing the issue.
-* **Event Date**: <label> Event Date</label> (`event_date`, `date`, required: false): Enter the date of the event using the format mm/dd/yyyy.
-* **Event Time**: <label> Event Time</label> (`event_time`, `time`, required: false): Enter the time of the event.
-* **Contact Name**: <label> Contact Name</label> (`contact_name`, `text`, required: false): Enter the name of the contact person or representative.
-* **Support Needs**: <label> Support Needs</label> (`support_needs`, `text`, required: false): Describe the support needs you have regarding the event.
-* **Email**: <label> Email</label> (`email`, `email`, required: false): Enter the contact email address, which will be used to contact you about your issue.
-* **Phone**: <label> Phone</label> (`phone`, `text`, required: false): Enter the contact phone number, which will be used to contact you about your issue.
-* **Description**: <label> Description</label> (`description`, `text`, required: false): Enter a brief description of the issue or concern you have with the event.
+* **Event Name** (`event_name`, `text`, required): Identifies which listing needs attention.
+* **Event Date** (`event_date`, `date`, required): Helps us find the right listing among similar names.
+* **Event Time** (`event_time`, `time`, optional): Relevant when the displayed start time itself is wrong.
+* **What Went Wrong** (`support_needs`, `select_one`, required): The category of problem, from missing listings to broken links.
+* **Describe The Problem** (`description`, `text`, required): Expected behaviour, actual behaviour, and the page address where you see it.
+* **Your Name** (`contact_name`, `text`, required): Who our reply addresses.
+* **Email Address** (`email`, `email`, required): Where status updates and the resolution notice are sent.
+* **Phone Number** (`phone`, `text`, optional): For urgent issues best explained by a quick call.
 
 ## Tips
-* Make sure to enter accurate information in each field to ensure that your issue can be properly addressed.
-* If you have any further information or details about the issue, include them in the description field.
-* If you need to report multiple events, please submit each event separately.
-* If you have any questions or concerns, feel free to contact us directly.
+* Paste the listing's web address into the description — it can cut resolution time in half.
+* One request per event keeps fixes traceable; list each affected event separately.
+* If you submitted a new listing that hasn't appeared yet, check our review timeframe first — new submissions are usually approved within two business days before they go live.
+
+## Before Publishing
+Publish your actual response commitment next to this form (for example "replies within one business day") and make sure the inbox behind it is monitored during peak listing seasons, when volume spikes. State clearly that this form covers problems with listings on your site only — issues with a third-party ticketing platform belong with that platform, and redirecting those early saves everyone a round trip. Confirm the problem categories in "What Went Wrong" match how your support team actually triages work, so nothing lands in the wrong queue after launch. Finally, decide whether submitters should attach screenshots via email as follow-up and say so, since this form does not accept file uploads.

@@ -1,180 +1,191 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: epic_departure_form
+    title: EPIC Departure Form
     pages:
     - id: 1
       name: start_time
       label: Start Time
-      hint: null
+      hint: The time the student's departure process begins.
       type: time
       options: []
       required: false
     - id: 2
       name: end_time
       label: End Time
-      hint: null
+      hint: The time the departure process is expected to finish.
       type: time
       options: []
       required: false
     - id: 3
       name: flight_academy
       label: Flight Academy
-      hint: null
+      hint: The name of the flight academy the student is departing from.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: flight_academy_phone
       label: Flight Academy Phone
-      hint: null
+      hint: The academy's main phone number.
       type: text
       options: []
       required: false
     - id: 5
       name: start_date
       label: Start Date
-      hint: null
+      hint: The date the departure or travel period starts.
       type: date
       options: []
       required: false
     - id: 6
       name: end_date
       label: End Date
-      hint: null
+      hint: The date the departure or travel period ends.
       type: date
       options: []
       required: false
     - id: 7
       name: notes
       label: Notes
-      hint: null
+      hint: Any additional notes about the student's departure.
       type: note
       options: []
       required: false
     - id: 8
       name: email
       label: Email
-      hint: null
+      hint: The email address where the departure summary should be sent.
       type: email
       options: []
       required: false
     - id: 9
       name: student_name
       label: Student Name
-      hint: null
+      hint: The full name of the departing student.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: flight_academy_email
       label: Flight Academy Email
-      hint: null
+      hint: The academy's email address for official correspondence.
       type: email
       options: []
       required: false
     - id: 11
       name: student_id
       label: Student ID
-      hint: null
+      hint: The student's identification number or academy record number.
       type: text
       options: []
       required: false
     - id: 12
       name: departure_date
       label: Departure Date
-      hint: null
+      hint: The date the student departs from the academy.
       type: date
       options: []
-      required: false
+      required: true
     - id: 13
       name: flight_academy_address
       label: Flight Academy Address
-      hint: null
+      hint: The street address of the flight academy.
       type: text
       options: []
       required: false
     - id: 14
-      name: flight_academy_phone
-      label: Flight Academy Phone
-      hint: null
+      name: flight_academy_alternate_phone
+      label: Flight Academy Alternate Phone
+      hint: A second phone number for the academy, if one exists.
       type: text
       options: []
       required: false
     - id: 15
       name: flight_academy_fax
       label: Flight Academy Fax
-      hint: null
+      hint: The academy's fax number, if applicable.
       type: text
       options: []
       required: false
     - id: 16
       name: arrival_date
       label: Arrival Date
-      hint: null
+      hint: The date the student arrives at their destination.
       type: date
       options: []
       required: false
     - id: 17
       name: student_phone
       label: Student Phone
-      hint: null
+      hint: The student's contact phone number.
       type: text
       options: []
       required: false
     - id: 18
       name: flight_academy_hours
       label: Flight Academy Hours
-      hint: null
+      hint: The academy's hours of operation, e.g. 8:00 AM - 6:00 PM.
       type: text
       options: []
       required: false
     - id: 19
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: The name of the person to contact about the departure.
       type: text
       options: []
       required: false
     - id: 20
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: The contact person's phone number.
       type: text
       options: []
       required: false
     - id: 21
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: The contact person's email address.
       type: email
       options: []
       required: false
     - id: 22
       name: flight_academy_notes
       label: Flight Academy Notes
-      hint: null
+      hint: Notes relevant to the flight academy.
       type: note
       options: []
       required: false
     - id: 23
       name: student_flight_academy_notes
       label: Student Flight Academy Notes
-      hint: null
+      hint: Notes about the student's time at the flight academy.
       type: note
       options: []
       required: false
     - id: 24
       name: contact_notes
       label: Contact Notes
-      hint: null
+      hint: Notes about reaching or coordinating with the contact person.
       type: note
       options: []
       required: false
     - id: 25
       name: student_arrival_date
       label: Student Arrival Date
-      hint: null
+      hint: The date the student expects to arrive at the academy or destination.
       type: date
       options: []
       required: false

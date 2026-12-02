@@ -1,64 +1,38 @@
-# programming_languages_proficiency_survey - Help Guide
+# Programming Languages Proficiency Survey - Help Guide
+
 ## Purpose
-This form is designed to gather information about your experience and familiarity with various programming languages. By completing this survey, you will be able to express your proficiency levels, years of experience, and frequency of use for each language, as well as share your favorite languages and reasons for learning new ones.
+
+This survey collects information about how comfortable people are with different programming languages, including their primary languages, proficiency levels, years of experience, and how they prefer to learn. It is completed by developers, students, data professionals, and hobbyists, and the answers help teams understand the skills available, plan training, and match people to projects. The survey captures self-reported proficiency only; it is not a technical assessment and does not grade or certify anyone's ability.
 
 ## How To Complete This Form
-To complete the form, simply follow these steps:
 
-1. Review the list of languages provided and select your known languages.
-2. For each language, rate your proficiency level (beginner, intermediate, or advanced).
-3. Answer questions about your years of experience, frequency of use, and last project completed with each language.
-4. Choose your favorite languages, including the one you like best and the second language you enjoy using.
-5. Share any other languages you know and list them.
-6. Consider your interest in learning new languages and choose from the list of options.
+1. Answer each question about your own skills and habits, not what you expect the audience to want.
+2. Select every language that applies in the multi-select questions.
+3. Use the free-text fields to add languages or details not covered by the options.
+4. You can skip the optional questions if they do not apply to you.
 
 ## Field-by-Field Explanation
 
-* **Which language do you know?** (`survey_language`, `select_one`, required)
-    This question asks you to select one language from the list provided that you have knowledge of.
-* **How proficient are you in this language?** (`language_proficiency`, `select_multiple`, required)
-    Rate your level of proficiency in this language as beginner, intermediate, or advanced.
-* **How many years of experience do you have with the language?** (`years_of_experience`, `number`, required)
-    Share the number of years you have experience with this language.
-* **How frequently do you use the language?** (`frequency_of_use`, `select_one`, required)
-    Indicate how often you use this language, such as never, rarely, occasionally, frequently, or always.
-* **When did you last use the language?** (`last_used`, `date`, required)
-    Share the date of your last project completion with this language.
-* **What was your last project that you worked on with the language?** (`last_project`, `text`, required)
-    Describe your last project that you completed with this language.
-* **Which language do you like best?** (`favorite_language`, `select_one`, required)
-    Choose one language from the list provided that you enjoy using the most.
-* **Why is Python your favorite language?** (`why_language`, `text`, required)
-    Share your reasons for liking Python as your favorite language.
-* **Which of the following is the second favorite language that you enjoy using?** (`favorite_language_2`, `select_multiple`, required)
-    Choose up to two languages that you enjoy using from the list provided.
-* **How many years of experience do you have with your second favorite language?** (`years_of_experience_2`, `number`, required)
-    Share the number of years you have experience with your second favorite language.
-* **How frequently do you use your second favorite language?** (`frequency_of_use_2`, `select_one`, required)
-    Indicate how often you use this language, such as never, rarely, occasionally, frequently, or always.
-* **When did you last use your second favorite language?** (`last_used_2`, `date`, required)
-    Share the date of your last project completion with this language.
-* **What was your last project that you worked on with your second favorite language?** (`last_project_2`, `text`, required)
-    Describe your last project that you completed with this language.
-* **Which other languages do you know?** (`other_languages`, `text`, required)
-    Share any other languages you know that are not listed.
-* **List of other languages** (`other_languages_list`, `text`, required)
-    Write a list of other languages you know.
-* **Do you have any other languages that you would like to learn?** (`other_languages_2`, `select_one`, required)
-    Choose if you are interested in learning new languages.
-* **List of languages to learn** (`other_languages_2_list`, `text`, required)
-    Write a list of languages you would like to learn.
-* **Which other language would you like to learn next?** (`other_languages_3`, `select_one`, required)
-    Choose one language from the list provided that you would like to learn next.
-* **Would you like to work on a project with the next language you want to learn?** (`other_project_1`, `select_one`, required)
-    Share your interest in working on a project with the next language.
-* **What type of project would you like to work on with the next language you want to learn?** (`other_project_2`, `text`, required)
-    Describe the type of project you would like to work on with the next language.
-* **What skills do you think you would need to learn to be proficient in the next language you want to learn?** (`other_project_3`, `text`, required)
-    Share the skills you think you need to learn for the next language.
-* **What resources do you think you would need to learn the next language you want to learn?** (`other_project_4`, `text`, required)
-    Describe the resources you think you need to learn the next language.
-* **What would you do if you had a chance to work on a project with the next language you want to learn?** (`other_project_5`, `text`, required)
-    Share what you would do if given the opportunity.
-* **Why would you like to learn the next language you want to learn?** (`other_project_6`, `text`, required)
-    Explain why you want to learn the next language.
+* **Your Primary Role** (`respondent_role`, `select_one`, required): Select the role that best describes you.
+* **Years of Programming Experience** (`experience_years_overall`, `select_one`, required): Select your total years of programming experience.
+* **Languages You Know** (`languages_known`, `select_multiple`, required): Select every programming language you have used.
+* **Primary or Most-Used Language** (`primary_language`, `select_one`, optional): Select the language you use most often in your daily work or study.
+* **Proficiency in Your Most-Used Language** (`proficiency_level`, `select_one`, required): Select your proficiency level in the language you use most.
+* **Years With Your Most-Used Language** (`years_with_primary`, `select_one`, optional): Select how many years you have used your most-used language.
+* **Languages You Are Learning** (`languages_learning`, `select_multiple`, optional): Select any languages you are currently learning.
+* **Tools or Frameworks You Use** (`tools_used`, `select_multiple`, optional): Select the kinds of tools and frameworks you work with regularly.
+* **How You Prefer to Learn New Languages** (`learning_method`, `select_multiple`, optional): Select how you prefer to learn a new language.
+* **How Often You Learn New Skills** (`learning_frequency`, `select_one`, optional): Select how often you typically pick up new technical skills.
+* **Main Goal for Improving Skills** (`learning_goal`, `select_one`, optional): Select your main reason for improving your programming skills.
+* **Biggest Challenges** (`challenges`, `select_multiple`, optional): Select the biggest challenges you face when learning programming.
+* **Additional Comments** (`comments`, `text`, optional): Add any other feedback about your programming background or learning goals.
+
+## Tips
+
+1. Choose "Expert" only for languages you could teach or use without reference material.
+2. Add languages you use rarely in the "Other" option of the languages list rather than skipping the question.
+3. Be honest about your challenges so the results can actually guide training decisions.
+
+## Before publishing
+
+This survey relies on self-reported proficiency, so do not use it on its own to make hiring, promotion, or certification decisions; proficiency ratings are subjective and vary between people. The language and framework lists should match the technologies that are relevant to your audience before you publish, and you can extend them to include languages your organization actually uses. If you collect responses from a large group, tell respondents how their answers will be used and whether they are anonymous. Keep the survey optional so people do not feel pressured to answer.

@@ -1,92 +1,101 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: medical_diagnostic_test_booking_form
+    title: Medical Diagnostic Test Booking Request Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter the patient's full legal name.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to verify identity and match records.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Best number for appointment updates.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email
+      label: Email Address
+      hint: Optional — for confirmation if you prefer email contact.
+      type: email
+      options: []
+      required: false
+    - id: 5
+      name: referring_provider
+      label: Referring Provider or Clinic
+      hint: Name of the doctor or clinic that ordered the test, if any.
       type: text
       options: []
       required: false
-    - id: 2
-      name: appointment_date
-      label: appointment_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: test_type
-      label: test_type
-      hint: null
+    - id: 6
+      name: test_requested
+      label: Test Requested
+      hint: Select the diagnostic test you need to book.
       type: select_one
       options:
       - Blood Test
       - Urine Test
       - X-Ray
-      required: false
-    - id: 4
-      name: doctor_name
-      label: doctor_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: test_results
-      label: test_results
-      hint: null
-      type: select_multiple
-      options:
-      - Positive
-      - Negative
-      - Pending
-      required: false
-    - id: 6
-      name: test_date
-      label: test_date
-      hint: null
+      - Ultrasound
+      - CT Scan
+      - MRI
+      - Other (describe in notes)
+      required: true
+    - id: 7
+      name: preferred_date
+      label: Preferred Date
+      hint: First-choice date for the appointment.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: medical_record_number
-      label: medical_record_number
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: doctor_signature
-      label: Doctor Signature
-      hint: null
-      type: text
-      options: []
+      name: preferred_time
+      label: Preferred Time
+      hint: Morning, afternoon, or a specific time.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - No Preference
       required: false
     - id: 9
-      name: hospital_name
-      label: hospital_name
-      hint: null
+      name: preferred_location
+      label: Preferred Location
+      hint: Clinic, lab, or hospital branch you prefer, if any.
       type: text
       options: []
       required: false
     - id: 10
-      name: test_location
-      label: test_location
-      hint: null
+      name: insurance_information
+      label: Insurance or Payment Method
+      hint: Insurer name or self-pay; do not enter policy numbers here.
       type: text
       options: []
       required: false
+    - id: 11
+      name: relevant_history
+      label: Relevant Medical History or Instructions
+      hint: Briefly note fasting status, allergies, or conditions the lab should know (keep brief).
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: consent_acknowledgment
+      label: I Understand This Is a Booking Request and Not Medical Advice
+      hint: Staff will confirm the appointment and provide preparation instructions.
+      type: select_one
+      options:
+      - I Understand
+      required: true

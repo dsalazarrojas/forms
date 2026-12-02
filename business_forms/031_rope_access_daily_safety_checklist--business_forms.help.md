@@ -1,27 +1,34 @@
-# rope_access_daily_safety_checklist - Help Guide
+# Rope Access Daily Safety Checklist - Help Guide
+
 ## Purpose
-This form is designed to gather information on the daily safety checklists required for rope access work. The purpose of this form is to ensure that all necessary safety protocols are in place and followed during rope access operations.
+This checklist is completed each day before rope access work begins to verify that the site, personnel, anchors, ropes, harnesses, fall protection, rescue plan, and communications are all safe to proceed. Supervisors use it to document a systematic go/no-go decision and to record any deficiencies that must be corrected first.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the general section to ensure that all necessary safety protocols are in place.
-2. Check the personnel section to ensure that all workers have received the necessary training and are qualified for rope access work.
-3. Verify that all necessary equipment is available and in good working condition.
-4. Confirm that the work at height is being done safely.
-5. Ensure that fall protocols are being followed.
-6. Confirm that the rescue team is available and equipped.
-7. Verify that all necessary safety equipment is available.
-8. Review the notes section for any additional safety concerns or issues.
+1. Enter the site name, date, and supervisor responsible for today's operation.
+2. Work through each safety check in order, selecting the result for weather, briefing, anchors, harnesses, ropes, fall protection, rescue, and communications.
+3. Record the final authorization decision, list any deficiencies or corrective actions, and sign to confirm the checklist is accurate.
 
 ## Field-by-Field Explanation
-- **General** (`general`, text, optional): This section is used to provide any additional information or comments about the rope access operation.
-- **personnel** (`personnel`, select_one, optional): Select "Yes" if all workers have received the necessary training and are qualified for rope access work.
-- **equipment** (`equipment`, select_multiple, optional): Select all necessary equipment that will be used during the operation. This may include harnesses, ropes, and fall protection equipment.
-- **Work at height** (`work_at_height`, date, required): This is the date and time of the rope access operation.
-- **Fall protocols** (`fall_protocols`, select_one, required): Select "Yes" to indicate that fall protocols are being followed.
-- **Tie off** (`tie_off`, time, optional): If tie-off procedures are being followed, select the time of tie-off.
-- **Rescue team** (`rescue_team`, select_multiple, optional): Select all necessary members of the rescue team.
-- **Safety equipment** (`safety_equipment`, select_multiple, required): Select all necessary safety equipment that will be used during the operation.
-- **Harness** (`harness`, select_one, optional): Select "Yes" to indicate that harnesses are being used.
-- **Rope access safety checklist items** (`rope_access_safety_checklist_items_1` to `rope_access_safety_checklist_items_16`, note, optional): These fields are used to capture any additional safety concerns or issues that need to be addressed during the operation.
+* **Site Name** (`site_name`, text, required): Work site identifier for today's entry.
+* **Date** (`checklist_date`, date, required): Calendar date of this daily check.
+* **Supervisor Name** (`supervisor_name`, text, required): Person accountable for the operation today.
+* **Weather Conditions Acceptable?** (`weather_conditions`, select_one, required): Yes or No — Work Suspended.
+* **All Personnel Briefed on Task and Hazards?** (`personnel_briefed`, select_one, required): Confirms toolbox talk completion.
+* **Anchor Points Inspected and Certified?** (`anchor_points_inspected`, select_one, required): Yes / No / N/A.
+* **Harnesses Inspected — No Defects?** (`harness_inspected`, select_one, required): Yes or No — Remove From Service.
+* **Ropes Inspected — No Defects?** (`ropes_inspected`, select_one, required): Yes or No — Remove From Service.
+* **Fall Protection and Tie-Off Verified?** (`fall_protection_verified`, select_one, required): Backup and edge protection confirmed.
+* **Rescue Plan and Team in Place?** (`rescue_plan_in_place`, select_one, required): Yes or No — Do Not Proceed.
+* **Communications Tested?** (`communication_tested`, select_one, required): Rope team to ground comms verified.
+* **Work Authorized to Proceed?** (`work_authorized`, select_one, required): Final authorization decision.
+* **Deficiencies or Corrective Actions** (`deficiencies`, text, optional): Details of any issues and how they were resolved.
+* **Supervisor Signature** (`supervisor_signature`, text, required): Typed name confirming accuracy.
+
+## Tips
+* Complete this form at the start of each shift — do not reuse yesterday's checklist.
+* Any "No" or "Remove From Service" answer should halt work until the issue is resolved and re-checked.
+
+## Before Publishing
+* **This checklist records observations; it does not certify compliance or safety.** It does not replace formal inspection, certification of anchors or equipment, or compliance with IRATA, OSHA, or local rope-access regulations — tailor the items to your actual procedures and have a competent person review them.
+* **A signed checklist is not permission to proceed when conditions are unsafe.** If weather, equipment, or rescue readiness fails, work must remain suspended regardless of schedule pressure; document the hold in the deficiencies field.
+* **Retain completed checklists.** Store them securely for the period required by your safety management system and restrict access to authorized personnel only.

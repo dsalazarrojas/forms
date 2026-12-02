@@ -4,273 +4,237 @@ inputSchema:
     title: Nonprofit Board Governance Practices Survey
     pages:
     - id: 1
-      name: non_profit_organizational_chart
-      label: Non Profit Organizational Chart
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: board_size
-      label: Board Size
-      hint: Please select all that apply
+      name: respondent_role
+      label: I Am a
+      hint: Choose the role that best describes you so answers can be grouped.
       type: select_one
       options:
-      - Small
-      - Medium
-      - Large
-      - Other (Specify)
+      - Board member
+      - Executive director or CEO
+      - Staff member
+      - Volunteer
+      - Other
+      required: true
+    - id: 2
+      name: organization_size
+      label: Organization Size (Annual Budget)
+      hint: Optional; helps compare results across organizations of similar size.
+      type: select_one
+      options:
+      - Under $100,000
+      - $100,000 to $500,000
+      - $500,000 to $1 million
+      - $1 million to $5 million
+      - Over $5 million
+      - Prefer not to say
       required: false
     - id: 3
-      name: board_composition
-      label: Board Composition
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: board_size
+      label: Board Size
+      hint: The current number of voting board members.
+      type: select_one
+      options:
+      - 1 to 5 members
+      - 6 to 10 members
+      - 11 to 15 members
+      - More than 15 members
+      required: true
     - id: 4
-      name: board_terms
-      label: Board Terms
-      hint: null
-      type: text
-      options: []
+      name: board_has_committees
+      label: Does Your Board Use Standing Committees?
+      hint: Standing committees are ongoing groups such as finance or nominating committees.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 5
-      name: board_meeting_frequency
-      label: Board Meeting Frequency
-      hint: null
-      type: text
-      options: []
+      name: board_terms
+      label: Board Member Terms
+      hint: How board member terms are structured, if at all.
+      type: select_one
+      options:
+      - No fixed terms
+      - One-year terms
+      - Two-year terms
+      - Three or more year terms
+      - Mixed or staggered terms
       required: false
     - id: 6
-      name: board_meeting_length
-      label: Board Meeting Length
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: board_diversity
+      label: The Board Reflects the Community It Serves
+      hint: Whether the board's membership broadly reflects the people the organization serves.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 7
-      name: executive_committee_meeting_length
-      label: Executive Committee Meeting Length
-      hint: null
+      name: board_composition
+      label: Board Composition Notes
+      hint: Optional; describe any notable strengths or gaps in the board's makeup.
       type: text
       options: []
       required: false
     - id: 8
-      name: board_meeting_agenda
-      label: Board Meeting Agenda
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: board_meeting_frequency
+      label: Board Meeting Frequency
+      hint: How often the full board meets.
+      type: select_one
+      options:
+      - Monthly
+      - Every other month
+      - Quarterly
+      - Twice a year
+      - Once a year or less
+      required: true
     - id: 9
-      name: board_meeting_minutes
-      label: Board Meeting Minutes
-      hint: null
-      type: text
-      options: []
+      name: board_meeting_length
+      label: Typical Board Meeting Length
+      hint: The usual length of a full board meeting.
+      type: select_one
+      options:
+      - Under 1 hour
+      - 1 to 2 hours
+      - 2 to 3 hours
+      - Over 3 hours
       required: false
     - id: 10
-      name: board_meeting_attendance
-      label: Board Meeting Attendance
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agenda_distributed
+      label: Meeting Agendas Are Distributed in Advance
+      hint: Whether members receive the agenda and materials before each meeting.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 11
-      name: board_meeting_location
-      label: Board Meeting Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: minutes_recorded
+      label: Meeting Minutes Are Consistently Recorded
+      hint: Whether minutes are taken and kept for board meetings.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 12
-      name: board_meeting_start_time
-      label: Board Meeting Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: attendance_level
+      label: Board Meeting Attendance Is Strong
+      hint: Whether most members attend most meetings.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 13
-      name: board_meeting_end_time
-      label: Board Meeting End Time
-      hint: null
-      type: time
-      options: []
+      name: executive_committee_exists
+      label: Does the Board Have an Executive Committee?
+      hint: An executive committee is a smaller group authorized to act for the board between meetings.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 14
-      name: board_meeting_agenda_item
-      label: Board Meeting Agenda Item
-      hint: What was the main topic of discussion during the meeting
-      type: text
-      options: []
+      name: executive_committee_frequency
+      label: Executive Committee Meeting Frequency
+      hint: Only if an executive committee exists; how often it meets.
+      type: select_one
+      options:
+      - As needed
+      - Monthly
+      - Quarterly
+      - Other
       required: false
     - id: 15
-      name: executive_committee_meeting_agenda_item
-      label: Executive Committee Meeting Agenda Item
-      hint: What was the main topic of discussion during the meeting
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: board_meeting_minutes_attendance
-      label: Board Meeting Minutes Attendance
-      hint: How many attendees signed the meeting minutes?
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: board_meeting_documentation
-      label: Board Meeting Documentation
-      hint: null
-      type: select_multiple
+      name: financial_oversight
+      label: The Board Reviews Financial Reports Regularly
+      hint: Whether the board sees and reviews financial reports on a regular schedule.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - N/A
-      required: false
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
+    - id: 16
+      name: conflict_of_interest
+      label: The Organization Has a Conflict of Interest Policy
+      hint: A written policy covering how board members disclose and manage conflicts.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Unsure
+      required: true
+    - id: 17
+      name: board_development
+      label: The Board Recruits and Orients New Members
+      hint: Whether the board actively recruits new members and helps them get started.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 18
-      name: board_meeting_documentation_method
-      label: Board Meeting Documentation Method
-      hint: null
-      type: text
-      options: []
+      name: executive_director_evaluation
+      label: The Board Formally Evaluates the Executive Director
+      hint: Whether the board conducts a formal, regular review of the executive director.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Unsure
       required: false
     - id: 19
-      name: board_meeting_documentation_format
-      label: Board Meeting Documentation Format
-      hint: null
-      type: text
-      options: []
+      name: board_self_assessment
+      label: The Board Conducts Self-Assessment
+      hint: Whether the board regularly reviews its own performance.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Unsure
       required: false
     - id: 20
-      name: board_meeting_attendance_comments
-      label: Board Meeting Attendance Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: strategic_planning
+      label: The Board Provides Strategic Direction
+      hint: Whether the board helps set and guide the organization's long-term direction.
+      type: select_one
+      options:
+      - Strongly Disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly Agree
+      required: true
     - id: 21
-      name: board_meeting_documentation_comments
-      label: Board Meeting Documentation Comments
-      hint: null
+      name: governance_notes
+      label: Governance Strengths or Gaps
+      hint: Optional; describe what works well and what the board could improve.
       type: text
       options: []
       required: false
     - id: 22
-      name: executive_committee_meeting_documentation
-      label: Executive Committee Meeting Documentation
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - N/A
-      required: false
-    - id: 23
-      name: executive_committee_meeting_documentation_format
-      label: Executive Committee Meeting Documentation Format
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: executive_committee_meeting_attendance_comments
-      label: Executive Committee Meeting Attendance Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: executive_committee_meeting_documentation_comments
-      label: Executive Committee Meeting Documentation Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: board_committee_meetings
-      label: Board Committee Meetings
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - N/A
-      required: false
-    - id: 27
-      name: executive_committee_committee_meetings
-      label: Executive Committee Meetings
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - N/A
-      required: false
-    - id: 28
-      name: executive_committee_meeting_frequency
-      label: Executive Committee Meeting Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: board_committee_meeting_frequency
-      label: Board Committee Meeting Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: board_committee_meeting_attendance
-      label: Board Committee Meeting Attendance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: executive_committee_meeting_agenda
-      label: Executive Committee Meeting Agenda
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: board_committee_meeting_agenda
-      label: Board Committee Meeting Agenda
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: board_committee_meeting_minutes_attendance
-      label: Board Committee Meeting Minutes Attendance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: board_committee_meeting_documentation
-      label: Board Committee Meeting Documentation
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - N/A
-      required: false
-    - id: 35
-      name: board_committee_meeting_documentation_format
-      label: Board Committee Meeting Documentation Format
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: board_committee_meeting_documentation_comments
-      label: Board Committee Meeting Documentation Comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like to share about the board's governance.
       type: text
       options: []
       required: false

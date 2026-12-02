@@ -1,192 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: webinar_entry_form_template
+    title: Webinar Entry Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send your webinar join link and materials to this email.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Enter a phone number in case we need to reach you about your registration.
       type: text
       options: []
       required: false
     - id: 5
-      name: select_one
-      label: What is your favorite color?
-      hint: null
-      type: select_one
-      options:
-      - Blue
-      - Green
-      - Red
+      name: organization
+      label: Organization
+      hint: Optional. Enter the name of the company or organization you represent.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: job_title
+      label: Job Title
+      hint: Optional. Enter your current job title or role.
+      type: text
       options: []
       required: false
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: industry
+      label: Industry
+      hint: Select the industry that best describes your organization.
+      type: select_one
+      options:
+      - Technology
+      - Finance
+      - Healthcare
+      - Education
+      - Manufacturing
+      - Marketing
+      - Other
       required: false
     - id: 8
-      name: note
-      label: Notes
-      hint: null
-      type: note
+      name: webinar_date
+      label: Webinar Date
+      hint: Select the date of the webinar you are registering for.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: select_multiple
-      label: Select multiple
-      hint: null
-      type: select_multiple
+      name: preferred_session_time
+      label: Preferred Session Time
+      hint: Select the session time you would like to attend, if more than one is offered.
+      type: select_one
       options:
-      - Blue
-      - Green
-      - Red
+      - Morning
+      - Afternoon
+      - Evening
+      - No preference
       required: false
     - id: 10
-      name: decimal
-      label: Decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: integer
-      label: Integer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: text_area
-      label: Text Area
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: text_area_2
-      label: Text Area 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: date_range
-      label: Date Range
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: time_range
-      label: Time Range
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: select_one_2
-      label: Select One 2
-      hint: null
-      type: select_one
-      options:
-      - Blue
-      - Green
-      required: false
-    - id: 17
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: select_one_3
-      label: Select One 3
-      hint: null
-      type: select_one
-      options:
-      - Blue
-      - Green
-      required: false
-    - id: 19
-      name: decimal
-      label: Decimal 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: integer
-      label: Integer 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: select_multiple_2
-      label: Select Multiple 2
-      hint: null
+      name: topics_of_interest
+      label: Topics of Interest
+      hint: Optional. Select the topics you would most like the webinar to cover.
       type: select_multiple
       options:
-      - Blue
-      - Green
+      - Getting started
+      - Best practices
+      - Case studies
+      - Live Q&A
       required: false
-    - id: 22
-      name: decimal
-      label: Decimal 3
-      hint: null
-      type: number
-      options: []
+    - id: 11
+      name: how_did_you_hear
+      label: How Did You Hear About This Webinar?
+      hint: Optional. Let us know how you found out about this event.
+      type: select_one
+      options:
+      - Social media
+      - Email newsletter
+      - Website
+      - Colleague
+      - Search engine
+      - Other
       required: false
-    - id: 23
-      name: integer
-      label: Integer 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: time
-      label: Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: email
-      label: Email 2
-      hint: null
-      type: email
+    - id: 12
+      name: questions_for_host
+      label: Questions for the Host
+      hint: Optional. Submit a question in advance and the host may answer it during the session.
+      type: note
       options: []
       required: false

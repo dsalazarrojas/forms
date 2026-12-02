@@ -1,23 +1,26 @@
-# Substitute Form - Help Guide
+# Substitute Request and Absence Notification - Help Guide
 
 ## Purpose
-This form is used to document employee absences for HR or administrative purposes.
+Employees use this form to notify HR that they will be absent from work and to name a coworker who will cover their duties in the meantime. It collects the employee's contact details, the reason for the absence, the expected absence dates and times, and the substitute's name and contact information. HR uses the submission to arrange coverage, approve the absence, and keep an accurate record for payroll and planning.
 
 ## How To Complete This Form
-1. Fill out all the required fields to ensure the form is properly processed.
-2. Make sure you have permission to document this absence before filling out the form.
-3. Be aware of your company's absence policies.
+1. Enter the absent employee's details and the reason for the absence first.
+2. Choose the first and last day of the absence. If only part of a day is affected, also fill in the start and end times.
+3. Name one substitute who will cover the employee's duties and provide at least one way to reach them.
+4. Review your entries, then submit. HR will confirm receipt and the coverage plan.
 
 ## Field-by-Field Explanation
 
-* **Substitute Form** (`substitute_form`, text, required/optional): Enter a brief description of the absence.
-* **Employee Name** (`employee_name`, text, required): The name of the employee requesting a substitute.
-* **Employee Email** (`employee_email`, email, required): The employee's email address.
-* **Reason For Absence** (`reason_for_absence`, text, required): A detailed explanation for the absence.
-* **Start Date** (`start_date`, date, optional): The start date of the absence.
-* **End Date** (`end_date`, date, optional): The end date of the absence.
-* **Contact Phone** (`contact_phone`, text, optional): The contact phone number for the employee's replacement.
-* **Contact Email** (`contact_email`, email, optional): The contact email address for the employee's replacement.
-* **Contact Name** (`contact_name`, text, optional): The name of the employee's replacement.
-* **Start Time** (`start_time`, time, optional): The start time of the absence.
-* **End Time** (`end_time`, time, optional): The end time of the absence.
+* **Employee Name** (`employee_name`, text, required): The full name of the employee who will be absent.
+* **Employee Email** (`employee_email`, email, required): The work email address where HR can reach the employee with questions.
+* **Reason for Absence** (`reason_for_absence`, text, required): A brief explanation of why the employee will be away.
+* **First Day of Absence** (`start_date`, date, required): The date the absence begins.
+* **Last Day of Absence** (`end_date`, date, required): The date the employee expects to return to work.
+* **Start Time of Absence** (`start_time`, time, optional): The starting time when the absence covers only part of a day.
+* **End Time of Absence** (`end_time`, time, optional): The ending time when the absence covers only part of a day.
+* **Substitute Contact Name** (`contact_name`, text, required): The coworker who will cover the employee's duties.
+* **Substitute Contact Email** (`contact_email`, email, optional): The substitute's email address for receiving handover details.
+* **Substitute Contact Phone** (`contact_phone`, text, optional): The substitute's phone number for same-day coordination.
+
+## Before Publishing
+This form collects personal information about employees and their substitutes, so before publishing it confirm that your organization's privacy rules and any local data protection regulations (for example GDPR or CCPA) permit collecting it. Keep submissions accessible only to HR staff who need them, and consider adding an approval step to your internal workflow so absences are officially accepted rather than simply recorded. Because this is an internal HR form, do not use it as a legal notice of absence where your employment contract or local law requires a formal document.

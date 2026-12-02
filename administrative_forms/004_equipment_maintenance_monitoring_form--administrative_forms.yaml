@@ -1,58 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_maintenance_monitoring_form
+    title: Equipment Maintenance Monitoring Log
     pages:
     - id: 1
-      name: maintenance_frequency
-      label: equipment_maintenance_frequency
-      hint: null
-      type: number
+      name: equipment_name
+      label: Equipment Name or ID
+      hint: Machine, vehicle, or asset being logged
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: equipment_location
+      label: Equipment Location
+      hint: Building, floor, or site where the equipment is located
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: maintenance_status
-      label: equipment_maintenance_status
-      hint: null
+      label: Maintenance Status
+      hint: Current state of this equipment
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 3
-      name: maintenance_schedule
-      label: equipment_maintenance_schedule
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Operational — no issues
+      - Needs Inspection
+      - Under Maintenance
+      - Out of Service
+      required: true
     - id: 4
-      name: maintenance_cost
-      label: equipment_maintenance_cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
       name: last_maintenance_date
-      label: last_maintenance_date
-      hint: null
+      label: Last Maintenance Date
+      hint: Date of the most recent service
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: next_maintenance_date
+      label: Next Scheduled Maintenance
+      hint: Planned date for the next service
       type: date
       options: []
       required: false
     - id: 6
-      name: next_maintenance_date
-      label: next_maintenance_date
-      hint: null
-      type: date
-      options: []
+      name: maintenance_type
+      label: Type of Maintenance
+      hint: What kind of service was or will be performed
+      type: select_one
+      options:
+      - Preventive — routine check
+      - Corrective — repair after issue
+      - Inspection Only
+      - Calibration
       required: false
     - id: 7
-      name: maintenance_frequency_2
-      label: equipment_maintenance_frequency_2
-      hint: null
+      name: performed_by
+      label: Performed or Assigned To
+      hint: Technician, team, or vendor responsible
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: maintenance_cost
+      label: Maintenance Cost
+      hint: Amount spent on this service, if applicable
       type: number
+      options: []
+      required: false
+    - id: 9
+      name: notes
+      label: Observations and Notes
+      hint: Issues found, parts replaced, or follow-up needed
+      type: text
       options: []
       required: false

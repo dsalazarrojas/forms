@@ -1,47 +1,34 @@
-# shopping_mall_experience_feedback_form - Help Guide
+# Shopping Mall Experience Feedback Form - Help Guide
 
 ## Purpose
-This form is intended to collect customer feedback on their shopping mall experience. It consists of multiple pages with various fields that need to be filled out in order to provide detailed and accurate feedback. Please follow the instructions below to complete the form correctly.
+This form collects feedback from shoppers about their visit to the shopping mall, so the management team can understand what is working well and what needs improvement. It is filled out by anyone who has visited the mall and wants to share their experience. The form gathers the date of the visit, ratings for staff helpfulness, store information clarity, cleanliness, and wayfinding, an overall satisfaction rating, and optional contact details for follow-up.
 
 ## How To Complete This Form
-1. Select the "page_1" section, where you will be asked to evaluate the helpfulness of store staff. Answer the question "Were store staff helpful?" and select the level of their helpfulness.
-2. Proceed to the "page_2" section, which contains a text field for any additional comments you'd like to share.
-3. Go to "page_3" to indicate how you found the overall clarity of store information and select the corresponding options. If you have more comments, you can add them in the text field provided.
-4. Answer "How helpful were the store staff?" in the "store_staff_helpfulness_level" field and select one of the options from the dropdown list.
-5. Provide your contact details, including email and phone numbers if you'd like to be contacted for further communication.
-6. Finally, select the "submit" button to complete the form and submit your feedback.
+
+1.  Enter the date of your visit.
+2.  Rate the helpfulness of the store staff you encountered.
+3.  Rate the clarity of store information, the cleanliness of the mall, and how easy it was to find your way around.
+4.  Choose how satisfied you were overall with your visit.
+5.  Add any comments and, if you want a follow-up, enter your name and contact details, then submit.
 
 ## Field-by-Field Explanation
 
-* **shopping_mall_visit** (Page 1, Optional)
-	+ This field is not applicable to this guide.
-* **were_store_staff_helpful** (Page 1, Text)
-	+ Answer this question to rate the helpfulness of store staff during your visit.
-* **how_helpful_were_store_staff** (Page 1, Select)
-	+ Select one of the options provided to indicate how helpful you found the store staff.
-* **how_clearly_was_store_clarity** (Page 2, Select Multiple)
-	+ Choose one or more options that describe how clearly you found store information during your visit.
-* **product_info** (Page 2, Note)
-	+ Add any additional comments or observations about product information you encountered during your visit.
-* **overall_satisfaction** (Page 3, Select)
-	+ Rate your overall satisfaction with your shopping mall experience.
-* **comments** (Page 2, Text)
-	+ Share any additional comments you'd like to make about your visit.
-* **email** (Page 4, Email)
-	+ Provide your email address to allow further communication about your feedback.
-* **phone** (Page 4, Text)
-	+ Enter your phone number for further contact.
-* **name** (Page 4, Text)
-	+ Provide your name for identification purposes.
-* **submit** (Page 4, Text)
-	+ Click this button to submit your completed form.
-* **additional_comments** (Page 5, Note)
-	+ Add any additional comments or information not covered in previous fields.
-* **customer_info** (Page 5, Text)
-	+ Enter any relevant customer information.
-* **contact_us** (Page 5, Select)
-	+ Select one of the options to choose how you'd like to be contacted.
-* **follow_up** (Page 6, Select Multiple)
-	+ Choose how you'd like to be contacted for follow-up about your feedback.
+*   **Date of Visit**: The date you last visited the mall.
+*   **Were Store Staff Helpful**: Whether you received helpful assistance during your visit.
+*   **How Helpful Were the Store Staff**: Your rating of the staff you interacted with, from very helpful to not helpful.
+*   **Clarity of Store Information**: How clearly signs, pricing, and store information were presented.
+*   **Cleanliness of the Mall**: How clean the common areas, restrooms, and stores were.
+*   **Ease of Finding Your Way**: How easy it was to navigate to the stores and facilities you needed.
+*   **Overall Satisfaction**: Your overall satisfaction with the visit.
+*   **Comments**: Optional — any additional feedback about your experience.
+*   **Your Name**: Optional — your name, if you would like to be identified.
+*   **Email**: Optional — an email address if you would like us to follow up.
+*   **Phone**: Optional — a phone number if you prefer to be contacted by phone.
+*   **Would You Like a Follow-Up**: Whether you want the mall team to contact you about your feedback.
 
-Note: Please fill out all the required fields to ensure that your feedback is submitted successfully.
+## Before Publishing
+
+*   Decide whether the contact fields should be optional, and tell shoppers clearly that they are only used to follow up on feedback, not for marketing, unless you state otherwise.
+*   Do not promise that submitting feedback will lead to a specific outcome, such as a refund or a change, unless your team can commit to it.
+*   Set expectations for how follow-up requests are handled, including who replies and how quickly, before you offer the follow-up option.
+*   Confirm who reviews the feedback and how trends are shared with the stores in the mall, so the survey leads to visible improvements.

@@ -1,245 +1,237 @@
 inputSchema:
   type: object
   properties:
-    title: J Pouch Survey
+    title: J Pouch Patient Experience Survey
     pages:
     - id: 1
-      name: survey_participation
-      label: What is your medical condition?
-      hint: null
+      name: current_symptoms
+      label: Which J-pouch symptoms are you currently experiencing?
+      hint: Select all that apply. If you are not experiencing any symptoms, choose 'None of the above'.
       type: select_multiple
       options:
       - Pouchitis
       - Diarrhea
-      - Abdominal Pain
+      - Frequent bowel movements
+      - Abdominal pain
       - Bloating
       - Other
-      - None
-      required: false
+      - None of the above
+      required: true
     - id: 2
       name: symptoms_duration
-      label: How long have you experienced symptoms?
-      hint: null
+      label: How long have you been experiencing these symptoms?
+      hint: Choose the option that best covers how long the symptoms in the first question have lasted.
       type: select_one
       options:
       - Less than 1 week
-      - 1 week to 1 year
+      - 1 week to 3 months
+      - 3 months to 1 year
       - More than 1 year
-      - None
-      required: false
+      required: true
     - id: 3
       name: treatment_plan
-      label: What kind of treatment plan is this?
-      hint: null
+      label: What treatments are you currently using, or have you tried, for your J-pouch symptoms?
+      hint: Select all that apply, including anything you have tried in the past.
       type: select_multiple
       options:
       - Medication
-      - Diet
+      - Dietary changes
       - Surgery
       - Other
       - None
       required: true
     - id: 4
       name: medical_history
-      label: Do you have a pre-existing medical condition?
-      hint: null
+      label: Which of these conditions have you been diagnosed with?
+      hint: Select all that apply, including conditions unrelated to your pouch.
       type: select_multiple
       options:
       - Pouchitis
-      - IBS
-      - Ulcerative Colitis
-      - Crohn's Disease
+      - Irritable bowel syndrome (IBS)
+      - Ulcerative colitis
+      - Crohn's disease
       - Other
       - None
       required: true
     - id: 5
       name: symptoms_frequency
-      label: How often do you experience symptoms?
-      hint: null
+      label: How often do you experience J-pouch symptoms?
+      hint: Think about the last few weeks when choosing your answer.
       type: select_one
       options:
       - Every day
       - Several times a week
-      - Occasionally
+      - A few times a month
       - Rarely
-      - None
       required: true
     - id: 6
       name: impact_on_life
-      label: How do you rate the impact on your daily life?
-      hint: null
+      label: How much do these symptoms affect your daily life?
+      hint: Rate the overall impact on your everyday activities and routines.
       type: select_one
       options:
       - Severe
       - Moderate
       - Slight
-      - None
+      - No impact
       required: false
     - id: 7
       name: medical_history_other
-      label: Other medical conditions
-      hint: null
+      label: If you selected 'Other' for diagnosed conditions, please list them
+      hint: Enter any other conditions you have been diagnosed with, one per line if more than one.
       type: text
       options: []
       required: false
     - id: 8
       name: medications_taking
-      label: Are you currently taking any medications?
-      hint: null
+      label: Are you currently taking any medication for your J-pouch or related conditions?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Medication A
-      - Medication B
+      - Prescription medication
+      - Over-the-counter medication
+      - Vitamins or supplements
       - Other
-      - None
-      required: false
+      - No, I take none
+      required: true
     - id: 9
       name: medication_frequency
-      label: How often do you take medication?
-      hint: null
+      label: How often do you take this medication?
+      hint: Choose the option that best describes your usual medication routine.
       type: select_one
       options:
       - Every day
       - Several times a week
       - Occasionally
-      - Rarely
-      - None
+      - As needed
       required: true
     - id: 10
       name: doctor_visits
-      label: How often do you visit the doctor?
-      hint: null
+      label: How often do you see a doctor about your J-pouch?
+      hint: Include routine check-ups as well as symptom-related visits.
       type: select_one
       options:
-      - Every time
-      - Occasionally
+      - At least once a month
+      - Every few months
+      - Once or twice a year
       - Rarely
       - Never
       required: false
     - id: 11
       name: medical_team
-      label: Who is your medical team?
-      hint: null
+      label: Which healthcare professionals are involved in your J-pouch care?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Specialist
-      - General Practitioner
-      - Family Doctor
+      - Gastroenterologist (GI specialist)
+      - Colorectal surgeon
+      - General practitioner
+      - Dietitian or nutritionist
       - Other
       - None
       required: false
     - id: 12
       name: comments
-      label: Additional comments
-      hint: null
+      label: Is there anything else you would like to share about your experience?
+      hint: Optional. Add any details that the questions above did not cover.
       type: text
       options: []
       required: false
     - id: 13
-      name: survey_participation
-      label: How did you find this survey?
-      hint: null
+      name: survey_discovery
+      label: How did you hear about this survey?
+      hint: Choose the channel that brought you to this survey.
       type: select_one
       options:
-      - Helpful
-      - Unhelpful
-      - Not applicable
+      - Social media
+      - Search engine
+      - Patient support group or forum
+      - Healthcare provider
+      - Friend or family member
+      - Other
       required: false
     - id: 14
       name: age
       label: Age
-      hint: Enter your age
+      hint: Enter your age in years.
       type: number
       options: []
       required: true
     - id: 15
       name: gender
       label: What is your gender?
-      hint: null
-      type: select_multiple
+      hint: Select the option that applies to you.
+      type: select_one
       options:
       - Male
       - Female
-      - Other
-      - None
+      - Non-binary
+      - Prefer to self-describe
+      - Prefer not to say
       required: false
     - id: 16
       name: location
-      label: Location
-      hint: null
+      label: Where do you live?
+      hint: Enter your city and country or region.
       type: text
       options: []
       required: false
     - id: 17
       name: contact_method
-      label: How would you like to contact us?
-      hint: null
+      label: How would you like us to contact you if we have follow-up questions?
+      hint: Select all that apply, or choose the last option if you would prefer not to be contacted.
       type: select_multiple
       options:
       - Phone
       - Email
       - Other
-      - None
+      - I'd prefer not to be contacted
       required: false
     - id: 18
       name: phone
       label: Phone number
-      hint: Enter your phone number
+      hint: Only enter this if you chose 'Phone' as a contact method.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
       name: email
-      label: Email
-      hint: Enter your email address
+      label: Email address
+      hint: Only enter this if you chose 'Email' as a contact method.
       type: email
       options: []
-      required: true
+      required: false
     - id: 20
       name: survey_date
-      label: Survey date
-      hint: Enter the date of the survey
+      label: Date completed
+      hint: Enter today's date. This is used for record-keeping.
       type: date
       options: []
       required: true
     - id: 21
       name: consent
-      label: Do you agree to the terms of the survey?
-      hint: null
+      label: I understand that my responses will be used for the purpose described in this survey and I agree to participate.
+      hint: Please choose 'Yes, I agree' to submit your responses.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes, I agree
+      - No, I do not agree
       required: true
     - id: 22
-      name: survey_time
-      label: Time of the survey
-      hint: Enter the time of the survey
-      type: time
-      options: []
-      required: true
+      name: history_ibs
+      label: Have you ever been diagnosed with irritable bowel syndrome (IBS)?
+      hint: Choose the answer that applies to you.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
     - id: 23
-      name: comments
-      label: Additional comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_history_ibs
-      label: Have you ever had IBS?
-      hint: null
-      type: select_multiple
+      name: history_crohns
+      label: Have you ever been diagnosed with Crohn's disease?
+      hint: Choose the answer that applies to you.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: medical_history_crohns_disease
-      label: Have you ever had Crohns Disease?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

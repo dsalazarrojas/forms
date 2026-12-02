@@ -1,118 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_deactivation_form
+    title: Vehicle Deactivation Form
     pages:
     - id: 1
-      name: vehicle_info
-      label: Vehicle Info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Four-digit model year of the vehicle being deactivated.
+      type: number
+      options: []
+      required: true
     - id: 2
-      name: vin_number
-      label: vin_number
-      hint: null
-      type: number
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Manufacturer of the vehicle, such as Toyota or Ford.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date_deactivated
-      label: date_deactivated
-      hint: null
-      type: date
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Model of the vehicle, such as Camry or F-150.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: odometer_reading
-      label: odometer_reading
-      hint: null
-      type: number
+      name: vin_number
+      label: VIN
+      hint: 17-character vehicle identification number.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: mileage_reading
-      label: mileage_reading
-      hint: null
-      type: number
+      name: license_plate
+      label: License Plate
+      hint: Plate number and state, if available.
+      type: text
       options: []
       required: false
     - id: 6
-      name: reason_for_deactivation
-      label: reason_for_deactivation
-      hint: null
-      type: select_one
-      options:
-      - Deactivated due to low mileage
-      - Deactivated due to high mileage
-      - Deactivated due to vehicle condition
-      - Deactivated due to regulatory requirement
-      - Deactivated due to customer request
-      - Deactivated due to internal policy
-      required: false
+      name: odometer_reading
+      label: Odometer Reading
+      hint: Mileage at the time of deactivation.
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: vehicle_location
+      label: Vehicle Location
+      hint: Where the vehicle is stored, such as a lot or branch.
+      type: text
       options: []
       required: false
     - id: 8
-      name: vehicle_make
-      label: vehicle_make
-      hint: null
-      type: text
+      name: deactivation_date
+      label: Deactivation Date
+      hint: Date the vehicle is taken out of service.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: vehicle_model
-      label: vehicle_model
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reason_for_deactivation
+      label: Reason for Deactivation
+      hint: Choose the reason the vehicle is being deactivated.
+      type: select_one
+      options:
+      - Sold or transferred
+      - End of lease
+      - Major mechanical failure
+      - Accident damage
+      - Regulatory or compliance issue
+      - Customer request
+      - Internal policy
+      - Other
+      required: true
     - id: 10
-      name: vehicle_year
-      label: vehicle_year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: vehicle_color
-      label: vehicle_color
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: vehicle_type
-      label: vehicle_type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: manager_name
-      label: manager_name
-      hint: null
+      label: Manager Name
+      hint: Name of the manager authorizing the deactivation.
       type: text
       options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 11
       name: manager_email
-      label: manager_email
-      hint: null
+      label: Manager Email
+      hint: We will send the confirmation to this email address.
       type: email
+      options: []
+      required: true
+    - id: 12
+      name: notes
+      label: Notes
+      hint: Any additional details about why the vehicle was deactivated.
+      type: note
       options: []
       required: false

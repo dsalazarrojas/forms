@@ -1,128 +1,115 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: fat_malabsorption_assessment
+    title: Fat Malabsorption Assessment Form
     pages:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Full name of the patient being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: patient_dob
-      label: Patient Dob
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: The patient's date of birth.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: symptoms
-      label: Symptoms
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: The date of this assessment.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: symptoms_frequency
-      label: Symptom Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reported_symptoms
+      label: Reported Symptoms
+      hint: Select all symptoms the patient is experiencing.
+      type: select_multiple
+      options:
+      - Oily or greasy stool
+      - Foul-smelling stool
+      - Frequent diarrhea
+      - Bloating or gas
+      - Abdominal pain or cramping
+      - Unintentional weight loss
+      - Pale or clay-colored stool
+      - Other
+      required: true
     - id: 5
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: symptom_frequency
+      label: Symptom Frequency
+      hint: How often the patient experiences these symptoms.
+      type: select_one
+      options:
+      - Daily
+      - Several times a week
+      - Weekly
+      - Occasionally
+      required: true
     - id: 6
-      name: medications
-      label: Medications
-      hint: null
+      name: symptom_duration
+      label: How Long Symptoms Have Persisted
+      hint: How long the symptoms have been present, such as 3 months or 1 year.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: laboratory_results
-      label: Laboratory Results
-      hint: null
+      name: weight_change
+      label: Recent Weight Change
+      hint: Optional. Describe any recent weight change, including amount and time period.
       type: text
       options: []
       required: false
     - id: 8
-      name: malabsorption_symptoms
-      label: Malabsorption Symptoms
-      hint: null
+      name: relevant_medical_history
+      label: Relevant Medical History
+      hint: Optional. Conditions that may relate, such as pancreatic disease, celiac disease, or prior abdominal surgery.
       type: text
       options: []
       required: false
     - id: 9
-      name: gastrointestinal_system
-      label: Gastrointestinal System
-      hint: null
+      name: current_medications
+      label: Current Medications and Supplements
+      hint: Optional. List medications and supplements the patient is currently taking.
       type: text
       options: []
       required: false
     - id: 10
-      name: weight_change
-      label: Weight Change
-      hint: null
+      name: laboratory_results
+      label: Relevant Laboratory Results
+      hint: Optional. Summarize relevant lab results, such as stool fat, vitamin levels, or pancreatic enzymes.
       type: text
       options: []
       required: false
     - id: 11
-      name: malabsorption_diagnosis
-      label: Malabsorption Diagnosis
-      hint: null
+      name: clinician_notes
+      label: Clinician Notes
+      hint: Optional. Assessment notes and clinical observations from this visit.
       type: text
       options: []
       required: false
     - id: 12
-      name: clinical_status
-      label: Clinical Status
-      hint: null
+      name: suspected_causes
+      label: Suspected Causes Under Consideration
+      hint: Optional. Differential considerations the care team is exploring.
       type: text
       options: []
       required: false
     - id: 13
-      name: laboratory_diagnosis
-      label: Laboratory Diagnosis
-      hint: null
+      name: treatment_plan
+      label: Treatment Plan
+      hint: Optional. Planned next steps, testing, or treatment.
       type: text
       options: []
       required: false
     - id: 14
-      name: treatment_plan
-      label: Treatment Plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: patient_outcome
-      label: Patient Outcome
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Optional. When the patient should be seen next.
+      type: date
       options: []
       required: false

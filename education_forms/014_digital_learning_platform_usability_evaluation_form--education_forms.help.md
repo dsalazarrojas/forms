@@ -1,35 +1,35 @@
-# digital_learning_platform_usability_evaluation_form - Help Guide
+# Digital Learning Platform Usability Survey - Help Guide
+
 ## Purpose
-This form is designed to collect user feedback about the usability and learning experience of a digital learning platform.
+This survey gathers usability feedback from students, instructors, and staff who use our digital learning platform, covering navigation, content findability, mobile experience, and reliability. It runs each term so the learning-technology team can prioritize fixes that matter most to real users. We collect your role, how often you use the platform, and structured ratings plus open comments. The survey takes about three minutes and only four questions are required.
 
 ## How To Complete This Form
-
-To complete this form, please answer the questions truthfully about your experience with the platform.
+1. Tell us your role and how often you use the platform during a typical week.
+2. Rate navigation, finding content, mobile experience, and reliability using the dropdowns.
+3. Select the features you find genuinely useful and describe your biggest frustration.
+4. Give an overall satisfaction rating, add any suggestions, and submit — leave your email only if you're open to follow-up questions.
 
 ## Field-by-Field Explanation
 
-* **User Feedback**: This is a free-text field where you can provide any feedback or comments about your experience with the platform.
-* **Learning Platform**: Please select the type of learning platform you used (Online Learning Environment, Online Course Site, or LMS).
-* **Usability Rating**: Rate the platform's usability on a scale of 1-5, where 1 is very difficult to use and 5 is very easy to use.
-* **Rating Comment**: Provide a brief comment about your rating of the platform's usability.
-* **Overall Rating**: Rate your overall experience with the platform on a scale of 1-5, where 1 is very poor and 5 is very good.
-* **Feedback**: This is another free-text field where you can provide any feedback or comments about your experience with the platform.
-* **Email**: Enter your email address so we can contact you if we need more information or clarification about your feedback.
-* **Phone**: Enter your phone number so we can contact you if we need to discuss your feedback further.
-* **Platform Usability**: Please select the level of platform usability you experienced (Easy to use, Confusing, Not Intuitive, Intuitive, Unintuitive, Frustrating).
-* **Learning Experience**: Please select the level of learning experience you had (Engaging, Disengaging, Somewhat Engaging, Somewhat Disengaging, Not Engaging, Not Disengaging).
-* **Platform Effectiveness**: Please select the level of platform effectiveness you experienced (Effective, Ineffective, Somewhat Effective, Somewhat Ineffective, Not Effective, Not Ineffective).
-* **User Satisfaction**: Please select the level of user satisfaction you experienced (Satisfied, Unsatisfied, Somewhat Satisfied, Somewhat Unsatisfied, Not Satisfied, Not Unsatisfied).
-* **Platform Features**: Please select the level of platform features you found helpful (Helpful, Not Helpful, Somewhat Helpful, Somewhat Not Helpful).
-* **Platform Navigation**: Please select the level of platform navigation you experienced (Easy to navigate, Difficult to navigate, Somewhat Easy to navigate, Somewhat Difficult to navigate, Not Easy to navigate, Not Difficult to navigate).
-* **Platform Search**: Please select the level of platform search you experienced (Easy to search, Difficult to search, Somewhat Easy to search, Somewhat Difficult to search, Not Easy to search, Not Difficult to search).
-* **Feedback Frequency**: Please select the frequency of feedback you provided (Frequently, Occasionally, Rarely, Never).
-* **Has Feedback Improved?**: Please select if you think your feedback has improved the platform (True, False, Unsure).
-* **User Experience**: Please select the level of user experience you had (Engaging, Disengaging, Somewhat Engaging, Somewhat Disengaging, Not Engaging, Not Disengaging).
-* **Has Usability Improved?**: Please select if you think the platform's usability has improved (True, False, Unsure).
-* **Overall Experience**: Please select the level of overall experience you had (Engaging, Disengaging, Somewhat Engaging, Somewhat Disengaging, Not Engaging, Not Disengaging).
-* **Has Effectiveness Improved?**: Please select if you think the platform's effectiveness has improved (True, False, Unsure).
-* **Has User Satisfaction Improved?**: Please select if you think the user satisfaction has improved (True, False, Unsure).
-* **Have Platform Features Improved?**: Please select if you think the platform's features have improved (True, False, Unsure).
-* **Has Overall Experience Improved?**: Please select if you think the overall experience has improved (True, False, Unsure).
-* **Has Platform Navigation Improved?**: Please select if you think the platform's navigation has improved (True, False, Unsure).
+* **Your Role** (Your_Role, select one, *): Pick the role that best describes how you use the platform.
+* **Platform Name** (Platform_Name, text, ): Optional — which platform are you evaluating (for example Canvas, Moodle, or Google Classroom)?
+* **How Often You Use It** (How_Often_You_Use_It, select one, *): Be realistic — think about a typical week during term.
+* **Ease of Navigation** (Ease_of_Navigation, select one, *): How easy is it to move between courses, modules, and pages?
+* **Finding Course Content** (Finding_Course_Content, select one, ): How easy is it to locate materials, assignments, and grades when you need them?
+* **Mobile Experience** (Mobile_Experience, select one, ): How well does the platform work on phones and tablets?
+* **Reliability** (Reliability, select one, ): How often do you hit errors, crashes, or lost work?
+* **Most Useful Features** (Most_Useful_Features, select multiple, ): Choose every feature that genuinely helps you learn or teach.
+* **Biggest Frustration** (Biggest_Frustration, text, ): What's the single most annoying or time-wasting part of the platform?
+* **Overall Satisfaction** (Overall_Satisfaction, select one, *): Required — your bottom-line rating of the platform.
+* **Would You Recommend It?** (Would_You_Recommend_It, select one, ): Would you suggest this platform to another school or program?
+* **Improvement Suggestions** (Improvement_Suggestions, text, ): One or two concrete changes that would make the biggest difference for you.
+* **Contact Email** (Contact_Email, email, ): Optional — only if you're willing to answer follow-up questions about your feedback.
+
+Note: The fields marked with \* are required to be filled out. The fields without \* are optional.
+
+## Before Publishing
+- Send this survey shortly after a major assignment or exam cycle, when experiences are fresh — mid-break responses skew unreliable.
+- Keep the survey anonymous by default; the Contact Email field exists only for follow-up volunteers, so don't require it.
+- Route accessibility-related comments (screen readers, captions, keyboard navigation) to the accessibility office within a set number of days, not just the general backlog.
+- Publish a short "you said, we did" summary after each round so respondents see their feedback had effect.
+- Decide retention up front — for example, aggregate results kept indefinitely, raw responses deleted after two terms.

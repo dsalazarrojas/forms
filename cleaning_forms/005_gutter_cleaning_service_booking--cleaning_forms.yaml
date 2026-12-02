@@ -1,80 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: gutter_cleaning_service_booking
+    title: Gutter Cleaning Service Booking
     pages:
     - id: 1
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: contact_note
+      label: Contact details
+      hint: Tell us who you are and how to reach you with the appointment confirmation.
+      type: note
       options: []
       required: false
     - id: 2
-      name: service_information
-      label: Service Information
-      hint: null
+      name: full_name
+      label: Full name
+      hint: Name for the booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: Address
-      hint: null
+      name: email
+      label: Email address
+      hint: Where your confirmation and estimate are sent.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone number
+      hint: For day-of coordination if the crew runs early or late.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: preferred_time
-      label: Preferred Time
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 5
       name: service_address
-      label: Service Address
-      hint: null
+      label: Service address
+      hint: Street address where the gutters need cleaning, including any unit number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: date_of_service
-      label: Date of Service
-      hint: null
-      type: date
+      name: property_note
+      label: About your property
+      hint: These details help us send the right crew and quote accurately.
+      type: note
       options: []
       required: false
     - id: 7
-      name: time_of_service
-      label: Time of Service
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: service_type
-      label: Service Type
-      hint: null
+      name: property_type
+      label: Property type
+      hint: Number of stories or building type; this affects equipment and pricing.
       type: select_one
       options:
-      - Gutter Cleaning
-      - Gutters and Downspouts
+      - Single-story home
+      - Two-story home
+      - Three or more stories
+      - Commercial building
       - Other
-      required: false
+      required: true
+    - id: 8
+      name: approximate_gutter_length
+      label: Approximate gutter length
+      hint: Your best guess is fine; choose Not sure and we will measure on site.
+      type: select_one
+      options:
+      - Under 100 ft
+      - 100-150 ft
+      - 150-200 ft
+      - Over 200 ft
+      - Not sure
+      required: true
     - id: 9
-      name: service_address_2
-      label: Service Address 2
-      hint: null
+      name: last_cleaned
+      label: When were the gutters last cleaned?
+      hint: Helps us anticipate buildup such as seedlings or compacted sludge.
+      type: select_one
+      options:
+      - Within 6 months
+      - 6-12 months ago
+      - Over a year ago
+      - Never
+      - Not sure
+      required: false
+    - id: 10
+      name: visible_issues
+      label: Problems you've noticed
+      hint: Select all that apply so we bring the right tools.
+      type: select_multiple
+      options:
+      - Overflowing in rain
+      - Sagging sections
+      - Plants growing
+      - Downspouts clogged
+      - None noticed
+      - Not sure
+      required: false
+    - id: 11
+      name: scheduling_note
+      label: Scheduling
+      hint: Choose when you would like the crew to visit.
+      type: note
+      options: []
+      required: false
+    - id: 12
+      name: preferred_date
+      label: Preferred date
+      hint: The day you would like the cleaning done.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: preferred_time_window
+      label: Preferred time window
+      hint: When someone can keep the driveway clear or provide access.
+      type: select_one
+      options:
+      - Morning (8-11 am)
+      - Midday (11 am-2 pm)
+      - Afternoon (2-5 pm)
+      - Flexible
+      required: true
+    - id: 14
+      name: backup_date
+      label: Backup date
+      hint: A second-choice date helps us fit you in sooner during busy seasons.
+      type: date
+      options: []
+      required: false
+    - id: 15
+      name: access_notes
+      label: Access notes
+      hint: Locked gates, dogs on the property, tight parking, or where to leave debris bags.
       type: text
       options: []
       required: false
-    - id: 10
-      name: service_details
-      label: Service Details
-      hint: null
-      type: text
+    - id: 16
+      name: additional_notes
+      label: Additional notes
+      hint: Anything else we should know, such as fragile landscaping below the gutters.
+      type: textarea
       options: []
       required: false

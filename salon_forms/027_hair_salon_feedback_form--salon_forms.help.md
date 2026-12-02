@@ -1,46 +1,30 @@
 # Hair Salon Feedback Form - Help Guide
+
 ## Purpose
-The Hair Salon Feedback Form is designed to gather information about your experience at our salon. Your feedback will help us understand what we're doing well and where we can improve to provide the best service for you.
+This form collects feedback from clients after a salon visit. Clients rate their overall satisfaction and their stylist, list the services they received, and can leave comments or contact details. The salon uses the responses to see what is working and to address any problems before they affect repeat business.
 
 ## How To Complete This Form
-To complete this form, simply follow the steps below:
-
-1. Choose how satisfied you are with your overall experience.
-2. Select the services you received at the salon.
-3. Rate your stylist's performance.
-4. Add any additional comments or feedback.
-5. Enter your contact information (email and phone number).
+1. Rate your overall satisfaction with the visit and your stylist. These two questions are required.
+2. Select every service you received, if you remember them.
+3. Use the comments field to explain what went well or what should improve - a specific comment is more useful than a rating alone.
+4. Provide your email or phone only if you would like the salon to reply to your feedback.
 
 ## Field-by-Field Explanation
+- **Overall Satisfaction**: How satisfied you were with your visit, from highly satisfied to highly dissatisfied.
+- **What Services Did You Receive?**: The services you received, such as a haircut, colouring, highlights, or chemical treatments.
+- **How Would You Rate Your Stylist?**: Your rating of the stylist who served you, from excellent to poor.
+- **Comments**: Optional feedback on what went well or what could be improved.
+- **Email**: Optional email address, used only if the salon needs to reply.
+- **Phone**: Optional phone number, used only if a call is more convenient for a follow-up.
 
-* **Customer Feedback**: Select how satisfied you are with your overall experience at our salon. Choose from the following options:
-	+ Highly Satisfied
-	+ Somewhat Satisfied
-	+ Somewhat Dissatisfied
-	+ Highly Dissatisfied
-* **What Services Did You Receive?**: Select all the services you received at our salon. You can choose multiple services.
-	+ Hair Cut
-	+ Hair Style
-	+ Colouring
-	+ Highlights
-	+ Chemical Treatments
-	+ Hair Removal
-	+ Nail Services
-	+ Waxing
-* **How Would You Rate Your Stylist?**: Rate your stylist's performance. Choose from the following options:
-	+ Excellent
-	+ Very Good
-	+ Good
-	+ Fair
-	+ Poor
-* **Comments**: Add any additional comments or feedback about your experience.
-* **Email**: Enter your email address. This will allow us to contact you if we need more information.
-* **Phone**: Enter your phone number. This will help us contact you if we need to discuss your feedback.
-* **Rate Your Experience**: Rate your experience at our salon. Choose from the following options:
-	+ Excellent
-	+ Very Good
-	+ Good
-	+ Fair
-	+ Poor
-* **Additional Comments**: Add any additional comments or feedback.
-* **Form End**: This is the final section of the form. Please review all your answers before submitting.
+## Before Publishing
+Before sharing this feedback form with clients:
+- **Decide how you will respond.** Tell clients whether they should expect a reply and within how long, especially when you collect contact details. Collecting an email or phone and never using it creates a worse impression than not asking.
+- **Match the service list to your salon.** Update the "What Services Did You Receive?" options so they reflect the services you actually offer; remove any you do not provide.
+- **Handle negative feedback well.** Agree in advance on who reads the responses and how issues are routed to the right stylist or manager, so criticism turns into a fix rather than sitting in a spreadsheet.
+- **Keep contact data limited.** Only request contact details you will genuinely use, and tell clients how long their responses and details are kept.
+
+## Tips
+- Answer the two required questions even if you are short on time; they give the salon the signal it needs.
+- Name the specific service and stylist in your comments so the salon can act on the feedback.
+- You can submit without contact details - they are only needed if you want a reply.

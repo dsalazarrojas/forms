@@ -1,218 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: Homework Help Order Form
+    title: Homework Help Request Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: student_first_name
+      label: Student First Name
+      hint: Enter the student's first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: student_last_name
+      label: Student Last Name
+      hint: Enter the student's last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: student_email
+      label: Student Email
+      hint: School email where we can send the completed help.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: student_phone
+      label: Student Phone
+      hint: Optional phone number for urgent follow-up.
       type: text
       options: []
       required: false
     - id: 5
-      name: question
-      label: Question
-      hint: What problem do you need help with?
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: subject
-      label: Subject
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: attachment
-      label: Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: teacher_name
-      label: Teacher's Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: teacher_email
-      label: Teacher's Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: Assigned prophets
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 11
-      name: submitter
-      label: Submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: class
+      name: class_name
       label: Class
-      hint: null
+      hint: Your class section, e.g. 2A, 3B, or 4C.
       type: select_one
       options:
       - 2A
       - 3B
       - 4C
-      required: false
-    - id: 14
-      name: subject
-      label: Subject
-      hint: null
-      type: select_multiple
-      options:
-      - math
-      - science
-      - history
-      required: false
-    - id: 15
-      name: due_date
-      label: Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: due_time
-      label: Due Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: attachment_1
-      label: Attachment 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: attachment_2
-      label: Attachment 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: attachment_3
-      label: Attachment 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: attachment_4
-      label: Attachment 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: attachment_5
-      label: Attachment 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: attachment_6
-      label: Attachment 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: attachment_7
-      label: Attachment 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: attachment_8
-      label: Attachment 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 26
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      - Other
+      required: true
+    - id: 6
+      name: subject_area
+      label: Subject Area
+      hint: Which subject does this homework belong to?
       type: select_one
       options:
-      - student
-      - teacher
+      - Mathematics
+      - Science
+      - History
+      - Language Arts
+      - Other
+      required: true
+    - id: 7
+      name: teacher_name
+      label: Teacher Name
+      hint: Name of the teacher who assigned the homework.
+      type: text
+      options: []
       required: false
-    - id: 27
-      name: submitted_date
-      label: Submitted Date
-      hint: null
+    - id: 8
+      name: assignment_title
+      label: Assignment Title
+      hint: Title or chapter of the assignment, if known.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: question_details
+      label: Question or Problem Details
+      hint: Describe the specific problem or question you need help with.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: due_date
+      label: Due Date
+      hint: When is this homework due?
       type: date
       options: []
-      required: false
-    - id: 28
-      name: submitted_time
-      label: Submitted Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 29
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      required: true
+    - id: 11
+      name: help_needed
+      label: Type of Help Needed
+      hint: What kind of support are you looking for?
+      type: select_one
+      options:
+      - Explanation of concept
+      - Step-by-step solution
+      - Review and feedback on my work
+      - Study resources or examples
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other details that will help the tutor understand your request.
       type: text
       options: []
       required: false

@@ -1,58 +1,32 @@
-# Stress-Leave-Time-Off-Form - Help Guide
+# Stress Leave Time Off Request Form - Help Guide
 ## Purpose
-The Stress-Leave-Time-Off-Form is a form used to request a leave of absence due to work-related stress. This form is for employees who need time off to manage their stress levels and return to work feeling refreshed and ready to perform their job duties effectively.
+
+This form is for employees who need to request time off from work because of stress, burnout, or related mental health difficulties. It collects the employee's identity, the requested leave dates, and a confidential reason for the leave so HR and the manager can review the request and plan for coverage. It also records the manager's approval decision so there is a clear record of how the request was handled.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Make sure you have a legitimate reason for requesting time off due to stress.
-2. Fill out the required fields:
-	* **User ID**: Enter your employee ID.
-	* **Leave Start Date**: Enter the date you plan to start your leave of absence.
-	* **Leave End Date**: Enter the date you plan to end your leave of absence.
-	* **Stress Reason**: Enter a brief explanation of your stress-related reason for requesting time off.
-	* **Manager Approval Status**: Select "Active" if your manager has approved your request.
-	* **Employee Approval Status**: Select "Active" if you have approved your own request.
-	* **Approval Note**: Enter any additional comments or notes about your request.
-	* **Approval Date**: Enter the date your request was approved.
-	* **Approval Time**: Enter the time your request was approved (optional).
-	* **Approval Status Description**: Enter any additional comments about your approval status (optional).
-	* **Employee Approval Date**: Enter the date you received approval for your request (optional).
-	* **Manager Email**: Enter your manager's email address.
-	* **Manager Phone**: Enter your manager's phone number.
-	* **Manager Extension**: Enter your manager's extension number (if applicable).
-	* **Manager Department**: Enter your manager's department.
-	* **Manager Team**: Enter your manager's team.
-	* **Manager Division**: Enter your manager's division.
-	* **Manager Location**: Enter your manager's location.
-	* **Manager Building**: Enter your manager's building.
-	* **Manager Floor**: Enter your manager's floor number (if applicable).
-	* **Manager Office**: Enter your manager's office number (if applicable).
-	* **Manager Extension 2**: Enter your manager's extension number 2 (if applicable).
-	* **Manager Note**: Enter any additional comments or notes about your manager's involvement.
+1. Enter your full name, employee ID, and department so the request is matched to your record.
+2. Provide your manager's name and work email so the approval notification is routed correctly.
+3. Select the first and last day of the leave you are requesting.
+4. Briefly describe why you are requesting stress-related leave in the Reason for Leave field. This is only shared with HR and your manager as needed.
+5. Add any employee notes you want HR or your manager to see.
+6. Leave the manager fields (approval status, notes, approval date) blank - they are completed by your manager after they review the request.
 
 ## Field-by-Field Explanation
 
-* **User ID**: Enter your employee ID as a number.
-* **Leave Start Date**: Enter the date you plan to start your leave of absence.
-* **Leave End Date**: Enter the date you plan to end your leave of absence.
-* **Stress Reason**: Enter a brief explanation of your stress-related reason for requesting time off.
-* **Manager Approval Status**: Select "Active" if your manager has approved your request.
-* **Employee Approval Status**: Select "Active" if you have approved your own request.
-* **Approval Note**: Enter any additional comments or notes about your request.
-* **Approval Date**: Enter the date your request was approved.
-* **Approval Time**: Enter the time your request was approved (optional).
-* **Approval Status Description**: Enter any additional comments about your approval status (optional).
-* **Employee Approval Date**: Enter the date you received approval for your request (optional).
-* **Manager Email**: Enter your manager's email address.
-* **Manager Phone**: Enter your manager's phone number.
-* **Manager Extension**: Enter your manager's extension number (if applicable).
-* **Manager Department**: Enter your manager's department.
-* **Manager Team**: Enter your manager's team.
-* **Manager Division**: Enter your manager's division.
-* **Manager Location**: Enter your manager's location.
-* **Manager Building**: Enter your manager's building.
-* **Manager Floor**: Enter your manager's floor number (if applicable).
-* **Manager Office**: Enter your manager's office number (if applicable).
-* **Manager Extension 2**: Enter your manager's extension number 2 (if applicable).
-* **Manager Note**: Enter any additional comments or notes about your manager's involvement.
+* **Employee Name**: Enter your full name as it appears in your employment records.
+* **Employee ID**: Enter your employee ID so we can match this request to your record.
+* **Department**: Enter your department or team name.
+* **Manager Name**: Enter your manager's name so the request is routed to the right person.
+* **Manager Email**: Enter your manager's email address so they receive the approval notification.
+* **Leave Start Date**: Select the first day of your requested leave.
+* **Leave End Date**: Select the last day of your requested leave, including any return-to-work date adjustments.
+* **Reason for Leave**: Briefly describe why you are requesting stress-related leave. Your response is confidential and only shared with HR and your manager as needed.
+* **Employee Notes**: Add anything else your manager or HR should know about this request.
+* **Manager Approval Status**: Completed by the manager during review - choose Approved or Denied, or leave as Pending while the request is under review.
+* **Manager Notes**: Completed by the manager - add any comments about the decision or the return-to-work plan.
+* **Approval Date**: Completed by the manager - select the date the request was decided.
+
+## Before Publishing
+
+This form collects sensitive personal health information, so review your organization's privacy and confidentiality policy before publishing it and tell employees how the reason they provide will be stored and who can see it. Confirm that filling out this form does not replace the process required by your local employment law or company leave policy - this form is a request record, not an approval or a medical certification. Decide whether your company requires a healthcare provider note for stress-related leave and, if so, explain that requirement in your policy or confirmation email rather than on this form. Assign a manager or HR person to respond to each submission within a set time frame so no request sits without a decision.

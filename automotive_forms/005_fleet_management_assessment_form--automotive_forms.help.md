@@ -1,83 +1,31 @@
-# fleet_management_assessment_form - Help Guide
+# Fleet Management Assessment Form - Help Guide
+
 ## Purpose
-This form is used to assess the fleet management of vehicles within a fleet.
+This form assesses how a vehicle fleet is operating and where improvements are needed. It is used by fleet managers, operations supervisors, or auditors reviewing a depot or business unit's vehicles. The form captures location, size, composition, condition, maintenance practices, driver efficiency, utilization, challenges, and recommendations.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Go to each page and fill out the relevant sections according to the information available.
-2. Ensure that each field is filled out accurately and completely.
-3. Review your answers before submitting the form.
+1. Enter the assessor name, assessment date, fleet location, and total fleet size.
+2. Select the vehicle types in the fleet and rate overall condition, maintenance frequency, compliance, driver efficiency, and utilization.
+3. Describe key challenges and recommendations in your own words, then review all ratings before submitting.
 
 ## Field-by-Field Explanation
-### Fleet Management Form
-* **Fleet Management Form** (`fleet_management_form`, `text`, required/optional): This is the introduction page for the form. Please fill out the form title and any other relevant information about the vehicle.
+- **Assessor Name** (`assessor_name`, text, required): Person conducting the assessment. Use the full name.
+- **Assessment Date** (`assessment_date`, date, required): Date the assessment was performed.
+- **Fleet Location or Depot** (`fleet_location`, text, required): Depot, branch, or city where the fleet is based.
+- **Fleet Size (Number of Vehicles)** (`fleet_size`, number, required): Total vehicle count covered by this assessment.
+- **Vehicle Types in Fleet** (`vehicle_types`, select_multiple, required): All types present — sedan, SUV, truck, van, bus, or other.
+- **Overall Vehicle Condition** (`overall_vehicle_condition`, select_one, required): Fleet-wide condition rating from excellent to poor.
+- **Maintenance Frequency** (`maintenance_frequency`, select_one, required): How often scheduled maintenance occurs.
+- **Maintenance Schedule Compliance** (`maintenance_compliance`, select_one, required): How consistently the schedule is followed.
+- **Driver Efficiency Rating** (`driver_efficiency`, select_one, optional): Overall driver efficiency — high, medium, or low.
+- **Fleet Utilization Rate** (`utilization_rate`, select_one, optional): Share of the fleet in active use.
+- **Key Challenges** (`key_challenges`, text, optional): Main issues such as downtime, fuel costs, or driver turnover.
+- **Recommendations** (`recommendations`, text, optional): Suggested actions to improve performance or reduce costs.
 
-### Vehicle Performance
-* **Vehicle Performance** (`vehicle_performance`, `text`, required/optional): This field is used to record the vehicle's performance. Please provide any relevant information about the vehicle's performance, such as mileage, fuel efficiency, etc.
+## Tips
+- Base ratings on records (maintenance logs, telematics) rather than impressions alone.
+- If the fleet spans multiple depots, complete a separate assessment per location.
+- Keep challenges and recommendations specific so follow-up actions are traceable.
 
-### Maintenance Status
-* **Maintenance Status** (`maintenance_status`, `text`, required/optional): This field is used to record the vehicle's maintenance status. Please provide any relevant information about the vehicle's maintenance needs.
-
-### Driver Efficiency
-* **Driver Efficiency** (`driver_efficiency`, `text`, required/optional): This field is used to record the vehicle's driver efficiency. Please provide any relevant information about the vehicle's driver performance.
-
-### Vehicle Condition
-* **Vehicle Condition** (`vehicle_condition`, `text`, required/optional): This field is used to record the vehicle's overall condition. Please provide any relevant information about the vehicle's condition, such as scratches, dents, etc.
-
-### Vehicle Performance 1
-* **Vehicle Performance 1** (`vehicle_performance_1`, `number`, required/optional): This field is used to record the vehicle's performance in more detail. Please provide any numeric values related to the vehicle's performance.
-
-### Maintenance Frequency
-* **Maintenance Frequency** (`maintenance_frequency`, `select_one`, required/optional): This field is used to select the maintenance frequency of the vehicle. Please choose one of the following options: Daily, Weekly, Monthly.
-
-### Driver Experience
-* **Driver Experience** (`driver_experience`, `number`, required/optional): This field is used to record the vehicle's driver experience. Please provide any numeric values related to the vehicle's driver experience.
-
-### Vehicle Type
-* **Vehicle Type** (`vehicle_type`, `select_multiple`, required/optional): This field is used to select the vehicle type. Please choose one or more of the following options: SUV, Sedan, Truck.
-
-### Maintenance Status 1
-* **Maintenance Status 1** (`maintenance_status_1`, `number`, required/optional): This field is used to record the vehicle's maintenance status. Please provide any numeric values related to the vehicle's maintenance status.
-
-### Driver Efficiency 1
-* **Driver Efficiency 1** (`driver_efficiency_1`, `select_multiple`, required/optional): This field is used to select the vehicle's driver efficiency. Please choose one or more of the following options: High, Medium, Low.
-
-### Vehicle Status
-* **Vehicle Status** (`vehicle_status`, `select_one`, required/optional): This field is used to select the vehicle's status. Please choose one of the following options: Available, Unavailable, Unknown.
-
-### Driver Experience 1
-* **Driver Experience 1** (`driver_experience_1`, `number`, required/optional): This field is used to record the vehicle's driver experience. Please provide any numeric values related to the vehicle's driver experience.
-
-### Vehicle Condition 1
-* **Vehicle Condition 1** (`vehicle_condition_1`, `number`, required/optional): This field is used to record the vehicle's condition. Please provide any numeric values related to the vehicle's condition.
-
-### Vehicle Performance 2
-* **Vehicle Performance 2** (`vehicle_performance_2`, `text`, required/optional): This field is used to record the vehicle's performance in more detail. Please provide any relevant information about the vehicle's performance.
-
-### Vehicle Type 1
-* **Vehicle Type 1** (`vehicle_type_1`, `select_multiple`, required/optional): This field is used to select the vehicle type. Please choose one or more of the following options: SUV, Sedan, Truck.
-
-### Maintenance Status 2
-* **Maintenance Status 2** (`maintenance_status_2`, `select_one`, required/optional): This field is used to select the vehicle's maintenance status. Please choose one of the following options: Available, Unavailable, Unknown.
-
-### Driver Efficiency 2
-* **Driver Efficiency 2** (`driver_efficiency_2`, `select_multiple`, required/optional): This field is used to select the vehicle's driver efficiency. Please choose one or more of the following options: High, Medium, Low.
-
-### Vehicle Status 1
-* **Vehicle Status 1** (`vehicle_status_1`, `select_one`, required/optional): This field is used to select the vehicle's status. Please choose one of the following options: Available, Unavailable, Unknown.
-
-### Vehicle Performance 3
-* **Vehicle Performance 3** (`vehicle_performance_3`, `number`, required/optional): This field is used to record the vehicle's performance. Please provide any numeric values related to the vehicle's performance.
-
-### Vehicle Type 2
-* **Vehicle Type 2** (`vehicle_type_2`, `select_multiple`, required/optional): This field is used to select the vehicle type. Please choose one or more of the following options: SUV, Sedan, Truck.
-
-### Maintenance Status 3
-* **Maintenance Status 3** (`maintenance_status_3`, `select_one`, required/optional): This field is used to select the vehicle's maintenance status. Please choose one of the following options: Available, Unavailable, Unknown.
-
-### Driver Efficiency 3
-* **Driver Efficiency 3** (`driver_efficiency_3`, `select_multiple`, required/optional): This field is used to select the vehicle's driver efficiency. Please choose one or more of the following options: High, Medium, Low.
-
-### Vehicle Status 2
-* **Vehicle Status 2** (`vehicle_status_2`, `select_one`, required/optional): This field is used to select the vehicle's status. Please choose one of the following options: Available, Unavailable, Unknown.
+## Before publishing
+This assessment records operational observations; it is not a regulatory certification or proof of compliance with vehicle safety or emissions standards. Ensure that condition and compliance ratings reflect your organization's actual criteria and that the form routes to the manager responsible for acting on recommendations. Limit access to fleet and operations staff, and retain assessments according to your records policy. Adapt vehicle-type options to the fleet you actually operate before publishing.

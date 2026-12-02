@@ -1,63 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: disaster_response_team_media_consent_form
+    title: Disaster Response Team Media Consent Form
     pages:
     - id: 1
-      name: media_consent
-      label: Media Consent
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: contact_name
+      label: Full Name of Person Giving Consent
+      hint: The adult signing this consent. If you are authorizing media of another person or of property you own, enter your own name.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: media_type
-      label: media_type
-      hint: null
-      type: select_one
-      options:
-      - photo
-      - video
-      - audio
-      required: false
+      name: consent_date
+      label: Date of Consent
+      hint: Today's date. Permission starts on this date and continues until withdrawn in writing.
+      type: date
+      options: []
+      required: true
     - id: 3
       name: consent_status
-      label: consent_status
-      hint: null
+      label: Your Decision
+      hint: Declining does not affect any assistance you receive.
       type: select_one
       options:
-      - granted
-      - pending
-      - denied
-      required: false
+      - I grant full permission
+      - I grant permission with the restrictions noted below
+      - I do not grant permission
+      required: true
     - id: 4
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
+      name: media_type
+      label: Types of Media Covered
+      hint: Which recording formats this permission covers. Skip if you declined above.
+      type: select_one
+      options:
+      - Photographs
+      - Video recordings
+      - Audio recordings
+      - All media types
       required: false
     - id: 5
-      name: contact_name
-      label: contact_name
-      hint: null
-      type: text
-      options: []
+      name: media_consent
+      label: Permitted Uses of the Material
+      hint: Tick every use you approve. Skip if you declined above.
+      type: select_multiple
+      options:
+      - Internal reports and documentation
+      - Training materials for responders
+      - Team website and social media
+      - Public awareness and fundraising campaigns
+      - News media distribution
+      - Presentations and community briefings
       required: false
     - id: 6
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
+      name: additional_comments
+      label: Restrictions or Special Instructions
+      hint: Any limits on use, e.g. "do not show my face," "do not use my name," or "no social media posting."
+      type: text
       options: []
       required: false
     - id: 7
+      name: signature_confirmation
+      label: Authorization Confirmation
+      hint: Confirm you are the adult pictured or affected, or that you hold legal authority such as parent, guardian, or property owner.
+      type: select_one
+      options:
+      - Yes, I am authorized to give this consent
+      - No, I am not authorized
+      required: true
+    - id: 8
+      name: contact_email
+      label: Contact Email
+      hint: For questions about this consent, a copy of the form, or withdrawing permission later.
+      type: email
+      options: []
+      required: false
+    - id: 9
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Contact Phone
+      hint: Optional daytime number for follow-up.
       type: text
       options: []
       required: false

@@ -1,40 +1,42 @@
 # Vacation Bible School Waiver Form - Help Guide
+
 ## Purpose
-This form is used to collect essential information from parents or guardians of students participating in Vacation Bible School activities. This information will help us ensure the child's safety and well-being during the program.
+This form is for parents or guardians enrolling a child in Vacation Bible School (VBS). It collects the child's and parent's contact information, an emergency contact, any medical conditions or allergies staff should know about, and the parent's consent choices for emergency medical treatment and photography. The church uses this information to keep the child safe during the program and to have the documentation it needs before the child participates.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
 
-1. Read through each section carefully and fill out the required fields.
-2. Answer each question truthfully and accurately.
-3. If you are unsure about any section, please reach out to the VBS administration for guidance.
+To complete this form, follow these steps:
+
+1. Enter the **Parent or Guardian Name**, **Email**, and **Phone** — this is who staff will contact about the program.
+2. Enter the **Student Name**, **Date of Birth**, **Home Address**, and optional **Student Phone**, and confirm that your child **Will Attend**.
+3. Provide an **Emergency Contact Name**, their **Relationship** to the child, and their **Phone** (and **Email** if available) — this should be an adult who can be reached if you are unavailable.
+4. List any **Medical Conditions** or **Allergies** staff should know about, or enter "None."
+5. Answer the two consent questions: **Consent for Emergency Medical Treatment** and **Permission to Photograph**.
+6. (Optional) List any **Authorized Pickup Persons** who may collect your child besides you.
+7. Type your full name as the **Parent or Guardian Signature** and enter the **Signature Date**.
 
 ## Field-by-Field Explanation
 
-* **Parent Information** (`parent_information`, text, optional): This section is where you will provide your name and contact information.
-* **Emergency Contact** (`emergency_contact`, text, optional): Please provide the name and contact information of the emergency contact person.
-* **Emergency Contact Relationship** (`emergency_contact_relationship`, select_multiple, optional): Specify the relationship between you and the emergency contact person (e.g., mother, father, guardian).
-* **Emergency Contact Phone** (`emergency_contact_phone`, select_multiple, optional): Check if you want to provide a phone number for the emergency contact person.
-* **Emergency Contact Email** (`emergency_contact_email`, select_multiple, optional): Check if you want to provide an email address for the emergency contact person.
-* **Emergency Contact Phone 2** (`emergency_contact_phone_2`, select_multiple, optional): Provide an additional phone number for the emergency contact person.
-* **Emergency Contact Relationship 2** (`emergency_contact_relationship_2`, select_multiple, optional): Specify the relationship between you and the second emergency contact person.
-* **Emergency Contact Phone 2** (`emergency_contact_phone_2`, select_multiple, optional): Check if you want to provide a phone number for the second emergency contact person.
-* **Emergency Contact Email 2** (`emergency_contact_email_2`, select_multiple, optional): Check if you want to provide an email address for the second emergency contact person.
-* **Student Information** (`student_information`, text, optional): Please provide your child's name.
-* **Name** (`name`, text, optional): Enter your child's name.
-* **Date Of Birth** (`date_of_birth`, date, optional): Enter your child's date of birth.
-* **Address** (`address`, text, optional): Provide your home address.
-* **Phone** (`phone`, text, optional): Enter your phone number.
-* **Student Attendance** (`student_attendance`, select_multiple, optional): Specify if your child will be attending the VBS program.
-* **Emergency Contact Name** (`emergency_contact_name`, text, optional): Provide the name of the emergency contact person.
-* **Emergency Contact Relationship 3** (`emergency_contact_relationship_3`, select_multiple, optional): Specify the relationship between you and the third emergency contact person.
-* **Emergency Contact Phone 3** (`emergency_contact_phone_3`, select_multiple, optional): Check if you want to provide a phone number for the third emergency contact person.
-* **Emergency Contact Email 3** (`emergency_contact_email_3`, select_multiple, optional): Check if you want to provide an email address for the third emergency contact person.
-* **Emergency Contact Phone 4** (`emergency_contact_phone_4`, select_multiple, optional): Provide an additional phone number for the third emergency contact person.
-* **Emergency Contact Relationship 4** (`emergency_contact_relationship_4`, select_multiple, optional): Specify the relationship between you and the fourth emergency contact person.
-* **Emergency Contact Email 4** (`emergency_contact_email_4`, select_multiple, optional): Check if you want to provide an email address for the fourth emergency contact person.
-* **Emergency Contact Phone 5** (`emergency_contact_phone_5`, select_multiple, optional): Check if you want to provide a phone number for the fifth emergency contact person.
-* **Emergency Contact Relationship 5** (`emergency_contact_relationship_5`, select_multiple, optional): Specify the relationship between you and the fifth emergency contact person.
-* **Emergency Contact Phone 5** (`emergency_contact_phone_5`, select_multiple, optional): 
+* **Parent or Guardian Name**: The adult completing this form and legally responsible for the child during VBS.
+* **Parent or Guardian Email / Phone**: How the VBS team will reach you for schedule updates or if an issue comes up during the program.
+* **Student Name / Date of Birth**: Identifies the child and confirms their age, which helps place them in the correct group.
+* **Home Address**: Kept on file for records and used if staff need to reach you or notify authorities.
+* **Student Phone**: Optional — include if the child carries a phone.
+* **Will Your Child Attend?**: Confirms participation so staff can plan groups and supervision.
+* **Emergency Contact Name / Relationship / Phone / Email**: A backup adult to contact if the parent or guardian cannot be reached.
+* **Medical Conditions**: Health information staff should know, such as conditions or medications, so they can respond appropriately.
+* **Allergies**: Food or other allergies that could affect snacks and activities.
+* **Consent for Emergency Medical Treatment**: Your authorization for staff to seek medical help if you cannot be reached in an emergency.
+* **Permission to Photograph**: Whether your child may appear in church communications and social media photos.
+* **Authorized Pickup Persons**: Who is permitted to pick up your child in addition to you.
+* **Parent or Guardian Signature / Signature Date**: Your typed name confirming you have read and agreed to the waiver and the accuracy of the information.
 
-Please note that some fields may be marked as required or optional, depending on your situation. If a field is marked as optional, you can choose to leave it blank if it does not apply to your circumstances.
+## Before Publishing
+
+- **This form captures consent but is not a substitute for legal advice.** Have your church's counsel or insurance provider review the waiver language before collecting real responses, especially the medical treatment consent and release clauses, which vary by state.
+- **Medical consent is serious.** Do not phrase the medical consent question as a guarantee of treatment or a claim of medical capability — it only authorizes staff to seek care. Decide who reviews the answers and how urgent conditions are flagged before the program starts.
+- **Be explicit about photo use.** If photos may appear on websites or social media, say so and give parents a clear Yes/No choice. Never photograph a child whose parent has declined.
+- **Keep medical and allergy information confidential.** Limit access to the child's medical details to staff who need it, and follow your organization's data protection practices.
+- **Confirm age requirements.** Check that your program's age range matches what this form implies, so the "date of birth" field is used consistently.
+
+Note: This help guide reflects the current form fields. If you add or remove fields, update this guide to match.

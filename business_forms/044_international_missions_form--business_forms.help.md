@@ -1,33 +1,28 @@
-## international_missions_form - Help Guide
+# International Mission Registration — Help Guide
+
 ## Purpose
-The international_missions_form is used to capture and organize information about international missions. This form is intended to provide a standardized and structured way to collect and store mission details, dates, times, locations, descriptions, goals, team members, and contact numbers for international activities. 
+This form registers an international service, outreach, or project mission so coordinators can collect consistent details before travel. It is used by team leaders, sending organizations, and administrators planning humanitarian, educational, or ministry work abroad. The registration captures who is going, where, when, and what the team aims to accomplish so logistics, safety, and partnership requirements can be arranged.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Enter the mission details, including any relevant information about the mission.
-2. Select a date for the mission.
-3. Choose a time for the mission.
-4. Provide the location of the mission.
-5. Enter a brief description of the mission.
-6. Define the mission goals.
-7. Indicate whether team members are present during the mission.
-8. Enter the contact number for the mission.
+1. Enter registrant name, email, sending organization, mission title, and destination.
+2. Set start and end dates, describe purpose and goals, and estimate team size and roles needed.
+3. Provide an emergency contact phone reachable during travel, then submit for coordinator review.
 
 ## Field-by-Field Explanation
 
-* **Mission Details** (id: 1, text, required: false): Enter the key details about the mission, including any relevant notes or information.
-* **Mission Date** (id: 2, date, required: false): Select a date for the mission from the calendar. Please use the format of year, month, day (YYYY-MM-DD).
-* **Mission Time** (id: 3, time, required: false): Choose a time for the mission from the available options. Please use 24-hour clock format (HH:MM).
-* **Mission Location** (id: 4, text, required: false): Enter the location of the mission, including city, state, or region.
-* **Mission Description** (id: 5, text, required: false): Write a brief description of the mission.
-* **Mission Goals** (id: 6, text, required: false): Enter the key goals and objectives of the mission.
-* **Team Members** (id: 7, select_multiple, required: false): Indicate whether team members are present or not by selecting 'Yes' or 'No'. If no team members are present, you can submit the form without making a selection.
-* **Contact Number** (id: 8, text, required: false): Enter the contact number for the mission, which can be a phone number or email address.
+* **Registrant Full Name** (`registrant_name`, text, required): Point of contact for the mission.
+* **Registrant Email** (`registrant_email`, email, required): Updates and confirmations.
+* **Sending Organization** (`organization_name`, text, required): Sponsoring entity.
+* **Mission Title or Project Name** (`mission_title`, text, required): Short identifier.
+* **Destination Country and City** (`destination`, text, required): Primary site.
+* **Mission Start Date** (`mission_dates`, date, required): Departure or first day on site.
+* **Mission End Date** (`mission_end_date`, date, required): Return day.
+* **Mission Purpose and Goals** (`mission_purpose`, note, required): What the team will do.
+* **Estimated Team Size** (`team_size`, number, required): Expected participants.
+* **Team Roles Needed** (`team_roles`, select_multiple, optional): Functional roles.
+* **Emergency Contact Phone** (`primary_contact_phone`, text, required): Reachable lead contact.
 
-## Tips
+## Before publishing
 
-* Make sure to enter accurate and relevant information for each field to ensure accurate mission records.
-* If team members are not present, you can still submit the form without selecting 'Yes' or 'No' from the Team Members field.
-* Use the format YYYY-MM-DD for the Mission Date and 24-hour clock format (HH:MM) for the Mission Time.
+Replace role and destination examples with the regions and activities your program actually supports, and link to travel, visa, immunization, and insurance requirements rather than embedding them as guarantees in this form. This registration is an information-collection step only; it does not authorize travel, imply government approval, or guarantee safety, and coordinators should separately collect passport, health, and consent details through secure channels with clear retention policies. Review destination guidance regularly and ensure a separate risk briefing is provided.
+

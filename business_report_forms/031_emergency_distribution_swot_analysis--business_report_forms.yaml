@@ -4,233 +4,148 @@ inputSchema:
     title: Emergency Distribution SWOT Analysis
     pages:
     - id: 1
-      name: page_1
-      label: swot_analysis
-      hint: Describe the distribution of resources during the emergency.
+      name: introduction
+      label: About This Form
+      hint: Use this form to record a SWOT (Strengths, Weaknesses, Opportunities, Threats) analysis of your organization's emergency distribution operations. A team lead or coordinator typically completes it after a response, exercise, or planning review.
       type: note
       options: []
       required: false
     - id: 2
-      name: page_2
-      label: Strengths
-      hint: Select the strengths of the organization
-      type: select_one
-      options:
-      - Strong Leadership
-      - Effective Communication
-      - Clear Goals
-      - Strong Team
-      required: false
-    - id: 3
-      name: page_3
-      label: weaknesses
-      hint: Select the weaknesses of the organization
-      type: select_one
-      options:
-      - Poor Planning
-      - Limited Resources
-      - Insufficient Training
-      - Lack of Coordination
-      required: false
-    - id: 4
-      name: page_4
-      label: threats
-      hint: Select the threats to the organization
-      type: select_one
-      options:
-      - Natural Disasters
-      - Economic Downturn
-      - Government Restrictions
-      - Global Conflict
-      required: false
-    - id: 5
-      name: page_5
-      label: opportunities
-      hint: Select the opportunities of the organization
-      type: select_one
-      options:
-      - New Markets
-      - New Technology
-      - Increased Funding
-      - Improved Processes
-      required: false
-    - id: 6
-      name: page_6
-      label: What is your role in the emergency response team?
-      hint: null
+      name: respondent_name
+      label: Respondent Name
+      hint: Enter the name of the person completing the analysis.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: page_7
-      label: Page 7
-      hint: null
+      required: true
+    - id: 3
+      name: respondent_role
+      label: Your Role
+      hint: Select the role that best describes your position in the emergency response effort.
       type: select_one
       options:
       - Manager
       - Team Member
       - Volunteer
       - Other
-      required: false
-    - id: 8
-      name: page_8
-      label: Page 8
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: page_9
-      label: Page 9
-      hint: null
+      required: true
+    - id: 4
+      name: organization_type
+      label: Organization Type
+      hint: Select the type of organization conducting the analysis.
       type: select_one
       options:
       - Non-Governmental Organization
       - Government Organization
       - Private Sector
       - Other
-      required: false
-    - id: 10
-      name: page_10
-      label: Page 10
-      hint: null
+      required: true
+    - id: 5
+      name: operational_area
+      label: Operational Area
+      hint: Select the distribution function this analysis covers.
       type: select_one
       options:
       - Logistics and Supply Chain
       - Medical Response
       - Food and Water Distribution
+      - Emergency Shelter
       - Other
-      required: false
-    - id: 11
-      name: page_11
-      label: Page 11
-      hint: null
-      type: note
+      required: true
+    - id: 6
+      name: emergency_context
+      label: Emergency Context
+      hint: Optional. Briefly describe the emergency or event this analysis is based on, such as the disaster type and location.
+      type: text
       options: []
       required: false
+    - id: 7
+      name: strengths
+      label: Strengths
+      hint: Select all strengths that apply to your organization's emergency distribution capabilities.
+      type: select_multiple
+      options:
+      - Strong Leadership
+      - Effective Communication
+      - Clear Goals
+      - Strong Team
+      - Reliable Supply Chain
+      - Established Partnerships
+      - Flexible Processes
+      required: true
+    - id: 8
+      name: strengths_details
+      label: Strengths Details
+      hint: Optional. Provide examples or evidence for the strengths you selected.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: weaknesses
+      label: Weaknesses
+      hint: Select all weaknesses that apply to your organization's emergency distribution operations.
+      type: select_multiple
+      options:
+      - Poor Planning
+      - Limited Resources
+      - Insufficient Training
+      - Lack of Coordination
+      - Outdated Equipment
+      - Inefficient Processes
+      - Staff Shortages
+      required: true
+    - id: 10
+      name: weaknesses_details
+      label: Weaknesses Details
+      hint: Optional. Describe the weaknesses you selected and their impact on distribution.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: opportunities
+      label: Opportunities
+      hint: Select all opportunities your organization can pursue to improve emergency distribution.
+      type: select_multiple
+      options:
+      - New Markets
+      - New Technology
+      - Increased Funding
+      - Improved Processes
+      - New Partnerships
+      - Expanded Training
+      - Policy Changes
+      required: true
     - id: 12
-      name: page_12
-      label: Page 12
-      hint: null
-      type: note
+      name: opportunities_details
+      label: Opportunities Details
+      hint: Optional. Explain how your organization could act on the opportunities you selected.
+      type: text
       options: []
       required: false
     - id: 13
-      name: page_13
-      label: Page 13
-      hint: null
-      type: select_one
+      name: threats
+      label: Threats
+      hint: Select all threats that could disrupt your organization's emergency distribution efforts.
+      type: select_multiple
       options:
-      - Manager
-      - Team Member
-      - Volunteer
-      - Other
-      required: false
+      - Natural Disasters
+      - Economic Downturn
+      - Government Restrictions
+      - Global Conflict
+      - Supply Chain Disruptions
+      - Funding Cuts
+      - Security Risks
+      required: true
     - id: 14
-      name: page_14
-      label: Page 14
-      hint: null
-      type: note
+      name: threats_details
+      label: Threats Details
+      hint: Optional. Describe the threats you selected and their potential impact on distribution.
+      type: text
       options: []
       required: false
     - id: 15
-      name: page_15
-      label: Page 15
-      hint: null
-      type: select_one
-      options:
-      - Emergency Shelter
-      - Food and Water Distribution
-      - Logistics and Supply Chain
-      - Other
-      required: false
-    - id: 16
-      name: page_16
-      label: Page 16
-      hint: null
-      type: select_one
-      options:
-      - Manager
-      - Team Member
-      - Volunteer
-      - Other
-      required: false
-    - id: 17
-      name: page_17
-      label: Page 17
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add any other observations or recommended next steps from the analysis.
       type: text
-      options: []
-      required: true
-    - id: 18
-      name: page_18
-      label: Page 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: page_19
-      label: Page 19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: page_20
-      label: Page 20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: page_21
-      label: Page 21
-      hint: null
-      type: select_one
-      options:
-      - Manager
-      - Team Member
-      - Volunteer
-      - Other
-      required: false
-    - id: 22
-      name: page_22
-      label: Page 22
-      hint: null
-      type: select_one
-      options:
-      - Manager
-      - Team Member
-      - Volunteer
-      - Other
-      required: false
-    - id: 23
-      name: page_23
-      label: Page 23
-      hint: null
-      type: select_one
-      options:
-      - Manager
-      - Team Member
-      - Volunteer
-      - Other
-      required: false
-    - id: 24
-      name: page_24
-      label: Page 24
-      hint: null
-      type: select_one
-      options:
-      - Manager
-      - Team Member
-      - Volunteer
-      - Other
-      required: false
-    - id: 25
-      name: page_25
-      label: Page 25
-      hint: null
-      type: note
       options: []
       required: false

@@ -1,61 +1,26 @@
 # Food Access Inequality Survey - Help Guide
 
 ## Purpose
-The Food Access Inequality Survey is designed to identify areas of food inequality in a given geographic area, to inform policy and program development.
+This survey documents how households in a given area access food, what barriers they face, and what would improve access. It is used by researchers, nonprofits, and local planners to map food-access gaps and inform programs and policy. Respondents report where they shop, how they get there, how far they travel, and how they experience price, quality, and availability — not to apply for benefits, but to create an anonymized picture of community needs.
 
 ## How To Complete This Form
-Please answer the questions in each section as accurately and completely as possible. If you are unsure of any question, feel free to ask for clarification. You can also skip any questions that you do not feel comfortable answering.
+1. Enter your ZIP code and household size.
+2. Select your usual food sources, distance, transportation, shopping frequency, and ratings for quality and affordability.
+3. Choose any barriers and missed-meal experience that apply, then select the improvements that would help most and add optional comments before submitting.
 
 ## Field-by-Field Explanation
+* **ZIP or Postal Code** (`respondent_zip`, text, required): Used to map responses by area; not used to identify your household.
+* **Household Size** (`household_size`, number, required): Number of people in the household.
+* **Where do you usually get food?** (`primary_food_sources`, select multiple, required): All regular food sources.
+* **Distance to Your Primary Food Source** (`distance_to_primary_source`, select one, required): Approximate distance to your most-used store or market.
+* **How do you usually get there?** (`transportation_method`, select one, required): Primary transportation mode.
+* **What makes it difficult to access fresh or affordable food?** (`access_barriers`, select multiple, optional): Barriers that apply, or "None" if access is not difficult.
+* **How often does your household shop for groceries?** (`shopping_frequency`, select one, required): Frequency of grocery shopping.
+* **Quality and freshness near you** (`food_quality_rating`, select one, required): Your rating of nearby food quality.
+* **Affordability of healthy food** (`affordability_rating`, select one, required): How affordable healthy food feels for your household.
+* **Skipped meals in the past 30 days** (`skipped_meals`, select one, optional): Whether anyone skipped meals due to access or cost; includes "Prefer not to answer."
+* **What would most improve access?** (`improvements_needed`, select multiple, optional): Top improvements that would help your area.
+* **Additional Comments** (`additional_comments`, text, optional): Any other thoughts on food access.
 
-* **food_access_inequality_survey**: This is the title of the form. Please type in the name of your household or the surveyor's name.
-* **demographic_info**: Provide a brief description of your household demographics, such as the number of people in the household, age range, and income level.
-* **access_barriers**: Describe any barriers you face in accessing food sources, such as limited transportation or language barriers.
-* **household_info**: Provide any additional household information that may be relevant to your food access.
-* **food_sources**: Select all the types of food sources you have access to, such as Food sources, Food outlets, Food banks, Food programs, or Other.
-* **food_access_barriers**: Describe any barriers you face in accessing food, such as limited availability or affordability.
-* **food_sources_frequency**: Describe how often you visit your primary food source.
-* **food_source_access**: Describe your access to your primary food source, such as how you get there and any difficulties you encounter.
-* **household_income**: Provide your estimated monthly household income.
-* **food_source_inspections**: Describe any inpections (sic) you have encountered during food source visits.
-* **transportation_info**: Describe any transportation difficulties you face in accessing food sources.
-* **food_source_distance**: Estimate the distance to your primary food source.
-* **food_source_frequency**: Describe how often you visit your primary food source.
-* **food_source_quality**: Describe the quality of your primary food source, such as freshness and safety.
-* **food_source_cost**: Estimate the cost of your primary food source.
-* **food_source_inspections**: Describe any inspections (sic) you have encountered during food source visits.
-* **household_info**: Provide any additional household information that may be relevant to your food access.
-
-Please note that some fields may be optional, but all fields are important in providing a complete picture of your food access.</plaintext>
-
-I've corrected the typos and improved the clarity of the text. Here is the final help guide:
-
-# Food Access Inequality Survey - Help Guide
-
-## Purpose
-The Food Access Inequality Survey is designed to identify areas of food inequality in a given geographic area, to inform policy and program development.
-
-## How To Complete This Form
-Please answer the questions in each section as accurately and completely as possible. If you are unsure of any question, feel free to ask for clarification. You can also skip any questions that you do not feel comfortable answering.
-
-## Field-by-Field Explanation
-
-* **food_access_inequality_survey**: This is the title of the form. Please type in the name of your household or the surveyor's name.
-* **demographic_info**: Provide a brief description of your household demographics, such as the number of people in the household, age range, and income level.
-* **access_barriers**: Describe any barriers you face in accessing food sources, such as limited transportation or language barriers.
-* **household_info**: Provide any additional household information that may be relevant to your food access.
-* **food_sources**: Select all the types of food sources you have access to, such as Food sources, Food outlets, Food banks, Food programs, or Other.
-* **food_access_barriers**: Describe any barriers you face in accessing food, such as limited availability or affordability.
-* **food_sources_frequency**: Describe how often you visit your primary food source.
-* **food_source_access**: Describe your access to your primary food source, such as how you get there and any difficulties you encounter.
-* **household_income**: Provide your estimated monthly household income.
-* **food_source_inspections**: Describe any inspections or issues you have encountered during food source visits.
-* **transportation_info**: Describe any transportation difficulties you face in accessing food sources.
-* **food_source_distance**: Estimate the distance to your primary food source.
-* **food_source_frequency**: Describe how often you visit your primary food source.
-* **food_source_quality**: Describe the quality of your primary food source, such as freshness and safety.
-* **food_source_cost**: Estimate the cost of your primary food source.
-* **food_source_inspections**: Describe any inspections or issues you have encountered during food source visits.
-* **household_info**: Provide any additional household information that may be relevant to your food access.
-
-Please note that some fields may be optional, but all fields are important in providing a complete picture of your food access.
+## Before Publishing
+Keep this survey anonymous by design — collect ZIP code but not street address, name, or other direct identifiers, and aggregate results before sharing. Income is not asked directly here; if your analysis requires it, use broad brackets and make the question optional with a "Prefer not to answer" option. The skipped-meals question is sensitive, so keep it optional and avoid using responses to determine individual eligibility for assistance. Clearly state who is running the survey, how data will be stored and shared, and that participation is voluntary and will not affect access to any program. Do not present results as a clinical food-security diagnosis; this is a community research tool, and any comparison to standardized food-security instruments should be reviewed with a researcher familiar with those methods. Review local privacy requirements before publishing, especially if you collect this alongside other identifiable program data.

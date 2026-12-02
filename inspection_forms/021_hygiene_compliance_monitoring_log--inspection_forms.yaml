@@ -4,75 +4,83 @@ inputSchema:
     title: Hygiene Compliance Monitoring Log
     pages:
     - id: 1
-      name: form_header
-      label: form_header
-      hint: null
+      name: log_header
+      label: Hygiene Compliance Monitoring Log
+      hint: Use this log to record each hygiene check of an area. Complete one entry per inspection.
       type: note
       options: []
       required: false
     - id: 2
-      name: area
-      label: area
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Your name, as the person who carried out the check.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: time_of_day
-      label: time_of_day
-      hint: null
+      name: check_date
+      label: Date of Check
+      hint: The date the hygiene check was completed.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: check_time
+      label: Time of Check
+      hint: The time the hygiene check was completed.
       type: time
       options: []
-      required: false
-    - id: 4
-      name: issue
-      label: issue
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: corrective_action
-      label: corrective_action
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: supervisor_verification
-      label: supervisor_verification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: area_check
-      label: area_check
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: time_check
-      label: time_check
-      hint: null
+      name: area
+      label: Area Inspected
+      hint: Select the area that was checked.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Kitchen
+      - Food storage
+      - Dining area
+      - Restrooms
+      - Patient or guest rooms
+      - Public areas
+      - Staff areas
+      - Other
+      required: true
+    - id: 6
+      name: issue
+      label: Issue or Non-Compliance Found
+      hint: Describe what you found, for example unwashed surfaces, expired food, or missing soap.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: Describe what you did to fix the issue, for example cleaning the surface, discarding the item, or restocking supplies.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: action_status
+      label: Action Status
+      hint: Choose whether the issue was fully resolved or needs more attention.
+      type: select_one
+      options:
+      - Resolved on site
+      - Escalated to supervisor
+      - Follow-up required
+      required: true
     - id: 9
-      name: supervisor_signature
-      label: supervisor_signature
-      hint: null
-      type: date
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Name of the supervisor who reviewed and verified this log entry.
+      type: text
       options: []
       required: false
     - id: 10
-      name: supervisor_name
-      label: supervisor_name
-      hint: null
-      type: text
+      name: supervisor_date
+      label: Supervisor Verification Date
+      hint: The date the supervisor reviewed and verified the entry.
+      type: date
       options: []
       required: false

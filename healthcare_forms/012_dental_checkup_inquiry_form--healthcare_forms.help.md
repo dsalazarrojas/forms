@@ -1,39 +1,32 @@
-# dental_checkup_inquiry_form - Help Guide
+# Dental Checkup Inquiry Form - Help Guide
 ## Purpose
-The "dental_checkup_inquiry_form" is a form used to collect information from patients about their dental checkup inquiries.
+This form lets current and prospective patients send a checkup inquiry to a dental clinic's front desk. Patients use it to ask about dental services or request an appointment, and the clinic uses the contact details and medical history to prepare for the visit. It collects basic patient identification, contact information, a brief medical history, and the main reason for the inquiry.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter your patient's name in the "Patient Name" field.
-2. Provide your patient's date of birth in the "Date of Birth" field.
-3. Enter your patient's email address in the "Email" field.
-4. Select your patient's prophet from the "Prophet" dropdown menu. This field is optional.
-5. Enter your patient's phone number in the "Phone" field.
-6. Select your patient's prophet from the "Prophet" dropdown menu (this field is optional).
-7. Provide any relevant medical history in the "Medical History" field.
-8. Choose the type of inquiry you're making in the "Inquiry Type" dropdown menu (optional).
-9. If making an appointment, choose the scheduling status from the "Appointment Scheduling" dropdown menu (optional).
-10. Add any additional comments in the "Additional Comments" field.
-11. Enter any notes or messages in the "Notes" field.
-12. Submit your completed form.
+1. Enter your full name in the "Patient Name" field.
+2. Enter your date of birth in the "Date of Birth" field.
+3. Enter your email address in the "Email" field so the clinic can send confirmations and reminders.
+4. Enter your phone number in the "Phone Number" field.
+5. Choose how you prefer to be contacted from the "Preferred Contact Method" dropdown menu.
+6. Add any relevant medical history in the "Medical History" field.
+7. Choose the main reason for your message in the "Inquiry Type" dropdown menu.
+8. Add any additional comments in the "Additional Comments" field, then submit the form.
 
 ## Field-by-Field Explanation
 
-* **Patient Name** (`patient_name`, text, required/optional): Enter your patient's name.
-* **Date of Birth** (`date_of_birth`, date, required/optional): Provide your patient's date of birth.
-* **Email** (`email`, email, required/optional): Enter your patient's email address.
-* **Prophet** (`prophet`, select_one, optional): Select your patient's prophet (John or Peter or Peter).
-* **Phone** (`phone`, text, required/optional): Enter your patient's phone number.
-* **Prophet** (`prophet`, select_multiple, optional): Select one or more prophets (John or Peter).
-* **Medical History** (`medical_history`, note, required/optional): Provide any relevant medical history.
-* **Inquiry Type** (`inquiry_type`, select_one, optional): Choose the type of inquiry (Dental Inquiries or Appointment Scheduling).
-* **Appointment Scheduling** (`appointment_scheduling`, select_multiple, optional): Choose the scheduling status (Available or Confirmed).
-* **Additional Comments** (`additional_comments`, note, required/optional): Add any additional comments or messages.
-* **Notes** (`notes`, note, required/optional): Enter any notes or messages.
-* **Submitted** (`submitted`, text, required/optional): The submitted field is automatically filled by the system.
+* **Patient Name** (text, required): Enter your full name as it appears on your dental records.
+* **Date of Birth** (date, required): Enter your date of birth so the clinic can locate your records.
+* **Email** (email, required): Enter the email address where you want confirmations and reminders sent.
+* **Phone Number** (text, required): Enter a phone number where the clinic can reach you during business hours.
+* **Preferred Contact Method** (select_one, optional): Choose whether you prefer to be contacted by email, phone, or text message.
+* **Medical History** (note, optional): List any medications, allergies, or health conditions the dentist should know about before your visit. Only share what is relevant to dental care.
+* **Inquiry Type** (select_one, required): Choose whether your message is a general dental inquiry or a request to schedule an appointment.
+* **Additional Comments** (note, optional): Add any details that will help the clinic respond to your inquiry.
 
-Tips:
-* Ensure that you have accurate and up-to-date information before filling out the form.
-* Be precise and clear in your entries to avoid any confusion or errors.
-* If you're unsure about any field, please refer to the field-by-field explanation for clarification.
+## Before Publishing
+* This form collects personal health information through the "Medical History" field, so store submissions securely and use them only for scheduling and care preparation. Keep that field optional and remind patients not to share sensitive records in it.
+* Review the form's privacy notice so it matches your clinic's actual data-handling practices and any local health-privacy requirements you are subject to. This template does not provide or guarantee compliance with any specific regulation.
+* Phone Number and Email are set as required so the clinic has a reliable way to follow up; remove either field if your clinic contacts patients differently.
+* Update the "Inquiry Type" options if your clinic uses different categories for incoming requests.

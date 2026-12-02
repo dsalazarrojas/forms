@@ -4,162 +4,81 @@ inputSchema:
     title: New Hire Onboarding Report Form
     pages:
     - id: 1
-      name: new_hire_onboarding_report_form_page_1
-      label: New Hire Details
-      hint: null
+      name: new_hire_name
+      label: New Hire Name
+      hint: Enter the full legal name of the new employee.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter the position the new hire was hired into.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: new_hire_onboarding_report_form_page_2
-      label: Page 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: department
+      label: Department
+      hint: Select the department the new hire will join.
+      type: select_one
+      options:
+      - Human Resources
+      - Finance
+      - Operations
+      - Marketing
+      - Sales
+      - Information Technology
+      - Other
+      required: true
     - id: 4
-      name: new_hire_onboarding_date
+      name: hire_date
       label: New Hire Date
-      hint: null
+      hint: Enter the date the employee officially started with the company.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: new_hire_onboarding_report_form_page_3
-      label: Page 3
-      hint: null
+      name: orientation_date
+      label: Orientation Date
+      hint: Enter the date the new hire attended orientation.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: team_lead_name
+      label: Team Lead Name
+      hint: Enter the name of the team lead or manager overseeing the new hire.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: email_address
+      label: Work Email Address
+      hint: Enter the new hire's company email address.
+      type: email
+      options: []
+      required: true
+    - id: 8
+      name: phone_number
+      label: Phone Number
+      hint: Enter the new hire's phone number for onboarding coordination.
       type: text
       options: []
       required: false
-    - id: 6
-      name: training_schedule
-      label: Training Schedule
-      hint: null
+    - id: 9
+      name: training_schedule_confirmed
+      label: Training Schedule Confirmed
+      hint: Select whether a training schedule has been arranged for the new hire.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 7
-      name: new_hire_onboarding_report_form_page_4
-      label: Page 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: department
-      label: Department
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: new_hire_onboarding_report_form_page_5
-      label: Page 5
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: team_lead_name
-      label: Team Lead Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: new_hire_onboarding_report_form_page_6
-      label: Page 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: orientation_date
-      label: Orientation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: new_hire_onboarding_report_form_page_7
-      label: Page 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: new_hire_onboarding_report_form_comments
-      label: New Hire Onboarding Report Comments
-      hint: null
+      name: onboarding_comments
+      label: Onboarding Comments
+      hint: Use this space for any notes about the onboarding process or follow-up items.
       type: note
-      options: []
-      required: false
-    - id: 15
-      name: new_hire_onboarding_report_form_page_8
-      label: Page 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: new_hire_onboarding_report_form_page_9
-      label: Page 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: new_hire_onboarding_report_form_page_10
-      label: Page 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: department
-      label: Department
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: new_hire_onboarding_report_form_page_11
-      label: Page 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
       options: []
       required: false

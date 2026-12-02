@@ -1,127 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: recognition_and_appreciation_culture_survey
+    title: Recognition and Appreciation Culture Survey
     pages:
     - id: 1
       name: employee_survey
-      label: Employee Survey
-      hint: null
+      label: Which Best Describes You?
+      hint: Pick the role that best matches your position so results can be compared across groups.
       type: select_one
       options:
-      - Manager Recognition
-      - Team Member Recognition
-      - Colleague
-      - Supervisor
+      - People Manager
+      - Team Member
+      - Senior Leader
+      - HR
       - Other
       required: true
     - id: 2
       name: recognition_frequency
-      label: Recognition Frequency
-      hint: null
-      type: select_multiple
+      label: How Often You Receive Meaningful Recognition
+      hint: How often does someone genuinely recognize your work? Count only recognition that felt real, not routine pleasantries.
+      type: select_one
       options:
-      - 1-2 times a month
-      - 2-3 times a month
+      - Daily or Nearly Daily
       - Weekly
+      - A Few Times a Month
       - Rarely
       - Never
       required: false
     - id: 3
       name: appreciation_frequency
-      label: Appreciation Frequency
-      hint: null
-      type: select_multiple
+      label: How Often You Recognize Others
+      hint: How often do you give genuine recognition or appreciation to colleagues?
+      type: select_one
       options:
-      - 1-2 times a month
-      - 2-3 times a month
+      - Daily or Nearly Daily
       - Weekly
+      - A Few Times a Month
       - Rarely
       - Never
       required: false
     - id: 4
       name: recognition_type
-      label: Recognition Type
-      hint: null
+      label: Recognition You Value Most
+      hint: Which form of recognition means the most to you personally?
       type: select_one
       options:
-      - Verbal
-      - Written
-      - Monetary
-      required: true
+      - Verbal Praise
+      - Written Thanks (Email or Card)
+      - Public Shout-Out
+      - Monetary Reward or Bonus
+      - Extra Time Off
+      - Growth Opportunities
+      required: false
     - id: 5
       name: feedback_frequency
-      label: Feedback Frequency
-      hint: null
+      label: How Often You Receive Constructive Feedback
+      hint: How often do you get feedback that actually helps you improve, as opposed to praise or silence?
       type: select_one
       options:
-      - 1-2 times a month
-      - 2-3 times a month
+      - Daily or Nearly Daily
       - Weekly
+      - A Few Times a Month
       - Rarely
       - Never
       required: false
     - id: 6
       name: feedback_sources
-      label: Feedback Sources
-      hint: null
+      label: Where Useful Feedback Comes From
+      hint: Select every source from which you currently receive useful feedback.
       type: select_multiple
       options:
       - Manager
-      - Colleague
-      - Supervisor
+      - Direct Colleagues
+      - Skip-Level Supervisor
       - HR
-      - Self
+      - Clients or Customers
+      - Self-Assessment
       required: false
     - id: 7
       name: fairness_rating
-      label: Fairness Rating
-      hint: null
+      label: Fairness Rating (1-10)
+      hint: How fairly is recognition spread across your team? 1 means clearly unfair, 10 means consistently fair.
       type: number
       options: []
       required: true
     - id: 8
       name: appreciation_program
-      label: Appreciation Program
-      hint: null
+      label: Formal Appreciation Program Status
+      hint: Does the company have a formal appreciation or rewards program, and have you taken part in it?
       type: select_one
       options:
-      - In place
-      - Not In Place
-      required: true
+      - 'Yes, and I Have Participated'
+      - 'Yes, but I Have Not Participated'
+      - 'No'
+      - Not Sure
+      required: false
     - id: 9
       name: program_ideas
-      label: Program Ideas
-      hint: null
+      label: Ideas for an Appreciation Program
+      hint: If you could design or fix the company's appreciation program, what would it include?
       type: text
       options: []
       required: false
     - id: 10
-      name: suggestions
-      label: Suggestions
-      hint: null
+      name: fairness_comments
+      label: Comments on Fairness
+      hint: If you rated fairness low, tell us why. Describe patterns rather than naming individuals.
       type: text
       options: []
       required: false
     - id: 11
-      name: fairness_comments
-      label: Fairness Comments
-      hint: null
+      name: appreciation_comments
+      label: A Recent Moment You Felt Appreciated
+      hint: Describe one recent moment when you felt genuinely appreciated and what made it work.
       type: text
       options: []
       required: false
     - id: 12
-      name: appreciation_comments
-      label: Appreciation Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
       name: employee_satisfaction
-      label: Employee Satisfaction
-      hint: null
-      type: select_multiple
+      label: Overall Satisfaction With Recognition Culture
+      hint: Considering everything, how satisfied are you with how recognition and appreciation work here today?
+      type: select_one
       options:
       - Very Satisfied
       - Satisfied
@@ -129,87 +128,17 @@ inputSchema:
       - Unsatisfied
       - Very Unsatisfied
       required: true
-    - id: 14
+    - id: 13
       name: suggestions_for_improvement
-      label: Suggestions For Improvement
-      hint: null
+      label: Suggestions for Improving Recognition Culture
+      hint: What single change would most improve how people are recognized and appreciated here?
       type: text
       options: []
       required: false
-    - id: 15
+    - id: 14
       name: open_comments
-      label: Open Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: overall_fairness
-      label: Overall Fairness
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: overall_appreciation
-      label: Overall Appreciation
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: overall_ideas
-      label: Overall Ideas
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: open_comments_2
-      label: Open Comments 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: open_comments_3
-      label: Open Comments 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: open_comments_4
-      label: Open Comments 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: open_comments_5
-      label: Open Comments 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: open_comments_6
-      label: Open Comments 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: open_comments_7
-      label: Open Comments 7
-      hint: null
+      label: Anything Else for Leadership
+      hint: Any final thoughts on recognition and appreciation that the earlier questions did not cover.
       type: text
       options: []
       required: false

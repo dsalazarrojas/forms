@@ -1,41 +1,50 @@
 # Easter Bunny Photo Order Form - Help Guide
 ## Purpose
-The Easter Bunny Photo Order Form is designed to collect information for a photography session, specifically the Easter Bunny photo shoot. Please fill out this form carefully to ensure that all necessary details are provided.
+The Easter Bunny Photo Order Form is for parents and guardians who had photos taken with the Easter Bunny at a seasonal photo event and want to order prints, choose finishing options, and arrange pickup or delivery. It collects your contact details, the date and time of your photo session, the package you selected, print sizes and quantities, and your payment and signature choices. This lets our studio process your order accurately and have it ready when you expect it.
 
 ## How To Complete This Form
-1. Fill in the required fields with accurate and complete information.
-2. Review each field carefully to ensure that it is filled out correctly.
-3. If you have any questions or concerns, please contact us.
+Start with the adult's name and email so we can confirm the order, then enter the date and time of your photo session. Choose the package you ordered and, if it isn't listed, describe it under "Other Package." Select your print size, orientation, and any finishing options, then enter the quantity of prints you want. Pick a delivery or pickup date and time if you have a preference, add special instructions, then choose your payment method. Read and accept the payment and photo terms by selecting "I Agree," and type your full name in the signature fields to confirm the order before submitting. Required fields are marked in the form.
 
 ## Field-by-Field Explanation
 
-* **First Name**: Enter your first name as it appears on your official documents.
-* **Email**: Enter your email address where you can be reached.
-* **Date of the photo shoot**: Enter the date of the photography session.
-* **Time of the photo shoot**: Enter the time of the photography session.
-* **Photo description**: Enter a brief description of the photo shoot.
-* **Photo Order Number**: Enter your photo order number (if you have one).
-* **Contact First Name**: Enter your first name as it appears on your official documents.
-* **Contact Last Name**: Enter your last name as it appears on your official documents.
-* **Contact Email**: Enter your email address where you can be reached.
-* **Contact Phone**: Enter your phone number where you can be reached.
-* **Photo Location**: Enter the location of the photography session.
-* **Photo Order Notes**: Enter any additional notes or instructions for the photo shoot.
-* **Photo Order Type**: Select the type of photo shoot you are interested in (Easter Egg Hunt, Easter Eggstravagant, or Easter Eggstravagant Deluxe).
-* **Other (please specify)**: Enter a custom photo shoot type if not listed (optional).
-* **Number of prints**: Enter the number of prints you would like to order.
-* **Photo size**: Select the size of the photo you would like (8x10, 11x14, 16x20, 20x24, or Other).
-* **Photo orientation**: Select the orientation of the photo you would like (Portrait, Landscape, or Square).
-* **Photo finish**: Select the finish of the photo you would like (Color, B/W, or Sepia).
-* **Photo print quality**: Select the quality of the photo print you would like (Gloss, Matte, or Standard).
-* **Quantity of prints**: Enter the number of prints you would like to order.
-* **Desired delivery date**: Enter the date you would like to receive your photos.
-* **Desired delivery time**: Enter the time you would like to receive your photos.
-* **Special Instructions**: Enter any special instructions or requests for the photo shoot.
-* **Photo signature**: Enter your signature.
-* **Payment Method**: Select the payment method you would like to use (Credit Card, PayPal, or Bank Transfer).
-* **Payment Terms and Conditions**: Read and agree to our payment terms and conditions.
-* **Payment Signature**: Enter your signature indicating agreement to payment terms and conditions.
-* **Payment Note**: Enter any notes or comments about your payment.
-* **Photo Terms and Conditions**: Read and agree to our photo terms and conditions.
-* **Photo Signature**: Enter your signature indicating agreement to photo terms and conditions.
+* **First Name**: Your first name, so we can match the order to your account. (required)
+* **Email Address**: The email where we'll send your order confirmation and tracking updates. (required)
+* **Date of the Photo Shoot**: The date you attended the photo session. (required)
+* **Time of the Photo Shoot**: Your scheduled photo session time, if you know it. (required)
+* **Photo Description**: Briefly describe the photos you'd like, such as the pose or who is in them. (optional)
+* **Photo Order Number**: Your order number from the event, if you already have one. (optional)
+* **Contact First Name**: The first name of the adult placing this order. (required)
+* **Contact Last Name**: The last name of the adult placing this order. (required)
+* **Contact Email**: The best email to reach you about this order. (required)
+* **Contact Phone**: A phone number for order updates. (required)
+* **Photo Location**: Where the photos were taken, if it differs from our studio. (optional)
+* **Photo Order Type**: Select the package you ordered — Easter Egg Hunt, Easter Eggstravagant, or Easter Eggstravagant Deluxe. (required)
+* **Other Package (Please Specify)**: Describe your package if it wasn't listed. (optional)
+* **Photo Size**: Choose your preferred print size, such as 8x10 or 11x14. (required)
+* **Photo Orientation**: Choose portrait, landscape, or square. (required)
+* **Photo Finish**: Choose color, black-and-white, or sepia. (optional)
+* **Photo Print Quality**: Choose gloss, matte, or standard. (optional)
+* **Quantity of Prints**: Enter how many copies of each photo you'd like. (required)
+* **Desired Delivery Date**: The date you'd like to receive your prints. (optional)
+* **Desired Delivery Time**: Your preferred pickup or delivery time. (optional)
+* **Special Instructions**: Add cropping, framing, retouching, or other requests. (optional)
+* **Signature**: Type your full name to authorize this order. (optional)
+* **Payment Method**: Choose credit card, PayPal, or bank transfer. (required)
+* **I Agree to the Payment Terms and Conditions**: Select "I Agree" to accept the payment terms, including deposits and the cancellation policy. (required)
+* **Payment Signature**: Type your full name to confirm your payment commitment. (required)
+* **Payment Note**: Add any billing notes, such as questions about a charge. (optional)
+* **I Agree to the Photo Terms and Conditions**: Select "I Agree" to accept the photo licensing and usage terms. (required)
+* **Photo Order Signature**: Type your full name to confirm the photo order. (required)
+
+## Before publishing
+* Publish the exact prices for each package (Easter Egg Hunt, Easter Eggstravagant, Easter Eggstravagant Deluxe) and each print size so the choices on this form match what customers are charged; the form should not imply prices that aren't listed.
+* Clearly state the photo terms customers are agreeing to — printing rights, use of photos in marketing, and any model or likeness release — and make sure the consent language is visible before they select "I Agree."
+* The form collects children's event participation and a photo description; treat it as sensitive personal data, keep it for only as long as needed to fulfill the order, and never share photos or likenesses for marketing without explicit separate consent.
+* Payment details should be collected through your secure payment processor; this form only records the method and billing commitment, so don't ask for full card numbers or security codes in the form.
+* Delivery and pickup dates are customer preferences — confirm actual availability and lead time when you confirm the order rather than guaranteeing a date the form requested.
+
+## Tips
+* Fill in the contact email carefully — your confirmation and any questions about your prints go there.
+* If you don't remember the package name, describe what you ordered and our team will match it for you.
+* Enter your desired delivery date even if it's an estimate; it helps us plan printing and pickup.
+* Double-check the quantity of prints before signing, since signature fields confirm the final order.

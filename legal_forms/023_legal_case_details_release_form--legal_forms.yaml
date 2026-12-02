@@ -1,183 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: legal_case_details_release_form
+    title: Legal Case Details Release Form
     pages:
     - id: 1
       name: case_number
       label: Case Number
-      hint: null
+      hint: Enter the case number as it appears on your case file or court documents, if available.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: case_title
       label: Case Title
-      hint: null
+      hint: Enter a short title that identifies the case, such as the parties or matter name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: case_description
       label: Case Description
-      hint: null
+      hint: Briefly describe the case so the details being released can be clearly identified.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: case_date_start
       label: Case Start Date
-      hint: null
+      hint: Select the date the case began.
       type: date
       options: []
       required: false
     - id: 5
       name: case_date_end
       label: Case End Date
-      hint: null
+      hint: Select the date the case ended or is expected to end, if known.
       type: date
       options: []
       required: false
     - id: 6
       name: case_status
       label: Case Status
-      hint: null
+      hint: Select the current status of the case.
       type: select_one
       options:
       - Active
       - Closed
       - Pending
-      required: false
+      required: true
     - id: 7
       name: case_location
       label: Case Location
-      hint: null
+      hint: Enter the court, office, or jurisdiction where the case is being handled.
       type: text
       options: []
       required: false
     - id: 8
-      name: third_party_name
-      label: Third Party Name
-      hint: null
+      name: case_type
+      label: Case Type
+      hint: Optional. Enter the type of case, such as civil, family, or criminal.
       type: text
       options: []
       required: false
     - id: 9
-      name: third_party_email
-      label: Third Party Email
-      hint: null
-      type: email
+      name: case_note
+      label: Case Note
+      hint: Optional. Add any note needed to identify the records covered by this release.
+      type: text
       options: []
       required: false
     - id: 10
+      name: third_party_name
+      label: Third Party Name
+      hint: Enter the full name of the person or organization authorized to receive the case details.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: third_party_email
+      label: Third Party Email
+      hint: Enter the email address to which the case details should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 12
       name: third_party_phone
       label: Third Party Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: case_note
-      label: Case Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: authorized_person
-      label: Authorized Person
-      hint: null
+      hint: Optional. Enter a contact phone number for the authorized recipient.
       type: text
       options: []
       required: false
     - id: 13
-      name: authorized_role
-      label: Authorized Role
-      hint: null
+      name: third_party_address
+      label: Third Party Address
+      hint: Optional. Enter the mailing address of the authorized recipient if records will be sent by mail.
       type: text
       options: []
       required: false
     - id: 14
+      name: authorized_person
+      label: Authorized Person
+      hint: Enter the full legal name of the person granting permission to release the case details.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: authorized_role
+      label: Authorized Role
+      hint: Enter your relationship to the case, such as party, client, or legal representative.
+      type: text
+      options: []
+      required: true
+    - id: 16
       name: authorization_date
       label: Authorization Date
-      hint: null
+      hint: Select the date this release authorization is being signed.
       type: date
       options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 17
       name: authorization_expiration_date
       label: Authorization Expiration Date
-      hint: null
+      hint: Select the date on which this release authorization expires, if a limited period applies.
       type: date
-      options: []
-      required: false
-    - id: 16
-      name: authorization_released_to
-      label: Authorization Released To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: case_type
-      label: Case Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: case_number
-      label: Sub Case Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: case_id
-      label: Case ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: third_party_address
-      label: Third Party Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: third_party_phone_extension
-      label: Third Party Phone Extension
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: third_party_email_domain
-      label: Third Party Email Domain
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: third_party_fax
-      label: Third Party Fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: third_party_license
-      label: Third Party License
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: third_party_vat
-      label: Third Party Vat
-      hint: null
-      type: text
       options: []
       required: false

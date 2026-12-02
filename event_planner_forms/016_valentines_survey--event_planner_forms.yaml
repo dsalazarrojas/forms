@@ -1,68 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: valentines_survey
+    title: "Valentine's Day Preferences Survey"
     pages:
     - id: 1
       name: user_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Your first name as you'd like it to appear on your name tag and Valentine's card.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where we'll send your invitation and any digital Valentine surprise.
       type: email
       options: []
       required: true
     - id: 3
       name: favorite_color
-      label: favorite_color
-      hint: null
+      label: Favorite Color
+      hint: We use guest favorites when choosing decorations, treats, and gift wrap.
       type: select_one
       options:
-      - red
-      - blue
-      - green
-      - yellow
+      - Red
+      - Pink
+      - Purple
+      - Blue
+      - Green
+      - Yellow
       required: true
     - id: 4
       name: birthday
-      label: birthday
-      hint: null
+      label: Birthday
+      hint: Optional - only so we can celebrate you on your day too. Leave blank if you'd rather not share it.
       type: date
       options: []
       required: false
     - id: 5
       name: favorite_day
-      label: favorite_day
-      hint: null
+      label: Favorite Holidays
+      hint: Choose every holiday you love celebrating - it helps us plan themes you'll enjoy.
       type: select_multiple
       options:
-      - valentines
-      - christmas
-      - halloween
+      - Valentine's Day
+      - Christmas
+      - Halloween
+      - New Year's Eve
       required: true
     - id: 6
       name: favorite_time
-      label: favorite_time
-      hint: null
+      label: Preferred Celebration Time
+      hint: If we host a Valentine's gathering, what start time suits you best?
       type: time
       options: []
       required: false
     - id: 7
       name: valentine_message
-      label: message
-      hint: null
-      type: note
+      label: Your Valentine Message
+      hint: Write a short note of love or friendship. With your okay, we'll feature it on the event message wall.
+      type: text
       options: []
       required: true
     - id: 8
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional - only if you'd like a call or text about event details.
       type: text
       options: []
       required: false

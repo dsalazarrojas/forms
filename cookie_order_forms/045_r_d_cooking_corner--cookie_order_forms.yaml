@@ -1,79 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: R_and_D_Cooking_Corner
+    title: 'R&D Cooking Corner Cookie Order Form'
     pages:
     - id: 1
       name: r_and_d_cooking_corner_first_page
-      label: First page
-      hint: null
+      label: Dozens of Cookies
+      hint: How many dozen cookies would you like? Enter a whole number, for example 2 for two dozen.
       type: number
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
-      label: Category
-      hint: null
+      label: Cookie Flavors
+      hint: Choose all the flavors you would like. If you want something not listed, mention it in the Notes field.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Chocolate Chip
+      - Oatmeal Raisin
+      - Sugar
+      - Peanut Butter
+      - Snickerdoodle
+      - Double Chocolate
+      required: true
     - id: 3
       name: first_name
-      label: First name
-      hint: null
+      label: First Name
+      hint: Your first name so we know who placed the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Your last name so we can match your order at pickup.
       type: text
       options: []
       required: false
     - id: 5
       name: email
       label: Email
-      hint: null
+      hint: We send your order confirmation and pickup details to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
       label: Phone
-      hint: null
+      hint: Optional. A phone number lets us reach you quickly if we have questions about your order.
       type: text
       options: []
       required: false
     - id: 7
       name: date
-      label: Date
-      hint: null
+      label: Pickup Date
+      hint: The day you would like to receive your cookies.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: time
-      label: Time
-      hint: null
+      label: Preferred Time
+      hint: Your preferred pickup or delivery time. We will confirm availability by email.
       type: time
       options: []
       required: false
     - id: 9
       name: note
-      label: Note
-      hint: null
+      label: Notes
+      hint: Allergies, gift messages, or anything else we should know about your order.
       type: note
       options: []
       required: false
     - id: 10
       name: cookie_orders
-      label: Cookie Orders
-      hint: null
+      label: Pickup or Delivery
+      hint: Choose whether you will pick up your order or would like it delivered.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Pickup
+      - Delivery
+      required: true

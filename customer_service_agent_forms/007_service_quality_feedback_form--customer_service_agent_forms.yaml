@@ -1,106 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: service_quality_feedback_form
+    title: Support Interaction Quality Feedback
     pages:
     - id: 1
       name: introduction
-      label: service_quality_feedback_form
-      hint: null
+      label: About This Survey
+      hint: Your answers go to the support quality team and are used to coach and recognize agents - not to dismiss cases you still need fixed.
       type: note
       options: []
       required: false
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: ticket_reference
+      label: Ticket Or Case Number
+      hint: If you have it, the case number from your confirmation email points us to the exact conversation.
       type: text
       options: []
       required: false
     - id: 3
-      name: feedback
-      label: What was the problem?
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: contact_method
+      label: How You Contacted Us
+      hint: The channel you used to reach support for this issue.
+      type: select_one
+      options:
+      - Phone
+      - Email
+      - Live chat
+      - Contact form
+      - Social media
+      required: true
     - id: 4
-      name: feedback_description
-      label: Describe the issue
-      hint: null
+      name: agent_name
+      label: Agent You Worked With
+      hint: If you remember the agent's name, include it so credit or context lands with the right person.
       type: text
       options: []
       required: false
     - id: 5
-      name: resolution
-      label: How was the issue resolved?
-      hint: null
+      name: issue_summary
+      label: What Was The Issue
+      hint: In one or two sentences, what problem did you bring to support?
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: resolution_description
-      label: Describe how the issue was resolved
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: contact_method
-      label: How did you contact us?
-      hint: null
+      name: resolution_status
+      label: Was It Resolved
+      hint: Where did things stand when the interaction ended?
       type: select_one
       options:
-      - Contact Form
-      - Email
-      - Phone
+      - Fully resolved
+      - Partially resolved
+      - Not resolved
+      - Still waiting for a reply
+      required: true
+    - id: 7
+      name: resolution_description
+      label: How It Was Resolved
+      hint: Briefly describe the outcome if your issue was resolved or partially resolved.
+      type: text
+      options: []
       required: false
     - id: 8
       name: rating
-      label: Overall rating
-      hint: null
+      label: Overall Satisfaction 1 To 5
+      hint: Rate the whole interaction, where 1 means very dissatisfied and 5 means very satisfied.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: comment
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Anything the questions above did not capture - what impressed you or what fell short.
       type: text
       options: []
       required: false
     - id: 10
       name: contact_name
-      label: Name
-      hint: null
+      label: Your Name
+      hint: Optional - needed only if you would like us to follow up with you.
       type: text
       options: []
       required: false
     - id: 11
       name: contact_email
-      label: Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: contact_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_other
-      label: Other contact info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: submit
-      label: Submit
-      hint: null
-      type: text
+      label: Email Address
+      hint: Only if you would like a supervisor to follow up on this interaction.
+      type: email
       options: []
       required: false

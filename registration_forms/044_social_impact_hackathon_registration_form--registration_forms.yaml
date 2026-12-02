@@ -4,44 +4,104 @@ inputSchema:
     title: Social Impact Hackathon Registration Form
     pages:
     - id: 1
-      name: social_impact_hackathon_registration_form
-      label: Registration Information
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your given name.
       type: text
       options: []
       required: true
     - id: 2
-      name: social_impact_hackathon_registration_form
-      label: Name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your family name.
       type: text
       options: []
       required: true
     - id: 3
-      name: social_impact_hackathon_registration_form
-      label: Surname
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: social_impact_hackathon_registration_form
+      name: email
       label: Email
-      hint: null
+      hint: We'll send registration confirmation and event updates to this address.
       type: email
       options: []
       required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: A number where organizers can reach you if plans change during the event.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: social_impact_hackathon_registration_form
-      label: Phone
-      hint: null
+      name: team_name
+      label: Team Name
+      hint: Optional — enter your team's name, or leave blank to register individually and join a team at the event.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: social_impact_hackathon_registration_form
-      label: Registration Information
-      hint: null
+      name: experience_level
+      label: Experience Level
+      hint: Your experience with hackathons or coding — used to plan mentoring and beginner-friendly tracks.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 7
+      name: project_idea
+      label: Project Idea
+      hint: Optional — a one-line description of the project you'd like to build. You can also decide at the event.
       type: text
       options: []
+      required: false
+    - id: 8
+      name: interest_areas
+      label: Interest Areas
+      hint: Optional — select the social impact areas that interest you most.
+      type: select_multiple
+      options:
+      - Health
+      - Education
+      - Environment
+      - Civic Tech
+      - Financial Inclusion
+      - Other
+      required: false
+    - id: 9
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Optional — let us know about dietary restrictions so we can plan the meals.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Optional — someone organizers can contact if there is an emergency during the event.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Optional — a working phone number for the emergency contact.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: code_of_conduct
+      label: Code of Conduct Agreement
+      hint: Registrations require agreeing to the event's code of conduct and anti-harassment policy.
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
       required: true
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional — anything else the organizers should know about your registration.
+      type: text
+      options: []
+      required: false

@@ -1,51 +1,37 @@
 # Legal Document Delivery Form - Help Guide
+
 ## Purpose
-This form is used to deliver legal documents to clients or other stakeholders.
+This form is used by law firms and legal departments to log the delivery of legal documents to clients, opposing parties, or other recipients. It captures who the document is going to, how and when it will be delivered, and the current delivery status so staff can track each document from dispatch through receipt. This form is an internal delivery log only; it does not create a legally binding record of service.
 
 ## How To Complete This Form
 
-1. Enter the name of the law firm (Law Firm Name)
-2. Choose the type of document being delivered (Document Type)
-3. Enter a brief description of the document (Document Description)
-4. Enter the client's name (Client Name)
-5. Enter the date of delivery (Document Date)
-6. Enter the time of delivery (Document Time)
-7. Enter the status of the document (Document Status)
-8. Enter the delivery address (Delivery Address)
-9. Enter the client's phone number (Delivery Phone)
-10. Enter the client's IP address (Client IP)
-11. (Optional) Enter a file name and file type (File Name, File Type)
-12. (Optional) Check the box if you have confirmed the client's email (Email Confirmation)
-13. Enter the client's email address (Email)
-14. (Optional) Enter a description of the file (File Description)
+1. Enter the name of the law firm sending the document (Law Firm Name).
+2. Select the type of document being delivered (Document Type).
+3. If you have one, enter the internal reference or case number (Document Reference Number).
+4. Add a brief description of the document's contents (Document Description).
+5. Enter the name of the recipient (Recipient Name).
+6. Provide the delivery address, email, and/or phone number, depending on the delivery method.
+7. Select how the document will be delivered (Delivery Method).
+8. Enter the scheduled delivery date and, if known, the time (Delivery Date, Delivery Time).
+9. Set the current delivery status (Delivery Status).
+10. Once the document is received, enter who received it (Received By) and any relevant notes (Delivery Notes).
 
 ## Field-by-Field Explanation
 
-* **Law Firm Name** (`law_firm_name`, text, required): Enter the name of your law firm.
-* **Document Type** (`document_type`, select_one, required): Choose the type of document being delivered.
-* **Document Description** (`document_description`, text, required): Enter a brief description of the document.
-* **Client Name** (`client_name`, text, required): Enter the client's name.
-* **Document Date** (`document_date`, date, required): Enter the date of delivery.
-* **Document Time** (`document_time`, time, required): Enter the time of delivery.
-* **Document Status** (`document_status`, select_one, required): Choose the status of the document (Active or Inactive).
-* **Delivery Address** (`delivery_address`, text, required): Enter the address where the document will be delivered.
-* **Delivery Phone** (`delivery_phone`, text, required): Enter the phone number of the person or organization receiving the document.
-* **Client IP** (`client_ip`, text, required): Enter the client's IP address.
-* **File Name** (`file_name`, text, optional): Enter a name for the file being delivered.
-* **File Type** (`file_type`, select_one, optional): Choose the type of file being delivered.
-* **File Size** (`file_size`, select_multiple, optional): Check the box if the file size is relevant.
-* **File Description** (`file_description`, select_multiple, optional): Check the box if a description of the file is relevant.
-* **Document Date** (`document_date`, date, optional): Enter the date of delivery (if different from the main document date).
-* **Email** (`email`, email, required): Enter the client's email address.
-* **Email Confirmation** (`email_confirmation`, select_one, optional): Check the box if you have confirmed the client's email.
-* **Email Domain** (`email_domain`, text, optional): Enter the domain of the client's email.
-* **Confirm Email** (`confirm_email`, select_one, optional): Check the box if you have confirmed the client's email.
-* **Document ID** (`document_id`, text, optional): Enter a unique identifier for the document.
-* **File Version** (`file_version`, select_multiple, optional): Check the box if you have a version of the file.
-* **Document Status** (`document_status`, select_one, optional): Choose the status of the document (Active or Inactive).
-* **Confirm Email** (`confirm_email`, select_one, optional): Check the box if you have confirmed the client's email. 
+* **Law Firm Name** (`law_firm_name`, text, required): The name of the firm sending the document.
+* **Document Type** (`document_type`, select_one, required): The category of document being delivered — Contract, Court Order, Demand Letter, Notice, Summons, or Other.
+* **Document Reference Number** (`document_id`, text, optional): An internal reference or case number that identifies the document in your matter.
+* **Document Description** (`document_description`, text, optional): A short description of what the document contains.
+* **Recipient Name** (`client_name`, text, required): The person or party the document is being delivered to.
+* **Delivery Address** (`delivery_address`, text, optional): Physical address for in-person or postal delivery. Leave blank if delivering by email.
+* **Delivery Email** (`delivery_email`, email, optional): Email address to use for electronic delivery.
+* **Delivery Phone** (`delivery_phone`, text, optional): A phone number where the courier or recipient can be reached during delivery.
+* **Delivery Method** (`delivery_method`, select_one, required): How the document will be delivered — Certified Mail, Courier, Email, Hand Delivery, or Process Server.
+* **Delivery Date** (`delivery_date`, date, required): The date the document is scheduled to be delivered.
+* **Delivery Time** (`delivery_time`, time, optional): The scheduled delivery time, if it needs to be coordinated.
+* **Delivery Status** (`document_status`, select_one, required): The current status — Pending, In Transit, Delivered, Returned, or Confirmed Received.
+* **Received By** (`received_by`, text, optional): The name of the person who signed for or accepted the document.
+* **Delivery Notes** (`delivery_notes`, text, optional): Special handling instructions, tracking numbers, or proof-of-delivery details.
 
-## Tips
-Please ensure that all fields are filled out correctly, especially those marked as required. 
-This will ensure that the legal documents are delivered correctly and on time. 
-You may need to double-check the information with your clients or other stakeholders before submitting the form.
+## Before Publishing
+This form logs deliveries for internal tracking and should not be presented as proof of service, evidence of legal delivery, or compliance with any court rule or statute. For documents that must be served in a particular jurisdiction (e.g., court filings, summonses, or notices), confirm with counsel whether formal service rules apply before relying on this log. If you store this form's data, follow your firm's policies for protecting client information — recipient names, addresses, and document descriptions are confidential legal data. Do not collect more personal data than this form already asks for, and share the delivery log only with staff who need it.

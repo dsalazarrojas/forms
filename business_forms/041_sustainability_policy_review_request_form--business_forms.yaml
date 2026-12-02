@@ -1,200 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: sustainability_policy_review_request_form
+    title: Sustainability Policy Review Request Form
     pages:
     - id: 1
       name: organization_name
       label: Organization Name
-      hint: null
+      hint: Enter the full legal name of the organization requesting the review.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: policy_type
-      label: policy_type
-      hint: null
-      type: select_one
-      options:
-      - Green Policy
-      - Sustainability Policy
-      - Carbon Policy
-      - Environmental Policy
+      name: contact_name
+      label: Contact Person
+      hint: Name of the person submitting this request and available for follow-up questions.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: document_link
-      label: Document Link
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: priority
-      label: Priority
-      hint: 1
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: deadline
-      label: Deadline
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: department
-      label: Department
-      hint: null
-      type: select_multiple
-      options:
-      - Marketing
-      - Finance
-      - Operations
-      - HR
-      required: true
-    - id: 8
-      name: document_type
-      label: Document Type
-      hint: null
-      type: select_one
-      options:
-      - Sustainability Report
-      - Policy Document
-      - Compliance Report
-      required: true
-    - id: 9
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Work email where review updates and the completed assessment will be sent.
       type: email
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 4
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Direct phone number for clarifications about the submission.
       type: text
       options: []
       required: false
+    - id: 5
+      name: department
+      label: Responsible Department
+      hint: Department that owns the policy and will implement any recommended changes.
+      type: select_one
+      options:
+      - Sustainability
+      - Operations
+      - Finance
+      - Marketing
+      - Human Resources
+      - Compliance
+      required: true
+    - id: 6
+      name: policy_type
+      label: Policy Type
+      hint: Category that best describes the policy you want reviewed.
+      type: select_one
+      options:
+      - Sustainability Policy
+      - Environmental Policy
+      - Carbon Reduction Policy
+      - Green Procurement Policy
+      required: true
+    - id: 7
+      name: document_type
+      label: Document Type
+      hint: Format of the material you are submitting for review.
+      type: select_one
+      options:
+      - Policy Document
+      - Sustainability Report
+      - Compliance Report
+      - Supporting Evidence
+      required: true
+    - id: 8
+      name: policy_status
+      label: Current Policy Status
+      hint: Where the policy sits in its lifecycle today.
+      type: select_one
+      options:
+      - Active
+      - Draft
+      - Pending Review
+      - Inactive
+      required: true
+    - id: 9
+      name: review_request_type
+      label: Review Type Requested
+      hint: What kind of review you are requesting.
+      type: select_one
+      options:
+      - Initial Review
+      - Scheduled Review and Update
+      - Revision After Feedback
+      - New Policy Request
+      required: true
+    - id: 10
+      name: priority
+      label: Priority Level
+      hint: How urgently you need the review completed.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Urgent
+      required: true
     - id: 11
-      name: priority_date
-      label: Priority Date
-      hint: null
+      name: request_date
+      label: Request Date
+      hint: Date you are submitting this request.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: deadline
+      label: Requested Completion Date
+      hint: Date by which you would like to receive the review findings.
       type: date
       options: []
       required: false
-    - id: 12
-      name: review_request_type
-      label: Review Request Type
-      hint: null
-      type: select_multiple
-      options:
-      - Review and Update
-      - New Request
-      - Revision
-      required: true
     - id: 13
-      name: review_request_reason
-      label: Review Request Reason
-      hint: null
+      name: review_focus
+      label: What Should the Review Focus On?
+      hint: Briefly describe the questions, risks, or goals the reviewers should prioritize, e.g., regulatory alignment or emissions targets.
       type: text
       options: []
       required: false
     - id: 14
-      name: document_description
-      label: Document Description
-      hint: null
-      type: note
+      name: supporting_document_link
+      label: Supporting Document Link
+      hint: Paste a shareable link to the policy file or upload location, if available.
+      type: text
       options: []
       required: false
     - id: 15
-      name: document_link_url
-      label: Document Link URL
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: policy_status
-      label: Policy Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      - Pending Review
-      required: true
-    - id: 17
-      name: request_date
-      label: Request Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_phone_2
-      label: Contact Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_phone_3
-      label: Contact Phone 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_email_2
-      label: Contact Email 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: document_date
-      label: Document Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: review_request
-      label: Review Request
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: Note
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Undecided
-      required: true
-    - id: 25
-      name: form_comments
-      label: Form Comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else the review team should know before starting.
       type: text
       options: []
       required: false

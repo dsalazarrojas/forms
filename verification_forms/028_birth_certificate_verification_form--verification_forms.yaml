@@ -6,56 +6,56 @@ inputSchema:
     - id: 1
       name: section_intro
       label: -- Birth Certificate Verification --
-      hint: null
+      hint: Use this form to request verification of a birth certificate. Gather your identification and certificate details before starting.
       type: note
       options: []
       required: false
     - id: 2
       name: intro_text
       label: Submit this form to verify a birth certificate
-      hint: Complete all required information
+      hint: Complete all required fields and have your identification ready before submitting.
       type: note
       options: []
       required: false
     - id: 3
       name: section_applicant
       label: -- Applicant Information --
-      hint: null
+      hint: Information about the person requesting the verification.
       type: note
       options: []
       required: false
     - id: 4
       name: applicant_first_name
       label: Applicant First Name
-      hint: Your first name
+      hint: Enter your first name as it appears on your identification.
       type: text
       options: []
       required: true
     - id: 5
       name: applicant_last_name
       label: Applicant Last Name
-      hint: Your last name
+      hint: Enter your last name as it appears on your identification.
       type: text
       options: []
       required: true
     - id: 6
       name: applicant_phone
       label: Applicant Phone Number
-      hint: Contact phone
+      hint: Enter a phone number where we can reach you about this request.
       type: text
       options: []
       required: true
     - id: 7
       name: applicant_email
       label: Applicant Email Address
-      hint: Contact email
+      hint: Enter your email address so we can send you the verification result.
       type: email
       options: []
       required: true
     - id: 8
       name: applicant_relationship
       label: Your Relationship to Certificate Holder
-      hint: How are you related
+      hint: Select your relationship to the person named on the certificate.
       type: select_one
       options:
       - Self
@@ -69,98 +69,98 @@ inputSchema:
     - id: 9
       name: section_certificate_info
       label: -- Certificate Information --
-      hint: null
+      hint: Details about the person named on the certificate, exactly as they appear on it.
       type: note
       options: []
       required: false
     - id: 10
       name: cert_holder_first_name
       label: Certificate Holder First Name
-      hint: Person named on certificate
+      hint: Enter the first name exactly as it appears on the certificate.
       type: text
       options: []
       required: true
     - id: 11
       name: cert_holder_middle_name
       label: Certificate Holder Middle Name
-      hint: Middle name if applicable
+      hint: Optional. Enter the middle name if it appears on the certificate.
       type: text
       options: []
       required: false
     - id: 12
       name: cert_holder_last_name
       label: Certificate Holder Last Name
-      hint: Last name on certificate
+      hint: Enter the last name exactly as it appears on the certificate.
       type: text
       options: []
       required: true
     - id: 13
       name: cert_holder_dob
       label: Date of Birth
-      hint: Birth date
+      hint: Enter the date of birth exactly as it appears on the certificate.
       type: date
       options: []
       required: true
     - id: 14
       name: mother_name
       label: Mother's Full Name
-      hint: As appears on certificate
+      hint: Enter the mother's full name exactly as it appears on the certificate.
       type: text
       options: []
       required: true
     - id: 15
       name: father_name
       label: Father's Full Name
-      hint: If on certificate
+      hint: Optional. Enter the father's full name if it is listed on the certificate.
       type: text
       options: []
       required: false
     - id: 16
       name: birth_city
       label: City of Birth
-      hint: Where child was born
+      hint: Enter the city of birth as printed on the certificate.
       type: text
       options: []
       required: true
     - id: 17
       name: birth_state
       label: State of Birth
-      hint: State where born
+      hint: Enter the state of birth as printed on the certificate.
       type: text
       options: []
       required: true
     - id: 18
       name: section_cert_details
       label: -- Certificate Details --
-      hint: null
+      hint: Details printed on the certificate itself, if you have it.
       type: note
       options: []
       required: false
     - id: 19
       name: cert_issue_date
       label: Certificate Issue Date
-      hint: When was certificate issued
+      hint: Optional. Enter the date the certificate was issued, if you have it.
       type: date
       options: []
       required: false
     - id: 20
       name: cert_number
       label: Certificate Number
-      hint: If known
+      hint: Optional. Enter the certificate number if it is shown on the document.
       type: text
       options: []
       required: false
     - id: 21
       name: cert_file_number
       label: Certificate File Number
-      hint: If known
+      hint: Optional. Enter the file number if it is shown on the document.
       type: text
       options: []
       required: false
     - id: 22
       name: cert_type
       label: Certificate Type
-      hint: What type of certificate
+      hint: Select the type of certificate you are submitting for verification.
       type: select_one
       options:
       - Original
@@ -172,14 +172,14 @@ inputSchema:
     - id: 23
       name: section_purpose
       label: -- Purpose of Verification --
-      hint: null
+      hint: Why you need the verification, so we can route the request correctly.
       type: note
       options: []
       required: false
     - id: 24
       name: verification_purpose
       label: Purpose of Verification
-      hint: Why do you need verification
+      hint: Select the main reason you need the certificate verified.
       type: select_one
       options:
       - Legal Identification
@@ -195,21 +195,21 @@ inputSchema:
     - id: 25
       name: purpose_description
       label: Detailed Purpose
-      hint: Explain the need for verification
+      hint: Describe in your own words why this verification is needed.
       type: text
       options: []
       required: true
     - id: 26
       name: section_identity_verification
       label: -- Identity Verification --
-      hint: null
+      hint: Proof of who you are, as required by our identity policy.
       type: note
       options: []
       required: false
     - id: 27
       name: id_type
       label: Type of ID Presented
-      hint: What form of ID do you have
+      hint: Select the form of identification you will present.
       type: select_one
       options:
       - Driver's License
@@ -222,35 +222,35 @@ inputSchema:
     - id: 28
       name: id_number
       label: ID Number
-      hint: Identification number
+      hint: Enter the number of the identification you will present.
       type: text
       options: []
       required: true
     - id: 29
       name: id_issue_date
       label: ID Issue Date
-      hint: When was ID issued
+      hint: Optional. Enter the date your identification was issued.
       type: date
       options: []
       required: false
     - id: 30
       name: id_expiration_date
       label: ID Expiration Date
-      hint: When does ID expire
+      hint: Optional. Enter the date your identification expires.
       type: date
       options: []
       required: false
     - id: 31
       name: section_request
       label: -- Verification Request Details --
-      hint: null
+      hint: What you want us to produce for you.
       type: note
       options: []
       required: false
     - id: 32
       name: verification_type
       label: Type of Verification Requested
-      hint: What verification do you need
+      hint: Select all the verification services you need.
       type: select_multiple
       options:
       - Verify Certificate Exists
@@ -262,7 +262,7 @@ inputSchema:
     - id: 33
       name: certified_copy_needed
       label: Certified Copy of Certificate Needed
-      hint: Do you need an official copy
+      hint: Tell us whether you need an official certified copy or verification only.
       type: select_one
       options:
       - Yes - Certified Copy
@@ -272,21 +272,21 @@ inputSchema:
     - id: 34
       name: number_of_copies
       label: Number of Copies
-      hint: How many certified copies needed
+      hint: If you selected a certified copy, enter how many copies you need.
       type: number
       options: []
       required: false
     - id: 35
       name: section_authorization
       label: -- Authorization and Consent --
-      hint: null
+      hint: You must certify the information to submit this request.
       type: note
       options: []
       required: false
     - id: 36
       name: information_accuracy
       label: I certify the information is accurate
-      hint: Confirm accuracy
+      hint: Select "I Certify" to confirm everything above is accurate. The request cannot proceed without it.
       type: select_one
       options:
       - I Certify
@@ -295,7 +295,7 @@ inputSchema:
     - id: 37
       name: legal_authorization
       label: I am legally authorized to request verification
-      hint: Confirm authorization
+      hint: Select "I Am Authorized" only if you have the legal right to request this certificate's verification.
       type: select_one
       options:
       - I Am Authorized
@@ -304,7 +304,7 @@ inputSchema:
     - id: 38
       name: signature_acknowledgment
       label: I acknowledge this request under penalty of perjury
-      hint: Confirm acknowledgment
+      hint: Select "I Acknowledge" to confirm you understand this request is made under penalty of perjury.
       type: select_one
       options:
       - I Acknowledge

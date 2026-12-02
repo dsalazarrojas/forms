@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: reading_recording_submission_form_template
+    title: Student Reading Recording Submission
     pages:
     - id: 1
       name: student_id
-      label: Student Id
-      hint: null
+      label: Student ID
+      hint: Enter the student's ID number from your class roster
       type: number
       options: []
-      required: false
+      required: true
     - id: 2
+      name: student_name
+      label: Student Name
+      hint: Enter the student's first and last name so the recording can be matched to them
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: submission_date
       label: Submission Date
-      hint: null
+      hint: Enter the date the recording was received
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: recording_link
       label: Recording Link
-      hint: null
+      hint: Paste a shareable URL pointing to the student's audio or video recording
       type: text
       options: []
-      required: false
-    - id: 4
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: rating
-      label: Rating
-      hint: null
-      type: number
+      name: student_comments
+      label: Student Comments
+      hint: Optional - anything the student said about their own reading, such as words they found hard
+      type: text
       options: []
       required: false
     - id: 6
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
+      name: rating
+      label: Reading Performance Rating
+      hint: Optional - score from 1 (needs significant support) to 5 (fluent and expressive)
+      type: number
       options: []
       required: false
     - id: 7
       name: recording_quality
       label: Recording Quality
-      hint: null
+      hint: Optional - whether the audio was clear enough to assess
       type: select_one
       options:
       - Excellent
@@ -58,8 +58,8 @@ inputSchema:
       required: false
     - id: 8
       name: submission_status
-      label: Submission Status
-      hint: null
+      label: Review Status
+      hint: Leave on Pending Review until you have listened to the recording
       type: select_one
       options:
       - Pending Review
@@ -68,9 +68,16 @@ inputSchema:
       - Completed
       required: false
     - id: 9
+      name: teacher_feedback
+      label: Teacher Feedback
+      hint: Optional - feedback intended to be shared with the student or family
+      type: text
+      options: []
+      required: false
+    - id: 10
       name: review_notes
-      label: Review Notes
-      hint: null
+      label: Internal Review Notes
+      hint: Staff-only notes such as follow-up actions or intervention ideas
       type: text
       options: []
       required: false

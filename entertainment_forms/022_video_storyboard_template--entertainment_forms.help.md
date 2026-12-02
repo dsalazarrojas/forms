@@ -1,45 +1,31 @@
-# video_storyboard_template - Help Guide
+# Video Production Storyboard Planning Template - Help Guide
+
 ## Purpose
-This form is used to create a visual representation of a video storyboard template for planning and organizing the sequence of events in a video production.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This template captures everything a production team needs to plan and approve the shot sequence for a video before anyone rolls camera. Directors, producers, and storyboard artists use it to log project basics (title, shoot date, crew call), describe each planned panel — framing, camera movement, talent, props, and audio — and route the board to the department heads who must sign off. It works equally well for a brand commercial, music video, short film, or vertical social content, and it keeps the whole board referenceable by frame number.
 
-1. Each page of the storyboard will have its own section in the form. 
-2. Fill out each page section with the required information, which may include text, dates, times, and other relevant details.
-3. Make sure to review the form carefully before submitting it.
+## Field-by-Field Guide
 
-## Field-by-Field Explanation
+* **Project or Video Title** (required): The working title this board belongs to.
+* **Target Shoot Date** (required): Day one of principal photography, so departments can work backwards on prep.
+* **Crew Call Time**: When crew arrives; **Talent Arrival Time** is usually later — keep them separate in call sheets.
+* **Production Type**: Sets expectations for pace and polish; a social ad boards differently than a short film.
+* **Director Name** (required) and **Producer Email** (required): Who approves panels and who circulates the board.
+* **Shot Types Used Across the Board**: Check every framing you draw so the DP can plan lens coverage.
+* **Number of Panels** (required): One panel equals one shot setup; update as frames are added or cut.
+* **Target Final Runtime**: Rough cut length in seconds — useful when trimming panels to hit a 30-second spot.
+* **How to Fill In This Board**: Read this note before entering per-panel details; always cite frame numbers.
+* **Scene and Location Summary** (required) and **Location Type**: Where the sequence happens and what kind of space it is.
+* **Camera Movement**, **Delivery Aspect Ratio**, and **Transition Out**: Craft choices that affect lighting, rigging, and how art builds the frame. Decide 9:16 vs 16:9 early — it changes composition for every panel.
+* **Board Status** (required): Pending Review, Needs Revision, or Approved for Shooting. Only "Approved" boards go to set.
+* **On-Camera Talent Featured** and **Key Line of Dialogue**: Who appears and the one line that must land.
+* **Props Featured in Frame**: Everything art must source; flag animals or vehicles early, they need extra lead time.
+* **Audio Elements Planned** (required) and dialogue line: So sound knows what must be captured live versus added in post.
+* **Departments That Must Review** (required): Each checked head signs off before the board locks.
+* **Special Equipment or Rig**: Anything beyond the standard kit these shots require.
+* **Action Description** (required): One or two sentences describing what happens on screen in the key panels.
+* **Safety Flags** (required): Stunts, weapon props, minors, or fire/smoke all trigger an additional safety review before the shoot day.
 
-* **Video 1** (`video_storyboard_template_page_4`, select_one, required): Select the first video to be included in the storyboard.
-* **Video 2** (`video_storyboard_template_page_5`, text, required): Enter the description of the second video.
-* **Video 3** (`video_storyboard_template_page_6`, select_multiple, required): Select the videos to be included in the storyboard.
-* **Date** (`video_storyboard_template_page_2`, date, required): Enter the date of the event or deadline.
-* **Time** (`video_storyboard_template_page_9`, time, required): Enter the time of the event or deadline.
-* **Notes** (`video_storyboard_template_page_9`, note, required): Enter any additional notes or details about the event or deadline.
-* **Option 1** (`video_storyboard_template_page_14`, select_one, required): Select the first option.
-* **Option 2** (`video_storyboard_template_page_17`, select_multiple, required): Select the second option.
-* **Option 3** (`video_storyboard_template_page_21`, select_multiple, required): Select the third option.
-* **Option 4** (`video_storyboard_template_page_24`, select_one, required): Select the fourth option.
-* **Option 5** (`video_storyboard_template_page_25`, select_multiple, required): Select the fifth option.
-* **Video Storyboard Template Page 1** (`video_storyboard_template_page_1`, text, not required): Enter the description of the first page.
-* **Video Storyboard Template Page 2** (`video_storyboard_template_page_2`, date, not required): Enter the date of the page.
-* **Video Storyboard Template Page 3** (`video_storyboard_template_page_3`, time, not required): Enter the time of the page.
-* **Video Storyboard Template Page 7** (`video_storyboard_template_page_7`, number, not required): Enter the number of the page.
-* **Video Storyboard Template Page 8** (`video_storyboard_template_page_8`, number, not required): Enter the number of the page.
-* **Video Storyboard Template Page 10** (`video_storyboard_template_page_10`, email, not required): Enter the email of the page.
-* **Video Storyboard Template Page 11** (`video_storyboard_template_page_11`, text, not required): Enter the description of the page.
-* **Video Storyboard Template Page 12** (`video_storyboard_template_page_12`, select_one, not required): Select the option of the page.
-* **Video Storyboard Template Page 13** (`video_storyboard_template_page_13`, select_one, not required): Select the option of the page.
-* **Video Storyboard Template Page 14** (`video_storyboard_template_page_14`, select_one, not required): Select the option of the page.
-* **Video Storyboard Template Page 15** (`video_storyboard_template_page_15`, select_multiple, not required): Select the options of the page.
-* **Video Storyboard Template Page 16** (`video_storyboard_template_page_16`, select_multiple, not required): Select the options of the page.
-* **Video Storyboard Template Page 17** (`video_storyboard_template_page_17`, select_multiple, required): Select the options of the page.
-* **Video Storyboard Template Page 18** (`video_storyboard_template_page_18`, text, not required): Enter the description of the page.
-* **Video Storyboard Template Page 19** (`video_storyboard_template_page_19`, time, required): Enter the time of the page.
-* **Video Storyboard Template Page 20** (`video_storyboard_template_page_20`, select_one, not required): Select the option of the page.
-* **Video Storyboard Template Page 21** (`video_storyboard_template_page_21`, select_multiple, required): Select the options of the page.
-* **Video Storyboard Template Page 22** (`video_storyboard_template_page_22`, text, not required): Enter the description of the page.
-* **Video Storyboard Template Page 23** (`video_storyboard_template_page_23`, text, required): Enter the description of the page.
-* **Video Storyboard Template Page 24** (`video_storyboard_template_page_24`, select_one, not required): Select the option of the page.
-* **Video Storyboard Template Page 25** (`video_storyboard_template_page_25`, select_multiple, required): Select the options of the page.
+## Before Publishing
+
+Circulate the board to every department checked under review sign-offs before marking it Approved — a locked board that skips VFX or stunts will resurface as a costly reshoot. Attach the actual drawings or frames as files alongside this record; the form references panels by number but does not store images. If the board uses a music bed, confirm the track is licensed for your distribution channels before the shoot locks picture to it. For any flagged safety item, book the relevant coordinator (stunt, armorer, or pyro) before finalizing the shoot date rather than after. Finally, re-check the aspect ratio choice against where the video will actually run — cutting a 16:9 board down to 9:16 later crops out most of your compositions.

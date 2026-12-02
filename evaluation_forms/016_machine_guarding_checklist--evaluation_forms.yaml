@@ -15,204 +15,225 @@ inputSchema:
     title: Machine Guarding Checklist
     pages:
     - id: 1
-      name: machine_guarding_checklist_form
-      label: machine_guarding_checklist
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the full name of the person performing the inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: electrical_components
-      label: electrical_components
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      required: false
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection was completed.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: installation_standards
-      label: installation_standards
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      name: machine_identification
+      label: Machine or Equipment ID
+      hint: Enter the machine number, asset tag, or other identifier for the equipment being checked.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: machine_control_systems
-      label: machine_control_systems
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
+      name: department_location
+      label: Department or Location
+      hint: Indicate the department, floor, or work area where the machine is located.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: lockout_tagout_systems
-      label: lockout_tagout_systems
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
+      name: machine_type_model
+      label: Machine Type or Model
+      hint: Enter the make, model, or a brief description of the machine.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: guard_systems
-      label: guard_systems
-      hint: null
-      type: select_multiple
+      name: point_of_operation_guard
+      label: Is the point of operation guarded?
+      hint: The point where work is performed (cutting, stamping, shearing) must be protected.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 7
-      name: guard_components
-      label: guard_components
-      hint: null
-      type: select_multiple
+      name: power_transmission_guard
+      label: Are power transmission parts guarded?
+      hint: Check that belts, pulleys, chains, gears, and shafts are enclosed or guarded.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 8
-      name: guard_systems_design
-      label: guard_systems_design
-      hint: null
-      type: select_multiple
+      name: moving_parts_guard
+      label: Are other moving parts and pinch points guarded?
+      hint: Confirm that rotating shafts, spindles, and nip points are guarded to prevent clothing or limbs from being caught.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 9
-      name: safety_interlocks
-      label: safety_interlocks
-      hint: null
-      type: select_multiple
+      name: guard_secure
+      label: Are guards securely fastened?
+      hint: Guards should be firmly attached and removable only with a tool.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 10
-      name: safety_signs
-      label: safety_signs
-      hint: null
-      type: select_multiple
+      name: guard_prevents_reach
+      label: Do guards prevent reaching into the danger zone?
+      hint: Verify that openings and distances prevent fingers or limbs from reaching moving parts.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 11
-      name: electrical_components
-      label: electrical_components_1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: interlocks_functional
+      label: Are safety interlocks present and working?
+      hint: Power-operated guards should shut off the machine when opened.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 12
-      name: electrical_components_2
-      label: electrical_components_2
-      hint: null
+      name: machine_stops_on_guard_removal
+      label: Does the machine stop if a guard is removed or opened?
+      hint: Test that the interlock cuts power when the guard is displaced.
       type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 13
-      name: installation_standards
-      label: installation_standards_1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: electrical_enclosed_grounded
+      label: Are electrical components enclosed and grounded?
+      hint: Control panels, junction boxes, and wiring should be properly enclosed and grounded.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 14
-      name: lockout_tagout_systems
-      label: lockout_tagout_systems_1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: wiring_condition
+      label: Is wiring in good condition?
+      hint: Look for frayed, exposed, or damaged conductors and loose connections.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 15
-      name: machine_guarding_checklist
-      label: machine_guarding_checklist_1
-      hint: null
+      name: e_stop_accessible
+      label: Is the emergency stop clearly marked and accessible?
+      hint: E-stop buttons should be unobstructed and reachable from the normal operating position.
       type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 16
-      name: guard_systems
-      label: guard_systems_1
-      hint: null
+      name: loto_procedures_posted
+      label: Are lockout/tagout procedures posted?
+      hint: Energy-control procedures for the machine should be available near the equipment.
       type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 17
-      name: guard_components
-      label: guard_components_1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: energy_isolation_points
+      label: Does the machine have lockable energy-isolation points?
+      hint: Verify there are lockable disconnects for electrical, pneumatic, hydraulic, or mechanical energy.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 18
-      name: guard_systems_design
-      label: guard_systems_design_1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: hazard_signs_visible
+      label: Are hazard and warning signs visible and legible?
+      hint: Check that guard, pinch-point, and electrical hazard signs are present and readable.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 19
-      name: safety_interlocks
-      label: safety_interlocks_1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: ppe_signage
+      label: Is required PPE signage displayed?
+      hint: Confirm that signs indicating required personal protective equipment are posted where needed.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 20
-      name: safety_signs
-      label: safety_signs_1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: area_housekeeping
+      label: Is the area around the machine clean and unobstructed?
+      hint: The work area should be free of clutter, spills, and material that blocks access or egress.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 21
-      name: electrical_components
-      label: electrical_components_2
-      hint: null
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: Describe any deficiencies found and the actions needed to correct them.
       type: text
       options: []
       required: false
     - id: 22
-      name: installation_standards
-      label: installation_standards_2
-      hint: null
+      name: responsible_person
+      label: Person Responsible for Corrections
+      hint: Enter the name or role responsible for completing the corrective actions.
       type: text
       options: []
       required: false
     - id: 23
-      name: lockout_tagout_systems
-      label: lockout_tagout_systems_2
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Set a target date to verify that the corrective actions have been completed.
+      type: date
       options: []
       required: false
     - id: 24
-      name: machine_guarding_checklist
-      label: machine_guarding_checklist_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_status
+      label: Overall Inspection Status
+      hint: Select the overall result of this inspection.
+      type: select_one
+      options:
+      - Compliant
+      - Non-compliant
+      - Needs follow-up
+      required: true
     - id: 25
-      name: guard_systems
-      label: guard_systems_2
-      hint: null
+      name: inspector_notes
+      label: Inspector Notes or Signature
+      hint: Add any additional observations, or record the inspector's sign-off.
       type: text
       options: []
       required: false

@@ -1,77 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: culinary_competition_participation_consent_form
+    title: Culinary Competition Participation Consent Form
     pages:
     - id: 1
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: participant_full_name
+      label: Participant Full Name
+      hint: Your legal name for score sheets and the signed consent record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - Consent to participate in the culinary competition
-      - Decline
-      required: false
-    - id: 4
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: participant_email
-      label: Participant Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Where your confirmation, schedule, and any rule changes are sent.
       type: email
       options: []
-      required: false
-    - id: 6
-      name: participant_phone
-      label: Participant Phone
-      hint: null
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Used on competition day for schedule changes and stall assignments.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 4
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: A person reachable during the event who is not competing themselves.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: The number first aid staff will call in an emergency.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: cooking_experience_level
+      label: Cooking Experience Level
+      hint: Used to assign competition stations fairly.
+      type: select_one
+      options:
+      - Home Cook
+      - Culinary Student
+      - Professional Chef or Cook
+      required: true
+    - id: 7
+      name: dish_or_category
+      label: Dish or Category You Will Prepare
+      hint: Optional. Your planned entry if you have decided; you can update it at check-in.
       type: text
       options: []
       required: false
     - id: 8
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
+      name: food_allergies_or_restrictions
+      label: Food Allergies or Dietary Restrictions
+      hint: Optional. Shared only with catering and first aid staff for tasting-station planning. The event cannot guarantee an allergen-free environment.
       type: text
       options: []
       required: false
     - id: 9
-      name: competition_name
-      label: Competition Name
-      hint: null
+      name: competition_session_date
+      label: Competition Session Date
+      hint: Which of the published session dates you are attending.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: participation_consent
+      label: Participation Consent
+      hint: Your explicit decision about participating with the event's stated kitchen risks, including burns, cuts, and slippery floors.
+      type: select_one
+      options:
+      - I consent to participate and accept the stated kitchen risks
+      - I do not consent (I cannot compete)
+      required: true
+    - id: 11
+      name: media_consent
+      label: Media Consent
+      hint: Whether your image may be photographed, filmed, and used in event coverage. Either answer lets you compete.
+      type: select_one
+      options:
+      - Yes, my image may be photographed and filmed for event coverage
+      - No, please avoid filming me where practical
+      required: true
+    - id: 12
+      name: waiver_acknowledgment
+      label: Waiver Acknowledgment
+      hint: Confirm that you have read the event waiver linked on this page.
+      type: select_one
+      options:
+      - I have read the event waiver and agree to its terms
+      required: true
+    - id: 13
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Required when the participant is under 18. The guardian also signs the paper waiver at check-in.
       type: text
       options: []
       required: false
-    - id: 10
-      name: competition_date
-      label: Competition Date
-      hint: null
-      type: date
-      options: []
+    - id: 14
+      name: guardian_consent
+      label: Guardian Consent
+      hint: For parents and guardians of under-18 participants only.
+      type: select_one
+      options:
+      - I am the parent or guardian and consent to this person participating, including the media choice selected above
       required: false

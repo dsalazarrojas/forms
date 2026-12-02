@@ -1,192 +1,146 @@
 inputSchema:
   type: object
   properties:
-    title: jpe_brokers_financial_needs_analysis_questionnaire
+    title: JPE Brokers Financial Needs Analysis Questionnaire
     pages:
     - id: 1
-      name: form_top_of_form
-      label: top_of_form
-      hint: null
+      name: form_intro
+      label: JPE Brokers — Financial Needs Analysis
+      hint: This questionnaire helps your JPE Brokers advisor understand your current financial situation and goals so we can recommend suitable options. It takes about 10 minutes to complete.
       type: note
       options: []
       required: false
     - id: 2
       name: name
-      label: name
-      hint: Your Name (e.g John Doe)
+      label: Full name
+      hint: Your full legal name, for example John A. Smith.
       type: text
       options: []
       required: true
     - id: 3
-      name: organization
-      label: organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: email
-      label: email
-      hint: e.g johndoe@example.com
+      label: Email address
+      hint: A valid email address, for example johndoe@example.com.
       type: email
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: phone
-      label: phone
-      hint: e.g 1 123 123 1234
+      label: Phone number
+      hint: A number where your advisor can reach you, for example 1 555 123 4567.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: financial_needs
-      label: financial_needs
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: financial_needs_other
-      label: other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: financial_needs_other_value
-      label: financial_needs_other_value
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 5
       name: date_of_birth
-      label: date_of_birth
-      hint: YYYY-MM-DD
+      label: Date of birth
+      hint: Your date of birth in YYYY-MM-DD format. Used to assess suitability of age-restricted products.
       type: date
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 6
       name: employment_status
-      label: employment_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: income
-      label: income
-      hint: null
+      label: Employment status
+      hint: Select the option that best describes your current work situation.
+      type: select_one
+      options:
+      - Employed full-time
+      - Employed part-time
+      - Self-employed
+      - Freelance or contract
+      - Unemployed
+      - Retired
+      - Student
+      required: true
+    - id: 7
+      name: annual_income
+      label: Approximate annual income
+      hint: Your approximate gross annual income before tax, in your local currency (for example 75000).
       type: number
       options: []
-      required: false
-    - id: 12
-      name: income_other
-      label: income_other
-      hint: null
+      required: true
+    - id: 8
+      name: household_size
+      label: Household size
+      hint: Total number of people in your household, including yourself.
+      type: select_one
+      options:
+      - One person
+      - Two people
+      - Three people
+      - Four people
+      - Five or more people
+      required: true
+    - id: 9
+      name: dependents
+      label: Dependents
+      hint: Number of people financially relying on you, such as children or elderly relatives.
+      type: select_one
+      options:
+      - None
+      - One
+      - Two
+      - Three
+      - Four or more
+      required: true
+    - id: 10
+      name: existing_coverage
+      label: Existing coverage and savings
+      hint: Select all that apply — the protection or savings you already have in place.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Life insurance
+      - Health insurance
+      - Retirement savings or pension
+      - Investments or savings accounts
+      - Mortgage or property loan
+      - None of these
+      required: true
+    - id: 11
+      name: financial_goals
+      label: Financial goals
+      hint: Select the goals you most want help with. You can choose more than one.
+      type: select_multiple
+      options:
+      - Retirement planning
+      - Protecting my family and income
+      - Building long-term savings
+      - Education funding
+      - Managing debt
+      - Tax planning
+      - General financial advice
+      required: true
+    - id: 12
+      name: risk_tolerance
+      label: Risk tolerance
+      hint: How comfortable are you with fluctuations in the value of your investments?
+      type: select_one
+      options:
+      - Conservative
+      - Balanced
+      - Growth
+      - Aggressive
+      - Not sure
       required: false
     - id: 13
-      name: income_other_value
-      label: income_other_value
-      hint: null
-      type: text
+      name: monthly_contribution
+      label: Monthly amount you can set aside
+      hint: Approximate amount you could regularly set aside toward financial products, for example 250.
+      type: number
       options: []
       required: false
     - id: 14
-      name: employment_income
-      label: employment_income
-      hint: null
-      type: select_multiple
-      options:
-      - Full-time
-      - Part-time
-      - Freelance
-      - Self-employed
-      - Unemployed
-      - Retired
+      name: additional_notes
+      label: Additional information
+      hint: Anything else you'd like your advisor to know, such as upcoming life changes or existing policies.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: employment_income_value
-      label: employment_income_value
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: employment_status_value
-      label: employment_status_value
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: employment_status_other
-      label: employment_status_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: income_value
-      label: income_value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: income_value_other
-      label: income_value_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: employment_income_other
-      label: employment_income_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: income_other_value
-      label: income_other_value
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: employment_income_other_value
-      label: employment_income_other_value
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: employment_income_frequency
-      label: employment_income_frequency
-      hint: null
-      type: select_multiple
+      name: accuracy_confirmation
+      label: Information confirmation
+      hint: I confirm the information provided is accurate to the best of my knowledge.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: employment_income_frequency_value
-      label: employment_income_frequency_value
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: employment_income_frequency_other
-      label: employment_income_frequency_other
-      hint: null
-      type: text
-      options: []
-      required: false
+      - I confirm
+      required: true

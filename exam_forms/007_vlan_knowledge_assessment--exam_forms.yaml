@@ -1,86 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: vlan_knowledge_assessment
+    title: VLAN Configuration Knowledge Assessment
     pages:
     - id: 1
-      name: vlan_config
-      label: vlan_config
-      hint: null
+      name: examinee_name
+      label: Your Name
+      hint: Enter your full name so your results can be recorded against your training record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: network_interfaces
-      label: network_interfaces
-      hint: null
+      name: experience_level
+      label: How Many Years of Networking Experience Do You Have?
+      hint: Count hands-on time configuring or supporting switches and routers, not just coursework.
       type: select_one
       options:
-      - interface
-      - switch
-      - router
-      required: false
+      - Less than 1 year
+      - 1 to 3 years
+      - 4 to 7 years
+      - 8 or more years
+      required: true
     - id: 3
-      name: cable_connections
-      label: cable_connections
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: vlan_id
-      label: vlan_id
-      hint: null
-      type: select_multiple
+      name: vlan_acronym
+      label: What Does the Acronym VLAN Stand For?
+      hint: Choose the one correct expansion of the term.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - Virtual Local Area Network
+      - Very Large Area Network
+      - Virtual Link Access Node
+      - Variable Length Address Network
+      required: true
+    - id: 4
+      name: primary_benefit
+      label: Which of the Following Is a Primary Benefit of Using VLANs?
+      hint: Select the statement that best describes why organizations segment networks with VLANs.
+      type: select_one
+      options:
+      - They split one physical switch into isolated logical networks
+      - They increase the maximum speed of a switch port
+      - They automatically encrypt all traffic on the network
+      - They eliminate the need for IP addressing entirely
+      required: true
     - id: 5
-      name: vlan_name
-      label: vlan_name
-      hint: null
-      type: text
-      options: []
+      name: default_vlan
+      label: Which VLAN Is the Default on Most Managed Switches?
+      hint: Think about which VLAN all switch ports belong to before any configuration is applied.
+      type: select_one
+      options:
+      - VLAN 1
+      - VLAN 100
+      - VLAN 4096
+      - There is no default VLAN
       required: false
     - id: 6
-      name: vlan_description
-      label: vlan_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: vlan_status
-      label: vlan_status
-      hint: null
+      name: trunk_purpose
+      label: What Is the Main Purpose of a Trunk Port?
+      hint: Select the role a trunk port plays between switches.
       type: select_one
       options:
-      - active
-      - inactive
-      - pending
+      - To carry traffic for multiple VLANs over a single link
+      - To connect end devices such as PCs and printers
+      - To provide redundant power to the switch
+      - To assign dynamic IP addresses to clients
+      required: false
+    - id: 7
+      name: inter_vlan_routing
+      label: How Does Traffic Move Between Two Different VLANs?
+      hint: Pick the mechanism that actually forwards packets from one VLAN to another.
+      type: select_one
+      options:
+      - Through a Layer 3 device such as a router or Layer 3 switch
+      - Automatically at Layer 2 once both VLANs are created
+      - By connecting the two VLANs with a longer cable
+      - It cannot move between VLANs under any circumstances
       required: false
     - id: 8
-      name: vlan_priority
-      label: vlan_priority
-      hint: null
-      type: number
-      options: []
+      name: untagged_frames
+      label: What Happens to Untagged Frames Arriving on a Trunk Port?
+      hint: Consider how the switch classifies frames that carry no 802.1Q tag.
+      type: select_one
+      options:
+      - They are placed in the native VLAN
+      - They are assigned to every configured VLAN at once
+      - The switch rewrites them as tagged with VLAN 4096
+      - The switch permanently disables the port
       required: false
     - id: 9
-      name: vlan_comments
-      label: vlan_comments
-      hint: null
-      type: note
+      name: segmentation_scenario
+      label: Briefly Describe How You Would Isolate Guest Wi-Fi Traffic From the Corporate Network Using VLANs
+      hint: Two to four sentences covering VLAN assignment for the guest SSID and how you would control routing between guest and corporate segments.
+      type: text
       options: []
       required: false
     - id: 10
-      name: vlan_solutions
-      label: vlan_solutions
-      hint: null
+      name: review_topics
+      label: Which Topics Would You Like to Review Further?
+      hint: Select all that apply. Your instructor uses this to plan the follow-up session.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - VLAN tagging and IEEE 802.1Q
+      - Access and trunk port configuration
+      - Voice VLANs
+      - VLAN security best practices
+      - Inter-VLAN routing
+      - None, I feel confident with all of these
       required: false

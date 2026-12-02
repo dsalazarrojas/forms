@@ -1,77 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: medical_assessment_form
+    title: General Medical History Intake
     pages:
     - id: 1
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name
       type: text
       options: []
       required: true
     - id: 2
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: allergies
-      label: Allergies
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select the patient's date of birth
+      type: date
       options: []
       required: false
+    - id: 3
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date of this intake
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: medical_conditions_other
-      label: Other Medical Conditions
-      hint: null
+      name: chief_concern
+      label: Reason for Visit
+      hint: Briefly describe the main reason for this assessment
       type: text
       options: []
       required: false
     - id: 5
-      name: current_medications
-      label: Current Medications
-      hint: null
+      name: medical_history
+      label: Past Medical History
+      hint: List past illnesses, surgeries, or hospitalizations
       type: text
       options: []
       required: false
     - id: 6
-      name: medications_history
-      label: Medication History
-      hint: null
-      type: text
-      options: []
+      name: chronic_conditions
+      label: Current Chronic Conditions
+      hint: Select any chronic conditions that apply, if known
+      type: select_multiple
+      options:
+      - Hypertension
+      - Diabetes
+      - Heart disease
+      - Asthma or lung disease
+      - None known
+      - Other — describe in notes
       required: false
     - id: 7
-      name: medical_tests
-      label: Medical Tests
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List known allergies and reactions, or write 'None known'
       type: text
       options: []
       required: false
     - id: 8
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List current medications, dosages, and how often they are taken
       type: text
       options: []
       required: false
     - id: 9
-      name: medical_history_date
-      label: Medical History Date
-      hint: null
-      type: date
+      name: recent_tests
+      label: Recent Tests or Procedures
+      hint: Note any recent tests, scans, or procedures if applicable
+      type: text
       options: []
       required: false
     - id: 10
-      name: medical_history_time
-      label: Medical History Time
-      hint: null
-      type: time
+      name: additional_concerns
+      label: Additional Concerns
+      hint: Add any other health concerns you want the provider to know
+      type: text
       options: []
       required: false
+    - id: 11
+      name: consent_ack
+      label: Information Accuracy Confirmation
+      hint: Confirm that the information provided is accurate to the best of your knowledge
+      type: select_one
+      options:
+      - I confirm the information above is accurate to the best of my knowledge
+      required: true

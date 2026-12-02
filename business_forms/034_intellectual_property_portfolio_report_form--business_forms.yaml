@@ -1,170 +1,104 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: intellectual_property_portfolio_report_form
+    title: Intellectual Property Portfolio Report Form
     pages:
     - id: 1
-      name: form_type
-      label: Form Type
-      hint: null
+      name: portfolio_name
+      label: Portfolio Name
+      hint: Internal name for this portfolio, e.g., Q1 2026 Patent Portfolio.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: portfolio_type
+      label: Portfolio Type
+      hint: Primary IP category covered by this report.
       type: select_one
       options:
       - Patent Portfolio
       - Trademark Portfolio
       - Copyright Portfolio
       - Trade Secret Portfolio
-      - Other
-      required: false
-    - id: 2
-      name: portfolio_name
-      label: Portfolio Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Mixed Portfolio
+      required: true
     - id: 3
-      name: application_date
-      label: Application Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: description
-      label: Description
-      hint: null
+      name: owner_name
+      label: Owner Name
+      hint: Legal owner or assignee of the portfolio.
       type: text
+      options: []
+      required: true
+    - id: 4
+      name: owner_contact
+      label: Owner Contact Email
+      hint: Email for the owner or primary contact.
+      type: email
       options: []
       required: false
     - id: 5
-      name: owner_name
-      label: Owner Name
-      hint: null
+      name: reporting_period
+      label: Reporting Period
+      hint: Period this report covers, e.g., Q1 2026 or FY 2025.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: owner_contact
-      label: Owner Contact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: portfolio_status
+      label: Portfolio Status
+      hint: Overall status of the portfolio at the time of this report.
+      type: select_one
+      options:
+      - Active
+      - Pending Filings
+      - Under Review
+      - Archived
+      required: true
     - id: 7
-      name: owner_relationship
-      label: Ownership Relationship
-      hint: null
+      name: items_included
+      label: Items Included in Portfolio
+      hint: Select all asset types present in this portfolio.
       type: select_multiple
       options:
-      - Owner
-      - Co-Owner
-      - Agent
+      - Issued Patents
+      - Pending Patent Applications
+      - Registered Trademarks
+      - Pending Trademark Applications
+      - Registered Copyrights
+      - Trade Secrets
       required: false
     - id: 8
-      name: owner_address
-      label: Owner Address
-      hint: null
+      name: description
+      label: Portfolio Description
+      hint: Brief summary of the portfolio's scope and business relevance.
       type: text
       options: []
       required: false
     - id: 9
-      name: portfolio_type
-      label: Portfolio Type
-      hint: null
-      type: select_one
-      options:
-      - Patent
-      - Trademark
-      - Copyright
-      - Trade Secret
+      name: total_assets
+      label: Total Number of Assets
+      hint: Approximate count of IP assets covered by this report.
+      type: number
+      options: []
       required: false
     - id: 10
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
-    - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: portfolio_items
-      label: Portfolio Items
-      hint: null
-      type: select_multiple
-      options:
-      - Patent
-      - Patent Application
-      - Patent Filing
-      - Patent Registration
-      - Patent Renewal
-      - Trademark
-      - Trademark Registration
-      - Trademark Renewal
-      - Copyright
-      - Copyright Registration
-      - Copyright Renewal
-      - Trade Secret
-      - Trade Secret Registration
-      - Trade Secret Renewal
-      required: false
-    - id: 13
       name: submitted_by
       label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - Employee
-      - Manager
-      - Other
-      required: false
-    - id: 14
-      name: submitted_date
-      label: Submitted Date
-      hint: null
+      hint: Name of the person preparing this report.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: submission_date
+      label: Submission Date
+      hint: Date this report is submitted.
       type: date
       options: []
-      required: false
-    - id: 15
-      name: reviewed_by
-      label: Reviewed By
-      hint: null
-      type: select_one
-      options:
-      - Employee
-      - Manager
-      - Other
-      required: false
-    - id: 16
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: comments_review
-      label: Comments Review
-      hint: null
+      required: true
+    - id: 12
+      name: review_notes
+      label: Review Notes
+      hint: Comments from the reviewer or next steps for the portfolio.
       type: text
       options: []
       required: false

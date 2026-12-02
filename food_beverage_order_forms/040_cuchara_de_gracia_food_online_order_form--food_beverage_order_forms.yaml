@@ -4,172 +4,91 @@ inputSchema:
     title: Cuchara De Gracia Food Online Order Form
     pages:
     - id: 1
-      name: order_form
-      label: Order Form
-      hint: null
+      name: customer_name
+      label: What is your name?
+      hint: The name to put on the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_info
-      label: Customer Info
-      hint: null
+      name: phone
+      label: What phone number should we call with order updates?
+      hint: We use this to reach you if an item is unavailable.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      name: email
+      label: What email should we send the order confirmation to?
+      hint: Your confirmation and receipt go to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: order_info
-      label: Order Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: order_items
+      label: What would you like to order?
+      hint: Select the menu categories you want, and our team will confirm the exact items with you.
+      type: select_multiple
+      options:
+      - Appetizers
+      - Main dishes
+      - Sides
+      - Desserts
+      - Drinks
+      - Combos
+      required: true
     - id: 5
-      name: order_info_1
-      label: Order Items
-      hint: null
+      name: special_instructions
+      label: Any special instructions for your order?
+      hint: Allergies, spice level, substitutions, or other requests.
       type: text
       options: []
       required: false
     - id: 6
-      name: order_info_1_items
-      label: Item 1
-      hint: null
-      type: select_multiple
+      name: fulfillment
+      label: How would you like to receive your order?
+      hint: Choose pickup or delivery.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Pickup
+      - Delivery
+      required: true
     - id: 7
-      name: order_info_1_1
-      label: Item Name
-      hint: null
+      name: delivery_address
+      label: What address should we deliver to?
+      hint: Only needed if you chose delivery.
       type: text
       options: []
       required: false
     - id: 8
-      name: order_info_1_2
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: order_info_1_3
-      label: Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: order_info_1_4
-      label: Item Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: payment_info
-      label: Payment Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: payment_info_1
-      label: Card Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: payment_info_1
-      label: Expiration
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: payment_info_2
-      label: CVV
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: delivery_info
-      label: Delivery Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: delivery_info_1
-      label: Delivery Date
-      hint: null
+      name: order_date
+      label: When would you like your order?
+      hint: Pick the date you want the order ready.
       type: date
       options: []
-      required: false
-    - id: 17
-      name: delivery_info_2
-      label: Delivery Time
-      hint: null
+      required: true
+    - id: 9
+      name: order_time
+      label: What time should your order be ready?
+      hint: Choose the pickup or delivery time.
       type: time
       options: []
-      required: false
-    - id: 18
-      name: delivery_info_3
-      label: Delivery Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: delivery_info_4
-      label: Delivery Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: delivery_info_5
-      label: Delivery Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: payment_info_3
-      label: Total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: payment_info_4
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - American Express
-      - Visa
-      - Mastercard
       required: true
-    - id: 23
-      name: payment_info_4
-      label: Payment Method
-      hint: null
-      type: select_multiple
+    - id: 10
+      name: payment_method
+      label: How will you pay?
+      hint: We never ask for card details in this form.
+      type: select_one
       options:
-      - Amex
-      - Mastercard
-      - Visa
+      - Cash
+      - Card
+      - Mobile payment
+      - Other
       required: true
+    - id: 11
+      name: payment_security_note
+      label: Payment security
+      hint: Please never enter your card number, expiration, or CVV into this form. We will arrange card payment securely by phone or through a payment link.
+      type: note
+      options: []
+      required: false

@@ -1,160 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: effective_questioning_workshop_registration
+    title: Effective Questioning Workshop Registration
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it should appear on your registration.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Email for your registration confirmation and workshop materials.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional phone number in case of last-minute workshop updates.
       type: text
       options: []
       required: false
-    - id: 2
-      name: workshop_date
-      label: Workshop Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: workshop_time
-      label: Workshop Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 4
-      name: participant_name
-      label: Participant Name
-      hint: null
+      name: organization
+      label: Organization or Company
+      hint: Company, school, or organization you represent, if any.
       type: text
       options: []
       required: false
     - id: 5
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: participant_phone
-      label: Participant Phone
-      hint: null
+      name: job_role
+      label: Job Role
+      hint: Your role or title, so we can tailor the examples.
       type: text
       options: []
       required: false
+    - id: 6
+      name: session_preference
+      label: Session Preference
+      hint: Which workshop session you would like to attend.
+      type: select_one
+      options:
+      - Morning Session
+      - Afternoon Session
+      - Either
+      required: true
     - id: 7
-      name: participant_notes
-      label: Participant Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: questioning_experience
+      label: Experience With Questioning Techniques
+      hint: How experienced you already are with structured questioning.
+      type: select_one
+      options:
+      - Beginner
+      - Some Experience
+      - Experienced
+      required: true
     - id: 8
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: learning_goals
+      label: What Do You Hope to Learn?
+      hint: Tell us the situations where you want to ask better questions.
       type: text
       options: []
       required: false
     - id: 9
-      name: payment_terms
-      label: Payment Terms
-      hint: null
+      name: dietary_needs
+      label: Dietary Requirements
+      hint: Any dietary requirements for the workshop catering.
       type: text
       options: []
       required: false
     - id: 10
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Any accessibility needs so we can arrange the venue and materials.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: participant_id
-      label: Participant ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: workshop_name
-      label: Workshop Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: workshop_start_date
-      label: Workshop Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: workshop_end_date
-      label: Workshop End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: workshop_time
-      label: Workshop Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: workshop_address
-      label: Workshop Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: workshop_notes
-      label: Workshop Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: participant_status
-      label: Participant Status
-      hint: null
+      name: payment_method
+      label: Payment Method
+      hint: How you plan to pay for the workshop.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: participant_role
-      label: Participant Role
-      hint: null
-      type: select_multiple
+      - Credit Card
+      - Invoice
+      - Company Pays
+      required: true
+    - id: 12
+      name: photo_consent
+      label: Consent to Workshop Photographs
+      hint: Whether we may photograph or record the session for future materials.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 21
-      name: participant_attendance
-      label: Participant Attendance
-      hint: null
-      type: select_multiple
+    - id: 13
+      name: terms_agreement
+      label: I Agree to the Registration Terms
+      hint: Confirm you have read and agree to the registration and cancellation terms.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 14
+      name: comments
+      label: Additional Comments
+      hint: Anything else the organizers should know.
+      type: text
+      options: []
       required: false

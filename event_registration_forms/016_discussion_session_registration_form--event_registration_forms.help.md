@@ -1,34 +1,39 @@
-# discussion_session_registration_form - Help Guide
+# Community Discussion Circle Registration Form - Help Guide
+
 ## Purpose
-The discussion session registration form is designed to collect relevant details from participants to facilitate a productive and engaging discussion session. This form should not be used for internal purposes within the organization, so please ensure you only fill it out if you have an interest in attending an external discussion session.
+This form reserves your seat in a community discussion circle - a facilitated ninety-minute conversation with about twelve neighbors on one civic topic, offered in morning, afternoon, and evening sessions. Participants use it to pick their topic, time slot, and whether to attend in person or online; organizers use the responses to assign moderators, size rooms, and balance each circle so no single perspective dominates. Seats are limited per circle, and you will receive your confirmed assignment by email.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your Participant Name in the text field provided.
-2. Enter your Participant Email address to ensure we can contact you with session details.
-3. Enter your Participant Phone number for any further communication needs.
-4. Provide a brief description of the Discussion Session Details in the text field.
-5. Add any Participant Notes that you'd like to share with the session facilitators.
-6. Select the Assigned Tool from the dropdown list that you'll be using during the session.
-7. Enter the Event Date when you expect to participate in the session.
-8. Enter your Participant Start Time when you expect to join the session.
-9. Enter your Participant End Time when you expect to leave the session.
-10. Enter the Participant Reg Date when you registered for the session.
+1. Enter your name and email so we can confirm your seat and send joining details.
+2. Choose the topic you want to dig into - one topic per circle.
+3. Pick the time slot that fits your day and choose in-person or online attendance.
+4. Optionally share one sentence on how you connect to the topic; it helps the moderator open the conversation.
+5. Read and accept the dialogue ground rules (or ask us to send them first).
+6. Note any accessibility needs or questions, then submit.
 
 ## Field-by-Field Explanation
-* **Enter Participant Name**: A text field where you can enter your name as it appears on your identification.
-* **Participant Email**: A field to enter your email address that we'll use to contact you about the session.
-* **Participant Phone**: A field to enter your phone number for any further communication needs.
-* **Discussion Session Details**: A text field where you can provide a brief description of the session you're interested in.
-* **Participant Notes**: A field to add any personal notes that you'd like to share with the facilitators.
-* **Assigned Tool**: A dropdown list to select the tool you'll be using during the session.
-* **Event Date**: A field to enter the date when you expect to participate in the session.
-* **Participant Start Time**: A field to enter the time when you expect to start participating in the session.
-* **Participant End Time**: A field to enter the time when you expect to leave the session.
-* **Participant Reg Date**: A field to enter the date when you registered for the session.
 
-## Tips
-* Please ensure that you fill out all required fields to avoid any issues during session facilitation.
-* Double-check your details before submitting the form to avoid any errors.
-* If you have any questions or concerns, feel free to reach out to us for assistance.
+* **About the Discussion Circles** (note): Format, group size, and how moderation works. Nothing to fill in here.
+* **First Name / Last Name** (text, required): For your seat card and check-in roster.
+* **Email** (email, required): Where your confirmation, link, and reminders are sent.
+* **Phone Number (optional)** (text): Short-notice changes only.
+* **Discussion Topic** (select_one, required): Housing, parks, schools, transportation, or local jobs - pick one.
+* **Time Slot** (select_one, required): Morning, afternoon, or evening ninety-minute window.
+* **How You Want to Join** (select_one, required): In person or via video call.
+* **Your Connection to This Topic (optional)** (text): One sentence of context for the moderator's opening round.
+* **Dialogue Ground Rules** (select_one, required): Confirms you accept the respectful-dialogue rules every participant follows.
+* **Accessibility Needs** (text): Accommodations for either venue or the online call.
+* **Questions for the Organizers** (text): Childcare, guests, language support, anything else.
+
+**Tips:**
+
+* Popular topics fill first - submit early and name a second-choice time slot in the questions field if your schedule is flexible.
+* Online participants get the same moderator and materials; you just need a quiet spot and a stable connection.
+* Circles are conversations, not debates - the ground-rules answer is required because every seat depends on it.
+
+## Before publishing
+* Link the actual ground-rules document where this form is hosted - the required consent question references it, and an unreachable link blocks submission.
+* Cap registrations at twelve per topic-and-slot combination and close the form when circles fill; overbooking breaks the format the form promises.
+* If offering online participation, test the video platform, captions, and link delivery before publishing - accessibility answers may depend on it.
+* Publish the moderator list and a clear recording policy: state plainly that personal stories shared in circles are not recorded, quoted, or shared outside the room without permission.
+* Have a moderation plan for heated moments and say who hosts complaints afterward - discussion events live or die on participants trusting the process.

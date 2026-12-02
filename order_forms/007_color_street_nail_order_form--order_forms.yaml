@@ -6,72 +6,72 @@ inputSchema:
     - id: 1
       name: full_name
       label: Full Name
-      hint: null
+      hint: Your first and last name, as it should appear on your order.
       type: text
       options: []
       required: true
     - id: 2
       name: email
       label: Email Address
-      hint: null
+      hint: We'll send your order confirmation and payment request to this address.
       type: email
       options: []
       required: true
     - id: 3
       name: mailing_address
       label: Mailing Address
-      hint: null
+      hint: Full street address where your nail sets should be shipped, including city, state, and ZIP code.
       type: text
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone Number
-      hint: null
+      hint: Optional — a number we can call if we need to confirm your order.
       type: text
       options: []
       required: false
     - id: 5
       name: section_order
-      label: -- Order Details --
-      hint: null
+      label: Order Details
+      hint: Tell us which nail sets you want and how many.
       type: note
       options: []
       required: false
     - id: 6
       name: sets_ordered
       label: Name of Sets Ordered
-      hint: Please list the names of the nail sets you want
+      hint: Please list the names of the nail sets you want.
       type: text
       options: []
       required: true
     - id: 7
       name: quantity_of_sets
       label: Total Number of Sets
-      hint: null
+      hint: How many sets you are ordering in all. Count each set you listed above.
       type: number
       options: []
       required: true
     - id: 8
       name: sample_request
       label: Would you like a free sample?
-      hint: null
+      hint: Choose Yes if you would like a free sample included with your order.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: section_payment
-      label: -- Payment Information --
-      hint: null
+      label: Payment Information
+      hint: Tell us how you plan to pay and how your order should be shipped.
       type: note
       options: []
       required: false
     - id: 10
       name: payment_type
       label: Payment Method
-      hint: null
+      hint: Choose how you plan to pay for this order.
       type: select_one
       options:
       - PayPal
@@ -81,16 +81,16 @@ inputSchema:
     - id: 11
       name: tax_included_consent
       label: I understand that sales tax will be added to my total
-      hint: null
+      hint: Sales tax will be added to your total at the current rate. Select I Understand to continue ordering.
       type: select_one
       options:
       - I Understand
-      - Other
+      - I Have Questions
       required: true
     - id: 12
       name: shipping_speed
       label: Shipping Speed
-      hint: null
+      hint: Choose how fast you want your order shipped. Standard is $3.00 and Priority is $8.00.
       type: select_one
       options:
       - Standard ($3.00)
@@ -99,7 +99,7 @@ inputSchema:
     - id: 13
       name: additional_notes
       label: Additional Notes
-      hint: null
+      hint: Anything else we should know about your order, such as a specific set or delivery request.
       type: text
       options: []
       required: false

@@ -1,113 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: health_app_analytics_research_consent_form
+    title: Health App Analytics Research Consent Form
     pages:
     - id: 1
       name: participant_details
-      label: Participant Details
-      hint: null
+      label: Full Name
+      hint: Your legal name, as it should appear on the signed consent record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: consent_details
-      label: Consent Details
-      hint: null
+      label: Health App and Data Covered
+      hint: Name the health app you use and list the usage data you agree to share,
+        such as step counts, sleep entries, or screen-time summaries.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: study_institution
-      label: Study Institution
-      hint: null
+      label: Study Site
+      hint: Select the type of organization running this study.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - University research team
+      - Hospital or clinic research department
+      - Commercial research organization
+      - Community health program
+      required: true
     - id: 4
       name: research_goals
-      label: Research Goals
-      hint: null
+      label: Study Purpose
+      hint: A short description of what this study examines, for example how daily
+        fitness-app habits relate to activity levels. Completed by the research
+        coordinator.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: participant_info
-      label: Participant Info
-      hint: null
+      label: Phone Number
+      hint: Optional. Used only if the research team needs to reach you about
+        appointments or study updates.
       type: text
       options: []
       required: false
     - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Used to send you a copy of your signed consent form and any study updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: date_of_participation
-      label: Date of Participation
-      hint: null
+      label: Consent Date
+      hint: The date you sign this form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: study_start_date
       label: Study Start Date
-      hint: null
+      hint: The date data collection begins. Completed by the research coordinator.
       type: date
       options: []
       required: false
     - id: 9
       name: research_coordinator
       label: Research Coordinator
-      hint: null
+      hint: The coordinator responsible for your enrollment and day-to-day questions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: contact_person
-      label: Contact Person
-      hint: null
+      label: Contact for Questions
+      hint: Who to contact with questions about the study or your rights as a
+        participant. Include a phone number or email if available.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: study_duration
-      label: Study Duration
-      hint: null
+      label: Participation Duration
+      hint: How long your participation lasts, for example 12 weeks of app data
+        collection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: study_completion_date
-      label: Study Completion Date
-      hint: null
+      label: Expected Completion Date
+      hint: When the study is expected to end, based on the current schedule.
       type: date
       options: []
       required: false
     - id: 13
       name: participant_informed_consent
-      label: Participant Informed Consent
-      hint: Please sign below to confirm you have read and understood this consent
-        form.
+      label: Voluntary Participation Agreement
+      hint: By signing below you confirm that you have read this form, had your
+        questions answered, and agree to participate voluntarily. You may withdraw
+        at any time without penalty.
       type: note
       options: []
       required: false
     - id: 14
       name: research_aims
-      label: Research Aims
-      hint: null
-      type: text
-      options: []
+      label: Results Summary Requested
+      hint: Choose whether you would like to receive a summary of the study results
+        when they are available.
+      type: select_one
+      options:
+      - Yes - email me a summary of the study results
+      - No - do not send me results
       required: false
     - id: 15
       name: study_instrument
-      label: Study Instrument
-      hint: null
+      label: Participant Signature
+      hint: Type your full legal name to sign this consent form.
       type: text
       options: []
-      required: false
+      required: true

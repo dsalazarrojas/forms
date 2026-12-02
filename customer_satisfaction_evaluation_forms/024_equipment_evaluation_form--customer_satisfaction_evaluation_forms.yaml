@@ -1,70 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_evaluation_form
+    title: Customer Equipment Satisfaction Survey
     pages:
     - id: 1
       name: item_name
-      label: Item name
-      hint: null
+      label: Equipment Name or Model
+      hint: The product name, model number, or serial as it appears on the label.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: equipment_type
-      label: Equipment type
-      hint: null
+      label: Equipment Category
+      hint: What kind of equipment it is, e.g. power tool, kitchen appliance, printer, generator.
       type: text
       options: []
       required: false
     - id: 3
       name: performance_rating
-      label: Performance rating
-      hint: null
+      label: Performance Rating (1-5)
+      hint: 1 = far below expectations, 5 = exceeds them. How well does it do its main job?
       type: number
       options: []
       required: false
     - id: 4
       name: reliability_rating
-      label: Reliability rating
-      hint: null
+      label: Reliability Rating (1-5)
+      hint: 1 = fails constantly, 5 = never let you down. Judge downtime, breakdowns, and consistency.
       type: number
       options: []
       required: false
     - id: 5
       name: value_rating
-      label: Value for money rating
-      hint: null
+      label: Value for Money Rating (1-5)
+      hint: 1 = poor value, 5 = excellent value. Consider price against what you got.
       type: number
       options: []
       required: false
     - id: 6
       name: ease_of_use
-      label: Ease of use
-      hint: null
+      label: Ease of Use Rating (1-5)
+      hint: 1 = confusing and frustrating, 5 = intuitive from day one.
       type: number
       options: []
       required: false
     - id: 7
       name: overall_rating
-      label: Overall rating
-      hint: null
+      label: Overall Rating (1-5)
+      hint: Your bottom-line score — would reflect everything above combined.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: comments
       label: Comments
-      hint: null
+      hint: What stood out, good or bad? Specific examples help us act on your ratings.
       type: text
       options: []
       required: false
     - id: 9
       name: assigned_to
-      label: Assigned to
-      hint: null
+      label: Would You Recommend This Equipment?
+      hint: Your recommendation helps other buyers and tells us where we stand.
       type: select_one
       options:
-      - Chat Jimmy
-      - Other
+      - 'Yes'
+      - Probably
+      - Not Sure
+      - 'No'
       required: false

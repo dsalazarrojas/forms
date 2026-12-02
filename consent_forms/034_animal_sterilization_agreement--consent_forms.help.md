@@ -73,14 +73,14 @@ The Animal Sterilization Agreement form is a crucial document that outlines the 
 * **I Agree to Pay the Fee**: Confirm that you agree to pay the agreed-upon fee.
 ### 32. **Liability Release**
 * **Liability Release**: Confirm that you release the clinic from liability except for negligence.
-### 33. **Do You Have Any Questions**
-* **Do You Have Any Questions**: Confirm that you do not have any questions.
+### 33. **Do You Have Any Questions?**
+* **Do You Have Any Questions?**: Select whether you have any questions about the procedure.
 ### 34. **Please List Your Questions**
-* **Please List Your Questions**: If yes, describe your questions.
+* **Please List Your Questions**: If you have questions, write them here so staff can answer before the procedure.
 ### 35. **Owner Electronic Signature**
-* **Owner Electronic Signature**: Type your full name.
+* **Owner Electronic Signature**: Type your full name as your electronic signature.
 ### 36. **Date of Consent**
-* **Date of Consent**: Enter the date of consent.
+* **Date of Consent**: Enter the date you sign this consent form.
 
 ## Tips
 * Please complete the form carefully and accurately.
@@ -88,3 +88,6 @@ The Animal Sterilization Agreement form is a crucial document that outlines the 
 * If you have any questions or concerns, do not hesitate to ask your veterinarian or clinic staff.
 * Review the form with your veterinarian or clinic staff to ensure you understand all the terms and conditions.
 * Keep a copy of the form for your records.
+
+## Before Publishing
+This form records consent for a veterinary surgical procedure, so it must be reviewed by your clinic's veterinarian and legal counsel before it is published — a template consent form does not take the place of advice about your local veterinary regulations, and any clause (including the liability release) must be valid in your jurisdiction. Have a licensed veterinarian confirm that the procedure, risk, anesthesia, and aftercare wording is medically accurate for the species and procedures offered, and do not imply that the clinic guarantees a specific outcome or that sterilization has certain health benefits, since those are medical judgments. Keep the completed forms as part of the patient's medical record and in line with your record-retention requirements, and consider whether the "Do You Have Any Questions?" field should trigger staff follow-up before the procedure date rather than only at intake.

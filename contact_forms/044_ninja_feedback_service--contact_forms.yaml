@@ -1,142 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: ninja_feedback_service
+    title: Ninja Service Feedback Form
     pages:
     - id: 1
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Your Name
+      hint: Enter your full name so we know who is sending the feedback.
       type: text
       options: []
       required: true
     - id: 2
       name: contact_email
-      label: Contact Email
-      hint: your-email@example.com
+      label: Email Address
+      hint: Enter your email so we can reply if we need more details.
       type: email
       options: []
       required: true
     - id: 3
       name: feedback_type
       label: Feedback Type
-      hint: null
+      hint: Choose the category that best describes your feedback.
       type: select_one
       options:
-      - Bug
-      - Feature Request
+      - Bug report
+      - Feature request
+      - Praise or compliment
+      - Suggestion
+      - Complaint
       - Other
       required: true
     - id: 4
-      name: feedback
-      label: Feedback
-      hint: Please describe your feedback
-      type: note
+      name: feedback_details
+      label: Your Feedback
+      hint: Describe your feedback in as much detail as you can, including what happened and what you expected.
+      type: text
       options: []
       required: true
     - id: 5
-      name: date_of_visit
-      label: Date of Visit
-      hint: null
-      type: date
-      options: []
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate your overall experience with the service.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
       required: false
     - id: 6
-      name: time_of_visit
-      label: Time of Visit
-      hint: null
-      type: time
+      name: date_of_visit
+      label: Date of Visit
+      hint: If your feedback is about a specific visit, select the date of that visit.
+      type: date
       options: []
       required: false
     - id: 7
-      name: feedback_date
-      label: Feedback Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: feedback_time
-      label: Feedback Time
-      hint: null
+      name: time_of_visit
+      label: Time of Visit
+      hint: If your feedback is about a specific visit, select the time of that visit.
       type: time
       options: []
       required: false
+    - id: 8
+      name: service_location
+      label: Service Location
+      hint: Enter the location or store where you experienced the issue, if relevant.
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: feedback_location
-      label: Feedback Location
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Optional. Enter a phone number if you would prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: attachment_link
+      label: Attachment or Link
+      hint: Optional. Paste a link to a screenshot, photo, or file that supports your feedback.
       type: text
       options: []
       required: false
     - id: 11
-      name: attachment
-      label: Attach File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: feedback_status
-      label: Feedback Status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - In Progress
-      - Closed
-      required: false
-    - id: 14
-      name: priority
-      label: Feedback Priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      - Medium
-      required: false
-    - id: 15
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
       name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: attachment
-      label: Attach File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: email
-      label: Email
-      hint: your-email@example.com
+      label: Additional Comments
+      hint: Optional. Add anything else you would like the team to know.
       type: text
       options: []
       required: false

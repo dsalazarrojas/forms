@@ -1,43 +1,36 @@
-# Relationship Survey - Help Guide
+# Couples Counseling Relationship Survey - Help Guide
+
 ## Purpose
-The Relationship Survey form is designed to gather information about the dynamics between two partners in a relationship. This form will help you provide valuable insights into your relationship status, satisfaction, problems, and areas for improvement. Please answer these questions honestly to help you and your partner better understand each other's perspectives.
+Each partner completes this survey separately before starting couples counseling, giving the counselor a private view of how each of you sees the relationship. It covers your background as a couple, current satisfaction, what is working, and where tension shows up. Comparing both surveys helps your counselor plan a first session around what actually matters to you rather than starting from zero.
 
 ## How To Complete This Form
-1. Fill out the form by providing the required information about you and your partner.
-2. Answer the questions honestly, and choose the options that best describe your feelings and experiences.
-3. You can skip questions that do not apply to you or your relationship.
-4. Take your time, and don't hesitate to ask for help if you need it.
+
+1. Enter your name and your partner's name (and ages if you wish).
+2. Describe the relationship: how long you have been together and its current status.
+3. Rate your overall satisfaction and, optionally, give a 1-10 score for tracking over time.
+4. Select what works well and the challenges you are facing right now.
+5. Add what you would most like to improve, any past counseling experience, and your goals, then submit before your first session.
 
 ## Field-by-Field Explanation
 
-* **Partner 1 Name** (`partner_1_name`, required/optional): Please enter your name.
-* **Partner 1 Age** (`partner_1_age`, required/optional): Enter your age.
-* **Partner 2 Name** (`partner_2_name`, required/optional): Please enter your partner's name.
-* **Partner 2 Age** (`partner_2_age`, required/optional): Enter your partner's age.
-* **How long have you been together?** (`how_long`, required/optional): Choose the option that best describes how long you've been in a relationship.
-* **Relationship Status** (`relationship_status`, required/optional): Select the option that best describes your current relationship status.
-* **Relationship Satisfaction** (`relationship_satisfaction`, required/optional): Choose the option that best describes your overall relationship satisfaction.
-* **Reasons for Relationship Satisfaction** (`reasons_for_relationship_satisfaction`, required/optional): Select all reasons that contribute to your relationship satisfaction.
-* **Relationship Problems** (`relationship_problems`, required/optional): Select all problems you're currently facing in your relationship.
-* **How to Improve** (`how_to_improve`, required/optional): Share your thoughts on how to improve your relationship.
-* **Comments** (`comments`, required/optional): Provide any additional comments or feedback about your relationship.
-* **Relationship Satisfaction 2** (`relationship_satisfaction_2`, required/optional): Enter a numeric value to describe your current relationship satisfaction.
-* **Relationship Status 2** (`relationship_status_2`, required/optional): Select the option that best describes your current relationship status.
-* **Partner 1 Relationship Satisfaction** (`partner_1_relationship_satisfaction`, required/optional): Choose the option that best describes your partner's relationship satisfaction.
-* **Partner 2 Relationship Satisfaction** (`partner_2_relationship_satisfaction`, required/optional): Choose the option that best describes your partner's relationship satisfaction.
-* **Reasons for Partner 1 Relationship Satisfaction** (`reasons_for_partner_1_relationship_satisfaction`, required/optional): Select all reasons contributing to your partner's relationship satisfaction.
-* **Reasons for Partner 2 Relationship Satisfaction** (`reasons_for_partner_2_relationship_satisfaction`, required/optional): Select all reasons contributing to your partner's relationship satisfaction.
-* **Partner 1 Relationship Problems** (`partner_1_relationship_problems`, required/optional): Select all problems you're currently facing in your relationship with your partner.
-* **Partner 2 Relationship Problems** (`partner_2_relationship_problems`, required/optional): Select all problems you're currently facing in your relationship with your partner.
-* **Comments 2** (`comments_2`, required/optional): Provide any additional comments or feedback about your relationship.
-* **Relationship Satisfaction 3** (`relationship_satisfaction_3`, required/optional): Enter a numeric value to describe your current relationship satisfaction.
-* **Relationship Status 3** (`relationship_status_3`, required/optional): Select the option that best describes your current relationship status.
-* **Partner 1 Relationship Satisfaction 3** (`partner_1_relationship_satisfaction_3`, required/optional): Choose the option that best describes your partner's current relationship satisfaction.
-* **Partner 2 Relationship Satisfaction 3** (`partner_2_relationship_satisfaction_3`, required/optional): Choose the option that best describes your partner's current relationship satisfaction.
+* **Your Full Name** (`text`, required): Identifies which partner's perspective this survey reflects.
+* **Your Age** (`number`, optional): Helps tailor examples and exercises.
+* **Partner's Full Name** (`text`, required): The other person in the relationship.
+* **Partner's Age** (`number`, optional): An estimate is fine.
+* **How Long Have You Been Together?** (`select_one`, required): Total time together including breaks.
+* **Current Relationship Status** (`select_one`, required): The closest match, from dating to reconciling after divorce.
+* **Overall Relationship Satisfaction** (`select_one`, required): Your honest view of the relationship today.
+* **Satisfaction Score (1-10)** (`number`, optional): A number your counselor tracks across sessions to show change.
+* **What Works Well** (`select_multiple`, optional): Strengths to build on - communication, trust, teamwork, and so on.
+* **Main Challenges Right Now** (`select_multiple`, required): Current sources of tension; select None currently if things are stable.
+* **What You'd Most Like to Improve First** (`text`, optional): The change that would matter most to you.
+* **Previous Counseling Experience** (`select_one`, optional): Whether either of you has tried counseling before.
+* **Goals for Counseling** (`text`, optional): What you hope is different afterward.
+* **Anything Else Your Counselor Should Know** (`text`, optional): Recent events or concerns worth knowing before session one.
 
-## Tips
-- Be honest and open when answering the questions.
-- Take your time, and don't worry if you need help.
-- You can always come back to this form to update your answers if your relationship dynamics change. 
+## Before Publishing
 
-Please let me know if this meets your requirements, but please note that there are 25 fields here which is quite a lot for one page, maybe we could split it into two pages?
+- Have each partner complete this survey separately and state clearly who can see the answers. Many practices keep individual responses confidential from the other partner until they are discussed in session - decide your policy and say it on the hosting page.
+- Include a note that this survey is not a diagnostic tool and does not evaluate whether a relationship should continue; it only prepares for counseling.
+- If there is any possibility of abuse or coercive control, a written form is not a safe disclosure channel: publish crisis-line information alongside the form and train staff on how to respond to disclosures.
+- Answers are sensitive personal data - use an encrypted hosting page, limit access to the counseling team, and state your retention period.

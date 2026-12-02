@@ -6,42 +6,42 @@ inputSchema:
     - id: 1
       name: section_header_session
       label: -- Session Information --
-      hint: null
+      hint: Details about the client and when the observation was made.
       type: note
       options: []
       required: false
     - id: 2
       name: client_name
       label: Client Name
-      hint: null
+      hint: Name of the client completing the thought record.
       type: text
       options: []
       required: true
     - id: 3
       name: observation_date
       label: Date of Observation
-      hint: null
+      hint: Date the thought or situation occurred.
       type: date
       options: []
       required: true
     - id: 4
       name: observation_time
       label: Time of Observation
-      hint: null
+      hint: Approximate time the thought occurred.
       type: time
       options: []
       required: false
     - id: 5
       name: therapist_name
       label: Therapist or Coach Name
-      hint: null
+      hint: Name of the therapist or coach who will review the record.
       type: text
       options: []
       required: false
     - id: 6
       name: section_header_trigger
       label: -- Trigger and Context --
-      hint: null
+      hint: What was happening when the automatic thought appeared.
       type: note
       options: []
       required: false
@@ -62,14 +62,14 @@ inputSchema:
     - id: 9
       name: location
       label: Where Did This Occur
-      hint: null
+      hint: Where you were when the thought happened.
       type: text
       options: []
       required: false
     - id: 10
       name: section_header_thought
       label: -- Automatic Thought --
-      hint: null
+      hint: The exact automatic thought and how clear it was.
       type: note
       options: []
       required: false
@@ -102,14 +102,14 @@ inputSchema:
     - id: 14
       name: section_header_emotion
       label: -- Emotional Response --
-      hint: null
+      hint: The emotions and physical sensations tied to the thought.
       type: note
       options: []
       required: false
     - id: 15
       name: primary_emotion
       label: Primary Emotion
-      hint: null
+      hint: The strongest emotion you felt in the moment.
       type: select_one
       options:
       - Anxiety
@@ -138,7 +138,7 @@ inputSchema:
     - id: 18
       name: section_header_analysis
       label: -- Thought Analysis --
-      hint: null
+      hint: Weigh the evidence for and against the thought.
       type: note
       options: []
       required: false
@@ -159,7 +159,7 @@ inputSchema:
     - id: 21
       name: section_header_alternative
       label: -- Alternative Perspectives --
-      hint: null
+      hint: Generate more balanced alternative thoughts.
       type: note
       options: []
       required: false
@@ -187,7 +187,7 @@ inputSchema:
     - id: 25
       name: insights_and_learning
       label: Key Insights and Learning Points
-      hint: What did you learn from this exercise?
+      hint: What you took away from this thought record.
       type: text
       options: []
       required: false

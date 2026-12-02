@@ -6,15 +6,15 @@ inputSchema:
     - id: 1
       name: movie_night
       label: Movie Night
-      hint: null
+      hint: How many outdoor movie nights have you attended recently?
       type: number
       options: []
       required: true
     - id: 2
       name: location_details
-      label: location_details
-      hint: null
-      type: select_multiple
+      label: Have You Attended an Outdoor Cinema Recently?
+      hint: Select yes or no
+      type: select_one
       options:
       - 'Yes'
       - 'No'
@@ -22,17 +22,17 @@ inputSchema:
     - id: 3
       name: date_time
       label: Date and Time
-      hint: null
+      hint: Date and time of the outdoor cinema event you attended
       type: date
       options: []
       required: false
     - id: 4
       name: rating
       label: Rating
-      hint: null
+      hint: Rate your overall experience on a scale of 1 to 7
       type: select_one
       options:
-      - 1-2-3
+      - 1-3
       - 4-5
       - 6-7
       required: true
@@ -46,30 +46,30 @@ inputSchema:
     - id: 6
       name: recommend
       label: Will You Recommend
-      hint: null
+      hint: Would you recommend this outdoor cinema to others?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: comments
       label: Comments
-      hint: null
+      hint: Any additional comments about your experience
       type: note
       options: []
       required: false
     - id: 8
       name: email
       label: E-mail
-      hint: null
+      hint: Your email address if you'd like a follow-up
       type: email
       options: []
       required: false
     - id: 9
       name: phone
       label: Phone
-      hint: null
+      hint: Your phone number if you'd like to be contacted
       type: text
       options: []
       required: false
@@ -83,14 +83,14 @@ inputSchema:
     - id: 11
       name: age
       label: Age
-      hint: null
+      hint: Enter your age
       type: number
       options: []
       required: true
     - id: 12
       name: gender
       label: Gender
-      hint: null
+      hint: Select your gender
       type: select_one
       options:
       - Male
@@ -100,35 +100,35 @@ inputSchema:
     - id: 13
       name: occupation
       label: Occupation
-      hint: null
+      hint: Enter your occupation if you'd like to share it
       type: text
       options: []
       required: false
     - id: 14
       name: favorite_cinema
       label: Favorite Cinema
-      hint: null
+      hint: Name or location of your favorite cinema
       type: text
       options: []
       required: false
     - id: 15
       name: favorite_movies
       label: Favorite Movies
-      hint: null
+      hint: List some of your favorite movies
       type: text
       options: []
       required: false
     - id: 16
       name: favorite_genres
       label: Favorite Genres
-      hint: null
+      hint: List your favorite movie genres (e.g., action, comedy, horror)
       type: text
       options: []
       required: false
     - id: 17
       name: how_ofter
       label: How Often Do You Attend Cinema
-      hint: null
+      hint: How often do you attend cinema events?
       type: select_one
       options:
       - 1-2 times per month
@@ -138,35 +138,35 @@ inputSchema:
     - id: 18
       name: preferred_location
       label: Preferred Location
-      hint: null
+      hint: Your preferred outdoor cinema location, if any
       type: text
       options: []
       required: false
     - id: 19
       name: preferred_format
       label: Preferred Format
-      hint: null
+      hint: Your preferred screening format (e.g., 2D, 3D, IMAX)
       type: text
       options: []
       required: false
     - id: 20
       name: accessibility_issues
       label: Accessibility Issues
-      hint: null
+      hint: Describe any accessibility issues you'd like us to know about
       type: note
       options: []
       required: false
     - id: 21
       name: favorite_food
       label: Favorite Food
-      hint: null
+      hint: Your favorite cinema snack or food
       type: text
       options: []
       required: false
     - id: 22
       name: preferred_language
       label: Preferred Language
-      hint: null
+      hint: Select your preferred language for cinema events
       type: select_one
       options:
       - English
@@ -176,23 +176,9 @@ inputSchema:
     - id: 23
       name: preferred_subtitles
       label: Preferred Subtitles
-      hint: null
+      hint: Would you prefer subtitles at cinema events?
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 24
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      - 'Yes'
+      - 'No'
       required: true

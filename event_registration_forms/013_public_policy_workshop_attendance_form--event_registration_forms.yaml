@@ -12,75 +12,89 @@
 inputSchema:
   type: object
   properties:
-    title: public_policy_workshop_attendance_form
+    title: Public Policy Workshop Registration
     pages:
     - id: 1
       name: workshop_details
-      label: Workshop Details
-      hint: null
+      label: Full Name
+      hint: Your name as it should appear on the sign-in sheet and certificate of participation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: attendee_info
-      label: Attendee Info
-      hint: null
+      label: Job Title or Affiliation
+      hint: Optional — for example "Planner, City of Riverside", "Neighborhood Association", or "Student".
       type: text
       options: []
       required: false
     - id: 3
       name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      label: Email Address
+      hint: We send your confirmation, materials, and any schedule changes here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: event_info
-      label: Event Info
-      hint: null
+      label: Phone Number
+      hint: Optional — for day-of logistics only.
       type: text
       options: []
       required: false
     - id: 5
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: sector
+      label: Which Best Describes You?
+      hint: Helps facilitators balance breakout discussion groups.
+      type: select_one
+      options:
+      - Government or Public Agency
+      - Nonprofit or Community Organization
+      - Academia or Research
+      - Private Sector
+      - Student
+      - Concerned Resident
+      required: true
     - id: 6
       name: workshop_location
-      label: Workshop Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Workshop Topic
+      hint: Choose the session you want to attend from the published program.
+      type: select_one
+      options:
+      - Housing Policy Basics
+      - Climate and Resilience Planning
+      - Public Budgeting and Finance
+      - Health Policy Access
+      - Transportation and Infrastructure
+      - Other
+      required: true
     - id: 7
       name: workshop_date
       label: Workshop Date
-      hint: null
+      hint: The date of your chosen session from the published schedule.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: workshop_start_time
-      label: Workshop Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      label: Attendance Format
+      hint: How you will take part, so we can plan the room and the stream.
+      type: select_one
+      options:
+      - In Person
+      - Virtual
+      required: true
     - id: 9
       name: workshop_end_time
-      label: Workshop End Time
-      hint: null
-      type: time
+      label: Accessibility or Accommodation Needs
+      hint: Mobility access, interpretation, captioning, or anything else organizers should arrange.
+      type: text
       options: []
       required: false
     - id: 10
-      name: event_start_date
-      label: Event Start Date
-      hint: null
-      type: date
+      name: additional_comments
+      label: Questions or Comments for the Facilitators
+      hint: Topics you hope the session covers, or questions to raise in advance.
+      type: text
       options: []
       required: false

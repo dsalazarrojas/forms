@@ -1,6 +1,6 @@
 # Birth Certificate Reprint Order Form - Help Guide
 ## Purpose
-The Birth Certificate Reprint Order Form is used to request a duplicate birth certificate. This form requires information from both the requester and the certificate holder to ensure accuracy and authenticity of the request.
+The Birth Certificate Reprint Order Form is used to request a duplicate birth certificate. Applicants (or authorized parents, guardians, or legal representatives) complete it to order one or more certified copies of a certificate that has been lost or damaged. The form collects requester contact details, the certificate holder's identifying information as it appears on the record, delivery preferences, and payment details. It is an order request only and does not replace identity verification performed by the issuing office.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -48,3 +48,9 @@ To complete this form, follow these steps:
 *   **I certify that information is accurate and complete** (`authorization_signature`): Confirm that the information is accurate and complete.
 
 Note: The fields marked as "optional" are not required to fill in, but filling them out will ensure that your information is accurate and complete.
+
+## Before publishing
+- Enter the current certificate fee, shipping fee, and payment instructions before going live, since the fee fields appear directly in the form and the order is not fulfilled until payment is confirmed.
+- Verify that the certificate types offered (Certified Copy, Certified Abstract, Short Form, Full Certificate) match what the issuing office actually provides, and update the list if any are not offered.
+- Check that identity verification is set to require the requester to prove eligibility; this form collects sensitive personal data, so follow your jurisdiction's rules on storage, access, and retention of the submitted records.
+- Confirm that accepting an "I Do Not Certify" response does not bypass authorization review, and have the responsible office validate the certification statement before processing orders.

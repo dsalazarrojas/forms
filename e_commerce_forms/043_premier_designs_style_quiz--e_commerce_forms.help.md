@@ -1,91 +1,42 @@
-# premier_designs_style_quiz - Help Guide
+# Premier Designs Jewelry Style Quiz - Help Guide
+
 ## Purpose
-The premier_designs_style_quiz is a form designed to gather information about a design project's aesthetic and functional aspects.
+This quiz matches you with your personal jewelry style so our recommendations actually fit how you dress and live. It's for shoppers browsing Premier Designs — whether you're building an everyday collection, hunting for statement pieces, or choosing a gift. You'll answer ten quick questions about what you wear, what you love, and what you can't stand. At the end, we email you a style profile with pieces picked to match.
 
 ## How To Complete This Form
-1. Review the form questions carefully and answer them based on your genuine opinions and perceptions of the design.
-2. For numerical questions, provide the most accurate numerical value that represents your opinion.
-3. Make sure to complete all questions on each page before proceeding to the next.
-4. When you have finished, submit the form to provide your feedback.
+
+1. Enter **Your Name** and **Email Address** — your style profile is delivered by email.
+2. Tell us **How Often You Wear Jewelry**; daily wearers get durability-focused picks.
+3. Choose the description that sounds most like you under **Which Description Sounds Most Like You?**
+4. Pick your **Favorite Metal Finish**, or "Not sure yet" if you're still exploring.
+5. Say whether your ideal piece is subtle, bold, or in between.
+6. Choose **Where Will You Wear It Most** — work, evenings, weekends, travel, or everything.
+7. Describe **What Dominates Your Wardrobe** so colors and finishes pair well.
+8. Pick your **Go-To Piece**: earrings, necklace, bracelet, ring, or all of them.
+9. Under **Any Deal-Breakers?**, select everything we should avoid (optional).
+10. Choose your **Typical Spend Per Piece** so suggestions land in budget.
+11. Tell us if you're shopping **For Yourself, a Gift, or Both**.
 
 ## Field-by-Field Explanation
 
-**1. form_questions (Select One)**
-Select one of the options provided to indicate whether this design is a good representation of your desired style.
+* **Your Name** (`full_name`, text, required): Used to greet you in your emailed style profile.
+* **Email Address** (`email`, email, required): Where your results and personalized picks are sent.
+* **How Often Do You Wear Jewelry?** (`wear_frequency`, select one, required): Daily wearers need sturdier finishes than occasional-wear pieces.
+* **Which Description Sounds Most Like You?** (`style_vibe`, select one, required): The core of the quiz — classic, bold, boho, minimalist, or romantic.
+* **Favorite Metal Finish** (`metal_preference`, select one, required): Yellow gold, silver/white gold, rose gold, mixed metals, or undecided.
+* **Your Ideal Piece Is...** (`statement_preference`, select one, required): Subtle accent, statement piece, or middle ground.
+* **Where Will You Wear It Most?** (`main_occasion`, select one, required): Context drives practicality — a boardroom piece differs from a beach-vacation one.
+* **What Dominates Your Wardrobe?** (`wardrobe_palette`, select one, required): Neutrals, earth tones, brights, pastels, or prints.
+* **Go-To Piece** (`favorite_piece`, select one, required): The category we'll weight most heavily in your picks.
+* **Any Deal-Breakers?** (`comfort_dealbreakers`, select multiple, optional): Heavy pieces, dangle earrings, snag-prone rings, nickel sensitivity, or none.
+* **Typical Spend Per Piece** (`budget_range`, select one, required): Keeps recommendations inside your comfort zone.
+* **Who Are You Shopping For?** (`shopping_for`, select one, required): Gifts get different treatment — versatility and presentation matter more.
 
-*   'Yes'
-*   'No'
+## Before Publishing This Form
 
-**2. first_ques (Text)**
-Please describe your initial thoughts and feelings about this design.
-
-**3. second_ques (Text)**
-Please explain how this design compares to similar designs you've seen in the past.
-
-**4. third_ques (Text)**
-Describe the materials and textures used in this design. Do you think they work well together?
-
-**5. fourth_ques (Text)**
-Please rate the color palette of this design, using a scale of 1-5 where 1 is 'not appealing' and 5 is 'very appealing'.
-
-**6. fifth_ques (Text)**
-Explain how you feel about the overall style of this design. Is it cohesive and balanced?
-
-**7. sixth_ques (Text)**
-Rate the comfort level of this design, using a scale of 1-5 where 1 is 'uncomfortable' and 5 is 'very comfortable'.
-
-**8. seventh_ques (Text)**
-Compare this design to similar styles you've seen in the past. How does it differ or compare?
-
-**9. eighth_ques (Text)**
-Rate the creativity level of this design, using a scale of 1-5 where 1 is 'unoriginal' and 5 is 'very original'.
-
-**10. ninth_ques (Text)**
-Explain how well does this design communicate its message or story?
-
-**11. tenth_ques (Text)**
-Rate the overall appeal of this design, using a scale of 1-5 where 1 is 'not appealing' and 5 is 'very appealing'.
-
-**12. eleventh_ques (Text)**
-Describe how this design makes you feel. Is it inspiring or motivating?
-
-**13. twelfth_ques (Text)**
-Rate the balance between form and function in this design, using a scale of 1-5 where 1 is 'unbalanced' and 5 is 'very balanced'.
-
-**14. thirteenth_ques (Text)**
-Explain how this design compares to others in terms of originality and uniqueness?
-
-**15. fifteenth_ques (Text)**
-Rate the level of innovation in this design, using a scale of 1-5 where 1 is 'not innovative' and 5 is 'very innovative'.
-
-**16. sixteenth_ques (Text)**
-Rate the overall quality of this design, using a scale of 1-5 where 1 is 'low quality' and 5 is 'very high quality'.
-
-**17. seventeenth_ques (Text)**
-Explain how this design relates to its intended purpose or function?
-
-**18. eighteenth_ques (Text)**
-Rate the coherence of this design, using a scale of 1-5 where 1 is 'incoherent' and 5 is 'very coherent'.
-
-**19. nineteenth_ques (Text)**
-Rate the overall aesthetic of this design, using a scale of 1-5 where 1 is 'not aesthetically pleasing' and 5 is 'very aesthetically pleasing'.
-
-**20. twentieth_ques (Text)**
-Explain how this design compares to others in terms of visual appeal?
-
-**21. twentyone_ques (Text)**
-Rate the level of sophistication in this design, using a scale of 1-5 where 1 is 'not sophisticated' and 5 is 'very sophisticated'.
-
-**22. twentytwo_ques (Text)**
-Rate the overall sense of harmony in this design, using a scale of 1-5 where 1 is 'disharmonious' and 5 is 'very harmonious'.
-
-**23. twentythree_ques (Text)**
-Explain how this design relates to its target audience or purpose?
-
-**24. twentyfour_ques (Text)**
-Rate the level of storytelling in this design, using a scale of 1-5 where 1 is 'no story' and 5 is 'very engaging story'.
-
-**25. twentyfive_ques (Text)**
-Rate the overall impact of this design, using a scale of 1-5 where 1 is 'low impact' and 5 is 'very high impact'.
-
-Note: This form is a comprehensive evaluation tool and the questions are designed to assess various aspects of a design's style. Please answer truthfully and provide specific feedback to help improve the design.
+- **Map answers to real inventory first**: every combination of style vibe, metal, and go-to piece should resolve to actual products in the current catalog. Test at least the five style archetypes end-to-end before launch.
+- **Wire up the result email**: decide which tool sends the style profile (email platform, consultant follow-up, both) and confirm the trigger works — a quiz that never emails its results breaks the promise made in the intro.
+- **Add marketing consent language**: since results arrive by email, state near the submit button whether submitting also opts people into promotional emails, and honor whatever you say.
+- **Tag the nickel-sensitivity flag operationally**: if customers select it, someone must actually filter recommendations accordingly. Decide who owns that step before collecting the data.
+- **Keep price bands current**: the four budget options should match real price points this season; adjust them when the catalog shifts.
+- **Privacy notice**: link your privacy policy beside the submit button, and say how long quiz responses are kept.

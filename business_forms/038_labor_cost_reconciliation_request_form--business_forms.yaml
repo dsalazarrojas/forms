@@ -5,68 +5,57 @@ inputSchema:
     pages:
     - id: 1
       name: project
-      label: Project
-      hint: null
-      type: select_one
-      options:
-      - Project A
-      - Project B
-      - Project C
-      required: false
+      label: Project Name
+      hint: Enter the name or code of the project being reconciled.
+      type: text
+      options: []
+      required: true
     - id: 2
       name: period
       label: Period
-      hint: null
-      type: select_multiple
-      options:
-      - January 2019
-      - February 2019
-      - March 2019
-      required: false
-    - id: 3
-      name: reconciled_by
-      label: Reconciled By
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Team
-      required: false
-    - id: 4
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      hint: Enter the period covered, for example March 2026.
+      type: text
       options: []
-      required: false
-    - id: 5
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 6
+      required: true
+    - id: 3
       name: total_labor_cost
       label: Total Labor Cost
-      hint: null
+      hint: Enter the total labor cost recorded for the period in your accounting system.
       type: number
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 4
       name: reconciled_cost
-      label: Reconciled Cost
-      hint: null
+      label: Expected Labor Cost
+      hint: Enter the expected labor cost based on timesheets or payroll records.
       type: number
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 5
       name: difference
       label: Difference
-      hint: null
+      hint: Enter the difference between the two amounts if you have already calculated it.
       type: number
+      options: []
+      required: false
+    - id: 6
+      name: reason
+      label: Reason for Reconciliation
+      hint: Describe why the reconciliation is needed, such as a suspected billing error or a period-end review.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: reconciled_by
+      label: Reconciled By
+      hint: Enter your name as the person requesting the reconciliation.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: notes
+      label: Notes
+      hint: Add any supporting details, such as reference numbers or document links.
+      type: text
       options: []
       required: false

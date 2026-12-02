@@ -1,37 +1,33 @@
-# photo_editing_questionnaire - Help Guide
+# Photo Editing Questionnaire
+
 ## Purpose
-This form is designed to collect information about a photo editing process, allowing photographers and graphic designers to document their edited images and share or store them.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This questionnaire is for photographers who are handing a batch of photos off to an editor or retouching service. It records who the photos belong to and how they should be edited: photo type, level of cleanup, the techniques wanted, preferred output format, and the final sizes and color settings. Collecting these preferences up front means the editor does not have to ask later and delivers results that match what the photographer planned.
 
-1. Fill in the required and optional fields as needed.
-2. Choose the relevant options for each field from the provided list.
-3. Make sure to save the form when finished.
+## How to fill it out
 
-## Field-by-Field Explanation
+Required fields are marked. The rest can be left blank when they do not apply, and "no preference" is a valid answer.
 
-* **Photographer Name**: Enter your name as a photographer or graphic designer.
-* **Photo Type**: Select the type of photo you are editing (e.g., Portrait, Landscape, Event).
-* **Image Editing Software**: Choose the software you are using for editing (e.g., Adobe Photoshop, GIMP, Other).
-* **Editing Level**: Select your level of expertise (e.g., Basic, Intermediate, Advanced).
-* **Editing Techniques**: Choose the techniques you used during editing (e.g., Crop, Resize, Contrast).
-* **Color Adjustment**: Select the color adjustment techniques you applied (e.g., Color Balance, White Balance, Hue Adjustment).
-* **Save As**: Choose the file format you want to save your edited image in (e.g., JPEG, PNG, TIFF).
-* **Preferred Format**: Select your preferred file format (e.g., JPEG, PNG, TIFF).
-* **Photo Location**: Enter the location where the photo was taken.
-* **Photo Orientation**: Select the orientation of the photo (e.g., Portrait, Landscape, Square).
-* **Photo Size**: Enter the size of the photo in pixels or inches.
-* **Photo Resolution**: Enter the resolution of the photo in dpi or pixels.
-* **Color Profiles**: Choose the color profiles used during editing (e.g., sRGB, Adobe RGB, DCI-P3).
-* **Color Space**: Select the color space used during editing (e.g., RGB, CMYK, LAB).
-* **Color Mode**: Select the color mode used during editing (e.g., RGB, CMYK, Lab).
-* **Bit Depth**: Select the bit depth of the image (e.g., 8-bit, 16-bit, 32-bit).
-* **File Size**: Enter the file size of the edited image.
-* **Image Orientation**: Select the orientation of the image (e.g., Horizontal, Vertical, Square).
-* **Save File**: Decide whether to save the file or not.
-* **File Encoding**: Choose the file encoding used (e.g., Lossless, Lossy, None).
-* **Save Copy**: Choose the color profiles to save with the file (e.g., sRGB, Adobe RGB, None).
-* **Goals**: Enter any specific goals or objectives for the photo editing process.
+- **Photographer Name:** Your name, so the editor knows whose photos these are. Required.
+- **Email:** Where the finished files are sent. Required — double-check the address.
+- **Photo Type:** Whether you are handing over portraits, landscapes, or event shots. This tells the editor what kind of work to expect. Required.
+- **Editing Software:** Which app you use, or want used, for the work. You can select more than one.
+- **Editing Level:** Intermediate or advanced — light cleanup up to full retouching.
+- **Editing Techniques:** Select every technique you want, such as crop, resize, contrast, retouching, or background removal.
+- **Color Adjustment:** The tone work you want, such as color balance, white balance, or hue adjustment.
+- **Preferred Format:** The file format you want back, for example JPEG, PNG, or TIFF.
+- **Photo Orientation:** Portrait, landscape, or square for the final images.
+- **Photo Size:** A concrete size, such as 8x10 inches or 1920 pixels wide.
+- **Photo Resolution:** Print resolution (300 DPI) vs web (72 DPI), whichever applies.
+- **Color Profiles:** The color profile for the finished files, for example sRGB or Adobe RGB.
+- **Bit Depth:** 8, 16, or 32-bit, when your printer or customer needs a specific depth.
+- **File Size:** A maximum approximate size per file, if a platform you upload to requires one.
+- **File Encoding:** Lossless or lossy compression for the output.
+- **Editing Goals:** Describe the look you are after or the problems to fix in the photos. Required.
 
-Please note that some fields are optional and can be skipped if not applicable.
+## Before publishing
+
+- Tell photographers how many photos this questionnaire covers and how files will be shared (link, file transfer, or email) so expectations match the form's one-batch scope.
+- Confirm the output options on the form match formats and color profiles your editor can actually produce, to avoid promising a TIFF or 16-bit file you cannot deliver.
+- Ask clients and photographers to check your digital-file retention and handover policy (delivery times and what happens to files after handover) once before submitting.
+- If your retouching service touches anything that changes the subject matter, note your limits on that work in the intro text.

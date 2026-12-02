@@ -1,224 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: pre_work_strategy_planning_survey
+    title: Pre-Work Strategy Planning Survey
     pages:
     - id: 1
-      name: survey_questions
-      label: survey_questions
-      hint: null
-      type: note
+      name: respondent_name
+      label: Your name
+      hint: Optional. Enter your name so the team can follow up with you.
+      type: text
       options: []
       required: false
     - id: 2
-      name: readiness_questions
-      label: readiness_questions
-      hint: null
+      name: role_on_project
+      label: Your role on the project
+      hint: Optional. Enter the role you will play on this project.
       type: text
       options: []
       required: false
     - id: 3
+      name: readiness_questions
+      label: How ready is your team to begin the planned work?
+      hint: Rate your team's current readiness to start.
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
+    - id: 4
       name: communication_preferences
-      label: communication_preferences
-      hint: null
+      label: How do you prefer the team to communicate?
+      hint: Select all the channels you prefer for project communication.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: risk_identification
-      label: risk_identification
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Email
+      - Phone
+      - In-person meetings
+      - Video calls
+      - Team messaging app
+      required: true
     - id: 5
-      name: project_kickoff_planning
-      label: project_kickoff_planning
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: team_participation
-      label: team_participation
-      hint: null
+      name: risk_identification
+      label: What risks do you see before work begins?
+      hint: List any risks or blockers you anticipate for the project.
       type: text
       options: []
       required: false
-    - id: 7
-      name: stakeholder_engagement
-      label: stakeholder_engagement
-      hint: null
-      type: select_multiple
+    - id: 6
+      name: project_kickoff_planning
+      label: Where is project kickoff planning right now?
+      hint: Choose the option that best matches the current kickoff planning status.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Not started
+      - In progress
+      - Completed
+      required: true
+    - id: 7
+      name: team_participation
+      label: Describe your expected participation.
+      hint: Optional. Explain how you expect to be involved once the work starts.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: communication_channels
-      label: communication_channels
-      hint: null
+      name: stakeholder_engagement
+      label: Which stakeholders should be engaged early?
+      hint: Select all stakeholders who should be brought in during planning.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Project manager
+      - Team lead
+      - Client
+      - Executive sponsor
+      - Other
       required: false
     - id: 9
       name: team_dynamics
-      label: team_dynamics
-      hint: null
+      label: Which team dynamics will the strategy need to support?
+      hint: Select all dynamics that matter for how this team works together.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Collaboration
+      - Leadership
+      - Motivation
+      - Conflict resolution
+      - Remote work
       required: false
     - id: 10
       name: team_capacity
-      label: team_capacity
-      hint: null
+      label: What capacity does the team have for this work?
+      hint: Select all capacity areas the team already has in place.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Time and bandwidth
+      - Technical skills
+      - Relevant experience
+      - Specialized expertise
+      - Training needs
+      required: true
     - id: 11
-      name: team_capacity2
-      label: team_capacity2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: resource_gaps
+      label: What resources would help the team succeed?
+      hint: Optional. Describe tools, people, or budget that are still missing.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: project_kickoff_planning
-      label: project_kickoff_planning
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: team_capacity3
-      label: team_capacity3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: team_capacity4
-      label: team_capacity4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: team_capacity
-      label: team_capacity
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: team_capacity6
-      label: team_capacity6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: team_capacity7
-      label: team_capacity7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: team_capacity8
-      label: team_capacity8
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: team_capacity9
-      label: team_capacity9
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: team_capacity10
-      label: team_capacity10
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: team_capacity11
-      label: team_capacity11
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: team_capacity12
-      label: team_capacity12
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: team_capacity13
-      label: team_capacity13
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: team_capacity14
-      label: team_capacity14
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: team_capacity15
-      label: team_capacity15
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: open_questions
+      label: Anything else the team should plan for?
+      hint: Optional. Add any remaining questions, concerns, or suggestions.
+      type: text
+      options: []
       required: false

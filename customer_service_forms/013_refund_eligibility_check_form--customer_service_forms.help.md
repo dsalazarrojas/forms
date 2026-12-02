@@ -1,42 +1,43 @@
-# refund_eligibility_check_form - Help Guide
+# Refund Eligibility Check Form - Help Guide
+
 ## Purpose
 
-This form is designed to check the eligibility for a refund for a customer's order. It gathers information from the customer about the reason for the refund, the order id, refund type, and other details to help customer support staff process the refund.
+This form lets customers ask whether an order qualifies for a refund, store credit, or replacement before shipping anything back. Support staff use your order details, the reason for the request, and the item's condition to check eligibility against our refund policy and reply with next steps. It is not a payment form - no refund is issued until eligibility is confirmed.
 
 ## How To Complete This Form
 
-1. Fill out all the required fields with accurate information.
-2. Select the correct refund type (Full Refund, Partial Refund, or No Refund) and provide the reason for the refund in the text field below.
-3. Enter the order id of the order you are requesting a refund for.
-4. Enter the customer's contact information, including name, email, phone number, address, postal code, country, city, state, zip, and time zone.
-5. Enter the date and time of the refund.
-6. Add any additional notes or comments about the refund request.
+1. Enter your **Customer Full Name** and **Email Address** so we can match the case to you.
+2. Provide the **Order Number** and **Purchase Date** from your confirmation email or receipt.
+3. Choose the **Refund Type Requested** you would prefer if approved.
+4. Select the **Reason for Refund** that best fits, then explain what went wrong in **Details of the Issue**.
+5. Answer **Item Condition** and, if known, **Original Packaging** - both directly affect eligibility under most return policies.
+6. If you are requesting a partial refund, enter the **Amount Requested**; add any **Additional Notes**, then submit.
 
 ## Field-by-Field Explanation
 
-* **customer_service_form** (Text, Optional): This field allows you to enter a brief description of the customer's issue or concern.
-* **refund_type** (Select One, Optional): Select the type of refund you are requesting (Full Refund, Partial Refund, or No Refund).
-* **reason_for_refund** (Text, Optional): Enter a description of the reason for the refund.
-* **order_id** (Number, Optional): Enter the id of the order you are requesting a refund for.
-* **refund_amount** (Number, Optional): Enter the amount of the refund you are requesting.
-* **customer_service_team** (Select Multiple, Optional): Select the customer service team handling the refund request.
-* **date_of_refund** (Date, Optional): Enter the date when the refund will be processed.
-* **time_of_refund** (Time, Optional): Enter the time when the refund will be processed.
-* **note** (Note, Optional): Enter any additional comments or notes about the refund request.
-* **email** (Email, Optional): Enter the email address of the customer.
-* **phone_number** (Text, Optional): Enter the phone number of the customer.
-* **customer_name** (Text, Optional): Enter the name of the customer.
-* **customer_contact_number** (Text, Optional): Enter the contact number of the customer.
-* **customer_email** (Email, Optional): Enter the email address of the customer.
-* **customer_phone_number** (Text, Optional): Enter the phone number of the customer.
-* **customer_address** (Text, Optional): Enter the address of the customer.
-* **customer_postal_code** (Text, Optional): Enter the postal code of the customer.
-* **customer_country** (Text, Optional): Enter the country of the customer.
-* **customer_city** (Text, Optional): Enter the city of the customer.
-* **customer_state** (Text, Optional): Enter the state of the customer.
-* **customer_zip** (Text, Optional): Enter the zip code of the customer.
-* **customer_country_code** (Text, Optional): Enter the country code of the customer.
-* **customer_time_zone** (Time, Optional): Enter the time zone of the customer.
-* **submitted_by** (Text, Optional): Enter the person submitting the refund request.
+* **Customer Full Name** (text, required): The name on the order, used to locate the purchase record.
+* **Email Address** (email, required): Where we send the eligibility decision and follow-up questions.
+* **Order Number** (text, required): Identifies the exact transaction, e.g. ORD-10234.
+* **Purchase Date** (date, required): Refund windows are counted from this date.
+* **Refund Type Requested** (select one, required): Your preferred outcome - full refund, partial refund, store credit, or exchange.
+* **Reason for Refund** (select one, required): Routes your case to the right review checklist.
+* **Details of the Issue** (text, required): A short factual account of the problem with the item or delivery.
+* **Item Condition** (select one, required): Unopened items usually qualify more broadly than used ones; transit damage follows a separate path.
+* **Original Packaging** (select one, optional): Packaging and tags retention matters for many product categories.
+* **Amount Requested** (number, optional): Only for partial refunds - what you believe is due, excluding original shipping.
+* **Prior Contact With Support** (select one, optional): Lets us link this request to earlier conversations so you don't repeat yourself.
+* **Additional Notes** (text, optional): Anything else relevant, such as photos you can provide on request.
 
-Note: The form is designed to collect data for customer support staff to process refunds. It's essential to fill out the form accurately and completely to ensure that the refund request is processed correctly.
+## Tips
+
+- Submit one form per order; multiple items from the same order can be listed in Details of the Issue.
+- Keep the item and packaging as they are until we confirm the outcome - disposing of items early can affect eligibility.
+- Do not include payment card numbers in any field; we never need them to check eligibility.
+
+## Before Publishing
+
+- Link the current refund policy (return window, category exceptions, who pays return shipping) directly beside this form; the form checks eligibility against it but does not replace it.
+- This form does not decide eligibility automatically - publish the expected human review time and make sure the support queue it feeds is monitored.
+- Do not collect card numbers, full payment details, or government ID through this form; identity is verified through the existing order record.
+- State how long submissions and supporting details are retained and who can access them.
+- Where consumer-protection law applies, statutory rights operate independently of store policy wording - have counsel confirm the policy language linked beside the form before launch.

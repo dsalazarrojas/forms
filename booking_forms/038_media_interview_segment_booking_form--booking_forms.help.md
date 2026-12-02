@@ -1,25 +1,28 @@
-# media_interview_segment_booking_form - Help Guide
+# Media Interview Segment Booking Form - Help Guide
+
 ## Purpose
-This form is designed for users to book a media interview segment with a guest. Please ensure that you only use this form when you have been explicitly invited to book a media interview segment.
+This form lets publicists, producers, and guests book a specific interview segment with a media outlet or show. It is used by guests to propose a topic, format, and preferred timing, and by the editorial or production team to review, schedule, and brief both host and guest. The form collects guest identity, topic, format, and scheduling information.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Fill in the Guest name field with the name of the guest you would like to book a media interview segment with.
-2. Enter the contact email of the guest in the Contact Email field.
-3. Enter the contact phone number of the guest in the Contact Phone field.
-4. Specify the topic you would like to discuss with the guest in the Topic field.
-5. Select a preferred time slot for the interview in the Preferred Time Slot field.
-6. Provide any additional host details in the Host Details field.
-7. Select the tool that has been assigned to you from the Assigned Tool dropdown menu.
-8. Indicate whether you have selected a tool for the interview by selecting "Yes" or "No" in the Selected Tool field.
+Enter the guest name, email, phone, and organisation or title, then describe your interview topic and talking points. Choose the segment format, preferred date, time slot, and expected length, and add any notes for the host or producer. Check your details before submitting — the production team will confirm or propose an alternative slot.
 
 ## Field-by-Field Explanation
-- **Guest Name** (`guest_name`, text, optional): Enter the name of the guest you would like to book a media interview segment with.
-- **Contact Email** (`contact_email`, email, optional): Enter the email address of the guest you would like to book a media interview segment with.
-- **Contact Phone** (`contact_phone`, text, optional): Enter the contact phone number of the guest you would like to book a media interview segment with.
-- **Topic** (`topic`, text, optional): Specify the topic you would like to discuss with the guest.
-- **Preferred Time Slot** (`preferred_time_slot`, date, optional): Select a preferred time slot for the interview.
-- **Host Details** (`host_details`, text, optional): Provide any additional details about the host or the interview.
-- **Assigned Tool** (`assigned_tool`, select_one, required): Select the tool that has been assigned to you from the dropdown menu.
-- **Selected Tool** (`selected_tool`, select_one, required): Indicate whether you have selected a tool for the interview by selecting "Yes" or "No".
+
+* **Guest Full Name (text, required):** Person who will appear on the segment.
+* **Guest Email Address (email, required):** For confirmation, call sheet, and briefing notes.
+* **Guest Phone Number (text, optional):** For day-of coordination.
+* **Organisation or Title (text, optional):** How the guest should be introduced on air or in print.
+* **Interview Topic or Talking Points (text, required):** Main subject and the 2-3 points you want to cover.
+* **Segment Format (select_one, required):** Live in-studio, live remote video call, pre-recorded, or phone interview.
+* **Preferred Interview Date (date, required):** Date you would like to record or air.
+* **Preferred Time Slot (time, required):** Start time in the studio's local time zone.
+* **Expected Segment Length (select_one, required):** 5, 10, 15, or 30 minutes.
+* **Notes for the Host or Producer (text, optional):** Background, off-limit topics, accessibility, or technical needs.
+
+## Before Publishing
+
+* **This is a pitch and request, not a confirmed booking.** State that the editorial team reviews for fit and availability, include response time, and explain that no segment is confirmed until you send a call sheet or booking confirmation.
+* **Make time zone and duration explicit.** Label the time field with your studio's time zone and ensure duration aligns with your actual segment lengths and studio availability.
+* **Set editorial expectations.** Note that topics may be edited for clarity, that the host retains editorial control, and whether the interview is on or off the record.
+* **Customise per show or outlet.** Replace generic format and duration options with your programme's real slots, add studio address or remote-link instructions, and link to your contributor or release policy if one applies.
+* **Protect contact data.** Guest emails and phone numbers are for production use only — limit access to the booking team and retain only as needed for the broadcast cycle.

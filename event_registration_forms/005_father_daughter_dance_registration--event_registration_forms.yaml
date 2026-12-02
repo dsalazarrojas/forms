@@ -4,194 +4,100 @@ inputSchema:
     title: Father Daughter Dance Registration
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: parent_first_name
+      label: Parent or Guardian First Name
+      hint: Enter the first name of the parent or guardian registering.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: parent_last_name
+      label: Parent or Guardian Last Name
+      hint: Enter the last name of the parent or guardian registering.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where tickets and event updates should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number in case the organizers need to reach you.
+      type: text
       options: []
       required: false
     - id: 5
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
+      name: daughter_name
+      label: Daughter's Full Name
+      hint: Enter the full name of the daughter who will attend.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: number_of_guests
-      label: Number of Guests
-      hint: null
+      name: daughter_age
+      label: Daughter's Age
+      hint: Enter the daughter's age in years.
       type: number
       options: []
       required: false
     - id: 7
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: ticket_package
+      label: Ticket Package
+      hint: Choose the package that matches how many people you are registering.
+      type: select_one
+      options:
+      - 1 Adult
+      - 1 Adult and 1 Child
+      - 1 Adult and 2 Children
+      - 1 Adult and 3 or More Children
+      - Other
+      required: true
     - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: number_of_guests
+      label: Total Number of Attendees
+      hint: Enter the total number of people attending, counting the adult and all children.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Category 1
-      - Category 2
-      - Category 3
-      required: false
-    - id: 10
-      name: select_one
-      label: Select One
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 11
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 12
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: event_date
+      label: Event Date
+      hint: Select the date of the dance you plan to attend.
+      type: date
       options: []
-      required: false
-    - id: 13
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - Event Type 1
-      - Event Type 2
-      - Event Type 3
-      required: false
-    - id: 14
+      required: true
+    - id: 10
       name: event_location
       label: Event Location
-      hint: null
+      hint: Enter the venue name or address if the dance is held at more than one location.
       type: text
       options: []
       required: false
-    - id: 15
-      name: assigned_to
-      label: Assigned To
-      hint: null
+    - id: 11
+      name: dietary_notes
+      label: Dietary or Allergy Notes
+      hint: Note any food allergies or dietary needs so the caterers can plan accordingly.
       type: text
       options: []
       required: false
-    - id: 16
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: event_status
-      label: Event Status
-      hint: null
+    - id: 12
+      name: photo_consent
+      label: Photo Consent
+      hint: May the event photographers take and use photos of you and your daughter in event materials?
       type: select_one
       options:
-      - Event Status 1
-      - Event Status 2
-      - Event Status 3
-      required: false
-    - id: 18
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: deleted_at
-      label: Deleted At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: deleted_by
-      label: Deleted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: deleted_at
-      label: Deleted At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: assigned_by
-      label: Assigned By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: category
-      label: Category
-      hint: null
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: special_requests
+      label: Special Requests or Comments
+      hint: Add any other requests or comments for the event organizers.
       type: text
       options: []
       required: false

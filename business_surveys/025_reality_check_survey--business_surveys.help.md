@@ -1,38 +1,38 @@
-# Reality Check Survey - Help Guide
+# Coaching Reality Check Survey - Help Guide
+
 ## Purpose
-The Reality Check Survey form is designed to gather information about your thoughts, feelings, and experiences related to your current reality. This form helps you reflect on your goals, actions, and expectations, and is useful for personal or professional development, goal-setting, or self-reflection.
+This survey is a structured reflection tool used in coaching sessions to help a client take stock of a specific area of their life or work. A coach sends it to a client before a session, and the client completes it to clarify their current situation, what matters to them, their goals, and the obstacles in the way. It collects the client's focus area, situation, challenges, a concrete next action, and how committed they feel to taking it.
 
-## How To Complete This Form
-To complete this form, simply follow these steps:
+## How to Complete This Form
+Complete this before your next coaching session so you and your coach can make the most of the time:
 
-1. Answer the questions truthfully and thoroughly, providing as much detail as possible.
-2. Use the text fields to provide your thoughts, feelings, and experiences.
-3. Select the options that best match your answers.
+1. Choose the area you want to work on, then describe your current situation in plain, honest terms.
+2. Answer the goal, challenge, and confidence questions based on how you feel right now.
+3. In "What is one next action you can take this week?", name one small, concrete step you can actually do.
+4. Leave your name if you would like your coach to review your answers with you.
 
 ## Field-by-Field Explanation
 
-* **1. What is the purpose of this form?**: This field is not used in this form, but it's included to guide you through the form's purpose.
-* **2. What would you like to know more about?**: Please share the specific topic or area you're interested in learning more about.
-* **3. What are you currently doing?**: Describe your current actions, behaviors, or activities related to the topic.
-* **4. What do you wish to accomplish?**: State your goals, objectives, or outcomes you're trying to achieve.
-* **5. What are some challenges you face?**: List any obstacles, difficulties, or hindrances you're experiencing.
-* **6. How would you rate the importance?**: Select the level of importance for the current task or activity (High, Medium, Low).
-* **7. What is your current reality?**: Provide a detailed description of your current situation, state of mind, or environment.
-* **8. What would you like to see change in?**: Specify areas or aspects you'd like to change or improve.
-* **9. What would you do differently?**: Describe alternative actions or approaches you would take if you could.
-* **10. What can I do to help you?**: This field is not directly applicable to this form.
-* **11. What is the next action?**: Indicate the next step or task you plan to take.
-* **12. What is the next step?**: Describe the next action or activity you'll take.
-* **13. What do you expect from me?**: This field is not applicable to this form.
-* **14. What do you expect from others?**: This field is not applicable to this form.
-* **15. What have you learned?**: Share any insights, knowledge, or breakthroughs you've gained.
-* **16. What would you do differently if you could?**: Describe alternative actions or approaches you would take if you had the opportunity.
-* **17. What would you do more often?**: Indicate activities or behaviors you'd like to increase or repeat.
-* **18. What would you do less often?**: Describe actions or behaviors you'd like to decrease or avoid.
-* **19. What have you done recently?**: Provide details about your recent activities or experiences.
-* **20. What will you do this week?**: Indicate the next actions or tasks you plan to take.
-* **21. What is the most important thing?**: Identify the most critical aspect or activity.
-* **22. What is the least important thing?**: Describe the least critical aspect or activity.
-* **23. What is the next most important thing?**: Indicate the next most important task or activity.
-* **24. What would you like to do next?**: Specify the next action or step you'd like to take.
-* **25. Do you have any other thoughts?**: Share any additional thoughts, ideas, or concerns you have.
+* **Your name** (text, optional): If you would like your coach to review this with you.
+* **What area is this reality check about?** (select_one, required): The part of your life or work you want to focus on.
+* **Describe your current situation** (text, required): Where things stand right now in this area, written honestly.
+* **What matters most to you about this?** (text, required): Why this area is important to you at this time.
+* **What would you like to accomplish?** (text, required): The outcome you are hoping for.
+* **What challenges are standing in your way?** (text, required): The obstacles, doubts, or practical barriers you face.
+* **How important is this to you right now?** (select_one, required): How much this matters to you at this moment.
+* **How confident are you that you can move forward?** (select_one, required): Your belief in your ability to take the next step.
+* **What would you most like to see change?** (text, optional): The change you hope for in this area.
+* **What have you tried so far?** (text, optional): Steps or approaches you have already tried.
+* **What resources or support do you have?** (text, optional): Skills, people, tools, or time you can draw on.
+* **What is one next action you can take this week?** (text, required): A single, concrete step you can take within the next week.
+* **How committed are you to taking that action?** (select_one, required): How likely you are to follow through.
+* **Anything else your coach should know?** (text, optional): Any other thoughts or concerns.
+
+## Before publishing
+Review these points before making this survey live:
+
+- **Do not present it as therapy or diagnosis**: This is a coaching reflection tool. Do not frame it as a mental-health assessment or a diagnostic instrument, and avoid implying it replaces professional care if the respondent mentions serious distress.
+- **Clarify confidentiality up front**: Tell respondents how their answers are used and who can see them, since coaching answers can contain sensitive personal information.
+- **Respect autonomy on the next-action question**: The "next action" is the client's own commitment. A coach should help shape it, but the form should not push a specific goal or promise specific outcomes.
+- **Handle personal data carefully**: This survey collects personal reflections and possibly names. Update your privacy notice to explain how long responses are kept and how they are stored.
+- **Test the survey**: Submit a test response to confirm required fields and that all select options display correctly on mobile devices.

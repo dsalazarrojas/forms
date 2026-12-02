@@ -1,44 +1,34 @@
 # Website Onboarding Form - Help Guide
+
 ## Purpose
-The "Website Onboarding Form" is designed to collect information about your company and website for marketing or onboarding purposes. Please fill out this form to help us better understand your business.
+
+This form collects the company and website details a marketing team needs to onboard a new client's site onto their platform or services. A client contact fills it out once at the start of the engagement, and the account team uses it to configure the website, set expectations, and avoid back-and-forth. It collects company basics, the site URL, contact information, company size and industry, website type, and a description of what the site does.
 
 ## How To Complete This Form
 
-1. **Company Name**: Enter the name of your company.
-2. **Website URL**: Enter the URL of your website.
-3. **Email**: Enter a valid email address associated with your company.
-4. **Company Size**: Select the size of your company from the options provided.
-5. **Company Industry**: Select the industry your company belongs to from the options provided.
-6. **Company Type**: Select the type of company you have from the options provided.
-7. **Company Description**: Provide a brief description of your company.
-8. **Website Domain**: Enter the domain name of your website.
-9. **Phone**: Enter your company's phone number.
-10. **Address**: Enter your company's address.
-11. **Country**: Select the country where your company is located from the options provided.
-12. **Region**: Select the region where your company is located from the options provided.
-13. **City**: Enter the city where your company is located.
-14. **Zip**: Enter the zip code of your company's location.
-15. **Website Type**: Select the type of website you have from the options provided.
+1. Enter your **Company Name** and the **Website URL** you want onboarded. Make sure the URL is the full address (for example, https://www.example.com).
+2. Provide the **Contact Email** we should use for all communication, and optionally a **Contact Phone**.
+3. Select the **Company Size** and **Primary Industry** that best describe your company.
+4. In **Website Type**, choose what kind of site it is (e-shop, blog, corporate site, landing page, or other).
+5. In **Website Description**, explain what the website does and who it serves — the more specific, the better we can configure it.
+6. Select your **Country**, and use **Additional Notes** for anything else we should know before we start.
 
 ## Field-by-Field Explanation
 
-* **Company Name** (text, required): Enter the name of your company.
-* **Website URL** (text, required): Enter the URL of your website.
-* **Email** (email, required): Enter a valid email address associated with your company.
-* **Company Size** (select_one, required): Select the size of your company from the options provided.
-* **Company Industry** (select_multiple, required): Select the industry your company belongs to from the options provided.
-* **Company Type** (select_multiple, required): Select the type of company you have from the options provided.
-* **Company Description** (note, required): Provide a brief description of your company.
-* **Website Domain** (text, required): Enter the domain name of your website.
-* **Phone** (text, optional): Enter your company's phone number.
-* **Address** (text, optional): Enter your company's address.
-* **Country** (select_multiple, required): Select the country where your company is located from the options provided.
-* **Region** (select_multiple, optional): Select the region where your company is located from the options provided.
-* **City** (text, optional): Enter the city where your company is located.
-* **Zip** (text, optional): Enter the zip code of your company's location.
-* **Website Type** (select_multiple, optional): Select the type of website you have from the options provided.
-* **Company Name** (text, optional): Enter the name of your company (this field is not required due to duplication).
-* **Website Description** (text, optional): Provide a brief description of your website.
-* **Website Domain** (text, optional): Enter the domain name of your website (this field is likely a duplication).
-* **Phone** (text, optional): Enter your company's phone number (this field is likely a duplication).
-* **Address** (text, optional): Enter your company's address (this field is likely a duplication).
+* **Company Name**: Your company's name, used to set up the account.
+* **Website URL**: The full web address of the site being onboarded.
+* **Contact Email**: The address for all onboarding communication.
+* **Contact Phone** (optional): A phone number in case email isn't enough.
+* **Company Size**: Number of employees, used to right-size the setup.
+* **Primary Industry**: The sector your company operates in.
+* **Website Type**: What kind of website you're onboarding — this affects how we configure it.
+* **Website Description**: What the site does and who it serves.
+* **Country**: Where your company is based.
+* **Additional Notes** (optional): Anything else relevant to the onboarding.
+
+## Before Publishing
+
+- Confirm how submissions are routed — decide which mailbox or team receives each onboarding request, and set up an acknowledgment so the submitter knows it was received.
+- Do not ask for payment details, passwords, or server credentials in this form; collect sensitive access separately and only after the relationship is established.
+- If the form collects personal contact data, tell users how it will be used and follow your organization's privacy policy and retention practices.
+- List the website types and industries that match the service you actually provide, and adjust the options if your offering is narrower than the choices above.

@@ -1,185 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: material_order_form
+    title: Construction Material Order Request
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Person to call about this order, usually the foreman or project coordinator.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: company
-      label: Company
-      hint: (Company Name)
+      label: Company Name
+      hint: Contractor or firm placing the order, for the purchase record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Receives the order confirmation and any supplier questions.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Daytime number for delivery scheduling and driver coordination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: job_title
-      label: Job Title
-      hint: null
+      name: project_name
+      label: Project Name Or Number
+      hint: The job this material is for, matching your project tracking sheet.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: location
-      label: Location
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Full jobsite address including gate codes or dock instructions if any.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: material_type
       label: Material Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: material_order_id
-      label: Material Order Id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: options
-      label: Options
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: submit
-      label: Submit
-      hint: null
+      hint: The main trade category for this order.
       type: select_one
       options:
-      - Submit
-      - Cancel
+      - Lumber And Framing
+      - Concrete And Masonry
+      - Steel
+      - Electrical
+      - Plumbing
+      - Drywall And Insulation
+      - Roofing
+      - Other
       required: true
+    - id: 8
+      name: material_specs
+      label: Material Specifications
+      hint: Sizes, grades, and product codes, such as 2x6 SPF #2 or Type N mortar.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: quantity
+      label: Quantity
+      hint: How much you need in the unit selected below.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: unit
+      label: Unit Of Measure
+      hint: The unit your quantity is counted in.
+      type: select_one
+      options:
+      - Pieces
+      - Sheets
+      - Bags
+      - Cubic Yards
+      - Tons
+      - Linear Feet
+      - Other
+      required: true
+    - id: 11
+      name: needed_by_date
+      label: Needed By Date
+      hint: Date the material must be on site to keep the schedule.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: delivery_method
+      label: Delivery Method
+      hint: How the material should reach you.
+      type: select_one
+      options:
+      - Deliver To Jobsite
+      - Will-Call Pickup
+      - Supplier Direct Ship
+      required: true
+    - id: 13
+      name: approved_by
+      label: Approved By
+      hint: Name of the project manager or owner who signed off on this order, if approval is complete.
+      type: text
+      options: []
+      required: false
     - id: 14
       name: notes
       label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_id
-      label: Form Id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: user_id
-      label: User Id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: deleted_at
-      label: Deleted At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: deleted_by
-      label: Deleted By
-      hint: null
+      hint: Anything else the supplier needs, such as partial-delivery rules or lift requirements.
       type: text
       options: []
       required: false

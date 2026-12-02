@@ -1,41 +1,36 @@
-# industrial_equipment_inspection_checklist_form - Help Guide
+# Industrial Equipment Inspection Checklist Form - Help Guide
+
 ## Purpose
 
-This form is designed to gather information about the inspection and maintenance history of industrial equipment. The goal is to keep a record of equipment inspections, safety hazards, and maintenance needs to prevent accidents and equipment failure.
+This form records routine safety and maintenance inspections for industrial equipment such as presses, conveyors, forklifts, or shop machinery. It is used by trained inspectors and supervisors to document the equipment's condition, flag hazards, track maintenance status, and authorize or restrict continued use.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in the General Info section with the general details about the equipment, such as its name and description.
-2. Select the Inspection Date from the calendar and fill in the Inspector Name field with the name of the person performing the inspection.
-3. Enter the Location where the equipment is used.
-4. Describe the Equipment in detail, including its purpose and any relevant specifications.
-5. Choose the Inspection Type (e.g., Daily, Weekly, Monthly) and specify the Inspection Frequency (e.g., Daily, Weekly, Monthly, Quarterly, Semi-Annually, Annually).
-6. Identify any Safety Hazards found during the inspection.
-7. Check the Functionality of the equipment (e.g., True or False).
-8. Check the Maintenance Status (e.g., Up-to-Date, Due for Maintenance, Overdue).
-9. Add any Comments about the inspection.
-10. Add any Signatures from relevant personnel.
+Enter the inspection date, your name, and the equipment identification and location. Select the inspection type and complete each checklist item as Pass, Fail, or Not Applicable. Record any hazards and required corrective actions, then sign to certify the inspection. If the overall condition is Fail, tag the equipment out of service and notify supervision immediately.
 
 ## Field-by-Field Explanation
 
-* **General Info** (General Info, Note, Required: False): This section is for general information about the equipment, such as its name and description.
-* **Inspection Date** (Inspection Date, Date, Required: False): Enter the date of the inspection.
-* **Inspector Name** (Inspector Name, Text, Required: False): Enter the name of the person performing the inspection.
-* **Location** (Location, Text, Required: False): Enter the location where the equipment is used.
-* **Equipment Description** (Equipment Description, Text, Required: False): Provide a detailed description of the equipment.
-* **Inspection Type** (Inspection Type, Select One, Required: False): Choose the type of inspection (e.g., Daily, Weekly, Monthly).
-*   * **Inspection Frequency** (Inspection Frequency, Select Multiple, Required: False): Specify how often the inspection is performed (e.g., Daily, Weekly, Monthly, Quarterly, Semi-Annually, Annually).
-*   * **Safety Hazards** (Safety Hazards, Select Multiple, Required: False): Identify any safety hazards found during the inspection.
-*   * **Functionality** (Functionality, Select Multiple, Required: False): Check if the equipment is functioning properly (e.g., True or False).
-*   * **Maintenance Status** (Maintenance Status, Select Multiple, Required: False): Check the maintenance status of the equipment (e.g., Up-to-Date, Due for Maintenance, Overdue).
-*   * **Comments** (Comments, Text, Required: False): Add any comments about the inspection.
-*   * **Signatures** (Signatures, Text, Required: False): Add any signatures from relevant personnel.
+* **Inspection Date** (`inspection_date`, date, required): Date you performed the inspection.
+* **Inspector Name** (`inspector_name`, text, required): Person who physically inspected the equipment.
+* **Equipment Name or ID** (`equipment_name`, text, required): Asset tag or serial number so records trace to the correct machine.
+* **Equipment Location** (`equipment_location`, text, required): Where the equipment is installed.
+* **Inspection Type** (`inspection_type`, select_one, required): Daily checks are brief visual checks; quarterly and annual are deeper audits.
+* **Overall Equipment Condition** (`overall_condition`, select_one, required): Pass means safe to operate; Fail means do not operate until corrected.
+* **Safety Guards and Shields in Place** (`safety_guards`, select_one, required): Confirm guards are present and secure.
+* **Emergency Stop Functions Correctly** (`emergency_stop`, select_one, required): Physically test the e-stop.
+* **Lubrication and Fluid Levels** (`lubrication`, select_one, required): Check levels against marked ranges.
+* **Electrical Connections and Wiring** (`electrical_condition`, select_one, required): Look for exposed wires, loose connections, or heat damage.
+* **Maintenance Status** (`maintenance_status`, select_one, required): Whether scheduled maintenance is current, due, or overdue.
+* **Hazards or Defects Found** (`hazards_found`, text, optional): Free-text description of anything abnormal.
+* **Corrective Action Required** (`corrective_action`, text, optional): Who will do what by when; leave blank only if no action is needed.
+* **Inspector Signature** (`inspector_signature`, text, required): Typed name certifies the inspection data is accurate to your knowledge.
+
+## Before Publishing
+
+This checklist supports workplace safety programs but does not by itself certify compliance with OSHA, ANSI, or manufacturer requirements. Ensure inspection frequency and checklist items match the equipment manual and your site's safety plan, and have a qualified person define lockout/tagout and out-of-service procedures for any Fail result. Completed inspections may be safety records — store them securely and retain them per your document retention policy. A typed name in the signature field is an acknowledgement, not a legally binding electronic signature unless your organization has adopted that process. Tailor the checklist items to each equipment type rather than using one generic form for all machines.
 
 ## Tips
 
-* Make sure to fill in all relevant fields to ensure accurate documentation.
-* Use the Inspection Type and Inspection Frequency fields to schedule future inspections.
-* Check the Maintenance Status regularly to prevent equipment failure.
-* Add Comments and Signatures as needed to provide additional context.
+* Never mark Pass without physically checking the item.
+* Photograph serious defects and reference the photo in the hazards field.
+* If anything is marked Fail, do not leave the equipment in service while awaiting paperwork.

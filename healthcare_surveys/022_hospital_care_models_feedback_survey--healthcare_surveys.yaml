@@ -4,143 +4,70 @@ inputSchema:
     title: Hospital Care Models Feedback Survey
     pages:
     - id: 1
-      name: hospital_care_models_survey
-      label: Hospital Care Models Feedback Survey
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: category
-      label: Category
-      hint: null
+      label: Care Model
+      hint: Which hospital care model did you receive care under?
       type: select_one
       options:
       - General Medicine
       - General Surgery
+      - Maternity Care
+      - Pediatrics
+      - Outpatient Care
+      - Emergency Care
       - Other
+      required: true
+    - id: 2
+      name: visit_date
+      label: Date of Care
+      hint: The date you received care under this model.
+      type: date
+      options: []
       required: false
     - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: care_experience
-      label: Care Experience
-      hint: null
+      label: Rating of Care
+      hint: Rate the medical care you received from 1 (poor) to 10 (excellent).
       type: number
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: service_delivery
-      label: Service Delivery
-      hint: null
+      label: Service Delivery Rating
+      hint: Rate how smoothly services were delivered, from 1 (poor) to 10 (excellent).
       type: number
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: patient_satisfaction
-      label: Patient Satisfaction
-      hint: null
+      label: Overall Satisfaction Rating
+      hint: Rate your overall satisfaction with the care model, from 1 (dissatisfied) to 10 (very satisfied).
       type: number
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: overall_experience
       label: Overall Experience
-      hint: null
-      type: select_multiple
-      options:
-      - Positive
-      - Negative
-      - Neutral
-      required: false
-    - id: 8
-      name: recommended
-      label: Recommended
-      hint: null
+      hint: How would you describe your overall experience with this care model?
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 9
+      - Positive
+      - Neutral
+      - Negative
+      required: true
+    - id: 7
+      name: recommended
+      label: Would You Recommend This Care Model?
+      hint: Would you recommend this care model to family or friends?
+      type: select_one
+      options:
+      - 'Yes, I would recommend it'
+      - 'No, I would not recommend it'
+      required: true
+    - id: 8
       name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: updated_by
-      label: Updated By
-      hint: null
+      label: Additional Comments
+      hint: Share anything else about your experience, including what worked well or what could improve.
       type: text
       options: []
       required: false

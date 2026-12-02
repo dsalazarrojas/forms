@@ -1,26 +1,32 @@
-# disaster_recovery_plan_form - Help Guide
+# Disaster Recovery Plan Form - Help Guide
+
 ## Purpose
-This form is used to collect information for disaster recovery planning, including contact details, recovery planning, and services affected by a disaster.
+This form documents an organization's disaster recovery plan for a specific department or business unit. It is completed by plan owners, IT leads, or continuity managers. The form captures who owns the plan, which critical services are protected, recovery targets and backup methods, and when the plan was last tested.
 
 ## How To Complete This Form
-1. Fill out the form in a quiet and distraction-free environment.
-2. Ensure you have all necessary documents and materials readily available.
-3. Complete the form according to your company's policies and procedures.
-4. Double-check your answers for accuracy and completeness.
-5. Submit the form to the designated authority for review and approval.
+1. Enter the plan title, department, and the owner name and email.
+2. List the critical services covered and select the recovery time objective.
+3. Describe the backup strategy and emergency communication approach.
+4. Enter the last test date and any additional notes about gaps or next steps.
 
 ## Field-by-Field Explanation
-* **Contact Details** (`contact_details`, `text`, required): Enter your name, title, department, phone number, and email address to enable communication and facilitate contact in case of an emergency.
-* **Recovery Planning** (`recovery_planning`, `text`, required): Describe the steps taken to ensure business continuity and recovery in case of a disaster, including emergency preparedness, response, and recovery procedures.
-* **Service 1** (`service1`, `select_one`, optional): Choose the service that best describes your role or department in the organization, from the list: Service A, Service B, Service C.
-* **Service 2** (`service2`, `select_multiple`, optional): Select all services that are affected by the disaster, from the list: Service D, Service E.
-* **Notes** (`notes`, `text`, optional): Provide any additional comments or explanations related to the services affected or recovery process.
-* **Submitter** (`submitter`, `text`, optional): Enter your name and title to confirm your identity and authorization to submit the form.
-* **Service 1** and **Service 2** are optional fields, as they are not required for the form to be considered complete.
-* **Notes** and **Submitter** are also optional fields.
+
+* **Plan Title** (plan_title, text, required): Descriptive name so the plan can be found later, for example "Finance Systems Recovery Plan 2026."
+* **Department or Business Unit** (department, text, required): Team, location, or system scope this plan applies to.
+* **Plan Owner Name** (plan_owner_name, text, required): Person accountable for keeping the plan current.
+* **Plan Owner Email** (plan_owner_contact, email, required): Contact for questions or activation of the plan.
+* **Critical Services Covered** (critical_services, text, required): Core applications, equipment, or operations that must be restored first.
+* **Recovery Time Objective** (recovery_objective, select_one, optional): Target restoration window — Less than 4 hours, 4 to 24 hours, 1 to 3 days, or More than 3 days.
+* **Backup Strategy** (backup_strategy, text, optional): Where backups live, how often they run, and how they will be restored.
+* **Emergency Communication Plan** (communication_plan, text, optional): Channels and contacts for notifying staff, leadership, and customers during a disruption.
+* **Last Test Date** (last_tested_date, date, optional): Most recent drill or tabletop exercise date.
+* **Additional Notes** (notes, text, optional): Assumptions, dependencies, or follow-up actions.
 
 ## Tips
-* Be thorough and accurate in providing information.
-* Follow company policies and procedures.
-* If unsure about any field, ask for clarification or guidance.
-* Review and submit the form carefully to avoid mistakes.
+
+* Keep descriptions concise and specific to what staff would actually do in an outage.
+* Attach the full plan document elsewhere if needed — this form is the summary record.
+
+## Before publishing
+
+This form records internal planning information; it does not certify compliance with any standard such as ISO 22301, SOC 2, or NIST, and a completed form does not mean the plan has been tested or will succeed. Verify that recovery targets, service lists, and contacts match your current continuity documentation before publishing, and restrict access to the collected data because it contains operational details. Schedule a real test or tabletop exercise after publishing and keep the plan accessible offline for use during an actual outage.

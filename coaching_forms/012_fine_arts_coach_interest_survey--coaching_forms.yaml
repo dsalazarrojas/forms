@@ -1,99 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: fine arts coach interest survey
+    title: Fine Arts Coach Interest Survey
     pages:
     - id: 1
-      name: introduction
-      label: What do you think is the best use of a coach?
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your first and last name, as you would like it to appear on program materials.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: experience_level
-      label: What level of experience do you have with coaching?
-      hint: null
-      type: select_one
-      options:
-      - beginner
-      - intermediate
-      - advanced
-      - no experience
-      required: false
+      name: email_address
+      label: Email Address
+      hint: We send your survey results and next steps here. Please double-check for typos.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: program_type
-      label: What type of program are you interested in?
-      hint: null
-      type: select_multiple
-      options:
-      - coaching
-      - mentoring
-      - both
-      required: false
-    - id: 4
-      name: art_form
-      label: Which art form do you have experience in?
-      hint: null
-      type: select_multiple
-      options:
-      - music
-      - visual
-      - dance
-      - theater
-      required: false
-    - id: 5
-      name: preferred_language
-      label: What is your preferred language to communicate?
-      hint: null
+      name: coaching_experience
+      label: How would you describe your coaching experience?
+      hint: Count any setting where you taught or coached others in your art form, paid or volunteer.
       type: select_one
       options:
-      - english
-      - french
-      - spanish
+      - No Experience Yet
+      - Beginner (Less Than 1 Year)
+      - Intermediate (1 to 3 Years)
+      - Advanced (More Than 3 Years)
+      required: true
+    - id: 4
+      name: art_disciplines
+      label: Which fine arts disciplines are you able to coach?
+      hint: Select every discipline you could confidently lead a session in today.
+      type: select_multiple
+      options:
+      - Music
+      - Visual Arts
+      - Dance
+      - Theater
+      required: true
+    - id: 5
+      name: best_use_of_coach
+      label: In your opinion, what is the best use of a coach in our programs?
+      hint: A short paragraph is fine. We want your teaching philosophy in your own words.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: availability
-      label: When can you start the program?
-      hint: Please choose the earliest date you can start
-      type: date
-      options: []
+      name: program_formats
+      label: Which program formats are you interested in leading?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - One-on-One Coaching
+      - Group Classes and Workshops
+      - Ongoing Mentorship
+      - Competition or Performance Preparation
       required: false
     - id: 7
+      name: start_availability
+      label: What is the earliest date you could start?
+      hint: Pick the first day you would be available to take on participants.
+      type: date
+      options: []
+      required: true
+    - id: 8
       name: preferred_time
-      label: Which of the following time slots do you prefer?
-      hint: null
+      label: Which session times work best for you?
+      hint: Choose the window you could commit to most weeks.
       type: select_one
       options:
-      - morning
-      - afternoon
-      - evening
-      - any
-      required: false
-    - id: 8
-      name: contact_info
-      label: Do you have any additional contact information?
-      hint: null
-      type: text
-      options: []
+      - Weekday Mornings
+      - Weekday Afternoons
+      - Weekday Evenings
+      - Weekends
+      - Flexible
       required: false
     - id: 9
-      name: other_programs
-      label: Are you interested in other programs offered by our organization?
-      hint: null
+      name: preferred_language
+      label: What language would you prefer to communicate in?
+      hint: We use this to match you with participants and staff.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - English
+      - French
+      - Spanish
       required: false
     - id: 10
-      name: follow_up
-      label: How would you like to be contacted for follow-up questions?
-      hint: null
+      name: other_programs_interest
+      label: Would you like to hear about other programs at our organization?
+      hint: We will only send information about other programs if you say yes.
       type: select_one
       options:
-      - email
-      - phone
-      - chat
-      - text
+      - 'Yes, Tell Me About Other Programs'
+      - 'No, Just This Program'
+      required: false
+    - id: 11
+      name: follow_up_method
+      label: How should we reach you with follow-up questions?
+      hint: Pick the method you check most often.
+      type: select_one
+      options:
+      - Email
+      - Phone Call
+      - Text Message
+      - Video Chat
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Is there anything else you would like us to know?
+      hint: Certifications, portfolio links, scheduling constraints, or anything else relevant.
+      type: text
+      options: []
       required: false

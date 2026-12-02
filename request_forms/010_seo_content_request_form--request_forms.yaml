@@ -1,193 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: seo_content_request_form
+    title: SEO Content Request Form
     pages:
     - id: 1
-      name: form_fields
-      label: Form Fields
-      hint: null
+      name: requester_name
+      label: Your name
+      hint: Enter your first and last name so the content team knows who to reach out to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: request_for
-      label: Request For
-      hint: null
+      name: requester_email
+      label: Your email address
+      hint: We will use this to confirm your request and ask any clarifying questions.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: requester_department
+      label: Your department (optional)
+      hint: Enter the department you are requesting content on behalf of.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: content_type
-      label: Type Of Content
-      hint: null
-      type: select_multiple
-      options:
-      - blog posts
-      - brand articles
       required: false
     - id: 4
+      name: content_type
+      label: Type of content
+      hint: Select all formats that fit your request. We may suggest a format if the brief is a better fit for another.
+      type: select_multiple
+      options:
+      - Blog post
+      - Brand article
+      - Product page copy
+      - Landing page
+      - Social media post
+      - White paper
+      - Video script
+      - Other
+      required: true
+    - id: 5
       name: content_topic
-      label: Topic
-      hint: null
+      label: Content topic
+      hint: Describe what the content should be about, including any specific angle or focus you have in mind.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: target_audience
-      label: Target Audience
-      hint: null
-      type: select_multiple
-      options:
-      - new customers
-      - existing customers
-      required: false
+      required: true
     - id: 6
-      name: posting_platforms
-      label: Posting Platforms
-      hint: null
+      name: content_goal
+      label: Primary goal of the content
+      hint: Choose the main outcome you want this piece to achieve.
+      type: select_one
+      options:
+      - Search traffic (SEO)
+      - Lead generation
+      - Brand awareness
+      - Customer education
+      - Sales support
+      - Other
+      required: true
+    - id: 7
+      name: target_audience
+      label: Target audience
+      hint: Select who this content is written for.
       type: select_multiple
       options:
-      - website
-      - social media
-      - blog
+      - New customers
+      - Existing customers
+      - Business decision makers
+      - Job seekers
+      - Industry professionals
+      - General public
+      required: true
+    - id: 8
+      name: posting_platforms
+      label: Where will this be published?
+      hint: Select all platforms where the finished content should appear.
+      type: select_multiple
+      options:
+      - Company website
+      - Company blog
+      - Social media
+      - Email newsletter
+      - Third-party sites
+      required: true
+    - id: 9
+      name: content_length
+      label: Desired length
+      hint: Choose the length you have in mind. If unsure, leave it to the writer.
+      type: select_one
+      options:
+      - Short (under 500 words)
+      - Medium (500 - 1,500 words)
+      - Long (over 1,500 words)
+      - Not sure
       required: false
-    - id: 7
+    - id: 10
       name: desired_publish_date
-      label: Desired Publish Date
-      hint: null
+      label: Desired publish date
+      hint: Select the date you would like the content to go live. The team will confirm whether it is achievable.
       type: date
       options: []
       required: false
-    - id: 8
-      name: content_length
-      label: Content Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: submission_type
-      label: Submission Type
-      hint: null
-      type: select_one
-      options:
-      - brand story
-      - product info
-      - blog post
-      required: false
-    - id: 10
-      name: submitter
-      label: Submitter
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 11
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
+      name: keywords
+      label: Target keywords (optional)
+      hint: List the search terms or phrases the content should aim to rank for, separated by commas.
       type: text
       options: []
       required: false
     - id: 12
-      name: marketing_agency
-      label: Marketing Agency
-      hint: null
-      type: select_one
-      options:
-      - agency1
-      - agency2
-      - agency3
+      name: call_to_action
+      label: Desired call to action (optional)
+      hint: What should readers be prompted to do at the end, such as "Request a demo" or "Subscribe"?
+      type: text
+      options: []
       required: false
     - id: 13
-      name: submitter_company
-      label: Submitter Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: submitter_notes
-      label: Submitter Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submitter_title
-      label: Submitter Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitter_department
-      label: Submitter Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submitter_job_title
-      label: Submitter Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submitter_address
-      label: Submitter Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitter_city
-      label: Submitter City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitter_state
-      label: Submitter State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitter_postal
-      label: Submitter Postal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_country
-      label: Submitter Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitter_notes
-      label: Submitter Notes
-      hint: null
+      name: notes
+      label: Additional notes
+      hint: Add links to reference materials, examples you like, or anything else the writer should know.
       type: text
       options: []
       required: false

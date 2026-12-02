@@ -1,189 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: criminal_conviction_declaration_form
+    title: Criminal Conviction Declaration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it appears on your official records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it appears on your official records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: Address
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to distinguish your records from others with a similar name.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: criminal_history
-      label: Criminal History
-      hint: null
+      name: current_address
+      label: Current Address
+      hint: Your current street address, for identification and correspondence.
       type: text
       options: []
       required: false
     - id: 5
-      name: date_of_conviction
+      name: have_conviction
+      label: Do You Have Any Criminal Convictions to Declare?
+      hint: Select Yes if you have been convicted of any criminal offense that this form is asking about.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 6
+      name: conviction_date
       label: Date of Conviction
-      hint: null
+      hint: The date the conviction was entered. Leave blank if you answered No above.
       type: date
       options: []
       required: false
-    - id: 6
+    - id: 7
       name: nature_of_conviction
       label: Nature of Conviction
-      hint: null
+      hint: Select the class of offense you were convicted of.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: offense
-      label: Offense
-      hint: null
-      type: text
-      options: []
+      - Felony
+      - Misdemeanor
+      - Infraction
+      - Other
       required: false
     - id: 8
-      name: offense_type
-      label: Offense Type
-      hint: null
+      name: offense_description
+      label: Offense Description
+      hint: Briefly describe the offense you were convicted of, as it appears on the court record.
       type: text
       options: []
       required: false
     - id: 9
-      name: court_case_number
-      label: Court Case Number
-      hint: null
+      name: court_name
+      label: Court Name
+      hint: The name of the court that entered the conviction.
       type: text
       options: []
       required: false
     - id: 10
-      name: court_name
-      label: Court Name
-      hint: null
+      name: case_number
+      label: Case or Docket Number
+      hint: The case or docket number assigned by the court, if you have it.
       type: text
       options: []
       required: false
     - id: 11
-      name: location
-      label: Location
-      hint: null
+      name: offense_location
+      label: Offense Location
+      hint: The city and state or country where the offense took place.
       type: text
       options: []
       required: false
     - id: 12
-      name: case_status
-      label: Case Status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: sentence_date
+      label: Date of Sentence
+      hint: The date the sentence was imposed, if you were sentenced.
+      type: date
+      options: []
       required: false
     - id: 13
-      name: date_of_sentence
-      label: Date of Sentence
-      hint: null
-      type: date
+      name: sentence_length
+      label: Sentence Length
+      hint: The sentence you received, for example 18 months probation or a fine of $500.
+      type: text
       options: []
       required: false
     - id: 14
-      name: sentence_length
-      label: Sentence Length
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: offense_details
-      label: Offense Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: offense_description
-      label: Offense Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: conviction_date
-      label: Conviction Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: conviction_docket_number
-      label: Conviction Docket Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: sentence_date
-      label: Sentence Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: offense_location
-      label: Offense Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: court_case_type
-      label: Court Case Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: court_level
-      label: Court Level
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: case_number
-      label: Case Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: case_status
       label: Case Status
-      hint: null
-      type: select_multiple
+      hint: Select the current status of the conviction and any related sentence.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Completed
+      - On Probation or Parole
+      - Ongoing or Appealing
+      - Expunged or Sealed
+      - Other
       required: false
-    - id: 25
+    - id: 15
       name: additional_info
-      label: Additional Info
-      hint: null
+      label: Additional Information
+      hint: Anything else relevant to the declaration, such as related cases or circumstances you want to explain.
       type: text
       options: []
       required: false

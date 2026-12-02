@@ -1,54 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: vendor_invoice_submission_form_denver_janitorial_company
+    title: Denver Janitorial Vendor Invoice Submission
     pages:
     - id: 1
-      name: invoice_date
-      label: Invoice Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
-      name: due_date
-      label: Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: vendor_name
-      label: Vendor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: vendor_email
-      label: Vendor Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: invoice_number
       label: Invoice Number
-      hint: null
-      type: number
+      hint: Enter the invoice number exactly as printed on the invoice document.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: invoice_date
+      label: Invoice Date
+      hint: Select the date the invoice was issued.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: due_date
+      label: Payment Due Date
+      hint: Select the date payment is due according to the invoice terms.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: vendor_name
+      label: Vendor Legal Name
+      hint: Enter the vendor's full legal business name as it appears on the W-9 or contract.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: vendor_email
+      label: Vendor Email Address
+      hint: Enter the remittance email where payment confirmations should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: phone_number
+      label: Vendor Phone Number
+      hint: Enter the vendor contact phone including area code for questions about the invoice.
+      type: text
       options: []
       required: false
     - id: 7
       name: total_amount
-      label: Total Amount
-      hint: null
+      label: Total Invoice Amount
+      hint: Enter the total amount due in dollars, numbers only (e.g., 1250.50).
       type: number
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: service_period
+      label: Service Period or Work Description
+      hint: Briefly describe services, dates of work, or location serviced (e.g., Janitorial - Building A, Jan 1-15).
+      type: text
+      options: []
+      required: true

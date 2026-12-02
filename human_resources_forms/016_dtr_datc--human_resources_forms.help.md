@@ -1,64 +1,35 @@
-# Dtr Datc - Help Guide
+# Daily Time Record - Attendance and Overtime Log - Help Guide
+
 ## Purpose
-This form is designed to track time-related data, likely for attendance or scheduling purposes. It is intended to be completed by a single user, possibly a supervisor or administrator, and is likely part of a broader system for tracking employee attendance or work hours.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Select the correct time-in and time-out times for each of the 8 shifts or periods.
-2. Choose the late arrival status for each shift.
-3. Select the overtime status for each shift.
-4. Choose the grooming level for each shift.
-5. Enter the dates for time-in and time-out for each of the 6 additional shifts.
+Records one work period's actual attendance so supervisors, HR clerks, and payroll staff can verify what time clock entries an employee actually made. It captures clock-in and clock-out times, minutes late, overtime hours, and a daily grooming/appearance rating, and attaches the calendar date to each clocked entry so the log lines up with the approved on-duty schedule. The result supports attendance review and the overtime figures that feed payroll.
 
-## Field-by-Field Explanation
-* **Time-in** (required): Select the time you arrived at work for the first shift.
-* **Time-out** (required): Select the time you left work for the first shift.
-* **Late** (required): Choose how late you arrived for the first shift (1-20 minutes late).
-* **Overtime** (required): Choose how many overtime hours you worked during the first shift (1-20 hours).
-* **Grooming** (required): Choose your level of grooming for the first shift (1-20).
-* **Time In 1** (required): Select the time you arrived at work for the second shift.
-* **Time Out 1** (required): Select the time you left work for the second shift.
-* **Late 1** (required): Choose how late you arrived for the second shift (1-20 minutes late).
-* **Overtime 1** (required): Choose how many overtime hours you worked during the second shift (1-20 hours).
-* **Grooming 1** (required): Choose your level of grooming for the second shift (1-20).
-* **Time In 2** (required): Select the time you arrived at work for the third shift.
-* **Time Out 2** (required): Select the time you left work for the third shift.
-* **Late 2** (required): Choose how late you arrived for the third shift (1-20 minutes late).
-* **Overtime 2** (required): Choose how many overtime hours you worked during the third shift (1-20 hours).
-* **Grooming 2** (required): Choose your level of grooming for the third shift (1-20).
-* **Time In 3** (required): Select the time you arrived at work for the fourth shift.
-* **Time Out 3** (required): Select the time you left work for the fourth shift.
-* **Late 3** (required): Choose how late you arrived for the fourth shift (1-20 minutes late).
-* **Overtime 3** (required): Choose how many overtime hours you worked during the fourth shift (1-20 hours).
-* **Grooming 3** (required): Choose your level of grooming for the fourth shift (1-20).
-* **Time In 4** (required): Select the time you arrived at work for the fifth shift.
-* **Time Out 4** (required): Select the time you left work for the fifth shift.
-* **Late 4** (required): Choose how late you arrived for the fifth shift (1-20 minutes late).
-* **Overtime 4** (required): Choose how many overtime hours you worked during the fifth shift (1-20 hours).
-* **Grooming 4** (required): Choose your level of grooming for the fifth shift (1-20).
-* **Time In 5** (required): Select the time you arrived at work for the sixth shift.
-* **Time Out 5** (required): Select the time you left work for the sixth shift.
-* **Late 5** (required): Choose how late you arrived for the sixth shift (1-20 minutes late).
-* **Overtime 5** (required): Choose how many overtime hours you worked during the sixth shift (1-20 hours).
-* **Grooming 5** (required): Choose your level of grooming for the sixth shift (1-20).
-* **Time In 6** (required): Select the time you arrived at work for the seventh shift.
-* **Time Out 6** (required): Select the time you left work for the seventh shift.
-* **Late 6** (required): Choose how late you arrived for the seventh shift (1-20 minutes late).
-* **Overtime 6** (required): Choose how many overtime hours you worked during the seventh shift (1-20 hours).
-* **Grooming 6** (required): Choose your level of grooming for the seventh shift (1-20).
-* **Time In 7** (required): Select the time you arrived at work for the eighth shift.
-* **Time Out 7** (required): Select the time you left work for the eighth shift.
-* **Late 7** (required): Choose how late you arrived for the seventh shift (1-20 minutes late).
-* **Overtime 7** (required): Choose how many overtime hours you worked during the seventh shift (1-20 hours).
-* **Grooming 7** (required): Choose your level of grooming for the seventh shift (1-20).
-* **Time In 8** (required): Select the time you arrived at work for the eighth shift.
-* **Time Out 8** (required): Select the time you left work for the eighth shift.
-* **Late 8** (required): Choose how late you arrived for the eighth shift (1-20 minutes late).
-* **Overtime 8** (required): Choose how many overtime hours you worked during the eighth shift (1-20 hours).
-* **Grooming 8** (required): Choose your level of grooming for the eighth shift (1-20).
+## How to complete this form
 
-## Tips
-* Make sure to accurately report your time-in and time-out for each shift, as this will affect your recorded work hours.
-* Be honest when selecting your late arrival status, as this will impact your attendance record.
-* Choose the correct overtime hours worked for each shift, as this will affect your pay.
-* Select your level of grooming to ensure accurate tracking of your personal care.
+1. Start with the primary entry: pick the clock-in and clock-out times, the number of minutes late, overtime hours, and a grooming rating.
+2. If the period spans several recorded time blocks, use additional entries 1, 2, and 3 for the clock-in/out times, and entries 1 through 4 for the minutes late and overtime hours, one set per recorded time block.
+3. For each recorded day, enter the calendar date of the clock-in and the calendar date of the clock-out in the day slots below.
+4. Enter 0 wherever the employee was on time or worked no overtime, so the record is complete.
+
+## Field guide
+
+- **Time In - Primary Entry** (`time_in`, select, required): The employee's clock-in time for the primary entry.
+- **Time Out - Primary Entry** (`time_out`, select, required): The employee's clock-out time for the primary entry.
+- **Minutes Late - Primary Entry** (`late`, number, required): Minutes late vs. the scheduled start; enter 0 if on time.
+- **Overtime Hours - Primary Entry** (`overtime`, number, required): Overtime hours worked; enter 0 if none.
+- **Grooming Rating - Primary Entry** (`grooming`, number, required): Grooming/appearance on the department's 1-20 scale (1 = must improve, 20 = exemplary).
+- **Time In - Additional Entry 1-3** (`time_in_1`..`time_in_3`, time, required): Clock-in time for each additional entry.
+- **Time Out - Additional Entry 1-3** (`time_out_1`..`time_out_3`, time, required): Clock-out time for each additional entry.
+- **Minutes Late - Additional Entry 1-4** (`late_1`..`late_4`, number, required): Minutes late for each additional entry (0 if on time).
+- **Overtime Hours - Additional Entry 1-4** (`overtime_1`..`overtime_4`, number, required): Overtime hours worked for each additional entry (0 if none).
+- **Grooming Rating - Additional Entry 1-3** (`grooming_1`..`grooming_3`, number, required): Grooming/appearance rating for each additional entry.
+- **Time In Date - Primary Entry** (`date_in`, date, required): The calendar date of the primary clock-in.
+- **Time Out Date - Primary Entry** (`date_out`, date, required): The calendar date of the primary clock-out.
+- **Time In/Out Date - Day 1..8** (`date_in_1`..`date_out_8`, date, required): The calendar dates of the clock-in and clock-out for each of the eight recorded days.
+
+## Before publishing
+
+- Confirm the late minutes, overtime hours, and grooming scale in this template match your organization's approved attendance and dress-code policy; adjust the rating scale in the options if your team uses something other than 1-20.
+- Verify the form captures the pay period correctly and that the overtime field is the version used for pay computation — this record feeds payroll, so its values should reconcile.
+- Treat this as an internal attendance record, not a certified legal timekeeping or payroll system; make sure your actual labor obligations (leaves, rest breaks, overtime compensation) are handled separately and per local labor rules.
+- Test the submission path, confirmation message, notification recipient, Excel export, and any workflow handoff with non-production data before sharing the public URL.

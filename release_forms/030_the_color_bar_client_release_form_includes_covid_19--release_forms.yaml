@@ -1,67 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: The_color_bar_client_release_form_includes_covid_19
+    title: Color Bar Client Release and COVID-19 Acknowledgment
     pages:
     - id: 1
-      name: color_bar_client_release
-      label: the_color_bar_client_release_form_includes_covid_19
-      hint: null
+      name: client_name
+      label: Client name
+      hint: Your full name as shown on your appointment booking.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: service_date
+      label: Date of service
+      hint: The date of your color service appointment.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: services_received
+      label: Services received
+      hint: e.g. single-process color, balayage, gloss, or toner.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: color_formula
+      label: Color formula
+      hint: Staff use only, formula and developer used for the client's records.
       type: text
       options: []
       required: false
-    - id: 2
-      name: covid_19_section
-      label: covid_19_section
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: category
-      label: category
-      hint: null
+    - id: 5
+      name: patch_test
+      label: Was an allergy patch test completed?
+      hint: A patch test before coloring reduces the risk of an allergic reaction.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 4
-      name: release_form
-      label: release_form
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Not applicable
+      required: true
     - id: 6
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: known_allergies
+      label: Known allergies or skin sensitivities
+      hint: List any allergies, especially to hair dyes or salon products.
       type: text
       options: []
       required: false
     - id: 7
-      name: form_ids
-      label: form_ids
-      hint: null
-      type: text
+      name: consultation_notes
+      label: Consultation notes
+      hint: What was discussed about expectations, results, and aftercare.
+      type: note
       options: []
       required: false
     - id: 8
-      name: category
-      label: category
-      hint: null
+      name: covid_symptoms
+      label: Have you had any COVID-19 symptoms in the last 14 days?
+      hint: If you answer Yes, we will ask you to reschedule your appointment.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 9
+      name: covid_exposure
+      label: Have you been in close contact with someone who tested positive for COVID-19 in the last 14 days?
+      hint: Please answer honestly for the safety of staff and other clients.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: release_acknowledgement
+      label: I acknowledge the risks and agree to the salon's release
+      hint: Read the release text before agreeing. Signing means you accept the salon's terms.
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
+      required: true
+    - id: 11
+      name: client_signature
+      label: Client signature
+      hint: Type your full legal name to sign this form.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: staff_signature
+      label: Staff signature
+      hint: Completed by the salon staff member who reviewed this form.
+      type: text
+      options: []
       required: false

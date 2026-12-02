@@ -1,182 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: e_commerce_platform_integration_order_form
+    title: E-Commerce Platform Order Entry Form
     pages:
     - id: 1
-      name: order_form
-      label: Order Form
-      hint: null
+      name: order_number
+      label: Order number
+      hint: The order ID from your e-commerce platform or storefront.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_info
-      label: customer_info
-      hint: null
+      name: customer_name
+      label: Customer name
+      hint: The name on the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: product_info
-      label: product_info
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer email
+      hint: The email address associated with the order.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_info
-      label: payment_info
-      hint: null
+      name: customer_phone
+      label: Customer phone
+      hint: Optional phone number for shipping and delivery updates.
       type: text
       options: []
       required: false
     - id: 5
-      name: shipping_info
-      label: shipping_info
-      hint: null
+      name: product_name
+      label: Product name
+      hint: The item or items purchased in this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: order_details
-      label: order_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: submission_details
-      label: submission_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: order_status
-      label: order_status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: order_total
-      label: order_total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
       name: product_price
-      label: product_price
-      hint: null
+      label: Product price
+      hint: Price per unit in your local currency.
       type: number
+      options: []
+      required: true
+    - id: 7
+      name: quantity
+      label: Quantity
+      hint: How many units were purchased.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: order_total
+      label: Order total
+      hint: The total charged for the order.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: payment_method
+      label: Payment method
+      hint: How the customer paid for the order.
+      type: select_one
+      options:
+      - Credit card
+      - PayPal
+      - Bank transfer
+      - Cash on delivery
+      - Other
+      required: true
+    - id: 10
+      name: order_status
+      label: Order status
+      hint: The current status of the order.
+      type: select_one
+      options:
+      - New
+      - Processing
+      - Shipped
+      - Delivered
+      - Cancelled
+      - Refunded
+      required: true
+    - id: 11
+      name: shipping_address
+      label: Shipping address
+      hint: The street address where the order will be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: shipping_city
+      label: Shipping city
+      hint: The city for the delivery address.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: shipping_state
+      label: Shipping state or province
+      hint: The state or province for the delivery address, if applicable.
+      type: text
       options: []
       required: false
     - id: 14
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: shipping_address
-      label: shipping_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: shipping_city
-      label: shipping_city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: shipping_state
-      label: shipping_state
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: shipping_zip
-      label: shipping_zip
-      hint: null
+      label: Shipping ZIP or postal code
+      hint: The postal code for the delivery address.
       type: text
       options: []
-      required: false
-    - id: 19
+      required: true
+    - id: 15
       name: order_date
-      label: order_date
-      hint: null
+      label: Order date
+      hint: The date the order was placed.
       type: date
       options: []
-      required: false
-    - id: 20
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
+      required: true
+    - id: 16
       name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: customer_name
-      label: customer_name
-      hint: null
+      label: Notes
+      hint: Any internal notes about this order.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: order_status
-      label: order_status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

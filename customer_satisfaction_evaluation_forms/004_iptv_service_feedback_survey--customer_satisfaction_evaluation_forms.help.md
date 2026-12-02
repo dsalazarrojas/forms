@@ -1,24 +1,32 @@
-# iptv_service_feedback_survey - Help Guide
+# IPTV Service Feedback Survey - Help Guide
 ## Purpose
-This form is designed to gather your honest feedback about your experience with our IPTV service. Your input will help us improve and refine our service to better meet your needs.
+Customers of the IPTV service use this survey to rate their experience and suggest improvements after they have used the service. It collects ratings for channel quality, channel selection, streaming quality, and overall experience, plus content preferences, service reliability, and an optional recommendation. The provider uses the responses to prioritize fixes and feature work.
 
 ## How To Complete This Form
-1. Answer each question honestly based on your actual experience with our IPTV service.
-2. For each question, choose the most accurate option from the available choices.
-3. Provide detailed answers for open-ended questions such as "Improvement Ideas" and "Additional Comments".
+1. Select how long you have been a subscriber and rate the quality of the channels and streaming.
+2. Rate the channel selection, outage frequency, and customer support if you have contacted them.
+3. Select the types of content you watch and give an overall rating.
+4. Tell us whether you would recommend the service and share any improvement ideas or comments.
+5. Optionally add your email if you would like a follow-up.
 
 ## Field-by-Field Explanation
+* **How Long Have You Used Our IPTV Service?** (`usage_duration`, select one, required): Select how long you have been a subscriber.
+* **Channel Quality** (`channel_quality`, select one, required): Rate the audio and picture quality of the channels, where 1 is very poor and 5 is excellent.
+* **Channel Selection** (`channel_selection`, select one, required): Rate how well the available channels match what you want to watch.
+* **Video Streaming Quality** (`video_streaming_quality`, select one, required): Rate how smoothly videos play, including buffering and resolution.
+* **What Content Do You Watch?** (`content_preferences`, select multiple, optional): Select all types of content you typically watch on the service.
+* **How Often Do You Experience Service Outages?** (`service_availability`, select one, required): Select how frequently you notice outages or the service being unavailable.
+* **How Would You Rate Customer Support?** (`customer_support`, select one, optional): Rate the support team's helpfulness, where 1 is very poor and 5 is excellent.
+* **Overall Experience** (`overall_experience`, select one, required): Rate your overall experience with the IPTV service, where 1 is very poor and 5 is excellent.
+* **Would You Recommend Our IPTV Service?** (`recommendation`, select one, required): Select whether you would recommend the service to a friend or family member.
+* **Improvement Ideas** (`improvement_ideas`, text, optional): Share your ideas on how we can improve the service.
+* **Additional Comments** (`comments`, text, optional): Provide any other feedback about your IPTV service.
+* **Email (Optional)** (`email`, email, optional): Enter your email if you would like us to follow up on your feedback.
 
-* **IPTV Service Feedback Survey** (`1`, `text`, required): This is the title of the form.
-* **IPTV Provider** (`2`, `select_one`, required: false): Indicate whether you have an IPTV provider. This question is not required, but it helps us understand who provides your IPTV service.
-* **Channel** (`3`, `select_one`, required: false): Choose "Yes" if you use a channel, "No" otherwise.
-* **Channel Quality** (`4`, `number`, required: false): Rate the quality of our channels on a scale of 1-5. This will help us understand how our channel offerings meet your expectations.
-* **Video Content** (`5`, `select_multiple`, required: false): Indicate what type of video content you are interested in or currently watching. This can include sports, movies, TV shows, documentaries, etc.
-* **Service Availability** (`6`, `select_multiple`, required: false): Choose "Yes" if you experience any issues with our service availability, "No" otherwise.
-* **Overall Experience** (`7`, `number`, required: false): Rate your overall experience with our IPTV service on a scale of 1-5.
-* **Improvement Ideas** (`8`, `text`, required): Share your ideas on how we can improve our service. This is an important question, as your input will help us make informed decisions for future development.
-* **Would you recommend our IPTV service to a friend or family member?** (`9`, `select_one`, required: false): Indicate whether you would recommend our service to someone else.
-* **Additional Comments** (`10`, `text`, required): Provide any additional feedback or comments you have about our IPTV service.
-* **Assigned Tool** (`11`, `select_one`, required: false): This question is not relevant for most customers. Please do not answer it.
-* **Submitted By** (`12`, `text`, required: false): This question is not relevant for most customers. Please do not answer it.
-* **Submitted On** (`13`, `date`, required: false): This question is not relevant for most customers. Please do not answer it.
+## Tips
+* Rate each item based on your own experience, even if you have not used every part of the service.
+* Be specific in the improvement ideas so the team can act on your suggestions.
+* Leave the email blank if you prefer not to be contacted about your feedback.
+
+## Before publishing
+This survey collects customer feedback and optional contact details, so review it against your privacy policy and the data protection rules that apply where your customers live. Tell respondents how their feedback will be used, and add a consent checkbox before publishing if you plan to contact them or quote responses publicly. Keep the rating options consistent across surveys so results are comparable, and route submissions to the team that owns service improvements rather than a general inbox.

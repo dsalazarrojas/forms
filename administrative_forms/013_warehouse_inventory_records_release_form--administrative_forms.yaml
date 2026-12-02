@@ -1,87 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: warehouse_inventory_records_release_form
+    title: Warehouse Inventory Release Form
     pages:
     - id: 1
       name: inventory_item
-      label: Inventory Item
-      hint: null
+      label: Item Name or SKU
+      hint: Enter the item name or SKU being released from the warehouse.
       type: text
       options: []
       required: true
     - id: 2
       name: item_description
       label: Item Description
-      hint: null
+      hint: Enter a brief description of the item including size, lot, or serial number if applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
       name: reason_for_release
       label: Reason for Release
-      hint: null
-      type: text
-      options: []
+      hint: Select or describe why the item is being released.
+      type: select_one
+      options:
+      - Customer Order Fulfillment
+      - Internal Transfer
+      - Return to Supplier
+      - Disposal or Write-Off
+      - Sample or Quality Check
+      - Other
       required: true
     - id: 4
       name: quantity
-      label: Quantity
-      hint: null
+      label: Quantity Released
+      hint: Enter the number of units being released.
       type: number
       options: []
       required: true
     - id: 5
       name: release_date
       label: Release Date
-      hint: null
+      hint: Enter the date the items left or will leave the warehouse.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: release_time
       label: Release Time
-      hint: null
+      hint: Enter the time the release was processed.
       type: time
       options: []
       required: false
     - id: 7
-      name: remarks
-      label: Remarks
-      hint: null
-      type: note
+      name: destination
+      label: Destination or Recipient
+      hint: Enter where the items are going, for example customer name or department.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
+      name: authorized_by
+      label: Authorized By
+      hint: Enter the name of the manager or supervisor who approved this release.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: released_by
+      label: Released By
+      hint: Enter your full name as the person who physically released the items.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address for questions about this release.
       type: email
       options: []
       required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: null
+    - id: 11
+      name: remarks
+      label: Remarks
+      hint: Add any additional notes such as reference numbers or handling instructions.
       type: text
       options: []
       required: false
-    - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - another option
-      required: true
-    - id: 11
-      name: release_person
-      label: Release Person
-      hint: null
-      type: select_multiple
-      options:
-      - John
-      - Jane
-      - Joe
-      required: true

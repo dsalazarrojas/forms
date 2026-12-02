@@ -1,53 +1,30 @@
-# guest_communication_system_pilot_registration_form - Help Guide
+# Guest Communication System Pilot Registration - Help Guide
 ## Purpose
-The "guest_communication_system_pilot_registration_form" is designed to gather information from guests for the guest communication system. This form helps the organization manage guest communication effectively by collecting essential details such as property information, guest name, contact number, email, and communication channel preferences.
+This form registers a hospitality property to test a guest communication system before wider rollout. It is used by hotel owners, general managers, and operations leads to provide property details, contact information, current communication methods, and pilot preferences. Submissions help the program team evaluate fit, plan onboarding, and prioritize pilot slots.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the property information.
-2. Fill in the guest name.
-3. Provide the contact number.
-4. Enter the guest email address.
-5. Select the preferred guest communication channel (email, SMS, or phone).
-6. Select the channel type (active or inactive).
-7. If necessary, enter the channel number.
-8. Enter any additional message if needed.
-9. Enter the team ID.
-10. Enter the channel ID.
-11. Select the channel status (active or inactive).
-12. Choose the channel type 2 (SMS or email).
-13. Select the channel status 2 (active or inactive).
-14. Select the channel status 3 (active or inactive).
-15. Select the channel status 4 (active or inactive).
-16. Select the channel status 5 (active or inactive).
-17. Select the channel status 6 (active or inactive).
-18. Select the channel status 7 (active or inactive).
-19. Select the guest status (active, inactive, or new).
-20. Enter the user ID if required.
-21. Select the user status (active, inactive, or new).
+Enter the property name and location, then the primary contact who will coordinate the pilot. Share how you currently reach guests and which channels you want to test, along with any system integrations or goals. Submit once — the program team will follow up about eligibility and setup.
 
 ## Field-by-Field Explanation
+* **About This Pilot** (Note): Background on the pilot; no input needed.
+* **Property Name** (Text, required): Name of the hotel or property joining the pilot.
+* **Property Location** (Text, required): City and state or region.
+* **Primary Contact Name** (Text, required): Person who will manage the pilot locally.
+* **Contact Role** (Text, optional): Title of the primary contact.
+* **Email** (Email, required): Best address for pilot communications and setup instructions.
+* **Contact Phone Number** (Text, optional): Number for time-sensitive coordination.
+* **Property Size** (Select One, optional): Room-count range to help size the pilot.
+* **Current Guest Communication Method** (Select One, optional): How you reach guests today.
+* **Channels You Would Like to Pilot** (Select Multiple, optional): Channels you want to test during the pilot.
+* **Expected Monthly Guest Volume** (Number, optional): Approximate stays per month.
+* **Preferred Pilot Start Date** (Date, optional): When you would ideally begin.
+* **System Integration Needs** (Text, optional): PMS or other systems you hope to connect.
+* **Goals for the Pilot** (Text, optional): What success would look like for your property.
+* **Pilot Participation Notice** (Note): Consent and capacity information; no input needed.
 
-* **Property Information**: Enter the property information relevant to the guest communication system.
-* **Guest Name**: Provide the name of the guest you are registering.
-* **Contact Number**: Enter the guest's contact number for efficient communication.
-* **Email**: Enter the guest's email address for electronic communication.
-* **Guest Communication Channel**: Select how you want to communicate with the guest (email, SMS, or phone).
-* **Channel Type**: Choose the channel type (active or inactive) for the guest communication channel.
-* **Channel Number**: If necessary, enter the channel number for the guest communication channel.
-* **Message**: Enter any additional message for the guest or the organization.
-* **Channel Message**: Enter any message related to the guest communication channel.
-* **Team ID**: Enter the team ID associated with the guest communication system.
-* **Channel ID**: Enter the ID of the guest communication channel.
-* **Channel Status**: Select the status of the guest communication channel (active or inactive).
-* **Channel Type 2**: Choose the channel type 2 (SMS or email) for the guest communication system.
-* **Channel Status 2**: Select the status of channel type 2 (active or inactive).
-* **Channel Status 3**: Select the status of channel type 3 (active or inactive).
-* **Channel Status 4**: Select the status of channel type 4 (active or inactive).
-* **Channel Status 5**: Select the status of channel type 5 (active or inactive).
-* **Channel Status 6**: Select the status of channel type 6 (active or inactive).
-* **Channel Status 7**: Select the status of channel type 7 (active or inactive).
-* **Guest Status**: Select the status of the guest (active, inactive, or new).
-* **User ID**: Enter the user ID if required.
-* **User Status**: Select the status of the user (active, inactive, or new).
+## Tips
+* Include the person who can actually approve system access as the primary contact to avoid back-and-forth.
+* Be realistic about which channels your team can staff during the pilot — testing fewer channels well is more useful than testing many at once.
+
+## Before Publishing
+Confirm that the pilot description, eligibility, and timeline match your actual program — do not list channels, integrations, or start dates you are not ready to support. Explain how long applications are kept, who reviews them, and how applicants are notified if the pilot is full. Make clear that submitting this form expresses interest but does not guarantee selection, and include a privacy notice covering how property and contact details will be used and protected.

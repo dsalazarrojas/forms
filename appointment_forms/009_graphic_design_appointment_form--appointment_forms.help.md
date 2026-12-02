@@ -1,38 +1,35 @@
-# Graphic Design Appointment Form - Help Guide
+# Graphic Design Consultation Appointment Form - Help Guide
+
 ## Purpose
-This form is designed to collect information for a scheduled appointment between a client and a designer. It gathers necessary details for the meeting, including client contact information and project specifics.
+
+This form lets clients request a one-on-one consultation with a graphic designer to discuss a upcoming project. It is used by prospective clients and design studios to schedule a discovery meeting, align on scope and budget, and decide next steps. It collects contact information, project context, and preferred meeting time and format.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Enter the client's name in the "Client Name" field.
-2. Select the type of project from the "project_type" dropdown list.
-3. Enter the start date and start time for the appointment.
-4. Enter the end date and end time for the appointment.
-5. Provide the meeting location.
-6. Enter any additional project details in the "Project Details" field.
-7. Enter the client's email address.
-8. Enter the client's phone number.
-9. Enter the designer's email address.
-10. Enter the designer's phone number.
+1. Enter your name, email, and phone so the designer can confirm the appointment.
+2. Select the project type, describe your goals and audience, and share your preferred date, time, and meeting format.
+3. Add a location or call preference, budget range, and any reference links or deadline notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **Client Name** (Text): Enter the name of the client for the scheduled appointment.
-* **project_type** (Select One): Select the type of project from the provided options.
-* **start_date** (Date): Enter the date the appointment is scheduled to start.
-* **start_time** (Time): Enter the time the appointment is scheduled to start.
-* **end_date** (Date): Enter the date the appointment is scheduled to end.
-* **end_time** (Time): Enter the time the appointment is scheduled to end.
-* **meeting_location** (Text): Enter the location of the meeting.
-* **project_details** (Text): Enter any additional details about the project.
-* **client_email** (Email): Enter the client's email address.
-* **client_phone** (Text): Enter the client's phone number.
-* **designer_email** (Email): Enter the designer's email address.
-* **designer_phone** (Text): Enter the designer's phone number.
-* **note** (Note): Enter any additional notes about the appointment (optional).
+* **Client Name** (`client_name`, text, required): Individual or company requesting the consultation.
+* **Client Email** (`client_email`, email, required): For confirmation and calendar invite.
+* **Client Phone** (`client_phone`, phone, required): For schedule changes on the day of the meeting.
+* **Project Type** (`project_type`, select_one, required): Determines how the designer prepares for the call.
+* **Project Details** (`project_details`, text, required): Goals, audience, style references, and existing brand assets.
+* **Preferred Date** (`preferred_date`, date, required): Desired meeting date. Confirmation depends on availability.
+* **Preferred Time** (`preferred_time`, time, required): Desired meeting time. Note your time zone for remote meetings.
+* **Meeting Format** (`meeting_format`, select_one, required): In person, video, or phone.
+* **Meeting Location** (`meeting_location`, text, optional): Address for in-person or platform preference for remote meetings.
+* **Budget Range** (`budget_range`, select_one, optional): Helps the designer propose a realistic scope.
+* **Additional Notes** (`additional_notes`, text, optional): Timeline, deliverable list, or questions to cover in the consultation.
+
+## Before Publishing
+
+Set a realistic confirmation window and make clear that submitting the form is a request, not a guaranteed booking — someone must confirm the time before the client travels or blocks a calendar. Publish your pricing approach, revision policy, and cancellation or no-show terms alongside this form so cost and scope expectations are accurate, and keep project budgets private to the assigned designer. Do not promise finished design work from a consultation alone; describe the meeting as scoping and advice, not delivery. Store contact and project details securely and limit access to staff who schedule and deliver the work.
 
 ## Tips
-* Make sure to enter accurate and complete information for each field to ensure successful communication and scheduling.
-* If you have any questions or concerns while completing this form, reach out to the relevant parties or support team for assistance.
-* Double-check the form for any required fields before submitting to avoid missing critical information.
+
+* Include 2 to 3 reference links or prior brand pieces so the designer arrives prepared.
+* If you have a hard deadline, note it in Additional Notes so feasibility can be assessed early.
+* Double-check your time zone when requesting a remote time to avoid missed meetings.

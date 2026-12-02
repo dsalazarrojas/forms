@@ -16,181 +16,187 @@ inputSchema:
     pages:
     - id: 1
       name: jury_duty_excuse_form
-      label: Jury Duty Excuse Form
-      hint: null
+      label: Jury Duty Excuse Request
+      hint: This is the form heading; leave it unchanged.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
-      name: reason
-      label: reason
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your jury summons.
       type: text
       options: []
       required: true
     - id: 3
-      name: valid_date
-      label: valid_date
-      hint: null
-      type: date
+      name: reason
+      label: Reason for Excuse
+      hint: Briefly describe why you are requesting to be excused from jury duty.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: valid_time
-      label: valid_time
-      hint: null
-      type: time
+      name: reason_details
+      label: Reason Details
+      hint: Add any supporting details that help explain your request.
+      type: text
       options: []
       required: false
     - id: 5
       name: conflict
-      label: conflict
-      hint: null
+      label: Conflict Type
+      hint: Select all types of conflicts that apply to your situation.
       type: select_multiple
       options:
       - Family members
+      - Work obligations
+      - Health condition
+      - Financial hardship
       - Other
       required: true
     - id: 6
       name: conflict_other
-      label: conflict_other
-      hint: null
+      label: Describe Other Conflict
+      hint: Describe the conflict if you selected Other.
       type: text
       options: []
       required: false
     - id: 7
       name: conflict_family_members
-      label: conflict_family_members
-      hint: null
+      label: Family Member Conflicts
+      hint: Select the family member relationships affected by this conflict.
       type: select_multiple
       options:
       - Spouse
       - Child
+      - Parent
+      - Sibling
       - Other family member
       required: false
     - id: 8
-      name: conflict_other
-      label: conflict_other
-      hint: null
+      name: conflict_family_members_other
+      label: Other Family Member
+      hint: Name the family member relationship if you selected Other family member.
       type: text
       options: []
       required: false
     - id: 9
-      name: valid_date2
-      label: valid_date2
-      hint: null
+      name: conflict_start
+      label: Conflict Start Date
+      hint: Enter when the conflicting obligation begins.
       type: date
       options: []
       required: true
     - id: 10
-      name: valid_time2
-      label: valid_time2
-      hint: null
-      type: time
+      name: conflict_end
+      label: Conflict End Date
+      hint: Enter when the conflicting obligation ends.
+      type: date
       options: []
       required: true
     - id: 11
-      name: conflict_date
-      label: conflict_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: conflict_time
-      label: conflict_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 13
-      name: conflict_valid_time
-      label: conflict_valid_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 14
-      name: conflict_start
-      label: conflict_start
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 15
-      name: conflict_end
-      label: conflict_end
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: reason_other
-      label: reason_other
-      hint: null
+      name: conflict_description
+      label: Conflict Description
+      hint: Describe the conflict that prevents you from serving.
       type: text
+      options: []
+      required: false
+    - id: 12
+      name: valid_date
+      label: Date Available
+      hint: If you can serve on a later date, enter when you would be available.
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: valid_time
+      label: Available Time
+      hint: Enter the time you would be available, if relevant.
+      type: time
+      options: []
+      required: false
+    - id: 14
+      name: summons_number
+      label: Summons Number
+      hint: Enter the summons or juror number from your notice, if available.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: court_name
+      label: Court Name
+      hint: Enter the court that issued your summons.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: excuse_deadline
+      label: Request Deadline
+      hint: Enter the date by which the excuse request must be received.
+      type: date
       options: []
       required: false
     - id: 17
-      name: reason_conflict_other
-      label: reason_conflict_other
-      hint: null
+      name: submitter_name
+      label: Submitter Name
+      hint: Enter the name of the person completing this form.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: reason_conflict_family_members_other
-      label: reason_conflict_family_members
-      hint: null
+      name: submitter_relationship
+      label: Relationship to Juror
+      hint: If someone else is submitting on the juror's behalf, describe the relationship.
       type: text
       options: []
       required: false
     - id: 19
-      name: reason_conflict_valid_date
-      label: reason_conflict_valid_date
-      hint: null
-      type: date
+      name: submitter_email
+      label: Submitter Email
+      hint: Enter an email address where the court can confirm receipt.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 20
-      name: reason_conflict_valid_time
-      label: reason_conflict_valid_time
-      hint: null
-      type: time
+      name: submitter_phone
+      label: Submitter Phone
+      hint: Enter a phone number for questions about the request.
+      type: text
       options: []
       required: false
     - id: 21
-      name: reason_conflict_start
-      label: reason_conflict_start
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: statement_accuracy
+      label: Accuracy Confirmation
+      hint: Select Yes to confirm the information provided is accurate and truthful.
+      type: select_one
+      options:
+      - Yes, I confirm this information is accurate
+      required: true
     - id: 22
-      name: reason_conflict_end
-      label: reason_conflict_end
-      hint: null
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date this request was signed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 23
-      name: reason_conflict_other
-      label: reason_conflict_other
-      hint: null
+      name: attachment_link
+      label: Supporting Document Link
+      hint: Paste a link to any supporting documentation, such as a medical note or work letter.
       type: text
       options: []
       required: false
     - id: 24
-      name: reason_conflict_conflict_other
-      label: reason_conflict_conflict_other
-      hint: null
+      name: case_reference
+      label: Case Reference
+      hint: Enter any case or docket reference associated with the summons.
       type: text
       options: []
       required: false
     - id: 25
-      name: reason_conflict_reason
-      label: reason_conflict_reason
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information the court should consider.
+      type: note
       options: []
-      required: true
+      required: false

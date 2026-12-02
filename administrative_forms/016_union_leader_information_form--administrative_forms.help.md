@@ -1,38 +1,33 @@
-# union_leader_information_form - Help Guide
+# Union Leader Information Form - Help Guide
+
 ## Purpose
-The union leader information form is designed to collect and update contact and demographic information for union leaders. It's essential to complete this form accurately to avoid duplication of records and ensure that your union leader information is up-to-date in our database.
+
+This form collects up-to-date contact and role information for elected or appointed union leaders so the organization can maintain accurate records. It is used when a leader is newly elected, changes roles, or needs to update mailing and contact details. The submission ensures official correspondence, meeting notices, and bargaining communications reach the correct representative.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Review each field carefully and ensure you're accurate and up-to-date information.
-2.  Enter the union leader's name in the "Union Leader Name" field.
-3.  Enter the union leader's email address in the "Union Leader Email" field. Ensure it's in the correct format.
-4.  Enter the union leader's phone number in the "Union Leader Phone" field.
-5.  Enter the union leader's date of birth in YYYY-MM-DD format.
-6.  Enter the union leader's title in the "Union Leader Title" field.
-7.  Enter the name of the union in the "Union" field.
-8.  Enter the union ID in the "Union ID" field.
-9.  Enter the union leader's address in the "Union Leader Address" field.
-10. Enter the union leader's city in the "Union Leader City" field.
-11. Enter the union leader's province in the "Union Leader Province" field.
-12. Enter the union leader's country in the "Union Leader Country" field.
-13. Enter the union leader's postal code in the "Union Leader Postal Code" field.
+1. Enter your full legal name, email address, and phone number.
+2. Provide your union's full name, local or chapter number, leadership title, and term start date.
+3. Enter your mailing address details (street, city, province or state, postal code, and country) if official mail should go to that address.
+4. Choose your preferred contact method and add any notes about availability or role before submitting.
 
 ## Field-by-Field Explanation
 
-*   **Union Leader Name** (Union Leader Name, Required): This is the union leader's full name.
-*   **Union Leader Email** (Union Leader Email, Required): Enter the union leader's email address in the format [email address].
-*   **Union Leader Phone** (Union Leader Phone, Required): Enter the union leader's phone number.
-*   **Date of Birth** (Date of Birth, Required): Enter the union leader's date of birth in YYYY-MM-DD format.
-*   **Union Leader Title** (Union Leader Title, Required): This is the union leader's title or position.
-*   **Union** (Union, Required): Enter the name of the union the leader is associated with.
-*   **Union ID** (Union ID, Required): Enter the union leader's union ID.
-*   **Union Leader Address** (Union Leader Address, Required): Enter the union leader's complete address.
-*   **Union Leader City** (Union Leader City, Required): Enter the union leader's city or town name.
-*   **Union Leader Province** (Union Leader Province, Required): Enter the union leader's province or state name.
-*   **Union Leader Country** (Union Leader Country, Required): Enter the union leader's country name.
-*   **Union Leader Postal Code** (Union Leader Postal Code, Required): Enter the union leader's postal or zip code.
+* **Full Name** (text, required): Legal name of the union leader.
+* **Email Address** (email, required): Work or union email for official correspondence.
+* **Phone Number** (text, optional): Best daytime phone number.
+* **Union Name** (text, required): Full union or local chapter name.
+* **Union Local Number** (text, optional): Local/chapter identifier.
+* **Leadership Title** (text, required): President, Vice President, Secretary, Steward, or similar.
+* **Term Start Date** (date, optional): When the current term began.
+* **Mailing Address** (text, optional): Street address for official mail.
+* **City** (text, optional): City of the mailing address.
+* **Province or State** (text, optional): Region or state.
+* **Postal or ZIP Code** (text, optional): Postal code.
+* **Country** (text, optional): Country.
+* **Preferred Contact Method** (select_one, optional): Email, Phone, or Mail.
+* **Additional Notes** (text, optional): Availability or role details.
 
-## Tips
-Please double-check your information before submitting the form. If you're unsure about any field, feel free to reach out to our support team for help.
+## Before publishing
+
+Do not require government ID numbers, dates of birth, or other sensitive identifiers on this form unless your labor-relations process and privacy policy explicitly justify them — the prior version over-collected date of birth and required every address field. Only collect information your organization actually needs to contact and verify the leader, and explain how contact details will be used and how long they will be retained. Store submissions with access limited to staff with a need to know, and provide a clear update path when leadership changes. Review wording with labor-relations staff to ensure it respects bargaining-unit autonomy.

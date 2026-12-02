@@ -12,78 +12,111 @@
 inputSchema:
   type: object
   properties:
-    title: kitchen_equipment_maintenance_checklist
+    title: Kitchen Equipment Maintenance Checklist
     pages:
     - id: 1
-      name: kitchen_equipment_maintenance_checklist_page1
-      label: kitchen_equipment_maintenance_checklist_page1
-      hint: null
+      name: inspector_name
+      label: Inspector name
+      hint: Enter the name of the person completing this maintenance checklist.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: maintenance_type
-      label: maintenance_type
-      hint: null
-      type: select_one
-      options:
-      - Annual
-      - Bi-Annual
-      - Monthly
-      - Quarterly
-      required: false
+      name: inspection_date
+      label: Inspection date
+      hint: Select the date this inspection was performed.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: equipment_description
-      label: equipment_description
-      hint: null
+      name: equipment_name
+      label: Equipment name
+      hint: Enter the name of the equipment being serviced, for example walk-in refrigerator.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: equipment_status
-      label: equipment_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Maintenance Required
+      name: equipment_id
+      label: Equipment ID
+      hint: Optional. Enter the asset or serial number if the equipment has one.
+      type: text
+      options: []
       required: false
     - id: 5
+      name: equipment_condition
+      label: Equipment condition
+      hint: Select the current condition of the equipment.
+      type: select_one
+      options:
+      - Good
+      - Needs repair
+      - Out of service
+      required: true
+    - id: 6
+      name: maintenance_type
+      label: Maintenance type
+      hint: Select the kind of maintenance being carried out.
+      type: select_one
+      options:
+      - Preventive
+      - Corrective
+      - Predictive
+      - Emergency
+      required: true
+    - id: 7
       name: maintenance_frequency
-      label: maintenance_frequency
-      hint: null
-      type: select_multiple
+      label: Maintenance frequency
+      hint: Select how often this maintenance is scheduled.
+      type: select_one
       options:
       - Monthly
       - Quarterly
+      - Semi-annual
       - Annual
-      required: false
-    - id: 6
-      name: maintenance_cost
-      label: maintenance_cost
-      hint: null
-      type: select_one
+      required: true
+    - id: 8
+      name: maintenance_tasks
+      label: Maintenance tasks completed
+      hint: Select the tasks that were completed during this maintenance visit.
+      type: select_multiple
       options:
-      - $0- $100
-      - $101-$1000
-      - $1001-$5000
-      - $5001-$10000
-      - $10001-$20000
-      - $20001-$50000
-      - $50001-$100000
-      required: false
-    - id: 7
+      - Cleaned components
+      - Lubricated moving parts
+      - Replaced worn parts
+      - Checked seals and gaskets
+      - Verified safety cutoffs
+      - Updated service log
+      required: true
+    - id: 9
       name: maintenance_date
-      label: maintenance_date
-      hint: null
+      label: Date of last maintenance
+      hint: Select the date of the most recent previous maintenance, if known.
       type: date
       options: []
       required: false
-    - id: 8
-      name: maintenance_notes
-      label: maintenance_notes
-      hint: null
-      type: note
+    - id: 10
+      name: estimated_cost
+      label: Estimated maintenance cost
+      hint: Optional. Choose the estimated cost range for this maintenance visit.
+      type: select_one
+      options:
+      - $0 - $100
+      - $101 - $1000
+      - $1001 - $5000
+      - $5001 - $10000
+      - More than $10000
+      required: false
+    - id: 11
+      name: issues_found
+      label: Issues found
+      hint: Optional. Describe any problems found that still need to be resolved.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Additional notes
+      hint: Add any other notes about the equipment or the maintenance performed.
+      type: text
       options: []
       required: false

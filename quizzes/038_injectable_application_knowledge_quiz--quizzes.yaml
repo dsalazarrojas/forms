@@ -1,191 +1,136 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: injectable_application_knowledge_quiz
+    title: Injectable Application Knowledge Quiz
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: This quiz checks basic knowledge of injectable medication administration. It is for training review only and does not certify anyone to give injections.
       type: note
       options: []
       required: false
     - id: 2
-      name: question_1
-      label: Question 1
-      hint: null
+      name: respondent_name
+      label: Your Name
+      hint: Optional. Add your name if the quiz results need to be recorded for a training session.
       type: text
       options: []
       required: false
     - id: 3
-      name: question_2
-      label: Question 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_1
+      label: At what angle should an intradermal (ID) injection be given?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - 5 to 15 degrees
+      - 45 degrees
+      - 90 degrees
+      - 180 degrees
+      required: true
     - id: 4
-      name: question_3
-      label: Question 3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_2
+      label: Which body area is most commonly recommended for subcutaneous insulin injections?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Abdomen
+      - Inner elbow
+      - Calf muscle
+      - Sole of the foot
+      required: true
     - id: 5
-      name: question_4
-      label: Question 4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_3
+      label: Which injection site is preferred for an intramuscular (IM) injection in an infant under 12 months old?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Vastus lateralis (outer thigh)
+      - Deltoid
+      - Dorsogluteal (upper outer buttock)
+      - Ventrogluteal (hip)
+      required: true
     - id: 6
-      name: question_5
-      label: Question 5
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_4
+      label: If you pull back on the plunger during an IM injection and see blood in the syringe, what should you do?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Remove the needle, discard the syringe, and start over with fresh supplies
+      - Continue slowly and watch for a reaction
+      - Push the medication faster
+      - Leave the needle in and call for help
+      required: true
     - id: 7
-      name: question_6
-      label: Question 6
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_5
+      label: What is the Z-track technique used for?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Preventing medication from leaking into the subcutaneous tissue
+      - Making the injection less painful for the patient
+      - Speeding up the flow of thick medication
+      - Sterilizing the injection site
+      required: true
     - id: 8
-      name: question_7
-      label: Question 7
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_6
+      label: Immediately after giving an injection, where should the used needle go?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Into a puncture-resistant sharps container
+      - Back into its original needle cap
+      - Into a regular trash bin
+      - Into a biohazard bag by hand
+      required: true
     - id: 9
-      name: question_8
-      label: Question 8
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_7
+      label: Which of these is one of the standard "rights" of medication administration?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - The right patient
+      - The right temperature
+      - The right packaging
+      - The right storage room
+      required: true
     - id: 10
-      name: question_9
-      label: Question 9
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_8
+      label: Rotating subcutaneous injection sites helps prevent which condition?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Lipohypertrophy (lumps under the skin)
+      - Hypoglycemia
+      - Hypertension
+      - Deep vein thrombosis
+      required: true
     - id: 11
-      name: question_10
-      label: Question 10
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_9
+      label: Which of these is the most important first step before preparing any injection?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Verify the medication order and check the patient's identity
+      - Select the largest available needle
+      - Shake the medication vigorously
+      - Apply a tourniquet
+      required: true
     - id: 12
-      name: question_11
-      label: Question 11
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_10
+      label: What needle length is typically recommended for an IM injection into an adult deltoid?
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - 1 to 1.5 inches
+      - 0.25 inches
+      - 4 inches
+      - 6 inches
+      required: true
     - id: 13
-      name: question_12
-      label: Question 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: question_13
-      label: Question 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: question_14
-      label: Question 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: question_15
-      label: Question 15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: question_16
-      label: Question 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: question_17
-      label: Question 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: question_18
-      label: Question 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: question_19
-      label: Question 19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: question_20
-      label: Question 20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: question_21
-      label: Question 21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: question_21
-      label: Question 21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: question_22
-      label: Question 22
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: question_23
-      label: Question 23
-      hint: null
-      type: text
+      name: instructor_notes
+      label: Instructor Notes
+      hint: Optional. Space for an instructor to record the quiz score or follow-up topics.
+      type: note
       options: []
       required: false

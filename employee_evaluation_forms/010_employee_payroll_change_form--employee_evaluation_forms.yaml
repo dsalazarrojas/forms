@@ -4,170 +4,93 @@ inputSchema:
     title: Employee Payroll Change Form
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: form_category
-      label: Form Category
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it appears on payroll records.
       type: text
       options: []
       required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee number or payroll ID.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Optional. Enter your department or team.
+      type: text
+      options: []
+      required: false
     - id: 4
-      name: form_category_other
-      label: Category (other)
-      hint: null
+      name: change_type
+      label: Type of Change
+      hint: Choose the kind of payroll change you are requesting.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      - Salary Change
+      - Direct Deposit Change
+      - Tax Withholding Change
+      - Personal Information Update
+      - Other
+      required: true
     - id: 5
-      name: form_category_2
-      label: Category 2
-      hint: null
-      type: text
+      name: effective_date
+      label: Requested Effective Date
+      hint: Enter the date you want the change to take effect.
+      type: date
       options: []
       required: true
     - id: 6
-      name: form_title_2
-      label: Title 2
-      hint: null
+      name: current_value
+      label: Current Value
+      hint: Optional. Enter the current value, such as your current salary or the bank account on file.
       type: text
       options: []
       required: false
     - id: 7
-      name: form_description_2
-      label: Description 2
-      hint: null
+      name: new_value
+      label: New Value
+      hint: Enter the new value, such as the new salary, new bank account number, or updated details.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: form_category_2
-      label: Category 3
-      hint: null
+      name: reason
+      label: Reason for Change
+      hint: Explain why you are requesting this payroll change.
       type: text
       options: []
       required: true
     - id: 9
-      name: form_category_2
-      label: Category 4
-      hint: null
+      name: manager_name
+      label: Approving Manager
+      hint: Enter the name of the manager who must approve this change.
       type: text
       options: []
       required: true
     - id: 10
-      name: form_date
-      label: Date
-      hint: null
-      type: date
+      name: contact_email
+      label: Contact Email
+      hint: Enter your work email in case the payroll team needs to follow up.
+      type: email
       options: []
       required: true
     - id: 11
-      name: form_date
-      label: Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: form_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: form_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: form_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: form_note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: form_note_2
-      label: Note 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: form_checkbox
-      label: Checkbox
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 18
-      name: form_select_one
-      label: Select One
-      hint: null
+      name: accuracy_acknowledgment
+      label: Information Accuracy
+      hint: Confirm that the information you have provided is accurate.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Yes, I Confirm the Information Is Accurate
+      - No, I Need to Review It
       required: true
-    - id: 19
-      name: form_select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 20
-      name: form_decimal
-      label: Decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: form_integer
-      label: Integer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: form_integer_2
-      label: Integer 2
-      hint: null
-      type: number
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add any other details the payroll team should know.
+      type: text
       options: []
       required: false

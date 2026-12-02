@@ -1,24 +1,34 @@
-# Employer Branding Self-Assessment - Help Guide
+# Employer Branding Self-Assessment — Help Guide
+
 ## Purpose
-The Employer Branding Self-Assessment form is a tool for employees to provide their opinions and thoughts about the company's employer brand. The form is designed to help internal teams understand employee perceptions and gather insights for potential improvements.
+The Employer Branding Self-Assessment collects employees' honest perceptions of the company's employer brand — how the organization is seen as a place to work. People teams use the results to understand what attracts and retains talent and to spot areas for improvement. The form gathers a brand rating, the strongest and weakest areas, and optional background details so responses can be understood in context.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Read each question carefully and answer them as honestly as possible.
-2. Provide as much detail as you can in the text boxes.
-3. Select the relevant options for the select questions.
-4. Make sure to complete all required fields.
+1. Read the brief note, then answer each question honestly — your responses are anonymous unless you choose to share your email.
+2. For the two "select all that apply" questions, choose every option that reflects your view.
+3. Complete the rating and the two selection questions; all other fields are optional.
+4. If you are happy to be followed up with, add your email and preferred contact method before submitting.
 
 ## Field-by-Field Explanation
+* **About This Assessment** (note): A short introduction; no answer is required.
+* **What are your current thoughts about the company's employer brand?** (text, optional): Share your overall impression in a few sentences.
+* **How would you rate the company's employer brand right now?** (select_one, required): Choose **Excellent**, **Good**, **Fair**, or **Poor**.
+* **Which aspects of the employer brand are the strongest?** (select_multiple, required): Select every strength that applies.
+* **Which areas most need improvement?** (select_multiple, required): Select every area that needs work.
+* **Email Address (Optional)** (email, optional): Add your email only if you are happy to be contacted about your responses.
+* **What is your role in the company?** (text, optional): Your job title or role.
+* **What is your department?** (text, optional): The team or department you work in.
+* **How would you describe your work relationship with this company?** (select_one, optional): Current employee, former employee, contractor, or other.
+* **How do you prefer to be contacted about this survey?** (select_one, optional): Email, phone, in-person, or other.
+* **Do you have any other comments about this survey or the company's employer brand?** (text, optional): Anything else you would like the people team to know.
 
-* **Introduction**: This is a note section where you can provide any background information about your thoughts and opinions about the company's employer brand.
-* **What are your current thoughts about the company's employer brand?**: This question is meant to elicit your general opinions and feelings about the company's employer brand. Please answer as honestly as possible.
-* **How would you rate the company's employer brand right now?**: This question is meant to help us understand how you perceive the company's employer brand currently. Please select the option that best aligns with your views.
-* **What are three key strengths of the company's employer brand?**: This question is asking you to identify the aspects of the company's employer brand that you feel are particularly strong or positive. Please select up to three strengths from the options provided.
-* **What are three key areas for improvement?**: This question is meant to help us understand where the company's employer brand may be lacking or could be improved. Please select up to three areas for improvement from the options provided.
-* **Contact Information**: This section is for you to provide your contact information, such as your email address, so we can follow up with you about this survey.
-* **What is your role in the company?**: This question is to help us understand your position or role within the company.
-* **What is your department?**: This question is meant to help us understand your organizational context within the company.
-* **Which of the following best describes your work relationship with this company?**: This question is to help us understand your relationship with the company. Please select the option that best describes your situation.
-* **How do you prefer to be contacted about this survey?**: This question is to help us reach out to you for any follow-up questions or discussions. Please select the option that best suits your preferences.
-* **Do you have any other comments about this survey or the company's employer brand?**: This is an open-ended question where you can provide any additional thoughts or comments you may have about the survey or the company's employer brand.
+## Before Publishing
+* Keep responses anonymous by default and make the email field clearly optional; reassure staff that individual answers will not be attributed to them.
+* State in the introduction how the results will be used and how long they will be kept, and restrict access to the people team.
+* This is an internal perception survey, not a formal evaluation. Do not use individual responses in hiring, promotion, or performance decisions.
+* Decide a minimum number of responses before treating results as representative; a handful of answers should not drive major decisions.
+
+## Tips
+* Answer from your own experience — there are no right or wrong responses.
+* You can submit without any contact details; leaving them out keeps your answers anonymous.
+* Be specific in the text questions; concrete examples are more useful than general impressions.

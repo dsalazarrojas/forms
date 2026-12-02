@@ -1,61 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: regional-accommodation-data-project-registration-form
+    title: Regional Accommodation Data Project Registration Form
     pages:
     - id: 1
-      name: organization_name
-      label: Organization Name
-      hint: null
-      type: text
+      name: introduction
+      label: About This Registration
+      hint: Register your accommodation data project so the regional coordinator can include it in the shared dataset.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Legal name of the organization leading this project.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: project_name
+      label: Project Name
+      hint: Short descriptive title for this data collection effort.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_name
+      label: Project Contact Full Name
+      hint: Person responsible for data quality and coordination.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: contact_phone
       label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: organization_email
-      label: Organization Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: address
-      label: Address
-      hint: null
+      hint: Direct number for the project contact. Example 555-123-4567
       type: text
       options: []
       required: false
     - id: 6
+      name: organization_email
+      label: Organization Email
+      hint: Official email for project correspondence. Use a valid format.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: project_region
+      label: Project Region
+      hint: Select the region where accommodation data will be collected.
+      type: select_one
+      options:
+      - North Region
+      - South Region
+      - East Region
+      - West Region
+      - Central Region
+      - Multi-Region
+      required: true
+    - id: 8
+      name: accommodation_types
+      label: Accommodation Types Covered
+      hint: Select all types included in your dataset.
+      type: select_multiple
+      options:
+      - Hotels
+      - Guesthouses and B&Bs
+      - Vacation Rentals
+      - Hostels
+      - Resorts
+      - Other (Specify in Notes)
+      required: true
+    - id: 9
+      name: project_address
+      label: Primary Project Address
+      hint: Street address of the project office or lead property.
+      type: text
+      options: []
+      required: false
+    - id: 10
       name: city
       label: City
-      hint: null
+      hint: City where the project is headquartered.
       type: text
       options: []
       required: false
-    - id: 7
-      name: region
-      label: Region
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
+    - id: 11
       name: zip_code
-      label: Zip Code
-      hint: null
+      label: ZIP or Postal Code
+      hint: Postal code for the primary address.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: data_collection_period
+      label: Data Collection Period
+      hint: When will data be collected? Example June 2026 to August 2026.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Project Details
+      hint: Briefly describe data sources, partners, or methodology notes.
       type: text
       options: []
       required: false

@@ -1,99 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: yoga_class_booking_form
+    title: Yoga Class Booking Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it should appear on the class roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name so we can find your membership or booking history.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Booking confirmation and any schedule-change notices go here.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Optional — used only for same-day changes like a cancelled class.
       type: text
       options: []
       required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: Enter your email
-      type: email
-      options: []
-      required: false
-    - id: 4
+    - id: 5
       name: participant_type
       label: Participant Type
-      hint: null
+      hint: Members book against their plan; guests pay the drop-in rate at check-in.
       type: select_one
       options:
       - Member
       - Guest
-      required: false
-    - id: 5
+      required: true
+    - id: 6
       name: date
-      label: Date
-      hint: null
+      label: Class Date
+      hint: The date of the class you want to attend.
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 7
       name: time
-      label: Time
-      hint: null
+      label: Class Start Time
+      hint: The scheduled start time shown on our timetable for that date.
       type: time
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 8
       name: class_type
-      label: Class Type
-      hint: null
-      type: select_multiple
+      label: Class Style
+      hint: Hatha (gentle), Vinyasa (flowing), Yin (deep stretch), or Restorative (relaxation).
+      type: select_one
       options:
       - Hatha
       - Vinyasa
       - Yin
       - Restorative
-      required: false
-    - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
+      name: equipment_needed
+      label: Studio Equipment Needed
+      hint: Select anything you'd like us to set out for you. Choose none if you bring your own.
+      type: select_multiple
+      options:
+      - Yoga Mat
+      - Cork Blocks
+      - Strap
+      - Bolster
+      - No Equipment Needed
       required: false
     - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 11
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+      name: comments
+      label: Injuries or Requests
+      hint: Tell the teacher about injuries, pregnancy, or anything that helps us adapt the class for you.
+      type: text
       options: []
-      required: false
-    - id: 12
-      name: output_file
-      label: Output File
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

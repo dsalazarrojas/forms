@@ -12,36 +12,50 @@
 inputSchema:
   type: object
   properties:
-    title: industry_trends_opinion_survey
+    title: Industry Trends Opinion Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: about_survey
+      label: About This Survey
+      hint: This survey asks which industry trends are affecting your business and how much impact they are having. It should take about five minutes to complete.
       type: note
       options: []
       required: false
     - id: 2
-      name: industry_trends
-      label: Industry Trends
-      hint: null
+      name: industry
+      label: Industry Sector
+      hint: Enter the industry or sector your business operates in, for example manufacturing, retail, or healthcare.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: current_trends
+      label: Current Industry Trends
+      hint: Describe the trends your industry is currently experiencing, such as new technologies, demand shifts, or regulatory changes.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: most_significant_trend
+      label: Most Significant Trend
+      hint: Which single trend do you consider most significant for your business right now?
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 5
       name: trend_impact
-      label: Trend Impact
-      hint: null
+      label: Overall Trend Impact
+      hint: How much are the trends you listed affecting your operations?
       type: select_one
       options:
       - High
       - Medium
       - Low
       required: true
-    - id: 4
-      name: trend_impact_reason
-      label: Trend Impact Reason
-      hint: null
+    - id: 6
+      name: impact_reasons
+      label: Reasons for Impact
+      hint: Select all the ways these trends are affecting your business.
       type: select_multiple
       options:
       - Increased Revenue
@@ -51,41 +65,28 @@ inputSchema:
       - Regulatory Changes
       - Market Trends
       required: true
-    - id: 5
-      name: trend_impact_other
-      label: Trend Impact Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: industry_trends
-      label: Industry Trends
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 7
-      name: trend_impact
-      label: Trend Impact
-      hint: null
+      name: impact_other
+      label: Other Impact Details
+      hint: If the reasons above do not fully capture the impact, describe it here.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: outlook
+      label: 12-Month Industry Outlook
+      hint: How do you expect your industry to change over the next 12 months?
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: true
-    - id: 8
-      name: industry_trends_opinion
-      label: Industry Trends Opinion
-      hint: null
-      type: note
-      options: []
+      - Improving
+      - Stable
+      - Declining
+      - Uncertain
       required: false
     - id: 9
       name: comments
-      label: Comments
-      hint: null
-      type: note
+      label: Additional Comments
+      hint: Add any other thoughts about the industry trends or this survey.
+      type: text
       options: []
       required: false

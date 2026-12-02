@@ -1,37 +1,26 @@
-# instructor_evaluation_form - Help Guide
+# Instructor Evaluation Form - Help Guide
+
 ## Purpose
-The instructor evaluation form is designed to facilitate instructors in providing feedback on students' performance. 
+This form collects student feedback on an instructor's teaching for a specific course. It is completed anonymously by the enrolled student and records course details, ratings on teaching quality, and written comments so the department can recognize strengths and plan improvements.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the course name in the "Course Name" field.
-2. Enter the name of the teacher in the "Teacher Name" field.
-3. Select the evaluation date from the calendar by clicking on the date field.
-4. Enter the evaluation time in the format "HH:MM AM/PM" in the "Evaluation Time" field.
-5. Choose the type of evaluation (e.g., mid-semester, end-of-semester, semester) from the dropdown menu in the "Evaluation Type" field.
-6. Write any comments in the "Comments" field.
-7. Rate the student's overall performance on a scale of 1-5 in the "Overall Performance" field.
-8. Enter any evaluation comments or ratings in the "Evaluation Comments" field.
-9. List the areas of the student's strengths in the "Areas of Strengths" field.
-10. List the areas of the student's weaknesses in the "Areas of Improvement" field.
-11. Choose whether or not you recommend the student for further education in the "Recommendation" field.
+1. Enter the course name, instructor name, and the date you are submitting the evaluation.
+2. Select the evaluation type and rate the instructor on each dimension provided.
+3. Write specific examples in the strengths and improvement fields — concrete observations are more useful than general praise or criticism.
+4. Select your overall recommendation and add any final comments before submitting.
 
 ## Field-by-Field Explanation
+* **Course Name** (text, required): The course title or code as listed in the catalog.
+* **Instructor Name** (text, required): The instructor who taught this section.
+* **Evaluation Date** (date, required): When you are completing the form.
+* **Evaluation Type** (select_one, required): Whether this is a mid-semester, end-of-semester, or other evaluation.
+* **Overall Instructor Rating** (select_one, required): Your overall assessment of teaching quality.
+* **Clarity and Organization** (select_one, required): How clearly material was presented and structured.
+* **Student Engagement and Support** (select_one, required): How well the instructor encouraged participation and supported learning.
+* **Areas of Strength** (text, optional): Specific positive examples.
+* **Areas for Improvement** (text, optional): Specific suggestions with examples if possible.
+* **Additional Comments** (text, optional): Anything else you want the department to know.
+* **Would You Recommend This Instructor** (select_one, required): Whether you would recommend the instructor to peers.
 
-* **Course Name (text)**: Enter the name of the course in which you are evaluating the student.
-* **Teacher Name (text)**: Enter the name of the teacher who is providing this evaluation.
-* **Evaluation Date (date)**: Select the date of the evaluation from the calendar. 
-* **Evaluation Time (time)**: Enter the time of the evaluation in the format "HH:MM AM/PM".
-* **Evaluation Type (select_one)**: Choose the type of evaluation (e.g., mid-semester, end-of-semester, semester).
-* **Comments (note)**: Write any comments or observations you have about the student.
-* **Overall Performance (number)**: Rate the student's overall performance on a scale of 1-5.
-* **Evaluation Comments (text)**: Write any additional comments or ratings about the student.
-* **Overall Performance (number)**: Rate the student's overall performance on a scale of 1-5.
-* **Areas of Strengths (text)**: List the areas where the student excelled or demonstrated exceptional abilities.
-* **Areas of Improvement (text)**: List the areas where the student needs improvement or demonstrated weakness.
-* **Recommendation (select_multiple)**: Choose whether or not you recommend the student for further education.
-
-## Tips
-* Make sure to fill in all required fields.
-* Be as specific and detailed as possible when providing feedback and comments.
-* Remember that this form is a tool for providing constructive feedback to help the student grow and improve.
+## Before Publishing
+Decide whether responses will be anonymous and state that clearly at the top of the published form; if anonymous, do not add required name or email fields. Share results in aggregate rather than as identifiable individual submissions, and route written comments through an academic review process before any personnel action. This form is a feedback tool for teaching development — it is not a formal performance rating or employment decision on its own, and any high-stakes use should follow your institution's evaluation policy.

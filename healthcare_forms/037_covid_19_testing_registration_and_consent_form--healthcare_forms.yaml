@@ -111,12 +111,12 @@ inputSchema:
       required: true
     - id: 14
       name: insurance_status
-      label: Do you have health insurance
+      label: Do you have health insurance?
       hint: Insurance coverage
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: insurance_provider
@@ -148,21 +148,21 @@ inputSchema:
       required: false
     - id: 19
       name: healthcare_worker
-      label: Are you a healthcare worker
+      label: Are you a healthcare worker?
       hint: Healthcare employment
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: essential_worker
-      label: Are you an essential worker
+      label: Are you an essential worker?
       hint: Essential industry
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: occupation
@@ -173,7 +173,7 @@ inputSchema:
       required: false
     - id: 22
       name: underlying_conditions
-      label: Do you have any underlying medical conditions
+      label: Do you have any underlying medical conditions?
       hint: High-risk conditions
       type: select_multiple
       options:
@@ -189,12 +189,12 @@ inputSchema:
       required: true
     - id: 23
       name: current_symptoms
-      label: Are you currently experiencing any COVID-19 symptoms
+      label: Are you currently experiencing any COVID-19 symptoms?
       hint: Symptom status
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 24
       name: symptom_list
@@ -223,17 +223,17 @@ inputSchema:
       required: false
     - id: 26
       name: exposure_history
-      label: Have you been exposed to someone with COVID-19
+      label: Have you been exposed to someone with COVID-19?
       hint: Exposure history
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'Yes'
+      - 'No'
       - Not sure
       required: true
     - id: 27
       name: previous_covid_test
-      label: Have you been tested for COVID-19 before
+      label: Have you been tested for COVID-19 before?
       hint: Testing history
       type: select_one
       options:
@@ -243,7 +243,7 @@ inputSchema:
       required: true
     - id: 28
       name: vaccination_status
-      label: What is your COVID-19 vaccination status
+      label: What is your COVID-19 vaccination status?
       hint: Vaccination status
       type: select_one
       options:
@@ -279,7 +279,7 @@ inputSchema:
       required: true
     - id: 32
       name: result_delivery_method
-      label: How would you like to receive results
+      label: How would you like to receive results?
       hint: Result delivery
       type: select_one
       options:
@@ -295,8 +295,8 @@ inputSchema:
       hint: Testing consent
       type: select_one
       options:
-      - Yes I consent
-      - No I do not consent
+      - Yes, I consent
+      - No, I do not consent
       required: true
     - id: 34
       name: data_sharing_consent
@@ -305,8 +305,8 @@ inputSchema:
       hint: Data sharing consent
       type: select_one
       options:
-      - Yes I consent
-      - No I do not consent
+      - Yes, I consent
+      - No, I do not consent
       required: true
     - id: 35
       name: hipaa_acknowledgment
@@ -314,8 +314,8 @@ inputSchema:
       hint: HIPAA acknowledgment
       type: select_one
       options:
-      - Yes acknowledged
-      - No not received
+      - Yes, I acknowledge
+      - No, I do not acknowledge
       required: true
     - id: 36
       name: financial_responsibility
@@ -324,13 +324,20 @@ inputSchema:
       hint: Financial agreement
       type: select_one
       options:
-      - Yes I understand
-      - No I do not agree
+      - Yes, I understand
+      - No, I do not agree
       required: true
     - id: 37
       name: patient_signature_date
       label: Signature Date
       hint: Date signed
       type: date
+      options: []
+      required: true
+    - id: 38
+      name: patient_signature
+      label: Patient Signature
+      hint: Type your full legal name to sign electronically
+      type: text
       options: []
       required: true

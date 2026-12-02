@@ -1,58 +1,27 @@
-# hospitality_knowledge_assessment - Help Guide
+# Hospitality Service Knowledge Assessment - Help Guide
+
 ## Purpose
-The Hospitality Knowledge Assessment form is designed to evaluate the knowledge and skills of hotel staff in various areas. This form is essential for ensuring that staff members have the necessary expertise to provide excellent service to guests.
+
+This assessment checks front-line hospitality staff knowledge of guest service, communication, hygiene and safety, and problem resolution across roles such as front desk, housekeeping, and food and beverage. It is used by supervisors or trainers to identify strengths and training needs, not by guests. Results inform coaching and refresher training rather than formal certification.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have reviewed the form carefully to understand the questions and answers.
-2. Select the relevant answers for each field, considering the options provided.
-3. Fill in the required fields, and leave the optional fields blank if not applicable.
-4. Review and submit your answers.
+Enter your name, role, and assessment date, then answer each knowledge question by selecting the best option (or all correct options for the two multi-select questions). Choose the response that reflects your property's expected standard, even if your wording would differ slightly in practice. Use the training-needs and feedback fields to note where you want additional support.
 
 ## Field-by-Field Explanation
-### Contact Info
-* **Contact Info** (`contact_info`, `select_multiple`, optional):
-  This field is used to determine if you are in contact with guests, such as during check-in or check-out.
-  Please select 'Yes' if you have interacted with guests in this manner, or 'No' otherwise.
-### Staff Skills
-* **Staff Skills** (`staff_skills`, `select_one`, optional):
-  This field asks if you have received training on specific skills, which may be relevant to your role.
-  Select 'Yes' if you have received such training, or 'No' if not.
-### Procedures
-* **Procedures** (`procedures`, `select_multiple`, optional):
-  This field is used to gauge your knowledge of hotel procedures, such as check-in and check-out processes.
-  Select 'Yes' for each procedure you are familiar with, or leave blank if not.
-### Training Needs
-* **Training Needs** (`training_needs`, `select_one`, optional):
-  This field assesses your need for additional training or support in specific areas.
-  Select 'Yes' if you require further training, or 'No' if not.
-### Overall Experience
-* **Overall Experience** (`overall_experience`, `note`, optional):
-  This field is for you to describe your overall experience in the hospitality industry.
-  Please provide a brief but thorough description of your experience, including relevant details.
-### Staff Procedures
-* **Staff Procedures** (`staff_procedures`, `select_one`, optional):
-  This field checks your knowledge of hotel staff procedures, such as handling customer complaints.
-  Select 'Yes' if you are familiar with these procedures, or 'No' if not.
-### Feedback
-* **Feedback** (`feedback`, `text`, optional):
-  This field is for you to provide any additional comments or feedback about your experience.
-  Please be as detailed as possible to help us improve our services.
-### Comments
-* **Comments** (`comments`, `text`, optional):
-  This field is for any additional comments or information you would like to provide.
-  Please use this space to elaborate on any points you would like to make.
-### Submission Date
-* **Submission Date** (`submission_date`, `date`, optional):
-  This field records the date on which you submitted your answers.
-  This will be automatically populated based on your submission.
-### Submission Time
-* **Submission Time** (`submission_time`, `time`, optional):
-  This field captures the time of your submission.
-  This will be automatically populated based on your submission.
 
-## Tips
-* Please provide accurate information to ensure the assessment is comprehensive and informative.
-* Review each field carefully before providing an answer.
-* If you have any questions or concerns, feel free to contact us for assistance.
+- **Your Full Name** (text, required): Enter your name for tracking completion and follow-up.
+- **Your Current Role** (select one, required): Choose the role that matches your assignment.
+- **Guest Welcome and Check-In Procedure** (select one, required): Select the required first step when greeting a arriving guest.
+- **Handling a Guest Complaint** (select one, required): Select the best first response to a room-related complaint.
+- **Hygiene and Safety Standards** (select multiple, required): Check all practices required at your property.
+- **Communication Standards** (select multiple, required): Check the behaviors that reflect professional guest communication.
+- **Knowledge of Services and Upselling** (select one, required): Select the most appropriate way to inform guests about relevant services.
+- **Areas Where You Would Like More Training** (select multiple, optional): Check any topics where you want additional training.
+- **Scenario: A Guest Requests an Early Check-In When No Room Is Ready** (select one, required): Choose the best service recovery response.
+- **Additional Feedback or Comments** (text, optional): Share feedback about the assessment or note challenging areas.
+- **Assessment Date** (date, required): Select when you completed the assessment.
+
+## Before publishing
+
+This is a knowledge check for development purposes, not a food-safety, hygiene, or regulatory compliance certification, and it does not guarantee service quality — phrase the published title and instructions accordingly. Review answer options with your training lead so they match your property's actual procedures, because an answer that is correct at one hotel may be wrong at another. Tell staff whether responses are anonymous or identified, how scores will be used (for example, group-level training planning rather than individual discipline), and how long data is kept. Do not use the form to collect sensitive guest information.

@@ -1,36 +1,42 @@
-# festival_publicity_collaboration_request_form - Help Guide
+# Festival Publicity Collaboration Request Form — Help Guide
 ## Purpose
-The festival publicity collaboration request form is a tool used to collect information from external entities interested in collaborating with the festival. It is used to track and follow up on collaboration opportunities.
+This form collects collaboration proposals from brands, media partners, and community groups that want to work with the festival on publicity. Festival marketing staff use it to capture who is asking, what they want, and which channels or resources they can offer so every request is reviewed consistently. It collects the requester's organization and contact details, the collaboration type and media channels, the publicity goal, and a review status for follow-up.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Fill out the form with the required fields marked as "true" (indicated by a star).
-2. Select the correct options for each field, if applicable.
-3. Review your responses for accuracy and completeness.
-4. Submit the form once you have finished.
+1. Start with your **organization name** and the **contact person**, **email**, and **phone** the festival team should reach.
+2. Select every **collaboration type** and **preferred media channel** you are proposing.
+3. Describe your **publicity goal** in one or two clear sentences, then add any **collaboration details** such as timing or deliverables.
+4. If you have specific outlets in mind, list them under **target media outlets**.
+5. Set a **response deadline** if you need an answer by a certain date, and note any **budget or in-kind contribution** you can offer.
+6. Tell us whether you have worked with the festival before, then submit.
 
 ## Field-by-Field Explanation
-* **Publicity Request** (`publicity_request`, text, true): This field is used to describe the publicity request from the collaborating entity. Please provide a brief description of what you would like to achieve through collaboration.
-* **Collaboration Request** (`collaboration_request`, text, true): This field is used to describe the specific collaboration opportunity being requested. Please be specific and detailed in your response.
-* **Media Type** (`media_type`, select_one, true): This field is used to select the type of media you are requesting for publicity. Select one of the options from the dropdown list.
-* **Media Outlets** (`media_outlets`, select_multiple, true): This field is used to select the specific media outlets you are interested in working with. Select all that apply from the dropdown list.
-* **Collaboration Details** (`collaboration_details`, text, true): This field is used to provide additional details about the collaboration opportunity. Please be thorough and include any relevant information.
-* **Publicity Request Status** (`publicity_request_status`, select_one, true): This field is used to report the current status of the publicity request. Select one of the options from the dropdown list.
-* **Publicity Request Notes** (`publicity_request_notes`, note, false): This field is used to add any additional information about the publicity request. Please use this field for any additional details or notes.
-* **Collaboration Request Notes** (`collaboration_request_notes`, note, false): This field is used to add any additional information about the collaboration request. Please use this field for any additional details or notes.
-* **Email** (`email`, email, true): This field is used to enter the email address of the contact person. Please enter a valid email address.
-* **Phone** (`phone`, text, true): This field is used to enter the phone number of the contact person. Please enter a valid phone number.
-* **Contact Person** (`contact_person`, text, true): This field is used to enter the name of the contact person. Please enter the name of the person responsible for this collaboration opportunity.
-* **Contact Number** (`contact_number`, text, true): This field is used to enter the phone number of the contact person. Please enter a valid phone number.
-* **Contact Information** (`contact_information`, text, true): This field is used to enter any additional contact information. Please be thorough and include any relevant details.
-* **Publicity Request Deadline** (`publicity_request_deadline`, date, false): This field is used to enter the expected deadline for the publicity request. Please select a valid date if applicable.
-* **Publicity Request Time** (`publicity_request_time`, time, false): This field is used to enter the expected time for the publicity request. Please select a valid time if applicable.
-* **Publicity Request Date** (`publicity_request_date`, date, false): This field is used to enter the expected date for the publicity request. Please select a valid date if applicable.
-* **Additional Comments** (`additional_comments`, text, false): This field is used to add any additional comments or information about the collaboration opportunity. Please be thorough and include any relevant details.
-* **Collaboration Request Date** (`collaboration_request_date`, date, false): This field is used to enter the expected date for the collaboration request. Please select a valid date if applicable.
-* **Publicity Request Time** (`publicity_request_time`, time, false): This field is used to enter the expected time for the publicity request. Please select a valid time if applicable.
+
+* **Organization name**: The company, brand, or group making the request.
+* **Contact person**: The main point of contact for the festival team.
+* **Contact email**: Where the festival team should reply.
+* **Contact phone**: Optional phone number for faster follow-up.
+* **Collaboration type**: The kind of collaboration being proposed, such as sponsorship or a media partnership.
+* **Preferred media channels**: The media types you most want to use for publicity.
+* **Publicity goal**: What you want to achieve, such as reaching a new audience or boosting ticket sales.
+* **Collaboration details**: Specific ideas on timing, audiences, or deliverables.
+* **Target media outlets**: The specific publications or channels you want coverage in.
+* **Response deadline**: The date by which you need the festival's decision.
+* **Budget or in-kind contribution**: What your organization can bring to the collaboration.
+* **Previous partnership**: Whether your organization has collaborated with the festival before.
+* **Request status**: Where the request stands in the review process; updated by festival staff.
+* **Internal notes**: Staff-only notes about agreements or next steps.
+* **Additional comments**: Anything else the festival team should know.
 
 ## Tips
-* Please be thorough in your responses, as this information will be used to track and follow up on the collaboration opportunity.
-* If you are unsure about any of the fields, please reach out to festival staff for clarification.
+
+* Be specific about your goal and what you can offer — concrete proposals are easier to review.
+* Provide a real contact email so the festival team can respond.
+* If a proposed activity involves sponsorship payments or on-site activity, mention it in the details.
+
+## Before publishing
+
+Before you publish this form, confirm with the festival organizer who will own and review incoming requests, and set the expected review timeline so respondents know when to expect a reply. If the festival will accept sponsorship or financial proposals through this form, coordinate with the finance team on how those leads are handed off, and avoid implying that submitting a request guarantees coverage or partnership. Keep the form's contact fields limited to what the marketing team needs — do not ask for sensitive personal data — and align any data collection and retention with the festival's privacy policy. This form gathers proposals for internal review; it is not a contract or a binding sponsorship agreement.

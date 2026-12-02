@@ -1,26 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: seo_content_request_form
+    title: SEO Content Creation Request Form
     pages:
     - id: 1
       name: seo_content_form_details
-      label: SEO Content Request Form Details
-      hint: null
+      label: SEO Content Request Details
+      hint: Overview section — have your keywords, deadline, and audience decided before you start.
       type: text
       options: []
       required: false
     - id: 2
       name: form_id
-      label: Form ID
-      hint: null
+      label: Request ID
+      hint: Optional ticket or project-tracker number so production can match this request to your project.
       type: number
       options: []
       required: false
     - id: 3
       name: form_type
-      label: Form Type
-      hint: null
+      label: Content Type
+      hint: Pick the kind of asset you need, such as a blog post, whitepaper, or video.
       type: select_one
       options:
       - Brand
@@ -44,7 +44,7 @@ inputSchema:
     - id: 4
       name: target_audience
       label: Target Audience
-      hint: null
+      hint: Choose every audience segment the content should speak to.
       type: select_multiple
       options:
       - B2B
@@ -53,120 +53,104 @@ inputSchema:
       required: true
     - id: 5
       name: keywords
-      label: Keywords
-      hint: null
+      label: Target Keywords
+      hint: List the primary and secondary search phrases the piece should rank for, separated by commas.
       type: text
       options: []
       required: false
     - id: 6
       name: description
-      label: Description
-      hint: null
+      label: Content Summary
+      hint: Two or three sentences on what the piece should cover and the angle to take.
       type: text
       options: []
       required: false
     - id: 7
       name: due_date
       label: Due Date
-      hint: null
+      hint: When you need the finished asset — most formats need at least five business days.
       type: date
       options: []
       required: false
     - id: 8
       name: content_length
       label: Content Length
-      hint: null
+      hint: For non-written assets, give the target length in minutes (video, podcast) or slide count.
       type: number
       options: []
       required: false
     - id: 9
       name: word_count
       label: Word Count
-      hint: null
+      hint: Target word count for written pieces such as articles, blogs, and whitepapers.
       type: number
       options: []
       required: false
     - id: 10
       name: format
-      label: Format
-      hint: null
+      label: Delivery Format
+      hint: How you want the finished file delivered.
       type: select_one
       options:
-      - Article
-      - Blog
-      - Social Media Post
-      - Email Newsletter
-      - Presentation
-      - Slide Deck
-      - Video
-      - Audio
-      - Infographic
-      - Press Release
-      - Webinar
-      - Podcast
-      - Whitepaper
-      - Report
+      - Google Doc
+      - Word Document
+      - PDF
+      - HTML
+      - Markdown
+      - CMS Draft
       required: true
     - id: 11
       name: content_request_type
-      label: Content Request Type
-      hint: null
+      label: Primary SEO Goal
+      hint: The main outcome this piece should drive.
       type: select_one
       options:
-      - Article
-      - Blog
-      - Social Media Post
-      - Email Newsletter
-      - Presentation
-      - Slide Deck
-      - Video
-      - Audio
-      - Infographic
-      - Press Release
-      - Webinar
-      - Podcast
-      - Whitepaper
-      - Report
+      - Organic Traffic
+      - Lead Generation
+      - Brand Awareness
+      - Link Building
+      - Product Launch Support
+      - Thought Leadership
       required: true
     - id: 12
       name: content_request
-      label: Content Request
-      hint: null
+      label: Detailed Brief
+      hint: Outline, must-cover points, competitor references, or links to examples you like.
       type: text
       options: []
       required: false
     - id: 13
       name: contact
-      label: Contact
-      hint: null
+      label: Requester Name
+      hint: The person the content team should reach with questions about this brief.
       type: text
       options: []
       required: false
     - id: 14
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Best email for status updates and draft reviews.
       type: email
       options: []
       required: false
     - id: 15
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — include only if you want urgent questions handled by phone.
       type: text
       options: []
       required: false
     - id: 16
       name: file_attachment
-      label: File Attachment
-      hint: null
+      label: Reference File Name
+      hint: File name of any brand guide, outline, or reference document you are sharing.
       type: text
       options: []
       required: false
     - id: 17
       name: file_attachment_type
-      label: File Attachment Type
-      hint: null
+      label: Attachment Type
+      hint: What kind of file you are sharing.
       type: select_one
       options:
       - Image
@@ -177,8 +161,8 @@ inputSchema:
       required: false
     - id: 18
       name: file_url
-      label: File URL
-      hint: null
+      label: Link to Shared File
+      hint: Paste the URL where the file lives — shared drive, Dropbox, or similar.
       type: text
       options: []
       required: false

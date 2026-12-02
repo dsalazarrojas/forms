@@ -1,60 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: e_slam_book
+    title: E-Slam Book Friend Entry
     pages:
     - id: 1
-      name: title
-      label: E Slam Book
-      hint: null
-      type: text
+      name: welcome_note
+      label: Welcome Note
+      hint: This is our online slam book! Answer as many questions as you like — short, funny, and honest beats long and careful. Entries are shared with the whole group, so keep it kind.
+      type: note
       options: []
       required: false
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Contact Forms
-      - Other
-      required: false
+      name: your_name
+      label: Your Name
+      hint: The name the group knows you by.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: description
-      hint: null
+      name: nickname
+      label: Nickname
+      hint: What your friends actually call you.
       type: text
       options: []
       required: false
     - id: 4
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
+      name: favorite_color
+      label: Favorite Color
+      hint: One word is fine.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: form_id
-      label: Form
-      hint: null
-      type: number
+      name: favorite_food
+      label: Favorite Food
+      hint: The meal you'd pick for your last supper.
+      type: text
       options: []
       required: false
     - id: 6
-      name: output_file
-      label: Output
-      hint: null
+      name: favorite_song
+      label: Favorite Song Right Now
+      hint: Current obsession, not all-time classic — unless they're the same.
       type: text
       options: []
       required: false
     - id: 7
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: select_multiple
-      options:
-      - user
-      - other
+      name: favorite_movie_or_tv_show
+      label: Favorite Movie or TV Show
+      hint: The one you'll rewatch anytime, anywhere.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: hobbies_and_interests
+      label: Hobbies and Interests
+      hint: What you do when nobody's telling you what to do.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: dream_travel_destination
+      label: Dream Travel Destination
+      hint: Anywhere in the world. Budget doesn't matter here.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: best_memory_together
+      label: Best Memory With the Group
+      hint: A specific moment, not just "that one trip." Details make it funny.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: fun_fact_about_you
+      label: Fun Fact About You
+      hint: Something most of the group doesn't know yet.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: message_to_the_group
+      label: Message to the Group
+      hint: Your parting words — sweet, silly, or dramatic. Your call.
+      type: text
+      options: []
       required: false

@@ -13,7 +13,7 @@ inputSchema:
     - id: 2
       name: program_awareness
       label: How did you learn about this program?
-      hint: null
+      hint: Select how you first heard about the program.
       type: select_one
       options:
       - Municipality or utility notice
@@ -28,35 +28,35 @@ inputSchema:
     - id: 3
       name: property_owner
       label: -- Property Owner Information --
-      hint: null
+      hint: Tell us who owns the building so we can contact the right person.
       type: note
       options: []
       required: false
     - id: 4
       name: owner_name
       label: Property owner name
-      hint: null
+      hint: Enter the name of the person or organization that owns the property.
       type: text
       options: []
       required: true
     - id: 5
       name: owner_email
       label: Email address
-      hint: null
+      hint: Enter the email address where we should send program updates.
       type: email
       options: []
       required: true
     - id: 6
       name: owner_phone
       label: Phone number
-      hint: null
+      hint: Enter a phone number where we can reach you during business hours.
       type: text
       options: []
       required: true
     - id: 7
       name: owner_type
       label: Owner type
-      hint: null
+      hint: Select the category that best describes who owns the building.
       type: select_one
       options:
       - Residential property owner
@@ -69,28 +69,28 @@ inputSchema:
     - id: 8
       name: property_info
       label: -- Property Information --
-      hint: null
+      hint: Provide details about the building you want to electrify.
       type: note
       options: []
       required: false
     - id: 9
       name: property_address
       label: Property address
-      hint: null
+      hint: Enter the street address of the building.
       type: text
       options: []
       required: true
     - id: 10
       name: city_zip
       label: City and ZIP code
-      hint: null
+      hint: Enter the city and ZIP code for the building's location.
       type: text
       options: []
       required: true
     - id: 11
       name: property_type
       label: Property type
-      hint: null
+      hint: Select the type of building being registered.
       type: select_one
       options:
       - Single family home
@@ -103,28 +103,28 @@ inputSchema:
     - id: 12
       name: property_year_built
       label: Year built
-      hint: null
+      hint: Enter the year the building was constructed, if known.
       type: number
       options: []
       required: false
     - id: 13
       name: square_feet
       label: Square footage
-      hint: null
+      hint: Enter the total floor area of the building in square feet.
       type: number
       options: []
       required: true
     - id: 14
       name: current_heating
       label: -- Current Heating System --
-      hint: null
+      hint: Describe the heating system the building uses today.
       type: note
       options: []
       required: false
     - id: 15
       name: heating_fuel_type
       label: Current heating fuel type
-      hint: null
+      hint: Select the fuel that currently powers the heating system.
       type: select_one
       options:
       - Natural gas
@@ -145,7 +145,7 @@ inputSchema:
     - id: 17
       name: heating_system_condition
       label: Heating system condition
-      hint: null
+      hint: Rate the current condition of the heating system.
       type: select_one
       options:
       - Excellent - Recently replaced
@@ -157,14 +157,14 @@ inputSchema:
     - id: 18
       name: water_heating
       label: -- Water Heating System --
-      hint: null
+      hint: Describe how the building heats its water.
       type: note
       options: []
       required: false
     - id: 19
       name: water_heater_fuel
       label: Current water heating fuel
-      hint: null
+      hint: Select the fuel that currently powers the water heating system.
       type: select_one
       options:
       - Natural gas
@@ -186,14 +186,14 @@ inputSchema:
     - id: 21
       name: cooking_appliances
       label: -- Cooking and Appliances --
-      hint: null
+      hint: Tell us about the appliances used for cooking.
       type: note
       options: []
       required: false
     - id: 22
       name: cooking_fuel
       label: Current cooking fuel
-      hint: null
+      hint: Select the fuel used by the cooking appliances.
       type: select_one
       options:
       - Natural gas
@@ -205,7 +205,7 @@ inputSchema:
     - id: 23
       name: appliance_efficiency
       label: Overall appliance efficiency level
-      hint: null
+      hint: Rate the overall efficiency of the building's major appliances.
       type: select_one
       options:
       - Energy Star certified
@@ -217,14 +217,14 @@ inputSchema:
     - id: 24
       name: electrification_interest
       label: -- Electrification Interest --
-      hint: null
+      hint: Tell us which systems you are most interested in electrifying.
       type: note
       options: []
       required: false
     - id: 25
       name: electrification_priority
       label: Electrification priority areas
-      hint: null
+      hint: Select the systems you most want to convert to electric.
       type: select_multiple
       options:
       - Space heating
@@ -237,7 +237,7 @@ inputSchema:
     - id: 26
       name: motivation_factors
       label: Primary motivation for electrification
-      hint: null
+      hint: Select all the reasons you are interested in electrification.
       type: select_multiple
       options:
       - Environmental concerns
@@ -252,7 +252,7 @@ inputSchema:
     - id: 27
       name: timeline_plan
       label: Planned timeline for upgrades
-      hint: null
+      hint: Select how soon you plan to start the upgrades.
       type: select_one
       options:
       - Within 6 months
@@ -265,7 +265,7 @@ inputSchema:
     - id: 28
       name: budget_expectations
       label: Budget expectations
-      hint: null
+      hint: Select the range that best matches your planned budget for the work.
       type: select_one
       options:
       - Under 10,000
@@ -278,14 +278,14 @@ inputSchema:
     - id: 29
       name: incentive_interest
       label: -- Incentive and Support Information --
-      hint: null
+      hint: Tell us which incentives and support you are interested in.
       type: note
       options: []
       required: false
     - id: 30
       name: incentive_availability
       label: Aware of available incentives
-      hint: null
+      hint: Rate how familiar you are with the incentives currently available.
       type: select_one
       options:
       - Yes, very aware
@@ -296,7 +296,7 @@ inputSchema:
     - id: 31
       name: incentive_types
       label: Interested in support types
-      hint: null
+      hint: Select all the types of support you would like to learn more about.
       type: select_multiple
       options:
       - Rebates
@@ -310,7 +310,7 @@ inputSchema:
     - id: 32
       name: financing_option
       label: Preferred financing option
-      hint: null
+      hint: Select how you would prefer to pay for the upgrades.
       type: select_one
       options:
       - Cash payment
@@ -322,14 +322,14 @@ inputSchema:
     - id: 33
       name: contractor_info
       label: -- Contractor Information --
-      hint: null
+      hint: Tell us about your contractor plans for the project.
       type: note
       options: []
       required: false
     - id: 34
       name: have_contractor
       label: Do you already have a contractor?
-      hint: null
+      hint: Select whether you have already chosen a contractor.
       type: select_one
       options:
       - Yes, already selected
@@ -339,24 +339,24 @@ inputSchema:
     - id: 35
       name: contractor_referral
       label: Would you like contractor referrals?
-      hint: null
+      hint: Select whether you would like us to recommend qualified contractors.
       type: select_one
       options:
       - Yes, please
-      - 'False'
+      - 'No'
       - Maybe later
       required: false
     - id: 36
       name: next_steps
       label: -- Next Steps --
-      hint: null
+      hint: One last chance to tell us anything else before you submit.
       type: note
       options: []
       required: false
     - id: 37
       name: additional_info
       label: Additional information or questions
-      hint: null
+      hint: Add any questions, notes, or details that will help us assist you.
       type: text
       options: []
       required: false

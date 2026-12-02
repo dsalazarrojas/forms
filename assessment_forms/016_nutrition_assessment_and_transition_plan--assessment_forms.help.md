@@ -1,82 +1,86 @@
 # Nutrition Assessment And Transition Plan - Help Guide
+
 ## Purpose
-The Nutrition Assessment And Transition Plan form is designed to gather information about a client's dietary habits, nutritional needs, and transition plan for their care. This form helps healthcare professionals assess the client's current nutritional status and create a personalized plan to address their nutritional needs.
+This form records a client's nutritional assessment and the plan for transitioning their care between providers or settings. Healthcare professionals such as dietitians, nutritionists, and care coordinators use it to document food history, dietary restrictions, current intake, and the follow-up arrangements put in place. The completed form serves as a handoff record so the next provider can continue the client's nutrition care consistently.
 
 ## How To Complete This Form
-1. Answer each question carefully and thoroughly.
-2. Make sure to review and update the form as needed.
-3. Ensure that all required fields are completed.
-4. Use the provided options carefully and choose the correct answers.
+To complete this form, follow the steps below:
+
+1. Enter the client's name and, optionally, their email and phone for appointment communications.
+2. Document the client's food history and any reported dietary restrictions or allergies.
+3. Describe the client's current nutrition intake, including any supplements or nutrition support.
+4. Record the client's goals and their consent to the assessment and transition plan.
+5. Note any recommendations, the nutrition plan, and the follow-up arrangements (date, frequency, and method).
+6. Add any remaining notes and submit the record.
 
 ## Field-by-Field Explanation
 
-### 1. **Food History** (Required)
-* **Food History**: Write a brief description of the client's food history, including any allergies or dietary restrictions.
+* **About This Form**:
+	+ (Note type field)
+	+ An introduction explaining that this form records a nutrition assessment and care transition plan.
+* **Client Full Name**:
+	+ **Label:** Client Full Name
+	+ (Text type field)
+	+ Enter the client's full name as it appears in their care records.
+* **Client Email**:
+	+ **Label:** Client Email
+	+ (Email type field)
+	+ Optional. Enter the client's email for appointment communications.
+* **Client Phone Number**:
+	+ **Label:** Client Phone Number
+	+ (Text type field)
+	+ Optional. Enter a phone number where the client can be reached.
+* **Food History**:
+	+ **Label:** Food History
+	+ (Text type field)
+	+ Describe the client's food history, including usual eating patterns and notable changes.
+* **Dietary Restrictions and Allergies**:
+	+ **Label:** Dietary Restrictions and Allergies
+	+ (Text type field)
+	+ List any reported food allergies, intolerances, or dietary restrictions.
+* **Current Nutrition Intake**:
+	+ **Label:** Current Nutrition Intake
+	+ (Text type field)
+	+ Describe the client's current food and beverage intake, including supplements or nutrition support.
+* **Client Goals**:
+	+ **Label:** Client Goals
+	+ (Text type field)
+	+ Briefly describe the client's goals for the care plan.
+* **Client Consent**:
+	+ **Label:** Client Consent
+	+ (Select One type field)
+	+ Record whether the client agrees to the assessment and transition plan: "Client agrees" or "Client declines".
+* **Nutrition Recommendations**:
+	+ **Label:** Nutrition Recommendations
+	+ (Text type field)
+	+ Optional. Record the recommendations made during the assessment.
+* **Nutrition Plan**:
+	+ **Label:** Nutrition Plan
+	+ (Text type field)
+	+ Optional. Describe the nutrition plan and any care transition steps.
+* **Next Follow-up Date**:
+	+ **Label:** Next Follow-up Date
+	+ (Date type field)
+	+ Enter the date of the next scheduled follow-up appointment.
+* **Follow-up Frequency**:
+	+ **Label:** Follow-up Frequency
+	+ (Number type field)
+	+ Optional. Enter how often follow-up should occur, for example 2 for every two weeks.
+* **Follow-up Method**:
+	+ **Label:** Follow-up Method
+	+ (Select Multiple type field)
+	+ Select the method(s) for follow-up, such as Phone, Email, In-person, or Telehealth.
+* **Follow-up Notes**:
+	+ **Label:** Follow-up Notes
+	+ (Text type field)
+	+ Optional. Add notes about the follow-up plan or arrangements.
+* **Additional Notes**:
+	+ **Label:** Additional Notes
+	+ (Text type field)
+	+ Optional. Add any other observations about the client's care.
 
-### 2. **Consent** (Required)
-* **Consent**: Choose whether the client agrees or declines to the assessment and transition plan.
-
-### 3. **Nutrition Intake** (Required)
-* **Nutrition Intake**: Write a detailed description of the client's nutritional intake, including any medications or supplements.
-
-### 4. **Client Goals** (Optional)
-* **Client Goals**: Write a brief description of the client's goals for their care.
-
-### 5. **Contact Information** (Optional)
-* **Contact Information**: Provide the client's contact information, including phone number and email.
-
-### 6. **Dietary Restrictions** (Optional)
-* **Dietary Restrictions**: List any dietary restrictions or allergies the client has.
-
-### 7. **Follow-up Appointments** (Optional)
-* **Follow-up Appointments**: Schedule follow-up appointments with the client.
-
-### 8. **Contact Method** (Optional)
-* **Contact Method**: Choose the contact method for follow-up appointments, including phone, email, or in-person.
-
-### 9. **Follow-up Schedule** (Required)
-* **Follow-up Schedule**: Schedule the follow-up appointments with the client.
-
-### 10. **Follow-up Note** (Optional)
-* **Follow-up Note**: Write any notes about the follow-up appointments.
-
-### 11. **Nutrition Assessment** (Optional)
-* **Nutrition Assessment**: Write a detailed description of the client's nutrition assessment.
-
-### 12. **Nutrition Recommendations** (Optional)
-* **Nutrition Recommendations**: List any nutrition recommendations for the client.
-
-### 13. **Nutrition Goals** (Optional)
-* **Nutrition Goals**: Write a brief description of the client's nutrition goals.
-
-### 14. **Nutrition Plan** (Optional)
-* **Nutrition Plan**: Create a detailed description of the client's nutrition plan.
-
-### 15. **Follow-up Reminders** (Optional)
-* **Follow-up Reminders**: Choose whether to send reminders for follow-up appointments.
-
-### 16. **Follow-up Notes** (Optional)
-* **Follow-up Notes**: Write any notes about the follow-up appointments.
-
-### 17. **Follow-up Frequency** (Optional)
-* **Follow-up Frequency**: Schedule the follow-up appointments frequency.
-
-### 18. **Follow-up Duration** (Optional)
-* **Follow-up Duration**: Schedule the follow-up appointments duration.
-
-### 19. **Follow-up Method** (Optional)
-* **Follow-up Method**: Choose the method for follow-up appointments, including phone, email, or in-person.
-
-### 20. **Follow-up Notes** (Optional)
-* **Follow-up Notes**: Write any notes about the follow-up appointments.
-
-### 21. **Client Notes** (Optional)
-* **Client Notes**: Write any notes about the client's progress.
-
-### 22. **Consent 2** (Required)
-* **Consent 2**: Choose whether the client agrees or declines to the assessment and transition plan.
-
-### 23. **Notes** (Optional)
-* **Notes**: Write any additional notes about the client's progress.
-
-Note: This guide is designed to be a starting point for completing the Nutrition Assessment and Transition Plan form. Be sure to review and update the form as needed to ensure accurate and comprehensive information.
+## Before Publishing
+- This form is a documentation tool for qualified healthcare professionals; it is not a diagnostic or treatment instrument and must not be presented as medical advice. Nutrition recommendations and plans recorded here should come from a credentialed professional following the organization's clinical guidelines.
+- Confirm that the completed form is stored in the client's record system in line with your health data and privacy obligations (for example, HIPAA in the United States or your jurisdiction's equivalent). The form collects health-related personal information.
+- Review the consent question with your compliance team. The form records whether the client agreed to the assessment and transition plan; if your workflow requires a separate informed-consent document, keep them distinct.
+- The follow-up method options (Phone, Email, In-person, Telehealth) are common defaults. Update them to match the contact methods your practice actually supports, and note the preferred frequency and duration guidance in your internal workflow so care handoffs are consistent.

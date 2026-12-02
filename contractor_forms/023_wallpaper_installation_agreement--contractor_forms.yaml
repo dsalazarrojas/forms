@@ -12,78 +12,79 @@
 inputSchema:
   type: object
   properties:
-    title: <string>
+    title: Wallpaper Installation Agreement
     pages:
     - id: 1
       name: client_details
       label: Client Details
-      hint: null
+      hint: Enter the client's full name, property address, and phone number where the wallpaper will be installed.
       type: text
       options: []
       required: true
     - id: 2
       name: job_scope
       label: Job Scope
-      hint: null
+      hint: Describe the rooms and walls to be wallpapered, including the number of walls and any prep work required.
       type: text
       options: []
       required: true
     - id: 3
       name: installers_details
       label: Installers Details
-      hint: null
+      hint: Enter the name or names of the installer(s) assigned to complete the job.
       type: text
       options: []
       required: true
     - id: 4
       name: client_consent
-      label: Client Consent
-      hint: null
-      type: select_multiple
+      label: Client Consent - Property Access
+      hint: Select how long the installers will have access to the property to complete the installation.
+      type: select_one
       options:
       - Installers will have access to the property for 4 hours
       - Installers will have access to the property for 2 hours
       - Installers will have access to the property for 1 hour
+      - Other
       required: true
     - id: 5
       name: payment_terms
       label: Payment Terms
-      hint: null
+      hint: Enter the agreed payment terms, such as the total cost, any deposit amount, and the due dates.
       type: text
       options: []
       required: true
     - id: 6
       name: client_signature
       label: Client Signature
-      hint: null
-      type: note
+      hint: Enter the client's full name to confirm they agree to the installation work described in the job scope.
+      type: text
       options: []
       required: true
     - id: 7
       name: client_signature_date
       label: Client Signature Date
-      hint: null
+      hint: Select the date the client signed the agreement.
       type: date
       options: []
       required: true
     - id: 8
       name: payment_terms_signature
       label: Payment Terms Signature
-      hint: null
-      type: note
+      hint: Enter the client's full name to confirm they accept the payment terms listed above.
+      type: text
       options: []
       required: true
     - id: 9
       name: payment_terms_date
       label: Payment Terms Date
-      hint: null
+      hint: Select the date the payment terms were accepted.
       type: date
       options: []
       required: true
     - id: 10
       name: installers_signature
       label: Installers Signature
-      hint: null
-      type: note
+      hint: Enter the installer's full name to confirm they accept the job scope and terms of the agreement.
+      type: text
       options: []
       required: true

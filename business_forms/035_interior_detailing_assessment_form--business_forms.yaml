@@ -1,138 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: interior_detailing_assessment_form
+    title: Interior Detailing Assessment Form
     pages:
     - id: 1
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
-      type: select_one
-      options:
-      - Honda
-      - Toyota
-      - Ford
-      - Nissan
-      - Kia
-      - Volkswagen
-      - Mazda
-      required: false
+      name: customer_name
+      label: Customer Name
+      hint: Enter your full name
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
-      type: number
+      name: customer_phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about the estimate
+      type: text
       options: []
       required: false
     - id: 3
-      name: vehicle_mileage
-      label: Vehicle Mileage
-      hint: null
-      type: number
+      name: customer_email
+      label: Email Address
+      hint: Enter your email address for the written estimate
+      type: email
       options: []
       required: false
     - id: 4
-      name: vehicle_condition
-      label: Vehicle Condition
-      hint: null
-      type: select_multiple
-      options:
-      - Fair
-      - Good
-      - Excellent
-      - Poor
-      required: false
+      name: vehicle_make_model
+      label: Vehicle Make and Model
+      hint: Enter the make and model of the vehicle (e.g., Honda Accord, Toyota Camry)
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: interior_condition
-      label: Interior Condition
-      hint: null
-      type: select_one
-      options:
-      - Clean
-      - Dirty
-      - Somewhat Dirty
-      required: false
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the model year of the vehicle
+      type: number
+      options: []
+      required: true
     - id: 6
-      name: exterior_condition
-      label: Exterior Condition
-      hint: null
-      type: select_one
-      options:
-      - Clean
-      - Dirty
-      - Somewhat Dirty
-      required: false
-    - id: 7
-      name: interior_detailing_services
-      label: Interior Detailing Services
-      hint: null
-      type: select_multiple
-      options:
-      - Interior Cleaning
-      - Interior Detailing
-      - Interior Odor Removal
-      - Interior Protection
-      - Interior Protection and Cleaning
-      required: false
-    - id: 8
-      name: exterior_detailing_services
-      label: Exterior Detailing Services
-      hint: null
-      type: select_multiple
-      options:
-      - Exterior Cleaning
-      - Exterior Detailing
-      - Exterior Odor Removal
-      - Exterior Protection
-      - Exterior Protection and Cleaning
-      required: false
-    - id: 9
-      name: total_cost
-      label: Total Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: labor_cost
-      label: Labor Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: estimated_time
-      label: Estimated Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: total_value
-      label: Total Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: estimated_value
-      label: Estimated Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
       name: vehicle_type
       label: Vehicle Type
-      hint: null
+      hint: Select the body style of the vehicle
       type: select_one
       options:
       - Sedan
       - SUV
       - Truck
-      - Van
-      - Bus
-      - Motorcycle
-      - ATV/UTV
-      - Boat
+      - Van / Minivan
+      - Coupe / Hatchback
+      - Other
+      required: false
+    - id: 7
+      name: interior_condition
+      label: Interior Condition
+      hint: Select the overall condition of the interior before service
+      type: select_one
+      options:
+      - Excellent — light dust only
+      - Good — normal use, minor stains
+      - Fair — visible stains or soiling
+      - Poor — heavy soiling, odors, or pet hair
+      required: true
+    - id: 8
+      name: services_requested
+      label: Interior Services Requested
+      hint: Select all interior services you would like assessed
+      type: select_multiple
+      options:
+      - Vacuum and Dust
+      - Shampoo / Stain Removal
+      - Leather Cleaning and Conditioning
+      - Odor Treatment
+      - Interior Protection Coating
+      - Other
+      required: true
+    - id: 9
+      name: known_issues
+      label: Known Issues or Concerns
+      hint: Describe any spills, odors, stains, or damage you want the assessor to pay attention to
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: estimated_price
+      label: Estimated Price
+      hint: Enter the estimated price quoted for the services (staff use)
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: estimated_duration
+      label: Estimated Duration
+      hint: Enter the estimated time to complete the work (e.g., 2 hours, half day)
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: assessor_notes
+      label: Assessor Notes
+      hint: Staff notes on materials, products, or follow-up needed
+      type: text
+      options: []
       required: false

@@ -1,27 +1,34 @@
-# passport_processing_appointment_form - Help Guide
+# Passport Processing Appointment Form - Help Guide
+
 ## Purpose
 
-This form is used for processing passport-related appointments, collecting user information and preferences for efficient processing.
+This form schedules an appointment for passport services such as a first-time application, renewal, or replacement of a lost or damaged passport. It is used by applicants who need in-person processing — agency staff use the responses to route the request to the right service window, prepare document checklists, and confirm a date and time. Fields cover contact information, the type of passport service, language preference, scheduling, and any notes about urgent travel or other needs.
 
 ## How To Complete This Form
 
-1.  Fill out the form with the required and optional fields to provide your information and preferences.
-2.  Review the form carefully before submitting it to ensure all fields are accurate and complete.
+1. Enter your full legal name and contact details so staff can confirm the appointment and send any document checklist.
+2. Select the appointment type that matches your situation and your preferred language for communication.
+3. Choose your preferred date and time, and add your existing passport number if you have one.
+4. Include any additional notes such as a tight travel deadline or accessibility requirements, then submit and wait for confirmation of the booked slot.
 
 ## Field-by-Field Explanation
 
-*   **User Information (User Information, text, optional)**: Enter your name and other identifying information.
-*   **Contact Number (Contact Number, text, optional)**: Provide your contact number for follow-up communication.
-*   **Preferred Language (Preferred Language, select_one, optional)**: Choose your preferred language for communication (English, French, Spanish).
-*   **Schedule Time (Schedule Time, time, optional)**: Enter your preferred schedule time for appointment.
-*   **Schedule Date (Schedule Date, date, optional)**: Enter your preferred schedule date for appointment.
-*   **Passport Number (Passport Number, text, optional)**: Enter your passport number for identification.
-*   **Notes (Notes, note, optional)**: Provide any additional notes or comments for the appointment.
-*   **Assigned Tool (Assigned Tool, select_one, optional)**: Choose the tool to be assigned for your appointment (chatjimmy, chatbot, human agent).
-*   **Category (Category, select_multiple, optional)**: Select relevant categories for your appointment (Appointment Forms, Application Forms, User Forms).
+* **Full Name** (`full_name`, text, required): Your full legal name as it appears on your government-issued ID.
+* **Phone Number** (`phone_number`, text, required): The best number for appointment confirmations or changes.
+* **Email Address** (`email_address`, email, optional): Used for confirmation emails and document reminders.
+* **Appointment Type** (`appointment_type`, select_one, required): The passport service you need — new, renewal, replacement, or child passport.
+* **Preferred Language** (`preferred_language`, select_one, optional): The language you prefer for communication at the appointment.
+* **Preferred Date** (`preferred_date`, date, required): The date you would prefer for the appointment.
+* **Preferred Time** (`preferred_time`, time, optional): Your preferred time; the final slot is confirmed by the agency.
+* **Existing Passport Number** (`existing_passport_number`, text, optional): Your current or expired passport number, if applicable. Leave blank for first-time applications.
+* **Additional Notes** (`additional_notes`, text, optional): Urgent travel dates, accessibility needs, or other details staff should know in advance.
+
+## Before Publishing
+
+Map this form to your agency's actual services and scheduling system before you put it live — remove appointment-type or language options you do not offer so applicants are not misled. This form requests an appointment slot; it does not guarantee issuance, expedited processing, or approval of any passport application, and government processing requirements and fees are set by the issuing authority, not by this form. Keep passport numbers and contact details confidential, restrict access to authorized processing staff only, and follow applicable privacy and record-retention rules for identity documents. Link applicants to the official document checklist so they arrive prepared and avoid delays.
 
 ## Tips
 
-*   Fill out the form carefully and accurately to avoid delays in processing your appointment.
-*   If you have any doubts or concerns, contact the support team for assistance.
-*   This form is for your convenience and efficiency in processing your passport-related appointment.
+* Double-check your name and contact details — errors slow down confirmation.
+* If you have a hard travel date, mention it in Additional Notes so staff can advise on realistic timelines.
+* Bring the required original documents and photos to the appointment; this form does not replace them.

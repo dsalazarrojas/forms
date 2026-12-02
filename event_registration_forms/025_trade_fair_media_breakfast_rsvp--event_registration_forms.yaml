@@ -6,46 +6,44 @@ inputSchema:
     - id: 1
       name: name
       label: Name
-      hint: null
+      hint: Enter your full name as you would like it on the guest list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: Enter your professional email address for event updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: attending
       label: Are you attending?
-      hint: null
+      hint: Select Yes if you will attend the breakfast.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 4
-      name: guest_name
-      label: Guest's Name
-      hint: null
-      type: text
+      name: number_of_guests
+      label: Number of Guests
+      hint: Enter how many guests you are bringing, if any.
+      type: number
       options: []
       required: false
     - id: 5
-      name: guest_attending
-      label: Guest's attending
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
+      name: guest_name
+      label: Guest's Name
+      hint: Enter the name of your guest so they are on the guest list.
+      type: text
+      options: []
+      required: false
     - id: 6
       name: dietary
-      label: Dietary
-      hint: null
+      label: Dietary Requirements
+      hint: Select any dietary requirements so catering can accommodate you.
       type: select_multiple
       options:
       - Gluten-free
@@ -55,142 +53,85 @@ inputSchema:
       required: true
     - id: 7
       name: special_diet
-      label: Special dietary needs
-      hint: null
+      label: Special Dietary Needs
+      hint: Describe any specific dietary needs not listed above.
       type: text
       options: []
       required: false
     - id: 8
-      name: number_of_guests
-      label: Number of guests
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
       name: arrival_time
-      label: Expected arrival time
-      hint: null
+      label: Expected Arrival Time
+      hint: Enter the time you plan to arrive so we can manage seating.
       type: time
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: contact_method
-      label: Contact Method
-      hint: null
+      label: Preferred Contact Method
+      hint: Select how you would like to receive confirmation and updates.
       type: select_multiple
       options:
       - Phone
       - Email
-      - None
       required: true
-    - id: 11
+    - id: 10
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Enter the name of the person the event team should contact.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: organization
+      label: Organization
+      hint: Enter the media outlet or organization you represent.
       type: text
       options: []
       required: false
     - id: 12
-      name: organization
-      label: Organization
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your job title at the organization.
       type: text
       options: []
       required: false
     - id: 13
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: prophets_name
-      label: Prophets Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
       name: media_type
       label: Media Type
-      hint: null
+      hint: Select the type of media you represent.
       type: select_multiple
       options:
       - Print
       - Digital
       - Social Media
       required: true
-    - id: 16
-      name: social_media
-      label: Social Media
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
+    - id: 14
       name: social_media_url
       label: Social Media URL
-      hint: null
+      hint: Enter the URL of your social media account if relevant to accreditation.
       type: text
       options: []
       required: false
-    - id: 18
-      name: photo_url
-      label: Photo URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
+    - id: 15
       name: bio
       label: Bio
-      hint: null
+      hint: Enter a short bio the event team can use when introducing you.
       type: text
       options: []
       required: false
-    - id: 20
+    - id: 16
       name: photo_release
       label: Photo Release
-      hint: null
+      hint: Select Yes if you consent to event photos being published.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 21
+    - id: 17
       name: comments
       label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_method
-      label: Contact Method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      hint: Add any questions or notes for the event team.
       type: text
       options: []
       required: false

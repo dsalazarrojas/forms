@@ -1,69 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: elder-care-authorization-form
+    title: Elder Care Authorization Form
     pages:
     - id: 1
-      name: family_information
-      label: Family Information
-      hint: null
+      name: elder_full_name
+      label: Elder Full Name
+      hint: Enter the full legal name of the older adult receiving care.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: patient_consent
-      label: Patient Consent
-      hint: null
-      type: text
+      name: elder_date_of_birth
+      label: Elder Date of Birth
+      hint: Select the elder's date of birth for identification.
+      type: date
       options: []
       required: false
     - id: 3
-      name: caregiver_name
-      label: Caregiver Name
-      hint: null
+      name: authorizing_person
+      label: Authorizing Person Name
+      hint: Enter the name of the family member, guardian, or legal representative granting authorization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: caregiver_contact_info
-      label: Caregiver Contact Info
-      hint: null
-      type: select_multiple
+      name: relationship_to_elder
+      label: Relationship to Elder
+      hint: Select your relationship to the person receiving care.
+      type: select_one
       options:
-      - None
-      - Other
-      required: false
+      - Spouse
+      - Adult Child
+      - Legal Guardian
+      - Power of Attorney
+      - Other Family Member
+      - Other Authorized Representative
+      required: true
     - id: 5
-      name: authorization_grantor_info
-      label: Authorized Caregiver Info
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Other
-      required: false
+      name: caregiver_name
+      label: Authorized Caregiver Name
+      hint: Enter the full name of the caregiver being authorized.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: authorization_period
-      label: Authorization Period
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Other
+      name: caregiver_agency
+      label: Caregiver Agency or Organization
+      hint: Enter the agency name if the caregiver is affiliated with one; otherwise leave blank.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: healthcare_provider
-      label: Healthcare Provider
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
-      required: false
-    - id: 8
-      name: healthcare_provider_name
-      label: Healthcare Provider Name
-      hint: null
+      name: caregiver_contact_phone
+      label: Caregiver Phone
+      hint: Enter the caregiver's daytime phone number.
       type: text
       options: []
       required: false
+    - id: 8
+      name: caregiver_contact_email
+      label: Caregiver Email
+      hint: Enter the caregiver's email address.
+      type: email
+      options: []
+      required: false
+    - id: 9
+      name: authorization_scope
+      label: Scope of Authorization
+      hint: Select all activities the caregiver is authorized to perform.
+      type: select_multiple
+      options:
+      - Personal Care Assistance
+      - Medication Reminders
+      - Medical Appointment Coordination
+      - Financial Management Assistance
+      - Communication with Healthcare Providers
+      - Other
+      required: true
+    - id: 10
+      name: authorization_start_date
+      label: Authorization Start Date
+      hint: Select when this authorization should begin.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: authorization_end_date
+      label: Authorization End Date
+      hint: Select when this authorization expires. Leave blank if ongoing until revoked.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: healthcare_provider_name
+      label: Primary Healthcare Provider
+      hint: Enter the name of the elder's primary healthcare provider or clinic.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: consent_acknowledgement
+      label: Consent Acknowledgement
+      hint: Confirm that the authorizing person has the legal authority to grant this authorization and that information provided is accurate.
+      type: select_one
+      options:
+      - I confirm I have the authority to authorize care and the information above is accurate
+      - I do not confirm
+      required: true
+    - id: 14
+      name: signature_name
+      label: Signature (Type Full Name)
+      hint: Type your full legal name as your signature.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: signature_date
+      label: Signature Date
+      hint: Select the date you are signing this authorization.
+      type: date
+      options: []
+      required: true

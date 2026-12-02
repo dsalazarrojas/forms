@@ -1,182 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_governance_checklist_form
+    title: Corporate Governance Checklist
     pages:
     - id: 1
-      name: corporate_governance_checklist_form_page
-      label: governance_practices
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter the legal name of the organization being assessed
       type: text
       options: []
       required: true
     - id: 2
-      name: corporate_governance_checklist_form_page_2
-      label: compliance_standards
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: corporate_governance_checklist_form_page_3
-      label: data_collection
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: corporate_governance_checklist_form_page_4
-      label: management_processes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 5
-      name: corporate_governance_checklist_form_page_5
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 6
-      name: corporate_governance_checklist_form_page_6
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: corporate_governance_checklist_form_page_7
-      label: date
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this checklist is being completed
       type: date
       options: []
       required: true
-    - id: 8
-      name: corporate_governance_checklist_form_page_8
-      label: time
-      hint: null
-      type: time
+    - id: 3
+      name: assessed_by
+      label: Assessed By
+      hint: Enter the name of the person completing this checklist
+      type: text
       options: []
       required: true
+    - id: 4
+      name: assessor_email
+      label: Assessor Email
+      hint: Enter your email for follow-up on this assessment
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: board_composition_reviewed
+      label: Board Composition Reviewed
+      hint: Has the board's composition, independence, and diversity been reviewed?
+      type: select_one
+      options:
+      - Yes — reviewed and adequate
+      - In progress
+      - No — not yet reviewed
+      - Not applicable
+      required: true
+    - id: 6
+      name: board_roles_defined
+      label: Board Roles and Responsibilities Defined
+      hint: Are board roles, charters, and committee mandates clearly documented?
+      type: select_one
+      options:
+      - Yes — fully documented
+      - Partially documented
+      - No — needs work
+      required: true
+    - id: 7
+      name: compliance_framework
+      label: Compliance Framework in Place
+      hint: Is there a documented compliance and ethics framework?
+      type: select_one
+      options:
+      - Yes — comprehensive framework
+      - Partial framework
+      - No framework
+      required: true
+    - id: 8
+      name: risk_management
+      label: Risk Management Process Active
+      hint: Is there an active enterprise risk assessment and mitigation process?
+      type: select_one
+      options:
+      - Yes — active and reviewed
+      - In development
+      - No — not in place
+      required: true
     - id: 9
-      name: corporate_governance_checklist_form_page_9
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: audit_oversight
+      label: Audit and Oversight Mechanism
+      hint: Is there an independent audit or oversight function?
+      type: select_one
+      options:
+      - Yes — internal and external
+      - Internal only
+      - No oversight function
+      required: true
     - id: 10
-      name: corporate_governance_checklist_form_page_10
-      label: corporate_governance_checklist_form_page_10
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: disclosure_transparency
+      label: Disclosure and Transparency Practices
+      hint: Are disclosure practices for stakeholders documented and followed?
+      type: select_one
+      options:
+      - Yes — meets stakeholder requirements
+      - Partially
+      - Needs improvement
+      required: true
     - id: 11
-      name: corporate_governance_checklist_form_page_11
-      label: corporate_governance_checklist_form_page_11
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: stakeholder_engagement
+      label: Stakeholder Engagement Process
+      hint: Is there a regular process for stakeholder communication and feedback?
+      type: select_one
+      options:
+      - Yes — regular engagement
+      - Occasional
+      - No formal process
+      required: true
     - id: 12
-      name: corporate_governance_checklist_form_page_12
-      label: corporate_governance_checklist_form_page_12
-      hint: null
-      type: text
-      options: []
+      name: governance_review_frequency
+      label: Governance Review Frequency
+      hint: How often is governance formally reviewed?
+      type: select_one
+      options:
+      - Quarterly
+      - Semi-annually
+      - Annually
+      - As needed
+      - Not scheduled
       required: false
     - id: 13
-      name: corporate_governance_checklist_form_page_13
-      label: corporate_governance_checklist_form_page_13
-      hint: null
-      type: text
+      name: next_review_date
+      label: Next Scheduled Review Date
+      hint: Select the date for the next governance review
+      type: date
       options: []
       required: false
     - id: 14
-      name: corporate_governance_checklist_form_page_14
-      label: corporate_governance_checklist_form_page_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: corporate_governance_checklist_form_page_15
-      label: corporate_governance_checklist_form_page_15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: corporate_governance_checklist_form_page_16
-      label: corporate_governance_checklist_form_page_16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: corporate_governance_checklist_form_page_17
-      label: corporate_governance_checklist_form_page_17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: corporate_governance_checklist_form_page_18
-      label: corporate_governance_checklist_form_page_18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: corporate_governance_checklist_form_page_19
-      label: corporate_governance_checklist_form_page_19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: corporate_governance_checklist_form_page_20
-      label: corporate_governance_checklist_form_page_20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: corporate_governance_checklist_form_page_21
-      label: corporate_governance_checklist_form_page_21
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: corporate_governance_checklist_form_page_22
-      label: corporate_governance_checklist_form_page_22
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: corporate_governance_checklist_form_page_23
-      label: corporate_governance_checklist_form_page_23
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: corporate_governance_checklist_form_page_24
-      label: corporate_governance_checklist_form_page_24
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: corporate_governance_checklist_form_page_25
-      label: corporate_governance_checklist_form_page_25
-      hint: null
+      name: overall_assessment
+      label: Overall Governance Assessment
+      hint: Enter your overall assessment and any key findings or action items
       type: text
       options: []
       required: false

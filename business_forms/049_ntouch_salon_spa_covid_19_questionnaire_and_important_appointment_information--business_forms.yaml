@@ -1,237 +1,133 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: ntouch_salon_spa_covid_19_questionnaire_and_important_appointment_information
+    title: Salon and Spa COVID-19 Client Questionnaire
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Name the appointment is booked under.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: street
-      label: Street
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: email
-      label: Email
-      hint: 'null'
+      name: client_email
+      label: Client Email
+      hint: Used to send your confirmation and any schedule changes.
       type: email
       options: []
-      required: false
-    - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      required: true
+    - id: 3
+      name: client_phone
+      label: Client Phone
+      hint: Number the front desk can call on appointment day.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: date
-      label: Date
-      hint: null
+      required: true
+    - id: 4
+      name: appointment_date
+      label: Appointment Date
+      hint: Date of your scheduled visit.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: service_type
+      label: Service Type
+      hint: What you are coming in for.
+      type: select_one
+      options:
+      - Hair cut or color
+      - Nail service
+      - Facial or skincare treatment
+      - Massage or body treatment
+      - Other
+      required: true
+    - id: 6
+      name: feeling_well_today
+      label: Feeling Well Today
+      hint: Answer on the day of your visit.
+      type: select_one
+      options:
+      - Yes, I have no symptoms
+      - No, I have symptoms or feel unwell
+      required: true
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: symptom_check
+      label: Symptom Check
+      hint: Select any symptoms you have today; choose None if you have none.
+      type: select_multiple
+      options:
+      - Fever or chills
+      - New cough
+      - Difficulty breathing
+      - Sore throat
+      - New loss of taste or smell
+      - None of these
+      required: true
     - id: 8
-      name: note
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: exposure_check
+      label: Recent Exposure Check
+      hint: Close contact means being within about six feet for 15 minutes or more.
+      type: select_one
+      options:
+      - No known close contact with a COVID-19 case
+      - Close contact with a diagnosed case in the past 10 days
+      required: true
     - id: 9
-      name: select_one
-      label: Select One
-      hint: null
+      name: reschedule_agreement
+      label: Reschedule Agreement
+      hint: Confirms what happens if your answers change before the visit.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - I agree to reschedule at no penalty if I have symptoms or recent exposure
+      - I would like to discuss my situation with staff first
+      required: true
     - id: 10
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      required: false
-    - id: 11
-      name: select_multiple_2
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 8
-      - Option 9
-      - Option 10
-      required: false
-    - id: 12
-      name: select_one_2
-      label: Select One 2
-      hint: null
+      name: arrival_policy_acknowledgment
+      label: Arrival Policy Acknowledgment
+      hint: Confirms you understand arrival timing and staff instructions.
       type: select_one
       options:
-      - Option 11
-      - Option 12
-      - Option 13
+      - I will arrive at my appointment time and follow staff directions when I arrive
+      required: true
+    - id: 11
+      name: cancellation_policy_acknowledgment
+      label: Cancellation Policy Acknowledgment
+      hint: Confirms you understand the shop's cancellation and late-arrival terms.
+      type: select_one
+      options:
+      - I understand the cancellation and late-arrival policy explained at booking
+      required: true
+    - id: 12
+      name: product_allergies
+      label: Product Allergies or Sensitivities
+      hint: Optional — anything your provider should adjust for during the service.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: select_multiple_3
-      label: Select Multiple 3
-      hint: null
-      type: select_multiple
-      options:
-      - Option 14
-      - Option 15
-      - Option 16
-      required: false
-    - id: 14
-      name: date_2
-      label: Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: time_2
-      label: Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: phone_2
-      label: Phone 2
-      hint: null
+      name: service_notes
+      label: Service Notes
+      hint: Anything else staff should know before your visit.
       type: text
       options: []
       required: false
-    - id: 18
-      name: note_2
-      label: Notes 2
-      hint: null
-      type: note
+    - id: 14
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Optional name and number to reach during your appointment.
+      type: text
       options: []
-      required: false
-    - id: 19
-      name: select_one_3
-      label: Select One 3
-      hint: null
-      type: select_one
-      options:
-      - Option 17
-      - Option 18
-      - Option 19
-      required: false
-    - id: 20
-      name: select_multiple_4
-      label: Select Multiple 4
-      hint: null
-      type: select_multiple
-      options:
-      - Option 20
-      - Option 21
-      - Option 22
-      required: false
-    - id: 21
-      name: select_multiple_5
-      label: Select Multiple 5
-      hint: null
-      type: select_multiple
-      options:
-      - Option 23
-      - Option 24
-      - Option 25
-      required: false
-    - id: 22
-      name: select_one_4
-      label: Select One 4
-      hint: null
-      type: select_one
-      options:
-      - Option 24
-      - Option 25
-      - Option 26
-      required: false
-    - id: 23
-      name: select_one_5
-      label: Select One 5
-      hint: null
-      type: select_one
-      options:
-      - Option 26
-      - Option 27
-      - Option 28
-      required: false
-    - id: 24
-      name: select_multiple_6
-      label: Select Multiple 6
-      hint: null
-      type: select_multiple
-      options:
-      - Option 29
-      - Option 30
-      - Option 31
-      required: false
-    - id: 25
-      name: select_one_6
-      label: Select One 6
-      hint: null
-      type: select_one
-      options:
-      - Option 29
-      - Option 30
-      - Option 32
-      required: false
-    - id: 26
-      name: select_multiple_7
-      label: Select Multiple 7
-      hint: null
-      type: select_multiple
-      options:
-      - Option 33
-      - Option 34
-      - Option 35
-      required: false
-    - id: 27
-      name: select_one_7
-      label: Select One 7
-      hint: null
-      type: select_one
-      options:
-      - Option 33
-      - Option 34
-      - Option 36
       required: false

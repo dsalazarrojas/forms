@@ -1,115 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: customer_service_satisfaction_survey
+    title: Customer Service Satisfaction Survey
     pages:
     - id: 1
-      name: customer_service_satisfaction_survey_1
-      label: customer_service_satisfaction_survey_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: overall_experience
-      label: overall_experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: satisfaction_with_service
-      label: satisfaction_with_service
-      hint: null
-      type: select_one
-      options:
-      - '5'
-      - '4'
-      - '3'
-      - '2'
-      - '1'
-      required: false
-    - id: 4
-      name: service_provided
-      label: service_provided
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: assigned_agent
-      label: assigned_agent
-      hint: null
-      type: select_one
-      options:
-      - Agent 1
-      - Agent 2
-      required: false
-    - id: 9
-      name: satisfaction_with_support
-      label: satisfaction_with_support
-      hint: null
-      type: select_multiple
-      options:
-      - '5'
-      - '4'
-      - '3'
-      - '2'
-      - '1'
-      required: false
-    - id: 10
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
       name: date
-      label: date
-      hint: null
+      label: Date Of Your Interaction
+      hint: The day you contacted our service team. Roughly right is fine.
       type: date
       options: []
       required: false
-    - id: 12
-      name: submit
-      label: submit
-      hint: null
+    - id: 2
+      name: interaction_type
+      label: How You Contacted Us
+      hint: The channel you used for this interaction.
+      type: select_one
+      options:
+      - Phone Call
+      - Email Exchange
+      - Live Chat
+      - In-Person Visit
+      required: true
+    - id: 3
+      name: assigned_agent
+      label: Who Helped You
+      hint: The representative's name, if you remember it. Leave blank if not.
       type: text
+      options: []
+      required: false
+    - id: 4
+      name: wait_time
+      label: Wait Before You Were Helped
+      hint: How long it took to reach a person who could work on your issue.
+      type: select_one
+      options:
+      - Under 1 Minute
+      - 1-5 Minutes
+      - 5-15 Minutes
+      - More Than 15 Minutes
+      required: false
+    - id: 5
+      name: courtesy
+      label: Courtesy Of The Representative
+      hint: Were you treated politely and respectfully?
+      type: select_one
+      options:
+      - Very Courteous
+      - Somewhat Courteous
+      - Not Very Courteous
+      - Not At All Courteous
+      required: false
+    - id: 6
+      name: knowledge
+      label: Understanding Of Your Issue
+      hint: Did the representative seem to grasp your problem without you repeating yourself?
+      type: select_one
+      options:
+      - Fully Understood
+      - Mostly Understood
+      - Partially Understood
+      - Did Not Understand
+      required: false
+    - id: 7
+      name: resolution
+      label: Was Your Issue Resolved
+      hint: Where things stand now, after the interaction.
+      type: select_one
+      options:
+      - 'Yes, Completely'
+      - Partially
+      - 'No'
+      - Still Waiting On A Response
+      required: false
+    - id: 8
+      name: satisfaction_with_service
+      label: Overall Satisfaction With The Service
+      hint: All things considered — wait, courtesy, and outcome — how satisfied are you?
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
+    - id: 9
+      name: likelihood_recommend
+      label: Would You Recommend Us Based On This Experience
+      hint: Considering this interaction specifically, how likely are you to recommend us to others?
+      type: select_one
+      options:
+      - Very Likely
+      - Somewhat Likely
+      - Not Very Likely
+      - Not At All Likely
+      required: false
+    - id: 10
+      name: comments
+      label: Tell Us More
+      hint: What stood out — good or bad? One specific detail helps us more than a general impression.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: follow_up_consent
+      label: May We Contact You About This Feedback
+      hint: If yes, please leave your email below so we can reach you.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 12
+      name: email
+      label: Email Address
+      hint: Only needed if you answered Yes above. Otherwise leave blank to stay anonymous.
+      type: email
       options: []
       required: false
     - id: 13
-      name: overall_satisfaction
-      label: overall_satisfaction
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional alternative to email, used only if you asked us to make contact.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: satisfaction_score
-      label: satisfaction_score
-      hint: null
-      type: number
       options: []
       required: false

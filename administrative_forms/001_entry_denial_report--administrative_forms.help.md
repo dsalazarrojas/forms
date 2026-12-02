@@ -1,18 +1,25 @@
-# entry_denial_report - Help Guide
+# Entry Denial Incident Report - Help Guide
+
 ## Purpose
-The entry denial report is a formal document used to record and manage incidents that have been denied entry or access to a system or facility.
+
+This form creates a consistent record when someone is denied entry to a facility, event, or system. It is used by front-desk, security, and administrative staff to document who was denied, where, why, and what happened next so the incident can be reviewed and, if needed, appealed.
 
 ## How To Complete This Form
-1. Fill in the incident details section (page 1) with information about the incident, including the reason for denial.
-2. Enter the uploader's information, including their name and the date and time the evidence was uploaded.
-3. If necessary, upload any supporting evidence for the denial.
-4. Confirm the submitter's name.
+
+Complete the report as soon as possible after the incident while details are fresh, and stick to observable facts rather than assumptions about intent. Include names, times, and locations accurately, and reference any evidence without embedding sensitive personal data beyond what your policy allows. Route the completed report to your supervisor per local procedure.
 
 ## Field-by-Field Explanation
-* **Incident Details** (`incident_details`, `text`, required/optional): Enter a brief description of the incident that has been denied.
-* **Reason for Denial** (`reason_for_denial`, `text`, required): Provide a clear and concise explanation for the denial.
-* **Evidence Uploader** (`evidence_uploader`, `text`, required): Enter the name of the person who uploaded the evidence.
-* **Upload Date** (`upload_date`, `date`, optional): Enter the date the evidence was uploaded (if applicable).
-* **Upload Time** (`upload_time`, `time`, optional): Enter the time the evidence was uploaded (if applicable).
-* **Upload File** (`upload_file`, `text`, optional): If you have uploaded a file as evidence, enter the file name (if applicable).
-* **Submitter's Name** (`submitters_name`, `text`, optional): Enter your name as the person submitting the report.
+
+- **Date of Denial** (`report_date`, date, required): Calendar date when the denial occurred.
+- **Time of Denial** (`report_time`, time, optional): Local time, approximate if you are reconstructing the event.
+- **Facility and Entry Point** (`location`, text, required): Specific location, such as "Main Building — North Lobby turnstile."
+- **Person Denied Entry** (`person_denied`, text, required): Name as given or observed; use "declined to identify" rather than leaving blank.
+- **Reason for Denial** (`reason_for_denial`, text, required): Cite the rule or condition that triggered the denial in concrete terms.
+- **Incident Description** (`incident_details`, text, required): Chronological narrative including what staff said and did, and how the person responded.
+- **Supporting Evidence** (`evidence_files`, text, optional): Inventory of attachments (photos, badge logs, video) stored per your evidence-handling rules.
+- **Reporting Staff Name** (`staff_name`, text, required): Person accountable for the accuracy of this report.
+- **Supervisor Notified** (`supervisor_notified`, text, optional): Confirmation that supervision is aware and can follow up.
+
+## Before Publishing
+
+This report may become part of a personnel or security record, so tailor it to your environment before use. Confirm which entry policies and legal authorities apply at your site, limit collection to the minimum personal data necessary, explain how individuals can request review or appeal, and set retention and access controls consistent with your privacy and records policy. This form does not provide legal advice or guarantee compliance — have your administrator or counsel review the final wording.

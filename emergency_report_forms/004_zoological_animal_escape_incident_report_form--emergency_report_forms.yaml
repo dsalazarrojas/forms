@@ -1,104 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: zoological_animal_escape_incident_report_form
+    title: Zoological Animal Escape Incident Report
     pages:
     - id: 1
       name: incident_date
-      label: Incident Date
-      hint: null
+      label: Date of the escape
+      hint: Use the day the escape happened or was discovered, whichever applies.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: escape_location
-      label: escape_location
-      hint: null
+      label: Where the animal escaped
+      hint: Name the exhibit, holding area, or service corridor, such as 'Big Cat Row, night house 2'.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: animal_type
-      label: animal_type
-      hint: null
+      label: Animal that escaped
+      hint: Give the species, and the individual animal's name or ID if known.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: enclosure_id
-      label: enclosure_id
-      hint: null
+      label: Enclosure ID
+      hint: Enter the identifier for the enclosure involved, or N/A if none applies.
       type: text
       options: []
       required: false
     - id: 5
       name: escape_type
-      label: escape_type
-      hint: null
+      label: How the escape happened
+      hint: Choose the description that best fits what occurred.
       type: select_one
       options:
-      - Wild animal escaped from the enclosure
-      - Wild animal injured and escaped from the enclosure
-      - Animal escaped from the enclosure and caused damage to property
-      - Animal escaped from the enclosure and injured staff/person
+      - Animal left a secure enclosure through a gap or fault
+      - Animal injured itself and escaped during handling
+      - Escape caused damage to property
+      - Escape resulted in injury to staff or a visitor
       - Other
       required: false
     - id: 6
       name: animal_status
-      label: animal_status
-      hint: null
+      label: Current status of the animal
+      hint: Select the animal's condition as of the latest update.
       type: select_one
       options:
-      - Alive
-      - Dead
+      - Alive and secured
+      - Alive, not yet recovered
       - Injured
-      - Missing
+      - Dead
       - Unknown
-      required: false
+      required: true
     - id: 7
       name: zoo_staff_involvement
-      label: zoo_staff_involvement
-      hint: null
+      label: Staff involvement
+      hint: Select which personnel were directly involved in the incident or response.
       type: select_one
       options:
-      - Staff member was not involved
-      - Staff member involved
+      - No staff member involved
+      - Keeper involved
       - Supervisor involved
       - Manager involved
       - Unknown
       required: false
     - id: 8
       name: escape_time
-      label: escape_time
-      hint: null
+      label: Time discovered or reported
+      hint: Enter the approximate clock time the escape was noticed or first reported.
       type: time
       options: []
       required: false
     - id: 9
       name: notes
-      label: notes
-      hint: Any additional comments or details about the incident
-      type: note
+      label: What happened
+      hint: Describe how the escape unfolded, who responded, and any injuries or damage in your own words.
+      type: text
       options: []
       required: false
     - id: 10
       name: contact_number
-      label: contact_number
-      hint: Phone number of the contact person
+      label: Contact phone number
+      hint: A direct line for whoever can answer follow-up questions today.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: contact_person
-      label: contact_person
-      hint: Name of contact person
+      label: Reporting staff member
+      hint: Full name of the person submitting this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: contact_email
-      label: contact_email
-      hint: Email of contact person
+      label: Contact email
+      hint: Email address for the written follow-up and investigation updates.
       type: email
       options: []
       required: false

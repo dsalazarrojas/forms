@@ -1,189 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: monthly_marketing_report
+    title: Monthly Marketing Report
     pages:
     - id: 1
       name: marketing_manager
       label: Marketing Manager
-      hint: null
+      hint: Enter the name of the person preparing this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: report_date
       label: Report Date
-      hint: null
+      hint: Select the last day of the month this report covers.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: budget
-      label: Budget
-      hint: null
+      label: Marketing Budget
+      hint: Enter the total amount spent on marketing during the month.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: revenue
-      label: Revenue
-      hint: null
+      label: Revenue Generated
+      hint: Enter the revenue attributed to marketing efforts during the month.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: customer_satisfaction
-      label: Customer Satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: marketing_channels
-      label: Marketing Channels
-      hint: null
+      label: Marketing Channels Used
+      hint: Select all the channels used during the month.
       type: select_multiple
       options:
       - Social Media
       - Email Marketing
       - Print Media
       - Event Marketing
-      required: false
-    - id: 7
+      - Paid Ads
+      - Content Marketing
+      - Influencer or Collaboration
+      - Search Engine Marketing
+      required: true
+    - id: 6
       name: marketing_message
       label: Marketing Message
-      hint: null
+      hint: Briefly summarize the main message or campaign focus for the month.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 7
       name: sales_channels
       label: Sales Channels
-      hint: null
+      hint: Select whether sales came through online, offline, or both channels.
       type: select_one
       options:
       - Online
       - Offline
       - Both
+      required: true
+    - id: 8
+      name: customer_satisfaction_rating
+      label: Customer Satisfaction Rating
+      hint: How satisfied were customers with the service during the month?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 9
-      name: sales_revenue
-      label: Sales Revenue
-      hint: null
-      type: number
+      name: customer_acquisition
+      label: Customer Acquisition Summary
+      hint: Describe how new customers were acquired during the month.
+      type: text
       options: []
       required: false
     - id: 10
-      name: customer_service
-      label: Customer Service
-      hint: null
-      type: text
+      name: total_customers
+      label: Total Customers
+      hint: Enter the total number of customers acquired or reached during the month.
+      type: number
       options: []
       required: false
     - id: 11
-      name: marketing_cost
-      label: Marketing Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: customer_acquisition
-      label: Customer Acquisition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: customer_satisfaction_rating
-      label: Customer Satisfaction Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: sales_channels_awareness
-      label: Sales Channels Awareness
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: false
-    - id: 15
-      name: customer_service_quality
-      label: Customer Service Quality
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: customer_fulfillment
-      label: Customer Fulfillment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: marketing_fulfillment
-      label: Marketing Fulfillment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: marketing_manager_comment
       label: Marketing Manager Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: customer_satisfaction_rating_awareness
-      label: Customer Satisfaction Rating Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: sales_revenue_awareness
-      label: Sales Revenue Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: customer_fulfillment_awareness
-      label: Customer Fulfillment Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: sales_channels_awareness
-      label: Sales Channels Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_service_awareness
-      label: Customer Service Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: customer_satisfaction_score
-      label: Customer Satisfaction Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: total_customers
-      label: Total Customers
-      hint: null
-      type: number
+      hint: Add any notable events, highlights, or challenges from the month.
+      type: note
       options: []
       required: false

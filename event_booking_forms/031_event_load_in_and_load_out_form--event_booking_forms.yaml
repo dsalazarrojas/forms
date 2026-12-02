@@ -4,201 +4,125 @@ inputSchema:
     title: Event Load In And Load Out Form
     pages:
     - id: 1
-      name: load_in_info
-      label: Load In Info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: equipment_list
-      label: equipment_list
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: load_out_info
-      label: Load Out Info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: notes
-      label: notes
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: Use this form to plan the movement of equipment and crew for your event. Event staff use the details to schedule load-in and load-out times and to prepare access to the venue. Fields marked as required must be completed before you can submit.
       type: note
       options: []
       required: false
-    - id: 5
-      name: date
-      label: date
-      hint: null
+    - id: 2
+      name: event_name
+      label: Event Name
+      hint: The name of the event this load-in and load-out schedule applies to.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: event_date
+      label: Event Date
+      hint: The date of the event, in MM/DD/YYYY format.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time
-      label: time
-      hint: null
+      required: true
+    - id: 4
+      name: event_time
+      label: Event Start Time
+      hint: The time the event itself begins, so load-out can be scheduled around it.
       type: time
       options: []
       required: false
-    - id: 7
-      name: event_details
-      label: event_details
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: equipment_details
-      label: equipment_details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: load_in_staff
-      label: Load In Staff
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: load_out_staff
-      label: Load Out Staff
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
+    - id: 5
+      name: event_location
+      label: Event Location
+      hint: The venue or room where the event takes place.
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: contact_person
-      label: contact_person
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
+      label: Contact Person
+      hint: The name of the person coordinating the load-in and load-out with event staff.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Contact Phone
+      hint: A phone number to reach the contact on the day of the event.
       type: text
       options: []
       required: false
+    - id: 8
+      name: contact_email
+      label: Contact Email
+      hint: An email address for sending the confirmed schedule and any access instructions.
+      type: email
+      options: []
+      required: false
+    - id: 9
+      name: load_in_time
+      label: Load-In Time
+      hint: The time your crew plans to arrive to set up equipment.
+      type: time
+      options: []
+      required: true
+    - id: 10
+      name: load_out_time
+      label: Load-Out Time
+      hint: The time your crew plans to pack up and remove equipment after the event.
+      type: time
+      options: []
+      required: true
+    - id: 11
+      name: equipment_list
+      label: Equipment List
+      hint: List every item to be loaded in and out, including quantities. For example, "4 tables, 2 speakers, 1 lighting case".
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: crew_size
+      label: Crew Size
+      hint: How many crew members will take part in load-in and load-out.
+      type: number
+      options: []
+      required: false
     - id: 13
-      name: event_location
-      label: event_location
-      hint: null
+      name: load_in_staff_needed
+      label: Load-In Staff Needed
+      hint: Will you need venue staff to help carry equipment in?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 14
-      name: comments
-      label: comments
-      hint: null
+      name: load_out_staff_needed
+      label: Load-Out Staff Needed
+      hint: Will you need venue staff to help carry equipment out?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 15
+      name: access_needs
+      label: Special Access Needs
+      hint: Tell us about anything the venue needs to prepare, such as a freight elevator, a loading dock, truck parking, or a ramp.
       type: text
       options: []
       required: false
-    - id: 15
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 16
-      name: load_out_notes
-      label: Load Out Notes
-      hint: null
-      type: note
+      name: remarks
+      label: Remarks
+      hint: Any other instructions for the event staff, such as staging areas or timing constraints.
+      type: text
       options: []
       required: false
     - id: 17
-      name: equipment_count
-      label: equipment_count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: total_count
-      label: Total Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: event_name
-      label: event_name
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: event_location
-      label: event_location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: load_out_location
-      label: Load Out Location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: remarks
-      label: remarks
-      hint: null
+      name: thank_you
+      label: Thank You
+      hint: Thank you. Event staff will confirm your load-in and load-out times and send access instructions to the contact provided.
       type: note
       options: []
-      required: false
-    - id: 25
-      name: event_details
-      label: event_details
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

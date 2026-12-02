@@ -4,205 +4,114 @@ inputSchema:
     title: Process Digitization Summit Registration
     pages:
     - id: 1
-      name: attendee_details
-      label: Attendee Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as you would like it to appear on your badge.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Your registration confirmation and the agenda will be sent to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional. Used only to reach you with urgent event updates.
       type: text
       options: []
       required: false
-    - id: 2
-      name: attendance_type
-      label: Attendance Type
-      hint: null
-      type: select_one
-      options:
-      - Attendee
-      - Presenter
-      - Sponsor
-      required: false
-    - id: 3
-      name: accessibility_needs
-      label: Accessibility Needs
-      hint: null
-      type: select_multiple
-      options:
-      - Wheelchair
-      - Service Dog
-      - No Accessibility Needs
-      required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: organization
+      label: Company or Organization
+      hint: The organization you represent at the summit.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Optional. Helps us tailor the tracks and networking to the right audience.
       type: text
       options: []
       required: false
     - id: 6
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: event_id
-      label: Event ID
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 9
-      name: session_id
-      label: Session ID
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 10
-      name: session_type
-      label: Session Type
-      hint: null
-      type: select_one
-      options:
-      - Track A
-      - Track B
-      - Track C
-      required: false
-    - id: 11
-      name: session_time
-      label: Session Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 12
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: attendee_id
-      label: Attendee ID
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: attendance_start_time
-      label: Attendance Start Time
-      hint: null
-      type: select_one
-      options:
-      - Onsite
-      - Online
-      required: false
-    - id: 15
-      name: attendance_status
-      label: Attendance Status
-      hint: null
-      type: select_multiple
-      options:
-      - Confirmed
-      - Confirmed - Online
-      - No Show
-      - Cancelled
-      required: false
-    - id: 16
       name: attendance_type
       label: Attendance Type
-      hint: null
+      hint: Select the role you are registering for.
       type: select_one
       options:
       - Attendee
       - Presenter
       - Sponsor
-      required: false
-    - id: 17
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
       required: true
-    - id: 19
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 20
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 21
-      name: session_date
-      label: Session Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: start_session_time
-      label: Start Session Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 23
-      name: end_session_time
-      label: End Session Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 24
-      name: session_id
-      label: Session ID
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: attendee_type
-      label: Attendee Type
-      hint: null
+    - id: 7
+      name: track_selection
+      label: Which Track Will You Attend?
+      hint: Pick the track that best fits your goals for the day.
       type: select_one
       options:
-      - New Attendee
-      - Returning Attendee
-      - Speaker
+      - Track A - Process Automation
+      - Track B - Data and Analytics
+      - Track C - Organizational Change
+      required: true
+    - id: 8
+      name: sessions_selected
+      label: Sessions You Plan to Attend
+      hint: Select every session you expect to join so we can plan seating and room sizes.
+      type: select_multiple
+      options:
+      - Opening Keynote
+      - Automation Workshop
+      - Analytics Deep Dive
+      - Change Management Panel
+      - Closing Roundtable
       required: false
-    - id: 26
-      name: session
-      label: Session
-      hint: null
+    - id: 9
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Select anything that would help you participate fully. This is confidential to the organizing team.
+      type: select_multiple
+      options:
+      - Wheelchair access
+      - Sign language interpretation
+      - Hearing loop
+      - Service animal
+      - None
+      required: false
+    - id: 10
+      name: dietary_needs
+      label: Dietary Requirements
+      hint: Optional. Only needed if a catered meal is part of the summit day.
       type: text
+      options: []
+      required: false
+    - id: 11
+      name: hear_about
+      label: How Did You Hear About This Summit?
+      hint: Helps us improve how we invite people next year.
+      type: select_one
+      options:
+      - Email invitation
+      - Colleague
+      - Social media
+      - Website
+      - Other
+      required: false
+    - id: 12
+      name: comments
+      label: Questions or Comments
+      hint: Anything the organizing team should know before the event.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: confirmation_note
+      label: A confirmation email with the full agenda and venue details will be sent to the address you provide.
+      hint: ''
+      type: note
       options: []
       required: false

@@ -1,94 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: graham_cracker_structure_ranking
+    title: Graham Cracker Structure Contest Judge Scorecard
     pages:
     - id: 1
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
+      name: entry_number
+      label: Entry Number
+      hint: The number pinned to the structure you are judging.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 2
-      name: graham_cracker_photo_url
-      label: photo_url
-      hint: null
+      name: builder_name
+      label: Builder or Team Name (optional)
+      hint: As written on the entry card; leave blank if judging is blind.
       type: text
       options: []
       required: false
     - id: 3
-      name: graham_cracker_rating
-      label: rating
-      hint: null
-      type: number
+      name: structure_title
+      label: Structure Title (optional)
+      hint: The name the builders gave their creation, if any.
+      type: text
       options: []
       required: false
     - id: 4
-      name: feedback
-      label: feedback
-      hint: null
+      name: judge_name
+      label: Your Name
+      hint: The judge completing this scorecard.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: photo1
-      label: photo1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: judge_role
+      label: Your Role
+      hint: Helps organizers weight scores consistently.
+      type: select_one
+      options:
+      - Student judge
+      - Teacher or staff
+      - Parent volunteer
+      - Guest judge
+      required: true
     - id: 6
-      name: photo2
-      label: photo2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: stability_rating
+      label: Stability
+      hint: How well does the structure hold together when gently nudged?
+      type: select_one
+      options:
+      - 1 - Collapsed or wobbles badly
+      - 2 - Leans but stands
+      - 3 - Stands with minor weak points
+      - 4 - Sturdy overall
+      - 5 - Rock solid
+      required: true
     - id: 7
-      name: photo3
-      label: photo3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: creativity_rating
+      label: Creativity
+      hint: Originality of the design compared with other entries.
+      type: select_one
+      options:
+      - 1 - Very similar to others
+      - 2 - A few original touches
+      - 3 - Noticeably creative
+      - 4 - Strongly original concept
+      - 5 - Exceptionally imaginative
+      required: true
     - id: 8
-      name: photo4
-      label: photo4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: craftsmanship_rating
+      label: Craftsmanship
+      hint: Neatness of joints, icing work, and finishing details.
+      type: select_one
+      options:
+      - 1 - Rough throughout
+      - 2 - Some care visible
+      - 3 - Generally tidy
+      - 4 - Clean and precise
+      - 5 - Meticulous detailing
+      required: true
     - id: 9
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: overall_impression
+      label: Overall Impression
+      hint: Your gut response to the finished structure.
+      type: select_one
+      options:
+      - 1 - Needs significant rework
+      - 2 - Below average
+      - 3 - Solid effort
+      - 4 - Impressive
+      - 5 - Award-worthy
+      required: true
     - id: 10
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
+      name: favorite_feature
+      label: Favorite Feature (optional)
+      hint: One detail that stood out to you.
+      type: text
       options: []
       required: false
     - id: 11
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - admin
-      - student
-      - staff
-      - parent
-      - other
-      required: false
-    - id: 12
-      name: submitted_on
-      label: Submitted On
-      hint: null
-      type: date
+      name: comments
+      label: Comments for the Builders (optional)
+      hint: Encouraging feedback read aloud at the awards ceremony.
+      type: text
       options: []
       required: false

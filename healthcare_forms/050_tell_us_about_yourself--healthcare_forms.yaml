@@ -1,234 +1,179 @@
 inputSchema:
   type: object
   properties:
-    title: tell_us_about_yourself
+    title: New Patient Intake and Demographics Form
     pages:
     - id: 1
-      name: tell_us_about_yourself_page_1
-      label: tell_us_about_yourself
-      hint: null
-      type: text
+      name: about_you_heading
+      label: About You
+      hint: Please complete every field that applies to you. Your answers are
+        kept confidential and used only to support your care.
+      type: note
       options: []
       required: false
     - id: 2
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Legal name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name
-      label: name
-      hint: Please enter your name.
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: email
-      label: email
-      hint: Please enter your email address.
+      label: Email Address
+      hint: Used for appointment confirmations and follow-up messages.
       type: email
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: phone
-      label: phone
-      hint: Please enter your phone number.
+      label: Phone Number
+      hint: Best number to reach you during business hours.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: address
+      label: Home Address
+      hint: Street address, city, state, and ZIP code.
       type: text
       options: []
       required: false
     - id: 6
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: birthdate
-      label: birthdate
-      hint: null
+      label: Date of Birth
+      hint: Enter in MM/DD/YYYY format.
       type: date
       options: []
+      required: true
+    - id: 7
+      name: gender
+      label: Gender
+      hint: How you describe your gender.
+      type: select_one
+      options:
+      - Male
+      - Female
+      - Non-binary
+      - Other
+      - Prefer not to say
       required: false
     - id: 8
-      name: gender
-      label: gender
-      hint: null
+      name: ethnicity
+      label: Ethnicity
+      hint: Optional — used for population health reporting.
       type: select_one
       options:
-      - male
-      - female
-      - other
-      - unknown
+      - Hispanic or Latino
+      - Not Hispanic or Latino
+      - Prefer not to say
       required: false
     - id: 9
-      name: ethnicity
-      label: ethnicity
-      hint: null
+      name: education
+      label: Highest Level of Education
+      hint: Select the highest level of schooling you have completed.
       type: select_one
       options:
-      - hispanic
-      - non hispanic
+      - Less than high school
+      - High school or GED
+      - Some college
+      - Bachelor's degree
+      - Master's degree
+      - Doctorate
+      - Prefer not to say
       required: false
     - id: 10
-      name: education
-      label: education
-      hint: null
-      type: select_multiple
+      name: income
+      label: Annual Household Income
+      hint: Optional — helps the care team understand your circumstances.
+      type: select_one
       options:
-      - less than high school
-      - some college
-      - bachelors
-      - masters
-      - unknown
+      - Less than $10,000
+      - $10,000 to $20,000
+      - $20,000 to $50,000
+      - $50,000 to $75,000
+      - $75,000 to $100,000
+      - $100,000 to $150,000
+      - More than $150,000
+      - Prefer not to say
       required: false
     - id: 11
-      name: income
-      label: income
-      hint: null
-      type: select_multiple
-      options:
-      - less than 10000
-      - 10000 to 20000
-      - 20000 to 50000
-      - 50000 to 75000
-      - 75000 to 100000
-      - 100000 to 150000
-      - more than 150000
-      required: false
-    - id: 12
       name: occupation
-      label: occupation
-      hint: null
+      label: Occupation
+      hint: Your current job or profession.
       type: text
       options: []
       required: false
+    - id: 12
+      name: insurance
+      label: Health Insurance Type
+      hint: Select the kind of coverage you have.
+      type: select_one
+      options:
+      - Private
+      - Public (Medicare or Medicaid)
+      - None
+      - Other
+      required: false
     - id: 13
-      name: occupation_other
-      label: occupation_other
-      hint: null
+      name: insurance_other
+      label: Insurance Details
+      hint: If you selected Other, enter the name of your insurer or plan.
       type: text
       options: []
       required: false
     - id: 14
-      name: insurance
-      label: insurance
-      hint: null
-      type: select_one
-      options:
-      - private
-      - public
-      - other
-      required: false
+      name: emergency_contact
+      label: Emergency Contact Name
+      hint: Who should we contact in an emergency.
+      type: text
+      options: []
+      required: true
     - id: 15
-      name: insurance_other
-      label: insurance_other
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship to You
+      hint: For example, spouse, parent, or friend.
       type: text
       options: []
       required: false
     - id: 16
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Best phone number to reach them.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: text
-      options: []
+      name: employment_status
+      label: Employment Status
+      hint: Your current work situation.
+      type: select_one
+      options:
+      - Working
+      - Not working
+      - Student
+      - Other
       required: false
     - id: 18
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
-      type: text
-      options: []
+      name: employment_type
+      label: Employment Type
+      hint: Choose the option that fits best.
+      type: select_one
+      options:
+      - Full-time
+      - Part-time
+      - Self-employed
+      - Retired
+      - Other
       required: false
     - id: 19
-      name: emergency_contact_address
-      label: emergency_contact_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_contact_relationship_other
-      label: emergency_contact_relationship_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: employment_status
-      label: employment_status
-      hint: null
+      name: employment_length
+      label: Time in Current Role
+      hint: How long you have been in your current role.
       type: select_one
       options:
-      - working
-      - not working
-      - student
-      - other
-      required: false
-    - id: 22
-      name: employment_status_other
-      label: employment_status_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: employment_other
-      label: employment_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: employment_length
-      label: employment_length
-      hint: null
-      type: select_multiple
-      options:
-      - less than 1 year
+      - Less than 1 year
       - 1 to 2 years
       - 2 to 5 years
-      - more than 5 years
-      required: false
-    - id: 25
-      name: employment_length_other
-      label: employment_length_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: employment_type
-      label: employment_type
-      hint: null
-      type: select_one
-      options:
-      - employed
-      - unemployed
-      - student
-      - other
-      required: false
-    - id: 27
-      name: employment_type_other
-      label: employment_type_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: employment_type_other
-      label: employment_type_other
-      hint: null
-      type: text
-      options: []
+      - More than 5 years
       required: false

@@ -1,70 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: drumming_skills_assessment
+    title: Drumming Skills Assessment
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter the student's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: student_name
-      label: student_name
-      hint: null
+      name: instructor_name
+      label: Instructor Name
+      hint: Enter the instructor or assessor's name.
       type: text
       options: []
       required: true
     - id: 3
-      name: drumming_experience
-      label: years_playing
-      hint: null
-      type: number
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date of this assessment.
+      type: date
       options: []
       required: true
     - id: 4
-      name: skills_level
-      label: skills_level
-      hint: null
-      type: select_multiple
-      options:
-      - Basic
-      - Intermediate
-      - Advanced
+      name: years_playing
+      label: Years Playing Drums
+      hint: Enter the number of years the student has been playing, e.g., 2.5.
+      type: number
+      options: []
       required: true
     - id: 5
+      name: skill_level
+      label: Overall Skill Level
+      hint: Select the level that best matches the student's current ability.
+      type: select_one
+      options:
+      - Beginner — Basic Beats and Coordination
+      - Intermediate — Consistent Tempo and Fills
+      - Advanced — Complex Patterns and Independence
+      required: true
+    - id: 6
       name: performance_style
-      label: performance_style
-      hint: null
+      label: Primary Performance Style
+      hint: Select the style the student focuses on most.
       type: select_one
       options:
       - Rock
       - Jazz
       - Pop
-      - Classical
-      - Folk
+      - Classical and Concert Percussion
+      - Marching
+      - World and Latin
       - Other
-      required: true
-    - id: 6
-      name: rhythm_feeling
-      label: rhythm_feeling
-      hint: null
-      type: time
-      options: []
       required: false
     - id: 7
+      name: rhythm_accuracy
+      label: Rhythm Accuracy and Timing
+      hint: How consistently does the student maintain tempo and time?
+      type: select_one
+      options:
+      - Needs Support — Frequently Drifts
+      - Developing — Mostly Steady with Occasional Drift
+      - Proficient — Steady Tempo and Recovery
+      - Excellent — Precise and Consistent
+      required: true
+    - id: 8
+      name: technique
+      label: Stick Technique and Posture
+      hint: Select the best description of grip, posture, and control.
+      type: select_one
+      options:
+      - Needs Support
+      - Developing
+      - Proficient
+      - Excellent
+      required: true
+    - id: 9
       name: music_theory
-      label: music_theory
-      hint: null
+      label: Music Reading and Theory Knowledge
+      hint: Briefly describe the student's ability to read notation and understand theory.
       type: text
       options: []
       required: false
-    - id: 8
-      name: comments
-      label: comments
-      hint: null
+    - id: 10
+      name: instructor_comments
+      label: Instructor Comments and Next Steps
+      hint: Share strengths, areas to work on, and recommended practice focus.
       type: note
       options: []
       required: false

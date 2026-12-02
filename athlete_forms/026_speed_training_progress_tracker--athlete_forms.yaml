@@ -1,68 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: speed_training_progress_tracker
+    title: Speed Training Progress Tracker
     pages:
     - id: 1
-      name: speed_training
-      label: Speed Training
-      hint: null
+      name: athlete_name
+      label: Athlete Name
+      hint: Enter the full name of the athlete completing this session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: session_date
       label: Session Date
-      hint: null
+      hint: Select the date this training session took place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: athlete_name
-      label: Athlete Name
-      hint: null
+      name: coach_name
+      label: Coach Name
+      hint: Enter the name of the coach or trainer supervising the session.
       type: text
       options: []
       required: false
     - id: 4
-      name: speed_session
-      label: Speed Session
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: training_focus
+      label: Training Focus
+      hint: Select the primary focus of this speed session.
+      type: select_one
+      options:
+      - Acceleration
+      - Top Speed
+      - Speed Endurance
+      - Agility
+      - Recovery Run
+      required: true
     - id: 5
-      name: distance_km
-      label: Distance (km)
-      hint: null
+      name: distance_covered
+      label: Distance Covered (m)
+      hint: Enter the total distance covered in meters, e.g., 400.
       type: number
       options: []
       required: false
     - id: 6
-      name: pace_minutes_per_km
-      label: Pace (min/km)
-      hint: null
+      name: sprint_time
+      label: Best Sprint Time (seconds)
+      hint: Enter your best sprint time for this session in seconds, e.g., 11.2.
       type: number
       options: []
       required: false
     - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+      name: repetitions
+      label: Number of Repetitions
+      hint: Enter how many sprints or drills were completed.
+      type: number
       options: []
       required: false
     - id: 8
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: note
-      options: []
+      name: perceived_effort
+      label: Perceived Effort (1-10)
+      hint: Rate your overall effort for this session from 1 (light) to 10 (maximum).
+      type: select_one
+      options:
+      - 1 - Very Light
+      - 2 - Light
+      - 3 - Light-Moderate
+      - 4 - Moderate
+      - 5 - Somewhat Hard
+      - 6 - Hard
+      - 7 - Very Hard
+      - 8 - Extremely Hard
+      - 9 - Near Maximum
+      - 10 - Maximum Effort
       required: false
     - id: 9
-      name: speed_session_id
-      label: Speed Session ID
-      hint: null
-      type: number
+      name: session_notes
+      label: Session Notes
+      hint: Add any notes about conditions, technique focus, or how the session felt.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: next_session_goal
+      label: Goal for Next Session
+      hint: Briefly describe what you want to improve or target next time.
+      type: text
       options: []
       required: false

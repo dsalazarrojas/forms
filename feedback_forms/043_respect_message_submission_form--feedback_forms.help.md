@@ -1,50 +1,35 @@
-# respect_message_submission_form - Help Guide
+# Respect Message Submission Form - Help Guide
+
 ## Purpose
-The `respect_message_submission_form` is designed to collect feedback and messages from users, providing valuable input on various topics.
+This form lets employees submit a message of recognition, feedback, a concern, or a suggestion as part of the organization's respect and culture program. It collects the type of message, who it is directed to, and the message itself, along with the sender's follow-up preference. The people who run the program read the messages and pass appropriate ones to the team, department, or person they are meant for.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the required fields, marked with an asterisk (\*). These fields are:
-	* Message
-	* Name (if you want to be contacted)
-	* Email (if you want to be contacted)
-	* Type of Message
-	* Message For (Team, Department, or Individual)
-	* Submit
-2. For the remaining fields, provide any additional information you'd like to share. These fields are:
-	* Recognition (if applicable)
-	* Feedback (if applicable)
-	* Message Details (optional)
-	* Message Details 2, 3, 4, 5, and 6 (optional)
-	* Contact Details (if you want to be contacted)
-	* Follow Up (if applicable)
-3. Select the appropriate type of message you're providing:
-	* Message
-	* Recognition
-	* Feedback
-4. Submit your completed form by clicking the "Submit" button.
+1. Select the type of message you are submitting and who it is directed to.
+2. Enter the recipient's name or department if you know it.
+3. Write a clear subject and your full message.
+4. Add any additional context that will help the recipient understand the situation.
+5. Tell us whether you want a follow-up and, if so, how you prefer to be contacted.
+6. Enter your contact details if you would like a reply, and choose whether to submit anonymously.
 
 ## Field-by-Field Explanation
-* **Message**: A text field where you can provide your message or feedback. This is a required field.
-* **Name**: A text field where you can provide your name if you want to be contacted. This field is optional.
-* **Email**: A text field where you can provide your email if you want to be contacted. This field is optional.
-* **Recognition**: A text field where you can provide recognition or feedback, if applicable. This field is optional.
-* **Feedback**: A text field where you can provide feedback. This field is required.
-* **Type of Message**: A dropdown menu where you can select the type of message you're providing. Options are:
-	+ Message
-	+ Recognition
-	+ Feedback
-* **Message For**: A multi-select field where you can choose who the message is for. Options are:
-	+ Team
-	+ Department
-	+ Individual
-* **Submit**: A button to submit your completed form. This field is required.
-* **Message Details**: A text field where you can provide additional message details. This field is optional.
-* **Message Details 2, 3, 4, 5, and 6**: Additional text fields where you can provide more message details. These fields are optional.
-* **Contact Details**: A text field where you can provide your contact details if you want to be contacted. This field is optional.
-* **Follow Up**: A multi-select field where you can choose whether to follow up on your message. Options are:
-	+ True
-	+ False
-* **Type of Message 2, 3, 4, 5, 6, 7, 8, 9, 10**: Additional dropdown menus where you can select the type of message you're providing. Options are the same as the "Type of Message" field.
-* **Message Details 2, 3, 4, 5**: Additional text fields where you can provide more message details. These fields are optional.
+
+* **Message Type** (`message_type`, required): Select what kind of message you are submitting: Recognition, Feedback, Concern, or Suggestion.
+* **Message Recipient** (`recipient`, required): Select who your message is directed to, such as an individual, team, or department.
+* **Recipient Name or Department** (`recipient_name`, optional): If your message is for a specific person, team, or department, enter its name here.
+* **Subject** (`subject`, required): Briefly describe what your message is about.
+* **Your Message** (`message`, required): Write your message in full. Be specific so the recipient can understand the situation.
+* **Additional Details** (`details`, optional): Provide any extra context, examples, or background for your message.
+* **Follow-Up Requested** (`follow_up_requested`, required): Tell us whether you would like someone to follow up with you about your message.
+* **Preferred Contact Method** (`contact_method`, optional): Select how you would prefer to be contacted if a follow-up is needed.
+* **Email Address** (`email`, optional): Enter your email if you would like a reply or follow-up.
+* **Your Name** (`name`, optional): Enter your name if you would like to be identified with your message.
+* **Submit Anonymously** (`submit_anonymously`, required): Choose whether you want your identity kept private.
+
+## Before publishing
+
+* This form handles sensitive workplace content. Make the anonymity option real: if a sender chooses to submit anonymously, their name and email must never be visible to recipients or in reports.
+* State clearly what happens to submissions before publishing. If messages are moderated or routed to specific people, say so, and describe how serious concerns are escalated.
+* A message form is not a substitute for a formal complaint or whistleblowing channel. If the organization has official procedures for harassment, discrimination, or ethical violations, link to those instead of implying this form replaces them.
+* Only collect contact details when the sender asks for a follow-up, and limit who can see them. Follow any applicable privacy rules for retaining the messages.
+* Recipients should receive messages without the sender being pressured or retaliated against. Confirm the review workflow keeps identities protected when that is what the sender requested.

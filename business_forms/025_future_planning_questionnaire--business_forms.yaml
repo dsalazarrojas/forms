@@ -1,138 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: future_planning_questionnaire
+    title: Future Planning Questionnaire
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name, or leave blank if you prefer to respond anonymously.
+      type: text
       options: []
       required: false
     - id: 2
-      name: goals
-      label: Goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: email
+      label: Email Address
+      hint: Enter your email if you would like a copy of your responses (optional).
+      type: email
+      options: []
       required: false
     - id: 3
+      name: focus_area
+      label: Primary Focus Area
+      hint: Choose the area you are most focused on planning for right now.
+      type: select_one
+      options:
+      - Career and Work
+      - Education and Skills
+      - Finances and Savings
+      - Health and Well-Being
+      - Family and Relationships
+      - Personal Growth
+      required: true
+    - id: 4
+      name: long_term_goal
+      label: Long-Term Goal
+      hint: In one or two sentences, describe the future outcome you are working toward.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: time_frame
       label: Time Frame
-      hint: null
+      hint: When do you hope to achieve this goal?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
+      - Within 6 Months
+      - Within 1 Year
+      - Within 3 Years
+      - Within 5 Years
+      - More Than 5 Years
+      required: true
+    - id: 6
       name: priority_level
       label: Priority Level
-      hint: null
+      hint: How important is this goal to you right now?
       type: select_one
       options:
+      - Very High
       - High
+      - Moderate
       - Low
-      required: false
-    - id: 5
-      name: time_commitment
-      label: Time Commitment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: risk_tolerance
-      label: Risk Tolerance
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 7
-      name: financial_support
-      label: Financial Support
-      hint: null
-      type: select_multiple
+      name: progress_so_far
+      label: Progress So Far
+      hint: How much progress have you already made toward this goal?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Just Getting Started
+      - Some Early Steps Taken
+      - About Halfway There
+      - Well Underway
       required: false
     - id: 8
-      name: career_goals
-      label: Career Goals
-      hint: null
+      name: barriers
+      label: Biggest Barriers
+      hint: Select the challenges that most affect your planning (choose all that apply).
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Time Constraints
+      - Financial Resources
+      - Skills or Knowledge Gaps
+      - Health or Energy
+      - Family or Caregiving Responsibilities
+      - Uncertainty About Next Steps
+      - Other
       required: false
     - id: 9
-      name: personal_relationships
-      label: Personal Relationships
-      hint: null
+      name: support_needed
+      label: Support That Would Help
+      hint: What kinds of support would make the biggest difference?
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Mentorship or Coaching
+      - Training or Education
+      - Financial Guidance
+      - Peer or Community Support
+      - Tools or Templates
+      - Accountability Check-Ins
       required: false
     - id: 10
-      name: personal_identity
-      label: Personal Identity
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: next_step
+      label: Next Concrete Step
+      hint: What is one specific action you will take in the next two weeks?
+      type: text
+      options: []
       required: false
     - id: 11
-      name: self_care
-      label: Self-Care
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: self_care_approach
+      label: Self-Care While Planning
+      hint: How do you plan to sustain your energy while working toward this goal?
+      type: text
+      options: []
       required: false
     - id: 12
-      name: self_care_goals
-      label: Self-Care Goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: self_care_commitment
-      label: Self-Care Commitment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: self_care_support
-      label: Self-Care Support
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: self_care_identity
-      label: Self-Care Identity
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_comments
+      label: Anything Else to Share
+      hint: Add any other thoughts about your future plans (optional).
+      type: text
+      options: []
       required: false

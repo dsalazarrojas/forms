@@ -41,21 +41,21 @@ inputSchema:
     - id: 6
       name: city
       label: City
-      hint: null
+      hint: City where you currently live.
       type: text
       options: []
       required: true
     - id: 7
       name: state
       label: State or Province
-      hint: null
+      hint: State or province of your current address.
       type: text
       options: []
       required: true
     - id: 8
       name: zip_code
       label: ZIP or Postal Code
-      hint: null
+      hint: ZIP or postal code of your current address.
       type: text
       options: []
       required: true
@@ -100,7 +100,7 @@ inputSchema:
     - id: 13
       name: hours_per_week
       label: Hours Available Per Week
-      hint: null
+      hint: Select how many hours you can dedicate to volunteering each week.
       type: select_one
       options:
       - 1-5 hours
@@ -142,7 +142,7 @@ inputSchema:
     - id: 16
       name: previous_experience
       label: Do You Have Previous Volunteer Experience
-      hint: null
+      hint: Indicate whether you have volunteered before and where.
       type: select_one
       options:
       - Yes - At Animal Shelter
@@ -203,7 +203,7 @@ inputSchema:
     - id: 22
       name: allergies
       label: Do You Have Any Animal Allergies
-      hint: null
+      hint: Select the level of any animal allergies you have so we can plan suitable roles.
       type: select_one
       options:
       - No Allergies
@@ -220,11 +220,11 @@ inputSchema:
     - id: 24
       name: background_check
       label: Are You Willing to Complete a Background Check
-      hint: Required for most positions
+      hint: Almost all shelter roles require a background check; tell us whether you are willing to complete one.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: references
@@ -236,7 +236,7 @@ inputSchema:
     - id: 26
       name: how_heard
       label: How Did You Hear About Us
-      hint: null
+      hint: Select how you learned about our volunteer program.
       type: select_one
       options:
       - Website
@@ -266,7 +266,7 @@ inputSchema:
     - id: 29
       name: terms_acceptance
       label: I Agree to Follow All Shelter Policies and Procedures
-      hint: null
+      hint: You must agree to the shelter's policies to proceed with your application.
       type: select_one
       options:
       - Yes I Agree
@@ -282,7 +282,7 @@ inputSchema:
     - id: 31
       name: application_date
       label: Application Date
-      hint: null
+      hint: Today's date.
       type: date
       options: []
       required: true

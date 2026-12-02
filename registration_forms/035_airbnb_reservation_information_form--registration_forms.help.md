@@ -1,5 +1,3 @@
-...
-
 # Airbnb Reservation Information Form - Help Guide
 ## Purpose
 This form is designed to collect and track essential information for each Airbnb reservation, ensuring accurate communication between hosts and guests. It is crucial to complete this form accurately and completely to avoid any potential issues or miscommunications during the booking process.
@@ -25,6 +23,7 @@ This form is designed to collect and track essential information for each Airbnb
 * **Property Address**: Full address of the rental property.
 * **Host Name**: Host's full name.
 * **Host Phone**: Host's contact number.
+* **Host Email**: Host's contact email.
 * **Check-in Date**: Arrival date for the reservation.
 * **Check-in Time**: Arrival time for the reservation.
 * **Check-out Date**: Departure date for the reservation.
@@ -57,3 +56,11 @@ This form is designed to collect and track essential information for each Airbnb
 - Please fill out this form accurately and completely to avoid any potential issues or miscommunications during the booking process.
 - Review the form carefully before submitting to ensure all relevant information is included.
 - If you are unsure about any field, please contact your support team for assistance.
+
+## Before Publishing
+
+- Use the reservation ID to match this record to the actual booking reference, and double-check check-in/check-out dates and guest counts with the guest before the stay to avoid overbooking and disputes.
+- The cancellation policy, pet fee, and security deposit you record here should match the values on the guest's listing or contract; mismatched numbers are a common source of chargeback disputes.
+- This form only records the payment method and status. Do not ask for full credit or debit card numbers in it — route actual payment through the booking platform or a PCI-compliant processor.
+- The form collects guest personal information (name, email, phone, country). Store it securely, limit access to the host and support staff, and do not share it with third parties beyond what is needed to complete the stay.
+- If you operate in a jurisdiction that requires short-term rental registration, business licensing, or local occupancy tax collection, confirm those obligations are handled outside this form before publishing.

@@ -1,51 +1,44 @@
-# graduates_profile_database_information_form - Help Guide
+# Graduates Profile Database Information Form - Help Guide
 ## Purpose
-The purpose of this form is to collect information from graduates about their profile.
+
+This form collects the academic and contact details graduates want stored in the university's alumni profile database. Graduates provide their degree, graduation date, major, and university along with contact information and a short bio. Alumni relations uses the profiles for networking and communications, and each graduate chooses whether their profile appears in the public directory.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
-1. Enter your **Profile Name** in the text field provided. This is a required field but not mandatory.
-2. Fill in your **graduation date** if available, in the provided date field.
-3. If applicable, enter your **graduation year** in the number field.
-4. Select your **major** from the text field.
-5. Enter your **university name** in the text field.
-6. If available, provide your **contact email** in the provided email field.
-7. Enter your **contact phone number** in the text field.
-8. If applicable, provide a **profile picture** in the text field.
-9. Select 'Yes' or 'No' in the **graduation country** field if applicable.
-10. Select 'Yes' or 'No' in the **graduate degree** field if applicable.
-11. Select 'Yes' or 'No' for each major field (**major_field**, **major_field_2**).
-12. Select 'Yes' or 'No' in the **university country** field if applicable.
-13. Select 'Yes' or 'No' in the **graduation month** field if applicable.
-14. Select 'Yes' or 'No' in the **graduation year month** field if applicable.
-15. Select 'Yes' or 'No' in the **graduation day** field if applicable.
-16. Enter your **contact number** in the text field, if available.
-17. For the **profile description**, enter any additional information you'd like to share.
-18. Select 'Yes' or 'No' for each **graduation city** field (if applicable).
+
+1. Read the introduction to understand how your profile will be used.
+2. Enter the full name you want shown on your profile and an optional short bio.
+3. Select your graduation date, the highest degree you earned, and your major or field of study.
+4. Enter your university and, optionally, its city and country.
+5. Add a profile picture link and your contact email and phone.
+6. Choose whether your profile is published in the public alumni directory.
+7. Review and submit.
 
 ## Field-by-Field Explanation
 
-* **Profile Name**: This is the text field where you can enter your graduate profile name.
-* **graduation_date**: If you have a graduation date, you can enter it in this date field.
-* **graduation year**: If you know your graduation year, you can enter it in this number field.
-* **major**: Select your major from the provided options.
-* **university_name**: Enter your university name in this text field.
-* **contact_email**: If you have a contact email, you can enter it in this email field.
-* **contact_phone**: Enter your contact phone number in this text field.
-* **profile_picture**: If you have a profile picture, you can upload it in this text field.
-* **graduation_country**: Select 'Yes' or 'No' if you have information about your graduation country.
-* **graduate_degree**: Select 'Yes' or 'No' if you have information about your graduate degree.
-* **major_field** and **major_field_2**: These are multiple-choice fields where you can select 'Yes' or 'No' for each option.
-* **university_country**: Select 'Yes' or 'No' if you have information about your university country.
-* **graduation_month**: Select 'Yes' or 'No' if you have information about your graduation month.
-* **graduation_year_month**: Select 'Yes' or 'No' if you have information about your graduation year month.
-* **graduation_day**: Select 'Yes' or 'No' if you have information about your graduation day.
-* **contact_number**: Enter your contact number in this text field.
-* **profile_description**: Enter any additional information about your profile in this text field.
-* **graduation_city**: Select 'Yes' or 'No' for each city field (if applicable).
+* **Full Name**: The name shown on your graduate profile.
+* **Short Bio**: Optional one or two sentences about your work or interests since graduating.
+* **Graduation Date**: When you graduated, used to group profiles by year.
+* **Degree Earned**: The highest degree you received, from Bachelor's through Doctorate, or Other.
+* **Major or Field of Study**: Your primary area of study, such as Computer Science or Economics.
+* **University**: The institution you graduated from.
+* **University City and Country**: Optional location details, such as Austin, United States.
+* **Profile Picture Link**: An optional link to a photo you want displayed on your profile.
+* **Contact Email**: The address used for alumni correspondence. It is only shared if you allow it.
+* **Contact Phone**: Optional number for alumni communications.
+* **Profile Visibility**: Whether your profile is published in the public alumni directory or kept private. Private profiles are visible only to alumni staff.
+* **Additional Comments**: Optional space for anything else you would like us to know.
 
-## Tips
-- Ensure that you have all the required fields filled out before submitting the form.
-- Use the correct format for the date, number, and other fields as requested.
-- If you're unsure about any field, you can ask for help or clarification.
-- Double-check your entries for accuracy before submitting the form.
+Tips:
+
+* Double-check the graduation date and major, since profiles are grouped and searchable by these values.
+* If you are unsure whether you want a public profile, choose "Keep my profile private" — you can change this later by contacting the alumni office.
+* Only share contact details you are comfortable having stored by the university.
+
+## Before publishing
+
+- Give graduates a clear choice about public visibility (the Profile Visibility field) and respect it — do not publish profiles or contact details without that consent. Confirm graduates can request removal or updates at any time.
+- Let graduates know the profile records are self-reported. The database is not an official transcript or degree verification service, and should not be presented as one.
+- Keep contact emails and phone numbers accessible only to alumni relations staff, even for profiles that are published publicly.
+- If the directory is public, make sure photos and bios can be removed on request, and review how long profiles are kept when a graduate leaves or requests deletion.

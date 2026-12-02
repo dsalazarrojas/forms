@@ -1,222 +1,159 @@
 inputSchema:
   type: object
   properties:
-    title: genetic_data_privacy_awareness_survey
+    title: Genetic Data Privacy Awareness Survey
     pages:
     - id: 1
-      name: introduction
+      name: note_intro
       label: Introduction
-      hint: null
+      hint: Thank you for taking this short survey about genetic data privacy awareness. It should take about five minutes, and your answers are anonymous. The survey asks about your familiarity, habits, and concerns only, and is not a test.
       type: note
       options: []
       required: false
     - id: 2
-      name: genetic_data_privacy_awareness
-      label: genetic data privacy awareness
-      hint: null
+      name: familiarity
+      label: How familiar are you with how genetic testing companies protect customer data?
+      hint: Pick the option that best matches your level of familiarity.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Very familiar
+      - Somewhat familiar
+      - Not very familiar
+      - Not at all familiar
       required: true
     - id: 3
-      name: genetic_data_privacy_concerns
-      label: genetic data privacy concerns
-      hint: null
-      type: select_multiple
+      name: read_privacy_policy
+      label: Before taking an at-home DNA test, do you read the company's privacy policy?
+      hint: Choose the answer that best describes your usual habit.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Yes, always
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
     - id: 4
-      name: genetic_data_privacy_practices
-      label: genetic data privacy practices
-      hint: null
-      type: number
-      options: []
+      name: consent_understanding
+      label: How well do you understand what you consent to when you submit a DNA sample for testing?
+      hint: This is about your own sense of understanding, not a quiz.
+      type: select_one
+      options:
+      - Yes, fully
+      - Mostly
+      - Partly
+      - Not at all
       required: true
     - id: 5
-      name: genetic_data_privacy_protection
-      label: genetic data privacy protection
-      hint: null
-      type: note
-      options: []
+      name: data_sharing_concerns
+      label: Which of the following sharing practices concern you?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Sharing data with researchers
+      - Sharing data with law enforcement
+      - Selling data to third parties
+      - Using data for marketing
+      - None of these concern me
       required: false
     - id: 6
-      name: genetic_data_privacy_laws
-      label: genetic data privacy laws
-      hint: null
-      type: select_one
+      name: storage_practices
+      label: Which practices would make you more comfortable with a company holding your genetic data?
+      hint: Select all that apply.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Anonymous storage
+      - The option to delete my data
+      - Clear notice when policies change
+      - Independent reviews of data handling
+      - None of these would help
+      required: false
     - id: 7
-      name: genetic_data_privacy_policies
-      label: genetic data privacy policies
-      hint: null
+      name: law_awareness
+      label: How aware are you of the laws protecting genetic information where you live?
+      hint: Answer based on your current awareness; there is no right or wrong answer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Very aware
+      - Somewhat aware
+      - Not aware
       required: true
     - id: 8
-      name: genetic_data_privacy_safeguarding
-      label: genetic data privacy safeguarding
-      hint: null
+      name: breach_expectation
+      label: If a genetic testing company suffered a data breach, what would you expect to happen?
+      hint: Choose what you would expect in practice.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - I would be notified quickly
+      - The company would face penalties
+      - I am not sure what to expect
       required: true
     - id: 9
-      name: genetic_data_privacy_reporting
-      label: genetic data privacy reporting
-      hint: null
-      type: number
-      options: []
-      required: true
+      name: protection_actions
+      label: Which steps have you taken to protect your genetic data?
+      hint: Select all that apply, including none.
+      type: select_multiple
+      options:
+      - Used a false name or pseudonym
+      - Did not share my results with a service
+      - Opted out of research participation
+      - Requested that my data be deleted
+      - I have not done any of these
+      required: false
     - id: 10
-      name: genetic_data_privacy_sharing
-      label: genetic data privacy sharing
-      hint: null
-      type: select_multiple
+      name: settings_review_frequency
+      label: How often do you review the privacy settings of accounts that hold sensitive data?
+      hint: This includes any account, not just genetic testing services.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Regularly
+      - Occasionally
+      - Never
+      required: true
     - id: 11
-      name: genetic_data_privacy_storage
-      label: genetic data privacy storage
-      hint: null
+      name: reporting_knowledge
+      label: Do you know where to report a suspected misuse of genetic data where you live?
+      hint: Answer honestly; knowing where to report is part of the awareness the survey tracks.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 12
-      name: genetic_data_privacy_usage
-      label: genetic data privacy usage
-      hint: null
+      name: most_important
+      label: Which aspect of genetic data privacy matters most to you?
+      hint: Choose the single aspect you care about most.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Who can access my data
+      - How my data is stored
+      - Whether my data can be deleted
+      - Whether my data can be sold
+      required: true
     - id: 13
-      name: genetic_data_privacy_violations
-      label: genetic data privacy violations
-      hint: null
-      type: select_multiple
+      name: insurance_concern
+      label: How concerned are you that genetic data could influence insurance or employment decisions?
+      hint: This asks about your level of concern, not whether it happens where you live.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Very concerned
+      - Somewhat concerned
+      - Not concerned
+      required: true
     - id: 14
-      name: genetic_data_privacy_ways
-      label: genetic data privacy ways
-      hint: null
-      type: number
-      options: []
+      name: training_interest
+      label: Would you like more education about genetic data privacy?
+      hint: Your answer helps organizers decide whether to offer resources.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Maybe
       required: true
     - id: 15
-      name: genetic_data_privacy_year
-      label: genetic data privacy year
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 16
-      name: genetic_data_privacy_years
-      label: genetic data privacy years
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 17
-      name: genetic_data_privacy_other
-      label: genetic data privacy other
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: genetic_data_privacy_comments
-      label: genetic data privacy comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: genetic_data_privacy_consequences
-      label: genetic data privacy consequences
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 20
-      name: genetic_data_privacy_recommendations
-      label: genetic data privacy recommendations
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: genetic_data_privacy_impacts
-      label: genetic data privacy impacts
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: genetic_data_privacy_awareness
-      label: genetic data privacy awareness
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: genetic_data_privacy_training
-      label: genetic data privacy training
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: genetic_data_privacy_certifications
-      label: genetic data privacy certifications
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 25
-      name: genetic_data_privacy_suggestions
-      label: genetic data privacy suggestions
-      hint: null
-      type: note
+      name: comments
+      label: Anything else you would like to share about genetic data privacy?
+      hint: Optional. Use this space for comments or questions.
+      type: text
       options: []
       required: false

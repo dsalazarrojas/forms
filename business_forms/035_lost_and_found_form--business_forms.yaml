@@ -1,68 +1,76 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: lost_and_found_form
+    title: Lost and Found Report
     pages:
     - id: 1
-      name: lost_item_details
-      label: Lost Item Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: owner_type
-      label: Owner Type
-      hint: null
+      name: report_type
+      label: Are You Reporting a Lost or Found Item?
+      hint: Choose whether you lost something or found something
       type: select_one
       options:
-      - Business
-      - School
-      - Organization
-      required: false
-    - id: 3
+      - I Lost an Item
+      - I Found an Item
+      required: true
+    - id: 2
       name: item_description
       label: Item Description
-      hint: null
+      hint: What is the item? Include color, brand, and distinguishing marks
       type: text
       options: []
+      required: true
+    - id: 3
+      name: item_category
+      label: Item Category
+      hint: Helps staff search and match reports faster
+      type: select_one
+      options:
+      - Electronics
+      - Clothing and Accessories
+      - Bags and Wallets
+      - Documents and Keys
+      - Jewelry
+      - Other
       required: false
     - id: 4
-      name: found_location
-      label: Found Location
-      hint: null
+      name: location_details
+      label: Where Was It Lost or Found?
+      hint: Building, room, or area — be as specific as you can
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: found_date
-      label: Found Date
-      hint: null
+      name: date_lost_found
+      label: Date Lost or Found
+      hint: When did you lose or find the item?
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: found_time
-      label: Found Time
-      hint: null
+      name: time_lost_found
+      label: Approximate Time
+      hint: Rough time of day if you remember it
       type: time
       options: []
       required: false
     - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: reporter_name
+      label: Your Name
+      hint: Name of the person reporting — used for follow-up
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: reporter_contact
+      label: Contact Email or Phone
+      hint: How should we reach you if we have a match?
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: additional_details
+      label: Additional Details
+      hint: Anything that would help identify or return the item safely
       type: text
       options: []
       required: false

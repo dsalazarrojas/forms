@@ -1,118 +1,141 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: digital_forensics_tool_requisition_form
+    title: Digital Forensics Tool Requisition Form
     pages:
     - id: 1
-      name: tool_type
-      label: tool_type
-      hint: null
-      type: select_one
-      options:
-      - Tool 1
-      - Tool 2
-      - Tool 3
-      required: false
+      name: requester_name
+      label: Requester Name
+      hint: Your full name as it appears on your employee records.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: tool_requestor
-      label: tool_requestor
-      hint: null
+      name: requester_role
+      label: Job Title or Role
+      hint: Your position, for example Forensic Analyst or Incident Responder.
       type: text
       options: []
       required: false
     - id: 3
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
+      name: requester_email
+      label: Work Email
+      hint: Where the tool team will send the decision and any setup instructions.
+      type: email
       options: []
       required: true
     - id: 4
-      name: email
-      label: email
-      hint: null
+      name: requester_phone
+      label: Phone Number
+      hint: Optional, for urgent coordination about this request.
       type: text
       options: []
       required: false
     - id: 5
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: case_number
+      label: Case Number
+      hint: The case or investigation this tool is needed for. Include any letters.
+      type: text
       options: []
       required: true
     - id: 6
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_multiple
-      options:
-      - Tool 1
-      - Tool 2
-      - Tool 3
+      name: case_date
+      label: Case Open Date
+      hint: The date the case was opened.
+      type: date
+      options: []
       required: true
     - id: 7
-      name: case_number
-      label: case_number
-      hint: null
-      type: number
-      options: []
+      name: tool_category
+      label: Tool Category
+      hint: Pick the category that best describes the tool you need.
+      type: select_one
+      options:
+      - Data Acquisition and Imaging
+      - Forensic Analysis
+      - Mobile Device Forensics
+      - Network Forensics
+      - Memory Forensics
+      - Password Recovery
+      - Other
       required: true
     - id: 8
-      name: case_date
-      label: case_date
-      hint: null
-      type: date
+      name: tool_name
+      label: Preferred Tool
+      hint: The specific product you want, if you have one in mind.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: assigned_user
-      label: assigned_user
-      hint: null
-      type: select_one
-      options:
-      - User 1
-      - User 2
-      - User 3
-      required: false
+      name: justification
+      label: Justification
+      hint: Explain why this tool is needed for the case and what it will be used to examine.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: select_one
-      options:
-      - User 1
-      - User 2
-      - User 3
-      required: true
-    - id: 11
-      name: submitted_date
-      label: submitted_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: updated_date
-      label: updated_date
-      hint: null
-      type: date
+      name: usage_period
+      label: Usage Period
+      hint: How long you expect to need the tool, for example 2 weeks or until case close.
+      type: text
       options: []
       required: false
-    - id: 13
-      name: tool_status
-      label: tool_status
-      hint: null
+    - id: 11
+      name: budget_requirement
+      label: Purchase or Budget Required
+      hint: Note here if the tool must be purchased or licensed and whether a budget exists.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: urgency
+      label: Urgency
+      hint: How quickly the tool is needed. Emergency is for active, time-sensitive investigations.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Routine
+      - Urgent
+      - Emergency
+      required: true
+    - id: 13
+      name: approval_status
+      label: Approval Status
+      hint: For the tool team or approver use. Records the decision on this request.
+      type: select_one
+      options:
       - Pending
+      - Approved
+      - Denied
       required: false
     - id: 14
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: approver_name
+      label: Approver Name
+      hint: For the tool team or approver use. Who reviewed and decided on this request.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: approval_date
+      label: Approval Date
+      hint: For the tool team or approver use. Date the decision was recorded.
+      type: date
+      options: []
+      required: false
+    - id: 16
+      name: admin_notes
+      label: Admin Notes
+      hint: For the tool team or approver use. Notes on assignment, licensing, or handover.
+      type: text
       options: []
       required: false

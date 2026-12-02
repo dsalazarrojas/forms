@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_order_info
       label: -- Order Information --
-      hint: null
+      hint: Enter the order details for the item you are returning.
       type: note
       options: []
       required: false
@@ -20,28 +20,28 @@ inputSchema:
     - id: 3
       name: order_date
       label: Order Date
-      hint: null
+      hint: Select the date you placed the order.
       type: date
       options: []
       required: true
     - id: 4
       name: section_customer_info
       label: -- Customer Information --
-      hint: null
+      hint: Enter your contact details so we can confirm the return.
       type: note
       options: []
       required: false
     - id: 5
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
       required: true
     - id: 6
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
       required: true
@@ -55,14 +55,14 @@ inputSchema:
     - id: 8
       name: phone
       label: Phone Number
-      hint: null
+      hint: Enter a phone number where we can reach you about this return.
       type: text
       options: []
       required: true
     - id: 9
       name: section_item_details
       label: -- Item Details --
-      hint: null
+      hint: Describe the item you are returning and its current condition.
       type: note
       options: []
       required: false
@@ -83,7 +83,7 @@ inputSchema:
     - id: 12
       name: quantity
       label: Quantity to Return
-      hint: null
+      hint: Enter how many units of this item you are returning.
       type: number
       options: []
       required: true
@@ -103,7 +103,7 @@ inputSchema:
     - id: 14
       name: original_packaging
       label: Is Original Packaging Included
-      hint: null
+      hint: Select how much of the original packaging is included with the return.
       type: select_one
       options:
       - Yes - Complete packaging
@@ -113,7 +113,7 @@ inputSchema:
     - id: 15
       name: section_return_reason
       label: -- Return Reason --
-      hint: null
+      hint: Tell us why you are returning the item.
       type: note
       options: []
       required: false
@@ -144,22 +144,22 @@ inputSchema:
       required: false
     - id: 18
       name: issue_photos
-      label: Upload Photos of Issue
-      hint: If item is damaged or defective
+      label: Photo or Issue Description
+      hint: If the item is damaged or defective, describe the issue in detail. Attach photos separately if your system supports file uploads.
       type: text
       options: []
       required: false
     - id: 19
       name: section_resolution
       label: -- Preferred Resolution --
-      hint: null
+      hint: Choose how you would like this return to be resolved.
       type: note
       options: []
       required: false
     - id: 20
       name: preferred_resolution
       label: What resolution would you prefer
-      hint: null
+      hint: Select the outcome you would prefer for this return.
       type: select_one
       options:
       - Full refund
@@ -190,7 +190,7 @@ inputSchema:
     - id: 23
       name: section_return_shipping
       label: -- Return Shipping --
-      hint: null
+      hint: Choose how you will send the item back.
       type: note
       options: []
       required: false
@@ -210,7 +210,7 @@ inputSchema:
     - id: 25
       name: return_shipping_label
       label: Do you need a return shipping label
-      hint: null
+      hint: Select whether you need a prepaid return label from us.
       type: select_one
       options:
       - Yes - Email me the label
@@ -227,7 +227,7 @@ inputSchema:
     - id: 27
       name: section_product_feedback
       label: -- Product Feedback --
-      hint: null
+      hint: Optional feedback about the product itself.
       type: note
       options: []
       required: false
@@ -246,7 +246,7 @@ inputSchema:
     - id: 29
       name: product_quality
       label: How would you rate product quality
-      hint: null
+      hint: Rate the overall quality of the product.
       type: select_one
       options:
       - Excellent
@@ -258,7 +258,7 @@ inputSchema:
     - id: 30
       name: product_accuracy
       label: Did the product match its description
-      hint: null
+      hint: Select how closely the product matched its description.
       type: select_one
       options:
       - Yes - Exactly as described
@@ -269,17 +269,17 @@ inputSchema:
     - id: 31
       name: would_recommend
       label: Would you recommend this product
-      hint: null
+      hint: Select whether you would recommend this product to others.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Maybe
       required: false
     - id: 32
       name: section_seller_feedback
       label: -- Seller Feedback --
-      hint: null
+      hint: Optional feedback about the seller, if this was a third-party seller.
       type: note
       options: []
       required: false
@@ -312,7 +312,7 @@ inputSchema:
     - id: 35
       name: section_additional
       label: -- Additional Information --
-      hint: null
+      hint: Add any other information you want us to know.
       type: note
       options: []
       required: false
@@ -326,16 +326,16 @@ inputSchema:
     - id: 37
       name: contact_permission
       label: May we contact you about this return
-      hint: null
+      hint: Select "Yes" if we may contact you with updates or questions about this return.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 38
       name: return_date
       label: Date of Return Request
-      hint: null
+      hint: Select the date you are submitting this return request.
       type: date
       options: []
       required: true

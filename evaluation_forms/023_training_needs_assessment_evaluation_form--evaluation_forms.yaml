@@ -1,12 +1,12 @@
 inputSchema:
   type: object
   properties:
-    title: training_needs_assessment_evaluation_form
+    title: Employee Training Needs Assessment Form
     pages:
     - id: 1
       name: first_page
-      label: first_page
-      hint: null
+      label: Is this the employee's first training needs assessment?
+      hint: Select No if this employee has completed a training needs assessment with your organization before.
       type: select_one
       options:
       - 'Yes'
@@ -14,66 +14,67 @@ inputSchema:
       required: false
     - id: 2
       name: training_needs
-      label: training_needs
-      hint: null
+      label: Identified Training Needs
+      hint: Describe the skill gaps or knowledge areas you identified, for example "needs refresher on the reporting suite" or "no formal customer-de-escalation training yet".
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: training_level
-      label: training_level
-      hint: null
-      type: select_multiple
+      label: Priority of Training Need
+      hint: Select how urgently the employee needs this training. Choose one level.
+      type: select_one
       options:
       - High
+      - Medium
       - Low
       required: false
     - id: 4
       name: evaluation_date
-      label: evaluation_date
-      hint: null
+      label: Assessment Date
+      hint: Enter the date this assessment was completed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: evaluation_time
-      label: evaluation_time
-      hint: null
+      label: Assessment Time
+      hint: Enter the time of day the assessment discussion took place, in HH:MM format.
       type: time
       options: []
       required: false
     - id: 6
       name: evaluation_notes
-      label: evaluation_notes
-      hint: null
+      label: Assessment Details
+      hint: Complete the questions below for each employee being assessed.
       type: note
       options: []
       required: false
     - id: 7
       name: email
-      label: email
-      hint: null
+      label: Employee Email
+      hint: Enter the employee's work email address so results can be sent to them and their manager.
       type: email
       options: []
       required: false
     - id: 8
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Employee Phone Number
+      hint: Enter a work phone number including area code, for scheduling follow-up sessions.
       type: text
       options: []
       required: false
     - id: 9
       name: training_needs_justification
-      label: training_needs_justification
-      hint: null
+      label: Supporting Evidence
+      hint: Give concrete examples that support the identified need, such as recent projects, observed performance, or requests from the employee.
       type: text
       options: []
       required: false
     - id: 10
       name: evaluation_form_submitted
-      label: evaluation_form_submitted
-      hint: null
+      label: Has an assessment already been submitted for this employee?
+      hint: Select Yes if a prior version of this assessment exists, so reviewers can link the records instead of creating duplicates.
       type: select_one
       options:
       - 'Yes'
@@ -81,25 +82,25 @@ inputSchema:
       required: false
     - id: 11
       name: evaluation_status
-      label: evaluation_status
-      hint: null
-      type: select_multiple
+      label: Assessment Status
+      hint: Mark Active while the training need is still open, or Inactive once it has been addressed or withdrawn.
+      type: select_one
       options:
       - Active
       - Inactive
       required: false
     - id: 12
       name: submission_id
-      label: submission_id
-      hint: null
+      label: Submission Reference
+      hint: Enter the reference number of the earlier submission you are updating. Leave blank for new assessments.
       type: text
       options: []
       required: false
     - id: 13
       name: submission_status
-      label: submission_status
-      hint: null
-      type: select_multiple
+      label: Submission Status
+      hint: Leave Active for submissions under review, or mark Inactive after the record has been superseded or closed.
+      type: select_one
       options:
       - Active
       - Inactive

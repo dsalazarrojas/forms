@@ -1,122 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: dex_corp_business_funding_application
+    title: Business Funding Application Form
     pages:
     - id: 1
       name: company_name
       label: Company Name
-      hint: null
+      hint: Enter the legal name of the company applying for funding.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: company_email
-      label: company_email
-      hint: null
+      label: Company Email
+      hint: Enter the primary business email for correspondence.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: company_phone
-      label: company_phone
-      hint: null
+      label: Company Phone
+      hint: Enter the main business phone number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: company_website
-      label: company_website
-      hint: null
+      label: Company Website
+      hint: Enter the company website URL, if any.
       type: text
       options: []
       required: false
     - id: 5
       name: business_owner_name
-      label: business_owner_name
-      hint: null
+      label: Business Owner Name
+      hint: Enter the full name of the primary owner or authorized representative.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: business_owner_email
-      label: business_owner_email
-      hint: null
+      label: Business Owner Email
+      hint: Enter the owner's direct email address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: business_owner_phone
-      label: business_owner_phone
-      hint: null
+      label: Business Owner Phone
+      hint: Enter the owner's direct phone number.
       type: text
       options: []
       required: false
     - id: 8
-      name: business_owner_website
-      label: business_owner_website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: business_type
-      label: business_type
-      hint: null
-      type: select_multiple
+      label: Business Type
+      hint: Select the category that best describes the business.
+      type: select_one
       options:
       - Retail
       - Service
       - Manufacturing
       - Technology
       - Other
-      required: false
-    - id: 10
+      required: true
+    - id: 9
       name: business_address
-      label: business_address
-      hint: null
+      label: Business Address
+      hint: Enter the registered business address.
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: funding_amount
-      label: funding_amount
-      hint: null
+      label: Requested Funding Amount
+      hint: Enter the amount you are requesting in USD.
       type: number
       options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 11
       name: funding_term
-      label: funding_term
-      hint: null
+      label: Requested Funding Term
+      hint: Select the repayment or funding period you are requesting.
       type: select_one
       options:
       - 30 days
       - 60 days
       - 90 days
-      required: false
-    - id: 13
+      - 6 months
+      - 12 months
+      required: true
+    - id: 12
       name: business_description
-      label: business_description
-      hint: null
+      label: Business Description
+      hint: Briefly describe what the business does, its products or services, and how the funds will be used.
       type: note
       options: []
-      required: false
-    - id: 14
-      name: funding_source
-      label: funding_source
-      hint: null
+      required: true
+    - id: 13
+      name: funding_purpose
+      label: Intended Use of Funds
+      hint: Explain how the funding will be used, for example inventory, equipment, or expansion.
       type: select_one
       options:
-      - Bank
-      - Investor
-      - Friend
-      - Family
+      - Working Capital
+      - Equipment Purchase
+      - Inventory
+      - Expansion
+      - Other
       required: false
-    - id: 15
+    - id: 14
       name: bank_name
-      label: bank_name
-      hint: null
+      label: Primary Bank Name
+      hint: Enter the name of your primary business bank, if applicable.
       type: text
       options: []
       required: false

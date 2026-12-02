@@ -1,46 +1,37 @@
-# intercessors_event_registration - Help Guide
+# Intercessors Prayer Conference Registration
+
 ## Purpose
-This form is used to collect information from attendees for events, including session selections, volunteer interests, and personal details. It aims to efficiently manage event registrations and capture relevant data.
+
+This form registers attendees for the Intercessors Prayer Conference, a weekend gathering for people who pray on behalf of their churches and communities. It collects your contact details, how you plan to attend (in person, online, or hybrid), your preferred breakout workshops, and any willingness to volunteer on a serving team. The organizing team uses these answers to print badges, assign breakout rooms, staff volunteer shifts, and email you the final schedule.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Select your session choices from the options provided.
-2. Indicate your volunteer interests by selecting the relevant options.
-3. Enter your name, email, phone number, and address in the respective fields.
-4. Add any additional notes if needed.
-5. Confirm your attendance and agreement to terms.
+1. Enter your name and email so we can confirm your registration.
+2. Choose whether you will attend in person, online, or a mix of both.
+3. Select the main sessions and rank your top three breakout workshops.
+4. Optionally mark the volunteer teams you could help with and when you are available.
+5. Note any dietary or accessibility needs, agree to the code of conduct, and submit.
 
 ## Field-by-Field Explanation
-### Session Selection
-* **Session Selection**: Select the sessions you are interested in attending. You can choose multiple sessions.
-### Volunteer Interest
-* **Volunteer Interest**: Indicate your interest in volunteering for the event. You can select multiple options.
-### Attendee Name
-* **Attendee Name**: Enter your name as you would like it to be recorded for the event.
-### Attendee Email
-* **Attendee Email**: Enter your email address for communication purposes.
-### Attendee Phone
-* **Attendee Phone**: Enter your phone number for further communication.
-### Attendee Address
-* **Attendee Address**: Enter your address for logistical purposes.
-### Attendee Notes
-* **Attendee Notes**: Add any additional comments or notes about your participation.
-### Sessions Selected
-* **Sessions Selected**: This field is likely not used and can be ignored.
-### Session 1, Session 2, Session 3
-* **Session 1**, **Session 2**, **Session 3**: Select the sessions you are interested in, similar to Session Selection.
-### Interest 1, Interest 2, Interest 3, Interest 4, Interest 5
-* **Interest 1, **Interest 2, **Interest 3, **Interest 4, **Interest 5**: These are similar to Volunteer Interest and can be ignored unless specified otherwise.
-### Attendee Interest
-* **Attendee Interest**: Indicate your interests similar to Volunteer Interest.
-### Attendee Attendance
-* **Attendee Attendance**: Select your attendance status.
-### Attendee Message
-* **Attendee Message**: Add any additional comments or messages.
-### Attendee Tos Agreement
-* **Attendee Tos Agreement**: Agree to the terms of service.
-### Tos Agree 1, Tos Agree 2, Tos Agree 3
-* **Tos Agree 1, **Tos Agree 2, **Tos Agree 3**: These are similar to Attendee Tos Agreement and can be ignored unless specified otherwise.
-### Event Notes
-* **Event Notes**: This field is likely not used and can be ignored.
+
+* **Full Name** — Your name as it should appear on your badge and prayer partner list. Required.
+* **Email Address** — Where your confirmation and final schedule are sent. Required.
+* **Phone Number** — Optional; only used for urgent schedule changes on conference days.
+* **Mailing Address** — Optional; only needed if you request printed materials by mail.
+* **Attendance Format** — Whether you will be on site, joining the livestream, or doing both. Required.
+* **Main Sessions You Plan to Attend** — Check every main session you expect to join, so seating can be planned.
+* **Breakout Session First / Second / Third Choice** — Rank your preferred workshops. Second and third choices are used if a room reaches capacity.
+* **Volunteer Areas of Interest** — Any serving teams you are willing to join, such as hospitality, registration, or the prayer ministry team.
+* **Volunteer Availability** — Which day or days you could serve if you volunteer.
+* **Previous Prayer Team Experience** — Helps leaders balance experienced and first-time volunteers on each team.
+* **Dietary or Accessibility Needs** — Allergies, mobility, or other accommodations the team should prepare for.
+* **Additional Notes** — Anything else the organizers should know.
+* **Code of Conduct Agreement** — Confirms you have read and accept the conference code of conduct. Required.
+
+## Before Publishing
+
+* Replace the Main Sessions and Breakout Session options with the actual agenda titles, speakers, and times for your event.
+* Confirm the Attendance Format options match how your venue and livestream are really set up before opening registration.
+* Publish or link the code of conduct document that the agreement question references, so registrants can read it before answering.
+* Remove the Mailing Address field if you will not mail anything to attendees.
+* Match the Volunteer Areas list to the teams you actually need, and delete any that do not apply.

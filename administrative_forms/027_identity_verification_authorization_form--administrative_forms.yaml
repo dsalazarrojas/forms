@@ -1,119 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: identity_verification_authorization_form
+    title: Identity Verification Authorization Form
     pages:
     - id: 1
-      name: form_title
-      label: Identity Verification Authorization Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the full legal name of the person whose identity is being verified.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Administrative Forms
-      - Other Form
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to check against the identification documents, format MM/DD/YYYY.
+      type: date
+      options: []
       required: true
     - id: 3
-      name: form_description
-      label: Description
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Where we send the verification result and a copy of this authorization.
+      type: email
       options: []
       required: true
     - id: 4
-      name: form_title
-      label: Identity Verification Authorization Form
-      hint: null
+      name: purpose_of_verification
+      label: Purpose of Verification
+      hint: Briefly state why identity verification is being performed (e.g. new employee onboarding, facility access).
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: verify_by
       label: Verify By
-      hint: null
+      hint: Select who performs the verification - the person themselves or a third party.
       type: select_one
       options:
       - Self-Verification
       - Third-Party Verification
       required: true
     - id: 6
-      name: verify_date
-      label: Verify Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: verify_time
-      label: Verify Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
       name: verify_method
       label: Verify Method
-      hint: null
+      hint: Select every method used to verify identity.
       type: select_multiple
       options:
       - Face-to-Face
       - Online
       - Phone
       required: true
+    - id: 7
+      name: verify_date
+      label: Verify Date
+      hint: The date the verification takes place.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: verify_time
+      label: Verify Time
+      hint: The time the verification takes place.
+      type: time
+      options: []
+      required: false
     - id: 9
       name: verify_location
-      label: Location
-      hint: null
+      label: Verification Location
+      hint: Where the verification happens - specify if you choose "Other".
       type: select_one
       options:
       - Office Location
-      - Home
+      - Remote / Online
       - Other
       required: true
     - id: 10
       name: verify_method_details
-      label: Verify Method Details
-      hint: null
+      label: Verification Method Details
+      hint: Describe the document or process used (e.g. passport check, video call with ID).
       type: text
       options: []
       required: false
     - id: 11
+      name: identity_document
+      label: Identity Document Used
+      hint: The document used to confirm identity (e.g., passport, driver's license).
+      type: text
+      options: []
+      required: false
+    - id: 12
       name: verification_result
       label: Verification Result
-      hint: null
+      hint: Record the outcome of the verification.
       type: select_one
       options:
       - Verified
       - Not Verified
       - Pending
       required: true
-    - id: 12
-      name: verification_status
-      label: Verification Status
-      hint: null
-      type: select_one
-      options:
-      - Complete
-      - Incomplete
-      - Unknown
-      required: true
     - id: 13
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: cancel
-      label: Cancel
-      hint: null
+      name: verify_notes
+      label: Verification Notes
+      hint: Any notes about the verification process or result.
       type: text
       options: []
       required: false
+    - id: 14
+      name: consent_to_verify
+      label: Consent to Verify Identity
+      hint: The person must agree before identifying documents and personal data can be collected or checked.
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
+    - id: 15
+      name: signature
+      label: Signature
+      hint: Type the full name of the person consenting to act as a signature.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: signature_date
+      label: Signature Date
+      hint: The date the authorization was signed.
+      type: date
+      options: []
+      required: true

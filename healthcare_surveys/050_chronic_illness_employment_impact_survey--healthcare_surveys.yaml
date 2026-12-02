@@ -5,36 +5,36 @@ inputSchema:
     pages:
     - id: 1
       name: respondent_info
-      label: -- Respondent Information --
-      hint: null
+      label: About You
+      hint: These first few questions help us understand who is responding. Answer only what you are comfortable sharing.
       type: note
       options: []
       required: false
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Optional. Only provide this if you are happy to be contacted for follow-up research.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
       name: last_name
       label: Last Name
-      hint: null
+      hint: Optional. Only provide this if you are happy to be contacted for follow-up research.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
       name: email
       label: Email Address
-      hint: null
+      hint: Optional. Use this only if you are happy to be contacted about your survey responses.
       type: email
       options: []
-      required: true
+      required: false
     - id: 5
       name: age_group
       label: Age Group
-      hint: null
+      hint: Select the age range that includes you.
       type: select_one
       options:
       - 18-25
@@ -46,15 +46,15 @@ inputSchema:
       required: true
     - id: 6
       name: employment_status
-      label: -- Employment Status --
-      hint: null
+      label: Employment Status
+      hint: The next few questions are about your current work situation.
       type: note
       options: []
       required: false
     - id: 7
       name: current_employment
       label: Current Employment Status
-      hint: null
+      hint: Choose the option that best describes your current situation.
       type: select_one
       options:
       - Full-time employed
@@ -67,14 +67,14 @@ inputSchema:
     - id: 8
       name: employment_field
       label: Employment Field or Industry
-      hint: null
+      hint: Describe the industry or field you work in, for example finance, education, or manufacturing.
       type: text
       options: []
       required: false
     - id: 9
       name: job_type
       label: Type of Work
-      hint: null
+      hint: Choose the category that best describes your main type of work.
       type: select_one
       options:
       - Office/Desk work
@@ -86,15 +86,15 @@ inputSchema:
       required: false
     - id: 10
       name: illness_impact
-      label: -- Illness Impact on Employment --
-      hint: null
+      label: Illness Impact on Employment
+      hint: These questions ask how your condition affects your day-to-day working life.
       type: note
       options: []
       required: false
     - id: 11
       name: work_affected
-      label: How has chronic illness affected your work?
-      hint: null
+      label: How Has Chronic Illness Affected Your Work?
+      hint: Choose the answer that best reflects the overall effect on your work.
       type: select_one
       options:
       - Significantly affected
@@ -106,7 +106,7 @@ inputSchema:
     - id: 12
       name: impact_areas
       label: Specific Impact Areas
-      hint: Select all that apply
+      hint: Select all that apply. Choose every area where your condition affects your work.
       type: select_multiple
       options:
       - Absenteeism (missed days)
@@ -120,29 +120,29 @@ inputSchema:
       required: true
     - id: 13
       name: missed_workdays
-      label: Approximately how many workdays missed per month due to illness?
-      hint: null
+      label: Approximately How Many Workdays Missed per Month Due to Illness?
+      hint: Give a rough average. Enter 0 if you do not miss workdays.
       type: number
       options: []
       required: false
     - id: 14
       name: productivity_loss
       label: Estimated Productivity Loss at Work
-      hint: Percent
+      hint: Enter a rough percentage of your usual productivity that you lose to your condition, for example 30.
       type: number
       options: []
       required: false
     - id: 15
       name: workplace_accommodations
-      label: -- Workplace Accommodations --
-      hint: null
+      label: Workplace Accommodations
+      hint: These questions are about adjustments your employer provides to support you at work.
       type: note
       options: []
       required: false
     - id: 16
       name: accommodations_received
-      label: Are workplace accommodations provided?
-      hint: null
+      label: Are Workplace Accommodations Provided?
+      hint: Choose the option that best describes your experience requesting or receiving accommodations.
       type: select_one
       options:
       - Yes, adequate accommodations
@@ -154,7 +154,7 @@ inputSchema:
     - id: 17
       name: accommodation_types
       label: Types of Accommodations Provided
-      hint: Select all that apply
+      hint: Select all that apply. Leave blank if you receive none.
       type: select_multiple
       options:
       - Flexible work hours
@@ -169,7 +169,7 @@ inputSchema:
     - id: 18
       name: employer_support
       label: Employer Support and Attitude
-      hint: null
+      hint: Rate how supportive your employer has been about your condition.
       type: select_one
       options:
       - Very supportive
@@ -180,15 +180,15 @@ inputSchema:
       required: true
     - id: 19
       name: disclosure
-      label: -- Disclosure and Stigma --
-      hint: null
+      label: Disclosure and Stigma
+      hint: These questions ask whether you have told people at work about your condition and how that felt.
       type: note
       options: []
       required: false
     - id: 20
       name: disclosed_condition
-      label: Have you disclosed your condition at work?
-      hint: null
+      label: Have You Disclosed Your Condition at Work?
+      hint: Choose the option that best reflects what you have shared with colleagues and management.
       type: select_one
       options:
       - Yes, to management
@@ -199,8 +199,8 @@ inputSchema:
       required: true
     - id: 21
       name: stigma_concerns
-      label: Do you experience stigma or discrimination?
-      hint: null
+      label: Do You Experience Stigma or Discrimination at Work?
+      hint: Choose how often you experience stigma or discrimination related to your condition.
       type: select_one
       options:
       - Yes, frequently
@@ -210,15 +210,15 @@ inputSchema:
       required: true
     - id: 22
       name: career_impact
-      label: -- Career Impact --
-      hint: null
+      label: Career Impact
+      hint: These final questions look at the longer-term effect on your career and finances.
       type: note
       options: []
       required: false
     - id: 23
       name: career_affected
-      label: Has your career progression been affected?
-      hint: null
+      label: Has Your Career Progression Been Affected?
+      hint: Choose the option that best describes the effect on promotions, roles, or career growth.
       type: select_one
       options:
       - Significantly hindered
@@ -228,8 +228,8 @@ inputSchema:
       required: true
     - id: 24
       name: job_change_consideration
-      label: Are you considering changing or leaving your job?
-      hint: null
+      label: Are You Considering Changing or Leaving Your Job?
+      hint: Choose the option that best reflects your current plans.
       type: select_one
       options:
       - Yes, planning to leave soon
@@ -240,8 +240,8 @@ inputSchema:
       required: true
     - id: 25
       name: financial_impact
-      label: Has there been financial impact?
-      hint: null
+      label: Has There Been Financial Impact?
+      hint: Choose the option that best describes the financial effect of your condition.
       type: select_one
       options:
       - Significant income loss
@@ -252,15 +252,15 @@ inputSchema:
       required: false
     - id: 26
       name: support_needed
-      label: What support would help you continue working?
-      hint: null
+      label: What Support Would Help You Continue Working?
+      hint: Describe any accommodations, policies, or assistance that would help you stay in work.
       type: text
       options: []
       required: false
     - id: 27
       name: additional_comments
       label: Additional Comments or Suggestions
-      hint: null
+      hint: Share anything else about your experience that was not covered above.
       type: text
       options: []
       required: false

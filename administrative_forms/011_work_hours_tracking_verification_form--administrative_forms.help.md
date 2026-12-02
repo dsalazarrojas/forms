@@ -1,32 +1,34 @@
-# work_hours_tracking_verification_form - Help Guide
+# Work Hours Tracking Verification Form - Help Guide
+
 ## Purpose
-This form is used to track and verify work hours for employees, and is likely used for payroll or time-tracking purposes.
+This form lets employees submit their worked hours for a pay period and request manager verification. It is used by staff, supervisors, and payroll coordinators to confirm time records before processing. The form collects the employee and pay period, total and overtime hours, work location, manager contact, and an attestation of accuracy.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the relevant information into the designated fields.
-2. Select the correct options from the select fields.
-3. Ensure all required fields are filled out.
+1. Enter your name and email and the pay period start and end dates.
+2. Enter total hours worked and any overtime hours, plus work location if applicable.
+3. Enter your manager name and email for verification.
+4. Add any comments, set the submission date, choose your attestation, and submit.
 
 ## Field-by-Field Explanation
 
-* **User Input** (`user_input`, number, required: false): Enter the number of hours worked.
-* **Manager Confirmation** (`manager_confirmation`, select multiple, required: false): Select the employees that this form applies to (e.g. Employee 1, Employee 2, Employee 3).
-* **Date** (`date`, date, required: false): Enter the date the hours were worked.
-* **Time** (`time`, time, required: false): Enter the time the hours were worked.
-* **Notes** (`notes`, note, required: false): Enter any additional comments or notes about the hours worked.
-* **Email** (`email`, email, required: false): Enter your email address.
-* **Phone** (`phone`, text, required: false): Enter your phone number.
-* **Manager Signature** (`manager_signature`, number, required: false): This field is currently not clear in its purpose. It might be used for manager's approval or validation.
-* **Employee Signature** (`employee_signature`, number, required: false): Similar to the manager signature, this field is also not clear in its purpose.
-* **Date Signature** (`date_signature`, date, required: false): This field is likely used for date validation or approval.
-* **Time Signature** (`time_signature`, time, required: false): This field might be used for time validation or approval.
-* **Manager Note** (`manager_note`, note, required: false): Enter any additional comments or notes from the manager.
-* **Employee Note** (`employee_note`, note, required: false): Enter any additional comments or notes from the employee.
-* **Submit** (`submit`, select one, required: false): Select 'Yes' to submit the form for validation or approval, or 'No' to cancel or save draft.
+* **Employee Full Name** (employee_name, text, required): Name as listed in payroll or HR system.
+* **Employee Email** (employee_email, email, required): For confirmation and follow-up on corrections.
+* **Pay Period Start Date** (pay_period_start, date, required): First day of the period being verified.
+* **Pay Period End Date** (pay_period_end, date, required): Last day of the period being verified.
+* **Total Hours Worked** (total_hours, number, required): Total hours including regular and overtime in this period.
+* **Overtime Hours** (overtime_hours, number, optional): Overtime portion; enter 0 if none.
+* **Work Location or Department** (work_location, text, optional): Site or team for context.
+* **Manager Name** (manager_name, text, required): Supervisor who will verify the hours.
+* **Manager Email** (manager_email, email, required): Where the verification request is sent.
+* **Employee Comments** (employee_comments, text, optional): Notes about sick leave, holidays, or needed corrections.
+* **Submission Date** (verification_date, date, required): Date you submit this form.
+* **Employee Attestation** (employee_attestation, select_one, required): Confirm accuracy or flag that a correction is needed.
 
 ## Tips
-* Ensure all required fields are filled out.
-* Double-check your input for accuracy and completeness.
-* If you're unsure about a field's purpose, try to contact the form creator or refer to any provided guidance or instructions.
+
+* Double-check totals against your time clock or timesheet before submitting.
+* If you choose "I need to make a correction," explain what needs to change in the comments so payroll can follow up.
+
+## Before publishing
+
+This form collects a time record and an attestation; it does not by itself approve payroll or certify compliance with wage-and-hour law. Ensure the pay period, routing to the correct manager, and payroll cutoff timing match your actual HR workflow, and restrict access to submissions because they contain employment data. Have HR confirm the attestation wording and retention period before publishing, and avoid implying legal or audit certification — verification is internal and subject to manager review.

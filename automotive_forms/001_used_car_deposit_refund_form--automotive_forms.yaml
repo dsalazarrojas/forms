@@ -1,189 +1,147 @@
 inputSchema:
   type: object
   properties:
-    title: used_car_deposit_refund_form
+    title: Used Car Deposit Refund Request
     pages:
     - id: 1
-      name: used_car_deposit_refund_form
-      label: deposit_refund_request
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter the name exactly as it appears on the sales agreement.
       type: text
       options: []
       required: true
     - id: 2
-      name: used_car_deposit_refund_form
-      label: used_car_details
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: We will send the refund confirmation to this address.
+      type: email
       options: []
       required: true
     - id: 3
-      name: used_car_deposit_refund_form
-      label: reason_for_refund
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter the best number to reach the customer.
       type: text
       options: []
       required: true
     - id: 4
-      name: used_car_deposit_refund_form
-      label: amount_refunded
-      hint: null
-      type: number
+      name: customer_address
+      label: Mailing Address
+      hint: Street address for mailing a refund check if issued by mail.
+      type: text
       options: []
       required: true
     - id: 5
-      name: used_car_deposit_refund_form
-      label: amount_paid
-      hint: null
-      type: number
+      name: customer_city
+      label: City
+      hint: City of the mailing address.
+      type: text
       options: []
       required: true
     - id: 6
-      name: used_car_deposit_refund_form
-      label: customer_signature
-      hint: null
-      type: note
+      name: customer_state
+      label: State
+      hint: Two-letter state or province abbreviation.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: used_car_deposit_refund_form
-      label: customer_name
-      hint: null
+      name: customer_zip
+      label: ZIP Code
+      hint: Postal code for the mailing address.
       type: text
       options: []
       required: true
     - id: 8
-      name: used_car_deposit_refund_form
-      label: customer_address
-      hint: null
-      type: text
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Year of the vehicle that was the subject of the deposit.
+      type: number
       options: []
       required: true
     - id: 9
-      name: used_car_deposit_refund_form
-      label: customer_city
-      hint: null
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Manufacturer of the vehicle, such as Toyota or Ford.
       type: text
       options: []
       required: true
     - id: 10
-      name: used_car_deposit_refund_form
-      label: customer_state
-      hint: null
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Model of the vehicle, such as Camry or F-150.
       type: text
       options: []
       required: true
     - id: 11
-      name: used_car_deposit_refund_form
-      label: customer_postal_code
-      hint: null
+      name: vehicle_vin
+      label: VIN
+      hint: 17-character vehicle identification number.
       type: text
       options: []
       required: true
     - id: 12
-      name: used_car_deposit_refund_form
-      label: dealership_signature
-      hint: null
-      type: note
+      name: deposit_amount
+      label: Deposit Amount Paid
+      hint: Total amount the customer paid toward the deposit.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 13
-      name: used_car_deposit_refund_form
-      label: dealership_name
-      hint: null
-      type: text
+      name: refund_amount
+      label: Refund Amount
+      hint: Amount being refunded to the customer.
+      type: number
       options: []
       required: true
     - id: 14
-      name: used_car_deposit_refund_form
-      label: dealership_address
-      hint: null
-      type: text
-      options: []
+      name: refund_reason
+      label: Reason for Refund
+      hint: Choose the reason the deposit is being returned.
+      type: select_one
+      options:
+      - Sale did not complete
+      - Vehicle returned to stock
+      - Financing fell through
+      - Customer cancellation
+      - Other
       required: true
     - id: 15
-      name: used_car_deposit_refund_form
-      label: dealership_city
-      hint: null
-      type: text
-      options: []
+      name: refund_method
+      label: Refund Method
+      hint: How the refund will be issued.
+      type: select_one
+      options:
+      - Original payment method
+      - Company check
+      - Credit card refund
+      - Other
       required: true
     - id: 16
-      name: used_car_deposit_refund_form
-      label: dealership_state
-      hint: null
-      type: text
+      name: refund_date
+      label: Refund Date
+      hint: Date the refund is issued.
+      type: date
       options: []
       required: true
     - id: 17
-      name: used_car_deposit_refund_form
-      label: dealership_postal_code
-      hint: null
+      name: customer_signature
+      label: Customer Authorization
+      hint: Type the customer's full name to confirm they authorize this refund.
       type: text
       options: []
       required: true
     - id: 18
-      name: used_car_deposit_refund_form
-      label: dealer_name
-      hint: null
+      name: dealer_name
+      label: Dealer Name
+      hint: Name of the dealership employee processing the refund.
       type: text
       options: []
       required: true
     - id: 19
-      name: used_car_deposit_refund_form
-      label: contact_method
-      hint: null
-      type: select_one
-      options:
-      - phone
-      - email
-      - in person
-      required: true
-    - id: 20
-      name: used_car_deposit_refund_form
-      label: contact_method_preference
-      hint: null
-      type: select_one
-      options:
-      - phone
-      - email
-      - in person
-      required: true
-    - id: 21
-      name: used_car_deposit_refund_form
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 22
-      name: used_car_deposit_refund_form
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: used_car_deposit_refund_form
-      label: used_car_deposit_refund_form_notes
-      hint: null
+      name: dealer_notes
+      label: Dealer Notes
+      hint: Any internal notes about how or why the refund was processed.
       type: note
       options: []
       required: false
-    - id: 24
-      name: used_car_deposit_refund_form
-      label: dealer_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: used_car_deposit_refund_form
-      label: form_completed
-      hint: null
-      type: select_multiple
-      options:
-      - dealer
-      - customer
-      - both
-      required: true

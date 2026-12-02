@@ -1,164 +1,173 @@
 inputSchema:
   type: object
   properties:
-    title: icu_skills_assessment
+    title: ICU Skills Self-Assessment for Critical Care Staff
     pages:
     - id: 1
-      name: icu_skills_assessment_1
-      label: Basic Life Support
-      hint: null
+      name: respondent_name
+      label: Your Full Name
+      hint: Enter your name as it appears on your staff record
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: role
+      label: Your Role
+      hint: Select the role that best describes your current position
       type: select_one
       options:
-      - CPR
-      - Intubation
-      - Ventilation
-      - Others
-      required: false
-    - id: 2
-      name: icu_skills_assessment_2
-      label: Airway Management
-      hint: null
-      type: select_multiple
-      options:
-      - Intubation
-      - Ventilation
-      - Oxygenation
-      required: false
+      - Registered Nurse
+      - Critical Care Nurse Practitioner
+      - Resident / Fellow
+      - Attending Physician
+      - Respiratory Therapist
+      - Other
+      required: true
     - id: 3
-      name: icu_skills_assessment_3
-      label: Medical Complications Identification
-      hint: null
-      type: select_multiple
+      name: years_icu_experience
+      label: Years of ICU Experience
+      hint: Select the range that matches your total ICU experience
+      type: select_one
       options:
-      - Hypertension
-      - Hypoglycemia
-      - Hypoxemia
-      - others
-      required: false
+      - Less than 1 year
+      - 1-3 years
+      - 4-7 years
+      - 8-15 years
+      - More than 15 years
+      required: true
     - id: 4
-      name: icu_skills_assessment_4
-      label: Cardiac Care
-      hint: null
-      type: select_multiple
+      name: bls_proficiency
+      label: Basic Life Support Proficiency
+      hint: Rate your confidence performing CPR and basic resuscitation independently
+      type: select_one
       options:
-      - Monitoring
-      - Interventions
-      - Medecine
-      required: false
+      - Needs direct supervision
+      - Competent with backup available
+      - Independent and confident
+      - Able to teach others
+      required: true
     - id: 5
-      name: icu_skills_assessment_5
-      label: Respiratory Care
-      hint: null
+      name: airway_skills
+      label: Airway Management Skills
+      hint: Select all airway skills you can perform without direct supervision
       type: select_multiple
       options:
-      - Ventilation
-      - Oxygenation
-      - Pneumonia
+      - Bag-valve-mask ventilation
+      - Endotracheal intubation assistance
+      - Suctioning (oral / endotracheal)
+      - Non-invasive ventilation management
+      - Tracheostomy care
       required: false
     - id: 6
-      name: icu_skills_assessment_6
-      label: Neurological Care
-      hint: null
+      name: cardiac_care_skills
+      label: Cardiac Care Skills
+      hint: Select all cardiac care tasks you are competent to perform
+      type: select_multiple
+      options:
+      - Continuous cardiac monitoring and interpretation
+      - Vasoactive medication titration
+      - Defibrillation / cardioversion assistance
+      - Post-cardiac arrest care
+      required: false
+    - id: 7
+      name: respiratory_care_skills
+      label: Respiratory Care Skills
+      hint: Select all respiratory care tasks you are competent to perform
+      type: select_multiple
+      options:
+      - Mechanical ventilator setup and monitoring
+      - Arterial blood gas interpretation
+      - Chest physiotherapy coordination
+      - Weaning readiness assessment
+      required: false
+    - id: 8
+      name: neurological_care_skills
+      label: Neurological Care Skills
+      hint: Select all neurological monitoring skills you can perform
+      type: select_multiple
+      options:
+      - Glasgow Coma Scale assessment
+      - Intracranial pressure monitoring
+      - Sedation and delirium scoring (RASS / CAM-ICU)
+      - Seizure recognition and response
+      required: false
+    - id: 9
+      name: medication_management
+      label: Medication Management
+      hint: Select all medication tasks you perform independently in the ICU
+      type: select_multiple
+      options:
+      - Safe administration of high-risk infusions
+      - Dose titration per protocol
+      - Adverse reaction recognition and reporting
+      - Medication reconciliation on admission
+      required: false
+    - id: 10
+      name: patient_safety_practices
+      label: Patient Safety Practices
+      hint: Select all safety practices you routinely apply
+      type: select_multiple
+      options:
+      - Fall and pressure injury prevention bundle
+      - Central line infection prevention bundle
+      - Ventilator-associated event prevention
+      - Medication error prevention and reporting
+      required: false
+    - id: 11
+      name: pain_sedation_management
+      label: Pain and Sedation Management
+      hint: Select the approaches you use to assess and manage pain and sedation
+      type: select_multiple
+      options:
+      - Validated pain scale assessment
+      - Sedation protocol management
+      - Non-pharmacologic comfort measures
+      - Daily sedation interruption coordination
+      required: false
+    - id: 12
+      name: communication_teamwork
+      label: Communication and Teamwork
+      hint: Rate your confidence with structured handover and interdisciplinary rounds
+      type: select_one
+      options:
+      - Needs improvement
+      - Adequate
+      - Strong
+      - Role model for others
+      required: true
+    - id: 13
+      name: prioritization_skills
+      label: Prioritization and Clinical Decision Making
+      hint: Rate your ability to triage and sequence care for multiple critically ill patients
+      type: select_one
+      options:
+      - Needs direct supervision
+      - Competent with consultation
+      - Independent
+      - Able to lead and teach
+      required: true
+    - id: 14
+      name: error_recognition
+      label: Error Identification and Management
+      hint: Select all that describe how you handle near-misses and errors
+      type: select_multiple
+      options:
+      - Recognize and report near-misses promptly
+      - Participate in root-cause analysis
+      - Implement corrective actions
+      - Share learning with the team
+      required: false
+    - id: 15
+      name: development_goals
+      label: Priority Development Goals
+      hint: Briefly describe the top 1-2 ICU skills you want to strengthen in the next 6 months
       type: text
       options: []
       required: false
-    - id: 7
-      name: icu_skills_assessment_7
-      label: Cardiovascular Care
-      hint: null
-      type: select_multiple
-      options:
-      - Monitoring
-      - Interventions
-      - Medecine
-      required: false
-    - id: 8
-      name: icu_skills_assessment_8
-      label: Trauma Care
-      hint: null
-      type: select_multiple
-      options:
-      - Triage
-      - Resuscitation
-      - Surgery
-      required: false
-    - id: 9
-      name: icu_skills_assessment_9
-      label: General Principles of Care
-      hint: null
-      type: select_multiple
-      options:
-      - Communication
-      - Teamwork
-      - Decision Making
-      required: false
-    - id: 10
-      name: icu_skills_assessment_10
-      label: Prioritization and Management of Care
-      hint: null
-      type: select_multiple
-      options:
-      - Assess
-      - Plan
-      - Intervention
-      required: false
-    - id: 11
-      name: icu_skills_assessment_11
-      label: Airway Care
-      hint: null
-      type: select_multiple
-      options:
-      - Intubation
-      - Ventilation
-      - Oxygenation
-      required: false
-    - id: 12
-      name: icu_skills_assessment_12
-      label: Medication Management
-      hint: null
-      type: select_multiple
-      options:
-      - Administer
-      - Monitor
-      - Titrate
-      required: false
-    - id: 13
-      name: icu_skills_assessment_13
-      label: Patient Safety
-      hint: null
-      type: select_multiple
-      options:
-      - Fall Prevention
-      - Ventilation
-      - Oxygenation
-      required: false
-    - id: 14
-      name: icu_skills_assessment_14
-      label: Pain Management
-      hint: null
-      type: select_multiple
-      options:
-      - Administer
-      - Titrate
-      - Monitor
-      required: false
-    - id: 15
-      name: icu_skills_assessment_15
-      label: Sedation
-      hint: null
-      type: select_multiple
-      options:
-      - Administer
-      - Monitor
-      - Titrate
-      required: false
     - id: 16
-      name: icu_skills_assessment_16
-      label: Error Identification and Management
-      hint: null
-      type: select_multiple
-      options:
-      - Recognize
-      - Report
-      - Correct
-      required: false
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date you completed this self-assessment
+      type: date
+      options: []
+      required: true

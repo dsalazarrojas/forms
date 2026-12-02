@@ -1,24 +1,30 @@
-# document_archiving_checklist - Help Guide
+# Document Archiving Checklist
+
 ## Purpose
-This form is used to record and verify the archiving of documents according to company standards.
+This checklist is for staff who archive business documents — such as contracts, financial records, or HR files — and need a consistent record of what was archived, where it is stored, and how long it must be kept. It is used at the point of archiving to capture document identity, storage location and media, retention period, access restrictions, and current status.
 
 ## How To Complete This Form
-1. Select the type of document(s) you are archiving (e.g., document-type).
-2. Enter the date the document was archived (date_archived).
-3. Choose the storage location of the archived document (storage_location).
-4. Indicate the period of time the document is to be retained (retention_period) and select the unit of time (retention_period_unit).
-5. Specify any access restrictions on the document (access_restrictions) and provide a clear description if selecting 'Other' (access_restrictions_other).
-6. Identify the status of the document (document_status).
-7. Confirm the start date of the retention period (retention_start_date).
+Identify the document by title and type before entering dates and storage details. Choose the storage location and media that match where the copy actually resides. Enter the retention period as a number plus its unit (days, months, or years) and set the retention start date carefully — that date drives future destruction reviews. Set access restrictions honestly and list authorized people or roles if access is restricted.
 
 ## Field-by-Field Explanation
-* **Document Type** (`Document Type`, Select Multiple, Required): Choose the type of document you are archiving (e.g., document-type, Other).
-* **Date Archived** (`Date Archived`, Date, Required): Enter the date the document was archived.
-* **Storage Location** (`Storage Location`, Select One, Required): Select the location where the document is stored.
-* **Retention Period** (`Retention Period`, Number, Required): Specify the number of days, months, or years the document is to be retained.
-* **Access Restrictions** (`Access Restrictions`, Select One, Required): Choose the access restrictions applicable to the document (e.g., access-restrictions, Other).
-* **Storage Media** (`Storage Media`, Select Multiple, Optional): If necessary, choose the type of storage media used for the document (e.g., storage-media, Other). 
-* **Document Status** (`Document Status`, Select One, Required): Identify the current status of the document.
-* **Retention Period Unit** (`Retention Period Unit`, Select One, Required): Choose the unit of time for the retention period (e.g., days, months, years).
-* **Retention Start Date** (`Retention Start Date`, Date, Required): Enter the start date of the retention period.
-* **Other Access Restriction** (`Other Access Restriction`, Note, Required): Provide a clear description of any other access restrictions applicable to the document (if not selecting 'access-restrictions').
+
+- **Document Title**: Exact title or file name so the record can be found later without opening the archive.
+- **Document Type**: Category such as Contract, Financial Record, HR Record, Project File, or Correspondence.
+- **Date Archived**: Date the document was placed in the archive.
+- **Archived By**: Person who performed the archiving.
+- **Storage Location**: Where the copy lives (filing room, off-site, company drive/share, cloud archive, or Other).
+- **Storage Media**: Format(s) stored — check all that apply.
+- **Retention Period / Retention Period Unit**: How long to keep it, as a number plus its unit. Example: 7 + Years.
+- **Retention Start Date**: Date the retention clock starts (often creation, signing, or archiving date per policy).
+- **Access Restrictions**: Who may access it, from open to confidential.
+- **Access Restriction Details**: If restricted, name the authorized roles or individuals; otherwise write "None".
+- **Document Status**: Whether the record is Active, Archived, Superseded, or Pending Destruction Review.
+
+## Before publishing
+
+Align the retention periods and start-date rules with your organization's records-retention schedule and any legal, tax, or regulatory requirements that apply to each document type — this checklist is a tracking tool and does not itself satisfy a retention obligation. Remove or add document types and storage locations to match your environment. Restrict access to completed checklists that reference confidential records, and define who approves destruction when a retention period expires.
+
+## Tips
+
+- Use one submission per document or per clearly defined batch; do not bundle unrelated document types with different retention rules into one entry.
+- Review "Pending Destruction Review" items on a regular schedule rather than on an ad hoc basis.

@@ -1,46 +1,35 @@
-# IPTV Playlist Management Form - Help Guide
+# IPTV Playlist Update Request Form - Help Guide
+
 ## Purpose
-This form is used to create and manage IPTV playlists for customers.
+
+This form lets customers, resellers, and support staff request changes to an IPTV channel playlist — such as adding or removing channels, reordering a lineup, or correcting a channel list. It captures who is requesting the change, which playlist is affected, and exactly what should change, so the playlist team can process the update without needing follow-up emails.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the "IPTV" option for the playlist type, as this form is specifically for IPTV playlists.
-2. Choose the appropriate permission level for the update, either "Admin," "Reseller," or "Support."
-3. Fill out the customer information section, including the customer's name, email, phone number, country, state, and zip code.
-4. Attach any relevant documents or files to the request by using the "IPTV Playlist Request Attachment" fields.
-5. Provide any additional comments or notes in the "IPTV Playlist Request Comments" field.
+1. Summarize the request and enter the date you are submitting it.
+2. Provide the account holder's name, email, and phone so the team can verify the account and contact you.
+3. Select the playlist type and describe the specific channel changes — list channels to add, remove, or move.
+4. Explain the reason for the change, choose your role, add the service country if relevant, and include any notes or a link to a playlist file hosted elsewhere.
 
 ## Field-by-Field Explanation
 
-* **IPTV Playlist Request** (`1`, text, required): Enter a brief description of the IPTV playlist request.
-* **Request Date** (`2`, date, optional): Enter the date of the request.
-* **Request Time** (`3`, time, optional): Enter the time of the request.
-* **Customer Name** (`4`, text, optional): Enter the customer's name.
-* **Customer Email** (`5`, email, optional): Enter the customer's email address.
-* **Customer Phone** (`6`, text, optional): Enter the customer's phone number.
-* **Playlist Type** (`7`, select_multiple, required): Select the type of playlist being requested, which should be "IPTV."
-* **Channel List** (`8`, text, optional): Enter any additional channel information.
-* **Update Reason** (`9`, text, optional): Enter a reason for the update request.
-* **Update Permission** (`10`, select_one, required): Select the permission level for the update, which should be either "Admin," "Reseller," or "Support."
-* **Ongoing Maintenance** (`11`, text, optional): Enter any ongoing maintenance details.
-* **Notes** (`12`, text, optional): Enter any additional notes or comments.
-* **IPTV Playlist Request Details** (`13`, text, optional): Enter any additional details about the request.
-* **IPTV Playlist Request Notes** (`14`, text, optional): Enter any additional notes about the request.
-* **IPTV Playlist Request Comments** (`15`, text, optional): Enter any additional comments about the request.
-* **Customer IP** (`16`, text, optional): Enter the customer's IP address.
-* **Customer Country** (`17`, select_one, required): Select the customer's country.
-* **Customer State** (`18`, text, optional): Enter the customer's state.
-* **Customer Zip** (`19`, text, optional): Enter the customer's zip code.
-* **IPTV Playlist Request Attachment** (`20`, text, optional): Attach any relevant documents or files to the request.
-* **IPTV Playlist Request Attachment 2** (`21`, text, optional): Attach any additional documents or files.
-* **IPTV Playlist Request Attachment 3** (`22`, text, optional): Attach any further documents or files.
-* **IPTV Playlist Request Attachment 4** (`23`, text, optional): Attach any additional documents or files.
-* **IPTV Playlist Request Attachment 5** (`24`, text, optional): Attach any further documents or files.
-* **IPTV Playlist Request Attachment 6** (`25`, text, optional): Attach any additional documents or files.
+* **Request Summary**: A short title for tracking, e.g., "Add sports package for Building A."
+* **Request Date**: When you submit this request.
+* **Customer Name**: Account holder's full name.
+* **Customer Email**: Email on file for the IPTV account — used to verify ownership.
+* **Customer Phone**: Backup contact for questions about the request.
+* **Playlist Type**: The format this change applies to (IPTV, SD, HD, or 4K).
+* **Channel Changes Requested**: The exact adds, removes, or reordering — be specific so the team does not have to guess.
+* **Reason for Update**: Why the change is needed — new subscription, missing channel, lineup error, etc.
+* **Requested By Role**: Whether you are the customer, a reseller, support staff, or an administrator.
+* **Customer Country**: Where the service is used; helps route region-specific channel requests.
+* **Additional Notes**: Anything else the playlist team should know (effective date, temporary vs. permanent change).
+* **Supporting File Link**: URL to a playlist file or channel list if you are hosting it elsewhere. This form does not upload files directly.
 
-## Tips
-* Double-check the customer's contact information to ensure accuracy.
-* Attach any relevant attachments to provide a clear and detailed request.
-* Use the "Notes" field for any additional comments or questions.
-* Review the request carefully before submission to ensure completeness and accuracy.
+## Before Publishing
+
+* **Verify account ownership before making changes.** Require the team to confirm the requester's identity and account before editing any playlist. Do not process channel changes from this form alone without an ownership check.
+* **This form does not directly edit playlists.** It is a request that staff review and apply manually. State the expected turnaround time and how the requester will be notified when the update is live.
+* **Clarify supported content.** Tell requesters which playlist types and regions you support and that you can only provide legally licensed channels. Do not imply the form can authorize unlicensed or region-restricted content.
+* **Explain how files are handled.** This form collects a link, not a file upload. Tell users where to host playlist files (shared drive, secure link) and how long links remain valid. If you later add direct file uploads, update this guidance.
+* **Protect customer data.** Email, phone, and location are sensitive — restrict response access to playlist and support staff, and do not reuse this data for marketing.

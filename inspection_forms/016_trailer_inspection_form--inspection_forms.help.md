@@ -1,69 +1,45 @@
 # Trailer Inspection Form - Help Guide
+
 ## Purpose
-This form is designed to gather information about the trailer's condition and other relevant details during an inspection. The form helps to identify any issues or defects with the trailer and provides a way to document the results of the inspection.
+Drivers, mechanics, and fleet staff use this form to record a pre-trip or periodic trailer inspection before the trailer goes back on the road. It captures who inspected the trailer, its identification and type, and a fixed checklist of safety items (tires, lights, brakes, coupling, frame, and cargo securement) so problems are caught before they cause an incident. The form also records defects, corrective actions, and the inspector's overall pass/fail determination.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Go to the first page of the form, which starts with questions about the trailer's condition and checklist items.
-2. For each question, select 'Yes' or 'No' based on the trailer's condition.
-3. Fill in any additional details as required.
-4. Move on to the next question or page by selecting the next button.
-5. Finally, review and submit the form.
+1. Enter your name and the trailer's number and type.
+2. Record the date (and time) of the inspection.
+3. Work through the checklist items. For each, mark "Yes" if the item is in good condition, "No" if there is a problem, or "Not applicable" if the trailer does not have that feature.
+4. Select the overall condition result and describe any defects or corrective actions.
+5. Type your signature to confirm the record, flag whether follow-up is required, then submit.
 
 ## Field-by-Field Explanation
-### Trailer Checklist 1
-* **Trailer Checklist 1** (`checklist_1`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
+* **Inspector Name**: The person performing the inspection. Required.
+* **Company or Fleet**: The company or fleet the trailer belongs to. Optional.
+* **Trailer Number**: The trailer's ID or license number, e.g. TR-102. Required.
+* **Trailer Type**: Enclosed cargo, Flatbed, Refrigerated, Utility, Gooseneck, or Other. Required.
+* **Inspection Date**: The date of the inspection. Required.
+* **Inspection Time**: The time the inspection was performed. Optional.
+* **Odometer or Mileage**: Current mileage if applicable. Optional.
+* **Tires and Wheels**: Tread, pressure, and lug nuts in good condition. Required.
+* **Lights and Signals**: Brake, tail, turn, and marker lights working when connected. Required.
+* **Brakes**: Brakes engage and release properly, including the breakaway system if fitted. Required.
+* **Coupling and Hitch**: Coupler secured, safety chains attached, breakaway cable connected. Required.
+* **Frame and Body**: No cracks, corrosion, or structural damage. Required.
+* **Doors and Latches**: Doors open and close freely and latch securely. Required.
+* **Suspension**: Springs, axles, and mounting points show no obvious damage. Required.
+* **Floor and Walls**: No rot, holes, or damage that could shift cargo. Required.
+* **Interior and Cargo Securement**: Load is secure and tie-downs are in place. Required.
+* **Spare Tire and Tools**: Spare inflated; jack and tools present. Required.
+* **Safety Equipment**: Fire extinguisher, reflective triangles, wheel chocks present. Required.
+* **Overall Condition**: Pass, Pass with minor issues, or Fail. Required.
+* **Defects or Issues Found**: Describe any defects; leave blank if none. Optional.
+* **Corrective Actions Taken**: What was repaired before use. Optional.
+* **Inspector Signature**: Full name confirming the record is accurate. Required.
+* **Follow-Up Required**: Whether a re-inspection or repair follow-up is needed. Required.
+* **Contact Email**: Where a copy of the record should be sent. Optional.
+* **Additional Notes**: Anything else relevant. Optional.
 
-### Trailer Checklist 2
-* **Trailer Checklist 2** (`checklist_2`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### Trailer Checklist 3
-* **Trailer Checklist 3** (`checklist_3`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### Trailer Type
-* **Trailer Type** (`trailer_type`, `text`, required: false): Enter the type of trailer being inspected.
-
-### Checklist 4
-* **Checklist 4** (`checklist_4`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### Checklist 5
-* **Checklist 5** (`checklist_5`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### Checklist 6
-* **Checklist 6** (`checklist_6`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### Checklist 7
-* **Checklist 7** (`checklist_7`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### Trailer Number
-* **Trailer Number** (`trailer_number`, `number`, required: false): Enter the trailer's number (if applicable).
-
-### Checklist 8
-* **Checklist 8** (`checklist_8`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### Checklist 9
-* **Checklist 9** (`checklist_9`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### Checklist 10
-* **Checklist 10** (`checklist_10`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### First Page Note
-* **First Page Note** (`first_page_note`, `note`, required: false): Enter any additional comments or notes about the trailer.
-
-### Date
-* **Date** (`first_page_date`, `date`, required: false): Enter the date of the inspection.
-
-### Time
-* **Time** (`first_page_time`, `time`, required: false): Enter the time of the inspection.
-
-### Checklist 11
-* **Checklist 11** (`checklist_11`, `select_multiple`, required: false): Select 'Yes' if the trailer's condition includes this item.
-
-### Email
-* **Email** (`first_page_email`, `email`, required: false): Enter the contact email for further communication.
-
-### Phone
-* **Phone** (`first_page_phone`, `text`, required: false): Enter the contact phone number for further communication.
-
-Please note that this form is not exhaustive and additional fields might be added as per the trailer inspection process.
+## Before Publishing
+- **This form is not a regulatory inspection.** It documents a company-level pre-trip check and is not a substitute for required DOT/FMCSA (or your local jurisdiction's) inspections, annual certifications, or brake/lighting certification. Do not present a "Pass" here as compliance with any regulation, and state that commercial use may require a certified inspector.
+- **"Not applicable" matters.** Several checklist items (brakes, coupling, spare tire) may not apply to every trailer, so keep the third option rather than forcing Yes/No on trailers that lack the feature.
+- **Defects must be actionable.** Tie the "Fail" or "Pass with minor issues" results to a real workflow: who reads the Defects/Corrective Actions fields, and who blocks dispatch until repairs are confirmed.
+- **Keep the record.** Inspection records can support incident investigations and maintenance history; state how long records are retained and who can access them.
+- **Signature is a confirmation, not a certification.** The typed signature confirms the record's accuracy; it does not make the inspector a licensed or certified examiner. Ensure the person filling it out is authorized to inspect the trailer.

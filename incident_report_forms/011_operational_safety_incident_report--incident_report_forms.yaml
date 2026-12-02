@@ -12,117 +12,136 @@
 inputSchema:
   type: object
   properties:
-    title: operational_safety_incident_report
+    title: Operational Safety Incident Report
     pages:
     - id: 1
-      name: employee_involved
-      label: Employee Involved
-      hint: null
+      name: reporter_name
+      label: Reporter name
+      hint: Your full name — the person completing this report.
       type: text
       options: []
       required: true
     - id: 2
-      name: incident_date
-      label: Incident Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: incident_time
-      label: Incident Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: location
-      label: Location
-      hint: null
+      name: reporter_role
+      label: Reporter role
+      hint: Your job title or role in relation to the incident, for example Shift Supervisor.
       type: text
       options: []
       required: true
+    - id: 3
+      name: incident_date
+      label: Incident date
+      hint: The date the incident occurred, in YYYY-MM-DD format.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: incident_time
+      label: Incident time
+      hint: The time the incident occurred, in HH:MM format. If the exact time is not known, give your best estimate.
+      type: time
+      options: []
+      required: false
     - id: 5
-      name: incident_description
-      label: Incident Description
-      hint: null
+      name: location
+      label: Location
+      hint: Where the incident happened, for example the exact building, floor, area, or equipment.
       type: text
       options: []
       required: true
     - id: 6
-      name: injury_description
-      label: Injury Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: incident_type
+      label: Incident type
+      hint: Select the category that best fits what happened.
+      type: select_one
+      options:
+      - Slip, trip, or fall
+      - Equipment or machinery failure
+      - Electrical hazard
+      - Chemical exposure or spill
+      - Fire or explosion
+      - Vehicle or forklift incident
+      - Manual handling injury
+      - Violence or aggression
+      - Near miss
+      - Other
+      required: true
     - id: 7
-      name: witness_statement
-      label: Witness Statement
-      hint: null
-      type: text
-      options: []
+      name: severity
+      label: Severity
+      hint: Select the most serious outcome of the incident.
+      type: select_one
+      options:
+      - Near miss — no one hurt
+      - First aid only
+      - Medical treatment required
+      - Lost-time injury
+      - Property damage only
+      - Other
       required: true
     - id: 8
-      name: investigation
-      label: Investigation
-      hint: null
+      name: employee_involved
+      label: Employees involved
+      hint: Names of the employees directly involved, if known.
       type: text
       options: []
       required: true
     - id: 9
-      name: incident_cause
-      label: Incident Cause
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: root_cause
-      label: Root Cause
-      hint: null
+      name: incident_description
+      label: Incident description
+      hint: Describe what happened step by step — what you saw, heard, or experienced. Avoid assigning blame; state the facts.
       type: text
       options: []
       required: true
+    - id: 10
+      name: injury_description
+      label: Injury description
+      hint: If anyone was injured, describe the injury and the first aid or medical care provided. Leave blank if there were no injuries.
+      type: text
+      options: []
+      required: false
     - id: 11
-      name: action_taken
-      label: Action Taken
-      hint: null
+      name: immediate_action_taken
+      label: Immediate action taken
+      hint: What was done right away — shutting down equipment, evacuating the area, containing a spill, calling for medical help.
       type: text
       options: []
       required: true
     - id: 12
-      name: lesson_learned
-      label: Lesson Learned
-      hint: null
+      name: witness_details
+      label: Witness details
+      hint: Names and contact information of any witnesses, if applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: safety_measures
-      label: Safety Measures
-      hint: null
+      name: assigned_responder
+      label: Assigned investigator
+      hint: The safety representative or manager assigned to investigate this incident, if known at the time of reporting.
       type: text
       options: []
       required: false
     - id: 14
-      name: incident_report
-      label: Incident Report
-      hint: null
+      name: investigation_findings
+      label: Investigation findings
+      hint: To be completed by the investigator — suspected or root cause and what the investigation found.
       type: text
       options: []
       required: false
     - id: 15
-      name: assigned_responder
-      label: Assigned Responder
-      hint: null
+      name: corrective_actions
+      label: Corrective actions
+      hint: To be completed by the investigator — actions or lessons learned to prevent a similar incident.
       type: text
       options: []
       required: false
     - id: 16
-      name: incident_cause
-      label: Incident Cause
-      hint: null
-      type: text
-      options: []
+      name: report_status
+      label: Report status
+      hint: Current status of the incident report as it moves through the review process.
+      type: select_one
+      options:
+      - Open
+      - Under investigation
+      - Closed
       required: false

@@ -1,82 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: cross_border_transaction_approval_request_form
+    title: Cross-Border Transaction Approval Request
     pages:
     - id: 1
       name: transaction_date
       label: Transaction Date
-      hint: null
+      hint: Select the date the transaction was initiated or is scheduled
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: transaction_amount
       label: Transaction Amount
-      hint: null
+      hint: Enter the total transaction amount in the original currency
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: transaction_amount_currency
-      label: Transaction Amount Currency
-      hint: null
+      label: Transaction Currency
+      hint: Enter the three-letter currency code (e.g. USD, EUR, JPY)
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: transaction_description
-      label: Transaction Description
-      hint: null
-      type: text
+      label: Transaction Purpose and Details
+      hint: Describe the purpose, counterparties, and nature of the transaction
+      type: note
       options: []
-      required: false
+      required: true
     - id: 5
       name: approval_date
-      label: Approval Date
-      hint: null
+      label: Requested Approval Date
+      hint: Select the date by which approval is needed
       type: date
       options: []
       required: false
     - id: 6
       name: approval_amount
-      label: Approval Amount
-      hint: null
+      label: Amount Requiring Approval
+      hint: Enter the amount that requires explicit authorization, if different from
+        the full amount
       type: number
       options: []
       required: false
     - id: 7
       name: approval_amount_currency
       label: Approval Amount Currency
-      hint: null
+      hint: Enter the currency code for the approval amount, if different
       type: text
       options: []
       required: false
     - id: 8
       name: approval_description
-      label: Approval Description
-      hint: null
-      type: text
+      label: Approval Justification
+      hint: Explain why this transaction requires cross-border approval and any risk
+        considerations
+      type: note
       options: []
       required: false
     - id: 9
       name: requester_name
-      label: Requester Name
-      hint: null
+      label: Requester Full Name
+      hint: Enter the full name of the person submitting this request
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: requester_email
       label: Requester Email
-      hint: null
+      hint: Enter the email where the approval decision should be sent
       type: email
       options: []
-      required: false
+      required: true
     - id: 11
       name: requester_phone
       label: Requester Phone
-      hint: null
+      hint: Enter a phone number for urgent follow-up on this request
       type: text
       options: []
       required: false

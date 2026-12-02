@@ -4,165 +4,104 @@ inputSchema:
     title: Login Audit Checklist Form
     pages:
     - id: 1
-      name: it_forms_login_controls
-      label: it_forms_login_controls
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: login_controls_checked
-      label: login_controls_checked
-      hint: null
-      type: number
+      name: auditor_name
+      label: Auditor Name
+      hint: Enter your full name as the person conducting the audit.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: audit_date
+      label: Audit Date
+      hint: Select the date this audit is being performed.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: follow_up_actions
-      label: follow_up_actions
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: system_name
+      label: System or Application Audited
+      hint: Enter the name of the system, application, or environment being reviewed.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: login_controls_documented
-      label: login_controls_documented
-      hint: null
-      type: number
+      name: department
+      label: Department or Team
+      hint: Enter the department or team responsible for the system.
+      type: text
       options: []
       required: false
     - id: 5
-      name: login_controls_verified
-      label: login_controls_verified
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: login_controls_relevant
-      label: login_controls_relevant
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: login_controls_reviewed
-      label: login_controls_reviewed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: login_controls_findings
-      label: login_controls_findings
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: login_controls_status
-      label: login_controls_status
-      hint: null
+      name: mfa_enabled
+      label: Is multi-factor authentication enabled for all users?
+      hint: Select Yes if MFA is enforced for the audited system.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 6
+      name: password_policy_reviewed
+      label: Has the password policy been reviewed for strength requirements?
+      hint: Select whether length, complexity, and expiration requirements were checked.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Needs follow-up
+      required: true
+    - id: 7
+      name: failed_login_monitoring
+      label: Is failed-login monitoring and lockout in place?
+      hint: Select whether failed attempts are logged and trigger lockout or alerts.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partially configured
+      required: true
+    - id: 8
+      name: inactive_account_handling
+      label: Are inactive accounts disabled or removed?
+      hint: Select whether stale or terminated-user accounts are handled promptly.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Needs review
+      required: true
+    - id: 9
+      name: log_review_status
+      label: Have login logs been reviewed for anomalies?
+      hint: Select whether authentication logs were reviewed for unusual activity.
+      type: select_one
+      options:
+      - 'Yes, no anomalies found'
+      - 'Yes, anomalies found'
+      - Not yet reviewed
+      required: true
     - id: 10
-      name: login_controls_comments
-      label: login_controls_comments
-      hint: null
+      name: findings_summary
+      label: Summary of Findings
+      hint: Summarize any gaps, risks, or non-compliant items identified.
       type: text
       options: []
       required: false
     - id: 11
-      name: login_controls_last_updated
-      label: login_controls_last_updated
-      hint: null
-      type: date
+      name: follow_up_actions
+      label: Required Follow-Up Actions
+      hint: List corrective actions, owners, and target dates.
+      type: text
       options: []
       required: false
     - id: 12
-      name: follow_up_action_comments
-      label: follow_up_action_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: follow_up_action_status
-      label: follow_up_action_status
-      hint: null
+      name: audit_status
+      label: Overall Audit Status
+      hint: Select the overall outcome of this login audit.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 14
-      name: follow_up_action_last_updated
-      label: follow_up_action_last_updated
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: follow_up_action_comments
-      label: follow_up_action_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: login_controls
-      label: login_controls
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: department
-      label: department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: system
-      label: system
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: login_controls_last_updated
-      label: login_controls_last_updated
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: follow_up_action
-      label: follow_up_action
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: login_controls_relevant_last_updated
-      label: login_controls_relevant_last_updated
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Pass
+      - Pass with issues
+      - Fail
+      required: true

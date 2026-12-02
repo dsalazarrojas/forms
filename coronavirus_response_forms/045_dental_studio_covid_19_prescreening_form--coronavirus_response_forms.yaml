@@ -1,43 +1,43 @@
 inputSchema:
   type: object
   properties:
-    title: Dental Studio COVID 19 Prescreening Form
+    title: Dental Studio COVID-19 Prescreening Form
     pages:
     - id: 1
-      name: main_page
-      label: Main Page
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter your full name as it appears on your appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: main_page
-      label: Have you travelled recently?
-      hint: null
+      name: recent_symptoms
+      label: Have you experienced any of the following symptoms in the last 14 days?
+      hint: Select all that apply. Your answers help the studio decide whether to postpone your visit.
       type: select_multiple
       options:
       - Fever
       - Cough
       - Shortness of breath
-      - Sore Throat
-      - Runny Nose
-      - Difficulty Breathing
-      - Chest Pain
-      required: false
+      - Sore throat
+      - Runny nose
+      - Difficulty breathing
+      - Chest pain
+      - Loss of taste or smell
+      required: true
     - id: 3
-      name: main_page
-      label: Have you had any close contact with someone who has tested positive for
-        COVID-19 in the last 14 days?
-      hint: null
+      name: covid_close_contact
+      label: Have you had close contact with someone who tested positive for COVID-19 in the last 14 days?
+      hint: Select Yes or No. Close contact means being within about 6 feet for a prolonged period.
       type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 4
-      name: main_page
+      name: current_symptoms
       label: Do you currently have any of the following?
-      hint: null
+      hint: Select all symptoms you have right now.
       type: select_multiple
       options:
       - Fever
@@ -45,14 +45,14 @@ inputSchema:
       - Fatigue
       - Muscle or body aches
       - Headache
-      - Sore Throat
+      - Sore throat
       - Shortness of breath
-      - Runny Nose
-      required: false
+      - Runny nose
+      required: true
     - id: 5
-      name: main_page
+      name: appointment_reason
       label: What is the reason for your scheduled appointment?
-      hint: null
+      hint: Select all that apply so the studio can plan for your visit.
       type: select_multiple
       options:
       - Regular check-up
@@ -60,187 +60,188 @@ inputSchema:
       - Procedure
       - Follow-up
       - Other
-      required: false
+      required: true
     - id: 6
-      name: main_page
-      label: Do you feel unwell?
-      hint: null
-      type: select_multiple
+      name: feeling_unwell
+      label: Do you feel unwell today?
+      hint: Select Yes if you feel ill, unwell, or feverish in any way.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
-      name: main_page
-      label: Have you been tested positive for COVID-19?
-      hint: null
-      type: select_multiple
+      name: tested_positive
+      label: Have you ever tested positive for COVID-19?
+      hint: Select Yes if you have received a positive test result, and add the date if you can.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
-      name: main_page
+      name: underlying_conditions
       label: Do you have any underlying medical conditions?
-      hint: null
-      type: select_multiple
+      hint: Select Yes if you have any long-term health condition, then list them below.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: main_page
-      label: Do you have a history of any of the following?
-      hint: null
+      name: condition_history
+      label: Do you have a history of any of the following conditions?
+      hint: Select all conditions from the list that apply to you.
       type: select_multiple
       options:
       - Diabetes
       - Asthma
-      - Heart Disease
-      - Lung Disease
+      - Heart disease
+      - Lung disease
       - Cancer
       - HIV/AIDS
       - Other
-      required: false
+      required: true
     - id: 10
-      name: main_page
-      label: Do you have any current medications?
-      hint: null
-      type: select_multiple
+      name: current_medications
+      label: Do you take any current medications?
+      hint: Select Yes if you take any prescription or regular medication, then list them below.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: main_page
+      name: recent_surgery
       label: Have you had a recent surgery?
-      hint: null
-      type: select_multiple
+      hint: Select Yes if you have had surgery recently, and note what and when below.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: main_page
-      label: Do you feel you have a medical condition which makes you prone to severe
-        respiratory disease?
-      hint: null
-      type: select_multiple
+      name: respiratory_risk
+      label: Do you have a medical condition that makes you prone to severe respiratory disease?
+      hint: Select Yes if you have a condition that increases your risk from respiratory illness.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: main_page
-      label: Do you have a history of any of the following?
-      hint: null
-      type: select_multiple
+      name: other_medical_history
+      label: Do you have any other medical history the studio should know about?
+      hint: Select Yes if there is any other condition not listed above, then describe it below.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: main_page
-      label: Do you have any travel history?
-      hint: null
-      type: select_multiple
+      name: travel_history
+      label: Have you travelled outside your area recently?
+      hint: Select Yes if you have travelled, and note where and when below.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 15
-      name: main_page
-      label: Have you had any exposure to anyone in your household?
-      hint: null
-      type: select_multiple
+      name: household_exposure
+      label: Has anyone in your household tested positive for COVID-19 recently?
+      hint: Select Yes if a household member has been ill or tested positive.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 16
-      name: main_page
-      label: Do you have a medical device such as pacemaker or implant?
-      hint: null
-      type: select_multiple
+      name: medical_device
+      label: Do you have a medical device such as a pacemaker or implant?
+      hint: Select Yes if you have any implanted device, so the studio can take appropriate precautions.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 17
-      name: main_page
-      label: Have you recently travelled to any country with a known COVID-19 outbreak?
-      hint: null
-      type: select_multiple
+      name: outbreak_country_travel
+      label: Have you recently travelled to a country with a known COVID-19 outbreak?
+      hint: Select Yes if you have travelled to an area with active community transmission.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 18
-      name: main_page
-      label: Have you been in any crowded public place?
-      hint: null
-      type: select_multiple
+      name: crowded_places
+      label: Have you been in any crowded public place recently?
+      hint: Select Yes if you have attended an event or busy indoor setting in the last 14 days.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 19
-      name: main_page
-      label: Have you had any close contact with a COVID-19 patient?
-      hint: null
-      type: select_multiple
+      name: covid_patient_contact
+      label: Have you had close contact with a COVID-19 patient?
+      hint: Select Yes if you have been in close contact with anyone who is or was COVID-19 positive.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 20
-      name: main_page
+      name: other_health_issues
       label: Do you have any other health issues?
-      hint: null
-      type: select_multiple
+      hint: Select Yes if you have any health concern not mentioned above, then describe it below.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 21
-      name: main_page
+      name: current_location
       label: What is your current location?
-      hint: null
-      type: select_multiple
+      hint: Select where you are currently staying or spending most of your time.
+      type: select_one
       options:
       - Home
       - Office
       - Public place
-      required: false
+      - Other
+      required: true
     - id: 22
-      name: main_page
+      name: current_location_status
       label: What is your current location status?
-      hint: null
-      type: select_multiple
+      hint: Select the option that best describes your situation right now.
+      type: select_one
       options:
-      - Is working/studying from home
-      - Is in isolation
-      - Is in a quarantine
-      - Is in a hospital
-      required: false
+      - Working or studying from home
+      - In isolation
+      - In quarantine
+      - In a hospital
+      - None of the above
+      required: true
     - id: 23
-      name: main_page
+      name: age
       label: What is your age?
-      hint: null
+      hint: Enter your age in years.
       type: number
       options: []
-      required: false
+      required: true
     - id: 24
-      name: main_page
+      name: height
       label: What is your height?
-      hint: null
+      hint: Enter your height in centimeters or feet and inches.
       type: number
       options: []
       required: false
     - id: 25
-      name: main_page
+      name: weight
       label: What is your weight?
-      hint: null
+      hint: Enter your weight in kilograms or pounds.
       type: number
       options: []
       required: false

@@ -1,54 +1,43 @@
-# life_insurance_contract_form - Help Guide
+# Life Insurance Contract Form - Help Guide
+
 ## Purpose
-The "life_insurance_contract_form" is a comprehensive form used to create, update, or modify a life insurance contract. This form will guide you through the essential details of the policy.
 
-## How To Complete This Form
-To complete the "life_insurance_contract_form", follow these steps:
+This form collects the details needed to set up or update a life insurance policy application. It is completed by the applicant, often together with an agent or advisor, or by the insurer's underwriting and administration team. It collects the insured person's identity and address, the policy type, coverage amount and term, premium payment frequency, beneficiary designation, confirmation that health information is complete, and the applicant's signature.
 
-1.  Start on the **Basic Info** page and enter the **Basic Info** information. This page includes fields for the contract title and description.
-2.  Proceed to the **Applicant Info** page and fill out the **Applicant Info** section, which includes information about the insured person.
-3.  On the **Contact Info** page, enter the contact details for the policy owner or beneficiary.
-4.  The **Insurance Type** page allows you to specify whether the insurance is active or inactive.
-5.  The **Policy Type** page is used to select the type of policy.
-6.  The **Policy Status** page determines the status of the policy (active or inactive).
-7.  On the **Policy Status Options** page, select multiple options that apply to the policy status.
-8.  Enter the **Policy Terms** and **Policy Effectiveness Date** information.
-9.  Fill out the **Policy End Date** and **Insurance Coverage** information.
-10. On the **Policy Amount** page, enter the policy amount.
-11. The **Payment Schedule** and **Premium Payment Frequency** fields are optional and depend on the policy specifics.
-12. Enter the **Premium Info** and **Premium Frequency** details, if applicable.
-13. Complete the **Beneficiary Info**, **Address Info**, **Payment Info**, and **Payment Terms** fields, if applicable.
-14. On the final page, select the **Policy Status** and **Payment Status** options for the policy.
-15. Add any relevant **Policy Notes**.
+## How to Complete This Form
+
+1. Enter the insured person's full name, date of birth, and home address, plus a contact phone and, optionally, an email address.
+2. If the policy will be owned by someone other than the insured, enter the policy owner's name.
+3. Select the policy type, enter the requested coverage amount, and choose the policy term if the type has one.
+4. Choose how often premiums will be paid and the date coverage should begin.
+5. Enter the beneficiary's name and their relationship to the insured.
+6. Confirm that the health and lifestyle information provided in the application is complete and accurate. Do not sign this unless that is true.
+7. Add any policy notes, enter the agent's name if applicable, then sign and date the form.
 
 ## Field-by-Field Explanation
 
-*   **Basic Info** (`title`, `description`, `required`: false): Enter a brief title and description of the policy contract.
-*   **Applicant Info** (`name`, `type`, `required`: false): Enter the name and contact information for the insured person.
-*   **Contact Info** (`address`, `phone`, `email`, `required`: false): Enter the contact details for the policy owner or beneficiary.
-*   **Insurance Type** (`yes`, `no`, `type`: select\_one, `options`: yes, no, `required`: false): Choose whether the insurance is active or inactive.
-*   **Policy Type** (`yes`, `no`, `type`: select\_one, `options`: yes, no, `required`: false): Select the type of policy.
-*   **Policy Status** (`active`, `inactive`, `type`: select\_one, `options`: active, inactive, `required`: false): Determine the status of the policy.
-*   **Policy Status Options** (`active`, `inactive`, `type`: select\_multiple, `options`: active, inactive, `required`: false): Select the policy status options that apply.
-*   **Policy Terms** (`text`, `required`: false): Enter any relevant policy terms.
-*   **Policy Effectiveness Date** (`date`, `required`: false): Enter the date when the policy becomes effective.
-*   **Policy End Date** (`date`, `required`: false): Enter the date when the policy expires.
-*   **Insurance Coverage** (`text`, `required`: false): Describe the insurance coverage.
-*   **Policy Amount** (`number`, `required`: false): Enter the policy amount.
-*   **Payment Schedule** (`text`, `required`: false): Enter the payment schedule for the policy.
-*   **Premium Payment Frequency** (`yes`, `no`, `type`: select\_multiple, `options`: yes, no, `required`: false): Choose the premium payment frequency.
-*   **Premium Info** (`text`, `required`: false): Enter premium information, if applicable.
-*   **Premium Frequency** (`yes`, `no`, `type`: select\_multiple, `options`: yes, no, `required`: false): Select premium frequency, if applicable.
-*   **Beneficiary Info** (`name`, `type`, `required`: false): Enter beneficiary information.
-*   **Address Info** (`address`, `phone`, `email`, `required`: false): Enter address information for the policy owner or beneficiary.
-*   **Payment Info** (`payment method`, `required`: false): Enter payment information for the policy.
-*   **Payment Terms** (`text`, `required`: false): Enter payment terms for the policy.
-*   **Policy Owner Info** (`name`, `type`, `required`: false): Enter policy owner information.
-*   **Policy Holder Info** (`name`, `type`, `required`: false): Enter policy holder information.
-*   **Policy Notes** (`text`, `required`: false): Add any additional policy notes.
+* **Insured Name** (text, required): Full legal name of the person being insured.
+* **Insured Date of Birth** (date, required): The insured's date of birth.
+* **Insured Address** (text, required): Current home address of the insured.
+* **Contact Phone** (text, required): A reachable phone number.
+* **Contact Email** (email, optional): Email for application correspondence.
+* **Policy Owner Name** (text, optional): Owner of the policy if different from the insured.
+* **Policy Type** (select_one, required): Term Life, Whole Life, Universal Life, Variable Life, Group Life, or Other.
+* **Coverage Amount** (number, required): Requested death benefit in local currency.
+* **Policy Term** (select_one, optional): Length of coverage for policies that have a term.
+* **Premium Payment Frequency** (select_one, required): Monthly, Quarterly, Semi-Annual, or Annual.
+* **Policy Effective Date** (date, required): When coverage is expected to begin.
+* **Beneficiary Name** (text, required): Designated recipient of the benefit.
+* **Beneficiary Relationship** (text, optional): Relationship to the insured.
+* **I Confirm My Health Information Is Complete** (select_one, required): Confirmation that health disclosures are complete and accurate.
+* **Policy Notes** (text, optional): Additional notes about the policy.
+* **Agent Name** (text, optional): Agent or advisor assisting with the application.
+* **Signature** (text, required): Typed name confirming the details are accurate.
+* **Signature Date** (date, required): Date of signature.
 
-**Tips**:
-*   Always review the form carefully and ensure all required fields are completed before submitting.
-*   If unsure about any field, consult the relevant sections of the form for clarification.
-*   Use a clear and concise format for entering text fields, such as the **Policy Terms** and **Policy Notes** fields.
-*   Be mindful of the format and syntax for dates, numbers, and other specific field types.
+## Before Publishing
+
+- Completing this form does not create a binding insurance contract and does not guarantee that coverage will be approved or issued; underwriting and eligibility decisions remain with the insurer. Say so on the page.
+- Have your compliance or legal team confirm the policy type options and terminology match the products your company actually offers before publishing.
+- The form collects health and financial information. Explain how it will be used and stored, restrict access to staff who need it, and do not collect more data than the underwriting process requires.
+- Confirm whether a wet signature, e-signature, or witness is required in your jurisdiction for a valid application; a typed name alone may not satisfy that requirement.

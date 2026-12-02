@@ -4,72 +4,72 @@ inputSchema:
     title: Warehouse Slot Allocation Request Form
     pages:
     - id: 1
-      name: warehouse_slot_allocation_request_form_1
-      label: storekeeper_forms
-      hint: null
+      name: requested_by
+      label: Requester Full Name
+      hint: Enter the name of the person submitting the allocation request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: storekeeper_forms_1
-      label: request_date
-      hint: null
+      name: request_date
+      label: Request Date
+      hint: Select the date this allocation request is being made.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: storekeeper_forms_1
-      label: allocation_start_date
-      hint: null
+      name: allocation_start_date
+      label: Allocation Start Date
+      hint: Select the first day the allocated warehouse space is needed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: storekeeper_forms_1
-      label: allocation_end_date
-      hint: null
+      name: allocation_end_date
+      label: Allocation End Date
+      hint: Select the last day the allocated warehouse space is needed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: storekeeper_forms_2
-      label: warehouse_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: storekeeper_forms_2
-      label: item_description
-      hint: null
+      name: warehouse_id
+      label: Warehouse ID
+      hint: Enter the ID or code of the warehouse where the space should be allocated.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: item_description
+      label: Item Description
+      hint: Describe the items that will occupy the space, including SKU or item name.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: storekeeper_forms_2
-      label: quantity_allocated
-      hint: null
+      name: quantity_allocated
+      label: Quantity Allocated
+      hint: Enter the number of units that need to be stored in the allocated space.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: storekeeper_forms_3
-      label: special_requirements
-      hint: null
+      name: special_requirements
+      label: Special Requirements
+      hint: Note any special handling, temperature, or access requirements for the allocated space.
       type: text
       options: []
       required: false
     - id: 9
-      name: storekeeper_forms_3
-      label: notes
-      hint: null
-      type: note
+      name: notes
+      label: Additional Notes
+      hint: Add any other information that will help the warehouse team prepare the space.
+      type: text
       options: []
       required: false
     - id: 10
-      name: storekeeper_forms_3
-      label: email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address where you can be reached about this request.
       type: email
       options: []
-      required: false
+      required: true

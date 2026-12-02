@@ -1,223 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: Initial Visit Patient Forms (MDR)
+    title: Initial Visit Patient Registration Form
     pages:
     - id: 1
-      name: patient_information
-      label: Patient Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as on your ID
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: medical_practitioner
-      label: Medical Practitioner
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: medications
-      label: Medications
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: visit_details
-      label: Visit Details
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth
       type: date
       options: []
-      required: false
-    - id: 7
-      name: patient_id
-      label: Patient ID
-      hint: null
-      type: number
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you about this visit
+      type: text
       options: []
-      required: false
-    - id: 8
-      name: medical_record
-      label: Medical Record
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter an email for appointment reminders (optional)
       type: email
       options: []
       required: false
+    - id: 5
+      name: address
+      label: Mailing Address
+      hint: Street, city, state, and ZIP
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Person to contact in case of emergency
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for your emergency contact
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: primary_care_provider
+      label: Primary Care Provider
+      hint: Name of your regular doctor or clinic, if any
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Briefly describe why you are seeking care today
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List medications, doses, and how often you take them, or write None
       type: text
       options: []
       required: false
     - id: 11
-      name: address
-      label: Address
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List drug, food, or environmental allergies, or write No known allergies
       type: text
       options: []
       required: false
     - id: 12
-      name: medical_notes
-      label: Medical Notes
-      hint: null
-      type: note
+      name: medical_history
+      label: Relevant Medical History
+      hint: Include chronic conditions, past surgeries, and major hospitalizations
+      type: text
       options: []
       required: false
     - id: 13
-      name: visit_date
-      label: Visit Date
-      hint: null
-      type: date
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Enter your insurance company name, or Self-Pay if uninsured
+      type: text
       options: []
       required: false
     - id: 14
-      name: patient_signature
-      label: Patient Signature
-      hint: null
-      type: text
+      name: visit_date
+      label: Visit Date
+      hint: Date of this initial appointment
+      type: date
       options: []
-      required: false
+      required: true
     - id: 15
-      name: practitioner_signature
-      label: Practitioner Signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_acknowledgement
+      label: Consent and Acknowledgement
+      hint: Confirm that information is accurate and you consent to initial evaluation
+      type: select_one
+      options:
+      - I confirm information is accurate and consent to evaluation
+      - I do not consent
+      required: true
     - id: 16
-      name: medical_practitioner
-      label: Medical Practitioner
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: medical_department
-      label: Medical Department
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: medical_facility
-      label: Medical Facility
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: medical_specialty
-      label: Medical Specialty
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: medical_license
-      label: Medical License
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: medical_insurance
-      label: Medical Insurance
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: medical_referral
-      label: Medical Referral
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: medical_diagnosis
-      label: Medical Diagnosis
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: medical_notes
-      label: Medical Notes
-      hint: null
+      name: patient_signature
+      label: Patient or Guardian Signature
+      hint: Type your full name as an electronic signature
       type: text
       options: []
-      required: false
-    - id: 25
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 26
-      name: medical_prescription
-      label: Medical Prescription
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      required: true

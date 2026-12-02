@@ -1,30 +1,34 @@
-# new_product_evaluation - Help Guide
+# New Product Evaluation Form - Help Guide
+
 ## Purpose
-This form is designed to gather product evaluation data from customers or employees to assess the performance of a new product and identify areas for improvement.
+
+This form gathers feedback on a new product from the people who have tried it — customers who purchased or tested it and employees who worked with it before or after launch. The product team uses the responses to understand how the product is received and where it needs improvement before scaling it further. The form collects an overall rating, whether you would recommend the product, and what you liked or would change.
 
 ## How To Complete This Form
-1. Select the type of product (New or Existing) that you are evaluating.
-2. Choose whether the product is a New or Existing product.
-3. Select the launch status of the product (Not Yet Launched, Launching, or Launched).
-4. Enter the date you expect to launch the product or leave blank if the product is not yet launched.
-5. Enter the name of the product being evaluated.
-6. Provide a brief description of the product being evaluated.
-7. Identify the target audience for the product (Customer or Employee).
-8. Select the rating of the product (Excellent, Good, Average, or Poor).
-9. Provide comments on the product's performance.
-10. Enter any additional comments you would like to add.
+
+1. Enter the name of the product you are evaluating and confirm whether you are providing feedback as a customer or an employee.
+2. Optionally add a short description of the product to help us identify exactly which version you tested.
+3. Give the product an overall rating and tell us whether you would recommend it.
+4. Share what you liked most and any specific improvements you would suggest.
+5. Optionally note who the product is best suited for and, if you know it, the launch date.
+6. Add any final comments, then submit the form.
 
 ## Field-by-Field Explanation
-* **New Product Evaluation Form Title** (`form_title`, text, required: false): Enter a brief title for the product evaluation.
-* **Customer or Employees** (`customer_employees`, select_one, required: false): Select whether the product is for a Customer or an Employee.
-* **Product Type** (`product_type`, select_one, required: false): Select whether the product is New or Existing.
-* **Launch Status** (`launch_status`, select_one, required: false): Select the launch status of the product (Not Yet Launched, Launching, or Launched).
-* **Launch Date** (`launch_date`, date, required: false): Enter the date you expect to launch the product or leave blank if the product is not yet launched.
-* **Product Name** (`product_name`, text, required: false): Enter the name of the product being evaluated.
-* **Product Description** (`product_description`, text, required: false): Provide a brief description of the product being evaluated.
-* **Target Audience** (`target_audience`, text, required: false): Identify the target audience for the product.
-* **Collected By** (`collected_by`, select_one, required: false): Select whether the product was collected by a Customer or an Employee.
-* **Rating** (`rating`, select_multiple, required: false): Select the rating of the product (Excellent, Good, Average, or Poor).
-* **Comments** (`comments`, text, required: false): Provide any additional comments on the product's performance.
-* **Rating Comments** (`rating_comments`, text, required: false): Enter any comments on the product's rating.
-* **Comments** (`form_comments`, text, required: false): Enter any additional comments on the product.
+
+- **Product Name** (text, required): The name of the product you are evaluating.
+- **I Am a** (select_one, required): Whether you are giving feedback as a Customer or an Employee.
+- **Product Description** (text, optional): A short description of the product, used to confirm which version or model your feedback refers to.
+- **Overall Rating** (select_one, required): Your overall rating, from Excellent to Poor.
+- **Would You Recommend It?** (select_one, required): Whether you would recommend the product to others (Yes, Maybe, or No).
+- **What Did You Like Most?** (text, optional): The features or aspects that worked well for you.
+- **Suggested Improvements** (text, optional): Specific changes or fixes you would like to see.
+- **Who Is It Best Suited For?** (text, optional): The type of person or use case you think fits the product best.
+- **Launch Date** (date, optional): When the product launched or is planned to launch, if you know it.
+- **Additional Comments** (text, optional): Any other feedback about the product or your experience.
+
+## Before Publishing
+
+- This form captures opinion feedback for product development. A rating on this form does not certify the product's quality, safety, or suitability, and should not be presented as such in marketing materials.
+- The form does not collect respondent names, so responses are anonymous — do not add fields that request personal identification unless you have a privacy notice in place.
+- If responses may be shared or quoted in reports, review which teams will have access and how the data will be retained.
+- Decide in advance how launch status or launch date responses will be used; if this form is used before launch, make sure respondents understand they are evaluating a pre-release product.

@@ -51,3 +51,11 @@ To complete this form, please follow these steps:
 * **Witness Name**: (Optional) Enter the name of a witness, if applicable.
 * **Witness Signature**: (Optional) Enter the witness's signature, if applicable.
 * **Guardian Signature**: (Optional) Enter the guardian's signature, if applicable.
+
+## Before Publishing
+
+- This form records the patient's consent; it does not replace the practitioner's duty to obtain informed consent in person, to explain risks and alternatives in detail, or to make a professional assessment of whether a treatment is appropriate for that patient.
+- If a patient answers "No - need more information" on the benefits, risks, or alternatives questions, do not treat the consent as complete. The practitioner should discuss the gaps and only proceed after the patient confirms they understand.
+- For patients under the age of majority, the consent must be signed by a parent or legal guardian, and the guardian's name and signature fields should be completed.
+- Be careful about what the form claims. Complementary and alternative therapies should not be described as cures or as substitutes for conventional medical care, and outcome claims that could mislead patients can trigger regulatory scrutiny.
+- This form collects health information, so secure it like other protected health records, keep the signed copy in the patient's file, and give the patient a copy of their consent.

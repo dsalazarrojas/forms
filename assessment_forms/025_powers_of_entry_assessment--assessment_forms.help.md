@@ -1,36 +1,31 @@
-# powersOfEntryAssessment - Help Guide
+# Powers of Entry Assessment Form - Help Guide
 
 ## Purpose
-The powersOfEntryAssessment form is designed to assess the power of entry, which is the process of evaluating an entry in a given site or location. This form is used to gather information about the entry process, including the date and time of entry, decision to enter, reasons for entering or not, and any issues encountered during the entry process.
+
+This form records the assessment that must precede any exercise of a legal power of entry to premises. It is used by the authorized officer and their supervisor to document the site, the legal authority relied upon, the purpose of entry, and the proportionality of the decision. The assessment helps ensure that entry is necessary, properly authorized, and that identified risks and safeguards are considered before any action is taken.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the "site_info" field with any relevant details about the site or location.
-2. Enter the date and time of entry in the "site_entry_date" and "site_entry_time" fields, respectively.
-3. Select the "entry_decision" based on your decision to enter, which can be Decision to Enter, Decision to Not Enter, or Decision to Enter but with Restrictions.
-4. Provide any justification or reason for your decision in the "entry_justification" field, if applicable.
-5. If there are any issues encountered during the entry process, select them from the list in the "site_issues" field.
-6. Enter any comments from the inspector in the "inspector_comments" field, if applicable.
-7. Enter any comments from the reviewer in the "reviewer_comments" field, if applicable.
-8. Enter the date and time of the entry decision in the "entry_decision_date" and "entry_decision_time" fields, respectively.
-9. Provide any additional comments or justification for the entry decision in the "entry_justification_comments" field, if applicable.
+1. Enter the assessor name, assessment date, and the full address of the premises.
+2. Cite the statute, order, or warrant providing the power of entry, and briefly describe the purpose of entry.
+3. Select the entry decision and write the justification, covering the factual basis and any necessity or proportionality assessment.
+4. Select any site issues or risks, add inspector observations, and record reviewer details and any additional conditions.
 
 ## Field-by-Field Explanation
-- **site_info** (text, required: false): Enter any relevant details about the site or location.
-- **site_entry_date** (date, required: false): Enter the date of entry.
-- **site_entry_time** (time, required: false): Enter the time of entry.
-- **entry_decision** (select_one, required: false): Select your decision to enter, which can be Decision to Enter, Decision to Not Enter, or Decision to Enter but with Restrictions.
-- **entry_justification** (note, required: false): Provide any justification or reason for your decision in this field, if applicable.
-- **site_issues** (select_multiple, required: false): If there are any issues encountered during the entry process, select them from the list.
-- **inspector_comments** (text, required: false): Enter any comments from the inspector, if applicable.
-- **reviewer_comments** (text, required: false): Enter any comments from the reviewer, if applicable.
-- **entry_decision_date** (date, required: false): Enter the date of the entry decision.
-- **entry_decision_time** (time, required: false): Enter the time of the entry decision.
-- **entry_justification_comments** (note, required: false): Provide any additional comments or justification for the entry decision, if applicable.
 
-## Tips
-- Be as specific and detailed as possible when filling out the form.
-- If you have any issues or concerns, select them from the list in the "site_issues" field.
-- If you have any comments or justification, provide them in the corresponding fields.
-- Make sure to enter the date and time of entry and entry decision accurately.
+* **Assessor Name** (text, required): Officer or assessor completing the record.
+* **Assessment Date** (date, required): Date the entry assessment is conducted.
+* **Site Address** (text, required): Full address of the premises subject to assessment.
+* **Legal Authority or Warrant Reference** (text, required): Statute, order, or warrant, or "Not Applicable" if preparatory.
+* **Purpose of Entry** (text, required): Reason entry is being considered — inspection, investigation, or compliance check.
+* **Entry Decision** (select_one, required): Proceed, Do Not Enter, Enter with Restrictions, or Defer.
+* **Justification for Decision** (text, required): Factual and legal basis, including proportionality and necessity.
+* **Site Issues or Risks Identified** (select_multiple, optional): Access restrictions, health/safety hazards, occupant status, vulnerable persons, evidence concerns, or Other.
+* **Inspector Observations** (text, optional): Observations from the site visit or desk assessment.
+* **Reviewer or Supervisor Name** (text, optional): Supervisor or legal reviewer providing oversight.
+* **Review Date** (date, optional): Date the assessment was reviewed or countersigned.
+* **Additional Comments** (text, optional): Conditions, safeguards, or follow-up actions.
+
+## Before publishing
+
+Powers of entry engage legal and human-rights obligations that vary by jurisdiction and by the specific authority relied upon. This form is an administrative record and does not itself confer any power of entry, establish lawful authority, or substitute for legal advice. Have your legal adviser confirm that the fields, decision categories, and safeguards listed here reflect the actual statutory requirements, warrant conditions, and internal authorization process that apply to your organization, including notice, consent, and vulnerable-person protections. Restrict access to completed assessments, store them under your protective-marking or data-protection policy, and do not reuse this template across different legal regimes without a fresh review.

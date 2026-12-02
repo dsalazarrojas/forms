@@ -5,44 +5,43 @@ inputSchema:
     pages:
     - id: 1
       name: church_header
-      label: -- Return to Worship Registration --
-      hint: Please register your family for our upcoming services to help us maintain
-        safe capacity levels
+      label: Return to Worship Registration
+      hint: Please register your family for our upcoming services to help us maintain safe capacity levels.
       type: note
       options: []
       required: false
     - id: 2
       name: attendee_primary_name
       label: Primary Attendee Name
-      hint: null
+      hint: Enter the name of the main person registering your family for the service.
       type: text
       options: []
       required: true
     - id: 3
       name: contact_email_church
       label: Email Address
-      hint: For confirmation and safety updates
+      hint: For confirmation and safety updates.
       type: email
       options: []
       required: true
     - id: 4
       name: contact_phone_church
       label: Phone Number
-      hint: null
+      hint: Used only to reach you about your registration if needed.
       type: text
       options: []
       required: true
     - id: 5
       name: household_size_attending
-      label: Total number of people in your household attending
-      hint: Including infants
+      label: Total Number of People in Your Household Attending
+      hint: Include infants and children.
       type: number
       options: []
       required: true
     - id: 6
       name: service_time_preference
       label: Preferred Service Time
-      hint: null
+      hint: Choose the service you plan to attend so we can plan seating and capacity.
       type: select_one
       options:
       - 8:30 AM Service
@@ -51,60 +50,58 @@ inputSchema:
       required: true
     - id: 7
       name: health_screening_header
-      label: -- Health Screening Declaration --
-      hint: Please answer honestly for the safety of our congregation
+      label: Health Screening Declaration
+      hint: Please answer honestly for the safety of our congregation.
       type: note
       options: []
       required: false
     - id: 8
       name: covid_symptoms_check
-      label: Does anyone in your party have a fever, cough, or shortness of breath?
-      hint: null
+      label: Does Anyone in Your Party Have a Fever, Cough, or Shortness of Breath?
+      hint: Answer yes if anyone attending is currently experiencing these symptoms.
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 9
       name: exposure_history_check
-      label: Have you been in contact with anyone who tested positive for COVID-19
-        in the last 14 days?
-      hint: null
+      label: Have You Been in Contact With Anyone Who Tested Positive for COVID-19 in the Last 14 Days?
+      hint: Answer yes if anyone attending has had close contact with a confirmed case.
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 10
       name: travel_history_check
-      label: Have you traveled internationally or to a high-risk area in the last
-        14 days?
-      hint: null
+      label: Have You Traveled Internationally or to a High-Risk Area in the Last 14 Days?
+      hint: Answer yes if anyone attending has traveled outside the country or to a high-risk area recently.
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 11
       name: safety_protocol_agreement
-      label: I agree to wear a mask and follow all social distancing protocols
-      hint: null
+      label: I Agree to Wear a Mask and Follow All Social Distancing Protocols
+      hint: Confirm that everyone in your party will follow the safety protocols in place at the service.
       type: select_one
       options:
       - I agree
-      - Other
+      - I do not agree
       required: true
     - id: 12
       name: seating_requirements
-      label: Do you have any special seating needs?
-      hint: e.g., wheelchair access
+      label: Do You Have Any Special Seating Needs?
+      hint: For example, wheelchair access, hearing assistance, or a seat near an exit.
       type: text
       options: []
       required: false
     - id: 13
       name: prayer_requests_church
-      label: Any prayer requests you'd like to share?
-      hint: null
+      label: Any Prayer Requests You'd Like to Share?
+      hint: Share anything you would like the church to pray for. This is optional.
       type: text
       options: []
       required: false

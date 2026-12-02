@@ -1,195 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: reporting_channel_form
+    title: Issue Reporting Channel Form
     pages:
     - id: 1
-      name: reporting_channel
-      label: Reporting Channel
-      hint: null
+      name: reporter_name
+      label: Your Name
+      hint: Full name of the person reporting the issue. Leave blank for an anonymous report if your policy allows it.
       type: text
       options: []
       required: false
     - id: 2
-      name: issue_description
-      label: Issue Description
-      hint: null
-      type: text
+      name: reporter_email
+      label: Your Email Address
+      hint: Where we can follow up. Leave blank if reporting anonymously.
+      type: email
       options: []
       required: false
     - id: 3
-      name: reporting_channel_id
-      label: Reporting Channel ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: reporting_channel_type
-      label: Reporting Channel Type
-      hint: null
+      name: reporting_channel
+      label: How Are You Reporting This Issue?
+      hint: Choose the channel you are using for this report.
       type: select_one
       options:
-      - phone
-      - email
-      - other
-      required: false
-    - id: 5
-      name: reporting_channel_email
-      label: Reporting Channel Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: reporting_channel_phone
-      label: Reporting Channel Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
+      - Web Form (this form)
+      - Email
+      - Phone Hotline
+      - In Person
+      - Other
+      required: true
+    - id: 4
       name: issue_category
       label: Issue Category
-      hint: null
+      hint: Select the category that best fits the issue.
       type: select_one
       options:
-      - bug
-      - feature
-      - other
-      required: false
-    - id: 8
-      name: issue_description_2
-      label: Issue Description 2
-      hint: null
+      - Workplace Concern
+      - Safety Concern
+      - Ethics or Compliance Concern
+      - Technical Issue or Bug
+      - Feature Request
+      - Other
+      required: true
+    - id: 5
+      name: issue_description
+      label: Description of the Issue
+      hint: Clearly describe what happened, when, where, and who was involved.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: issue_reported_by
-      label: Issue Reported By
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: issue_reported
-      label: Issue Reported
-      hint: null
+      required: true
+    - id: 6
+      name: issue_date
+      label: Date Issue Occurred
+      hint: When the issue happened or was first noticed.
       type: date
       options: []
       required: false
-    - id: 11
-      name: issue_status
-      label: Issue Status
-      hint: null
-      type: select_multiple
-      options:
-      - new
-      - in progress
-      - done
+    - id: 7
+      name: issue_location
+      label: Location or System Involved
+      hint: Building, department, application, or URL where the issue occurred.
+      type: text
+      options: []
       required: false
-    - id: 12
+    - id: 8
       name: issue_priority
-      label: Issue Priority
-      hint: null
+      label: Priority or Urgency
+      hint: How urgent is this issue from your perspective?
       type: select_one
       options:
-      - low
-      - medium
-      - high
-      required: false
-    - id: 13
-      name: issue_resolution
-      label: Issue Resolution
-      hint: null
+      - Low — General feedback
+      - Medium — Should be addressed soon
+      - High — Needs prompt attention
+      - Critical — Immediate attention required
+      required: true
+    - id: 9
+      name: desired_outcome
+      label: Desired Outcome
+      hint: What resolution or response are you hoping for?
       type: text
       options: []
       required: false
-    - id: 14
-      name: issue_comments
-      label: Issue Comments
-      hint: null
+    - id: 10
+      name: attachment_reference
+      label: Supporting Evidence Reference
+      hint: Reference to any screenshot, document, or file you can share via a secure channel if needed.
       type: text
       options: []
       required: false
-    - id: 15
-      name: issue_attachments
-      label: Issue Attachments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: reporting_channel_other
-      label: Reporting Channel Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: issue_attachment_url
-      label: Issue Attachment URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: issue_attachment_filename
-      label: Issue Attachment Filename
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: issue_attachment_type
-      label: Issue Attachment Type
-      hint: null
+    - id: 11
+      name: confidentiality
+      label: Confidentiality Preference
+      hint: How should we handle your identity when following up?
       type: select_one
       options:
-      - image
-      - document
-      - audio
-      required: false
-    - id: 20
-      name: issue_attachment_data
-      label: Issue Attachment Data
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: reporting_channel_other_other
-      label: Reporting Channel Other Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: reporting_channel_other_other_other
-      label: Reporting Channel Other Other Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: issue_comments_other
-      label: Issue Comments Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: issue_comments_other_other
-      label: Issue Comments Other Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: issue_comments_other_other_other
-      label: Issue Comments Other Other Other
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Keep my report confidential to the review team
+      - You may share my name with relevant managers
+      - I am reporting anonymously
+      required: true

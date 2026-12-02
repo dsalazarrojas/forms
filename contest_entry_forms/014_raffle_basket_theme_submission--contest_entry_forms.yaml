@@ -1,83 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: raffle_basket_theme_submission_form
+    title: Raffle Basket Theme Submission
     pages:
     - id: 1
-      name: title
-      label: Title
-      hint: null
+      name: submitter_name
+      label: Submitter Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: description
-      label: Description
-      hint: null
-      type: text
+      name: submitter_email
+      label: Submitter Email
+      hint: Enter your email address so we can contact you if your theme is selected.
+      type: email
       options: []
       required: true
     - id: 3
-      name: estimated_value
-      label: Estimated Value
-      hint: null
-      type: number
+      name: theme_title
+      label: Theme Title
+      hint: Enter a short, catchy name for your raffle basket theme.
+      type: text
       options: []
       required: true
     - id: 4
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: raffle_items
-      label: Raffle Items
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 6
-      name: raffle_basket_image
-      label: Raffle Basket Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: raffle_basket_themes
-      label: Raffle Basket Themes
-      hint: null
-      type: select_multiple
-      options:
-      - theme1
-      - theme2
-      - theme3
-      required: false
-    - id: 8
       name: theme_description
       label: Theme Description
-      hint: null
+      hint: Describe your theme, what inspired it, and how it would come together.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: raffle_items
+      label: Items in the Basket
+      hint: List the items you would include in a basket for this theme.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: estimated_value
+      label: Estimated Basket Value
+      hint: Enter the estimated total value of the basket in your local currency.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: theme_color
+      label: Theme Colors
+      hint: Suggest the colors that represent your theme, for example red and gold.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: basket_image
+      label: Basket Image
+      hint: Provide a link to a photo or mock-up of your proposed basket, if you have one.
       type: text
       options: []
       required: false
     - id: 9
-      name: estimated_value
-      label: Estimated Value
-      hint: null
-      type: number
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details, such as where the basket could be used or who it would appeal to.
+      type: text
       options: []
-      required: false
-    - id: 10
-      name: theme_color
-      label: Theme Color
-      hint: null
-      type: select_one
-      options:
-      - red
-      - blue
-      - green
       required: false

@@ -1,55 +1,55 @@
 inputSchema:
   type: object
   properties:
-    title: lease_policy_understanding_survey
+    title: Lease Policy Understanding Survey
     pages:
     - id: 1
       name: tenant_name
       label: Tenant Name
-      hint: null
+      hint: Enter the full name of the tenant completing this survey.
       type: text
       options: []
       required: false
     - id: 2
       name: lease_start_date
-      label: lease_start_date
-      hint: null
+      label: Lease Start Date
+      hint: Enter the start date shown on your lease agreement.
       type: date
       options: []
       required: false
     - id: 3
       name: tenant_contact_info
-      label: tenant_contact_info
-      hint: null
+      label: Tenant Contact Info
+      hint: Provide a phone number or email where the tenant can be reached.
       type: text
       options: []
       required: false
     - id: 4
       name: lease_end_date
-      label: lease_end_date
-      hint: null
+      label: Lease End Date
+      hint: Enter the end date shown on your lease agreement.
       type: date
       options: []
       required: false
     - id: 5
       name: landlord_name
-      label: landlord_name
-      hint: null
+      label: Landlord Name
+      hint: Enter the name of the landlord or property management company.
       type: text
       options: []
       required: false
     - id: 6
       name: lease_duration
-      label: lease_duration
-      hint: null
+      label: Lease Duration (Months)
+      hint: Enter the total length of the lease in months (for example, 12).
       type: number
       options: []
       required: false
     - id: 7
       name: rent_frequency
-      label: rent_frequency
-      hint: null
-      type: select_multiple
+      label: Rent Payment Frequency
+      hint: Select how often rent is due under your lease.
+      type: select_one
       options:
       - Quarterly
       - Monthly
@@ -58,45 +58,18 @@ inputSchema:
       required: false
     - id: 8
       name: notice_period
-      label: notice_period
-      hint: null
+      label: Notice Period
+      hint: Select the notice period your lease requires for ending or changing the tenancy.
       type: select_one
       options:
-      - '30'
-      - '60'
-      - '90'
+      - 30 days
+      - 60 days
+      - 90 days
       required: false
     - id: 9
-      name: lease_start_date
-      label: lease_start_date_2
-      hint: null
-      type: date
+      name: policy_confusion_points
+      label: Terms That Need Clarification
+      hint: List any lease terms or policies that were unclear and that you would like explained.
+      type: text
       options: []
-      required: false
-    - id: 10
-      name: lease_end_date
-      label: lease_end_date_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: notice_frequency
-      label: notice_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - '2'
-      - '3'
-      - '1'
-      required: false
-    - id: 12
-      name: notice_period
-      label: notice_period_2
-      hint: null
-      type: select_one
-      options:
-      - '30'
-      - '60'
-      - '90'
       required: false

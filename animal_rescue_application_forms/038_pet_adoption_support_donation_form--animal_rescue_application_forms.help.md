@@ -1,70 +1,36 @@
-# pet_adoption_support_donation_form - Help Guide
+# Pet Adoption Support Donation Form - Help Guide
+
 ## Purpose
-This form is for users who want to support pet adoption and donation efforts by providing their details and preferences. It is designed to collect relevant information from users to facilitate effective support.
+This form collects donations that support pet adoption, foster, and rescue programs at an animal rescue organization. It is used by individual donors who want to give funds toward food, medical care, transport, and daily shelter operations. Each submission records donor contact, gift amount and purpose, and whether the donor also wants adoption information.
 
 ## How To Complete This Form
-To complete this form, please follow the instructions below:
-* Review the form carefully to understand what information is required.
-* Answer all questions truthfully and accurately.
-* Ensure that you provide valid and complete information for each field.
+1. Enter your name and email, and choose a donation amount and frequency. If you select "Other," add the exact amount.
+2. Tell us how you would like the gift used, whether you want adoption information, and how to acknowledge your gift.
+3. Choose a payment method and how you would like your receipt delivered, then add any message to the team.
 
 ## Field-by-Field Explanation
-
-* **Pet Adoption Support Donations Form** (Page 1):
-	+ **pet_adoption_support_donation_form_page_1_label**: This is the title of the form, which is not a field to fill in but rather a label to identify the form's purpose.
-* **Pet Adoption Support Donations Form** (Page 2):
-	+ **pet_adoption_support_donation_form_page_2_label**: Similar to the first page, this is not a field to fill in but a label to identify the form's purpose.
-* **Donation Amount** (Page 3, Field 1):
-	+ **pet_adoption_support_donation_form_page_3_label**: This field is for entering a numerical value to support pet adoption and donations.
-* **Frequency of Donations** (Page 4):
-	+ **pet_adoption_support_donation_form_page_4_label**: This field is for selecting frequency of donations, with options 'Yes' and 'No'.
-* **Donation Preferences** (Page 5):
-	+ **pet_adoption_support_donation_form_page_5_label**: This field is for selecting multiple preferences for donations, with options 'Yes' and 'No'.
-* **Date of Donation** (Page 6):
-	+ **pet_adoption_support_donation_form_page_6_label**: This field is for entering a date to support pet adoption and donations.
-* **Time of Donation** (Page 7):
-	+ **pet_adoption_support_donation_form_page_7_label**: This field is for selecting a time to support pet adoption and donations.
-* **Donation Message** (Page 8):
-	+ **pet_adoption_support_donation_form_page_8_label**: This field is for entering a note or message to support pet adoption and donations.
-* **Contact Email** (Page 9):
-	+ **pet_adoption_support_donation_form_page_9_label**: This field is for entering an email address to contact the user.
-* **Pet Adoption Support Donations Form** (Page 10):
-	+ **pet_adoption_support_donation_form_page_10_label**: This is the title of the form, which is not a field to fill in but rather a label to identify the form's purpose.
-* **Pet Adoption Support Donations Form** (Page 11):
-	+ **pet_adoption_support_donation_form_page_11_label**: Similar to the first page, this is not a field to fill in but a label to identify the form's purpose.
-* **Donor Information** (Page 12):
-	+ **pet_adoption_support_donation_form_page_12_label**: This field is for entering information about the donor.
-* **Donor Information** (Page 13):
-	+ **pet_adoption_support_donation_form_page_13_label**: This is a repeat of the previous field to ensure accuracy.
-* **Additional Information** (Page 14):
-	+ **pet_adoption_support_donation_form_page_14_label**: This field is for entering any additional information to support pet adoption and donations.
-* **Pet Adoption Support Donations Form** (Page 15):
-	+ **pet_adoption_support_donation_form_page_15_label**: This is the title of the form, which is not a field to fill in but rather a label to identify the form's purpose.
-* **Pet Adoption Support Donations Form** (Page 16):
-	+ **pet_adoption_support_donation_form_page_16_label**: Similar to the first page, this is not a field to fill in but a label to identify the form's purpose.
-* **Frequency of Donations** (Page 17):
-	+ **pet_adoption_support_donation_form_page_17_label**: This field is for selecting frequency of donations, with options 'Yes' and 'No'.
-* **Donation Preferences** (Page 18):
-	+ **pet_adoption_support_donation_form_page_18_label**: This field is for selecting multiple preferences for donations, with options 'Yes' and 'No'.
-* **Date of Donation** (Page 19):
-	+ **pet_adoption_support_donation_form_page_19_label**: This field is for entering a date to support pet adoption and donations.
-* **Time of Donation** (Page 20):
-	+ **pet_adoption_support_donation_form_page_20_label**: This field is for selecting a time to support pet adoption and donations.
-* **Donation Message** (Page 21):
-	+ **pet_adoption_support_donation_form_page_21_label**: This field is for entering a note or message to support pet adoption and donations.
-* **Contact Information** (Page 22):
-	+ **pet_adoption_support_donation_form_page_22_label**: This field is for entering an email address to contact the user.
-* **Additional Information** (Page 23):
-	+ **pet_adoption_support_donation_form_page_23_label**: This field is for entering any additional information to support pet adoption and donations.
-* **Pet Adoption Support Donations Form** (Page 24):
-	+ **pet_adoption_support_donation_form_page_24_label**: This is the title of the form, which is not a field to fill in but rather a label to identify the form's purpose.
-* **Pet Adoption Support Donations Form** (Page 25):
-	+ **pet_adoption_support_donation_form_page_25_label**: Similar to the first page, this is not a field to fill in but a label to identify the form's purpose.
+* **Full Name** (`donor_name`, text, required): Your name for the receipt and acknowledgment.
+* **Email Address** (`donor_email`, email, required): Where to send your receipt and program updates.
+* **Phone Number** (`donor_phone`, text, optional): Only if you are open to a call about your gift.
+* **Donation Amount** (`donation_amount`, select_one, required): $25 — Food and Supplies, $50 — Medical Care, $100 — Adoption Support, $250 — Shelter Sponsorship, or Other.
+* **Other Amount** (`other_amount`, number, optional): Enter the exact USD amount if you chose Other, e.g. 75.
+* **Donation Frequency** (`donation_frequency`, select_one, required): One-Time or Monthly.
+* **How Would You Like Your Gift Used?** (`donation_purpose`, select_multiple, optional): General Adoption Support, Medical Care, Food and Supplies, Foster Program, or Facility and Transport.
+* **Are You Interested in Adopting a Pet?** (`pet_interest`, select_one, optional): Yes — Send Adoption Information, No — Donation Only, or Already Adopting.
+* **Type of Pet You Support or Hope to Adopt** (`pet_type_interest`, text, optional): e.g. Dogs, Cats, Either.
+* **Dedication or Tribute** (`dedication`, text, optional): "In honor of..." or "In memory of..." for acknowledgments.
+* **Acknowledgment Preference** (`anonymous`, select_one, required): List My Name Publicly or Keep My Gift Anonymous.
+* **Preferred Payment Method** (`payment_method`, select_one, required): How you plan to pay — card, bank transfer, PayPal, or mailed check. Payment is completed on the next secure step; do not enter card numbers here.
+* **Message to the Rescue Team** (`comments`, text, optional): Any encouragement or note for staff and volunteers.
+* **Receipt Delivery** (`receipt_preference`, select_one, optional): Email Receipt, Mailed Receipt, or No Receipt Needed.
 
 ## Tips
+* Choose "Monthly" only if you intend ongoing support; you can cancel anytime by contacting the organization.
+* Keep dedication text brief — it may appear publicly if you chose public acknowledgment.
+* Do not enter payment card numbers, bank details, or IDs in this form. Use the secure payment page that follows.
 
-* Please ensure that you have reviewed the form carefully before submitting it.
-* Double-check that you have filled in all required fields.
-* Answer all questions truthfully and accurately.
-* If you have any doubts or questions, please contact the form administrator.
-* The form is designed to be simple and easy to use, so please do not hesitate to reach out if you encounter any difficulties.
+## Before Publishing
+* **Not an adoption application:** This is a donation form. If a donor expresses adoption interest, follow up with your separate adoption application, home check, and approval process — do not imply that a donation reserves or guarantees an animal.
+* **Financial and tax handling:** Do not promise tax deductibility in the form text. Link to your official tax-exempt disclosure and note that receipts are for record-keeping only; donors should consult a tax advisor for eligibility. Describe how recurring gifts are charged and how to cancel.
+* **Payment security:** Never collect card numbers or bank credentials in this form. Ensure the payment_method choice routes to a PCI-compliant processor and that the form itself stores no payment data. State the organization's legal name as it appears on receipts.
+* **Privacy and acknowledgments:** Honor anonymous requests end-to-end and do not publish dedication text without explicit consent. Store donor emails and phone numbers only for donation and adoption follow-up, per your data-retention and opt-out policy.

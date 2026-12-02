@@ -1,180 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: K9 Sport Liability Waiver And Release Form
+    title: K9 Sport Liability Waiver and Release Form
     pages:
     - id: 1
-      name: general_information
-      label: General Information
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Legal name of the person handling the dog at the event
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: k9_sport_event_details
-      label: K9 Sport Event Details
-      hint: null
-      type: text
+      name: participant_email
+      label: Email Address
+      hint: For sending your signed copy and event updates
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: liability_waiver
-      label: Liability Waiver
-      hint: null
+      name: participant_phone
+      label: Phone Number
+      hint: Mobile number reachable on event day
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: release_agreement
-      label: Release Agreement
-      hint: null
+      name: dog_name
+      label: Dog Name
+      hint: Name of the dog participating
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: emergency_contact_information
-      label: Emergency Contact Information
-      hint: null
+      name: dog_breed_age
+      label: Dog Breed and Age
+      hint: e.g., Border Collie, 4 years
       type: text
       options: []
       required: false
     - id: 6
-      name: k9_sports_event_host
-      label: K9 Sports Event Host
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: As listed on the event announcement — e.g., Spring Agility Trial
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: k9_sport_event_date
-      label: K9 Sport Event Date
-      hint: null
+      name: event_date
+      label: Event Date
+      hint: Date you are participating
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: k9_sport_event_start_time
-      label: K9 Sport Event Start Time
-      hint: null
-      type: time
+      name: event_location
+      label: Event Venue and Address
+      hint: Venue name and street address where the event is held
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: k9_sport_event_venue
-      label: K9 Sport Event Venue
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone not at the event we can call if needed
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: k9_sport_event_address
-      label: K9 Sport Event Address
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Mobile number for your emergency contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: k9_sport_event_organizer
-      label: K9 Sport Event Organizer
-      hint: null
+      name: veterinary_clinic
+      label: Veterinary Clinic and Phone
+      hint: Preferred clinic for your dog in case of canine emergency — or write None
       type: text
       options: []
       required: false
     - id: 12
-      name: k9_sport_event_organizer_phone
-      label: K9 Sport Event Organizer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_acknowledgment
+      label: Assumption of Risk Acknowledgment
+      hint: You confirm you understand K9 sports involve risks to you and your dog, including injury
+      type: select_one
+      options:
+      - I understand and accept the risks described
+      required: true
     - id: 13
-      name: k9_sport_event_organizer_email
-      label: K9 Sport Event Organizer Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: release_consent
+      label: Release and Indemnity Agreement
+      hint: You agree to release organizers and venue from liability to the extent permitted by law
+      type: select_one
+      options:
+      - I agree to the release and indemnity terms as presented at the event
+      required: true
     - id: 14
-      name: k9_sport_event_host_emergency_contact
-      label: K9 Sport Event Host Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rules_acknowledgment
+      label: Event Rules and Safety Agreement
+      hint: You agree to follow event rules, leash and vaccination requirements, and safety instructions
+      type: select_one
+      options:
+      - I agree to follow all event rules and safety instructions
+      required: true
     - id: 15
-      name: k9_sport_event_host_emergency_contact_phone
-      label: K9 Sport Event Host Emergency Contact Phone
-      hint: null
+      name: signature
+      label: Participant Signature (Type Your Full Name)
+      hint: Typing your name indicates you have read and agree to the terms above
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: k9_sport_event_host_emergency_contact_email
-      label: K9 Sport Event Host Emergency Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: k9_sport_liability_waiver_version
-      label: K9 Sport Liability Waiver Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: k9_sport_release_agreement_version
-      label: K9 Sport Release Agreement Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medical_clearance
-      label: Medical Clearance
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: k9_sport_liability_waiver_date
-      label: K9 Sport Liability Waiver Date
-      hint: null
+      name: signature_date
+      label: Signature Date
+      hint: Date you are signing this acknowledgment
       type: date
       options: []
-      required: false
-    - id: 21
-      name: k9_sport_liability_waiver_version
-      label: K9 Sport Liability Waiver Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: k9_sport_release_agreement_date
-      label: K9 Sport Release Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: k9_sport_release_agreement_version
-      label: K9 Sport Release Agreement Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: k9_sport_event_host_address
-      label: K9 Sport Event Host Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: k9_sport_event_host_name
-      label: K9 Sport Event Host Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

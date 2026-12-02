@@ -1,31 +1,30 @@
-# marketing_meeting_rsvp - Help Guide
+# Marketing Meeting RSVP
+
 ## Purpose
-This form is designed for event registration for marketing meetings. It helps event organizers to track attendees' information and preferences.
+The marketing team coordinator uses this form to collect firm headcounts before each marketing meeting, whether it is a weekly stand-up, a campaign review, or an all-hands planning session. Attendees confirm whether they can come, share their name, email, company, and department, and verify the date, time, and location they were invited to. Responses drive room bookings, catering orders, and the distribution list for agendas and follow-up notes.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your name and email address to ensure we can contact you with meeting updates.
-2. Choose your role in the meeting (yes or no).
-3. If you have a company, please provide it in the text field.
-4. If you have a department, please provide it in the text field.
-5. Select the date and time for the meeting.
-6. Provide the location for the meeting.
+1. Enter your full name and work email so we can match your response to the invite list.
+2. Answer Will You Attend? — Yes if you will be there, No if you cannot make it.
+3. Add your company or department if you are joining from outside the core marketing team.
+4. Check the date, time, and location against your calendar invitation and confirm they match.
 
 ## Field-by-Field Explanation
-
-* **Name** (`name`, `text`, required/optional): Please fill in your name to help us know who you are.
-* **Email** (`email`, `email`, required/optional): Fill in your email address so we can contact you.
-* **Role** (`role`, `select_one`, required/optional): Choose your role in the meeting (yes or no).
-* **Company** (`company`, `text`, required/optional): If you have a company, please provide it here.
-* **Department** (`department`, `text`, required/optional): If you have a department, please provide it here.
-* **Meeting Date** (`meeting_date`, `date`, required/optional): Select the date for the meeting.
-* **Meeting Time** (`meeting_time`, `time`, required/optional): Select the time for the meeting.
-* **Meeting Location** (`meeting_location`, `text`, required/optional): Provide the location for the meeting.
+* **Name**: Your full name as colleagues know you, used on the check-in list at the door.
+* **Email**: Where the agenda, pre-read materials, and any schedule changes are sent.
+* **Will You Attend?**: The heart of the RSVP. Choose honestly — an accurate count keeps the room size and catering right.
+* **Company**: For guests from partner agencies or other organizations. Internal staff can skip this.
+* **Department**: The team you represent, such as Sales, Product, or Finance, so the chair knows which functions are in the room.
+* **Meeting Date**: The date printed on your invitation. Re-confirming it catches mix-ups when several meetings run the same week.
+* **Meeting Time**: The start time on your invitation, useful when the team spans time zones.
+* **Meeting Location**: The conference room or video link from your invite, so we can flag it if the venue moves.
 
 ## Tips
+* Respond by the deadline on your invitation — headcounts lock 24 hours before the meeting.
+* If you answer No but want the notes, mention it to the organizer; recordings and minutes go to everyone on the invite list.
 
-* Please make sure to fill in all required fields to ensure accurate event planning.
-* If you have any special requests or preferences, feel free to include them in the "Company" and "Department" fields.
-* If you are unable to select the meeting date or time, please contact us separately to discuss alternatives.
-* If you have any questions or concerns, please don't hesitate to reach out to us.
+## Before publishing
+* Attach this form to one specific meeting series and update the default date, time, and location hints each cycle, or remove those three fields for single-event use.
+* Decide whether external guests (agencies, vendors) may respond, and say so near the Company field before sharing the link outside the team.
+* If you collect dietary needs or accessibility requests for in-person sessions, add that question rather than relying on email side channels.
+* Confirm the response deadline stated in the Tips matches how far ahead catering and room bookings actually lock.

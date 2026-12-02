@@ -1,131 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: sleepover_party_booking_form
+    title: Sleepover Party Booking Form
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Full Name
+      hint: Enter the name of the adult booking the party.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: guest_details
-      label: Guest Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Booking confirmation and details will be sent here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: party_details
-      label: Party Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number for day-of coordination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: child_name
+      label: Birthday Child's Name
+      hint: First name of the child the party is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: text
+      name: child_age
+      label: Birthday Child's Age
+      hint: Age on the party date.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: party_details_2
-      label: Party Details 2
-      hint: null
-      type: text
+      name: party_date
+      label: Preferred Party Date
+      hint: Select your first-choice date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: sleepover_details
-      label: Sleepover Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: sleepover_details_2
-      label: Sleepover Details 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: sleepover_finnish_time
-      label: Event Finish Time
-      hint: null
+      name: start_time
+      label: Party Start Time
+      hint: When guests should arrive.
       type: time
       options: []
       required: true
-    - id: 10
-      name: sleepover_finnish_report
-      label: Event Finish Report
-      hint: null
-      type: text
+    - id: 8
+      name: end_time
+      label: Party End or Pickup Time
+      hint: When the sleepover ends or morning pickup is expected.
+      type: time
       options: []
       required: true
-    - id: 11
-      name: sleepover_details_3
-      label: Sleepover Details 3
-      hint: null
-      type: text
+    - id: 9
+      name: number_of_guests
+      label: Number of Guests
+      hint: Expected number of children attending.
+      type: number
       options: []
+      required: true
+    - id: 10
+      name: venue
+      label: Party Venue
+      hint: Where the party will be held.
+      type: select_one
+      options:
+      - At Home
+      - Venue / Hall
+      - Hotel / Slumber Party Provider Site
+      - Other (describe in notes)
+      required: true
+    - id: 11
+      name: theme
+      label: Party Theme
+      hint: e.g., pajama, spa, movie night, glow party.
+      type: select_one
+      options:
+      - Pajama / Slumber
+      - Spa / Pamper
+      - Movie Night
+      - Glow / Neon
+      - Custom (describe in notes)
       required: false
     - id: 12
-      name: sleepover_party_booking_form_12
-      label: Sleepover Party Booking Form 12
-      hint: null
+      name: catering_needs
+      label: Food and Allergy Information
+      hint: List any allergies, dietary needs, or catering requests.
       type: text
       options: []
       required: false
     - id: 13
-      name: sleepover_details_4
-      label: Sleepover Details 4
-      hint: null
-      type: text
-      options: []
+      name: entertainment_addons
+      label: Entertainment or Add-Ons
+      hint: Select any extras you want to include.
+      type: select_multiple
+      options:
+      - Tents / Teepees
+      - Decorations
+      - Games / Activities
+      - Photo Booth
+      - None
       required: false
     - id: 14
-      name: sleepover_finish_report
-      label: Sleepover Finish Report
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: sleepover_start_report
-      label: Event Start Report
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: sleepover_details_5
-      label: Sleepover Details 5
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Anything else we should know — access, pets, or house rules.
       type: text
       options: []
       required: false
-    - id: 17
-      name: sleepover_finnish
-      label: Event Finish
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 18
-      name: sleepover_start
-      label: Event Start
-      hint: null
-      type: time
-      options: []
+    - id: 15
+      name: agree_to_terms
+      label: I Confirm I Am the Parent or Guardian and Accept the Booking Terms
+      hint: You confirm supervisory responsibility for the guests.
+      type: select_one
+      options:
+      - I Confirm
       required: true

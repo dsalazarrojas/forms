@@ -1,103 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: partnership_agreement_release_form
+    title: Partnership Agreement Release Form
     pages:
     - id: 1
-      name: business_partner
-      label: Business Partner
-      hint: null
+      name: partnership_name
+      label: Partnership Name
+      hint: Legal name of the partnership as shown in the agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: business_partner_name
-      label: Business Partner Name
-      hint: null
+      name: departing_partner_name
+      label: Departing Partner Name
+      hint: Full legal name of the partner being released.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: departing_partner_email
+      label: Departing Partner Email
+      hint: Contact email for notices related to the release.
+      type: email
+      options: []
+      required: true
+    - id: 4
       name: exit_date
       label: Exit Date
-      hint: null
+      hint: Date the partner's active participation ends.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: release_type
       label: Release Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: release_reason
-      label: Release Reason
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Nature of the release as defined in your agreement.
+      type: select_one
+      options:
+      - Full Release — All Obligations Discharged
+      - Partial Release — Limited Scope
+      - Mutual Release
+      - Release With Continuing Obligations
+      required: true
     - id: 6
-      name: responsibilities
-      label: Responsibilities
-      hint: null
+      name: reason_for_release
+      label: Reason for Release
+      hint: Brief reason (e.g., retirement, sale of interest, mutual agreement).
       type: text
       options: []
       required: false
     - id: 7
-      name: rights
-      label: Rights
-      hint: null
+      name: financial_settlement
+      label: Financial Settlement Summary
+      hint: Summary of capital, distributions, or payments tied to the release.
       type: text
       options: []
       required: false
     - id: 8
-      name: obligations
-      label: Obligations
-      hint: null
+      name: continuing_obligations
+      label: Continuing Obligations
+      hint: Any duties that survive the release (e.g., confidentiality, non-compete).
       type: text
       options: []
       required: false
     - id: 9
-      name: notice_period
-      label: Notice Period
-      hint: null
-      type: number
+      name: termination_date
+      label: Agreement Termination Date
+      hint: Date the underlying agreement terminates for this partner, if applicable.
+      type: date
       options: []
       required: false
     - id: 10
-      name: notice_period_units
-      label: Notice Period Units
-      hint: null
-      type: text
+      name: notice_period_end_date
+      label: Notice Period End Date
+      hint: Last day of the required notice period, if any.
+      type: date
       options: []
       required: false
     - id: 11
-      name: termination_date
-      label: Termination Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirmation that the information above reflects the parties' understanding.
+      type: select_one
+      options:
+      - I confirm the details above are accurate and agreed.
+      - I need to revise details before confirming.
+      required: true
     - id: 12
-      name: termination_reason
-      label: Termination Reason
-      hint: null
+      name: signature_name
+      label: Signature — Full Name
+      hint: Type your full legal name as your signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: notice_period_start_date
-      label: Notice Period Start Date
-      hint: null
+      name: signature_date
+      label: Signature Date
+      hint: Date you are signing this release record.
       type: date
       options: []
-      required: false
-    - id: 14
-      name: notice_period_end_date
-      label: Notice Period End Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

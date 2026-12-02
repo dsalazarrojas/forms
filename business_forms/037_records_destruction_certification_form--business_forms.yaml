@@ -1,82 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: prophets
+    title: Records Destruction Certification Form
     pages:
     - id: 1
-      name: records_destruction_form
-      label: Records Destruction Form
-      hint: null
-      type: select_one
-      options:
-      - Electronic Destruction
-      - Physical Destruction
-      - Other
-      required: false
+      name: certification_date
+      label: Certification Date
+      hint: Date this destruction is being certified.
+      type: date
+      options: []
+      required: true
     - id: 2
-      name: destroyed_by
-      label: Destroyed By
-      hint: null
-      type: select_one
-      options:
-      - Electronic Destruction
-      - Physical Destruction
-      - Other
-      required: false
-    - id: 3
-      name: who_destroyed_records
-      label: Who Destroyed Records
-      hint: null
+      name: records_description
+      label: Records Description
+      hint: Brief description of the records destroyed (e.g., HR files 2015–2017).
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: records_type
+      label: Type of Records Destroyed
+      hint: Check all formats that were destroyed.
+      type: select_multiple
+      options:
+      - Paper Documents
+      - Electronic Documents
+      - Audio or Video Files
+      - Other
+      required: true
     - id: 4
       name: date_destroyed
       label: Date Destroyed
-      hint: null
+      hint: Date the destruction was actually performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: method_destroyed
-      label: Method Destroyed
-      hint: null
+      name: destruction_method
+      label: Destruction Method
+      hint: How the records were destroyed.
       type: select_one
       options:
-      - Pulped (pulled apart)
       - Shredded
-      - Burned
+      - Pulped
+      - Burned or Incinerated
+      - Secure Electronic Wiping
       - Other
-      required: false
+      required: true
     - id: 6
-      name: records_type
-      label: Type of Records Destroyed
-      hint: null
-      type: select_multiple
-      options:
-      - Paper documents
-      - Electronic documents
-      - Audio/video files
-      - Other documents
-      required: false
+      name: destroyed_by_name
+      label: Destroyed By — Name
+      hint: Person or vendor who performed the destruction.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: reason_for_destruction
-      label: Reason For Destruction
-      hint: null
+      name: quantity_destroyed
+      label: Quantity Destroyed
+      hint: Approximate count or volume (e.g., 4 boxes, 230 files).
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: authorization_reference
+      label: Authorization Reference
+      hint: Policy, approval, or retention-schedule reference that authorized destruction.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: witness_name
+      label: Witness Name
+      hint: Person who witnessed the destruction, if any; otherwise write N/A.
       type: text
       options: []
       required: false
-    - id: 8
-      name: records_count_destroyed
-      label: Number of Records Destroyed
-      hint: null
-      type: number
+    - id: 10
+      name: certifier_name
+      label: Certifier Name
+      hint: Full name of the person certifying this record.
+      type: text
       options: []
-      required: false
-    - id: 9
-      name: records_count_remaining
-      label: Number of Records Remaining
-      hint: null
-      type: number
+      required: true
+    - id: 11
+      name: certifier_signature
+      label: Certifier Signature
+      hint: Type your full name to certify the information above is accurate.
+      type: text
       options: []
-      required: false
+      required: true

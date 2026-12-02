@@ -59,10 +59,6 @@ inputSchema:
       type: select_one
       options:
       - United Kingdom
-      - England
-      - Scotland
-      - Wales
-      - Northern Ireland
       - Other
       required: true
     - id: 9
@@ -136,8 +132,8 @@ inputSchema:
       hint: Do you need accommodations
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
       name: accessibility_details
@@ -253,8 +249,8 @@ inputSchema:
       hint: I accept the terms and conditions
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes - I accept
+      - No - I do not accept
       required: true
     - id: 31
       name: cancellation_policy
@@ -263,7 +259,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I Understand
-      - 'False'
+      - No - I do not understand
       required: true
     - id: 32
       name: data_protection
@@ -272,7 +268,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I Agree
-      - 'False'
+      - No - I do not agree
       required: true
     - id: 33
       name: additional_comments

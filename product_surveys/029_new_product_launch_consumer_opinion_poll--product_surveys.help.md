@@ -1,40 +1,29 @@
-# new_product_launch_consumer_opinion_poll - Help Guide
+# New Product Launch Consumer Opinion Poll - Help Guide
+## Purpose
+This poll collects consumer opinions about a new product before or shortly after its launch. Marketing and product teams use the responses to gauge interest, purchase intent, and which product features matter most to shoppers. It collects the respondent's age range and gender, how they heard about the product, their interest and price expectations, and optional contact details for follow-up research.
+
 ## How To Complete This Form
+To complete this form, please follow these steps:
 
-To fill out this form, follow these steps:
-
-1. Scroll through each section and provide your honest opinions and answers to the best of your ability.
-2. If you're unsure about any question, please select the "unsure" option.
-3. Make sure to complete all required fields (indicated by a *), but you can leave the optional fields empty if you prefer.
+* Select your age range and gender if you are comfortable sharing them; both are optional.
+* Choose how you heard about the product, then answer the questions about your overall interest and how likely you would be to buy it.
+* If you have an opinion on price, select the range that seems fair, and rate how satisfied you are with the product information available.
+* Mark the features that matter most to you and whether you would recommend the product.
+* Add any other feedback, then provide an email and contact permission only if you want to be invited to future research.
 
 ## Field-by-Field Explanation
+* **Age Range** (`1`, select, optional): Your age range, used to understand who is interested in the product.
+* **Gender** (`2`, select, optional): The gender you identify with, or prefer not to say.
+* **How Did You Hear About the Product?** (`3`, select multiple, required): The channels where you learned about the product.
+* **Interest in the Product** (`4`, select, required): Your overall level of interest.
+* **Likelihood to Purchase** (`5`, select, required): How likely you would be to buy the product.
+* **Preferred Price Range** (`6`, select, optional): The price range that seems fair for the product.
+* **Satisfaction With Product Information** (`7`, select, optional): How satisfied you are with the information available about the product.
+* **Features That Matter Most to You** (`8`, select multiple, optional): The product qualities that are most important to you.
+* **Would You Recommend This Product to Others?** (`9`, select, optional): Whether you would recommend the product.
+* **Additional Feedback** (`10`, text, optional): Any other thoughts about the product or its launch.
+* **Email Address** (`11`, email, optional): An email address if you would like to take part in follow-up research.
+* **May We Contact You for Future Research?** (`12`, select, optional): Whether you consent to being contacted for future surveys or interviews.
 
-* **Product Launch Details** (`product_launch_details`, `text`, required): Describe the product being launched, including its features, benefits, and any notable characteristics.
-* **Product Launch Details Rating** (`product_launch_details_rating`, `number`, required): Rate the product on a scale of 1-5, with 1 being "not at all" and 5 being "very likely".
-* **Product Launch Details Importance** (`product_launch_details_importance`, `number`, required): Rate the importance of the product on a scale of 1-5, with 1 being "not at all" and 5 being "very important".
-* **Product Launch Details Confidence** (`product_launch_details_confidence`, `number`, required): Rate how confident you are in your answer on a scale of 1-5, with 1 being "not at all" and 5 being "very confident".
-* **Demographic Details** (`demographic_details`, `text`, required): Provide your demographic information, including your age, gender, and contact preferences.
-* **Age** (`age`, `number`, required): Enter your age.
-* **Gender** (`gender`, `select_one`, required): Select your gender from the options provided.
-* **Contact Preference** (`contact_preference`, `select_multiple`, required): Select how you would like to be contacted (e.g., email, phone, none).
-* **Email** (`email`, `email`, optional): Enter your email address (if you selected "email" as a contact preference).
-* **Phone** (`phone`, `text`, optional): Enter your phone number (if you selected "phone" as a contact preference).
-* **Comments** (`comments`, `text`, optional): Provide any additional comments or feedback about the product.
-* **Purchase Intent** (`purchase_intent`, `select_one`, optional): Select how likely you are to purchase the product (e.g., very likely, somewhat likely, not likely, not at all).
-* **Purchase Frequency** (`purchase_frequency`, `select_one`, optional): Select how often you would purchase the product (e.g., daily, weekly, monthly, rarely, never).
-* **Follow-up Method** (`follow_up`, `select_multiple`, optional): Select how you would like to be followed up (e.g., email, phone, social media, none).
-* **Follow-up Frequency** (`follow_up_frequency`, `select_one`, optional): Select how often you would like to be followed up (e.g., daily, weekly, monthly, rarely, never).
-* **Follow-up Method Frequency** (`follow_up_method_frequency`, `select_one`, optional): Select how often you would like to be followed up (e.g., daily, weekly, monthly, rarely, never).
-* **Product Launch Details Frequency** (`product_launch_details_frequency`, `select_one`, optional): Select how often you would use the product (e.g., daily, weekly, monthly, rarely, never).
-* **Product Launch Details Purchase** (`product_launch_details_purchase`, `select_one`, optional): Select whether you would purchase the product (e.g., purchase, not please, unsure).
-* **Product Launch Details Satisfaction** (`product_launch_details_satisfaction`, `number`, optional): Rate your satisfaction with the product on a scale of 1-5, with 1 being "very dissatisfied" and 5 being "very satisfied".
-* **Product Launch Details Willingness to Recommend** (`product_launch_details_willingness_to_recommend`, `number`, optional): Rate how likely you are to recommend the product on a scale of 1-5, with 1 being "not at all" and 5 being "very likely".
-* **Product Launch Details Price Range** (`product_launch_details_price_range`, `select_one`, optional): Select the price range you would be willing to pay for the product (e.g., very likely, somewhat likely, not likely, not at all).
-* **Product Launch Details Satisfaction Frequency** (`product_launch_details_satisfaction_frequency`, `select_one`, optional): Select how often you would use the product (e.g., daily, weekly, monthly, rarely, never).
-* **Product Launch Details Satisfaction Level** (`product_launch_details_satisfaction_level`, `select_one`, optional): Select your level of satisfaction with the product (e.g., very satisfied, somewhat satisfied, neutral, somewhat dissatisfied, very dissatisfied).
-
-## Tips
-
-* Be honest and provide genuine feedback.
-* If you're unsure about any question, please select the "unsure" option.
-* Make sure to complete all required fields, but feel free to leave optional fields empty if you prefer.
+## Before publishing
+Poll results reflect only the people who responded, so do not present them as statistically representative of the general public unless the sample was designed and weighted for that purpose. Expressed purchase intent is not the same as actual sales, so avoid using this poll to forecast revenue. Keep any published results anonymous and do not combine a respondent's identity with their answers unless they have agreed. Contact details are for follow-up research only, so honor the permission answer and do not add respondents to marketing lists without consent. If the poll may reach people under 18, review whether your jurisdiction's child-privacy rules apply.

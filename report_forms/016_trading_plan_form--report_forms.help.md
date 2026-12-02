@@ -1,44 +1,44 @@
-# trading_plan_form - Help Guide
+# Trading Plan Form - Help Guide
+
 ## Purpose
-The trading_plan_form is designed to collect information about users' trading plans, including risk tolerance, trading styles, and other relevant details.
+This form captures a personal trading plan, including your risk tolerance, trading style, the markets you trade, and your entry and exit rules. It is used by individual traders to write down their strategy before trading and to review it later against real results. It collects your contact details, risk and return preferences, and the rules you intend to follow. This is a planning and record-keeping document, not financial advice.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Review each field carefully and provide accurate information.
-2. For fields with multiple options, select all relevant options that apply.
-3. For open-ended fields, provide as much detail as possible.
-4. Ensure that all required fields are filled out before submitting the form.
+1. Enter your name and email so the plan can be attributed to you.
+2. Enter your approximate starting capital, if you want it on record.
+3. Choose your risk tolerance and trading style from the lists.
+4. Set a maximum risk per trade and an expected return target if you have one.
+5. Select the markets you trade and describe your typical holding period.
+6. Write down your entry and exit rules in your own words.
+7. Set the plan start date and add any review notes, then submit.
 
 ## Field-by-Field Explanation
-* **title** (`trading_plan_form`, text, required/optional): This is the title of the form.
-* **first_page** (`trading_plan_form_1`, text, required/optional): This is the first page of the form.
-* **risk_tolerance** (`risk_tolerance`, number, required/optional): Enter your risk tolerance level.
-* **expected_return** (`expected_return`, number, required/optional): Enter your expected return.
-* **trading_style** (`trading_style`, select_one, required/optional): Select your trading style.
-* **entry_date** (`entry_date`, date, required/optional): Enter the date you plan to enter the market.
-* **entry_time** (`entry_time`, time, required/optional): Enter the time you plan to enter the market.
-* **notes** (`notes`, note, required/optional): Provide any additional notes about your trading plan.
-* **email** (`email`, email, required/optional): Enter your email address.
-* **phone** (`phone`, text, required/optional): Enter your phone number.
-* **risk_tollerance** (`risk_tollerance`, select_multiple, required/optional): Select your risk tolerance level.
-* **entry_time_2** (`entry_time_2`, time, required/optional): Enter the time you plan to enter the market.
-* **risk_tolerance_2** (`risk_tolerance_2`, number, required/optional): Enter your risk tolerance level.
-* **trading_plan_form_13** (`trading_plan_form_13`, text, required/optional): This is an open-ended field for additional information.
-* **trading_plan_form_14** (`trading_plan_form_14`, text, required/optional): This is another open-ended field for additional information.
-* **trading_plan_form_15** (`trading_plan_form_15`, text, required/optional): This is a third open-ended field for additional information.
-* **risk_tollerance_2** (`risk_tollerance_2`, select_multiple, required/optional): Select your risk tolerance level.
-* **risk_tollerance_3** (`risk_tollerance_3`, select_multiple, required/optional): Select your risk tolerance level.
-* **risk_tollerance_4** (`risk_tollerance_4`, select_multiple, required/optional): Select your risk tolerance level.
-* **trading_style_2** (`trading_style_2`, select_multiple, required/optional): Select your trading style.
-* **trading_style_3** (`trading_style_3`, select_multiple, required/optional): Select your trading style.
-* **trading_style_4** (`trading_style_4`, select_multiple, required/optional): Select your trading style.
-* **risk_tolerance_2** (`risk_tolerance_2`, number, required/optional): Enter your risk tolerance level.
-* **risk_tolerance_3** (`risk_tolerance_3`, number, required/optional): Enter your risk tolerance level.
-* **notes_1** (`notes_1`, note, required/optional): Provide any additional notes about your trading plan.
- 
+
+- **Trader name** (text, required): Your name or a handle you use for trading, so this plan is clearly yours.
+- **Email** (email, required): Your email address, used for follow-up and to keep your plan on file.
+- **Starting capital** (number, optional): The approximate account value this plan applies to.
+- **Risk tolerance** (select_one, required): How much account drawdown you are comfortable accepting. Very Conservative means you avoid large swings; Very Aggressive means you accept them.
+- **Maximum risk per trade** (number, optional): The most you will risk on a single trade, entered as a percentage of your account. For example, enter 1 for 1% per trade.
+- **Expected annual return** (number, optional): A planning target for the year. Treat this as a goal, not a promise of results.
+- **Trading style** (select_one, required): The approach that best matches how you trade, from scalping and day trading up to long-term investing.
+- **Markets you trade** (select_multiple, optional): Select all the markets you plan to trade under this plan.
+- **Typical holding period** (text, optional): How long you usually hold a position, such as minutes, days, or weeks.
+- **Entry rules** (text, optional): Describe the signals or conditions that trigger you to open a trade.
+- **Exit rules** (text, optional): Describe when you take profit or cut a loss.
+- **Plan start date** (date, required): The date this version of your plan takes effect.
+- **Review notes** (note, optional): Record your results and any adjustments before your next plan review.
+
 ## Tips
-* Ensure that all required fields are filled out before submitting the form.
-* Review each field carefully and provide accurate information.
-* Use the hints and labels as a guide to ensure that you provide the correct information.
-* If you need help or have questions, don't hesitate to ask.
+
+- Be specific about your entry and exit rules; vague plans are hard to follow or review.
+- Update the plan whenever your strategy changes and set a new start date.
+- Review the plan regularly against your actual trade results.
+
+## Before publishing
+
+- This form records a personal plan and must not be presented as financial advice or a recommendation of any strategy.
+- Do not imply that filling it out produces guaranteed returns; expected return is a planning target only.
+- Keep the capital figure and contact details private, and store responses securely since they are financial in nature.
+- If you share this form publicly, make sure it does not collect more personal data than you actually need.

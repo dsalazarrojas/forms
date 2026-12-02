@@ -1,200 +1,30 @@
-<Thinking> 
-
-This form is used to assess employees' knowledge and confidence in safety practices within an organization. It is designed to help identify potential safety concerns and areas that require additional training or support. The form is intended to be completed by employees, possibly during a meeting or as part of their performance evaluation. The assessment is not a one-time event but rather a continuous process to ensure employees are aware of and adhere to safety protocols. It is crucial to complete this form accurately and thoroughly to provide a comprehensive picture of the organization's safety culture.
-
-Before starting the form, please ensure you have not completed it recently or as part of another evaluation process. This will help ensure that your responses are not influenced by previous assessments and provide an accurate representation of your current knowledge and practices.
-
-</Thinking>
-
 # Knowledge Assessment On Safety Practices - Help Guide
 ## Purpose
-The Knowledge Assessment On Safety Practices form is designed to evaluate employees' knowledge and confidence in various aspects of safety practices. This form helps identify potential safety concerns and areas that require additional training or support.
+This form asks employees to rate their own knowledge and confidence in workplace safety practices, so supervisors can target training where it is most needed. It is used by teams in healthcare and other safety-sensitive settings as part of regular safety reviews, not as a replacement for formal training. It collects self-assessments of safety knowledge, confidence, emergency-plan and incident-reporting awareness, training history and certifications, and any hazards or concerns the employee has noticed.
 
 ## How To Complete This Form
-1. Select the options that best describe your knowledge and confidence in each of the safety practices listed below.
-2. Please answer each question as accurately as possible based on your current knowledge and practices.
-3. Ensure that you have not completed this form recently or as part of another evaluation process to avoid duplication of effort.
+1. Answer each question based on your current knowledge and day-to-day experience. There are no right or wrong answers - this is a self-assessment.
+2. For questions that ask you to "select all that apply," choose every option that fits. Skip the ones that do not.
+3. Where a question is optional, only complete it if it applies to you.
+4. Use the Safety Concerns field at the end to flag anything specific you think should be addressed.
+5. If you are unsure about a term (for example, what counts as "formal training"), answer based on your best understanding and note the uncertainty.
 
 ## Field-by-Field Explanation
+* **Safety Knowledge Rating** (`safety_knowledge_rating`): How you would rate your current knowledge of workplace safety practices, from Very High to Very Low.
+* **Confidence in Safety Practices** (`safety_practice_confidence`): How confident you are applying safety practices during your daily work.
+* **Training Needs** (`safety_training_needs`): Topics you would like additional training on. Select all that apply.
+* **Emergency Plan Knowledge** (`emergency_plan_knowledge`): Whether you know your facility's emergency evacuation plan and your role in it.
+* **Hazards in Your Work Area** (`hazard_awareness`): The types of hazards present in your work area, if any. Select all that apply.
+* **Safety Equipment You Are Trained to Use** (`safety_equipment_trained`): The safety equipment you have been trained to use. Select all that apply.
+* **Equipment Inspection Training** (`equipment_inspection_training`): Whether you have received training on inspecting the safety equipment you use.
+* **Incident Reporting Knowledge** (`incident_reporting_knowledge`): Whether you know how and where to report a safety incident or near miss.
+* **Last Safety Training** (`last_safety_training`): When you last completed formal safety training.
+* **Safety Certifications** (`safety_certifications`): Certifications you currently hold. Select all that apply, or leave blank if none.
+* **Training Hours in the Last Year** (`training_hours_last_year`): Approximately how many hours of safety training you completed in the last year.
+* **Safety Concerns** (`safety_concerns`): Any safety concerns you have noticed that you would like addressed.
 
-* **Employee Safety Knowledge** (Employee Safety Knowledge, Select Multiple, required: false)
-	+ This question assesses your current knowledge of safety practices.
-	+ Select all options that apply to you:
-		- Very High
-		- High
-		- Average
-		- Low
-		- Very Low
-* **Confidence in Safety Practices** (Confidence in Safety Practices, Select One, required: false)
-	+ This question evaluates your level of confidence in the safety practices within your work environment.
-	+ Select the option that best describes your confidence:
-		- Highly Confident
-		- Somewhat Confident
-		- Not Confident
-		- Very Uncertain
-* **Training Needs** (Training Needs, Select Multiple, required: false)
-	+ This question identifies areas where you may require additional training or support.
-	+ Select all options that apply to you:
-		- None
-		- Basic
-		- Intermediate
-		- Advanced
-		- Specialized
-* **Safety Concerns** (Safety Concerns, Select Multiple, required: false)
-	+ This question helps identify potential safety concerns that require attention.
-	+ Select all options that apply to you:
-		- No Concerns
-		- Some Concerns
-		- Many Concerns
-		- Several Concerns
-		- All Concerns
-* **Emergency Plan** (Emergency Plan, Select One, required: false)
-	+ This question evaluates your understanding of the emergency plan in place.
-	+ Select 'True' if you are aware of the emergency plan and its procedures.
-* **Safety Equipment** (Safety Equipment, Select Multiple, required: false)
-	+ This question assesses your knowledge of safety equipment available.
-	+ Select all options that apply to you:
-		- Fire Extinguishers
-		- First Aid Kit
-		- Safety Harness
-		- Other
-* **Supervision** (Supervision, Select Multiple, required: false)
-	+ This question evaluates your level of supervision in safety practices.
-	+ Select all options that apply to you:
-		- None
-		- Basic
-		- Intermediate
-		- Advanced
-		- Specialized
-* **Hazards** (Hazards, Select Multiple, required: false)
-	+ This question identifies potential hazards in your work environment.
-	+ Select all options that apply to you:
-		- Physical
-		- Chemical
-		- Biological
-		- Electromagnetic
-		- Other
-* **Emergency Contact** (Emergency Contact, Select One, required: false)
-	+ This question evaluates your awareness of emergency contacts and procedures.
-	+ Select 'True' if you are aware of emergency contacts and procedures.
-* **Emergency Contact Person** (Emergency Contact Person, Select Multiple, required: false)
-	+ This question assesses your knowledge of emergency contacts.
-	+ Select all options that apply to you:
-		- None
-		- Family Member
-		- Spouse
-		- Other
-* **Safety Training Hours** (Safety Training Hours, Select Multiple, required: false)
-	+ This question evaluates your level of safety training.
-	+ Select all options that apply to you:
-		- 0
-		- 1
-		- 2
-		- 3
-		- 4
-		- 5
-		- 6
-		- 7
-		- 8
-* **Safety Training Frequency** (Safety Training Frequency, Select Multiple, required: false)
-	+ This question assesses your frequency of safety training.
-	+ Select all options that apply to you:
-		- Never
-		- Less Than 1 Year
-		- 1-2 Years
-		- 2-5 Years
-		- More Than 2 Years
-* **Certification** (Certification, Select Multiple, required: false)
-	+ This question evaluates your level of certification.
-	+ Select all options that apply to you:
-		- None
-		- Certified Safety Professional
-		- Certified Emergency Responder
-* **Equipment Inspection** (Equipment Inspection, Select Multiple, required: false)
-	+ This question assesses your knowledge of equipment inspection.
-	+ Select 'True' if you are aware of equipment inspection procedures.
-* **Hazmat Training** (Hazmat Training, Select Multiple, required: false)
-	+ This question evaluates your level of hazmat training.
-	+ Select 'True' if you are aware of hazmat training procedures.
-* **Equipment Maintenance** (Equipment Maintenance, Select Multiple, required: false)
-	+ This question assesses your knowledge of equipment maintenance.
-	+ Select 'True' if you are aware of equipment maintenance procedures.
-* **Equipment Testing** (Equipment Testing, Select Multiple, required: false)
-	+ This question evaluates your level of equipment testing.
-	+ Select 'True' if you are aware of equipment testing procedures.
-* **Calibration** (Calibration, Select Multiple, required: false)
-	+ This question assesses your knowledge of equipment calibration.
-	+ Select 'True' if you are aware of equipment calibration procedures.
-* **Equipment Documentation** (Equipment Documentation, Select Multiple, required: false)
-	+ This question evaluates your level of equipment documentation.
-	+ Select 'True' if you are aware of equipment documentation procedures.
-* **Safety Equipment Records** (Safety Equipment Records, Select Multiple, required: false)
-	+ This question assesses your knowledge of safety equipment records.
-	+ Select 'True' if you are aware of safety equipment records procedures.
-* **Equipment Labels** (Equipment Labels, Select Multiple, required: false)
-	+ This question evaluates your level of equipment labeling.
-	+ Select 'True' if you are aware of equipment labeling procedures.
-* **Equipment Stickers** (Equipment Stickers, Select Multiple, required: false)
-	+ This question assesses your knowledge of equipment stickers.
-	+ Select 'True' if you are aware of equipment sticker procedures.
-* **Equipment Tags** (Equipment Tags, Select Multiple, required: false)
-	+ This question evaluates your level of equipment tagging.
-	+ Select 'True' if you are aware of equipment tagging procedures.
-* **Equipment Label Color Coding** (Equipment Label Color Coding, Select Multiple, required: false)
-	+ This question assesses your knowledge of equipment label color coding.
-	+ Select 'True' if you are aware of equipment label color coding procedures.
-* **Equipment Labeling** (Equipment Labeling, Select Multiple, required: false)
-	+ This question evaluates your level of equipment labeling.
-	+ Select 'True' if you are aware of equipment labeling procedures.
-* **Safety Equipment Color Coding** (Safety Equipment Color Coding, Select Multiple, required: false)
-	+ This question assesses your knowledge of safety equipment color coding.
-	+ Select 'True' if you are aware of safety equipment color coding procedures.
-* **Equipment Tagging** (Equipment Tagging, Select Multiple, required: false)
-	+ This question evaluates your level of equipment tagging.
-	+ Select 'True' if you are aware of equipment tagging procedures.
-* **Equipment Inspection Frequency** (Equipment Inspection Frequency, Select Multiple, required: false)
-	+ This question assesses your knowledge of equipment inspection frequency.
-	+ Select all options that apply to you:
-		- Never
-		- 1-2 Months
-		- 1-4 Months
-		- 4-6 Months
-		- More Than 4 Months
-* **Equipment Last Inspection Date** (Equipment Last Inspection Date, Date, required: false)
-	+ This question evaluates your knowledge of equipment last inspection date.
-* **Equipment Last Inspection Interval** (Equipment Last Inspection Interval, Number, required: false)
-	+ This question assesses your knowledge of equipment last inspection interval.
-* **Equipment Last Inspection Duration** (Equipment Last Inspection Duration, Number, required: false)
-	+ This question evaluates your knowledge of equipment last inspection duration.
-* **Last Equipment Inspection Frequency** (Last Equipment Inspection Frequency, Select Multiple, required: false)
-	+ This question assesses your knowledge of last equipment inspection frequency.
-	+ Select all options that apply to you:
-		- Never
-		- 1-2 Months
-		- 1-4 Months
-		- 4-6 Months
-		- More Than 4 Months
-* **Last Equipment Inspection Status** (Last Equipment Inspection Status, Select One, required: false)
-	+ This question evaluates your knowledge of last equipment inspection status.
-	+ Select one of the following options:
-		- In Progress
-		- Not Started
-		- Complete
-* **Last Equipment Inspection Date Status** (Last Equipment Inspection Date Status, Select One, required: false)
-	+ This question assesses your knowledge of last equipment inspection date status.
-	+ Select one of the following options:
-		- In Progress
-		- Not Started
-		- Complete
-* **Last Equipment Inspection Interval Status** (Last Equipment Inspection Interval Status, Select One, required: false)
-	+ This question evaluates your knowledge of last equipment inspection interval status.
-	+ Select one of the following options:
-		- In Progress
-		- Not Started
-		- Complete
-* **Last Equipment Inspection Duration Status** (Last Equipment Inspection Duration Status, Select One, required: false)
-	+ This question assesses your knowledge of last equipment inspection duration status.
-	+ Select one of the following options:
-		- In Progress
-		- Not Started
-		- Complete
+## Before publishing
+- This is a self-reported knowledge assessment, not a verified test of competence. Do not use it as the basis for a certification, disciplinary action, or a determination that someone is "safe to work." Pair it with actual training records and hands-on verification.
+- Do not imply that completing the assessment satisfies any regulatory or facility training requirement. Check with your safety officer about what documentation is legally required.
+- Keep responses confidential so employees feel safe reporting hazards honestly; publish and store the form in line with your organization's HR and workplace-safety policies.
+- Avoid wording that pressures a specific answer. Frame every question as a neutral self-assessment and make it clear that low ratings simply point to training needs.

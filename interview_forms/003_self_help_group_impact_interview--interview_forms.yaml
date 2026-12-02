@@ -1,204 +1,188 @@
 inputSchema:
   type: object
   properties:
-    title: self_help_group_impact_interview
+    title: Self-Help Group Impact Interview
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Introduction
+      hint: Use this space to note who is being interviewed, the group being assessed, and the purpose of the interview.
       type: note
       options: []
       required: false
     - id: 2
-      name: self_help_group_outcomes
-      label: self-help group outcomes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: group_name
+      label: Self-Help Group Name
+      hint: Name of the self-help group being assessed.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: participant_participation
-      label: participant participation
-      hint: null
+      name: respondent_role
+      label: Your Role
+      hint: Select how you are involved with the group.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Group Facilitator
+      - Group Participant
+      - Family Member
+      - Researcher or Evaluator
+      - Community Partner
+      required: true
     - id: 4
-      name: participant_satisfaction
-      label: participant satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      name: interview_date
+      label: Interview Date
+      hint: Date the interview is conducted.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: program_relevance
-      label: program relevance
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: group_purpose
+      label: Group Purpose
+      hint: Briefly state the purpose of the self-help group.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: participant_engagement
-      label: participant engagement
-      hint: null
-      type: select_one
+      name: outcomes_measured
+      label: Outcomes Assessed
+      hint: Select the outcomes the group aims to influence.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Confidence
+      - Coping skills
+      - Social connection
+      - Knowledge of the condition
+      - Quality of life
+      - Practical support
       required: false
     - id: 7
-      name: program_relevance_scale
-      label: program relevance scale
-      hint: null
-      type: number
+      name: outcomes_impact
+      label: Overall Impact Rating
+      hint: Rate the group's overall impact on participants so far.
+      type: select_one
+      options:
+      - Significant positive impact
+      - Some positive impact
+      - Neutral
+      - Negative impact
+      - Cannot tell yet
+      required: true
+    - id: 8
+      name: participation
+      label: Participant Participation
+      hint: How actively do participants take part in the group?
+      type: select_one
+      options:
+      - Very active
+      - Somewhat active
+      - Minimal
+      - Unclear
+      required: true
+    - id: 9
+      name: satisfaction
+      label: Participant Satisfaction
+      hint: Overall, how satisfied do participants appear with the group?
+      type: select_one
+      options:
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Unclear
+      required: true
+    - id: 10
+      name: engagement_details
+      label: Engagement Details
+      hint: Describe examples of participation and engagement you observed.
+      type: text
       options: []
       required: false
-    - id: 8
-      name: outcomes_measured
-      label: outcomes measured
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: impact_measured
-      label: impact measured
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: participant_feedback
-      label: participant feedback
-      hint: null
+    - id: 11
+      name: feedback_collected
+      label: Was Feedback Collected?
+      hint: Has participant feedback been formally collected?
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 11
-      name: program_outcome_scale
-      label: program outcome scale
-      hint: null
-      type: number
-      options: []
-      required: false
+      - In Progress
+      required: true
     - id: 12
-      name: participant_engagement_scale
-      label: participant engagement scale
-      hint: null
-      type: number
+      name: feedback_summary
+      label: Feedback Summary
+      hint: Summarize the main themes from participant feedback.
+      type: text
       options: []
       required: false
     - id: 13
-      name: self_help_group_characteristics
-      label: self-help group characteristics
-      hint: null
+      name: group_characteristics
+      label: Group Characteristics
+      hint: Select characteristics that describe this group.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Peer-led
+      - Professionally facilitated
+      - Condition-specific
+      - Open to new members
+      - Online
+      - In person
       required: false
     - id: 14
-      name: self_help_group_characteristics_scale
-      label: self-help group characteristics scale
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
       name: participant_characteristics
-      label: participant characteristics
-      hint: null
+      label: Participant Characteristics
+      hint: Select characteristics that broadly describe the participants.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Newly diagnosed
+      - Long-term members
+      - Mixed age groups
+      - Mixed backgrounds
+      - Caregivers
+      - Self-referred
       required: false
+    - id: 15
+      name: program_relevance
+      label: Program Relevance
+      hint: How relevant is the group to the wider program or service it sits within?
+      type: select_one
+      options:
+      - Highly relevant
+      - Somewhat relevant
+      - Not relevant
+      - Unclear
+      required: true
     - id: 16
-      name: participant_characteristics_scale
-      label: participant characteristics scale
-      hint: null
-      type: number
+      name: impact_notes
+      label: Impact Notes
+      hint: Describe the impact the group has had on participants' lives, with examples where possible.
+      type: text
       options: []
       required: false
     - id: 17
-      name: participant_outcomes
-      label: participant outcomes
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: challenges
+      label: Challenges and Barriers
+      hint: Note any challenges or barriers to the group having more impact.
+      type: text
+      options: []
       required: false
     - id: 18
-      name: participant_outcomes_scale
-      label: participant outcomes scale
-      hint: null
-      type: number
+      name: recommendations
+      label: Recommendations
+      hint: What could improve the group's impact going forward?
+      type: text
       options: []
       required: false
     - id: 19
-      name: participant_satisfaction_scale
-      label: participant satisfaction scale
-      hint: null
-      type: number
+      name: interviewer_name
+      label: Interviewer Name
+      hint: Name of the person conducting the interview.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 20
-      name: participant_satisfaction
-      label: participant satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 21
-      name: self_help_group_outcome_scale
-      label: self-help group outcome scale
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: participant_characteristics_description
-      label: participant characteristics description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_outcomes_description
-      label: participant outcomes description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: participant_satisfaction_description
-      label: participant satisfaction description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: program_outcomes_description
-      label: program outcomes description
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Anything else relevant to the interview record.
       type: text
       options: []
       required: false

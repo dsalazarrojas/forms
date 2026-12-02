@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: employee_retention_specialist_onboarding_form
+    title: Employee Retention Specialist Onboarding
     pages:
     - id: 1
       name: employee_retention_specialist_details
-      label: Employee Retention Specialist Details
-      hint: null
+      label: Employee ID
+      hint: Enter the HR-assigned identifier, or PENDING if one has not been generated yet.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
       name: first_name
-      label: First Name
-      hint: null
+      label: First name
+      hint: Legal first name exactly as it appears in the hiring paperwork.
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
-      label: Last Name
-      hint: null
+      label: Last name
+      hint: Legal last name exactly as it appears in the hiring paperwork.
       type: text
       options: []
       required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Personal email
+      hint: Used for pre-start communication before company accounts exist.
       type: email
       options: []
       required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Personal phone
+      hint: A reachable number during the notice period and first week.
       type: text
       options: []
       required: true
     - id: 6
       name: job_title
-      label: Job Title
-      hint: null
+      label: Primary job title
+      hint: Should match the title in the signed offer letter.
       type: text
       options: []
       required: true
     - id: 7
       name: department
-      label: Department
-      hint: null
+      label: Primary department
+      hint: The team this specialist reports into.
       type: text
       options: []
       required: true
     - id: 8
       name: job_status
-      label: Job Status
-      hint: null
+      label: Employment status
+      hint: Choose Active, Inactive, or Onboarding as of today.
       type: select_one
       options:
       - Active
@@ -64,88 +64,88 @@ inputSchema:
       required: true
     - id: 9
       name: hire_date
-      label: Hire Date
-      hint: null
+      label: Start date
+      hint: The agreed first day of employment.
       type: date
       options: []
       required: true
     - id: 10
       name: work_email
-      label: Work Email
-      hint: null
+      label: Work email
+      hint: Company address once IT issues it. Leave blank if not yet provisioned.
       type: email
       options: []
-      required: true
+      required: false
     - id: 11
       name: work_phone
-      label: Work Phone
-      hint: null
+      label: Work phone
+      hint: Extension or company mobile once assigned. Leave blank if not yet issued.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
       name: job_title_2
-      label: Job Title 2
-      hint: null
+      label: Second role or assignment title
+      hint: Fill in only if the specialist holds a second concurrent role.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
       name: department_2
-      label: Department 2
-      hint: null
+      label: Second department
+      hint: Team that owns the second role.
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
       name: job_status_2
-      label: Job Status 2
-      hint: null
+      label: Second role status
+      hint: Status of the second assignment alone. Choose Active, Inactive, or Onboarding.
       type: select_one
       options:
       - Active
       - Inactive
       - Onboarding
-      required: true
+      required: false
     - id: 15
       name: hire_date_2
-      label: Hire Date 2
-      hint: null
+      label: Second role start date
+      hint: First day of the second assignment.
       type: date
       options: []
-      required: true
+      required: false
     - id: 16
       name: work_email_2
-      label: Work Email 2
-      hint: null
+      label: Second role work email
+      hint: Alias tied to the second role, if one exists.
       type: email
       options: []
-      required: true
+      required: false
     - id: 17
       name: work_phone_2
-      label: Work Phone 2
-      hint: null
+      label: Second role work phone
+      hint: Line tied to the second role, if any.
       type: text
       options: []
-      required: true
+      required: false
     - id: 18
       name: job_title_3
-      label: Job Title 3
-      hint: null
+      label: Third role or assignment title
+      hint: Fill in only for a third concurrent assignment.
       type: text
       options: []
       required: false
     - id: 19
       name: department_3
-      label: Department 3
-      hint: null
+      label: Third department
+      hint: Team that owns the third role.
       type: text
       options: []
       required: false
     - id: 20
       name: job_status_3
-      label: Job Status 3
-      hint: null
+      label: Third role status
+      hint: Status of the third assignment alone.
       type: select_one
       options:
       - Active
@@ -154,36 +154,36 @@ inputSchema:
       required: false
     - id: 21
       name: hire_date_3
-      label: Hire Date 3
-      hint: null
+      label: Third role start date
+      hint: First day of the third assignment.
       type: date
       options: []
       required: false
     - id: 22
       name: work_email_3
-      label: Work Email 3
-      hint: null
+      label: Third role work email
+      hint: Alias tied to the third role, if any.
       type: email
       options: []
       required: false
     - id: 23
       name: work_phone_3
-      label: Work Phone 3
-      hint: null
+      label: Third role work phone
+      hint: Line tied to the third role, if any.
       type: text
       options: []
       required: false
     - id: 24
       name: job_title_4
-      label: Job Title 4
-      hint: null
+      label: Fourth role or assignment title
+      hint: Rare. Check with HR before recording a fourth concurrent role.
       type: text
       options: []
       required: false
     - id: 25
       name: department_4
-      label: Department 4
-      hint: null
+      label: Fourth department
+      hint: Team approved to own the fourth role.
       type: text
       options: []
       required: false

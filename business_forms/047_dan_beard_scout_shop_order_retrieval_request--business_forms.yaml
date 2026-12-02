@@ -1,79 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: dan-beard-scout-shop-order-retrieval-request
+    title: Dan Beard Scout Shop Order Retrieval Request
     pages:
     - id: 1
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Customer Full Name
+      hint: Enter your full name exactly as it appears on the order confirmation
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_number
-      label: Contact Number
-      hint: null
-      type: number
+      label: Primary Phone Number
+      hint: Enter the best phone number to reach you about this order
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: order_id
-      label: Order Id
-      hint: null
-      type: number
+      label: Order Number or ID
+      hint: Found on your receipt or confirmation email, for example DB-2024-12345
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: select_one_field
-      label: Select One Field
-      hint: null
+      name: has_confirmation
+      label: Do You Have Your Order Confirmation Available?
+      hint: Select Yes if you can provide a confirmation number or receipt
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 5
-      name: select_multiple_field
-      label: Select Multiple Field
-      hint: null
+      name: assistance_needed
+      label: What Assistance Do You Need?
+      hint: Select all that apply to your request
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Check Order Status
+      - Track Shipment
+      - Change or Cancel Items
+      - Payment or Refund Question
+      - Pickup Arrangement
+      required: true
     - id: 6
-      name: date_field
-      label: Date Field
-      hint: null
+      name: order_date
+      label: Original Order Date
+      hint: Approximate date you placed the order, if known
       type: date
       options: []
       required: false
     - id: 7
-      name: time_field
-      label: Time Field
-      hint: null
+      name: preferred_contact_time
+      label: Preferred Contact Time
+      hint: When should staff call you back, for example mornings or afternoons
       type: time
       options: []
       required: false
     - id: 8
-      name: note_field
-      label: Note Field
-      hint: null
+      name: order_details
+      label: Additional Order Details
+      hint: Describe items ordered, quantities, or any special instructions from your order
       type: note
       options: []
       required: false
     - id: 9
       name: email_field
-      label: Email Field
-      hint: null
+      label: Email Address
+      hint: Enter the email associated with the order for status updates
       type: email
       options: []
-      required: false
+      required: true
     - id: 10
-      name: phone_field
-      label: Phone Field
-      hint: null
+      name: alternate_phone
+      label: Alternate Phone Number
+      hint: Optional second number if the primary number is unavailable
       type: text
       options: []
       required: false

@@ -1,51 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: eating_disorder_questionnaire
+    title: Eating Disorder Questionnaire
     pages:
     - id: 1
       name: introduction
-      label: What is an eating disorder
-      hint: null
-      type: text
+      label: About This Questionnaire
+      hint: This short questionnaire asks about your eating habits and how you feel about food. It is a self-screening tool for your own awareness and does not diagnose an eating disorder. If anything upsets you or you need support, contact a healthcare professional or a support helpline.
+      type: note
       options: []
       required: false
     - id: 2
-      name: demographics
-      label: demographic_info
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: eating_habits
-      label: eating_habits
-      hint: null
+      name: age_group
+      label: Age Group
+      hint: Choose the range that includes your age. Optional.
       type: select_one
       options:
-      - 'Yes'
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 or over
+      required: false
+    - id: 3
+      name: eat_regularly
+      label: Do you usually eat regular meals?
+      hint: By regular meals we mean roughly consistent meals or snacks through the day.
+      type: select_one
+      options:
       - 'No'
-      required: false
+      - 'Yes'
+      required: true
     - id: 4
-      name: emotional_stressors
-      label: emotional_stressors
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: skip_meals
+      label: In the past month, have you skipped meals on purpose?
+      hint: Count times you chose to skip a meal to control your weight or what you ate.
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
+      required: true
     - id: 5
+      name: worried_about_eating
+      label: How often do you worry about food or eating?
+      hint: Think about the past month when answering.
+      type: select_one
+      options:
+      - Rarely
+      - Sometimes
+      - Often
+      - Almost always
+      required: true
+    - id: 6
+      name: thoughts_about_eating
+      label: How much of your typical day is taken up by thoughts about food, weight, or body shape?
+      hint: Choose the option that comes closest.
+      type: select_one
+      options:
+      - Little or none
+      - A little
+      - A lot
+      - Most of my day
+      required: false
+    - id: 7
       name: eating_patterns
-      label: eating_patterns
-      hint: null
+      label: Which of the following have you done in the past 3 months?
+      hint: Select all that apply. These are sensitive questions — answer only what you are comfortable with.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Eaten very large amounts in one sitting
+      - Made myself vomit
+      - Used laxatives or diet pills
+      - Exercised to compensate for eating
+      - None of these
       required: false
-    - id: 6
-      name: eating_disorder_history
-      label: eating_disorder_history
-      hint: null
-      type: date
-      options: []
+    - id: 8
+      name: feelings_about_eating
+      label: Do your eating habits make you feel guilty, ashamed, or out of control?
+      hint: Choose the option that best describes how you feel.
+      type: select_one
+      options:
+      - 'No'
+      - Sometimes
+      - Often
+      - Almost always
+      required: true
+    - id: 9
+      name: weight_concerns
+      label: Are you concerned that your weight or eating habits are affecting your health?
+      hint: This is about your own concerns, not what others think.
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
+      required: false
+    - id: 10
+      name: concerns_duration
+      label: How long have you had these concerns?
+      hint: Roughly how long your current eating concerns have been present.
+      type: select_one
+      options:
+      - Less than 3 months
+      - 3 to 12 months
+      - More than a year
+      required: false
+    - id: 11
+      name: help_needed
+      label: Would you like information about eating disorder support resources?
+      hint: If you answer Yes, we will share contact details for support services.
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
       required: false

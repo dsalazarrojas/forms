@@ -1,46 +1,38 @@
 # Learning Management System Handoff - Help Guide
 ## Purpose
-This form is used to document the handoff between owners of a training management system. It collects information necessary for a smooth transition, including the details of the current and new owners, training programs, and other relevant data.
+This form documents the transfer of ownership of a learning management system (LMS) from one staff member to another. It is used by training and education teams to record both owners, the transition date, and the training completed during handoff. It collects contact details, system and document information, training logistics, and transition notes so the new owner has a complete record.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
-1. Enter the ID of the form that corresponds with this handoff.
-2. Enter the name and email of the current owner.
-3. Enter the date of the transition.
-4. Enter the name and email of the new owner.
-5. Enter the details of the transition.
-6. Select the relevant training program(s) and document type(s) involved in the transition.
-7. Enter any additional training data, training time, and training duration.
-8. Select the status of the training.
-9. Enter any additional comments or notes about the training.
-10. Repeat steps 6-9 for any additional training information if necessary.
+
+1. In the Handoff Details section, enter the names and work emails of the current and new owners.
+2. Choose the transition date and, if available, provide the LMS system URL.
+3. In the Training Details section, select the training program and the documents being transferred.
+4. Enter the training date, time, and duration, and set the training status.
+5. Add any training comments, then describe the full transition in Transition Details.
+6. Review and submit the form.
 
 ## Field-by-Field Explanation
 
-* **form_id**: Enter the ID of the form that corresponds with this handoff. (Required)
-* **owner_name**: Enter the name of the current owner. (Required)
-* **owner_email**: Enter the email of the current owner. (Required)
-* **transition_date**: Enter the date of the transition. (Required)
-* **new_owner_name**: Enter the name of the new owner. (Required)
-* **new_owner_email**: Enter the email of the new owner. (Required)
-* **transition_details**: Enter the details of the transition. (Required)
-* **system_url**: This field is not required and can be left empty if no system URL is provided. (Optional)
-* **training_program**: Select the training program involved in this transition. (Required)
-* **document_type**: Select the document type involved in this transition. (Required)
-* **notes**: This field is not required and can be left empty if no notes are provided. (Optional)
-* **form_submission_url**: This field is not required and can be left empty if no form submission URL is provided. (Optional)
-* **training_data**: Enter additional training data. (Required)
-* **training_time**: Enter the time spent on training. (Required)
-* **training_duration**: Enter the duration of the training. (Required)
-* **training_status**: Select the status of the training. (Required)
-* **training_comments**: Enter additional comments about the training. (Required)
-* **training_notes**: This field is not required and can be left empty if no notes are provided. (Optional)
-* **form_submission_url**: This field is not required and can be left empty if no form submission URL is provided. (Optional)
-* **system_url**: This field is not required and can be left empty if no system URL is provided. (Optional)
-* **training_program_2**: Select the training program involved in this transition. (Required)
-* **document_type_2**: Select the document type involved in this transition. (Required)
-* **notes_2**: This field is not required and can be left empty if no notes are provided. (Optional)
-* **form_submission_url_2**: This field is not required and can be left empty if no form submission URL is provided. (Optional)
-* **assigned_to**: Select the person assigned to the new owner. (Required)
+* **Current Owner Name** (`current_owner_name`, text, required): The person currently responsible for the learning management system.
+* **Current Owner Email** (`current_owner_email`, email, required): The work email of the current owner.
+* **New Owner Name** (`new_owner_name`, text, required): The person taking over responsibility for the system.
+* **New Owner Email** (`new_owner_email`, email, required): The work email of the new owner.
+* **Transition Date** (`transition_date`, date, required): The date ownership officially changes over.
+* **LMS System URL** (`system_url`, text, optional): Link to the learning management system or course page being handed off.
+* **Training Program** (`training_program`, select_one, required): The program the training covers; choose "Other" if none of the listed options apply.
+* **Documents Being Transferred** (`document_type`, select_multiple, required): Select every type of material being handed over, such as user guides or admin credentials.
+* **Training Date** (`training_date`, date, required): The date the handoff training took place or is scheduled.
+* **Training Time** (`training_time`, time, required): The time the handoff training took place or is scheduled.
+* **Training Duration (Hours)** (`training_duration`, number, required): Total length of the training in hours.
+* **Training Status** (`training_status`, select_one, required): Whether the training is In Progress, Completed, or Canceled.
+* **Training Comments** (`training_comments`, text, optional): Notes about what the training covered.
+* **Transition Details** (`transition_details`, text, required): A description of what is being handed over and anything the new owner must know, such as pending tasks or known issues.
+* **Additional Notes** (`additional_notes`, text, optional): Any other information relevant to the handoff.
 
-Note: Ensure that you provide valid and accurate information when filling out this form to ensure a smooth handoff process. If you are unsure about any field, please consult the relevant documentation or contact the owner of the form for further assistance.
+## Before publishing
+- Do not ask for passwords or sensitive credentials in this form; admin credentials should be transferred through your organization's approved secure channel, not a survey form.
+- Update the Training Program options to match the actual programs your organization runs, and remove any that do not apply.
+- Replace the placeholder example in this guide with your team's actual handoff procedure if you have one.
+- Confirm that the new owner's account access will be granted by the transition date, and that this form feeds the workflow that actually triggers that access.
+- This form is for internal record-keeping; keep it restricted to staff who participate in LMS administration.

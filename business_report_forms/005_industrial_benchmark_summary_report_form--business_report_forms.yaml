@@ -1,190 +1,202 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_benchmark_summary_report_form
+    title: Industrial Benchmark Summary Report
     pages:
     - id: 1
-      name: industrial_benchmark
-      label: Industrial Benchmark
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: benchmark_title
+      label: Benchmark Title
+      hint: Enter the name of the benchmark being reported (e.g., Overall Equipment Effectiveness or Energy per Unit).
+      type: text
+      options: []
       required: true
     - id: 2
       name: company_name
-      label: company name
-      hint: null
+      label: Company Name
+      hint: Enter the legal name of the company submitting this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: industry
       label: Industry
-      hint: null
-      type: select_multiple
+      hint: Select the industry that best describes this benchmark context.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Manufacturing
+      - Energy and Utilities
+      - Mining and Materials
+      - Construction
+      - Transportation and Logistics
+      - Other
       required: true
     - id: 4
       name: benchmark_date
-      label: Benchmark Date
-      hint: null
+      label: Benchmark Period Date
+      hint: Select the end date of the period this benchmark covers.
       type: date
       options: []
       required: true
     - id: 5
       name: benchmark_value
-      label: Benchmark Value
-      hint: null
+      label: Current Benchmark Value
+      hint: Enter the measured value for this period (numbers only, e.g., 87.5).
       type: number
       options: []
       required: true
     - id: 6
       name: benchmark_type
       label: Benchmark Type
-      hint: null
+      hint: Select the category of benchmark you are reporting.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Operational Efficiency
+      - Quality
+      - Safety
+      - Cost or Financial
+      - Environmental
+      - Other
       required: false
     - id: 7
       name: benchmark_unit
       label: Benchmark Unit
-      hint: null
-      type: select_multiple
+      hint: Select the unit in which the benchmark is measured.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Percent (%)
+      - Units per Hour
+      - Cost per Unit
+      - Hours
+      - Other (specify in notes)
       required: true
     - id: 8
       name: benchmark_frequency
-      label: Benchmark Frequency
-      hint: null
-      type: select_multiple
+      label: Measurement Frequency
+      hint: Select how often this benchmark is measured.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Annually
       required: false
     - id: 9
       name: company_email
-      label: Company Email
-      hint: null
+      label: Company Contact Email
+      hint: Enter the company email for questions about this submission.
       type: email
       options: []
-      required: true
+      required: false
     - id: 10
       name: company_phone
-      label: Company Phone
-      hint: null
+      label: Company Phone Number
+      hint: Enter a phone number for follow-up on this report.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
       name: company_website
       label: Company Website
-      hint: null
+      hint: Enter the company website URL (e.g., https://example.com).
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: company_name_2
-      label: Company Name 2
-      hint: null
+      name: facility_name
+      label: Facility or Division Name
+      hint: Enter the facility, plant, or division this benchmark applies to, if not company-wide.
       type: text
       options: []
       required: false
     - id: 13
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      name: methodology_notes
+      label: Methodology and Data Source
+      hint: Briefly describe how the benchmark was calculated and the source system (e.g., MES, ERP, manual count).
       type: note
       options: []
       required: false
     - id: 14
       name: benchmark_notes
       label: Benchmark Notes
-      hint: null
+      hint: Add context such as exclusions, adjustments, or events that affected this period.
       type: note
       options: []
       required: false
     - id: 15
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Report Prepared By
+      hint: Enter the full name of the person who prepared this report.
       type: text
       options: []
       required: true
     - id: 16
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Preparer Email Address
+      hint: Enter the email of the person who prepared the report for clarification requests.
       type: email
       options: []
       required: true
     - id: 17
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Preparer Phone Number
+      hint: Enter a phone number for the report preparer.
       type: text
       options: []
-      required: true
+      required: false
     - id: 18
       name: contact_title
-      label: Contact Title
-      hint: null
+      label: Preparer Job Title
+      hint: Enter the job title of the report preparer (e.g., Operations Analyst).
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
-      name: contact_company
-      label: Contact Company
-      hint: null
+      name: reporting_organization
+      label: Reporting Organization
+      hint: Enter the organization or department submitting the report if different from Company Name.
       type: text
       options: []
-      required: true
+      required: false
     - id: 20
       name: report_date
-      label: Report Date
-      hint: null
+      label: Report Submission Date
+      hint: Select the date this report is being submitted.
       type: date
       options: []
       required: true
     - id: 21
       name: report_time
-      label: Report Time
-      hint: null
+      label: Report Submission Time
+      hint: Enter the time of submission for audit tracking.
       type: time
       options: []
-      required: true
+      required: false
     - id: 22
       name: report_location
       label: Report Location
-      hint: null
+      hint: Enter the location where the report was prepared or the facility location.
       type: text
       options: []
       required: false
     - id: 23
-      name: company_name_3
-      label: Company Name 3
-      hint: null
+      name: comparison_source
+      label: Comparison Source or Peer Group
+      hint: Enter the peer, baseline, or external source used for comparison (e.g., Industry Average 2024).
       type: text
       options: []
       required: false
     - id: 24
-      name: benchmark_value_2
-      label: Benchmark Value 2
-      hint: null
+      name: prior_period_value
+      label: Prior Period Value
+      hint: Enter the benchmark value for the prior comparable period for trend context.
       type: number
       options: []
-      required: true
+      required: false
     - id: 25
-      name: benchmark_value_3
-      label: Benchmark Value 3
-      hint: null
+      name: target_or_average_value
+      label: Target or Industry Average Value
+      hint: Enter the target, goal, or industry-average value you are benchmarking against.
       type: number
       options: []
-      required: true
+      required: false

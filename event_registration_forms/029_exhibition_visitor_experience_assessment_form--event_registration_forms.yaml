@@ -1,77 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: exhibition_visitor_experience_assessment_form
+    title: Exhibition Visitor Experience Assessment Form
     pages:
     - id: 1
       name: overall_experience
-      label: Overall experience
-      hint: null
+      label: Overall Experience
+      hint: Overall, how would you rate your visit to the exhibition?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 2
       name: attendance
-      label: Attendance
-      hint: null
+      label: Party Size
+      hint: How many people were in your group today, including yourself?
       type: number
       options: []
       required: true
     - id: 3
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: date_time_of_visit
-      label: Date and time of visit
-      hint: null
+      label: Visit Date
+      hint: The date you visited. An approximate date is fine if you are unsure.
       type: date
+      options: []
+      required: true
+    - id: 4
+      name: exhibition_location
+      label: Exhibition Venue
+      hint: Which venue or city did you attend? Leave blank if the exhibition runs at only one location.
+      type: text
       options: []
       required: false
     - id: 5
       name: event_staff
-      label: Event staff
-      hint: null
-      type: select_multiple
+      label: Staff Experience
+      hint: How would you rate the helpfulness and courtesy of our event staff?
+      type: select_one
       options:
-      - event staff Option 1
-      - event staff Option 2
-      - event staff Option 3
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - I Did Not Interact With Staff
       required: false
     - id: 6
       name: catering
-      label: Catering
-      hint: null
-      type: number
-      options: []
+      label: Catering Experience
+      hint: If food or drinks were available, how would you rate them?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - I Did Not Use Catering
       required: false
     - id: 7
+      name: event_materials
+      label: Printed and Digital Materials
+      hint: How would you rate the exhibition catalogue, maps, signage, or audio guides you used?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - I Did Not Use Any Materials
+      required: false
+    - id: 8
       name: exhibition_layout
-      label: Exhibition layout
-      hint: null
+      label: Layout Comments
+      hint: Comments on room flow, signage, seating, or how easy the exhibits were to find and view.
       type: text
       options: []
       required: false
-    - id: 8
-      name: event_materials
-      label: Event materials
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
     - id: 9
-      name: exhibition_location
-      label: Exhibition location
-      hint: null
+      name: feedback
+      label: Additional Feedback
+      hint: Anything else about your visit we should know — favorite pieces, what to keep, what to change.
       type: text
       options: []
       required: false

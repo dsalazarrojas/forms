@@ -1,83 +1,116 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Crisis Response Framework Request Form
     pages:
     - id: 1
-      name: request_form
-      label: Request Form
-      hint: null
+      name: full_name
+      label: Your Full Name
+      hint: Name of the person submitting this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Where the crisis response team can reach you with updates.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Contact Phone
+      hint: A number where you can be reached directly if email is not available.
+      type: text
       options: []
       required: false
     - id: 4
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: organization_name
+      label: Organization or Team Name
+      hint: Name of the organization, team, or facility making the request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: location
-      label: Location
-      hint: null
+      label: Incident Location
+      hint: Address or description of where the response is needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: nature_of_emergency
       label: Nature of Emergency
-      hint: null
+      hint: Choose the option that best describes the situation.
       type: select_one
       options:
       - Emergency Medical
       - Non-Emergency Medical
+      - Fire or Hazard
+      - Flood or Water Damage
+      - Utility or Infrastructure Failure
       - Other
       required: true
     - id: 7
       name: description
-      label: Description
-      hint: null
+      label: Describe the Situation
+      hint: Explain what is happening, what has been done so far, and what you are seeing on the ground.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: support_needed
+      label: Support Needed
+      hint: Select every type of assistance you are requesting.
+      type: select_multiple
+      options:
+      - Personnel Support
+      - Medical Supplies
+      - Equipment
+      - Shelter and Logistics
+      - Information and Guidance
+      - Other
+      required: true
+    - id: 9
+      name: urgency
+      label: Urgency Level
+      hint: How quickly do you need a response?
+      type: select_one
+      options:
+      - Immediate - Life-Threatening
+      - Within a Few Hours
+      - Within 24 Hours
+      - Planning Ahead
+      required: true
+    - id: 10
+      name: number_affected
+      label: Estimated Number of People Affected
+      hint: Your best estimate of how many people the situation affects.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: attachments
+      label: Attachments
+      hint: List any files you will provide, such as photos, maps, or prior reports.
       type: text
       options: []
       required: false
-    - id: 8
-      name: request_type
-      label: Request Type
-      hint: null
-      type: select_one
-      options:
-      - Request
-      - Report
-      required: true
-    - id: 9
-      name: request_for
-      label: Request For
-      hint: null
-      type: select_multiple
-      options:
-      - Support
-      - Information
-      - Other
-      required: true
-    - id: 10
-      name: attachments
-      label: Attachments
-      hint: null
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else the response team should know before arriving.
       type: text
       options: []
       required: false

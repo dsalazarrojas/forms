@@ -12,191 +12,114 @@
 inputSchema:
   type: object
   properties:
-    title: private_school_license_application_form
+    title: Private School License Application Form
     pages:
     - id: 1
-      name: first_name
-      label: First name
-      hint: null
+      name: applicant_name
+      label: Applicant Full Name
+      hint: Name of the person submitting this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last name
-      hint: null
+      name: applicant_title
+      label: Role or Title
+      hint: Your role at the school, such as Director, Principal, or Administrator.
       type: text
       options: []
       required: false
     - id: 3
-      name: street_address
-      label: Street address
-      hint: null
-      type: text
+      name: applicant_email
+      label: Applicant Email
+      hint: Where the licensing office will send correspondence about this application.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: zip_code
-      label: Zip code
-      hint: null
+      name: applicant_phone
+      label: Applicant Phone
+      hint: A phone number where the licensing office can reach you.
       type: text
       options: []
       required: false
     - id: 5
-      name: phone_number
-      label: Phone number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
       name: school_name
-      label: School name
-      hint: null
+      label: School Name
+      hint: The legal name of the school applying for a license.
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 6
       name: school_type
-      label: School type
-      hint: null
-      type: select_multiple
+      label: School Type
+      hint: Select the type of school.
+      type: select_one
       options:
       - Elementary
-      - High
-      - Middle
-      - Private
+      - Middle school
+      - High school
+      - Combined (K-12)
+      - Preschool or early childhood
+      - Other
+      required: true
+    - id: 7
+      name: school_address
+      label: School Address
+      hint: Street address where the school is located.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: city
+      label: City
+      hint: City where the school is located.
+      type: text
+      options: []
       required: true
     - id: 9
-      name: license_type
-      label: License type
-      hint: null
-      type: select_one
-      options:
-      - Charter
-      - Public
-      - Private
-      - Religious
+      name: state
+      label: State or Province
+      hint: State or province where the school is located.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: license_status
-      label: License status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Denied
-      required: true
-    - id: 11
-      name: start_date
-      label: Start date
-      hint: null
-      type: date
+      name: zip_code
+      label: Zip or Postal Code
+      hint: ZIP or postal code of the school's location.
+      type: text
       options: []
       required: false
+    - id: 11
+      name: application_type
+      label: Application Type
+      hint: Select the type of application you are submitting.
+      type: select_one
+      options:
+      - New license
+      - License renewal
+      - License amendment
+      - Provisional license
+      - Other
+      required: true
     - id: 12
-      name: end_date
-      label: End date
-      hint: null
+      name: requested_effective_date
+      label: Requested Effective Date
+      hint: When you would like the license to take effect, if applicable.
       type: date
       options: []
       required: false
     - id: 13
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: school_description
+      label: School Description
+      hint: Briefly describe the school, its programs, and the grades or ages it serves.
+      type: text
       options: []
       required: false
     - id: 14
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submitted_by
-      label: Submitted by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitted_date
-      label: Submitted date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: submitted_time
-      label: Submitted time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: updated_by
-      label: Updated by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: updated_date
-      label: Updated date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: updated_time
-      label: Updated time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: deleted_by
-      label: Deleted by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: deleted_date
-      label: Deleted date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: deleted_time
-      label: Deleted time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: deleted_by
-      label: Deleted by
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other information the licensing office should consider.
+      type: note
       options: []
       required: false

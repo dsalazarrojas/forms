@@ -1,186 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: hipaa_compliance_audit_form
+    title: HIPAA Compliance Audit Checklist
     pages:
     - id: 1
-      name: compliance_audit
-      label: Compliance Audit
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Legal name of the entity being audited
       type: text
       options: []
       required: true
     - id: 2
-      name: organization_name
-      label: Organization Name
-      hint: null
+      name: facility_location
+      label: Facility or Department
+      hint: Location or unit covered by this audit
       type: text
       options: []
       required: true
     - id: 3
       name: audit_date
       label: Audit Date
-      hint: null
+      hint: Date the audit was conducted
       type: date
       options: []
       required: true
     - id: 4
-      name: auditors_name
-      label: Auditor's Name
-      hint: null
+      name: auditor_name
+      label: Auditor Name
+      hint: Person leading the audit
       type: text
       options: []
       required: true
     - id: 5
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: auditor_title
+      label: Auditor Title
+      hint: Role, e.g., Privacy Officer, Security Officer, External Auditor
       type: text
       options: []
       required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: audit_scope
+      label: Audit Scope
+      hint: Select the areas reviewed in this audit
+      type: select_multiple
+      options:
+      - Administrative Safeguards
+      - Physical Safeguards
+      - Technical Safeguards
+      - Privacy Practices
+      - Breach Notification Process
       required: true
     - id: 7
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: is_hipaa_compliant
-      label: Is HIPAA Compliant
-      hint: null
+      name: administrative_controls
+      label: Administrative Controls Finding
+      hint: Overall finding for administrative safeguards
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - In Place
+      - Partially In Place
+      - Not In Place
+      - Not Reviewed This Cycle
+      required: true
+    - id: 8
+      name: physical_controls
+      label: Physical Controls Finding
+      hint: Overall finding for physical safeguards
+      type: select_one
+      options:
+      - In Place
+      - Partially In Place
+      - Not In Place
+      - Not Reviewed This Cycle
+      required: true
+    - id: 9
+      name: technical_controls
+      label: Technical Controls Finding
+      hint: Overall finding for technical safeguards
+      type: select_one
+      options:
+      - In Place
+      - Partially In Place
+      - Not In Place
+      - Not Reviewed This Cycle
+      required: true
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: gaps_identified
+      label: Gaps or Risks Identified
+      hint: Summarize gaps found; write None if no gaps in scope reviewed
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: corrective_actions
+      label: Corrective Actions Planned
+      hint: Actions, owners, and target dates for remediation
       type: text
       options: []
       required: false
-    - id: 11
-      name: auditors_signature
-      label: Auditor's Signature
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 12
-      name: auditors_date
-      label: Auditor's Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: patient_signature
-      label: Patient's Signature
-      hint: null
+      name: supporting_evidence
+      label: Evidence Reviewed
+      hint: List policies, logs, or training records examined
       type: text
       options: []
+      required: false
+    - id: 13
+      name: overall_assessment
+      label: Overall Assessment
+      hint: Auditor overall assessment for the scope reviewed
+      type: select_one
+      options:
+      - No Immediate Action Needed
+      - Corrective Action Recommended
+      - Urgent Remediation Required
       required: true
     - id: 14
-      name: patient_date
-      label: Patient's Date
-      hint: null
-      type: date
+      name: auditor_signature
+      label: Auditor Signature
+      hint: Type your full name as electronic acknowledgment
+      type: text
       options: []
       required: true
     - id: 15
-      name: is_signed
-      label: Is Signed
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: signature_block
-      label: Signature Block
-      hint: null
-      type: note
+      name: next_review_date
+      label: Next Review Date
+      hint: Scheduled date for the next audit or follow-up
+      type: date
       options: []
-      required: false
-    - id: 17
-      name: auditors_comments
-      label: Auditor's Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: patient_comments
-      label: Patient Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: compliance_officer
-      label: Compliance Officer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: compliance_officer_title
-      label: Compliance Officer Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: compliance_officer_contact
-      label: Compliance Officer Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: compliance_officer_email
-      label: Compliance Officer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: compliance_officer_phone
-      label: Compliance Officer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: auditors_notes
-      label: Auditor's Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: patient_consent
-      label: Patient Consent
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
       required: false

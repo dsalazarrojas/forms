@@ -6,68 +6,80 @@ inputSchema:
     - id: 1
       name: event_organiser_name
       label: Event Organiser Name
-      hint: null
+      hint: Name of the person organizing the event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_person_name
       label: Contact Person Name
-      hint: null
+      hint: Name of the person we should contact about this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: support_requested
-      label: Support Requested
-      hint: null
-      type: text
+      name: email
+      label: Contact Email
+      hint: Where we'll send your quote and order confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: food_and_drinks_requested
-      label: Food and Drinks Requested
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional, the best number to reach the contact person.
       type: text
       options: []
       required: false
     - id: 5
-      name: equipment_required
-      label: Equipment Required
-      hint: null
-      type: text
+      name: event_date
+      label: Event Date
+      hint: The date of your event.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: support_requested
-      label: Support Requested
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: guest_count
+      label: Number of Guests
+      hint: The estimated number of guests to be served.
+      type: number
+      options: []
       required: true
     - id: 7
-      name: equipment_required
-      label: Equipment Required
-      hint: null
+      name: event_type
+      label: Event Type
+      hint: What kind of event are you catering?
       type: select_one
       options:
-      - Option 3
+      - Corporate Lunch
+      - Wedding Reception
+      - Private Party
+      - Conference or Meeting
       - Other
       required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: food_and_drinks_requested
+      label: Food and Drinks Requested
+      hint: Describe the food and drinks you'd like, including any dietary requirements or menu preferences.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      name: equipment_required
+      label: Equipment and Services Required
+      hint: Select any equipment or services your event needs. Pick all that apply.
+      type: select_multiple
+      options:
+      - Tables and Linens
+      - Chafing Dishes
+      - Serving Staff
+      - Bar Service
+      - None
+      required: true
+    - id: 10
+      name: special_requests
+      label: Special Requests
+      hint: Optional, anything else such as setup time, delivery, or accessibility needs.
       type: text
       options: []
       required: false

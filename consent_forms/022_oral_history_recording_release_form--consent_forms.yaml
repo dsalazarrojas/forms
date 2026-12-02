@@ -12,80 +12,79 @@
 inputSchema:
   type: object
   properties:
-    title: oral_history_recording_release_form
+    title: Oral History Recording Release Form
     pages:
     - id: 1
       name: participant_details
-      label: Participant Details
-      hint: null
+      label: Participant Name and Contact
+      hint: Full name of the person being interviewed, plus phone or email for follow-up questions.
       type: text
       options: []
       required: false
     - id: 2
       name: recording_date
       label: Recording Date
-      hint: null
+      hint: Date the interview session takes place.
       type: date
       options: []
       required: false
     - id: 3
       name: recording_time
       label: Recording Time
-      hint: null
+      hint: Start time of the session.
       type: time
       options: []
       required: false
     - id: 4
       name: recording_location
       label: Recording Location
-      hint: null
+      hint: Where the interview happens — archive reading room, participant's home, video call, etc.
       type: text
       options: []
       required: false
     - id: 5
       name: interviewer_details
-      label: Interviewer Details
-      hint: null
+      label: Interviewer Name and Affiliation
+      hint: Who conducts the interview and for which project or institution.
       type: text
       options: []
       required: false
     - id: 6
       name: participant_signature
-      label: Participant Signature
-      hint: Please sign below
+      label: Participant Signature Date
+      hint: Date the participant signs this release after reading the agreement notice.
       type: date
       options: []
       required: false
     - id: 7
       name: witness_signature
-      label: Witness Signature
-      hint: Please sign below
+      label: Witness Signature Date
+      hint: Date a witness countersigns to confirm they saw the participant sign.
       type: date
       options: []
       required: false
     - id: 8
       name: participant_agreement
-      label: Participant Agreement
-      hint: I understand I have the right to refuse to participate or withdraw consent
-        at any time
+      label: Participant Agreement Notice
+      hint: I understand I have the right to refuse to participate or withdraw consent at any time before publication, and that copies already distributed may continue to exist.
       type: note
       options: []
       required: false
     - id: 9
       name: recording_consents
-      label: Recording Consents
-      hint: null
+      label: Permissions Granted
+      hint: Select every use the participant allows. Anything not selected stays restricted.
       type: select_multiple
       options:
-      - Consent 1
-      - Consent 2
-      - Consent 3
+      - Archive the recording with my name attached
+      - Archive the recording anonymously or under initials
+      - Quote me in publications, exhibits, or educational materials
+      - Publish the audio online
       required: false
     - id: 10
       name: participant_notes
       label: Participant Notes
-      hint: Please use this space to add any additional comments or requests from
-        the participant
+      hint: Any restrictions or requests, such as topics to exclude or an embargo period before public release.
       type: text
       options: []
       required: false

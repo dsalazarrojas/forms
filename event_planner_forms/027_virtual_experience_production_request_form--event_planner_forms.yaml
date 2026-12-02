@@ -6,14 +6,14 @@ inputSchema:
     - id: 1
       name: production_request
       label: Production Request
-      hint: null
+      hint: Describe the virtual experience you need produced — for example, a live-streamed event, a recorded workshop, or a multi-camera session.
       type: text
       options: []
       required: true
     - id: 2
       name: event_type
       label: Event Type
-      hint: null
+      hint: Choose the type of virtual experience this is, such as an Event, Workshop, Conference, Meetup, or Seminar.
       type: select_one
       options:
       - Event
@@ -25,35 +25,35 @@ inputSchema:
     - id: 3
       name: date
       label: Date
-      hint: null
+      hint: Select the date the production needs to happen. Enter it as MM/DD/YYYY.
       type: date
       options: []
       required: false
     - id: 4
       name: venue
       label: Venue
-      hint: null
+      hint: Enter the streaming platform or studio where the virtual experience will run, such as Zoom, YouTube Live, or an in-house studio.
       type: text
       options: []
       required: true
     - id: 5
       name: time
       label: Time
-      hint: null
+      hint: Select the start time of the virtual experience in your local time zone.
       type: time
       options: []
       required: false
     - id: 6
       name: duration
-      label: Duration
-      hint: null
+      label: Duration (minutes)
+      hint: Enter the expected length of the experience in minutes, for example 60.
       type: number
       options: []
       required: true
     - id: 7
       name: team
-      label: Team
-      hint: null
+      label: Production Team
+      hint: Select the production team or teams you want assigned to this experience. You can pick more than one.
       type: select_multiple
       options:
       - Team A
@@ -64,7 +64,7 @@ inputSchema:
     - id: 8
       name: notes
       label: Notes
-      hint: null
+      hint: Add any extra details the production team should know, such as speakers, graphics, or recording requirements.
       type: note
       options: []
       required: false

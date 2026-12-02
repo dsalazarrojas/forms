@@ -4,181 +4,159 @@ inputSchema:
     title: Occupational Vibration Exposure Monitoring Log
     pages:
     - id: 1
-      name: employee
-      label: Employee
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the employee whose vibration exposure was monitored.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: job_details
-      label: Job Details
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Add the employee's ID or badge number if your workplace uses one; otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 3
-      name: frequency
-      label: Frequency
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter the employee's job title or role, for example demolition operative or grinder.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: duration
-      label: Duration
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department or team the employee works in, if relevant.
       type: text
       options: []
       required: false
     - id: 5
-      name: peak
-      label: Peak
-      hint: null
-      type: text
+      name: date_of_monitoring
+      label: Date of Monitoring
+      hint: Select the date the vibration measurement was taken.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: acceleration
-      label: Acceleration
-      hint: null
-      type: text
+      name: monitoring_time
+      label: Time of Monitoring
+      hint: Enter the time of day the measurement was taken, if you need to track when exposures occur.
+      type: time
       options: []
       required: false
     - id: 7
-      name: axis
-      label: Axis
-      hint: null
+      name: tool_or_equipment
+      label: Tool or Equipment
+      hint: Name the tool or equipment that produced the vibration, for example angle grinder or jackhammer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: frequency_range
-      label: Frequency Range
-      hint: null
+      name: tool_model
+      label: Tool Make and Model
+      hint: Add the make and model of the tool if known; this helps trace readings back to specific machines.
       type: text
       options: []
       required: false
     - id: 9
-      name: acceleration_range
-      label: Acceleration Range
-      hint: null
+      name: work_activity
+      label: Work Activity
+      hint: Describe the task being performed during the exposure, for example breaking concrete.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: peak_range
-      label: Peak Range
-      hint: null
+      name: exposure_duration
+      label: Exposure Duration
+      hint: Record how long the employee was exposed, such as 3 hours 20 minutes or 200 minutes.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: prophets
-      label: Prophets
-      hint: null
+      name: vibration_magnitude
+      label: Vibration Magnitude
+      hint: Enter the measured vibration magnitude in metres per second squared (m/s²) if the reading is available.
       type: text
       options: []
       required: false
     - id: 12
-      name: supervisors
-      label: Supervisors
-      hint: null
+      name: dominant_axis
+      label: Dominant Axis
+      hint: Select the measurement axis that showed the highest vibration level, if a triaxial reading was taken.
+      type: select_one
+      options:
+      - X axis
+      - Y axis
+      - Z axis
+      - Not recorded
+      required: false
+    - id: 13
+      name: peak_acceleration
+      label: Peak Acceleration
+      hint: Enter the peak acceleration value recorded during the session, if available.
       type: text
       options: []
       required: false
-    - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 14
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: frequency_range
+      label: Frequency Range
+      hint: Note the frequency range of the measurement, such as 5 to 1500 Hz, if your instrument reports it.
+      type: text
       options: []
       required: false
     - id: 15
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: measuring_instrument
+      label: Measuring Instrument
+      hint: Enter the make and model of the vibration meter used for the reading, if known.
+      type: text
       options: []
       required: false
     - id: 16
-      name: form_id
-      label: Form ID
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person who carried out the monitoring.
       type: text
       options: []
       required: true
     - id: 17
-      name: user
-      label: User
-      hint: null
+      name: ppe_used
+      label: Personal Protective Equipment
+      hint: Select whether anti-vibration gloves or other protective equipment was used during the task.
+      type: select_one
+      options:
+      - Anti-vibration gloves
+      - Other PPE
+      - None
+      - Not applicable
+      required: false
+    - id: 18
+      name: exposure_points
+      label: Daily Exposure Points
+      hint: Enter the daily exposure points for this task if your workplace calculates them; otherwise leave blank.
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: control_measures
+      label: Control Measures in Place
+      hint: List any controls already in place, such as job rotation, shorter work periods, or tool maintenance.
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: follow_up_required
+      label: Follow-Up Required
+      hint: Select Yes if this reading needs a re-check, a higher-level assessment, or a review by a supervisor.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 18
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 21
-      name: title
-      label: Title
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any additional observations about the task, the conditions, or the monitoring session.
       type: text
       options: []
-      required: true
-    - id: 22
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: form_ids
-      label: Form IDs
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: prophets
-      label: Prophets
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: supervisors
-      label: Supervisors
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

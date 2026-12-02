@@ -1,23 +1,12 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: couples_questionnaire
+    title: Couples Relationship Questionnaire
     pages:
     - id: 1
       name: relationship_status
       label: What is your relationship status?
-      hint: null
+      hint: Choose the option that best describes your current relationship status.
       type: select_one
       options:
       - Single
@@ -26,12 +15,12 @@ inputSchema:
       - Widowed
       - Divorced
       - Other
-      required: false
+      required: true
     - id: 2
       name: partners_gender
-      label: What is the gender of the partner?
-      hint: null
-      type: select_multiple
+      label: What is the gender of your partner?
+      hint: Select your partner's gender identity, or choose Other if none of these apply.
+      type: select_one
       options:
       - Male
       - Female
@@ -41,19 +30,18 @@ inputSchema:
     - id: 3
       name: conflict_frequency
       label: How often do you have conflicts with your partner?
-      hint: null
+      hint: Choose how often disagreements or conflicts come up between you.
       type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
       - Rarely
-      - "\u0E1B\u0E23\u0E30\u0E01\u0E32"
       required: false
     - id: 4
       name: communication_styles
       label: How would you describe your communication style with your partner?
-      hint: null
+      hint: Select the words that best describe how you typically communicate with your partner.
       type: select_multiple
       options:
       - Direct
@@ -65,7 +53,7 @@ inputSchema:
     - id: 5
       name: emotional_support
       label: Who do you feel more emotionally supported by?
-      hint: null
+      hint: Choose who you feel you can rely on most for emotional support right now.
       type: select_one
       options:
       - Your partner
@@ -77,7 +65,7 @@ inputSchema:
     - id: 6
       name: support_system
       label: What kind of support system do you have in place?
-      hint: null
+      hint: Select the support systems you currently have in place.
       type: select_multiple
       options:
       - Family
@@ -89,7 +77,7 @@ inputSchema:
     - id: 7
       name: conflict_resolution
       label: How do you usually resolve conflicts with your partner?
-      hint: null
+      hint: Choose the approach you usually take when conflicts come up.
       type: select_one
       options:
       - Compromise
@@ -101,7 +89,7 @@ inputSchema:
     - id: 8
       name: relationship_quality
       label: What is the quality of your relationship?
-      hint: null
+      hint: Rate the overall quality of your relationship right now.
       type: select_one
       options:
       - High
@@ -110,8 +98,8 @@ inputSchema:
       required: false
     - id: 9
       name: conflict_topic
-      label: What type of conflict do you usually experience with your partner?
-      hint: null
+      label: What types of conflict do you usually experience with your partner?
+      hint: Select the topics where conflict most often arises for you.
       type: select_multiple
       options:
       - Communication
@@ -123,7 +111,7 @@ inputSchema:
     - id: 10
       name: conflict_source
       label: Where do you usually source your conflicts from?
-      hint: null
+      hint: Select what you think your conflicts most often stem from.
       type: select_multiple
       options:
       - Past trauma
@@ -135,7 +123,7 @@ inputSchema:
     - id: 11
       name: partner_involvement
       label: How involved is your partner in your daily life?
-      hint: null
+      hint: Choose how involved your partner is in your daily life.
       type: select_one
       options:
       - Very involved
@@ -146,7 +134,7 @@ inputSchema:
     - id: 12
       name: emotional_intelligence
       label: How would you rate your emotional intelligence?
-      hint: null
+      hint: Rate how well you notice and manage your own emotions.
       type: select_one
       options:
       - High
@@ -156,7 +144,7 @@ inputSchema:
     - id: 13
       name: emotional_regulation
       label: How do you usually regulate your emotions?
-      hint: null
+      hint: Choose the way you most often manage strong emotions.
       type: select_one
       options:
       - Self-regulation
@@ -165,22 +153,9 @@ inputSchema:
       - Avoidance
       required: false
     - id: 14
-      name: conflict_resolution_style
-      label: "How do you usually\u0E1B\u0E23\u0E30\u0E01 resolve conflicts with your\
-        \ partner?"
-      hint: null
-      type: select_one
-      options:
-      - Collaborative
-      - Avoidant
-      - Competitive
-      - Complacent
-      - Other
-      required: false
-    - id: 15
       name: emotional_expression
       label: How would you express your emotions to your partner?
-      hint: null
+      hint: Select how you typically express emotions to your partner.
       type: select_multiple
       options:
       - Directly
@@ -189,10 +164,20 @@ inputSchema:
       - Through silence
       - Other
       required: false
-    - id: 16
+    - id: 15
       name: relationship_satisfaction
       label: How would you rate your relationship satisfaction?
-      hint: null
+      hint: Rate your overall satisfaction with the relationship right now.
+      type: select_one
+      options:
+      - High
+      - Medium
+      - Low
+      required: false
+    - id: 16
+      name: support_system_availability
+      label: How would you rate the availability of a support system for you both?
+      hint: Rate how available a support system is for both of you.
       type: select_one
       options:
       - High
@@ -200,9 +185,9 @@ inputSchema:
       - Low
       required: false
     - id: 17
-      name: support_system_availability
-      label: How would you rate the availability of a support system for you both?
-      hint: null
+      name: conflict_resolution_effectiveness
+      label: How effective do you feel you are in resolving conflicts with your partner?
+      hint: Rate how effective you feel you are at resolving conflicts together.
       type: select_one
       options:
       - High
@@ -210,19 +195,9 @@ inputSchema:
       - Low
       required: false
     - id: 18
-      name: conflict_resolution_effectiveness
-      label: How effective do you feel you are in resolving conflicts with your partner?
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 19
       name: relationship_expectations
       label: What are your expectations for this relationship?
-      hint: null
+      hint: Select the expectations you have for this relationship.
       type: select_multiple
       options:
       - Short-term
@@ -231,10 +206,10 @@ inputSchema:
       - Commitment
       - Other
       required: false
-    - id: 20
+    - id: 19
       name: relationship_goals
       label: What are your relationship goals?
-      hint: null
+      hint: Select the goals you would like the relationship to move toward.
       type: select_multiple
       options:
       - Closeness
@@ -243,35 +218,10 @@ inputSchema:
       - Trust
       - Other
       required: false
-    - id: 21
-      name: conflict_topic
-      label: What topics do you.report most frequently conflict about?
-      hint: null
-      type: select_multiple
-      options:
-      - Financials
-      - Intimacy
-      - Trust
-      - Communication
-      - Other
-      required: false
-    - id: 22
-      name: conflict_topic_source
-      label: "What sources do\u0E1B\u0E23\u0E30\u0E01 conflict topics usually stem\
-        \ from?"
-      hint: null
-      type: select_multiple
-      options:
-      - Past experiences
-      - Current stress
-      - Unrealized expectations
-      - External pressures
-      - Other
-      required: false
-    - id: 23
+    - id: 20
       name: relationship_characteristics
       label: What are some key relationship characteristics?
-      hint: null
+      hint: Select the characteristics you see as most present in your relationship.
       type: select_multiple
       options:
       - Mutual respect
@@ -280,20 +230,20 @@ inputSchema:
       - Intimacy
       - Other
       required: false
-    - id: 24
+    - id: 21
       name: relationship_characteristics_value
       label: How important are these characteristics to you?
-      hint: null
-      type: select_multiple
+      hint: Rate how important these relationship characteristics are to you.
+      type: select_one
       options:
       - High
       - Medium
       - Low
       required: false
-    - id: 25
+    - id: 22
       name: relationship_characteristics_priority
       label: Which relationship characteristic is most important to you?
-      hint: null
+      hint: Choose the single characteristic that matters most to you.
       type: select_one
       options:
       - Mutual respect

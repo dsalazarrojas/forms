@@ -4,79 +4,107 @@ inputSchema:
     title: Estate Planning Intake Form
     pages:
     - id: 1
-      name: client_name
-      label: Client Name
-      hint: null
+      name: client_full_name
+      label: Client Full Name
+      hint: Enter your legal first and last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: estate_type
-      label: estate_type
-      hint: null
-      type: text
+      name: client_email
+      label: Email Address
+      hint: We will use this for appointment confirmations and document drafts.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: estate_size
-      label: estate_size
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: Best number to reach you, e.g., 555-123-4567.
       type: text
       options: []
       required: false
     - id: 4
-      name: estate_location
-      label: estate_location
-      hint: null
-      type: text
-      options: []
+      name: marital_status
+      label: Marital Status
+      hint: Select the option that best describes you.
+      type: select_one
+      options:
+      - Single
+      - Married
+      - Divorced
+      - Widowed
+      - Domestic partnership
       required: false
     - id: 5
-      name: contact_method
-      label: contact_method
-      hint: null
-      type: text
-      options: []
+      name: has_minor_children
+      label: Do You Have Minor Children?
+      hint: Helps determine guardianship and trust needs.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 6
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
+      name: estate_goals
+      label: Primary Estate Planning Goals
+      hint: Select all that apply to your situation.
+      type: select_multiple
+      options:
+      - Create or update a will
+      - Create a revocable living trust
+      - Designate guardians for children
+      - Minimize estate taxes
+      - Plan for incapacity (power of attorney / health directive)
+      - Business succession planning
       required: false
     - id: 7
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
+      name: assets_overview
+      label: General Asset Overview
+      hint: Briefly list major assets such as home, retirement accounts, or business interests.
+      type: note
       options: []
       required: false
     - id: 8
-      name: attorney_name
-      label: Attorney Name
-      hint: null
-      type: text
-      options: []
+      name: has_existing_documents
+      label: Do You Have Existing Estate Documents?
+      hint: Such as a prior will, trust, or power of attorney.
+      type: select_one
+      options:
+      - No existing documents
+      - Have a will only
+      - Have a trust and will
+      - Have power of attorney / health directive
+      - Not sure
       required: false
     - id: 9
-      name: attorney_fees
-      label: Attorney Fees
-      hint: null
-      type: text
+      name: beneficiaries_description
+      label: Intended Beneficiaries
+      hint: Describe who should inherit — e.g., spouse, children, charity — without account numbers.
+      type: note
       options: []
       required: false
     - id: 10
-      name: estate_value
-      label: Estate Value
-      hint: null
-      type: number
+      name: fiduciary_preferences
+      label: Preferred Executor or Trustee Nominees
+      hint: Names of people you are considering for executor, trustee, or guardian roles.
+      type: text
       options: []
       required: false
     - id: 11
-      name: estate_distribution
-      label: Estate Distribution
-      hint: null
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How should the attorney follow up?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either email or phone
+      required: false
+    - id: 12
+      name: consultation_availability
+      label: Availability for Consultation
+      hint: Provide two or three days/times that work for an initial meeting.
       type: text
       options: []
       required: false

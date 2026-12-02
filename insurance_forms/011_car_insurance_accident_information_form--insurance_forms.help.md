@@ -47,3 +47,11 @@ This form is designed to collect detailed information about a car accident invol
 * Double-check your answers for accuracy before submitting the form.
 * Ensure you have all necessary supporting evidence, such as photos or police reports.
 * If you're unsure about any field or require clarification, contact your insurance provider for assistance.
+
+## Before Publishing
+
+* **Match required fields to your claims process**: Confirm the policy, vehicle, and contact fields match what your underwriting or claims team actually needs to open a claim; add or remove fields rather than collecting data no one reviews.
+* **Be clear about photo handling**: The Photos Available options assume photos are submitted separately or with the form — state on the page that links to this form how and when photos should be sent so claims aren't delayed waiting on evidence.
+* **Encourage immediate reporting**: Include your claim-reporting deadline and the phone number for the 24/7 claims line near this form, since accident details are most accurate when captured soon after the event.
+* **Keep medical details scoped**: The injury field collects sensitive health information; store submissions securely, restrict access to the claims team, and avoid using injury details for anything beyond claim processing.
+* **Don't overpromise**: This form collects information for processing; it does not by itself determine coverage or liability. Avoid language implying that submitting it guarantees payment.

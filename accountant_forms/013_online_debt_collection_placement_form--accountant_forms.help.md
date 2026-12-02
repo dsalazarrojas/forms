@@ -1,28 +1,26 @@
-# online_debt_collection_placement_form - Help Guide
+# Online Debt Collection Placement Form
+
 ## Purpose
-This form is designed to collect contact information and debt details from users, as well as their preferred payment terms.
+
+This form lets a business place an overdue account with a collection agency for follow-up. It is used by the creditor — usually an owner, office manager, or accounts receivable team — to provide their own contact details, identify the debtor, state the amount and background of the debt, and indicate how they want collection handled. The agency uses this information to open the case and report progress.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the form sections and fields below to understand what information is requested.
-2. Provide your contact information in the "Contact Information" sections (pages 1 and 2).
-3. Enter your debt details in the "Debt Details" sections (pages 2 and 3).
-4. Add any comments in the "Comments" sections (pages 3 and 4).
-5. Select the contact person from the "Contact Person" dropdown menu.
-6. Select the payment terms you agree to from the "Payment Terms" dropdown menu.
+Enter your business name and the person the agency should contact with questions, then identify the debtor and the amount owed. Describe the debt and any prior attempts to collect so the agency has context. Select your preferred collection terms and confirm authorization before submitting. Attach supporting documents (invoices, contracts) through your agency's secure channel, not this form.
 
 ## Field-by-Field Explanation
 
-* **Contact Information** (page 1): Enter your name, address, email, and phone number to help us contact you regarding your debt.
-* **Debt Details** (page 2): Provide a brief description of your debt, including the amount and due date.
-* **Comments** (page 3): If you have any additional comments or notes about your debt, enter them here.
-* **Contact Information 2** (page 4): Enter your contact information if you are not currently able to contact.
-* **Debt Details 2** (page 5): If you have any additional debt details, enter them here.
-* **Comments 2** (page 6): If you have any additional comments or notes about your debt, enter them here.
-* **Contact Person** (page 7): Select the person you would like to contact regarding your debt. Choose from one of the three options: Bob, John, or Jane.
-* **Payment Terms** (page 8): Select the payment terms you agree to. Choose from one or more of the three options: term 1, term 2, or term 3.
+* **Business Name** (text, required): Your company's legal name as it appears on the underlying invoices.
+* **Contact Person** (text, required): Name of the individual handling the collection relationship.
+* **Contact Email** (email, required): Where statements, payment notifications, and questions will be sent.
+* **Contact Phone** (text, optional): Direct line for urgent follow-up.
+* **Debtor Name** (text, required): Legal name of the person or company that owes the debt.
+* **Debt Amount** (number, required): Total outstanding balance. Enter numbers only, without currency symbols.
+* **Debt Details** (text, optional): Invoice numbers, dates of service, and a brief reason for the charge.
+* **Preferred Collection Terms** (select_one, required): Choose one approach. "Agency recommendation requested" lets the agency propose a plan.
+* **Supporting Notes** (text, optional): Prior collection letters, payment promises, disputes, or hardship context.
+* **Authorization to Collect** (select_one, required): You must confirm you have the right to place this account. If unsure, select the second option and do not submit until you have verified.
 
-## Tips
-* Make sure to provide accurate contact information so we can reach out to you regarding your debt.
-* If you have any further questions or concerns, you can contact us after completing the form.
+## Before Publishing
+
+Placing a debt for collection has legal consequences and is regulated (for example, the Fair Debt Collection Practices Act in the United States and equivalent rules elsewhere). This form does not create a collection contract, authorize legal action, or guarantee recovery. Have an attorney or compliance advisor review your placement agreement, fee disclosure, and dispute-handling process before you publish, and link to those terms next to the form. Collect only information you are legally entitled to share, store it with access controls and a defined retention period, and ensure you have a lawful basis for sharing debtor personal data with the agency. Provide a clear channel for debtors to dispute the debt and explain that submission does not affect a debtor's legal rights.

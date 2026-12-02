@@ -1,28 +1,33 @@
 # Market Stall Sales Order Form - Help Guide
+
 ## Purpose
-This form is used to collect sales order information from customers who make purchases at market stalls.
+
+This form records an order placed with a market stall, whether filled in by the customer or by the stall keeper on the customer's behalf. It captures the customer's contact details, the items ordered, the subtotal, tax, and final payment total, plus how the customer plans to pay and how they want to receive their items. The stall uses the information to prepare the order and confirm the details with the customer.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the contact information section with your name, email, and phone number.
-2. Provide details about the delivery method you prefer (Yes/No).
-3. Choose your preferred payment methods (Yes/No).
-4. List any items you would like to purchase (Yes/No).
-5. Enter the order subtotal, tax total, and total payment amount.
-6. Review your submission to ensure all required fields are filled out accurately.
+
+1. Enter the customer's name and email address, plus a phone number if available.
+2. List the items being ordered and the quantity of each.
+3. Enter the order subtotal, tax total, and the final payment total in the currency the stall sells in.
+4. Select how the customer will pay.
+5. Choose a delivery or pickup option and add any address or pickup-time details needed.
+6. Add any final notes about the order before submitting.
 
 ## Field-by-Field Explanation
 
-* **Payment Information** (`payment_total`, `type: number`, `required: true`): Enter the total amount you paid for your purchase.
-* **Order Subtotal** (`order_subtotal`, `type: number`, `required: true`): Enter the subtotal of the items ordered before tax.
-* **Tax Total** (`tax_total`, `type: number`, `required: true`): Enter the total tax amount for your order.
-* **Payment Methods** (`payment_method_form`, `type: select_one`, `required: false`): Choose one of the available payment methods (Yes/No).
-* **Item List** (`item_form`, `type: select_multiple`, `required: false`): Select the items you would like to purchase (Yes/No).
-* **Order Information** (`order_form`, `type: text`, `required: false`): Enter any additional information about your order.
-* **Customer Information** (`customer_form`, `type: text`, `required: false`): Enter any additional information about yourself as a customer.
-* **Payment Form** (`payment_form`, `type: text`, `required: false`): Enter any payment-related information or comments.
-* **Delivery Information** (`delivery_form`, `type: text`, `required: false`): Enter any delivery instructions or preferences.
-* **Payment Form** ( duplicate of `payment_form`, `type: text`, `required: false`): Enter any payment-related information or comments.
-* **Payment Form** ( duplicate of `payment_form`, `type: text`, `required: false`): Enter any payment-related information or comments.
+* **Market Stall Sales Order**: An introduction to the order form — you will record the items, amounts, payment, and delivery details.
+* **Customer Name**: Your full name.
+* **Email Address**: For your order confirmation and receipt.
+* **Phone Number**: A phone number in case we need to confirm your order.
+* **Items Ordered**: List the items you are ordering and the quantity of each.
+* **Order Subtotal**: The total cost of the items before tax.
+* **Tax Total**: The tax amount charged on the order.
+* **Payment Total**: The final amount to pay, including tax.
+* **Payment Method**: How you will pay for this order.
+* **Delivery or Pickup**: How you want to receive your order.
+* **Delivery Details**: The address or pickup time for your order, if needed.
+* **Order Notes**: Anything else the stall should know about your order.
 
-Note: Fields with duplicate names are actually different form sections that can be merged into one. The purpose of these sections is to gather additional payment information and allow customers to enter any relevant details.
+## Before Publishing
+
+Never collect card numbers, PINs, or other sensitive payment details through this form — record only the payment method and amount, and take card payments through a secure terminal instead. Confirm all amounts are shown in the same currency the stall trades in and that subtotal plus tax matches the payment total shown to the customer. If delivery is offered, state the delivery area and any delivery fees clearly before launch so customers know what to expect.

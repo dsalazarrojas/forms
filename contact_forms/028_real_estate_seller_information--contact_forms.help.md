@@ -1,43 +1,38 @@
-# real_estate_seller_information - Help Guide
+# Home Seller Information Request — Help Guide
+
 ## Purpose
-This form is used for collecting seller information and property details in the real estate industry.
+This form is for homeowners who are thinking about selling and want a real estate agent to evaluate their property. It collects your contact details, the property's address and basic characteristics, how soon you want to sell, and which services you are interested in. An agent uses this information to prepare a market assessment and schedule a walkthrough with you. There is no cost or obligation for requesting the evaluation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the seller's name in the **real_estate_seller_name** field.
-2. Enter the seller's contact number in the **contact_number** field.
-3. Enter the seller's email address in the **seller_email** field.
-4. Enter the property address in the **property_address** field.
-5. Select the type of property from the **property_type** dropdown menu.
-6. Select the status of the property from the **property_status** dropdown menu.
-7. Describe the property in the **property_description** field.
-8. Enter the date of sale in the **date_of_sale** field.
-9. Enter the sale price in the **sale_price** field.
-10. Enter the seller's agreement in the **seller_agreement** field.
-11. Enter the contact person's name in the **contact_person** field.
-12. Enter the contact person's title in the **person_title** field.
-13. Enter the contact number of the contact person in the **contact_number2** field.
-14. Enter the contact email of the contact person in the **email2** field.
-15. Enter the address of the contact person in the **property_address2** field.
+1. Enter your name, phone number, and email address, and tell us how you prefer to be contacted.
+2. Provide the full street address of the property and choose the property type.
+3. Tell us whether the property is owner occupied, tenant occupied, or vacant, and describe its condition honestly.
+4. Choose your ideal selling timeline; "just exploring" is a perfectly good answer.
+5. Share any price expectations, select the services you want to discuss, add notes about upgrades or features, and submit.
 
 ## Field-by-Field Explanation
-* **real_estate_seller_name** (Text, Required/Optional): Enter the name of the seller.
-* **contact_number** (Number, Required/Optional): Enter the contact number of the seller.
-* **seller_email** (Email, Required/Optional): Enter the email address of the seller.
-* **property_address** (Text, Required/Optional): Enter the address of the property.
-* **property_type** (Select One, Required/Optional): Select the type of property (Residential, Commercial, Mixed Use).
-* **property_status** (Select Multiple, Required/Optional): Select the status of the property (For Sale, Rented, Leased).
-* **property_description** (Text, Required/Optional): Describe the property.
-* **date_of_sale** (Date, Required/Optional): Enter the date of sale.
-* **sale_price** (Number, Required/Optional): Enter the sale price.
-* **seller_agreement** (Text, Required/Optional): Enter the seller's agreement.
-* **contact_person** (Text, Required/Optional): Enter the contact person's name.
-* **person_title** (Text, Required/Optional): Enter the contact person's title.
-* **contact_number2** (Number, Required/Optional): Enter the contact number of the contact person.
-* **email2** (Email, Required/Optional): Enter the email address of the contact person.
-* **property_address2** (Text, Required/Optional): Enter the address of the contact person.
+
+* **What Happens After You Submit** (note): Sets expectations for follow-up timing.
+* **Your Name** (required): Who we contact about the property.
+* **Phone Number** (required): Fastest way to reach you.
+* **Email Address** (required): Where we send the market assessment.
+* **Preferred Contact Method** (optional): Phone, text, or email.
+* **Property Address** (required): The property you want to sell.
+* **Property Type** (required): Single-family, condo, townhouse, multi-family, land, or commercial.
+* **Occupancy Status** (required): Affects showing logistics and timing advice.
+* **Current Condition** (optional): Helps set realistic preparation recommendations.
+* **Timeline To Sell** (required): Shapes the marketing plan the agent proposes.
+* **Price Expectations** (optional): Your target price or range, if any.
+* **Services You Are Interested In** (optional): What you want out of the first meeting.
+* **About Your Property** (optional): Upgrades, repairs, and standout features.
+* **Additional Notes** (optional): Anything else worth knowing up front.
 
 ## Tips
-* Please ensure that the information entered is accurate and up-to-date.
-* If you need help or have questions, contact the relevant authorities in your real estate agency or office.
+* Mention permits for renovations if you have them — permitted work strengthens buyer confidence and your price position.
+* If tenants occupy the property, note their lease end date in Additional Notes so the agent can plan showings realistically.
+
+## Before Publishing
+* Make clear on the page that any market assessment produced from this form is an agent's opinion of value, not a certified appraisal.
+* Confirm your state's agency-disclosure requirements and send the required disclosure forms before or at the first meeting; this form does not create an agency relationship by itself.
+* Review all page copy for fair-housing compliance — describe properties, not the people who might live in them.
+* State who stores the submitted information, for how long, and how owners can request deletion; seller contact data is personal information under most privacy laws.

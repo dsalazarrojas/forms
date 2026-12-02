@@ -1,128 +1,93 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: hiv_policy_feedback_survey
+    title: HIV Policy Feedback Survey
     pages:
     - id: 1
       name: form_header
       label: HIV Policy Feedback Survey
-      hint: null
+      hint: Please complete this survey based on your experience implementing or working with the HIV policy in your area. Your responses are anonymous.
       type: note
       options: []
       required: false
     - id: 2
+      name: role
+      label: Your Role
+      hint: Select the role that best describes you.
+      type: select_one
+      options:
+      - Public health program staff
+      - Community health worker
+      - Policymaker or government staff
+      - NGO or civil society staff
+      - Other
+      required: true
+    - id: 3
+      name: region
+      label: Region or District
+      hint: Type the region or district that your feedback refers to.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: policy_effectiveness
-      label: policy_effectiveness
-      hint: null
+      label: How Effective Is the Policy?
+      hint: Rate how effectively the current HIV policy is being implemented in your area.
+      type: select_one
+      options:
+      - Highly effective
+      - Somewhat effective
+      - Somewhat not effective
+      - Not effective
+      required: true
+    - id: 5
+      name: implementation_barriers
+      label: Implementation Barriers
+      hint: Select the main barriers to implementation in your area. Choose all that apply.
       type: select_multiple
       options:
-      - Highly Effective
-      - Somewhat Effective
-      - Somewhat Not Effective
-      - Not Effective
-      required: false
-    - id: 3
-      name: implementation_barriers
-      label: policy_implementation_barriers
-      hint: null
+      - Limited funding or resources
+      - Insufficient trained staff
+      - Poor policy clarity
+      - Weak communication across agencies
+      - Low community engagement
+      - Stigma or discrimination
+      - Other
+      required: true
+    - id: 6
+      name: barriers_details
+      label: Barriers Details
+      hint: Explain the barriers you selected so the report can address them concretely.
       type: text
       options: []
       required: false
-    - id: 4
+    - id: 7
       name: improvement_priorities
-      label: improvement_priorities
-      hint: null
+      label: Top Improvement Priority
+      hint: Choose the single area that would most improve policy implementation in your area.
       type: select_one
       options:
       - Policy clarity
       - Communication
       - Community engagement
+      - Funding and resources
       - Other
-      required: false
-    - id: 5
-      name: policy_implementation_barriers_text
-      label: policy_implementation_barriers_text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: region
-      label: region
-      hint: null
-      type: select_one
-      options:
-      - Region 1
-      - Region 2
-      - Region 3
-      required: false
-    - id: 7
-      name: region_text
-      label: region_text
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: policy_implementation_barriers_other
-      label: policy_implementation_barriers_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: policy_implementation_barriers_text
-      label: policy_implementation_barriers_text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: region_other
-      label: region_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: policy_clarity
-      label: policy_clarity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: policy_clarity_text
-      label: policy_clarity_text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: communication
-      label: communication
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: communication_text
-      label: communication_text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: community_engagement
-      label: community_engagement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: community_engagement_text
-      label: community_engagement_text
-      hint: null
+      name: improvement_details
+      label: Improvement Priority Details
+      hint: If you chose Other, or want to add detail about your top priority, describe it here.
       type: text
       options: []
       required: false

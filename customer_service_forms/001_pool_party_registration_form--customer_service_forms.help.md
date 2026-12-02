@@ -1,48 +1,37 @@
 # Pool Party Registration Form - Help Guide
+
 ## Purpose
-The "Pool Party Registration Form" is a customer-facing form designed to collect essential information from customers who want to attend or host a pool party. 
+
+This form lets parents and guardians reserve a pool party slot at our facility. You provide your contact details, the party date and time, the number of guests (especially children age 12 and under), your payment method, and any special requests. Our front desk uses it to schedule lifeguards, prepare the area, and collect the rental fee.
 
 ## How To Complete This Form
-To complete the form, please follow these steps:
-1. Fill in your first name in the "first-name" field.
-2. Enter your last name in the "last-name" field.
-3. Provide your email address in the "email" field.
-4. Enter your phone number in the "phone" field.
-5. Choose a valid date of birth in the "date-of-birth" field.
-6. Select a valid party date in the "party-date" field.
-7. Choose a valid party duration in the minutes field. Please note that party duration is not required, but if you select a duration, please be sure to choose one that aligns with the party time selected.
-8. Specify the number of guests attending the party in the "number-of-guests" field.
-9. Choose a valid time for the party in the "reservation-time" field.
-10. If you have any special requests, select "Yes" or "No" in the "special-requests" field.
-11. Choose your preferred payment method from the "payment-method" field. Please note that payment method is required.
-12. Leave any additional comments or notes for the party hosts in the "note" field. 
+
+1. Enter the full name of the parent or guardian responsible for the party, plus an email and phone number we can reach.
+2. Choose your party date, start time, and duration, then give an accurate guest count including children.
+3. Tell us the type of celebration and any special requests you have.
+4. Select a payment method and acknowledge the pool safety terms at the end.
 
 ## Field-by-Field Explanation
 
-* **First-name** (`first-name`, text, required): Enter your first name.
-* **Last-name** (`last-name`, text, required): Enter your last name.
-* **Email** (`email`, text, required): Enter your email address.
-* **Phone** (`phone`, text, required): Enter your phone number.
-* **Date-of-birth** (`date-of-birth`, date, required): Choose a valid date of birth.
-* **Party-date** (`party-date`, date, required): Choose a valid party date.
-* **Party-duration** (`party-duration`, time, required): Choose a valid party duration.
-* **Number-of-guests** (`number-of-guests`, number, required): Specify the number of guests attending the party.
-* **Reservation-time** (`reservation-time`, time, required): Choose a valid time for the party.
-* **Special-requests** (`special-requests`, select_multiple, optional): If you have any special requests, select "Yes".
-* **Payment-method** (`payment-method`, select_one, required): Choose your preferred payment method.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, required): Leave any additional comments or notes for the party hosts. 
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
-* **Note** (`note`, note, optional): Leave any additional comments or notes for the party hosts.
+* **Parent or Guardian Full Name** (text, Required): Enter your full name as the responsible adult for the party.
+* **Email Address** (email, Required): Enter the email address where we'll send the confirmation and details.
+* **Phone Number** (text, Required): Enter a number we can reach you at on the day of the party.
+* **Party Date** (date, Required): Choose the day you'd like to hold the party.
+* **Party Start Time** (select_one, Required): Choose the time the party will begin.
+* **Party Duration** (select_one, Required): Choose how long you'd like the party to last.
+* **Number of Guests** (number, Required): Enter the total number of people attending, including your family.
+* **Guests Ages 12 and Under** (number, Required): Enter how many guests are age 12 or under so we can plan supervision.
+* **Party Type** (select_one, Optional): Select the kind of celebration, if you'd like to tell us.
+* **Special Requests** (text, Optional): Mention anything you need, such as a shaded area, extra tables, or food setup.
+* **Payment Method** (select_one, Required): Choose how you'd like to pay the rental fee.
+* **Acknowledgment** (select_one, Required): Confirm that you understand swimmers use the facility at their own risk and that you'll keep minors supervised.
 
-Note: This form has 12 fields but only the first and last fields are actually relevant, and the rest of the fields are duplicates of the first and last fields with different names. Please disregard the duplicate fields as they are not relevant to the form's purpose.
+Please review your guest count, date, and time before submitting. The front desk will confirm your slot and availability.
+
+## Before Publishing
+
+- Confirm the party start-time and duration options match your actual booking schedule, and set a process so a request is never silently accepted beyond pool capacity.
+- This form's acknowledgment is a simple confirmation, not a legally reviewed liability waiver or rental agreement. Have the facility's legal counsel approve the real waiver and collect it through your contract tooling.
+- Pool safety depends on supervision, not on this form — confirm your lifeguard ratio for the number of children declared and make supervision rules visible to guests.
+- If you charge a rental fee, collect payment through a payment tool rather than this form, and state your cancellation and weather-policy terms before guests submit.
+- This form does not transmit or store data securely on its own — review your privacy settings and retention policy for the personal and child-adjacent information it collects.

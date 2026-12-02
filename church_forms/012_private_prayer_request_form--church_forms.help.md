@@ -1,34 +1,36 @@
-# private_prayer_request_form - Help Guide
+# Private Prayer Request Form - Help Guide
+
 ## Purpose
-This form is designed to be a private prayer request form for churches to collect information from individuals who have a prayer request.
+
+Church members and visitors use this form to send a private prayer request directly to the church's prayer team. The requester fills in their contact details, the request itself, and who it is for; the prayer team then uses the follow-up and assignment fields to track who is praying and when someone reached out. Requests stay within the prayer team unless you ask for them to be shared more widely.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-1.  Fill in your name in the **Name** field.
-2.  Enter your email address in the **Email** field.
-3.  Describe your prayer request in the **Prayer Request** field.
-4.  Enter the date you would like the prayer to be prayed for in the **Prayer Request Date** field.
-5.  If you have a response to your prayer request, you can enter it in the **Prayer Response** field.
-6.  Enter the date you received the response in the **Prayer Response Date** field.
-7.  If you are a church member, enter the name of your church in the **Church** field.
-8.  Enter your name as the individual making the prayer request in the **Prayer Requestor** field.
-9.  If you would like to specify a church member who will be praying for you, enter their name in the **Assigned to** field.
-10.  Enter the date when the prayer request was assigned to the church member in the **Assigned Date** field.
+
+1. Fill in your name, email, congregation, and today's date so the team knows who to pray for and how to reach you.
+2. Write your request in as much or as little detail as you are comfortable sharing — every request is read by a real person.
+3. If the request is for someone else, put their name in "Requesting On Behalf Of" (with their knowledge); leave it blank if it is for yourself.
+
+The remaining fields — Follow-Up Notes, Follow-Up Date, Assigned Prayer Partner, and Assignment Date — are completed by the prayer team after your request arrives; you do not need to fill them in.
 
 ## Field-by-Field Explanation
-*   **Name**: This field asks for your name, which is required for internal use within the church.
-*   **Email**: This field asks for your email address, which will be used to contact you if needed.
-*   **Prayer Request**: This field asks you to describe your prayer request in as much detail as possible.
-*   **Prayer Request Date**: This field asks for the date when you would like the prayer to be prayed for.
-*   **Prayer Response**: This field is optional and allows you to input any response you have received from your prayer request.
-*   **Prayer Response Date**: This field is optional and asks for the date when the response was received.
-*   **Church**: This field asks for the name of your church.
-*   **Prayer Requestor**: This field asks for your name as the individual making the prayer request.
-*   **Assigned to**: This field is optional and allows you to input the name of the church member who will be praying for you.
-*   **Assigned Date**: This field is optional and asks for the date when the prayer request was assigned to a church member.
+
+* **Your Name** (`name`, text, required): First and last name, seen only by the prayer team.
+* **Your Email Address** (`email`, email, required): Only used if the prayer team wants to follow up with you personally.
+* **Your Prayer Request** (`prayer_request`, text, required): Share as much or as little detail as you are comfortable with.
+* **Date Submitted** (`prayer_request_date`, date, required): Today's date — when you are sending this request.
+* **Prayer Team Follow-Up Notes** (`prayer_response`, text, optional): For prayer team use — notes from any call, visit, or follow-up conversation.
+* **Follow-Up Date** (`prayer_response_date`, date, optional): For prayer team use — date of the most recent follow-up.
+* **Your Church or Congregation** (`church`, text, required): Which campus or congregation you attend, if any.
+* **Requesting On Behalf Of** (`prayer_requestor`, text, optional): Leave blank if the request is for yourself; otherwise write the person's name, with their knowledge.
+* **Assigned Prayer Partner** (`assigned_to`, text, optional): For prayer team use — which member will be praying for and following up on this request.
+* **Assignment Date** (`assigned_date`, date, optional): For prayer team use — date the request was assigned.
 
 ## Tips
-*   Please be as detailed as possible when describing your prayer request in the **Prayer Request** field.
-*   If you have received a response, make sure to update the **Prayer Response Date** field accordingly.
-*   If you are assigning the prayer request to a church member, make sure to update the **Assigned Date** field.
-*   This form is for internal use within the church community. Do not share your prayer request with anyone not affiliated with the church.
+
+* Share only what you are comfortable with — a short request like "please pray for my family" is just as welcome as a detailed one.
+* If your situation changes or a request has been answered, submit an update through the same form so the team has the latest news.
+* If you want your request read aloud at a service or included in the bulletin, say so explicitly in the request text; otherwise it stays private.
+
+## Before publishing
+
+Restrict access to submitted requests to the prayer team only — store responses in a password-protected account, not a shared inbox anyone can open. Never publish, announce, or forward a request without the requester's explicit permission, and be especially careful with requests involving health, relationships, or employment matters. Consider adding a note about who to contact for urgent situations (pastor on call, crisis line) since this form is not monitored around the clock, and review your local data-protection obligations for storing personal information before going live.

@@ -1,52 +1,33 @@
 # Treasury Role Clarity Survey - Help Guide
+
 ## Purpose
-The Treasury Role Clarity Survey is designed to gather information about your role within the treasury department, including your responsibilities, reporting lines, and contact details. This information will help to improve internal communication and facilitate decision-making within the department.
+
+This survey measures how clearly Treasury team members understand their responsibilities, how their roles fit together, and who they report to for decisions. Treasury leadership uses the results to reduce overlap, clarify handoffs, and improve communication across cash, funding, and risk functions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review each field carefully and answer all questions accurately.
-2. Select the relevant options for each question.
-3. Double-check your answers before submitting the form.
+Rate each clarity statement on the agreement scale based on your current experience, not the ideal. Select the single biggest area needing clarification and use the comments box for concrete examples. Contact details are optional and can be left blank for an anonymous response.
 
 ## Field-by-Field Explanation
-### 1. Treasury Responsibilities
-* **Treasury Responsibilities** (`treasury_responsibilities`, `select_one`, required): Please select 'Yes' if you are responsible for treasury-related activities, such as financial planning, budgeting, or investment management. Select 'No' otherwise.
 
-### 2. Roles
-* **Roles** (`roles`, `select_multiple`, required): Select all the roles that apply to your position within the treasury department. This may include positions such as Financial Analyst, Portfolio Manager, or Operations Manager.
-
-### 3. Reporting Line
-* **Reporting Line** (`reporting_line`, `select_one`, required): Please select 'Yes' if you report directly to the treasury department head, 'No' otherwise.
-
-### 4. Feedback
-* **Feedback** (`feedback`, `text`, required): Provide any additional feedback or comments about your role within the treasury department.
-
-### 5. Comments
-* **Comments** (`comment`, `time`, optional): If you have any additional comments or suggestions, please provide them here.
-
-### 6. Email Address
-* **Email Address** (`email_address`, `email`, required): Enter your work email address.
-
-### 7. Name
-* **Name** (`name`, `text`, required): Enter your full name.
-
-### 8. Department
-* **Department** (`department`, `text`, required): Enter the name of the department you belong to.
-
-### 9. Reporting Line Title
-* **Reporting Line Title** (`reporting_line_title`, `text`, optional): If you have a title or position within your reporting line, please enter it here.
-
-### 10. Reporting Line Email
-* **Reporting Line Email** (`reporting_line_email`, `email`, optional): If you have an email address for your reporting line, please enter it here.
-
-### 11. Reporting Line Phone
-* **Reporting Line Phone** (`reporting_line_phone`, `text`, optional): If you have a phone number for your reporting line, please enter it here.
-
-### 12. Reporting Line (again)
-* **Reporting Line** (`reporting_line`, `text`, optional): This is a duplicate field, please ignore it and do not fill it out.
+* **Introduction** (`introduction`, note, optional): Background on the survey's purpose; no input needed.
+* **My Treasury Responsibilities Are Clearly Defined** (`treasury_responsibilities_clear`, select_one, required): Overall clarity of your documented duties.
+* **I Understand How My Role Fits With Other Treasury Roles** (`role_scope_clarity`, select_one, required): Clarity on boundaries and handoffs with neighboring roles.
+* **My Reporting Line and Decision Authority Are Clear** (`reporting_line_clear`, select_one, required): Whether you know who you report to and what you can decide.
+* **Biggest Area Needing Clarification** (`biggest_clarity_gap`, select_one, optional): Functional area where clearer ownership would help most.
+* **Additional Comments** (`additional_comments`, text, optional): Brief examples of delays or confusion from unclear roles.
+* **Work Email Address** (`email_address`, email, optional): For receiving a summary; leave blank to stay anonymous.
+* **Full Name** (`full_name`, text, optional): Your name if you choose to identify yourself.
+* **Department or Team** (`department`, text, optional): Your Treasury sub-team.
+* **Direct Manager Name** (`manager_name`, text, optional): Manager context for analysis.
+* **Manager Email** (`manager_email`, email, optional): Manager contact if you are comfortable sharing it.
 
 ## Tips
-* Make sure to answer all questions accurately and honestly.
-* Double-check your answers before submitting the form.
-* If you have any questions or concerns, please contact your supervisor or department head.
+
+* Answer based on the last 3 months of work, not on how roles are described on paper.
+* In comments, describe the situation and impact rather than naming individuals.
+* If you work across multiple Treasury functions, answer for your primary role and note the dual coverage in comments.
+
+## Before Publishing
+
+Decide whether responses should be anonymous by default and state that choice in the form introduction; if collecting names and emails, explain who will see identifiable data and how long it will be retained. Clarify that this is an internal perception survey, not a formal job-description or compensation review, and that results will be aggregated before any role changes are proposed. Remove or adapt the manager-name fields if your organization prefers fully anonymous feedback.

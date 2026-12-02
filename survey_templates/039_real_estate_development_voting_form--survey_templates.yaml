@@ -1,216 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_development_voting_form
+    title: Real Estate Development Voting Form
     pages:
     - id: 1
-      name: proposed_property_development
-      label: Proposed Property Development
-      hint: null
-      type: select_multiple
+      name: relationship_to_area
+      label: Connection to the Area
+      hint: Select how you are connected to the area around the proposed development.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Resident
+      - Business owner
+      - Community member
+      - Other
       required: true
     - id: 2
-      name: sentiment_on_proposal
-      label: Sentiment on the Proposal
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 3
-      name: priority_concerns
-      label: Priority Concerns
-      hint: null
-      type: number
+      name: postal_code
+      label: Postal Code
+      hint: Enter your postal or ZIP code so responses can be understood by neighborhood. Leave blank if you prefer not to share it.
+      type: text
       options: []
       required: false
+    - id: 3
+      name: awareness_of_proposal
+      label: Awareness of the Proposal
+      hint: Were you aware of the proposed development before receiving this form?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partially
+      required: true
     - id: 4
-      name: updates_requests
-      label: Updates Requests
-      hint: null
+      name: overall_sentiment
+      label: Overall Opinion
+      hint: What is your overall opinion of the proposed development?
+      type: select_one
+      options:
+      - Strongly support
+      - Support
+      - Neutral
+      - Oppose
+      - Strongly oppose
+      required: true
+    - id: 5
+      name: priority_concerns
+      label: Priority Concerns
+      hint: Select the concerns that matter most to you about this proposal.
+      type: select_multiple
+      options:
+      - Traffic and parking
+      - Impact on property values
+      - Environmental impact
+      - Construction noise and disruption
+      - Housing affordability
+      - School capacity
+      - Privacy and overlooking
+      - No concerns
+      required: true
+    - id: 6
+      name: positive_aspects
+      label: Positive Aspects
+      hint: Select any positive aspects of the proposal that are important to you.
+      type: select_multiple
+      options:
+      - New housing
+      - Local jobs
+      - Shops and services
+      - Improved public space
+      - Better transport access
+      - Other
+      required: false
+    - id: 7
+      name: suggested_changes
+      label: Suggested Changes
+      hint: What changes to the proposal would make you more comfortable with it?
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: update_preference
+      label: Update Preference
+      hint: How would you prefer to receive updates about the proposal?
+      type: select_one
+      options:
+      - Email
+      - Postal mail
+      - Community meetings
+      - Website updates
+      - No updates needed
+      required: true
+    - id: 9
+      name: email
+      label: Email Address
+      hint: Enter your email address if you chose Email above or would like to receive updates about the proposal.
+      type: email
+      options: []
+      required: false
+    - id: 10
+      name: privacy_note
+      label: About Your Response
+      hint: Your response is grouped with others before being shared. If you provide your email, it is used only to send updates and is not published with your answers.
       type: note
       options: []
       required: false
-    - id: 5
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 6
-      name: proposed_site_location
-      label: Proposed Site Location
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 7
-      name: proposed_site_area
-      label: Proposed Site Area
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: proposed_site_price
-      label: Proposed Site Price
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 9
-      name: proposed_project_details
-      label: Proposed Project Details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: proposed_start_date
-      label: Proposed Start Date
-      hint: null
-      type: time
-      options: []
-      required: true
     - id: 11
-      name: proposed_finish_date
-      label: Proposed Finish Date
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 12
-      name: proposed_completion_date
-      label: Proposed Completion Date
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 13
-      name: project_team_members
-      label: Project Team Members
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 14
-      name: project_stakeholders
-      label: Project Stakeholders
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 15
-      name: project_stakeholder_relationship
-      label: Project Stakeholder Relationship
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 16
-      name: communication_channels
-      label: Communication Channels
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 17
-      name: project_progress_updates
-      label: Project Progress Updates
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 18
-      name: project_documents
-      label: Project Documents
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 19
-      name: project_timeline
-      label: Project Timeline
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: project_budget
-      label: Project Budget
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 21
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 22
-      name: real_estate_development_voting_form_comments
-      label: Real Estate Development Voting Form Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: real_estate_development_voting_form_agree
-      label: Real Estate Development Voting Form Agree
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 24
-      name: real_estate_development_voting_form_disagree
-      label: Real Estate Development Voting Form Disagree
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 25
-      name: real_estate_development_voting_form_comments
-      label: Real Estate Development Voting Form Comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other comments you would like the developer and local authority to consider.
       type: text
       options: []
       required: false

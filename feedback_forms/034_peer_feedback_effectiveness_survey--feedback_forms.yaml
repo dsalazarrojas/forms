@@ -1,265 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: peer_feedback_effectiveness_survey
+    title: Peer Feedback Effectiveness Survey
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: About this survey
+      hint: Please give thoughtful, constructive feedback about your team member. Responses are compiled into a summary that team leads use to guide development conversations.
       type: note
       options: []
       required: false
     - id: 2
-      name: question_1
-      label: what_is_the_current_level_of_collaboration_in_your_team
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: question_2
-      label: how_do_you_rate_your_team_member_s_effectiveness
-      hint: null
+      name: current_collaboration_level
+      label: How would you rate the current level of collaboration in your team?
+      hint: Consider how freely team members share information, support one another, and work toward shared goals.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
+      - Very low
+      - Low
+      - Moderate
+      - High
+      - Very high
+      required: true
+    - id: 3
+      name: team_member_effectiveness
+      label: How do you rate your team member's overall effectiveness?
+      hint: Base this on their contributions, reliability, and how well they help the team reach its goals.
+      type: select_one
+      options:
+      - Below expectations
+      - Meets expectations
+      - Exceeds expectations
+      - Outstanding
       required: true
     - id: 4
-      name: question_3
-      label: what_aspects_of_your_skills_are_most_important_to_your_role
-      hint: null
+      name: valuable_skills
+      label: Which skills does this team member bring that are most valuable to the team?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
+      - Communication
+      - Collaboration
+      - Technical expertise
+      - Reliability
+      - Leadership
       required: true
     - id: 5
-      name: question_4
-      label: what_are_some_areas_where_your_team_member_can_improve
-      hint: null
+      name: improvement_areas
+      label: What are some areas where your team member could improve?
+      hint: Be specific and constructive. Focus on behaviors and results, not personality.
       type: text
       options: []
       required: true
     - id: 6
-      name: question_5
-      label: what_is_your_recommendation_for_improvement
-      hint: null
+      name: improvement_recommendation
+      label: What is your recommendation to help your team member grow?
+      hint: Suggest concrete actions, resources, or support that would help them develop.
       type: text
       options: []
       required: true
     - id: 7
-      name: introduction
-      label: closing
-      hint: null
+      name: closing
+      label: Almost done
+      hint: The next questions ask about follow-up and your experience with the survey itself.
       type: note
       options: []
       required: false
     - id: 8
-      name: next_steps
-      label: next_steps
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: follow_up_preference
+      label: How would you like your organization to follow up on the feedback?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - One-on-one discussion
+      - Written summary
+      - Team training session
+      - No follow-up needed
+      required: true
     - id: 9
-      name: question_9
-      label: how_would_you_rate_your_experience_in_this_survey
-      hint: null
+      name: survey_experience
+      label: How would you rate your experience completing this survey?
+      hint: This helps us improve the feedback process itself.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
+      - Very poor
+      - Poor
+      - Neutral
+      - Good
+      - Excellent
       required: true
     - id: 10
-      name: question_10
-      label: how_would_you_like_your_organization_to_follow_up_with_you_on_improvement
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: true
-    - id: 11
-      name: question_11
-      label: what_are_some_additional_comments
-      hint: null
+      name: additional_comments
+      label: Do you have any additional comments?
+      hint: Optional. Add anything else that would help your team member or the feedback process.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: question_12
-      label: any_other_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: question_13
-      label: question_13
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 14
-      name: question_14
-      label: question_14
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 15
-      name: question_15
-      label: question_15
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 16
-      name: question_16
-      label: question_16
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 17
-      name: question_17
-      label: question_17
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 18
-      name: question_18
-      label: question_18
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 19
-      name: question_19
-      label: question_19
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 20
-      name: question_20
-      label: question_20
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 21
-      name: question_21
-      label: question_21
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 22
-      name: question_22
-      label: question_22
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 23
-      name: question_23
-      label: question_23
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 24
-      name: question_24
-      label: question_24
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
-      required: false
-    - id: 25
-      name: question_25
-      label: question_25
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      - option 5
       required: false

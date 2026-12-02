@@ -1,46 +1,47 @@
-# sass_sdr_hiring_stage_2_single - Help Guide
+# SaaS SDR Hiring Stage 2 Screening Form — Help Guide
 ## Purpose
-The sass_sdr_hiring_stage_2_single form is used to collect more detailed information about a candidate for the SDR hiring process. This form is designed to be completed by the hiring team or a designated person in the organization and is used to gather essential data for the evaluation and decision-making process.
+This form records the stage 2 evaluation of a SaaS Sales Development Representative candidate after they pass the initial application screen. Hiring managers and SDR leads use it to capture role-play performance, an outbound writing sample, objection-handling results, and tool experience in one consistent scorecard. It collects the candidate's contact details, screening date, reviewer notes, and a final recommendation for advancement.
 
 ## How To Complete This Form
 
 To complete this form, follow these steps:
 
-1. Fill out the **Employee Info** page with the candidate's details, including their name and other relevant information.
-2. On the **Question ID** page, enter the unique ID assigned to the question asked during the hiring process.
-3. On the **Question Name** page, enter a brief description or title of the question.
-4. On the **Question Type** page, select whether the question is "Yes" or "No".
-5. On the **Question Type ID** page, enter the ID of the question type.
-6. On the **Question Text**, **Question Video URL**, **Question Audio URL**, **Question Audio Transcript**, and **Question Video Transcript** pages, enter the text or URL associated with the question.
-7. On the **Question Audio File**, **Question Video File**, **Question Audio Transcript File**, and **Question Video Transcript File** pages, enter the file associated with the question.
-8. On the **Question Audio URL**, **Question Video URL**, **Question Audio File URL**, and **Question Video File URL** pages, enter the URL or file associated with the question.
-9. On the **Question Audio**, **Question Video**, **Question Audio File Type**, and **Question Video File Type** pages, enter the audio or video associated with the question.
-10. On the **Question Transcript**, **Question Audio Transcript File**, and **Question Video Transcript File** pages, enter the transcript associated with the question.
-10. Review and submit the form for evaluation and decision-making.
+1. Start with the candidate's **name**, **email**, and the **screening date** so the record is easy to identify later.
+2. Add the **SDR experience** in months and rate **SaaS product familiarity** based on the candidate's stated background.
+3. Paste the submitted **outbound email sample**, then rate the **outbound writing quality**.
+4. After the discovery role-play, summarize key moments in **Discovery call notes** and rate **objection handling**.
+5. Note the candidate's **prospecting approach** and select their **CRM familiarity** and **tools used**.
+6. Rate **communication skills** and **motivation and culture fit**, then choose an **overall recommendation**.
+7. Record the next step in **Follow-up action** and add any **additional notes** before submitting.
 
 ## Field-by-Field Explanation
 
-* **Employee Info**: Enter the candidate's name and other relevant information.
-* **Question ID**: Enter the unique ID assigned to the question asked during the hiring process.
-* **Question Name**: Enter a brief description or title of the question.
-* **Question Type**: Select whether the question is "Yes" or "No".
-* **Question Type ID**: Enter the ID of the question type.
-* **Question Text**: Enter the text associated with the question.
-* **Question Audio URL**: Enter the URL of the question's audio file.
-* **Question Video URL**: Enter the URL of the question's video file.
-* **Question Audio Transcript**: Enter the transcript associated with the question's audio file.
-* **Question Video Transcript**: Enter the transcript associated with the question's video file.
-* **Question Audio File**: Enter the file associated with the question's audio.
-* **Question Video File**: Enter the file associated with the question's video.
-* **Question Audio File Type**: Select whether the question's audio file is "Yes" or "No".
-* **Question Video File Type**: Select whether the question's video file is "Yes" or "No".
-* **Question Audio**: Enter the audio associated with the question.
-* **Question Video**: Enter the video associated with the question.
-* **Question Audio Transcript File**: Enter the file associated with the question's audio transcript.
-* **Question Video Transcript File**: Enter the file associated with the question's video transcript.
+* **Candidate name**: Full name of the candidate being screened.
+* **Candidate email**: Contact email for scheduling and updates.
+* **Reviewer name**: Who completed this screening.
+* **Screening date**: When the stage 2 evaluation took place.
+* **SDR experience (months)**: Total months of full-time SDR or BDR work.
+* **SaaS product familiarity**: How comfortably the candidate can discuss software and demos.
+* **Outbound email sample**: The cold email submitted with the stage 2 task.
+* **Outbound writing quality**: Your rating of that sample.
+* **Discovery call notes**: Highlights and red flags from the role-play.
+* **Objection handling**: Performance on pricing, competitor, and timing objections.
+* **Prospecting approach**: How the candidate would build lists and source leads.
+* **CRM familiarity**: Prior experience with CRM platforms.
+* **Tools used**: Every sales tool the candidate has operated in a previous role.
+* **Communication skills**: Written and verbal polish shown during screening.
+* **Motivation and culture fit**: Observed interest and alignment with the team.
+* **Overall recommendation**: The final advance, hold, or reject decision.
+* **Follow-up action**: The concrete next step, if any.
+* **Additional notes**: Open space for context the ratings cannot capture.
 
 ## Tips
 
-* Ensure that you have reviewed the previous stage of the hiring process before proceeding with this form.
-* Fill out the form accurately and thoroughly to ensure that the candidate's information is correctly evaluated.
-* If you are unsure about any field, please consult with the hiring team or a designated person in the organization.
+* Score each candidate against the same rubrics so comparisons across candidates stay fair.
+* Base ratings on observed behavior during the role-play, not on self-reported claims.
+* Complete the form right after the session while the details are still fresh.
+* If the candidate uses tools not listed, select **Other** and name them in the notes.
+
+## Before publishing
+
+Before you make this form live to your hiring team, review the evaluation criteria with legal or HR to confirm they are applied consistently to every candidate and do not screen out protected classes under applicable employment law. Do not collect a candidate's date of birth, national origin, marital status, or other protected personal data on this form. Store screening notes and recordings in line with your company's record-retention and data-privacy policies, and get written consent before recording role-play sessions. This form supports your internal hiring decision; it does not guarantee any particular employment outcome or legal compliance on its own.

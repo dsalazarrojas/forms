@@ -1,122 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: fleet_vehicle_requisition_form
+    title: Fleet Vehicle Requisition Form
     pages:
     - id: 1
-      name: form_details
-      label: Company Details
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person requesting the vehicle
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_type
-      label: vehicle_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: fleet_manager_details
-      label: Fleet Manager Details
-      hint: null
+      name: department
+      label: Department
+      hint: Department or cost center requesting the vehicle
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: requester_email
+      label: Email Address
+      hint: Work email where approval and pickup details will be sent
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: driver_details
-      label: Driver Details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: requester_phone
+      label: Phone Number
+      hint: Daytime phone for coordination about the request
+      type: text
+      options: []
       required: false
     - id: 5
-      name: vehicle_type_details
-      label: Vehicle Type Details
-      hint: null
+      name: fleet_manager
+      label: Fleet Manager or Approver
+      hint: Name of the fleet manager who will review this request
       type: text
       options: []
       required: false
     - id: 6
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
+      name: vehicle_type
+      label: Vehicle Type Needed
+      hint: Choose the class of vehicle you need
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Sedan
+      - SUV
+      - Van
+      - Pickup Truck
+      - Box Truck
+      - Other
+      required: true
+    - id: 7
+      name: vehicle_details
+      label: Preferred Make, Model, or Features
+      hint: E.g., 'Ford Transit with cargo shelving' — leave blank if no preference
+      type: text
+      options: []
       required: false
     - id: 8
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
-      type: text
+      name: date_needed
+      label: Date Needed
+      hint: First day you need the vehicle
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: vehicle_color
-      label: Vehicle Color
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: return_date
+      label: Expected Return Date
+      hint: Date you plan to return the vehicle
+      type: date
+      options: []
+      required: true
     - id: 10
-      name: vehicle_registration
-      label: Vehicle Registration
-      hint: null
+      name: destination
+      label: Destination or Route
+      hint: Where the vehicle will be used (city, site, or route)
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: reason_for_request
-      label: Reason for Request
-      hint: null
+      name: purpose
+      label: Purpose of Trip
+      hint: Briefly describe the business purpose for this vehicle
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: driver_name
+      label: Driver Name
+      hint: Name of the licensed driver if different from the requester
       type: text
       options: []
       required: false
     - id: 13
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: text
-      options: []
+      name: driver_license_on_file
+      label: Driver Holds Valid License on File?
+      hint: Confirm the driver has a current valid license registered with fleet management
+      type: select_one
+      options:
+      - Yes — License Verified
+      - No — Verification Needed
+      - Not Sure
       required: false
     - id: 14
       name: notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Special equipment, accessibility, or access instructions
       type: text
       options: []
       required: false
     - id: 15
-      name: vehicle_requisition_status
-      label: Vehicle Requisition Status
-      hint: null
+      name: requisition_status
+      label: Request Status
+      hint: Current status — set to Pending on submission; updated by fleet staff
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Pending
+      - Approved
+      - Denied
+      - Completed
+      - Cancelled
       required: false

@@ -1,85 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: septic_system_inspection_form
+    title: Septic System Inspection Report
     pages:
     - id: 1
-      name: septic_system_inspection_form_first_page
-      label: septic_system_inspection_form_first_page_label
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Street address where the septic system is located
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: system_description
-      label: system_description_label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: system_type
+      label: Septic System Type
+      hint: Select the system type installed at this property
+      type: select_one
+      options:
+      - Conventional Gravity
+      - Pressure Distribution
+      - Mound System
+      - Aerobic Treatment Unit
+      - Unknown
+      required: true
     - id: 3
       name: system_condition
-      label: system_condition_label
-      hint: null
-      type: number
-      options: []
-      required: false
+      label: Overall System Condition
+      hint: Select the condition observed during the inspection
+      type: select_one
+      options:
+      - Good - No Issues Found
+      - Fair - Minor Issues Noted
+      - Poor - Repair Recommended
+      - Failing - Immediate Attention Required
+      required: true
     - id: 4
-      name: inspector_notes
-      label: inspector_notes
-      hint: null
+      name: inspection_findings
+      label: Inspection Findings
+      hint: Summarize tank, drain field, and component observations
       type: note
       options: []
-      required: false
+      required: true
     - id: 5
       name: inspector_name
-      label: inspector_name
-      hint: null
+      label: Inspector Name
+      hint: Full name of the licensed inspector performing the inspection
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: inspector_phone
-      label: inspector_phone
-      hint: null
+      name: inspector_license
+      label: Inspector License or Certification Number
+      hint: Enter your license or certification number, if applicable in your area
       type: text
       options: []
       required: false
     - id: 7
-      name: inspector_email
-      label: inspector_email
-      hint: null
-      type: email
+      name: inspector_phone
+      label: Inspector Phone
+      hint: Phone number where the inspector can be reached for follow-up
+      type: text
       options: []
       required: false
     - id: 8
-      name: inspection_date
-      label: inspection_date
-      hint: null
-      type: date
+      name: inspector_email
+      label: Inspector Email
+      hint: Email address for sending the completed report
+      type: email
       options: []
       required: false
     - id: 9
-      name: inspection_time
-      label: inspection_time
-      hint: null
-      type: time
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the on-site inspection was performed
+      type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: system_status
-      label: system_status
-      hint: null
+      label: System Status Recommendation
+      hint: Select the recommended disposition for this system
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Abandoned
-      required: false
+      - Pass - No Action Needed
+      - Conditional Pass - Monitoring Recommended
+      - Repair Required
+      - Replacement Recommended
+      required: true
     - id: 11
-      name: system_status_other
-      label: system_status_other
-      hint: null
-      type: text
+      name: follow_up_notes
+      label: Follow-Up Recommendations
+      hint: Describe repairs, pumping schedule, or monitoring steps if any
+      type: note
       options: []
       required: false

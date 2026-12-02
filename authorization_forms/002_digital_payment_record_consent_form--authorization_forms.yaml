@@ -1,52 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: digital_payment_record_consent_form
+    title: Digital Payment Record Consent
     pages:
     - id: 1
       name: digital_payment_record_consent_form
-      label: digital_payment_record_consent_form
-      hint: null
+      label: Important Notice About Your Payment Records
+      hint: Please read this overview before giving consent below
       type: note
       options: []
       required: false
     - id: 2
       name: authorization_details
-      label: authorization_details
-      hint: null
+      label: Full Legal Name
+      hint: Enter your name exactly as it appears on the payment account
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_details
-      label: contact_details
-      hint: null
+      label: Contact Email
+      hint: We will send a copy of your consent and any notices to this address
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: digital_payment_record_consent
-      label: digital_payment_record_consent
-      hint: null
+      label: Consent Choice
+      hint: Select how you want your payment records stored and shared
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - I consent to digital storage of payment records
+      - I consent to digital storage and sharing with my payment processor
+      - I do not consent to digital storage
+      required: true
     - id: 5
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Payment Methods Covered
+      hint: Check all methods this consent should apply to
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Credit or Debit Card
+      - Bank Transfer or ACH
+      - Digital Wallet
+      - Other Electronic Method
       required: false
     - id: 6
       name: additional_comments
-      label: additional_comments
-      hint: null
+      label: Additional Comments
+      hint: Optional questions or limitations you want noted with your consent
       type: text
       options: []
       required: false

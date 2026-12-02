@@ -1,36 +1,38 @@
-# energy_audit_check_in_form - Help Guide
+# Energy Audit Check-In Form - Help Guide
 ## Purpose
-The energy_audit_check_in_form is designed to collect information from building owners or managers for energy audit purposes. This form will help identify areas for improvement or optimization in a building's energy usage.
+The Energy Audit Check-In Form collects building and contact information so an energy auditor can prepare for an on-site walkthrough. It is used by building owners, property managers, or facilities staff who are requesting an audit, and it gathers the address, building characteristics, HVAC and hot-water systems, and available utility data. Completing it accurately lets the auditor estimate scope, bring the right instruments, and compare utility history to physical findings.
 
 ## How To Complete This Form
-1. Please fill out the form carefully and thoroughly, ensuring that all required fields are completed.
-2. If a field is not relevant to your building, please leave it blank or select "N/A" if applicable.
-3. Use the "Yes" or "No" options for fields that require a simple binary response.
-4. For fields with multiple options, select all applicable answers using a comma-separated list.
+1. Enter the building name and full street address where the audit will take place.
+2. Select the building type and fill in size and age — square footage, year built, floors, and units or typical occupancy.
+3. Provide the owner and manager names and a contact email and phone where you can receive scheduling updates.
+4. Choose the primary heating system, heating fuel, cooling system, and domestic hot-water system from the lists.
+5. Check all utility data you can provide and describe any audit goals or comfort concerns in the last two fields, then submit.
 
 ## Field-by-Field Explanation
-* **energy_audit_check_in_form** (`energy_audit_check_in_form`, note, optional): This is a note field where you can enter any additional information or comments about the building.
-* **building_name** (`building_name`, text, optional): Enter the name of the building.
-* **address** (`address`, text, optional): Enter the address of the building.
-* **building_type** (`building_type`, select_one, optional): Select "Yes" if the building is a certain type (e.g., commercial, residential).
-* **building_square_footage** (`building_square_footage`, number, optional): Enter the square footage of the building.
-* **building_age** (`building_age`, select_multiple, optional): Select all applicable answers for the building's age (e.g., "Yes" for yes, "No" for no, "Not Applicable").
-* **number_of_floors** (`number_of_floors`, number, optional): Enter the number of floors in the building.
-* **number_of_units** (`number_of_units`, number, optional): Enter the number of units in the building.
-* **building_year_built** (`building_year_built`, date, optional): Enter the year the building was built.
-* **building_year_renovated** (`building_year_renovated`, date, optional): Enter the year the building was renovated.
-* **building_owner** (`building_owner`, email, optional): Enter the contact email of the building owner or manager.
-* **building_manager** (`building_manager`, text, optional): Enter the name and title of the building manager.
-* **building_contact_phone_number** (`building_contact_phone_number`, text, optional): Enter the contact phone number of the building.
-* **building_notes** (`building_notes`, note, optional): This is a note field where you can enter any additional information or comments about the building.
-* **building_energy_usage_data** (`building_energy_usage_data`, select_multiple, optional): Select all applicable answers for the building's energy usage data (e.g., "Yes" for yes, "No" for no, "Not Applicable").
-* **building_electricity_cost** (`building_electricity_cost`, number, optional): Enter the electricity cost for the building.
-* **building_gas_cost** (`building_gas_cost`, number, optional): Enter the gas cost for the building.
-* **building_oil_cost** (`building_oil_cost`, number, optional): Enter the oil cost for the building.
-* **building_water_cost** (`building_water_cost`, number, optional): Enter the water cost for the building.
-* **building_heating_source** (`building_heating_source`, select_one, optional): Select the heating source (e.g., "Yes" for yes, "No" for no).
-* **building_heating_fuel** (`building_heating_fuel`, select_multiple, optional): Select all applicable answers for the building's heating fuel (e.g., "Yes" for yes, "No" for no).
-* **building_cooling_source** (`building_cooling_source`, select_one, optional): Select the cooling source (e.g., "Yes" for yes, "No" for no).
-* **building_cooling_fuel** (`building_cooling_fuel`, select_multiple, optional): Select all applicable answers for the building's cooling fuel (e.g., "Yes" for yes, "No" for no).
-* **building_hot_water_source** (`building_hot_water_source`, select_one, optional): Select the hot water source (e.g., "Yes" for yes, "No" for no).
-* **building_hot_water_fuel** (`building_hot_water_fuel`, select_multiple, optional): Select all applicable answers for the building's hot water fuel (e.g., "Yes" for yes, "No" for no).
+* **Building Name** (`building_name`, text, required): Official name used on the audit report and appointment.
+* **Building Address** (`building_address`, text, required): Where the auditor will arrive; include city and ZIP.
+* **Building Type** (`building_type`, select_one, required): Office, Residential, Mixed-Use, Industrial, Educational, Healthcare, Retail, or Other.
+* **Approximate Square Footage** (`building_square_footage`, number, optional): Total conditioned area; numbers only.
+* **Year Built** (`year_built`, number, optional): Original construction year (e.g., 1987).
+* **Number of Floors** (`number_of_floors`, number, optional): Count above-grade floors with HVAC.
+* **Number of Units or Occupants** (`number_of_units`, number, optional): Units in a multifamily building or typical daily headcount.
+* **Building Owner Name** (`owner_name`, text, optional): Legal owner or authorized representative.
+* **Building Manager Name** (`manager_name`, text, optional): On-site contact for access on audit day.
+* **Contact Email** (`contact_email`, email, required): Where to send confirmation and the report.
+* **Contact Phone** (`contact_phone`, text, optional): Mobile or office number for day-of coordination.
+* **Primary Heating System** (`heating_system`, select_one, optional): Forced Air Furnace, Boiler/Radiators, Heat Pump, Electric Baseboard, District Heating, or Other.
+* **Primary Heating Fuel** (`heating_fuel`, select_one, optional): Natural Gas, Electricity, Oil, Propane, District Steam/Hot Water, or Other.
+* **Primary Cooling System** (`cooling_system`, select_one, optional): Central AC, Heat Pump, Chiller, Window/PTAC, None, or Other.
+* **Domestic Hot Water System** (`hot_water_system`, select_one, optional): Tank, Tankless, Boiler with Indirect Tank, Heat Pump Water Heater, District, or Other.
+* **Utility Data Available** (`utility_data_available`, select_multiple, optional): Check every bill type you can share (electricity, gas, oil/propane, water, or none yet).
+* **Audit Goals and Known Concerns** (`audit_goals`, text, optional): High bills, drafts, specific equipment to inspect, or comfort complaints.
+* **Preferred Audit Date** (`preferred_audit_date`, date, optional): Proposed walkthrough date when the building is accessible.
+
+## Tips
+* Pull 12 months of utility bills before you start — auditors compare consumption to weather and occupancy.
+* If you do not know a system type, leave it blank and note your uncertainty in Audit Goals rather than guessing.
+* One submission per building; submit a separate form if you want audits at multiple addresses.
+
+## Before publishing
+Tailor the building-type and system lists to the properties you actually audit; remove options you never see and add any local common types (e.g., evaporative cooling in arid climates). This form is an intake log, not an energy model, savings guarantee, or code-compliance inspection — do not label it as a certified audit or imply regulatory approval. Store addresses and contact details as operational data with limited access and a clear retention period, and tell submitters how long you keep utility data. Require auditors to verify systems on site rather than treating self-reported answers as verified facts.

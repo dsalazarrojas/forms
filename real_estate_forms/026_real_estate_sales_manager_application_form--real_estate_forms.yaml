@@ -1,110 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_sales_manager_application_form
+    title: Real Estate Sales Manager Application
     pages:
     - id: 1
       name: real_estate_agent_info
-      label: real_estate_agent_info
-      hint: null
+      label: Applicant full name
+      hint: Your full legal name as you would list on a resume.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: sales_experience
-      label: sales_experience
-      hint: null
+      label: Years of sales experience
+      hint: Total number of years you have worked in sales.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: manager_references
-      label: manager_references
-      hint: null
+      label: I can provide strong professional references
+      hint: How much do you agree that you have strong references for this role?
       type: select_one
       options:
       - Strongly Agree
       - Agree
       - Undecided
       - Disagree
-      required: false
+      required: true
     - id: 4
       name: contact_info
-      label: contact_info
-      hint: null
+      label: Contact information
+      hint: Email address and phone number where the hiring team can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: real_estate_license
-      label: real_estate_license
-      hint: null
-      type: number
+      label: Real estate license number
+      hint: Your active license number, if you hold one in this state.
+      type: text
       options: []
       required: false
     - id: 6
       name: years_of_experience
-      label: years_of_experience
-      hint: null
+      label: Years in real estate
+      hint: How many years you have worked in the real estate industry.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: sales_manager_references
-      label: sales_manager_references
-      hint: null
+      label: I can provide leadership references
+      hint: How much do you agree that you have references for managing a team?
       type: select_one
       options:
       - Strongly Agree
       - Agree
       - Undecided
       - Disagree
-      required: false
+      required: true
     - id: 8
       name: manager_experience
-      label: manager_experience
-      hint: null
+      label: Years managing a sales team
+      hint: Number of years you have supervised or led sales agents.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: real_estate_sales_manager
-      label: real_estate_sales_manager
-      hint: null
+      label: Number of agents supervised
+      hint: How many agents you have managed at one time in a previous role.
       type: number
       options: []
       required: false
     - id: 10
       name: sales_manager_certifications
-      label: sales_manager_certifications
-      hint: null
+      label: Relevant certifications or training
+      hint: Select the areas where you hold training or certification.
       type: select_multiple
       options:
-      - real estate
-      - sales
-      - marketing
-      - finance
-      - management
-      - customer service
-      - administration
-      - legal
-      - other
+      - Real estate
+      - Sales
+      - Marketing
+      - Finance
+      - Management
+      - Customer service
+      - Administration
+      - Legal
+      - Other
       required: false
     - id: 11
       name: work_history
-      label: work_history
-      hint: null
+      label: Work history types
+      hint: Select the employment arrangements you have held.
       type: select_multiple
       options:
-      - full-time
-      - part-time
-      - contractor
-      - student
+      - Full-time
+      - Part-time
+      - Contractor
+      - Student
       required: false
     - id: 12
       name: desired_salary
-      label: desired_salary
-      hint: null
+      label: Desired salary
+      hint: Annual salary you are seeking, in whole dollars.
       type: number
       options: []
       required: false

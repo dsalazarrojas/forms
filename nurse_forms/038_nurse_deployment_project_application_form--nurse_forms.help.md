@@ -1,55 +1,36 @@
 # Nurse Deployment Project Application Form - Help Guide
+
 ## Purpose
 
-This form is used to collect information from nurses who are interested in participating in a nurse deployment project. The purpose of this form is to gather details about the nurse's personal and professional experiences, project requirements, and other relevant information that will help in assigning the nurse to a suitable project.
+This form collects applications from licensed nurses interested in a short-term deployment project. It is used by nursing coordinators and project managers to match qualified nurses to community, hospital, or emergency assignments based on credentials, skills, and availability.
 
 ## How To Complete This Form
 
-1. Fill out the form completely and accurately.
-2. Ensure that you have read and understood the guidelines and the form requirements.
-3. Enter your personal details in the "application_details" section.
-4. Enter your project details in the "project_details" section.
-5. Specify your skills in the "skills" field.
-6. Enter the project's location in the "project_location" field.
-7. Enter a brief description of the project in the "project_description" field.
-8. Enter the project's duration in days in the "project_duration" field.
-9. Enter the project's budget in the "project_budget" field.
-10. Specify the project's start and end dates in the "project_start_date" and "project_end_date" fields, respectively.
-11. Indicate if you are willing to be assigned to a project in the "assigned_nurse" field.
-12. List all nurses you are interested in working with in the "selected_nurses" field.
-13. Indicate if the project requires a project manager in the "project_manager" field.
-14. List all project coordinators you are interested in working with in the "project_coordinator" field.
-15. Specify the project's location in the "project_location" field.
-16. Choose the type of project you are applying for in the "project_type" field.
-17. Choose the category of the project in the "project_category" field.
-18. Indicate if the project requires a specific tool in the "assigned_tool" field.
-19. Choose the status of the project in the "project_status" field.
-20. Enter a detailed description of the project in the "project_description" field.
+Provide your contact details and nursing license information accurately so credentials can be verified. Select your qualification level and enter your clinical experience and key skills in plain language. Indicate your location and project-type preferences, your availability window, and whether you can relocate. Finish with a brief motivation statement and the declaration consent.
 
 ## Field-by-Field Explanation
 
-* **application_details**: Enter your personal details, including name, contact information, etc.
-* **personal_details**: Enter any relevant personal details that may be helpful for the project.
-* **project_details**: Enter details about the project you are interested in participating in.
-* **skills**: List your skills, separated by commas.
-* **project_location**: Enter the location of the project.
-* **project_description**: Enter a brief description of the project.
-* **project_duration**: Enter the duration of the project in days.
-* **project_budget**: Enter the budget of the project.
-* **project_start_date** and **project_end_date**: Enter the start and end dates of the project, respectively.
-* **assigned_nurse**: Indicate if you are willing to be assigned to a project.
-* **selected_nurses**: List all nurses you are interested in working with.
-* **project_manager**: Indicate if the project requires a project manager.
-* **project_coordinator**: List all project coordinators you are interested in working with.
-* **project_location**: Specify the project's location.
-* **project_type**: Choose the type of project you are applying for.
-* **project_category**: Choose the category of the project.
-* **assigned_tool**: Indicate if the project requires a specific tool.
-* **project_status**: Choose the status of the project.
-* **project_description**: Enter a detailed description of the project.
+* **Full Name** (`full_name`, text, required): Your legal name matching your nursing license.
+* **Email Address** (`email`, email, required): Contact email for selection and onboarding notices.
+* **Phone Number** (`phone`, text, required): Mobile or primary phone with country code if needed.
+* **Nursing License Number** (`nursing_license_number`, text, required): Current license or registration number for verification.
+* **Highest Nursing Qualification** (`highest_qualification`, select_one, required): Choose your highest completed nursing credential.
+* **Years of Clinical Experience** (`years_of_experience`, number, required): Total years of licensed practice.
+* **Key Clinical Skills** (`clinical_skills`, text, optional): Comma-separated skills such as ICU, pediatrics, or wound care.
+* **Preferred Deployment Location** (`preferred_deployment_location`, text, optional): City, region, or facility type you prefer.
+* **Project Type Preference** (`project_type_preference`, select_one, optional): Category of deployment you are most interested in.
+* **Availability Start Date** (`availability_start_date`, date, required): Earliest date you could begin.
+* **Availability End Date** (`availability_end_date`, date, optional): Last date you remain available.
+* **Willing to Relocate for Deployment?** (`willing_to_relocate`, select_one, required): Whether you can relocate for the assignment.
+* **Why Do You Want to Join This Deployment?** (`project_motivation`, text, optional): Brief motivation and contribution statement.
+* **Declaration and Consent** (`declaration_consent`, select_one, required): Confirmation that details are true and you consent to credential checks.
 
 ## Tips
 
-* Ensure that all fields are completed accurately and truthfully.
-* Do not duplicate information or enter any irrelevant details.
-* If you are unsure about any field, please ask for clarification or contact the project team.
+* Double-check your license number and contact details before submitting; errors delay verification.
+* Be specific about skills and experience rather than listing generic terms.
+* If you are unsure about dates or location flexibility, note constraints in the motivation field and discuss them with the coordinator after submission.
+
+## Before Publishing
+
+Tailor the qualification options and the "Preferred Deployment Location" choices to the actual deployment sites for this cycle; remove any locations not currently staffing. Confirm how long application data and license numbers will be stored and who on the staffing team has access, and ensure collection complies with local health-workforce privacy rules. This form is an expression of interest and screening aid only — it does not guarantee assignment, does not confer employment, and does not certify clinical competence beyond self-reported information and later verification. Add your program's eligibility criteria, deadline, and contact point before sharing the link.

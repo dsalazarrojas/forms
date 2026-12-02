@@ -1,110 +1,115 @@
-</thinking>
-
 ## Bird Rescue Adoption Application Form - Help Guide
 
 ## Purpose
-This guide will walk you through the Bird Rescue Adoption Application Form, a comprehensive guide to help you complete the form accurately and effectively.
+The Bird Rescue Adoption Application Form is how prospective adopters apply to give a rescue bird a permanent home. It's filled out by adults interested in adopting a bird and helps our adoption coordinators match you with a bird whose needs fit your home, experience, and lifestyle. The form collects your contact details, household and housing information, your bird care experience, how much time and money you can commit, and references we can follow up with. Completing it thoroughly lets us place birds responsibly and respond to you faster.
 
 ## How To Complete This Form
-To complete the form, please read through each section carefully and provide the required information in the corresponding fields. Ensure you fill out all mandatory fields, marked as "required" in the form.
+Work through the sections in order and answer every question honestly, even the optional ones — they give us the full picture we need to match you with the right bird. Required fields are marked as required in the form; the form won't submit until they're filled in. For select questions, choose the single answer that fits best, and use the text boxes to add detail (for example, listing the species you've owned or the hazards in your home). If a question doesn't apply to you, write "Not applicable" rather than leaving it blank, so we know you saw it.
 
 ## Field-by-Field Explanation
 
 ### 2. First Name
-**First Name** (<name>, <type>, required): Enter your first name as it is displayed on your official identification documents. This information helps us to understand your identity and ensure we are contacting the right person for follow-up discussions.
+Enter your first name as it appears on your identification. (required)
 
 ### 3. Last Name
-**Last Name** (<name>, <type>, required): Enter your last name as it is displayed on your official identification documents. This information helps us to verify your identity and ensure we are contacting the right person for follow-up discussions.
+Enter your last name as it appears on your identification. (required)
 
 ### 4. Email Address
-**Email Address** (<name>, <type>, required): Enter your contact email address. We will use this email to communicate with you regarding the adoption process and any follow-up inquiries.
+Enter the email address where we should send updates about your application. (required)
 
 ### 5. Phone Number
-**Phone Number** (<name>, <type>, required): Enter your phone number where we can reach you for any urgent matters or to schedule follow-up appointments.
+Enter the phone number where we can reach you to schedule follow-up calls or home visits. (required)
 
 ### 6. Date of Birth
-**Date of Birth** (<name>, <type>, required): Enter your date of birth to verify that you are an adult and eligible to adopt a bird.
+Enter your date of birth so we can confirm you're an adult and eligible to adopt. (required)
 
-### 7. Household Information - Home Address
-**Home Address** (<name>, <type>, required): Enter your home address, including street address, where we can schedule follow-up visits and provide any necessary assistance.
+### 8. Home Address
+Enter your street address, city, and ZIP code. We use this to understand your home and to arrange follow-up visits if your application moves forward. (required)
 
-### 8. Household Information - Housing Type
-**Housing Type** (<name>, <type>, required): Select the type of housing you have, such as a house with a yard or an apartment. This information helps us to understand your living situation and ensure the bird's needs are met.
+### 9. Housing Type
+Select the kind of home you live in, such as a house with a yard or an apartment. This tells us how much room a bird will have and helps us suggest suitable birds. (required)
 
-### 9. Household Information - Do You Own or Rent
-**Do You Own or Rent** (<name>, <type>, required): Indicate whether you own or rent your home. This information helps us to understand your living situation and ensure the bird's needs are met.
+### 10. Do You Own or Rent
+Indicate whether you own or rent your home. (required)
 
-### 10. Household Information - If Renting - Landlord Allows Pets
-**If Renting - Landlord Allows Pets** (<name>, <type>, required): If you are renting, indicate that you have your landlord's approval for a bird adoption.
+### 11. If Renting - Landlord Allows Pets
+If you rent, confirm whether your landlord allows birds. Select "Not Applicable - Own Home" if you own your home. (required)
 
-### 11. Household Information - Number of People in Household
-**Number of People in Household** (<name>, <type>, required): Enter the number of people living in your household, including yourself. This information helps us to understand your living environment and ensure the bird's needs are met.
+### 12. Number of People in Household
+Enter the number of people living in your home, including yourself. (required)
 
-### 12. Household Information - Ages of Children in Home
-**Ages of Children in Home** (<name>, <type>, optional): If you have children, list their ages. This information helps us to understand your household dynamics and ensure the bird's safety.
+### 13. Ages of Children in Home
+If there are children at home, list their ages. This helps us confirm a bird would be safe and well-handled around them. (optional)
 
-### 13. Bird Experience and Knowledge - Prior Bird Ownership Experience
-**Prior Bird Ownership Experience** (<name>, <type>, required): Indicate your level of experience with birds, such as owning multiple birds or having bird experience as a child.
+### 15. Prior Bird Ownership Experience
+Select the answer that best describes your past bird ownership. (required)
 
-### 14. Bird Experience and Knowledge - Types of Birds Previously Owned
-**Types of Birds Previously Owned** (<name>, <type>, optional): List any birds you have previously owned. This information helps us to understand your level of experience and ensure the bird's needs are met.
+### 16. Types of Birds Previously Owned
+If you've owned birds, list the species. (optional)
 
-### 15. Bird Experience and Knowledge - How Long Did You Keep Your Bird
-**How Long Did You Keep Your Bird** (<name>, <type>, optional): Describe your previous bird ownership duration. This information helps us to understand your level of commitment and responsibility.
+### 17. How Long Did You Keep Your Bird
+Describe how long your previous bird stayed with you, so we can gauge your commitment. (optional)
 
-### 16. Bird Experience and Knowledge - Knowledge of Bird Care Requirements
-**Knowledge of Bird Care Requirements** (<name>, <type>, required): Rate your level of knowledge about bird care requirements. This information helps us to understand your ability to provide proper care for the bird.
+### 18. Knowledge of Bird Care Requirements
+Rate your knowledge of what birds need — diet, social time, vet care, and safe housing. (required)
 
-### 17. Reason for Wanting to Adopt a Bird
-**Why Do You Want to Adopt a Bird** (<name>, <type>, required): Describe your motivation for adopting a bird. This information helps us to understand your commitment to providing a loving home for the bird.
+### 19. Why Do You Want to Adopt a Bird
+Describe your motivation for adopting. Honest, specific answers help us match you to a bird whose needs you'll enjoy meeting. (required)
 
-### 18. Lifestyle and Commitment - Hours Spent Away from Home Daily
-**Hours Spent Away from Home Daily** (<name>, <type>, required): Indicate how many hours you are away from home daily. This information helps us to understand your availability for the bird's needs.
+### 21. Hours Spent Away from Home Daily
+Select roughly how many hours a day you're away from home, including work. (required)
 
-### 19. Lifestyle and Commitment - Ability to Provide Daily Attention
-**Ability to Provide Daily Attention** (<name>, <type>, required): Indicate the amount of time you can spend daily interacting with the bird. This information helps us to understand your ability to provide for the bird's emotional and social needs.
+### 22. Ability to Provide Daily Attention
+Choose how much time you can spend each day interacting with and supervising a bird. (required)
 
-### 20. Lifestyle and Commitment - Frequency of Travel or Vacations
-**Frequency of Travel or Vacations** (<name>, <type>, required): Indicate how frequently you travel or take vacations. This information helps us to understand your availability for the bird's needs during your absences.
+### 23. Frequency of Travel or Vacations
+Select how often you're away overnight or longer. (required)
 
-### 21. Lifestyle and Commitment - Plans for Bird Care During Vacations
-**Plans for Bird Care During Vacations** (<name>, <type>, required): Describe your plan for the bird's care during your vacations. This information helps us to understand your commitment to providing for the bird's needs even when you are away.
+### 24. Plans for Bird Care During Vacations
+Describe how your bird would be cared for while you're away, such as a trusted sitter or boarding. (required)
 
-### 22. Home Facilities and Setup - Adequate Space and Setup for Cage
-**Adequate Space and Setup for Cage** (<name>, <type>, required): Indicate whether you have sufficient space and setup for a cage. This information helps us to understand your ability to provide a suitable environment for the bird.
+### 26. Adequate Space and Setup for Cage
+Confirm you have room for a cage sized for the bird you hope to adopt. (required)
 
-### 23. Home Facilities and Setup - Home is Safe for Birds
-**Home is Safe for Birds** (<name>, <type>, required): Confirm that your home is safe for birds. This information helps us to understand your ability to provide a safe environment for the bird.
+### 27. Home is Safe for Birds
+Confirm your home is free of hazards birds can't avoid, such as open windows, toxic fumes, or free-roaming predators. (required)
 
-### 24. Home Facilities and Setup - Potential Hazards to Address
-**Potential Hazards to Address** (<name>, <type>, optional): Describe any potential hazards in your home that may affect the bird's safety. This information helps us to understand your ability to address potential risks.
+### 28. Potential Hazards to Address
+Describe any safety concerns in your home and how you plan to address them. (optional)
 
-### 25. Existing Pets - Do You Have Other Pets
-**Do You Have Other Pets** (<name>, <type>, required): Indicate whether you have other pets, such as dogs or cats.
+### 30. Do You Have Other Pets
+Select whether you have dogs, cats, or other animals at home. (required)
 
-### 26. Existing Pets - Temperament of Other Pets
-**Temperament of Other Pets** (<name>, <type>, optional): Describe the temperament of your other pets, such as whether they will be safe with a bird.
+### 31. Temperament of Other Pets
+Describe how your other pets behave around small animals, so we can judge whether a bird would be safe with them. (optional)
 
-### 27. Financial Responsibility - Able to Provide Veterinary Care
-**Able to Provide Veterinary Care** (<name>, <type>, required): Confirm your ability to afford veterinary care for the bird. This information helps us to understand your financial commitment to caring for the bird.
+### 33. Able to Provide Veterinary Care
+Confirm you can cover routine and emergency veterinary costs for a bird. (required)
 
-### 28. Financial Responsibility - Commitment to Bird Care Expenses
-**Commitment to Bird Care Expenses** (<name>, <type>, required): Indicate your level of financial preparedness for bird care expenses, such as food, toys, and veterinary care.
+### 34. Commitment to Bird Care Expenses
+Indicate your level of preparedness for ongoing costs like food, toys, and vet care. (required)
 
-### 29. References - Veterinary Reference
-**Veterinary Reference** (<name>, <type>, optional): Provide the name and contact information of your veterinarian. This information helps us to understand your relationship with your veterinarian and ensure the bird's health is well-cared for.
+### 36. Veterinary Reference
+Provide the name and contact information of your veterinarian, if you have one. We may contact them to confirm your pet care history. (optional)
 
-### 30. References - Personal Reference
-**Personal Reference** (<name>, <type>, optional): Provide the name and contact information of a personal reference who can vouch for your ability to care for a bird. This information helps us to understand your character and responsibility level.
+### 37. Personal Reference
+Provide the name and contact information of someone who can speak to your reliability and caregiving. (optional)
 
-### 31. Agreement and Follow-up - I Understand and Agree to Bird Care Responsibilities
-**I Understand and Agree to Bird Care Responsibilities** (<name>, <type>, required): Confirm your understanding of the bird care responsibilities and agree to follow the adoption process. This information ensures you are committed to caring for the bird's needs.
+### 38. I Understand and Agree to Bird Care Responsibilities
+Select "I Agree" to confirm you understand the commitment involved in caring for a bird. (required)
 
-### 32. Agreement and Follow-up - I Consent to Follow-up Contact and Home Visits
-**I Consent to Follow-up Contact and Home Visits** (<name>, <type>, required): Confirm your willingness to accept follow-up contact and home visits from us to ensure the bird's needs are met. This information ensures we can maintain open communication and monitor the bird's well-being.
+### 39. I Consent to Follow-up Contact and Home Visits
+Select "I Consent" to allow us to contact you and visit your home to confirm the bird's environment. This is a normal part of our adoption process. (required)
+
+## Before publishing
+* Applicant information (name, address, date of birth, references) is personal data — store it securely, share it only with your adoption team, and set a retention period for applications you decline.
+* Make adoption decisions through a consistent process that follows your rescue's non-discrimination policy; home type or income alone shouldn't disqualify an applicant, and every applicant should be told how to appeal or ask questions.
+* Verify the veterinary and personal references you collect before finalizing an adoption, and confirm the applicant's home is genuinely safe for the species you're placing.
+* The form gathers the facts for your screening, but it doesn't itself guarantee a safe placement or provide veterinary, legal, or liability advice — be clear with applicants that approval is at the rescue's discretion.
+* Home visits and follow-up contact are requested here with consent, but schedule them only after the adoption coordinator has confirmed timing and expectations with the applicant.
 
 ## Tips
-* Please answer all required fields accurately and thoroughly.
-* If you are unsure about any question, please describe your situation clearly.
-* Be honest about your lifestyle, experience, and capabilities to ensure the bird's needs are met.
-* We appreciate your commitment to providing a loving home for the bird.
+* Answer all required fields accurately and thoroughly so we can review your application quickly.
+* If a question doesn't apply to you, write "Not applicable" instead of leaving it blank.
+* Be honest about your lifestyle, experience, and budget — it's the best way for us to match you with a bird that will thrive in your home.
+* Mention any bird species you especially hope to adopt in the "Why Do You Want to Adopt a Bird" field.

@@ -12,47 +12,113 @@
 inputSchema:
   type: object
   properties:
-    title: truck_driver_evaluation_form
+    title: Truck Driver Performance Evaluation
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
+      name: driver_name
+      label: Driver Name
+      hint: Enter the full name of the driver being evaluated
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: truck_driver_name
-      label: truck_driver_name
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Enter your name as the supervisor or fleet manager completing this evaluation
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: driving_experience
-      label: driving_experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: evaluation_date
-      label: evaluation_date
-      hint: null
+      label: Evaluation Date
+      hint: Enter the date this evaluation is being completed
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: evaluation_type
+      label: Evaluation Type
+      hint: Select what prompted this evaluation
+      type: select_one
+      options:
+      - Annual review
+      - Quarterly check-in
+      - New hire probation
+      - Post-incident review
+      required: true
     - id: 5
-      name: evaluation_time
-      label: evaluation_time
-      hint: null
-      type: time
+      name: safe_driving_record
+      label: Safe Driving Record
+      hint: Rate the driver's adherence to traffic laws and company safety policies over the review period
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Needs Improvement
+      - Unacceptable
+      required: true
+    - id: 6
+      name: vehicle_inspections
+      label: Vehicle Inspection Consistency
+      hint: Rate how consistently the driver completed documented pre-trip and post-trip inspections
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Needs Improvement
+      - Unacceptable
+      required: true
+    - id: 7
+      name: on_time_performance
+      label: On-Time Delivery Performance
+      hint: Rate how reliably deliveries were made within scheduled windows
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 8
+      name: vehicle_handling
+      label: Vehicle Handling
+      hint: Rate skill in maneuvering, backing, and parking, based on observations during the review period
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Needs Improvement
+      - Unacceptable
+      required: true
+    - id: 9
+      name: paperwork_accuracy
+      label: Paperwork Accuracy
+      hint: Optional - rate the completeness and accuracy of delivery documents and trip records
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Needs Improvement
+      - Unacceptable
+      required: false
+    - id: 10
+      name: overall_rating
+      label: Overall Rating
+      hint: Give an overall score from 1 (unsatisfactory) to 5 (outstanding)
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: strengths
+      label: Key Strengths
+      hint: Optional - describe what this driver does especially well
+      type: text
       options: []
       required: false
-    - id: 6
-      name: evaluation_notes
-      label: evaluation_notes
-      hint: null
-      type: note
+    - id: 12
+      name: improvement_areas
+      label: Areas for Improvement
+      hint: Optional - list specific behaviors or skills to work on before the next review
+      type: text
       options: []
       required: false

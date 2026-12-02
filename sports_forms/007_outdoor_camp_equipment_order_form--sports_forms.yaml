@@ -1,130 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: outdoor_camp_equipment_order_form
+    title: Outdoor Camp Equipment Order Form
     pages:
     - id: 1
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Full name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_email
       label: Email
-      hint: null
+      hint: We will use this address to send your order confirmation and delivery updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: A phone number we can reach you at on the day of delivery if needed.
       type: text
       options: []
       required: false
     - id: 4
       name: equipment_type
       label: Equipment Type
-      hint: null
+      hint: Select every type of outdoor camp equipment you need. If quantities differ per item, add the breakdown in the notes.
       type: select_multiple
       options:
-      - Camping Equipment
-      - Outdoor Gear
-      - etc.
-      required: false
+      - Tents
+      - Sleeping Bags
+      - Backpacks
+      - Camp Stoves
+      - Lanterns
+      - First Aid Kits
+      - Coolers
+      - Chairs
+      - Tarps and Canopies
+      - Cookware
+      - Ropes and Cordage
+      - Other
+      required: true
     - id: 5
       name: quantity
       label: Quantity
-      hint: null
+      hint: Total number of items needed. For a mixed order, list the count for each item in the notes.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: price
-      label: Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
       name: delivery_date
       label: Delivery Date
-      hint: null
+      hint: Preferred date for delivery to the camp. Confirm the exact date with our team before the event.
       type: date
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 7
       name: delivery_time
       label: Delivery Time
-      hint: null
+      hint: Preferred delivery window. Leave blank if the camp can accept delivery any time that day.
       type: time
       options: []
       required: false
-    - id: 9
+    - id: 8
       name: order_notes
       label: Order Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: total_price
-      label: Total Price
-      hint: null
-      type: select_one
-      options:
-      - $1-$10
-      - $11-$20
-      - $21-$30
-      required: false
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: form_ids
-      label: Form Ids
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      hint: Delivery location on the campsite, group or unit name for billing, or any special instructions.
       type: text
       options: []
       required: false

@@ -6,179 +6,113 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as you would like it to appear on your registration.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as you would like it to appear on your registration.
       type: text
       options: []
       required: true
     - id: 3
-      name: email_address
-      label: Email
-      hint: null
+      name: work_email
+      label: Work Email
+      hint: Use the email address where you want to receive your confirmation and workshop materials.
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if organizers need to reach you on the day of the workshop.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
       name: school_name
-      label: School
-      hint: null
+      label: School or Organization
+      hint: Name of the school, district, or organization you represent.
       type: text
       options: []
       required: true
     - id: 6
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
+      name: role
+      label: Your Role
+      hint: Choose the role that best describes how you work with students.
+      type: select_one
+      options:
+      - Classroom Teacher
+      - School Administrator
+      - Curriculum Coordinator
+      - Instructional Coach
+      - Librarian
+      - Student Teacher
+      - Other Educator
       required: true
     - id: 7
-      name: position
-      label: Position
-      hint: null
-      type: text
-      options: []
+      name: grade_levels
+      label: Grade Levels You Teach
+      hint: Select every grade band you currently work with so we can tailor the activities.
+      type: select_multiple
+      options:
+      - Pre-K Through Elementary
+      - Middle School
+      - High School
+      - Community College
+      - Adult Learners
+      - Other
       required: true
     - id: 8
-      name: faculty_title
-      label: Faculty Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: research_interest
-      label: Research Interest
-      hint: null
+      name: subjects
+      label: Subjects You Teach
+      hint: Optional. Pick the subjects most relevant to your climate change curriculum.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Science
+      - Social Studies
+      - Language Arts
+      - Math
+      - Art
+      - Career and Technical Education
+      - Other
+      required: false
+    - id: 9
+      name: session_preference
+      label: Preferred Session
+      hint: Choose the session you plan to attend. Organizers will confirm availability after you register.
+      type: select_one
+      options:
+      - In-Person Morning Session
+      - In-Person Afternoon Session
+      - Virtual Session
       required: true
     - id: 10
-      name: submitter
-      label: Submitter
-      hint: null
+      name: access_needs
+      label: Dietary or Access Needs
+      hint: Tell us about any dietary, mobility, or other access needs so we can accommodate you. Only relevant for in-person sessions.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 13
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 14
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: confirm_school
-      label: Confirm School
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: confirm_department
-      label: Confirm Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: confirm_position
-      label: Confirm Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: confirm_faculty_title
-      label: Confirm Faculty Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: confirm_research_interest
-      label: Confirm Research Interest
-      hint: null
-      type: select_multiple
+      name: heard_about
+      label: How Did You Hear About This Workshop?
+      hint: Optional. Helps us understand which outreach channels work best for educators.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 21
-      name: confirm_submitter
-      label: Confirm Submitter
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: confirm_date
-      label: Confirm Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
-      name: confirm_time
-      label: Confirm Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 24
-      name: confirm_comments
-      label: Confirm Comments
-      hint: null
-      type: note
-      options: []
+      - Colleague
+      - District Announcement
+      - Professional Network
+      - Social Media
+      - Search Engine
+      - Other
       required: false
-    - id: 25
-      name: confirm_confirm_email
-      label: Confirm Confirm Email
-      hint: null
-      type: email
+    - id: 12
+      name: questions
+      label: Questions or Comments
+      hint: Share anything you would like the facilitators to know before the workshop.
+      type: note
       options: []
       required: false

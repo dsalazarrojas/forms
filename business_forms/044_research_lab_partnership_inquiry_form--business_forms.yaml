@@ -1,180 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: research_lab_partnership_inquiry_form
+    title: Research Lab Partnership Inquiry
     pages:
     - id: 1
-      name: name
-      label: Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as the primary contact for this inquiry
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your work email so the lab can reply directly
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: research_area
-      label: Research Area
-      hint: null
+      name: organization
+      label: Organization or Institution
+      hint: Enter your university, company, or institution name
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: organization
-      label: Organization
-      hint: null
+      name: role_title
+      label: Role or Title
+      hint: E.g., Principal Investigator, Graduate Student, R&D Manager
       type: text
       options: []
       required: false
     - id: 5
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: name_of_contact
-      label: Name of Contact
-      hint: null
+      name: research_area
+      label: Research Area or Topic
+      hint: Briefly describe the research area you want to collaborate on
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: partnership_goal
+      label: Partnership Goal
+      hint: Select what you hope to achieve through this partnership
+      type: select_one
+      options:
+      - Joint Research Project
+      - Facility or Equipment Access
+      - Funding or Grant Collaboration
+      - Student or Staff Exchange
+      - Other
+      required: true
     - id: 7
-      name: email_of_contact
-      label: Email of Contact
-      hint: null
-      type: email
+      name: message
+      label: Details About Your Inquiry
+      hint: Describe your proposed collaboration, timeline, and any relevant background
+      type: note
       options: []
-      required: false
+      required: true
     - id: 8
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional phone number for follow-up contact
       type: text
       options: []
       required: false
     - id: 9
       name: best_time_to_contact
       label: Best Time to Contact
-      hint: null
-      type: time
-      options: []
+      hint: Select your preferred window for a follow-up call or meeting
+      type: select_one
+      options:
+      - Morning (8am - 12pm)
+      - Afternoon (12pm - 5pm)
+      - Evening (5pm - 8pm)
+      - No Preference
       required: false
     - id: 10
-      name: research_area_2
-      label: Research Area 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: organization_2
-      label: Organization 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: message_2
-      label: Message 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: name_of_contact_2
-      label: Name of Contact 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: email_of_contact_2
-      label: Email of Contact 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: phone_2
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: best_time_to_contact_2
-      label: Best Time to Contact 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: research_area_3
-      label: Research Area 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: organization_3
-      label: Organization 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: message_3
-      label: Message 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: name_of_contact_3
-      label: Name of Contact 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: email_of_contact_3
-      label: Email of Contact 3
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: phone_3
-      label: Phone 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: best_time_to_contact_3
-      label: Best Time to Contact 3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: date
-      label: Date
-      hint: null
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: When would you like the collaboration to begin, if applicable
       type: date
-      options: []
-      required: false
-    - id: 25
-      name: time
-      label: Time
-      hint: null
-      type: time
       options: []
       required: false

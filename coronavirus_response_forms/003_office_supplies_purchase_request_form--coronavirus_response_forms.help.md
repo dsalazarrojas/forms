@@ -1,32 +1,35 @@
-# office_supplies_purchase_request_form - Help Guide
+# Office Supplies Purchase Request - Help Guide
 
 ## Purpose
-This form is for requesting office supplies, allowing users to specify the department, category, quantity, and other details of the requested items. The goal of this form is to gather information for the procurement team to process the request efficiently.
+Staff and team leads use this form to ask the procurement team to purchase or restock supplies for their department, from stationery and toner to cleaning products and protective equipment. Each request captures the requesting department, the specific items and quantities, when they are needed, and where they should be delivered. Procurement uses the urgency flag and contact details to sequence orders and follow up if anything is out of stock.
 
 ## How To Complete This Form
-1. Select the department for which the office supplies are being requested.
-2. Choose the category of the requested items (e.g., 'Yes' or 'No').
-3. Specify the quantity of the item you need.
-4. Select the items you wish to request (e.g., 'Yes' or 'No').
-5. Enter the date you would like to receive the office supplies.
-6. Choose the time of day you would like to receive the supplies (if applicable).
-7. Enter your email address so that we can contact you with updates on your request.
-8. Provide your phone number so that we can reach you if needed.
-9. Enter your office address for delivery purposes.
-10. Enter any additional message or comments about your request.
-11. Choose an additional category for the requested items (e.g., 'Yes' or 'No').
+
+1. Read the request overview, then submit one request per set of items.
+2. Enter the department or cost center that will be charged.
+3. Pick the supply category, then select every item you need and give a total quantity.
+4. Set the date you need the supplies by and, optionally, a delivery window and urgency level.
+5. Add delivery address and your email (and phone if deliveries often have issues at your location).
+6. Use Additional Details for brands, part numbers, or product links, then submit.
 
 ## Field-by-Field Explanation
 
-* **Office Supplies (1)** (`Office Supplies`, note, optional): This field is for selecting the department for which the office supplies are being requested. Simply select the department that corresponds to the office or section you are affiliated with.
-* **Department (2)** (`Department`, text, optional): This field is for specifying the department. Enter the name of the department that aligns with the office supplies you are requesting.
-* **Category (3)** (`Category`, select_one, optional): This field is for choosing the category of the requested items (e.g., 'Yes' or 'No'). Select the category that best represents the items you need.
-* **Quantity (4)** (`Quantity`, number, optional): This field is for specifying the quantity of the item you need. Enter the number of items you would like to receive.
-* **Item (5)** (`Item`, select_multiple, optional): This field is for selecting the items you wish to request (e.g., 'Yes' or 'No'). Choose the items that you would like to include with your request.
-* **Date (6)** (`Date`, date, optional): This field is for specifying the date you would like to receive the office supplies. Enter the date you would like the supplies to arrive on.
-* **Time (7)** (`Time`, time, optional): This field is for choosing the time of day you would like to receive the supplies (if applicable). Select the time that suits your schedule best.
-* **Email (8)** (`Email`, email, optional): This field is for entering your email address so that we can contact you with updates on your request.
-* **Phone (9)** (`Phone`, text, optional): This field is for entering your phone number so that we can reach you if needed.
-* **Address (10)** (`Address`, text, optional): This field is for entering your office address for delivery purposes. Enter the address where you would like the office supplies delivered.
-* **Message (11)** (`Message`, text, optional): This field is for entering any additional comments or messages about your request. Provide any information that might be helpful for the procurement team to process your request efficiently.
-* **Category 2 (12)** (`Category 2`, select_one, optional): This field is for choosing an additional category for the requested items (e.g., 'Yes' or 'No'). Select the category that best represents the items you need.
+* **Request Overview** (`note`): Explains what the form is for - one request per submission.
+* **Department or Cost Center** (`text`, required): The team or budget charged for the purchase.
+* **Supply Category** (`select_one`, required): The category that best fits your main request; choose Other if nothing fits.
+* **Estimated Total Quantity** (`number`, required): Approximate total units across all selected items.
+* **Items Requested** (`select_multiple`, required): Everything you need from the stocked list; put exact brands or sizes in Additional Details.
+* **Date Needed By** (`date`, required): The date supplies must be in hand.
+* **Preferred Delivery Time** (`time`, optional): A delivery window that works for your location.
+* **Your Email Address** (`email`, required): Where confirmations and status updates are sent.
+* **Contact Phone Number** (`text`, optional): For courier or procurement follow-up about the delivery.
+* **Delivery Address** (`text`, required): Street address plus room/desk number and building access notes.
+* **Additional Details** (`text`, optional): Brands, model numbers, links, or substitutions you would accept.
+* **Urgency** (`select_one`, optional): Standard, Rush (48 hours), or Planned bulk order.
+
+## Before Publishing
+
+- Tailor the Items Requested list to what your organization actually stocks or can buy, and remove categories (such as PPE) that follow a separate approval path.
+- State on the hosting page whether requests above a certain value need manager or budget-owner approval before procurement acts on them.
+- Make your substitution policy explicit: note whether buyers may substitute equivalent brands when the requested item is unavailable.
+- This is an internal ordering form only. It does not evaluate or certify any product; claims about the protective or sanitizing effectiveness of items ordered through it come from manufacturers, not this form.

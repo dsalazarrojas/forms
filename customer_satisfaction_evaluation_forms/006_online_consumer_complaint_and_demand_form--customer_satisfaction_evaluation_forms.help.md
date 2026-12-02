@@ -1,32 +1,38 @@
-# online-consumer-complaint-and-demand-form - Help Guide
+# Consumer Complaint and Desired Resolution Form - Help Guide
+
 ## Purpose
-This form is designed to collect feedback, complaints, and demands from customers, allowing us to identify areas of improvement and provide better service.
+
+This form is where customers file a formal complaint about a product, service, billing issue, or experience and tell us what outcome they are seeking. Complaints submitted here are logged, routed to the responsible team, and answered by email. Use it when a support chat or phone call has not resolved your issue — routine questions are faster through regular support channels.
 
 ## How To Complete This Form
 
-1. Please provide a clear and concise description of your complaint or demand in the "Customer Complaint and Demand" field.
-2. Select the services you require from the "What Services Do You Need" dropdown menu.
-3. Choose the type of complaint you're experiencing from the "What Type Of Complaint" dropdown menu. You can select multiple types if applicable.
-4. In the "Complaint Detail" field, provide a detailed description of your complaint or demand.
-5. Enter your email address in the "Email Address" field for us to get in touch with you regarding your issue.
-6. Enter your phone number in the "Phone Number" field, so we can contact you for further clarification or to provide updates on your issue.
-7. Select the date of the incident or issue in the "Date" field.
-8. Choose the time of the incident or issue in the "Time" field.
+1. Summarize the problem in one or two sentences in **Complaint Summary**.
+2. Pick the resolution you want — refund, replacement, explanation, policy change, or other.
+3. Select every category that applies so your case reaches the right department.
+4. Tell the full story in **What Happened?**, including order numbers, dates, and names.
+5. Enter your email address (required) and optionally a phone number.
+6. Add the date and approximate time of the incident if you know them.
 
 ## Field-by-Field Explanation
 
-* **Customer Complaint and Demand (Customer Complaint and Demand, text, required):** Provide a clear and concise description of your complaint or demand.
-* **What Services Do You Need (What Services Do You Need, select_one, optional):** Select the services you require from our company to resolve your issue.
-* **What Type Of Complaint (What Type Of Complaint, select_multiple, optional):** Choose the type of complaint you're experiencing. You can select multiple types if applicable.
-* **Complaint Detail (Complaint Detail, text, optional):** Provide a detailed description of your complaint or demand.
-* **Email Address (Email Address, email, optional):** Enter your email address so we can get in touch with you regarding your issue.
-* **Phone Number (Phone Number, text, optional):** Enter your phone number for us to contact you for further clarification or to provide updates.
-* **Date (Date, date, optional):** Select the date of the incident or issue.
-* **Time (Time, time, optional):** Choose the time of the incident or issue.
+* **Complaint Summary** (text, required): A short headline for your case, used in tracking and routing.
+* **What Outcome Do You Want?** (select_one): The remedy you are seeking; we will confirm what we can offer.
+* **Complaint Categories** (select_multiple): Product quality, service, billing, delivery, staff conduct, website/app, or other.
+* **What Happened?** (text, required): The detailed account — specifics like order numbers and staff names speed up investigation.
+* **Email Address** (email, required): Where our written response is sent.
+* **Phone Number** (text): Optional callback number for this case only.
+* **Date of Incident** (date): When it happened, or the most recent occurrence.
+* **Approximate Time of Incident** (time): Helps us match records; skip if unknown.
 
 ## Tips
 
-* Please ensure that your complaint or demand is clear and concise.
-* Be as detailed as possible when describing your issue.
-* If you need to provide further information or clarification, don't hesitate to contact our support team.
-* We'll do our best to resolve your issue as soon as possible.
+* Facts resolve complaints faster than frustration: dates, amounts, receipts, and screenshots (referenced by description) all help.
+* Ask for one primary outcome — mixed requests slow down approval chains.
+* Keep your own copy of what you submit; your email confirmation is your record of the filing date.
+
+## Before publishing
+
+- Commit to a response-time target (for example, two business days) and publish it next to the form link — an unanswered complaint form generates second complaints.
+- This form does not constitute formal legal notice of a claim, and submitting it does not extend or pause any statutory complaint deadlines; wording should be reviewed if you operate in regulated sectors.
+- Never promise specific remedies in the form copy itself; outcomes depend on review.
+- Retain complaint records per your dispute-handling policy — they are frequently needed for chargebacks and pattern analysis — and restrict access to the case team.

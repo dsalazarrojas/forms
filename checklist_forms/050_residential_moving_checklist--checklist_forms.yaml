@@ -1,118 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: residential_moving_checklist
+    title: Residential Moving Checklist
     pages:
     - id: 1
       name: move_date
-      label: Move Date
-      hint: null
+      label: Preferred Move Date
+      hint: Your first-choice day for the move.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: move_type
-      label: Move Type
-      hint: null
+      label: Move Distance Type
+      hint: Local moves stay within the metro area; long-distance moves cross regions or states.
       type: select_one
       options:
       - Local
       - Long-Distance
-      required: false
+      required: true
     - id: 3
       name: move_location
-      label: Move Location
-      hint: null
+      label: Destination City and State
+      hint: Where you are moving to, e.g. Austin, TX.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: moving_items
-      label: Moving Items
-      hint: null
+      label: Special Items to Mention
+      hint: Piano, safe, antiques — anything movers should plan extra time or equipment for.
       type: text
       options: []
       required: false
     - id: 5
       name: move_furniture
-      label: Move Furniture
-      hint: null
+      label: Furniture to Move
+      hint: Tick every large furniture piece the crew needs to handle.
       type: select_multiple
       options:
       - Sofa
       - Bed
       - Table
       - Chairs
+      - Wardrobe
+      - Bookshelves
       required: false
     - id: 6
       name: move_storage
-      label: Move Storage
-      hint: null
+      label: Storage Needed?
+      hint: Choose Yes if some belongings will go into storage instead of the new home.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 7
       name: move_electronic
-      label: Move Electronic
-      hint: null
+      label: Electronics to Move
+      hint: Fragile electronics that need careful packing.
       type: select_multiple
       options:
       - TV
       - Computer
       - Phone
+      - Gaming Console
       required: false
     - id: 8
       name: move_vehicle
-      label: Move Vehicle
-      hint: null
+      label: Vehicle Transport Needed?
+      hint: Choose Yes if a car or motorcycle must be shipped rather than driven.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 9
       name: move_pets
-      label: Move Pets
-      hint: null
+      label: Pets Moving Too?
+      hint: Movers can flag timing and safety tips for moving day if pets are in the home.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
       name: move_notes
       label: Move Notes
-      hint: null
+      hint: Stairs, elevator reservations, parking limits, or anything else about either address.
       type: note
       options: []
       required: false
     - id: 11
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Your Name
+      hint: Full name of the person the moving company should talk to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Your Email Address
+      hint: Email for receiving the quote and confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 13
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Your Phone Number
+      hint: Best number to reach you on during the weeks before the move.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: move_date_2
-      label: Move Date 2
-      hint: null
+      label: Backup Move Date
+      hint: A second date that works if your preferred date is unavailable.
       type: date
       options: []
       required: false

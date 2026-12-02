@@ -1,63 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: travel_insurance_claim_request_form
+    title: Travel Insurance Claim Request Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: Your first name, please
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: last_name
-      label: Last Name
-      hint: Your last name, please
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone_number
-      label: Phone Number
-      hint: Your phone number, including area code
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: travel_date
-      label: Travel Date
-      hint: Travel date
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: travel_country
-      label: Country of Travel
-      hint: Country you visited or were going to visit
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: travel_document
-      label: Travel Document
-      hint: Upload your travel document
+      name: form_intro
+      label: Travel Insurance Claim
+      hint: Use this form to submit a claim against your travel insurance policy — for example medical expenses, trip cancellation, or lost baggage. Have your policy number and trip details ready. Approval depends on your policy terms and the documents you provide.
       type: note
       options: []
       required: false
+    - id: 2
+      name: first_name
+      label: First name
+      hint: The policyholder's first name, for example Elena R. Grant.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: last_name
+      label: Last name
+      hint: The policyholder's last name.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email
+      label: Email address
+      hint: Where claims updates and decisions will be sent, for example elena.grant@example.com.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone_number
+      label: Phone number
+      hint: A phone number where the claims team can reach you, including the area code.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: policy_number
+      label: Policy number
+      hint: The travel insurance policy number the claim is filed against.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: travel_start_date
+      label: Trip start date
+      hint: The date the trip began, in YYYY-MM-DD format.
+      type: date
+      options: []
+      required: true
     - id: 8
+      name: travel_end_date
+      label: Trip end date
+      hint: The date the trip ended, in YYYY-MM-DD format, if the trip is complete.
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: travel_country
+      label: Country or countries visited
+      hint: The destination country or countries involved in the claim, for example Spain.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: claim_type
+      label: Claim type
+      hint: The type of expense or loss you are claiming for.
+      type: select_one
+      options:
+      - Medical expenses
+      - Trip cancellation or interruption
+      - Lost or delayed baggage
+      - Flight or travel delay
+      - Other
+      required: true
+    - id: 11
+      name: incident_date
+      label: Incident date
+      hint: The date the event that caused the claim occurred, in YYYY-MM-DD format.
+      type: date
+      options: []
+      required: true
+    - id: 12
       name: reason_for_claim
-      label: Reason for Claim
-      hint: null
+      label: Reason for claim
+      hint: Describe what happened — the event, the dates, and why it qualifies under your policy. Provide as much detail as you can.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: claimed_amount
+      label: Amount claimed
+      hint: The total amount you are claiming, in the currency of your policy, for example 850.00.
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: supporting_documents
+      label: Supporting documents
+      hint: List the documents you will provide or have attached — receipts, police reports, medical records, or airline notices. The claims team will tell you how to submit them.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: additional_comments
+      label: Additional comments
+      hint: Anything else the claims team should know about your claim.
       type: text
       options: []
       required: false

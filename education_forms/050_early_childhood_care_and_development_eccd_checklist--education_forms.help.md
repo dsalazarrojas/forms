@@ -1,134 +1,41 @@
 # Early Childhood Care And Development (ECCD) Checklist - Help Guide
+
 ## Purpose
-This form is designed to help assess the development and well-being of children in various aspects of their life. It is a comprehensive tool to identify areas that may require attention and provide a picture of a child's progress.
+This checklist helps parents, caregivers, and teachers observe a young child's everyday development across movement, thinking, language, and social-emotional skills. It collects the child's age, the observer's relationship to the child, and a rating for each skill so care routines and learning activities can be tailored to what the child can do now. The results are meant to guide conversation with the family or teaching team, not to diagnose or label a child.
 
 ## How To Complete This Form
 
-1.  Read each section carefully and select the options that best describe the child's development.
-2.  For select_one questions, choose only one option that best fits the situation.
-3.  For select_multiple questions, choose all the options that apply to the child's development.
-4.  Make sure to review all sections carefully to ensure that you have answered all questions.
+1. Read each skill description and observe the child during normal daily activities, such as play, meals, or classroom time.
+2. For each skill, select the option that best matches what you actually see: "Not Yet", "Sometimes", "Consistently", or "Not Observed".
+3. Choose "Not Observed" only when you have not had a chance to see the skill in action.
+4. Use the "Areas of Concern" and "Additional Notes" fields to record anything specific you noticed.
+5. Review your answers before submitting so the record is complete.
 
 ## Field-by-Field Explanation
 
-*   **Introduction**: This is the first page of the form. Read it carefully and understand the purpose of the form.
-*   **Physical Development**:
-    *   **Motor skills**: Choose the option that best describes the child's motor skills, such as walking, running, climbing, etc.
-    *   **Fine motor skills**: Select all the options that apply to the child's fine motor skills, such as drawing, writing, etc.
-    *   **Gross motor skills**: Choose the option that best describes the child’s gross motor skills, such as jumping, throwing, etc.
-    *   **Vision and hearing**: Select all the options that apply to the child's vision and hearing, such as seeing, hearing, etc.
-    *   **Physical activity**: Choose the option that best describes the child's level of physical activity.
-    *   **Physical health**: Select all the options that apply to the child's physical health, such as being healthy, having a good appetite, etc.
-    *   **Sleep and rest**: Choose the option that best describes the child's sleep and rest habits.
-*   **Cognitive Development**:
-    *   **Problem solving**: Select all the options that apply to the child's problem-solving skills, such as critical thinking, etc.
-    *   **Language skills**: Choose the option that best describes the child’s language skills, such as speaking, reading, etc.
-    *   **Memory and learning**: Select all the options that apply to the child’s memory and learning abilities.
-    *   **Communication**: Choose the option that best describes the child's communication skills.
-    *   **Attention and concentration**: Select all the options that apply to the child’s attention and concentration abilities.
-    *   **Thinking and reasoning**: Choose the option that best describes the child’s thinking and reasoning skills.
-*   **Social-Emotional Development**:
-    *   **Empathy**: Select the option that best describes the child's level of empathy.
-    *   **Social relationships**: Choose the option that best describes the child’s social relationships.
-    *   **Social skills**: Select all the options that apply to the child's social skills, such as making friends, etc.
-    *   **Emotional understanding**: Choose the option that best describes the child's emotional understanding.
-    *   **Emotional regulation**: Select the option that best describes the child’s emotional regulation.
-*   **Language Development**:
-    *   **Communication skills**: Choose the option that best describes the child’s communication skills.
-    *   **Vocabulary**: Select all the options that apply to the child’s vocabulary.
-    *   **Reading and writing**: Select all the options that apply to the child’s reading and writing skills.
-    *   **Listening skills**: Choose the option that best describes the child’s listening skills.
-*   **Physical Health**:
-    *   **Nutrition**: Choose the option that best describes the child’s nutrition.
-    *   **Hygiene**: Select the option that best describes the child’s hygiene.
-    *   **Health conditions**: Select all the options that apply to the child’s health conditions.
-    *   **Physical injuries**: Choose the option that best describes the child’s physical injuries.
-*   **Sleep and Rest**:
-    *   **Sleep habits**: Select the option that best describes the child’s sleep habits.
-    *   **Rest and relaxation**: Choose the option that best describes the child’s rest and relaxation.
-    *   **Physical activity**: Choose the option that best describes the child’s physical activity.
-*   **Social Environment**:
-    *   **Home environment**: Choose the option that best describes the child’s home environment.
-    *   **School environment**: Select the option that best describes the child’s school environment.
-    *   **Community resources**: Select all the options that apply to the child’s community resources.
-*   **Family Structure**:
-    *   **Family composition**: Choose the option that best describes the child’s family composition.
-    *   **Family dynamics**: Select all the options that apply to the child’s family dynamics.
-    *   **Parenting style**: Choose the option that best describes the child’s parenting style.
-*   **Parent-Child Relationship**:
-    *   **Parent-child interaction**: Select all the options that apply to the child’s parent-child interaction.
-    *   **Parental involvement**: Choose the option that best describes the child’s parental involvement.
-    *   **Parenting styles**: Select all the options that apply to the child’s parenting styles.
-    *   **Family bonding**: Choose the option that best describes the child’s family bonding.
-*   **Health and Wellness**:
-    *   **Nutrition and diet**: Choose the option that best describes the child’s nutrition and diet.
-    *   **Hygiene and grooming**: Select the option that best describes the child’s hygiene and grooming.
-    *   **Health and safety**: Choose the option that best describes the child’s health and safety.
-*   **Education**:
-    *   **School readiness**: Choose the option that best describes the child’s school readiness.
-    *   **Educational opportunities**: Select all the options that apply to the child’s educational opportunities.
-    *   **Special education**: Choose the option that best describes the child’s special education needs.
-*   **Safety**:
-    *   **Safety in home**: Choose the option that best describes the child’s safety in the home.
-    *   **Safety in school**: Select the option that best describes the child’s safety in school.
-    *   **Safety in community**: Choose the option that best describes the child’s safety in the community.
-*   **Home Environment**:
-    *   **Family environment**: Choose the option that best describes the child’s family environment.
-    *   **Home safety**: Select all the options that apply to the child’s home safety.
-    *   **Living situation**: Choose the option that best describes the child’s living situation.
-*   **Family Involvement**:
-    *   **Parent involvement**: Select all the options that apply to the child’s parent involvement.
-    *   **Family dynamics**: Choose the option that best describes the child’s family dynamics.
-    *   **Family engagement**: Choose the option that best describes the child’s family engagement.
-*   **Social Environment**:
-    *   **School environment**: Choose the option that best describes the child’s school environment.
-    *   **Classroom environment**: Select the option that best describes the child’s classroom environment.
-    *   **Teacher-child relationship**: Choose the option that best describes the child’s teacher-child relationship.
-*   **Parent-Child Interaction**:
-    *   **Parent-child interaction**: Select all the options that apply to the child’s parent-child interaction.
-    *   **Parental involvement**: Choose the option that best describes the child’s parental involvement.
-    *   **Parenting styles**: Select all the options that apply to the child’s parenting styles.
-    *   **Family bonding**: Choose the option that best describes the child’s family bonding.
-*   **Parent Involvement**:
-    *   **Parent involvement**: Choose the option that best describes the child’s parent involvement.
-    *   **Family dynamics**: Select all the options that apply to the child’s family dynamics.
-    *   **Family engagement**: Choose the option that best describes the child’s family engagement.
-*   **Family Engagement**:
-    *   **Parent-child interaction**: Select all the options that apply to the child’s parent-child interaction.
-    *   **Parental involvement**: Choose the option that best describes the child’s parental involvement.
-    *   **Parenting styles**: Select all the options that apply to the child’s parenting styles.
-    *   **Family bonding**: Choose the option that best describes the child’s family bonding.
-*   **School Environment**:
-    *   **School environment**: Choose the option that best describes the child’s school environment.
-    *   **Classroom environment**: Select the option that best describes the child’s classroom environment.
-    *   **Teacher-child relationship**: Choose the option that best describes the child’s teacher-child relationship.
-*   **Community Resources**:
-    *   **Community resources**: Choose the option that best describes the child’s community resources.
-    *   **Community support**: Select the option that best describes the child’s community support.
-    *   **Community engagement**: Choose the option that best describes the child’s community engagement.
-*   **Language Development**:
-    *   **Communication skills**: Select all the options that apply to the child’s communication skills.
-    *   **Vocabulary**: Choose the option that best describes the child’s vocabulary.
-    *   **Reading and writing**: Select all the options that apply to the child’s reading and writing skills.
-    *   **Listening skills**: Choose the option that best describes the child’s listening skills.
-*   **Family Composition**:
-    *   **Family composition**: Choose the option that best describes the child’s family composition.
-    *   **Family dynamics**: Select all the options that apply to the child’s family dynamics.
-    *   **Parenting style**: Choose the option that best describes the child’s parenting style.
-*   **Physical Activity**:
-    *   **Motor skills**: Select all the options that apply to the child’s motor skills.
-    *   **Fine motor skills**: Choose the option that best describes the child’s fine motor skills.
-    *   **Gross motor skills**: Choose the option that best describes the child’s gross motor skills.
-    *   **Physical activity**: Choose the option that best describes the child’s physical activity.
-*   **Overall Development**:
-    *   **Problem solving**: Choose the option that best describes the child’s problem-solving skills.
-    *   **Language skills**: Select all the options that apply to the child’s language skills.
-    *   **Communication skills**: Choose the option that best describes the child’s communication skills.
-    *   **Social relationships**: Select all the options that apply to the child’s social relationships.
+* **Introduction**: Read the guidance at the top of the form before starting the observation.
+* **Child's Full Name**: Enter the child's first and last name as recorded in your records.
+* **Child's Age**: Enter the child's age in months if under 3 years, otherwise in years. This helps interpret which skills are age-appropriate.
+* **Person Completing the Checklist**: Enter your full name.
+* **Relationship to the Child**: Select your relationship to the child (Parent / Guardian, Teacher, Caregiver, Health or Social Worker, Other).
+* **Observation Date**: Enter the date the observation was made.
+* **Moves With Coordination**: Rates walking, running, climbing, or general movement for the child's age.
+* **Uses Hands for Small Tasks**: Rates drawing, stacking, utensil use, or handling small objects.
+* **Follows Simple Instructions**: Rates understanding and following simple everyday instructions.
+* **Solves Simple Problems**: Rates working out basic everyday problems, such as reaching a toy or finding a missing item.
+* **Speaks and Communicates**: Rates using words or short sentences appropriate to age to express needs and ideas.
+* **Understands Language**: Rates understanding what is said, such as object names, questions, and simple stories.
+* **Plays With Other Children**: Rates playing alongside or with other children and sharing or taking turns.
+* **Expresses Emotions**: Rates showing feelings in words, facial expressions, or actions in age-appropriate ways.
+* **Manages Basic Self-Care**: Rates toileting, dressing, hand washing, or eating with an age-appropriate level of help.
+* **Concentrates on an Activity**: Rates focusing on a single activity or game for a few minutes at a time.
+* **Recognises Letters or Numbers**: Rates recognizing letters, numbers, colors, or shapes, depending on age.
+* **Eats and Sleeps Adequately**: Rates having a reasonable eating and sleeping routine for their age without ongoing difficulties.
+* **Areas of Concern**: List any specific skills or behaviors that worry you. Leave blank if there are none.
+* **Additional Notes**: Add any other observations about the child's development or well-being.
 
-## Tips
-
-1.  Make sure to answer all questions truthfully and accurately.
-2.  If you are unsure about any question, choose the option that best describes the situation.
-3.  Review all sections carefully to ensure that you have answered all questions.
-4.  If you need help or have any questions, contact us.
+## Before publishing
+- This checklist is an observation record for guiding care and learning, not a diagnostic or medical assessment. Do not present it as a developmental screening tool that confirms or rules out a delay.
+- Decide who is allowed to complete and view these records, and how the child's personal data will be stored and shared, before making the form available.
+- If you are a program or school deploying this form, review it against your safeguarding and parental-consent requirements so observations are collected appropriately.
+- Add guidance for staff on what to do when a concern is recorded, such as who to notify, and keep the "Areas of Concern" field routed to that person rather than left unread.

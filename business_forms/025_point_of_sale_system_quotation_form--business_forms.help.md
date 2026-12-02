@@ -1,37 +1,31 @@
-# point_of_sale_system_quotation_form - Help Guide
+# Point of Sale System Quotation Form - Help Guide
+
 ## Purpose
-This form is used for creating and managing quotations for point of sale (POS) system installations.
+This form is for business owners and managers requesting a price quotation for a point-of-sale system. It captures requester contact details, installation needs, and the hardware and software components to be quoted so the sales team can prepare an accurate, itemized proposal.
 
 ## How To Complete This Form
-Before filling out the form, make sure you have the necessary information about the client's requirements and your sales system's capabilities. This form is meant to be filled out by sales personnel for internal use.
+1. Enter your contact details in **Requester Name**, **Company Name**, **Email Address**, and **Phone Number**.
+2. Specify where the system will be used in **Installation Location** and how many units you need in **Number of Terminals**.
+3. Select your desired configuration in **System Type Needed**, **Hardware Requirements**, and **Software Requirements**.
+4. Add scope details in **Additional Requirements**, note your **Quote Deadline**, and choose a **Preferred Contact Method**.
 
-### Step 1: Select the Sales System
-- **sales_systems** (`sales_systems`, `select_multiple`, required: false): Choose the type of sales system the client is interested in (e.g., POS System, POS Terminal, Other).
+## Field-by-Field Explanation
+* **Requester Name** (`requester_name`, text, required): Person who should receive the quotation.
+* **Company Name** (`company_name`, text, required): Business requesting the POS system.
+* **Email Address** (`requester_email`, email, required): Address for the quotation delivery.
+* **Phone Number** (`requester_phone`, text, optional): Number for clarifying installation or scope questions.
+* **Installation Location** (`installation_location`, text, required): Site address for the planned installation.
+* **System Type Needed** (`system_type`, select_multiple, required): Category of setup (full system, terminal only, mobile, kiosk, etc.).
+* **Hardware Requirements** (`hardware_requirements`, select_multiple, optional): Components to include such as cash drawer, receipt printer, or card reader.
+* **Software Requirements** (`software_requirements`, select_multiple, optional): Features such as inventory, reporting, or loyalty to be quoted.
+* **Number of Terminals** (`number_of_terminals`, number, optional): Quantity of registers or terminals.
+* **Additional Requirements** (`client_requirements`, text, optional): Integrations, training, support level, or other constraints.
+* **Quote Deadline** (`quote_deadline`, date, optional): Latest date you need the quote by.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, optional): How sales should follow up.
 
-### Step 2: List Client Requirements
-- **client_requirements** (`client_requirements`, `text`, required: false): List the client's specific needs and requirements for the POS system.
-
-### Step 3: Identify Installation Location
-- **installation_location** (`installation_location`, `text`, required: false): Enter the location where the POS system will be installed (e.g., store address, warehouse, etc.).
-
-### Step 4: Define Hardware Requirements
-- **hardware_requirements** (`hardware_requirements`, `select_multiple`, required: false): Choose the hardware components needed for the POS system (e.g., Cash Drawer, Cash Register, Other).
-
-### Step 5: Specify Software Requirements
-- **software_requirements** (`software_requirements`, `select_multiple`, required: false): Choose the software functionalities required for the POS system (e.g., Inventory Management, Reporting, Other).
-
-### Step 6: Set Quote Deadline
-- **quote_deadline** (`quote_deadline`, `date`, required: false): Enter the deadline for sending out a quote to the client.
-
-### Step 7: Identify Sales Person
-- **sales_person** (`sales_person`, `text`, required: false): Enter your name as the sales representative working with the client.
-
-### Step 8: Contact Information
-- **contact_phone** (`contact_phone`, `text`, required: false): Enter your contact phone number for communication with the client.
-- **contact_email** (`contact_email`, `email`, required: false): Enter your contact email address for communication with the client.
+## Before publishing
+Align hardware, software, and system-type options with your current product catalog and pricing sheet so the quote request matches what you can actually supply. Clarify that this form requests a quotation only — pricing, availability, and lead times are confirmed in the formal proposal, not on submission. Include a privacy notice for business contact data and note expected response times. Do not promise installation timelines or specific payment-processing approvals that depend on third parties.
 
 ## Tips
-* Make sure to accurately represent the client's needs and your sales system's capabilities.
-* Keep in mind that some fields are not mandatory, but providing accurate information will help in creating a solid quote.
-* Use this form as a guide to communicate with clients and ensure all requirements are captured.
-* Review and update the form as necessary to reflect changes in your sales process and systems.
+* List any existing integrations (accounting, e-commerce, payment processor) in Additional Requirements so the quote includes compatibility work.
+* If you need staged rollout across multiple locations, note that in Additional Requirements rather than submitting separate forms per site.

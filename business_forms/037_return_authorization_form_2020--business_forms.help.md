@@ -1,70 +1,35 @@
-# return-authorization-form-2020 - Help Guide
+# Return Authorization Form - Help Guide
+
 ## Purpose
-The "Return-Authorization-Form-2020" is used to document and track return transactions in a secure and transparent manner. This form is used to verify that all necessary steps have been taken to return a customer's item, including authorization from the customer and confirmation of return time and date.
+
+This form collects and tracks product return requests from customers. It is used by customers to initiate a return and by staff to review, authorize, and document what happens next. The form captures who is returning what, why, and the decision and instructions that follow — keeping a clear record for both the customer and the business.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the customer's name.
-2. Enter the customer's email address.
-3. Enter the customer's phone number.
-4. Enter the authorization date and time.
-5. Enter the reason for return.
-6. Enter the customer's signature.
-7. Enter the authorized employee's name and signature.
-8. Enter any notes from the authorized employee and the return employee.
-9. Enter the return date and time.
-10. Enter the return time zone.
-11. Enter any comments regarding the return.
+1. Enter your contact information and the original order number so staff can locate the purchase.
+2. Describe the item being returned and select the reason that best fits; add details if the item is damaged or incorrect.
+3. Submit the form and wait for a decision. If the request is approved, an authorized staff member will fill in the authorization date, approver name, status, and return instructions.
 
 ## Field-by-Field Explanation
-- **User Input** (`user_input`, text, required):
-  Enter your name and position to complete this form.
-- **Customer Name** (`customer_name`, text, false):
-  Enter the customer's name.
-- **Authorization Date** (`authorization_date`, date, true):
-  Enter the date of authorization.
-- **Authorization Time** (`authorization_time`, time, true):
-  Enter the time of authorization.
-- **Reason for Return** (`reason_for_return`, text, true):
-  Enter the reason why the customer is returning the item.
-- **Customer Email** (`customer_email`, email, true):
-  Enter the customer's email address.
-- **Customer Phone** (`customer_phone`, text, true):
-  Enter the customer's phone number.
-- **Return Reason** (`return_reason`, text, true):
-  Enter the reason for return.
-- **Customer Address** (`customer_address`, text, false):
-  Enter the customer's address.
-- **Authorized by** (`authorized_by`, text, true):
-  Enter the authorized employee's name.
-- **Not Applicable** (`customer_approval`, select_one, false):
-  Enter 'Yes' or 'No' regarding customer approval.
-- **Employee Note** (`employee_note`, note, true):
-  Enter any notes from the authorized employee.
-- **Manager Note** (`manager_note`, note, true):
-  Enter any notes from the manager.
-- **Return Note** (`return_note`, note, true):
-  Enter any notes regarding the return.
-- **Customer Signature** (`customer_signature`, text, true):
-  Enter the customer's signature.
-- **Employee Signature** (`employee_signature`, text, true):
-  Enter the authorized employee's signature.
-- **Authorized Employee Name** (`authorized_employee_name`, text, true):
-  Enter the authorized employee's name.
-- **Authorized Employee Signature** (`authorized_employee_signature`, text, true):
-  Enter the authorized employee's signature.
-- **Not Applicable** (`approval_status`, select_one, true):
-  Enter 'Yes' or 'No' regarding approval status.
-- **Not Applicable** (`return_status`, select_one, true):
-  Enter 'Yes' or 'No' regarding return status.
-- **Return Date** (`return_date`, date, true):
-  Enter the return date.
-- **Return Time** (`return_time`, time, true):
-  Enter the return time.
-- **Return Time Zone** (`return_time_zone`, time, true):
-  Enter the return time zone.
-- **Customer IP** (`customer_ip`, text, false):
-  Enter the customer's IP address.
-- **Comments** (`comments`, text, false):
-  Enter any comments regarding the return.
+
+* **Customer Name** (`customer_name`, text, required): Person requesting the return.
+* **Customer Email** (`customer_email`, email, required): Where to send return instructions.
+* **Customer Phone** (`customer_phone`, text, optional): Alternate contact number.
+* **Customer Address** (`customer_address`, text, optional): Shipping or billing address if the return requires it.
+* **Order Number** (`order_number`, text, required): Original order or invoice identifier.
+* **Item Being Returned** (`item_description`, text, required): Product name and quantity.
+* **Reason for Return** (`return_reason`, select_one, required): Primary reason for the return.
+* **Return Details** (`return_details`, text, optional): Extra context about the issue or item condition.
+* **Authorization Date** (`authorization_date`, date, optional): When staff reviewed the request — filled in by staff.
+* **Authorized By** (`authorized_by`, text, optional): Staff member who approved or denied the request.
+* **Authorization Status** (`approval_status`, select_one, optional): Approved, Pending Review, or Denied.
+* **Return Instructions** (`return_instructions`, text, optional): Where and how to ship the item if approved.
+* **Customer Signature** (`customer_signature`, text, optional): Typed name acknowledging the return terms.
+* **Additional Comments** (`comments`, text, optional): Any other relevant information.
+
+## Before Publishing
+
+* This form documents a return request — it does not by itself guarantee a refund, exchange, or return eligibility. Publish your actual return window, restocking fees, and condition requirements separately and link to them from the form.
+* A typed name in the signature field is an acknowledgment, not a legally binding electronic signature. If you need enforceable e-signatures, use a dedicated e-signature service.
+* Keep customer contact and order information access-controlled and retain return records per your business and consumer-protection obligations. Do not collect sensitive data you do not need, such as payment card numbers or government IDs, in this form.
+* Route approvals to staff with real authority to authorize returns, and make clear to customers that "Pending Review" means no action should be taken until instructions are sent.

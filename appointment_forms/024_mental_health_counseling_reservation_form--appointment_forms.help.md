@@ -1,48 +1,25 @@
-# mental_health_counseling_reservation_form - Help Guide
+# Mental Health Counseling Appointment Request Form - Help Guide
 
 ## Purpose
-This form is designed to help you schedule an appointment with a mental health counselor. Fill out this form to reserve a session and provide essential information about your appointment.
+This form lets prospective clients request a counseling session. It is used by individuals seeking support to share contact and scheduling preferences, and by clinic staff to match them with an available counselor. It collects contact details, preferred date and time, and optional context about the visit.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out each section of the form with the required information.
-2. Make sure to review your submission carefully before submitting.
+1. Enter your name, email, and phone so the clinic can confirm your appointment.
+2. Choose your preferred date, time, and how you would like to be contacted.
+3. Add a preferred counselor if you have one and note your intended payment method.
+4. Use the last fields to share a brief reason for your visit and acknowledge that this is a scheduling request.
 
 ## Field-by-Field Explanation
+* **First Name / Last Name**: Your legal or preferred name for the appointment record.
+* **Email Address**: For confirmation and scheduling updates.
+* **Phone Number**: Best number to reach you if timing changes.
+* **Preferred Date / Preferred Time**: Your first-choice slot — staff will confirm availability.
+* **Preferred Counselor or Therapist**: Name if you have a preference, or No Preference.
+* **Preferred Contact Method**: Phone, email, or text message for confirmation.
+* **Payment Method**: Insurance, self-pay, sliding scale, or EAP (optional).
+* **Reason for Visit or Special Requests**: Brief context or accessibility needs (optional).
+* **How Did You Hear About Us?**: Helps the practice understand referrals (optional).
+* **Acknowledgment**: Type your full name to confirm details are accurate.
 
-* **Client Information** (`client_info`, text, optional): Enter your name and any other relevant information about yourself.
-* **Appointment Information** (`appointment_info`, text, optional): Provide details about the appointment you are scheduling.
-* **Therapist Information** (`therapist_info`, text, optional): Enter the name and role of the therapist you are scheduling with.
-* **Schedule Information** (`schedule_info`, text, optional): Specify the date and time of the appointment.
-* **Payment Information** (`payment_info`, text, optional): Enter your payment method and amount.
-* **Contact Information** (`contact_info`, text, optional): Choose how you would like to be contacted.
-* **Special Requests** (`special_requests`, text, optional): Indicate if you have any special requests for your appointment.
-* **Confirm Information** (`confirm_info`, text, optional): Double-check your submission to ensure accuracy.
-* **Review Information** (`review_info`, text, optional): Leave any additional comments about your appointment.
-* **Signature** (`signature`, text, optional): Please sign this form to confirm your submission.
-* **First Name** (`first_name`, text, optional): Enter your first name.
-* **Last Name** (`last_name`, text, optional): Enter your last name.
-* **Email** (`email`, email, optional): Enter your email address.
-* **Phone** (`phone`, text, optional): Enter your phone number.
-* **Date** (`date`, date, optional): Specify the date of the appointment.
-* **Time** (`time`, time, optional): Specify the time of the appointment.
-* **Therapist Name** (`therapist_name`, text, optional): Enter the name of your therapist.
-* **Therapist Role** (`therapist_role`, text, optional): Enter the role of your therapist.
-* **Schedule Date** (`schedule_date`, date, optional): Specify the date of the scheduled appointment.
-* **Schedule Time** (`schedule_time`, time, optional): Specify the time of the scheduled appointment.
-* **Payment Method** (`payment_method`, select_one, optional): Choose your payment method from the options provided:
-	+ Cash
-	+ Bank Transfer
-	+ Credit/Debit
-* **Payment Amount** (`payment_amount`, number, optional): Enter the amount you are paying.
-* **Contact Method** (`contact_method`, select_one, optional): Choose how you would like to be contacted:
-	+ Phone
-	+ Email
-	+ Mail
-* **Special Request 1** (`special_request_1`, select_multiple, optional): Indicate if you have any special requests:
-	+ Yes
-	+ No
-* **Special Request 2** (`special_request_2`, select_multiple, optional): Indicate if you have any other special requests:
-	+ Yes
-	+ No
+## Before publishing
+This form is for scheduling only — it does not provide counseling, diagnosis, or crisis response and does not guarantee an appointment at the requested time. Do not ask for detailed clinical history or sensitive health information beyond a brief reason for visit; keep data collection minimal and protected under applicable privacy rules. Add clear crisis instructions next to the form (e.g., emergency services and a crisis hotline) and ensure staff have a documented process to respond quickly. Include the clinic's cancellation, fee, and confidentiality notices on the page where the form appears.

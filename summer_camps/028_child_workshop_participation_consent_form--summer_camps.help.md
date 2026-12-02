@@ -1,10 +1,6 @@
-<Thinking>
-This form is intended to gather information about a child's participation in a workshop, including their personal details, workshop information, and consent for photography, medical treatment, and other purposes. The form should be completed by a parent or guardian to ensure that the workshop staff is aware of any necessary details for the child's comfort and safety. Please ensure that you are filling this form for the correct child and workshop before proceeding.
-</Thinking>
-
 # Child Workshop Participation Consent Form - Help Guide
 ## Purpose
-This form is designed to collect information about your child's participation in a workshop, including their personal details, workshop information, and consent for various purposes.
+This form is for parents or guardians to authorize a child's participation in a workshop and to give staff the details they need to keep the child safe and comfortable. It collects the child's and guardian's information, workshop logistics, medical and dietary needs, emergency contacts, authorized pickup persons, and consent for photography and emergency medical treatment. Complete it for the specific child and workshop so staff have accurate, current information before the first day.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -51,5 +47,15 @@ To complete this form, follow these steps:
 * **Additional Comments**: Any additional information you would like to share.
 * **Parent or Guardian Signature**: Type your full name as the parent or guardian.
 * **Signature Date**: The date of your electronic signature.
+
+## Before Publishing
+
+Review this form with your program staff and legal counsel before going live:
+
+- **Medical consent**: the Medical Treatment Consent field records permission for emergency care, but it is not a substitute for your organization's medical authorization forms, insurance requirements, or local regulations — confirm with legal that this form is enough for your jurisdiction and program type.
+- **Medical information handling**: the form collects conditions, medications, and allergies about a child. Store these answers securely, limit access to staff who need them, and delete or destroy them after the program per your data-retention policy.
+- **Photo and video consent**: make sure each option in Photo and Video Consent matches the uses you actually intend, and keep a record of the consent granted for each child so photographers and social media staff don't use images beyond what was approved.
+- **Pickup safety**: the Authorized Pickup Persons field should be reviewed against the emergency contact list before the first day, and staff should verify identity at pickup against this list.
+- **Fee fields**: only keep the Workshop Fee Payment question if you collect fees; remove or mark it not applicable for free or sponsored workshops.
 
 Please note that some fields may not be applicable to your situation.

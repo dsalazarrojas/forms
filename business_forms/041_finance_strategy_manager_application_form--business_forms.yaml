@@ -1,72 +1,112 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: finance_strategy_manager_application_form
+    title: Finance Strategy Manager Application
     pages:
     - id: 1
-      name: personal_info
-      label: Personal Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as it appears on official documents
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Primary email for application correspondence
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: finance_info
-      label: Finance Information
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Mobile or best contact number
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: experience
-      label: Experience
-      hint: null
+      name: location
+      label: Current Location
+      hint: City and state or region
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: education
-      label: Education
-      hint: null
+      name: linkedin_or_portfolio
+      label: LinkedIn or Portfolio Link
+      hint: URL to your LinkedIn profile or portfolio (optional)
       type: text
       options: []
       required: false
     - id: 6
-      name: resume
-      label: Resume
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: years_experience
+      label: Years of Relevant Experience
+      hint: Select your range of finance strategy experience
+      type: select_one
+      options:
+      - Less than 2 years
+      - 2-4 years
+      - 5-7 years
+      - 8-10 years
+      - More than 10 years
+      required: true
     - id: 7
-      name: references
-      label: References
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: highest_degree
+      label: Highest Degree Earned
+      hint: Select your highest completed degree
+      type: select_one
+      options:
+      - Bachelor's
+      - Master's
+      - MBA
+      - Doctorate
+      - Professional Certification (CFA, CPA, etc.)
+      - Other
+      required: true
     - id: 8
-      name: job_application
-      label: Job Application
-      hint: null
+      name: relevant_skills
+      label: Key Skills
+      hint: Select all areas that reflect your expertise
+      type: select_multiple
+      options:
+      - Financial Planning and Analysis
+      - Corporate Strategy
+      - Mergers and Acquisitions
+      - Budgeting and Forecasting
+      - Risk Management
+      - Data Analysis and Modelling
+      - Treasury and Capital Management
+      - Other
+      required: true
+    - id: 9
+      name: cover_letter_summary
+      label: Why Are You a Good Fit for This Role?
+      hint: In 3-5 sentences, summarize your motivation and most relevant achievements
       type: text
       options: []
-      required: false
+      required: true
+    - id: 10
+      name: resume_link
+      label: Resume Link or Upload Reference
+      hint: Link to your resume or note how you will provide it
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: work_authorization
+      label: Work Authorization
+      hint: Are you authorized to work in the hiring location?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Will Require Sponsorship
+      required: true
+    - id: 12
+      name: consent
+      label: I Confirm My Information Is Accurate
+      hint: Check to confirm all details provided are true to the best of your knowledge
+      type: select_one
+      options:
+      - I Confirm
+      required: true

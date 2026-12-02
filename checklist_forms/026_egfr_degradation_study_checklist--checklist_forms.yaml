@@ -1,117 +1,165 @@
 inputSchema:
   type: object
   properties:
-    title: eGFR Degradation Study Checklist
+    title: EGFR Protein Degradation Study Checklist
     pages:
     - id: 1
-      name: egfr_experiment_details
-      label: EGFR Experiment Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: experiment_design
-      label: Experimental Design
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: treatment_details
-      label: Treatment Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: treatment_protocol
-      label: Treatment Protocol
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: observations
-      label: Observations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: notes
-      label: Notes
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: Use this checklist to document the design, treatment, controls, and sample
+        logistics of one EGFR degradation experiment so results can be reproduced later.
       type: note
       options: []
       required: false
-    - id: 7
-      name: study_status
-      label: Study Status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 8
-      name: treatment_outcome
-      label: Treatment Outcome
-      hint: null
+    - id: 2
+      name: egfr_experiment_details
+      label: Experiment Title or Assay ID
+      hint: Short name or internal ID that uniquely identifies this run (e.g., EGFR-DEG-2026-014).
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: researcher_name
+      label: Researcher Name
+      hint: Person responsible for performing this experiment.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: experiment_start_date
+      label: Experiment Start Date
+      hint: Date the first treatment was applied.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: experiment_design
+      label: Experimental Design
+      hint: Overall structure of the experiment.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Time-course treatment
+      - Dose-response
+      - Inhibitor pretreatment
+      - Pulse-chase
+      - Other
+      required: true
+    - id: 6
+      name: cell_line_or_model
+      label: Cell Line or Model
+      hint: Cell line, primary culture, or model system used (include passage number
+        if relevant).
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: treatment_details
+      label: Treatment Details
+      hint: Agent(s) tested, concentration, vehicle, and units (e.g., 10 uM gefitinib
+        in DMSO).
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: treatment_dose
+      label: Primary Dose Value
+      hint: Numeric concentration of the main agent only; state the unit in Treatment
+        Details.
+      type: number
+      options: []
       required: false
     - id: 9
-      name: study_duration
-      label: Study Duration
-      hint: null
+      name: treatment_duration_hours
+      label: Treatment Duration (Hours)
+      hint: How long cells were exposed before harvest, in hours.
       type: number
       options: []
       required: false
     - id: 10
-      name: treatment_dose
-      label: Treatment Dose
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: experimental_condition
-      label: Experimental Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: control_condition
       label: Control Condition
-      hint: null
+      hint: Control arm for comparison (e.g., vehicle-only, untreated, positive-control
+        degrader).
       type: text
       options: []
-      required: false
+      required: true
+    - id: 11
+      name: experimental_condition
+      label: Test Condition
+      hint: Exact condition applied to the test samples, including any pretreatment
+        steps.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: replication_count
+      label: Replicates
+      hint: Number of independent replicates per condition.
+      type: select_one
+      options:
+      - Single
+      - Duplicate
+      - Triplicate
+      - More than triplicate
+      required: true
     - id: 13
       name: sample_handling
       label: Sample Handling
-      hint: null
+      hint: Lysis conditions, protease/phosphatase inhibitors, timing, and any deviations
+        from the protocol.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: storage
-      label: Storage
-      hint: null
+      label: Storage Conditions
+      hint: Temperature, container, and duration for stored lysates or gels (e.g., -80C,
+        3 days).
       type: text
       options: []
       required: false
     - id: 15
       name: shipment
-      label: Shipment
-      hint: null
+      label: Shipment Details
+      hint: If samples were shipped, note the courier, temperature control, destination
+        lab, and tracking reference.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: observations
+      label: Observations
+      hint: Notable events during the run — morphology changes, unexpected bands, equipment
+        issues.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: study_status
+      label: Experiment Status
+      hint: Current state of this experiment.
+      type: select_one
+      options:
+      - Planned
+      - In progress
+      - Completed
+      - On hold
+      required: true
+    - id: 18
+      name: treatment_outcome
+      label: Outcome Summary
+      hint: Top-level result once analysis is done.
+      type: select_one
+      options:
+      - Degradation observed
+      - No degradation observed
+      - Inconclusive
+      - Assay failed
+      required: false
+    - id: 19
+      name: notes
+      label: Additional Notes
+      hint: Anything else a colleague would need to reproduce or interpret this run.
       type: text
       options: []
       required: false

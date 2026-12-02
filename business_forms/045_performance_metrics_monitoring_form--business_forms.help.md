@@ -1,32 +1,23 @@
-# performance_metrics_monitoring_form - Help Guide
+# Business Performance Metrics Tracker - Help Guide
+
 ## Purpose
-The performance metrics monitoring form is a tool for collecting and tracking business or operational performance metrics from users. This form helps in monitoring performance indicators and providing insights for improvement.
+This form lets managers and team leads log a single performance metric so trends can be tracked over time. It is used by operations, finance, and marketing staff who need to report progress against a target. The form captures the metric name, current and target values, reporting cadence, and the owner responsible for follow-up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the performance metrics in the **performance metrics** field (id: 1).
-2. Specify the **metric name** in the **metric name** field (id: 2).
-3. Enter the **metric value** in the **metric value** field (id: 3).
-4. Choose the **metric type** from the options provided in the **metric type** field (id: 4).
-5. Enter the **metric target** value in the **metric target** field (id: 6).
-6. Choose how often the metric is reported in the **metric frequency** field (id: 7).
-7. Choose the unit of measurement for the metric in the **metric unit** field (id: 8).
-8. Add any additional notes or comments in the **metric note** field (id: 9).
-9. Enter the **metric email** contact information for further follow-up in the **metric email** field (id: 10).
-10. Enter the **metric phone** number for direct contact in the **metric phone** field (id: 11).
-11. Select the **performance indicators** that are relevant to the metric in the **performance indicators** field (id: 12).
+1. Enter a clear metric name, its current value, and the target you are working toward.
+2. Choose the metric category, reporting frequency, and unit of measure from the lists.
+3. Add the metric owner's email, any notes explaining the result, and related performance indicators, then submit.
 
 ## Field-by-Field Explanation
-* **Performance Metrics** (id: 1, text, required: false): Enter a brief description of the performance metric you're tracking.
-* **Metric Name** (id: 2, text, required: false): Enter a specific name for the metric, e.g., "Sales Revenue".
-* **Metric Value** (id: 3, number, required: false): Enter the current value of the metric.
-* **Metric Type** (id: 4, select_one, required: false): Choose the type of metric from the options provided, e.g., "Sales", "Production".
-* **Metric Target** (id: 5, number, required: false): Enter the target value for the metric.
-* **Metric Target Value** (id: 6, number, required: false): Enter the target value for the metric.
-* **Metric Frequency** (id: 7, select_multiple, required: false): Choose how often the metric is reported, e.g., "Daily", "Weekly", "Monthly".
-* **Metric Unit** (id: 8, select_one, required: false): Choose the unit of measurement for the metric, e.g., "USD", "Percentage".
-* **Metric Note** (id: 9, note, required: false): Add any additional notes or comments about the metric.
-* **Metric Email** (id: 10, email, required: false): Enter the email contact information for the metric.
-* **Metric Phone** (id: 11, text, required: false): Enter the phone number for direct contact.
-* **Performance Indicators** (id: 12, select_multiple, required: false): Select the performance indicators that are relevant to the metric, e.g., "Indicator1", "Indicator2", "Indicator3".
+* **Metric Name** (`metric_name`, text, required): Short descriptive name, for example Monthly Recurring Revenue.
+* **Current Metric Value** (`metric_value`, number, required): Latest measured number.
+* **Metric Category** (`metric_type`, select_one, required): Revenue, Operations, Customer Satisfaction, Marketing, or Quality Assurance.
+* **Target Value** (`metric_target`, number, required): Goal for this reporting period.
+* **Reporting Frequency** (`metric_frequency`, select_one, required): Daily, Weekly, Monthly, or Quarterly.
+* **Unit of Measure** (`metric_unit`, select_one, required): Currency (USD), Percentage, Count, Hours, or Other.
+* **Notes and Context** (`metric_note`, text, optional): Explanation for variance or data notes.
+* **Metric Owner Email** (`metric_email`, email, required): Person accountable for the metric.
+* **Related Performance Indicators** (`performance_indicators`, select_multiple, optional): Broader KPIs such as Financial Performance or Customer Experience.
+
+## Before Publishing
+Replace the generic metric categories and indicators with the KPIs your organization actually tracks, and tie this form to a dashboard or review meeting so entries are acted on. Confirm who can see aggregated results and whether percentage or currency values need rounding or access controls. This form records self-reported numbers — it does not validate accuracy against source systems, so add a verification step if data integrity is critical.

@@ -1,51 +1,58 @@
 inputSchema:
   type: object
   properties:
-    title: retention_strategy_report_form
+    title: Customer Retention Strategy Report
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Report
+      hint: One report per customer segment, submitted monthly or quarterly to leadership
       type: note
       options: []
       required: false
     - id: 2
       name: customer_segment
-      label: Customer Segment
-      hint: null
+      label: Segment Covered
+      hint: The customer group this report focuses on
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - New customers
+      - Repeat customers
+      - VIP or high-value customers
+      - At-risk customers
+      - All segments
       required: true
     - id: 3
       name: customer_segment_options
-      label: Customer Segment Options
-      hint: null
+      label: Retention Tactics in Use
+      hint: Select every tactic currently running for this segment
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Loyalty program
+      - Personalized outreach
+      - Win-back campaigns
+      - Onboarding improvements
+      - Proactive support check-ins
+      - None yet
+      required: false
     - id: 4
       name: customer_retention_strategy
-      label: Customer Retention Strategy
-      hint: null
+      label: Retention Strategy Description
+      hint: Summarize the approach for this segment and what it aims to change
       type: text
       options: []
       required: true
     - id: 5
       name: customer_satisfaction
-      label: Customer Satisfaction
-      hint: null
+      label: Customer Satisfaction Score
+      hint: Average satisfaction for this segment on your standard 1-10 scale
       type: number
       options: []
       required: true
     - id: 6
       name: retention_period
-      label: Retention Period
-      hint: null
+      label: Typical Customer Lifespan
+      hint: How long customers in this segment usually stay active
       type: select_one
       options:
       - Less than 1 month
@@ -55,15 +62,15 @@ inputSchema:
       required: true
     - id: 7
       name: retention_period_details
-      label: Retention Period Details
-      hint: null
+      label: Lifespan Details
+      hint: Context such as seasonality or recent shifts in how long customers stay
       type: text
       options: []
       required: false
     - id: 8
       name: reasons_for_churn
-      label: Reasons for Churn
-      hint: null
+      label: Is Churn a Significant Issue?
+      hint: Answer Yes if more customers are leaving than expected for this segment
       type: select_one
       options:
       - 'Yes'
@@ -71,66 +78,76 @@ inputSchema:
       required: true
     - id: 9
       name: reasons_for_churn_options
-      label: Reasons For Churn Options
-      hint: null
+      label: Main Churn Reasons
+      hint: If churn is significant, select every reason reported this period
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Price
+      - Product gaps
+      - Service issues
+      - Competitor offer
+      - Customer circumstances changed
+      - Unknown
       required: false
     - id: 10
       name: retention_strategy
-      label: Retention Strategy
-      hint: null
+      label: Current Strategy Effectiveness
+      hint: Your assessment of how well the current approach is working
       type: select_one
       options:
-      - Good
-      - Fair
+      - Very effective
+      - Effective
+      - Neutral
+      - Ineffective
       required: true
     - id: 11
       name: retention_strategy_options
-      label: Retention Strategy Options
-      hint: null
+      label: Planned Actions
+      hint: Select every action planned before the next report
       type: select_multiple
       options:
-      - Good
-      - Fair
+      - Expand loyalty program
+      - Increase proactive outreach
+      - Improve onboarding
+      - Adjust pricing or offers
+      - Review results next quarter
       required: false
     - id: 12
       name: customer_interaction
-      label: Customer Interaction
-      hint: null
+      label: Primary Interaction Channel
+      hint: The channel most contact with this segment happens through
       type: select_one
       options:
       - Phone
       - Email
       - In-person
+      - Other
       required: true
     - id: 13
       name: customer_interaction_details
-      label: Customer Interaction Details
-      hint: null
+      label: Interaction Details
+      hint: Cadence and examples, such as monthly check-in calls or quarterly reviews
       type: text
       options: []
       required: false
     - id: 14
       name: additional_notes
       label: Additional Notes
-      hint: null
+      hint: Anything else leadership should know about this segment's retention
       type: text
       options: []
       required: false
     - id: 15
       name: submitted_by
       label: Submitted By
-      hint: null
+      hint: Full name of the person preparing this report
       type: text
       options: []
       required: true
     - id: 16
       name: submitted_date
-      label: Submitted Date
-      hint: null
+      label: Submission Date
+      hint: The date you are submitting this report
       type: date
       options: []
       required: true

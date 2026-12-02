@@ -1,75 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: marketplace_export_consultation_survey
+    title: Marketplace Export Consultation Survey
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: Company and Product Overview
+      hint: What you sell today, where you sell it, and what makes it suited to selling abroad.
       type: text
       options: []
       required: false
     - id: 2
       name: market_insights
-      label: Market Insights
-      hint: null
+      label: Market Insights So Far
+      hint: Research you have already done on target countries, competitors, or demand signals.
       type: text
       options: []
       required: false
     - id: 3
       name: export_strategy
-      label: Export Strategy
-      hint: null
+      label: Current Export Strategy
+      hint: Channels you have tried or plan to try, and anything that has held you back so far.
       type: text
       options: []
       required: false
     - id: 4
       name: export_readiness
-      label: Export Readiness
-      hint: null
+      label: Export Stage
+      hint: Where your business stands with international sales today.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Not yet exporting - exploring options
+      - First export sale in progress
+      - Exporting occasionally
+      - Exporting regularly and scaling up
       required: true
     - id: 5
       name: target_markets
-      label: Target Markets
-      hint: null
+      label: Primary Target Region
+      hint: The region you would focus on first; mention secondary regions in the insights section above.
       type: select_one
       options:
-      - USA
-      - EU
-      - Asia
+      - North America
+      - European Union
+      - Asia-Pacific
+      - Latin America
+      - Middle East and Africa
       required: true
     - id: 6
       name: export_channels
-      label: Export Channels
-      hint: null
+      label: Channels of Interest
+      hint: Tick every channel you want the consultation to cover.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - Cross-border marketplaces (Amazon, eBay, Etsy)
+      - Own online store with international shipping
+      - Distributors or wholesalers
+      - Direct B2B sales
       required: true
     - id: 7
       name: export_planning
-      label: Export Planning
-      hint: null
+      label: Preferred Consultation Time
+      hint: Time of day that works best for the consultation call, in your local time zone.
       type: time
       options: []
       required: false
     - id: 8
       name: export_goals
-      label: Export Goals
-      hint: null
+      label: First-Year Export Revenue Target (USD)
+      hint: A realistic revenue goal for your first year of exporting, even a rough one.
       type: number
       options: []
       required: true
     - id: 9
       name: feedback
-      label: Feedback
-      hint: null
+      label: Work Email Address
+      hint: Where we send your consultation summary and scheduling options.
       type: email
       options: []
       required: true

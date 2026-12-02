@@ -1,76 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: custom_shed_order_form
+    title: Custom Shed Order Form
     pages:
     - id: 1
-      name: custom_shed_size
-      label: What is the size of your shed?
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Enter your full name as the primary contact for this order
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: material
-      label: What material would you prefer?
-      hint: null
-      type: select_one
-      options:
-      - Oak
-      - Pine
-      - Cedar
-      required: false
+      name: customer_email
+      label: Email Address
+      hint: Enter the email where we should send your quote and order updates
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: color
-      label: What color would you prefer?
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: Enter a daytime phone number where we can reach you about the build
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the address where the shed will be delivered or built on site
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: custom_shed_size
+      label: Shed Size
+      hint: Enter the desired footprint, for example 8x10 ft, 10x12 ft, or 12x16 ft
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: material
+      label: Preferred Material
+      hint: Choose the primary building material for your shed
       type: select_one
       options:
-      - Red
-      - Blue
-      - Green
+      - Cedar
+      - Pine
+      - Oak
+      - Pressure-Treated Lumber
+      - Metal
+      required: true
+    - id: 7
+      name: color
+      label: Preferred Color
+      hint: Select the exterior color or stain you prefer
+      type: select_one
+      options:
+      - Natural Wood
+      - Barn Red
+      - Slate Blue
+      - Sage Green
+      - Charcoal Gray
+      - Custom - Describe in Additional Details
       required: false
-    - id: 4
+    - id: 8
       name: style
-      label: What style would you prefer?
-      hint: null
-      type: select_multiple
+      label: Shed Style
+      hint: Choose the overall design style that fits your property
+      type: select_one
       options:
       - Modern
       - Traditional
       - Rustic
-      required: false
-    - id: 5
+      - Barn-Style
+      required: true
+    - id: 9
       name: door_style
-      label: What type of door would you prefer?
-      hint: null
+      label: Door Type
+      hint: Select the door configuration you prefer
       type: select_one
       options:
+      - Single Hinged
+      - Double Hinged
       - Sliding
-      - Hinged
-      - Double
-      required: false
-    - id: 6
+      - Roll-Up
+      required: true
+    - id: 10
       name: roof_style
-      label: What type of roof would you prefer?
-      hint: null
+      label: Roof Style
+      hint: Choose the roof profile for your shed
       type: select_one
       options:
       - Gable
       - Hip
-      - Shed
-      required: false
-    - id: 7
+      - Shed (Single Slope)
+      - Gambrel (Barn)
+      required: true
+    - id: 11
       name: windows
-      label: How many windows?
-      hint: null
+      label: Number of Windows
+      hint: Enter how many windows you want, from 0 to 6
       type: number
       options: []
       required: false
-    - id: 8
+    - id: 12
+      name: foundation_preference
+      label: Foundation Preference
+      hint: Tell us how the shed will be installed
+      type: select_one
+      options:
+      - On-Site Build on Existing Foundation
+      - Gravel Pad Needed
+      - Concrete Slab Needed
+      - Delivery of Pre-Built Shed
+      - Not Sure - Need Advice
+      required: false
+    - id: 13
       name: additional_info
-      label: Additional information
-      hint: null
-      type: note
+      label: Additional Details
+      hint: Share any extra details such as shelving, workbench, electrical needs, or custom requests
+      type: text
       options: []
       required: false

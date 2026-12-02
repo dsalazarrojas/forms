@@ -6,63 +6,63 @@ inputSchema:
     - id: 1
       name: class_name
       label: Class Name
-      hint: null
+      hint: The name of the trial or class you are registering for, e.g. Spring Scentwork Trial.
       type: text
       options: []
       required: false
     - id: 2
       name: trial_date
       label: Trial Date
-      hint: null
+      hint: The date of the trial you are entering, if it is a single-day event.
       type: date
       options: []
       required: false
     - id: 3
       name: trainer_name
       label: Trainer Name
-      hint: null
+      hint: The name of the trainer or trial organizer running this event.
       type: text
       options: []
       required: false
     - id: 4
       name: trial_location
       label: Trial Location
-      hint: null
+      hint: The venue or location where the trial will take place.
       type: text
       options: []
       required: false
     - id: 5
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Your name as the handler registering for this event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: participant_email
       label: Participant Email
-      hint: null
+      hint: Your email address for confirmation and trial updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: participant_phone
       label: Participant Phone
-      hint: null
+      hint: A contact number in case of schedule changes.
       type: text
       options: []
       required: false
     - id: 8
       name: participant_additional_info
       label: Participant Additional Info
-      hint: null
+      hint: Anything we should know about you or your dog before the trial.
       type: text
       options: []
       required: false
     - id: 9
       name: registration_type
       label: Registration Type
-      hint: null
+      hint: Choose whether you are entering a single event trial, a class trial, or a series of trials.
       type: select_one
       options:
       - Event Trial
@@ -72,126 +72,114 @@ inputSchema:
     - id: 10
       name: event_details
       label: Event Details
-      hint: null
+      hint: Any additional details about the event you are registering for.
       type: text
       options: []
       required: false
     - id: 11
       name: trial_duration
       label: Trial Duration
-      hint: null
+      hint: Approximate length of the trial in hours, if known.
       type: number
       options: []
       required: false
     - id: 12
       name: trial_type
       label: Trial Type
-      hint: null
+      hint: Select the scent work elements you are entering. You can select more than one.
       type: select_multiple
       options:
-      - Agility
-      - Jumping Trial
-      - Tracking Trial
-      - Scent Work
+      - Odor Detection
+      - Container Search
+      - Interior Search
+      - Exterior Search
+      - Vehicle Search
+      - Handler Discrimination
       required: true
     - id: 13
       name: trial_start_time
       label: Trial Start Time
-      hint: null
+      hint: The scheduled start time of your trial run.
       type: time
       options: []
       required: false
     - id: 14
       name: trial_end_time
       label: Trial End Time
-      hint: null
+      hint: The expected end time of your trial run.
       type: time
       options: []
       required: false
     - id: 15
       name: trial_start_date
       label: Trial Start Date
-      hint: null
+      hint: The start date of the trial, if the event spans multiple days.
       type: date
       options: []
       required: false
     - id: 16
       name: trial_end_date
       label: Trial End Date
-      hint: null
+      hint: The end date of the trial, if the event spans multiple days.
       type: date
       options: []
       required: false
     - id: 17
-      name: trial_start_time
-      label: Trial Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: trial_end_time
-      label: Trial End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
       name: entry_fee
       label: Entry Fee
-      hint: null
+      hint: The entry fee for this trial, if known.
       type: number
       options: []
       required: false
-    - id: 20
+    - id: 18
       name: entry_fee_paid
       label: Entry Fee Paid
-      hint: null
+      hint: Whether the entry fee has been paid. Select Unpaid if you are paying on the day.
       type: select_one
       options:
       - Paid
       - Unpaid
       required: true
-    - id: 21
+    - id: 19
       name: entry_fee_discount
       label: Entry Fee Discount
-      hint: null
+      hint: Any discount applied to your entry fee.
       type: number
       options: []
       required: false
-    - id: 22
+    - id: 20
       name: entry_fee_discount_code
       label: Entry Fee Discount Code
-      hint: null
+      hint: The discount code you are using, if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 21
+      name: class_level
+      label: Class Level
+      hint: Your dog's competition level for this trial. Select more than one if entering multiple classes.
+      type: select_multiple
+      options:
+      - Novice
+      - Advanced
+      - Excellent
+      - Master
+      - Other
+      required: true
+    - id: 22
+      name: class_level_other
+      label: If Other, Please Specify
+      hint: If you chose Other for the class level, specify the level here.
       type: text
       options: []
       required: false
     - id: 23
-      name: class_level
-      label: Class Level
-      hint: null
-      type: select_multiple
-      options:
-      - Beginner
-      - Intermediate
-      - Advanced
-      - Novice
-      - Expert
-      required: true
-    - id: 24
-      name: class_level_other
-      label: If Other, please specify
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: registration_status
       label: Registration Status
-      hint: null
+      hint: The status of your registration. It starts as Pending and is updated by the event coordinator.
       type: select_one
       options:
       - Pending
       - Approved
       - Denied
-      required: true
+      required: false

@@ -1,73 +1,137 @@
 inputSchema:
   type: object
   properties:
-    title: event-setup-and-teardown-checklist
+    title: Event Setup and Teardown Checklist
     pages:
     - id: 1
-      name: event_planning_tasks
-      label: Event Planning Tasks
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the event this checklist covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vendor_coordinators_checklist
-      label: Vendor Coordinators Checklist
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: venue_name
+      label: Venue Name
+      hint: Name of the venue or location where the event will be held.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: setup_timeline
-      label: Setup Timeline
-      hint: null
+      name: event_date
+      label: Event Date
+      hint: The date the event is scheduled for.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: venue_coordinators_checklist
-      label: Venue Coordinators Checklist
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: setup_start_time
+      label: Setup Start Time
+      hint: When the setup crew can begin arriving at the venue.
+      type: time
+      options: []
       required: false
     - id: 5
-      name: event_executive_checklist
-      label: Event Executive Checklist
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: responsible_coordinator
+      label: Responsible Coordinator
+      hint: Name of the person tracking the setup and teardown progress.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: vendors_checklist
-      label: Vendors Checklist
-      hint: null
-      type: select_multiple
+      name: vendor_coordination_done
+      label: Vendor Coordination Complete
+      hint: Confirm that caterers, rental companies, and audiovisual vendors have confirmed their arrival times.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - In Progress
+      required: true
     - id: 7
-      name: event_executive_checklist
-      label: Event Executive Checklist
-      hint: null
-      type: select_multiple
+      name: layout_and_furniture_done
+      label: Layout and Furniture Set Up
+      hint: Chairs, tables, staging, and people have been arranged according to the floor plan.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - In Progress
+      required: true
     - id: 8
-      name: event_executive_checklist_2
-      label: Event Executive Checklist 2
-      hint: null
-      type: select_multiple
+      name: signage_done
+      label: Signage and Branding In Place
+      hint: Directional signs, banners, and sponsor branding are installed.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - In Progress
+      required: true
+    - id: 9
+      name: tech_check_done
+      label: Audiovisual and Equipment Tested
+      hint: Sound, lighting, microphones, and screens have been checked and work correctly.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In Progress
+      required: true
+    - id: 10
+      name: accessibility_check_done
+      label: Accessibility Checked
+      hint: Confirm ramps, accessible seating, and accessible routes are ready for attendees.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In Progress
+      required: true
+    - id: 11
+      name: safety_briefing_done
+      label: Safety and Emergency Briefing Done
+      hint: The crew has been briefed on the fire exits, first aid, and emergency contacts.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In Progress
+      required: true
+    - id: 12
+      name: teardown_started
+      label: Teardown Started
+      hint: Confirm teardown has begun after the event finishes.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In Progress
+      required: false
+    - id: 13
+      name: equipment_checked_back
+      label: Rented Equipment Returned
+      hint: Confirm that all rented furniture and audiovisual equipment is checked back in.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In Progress
+      required: false
+    - id: 14
+      name: venue_left_clean
+      label: Venue Left Clean
+      hint: Confirm the venue meets the condition expected of your contract.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In Progress
+      required: false
+    - id: 15
+      name: note_issues
+      label: Notes or Open Items
+      hint: Anything still outstanding, e.g. a missing delivery or damaged signage.
+      type: text
+      options: []
       required: false

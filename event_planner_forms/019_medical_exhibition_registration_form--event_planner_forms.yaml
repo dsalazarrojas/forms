@@ -1,72 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: medical_exhibition_registration_form
+    title: Medical Exhibition Registration Form
     pages:
     - id: 1
       name: user_info
       label: User Information
-      hint: null
+      hint: Enter your full name and role, such as attendee, exhibitor, or speaker.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: exhibition_name
-      label: exhibition_name
-      hint: null
+      label: Exhibition Name
+      hint: Enter the name of the medical exhibition you are registering for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_info
-      label: contact_info
-      hint: null
+      label: Contact Information
+      hint: Enter your phone number and email address so the organizers can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: medical_license
-      label: medical_license
-      hint: null
+      label: Professional License Type
+      hint: Enter the type of professional license you hold, such as physician, nurse, or pharmacist.
       type: text
       options: []
       required: false
     - id: 5
       name: medical_fields
-      label: medical_fields
-      hint: null
+      label: Medical Field of Interest
+      hint: Select the medical fields you are interested in for this exhibition. Choose all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Cardiology
+      - Pediatrics
+      - Oncology
+      - General Practice
+      - Other
       required: false
     - id: 6
       name: medical_fields_other
-      label: medical_fields_other
-      hint: null
+      label: Medical Field (Other)
+      hint: If your field is not listed, describe it here.
       type: text
       options: []
       required: false
     - id: 7
       name: medical_license_number
-      label: medical_license_number
-      hint: null
+      label: License Number
+      hint: Enter the license number as it appears on your credential.
       type: text
       options: []
       required: false
     - id: 8
       name: fee_info
-      label: fee_info
-      hint: null
+      label: Registration Fee Required
+      hint: Select Yes if a registration fee applies to you, or No if you are exempt or a complimentary guest.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 9
       name: payment_info
-      label: payment_info
-      hint: null
+      label: Payment Required
+      hint: Select Yes if you will pay the registration fee online, or No if payment is handled separately.
       type: select_one
       options:
       - 'Yes'
@@ -74,94 +77,96 @@ inputSchema:
       required: false
     - id: 10
       name: submit
-      label: submit
-      hint: null
+      label: Submission Notes
+      hint: Add any notes to accompany your registration submission.
       type: text
       options: []
       required: false
     - id: 11
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Payment Method
+      hint: Select how you will pay the registration fee.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Credit Card
+      - Bank Transfer
+      - Invoice
+      - Other
+      required: true
     - id: 12
       name: payment_method_info
-      label: payment_method_info
-      hint: null
+      label: Payment Method Details
+      hint: Enter any details needed to complete payment, such as a billing address or invoice number.
       type: text
       options: []
       required: false
     - id: 13
       name: payment_status
-      label: payment_status
-      hint: null
+      label: Payment Status
+      hint: Enter the current status of your payment, such as pending, paid, or refunded.
       type: text
       options: []
       required: false
     - id: 14
       name: payment_status_info
-      label: payment_status_info
-      hint: null
+      label: Payment Status Details
+      hint: Add any notes about the payment status or issues to resolve.
       type: text
       options: []
       required: false
     - id: 15
       name: user_message
-      label: user_message
-      hint: null
+      label: Message to Organizers
+      hint: Use this space for any questions or requests for the event organizers.
       type: text
       options: []
       required: false
     - id: 16
       name: payment_amount
-      label: payment_amount
-      hint: null
+      label: Registration Amount
+      hint: Enter the registration amount you expect to pay, in numbers.
       type: number
       options: []
       required: false
     - id: 17
       name: payment_currency
-      label: payment_currency
-      hint: null
+      label: Currency
+      hint: Enter the currency for the registration amount, such as USD or EUR.
       type: text
       options: []
       required: false
     - id: 18
-      name: payment_info
-      label: payment_info
-      hint: null
+      name: payment_reference
+      label: Payment Reference
+      hint: Enter a payment reference or confirmation number once payment is made.
       type: text
       options: []
       required: false
     - id: 19
       name: payment_terms
-      label: payment_terms
-      hint: null
+      label: Payment Terms
+      hint: Enter any agreed payment terms, such as due date or installment schedule.
       type: text
       options: []
       required: false
     - id: 20
       name: payment_terms_other
-      label: payment_terms_other
-      hint: null
+      label: Payment Terms (Other)
+      hint: If your payment terms are not standard, describe them here.
       type: text
       options: []
       required: false
     - id: 21
       name: submit_info
-      label: submit_info
-      hint: null
+      label: Submission Confirmation
+      hint: Enter any confirmation details for this registration submission.
       type: text
       options: []
       required: false
     - id: 22
-      name: payment_status
-      label: payment_status
-      hint: null
+      name: registration_status
+      label: Registration Status
+      hint: Select whether this registration is active or inactive.
       type: select_one
       options:
       - Active
@@ -169,22 +174,22 @@ inputSchema:
       required: false
     - id: 23
       name: payment_terms_info
-      label: payment_terms_info
-      hint: null
+      label: Payment Terms Details
+      hint: Add any additional details about the payment terms agreed with the organizers.
       type: text
       options: []
       required: false
     - id: 24
       name: medical_terms
-      label: medical_terms
-      hint: null
+      label: Health and Safety Terms
+      hint: Describe or acknowledge the health and safety terms for this exhibition.
       type: text
       options: []
       required: false
     - id: 25
       name: medical_terms_info
-      label: medical_terms_info
-      hint: null
+      label: Medical Terms Details
+      hint: Add any notes about the medical or health terms you are agreeing to.
       type: text
       options: []
       required: false

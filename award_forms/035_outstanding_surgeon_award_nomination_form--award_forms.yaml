@@ -1,86 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: outstanding_surgeon_award_nomination_form
+    title: Outstanding Surgeon Award Nomination
     pages:
     - id: 1
-      name: surgeon_nomination
-      label: Nomination Form
-      hint: null
+      name: nominator_full_name
+      label: Your Full Name (Nominator)
+      hint: Person submitting this nomination
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: nominator_email
+      label: Your Email
+      hint: We will contact you if we need more information
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date_nomination_made
-      label: Nomination Date
-      hint: null
-      type: date
+      name: nominator_phone
+      label: Your Phone
+      hint: Optional daytime number
+      type: text
       options: []
       required: false
     - id: 4
-      name: surgeon_information
-      label: Surgeon Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: surgeon_name
-      label: Surgeon Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: surgeon_specialty
-      label: Surgeon Specialty
-      hint: null
+      name: nominator_relationship
+      label: Your Relationship to the Nominee
+      hint: For example, colleague, department chair, or surgical resident you supervise
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: award_nomination_reason
-      label: Award Nomination Reason
-      hint: null
+      - Colleague / peer surgeon
+      - Department chair or division chief
+      - Supervising physician
+      - Resident / fellow / trainee
+      - Hospital administrator
+      - Other
+      required: true
+    - id: 5
+      name: nominee_full_name
+      label: Nominee Full Name
+      hint: As it should appear on award materials
       type: text
       options: []
-      required: false
-    - id: 8
-      name: supporting_evidence
-      label: Supporting Evidence
-      hint: null
+      required: true
+    - id: 6
+      name: nominee_specialty
+      label: Nominee Surgical Specialty
+      hint: Select the primary specialty
+      type: select_one
+      options:
+      - General Surgery
+      - Cardiothoracic Surgery
+      - Orthopedic Surgery
+      - Neurosurgery
+      - Vascular Surgery
+      - Plastic and Reconstructive Surgery
+      - Pediatric Surgery
+      - Transplant Surgery
+      - Surgical Oncology
+      - Other
+      required: true
+    - id: 7
+      name: nominee_institution
+      label: Nominee Hospital or Institution
+      hint: Primary practice or academic affiliation
       type: text
+      options: []
+      required: true
+    - id: 8
+      name: nominee_email
+      label: Nominee Contact Email
+      hint: Used only if the selection committee needs to verify details
+      type: email
       options: []
       required: false
     - id: 9
-      name: supporting_evidence_attachment
-      label: Supporting Evidence Attachment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: nomination_date
+      label: Nomination Date
+      hint: Today's date
+      type: date
+      options: []
+      required: true
     - id: 10
-      name: nominee_contact_information
-      label: Nominee Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: award_category
+      label: Award Category
+      hint: Choose the category that best fits this nomination
+      type: select_one
+      options:
+      - Lifetime Achievement
+      - Innovation in Surgical Technique
+      - Outstanding Clinical Outcomes
+      - Surgical Education and Mentorship
+      - Research Contribution
+      - Community Service and Humanitarian Surgery
+      required: true
     - id: 11
-      name: nominee_name
-      label: Name
-      hint: null
+      name: nomination_reason
+      label: Reason for Nomination
+      hint: In 150-400 words, describe why this surgeon merits the award
       type: text
       options: []
+      required: true
+    - id: 12
+      name: supporting_evidence_summary
+      label: Supporting Evidence Summary
+      hint: List key publications, outcomes data, leadership roles, or honors that support the nomination
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: supporting_documents_note
+      label: Supporting Documents
+      hint: Note any attachments you will send separately, such as CV, letters of support, or outcome summaries
+      type: note
+      options: []
       required: false
+    - id: 14
+      name: attest_accuracy
+      label: Attestation
+      hint: Confirm that the information is accurate to your knowledge and that the nominee has not been asked to write their own nomination
+      type: select_one
+      options:
+      - I confirm the information is accurate and the nomination was prepared independently
+      - I need to revise before confirming
+      required: true

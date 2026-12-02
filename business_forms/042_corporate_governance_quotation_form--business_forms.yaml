@@ -1,84 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_governance_quotation_form
+    title: Corporate Governance Advisory Quotation Request
     pages:
     - id: 1
-      name: company_id
-      label: company_id
-      hint: null
-      type: number
+      name: company_name
+      label: Company Legal Name
+      hint: Enter the full registered legal name of the company requesting the quotation.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: service_type
-      label: service_type
-      hint: null
-      type: select_one
-      options:
-      - service type 1
-      - service type 2
+      name: company_registration_number
+      label: Company Registration Number
+      hint: Enter your company registration or incorporation number.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: employee_name
-      label: employee_name
-      hint: null
+      name: governance_service_needed
+      label: Governance Service Needed
+      hint: Select the primary governance service you are requesting a quotation for.
+      type: select_one
+      options:
+      - Board Evaluation and Effectiveness Review
+      - Corporate Governance Framework Design
+      - Risk and Compliance Advisory
+      - ESG and Sustainability Governance
+      - Shareholder Relations and AGM Support
+      - Other
+      required: true
+    - id: 4
+      name: scope_description
+      label: Scope of Work Description
+      hint: Briefly describe what you need — e.g., number of board members, subsidiaries covered, or key issues to address.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: employee_email
-      label: employee_email
-      hint: null
+      required: true
+    - id: 5
+      name: contact_person_name
+      label: Contact Person Name
+      hint: Enter the name of the person we should contact about this quotation.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: contact_person_email
+      label: Contact Person Email
+      hint: Enter the best email address for quotation correspondence.
       type: email
       options: []
-      required: false
-    - id: 5
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: address
-      label: address
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: quote_price
-      label: quote_price
-      hint: null
-      type: number
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Include country code if outside the provider's home country.
+      type: text
       options: []
       required: false
     - id: 8
-      name: quote_terms
-      label: quote_terms
-      hint: null
+      name: company_address
+      label: Company Address
+      hint: Enter the registered office address or primary business address.
       type: text
       options: []
       required: false
     - id: 9
-      name: agreement_terms
-      label: agreement_terms
-      hint: null
-      type: text
-      options: []
+      name: estimated_budget_range
+      label: Estimated Budget Range
+      hint: Select the budget range you have allocated for this engagement to help tailor the quotation.
+      type: select_one
+      options:
+      - Under $5,000
+      - $5,000 - $15,000
+      - $15,000 - $50,000
+      - Over $50,000
+      - Prefer not to disclose yet
       required: false
     - id: 10
-      name: signature
-      label: signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: signature_date
-      label: signature_date
-      hint: null
+      name: desired_start_date
+      label: Desired Start Date
+      hint: When would you like the work to begin? Select an approximate date.
       type: date
       options: []
       required: false
+    - id: 11
+      name: additional_requirements
+      label: Additional Requirements or Questions
+      hint: Add any specific requirements, deadlines, or questions you want addressed in the quotation.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: authorized_signature
+      label: Authorized Signature (Type Full Name)
+      hint: Type your full legal name to confirm this request is authorized.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date you are submitting this request.
+      type: date
+      options: []
+      required: true

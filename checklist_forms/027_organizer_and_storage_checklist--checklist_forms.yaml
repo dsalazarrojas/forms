@@ -12,97 +12,149 @@
 inputSchema:
   type: object
   properties:
-    title: organizer_and_storage_checklist
+    title: Organizer and Storage Checklist
     pages:
     - id: 1
-      name: storage_area
-      label: Storage Area
-      hint: null
+      name: area_being_organized
+      label: Which area are you organizing?
+      hint: "One room or zone per submission keeps records comparable."
       type: select_one
       options:
-      - Area 1
-      - Area 2
-      - Area 3
-      required: false
+      - Bedroom
+      - Closet
+      - Kitchen and pantry
+      - Bathroom
+      - Living room
+      - Home office
+      - Garage
+      - Attic or basement
+      - Entryway
+      - Kids' rooms
+      required: true
     - id: 2
-      name: issue
-      label: Issues
-      hint: null
-      type: select_multiple
-      options:
-      - Issue 1
-      - Issue 2
-      - Issue 3
-      required: false
+      name: session_date
+      label: Date of organizing session
+      hint: "When work on this area started."
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: priority
-      label: Priority
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
+      name: organized_by
+      label: Organized by
+      hint: "Who did the work when several people share the record."
+      type: text
+      options: []
       required: false
     - id: 4
-      name: organizing_priority
-      label: Organizing Priority
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: storage_capacity
-      label: Storage Capacity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: storage_status
-      label: Storage Status
-      hint: null
+      name: starting_state
+      label: How did the area look before you started?
+      hint: "Your honest baseline for this session."
       type: select_one
       options:
-      - Full
-      - Empty
-      - Partially Filled
-      required: false
+      - Out of control
+      - Mixed — some zones work
+      - Mostly organized
+      required: true
+    - id: 5
+      name: main_problems
+      label: Main problems in this area
+      hint: "Tick every issue that applies."
+      type: select_multiple
+      options:
+      - Too many items for the space
+      - No designated spots
+      - Poor use of vertical space
+      - Containers and shelves not labeled
+      - Duplicate items
+      - Expired or broken items
+      - Sentimental backlog
+      required: true
+    - id: 6
+      name: sort_status
+      label: Sort status
+      hint: "Progress on keep, donate, and discard piles."
+      type: select_one
+      options:
+      - Fully sorted
+      - Partly sorted
+      - Not yet sorted
+      required: true
     - id: 7
-      name: storage_location
-      label: Storage Location
-      hint: null
-      type: text
+      name: donation_count
+      label: Bags or boxes to donate
+      hint: "Donation containers leaving the house; enter 0 if none."
+      type: number
       options: []
       required: false
     - id: 8
-      name: storage_security
-      label: Storage Security
-      hint: null
-      type: select_multiple
-      options:
-      - Security 1
-      - Security 2
-      - Security 3
-      required: false
-    - id: 9
-      name: storage_clutter
-      label: Storage Clutter
-      hint: Please describe the cluttered areas.
-      type: text
+      name: discard_count
+      label: Bags of trash or recycling
+      hint: "Bags headed out with regular pickup; enter 0 if none."
+      type: number
       options: []
       required: false
+    - id: 9
+      name: hazardous_found
+      label: Hazardous items found?
+      hint: "Paint, batteries, chemicals, or pressurized cans."
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: storage_issues_description
-      label: Storage Issues Description
-      hint: Please describe the issues found in the storage area.
+      name: hazardous_items_list
+      label: List of hazardous items
+      hint: "List each item so it can go to the right collection point instead of the trash."
       type: text
       options: []
       required: false
     - id: 11
-      name: storage_comments
-      label: Storage Comments
-      hint: Please describe any comments about the storage area.
+      name: storage_supplies_needed
+      label: Storage supplies needed
+      hint: "What would help you finish this area."
+      type: select_multiple
+      options:
+      - Storage bins
+      - Drawer dividers
+      - Labels
+      - Shelf risers
+      - Over-door organizer
+      - Vacuum storage bags
+      - None needed
+      required: false
+    - id: 12
+      name: labeling_status
+      label: Labeling status
+      hint: "Whether anyone can put things back correctly without asking."
+      type: select_one
+      options:
+      - All containers labeled
+      - Partially labeled
+      - Not labeled yet
+      required: false
+    - id: 13
+      name: maintenance_plan
+      label: How will this area stay organized?
+      hint: "The reset routine that keeps the work from unraveling."
+      type: select_one
+      options:
+      - Weekly five-minute reset
+      - Monthly review
+      - Seasonal purge
+      - No plan yet
+      required: true
+    - id: 14
+      name: follow_up_tasks
+      label: Follow-up tasks
+      hint: "Open items such as dropping off donations or buying bins."
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: session_notes
+      label: Session notes
+      hint: "What worked, what stalled, and decisions worth remembering next time."
       type: text
       options: []
       required: false

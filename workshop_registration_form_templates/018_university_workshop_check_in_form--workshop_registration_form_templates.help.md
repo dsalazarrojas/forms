@@ -1,36 +1,30 @@
-# University Workshop Check In Form - Help Guide
+# University Workshop Check-In Form - Help Guide
+
 ## Purpose
-The University Workshop Check In Form is designed to collect essential information from attendees, such as their arrival time, event details, and follow-up status. This form is used for internal organization and management of workshop events.
+
+This form records that a participant has arrived at a university workshop and confirms key details for attendance tracking. It is used by students, staff, and invited guests at check-in, and by workshop organizers to verify registrations, manage capacity, and follow up on accessibility needs. The record covers identity, workshop session, and arrival information.
 
 ## How To Complete This Form
 
-1. Fill out the form completely and accurately.
-2. Ensure you complete all required fields, marked as 'required'.
-3. Enter your arrival time and follow-up information in the correct format (e.g., 10:00 AM).
+1. Enter your identifying details — Full Name, University Email, and Student or Staff ID (or leave ID blank if you are a guest).
+2. Select the Workshop Name, Workshop Date, and Location, then enter your Arrival Time accurately so attendance can be confirmed.
+3. Complete the remaining fields — travel mode, affiliation, accessibility needs, photo consent, and any additional notes — then submit at the check-in desk.
 
 ## Field-by-Field Explanation
 
-* **check_in** (`workshop_check_in_form`, text, optional): Enter your check-in information, if any.
-* **arrival_time** (`arrival_time`, time, optional): Enter your expected arrival time at the workshop location.
-* **event_name** (`event_name`, text, optional): Enter the name of the workshop event you are attending.
-* **arrival_location** (`arrival_location`, text, optional): Enter the address or location where you are arriving at.
-* **arrival_mode** (`arrival_mode`, select_one, optional): Select the mode of transportation used to arrive at the workshop location (e.g., Arrival by Car).
-* **follow_up_time** (`follow_up_time`, time, optional): Enter the follow-up time for the workshop event (if applicable).
-* **follow_up_details** (`follow_up_details`, text, optional): Enter any follow-up details for the workshop event (if applicable).
-* **workshop_location** (`workshop_location`, text, optional): Enter the location of the workshop event.
-* **event_date** (`event_date`, date, optional): Enter the date of the workshop event.
-* **notes** (`notes`, text, optional): Enter any additional comments or notes for the workshop event.
-* **attendee_info** (`attendee_info`, text, optional): Enter information about the attendees or participants (if applicable).
-* **follow_up_status** (`follow_up_status`, select_one, optional): Select the follow-up status for the workshop event (e.g., Active).
-* **follow_up_status_note** (`follow_up_status_note`, text, optional): Enter a note about the follow-up status.
-* **follow_up_follow_up** (`follow_up_follow_up`, date, optional): Enter the follow-up date for the workshop event (if applicable).
-* **follow_up_follow_up_time** (`follow_up_follow_up_time`, time, optional): Enter the follow-up time for the workshop event (if applicable).
-* **follow_up_follow_up_status** (`follow_up_follow_up_status`, select_one, optional): Select the follow-up status for the workshop event (e.g., Active).
-* **follow_up_follow_up_note** (`follow_up_follow_up_note`, text, optional): Enter a note about the follow-up status.
-* **notes_2** (`notes_2`, text, optional): Enter any additional comments or notes for the workshop event.
-* **event_id** (`event_id`, text, optional): Enter the event ID for the workshop event.
-* **event_type** (`event_type`, text, optional): Enter the type of workshop event.
-* **event_name** (`event_name`, text, optional): Enter the name of the workshop event.
-* **event_date** (`event_date`, date, optional): Enter the date of the workshop event.
-* **start_time** (`start_time`, time, optional): Enter the start time of the workshop event.
-* **end_time** (`end_time`, time, optional): Enter the end time of the workshop event.
+* **Full Name** (`full_name`, text, required): Your name as shown on your university ID or registration confirmation.
+* **University Email Address** (`email_address`, email, required): Your university email for registration matching and follow-up materials.
+* **Student or Staff ID** (`student_or_staff_id`, text, optional): ID number from your campus card. Guests without an ID may leave this blank.
+* **Workshop Name** (`workshop_name`, select_one, required): Choose Academic Writing Lab, Career Skills Workshop, Research Methods Seminar, Wellness and Study Strategies, or Other.
+* **Workshop Date** (`workshop_date`, date, required): Date printed on your confirmation or schedule.
+* **Workshop Location** (`workshop_location`, text, required): Building and room (e.g., "Library 201" or "Student Center A").
+* **Arrival Time** (`arrival_time`, time, required): Your actual arrival time at the registration desk.
+* **How Did You Travel to Campus Today?** (`arrival_mode`, select_one, optional): Walked, Biked, Drove, Public Transit, or Rideshare/Carpool — helps with sustainability tracking.
+* **Affiliation** (`affiliation`, select_one, required): Undergraduate Student, Graduate Student, Faculty or Staff, or Community Guest.
+* **Accessibility or Support Needs** (`accessibility_needs`, text, optional): Seating, captioning, materials, or other support needed today. Leave blank if none.
+* **Photo and Recording Consent** (`photo_consent`, select_one, required): Yes, No, or Ask Me First — controls whether you may appear in workshop photos or recordings.
+* **Additional Notes** (`additional_notes`, text, optional): Late arrival reason, dietary note, or other context for organizers.
+
+## Before Publishing
+
+Update the workshop name list to match the actual sessions being offered this term and remove any you are not running. Confirm that email and ID collection complies with your university's data-privacy policy, and limit access to check-in staff only. If you collect travel-mode data, explain why (e.g., sustainability reporting) and keep it optional. Keep photo-consent wording aligned with your institution's media release policy, and set a retention period for attendance records that matches academic reporting requirements — typically end-of-term plus one audit cycle.

@@ -4,102 +4,103 @@ inputSchema:
     title: Eco Friendly Customer Sustainability Inquiry
     pages:
     - id: 1
-      name: customer_sustainability_interest
-      label: Customer Sustainability Interest
-      hint: null
+      name: interest_in_sustainability
+      label: Are You Interested in Environmental Sustainability?
+      hint: Select whether environmental sustainability matters to you.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 2
+      name: sustainability_topics
+      label: Which Sustainability Topics Matter to You?
+      hint: Select all the topics you care about.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: sustainability_priority
-      label: Sustainability Priority
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Environmental
+      - Social
+      - Economic
+      - Recycling and Waste
+      - Energy Efficiency
+      - Other
       required: false
     - id: 3
+      name: sustainability_priority
+      label: How Important Is Sustainability to You?
+      hint: Select how much of a priority sustainability is for you.
+      type: select_one
+      options:
+      - High
+      - Medium
+      - Low
+      - Not sure
+      required: false
+    - id: 4
       name: program_interest
-      label: Program Interest
-      hint: null
+      label: Are You Interested in Our Sustainability Programs?
+      hint: Select whether you would like to hear about our sustainability programs.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 4
-      name: customer_sustainability_feedback
-      label: Customer Sustainability Feedback
-      hint: null
+    - id: 5
+      name: sustainability_feedback
+      label: Sustainability Feedback
+      hint: Share any feedback you have about our sustainability initiatives.
       type: text
       options: []
       required: false
-    - id: 5
-      name: easy_follow_up
-      label: Easy Follow-up
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 6
       name: brands_programs_partners
-      label: Brands, Programs, Partners
-      hint: null
+      label: Are You Interested in Our Brands, Programs, or Partners?
+      hint: Select whether you would like to learn about related brands, programs, or partners.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 7
-      name: ongoing_data_collection
-      label: Ongoing Data Collection
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: service_teams
-      label: Service Teams
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: customer_sustainability_inquiry
-      label: Customer Sustainability Inquiry
-      hint: null
+      name: ongoing_updates
+      label: Would You Like Ongoing Updates?
+      hint: Select whether you would like to receive updates on an ongoing basis.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
+    - id: 8
+      name: service_team_interest
+      label: Are You Currently Working With Any of Our Service Teams?
+      hint: Select whether you already work with one of our service teams.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 9
+      name: follow_up_contact
+      label: How Would You Like to Be Contacted for Follow-Up?
+      hint: Select the ways you are comfortable being contacted.
+      type: select_multiple
+      options:
+      - Email
+      - Phone
+      - In-person
+      - No follow-up
+      required: false
     - id: 10
-      name: customer_sustainability_inquiry
-      label: Customer Sustainability Inquiry
-      hint: null
-      type: note
+      name: contact_email
+      label: Contact Email
+      hint: Enter your email address if you would like to be contacted for follow-up.
+      type: email
       options: []
       required: false
     - id: 11
-      name: customer_sustainability_inquiry
-      label: Customer Sustainability Inquiry
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: customer_sustainability_inquiry
-      label: Customer Sustainability Inquiry
-      hint: null
-      type: number
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for any other comments or questions.
+      type: note
       options: []
       required: false

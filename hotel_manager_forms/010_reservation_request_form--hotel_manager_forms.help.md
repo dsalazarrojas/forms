@@ -1,38 +1,34 @@
-# reservation_request_form - Help Guide
+# Hotel Reservation Request Form - Help Guide
+
 ## Purpose
-This form is used to collect customer contact information, reservation details, and specific requests for reservations.
+This form lets guests request a room reservation at the hotel. It is filled out by the person booking the stay and collects contact details, room preference, dates, and any special needs. Front desk and reservation staff use the submitted information to check availability and confirm the booking by email or phone.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this form, follow the steps below:
 
-1. Fill in your **Customer Contact** information, which includes your name and any additional contact details you'd like to share with the hotel staff.
-2. Provide your **Reservation** details, such as the type of accommodation you're interested in.
-3. If you have any **Requests** or special requirements for your stay, please specify them in the **Message** field.
-4. Select your preferred **Date** and **Time** for your reservation.
-5. Choose the **Assigned To** field to specify which hotel staff member will be handling your request.
-6. Review your submission and make sure everything is accurate before submitting.
+1. Enter the guest's full name and an email address so we can send the confirmation.
+2. Add a phone number if you would like us to be able to call you about the booking.
+3. Select the room type you prefer and enter the number of guests staying.
+4. Choose your check-in and check-out dates, plus an estimated arrival time if you know it.
+5. Describe any special requests, such as accessibility needs or extra bedding.
+6. Add any final notes and submit the form.
 
 ## Field-by-Field Explanation
-* **Customer Contact**: Enter your name and contact information to help the hotel staff get in touch with you.
-* **Reservation**: Specify the type of accommodation or room you're interested in.
-* **Request**: If you have any special requests or requirements for your stay, please describe them here.
-* **Preferred Date**: Choose a date that works best for you. Please use the format **mm-dd-yyyy**.
-* **Preferred Time**: Select a preferred time for your reservation.
-* **Special Requests**: Add any additional comments or requests you might have.
-* **Note**: Enter any further details or comments you'd like to add.
-* **Confirm**: Double-check your submission for accuracy.
-* **Customer ID**: If you're a repeat customer, enter your customer ID to help the hotel recognize you.
-* **User**: Select the person making the request from the available options.
-* **Form ID**: You can leave this field blank.
-* **Created By**: You can leave this field blank.
-* **Created At**: This field displays when the form was created.
-* **Updated By**: This field displays when the form was last updated.
-* **Updated At**: This field displays when the form was last updated.
-* **Assigned To**: Select which staff member you'd like to handle your request.
-* **Assigned User**: Enter the name of the staff member assigned to your request.
-* **Assigned At**: This field displays when the form was assigned to a staff member.
-* **Submitted At**: This field displays when you submitted the form.
-* **Submitted By**: Enter your name or username.
-* **Submitted User**: This field displays the name of the person who submitted the form.
-* **Status**: Choose the current status of your request from the available options (Draft, Published, Archived).
-* **Notes**: Add any additional comments or notes about your request.
+
+* **Full Name** (`full_name`, `text`, required: true): Enter the name of the guest making the reservation.
+* **Email Address** (`email_address`, `email`, required: true): Enter the email address where we can send the reservation confirmation.
+* **Phone Number** (`phone_number`, `text`, required: false): Enter a phone number in case we need to reach you about your stay.
+* **Room Type** (`room_type`, `select_one`, required: true): Select the type of room you would like to reserve.
+	+ Options: Single Room, Double Room, Twin Room, Suite, Deluxe Room, Family Room
+* **Number of Guests** (`number_of_guests`, `number`, required: true): Enter how many adults and children will stay in the room.
+* **Check-In Date** (`check_in_date`, `date`, required: true): Select the date you plan to arrive.
+* **Check-Out Date** (`check_out_date`, `date`, required: true): Select the date you plan to depart.
+* **Preferred Arrival Time** (`arrival_time`, `time`, required: false): Select an estimated arrival time so we can have the room ready.
+* **Special Requests** (`special_requests`, `text`, required: false): Tell us about accessibility needs, bedding preferences, or any other special requests.
+* **Additional Notes** (`additional_notes`, `text`, required: false): Add anything else we should know about your stay.
+
+## Before Publishing
+Before publishing this form, confirm which room types are actually available so the options match your current inventory, and remove any that do not apply. This form captures a reservation *request*, not a confirmed booking, so make sure staff reply with availability and a price before any payment is taken. Include a note on the page stating that the hotel will confirm by email or phone. Check that your check-in/check-out date policy and cancellation terms are visible to guests elsewhere on the site, since they are not collected on this form. Review how submissions are stored and follow your local data protection rules for collecting guest contact details.
+
+## Tips
+Check that your check-out date is later than your check-in date before submitting. The more detail you provide in the special requests field, the better we can prepare your room.

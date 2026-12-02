@@ -12,74 +12,115 @@
 inputSchema:
   type: object
   properties:
-    title: Risk And Opportunity Assessment
+    title: Risk And Opportunity Assessment Form
     pages:
     - id: 1
-      name: risk_and_opportunity_assessment
-      label: Risk And Opportunity Assessment
-      hint: null
+      name: assessment_title
+      label: Assessment Title
+      hint: Give this assessment a short, descriptive name, for example "Q3 supply chain risk".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
       label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
+      hint: Select the area this risk or opportunity belongs to.
+      type: select_one
+      options:
+      - Operations
+      - Finance
+      - Compliance
+      - Information Technology
+      - Human Resources
+      - Supply Chain
+      - Safety
+      - Strategic
+      - Other
+      required: true
     - id: 3
       name: description
       label: Description
-      hint: null
+      hint: Describe the risk or opportunity in enough detail that someone unfamiliar with it understands it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
+      name: risk_or_opportunity
+      label: Is This a Risk or an Opportunity?
+      hint: Choose which one you are assessing.
+      type: select_one
+      options:
+      - Risk
+      - Opportunity
+      required: true
+    - id: 5
       name: impact
       label: Impact
-      hint: null
+      hint: Rate the potential effect if the event occurs, from Low to High.
       type: select_one
       options:
-      - High
-      - Moderate
       - Low
-      required: false
-    - id: 5
+      - Moderate
+      - High
+      - Critical
+      required: true
+    - id: 6
       name: likelihood
       label: Likelihood
-      hint: null
+      hint: Rate how likely the event is to occur, from Low to High.
       type: select_one
       options:
-      - High
-      - Moderate
       - Low
-      required: false
-    - id: 6
-      name: actions
-      label: Actions
-      hint: null
+      - Moderate
+      - High
+      - Certain
+      required: true
+    - id: 7
+      name: mitigation_actions
+      label: Mitigation or Action Plan
+      hint: For a risk, list how it will be reduced or avoided. For an opportunity, list how it will be pursued.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 8
       name: owner
       label: Owner
-      hint: null
+      hint: The person responsible for carrying out the action plan.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: risk_comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 9
-      name: opportunity_comments
-      label: Comments
-      hint: null
+      name: target_date
+      label: Target Date
+      hint: When the actions should be completed.
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: risk_comments
+      label: Risk Comments
+      hint: Optional. Additional context about the risk assessment.
       type: note
       options: []
       required: false
+    - id: 11
+      name: opportunity_comments
+      label: Opportunity Comments
+      hint: Optional. Additional context about the opportunity assessment.
+      type: note
+      options: []
+      required: false
+    - id: 12
+      name: assessed_by
+      label: Assessed By
+      hint: The name of the person completing this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: assessment_date
+      label: Assessment Date
+      hint: The date this assessment was completed.
+      type: date
+      options: []
+      required: true

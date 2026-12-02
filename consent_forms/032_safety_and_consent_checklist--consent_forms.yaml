@@ -1,123 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: Safety And Consent Checklist
+    title: Safety and Consent Checklist
     pages:
     - id: 1
-      name: first_page
-      label: safety_checklist
-      hint: null
-      type: time
+      name: introduction
+      label: Complete this checklist to confirm you have read the safety rules for the activity and understand the participation terms before we begin. The information you provide is kept confidential and used only to run the activity safely.
+      hint: Please fill this in before the start of the activity. You will not be able to take part until the required boxes are completed.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 2
-      name: first_page
-      label: consent_statement
-      hint: null
+      name: participant_name
+      label: Full name
+      hint: Your legal name, as it appears on an ID.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: date_of_birth
+      label: Date of birth
+      hint: Used to confirm you meet the age requirement for this activity.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: email
+      label: Email address
+      hint: Where we send your confirmed participation details and any schedule updates.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone_number
+      label: Phone number
+      hint: Optional. Used only if we need to reach you on the day of the activity.
       type: text
       options: []
       required: false
-    - id: 3
-      name: first_page
-      label: acknowledgment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: first_page
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: first_page
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 6
-      name: first_page
-      label: email
-      hint: Please enter email
-      type: email
+      name: emergency_contact_name
+      label: Emergency contact name
+      hint: Optional. The person we should call if something happens during the activity.
+      type: text
       options: []
       required: false
     - id: 7
-      name: first_page
-      label: phone
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency contact phone
+      hint: Optional. A phone number for the emergency contact named above.
       type: text
       options: []
       required: false
     - id: 8
-      name: first_page
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: safety_rules_acknowledged
+      label: I have read and understand the safety rules for this activity.
+      hint: The safety rules are provided in the briefing document or on the registration page. Select Yes only if you have read them.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: first_page
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: health_self_declaration
+      label: Do you have any health condition that could make participation unsafe, or has a doctor advised against this activity?
+      hint: This is a self-declaration, not a medical assessment. If you answer Yes, an organizer will contact you before you take part.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: first_page
-      label: city
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_to_participate
+      label: I consent to participate and accept the risks described in the safety briefing.
+      hint: Select Yes to confirm you accept the participation terms and the risks explained to you.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: first_page
-      label: state
-      hint: null
-      type: text
-      options: []
+      name: photo_release
+      label: May we take photos or video during the activity for promotional purposes?
+      hint: Optional. Saying No does not affect your participation.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
-      name: first_page
-      label: zip
-      hint: null
+      name: signature_name
+      label: Type your full name as your signature
+      hint: Typing your name here confirms that the answers above are your own.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: first_page
-      label: country
-      hint: null
-      type: text
+      name: date_signed
+      label: Date
+      hint: Select today's date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 14
-      name: second_page
-      label: declaration_of_consent
-      hint: null
-      type: select_multiple
-      options:
-      - I acknowledge
-      - I decline
-      - Maybe
-      required: false
-    - id: 15
-      name: second_page
-      label: consent
-      hint: null
-      type: select_multiple
-      options:
-      - Agree
-      - Decline
-      - Undecided
-      required: false
-    - id: 16
-      name: second_page
-      label: comments
-      hint: null
+      name: comments
+      label: Questions or concerns
+      hint: Optional. Use this space for anything the organizer should know before the activity.
       type: text
       options: []
       required: false

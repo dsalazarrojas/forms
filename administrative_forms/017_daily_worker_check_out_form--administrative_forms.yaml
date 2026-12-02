@@ -1,56 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: daily_worker_check_out_form
+    title: Daily Worker Check-Out Form
     pages:
     - id: 1
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
+      name: worker_name
+      label: Worker Name
+      hint: Enter the full name of the worker checking out.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Administrative Forms
-      - Other
+      name: worker_role
+      label: Role or Job Title
+      hint: Enter the worker's role or assignment for today.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: output_file
-      label: output_file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: date
-      label: date
-      hint: null
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select the date of this check-out.
       type: date
+      options: []
+      required: true
+    - id: 4
+      name: check_out_time
+      label: Check-Out Time
+      hint: Enter the time the worker is checking out.
+      type: time
+      options: []
+      required: true
+    - id: 5
+      name: tasks_completed
+      label: Tasks Completed Today
+      hint: Briefly list the main tasks or assignments completed during the shift.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: tools_returned
+      label: Tools or Equipment Returned
+      hint: List any tools or equipment returned at check-out, or write None if nothing was checked out.
+      type: text
       options: []
       required: false
     - id: 7
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Enter the name of the supervisor verifying this check-out.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: notes
+      label: Additional Notes
+      hint: Add any handover notes, incidents, or items needing follow-up.
+      type: text
       options: []
       required: false

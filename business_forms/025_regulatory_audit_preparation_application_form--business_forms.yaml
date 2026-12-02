@@ -1,103 +1,94 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: regulatory_audit_preparation_application_form
+    title: Regulatory Audit Preparation Application
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: regulatory_audit_scope
-      label: Regulatory Audit Scope
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter the full name of the person submitting this application
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: applicant_email
+      label: Applicant Email
+      hint: Enter the email where preparation updates will be sent
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: regulatory_audit_readiness
-      label: Regulatory Audit Readiness
-      hint: null
+      name: audit_scope
+      label: Audit Scope Description
+      hint: Briefly describe the scope and subject of the upcoming regulatory audit
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: audit_readiness
+      label: Current Readiness Level
+      hint: Select the level that best describes your current preparation
       type: select_one
       options:
-      - Scope Identified
-      - Scope Not Identified
+      - Fully Prepared
+      - Partially Prepared
+      - Gap Assessment Needed
+      - Not Yet Started
       required: false
-    - id: 4
+    - id: 5
       name: expected_audit_date
       label: Expected Audit Date
-      hint: null
+      hint: Select the expected or scheduled date of the regulatory audit
       type: date
       options: []
       required: false
-    - id: 5
-      name: regulatory_audit_type
-      label: Regulatory Audit Type
-      hint: null
+    - id: 6
+      name: audit_type
+      label: Audit Type
+      hint: Select the type of regulatory audit
       type: select_one
       options:
-      - Internal
-      - External
-      - Third Party
-      required: false
-    - id: 6
-      name: audit_sponsor
-      label: Audit Sponsor
-      hint: null
-      type: select_multiple
-      options:
-      - Compliance Department
-      - Regulatory Committee
-      - Audit Committee
+      - Internal Audit
+      - External Regulatory Audit
+      - Third-Party Certification Audit
       required: false
     - id: 7
-      name: regulatory_audit_frequency
-      label: Regulatory Audit Frequency
-      hint: null
+      name: audit_sponsor
+      label: Audit Sponsor
+      hint: Select the department or body sponsoring this audit
+      type: select_one
+      options:
+      - Compliance Department
+      - Regulatory Affairs
+      - Audit Committee
+      - External Regulator
+      required: false
+    - id: 8
+      name: audit_frequency
+      label: Audit Frequency
+      hint: Select how often this audit occurs
       type: select_one
       options:
       - Annually
-      - Bi-Annually
+      - Semi-Annually
       - Quarterly
-      required: false
-    - id: 8
-      name: regulatory_audit_status
-      label: Regulatory Audit Status
-      hint: null
-      type: select_multiple
-      options:
-      - Scheduled
-      - Completed
-      - Delayed
+      - One-Time
       required: false
     - id: 9
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: assigned_compliance_officer
-      label: Assigned Compliance Officer
-      hint: null
+      name: support_requested
+      label: Support Requested
+      hint: Select the type of preparation support you are requesting
       type: select_multiple
       options:
-      - Compliance Officer
-      - Audit Officer
-      - Regulatory Officer
+      - Documentation Review
+      - Mock Audit
+      - Staff Training
+      - Corrective Action Planning
+      required: false
+    - id: 10
+      name: additional_details
+      label: Additional Details
+      hint: Provide any other information relevant to preparation planning
+      type: text
+      options: []
       required: false

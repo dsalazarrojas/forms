@@ -1,44 +1,33 @@
-# educational_program_recommendation_form - Help Guide
+# Educational Program Recommendation Form - Help Guide
+
 ## Purpose
-This form is used to express opinions or feedback about educational programs.
+
+This form lets students, families, faculty, and community members recommend a new educational program or suggest changes to an existing one for review by the curriculum committee. It turns scattered hallway suggestions into a documented proposal the committee can evaluate fairly. It collects who you are, which program you are recommending, what level and category it belongs to, why it is needed, and what resources it would require.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your name in the `name` field.
-2. Enter your email address in the `email` field.
-3. Select the name of the educational program you are recommending in the `program_name` field.
-4. Choose the level of the course (High, Low, etc.) in the `course_level` field.
-5. If the course level is not listed, please enter the course level in the `course_level_other` field.
-6. If you are a faculty member, check the corresponding box in the `faculty_member` field.
-7. If you are not a faculty member, please enter your reason for not being a faculty member in the `faculty_member_other` field.
-8. Choose whether the department is included in the program in the `department` field.
-9. If the department is not listed, please enter the department in the `department_other` field.
-10. Enter the length of the program in the `program_length` field.
-11. If the program length is not listed, please enter the program length in the `program_length_other` field.
-12. Choose whether the program type is included in the program in the `program_type` field.
-13. If the program type is not listed, please enter the program type in the `program_type_other` field.
-14. Choose whether you recommend this program or not in the `recommendation` field.
-15. If you have any other recommendation, please enter it in the `recommendation_other` field.
-16. Enter any additional comments about the program in the `comments` field.
+1. Fill in your name, email, and role so the committee can follow up with questions.
+2. Name the program and choose whether you are recommending it be added, kept, or changed.
+3. Select the level and category that best fit the program; pick Other if none match.
+4. Use the rationale field to explain the need: who benefits and why existing offerings do not meet it.
+5. Complete the resource fields as best you can. Estimates are fine; the committee verifies feasibility.
 
 ## Field-by-Field Explanation
 
-* **Name (name)**: Enter your name.
-* **Email (email)**: Enter your email address.
-* **Program Name (program_name)**: Enter the name of the educational program you are recommending.
-* **Course Level (course_level)**: Choose the level of the course (High, Low, etc.).
-*   If you do not see your course level listed, enter it in the `course_level_other` field.
-* **Faculty Member (faculty_member)**: Check if you are a faculty member.
-*   If you are not a faculty member, enter your reason for not being a faculty member in the `faculty_member_other` field.
-* **Department (department)**: Check if the department is included in the program.
-*   If the department is not listed, enter it in the `department_other` field.
-* **Program Length (program_length)**: Enter the length of the program.
-*   If the program length is not listed, enter it in the `program_length_other` field.
-* **Program Type (program_type)**: Check if the program type is included in the program.
-*   If the program type is not listed, enter it in the `program_type_other` field.
-*   * **Recommend this Program (recommendation)**: Check if you recommend this program.
-*   If you have any other recommendation, enter it in the `recommendation_other` field.
-*   * **Additional Comments (comments)**: Enter any additional comments about the program.
+* **Your Full Name** (text, required): So the committee can contact you about your proposal.
+* **Email Address** (email, required): Where the review outcome is sent.
+* **Your Role** (select one, required): Puts the recommendation in context of your experience with the school.
+* **Program Name** (text, required): The specific program you are recommending or discussing.
+* **Recommendation Type** (select one, required): Add, keep and improve, or change an existing program.
+* **Program Level** (select one, required): The grade or study level the program serves.
+* **Program Category** (select one, required): The subject area the program belongs to.
+* **Why This Program Is Needed** (text, required): The heart of the proposal: the gap it fills and who benefits.
+* **Intended Participants** (text, optional): Who the program is designed for.
+* **Estimated Program Length** (select one, optional): A rough duration helps initial planning.
+* **Similar Programs Elsewhere** (text, optional): Examples at other schools strengthen the case.
+* **Resources You Expect It Needs** (select all that apply, optional): Staffing, equipment, partnerships, funding, or none beyond current resources.
+* **Additional Comments** (text, optional): Anything else the committee should consider.
 
-Note: The fields labeled "other" are for users to enter their own information if the standard options do not apply to them.
+## Before Publishing
+
+State on the form itself who reviews submissions and when recommenders can expect a response, since proposals without a visible decision path erode trust quickly. Make clear that submitting a recommendation does not commit the school to any action; adoption decisions rest with the committee and its budget process. If recommenders may have a financial interest in a proposed program, such as a vendor relationship, ask them to disclose it in the comments field. Check proposed categories against your institution's actual structure before launch, keep submissions accessible only to the review committee, and agree on how long unsuccessful proposals are retained.

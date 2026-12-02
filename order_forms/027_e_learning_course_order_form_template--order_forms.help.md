@@ -1,49 +1,31 @@
-# e-learning-course-order-form-template - Help Guide
+# E-Learning Course Order Form - Help Guide
+
 ## Purpose
-The e-learning-course-order-form-template is a form used to order e-learning courses. It is designed to collect customer information and details about the order.
+This form lets a customer purchase one or more seats in an online course and record everything needed to fulfill and invoice the order. Students use it to give their contact details, pick a course and quantity, and choose a payment method, while the course provider uses the submission to grant access, send a receipt, and keep an order record. The order date, promo code, and signature fields capture the full context of the sale.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your name and email address in the "User Information" section.
-2. Select the "Course Title" and enter the quantity of the course you wish to order.
-3. Choose the "Payment Method" and enter any additional "Notes" or "Comments" if needed.
-4. Enter the "Date" and "Time" of the order.
-5. Review and confirm the "Order Summary" to ensure accuracy.
-6. Sign the "E-Signature" section to confirm your order.
+
+1. Enter your name, email, and billing details so the course access and receipt can be delivered correctly.
+2. Write the course title, set the quantity, and choose your payment method.
+3. Confirm the price, apply a promo code if you have one, and sign your name to accept the terms before submitting.
 
 ## Field-by-Field Explanation
-* **User Information** (`id: 11`, `name: user_name`, `type: text`, required: false):
-	+ Enter your name as it appears on your identification.
-* **Email** (`id: 12`, `name: user_email`, `type: email`, required: false):
-	+ Enter a valid email address.
-* **Phone** (`id: 13`, `name: user_phone`, `type: text`, required: false):
-	+ Enter your phone number.
-* **Course Title** (`id: 14`, `name: course_title`, `type: text`, required: false):
-	+ Select the title of the course you wish to order.
-* **Price** (`id: 15`, `name: course_price`, `type: number`, required: false):
-	+ Enter the price you are willing to pay for the course.
-* **Quantity** (`id: 16`, `name: course_quantity`, `type: number`, required: false):
-	+ Enter the number of courses you wish to order.
-* **Payment Method** (`id: 17`, `name: payment_method`, `type: select_one`, required: false):
-	+ Select the method of payment you wish to use (e.g., Option 1, Option 2).
-* **Date** (`id: 18`, `name: order_date`, `type: date`, required: false):
-	+ Enter the date of the order.
-* **Time** (`id: 19`, `name: order_time`, `type: time`, required: false):
-	+ Enter the time of the order.
-* **Notes** (`id: 20`, `name: order_notes`, `type: note`, required: false):
-	+ Enter any additional notes or comments about the order.
-* **Payment Notes** (`id: 21`, `name: payment_notes`, `type: note`, required: false):
-	+ Enter any additional payment-related notes or comments.
-* **Comments** (`id: 22`, `name: user_comments`, `type: text`, required: false):
-	+ Enter any additional comments about the order.
-* **Address** (`id: 23`, `name: user_address`, `type: text`, required: false):
-	+ Enter your address (if necessary).
-* **Status** (`id: 24`, `name: course_status`, `type: select_multiple`, required: false):
-	+ Select the status of the course (e.g., Option 1, Option 2, Option 3).
-* **E-Signature** (`id: 25`, `name: e_signature`, `type: text`, required: false):
-	+ Sign your order by entering your electronic signature.
 
-## Tips
-* Make sure to enter accurate and complete information to ensure a smooth and successful order process.
-* Review the "Order Summary" before submitting the form to ensure accuracy.
-* If you have any questions or concerns about the order, contact us for assistance.
+* **Full Name**: The person placing the order. Required.
+* **Email Address**: Where we send course access and your receipt. Required.
+* **Phone Number**: Only used to reach you about the order. Optional.
+* **Billing Address**: Street address, city, state, and ZIP code for the invoice. Optional.
+* **Course Title**: The name of the e-learning course you want. Required.
+* **Course Level**: Beginner, intermediate, or advanced — match the course selected. Optional.
+* **Price**: Total price per course, including taxes. Optional if the price is set by the catalog.
+* **Quantity**: Number of course seats you are buying. Required.
+* **Payment Method**: How you will pay — card, PayPal, bank transfer, or other. Required.
+* **Promo Code**: A discount code if you have one. Optional.
+* **Order Date**: Today's date. Required.
+* **Order Notes**: Anything the provider should know about the order. Optional.
+* **Agree to Terms and Pricing**: Confirms you accept the pricing and refund policy. Required.
+* **E-Signature**: Typed full name confirming the order. Required.
+
+## Before publishing
+
+This form collects contact and order details, not full payment card numbers, so keep it as an order intake step and complete the actual payment on a secure payment provider page. Do not ask customers to type card numbers into this form. Before going live, update the refund, access, and privacy language that matches your real policy, and confirm that you deliver course access automatically once payment clears. This template does not create a binding contract by itself; if your courses are for corporate clients, have your terms reviewed by legal counsel.

@@ -1,171 +1,148 @@
 inputSchema:
   type: object
   properties:
-    title: entrepreneurial_networking_event_registration_form
+    title: Entrepreneur Networking Night Registration Form
     pages:
     - id: 1
-      name: about_yourself
-      label: About Your Yourself
-      hint: null
+      name: about_the_event
+      label: About This Event
+      hint: An evening of founder stories, warm introductions, and open mingling for entrepreneurs, investors, and the people who back them. Doors open an hour before the story spotlights begin - exact times are on your confirmation email. Fields marked Required must be completed before you submit.
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: first_name
+      label: First Name
+      hint: The first name that should appear on your badge.
       type: text
       options: []
       required: true
-    - id: 2
-      name: are_you_a_member_of_the_entrepreneurial_network
-      label: Are you a member of the Entrepreneurial Network?
-      hint: null
-      type: select_one
-      options:
-      - I am a member
-      - I am not a member
-      required: true
     - id: 3
-      name: have_you_attended_an_entrepreneurial_network_event_before
-      label: Have you attended an Entrepreneurial Network event before?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: last_name
+      label: Last Name
+      hint: Your family name so check-in can find you quickly.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: what_do_you_want_to_gain_from_the_event
-      label: What do you want to gain from the event?
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: We send your ticket, the attendee list, and any venue changes here.
+      type: email
       options: []
       required: true
     - id: 5
-      name: are_you_willing_to_share_your_story
-      label: Are you willing to share your story?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
+      name: phone
+      label: Phone Number (optional)
+      hint: Only used on event day if plans change last minute.
+      type: text
+      options: []
+      required: false
     - id: 6
-      name: what_is_your_role
-      label: What is your role?
-      hint: null
-      type: select_multiple
-      options:
-      - CEO/Founder
-      - Investor/Advisor
-      - Other
-      required: true
+      name: company_name
+      label: Company or Venture Name (optional)
+      hint: Write "in development" if you are pre-launch, or leave blank if attending purely to listen and connect.
+      type: text
+      options: []
+      required: false
     - id: 7
-      name: how_did_you_hear_about_the_event
-      label: How did you hear about the event?
-      hint: null
+      name: attendee_role
+      label: Which Best Describes You?
+      hint: Choose all that apply - hosts use this to balance introductions across the room.
       type: select_multiple
       options:
-      - Social Media
-      - Friend/Colleague
-      - Online Search
+      - Founder or CEO
+      - Co-founder
+      - Investor
+      - Advisor or mentor
+      - Service provider (legal, finance, design, marketing)
+      - Aspiring entrepreneur exploring ideas
       required: true
     - id: 8
-      name: what_is_your_company_name
-      label: What is your company name?
-      hint: null
-      type: text
-      options: []
+      name: member_status
+      label: Network Membership
+      hint: Members get priority seating for the story spotlights.
+      type: select_one
+      options:
+      - I am a network member
+      - Not yet a member
       required: true
     - id: 9
-      name: what_is_your_title_at_your_company
-      label: What is your title at your company?
-      hint: null
+      name: previous_attendance
+      label: Have You Attended One of Our Events Before?
+      hint: First-timers are paired with a greeter at the door.
+      type: select_one
+      options:
+      - Yes, I have attended before
+      - No, this is my first event
+      required: false
+    - id: 10
+      name: goals
+      label: What Do You Want From the Night?
+      hint: Be direct - co-founders, first customers, investor conversations, hiring, or honest feedback on an idea.
       type: text
       options: []
       required: true
-    - id: 10
-      name: are_you_willing_to_provide_your_contact_info
-      label: Are you willing to provide your contact information?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
     - id: 11
-      name: consent_to_use_your_story_in_promotional_materials
-      label: Consent to use your story in promotional materials?
-      hint: null
+      name: willing_to_share_story
+      label: Story Spotlight Interest
+      hint: Spotlights are two minutes on stage between rounds of mingling - totally optional.
       type: select_one
       options:
-      - I agree
-      - I do not agree
+      - Yes, put me down for a two-minute spotlight
+      - Maybe - ask me at the event
+      - No thanks, just mingling
       required: true
     - id: 12
-      name: consent_to_publish_your_story_on_social_media
-      label: Consent to publish your story on social media?
-      hint: null
+      name: story_promo_consent
+      label: Story Promotion Consent
+      hint: Only applies if you take part in a spotlight - may we quote your story in our newsletter and recap posts afterward?
       type: select_one
       options:
-      - I agree
-      - I do not agree
-      required: true
+      - Yes, you may quote my story with attribution
+      - No, my story stays at the event
+      required: false
     - id: 13
-      name: do_you_have_a_photo
-      label: Do you have a photo?
-      hint: null
-      type: select_one
+      name: social_platforms
+      label: Where Can We Tag You? (optional)
+      hint: Pick the platforms where we should mention you when posting recaps - leave blank to stay untagged.
+      type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      required: true
+      - LinkedIn
+      - X (Twitter)
+      - Instagram
+      - TikTok
+      required: false
     - id: 14
-      name: do_you_have_a_logo
-      label: Do you have a logo?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
+      name: website_or_profile_url
+      label: Website or Profile Link (optional)
+      hint: Your site, portfolio, or LinkedIn URL - included in the digital attendee list if you provide one.
+      type: text
+      options: []
+      required: false
     - id: 15
-      name: do_you_have_social_media_accounts
-      label: Do you have social media accounts?
-      hint: null
-      type: select_multiple
-      options:
-      - LinkedIn
-      - Twitter
-      - Instagram
-      required: true
+      name: accessibility_needs
+      label: Accessibility Needs (optional)
+      hint: Step-free access, reserved seating, captions, or anything else that makes the evening work for you.
+      type: text
+      options: []
+      required: false
     - id: 16
-      name: can_we_follow_your_account
-      label: Can we follow your account?
-      hint: null
+      name: how_heard
+      label: How Did You Hear About This Event?
+      hint: Pick all that apply - it tells us which announcements worked.
       type: select_multiple
       options:
-      - LinkedIn
-      - Twitter
-      - Instagram
-      required: true
+      - Network newsletter
+      - Social media
+      - Friend or colleague
+      - Online search
+      - Other
+      required: false
     - id: 17
-      name: do_you_want_us_to_share_your_story_on_your_account
-      label: Do you want us to share your story on your account?
-      hint: null
-      type: select_multiple
-      options:
-      - LinkedIn
-      - Twitter
-      - Instagram
-      required: true
-    - id: 18
-      name: is_this_the_primary_contact
-      label: Is this the primary contact?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 19
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      name: comments
+      label: Anything Else We Should Know?
+      hint: Dietary needs for refreshments, arrival-time constraints, or questions for the organizers.
       type: text
       options: []
       required: false

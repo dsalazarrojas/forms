@@ -4,187 +4,177 @@ inputSchema:
     title: Networking Event Check In Form
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it shown on your name badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: attendee_info
-      label: Attendee Info
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email
+      label: Email Address
+      hint: Enter the email you registered with.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: check_in_time
-      label: Check In Time
-      hint: null
-      type: time
+      name: phone
+      label: Phone Number
+      hint: Optional. Enter a phone number in case we need to reach you during the event.
+      type: text
       options: []
       required: false
     - id: 4
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: organization
+      label: Company or Organization
+      hint: Enter the name of the company or organization you represent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: job_title
+      label: Job Title
+      hint: Enter your current job title.
+      type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: organization
-      label: Organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: role
-      label: Role
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: role_options
-      label: Role Options
-      hint: null
+      name: attendee_role
+      label: Your Role at This Event
+      hint: Select how you are participating in the event.
       type: select_one
-      options:
-      - Organizer
-      - Other
-      required: false
-    - id: 12
-      name: title
-      label: Title
-      hint: null
+      options: [Attendee, Speaker or Panelist, Sponsor or Exhibitor, Organizer, Volunteer, Media]
+      required: true
+    - id: 7
+      name: check_in_time
+      label: Check-In Time
+      hint: Select the time you arrived. If you are completing this at the venue, use the current time.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the networking event you are checking in to.
       type: text
       options: []
+      required: true
+    - id: 9
+      name: event_date
+      label: Event Date
+      hint: Select the date of the event.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: badge_printed
+      label: Name Badge Collected
+      hint: Have you collected your name badge at the registration desk?
+      type: select_one
+      options: ["Yes, collected", "Not yet"]
+      required: true
+    - id: 11
+      name: networking_goals
+      label: Main Networking Goal
+      hint: Select your primary goal for attending this event.
+      type: select_one
+      options: [Meeting New Contacts, Finding Clients or Partners, Recruiting Talent, Learning and Knowledge Sharing, Industry Updates, Job Searching]
+      required: true
+    - id: 12
+      name: interests
+      label: Areas of Interest
+      hint: Select the topics you are most interested in discussing.
+      type: select_multiple
+      options: [Technology and Innovation, Marketing and Sales, Finance and Investment, Operations and Logistics, Human Resources, Sustainability, Other]
       required: false
     - id: 13
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: contact_details_share
+      label: Share Contact Details?
+      hint: Choose whether your contact details may be shared with other attendees you meet.
+      type: select_one
+      options: ["Yes, share my details", "No, keep them private"]
+      required: true
     - id: 14
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Optional. Select any dietary requirements if food will be served.
+      type: select_multiple
+      options: [Vegetarian, Vegan, Gluten-Free, Halal, Kosher, Nut Allergy, None, Other]
       required: false
     - id: 15
-      name: bio
-      label: Bio
-      hint: null
+      name: access_needs
+      label: Accessibility Needs
+      hint: Optional. Tell us about any accessibility needs so we can assist you.
       type: text
       options: []
       required: false
     - id: 16
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: photo_consent
+      label: Photo and Video Consent
+      hint: Choose whether we may include you in event photos or recordings.
+      type: select_one
+      options: ["Yes, I consent", "No, please keep me out of photos"]
+      required: true
     - id: 17
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: first_time
+      label: Is This Your First Time Attending?
+      hint: Tell us whether this is your first time at one of our networking events.
+      type: select_one
+      options: ["Yes, first time", "No, I have attended before"]
+      required: true
     - id: 18
-      name: event
-      label: Event
-      hint: null
-      type: text
-      options: []
+      name: referral_source
+      label: How Did You Hear About This Event?
+      hint: Select how you learned about this event.
+      type: select_one
+      options: [Social Media, Email Invitation, Colleague or Friend, Professional Organization, Website, Other]
       required: false
     - id: 19
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: session_interest
+      label: Sessions You Plan to Attend
+      hint: Select the sessions or activities you plan to join today.
+      type: select_multiple
+      options: [Opening Keynote, Networking Break, Panel Discussion, Workshop, Lightning Talks, Closing Reception]
       required: false
     - id: 20
-      name: event_type_options
-      label: Event Type Options
-      hint: null
+      name: follow_up_interest
+      label: Interested in Future Events?
+      hint: Tell us whether you would like to hear about future networking events.
       type: select_one
-      options:
-      - Event 3
-      - Other
-      required: false
+      options: ["Yes, keep me informed", "No, thank you"]
+      required: true
     - id: 21
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
+      name: comments
+      label: Additional Notes
+      hint: Optional. Add any other information the event team should know.
+      type: text
       options: []
       required: false
     - id: 22
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Optional. Enter the name of your emergency contact.
+      type: text
       options: []
       required: false
     - id: 23
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Optional. Enter the phone number of your emergency contact.
+      type: text
       options: []
       required: false
     - id: 24
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: checked_in_by
+      label: Checked In By
+      hint: Enter the name of the registration staff member who checked you in.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 25
-      name: phone
-      label: Phone
-      hint: null
+      name: staff_notes
+      label: Staff Notes
+      hint: Internal notes for the event team about this attendee.
       type: text
       options: []
       required: false

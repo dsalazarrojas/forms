@@ -1,109 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: easter_weekend_booking_form
+    title: Easter Weekend Retreat Booking Form
     pages:
     - id: 1
       name: arrival_date
       label: Arrival Date
-      hint: null
+      hint: The day you plan to check in for the Easter weekend.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: departure_date
       label: Departure Date
-      hint: null
+      hint: The day you plan to check out, usually Easter Monday.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Lead guest name for the reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: number_of_guests
-      label: Number of Guests
-      hint: null
+      label: Total Guests in Your Party
+      hint: Include adults and children staying in your group.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send your confirmation and the weekend schedule.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Useful on arrival weekend if plans change last minute.
       type: text
       options: []
       required: false
     - id: 7
       name: notes
-      label: Notes
-      hint: null
+      label: Special Requests or Notes
+      hint: Cots, accessibility needs, celebrations, or anything else we should prepare for.
       type: note
       options: []
       required: false
     - id: 8
       name: select_type
-      label: Select Type
-      hint: null
+      label: Booking Type
+      hint: Choose what your reservation covers this weekend.
       type: select_one
       options:
-      - Option ประก
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
+      - Accommodation Only
+      - Weekend Activity Pass
+      - Accommodation + Activity Pass
+      required: true
     - id: 9
       name: select_type2
-      label: Select Type 2
-      hint: null
-      type: select_multiple
+      label: Room Type
+      hint: Your preferred lodging, subject to availability.
+      type: select_one
       options:
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
+      - Double Queen Room
+      - King Suite
+      - Family Bunk Room
+      - Private Cottage
       required: false
     - id: 10
       name: select_type3
-      label: Select Type 3
-      hint: null
+      label: Easter Activities You Plan to Join
+      hint: Select all the weekend events you would like spots for.
       type: select_multiple
       options:
-      - Option 9
-      - Option 10
-      - Option 11
-      - Option 12
+      - Good Friday Welcome Dinner
+      - Saturday Egg Hunt & Kids Crafts
+      - Saturday Guided Nature Walk
+      - Sunday Sunrise Service
+      - Sunday Easter Brunch
       required: false
     - id: 11
       name: select_type4
-      label: Select Type 4
-      hint: null
+      label: Dietary Requirements
+      hint: Select everything that applies so our kitchen can plan meals.
       type: select_multiple
       options:
-      - Option 13
-      - Option 14
-      - Option 15
-      - Option 16
+      - None
+      - Vegetarian
+      - Vegan
+      - Gluten-Free
+      - Nut Allergy
+      - Other (tell us in Notes)
       required: false
     - id: 12
       name: select_type5
-      label: Select Type 5
-      hint: null
+      label: How Did You Hear About Us?
+      hint: Optional answer that helps us focus our advertising.
       type: select_one
       options:
-      - Option 17
-      - Option 18
-      - Option 19
-      - Option 20
+      - Returning Guest
+      - Friend or Family Referral
+      - Social Media
+      - Local Event Listing
+      - Online Search
       required: false

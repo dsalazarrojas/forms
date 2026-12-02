@@ -1,69 +1,26 @@
 # Student Concentration Impact Survey - Help Guide
+
 ## Purpose
-This form is designed to help educators, researchers, or anyone interested in understanding the impact of concentration on students' learning experience. It gathers information about the focus areas, classroom distractions, study habits, and other factors that affect students' concentration.
+This survey helps educators and researchers understand how well students can concentrate and what most affects their focus. It is used with middle school, high school, and college students to link study environment, distractions, and habits to perceived learning outcomes. Responses are anonymous and aggregated to inform classroom and study-support improvements, not to diagnose individuals.
 
 ## How To Complete This Form
-To complete this survey, please follow these steps:
-
-1. Review each page carefully and answer all the questions according to your experience.
-2. For each question, select the most relevant option from the list provided.
-3. Provide detailed descriptions for the "note" fields where required.
-4. Do not leave any field blank, as it is essential to provide accurate and comprehensive data.
+Select your education level and primary study environment, then rate how often you have difficulty concentrating. Check the distraction factors that apply to you, estimate your typical uninterrupted focus duration, and describe your time-management habits. Indicate where your attention goes in class, which strategies you already use, and the impact concentration has on your performance, adding optional comments at the end.
 
 ## Field-by-Field Explanation
-### Focus Areas
-* **Focus Areas** (`focus_areas`, `text`, required): Describe the areas where you usually focus your attention in class. Please provide a detailed account of the topics or subjects you find most engaging and relevant.
+* **Current Education Level** (`education_level`, select one, required): Context so responses can be compared across age groups without identifying you.
+* **Primary Study Environment** (`study_environment`, select one, required): Where you do most focused work — this links environment noise and privacy to concentration.
+* **How Often Do You Have Difficulty Concentrating** (`concentration_difficulty`, select one, required): Frequency in the past month during study or class.
+* **Main Factors That Distract You** (`distraction_factors`, select multiple, optional): Check noise, phone notifications, fatigue, stress, conversations, room conditions, or other.
+* **How Long Can You Focus Without a Break** (`focus_duration`, select one, optional): Your typical stretch before attention fades — be realistic, not aspirational.
+* **How Would You Describe Your Time Management** (`time_management_habits`, select one, optional): Closest description of how you plan and meet deadlines.
+* **Where Does Your Attention Go in Class** (`attention_in_class`, select multiple, optional): Areas you actually attend to, or mark that you often lose track.
+* **Strategies You Use to Improve Concentration** (`strategies_used`, select multiple, optional): Tools you already try, from silencing phones to timed study blocks — or None Yet.
+* **How Has Concentration Affected Your Performance** (`impact_on_performance`, select one, optional): Perceived overall effect on grades or understanding.
+* **Anything Else About Concentration You Want to Share** (`additional_comments`, text, optional): Brief note about what helps or hurts your focus that was not listed.
 
-### Classroom Distractions
-* **Classroom Distractions** (`classroom_distractions`, `text`, required): Describe the distractions you usually encounter in the classroom, such as noise, peers' conversations, or other factors that affect your concentration.
-
-### Study Habits
-* **Study Habits** (`study_habits`, `note`, optional): Describe your regular study habits, such as the time of day you study, the amount of time you spend studying, or any other relevant information about your study routine.
-
-### Student Focus
-* **Student Focus** (`student_focus`, `select_multiple`, required): Select all the options that describe your focus in the classroom. You can choose more than one option if applicable:
-	+ Focus on one task
-	+ Focus on multiple tasks
-	+ Distracted
-
-### Classroom Environment
-* **Classroom Environment** (`classroom_environment`, `select_one`, required): Select the option that best describes the classroom environment where you usually sit or work. You can choose one option:
-	+ Quiet
-	+ Loud
-	+ Both
-	+ Other
-
-### Time Management
-* **Time Management** (`time_management`, `select_one`, required): Select the option that best describes your time management in the classroom. You can choose one option:
-	+ On time
-	+ Late
-	+ Both
-	+ Other
-
-### Student Attention
-* **Student Attention** (`student_attention`, `select_multiple`, required): Select all the options that describe where you focus your attention in the classroom. You can choose more than one option:
-	+ Focus on lectures
-	+ Focus on notes
-	+ Focus on reading
-	+ Focus on other
-	+ Distracted
-
-### Study Spaces
-* **Study Spaces** (`study_spaces`, `note`, optional): Describe the physical space where you usually study, such as a designated study room, a library, or a specific area in your home.
-
-### Time Management
-* **Time Management** (`time_management`, `select_one`, required): Select the option that best describes your time management in the classroom. You can choose one option:
-	+ On time
-	+ Late
-	+ Both
-	+ Other
-
-### Focus on Tasks
-* **Focus on Tasks** (`focus_on_tasks`, `select_one`, required): Select the option that best describes how you focus on tasks in the classroom. You can choose one option:
-	+ Focus on one task
-	+ Focus on multiple tasks
+## Before publishing
+This is an educational experience survey, not a medical, psychological, or diagnostic screening — do not describe it as measuring attention disorders or offering treatment advice. Keep responses anonymous, avoid collecting names or student IDs alongside these answers unless you have explicit consent and a separate secure linkage process, and add your institution's privacy and voluntary-participation notice. Customize environment options and strategies to match your campus, and plan to share only grouped results with staff. If student distress is disclosed, have a support-resource referral ready rather than relying on the survey alone.
 
 ## Tips
-* Please answer all questions honestly and accurately.
-* If you're unsure about any question, please consult with the survey administrator or provide additional information in the "notes" field.
-* If you have any feedback or suggestions for improving the survey, please don't hesitate to reach out to us.
+* Answer based on your usual pattern this term, not a single unusually good or bad day.
+* Choose all distractors that apply — the checklist is more useful than a single guess.

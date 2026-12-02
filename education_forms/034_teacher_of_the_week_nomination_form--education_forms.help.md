@@ -1,87 +1,31 @@
 # Teacher Of The Week Nomination Form - Help Guide
+
 ## Purpose
-The Teacher Of The Week Nomination Form is designed to recognize and reward outstanding teachers who go above and beyond in their roles. This form allows you to nominate a teacher who deserves special recognition.
+This form lets students, parents, and staff nominate a teacher for the school's Teacher of the Week recognition. It collects the nominated teacher's name and department, plus your contact details and a specific reason for the nomination. The selection committee uses the reasons to choose the weekly winner, so concrete examples make nominations much stronger than general praise.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in the required fields: 
-   - **Teacher Name**: The name of the teacher you are nominating.
-   - **Department**: The department the teacher belongs to (e.g., Art, Music, etc.).
-   - **Student Name**: The name of the student nominating the teacher.
-   - **Nominator Name**: The name of the person submitting the nomination (e.g., department head, teacher, etc.).
-   - **Nominator Email**: The email of the person submitting the nomination.
-   - **School Admin Approval**: Choose "Approved" to confirm the nomination.
+1. Enter the full name of the teacher you are nominating.
+2. Select the department or subject area they teach.
+3. Add the teacher's school email only if you know it — it is optional.
+4. Select the grade level the teacher works with most closely, if you know it.
+5. Enter your own name and email so the committee can reach you about the nomination.
+6. Describe the specific reason for the nomination, and include an example or anecdote if you have one.
+7. Review your nomination and submit.
 
 ## Field-by-Field Explanation
-### 1. **Teacher Name** (`Teacher Name`, text, required)
-Enter the name of the teacher you are nominating.
 
-### 2. **Department** (`Department`, select_one, required)
-Choose the department the teacher belongs to (e.g., Art, Music, etc.).
+* **Teacher Of The Week Nomination Form** (`nomination_intro`, note, optional): Instructions shown at the top of the form.
+* **Teacher Name** (`teacher_name`, text, required): The full name of the teacher being nominated.
+* **Department** (`department`, select_one, required): The department or subject area the teacher teaches (Art, Music, Science, Math, English, History, etc.).
+* **Teacher Email** (`teacher_email`, email, optional): The teacher's school email address, if known.
+* **Grade Level** (`grade_level`, select_one, optional): The grade level or program the teacher works with most closely — K-5, 6-8, 9-12, or Special Ed.
+* **Nominator Name** (`nominator_name`, text, required): Your full name.
+* **Nominator Email** (`nominator_email`, email, required): Your email address for follow-up.
+* **Nominator Phone** (`nominator_phone`, text, optional): A contact phone number, if you're comfortable sharing it.
+* **Reasons For Nomination** (`reasons_for_nomination`, text, required): A specific description of what the teacher did to deserve recognition.
+* **Example Or Anecdote** (`nomination_example`, text, optional): A specific story that illustrates why this teacher stands out.
+* **Additional Comments** (`additional_comments`, text, optional): Anything else the committee should consider.
 
-### 3. **Student Name** (`Student Name`, text, required)
-Enter the name of the student nominating the teacher.
-
-### 4. **Nominator Name** (`Nominator Name`, text, required)
-Enter your name as the person submitting the nomination.
-
-### 5. **Nominator Email** (`Nominator Email`, email, required)
-Enter your email address.
-
-### 6. **Nominator Phone** (`Nominator Phone`, text, optional)
-Enter your phone number (optional).
-
-### 7. **Nominator Message** (`Nominator Message`, text, optional)
-Add any comments or reasons for nominating the teacher (optional).
-
-### 8. **Teacher Comments** (`Teacher Comments`, text, optional)
-Add any comments from the teacher (optional).
-
-### 9. **Student Comments** (`Student Comments`, text, optional)
-Add any comments from the student (optional).
-
-### 10. **Nominator Signature** (`Nominator Signature`, note, optional)
-Add your signature.
-
-### 11. **School Admin Approval** (`School Admin Approval`, select_multiple, required)
-Choose "Approved" to confirm the nomination.
-
-### 12. **Approval Date** (`Approval Date`, date, optional)
-The date the nomination was approved.
-
-### 13. **Approval Time** (`Approval Time`, time, optional)
-The time the nomination was approved.
-
-### 14. **Form Submitter** (`Form Submitter`, text, optional)
-The person who submitted the form.
-
-### 15. **Date Completed** (`Date Completed`, date, optional)
-The date the form was completed.
-
-### 16. **Time Completed** (`Time Completed`, time, optional)
-The time the form was completed.
-
-### 17. **Teacher Email** (`Teacher Email`, email, optional)
-The teacher's email address.
-
-### 18. **Teacher Phone** (`Teacher Phone`, text, optional)
-The teacher's phone number.
-
-### 19. **Teacher Name** (`Teacher Name`, text, optional)
-The teacher's name.
-
-### 20. **Teacher Comments** (`Teacher Comments`, text, optional)
-Add any comments from the teacher.
-
-### 21. **Nominator Comments** (`Nominator Comments`, text, optional)
-Add any comments from the nominator.
-
-### 22. **Nomination Date** (`Nomination Date`, date, optional)
-The date the nomination was made.
-
-## Tips
-- Please ensure that the teacher has not already been nominated.
-- Make sure to enter all required fields.
-- Review the fields carefully to provide accurate information.
-- Only submit the form when you are certain the teacher deserves recognition.
+## Before Publishing
+Decide who should be allowed to nominate (students, parents, staff, or all three) and state it in the form's description or instructions so submissions stay relevant. Confirm that nominating teachers can be recognized publicly under your school's policies — some staff may prefer not to have their full name shared, so ask the committee how winners are announced. If the form is public on a website, make sure it does not collect student personal data beyond the nominator's own contact details. The form is a nomination tool only; it does not create an employment contract or obligation to award any prize.

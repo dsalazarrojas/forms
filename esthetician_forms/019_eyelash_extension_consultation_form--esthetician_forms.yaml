@@ -4,100 +4,93 @@ inputSchema:
     title: Eyelash Extension Consultation Form
     pages:
     - id: 1
-      name: customer_information
-      label: Customer Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name as it appears on your booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: email
+      label: Email Address
+      hint: We will send your consultation confirmation and appointment reminders here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: The best number to reach you about your appointment.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: lash_designs
-      label: Lash Designs
-      hint: What type of lash extension are you interested in?
+      label: Lash Design
+      hint: Pick the style you are hoping to achieve; your lash artist can adjust it during the consultation.
       type: select_one
       options:
       - Natural
-      - Glam
+      - Classic
       - Hybrid
-      - Full
-      required: false
-    - id: 4
+      - Volume
+      - Glam
+      required: true
+    - id: 5
       name: desired_length
       label: Desired Length
-      hint: null
+      hint: Enter the lash length you would like in millimeters (for example, 10 for a 10 mm set).
       type: number
       options: []
-      required: false
-    - id: 5
-      name: eye_type
-      label: Eye Type
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: eye_type
+      label: Eye Shape
+      hint: Your lash artist uses this to choose a style and mapping that flatters your eyes.
+      type: select_one
+      options:
+      - Almond
+      - Round
+      - Hooded
+      - Deep-set
+      - Monolid
+      - Not sure
+      required: true
     - id: 7
+      name: allergies_sensitivities
+      label: Allergies or Sensitivities
+      hint: Important for choosing lash glue and products that are safe for you.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 8
       name: schedule_date
-      label: Schedule Date
-      hint: null
+      label: Preferred Appointment Date
+      hint: Pick a date that works for your consultation and application.
       type: date
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 9
       name: preferred_time
       label: Preferred Time
-      hint: null
+      hint: Choose your preferred appointment time.
       type: time
       options: []
-      required: false
-    - id: 9
-      name: note
-      label: Note
-      hint: null
+      required: true
+    - id: 10
+      name: prep_note
+      label: Please arrive with clean, makeup-free lashes on the day of your appointment. Avoid wearing eye makeup to your consultation so your lash artist can assess your natural lashes.
+      hint: ''
       type: note
       options: []
       required: false
-    - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else your lash artist should know, such as an upcoming event or a style reference photo you plan to bring.
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - jennysystem
-      - other
-      required: false
-    - id: 13
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
       options: []
       required: false

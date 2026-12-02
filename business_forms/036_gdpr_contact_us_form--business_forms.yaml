@@ -1,95 +1,64 @@
 inputSchema:
   type: object
   properties:
-    title: gdpr_contact_us_form
+    title: GDPR Contact and Data Request Form
     pages:
     - id: 1
-      name: form_1
-      label: Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: full_name
       label: Full Name
-      hint: null
+      hint: Enter your full name as it appears in our records.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email address associated with your account or request.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: request_type
+      label: Type of Request
+      hint: Select the type of data protection request you are making.
+      type: select_one
+      options:
+      - Access my personal data
+      - Correct my personal data
+      - Delete my personal data
+      - Object to or restrict processing
+      - Data portability request
+      - General GDPR question
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: message
+      label: Details of Your Request
+      hint: Describe your request in enough detail for us to locate the relevant data.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: message
-      label: Message
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you if we need to verify your identity.
       type: text
       options: []
       required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: select_1
-      label: Select
-      hint: null
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: Select how you would like us to respond to your request.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
+      - Email
+      - Phone
       required: false
-    - id: 9
-      name: select_2
-      label: Select 2
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: verification_consent
+      label: Identity Verification Consent
+      hint: Confirm that you understand we may need to verify your identity before processing this request.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: phone_2
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      - I understand and consent to identity verification
+      - I do not consent
+      required: true

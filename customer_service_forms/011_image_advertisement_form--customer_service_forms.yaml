@@ -1,167 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: Image Advertisment Form
+    title: Image Advertisement Form
     pages:
     - id: 1
       name: image_advertisement_form
-      label: Image Advertisement Form
-      hint: null
+      label: Advertisement Title
+      hint: Enter a short title for your image advertisement.
       type: text
       options: []
       required: false
     - id: 2
       name: category
       label: Category
-      hint: null
+      hint: Select the channel or channels where the advertisement is intended to run.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Print
+      - Digital
+      - Social media
+      - Billboard
+      - Newspaper
+      - Other
       required: true
     - id: 3
       name: description
       label: Description
-      hint: null
+      hint: Describe the advertisement and the message or promotion it should convey.
       type: text
       options: []
       required: false
     - id: 4
       name: image_url
       label: Image URL
-      hint: null
+      hint: Paste the link to your advertisement image if it is already hosted online.
       type: text
       options: []
       required: false
     - id: 5
       name: image_file
       label: Image File
-      hint: null
+      hint: Upload your advertisement image file (JPG or PNG) using the file picker, or enter its file name.
       type: text
       options: []
       required: false
     - id: 6
       name: date_created
-      label: Date Created
-      hint: null
+      label: Submission Date
+      hint: Select the date the advertisement is being submitted.
       type: date
       options: []
       required: false
     - id: 7
       name: date_start
-      label: Date Start
-      hint: null
+      label: Start Date
+      hint: Select the date the advertisement should start running.
       type: date
       options: []
       required: false
     - id: 8
       name: date_end
-      label: Date End
-      hint: null
+      label: End Date
+      hint: Select the date the advertisement should stop running.
       type: date
       options: []
       required: false
     - id: 9
       name: time_start
-      label: Time Start
-      hint: null
+      label: Start Time
+      hint: Select the time the advertisement should start running, if it is scheduled by time of day.
       type: time
       options: []
       required: false
     - id: 10
       name: time_end
-      label: Time End
-      hint: null
+      label: End Time
+      hint: Select the time the advertisement should stop running, if it is scheduled by time of day.
       type: time
       options: []
       required: false
     - id: 11
       name: status
-      label: Status
-      hint: null
+      label: Submission Status
+      hint: This is usually set by the review team; choose an option only if you are coordinating with staff.
       type: select_one
       options:
       - Published
       - Draft
       - Archived
-      required: true
+      required: false
     - id: 12
-      name: created_by
-      label: Created By
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter the name of the person submitting the advertisement.
       type: text
       options: []
       required: false
     - id: 13
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: created_at_time
-      label: Created At Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: updated_at_time
-      label: Updated At Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: Enter an email address where we can confirm receipt and ask questions about the advertisement.
       type: email
       options: []
       required: false
-    - id: 20
+    - id: 14
       name: customer_phone
       label: Customer Phone
-      hint: null
+      hint: Optional. Enter a phone number where we can reach you about the advertisement.
       type: text
       options: []
       required: false
-    - id: 21
+    - id: 15
       name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Ad Placement
+      hint: Enter where the advertisement is intended to be placed, such as a specific publication, screen, or venue, if known.
       type: text
       options: []
       required: false
-    - id: 22
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true

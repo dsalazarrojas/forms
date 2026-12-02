@@ -1,37 +1,28 @@
 # Restaurant POS System Feedback Poll - Help Guide
 ## Purpose
-The Restaurant POS System Feedback Poll form is designed to collect feedback from users on their experience with the Restaurant POS system. Your input will help us improve the system and provide better service in the future.
+This short poll collects feedback from restaurant staff about the POS system so the operations team can see what is working and what is not. It asks who you are, how long you have used the system, and how you would rate it, plus space to describe specific issues. The responses are used to prioritize fixes and training.
 
 ## How To Complete This Form
-1. Select the location of your store from the drop-down menu.
-2. Choose your role within the store from the drop-down menu.
-3. Provide your feedback on the POS system performance.
-4. Select a date and time of your visit (or use the current date and time).
-5. Rate your overall experience with the system (1-5).
-6. Add any additional comments or feedback.
-7. Enter your contact email address.
-8. Enter your contact phone number.
-9. Select the categories you belong to.
-10. Click the "Submit" button to submit your feedback.
+1. Enter your name and contact details only if you are happy to be contacted about your feedback.
+2. Enter your store name and optional location, then select your role.
+3. Tell us how long you have used the POS system and rate your overall experience.
+4. Describe any performance issues or highlights in the feedback field.
+5. Select the types of issues you have experienced, if any, and add any further comments.
+6. Review and submit the poll.
 
 ## Field-by-Field Explanation
-* **What is the location of your store?**: Select the location of your store from the drop-down menu.
-* **What is your role in the store?**: Choose your role within the store from the drop-down menu.
-* **What is your feedback on POS performance?**: Enter any specific feedback or issues you experienced with the POS system.
-* **Date and Time**: Select the date and time of your visit. Note: This field is optional.
-* **How would you rate your overall experience?**: Select a rating from 1 to 5 to express your satisfaction with the system.
-* **Additional Comments**: Share any additional comments or feedback you have.
-* **Contact E-mail**: Enter your contact email address.
-* **Contact Phone**: Enter your contact phone number.
-* **Which of the following categories do you belong to?**: Select all categories that apply to you.
-* **Name**: Enter your name.
-* **Category**: Enter the category name of your store (this field is optional).
-* **Role**: Enter your role within the store (this field is optional).
-* **Store**: Enter the name of your store (this field is optional).
-* **Location**: Enter the location of your store (this field is optional).
-* **How long do you have experience with our POS system?**: Select how long you have been using the POS system.
-* **Comments**: Share any additional comments or feedback.
-* **How would you rate our POS system?**: Rate the system (1-5).
-* **Submit**: Click to submit your feedback.
 
-Please note that some fields are optional and can be left blank. However, providing more information will help us better understand your feedback.
+* **Your Name**: Optional. Your name, if you are happy to be identified.
+* **Contact Email**: Optional. Email address, used only to follow up on your feedback.
+* **Contact Phone**: Optional. Phone number, used only to follow up on your feedback.
+* **Store Name**: The name of the store where you work.
+* **Store Location**: Optional. The store's city or address, if you manage more than one location.
+* **Your Role**: Your main role in the store (Cashier, Server, Kitchen Staff, Manager, Owner, Other).
+* **How Long Have You Used the POS System?**: Optional. How long you have been working with the system.
+* **Overall Rating**: Rate your overall experience with the POS system from 1 (Very Poor) to 5 (Excellent).
+* **POS Performance Feedback**: What has worked well and what issues you have run into.
+* **Issues Experienced**: Optional. The types of problems you have come across. Select all that apply.
+* **Additional Comments**: Optional. Anything else you would like the operations team to know.
+
+## Before publishing
+This poll collects optional contact details, so make sure the intro states that responses are used only to improve the POS system and are not shared with other vendors. Confirm the role options match the staff positions at your restaurants and that the issue categories cover the problems you most want to track. If staff will complete this during work hours, keep it short enough to finish in a couple of minutes.

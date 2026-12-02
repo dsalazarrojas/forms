@@ -12,183 +12,121 @@
 inputSchema:
   type: object
   properties:
-    title: Reality Check Survey
+    title: Coaching Reality Check Survey
     pages:
     - id: 1
-      name: intro
-      label: What is the purpose of this form?
-      hint: null
+      name: respondent_name
+      label: Your name
+      hint: Optional. If you would like your coach to review this with you.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
-      name: intro
-      label: What would you like to know more about?
-      hint: null
-      type: text
-      options: []
+      name: focus_area
+      label: What area is this reality check about?
+      hint: Choose the part of your life or work you want to focus on.
+      type: select_one
+      options:
+      - Career
+      - Business
+      - Finances
+      - Health
+      - Relationships
+      - Personal growth
+      - Other
       required: true
     - id: 3
-      name: intro
-      label: What are you currently doing?
-      hint: null
+      name: current_situation
+      label: Describe your current situation
+      hint: Write honestly about where things stand right now in this area.
       type: text
       options: []
       required: true
     - id: 4
-      name: intro
-      label: What do you wish to accomplish?
-      hint: null
+      name: what_matters
+      label: What matters most to you about this?
+      hint: Consider why this area is important to you at this time.
       type: text
       options: []
       required: true
     - id: 5
-      name: intro
-      label: What are some challenges you face?
-      hint: null
+      name: goals
+      label: What would you like to accomplish?
+      hint: Describe the outcome you are hoping for.
       type: text
       options: []
       required: true
     - id: 6
-      name: intro
-      label: How would you rate the importance?
-      hint: null
+      name: challenges
+      label: What challenges are standing in your way?
+      hint: List the obstacles, doubts, or practical barriers you face.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: importance
+      label: How important is this to you right now?
+      hint: Rate how much this matters to you at this moment.
       type: select_one
       options:
       - High
       - Medium
       - Low
       required: true
-    - id: 7
-      name: intro
-      label: What is your current reality?
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 8
-      name: intro
-      label: What would you like to see change in?
-      hint: null
-      type: text
-      options: []
+      name: confidence
+      label: How confident are you that you can move forward?
+      hint: Rate your belief in your ability to take the next step.
+      type: select_one
+      options:
+      - Very confident
+      - Confident
+      - Somewhat confident
+      - Not confident
       required: true
     - id: 9
-      name: intro
-      label: What would you do differently?
-      hint: null
+      name: what_to_change
+      label: What would you most like to see change?
+      hint: Optional. Describe the change you hope for in this area.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: intro
-      label: What can I do to help you?
-      hint: null
+      name: previous_attempts
+      label: What have you tried so far?
+      hint: Optional. Describe any steps or approaches you have already tried.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: intro
-      label: What is the next action?
-      hint: null
+      name: resources
+      label: What resources or support do you have?
+      hint: Optional. Consider skills, people, tools, or time you can draw on.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: intro
-      label: What is the next step?
-      hint: null
+      name: next_action
+      label: What is one next action you can take this week?
+      hint: Name a single, concrete step you can take within the next week.
       type: text
       options: []
       required: true
     - id: 13
-      name: intro
-      label: What do you expect from me?
-      hint: null
-      type: text
-      options: []
+      name: commitment
+      label: How committed are you to taking that action?
+      hint: Rate how likely you are to follow through on your next action.
+      type: select_one
+      options:
+      - Very committed
+      - Committed
+      - Somewhat committed
+      - Not committed
       required: true
     - id: 14
-      name: intro
-      label: What do you expect from others?
-      hint: null
+      name: additional_thoughts
+      label: Anything else your coach should know?
+      hint: Optional. Share any other thoughts or concerns.
       type: text
       options: []
-      required: true
-    - id: 15
-      name: intro
-      label: What have you learned?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: intro
-      label: What would you do differently if you could?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: intro
-      label: What would you do more often?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: intro
-      label: What would you do less often?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: intro
-      label: What have you done recently?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: intro
-      label: What will you do this week?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: intro
-      label: What is the most important thing?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: intro
-      label: What is the least important thing?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: intro
-      label: What is the next most important thing?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: intro
-      label: What would you like to do next?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: intro
-      label: Do you have any other thoughts?
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

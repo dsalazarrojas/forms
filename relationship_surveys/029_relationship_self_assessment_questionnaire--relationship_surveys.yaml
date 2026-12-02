@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: relationship_status
       label: Relationship Status
-      hint: null
+      hint: Select the option that best describes your current relationship status.
       type: select_one
       options:
       - Married
@@ -17,37 +17,37 @@ inputSchema:
       required: false
     - id: 2
       name: partner1_name
-      label: partner1 name
-      hint: null
+      label: Partner 1 Name
+      hint: Enter the name of your partner, or the person whose relationship you are assessing.
       type: text
       options: []
       required: false
     - id: 3
       name: partner1_age
-      label: partner1 age
-      hint: null
+      label: Partner 1 Age
+      hint: Enter your partner's age.
       type: number
       options: []
       required: false
     - id: 4
       name: partner2_name
-      label: partner2 name
-      hint: null
+      label: Partner 2 Name
+      hint: If assessing a second relationship, enter that person's name; otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 5
       name: partner2_age
-      label: partner2 age
-      hint: null
+      label: Partner 2 Age
+      hint: Enter the second person's age, if applicable.
       type: number
       options: []
       required: false
     - id: 6
       name: relationship_length
-      label: relationship length
-      hint: null
-      type: select_multiple
+      label: Relationship Length
+      hint: Select how long the relationship has lasted.
+      type: select_one
       options:
       - 1 year
       - 2 years
@@ -57,8 +57,8 @@ inputSchema:
       required: false
     - id: 7
       name: relationship_type
-      label: relationship type
-      hint: null
+      label: Relationship Type
+      hint: Select the type of relationship you are assessing.
       type: select_one
       options:
       - Romantic
@@ -70,8 +70,8 @@ inputSchema:
       required: false
     - id: 8
       name: communication_style
-      label: communication style
-      hint: null
+      label: Communication Style
+      hint: Select the style that best describes how you communicate in this relationship.
       type: select_one
       options:
       - Collaborative
@@ -81,15 +81,15 @@ inputSchema:
       required: false
     - id: 9
       name: communication_effectiveness
-      label: communication effectiveness
-      hint: null
+      label: Communication Effectiveness
+      hint: Rate how effective your communication is, from 1 (not effective) to 10 (very effective).
       type: number
       options: []
       required: false
     - id: 10
       name: intimacy_level
-      label: intimacy level
-      hint: null
+      label: Intimacy Level
+      hint: Select the current level of intimacy in the relationship.
       type: select_one
       options:
       - High
@@ -98,9 +98,9 @@ inputSchema:
       required: false
     - id: 11
       name: conflict_frequency
-      label: conflict frequency
-      hint: null
-      type: select_multiple
+      label: Conflict Frequency
+      hint: Select how often conflict occurs in the relationship.
+      type: select_one
       options:
       - High
       - Medium
@@ -109,8 +109,8 @@ inputSchema:
       required: false
     - id: 12
       name: emotional_support
-      label: emotional support
-      hint: null
+      label: Emotional Support
+      hint: Select the level of emotional support you give and receive in the relationship.
       type: select_one
       options:
       - High
@@ -119,8 +119,8 @@ inputSchema:
       required: false
     - id: 13
       name: conflict_resolution
-      label: conflict resolution
-      hint: null
+      label: Conflict Resolution Style
+      hint: Select the style you typically use to resolve conflicts.
       type: select_one
       options:
       - Collaborative
@@ -130,8 +130,8 @@ inputSchema:
       required: false
     - id: 14
       name: conflict_resolution_effectiveness
-      label: conflict resolution effectiveness
-      hint: null
+      label: Conflict Resolution Effectiveness
+      hint: Select how effective your conflict resolution tends to be.
       type: select_one
       options:
       - High
@@ -140,8 +140,8 @@ inputSchema:
       required: false
     - id: 15
       name: emotional_maturity
-      label: emotional maturity
-      hint: null
+      label: Emotional Maturity
+      hint: Select the level of emotional maturity you bring to the relationship.
       type: select_one
       options:
       - High
@@ -150,8 +150,8 @@ inputSchema:
       required: false
     - id: 16
       name: partner1_respect
-      label: partner1 respect
-      hint: null
+      label: Partner 1 Respect
+      hint: Select the level of respect you feel from your partner.
       type: select_one
       options:
       - High
@@ -160,8 +160,8 @@ inputSchema:
       required: false
     - id: 17
       name: partner1_trust
-      label: partner1 trust
-      hint: null
+      label: Partner 1 Trust
+      hint: Select the level of trust in the relationship.
       type: select_one
       options:
       - High
@@ -170,8 +170,8 @@ inputSchema:
       required: false
     - id: 18
       name: partner2_respect
-      label: partner2 respect
-      hint: null
+      label: Partner 2 Respect
+      hint: Select the level of respect you feel from the second person, if applicable.
       type: select_one
       options:
       - High
@@ -180,8 +180,8 @@ inputSchema:
       required: false
     - id: 19
       name: partner2_trust
-      label: partner2 trust
-      hint: null
+      label: Partner 2 Trust
+      hint: Select the level of trust with the second person, if applicable.
       type: select_one
       options:
       - High
@@ -190,8 +190,8 @@ inputSchema:
       required: false
     - id: 20
       name: relationship_satisfaction
-      label: relationship satisfaction
-      hint: null
+      label: Relationship Satisfaction
+      hint: Select your overall satisfaction with the relationship.
       type: select_one
       options:
       - High
@@ -200,8 +200,8 @@ inputSchema:
       required: false
     - id: 21
       name: relationship_growth
-      label: relationship growth
-      hint: null
+      label: Relationship Growth
+      hint: Select how much the relationship has grown over time.
       type: select_one
       options:
       - High
@@ -210,8 +210,8 @@ inputSchema:
       required: false
     - id: 22
       name: partner1_growth
-      label: partner1 growth
-      hint: null
+      label: Partner 1 Growth
+      hint: Select how much your partner has helped you grow.
       type: select_one
       options:
       - High
@@ -220,8 +220,8 @@ inputSchema:
       required: false
     - id: 23
       name: partner2_growth
-      label: partner2 growth
-      hint: null
+      label: Partner 2 Growth
+      hint: Select how much the second person has helped you grow, if applicable.
       type: select_one
       options:
       - High
@@ -230,8 +230,8 @@ inputSchema:
       required: false
     - id: 24
       name: partner1_investment
-      label: partner1 investment
-      hint: null
+      label: Partner 1 Investment
+      hint: Select how invested your partner is in the relationship.
       type: select_one
       options:
       - High
@@ -240,8 +240,8 @@ inputSchema:
       required: false
     - id: 25
       name: partner2_investment
-      label: partner2 investment
-      hint: null
+      label: Partner 2 Investment
+      hint: Select how invested the second person is, if applicable.
       type: select_one
       options:
       - High
@@ -250,9 +250,9 @@ inputSchema:
       required: false
     - id: 26
       name: communication_frequency
-      label: communication frequency
-      hint: null
-      type: select_multiple
+      label: Communication Frequency
+      hint: Select how often you and your partner communicate.
+      type: select_one
       options:
       - Daily
       - Several times a week
@@ -261,9 +261,9 @@ inputSchema:
       required: false
     - id: 27
       name: communication_style_difference
-      label: communication style difference
-      hint: null
-      type: select_multiple
+      label: Communication Style Difference
+      hint: Select how different your communication styles are from each other.
+      type: select_one
       options:
       - High
       - Medium
@@ -271,9 +271,9 @@ inputSchema:
       required: false
     - id: 28
       name: conflict_resolution_difference
-      label: conflict resolution difference
-      hint: null
-      type: select_multiple
+      label: Conflict Resolution Difference
+      hint: Select how different your approaches to conflict resolution are.
+      type: select_one
       options:
       - High
       - Medium
@@ -281,8 +281,8 @@ inputSchema:
       required: false
     - id: 29
       name: partner1_emotional_maturity
-      label: partner1 emotional maturity
-      hint: null
+      label: Partner 1 Emotional Maturity
+      hint: Select your partner's level of emotional maturity.
       type: select_one
       options:
       - High
@@ -291,8 +291,8 @@ inputSchema:
       required: false
     - id: 30
       name: partner2_emotional_maturity
-      label: partner2 emotional maturity
-      hint: null
+      label: Partner 2 Emotional Maturity
+      hint: Select the second person's level of emotional maturity, if applicable.
       type: select_one
       options:
       - High
@@ -301,8 +301,8 @@ inputSchema:
       required: false
     - id: 31
       name: relationship_quality
-      label: relationship quality
-      hint: null
+      label: Relationship Quality
+      hint: Select your overall assessment of the relationship quality.
       type: select_one
       options:
       - High
@@ -311,8 +311,8 @@ inputSchema:
       required: false
     - id: 32
       name: partner1_relationship_quality
-      label: partner1 relationship quality
-      hint: null
+      label: Partner 1 Relationship Quality
+      hint: Select how your partner would rate the quality of the relationship.
       type: select_one
       options:
       - High
@@ -321,8 +321,8 @@ inputSchema:
       required: false
     - id: 33
       name: partner2_relationship_quality
-      label: partner2 relationship quality
-      hint: null
+      label: Partner 2 Relationship Quality
+      hint: Select how the second person would rate the relationship quality, if applicable.
       type: select_one
       options:
       - High

@@ -1,54 +1,38 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_design_style_evaluation
+    title: Vehicle Design Style Evaluation
     pages:
     - id: 1
+      name: evaluator_role
+      label: Your Role
+      hint: Select the role that best describes who you are evaluating the design for.
+      type: select_one
+      options:
+      - Design Team Member
+      - Marketing
+      - Customer or Potential Buyer
+      - Other
+      required: true
+    - id: 2
       name: vehicle_type
       label: Vehicle Type
-      hint: null
+      hint: Select the vehicle type that best matches the design you are evaluating.
       type: select_one
       options:
       - Sedan
+      - SUV
       - Crossover
       - Coupe
       - Hatchback
-      - SUV
       - Truck
       - Van
       - Minivan
-      required: false
-    - id: 2
-      name: body_style
-      label: body_style
-      hint: null
-      type: select_multiple
-      options:
-      - Sedan
-      - Coupe
-      - Convertible
-      - Wagon
-      - SUV
-      - Truck
-      - Van
-      - Hatchback
-      required: false
+      required: true
     - id: 3
-      name: color_scheme
-      label: color_scheme
-      hint: null
-      type: select_one
-      options:
-      - Bold
-      - Neutral
-      - Bold and Neutral
-      - Neutral and Bold
-      - Neutral and Neutral
-      required: false
-    - id: 4
       name: exterior_color
-      label: exterior_color
-      hint: null
+      label: Exterior Color
+      hint: Select the exterior color of the design you are evaluating, if it has one.
       type: select_one
       options:
       - Black
@@ -58,230 +42,111 @@ inputSchema:
       - Silver
       - Gray
       - Green
-      - Yellow
+      - Other
       required: false
+    - id: 4
+      name: design_appeal_rating
+      label: Overall Design Appeal
+      hint: Rate how appealing the overall design is, from 1 (not at all appealing) to 10 (extremely appealing).
+      type: number
+      options: []
+      required: true
     - id: 5
-      name: interior_color_scheme
-      label: interior_color_scheme
-      hint: null
-      type: select_multiple
+      name: style_satisfaction
+      label: Style Satisfaction
+      hint: Rate how satisfied you are with the vehicle's styling.
+      type: select_one
       options:
-      - Bold
+      - Very satisfied
+      - Somewhat satisfied
       - Neutral
-      - Bold and Neutral
-      - Neutral and Bold
-      - Neutral and Neutral
-      required: false
+      - Somewhat dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 6
+      name: brand_fit
+      label: Brand Fit
+      hint: Rate how well the design fits the brand's identity.
+      type: select_one
+      options:
+      - Very fitting
+      - Somewhat fitting
+      - Neutral
+      - Somewhat misfitting
+      - Very misfitting
+      required: true
+    - id: 7
+      name: innovation_rating
+      label: Innovation
+      hint: Rate how innovative or conservative the design feels.
+      type: select_one
+      options:
+      - Very innovative
+      - Somewhat innovative
+      - Neutral
+      - Somewhat conservative
+      - Very conservative
+      required: true
+    - id: 8
+      name: emotional_response
+      label: Emotional Response
+      hint: Describe how the design makes you feel.
+      type: select_one
+      options:
+      - Very positive
+      - Somewhat positive
+      - Neutral
+      - Somewhat negative
+      - Very negative
+      required: true
+    - id: 9
       name: material_quality
-      label: material_quality
-      hint: null
+      label: Perceived Material Quality
+      hint: Rate how the quality of the materials and finishes comes across.
       type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
-    - id: 7
-      name: overall_impact
-      label: overall_impact
-      hint: How much impact does this vehicle design have? 1-10
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: style_satisfaction
-      label: style_satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Neutral
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
-      required: false
-    - id: 9
-      name: overall_satisfaction
-      label: overall_satisfaction
-      hint: null
+      required: true
+    - id: 10
+      name: color_scheme
+      label: Color Scheme
+      hint: Select the option that best describes the design's color scheme.
       type: select_one
       options:
-      - Very Satisfied
-      - Somewhat Satisfied
+      - Bold
       - Neutral
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
-      required: false
-    - id: 10
-      name: design_imagination
-      label: design_imagination
-      hint: null
-      type: select_multiple
-      options:
-      - Very Innovative
-      - Somewhat Innovative
-      - Neutral
-      - Somewhat Conservative
-      - Very Conservative
-      required: false
+      - Mixed
+      required: true
     - id: 11
-      name: brand_identity
-      label: brand_identity
-      hint: null
-      type: select_multiple
-      options:
-      - Very Fitting
-      - Somewhat Fitting
-      - Neutral
-      - Somewhat Misfitting
-      - Very Misfitting
+      name: standout_features
+      label: Standout Features
+      hint: Describe the features or details you find most striking about the design.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: brand_consistency
-      label: brand_consistency
-      hint: null
-      type: select_one
-      options:
-      - Very Consistent
-      - Somewhat Consistent
-      - Neutral
-      - Somewhat Inconsistent
-      - Very Inconsistent
+      name: improvement_suggestions
+      label: Suggested Improvements
+      hint: Describe any changes you would make to improve the design.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: overall_feeling
-      label: overall_feeling
-      hint: How does this vehicle make you feel?
-      type: select_multiple
+      name: overall_recommendation
+      label: Would You Recommend This Design?
+      hint: Indicate whether you would recommend moving this design forward.
+      type: select_one
       options:
-      - Very Positive
-      - Somewhat Positive
-      - Neutral
-      - Somewhat Negative
-      - Very Negative
-      required: false
+      - 'Yes'
+      - 'No'
+      - 'Unsure'
+      required: true
     - id: 14
-      name: emotional_connection
-      label: emotional_connection
-      hint: null
-      type: select_multiple
-      options:
-      - Very Connected
-      - Somewhat Connected
-      - Neutral
-      - Somewhat Disconnected
-      - Very Disconnected
-      required: false
-    - id: 15
-      name: style_compatibility
-      label: style_compatibility
-      hint: null
-      type: select_multiple
-      options:
-      - Very Compatible
-      - Somewhat Compatible
-      - Neutral
-      - Somewhat Incompatible
-      - Very Incompatible
-      required: false
-    - id: 16
-      name: overall_efficacy
-      label: overall_efficacy
-      hint: null
-      type: select_one
-      options:
-      - Very Efficacy
-      - Somewhat Efficacy
-      - Neutral
-      - Somewhat Inefficacy
-      - Very Inefficacy
-      required: false
-    - id: 17
-      name: design_aesthetics
-      label: design_aesthetics
-      hint: null
-      type: select_one
-      options:
-      - Very Aesthetic
-      - Somewhat Aesthetic
-      - Neutral
-      - Somewhat Non-aesthetic
-      - Very Non-aesthetic
-      required: false
-    - id: 18
-      name: brand_recognition
-      label: brand_recognition
-      hint: null
-      type: select_multiple
-      options:
-      - Very Recognizable
-      - Somewhat Recognizable
-      - Neutral
-      - Somewhat Unrecognizable
-      - Very Unrecognizable
-      required: false
-    - id: 19
-      name: design_compatibility
-      label: design_compatibility
-      hint: null
-      type: select_multiple
-      options:
-      - Very Compatible
-      - Somewhat Compatible
-      - Neutral
-      - Somewhat Incompatible
-      - Very Incompatible
-      required: false
-    - id: 20
-      name: overall_futurability
-      label: overall_futurability
-      hint: How futuristic does the design look? 1-10
-      type: number
+      name: overall_comments
+      label: Additional Comments
+      hint: Add any other feedback about the design.
+      type: text
       options: []
-      required: false
-    - id: 21
-      name: overall_cuteness
-      label: overall_cuteness
-      hint: How cute does the design look? 1-10
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: style_uniqueness
-      label: style_uniqueness
-      hint: null
-      type: select_multiple
-      options:
-      - Very Unique
-      - Somewhat Unique
-      - Neutral
-      - Somewhat Ununique
-      - Very Ununique
-      required: false
-    - id: 23
-      name: overall_emotionality
-      label: overall_emotionality
-      hint: How emotional does the design look? 1-10
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: overall_sustainability
-      label: overall_sustainability
-      hint: How sustainable is the design? 1-10
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: overall_satisfaction
-      label: overall_satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Neutral
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
       required: false

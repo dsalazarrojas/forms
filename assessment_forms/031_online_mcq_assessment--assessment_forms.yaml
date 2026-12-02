@@ -1,147 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: online_mcq_assessment
+    title: Online MCQ Assessment Form
     pages:
     - id: 1
-      name: introduction
-      label: Welcome to Online MCQ Assessment
-      hint: null
+      name: section_participant
+      label: -- Participant Details --
+      hint: Tell us who is taking this assessment so we can match your results
       type: note
       options: []
       required: false
     - id: 2
-      name: multiple_choice_question
-      label: Which of the options best describe the benefits of Online MCQ Assessment?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: participant_name
+      label: Full Name
+      hint: Your full name as you want it on the result record
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: date_picker
-      label: What is your preferred date for the assessment?
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: time_picker
-      label: What time of day do you usually start your assessment?
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: select_one_question
-      label: What is your favorite color?
-      hint: null
-      type: select_one
-      options:
-      - red
-      - blue
-      - green
-      required: false
-    - id: 6
-      name: email_question
-      label: What is your email address?
-      hint: null
+      name: participant_email
+      label: Email Address
+      hint: We send your assessment results and certificate to this address
       type: email
       options: []
+      required: true
+    - id: 4
+      name: assessment_date
+      label: Assessment Date
+      hint: Today's date
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: section_questions
+      label: -- Assessment Questions --
+      hint: Answer each multiple-choice question. Select the single best answer
+      type: note
+      options: []
       required: false
+    - id: 6
+      name: question_planets
+      label: Which is the largest planet in our solar system?
+      hint: It is a gas giant
+      type: select_one
+      options:
+      - Jupiter
+      - Saturn
+      - Mars
+      - Earth
+      required: true
     - id: 7
-      name: phone_question
-      label: What is your phone number?
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_capital
+      label: What is the capital city of France?
+      hint: Often called the City of Light
+      type: select_one
+      options:
+      - Paris
+      - Rome
+      - Berlin
+      - Madrid
+      required: true
     - id: 8
-      name: text_question
-      label: What is your favorite food?
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: question_wwi
+      label: Which of the following was a World War I alliance?
+      hint: A pact among the major powers of the early 1900s
+      type: select_one
+      options:
+      - The Triple Entente
+      - The Axis Powers
+      - The Warsaw Pact
+      - The European Union
+      required: true
     - id: 9
-      name: decimal_question
-      label: How many apples do you have?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: question_h2o
+      label: Which chemical formula represents water?
+      hint: Two hydrogen atoms bonded to one oxygen atom
+      type: select_one
+      options:
+      - H2O
+      - CO2
+      - O2
+      - NaCl
+      required: true
     - id: 10
-      name: integer_question
-      label: How tall are you?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: question_continents
+      label: Which continent contains the Amazon rainforest?
+      hint: The rainforest spans several countries on one continent
+      type: select_one
+      options:
+      - South America
+      - Africa
+      - Asia
+      - Australia
+      required: true
     - id: 11
-      name: decimal_with_decimal_step
-      label: How many hours do you have to live for?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: question_river
+      label: Which is the longest river in the world?
+      hint: It flows through northeastern Africa
+      type: select_one
+      options:
+      - The Nile
+      - The Amazon
+      - The Yangtze
+      - The Mississippi
+      required: true
     - id: 12
-      name: integer_with_decimal_step
-      label: How old are you?
-      hint: null
-      type: number
+      name: section_result
+      label: -- Feedback --
+      hint: Anything else you want us to know about the assessment
+      type: note
       options: []
       required: false
     - id: 13
-      name: decimal_with_whole_number_stepper
-      label: What is your height in feet?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: integer_with_whole_number_stepper
-      label: How old do you feel?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: date_range
-      label: When is your birthday?
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: time_range
-      label: What time did you wake up this morning?
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: select_one_question
-      label: How many cups of coffee do you drink in a day?
-      hint: null
-      type: select_one
-      options:
-      - '0'
-      - '1'
-      - '2'
-      required: false
-    - id: 18
-      name: email_question
-      label: What is your email address?
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: phone_question
-      label: What is your phone number?
-      hint: null
+      name: feedback
+      label: Comments or Feedback
+      hint: Optional feedback about the assessment or questions
       type: text
       options: []
       required: false

@@ -19,9 +19,9 @@ The Mold Symptom Assessment Survey is designed to collect information about mold
 * **Duration of symptoms** (`Duration of symptoms`, `select_multiple`, required: false): Indicate if you have experienced mold symptoms for a duration of `Yes` or `No`.
 * **Exposure duration** (`Exposure duration`, `select_multiple`, required: false): Choose if your exposure to mold was for a duration of `Yes` or `No`.
 * **Health effects** (`Health effects`, `text`, required: false): Describe any health effects you've experienced due to mold exposure.
-* **Have you sought medical attention due to mold exposure?** (`Have you sought medical attention due to mold exposure?`, `select_one`, required: false): Choose if you've sought medical attention due to mold exposure from the options: `True` or `False`.
+* **Have you sought medical attention due to mold exposure?** (`Have you sought medical attention due to mold exposure?`, `select_one`, required: false): Choose if you've sought medical attention due to mold exposure from the options: Yes or No.
 * **Medical results** (`Medical results`, `text`, required: false): Describe the medical results or outcomes of your treatment or consultation.
-* **Will you follow up with your healthcare provider?** (`Will you follow up with your healthcare provider?`, `select_one`, required: false): Choose if you plan to follow up with your healthcare provider from the options: `True` or `False`.
+* **Will you follow up with your healthcare provider?** (`Will you follow up with your healthcare provider?`, `select_one`, required: false): Choose if you plan to follow up with your healthcare provider from the options: Yes or No.
 * **Follow-up scheduled** (`Follow-up scheduled`, `date`, required: false): Enter the date of your scheduled follow-up appointment.
 * **Follow-up completed** (`Follow-up completed`, `date`, required: false): Enter the date of your follow-up appointment if you've already been.
 * **Follow-up outcome** (`Follow-up outcome`, `text`, required: false): Describe the outcome of your follow-up appointment.

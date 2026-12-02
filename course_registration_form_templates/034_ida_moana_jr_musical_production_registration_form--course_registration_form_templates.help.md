@@ -1,50 +1,43 @@
-# ida_moana_jr_musical_production_registration_form - Help Guide
+# Moana Jr. Musical Production Registration - Help Guide
 
 ## Purpose
-This form is used to register students for a musical production, gathering essential information for the production team. The form collects data on the student's name, contact details, production role, and performance schedule. It also includes fields for director, teacher, class, school, and other relevant details.
+Families complete this form to register a student for this term's musical production. It records the student's details and grade band, parent or guardian contacts, rehearsal availability, and the audition date the student will attend. The production team uses registrations to build grade-band rehearsal groups, plan casting, and keep families informed from auditions through the final curtain.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Enter the student's name in the **Student Name** field.
-2. Provide the student's email address in the **Email** field.
-3. Enter the student's phone number in the **Phone** field (if applicable).
-4. Select the student's role in the production from the list (Lead, Supporting, Ensemble).
-5. Enter any other roles not listed in the **Other Role** field (if applicable).
-6. Select the director of the production from the list (Director 1, Director 2, Director 3).
-7. Select the teacher for the student from the list (Teacher 1, Teacher 2, Teacher 3).
-8. Enter the class and school details in the corresponding fields.
-9. Enter the parent's name, email address, and phone number (if applicable).
-10. Select the performance date and time from the calendar.
-11. Enter the venue for the performance.
-12. Add any additional notes about the student's involvement in the **Notes** field (if applicable).
-13. Select the tool assigned to the student in the **Assigned Tool** field.
+1. Read the welcome note, then enter the student's name, date of birth, and grade level.
+2. Add the production name and term you are registering for.
+3. Fill in parent or guardian contact details - the primary contact is required, a second guardian is optional.
+4. Choose your weekly rehearsal block and the audition date your student will attend.
+5. Add homeroom teacher, school, t-shirt size, experience, and any allergy notes, then submit before registration closes.
 
 ## Field-by-Field Explanation
 
-* **Student Name** (`student_name`, text, required): Enter the name of the student.
-* **Email** (`student_email`, email, required): Enter the student's email address.
-* **Phone** (`student_phone`, text, optional): Enter the student's phone number (if applicable).
-* **Production Name** (`production_name`, text, required): Enter the name of the production.
-* **Role** (`role`, select_one, required): Select the student's role in the production from the list (Lead, Supporting, Ensemble).
-* **Other Role** (`role_other`, text, optional): Enter any other roles not listed in the **Role** field (if applicable).
-* **Director** (`director`, select_one, required): Select the director of the production from the list (Director 1, Director 2, Director 3).
-* **Teacher** (`teacher`, select_one, required): Select the teacher for the student from the list (Teacher 1, Teacher 2, Teacher 3).
-* **Class** (`class`, text, required): Enter the class where the student is enrolled.
-* **School** (`school`, text, required): Enter the school attended by the student.
-* **Parent Name** (`parent_name`, text, optional): Enter the parent's name (if applicable).
-* **Parent Email** (`parent_email`, email, required): Enter the parent's email address (if applicable).
-* **Parent Phone** (`parent_phone`, text, optional): Enter the parent's phone number (if applicable).
-* **Guardian Name** (`guardian_name`, text, optional): Enter the guardian's name (if applicable).
-* **Guardian Email** (`guardian_email`, email, optional): Enter the guardian's email address (if applicable).
-* **Guardian Phone** (`guardian_phone`, text, optional): Enter the guardian's phone number (if applicable).
-* **Performance Date** (`performance_date`, date, required): Select the performance date from the calendar.
-* **Performance Time** (`performance_time`, time, required): Select the performance time from the calendar.
-* **Venue** (`venue`, text, required): Enter the location where the performance will take place.
-* **Notes** (`notes`, note, optional): Add any additional notes about the student's involvement in the production.
-* **Submitted By** (`submitted_by`, text, required): Enter the name of the person who submitted the form.
-* **Submitted On** (`submitted_on`, date, required): Select the date when the form was submitted.
-* **Updated By** (`updated_by`, text, required): Enter the name of the person who last updated the form.
-* **Updated On** (`updated_on`, date, required): Select the date when the form was last updated.
-* **Assigned Tool** (`assigned_tool`, text, required): Enter the tool assigned to the student.
+* **Student's Full Name** (`text`, required): As it should appear in the playbill.
+* **Student Email Address** (`email`, optional): For older students who manage their own schedules.
+* **Student Phone Number** (`text`, optional): Older students only.
+* **Production Name and Term** (`text`, required): Which show and term, e.g. Moana Jr. - Fall 2026.
+* **Student's Grade Level** (`select_one`, required): Determines the rehearsal block.
+* **Previous Theater Experience** (`text`, optional): Helpful but not required - everyone gets a role.
+* **Rehearsal Day Preference** (`select_one`, required): The weekly block your family can commit to.
+* **T-Shirt Size** (`select_one`, optional): For the included cast shirt; size up if unsure.
+* **Homeroom or Classroom Teacher** (`text`, required): For permission slips and reminders.
+* **School Name** (`text`, required): The student's school.
+* **Parent or Guardian Name** (`text`, required): Primary contact for updates.
+* **Parent or Guardian Email** (`email`, required): Schedules, costume lists, and changes go here.
+* **Parent or Guardian Phone** (`text`, required): Reachable during rehearsal hours.
+* **Second Guardian Name / Email / Phone** (`optional`): Additional contact, if applicable.
+* **Audition Date You Will Attend** (`date`, required): One of the published dates for your grade band.
+* **Audition Time Slot Preference** (`time`, optional): Only if your program uses sign-up slots.
+* **Allergies or Medical Notes for Staff** (`text`, optional): What staff should know on long rehearsal days.
+* **Welcome** (`note`): Explains that every registered student receives a role.
+* **Your Relationship to the Student** (`text`, required): Mother, Father, Grandparent, Guardian, and so on.
+* **Student's Date of Birth** (`date`, required): Confirms grade-band placement.
+
+## Before Publishing
+
+- Confirm your performance license covers the title before advertising registration - junior musicals require rights from the licensing house (for example MTI), and your license terms govern ticketing, venue size, and recording.
+- Publish the audition dates, rehearsal calendar, and any participation fee alongside this form so families can commit accurately.
+- Collect participation fees through a secure payment channel, not this form.
+- Photo, video, and recording consent for minors should be a separate signed permission form - do not treat registration as media consent.
+- Student health notes are sensitive: limit access to the director and health-designated staff and delete them after the production closes.

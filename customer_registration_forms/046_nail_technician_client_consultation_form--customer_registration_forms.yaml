@@ -1,72 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: nail_technician_client_consultation_form
+    title: Nail Technician Client Consultation Form
     pages:
     - id: 1
       name: client_preferences
-      label: Client Preferences
-      hint: null
-      type: number
+      label: Client Name
+      hint: Your full name, so the consultation is attached to the right person.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: preferred_service
       label: Preferred Service
-      hint: null
+      hint: The service you are most interested in today.
       type: select_one
       options:
-      - manicure
-      - pedicure
-      - polish
-      - nail extension
+      - Manicure
+      - Pedicure
+      - Polish
+      - Nail Extension
       required: true
     - id: 3
       name: nail_care_frequency
       label: Nail Care Frequency
-      hint: null
-      type: number
-      options: []
+      hint: How often you typically get professional nail care.
+      type: select_one
+      options:
+      - Weekly
+      - Every two weeks
+      - Monthly
+      - Every six weeks
+      - First visit
       required: false
     - id: 4
       name: nail_care_budget
       label: Nail Care Budget
-      hint: null
+      hint: Approximate amount you plan to spend per visit, in dollars.
       type: number
       options: []
       required: false
     - id: 5
       name: email
       label: Email
-      hint: null
+      hint: For appointment confirmations and reminders.
       type: email
       options: []
       required: false
     - id: 6
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: For scheduling calls and last-minute changes.
       type: text
       options: []
       required: false
     - id: 7
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Needed only for birthday offers or age verification.
       type: date
       options: []
       required: false
     - id: 8
       name: time_of_visit
-      label: Time of Visit
-      hint: null
+      label: Preferred Appointment Time
+      hint: The time of day that works best for you; the salon confirms the exact slot.
       type: time
       options: []
       required: false
     - id: 9
       name: note
       label: Notes
-      hint: null
+      hint: Allergies, product sensitivities, or styles you want to reference.
       type: note
       options: []
       required: false

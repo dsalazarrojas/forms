@@ -1,41 +1,46 @@
-# earthquake_preparedness_checklist - Help Guide
+# Earthquake Preparedness Checklist — Help Guide
+
 ## Purpose
-This form is designed to help users quickly gather and organize essential contact information and response plans in the event of an earthquake or other emergency situations. The form is not required, but it's highly recommended to fill it out to ensure you have a plan in place to keep your loved ones and property safe.
+This checklist gives a household an honest snapshot of how ready it is for a major earthquake, covering the emergency plan, stored supplies, and the furniture and utilities inside the home. Families in earthquake-prone regions fill it out once when they move in and then review it once or twice a year, because supplies expire and plans drift. The finished record shows exactly which items are done, in progress, or missing so the next weekend of preparation has a clear target.
 
 ## How To Complete This Form
-1. Go through each page of the form, one by one.
-2. For each field, provide the requested information or select the correct option.
-3. Make sure to save the form once you've completed it.
+
+1. Enter today's date and how many people live in your home.
+2. Say whether you have pets that would need supplies too.
+3. Rate your overall starting point.
+4. Work through the plan items: communication plan, meeting points, utility shutoffs, and copied documents.
+5. Mark each supply category stocked, partly stocked, or missing.
+6. Check the home itself: anchored furniture and secured heavy items.
+7. Record when your household last practiced an earthquake drill.
+8. Note whether you have reviewed your renter's or homeowner's insurance lately.
+9. Add any notes about what to buy or fix next.
 
 ## Field-by-Field Explanation
 
-* **Emergency Contact Info (1)** (`emergency_contact_info`, `note`, optional): This field is for listing your emergency contact's name, address, phone number, and any other important details.
-* **Emergency Contact Info 2 (2)** (`emergency_contact_info_2`, `note`, optional): Another field for listing an additional emergency contact's information.
-* **Contact Info (3)** (`contact_info`, `select_one`, optional): Select 'Yes' if you have a specific contact person or person to contact in the case of an emergency.
-* **Contact Info (4)** (`contact_info`, `email`, optional): Enter the email address of your contact person.
-* **Contact Info 2 (5)** (`contact_info_1`, `select_multiple`, optional): Select 'Yes' if you have a backup contact person or group.
-* **Contact Info (6)** (`contact_info_2`, `date`, optional): Enter the date you plan to review and update your emergency contact information.
-* **Contact Info (7)** (`contact_info_3`, `time`, optional): Enter the time you plan to review and update your emergency contact information.
-* **Contact Info (8)** (`contact_info_4`, `text`, optional): This field is for any additional comments or notes about your emergency contact.
-* **Contact Info (9)** (`contact_info_5`, `number`, optional): Enter your contact person's phone number.
-* **Contact Info (10)** (`contact_info_6`, `number`, optional): Enter your contact person's alternative phone number.
-* **Contact Info (11)** (`contact_info_7`, `select_one`, optional): Select 'Yes' if you have a contact person that can help you in an emergency.
-* **Contact Info 2 (12)** (`contact_info_8`, `select_multiple`, optional): Select 'Yes' if you have a backup contact person or group that can help.
-* **Contact Info (13)** (`contact_info_9`, `date`, optional): Enter the date you last reviewed your emergency contact information.
-* **Contact Info (14)** (`contact_info_10`, `time`, optional): Enter the time you last reviewed your emergency contact information.
-* **Contact Info (15)** (`contact_info_11`, `text`, optional): This field is for any additional comments or notes about your emergency contact.
-* **Contact Info (16)** (`contact_info_12`, `number`, optional): Enter your contact person's phone number.
-* **Contact Info (17)** (`contact_info_13`, `number`, optional): Enter your contact person's alternative phone number.
-* **Contact Info (18)** (`contact_info_14`, `select_one`, optional): Select 'Yes' if you have a contact person that can help you in an emergency.
-* **Contact Info 2 (19)** (`contact_info_15`, `select_multiple`, optional): Select 'Yes' if you have a backup contact person or group that can help.
-* **Contact Info (20)** (`contact_info_16`, `date`, optional): Enter the date you last reviewed your emergency contact information.
-* **Contact Info (21)** (`contact_info_17`, `time`, optional): Enter the time you last reviewed your emergency contact information.
-* **Contact Info (22)** (`contact_info_18`, `text`, optional): This field is for any additional comments or notes about your emergency contact.
-* **Contact Info (23)** (`contact_info_19`, `number`, optional): Enter your contact person's phone number.
-* **Contact Info (24)** (`contact_info_20`, `number`, optional): Enter your contact person's alternative phone number.
-* **Contact Info (25)** (`contact_info_21`, `select_one`, optional): Select 'Yes' if you have a contact person that can help you in an emergency.
+* **Assessment date** (date, required): When you took this snapshot, so you can compare against later reviews.
+* **People in household** (number, required): Everyone who lives here full time, including children — supply quantities depend on it.
+* **Pets in the home?** (yes/no, optional): Pets need their own food, water, and carrier plans.
+* **Overall preparedness level** (choose one, required): Your honest starting point, from just getting started to reviewing an established plan.
+* **Family communication plan** (choose one, required): Whether everyone knows the out-of-area contact to text when local calls fail.
+* **Meeting points established** (choose one, required): One spot near the home and one outside the neighborhood, agreed by everyone.
+* **Utility shutoff knowledge** (choose one, required): Whether adults know how and when to turn off gas, water, and electricity — and whether the right wrench is attached to the meter.
+* **Documents copied** (choose one, required): Insurance policies, IDs, and medical information saved digitally or in the go-bag.
+* **Water stored** (choose one, required): At least several days' worth for every person and pet, stored away from sunlight.
+* **Food supply** (choose one, required): Shelf-stable food that needs no cooking, rotated so it stays in date.
+* **First aid kit** (choose one, required): A complete kit everyone can find, with any personal items added.
+* **Flashlights and batteries** (choose one, required): One light per person plus spares, stored where they are reachable in the dark.
+* **Medication supply** (choose one, optional): Extra days of prescription medication where feasible, marked for rotation before expiry.
+* **Go-bags packed** (choose one, required): Bags with basics packed and stored near an exit for evacuation situations.
+* **Furniture anchored** (choose one, required): Tall bookcases, wardrobes, and the water heater strapped to wall studs.
+* **Heavy items secured** (choose one, required): Items above beds and sofas moved lower or fastened down.
+* **Last earthquake drill** (choose one, required): When the household last practiced drop, cover, and hold on together.
+* **Insurance reviewed** (yes/no, optional): Whether you checked what your policy does and does not cover within the last year.
+* **Notes and next steps** (text, optional): What to buy, fix, or practice before the next review.
 
-## Tips
-* Make sure to keep your emergency contact information up-to-date and reviewed regularly.
-* In the event of an emergency, quickly refer to this form for critical contact information.
-* Store a copy of this form in a safe and easily accessible location, such as a fireproof container or a waterproof bag.
+## Before Publishing
+
+- Point users to their local or national emergency-management agency for region-specific guidance; recommended supply durations, shutoff procedures, and alert systems differ by location.
+- This checklist is an educational self-assessment, not a guarantee of safety — no list can promise outcomes in a real event.
+- Structural questions (foundation bolting, cripple-wall bracing, unreinforced masonry) need a licensed engineer or contractor, not a form answer; consider linking local retrofit programs instead of adding those items here.
+- Encourage users with prescription medications or medical devices to ask their doctor or pharmacist what emergency supply makes sense for them.
+- If you publish this for a workplace or school rather than a household, replace the family-plan wording with your organization's accountability and reunification procedures.

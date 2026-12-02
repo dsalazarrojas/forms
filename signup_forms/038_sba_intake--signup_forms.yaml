@@ -1,144 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: sba_intake
+    title: Small Business Funding Intake Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: The owner's first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: The owner's last name.
       type: text
       options: []
       required: true
     - id: 3
-      name: sba_funding_type
-      label: SBA Funding Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: business_name
+      label: Business Name
+      hint: The legal or registered name of the business.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: business_address
+      label: Business Address
+      hint: The street address where the business operates.
+      type: text
       options: []
       required: true
     - id: 5
-      name: ssn
-      label: SSN
-      hint: null
+      name: business_phone
+      label: Business Phone
+      hint: A phone number where we can reach the business.
       type: text
       options: []
       required: true
     - id: 6
-      name: business_name
-      label: Business Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: business_address
-      label: Business Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: business_phone
-      label: Business Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: The email we should use to send updates about this intake.
       type: email
       options: []
       required: true
-    - id: 10
+    - id: 7
+      name: business_type
+      label: Business Type
+      hint: Select the legal structure of the business.
+      type: select_one
+      options:
+      - Sole Proprietorship
+      - LLC
+      - Corporation
+      - Partnership
+      - Nonprofit
+      - Other
+      required: true
+    - id: 8
       name: business_license
-      label: Business License
-      hint: null
+      label: Business License Number
+      hint: Your business license or registration number, if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: business_website
+      label: Business Website
+      hint: Your business website, if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: business_description
+      label: Business Description
+      hint: A short description of what your business does.
       type: text
       options: []
       required: true
     - id: 11
-      name: business_website
-      label: Business Website
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: funding_type
+      label: Type of Funding Needed
+      hint: Select the purpose the funding would be used for.
+      type: select_one
+      options:
+      - Working Capital
+      - Equipment Purchase
+      - Expansion
+      - Startup Capital
+      - Debt Consolidation
+      - Not Sure
+      required: true
     - id: 12
-      name: business_type
-      label: Business Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: business_description
-      label: Business Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: sba_program
-      label: SBA Program
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: sba_location
-      label: SBA Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
       name: funding_amount
-      label: Funding Amount
-      hint: null
+      label: Funding Amount Requested
+      hint: The amount of funding you are seeking.
       type: number
       options: []
       required: true
-    - id: 17
+    - id: 13
       name: funding_terms
-      label: Funding Terms
-      hint: null
+      label: Preferred Funding Terms
+      hint: Any preference on repayment terms, such as the length of the loan or interest expectations.
       type: text
       options: []
-      required: true
-    - id: 18
-      name: sba_location
-      label: SBA Location
-      hint: null
-      type: text
+      required: false
+    - id: 14
+      name: assistance_needed
+      label: Assistance Needed
+      hint: Select all types of help you are interested in.
+      type: select_multiple
+      options:
+      - Application Help
+      - Business Plan Review
+      - Loan Packaging
+      - Financial Counseling
+      required: false
+    - id: 15
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used for identity verification on a credit check.
+      type: date
       options: []
       required: true
-    - id: 19
-      name: sba_location
-      label: SBA Location
-      hint: null
+    - id: 16
+      name: ssn_last_four
+      label: SSN (Last Four)
+      hint: The last four digits of the owner's Social Security Number. Leave blank until a counselor requests it for the application.
       type: text
       options: []
-      required: true
+      required: false

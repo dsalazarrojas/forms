@@ -1,80 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: ergonomic_office_furniture_order_form
+    title: Ergonomic Office Furniture Order Form
     pages:
     - id: 1
-      name: user_name
-      label: user_name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it should appear on the order
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Work Email
+      hint: Enter your work email for order confirmation
       type: email
       options: []
       required: true
     - id: 3
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Enter your phone number for delivery coordination (optional)
       type: text
       options: []
       required: false
     - id: 4
       name: delivery_address
-      label: delivery_address
-      hint: null
+      label: Delivery Address
+      hint: Enter the street address where furniture should be delivered
       type: text
       options: []
       required: true
     - id: 5
       name: delivery_city
-      label: delivery_city
-      hint: null
+      label: City
+      hint: Enter the city for delivery
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: delivery_state
-      label: delivery_state
-      hint: null
-      type: select_one
-      options:
-      - California
-      - New York
+      label: State or Province
+      hint: Enter the state or province for delivery
+      type: text
+      options: []
       required: true
     - id: 7
       name: delivery_zip
-      label: delivery_zip
-      hint: null
+      label: ZIP or Postal Code
+      hint: Enter the ZIP or postal code for delivery
       type: text
       options: []
       required: true
     - id: 8
-      name: order_type
-      label: order_type
-      hint: null
+      name: furniture_type
+      label: Furniture Type
+      hint: Select the ergonomic furniture you would like to order
       type: select_multiple
       options:
-      - Chair
-      - Desk
-      - Table
+      - Ergonomic Office Chair
+      - Standing Desk
+      - Height-Adjustable Desk
+      - Conference Table
+      - Filing Cabinet
+      - Monitor Arm or Stand
+      - Keyboard Tray
+      - Footrest
       required: true
     - id: 9
       name: furniture_quantity
-      label: furniture_quantity
-      hint: null
+      label: Quantity
+      hint: Enter the total number of items you are ordering
       type: number
       options: []
       required: true
     - id: 10
+      name: delivery_date
+      label: Preferred Delivery Date
+      hint: Select your preferred delivery date (subject to availability)
+      type: date
+      options: []
+      required: false
+    - id: 11
       name: additional_comments
-      label: additional_comments
-      hint: null
-      type: note
+      label: Additional Comments
+      hint: Add delivery instructions, assembly needs, or finish preferences
+      type: text
       options: []
       required: false

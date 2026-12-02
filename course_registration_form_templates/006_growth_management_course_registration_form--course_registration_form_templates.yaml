@@ -1,78 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: growth_management_course_registration_form
+    title: Growth Management Course Registration Form
     pages:
     - id: 1
-      name: main_page
-      label: main_page
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as it should appear on the class roster and completion certificate.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
+      name: organization_and_role
+      label: Organization and Role
+      hint: Where you work and your position - for example "City of Fairview, Associate Planner".
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Only needed if your licensing board requires it on continuing-education records.
       type: date
       options: []
-      required: true
+      required: false
     - id: 4
       name: email
-      label: email
-      hint: null
-      type: text
+      label: Email Address
+      hint: Where we will send your confirmation, pre-reading, and certificate.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: course
-      label: course
-      hint: null
-      type: select_one
-      options:
-      - Course 1
-      - Course 2
-      - Course 3
-      required: true
-    - id: 7
-      name: submit
-      label: submit
-      hint: null
+      label: Phone Number
+      hint: Optional - used if a session is rescheduled at short notice.
       type: text
       options: []
       required: false
+    - id: 6
+      name: course
+      label: Course Selection
+      hint: Choose the growth management course you want to attend.
+      type: select_one
+      options:
+      - Fundamentals of Growth Management
+      - Land Use Planning and Zoning Essentials
+      - Smart Growth and Sustainable Development
+      - Transportation and Infrastructure Planning
+      - Community Engagement for Planning Professionals
+      required: true
+    - id: 7
+      name: ceu_credit_needed
+      label: Continuing-Education Credit
+      hint: Select whether you need documentation for professional-licensing credits.
+      type: select_one
+      options:
+      - Yes - I need a certificate for continuing-education credit
+      - No - attending for professional development only
+      required: false
     - id: 8
-      name: confirm
-      label: confirm
-      hint: null
-      type: note
+      name: heard_about
+      label: How Did You Hear About This Course?
+      hint: Optional - helps us focus outreach, for example a colleague, newsletter, or association mailing.
+      type: text
       options: []
       required: false
     - id: 9
-      name: confirm_email
-      label: confirm_email
-      hint: null
-      type: email
+      name: accessibility_needs
+      label: Accessibility or Scheduling Needs
+      hint: Tell us about any accommodations you need to participate fully.
+      type: text
       options: []
       required: false
     - id: 10
-      name: confirm_phone
-      label: confirm_phone
-      hint: null
-      type: text
+      name: registration_summary
+      label: Review Before Submitting
+      hint: Check that your name, email, and course choice are correct - confirmations go to the address above.
+      type: note
       options: []
       required: false

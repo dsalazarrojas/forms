@@ -1,25 +1,33 @@
-# layout_feedback_survey - Help Guide
+# Store Layout Feedback Survey - Help Guide
+
 ## Purpose
-This form is designed to collect user feedback on the layout of a specific design. It helps us understand how users perceive and interact with the layout to identify areas of improvement and inform future design decisions.
+This survey gathers shopper feedback on how a physical store's floor layout works in practice — navigation, product findability, signage, and obstacles like crowded aisles or blocked walkways. It is filled out by customers after a visit, and store or merchandising managers use the results to plan resets, signage changes, and staffing fixes. It turns one-off complaints into comparable data across visits and locations.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-* Select the page number you are providing feedback on.
-* Choose your answer to the question on that page.
-* Enter any relevant feedback or comments.
-* Enter your contact information.
-* Add any additional comments if needed.
+1. Name the store or branch you visited so the right team sees your feedback.
+2. Add the visit date if you remember it — it helps spot whether problems are ongoing.
+3. Rate how easy the store was to get around, from Very Easy to Very Difficult.
+4. Say whether you found the products you came for on your own.
+5. Tick any layout problems you noticed, such as narrow aisles or confusing signs.
+6. Give an overall rating from 1 to 5 and describe any specific changes you would suggest.
+7. Leave your email only if you want a follow-up, then submit.
 
 ## Field-by-Field Explanation
 
-* **layout_feedback_survey (page 1)**: The name of this field is the main question being asked, and it is asking for an overall assessment of the layout.
-* **layout_feedback (page 2)**: This question asks how much you agree or disagree with the current layout on a scale of Not at all, Somewhat, or Very much.
-* **feedback_1 (page 3)**: Select all that apply from the options provided to give feedback on specific aspects of the layout.
-* **rating (page 4)**: This field is asking for your rating of the layout on a scale of 1-5.
-* **feedback_2 (page 5)**: Enter any additional feedback you have about the layout.
-* **layout_feedback_2 (page 6)**: Enter any other feedback you have about the layout.
-* **feedback_3 (page 7)**: This field is for any additional comments you would like to make about the layout.
-* **contact_info (page 8)**: Enter your contact information so we can reach out to you for further clarification or discussion.
-* **additional_comments (page 9)**: Enter any additional comments or thoughts about the layout.
-* **layout_feedback_3 (page 10)**: Select all that apply from the options provided to give feedback on specific aspects of the layout.
+* **Store or Location Visited**: Required so results can be attributed to a specific branch.
+* **Visit Date**: Optional, but useful for tracking whether issues persist over time.
+* **Ease of Getting Around the Store**: Required rating of general navigation through departments and aisles.
+* **Finding the Products You Came For**: Required measure of shelf logic and findability without staff help.
+* **Layout Problems Noticed**: Multi-select of concrete physical issues observed during the visit.
+* **Overall Layout Rating (1-5)**: Required single score summarizing the whole experience of the space.
+* **Layout Suggestions**: Your ideas for what to change — specific examples are most useful.
+* **Email Address**: Optional contact details for follow-up; skip it if you prefer to stay anonymous.
+* **Additional Comments**: Anything else, including positive notes about what already works well.
+
+## Before publishing
+
+- This survey measures customer perception of the layout, not foot-traffic data — pair it with observation or sales-floor metrics before major remodel decisions.
+- Keep it short at the point of collection; long surveys at checkout get abandoned and skew results toward the very satisfied or very annoyed.
+- If respondents report blocked walkways or hard-to-reach shelves, treat those as potential accessibility issues and route them to a compliance-aware review, not just merchandising.
+- Decide in advance who reads the results and how often stores receive them — collecting feedback with no visible action erodes response quality quickly.

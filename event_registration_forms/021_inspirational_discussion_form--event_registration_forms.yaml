@@ -1,57 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: inspirational_discussion_form
+    title: Inspirational Discussion Group Registration
     pages:
     - id: 1
-      name: inspirational_topics
-      label: inspirational_topics
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Used for check-in and your name tag.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: inspirational_leaders
-      label: inspirational_leaders
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      name: email_address
+      label: Email Address
+      hint: Receives your confirmation plus venue details or the video-call link.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: inspirational_conversation
-      label: inspirational_conversation
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional - only used for short-notice schedule changes.
       type: text
       options: []
       required: false
     - id: 4
-      name: inspirational_leaderships
-      label: inspirational_leaderships
-      hint: null
-      type: text
+      name: session_date
+      label: Session Date
+      hint: Pick the discussion circle date you want from the published schedule.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: inspirational_participants
-      label: inspirational_participants
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attendance_mode
+      label: Attending In Person or Online
+      hint: Lets us set up the room and send you the correct joining link.
+      type: select_one
+      options:
+      - In person
+      - Online video call
+      required: true
     - id: 6
-      name: inspirational_outcomes
-      label: inspirational_outcomes
-      hint: null
-      type: text
-      options: []
+      name: first_time_attending
+      label: Have You Joined Us Before?
+      hint: Helps us greet newcomers warmly.
+      type: select_one
+      options:
+      - First time
+      - Attended before
       required: false
     - id: 7
-      name: inspirational_topics_2
-      label: inspirational_topics_2
-      hint: null
+      name: topic_suggestion
+      label: A Topic That Inspires You
+      hint: A story, quote, book, or personal experience you'd like the group to explore - a sentence or two is plenty.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: discussion_format_preference
+      label: Discussion Format Preference
+      hint: How you're most comfortable talking.
+      type: select_one
+      options:
+      - Small tables of 4-6
+      - One big circle
+      - Mostly listening
+      - No preference
+      required: false
+    - id: 9
+      name: participation_role
+      label: How Would You Like to Take Part?
+      hint: Choose your comfort level for the evening.
+      type: select_one
+      options:
+      - Just attending and listening
+      - Happy to share my own story
+      - Interested in helping facilitate a table
+      required: false
+    - id: 10
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Step-free access, captions, large-print materials, or anything else that helps you participate fully.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: notes_for_organizers
+      label: Notes for the Organizers
+      hint: Anything else worth knowing before the session.
       type: text
       options: []
       required: false

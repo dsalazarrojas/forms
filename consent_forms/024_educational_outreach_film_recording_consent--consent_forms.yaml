@@ -1,88 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: educational_outreach_film_recording_consent
+    title: Educational Outreach Recording Release
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: The person who may appear in the recordings.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_info_part_1
-      label: First Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: participant_info_part_2
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: participant_info_part_3
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: participant_info_part_4
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: participant_info_part_5
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: participant_permission
-      label: Participant Permission
-      hint: null
+      name: participant_is_minor
+      label: Participant Under 18
+      hint: If yes, a parent or legal guardian must complete this release.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
+    - id: 3
+      name: signer_role
+      label: Signer Role
+      hint: Your relationship to the participant.
+      type: select_one
+      options:
+      - I am the participant (adult)
+      - Parent of the participant
+      - Legal guardian of the participant
+      required: true
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: For questions and your signed copy of this release.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: event_name
+      label: Outreach Event Or Program
+      hint: The class, workshop, or event being recorded.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: event_location
+      label: Event Location
+      hint: Where the recording takes place.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: event_date
+      label: Event Date
+      hint: Date of the recorded session.
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: film_recording
-      label: Film Recording
-      hint: null
+      name: recording_types
+      label: What May Be Recorded
+      hint: Select every capture type you approve.
       type: select_multiple
       options:
       - Video
       - Audio
-      - Still images
-      - All of the above
-      required: false
+      - Still photographs
+      required: true
     - id: 9
-      name: filming_location
-      label: Filming Location
-      hint: null
+      name: usage_purposes
+      label: Approved Uses
+      hint: Select every purpose you approve for the material.
+      type: select_multiple
+      options:
+      - Classroom and teacher training
+      - Program website
+      - Social media posts
+      - Conference presentations
+      - Funder reports
+      required: true
+    - id: 10
+      name: distribution_reach
+      label: Distribution Reach
+      hint: How widely the material may be shared.
+      type: select_one
+      options:
+      - Internal use only
+      - Public website and social channels
+      - Public channels plus partner organizations
+      required: true
+    - id: 11
+      name: name_display_preference
+      label: Name Display Preference
+      hint: How your name may appear with the material.
+      type: select_one
+      options:
+      - First name only
+      - No name shown
+      - Full name shown
+      required: true
+    - id: 12
+      name: usage_duration
+      label: Usage Period
+      hint: How long this release stays in effect.
+      type: select_one
+      options:
+      - One year from signing
+      - Three years from signing
+      - Until I withdraw it in writing
+      required: true
+    - id: 13
+      name: compensation_acknowledgment
+      label: Voluntary Appearance Acknowledgment
+      hint: Confirms appearance is voluntary with no payment expected.
+      type: select_one
+      options:
+      - I understand appearing is voluntary and unpaid
+      required: true
+    - id: 14
+      name: consent_decision
+      label: Consent Decision
+      hint: Your decision about the recording described above.
+      type: select_one
+      options:
+      - I consent to the recording and uses selected
+      - I do not consent
+      required: true
+    - id: 15
+      name: signer_name
+      label: Electronic Signature
+      hint: Type your full legal name to sign this release.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: filming_date
-      label: Filming Date
-      hint: null
+      required: true
+    - id: 16
+      name: signature_date
+      label: Signature Date
+      hint: Date you completed this release.
       type: date
       options: []
-      required: false
-    - id: 11
-      name: filming_time
-      label: Filming Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true

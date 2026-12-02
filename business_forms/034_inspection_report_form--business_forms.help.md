@@ -1,45 +1,29 @@
-# inspection_report_form - Help Guide
+# Facility Inspection Report Form
+
 ## Purpose
-The inspection report form is designed to gather information for a comprehensive inspection report, which is used for various purposes such as documenting safety and compliance checks for workplaces or facilities, conducting inspections of construction sites, and recording property condition assessments for real estate transactions.
+
+This form captures a structured inspection report for workplaces, construction sites, or properties. It is used by inspectors, facilities managers, or compliance staff documenting what was inspected, when and where, who conducted the visit, and what was found. It collects the findings, the on-site compliance assessment, and any corrective actions or follow-up so the report can be reviewed and tracked without missing follow-through.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields marked with an asterisk (\*). These fields are marked as required and must be completed for the form to be valid.
-2. Select the relevant options from the dropdown menus for fields such as category, assigned_tool, form_ids, and output_format.
-3. Fill in the necessary details for fields such as title, description, assigned_location, and submitted_by.
+Enter a report title, the purpose and type of inspection, and the site location with the date and time. Add the inspector's contact details, summarize findings and the compliance status as observed on site, list any corrective actions with owners and dates, choose a follow-up date if needed, and add any additional comments before submitting.
 
 ## Field-by-Field Explanation
 
-* **title** (1, text, required): Enter a brief title for the inspection report.
-* **description** (2, text, required): Provide a description of the inspection report, including the purpose and scope of the inspection.
-* **category** (3, select_one, required): Select the category of the inspection report from the available options (Business Forms or Inspection Forms).
-* **assigned_tool** (4, select_one, required): Select the tool assigned to the inspection report from the available options (chatjimmy or Other).
-* **form_ids** (5, select_multiple, required): Select the form IDs that are relevant to the inspection report from the available options.
-* **property_condition** (6, date, required): Enter the date of the property condition assessment.
-* **safety_and_compliance_checks** (7, select_multiple, required): Select the safety and compliance checks performed during the inspection.
-* **construction_site** (8, select_multiple, required): Select the construction site that was inspected.
-* **property_condition_assessments** (9, select_multiple, required): Select the property condition assessments performed during the inspection.
-* **date_completed** (10, date, required): Enter the date the inspection was completed.
-* **time_completed** (11, time, required): Enter the time the inspection was completed.
-* **comments** (12, note, optional): Provide any additional comments or observations related to the inspection.
-* **email** (13, email, required): Enter the email address of the person completing the form.
-* **phone** (14, text, required): Enter the phone number of the person completing the form.
-* **output_file** (15, select_one, required): Select the format for the output file (PDF or Other).
-* **output_format** (16, select_one, optional): Select the format for the output file (pdf or Other).
-* **output_filename** (17, text, optional): Enter a name for the output file.
-* **output_path** (18, text, optional): Enter the path where the output file will be saved.
-* **assigned_user** (19, select_one, required): Select the user assigned to the inspection report from the available options (chatjimmy or Other).
-* **assigned_group** (20, select_multiple, required): Select the group assigned to the inspection report from the available options.
-* **assigned_date** (21, date, required): Enter the date assigned to the inspection report.
-* **assigned_time** (22, time, required): Enter the time assigned to the inspection report.
-* **assigned_location** (23, text, required): Enter the location assigned to the inspection report.
-* **submitted_by** (24, select_one, optional): Select the person who submitted the inspection report from the available options (user1 or Other).
-* **submitted_date** (25, date, optional): Enter the date the inspection report was submitted.
-* **submitted_time** (26, time, optional): Enter the time the inspection report was submitted.
+* **Report Title / Inspection Purpose / Inspection Type**: What is being reported and why — safety, maintenance, construction visit, property condition, or other.
+* **Site Location**: Address or facility identifier where the inspection occurred.
+* **Inspection Date / Time**: When the inspection took place.
+* **Inspector Name / Email / Phone**: Who performed the inspection and how to reach them. Phone is optional.
+* **Findings Summary**: Observed conditions, deficiencies, and items that passed.
+* **Compliance Status**: Compliant, Non-Compliant, Partially Compliant, or Needs Follow-Up as assessed on site. This reflects the inspector's observation, not a final regulatory determination.
+* **Corrective Actions Required**: What must be done, by whom, and by when. Leave blank if none.
+* **Follow-Up Date**: Re-inspection or check-back date if applicable.
+* **Additional Comments**: Free text for photo references, attachments handled separately, or reviewer notes.
+
+## Before publishing
+
+This form records observations — it does not itself certify safety, code compliance, or regulatory approval, and it should not be presented as satisfying any authority's inspection requirement. Require that findings flagged as non-compliant are escalated through your organization's safety or compliance workflow and that final determinations are made by the authority having jurisdiction or a qualified reviewer. Ensure inspections are conducted by trained personnel, retain reports for your stated record-retention period, and restrict access to those who need to act on corrective actions. Do not promise automated remediation or guarantees of future compliance based on submission alone.
 
 ## Tips
-* Make sure to review the form carefully before submitting it to ensure all required fields are completed.
-* Double-check the information entered in the form for accuracy and completeness.
-* If you have any doubts or questions about the form, please seek guidance from an authorized person.
-* This form is designed to be used by authorized personnel only.
+
+* Reference photos or attachments in the comments and store the files through your organization's document-management workflow rather than embedding them directly in the form.

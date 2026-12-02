@@ -1,113 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: digital_media_registration_form
+    title: Digital Media Press Registration Form
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Name as it should appear on your press badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Participant Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: event_type
-      label: Type of Event
-      hint: Please select an option
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: event_location
-      label: Event Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: participant_name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: participant_email
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Where your accreditation decision and event-day logistics are sent.
       type: email
       options: []
-      required: false
-    - id: 7
-      name: participant_phone
-      label: Phone
-      hint: null
+      required: true
+    - id: 3
+      name: phone_number
+      label: Mobile Phone Number
+      hint: Optional - useful on event day for schedule changes or access issues.
       type: text
       options: []
       required: false
+    - id: 4
+      name: outlet_name
+      label: Outlet or Channel Name
+      hint: The publication, station, podcast, or channel you're covering the event for. Independent creators may write "Independent".
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: media_type
+      label: Media Type
+      hint: Choose the category that best describes your coverage.
+      type: select_one
+      options:
+      - Print or newspaper
+      - Online publication or blog
+      - TV or broadcast
+      - Radio or podcast
+      - Photography
+      - Independent social content creator
+      required: true
+    - id: 6
+      name: role_on_team
+      label: Your Role
+      hint: What you'll primarily be doing at the event.
+      type: select_one
+      options:
+      - Reporter or journalist
+      - Photographer or videographer
+      - Editor or producer
+      - Host or presenter
+      required: true
+    - id: 7
+      name: work_sample_link
+      label: Link to Recent Work or Portfolio
+      hint: A URL to published coverage, a portfolio site, or channel page so we can verify credentials.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: participant_date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: coverage_focus
+      label: Planned Coverage Focus
+      hint: Briefly note which sessions, stages, or stories you plan to cover.
+      type: text
       options: []
       required: false
     - id: 9
-      name: participant_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: participant_media
-      label: Media
-      hint: null
+      name: equipment_planned
+      label: Equipment You'll Bring
+      hint: Select everything you plan to carry; venue security checks against this list at entry.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Professional camera and lenses
+      - Tripod or gimbal
+      - Audio recorder or microphones
+      - Lighting kit
+      - Laptop or tablet
+      - Live-streaming rig
+      required: false
+    - id: 10
+      name: interview_access_request
+      label: Interview Access Request
+      hint: Would you like us to help arrange interviews with speakers or organizers?
+      type: select_one
+      options:
+      - Yes, please arrange interview access
+      - No thank you
       required: false
     - id: 11
-      name: participant_media_type
-      label: Media Type
-      hint: null
+      name: accreditation_agreement
+      label: Accreditation Terms Acceptance
+      hint: Confirms you've read and accept the media guidelines, including filming restrictions and embargo rules.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I accept the accreditation terms
+      - I do not accept
+      required: true
     - id: 12
-      name: participant_agreement
-      label: Participant Agreement
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: participant_agreement_date
-      label: Agreement Date
-      hint: null
-      type: date
+      name: notes_for_press_office
+      label: Notes for the Press Office
+      hint: Anything else we should know, such as arrival window or accessibility needs.
+      type: text
       options: []
-      required: false
-    - id: 14
-      name: participant_agreement_status
-      label: Agreement Status
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -1,25 +1,31 @@
-# retail_shopping_experience_survey - Help Guide
+# Retail Store Shopping Experience Survey - Help Guide
+
 ## Purpose
-The retail_shopping_experience_survey form is designed to collect feedback from customers about their shopping experience at a retail store. This form is meant to gather insights on various aspects of the customer's visit, including their overall satisfaction, staff helpfulness, product quality, return policy, communication, store ATM, store hours, customer service, store layout, and staff friendliness.
+This survey captures how a shopping visit actually went: overall satisfaction, staff helpfulness and friendliness, product quality and selection, layout, return-policy clarity, and which services you used. It is aimed at customers who have just shopped at the store and takes about three minutes. Store managers use the results to spot staffing gaps, stock problems, and floor-layout issues location by location.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Answer each field according to your experience.
-2.  Select from the options provided for fields like customer_satisfaction, staff_helpfulness, product_quality, return_policy, communication, customer_service, and staff_friendly.
-3.  Enter a date for fields like store_atm and a time for store_hours if you have any information about those services.
-4.  Answer honestly, based on your actual experience.
+1. Rate your overall satisfaction first - it is the only required question.
+2. Answer the staff, product, layout, and policy questions based on this specific visit.
+3. Select the services you used and what communicated well; "none of these" options are there so you never have to guess.
+4. Add the date and approximate time of your visit so feedback can be matched to that day's conditions.
 
 ## Field-by-Field Explanation
-*   **Store Visit (Store Visit, number, not required)**: This field is meant to collect the number of times you visited the store.
-*   **Overall Satisfaction (Overall Satisfaction, select_one, not required)**: This field is designed to gauge your overall satisfaction after visiting the store.
-*   **Staff Helpfulness (Staff Helpfulness, select_multiple, not required)**: This field asks if the staff was helpful during your visit.
-*   **Product Quality (Product Quality, select_one, not required)**: This field inquires about the quality of the products you purchased or looked at during your visit.
-*   **Return Policy (Return Policy, select_one, not required)**: This field is meant to ask if the store had a clear return policy.
-*   **Communication (Communication, select_multiple, not required)**: This field asks if the store's communication was helpful during your visit.
-*   **Store ATM (Store ATM, date, not required)**: This field is meant to collect the time or day you used the store's ATM service, if you did.
-*   **Store Hours (Store Hours, time, not required)**: This field is meant to collect the time you visited the store.
-*   **Customer Service (Customer Service, select_multiple, not required)**: This field asks if the customer service was helpful during your visit.
-*   **Store Layout (Store Layout, select_one, not required)**: This field is meant to inquire about the store's layout and if it was clear and easy to navigate.
-*   **Staff Friendly (Staff Friendly, select_multiple, not required)**: This field asks if the store staff was friendly and welcoming during your visit.
-*   **Product Selection (Product Selection, select_one, not required)**: This field is meant to ask if the store had a wide selection of products.
+
+* **Visits This Month** (`store_visit`, number, optional): Roughly how many times you shopped here in the past month - helps separate regulars' impressions from one-time visits.
+* **Overall Satisfaction** (`customer_satisfaction`, select_one, required): Your bottom-line rating of the whole visit on a five-point scale from very satisfied to very dissatisfied.
+* **Staff Helpfulness** (`staff_helpfulness`, select_one, optional): How helpful staff were when you needed assistance. Choose "Did not interact with staff" if that applies.
+* **Product Quality** (`product_quality`, select_one, optional): Your rating of the quality of items you purchased or examined, from excellent to poor.
+* **Return Policy Clarity** (`return_policy`, select_one, optional): Whether the return policy was easy to find and understand. "Did not look for it" is a valid answer.
+* **What Communicated Well** (`communication`, select_multiple, optional): Every kind of information that was clear and accurate - signage and pricing, staff explanations, website accuracy, order updates, or none.
+* **Date of Visit** (`store_atm`, date, optional): The day you shopped, used to match your feedback to that day's staffing and stock situation.
+* **Time of Visit** (`store_hours`, time, optional): Approximate arrival time, which helps identify busy-period problems.
+* **Services Used** (`customer_service`, select_multiple, optional): Every service you used - checkout assistance, service desk, online order pickup, fitting rooms, restrooms, or none.
+* **Store Layout Ease** (`store_layout`, select_one, optional): Whether the store was easy to navigate: yes, somewhat, or no.
+* **Staff Friendliness** (`staff_friendly`, select_one, optional): How friendly and welcoming staff were, with a did-not-interact option.
+* **Product Selection Fit** (`product_selection`, select_one, optional): Whether the store carried what you came for: yes, mostly, or no.
+
+## Before Publishing
+- Tell customers whether the survey is anonymous before they start; honest ratings depend on it, especially for staff-related questions.
+- If you offer an incentive for completing the survey, keep it unconditional - never tie rewards to positive answers, and say so in the invitation.
+- These answers measure customer perception, not objective service performance. Do not use them alone to discipline individual employees.
+- Do not ask customers to upload receipts or enter payment details; this survey needs no personal or financial data beyond an optional visit date.

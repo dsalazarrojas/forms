@@ -1,82 +1,92 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: gym_branded_towel_restock_order_form
+    title: Gym Branded Towel Restock Order Form
     pages:
     - id: 1
-      name: gym_details
-      label: gym_details
-      hint: null
+      name: gym_name
+      label: Gym Name
+      hint: Name of the gym or fitness center placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_selections
-      label: product_selections
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Person we should contact about this order.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: Email for order confirmation and delivery updates.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number for delivery coordination if needed.
+      type: phone
+      options: []
+      required: true
+    - id: 5
+      name: towel_types
+      label: Towel Types to Restock
+      hint: Select all towel types you need. Quantities next.
       type: select_multiple
       options:
-      - Towel 1
-      - Towel 2
-      - Towel 3
-      required: false
-    - id: 3
+      - Hand Towels
+      - Gym Towels
+      - Bath Towels
+      - Microfiber Towels
+      required: true
+    - id: 6
+      name: quantities
+      label: Quantities Needed
+      hint: List each towel type with the quantity, for example Hand Towels x50.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: branding_option
+      label: Branding Option
+      hint: How you want your logo applied.
+      type: select_one
+      options:
+      - Embroidered Logo
+      - Screen Printed Logo
+      - No Branding
+      required: true
+    - id: 8
+      name: delivery_address
+      label: Delivery Address
+      hint: Full address where towels should be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: delivery_date
-      label: delivery_date
-      hint: null
+      label: Requested Delivery Date
+      hint: When you would like the order to arrive.
       type: date
       options: []
+      required: true
+    - id: 10
+      name: delivery_time_window
+      label: Preferred Delivery Time Window
+      hint: Select the time window that works for receiving the delivery.
+      type: select_one
+      options:
+      - Morning (8am - 12pm)
+      - Afternoon (12pm - 5pm)
+      - Anytime During Business Hours
       required: false
-    - id: 4
-      name: delivery_time
-      label: delivery_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: gym_details_2
-      label: gym_details_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: delivery_note
-      label: delivery_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: gym_details_3
-      label: gym_details_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: gym_details_4
-      label: gym_details_4
-      hint: null
+    - id: 11
+      name: special_instructions
+      label: Special Instructions
+      hint: Add packing, branding details, or delivery notes if any.
       type: text
       options: []
       required: false

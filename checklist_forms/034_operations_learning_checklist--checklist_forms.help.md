@@ -1,32 +1,39 @@
-# operations_learning_checklist - Help Guide
+# Operations Team Member Training Checklist - Help Guide
+
 ## Purpose
-This form is used to assess employee learning and development progress, leadership skills, and confidence levels, as well as gather feedback from supervisors and track completion dates and times.
+
+This checklist tracks which training modules a new operations team member has completed and how ready they are judged to be for independent work. It is used by operations supervisors and trainers during onboarding, from the first safety orientation through supervised shifts to final sign-off. It records completed modules, verified equipment skills, shadowing shifts, knowledge-check results, self-rated confidence, and the supervisor's written assessment. The finished document becomes part of the employee's training file and shows exactly what was — and was not — covered.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select your current progress on the "Checklist Progress" field.
-2. Choose your leadership skills from the "Team Leadership" list.
-3. Enter your current confidence level as a number.
-4. Provide feedback from your supervisor on the "Supervisor Feedback" field.
-5. Enter the date and time you completed the learning activity on the "Date Completed" and "Time Completed" fields, respectively.
+The employee and supervisor fill this in together as training progresses rather than in one sitting at the end. Check off modules only after the employee has both been taught them and demonstrated them back. Record shadowing shift counts and knowledge-check results as they happen, and let the employee choose their own confidence rating — supervisors comment in their own fields. Only the supervisor completes the sign-off fields once every planned module has a real outcome behind it.
 
 ## Field-by-Field Explanation
 
-* **Checklist Progress** (1): 
-Select the option that best represents your current progress in the learning activity.
-* **Team Leadership** (2): 
-Choose all that apply from the options, as this field is a multiple selection. The options represent leadership skills or competencies.
-* **Confidence Level** (3):
-	+ Enter a number between 0 and 100 to indicate your current confidence level.
-* **Supervisor Feedback** (4):
-	+ Enter any feedback or comments from your supervisor.
-* **Date Completed** (5):
-	+ Enter the date you completed the learning activity.
-* **Time Completed** (6):
-	+ Enter the time you completed the learning activity.
+* **Employee Name** (`employee_name`): Who this training record belongs to.
+* **Role Or Position** (`role`): The job the training prepares them for.
+* **Supervisor Name** (`supervisor_name`): Who owns the training plan.
+* **Training Start Date** (`start_date`): When onboarding began, which sets expectations for pace.
+* **Training Modules Completed** (`modules_completed`): The standard curriculum items, from safety orientation to escalation reporting.
+* **Equipment Use Verified By Supervisor** (`equipment_verified`): Whether hands-on equipment competence has actually been observed, not just taught.
+* **Shadowing Shifts Completed** (`shadowing_shifts`): How many supervised shifts the employee has worked.
+* **Knowledge Check Result** (`knowledge_check_result`): The score or outcome of the formal check.
+* **Employee Self-Rated Confidence** (`confidence_level`): The employee's own view of their readiness, in their words.
+* **Strengths Observed** (`strengths`): Skills already performing well, worth noting for future task assignment.
+* **Areas Needing Support** (`support_areas`): What still needs coaching before full independence.
+* **Supervisor Feedback** (`supervisor_feedback`): The overall narrative assessment and agreed next steps.
+* **Signed Off By** (`signed_off_by`): The accountable supervisor's name.
+* **Checklist Completion Date** (`completion_date`): When this record was finalized.
 
 ## Tips
-- Make sure to enter accurate and honest progress, leadership skills, and confidence level.
-- Provide clear and constructive feedback from your supervisor.
-- Enter the correct date and time completed, to the best of your ability.
+
+* Never pre-check modules "to save time" — unchecked boxes are what drive the training plan forward.
+* Pair every weakness noted in Areas Needing Support with a concrete next step and a date.
+* Revisit the checklist weekly during onboarding instead of treating it as a one-time formality.
+
+## Before publishing
+
+* Customize the module list to your actual operations curriculum before publishing; delete anything you do not teach.
+* Completing this checklist records internal training only. It does not certify legal competence to operate regulated equipment or satisfy licensing requirements unless your program itself is accredited — keep statutory certifications separate.
+* Do not use this form for disciplinary records or performance-improvement documentation; it covers training progress only.
+* Follow your HR retention policy for training files and restrict access to supervisors and HR staff.

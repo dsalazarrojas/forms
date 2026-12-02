@@ -1,215 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: health_check_up_appointment_form
+    title: Health Check-Up Appointment Request
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: As shown on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: As shown on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: For patient identification only.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We'll send the appointment confirmation here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Best number to confirm or reschedule.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: doctor_name
-      label: Doctor's Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: medical_record_number
-      label: Medical Record Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: date_of_last_checkup
-      label: Date of Last Checkup
-      hint: null
+      name: preferred_date
+      label: Preferred Date
+      hint: Your first choice — we'll confirm availability by email or phone.
       type: date
       options: []
+      required: true
+    - id: 7
+      name: preferred_time
+      label: Preferred Time
+      hint: e.g., 9:00 AM, 10:30 AM — select a morning slot if you need fasting labs.
+      type: select_one
+      options:
+      - 8:00 AM
+      - 9:00 AM
+      - 10:00 AM
+      - 11:00 AM
+      - 1:00 PM
+      - 2:00 PM
+      - 3:00 PM
+      - Flexible
       required: false
+    - id: 8
+      name: appointment_type
+      label: Visit Type
+      hint: Choose the option that best describes your visit.
+      type: select_one
+      options:
+      - Annual health check-up
+      - Follow-up visit
+      - New patient visit
+      - Other
+      required: true
     - id: 9
-      name: time_of_last_checkup
-      label: Time of Last Checkup
-      hint: null
-      type: time
-      options: []
+      name: medical_specialty
+      label: Specialty or Department Requested
+      hint: Leave blank if you want general primary care.
+      type: select_one
+      options:
+      - Primary care / Family medicine
+      - Cardiology
+      - Dermatology
+      - Endocrinology
+      - General check-up (no preference)
+      - Other
       required: false
     - id: 10
-      name: medical_condition
-      label: Medical Condition
-      hint: null
+      name: preferred_doctor
+      label: Preferred Clinician
+      hint: Request a specific clinician if you have one; otherwise any available clinician will be assigned.
       type: text
       options: []
       required: false
     - id: 11
-      name: preferred_doctor
-      label: Preferred Doctor
-      hint: null
-      type: select_one
-      options:
-      - Dr. Smith
-      - Dr. Johnson
-      - Dr. Lee
-      required: false
-    - id: 12
-      name: preferred_time
-      label: Preferred Time
-      hint: null
-      type: select_multiple
-      options:
-      - 9:00 AM
-      - 10:00 AM
-      - 11:00 AM
-      required: false
-    - id: 13
-      name: preferred_date
-      label: Preferred Date
-      hint: null
-      type: select_multiple
-      options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      required: false
-    - id: 14
-      name: medical_specialty
-      label: Medical Specialty
-      hint: null
-      type: select_one
-      options:
-      - Cardiology
-      - Dermatology
-      - Endocrinology
-      required: false
-    - id: 15
-      name: appointment_type
-      label: Appointment Type
-      hint: null
-      type: select_multiple
-      options:
-      - New Patient
-      - Followup
-      - Emergency
-      required: false
-    - id: 16
-      name: appointment_status
-      label: Appointment Status
-      hint: null
-      type: select_one
-      options:
-      - Confirmed
-      - Pending
-      - Cancelled
-      required: false
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: assigned_doctor
-      label: Assigned Doctor
-      hint: null
-      type: select_one
-      options:
-      - Dr. Smith
-      - Dr. Johnson
-      - Dr. Lee
-      required: false
-    - id: 19
-      name: confirm_doctor
-      label: Confirm Doctor
-      hint: null
-      type: select_one
-      options:
-      - Dr. Smith
-      - Dr. Johnson
-      - Dr. Lee
-      required: false
-    - id: 20
-      name: confirm_date
-      label: Confirm Date
-      hint: null
-      type: select_multiple
-      options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      required: false
-    - id: 21
-      name: confirm_time
-      label: Confirm Time
-      hint: null
-      type: select_multiple
-      options:
-      - 9:00 AM
-      - 10:00 AM
-      - 11:00 AM
-      required: false
-    - id: 22
-      name: confirm_status
-      label: Confirm Status
-      hint: null
-      type: select_multiple
-      options:
-      - Confirmed
-      - Pending
-      - Cancelled
-      required: false
-    - id: 23
-      name: confirm_reason
-      label: Confirm Reason
-      hint: null
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Brief description of concerns, symptoms, or preventive goals for this check-up.
       type: text
       options: []
       required: false
-    - id: 24
-      name: confirm_notes
-      label: Confirm Notes
-      hint: null
-      type: note
+    - id: 12
+      name: insurance_info
+      label: Insurance or Payment Method
+      hint: Optional — helps us check coverage before your visit.
+      type: text
       options: []
       required: false
-    - id: 25
-      name: confirm_appointment
-      label: Confirm Appointment
-      hint: null
+    - id: 13
+      name: accessibility_needs
+      label: Accessibility or Language Needs
+      hint: Interpreter, wheelchair access, or other accommodations we should prepare.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: consent_acknowledgement
+      label: I understand this is a request and I will receive a confirmation before the appointment is final.
+      hint: Your appointment is not confirmed until the clinic contacts you.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - I understand
+      required: true

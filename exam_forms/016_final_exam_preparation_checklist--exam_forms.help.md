@@ -1,33 +1,33 @@
-# final_exam_preparation_checklist - Help Guide
+# Final Exam Preparation Checklist - Help Guide
+
 ## Purpose
-This form is designed to help individuals prepare for a final exam by providing a checklist of key areas to review and prepare for the exam. It is intended to be completed by the individual taking the exam to ensure they are adequately prepared.
+This checklist helps students plan and self-assess their preparation for a final exam one to two weeks before test day. It captures the exam's date, time, and location, how much of the syllabus has been reviewed, which preparation activities are done, and what remains to be studied. Advisors, teachers, or academic support staff review submissions to find students who need tutoring or schedule help before it is too late.
 
 ## How To Complete This Form
-To complete this form, simply go through each page and fill in the relevant information for each section. You may refer to your notes, textbooks, or other resources as needed to answer each question. If a field is not relevant or required, you can skip it.
+1. Enter your name, course, and the exam details exactly as they appear on your official exam schedule.
+2. Estimate what percentage of the course material you have reviewed.
+3. Rate your confidence and mark every preparation activity you have finished.
+4. Write a concrete revision plan for the days you have left.
+5. Say whether you want tutoring help and note anything blocking your preparation.
 
 ## Field-by-Field Explanation
-- **Study Progress** (`study_progress`, number, required: false): Enter your current progress in your studies, on a scale of 1-100.
-- **Exam Date** (`exam_date`, date, required: false): Enter the date of the exam, in the format `YYYY-MM-DD`.
-- **Confidence Level** (`confidence_level`, number, required: false): Rate your level of confidence in the material, on a scale of 1-100.
-- **Revision Plan** (`revision_plan`, text, required: false): Briefly describe your plan for reviewing and preparing for the exam, including any specific topics or areas of focus.
-- **Study Topics** (`study_topics`, select multiple, required: false): Select all relevant study topics that you have completed or plan to complete before the exam.
-  - `Yes` - You have completed this topic
-  - `No` - You have not completed this topic
-- **Study Resources** (`study_resources`, text, required: false): Enter any additional resources or materials you have used to study for the exam.
-- **Study Schedule** (`study_schedule`, text, required: false): Describe your plan for how you will continue to study and prepare for the exam leading up to the exam date.
-- **Exam Notes** (`exam_notes`, note, required: false): Add any additional notes or observations that may be relevant to your exam preparation.
-- **Tutors** (`tutors`, select one, required: false): Have you worked with or plan to work with a tutor for this exam?
-  - `Yes` - You have or plan to work with a tutor
-  - `No` - You do not have or plan to work with a tutor
-- **Exam Location** (`exam_location`, select one, required: false): Where do you plan to take the exam?
-  - `Yes` - This is the location you have or plan to use
-  - `No` - This is not the location you have or plan to use
-- **Confirm Exam Date** (`exam_date_confirmation`, date, required: false): Confirm the date of the exam, in the format `YYYY-MM-DD`.
-- **Confirm Exam Time** (`exam_time_confirmation`, time, required: false): Confirm the time of the exam, in the format `HH:MM AM/PM`.
-- **Exam Comments** (`exam_comments`, note, required: false): Add any additional comments or feedback about your exam preparation.
-- **Confirm Tutors** (`exam_tutors_confirmation`, select one, required: false): Have you confirmed the exam tutors?
-  - `Yes` - You have confirmed the exam tutors
-  - `No` - You have not confirmed the exam tutors
 
-## Tips
-This form should take approximately 10-15 minutes to complete. Please be as thorough as possible in your answers to ensure you are well-prepared for the exam.
+* **How To Use This Checklist**: Timing guidance - complete this one to two weeks before the final.
+* **Student Full Name**: Your roster name. Required.
+* **Course and Exam Name**: Course code and instructor so the right advisor sees it. Required.
+* **Exam Date**: From your official exam schedule. Required.
+* **Exam Start Time**: From your official exam schedule. Required.
+* **Exam Location**: Classroom, exam hall, testing center, or online. Required.
+* **Syllabus Reviewed (%)**: Honest estimate of material covered so far, 0-100. Required.
+* **Confidence Level**: 1 (not at all confident) to 5 (fully prepared). Required.
+* **Preparation Completed**: Check off finished activities like practice exams and review sessions.
+* **Study Resources Used**: Books, sites, apps, or campus services that helped.
+* **Revision Plan for Remaining Days**: Day-by-day plan between now and the exam. Required.
+* **Do You Need a Tutor?**: Yes triggers a follow-up from academic support.
+* **Anything Blocking Your Preparation?**: Optional obstacles your advisor can help remove.
+
+## Before publishing
+- Decide who reviews submissions (course instructor, academic advisor, or tutoring center) and set up notifications before opening the form; "Yes - please contact me" on the tutor question implies someone will actually respond.
+- Point students at your official exam schedule as the source of truth for date, time, and room - this checklist does not register anyone for an exam or change their seat.
+- If your school offers accommodations (extended time, quiet room), add a line pointing students to the disability services office rather than collecting medical details here.
+- Consider making Preparation Completed required if advisors need complete data for early-intervention reports.

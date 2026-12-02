@@ -1,29 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_evaluation_form
+    title: Vehicle Trade-In Appraisal Form
     pages:
     - id: 1
       name: vehicle_type
       label: Vehicle Type
-      hint: []
+      hint: The body style of the vehicle you are having appraised.
       type: select_one
       options:
       - Sedan
       - SUV
       - Truck
+      - Coupe
+      - Hatchback
+      - Van
+      - Other
       required: false
     - id: 2
       name: engine_size
       label: Engine Size
-      hint: null
+      hint: Engine displacement in liters, e.g. 2.5. Leave blank if unknown.
       type: number
       options: []
       required: false
     - id: 3
       name: transmission
       label: Transmission
-      hint: []
+      hint: How the vehicle shifts gears.
       type: select_one
       options:
       - Manual
@@ -33,7 +37,7 @@ inputSchema:
     - id: 4
       name: drive_type
       label: Drive Type
-      hint: []
+      hint: Which wheels receive power from the engine.
       type: select_one
       options:
       - Front Wheel Drive
@@ -43,38 +47,39 @@ inputSchema:
     - id: 5
       name: fuel_type
       label: Fuel Type
-      hint: []
+      hint: What powers the vehicle.
       type: select_one
       options:
       - Gasoline
       - Diesel
       - Hybrid
+      - Electric
       required: false
     - id: 6
       name: mileage
       label: Mileage
-      hint: null
+      hint: Current odometer reading in miles.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
       name: price
-      label: Price
-      hint: null
+      label: Asking Price
+      hint: Your target trade-in or sale value in US dollars, if you have one in mind.
       type: number
       options: []
       required: false
     - id: 8
       name: year
-      label: Year
-      hint: null
+      label: Model Year
+      hint: The model year shown on the vehicle registration, e.g. 2019.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: vehicle_condition
-      label: Vehicle Condition
-      hint: []
+      label: Overall Condition
+      hint: Your honest assessment before inspection.
       type: select_one
       options:
       - New
@@ -82,15 +87,15 @@ inputSchema:
       required: false
     - id: 10
       name: make_model
-      label: Make/Model
-      hint: null
+      label: Make and Model
+      hint: For example, Toyota Camry or Ford F-150.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: description
-      label: Description
-      hint: []
+      label: Vehicle Highlights
+      hint: Select all selling points that apply to this vehicle.
       type: select_multiple
       options:
       - Low mileage
@@ -101,110 +106,119 @@ inputSchema:
     - id: 12
       name: features
       label: Features
-      hint: []
+      hint: Select all comfort and technology features the vehicle has.
       type: select_multiple
       options:
       - Navigation system
       - Backup camera
       - Sunroof
+      - Heated seats
+      - Bluetooth audio
       required: false
     - id: 13
       name: color
-      label: Color
-      hint: []
+      label: Exterior Color
+      hint: The main exterior color of the vehicle.
       type: select_one
       options:
       - Red
       - Blue
       - Black
+      - White
+      - Silver
+      - Gray
+      - Other
       required: false
     - id: 14
       name: safety_features
       label: Safety Features
-      hint: []
+      hint: Select all safety equipment the vehicle is equipped with.
       type: select_multiple
       options:
       - Airbag system
       - Anti-lock braking system
       - Electronic stability system
+      - Backup camera
+      - Blind spot monitoring
       required: false
     - id: 15
       name: warranty
-      label: Warranty
-      hint: []
-      type: select_multiple
+      label: Warranty Coverage Remaining
+      hint: If the vehicle is still under a manufacturer or extended warranty, pick the time remaining.
+      type: select_one
       options:
       - 1 year or less
       - 2-3 years
       - 4-5 years
+      - None
       required: false
     - id: 16
       name: notes
-      label: Notes
-      hint: null
+      label: Condition Notes
+      hint: Describe dents, warning lights, mechanical issues, or recent repairs the appraiser should know about.
       type: note
       options: []
       required: false
     - id: 17
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we will send your completed appraisal.
       type: email
       options: []
-      required: false
+      required: true
     - id: 18
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: For questions while preparing your appraisal.
       type: text
       options: []
       required: false
     - id: 19
       name: address
       label: Address
-      hint: null
+      hint: Your mailing address on file, used for trade-in paperwork if you proceed.
       type: text
       options: []
       required: false
     - id: 20
       name: vehicle_image
-      label: Vehicle Image
-      hint: null
+      label: Vehicle Photo Links
+      hint: Paste links to photos of the exterior, interior, and odometer, one per line.
       type: text
       options: []
       required: false
     - id: 21
       name: date_purchased
       label: Date Purchased
-      hint: null
+      hint: When you bought the vehicle, from your title or bill of sale.
       type: date
       options: []
       required: false
     - id: 22
       name: purchased_at
-      label: Purchased At
-      hint: null
-      type: time
+      label: Purchased From
+      hint: The dealership or person you bought the vehicle from.
+      type: text
       options: []
       required: false
     - id: 23
       name: owner
-      label: Owner
-      hint: null
+      label: Current Owner Name
+      hint: The name on the vehicle title.
       type: text
       options: []
-      required: false
+      required: true
     - id: 24
       name: vehicle_number
-      label: Vehicle Number
-      hint: null
+      label: VIN
+      hint: The 17-character Vehicle Identification Number, found on the dashboard or door jamb.
       type: text
       options: []
       required: false
     - id: 25
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Anything else about the vehicle's history or why you are trading it in.
       type: text
       options: []
       required: false

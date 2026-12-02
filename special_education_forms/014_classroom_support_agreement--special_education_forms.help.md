@@ -1,6 +1,6 @@
 # Classroom Support Agreement - Help Guide
 ## Purpose
-The Classroom Support Agreement is a form used to document the support services provided to a student in a classroom setting. It outlines the specific services and accommodations needed for the student, as well as the support team members and parents/guardians involved.
+The Classroom Support Agreement documents the support services a student will receive in the classroom and records the consent of the adults involved. School staff use it to list the student's identifying information, the types and schedule of support (for example paraprofessional support, speech therapy, or academic intervention), the support team members, and any accommodations or modifications. It closes with the consent and electronic signatures of the parent or guardian, the classroom teacher, and a school administrator, so everyone has a shared record of what was agreed.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -12,8 +12,9 @@ To complete this form, follow these steps:
 5. List any accommodations or modifications needed for the student.
 6. Enter the name and contact information of the case manager.
 7. Enter the name and contact information of the paraprofessional (if applicable).
-8. Select the related service providers involved.
-9. Enter your own name and signature (as the classroom teacher, administrator, and parent/guardian).
+8. Enter the names of the related service providers (therapists or specialists) involved.
+9. Complete the parent or guardian agreement section, including consent.
+10. Have the classroom teacher, administrator, and parent or guardian each enter their full name as an electronic signature and the date of signing.
 
 ## Field-by-Field Explanation
 
@@ -71,3 +72,10 @@ To complete this form, follow these steps:
 - Be thorough and accurate when filling out the form.
 - Review the form before submitting it to ensure all required fields are completed.
 - If there are any questions or concerns, please contact the support team.
+
+## Before Publishing
+* **Not a legal or IEP document**: This agreement records support arrangements, but it does not replace a formal IEP, 504 plan, or special-education evaluation. Confirm that the services listed here match the student's current IEP or 504 plan, and do not present the form as creating legal rights on its own.
+* **Student-privacy rules**: The form contains student personally identifiable information (name, ID, date of birth, classroom, and disability-related details). Handle submissions under the same privacy rules as student records, limit who can view them, and store them with the rest of the confidential student file.
+* **Consent boundaries**: The parent or guardian consent question records agreement to the services listed, but it cannot substitute for a school team's decision about eligibility for special education services. If a parent answers "No - I need to discuss further," route the form to the case manager for a follow-up conversation rather than closing the case.
+* **Signature validity**: Signatures are typed full names entered in a form. Confirm your district accepts electronic signatures for this type of agreement and that each signer is the person recorded in the field (teacher, administrator, and parent or guardian).
+* **Service accuracy**: Support frequency, duration, start, and review dates must reflect what is actually scheduled and funded. Keep the "Support End Date or Review Date" aligned with the district's review calendar so services are not unintentionally extended or dropped.

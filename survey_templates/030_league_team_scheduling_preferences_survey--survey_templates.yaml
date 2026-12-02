@@ -4,52 +4,98 @@ inputSchema:
     title: League Team Scheduling Preferences Survey
     pages:
     - id: 1
-      name: team_availability
-      label: team_availability
-      hint: null
+      name: team_name
+      label: Team Name
+      hint: Your team's official name as registered with the league.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: preferred_days
-      label: preferred_days
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: manager_name
+      label: Manager or Contact Name
+      hint: The person responsible for this team's schedule.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: preferred_times
-      label: preferred_times
-      hint: null
+      name: manager_email
+      label: Manager Email
+      hint: The address the league should send the finished schedule to.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: preferred_days
+      label: Preferred Weekdays
+      hint: Select every day your team is generally available to play.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: blackout_dates
-      label: blackout_dates
-      hint: null
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+      required: true
+    - id: 5
+      name: preferred_time_slots
+      label: Preferred Time Slots
+      hint: Select the time slots your team can most often play.
+      type: select_multiple
+      options:
+      - Morning (before noon)
+      - Early afternoon
+      - Late afternoon
+      - Early evening
+      - Late evening
+      required: true
+    - id: 6
+      name: fixed_constraints
+      label: Fixed Availability Constraints
+      hint: For example, "no games before 5 pm on weekdays" or "unavailable Tuesday evenings."
       type: text
       options: []
       required: false
-    - id: 5
-      name: conflict_avoidance
-      label: conflict_avoidance
-      hint: null
+    - id: 7
+      name: blackout_dates
+      label: Blackout Dates
+      hint: Dates your team cannot play, such as tournaments, holidays, or team trips.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: travel_distance
+      label: Travel Distance Preference
+      hint: How far your team is willing to travel for games.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Prefer games close to home
+      - Willing to travel within the region
+      - No preference
       required: false
-    - id: 6
-      name: team_conflict_avoidance
-      label: team_conflict_avoidance
-      hint: null
-      type: select_multiple
+    - id: 9
+      name: conflict_avoidance
+      label: Other Teams to Avoid
+      hint: Teams you would prefer not to be scheduled back-to-back with, if any.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: home_venue
+      label: Preferred Home Venue or Field
+      hint: If your team has a usual home field or venue, list it here.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: scheduling_priority
+      label: Scheduling Priority
+      hint: What matters most to your team when the league builds the season schedule?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Specific days matter most
+      - Specific times matter most
+      - Minimize travel distance
+      - Balancing by skill level
       required: false

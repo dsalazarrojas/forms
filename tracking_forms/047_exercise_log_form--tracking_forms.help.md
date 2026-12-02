@@ -26,7 +26,7 @@ The exercise log form is used to track and sync user exercise sessions.
 ### Step 3: Sync Session Details
 
 * **Synced with App** (`synced_with_app`, `select_one`, required): Confirm if the exercise session was synced with an app:
-	+ `True`
+	+ Yes
 	+ `False`
 * **Sync Status** (`sync_status`, `select_one`, optional): Select the sync status of the exercise session:
 	+ Syncing

@@ -1,34 +1,50 @@
-# direct_deposit_account_selection - Help Guide
+# Direct Deposit Account Selection Form - Help Guide
+
 ## Purpose
-The direct_deposit_account_selection form is used to select a direct deposit account for an employee. It captures information related to the employee's direct deposit account, including their ID, account details, and authorization status.
+
+This form lets an employee choose and confirm the bank account used for automatic deposits of their paycheck. The employee selects an account type, enters the account and routing numbers from their own bank, and authorizes the business to send their net pay by electronic transfer. The payroll team uses these details to set up the deposit and email a confirmation statement once the account is active.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have the necessary information to complete the form.
-2. Enter the Employee ID in the corresponding field.
-3. Select the direct deposit account from the dropdown list.
-4. Enter the bank account number and routing number.
-5. Choose whether direct deposit is authorized.
-6. Enter the date and time for direct deposit (if applicable).
-7. Add any additional notes or comments (if applicable).
+Have your bank account and routing numbers on hand before you start, because they can only be taken directly from your own bank statement or check.
+
+1. Read the **introduction** note so you know what this form is for.
+2. Enter your **Employee ID** as shown on your paystub.
+3. Under **Direct Deposit Account Selection**, choose whether the deposit goes to a checking, savings, or joint checking account.
+4. Type your **bank account number** and your bank's **9-digit routing number**, exactly as they appear on your statement or check.
+5. Mark the **deposit authorization** field to let your employer deposit into that account when due.
+6. Optionally set an **effective date** if the deposit selection should start on a specific pay period.
+7. Add any **notes** for the payroll team, and the **email** where your confirmation statement goes.
 
 ## Field-by-Field Explanation
-* **Direct Deposit Account Selection Form**: This is the main section where you can select the direct deposit account for the employee.
-* **Employee ID** (ID: 2, type: number, required: false): Enter the employee's unique ID number.
-* **Employee ID** (ID: 3, type: number, required: false): This field is a duplicate of the previous one, but with a different ID. This field is likely a duplicate and should not be filled out.
-* **Direct Deposit Account Selection** (ID: 4, type: select_multiple, required: false): Select the direct deposit account for the employee from the dropdown list.
-* **Bank Account Number** (ID: 5, type: text, required: false): Enter the bank account number for the selected direct deposit account.
-* **Routing Number** (ID: 6, type: text, required: false): Enter the routing number for the selected direct deposit account.
-* **Direct Deposit Authorization** (ID: 7, type: select_one, required: false): Choose whether direct deposit is authorized for the employee.
-* **Date** (ID: 8, type: date, required: false): Enter the date for direct deposit (if applicable).
-* **Time** (ID: 9, type: time, required: false): Enter the time for direct deposit (if applicable).
-* **Notes** (ID: 10, type: note, required: false): Add any additional notes or comments about the direct deposit account.
-* **Email** (ID: 11, type: email, required: false): Enter the employee's email address (if applicable).
 
-## Tips
+### Introduction (`introduction`):
+A note describing the purpose of the selection and what data the form captures.
 
-* Make sure to select the correct direct deposit account for the employee.
-* Double-check the bank account number and routing number for accuracy.
-* Ensure direct deposit is authorized for the employee.
-* Use the notes field to add any additional comments or information about the direct deposit account.
+### Employee ID (`employee\_id`):
+Your employee ID shown on your pay stub or employee badge.
+
+### Direct Deposit Account Selection (`account\_selection`):
+The type of bank account where your salary will be deposited, such as your checking account.
+
+### Bank Account Number (`bank\_account\_number`):
+The account number your bank uses, entered exactly as printed on your statement or checks.
+
+### Routing Number (`routing\_number`):
+The 9-digit routing number that identifies your bank, found under your checks or bank statement.
+
+### Deposit Authorization (`deposit\_authorization`):
+Authorizes your employer to electronically deposit your net pay when due; select Authorized to consent.
+
+### Effective Date (`effective\_date`):
+The date or pay period the direct deposit setting takes effect.
+
+### Notes (`notes`):
+Any note for the payroll team, such as an account that is closing.
+
+### Email (`email`):
+Where payroll sends the deposit confirmation statement.
+
+## Before publishing
+
+Do not finalize the effective financial setup until a payroll administrator verifies each submission against the employee's bank-issued records, since a mistake in an account or routing number can delay a paycheck. Never store bank account details in an unprotected spreadsheet or submit them to a form integration that keeps them in plain text, and use an encrypted transfer or payroll provider if you can. This form is not legal advice and does not guarantee a bank will approve the deposit; confirm with your payroll processor which account fields they require. Only an employee (or legal payee they authorize) should complete this form, and access to its entries should be restricted to the payroll team.

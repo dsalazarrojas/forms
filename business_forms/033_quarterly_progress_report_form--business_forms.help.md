@@ -1,27 +1,30 @@
-# quarterly_progress_report_form - Help Guide
+# Quarterly Progress Report Form
+
 ## Purpose
-The quarterly_progress_report_form is used to collect information on key performance indicators (KPIs), goals, and achievements of a company or organization during a quarter. This form is intended for internal reporting and evaluation purposes.
+
+This form captures a structured summary of what a team or department achieved during a single quarter. It is used by team leads, project managers, or department heads reporting to leadership and by reviewers tracking goals across quarters. It records the reporting period, key goals, accomplishments, challenges, metrics, and the plan for the next quarter.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Navigate to the first page (quarterly_progress_report_form_1) and review the available fields.
-2. For each page, fill in the required and optional fields as prompted.
-3. Review each field explanation below for guidance on what to enter.
+Select the reporting period and enter the team and preparer information with the submission date. List the quarter's key goals, then summarize accomplishments, challenges, and the metrics that show progress against targets. Outline next quarter's plan, choose an overall status, and add any supporting comments or document references before submitting.
 
 ## Field-by-Field Explanation
-* **first_page**: (text, required: false) This is the first page of the form. It serves as an introduction to the form and may contain any additional information or guidance on how to complete the form.
-* **second_page**: (text, required: false) This is the second page of the form. Enter any relevant information or comments related to the quarter's progress.
-* **third_page**: (text, required: false) This is the third page of the form. Enter any relevant information or comments related to the quarter's progress.
-* **fourth_page**: (text, required: false) This is the fourth page of the form. Enter any relevant information or comments related to the quarter's progress.
-* **fifth_page**: (text, required: false) This is the fifth page of the form. Enter any relevant information or comments related to the quarter's progress.
-* **sixth_page**: (text, required: false) This is the sixth page of the form. Enter any relevant information or comments related to the quarter's progress.
-* **seventh_page**: (text, required: false) This is the seventh page of the form. Enter any relevant information or comments related to the quarter's progress.
-* **eighth_page**: (text, required: false) This is the eighth page of the form. Enter any relevant information or comments related to the quarter's progress.
-* **ninth_page**: (text, required: false) This is the ninth page of the form. Enter any relevant information or comments related to the quarter's progress.
-* **tenth_page**: (text, required: false) This is the tenth page of the form. Enter any relevant information or comments related to the quarter's progress.
+
+* **Reporting Period**: Quarter and its months. File one report per quarter.
+* **Department or Team**: The unit this report covers.
+* **Prepared By / Report Date**: Who is submitting and when.
+* **Key Goals for the Quarter**: The 2-4 measurable objectives set at the start of the quarter.
+* **Accomplishments**: Completed work, launches, or milestones with brief results.
+* **Challenges and Risks**: What got in the way, what remains unresolved, and mitigations taken.
+* **Metrics Summary**: Core numbers with target vs. actual where relevant. Optional if metrics live in an attached dashboard.
+* **Plan for Next Quarter**: Priorities and milestones ahead, including any resource or dependency needs.
+* **Overall Status**: On Track, At Risk, Behind, or Completed — choose the best current fit.
+* **Additional Comments**: Extra context or links to supporting evidence.
+
+## Before publishing
+
+Decide who should see each report — quarterly reports often contain sensitive performance and financial context, so restrict viewing to authorized reviewers rather than publishing broadly. Make clear that the status field is a snapshot for prioritization, not a performance review or financial statement, and that metrics entered here should be reconciled against your system of record before being quoted externally. Require that preparers confirm figures with finance or data owners where needed, and store reports where prior quarters remain accessible for trend comparison. Tailor the reporting cadence and approvers to your organization's review cycle.
 
 ## Tips
-* Be concise and clear in your entries. Try to keep your answers brief and focused on the key points.
-* Review each section carefully before submitting the form to ensure you've captured all relevant information.
-* If unsure about any field, refer back to the form introduction or ask for clarification.
+
+* Keep each section concise and specific — prefer one concrete metric or outcome per bullet over general statements.

@@ -1,50 +1,38 @@
-<thinking>...thinking>
-This is a guide to help you understand and complete the Risk Control Maturity Survey form.
+# Risk Control Maturity Self-Assessment - Help Guide
 
-To determine a company's risk control maturity level, this survey evaluates the organization's risk control practices, processes, and measures. Please note that the purpose of this survey is to assess the risk control capabilities and maturity level of your organization, and the answers will help us understand how well your organization is managing risks.
-
-Before you start, ensure that you have completed this survey only once for your organization. Repeatedly filling out this survey may lead to duplicate or outdated data.
-
-<HR>
-
-# risk_control_maturity_survey - Help Guide
 ## Purpose
-The purpose of the Risk Control Maturity Survey is to assess the risk control capabilities and maturity level of your organization, evaluating its risk control practices, processes, and measures.
+This survey lets an organization assess how mature its own risk control practices are, answered by a risk manager, compliance lead, or similar owner of the risk function. It covers where the organization sits on a five-level maturity scale, which control activities are actually running, and where the gaps are. Teams typically use the results once per year to benchmark progress and prioritize improvements - it is a self-reflection exercise, not an external audit.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Go through each page of the form, and answer the questions according to your organization's current risk control practices and processes.
-2.  Answer the questions truthfully and accurately, without any bias or influence from external parties.
-3.  If you are unsure about any question, please ask for clarification or skip it, and proceed with the rest of the form.
+1. Enter your organization's legal name, then your own name and role.
+2. Enter the date you are completing the assessment.
+3. Pick the maturity level that honestly describes current practice in "Overall Maturity Level" - choose based on what happens today, not what is planned.
+4. Describe your policy documentation status in "Policy Documentation".
+5. Tick every activity that genuinely runs on a regular basis in "Control Activities in Place"; leave off anything that exists on paper only.
+6. Say how incidents are recorded in "Incident Tracking".
+7. If there was a last formal review, enter its date.
+8. Summarize strengths and improvement priorities in your own words (both optional).
+9. Rate your confidence in the accuracy of these answers in "Confidence in Answers".
 
 ## Field-by-Field Explanation
 
-*   **Risk Control Maturity** (1): This field asks for a numerical value to represent your organization's current risk control maturity level.
-*   **Organizational Level** (2): This field asks for the level of risk control implementation in your organization. Please select the level that best describes your organization's current risk control practices.
-*   **Risk Control Practices** (3): This field asks for the risk control practices that your organization currently uses. Enter your answers in the provided space, and please be specific and clear.
-*   **Risk Management Approach** (4): This field allows you to describe your organization's risk management approach. Enter your answer in the provided space, and please be specific and clear.
-*   **Process Maturity** (5): This field asks for a numerical value to represent your organization's current process maturity level.
-*   **Risk Control Capabilities** (6): This field asks for the risk control capabilities that your organization currently has. Select all the capabilities that apply to your organization.
-*   **Risk Management Process** (7): This field asks for the risk management process currently used by your organization. Select the process that best describes your organization's current risk management practices.
-*   **Risk Assessment** (8): This field asks for a numerical value to represent your organization's current risk assessment level.
-*   **Risk Management Plan** (9): This field asks for the risk management plan currently in place in your organization. Select the plan that best describes your organization's current risk management practices.
-*   **Risk Control Measures** (10): This field asks for the risk control measures that your organization currently has. Select all the measures that apply to your organization.
-*   **Review and Update** (11): This field asks for the date when your organization last reviewed its risk control practices. Enter the date in the format DD/MM/YYYY.
-*   **Risk Control Review** (12): This field asks for the date when your organization last reviewed its risk control practices. Enter the date in the format DD/MM/YYYY.
-*   **Risk Control Evaluation** (13): This field asks for the time when your organization last evaluated its risk control practices. Enter the time in the format HH:MM.
-*   **Risk Control Comment** (14): This field asks for any comments or feedback about your organization's risk control practices. Enter your comments in the provided space.
-*   **Risk Control Score** (15): This field asks for a numerical value to represent your organization's current risk control score.
-*   **Risk Control Rating** (16): This field asks for the rating of your organization's risk control practices. Select the rating that best describes your organization's current risk control practices.
-*   **Risk Control Recommendation** (17): This field allows you to provide any recommendations or suggestions for improving your organization's risk control practices. Enter your recommendations in the provided space.
-*   **Risk Control Score 1** (18), **Risk Control Score 2** (19), **Risk Control Score 3** (20): These fields ask for additional numerical values to represent your organization's risk control scores.
+* **Organization Name** (text, required): The legal name of the organization being assessed.
+* **Your Name** (text, required): The person completing the assessment.
+* **Your Role** (text, required): Your position, so results can be interpreted in context.
+* **Assessment Date** (date, required): When you completed this self-assessment.
+* **Overall Maturity Level** (select one, required): One of five levels, from ad hoc (Initial) to continuously improving (Optimized).
+* **Policy Documentation** (select one, required): Whether risk policies are approved, drafted, or absent.
+* **Control Activities in Place** (select multiple, required): Every regularly performed activity, from risk registers to internal audits.
+* **Incident Tracking** (select one, required): How incidents and near-misses are captured, if at all.
+* **Last Formal Review Date** (date, optional): When risk control practices were last formally reviewed.
+* **Key Strengths** (text, optional): What the organization's risk control currently does well.
+* **Improvement Priorities** (text, optional): The gaps you would address first.
+* **Confidence in Answers** (select one, required): High, Medium, or Low confidence that answers reflect reality rather than intention.
 
-<HR>
+Note: Fields marked required must be completed before submission; optional fields can be left blank.
 
-## Tips
-
-*   If you have any questions or need help with this form, please don't hesitate to contact us.
-*   Please ensure that you have completed this form accurately and truthfully to provide reliable data.
-*   This form is for the use of your organization only, and the data will not be shared with any external parties.
-
-I hope this guide helps you complete the Risk Control Maturity Survey form accurately and effectively. If you have any further questions or concerns, please don't hesitate to reach out to us.
+## Before Publishing
+- Circulate to exactly one accountable owner per organization - duplicate submissions from several departments will make benchmarking meaningless.
+- This survey is self-reported. Its results are not an audit opinion, a certification, or evidence you can present to regulators, insurers, or customers as proof of compliance.
+- Review the five maturity level definitions with stakeholders before launch so everyone grades against the same yardstick.
+- Encourage honest low scores: the point of the exercise is finding gaps, and inflating levels defeats the purpose of the next planning cycle.

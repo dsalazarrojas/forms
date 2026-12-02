@@ -1,114 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: easter_checklist
+    title: Easter Celebration Planning Checklist
     pages:
     - id: 1
       name: easter_date
-      label: Easter Date
-      hint: null
+      label: Celebration Date
+      hint: The day you are holding your gathering (Easter Sunday 2026 falls on April 5).
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: easter_time
-      label: Easter Time
-      hint: null
+      label: Start Time
+      hint: When guests should arrive; brunch events usually start mid-morning, dinners late afternoon.
       type: time
       options: []
-      required: false
+      required: true
     - id: 3
       name: easter_location
-      label: Easter Location
-      hint: null
+      label: Location
+      hint: Address or venue name, plus indoor or outdoor if weather could matter.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: easter_host
-      label: Host
-      hint: null
+      label: Host or Hosts
+      hint: Who is running the event; list every co-host so tasks can be divided clearly.
       type: text
       options: []
       required: false
     - id: 5
       name: easter_guests
-      label: Guests
-      hint: null
-      type: select_multiple
-      options:
-      - Guest 1
-      - Guest 2
-      - Guest 3
+      label: Guest List
+      hint: Names and headcount of expected attendees, including any children joining the egg hunt.
+      type: text
+      options: []
       required: false
     - id: 6
       name: easter_games
-      label: Games
-      hint: null
-      type: select_one
+      label: Games and Activities Planned
+      hint: Select every activity you want to run so supplies can be gathered ahead of time.
+      type: select_multiple
       options:
-      - Game 1
-      - Game 2
-      - Game 3
+      - Egg hunt
+      - Egg decorating station
+      - Egg-and-spoon race
+      - Sack race or bunny hop relay
+      - Bonnet or costume contest
+      - Pin the tail on the bunny
+      - Other (describe in notes)
       required: false
     - id: 7
       name: easter_cooking
-      label: Easter Cooking
-      hint: null
-      type: number
+      label: Menu and Cooking Plan
+      hint: Dishes you are serving, who brings what, and oven or grill timing for the day.
+      type: text
       options: []
       required: false
     - id: 8
       name: easter_decorations
-      label: Decorations
-      hint: null
+      label: Decorations Plan
+      hint: What you need to set up, such as table settings, banners, baskets, or outdoor signage.
       type: text
       options: []
       required: false
     - id: 9
       name: easter_invites
-      label: Invites
-      hint: null
+      label: Invitations and RSVPs
+      hint: How invites are going out and the RSVP deadline you asked guests to meet.
       type: text
       options: []
       required: false
     - id: 10
       name: easter_favors
-      label: Favors
-      hint: null
+      label: Party Favors and Prizes
+      hint: Treat bags, small gifts, or game prizes, and how many you still need to buy or assemble.
       type: text
       options: []
       required: false
     - id: 11
       name: easter_notes
-      label: Notes
-      hint: null
-      type: note
+      label: Planning Notes
+      hint: Anything not covered above, such as allergies among guests, rain backups, or shopping reminders.
+      type: text
       options: []
       required: false
     - id: 12
       name: easter_attachments
-      label: Attachments
-      hint: null
-      type: select_multiple
+      label: Reference Files Attached
+      hint: Have you attached recipes, a seating sketch, or inspiration photos to this record?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not needed
       required: false
     - id: 13
-      name: easter_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: easter_status
-      label: Status
-      hint: null
+      label: Planning Status
+      hint: Update as you go so co-hosts can see how ready the event is at a glance.
       type: select_one
       options:
-      - Status 1
-      - Status 2
-      - Status 3
+      - Planning
+      - In Progress
+      - Confirmed
+      - Completed
+      - Cancelled
       required: false

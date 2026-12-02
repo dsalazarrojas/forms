@@ -4,72 +4,65 @@ inputSchema:
     title: Employee Exit Interview Form
     pages:
     - id: 1
-      name: exit_interview_form
-      label: Exit Interview Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Your name as it appears on company records.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: The email address on file with the company.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: A number where we can reach you if we have follow-up questions.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: department
       label: Department
-      hint: null
+      hint: The team or department you're leaving.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: job_title
       label: Job Title
-      hint: null
+      hint: Your most recent job title at the company.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: exit_date
-      label: Exit Date
-      hint: null
+      label: Last Working Day
+      hint: Your final day with the company.
       type: date
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 7
       name: reasons_for_leaving
       label: Reasons for Leaving
-      hint: null
+      hint: Share the main reasons you're leaving, so the company can improve.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: suggestions_for_improvement
+      label: Suggestions for Improvement
+      hint: Anything the company could do better, based on your experience.
       type: text
       options: []
       required: false
     - id: 9
-      name: suggestions_for_improvement
-      label: Suggestions for Improvement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: new_job_title
-      label: New Job Title
-      hint: null
+      label: New Role
+      hint: The title of your next role, if you're comfortable sharing it.
       type: text
       options: []
       required: false

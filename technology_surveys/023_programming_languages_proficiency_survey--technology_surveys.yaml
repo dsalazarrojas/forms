@@ -1,237 +1,196 @@
 inputSchema:
   type: object
   properties:
-    title: programming_languages_proficiency_survey
+    title: Programming Languages Proficiency Survey
     pages:
     - id: 1
-      name: survey_language
-      label: Which language do you know?
-      hint: null
+      name: respondent_role
+      label: Your Primary Role
+      hint: Select the role that best describes you.
+      type: select_one
+      options:
+      - Student
+      - Software engineer or developer
+      - Data scientist or analyst
+      - IT or infrastructure
+      - Manager or team lead
+      - Researcher
+      - Hobbyist
+      - Other
+      required: true
+    - id: 2
+      name: experience_years_overall
+      label: Years of Programming Experience
+      hint: Select your total years of programming experience.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-3 years
+      - 3-5 years
+      - 5-10 years
+      - More than 10 years
+      required: true
+    - id: 3
+      name: languages_known
+      label: Languages You Know
+      hint: Select every programming language you have used.
+      type: select_multiple
+      options:
+      - Python
+      - JavaScript
+      - TypeScript
+      - Java
+      - C
+      - C++
+      - C#
+      - Go
+      - Rust
+      - Swift
+      - Kotlin
+      - Ruby
+      - PHP
+      - SQL
+      - R
+      - Other
+      required: true
+    - id: 4
+      name: primary_language
+      label: Primary or Most-Used Language
+      hint: Select the language you use most often in your daily work or study.
       type: select_one
       options:
       - Python
-      - Java
-      - C++
-      - C
       - JavaScript
+      - TypeScript
+      - Java
+      - C
+      - C++
       - C#
+      - Go
+      - Rust
       - Swift
+      - Kotlin
       - Ruby
+      - PHP
+      - SQL
+      - R
+      - Other
       required: false
-    - id: 2
-      name: language_proficiency
-      label: How proficient are you in this language?
-      hint: null
-      type: select_multiple
+    - id: 5
+      name: proficiency_level
+      label: Proficiency in Your Most-Used Language
+      hint: Select your proficiency level in the language you use most.
+      type: select_one
       options:
       - Beginner
       - Intermediate
       - Advanced
-      required: false
-    - id: 3
-      name: years_of_experience
-      label: How many years of experience do you have with the language?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: frequency_of_use
-      label: How frequently do you use the language in your daily work?
-      hint: null
+      - Expert
+      required: true
+    - id: 6
+      name: years_with_primary
+      label: Years With Your Most-Used Language
+      hint: Select how many years you have used your most-used language.
       type: select_one
       options:
-      - Never
-      - Rarely
-      - Occasionally
-      - Frequently
-      - Always
-      required: false
-    - id: 5
-      name: last_used
-      label: When did you last use the language?
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: last_project
-      label: What was your last project that you worked on with the language?
-      hint: null
-      type: text
-      options: []
+      - Less than 1 year
+      - 1-3 years
+      - 3-5 years
+      - 5-10 years
+      - More than 10 years
       required: false
     - id: 7
-      name: favorite_language
-      label: Which language do you like best?
-      hint: null
-      type: select_one
-      options:
-      - Python
-      - Java
-      - C++
-      - C
-      - JavaScript
-      - C#
-      - Swift
-      - Ruby
-      required: false
-    - id: 8
-      name: why_language
-      label: Why is Python your favorite language?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: favorite_language_2
-      label: Which of the following is the second favorite language that you enjoy
-        using?
-      hint: null
+      name: languages_learning
+      label: Languages You Are Learning
+      hint: Select any languages you are currently learning.
       type: select_multiple
       options:
       - Python
-      - Java
-      - C++
-      - C
       - JavaScript
+      - TypeScript
+      - Java
+      - C
+      - C++
       - C#
+      - Go
+      - Rust
       - Swift
+      - Kotlin
       - Ruby
+      - PHP
+      - SQL
+      - R
+      - Other
+      - None, I am not currently learning a language
+      required: false
+    - id: 8
+      name: tools_used
+      label: Tools or Frameworks You Use
+      hint: Select the kinds of tools and frameworks you work with regularly.
+      type: select_multiple
+      options:
+      - Web frameworks
+      - Data science or machine learning libraries
+      - Mobile frameworks
+      - Cloud platforms
+      - Databases
+      - Testing tools
+      - None
+      required: false
+    - id: 9
+      name: learning_method
+      label: How You Prefer to Learn New Languages
+      hint: Select how you prefer to learn a new language.
+      type: select_multiple
+      options:
+      - Online courses
+      - Documentation and tutorials
+      - Building personal projects
+      - Reading books
+      - Pair programming or mentoring
+      - Conferences or meetups
       required: false
     - id: 10
-      name: years_of_experience_2
-      label: How many years of experience do you have with your second favorite language?
-      hint: null
-      type: number
-      options: []
+      name: learning_frequency
+      label: How Often You Learn New Skills
+      hint: Select how often you typically pick up new technical skills.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - A few times a year
+      - Rarely
       required: false
     - id: 11
-      name: frequency_of_use_2
-      label: How frequently do you use your second favorite language?
-      hint: null
+      name: learning_goal
+      label: Main Goal for Improving Skills
+      hint: Select your main reason for improving your programming skills.
       type: select_one
       options:
-      - Never
-      - Rarely
-      - Occasionally
-      - Frequently
-      - Always
+      - Career advancement
+      - Building personal projects
+      - Current job requirements
+      - Switching careers
+      - Academic coursework
+      - Other
       required: false
     - id: 12
-      name: last_used_2
-      label: When did you last use your second favorite language?
-      hint: null
-      type: date
-      options: []
+      name: challenges
+      label: Biggest Challenges
+      hint: Select the biggest challenges you face when learning programming.
+      type: select_multiple
+      options:
+      - Lack of time
+      - Finding good learning resources
+      - Staying motivated
+      - Too many options to choose from
+      - Difficulty finding projects to practice on
+      - Other
       required: false
     - id: 13
-      name: last_project_2
-      label: What was your last project that you worked on with your second favorite
-        language?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: other_languages
-      label: Which other languages do you know?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: other_languages_list
-      label: List of other languages
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: other_languages_2
-      label: Do you have any other languages that you would like to learn?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: other_languages_2_list
-      label: List of languages to learn
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: other_languages_3
-      label: Which other language would you like to learn next?
-      hint: null
-      type: select_one
-      options:
-      - Python
-      - Java
-      - C++
-      - C
-      - JavaScript
-      - C#
-      - Swift
-      - Ruby
-      required: false
-    - id: 19
-      name: other_project_1
-      label: Would you like to work on a project with the next language you want to
-        learn?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 20
-      name: other_project_1
-      label: What type of project would you like to work on with the next language
-        you want to learn?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: other_project_2
-      label: What skills do you think you would need to learn to be proficient in
-        the next language you want to learn?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: other_project_3
-      label: What resources do you think you would need to learn the next language
-        you want to learn?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: other_project_4
-      label: What would you do if you had a chance to work on a project with the next
-        language you want to learn?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: other_project_5
-      label: Why would you like to learn the next language you want to learn?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: other_project_6
-      label: Why do you think you would benefit from learning the next language you
-        want to learn?
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any other feedback about your programming background or learning goals.
       type: text
       options: []
       required: false

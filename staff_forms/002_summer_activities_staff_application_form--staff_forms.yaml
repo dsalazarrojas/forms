@@ -6,178 +6,125 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address you want us to use to contact you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Enter the phone number where we can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: position_applied_for
       label: Position Applied For
-      hint: null
-      type: select_multiple
+      hint: Select the role you are applying for this summer.
+      type: select_one
       options:
       - Summer Camp Director
       - Activity Coordinator
       - Counselor
-      required: false
+      - Assistant Counselor
+      - Lifeguard
+      - Other
+      required: true
     - id: 6
-      name: availability_date
-      label: Availability Date
-      hint: null
+      name: availability_start_date
+      label: Earliest Available Start Date
+      hint: Enter the earliest date you can begin working.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: availability_time
-      label: Availability Time
-      hint: null
-      type: time
+      name: work_experience
+      label: Work Experience
+      hint: Summarize your relevant work history, including any previous camp or activity work.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
+      name: experience_with_children
+      label: Experience Working With Children
+      hint: Optional. Describe any experience supervising or instructing children or teens.
       type: text
       options: []
       required: false
     - id: 9
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
+      name: special_skills
+      label: Special Skills
+      hint: Optional. List skills such as first aid, swimming, arts, or sports that are relevant to the role.
       type: text
       options: []
       required: false
     - id: 10
-      name: special_skills
-      label: Special Skills
-      hint: null
+      name: relevant_education
+      label: Relevant Education
+      hint: Optional. List education or certifications relevant to the position.
       type: text
       options: []
       required: false
     - id: 11
-      name: work_experience
-      label: Work Experience
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone to contact in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: relevant_education
-      label: Relevant Education
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of the emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: references
-      label: References
-      hint: null
+      name: emergency_contact_relation
+      label: Emergency Contact Relation
+      hint: Enter how you are related to the emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: references_name
+      name: reference_name
       label: Reference Name
-      hint: null
+      hint: Optional. Enter the name of a professional reference.
       type: text
       options: []
       required: false
     - id: 15
-      name: references_phone
+      name: reference_phone
       label: Reference Phone
-      hint: null
+      hint: Optional. Enter the phone number of the reference.
       type: text
       options: []
       required: false
     - id: 16
-      name: references_relation
+      name: reference_relation
       label: Reference Relation
-      hint: null
+      hint: Optional. Enter how the reference knows you.
       type: text
       options: []
       required: false
     - id: 17
-      name: emergency_contact_relation
-      label: Emergency Contact Relation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitted_time
-      label: Submitted Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: status
-      label: Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted_user
-      label: Submitted By
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else you want the hiring team to know.
       type: text
       options: []
       required: false

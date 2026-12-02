@@ -1,35 +1,33 @@
-# corporate_workshop_quotation_form - Help Guide
+# Corporate Workshop Quotation Form — Help Guide
+
 ## Purpose
-The corporate workshop quotation form is designed to gather information from customers or prospects to generate quotations for corporate workshops. Fill out this form to provide your company's details, workshop requirements, and pricing preferences.
+
+This form requests a quotation for a corporate workshop. It is used by HR teams, managers, or event coordinators who need a price and scope proposal, and by the training provider who needs company details, topic, timing, headcount, and delivery format to build the quote.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your company's name and email address.
-2. Provide your phone number.
-3. Select the service option that best suits your requirements.
-4. Enter the date and time of the event.
-5. Specify the duration of the event.
-6. Choose your pricing option(s).
-7. Add any additional notes about your workshop requirements.
-8. If applicable, assign a specific tool or software for the workshop.
-9. Enter the output file name.
-10. Provide a unique identifier for your form submission (optional, but recommended for record-keeping purposes).
+
+1. Enter your company name, contact person, and email so we can address and send the quotation. Add a phone number if you want a faster follow-up.
+2. Choose the workshop topic and your preferred date, time, and duration.
+3. Tell us how many participants to expect and where the workshop should be delivered — onsite, at our center, or online.
+4. Add any learning objectives, equipment, or accessibility needs in Additional Requirements, then submit. We will reply with a detailed quote and availability.
 
 ## Field-by-Field Explanation
-* **Company Name**: Enter your company name to help us understand who the workshop is for.
-* **Email Address**: Your company email address will be used for communication purposes.
-* **Phone Number**: Provide your company's phone number so we can contact you with any questions or updates.
-* **Service Option**: Select the type of service you're interested in for your workshop (e.g., Option 1, Option 2, etc.).
-* **Date of Event**: Enter the date of the workshop or event.
-* **Time of Event**: Enter the time of the workshop or event.
-* **Duration of Event**: Specify the length of the workshop or event.
-* **Pricing Option**: Choose the pricing option that suits your needs (you can select multiple options if needed).
-* **Notes**: Add any additional comments or requirements about your workshop.
-* **Assigned Tool**: If specific tools or software are required for the workshop, please specify.
-* **Output File**: Enter a name for the output file (if applicable).
-* **Form IDs**: This field is for internal use; you can leave it blank unless instructed otherwise.
 
-## Tips
-- Double-check your information before submitting the form.
-- If you have any questions or need assistance, feel free to contact us.
-- You can submit multiple forms if you need to book multiple workshops or events.
+* **Company Name** (`company_name`, text, required): Legal or commonly used company name for the quote header.
+* **Contact Person** (`contact_name`, text, required): Name of the person handling this request.
+* **Email Address** (`email_address`, email, required): Where the quotation will be sent.
+* **Phone Number** (`phone_number`, text, optional): For clarifying scope or timing.
+* **Workshop Topic or Service** (`workshop_topic`, select_one, required): Leadership, team building, communication, D&I, technical training, or other.
+* **Preferred Date** (`date_of_event`, date, required): First-choice workshop date.
+* **Preferred Start Time** (`time_of_event`, time, optional): Desired start time.
+* **Duration** (`duration_of_event`, select_one, required): Half day, full day, multi-day, or to be decided.
+* **Number of Participants** (`number_of_participants`, number, required): Expected attendee count.
+* **Venue or Delivery Format** (`venue_or_delivery`, select_one, optional): Office, training center, offsite, virtual, or hybrid.
+* **Additional Requirements** (`additional_requirements`, text, optional): Objectives, AV needs, catering, or accessibility notes.
+
+## Before Publishing
+
+* **This is a quote request, not a confirmed booking.** State that submission does not reserve a date or price — you will confirm availability, final scope, and fees. Include how long a quote remains valid and your invoicing and cancellation terms.
+* **Customize the topic and venue lists.** Replace placeholder options with the workshops you actually deliver and the delivery formats you support. Add links to program descriptions or past workshop outlines if available.
+* **Clarify what the quote includes.** Before going live, decide and disclose whether travel, materials, catering, venue hire, and certificates are included or billed separately, so requesters can compare accurately.
+* **Handle business contact data properly.** You collect company and contact details for quoting only. Note who has access, how long you retain quotes, and that you will not use the data for unrelated marketing without consent.

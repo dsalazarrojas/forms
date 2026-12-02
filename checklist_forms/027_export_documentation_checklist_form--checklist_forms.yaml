@@ -1,137 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: export_documentation_checklist_form
+    title: Export Documentation Readiness Checklist
     pages:
     - id: 1
-      name: export_documentation_checklist
-      label: export_documentation_checklist
-      hint: null
-      type: note
+      name: company_name
+      label: Exporter Company Name
+      hint: The company shipping the goods.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_email
+      label: Contact Email
+      hint: Email for questions about this shipment's paperwork.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: shipment_reference
+      label: Shipment Or Order Reference
+      hint: Your internal order, PO, or booking number this checklist applies to.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: destination_country
+      label: Destination Country
+      hint: Country the goods are being shipped to.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: goods_description
+      label: Description Of Goods
+      hint: Plain-language description of the products in this shipment.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: hs_code
+      label: Commodity Code If Classified
+      hint: Working tariff code from your product master data; the customs broker confirms the final classification.
+      type: text
       options: []
       required: false
-    - id: 2
-      name: export_documentation_items
-      label: export_documentation_items
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: export_documentation_status
-      label: export_documentation_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 4
-      name: export_documentation_certifications
-      label: export_documentation_certifications
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: export_documentation_regulations
-      label: export_documentation_regulations
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: export_documentation_compliance
-      label: export_documentation_compliance
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 7
-      name: export_documentation_document_types
-      label: export_documentation_document_types
-      hint: null
-      type: select_one
+      name: documents_prepared
+      label: Documents Prepared
+      hint: Check every document you have drafted for this shipment.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Commercial invoice
+      - Packing list
+      - Bill of lading or air waybill
+      - Certificate of origin
+      - Export license or permit
+      - Insurance certificate
+      - Inspection certificate
+      - Other
       required: false
     - id: 8
-      name: export_documentation_documents_required
-      label: export_documentation_documents_required
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: export_documentation_documents_verified
-      label: export_documentation_documents_verified
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: export_documentation_delayed
-      label: export_documentation_delayed
-      hint: null
+      name: documents_verified
+      label: Verification Status
+      hint: How far along the cross-check of prepared documents against the booking is.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - All documents verified
+      - Partially verified
+      - Not yet started
+      required: false
+    - id: 9
+      name: screening_status
+      label: Export Screening Status
+      hint: Where your internal export-control screening stands before handing off to the broker.
+      type: select_one
+      options:
+      - Completed internally
+      - In progress
+      - Not applicable to this shipment
+      - Not started
+      required: false
+    - id: 10
+      name: special_requirements
+      label: Special Destination Requirements Identified
+      hint: Extra paperwork some countries require beyond standard documents.
+      type: select_multiple
+      options:
+      - Legalized or consular documents
+      - Phytosanitary or health certificate
+      - Certificate of free sale
+      - Translated documents
+      - Pre-shipment inspection
+      - None identified
       required: false
     - id: 11
-      name: export_documentation_notes
-      label: export_documentation_notes
-      hint: null
-      type: note
+      name: forwarder_name
+      label: Freight Forwarder Name
+      hint: The forwarder or broker handling this shipment, if assigned.
+      type: text
       options: []
       required: false
     - id: 12
-      name: export_documentation_export_date
-      label: export_documentation_export_date
-      hint: null
+      name: planned_ship_date
+      label: Planned Ship Date
+      hint: Date the cargo is scheduled to leave.
       type: date
       options: []
       required: false
     - id: 13
-      name: export_documentation_export_time
-      label: export_documentation_export_time
-      hint: null
-      type: time
+      name: document_deadline
+      label: Document Submission Deadline
+      hint: Last date documents can reach the forwarder without delaying the shipment.
+      type: date
       options: []
       required: false
     - id: 14
-      name: export_documentation_exporter
-      label: export_documentation_exporter
-      hint: null
-      type: select_one
+      name: gaps_identified
+      label: Gaps Or Delays Identified
+      hint: Anything currently blocking complete, accurate documentation.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Missing certificate of origin
+      - License or permit pending
+      - Invoice discrepancies
+      - Packing list mismatch
+      - Bank or letter-of-credit requirements
+      - No gaps identified
+      - Other
       required: false
     - id: 15
-      name: export_documentation_exporter_notes
-      label: export_documentation_exporter_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: export_documentation_exporter_address
-      label: export_documentation_exporter_address
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Details about gaps, deadlines, or instructions that do not fit the checkboxes.
       type: text
       options: []
       required: false

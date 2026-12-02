@@ -1,20 +1,35 @@
-# multi_stage_review_submission - Help Guide
+# Multi-Stage Review Submission - Help Guide
+
 ## Purpose
-The multi-stage review submission form is used to collect feedback and data at various stages of a review process. It is typically used for evaluations or reviews where users are expected to participate in multiple stages or rounds of feedback.
+
+This form collects submissions that move through multiple review stages — for example an initial draft, peer review, manager review, and final approval. It is used by project submitters to provide their work and context for the current stage, and by reviewers to understand what changed and what feedback is requested. Each submission represents one stage in the cycle.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Review the form carefully and ensure you are participating in the correct review stage.
-2. Fill out the form with your feedback and data according to the instructions provided in each stage.
-3. If you are unsure about any field, refer to the field-by-field explanation below for guidance.
+
+1. Enter your name, email, the project title, and the review stage you are submitting for, along with the submission date.
+2. Provide the document link or location so reviewers can find the work.
+3. Summarize key changes since the last stage, select the feedback areas you want reviewed, and set a requested deadline if one applies.
+4. Add any additional notes that will help reviewers evaluate this stage, then submit.
 
 ## Field-by-Field Explanation
 
-* **multi_stage_review_submission_1** (`number`, required: false): This field is used to record a numerical value related to the review stage.
-* **multi_stage_review_submission_2** (`select_one`, required: false): Select one of the provided options (Option 1, Option 2, Option 3) that best represents your feedback or opinion.
-* **multi_stage_review_submission_3** (`select_multiple`, required: false): Select one or more of the provided options (Option 1, Option 2) that best represent your feedback or opinion.
-* **multi_stage_review_submission_4** (`text`, required: false): This field is a text box for you to provide any additional information or comments related to the review stage.
-* **multi_stage_review_submission_5** (`number`, required: false): This field is used to record another numerical value related to the review stage.
-* **multi_stage_review_submission_6** (`date`, required: false): This field is used to record a date related to the review stage.
-* **multi_stage_review_submission_7** (`time`, required: false): This field is used to record a time related to the review stage.
-* **multi_stage_review_submission_8** (`note`, required: false): This field is a text box for you to provide any notes or additional comments related to the review stage.
+* **About This Review Submission** (`submission_intro`, note): Explains to complete fields for the current stage.
+* **Submitter Full Name** (`submitter_name`, text, required) / **Submitter Email** (`submitter_email`, email, required): Who is submitting.
+* **Project or Submission Title** (`project_title`, text, required): Title of the work being reviewed.
+* **Review Stage** (`review_stage`, select_one, required): Initial Draft, Peer Review, Manager Review, or Final Approval.
+* **Submission Date** (`submission_date`, date, required): Date of this stage submission.
+* **Document or File Link** (`document_link`, text, required): Link or location of the work.
+* **Key Changes Since Last Stage** (`key_changes`, text, optional): Summary of changes, or "First submission."
+* **Specific Feedback Requested** (`reviewer_feedback_request`, select_multiple, optional): Content, Structure, Design, Data, Compliance, Overall Recommendation.
+* **Requested Review Deadline** (`deadline`, date, optional): When feedback is needed.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else reviewers should know.
+
+## Tips
+
+* Submit one form per stage rather than combining multiple stages into a single submission.
+* In Key Changes, reference the prior stage's feedback so reviewers can confirm it was addressed.
+* If there is no hard deadline, leave the deadline field blank instead of entering an artificial date.
+
+## Before publishing
+
+Map the four stage names to your actual workflow before sharing — rename or remove stages that do not match your process. Decide where reviewers will record their decisions (this form captures the submission, not the approval outcome) and link to that workflow from the hosting page. Set expectations for review turnaround and who is notified at each stage, and ensure submission links respect your document-access controls. Retain staged submissions so the review history is auditable.

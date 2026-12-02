@@ -1,46 +1,37 @@
-# mechanical_engineer_job_application_form - Help Guide
+# Mechanical Engineer Job Application Form - Help Guide
 ## Purpose
-The Mechanical Engineer Job Application Form is designed to help mechanical engineers submit applications for job openings. This form collects information about the applicant's basic details, experience, qualifications, and job preferences.
+This form collects job applications from candidates interested in mechanical engineering positions. It is filled out by applicants applying for roles such as mechanical, design, development, testing, or research engineer. It gathers contact details, work history and qualifications, the position sought, and scheduling preferences so the hiring team can evaluate and shortlist candidates.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Ensure you have all the required information before starting to fill in the form.
-* Fill in the First Name field with your actual first name.
-* Fill in the Last Name field with your actual last name.
-* Enter your Email address for contact purposes.
-* Enter your Phone number for easy contact.
-* Attach a copy of your Resume for the hiring team to review.
-* Provide a brief description of your experience in the Experience field.
-* List your qualifications in the Qualifications field.
-* Select the Mechanical Engineer Role that best suits your expertise in the Mechanical Engineer Role field.
-* Enter your desired Job Title (if any).
-* Provide the number of years of experience you have in the field.
-* Mention your highest level of education achieved.
-* Specify your preferred Job Type (full-time, part-time, or freelance).
-* Indicate if you are Available to Relocate or not.
-* Choose your preferred Notice Period.
-* Select your preferred Available Start Date.
+To complete this form, follow the steps below:
+
+1. Enter your first and last name.
+2. Provide an email address and, optionally, a phone number.
+3. Paste a link to your resume.
+4. Summarize your relevant mechanical engineering experience.
+5. Optionally, list any certifications or specialized skills.
+6. Select the position you are applying for and enter your years of experience.
+7. Select your highest education level and the employment type you are seeking.
+8. Enter your preferred location, notice period, relocation availability, and earliest start date.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, `text`, Required): Enter your actual first name.
-* **Last Name** (`last_name`, `text`, Required): Enter your actual last name.
-* **Email** (`email`, `email`, Required): Enter your Email address for contact purposes.
-* **Phone** (`phone`, `text`, Required): Enter your Phone number for easy contact.
-* **Resume** (`resume`, `text`, Required): Attach a copy of your Resume.
-* **Experience** (`experience`, `text`, Required): Provide a brief description of your experience in the field.
-* **Qualifications** (`qualifications`, `text`, Required): List your relevant qualifications.
-* **Mechanical Engineer Role** (`mechanical_engineer_role`, `select_one`, Required): Select the Mechanical Engineer Role that best suits your expertise.
-* **Job Title** (`job_title`, `text`, Optional): Enter your desired Job Title.
-* **Years of Experience** (`years_of_experience`, `number`, Optional): Provide the number of years of experience you have in the field.
-* **Education** (`education`, `text`, Optional): Mention your highest level of education achieved.
-* **Job Type** (`job_type`, `text`, Optional): Choose your preferred Job Type (full-time, part-time, or freelance).
-* **Desired Location** (`desired_location`, `text`, Optional): Specify your preferred location for the job.
-* **Notice Period** (`notice_period`, `text`, Optional): Choose your preferred Notice Period.
-* **Available To Relocate** (`available_to_relocate`, `select_one`, Required): Indicate if you are Available to Relocate or not.
-* **Work Status** (`work_status`, `select_one`, Required): Select your preferred Work Status (full-time, part-time, or freelance).
-* **Available Start Date** (`available_start_date`, `date`, Optional): Choose your preferred Available Start Date.
-* **Available To Relocate** (`available_to_relocate`, `select_one`, Required): Indicate if you are Available to Relocate or not.
-* **Notice Period** (`notice_period`, `text`, Optional): Choose your preferred Notice Period.
-* **Available Start Date** (`available_start_date`, `date`, Optional): Choose your preferred Available Start Date.
+* **First Name**: Your legal first name.
+* **Last Name**: Your legal last name.
+* **Email**: The address we will use to contact you about your application.
+* **Phone**: An optional contact number for the hiring team.
+* **Resume Link**: A link to your resume on Google Drive, Dropbox, or your company portal.
+* **Relevant Experience**: A summary of your engineering experience, including industries and project types.
+* **Qualifications and Certifications**: Optional list of certifications, licenses, or specialized skills such as CAD software or FEA tools.
+* **Position Applying For**: The role you are applying for (Mechanical, Design, Development, Testing, or Research Engineer).
+* **Years of Experience**: Your total years of professional mechanical engineering experience.
+* **Highest Education Level**: Your highest completed level of education.
+* **Employment Type**: Whether you are seeking Full-time, Part-time, Freelance, or Contract work.
+* **Desired Location**: The city or region where you would like to work, if flexible.
+* **Notice Period**: How much notice you need to give your current employer.
+* **Available to Relocate**: Whether you are willing to relocate for this role.
+* **Available Start Date**: The earliest date you can start.
+
+## Before publishing
+Before making this form live, make sure your team is ready to receive resume links and can store applicant data securely, since submissions contain personal information. Review the form so it does not ask for protected characteristics unrelated to the job (such as age, marital status, or similar), and confirm it meets any equal-opportunity or local employment-law requirements that apply to your jurisdiction. If you collect applications continuously, add a note about how long you keep applications on file. Decide who owns the hiring mailbox so every submission is acknowledged in a timely way.

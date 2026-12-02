@@ -1,88 +1,53 @@
 # Social Support Assistance Request Form - Help Guide
+
 ## Purpose
-The Social Support Assistance Request Form is used to gather information from individuals or organizations requesting social support assistance within the organization.
+
+Social workers and intake staff use this form to record a request for social support assistance on behalf of an individual or family. It captures who needs help, the nature of the situation (including any known mental health conditions), emergency contact details, and the department or program the support is being requested from. The same record tracks the request through review so the team can see, at a glance, which submissions are still waiting and which have been approved or declined.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Fill in the requested personal and contact information of the individual or organization submitting the request.
-2. Select the mental health condition and/or crisis or issue being addressed.
-3. Provide a description of the crisis or issue.
-4. Fill in the submitter's department and name.
-5. Submit the form.
+1. Fill in the details of the person requesting support, including their name and contact information.
+2. Select any known mental health conditions and describe the current situation or crisis.
+3. Note any additional information that helps the team assess the request.
+4. Have the staff member entering the request add their name and department.
+5. Submit the form so it can move through the review workflow.
 
 ## Field-by-Field Explanation
-### 1. **Name** (`name`, `text`, required/optional): This is the name of the individual or organization submitting the request.
 
-### 2. **Email** (`email`, `email`, required/optional): This is the email address of the individual or organization submitting the request.
-
-### 3. **Phone** (`phone_number`, `text`, required/optional): This is the phone number of the individual or organization submitting the request.
-
-### 4. **Contact Name** (`contact_name`, `text`, required/optional): This is the name of the contact person responsible for the request.
-
-### 5. **Address** (`address`, `text`, required/optional): This is the address of the individual or organization submitting the request.
-
-### 6. **Emergency Contact Number** (`emergency_number`, `text`, required/optional): This is the emergency contact number of the individual or organization submitting the request.
-
-### 7. **Mental Health Condition** (`mental_health_condition`, `select_multiple`, required/optional): Select the mental health condition being addressed, such as Depression, Anxiety, or Substance abuse.
-
-### 8. **Description** (`mental_health_crisis_description`, `text`, required/optional): Provide a description of the crisis or issue being addressed.
-
-### 9. **Name 2** (`name_2`, `text`, required/optional): This is the name of the individual or organization submitting the request (if different from name field 1).
-
-### 10. **Email 2** (`email_2`, `email`, required/optional): This is the email address of the individual or organization submitting the request (if different from email field 1).
-
-### 11. **Phone Number 2** (`phone_number_2`, `text`, required/optional): This is the phone number of the individual or organization submitting the request (if different from phone number field 1).
-
-### 12. **Department** (`department`, `text`, required/optional): Select the department within the organization responsible for the request.
-
-### 13. **Submit Request** (`submit_request`, `date`, required/true): Select the date the request was submitted.
-
-### 14. **Additional Information** (`additional_info`, `text`, required/optional): Provide any additional information about the request.
-
-### 15. **Jotform** (`jotform`, `text`, required/true): This field is intended for internal use and does not apply to external users.
-
-### 16. **Reported By** (`reported_by`, `text`, required/true): This is the name of the individual or organization submitting the request.
-
-### 17. **Report Date** (`report_date`, `date`, required/true): Select the date the request was submitted.
-
-### 18. **Reviewed By** (`reviewed_by`, `text`, required/true): This is the name of the reviewer responsible for the review.
-
-### 19. **Review Status** (`review_status`, `select_one`, required/true): Select the review status of the request (New Submission, Submission in Progress, Submission Approved, Submission Declined).
-
-### 20. **Review Comments** (`review_comments`, `text`, required/optional): Provide any comments or feedback from the reviewer.
-
-### 21. **Follow-up** (`followup`, `text`, required/optional): This is a field for the reviewer to provide follow-up information.
-
-### 22. **Submitter Department** (`submitter_department`, `select_multiple`, required/true): Select the department within the organization submitting the request.
-
-### 23. **Department 2** (`department_2`, `select_multiple`, required/true): Select the department within the organization submitting the request (if different from submitter_department field).
-
-### 24. **Submitter Name** (`submitter_name`, `text`, required/true): This is the name of the individual or organization submitting the request.
-
-### 25. **Submitter Email** (`submitter_email`, `email`, required/true): This is the email address of the individual or organization submitting the request.
-
-### 26. **Submitter Phone** (`submitter_phone`, `text`, required/true): This is the phone number of the individual or organization submitting the request.
-
-### 27. **Submitted By** (`submitted_by`, `text`, required/true): This is the name of the individual or organization submitting the request.
-
-### 28. **Submit Date** (`submit_date`, `date`, required/true): Select the date the request was submitted.
-
-### 29. **Review Status2** (`review_status2`, `select_one`, required/true): Select the review status of the request (Awaiting Review, Approved, Declined).
-
-### 30. **Submitter Department2** (`submitter_department2`, `select_multiple`, required/true): Select the department within the organization submitting the request.
-
-### 31. **Submitter Name2** (`submitter_name2`, `text`, required/true): This is the name of the individual or organization submitting the request.
-
-### 32. **Submitter Email2** (`submitter_email2`, `email`, required/true): This is the email address of the individual or organization submitting the request.
-
-### 33. **Submit Date2** (`submit_date2`, `date`, required/true): Select the date the request was submitted.
+### 1. **Full Name** (`name`): The full name of the person requesting support.
+### 2. **Email** (`email`): The email address where the requester can be reached about this request.
+### 3. **Phone Number** (`phone_number`): A daytime phone number for the requester.
+### 4. **Contact Person** (`contact_name`): An alternate person who should be contacted about the request, if applicable.
+### 5. **Address** (`address`): The street address of the person requesting support, when relevant to the request.
+### 6. **Emergency Contact Number** (`emergency_number`): A family member or friend who can be reached in an emergency.
+### 7. **Mental Health Condition (if known)** (`mental_health_condition`): Select any conditions that apply. Leave blank if unknown or the requester prefers not to say.
+### 8. **Describe the Situation** (`mental_health_crisis_description`): A brief description of the current situation or crisis so staff can assess what support is needed.
+### 9. **Additional Information** (`additional_info`): Any other context that helps the team assess the request.
+### 10. **Department or Program Requested** (`department`): The department or program the support is being requested from.
+### 11. **Request Date** (`request_date`): The date the request is submitted.
+### 12. **Staff Member Submitting** (`submitter_name`): The name of the staff member entering the request.
+### 13. **Submitting Department** (`submitter_department`): The department the submitting staff member belongs to.
+### 14. **Staff Email** (`submitter_email`): The work email of the submitting staff member.
+### 15. **Staff Phone** (`submitter_phone`): The work phone of the submitting staff member.
+### 16. **Report Date** (`report_date`): The date the request was reported to the reviewing team.
+### 17. **Reviewed By** (`reviewed_by`): The name of the staff member who reviews the request.
+### 18. **Review Status** (`review_status`): The current stage of the request - New Submission, Submission in Progress, Submission Approved, or Submission Declined.
+### 19. **Review Comments** (`review_comments`): Notes from the reviewer about the decision.
+### 20. **Follow-Up Needed** (`followup`): Any follow-up actions that were agreed or scheduled.
 
 ## Tips
-* Ensure that you have the necessary permissions and approvals to submit on behalf of the individual or organization.
-* Review and understand the form's purpose and scope before submitting.
-* Complete each field accurately and thoroughly.
-* Follow-up with the individual or organization submitting the request as needed.
-* Keep in mind that this form is for internal use within the organization.
-* If you are an external user, do not fill out this form.
-* If you are unsure about any field, contact the designated department or contact person for clarification.
+
+- Only submit this form if you have the permission of the person it concerns, or are acting within your professional role.
+- Mental health information is sensitive. Complete the mental health fields only when the requester has shared that information willingly.
+- Review the request details for accuracy before submitting; follow up with the requester as needed.
+- If you are unsure whether a request qualifies for support, contact the reviewing team before submitting.
+
+## Before publishing
+
+- **Confidentiality and data protection:** This form collects mental health and crisis information, which is sensitive personal data. Decide before publishing who can view submissions, where the responses are stored, and how long they are retained. Do not publish the form with open access if it will be used to collect identifiable health information.
+- **Consent to share:** Confirm that submitters (or their legal representatives) understand the information will be shared with the social support team and are asked to consent where your jurisdiction or organization requires it.
+- **Compliance:** This template is not medical, legal, or regulatory advice, and does not by itself make your intake process HIPAA-, GDPR-, or otherwise compliant. Have your privacy and compliance team review how the collected data is handled.
+- **Crisis handling:** Include clear guidance for submitters experiencing an immediate crisis (for example, contact emergency services) rather than relying on this form as the only channel.
+- **Review workflow:** Make sure a real person reviews new submissions promptly, and that the review status options match your actual workflow before going live.

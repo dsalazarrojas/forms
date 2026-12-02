@@ -4,91 +4,72 @@ inputSchema:
     title: Machinery Lubrication Tube Order Form
     pages:
     - id: 1
-      name: machinery_lubrication_tube_order_form
-      label: machinery_lubrication_tube_order_form
-      hint: null
+      name: tube_size
+      label: Tube Size or Part Number
+      hint: Enter the lubrication tube size, such as 14 oz cartridge, or the part number from your catalog.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: machinery_lubrication_tube_order_form
-      label: tube_size
-      hint: null
+      name: quantity
+      label: Quantity
+      hint: Enter the number of tubes you need to order.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: machinery_lubrication_tube_order_form
-      label: quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: machinery_lubrication_tube_order_form
-      label: delivery_date
-      hint: null
+      name: delivery_date
+      label: Delivery Date
+      hint: Select the date you need the tubes delivered.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: machinery_lubrication_tube_order_form
-      label: delivery_address
-      hint: null
+      required: true
+    - id: 4
+      name: delivery_address
+      label: Delivery Address or Department
+      hint: Tell us where to send the order — a building, department, or full shipping address.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person responsible for this order.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: machinery_lubrication_tube_order_form
-      label: contact_person
-      hint: null
-      type: select_one
-      options:
-      - person 1
-      - person 2
-      - person 3
-      - person 4
-      - person 5
-      - person 6
-      - person 7
-      - person 8
-      - person 9
-      - person 10
-      - person 11
-      - person 12
-      - person 13
-      - person 14
-      - person 15
-      - person 16
-      - person 17
-      - person 18
-      - person 19
-      required: false
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email for order updates and delivery confirmation.
+      type: email
+      options: []
+      required: true
     - id: 7
-      name: machinery_lubrication_tube_order_form
-      label: total_cost
-      hint: null
-      type: number
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional — a phone number in case delivery needs to reach you directly.
+      type: text
       options: []
       required: false
     - id: 8
-      name: machinery_lubrication_tube_order_form
-      label: notes
-      hint: null
-      type: note
+      name: cost_center
+      label: Cost Center or Purchase Order Number
+      hint: Enter your cost center or PO number so the order can be billed correctly.
+      type: text
       options: []
       required: false
     - id: 9
-      name: machinery_lubrication_tube_order_form
-      label: email
-      hint: null
-      type: email
+      name: estimated_total_cost
+      label: Estimated Total Cost
+      hint: Optional — a rough total so finance can plan, if you know it.
+      type: number
       options: []
       required: false
     - id: 10
-      name: machinery_lubrication_tube_order_form
-      label: phone
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any special handling instructions or questions about this order.
       type: text
       options: []
       required: false

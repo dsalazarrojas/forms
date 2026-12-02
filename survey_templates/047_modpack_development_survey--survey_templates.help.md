@@ -1,61 +1,29 @@
-# Modpack Development Survey - Help Guide
+# Modpack Development Feedback Survey - Help Guide
+
 ## Purpose
-The Modpack Development Survey is a form designed to collect feedback from users about the development process of Modpacks. This form is used to gather information on user satisfaction, development challenges, and submission quality. Your input is crucial in helping us improve the Modpack development process.
+This survey collects feedback from people who build, maintain, or contribute to modpacks (collections of mods configured to work together, most commonly for games such as Minecraft). Pack owners, developers, and testers use it to report the challenges they face, their satisfaction with the development and submission process, and ideas for future improvements. The results help modpack teams prioritize fixes and new features. The form collects a role, experience level, open-ended feedback, and satisfaction ratings.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Answer all the questions truthfully and thoroughly.
-2. For the "Satisfaction" section, select the options that best describe your satisfaction with the development process.
-3. In the "Development Challenges" field, type in any challenges you faced during development.
-4. The "Feature Ideas" field is where you can share any ideas you have for improving the Modpack development process.
-5. Select "Yes" or "No" for the "Feature Ideas Uploads" field, depending on whether you have any file uploads to attach with your feature ideas.
-6. For the "Submission Rating" section, select the rating that best describes your overall satisfaction with the submission.
-7. In the "Submission Comments" field, type any additional comments or feedback you have about the submission.
-8. Select "Yes" or "No" for the "Submission Uploads" field, depending on whether you have any file uploads to attach with your submission comments.
-9. Finally, provide any additional comments or feedback you have in the "Submission Comments" field.
+1. Choose the role that best describes what you work on, then your level of experience.
+2. Describe the biggest challenges you face in modpack development.
+3. Rate your satisfaction with the development process and, if applicable, the submission process.
+4. Share any feature ideas you have, and note whether you plan to attach supporting files.
+5. Add any final comments, review your answers, and submit.
 
 ## Field-by-Field Explanation
-- **Satisfaction** (`satisfaction_survey`, select_multiple): This section is where you can express your satisfaction with different aspects of the development process. Select all the options that apply to you.
-  - Satisfied
-  - Dissatisfied
-- **Development Challenges** (`development_challenges`, text): Describe any challenges you faced during development.
-- **Feature Ideas** (`feature_ideas`, text): Share any ideas you have for improving the Modpack development process.
-- **Feature Ideas Comments** (`feature_ideas_comments`, note): Provide any additional comments or feedback on your feature ideas.
-- **Feature Ideas Uploads** (`feature_ideas_uploads`, select_one): Select "Yes" if you have file uploads to attach with your feature ideas.
-  - Yes
-  - No
-- **Satisfaction Rating** (`satisfaction_rating`, select_one): Select the rating that best describes your overall satisfaction with the development process.
-  - Satisfied
-  - Dissatisfied
-- **Submission Comments** (`submission_comments`, note): Type any additional comments or feedback you have about the submission.
-- **Submission Rating** (`submission_rating`, select_one): Select the rating that best describes your overall satisfaction with the submission.
-  - Good
-  - Fair
-- **Submission Uploads** (`submission_uploads`, select_one): Select "Yes" if you have file uploads to attach with your submission comments.
-  - Yes
-  - No
-- **Submission Rating Comments** (`submission_rating_comments`, note): Provide any additional comments or feedback on your submission rating.
-- **Submission Rating Satisfaction** (`submission_rating_satisfaction`, note): This field is reserved for internal use and should be left blank.
-- **Submission Rating Uploads** (`submission_rating_uplods`, select_one): This field is not relevant and should be left blank.
-  - Satisfied
-  - Dissatisfied
-- **Submission Rating Rating** (`submission_rating_rating`, select_one): Select the rating that best describes your overall satisfaction with the submission.
-  - Good
-  - Fair
-- **Submission Rating Rating Uploads** (`submission_rating_rating_uploads`, select_one): This field is not relevant and should be left blank.
-  - Good
-  - Fair
-- **Submission Rating Comments** (`submission_rating_comments`, note): Type any additional comments or feedback you have on your submission rating.
-- **Submission Rating Satisfaction** (`submission_rating_satisfaction`, note): This field is not relevant and should be left blank.
-- **Submission Rating Satisfaction Uploads** (`submission_rating_satisfaction_uploads`, select_one): This field is not relevant and should be left blank.
-  - Satisfied
-  - Dissatisfied
-- **Submission Rating Rating Rating** (`submission_rating_rating_rating`, select_one): This field is not relevant and should be left blank.
-  - Good
-  - Fair
+* **What Do You Do in Modpack Development?**: Your primary role, such as pack owner or mod author.
+* **How Long Have You Been Developing Modpacks?**: Your overall experience level.
+* **What Challenges Do You Face During Modpack Development?**: Open-ended description of your main obstacles.
+* **How Satisfied Are You With the Current Modpack Development Process?**: Overall satisfaction with building and maintaining packs.
+* **How Satisfied Are You With the Modpack Submission Process?**: Satisfaction with submitting a pack for review or publication; choose "Have not submitted" if this does not apply.
+* **What Features or Improvements Would You Like to See?**: Open-ended ideas for tools, formats, or workflows.
+* **Do You Have Files or Examples to Attach to Your Feature Idea?**: Indicates whether you plan to share supporting files.
+* **Any Other Feedback?**: Anything else you want the team to know.
 
 ## Tips
-* Please provide your honest and detailed feedback to help us improve the Modpack development process.
-* If you have any file uploads to attach with your feedback, select "Yes" for the relevant field.
-* If you have any questions or concerns, feel free to reach out to us at [support email].
+- Be specific in the challenges and feature idea fields - concrete examples such as "mod X conflicts with mod Y" are far more useful than general statements.
+- If you mention a crash or performance issue, describe the game version and modpack version if you know them.
+- Select "Yes" for the upload question only if you actually plan to send supporting files.
+
+## Before publishing
+This is a feedback survey aimed at a technical audience, so it may help to define "modpack" on the intro screen for respondents who are new to the community. Note that the upload question only records whether a respondent intends to share files - it does not attach files itself - so make sure the form or a follow-up email explains how files should be sent. Decide before publishing whether responses will be public or private, since respondents may share unreleased mod ideas. If you plan to contact respondents about their submissions, consider adding an optional email field to the form.

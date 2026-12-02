@@ -4,185 +4,139 @@ inputSchema:
     title: Website Handover Confirmation Form
     pages:
     - id: 1
-      name: website_handover_confirmation_form
-      label: Website Handover Confirmation
-      hint: null
+      name: website_url
+      label: Website URL
+      hint: Primary URL being handed over, include https
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_confirmation
-      label: Client Confirmation
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: designer_confirmation
-      label: Designer Confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
       name: transfer_date
       label: Transfer Date
-      hint: null
+      hint: Date ownership and editing access were transferred
       type: date
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: transfer_time
       label: Transfer Time
-      hint: null
+      hint: Approximate time the transfer was completed
       type: time
       options: []
       required: false
-    - id: 6
+    - id: 4
       name: transfer_method
       label: Transfer Method
-      hint: null
+      hint: How access was handed over
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: transfer_details
-      label: Transfer Details
-      hint: null
-      type: note
+      - CMS Ownership Transfer
+      - Domain and Registrar Transfer
+      - Hosting Account Handover
+      - Credentials Shared Securely
+      - Other
+      required: true
+    - id: 5
+      name: client_name
+      label: Client Name
+      hint: Person accepting responsibility for the site
+      type: text
       options: []
-      required: false
-    - id: 8
-      name: comments
-      label: Comments
-      hint: null
+      required: true
+    - id: 6
+      name: client_email
+      label: Client Email
+      hint: Email where final files and credentials were sent
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: client_phone
+      label: Client Phone
+      hint: Optional contact for urgent post handover questions
       type: text
       options: []
       required: false
+    - id: 8
+      name: designer_name
+      label: Designer Name
+      hint: Designer or agency handing over the site
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: email_address
-      label: Email Address
-      hint: null
+      name: designer_email
+      label: Designer Email
+      hint: Email of the designer for follow up support
       type: email
       options: []
       required: false
     - id: 10
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: hosting_details
+      label: Hosting Details
+      hint: Host, plan, and renewal date or instructions where to find them
       type: text
       options: []
       required: false
     - id: 11
-      name: website_url
-      label: Website URL
-      hint: null
+      name: domain_details
+      label: Domain And DNS Details
+      hint: Registrar, expiry, and any DNS notes the client should keep
       type: text
       options: []
       required: false
     - id: 12
-      name: client_name
-      label: Client Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: website_status
+      label: Website Status At Handover
+      hint: Current state of the site
+      type: select_one
+      options:
+      - Live and Verified
+      - Live With Minor Issues Noted Below
+      - Staging Ready For Client Review
+      - Offline Until Client Publishes
+      required: true
     - id: 13
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
-      options: []
+      name: deliverables_confirmed
+      label: Deliverables Confirmed
+      hint: Check each item handed over
+      type: select_multiple
+      options:
+      - Source Files or CMS Access
+      - Admin Credentials
+      - Domain and Hosting Access
+      - Analytics and Search Console
+      - Training or Documentation
       required: false
     - id: 14
-      name: client_phone
-      label: Client Phone
-      hint: null
+      name: next_steps
+      label: Next Steps and Support Window
+      hint: What happens next and how long limited support remains available
       type: text
       options: []
       required: false
     - id: 15
-      name: client_website
-      label: Client Website
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Outstanding issues or notes for the record
       type: text
       options: []
       required: false
     - id: 16
-      name: designer_name
-      label: Designer Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: designer_email
-      label: Designer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: designer_phone
-      label: Designer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: designer_website
-      label: Designer Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: website_status
-      label: Website Status
-      hint: null
+      name: client_confirmation
+      label: Client Confirmation
+      hint: Client confirms receipt and understanding of handover
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: website_url
-      label: New Website URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: new_domain
-      label: New Domain
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: hosting_details
-      label: Hosting Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      - I Confirm Receipt and Acceptance
+      - I Have Questions Before Accepting
+      required: true
+    - id: 17
+      name: designer_confirmation
+      label: Designer Confirmation
+      hint: Designer confirms all agreed deliverables have been provided
+      type: select_one
+      options:
+      - I Confirm All Deliverables Provided
+      - Handover Incomplete — See Comments
+      required: true

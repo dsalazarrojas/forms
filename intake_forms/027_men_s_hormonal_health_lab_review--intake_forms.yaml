@@ -17,64 +17,63 @@ inputSchema:
     - id: 1
       name: form_title
       label: Men's Hormonal Health Lab Review
-      hint: null
+      hint: This field displays the review title and is usually left unchanged.
       type: text
       options: []
       required: false
     - id: 2
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Enter the patient's full name exactly as it appears on their medical record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: lab_review_request
       label: Lab Review Request
-      hint: null
+      hint: Briefly describe why this lab review is being performed, such as a symptom, concern, or routine check.
       type: text
       options: []
       required: false
     - id: 4
       name: medical_history
       label: Medical History
-      hint: null
+      hint: Summarize the patient's relevant medical history, including prior lab findings, diagnoses, and surgeries.
       type: text
       options: []
       required: false
     - id: 5
       name: health_provider
       label: Health Provider
-      hint: null
+      hint: Enter the name of the healthcare provider who ordered the lab tests.
       type: text
       options: []
       required: false
     - id: 6
       name: patient_dob
       label: Patient DOB
-      hint: null
+      hint: Enter the patient's date of birth in MM/DD/YYYY format.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: medical_condition
       label: Medical Condition
-      hint: null
+      hint: Select the patient's relevant hormonal health condition, or choose Other to describe it.
       type: select_one
       options:
-      - Hypothyroidism
-      - Hyperthyroidism
-      - Thyroid Nodules
-      - Goiter
-      - Thyroid Cancer
-      - Thyroiditis
+      - Low Testosterone (Hypogonadism)
+      - Erectile Dysfunction
+      - Andropause
+      - Hyperprolactinemia
+      - Thyroid Disorder
       - Other (Please specify)
       required: true
     - id: 8
       name: lab_results
-      label: Lab Results
-      hint: null
-      type: select_multiple
+      label: Overall Lab Result
+      hint: Select the overall status of the patient's lab results.
+      type: select_one
       options:
       - Positive
       - Negative
@@ -84,49 +83,51 @@ inputSchema:
     - id: 9
       name: lab_review_date
       label: Lab Review Date
-      hint: null
+      hint: Enter the date the lab results were reviewed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: follow_up_recommendations
       label: Follow-up Recommendations
-      hint: null
+      hint: Enter recommended follow-up actions, such as repeat testing, lifestyle changes, or a specialist referral.
       type: text
       options: []
       required: false
     - id: 11
       name: patient_contact
       label: Patient Contact
-      hint: null
+      hint: Enter the patient's preferred phone number or email address.
       type: text
       options: []
       required: false
     - id: 12
       name: lab_review_comments
       label: Lab Review Comments
-      hint: null
+      hint: Add any general comments about the lab review.
       type: text
       options: []
       required: false
     - id: 13
       name: lab_test
       label: Lab Test
-      hint: null
+      hint: Select the specific lab test being reviewed.
       type: select_one
       options:
-      - TSH
-      - FT4
-      - FT3
-      - Free T4
-      - Ultrasonography
+      - Total Testosterone
+      - Free Testosterone
+      - Estradiol
+      - Luteinizing Hormone (LH)
+      - Follicle-Stimulating Hormone (FSH)
+      - Prolactin
+      - Sex Hormone-Binding Globulin (SHBG)
       - Other (Please specify)
       required: true
     - id: 14
       name: lab_test_result
       label: Lab Test Result
-      hint: null
-      type: select_multiple
+      hint: Select the result status for this lab test.
+      type: select_one
       options:
       - Positive
       - Negative
@@ -136,21 +137,21 @@ inputSchema:
     - id: 15
       name: lab_reviewer
       label: Lab Reviewer
-      hint: null
+      hint: Enter the name of the clinician who reviewed the lab results.
       type: text
       options: []
       required: false
     - id: 16
       name: follow_up_date
       label: Follow-up Date
-      hint: null
+      hint: Enter the scheduled date for the follow-up appointment.
       type: date
       options: []
       required: false
     - id: 17
       name: follow_up_status
       label: Follow-up Status
-      hint: null
+      hint: Select the current status of the follow-up.
       type: select_one
       options:
       - Completed
@@ -160,56 +161,56 @@ inputSchema:
     - id: 18
       name: lab_review_notes
       label: Lab Review Notes
-      hint: null
+      hint: Add clinical notes from the lab review session.
       type: text
       options: []
       required: false
     - id: 19
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: history_updates
+      label: History Updates
+      hint: Record any new medical history information gathered during this review.
       type: text
       options: []
       required: false
     - id: 20
       name: patient_medication
       label: Patient Medication
-      hint: null
+      hint: List the patient's current medications, including doses where known.
       type: text
       options: []
       required: false
     - id: 21
       name: lab_reviewer_notes
       label: Lab Reviewer Notes
-      hint: null
+      hint: Add the reviewer's clinical notes and interpretation of the results.
       type: text
       options: []
       required: false
     - id: 22
       name: lab_test_request
       label: Lab Test Request
-      hint: null
+      hint: Describe why this specific test was ordered.
       type: text
       options: []
       required: false
     - id: 23
       name: follow_up_provider
       label: Follow-up Provider
-      hint: null
+      hint: Enter the name of the provider who will conduct the follow-up.
       type: text
       options: []
       required: false
     - id: 24
-      name: lab_review_comments
-      label: Lab Review Comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other comments about the lab review or follow-up plan.
       type: text
       options: []
       required: false
     - id: 25
       name: follow_up_comments
       label: Follow-up Comments
-      hint: null
+      hint: Add any comments or observations about the follow-up procedure.
       type: text
       options: []
       required: false

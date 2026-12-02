@@ -1,43 +1,39 @@
-# supportive_parent_training_survey - Help Guide
+# Supportive Parent Training Survey - Help Guide
 
 ## Purpose
-The purpose of this form is to gather information from supportive parents about their experiences, needs, and thoughts on supporting their children's development and well-being.
+The Supportive Parent Training Survey gathers input from parents about their experiences, needs, and confidence levels so a parenting training program can be shaped around what families actually need. Parents complete it to share how they feel about day-to-day parenting tasks, where they would welcome support, and their interest in training. The results help program coordinators plan sessions and follow up with parents who want more information.
 
 ## How To Complete This Form
-To complete this form, please answer each question carefully and honestly. You may skip any questions that do not apply to you. If you have any difficulty understanding a question or need clarification, please ask for help.
+To complete this form, follow these steps:
+
+1. **Your Name**: Enter your name if you would like to be contacted about training (optional).
+2. **Interested in Training**: Select whether you would be interested in participating in supportive parenting training.
+3. **Parenting Experience**: Briefly describe your current experiences with parenting, if you are comfortable sharing (optional).
+4. **Parenting Confidence**: Choose the option that best describes your current confidence in handling day-to-day parenting tasks.
+5. **Current Stress Level**: Choose the option that best describes your current level of stress from parenting (optional).
+6. **Support From Others**: Select whether you have received parenting support from family, friends, or professionals (optional).
+7. **Areas Where Support Would Help**: Select every area where additional support or training would be helpful (optional).
+8. **Additional Comments**: Add any other comments or suggestions for the training program (optional).
+9. **Contact Email**: Enter your email address only if you would like to receive information about training (optional).
+10. **Preferred Contact Date**: Enter a date you would prefer to be contacted, if you asked for more information (optional).
 
 ## Field-by-Field Explanation
-
-* **supportive_parent_training_survey_page_1** (`supportive_parent_training_survey_page_1`, `note`, not required):
-	+ This section is a general welcome note and introduction to the survey.
-* **training_supportive_parenting** (`training_supportive_parenting`, `select_one`, not required):
-	+ Please select either "Yes" or "No" to indicate your willingness to participate in supportive parenting training.
-* **supportive_parent_training_survey_page_3** (`supportive_parent_training_survey_page_3`, `select_multiple`, not required):
-	+ Please select either "Yes" or "No" for each option that applies to you. For example, if you select "Yes" for "You feel overwhelmed by parenting responsibilities", you do not need to select "No" for any other option.
-* **training_supportive_parenting** (`training_supportive_parenting`, `text`, not required):
-	+ Please provide a brief description of your current experiences with supportive parenting.
-* **supportive_parent_training_survey_page_5** (`supportive_parent_training_survey_page_5`, `date`, not required):
-	+ Please enter a specific date for when you first became a parent.
-* **training_supportive_parenting** (`training_supportive_parenting`, `time`, not required):
-	+ Please select a specific time of day when you usually spend time with your child.
-* **supportive_parent_training_survey_page_7** (`supportive_parent_training_survey_page_7`, `email`, not required):
-	+ Please enter your email address if you would like to receive further support or training information.
-* **supportive_parent_training_survey_page_8** (`supportive_parent_training_survey_page_8`, `text`, not required):
-	+ Please provide any additional comments or suggestions for further support or training.
-* **supportive_parent_training_survey_page_9** (`supportive_parent_training_survey_page_9`, `number`, not required):
-	+ Please rate your current level of confidence in handling parenting tasks. (Scale: 0-5)
-* **supportive_parent_training_survey_page_10** (`supportive_parent_training_survey_page_10`, `select_one`, not required):
-	+ Please select "Yes" or "No" to indicate if you have received parenting support from others.
-* **supportive_parent_training_survey_page_11** (`supportive_parent_training_survey_page_11`, `select_multiple`, not required):
-	+ Please select "Yes" or "No" for each option that applies to you. For example, if you select "Yes" for "You feel overwhelmed by parenting responsibilities", you do not need to select "No" for any other option.
-* **supportive_parent_training_survey_page_12** (`supportive_parent_training_survey_page_12`, `text`, not required):
-	+ Please provide any additional comments or suggestions for further support or training.
-* **supportive_parent_training_survey_page_13** (`supportive_parent_training_survey_page_13`, `number`, not required):
-	+ Please rate your current level of stress from parenting. (Scale: 0-5)
-* **supportive_parent_training_survey_page_14** (`supportive_parent_training_survey_page_14`, `date`, not required):
-	+ Please enter a specific date for when you would like to receive further support or training.
+- **Your Name**: Optional, so coordinators can follow up if you ask for more information. Leave blank to remain anonymous.
+- **Interested in Training**: The main signal that tells coordinators whether to include you in program planning.
+- **Parenting Experience**: Your own description of what parenting is like for you right now. Only share what you are comfortable with.
+- **Parenting Confidence**: A general sense of how confident you feel. There is no right answer, and honesty is what makes the responses useful.
+- **Current Stress Level**: How stressed parenting is making you feel at the moment. This helps coordinators know how much support to offer.
+- **Support From Others**: Whether you already have support, so the program can build on what works.
+- **Areas Where Support Would Help**: The topics the program should cover. Select all that apply.
+- **Additional Comments**: Anything else you want the program team to know.
+- **Contact Email**: Used only to send information about training, not for any other purpose.
+- **Preferred Contact Date**: Lets you choose when it is convenient to be reached.
 
 ## Tips
-* Please answer honestly and accurately to the best of your ability.
-* If you have any questions or concerns, please ask for help.
-* This form is designed to be completed in a non-confrontational manner, and all answers will be treated with respect and care.
+- Answer honestly; the survey is meant to understand needs, not to judge responses.
+- You can skip any question you are not comfortable answering.
+- If a question is unclear, contact the program coordinator for help rather than guessing.
+- Your feedback helps shape training that will actually be useful to parents.
+
+## Before Publishing
+Before publishing this survey, be aware that it asks parents to reflect on stress and confidence, which can be sensitive subjects. Let parents know how the information will be used, keep responses confidential, and do not present the survey as a clinical assessment of parenting or child development. Review the questions with a program coordinator to make sure the wording is supportive and does not blame or judge parents, and allow respondents to skip questions they are not comfortable answering. Collect email addresses and preferred contact dates only from parents who opt in.

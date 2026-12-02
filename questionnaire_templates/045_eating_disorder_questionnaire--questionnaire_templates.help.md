@@ -1,45 +1,36 @@
-Eating Disorder Questionnaire Help Guide
-======================================
-
-# Purpose
-The Eating Disorder Questionnaire is a form designed to collect information about eating habits, emotional stressors, and eating patterns to help assess the presence of an eating disorder. This form is intended to be completed by individuals who are experiencing or suspecting they may be experiencing an eating disorder.
+# Eating Disorder Questionnaire - Help Guide
+## Purpose
+This questionnaire is for anyone who wants to reflect on their eating habits and how they feel about food, weight, or body shape. It asks about regular eating, skipped meals, food-related worry, and behaviors such as overeating, vomiting, laxative use, or exercise used to compensate for eating. The questions are meant to raise awareness and help a person decide whether to talk to a professional — they are not a diagnosis and do not replace a clinical assessment.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+To complete this form, follow these steps:
 
-1.  Review the form instructions and questions carefully.
-2.  Answer each question honestly to the best of your ability.
-3.  Be as detailed as possible in your responses.
+1. Read the intro note, which explains that this is a screening tool for your own awareness.
+2. Answer each question honestly, based on the past month or the time frame stated in the question.
+3. For the multi-select question about behaviors, choose only the items that apply to you.
+4. If you would like support information, answer Yes to the last question so the team can share resources.
+5. Remember you can stop at any time, and your answers are sensitive health information.
 
 ## Field-by-Field Explanation
+* **About This Questionnaire** (1, note, optional): An intro note explaining the questionnaire is a screening tool and is not a diagnosis.
+* **Age Group** (2, select_one, optional): Choose the range that includes your age.
+* **Do you usually eat regular meals?** (3, select_one, required): Answer No or Yes based on whether you eat roughly consistent meals or snacks through the day.
+* **In the past month, have you skipped meals on purpose?** (4, select_one, required): Count times you chose to skip a meal to control your weight or what you ate.
+* **How often do you worry about food or eating?** (5, select_one, required): Think about the past month when answering.
+* **How much of your typical day is taken up by thoughts about food, weight, or body shape?** (6, select_one, optional): Choose the option that comes closest.
+* **Which of the following have you done in the past 3 months?** (7, select_multiple, optional): Select all that apply, including "None of these" if nothing applies.
+* **Do your eating habits make you feel guilty, ashamed, or out of control?** (8, select_one, required): Choose the option that best describes how you feel.
+* **Are you concerned that your weight or eating habits are affecting your health?** (9, select_one, optional): This is about your own concerns, not what others think.
+* **How long have you had these concerns?** (10, select_one, optional): Roughly how long your current eating concerns have been present.
+* **Would you like information about eating disorder support resources?** (11, select_one, optional): Answer Yes to receive contact details for support services.
 
-*   **What is an eating disorder**:
-    *   Label: What is an eating disorder
-    *   Type: text
-    *   Description: This is the introduction section of the form where you will describe what you understand about eating disorders. Please provide a brief summary of your knowledge or concerns about eating disorders.
-*   **Demographic Information**:
-    *   Label: demographic_info
-    *   Type: number
-    *   Description: Please enter your age or a number corresponding to your age group (e.g. 18-24).
-*   **Do you eat irregularly?**:
-    *   Label: eating_habits
-    *   Type: select_one
-    *   Description: Please select 'Yes' if you have experienced irregular eating patterns, including eating at irregular times or consuming food for emotional reasons.
-*   **How many hours per week do you spend thinking about food or eating?**:
-    *   Label: emotional_stressors
-    *   Type: time
-    *   Description: Please enter the number of hours per week you spend thinking about food or eating.
-*   **Do you have any eating patterns that make you feel guilty or ashamed?**:
-    *   Label: eating_patterns
-    *   Type: select_multiple
-    *   Description: Please select 'Yes' if you experience any eating patterns that make you feel guilty or ashamed, such as binge eating, purging, or excessive exercise.
-*   **When did your eating disorder symptoms start?**:
-    *   Label: eating_disorder_history
-    *   Type: date
-    *   Description: Please enter the date when your eating disorder symptoms started.
+## Tips
+* Answer honestly — the questionnaire is most useful when it reflects your real experience.
+* You can leave optional questions blank if they are uncomfortable, and you can stop at any time.
+* If you are distressed by these questions or concerned about your eating, please reach out to a healthcare professional or a support helpline.
 
-**Tips**
-
-*   Be honest and detailed in your responses.
-*   If you are unsure about any question, please explain your reasoning.
-*   If you need help or support, please contact a healthcare professional.
+## Before Publishing
+* Present this form clearly as a self-screening and awareness tool. It does not diagnose an eating disorder and must not be described as a diagnostic assessment or as medical advice.
+* Provide up-to-date crisis and support resources (helplines or local services) in the intro and in the confirmation message, and make sure a staff member reviews responses that flag behaviors such as vomiting or laxative use.
+* Treat responses as sensitive health information: state who can see them, how long they are kept, and whether they are anonymous before publishing.
+* Have the wording reviewed by a mental health professional or your organization's health team before going live — question phrasing on this topic can cause harm if careless.

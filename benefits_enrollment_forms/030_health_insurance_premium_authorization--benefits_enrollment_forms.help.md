@@ -1,27 +1,28 @@
-# health insurance premium authorization - Help Guide
+# Health Insurance Premium Authorization Form - Help Guide
 ## Purpose
-This form is used to collect information and authorize health insurance premium payments. It is an essential part of the process to ensure that premium payments are accurate and up-to-date. Please complete the form carefully to provide the required information.
+This form lets employees authorize payroll deduction for their share of a health insurance premium during benefits enrollment or a qualifying change. It is used by benefits-eligible employees to confirm the coverage level and plan they want, provide an effective date, and record their authorization for HR and payroll. Each submission covers one employee's premium authorization for the plan year.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your personal information on the "User Information" page.
-2. Select the type of policy you are authorizing (Individual, Group, or Family).
-3. Provide payment information on the "Payment Information" page.
-4. Add your signature, which will be used as proof of authorization.
-5. Enter the date and time of the authorization.
+Enter your name, employee ID, department, and contact email exactly as they appear in HR records. Select the coverage level and enter the plan name from your enrollment worksheet, confirm your payroll deduction authorization, and add the estimated per-pay-period amount if you have it. Choose the requested effective date, type your full name as your signature, date it, and add any notes for Benefits before submitting to HR.
 
 ## Field-by-Field Explanation
-
-* **User Information (1)** (`user_info`, required: false): Enter your name, employee ID, and other relevant details as per your organization's policies.
-* **Policy Details (2)** (`policy_details`, required: false): Choose the type of policy you are authorizing (Individual, Group, or Family).
-* **Payment Information (3)** (`payment_info`, required: false): Enter the details of the payment, including the amount and payment method.
-* **Signature (4)** (`signature`, required: false): Provide your digital signature as proof of authorization.
-* **Date (5)** (`date`, required: false): Enter the date of the authorization.
-* **Time (6)** (`time`, required: false): Enter the time of the authorization.
+- **Employee Full Name** (required): Legal name on payroll — must match HR records to avoid processing delays.
+- **Employee ID** (required): ID used for payroll and benefits administration.
+- **Department** (optional): Helps HR route the form to the correct benefits coordinator.
+- **Contact Email** (required): For benefits questions or confirmation of processing.
+- **Coverage Type Requested** (required): Level of coverage you are authorizing — determines premium cost.
+- **Plan Name** (required): Specific health plan as listed in enrollment materials; confirm spelling.
+- **Payroll Deduction Authorization** (required): Your explicit authorization to deduct your premium share from payroll.
+- **Estimated Premium Amount** (optional): Per-pay-period figure from your worksheet — leave blank if you are unsure; HR will confirm.
+- **Requested Effective Date** (required): First pay period or coverage date this authorization should apply to.
+- **Typed Signature** (required): Your full legal name acting as your signature.
+- **Signature Date** (required): Date you are signing this authorization.
+- **Additional Notes** (optional): Anything HR should know — e.g., pending life event documentation.
 
 ## Tips
-* Please ensure that you have all the necessary information before filling out the form.
-* Double-check your entries for accuracy before submitting the form.
-* If you need help or have questions, contact your HR or Benefits Department.
-* This form is only for authorizing health insurance premium payments. If you need to make other types of payments, please use the relevant form for that purpose.
+- Confirm the plan name and coverage level against your open enrollment guide before authorizing — changes after the deadline may require a qualifying life event.
+- Keep a copy of the submitted form for your records until you see the deduction on your pay stub.
+- If you do not authorize at this time, Benefits will contact you to discuss alternatives; no deduction will occur without authorization.
+
+## Before publishing
+This form records an employee's authorization for payroll deduction; it does not itself enroll you in coverage, guarantee eligibility, or set premium rates — those are determined by HR, the carrier, and plan documents. Do not collect payment card numbers, bank routing numbers, or protected health details beyond what is listed — route those through secure payroll and carrier systems. Verify that authorization language, effective-date rules, and retention periods match your organization's HR policies and benefits plan year, and ensure signatures are stored securely with access limited to Benefits and Payroll staff. Have benefits counsel review the disclosure before publishing to confirm it matches your enrollment procedures and state requirements.

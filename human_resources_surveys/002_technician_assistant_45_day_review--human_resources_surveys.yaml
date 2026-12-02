@@ -15,54 +15,54 @@ inputSchema:
     title: Technician Assistant 45 Day Review
     pages:
     - id: 1
-      name: technician_assistant_45_day_review
-      label: New Technician Assistant 45-Day Review
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name so your review can be returned to you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: first_month_experience
-      label: How was your first month of work?
-      hint: null
+      name: overall_first_month
+      label: How Was Your First Month?
+      hint: Rate your overall experience during your first month as a technician assistant.
       type: select_one
       options:
-      - 1. Excellent
-      - 2. Satisfactory
-      - 3. Needs Improvement
-      required: false
+      - Excellent
+      - Satisfactory
+      - Needs Improvement
+      required: true
     - id: 3
-      name: comments
-      label: Further comments
-      hint: Please add any additional comments
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: first_month_comments
-      label: What did you learn in your first month as a technician assistant?
-      hint: null
+      name: what_i_learned
+      label: What Did You Learn?
+      hint: Share the specific knowledge and skills you gained during your first month.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: biggest_accomplishment
+      label: Biggest Accomplishment
+      hint: Describe your biggest accomplishment in the second month of your role.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: first_month_comments
-      label: What did you learn in your first month as a technician assistant?
-      hint: null
+      name: challenges_faced
+      label: Challenges Faced
+      hint: Describe any difficulties you encountered in your first 45 days.
       type: text
       options: []
       required: false
     - id: 6
-      name: second_month_comments
-      label: What do you see as your biggest accomplishment in your second month?
-      hint: null
+      name: support_needed
+      label: Support Needed
+      hint: Tell us what training, tools, or guidance would help you succeed going forward.
       type: text
       options: []
       required: false
     - id: 7
-      name: second_month_comments
-      label: What do you see as your biggest accomplishment in your second month?
-      hint: null
+      name: further_comments
+      label: Further Comments
+      hint: Add any other comments about your experience as a technician assistant.
       type: text
       options: []
       required: false

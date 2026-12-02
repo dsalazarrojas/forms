@@ -1,60 +1,39 @@
-# Wallpaper Request For Browser Extension - Help Guide
+# Wallpaper Request For Browser Extension
+
 ## Purpose
-This form is designed to collect information for wallpaper requests for browser extensions. It includes fields for user details, wallpaper description, tags, priority, due date, notes, status, and other relevant metadata.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form lets users of a browser extension request a custom wallpaper for their new tab page or theme. Extension users fill it out to describe the wallpaper they want, pick a style, and attach a reference image if they have one. The form collects the requester's name and email, the wallpaper style, a description of the design, an optional reference image, resolution and browser preferences, and any delivery deadline.
 
-1. Fill in your first name in the "FirstName" field.
-2. Enter your email address in the "Email" field.
-3. Provide a description of the design in the "DesignDescription" field.
-4. Upload the wallpaper by clicking on the "WallpaperUpload" field.
-5. Select the category from the list in the "Category" field.
-6. Add any relevant tags in the "Tags" field.
-7. Set the priority of the request in the "Priority" field.
-8. Enter the due date in the "DueDate" field.
-9. Add any additional notes in the "Notes" field.
-10. Select the person assigned to in the "AssignedTo" field.
-11. Enter the date submitted in the "SubmittedAt" field.
-12. Set the status of the request in the "Status" field.
-13. Add any additional notes about the status in the "StatusNote" field.
-14. Select the person who created the request in the "CreatedBy" field.
-15. Select the person who submitted the request in the "SubmittedBy" field.
-16. Enter the category tag in the "CategoryTag" field.
-17. Enter the due time in the "DueTime" field.
-18. Add any additional tags in the "TagsList" field.
-19. Add any additional notes in the "AdditionalNotes" field.
-20. Enter the date submitted in the "SubmittedDate" field.
-21. Add any additional notes about the person assigned to in the "AssignedToNote" field.
-22. Add any additional notes about the status in the "StatusNote" field.
-23. Add any additional notes about the category in the "CategoryNote" field.
-24. Enter the due time in the "DueTime" field.
-25. Enter the submitted time in the "SubmittedTime" field.
+## Before you start
 
-## Field-by-Field Explanation
+Have this information ready before you begin:
 
-* **FirstName** (`first_name`, text, required): Enter your first name.
-* **Email** (`email`, email, required): Enter your email address.
-* **DesignDescription** (`design_description`, text, required): Provide a description of the design.
-* **WallpaperUpload** (`upload_wallpaper`, text, required): Upload the wallpaper by clicking on this field.
-* **Category** (`category`, select_one, required): Select the category of the request.
-* **Tags** (`tags`, text, required): Add any relevant tags.
-* **Priority** (`priority`, number, required): Set the priority of the request.
-* **DueDate** (`due_date`, date, required): Enter the due date.
-* **Notes** (`notes`, note, required): Add any additional notes.
-* **AssignedTo** (`assigned_to`, select_one, required): Select the person assigned to.
-* **SubmittedAt** (`submitted_at`, date, required): Enter the date submitted.
-* **Status** (`status`, select_one, required): Set the status of the request.
-* **StatusNote** (`status_note`, text, required): Add any additional notes about the status.
-* **CreatedBy** (`created_by`, select_one, required): Select the person who created the request.
-* **SubmittedBy** (`submitted_by`, select_one, required): Select the person who submitted the request.
-* **CategoryTag** (`category_tag`, text, required): Enter the category tag.
-* **DueTime** (`due_time`, time, required): Enter the due time.
-* **TagsList** (`tags_list`, text, required): Add any additional tags.
-* **AdditionalNotes** (`additional_notes`, note, required): Add any additional notes.
-* **SubmittedDate** (`submitted_date`, date, required): Enter the date submitted.
-* **AssignedToNote** (`assigned_to_note`, text, required): Add any additional notes about the person assigned to.
-* **StatusNote** (`status_note`, text, required): Add any additional notes about the status.
-* **CategoryNote** (`category_note`, text, required): Add any additional notes about the category.
-* **DueTime** (`due_time`, time, required): Enter the due time.
-* **SubmittedTime** (`submitted_time`, time, required): Enter the submitted time.
+- An idea of the style and colors you want for your wallpaper.
+- A short description of the design, subject, or mood.
+- A reference image (JPG or PNG), if you have one you would like us to base the design on.
+- Your preferred resolution and the browser where you use the extension.
+
+## Completing the form
+
+Work through the fields in order. Required fields must be filled in before the form can be submitted.
+
+* **First Name** (required): Your first name, so we know who submitted the request.
+* **Email Address** (required): Where we can reach you about your request.
+* **Wallpaper Style** (required): Select the style of wallpaper you would like.
+* **Design Description** (required): Describe the wallpaper you have in mind, including colors, subjects, mood, or any reference details. The more specific you are, the closer the result will be to what you pictured.
+* **Upload a Reference Image** (optional): Attach a reference image if you have one. Accepted formats: .jpg or .png.
+* **Resolution Preference** (optional): Select the resolution you would like for the wallpaper.
+* **Browser or Platform** (optional): The browser where you use the extension.
+* **Requested Delivery Date** (optional): When you would like the wallpaper ready, if you have a deadline.
+* **Additional Notes** (optional): Add any other details that will help us create your wallpaper.
+
+Before submitting, confirm your email address is correct and that any reference image you upload belongs to you or is one you have permission to use.
+
+## Before publishing
+
+Review the following before you make this form live:
+
+- Upload limits: confirm the accepted formats and maximum file size for the reference image match what your extension team can actually receive, and update the Upload a Reference Image hint if they change.
+- Delivery expectations: be realistic about turnaround in any confirmation message. If the Requested Delivery Date field is offered, make sure your team can meet the deadlines users ask for, or remove the field if you cannot commit to specific dates.
+- Image rights: let submitters know that reference images must be their own or used with permission. State how uploaded images will be used and whether they will be kept after the wallpaper is created.
+- Result fidelity: a design made from a written description may not match the reference exactly. Set expectations in the confirmation message so users are not surprised when the finished wallpaper differs from the reference image.

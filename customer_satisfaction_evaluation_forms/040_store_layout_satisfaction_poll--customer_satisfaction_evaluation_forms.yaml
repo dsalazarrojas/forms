@@ -1,128 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: store_layout_satisfaction_poll
+    title: Store Layout Satisfaction Poll
     pages:
     - id: 1
-      name: store_layout_satisfaction
-      label: store layout
-      hint: null
-      type: note
+      name: visit_date
+      label: Date Of Your Visit
+      hint: Roughly when did you shop with us? Feedback is most useful close to the visit.
+      type: date
       options: []
       required: false
     - id: 2
       name: overall_satisfaction
-      label: overall satisfaction
-      hint: null
+      label: Overall Satisfaction With The Store Layout
+      hint: How well does the store work for you as it is arranged today?
       type: select_one
       options:
-      - Very Dissatisfied
-      - Somewhat Dissatisfied
+      - Very dissatisfied
+      - Somewhat dissatisfied
       - Neutral
-      - Somewhat Satisfied
-      - Very Satisfied
-      required: false
+      - Somewhat satisfied
+      - Very satisfied
+      required: true
     - id: 3
-      name: layout_improve
-      label: layout improve
-      hint: null
-      type: select_multiple
+      name: product_findability
+      label: Finding Products
+      hint: How easy was it to find the items you came in for?
+      type: select_one
       options:
-      - too small
-      - too big
-      - too cluttered
-      - label:.reported
+      - Very easy
+      - Easy
+      - Neutral
+      - Difficult
+      - Very difficult
       required: false
     - id: 4
+      name: layout_improve
+      label: Biggest Layout Frustrations
+      hint: Select everything that got in your way during this visit.
+      type: select_multiple
+      options:
+      - Aisles too narrow
+      - Hard to find staff
+      - Poor or missing signage
+      - Cluttered displays
+      - Checkout hard to locate
+      - Poor lighting
+      required: false
+    - id: 5
       name: section_improvement
-      label: section improvement
-      hint: null
+      label: Section That Needs Rework
+      hint: Name the department or aisle that confused you most, and what went wrong there.
       type: text
       options: []
       required: false
-    - id: 5
-      name: navigation_improvement
-      label: navigation improvement
-      hint: null
+    - id: 6
+      name: suggest_improvement
+      label: Changes That Would Help Most
+      hint: Pick the layout changes that would improve your visits most.
       type: select_multiple
       options:
-      - too slow
-      - too fast
-      - too hard to navigate
-      - too easy to navigate
-      required: false
-    - id: 6
-      name: layout_change
-      label: layout change
-      hint: null
-      type: number
-      options: []
+      - Clearer signage
+      - Wider aisles
+      - Better organized departments
+      - More open space
+      - Clearer checkout area
       required: false
     - id: 7
-      name: layout_change_time
-      label: layout change time
-      hint: null
-      type: number
-      options: []
+      name: store_improvement
+      label: Improvements Beyond Layout
+      hint: Non-layout changes that would make the store better for you.
+      type: select_multiple
+      options:
+      - More staff on the floor
+      - More promotions
+      - More in-store events
+      - Wider product range
       required: false
     - id: 8
-      name: reason_for_layout_change
-      label: reason for layout change
-      hint: null
+      name: feedback
+      label: Anything Else About The Store
+      hint: Anything we missed above - good or bad.
       type: text
       options: []
       required: false
     - id: 9
-      name: suggest_improvement
-      label: suggest improvement
-      hint: null
-      type: select_multiple
-      options:
-      - less clutter
-      - more organized
-      - more space
-      - more appealing
-      required: false
-    - id: 10
-      name: store_improvement
-      label: store improvement
-      hint: null
-      type: select_multiple
-      options:
-      - more products
-      - more promotions
-      - more events
-      - more sales associate help
-      required: false
-    - id: 11
-      name: overall_satisfaction_improvement
-      label: overall satisfaction improvement
-      hint: null
-      type: select_multiple
-      options:
-      - more appealing
-      - more organized
-      - more space
-      - better product variety
-      required: false
-    - id: 12
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Only if you would like us to contact you about your feedback.
       type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone
-      label: phone
-      hint: null
-      type: text
       options: []
       required: false

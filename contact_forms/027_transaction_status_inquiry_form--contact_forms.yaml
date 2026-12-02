@@ -12,47 +12,59 @@
 inputSchema:
   type: object
   properties:
-    title: transaction_status_inquiry_form
+    title: Transaction Status Inquiry Form
     pages:
     - id: 1
-      name: transaction_status_inquiry_form
-      label: transaction_status_inquiry_form
-      hint: null
+      name: your_name
+      label: Your Name
+      hint: The name on the account or payment method used for the transaction.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: transaction_status_inquiry_form_date
-      label: transaction_status_inquiry_form_date
-      hint: null
+      name: transaction_date
+      label: Transaction Date
+      hint: Optional. The date it appeared on your statement or receipt, in any format you have handy.
       type: date
       options: []
       required: false
     - id: 3
-      name: transaction_status_inquiry_form_time
-      label: transaction_status_inquiry_form_time
-      hint: null
+      name: transaction_time
+      label: Approximate Transaction Time
+      hint: Optional. Your best guess is fine; it helps us find the record in our system logs.
       type: time
       options: []
       required: false
     - id: 4
-      name: transaction_status_inquiry_form_transaction_id
-      label: transaction_status_inquiry_form_transaction_id
-      hint: null
+      name: transaction_id
+      label: Transaction ID
+      hint: From your receipt or confirmation email. If you cannot find it, leave what you have in the description below.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: transaction_status_inquiry_form_status
-      label: transaction_status_inquiry_form_status
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: inquiry_topic
+      label: What Would You Like to Know?
+      hint: Choose the topic closest to your question so it reaches the right team.
+      type: select_one
+      options:
+      - Has my payment gone through?
+      - When will my order ship?
+      - Why was my transaction declined?
+      - I need a copy of my receipt
+      - Something else
+      required: true
     - id: 6
-      name: transaction_status_inquiry_form_description
-      label: transaction_status_inquiry_form_description
-      hint: null
+      name: transaction_description
+      label: Describe the Transaction
+      hint: What you purchased, the amount, and anything unusual you noticed. Never include full card numbers.
       type: text
       options: []
       required: false
+    - id: 7
+      name: email
+      label: Email
+      hint: We send our answer and any follow-up questions to this address.
+      type: email
+      options: []
+      required: true

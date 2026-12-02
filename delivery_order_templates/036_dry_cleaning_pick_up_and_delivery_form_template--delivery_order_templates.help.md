@@ -1,45 +1,37 @@
-# prophets - Help Guide
+# Dry Cleaning Pick Up and Delivery Form - Help Guide
 ## Purpose
-This guide explains how to fill out the "prophets" form for delivery information and preferences. It's crucial for ensuring that your delivery details are correctly recorded and accurately processed.
+This form lets customers schedule a dry-cleaning pickup and delivery with your shop. Customers use it to share where and when their garments should be collected and returned, along with contact details and any special care notes. The form collects the pickup and delivery dates and times, pickup and delivery addresses, a contact phone number, and an optional email for order confirmation.
 
 ## How To Complete This Form
-1. Ensure you have all the necessary details about the delivery.
-2. Start with the "pickup_date" field, selecting the date of the delivery from the calendar or entering the date manually.
-3. Fill in the "pickup_time" field with the planned time for pickup.
-4. Provide the full address for delivery in the "delivery_address" field.
-5. Enter the phone number for delivery contact in the "delivery_phone" field.
-6. Optionally, if applicable, add any additional delivery instructions in the "delivery_instructions" field.
-7. If you have any other delivery instructions, type them in the "delivery_instructions_other" field.
-8. Enter the delivery email for contact in the "delivery_instructions_email" field.
-9. If assigned, type the tool or equipment assigned for the delivery in the "assigned_tool" field.
-10. Add any other pickup instructions in the "pickup_instructions" field.
-11. Enter the estimated delivery time in hours in the "estimated_delivery_time" field.
-12. Select 'Yes' or 'No' for the delivery method in the "delivery_method" field.
-13. Select 'Yes' or 'No' for the delivery instructions select in the "delivery_instructions_select" field.
-14. Optionally, enter the pickup location in the "pickup_location" field.
-15. For deliveries with a different pickup time, enter that in the "pickup_time_other" field.
-16. If the delivery date is different, enter it in the "pickup_date_other" field.
-17. Add any delivery notes in the "notes" field.
-18. If applicable, select 'Yes' or 'No' for the assigned to options in the "assigned_to" field.
-19. Add any other notes in the "notes_other" field.
+Please fill out the form following these steps:
+
+1. Enter your full name in the "Customer Name" field.
+2. Provide the best phone number to reach you in the "Phone Number" field.
+3. (Optional) Enter your email address if you would like an order receipt and pickup confirmation.
+4. Choose the day we should collect your garments in the "Pickup Date" field.
+5. Select a pickup window in the "Pickup Time" field.
+6. Enter the address where the driver should collect your items in the "Pickup Location" field.
+7. Choose the day your cleaned items should be returned in the "Delivery Date" field.
+8. Select a delivery window in the "Delivery Time" field.
+9. Enter the address where your cleaned items should be delivered in the "Delivery Address" field.
+10. (Optional) If drop-off contact differs from your main number, add it in the "Delivery Contact Phone" field.
+11. (Optional) Add stain warnings, fragile item notes, or driver access details in the "Special Instructions" field.
+12. Select whether you need standard or rush service in the "Preferred Delivery Method" field, then submit.
 
 ## Field-by-Field Explanation
-- **Pickup Date (1)**: Select the date of the delivery from this field.
-- **Pickup Time (2)**: Enter the planned pickup time for the delivery.
-- **Delivery Address (3)**: Type or paste the full address where the delivery needs to take place.
-- **Delivery Phone (4)**: Enter the contact phone number for the delivery.
-- **Delivery Instructions (5)**: Provide any specific instructions for the delivery that the customer has given.
-- **Other Delivery Instructions (6)**: Enter any additional delivery instructions that do not fit into the main delivery instructions field.
-- **Delivery Email (7)**: Enter the email for delivery contact.
-- **Assigned Tool (8)**: If the delivery is assigned a specific tool or equipment, enter it here.
-- **Other Pickup Instructions (9)**: Enter any additional pickup instructions not listed in the main pickup instructions field.
-- **Estimated Delivery Time (10)**: Enter the estimated delivery time in hours.
-- **Delivery Method (11)**: Select 'Yes' if the delivery method is applicable or 'No' if not.
-- **Delivery Instructions Select (12)**: Select 'Yes' if the delivery instructions need to be selected or 'No' if not.
-- **Pickup Location (13)**: Type or paste the location of where the delivery needs to be picked up.
-- **Other Pickup Time (14)**: If the delivery time is different, enter it here.
-- **Other Pickup Date (15)**: If the delivery date is different, enter it here.
-- **Delivery Notes (16)**: Type any additional delivery notes that you want to record.
-- **Assigned to (17)**: Select 'Yes' if the delivery is assigned to someone or 'No' if not.
-- **Other Notes (18)**: Type any other notes about the delivery that are not listed here.
-- **Assigned To (19)**: Select who the delivery is assigned to, if applicable.
+
+* **Customer Name** (`customer_name`, text, required): Your full name so we can track your order.
+* **Phone Number** (`phone_number`, text, required): The best number to reach you about your order.
+* **Email Address** (`email`, email, optional): Where we send your receipt and pickup confirmation.
+* **Pickup Date** (`pickup_date`, date, required): The day we collect your garments.
+* **Pickup Time** (`pickup_time`, time, required): The window when the driver will pick up your items.
+* **Pickup Location** (`pickup_location`, text, required): The address where we collect your items.
+* **Delivery Date** (`delivery_date`, date, required): The day we return your cleaned items.
+* **Delivery Time** (`delivery_time`, time, required): The window when the driver will drop off your items.
+* **Delivery Address** (`delivery_address`, text, required): The address where your cleaned items are delivered.
+* **Delivery Contact Phone** (`delivery_phone`, text, optional): The number to call at drop-off if different from your main phone.
+* **Special Instructions** (`special_instructions`, note, optional): Stain warnings, fragile items, or access details for the driver.
+* **Preferred Delivery Method** (`delivery_method`, select_one, required): Standard or rush service for your order.
+
+## Before Publishing
+Before you publish this pickup and delivery form, confirm your drivers' actual service windows so the pickup and delivery times offered match your real availability. If you charge extra for rush delivery, make sure your pricing page agrees with the "Preferred Delivery Method" options. The form does not collect payment or require a signature, so pair it with your in-store payment and delivery confirmation process rather than treating it as proof of delivery.

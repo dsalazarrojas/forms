@@ -4,176 +4,176 @@ inputSchema:
     title: Maintenance Audit For Operators
     pages:
     - id: 1
-      name: maintenance_audit_for_operators_page_1
-      label: first_page
-      hint: null
+      name: maintenance_audit_form
+      label: Maintenance Audit
+      hint: This is the form heading; leave it unchanged.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
-      name: equipment_type
-      label: equipment_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: operator_name
+      label: Operator Name
+      hint: Enter the name of the operator who performed or oversaw the maintenance activity.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: location_id
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: notes
-      label: notes
-      hint: null
+      name: operator_id
+      label: Operator ID
+      hint: Enter the operator's employee or badge number, if available.
       type: text
       options: []
       required: false
+    - id: 4
+      name: operator_email
+      label: Operator Email
+      hint: Enter the operator's work email address.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: date_completed
-      label: date_completed
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: time_completed
-      label: time_completed
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 7
-      name: operator_id
-      label: operator
-      hint: null
+      name: department
+      label: Department
+      hint: Select the department responsible for this equipment.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Maintenance
+      - Operations
+      - Engineering
+      - Production
+      - Other
+      required: true
+    - id: 6
+      name: equipment_type
+      label: Equipment Type
+      hint: Select the type of equipment that was maintained.
+      type: select_one
+      options:
+      - Pump
+      - Motor
+      - Conveyor
+      - Compressor
+      - CNC Machine
+      - Forklift
+      - Other
+      required: true
+    - id: 7
+      name: equipment_id
+      label: Equipment ID
+      hint: Enter the equipment tag or asset ID printed on the machine.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: comments
-      label: comments
-      hint: null
+      name: location
+      label: Location
+      hint: Enter where the equipment is located, such as a building or plant name.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: section
+      label: Section
+      hint: Enter the section of the facility where the equipment is, if applicable.
       type: text
       options: []
       required: false
-    - id: 9
+    - id: 10
+      name: area
+      label: Area
+      hint: Enter the area of the facility where the equipment is, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: room
+      label: Room
+      hint: Enter the room where the equipment is located, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 12
       name: equipment_status
-      label: equipment_status
-      hint: null
+      label: Equipment Status
+      hint: Select whether the equipment is currently Active or Inactive.
       type: select_one
       options:
       - Active
       - Inactive
       required: true
-    - id: 10
-      name: completed_by
-      label: completed_by
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 11
-      name: date_created
-      label: date_created
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: date_modified
-      label: date_modified
-      hint: null
-      type: date
-      options: []
-      required: true
     - id: 13
-      name: equipment_id
-      label: equipment
-      hint: null
+      name: audit_result
+      label: Audit Result
+      hint: Select the overall result of the maintenance audit for this equipment.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Pass
+      - Fail
       required: true
     - id: 14
-      name: user_name
-      label: user_name
-      hint: null
+      name: issues_found
+      label: Issues Found
+      hint: Describe any issues or defects found during the audit.
       type: text
       options: []
-      required: true
+      required: false
     - id: 15
-      name: user_email
-      label: user_email
-      hint: null
-      type: email
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: Describe the corrective action taken to resolve the issues found.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 16
-      name: department
-      label: department
-      hint: null
-      type: select_multiple
+      name: follow_up_needed
+      label: Follow-up Needed
+      hint: Select whether additional follow-up work is required.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 17
-      name: section
-      label: section
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: date_completed
+      label: Date Completed
+      hint: Enter the date the maintenance activity and audit were completed.
+      type: date
+      options: []
       required: true
     - id: 18
-      name: area
-      label: area
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: time_completed
+      label: Time Completed
+      hint: Enter the time the maintenance activity and audit were completed.
+      type: time
+      options: []
       required: true
     - id: 19
-      name: room
-      label: room
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: equipment_type
-      label: equipment_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 21
       name: notes
-      label: notes
-      hint: null
+      label: Notes
+      hint: Add any additional observations about the maintenance activity.
+      type: note
+      options: []
+      required: false
+    - id: 20
+      name: comments
+      label: Comments
+      hint: Add any general comments for the maintenance team.
       type: text
       options: []
       required: false
-    - id: 22
-      name: status
-      label: status
-      hint: null
-      type: select_multiple
+    - id: 21
+      name: audit_status
+      label: Audit Status
+      hint: Select whether this audit record is Open or Closed.
+      type: select_one
       options:
-      - Active
-      - Inactive
+      - Open
+      - Closed
       required: true
+    - id: 22
+      name: date_modified
+      label: Date Modified
+      hint: Enter the date this audit record was last updated, if known.
+      type: date
+      options: []
+      required: false

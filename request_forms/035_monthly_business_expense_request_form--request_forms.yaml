@@ -1,19 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: monthly_business_expense_request_form
+    title: Monthly Business Expense Request Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: note
+      name: employee_name
+      label: Employee Name
+      hint: Your full name.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: month
-      label: month
-      hint: null
+      name: department
+      label: Department
+      hint: The department or team you work in.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: employee_email
+      label: Work Email
+      hint: Your company email address.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: expense_month
+      label: Expense Month
+      hint: The month the expenses were incurred.
       type: select_one
       options:
       - January
@@ -28,177 +42,59 @@ inputSchema:
       - October
       - November
       - December
-      required: false
-    - id: 3
-      name: expense_type
-      label: expense_type
-      hint: null
-      type: select_one
-      options:
-      - travel
-      - meals
-      - supplies
-      required: false
-    - id: 4
-      name: expense_amount
-      label: expense_amount
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: notes
-      label: notes
-      hint: null
-      type: text
+      name: expense_date
+      label: Expense Date
+      hint: The date the expense was incurred.
+      type: date
       options: []
       required: true
     - id: 6
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: expense_category
+      label: Expense Category
+      hint: Choose the category that best fits the expense.
+      type: select_one
+      options:
+      - Travel
+      - Meals
+      - Supplies
+      - Software and subscriptions
+      - Office expenses
+      - Other
+      required: true
     - id: 7
-      name: employee_name
-      label: employee_name
-      hint: null
-      type: text
+      name: expense_amount
+      label: Expense Amount
+      hint: The total amount in your local currency, with two decimal places if needed.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: department
-      label: department
-      hint: null
+      name: description
+      label: Description
+      hint: What the expense was for, including the vendor or purpose.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: manager_name
-      label: manager_name
-      hint: null
+      label: Manager Name
+      hint: The manager who will approve this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: manager_email
-      label: manager_email
-      hint: null
+      label: Manager Email
+      hint: Your manager's email address, where the approval request will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 11
-      name: manager_phone
-      label: manager_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: employee_email
-      label: employee_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: employee_phone
-      label: employee_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: manager_title
-      label: manager_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: business_expense_type
-      label: business_expense_type
-      hint: null
-      type: select_multiple
-      options:
-      - Business Expenses
-      - Other Expenses
-      - Other
-      required: false
-    - id: 18
-      name: expense_category
-      label: expense_category
-      hint: null
-      type: select_one
-      options:
-      - Category 1
-      - Category 2
-      - Category 3
-      required: false
-    - id: 19
-      name: expense_subcategory
-      label: expense_subcategory
-      hint: null
-      type: select_one
-      options:
-      - Subcategory 1
-      - Subcategory 2
-      - Subcategory 3
-      required: false
-    - id: 20
       name: notes
-      label: notes
-      hint: null
+      label: Additional Notes
+      hint: Anything else about this request, such as a missing receipt or a split cost.
       type: text
       options: []
-      required: true
-    - id: 21
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: submitted_to
-      label: submitted_to
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: submitted_at
-      label: submitted_at
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 24
-      name: submitted_on
-      label: submitted_on
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: submitter
-      label: submitter
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false

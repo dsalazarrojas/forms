@@ -1,38 +1,57 @@
 # Voluntary Restaurant Contact Tracing Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from restaurant employees and their contacts to help facilitate contact tracing during the coronavirus pandemic.
+
+This form is offered to guests and employees of a restaurant so they can voluntarily leave their contact details and visit information, in case the restaurant needs to notify people about a possible COVID-19 exposure. It collects the visitor's name and contact method, the date and time of the visit, whether they are a guest or employee, and any symptoms or positive test they have had since the visit. The restaurant uses the responses only to reach people who may have been exposed; providing the information is optional.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill out the General Info section with your basic contact and employee information.
-2. In the Employee Info section, provide details about your health status and any recent exposures.
-3. In the Contact Info section, enter information about your contacts, including their health status and exposures.
-4. Answer the questions in the Health Info section to provide more detailed health information about yourself and your contacts.
-5. In the Exposure Info section, describe any potential exposures to the virus.
-6. Complete the Travel Info section by providing information about your recent travels and exposures.
-7. If applicable, answer the Other Health Info section with any additional health information.
-8. Finally, complete the form by submitting it.
+
+To complete this form, please follow these steps:
+
+1. Enter your name and the contact method you prefer (email is required; phone is optional).
+2. Enter the date and time you visited the restaurant.
+3. Tell us whether you are a guest or an employee, and add your group size or seating area if you can.
+4. Complete the required fields, denoted by an asterisk (\*) next to the field label.
+5. Answer the health questions only if you are comfortable doing so; they are optional.
 
 ## Field-by-Field Explanation
-* **General Info** (`General Info`, `text`, required): This section collects your name, email, and phone number.
-* **Employee Info** (`Employee Info`, `text`, required): This section asks for your health status, any recent exposures, and if you're experiencing any symptoms.
-* **Contact Info** (`Contact Info`, `text`, required): Enter the name, contact information, and health status of your contacts.
-* **Health Info** (`Health Info`, `text`, required): Provide more detailed health information about yourself and your contacts.
-* **Exposure Info** (`Exposure Info`, `text`, required): Describe any potential exposures to the virus.
-* **Travel Info** (`Travel Info`, `text`, required): List your recent travels and exposures.
-* **Other Health Info** (`Other Health Info`, `text`, optional): Enter any additional health information.
-* **Employee Travel Info** (`Employee Travel Info`, `text`, optional): If you're an employee, enter your recent travels and exposures.
-* **Contact Travel Info** (`Contact Travel Info`, `text`, optional): If your contact has traveled recently, enter their travel history.
-* **Employee Other Info** (`Employee Other Info`, `text`, optional): If you're an employee, enter any other relevant health information.
-* **Contact Other Info** (`Contact Other Info`, `text`, optional): If your contact has other health information that's relevant to this form, enter it here.
-* **Employee Exposure Info** (`Employee Exposure Info`, `text`, optional): If you're an employee, enter any potential exposures to the virus.
-* **Contact Exposure Info** (`Contact Exposure Info`, `text`, optional): If your contact has had potential exposures, enter that information.
-* **Other Exposure Info** (`Other Exposure Info`, `text`, optional): Enter any other exposures relevant to this form.
-* **Employee Contact History** (`Employee Contact History`, `text`, optional): If you're an employee, enter your contact history.
-* **Contact Contact History** (`Contact Contact History`, `text`, optional): If your contact has a contact history, enter it here.
-* **Employee Other Contacts** (`Employee Other Contacts`, `text`, optional): If you're an employee, enter any other contacts relevant to this form.
-* **Contact Other Contacts** (`Contact Other Contacts`, `text`, optional): If your contact has other contacts relevant to this form.
-* **Employee Travel History** (`Employee Travel History`, `text`, optional): If you're an employee, enter your travel history.
-* **Contact Travel History** (`Contact Travel History`, `text`, optional): If your contact has a travel history, enter it here.
-* **Employee Other History** (`Employee Other History`, `text`, optional): If you're an employee, enter any other relevant history.
-* **Contact Other History** (`Contact Other History`, `text`, optional): If your contact has other relevant history, enter it here.
+
+### 1. Your Full Name (\*)
+Enter your name so the restaurant can reach you if needed.
+
+### 2. Email Address (\*)
+Enter the email where a possible exposure notice can be sent.
+
+### 3. Phone Number
+Enter a phone number where you can be reached, if you prefer it over email.
+
+### 4. Date You Visited (\*)
+Enter the date you visited the restaurant.
+
+### 5. Time You Visited (\*)
+Enter the time you arrived, so the visit window can be estimated.
+
+### 6. Size of Your Party
+Enter how many people were in your group at the restaurant.
+
+### 7. Where You Sat
+Optional detail such as a table number or indoor versus outdoor seating, which helps narrow exposure if needed.
+
+### 8. Guest or Employee (\*)
+Tell the restaurant whether you are a guest or an employee so the record is filed correctly.
+
+### 9. Symptoms Since Your Visit
+Select "Yes" if you have experienced any COVID-19 symptoms since your visit, or "No" if not. This question is optional.
+
+### 10. Test Result Since Your Visit
+Select "Yes," "No," or "Not Tested" to indicate whether you have tested positive for COVID-19 since your visit. This question is optional.
+
+### 11. Additional Notes
+Add any other details you think the restaurant should know.
+
+## Before publishing
+
+- This form collects health-related and contact information. State clearly at the top of the form that providing the information is voluntary, and use the data only for notifying people about a possible exposure.
+- Store responses securely, restrict access to the staff responsible for exposure notifications, and delete or anonymize them after the period your local health guidance recommends.
+- Do not present this form as a health screening or diagnosis; it only records contact details and self-reported information, and the restaurant should not act on symptom or test answers as medical advice.
+- Check your local public health rules on contact tracing and notification duties before publishing, and tell users how long their data will be kept.

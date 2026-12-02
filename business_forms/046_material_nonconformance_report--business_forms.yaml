@@ -1,51 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: material_nonconformance_report
+    title: Material Nonconformance Report
     pages:
     - id: 1
-      name: material_nonconformance_report_form
-      label: Material Nonconformance Report
-      hint: null
+      name: report_title
+      label: Report Title
+      hint: Short title for this report, for example Batch 204 Steel Crack or Paint Color Mismatch Lot 88
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: report_date
-      label: Report Date
-      hint: null
+      label: Date Discovered
+      hint: Date the nonconformance was found
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: reported_by
       label: Reported By
-      hint: null
+      hint: Full name and role of the person submitting this report
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: nonconforming_product_id
-      label: Nonconforming Product
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Product or Lot Identifier
+      hint: Item number, lot, or batch that did not conform, for example SKU-442 Lot 9
+      type: text
+      options: []
+      required: true
     - id: 5
       name: nonconformity_category
       label: Nonconformity Category
-      hint: null
-      type: select_multiple
+      hint: Select the category that best fits the defect
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Dimensional deviation
+      - Visual or cosmetic defect
+      - Material composition issue
+      - Performance failure
+      - Labeling or documentation error
+      - Wrong quantity or mix
+      - Other
+      required: true
     - id: 6
       name: description
-      label: Description
-      hint: null
+      label: Detailed Description
+      hint: Describe what was expected, what was found, quantity affected, and any photos or samples retained
       type: text
       options: []
-      required: false
+      required: true

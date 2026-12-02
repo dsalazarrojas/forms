@@ -4,44 +4,44 @@ inputSchema:
     title: Support Session Progress Survey
     pages:
     - id: 1
-      name: support_session_progress_survey
-      label: support_session_progress_survey
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: business_name
-      label: business_name
-      hint: null
+      label: Business Name
+      hint: Enter the name of the business or organization the support session was for.
       type: text
+      options: []
+      required: true
+    - id: 2
+      name: session_date
+      label: Session Date
+      hint: Select the date the support session took place.
+      type: date
       options: []
       required: true
     - id: 3
       name: session_start_time
-      label: session_start_time
-      hint: null
-      type: date
+      label: Session Start Time
+      hint: Enter the time the support session began.
+      type: time
       options: []
-      required: true
+      required: false
     - id: 4
       name: session_end_time
-      label: session_end_time
-      hint: null
+      label: Session End Time
+      hint: Enter the time the support session ended.
       type: time
       options: []
       required: false
     - id: 5
       name: session_duration
-      label: session_duration
-      hint: null
+      label: Session Duration (Minutes)
+      hint: Enter the length of the session in minutes, if known.
       type: number
       options: []
       required: false
     - id: 6
       name: rating
-      label: rating
-      hint: null
+      label: Overall Rating
+      hint: Rate the overall quality of the support session.
       type: select_one
       options:
       - Excellent
@@ -51,142 +51,79 @@ inputSchema:
       - Not at all
       required: true
     - id: 7
-      name: open_ended_question_1
-      label: open-ended-question-1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: open_ended_question_2
-      label: open-ended-question-2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: open_ended_question_3
-      label: open-ended-question-3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: close_ended_question_1
-      label: close-ended-question-1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: close_ended_question_2
-      label: close-ended-question-2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: support_session_progress_survey
-      label: support_session_progress_survey
-      hint: null
-      type: select_multiple
+      name: satisfaction_level
+      label: Overall Satisfaction
+      hint: Select how satisfied you were with the support you received.
+      type: select_one
       options:
       - Highly Satisfied
       - Moderately Satisfied
       - Not Satisfied
       - Not at all
       - Not Sure
-      required: false
-    - id: 13
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
       required: true
-    - id: 14
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: comments
-      label: comments
-      hint: null
+    - id: 8
+      name: what_went_well
+      label: What Went Well?
+      hint: Tell us what was most helpful about the session.
       type: text
       options: []
       required: false
-    - id: 16
+    - id: 9
+      name: what_could_improve
+      label: What Could Be Improved?
+      hint: Describe anything that could have gone better.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for any other feedback about the session.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: follow_up_needed
-      label: follow_up_needed
-      hint: null
+      label: Is Follow-Up Needed?
+      hint: Select whether you need the support team to follow up with you.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
-    - id: 17
+    - id: 12
       name: follow_up_comments
-      label: follow_up_comments
-      hint: null
+      label: Follow-Up Details
+      hint: Describe what you would like the support team to follow up on.
       type: text
       options: []
       required: false
-    - id: 18
-      name: open_ended_question_4
-      label: open-ended-question-4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: close_ended_question_3
-      label: close-ended-question-3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
+    - id: 13
       name: follow_up_phone
-      label: follow_up_phone
-      hint: null
+      label: Follow-Up Phone Number
+      hint: Enter a phone number where the team can reach you for follow-up.
       type: text
       options: []
       required: false
-    - id: 21
+    - id: 14
       name: follow_up_email
-      label: follow_up_email
-      hint: null
+      label: Follow-Up Email Address
+      hint: Enter an email address where the team can reach you for follow-up.
       type: email
       options: []
       required: false
-    - id: 22
-      name: follow_up_comments
-      label: follow_up_comments
-      hint: null
-      type: text
+    - id: 15
+      name: respondent_email
+      label: Your Email Address
+      hint: Enter your email address so we can acknowledge your feedback.
+      type: email
       options: []
-      required: false
-    - id: 23
-      name: open_ended_question_5
-      label: open-ended-question-5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: follow_up_phone_number
-      label: follow_up_phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: follow_up_email_number
-      label: follow_up_email_number
-      hint: null
+      required: true
+    - id: 16
+      name: respondent_phone
+      label: Your Phone Number
+      hint: Enter your phone number if you would like us to contact you.
       type: text
       options: []
       required: false

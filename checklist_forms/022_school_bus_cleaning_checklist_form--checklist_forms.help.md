@@ -1,44 +1,45 @@
-# school_bus_cleaning_checklist_form - Help Guide
+# School Bus Cleaning Checklist — Help Guide
+
 ## Purpose
-This form is designed to help users inspect and report on the condition of a school bus. It is meant to be used by school administrators or drivers to assess the overall state of the bus, including interior and exterior conditions, cleaning supplies, and other essential elements.
+This checklist records how a school bus was cleaned between routes so fleet supervisors can see at a glance which buses are student-ready. Drivers and custodial staff fill it out after each cleaning shift, covering the interior, exterior, supply restocking, and any damage spotted along the way. It creates a dated record per bus, which makes recurring problem areas and missed cleanings easy to trace.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Start by evaluating the bus condition and interior cleaning condition.
-2.  Next, inspect the exterior cleaning condition and select any necessary cleaning supplies.
-3.  Then, report on trash removal, interior seat cleaning, exterior seat cleaning, wheel wells, and floor mats.
-4.  After that, check the condition of seatbelts, exterior wheels, interior wheels, dashboard, floor, exterior, interior, engine, tires, brakes, parking brakes, suspension, transmission, steering, and other parts of the bus.
-5.  Fill in the corresponding descriptions for each field and answer truthfully based on your inspection.
-6.  Submit the form once you have completed all the fields.
+1. Enter the bus fleet number, the cleaning date, and your name.
+2. Pick the shift slot that matches when you did the work.
+3. Rate each interior area: seats, floor, windows and mirrors, and the driver area.
+4. Confirm whether trash was fully removed.
+5. Record whether the exterior wash and light/mirror wipe-down were done.
+6. Tick every cleaning supply you used so it can be replenished.
+7. Confirm the onboard supply kit is restocked.
+8. Report any damage or defects you noticed, with a short description.
+9. Say whether the bus is ready for its next route or should be held.
+10. Leave the supervisor notes field for whoever signs off.
 
 ## Field-by-Field Explanation
-* **Bus Condition** (`bus_condition`, text, required): Describe the overall condition of the bus, using terms like "Excellent", "Fair", "Poor", etc.
-* **Interior Cleaning** (`interior_cleaning`, text, required): Report on the cleanliness state of the interior of the bus, e.g., "Very Clean", "Somewhat Dirty", etc.
-* **Exterior Cleaning** (`exterior_cleaning`, text, required): Report on the cleanliness state of the exterior of the bus, e.g., "Very Clean", "Somewhat Dirty", etc.
-* **Cleaning Supplies** (`cleaning_supplies`, select_multiple, required): Select all relevant cleaning supplies needed for the bus.
-* **Trash Removal** (`trash_removal`, select_one, required): Confirm if trash needs to be removed from the bus.
-* **Interior Seat Cleaning** (`interior_seat_cleaning`, text, required): Report on the condition of interior seats of the bus.
-* **Exterior Seat Cleaning** (`exterior_seat_cleaning`, text, required): Report on the condition of exterior seats of the bus.
-* **Wheel Wells** (`wheel_wells`, text, required): Describe the condition of wheel wells of the bus.
-* **Floor Mats** (`floor_mats`, text, required): Report on the condition of floor mats in the bus.
-* **Seatbelts** (`seatbelts`, select_multiple, required): Select the condition of seatbelts on the bus.
-* **Exterior Wheels** (`exterior_wheels`, text, required): Report on the condition of exterior wheels of the bus.
-* **Interior Wheels** (`interior_wheels`, text, required): Report on the condition of interior wheels of the bus.
-* **Dashboard Condition** (`dashboard_condition`, text, required): Describe the condition of the dashboard.
-* **Floor Condition** (`floor_condition`, text, required): Report on the condition of the floor.
-* **Exterior Condition** (`exterior_condition`, text, required): Describe the condition of the exterior of the bus.
-* **Interior Condition** (`interior_condition`, text, required): Report on the condition of the interior of the bus.
-* **Engine Condition** (`engine_condition`, text, required): Describe the condition of the engine.
-* **Tire Condition** (`tire_condition`, text, required): Report on the condition of tires.
-* **Brake Condition** (`brake_condition`, text, required): Describe the condition of the brakes.
-* **Parking Brake Condition** (`parking_brake_condition`, text, required): Report on the condition of parking brakes.
-* **Suspension Condition** (`suspension_condition`, text, required): Describe the condition of the suspension.
-* **Transmission Condition** (`transmission_condition`, text, required): Report on the condition of the transmission.
-* **Steering Condition** (`steering_condition`, text, required): Describe the condition of the steering.
-* **Other Condition** (`other_condition`, text, required): Report on any other conditions or issues not listed above.
 
-## Tips
-* Be thorough and honest when completing this form to ensure accurate reporting.
-* Use the provided options for the "Cleaning Supplies" field to select all necessary cleaning materials.
-* If you are unsure about any field, refer back to the provided options for guidance.
+* **Bus fleet number** (text, required): The number painted on the bus or shown on the dashboard card, so the record lands on the right vehicle.
+* **Date of cleaning** (date, required): The day the work was done.
+* **Cleaned by** (text, required): Your name, so follow-up questions go to the right person.
+* **When was the bus cleaned?** (choose one, required): The shift slot — after morning routes, midday, after afternoon routes, or overnight deep clean.
+* **Seats and upholstery** (choose one, required): Whether seats were wiped down with no spills or sticky surfaces left.
+* **Floor swept and mopped** (choose one, required): Aisle clear, debris picked up, mats shaken out.
+* **Interior windows and mirrors** (choose one, required): Glass wiped so the driver has full visibility.
+* **Dashboard and driver area** (choose one, required): Controls, console, and driver seat dusted and wiped.
+* **Trash removed** (choose one, required): Bins emptied and litter cleared from the aisle and footwells — fully, partially, or not done.
+* **Exterior wash** (choose one, optional): Whether the body was washed, is scheduled for a separate wash bay visit, or was skipped today.
+* **Exterior lights and mirrors wiped** (choose one, optional): Headlights, brake lights, and mirrors clean enough to be clearly visible.
+* **Supplies used or depleted** (choose any, optional): Every product you used — disinfectant, glass cleaner, floor cleaner, liners, gloves, sanitizer — so the stock room can replace it.
+* **Supplies restocked on the bus** (yes/no, required): Confirms the onboard cleaning kit is complete before you finish.
+* **Damage or defects found while cleaning** (choose one, required): Whether you found anything broken, torn, leaking, or not working.
+* **Description of damage or defects** (text, optional): What you found, where it is on the bus, and how severe it looks.
+* **Is the bus ready for its next route?** (choose one, required): Mark it held for maintenance review if cleaning or defects make it unfit for students.
+* **Supervisor review notes** (text, optional): For the fleet supervisor who verifies the work.
+
+## Before Publishing
+
+- Match the status options to your district's own cleaning standards and frequency rules — pupil-transportation sanitation requirements differ by state and district, so have your operations manager confirm the wording.
+- This checklist supports your program's routine; it does not replace any mandated pre-trip or periodic inspection your jurisdiction requires.
+- Add your district's chemical-safety guidance (for example, where safety data sheets live) to the training given alongside this form.
+- Decide who receives submissions marked "Held for maintenance review" and how fast they must respond.
+- If contractors do the cleaning, add a company field so performance can be tracked per vendor.

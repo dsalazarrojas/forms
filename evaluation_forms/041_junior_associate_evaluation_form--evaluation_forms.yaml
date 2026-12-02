@@ -5,193 +5,127 @@ inputSchema:
     pages:
     - id: 1
       name: junior_associate_name
-      label: junior associate name
-      hint: null
+      label: Junior Associate Name
+      hint: Enter the name of the associate being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: manager_name
-      label: manager name
-      hint: null
+      label: Evaluating Manager
+      hint: Enter your name as the manager completing the evaluation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: evaluation_date
-      label: evaluation date
-      hint: null
+      label: Evaluation Date
+      hint: Select the date the evaluation takes place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: evaluation_period
-      label: evaluation period
-      hint: Select the evaluation period for the junior associate
+      label: Evaluation Period
+      hint: Select the period this evaluation covers.
       type: select_one
       options:
-      - First 90 days
-      - Next 90 days
-      - Beyond 6 months
-      required: false
+      - First 90 Days
+      - Next 90 Days
+      - Beyond 6 Months
+      required: true
     - id: 5
       name: performance_area_1
-      label: prophets
-      hint: null
-      type: note
-      options: []
+      label: Performance Areas to Focus On
+      hint: Select all areas of performance that are most relevant to this evaluation.
+      type: select_multiple
+      options:
+      - Communication
+      - Teamwork
+      - Leadership
+      - Adaptability
+      - Initiative
       required: false
     - id: 6
-      name: performance_area_2
-      label: performance area 1
-      hint: Select the performance area you would like to focus on
-      type: select_multiple
-      options:
-      - Communication
-      - Teamwork
-      - Leadership
-      - Adaptability
-      - Initiative
-      required: false
+      name: overall_score
+      label: Overall Performance Score (1 to 5)
+      hint: Rate overall performance from 1 (needs significant improvement) to 5 (outstanding).
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: performance_area_3
-      label: performance area 2
-      hint: Select the performance area you would like to focus on
-      type: select_multiple
+      name: performance_rating
+      label: Performance Rating
+      hint: Select the rating that best summarizes the associate's performance over the period.
+      type: select_one
       options:
-      - Communication
-      - Teamwork
-      - Leadership
-      - Adaptability
-      - Initiative
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
       required: false
     - id: 8
       name: evaluation_comments
-      label: evaluation comments
-      hint: Please enter any additional comments here.
+      label: Evaluation Comments
+      hint: Describe the associate's performance during the period, with concrete examples.
       type: text
       options: []
       required: false
     - id: 9
-      name: score_1
-      label: score 1
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: score_2
-      label: '2'
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: score_3
-      label: '3'
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: performance_rating
-      label: performance rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: overall_score
-      label: overall score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: feedback_from_junior
-      label: feedback from junior
-      hint: null
+      name: feedback_from_manager
+      label: Feedback From Manager
+      hint: Add specific feedback and areas for the associate to work on.
       type: text
       options: []
       required: false
+    - id: 10
+      name: feedback_from_junior
+      label: Feedback From Junior Associate
+      hint: Capture the associate's own view of their progress and challenges.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: feedback_from_other
+      label: Feedback From Other Team Members
+      hint: Add feedback contributed by colleagues or other stakeholders, if gathered.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: action_plan
+      label: Action Plan
+      hint: Describe the development actions agreed for the next period.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: next_steps
+      label: Next Steps
+      hint: List the follow-up steps and who is responsible for each.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: evaluation_status
+      label: Evaluation Status
+      hint: Select the current status of this evaluation.
+      type: select_one
+      options:
+      - In Progress
+      - Completed
+      - Not Started
+      required: true
     - id: 15
-      name: feedback_from_manager
-      label: feedback from manager
-      hint: null
+      name: manager_signature
+      label: Manager Signature
+      hint: Enter your typed name to confirm you completed this evaluation.
       type: text
       options: []
       required: false
     - id: 16
-      name: feedback_from_other
-      label: feedback from other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: action_plan
-      label: action plan
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: next_steps
-      label: next steps
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: evaluation_status
-      label: evaluation status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - Not Completed
-      required: false
-    - id: 20
-      name: completed_status
-      label: completed status
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: evaluation_comments
-      label: evaluation comments
-      hint: Please enter any additional comments here.
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: evaluation_comments_other
-      label: evaluation comments other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: manager_signature
-      label: manager signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: junior_signature
-      label: junior signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: evaluation_comments_other
-      label: evaluation comments other
-      hint: null
+      label: Junior Associate Signature
+      hint: Enter the associate's typed name to confirm they reviewed the evaluation.
       type: text
       options: []
       required: false

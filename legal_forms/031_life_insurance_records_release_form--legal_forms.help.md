@@ -1,62 +1,35 @@
-# life_insurance_records_release_form - Help Guide
+# Life Insurance Records Release Form — Help Guide
+
 ## Purpose
-The Life Insurance Records Release Form is used for collecting and managing life insurance information from policy holders or their beneficiaries.
+This form authorizes a life insurance company or policy administrator to release records about a policy to a named person or organization. It is completed by the policy holder or policy owner when they need their insurance records sent to a third party, such as an attorney, beneficiary, or financial advisor. It collects the policy holder's identity, the policy details, the recipient of the records, and an authorization signature with an expiration date.
 
 ## How To Complete This Form
-1.  Select the type of life insurance by choosing from the options "Term Life", "Whole Life", or "Other" in the "What type of life insurance" field.
-2.  Enter the Policy Holder's Name in the "Policy Holder Name" field.
-3.  Enter the Policy Holder's address in the "Policy Holder Address" field.
-4.  Enter the Policy Holder's Date of Birth in the "Policy Holder Date of Birth" field in the format "MM/DD/YYYY".
-5.  Enter the Policy Holder's phone number in the "Policy Holder Phone" field in the format "(XXX) XXX-XXXX".
-6.  Choose the Type of Policy by selecting from "Term Life", "Whole Life", or "Other" in the "Type of Policy" field.
-7.  Enter the Policy Amount in the "Policy Amount" field.
-8.  Enter the Policy Effective Date in the "Policy Effective Date" field.
-9.  Enter the Policy End Date in the "Policy End Date" field.
-10. Select the Policy Status from "Active", "Inactive", or "Canceled" in the "Policy Status" field.
-11. Enter the Policy Owner's Name in the "Policy Owner Name" field.
-12. Enter the Policy Owner's address in the "Policy Owner Address" field.
-13. Enter the Policy Owner's Date of Birth in the "Policy Owner Date of Birth" field in the format "MM/DD/YYYY".
-14. Enter the Policy Owner's phone number in the "Policy Owner Phone" field in the format "(XXX) XXX-XXXX".
-15. The "Policy Holder Signature" and "Policy Owner Signature" fields are for collecting signatures, but they do not require any input.
-16. Enter the Policy Owner's Date of Signature in the "Policy Owner Signature Date" field in the format "MM/DD/YYYY".
-17. Enter the Authorized Person's Name in the "Authorized Person Name" field.
-18. Enter the Authorized Person's Title in the "Authorized Person Title" field.
-19. Enter the Authorized Person's phone number in the "Authorized Person Phone" field in the format "(XXX) XXX-XXXX".
-20. Enter the Authorization Date in the "Authorization Date" field.
-21. Enter the Authorization Expiration Date in the "Authorization Expiration Date" field.
-22. Enter the Policy Cancellation Date in the "Policy Cancellation Date" field.
-23. Enter the Effective Date of Policy in the "Policy Effective Date" field.
-24. Note: Make sure to enter the dates in the correct format and fill out the required information as per your use case.
+1. Enter the policy holder's name, date of birth, and contact details.
+2. Provide the policy owner's name if it differs from the policy holder, and the policy number if you have it.
+3. Select the type and status of the policy.
+4. Enter the name, title, and phone of the person or organization that will receive the records.
+5. Set the authorization date and an expiration date for the release.
+6. Type the policy holder's full legal name in the signature field to sign the authorization, and submit.
 
 ## Field-by-Field Explanation
-* **What type of life insurance** (`form_type`): Choose the type of life insurance to release records for.
-* **Policy Holder Name** (`policy_holder_name`): Enter the name of the policy holder.
-* **Policy Holder Address** (`policy_holder_address`): Enter the address of the policy holder.
-* **Policy Holder Date of Birth** (`policy_holder_dob`): Enter the policy holder's date of birth in the format "MM/DD/YYYY".
-* **Policy Holder Phone** (`policy_holder_phone`): Enter the policy holder's phone number in the format "(XXX) XXX-XXXX".
-* **Type of Policy** (`policy_type`): Choose the type of policy from "Term Life", "Whole Life", or "Other".
-* **Policy Amount** (`policy_amount`): Enter the policy amount.
-* **Policy Effective Date** (`policy_effective_date`): Enter the policy effective date.
-* **Policy End Date** (`policy_end_date`): Enter the policy end date.
-* **Policy Status** (`policy_status`): Choose the status of the policy from "Active", "Inactive", or "Canceled".
-* **Policy Owner Name** (`policy_owner_name`): Enter the name of the policy owner.
-* **Policy Owner Address** (`policy_owner_address`): Enter the address of the policy owner.
-* **Policy Owner Date of Birth** (`policy_owner_dob`): Enter the policy owner's date of birth in the format "MM/DD/YYYY".
-* **Policy Owner Phone** (`policy_owner_phone`): Enter the policy owner's phone number in the format "(XXX) XXX-XXXX".
-* **Policy Holder Signature** (`policy_holder_signature`): This field is for collecting the policy holder's signature.
-* **Policy Owner Signature** (`policy_owner_signature`): This field is for collecting the policy owner's signature.
-* **Policy Holder Signature Date** (`policy_holder_signature_date`): Enter the date of the policy holder's signature in the format "MM/DD/YYYY".
-* **Policy Owner Signature Date** (`policy_owner_signature_date`): Enter the date of the policy owner's signature in the format "MM/DD/YYYY".
-* **Authorized Person Name** (`authorized_person_name`): Enter the name of the authorized person.
-* **Authorized Person Title** (`authorized_person_title`): Enter the title of the authorized person.
-* **Authorized Person Phone** (`authorized_person_phone`): Enter the phone number of the authorized person in the format "(XXX) XXX-XXXX".
-* **Authorization Date** (`authorization_date`): Enter the authorization date.
-* **Authorization Expiration Date** (`authorization_expiration_date`): Enter the authorization expiration date.
-* **Policy Cancellation Date** (`policy_cancellation_date`): Enter the policy cancellation date.
-* **Policy Effective Date** (`policy_effective_date`): Enter the policy effective date.
-* **Policy End Date** (`policy_end_date`): Enter the policy end date.
+- **Policy Holder Name** (text, required): The person whose records are being released.
+- **Policy Holder Date of Birth** (date, required): Used to match the record request to the policy.
+- **Policy Holder Address** (text, optional): Current mailing address of the policy holder.
+- **Policy Holder Phone** (text, optional): Phone number of the policy holder.
+- **Policy Owner Name** (text, optional): The policy owner, if different from the holder.
+- **Policy Number** (text, optional): The policy number, if known.
+- **Type of Life Insurance** (select, required): Term Life, Whole Life, or Other.
+- **Policy Status** (select, optional): Active, Inactive, or Canceled.
+- **Recipient of Records** (text, required): Who is authorized to receive the records.
+- **Recipient Title** (text, optional): The recipient's role, if a person.
+- **Recipient Phone** (text, optional): Phone number of the recipient.
+- **Authorization Date** (date, required): When this release is signed.
+- **Authorization Expiration Date** (date, required): When this release stops being valid.
+- **Policy Holder Signature** (text, required): Typed full legal name acting as the signature.
+- **Policy Owner Signature** (text, optional): The owner's typed signature if they are the signer.
 
-## Tips
-- Make sure to enter the dates in the correct format.
-- Ensure that you have the necessary permissions or authorizations before completing this form.
-- If you're unsure about any field, please refer to your use case and the specific requirements of your organization.
+## Before publishing
+- This form is a template and is not legal advice. Records releases can be subject to HIPAA, GLBA, or state-specific rules, and a generic form may be rejected by an insurer. Have it reviewed by counsel before publishing.
+- Confirm whether the insurer requires a notarized signature or proof of the signer's authority, such as a power of attorney, before you send the form out.
+- Set a real expiration date on the authorization, since many records-release laws require releases to include one, and extend it only when the recipient genuinely needs more time.
+- This form collects personal and insurance information: secure the submissions, restrict who can view them, and delete them once the records have been delivered.

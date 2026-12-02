@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: link_submission_form
+    title: Business Link Submission Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your given name as it should appear with the listing
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Business Email
+      hint: Work email where we can reach you about this submission, e.g., 'you@company.com'
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional business phone, include country code if outside local area
       type: text
       options: []
       required: false
     - id: 5
       name: website
-      label: Website
-      hint: null
+      label: Website or Link URL
+      hint: Full URL starting with https://, e.g., 'https://www.example.com/menu'
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: message
-      label: Message
-      hint: null
-      type: note
+      label: Notes About This Link
+      hint: Briefly explain what the link is for and any listing details, e.g., 'Add to directory under Restaurants'
+      type: text
       options: []
       required: false
     - id: 7
       name: submission_date
       label: Submission Date
-      hint: null
+      hint: Defaults to today — adjust only if backdating a listing
       type: date
       options: []
       required: false

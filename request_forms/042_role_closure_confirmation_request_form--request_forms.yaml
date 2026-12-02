@@ -4,206 +4,114 @@ inputSchema:
     title: Role Closure Confirmation Request Form
     pages:
     - id: 1
-      name: form_1_first_page
-      label: first_page
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name as it should appear on the request record.
       type: text
       options: []
       required: true
     - id: 2
-      name: form_1_form_type
-      label: form_type
-      hint: null
-      type: select_one
-      options:
-      - Form Type
-      - Other
+      name: requester_email
+      label: Requester Email
+      hint: Your work email so the reviewer can contact you about this request.
+      type: email
+      options: []
       required: true
     - id: 3
-      name: form_1_reason
-      label: reason
-      hint: null
+      name: requester_department
+      label: Department
+      hint: The department or team that owns the role being closed.
       type: text
       options: []
       required: true
     - id: 4
-      name: form_1_request_date
-      label: request_date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: form_1_request_time
-      label: request_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 6
-      name: form_1_justification
-      label: justification
-      hint: null
+      name: role_title
+      label: Role Title
+      hint: Exact title of the role you are requesting to close, as listed in the HR system.
       type: text
       options: []
       required: true
+    - id: 5
+      name: role_id
+      label: Role ID or Requisition Number
+      hint: Reference number for the role if one exists; leave blank if not applicable.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: closure_reason
+      label: Reason for Closure
+      hint: Select the primary reason this role is no longer needed.
+      type: select_one
+      options:
+      - Position filled internally
+      - Restructuring or reorganization
+      - Budget or headcount change
+      - Duplicate role
+      - Project or funding ended
+      - Other
+      required: true
     - id: 7
-      name: form_1_confirmed_by
-      label: confirmed_by
-      hint: null
+      name: reason_details
+      label: Reason Details
+      hint: Briefly explain the circumstances behind the closure.
       type: text
       options: []
       required: true
     - id: 8
-      name: form_1_confirmed_date
-      label: confirmed_date
-      hint: null
+      name: requested_closure_date
+      label: Requested Closure Date
+      hint: When you would like the role closed in the system.
       type: date
       options: []
       required: true
     - id: 9
-      name: form_1_comments
-      label: comments
-      hint: null
-      type: note
+      name: justification
+      label: Business Justification
+      hint: Describe the business impact and any handover or coverage plan.
+      type: text
       options: []
       required: true
     - id: 10
-      name: form_1_form_status
-      label: form_status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
+      name: confirming_person
+      label: Confirmed By
+      hint: Name of the manager or HR partner who has reviewed and approved the closure.
+      type: text
+      options: []
       required: true
     - id: 11
-      name: form_1_who_confirmed
-      label: who_confirmed
-      hint: null
+      name: confirmation_date
+      label: Confirmation Date
+      hint: Date the approval to close the role was given.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: confirming_parties
+      label: Confirming Parties
+      hint: Select all groups that reviewed this closure.
       type: select_multiple
       options:
       - HR
+      - Hiring Manager
+      - Finance
       - IT
-      - Manager
-      required: true
-    - id: 12
-      name: form_1_confirmed_date_time
-      label: confirmed_date_time
-      hint: null
-      type: date
-      options: []
       required: false
     - id: 13
-      name: form_1_confirmed_location
-      label: confirmed_location
-      hint: null
-      type: select_multiple
+      name: request_status
+      label: Current Status
+      hint: Current state of this closure request.
+      type: select_one
       options:
-      - New York
-      - Los Angeles
-      required: false
+      - Open
+      - Approved
+      - Closed
+      - Withdrawn
+      required: true
     - id: 14
-      name: form_1_confirmed_time
-      label: confirmed_time
-      hint: null
-      type: time
+      name: additional_comments
+      label: Additional Comments
+      hint: Any extra context for the reviewer; optional.
+      type: text
       options: []
-      required: false
-    - id: 15
-      name: form_1_confirmed_date_time
-      label: confirmed_date_time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: form_1_confirmed_location
-      label: confirmed_location
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Los Angeles
-      required: false
-    - id: 17
-      name: form_1_confirmed_location_3
-      label: confirmed_location_3
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Los Angeles
-      required: false
-    - id: 18
-      name: form_1_confirmed
-      label: confirmed
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Los Angeles
-      required: false
-    - id: 19
-      name: form_1_confirmed_location_4
-      label: confirmed_location_4
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Los Angeles
-      required: false
-    - id: 20
-      name: form_1_confirmed_location_5
-      label: confirmed_location_5
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Los Angeles
-      required: false
-    - id: 21
-      name: form_1_confirmed_location_6
-      label: confirmed_location_6
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Other
-      required: false
-    - id: 22
-      name: form_1_confirmed_location_7
-      label: confirmed_location_7
-      hint: null
-      type: select_multiple
-      options:
-      - Los Angeles
-      - Other
-      required: false
-    - id: 23
-      name: form_1_confirmed_location_8
-      label: confirmed_location_8
-      hint: null
-      type: select_multiple
-      options:
-      - Los Angeles
-      - Other
-      required: false
-    - id: 24
-      name: form_1_confirmed_location_9
-      label: confirmed_location_9
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Other
-      required: false
-    - id: 25
-      name: form_1_confirmed_location_10
-      label: confirmed_location_10
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Other
       required: false

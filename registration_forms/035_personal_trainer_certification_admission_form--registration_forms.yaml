@@ -4,78 +4,80 @@ inputSchema:
     title: Personal Trainer Certification Admission Form
     pages:
     - id: 1
-      name: registration_form
-      label: Registration Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it should appear on your certification documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: trainer_information
-      label: Trainer Information
-      hint: null
+      name: email
+      label: Email Address
+      hint: We will use this email for your application confirmation and program updates.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional - provide a phone number if you want to be reachable by phone.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: certification_education
-      label: Certification Education
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false
     - id: 4
-      name: payment_details
-      label: Payment Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: program
+      label: Certification Program
+      hint: Select the certification program you are applying to.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Certified Personal Trainer
+      - Strength and Conditioning Coach
+      - Group Fitness Instructor
+      - Other
+      required: true
+    - id: 5
+      name: education
+      label: Highest Education Level
+      hint: Choose the highest level of education you have completed.
+      type: select_one
+      options:
+      - High School Diploma
+      - Associate Degree
+      - Bachelor's Degree
+      - Master's Degree or Higher
+      - Other
       required: false
     - id: 6
-      name: agreement
-      label: Agreement
-      hint: null
-      type: note
+      name: prior_certification
+      label: Current Certifications
+      hint: Optional - list any fitness certifications you already hold.
+      type: text
       options: []
       required: false
     - id: 7
-      name: agreement_2
-      label: Agreement
-      hint: null
-      type: note
-      options: []
+      name: payment_method
+      label: Payment Method
+      hint: Choose how you would like to pay the program fees.
+      type: select_one
+      options:
+      - Credit Card
+      - PayPal
+      - Bank Transfer
+      - Invoice
       required: false
     - id: 8
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agreement
+      label: I agree to the program terms and conditions
+      hint: Your application cannot be processed until you agree to the program terms and conditions.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I do not agree
+      required: true
     - id: 9
-      name: payment_terms_2
-      label: Payment Terms
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: agreement_3
-      label: Agreement
-      hint: null
+      name: comments
+      label: Comments or Questions
+      hint: Add any questions or additional information about your application.
       type: note
       options: []
       required: false

@@ -1,97 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: customer_satisfaction_survey_quotation_form
+    title: Service Quotation Follow-Up Satisfaction Survey
     pages:
     - id: 1
-      name: how_likely_recommmend
-      label: How likely are you to recommend our service?
-      hint: null
+      name: reason_initial_contact
+      label: Why did you first contact us?
+      hint: The original need behind your quote request, such as a repair estimate or project pricing.
       type: text
       options: []
       required: false
     - id: 2
       name: reason_last_interaction
-      label: Reason for your last interaction with our service
-      hint: null
+      label: What was your most recent interaction with us about?
+      hint: A one-or-two sentence recap of your latest call, email, or visit.
       type: text
       options: []
       required: false
     - id: 3
-      name: satisfaction_level
-      label: On a scale of 0-10, how satisfied are you with our service?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: favorite_aspects
-      label: What aspects of our service do you enjoy the most?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: issue_example
-      label: Example of where you experienced an issue with our service
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: likely_return
-      label: How likely are you to return to our service in the future?
-      hint: null
-      type: select_one
-      options:
-      - Very likely
-      - Somewhat likely
-      - Not likely
-      - Not at all likely
-      required: true
-    - id: 7
-      name: improvement_points
-      label: What do you think we could do to improve our service?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: comments
-      label: Do you have any comments about your experience with our service?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: reason_initial_contact
-      label: Why did you contact us initially?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: overall_experience
-      label: On a scale of 1-5, how would you rate your overall experience?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: communication_quality
-      label: How would you rate the quality of our communication?
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: true
-    - id: 12
       name: quick_support
       label: How quickly were you able to get help when you needed it?
-      hint: null
+      hint: Based on wait times during the quoting process.
       type: select_one
       options:
       - Instantly
@@ -99,3 +28,79 @@ inputSchema:
       - Within a few hours
       - Not quickly enough
       required: true
+    - id: 4
+      name: communication_quality
+      label: How would you rate the quality of our communication?
+      hint: Judge the clarity of our emails, calls, and the written quote itself.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 5
+      name: satisfaction_level
+      label: On a scale of 0-10, how satisfied are you with our service?
+      hint: Enter a whole number from 0 (very dissatisfied) to 10 (very satisfied).
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: overall_experience
+      label: On a scale of 1-5, how would you rate your overall experience?
+      hint: Enter a whole number from 1 (very poor) to 5 (excellent).
+      type: number
+      options: []
+      required: false
+    - id: 7
+      name: how_likely_recommend
+      label: How likely are you to recommend us to a friend or colleague?
+      hint: Your honest likelihood, even if you would not recommend us.
+      type: select_one
+      options:
+      - Extremely likely
+      - Very likely
+      - Somewhat likely
+      - Not so likely
+      - Not at all likely
+      required: true
+    - id: 8
+      name: likely_return
+      label: How likely are you to use our service again in the future?
+      hint: Whether we would be your first call next time.
+      type: select_one
+      options:
+      - Very likely
+      - Somewhat likely
+      - Not likely
+      - Not at all likely
+      required: true
+    - id: 9
+      name: favorite_aspects
+      label: What aspects of our service did you enjoy the most?
+      hint: Pricing clarity, speed, staff friendliness — whatever stood out positively.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: issue_example
+      label: Where did you experience an issue with our service?
+      hint: One specific example is far more useful to us than a general complaint.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: improvement_points
+      label: What could we do to improve our service?
+      hint: Your concrete suggestions for next time.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: comments
+      label: Any other comments about your experience?
+      hint: Open space for anything the questions above did not cover.
+      type: text
+      options: []
+      required: false

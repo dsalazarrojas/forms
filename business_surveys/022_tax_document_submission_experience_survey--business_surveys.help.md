@@ -1,92 +1,38 @@
 # Tax Document Submission Experience Survey - Help Guide
+
 ## Purpose
-This form is designed to gather information about your experience with tax document submission. Your feedback will help us improve the submission process and provide better support for your needs.
+This survey gathers feedback from people who prepare or file tax documents so the team can understand how the current submission process works and where it breaks down. It is filled out by tax preparers, accountants, and staff who regularly submit tax documents on behalf of individuals or businesses. The form collects details about submission methods, formats, frequency, time spent, and the issues people encounter, and the results are used to improve the submission workflow and support materials.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+## Before publishing
+- This is an experience survey, not a tax preparation service. Make sure the introduction makes clear that the form asks about how submissions are handled, not for tax advice or help preparing returns.
+- Do not ask respondents to enter tax identifiers, Social Security numbers, or actual tax document content anywhere in the form; this survey should collect feedback about the process only.
+- State how long the survey takes and how the responses will be used so respondents can give informed consent before submitting.
+- Review your organization's data handling policy before enabling the form, since responses may describe internal filing workflows and system details that should not be shared outside the organization.
 
-1. Answer each question carefully, providing as much detail as possible.
-2. Select the options that best describe your experience.
-3. Enter numerical values when prompted.
-
-## Field-by-Field Explanation
-* **What is your tax document submission process like?**: This question asks about your current process for submitting tax documents. Please describe your typical steps and any pain points you experience.
-	+ Type: text field
-	+ Required: Yes
-* **What method do you use to submit tax documents?**: Choose all methods you use to submit tax documents. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **What format do you usually submit tax documents in?**: Choose the formats you typically submit tax documents in. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **How often do you submit tax documents?**: Select the frequency of your tax document submissions. 
-	+ Type: select_one
-	+ Required: Yes
-* **How often do you experience successful submission?**: Select the frequency of successful tax document submissions. 
-	+ Type: select_one
-	+ Required: Yes
-* **What is the average time it takes to submit tax documents?**: Enter the average time it takes to complete the submission process. 
-	+ Type: number
-	+ Required: Yes
-* **How many tax documents do you submit on average per month?**: Enter the average number of tax documents submitted per month. 
-	+ Type: number
-	+ Required: Yes
-* **What is the average size of a submitted tax document?**: Enter the average size of tax documents submitted. 
-	+ Type: number
-	+ Required: Yes
-* **Which document type do you submit most frequently?**: Choose the type of documents you submit most often. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **What channel do you use for submission?**: Choose the channels you use for tax document submission. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **What issues do you experience with submissions?**: Select the issues you face with tax document submissions. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **What support do you need with submissions?**: Choose the type of support you require for tax document submissions. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **How many tax documents do you submit?**: Enter the total number of tax documents submitted. 
-	+ Type: number
-	+ Required: Yes
-* **Which tax year do you submit most frequently?**: Choose the tax year you submit most often. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **Which state do you submit to?**: Choose the state where you submit tax documents. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **Which entity do you submit for?**: Choose the entity for which you submit tax documents. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **What type of document do you submit?**: Choose the type of document you submit most often. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **How frequent are your submissions?**: Select the frequency of your tax document submissions. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **What is your submission success rate?**: Choose your submission success rate. 
-	+ Type: select_one
-	+ Required: Yes
-* **What time do you usually submit tax documents?**: Enter the time of day when you usually submit tax documents. 
-	+ Type: time
-	+ Required: Yes
-* **Who submits tax documents?**: Choose who is responsible for submitting tax documents. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **How long does it take to submit tax documents?**: Choose the time it takes to complete the submission process. 
-	+ Type: select_one
-	+ Required: Yes
-* **How often are tax documents submitted?**: Select the frequency of tax document submissions. 
-	+ Type: select_multiple
-	+ Required: Yes
-* **What is the submission method?**: Enter the submission method used. 
-	+ Type: text
-	+ Required: Yes
-* **How often are you submitting tax documents?**: Select the frequency of tax document submissions. 
-	+ Type: select_multiple
-	+ Required: Yes
+## Field guide
+- **What is your tax document submission process like?** - A free-text description of your typical steps, including any software or portals used.
+- **What method do you use to submit tax documents?** - Select all the ways you currently send tax documents, such as upload, manual entry, or automated processing.
+- **What format do you usually submit tax documents in?** - Select the file formats you typically use, such as CSV, Excel, PDF, or JSON.
+- **How often do you submit tax documents?** - Choose how regularly you send tax documents, from daily to rarely.
+- **How often do you experience successful submission?** - Choose how frequently your submissions go through without errors.
+- **On average, how many minutes does it take to submit a tax document?** - Enter a whole number in minutes for a typical submission.
+- **How many tax documents do you submit on average per month?** - Enter the typical monthly volume as a whole number.
+- **What is the average size of a submitted tax document in megabytes?** - Optional. Enter the average file size in MB if you know it.
+- **Which document type do you submit most frequently?** - Select the tax document types you send most often, such as W-2 or 1095 forms.
+- **What channel do you use for submission?** - Select all channels used, such as email, phone, chat, or in-person.
+- **What issues do you experience with submissions?** - Select all problems encountered, such as delayed processing, errors, or lack of clarity.
+- **What support do you need with submissions?** - Select the kind of help that would most improve your experience, such as general, technical, or account support.
+- **Which tax year do you submit most frequently?** - Select the tax year your submissions most often relate to.
+- **Which state do you submit tax documents to?** - Optional. Select the state where most of your tax documents are submitted, if applicable.
+- **Which entity do you submit tax documents for?** - Select the entity types your submissions cover, such as individuals, business, or partnership.
+- **What type of filing do you usually submit?** - Choose whether your submissions are mostly returns, payments, or something else.
+- **Who submits tax documents at your organization?** - Select who is normally responsible for sending the documents.
+- **What is your submission success rate?** - Choose the range that best reflects how many submissions go through successfully.
+- **What time of day do you usually submit tax documents?** - Optional. Select the time of day you most often submit, if it is consistent.
+- **How long does the full submission process take?** - Choose the option that best describes how long a typical submission takes.
 
 ## Tips
-* Be honest and thorough in your answers.
-* If you have any additional comments or suggestions, please use the "Other" option for any questions that don't fit into the provided options.
-* If you need help or have questions, please contact us at [insert contact information].
+- Be as specific as you can when describing your process and the issues you run into; concrete details are the most useful for improving the workflow.
+- You can select more than one option on the multi-choice questions.
+- If a question does not apply to your situation, skip the optional fields.
+- Contact the survey owner if you have questions about how the responses will be used.

@@ -1,45 +1,38 @@
-# **future-cities-project-submission - Help Guide**
+The Future Cities Project Submission Form is used by university teams, hackathon participants, community groups, and city departments to submit urban innovation ideas for evaluation and selection. University, city, or innovation-program organizers publish it to collect proposals in a consistent format so every submission can be compared fairly. It gathers a description of the idea, the team and its origin, an optional presentation time, and supporting files or a demo link that let reviewers understand and test the proposal.
 
-## **Purpose**
-The Future Cities Project Submission form is a critical part of the project's evaluation and selection process. This form allows you to submit a comprehensive proposal for your city's innovative idea, including essential details such as team composition, project timeline, and supporting documentation. It's essential to provide accurate and complete information to increase the chances of your proposal being selected.
+# Future Cities Project Submission Form - Help Guide
 
-## **How To Complete This Form**
-To complete this form, follow these steps:
+## Purpose
+This form collects project proposals for a Future Cities program or competition: what the idea is, who is behind it, what type of team or program it comes from, and what supporting material proves it could work. The review committee uses these answers to shortlist and score submissions, so the more concrete and complete your proposal, the easier it is to evaluate.
 
-1. Fill in the **Urban Innovation Proposal** field with a brief description of your project's innovative idea.
-2. Provide detailed information about your **Team Details**, including the team members and their roles.
-3. If your project involves a team, select **Yes** for **Team Members** field.
-4. Specify the **University/Hackathon/City Innovation** type of your project.
-5. Enter the proposed **Innovation Proposal Date** and **Innovation Proposal Time** for your project.
-6. You can add any additional **Submission Description** and/or **Submission Files** if required or relevant to your project.
-7. Ensure you've filled out all required fields and review your submission for accuracy.
+## How To Complete This Form
 
-## **Field-by-Field Explanation**
-### **1. Urban Innovation Proposal**
- * **Urban Innovation Proposal**: Enter a brief description of your innovative idea, highlighting its key aspects and benefits. Keep it concise but informative, around 500-1000 characters or less.
+Follow these steps:
 
-### **2. Team Details**
-* **Team Details**: Describe your project team, including their names, roles, and contributions to the project.
+1. Describe your Urban Innovation Proposal with a working title and a one-line summary of the idea.
+2. List your Team Details - the lead organization and the people involved, with their roles.
+3. Attach an optional Supporting File or leave this blank if you do not have one ready.
+4. Tell us your Team Size so reviewers know the scope of what is being proposed.
+5. Select the Project Origin: University, Hackathon, City Innovation Program, Community Group, or Other.
+6. Enter the Proposal Date when the proposal was finalized.
+7. Add the Proposal Presentation Time only if your project already has a scheduled slot.
+8. Write a short Submission Description explaining what would be built/implemented, and how.
+9. Upload Supporting Files and a Project Demo or Video Link if you have either.
+10. Review your answers and submit.
 
-### **3. Team Members**
-* **Team Members**: Indicate whether you have a team (Yes) or not (No). If you select **Yes**, you'll be able to add team member information in the **Team Details** field.
+## Field-by-Field Explanation
 
-### **4. University/Hackathon/City Innovation**
-* **University/Hackathon/City Innovation**: Select the type of innovation your project represents (e.g., University, Hackathon, City Innovation).
+* **Urban Innovation Proposal** (`urban_innovation_proposal`): A text box for the working title and a concrete one-line pitch of the idea.
+* **Team Details** (`team_details`): Who leads the project and who the key contributors are, with their roles.
+* **Supporting File** (`supporting_file`): Optional attachment such as a concept PDF or early sketch.
+* **Team Members** (`team_size`): Choose how many people are on the project.
+* **Project Origin** (`project_origin`): Select whether the idea comes from a university, hackathon, city program, community, or other setting.
+* **Innovation Proposal Date** (`proposal_date`): The date the proposal was completed.
+* **Innovation Proposal Time** (`proposal_time`): Optional time an already-scheduled presentation or pitch takes place.
+* **Submission Description** (`submission_description`): A short explanation of how the idea would work and who it benefits.
+* **Submission Files** (`submission_files`): Optional attachments with extra detail, such as renderings or data.
+* **Submission Files 2** (`project_demo_link`): A link to a demo, video, or portfolio page proving the idea in action.
 
-### **5. Innovation Proposal Date**
-* **Innovation Proposal Date**: Enter the proposed date for your project's innovation proposal.
+## Before publishing
 
-### **6. Innovation Proposal Time**
-* **Innovation Proposal Time**: Enter the proposed time for your project's innovation proposal.
-
-### **7. Submission Description**
-* **Submission Description**: Provide a brief overview of your project, around 500-1000 characters or less.
-
-### **8. Submission Files**
-* **Submission Files**: You can add additional files or attachments that support your project's proposal, if necessary.
-
-### **9. Submission Files 2**
-* **Submission Files 2**: Another opportunity to add supporting files or attachments for your project.
-
-Note that field explanations are based on the provided YAML fields, ensuring a clear understanding of each field's purpose and requirements.
+Before you publish, state in the purpose text who the reviewing committee/organizers are and the submission deadline and length of the selection cycle. Decide what counts as eligible (the middle, groups allowed, whether city staff may submit) now gate / clarification. Tell organizers what criteria you score (innovation, feasibility, impact) and whether files are limited in size. Since you collect names and personal contact data, confirm how long you will store submissions and delete them after the selection ends, and add a short privacy. Public display of any submission needs explicit consent before you publish treated them.

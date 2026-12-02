@@ -1,71 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: promotional_offer_feedback_questionnaire
+    title: Promotional Offer Feedback Questionnaire
     pages:
     - id: 1
-      name: offer_details
-      label: Offer Details
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Optional. Add your name only if you are comfortable doing so.
       type: text
       options: []
       required: false
     - id: 2
-      name: customer_details
-      label: Customer Details
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email (Optional)
+      hint: Only add this if you would like us to follow up with you about your feedback.
       type: email
       options: []
       required: false
+    - id: 3
+      name: offer_channel
+      label: How Did You Receive This Offer?
+      hint: Choose the channel where you first saw the offer.
+      type: select_one
+      options:
+      - Email
+      - Social Media
+      - Website
+      - In Store
+      - Direct Mail
+      - Other
+      required: false
+    - id: 4
+      name: offer_type
+      label: What Type of Offer Was It?
+      hint: Select the kind of offer you are giving feedback on.
+      type: select_one
+      options:
+      - Discount
+      - Coupon
+      - Free Trial
+      - Free Gift
+      - Loyalty Reward
+      - Other
+      required: false
     - id: 5
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: value_rating
+      label: How Would You Rate the Value of This Offer?
+      hint: Choose the option that best matches how valuable the offer felt to you.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      required: true
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: clarity_rating
+      label: Was the Offer Clear and Easy to Understand?
+      hint: Tell us whether the terms and how to redeem were easy to follow.
+      type: select_one
+      options:
+      - Very Clear
+      - Somewhat Clear
+      - Not Clear
+      required: true
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: redemption_likelihood
+      label: How Likely Are You to Redeem This Offer?
+      hint: Choose the option that best reflects your plans.
+      type: select_one
+      options:
+      - Already Redeemed
+      - Very Likely
+      - Likely
+      - Unlikely
+      required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: what_you_liked
+      label: What Did You Like Most About the Offer?
+      hint: Optional. Tell us what worked well.
+      type: text
       options: []
       required: false
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: what_to_improve
+      label: What Could We Improve?
+      hint: Optional. Tell us what would make the offer more appealing or easier to use.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: future_offers
+      label: Would You Like Similar Offers in the Future?
+      hint: Optional. Let us know if you want to see more offers like this one.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: false
+    - id: 11
+      name: additional_feedback
+      label: Additional Feedback
+      hint: Optional. Add anything else you would like to share.
+      type: text
       options: []
       required: false

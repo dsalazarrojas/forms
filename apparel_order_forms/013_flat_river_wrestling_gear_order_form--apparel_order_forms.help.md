@@ -1,23 +1,34 @@
-# flat_river_wrestling_gear_order_form - Help Guide
+# Flat River Wrestling Gear Order Form - Help Guide
+
 ## Purpose
-The flat river wrestling gear order form is designed to allow customers to place orders for gear related to flat river wrestling. This includes accessories or equipment such as grappling hooks, ropes, or other gear used for the sport.
+This form lets families order official Flat River Wrestling gear for the current season. It is used by parents and guardians to request singlets, warm-ups, practice apparel, and accessories for their wrestler. Each order records the athlete and contact details, item and size, quantity, and payment and pickup preferences so the team store can fulfill gear accurately.
 
 ## How To Complete This Form
-
-1. Fill in your First Name.
-2. Fill in your Last Name.
-3. Enter your Email address.
-4. Fill in your Phone number.
-5. Select the Date of your order.
-6. Select the Time of your order.
-7. Enter the name of the Product you are ordering.
+1. Enter your name, your wrestler's name, email, and optional phone number.
+2. Choose the gear item, size, and quantity, and add a name for personalization only if needed.
+3. Select a payment method and whether you will pick up at practice/store or ship to home, adding a shipping address only for shipped orders.
 
 ## Field-by-Field Explanation
+* **Parent or Guardian Name** (`parent_name`, text, required): Your full name for order contact and confirmation.
+* **Wrestler Name** (`wrestler_name`, text, required): Athlete name as it appears on the roster or on personalized gear.
+* **Email Address** (`email`, email, required): For confirmation and a notification when gear is ready.
+* **Phone Number** (`phone`, text, optional): Best number for questions about sizing or pickup.
+* **Gear Item** (`gear_item`, select_one, required): Team Singlet, Warm-Up Jacket, Warm-Up Pants, Practice Shorts, T-Shirt — Black, Hoodie — Gray, Headgear, or Gear Package — Singlet + Shorts.
+* **Size** (`size`, select_one, required): Youth Small through Adult 2XL. Check the linked size chart before ordering; exchanges depend on stock.
+* **Quantity** (`quantity`, number, required): Number of this item, e.g. 1. To order multiple different items or sizes, submit another entry.
+* **Name on Gear** (`custom_name`, text, optional): Optional personalization, e.g. SMITH. Leave blank if none.
+* **Payment Method** (`payment_method`, select_one, required): Pay at Pickup — Cash or Check, Venmo, PayPal, or Team Store Credit.
+* **Delivery or Pickup** (`pickup_option`, select_one, required): Pickup at Practice, Pickup at Team Store, or Ship to Home — Add Shipping Fee.
+* **Shipping Address** (`shipping_address`, text, optional): Required only for shipped orders — include street, city, state, and zip.
+* **Additional Notes** (`comments`, text, optional): Sizing questions, teammate bundle requests, or other details.
 
-* **First Name** (`First Name`, text, required): Enter your first name as it appears on your identification documents.
-* **Last Name** (`Last Name`, text, required): Enter your last name as it appears on your identification documents.
-* **Email** (`Email`, email, required): Enter your email address that we will use to contact you about your order.
-* **Phone** (`Phone`, text, required): Enter your phone number that we will use to contact you about your order.
-* **Date** (`Date`, date, required): Select the date you would like to receive your order.
-* **Time** (`Time`, time, required): Select the time of day you would like to receive your order.
-* **Product Name** (`Product Name`, text, required): Enter the name of the product you are ordering.
+## Tips
+* Order a size up if the wrestler is between sizes — singlets fit snug and warm-ups run true to size.
+* Double-check spelling of any name personalization before submitting; printed gear cannot be changed after ordering.
+* If you need several items or sizes, place one form per item/size combination for clear fulfillment.
+
+## Before Publishing
+* **Inventory and deadlines:** Replace the sample gear list and sizes with the actual season catalog and attach the current size chart and price list. Set a clear order deadline and pickup date and state whether refunds or exchanges are allowed after the bulk order is placed.
+* **Payment handling:** Do not collect card numbers in this form. If you accept Venmo/PayPal, link to the official team account and confirm payments outside the form. Keep order data private and accessible only to coaches and store volunteers.
+* **Sizing responsibility:** Note that sizes are provided by the manufacturer and that the program is not responsible for manufacturer sizing variations — encourage families to try sample sizes at practice if available.
+* **Shipping disclosure:** If you offer Ship to Home, disclose the shipping fee, estimated delivery time, and who is responsible for lost or delayed shipments.

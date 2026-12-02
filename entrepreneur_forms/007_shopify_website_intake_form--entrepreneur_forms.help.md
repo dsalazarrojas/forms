@@ -1,36 +1,41 @@
 # Shopify Website Intake Form - Help Guide
+
 ## Purpose
-This form is designed to collect information about a client's Shopify website. The purpose of this form is to gather data on the client's business entity, website, and store details.
+This intake form collects everything needed to scope a Shopify website build for a client. A business owner fills it out so the agency can understand the business, what the store will sell, which pages and features are needed, and what budget and timeline are realistic. The form gathers business details, current Shopify status, design direction, and integration needs so the proposal that follows is accurate.
 
 ## How To Complete This Form
-
-1. **Please ensure you have the necessary permissions to collect and handle the client's data.**
-2. Fill out the form with the client's information, following the instructions and guidelines provided below.
+1. Enter your contact details so the team can send you the proposal.
+2. Describe the business, what it sells, and where you are starting from (new store, existing Shopify store, or another platform).
+3. Select the pages and features the store needs so the scope is clear.
+4. Add shipping, design, budget, and timeline details if you have them, then submit.
 
 ## Field-by-Field Explanation
 
-* **Client Info**: This field is not currently used (id: 1). If a client info is required, please add or remove this field.
-* **Business Info** (id: 2): Enter a brief description of the client's business.
-* **Website Info** (id: 3): Enter the website URL for the client's Shopify website.
-* **Product Info** (id: 4): Enter a brief description of the products or services offered by the client.
-* **Shipping Info** (id: 5): Enter the shipping information for the client's online store.
-* **Payment Info** (id: 6): Enter the payment information for the client's online store.
-* **Business Entity Info** (id: 7): Enter a brief description of the client's business entity.
-* **Shopify Domain** (id: 8): Enter the client's Shopify domain name.
-* **Store Name** (id: 9, 13): Enter the name of the client's store.
-* **Store Address** (id: 10, 20): Enter the address of the client's store.
-* **Business Type** (id: 11): Choose 'Yes' or 'No' if the client's business is a physical store or an online store.
-* **Business Description** (id: 12): Enter a brief description of the client's business.
-* **Store Name** (id: 14): Enter the name of the client's store.
-* **Store Domain** (id: 15): Enter the client's store domain name.
-* **Store Tag** (id: 16): Choose 'Yes' or 'No' if the client's store is tagged or not.
-* **Email** (id: 17): Enter the client's email address.
-* **Password** (id: 18): Enter the client's password (this field is not secure and should not be used for password creation).
-* **Website URL** (id: 19): Enter the URL of the client's website.
-* **Store Address** (id: 21): Enter the address of the client's store.
-* **Store Province** (id: 22): Enter the client's store province or state.
-* **Store Postal Code** (id: 23): Enter the client's store postal code or zip code.
-* **Store Country** (id: 24): Enter the client's store country.
-* **Store Phone** (id: 25): Enter the client's store phone number.
+* **About This Intake** (`1`, `note`): Read this guidance before starting.
+* **Your Name** (`2`, `text`, required): Your name and role with the business.
+* **Email Address** (`3`, `email`, required): Where the proposal and follow-up questions should go.
+* **Phone Number** (`4`, `text`): A number to reach you by phone, if preferred.
+* **Business Name** (`5`, `text`, required): The business the store belongs to.
+* **Current Website** (`6`, `text`): A URL of any existing website or store, even on another platform.
+* **Business Type** (`7`, `select_one`): Physical retail store, Online only, Both in-store and online, Service business, or Other.
+* **Business Description** (`8`, `text`, required): What the business does, what makes it different, and who its customers are.
+* **Current Shopify Status** (`9`, `select_one`, required): I already have a Shopify store, I am starting from scratch, I have a store on another platform, or Not sure yet.
+* **Existing Shopify Domain** (`10`, `text`): The current domain if the store already exists, such as yourstore.myshopify.com.
+* **What You Sell** (`11`, `text`, required): The products or services the store will sell.
+* **Approximate Product Count** (`12`, `number`): Roughly how many products the store will carry.
+* **Pages Needed** (`13`, `select_multiple`, required): Home, Product, About, Contact, Blog, Policies, or Other pages.
+* **Features Needed** (`14`, `select_multiple`, required): Reviews, wishlist, search and filtering, subscriptions, multilingual store, booking, discount codes, or Other.
+* **Tools and Integrations** (`15`, `select_multiple`): Email marketing, payment gateways, shipping carriers, accounting software, social selling, or none planned.
+* **Shipping Plans** (`16`, `text`): Where the business ships and roughly how rates should be handled.
+* **Design Style** (`17`, `text`): The look and feel wanted, such as colors, mood, and examples of stores you like.
+* **Example Sites** (`18`, `text`): Links to websites whose style or features you admire.
+* **Budget Range** (`19`, `text`): The budget range for the project.
+* **Target Launch Date** (`20`, `date`): When you would like the store to be live.
+* **How Did You Find Us** (`21`, `text`): How you heard about the agency.
+* **Anything Else** (`22`, `text`): Any other requirements or questions.
 
-Note: Some fields may not be necessary for all clients, so please only fill out what is required.
+## Before Publishing
+- **Never collect passwords or login details**: An intake form is not a secure place for store credentials, and asking for them is a security risk. If access to an existing store is needed later, arrange it through a safe channel such as a Shopify collaborator invitation, never through this form.
+- **Keep intake data confidential**: Responses contain business information that is not public. Restrict access to the people scoping the project and store the responses according to your privacy practices.
+- **Ask for payment and bank details only when needed**: The form collects business information, not financial account details. If you need payment or payout information later, request it in a secure, one-time way as the project requires it.
+- **Align the options with what you actually offer**: The pages, features, and integrations lists are a starting set. Trim or add options so the intake matches the services you really provide.

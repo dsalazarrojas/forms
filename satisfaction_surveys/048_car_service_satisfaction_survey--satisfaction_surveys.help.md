@@ -1,54 +1,69 @@
 # Car Service Satisfaction Survey - Help Guide
+
 ## Purpose
-This form is designed to collect feedback from customers about their experience with our car service. Your responses will help us understand what we're doing well and where we can improve.
+This survey collects feedback from customers who have recently had their vehicle serviced, so the shop can see what it is doing well and where it should improve. It asks about the service you received, your experience with the staff, wait times, pricing, and the condition of your vehicle after service. Your answers help the team track satisfaction, spot recurring issues, and decide what to improve, so please be as honest and specific as you can.
 
 ## How To Complete This Form
-1. Fill out the form completely and honestly, one field at a time.
-2. Use your real name and email address to ensure we can contact you for follow-up if needed.
-3. For select questions, choose the option that best describes your experience.
-4. If you have any additional comments or suggestions, use the text fields to provide them.
-5. Review your answers before submitting the form to ensure everything is accurate.
+1. Fill out the survey honestly, answering each rating question with the option that best matches your experience.
+2. The customer information fields are optional; enter them only if you are comfortable being contacted for follow-up.
+3. Use the text fields at the end to add any detail you want us to hear, such as what we did well or what could improve.
+4. Review your answers before submitting, then confirm the survey date.
 
 ## Field-by-Field Explanation
 
-* **Customer Information**: This field is optional, and you can use it for follow-up if needed. It will not be shared publicly.
-* **First Name**: Your first name.
-* **Last Name**: Your last name.
-* **Email Address**: Your email address for follow-up if needed.
-* **Phone Number**: Your contact number.
-* **Service Information**: This field is optional, and you can use it for details about your service.
-* **Service Date**: When was your service completed? (Required)
-* **Service Location**: Where did you receive your service? (Required)
-* **Service Type**: What service did you receive? (Required)
-* **Vehicle Year**: The year of your vehicle.
-* **Vehicle Make**: The manufacturer of your vehicle.
-* **Vehicle Model**: The model of your vehicle.
-* **Overall Satisfaction**: How satisfied were you overall with the service? (Required)
-* **Service Quality**: Rate the quality of the service you received. (Required)
-* **Staff Friendliness**: How friendly was the staff? (Required)
-* **Staff Professionalism**: How professional was the staff? (Required)
-* **Staff Knowledge**: How knowledgeable was the staff? (Required)
-* **Service Advisor Rating**: Rate the service advisor. (Required)
-* **Technician Skill**: Rate the technician's skill. (Required)
-* **Communication**: How well did they communicate with you? (Required)
-* **Explanation of Work**: How well was the work explained to you? (Required)
-* **Wait Time**: How long did you wait? (Required)
-* **Wait Time Acceptable**: Was the wait time acceptable? (Required)
-* **Time to Complete**: Was it completed on time? (Required)
-* **Facility Cleanliness**: Rate the cleanliness of our facility. (Required)
-* **Waiting Area**: Rate the waiting area. (Optional)
-* **Pricing**: How was the pricing? (Required)
-* **Value for Money**: Was it worth the price? (Required)
-* **Pricing Transparency**: Was pricing clear? (Required)
-* **Vehicle Condition After Service**: How was your vehicle returned? (Required)
-* **Problem Resolved**: Was the problem resolved? (Required)
-* **Likelihood to Recommend**: Would you recommend us? (Required)
-* **Likelihood to Return**: Will you return? (Required)
-* **Competitor Comparison**: How do we compare to other shops? (Optional)
-* **Best Aspect**: What did we do well? (Optional)
-* **Areas for Improvement**: What could we improve? (Optional)
-* **Additional Services Needed**: What other services would you like us to offer? (Optional)
-* **Additional Comments**: Any other feedback. (Optional)
-* **Survey Date**: Today's date. (Required)
+### Customer Information (optional)
+* **First Name**, **Last Name**: Your name, if you want to provide it.
+* **Email Address**: Your email, if you are open to follow-up.
+* **Phone Number**: Your contact number, if you are open to follow-up.
 
-This guide will help you complete the form in a few minutes. If you have any questions or concerns, please don't hesitate to contact us. We appreciate your feedback and look forward to serving you better.
+### Service Information
+* **Service Date**: The date your vehicle was serviced.
+* **Service Location**: Which shop location you visited.
+* **Service Type**: The service you received, such as an oil change, brake service, tire service, or engine repair.
+* **Vehicle Year**, **Vehicle Make**, **Vehicle Model**: Details about your vehicle, which help the shop spot patterns by model or year.
+
+### Your Experience
+* **Overall Satisfaction**: How satisfied you were with the service overall.
+* **Service Quality**: The quality of the work performed.
+* **Staff Friendliness**: How friendly the staff were.
+* **Staff Professionalism**: How professional the staff were.
+* **Staff Knowledge**: How knowledgeable the staff seemed about your vehicle and the work.
+* **Service Advisor Rating**: How well the service advisor handled your visit.
+* **Technician Skill**: How skilled the technician seemed.
+* **Communication**: How well the shop communicated with you.
+* **Explanation of Work**: How clearly the needed work was explained.
+* **Wait Time**: How long you waited.
+* **Was Wait Time Acceptable**: Whether the wait felt reasonable.
+* **Time to Complete**: Whether the work was finished on time, early, or late.
+
+### Facility and Pricing
+* **Facility Cleanliness**: How clean the shop and service areas were.
+* **Waiting Area**: How comfortable the waiting area was, if you used it.
+* **Pricing**: Whether you felt the pricing was fair.
+* **Value for Money**: Whether the work was worth what you paid.
+* **Pricing Transparency**: Whether the cost was clear before the work was done.
+
+### Outcome and Future
+* **Vehicle Condition After Service**: The condition your vehicle was returned in.
+* **Was Problem Resolved**: Whether the issue that brought you in was fixed completely, partially, or not at all.
+* **Likelihood to Recommend**: Whether you would recommend the shop to others.
+* **Likelihood to Return**: Whether you would come back for future service.
+* **How Do We Compare**: How this shop compares with others you have used.
+
+### Final Feedback (optional)
+* **Best Aspect**: What the shop did well.
+* **Areas for Improvement**: What could be better.
+* **Additional Services Needed**: Other services you wish the shop offered.
+* **Additional Comments**: Any other feedback.
+* **Survey Date**: Today's date.
+
+## Tips
+- Answer the rating questions with your honest impression; there are no right or wrong answers.
+- If a specific experience stood out, describe it in the text fields so the shop can act on it.
+- You can leave the customer information and final feedback fields blank if you prefer to stay anonymous.
+
+## Before publishing
+- The customer information fields are optional and used only for follow-up; keep the "will not be shared publicly" wording true by not publishing individual responses.
+- Do not imply that completing the survey guarantees a discount, a callback, or changes to your vehicle; follow up only with respondents who provided contact details and asked for it.
+- If you share results publicly, use aggregate or anonymized data, since the survey collects contact details and vehicle information.
+- Keep responses and contact information access-limited and delete them after your retention period, in line with your organization's data-protection rules.

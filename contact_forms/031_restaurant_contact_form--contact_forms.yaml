@@ -1,75 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: restaurant_contact_form
+    title: Restaurant Contact Form
     pages:
     - id: 1
-      name: form_data
-      label: Form Data
-      hint: null
+      name: restaurant_name
+      label: Restaurant
+      hint: 'Which restaurant would you like to contact? For a reservation or event, pick the location.'
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: 'Your first name, so we can address you by name in our reply.'
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: 'Your last name, so we can match your message to an existing booking.'
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: restaurant_name
-      label: restaurant_name
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: 'The email we use to send you a reply about your message.'
+      type: email
       options: []
       required: true
     - id: 5
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: 'A number to reach you if we need to confirm details about your request.'
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: contact_topic
+      label: Reason for Contact
+      hint: 'Tells us which team to route this to, especially for reservations, events, or feedback.'
+      type: select_one
+      options:
+      - Reservation request
+      - Private event or group booking
+      - Feedback on a visit
+      - Question about hours or menu
+      - Employment inquiry
       required: true
     - id: 7
-      name: message
-      label: message
-      hint: null
-      type: text
+      name: visit_date
+      label: Date of Your Visit or Booking
+      hint: 'Optional: helps us look up the right booking or comment. Expected in YYYY-MM-DD.'
+      type: date
       options: []
-      required: true
+      required: false
     - id: 8
-      name: time
-      label: time
-      hint: null
+      name: preferred_time
+      label: Preferred Time
+      hint: 'Optional: the time you''d like to arrive, if this is a reservation request.'
       type: time
       options: []
       required: false
     - id: 9
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: party_size
+      label: Number of Guests
+      hint: 'For reservations or events: how many people in your party?'
+      type: number
       options: []
       required: false
     - id: 10
-      name: submit
-      label: submit
-      hint: null
+      name: message
+      label: Message
+      hint: 'Tell us the details of your request or feedback. Please include everything we need to act on it.'
       type: text
       options: []
-      required: false
+      required: true

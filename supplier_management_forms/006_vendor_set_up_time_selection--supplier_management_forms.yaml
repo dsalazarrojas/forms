@@ -1,85 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: Vendor Set Up Time Selection
+    title: Vendor Setup Time Slot Form
     pages:
     - id: 1
-      name: move_in_time
-      label: Move In Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 2
-      name: set_up_time
-      label: Set Up Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: vendor_name
-      label: Vendor Name
-      hint: null
+      label: Vendor business name
+      hint: The name of your company as it should appear on the event schedule.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 2
       name: vendor_type
-      label: Vendor Type
-      hint: null
+      label: What kind of vendor are you?
+      hint: Pick every category that describes what your booth provides.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Food and beverage
+      - Retail
+      - Decor and entertainment
+      - Equipment
+      - Services
+      - Other
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact email
+      hint: The email the event team should use to confirm your time slot.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Contact phone
+      hint: A mobile number for use in the area on event day if the team needs to reach you.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: move_in_details
-      label: Move In Details
-      hint: null
+      name: event_name
+      label: Event or occasion
+      hint: The name of the event or occasion for which you are preparing.
       type: text
       options: []
       required: false
     - id: 6
-      name: set_up_details
-      label: Set Up Details
-      hint: null
-      type: text
+      name: move_in_date
+      label: Move-in date
+      hint: The day you plan to bring your equipment and goods to the site.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: move_out_time
-      label: Move Out Time
-      hint: null
+      name: move_in_time
+      label: Requested move-in time
+      hint: The time you would like to enter the venue and start moving in.
       type: time
       options: []
-      required: false
+      required: true
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: setup_time
+      label: Estimated setup time
+      hint: How long you expect to take from arrival to a complete booth.
+      type: select_one
+      options:
+      - Under 1 hour
+      - 1 to 2 hours
+      - 2 to 4 hours
+      - Over 4 hours
+      required: true
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: setup_details
+      label: What do you need to set up?
+      hint: List the structures, displays, or equipment you will bring, such as a trailer, generator, or booth structure.
+      type: text
       options: []
       required: false
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: move_out_time
+      label: Planned move-out time
+      hint: The time you expect your booth area to be clear after the event ends.
+      type: time
       options: []
       required: false
     - id: 11
-      name: move_in_date
-      label: Move In Date
-      hint: null
-      type: date
+      name: access_needs
+      label: Special needs at your spot
+      hint: Anything the team must arrange, such as power, water, or a loading bay bigger than standard.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: comments
+      label: Additional comments
+      hint: Notes for the event team, such as a tight schedule or a second vehicle to account for.
+      type: note
       options: []
       required: false

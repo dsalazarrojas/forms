@@ -1,32 +1,25 @@
-# customer_contact_form - Help Guide
+# Customer Contact Form - Help Guide
+
 ## Purpose
-The "customer_contact_form" form is used to collect contact information and details from customers or potential customers who have inquiries or requests regarding products or services.
+This form lets customers and prospects send a general inquiry and choose how they want to be contacted back. It is used by anyone visiting your website who needs product information, support, or billing help. It collects name, email, location, inquiry type, and the message itself.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-*   Fill in the required fields (note that not all fields are required).
-*   Fill in your company name if you are representing a company.
-*   Enter your customer name.
-*   Enter your email address.
-*   Enter your phone number (if applicable).
-*   Enter your physical address (if applicable).
-*   Enter the name of the city where you are located.
-*   Enter the name of the state where you are located.
-*   Enter your zip code.
-*   Choose the country you are located in.
-*   Optionally, provide a message about your inquiry.
-*   If you have been assigned a tool from the business, select it from the options provided.
+1. Enter your full name and email, then select the reason you are contacting us so your message is routed correctly.
+2. Fill in your phone, company, and location only if relevant to your inquiry, and choose your preferred reply method.
+3. Write a clear message with any order numbers or details, then submit — we reply to the email you provided.
 
 ## Field-by-Field Explanation
-* **Company** (text, Optional): Enter your company name, if you are representing a business or organization.
-* **Customer Name** (text, Optional): Enter your name if you are the customer or contact person.
-* **Email** (email, Optional): Enter your email address so that the company can reach you.
-* **Phone Number** (text, Optional): Enter your contact phone number for further communication.
-* **Address** (text, Optional): Enter your physical address where you can be reached.
-* **City** (text, Optional): Enter the city where you are located.
-* **State** (text, Optional): Enter the state where you are located.
-* **Zip Code** (number, Optional): Enter your postal zip code.
-* **Country** (text, Optional): Select the country where you are located.
-* **Message** (text, Optional): Optionally, provide a message about your inquiry or concern.
-* **Assigned Tool** (select_one, Optional): If you have been assigned a tool from the business, select it from the provided options.
+* **Company Name** (`company`, text, optional): Only if you represent a business; leave blank for personal inquiries.
+* **Full Name** (`customer_name`, text, required): Your name as you want it used in our reply.
+* **Email Address** (`email`, email, required): Our reply will go here — check for typos.
+* **Phone Number** (`phone_number`, text, optional): With area code, in case we need to call.
+* **Reason for Contacting Us** (`inquiry_type`, select_one, required): General Inquiry, Product Question, Support Request, Billing Question, or Partnership Opportunity.
+* **City** (`city`, text, optional): Your city.
+* **State or Region** (`state`, text, optional): State, province, or region.
+* **ZIP or Postal Code** (`zip_code`, text, optional): Postal code — changed to text so alphanumeric codes (e.g., UK, Canada) work.
+* **Country** (`country`, text, optional): Your country.
+* **Message** (`message`, text, required): What you need — be specific so we can help without extra back-and-forth.
+* **Preferred Reply Method** (`preferred_contact`, select_one, optional): Email, Phone, or Either is Fine.
+
+## Before Publishing
+Route messages by inquiry type (support vs. billing vs. partnerships) and set a visible response-time expectation on the published page. Do not ask for payment card numbers, passwords, or government IDs through this form, and store submissions with access limited to the team that answers inquiries. If you operate across regions, disclose how contact data is retained and when it is deleted.

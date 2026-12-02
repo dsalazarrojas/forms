@@ -1,36 +1,37 @@
 inputSchema:
   type: object
   properties:
-    title: summer_camp_evaluation_form
+    title: Summer Camp Parent Evaluation Survey Form
     pages:
     - id: 1
       name: summer_camp_form
-      label: Summer Camp Evaluation Form
-      hint: null
+      label: Which Camp Session Did Your Child Attend?
+      hint: Enter the session name or dates, for example July Two-Week Overnight or Week 3 Day Camp.
       type: text
       options: []
       required: false
     - id: 2
       name: participant_feedback
-      label: Participant Feedback
-      hint: null
+      label: Your Child's Experience In Their Own Words
+      hint: Describe how your child talked about camp - highlights, low points, and anything that changed at home afterward.
       type: text
       options: []
       required: false
     - id: 3
       name: rating_program_quality
-      label: Rating - Program Quality
-      hint: null
+      label: Rate The Program Quality
+      hint: Consider activities, scheduling, and age-appropriateness of the program.
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 4
       name: rating_fellow_campers
-      label: Rating - Fellow Campers
-      hint: null
+      label: Rate The Camper Community
+      hint: Consider how welcome and included your child felt among the other campers.
       type: select_one
       options:
       - Excellent
@@ -40,8 +41,8 @@ inputSchema:
       required: false
     - id: 5
       name: rating_counselors
-      label: Rating - Counselors
-      hint: null
+      label: Rate The Counselors
+      hint: Consider supervision, warmth, fairness, and how well counselors handled problems.
       type: select_one
       options:
       - Excellent
@@ -51,8 +52,8 @@ inputSchema:
       required: false
     - id: 6
       name: rating_food
-      label: Rating - Food
-      hint: null
+      label: Rate The Food
+      hint: Consider meals and snacks your child described, including allergy accommodations if relevant.
       type: select_one
       options:
       - Excellent
@@ -62,8 +63,8 @@ inputSchema:
       required: false
     - id: 7
       name: rating_facilities
-      label: Rating - Facilities
-      hint: null
+      label: Rate The Facilities
+      hint: Consider cabins or rooms, bathrooms, activity spaces, and overall cleanliness.
       type: select_one
       options:
       - Excellent
@@ -73,66 +74,69 @@ inputSchema:
       required: false
     - id: 8
       name: rating_program_value
-      label: Rating - Program Value
-      hint: null
+      label: Rate The Value For Money
+      hint: Considering the fee you paid, judge whether what your child received was worth it.
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 9
       name: rating_worth_attending
-      label: Rating - Worth Attending
-      hint: null
+      label: Rate The Overall Experience
+      hint: Give your bottom-line judgment of the whole session, weighing everything above.
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 10
       name: rating_would_recommend
-      label: Rating - Would Recommend
-      hint: null
+      label: Would You Recommend This Camp?
+      hint: Answer as you would if another parent asked you directly.
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Definitely Recommend
+      - Probably Recommend
+      - Probably Not
+      - Definitely Not
+      required: true
     - id: 11
       name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
+      label: Additional Comments Or Suggestions
+      hint: Add anything the ratings above do not capture - specific incidents, staff shout-outs, or changes you want to see next season.
+      type: text
       options: []
       required: false
     - id: 12
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Your Email
+      hint: Only needed if you would like the camp director to follow up on your feedback.
       type: email
       options: []
       required: false
     - id: 13
       name: contact_first_name
       label: First Name
-      hint: null
+      hint: Enter the parent or guardian's first name so we know who to greet in a reply.
       type: text
       options: []
       required: false
     - id: 14
       name: contact_last_name
       label: Last Name
-      hint: null
+      hint: Enter the parent or guardian's last name.
       type: text
       options: []
       required: false
     - id: 15
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional - provide a number only if you prefer a call over email.
       type: text
       options: []
       required: false

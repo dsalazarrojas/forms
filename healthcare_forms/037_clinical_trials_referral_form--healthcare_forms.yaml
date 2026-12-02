@@ -13,70 +13,70 @@ inputSchema:
     - id: 2
       name: referral_date
       label: Referral Date
-      hint: null
+      hint: Enter the date the referral is being made.
       type: date
       options: []
       required: true
     - id: 3
       name: referring_provider_name
       label: Referring Provider Name
-      hint: null
+      hint: Enter the name of the healthcare provider making the referral.
       type: text
       options: []
       required: true
     - id: 4
       name: referring_provider_credentials
       label: Provider Credentials
-      hint: MD DO NP etc.
+      hint: Enter credentials such as MD, DO, or NP.
       type: text
       options: []
       required: true
     - id: 5
       name: referring_organization
       label: Referring Organization
-      hint: null
+      hint: Enter the organization or institution the provider works for.
       type: text
       options: []
       required: true
     - id: 6
       name: provider_email
       label: Provider Email
-      hint: null
+      hint: Enter the email where the trial team can reach the referring provider.
       type: email
       options: []
       required: true
     - id: 7
       name: provider_phone
       label: Provider Phone
-      hint: null
+      hint: Enter the phone number where the provider can be reached.
       type: text
       options: []
       required: true
     - id: 8
       name: patient_name
       label: Patient Full Name
-      hint: null
+      hint: Enter the patient's full name as it appears on their records.
       type: text
       options: []
       required: true
     - id: 9
       name: patient_id
       label: Patient ID or MRN
-      hint: null
+      hint: Enter the patient's medical record number, if available.
       type: text
       options: []
       required: false
     - id: 10
       name: patient_dob
       label: Patient Date of Birth
-      hint: null
+      hint: Enter the patient's date of birth.
       type: date
       options: []
       required: true
     - id: 11
       name: patient_gender
       label: Patient Gender
-      hint: null
+      hint: Select the patient's gender, if they choose to share it.
       type: select_one
       options:
       - Male
@@ -87,119 +87,119 @@ inputSchema:
     - id: 12
       name: patient_address
       label: Patient Address
-      hint: Street city state zip
+      hint: Enter the patient's street address, including city, state, and ZIP.
       type: text
       options: []
       required: true
     - id: 13
       name: patient_phone
       label: Patient Phone
-      hint: null
+      hint: Enter the phone number where the patient can be reached.
       type: text
       options: []
       required: true
     - id: 14
       name: patient_email
       label: Patient Email
-      hint: If available
+      hint: Enter the patient's email address, if available.
       type: email
       options: []
       required: false
     - id: 15
       name: patient_insurance
       label: Patient Insurance Provider
-      hint: null
+      hint: Enter the patient's insurance provider, if known.
       type: text
       options: []
       required: false
     - id: 16
       name: primary_diagnosis
       label: Primary Diagnosis
-      hint: null
+      hint: Enter the patient's primary diagnosis or medical condition.
       type: text
       options: []
       required: true
     - id: 17
       name: diagnosis_code
       label: Diagnosis Code ICD-10
-      hint: If available
+      hint: Enter the ICD-10 code for the primary diagnosis, if available.
       type: text
       options: []
       required: false
     - id: 18
       name: diagnosis_date
       label: Date of Diagnosis
-      hint: null
+      hint: Enter the date the patient was diagnosed.
       type: date
       options: []
       required: false
     - id: 19
       name: disease_stage
       label: Disease Stage or Severity
-      hint: TNM classification etc.
+      hint: Enter the stage or severity, for example a TNM classification.
       type: text
       options: []
       required: false
     - id: 20
       name: current_treatment
       label: Current Treatment Regimen
-      hint: Medications dosages schedules
+      hint: List the current medications, dosages, and schedules.
       type: text
       options: []
       required: true
     - id: 21
       name: treatment_history
       label: Previous Treatments Tried
-      hint: Include responses and outcomes
+      hint: List previous treatments, including responses and outcomes.
       type: text
       options: []
       required: true
     - id: 22
       name: relevant_lab_results
       label: Relevant Laboratory Results
-      hint: Recent values and dates
+      hint: Enter recent lab values and their dates.
       type: text
       options: []
       required: false
     - id: 23
       name: imaging_results
       label: Imaging Results
-      hint: Recent scans and findings
+      hint: Enter recent imaging findings and scan dates.
       type: text
       options: []
       required: false
     - id: 24
       name: biomarker_status
       label: Biomarker or Genetic Testing Status
-      hint: If applicable
+      hint: Enter the status of any biomarker or genetic testing, if applicable.
       type: text
       options: []
       required: false
     - id: 25
       name: comorbidities
       label: Significant Comorbidities
-      hint: Other medical conditions
+      hint: List other significant medical conditions the patient has.
       type: text
       options: []
       required: true
     - id: 26
       name: current_medications
       label: Current Medications
-      hint: All medications with dosages
+      hint: List all current medications with dosages.
       type: text
       options: []
       required: true
     - id: 27
       name: allergies
       label: Allergies
-      hint: Medication food other
+      hint: List medication, food, or other allergies.
       type: text
       options: []
       required: true
     - id: 28
       name: performance_status
       label: Performance Status
-      hint: ECOG or Karnofsky
+      hint: Select the patient's ECOG or Karnofsky performance status, if assessed.
       type: select_one
       options:
       - ECOG 0 - Fully Active
@@ -216,21 +216,21 @@ inputSchema:
     - id: 29
       name: trials_of_interest
       label: Specific Trials of Interest
-      hint: If known
+      hint: Enter any specific trials the provider or patient is interested in, if known.
       type: text
       options: []
       required: false
     - id: 30
       name: trial_criteria_met
       label: Known Eligibility Criteria Met
-      hint: null
+      hint: Note any trial eligibility criteria the patient is already known to meet.
       type: text
       options: []
       required: false
     - id: 31
       name: urgency
       label: Referral Urgency
-      hint: null
+      hint: Select how urgently the referral should be reviewed.
       type: select_one
       options:
       - Routine
@@ -240,7 +240,7 @@ inputSchema:
     - id: 32
       name: patient_interest_level
       label: Patient Interest in Clinical Trials
-      hint: null
+      hint: Select the patient's level of interest in participating in clinical trials.
       type: select_one
       options:
       - Very Interested
@@ -252,14 +252,14 @@ inputSchema:
     - id: 33
       name: patient_questions
       label: Patient Questions or Concerns
-      hint: If any
+      hint: Enter any questions or concerns the patient raised.
       type: text
       options: []
       required: false
     - id: 34
       name: language_preference
       label: Patient Language Preference
-      hint: null
+      hint: Select the patient's preferred language.
       type: select_one
       options:
       - English
@@ -269,35 +269,35 @@ inputSchema:
       required: false
     - id: 35
       name: interpreter_needed
-      label: Is an Interpreter Needed
-      hint: null
+      label: Is an Interpreter Needed?
+      hint: Select 'Yes' if the patient needs an interpreter.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 36
       name: additional_notes
       label: Additional Notes
-      hint: Any other relevant information
+      hint: Add any other relevant information about the patient or referral.
       type: text
       options: []
       required: false
     - id: 37
       name: records_attached
-      label: Are Medical Records Attached
-      hint: null
+      label: Are Medical Records Attached?
+      hint: Select how much of the patient's medical records are attached to this referral.
       type: select_one
       options:
-      - Yes All
-      - Partially
-      - Will Follow
-      - 'False'
+      - Yes - All Records
+      - Yes - Partially
+      - Will Follow Separately
+      - 'No'
       required: true
     - id: 38
       name: follow_up_preference
       label: Preferred Follow-Up Method
-      hint: null
+      hint: Select how the trial team should follow up with the referring provider.
       type: select_one
       options:
       - Phone Call

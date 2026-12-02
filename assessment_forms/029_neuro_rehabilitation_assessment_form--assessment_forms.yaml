@@ -1,148 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: neuro_rehabilitation_assessment_form
+    title: Neuro Rehabilitation Assessment Form
     pages:
     - id: 1
-      name: general_information
-      label: General Information
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full legal name as it appears on the medical record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: neurological_symptoms
-      label: neurological_symptoms
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the patient's date of birth (YYYY-MM-DD)
+      type: date
+      options: []
       required: false
     - id: 3
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date this neuro rehabilitation assessment is being completed
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: treatment_plan
-      label: Treatment Plan
-      hint: null
+      name: referring_diagnosis
+      label: Referring Diagnosis
+      hint: Enter the primary neurological diagnosis or reason for referral (e.g., stroke, TBI, Parkinson's)
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: patient_data
-      label: Patient Data
-      hint: null
-      type: text
-      options: []
+      name: neurological_symptoms
+      label: Current Neurological Symptoms
+      hint: Select all symptoms the patient is currently experiencing
+      type: select_multiple
+      options:
+      - Muscle weakness or paralysis
+      - Numbness or tingling
+      - Tremor or involuntary movements
+      - Balance or coordination difficulty
+      - Speech or swallowing difficulty
+      - Vision changes
+      - Memory or concentration difficulty
+      - Seizures
       required: false
     - id: 6
-      name: neurological_status
-      label: Neurological Status
-      hint: null
+      name: medical_history
+      label: Relevant Medical History
+      hint: Briefly summarize prior neurological events, surgeries, and major comorbidities
       type: text
       options: []
       required: false
     - id: 7
-      name: cognitive_status
-      label: Cognitive Status
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List current medications and dosages, or write None
       type: text
       options: []
       required: false
     - id: 8
       name: neurological_examination
-      label: Neurological Examination
-      hint: null
+      label: Neurological Examination Findings
+      hint: Summarize motor, sensory, reflex, and cranial nerve findings
       type: text
       options: []
       required: false
     - id: 9
-      name: physical_examination
-      label: Physical Examination
-      hint: null
-      type: text
-      options: []
+      name: cognitive_status
+      label: Cognitive Status
+      hint: Select the best description of the patient's current cognitive function
+      type: select_one
+      options:
+      - Intact
+      - Mild impairment
+      - Moderate impairment
+      - Severe impairment
+      - Not formally assessed
       required: false
     - id: 10
-      name: laboratory_examinations
-      label: Laboratory Examinations
-      hint: null
-      type: text
-      options: []
+      name: functional_mobility
+      label: Functional Mobility
+      hint: Select the level of assistance currently needed for mobility
+      type: select_one
+      options:
+      - Independent
+      - Supervised
+      - Minimal assistance
+      - Moderate assistance
+      - Dependent
       required: false
     - id: 11
-      name: imaging_studies
-      label: Imaging Studies
-      hint: null
+      name: therapy_goals
+      label: Rehabilitation Goals
+      hint: Describe the patient's short-term rehabilitation goals in their own words where possible
       type: text
       options: []
       required: false
     - id: 12
-      name: treatment_plan_implementation
-      label: Treatment Plan Implementation
-      hint: null
+      name: treatment_plan
+      label: Recommended Treatment Plan
+      hint: Outline planned therapies, frequency, and referrals (e.g., PT 3x/week, speech therapy)
       type: text
       options: []
       required: false
     - id: 13
-      name: follow_up
-      label: Follow Up
-      hint: null
+      name: follow_up_plan
+      label: Follow-Up Plan
+      hint: Enter next appointment date, responsible clinician, and any pending tests
       type: text
       options: []
       required: false
     - id: 14
-      name: medications
-      label: Medications
-      hint: null
+      name: patient_signature
+      label: Patient or Guardian Acknowledgment (Typed Name)
+      hint: Type the name of the person acknowledging the information is accurate to the best of their knowledge
       type: text
       options: []
       required: false
     - id: 15
-      name: patient_counseling
-      label: Patient Counseling
-      hint: null
+      name: assessor_name
+      label: Assessor Name and Credentials
+      hint: Enter the name and credentials of the clinician completing this assessment
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: patient_education
-      label: Patient Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: discharge_plans
-      label: Discharge Plans
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: other_notes
-      label: Other Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: patient_signature
-      label: Patient Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: provider_signature
-      label: Provider Signature
-      hint: null
-      type: note
+      name: assessor_date
+      label: Assessor Signature Date
+      hint: Enter the date the assessor signs this form
+      type: date
       options: []
       required: false

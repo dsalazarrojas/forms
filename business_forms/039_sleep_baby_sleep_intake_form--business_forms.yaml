@@ -1,124 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: sleep_baby_sleep_intake_form
+    title: Baby Sleep Coaching Intake Form
     pages:
     - id: 1
       name: parent_name
-      label: Parent Name
-      hint: null
+      label: Parent or Caregiver Name
+      hint: Your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: sleep_time
-      label: Sleep Time
-      hint: null
-      type: time
+      name: email
+      label: Email Address
+      hint: Best email to send guidance and scheduling information
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: parent_bedtime
-      label: Parent Bedtime
-      hint: null
-      type: time
+      name: phone
+      label: Phone Number
+      hint: Mobile or best contact number (optional)
+      type: text
       options: []
       required: false
     - id: 4
-      name: baby_age
-      label: Baby Age
-      hint: null
+      name: baby_first_name
+      label: Baby's First Name
+      hint: First name or nickname you use for your baby
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: baby_age_months
+      label: Baby's Age in Months
+      hint: Enter age in months, e.g. 6
       type: number
       options: []
-      required: false
-    - id: 5
-      name: parent_concerns
-      label: Parent Concerns
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: baby_sleep_patterns
-      label: Baby Sleep Patterns
-      hint: null
-      type: text
+      name: bedtime
+      label: Typical Bedtime
+      hint: Usual bedtime, e.g. 7:30 PM
+      type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: parent_worrying_about
-      label: Parent Worrying About
-      hint: null
-      type: text
+      name: wake_time
+      label: Typical Wake Time
+      hint: Usual morning wake time
+      type: time
       options: []
-      required: false
+      required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: sleep_location
+      label: Where Does Your Baby Sleep?
+      hint: Select the primary sleep location
+      type: select_one
+      options:
+      - Crib in Own Room
+      - Crib in Parents' Room
+      - Bassinet
+      - Co-Sleeping
+      - Other
+      required: true
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: sleep_concerns
+      label: Main Sleep Concerns
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Frequent Night Wakings
+      - Difficulty Falling Asleep
+      - Short Naps
+      - Early Morning Waking
+      - Night Feedings
+      - Other
+      required: true
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: current_routine
+      label: Current Bedtime Routine
+      hint: Briefly describe the current routine before sleep
       type: text
       options: []
       required: false
     - id: 11
-      name: created_at
-      label: Created
-      hint: null
-      type: date
+      name: what_you_have_tried
+      label: What Have You Tried So Far?
+      hint: Any strategies or resources you have already used (optional)
+      type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: updated_at
-      label: Updated
-      hint: null
-      type: date
+      name: goals
+      label: Your Goals for Sleep Support
+      hint: What would better sleep look like for your family?
+      type: text
       options: []
       required: true
     - id: 13
-      name: submitted
-      label: Submitted
-      hint: null
-      type: date
-      options: []
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How should we follow up?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either
       required: true
     - id: 14
-      name: completed_at
-      label: Completed
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: notes_2
-      label: Notes 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: parent_concerns_2
-      label: Parent Concerns 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: notes_3
-      label: Notes 3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent
+      label: I Understand This Is Not Medical Advice
+      hint: Check to confirm you understand this is general sleep education, not medical care
+      type: select_one
+      options:
+      - I Understand
+      required: true

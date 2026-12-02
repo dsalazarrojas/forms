@@ -1,146 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: study_group_communication_form
+    title: Study Group Communication Form
     pages:
     - id: 1
-      name: meeting_info
-      label: Meeting Info
-      hint: null
+      name: group_name
+      label: Study Group Name
+      hint: Enter the name of the study group this form is for, for example "Calculus II Study Group."
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: member_name
+      label: Your Name
+      hint: Enter your full name so the group knows who submitted this.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Contact Email
+      hint: We will use this to send meeting updates to the group.
+      type: email
+      options: []
+      required: true
+    - id: 4
       name: meeting_date
-      label: Meeting Date
-      hint: null
+      label: Next Meeting Date
+      hint: Pick the date of the next study session.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: resources
-      label: Resources
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - trello
-      - basecamp
-      - asana
-      - redmine
-      required: false
-    - id: 8
-      name: study_group_members
-      label: Study Group Members
-      hint: null
-      type: select_multiple
-      options:
-      - user1
-      - user2
-      - user3
-      - user4
-      - user5
-      - user6
-      - user7
-      - user8
-      - user9
-      - user10
-      required: false
-    - id: 9
-      name: meeting_frequency
-      label: Meeting Frequency
-      hint: null
-      type: select_one
-      options:
-      - daily
-      - weekly
-      - biweekly
-      - monthly
-      - quarterly
-      - annually
-      required: false
-    - id: 10
-      name: meeting_duration
-      label: Meeting Duration
-      hint: null
-      type: select_one
-      options:
-      - '15'
-      - '30'
-      - '60'
-      - '90'
-      - '120'
-      required: false
-    - id: 11
       name: meeting_time
       label: Meeting Time
-      hint: null
+      hint: Pick the time the meeting will start.
       type: time
+      options: []
+      required: true
+    - id: 6
+      name: location
+      label: Meeting Location
+      hint: Enter the room number for an in-person meeting or the video link for an online meeting.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: meeting_frequency
+      label: How Often Does the Group Meet?
+      hint: Select how often the group plans to meet.
+      type: select_one
+      options:
+      - Once
+      - Weekly
+      - Biweekly
+      - Monthly
+      required: false
+    - id: 8
+      name: meeting_duration
+      label: Meeting Length
+      hint: Select how long a typical study session lasts.
+      type: select_one
+      options:
+      - 15 minutes
+      - 30 minutes
+      - 60 minutes
+      - 90 minutes
+      - 120 minutes
+      required: false
+    - id: 9
+      name: communication_tool
+      label: Preferred Communication Tool
+      hint: Select the tool the group will use to stay in touch between meetings.
+      type: select_one
+      options:
+      - Group chat app
+      - Video call app
+      - Email
+      - Shared project or task board
+      - Other
+      required: false
+    - id: 10
+      name: group_members
+      label: Group Members
+      hint: Optional. List the names or emails of everyone who should be included in the group so nobody is left out.
+      type: note
+      options: []
+      required: false
+    - id: 11
+      name: resources
+      label: Resources to Share
+      hint: Optional. Add links or document names the group should review before the next meeting.
+      type: text
       options: []
       required: false
     - id: 12
-      name: resource_info
-      label: Resource Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: resource_url
-      label: Resource Url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: resource_comment
-      label: Resource Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: resource_status
-      label: Resource Status
-      hint: null
-      type: select_multiple
-      options:
-      - available
-      - unavailable
-      - pending
-      required: false
-    - id: 16
       name: comments
       label: Comments
-      hint: null
-      type: text
+      hint: Optional. Add any other notes about scheduling, topics to cover, or how the group should communicate.
+      type: note
       options: []
       required: false

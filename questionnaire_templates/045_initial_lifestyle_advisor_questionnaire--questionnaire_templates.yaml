@@ -1,210 +1,202 @@
 inputSchema:
   type: object
   properties:
-    title: initial_lifestyle_advisor_questionnaire
+    title: Initial Lifestyle Advisor Questionnaire
     pages:
     - id: 1
-      name: first_page
-      label: first page
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name so your advisor can address you correctly.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_email
+      label: Email Address
+      hint: Where the advisor can send session details and follow-ups.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional - if you would like to be reachable by phone.
       type: text
       options: []
       required: false
-    - id: 2
-      name: contact_information
-      label: contact information
-      hint: null
+    - id: 4
+      name: age_group
+      label: Age Group
+      hint: Choose the range that applies to you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: work_history
-      label: work history
-      hint: null
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65 or older
+      required: true
+    - id: 5
+      name: marital_status
+      label: Marital Status
+      hint: Choose the option that best describes your situation.
+      type: select_one
+      options:
+      - Single
+      - Married
+      - In a relationship
+      - Divorced or separated
+      - Widowed
+      - Prefer not to say
+      required: true
+    - id: 6
+      name: household_composition
+      label: Who Lives in Your Home? - Select All That Apply
+      hint: Choose everyone you share your home with.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: family_status
-      label: family status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 5
-      name: employment_status
-      label: employment status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 6
-      name: education_level
-      label: education level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
+      - I live alone
+      - With my partner
+      - With children
+      - With parents or extended family
+      - With roommates
+      - Other
       required: false
     - id: 7
-      name: income_range
-      label: income range
-      hint: null
-      type: select_multiple
+      name: employment_status
+      label: Employment Status
+      hint: Choose the option that best describes your work situation.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Employed full-time
+      - Employed part-time
+      - Self-employed
+      - Unemployed or looking
+      - Student
+      - Retired
+      - Prefer not to say
+      required: true
     - id: 8
-      name: family_income_range
-      label: family income range
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: occupation
+      label: Occupation
+      hint: Optional - your job title or the kind of work you do.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: occupation
-      label: occupation
-      hint: null
+      name: employment_industry
+      label: Employment Industry
+      hint: Optional - the industry you work in, such as healthcare or education.
       type: text
       options: []
       required: false
     - id: 10
-      name: education_details
-      label: education details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: work_experience
-      label: work experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: family_details
-      label: family details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: emergency_contact
-      label: emergency contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: next_of_kin
-      label: next of kin
-      hint: null
+      name: work_location
+      label: Work Location
+      hint: Where you usually work.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - On-site
+      - Remote
+      - Hybrid
+      - Not applicable
+      required: false
+    - id: 11
+      name: education_level
+      label: Highest Education Level
+      hint: Choose the highest level of education you have completed.
+      type: select_one
+      options:
+      - Less than high school
+      - High school diploma
+      - Some college
+      - Bachelor's degree
+      - Graduate degree
+      - Other
+      required: true
+    - id: 12
+      name: income_range
+      label: Approximate Annual Income Range
+      hint: Optional - helps the advisor tailor practical guidance. Choose Prefer not to say if you would rather not share this.
+      type: select_one
+      options:
+      - Prefer not to say
+      - Under $30,000
+      - $30,000-$59,999
+      - $60,000-$99,999
+      - $100,000-$149,999
+      - $150,000 or more
+      required: false
+    - id: 13
+      name: focus_areas
+      label: Areas You Would Like to Focus On - Select All That Apply
+      hint: What do you want to work on with your lifestyle advisor?
+      type: select_multiple
+      options:
+      - Career
+      - Finances
+      - Health and fitness
+      - Relationships
+      - Time management
+      - Stress and wellbeing
+      - Other
+      required: true
+    - id: 14
+      name: lifestyle_goals
+      label: What Are You Hoping to Achieve?
+      hint: Optional - your main goals for the next few months.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: emergency_contact_details
-      label: emergency contact details
-      hint: null
+      name: lifestyle_challenges
+      label: Current Challenges
+      hint: Optional - anything making it hard to reach your goals right now.
       type: text
       options: []
       required: false
     - id: 16
-      name: emergency_contact_relationship
-      label: emergency contact relationship
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Optional - someone to contact in an emergency.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: employment_status
-      label: employment status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Optional - phone number of the emergency contact.
+      type: text
+      options: []
       required: false
     - id: 18
-      name: marital_status
-      label: marital status
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship to Emergency Contact
+      hint: Optional - how the emergency contact is related to you.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Spouse or partner
+      - Parent
+      - Sibling
+      - Child
+      - Friend
+      - Other
       required: false
     - id: 19
-      name: employment_type
-      label: employment type
-      hint: null
+      name: confidentiality_consent
+      label: Confidentiality Consent
+      hint: Do you agree that your information will be kept confidential and used only for your coaching sessions?
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 20
-      name: employment_industry
-      label: employment industry
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: work_location
-      label: work location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: occupation_other
-      label: occupation other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: education_english
-      label: education english
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: emergency_contact_phone
-      label: emergency contact phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: emergency_contact_address
-      label: emergency contact address
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional - anything else you would like your advisor to know.
       type: text
       options: []
       required: false

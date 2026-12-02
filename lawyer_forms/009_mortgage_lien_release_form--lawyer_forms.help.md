@@ -1,33 +1,26 @@
-# Mortgage Lien Release Form - Help Guide
+# Mortgage Lien Release Request Form - Help Guide
+
 ## Purpose
-The Mortgage Lien Release Form is used to release a mortgage lien on a property. It's a simple form designed to gather relevant information about the lien and generate a document that can be used to officially release it.
+This form collects information to request a mortgage lien release after a loan has been paid in full. It is used by borrowers, title companies, or property owners to provide the identifying details the lienholder or recording office needs to locate the original lien and prepare a release. The form gathers borrower, property, lender, loan, and recording information plus requester contact details.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form carefully and make sure you have all the necessary information about the lien before starting.
-2. Fill out the form category field: Select the correct category from the dropdown menu to categorize the form.
-3. Enter the form description: Provide a brief description of the lien and its purpose.
-4. Enter the output file name: Provide a name for the output file.
-5. Check if the assigned tool is used: Select 'Yes' if a tool is assigned for this lien release.
-6. Enter the form ID: Enter a unique ID for the form.
-7. Enter the title of the form: Enter a title for the form.
-8. Enter the description of the form: Enter a description for the form.
-9. Select the category of the form: Select a category for the form.
+1. Enter the borrower's legal name, the property address exactly as recorded, and the lender or lienholder name.
+2. Provide the loan number, original lien amount, payoff date, and any county recording information and county and state of recording you have available.
+3. Enter your name, email, phone, and any additional notes that will help process the request, then submit.
 
 ## Field-by-Field Explanation
-* **Category** (`form_category`, select_one, required: false): Select the category of the lien from the dropdown menu.
-* **Description** (`form_description`, text, required: false): Provide a brief description of the lien.
-* **Output File** (`form_output_file`, text, required: false): Provide a name for the output file.
-* **Assigned Tool** (`form_assigned_tool`, select_one, required: false): Select 'Yes' if a tool is assigned for this lien release.
-* **Form ID** (`form_form_ids`, number, required: false): Enter a unique ID for the form.
-* **Title** (`form_title`, text, required: false): Enter a title for the form.
-* **Description** (`form_description`, text, required: false): Enter a description for the form.
-* **Category** (`form_category`, select_one, required: false): Select a category for the form.
+* **Borrower Full Name** (`borrower_name`, text, required): As it appears on the mortgage instrument.
+* **Property Address** (`property_address`, text, required): Full address including county.
+* **Lender or Lienholder Name** (`lender_name`, text, required): Institution that recorded the original lien.
+* **Loan or Account Number** (`loan_number`, text, optional): For matching in the servicer system.
+* **Original Lien Amount** (`lien_amount`, text, optional): As stated in the mortgage documents.
+* **Payoff or Satisfaction Date** (`payoff_date`, date, required): When the mortgage was fully satisfied.
+* **Original Lien Recording Information** (`recording_information`, text, optional): Book, page, or instrument number if known.
+* **County and State of Recording** (`county_state`, text, required): Jurisdiction where the lien was recorded.
+* **Requester Name** (`requester_name`, text, required): Person submitting the request.
+* **Requester Email Address** (`requester_email`, email, required): Where to send the release or follow-up.
+* **Requester Phone Number** (`requester_phone`, text, optional): For questions about the filing.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else relevant to identification.
 
-## Tips
-* Review the form carefully and make sure you have all the necessary information about the lien before starting.
-* If you're unsure about any aspect of the lien, consult with a legal expert before completing this form. 
-* Double-check your answers to ensure accuracy. 
-
-Note: This help guide is based on the provided YAML fields and the explanations are best-effort without inventing unsupported business logic.
+## Before publishing
+Have the field list and instructions reviewed by a licensed attorney in the jurisdiction where the lien is recorded, and link or reference the official release requirements of that county clerk or recorder so filers provide the correct supporting documents. This form collects a request for a release only; it does not itself release a lien, create a recordable instrument, or guarantee that a release will be issued. Do not imply that submitting the form satisfies legal filing requirements, and advise users that a formal recorded satisfaction or reconveyance must be obtained from the lienholder and filed with the appropriate county office. Keep borrower, loan, and property data secure and retain submissions only as long as needed for the request workflow.

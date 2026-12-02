@@ -1,192 +1,162 @@
 inputSchema:
   type: object
   properties:
-    title: feature_directory_checklist
+    title: Feature Directory Review Checklist
     pages:
     - id: 1
-      name: team_review
-      label: Team Review
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: feature_status
-      label: Feature Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 3
-      name: notes
-      label: Notes
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: Product and engineering teams use this checklist to audit entries in the
+        feature directory so descriptions, owners, and lifecycle statuses stay accurate.
       type: note
       options: []
       required: false
+    - id: 2
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Person performing this directory audit.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: team_or_department
+      label: Team or Department
+      hint: Team responsible for the entries under review.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: feature_completed_date
-      label: Feature Completed Date
-      hint: null
+      name: review_date
+      label: Review Date
+      hint: Date the audit was performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: feature_completed_time
-      label: Feature Completed Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: directory_scope
+      label: Review Scope
+      hint: Which slice of the directory this audit covers.
+      type: select_one
+      options:
+      - Full catalog
+      - Single product area
+      - New entries only
+      - Entries flagged for review
+      required: true
     - id: 6
-      name: team_review_1
-      label: Team Review 1
-      hint: null
-      type: text
+      name: features_reviewed_count
+      label: Number of Entries Reviewed
+      hint: How many directory entries you actually checked.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: feature_directory_status
-      label: Feature Directory Status
-      hint: null
-      type: select_multiple
+      name: naming_conventions_verified
+      label: Naming Conventions Verified
+      hint: Do entry names follow your directory's naming standard?
+      type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - All follow convention
+      - Some deviations noted
+      - Not checked
+      required: true
     - id: 8
-      name: completed_by
-      label: Completed By
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: descriptions_current
+      label: Description Accuracy
+      hint: Whether entry descriptions match current behavior.
+      type: select_one
+      options:
+      - All up to date
+      - Minor updates needed
+      - Major gaps found
+      required: true
     - id: 9
-      name: feature_completed_date_1
-      label: Feature Completed Date 1
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: owners_assigned
+      label: Ownership Complete
+      hint: Does every reviewed entry have a named owner?
+      type: select_one
+      options:
+      - Every entry has an owner
+      - Some entries missing owners
+      - Many entries missing owners
+      required: true
     - id: 10
-      name: feature_completed_time_1
-      label: Feature Completed Time 1
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: lifecycle_status_accurate
+      label: Lifecycle Statuses Accurate
+      hint: Do recorded statuses (live, beta, deprecated) match reality?
+      type: select_one
+      options:
+      - 'Yes'
+      - No - corrections logged in issues
+      required: true
     - id: 11
-      name: team_review_2
-      label: Team Review 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: deprecated_entries_flagged
+      label: Deprecated Entries Handled
+      hint: Result of checking for retired features still listed as active.
+      type: select_one
+      options:
+      - Flagged for removal or archive
+      - No deprecated entries found
+      - Decision pending with owner
+      required: true
     - id: 12
-      name: feature_status_1
-      label: Feature Status 1
-      hint: null
+      name: docs_and_screenshots_linked
+      label: Documentation Links Valid
+      hint: Are help docs and screenshots attached and current?
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - All linked and current
+      - Some missing or outdated
+      - Most missing
+      required: true
     - id: 13
-      name: feature_completed_date_2
-      label: Feature Completed Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: duplicate_entries_found
+      label: Duplicate Entries Found
+      hint: Result of scanning for the same feature listed twice.
+      type: select_one
+      options:
+      - None found
+      - Merged during review
+      - Flagged for merge later
+      required: true
     - id: 14
-      name: feature_completed_time_2
-      label: Feature Completed Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: access_permissions_checked
+      label: Visibility Settings Checked
+      hint: Can the right audiences see each entry, and nothing more?
+      type: select_one
+      options:
+      - Correct for all entries
+      - Issues found
+      - Not applicable
+      required: true
     - id: 15
-      name: team_review_3
-      label: Team Review 3
-      hint: null
+      name: issues_log
+      label: Issues Found
+      hint: List each problem with its directory entry and any tracking ticket number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: feature_status_2
-      label: Feature Status 2
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: follow_up_actions
+      label: Follow-Up Actions
+      hint: Who fixes what, by when, for the issues above.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: feature_completed_date_3
-      label: Feature Completed Date 3
-      hint: null
+      name: next_review_due
+      label: Next Review Due
+      hint: When this audit should be repeated.
       type: date
       options: []
       required: false
     - id: 18
-      name: feature_completed_time_3
-      label: Feature Completed Time 3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: team_review_4
-      label: Team Review 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: feature_status_3
-      label: Feature Status 3
-      hint: null
+      name: approved_for_publish
+      label: Audit Outcome
+      hint: Overall result of this review cycle.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 21
-      name: feature_completed_date_4
-      label: Feature Completed Date 4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: feature_completed_time_4
-      label: Feature Completed Time 4
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: team_review_5
-      label: Team Review 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: feature_status_4
-      label: Feature Status 4
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 25
-      name: feature_completed_date_5
-      label: Feature Completed Date 5
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Directory approved as-is
+      - Approved once listed fixes land
+      - Rework needed before approval
+      required: true

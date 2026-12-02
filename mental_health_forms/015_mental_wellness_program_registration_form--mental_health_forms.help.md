@@ -1,55 +1,39 @@
-# mental_wellness_program_registration_form - Help Guide
+# Mental Wellness Program Registration Form — Help Guide
 
 ## Purpose
-The mental wellness program registration form is designed to gather information about participants in a mental wellness program. This form collects personal details, health-related information, and program-specific data to ensure that participants are properly registered and monitored throughout the program.
+
+This form registers a participant for a mental wellness program, such as a group workshop, one-on-one support, or an online program. The participant provides their name and contact details, which program they are joining, how they heard about it, optional goals, and an optional emergency contact. Two required consent questions confirm the participant is okay with being contacted and understands the program terms.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your participant name and other required information.
-2. Fill in your email address and phone number for contact purposes.
-3. Provide your date of birth.
-4. Indicate if you have a mental health provider.
-5. Select if you have any mental health issues or services.
-6. Specify the start and end dates of the program.
-7. Write down your mental health goals and outcomes.
-8. Select whether you have mental health assessment or support.
-9. Choose your mental health service provider.
-10. Choose the mental health services you need.
-11. Write down any notes about the program.
-12. Confirm your participant agreement.
-13. Select the program administrator.
-14. Select your participant status.
-15. Select the program status.
-16. Choose the type of program.
-17. Indicate if this is a mental health referral.
-18. Select your mental health goals.
-19. Select your mental health outcomes.
-20. Choose the mental health services you need.
+1. Enter your full name and the email where you want to receive program information and session reminders.
+2. Enter the program name and, if known, select its type.
+3. Optionally, tell us how you heard about the program and what you hope to get out of it — this helps coordinators prepare for your first session.
+4. Optionally, provide an emergency contact if you would like one on file.
+5. The **Do You Currently Have Support From A Professional?** question is optional; select **Prefer Not To Say** if you would rather not answer.
+6. Answer both consent questions honestly — a **No** answer may mean the program team will reach out to clarify before you are enrolled.
+7. Review and submit.
 
 ## Field-by-Field Explanation
-- **Participant Name** (`participant_name`, text, optional): Enter your name for the mental wellness program.
-- **Email** (`email`, email, optional): Enter your email address for contact purposes.
-- **Phone Number** (`phone_number`, text, optional): Enter your phone number for contact purposes.
-- **Date of Birth** (`date_of_birth`, date, optional): Enter your date of birth.
-- **Mental Health Provider** (`mental_health_provider`, select_one, optional): Check if you have a mental health provider.
-- **Mental Health Issue** (`mental_health_issue`, select_multiple, optional): Select any mental health issues you have.
-- **Mental Health Services** (`mental_health_services`, select_multiple, optional): Select the mental health services you need.
-- **Program Start Date** (`program_start_date`, date, optional): Specify the start date of the program.
-- **Program End Date** (`program_end_date`, date, optional): Specify the end date of the program.
-- **Mental Health Goal** (`mental_health_goal`, note, optional): Write down your mental health goals.
-- **Mental Health Outcome** (`mental_health_outcome`, note, optional): Write down your mental health outcomes.
-- **Mental Health Assessment** (`mental_health_assessment`, select_one, optional): Select if you have mental health assessment.
-- **Mental Health Support** (`mental_health_support`, select_multiple, optional): Select your mental health support needs.
-- **Mental Health Service Provider** (`mental_health_service_provider`, select_one, optional): Choose your mental health service provider.
-- **Mental Health Service** (`mental_health_service`, select_multiple, optional): Select the mental health services you need.
-- **Program Notes** (`program_notes`, note, optional): Write down any notes about the program.
-- **Participant Agreement** (`participant_agreement`, select_one, optional): Confirm your participant agreement.
-- **Program Administrator** (`program_administrator`, select_one, optional): Select your program administrator.
-- **Participant Status** (`participant_status`, select_one, optional): Select your participant status.
-- **Program Status** (`program_status`, select_one, optional): Select your program status.
-- **Program Type** (`program_type`, select_one, optional): Choose the type of program.
-- **Mental Health Referral** (`mental_health_referral`, select_one, optional): Indicate if this is a mental health referral.
-- **Mental Health Goal** (`mental_health_goal`, select_multiple, optional): Select your mental health goals.
-- **Mental Health Outcome** (`mental_health_outcome`, select_multiple, optional): Select your mental health outcomes.
-- **Mental Health Service** (`mental_health_service`, select_multiple, optional): Select the mental health services you need.
+
+* **Participant Name** (`participant_name`, text, required): Your name as it appears on your program record.
+* **Email Address** (`email_address`, email, required): Where program information and reminders will be sent.
+* **Phone Number** (`phone_number`, text, optional): A number where you may be reached by phone.
+* **Program Name** (`program_name`, text, required): The specific wellness program you are joining.
+* **Program Type** (`program_type`, select_one, optional): The format of the program, such as a group workshop or one-on-one support.
+* **How Did You Learn About This Program?** (`referred_by`, select_one, optional): How you heard about it, used to understand referrals.
+* **What Do You Hope To Get From This Program?** (`program_goals`, text, optional): Your personal goals, shared only if you want to.
+* **Emergency Contact Name** (`emergency_contact`, text, optional): Someone the program can contact in an emergency.
+* **Emergency Contact Phone** (`emergency_contact_phone`, text, optional): A phone number for that contact.
+* **Do You Currently Have Support From A Professional?** (`current_support`, select_one, optional): Whether you already see a therapist or counselor; **Prefer Not To Say** is a valid answer.
+* **I Consent To Be Contacted About This Program** (`consent_to_contact`, select_one, required): Your permission for the program to contact you.
+* **I Understand The Program Terms** (`agreement_acknowledged`, select_one, required): Confirms you have reviewed the program's participation terms and privacy notice.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else the coordinator should know.
+
+## Before Publishing
+
+* This form collects health-adjacent information. It is not a medical intake form and must not be described as one, and it cannot substitute for professional diagnosis or care. Keep that language out of the form and any related materials.
+* Add a link to the real program terms and privacy notice, and confirm the two consent questions accurately reflect what those documents promise.
+* Ensure responses are stored with appropriate confidentiality and access controls, and that your data-retention policy covers this type of personal information.
+* Confirm who receives submissions and how quickly a participant is contacted, so the consent-to-contact promise is honored.
+* If the program is offered through an employer, confirm whether participation details should be visible to the employer or kept separate from HR records, and reflect that choice in the privacy notice.

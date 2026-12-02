@@ -1,83 +1,32 @@
 # Digital Health Ethics Training Registration Form - Help Guide
+
 ## Purpose
-This form is designed to collect information about individuals who are interested in attending digital health ethics training. The training focuses on handling digital health data in an ethical manner.
+This form registers healthcare professionals who want to attend an ethics training session focused on handling digital health data responsibly. Completing it captures your professional identity (name, license, specialty) and your training preferences, so the organizing team can verify eligibility, send confirmations, and plan session logistics. The answers are used only to administer the training, not for any other purpose.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+Follow these steps:
 
-* Fill in your First Name and Last Name in the respective fields.
-* Provide your Email address for communication and updates.
-* Enter your Phone number for contact purposes.
-* Select your Date of Birth and Time of Birth.
-* Enter your Medical License Number and type.
-* Choose your Medical Specialty from the list of options.
-* Choose the Training Location where you would like to attend the training.
-* Select your preferred Training Language.
-* Enter the Training Date and Time if you have been assigned one.
-* Add any additional Note if you have any specific requests or requirements.
-* Finally, confirm the Training Location and Language.
+1. Enter your first and last name exactly as they appear on your professional license.
+2. Provide an email address you check regularly so we can send your confirmation and materials.
+3. Enter your date of birth, medical license number, and license type for attendance verification.
+4. Select your specialty, training location, preferred language, and preferred training date.
+5. Add any accommodation or additional notes in the optional fields before submitting.
 
 ## Field-by-Field Explanation
-### **First Name** (`first_name`, text, required)
-Your first name is required to complete this form. Please enter your first name as it appears on your identification documents.
+* **First Name** (`first_name`, `text`, required): Your first name as shown on your professional license.
+* **Last Name** (`last_name`, `text`, required): Your last name as shown on your professional license.
+* **Email Address** (`email`, `email`, required): Where we send your confirmation, schedules, and training materials.
+* **Phone Number** (`phone`, `text`, optional): Contact number we can use only if email isn't reaching you.
+* **Date of Birth** (`date_of_birth`, `date`, required): Used to confirm your identity during attendance verification.
+* **Medical License Number** (`medical_license_number`, `text`, required): The license number you practice under. It stays confidential and is used only for verification.
+* **Medical License Type** (`medical_license_type`, `select_one`, required): Whether you hold a Physician, Nurse, Pharmacist, or Other Healthcare Professional license.
+* **Medical Specialty** (`medical_specialty`, `select_one`, optional): Your area of practice; select "Other" if not listed.
+* **Training Location** (`training_location`, `select_one`, required): Whether you will attend on-site or virtually.
+* **Preferred Training Language** (`training_language`, `select_one`, required): The language you learn best in (English, Spanish, or Other).
+* **Preferred Training Date** (`training_date`, `date`, required): The date you would like to attend, if you already have one in mind.
+* **Preferred Training Time** (`training_time`, `time`, optional): Your preferred start time, if the schedule allows choosing.
+* **Accommodation or Special Requests** (`accommodation_requests`, `text`, optional): Access, seating, or learning support needs.
+* **Questions or Additional Notes** (`additional_notes`, `text`, optional): Anything else about your registration or the training.
 
-### **Last Name** (`last_name`, text, required)
-Your last name is required to complete this form. Please enter your last name as it appears on your identification documents.
-
-### **Email** (`email`, email, required)
-Your email address is required for communication and updates related to the training. Please enter a valid email address that you check regularly.
-
-### **Phone** (`phone`, text, required)
-Your phone number is required for contact purposes. Please enter your phone number that we can use to contact you.
-
-### **Date of Birth** (`date_of_birth`, date, required)
-Your date of birth is required for age verification purposes. Please enter your date of birth in the format dd/mm/yyyy.
-
-### **Time of Birth** (`time_of_birth`, time, required)
-Your time of birth is required for demographic purposes. Please enter your time of birth in the format 12:00 PM/AM/PM.
-
-### **Medical License Number** (`medical_license_number`, number, required)
-Your medical license number is required to complete this form. Please enter your valid medical license number.
-
-### **Medical License Type** (`medical_license_type`, select_multiple, required)
-Select the type of medical license you hold. You can choose from:
-* Physician
-* Nurse
-* Other
-
-### **Medical Specialty** (`medical_specialty`, select_one, required)
-Choose your medical specialty from the list of options:
-* Cardiovascular
-* Dermatology
-* Emergency Medicine
-* Endocrinology
-* Gastroenterology
-* General Medicine
-* Hematology
-* Neurology
-* Palliative Care
-* Rheumatology
-* Other
-
-### **Training Location** (`training_location`, select_one, required)
-Choose the location where you would like to attend the training. You can choose from:
-* Virtual
-* On-site
-* Other (please specify)
-
-### **Training Language** (`training_language`, select_one, required)
-Select your preferred language for the training:
-* English
-* Spanish
-* Other
-
-### **Training Date** (`training_date`, date, required)
-Enter the date of the training you have been assigned.
-
-### **Training Time** (`training_time`, time, required)
-Enter the time of the training you have been assigned.
-
-### **Note** (`note`, note, optional)
-Add any additional note or comment you have regarding the training.
-
-Note: This form is designed to collect the necessary information for the digital health ethics training. Please fill it in accurately and completely to avoid any errors or omissions.
+## Before Publishing
+This form collects professional and personal information, so review your data protection practices before publishing: state clearly how registration data is stored, how long it is kept, and who in the organization can access it. Let registrants know whether attendance verification checks real license credentials, and be transparent that verification is for registration only and does not confirm current licensure with any board. If you offer continuing education credit, do not imply certification or board approval unless you have a formal agreement in place, and make clear which body, if any, accredits the session. Only collect the personal fields shown here and do not add sensitive health data collection unless a documented need exists.

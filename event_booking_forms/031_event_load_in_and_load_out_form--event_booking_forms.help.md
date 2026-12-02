@@ -1,40 +1,68 @@
 # Event Load In And Load Out Form - Help Guide
+
 ## Purpose
-This form is designed to gather information about event load in and load out details to facilitate effective event management.
+This form collects the logistics details event organizers need to schedule equipment setup and breakdown at a venue. Event staff use it to book load-in and load-out times, arrange venue support, and prepare access to the building. It collects the event details, crew and equipment information, and the contact person responsible for the move-in and move-out.
 
 ## How To Complete This Form
-1. Review the form sections and identify the required and optional fields.
-2. Complete the required fields, which include:
-	* Load In Info (Section 1)
-	* Equipment List (Section 2)
-	* Load Out Info (Section 3)
-	* Notes (Section 4)
-3. Optional fields can be completed as needed, depending on the event specifics.
-4. Ensure that all fields are completed accurately and thoroughly.
+Start with the event name, date, and location, then add your contact details. Enter the load-in and load-out times and a full list of equipment with quantities. If you need venue staff or special access, answer those questions as well. Required fields must be completed before you can submit.
 
 ## Field-by-Field Explanation
 
-* **Load In Info** (`load_in_info`, select_multiple, required): Select one or more options from the provided list to indicate whether the load-in information is required or not.
-* **Equipment List** (`equipment_list`, text, optional): Enter any equipment that needs to be loaded in or out. This field is not required, but can be helpful for detailed notes about the equipment.
-* **Load Out Info** (`load_out_info`, select_multiple, required): Similar to Load In Info, select one or more options from the provided list to indicate whether the load-out information is required or not.
-* **Notes** (`notes`, note, optional): Provide any additional comments or remarks about the event.
-* **Date** (`date`, date, optional): Enter the date of the event if it is relevant.
-* **Time** (`time`, time, optional): Enter the time of the event if it is relevant.
-* **Event Details** (`event_details`, select_one, required): Select one option from the provided list to confirm the event details.
-* **Equipment Details** (`equipment_details`, select_multiple, optional): Select one or more options from the provided list to confirm equipment details.
-* **Load In Staff** (`load_in_staff`, select_one, optional): Select one option from the provided list to confirm load-in staff.
-* **Load Out Staff** (`load_out_staff`, select_one, optional): Select one option from the provided list to confirm load-out staff.
-* **Contact Person** (`contact_person`, select_one, optional): Select one option from the provided list to confirm the contact person.
-* **Contact Phone** (`contact_phone`, text, optional): Enter the contact person's phone number if it is relevant.
-* **Event Location** (`event_location`, select_one, required): Select one option from the provided list to confirm the event location.
-* **Comments** (`comments`, text, optional): Enter any additional comments or remarks about the event.
-* **Email** (`email`, email, optional): Enter the email contact information if it is relevant.
-* **Load Out Notes** (`load_out_notes`, note, optional): Provide any additional notes about the load-out.
-* **Equipment Count** (`equipment_count`, number, optional): Enter the count of equipment if it is relevant.
-* **Total Count** (`total_count`, number, optional): Enter the total count of equipment if it is relevant.
-* **Event Name** (`event_name`, select_one, optional): Select one option from the provided list to confirm the event name.
-* **Event Date** (`event_date`, date, optional): Enter the date of the event if it is relevant.
-* **Event Time** (`event_time`, time, optional): Enter the time of the event if it is relevant.
-* **Load Out Location** (`load_out_location`, select_one, optional): Select one option from the provided list to confirm the load-out location.
-* **Remarks** (`remarks`, note, optional): Enter any additional remarks about the event.
-* **Event Details** (`event_details`, select_one, optional): Select one option from the provided list to confirm event details.
+### 1. Introduction
+* **Introduction** (`note`, not required): A short welcome message. No action is needed on this page.
+
+### 2. Event Name
+* **Event Name** (`text`, required): The name of the event this schedule applies to.
+
+### 3. Event Date
+* **Event Date** (`date`, required): The date of the event, in MM/DD/YYYY format.
+
+### 4. Event Start Time
+* **Event Start Time** (`time`, not required): The time the event begins, so load-out can be planned around it.
+
+### 5. Event Location
+* **Event Location** (`text`, required): The venue or room where the event takes place.
+
+### 6. Contact Person
+* **Contact Person** (`text`, required): The name of the person coordinating load-in and load-out with event staff.
+
+### 7. Contact Phone
+* **Contact Phone** (`text`, not required): A phone number to reach the contact on the day of the event.
+
+### 8. Contact Email
+* **Contact Email** (`email`, not required): An email address for the confirmed schedule and access instructions.
+
+### 9. Load-In Time
+* **Load-In Time** (`time`, required): The time your crew plans to arrive to set up equipment.
+
+### 10. Load-Out Time
+* **Load-Out Time** (`time`, required): The time your crew plans to pack up and remove equipment after the event.
+
+### 11. Equipment List
+* **Equipment List** (`text`, required): List every item to be loaded in and out, including quantities, such as "4 tables, 2 speakers, 1 lighting case".
+
+### 12. Crew Size
+* **Crew Size** (`number`, not required): The number of crew members taking part in load-in and load-out.
+
+### 13. Load-In Staff Needed
+* **Load-In Staff Needed** (`select_one`, not required): Answer Yes if you need venue staff to help carry equipment in.
+
+### 14. Load-Out Staff Needed
+* **Load-Out Staff Needed** (`select_one`, not required): Answer Yes if you need venue staff to help carry equipment out.
+
+### 15. Special Access Needs
+* **Special Access Needs** (`text`, not required): Tell us what the venue should prepare, such as a freight elevator, loading dock, truck parking, or ramp.
+
+### 16. Remarks
+* **Remarks** (`text`, not required): Any other instructions for event staff, such as staging areas or timing constraints.
+
+### 17. Thank You
+* **Thank You** (`note`, not required): Confirmation that your submission was received. No further action is needed.
+
+## Before publishing
+Review these points before sending this form out:
+- Confirm the load-in and load-out times are required. If you accept flexible schedules, make them optional and tell organizers on the introduction that times will be confirmed by your team.
+- Decide whether the staff-help questions are useful. If your venue always provides a crew, you can remove the Load-In Staff Needed and Load-Out Staff Needed questions so organizers are not asked about something that is guaranteed.
+- Check that the equipment list field prompts for quantities, since a plain list without numbers makes it hard for staff to plan capacity.
+- Confirm what access the venue can realistically offer before publishing, so the Special Access Needs field does not promise services the building cannot provide.
+- State your confirmation deadline and turnaround time on the thank-you page, and make sure the contact email is monitored so organizers receive their confirmed schedule.

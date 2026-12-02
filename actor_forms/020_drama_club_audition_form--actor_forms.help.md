@@ -1,46 +1,25 @@
-# drama_club_audition_form - Help Guide
+# Drama Club Audition Form - Help Guide
+
 ## Purpose
-The "drama_club_audition_form" is a form designed for actors who are interested in auditioning for the drama club. It is meant to gather essential information that will help the drama club's staff review and contact the actors for further consideration.
+This form is used by individuals who want to audition for the drama club. It is completed by prospective actors and collects contact details, performance background, audition availability, genre preferences, and scheduling conflicts so the casting team can schedule auditions and make initial casting decisions.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill out your full name in the "Full Name" field.
-2. Enter your age in the "Age" field.
-3. Provide your contact email in the "Contact Email" field.
-4. Enter your contact phone number in the "Contact Phone" field.
-5. Choose your performance experience from the "Performance Experience" field.
-6. Select your availability date in the "Availability Date" field.
-7. Enter your availability time in the "Availability Time" field.
-8. Choose one or more drama types you are interested in (e.g. Drama, Comedy, Musical) in the "Drama Type" field.
-9. If you have a conflict with your availability, enter the conflict date and time in the "Conflict Date" and "Conflict Time" fields.
-10. Add any additional notes or comments in the "Note" field.
-11. Choose who submitted the form (e.g. chatjimmy, johndoe, janedoe, or other) in the "Submitted By" field.
-12. Finally, select the submission date and time in the "Submission Date" and "Submission Time" fields.
+Enter your name and contact information, select your performance experience and preferred genres, and choose the date and time you can attend an audition. Note any conflicts or additional details for the panel, indicate guardian consent if you are under 18, and submit. You will be contacted at the email or phone you provide if you are called back.
 
 ## Field-by-Field Explanation
-* **Full Name** (`Full Name`, text, required): Enter your full name as it appears on your identification documents.
-* **Age** (`Age`, number, required): Enter your age in years.
-* **Contact Email** (`Contact Email`, email, required): Enter your email address where you can be reached.
-* **Contact Phone** (`Contact Phone`, text, required): Enter your phone number where you can be reached.
-* **Performance Experience** (`Performance Experience`, select_one, required): Select one of the following options:
-	+ High School Drama
-	+ Community Theater
-	+ College/University Theater
-	+ Professional Theater Company
-* **Availability Date** (`Availability Date`, date, required): Select the date(s) when you are available to audition.
-* **Availability Time** (`Availability Time`, time, required): Enter the time of day when you are available to audition.
-* **Drama Type** (`Drama Type`, select_multiple, required): Select one or more of the following options:
-	+ Drama
-	+ Comedy
-	+ Musical
-* **Conflict Date** (`Conflict Date`, date, optional): If you have a conflict with your availability, enter the date you are not available.
-* **Conflict Time** (`Conflict Time`, time, optional): If you have a conflict with your availability, enter the time you are not available.
-* **Note** (`Note`, note, optional): Add any additional comments or notes about your audition.
-* **Submitted By** (`Submitted By`, select_one, required): Select who submitted the form:
-	+ chatjimmy
-	+ johndoe
-	+ janedoe
-	+ other
-* **Submission Date** (`Submission Date`, date, required): Select the date you submitted the form.
-* **Submission Time** (`Submission Time`, time, required): Select the time you submitted the form.
+
+* **Full Name** (`full_name`, text, required): Your name as on your ID.
+* **Age** (`age`, number, optional): Your age in years.
+* **Contact Email** (`contact_email`, email, required): Email for audition updates.
+* **Contact Phone** (`contact_phone`, text, optional): Phone where you can be reached.
+* **Performance Experience** (`performance_experience`, select_one, required): High School Drama, Community Theater, College or University Theater, Professional Theater Company, or No Prior Experience.
+* **Audition Availability Date** (`availability_date`, date, required): Date you can audition.
+* **Audition Availability Time** (`availability_time`, time, required): Time you can audition.
+* **Preferred Roles or Genres** (`drama_type`, select_multiple, optional): Drama, Comedy, Musical, Improvisation, Other.
+* **Scheduling Conflict Date** (`conflict_date`, date, optional): A date you are unavailable.
+* **Conflict Details** (`conflict_details`, text, optional): Description of conflicts or restrictions.
+* **Additional Notes for Audition Panel** (`audition_notes`, text, optional): Special skills, accessibility needs, or other notes.
+* **Guardian Consent for Auditions Under 18** (`guardian_consent`, select_one, optional): Confirm adult status or guardian approval.
+
+## Before publishing
+This form collects availability and preferences; it does not guarantee an audition slot, a role, or membership — casting remains at the discretion of the club directors. Remove the internal test names that were previously in this form and verify that genre and experience options match your current season. If auditioners may be minors, ensure a parent or guardian consent process is in place and do not request sensitive personal data beyond what you need to schedule and evaluate. Store contact details only as long as needed for the casting cycle and provide a clear way to withdraw.

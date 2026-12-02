@@ -1,67 +1,62 @@
 inputSchema:
   type: object
   properties:
-    title: promotional_prize_delivery_request
+    title: Promotional Prize Delivery Request Form
     pages:
     - id: 1
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Enter the full name of the prize winner as it appears on the entry or notification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: shipping_address
       label: Shipping Address
-      hint: null
+      hint: Enter the complete street address, city, state, and ZIP or postal code where the prize should be delivered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Enter a phone number in case the delivery carrier needs to reach you.
       type: text
       options: []
       required: false
     - id: 4
       name: prize_type
       label: Prize Type
-      hint: null
+      hint: Select the category that best describes the prize being delivered.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Gift Card
+      - Merchandise
+      - Electronics
+      - Apparel
+      - Other
+      required: true
     - id: 5
       name: prize_description
       label: Prize Description
-      hint: null
+      hint: Optional. Describe the specific prize so the fulfillment team packs the correct item.
       type: text
       options: []
       required: false
     - id: 6
       name: prize_value
       label: Prize Value
-      hint: null
+      hint: Optional. Enter the retail value of the prize in U.S. dollars if known.
       type: number
       options: []
       required: false
     - id: 7
       name: shipping_method
       label: Shipping Method
-      hint: null
-      type: select_multiple
+      hint: Select how the prize should be shipped. Choose the method the promoter has approved.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: shipping_address
-      label: Shipping Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Standard Shipping
+      - Expedited Shipping
+      - Store Pickup
+      required: true

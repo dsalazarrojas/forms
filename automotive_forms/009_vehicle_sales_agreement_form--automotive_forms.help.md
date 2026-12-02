@@ -1,29 +1,34 @@
-# vehicle-sales-agreement-form - Help Guide
+# Vehicle Sales Agreement Form
+
 ## Purpose
-The vehicle-sales-agreement-form is a form used to collect information from buyers and sellers involved in a vehicle sale. This includes contact details, vehicle information, and payment terms. The form is likely used for internal record-keeping in an automotive sales department.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form collects the essential terms for a vehicle sale between a buyer and a seller (dealer or private party). It is used by both parties to record identities and contact details, vehicle identification, price and payment terms, delivery date, condition disclosures, and mutual acknowledgment. Dealers and private sellers use it to document the agreed terms at the point of sale before a formal title transfer and any separate financing or warranty paperwork.
 
-1. Enter the buyer's contact information in the "Buyer Information" field.
-2. Provide the vehicle's identification details in the "Vehicle Identification" field.
-3. Describe the vehicle's make, model, and year in the "Vehicle Make and Model" field.
-4. Enter the seller's contact information in the "Seller Information" field.
-5. Check and select the payment terms in the "Payment Terms" field.
-6. Enter the vehicle's price in the "Vehicle Price" field.
-7. List any additional features of the vehicle in the "Vehicle Features" field.
-8. Sign the form with the buyer's signature in the "Buyer Signature" field.
-9. Sign the form with the seller's signature in the "Seller Signature" field.
+## How to Complete This Form
+
+1. Enter the buyer and seller full names and contact information, then the vehicle year, make, model, VIN, and odometer reading.
+2. Enter the agreed sale price, select the payment terms, and choose the sale date.
+3. Add any condition disclosures and additional terms, then both parties should type their full names as electronic acknowledgments before submitting.
 
 ## Field-by-Field Explanation
 
-* **Buyer Information** (`Buyer Information`, text, required: false): Enter your contact details here, including your name, address, and phone number.
-* **Vehicle Identification** (`vehicle_identification`, number, required: false): This field is likely for the vehicle's unique identifier (e.g., VIN).
-* **Vehicle Make and Model** (`vehicle_make_model_year`, text, required: false): Provide a detailed description of the vehicle, including make and model year.
-* **Seller Information** (`seller_information`, text, required: false): Enter the seller's contact details here, including their name, address, and phone number.
-* **Buyer Agreement** (`buyer_agreement`, number, required: false): This field is not well-defined, but it may be for a buyer agreement or a checkbox to indicate the buyer's consent.
-* **Payment Terms** (`payment_terms`, select_one, required: false): Select one of the payment term options (e.g., cash, bank transfer, etc.).
-* **Vehicle Price** (`vehicle_price`, number, required: false): Enter the vehicle's price here.
-* **Vehicle Features** (`vehicle_features`, text, required: false): List any additional features of the vehicle (e.g., sunroof, GPS, etc.).
-* **Buyer Signature** (`buyer_signature`, time, required: false): Sign this field with your signature as the buyer.
-* **Seller Signature** (`seller_signature`, time, required: false): Sign this field with your signature as the seller.
+- **Buyer Full Name** (text, required): Buyer's full legal name.
+- **Buyer Contact Information** (text, required): Phone and address of the buyer.
+- **Seller Full Name** (text, required): Seller's full legal name.
+- **Seller Contact Information** (text, required): Phone and address of the seller.
+- **Vehicle Year, Make, and Model** (text, required): Year, make, model, and trim.
+- **Vehicle Identification Number (VIN)** (text, required): 17-character VIN.
+- **Odometer Reading** (number, required): Current odometer at sale.
+- **Agreed Sale Price** (number, required): Price in local currency, numbers only.
+- **Payment Terms** (select_one, required): Cash/certified check, bank financing, dealer financing, or other.
+- **Sale Date** (date, required): Date of sale or transfer.
+- **Vehicle Condition Disclosure** (text, optional): Known condition, damage, or title status.
+- **Additional Agreement Terms** (text, optional): Included equipment, warranty, or delivery arrangements.
+- **Buyer Signature (Type Full Name)** (text, required): Buyer's typed full name as acknowledgment.
+- **Seller Signature (Type Full Name)** (text, required): Seller's typed full name as acknowledgment.
+
+## Before publishing
+
+- **Not a substitute for legal closing documents:** This form records the parties' agreed terms for internal documentation; it is not a title transfer, financing agreement, or warranty contract. Do not imply that submitting it completes legal conveyance. Require separate execution of your jurisdiction's title, bill of sale, odometer disclosure, and financing documents as applicable, and have an attorney review your published language.
+- **Accuracy and completeness:** Verify that price, VIN, and odometer fields are correct and that payment terms match the options your dealership or program actually offers. As-is or warranty disclosures must reflect your actual policy; do not add broad warranty language you cannot honor.
+- **Data handling:** You are collecting personal and vehicle identifiers. State how the data will be stored, who can access it, and the retention period, and avoid collecting sensitive financial account numbers through this form. Ensure compliance with your state's consumer protection and recordkeeping requirements for vehicle sales.

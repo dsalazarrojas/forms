@@ -1,83 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: electricity_concepts_quiz
+    title: Electricity Concepts Quiz
     pages:
     - id: 1
-      name: introduction
-      label: electricity_concepts_quiz
-      hint: null
-      type: note
+      name: participant_name
+      label: Participant Name
+      hint: Enter your full name as it should appear on the quiz record.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: safety_concepts
-      label: safety_concepts
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: participant_email
+      label: Participant Email
+      hint: Enter an email where quiz results can be sent if needed.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: electrical_fundamentals
-      label: electrical_fundamentals
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: quiz_questions
-      label: quiz_questions
-      hint: null
+      name: quiz_date
+      label: Quiz Date
+      hint: Select the date you are taking this quiz.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: what_does_voltage_measure
+      label: What does voltage measure?
+      hint: Choose the best answer about voltage.
+      type: select_one
+      options:
+      - Electrical potential difference between two points
+      - Rate of electron flow through a conductor
+      - Resistance to current flow
+      - Total energy consumed by a circuit
+      required: true
     - id: 5
-      name: electrical_safety_measures
-      label: electrical_safety_measures
-      hint: null
-      type: select_multiple
+      name: unit_of_current
+      label: Which unit measures electric current?
+      hint: Select the correct SI unit for current.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Ampere
+      - Volt
+      - Ohm
+      - Watt
+      required: true
     - id: 6
-      name: electrical_systems
-      label: electrical_systems
-      hint: null
+      name: ohms_law_relationship
+      label: According to Ohm's Law, how are voltage, current, and resistance related?
+      hint: Choose the correct formula.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Voltage equals current times resistance (V = I × R)
+      - Current equals voltage plus resistance (I = V + R)
+      - Resistance equals voltage divided by power (R = V / P)
+      - Power equals voltage times current squared (P = V × I²)
+      required: true
     - id: 7
-      name: electrical_components
-      label: electrical_components
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: electrical_circuits
-      label: electrical_circuits
-      hint: null
+      name: series_circuit_behavior
+      label: What happens to current in a simple series circuit?
+      hint: Select the statement that best describes a series circuit.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - The same current flows through every component
+      - Current splits evenly at each branch
+      - Current stops at the first resistor
+      - Current increases after each component
+      required: true
+    - id: 8
+      name: electrical_safety_practice
+      label: Which is a correct electrical safety practice?
+      hint: Choose the safest practice from the list.
+      type: select_one
+      options:
+      - De-energize and lock out a circuit before working on it
+      - Use water to extinguish an electrical fire on live equipment
+      - Ignore a ground fault if the device still works
+      - Overload an extension cord if the breaker has not tripped
+      required: true
     - id: 9
-      name: electrical_hazards
-      label: electrical_hazards
-      hint: null
+      name: purpose_of_grounding
+      label: What is the primary purpose of grounding in a building?
+      hint: Select the best description of grounding.
+      type: select_one
+      options:
+      - Provide a safe path for fault current to reduce shock risk
+      - Increase the voltage available at outlets
+      - Allow circuits to use less insulation
+      - Make appliances run more efficiently
+      required: true
+    - id: 10
+      name: component_identification
+      label: Which components are present? Select all that apply
+      hint: Check every component you recognize from the lesson or diagram provided by your instructor.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Resistor
+      - Capacitor
+      - Switch
+      - Battery or power source
+      - Conductor or wire
+      required: false
+    - id: 11
+      name: confidence_level
+      label: How confident are you in your answers?
+      hint: Rate your confidence to help the instructor gauge where to review.
+      type: select_one
+      options:
+      - Not Confident — need more instruction
+      - Somewhat Confident
+      - Confident
+      - Very Confident
+      required: false
+    - id: 12
+      name: additional_comments
+      label: Additional Comments or Questions
+      hint: Add any questions about electricity concepts you would like reviewed.
+      type: text
+      options: []
       required: false

@@ -1,22 +1,31 @@
-# delivery_service_satisfaction_feedback_form - Help Guide
+# Delivery Service Satisfaction Feedback Form - Help Guide
 
 ## Purpose
-This form is designed to gather feedback from customers about their experience with our delivery service. It will help us understand areas of improvement and provide better service in the future.
+
+This form gathers feedback from customers after a parcel or order has been delivered by our courier team. It goes to anyone who received a home, office, or pickup-point delivery within the last 30 days. It captures an overall 1–5 rating, a written account of what went right or wrong, the specific aspects the feedback covers, and improvement ideas. The operations team reviews submissions weekly to find recurring delivery problems and coach couriers.
 
 ## How To Complete This Form
-To complete this form, please go through each page and answer the questions accordingly. You can submit your feedback at any time.
+
+1. Rate your most recent delivery under **Overall Rating**, from Very dissatisfied to Very satisfied.
+2. Describe the delivery under **Service Quality** — whether it arrived on time, complete, and undamaged.
+3. Add specifics under **Delivery Experience Details**: date, time window, package condition, and anything unusual such as a missed attempt or a left-in-hallway drop.
+4. Under **Feedback Topics**, tick every aspect your feedback touches, such as speed, package condition, or tracking accuracy.
+5. Tell us the one change that would have helped most under **How Can We Improve**.
+6. Leave your email or phone number only if you want us to contact you about this feedback.
 
 ## Field-by-Field Explanation
-* **What was the quality of the service you received** (`delivery_service_satisfaction_feedback_form_page`, text, optional): Please describe your experience with our delivery service, including any issues or areas of improvement you've encountered.
-* **How would you rate our service** (`delivery_service_satisfaction_feedback_form_rating`, select, optional): Rate your experience with our service on a scale of 1-5, where 1 is the lowest and 5 is the highest.
-* **What was your experience with the delivery** (`delivery_service_satisfaction_feedback_form_comments`, text, optional): Share any details about your delivery experience, such as the date, time, and location of the delivery.
-* **How can we improve our service** (`delivery_service_satisfaction_feedback_form_improvement`, text, optional): Suggest ways we can improve our service to better meet your needs.
-* **Which category best describes your experience** (`delivery_service_satisfaction_feedback_form_category`, select, optional): Select the category that best represents your experience with our delivery service (courier, retail, or logistics).
-* **What is your email** (`delivery_service_satisfaction_feedback_form_email`, email, optional): Please enter your email address so we can follow up with you.
-* **What is your phone number** (`delivery_service_satisfaction_feedback_form_phone`, text, optional): Enter your phone number so we can contact you if needed.
 
-## Tips
-- Please answer all fields that apply to your experience with our delivery service.
-- If you have any issues or concerns, feel free to describe them in the "What was your experience with the delivery" field.
-- If you have suggestions for improvement, share them in the "How can we improve our service" field.
-- If you'd like to be contacted for follow-up, please enter your email and/or phone number.
+*   **Service Quality** (`delivery_service_satisfaction_feedback_form_page`, `text`, `optional`): Your overall impression of the most recent delivery.
+*   **Overall Rating** (`delivery_service_satisfaction_feedback_form_rating`, `select_one`, `required`): Very dissatisfied, Dissatisfied, Neutral, Satisfied, or Very satisfied.
+*   **Delivery Experience Details** (`delivery_service_satisfaction_feedback_form_comments`, `text`, `optional`): Date, time window, package condition, and anything unusual that happened.
+*   **How Can We Improve** (`delivery_service_satisfaction_feedback_form_improvement`, `text`, `optional`): One concrete change that would have made this delivery better.
+*   **Feedback Topics** (`delivery_service_satisfaction_feedback_form_category`, `select_multiple`, `optional`): Delivery Speed, Package Condition, Courier Professionalism, Tracking Accuracy, or Communication — select all that apply.
+*   **Email Address** (`delivery_service_satisfaction_feedback_form_email`, `email`, `optional`): For a follow-up reply from our team.
+*   **Phone Number** (`delivery_service_satisfaction_feedback_form_phone`, `text`, `optional`): Only if you prefer to discuss your feedback by phone.
+
+## Before Publishing
+
+*   Send this form within a few days of delivery while the experience is fresh, and include the order or tracking number in the invitation so staff can pull up the exact shipment.
+*   If you tell customers they will get a reply when they leave an email address, publish a response window (for example, two business days) and make sure someone owns that inbox.
+*   Keep the rating scale and its wording identical across all your satisfaction surveys so scores stay comparable month to month.
+*   Only keep the phone field if staff genuinely make callback calls — every extra field lowers completion rates.

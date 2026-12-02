@@ -1,188 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_readiness_checklist
+    title: Equipment Readiness Checklist
     pages:
     - id: 1
-      name: equipment_status
-      label: Equipment Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: equipment_name
+      label: Equipment Name
+      hint: A plain-English name for the item, e.g. "Projector - Auditorium".
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: equipment_type
-      label: Equipment Type
-      hint: null
+      name: equipment_id
+      label: Equipment ID
+      hint: The unique tracking number printed on the asset record, if available.
       type: text
       options: []
       required: false
     - id: 3
-      name: last_service_date
-      label: Last Service Date
-      hint: null
-      type: date
+      name: asset_tag
+      label: Asset Tag
+      hint: Optional, the barcode or tag reference shown on the item.
+      type: text
       options: []
       required: false
     - id: 4
-      name: last_service_due_date
-      label: Last Service Due Date
-      hint: null
-      type: date
+      name: location
+      label: Storage or Assignment Location
+      hint: Where the equipment lives or where it is assigned to be used.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: manufacturer
+      label: Manufacturer
+      hint: Optional, the brand that made the equipment.
+      type: text
       options: []
       required: false
-    - id: 5
-      name: maintenance_status
-      label: Maintenance Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
     - id: 6
-      name: next_service_frequency
-      label: Next Service Frequency
-      hint: null
+      name: model_number
+      label: Model Number
+      hint: Optional, the model identifier for service reference.
       type: text
       options: []
       required: false
     - id: 7
-      name: equipment_id
-      label: Equipment ID
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: equipment_condition
+      label: Equipment Condition
+      hint: Choose the current operating condition you observe.
+      type: select_one
+      options:
+      - Good - Works normally
+      - Fair - Minor defects
+      - Poor - Needs repair
+      - Not Working
+      required: true
     - id: 8
-      name: asset_tag
-      label: Asset Tag
-      hint: null
-      type: text
+      name: last_service_date
+      label: Last Service Date
+      hint: The most recent date this item was serviced, if known.
+      type: date
       options: []
       required: false
     - id: 9
-      name: manufacturer
-      label: Manufacturer
-      hint: null
-      type: text
+      name: next_service_date
+      label: Next Service Date
+      hint: When the next scheduled service is due.
+      type: date
       options: []
       required: false
     - id: 10
-      name: model_number
-      label: Model Number
-      hint: null
+      name: maintenance_notes
+      label: Maintenance Notes
+      hint: Any notes on repairs, ongoing issues, or service findings.
       type: text
       options: []
       required: false
     - id: 11
-      name: serial_number
-      label: Serial Number
-      hint: null
+      name: checked_by
+      label: Checked By
+      hint: Name of the person who completed this readiness check.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: location
-      label: Location
-      hint: null
-      type: select_multiple
+      name: check_date
+      label: Check Date
+      hint: The date this readiness check was performed.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: event_ready
+      label: Ready for Use This Event
+      hint: Decide whether the equipment can be used at the upcoming event.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 13
-      name: maintenance_notes
-      label: Maintenance Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      - With Follow Up
+      required: true
     - id: 14
-      name: last_service_cost
-      label: Last Service Cost
-      hint: null
-      type: number
+      name: followup_needed
+      label: Required Follow Up
+      hint: If you selected "With Follow Up" above, describe what still needs to be done.
+      type: text
       options: []
       required: false
     - id: 15
-      name: next_service_cost
-      label: Next Service Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: equipment_condition
-      label: Equipment Condition
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: equipment_status_history
-      label: Equipment Status History
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional, anything else the event or maintenance team should know.
       type: text
-      options: []
-      required: false
-    - id: 18
-      name: maintenance_history
-      label: Maintenance History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: maintenance_schedule
-      label: Maintenance Schedule
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: next_service_date
-      label: Next Service Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: next_service_frequency
-      label: Next Service Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: service_history
-      label: Service History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: total_service_cost
-      label: Total Service Cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: usage_count
-      label: Usage Count
-      hint: null
-      type: number
       options: []
       required: false

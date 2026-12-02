@@ -1,44 +1,33 @@
-# self_certification_of_vaccination_status - Help Guide
+# Employee Vaccination Status Self-Certification - Help Guide
+
 ## Purpose
-This form is for employees to self-certify their vaccination status, providing essential information for tracking and verifying their vaccination records.
+
+This form lets an employee attest in writing to their own COVID-19 vaccination status so their employer can keep an accurate workplace health record. It is completed by the employee, with an optional acknowledgement line for a supervisor or HR reviewer who receives it. It captures the employee's identity and contact details, current status, dose dates and brands where known, and a dated typed signature making the attestation.
 
 ## How To Complete This Form
-1. Fill in your Employer ID and Name to associate your identity with your certification.
-2. Enter your Employee ID and Name for your own identification.
-3. Provide your email address for confirmation and contact purposes.
-4. Indicate your vaccination status as Fully vaccinated, Partly vaccinated, or Not vaccinated.
-5. Enter the Date of First Vaccination and Date of Last Vaccination, if applicable.
-6. Select the type of vaccine you received (Moderna, Pfizer, or Johnson & Johnson).
-7. Enter the Batch ID and Lot Number of the vaccine for tracking purposes.
-8. Enter the Expiration Date of the vaccine for verification.
-9. Enter the Certification Expiration Date to ensure the certification remains valid.
-10. Sign and date the form as the certifying employee and the employer.
-11. Enter the date the form was signed.
+
+1. Enter your full legal name, employee ID (if you have one), work email, and phone number.
+2. Fill in your employer's name, and the site address if your company has several locations.
+3. Select your current vaccination status: fully vaccinated, partially vaccinated, or not yet vaccinated.
+4. If you have received doses, add the date of your first dose, your most recent dose, the total number of doses, and the brand(s) - as far as your vaccination card or memory allows. Any item you cannot answer can be left blank.
+5. Type your full legal name under **Employee Typed Signature** to certify the information is true to the best of your knowledge, then enter today's date.
+6. Your supervisor or HR reviewer may add their name under **Supervisor or HR Acknowledgement** to record receipt.
 
 ## Field-by-Field Explanation
 
-* **Employer ID**: Enter the unique ID given to you by your employer for tracking purposes. (<name>, <type>: text, required)
-* **Name**: Enter your full name as it appears on your employment records. (<name>, <type>: text, required)
-* **Employee ID**: Enter your ID as assigned by the employer for identification. (<name>, <type>: text, optional)
-* **Email**: Confirm your email address for contact purposes. (<name>, <type>: email, optional)
-* **Phone**: Enter your contact phone number for additional contact purposes. (<name>, <type>: text, optional)
-* **Vaccination Status**: Indicate your vaccination status: Fully vaccinated, Partly vaccinated, or Not vaccinated. (<name>, <type>: select_one, required)
-* **Date of First Vaccination**: Enter the date you received your first vaccination dose, if applicable. (<name>, <type>: date, optional)
-* **Date of Last Vaccination**: Enter the date you received your last vaccination dose, if applicable. (<name>, <type>: date, optional)
-* **Vaccine Dose**: Enter the total number of vaccine doses you received. (<name>, <type>: number, required)
-* **Vaccine Type**: Select the type of vaccine you received (Moderna, Pfizer, or Johnson & Johnson). (<name>, <type>: select_one, required)
-* **Batch ID**: Enter the batch ID of the vaccine for tracking. (<name>, <type>: text, optional)
-* **Lot Number**: Enter the lot number of the vaccine for tracking. (<name>, <type>: text, optional)
-* **Expiration Date**: Enter the expiration date of the vaccine for verification. (<name>, <type>: date, optional)
-* **Certification Expiration Date**: Enter the date this certification will expire. (<name>, <type>: date, required)
-* **Certification Date**: Enter the date this form was certified. (<name>, <type>: date, optional)
-* **Employer Signature**: Sign and date the form as the certifying employee. (<name>, <type>: note, required)
-* **Employee Signature**: Sign and date the form as the employee. (<name>, <type>: note, required)
-* **Date Signed**: Enter the date this form was signed. (<name>, <type>: date, required)
-* **Certifying Employee**: Enter the name of the employee certifying the form. (<name>, <type>: text, optional)
-* **Certifying Employee ID**: Enter the ID of the certifying employee. (<name>, <type>: text, optional)
-* **Employer Name**: Enter the name of your employer. (<name>, <type>: text, required)
-* **Employer Address**: Enter the address of your employer. (<name>, <type>: text, required)
-* **Employee Name**: Enter your full name. (<name>, <type>: text, required)
-* **Email Confirmation**: Confirm your email address. (<name>, <type>: email, optional)
-* **Phone Confirmation**: Confirm your contact phone number. (<name>, <type>: text, optional)
+*   **Employee Full Name / Employee ID**: Identifies you in your employer's records.
+*   **Work Email Address**: Used for confirmation and follow-up; required so the record can be returned to you.
+*   **Phone Number**: Optional alternate contact for HR.
+*   **Employer Name / Employer Address**: Ties the certification to the right organization and site.
+*   **Vaccination Status**: The core attestation - fully vaccinated, partially vaccinated, or not yet vaccinated.
+*   **Date of First Dose / Date of Most Recent Dose / Total Doses Received**: Dose history including boosters; leave blank if unvaccinated.
+*   **Vaccine Brand(s)**: Manufacturer of your doses, with options for mixed brands or unknown.
+*   **Lot Number**: Optional tracking detail printed on some vaccination cards.
+*   **Certification Renewal Date**: Only used when your employer sets a renewal policy.
+*   **Employee Typed Signature**: Your signed declaration that the answers are true to the best of your knowledge.
+*   **Supervisor or HR Acknowledgement**: Employer-side receipt record; employees leave this blank.
+*   **Date Signed**: The date the attestation was made.
+
+## Before Publishing
+
+This is a self-attestation, not verification: signing does not prove vaccination status, and employers that require proof should describe separately what documentation they accept. Before publishing, confirm with qualified counsel how vaccination data may be lawfully collected and stored in your jurisdiction, because health information carries privacy obligations - state who can access submissions, how long they are retained, and how they are protected. Keep the process voluntary-sounding and accurate: do not imply that this form satisfies any specific government mandate, since applicable requirements change over time and vary by location and industry. Employees who cannot be vaccinated for medical or religious reasons typically need a separate accommodation request process; note where to find yours.

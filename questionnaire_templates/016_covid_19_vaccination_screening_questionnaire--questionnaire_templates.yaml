@@ -6,35 +6,35 @@ inputSchema:
     - id: 1
       name: respondent_name
       label: Full Name
-      hint: null
+      hint: "Enter your full name as it appears on your government-issued ID."
       type: text
       options: []
       required: true
     - id: 2
       name: respondent_dob
       label: Date of Birth
-      hint: null
+      hint: "Enter your date of birth. Some vaccines have age requirements."
       type: date
       options: []
       required: true
     - id: 3
       name: email
       label: Email Address
-      hint: null
+      hint: "Enter an email where you can be reached about your appointment."
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone Number
-      hint: null
+      hint: "Enter a phone number where you can be reached."
       type: text
       options: []
       required: true
     - id: 5
       name: screening_section
       label: -- Pre-Vaccination Screening --
-      hint: null
+      hint: "Answer questions about recent symptoms and possible exposure."
       type: note
       options: []
       required: false
@@ -44,18 +44,18 @@ inputSchema:
       hint: Fever, cough, loss of taste or smell, etc.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: positive_test
       label: Have you tested positive for COVID-19 in past 90 days
-      hint: null
+      hint: "Select Yes if you tested positive for COVID-19 within the last 90 days."
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Unsure
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: true
     - id: 8
       name: close_contact
@@ -63,183 +63,183 @@ inputSchema:
       hint: In the past 14 days
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Unknown
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: true
     - id: 9
       name: health_conditions_section
       label: -- Health Conditions --
-      hint: null
+      hint: "List conditions that may affect which vaccine you should receive."
       type: note
       options: []
       required: false
     - id: 10
       name: heart_disease
       label: Have you been diagnosed with heart disease
-      hint: null
+      hint: "Select Yes if a doctor has diagnosed you with heart disease."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: lung_disease
       label: Have you been diagnosed with lung disease or asthma
-      hint: null
+      hint: "Select Yes if a doctor has diagnosed you with lung disease or asthma."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: diabetes
       label: Do you have diabetes
-      hint: null
+      hint: "Select Yes if you have diabetes."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: kidney_disease
       label: Do you have chronic kidney disease
-      hint: null
+      hint: "Select Yes if you have chronic kidney disease."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 14
       name: immunocompromised
       label: Are you immunocompromised or have HIV
-      hint: null
+      hint: "Select Yes if you have a weakened immune system or HIV."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: cancer_treatment
       label: Currently undergoing cancer treatment
-      hint: null
+      hint: "Select Yes if you are currently receiving cancer treatment."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
       name: organ_transplant
       label: Have you had an organ or stem cell transplant
-      hint: null
+      hint: "Select Yes if you have had an organ or stem cell transplant."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: other_conditions
       label: Other significant health conditions
-      hint: null
+      hint: "Optional. List any other significant health conditions."
       type: text
       options: []
       required: false
     - id: 18
       name: medications_section
       label: -- Medications and Allergies --
-      hint: null
+      hint: "Tell us about the medications you take and any allergies."
       type: note
       options: []
       required: false
     - id: 19
       name: medication_list
       label: Are you taking any medications
-      hint: null
+      hint: "Select Yes if you currently take any prescription or over-the-counter medications."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: specific_medications
       label: If yes, list medications
-      hint: null
+      hint: "Optional. If you take medications, list them here."
       type: text
       options: []
       required: false
     - id: 21
       name: vaccine_allergies
       label: Are you allergic to any vaccine components
-      hint: null
+      hint: "Select Yes if you are allergic to any vaccine ingredients."
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Unsure
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: true
     - id: 22
       name: severe_allergies
       label: History of severe allergic reactions or anaphylaxis
-      hint: null
+      hint: "Select Yes if you have had a severe allergic reaction or anaphylaxis before."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: allergy_description
       label: If yes, describe allergy or reaction
-      hint: null
+      hint: "Optional. If you have an allergy, describe it here."
       type: text
       options: []
       required: false
     - id: 24
       name: pregnancy_section
       label: -- Pregnancy Status --
-      hint: null
+      hint: "Tell us if you are pregnant or breastfeeding."
       type: note
       options: []
       required: false
     - id: 25
       name: pregnant
       label: Are you pregnant
-      hint: null
+      hint: "Select Yes if you are pregnant or think you may be."
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Unsure
+      - 'Yes'
+      - 'No'
+      - Not sure
       - Prefer not to answer
       required: true
     - id: 26
       name: breastfeeding
       label: Are you breastfeeding
-      hint: null
+      hint: "Select Yes if you are currently breastfeeding."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 27
       name: vaccination_section
       label: -- Vaccination History --
-      hint: null
+      hint: "Tell us about any COVID-19 vaccines you have already received."
       type: note
       options: []
       required: false
     - id: 28
       name: prior_covid_vaccine
       label: Have you received a COVID-19 vaccine before
-      hint: null
+      hint: "Select Yes if you have received a COVID-19 vaccine before."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 29
       name: prior_vaccine_type
       label: If yes, which vaccine
-      hint: null
+      hint: "Optional. Select which vaccine you received last."
       type: select_one
       options:
       - Pfizer
@@ -250,16 +250,16 @@ inputSchema:
     - id: 30
       name: prior_vaccine_date
       label: Date of last dose
-      hint: null
+      hint: "Optional. Enter the date of your most recent dose."
       type: date
       options: []
       required: false
     - id: 31
       name: adverse_reaction_prior
       label: Any adverse reactions to prior COVID vaccines
-      hint: null
+      hint: "Select Yes if you had any adverse reaction to a prior COVID-19 vaccine."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true

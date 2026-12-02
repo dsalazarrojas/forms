@@ -1,131 +1,130 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: public_health_informatics_fellowship_application
+    title: Public Health Informatics Fellowship Application
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: experience
-      label: Experience
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Use an address you check regularly for application updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: motivation
-      label: Motivation
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. Include your country and area code.
       type: text
       options: []
       required: false
     - id: 4
-      name: resume
-      label: Resume
-      hint: null
+      name: current_affiliation
+      label: Current Role or Affiliation
+      hint: Your current job title, employer, or academic program, if any.
       type: text
       options: []
       required: false
     - id: 5
-      name: cv
-      label: CV
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: highest_degree
+      label: Highest Degree Earned
+      hint: Choose the highest degree you have completed.
+      type: select_one
+      options:
+      - Bachelor's
+      - Master's
+      - Doctorate
+      - Other
+      required: true
     - id: 6
-      name: cv_upload
-      label: Upload CV
-      hint: null
+      name: field_of_study
+      label: Field of Study or Expertise
+      hint: Your main field, such as public health, informatics, or data science.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: note
-      options: []
+      name: experience_years
+      label: Years of Relevant Experience
+      hint: How many years of experience do you have in public health or informatics?
+      type: select_one
+      options:
+      - 0 to 2 years
+      - 3 to 5 years
+      - 6 to 10 years
+      - More than 10 years
       required: false
     - id: 8
-      name: references
-      label: References
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: skills
-      label: Skills
-      hint: null
+      label: Relevant Skills
+      hint: Select every skill you could bring to the fellowship.
       type: select_multiple
       options:
       - Data Science
       - Health Information Exchange
-      - Public Health
       - Data Analysis
       - Programming
-      - Data Mining
       - Machine Learning
       - Data Visualization
+      - Public Health Research
+      - Other
       required: false
-    - id: 10
-      name: research_background
-      label: Research Background
-      hint: null
+    - id: 9
+      name: research_experience
+      label: Research Experience
+      hint: Describe research or projects in public health informatics you have worked on.
       type: text
       options: []
       required: false
+    - id: 10
+      name: motivation
+      label: Why Do You Want This Fellowship?
+      hint: Explain what draws you to public health informatics and this opportunity.
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: education
-      label: Education
-      hint: null
+      name: career_goals
+      label: Career Goals
+      hint: How do you hope the fellowship will shape your career?
       type: text
       options: []
       required: false
     - id: 12
-      name: work_experience
-      label: Work Experience
-      hint: null
+      name: references
+      label: References
+      hint: Names and contact information for one or two professional references.
       type: text
       options: []
       required: false
     - id: 13
-      name: awards_certifications
-      label: Awards & Certifications
-      hint: null
+      name: resume_link
+      label: Resume or CV Link
+      hint: Paste a link to your resume or CV, such as a Google Drive or portfolio address.
       type: text
       options: []
       required: false
     - id: 14
-      name: languages
-      label: Language
-      hint: null
-      type: select_one
-      options:
-      - English
-      - Spanish
-      - French
-      - Mandarin
-      - Arabic
-      required: false
-    - id: 15
-      name: motivation
-      label: Motivation
-      hint: null
-      type: select_multiple
-      options:
-      - Public Health
-      - Health Information Exchange
-      - Data Science
-      - Data Analysis
-      - Programming
-      - Data Mining
-      - Machine Learning
-      - Data Visualization
+      name: additional_info
+      label: Additional Information
+      hint: Anything else the selection committee should consider.
+      type: text
+      options: []
       required: false

@@ -5,186 +5,98 @@ inputSchema:
     pages:
     - id: 1
       name: travel_agent_forms
-      label: travel_agent_forms
-      hint: null
+      label: Trip Name
+      hint: Give this trip request a short name, such as "Italy Anniversary Trip".
       type: text
       options: []
       required: false
     - id: 2
-      name: travel_agent_id
-      label: Travel-Agent-Id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: agency_name
+      label: Travel Agency
+      hint: Enter the name of the travel agency or advisor arranging this trip, if any.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: agency_name
-      label: agency_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Name
+      hint: Enter the full name of the traveler planning this trip.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: travel_agent_email
+      label: Email Address
+      hint: Enter the best email address for trip planning updates and confirmations.
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: travel_dates
-      label: travel_dates
-      hint: null
-      type: time
+      name: travel_agent_phone
+      label: Phone Number
+      hint: Enter a phone number where the traveler can be reached.
+      type: text
       options: []
       required: false
     - id: 6
+      name: destination
+      label: Preferred Destination
+      hint: List the destination or countries you are considering for this trip.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: departure_date
-      label: departure_date
-      hint: null
+      label: Departure Date
+      hint: Select the planned departure date for the trip.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: travel_dates
+      label: Return Date
+      hint: Select the planned return date for the trip.
       type: date
       options: []
       required: false
-    - id: 7
-      name: destination
-      label: destination
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: budget
-      label: budget
-      hint: null
+    - id: 9
+      name: number_of_travelers
+      label: Number of Travelers
+      hint: Enter how many people will be traveling on this trip.
       type: number
       options: []
       required: false
-    - id: 9
-      name: travel_agent_email
-      label: travel_agent_email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 10
-      name: travel_agent_phone
-      label: travel_agent_phone
-      hint: null
-      type: text
+      name: budget
+      label: Trip Budget
+      hint: Enter the approximate total budget for the trip, for example 15000 for $15,000.
+      type: number
       options: []
       required: false
     - id: 11
-      name: travel_agent_note
-      label: travel_agent_note
-      hint: null
-      type: note
-      options: []
+      name: accommodation_preference
+      label: Accommodation Preference
+      hint: Select the type of accommodation you prefer for this trip.
+      type: select_one
+      options:
+      - 5-Star Luxury
+      - Boutique Hotel
+      - Private Villa
+      - Beachfront Resort
+      - Private Chalet
+      - No Preference
       required: false
     - id: 12
-      name: client_note
-      label: client_note
-      hint: null
-      type: note
+      name: special_requests
+      label: Special Requests
+      hint: Note any special requests, such as dietary needs, accessibility requirements, or celebrations to arrange.
+      type: text
       options: []
       required: false
     - id: 13
-      name: special_requests
-      label: special_requests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: travel_agent
-      label: travel_agent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: client_travel_agent
-      label: client_travel_agent
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: travel_agent_comment
-      label: travel_agent_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: client_comment
-      label: client_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: is_travel_agent
-      label: is_travel_agent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: is_travel_agent_note
-      label: is_travel_agent_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: special_instructions
-      label: special_instructions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: is_travel_agent_id
-      label: is_travel_agent_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: is_travel_agent_comment
-      label: is_travel_agent_comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: travel_agent_id
-      label: travel_agent_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: client_id
-      label: client_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: client_comment
-      label: client_comment
-      hint: null
-      type: text
+      name: travel_agent_note
+      label: Additional Notes
+      hint: Add any other details that will help plan this trip.
+      type: note
       options: []
       required: false

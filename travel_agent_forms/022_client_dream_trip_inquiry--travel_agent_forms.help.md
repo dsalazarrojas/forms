@@ -28,9 +28,9 @@ To complete this form, please follow these steps:
 * **Email Address**: Enter your primary contact email address.
 * **Phone Number**: Enter your best contact phone number.
 * **Street Address**: Enter your complete mailing address.
-* **City**: Enter the city you'd like to visit.
-* **State**: Enter the state you'd like to visit.
-* **ZIP Code**: Enter the ZIP code of your desired destination.
+* **City**: Enter the city of your home address.
+* **State**: Enter the state or province of your home address.
+* **ZIP Code**: Enter the ZIP or postal code of your home address.
 * **Destination Type**: Select the type of destination you're interested in (Beach Resort, Mountain Retreat, etc.).
 * **Specific Destination or Region**: If you have a specific location in mind, enter it here.
 * **Are Your Travel Dates Flexible?**: Choose how flexible you are with your travel dates (Very Flexible, Somewhat Flexible, Fixed Dates).
@@ -49,12 +49,21 @@ To complete this form, please follow these steps:
 * **Dietary Restrictions**: If you have any food requirements, enter them here.
 * **Special Occasions**: If you're celebrating a special occasion, select it here (Honeymoon, etc.).
 * **Accessibility Needs**: If you have any special requirements, enter them here.
-* **Are You Interested in Travel Insurance?**: Check if you'd like to consider travel insurance.
-* **Have You Used a Travel Agent Before?**: Check if you've used a travel agent before.
+* **Are You Interested in Travel Insurance?**: Choose whether you'd like to consider travel insurance.
+* **Have You Used a Travel Agent Before?**: Choose whether you've used a travel agent before.
 * **Describe Your Dream Trip**: Paint a picture of your dream trip in this text field.
 * **Additional Notes or Requests**: Add any additional information or requests you'd like to share.
+* **Inquiry Date**: The date this inquiry was submitted.
 
 ## Tips
 * Please fill out the form completely and accurately to ensure we can provide you the best possible service.
 * If you have any questions or concerns, feel free to contact us.
 * We'll do our best to tailor your dream trip to your preferences.
+
+## Before publishing
+
+- **Response expectations**: Decide and state how quickly the agency will respond to an inquiry, and make sure someone actually receives and replies to submissions. An unanswered inquiry form quickly erodes trust in the agency.
+- **No booking guarantee**: This form collects preferences; it is not a booking or a reservation. Do not imply that filling it out reserves travel or locks in pricing.
+- **Prices and budgets**: The budget ranges are guidance only. Confirm that the currency and ranges in the form match the destinations and services you actually offer before going live.
+- **Data handling**: The form collects full contact and address details plus dietary and accessibility information, which are personal (and in some cases sensitive) data. Store submissions securely, limit who can view them, and follow local data-protection rules.
+- **Travel insurance**: Mentioning insurance is not a recommendation or coverage guarantee. If you offer insurance, make clear it is provided by a specific insurer under its own terms and conditions.

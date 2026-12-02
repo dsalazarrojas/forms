@@ -1,93 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: ประก Freight Forwarding Solution Inquiry Form
+    title: Freight Forwarding Service Inquiry
     pages:
     - id: 1
-      name: origin_city
-      label: Origin City
-      hint: null
+      name: contact_name
+      label: Your Name
+      hint: The person our logistics team should reply to about this shipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: destination_city
-      label: Destination City
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Optional, but helps us tailor commercial rates for business shippers.
       type: text
       options: []
       required: false
     - id: 3
-      name: freight_type
-      label: Freight Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_email
+      label: Email Address
+      hint: Where we will send your route options and indicative pricing.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: delivery_timeframe
-      label: Delivery Timeframe
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      name: contact_phone
+      label: Phone Number
+      hint: Optional. Useful if your shipment needs a quick clarifying call.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: shipping_rate
-      label: Shipping Rate
-      hint: null
+      name: origin_city
+      label: Origin City and Country
+      hint: Where the cargo will be shipped from, e.g. Guadalajara, Mexico.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: destination_city
+      label: Destination City and Country
+      hint: Where the cargo needs to arrive, including the port or airport if you know it.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: freight_type
+      label: Type of Cargo
+      hint: Select all that describe what you are shipping.
+      type: select_multiple
+      options:
+      - General dry goods
+      - Refrigerated or perishable
+      - Hazardous materials
+      - Oversized or heavy-lift
+      - Retail or e-commerce parcels
+      required: false
+    - id: 8
+      name: service_option
+      label: Services You Are Considering
+      hint: Select every mode or service you would like quoted.
+      type: select_multiple
+      options:
+      - Air freight
+      - Ocean freight (full container)
+      - Ocean freight (shared container)
+      - Road or trucking
+      - Rail
+      - Door-to-door including customs clearance
+      required: false
+    - id: 9
+      name: delivery_timeframe
+      label: When the Cargo Must Arrive
+      hint: Your required delivery window, which drives mode and price trade-offs.
+      type: select_one
+      options:
+      - Within 1 week
+      - Within 2 weeks
+      - Within a month
+      - Flexible - best rate matters most
+      required: false
+    - id: 10
+      name: estimated_weight
+      label: Estimated Total Weight (kg)
+      hint: A rough figure is fine; it sizes the shipment before we ask for details.
       type: number
       options: []
       required: false
-    - id: 6
-      name: service_option
-      label: Service Option
-      hint: Please select one or more of the services below.
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: contact_email
-      label: Contact E-mail
-      hint: Please enter a valid E-mail address.
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: Please enter a valid phone number.
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 11
-      name: submitted
-      label: Submitter
-      hint: null
-      type: text
+      name: ready_date
+      label: Cargo Ready Date
+      hint: The date your goods will be packed and available for pickup.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Shipment Notes
+      hint: Anything else that affects the move - special handling, deadlines, or questions.
+      type: note
       options: []
       required: false

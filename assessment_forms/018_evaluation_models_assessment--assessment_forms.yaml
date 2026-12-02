@@ -1,84 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: evaluation_models_assessment
+    title: Candidate Model Evaluation Form
     pages:
     - id: 1
-      name: evaluation_models_form
-      label: evaluation_models_form
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Enter the name of the person completing this evaluation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: evaluation_criteria_1
-      label: evaluation_criteria_1
-      hint: null
-      type: text
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Enter the date this evaluation was completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: evaluation_criteria_2
-      label: evaluation_criteria_2
-      hint: null
+      name: model_name
+      label: Model Name
+      hint: Enter the name or identifier of the model being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: evaluation_comments
-      label: evaluation_comments
-      hint: null
+      name: model_version
+      label: Model Version
+      hint: Enter the version or build of the model, if known.
       type: text
       options: []
       required: false
     - id: 5
-      name: evaluation_date
-      label: evaluation_date
-      hint: null
-      type: date
+      name: evaluation_purpose
+      label: Evaluation Purpose
+      hint: Describe what this model would be used for and why it is being evaluated.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: evaluation_time
-      label: evaluation_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: evaluation_strategies
-      label: evaluation_strategies
-      hint: null
-      type: select_multiple
-      options:
-      - strategy a
-      - strategy b
-      - strategy c
-      required: false
-    - id: 8
-      name: evaluation_models_used
-      label: evaluation_models_used
-      hint: null
+      name: accuracy_rating
+      label: Accuracy Rating
+      hint: Rate how well the model produces correct results on the test cases used.
       type: select_one
       options:
-      - model a
-      - model b
-      - model c
-      required: false
+      - Poor
+      - Fair
+      - Good
+      - Very Good
+      - Excellent
+      required: true
+    - id: 7
+      name: speed_rating
+      label: Speed and Latency Rating
+      hint: Rate how fast the model responds and whether the speed meets the use case.
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Very Good
+      - Excellent
+      required: true
+    - id: 8
+      name: reliability_rating
+      label: Reliability Rating
+      hint: Rate how consistently the model performs without errors or outages.
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Very Good
+      - Excellent
+      required: true
     - id: 9
-      name: evaluation_notes
-      label: evaluation_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: ease_of_use_rating
+      label: Ease of Use Rating
+      hint: Rate how easy the model is to integrate, configure, and maintain.
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Very Good
+      - Excellent
+      required: true
     - id: 10
-      name: evaluation_strategies
-      label: evaluation_strategies
-      hint: null
+      name: evaluation_methods
+      label: Evaluation Methods Used
+      hint: Select all methods used to test the model.
       type: select_multiple
       options:
-      - strategy a
-      - strategy b
-      - strategy c
+      - A/B Testing
+      - Benchmark Dataset
+      - Human Review
+      - User Feedback
+      - Simulation
+      - Other
+      required: true
+    - id: 11
+      name: recommendation
+      label: Overall Recommendation
+      hint: Select your overall recommendation for this model.
+      type: select_one
+      options:
+      - Recommend for Production
+      - Recommend With Improvements
+      - Not Recommended
+      required: true
+    - id: 12
+      name: comments
+      label: Comments and Findings
+      hint: Summarize your findings, the test conditions, and any concerns.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: follow_up_actions
+      label: Follow-Up Actions
+      hint: List any actions, fixes, or retests needed before a final decision.
+      type: text
+      options: []
       required: false

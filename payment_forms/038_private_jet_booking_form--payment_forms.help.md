@@ -1,36 +1,34 @@
-# private_jet_booking_form - Help Guide
+# Private Jet Charter Booking Request Form - Help Guide
+
 ## Purpose
-This form is used to book private jet travel services. It gathers information about the travel details, passenger information, and payment terms to facilitate the booking process.
+This form collects the details needed to request a quote for a private jet charter. It is filled out by the traveler or a travel coordinator and captures the route, dates, number of passengers, aircraft preference, and payment preferences. A charter broker uses the responses to confirm availability, price the trip, and prepare a formal booking proposal. Submitting this form is a request for a quote, not a confirmed reservation.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Fill in the travel details, including the departure city, arrival city, travel dates, and departure time.
-2. Provide the passenger's name and any additional special requirements.
-3. Choose the travel class and class type.
-4. Select the payment method and terms.
-5. Provide any relevant payment status and type.
+1. Enter the primary passenger's name and contact details so we can send the quote.
+2. Give the departure and arrival airports or cities, plus the date you want to fly.
+3. Tell us how many passengers are traveling and which aircraft size you prefer.
+4. Choose how you would like to pay and note any deposit or payment schedule.
+5. Add any catering or assistance needs in the special requirements field before submitting.
 
 ## Field-by-Field Explanation
 
-* **departure_city** (`departure_city`, `text`, required): Enter the city of departure.
-* **arrival_city** (`arrival_city`, `text`, required): Enter the city of arrival.
-* **travel_dates** (`travel_dates`, `date`, required): Enter the travel dates.
-* **travel_class** (`travel_class`, `select_one`, required): Choose the travel class type.
-* **travel_class_type** (`travel_class_type`, `select_one`, required): Choose the specific travel class type.
-* **payment_terms** (`payment_terms`, `text`, required): Provide the payment terms.
-* **payment_method** (`payment_method`, `select_one`, required): Choose the payment method.
-* **payment_details** (`payment_details`, `text`, required): Enter the payment details.
-* **travel_documents** (`travel_documents`, `number`, required): Enter the number of travel documents.
-* **travel_documents_type** (`travel_documents_type`, `select_one`, required): Choose the type of travel documents.
-* **special_requirements** (`special_requirements`, `text`, required): Enter any special requirements.
-* **special_requirements_type** (`special_requirements_type`, `select_one`, required): Choose the type of special requirements.
-* **travel_insurance** (`travel_insurance`, `text`, required): Provide travel insurance information.
-* **travel_insurance_type** (`travel_insurance_type`, `select_one`, required): Choose the travel insurance type.
-* **total_cost** (`total_cost`, `text`, required): Enter the total cost.
-* **payment_status** (`payment_status`, `select_one`, required): Choose the payment status.
-* **payment_status_type** (`payment_status_type`, `select_one`, required): Choose the payment status type.
-* **travel_notes** (`travel_notes`, `text`, required): Enter travel notes.
-* **form_submission** (`form_submission`, `text`, required): Enter any additional form submission notes.
+* **Passenger full name** (`text`, required): The name of the primary passenger, as it appears on travel documents.
+* **Contact email** (`email`, required): Where we should send the quote and booking confirmation.
+* **Contact phone** (`text`, required): Best number to reach you about this trip.
+* **Departure airport or city** (`text`, required): The airport or city you want to depart from.
+* **Arrival airport or city** (`text`, required): The airport or city you want to fly to.
+* **Departure date** (`date`, required): The date the flight should depart.
+* **Return date** (`date`, optional): The return date, if this is a round trip.
+* **Preferred departure time** (`time`, optional): Your preferred time of departure, if you have one.
+* **Number of passengers** (`number`, required): How many people will be traveling.
+* **Aircraft preference** (`select_one`, required): Choose the aircraft size you prefer, or no preference.
+* **Trip purpose** (`select_one`, optional): Why you are flying, so we can recommend the right aircraft.
+* **Special requirements** (`text`, optional): Any catering, assistance, or ground transport needs.
+* **Travel insurance interest** (`select_one`, optional): Select Yes if you would like a travel insurance quote for this trip.
+* **Preferred payment method** (`select_one`, required): How you would prefer to settle the invoice once the quote is confirmed.
+* **Payment terms** (`text`, optional): Any expected deposit or payment schedule you would like to agree on.
+* **Estimated trip budget** (`text`, optional): Optional budget range so we can match an aircraft and quote.
+* **Additional travel notes** (`text`, optional): Anything else our team should know about the trip.
 
-Note: Some fields have options or types that are specific to the form's purpose and functionality. The explanations above are based on the provided YAML structure, and the intent of each field label has been explained best-effort without inventing unsupported business logic.
+## Before publishing
+This form requests quotes and records payment preferences, so treat it as the start of the booking conversation rather than a confirmed charter. Confirm that a separate, written agreement is used before any flight is finalized, and make clear that prices are quotes that depend on availability and current fuel and operating costs. Do not ask for full card numbers or payment account details in this form, since collecting them here creates payment-card security obligations; collect payment only through your secured, compliant checkout process. If you offer travel insurance, present it as an option to be quoted, not as active coverage.

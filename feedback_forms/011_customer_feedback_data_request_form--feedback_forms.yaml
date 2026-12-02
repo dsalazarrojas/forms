@@ -1,134 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: customer_feedback_data_request_form
+    title: Customer Feedback Data Request Form
     pages:
     - id: 1
-      name: customer_feedback_form
-      label: Customer Feedback Form
-      hint: null
+      name: requester_name
+      label: What is your name?
+      hint: The person responsible for this data request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: product_rating
-      label: Product Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: product_comment
-      label: Product Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: service_rating
-      label: Service Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: service_comment
-      label: Service Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
+      name: requester_email
+      label: What is your work email address?
+      hint: We deliver the extract and any follow-up questions here.
       type: email
       options: []
-      required: false
-    - id: 9
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: rating_likert_scale
-      label: Rating (Likert Scale)
-      hint: null
+      required: true
+    - id: 3
+      name: department
+      label: Which team or organization are you requesting this for?
+      hint: Internal teams and approved external partners only.
       type: select_one
       options:
-      - Good
-      - Fair
+      - Marketing
+      - Product
+      - Customer support
+      - Executive reporting
+      - External partner
       required: false
-    - id: 11
-      name: select_likert_scale
-      label: Select Likert Scale
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: time
-      label: Time
-      hint: null
-      type: time
+    - id: 4
+      name: data_purpose
+      label: What will you use the feedback data for?
+      hint: One or two sentences — approvals depend on a clear purpose.
+      type: text
       options: []
-      required: false
-    - id: 13
-      name: date
-      label: Date
-      hint: null
+      required: true
+    - id: 5
+      name: range_start
+      label: Start date for the feedback period
+      hint: Leave blank if you need everything we hold.
       type: date
       options: []
       required: false
-    - id: 14
-      name: select_time
-      label: Select Time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: select_date
-      label: Select Date
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 6
+      name: range_end
+      label: End date for the feedback period
+      hint: Usually today or the close of your analysis window.
+      type: date
       options: []
       required: false
-    - id: 17
-      name: select_note
-      label: Select Note
-      hint: null
+    - id: 7
+      name: feedback_channels
+      label: Which feedback sources do you need?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Product surveys
+      - Service surveys
+      - Net promoter score responses
+      - Support ticket ratings
+      - Public reviews
+      required: false
+    - id: 8
+      name: format_needed
+      label: What output format do you need?
+      hint: Pick the one closest to how you will analyze it.
+      type: select_one
+      options:
+      - CSV export
+      - Excel workbook
+      - Summary report
+      - Raw JSON
+      required: false
+    - id: 9
+      name: aggregation_level
+      label: Do you need individual responses or aggregates?
+      hint: Aggregates are usually approvable faster.
+      type: select_one
+      options:
+      - Individual responses
+      - Weekly aggregates
+      - Monthly aggregates
+      required: false
+    - id: 10
+      name: contact_data_needed
+      label: Do you need identifiable customer details, or is anonymized data sufficient?
+      hint: Requests without personal details are processed sooner.
+      type: select_one
+      options:
+      - Anonymized is sufficient
+      - Contact details required
+      required: true
+    - id: 11
+      name: deadline
+      label: By what date do you need the data?
+      hint: Standard turnaround is five business days.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Any extra detail that would help us prepare the extract?
+      hint: Filters, specific question sets, known caveats.
+      type: text
+      options: []
       required: false

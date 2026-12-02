@@ -4,252 +4,149 @@ inputSchema:
     title: Manager Effectiveness Barometer Survey
     pages:
     - id: 1
-      name: manager_performance_rating
-      label: Manager Performance Rating
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      name: team_size
+      label: Team Size
+      hint: The number of people on your team, so results can be grouped by team size.
+      type: number
+      options: []
       required: false
     - id: 2
-      name: team_size
-      label: team_size
-      hint: null
-      type: number
-      options: []
+      name: time_with_manager
+      label: Time Working With This Manager
+      hint: How long you have reported to or worked with this manager.
+      type: select_one
+      options:
+      - Less than 6 months
+      - 6 to 12 months
+      - 1 to 2 years
+      - More than 2 years
       required: false
     - id: 3
-      name: manager_workload
-      label: Manager Workload
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: communication_rating
+      label: Communication
+      hint: How clear and open is the manager's communication? 1 is poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
     - id: 4
-      name: communication
-      label: communication
-      hint: How would you rate the manager's communication style?
-      type: text
-      options: []
-      required: false
+      name: problem_solving_rating
+      label: Problem Solving
+      hint: How effective is the manager at solving problems? 1 is poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
     - id: 5
-      name: problem_solving
-      label: problem_solving
-      hint: null
+      name: time_management_rating
+      label: Time Management
+      hint: How well does the manager prioritize work and manage time? 1 is poor, 5 is excellent.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
     - id: 6
-      name: manager_support
-      label: manager_support
-      hint: null
-      type: select_multiple
+      name: delegation_rating
+      label: Delegation
+      hint: How well does the manager delegate tasks and share responsibility? 1 is poor, 5 is excellent.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
     - id: 7
-      name: manager_delegation
-      label: manager_delegation
-      hint: How often does the manager delegate tasks to team members?
+      name: feedback_rating
+      label: Feedback and Recognition
+      hint: How useful and frequent is the manager's feedback and recognition? 1 is poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
+    - id: 8
+      name: support_rating
+      label: Support and Development
+      hint: How well does the manager support your growth and development? 1 is poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
+    - id: 9
+      name: leadership_rating
+      label: Leadership
+      hint: How well does the manager set direction and lead the team? 1 is poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
+    - id: 10
+      name: workload_balance
+      label: Workload Balance
+      hint: How fairly is work distributed across the team? 1 is very uneven, 5 is very well balanced.
+      type: select_one
+      options:
+      - 1 - Very Uneven
+      - 2 - Somewhat Uneven
+      - 3 - Balanced
+      - 4 - Well Balanced
+      - 5 - Very Well Balanced
+      required: true
+    - id: 11
+      name: overall_rating
+      label: Overall Manager Effectiveness
+      hint: Your overall rating of this manager's effectiveness. 1 is poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very Good
+      - 5 - Excellent
+      required: true
+    - id: 12
+      name: manager_strengths
+      label: What Does the Manager Do Well?
+      hint: Share examples of what the manager does well.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: time_management
-      label: Time Management
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 9
-      name: feedback_frequency
-      label: feedback_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 10
-      name: team_performance
-      label: team_performance
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 11
-      name: job_satisfaction
-      label: job_satisfaction
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 12
-      name: manager_development
-      label: manager_development
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
       required: false
     - id: 13
-      name: employee_support
-      label: employee_support
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      name: manager_improvements
+      label: What Could the Manager Improve?
+      hint: Concrete suggestions for how the manager could be more effective.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: manager_coaching
-      label: manager_coaching
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 15
-      name: manager_leadership
-      label: manager_leadership
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 16
-      name: team_satisfaction
-      label: team_satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 17
-      name: employee_satisfaction
-      label: employee_satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 18
-      name: manager_suggestion
-      label: manager_suggestion
-      hint: What suggestions do you have for the manager?
+      name: team_improvements
+      label: What Could the Team Improve?
+      hint: Suggestions for how the team could work better together.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: manager_contribution
-      label: manager_contribution
-      hint: What has the manager contributed to the team's performance?
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: team_suggestion
-      label: team_suggestion
-      hint: What suggestions do you have for the team?
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: manager_organizational_skills
-      label: manager_organizational_skills
-      hint: What skills does the manager need to improve on?
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: manager_leadership_skills
-      label: manager_leadership_skills
-      hint: What skills does the manager need to improve on?
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: manager_leadership_style
-      label: manager_leadership_style
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 24
-      name: manager_organizational_skills
-      label: manager_organizational_skills
-      hint: What skills does the manager need to improve on?
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: manager_leadership_style
-      label: manager_leadership_style
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
       required: false

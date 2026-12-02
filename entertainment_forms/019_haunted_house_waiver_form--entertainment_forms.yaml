@@ -1,182 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: haunted-house-waiver-form
+    title: Haunted House Waiver and Emergency Contact Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name, matching the ID or ticket used at check-in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send your waiver confirmation and any changes to your entry time.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: Phone Number
-      hint: null
+      label: Mobile Phone Number
+      hint: The number staff can reach during your visit if your group is separated or plans change.
       type: text
       options: []
       required: false
     - id: 5
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Someone who is not attending with you and can be called if there is an incident.
       type: text
       options: []
       required: false
     - id: 6
       name: emergency_contact_phone_number
       label: Emergency Contact Phone Number
-      hint: null
+      hint: A number for that person that is likely to be answered during attraction hours.
       type: text
       options: []
       required: false
     - id: 7
       name: waiver_signature
-      label: Waiver Signature
-      hint: null
-      type: note
+      label: Electronic Signature (Type Your Full Name)
+      hint: Typing your full name confirms you have read and accept the assumption-of-risk and release terms posted at the venue.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to verify the minimum age requirement; visitors under 18 must have a parent or guardian complete this form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: time_of_entry
-      label: Time of Entry
-      hint: null
+      label: Approximate Time of Entry
+      hint: When you plan to go through the attraction, so ushers know which group to look for if we need to find you quickly.
       type: time
       options: []
       required: false
     - id: 10
       name: height
       label: Height
-      hint: null
+      hint: In inches (68 equals 5 ft 8 in); helps emergency responders pick correctly sized equipment.
       type: number
       options: []
       required: false
     - id: 11
       name: weight
       label: Weight
-      hint: null
+      hint: In pounds; shared only with emergency responders if an incident occurs.
       type: number
       options: []
       required: false
     - id: 12
-      name: medical_condition_1
-      label: Medical Condition 1
-      hint: null
-      type: text
-      options: []
+      name: medical_conditions
+      label: Medical Conditions Staff Should Know About
+      hint: Select every option that fits so we can respond correctly if you need help inside the attraction.
+      type: select_multiple
+      options:
+      - Heart condition or chest pain
+      - Seizures or epilepsy
+      - Asthma or other breathing conditions
+      - Pregnancy
+      - Claustrophobia or severe anxiety in enclosed spaces
+      - Back, joint, or mobility concerns
+      - None of these apply
       required: false
     - id: 13
-      name: medical_condition_2
-      label: Medical Condition 2
-      hint: null
+      name: medical_condition_details
+      label: Medical Condition Details
+      hint: Briefly describe anything selected above, plus allergies or medications a first responder should know about.
       type: text
       options: []
       required: false
     - id: 14
-      name: medical_condition_3
-      label: Medical Condition 3
-      hint: null
+      name: medical_device
+      label: Medical Devices Brought Inside
+      hint: For example insulin pump, inhaler, hearing aids, or glucose monitor. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 15
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: medical_device_1
-      label: Medical Device 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: medical_device_2
-      label: Medical Device 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_device_3
-      label: Medical Device 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medical_device_1_description
-      label: Medical Device 1 Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_device_2_description
-      label: Medical Device 2 Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: medical_device_3_description
-      label: Medical Device 3 Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_device_1_condition
-      label: Medical Device 1 Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_device_2_condition
-      label: Medical Device 2 Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_device_3_condition
-      label: Medical Device 3 Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
+      name: medical_device_notes
+      label: Medical Device Handling Notes
+      hint: What the device does, where you carry it, and how it should be handled if exposed to fog or water effects.
       type: text
       options: []
       required: false

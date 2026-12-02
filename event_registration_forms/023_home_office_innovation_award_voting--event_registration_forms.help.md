@@ -1,22 +1,27 @@
-# home_office_innovation_award_voting - Help Guide
-## How To Complete This Form
-To complete this form, follow these steps:
+# Home Office Innovation Award Vote - Help Guide
+## Purpose
+The Home Office Innovation Award Vote collects the ballot of staff members choosing the most innovative project from a shortlist in the current award round. It records the voter's name, department, and work email so human resources can verify that each member of staff casts the one-vote-per-person ballot. It also captures the specific nominee, an optional judging category, and a short justification to help the judges break ties and understand each vote.
 
-1. Fill in the required fields with your information.
-2. Select the innovative project you wish to vote for.
-3. Ensure that you have filled in all required fields correctly and accurately.
-4. Review your submission before submitting it.
+## How To Complete This Form
+1. Enter your full name and select the department or team you belong to.
+2. Provide your official work email address.
+3. Review the shortlisted innovation projects and choose the one you want to win.
+4. Optionally pick the category under which the nominee should be judged.
+5. Optionally explain why you are voting for this project.
+6. Confirm that this is your only vote for this award round.
+7. Click "Submit" to submit your ballot.
 
 ## Field-by-Field Explanation
-- **Home Office Innovation Award Voting Form** (`home_office_innovation_award_voting_form`, text, required/optional): This is the title of the form, and it is not a field that needs to be filled in. You can ignore it.
-- **Organization** (`organization`, text, optional): Enter the name of your department or team that you are submitting for.
-- **Email** (`email`, email, optional): Enter your official email address used for company communication. This is how your vote will be verified and recorded.
-- **Phone** (`phone`, text, optional): Enter your office phone number. This is not required for verification, but it can be useful for contact purposes if needed.
-- **Date** (`date`, date, optional): Enter the date of the project submission, if you know it. This is not required but can be helpful for record-keeping.
-- **Time** (`time`, time, optional): Enter the time of the project submission, if you know it. This is not required but can be helpful for record-keeping.
+- **Your Name** (text, required): Your full name as it appears on your staff record, used to verify voter eligibility.
+- **Department or Team** (select_one, required): Used to track participation across the Home Office.
+- **Email Address** (email, required): Your official work email, which acts as the identifier that ties your ballot to your staff record during the verification.
+- **Nominee Project** (select_one, required): The innovation project from the shortlist that you want to receive the award.
+- **Innovation Category** (select_one, optional): Lets you tag the nominee under a judging category if your award rules use categories.
+- **Why Are You Voting for This Project?** (text, optional): A brief personal reason the project deserves the award; helpful for the judging panel.
+- **Confirm Single Vote** (select_one, required): Certifies that you are submitting only one vote for this round, which supports the fairness of the result.
 
-## Tips
-- Please ensure that all fields are filled in accurately and correctly.
-- You can only submit one vote per project.
-- If you have any questions or need help, contact your HR department.
-- The deadline for submitting this form will be communicated separately.
+## Before Publishing
+- Confirm the exact list of nominee projects in this award round before opening the form, and update the Nominee Project options if the shortlist changes mid-round so responses still map to real candidates.
+- Decide whether a staff member should be allowed a single or multiple votes, and enforce it during the voting window; this form only collects the ballot and does not apply vote limits automatically.
+- Choose a review workflow so personal details (name, department, email) are kept separate from vote results when results are reported, to avoid deanonymizing ballots.
+- Ensure the form is only available to authorized staff and that email-based verification is handled appropriately in line with your unit's data protection arrangements.

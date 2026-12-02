@@ -1,42 +1,34 @@
 # ESL Teaching Availability Survey - Help Guide
+
 ## Purpose
-This form is used to collect user information for teaching purposes to schedule sessions with potential students.
+This survey collects the availability of ESL teachers so a coordinator can schedule teaching sessions with students. Teachers report their name, contact details, the levels they can teach, and the days and times they are free. The coordinator uses the responses to match teachers to students and to build a workable session schedule.
 
 ## How To Complete This Form
-1. Fill out all required fields, including Form ID, Category, Form ID, Schedule Start, Schedule End, Schedule Frequency, Schedule Days, Schedule Time, Availability, Contact Method, and Assigned User.
-2. If you have a preferred contact method, select it from the list.
-3. Enter your schedule and availability information in the text fields.
-4. Select the assigned user who will be working with you.
-5. Confirm your schedule information.
+1. Enter your name, email address, and time zone.
+2. Select the ESL levels you are comfortable teaching.
+3. Tell us when you are available — the start and end dates, preferred frequency, days of the week, and time slots that work best.
+4. Add any scheduling constraints or preferences in the availability details field.
+5. Choose a preferred contact method and provide the matching contact information, then add any final comments.
 
 ## Field-by-Field Explanation
 
-* **Form Title** (`form_title`, `text`, optional): Enter a title for the form, which will help us to identify it.
-* **Category** (`category`, `select_one`, required): Select the category of the form, such as Education Forms.
-* **Description** (`description`, `text`, optional): Enter a short description of the form.
-* **Form ID** (`form_id`, `text`, required): Enter a unique Form ID to identify and track your submissions.
-* **Assigned Tool** (`assigned_tool`, `select_one`, required): Select the tool assigned to you.
-* **Schedule Start** (`schedule_start`, `date`, required): Enter the start date of your schedule.
-* **Schedule End** (`schedule_end`, `date`, required): Enter the end date of your schedule.
-* **Schedule Frequency** (`schedule_frequency`, `select_one`, required): Select how often you would like to schedule, such as Daily, Weekly, or Monthly.
-* **Schedule Days** (`schedule_days`, `select_multiple`, required): Select which days of the week you would like to schedule, such as Monday to Friday.
-* **Schedule Time** (`schedule_time`, `time`, required): Enter the time of day you would like to schedule.
-* **Availability** (`availability`, `text`, required): Enter your schedule availability.
-* **Contact Method** (`contact_method`, `select_one`, required): Select how you would like to be contacted, such as Phone, Email, or Chat/Message.
-* **Contact Phone Number** (`contact_phone_number`, `text`, optional): If selected as contact method, enter your phone number.
-* **Contact Email** (`email_address`, `email`, optional): If selected as contact method, enter your email address.
-* **Contact Chat Message** (`contact_chat_message`, `text`, optional): If selected as contact method, enter your chat message.
-* **Comments** (`comments`, `text`, optional): Enter any additional comments or notes.
-* **Assigned User** (`assigned_user`, `select_one`, required): Select the assigned user who will be working with you.
-* **Notes** (`notes`, `text`, optional): Enter any additional notes or comments.
-* **Confirmation** (`confirmation`, `select_one`, required): Confirm your schedule information.
-* **Contact Method (Duplicate)** (`contact_method`, `select_one`, optional): Select how you would like to be contacted (this field seems to be a duplicate of the previous field).
-* **Form ID Duplicate** (`form_id_duplicate`, `text`, optional): This field seems to be a duplicate of the Form ID field.
-* **Form ID 1 Duplicate** (`form_id_1_duplicate`, `text`, optional): This field seems to be a duplicate of the Form ID field.
-* **Form ID 2 Duplicate** (`form_id_2_duplicate`, `text`, optional): This field seems to be a duplicate of the Form ID field.
-* **Form ID 3 Duplicate** (`form_id_3_duplicate`, `text`, optional): This field seems to be a duplicate of the Form ID field.
+* **Teacher Name** (`teacher_name`, `text`, required): Your full name, used to identify the schedule.
+* **Email Address** (`email_address`, `email`, required): The address the coordinator will use to confirm your schedule.
+* **Time Zone** (`timezone`, `text`, optional): Your time zone, so session times are correct for everyone involved.
+* **Levels You Can Teach** (`teaching_levels`, `select_multiple`, required): All ESL levels you are comfortable teaching, from Beginner to Advanced.
+* **Availability Start Date** (`schedule_start`, `date`, optional): The first date you can teach.
+* **Availability End Date** (`schedule_end`, `date`, optional): The last date you can teach.
+* **Preferred Frequency** (`schedule_frequency`, `select_one`, optional): How often you are available — Daily, Weekly, or Monthly.
+* **Available Days** (`schedule_days`, `select_multiple`, required): The days of the week you can teach.
+* **Preferred Time Slots** (`schedule_time`, `select_multiple`, required): The times of day that work best for you.
+* **Availability Details** (`availability_notes`, `text`, optional): Any constraints, such as current commitments or preferred session length.
+* **Preferred Contact Method** (`contact_method`, `select_one`, optional): How the coordinator should reach you.
+* **Phone Number** (`phone_number`, `text`, optional): Your phone number, if you chose phone contact.
+* **Comments** (`comments`, `text`, optional): Anything else the coordinator should know.
 
-## Tips
-* Make sure to fill out all required fields.
-* Double-check your schedule information.
-* Ensure that your contact method and contact information are accurate.
+## Before Publishing
+- This survey is for availability planning only — submitting it does not create a teaching assignment or an employment commitment. State that clearly so teachers know what to expect.
+- Availability reflects personal schedule information. Limit who can see the responses to the coordinator(s) who build the schedule.
+- Ask teachers to include their time zone, and confirm how you will handle teachers in different zones when building sessions.
+- Set a response deadline and a date when teachers will hear about their schedules, so they are not left wondering.
+- Keep availability responses only for the scheduling period and remove them once sessions are confirmed and teaching begins.

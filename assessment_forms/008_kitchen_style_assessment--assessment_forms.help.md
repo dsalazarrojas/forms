@@ -1,34 +1,31 @@
-# kitchen_style_assessment - Help Guide
+# Kitchen Style Assessment - Help Guide
+
 ## Purpose
-This form is used to collect information about a kitchen project's style and design preferences.
+
+This assessment helps homeowners, renters, and designers identify kitchen layout and style preferences before a build, remodel, or refresh. It is filled out by the person planning the kitchen and used by designers, showrooms, or contractors to understand taste, priorities, and budget so they can suggest suitable options.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have all necessary information about the project before starting.
-2. Review each page carefully and fill in the required fields.
-3. Select the options that best fit your project's needs.
+1. Read the introductory note, then choose your project type (new build, full remodel, partial update, or refresh).
+2. Select the kitchen layouts and styles that appeal to you — you can pick more than one.
+3. Add practical details: approximate kitchen size, budget range, colors and materials you like, and any must-have features.
+4. Enter your contact details and ideal start date if you want a personalized follow-up, then submit.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (Page 1, Not Required): This page provides a brief overview of your project.
-* **Project Details** (Page 2, Required):
-	+ **Project Details**: Select one of the available options to describe your project.
-* **Project Budget** (Page 3, Optional): If applicable, enter the budget for your project.
-* **Preferred Layouts** (Page 4, Required):
-	+ **Preferred Layouts**: Select the layouts that best fit your project's needs.
-* **Preferred Furniture Styles** (Page 5, Required):
-	+ **Preferred Furniture Styles**: Select the styles that best fit your project's needs.
-* **Kitchen Size** (Page 6, Optional): If known, enter the size of your kitchen.
-* **Budget** (Page 7, Optional): If applicable, enter the budget for your project.
-* **Email** (Page 8, Optional): Enter your email address.
-* **Phone Number** (Page 9, Optional): Enter your phone number.
-* **Project Start Date** (Page 10, Optional): If known, enter the start date for your project.
-* **Expected Project Completion Date** (Page 11, Optional): If known, enter the expected completion date for your project.
-* **Contact Person** (Page 12, Optional): Enter the contact person's name.
-* **Showroom Location** (Page 13, Optional): Enter the showroom location.
-* **Showroom Phone Number** (Page 14, Optional): Enter the showroom phone number.
-* **Showroom Email** (Page 15, Optional): Enter the showroom email.
-* **Showroom Website** (Page 16, Optional): Enter the showroom website.
+* **About This Assessment** (note): Explains that this is a taste and planning quiz, not a quote or design commitment.
+* **Project Type** (select one, required): The scope of your kitchen project.
+* **Preferred Kitchen Layouts** (select multiple, required): Layout shapes you like, such as island or L-shaped.
+* **Preferred Kitchen Styles** (select multiple, required): Visual styles such as modern, farmhouse, or minimalist.
+* **Approximate Kitchen Size** (text, optional): Rough dimensions or area; write Unsure if you do not know.
+* **Budget Range** (select one, optional): Price range to help narrow recommendations.
+* **Color and Material Preferences** (text, optional): Colors, wood tones, stone, tile, or finishes you prefer.
+* **Must-Have Features** (text, optional): Appliances, storage, island size, or other priorities.
+* **Email** (email, optional): For sending your results or follow-up ideas.
+* **Phone Number** (text, optional): Only if you want a call or showroom visit.
+* **Ideal Project Start Date** (date, optional): When you hope to start work.
+* **Contact Name** (text, optional): Who to address follow-up messages to.
 
-Note: This guide is based on the provided YAML fields. The actual fields and their requirements may change based on the specific form implementation.
+## Before publishing
+
+This form collects style preferences, not professional design advice or a firm quote. Tailor the budget ranges, layout options, and style names to the products and services you actually offer, and remove any showroom-specific defaults that do not apply to your business. Make clear how contact details will be used (follow-up, marketing, or store appointment) and how long you keep them. If you display past project photos or price estimates based on answers, label them as examples, not guarantees. Avoid asking for sensitive data you do not need, and do not present results as a certified interior-design recommendation.

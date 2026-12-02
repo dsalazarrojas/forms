@@ -15,30 +15,124 @@ inputSchema:
     title: Emergency Room Intake Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Complete this form for a patient arriving at the emergency department so the care team has their details ready. If the patient's condition is life-threatening, call for emergency help first rather than filling out this form.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter the patient's full name as it appears on their identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select the patient's date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: sex
+      label: Sex
+      hint: Select the patient's sex, if known.
+      type: select_one
+      options:
+      - Female
+      - Male
+      - Other
+      - Prefer not to say
+      required: false
+    - id: 5
+      name: reason_for_visit
+      label: Main Reason for Visit
+      hint: Describe in a few words the main reason the patient came to the emergency department today.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: symptoms_duration
+      label: How Long Have Symptoms Been Present?
+      hint: Choose the option that best describes how long the current symptoms have lasted.
+      type: select_one
+      options:
+      - Less than 1 hour
+      - 1 to 24 hours
+      - 1 to 3 days
+      - More than 3 days
+      required: false
+    - id: 7
+      name: pain_level
+      label: Pain Level (1 to 10)
+      hint: Enter the patient's current pain level on a scale of 1 to 10, if they can rate it.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: allergies
+      label: Allergies
+      hint: List all known allergies, especially drug allergies. Enter 'None known' if there are none.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: current_medications
+      label: Current Medications
+      hint: List medications the patient is currently taking, including the dose if known.
       type: text
       options: []
       required: false
-    - id: 4
+    - id: 10
       name: medical_history
       label: Medical History
-      hint: null
+      hint: List relevant medical conditions, previous surgeries, or hospitalizations.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: last_meal_time
+      label: Time of Last Food or Drink
+      hint: Select the time the patient last ate or drank, if known. This can matter for treatment decisions.
+      type: time
+      options: []
+      required: false
+    - id: 12
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of a contact who can be reached about this patient.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of the emergency contact.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: insurance_details
+      label: Insurance Details
+      hint: Optional - enter insurance information, if available, for billing.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: consent_for_treatment
+      label: Consent for Emergency Treatment
+      hint: The patient or their legal representative must agree to receive emergency treatment.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information the care team should know about this patient.
       type: text
       options: []
       required: false

@@ -1,58 +1,40 @@
-# J Pouch Survey - Help Guide
+# J Pouch Patient Experience Survey - Help Guide
 
 ## Purpose
 
-The J Pouch Survey is a form designed to gather information about your experiences and conditions related to pouchitis, a type of inflammatory bowel disease. This form is intended to collect data about your symptoms, medical history, and treatment plans to help us better understand the condition and provide more effective support.
+This survey collects the experiences of people living with a J-pouch (an ileal pouch-anal anastomosis, most commonly created after ulcerative colitis surgery). It is filled out by J-pouch patients themselves, and it gathers details about current symptoms, symptom frequency, treatment history, medication routines, and which healthcare professionals are involved in their care. The responses are intended to help a patient community or care team better understand the range of day-to-day J-pouch experiences so they can improve the support and educational resources they offer.
 
 ## How To Complete This Form
 
-1. Please answer all the questions to the best of your ability.
-2. Select the options that apply to your experiences and conditions.
-3. Enter any additional comments or information as requested.
-4. Ensure that you fill in all required fields.
+1. Answer every question that applies to you honestly and to the best of your ability.
+2. For multi-select questions, choose all options that apply.
+3. If a question does not apply to you, choose 'None', 'No', or 'Rarely' as appropriate, or skip it if it is marked optional.
+4. Only provide contact details if you are comfortable being contacted about your answers.
+5. Review your answers and submit only if you agree to the consent statement.
 
 ## Field-by-Field Explanation
 
-* **What is your medical condition?** (Pouchitis, Diarrhea, Abdominal Pain, Bloating, Other, None):
-  This question helps us understand the condition you're experiencing.
-* **How long have you experienced symptoms?** (Less than 1 week, 1 week to 1 year, More than 1 year, None):
-  This question helps us understand the duration of your symptoms.
-* **What kind of treatment plan is this?** (Medication, Diet, Surgery, Other, None):
-  This question helps us understand the treatment you're undergoing or have considered.
-* **Do you have a pre-existing medical condition?** (Pouchitis, IBS, Ulcerative Colitis, Crohn's Disease, Other, None):
-  This question helps us understand your medical history.
-* **How often do you experience symptoms?** (Every day, Several times a week, Occasionally, Rarely, None):
-  This question helps us understand the frequency of your symptoms.
-* **How do you rate the impact on your daily life?** (Severe, Moderate, Slight, None):
-  This question helps us understand the effect of your symptoms on your daily life.
-* **Other medical conditions**: This question allows you to provide additional medical conditions you may have.
-* **Are you currently taking any medications?** (Medication A, Medication B, Other, None):
-  This question helps us understand your current medical treatment.
-* **How often do you take medication?** (Every day, Several times a week, Occasionally, Rarely, None):
-  This question helps us understand your medication schedule.
-* **How often do you visit the doctor?** (Every time, Occasionally, Rarely, Never):
-  This question helps us understand your medical care routine.
-* **Who is your medical team?** (Specialist, General Practitioner, Family Doctor, Other, None):
-  This question helps us understand who provides your medical care.
-* **Additional comments**: This question allows you to provide any additional information or comments.
-* **How did you find this survey?** (Helpful, Unhelpful, Not applicable):
-  This question helps us understand your experience with the survey.
-* **Age**: Enter your age to help us better understand your demographics.
-* **What is your gender?** (Male, Female, Other, None):
-  This question helps us understand your gender identity.
-* **Location**: Enter your location to help us better understand your demographics.
-* **How would you like to contact us?** (Phone, Email, Other, None):
-  This question helps us understand your preferred contact method.
-* **Phone number**: Enter your phone number for us to contact you.
-* **Email**: Enter your email address for us to contact you.
-* **Survey date**: Enter the date of the survey for metadata purposes.
-* **Time of the survey**: Enter the time of the survey for metadata purposes.
-* **Do you agree to the terms of the survey?** (True, False):
-  This question ensures you agree to the survey terms.
-* **Have you ever had IBS?** (True, False):
-  This question helps us understand your IBS experience.
-* **Have you ever had Crohns Disease?** (True, False):
-  This question helps us understand your Crohns Disease experience.
-* **Additional comments**: This question allows you to provide any additional comments or information.
+* **Which J-pouch symptoms are you currently experiencing?**: Tells us which symptoms are present today. You may select more than one.
+* **How long have you been experiencing these symptoms?**: Helps us understand whether your symptoms are recent or long-standing.
+* **What treatments are you currently using, or have you tried?**: Covers medication, diet changes, surgery, and other approaches.
+* **Which of these conditions have you been diagnosed with?**: Gives context about conditions you may live with beyond the pouch itself.
+* **How often do you experience J-pouch symptoms?**: Captures how frequent your symptoms are day to day.
+* **How much do these symptoms affect your daily life?**: Rates the impact of symptoms on your routines and activities.
+* **If you selected 'Other' for diagnosed conditions, please list them**: A free-text space for any conditions not listed.
+* **Are you currently taking any medication?**: Identifies the kinds of medication or supplements you use.
+* **How often do you take this medication?**: Describes your usual medication schedule.
+* **How often do you see a doctor about your J-pouch?**: Shows how regularly you are seen in care.
+* **Which healthcare professionals are involved in your J-pouch care?**: Lists the members of your care team.
+* **Is there anything else you would like to share?**: An optional space for anything the questions missed.
+* **How did you hear about this survey?**: Tells us where the survey was shared, which helps us reach more patients.
+* **Age**: Used for demographic grouping only.
+* **What is your gender?**: Optional demographic question.
+* **Where do you live?**: Optional; helps us understand geographic spread.
+* **How would you like us to contact you?**: Choose how (or whether) you can be reached for follow-up.
+* **Phone number / Email address**: Provide these only if you chose them as a contact method.
+* **Date completed**: Records when the survey was filled out. Today's date is fine.
+* **Consent statement**: You must agree to participate before your answers can be submitted.
 
-Note: Ensure that you answer all questions and provide all required fields to complete the survey accurately. If you have any questions or concerns, do not hesitate to contact us.
+## Before publishing
+
+This form asks for personal health information, so treat it with the same care as any clinical record. Responses must not be used to diagnose, treat, or advise individual patients — this is a patient-experience survey, not a clinical tool, and the form should make that clear to anyone filling it out. If you plan to use the data for research, check with your institution's ethics or research governance office and add any required informed-consent language beyond the simple consent statement included here. Review contact fields (phone and email) before publishing: if you do not intend to follow up with respondents, mark them optional or remove them. Store collected responses somewhere access-controlled and never publish raw answers that could identify an individual without their permission.

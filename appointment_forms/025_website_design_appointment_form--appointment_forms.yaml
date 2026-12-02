@@ -1,54 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: website_design_appointment_form
+    title: Website Design Consultation Appointment
     pages:
     - id: 1
-      name: new_project
-      label: New Project
-      hint: null
+      name: full_name
+      label: Your Full Name
+      hint: Who should we address the consultation invite to?
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_details
-      label: Project Details
-      hint: null
+      name: business_name
+      label: Business or Organization Name
+      hint: Leave blank if this is a personal project.
       type: text
       options: []
       required: false
     - id: 3
-      name: designer_details
-      label: Designer Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We'll send the confirmation and video-call link here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: preferred_date
-      label: Preferred Date
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: Optional — useful if we need to reschedule on short notice.
+      type: text
       options: []
       required: false
     - id: 5
-      name: preferred_time
-      label: Preferred Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: preferred_contact
-      label: Contact
-      hint: null
+      name: website_url
+      label: Existing Website URL
+      hint: Leave blank for a brand-new site; otherwise paste the current address.
       type: text
       options: []
       required: false
+    - id: 6
+      name: project_type
+      label: What Do You Need Help With?
+      hint: Choose the option closest to your goal.
+      type: select_one
+      options:
+      - New website from scratch
+      - Redesign of existing site
+      - E-commerce / online store
+      - Landing page or microsite
+      - Website audit and improvements
+      - Ongoing maintenance and support
+      required: true
     - id: 7
       name: project_description
-      label: Project Description
-      hint: null
+      label: Brief Project Description
+      hint: 2–3 sentences about the site's purpose, audience, and key pages or features.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: budget_range
+      label: Estimated Budget Range
+      hint: Helps us recommend the right scope; you are not locked into this amount.
+      type: select_one
+      options:
+      - Under $2,000
+      - $2,000 – $5,000
+      - $5,000 – $15,000
+      - Over $15,000
+      - Not sure yet
+      required: false
+    - id: 9
+      name: preferred_date
+      label: Preferred Consultation Date
+      hint: We will confirm availability within one business day.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: preferred_time
+      label: Preferred Time
+      hint: Include your time zone, e.g., 2:00 PM Eastern.
+      type: time
+      options: []
+      required: true
+    - id: 11
+      name: alternate_availability
+      label: Alternate Date or Time
+      hint: A second option helps us schedule faster.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: consultation_format
+      label: Preferred Meeting Format
+      hint: We'll do our best to match your choice.
+      type: select_one
+      options:
+      - Video call
+      - Phone call
+      - In person
+      required: false
+    - id: 13
+      name: referral_source
+      label: How Did You Hear About Us?
+      hint: Optional — helps us know what is working.
       type: text
       options: []
       required: false

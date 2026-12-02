@@ -1,36 +1,38 @@
-# prophets - Help Guide
+# Purchasing Department Material Requisition Form - Help Guide
+
 ## Purpose
-This form is used to create a requisition request for internal use within the organization.
+
+This form lets employees request materials or equipment from the purchasing department. The requisitioner provides the department, delivery location, a description of the materials, and estimated quantities and costs, and the department head reviews it before purchasing proceeds. It replaces verbal or email requests with a recorded, approvable requisition.
 
 ## How To Complete This Form
-1. Click on "Submit" to start filling out the form.
-2. Select your department from the "Department" field.
-3. Enter the location of the requisition in the "Location" field.
-4. Provide a detailed description of the equipment in the "Equipment Description" field.
-5. Enter your department head in the "Department Head" field.
-6. Select the material type in the "Material Type" field.
-7. Enter the material description in the "Material Description" field.
-8. Enter the quantity of the equipment or materials required in the "Quantity" field.
-9. Enter the unit price of the equipment or materials in the "Unit Price" field.
-10. Enter the total cost of the requisition in the "Total Cost" field.
-11. Select the date of the requisition in the "Requisition Date" field.
-12. Indicate if the requisition has been approved in the "Approved By" field.
-13. Add any comments regarding the requisition in the "Comments" field.
-14. Attach any relevant documents or attachments to the "Attachment" field.
+
+1. In "Requisition Details," enter the requisition date and, if assigned, the requisition number.
+2. Enter the requesting department, where the materials should be delivered, and the requisitioner's name.
+3. In "Material Details," select the material type and describe the specific materials, including brand, model, or part number if known.
+4. Enter the quantity needed. Unit price and total cost are optional estimates — enter them only if you have them.
+5. If the materials are needed by a specific date, set the "Required By Date."
+6. In "Approval," enter the department head responsible for the request. "Approved By" and "Approval Date" are for the approver to complete after review.
+7. Add any comments and list any supporting documents in the final fields.
 
 ## Field-by-Field Explanation
 
-* **Form Header**: This field is a header section that provides a brief title and introduction to the form.
-* **Department**: Select the department that is requesting the requisition.
-* **Location**: Enter the location where the equipment or materials will be used.
-* **Equipment Description**: Provide a detailed description of the equipment or materials being requisitioned.
-* **Department Head**: Enter the name of the department head who will be responsible for approving the requisition.
-* **Material Type**: Select the type of material or equipment being requisitioned.
-* **Material Description**: Provide a detailed description of the material or equipment being requisitioned.
-* **Quantity**: Enter the quantity of the equipment or materials required.
-* **Unit Price**: Enter the unit price of the equipment or materials.
-* **Total Cost**: Enter the total cost of the requisition.
-* **Requisition Date**: Select the date of the requisition.
-* **Approved By**: Indicate if the requisition has been approved.
-* **Comments**: Add any comments or remarks regarding the requisition.
-* **Attachment**: Attach any relevant documents or files to the requisition.
+* **Requisition Date** (required): The date the request is submitted.
+* **Requisition Number** (optional): An internal reference number, if assigned.
+* **Department** (required): The department needing the materials.
+* **Delivery Location** (required): Where the materials should go.
+* **Requisitioner** (required): The person requesting the materials.
+* **Material Type** (required): Office Supplies, Equipment, Raw Materials, Maintenance and Repair Items, IT and Software, or Other.
+* **Material Description** (required): The specific materials needed, with brand, model, or part number if known.
+* **Quantity** (required): Number of units needed.
+* **Estimated Unit Price** (optional): Estimated price per unit.
+* **Estimated Total Cost** (optional): Estimated total cost of the request.
+* **Required By Date** (optional): When the materials are needed.
+* **Department Head** (required): The person responsible for approving the request.
+* **Approved By** (optional): The approver's name, completed after review.
+* **Approval Date** (optional): When the request was approved.
+* **Comments** (optional): Notes for the purchasing team.
+* **Supporting Documents** (optional): Quotes, specifications, or other documents to be provided.
+
+## Before Publishing
+
+This form records a request for review — it does not place an order or commit the organization to spending. Make clear that a requisition becomes a purchase only after the purchasing department and the department head approve it. Cost fields are estimates, not quotes, so do not present them as final prices. Approval is a business workflow, not a legally binding signature, and a typed name in the approval fields should not be treated as one unless your process requires otherwise. Keep requisition data internal and restrict access to purchasing and finance staff.

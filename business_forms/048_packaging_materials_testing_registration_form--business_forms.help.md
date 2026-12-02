@@ -1,50 +1,50 @@
 # Packaging Materials Testing Registration Form - Help Guide
+
 ## Purpose
-This form is designed to register testing and materials for packaging materials. It collects information on testing conditions, methods, dates, times, test results, and contact information.
+
+This form registers a request to have packaging materials tested before they are released for production or shipment. Quality control and packaging engineering teams use it to record which material and sample is being tested, which standard or procedure applies, and who is responsible for running the test. It collects the sample and batch identifiers, the test method and schedule, the assigned lab and technician, and the customer contact so results can be returned to the right place.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill out the test materials section: test_materials
-2. Choose the test method: test_method
-3. Enter the testing date and time: testing_date and testing_time
-4. Enter the testing duration: testing_duration
-5. Select the test results: results
-6. Add any additional notes: notes
-7. Enter the contact information: email, phone, and customer_address
+1. Describe the packaging material and enter its sample ID and batch ID so the test can be traced back to the right lot.
+2. Choose the test type and test method. If a customer or regulation requires a specific standard, pick that method from the list.
+3. Enter the scheduled testing date, time, and estimated duration.
+4. Select the lab, location, and equipment that will be used, and assign the test to a technician or team.
+5. Add the customer's name and contact details so the results can be sent to them.
+6. After the test is run, update the testing status and select the results.
 
 ## Field-by-Field Explanation
 
-* **Test Materials**: This is the first section of the form. Enter the name of the materials being tested.
-* **Test Method**: Choose the method used to test the materials. This will help determine the testing process.
-* **Testing Date**: Enter the date of the testing. This is a date field, so enter it in the correct format (MM/DD/YYYY).
-* **Testing Time**: Enter the time of the testing. This is a time field, so enter it in the 24-hour format (HH:MM).
-* **Testing Duration**: Enter the length of the testing. This can be a numerical value.
-* **Results**: Select one or multiple test results from the list of options.
-* **Notes**: Add any additional notes or comments about the testing.
-* **Email**: Enter the email address of the person or organization being tested.
-* **Phone**: Enter the phone number of the person or organization being tested.
-* **Customer Name**: Enter the name of the customer or person being tested.
-* **Customer Email**: Enter the email address of the customer or person being tested.
-* **Customer Phone**: Enter the phone number of the customer or person being tested.
-* **Customer Address**: Enter the address of the customer or person being tested.
-* **Date**: Enter the date of the testing in the correct format (MM/DD/YYYY).
-* **Time**: Enter the time of the testing in the 24-hour format (HH:MM).
-* **Test Type**: Choose the type of test being conducted.
-* **Testing Group**: Choose the group the testing belongs to.
-* **Testing Status**: Choose the status of the testing.
-* **Testing Lab**: Choose the testing lab where the testing was conducted.
-* **Testing Equipment**: Choose the equipment used for testing.
-* **Testing Location**: Choose the location of the testing.
-* **Sample ID**: Enter the ID of the sample being tested.
-* **Batch ID**: Enter the batch ID of the sample being tested.
-* **Testing Status**: Not applicable (there are multiple fields with this label)
-* **Notes**: Add any additional notes or comments about the testing.
+* **Test Materials**: Describe the packaging material being submitted, including its type and any reference details on the label.
+* **Sample ID**: The unique identifier printed on the sample. Use the exact ID so results are matched to the correct sample.
+* **Batch ID**: The production batch or lot the sample was taken from, if known.
+* **Test Type**: The category of test being registered, such as routine, certification, or a pre-shipment check.
+* **Test Method**: The standard or procedure the test will follow, such as an ASTM or ISTA standard.
+* **Testing Date**: The date the testing is scheduled to take place.
+* **Testing Time**: The expected start time of the testing session.
+* **Testing Duration (Hours)**: The estimated length of the session in hours.
+* **Testing Lab**: Which lab will carry out the test, for example the in-house lab or a third-party lab.
+* **Testing Location**: Where on site the testing will be performed.
+* **Testing Equipment**: All the equipment the test requires. Select every item that will be used.
+* **Testing Group**: The team or department requesting the test.
+* **Assigned To**: The technician, supervisor, or contractor responsible for running the test.
+* **Testing Status**: Where the registration stands in the workflow, from scheduled to cancelled.
+* **Results**: The outcome of the test once it is complete. Select all that apply.
+* **Customer Name**: The customer whose material is being tested.
+* **Customer Email**: Where the customer's results should be sent.
+* **Customer Phone**: A phone number for the customer contact.
+* **Customer Address**: Where samples or printed reports should be returned.
+* **Submitter Email**: Your email, so you can be contacted if there are follow-up questions.
+* **Submitter Phone**: Your phone number, if a call is more convenient.
+* **Notes**: Any extra details about the material, the schedule, or special handling requirements.
 
 ## Tips
 
-* Make sure to fill out all required fields (indicated by an asterisk \*).
-* Double-check the fields to ensure all information is accurate and complete.
-* If you have any questions or need assistance, contact your local testing administrator.
-* This form is for packaging materials testing registration only. If you need to register other types of testing, please use the relevant form.
+* Enter the sample and batch IDs exactly as printed on the sample label to avoid mixing up test records.
+* If the test is being run for certification or a customer requirement, confirm the test method listed matches the required standard before submitting.
+* Update the testing status once work begins so the rest of the team knows the test is no longer just scheduled.
+* Add the customer email whenever possible so results can be delivered without a separate follow-up.
+
+## Before publishing
+
+Review the list of test methods and standards in the Test Method field and confirm each one is a procedure your lab actually performs; remove any standard you do not run. The Testing Status and Results fields assume one test per registration — if your team runs several procedures on one sample, either add a note describing each, or use one submission per test. Keep a copy of each completed registration with the original sample ID so results can be audited later. This form records an internal testing request and does not imply that the results replace a formal certificate of compliance from an accredited laboratory.

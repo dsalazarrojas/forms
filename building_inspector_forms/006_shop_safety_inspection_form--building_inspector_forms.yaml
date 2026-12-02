@@ -1,103 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: shop_safety_inspection_form
+    title: Shop Safety Inspection Form
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Person conducting the inspection
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: shop_location
-      label: Shop Location
-      hint: null
-      type: text
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the walkthrough was performed
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: hazard_areas
-      label: Hazard Areas
-      hint: List the hazardous areas that need attention
+      name: shop_name
+      label: Shop Name
+      hint: Legal or trading name of the shop being inspected
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: hazards
-      label: Hazardous Items
-      hint: null
+      name: shop_location
+      label: Shop Address or Location
+      hint: Street address and specific area or room inspected
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: fire_extinguishers
-      label: Fire Extinguishers
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: hazard_areas_observed
+      label: Areas Where Hazards Were Observed
+      hint: Select all areas where a hazard was noted, or None
+      type: select_multiple
+      options:
+      - Sales Floor
+      - Storage / Stockroom
+      - Workshop / Back of House
+      - Entrance / Exit and Egress Paths
+      - Restrooms / Break Areas
+      - No Hazards Observed
+      required: true
     - id: 6
-      name: first_aid_kits
-      label: First Aid Kits
-      hint: Number of First Aid Kits available
-      type: number
+      name: hazard_description
+      label: Description of Hazards Found
+      hint: Briefly describe each hazard or write None if no hazards were observed
+      type: text
       options: []
       required: false
     - id: 7
-      name: fire_suppression_systems
-      label: Fire Suppression Systems
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: fire_extinguisher_status
+      label: Fire Extinguisher Status
+      hint: Are extinguishers present, charged, and within inspection date?
+      type: select_one
+      options:
+      - Present and In Date
+      - Present but Out of Date or Not Charged
+      - Missing
+      - Not Applicable
+      required: true
     - id: 8
-      name: spill_containment
-      label: Spill Containment
-      hint: Is the spill containment system functioning correctly?
-      type: text
-      options: []
-      required: false
+      name: fire_suppression_status
+      label: Fire Suppression System Status
+      hint: Sprinkler or suppression system condition if present on site
+      type: select_one
+      options:
+      - Present and Appears Functional
+      - Present with Issues Noted
+      - No System Present
+      - Unable to Verify
+      required: true
     - id: 9
-      name: fire_extinguisher_type
-      label: Fire Extinguisher Type
-      hint: null
-      type: text
+      name: first_aid_kit_count
+      label: Number of First Aid Kits Available
+      hint: Count kits that are stocked and accessible
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: first_aid_kit_location
       label: First Aid Kit Location
-      hint: null
+      hint: Where kits are stored, or None if no kits are available
       type: text
       options: []
       required: false
     - id: 11
-      name: spill_containment_type
-      label: Spill Containment Type
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: spill_containment_status
+      label: Spill Containment Status
+      hint: Is containment present and functioning for liquids or chemicals on site?
+      type: select_one
+      options:
+      - Present and Functional
+      - Present with Issues
+      - Missing Where Needed
+      - Not Applicable (no liquids stored)
+      required: true
     - id: 12
-      name: electrical_equipment
-      label: Electrical Equipment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: electrical_safety
+      label: Electrical Safety Observations
+      hint: Check for exposed wiring, overloaded outlets, or damaged equipment
+      type: select_one
+      options:
+      - No Issues Observed
+      - Minor Issues Noted
+      - Serious Hazard Found — Immediate Action Required
+      required: true
     - id: 13
-      name: electrical_equipment_type
-      label: Electrical Equipment Type
-      hint: null
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: List actions, responsible person, and target date, or write None
       type: text
       options: []
       required: false
     - id: 14
-      name: electrical_equipment_location
-      label: Electrical Equipment Location
-      hint: null
+      name: overall_risk
+      label: Overall Risk Rating
+      hint: Inspector's overall judgment at the time of the visit
+      type: select_one
+      options:
+      - Low — No immediate action
+      - Medium — Action within 7 days
+      - High — Immediate action required
+      required: true
+    - id: 15
+      name: inspector_signature
+      label: Inspector Signature (Type Full Name)
+      hint: Typing your name acknowledges the findings above are accurate to your knowledge
       type: text
       options: []
-      required: false
+      required: true

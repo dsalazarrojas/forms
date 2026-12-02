@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: Social Movement Community Registration Form
+    title: Social Movement Community Registration
     pages:
     - id: 1
-      name: social_movement_community_registration_form
-      label: Social Movement Community Registration Form
-      hint: null
-      type: text
+      name: section_intro
+      label: -- Join the Community --
+      hint: Register to connect with others active in this movement and receive updates on actions and events
+      type: note
       options: []
       required: false
     - id: 2
       name: first_name
-      label: FirstName
-      hint: null
+      label: First Name
+      hint: Your first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: last_name
-      label: LastName
-      hint: null
+      label: Last Name
+      hint: Your last name
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send updates, event invites, and action alerts
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — only used for time-sensitive event coordination
       type: text
       options: []
       required: false
     - id: 6
       name: occupation
       label: Occupation
-      hint: null
+      hint: What you do, so we can match you with relevant working groups
       type: text
       options: []
       required: false
     - id: 7
       name: main_motivation
-      label: Main Motivation
-      hint: null
+      label: Why Do You Want to Join
+      hint: What drew you to this movement, e.g. a specific issue you care about
       type: text
       options: []
-      required: false
+      required: true

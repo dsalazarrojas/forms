@@ -1,47 +1,20 @@
-# Epiglottitis Knowledge Assessment - Help Guide
-
 ## Purpose
-The Epiglottitis Knowledge Assessment form is designed to help healthcare professionals evaluate their knowledge and confidence in managing patients with epiglottitis. This form assesses clinical knowledge and confidence in various aspects of care, including diagnosis, treatment, and patient management. It helps healthcare providers identify areas where they need additional education or training.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+This self-assessment helps healthcare professionals check their knowledge and confidence around recognizing and managing epiglottitis, a rare but potentially life-threatening airway emergency. Clinicians, trainees, and educators can use it to identify gaps in their own understanding or to support a training session. It collects your role and experience, answers to a set of knowledge questions, confidence ratings, and the topics you would like more training on.
 
-1. Review the form carefully and answer the questions to the best of your ability.
-2. For questions that are not applicable or not relevant to your experience, please mark "No" or leave them blank.
-3. Take as much time as you need to complete the form, and do not rush.
+## How to fill out this form
 
-## Field-by-Field Explanation
-### Introduction
-* <label>Introduction</label> (`<name>form_page_1</name>`, <type>note</type>, required/optional): This is the first page of the form, where you can take note of any relevant information or instructions.
+- **Introduction** — A short overview. There is no passing score; this is for your own learning.
+- **Professional Role** — Select the role that best matches your current position.
+- **Years in Clinical Practice** — Select the range that matches your years of clinical practice.
+- **How Would You Define Epiglottitis?** — Choose the definition you believe is correct.
+- **Which Are Classic Signs of Epiglottitis?** — Select all signs you would expect to see; some options are distractors.
+- **How Should Epiglottitis Be Managed?** — Choose the statement you believe best describes the recommended approach.
+- **Confidence Recognizing Epiglottitis** — Rate how confident you are in recognizing the early signs.
+- **Confidence Managing the Airway** — Rate how confident you are in managing the airway in a suspected case.
+- **Topics for More Training** — Optional. Select the topics you would like additional training on.
+- **Additional Comments** — Optional. Add any comments about your knowledge or training needs.
 
-### Clinical Knowledge
-* <label>Clinical Knowledge</label> (`<name>section_1</name>`, <type>text</type>, required/optional): This section is for you to describe your clinical knowledge related to epiglottitis.
-* <label>Clinical Knowledge</label> (`<name>clinical_knowledge_1</name>`, <type>select_one</type>, required/optional): This question assesses your clinical knowledge about the definition of epiglottitis.
-* <label>Clinical Knowledge</label> (`<name>clinical_knowledge_2</name>`, <type>select_multiple</type>, required/optional): This question evaluates your understanding of the clinical manifestations of epiglottitis.
-* <label>Clinical Knowledge</label> (`<name>clinical_knowledge_3</name>`, <type>select_one</type>, required/optional): This question tests your knowledge about the differential diagnosis of epiglottitis.
-* <label>Clinical Knowledge</label> (`<name>clinical_knowledge_4</name>`, <type>select_one</type>, required/optional): This question assesses your knowledge about the treatment of epiglottitis.
+## Before publishing
 
-### Confidence
-* <label>Confidence</label> (`<name>section_2</name>`, <type>text</type>, required/optional): This section is for you to describe your level of confidence in your clinical knowledge and skills related to epiglottitis.
-* <label>Confidence</label> (`<name>confidence_1</name>`, <type>date</type>, required/optional): This question evaluates your confidence in your ability to diagnose epiglottitis.
-* <label>Confidence</label> (`<name>confidence_2</name>`, <type>select_one</type>, required/optional): This question assesses your confidence in your ability to treat epiglottitis.
-* <label>Confidence</label> (`<name>confidence_3</name>`, <type>select_one</type>, required/optional): This question tests your confidence in your ability to manage patients with epiglottitis.
-
-### Review
-* <label>Review</label> (`<name>section_3</name>`, <type>text</type>, required/optional): This section is for you to review and summarize your answers.
-* <label>Review</label> (`<name>review_1</name>`, <type>text</type>, required/optional): This question allows you to provide additional information or insights about your clinical knowledge and confidence.
-* <label>Review</label> (`<name>review_2</name>`, <type>text</type>, required/optional): This question is for you to provide more details about your clinical knowledge and confidence.
-* <label>Review</label> (`<name>review_3</name>`, <type>text</type>, required/optional): This question assesses your ability to reflect on your clinical knowledge and confidence.
-
-### Additional Notes
-* <label>Additional Notes</label> (`<name>additional_notes</name>`, <type>text</type>, required/optional): This section is for you to add any additional notes or comments about your clinical knowledge and confidence.
-
-### Epiglottitis Knowledge
-* <label>Epiglottitis Knowledge</label> (`<name>epiglottitis_knowledge_1</name>`, <type>select_multiple</type>, required/optional): This question evaluates your knowledge about the definition of epiglottitis.
-* <label>Epiglottitis Knowledge</label> (`<name>epiglottitis_knowledge_2</name>`, <type>select_one</type>, required/optional): This question assesses your understanding of the clinical manifestations of epiglottitis.
-* <label>Epiglottitis Knowledge</label> (`<name>epiglottitis_knowledge_3</name>`, <type>select_multiple</type>, required/optional): This question tests your knowledge about the differential diagnosis of epiglottitis.
-
-### Epiglottitis Confidence
-* <label>Epiglottitis Confidence</label> (`<name>epiglottitis_confidence_1</name>`, <type>date</type>, required/optional): This question evaluates your confidence in your ability to diagnose epiglottitis.
-* <label>Epiglottitis Confidence</label> (`<name>epiglottitis_confidence_2</name>`, <type>select_one</type>, required/optional): This question assesses your confidence in your ability to manage patients with epiglottitis.
-* <label>Epiglottitis Confidence</label> (`<name>epiglottitis_confidence_3</name>`, <type>select_one</type>, required/optional): This question tests your confidence in your ability to provide appropriate treatment for epiglottitis.
+This assessment is a self-review tool for education — it is not a certification, a grading instrument, or a substitute for clinical guidelines, and its results do not validate or certify clinical competence. Have the answer options reviewed for medical accuracy by a qualified clinician before publishing, and avoid presenting the form as an official competency requirement unless your organization intends that. If the form collects identifying information, apply your organization's data protection policies.

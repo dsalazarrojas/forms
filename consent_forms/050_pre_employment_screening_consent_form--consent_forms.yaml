@@ -1,62 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: Pre Employment Screening Consent Form
+    title: Pre-Employment Screening Consent Form
     pages:
     - id: 1
-      name: background_checks
-      label: Background Checks
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Your full name as it appears on your application
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: employer_identification
-      label: Employer Identification
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Your email address
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: consent_background_check
-      label: I give permission
-      hint: null
-      type: note
+      name: phone_number
+      label: Phone Number
+      hint: Your phone number
+      type: text
       options: []
       required: false
     - id: 4
-      name: consent_career_history
-      label: I give permission for the Company to verify my previous employment and
-        educational history
-      hint: null
+      name: employer_name
+      label: Company Requesting Screening
+      hint: The company that is requesting the screening
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: consent_drug_test
-      label: I give permission for the Company to require a drug test
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: background_check_types
+      label: Checks Included in This Screening
+      hint: Select the checks that will be performed as part of this screening
+      type: select_multiple
+      options:
+      - Criminal record check
+      - Employment history verification
+      - Education verification
+      - Drug test
+      - Credit report
+      - Driving record check
+      - Other
+      required: true
     - id: 6
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: consent_background_check
+      label: Background Check Consent
+      hint: Do you consent to these background checks being conducted?
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
     - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_career_history
+      label: Employment and Education Verification Consent
+      hint: Do you consent to verification of your employment and education history?
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
     - id: 8
+      name: consent_drug_test
+      label: Drug Test Consent
+      hint: Do you consent to a drug test as part of the screening?
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
+    - id: 9
       name: signature
       label: Signature
-      hint: null
-      type: note
+      hint: Type your full name to confirm your consent
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 10
+      name: signature_date
+      label: Signature Date
+      hint: Today's date
+      type: date
+      options: []
+      required: true

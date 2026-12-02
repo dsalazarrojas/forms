@@ -1,82 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: digital_ecosystem_strategy_contact_form
+    title: Digital Ecosystem Strategy Inquiry Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your given name as you would like to be addressed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Your business email where we can send a follow-up.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Include country code if outside your home country.
       type: text
       options: []
       required: false
     - id: 5
       name: company
-      label: Company
-      hint: null
+      label: Company or Organization
+      hint: The organization you represent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: position
-      label: Position
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current role, for example Marketing Director.
       type: text
       options: []
       required: false
     - id: 7
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: ecosystem_interest
+      label: What aspect of your digital ecosystem do you want help with?
+      hint: Choose the area that best describes your need.
+      type: select_one
+      options:
+      - Platform and API integration
+      - Data and analytics strategy
+      - Customer experience and channels
+      - Cloud and infrastructure modernization
+      - Partnership and marketplace strategy
+      - Other
+      required: true
     - id: 8
-      name: location
-      label: Location
-      hint: null
+      name: current_challenge
+      label: Current Challenge or Goal
+      hint: Briefly describe your main objective or pain point in 2 to 3 sentences.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
+      name: timeline
+      label: Desired Timeline
+      hint: When would you like to start this work?
+      type: select_one
+      options:
+      - Immediately
+      - Within 1 to 3 months
+      - Within 3 to 6 months
+      - Exploring options
       required: false
     - id: 10
-      name: confirm_email
-      label: Confirm E-mail
-      hint: null
-      type: email
-      options: []
+      name: budget_range
+      label: Estimated Budget Range
+      hint: Select a range so we can scope the conversation appropriately.
+      type: select_one
+      options:
+      - Under $10,000
+      - $10,000 to $50,000
+      - $50,000 to $150,000
+      - Over $150,000
+      - Not sure yet
       required: false
     - id: 11
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
+      name: message
+      label: Anything else you would like us to know?
+      hint: Share context such as existing tools, team size, or constraints.
       type: text
       options: []
+      required: false
+    - id: 12
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: How should we follow up with you?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either is fine
       required: false

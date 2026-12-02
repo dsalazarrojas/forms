@@ -1,210 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: election_voting_poll
+    title: Election Voting Poll
     pages:
     - id: 1
-      name: election_voting_poll_page
-      label: election_voting_poll_page
-      hint: null
+      name: poll_intro
+      label: About This Poll
+      hint: This is an informal public-opinion poll about voting. Your answers are voluntary and anonymous.
       type: note
       options: []
       required: false
     - id: 2
-      name: question_1
-      label: question_1
-      hint: null
+      name: registered_voter
+      label: Are You Registered To Vote
+      hint: Select Yes if you are currently registered to vote.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Not Sure
+      required: true
     - id: 3
-      name: question_2
-      label: question_2
-      hint: null
+      name: voting_plan
+      label: Do You Plan To Vote
+      hint: Choose the option that best describes your current intention.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Undecided
+      required: true
     - id: 4
-      name: question_3
-      label: question_3
-      hint: null
-      type: select_multiple
+      name: voting_method
+      label: How Do You Plan To Vote
+      hint: Select how you expect to cast your ballot, if you plan to vote.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - In Person Early
+      - On Election Day
+      - By Mail
+      - Not Sure
       required: false
     - id: 5
-      name: question_4
-      label: question_4
-      hint: null
-      type: time
-      options: []
+      name: candidate_choice
+      label: If The Election Were Today, Who Would You Choose
+      hint: Select the candidate or option you would vote for today.
+      type: select_one
+      options:
+      - Option A
+      - Option B
+      - Option C
+      - Undecided
       required: false
     - id: 6
-      name: question_5
-      label: question_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: question_6
-      label: question_6
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: question_7
-      label: question_7
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: question_8
-      label: question_8
-      hint: null
+      name: top_issues
+      label: Most Important Issues
+      hint: Select the issues that matter most to your vote.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Economy And Jobs
+      - Healthcare
+      - Education
+      - Environment
+      - Public Safety
+      - Other
+      required: true
+    - id: 7
+      name: information_source
+      label: Where Do You Get Political Information
+      hint: Choose the main source you rely on for news about elections.
+      type: select_one
+      options:
+      - News Websites Or TV
+      - Social Media
+      - Friends Or Family
+      - Other
       required: false
-    - id: 10
-      name: question_9
-      label: question_9
-      hint: null
+    - id: 8
+      name: voting_barriers
+      label: What Could Stop You From Voting
+      hint: Select any barriers that might keep you from voting.
+      type: select_multiple
+      options:
+      - Transportation
+      - Work Schedule
+      - Registration Issues
+      - Lack Of Information
+      - Nothing Would Stop Me
+      required: false
+    - id: 9
+      name: voted_last_election
+      label: Did You Vote In The Last Election
+      hint: Select one or Not Eligible if you could not vote last time.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not Eligible
+      required: false
+    - id: 10
+      name: age_group
+      label: Age Group
+      hint: Select your age range. This is optional for demographic trends.
+      type: select_one
+      options:
+      - 18-24
+      - 25-34
+      - 35-49
+      - 50-64
+      - 65 And Over
       required: false
     - id: 11
-      name: question_10
-      label: question_10
-      hint: null
+      name: email
+      label: Email Address
+      hint: Optional — provide it if you would like to receive the poll results.
       type: email
       options: []
       required: false
     - id: 12
-      name: question_11
-      label: question_11
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: question_12
-      label: question_12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: question_13
-      label: question_13
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: question_14
-      label: question_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: question_15
-      label: question_15
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: question_16
-      label: question_16
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: question_17
-      label: question_17
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: question_18
-      label: question_18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: question_19
-      label: question_19
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: question_20
-      label: question_20
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: question_21
-      label: question_21
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: question_22
-      label: question_22
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: question_23
-      label: question_23
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: question_23
-      label: question_23
-      hint: null
+      name: final_comments
+      label: Final Comments
+      hint: Add any other thoughts about voting or the election.
       type: note
       options: []
       required: false

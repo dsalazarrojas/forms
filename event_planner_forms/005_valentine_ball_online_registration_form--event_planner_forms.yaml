@@ -1,188 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: valentine_ball_online_registration_form
+    title: Valentine Ball Registration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it should appear on the guest list.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it should appear on the guest list.
       type: text
       options: []
       required: true
     - id: 3
-      name: first_name_surname
-      label: First Name & Surname
-      hint: Full name in format First Name Surname
-      type: text
+      name: party_size
+      label: Party Size
+      hint: Total number of people attending with you included, maximum six per registration.
+      type: number
       options: []
       required: true
     - id: 4
       name: date_of_birth
-      label: Date of Birth
-      hint: null
+      label: Date Of Birth
+      hint: Optional. Used only to issue 21+ wristbands for the bar on the night.
       type: date
       options: []
-      required: true
+      required: false
     - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where your tickets and any schedule changes are sent.
       type: email
       options: []
       required: true
     - id: 6
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Handy if we need to reach you on the night of the ball.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
       name: attending_with
-      label: Attending with
-      hint: null
+      label: Names In Your Party
+      hint: First names of everyone in your group, so place cards and check-in go smoothly.
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
       name: event_details
-      label: Event details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: event_type
-      label: Event Type
-      hint: null
+      label: Meal Preference
+      hint: Choose the entree for your seated dinner.
       type: select_one
       options:
-      - Valentine's Day
-      - Dinner
-      - Dance
-      - Other
+      - Chicken
+      - Beef
+      - Fish
+      - Vegetarian
+      - Vegan
+      required: false
+    - id: 9
+      name: event_type
+      label: Ticket Type
+      hint: General Admission includes dinner and dancing; Couples Package seats two; VIP Table seats four with reserved seating.
+      type: select_one
+      options:
+      - General Admission
+      - Couples Package
+      - VIP Table
       required: true
     - id: 10
       name: event_date
-      label: Event date
-      hint: null
-      type: date
+      label: Emergency Contact
+      hint: Optional. Name and phone number of someone to contact in an emergency during the event.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 11
       name: event_time
-      label: Event time
-      hint: null
-      type: time
+      label: Accessibility Needs
+      hint: Tell us about wheelchair access, seating needs, hearing support, or anything else that helps us host you well.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: venue
-      label: Venue
-      hint: null
+      name: event_details_2
+      label: Song Requests
+      hint: Optional. A song or two you would love to hear from the band.
       type: text
       options: []
       required: false
     - id: 13
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: event_details_2
-      label: Additional event details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
       name: payment_method
-      label: Payment method
-      hint: null
+      label: How Will You Pay
+      hint: Pay online now by card to lock your table instantly, or choose to pay at the door.
       type: select_one
       options:
-      - Cash
-      - Bank Transfer
-      - Credit Card
-      - Other
+      - Card Online Now
+      - Card At The Door
+      - Cash At The Door
       required: true
-    - id: 16
-      name: payment_date
-      label: Payment date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: payment_time
-      label: Payment time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 18
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: first_name_surname_2
-      label: First Name Surname 2
-      hint: Full name in format First Name Surname
-      type: text
-      options: []
-      required: false
-    - id: 20
+    - id: 14
       name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: phone_2
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: attending_with_2
-      label: Attending With 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: event_details_3
-      label: Event Details 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: event_details_4
-      label: Event Details 4
-      hint: null
+      label: Notes For The Organizers
+      hint: Allergies, anniversaries we should celebrate, seating requests, or questions.
       type: text
       options: []
       required: false

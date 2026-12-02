@@ -1,56 +1,45 @@
-# University Accreditation Review Evaluation Form - Help Guide
+# University Accreditation Review Evaluation Form
+
 ## Purpose
-The University Accreditation Review Evaluation Form is designed to collect information for a university's accreditation review process.
 
-## How To Complete This Form
+This form records a review team's evaluation of a university department or program during an accreditation review. Committee members, program chairs, and reviewers use it to document what was reviewed, which standards the program met, and what they recommend. The form collects the institution and department under review, the reviewer's name and role, the review type and date, the criteria assessed, an overall rating, and the recommendation submitted to the governing body.
 
-1. Select the correct "review_type" from the options provided.
-2. Choose who "submitted_by" from the options provided.
-3. Enter the "date_submitted" and "time_submitted" fields.
-4. Select the "evaluation_status" from the options provided.
-5. Enter the "evaluation_result" (if applicable).
-6. Enter any "recommendation" or "comments" regarding the evaluation.
-7. Choose whether the "institution_evaluated" meets the evaluation criteria.
-8. Select the "institution_satisfies" criteria from the options provided.
-9. Choose how the "evaluation_criteria" were met (if any).
-10. Enter any "review_comments" from the reviewer.
-11. Enter the "submitted_by_name" and "submitted_by_title" of the individual submitting the review.
-12. Select the "department" that submitted the review.
-13. Select the "submitted_to" from the options provided.
-14. Enter the "institution_name" and "institution_url" if required.
+## Before you start
 
-## Field-by-Field Explanation
+Have this information ready before you begin:
 
-* **institution_name** (`institution_name`, text, optional): Enter the name of the institution being reviewed.
-* **contact_person** (`contact_person`, text, optional): Not clearly described in the provided YAML, but likely meant for contact information of the person filling out the form.
-* **contact_info** (`contact_info`, text, optional): Also not clearly described in the YAML, but possibly additional contact information.
-* **department_name** (`department_name`, text, optional): Enter the name of the department submitting the review.
-* **review_type** (`review_type`, select_one, optional): Select the type of review (e.g., Accreditation Committee Review, Self-Study Review, etc.).
-* **submitted_by** (`submitted_by`, select_multiple, optional): Select the individuals who submitted the review (e.g., Program Chair, Committee Member, University Representative, etc.).
-* **submitted_to** (`submitted_to`, select_one, optional): Select who the review was submitted to (e.g., University Board of Trustees, Accreditation Committee, Dean, etc.).
-* **date_submitted** (`date_submitted`, date, optional): Enter the date the review was submitted.
-* **time_submitted** (`time_submitted`, time, optional): Enter the time the review was submitted.
-* **evaluation_date** (`evaluation_date`, date, optional): Not clearly described, but likely meant for the date of the evaluation.
-* **evaluation_time** (`evaluation_time`, time, optional): Also not clearly described, but possibly meant for the time of the evaluation.
-* **evaluation_status** (`evaluation_status`, select_one, optional): Select the status of the evaluation (e.g., Complete, Partial, Incomplete, etc.).
-* **evaluation_result** (`evaluation_result`, number, optional): Enter the result of the evaluation.
-* **recommendation** (`recommendation`, text, optional): Enter any recommendations or comments from the reviewer.
-* **comments** (`comments`, text, optional): Additional comments from the reviewer.
-* **institution_evaluated** (`institution_evaluated`, select_one, optional): Select whether the institution meets the evaluation criteria.
-* **institution_satisfies** (`institution_satisfies`, select_multiple, optional): Select the criteria that the institution satisfies.
-* **evaluation_criteria** (`evaluation_criteria`, select_multiple, optional): Select the criteria that were met during the evaluation.
-* **review_comments** (`review_comments`, text, optional): Additional comments from the reviewer.
-* **submitted_by_name** (`submitted_by_name`, text, optional): Enter the name of the individual submitting the review.
-* **submitted_by_title** (`submitted_by_title`, text, optional): Enter the title of the individual submitting the review.
-* **department** (`department`, select_one, optional): Select the department submitting the review.
-* **submitted_to** (`submitted_to`, select_one, optional): Select who the review was submitted to.
-* **institution_name** (`institution_name`, text, optional): Enter the name of the institution being reviewed.
-* **institution_url** (`institution_url`, text, optional): Enter the URL of the institution being reviewed.
+- The institution and department or program under review.
+- The type of review (committee, self-study, peer, or advisory).
+- Your name, title, and a contact email.
+- The accreditation criteria you assessed and your overall rating of the program.
 
-## Tips
+## Completing the form
 
-- Make sure to fill out all required fields.
-- Review the entire form carefully before submitting.
-- Use clear and concise language when filling out the form.
-- Ensure that all information is accurate and up-to-date.
-- If you're unsure about any field, contact the relevant department or individual for guidance.
+Work through the fields in order. Required fields must be filled in before the form can be submitted.
+
+* **Institution Name** (required): The university or program being evaluated.
+* **Department or Program** (required): Select the department or program under review.
+* **Review Type** (required): Select the type of review being conducted.
+* **Review Date** (required): The date the review was conducted.
+* **Reviewer Name** (required): Your name.
+* **Reviewer Title** (required): Your role or title, for example Program Chair or Committee Member.
+* **Reviewer Email** (optional): A contact email in case the committee needs to follow up.
+* **Review Submitted To** (required): Select who this review will be submitted to.
+* **Evaluation Status** (required): The current status of this evaluation.
+* **Criteria Assessed** (required): Select the accreditation criteria the institution satisfied in this review.
+* **Overall Rating** (required): Your overall rating of how the institution or program meets accreditation standards.
+* **Recommendation** (required): Summarize the committee's recommendation for the institution or program.
+* **Additional Comments** (optional): Add any other notes from the review team.
+* **Institution or Program URL** (optional): A link to the institution or program's public page, if available.
+
+Before submitting, confirm the criteria selected and the overall rating are consistent with the written recommendation, and that the review is being routed to the correct governing body.
+
+## Before publishing
+
+Review the following with your accreditation office before making this form live:
+
+- Criteria accuracy: the Criteria Assessed list should match the standards your institution's accreditor actually evaluates. Update the list if your accreditor uses different standards so reviewers are not choosing from irrelevant categories.
+- Scope of the form: this form documents review input and internal evaluation. Make sure the wording does not imply that submitting this form grants, revokes, or guarantees accreditation, which is a decision made by the accrediting body, not by this form.
+- Confidentiality: accreditation reviews often contain sensitive material. Confirm who can see responses, restrict access to authorized reviewers, and follow your institution's policy for retaining review records.
+- Department list: adjust the Department or Program options to match the departments your institution actually offers, and add a generic fallback only if needed.
+- Routing: verify the options in Review Submitted To reflect the correct recipients for the current cycle, and update them if the committee structure changes between review cycles.

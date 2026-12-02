@@ -1,81 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: subcontractor_time_allocation_form
+    title: Subcontractor Time Allocation Form
     pages:
     - id: 1
       name: subcontractor_name
       label: Subcontractor Name
-      hint: null
+      hint: Enter the full name of the subcontractor or company performing the work.
       type: text
       options: []
       required: true
     - id: 2
-      name: work_type
-      label: Work Type
-      hint: null
-      type: select_one
-      options:
-      - Hourly
-      - Flat Rate
-      - Project
+      name: subcontractor_id
+      label: Subcontractor ID
+      hint: Enter the vendor or contractor ID as listed in your system, if applicable.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: project
-      label: Project
-      hint: null
-      type: select_multiple
-      options:
-      - Project A
-      - Project B
-      - Project C
-      required: false
-    - id: 4
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: project_name
+      label: Project Name
+      hint: Enter the name of the project this time was allocated to.
+      type: text
       options: []
       required: true
+    - id: 4
+      name: work_type
+      label: Work Type
+      hint: Select the category that best describes the work performed.
+      type: select_one
+      options:
+      - Installation or Construction
+      - Maintenance or Repair
+      - Inspection or Testing
+      - Design or Consulting
+      - General Labor
+      - Other
+      required: true
     - id: 5
-      name: end_date
-      label: End Date
-      hint: null
+      name: work_date
+      label: Work Date
+      hint: Enter the date the work was performed.
       type: date
       options: []
       required: true
     - id: 6
-      name: hours_worked
-      label: Hours Worked
-      hint: null
-      type: number
+      name: start_time
+      label: Start Time
+      hint: Enter the time work began.
+      type: time
       options: []
-      required: true
+      required: false
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: end_time
+      label: End Time
+      hint: Enter the time work ended.
+      type: time
       options: []
       required: false
     - id: 8
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
+      name: hours_worked
+      label: Hours Worked
+      hint: Enter the total billable hours for this date, for example 4.5.
+      type: number
       options: []
       required: true
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
+      name: rate_type
+      label: Rate Type
+      hint: Select how this time will be billed.
+      type: select_one
+      options:
+      - Hourly Rate
+      - Flat Rate
+      - Project Rate
       required: false
     - id: 10
-      name: created_by
-      label: Created By
-      hint: null
+      name: work_description
+      label: Work Description
+      hint: Briefly describe the tasks completed during this allocation.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: submitted_by
+      label: Submitted By
+      hint: Enter your full name as the person submitting this record.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: notes
+      label: Additional Notes
+      hint: Add any comments about delays, approvals, or follow-up needed, or leave blank.
       type: text
       options: []
       required: false

@@ -1,55 +1,37 @@
-# helipad_helicopter_reservation_form - Help Guide
+# Helipad Helicopter Reservation Form - Help Guide
+
 ## Purpose
-The helipad_helicopter_reservation_form is a form used for booking and managing helicopter services.
+
+This form collects requests for helicopter charters and helipad reservations from passengers, corporate travel coordinators, or operations staff. It is used to match an aircraft and landing slot to the trip and to coordinate ground services. The form gathers contact information, flight date and time, departure and destination, passenger count, cargo details, and any special requirements.
 
 ## How To Complete This Form
-1. **Booking Details**: Enter the basic booking information, including the purpose and date of the helicopter flight.
-2. **Arrival Details**: Provide arrival details, such as the arrival time and flight number.
-3. **Departure Details**: Enter departure details, like departure time and flight number.
-4. **Facilities/Venue**: Select the facilities or venue required for the booking.
-5. **Booking Date**: Enter the date for the booking.
-6. **Booking Time**: Select the time for the booking.
-7. **Facilities**: If facilities are required, select "Yes".
-8. **Venue**: If a specific venue is needed, select "Yes".
-9. **Contact Person**: Enter the name of the contact person.
-10. **Contact Phone**: Enter the contact phone number.
-11. **Contact Email**: Enter the contact email.
-12. **Additional Info**: Enter any additional information that may be useful for the booking.
-13. **Form Id**: Enter any unique identifier for the form submission.
-14. **Submission Details**: Enter any relevant submission details.
-15. **Submission Date**: Select the date of submission.
-16. **Submission Time**: Select the time of submission.
-17. **Notes**: Enter any notes about the submission.
-18. **Submission Status**: Enter the status of the submission.
-19. **Submitter**: Enter the name of the person submitting the form.
-20. **Submitter Email**: Enter the email of the person submitting the form.
-21. **Submitter Phone**: Enter the phone number of the person submitting the form.
-22. **Submitter Location**: Enter the location of the person submitting the form.
-23. **Submitter Comment**: Enter any comments from the person submitting the form.
-24. **Submitter Notes**: Enter any additional notes from the person submitting the form.
-25. **Submitter IP**: Enter the IP address of the person submitting the form.
+
+1. Enter the primary contact name, phone, and email so the operations team can confirm the slot and send the flight briefing.
+2. Select the flight date, preferred departure time, and trip type, then enter departure and destination helipads or locations and the number of passengers.
+3. Describe luggage or cargo, select the purpose of flight and any ground services needed, and add special requirements before submitting. You will receive a written confirmation only after availability, weight and balance, weather, and air-traffic approvals are checked.
 
 ## Field-by-Field Explanation
-* **Booking Details**: Enter the basic details about the booking, including the purpose and date of the helicopter flight.
-* **Arrival Details**: Provide information about the arrival time and flight number for the helicopter.
-* **Departure Details**: Enter the departure time and flight number for the helicopter.
-* **Facilities/Venue**: Select the facilities or venue required for the booking.
-	+ "Facilities" and "Venue" are mutually exclusive options. Select "Yes" if you need either or both of these facilities.
-* **Booking Date**: Enter the date for the booking. This will help in scheduling and planning the flight.
-* **Booking Time**: Select the time for the booking. Ensure you are available and the helicopter is available at this time.
-* **Contact Person**: Enter the name of the person responsible for the booking.
-* **Contact Phone**: Enter the contact phone number of the person responsible for the booking.
-* **Contact Email**: Enter the email of the person responsible for the booking.
-* **Additional Info**: Provide any additional information that may be helpful for the booking.
-* **Form Id**: Enter any unique identifier for the form submission.
-* **Submission Details**: Enter any relevant details about the submission.
-* **Submission Date**: Select the date of submission.
-* **Submission Time**: Select the time of submission.
-* **Submission Status**: Enter the current status of the submission.
-* **Submitter**: Enter the name of the person submitting the form.
-* **Submitter Email**: Enter the email of the person submitting the form.
-* **Submitter Phone**: Enter the phone number of the person submitting the form.
-* **Submitter Location**: Enter the location of the person submitting the form.
-* **Submitter Comment**: Enter any comments from the person submitting the form.
-* **Submitter Notes**: Enter any additional notes from the person submitting the form.
-* **Submitter IP**: Enter the IP address of the person submitting the form.
+
+* **Helicopter Reservation Request** (`reservation_intro`, `note`, optional): Guidance that all bookings depend on aircraft, weather, and regulatory approval.
+* **Contact Name** (`contact_person`, `text`, required): Person responsible for the booking and day-of-flight decisions.
+* **Contact Phone** (`contact_phone`, `text`, required): Reachable number for schedule changes or weather delays.
+* **Contact Email** (`contact_email`, `email`, required): Confirmation and pre-flight briefing will be sent here.
+* **Flight Date** (`booking_date`, `date`, required): Preferred date. Alternatives may be offered if the aircraft or pad is unavailable.
+* **Preferred Departure Time** (`booking_time`, `time`, required): Requested departure time. Final slot is assigned after review.
+* **Trip Type** (`trip_type`, `select_one`, required): One-way, round-trip, or multi-stop charter.
+* **Departure Helipad or Location** (`departure_details`, `text`, required): Origin pad, airport, or address with city and identifier.
+* **Destination Helipad or Location** (`arrival_details`, `text`, required): Destination pad or address. For multi-stop trips, list stops in order.
+* **Number of Passengers** (`passenger_count`, `number`, required): Total passengers excluding crew. Final capacity depends on aircraft and load.
+* **Luggage and Cargo** (`luggage_details`, `text`, optional): Weight and dimensions of bags or cargo for weight-and-balance checks.
+* **Purpose of Flight** (`purpose_of_flight`, `select_one`, optional): Business, leisure, medical, aerial work, cargo, or other.
+* **Ground Services Needed** (`facilities_needed`, `select_multiple`, optional): Fuel, transport, hangar, catering, or customs assistance.
+* **Special Requirements or Notes** (`special_requirements`, `text`, optional): Accessibility, hazardous materials, or operational notes for the crew.
+
+## Before publishing
+
+Customize helipad names, service options, and passenger or weight limits to your actual fleet and landing agreements, and state clearly that submitting the form is a request — not a confirmed booking — pending operator acceptance, weather, and civil aviation or air-traffic control approval. Do not imply that any helipad or time slot is guaranteed, and do not present the form as meeting regulatory safety or certification requirements; the operator remains responsible for dispatch, pilot qualification, and safety decisions. Remove the old internal submitter-tracking fields (IP, submitter location, form ID) unless you have a documented, lawful purpose, and apply your privacy notice to contact and itinerary data.
+
+## Tips
+
+* Add a clear cancellation and weather-delay policy on the confirmation page so clients understand rebooking rules.
+* If you serve multiple jurisdictions, note that flight availability is subject to local landing permissions and operating hours.

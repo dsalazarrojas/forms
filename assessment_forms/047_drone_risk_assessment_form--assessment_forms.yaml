@@ -4,70 +4,136 @@ inputSchema:
     title: Drone Risk Assessment Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Use this form to assess the risks of a planned drone flight before it
+        takes off. It captures the drone details, the flight location and conditions,
+        the pilot's experience and training, and the identified hazards, and records
+        whether the flight is approved.
+      type: note
       options: []
       required: false
     - id: 2
-      name: risk_level
-      label: Risk Level
-      hint: null
-      type: select_one
-      options:
-      - low
-      - medium
-      - high
-      required: false
+      name: assessor_name
+      label: Assessor name
+      hint: Enter the name of the person completing the risk assessment.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: drone_serial_number
-      label: Drone Serial Number
-      hint: null
+      name: drone_model
+      label: Drone model
+      hint: Enter the make and model of the drone to be flown.
       type: text
       options: []
       required: false
     - id: 4
-      name: pilot_training
-      label: Pilot Training
-      hint: null
-      type: select_multiple
-      options:
-      - basic
-      - advanced
-      - refresher
+      name: drone_serial_number
+      label: Drone serial number
+      hint: Optional. Enter the serial number of the drone for identification and
+        records.
+      type: text
+      options: []
       required: false
     - id: 5
+      name: drone_weight
+      label: Drone weight (kg)
+      hint: Enter the total takeoff weight of the drone in kilograms, including payload.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: flight_date
+      label: Flight date
+      hint: Enter the planned date of the flight.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: flight_location
+      label: Flight location
+      hint: Describe where the flight will take place, such as a park, field, or site
+        name.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: flight_area
-      label: Flight Area
-      hint: null
+      label: Flight area type
+      hint: Select the option that best describes the area where the flight will happen.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 6
-      name: drone_height
-      label: Drone Height
-      hint: null
+      - Open area, few people nearby
+      - Near people or buildings
+      - Near an airport or restricted airspace
+      - Over or near roads
+      - Other
+      required: true
+    - id: 9
+      name: max_flight_height
+      label: Maximum flight height (m)
+      hint: Enter the maximum height the drone is planned to reach, in meters.
       type: number
       options: []
       required: false
-    - id: 7
+    - id: 10
       name: pilot_experience
-      label: Pilot Experience
-      hint: null
+      label: Pilot experience level
+      hint: Select the option that best describes the pilot's overall flying experience.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 11
+      name: pilot_training
+      label: Pilot training completed
+      hint: Select all of the training the pilot has completed.
       type: select_multiple
       options:
-      - beginner
-      - intermediate
-      - advanced
+      - Basic training
+      - Advanced training
+      - Refresher course
+      - None
       required: false
-    - id: 8
-      name: drone_weight
-      label: Drone Weight
-      hint: null
-      type: number
+    - id: 12
+      name: hazards_identified
+      label: Hazards identified
+      hint: List any hazards associated with the planned flight, such as power lines,
+        people nearby, wildlife, or weather conditions.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: mitigation_measures
+      label: Risk mitigation measures
+      hint: Describe the measures planned to reduce the identified risks, such as
+        keeping clear of people or grounding the drone in high wind.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: risk_level
+      label: Overall risk level
+      hint: Select the overall risk level of the planned flight after mitigation.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      required: true
+    - id: 15
+      name: approved_by
+      label: Approved by (name)
+      hint: Enter the name of the person approving the flight, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: approval_date
+      label: Approval date
+      hint: Enter the date the flight was approved, if applicable.
+      type: date
       options: []
       required: false

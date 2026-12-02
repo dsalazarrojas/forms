@@ -1,84 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: environmental_education_volunteer_application_form
+    title: Environmental Education Volunteer Application Form
     pages:
     - id: 1
-      name: user
-      label: first_name
-      hint: null
-      type: number
+      name: first_name
+      label: First Name
+      hint: Enter your first name as it appears on your identification.
+      type: text
       options: []
       required: true
     - id: 2
-      name: user
-      label: last_name
-      hint: null
-      type: number
+      name: last_name
+      label: Last Name
+      hint: Enter your last name.
+      type: text
       options: []
       required: true
     - id: 3
-      name: contact_info
-      label: contact_number
-      hint: null
+      name: contact_number
+      label: Contact Number
+      hint: Enter the phone number where we can reach you about volunteer opportunities.
       type: text
       options: []
       required: true
     - id: 4
       name: email_address
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email where we should send updates about your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: volunteer_interest
-      label: volunteer_interests
-      hint: null
+      label: Volunteer Interests
+      hint: Select the volunteer activities that interest you. You can choose more than one.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Conservation Projects
+      - Educational Programs
+      - Community Outreach
+      - Administrative Support
+      - Events and Festivals
+      required: true
     - id: 6
       name: experience
-      label: years_experience
-      hint: null
+      label: Years of Experience
+      hint: Enter the number of years you have volunteered, if any. Zero is fine.
       type: number
       options: []
       required: false
     - id: 7
       name: availability
-      label: available_dates
-      hint: null
+      label: Availability
+      hint: Select the times you are usually available to volunteer. You can choose more than one.
       type: select_multiple
       options:
-      - date1
-      - date2
-      - date3
+      - Weekday Mornings
+      - Weekday Afternoons
+      - Weekend Mornings
+      - Weekend Afternoons
+      - Evenings
       required: false
     - id: 8
       name: location
-      label: location
-      hint: null
+      label: Preferred Location
+      hint: Enter the area, park, nature reserve, or community center where you would prefer to volunteer.
       type: text
       options: []
       required: false
     - id: 9
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Notes
+      hint: Share any relevant experience, skills, or questions you have for the volunteer team.
+      type: text
       options: []
-      required: false
-    - id: 10
-      name: submit
-      label: submit
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

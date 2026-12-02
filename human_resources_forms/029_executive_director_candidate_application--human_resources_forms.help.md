@@ -1,43 +1,30 @@
-# executiveDirectorCandidateApplication - Help Guide
+# Executive Director Candidate Application - Help Guide
+
 ## Purpose
-The Executive Director Candidate Application form is a comprehensive application form designed to collect information about candidates applying for the executive director position. This form helps the hiring committee to assess the candidate's qualifications, skills, and experience.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+Use this form to apply for the Executive Director position. It collects your contact details, leadership experience and the sectors you have worked in, your relevant skills, education, and availability, plus links to your resume and cover letter so the hiring committee can review your application. Submit it once per application before the posting closes.
 
-1. Fill in your name and contact information in the **Candidate Name**, **Contact Information**, and **Resume** fields.
-2. Select your **Work Experience** and **Leadership Experience** in the respective fields.
-3. Choose your **Relevant Skills** and **Education** levels that align with the job requirements.
-4. Indicate your **Work Availability** and **Notice Period** in case you are not already employed.
-5. Fill in your **Job Title**, **Job Function**, and **Job Location** if applicable.
-6. Enter your **Years of Experience** and **Salary Range** if required.
-7. Choose your **Reason for Leaving** if you have left a previous job.
-8. Finally, submit your **Cover Letter** and **References**.
+## Field guide
 
-## Field-by-Field Explanation
+* **Full name** (text, required): Enter your full legal name.
+* **Email address** (email, required): Use a professional email address for application correspondence.
+* **Phone number** (text, optional): A number where the hiring committee can reach you.
+* **Current or most recent job title** (text, optional): Enter your current or most recent job title.
+* **Years of leadership experience** (number, required): Enter the number of years you have led teams or organizations.
+* **Sectors of leadership experience** (select multiple, required): Select the sectors where you have worked in a leadership role.
+* **Relevant skills** (select multiple, required): Select the skills that best match the Executive Director role.
+* **Highest education level** (select one, required): Select your highest level of education.
+* **Work availability** (select one, required): Select whether you can take the role full-time or part-time.
+* **Desired salary range** (select one, optional): Choose the salary range you are targeting for this role.
+* **Notice period** (select one, optional): Select how much notice you need before starting.
+* **Resume link** (text, required): Paste a link to your resume so the committee can review it.
+* **Cover letter link** (text, optional): Paste a link to your cover letter.
+* **Professional references** (text, optional): Provide the names and contact details of two to three professional references.
+* **Why are you interested in this role?** (text, optional): Briefly explain your interest and how your experience fits the position.
 
-* **Candidate Name** (`candidatename`, Text, Required): Enter your full name.
-* **Job Title** (`jobtitle`, Text, Required): Enter your current or desired job title.
-* **Work Experience** (`workexperience`, Text, Required): Describe your work experience relevant to the executive director position.
-* **Contact Information** (`contactinformation`, Select Multiple, Required): Choose your contact information type (Nonprofit, Government, Private).
-* **Email** (`email`, Email, Required): Enter your professional email address.
-* **Phone** (`phone`, Text, Required): Enter your phone number.
-* **Resume** (`resume`, Text, Required): Attach your resume or paste a link to it.
-* **Cover Letter** (`coverletter`, Text, Required): Attach your cover letter or paste a link to it.
-* **References** (`references`, Text, Required): Provide references for your application.
-* **Relevant Skills** (`skills`, Select Multiple, Required): Choose the skills relevant to the executive director position (Leadership, Communication, Strategic Planning).
-* **Education** (`education`, Select Multiple, Required): Choose your education level (Bachelor, Master, PhD).
-* **Leadership Experience** (`leadershipexperience`, Select Multiple, Required): Choose your leadership experience type (Nonprofit, Government, Private).
-* **Work Availability** (`workavailability`, Select Multiple, Required): Choose your work availability (Full-time, Part-time, Freelance).
-* **Notice Period** (`noticeperiod`, Select One, Required): Choose the notice period (30 days, 60 days, 90 days, 120 days).
-* **Employment Status** (`employmentstatus`, Select One, Required): Choose your employment status (Active, Resigned, Retired).
-* **Notice Period Days** (`noticeperioddays`, Number, Required): Enter the number of days for the notice period.
-* **Reason for Leaving** (`reasonforleaving`, Text, Required): Enter your reason for leaving a previous job.
-* **Work Type** (`worktype`, Select Multiple, Required): Choose the work type (Nonprofit, Government, Private).
-* **Job Type** (`jobtype`, Text, Required): Enter your job type.
-* **Job Level** (`joblevel`, Select Multiple, Required): Choose your job level (Entry-level, Mid-level, Senior).
-* **Job Function** (`jobfunction`, Text, Required): Enter your job function.
-* **Job Location** (`joblocation`, Text, Required): Enter your job location.
-* **Years of Experience** (`yearsofexperience`, Number, Required): Enter your years of experience.
-* **Job Title** (`jobtitle`, Text, Required): Enter your job title.
-* **Salary Range** (`salaryrange`, Number, Required): Enter your desired salary range.
+## Before publishing
+
+* Hiring must comply with the employment and anti-discrimination laws that apply in your location. Keep the form limited to job-relevant questions and do not add fields asking about protected characteristics such as age, marital status, or religion.
+* Candidate data is sensitive: limit access to the hiring committee, store applications securely, and archive or delete them according to your organization's retention policy.
+* This form collects applications but does not guarantee an interview or a job offer; make sure the job posting explains the process and deadlines.
+* Review the salary range options against the approved budget for the position before publishing, and note whether the range is negotiable.

@@ -1,110 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: Referral Form
+    title: Client Referral Form
     pages:
     - id: 1
-      name: personal_info
-      label: Personal Info
-      hint: null
+      name: referrer_name
+      label: Your Name
+      hint: The name of the person making the referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: referee_info
-      label: Referee Info
-      hint: Please enter Referee information
+      name: referrer_organization
+      label: Organization
+      hint: Your organization, if you are referring on behalf of one.
       type: text
       options: []
       required: false
     - id: 3
-      name: referral_info
-      label: Referral Info
-      hint: null
-      type: text
+      name: referrer_email
+      label: Your Email
+      hint: Used to confirm the referral and contact you if we need more information.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: date_of_referral
-      label: Date of Referral
-      hint: null
-      type: date
+      name: referrer_phone
+      label: Your Phone
+      hint: Optional. Only needed if email is not the best way to reach you.
+      type: text
       options: []
       required: false
     - id: 5
-      name: referral_reason
-      label: Referral Reason
-      hint: null
+      name: referee_name
+      label: Person Being Referred
+      hint: Full name of the person you are referring to our service.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: referee_details
-      label: Referee Details
-      hint: null
-      type: text
+      name: referee_email
+      label: Referred Person's Email
+      hint: The person's email address, if they have agreed to be contacted.
+      type: email
       options: []
       required: false
     - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: referee_phone
+      label: Referred Person's Phone
+      hint: The person's phone number, if they have agreed to be contacted.
       type: text
       options: []
       required: false
     - id: 8
-      name: referee_phone
-      label: Referee Phone
-      hint: null
+      name: referee_relationship
+      label: Your Relationship to the Person
+      hint: How you know the person, for example colleague, client, or family member.
       type: text
       options: []
       required: false
     - id: 9
-      name: referee_email
-      label: Referee Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: referral_phone
-      label: Referral Phone
-      hint: null
+      name: referral_reason
+      label: Reason for Referral
+      hint: Why you are referring this person and what you hope our service can help with.
       type: text
       options: []
+      required: true
+    - id: 10
+      name: services_needed
+      label: Services Needed
+      hint: Select the kinds of support the person may need, so we can route the referral.
+      type: select_multiple
+      options:
+      - Information and Advice
+      - Financial Support
+      - Practical Support
+      - Training or Employment Support
+      - Other
       required: false
     - id: 11
-      name: referral_email
-      label: Referral Email
-      hint: null
-      type: email
+      name: date_of_referral
+      label: Date of Referral
+      hint: The date the referral is being made.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: referrer_phone
-      label: Referrer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_to_contact
+      label: Consent to Contact
+      hint: Does the person being referred know about this referral and agree to be contacted?
+      type: select_one
+      options:
+      - 'Yes - they are aware and agree'
+      - 'No - contact me first'
+      - 'Not sure'
+      required: true
     - id: 13
-      name: referrer_email
-      label: Referrer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: referrer_phone
-      label: Referrer Phone
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else our intake team should know about this referral.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: referrer_email
-      label: Referrer Email
-      hint: null
-      type: email
       options: []
       required: false

@@ -14,9 +14,9 @@ The Factory Fire Alarm System Order Form is designed to collect information for 
 * **Site Address (2)**: Enter the address of the site where the fire alarm system will be installed.
 * **Site Contact Number (3)**: Enter the contact number of the site.
 * **Fire Alarm Requirements (4)**: Enter any specific requirements or needs for the fire alarm system.
-* **System Type (5)**: Select the type of fire alarm system needed. This will help the sales and technical team determine the best fit for your site.
+* **System Type (5)**: Select the type of fire alarm system needed, for example conventional, addressable, wireless, or IP/network-based. This helps the sales and technical team match the right system to your site.
 * **Quantity (6)**: Enter the number of systems needed for the site.
-* **Installation (7)**: Select the type of installation desired. This could be a full installation or just the hardware and software components.
+* **Installation (7)**: Select the installation services required, for example a full installation, hardware only, software and programming only, or an upgrade of an existing system.
 * **Site Details (8)**: Enter any additional details about the site.
 * **Notes (9)**: Enter any additional notes or information about the site.
 * **Site Email (10)**: Enter the email address of the site.
@@ -45,3 +45,10 @@ The Factory Fire Alarm System Order Form is designed to collect information for 
 * Ensure all required fields are filled out accurately and completely.
 * Review the form for any errors or missing information before submitting.
 * If unsure about any field or information, contact the sales and technical teams for assistance.
+
+## Before publishing
+- This is an internal sales/technical order form for quoting a fire alarm system. Verify the System Type and Installation options match the products and services your company actually offers before publishing.
+- A fire alarm order must comply with the fire code that applies to the site's jurisdiction; confirm in your quote process that the selected system meets the applicable standards (for example, NFPA or local building codes) before installation.
+- Note that this form captures an order request only — it does not certify that the installed system is code-compliant. Testing, inspection, and certification after installation should be part of the sales process, not assumed from the form alone.
+- Decide which contact fields are required so quotes always reach the right site manager, and confirm whether the system needs monitoring and a connection to the local fire department in the requirements field.
+- Keep site contact and sales information up to date internally; the form should not be published to external visitors since it captures internal sales contacts.

@@ -1,21 +1,22 @@
-# document_editing_submission_form - Help Guide
+# Document Editing Submission Request - Help Guide
+
 ## Purpose
-The document editing submission form is used to collect information from end-users on their document editing submissions. This form gathers data on user input, submission type, document type, date and time submitted, note, email, and phone number.
+This form routes a draft document to an internal editing or proofreading team. It is used by staff, students, or contributors who need language, formatting, or compliance edits before a document is finalized. The form collects the document description, submission type, and contact details so editors can prioritize and return the work.
 
 ## How To Complete This Form
-To complete this form, simply select the required fields and provide the necessary information. The form does not require all fields to be filled out, so you can choose which ones to complete. Please note that providing incomplete or missing data may affect the processing and analysis of your submission.
+1. Describe the document and the kind of editing you need in Document Summary.
+2. Choose whether this is a new submission or a revision and tick all document types that apply.
+3. Add your contact email, submission date, and any specific editing instructions, then submit.
 
 ## Field-by-Field Explanation
-- **User Input (text)**: Enter your input regarding the document you are submitting.
-- **Submission Type (select_one)**: Indicate whether your submission is for a "Yes" or "No".
-- **Document Type (select_multiple)**: Check all the types of documents you are submitting.
-- **Date Submitted (date)**: Enter the date you submitted the document.
-- **Time Submitted (time)**: Enter the time you submitted the document.
-- **Note (note)**: Add any additional comments or notes about your submission.
-- **Email (email)**: Enter your email address.
-- **Phone (text)**: Enter your phone number.
+* **Document Summary** (`user_input`, text, required): What the document is and what help you need.
+* **Submission Type** (`submission_type`, select_one, required): New Submission or Revision of Previous Submission.
+* **Document Type** (`document_type`, select_multiple, required): Report, Proposal, Contract, Manual or Guide, Presentation, or Other.
+* **Date Submitted** (`date_submitted`, date, required): When you are sending the draft.
+* **Time Submitted** (`time_submitted`, time, optional): Approximate time for tracking.
+* **Editing Instructions** (`note`, text, optional): Priorities, deadline, or style notes for the editor.
+* **Contact Email** (`email`, email, required): Where the edited file should be returned.
+* **Contact Phone** (`phone`, text, optional): Backup contact for urgent questions.
 
-## Tips
-- If you have any additional questions or concerns about this form, please contact us.
-- Make sure to double-check your information before submitting the form.
-- Providing incomplete or missing data may affect the processing and analysis of your submission.
+## Before Publishing
+Editing does not guarantee factual accuracy or legal approval — add a separate review step for regulated content such as contracts or medical guidance. Replace the Document Type list with the categories your editing team actually supports, and clarify whether file upload happens in this system or by email. Retain drafts according to your document-retention schedule and remove personal contact details when no longer needed.

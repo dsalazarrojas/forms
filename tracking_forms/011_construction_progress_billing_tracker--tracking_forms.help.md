@@ -20,6 +20,6 @@ This form is used to track the progress and billings of construction projects. I
 * **Project reference** (`project_reference`, `text`, required): The job number or name of the project being tracked.
 * **Billed amount** (`billed_amount`, `number`, required): The total amount billed for this period.
 * **Percent complete** (`percent_complete`, `number`, optional): The percentage of completion of the project to date.
-* **Supporting documents provided note** (`supporting_documents`, `select_one`, optional): Check if supporting documents such as invoices or reports are attached separately. Options are `True` and `False`.
+* **Supporting documents provided note** (`supporting_documents`, `select_one`, optional): Check if supporting documents such as invoices or reports are attached separately. Options are Yes and No.
 * **Certifying officer name** (`certifying_officer`, `text`, required): The name of the person approving the submission.
 * **Approval date** (`approval_date`, `date`, optional): The date of approval for this submission.

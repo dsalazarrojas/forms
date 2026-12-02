@@ -4,213 +4,138 @@ inputSchema:
     title: Online Popularity Survey
     pages:
     - id: 1
-      name: survey_questions
-      label: survey_questions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 3
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: select_one
-      label: select_one
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 5
-      name: select_multiple
-      label: select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 6
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: note
-      label: note
-      hint: null
+      name: survey_intro
+      label: About This Survey
+      hint: This short survey asks how you use social media and what you think makes content and brands popular online. Your answers help marketers understand audience behavior.
       type: note
       options: []
-      required: false
-    - id: 9
-      name: email_confirmation
-      label: confirm_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone_confirmation
-      label: confirm_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: select_one_confirmation
-      label: confirm_select_one
-      hint: null
+      required: true
+    - id: 2
+      name: social_media_frequency
+      label: How Often Do You Use Social Media?
+      hint: Choose the option that best matches your typical daily usage.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      - Several times a day
+      - About once a day
+      - A few times a week
+      - Rarely
+      - Never
+      required: true
+    - id: 3
+      name: platforms_used
+      label: Which Platforms Do You Use Regularly?
+      hint: Select all the social platforms you check or post to at least once a week.
+      type: select_multiple
+      options:
+      - Instagram
+      - TikTok
+      - YouTube
+      - Facebook
+      - X (formerly Twitter)
+      - LinkedIn
+      - Snapchat
+      - None of these
+      required: true
+    - id: 4
+      name: follow_trends
+      label: How Often Do You Follow Trending Topics?
+      hint: Choose how closely you keep up with what is trending online.
+      type: select_one
+      options:
+      - Always up to date
+      - Usually aware
+      - Only if it is in my feed
+      - Rarely
+      - Never
+      required: true
+    - id: 5
+      name: popular_content_factors
+      label: What Makes Content Popular to You?
+      hint: Select the factors that most make you want to watch, like, or share content.
+      type: select_multiple
+      options:
+      - Entertainment value
+      - Relatable or authentic
+      - Educational or useful
+      - Humor
+      - Celebrity or influencer
+      - High production quality
+      - Other
+      required: true
+    - id: 6
+      name: sharing_behavior
+      label: How Often Do You Share or Repost Content?
+      hint: Choose how frequently you share posts, articles, or videos with others.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely
+      - Never
+      required: true
+    - id: 7
+      name: influencer_following
+      label: Do You Follow Influencers or Creators?
+      hint: Select whether you follow individual creators or influencers on any platform.
+      type: select_one
+      options:
+      - Yes, many
+      - Yes, a few
+      - 'No'
+      required: true
+    - id: 8
+      name: product_popularity_factors
+      label: What Makes a Brand or Product Popular Online?
+      hint: Select the factors you think contribute most to a product becoming popular online.
+      type: select_multiple
+      options:
+      - Positive reviews and ratings
+      - Social media buzz
+      - Celebrity endorsements
+      - Word of mouth
+      - Visual appeal and packaging
+      - Competitive pricing
+      - Other
+      required: true
+    - id: 9
+      name: online_presence_importance
+      label: How Important Is an Online Presence to You?
+      hint: Rate how important it is for businesses to have a strong online presence.
+      type: select_one
+      options:
+      - Extremely important
+      - Very important
+      - Somewhat important
+      - Not important
+      - No opinion
+      required: true
+    - id: 10
+      name: age_group
+      label: Age Group
+      hint: Select your age range so results can be analyzed by audience segment.
+      type: select_one
+      options:
+      - Under 18
+      - 18 to 24
+      - 25 to 34
+      - 35 to 44
+      - 45 to 54
+      - 55 or older
+      - Prefer not to say
+      required: true
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Share any thoughts about online popularity, trends, or brands you admire.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: select_multiple_confirmation
-      label: confirm_select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 13
-      name: date_confirmation
-      label: confirm_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: time_confirmation
-      label: confirm_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: note_confirmation
-      label: confirm_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: select_one_other
-      label: select_one_other
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 17
-      name: select_multiple_other
-      label: select_multiple_other
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 18
-      name: date_other
-      label: date_other
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: time_other
-      label: time_other
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: note_other
-      label: note_other
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: email_other
-      label: email_other
-      hint: null
+      name: optional_email
+      label: Email (Optional)
+      hint: Optional. Provide your email only if you would like to receive the survey summary.
       type: email
       options: []
-      required: false
-    - id: 22
-      name: phone_other
-      label: phone_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: select_one_other
-      label: select_one_other
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 24
-      name: select_multiple_other
-      label: select_multiple_other
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 25
-      name: select_one_final
-      label: select_one_final
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
       required: false

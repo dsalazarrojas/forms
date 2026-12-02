@@ -1,192 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: factory accident incident form
+    title: Factory Accident and Incident Report
     pages:
     - id: 1
-      name: accident_details
-      label: Accident Details
-      hint: null
-      type: text
+      name: incident_date
+      label: Incident Date
+      hint: Enter the date the accident or incident occurred.
+      type: date
       options: []
       required: true
     - id: 2
+      name: incident_time
+      label: Incident Time
+      hint: Enter the time the incident occurred.
+      type: time
+      options: []
+      required: true
+    - id: 3
+      name: incident_location
+      label: Incident Location
+      hint: Enter the specific area of the factory where the incident happened, for example Line 2 or Warehouse A.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: incident_type
+      label: Incident Type
+      hint: Select the category that best describes the incident.
+      type: select_one
+      options:
+      - Personal Injury
+      - Near Miss
+      - Equipment or Machinery Damage
+      - Chemical or Material Release
+      - Fire or Explosion
+      - Other
+      required: true
+    - id: 5
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened in factual detail including sequence of events.
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: employee_injured
-      label: Employee Injured
-      hint: null
+      label: Was Anyone Injured
+      hint: Indicate whether any employee was injured as a result of this incident.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 3
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: note
+    - id: 7
+      name: injury_details
+      label: Injury Details
+      hint: Describe the injuries sustained and body parts affected; enter None if no one was injured.
+      type: text
       options: []
       required: false
-    - id: 4
-      name: incident_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: incident_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 6
-      name: incident_location
-      label: Incident Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: incident_reported_by
-      label: Reported By
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 8
-      name: incident_cause
-      label: Incident Cause
-      hint: null
+      name: property_damage
+      label: Property or Equipment Damage
+      hint: Describe any damage to equipment, materials, or the facility; enter None if no damage occurred.
       type: text
       options: []
-      required: true
+      required: false
     - id: 9
-      name: incident_injuries
-      label: Injuries
-      hint: null
+      name: incident_cause
+      label: Immediate Cause
+      hint: Describe the immediate cause or contributing factor as understood at the time of reporting.
       type: text
       options: []
       required: false
     - id: 10
-      name: incident_illnesses
-      label: Illnesses
-      hint: null
+      name: witnesses
+      label: Witnesses
+      hint: List names of witnesses, or enter None if there were no witnesses.
       type: text
       options: []
       required: false
     - id: 11
-      name: incident_damage
-      label: Damage
-      hint: null
+      name: immediate_action
+      label: Immediate Action Taken
+      hint: Describe first aid, equipment shutdown, area secured, or other immediate steps taken.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: incident_property_damage
-      label: Property Damage
-      hint: null
+      name: reported_by
+      label: Reported By
+      hint: Enter your full name and job title as the person filing this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: incident_investigation
-      label: Investigation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: incident_outcome
-      label: Outcome
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: incident_follow_up
-      label: Follow-up
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: incident_comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: incident_attachments
-      label: Attachments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: incident_other_details
-      label: Other Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: incident_reported_by_email
+      name: reported_by_email
       label: Reported By Email
-      hint: null
+      hint: Enter an email address where follow-up questions can be sent.
       type: email
       options: []
       required: false
-    - id: 20
-      name: incident_reported_by_phone
-      label: Reported By Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: incident_reported_by_other
-      label: Reported By Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: incident_reported_by_other_other
-      label: Reported By Other Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: incident_reported_by_other_details
-      label: Reported By Other Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: incident_reported_by_phone_number
-      label: Reported By Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: incident_illnesses_injured
-      label: Illnesses Injured
-      hint: null
-      type: text
-      options: []
-      required: false
+    - id: 14
+      name: supervisor_notified
+      label: Supervisor Notified
+      hint: Indicate whether the supervisor has been notified about this incident.
+      type: select_one
+      options:
+      - Yes - Notified Immediately
+      - Notified Within Shift
+      - Not Yet Notified
+      required: true
+    - id: 15
+      name: follow_up_required
+      label: Follow-Up Required
+      hint: Select what follow-up is needed.
+      type: select_one
+      options:
+      - Investigation Required
+      - Medical Follow-Up Required
+      - Corrective Action Required
+      - No Further Follow-Up Needed
+      required: true

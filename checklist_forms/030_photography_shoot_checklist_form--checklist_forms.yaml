@@ -1,111 +1,171 @@
 inputSchema:
   type: object
   properties:
-    title: photography_shoot_checklist_form
+    title: Photography Shoot Planning Checklist
     pages:
     - id: 1
-      name: preparation
-      label: Preparation
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: equipment
-      label: equipment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: location
-      label: location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: schedule
-      label: schedule
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: client_info
-      label: client_info
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: Work through this checklist in the days before a shoot so nothing is missing
+        on the day, then revisit it afterward with lessons learned.
       type: note
       options: []
       required: false
+    - id: 2
+      name: project_or_shoot_name
+      label: Project or Shoot Name
+      hint: Internal name for this job (e.g., "Acme Spring Catalog Day 1").
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: client_name
+      label: Client Name
+      hint: Person or company the shoot is for.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: client_contact_email
+      label: Client Contact Email
+      hint: Best email for confirmations and day-of updates.
+      type: email
+      options: []
+      required: false
+    - id: 5
+      name: shoot_type
+      label: Shoot Type
+      hint: What kind of shoot this is.
+      type: select_one
+      options:
+      - Portrait
+      - Wedding or event
+      - Product or e-commerce
+      - Real estate
+      - Corporate headshots
+      - Editorial or fashion
+      - Other
+      required: true
     - id: 6
-      name: team_info
-      label: team_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: shoot_notes
-      label: shoot_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: client_confirmation
-      label: client_confirmation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: client_approval
-      label: client_approval
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: photographer_notes
-      label: photographer_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: shoot_date
-      label: shoot_date
-      hint: null
+      label: Shoot Date
+      hint: Confirmed date of the shoot.
       type: date
       options: []
+      required: true
+    - id: 7
+      name: call_time
+      label: Call Time
+      hint: When crew and talent should arrive on site.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: wrap_time_estimate
+      label: Estimated Wrap Time
+      hint: Expected finish time, useful for venue bookings and crew scheduling.
+      type: time
+      options: []
       required: false
+    - id: 9
+      name: location_name_and_address
+      label: Location Name and Address
+      hint: Exact address plus any access notes (gate codes, loading dock, parking).
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: location_type
+      label: Location Type
+      hint: Kind of venue being used.
+      type: select_one
+      options:
+      - Studio
+      - Indoor private venue
+      - Outdoor public space
+      - Client premises
+      - Other
+      required: false
+    - id: 11
+      name: permit_or_permission_secured
+      label: Permits and Permissions
+      hint: Confirm any shooting permits or property permissions are in hand.
+      type: select_one
+      options:
+      - Secured
+      - Not required for this location
+      - Pending
+      required: true
     - id: 12
-      name: shoot_time
-      label: shoot_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: equipment_packed
+      label: Equipment Packed
+      hint: Tick each category as it goes into the kit.
+      type: select_multiple
+      options:
+      - Camera bodies and lenses
+      - Batteries and chargers
+      - Memory cards
+      - Lighting and modifiers
+      - Tripods and supports
+      - Audio gear
+      required: true
     - id: 13
-      name: shoot_start
-      label: shoot_start
-      hint: null
-      type: time
+      name: shot_list_prepared
+      label: Shot List Prepared
+      hint: Status of the shot list relative to the team.
+      type: select_one
+      options:
+      - Finalized and shared with team
+      - Draft only
+      - Not started
+      required: true
+    - id: 14
+      name: crew_confirmed
+      label: Crew Confirmed
+      hint: Names and roles of assistants, stylist, or second shooter who have confirmed.
+      type: text
       options: []
       required: false
-    - id: 14
-      name: shoot_end
-      label: shoot_end
-      hint: null
-      type: time
+    - id: 15
+      name: talent_and_releases
+      label: Talent Releases
+      hint: Status of model or property releases for this shoot.
+      type: select_one
+      options:
+      - Signed and filed
+      - Not needed for this shoot
+      - Pending
+      required: true
+    - id: 16
+      name: weather_backup_plan
+      label: Weather Backup Plan
+      hint: For outdoor shoots, note the fallback date, covered alternative, or go/no-go
+        decision time.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: client_confirmation
+      label: Client Confirmation
+      hint: How the client confirmed the date and scope.
+      type: select_one
+      options:
+      - Confirmed in writing
+      - Verbal confirmation only
+      - Not yet confirmed
+      required: true
+    - id: 18
+      name: special_requests
+      label: Special Requests
+      hint: Must-have shots, brand guidelines, accessibility needs, or catering notes.
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: post_shoot_notes
+      label: Post-Shoot Notes
+      hint: After the shoot, record what worked, what ran late, and what to change next
+        time.
+      type: text
       options: []
       required: false

@@ -1,82 +1,90 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: eviction_policy_acknowledgement_form
+    title: Eviction Policy Acknowledgement Form
     pages:
     - id: 1
-      name: tenant_acknowledgment
-      label: Tenant Acknowledgment
-      hint: null
+      name: tenant_full_name
+      label: Tenant Full Name
+      hint: Printed name as shown on the lease
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: policy_agreement
-      label: Policy Agreement
-      hint: null
+      name: property_address
+      label: Rental Property Address
+      hint: Unit address covered by this acknowledgement
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: lease_reference
+      label: Lease or Account Reference
+      hint: Lease ID or unit number on file, if known
       type: text
       options: []
       required: false
-    - id: 3
-      name: communication_method
-      label: Communication Method
-      hint: null
+    - id: 4
+      name: policy_version
+      label: Policy Version or Date
+      hint: Version or effective date shown on the policy you received
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: received_policy
+      label: I Have Received and Read the Eviction Policy
+      hint: Confirm you received and have had a chance to read the policy document
+      type: select_one
+      options:
+      - Yes, I have received and read it
+      - I need a copy sent to me
+      required: true
+    - id: 6
+      name: understanding
+      label: Understanding of the Policy
+      hint: Confirm your understanding of the obligations described in the policy
+      type: select_one
+      options:
+      - I understand the policy as written
+      - I have questions and would like to discuss with management
+      required: true
+    - id: 7
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How management should reach you about policy matters
       type: select_one
       options:
       - Email
       - Phone
+      - Mail
       - In Person
       required: false
-    - id: 4
-      name: agreement_date
-      label: Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: landlord_signature
-      label: Landlord Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: tenant_signature
-      label: Tenant Signature
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 8
-      name: reason_for_eviction
-      label: Reason for Eviction
-      hint: null
+      name: questions
+      label: Questions or Comments
+      hint: Any questions about the policy you would like answered
       type: text
       options: []
       required: false
     - id: 9
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      name: tenant_signature
+      label: Tenant Signature
+      hint: Type your full legal name as your acknowledgement signature
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: acknowledgement_date
+      label: Date
+      hint: Date you are signing this acknowledgement
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: staff_initials
+      label: Staff Initials
+      hint: For office use — staff member who witnessed or filed the acknowledgement
       type: text
       options: []
       required: false

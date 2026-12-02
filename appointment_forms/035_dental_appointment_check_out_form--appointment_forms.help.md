@@ -1,37 +1,22 @@
-# dental_appointment_check_out_form - Help Guide
+# Dental Appointment Check-Out Form - Help Guide
+
 ## Purpose
-The dental_appointment_check_out_form is a digital check-out form designed for dental clinics to collect important information from patients at the end of their appointments and gather feedback about their visit.
+This form is used at the end of a dental visit to record check-out details. It is completed by patients or front-desk staff to capture visit information, payment status, and feedback. It collects patient name, visit date, treatment received, and next-appointment status.
 
 ## How To Complete This Form
-1. Fill in your personal details as requested on the Patient Information page.
-2. Provide information about your appointment, including date, time, and any relevant notes on the Appointment Details page.
-3. If you have any comments or feedback about your experience, feel free to share them on the Feedback page.
-4. Confirm your appointment by selecting "Yes" or "No" on the Confirm Appointment page.
-5. If you have any questions or concerns about payment, you can provide further details on the Payment Information page.
-6. Once you have completed all the fields, review your responses to ensure accuracy before submitting the form.
+1. Enter the patient name and the date of the visit.
+2. Briefly note the treatment received and select the payment method or status.
+3. Indicate whether a next appointment is already scheduled or if you need a call to schedule.
+4. Add feedback and your acknowledgment, then submit to front-desk staff.
 
 ## Field-by-Field Explanation
-- **Patient Information (<name>)**: This is where you will enter your name, contact information, and any other relevant details.
-  - Type: Text
-  - Required: This field is not required, but providing your information helps us better serve you.
-- **Appointment Details (<name>)**: Here, you will provide details about your appointment, including the date, time, and any notes about your visit.
-  - Type: Text
-  - Required: This field is not required, but providing this information helps us to better understand your experience.
-- **Payment Information (<name>)**: If you have any questions or concerns about payment, you can provide further details here.
-  - Type: Text
-  - Required: This field is not required, but providing this information helps us to better serve you.
-- **Feedback (<name>)**: We value your feedback and would love to hear about your experience. Your comments will help us to improve our services.
-  - Type: Text
-  - Required: This field is not required, but providing your feedback helps us to better serve you.
-- **Confirm Appointment (<name>)**: Please select "Yes" to confirm your appointment, or "No" to cancel or reschedule.
-  - Type: Select Multiple
-  - Required: This field is not required, but confirming your appointment helps us to better serve you.
-- **Payment Terms (<name>)**: This is where you can provide any additional details about your payment.
-  - Type: Text
-  - Required: This field is not required, but providing this information helps us to better serve you.
+* **Patient Name**: Full name of the person seen today.
+* **Appointment Date**: Date of the visit you are checking out from.
+* **Treatment Received**: Short description of the visit, e.g. cleaning, exam, filling.
+* **Payment Method**: Paid at visit, insurance billed, payment plan, or outstanding balance.
+* **Next Appointment Confirmed?**: Yes, scheduled; No, not yet; or Please contact me to schedule.
+* **Feedback on Your Visit**: Comments about your experience today (optional).
+* **Acknowledgment**: Type your full name to confirm the details are correct.
 
-## Tips
-- Be as accurate as possible when filling in your personal details and appointment information.
-- If you have any concerns or questions, don't hesitate to reach out to us.
-- We appreciate any feedback you can provide to help us improve our services.
-- Confirming your appointment helps us to better prepare for your next visit.
+## Before publishing
+This is a check-out record, not a clinical chart note or insurance claim — keep clinical documentation and billing in your practice system and limit access to patient data. Show your privacy notice and explain how feedback will be used (e.g., quality improvement vs. public review). If you use the acknowledgment as a signature, state that a typed name is for internal confirmation only and note how long check-out records are retained.

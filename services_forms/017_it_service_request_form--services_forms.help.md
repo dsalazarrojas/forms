@@ -1,32 +1,39 @@
-# it_service_request_form - Help Guide
+# IT Service Request Form — Help Guide
 ## Purpose
-The it_service_request_form is used for submitting requests for services within the organization. It helps the service team to understand the requirements and prioritize them correctly.
+This form lets employees request IT help or services, such as fixing a device, resetting access, or ordering new equipment. The IT service desk uses it to capture the requester, the category and urgency of the issue, and a clear description so tickets can be prioritized and routed correctly. It collects the requester's name and work email, department, service category, urgency, a summary, and details of the problem.
 
 ## How To Complete This Form
-- Start by providing a title for your service request form in the text field labeled "it_service_request_form".
-- Next, select the category of your service request from the options provided in the "category" field.
-- In the "description" field, provide a detailed description of your service request.
-- Choose whether the service request has an assigned tool by selecting "Yes" or "No" in the "assigned_tool" field.
-- You can also provide a unique ID for your service request in the "form_id" field.
-- Select whether the service request is for a specific form category by choosing "Yes" or "No" in the "form_category" field.
-- Provide a file output name in the "output_file" field if your service request requires a file output.
-- Again, select whether the service request has an assigned tool by choosing "Yes" or "No" in the "assigned_tool" field.
-- Finally, provide any additional information or comments in the "description" field.
+
+To complete this form, follow these steps:
+
+1. Enter your **full name** and **work email**, and select your **department**.
+2. Choose the **service category** that best matches what you need.
+3. Set the **urgency** so the IT team knows how quickly to respond.
+4. Write a **short summary** of the request in one line.
+5. Add a **detailed description** of the problem, including what you were doing and any error messages.
+6. If relevant, name the **equipment or software involved** and set a **best time to contact**.
+7. Add any **additional comments**, then submit.
 
 ## Field-by-Field Explanation
-- **it_service_request_form**: (`form_title`, text, required: false)
-This field is the title of the service request form. It should be a brief description of the service request.
-- **category**: (`category`, select_one, required: false)
-This field helps the service team to categorize and prioritize the service requests. Select the most relevant category from the options provided.
-- **description**: (`description`, text, required: false)
-This field requires a detailed description of the service request. Please provide as much information as possible to ensure that the service team understands the requirements correctly.
-- **assigned_tool**: (`assigned_tool`, select_one, required: false)
-This field indicates whether a tool is assigned to the service request. If you choose "Yes", please provide more information about the tool in the "description" field.
-- **form_id**: (`form_id`, number, required: false)
-This field is for providing a unique ID for the service request. It helps the service team to track and manage the requests.
-- **form_category**: (`form_category`, select_one, required: false)
-This field indicates whether the service request is for a specific form category. If you choose "Yes", please provide more information about the category in the "description" field.
-- **output_file**: (`output_file`, text, required: false)
-This field is for providing a file name if the service request requires a file output.
-- **assigned_tool**: (`assigned_tool`, select_one, required: false)
-This field indicates whether the service request has an assigned tool. If you choose "Yes", please provide more information about the tool in the "description" field.
+
+* **Full name**: Your name so IT can reach you.
+* **Work email**: Where request updates are sent.
+* **Department**: Where you work, for routing and reporting.
+* **Service category**: The type of IT help you need.
+* **Urgency**: How quickly the request needs attention.
+* **Short summary**: A one-line description of the request.
+* **Detailed description**: The full details of the problem or need.
+* **Equipment or software involved**: The device or application affected.
+* **Best time to contact**: A preferred time for IT to reach you.
+* **Additional comments**: Extra context for the IT team.
+
+## Tips
+
+* Include the exact wording of any error message in the detailed description.
+* Name the device or software you were using, including a model number if you have it.
+* Use **Critical** only for issues that fully block your work, so the team can prioritize accurately.
+* Keep your contact details up to date so updates reach you.
+
+## Before publishing
+
+Before you publish this form, confirm with the IT service desk who receives the submissions, the response-time targets, and how urgent requests are handled, then add an expected response window in the copy. Set the form's access so only employees can submit and requests are linked to real staff accounts, reducing spam and false emergencies. Do not ask for passwords, API keys, or other credentials in this form — request details about the problem, not secrets. This form routes requests to your IT team; it does not guarantee a specific resolution time or service level unless your IT policy states one.

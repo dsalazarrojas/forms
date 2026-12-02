@@ -1,96 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: media_release_permission_form
+    title: Photo and Video Media Release Permission Form
     pages:
     - id: 1
       name: form_details
-      label: Form Details
-      hint: null
+      label: Event or Project Description
+      hint: Describe the shoot, event, or campaign where photos or video will be captured (e.g., "Spring fundraiser booth, May 12, downtown plaza").
       type: text
       options: []
       required: true
     - id: 2
       name: participant_details
-      label: Participant Details
-      hint: null
+      label: Participant Role
+      hint: Who is giving permission?
       type: select_one
       options:
-      - participant name
-      - participant email
-      - participant phone
+      - Adult participant (18 or older)
+      - Parent or legal guardian signing for a minor
+      - Guardian or authorized representative
       required: true
     - id: 3
       name: media_details
-      label: Media Details
-      hint: null
+      label: Media Types Covered
+      hint: Select every type of recording this permission covers.
       type: select_multiple
       options:
-      - image
-      - video
+      - Photographs
+      - Video recording
+      - Audio recording
+      - Live stream broadcast
       required: true
     - id: 4
       name: purpose
-      label: Purpose
-      hint: null
+      label: Intended Use of Media
+      hint: State how the images or recordings will be used (e.g., website, social media, print brochures, internal training).
       type: text
       options: []
       required: true
     - id: 5
       name: location
-      label: Location
-      hint: null
+      label: Capture Location
+      hint: Where will the photo or video be taken?
       type: select_one
       options:
-      - on location
-      - off location
+      - At our own venue or studio
+      - At an off-site event location
+      - Remote (participant submits their own photo or video)
       required: false
     - id: 6
       name: signature_date
       label: Signature Date
-      hint: null
+      hint: Date the participant or guardian signs this release.
       type: date
       options: []
       required: true
     - id: 7
       name: signature_time
       label: Signature Time
-      hint: null
+      hint: Time of day the release was signed, for your records.
       type: time
       options: []
       required: true
     - id: 8
       name: media_release
-      label: Media Release
-      hint: null
+      label: Release Terms Summary
+      hint: Summarize the key terms the participant agreed to, such as usage scope, how long you may use the media, and whether it may be edited or cropped.
       type: text
       options: []
       required: true
     - id: 9
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Person the participant can contact with questions or to withdraw permission later.
       type: text
       options: []
       required: false
     - id: 10
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: Phone number for the contact person named above.
       type: text
       options: []
       required: false
     - id: 11
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Email address for the contact person named above.
       type: email
       options: []
       required: false
     - id: 12
       name: media_owner
       label: Media Owner
-      hint: null
+      hint: Organization or person who will hold the rights to the captured media.
       type: text
       options: []
       required: false

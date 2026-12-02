@@ -12,58 +12,86 @@
 inputSchema:
   type: object
   properties:
-    title: internship_application
+    title: Internship Application Form
     pages:
     - id: 1
-      name: user_information
-      label: User Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Email where we will contact you about your application.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: resume
-      label: Upload Resume
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you during business hours.
       type: text
       options: []
       required: false
     - id: 4
-      name: education
-      label: Education Background
-      hint: Please provide information about your educational background.
+      name: university
+      label: University or School
+      hint: Name of your current or most recent university or school.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: work_experience
-      label: Work Experience
-      hint: null
+      name: field_of_study
+      label: Field of Study
+      hint: Your major, degree program, or area of focus.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: education_level
+      label: Current Education Level
+      hint: Select your current academic standing.
+      type: select_one
+      options:
+      - Undergraduate — First or Second Year
+      - Undergraduate — Third or Fourth Year
+      - Graduate Student
+      - Recent Graduate
+      - Other
+      required: true
+    - id: 7
+      name: resume_summary
+      label: Resume or CV Summary
+      hint: Briefly summarize your education, experience, and relevant links (portfolio, LinkedIn). You may also note where your full resume is attached.
       type: text
       options: []
       required: false
-    - id: 6
+    - id: 8
+      name: work_experience
+      label: Relevant Work or Volunteer Experience
+      hint: Describe internships, jobs, or volunteer roles relevant to this opportunity.
+      type: text
+      options: []
+      required: false
+    - id: 9
       name: skills
-      label: Skills
-      hint: null
+      label: Relevant Skills
+      hint: Select the skills that best match your strengths.
       type: select_multiple
       options:
       - Software Development
       - Cloud Computing
       - Database Management
       - Data Analysis
+      - Communication and Teamwork
+      - Other
       required: true
-    - id: 7
+    - id: 10
       name: languages
-      label: Languages
-      hint: null
+      label: Languages Spoken
+      hint: Select all languages you are proficient in.
       type: select_multiple
       options:
       - English
@@ -72,50 +100,56 @@ inputSchema:
       - Korean
       - French
       - Spanish
-      required: true
-    - id: 8
-      name: career_goal
-      label: Career Goal
-      hint: Please describe your career goal and what you are looking for in your
-        internship.
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: motivation_statement
-      label: Motivation Statement
-      hint: Describe why you are a good fit for this internship opportunity.
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: expected_start_date
-      label: Expected Start Date
-      hint: null
-      type: date
-      options: []
+      - Other
       required: false
     - id: 11
-      name: expected_end_date
-      label: Expected End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: work_status
-      label: Work Status
-      hint: null
+      name: internship_area
+      label: Desired Internship Area
+      hint: Which team or function are you applying to?
       type: select_one
       options:
-      - Part-time
-      - Full-time
-      - Intern
+      - Engineering and Technology
+      - Data and Analytics
+      - Marketing and Communications
+      - Operations
+      - Human Resources
+      - Other
       required: true
+    - id: 12
+      name: career_goal
+      label: Career Goal
+      hint: Describe your career goal and what you hope to gain from this internship.
+      type: text
+      options: []
+      required: false
     - id: 13
+      name: motivation_statement
+      label: Why Are You a Good Fit?
+      hint: Briefly explain why you are interested and what you bring to the role.
+      type: text
+      options: []
+      required: true
+    - id: 14
       name: available_start_date
       label: Available Start Date
-      hint: null
+      hint: Earliest date you can begin the internship.
+      type: date
+      options: []
+      required: true
+    - id: 15
+      name: available_end_date
+      label: Available End Date
+      hint: Latest date you are available through.
       type: date
       options: []
       required: false
+    - id: 16
+      name: work_availability
+      label: Availability
+      hint: Select your intended schedule for the internship period.
+      type: select_one
+      options:
+      - Full-time
+      - Part-time
+      - Flexible — open to either
+      required: true

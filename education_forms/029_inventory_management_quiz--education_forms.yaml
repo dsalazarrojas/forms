@@ -1,121 +1,100 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: inventory_management_quiz
+    title: Inventory Management Quiz
     pages:
     - id: 1
-      name: inventory_quiz_questions
-      label: Quiz Questions
-      hint: null
+      name: student_name
+      label: Your Name (Optional)
+      hint: Add your name if your results should be recorded for a class or training record.
       type: text
       options: []
       required: false
     - id: 2
-      name: inventory_management_process
-      label: management
-      hint: null
+      name: q1_fifo_method
+      label: Q1. FIFO Valuation Method
+      hint: Which inventory valuation method assumes the oldest items are sold first?
       type: select_one
       options:
-      - Correct
-      - Incorrect
-      required: false
+      - FIFO
+      - LIFO
+      - Weighted Average
+      - Specific Identification
+      required: true
     - id: 3
-      name: inventory_management_goal
-      label: goal
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q2_eoq_meaning
+      label: Q2. Meaning of EOQ
+      hint: What does the acronym EOQ stand for in inventory management?
+      type: select_one
+      options:
+      - Economic Order Quantity
+      - Efficient Order Quantity
+      - Estimated Order Quality
+      - Emergency Order Quota
+      required: true
     - id: 4
-      name: inventory_management_frequency
-      label: frequency
-      hint: null
+      name: q3_safety_stock_purpose
+      label: Q3. Purpose of Safety Stock
+      hint: Why do companies keep safety stock on hand?
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
+      - To cover unexpected demand or supply delays
+      - To reduce the value of inventory on the balance sheet
+      - To always use a last-in-first-out valuation
+      - To eliminate the need for cycle counts
+      required: true
     - id: 5
-      name: inventory_management_correctness
-      label: correct
-      hint: null
-      type: select_multiple
+      name: q4_jit_meaning
+      label: Q4. Meaning of JIT
+      hint: What does the inventory strategy JIT stand for?
+      type: select_one
       options:
-      - Correct
-      - Mostly Correct
-      - Mostly Incorrect
-      - Incorrect
-      required: false
+      - Just-in-Time
+      - Joint Inventory Tracking
+      - Job Integrity Test
+      - Justified Inventory Transfer
+      required: true
     - id: 6
-      name: inventory_management_effectiveness
-      label: effectiveness
-      hint: null
+      name: q5_cycle_count
+      label: Q5. What Is a Cycle Count?
+      hint: Which statement best describes a cycle count?
       type: select_one
       options:
-      - Highly Effective
-      - Somewhat Effective
-      - Not Effective
-      required: false
+      - A regular count of a subset of inventory items on a schedule
+      - A one-time full count done only at year end
+      - A count performed only after a stockout
+      - A valuation method used in financial reports
+      required: true
     - id: 7
-      name: inventory_management_satisfaction
-      label: satisfaction
-      hint: null
+      name: q6_reorder_point
+      label: Q6. Purpose of the Reorder Point
+      hint: What does a reorder point signal in inventory management?
       type: select_one
       options:
-      - Highly Satisfied
-      - Somewhat Satisfied
-      - Not Satisfied
-      required: false
+      - That stock has reached a level where new stock should be ordered
+      - That stock must be written off as obsolete
+      - That a full physical inventory must begin immediately
+      - That the supplier has raised prices
+      required: true
     - id: 8
-      name: inventory_management_importance
-      label: importance
-      hint: null
+      name: q7_dead_stock
+      label: Q7. Definition of Dead Stock
+      hint: Which items are typically considered dead stock?
       type: select_one
       options:
-      - Highly Important
-      - Somewhat Important
-      - Not Important
-      required: false
+      - Items with no sales or usage over a long period
+      - Items stored in the coldest part of the warehouse
+      - Items received most recently
+      - Items with a high turnover rate
+      required: true
     - id: 9
-      name: inventory_management_frequency
-      label: frequency
-      hint: null
+      name: q8_abc_analysis
+      label: Q8. ABC Analysis Basis
+      hint: ABC analysis classifies inventory items primarily by what?
       type: select_one
       options:
-      - Every Day
-      - 5-6 times
-      - 1-2 times
-      - Less than 1 time
-      required: false
-    - id: 10
-      name: inventory_management_quality
-      label: quality
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 11
-      name: inventory_management_accuracy
-      label: accuracy
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Their value and importance to the business
+      - The alphabetical order of their names
+      - Their physical size in the warehouse
+      - The number of digits in their SKU
+      required: true

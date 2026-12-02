@@ -1,47 +1,34 @@
-# skills_class_registration_form - Help Guide
+# Skills Class Registration Form - Help Guide
+
 ## Purpose
-The skills class registration form is designed to collect user information, class preferences, and other relevant details to facilitate the registration process for a workshop or training session.
+
+This form registers a student for a skills class or workshop offered by a training provider. Students fill it out to reserve a spot in a class at their preferred level and date, so the instructor can plan the session and confirm attendance. It collects the student's contact details, the class they want, their preferred date, and any relevant experience or needs.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your user details in the "User Details" section.
-2. Select the classes you are interested in from the "Class Selections" section.
-3. Provide any additional information about yourself in the "User Info" section.
-4. Enter your email address in the "Email" field.
-5. Enter your phone number in the "Phone" field.
-6. Add any relevant notes in the "Notes" section.
-7. Provide information about the instructor in the "Instructor Info" section.
-8. Select the training provider in the "Training Provider" section.
-9. Choose the class status and preferred dates in the "Class Status" and "Preferred Dates" sections.
-10. Select the class type and start/end dates in the "Class Type" and "Class Start Date" and "Class End Date" sections.
-11. Choose the class time zone and duration in the "Class Time Zone" and "Class Duration" sections.
-12. Add any class notes in the "Class Notes" section.
+1. Enter your **Full Name** and a working **Email Address** so the instructor can confirm your spot.
+2. Add a **Phone Number** (optional) if you want to be reachable by phone.
+3. Choose the **Class Type** that matches your experience level.
+4. Pick your **Preferred Class Date** from the available sessions.
+5. If classes are held in multiple places, enter your preferred **Class Location**.
+6. Describe any **Previous Experience** so the instructor can group students appropriately.
+7. Use **Additional Notes** for questions, accessibility needs, or anything else.
 
 ## Field-by-Field Explanation
 
-* **User Details** (1): Enter your name, email, and any other relevant user information.
-* **Class Selections** (2): Select the classes you are interested in taking.
-* **Class Dates** (3): Select the dates you are available to attend the class.
-* **User Info** (4): Provide any additional information about yourself that is relevant to the class.
-* **Email** (5): Enter a valid email address for correspondence.
-* **Phone** (6): Enter your phone number for contact purposes.
-* **Notes** (7): Add any notes about the class or your availability.
-* **Instructor Info** (8): Provide information about the instructor leading the class.
-* **Training Provider** (9): Select the training provider offering the class.
-* **Class Status** (10): Choose the status of the class (e.g. available, full, cancelled).
-* **Preferred Dates** (11): Select the dates you prefer to attend the class.
-* **Class Type** (12): Select the type of class you are interested in (e.g. beginner, advanced).
-* **Class Start Date** (13): Enter the start date of the class.
-* **Class End Date** (14): Enter the end date of the class.
-* **Class Start Time** (15): Select the start time of the class.
-* **Class End Time** (16): Select the end time of the class.
-* **Class Time Zone** (17): Choose the time zone of the class.
-* **Class Duration** (18): Select the duration of the class.
-* **Class Status** (19): Choose the status of the class again (e.g. available, full, cancelled).
-* **Class Location** (20): Enter the location of the class.
-* **Course ID** (21): Enter a unique ID for the class.
-* **Training Provider ID** (22): Enter a unique ID for the training provider.
-* **Instructor ID** (23): Enter a unique ID for the instructor.
-* **Class Notes** (24): Add any notes about the class.
-* **Class Comments** (25): Add any comments about the class.
+- **Full Name** (`full_name`, text, required): Your name for the registration and attendance list.
+- **Email Address** (`email`, email, required): Where the confirmation and class details are sent.
+- **Phone Number** (`phone`, text, optional): A number the instructor can use if needed.
+- **Class Type** (`class_type`, select, required): The level of class you are signing up for, such as Beginner or Advanced.
+- **Preferred Class Date** (`preferred_date`, date, required): The session date you want to attend.
+- **Class Location** (`class_location`, text, optional): Which location you prefer, if the class runs in more than one place.
+- **Previous Experience** (`experience`, text, optional): Relevant experience that helps the instructor place you in the right group.
+- **Additional Notes** (`additional_notes`, text, optional): Questions, accessibility needs, or other information for the instructor.
+
+## Before Publishing
+
+- Let registrants know that submitting the form reserves a spot but the instructor will confirm by email; availability may depend on capacity.
+- Publish the class schedule, fees, and any payment instructions separately so registration does not imply payment has been made.
+- State your cancellation and refund policy clearly so students know their options if plans change.
+- Keep registrant contact details private and use them only for class communication; tell people how long their information is kept.
+- If a minimum enrollment is required for a class to run, say so and explain how students are notified.

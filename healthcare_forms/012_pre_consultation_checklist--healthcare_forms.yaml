@@ -4,76 +4,105 @@ inputSchema:
     title: Pre Consultation Checklist
     pages:
     - id: 1
-      name: client_details
-      label: Client Details
-      hint: null
+      name: client_full_name
+      label: Client Full Name
+      hint: Enter the client's legal first and last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: symptoms
-      label: Symptoms
-      hint: null
-      type: text
+      name: client_phone
+      label: Client Phone Number
+      hint: Enter the best phone number to reach the client for appointment reminders.
+      type: phone
       options: []
-      required: false
+      required: true
     - id: 3
-      name: consent
-      label: Consent
-      hint: null
-      type: note
+      name: client_email
+      label: Client Email Address
+      hint: Enter an email address where appointment confirmations can be sent.
+      type: email
       options: []
       required: false
     - id: 4
-      name: appointment_info
-      label: Appointment Info
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select the client's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: consultant_info
-      label: Consultant Info
-      hint: null
+      name: reason_for_visit
+      label: Reason for Consultation
+      hint: Briefly describe the main reason the client is coming in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: client_details
-      label: Client Details 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: symptoms
-      label: Symptom
-      hint: null
+      label: Current Symptoms
+      hint: Select all symptoms the client is currently experiencing.
       type: select_multiple
       options:
-      - None
+      - Pain or discomfort
+      - Fever
+      - Fatigue
+      - Headache
+      - Nausea
+      - Dizziness
+      - Shortness of breath
+      - Rash
+      - None of the above
       - Other
+      required: false
+    - id: 7
+      name: symptom_details
+      label: Symptom Details
+      hint: For any symptom selected above, describe when it started and how it affects the client.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: consent
-      label: Consent 2
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Other
+      name: current_medications
+      label: Current Medications
+      hint: List any medications the client currently takes, including dosage if known.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: appointment_info
-      label: Appointment Info 2
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any drug, food, or other allergies, or enter "None".
       type: text
       options: []
       required: false
     - id: 10
-      name: consultant_info
-      label: Consultant Info
-      hint: null
+      name: consent_to_share
+      label: Consent to Share Information
+      hint: Confirm that the client consents to sharing this information with their consultant before the appointment.
+      type: select_one
+      options:
+      - 'Yes, I consent'
+      - 'No'
+      required: true
+    - id: 11
+      name: appointment_date
+      label: Appointment Date
+      hint: Select the date of the consultation this form is preparing for.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: consultant_name
+      label: Consultant Name
+      hint: Enter the name of the consultant or practitioner the client will be meeting.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes for the Consultant
+      hint: Share anything else the consultant should know before the appointment.
       type: text
       options: []
       required: false

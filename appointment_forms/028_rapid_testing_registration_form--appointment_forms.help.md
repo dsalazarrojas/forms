@@ -1,25 +1,36 @@
-# rapid_testing_registration_form - Help Guide
+# Rapid Testing Registration and Appointment — Help Guide
+
 ## Purpose
-The rapid testing registration form is designed to collect patient information and details for a rapid testing process. This form helps the medical staff to gather essential information from patients before conducting testing or scheduling an appointment.
 
-## How To Complete This Form
+This form registers individuals for a rapid antigen or molecular testing appointment at a clinic, pharmacy, mobile site, or community testing event. It is used by anyone seeking a scheduled test slot — for symptoms, exposure, travel, or routine screening — and collects only the contact and scheduling information needed to confirm the visit and prepare the testing team. It does not deliver test results or medical advice through the form itself.
 
-1. Fill out the form with your personal details in the "Patient Information" section.
-2. Provide your contact information in the "Contact Information" section.
-3. Enter the details of the testing event in the "Testing Event Details" section.
-4. Schedule your appointment in the "Schedule Appointment" section.
-5. If applicable, provide your medical history in the "Medical History" section.
-6. List any allergies or medical conditions in the "Allergies" section.
-7. Enter the results of your previous tests in the "Test Results" section.
-8. Add any additional comments in the "Additional Comments" section.
+## How to Complete This Form
+
+1. Enter your full name, date of birth, and phone number so staff can identify you at check-in.
+2. Choose your preferred date and time window, and indicate the reason for testing and any current symptoms.
+3. Add exposure information, the ID you will bring, and any accessibility or language needs, then acknowledge that the slot requires confirmation.
 
 ## Field-by-Field Explanation
 
-* **Patient Information** (required): This section is for your personal details. Please fill out your name, date of birth, and any other relevant information.
-* **Contact Information** (required): Enter your contact details, including your phone number and email address.
-* **Testing Event Details** (required): Describe the testing event you are attending, including the date and time.
-* **Schedule Appointment** (required): Schedule your appointment by selecting a date and time that works for you.
-* **Medical History** (required): Provide any relevant medical history or conditions that may affect your testing.
-* **Allergies** (optional): List any allergies or medical conditions you have, even if they are not part of your medical history.
-* **Test Results** (optional): If you have previous test results, enter them here. This can be helpful for the medical staff to understand your current situation.
-* **Additional Comments** (optional): If you have any additional comments or information that may be helpful for the medical staff, please enter them here.
+* **Full Name** (required): Must match the ID you bring to the appointment.
+* **Date of Birth** (required): Secondary identifier to avoid duplicate or mismatched records.
+* **Phone Number** (required): Primary channel for confirmation and time-slot updates.
+* **Email Address** (optional): Used for confirmation and results notification only if your site offers it.
+* **Preferred Testing Date** (required): Your first-choice date; availability is confirmed after submission.
+* **Preferred Time Slot** (optional): Morning, afternoon, evening, or no preference.
+* **Reason for Testing** (optional): Helps assign the correct workflow; does not affect eligibility.
+* **Current Symptoms** (optional): Brief list or "No symptoms" — used for site preparedness, not triage.
+* **Recent Exposure or Positive Contact** (optional): Yes / No / Not sure.
+* **Photo ID Type You Will Bring** (optional): So staff know what to expect at check-in; do not enter ID numbers here.
+* **Accessibility or Language Needs** (optional): Interpreter, wheelchair access, or other accommodations.
+* **I understand this registration is a request** (required): Confirms you know the time slot is not guaranteed until the site replies.
+
+## Before Publishing
+
+Map this form to a real, staffed testing site and publish accurate dates and hours — an unmonitored inbox that accepts registrations without a confirmation step risks missed tests and delays in care. Keep the data minimization posture shown here: do not add fields that request medical history, detailed conditions, insurance card numbers, government ID numbers, or test results through the form, and do not imply that a rapid test result from the site is a definitive medical diagnosis. Direct anyone with severe symptoms to seek care immediately rather than waiting for a scheduled test slot, and store registrations under your clinic's privacy policy. Results notification is handled separately after the visit, not by this form.
+
+## Tips
+
+* Bring the ID type you selected and arrive a few minutes early; most sites cannot reschedule by email on the same day.
+* If your plans change, cancel so the slot can be offered to someone else.
+* For travel or workplace requirements, verify the site's accepted test types and documentation before you book.

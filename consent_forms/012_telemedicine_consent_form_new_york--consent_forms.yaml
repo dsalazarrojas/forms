@@ -12,19 +12,19 @@
 inputSchema:
   type: object
   properties:
-    title: telemedicine_consent_form_new_york
+    title: Telemedicine Consent Form (New York)
     pages:
     - id: 1
       name: patient_information
-      label: patient_information
-      hint: null
+      label: Patient Information
+      hint: Full legal name, date of birth, and the phone number or email you will use for virtual visits.
       type: text
       options: []
       required: false
     - id: 2
       name: telemedicine_informed_consent
-      label: telemedicine_informed_consent
-      hint: Please select one of the options
+      label: Telemedicine Choice
+      hint: Indicate whether you agree to receive care through telemedicine after reading the agreement below.
       type: select_one
       options:
       - I am interested in using telemedicine services
@@ -32,43 +32,43 @@ inputSchema:
       required: true
     - id: 3
       name: telemedicine_agreement
-      label: telemedicine_agreement
-      hint: null
+      label: Telemedicine Agreement Notice
+      hint: Read before answering. Telemedicine means your visit happens by video or phone instead of in person. Some conditions still require an in-person exam, technology failures can interrupt care, and you may change your mind at any time and request an in-person appointment instead.
       type: note
       options: []
       required: false
     - id: 4
       name: medical_history
-      label: medical_history
-      hint: null
+      label: Medical History Summary
+      hint: List conditions, allergies, and current medications your provider should know about before a virtual visit.
       type: text
       options: []
       required: false
     - id: 5
       name: emergency_contact
-      label: emergency_contact
-      hint: null
+      label: Emergency Contact Name
+      hint: Person to reach if there is an emergency during or after your virtual visit.
       type: text
       options: []
       required: true
     - id: 6
       name: emergency_contact_info
-      label: emergency_contact_info
-      hint: null
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact named above.
       type: text
       options: []
       required: true
     - id: 7
       name: patient_signature
-      label: patient_signature
-      hint: null
+      label: Patient Signature
+      hint: Sign and date to confirm you read the agreement notice and made your telemedicine choice voluntarily.
       type: note
       options: []
       required: false
     - id: 8
       name: provider_signature
-      label: provider_signature
-      hint: null
+      label: Provider Signature
+      hint: The provider signs to confirm they discussed how telemedicine works and answered the patient's questions.
       type: note
       options: []
       required: false

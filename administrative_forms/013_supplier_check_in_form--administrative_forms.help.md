@@ -1,32 +1,30 @@
-# supplier_check_in_form - Help Guide
+# Supplier Check-In Form - Help Guide
+
 ## Purpose
-This form is used to collect information from suppliers for check-in purposes, including their contact information, product delivery details, and assigned tool.
+This form records a supplier's arrival for a delivery, pickup, or service visit. It is used by the supplier representative checking in and by front-desk or receiving staff who verify the visit and direct the supplier on site. It collects who is arriving, when, what is being delivered or serviced, and a reference number for matching to an order.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Ensure you are on the correct page (Supplier Check In Form).
-2. Fill out the required fields (supplier name, product details, assigned tool, notes, and notes 2).
-3. Enter your contact email (if you have one).
-4. Optionally, enter your contact phone number and delivery date/time if applicable.
-5. Enter any additional details about the supplier in the supplier address field (if necessary).
-6. Submit the form once you have filled out all the required fields.
+1. Enter the supplier or company name and the name of the person checking in.
+2. Provide an email and phone number where receiving staff can reach you during the visit.
+3. Select the arrival date and time and the type of visit.
+4. Describe the goods or service, add a purchase order or reference number if you have one, and include any notes for receiving staff.
 
 ## Field-by-Field Explanation
 
-* **Supplier Name** (`supplier_name`, `text`, required): Enter the name of the supplier who is checking in.
-* **Contact Email** (`contact_email`, `email`, optional): If you have a contact email, enter it here to ensure we can reach you.
-* **Contact Phone** (`contact_phone`, `text`, optional): Enter your contact phone number, if applicable.
-* **Delivery Date/Time** (`delivery_date`, `date`, `delivery_time`, `time`, optional): Enter the date and time of delivery, if known.
-* **Product Details** (`product_details`, `text`, required): Enter a brief description of the product being checked in.
-* **Assigned Tool** (`assigned_tool`, `select_one`, required): Select the tool assigned to the supplier from the options provided.
-* **Notes** (`notes`, `text`, required): Enter any additional comments about the supplier or their order.
-* **Notes 2** (`notes_2`, `text`, optional): Enter any additional comments or information about the supplier or their order.
-* **Supplier Address** (`supplier_address`, `text`, optional): Enter the supplier's address if needed.
- 
+* **Supplier or Company Name** (`supplier_name`, text, required): Legal or trading name of the supplier.
+* **Representative Name** (`representative_name`, text, required): Person physically checking in.
+* **Contact Email** (`contact_email`, email, required): Email for confirmation and follow-up.
+* **Contact Phone** (`contact_phone`, text, optional): Number for day-of coordination.
+* **Arrival Date** (`arrival_date`, date, required): Date of arrival or delivery.
+* **Arrival Time** (`arrival_time`, time, required): Actual or expected time. Update it if you are delayed.
+* **Type of Visit** (`delivery_type`, select_one, required): Scheduled delivery, ad hoc delivery/pickup, service/maintenance, meeting, or Other.
+* **Goods or Service Details** (`product_details`, text, required): Short description — for example, "20 cartons office paper" or "HVAC quarterly service."
+* **Purchase Order or Reference Number** (`purchase_order`, text, optional): PO or internal reference to match the visit to an order.
+* **Notes for Receiving Staff** (`check_in_notes`, text, optional): Dock, gate, or handling instructions.
 
 ## Tips
+* Have your PO or reference number ready before you arrive — it speeds up verification at the receiving desk.
+* If you are delayed, send an updated arrival time through the phone number you provided so dock scheduling can adjust.
 
-* Ensure all required fields are filled out before submitting the form.
-* If you're unsure about a field, you can contact us for assistance.
-* Please double-check the information you enter for accuracy to avoid errors.
+## Before publishing
+Customize the visit types and receiving workflow to match your actual operation: where suppliers should report, who verifies deliveries, what identification is required, and how the check-in links to your purchase-order system. Do not imply that checking in guarantees immediate receiving — staffing and inspection queues apply. Keep supplier contact data limited to operational needs and with access restricted to receiving and procurement staff.

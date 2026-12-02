@@ -1,76 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: pickup_transportation_service_request_form
+    title: Pickup Transportation Service Request Form
     pages:
     - id: 1
-      name: pickup_request
-      label: Pickup Request
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: Name for the booking and driver contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: contact_phone
+      label: Phone Number
+      hint: Driver will use this to coordinate pickup.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_email
+      label: Email Address
+      hint: For booking confirmation and receipt.
+      type: email
+      options: []
+      required: true
+    - id: 4
       name: pickup_date
-      label: pickup_date
-      hint: null
+      label: Pickup Date
+      hint: Date you need to be picked up.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 5
       name: pickup_time
-      label: pickup_time
-      hint: null
+      label: Pickup Time
+      hint: Time you need to be picked up, in local time.
       type: time
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 6
+      name: pickup_address
+      label: Pickup Address
+      hint: Full street address or landmark where the driver should meet you.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: dropoff_address
+      label: Drop-Off Address
+      hint: Destination address.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: passenger_count
+      label: Number of Passengers
+      hint: How many people need transport, including yourself.
+      type: number
+      options: []
+      required: true
+    - id: 9
       name: transportation_type
-      label: Transportation Type
-      hint: null
+      label: Preferred Vehicle or Service Type
+      hint: Choose the option that best fits your needs.
       type: select_one
       options:
-      - Taxi
-      - Uber
-      - Lyft
-      - Public Transit
+      - Standard Sedan / Taxi
+      - Rideshare (Uber / Lyft Style)
+      - Shared Shuttle / Public Transit Connection
+      - Accessible Vehicle
+      required: true
+    - id: 10
+      name: luggage_notes
+      label: Luggage or Accessibility Needs
+      hint: Large bags, wheelchair, child seat, or other needs.
+      type: text
+      options: []
       required: false
-    - id: 5
-      name: pickup_address
-      label: pickup_address
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: drop_off_location
-      label: drop_off_location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
+    - id: 11
       name: special_requests
-      label: special_requests
-      hint: null
+      label: Special Requests
+      hint: Anything else the driver should know.
       type: text
-      options: []
-      required: false
-    - id: 8
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
       options: []
       required: false

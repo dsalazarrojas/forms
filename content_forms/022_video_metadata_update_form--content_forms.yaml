@@ -1,190 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: video-metadata-update-form
+    title: Video Metadata Update Form
     pages:
     - id: 1
-      name: title
+      name: video_title
       label: Video Title
-      hint: null
+      hint: Enter the updated title for the video.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
       label: Video Category
-      hint: null
+      hint: Select the category the video belongs to.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Tutorial
+      - Product Demo
+      - Marketing
+      - Customer Story
+      - Webinar
+      - Other
+      required: true
     - id: 3
       name: tags
       label: Tags
-      hint: null
+      hint: Select one or more tags that describe the video content.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
+      - Beginner
+      - Advanced
+      - Product Feature
+      - How-To
+      - Interview
+      - Announcement
+      required: true
     - id: 4
       name: video_id
       label: Video ID
-      hint: null
+      hint: Enter the unique ID or URL of the video you are updating.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: thumbnail_id
       label: Thumbnail ID
-      hint: null
+      hint: Enter the asset ID of the thumbnail image, if you are changing it.
       type: text
       options: []
       required: false
     - id: 6
       name: upload_date
       label: Upload Date
-      hint: null
+      hint: Enter the date the video was originally uploaded.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: update_date
       label: Update Date
-      hint: null
+      hint: Enter the date of this metadata update.
       type: date
       options: []
       required: false
     - id: 8
       name: status
       label: Status
-      hint: null
+      hint: Select the workflow status the video should be set to.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Draft
+      - In Review
+      - Published
+      - Archived
+      required: true
     - id: 9
       name: description
       label: Description
-      hint: null
+      hint: Enter or update the video description shown to viewers.
       type: text
       options: []
       required: false
     - id: 10
       name: user_email
       label: User Email
-      hint: null
+      hint: Enter the email of the person submitting this update.
       type: email
       options: []
-      required: false
+      required: true
     - id: 11
       name: user_phone
       label: User Phone
-      hint: null
+      hint: Enter a phone number in case the team needs to follow up, if required.
       type: text
       options: []
       required: false
     - id: 12
       name: assigned_tool
       label: Assigned Tool
-      hint: null
+      hint: Enter the name of the editing or publishing tool assigned to this video, if used.
       type: text
       options: []
       required: false
     - id: 13
       name: notes
       label: Notes
-      hint: null
+      hint: Add any notes for the team reviewing this update.
       type: note
       options: []
       required: false
     - id: 14
       name: category_id
       label: Category ID
-      hint: null
+      hint: Enter the internal identifier for the category, if your library uses one.
       type: text
       options: []
       required: false
     - id: 15
       name: tags_id
       label: Tags ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: video_id
-      label: Video ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: thumbnail_id
-      label: Thumbnail ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: upload_date_id
-      label: Upload Date ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: update_date_id
-      label: Update Date ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: status_id
-      label: Status ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: description_id
-      label: Description ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: user_email_id
-      label: User Email ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: user_phone_id
-      label: User Phone ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: notes_id
-      label: Notes ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_id
-      label: Form ID
-      hint: null
+      hint: Enter the internal identifier for the tags, if your library uses one.
       type: text
       options: []
       required: false

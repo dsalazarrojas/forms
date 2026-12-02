@@ -12,177 +12,177 @@
 inputSchema:
   type: object
   properties:
-    title: release_of_information_template
+    title: Release of Information Authorization Form
     pages:
     - id: 1
       name: first_page
-      label: first page
-      hint: null
+      label: Your Full Legal Name
+      hint: The name of the person whose information is being released. A parent or guardian may sign for a minor.
       type: text
       options: []
       required: true
     - id: 2
       name: contact_details
-      label: contact details
-      hint: null
+      label: Your Phone Number
+      hint: A number the organization can call to verify your identity before releasing anything.
       type: text
       options: []
       required: true
     - id: 3
       name: contact_form
-      label: contact form
-      hint: null
-      type: text
+      label: Date of Birth
+      hint: Used to match your identity against the records on file.
+      type: date
       options: []
       required: true
     - id: 4
       name: non_profit_info
-      label: non profit info
-      hint: null
+      label: Organization Holding the Records
+      hint: The clinic, school, agency, or company that currently keeps the information you want released.
       type: text
       options: []
       required: true
     - id: 5
       name: non_profit_name
-      label: non profit name
-      hint: null
+      label: Recipient Name or Organization
+      hint: The person or organization who should receive the information.
       type: text
       options: []
       required: true
     - id: 6
       name: non_profit_address
-      label: non profit address
-      hint: null
+      label: Recipient Mailing Address
+      hint: Full mailing address if the records will be sent by mail; otherwise the destination office address.
       type: text
       options: []
       required: true
     - id: 7
       name: phone_numbers
-      label: phone numbers
-      hint: null
+      label: Recipient Phone Number
+      hint: Optional — helps the records office confirm delivery details.
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
       name: email
-      label: email
-      hint: null
+      label: Recipient Email Address
+      hint: Required if you chose electronic delivery.
       type: email
       options: []
       required: true
     - id: 9
       name: date_of_publication
-      label: date of publication
-      hint: null
+      label: Authorization Date
+      hint: The date you complete and sign this authorization.
       type: date
       options: []
       required: true
     - id: 10
       name: release_date
-      label: release date
-      hint: null
+      label: Release Effective Date
+      hint: The date the organization may begin processing the release. This can be today or a future date.
       type: date
       options: []
       required: true
     - id: 11
       name: release_time
-      label: release time
-      hint: null
+      label: Preferred Pickup Time
+      hint: Only fill this in if you chose in-person pickup as the delivery method.
       type: time
       options: []
-      required: true
+      required: false
     - id: 12
       name: release_method
-      label: release method
-      hint: null
+      label: Delivery Method
+      hint: How you want the information delivered to the recipient.
       type: select_one
       options:
-      - in-person
-      - by mail
-      - online
-      - other
+      - In-person pickup
+      - By mail
+      - Electronic (secure email or portal)
+      - Other (describe in Special Instructions)
       required: true
     - id: 13
       name: release_type
-      label: release type
-      hint: null
+      label: Category of Information
+      hint: The general category of records you are authorizing for release.
       type: select_one
       options:
-      - confidential
-      - public
-      - restricted
-      - nonpublic
+      - Medical or health records
+      - Financial records
+      - Educational records
+      - Employment records
+      - Other (describe below)
       required: true
     - id: 14
       name: release_status
-      label: release status
-      hint: null
+      label: Purpose of Release
+      hint: Why the recipient needs this information.
       type: select_one
       options:
-      - released
-      - pending
-      - approved
-      - denied
+      - Continuing treatment or care
+      - Insurance claim
+      - Legal proceeding
+      - Application or enrollment
+      - Personal records
       required: true
     - id: 15
       name: release_notes
-      label: release notes
-      hint: null
+      label: Authorization Statement
+      hint: I authorize the organization named above to release the information described in this form to the recipient listed. I understand I may revoke this authorization in writing at any time, and that the organization cannot condition treatment or services on my signing unless the information is created for a research study or similar purpose.
       type: note
       options: []
-      required: true
+      required: false
     - id: 16
       name: release_comments
-      label: release comments
-      hint: null
+      label: Description of Information to Release
+      hint: Be specific — record types, date ranges, or document names. The organization releases only what is described here.
       type: text
       options: []
       required: true
     - id: 17
       name: release_form
-      label: release form
-      hint: null
+      label: Do You Authorize This Release?
+      hint: Select Yes only if every detail above is correct. Selecting No cancels the request.
       type: select_one
       options:
-      - 'yes'
-      - 'no'
-      - maybe
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: release_agreement
-      label: release agreement
-      hint: null
+      label: Do You Agree to the Conditions Above?
+      hint: Confirms you understand the authorization statement, including your right to revoke it.
       type: select_one
       options:
-      - 'yes'
-      - 'no'
-      - maybe
+      - 'Yes'
+      - 'No'
       required: true
     - id: 19
       name: other_agreement
-      label: other agreement
-      hint: null
+      label: Special Instructions
+      hint: Optional — restrictions such as "do not leave in mailbox" or "call before delivering."
       type: text
       options: []
       required: false
     - id: 20
       name: other
-      label: other
-      hint: null
+      label: Exclusions
+      hint: Optional — any information you specifically do NOT want released, such as certain visit types or account details.
       type: text
       options: []
       required: false
     - id: 21
       name: other_agreement_details
-      label: other agreement details
-      hint: null
+      label: Expiration or Revocation Details
+      hint: Optional — an expiration date for this authorization, or instructions for revoking it earlier.
       type: text
       options: []
       required: false
     - id: 22
       name: contact_person
-      label: contact person
-      hint: null
+      label: Signature (Type Your Full Name)
+      hint: Typing your full legal name here acts as your signature on this authorization.
       type: text
       options: []
       required: true

@@ -1,89 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: customer_acquisition_strategy_feedback_form
+    title: Customer Acquisition Strategy Feedback
     pages:
     - id: 1
-      name: customer_acquisition_strategy_form_1
-      label: marketing_strategies
-      hint: null
-      type: select_multiple
+      name: respondent_role
+      label: Your Role
+      hint: How you relate to the acquisition work
+      type: select_one
       options:
-      - Good
-      - Fair
-      required: false
+      - Marketing team member
+      - Sales team member
+      - Customer success or support
+      - Leadership or management
+      - External partner or agency
+      required: true
     - id: 2
-      name: customer_acquisition_strategy_form_2
-      label: feedback
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: familiarity_level
+      label: Familiarity With Current Strategy
+      hint: How closely you have worked with the current plan
+      type: select_one
+      options:
+      - Very familiar — helped create it
+      - Somewhat familiar — contributed or reviewed
+      - Aware but not involved
+      - New to the strategy
+      required: true
     - id: 3
-      name: customer_acquisition_strategy_form_3
-      label: customer_engagement
-      hint: null
-      type: select_one
+      name: effective_strategies
+      label: Most Effective Strategies
+      hint: Select up to three that have worked best
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Content and SEO
+      - Paid search and social advertising
+      - Referrals and partnerships
+      - Events and field marketing
+      - Email and nurture campaigns
+      - Product-led or freemium growth
+      - Direct sales outreach
+      required: true
     - id: 4
-      name: customer_acquisition_strategy_form_4
-      label: team_feedback
-      hint: null
+      name: acquisition_channels
+      label: Primary Acquisition Channels Used
+      hint: Select all channels currently in use
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Website and organic search
+      - Paid digital advertising
+      - Social media
+      - Email marketing
+      - In-person events or trade shows
+      - Partner and affiliate programs
+      - Outbound sales and calling
+      required: true
     - id: 5
-      name: customer_acquisition_strategy_form_5
-      label: marketing_budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: customer_acquisition_strategy_form_6
-      label: customer_acquisition_channels
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: customer_acquisition_strategy_form_7
-      label: marketing_messages
-      hint: null
+      name: message_clarity
+      label: Clarity of Marketing Messages
+      hint: How clear and consistent do prospects find our messaging?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very clear and consistent
+      - Somewhat clear
+      - Inconsistent across channels
+      - Unclear — needs significant work
+      required: true
+    - id: 6
+      name: customer_engagement_rating
+      label: Customer Engagement Level
+      hint: Overall engagement you observe from new prospects
+      type: select_one
+      options:
+      - Highly engaged
+      - Moderately engaged
+      - Low engagement
+      - No noticeable engagement
+      required: true
+    - id: 7
+      name: budget_adequacy
+      label: Budget Adequacy
+      hint: How well does the current budget support acquisition goals?
+      type: select_one
+      options:
+      - More than adequate
+      - Adequate for current goals
+      - Somewhat inadequate
+      - Significantly inadequate
       required: false
     - id: 8
-      name: customer_acquisition_strategy_form_8
-      label: customer_acquisition_goals
-      hint: null
+      name: biggest_barrier
+      label: Biggest Barrier to Acquisition
+      hint: Choose the one most holding back growth
+      type: select_one
+      options:
+      - Lead quality
+      - Lead volume
+      - Conversion from lead to customer
+      - Message-market fit
+      - Budget or resources
+      - Data and tooling gaps
+      - Follow-up and handoff process
+      required: true
+    - id: 9
+      name: goals_feedback
+      label: Goals and Success Measures
+      hint: Are the acquisition goals the right ones and clearly understood?
       type: note
       options: []
       required: false
-    - id: 9
-      name: customer_acquisition_strategy_form_9
-      label: customer_acquisition_tactics
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 10
-      name: customer_acquisition_strategy_form_10
-      label: customer_acquisition_results
-      hint: null
+      name: tactics_improvement
+      label: One Change That Would Help Most
+      hint: Suggest a single tactic, resource, or process change
+      type: note
+      options: []
+      required: false
+    - id: 11
+      name: overall_effectiveness
+      label: Overall Strategy Effectiveness
+      hint: Your overall rating of the current strategy
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Highly effective
+      - Somewhat effective
+      - Neutral or mixed
+      - Somewhat ineffective
+      - Ineffective
+      required: true

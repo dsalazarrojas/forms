@@ -1,99 +1,35 @@
-# tell_us_about_yourself - Help Guide
+# New Patient Intake and Demographics Form - Help Guide
+
 ## Purpose
-This form collects demographic and personal information to create a comprehensive dataset for analysis, research, or administrative purposes.
+This form collects the basic personal, contact, and demographic information a healthcare practice needs to register a new patient and prepare for their first visit. New patients (or their guardians) fill it out before or during check-in so the front desk and clinical staff have accurate contact details, insurance information, and an emergency contact on file. It also gathers optional background details such as education, income, and employment that help the care team understand the patient's circumstances.
 
 ## How To Complete This Form
 
-1. Start by reading the form carefully and ensuring you understand the purpose of each field.
-2. Fill out the form according to the instructions provided for each field.
-3. Double-check your answers for accuracy and completeness.
+1. Enter your legal name, date of birth, and contact details in the first section.
+2. Answer the demographic and background questions only if you are comfortable doing so; most of them are optional.
+3. Provide a reachable emergency contact before submitting, and double-check your email and phone number for typos.
 
 ## Field-by-Field Explanation
 
-* **1. Tell Us About Yourself (tell_us_about_yourself)**: This field is a title that serves as a header for the form.
-* **2. Name (name)**: Please enter your name, as you would like it to be displayed.
-	+ Type: text
-	+ Required: False
-* **3. Name (name)**: This is a redundant field and not required. If you have already entered your name in the previous field, you can skip this one.
-	+ Type: text
-	+ Required: False
-* **4. Email (email)**: Please enter your valid email address.
-	+ Type: email
-	+ Required: False
-* **5. Phone (phone)**: Please enter your phone number.
-	+ Type: text
-	+ Required: False
-* **6. Address (address)**: Please enter your address.
-	+ Type: text
-	+ Required: False
-* **7. Birthdate (birthdate)**: Please enter your birthdate in the format "MM/DD/YYYY".
-	+ Type: date
-	+ Required: False
-* **8. Gender (gender)**: Please select your gender from the provided options.
-	+ Type: select_one
-	+ Required: False
-	+ Options: male, female, other, unknown
-* **9. Ethnicity (ethnicity)**: Please select your ethnicity from the provided options.
-	+ Type: select_one
-	+ Required: False
-	+ Options: hispanic, non hispanic
-* **10. Education (education)**: Please select your education level from the provided options.
-	+ Type: select_multiple
-	+ Required: False
-	+ Options: less than high school, some college, bachelors, masters, unknown
-* **11. Income (income)**: Please select your income range from the provided options.
-	+ Type: select_multiple
-	+ Required: False
-	+ Options: less than 10000, 10000 to 20000, 20000 to 50000, 50000 to 75000, 75000 to 100000, 100000 to 150000, more than 150000
-* **12. Occupation (occupation)**: Please enter your occupation.
-	+ Type: text
-	+ Required: False
-* **13. Occupation Other (occupation_other)**: This field is for any additional information about your occupation.
-	+ Type: text
-	+ Required: False
-* **14. Insurance (insurance)**: Please select your insurance type from the provided options.
-	+ Type: select_one
-	+ Required: False
-	+ Options: private, public, other
-* **15. Insurance Other (insurance_other)**: This field is for any additional information about your insurance.
-	+ Type: text
-	+ Required: False
-* **16. Emergency Contact (emergency_contact)**: Please enter the name of your emergency contact.
-	+ Type: text
-	+ Required: False
-* **17. Emergency Contact Relationship (emergency_contact_relationship)**: Please describe your relationship with the emergency contact.
-	+ Type: text
-	+ Required: False
-* **18. Emergency Contact Phone (emergency_contact_phone)**: Please enter the phone number of your emergency contact.
-	+ Type: text
-	+ Required: False
-* **19. Emergency Contact Address (emergency_contact_address)**: Please enter the address of your emergency contact.
-	+ Type: text
-	+ Required: False
-* **20. Emergency Contact Relationship Other (emergency_contact_relationship_other)**: This field is for any additional information about your emergency contact relationship.
-	+ Type: text
-	+ Required: False
-* **21. Employment Status (employment_status)**: Please select your employment status from the provided options.
-	+ Type: select_one
-	+ Required: False
-	+ Options: working, not working, student, other
-* **22. Employment Status Other (employment_status_other)**: This field is for any additional information about your employment status.
-	+ Type: text
-	+ Required: False
-* **23. Employment Other (employment_other)**: This field is for any additional information about your employment.
-	+ Type: text
-	+ Required: False
-* **24. Employment Length (employment_length)**: Please select your employment length from the provided options.
-	+ Type: select_multiple
-	+ Required: False
-	+ Options: less than 1 year, 1 to 2 years, 2 to 5 years, more than 5 years
-* **25. Employment Length Other (employment_length_other)**: This field is for any additional information about your employment length.
-	+ Type: text
-	+ Required: False
-* **26. Employment Type (employment_type)**: Please select your employment type from the provided options.
-	+ Type: select_one
-	+ Required: False
-	+ Options: employed, unemployed, student, other
-* **27. Employment Type Other (employment_type_other)**: This field is for any additional information about your employment type.
-	+ Type: text
-	+ Required: False
+* **Full Name**: Enter your legal name as it appears on your identification. Required.
+* **Email Address**: The address we will use for appointment confirmations and follow-up messages. Required.
+* **Phone Number**: The best number to reach you during business hours. Required.
+* **Home Address**: Your street address, city, state, and ZIP code. Used for billing and mailed correspondence.
+* **Date of Birth**: Enter in MM/DD/YYYY format. Required.
+* **Gender**: How you describe your gender. Optional.
+* **Ethnicity**: Used for population health reporting only. Optional.
+* **Highest Level of Education**: The highest level of schooling you have completed. Optional.
+* **Annual Household Income**: Helps the care team understand your circumstances and any assistance needs. Optional; choose "Prefer not to say" if you would rather not answer.
+* **Occupation**: Your current job or profession. Optional.
+* **Health Insurance Type**: Whether you have private coverage, public coverage such as Medicare or Medicaid, or no coverage. Optional.
+* **Insurance Details**: If you selected "Other," enter the name of your insurer or plan here.
+* **Emergency Contact Name**: Who we should contact in an emergency. Required.
+* **Relationship to You**: For example, spouse, parent, or friend. Optional.
+* **Emergency Contact Phone**: The best phone number to reach your emergency contact. Required.
+* **Employment Status**: Your current work situation, such as working, not working, or a student. Optional.
+* **Employment Type**: Whether your role is full-time, part-time, self-employed, retired, or something else. Optional.
+* **Time in Current Role**: How long you have been in your current role. Optional.
+
+## Before publishing
+
+Review this form with your practice's privacy officer or legal counsel before going live. The form collects protected health information (PHI) such as name, birthdate, and demographic data, so decide who may access the submissions and how long you will retain them. This template does not make your practice HIPAA-compliant on its own: you are responsible for securing the collected data, obtaining the patient's consent where required, and following applicable state and federal privacy rules. If the form will be used for minors, confirm who is authorized to complete and sign it. Do not add questions about medical history or treatments without reviewing them with a clinician, since this form is intended only for registration and demographic intake.

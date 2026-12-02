@@ -1,30 +1,24 @@
-## Service Enquiry Form - Help Guide
+# Service Enquiry Form - Help Guide
 
-### Service Enquiry Form - Help Guide
+## Purpose
+This form lets prospective customers ask about a specific service and request more information. It is used by anyone considering a consultation, installation, maintenance, training, or quote so the provider can understand the need and respond. The form gathers contact details, the service of interest, location and timing preferences, and a short description of the request.
 
-This form is designed to gather information from users who require a specific service. The form is divided into several sections, each with its own specific fields.
+## How To Complete This Form
+1. Enter your first name, last name, email, and optionally your phone number.
+2. Select the service you are interested in, describe where the service is needed, and indicate a preferred date and how often you expect to need the service.
+3. Write a brief message explaining your enquiry and select whether you agree to be contacted before submitting.
 
-### First Name
-* **First name** (text, required): Enter your first name for identification purposes.
+## Field-by-Field Explanation
+* **First Name** (`first_name`, text, required): Your given name.
+* **Last Name** (`last_name`, text, required): Your family name.
+* **Email Address** (`email`, email, required): Where the reply will be sent.
+* **Phone Number** (`phone_number`, text, optional): For a callback if you prefer phone contact.
+* **Service You Are Interested In** (`service_type`, select_one, required): The category of your enquiry.
+* **Service Location** (`service_location`, text, optional): Where the service would be performed.
+* **Preferred Date** (`preferred_date`, date, optional): When you would like the service.
+* **How Often Do You Need This Service?** (`service_frequency`, select_one, optional): Expected frequency.
+* **Tell Us More About Your Enquiry** (`enquiry_message`, text, required): Details, questions, or requirements.
+* **I agree to be contacted about my enquiry** (`contact_consent`, select_one, required): Permission to follow up.
 
-### Last Name
-* **Last name** (text, required): Enter your last name for identification purposes.
-
-### Contact Information
-* **Email** (text, required): Enter a valid email address to receive further communication.
-* **Phone number** (text, optional): Enter a phone number where you can be reached.
-
-### Service Details
-* **Service type** (select one, optional): Select the type of service you require (e.g., maintenance, repair, etc.).
-* **Service location** (select multiple, optional): Select the location where the service is required (e.g., home, office, etc.).
-* **Service date** (date, optional): Select a date for your service request.
-* **Service time** (time, optional): Select a time for your service request.
-* **Service time** (number, optional): Enter a specific time for your service request.
-* **Service frequency** (select one, optional): Select the frequency of your service request (e.g., one time, regular, etc.).
-
-### Additional Information
-* **Enquiry details** (text, optional): Provide any additional details or questions about your service request.
-* **Assigned tool** (text, optional): If you have a specific tool assigned for your service request, enter it here.
-* **Report** (note, optional): This field is for any further comments or observations about your service request.
-
-This form is designed to be completed by users who require a specific service, and it is intended to provide the necessary information to the service provider to fulfill the user's request. By following the steps and explanations above, users will be able to complete the form accurately and effectively.
+## Before publishing
+Tailor the service type list to the services you actually provide and link the service descriptions so enquirers can choose accurately. This form collects a general enquiry only; it does not create a booking, contract, or price guarantee, and any availability, pricing, or scope should be confirmed in a direct follow-up. Set a clear response-time expectation and ensure enquiries are routed to the team responsible for that service type. Keep personal data limited to enquiry handling and align retention with your inquiry and privacy workflow.

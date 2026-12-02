@@ -1,35 +1,35 @@
-<thinking>
-This form is designed to collect user feedback and usability data to improve the learning platform's usability and user experience. It is meant to be completed by users of the learning platform. The form's purpose is to gather information about the user's experience, goals, and preferences to help us understand how to better serve the user community. Please note that this form is not intended for any other purpose, and any feedback or data collected will be kept confidential. 
-
-The form has a total of 8 fields, each serving a specific purpose:
-
-### Form: learning_platform_usability_questionnaire - Help Guide
+# Learning Platform Usability Questionnaire - Help Guide
 
 ## Purpose
-This form is designed to collect user feedback and usability data to improve the learning platform's usability and user experience.
+
+This questionnaire gathers honest feedback from students, teachers, and families about how well the school's online learning platform actually works day to day. It takes about five minutes and asks how often you use the platform, how easy it is to navigate and find materials, what breaks, and what you would change first. Results go to the instructional technology team, who use them to prioritize fixes, training, and feature requests before the next term starts.
 
 ## How To Complete This Form
-1. **Start by filling in your user feedback**: In the "User Feedback" field, please provide any comments or suggestions you have about your experience on the learning platform. This will help us understand how we can better serve you.
-2. **Report your platform usage**: In the "Platform Usage" field, please indicate how often you use the platform, using the number scale (e.g., 1-5 times a week, 1-2 times a month, etc.).
-3. **Set your learning goals**: Choose all the learning goals that apply to you from the "Learning Goals" field. This will help us understand what you want to achieve on the platform.
-4. **Select a platform feature**: In the "Platform Features" field, select the feature that is most important to you.
-5. **Report the time you spent on the platform**: In the "Time Spent" field, report the total time you spent on the platform.
-6. **Leave comments**: In the "Comments" field, provide any additional comments or feedback you have.
-7. **Share your contact information**: In the "Contact Info" field, provide your email address or phone number so we can get in touch with you.
-8. **Share your phone number**: In the "Phone Number" field, provide your phone number for further communication.
+
+1. Choose the **Your Role** option that describes you.
+2. Name the **Platform Used** so we know which system you are reviewing.
+3. Tell us **How Often You Use It** and, optionally, the **Device You Use Most**.
+4. Rate **Ease of Navigating the Platform** and, if you like, **Ease of Finding Course Materials**.
+5. Check any **Technical Problems Experienced** this term — check "No significant problems" if none apply.
+6. Select the **Most Useful Features** you rely on.
+7. Describe your **Biggest Frustration** and any **Suggested Improvements** in your own words.
+8. Give an **Overall Satisfaction** rating, and leave an email only if you want us to follow up with you.
 
 ## Field-by-Field Explanation
-- **User Feedback (User Feedback)** (text, required: false): This field is meant for users to provide any comments or suggestions they have about their experience on the platform.
-- **Platform Usage (Platform Usage)** (number, required: true): This field is meant for users to report how often they use the platform.
-- **Learning Goals (Learning Goals)** (select_multiple, required: false): This field is meant for users to select all the learning goals that apply to them.
-- **Platform Features (Platform Features)** (select_one, required: true): This field is meant for users to select the platform feature that is most important to them.
-- **Time Spent (Time Spent)** (time, required: false): This field is meant for users to report the total time they spent on the platform.
-- **Comments (Comments)** (note, required: false): This field is meant for users to provide any additional comments or feedback.
-- **Contact Info (Contact Info)** (email, required: false): This field is meant for users to provide their email address or phone number so we can get in touch with them.
-- **Phone Number (Phone Number)** (text, required: false): This field is meant for users to provide their phone number for further communication.
 
-## Tips
-- Please answer all required fields to help us collect complete and accurate information.
-- If you have any additional comments or suggestions, please provide them in the "Comments" field.
-- If you have any questions or need help, please contact us through the "Contact Info" field.
-- Thank you for taking the time to help us improve the learning platform's usability and user experience!
+* **Your Role**: Helps us compare how students, staff, and families experience the same platform differently.
+* **Platform Used**: Schools often run more than one system; this keeps feedback attached to the right product team.
+* **How Often You Use It**: Frequent users notice different problems than occasional users.
+* **Device You Use Most**: Mobile-only users often hit issues desktop users never see.
+* **Ease of Navigating the Platform**: Your rating of menus, course pages, and general movement around the site.
+* **Ease of Finding Course Materials**: Specifically about locating assignments, readings, and recordings.
+* **Technical Problems Experienced**: Concrete failures we can reproduce and fix — be specific in the notes fields if you can.
+* **Most Useful Features**: Shows the team what must not break during any redesign.
+* **Biggest Frustration**: One pain point is more actionable than a long list.
+* **Suggested Improvements**: Your single highest-priority change request.
+* **Overall Satisfaction**: The headline number reported to school leadership.
+* **Email for Follow-Up**: Completely optional; feedback is valuable with or without it.
+
+## Before publishing
+
+Decide and state whether responses are anonymous — as built, no name is collected, but the optional email field means you should say plainly that identifying yourself is voluntary and not required. Time the survey window to shortly after a major assignment cycle, when platform experiences are fresh. Route accessibility-related comments (screen readers, captions, keyboard navigation) to your disability services or accessibility office rather than treating them as ordinary bug reports. Only report results at the school level once at least 10–15 responses exist per role group, so individuals cannot be identified from small numbers. Keep raw responses for one term unless your district's data policy says otherwise, and share a short "you said, we did" summary with respondents so the next survey gets better participation.

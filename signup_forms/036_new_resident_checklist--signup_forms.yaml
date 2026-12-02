@@ -1,61 +1,70 @@
 inputSchema:
   type: object
   properties:
-    title: new_resident_checklist
+    title: New Resident Move-In Checklist
     pages:
     - id: 1
-      name: new_resident_checklist
-      label: New Resident Checklist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: new_resident_checklist_2
-      label: New Resident Checklist 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: unit_number
-      label: Unit Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: move_in_date
-      label: Move-in Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
       name: resident_name
       label: Resident Name
-      hint: null
+      hint: Full legal name of the person moving in, as shown on the lease agreement.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: resident_email
-      label: Resident Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
+      required: true
+    - id: 2
+      name: unit_number
+      label: Unit Number
+      hint: Apartment or unit number assigned to this residence (for example, B-214).
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 3
       name: move_in_date
-      label: Move-in Date 2
-      hint: null
+      label: Move-in Date
+      hint: The date the resident takes occupancy of the unit.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: resident_email
+      label: Resident Email
+      hint: Primary email address for building announcements and utility account setup.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone_number
+      label: Phone Number
+      hint: Best contact number for move-in coordination and building emergencies.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: keys_received
+      label: Unit Keys and Access Fobs Received
+      hint: Confirm the resident received all unit keys and access fobs.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 7
+      name: utilities_arranged
+      label: Utilities Arranged
+      hint: Confirm electricity, water, and internet service are set up for move-in.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 8
+      name: parking_permit_arranged
+      label: Parking Permit Arranged
+      hint: Confirm the resident received a parking permit or registered a vehicle.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true

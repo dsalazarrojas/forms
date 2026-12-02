@@ -6,28 +6,28 @@ inputSchema:
     - id: 1
       name: requestor
       label: Requestor
-      hint: null
+      hint: Your name so the library can confirm the booking with you.
       type: text
       options: []
       required: true
     - id: 2
       name: instructor
       label: Instructor
-      hint: null
+      hint: The librarian or library staff member who will lead the session.
       type: text
       options: []
       required: true
     - id: 3
       name: course
       label: Course
-      hint: null
+      hint: The course name or code this session supports.
       type: text
       options: []
       required: true
     - id: 4
       name: session_type
       label: Session Type
-      hint: null
+      hint: Select the kind of help you need.
       type: select_one
       options:
       - Library Instructional Session
@@ -38,147 +38,49 @@ inputSchema:
     - id: 5
       name: date
       label: Date
-      hint: null
+      hint: The date you would like the session to take place.
       type: date
       options: []
       required: true
     - id: 6
       name: start_time
       label: Start Time
-      hint: null
+      hint: What time should the session start?
       type: time
       options: []
       required: true
     - id: 7
       name: end_time
       label: End Time
-      hint: null
+      hint: What time should the session end?
       type: time
       options: []
       required: true
     - id: 8
       name: duration
       label: Duration
-      hint: null
+      hint: How long the session will run, in minutes.
       type: number
       options: []
       required: true
     - id: 9
       name: room
       label: Room
-      hint: null
+      hint: The preferred library room or space for the session, if known.
       type: text
       options: []
       required: true
     - id: 10
       name: equipment
       label: Equipment
-      hint: null
+      hint: Any equipment you need, such as a projector, computers, or instructional software.
       type: text
       options: []
       required: true
     - id: 11
       name: comments
       label: Comments
-      hint: null
+      hint: Add any other details that will help the library prepare.
       type: note
       options: []
       required: true
-    - id: 12
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: modified_at
-      label: Modified At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: modified_by
-      label: Modified By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: assigned_at
-      label: Assigned At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: modified_at
-      label: Modified At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: status
-      label: Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false

@@ -1,114 +1,55 @@
-# psychiatric_intake_form - Help Guide
+# Psychiatric Intake Form - Help Guide
 ## Purpose
-This form is designed to collect patient information, medical history, and psychiatric history for a comprehensive assessment and treatment planning in a psychiatric setting.
+This form collects the information a psychiatric clinic or private practice needs before a patient's first evaluation: contact details, current symptoms, treatment history, medications, safety concerns, and consent to treatment. It is filled out by the patient (or a guardian, for minors) at the start of an intake appointment. The completed form gives the clinician a structured starting point for the assessment and care plan.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
 
-1. Fill in the patient's personal information in the **Patient Information** page (page 1).
-2. Provide a brief account of the patient's medical history in the **Medical History** page (page 2).
-3. Describe the patient's mental status and any related issues in the **Mental Status** page (page 3).
-4. Document the patient's psychiatric history, including any previous treatments or diagnoses, in the **Psychiatric History** page (page 4).
-5. List any current medications and their side effects in the **Medications** page (page 5).
-6. Note any allergies or medical conditions that may impact treatment in the **Allergies** and **Medical Conditions** pages (pages 6 and 7).
-7. Provide the name, phone number, and relationship of the emergency contact in the **Emergency Contact** page (page 8).
-8. Add any additional medical information in the **Additional Medical Information** page (page 9).
-9. Describe the patient's mental health problems and treatment goals in the **Mental Health Problems** and **Treatment Goals** pages (pages 10 and 11).
-10. Document the patient's family history and any relevant information in the **Family History** page (page 12).
-11. Add any additional mental status information in the **Mental Status Additional Information** page (page 13).
-12. Specify any psychiatric diagnosis, if applicable, in the **Psychiatric Diagnosis** page (page 14).
-13. Document any medication side effects in the **Medication Side Effects** page (page 15).
-14. Record the patient's social history, including any relevant details, in the **Social History** page (page 16).
-15. Add any additional medical history information in the **Medical History Additional Information** page (page 17).
-16. Outline the therapy plan, if applicable, in the **Therapy Plan** page (page 18).
-17. Document any additional family history information in the **Family History Additional Information** page (page 19).
-18. Record the psychiatric assessment and any relevant details in the **Psychiatric Assessment** page (page 20).
-19. Specify the medication treatment plan, if applicable, in the **Medication Treatment Plan** page (page 21).
-20. Schedule any follow-up appointments or check-ins in the **Follow Up** page (page 22).
-21. Establish an emergency plan, if necessary, in the **Emergency Plan** page (page 23).
-22. Evaluate the patient's mental status using the provided checklist in the **Mental Status Checklist** page (page 24).
-23. Outline the discharge plan, if applicable, in the **Discharge Plan** page (page 25).
+1. Enter the patient's identifying details in **Full Legal Name**, **Date of Birth**, and **Gender Identity** (pages 1-3).
+2. Provide contact information in **Email Address**, **Phone Number**, and **Current Address** (pages 4-6).
+3. Describe the reason for the visit and current symptoms in the patient's own words (**Reason for Visit**, **Current Symptoms**).
+4. Note any prior therapy, hospitalizations, or known diagnoses in **Previous Psychiatric Care** and **Known Diagnoses**.
+5. List all current medications, their doses, and any side effects in **Current Medications** and **Medication Side Effects**; record any allergies in **Allergies**.
+6. Briefly describe alcohol and substance use, family psychiatric history, and social situation in the matching sections.
+7. Write down what the patient hopes to achieve in **Treatment Goals**.
+8. Answer **Safety Concerns** honestly - this helps the team plan safe care.
+9. Provide an emergency contact name, phone number, and relationship in the last three sections.
+10. Review and confirm **Consent to Evaluation and Treatment** before submitting.
 
 ## Field-by-Field Explanation
 
-### Patient Information (Page 1, **Patient Information**)
-* **Patient Information (patient_info)**: Enter the patient's personal details, including name, date of birth, address, phone number, and email.
-
-### Medical History (Page 2, **Medical History**)
-* **Medical History (medical_history)**: Describe any past medical conditions or treatments the patient has received.
-
-### Mental Status (Page 3, **Mental Status**)
-* **Mental Status (mental_status)**: Report any current mental health issues or concerns the patient is experiencing.
-
-### Psychiatric History (Page 4, **Psychiatric History**)
-* **Psychiatric History (psychiatric_history)**: Document any previous psychiatric treatments or diagnoses.
-
-### Medications (Page 5, **Medications**)
-* **Medications (medications)**: List any prescribed medications the patient is currently taking.
-
-### Allergies (Page 6, **Allergies**)
-* **Allergies (allergies)**: Note any allergies or sensitivities the patient has.
-
-### Medical Conditions (Page 7, **Medical Conditions**)
-* **Medical Conditions (medical_conditions)**: Document any ongoing medical conditions affecting the patient.
-
-### Emergency Contact (Page 8, **Emergency Contact**)
-* **Emergency Contact (emergency_contact)**: Provide the name, phone number, and relationship of the emergency contact.
-
-### Additional Medical Information (Page 9, **Additional Medical Information**)
-* **Additional Medical Information (medical_history_additional_info)**: Add any further medical details relevant to the patient's treatment.
-
-### Mental Health Problems (Page 10, **Mental Health Problems**)
-* **Mental Health Problems (mental_health_problems)**: Describe any mental health issues or concerns the patient is experiencing.
-
-### Treatment Goals (Page 11, **Treatment Goals**)
-* **Treatment Goals (treatment_goals)**: Outline the patient's specific goals for treatment.
-
-### Family History (Page 12, **Family History**)
-* **Family History (family_history)**: Record any relevant family medical history.
-
-### Mental Status Additional Information (Page 13, **Mental Status Additional Information**)
-* **Mental Status Additional Information (mental_status_additional_info)**: Provide any additional details about the patient's mental status.
-
-### Psychiatric Diagnosis (Page 14, **Psychiatric Diagnosis**)
-* **Psychiatric Diagnosis (psychiatric_diagnosis)**: Specfify any psychiatric diagnosis, if applicable.
-
-### Medication Side Effects (Page 15, **Medication Side Effects**)
-* **Medication Side Effects (medication_side_effects)**: Document any side effects of the patient's current medications.
-
-### Social History (Page 16, **Social History**)
-* **Social History (social_history)**: Record any relevant social history or lifestyle details.
-
-### Medical History Additional Information (Page 17, **Medical History Additional Information**)
-* **Medical History Additional Information (medical_history_additional_info)**: Add any further medical details relevant to the patient's treatment.
-
-### Therapy Plan (Page 18, **Therapy Plan**)
-* **Therapy Plan (therapy_plan)**: Outline the proposed treatment plan, if applicable.
-
-### Family History Additional Information (Page 19, **Family History Additional Information**)
-* **Family History Additional Information (family_history_additional_info)**: Document any additional family history details.
-
-### Psychiatric Assessment (Page 20, **Psychiatric Assessment**)
-* **Psychiatric Assessment (psychiatric_assessment)**: Record the psychiatric assessment and any relevant details.
-
-### Medication Treatment Plan (Page 21, **Medication Treatment Plan**)
-* **Medication Treatment Plan (medication_treatment_plan)**: Specify any medication treatment plan, if applicable.
-
-### Follow Up (Page 22, **Follow Up**)
-* **Follow Up (follow_up)**: Schedule any follow-up appointments or check-ins.
-
-### Emergency Plan (Page 23, **Emergency Plan**)
-* **Emergency Plan (emergency_plan)**: Establish an emergency plan, if necessary.
-
-### Mental Status Checklist (Page 24, **Mental Status Checklist**)
-* **Mental Status Checklist (mental_status_checklist)**: Evaluate the patient's mental status using the provided checklist.
-
-### Discharge Plan (Page 25, **Discharge Plan**)
-* **Discharge Plan (discharge_plan)**: Outline the discharge plan, if applicable.
+- **Full Legal Name**: The patient's legal name exactly as it appears on their identification.
+- **Date of Birth**: The patient's date of birth, used to confirm identity and for age-appropriate care decisions.
+- **Gender Identity**: Optional - select the patient's identity or "Prefer not to say".
+- **Email Address**: Used for appointment reminders and follow-up correspondence. Leave blank if none.
+- **Phone Number**: The best number to reach the patient.
+- **Current Address**: Where the patient currently lives.
+- **Reason for Visit**: The main reason the patient is seeking care today, in their own words.
+- **Current Symptoms**: Symptoms or difficulties the patient is experiencing right now.
+- **Previous Psychiatric Care**: Past therapy, counseling, or hospital stays.
+- **Known Diagnoses**: Diagnoses the patient has already received, if any.
+- **Current Medications**: Names, doses, and duration for each medication.
+- **Medication Side Effects**: Any side effects from current or past medications.
+- **Allergies**: Medication or substance allergies and sensitivities.
+- **Alcohol and Substance Use**: Current use of alcohol, nicotine, or other substances.
+- **Family Psychiatric History**: Immediate family members with psychiatric conditions, if known.
+- **Social History**: Work, school, living situation, relationships, and support network.
+- **Treatment Goals**: What the patient hopes to gain from treatment.
+- **Safety Concerns**: Current thoughts of harming self or others, or a recent crisis. This is used to plan safe care, not to judge.
+- **Emergency Contact Name / Phone / Relationship**: Someone the clinic can reach in an emergency.
+- **Consent to Evaluation and Treatment**: Confirms the patient understands and agrees to the evaluation and treatment discussion.
+- **Clinical Notes (Staff Use)**: Completed by the clinician, not the patient.
 
 ## Tips
 
-* Be as thorough as possible when filling out each section.
-* Review and update the form regularly to ensure accuracy and completion.
-* Consult with the patient or their emergency contact if you're unsure about any information.
-* Make sure to keep the form up-to-date and stored securely to maintain patient confidentiality.
+- Answer each section as completely and honestly as you can - the more the clinician knows, the more helpful the first session will be.
+- If a question does not apply, write "N/A" rather than leaving it unclear.
+- If you are unsure about any detail, it is fine to leave it blank and discuss it with the clinician in person.
+- For minors, a parent or legal guardian should complete the form and consent.
+
+## Before Publishing
+
+- **Privacy of health data**: This form collects protected health information. Before going live, confirm your storage, retention, and sharing practices with your compliance team and meet the privacy regulations that apply to your location (such as HIPAA in the US or GDPR in the EU). Do not route this form's responses to tools or mailboxes that are not secure.
+- **Not a diagnosis or substitute for care**: Completing this form is not a diagnosis and does not replace a professional evaluation. The **Safety Concerns** section is a screening prompt only - make sure your practice has a documented process for responding to urgent responses (for example, a same-day callback or local crisis resources) before you publish.
+- **Guardian consent**: If you accept submissions for minors, confirm that your intake process captures parental or legal-guardian consent and complies with your local age-of-consent requirements.
+- **Customize the field set**: Review the fields against your actual intake workflow. Add or remove questions to match your practice's policies, and keep the form's language consistent with your clinic's branding and clinical forms.

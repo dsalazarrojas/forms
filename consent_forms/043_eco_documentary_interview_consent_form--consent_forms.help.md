@@ -1,49 +1,27 @@
 # Eco Documentary Interview Consent Form - Help Guide
 ## Purpose
-The Eco Documentary Interview Consent Form is a collection of fields designed to gather information and obtain consent from individuals participating in an eco-documentary project. The form includes demographic and contact information, project details, and consent sections to ensure a smooth and compliant project execution.
+This form records the informed consent of a person being interviewed for an eco-documentary, allowing the production team to film the interview and use the footage as described. It is filled out by the participant, or by a parent or guardian on behalf of a participant under 18, before filming begins. The form collects the participant's contact details, the interview date and location, the age group for the correct consent process, and an explicit acknowledgment of how the footage may be used.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the demographic information, including project name, location, and date.
-2. Provide your contact information, including email and phone number.
-3. Select your age group for the consent section.
-4. Choose the applicable project terms and conditions.
-5. Sign the contact consent section.
-6. Review and sign the project terms and conditions.
-7. Complete the additional contact and consent sections if applicable.
+1. Enter your full name and the date of the scheduled interview.
+2. Provide an email or phone number if the production team should be able to reach you.
+3. Choose your age group. If you are under 18, a parent or guardian must complete this form with you.
+4. Confirm who is giving consent, then select every way the production team may use the footage.
+5. Type your full name as your acknowledgment and enter today's date to confirm you agree.
 
 ## Field-by-Field Explanation
+* **Participant Full Name** (text, required): The name of the person being interviewed.
+* **Email** (email, optional): A way for the production team to reach you.
+* **Phone Number** (text, optional): A way for the production team to reach you.
+* **Documentary Project Name** (text, optional): The title of the documentary, if you know it.
+* **Interview Date** (date, required): When the interview is scheduled.
+* **Interview Location** (text, optional): Where the interview will be filmed.
+* **Expected Interview Length** (number, optional): The expected duration in minutes.
+* **Age Group** (select, required): Under 18, 18 to 24, 25 to 54, or 55 or older.
+* **Parent or Guardian Consent** (select, required): Whether you are consenting for yourself or on behalf of a minor.
+* **How the Footage May Be Used** (select, required): Broadcast, online streaming, social media, promotional materials, or educational and archival use.
+* **Participant Name Acknowledgment** (text, required): Your typed full name confirming your consent.
+* **Date Signed** (date, required): Today's date, when consent is given.
 
-* **Project Name** (`project_name`, text, optional): Enter the name of the project you are participating in.
-* **Project Location** (`project_location`, text, optional): Enter the location of the project, if applicable.
-* **Contact Info** (`contact_info`, text, optional): Enter your contact information, including address if desired.
-* **Interview Details** (`interview_details`, text, optional): Enter any additional interview details or notes.
-* **Interview Location** (`interview_location`, text, optional): Enter the location of the interview, if applicable.
-* **Interview Date** (`interview_date`, date, optional): Enter the date of the interview.
-* **Interview Time** (`interview_time`, time, optional): Enter the time of the interview.
-* **Interview Duration** (`interview_duration`, number, optional): Enter the duration of the interview.
-* **Contact Consent** (`contact_consent`, select_one, optional): Select your age group for contact purposes.
-* **Project Terms** (`project_terms`, select_multiple, optional): Choose the applicable project terms and conditions.
-* **Contact Email** (`contact_email`, email, optional): Enter your email address.
-* **Contact Phone** (`contact_phone`, text, optional): Enter your phone number.
-* **Project Terms 2** (`project_terms_2`, select_multiple, optional): Choose the applicable project terms and conditions.
-* **Model Release** (`model_release`, select_multiple, optional): Choose the applicable model release forms.
-* **Consent 2** (`consent_2`, select_multiple, optional): Select your age group for consent purposes.
-* **Contact Consent 2** (`contact_consent_2`, select_one, optional): Select your age group for contact purposes.
-* **Contact Terms** (`contact_terms`, select_multiple, optional): Choose the applicable contact terms and conditions.
-* **Contact Email 2** (`contact_email_2`, email, optional): Enter your email address for contact purposes.
-* **Contact Phone 2** (`contact_phone_2`, text, optional): Enter your phone number for contact purposes.
-* **Consent** (`consent`, select_one, optional): Select your age group for consent purposes.
-* **Contact Terms 2** (`contact_terms_2`, select_multiple, optional): Choose the applicable contact terms and conditions.
-* **Project Terms 3** (`project_terms_3`, select_multiple, optional): Choose the applicable project terms and conditions.
-* **Consent 2** (`consent_2`, select_multiple, optional): Select your age group for consent purposes.
-* **Contact Terms 3** (`contact_terms_3`, select_multiple, optional): Choose the applicable contact terms and conditions.
-
-## Tips
-
-* Ensure all required fields are completed accurately and honestly.
-* Double-check your selections for consistency and accuracy.
-* Review the project terms and conditions carefully before signing.
-* If you have any questions or concerns, contact the project team.
-* This form is for your protection and ensures a smooth project execution.
+## Before publishing
+This is a template, not legal advice, so have a production lawyer or your compliance team review it against the privacy and consent laws that apply where the documentary is made and distributed before publishing. Make the consent specific: state exactly how and where the footage will be used, and let participants know they may withdraw consent at any time. If participants under 18 will be interviewed, confirm that a parent or guardian can consent in your jurisdiction and that the guardian's details are captured. Be clear that agreeing to this form does not guarantee a fee or credit, and keep a signed copy of each consent with your production records.

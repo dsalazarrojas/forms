@@ -1,186 +1,152 @@
 inputSchema:
   type: object
   properties:
-    title: ประก  Retail Return Policy Audit Form
+    title: Retail Return Policy Audit Form
     pages:
     - id: 1
-      name: retail_return_policy_audit_form
-      label: retail return policy audit form
-      hint: null
-      type: text
+      name: form_header
+      label: Retail Return Policy Audit
+      hint: Record a store's return policy and review schedule to check it against company standards.
+      type: note
       options: []
       required: false
     - id: 2
-      name: retail_return_policy_audit_form_page_2
-      label: store information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: store_name
-      label: store name
-      hint: null
+      label: Store Name
+      hint: The name of the store being audited.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: store_address
-      label: store address
-      hint: null
+      label: Store Address
+      hint: The street address of the store being audited.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: store_phone
+      label: Store Phone
+      hint: Optional. The store's main phone number.
       type: text
       options: []
       required: false
     - id: 5
-      name: store_phone
-      label: store phone
-      hint: null
-      type: text
+      name: store_email
+      label: Store Email
+      hint: Optional. The store's public email address.
+      type: email
       options: []
       required: false
     - id: 6
-      name: store_email
-      label: store email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
       name: store_manager_name
-      label: store manager name
-      hint: null
+      label: Store Manager Name
+      hint: The name of the store manager responsible for the policy.
       type: text
+      options: []
+      required: true
+    - id: 7
+      name: store_manager_email
+      label: Store Manager Email
+      hint: Optional. Email address of the store manager.
+      type: email
       options: []
       required: false
     - id: 8
-      name: store_manager_email
-      label: store manager email
-      hint: null
-      type: email
+      name: store_manager_phone
+      label: Store Manager Phone
+      hint: Optional. Phone number of the store manager.
+      type: text
       options: []
       required: false
     - id: 9
-      name: store_manager_phone
-      label: store manager phone
-      hint: null
+      name: store_hours
+      label: Store Hours
+      hint: Optional. Operating hours, for example 9:00 AM - 6:00 PM.
       type: text
       options: []
       required: false
     - id: 10
-      name: store_hours
-      label: store hours
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
       name: store_return_policy
-      label: store return policy
-      hint: null
+      label: Is a Written Return Policy in Place?
+      hint: Answer yes if the store has a documented return policy.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 12
+      required: true
+    - id: 11
       name: store_return_policy_description
-      label: store return policy description
-      hint: null
+      label: Return Policy Summary
+      hint: Summarize what the return policy covers, such as the return window, receipt requirements, and exclusions.
       type: text
       options: []
-      required: false
-    - id: 13
+      required: true
+    - id: 12
       name: store_return_policy_effective_date
-      label: store return policy effective date
-      hint: null
+      label: Policy Effective Date
+      hint: Optional. The date the current return policy took effect.
       type: date
       options: []
       required: false
-    - id: 14
+    - id: 13
       name: store_return_policy_last_reviewed
-      label: store return policy last reviewed
-      hint: null
+      label: Last Review Date
+      hint: The date the return policy was last reviewed.
+      type: date
+      options: []
+      required: true
+    - id: 14
+      name: store_return_policy_next_review
+      label: Next Review Date
+      hint: Optional. The date the return policy is next scheduled for review.
       type: date
       options: []
       required: false
     - id: 15
-      name: store_return_policy_next_review
-      label: store return policy next review
-      hint: null
-      type: date
-      options: []
+      name: store_return_policy_frequency
+      label: Review Frequency
+      hint: Optional. How often the return policy is reviewed.
+      type: select_one
+      options:
+      - Annually
+      - Semi-Annually
+      - Quarterly
+      - Monthly
+      - Other
       required: false
     - id: 16
-      name: store_return_policy_frequency
-      label: store return policy frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: store_return_policy_frequency_details
+      label: Frequency Notes
+      hint: Optional. Any details about the review schedule or how it is tracked.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: store_return_policy_frequency_details
-      label: store return policy frequency details
-      hint: null
+      name: store_return_policy_frequency_reviewed_by
+      label: Reviewed By
+      hint: Optional. The name of the person who last reviewed the return policy.
       type: text
       options: []
       required: false
     - id: 18
-      name: store_return_policy_frequency_last
-      label: store return policy frequency last
-      hint: null
-      type: date
+      name: store_return_policy_frequency_reviewed_by_email
+      label: Reviewer Email
+      hint: Optional. Email address of the person who last reviewed the policy.
+      type: email
       options: []
       required: false
     - id: 19
-      name: store_return_policy_frequency_next
-      label: store prophets return policy frequency next
-      hint: null
-      type: date
+      name: store_return_policy_frequency_reviewed_by_phone
+      label: Reviewer Phone
+      hint: Optional. Phone number of the person who last reviewed the policy.
+      type: text
       options: []
       required: false
     - id: 20
-      name: store_return_policy_frequency_reviewed
-      label: store return policy frequency reviewed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: store_return_policy_frequency_reviewed_by
-      label: store return policy frequency reviewed by
-      hint: null
+      name: audit_comments
+      label: Audit Notes
+      hint: Optional. Any gaps found against company standards or other observations from the audit.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: store_return_policy_frequency_reviewed_date
-      label: store return policy frequency reviewed date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: store_return_policy_frequency_reviewed_by_email
-      label: store return policy frequency reviewed by email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: store_return_policy_frequency_reviewed_by_phone
-      label: store return policy frequency reviewed by phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: store_return_policy_frequency_reviewed_by_email
-      label: store return policy frequency reviewed by email
-      hint: null
-      type: email
       options: []
       required: false

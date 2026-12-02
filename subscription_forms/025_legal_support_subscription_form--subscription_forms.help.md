@@ -1,35 +1,62 @@
-# legal_support_subscription_form - Help Guide
+# Legal Support Subscription Form - Help Guide
+
 ## Purpose
-The legal_support_subscription_form is used to collect user information for legal support purposes. It is part of the onboarding process for new users and is meant to be filled out by the user prior to the activation of their account.
+
+This form is used to sign up for a legal support subscription, such as a prepaid legal helpdesk or legal plan. Subscribers provide their contact and billing information, choose a support plan, and select a payment method. The information is used to set up the account, issue invoices, and route support requests to the appropriate team.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields marked with an asterisk (*).
-2. Enter your User Information in the "User Information" field.
-3. Enter your Contact Details in the "Contact Details" field.
-4. Enter your Subscription Details in the "Subscription Details" field.
-5. Enter your Billing Information in the "Billing Information" field.
-6. Enter your Payment Information in the "Payment Information" field.
-7. Review and accept the agreement in the "Agreement" field.
-8. Add any additional notes in the "Notes" field.
-9. Confirm your information by selecting "True" in the "Confirm" field.
-10. Enter any additional notes in the "Additional Notes" field.
+Enter your name, email, and phone number, then choose the subscription plan that fits you or your business. Provide your billing address and preferred payment method, and confirm you agree to the terms of service. Add any notes about the support you need, then submit the form to begin the subscription setup.
 
 ## Field-by-Field Explanation
-* **Phone Number** (`phone_number`, `text`, required): Enter your phone number to ensure we can contact you regarding your subscription.
-* **Email** (`email`, `email`, optional): Enter your email address to ensure we can contact you regarding your subscription (this field is not required but is recommended).
-* **User Information** (`user_info`, `text`, optional): Enter any relevant user information such as name, username, or other details.
-* **Contact Details** (`contact_details`, `text`, optional): Enter any contact details such as address or other contact information.
-* **Subscription Details** (`subscription_details`, `text`, optional): Enter details about your subscription such as subscription type or other relevant information.
-* **Billing Information** (`billing_info`, `text`, optional): Enter your billing information such as billing address or other relevant details.
-* **Payment Information** (`payment_info`, `text`, optional): Enter your payment information such as payment method or other relevant details.
-* **Agreement** (`agreement`, `text`, optional): Review and accept the agreement terms regarding your subscription.
-* **Notes** (`notes`, `note`, optional): Add any additional notes or comments about your subscription.
-* **Confirm** (`confirm`, `select_one`, optional): Confirm your information by selecting "True".
-* **Additional Notes** (`additional_notes`, `note`, optional): Add any additional notes or comments about your subscription.
+
+* **Full Name** (1):
+  * Type: text
+  * Required: true
+  * Purpose: Enter your full name as it appears on the subscription.
+* **Email Address** (2):
+  * Type: email
+  * Required: true
+  * Purpose: Enter the email for subscription confirmations and support requests.
+* **Phone Number** (3):
+  * Type: text
+  * Required: false
+  * Purpose: Optionally enter a phone number in case we need to reach you about your subscription.
+* **Company or Business Name** (4):
+  * Type: text
+  * Required: false
+  * Purpose: Enter the business name if this subscription is for your company.
+* **Subscription Plan** (5):
+  * Type: select_one
+  * Required: true
+  * Purpose: Choose the support plan you want to subscribe to.
+* **What Support Do You Need?** (6):
+  * Type: text
+  * Required: false
+  * Purpose: Briefly describe the kind of legal support you are looking for so we can route it correctly.
+* **Billing Address** (7):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the address where invoices and billing statements should be sent.
+* **Payment Method** (8):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select how you plan to pay for the subscription.
+* **I Agree to the Terms of Service** (9):
+  * Type: select_one
+  * Required: true
+  * Purpose: Confirm you have read and agree to the terms of service before subscribing.
+* **Additional Notes** (10):
+  * Type: text
+  * Required: false
+  * Purpose: Enter anything else we should know about your subscription.
 
 ## Tips
-* Please ensure that you have entered accurate and up-to-date information.
-* Please review all fields carefully before submitting the form.
-* If you have any questions or concerns, please contact our support team.
+
+* Review the plan descriptions before choosing so you pick the level of support that matches your needs.
+* Make sure the billing address matches the one on file with your payment provider to avoid checkout delays.
+* Keep the confirmation email you receive; it contains your account and billing details.
+
+## Before publishing
+
+Subscribing through this form does not create an attorney-client relationship, so make sure your site copy does not describe the plan as legal representation or promise specific legal outcomes. State clearly in the plan descriptions what the support includes and excludes, and do not claim the plan constitutes licensed legal advice. Handle payment and billing details in line with your payment processor's and jurisdiction's data rules, and do not ask subscribers to enter full card numbers into this form. Have the terms of service and plan descriptions reviewed by counsel before going live.

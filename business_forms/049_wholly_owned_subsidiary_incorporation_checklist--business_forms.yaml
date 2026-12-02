@@ -12,156 +12,140 @@
 inputSchema:
   type: object
   properties:
-    title: wholly_owned_subsidiary_incorporation_checklist
+    title: Wholly Owned Subsidiary Incorporation Checklist
     pages:
     - id: 1
-      name: subsidiary_incorporation_checklist
-      label: subsidiary_incorporation_checklist
-      hint: null
+      name: parent_company
+      label: Parent Company Name
+      hint: Legal name of the parent company that will own 100 percent of the subsidiary.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: entity_type
-      label: entity_type
-      hint: null
-      type: select_one
-      options:
-      - Entity Type 1
-      - Entity Type 2
-      - Entity Type 3
-      required: false
+      name: subsidiary_name
+      label: Proposed Subsidiary Name
+      hint: Exact name the subsidiary will register under, including suffixes such as Inc or Ltd.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: entity_name
-      label: entity_name
-      hint: null
+      name: jurisdiction
+      label: Jurisdiction Of Incorporation
+      hint: Country plus state or province where the subsidiary will be registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: city
-      label: city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: country
-      label: country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: postal_code
-      label: postal_code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: tax_id
-      label: tax_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: tax_type
-      label: tax_type
-      hint: null
+      name: entity_type
+      label: Subsidiary Entity Type
+      hint: Legal structure being registered in the chosen jurisdiction.
       type: select_one
       options:
-      - Tax Type 1
-      - Tax Type 2
-      required: false
-    - id: 10
-      name: tax_resident_status
-      label: tax_resident_status
-      hint: null
-      type: select_multiple
-      options:
-      - Resident 1
-      - Resident 2
-      - NonResident
-      required: false
-    - id: 11
-      name: date_of_incorporation
-      label: date_of_incorporation
-      hint: null
+      - Limited liability company
+      - Corporation
+      - Private limited company
+      - Public limited company
+      - Branch office
+      - Other
+      required: true
+    - id: 5
+      name: registered_address
+      label: Registered Office Address
+      hint: Street address that will appear on the incorporation filing.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: target_filing_date
+      label: Target Filing Date
+      hint: Planned date for submitting the incorporation paperwork.
       type: date
       options: []
       required: false
-    - id: 12
-      name: incorporation_status
-      label: incorporation_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Suspended
-      - Cancelled
-      required: false
-    - id: 13
-      name: legal_entity_type
-      label: legal_entity_type
-      hint: null
+    - id: 7
+      name: formation_documents_status
+      label: Formation Documents
+      hint: Articles or certificate of incorporation drafted and ready for filing.
       type: select_one
       options:
-      - Type 1
-      - Type 2
+      - Not started
+      - In progress
+      - Completed
+      - Not applicable
+      required: false
+    - id: 8
+      name: governance_setup_status
+      label: Governance Setup
+      hint: Bylaws or operating agreement approved and initial directors or members appointed.
+      type: select_one
+      options:
+      - Not started
+      - In progress
+      - Completed
+      - Not applicable
+      required: false
+    - id: 9
+      name: ownership_documentation_status
+      label: Ownership Documentation
+      hint: Parent company resolution and records showing 100 percent ownership prepared.
+      type: select_one
+      options:
+      - Not started
+      - In progress
+      - Completed
+      - Not applicable
+      required: false
+    - id: 10
+      name: tax_registration_status
+      label: Tax Registration
+      hint: Employer identification number or local tax registration obtained.
+      type: select_one
+      options:
+      - Not started
+      - In progress
+      - Completed
+      - Not applicable
+      required: false
+    - id: 11
+      name: banking_status
+      label: Banking Setup
+      hint: Corporate bank account opened in the subsidiary's own name.
+      type: select_one
+      options:
+      - Not started
+      - In progress
+      - Completed
+      - Not applicable
+      required: false
+    - id: 12
+      name: licenses_status
+      label: Licenses And Permits
+      hint: Industry licenses and local permits identified and filed where required.
+      type: select_one
+      options:
+      - Not started
+      - In progress
+      - Completed
+      - Not applicable
+      required: false
+    - id: 13
+      name: responsible_contact
+      label: Responsible Contact
+      hint: Person coordinating the incorporation who can answer questions about this checklist.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: entity_number
-      label: entity_number
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Email address for follow-up about outstanding checklist items.
+      type: email
       options: []
       required: false
     - id: 15
-      name: entity_number_suffix
-      label: entity_number_suffix
-      hint: null
-      type: text
+      name: notes
+      label: Notes
+      hint: Open questions, filing reference numbers, or dependencies worth flagging.
+      type: note
       options: []
-      required: false
-    - id: 16
-      name: legal_entity_number
-      label: legal_entity_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: incorporation_number
-      label: incorporation_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: subsidiary_incorporation_type
-      label: subsidiary_incorporation_type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      required: false
-    - id: 19
-      name: subsidiary_incorporation_status
-      label: subsidiary_incorporation_status
-      hint: null
-      type: select_multiple
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
       required: false

@@ -1,34 +1,29 @@
-# trainer_readiness_assessment - Help Guide
+# Trainer Readiness Assessment
+
 ## Purpose
-The trainer_readiness_assessment form is designed to evaluate the qualifications and readiness of trainers to conduct training sessions.
 
-## How To Complete This Form
-1. Ensure you have read and understood the instructions provided above.
-2. Fill out the form carefully and accurately, ensuring you provide all required fields.
-3. For non-required fields, use your best judgment to provide the most relevant information.
+This form is completed by a trainer, or by someone considering becoming a trainer, to show whether they are ready to deliver training sessions. The trainer provides their contact details, years of experience, topics they're qualified to teach, and a confidence self-rating. The training manager uses the replies to assign the trainer to sessions and to spot who may need further development before taking a group.
 
-## Field-by-Field Explanation
+## Field guide
 
-* **Trainer Name** (`trainer_name`, text, required): Enter your full name.
-* **Trainer Phone Number** (`trainer_phone_number`, text, required): Enter your phone number.
-* **Email** (`email`, email, required): Enter your email address.
-* **Departmental Email** (`departmental_email`, email, optional): If applicable, enter your departmental email address.
-* **Manager Name** (`manager_name`, text, optional): Enter your manager's name.
-* **Manager Email** (`manager_email`, email, optional): Enter your manager's email address.
-* **Training Venue** (`training_venue`, text, optional): Provide the name of the training venue.
-* **Date of Last Training** (`date_of_last_training`, date, optional): Enter the date of your last training session.
-* **Assessment Type** (`assessment_type`, select_one, required): Indicate whether you have received training in the past (`No`) or not (`Yes`).
-* **Training Experience Years** (`training_experience_years`, number, required): Enter the number of years you have experience in training.
-* **Training Experience Months** (`training_experience_months`, number, optional): Enter the number of months you have experience in training.
-* **Previous Training Hours** (`previous_training_hours`, number, optional): Enter the number of hours you have completed training in the past.
-* **Trainer Skills Self-Assessment** (`trainer_skills_self_assessment`, note, optional): Briefly describe your trainer skills and qualifications.
-* **Training Delivery Experience Self-Assessment** (`training_delivery_experience_self_assessment`, note, optional): Briefly describe your training delivery experience and qualifications.
-* **Trainer Feedback 1** (`feedback_1`, select_one, optional): Rate your trainer feedback as Excellent, Good, Fair, or Poor.
-* **Trainer Feedback 2** (`feedback_2`, select_multiple, optional): Select one or more feedback options for your trainer feedback.
-* **Trainer Qualifications** (`trainer_qualifications`, select_one, optional): Indicate whether you have received qualifications in training (`Yes`) or not (`No`).
-* **Training Topics** (`training_topics`, select_multiple, optional): Indicate whether you have received training on various topics (`Yes`) or not (`No`).
-* **Feedback 3** (`feedback_3`, select_one, optional): Indicate whether you have received feedback on your feedback (`Yes`) or not (`No`).
-* **Trainer Comments** (`trainer_comments`, text, optional): Provide any additional comments about your trainer experience.
-* **Department** (`department`, select_one, optional): Indicate whether you belong to a department (`Yes`) or not (`No`).
-* **Training Program** (`training_program`, text, optional): Provide the name of the training program you have completed.
-* **Training Location** (`training_location`, select_one, optional): Indicate whether you have received training in a specific location (`Yes`) or not (`No`).
+- **Trainer Name** — Your full name.
+- **Email** — Your work email, where your readiness summary is sent.
+- **Phone Number** — A number where the training team can reach you.
+- **Department** — The department you train staff for.
+- **Manager Name** — Your manager's name, if they should be notified of the result.
+- **Years of Training Experience** — How long you have been leading training sessions.
+- **Training Programs Completed** — Programs you have finished, such as courses for becoming a trainer.
+- **Date of Last Training Session** — The date you most recently delivered a session.
+- **Topics You're Qualified to Train** — The subjects you are certified or approved to teach.
+- **Delivery Confidence** — Rate your confidence leading a session from 1 to 5.
+- **Experience Level** — Choose Beginner, Intermediate, or Advanced.
+- **Skills Self-Assessment** — A short summary of your strongest skills, such as facilitation or classroom management.
+- **Priorities for Development** — Skills you want to improve.
+- **Availability to Train** — Whether you can take on sessions now.
+- **Additional Comments** — Anything else about your readiness or scheduling.
+
+## Before publishing
+
+- This is a self-assessment, not a certification. If the form is used to decide who may train, state that a skills review or observation still follows so the form alone is not the only gate.
+- Keep the individual assessments and manager reviews private; don't publish a ranking of trainers or their scores on a public list.
+- If your organization keeps these records for HR oversight, note how they are stored and who can see them.

@@ -1,12 +1,12 @@
 inputSchema:
   type: object
   properties:
-    title: Cleaning Service Online BookingScheduling
+    title: Cleaning Service Online Booking Scheduling
     pages:
     - id: 1
       name: section_header_personal
-      label: -- Personal Information --
-      hint: null
+      label: Personal Information
+      hint: Your contact details so we can confirm your booking and reach you about your appointment.
       type: note
       options: []
       required: false
@@ -40,8 +40,8 @@ inputSchema:
       required: true
     - id: 6
       name: section_header_location
-      label: -- Service Location --
-      hint: null
+      label: Service Location
+      hint: Tell us about the property that needs cleaning.
       type: note
       options: []
       required: false
@@ -110,8 +110,8 @@ inputSchema:
       required: true
     - id: 12
       name: section_header_cleaning
-      label: -- Cleaning Service Details --
-      hint: null
+      label: Cleaning Service Details
+      hint: Choose the type of cleaning you need and how often.
       type: note
       options: []
       required: false
@@ -165,8 +165,8 @@ inputSchema:
       required: false
     - id: 16
       name: section_header_schedule
-      label: -- Schedule Your Cleaning --
-      hint: null
+      label: Schedule Your Cleaning
+      hint: Pick your preferred date and time for the cleaning.
       type: note
       options: []
       required: false
@@ -200,8 +200,8 @@ inputSchema:
       required: true
     - id: 20
       name: section_header_home_details
-      label: -- Home Details --
-      hint: null
+      label: Home Details
+      hint: Help us prepare by telling us about pets, allergies, and product preferences.
       type: note
       options: []
       required: false
@@ -246,8 +246,8 @@ inputSchema:
       required: true
     - id: 25
       name: section_header_access
-      label: -- Property Access --
-      hint: null
+      label: Property Access
+      hint: Let us know how we can get in and where to park.
       type: note
       options: []
       required: false
@@ -291,8 +291,8 @@ inputSchema:
       required: false
     - id: 30
       name: section_header_payment
-      label: -- Payment Information --
-      hint: null
+      label: Payment Information
+      hint: Tell us how you would like to pay for the service.
       type: note
       options: []
       required: false
@@ -318,8 +318,8 @@ inputSchema:
       required: false
     - id: 33
       name: section_header_additional
-      label: -- Additional Information --
-      hint: null
+      label: Additional Information
+      hint: Add anything else we should know before your cleaning.
       type: note
       options: []
       required: false
@@ -361,8 +361,8 @@ inputSchema:
       required: true
     - id: 38
       name: booking_date
-      label: Booking Date
-      hint: Date of this booking
+      label: Date of Booking Request
+      hint: Enter today's date to record when you submitted this booking request.
       type: date
       options: []
       required: true

@@ -1,81 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: housing_cart_reservation_form
+    title: Housing Cart Reservation Form
     pages:
     - id: 1
-      name: guest_name
-      label: Guest Name
-      hint: Enter the guest's name
-      type: text
+      name: intro_note
+      label: Housing Cart Reservation
+      hint: Reserve a cart for moving between housing facilities. Reservations are confirmed subject to cart and facility availability.
+      type: note
       options: []
       required: false
     - id: 2
+      name: guest_name
+      label: Full Name
+      hint: Enter your full name as it appears on your housing assignment.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: guest_email
-      label: Guest Email
-      hint: Enter the guest's email
+      label: Email Address
+      hint: Enter the email where your reservation confirmation will be sent.
       type: email
       options: []
-      required: false
-    - id: 3
-      name: reservation_start_date
-      label: Start Date
-      hint: Select the start date of the reservation
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: end_date
-      label: End Date
-      hint: Select the end date of the reservation
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: reservation_start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: reservation_duration
-      label: Duration
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter a number where staff can reach you on the day of the reservation.
       type: text
       options: []
       required: false
+    - id: 5
+      name: housing_assignment
+      label: Housing Assignment or Building
+      hint: Enter your residence hall, building, or unit identifier so staff can coordinate pickup.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: reservation_start_date
+      label: Reservation Date
+      hint: Select the date you need the cart.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: reservation_start_time
+      label: Start Time
+      hint: Choose when you would like to pick up the cart.
+      type: time
+      options: []
+      required: true
     - id: 8
-      name: facility_id
-      label: Facility
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: end_time
+      label: Return Time
+      hint: Choose when you expect to return the cart. Standard loan periods and late fees apply as posted by housing.
+      type: time
+      options: []
       required: true
     - id: 9
-      name: equipment_id
-      label: Equipment
-      hint: null
-      type: select_multiple
+      name: cart_type
+      label: Cart Type Needed
+      hint: Select the type of cart you need. Availability will be confirmed after you submit.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Standard Moving Cart
+      - Large Flatbed Cart
+      - Bin Cart with Lid
+      - No Preference — Assign Any Available
       required: true
     - id: 10
+      name: facility_id
+      label: Pickup Location
+      hint: Choose where you will pick up and return the cart.
+      type: select_one
+      options:
+      - Housing Office — Main Desk
+      - North Quad Service Center
+      - South Quad Service Center
+      - East Housing Depot
+      required: true
+    - id: 11
+      name: equipment_id
+      label: Additional Equipment Needed
+      hint: Select any extra equipment to reserve with the cart. Choose all that apply, or leave blank if none.
+      type: select_multiple
+      options:
+      - Moving Blankets
+      - Hand Truck or Dolly
+      - Bungee Cords or Straps
+      - Packing Supplies
+      - No Additional Equipment
+      required: false
+    - id: 12
       name: message
-      label: Message
-      hint: null
+      label: Additional Notes
+      hint: Share anything staff should know, such as elevator access needs or large-item details.
       type: text
       options: []
       required: false

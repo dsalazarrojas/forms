@@ -1,35 +1,29 @@
-# mountain_retreat_cabin_booking_form - Help Guide
+# Mountain Retreat Cabin Booking Form — Help Guide
+
 ## Purpose
-The mountain retreat cabin booking form is used to gather information for booking a cabin at a mountain retreat. Fill out this form to start the booking process.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form collects booking requests for cabins at a mountain retreat property. It is used by guests planning a getaway who need to choose a cabin type, dates, and group size. The retreat uses the request to check availability, confirm the booking, and share arrival directions and terms.
 
-1. Provide a brief description of your reservation in the **Reservation** field.
-2. Choose the type of cabin you would like to book in the **Cabin Type** field.
-3. Enter your start date of stay in the **Start Date** field.
-4. Enter your end date of stay in the **End Date** field.
-5. Provide the necessary guest details in the **Guest Details** field.
-6. Enter your **First Name**.
-7. Enter your **Last Name**.
-8. Enter your **Email** address.
-9. Enter your **Phone** number.
-10. Enter the date you plan to check in in the **Checkin Date** field.
-11. Enter the date you plan to check out in the **Checkout Date** field.
-12. Read and agree to the **Terms Agreement**.
-13. Provide a brief description of your agreement in the **Terms Agreement Text** field.
+## How to Complete This Form
+
+1. Enter your full name, email address, and phone number so the retreat can confirm your reservation and coordinate arrival.
+2. Choose your cabin type, check-in and check-out dates, number of guests, and number of pets if applicable.
+3. Add any special requests or accessibility needs, note how you heard about the retreat, confirm you have read the rental terms and cancellation policy, and submit.
 
 ## Field-by-Field Explanation
-* **Reservation** (`reservation`, `text`, optional): A brief description of your reservation.
-* **Cabin Type** (`cabin_type`, `select_one`, optional): Choose the type of cabin you would like to book.
-* **Start Date** (`start_date`, `date`, optional): Enter your start date of stay.
-* **End Date** (`end_date`, `date`, optional): Enter your end date of stay.
-* **Guest Details** (`guest_details`, `text`, optional): Provide the necessary guest details.
-* **First Name** (`first_name`, `text`, optional): Enter your first name.
-* **Last Name** (`last_name`, `text`, optional): Enter your last name.
-* **Email** (`email`, `email`, optional): Enter your email address.
-* **Phone** (`phone`, `text`, optional): Enter your phone number.
-* **Checkin Date** (`checkin_date`, `date`, optional): Enter the date you plan to check in.
-* **Checkout Date** (`checkout_date`, `date`, optional): Enter the date you plan to check out.
-* **Terms Agreement** (`terms_agreement`, `text`, optional): Read and agree to the terms of agreement.
-* **Terms Agreement Text** (`terms_agreement_text`, `text`, optional): Provide a brief description of your agreement to the terms of agreement.
+
+* **Full Name** (`guest_name`, text, required): Name for the reservation.
+* **Email Address** (`email`, email, required): Where confirmation and directions will be sent.
+* **Phone Number** (`phone`, text, required): Best number for arrival coordination.
+* **Cabin Type** (`cabin_type`, select_one, required): Rustic, family, luxury lodge, or group/bunk cabin.
+* **Check-In Date** (`check_in_date`, date, required): Planned arrival date.
+* **Check-Out Date** (`check_out_date`, date, required): Planned departure date.
+* **Number of Guests** (`number_of_guests`, number, required): Total guests including children.
+* **Number of Pets** (`number_of_pets`, number, optional): Pets in the party, if the property allows them.
+* **Special Requests or Accessibility Needs** (`special_requests`, text, optional): Firewood, accessibility, crib, or other needs.
+* **How Did You Hear About Us?** (`how_heard`, select_one, optional): Referral source.
+* **I Have Read and Agree to the Rental Terms and Cancellation Policy** (`agree_to_terms`, select_one, required): Acknowledges occupancy, quiet hours, and fire safety terms.
+
+## Before Publishing
+
+Publish your current cabin descriptions, occupancy limits, pet policy, and cancellation and refund terms on the page that hosts this form so guests know what they are agreeing to. Mountain properties often have specific safety notes — include road conditions, winter access, wildfire or weather advisories, and emergency contact information rather than relying on the form alone. Do not collect payment card data in this form; send a secure payment link or invoice after confirming availability. Keep confirmation timelines clear so guests know when a request becomes a held reservation.

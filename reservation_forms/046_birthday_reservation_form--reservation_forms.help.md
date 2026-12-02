@@ -1,6 +1,6 @@
 # Birthday Reservation Form - Help Guide
 ## Purpose
-The Birthday Reservation Form is a tool to help us better understand your birthday celebration needs and preferences. It's a one-time form to book and customize your special day with us.
+The Birthday Reservation Form is used by a venue or restaurant to collect the details of a birthday celebration so it can be booked and prepared. It gathers the contact information of the person booking, the birthday person's name and age, the celebration date and time, guest numbers, and preferences for food, cake, entertainment, and special accommodations. It also captures payment preferences and confirms that the customer understands the cancellation and refund policies.
 
 ## How To Complete This Form
 1.  Click on each field to fill out the required information for your birthday celebration.
@@ -101,3 +101,6 @@ The Birthday Reservation Form is a tool to help us better understand your birthd
 * If you have any questions or concerns, don't hesitate to reach out to us.
 * We appreciate your attention to the provided fields and any additional comments or requests you may have.
 * We'll follow up with you with a confirmation of your reservation once this form is submitted.
+
+## Before publishing
+This form collects customer contact details, party preferences, and payment expectations, and it asks guests to acknowledge your cancellation and refund policies. Before you publish it, confirm that the policies you ask customers to agree to actually exist and match what your team enforces — a checkbox on the form does not replace a written policy or a legally reviewed agreement. The Estimated Total Cost and Deposit Amount fields can be left blank; make clear that the venue confirms the final price and any deposit. Do not collect full card details on the form — record only the preferred payment method and take payment through a secure, PCI-compliant processor. Since birthdays often involve children, follow your local rules for filming, photography consent, and food-allergy handling, and note any dietary requests (such as nut-free) in your kitchen preparation. Tell customers whether the reservation is confirmed automatically or only after your team reviews it, and give them a way to cancel or change the date.

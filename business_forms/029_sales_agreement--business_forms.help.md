@@ -1,42 +1,43 @@
-# sales_agreement - Help Guide
+# Sales Agreement Form - Help Guide
+
 ## Purpose
-The sales agreement form is designed to capture necessary information for sales-related activities. It covers contact details, purchase details, payment terms, and signatures.
+
+This form captures the essential terms of a sale between a seller and a customer. It records what is being sold, the agreed price and payment terms, contact information for both parties, and their acknowledgment of the agreement.
 
 ## How To Complete This Form
-1. Begin by filling in the form's first section, "sales_agreement_page_1," where you can provide any additional information about the sale or agreement.
-2. Enter contact information for both the customer and the business partner, including their contact info, email, phone number, and address.
-3. Specify the purchase details, such as the purchase amount.
-4. Add any sales terms that apply to the agreement.
-5. In the second section, "sales_agreement_page_2," enter any further details as necessary.
-6. Complete the form by signing with both the sales representative and the customer.
+
+1. Describe the product or service, enter the total purchase amount, and outline any key sale terms.
+2. Select the payment terms and add payment details if the schedule needs explanation.
+3. Enter contact details for both the customer and the seller, including the sales representative if applicable.
+4. Both parties type their full names and date the form to acknowledge the agreement.
 
 ## Field-by-Field Explanation
-* **sales_agreement_page_1** (text, optional): This is the first page of the sales agreement form where you can add any additional information about the sale or agreement.
-* **contact_info** (text, optional): Enter the contact information for the customer, including their name, email, phone number, and address.
-* **contact_info_business_partner** (text, optional): Enter the contact information for the business partner.
-* **purchase_details** (text, optional): Specify the details of the purchase, including the amount.
-* **purchase_amount** (number, optional): Enter the purchase amount.
-* **sales_terms** (text, optional): Add any sales terms that apply to the agreement.
-* **payment_terms** (text, optional): Specify any payment terms that should be followed.
-* **sales_agreement_page_2** (text, optional): Enter any further details as necessary on this page of the form.
-* **sales_rep** (text, optional): Enter the name of the sales representative.
-* **customer_name** (text, optional): Enter the customer's name.
-* **customer_email** (email, optional): Enter the customer's email address.
-* **customer_phone** (text, optional): Enter the customer's phone number.
-* **customer_address** (text, optional): Enter the customer's address.
-* **business_partner** (text, optional): Enter the name of the business partner.
-* **business_email** (email, optional): Enter the business partner's email address.
-* **business_phone** (text, optional): Enter the business partner's phone number.
-* **business_address** (text, optional): Enter the business partner's address.
-* **signature_date** (date, optional): Enter the date of the sales representative's signature.
-* **sales_rep_signature** (text, optional): Sign with your name as the sales representative.
-* **customer_signature** (text, optional): Sign with the customer's name.
-* **sales_rep_signature_date** (date, optional): Enter the date of the sales representative's signature.
-* **customer_signature_date** (date, optional): Enter the date of the customer's signature.
-* **payment_terms_1** (text, optional): Enter the first payment term.
-* **payment_terms_2** (text, optional): Enter the second payment term.
-* **signature_block** (text, optional): This field is likely intended for a signature block, although its description is not provided in the form data.
+
+* **Agreement Overview**: Read-only header — no input needed.
+* **Product or Service Description** (required): What is being sold, including quantity, model, or scope.
+* **Total Purchase Amount (USD)** (required): Agreed price. Clarify in Sale Terms whether tax, shipping, or fees are included.
+* **Sale Terms and Conditions** (optional): Delivery timeline, warranty, acceptance criteria, or other conditions.
+* **Payment Terms** (required): Net 30, Net 15, Due on Delivery, Installments, or Other.
+* **Payment Details** (optional): Installment schedule, milestone payments, or wire instructions.
+* **Customer Full Name** (required): Buyer or authorizing signatory.
+* **Customer Email** (required): Email for delivering the executed agreement.
+* **Customer Phone / Address** (optional): Billing or delivery contact details.
+* **Seller or Business Name** (required): Company or individual fulfilling the sale.
+* **Seller Email** (required): Seller contact for agreement communications.
+* **Seller Phone / Address** (optional): Business contact details.
+* **Sales Representative Name** (optional): Representative managing the transaction.
+* **Signatures**: Section header for acknowledgment.
+* **Seller Signature / Customer Signature** (required): Each party types their full legal name.
+* **Agreement Date** (required): Date the agreement is acknowledged.
 
 ## Tips
-- Ensure that all required fields are filled out correctly.
-- Double-check the entered information for accuracy before submitting the form.
+
+* Be explicit about whether the purchase amount includes taxes, shipping, and fees — add it to Sale Terms if not obvious.
+* Keep payment details consistent with any invoice or purchase order you issue separately.
+
+## Before publishing
+
+* This form creates a written record of agreed terms but is not a substitute for legal review. Have an attorney review your sale terms, especially for high-value, recurring, or regulated transactions, and ensure the terms comply with applicable consumer-protection and contract law in your jurisdiction.
+* Typed names in the signature fields are an acknowledgment of the terms as presented in this form. They are not a qualified electronic signature unless your organization uses an e-signature platform that provides authentication, intent, and audit trail. State this limitation near the form if signatures will be relied upon externally.
+* Do not collect payment credentials (card numbers, bank accounts) through this form — use a separate PCI-compliant payment method.
+* Store completed agreements securely, control access to customer and seller contact data, and retain records per your document-retention policy.

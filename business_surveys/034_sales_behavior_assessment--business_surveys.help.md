@@ -1,30 +1,25 @@
-# sales_behavior_assessment - Help Guide
+# Sales Behavior Self-Assessment
+
 ## Purpose
-The sales_behavior_assessment form is designed to collect information about sales behavior from employees or salespeople. This form is used to gauge sales performance and identify areas for improvement.
+This self-assessment helps salespeople and their managers reflect on key selling behaviors and skills. It is used during coaching, performance reviews, or onboarding to surface strengths and development areas. Responses provide a conversation starter for targeted training rather than a formal performance rating.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review each field carefully and select the relevant answers based on your sales experience and performance.
-2. Select the correct options for each field, such as "Yes" or "No" for multiple-choice questions.
-3. Enter numeric values for fields that require numerical answers.
-4. Fill out all fields that are relevant to your sales experience and performance.
+## How to Complete This Form
+1. Select the sales team or teams you belong to and confirm whether you hold a sales role.
+2. Rate each skill area on a 1-10 scale and describe your sales process, strategy, and customer interaction style in your own words.
+3. Review your answers for honesty and specificity before submitting; there are no right or wrong answers.
 
 ## Field-by-Field Explanation
-* **sales_team** (1, Select Multiple, Not Required): This field asks you to indicate which sales teams you are a part of. Select all teams that apply.
-* **sales_person** (2, Select One, Not Required): This field asks you to confirm if you are a salesperson. Select "Yes" if you are responsible for sales, "No" otherwise.
-* **communication_skills** (3, Number, Not Required): This field asks you to rate your communication skills on a scale of 1-10.
-* **sales_process** (4, Text, Not Required): This field is for you to describe your sales process and how you handle sales-related tasks.
-* **sales_strategy** (5, Text, Not Required): This field is for you to outline your sales strategy and approach.
-* **customer_interaction** (6, Text, Not Required): This field is for you to describe your customer interaction style.
-* **negotiation_skills** (7, Number, Not Required): This field asks you to rate your negotiation skills on a scale of 1-10.
-* **closing_skills** (8, Number, Not Required): This field asks you to rate your closing skills on a scale of 1-10.
-* **presentation_skills** (9, Number, Not Required): This field asks you to rate your presentation skills on a scale of 1-10.
-* **business_acumen** (10, Number, Not Required): This field asks you to rate your business acumen on a scale of 1-10.
-* **business_acumen_2** (11, Number, Not Required): This field is similar to business_acumen, but has a different scale or context.
+* **Sales Team** (`sales_team`, select_multiple): Team memberships that apply to you.
+* **Are You in a Sales Role?** (`sales_person`, select_one): Whether you currently carry a sales responsibility.
+* **Communication Skills Rating** (`communication_skills`, number): Self-rating from 1 to 10.
+* **Sales Process Description** (`sales_process`, text): How you prospect, qualify, and manage opportunities.
+* **Sales Strategy Description** (`sales_strategy`, text): Your approach to territory, targeting, or deal strategy.
+* **Customer Interaction Style** (`customer_interaction`, text): How you build rapport and handle customer conversations.
+* **Negotiation Skills Rating** (`negotiation_skills`, number): Self-rating from 1 to 10.
+* **Closing Skills Rating** (`closing_skills`, number): Self-rating from 1 to 10.
+* **Presentation Skills Rating** (`presentation_skills`, number): Self-rating from 1 to 10.
+* **Business Acumen Rating** (`business_acumen`, number): Self-rating on general business understanding from 1 to 10.
+* **Strategic Business Acumen Rating** (`business_acumen_2`, number): Self-rating on strategic or industry-specific acumen from 1 to 10.
 
-## Tips
-* Make sure to answer honestly and accurately based on your actual sales experience and performance.
-* Review each field carefully to ensure you're providing the most relevant information.
-* If you're unsure about any field, you can leave it blank or ask your supervisor/manager for guidance.
-* This form is meant to be a personal assessment, so answer based on your individual performance and experiences.
+## Before Publishing
+This is a reflective self-assessment, not a validated sales competency certification or hiring screen. Explain how results will be used (coaching only, not compensation), whether responses are shared with a manager, and how long data is kept. Avoid implying the scores predict quota attainment or legal compliance without additional validation.

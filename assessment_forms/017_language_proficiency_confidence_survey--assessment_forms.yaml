@@ -1,69 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: language_proficiency_confidence_survey
+    title: Language Proficiency Confidence Survey
     pages:
     - id: 1
       name: intro
-      label: Introduction
-      hint: null
-      type: text
+      label: About This Survey
+      hint: Read how your answers will be used before you begin
+      type: note
       options: []
       required: false
     - id: 2
-      name: lang_abilities
-      label: What are your language abilities?
-      hint: null
+      name: language
+      label: Which language are you evaluating?
+      hint: Enter the language you want to reflect on (e.g., English, Spanish, Japanese)
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: lang_skills_report
-      label: How well do you feel about your language skills?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: confidence_levels
-      label: What do you feel confident about your language level?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: lang_skills_assessment
-      label: Which skills do you feel confident in?
-      hint: null
-      type: select_multiple
+      name: overall_level
+      label: Overall confidence in this language
+      hint: How confident do you feel using this language overall?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Not at all confident
+      - Slightly confident
+      - Moderately confident
+      - Confident
+      - Very confident
+      required: true
+    - id: 4
+      name: confidence_speaking
+      label: Confidence speaking
+      hint: How confident do you feel speaking this language?
+      type: select_one
+      options:
+      - Not at all confident
+      - Slightly confident
+      - Moderately confident
+      - Confident
+      - Very confident
+      required: true
+    - id: 5
+      name: confidence_listening
+      label: Confidence listening and understanding
+      hint: How confident do you feel understanding spoken language?
+      type: select_one
+      options:
+      - Not at all confident
+      - Slightly confident
+      - Moderately confident
+      - Confident
+      - Very confident
       required: true
     - id: 6
-      name: lang_skills_improvement
-      label: Which skills do you feel need improvement?
-      hint: null
-      type: select_multiple
+      name: confidence_reading
+      label: Confidence reading
+      hint: How confident do you feel reading in this language?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Not at all confident
+      - Slightly confident
+      - Moderately confident
+      - Confident
+      - Very confident
       required: true
     - id: 7
-      name: lang_skills_difficult
-      label: What skills do you feel are difficult for you?
-      hint: null
-      type: select_multiple
+      name: confidence_writing
+      label: Confidence writing
+      hint: How confident do you feel writing in this language?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Not at all confident
+      - Slightly confident
+      - Moderately confident
+      - Confident
+      - Very confident
+      required: true
     - id: 8
-      name: lang_skills_improvement_areas
-      label: What areas do you feel need improvement?
-      hint: null
+      name: most_confident_skill
+      label: Which skill do you feel most confident in?
+      hint: Choose the area where you feel strongest
+      type: select_one
+      options:
+      - Speaking
+      - Listening
+      - Reading
+      - Writing
+      - Pronunciation
+      - Vocabulary
+      - Grammar
+      required: false
+    - id: 9
+      name: needs_improvement
+      label: Which skills would you most like to improve?
+      hint: Select all skills you want to work on
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Speaking
+      - Listening
+      - Reading
+      - Writing
+      - Pronunciation
+      - Vocabulary
+      - Grammar
+      - Confidence in conversation
+      required: false
+    - id: 10
+      name: difficult_situations
+      label: Which situations feel most difficult?
+      hint: Select all situations that feel hard for you right now
+      type: select_multiple
+      options:
+      - Speaking with native speakers
+      - Understanding fast speech
+      - Writing formally
+      - Presenting or speaking in public
+      - Taking a language test
+      - Using the language at work or school
+      required: false
+    - id: 11
+      name: support_needed
+      label: What kind of support would help you most?
+      hint: Describe resources, practice, or teaching that would help (optional)
+      type: text
+      options: []
       required: false

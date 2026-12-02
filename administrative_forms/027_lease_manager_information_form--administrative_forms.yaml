@@ -1,136 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: lease_manager_information_form
+    title: Lease Manager Information Form
     pages:
     - id: 1
-      name: tenant_information
-      label: tenant information
-      hint: null
+      name: manager_full_name
+      label: Lease Manager Full Name
+      hint: Person responsible for day-to-day lease administration for this property
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: contact information
-      hint: null
+      name: property_name
+      label: Property Name
+      hint: Building or community name as listed in your system
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: lease_term
-      label: lease term
-      hint: null
-      type: number
+      name: property_address
+      label: Property Address
+      hint: Street, city, state, and ZIP of the managed property
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: rental_unit
-      label: rental unit
-      hint: null
-      type: select_one
-      options:
-      - studio
-      - one bedroom
-      - two bedroom
-      required: false
+      name: manager_email
+      label: Manager Email
+      hint: Work email for lease correspondence and notices
+      type: email
+      options: []
+      required: true
     - id: 5
-      name: lease_status
-      label: lease status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: manager_phone
+      label: Manager Phone
+      hint: Best number for lease inquiries during business hours
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: tenant_id
-      label: tenant id
-      hint: null
-      type: number
+      name: alternate_phone
+      label: Alternate Phone
+      hint: Mobile or backup number, if different
+      type: text
       options: []
       required: false
     - id: 7
-      name: address
-      label: address
-      hint: null
+      name: management_company
+      label: Management Company
+      hint: Company the manager represents, if applicable
       type: text
       options: []
       required: false
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: minimalist_lease
-      label: minimalist lease
-      hint: null
+      name: units_managed
+      label: Number of Units Managed
+      hint: Total units under this manager at this property
       type: number
       options: []
       required: false
+    - id: 9
+      name: unit_types
+      label: Unit Types Managed
+      hint: Select all unit types under this manager
+      type: select_multiple
+      options:
+      - Studio
+      - One Bedroom
+      - Two Bedroom
+      - Three Bedroom
+      - Other
+      required: false
     - id: 10
-      name: lease_start_date
-      label: lease start date
-      hint: null
-      type: date
+      name: office_hours
+      label: Office Hours
+      hint: Days and hours when the leasing office is staffed
+      type: text
       options: []
       required: false
     - id: 11
-      name: lease_end_date
-      label: lease end date
-      hint: null
-      type: date
+      name: emergency_contact
+      label: After-Hours Emergency Contact
+      hint: Name and number for urgent maintenance or safety issues outside office hours
+      type: text
       options: []
       required: false
     - id: 12
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: effective_date
+      label: Effective Date
+      hint: Date this manager assignment takes effect
+      type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: property_name
-      label: property name
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Anything else tenants or staff should know about this assignment
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: fax
-      label: fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: cell
-      label: cell
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: lease_start_time
-      label: lease start time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: lease_end_time
-      label: lease end time
-      hint: null
-      type: time
       options: []
       required: false

@@ -1,52 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_calibration_check_in_form
+    title: Equipment Calibration Check-In
     pages:
     - id: 1
       name: equipment_id
-      label: Equipment Id
-      hint: null
+      label: Equipment ID Or Asset Tag
+      hint: The unique asset number printed on the equipment's calibration label.
       type: text
       options: []
       required: true
     - id: 2
-      name: calibration_date
-      label: Calibration Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: technician
-      label: Technician
-      hint: null
+      name: equipment_description
+      label: Equipment Description
+      hint: What the item is, for example Torque Wrench No. 4 or Bench Multimeter B.
       type: text
       options: []
       required: true
+    - id: 3
+      name: equipment_category
+      label: Equipment Category
+      hint: Pick the closest category so the item files into the right calibration
+        schedule.
+      type: select_one
+      options:
+      - Hand tool
+      - Measuring instrument
+      - Laboratory instrument
+      - Pressure or vacuum gauge
+      - Electrical test equipment
+      - Other
+      required: true
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
+      name: calibration_date
+      label: Calibration Date
+      hint: The date the calibration was performed, from the certificate or work order.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: next_calibration_due_date
+      label: Next Calibration Due Date
+      hint: If the certificate states an interval or due date, enter it here so the
+        reminder schedule can be updated.
+      type: date
+      options: []
+      required: false
+    - id: 6
+      name: calibration_provider
+      label: Calibration Provider
+      hint: Whether the item was calibrated by your own lab or sent to an external
+        vendor.
+      type: select_one
+      options:
+      - In-house lab
+      - External vendor
+      required: true
+    - id: 7
+      name: calibration_result
+      label: Calibration Result
+      hint: As stated on the certificate — passed as found, passed after adjustment,
+        or failed.
+      type: select_one
+      options:
+      - Passed within tolerance
+      - Passed after adjustment
+      - Failed out of tolerance
+      required: true
+    - id: 8
+      name: return_status
+      label: Return Status
+      hint: The decision being made at this check-in.
+      type: select_one
+      options:
+      - Returned to service
+      - Held for repair or rework
+      - Restricted to supervised use
+      required: true
+    - id: 9
+      name: certificate_number
+      label: Certificate Number
+      hint: The reference number on the calibration certificate, if one was issued.
       type: text
       options: []
       required: false
-    - id: 5
-      name: equipment_type
-      label: Equipment Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: calibration_status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - New
-      - In Progress
-      - Completed
+    - id: 10
+      name: checked_in_by
+      label: Checked In By
+      hint: The name of the technician or manager receiving the equipment back.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: comments
+      label: Comments
+      hint: Anything worth noting, such as shipping damage observed on arrival or follow-up
+        parts needed.
+      type: text
+      options: []
       required: false

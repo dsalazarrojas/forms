@@ -1,36 +1,37 @@
-# interactive_demo_approval_form - Help Guide
+# Interactive Demo Approval Form - Help Guide
+
 ## Purpose
-The interactive demo approval form is used to gather information for interactive demos with customers or partners. This form is meant to help demo teams quickly and efficiently request and track demo information.
+
+This form requests and tracks approval for an interactive product demo with customers, partners, or internal stakeholders. It is used by the person organizing the demo — typically a sales, product, or enablement lead — and by the demo team and approvers who review, schedule, and staff the session. Fields collect requester and company details, a description of the demo and audience, preferred scheduling, and the approval decision.
+
 ## How To Complete This Form
-To complete this form, please follow the steps below:
-- Start by filling out the demo request form, providing any necessary information about the demo you are requesting.
-- Select your name from the options to provide your contact information.
-- Enter your company name for your business identity.
-- Provide your title or position to ensure we understand your role.
-- Enter your email address so we can contact you about the demo.
-- Provide your phone number for any follow-up calls.
-- Choose the status of your demo request, such as "Approved" or "Rejected".
-- Select the date of the demo for our scheduling purposes.
-- Choose the time of the demo to ensure we can accommodate it.
-- Enter the location of the demo site for our planning purposes.
-- Specify the demo duration for our scheduling purposes.
-- Add any additional notes for our team to understand your requirements.
+
+1. Enter your name, email, company, and role so the demo team knows who is making the request.
+2. Describe the demo you want — what should be shown and who will be in the audience.
+3. Provide your preferred date, time, format, and expected attendee count.
+4. Leave Approval Status blank when submitting; the reviewer will update it and follow up after submission. Add any supporting notes before sending.
 
 ## Field-by-Field Explanation
-* **Demo Request** (`demo_request`, text, optional): A brief description of the demo you are requesting.
-* **Name** (`name`, text, optional): Your name and contact information.
-* **Company** (`company`, text, optional): Your company name for our records.
-* **Title** (`title`, text, optional): Your title or position to ensure we understand your role.
-* **Email** (`email`, email, optional): Your email address for us to contact you about the demo.
-* **Phone** (`phone`, text, optional): Your phone number for any follow-up calls.
-* **Approval Status** (`approval_status`, select_one, optional): Choose the status of your demo request.
-* **Demo Date** (`demo_date`, date, optional): The date of the demo for our scheduling purposes.
-* **Demo Time** (`demo_time`, time, optional): The time of the demo to ensure we can accommodate it.
-* **Demo Location** (`demo_location`, text, optional): The location of the demo site for our planning purposes.
-* **Demo Duration** (`demo_duration`, number, optional): The duration of the demo.
-* **Additional Notes** (`additional_notes`, note, optional): Any additional information you'd like to provide for our team to understand your requirements.
 
-**Tips**
-- Be as detailed as possible when describing your demo request, so we can best accommodate your needs.
-- If you need to make changes to your demo request, please contact us to ensure we can update your information accordingly.
-- We will follow up with you regarding the status of your demo request after you submit this form.
+* **Requester Name** (`requester_name`, text, required): Your full name as the person requesting the demo.
+* **Requester Email** (`requester_email`, email, required): Your work email for scheduling and follow-up.
+* **Company Name** (`company_name`, text, required): The organization the demo is for.
+* **Job Title** (`job_title`, text, optional): Your role at the company.
+* **Phone Number** (`phone_number`, text, optional): An optional number for call follow-up.
+* **Demo Description** (`demo_description`, text, required): What you want demonstrated, the problem you are evaluating, and who will attend.
+* **Preferred Demo Date** (`preferred_demo_date`, date, optional): The date you would prefer for the session.
+* **Preferred Demo Time** (`preferred_demo_time`, time, optional): The time you prefer, in your local timezone.
+* **Demo Location or Format** (`demo_location_or_format`, select_one, optional): Whether you need an on-site, virtual, or hybrid demo.
+* **Expected Number of Attendees** (`expected_attendees`, number, optional): Approximate audience size so the demo team can staff appropriately.
+* **Approval Status** (`approval_status`, select_one, optional): For reviewers — the decision on the request. Requesters should leave this as Pending.
+* **Additional Notes** (`additional_notes`, text, optional): Current tools, constraints, or context that will help the team tailor the demo.
+
+## Before Publishing
+
+Map this form to your actual intake and approval workflow — decide who reviews, who marks the approval status, and what happens after each outcome, so submissions do not stall after filing. Make clear that submitting a request does not guarantee a date, staffing, or a customized build; availability is confirmed separately by the demo team. Restrict editing of the approval-status field to authorized reviewers if your platform supports field-level permissions, or handle the decision in a separate approval step. Keep company and contact data private to your demo-operations team and follow your retention policy for prospect information.
+
+## Tips
+
+* The more specific your demo description, the more relevant the session will be — include the product area, use case, and any must-see features.
+* If you have a hard deadline, mention it in Additional Notes so the team can prioritize or propose alternatives.
+* Do not include sensitive credentials or proprietary data in the description; the demo team will arrange a secure way to connect if needed.

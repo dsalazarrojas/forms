@@ -1,26 +1,22 @@
-# media_audio_feed_booking_form - Help Guide
+# Media Audio Feed Booking Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect booking details for media and audio feed events, including event specifics, schedules, requested audio details, dates and times, and production team information.
+This form lets broadcasters, press teams, and event organizers request a managed audio feed for a live event. It is used by media professionals to specify the event, venue, date and time, feed type, and technical requirements so the production team can allocate equipment and crew. The provider uses it to confirm bookings and coordinate setup.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide information about the event, including title, schedule, and any relevant details.
-2. Enter the requested audio details, such as audio types and requirements.
-3. Select the dates and times for the event, ensuring that they are accurate and correct.
-4. List the production teams involved in the event, including their names and contact information.
-5. Add any additional notes about the event, if necessary.
+Enter your name and organization, then describe the event and its venue location. Select the event date and start time and choose the feed type you need. Add any specific audio requirements such as channel count or mixing needs, and provide email and phone for confirmation and day-of contact.
 
 ## Field-by-Field Explanation
-### 1. **event_details** (text): The event title, description, or any other relevant information about the event.
-### 2. **event_schedule** (text): The event schedule, including start and end times, and any other relevant details.
-### 3. **audio_requests** (text): The audio requirements or specifications for the event, such as audio types or formats.
-### 4. **dates_and_times** (text): The dates and times for the event, ensuring that they are accurate and correct.
-### 5. **production_teams** (text): The names and contact information of the production teams involved in the event.
-### 6. **event_details_note** (note): Any additional notes or comments about the event, if necessary.
-### 7. **event_details_date** (date): The date for the event, in the format YYYY-MM-DD.
+* **Requester Full Name**: Person booking the feed. Required.
+* **Organization or Outlet**: Company, broadcaster, or production company. Required.
+* **Event Title**: Name of the event. Required.
+* **Event Date**: Primary date the feed is needed. Required.
+* **Event Start Time**: Local time the feed should be live. Required.
+* **Venue and Location**: Address or venue name with city. Required.
+* **Audio Feed Type**: Live Broadcast Feed, Press Mult Feed, Recording Only, or Streaming Feed. Required.
+* **Audio Requirements**: Channels, mixing, or equipment specifics.
+* **Contact Email**: For confirmation and technical details. Required.
+* **Contact Phone**: For day-of technical coordination.
 
-## Tips
-- Double-check the accuracy of the information provided, especially for dates and times.
-- Ensure that the event details and production team information are up-to-date and correct.
-- Use the additional note field to add any further information or comments about the event.
+## Before publishing
+An audio feed request is not a confirmed booking until the provider confirms crew and equipment availability — verify venue access, power, and press credentials before promising coverage. State any fees, cancellation terms, and technical limitations (distance, noise, venue restrictions) clearly. Handle contact details under your privacy policy and do not imply broadcast rights or venue permission that you cannot grant. Confirm whether recording, streaming, or retransmission rights are included.

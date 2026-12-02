@@ -4,188 +4,155 @@ inputSchema:
     title: Dance School Enrollment Form
     pages:
     - id: 1
+      name: enrollment_intro
+      label: Dance School Enrollment Form
+      hint: Enroll a student in dance classes. Provide the student's details, a parent or guardian contact, and any health information we should know so classes can be safe and enjoyable.
+      type: note
+      options: []
+      required: false
+    - id: 2
       name: student_name
       label: Student Name
-      hint: null
+      hint: Enter the student's full name.
       type: text
       options: []
       required: true
-    - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 3
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
+      name: student_age
+      label: Student Age
+      hint: Enter the student's age at the time of enrollment.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
-      type: text
+      name: student_birthdate
+      label: Student Date Of Birth
+      hint: Select the student's date of birth.
+      type: date
       options: []
       required: false
     - id: 5
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
+      name: parent_name
+      label: Parent Or Guardian Name
+      hint: Enter the name of the parent or guardian responsible for this enrollment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: class_choice
-      label: Class Choice
-      hint: null
-      type: select_one
-      options:
-      - ballet
-      - jazz
-      - contemporary
-      - hip hop
-      required: true
-    - id: 7
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: student_age
-      label: Student Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: student_gender
-      label: Student Gender
-      hint: null
-      type: select_one
-      options:
-      - male
-      - female
-      required: true
-    - id: 11
-      name: emergency_contact_phone_number
-      label: Emergency Contact Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
+      name: parent_email
+      label: Parent Or Guardian Email
+      hint: Enter the email address for class communications and billing.
       type: email
       options: []
-      required: false
-    - id: 13
+      required: true
+    - id: 7
+      name: parent_phone
+      label: Parent Or Guardian Phone
+      hint: Enter the phone number where the parent or guardian can be reached.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: class_choice
+      label: Class Choice
+      hint: Select the dance class the student is enrolling in.
+      type: select_one
+      options:
+      - Ballet
+      - Jazz
+      - Contemporary
+      - Hip Hop
+      required: true
+    - id: 9
+      name: start_date
+      label: Start Date
+      hint: Select the date the student will start attending classes.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of an emergency contact in case the parent or guardian cannot be reached.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: null
+      hint: Select how the emergency contact is related to the student.
       type: select_one
       options:
       - Parent
       - Guardian
+      - Grandparent
       - Sibling
+      - Other
       required: true
-    - id: 14
+    - id: 12
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the emergency contact's phone number.
+      type: text
+      options: []
+      required: true
+    - id: 13
       name: medical_conditions
       label: Medical Conditions
-      hint: null
+      hint: List any medical conditions the instructor should know about, such as asthma or a heart condition. Leave blank if none.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: allergies
+      label: Allergies
+      hint: List any allergies the student has. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 15
-      name: allergies
-      label: Allergies
-      hint: null
+      name: special_needs
+      label: Special Needs Or Accommodations
+      hint: Describe any special needs or accommodations that would help the student in class. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 16
-      name: special_needs
-      label: Special Needs
-      hint: null
+      name: family_doctor
+      label: Family Doctor Name
+      hint: Enter the name of the student's family doctor, if you want us to have it on file.
       type: text
       options: []
       required: false
     - id: 17
-      name: doctor_name
-      label: Doctor's Name
-      hint: null
+      name: family_doctor_phone
+      label: Family Doctor Phone
+      hint: Enter the family doctor's phone number, if provided.
       type: text
       options: []
       required: false
     - id: 18
-      name: doctor_phone_number
-      label: Doctor's Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: doctor_relationship
-      label: Doctor's Relationship
-      hint: null
+      name: medical_consent
+      label: Medical Care Consent
+      hint: Confirm that the parent or guardian authorizes the school to seek medical care for the student in an emergency.
       type: select_one
       options:
-      - Parent
-      - Emergency Contact
+      - I Consent
+      - I Do Not Consent
+      required: true
+    - id: 19
+      name: photo_consent
+      label: Photo Release Consent
+      hint: Confirm whether photos or video of the student may be used for school promotions and recitals.
+      type: select_one
+      options:
+      - Yes, I Grant Photo Release
+      - No, I Do Not Grant Photo Release
       required: true
     - id: 20
-      name: doctor_license_number
-      label: Doctor's License Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: doctor_specialization
-      label: Doctor's Specialization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: doctor_clinic
-      label: Doctor's Clinic
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: doctor_phone_number
-      label: Doctor's Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: emergency_contact_city
-      label: Emergency Contact City
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else the school should know about the student or this enrollment.
       type: text
       options: []
       required: false

@@ -1,39 +1,38 @@
-# team-uniform-order-form - Help Guide
+# Team Uniform Order Form - Help Guide
 ## Purpose
-The team-uniform-order-form is designed to help teams order their uniforms in an efficient and organized manner. This form collects essential information such as team member details, order date and time, and description of the order, making it easier for teams to place orders for their uniform needs.
+This form is for team managers, coaches, or club officers ordering uniforms for their group. It collects the team's name and contact details, the item and quantity being ordered, the sizes and colors needed, and any names, numbers, or logos to print. The supplier uses these responses to build the order and confirm a delivery date.
 
 ## How To Complete This Form
-1. Ensure you have filled out all required fields, as indicated by the label (asterisk).
-2. Select the correct category for your order.
-3. Provide a brief description of the order.
-4. Select the team uniform options needed.
-5. Ensure you have filled out all relevant fields for the form.
+To complete this form, follow these steps:
+
+1. Enter your team name, the sport it plays (if applicable), and the contact person's name, email, and phone.
+2. Choose the uniform item, enter the total quantity, and select every size in the order.
+3. Pick the primary color if it is decided, and describe any customization such as names, numbers, or logos.
+4. Enter the delivery date the team needs the uniforms by, and add any special instructions.
+5. Review the quantity, sizes, and customization before submitting.
 
 ## Field-by-Field Explanation
-- *Team Uniform Order Form* (`team_uniform_order_form_page`, `text`, optional): This is the title of the form, which should be filled out to identify the purpose of the form.
-- **Select Category** (`category`, `select_one`, optional): Select the correct category for your order from the options provided.
-- *Description* (`description`, `text`, optional): Provide a brief description of the order, including any special requests or needs.
-- *Team Uniform 1-3* (`select_multiple`, `select_multiple`, optional): Select the team uniform options needed for the order.
-- *Order Form Page* (`order_form_page`, `text`, optional): This field is for any additional information regarding the order form page.
-- *Order Date* (`order_date`, `date`, optional): Enter the date of the order.
-- *Order Time* (`order_time`, `time`, optional): Enter the time of the order.
-- *Note* (`note`, `note`, optional): Add any additional notes or comments regarding the order.
-- *Email* (`email`, `email`, optional): Enter your email address for contact purposes.
-- *Phone* (`phone`, `text`, optional): Enter your phone number for contact purposes.
-- **Select One** (`select_one`, `select_one`, optional): Select one option from the provided options.
-- *Select Multiple* (`select_multiple`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 2* (`select_multiple_2`, `select_multiple`, optional): Select multiple options from the provided options.
-- **Select One 2** (`select_one_2`, `select_one`, optional): Select one option from the provided options.
-- *Select Multiple 3* (`select_multiple_3`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 4* (`select_multiple_4`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 5* (`select_multiple_5`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 6* (`select_multiple_6`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 7* (`select_multiple_7`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 8* (`select_multiple_8`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 9* (`select_multiple_9`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 10* (`select_multiple_10`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 11* (`select_multiple_11`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 12* (`select_multiple_12`, `select_multiple`, optional): Select multiple options from the provided options.
-- *Select Multiple 13* (`select_multiple_13`, `select_multiple`, optional): Select multiple options from the provided options.
- 
-Note: This help guide is based on the provided YAML, and some fields might not have a clear or well-defined label. If the fields had more descriptive labels or clearer instructions, this guide could be more precise.
+* **Team Name** (1, text, required): The name of the team, school, or club ordering uniforms.
+* **Sport or Activity** (2, select_one, optional): The sport the uniforms are for, if this is a sports team.
+* **Contact Person** (3, text, required): The person placing and tracking this order.
+* **Email Address** (4, email, required): Where order updates and the invoice should be sent.
+* **Phone Number** (5, text, optional): A number to reach the contact person about sizing or delivery.
+* **Uniform Item** (6, select_one, required): The main item being ordered — jersey, shirt or polo, shorts or pants, jacket or warm-up, or a complete set.
+* **Quantity** (7, number, required): Total number of items in this order.
+* **Sizes Needed** (8, select_multiple, required): Select every size that is part of this order.
+* **Primary Color** (9, select_one, optional): The main color of the uniform, if already decided.
+* **Customization** (10, text, optional): Names, numbers, or logos to print, for example "Smith #10 on all jerseys."
+* **Order Date** (11, date, optional): The date the order is placed.
+* **Delivery Needed By** (12, date, required): The date the team needs the uniforms by.
+* **Special Instructions** (13, text, optional): Sizing notes, branding requirements, or anything else the supplier should know.
+
+## Tips
+* Enter the quantity and sizes together so the supplier can confirm they match — for example, 15 jerseys across S, M, L, and XL.
+* Be specific about customization, including spelling and number format, to avoid reprints.
+* Order before the delivery date you need, since printing and shipping take time.
+
+## Before Publishing
+* Confirm with your supplier which items, colors, and sizes they actually stock before publishing the option lists.
+* State pricing, setup or print fees, and any minimum order quantities so the form does not imply pricing it does not show.
+* Give realistic delivery expectations in the help text — do not imply guaranteed same-day or next-day delivery unless the supplier can deliver it.
+* If the form accepts logos or artwork in the customization field, note how the customer should send the files and what formats are accepted.

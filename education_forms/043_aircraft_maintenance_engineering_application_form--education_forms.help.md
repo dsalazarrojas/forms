@@ -35,8 +35,8 @@ To complete this form accurately and efficiently, please follow these steps:
 28. Indicate if you have references available.
 29. Indicate your consent to a drug screen.
 30. Indicate your consent to a background check.
-31. Attach a brief statement of interest in the "Cover Letter" field.
-32. Attach your resume.
+31. Enter a brief statement of interest in the "Cover Letter" field.
+32. Indicate whether you have attached your resume.
 33. Sign the form digitally.
 
 ## Field-by-Field Explanation
@@ -61,24 +61,31 @@ To complete this form accurately and efficiently, please follow these steps:
 *   **Education Level** (`education_level`, Select one, Required): Select the highest level of education completed.
 *   **Aviation School** (`aviation_school`, Text, Optional): Enter the name of the school if attended for aviation maintenance.
 *   **Graduation Year** (`graduation_year`, Number, Optional): Enter the year of graduation if applicable.
-*   **Military Experience** (`military_experience`, Select one, Optional): Check if you served in the military.
+*   **Military Experience** (`military_experience`, Select one, Required): Check if you served in the military.
 *   **Military Branch** (`military_branch`, Text, Optional): Enter the branch of the military if applicable.
 *   **Military Specialty** (`military_specialty`, Text, Optional): Enter the military specialty if applicable.
 *   **Previous Employer** (`previous_employer`, Text, Required): Enter the name of your most recent employer.
 *   **Dates of Employment** (`previous_employer_dates`, Text, Required): Enter the dates of employment with your most recent employer.
 *   **Reason for Leaving** (`reason_for_leaving`, Text, Optional): Enter the reason for leaving your previous employer.
-*   **Specialized Skills** (`specialized_skills`, Text, Optional): Enter any specialized skills you possess.
+*   **Specialized Skills** (`specialized_skills`, Text, Required): Enter any specialized skills you possess.
 *   **Software Proficiency** (`software_proficiency`, Select multiple, Optional): Select the maintenance software you are proficient in.
-*   **Shift Availability** (`shift_availability`, Select multiple, Optional): Select the shifts you can work.
-*   **Will to Travel** (`travel_willingness`, Select one, Optional): Select your willingness to travel for work.
+*   **Shift Availability** (`shift_availability`, Select multiple, Required): Select the shifts you can work.
+*   **Willingness to Travel** (`travel_willingness`, Select one, Required): Select your willingness to travel for work.
 *   **Salary Expectations** (`salary_expectations`, Select one, Optional): Enter the expected salary range if applicable.
-*   **References Available** (`references_available`, Select one, Optional): Check if you can provide references.
+*   **References Available** (`references_available`, Select one, Required): Check if you can provide references.
 *   **Drug Screen Consent** (`drug_screen_consent`, Select one, Required): Check if you consent to a drug screen.
 *   **Background Check Consent** (`background_check_consent`, Select one, Required): Check if you consent to a background check.
 *   **Cover Letter** (`cover_letter`, Text, Optional): Attach a brief statement of interest if applicable.
-*   **Resume Attached** (`resume_attached`, Select one, Optional): Check if you have attached your resume.
+*   **Resume Attached** (`resume_attached`, Select one, Required): Check if you have attached your resume.
 *   **Applicant Signature** (`applicant_signature`, Text, Required): Sign the form digitally.
 *   **Application Date** (`application_date`, Date, Required): Enter the date you are submitting the application.
+
+## Before publishing
+
+*   Before you run a drug screen or background check, review the employment and privacy rules that apply where you operate. The consent fields on this form are a starting point, not a substitute for confirming that such screens are permitted for the role, that you have written consent, and that the checks comply with applicable federal, state, or local law.
+*   Verify the FAA certifications an applicant selects (A&P, IA, avionics, and similar). Ask for certificate numbers and confirm them through the FAA or the equivalent civil aviation authority before you extend an offer.
+*   The form collects sensitive personal data — date of birth, home address, employment history, and health-related consent. Store responses securely, limit who can view them, and retain them only as long as your policy or local law allows.
+*   This form screens applicants; it is not an offer of employment and does not create a contract. Plan how you will review free-text answers (e.g., the "Other" position option and cover letter), which can include out-of-scope requests or protected disclosures.
 
 ## Tips
 

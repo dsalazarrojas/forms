@@ -1,39 +1,32 @@
-# supply_chain_green_transition_application_form - Help Guide
+# Supply Chain Green Transition Application - Help Guide
+
 ## Purpose
-The supply chain green transition application form is designed to collect information from suppliers who are transitioning to a more sustainable business model. This form helps the organization assess the supplier's commitment to environmental sustainability and their current status in the supply chain.
+
+This form collects applications from suppliers and companies seeking to join a supply chain green transition program. It is used by sustainability and procurement teams to assess applicants' current practices, certifications, and transition goals. The form captures company profile, contact information, existing sustainability efforts, and what the applicant hopes to achieve.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill out the form with accurate and up-to-date information about your company.
-2. Ensure that you are authorized to fill out this form on behalf of your company.
-3. Double-check your answers for accuracy before submitting.
+1. Enter your company profile — name, type, industry, size, address, and website.
+2. Provide the primary contact's name, email, and phone for program correspondence.
+3. Select your existing sustainability programs, describe your green transition goals and current certifications, then enter the application date before submitting.
 
 ## Field-by-Field Explanation
 
-* **Supplyer Name** (1): Enter the name of your company as the supplier.
-* **Email** (2): Enter your company's email address where you can be reached.
-* **Phone Number** (3): Enter your company's phone number where you can be reached.
-* **Sustainability Programs** (4): Select all the sustainability programs that your company is currently participating in (e.g., Green Transition, Sustainable Practices, Environmental Stewardship).
-* **Company Name** (5): Enter your company's name as it appears on your official documents.
-* **Company Address** (6): Enter your company's address.
-* **Contact Person** (7): Enter the name of the person to contact.
-* **Contact Phone** (8): Enter the phone number of the contact person.
-* **Contact Email** (9): Enter the email of the contact person.
-* **Company Representative** (10): Enter the name of the person who will be the main contact for your company.
-* **Company Representative Role** (11): Enter the role of the company representative.
-* **Certification** (12): Check 'True' if your company has a valid certification, 'False' otherwise.
-* **Application Date** (13): Enter the date when this application was submitted.
-* **Submission Date** (14): Enter the date when this application was submitted.
-* **Company Type** (15): Select the type of your company (Private, Public, Government).
-* **Industry** (16): Enter the industry your company is in.
-* **Company Size** (17): Enter the number of employees in your company.
-* **Number of Locations** (18): Enter the number of locations your company has.
-* **Annual Revenue** (19): Enter your company's annual revenue.
-* **Website** (20): Enter your company's website URL.
-* **Notes** (21): Enter any additional comments or notes about your company.
-* **Certification Body** (22): Enter the name of the certification body.
-* **Certification Number** (23): Enter the number of your company's certification.
-* **Application Status** (24): Select the status of your application (Pending, Accepted, Rejected).
-* **Submission Status** (25): Select the status of your submission (Pending, Approved, Rejected).
-* **Certification Type** (26): Select the type of certification your company has (Level 1, Level 2, Level 3).
+* **Company Name** (`company_name`, text, required): Your legal business name as registered.
+* **Company Type** (`company_type`, select_one, required): Ownership structure of your organization.
+* **Industry** (`industry`, text, required): Your primary sector, such as manufacturing or logistics.
+* **Company Size** (`company_size`, select_one, required): Employee headcount range for program classification.
+* **Company Address** (`company_address`, text, optional): Headquarters or main operating address.
+* **Company Website** (`website`, text, optional): Your public website URL.
+* **Contact Person** (`contact_person`, text, required): The person responsible for this application.
+* **Contact Email** (`contact_email`, email, required): Work email for program updates.
+* **Contact Phone** (`contact_phone`, text, optional): Phone for follow-up questions.
+* **Sustainability Programs in Place** (`sustainability_programs`, select_multiple, optional): Current sustainability initiatives your company participates in.
+* **Green Transition Goals** (`green_transition_goals`, note, required): A brief description of what you hope to achieve through the program.
+* **Current Environmental Certifications** (`current_certifications`, text, optional): Existing environmental certifications or None.
+* **Application Date** (`application_date`, date, required): Date of submission.
+* **Additional Notes** (`additional_notes`, note, optional): Any other context about your supply chain or sustainability plans.
+
+## Before Publishing
+
+Tailor the sustainability program options and certification examples to match the actual green transition program you operate — remove or add items so applicants are not selecting initiatives you do not recognize or support. This form does not confer environmental certification or regulatory compliance; avoid language that implies accepted applicants are certified green or compliant with any government standard. Clarify evaluation criteria, timeline, and data handling for applicant information before distributing the form externally.

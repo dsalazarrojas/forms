@@ -1,52 +1,33 @@
-# small_business_facility_rental_agreement - Help Guide
+# Small Business Facility Rental Agreement Request
+
 ## Purpose
-This form is designed for small businesses to request a rental agreement for a facility.
+
+This form is for small businesses to request rental of a facility such as a conference room, training room, or event hall. It is used by a business representative seeking space and reviewed by the facility manager. The form collects business details, facility type and capacity, and preferred timing so the manager can check availability and prepare an agreement.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the business location in the **Business Location** field.
-2. Enter the name of the contact person responsible for the rental in the **Name** field.
-3. Select the contact person from the list in the **Contact Person** field.
-4. Enter the email address of the contact person in the **Email** field.
-5. Enter the phone number of the contact person in the **Phone** field.
-6. Choose the type of facility you are interested in renting by selecting the **Facility Type** option (e.g. Conference, Training, Event).
-7. Select the size of the facility you need by choosing the **Facility Size** options (e.g. Small, Medium, Large).
-8. Choose the start time for your event by selecting the **Start Time** option (e.g. Morning, Afternoon, Evening).
-9. Choose the end time for your event by selecting the **End Time** option (e.g. 1 hour, 2 hours, 3 hours).
-10. Enter the duration of your event in the **Duration** field.
-11. Enter any notes or comments about your rental request in the **Notes** field.
-12. Enter any comments or additional information about your rental request in the **Comments** field.
-13. Select the rental agreement terms you are interested in by choosing the **Rental Agreement** options (e.g. Month-to-Month, Short-Term, Long-Term).
-14. Enter the contact information of the person or company responsible for the rental in the **Contact Info** field.
-15. Enter a description of the facility you are interested in renting in the **Facility** field.
-16. Select the rental terms you are interested in by choosing the **Rental Terms** options (e.g. Month-to-Month, Short-Term, Long-Term).
-17. Select the payment method you plan to use for the rental in the **Payment Method** options (e.g. Credit Card, Bank Transfer, Check).
-18. Enter the total cost of the rental in the **Total Cost** field.
-19. Select the payment status of the rental by choosing the **Payment Status** option (e.g. Paid, Not Paid, Pending).
-20. Select the status of the facility by choosing the **Facility Status** options (e.g. Available, Not Available, Pending).
-21. Enter any additional comments or information in the **Report** field (optional).
+Enter your name, business name, email, and phone for contact and billing. Choose the facility type and the date and times you need, add the expected attendee count and purpose of the rental, and list any special setup or AV requirements before acknowledging the terms.
 
 ## Field-by-Field Explanation
-* **Business Location**: Enter the location of the business requesting the facility rental.
-* **Name**: Enter the name of the contact person responsible for the rental.
-* **Contact Person**: Select the contact person from the list.
-* **Email**: Enter the email address of the contact person.
-* **Phone**: Enter the phone number of the contact person.
-* **Facility Type**: Select the type of facility you are interested in renting.
-* **Facility Size**: Select the size of the facility you need.
-* **Start Time**: Choose the start time for your event.
-* **End Time**: Choose the end time for your event.
-* **Duration**: Enter the duration of your event in hours.
-* **Notes**: Enter any notes or comments about your rental request.
-* **Comments**: Enter any additional comments or information about your rental request.
-* **Facility Status**: Select the status of the facility by choosing the options (e.g. Available, Not Available, Pending).
-* **Agreement**: Select the rental agreement terms you are interested in.
-* **Rental Terms**: Select the rental terms you are interested in.
-* **Contact Info**: Enter the contact information of the person or company responsible for the rental.
-* **Facility**: Enter a description of the facility you are interested in renting.
-* **Payment Method**: Select the payment method you plan to use for the rental.
-* **Total Cost**: Enter the total cost of the rental.
-* **Payment Status**: Select the payment status of the rental by choosing the options (e.g. Paid, Not Paid, Pending).
-* **Facility Status**: Select the facility status by choosing the options (e.g. Available, Not Available, Pending).
-* **Report**: Enter any additional comments or information in the **Report** field (optional).
+
+* **Your Full Name** (text, required): Person authorized to request the rental.
+* **Business Name** (text, required): Legal or trade name of the business.
+* **Email** (email, required): For confirmation and the rental agreement draft.
+* **Phone** (phone, required): For scheduling and day-of contact.
+* **Facility Type Requested** (select_one, required): Conference Room, Training Room, Event Hall, Co-working Space, or Other.
+* **Requested Date** (date, required): Primary date requested. Submit separate requests for multiple dates.
+* **Start Time** (time, required): When access should begin.
+* **End Time** (time, required): When access ends, including cleanup time.
+* **Expected Attendee Count** (number, required): Approximate headcount for capacity and safety compliance.
+* **Purpose of Rental** (text, required): Brief description of the activity.
+* **Special Requirements** (text, optional): AV, catering, accessibility, or furniture setup needs.
+* **Rental Terms Acknowledgement** (select_one, required): Confirms you understand this is a request and that a signed agreement and payment are required to confirm the booking.
+
+## Before Publishing
+
+Clarify that this form is a request, not a binding lease or confirmed reservation — final availability, pricing, deposits, insurance, and cancellation terms must be in a signed agreement reviewed by your legal counsel. Customize facility types, capacity limits, and time blocks to match your actual inventory and publish your fee schedule, security deposit, and cleaning fees alongside the form. Rental inquiries contain business contact data; limit access to authorized facility staff and state your retention period. If you collect attendee counts, note that building occupancy limits and safety rules apply.
+
+## Tips
+
+* Include setup and breakdown time in your requested hours to avoid overtime charges.
+* List AV and layout needs up front so the manager can confirm what is available for your date.

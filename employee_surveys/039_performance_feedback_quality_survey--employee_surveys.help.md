@@ -1,21 +1,35 @@
 # Performance Feedback Quality Survey - Help Guide
+
 ## Purpose
-This form is designed to gather feedback on an employee's performance in various aspects, allowing managers and HR representatives to monitor and assess an individual's strengths and weaknesses. This feedback will help in making informed decisions regarding promotions, training, or other professional development opportunities.
+
+This form collects structured performance feedback on an employee from managers, supervisors, peers, and HR representatives. It captures ratings across core competencies such as quality of work, communication, teamwork, and initiative, along with comments on strengths and development needs. Managers and HR use the results to support promotion decisions, training plans, and ongoing performance discussions.
 
 ## How To Complete This Form
 
-1. Please answer each rating question by selecting a number between 1 (low) and 5 (high).
-2. For the "comments" field, provide any additional feedback or suggestions you may have about the employee's performance.
-3. Ensure that all required fields are filled out, but keep in mind that the form is optional, and you can skip questions that don't apply to you.
+1. Enter the employee's name, the review period, and your own name and role.
+2. Rate each competency on a scale from 1 (Poor) to 5 (Outstanding) based on observed performance during the review period.
+3. Add concrete examples in the open-text fields for strengths, areas for improvement, and training needs.
+4. Confirm whether the goals were met, whether the review has been discussed, and whether the employee has acknowledged it.
+5. Sign the review and enter the completion date before submitting.
 
 ## Field-by-Field Explanation
-* **Performance Feedback Form**: This is the main form section. Please answer the following questions to provide detailed feedback on the employee's performance.
-* **Overall Rating**: Rate the employee's overall performance, considering their work quality, productivity, and other relevant factors.
-* **Quality Rating**: Rate the employee's quality of work, considering their attention to detail, thoroughness, and overall quality of their work.
-* **Timeliness Rating**: Rate the employee's timeliness, considering their ability to meet deadlines and deliver results on time.
-* **Communication Rating**: Rate the employee's communication skills, considering their ability to effectively convey ideas, listen actively, and respond to questions and concerns.
-* **Teamwork Rating**: Rate the employee's ability to work collaboratively with others, considering their teamwork, coordination, and cooperation.
-* **Initiative Rating**: Rate the employee's initiative, considering their proactivity, self-motivation, and ability to take on new challenges.
-* **Communication Rating 2**: This is another rating question, similar to "Communication Rating", but with some minor differences. (Assuming it's meant to rate a different aspect of communication, like verbal or written communication.)
-* **Quality of Work Rating 2**: This is another rating question, similar to "Quality Rating", but with some minor differences. (Assuming it's meant to rate a different aspect of quality, like consistency or creativity.)
-* **Comments**: Please provide any additional comments or suggestions you may have about the employee's performance.
+
+* **Employee Name**: The full name of the person whose performance is being reviewed.
+* **Reviewer Name**: Your name as the person completing the form.
+* **Your Role**: Your relationship to the employee, such as manager, peer, or HR representative.
+* **Review Period**: The time frame the review covers, such as quarterly or annual.
+* **Competency Ratings**: Use 1 (Poor) through 5 (Outstanding) for overall performance, quality of work, productivity, timeliness, communication, teamwork, initiative, problem solving, customer service, and attendance.
+* **Key Strengths**: Describe what the employee does well.
+* **Areas for Improvement**: Describe where the employee could grow, with specific examples.
+* **Training and Development Needs**: Note any training, coaching, or resources the employee requires.
+* **Were the Goals Met?**: Indicate how the employee performed against the goals set for the period.
+* **Rating Accuracy**: How well the ratings above reflect actual performance.
+* **Has the Review Been Discussed?**: Whether the review has been shared with the employee.
+* **Employee Acknowledgment**: Whether the employee has acknowledged receipt of the review.
+* **Follow-Up Review Date**: Optional date for a future check-in.
+* **Additional Comments**: Any other observations relevant to the review.
+* **Reviewer Signature and Review Date**: Your name and the date the review was completed.
+
+## Before Publishing
+
+Before sending this survey to reviewers, confirm your company's policy on who should have access to performance feedback and whether responses will be shared with the employee. This form is a data collection tool, not a legal or HR document, so it should not be used as evidence of compliance with any employment law or policy on its own. If ratings will influence promotions or compensation, check with your HR team about your organization's formal review process so the survey complements rather than replaces it. Consider whether reviewer names and comments need to be kept confidential, and let reviewers know how the results will be used before they fill it out.

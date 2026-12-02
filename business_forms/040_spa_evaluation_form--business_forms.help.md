@@ -1,38 +1,31 @@
-# spa_evaluation_form - Help Guide
+# Spa Experience Evaluation Form
+
 ## Purpose
-The spa_evaluation_form is used to evaluate spas and collect information about the experience of the user.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form collects feedback from guests after a spa visit so managers can measure service quality and improve the experience. It records who visited and when, which service was received, ratings for cleanliness, service quality, and staff professionalism, and open comments on what guests enjoyed and what could be improved.
 
-* Go through each page and fill in the required fields. The required fields are marked with an asterisk (\*) next to the label.
-* Fill in your answer to each question or field according to the label description.
-* Make sure to review each field for accuracy before submitting the form.
+## How to Complete
 
-## Field-by-Field Explanation
+1. Enter your name, email (optional), visit date, service received, and your provider's name if you remember it.
+2. Rate each aspect of the visit — cleanliness, service quality, staff professionalism, and value — and indicate whether you would recommend the spa.
+3. Add any highlights in **What Did You Enjoy Most** and suggestions in the remaining free-text fields before submitting.
 
-* **spa_evaluation_form_page1** (Text): A field for general information about the spa.
-* **spa_evaluation_form_page2** (Number): Enter a number value to describe the experience.
-* **spa_evaluation_form_page3** (Text): A field for describing the experience.
-* **spa_evaluation_form_page4** (Select One): Choose one option to answer a specific question.
-* **spa_evaluation_form_page5** (Number): Enter a number value.
-* **spa_evaluation_form_page6** (Select Multiple): Choose multiple options to answer a specific question.
-* **spa_evaluation_form_page7** (Date): Enter a date in the required format.
-* **spa_evaluation_form_page8** (Time): Enter a time in the required format.
-* **spa_evaluation_form_page9** (Note): A field for additional notes or comments.
-* **spa_evaluation_form_page10** (Email): Enter an email address.
-* **spa_evaluation_form_page11** (Text): A field for general information.
-* **spa_evaluation_form_page12** (Select One): Choose one option.
-* **spa_evaluation_form_page13** (Select Multiple): Choose multiple options.
-* **spa_evaluation_form_page14** (Note): A field for additional notes or comments.
-* **spa_evaluation_form_page15** (Text): A field for general information.
-* **spa_evaluation_form_page16** (Number): Enter a number value.
-* **spa_evaluation_form_page17** (Time): Enter a time in the required format.
-* **spa_evaluation_form_page18** (Select One): Choose one option.
-* **spa_evaluation_form_page19** (Select Multiple): Choose multiple options.
-* **spa_evaluation_form_page20** (Note): A field for additional notes or comments.
-* **spa_evaluation_form_page21** (Text): A field for general information.
-* **spa_evaluation_form_page22** (Number): Enter a number value.
-* **spa_evaluation_form_page23** (Email): Enter an email address.
-* **spa_evaluation_form_page24** (Text): A field for general information.
-* **spa_evaluation_form_page25** (Select One): Choose one option.
+## Field Guide
+
+- **Your Name** — Required so feedback can be attributed; used for service recovery if needed.
+- **Email Address** — Optional follow-up address; leave blank for anonymous feedback.
+- **Visit Date** — Date of the service being evaluated.
+- **Service Received** — Primary treatment type; choose "Multiple Services" if you had more than one.
+- **Therapist or Stylist Name** — Provider name for recognition or coaching; optional.
+- **Cleanliness and Ambiance / Service Quality / Staff Professionalism / Value for Money** — Rating scales from Excellent to Poor.
+- **Would You Recommend Us** — Overall loyalty indicator.
+- **What Did You Enjoy Most / Suggestions for Improvement / Additional Comments** — Open text for specific praise and constructive feedback.
+
+## Before Publishing
+
+Map each service option to the actual menu you offer and remove any that do not apply. This is a satisfaction survey, not a medical or therapeutic assessment, and it should not collect health history or treatment contraindications. If you publish response excerpts or use scores in marketing, obtain explicit consent and avoid implying a validated clinical outcome. Store responses with access limited to management, and define a follow-up process for "Poor" ratings so guests who report a bad experience receive a timely response.
+
+## Tips
+
+- Be specific in the free-text fields — mentioning the treatment, staff member, or facility area helps the team act on your feedback.
+- If you visited with a companion, submit a separate evaluation for each guest so individual experiences are captured accurately.

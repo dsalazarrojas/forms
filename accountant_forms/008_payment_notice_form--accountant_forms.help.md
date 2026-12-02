@@ -1,40 +1,29 @@
-# payment_notice_form - Help Guide
+# Rent Payment Notice Form - Help Guide
 
 ## Purpose
-The payment_notice_form is used to document and communicate payment notices for accounts.
+This form is used by a landlord, property manager, or accounting office to notify a tenant that rent is due or overdue. It is completed by the issuing party and records the property, rent period, amount due, due date, and how to pay, so the tenant has a clear written notice.
 
 ## How To Complete This Form
-1. Click on "Start" to begin filling out the form.
-2. Fill out the "Landlord Information" page with the relevant details about the account holder.
-3. On the "Late Rent Notice" page, provide a clear notice of the late rent payment, including any relevant details.
-4. In the "Rent Status" section, select the status of the rent payment (Due, Overdue).
-5. Choose the payment method used for the payment (Cash, Check, Bank Transfer, Other).
-6. Enter the account number of the payment.
-7. Provide the address of the account holder.
-8. Enter the contact number of the account holder.
-9. Enter the email address of the account holder.
-10. If necessary, enter the date and time of the payment.
-11. Add any additional signature or notes in the "Signature" and "Notes" sections.
-12. In the "Payment Instructions" section, provide any specific instructions or comments about the payment.
-13. Enter the account holder's name and the name of their bank.
+Fill in the tenant name, property address, and issuing landlord or manager name, then enter the notice date, rent period, amount due, and payment due date. Select the current rent status and the accepted payment method, add payment instructions and bank details if a transfer is required, and provide contact information for questions before sending or posting the notice.
 
 ## Field-by-Field Explanation
 
-* **Landlord Information** (text, required/optional): Fill out the name and contact information of the account holder.
-* **Late Rent Notice** (text, required/optional): Provide a clear and concise notice of the late rent payment.
-* **Rent Status** (select_multiple, required/optional): Select the status of the rent payment (Due, Overdue).
-* **Payment Method** (select_one, required/optional): Choose the method used for the payment (Cash, Check, Bank Transfer, Other).
-* **Account Number** (number, required/optional): Enter the account number of the payment.
-* **Address** (text, required/optional): Provide the address of the account holder.
-* **Contact Number** (text, required/optional): Enter the contact number of the account holder.
-* **Email** (email, required/optional): Enter the email address of the account holder.
-* **Date** (date, required/optional): If necessary, enter the date of the payment.
-* **Time** (time, required/optional): If necessary, enter the time of the payment.
-* **Signature** (note, required/optional): Provide any additional signature or comments about the payment.
-* **Notes** (text, required/optional): Add any additional comments or notes about the payment.
-* **Payment Instructions** (text, required/optional): Provide any specific instructions or comments about the payment.
-* **Account Holder Name** (text, required/optional): Enter the name of the account holder.
-* **Bank Name** (text, required/optional): Enter the name of the bank.
-* **Branch Number** (text, required/optional): Enter the branch number of the bank.
-* **Account Number 2** (text, required/optional): Enter the second account number.
-* **Routing Number** (text, required/optional): Enter the routing number of the bank.
+* **Tenant Name** (`tenant_name`, text, required): Full name of the tenant receiving the notice.
+* **Property Address** (`property_address`, text, required): Rental unit address the payment applies to.
+* **Landlord or Property Manager Name** (`landlord_name`, text, required): Who is issuing the notice.
+* **Notice Date** (`notice_date`, date, required): Date the notice is created.
+* **Rent Period** (`rent_period`, text, required): Month or period covered, e.g. April 2026.
+* **Amount Due** (`amount_due`, number, required): Total due including fees if applicable.
+* **Payment Due Date** (`due_date`, date, required): Deadline for payment.
+* **Rent Status** (`rent_status`, select_one, required): Whether rent is Due or Overdue.
+* **Accepted Payment Method** (`payment_method`, select_one, optional): How the tenant should pay.
+* **Payment Instructions** (`payment_instructions`, text, optional): Where and to whom to pay.
+* **Bank Name** (`bank_name`, text, optional): Receiving bank for transfers.
+* **Account Holder Name** (`account_holder_name`, text, optional): Name on the receiving account.
+* **Account Number** (`account_number`, text, optional): Receiving account number.
+* **Contact Email** (`contact_email`, email, optional): Email for tenant questions.
+* **Contact Phone** (`contact_phone`, text, optional): Phone for tenant questions.
+* **Additional Notes** (`additional_notes`, text, optional): Late-fee policy or next steps.
+
+## Before publishing
+This is a notice record, not a lease amendment, receipt, or legal filing — it does not by itself create late fees, eviction rights, or payment obligations beyond what the signed lease and local housing law provide. Have your lease language and local notice requirements reviewed before use, and do not include full bank account or routing numbers if the form will be emailed or stored insecurely; consider masking or providing them separately. Verify amount, period, and due date against your ledger before issuing, keep a dated copy of each notice, and do not present the form as compliant with any specific statute. Store tenant financial data only as long as needed and in a secure system.

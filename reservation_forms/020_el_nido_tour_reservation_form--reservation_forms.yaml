@@ -1,61 +1,92 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: el_nido_tour_reservation_form
+    title: El Nido Tour Reservation Form
     pages:
     - id: 1
-      name: booking_date
-      label: Booking Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Full Name
+      hint: Your full name as it appears on your ID.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: customer_email
-      label: Customer E-mail
-      hint: null
+      label: Email Address
+      hint: Where we will send your booking confirmation and tour details.
       type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: customer_phone
-      label: Customer Phone
-      hint: null
+      label: Phone Number
+      hint: A number we can reach you at on the day of the tour, including country code.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: preferred_tour_date
+      label: Preferred Tour Date
+      hint: The date you would like to take the tour. We will confirm availability.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: tour_type
+      label: Tour Type
+      hint: Which tour you are interested in booking.
+      type: select_one
+      options:
+      - Island Hopping Tour A
+      - Island Hopping Tour B
+      - Beach and Lagoons Tour
+      - Sunset Cruise
+      - Private Charter
+      - Other
+      required: true
     - id: 6
-      name: customer_message
-      label: Customer Message
-      hint: null
-      type: text
+      name: number_of_guests
+      label: Number of Guests
+      hint: How many people, including yourself, will join the tour.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: customer_address
-      label: Customer Address
-      hint: null
+      name: hotel_name
+      label: Hotel or Pickup Location
+      hint: The name of your hotel or resort in El Nido if pickup is needed.
       type: text
       options: []
       required: false
     - id: 8
-      name: customer_city
-      label: Customer City
-      hint: null
+      name: pickup_time_preference
+      label: Preferred Pickup Time
+      hint: An approximate pickup time, if you have a preference.
+      type: time
+      options: []
+      required: false
+    - id: 9
+      name: special_requests
+      label: Special Requests
+      hint: Dietary needs, mobility requirements, or other details we should plan for.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else about your reservation we should know.
       type: text
       options: []
       required: false

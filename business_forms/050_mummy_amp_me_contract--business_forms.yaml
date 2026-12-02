@@ -1,71 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: mummy_and_me_contract
+    title: Mummy and Me Photography Contract
     pages:
     - id: 1
-      name: mummy_and_me_contract_form_data
-      label: Mummy &amp; Me Contract
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Full name of the parent or guardian booking the session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_details
-      label: Customer Details
-      hint: null
+      name: child_name
+      label: Child Name
+      hint: First name (and age in parentheses) of the child attending.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: customer_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: customer_phone
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: customer_email
-      label: Email Address
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Where we will send booking confirmation and gallery link.
       type: email
       options: []
-      required: false
-    - id: 6
-      name: customer_date_of_birth
-      label: Date of Birth
-      hint: null
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: Mobile number for day-of coordination.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: session_date
+      label: Preferred Session Date
+      hint: Choose your first choice. We will confirm availability.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: customer_nationality
-      label: Nationality
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: customer_nationality_list
-      label: Nationality List
-      hint: null
+      required: true
+    - id: 6
+      name: session_package
+      label: Session Package
+      hint: Select the package you would like to book.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Mini Session (30 min)
+      - Standard Session (60 min)
+      - Deluxe Session (90 min + album)
+      required: true
+    - id: 7
+      name: terms_acknowledgment
+      label: Terms and Conditions
+      hint: I have read the session terms including rescheduling, delivery timeline, and usage rights.
+      type: select_one
+      options:
+      - I agree to the terms and conditions
+      - I do not agree
+      required: true
+    - id: 8
+      name: photo_consent
+      label: Photo Use Consent
+      hint: May we share anonymized images from your session for portfolio or social media?
+      type: select_one
+      options:
+      - Yes, I consent to portfolio/social media use
+      - No, private gallery only
       required: true
     - id: 9
-      name: customer_nationality_details
-      label: Nationality Details
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else — location preferences, accessibility needs, or questions.
+      type: note
       options: []
       required: false

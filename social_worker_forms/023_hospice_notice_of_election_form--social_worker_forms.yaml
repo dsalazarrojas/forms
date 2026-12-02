@@ -1,61 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: Hospice Notice Of Election Form
+    title: Hospice Notice of Election Form
     pages:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Full legal name of the patient electing hospice care.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: patient_dob
+      label: Patient Date of Birth
+      hint: The patient's date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: patient_address
       label: Patient Address
-      hint: null
+      hint: Current address of the patient.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number where the patient or their representative can be reached.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Optional. An email address for correspondence about care.
       type: email
       options: []
       required: false
-    - id: 5
-      name: physician_name
-      label: Physician Name
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 6
-      name: physician_address
-      label: Physician Address
-      hint: null
+      name: election_effective_date
+      label: Election Effective Date
+      hint: The date hospice care begins under this election.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: primary_diagnosis
+      label: Primary Diagnosis
+      hint: The primary condition or diagnosis that qualifies the patient for hospice care.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: attending_physician
+      label: Attending Physician
+      hint: Full name of the patient's attending physician.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: attending_physician_phone
+      label: Attending Physician Phone
+      hint: Contact number for the attending physician.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 10
+      name: hospice_provider_name
+      label: Hospice Provider Name
+      hint: The hospice organization providing care.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: hospice_provider_phone
+      label: Hospice Provider Phone
+      hint: Contact number for the hospice provider.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: hospice_provider_address
+      label: Hospice Provider Address
+      hint: Mailing address of the hospice provider.
+      type: text
+      options: []
+      required: false
+    - id: 13
       name: care_wishes
       label: Care Wishes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: hospice_id
-      label: Hospice ID
-      hint: null
+      hint: Care preferences and goals the hospice team should honor, for example comfort priorities or symptom management choices.
       type: text
       options: []
       required: false
+    - id: 14
+      name: signer_name
+      label: Signer Name
+      hint: Full name of the person signing the election, either the patient or their legal representative.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: signer_role
+      label: Signer Role
+      hint: Whether the patient is signing, or a legal representative is signing on their behalf.
+      type: select_one
+      options:
+      - Patient
+      - Legal Representative
+      - Other
+      required: true
+    - id: 16
+      name: signature
+      label: Signature
+      hint: Type your full name to confirm the election of hospice care.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: signature_date
+      label: Signature Date
+      hint: The date the election was signed.
+      type: date
+      options: []
+      required: true

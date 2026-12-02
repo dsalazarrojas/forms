@@ -1,63 +1,31 @@
-# epic_elite_pre_launch_registration - Help Guide
+# Epic Elite Pre-Launch Registration — Help Guide
 
 ## Purpose
-The epic_elite_pre_launch_registration form is a comprehensive registration form designed for users to provide detailed information about themselves and their job roles within the company. The form is used to collect data for internal purposes only and is not intended for public use. It is essential to fill out the form accurately and completely to ensure that your data is up-to-date and can be used effectively.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form registers interest in the Epic Elite pre-launch program for business professionals. It is used by prospective participants to reserve a spot before public enrollment opens and by the program team to plan cohort size and communications. Each submission collects contact details, company and role information, and preferred region so the team can send tailored launch updates.
 
-1.  Ensure that you have all the necessary information required for the form.
-2.  Start by filling out the form with your company name.
-3.  Proceed to fill out the required fields (marked with an asterisk \*), which include:
-	* First name
-	* Last name
-	* Email
-	* Date of Birth
-	* Phone Number
-	* Country
-	* City
-	* State
-	* Zip Code
-	* Work Status
-	* Job Category
-	* Assigned Tool
-4.  You can skip the optional fields (not marked with an asterisk \*) if they are not relevant to you. These include:
-	* Job Title
-	* Job Description
-	* Job Type
-	* Work Location
-	* Job Description 2
-	* Date of Joining
-	* Job Status
-	* Date
-	* Time
-	* Address
-	* Work Status
-	* Assigned Tool 2
+## How to Complete This Form
+
+1. Enter your first name, last name, and work email. These are required for confirmation.
+2. Add optional details — phone, company, job title, and department — to help the team tailor your track.
+3. Choose your primary interest area and preferred location or region.
+4. Add address details only if you want physical materials; otherwise leave them blank and submit.
 
 ## Field-by-Field Explanation
 
-* **Company Name** (text, required): Enter your company name.
-* **First name** (text, required): Enter your first name.
-* **Last name** (text, required): Enter your last name.
-* **Email** (email, required): Enter your email address.
-* **Job Title** (text, optional): Enter your job title (if applicable).
-* **Job Description** (note, optional): Enter a description of your job.
-* **Job Category** (select one, required): Select the category of your job, which includes Sales, Support, and Development.
-* **Job Status** (select multiple, optional): Select your current job status, which includes Active, On leave, and Inactive.
-* **Job Type** (select one, optional): Select the type of your job, which includes Full-time and Contract.
-* **Work Location** (select one, optional): Select the location where you work, which includes New York, Los Angeles, and Chicago.
-* **Date of Birth** (date, required): Enter your date of birth in the format YYYY-MM-DD.
-* **Date of Joining** (date, optional): Enter the date you joined the company.
-* **Phone Number** (text, required): Enter your phone number.
-* **Job Description 2** (note, optional): Enter an additional description of your job.
-* **Date** (date, optional): Enter a date (format not specified).
-* **Time** (time, optional): Enter a time (format not specified).
-* **Address** (text, optional): Enter your address.
-* **Country** (text, required): Enter your country of residence.
-* **City** (text, required): Enter your city of residence.
-* **State** (text, required): Enter your state of residence.
-* **Zip Code** (text, required): Enter your zip code.
-* **Work Status** (select one, optional): Select your work status, which includes Active, On leave, and Inactive.
-* **Assigned Tool** (select one, required): Select the tool assigned to you, which includes chatjimmy and Other.
-* **Assigned Tool 2** (select one, optional): Select whether you have been assigned another tool, which includes Yes and No.
+* **First Name** — Your given name as it should appear on program communications. Required.
+* **Last Name** — Your family name. Required.
+* **Work Email** — Business email for pre-launch updates and confirmation. Required.
+* **Phone Number** — Optional mobile or work number with country code for urgent updates only.
+* **Company Name** — Organization you represent. Helps the team group participants by company.
+* **Job Title** — Current role, e.g., 'Marketing Manager'.
+* **Department** — Team or function, e.g., 'Marketing' or 'Sales'.
+* **Primary Interest Area** — Select the track closest to your goals: Sales and Business Development, Customer Support and Success, Product and Engineering, Marketing and Growth, Operations, or Other.
+* **Preferred Location or Region** — Choose Remote, New York, Los Angeles, Chicago, or Other. Select Other and add detail in Business Address if your city is not listed.
+* **Business Address** — Street address only if you want materials shipped.
+* **City** — City for your primary work location.
+* **Country** — Country of residence or business registration. Required for regional cohort planning.
+
+## Before Publishing
+
+Clarify what 'Epic Elite' actually includes before sharing this form — add a program description, dates, pricing or eligibility, and a link to terms and privacy policy. This trimmed version removed sensitive fields such as Date of Birth, ZIP code, and tool-assignment questions that are not needed for a pre-launch waitlist; do not re-add government ID or birth-date fields without a documented need and explicit consent. If you plan email marketing, add a separate opt-in checkbox ('I agree to receive launch updates') and store consent separately. Adding a file-upload or payment field is not needed at the interest stage and would increase friction. This form does not guarantee admission; state your selection or first-come criteria in the confirmation message.

@@ -1,309 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: Final Payment Form
+    title: Final Order Payment Form
     pages:
     - id: 1
-      name: final_payment_form_1
-      label: Final Payment Form 1
-      hint: null
+      name: order_id
+      label: Order ID
+      hint: Enter the order number or reference for the order you are paying the final balance on.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: final_payment_form_2
-      label: Final Payment
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: customer_name
+      label: Full Name
+      hint: Enter the name on the order, as it appears in your order confirmation email.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: amount
-      label: Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: tax_rate
-      label: Tax Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: total
-      label: Total
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 6
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: confirm_payment
-      label: Confirm Payment
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      - Option 10
-      - Option 11
-      - Option 12
-      - Option 13
-      - Option 14
-      - Option 15
-      - Option 16
-      - Option 17
-      - Option 18
-      - Option 19
-      - Option 20
-      - Option 21
-      - Option 22
-      - Option 23
-      - Option 24
-      - Option 25
-      - Option 26
-      - Option 27
-      - Option 28
-      - Option 29
-      - Option 30
-      - Option 31
-      - Option 32
-      - Option 33
-      - Option 34
-      - Option 35
-      - Option 36
-      - Option 37
-      - Option 38
-      - Option 39
-      - Option 40
-      - Option 41
-      - Option 42
-      - Option 43
-      - Option 44
-      - Option 45
-      - Option 46
-      - Option 47
-      - Option 48
-      - Option 49
-      - Option 50
-      - Option 51
-      - Option 52
-      - Option 53
-      - Option 54
-      - Option 55
-      - Option 56
-      - Option 57
-      - Option 58
-      - Option 59
-      - Option 60
-      - Option 61
-      - Option 62
-      - Option 63
-      - Option 64
-      - Option 65
-      - Option 66
-      - Option 67
-      - Option 68
-      - Option 69
-      - Option 70
-      - Option 71
-      - Option 72
-      - Option 73
-      - Option 74
-      - Option 75
-      - Option 76
-      - Option 77
-      - Option 78
-      - Option 79
-      - Option 80
-      - Option 81
-      - Option 82
-      - Option 83
-      - Option 84
-      - Option 85
-      - Option 86
-      - Option 87
-      - Option 88
-      - Option 89
-      - Option 90
-      - Option 91
-      - Option 92
-      - Option 93
-      - Option 94
-      - Option 95
-      - Option 96
-      - Option 97
-      - Option 98
-      - Option 99
-      - Option 100
-      required: false
-    - id: 9
-      name: confirm
-      label: Confirm
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address you used when placing the order. We send your payment receipt to this address.
       type: email
       options: []
       required: true
-    - id: 11
+    - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Optional. Provide a phone number in case we need to reach you about this payment.
       type: text
       options: []
       required: false
-    - id: 12
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
+    - id: 5
+      name: billing_address
+      label: Billing Address
+      hint: Optional. The street address associated with this payment, if it differs from your shipping address.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: amount_due
+      label: Amount Due
+      hint: Enter the outstanding balance on this order before tax.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: tax_rate
+      label: Tax Rate
+      hint: Optional. Enter the applicable tax rate as a percentage, for example 8.25.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: total_due
+      label: Total Due
+      hint: Enter the final amount to be charged including any tax. This should match the total on your invoice.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: payment_method
+      label: Payment Method
+      hint: Select how you would like to pay the final balance.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: payment_method2
-      label: Payment Method 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: confirm_payment_method2
-      label: Confirm Payment Method 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
-      name: payment_method3
-      label: Payment Method 3
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: confirm_payment_method3
-      label: Confirm Payment Method 3
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: date
-      label: Date
-      hint: null
+      - Credit Card
+      - PayPal
+      - Bank Transfer
+      - Check
+      - Other
+      required: true
+    - id: 10
+      name: payment_date
+      label: Payment Date
+      hint: Optional. Enter the date the payment was or will be made.
       type: date
       options: []
       required: false
-    - id: 19
-      name: time
-      label: Time
-      hint: null
+    - id: 11
+      name: payment_time
+      label: Payment Time
+      hint: Optional. Enter the time the payment was or will be made.
       type: time
       options: []
       required: false
-    - id: 20
-      name: confirm_time
-      label: Confirm Time
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: address
-      label: Address
-      hint: null
+    - id: 12
+      name: notes
+      label: Additional Notes
+      hint: Optional. Add any details that will help us apply your payment to the right order.
       type: text
       options: []
       required: false
-    - id: 22
-      name: confirm_address
-      label: Confirm Address
-      hint: null
+    - id: 13
+      name: confirm_submission
+      label: Confirm Submission
+      hint: Please confirm that the amounts above match your order before submitting.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: confirm_payment
-      label: Confirm Payment
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      - Yes, the amounts are correct
+      - No, let me review my entries
+      required: true

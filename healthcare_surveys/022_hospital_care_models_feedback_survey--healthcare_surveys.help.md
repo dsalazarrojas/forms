@@ -1,43 +1,23 @@
-# Hospital Care Models Feedback Survey - Help Guide
+# Hospital Care Models Feedback Survey
 
-### ### How To Complete This Form
+## Purpose
 
-To complete this form, follow these steps:
+This survey collects patient and family feedback on a specific hospital care model, such as General Medicine, General Surgery, or Outpatient Care, so the hospital can see how each model performs. Patients or their caregivers complete it after receiving care, rating medical care, service delivery, and overall satisfaction, and may add comments. The results are used internally for quality improvement; no patient name or medical history is collected.
 
-1. Select the category of the hospital care model you experienced (e.g., General Medicine, General Surgery, or Other).
-2. Provide a brief description of your experience.
-3. Rate your experience in terms of care (e.g., 1-10).
-4. Rate the service delivery of your experience (e.g., 1-10).
-5. Rate your overall experience (e.g., Positive, Negative, Neutral).
-6. Indicate if you would recommend this care model to others (True or False).
-7. Provide any additional comments about your experience.
-8. Select the category of your experience (again, this field is likely to be a duplicate and can be ignored).
-9. Enter the ID of the assigned tool, if applicable.
-10. Enter the name of the assigned user, if applicable.
-11. Enter the ID of this form submission (not applicable to users).
-12. Select the assigned tool, if applicable (likely to be the same as field 8).
-13. Record the date and time when you created this survey submission (not applicable to users).
-14. Record the date and time when you last updated this survey submission (not applicable to users).
-15. Enter the name of the user who created this survey submission (not applicable to users).
-16. Enter the name of the user who last updated this survey submission (not applicable to users).
+## Field Guide
 
-### Field-by-Field Explanation
+- **Care Model** — Select the hospital care model you received care under. Required.
+- **Date of Care** — The date you received care under this model. Optional.
+- **Rating of Care** — Rate the medical care you received from 1 (poor) to 10 (excellent). Required.
+- **Service Delivery Rating** — Rate how smoothly services were delivered, from 1 (poor) to 10 (excellent). Required.
+- **Overall Satisfaction Rating** — Rate your overall satisfaction with the care model, from 1 (dissatisfied) to 10 (very satisfied). Required.
+- **Overall Experience** — Choose the word that best describes your experience: Positive, Neutral, or Negative. Required.
+- **Would You Recommend This Care Model?** — Say whether you would recommend this care model to family or friends. Required.
+- **Additional Comments** — Anything else you want to share, including what worked well and what could improve. Optional.
 
-* **Category** (General Medicine, General Surgery, Other): Select the category of the hospital care model you experienced.
-* **Description**: Provide a brief description of your experience with the hospital care model.
-* **Care Experience** (number 1-10): Rate your experience in terms of care, with 1 being the lowest and 10 being the highest.
-* **Service Delivery** (number 1-10): Rate the service delivery of your experience, with 1 being the lowest and 10 being the highest.
-* **Patient Satisfaction** (number 1-10): Rate your experience in terms of patient satisfaction, with 1 being the lowest and 10 being the highest.
-* **Overall Experience** (Positive, Negative, Neutral): Select the overall quality of your experience (Positive, Negative, or Neutral).
-* **Recommended** (True, False): Indicate if you would recommend this care model to others (True or False).
-* **Comments**: Provide any additional comments or feedback about your experience.
-* **Category** (again): This field is likely to be a duplicate and can be ignored.
-* **Assigned Tool**: Enter the ID of the assigned tool, if applicable.
-* **Assigned User**: Enter the name of the assigned user, if applicable.
-* **Form ID**: This field is not applicable to users.
-* **Output File**: This field is not applicable to users.
-* **Assigned Tool** (again): This field is likely to be the same as field 15.
-* **Created At**: This field records the date and time when you created this survey submission (not applicable to users).
-* **Updated At**: This field records the date and time when you last updated this survey submission (not applicable to users).
-* **Created By**: This field records the name of the user who created this survey submission (not applicable to users).
-* **Updated By**: This field records the name of the user who last updated this survey submission (not applicable to users).
+## Before Publishing
+
+- Keep the survey anonymous: the form does not ask for a name, and the instructions should not request one.
+- Do not ask for diagnosis or treatment details in **Additional Comments** unless your team is approved to collect clinical feedback.
+- Present this as an internal quality improvement survey, not as a regulated patient experience or safety reporting channel.
+- Review the options under **Care Model** so they match the models your hospital actually offers.

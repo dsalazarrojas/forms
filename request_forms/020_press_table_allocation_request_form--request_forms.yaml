@@ -4,108 +4,89 @@ inputSchema:
     title: Press Table Allocation Request Form
     pages:
     - id: 1
-      name: press_table_allocation_request_form_page_1
-      label: Press Table Allocation Request Form
-      hint: null
+      name: press_contact_name
+      label: Press Contact Name
+      hint: The name of the press person requesting the table.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: press_table_allocation_request_form_page_2
-      label: Press Table Request
-      hint: null
-      type: select_one
-      options:
-      - Table 1
-      - Table 2
-      - Table 3
-      - Table 4
-      - Table 5
-      required: false
+      name: outlet_name
+      label: Outlet Name
+      hint: The media outlet or publication you represent.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: press_table_allocation_request_form_page_2
-      label: Press Table Preference
-      hint: null
-      type: select_multiple
-      options:
-      - Table 1
-      - Table 2
-      - Table 3
-      - Table 4
-      - Table 5
-      required: false
-    - id: 4
-      name: press_table_allocation_request_form_page_2
-      label: Press Table Preference (2)
-      hint: null
-      type: select_multiple
-      options:
-      - Table 1
-      - Table 2
-      - Table 3
-      - Table 4
-      - Table 5
-      required: false
-    - id: 5
-      name: press_table_allocation_request_form_page_2
-      label: Press Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: press_table_allocation_request_form_page_2
+      name: event_name
       label: Event Name
-      hint: null
+      hint: The event for which you are requesting the press table.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: press_table_allocation_request_form_page_2
+      required: true
+    - id: 4
+      name: media_type
       label: Media Type
-      hint: null
+      hint: Choose the type of coverage you will provide.
       type: select_one
       options:
       - Video
       - Photo
       - Audio
       - Live Stream
-      required: false
-    - id: 8
-      name: press_table_allocation_request_form_page_2
-      label: Time
-      hint: null
+      required: true
+    - id: 5
+      name: table_request
+      label: Preferred Press Table
+      hint: Select the table you would like to be allocated.
       type: select_one
       options:
-      - M
-      - T
-      - A
+      - Table 1
+      - Table 2
+      - Table 3
+      - Table 4
+      - Table 5
+      required: true
+    - id: 6
+      name: table_preferences
+      label: Additional Table Preferences
+      hint: Select any other tables that would work if your first choice is taken.
+      type: select_multiple
+      options:
+      - Table 1
+      - Table 2
+      - Table 3
+      - Table 4
+      - Table 5
       required: false
-    - id: 9
-      name: press_table_allocation_request_form_page_2
-      label: Email
-      hint: null
+    - id: 7
+      name: time_of_day
+      label: Preferred Time of Day
+      hint: When during the event will you need the table?
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      required: false
+    - id: 8
+      name: email
+      label: Email Address
+      hint: We will send confirmation of your allocation to this address.
       type: email
+      options: []
+      required: true
+    - id: 9
+      name: phone_number
+      label: Phone Number
+      hint: A number where the event coordinator can reach you on the day.
+      type: text
       options: []
       required: false
     - id: 10
-      name: press_table_allocation_request_form_page_2
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: press_table_allocation_request_form_page_2
-      label: Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: press_table_allocation_request_form_page_2
-      label: Comment
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add any other information about your coverage or setup needs.
       type: text
       options: []
       required: false

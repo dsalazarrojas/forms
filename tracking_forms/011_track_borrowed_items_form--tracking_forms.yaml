@@ -1,38 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: Track Borrowed Items Form
+    title: Borrowed Items Tracking Form
     pages:
     - id: 1
-      name: form_category
-      label: Tracking Forms
-      hint: null
-      type: select_multiple
-      options:
-      - Tracking Forms,Librarian Forms
-      - Other
-      required: false
-    - id: 2
-      name: form_description
-      label: Description
-      hint: null
+      name: borrower_name
+      label: Borrower Name
+      hint: Full name of the student or employee borrowing the item.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: borrower_email
+      label: Borrower Email
+      hint: School or work email for reminders and return notices.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: form_input_1
-      label: Easily keep track of items that students/employee check out from the
-        classroom/office with a clean borrowed items form.
-      hint: null
+      name: borrower_group
+      label: Class or Department
+      hint: Class, team, or department the borrower belongs to.
       type: text
       options: []
       required: false
     - id: 4
-      name: form_input_2
-      label: Items
-      hint: null
+      name: item_description
+      label: Item Description
+      hint: What is being borrowed, for example laptop cart key or science kit B.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: item_id
+      label: Item ID or Barcode
+      hint: Inventory tag or barcode if the item has one; leave blank if not.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: quantity
+      label: Quantity Borrowed
+      hint: Number of units taken in this transaction.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: date_borrowed
+      label: Date Borrowed
+      hint: Date the item was checked out.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: due_date
+      label: Due Date
+      hint: When the item is expected back.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: item_condition_out
+      label: Condition at Checkout
+      hint: Condition when borrowed.
       type: select_one
       options:
-      - Items
-      - Other
+      - New
+      - Good
+      - Fair
+      - Needs repair
+      required: true
+    - id: 10
+      name: issued_by
+      label: Issued By
+      hint: Name of the staff member who handed out the item.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: purpose_notes
+      label: Purpose or Notes
+      hint: Optional note about intended use or special handling.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: return_status
+      label: Return Status
+      hint: Update this when the item comes back.
+      type: select_one
+      options:
+      - Still out
+      - Returned on time
+      - Returned late
+      - Overdue
+      - Lost or damaged
       required: false

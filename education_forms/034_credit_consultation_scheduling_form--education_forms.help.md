@@ -1,53 +1,33 @@
-# credit_consultation_scheduling_form - Help Guide
+# Academic Credit Consultation Request - Help Guide
+
 ## Purpose
-This form is used to schedule a credit consultation with a customer. It collects relevant information about the customer, consultation schedule, and other necessary details for a successful consultation.
+
+This form lets students book a one-on-one consultation with an academic advisor about course credit: transferring credits from another school, checking degree progress, or planning credit recovery and dual-enrollment options. It is used by current and incoming students who want a documented advising appointment instead of a walk-in question. It collects your contact details, program, the credit topic to discuss, and your scheduling preferences.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the customer's name in the "customer_name" field.
-2. Select the type of credit from the "credit_type" dropdown menu (e.g., Cash, Credit Card, Loan).
-3. Choose a date and time for the consultation using the "schedule_date" and "schedule_time" fields.
-4. Enter the consultant's name in the "consultant_name" field.
-5. Provide the customer's contact number in the "contact_number" field.
-6. Add any additional notes about the consultation in the "note" field.
-7. Enter the customer's email address in the "email" field.
-8. Enter the customer's address in the "customer_address" field.
-9. Select the location for the consultation in the "schedule_location" field.
-10. Choose the assigned user for the consultation in the "assigned_user" field.
-11. Select the tool to be used for the consultation in the "assigned_tool" field.
-12. Enter the start time and end time of the consultation in the "schedule_date_time" and "schedule_end_time" fields.
-13. Set the duration of the consultation in the "schedule_duration" field.
-14. Enter the customer's ID in the "customer_id" field.
-15. Set the status of the consultation to "Scheduled", "Completed", or "Cancelled" using the "credit_consultation_status" field.
-16. Enter the start time of the consultation in the "schedule_start_time" field.
-17. Enter any additional message for the customer in the "customer_message" field.
-18. Enter the end time of the consultation in the "schedule_end_time" field.
-19. Enter the ID of the credit consultation in the "credit_consultation_id" field.
-20. Set the date of the credit consultation in the "credit_consultation_date" field.
+1. Fill in your name, email, and program or major so the right advisor is assigned.
+2. Pick the consultation topic that best matches your situation, and add details such as the sending school if you are transferring credits.
+3. Choose a preferred date and time-of-day window plus a meeting format. The advising office confirms the exact appointment by email.
+4. Tell the advisor what you would like them to prepare, then submit.
 
 ## Field-by-Field Explanation
 
-* **customer_name** (Text, Required): Enter the customer's name.
-* **credit_type** (Select One, Required): Choose the type of credit (e.g., Cash, Credit Card, Loan).
-* **schedule_date** (Date, Required): Choose a date for the consultation.
-* **schedule_time** (Time, Required): Choose a time for the consultation.
-* **consultant_name** (Text, Required): Enter the consultant's name.
-* **contact_number** (Text, Required): Enter the customer's contact number.
-* **note** (Note, Required): Add any additional notes about the consultation.
-* **email** (Email, Required): Enter the customer's email address.
-* **customer_address** (Text, Required): Enter the customer's address.
-* **schedule_location** (Text, Required): Select the location for the consultation.
-* **assigned_user** (Text, Required): Choose the assigned user for the consultation.
-* **assigned_tool** (Text, Required): Select the tool to be used for the consultation.
-* **schedule_date_time** (Date, Required): Choose a date and time for the consultation.
-* **customer_id** (Text, Required): Enter the customer's ID.
-* **credit_consultation_status** (Select One, Required): Set the status of the consultation to "Scheduled", "Completed", or "Cancelled".
-* **schedule_start_time** (Time, Required): Enter the start time of the consultation.
-* **customer_message** (Text, Required): Enter any additional message for the customer.
-* **schedule_end_time** (Time, Required): Enter the end time of the consultation.
-* **schedule_duration** (Number, Required): Set the duration of the consultation.
-* **credit_consultation_id** (Text, Required): Enter the ID of the credit consultation.
-* **credit_consultation_date** (Date, Required): Set the date of the credit consultation.
+* **Student Full Name** (text, required): Identifies you and lets the advisor pull up your record.
+* **Student ID Number** (text, optional): Speeds up record lookup if you already have one; new students can leave it blank.
+* **Email Address** (email, required): Where your appointment confirmation and preparation checklist are sent.
+* **Phone Number** (text, optional): A faster channel if your appointment needs to move.
+* **Program or Major** (text, required): Routes you to the advisor for your program.
+* **Consultation Topic** (select one, required): Tells the advisor which rules and catalogs to have ready.
+* **Sending School or Institution** (text, optional): Required context when discussing transfer credits.
+* **Approximate Credits to Discuss** (number, optional): A rough count helps the advisor estimate evaluation time.
+* **Preferred Date** (date, required): Your first-choice date for the consultation.
+* **Preferred Time of Day** (select one, required): The office assigns an exact slot inside this window.
+* **Meeting Format** (select one, required): In person at the advising office, video call, or phone call.
+* **Transcript Ready to Share** (select one, recommended): If you have an unofficial transcript available, the advisor can do more in the first meeting.
+* **Questions for the Advisor** (text, optional): What you want prepared before you arrive.
+* **Additional Notes** (text, optional): Alternative dates or anything else the advisor should know.
 
-Note: All fields marked as "Required" must be filled in.
+## Before Publishing
+
+Connect this form to a real advising calendar before launch and publish how quickly students should expect confirmation, since unanswered requests damage trust faster than no form at all. State clearly that this books a conversation only: no credit awards, transfers, or graduation decisions happen through the form itself, and official evaluations follow your institution's regular process. Submissions contain student education records, so restrict access to advising staff, follow your institution's records-retention policy, and delete requests once appointments are completed. Review the topic list each academic year so it matches the programs actually offered.

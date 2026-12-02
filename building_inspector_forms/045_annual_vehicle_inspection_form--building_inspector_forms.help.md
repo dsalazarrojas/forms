@@ -67,6 +67,15 @@ To complete this form, follow these steps:
 * Use the rating scales for condition ratings.
 * Describe defects or issues clearly in the "Defect Details" field.
 * Schedule re-inspections as necessary.
-* Sign and date the form as the inspector, indicating that you have completed it accurately. 
+* Sign and date the form as the inspector, indicating that you have completed it accurately.
 
-<figure: image of an annual vehicle inspection form, with arrows pointing to the various fields and rating scales.
+## Before publishing
+
+- **Align the ratings and result with your inspection standard**: The condition scale (Excellent/Good/Fair/Poor/Failed), the Inspection Result options (Pass, Fail, Conditional Pass), and the Defects Found levels (None/Minor/Major/Critical) are examples. Confirm they match the rating criteria your state or authority uses for annual vehicle inspections.
+- **Confirm the safety-feature list**: The working-features list (airbags, ABS, backup camera, and so on) is a sample. Update it to include every safety feature your inspection checklist covers, and keep the "None Working" option so a vehicle with no functional features can still be recorded.
+- **Handle pass/fail consequences carefully**: The form records results but does not itself issue a certificate or notice. Plan what happens after submission — who reviews failed inspections, how reinspection is scheduled, and who is notified — before going live.
+- **Verify VIN and registration data**: The form asks for the VIN, license plate, and state. Make clear to inspectors that these should be entered from the vehicle itself, not from memory, so records match the physical vehicle.
+- **Guard the vehicle and inspector data**: VINs, plate numbers, and owner names are identifying information. Restrict who can view submissions and store them securely.
+- **This is a template, not an official certificate**: It does not certify compliance with any inspection authority. A human reviewer should confirm the form's fields and wording match the requirements of your actual inspection program.
+
+Note: This help guide is based on the provided YAML fields, and explanations are provided for every field to make the user understand the purpose and usage of each field.

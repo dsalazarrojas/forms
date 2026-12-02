@@ -1,95 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: plumbing-services-billing-form
+    title: Plumbing Services Billing Form
     pages:
     - id: 1
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Enter the customer's full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: Enter the customer's email for the invoice
       type: email
       options: []
       required: false
     - id: 3
-      name: service_provider
-      label: Service Provider
-      hint: Enter the service provider name
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: service_description
-      label: Service Description
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Phone number where the customer can be reached
       type: text
       options: []
       required: false
+    - id: 4
+      name: service_address
+      label: Service Address
+      hint: Address where the plumbing work was performed
+      type: text
+      options: []
+      required: true
     - id: 5
+      name: service_description
+      label: Service Description
+      hint: Describe the plumbing work performed (e.g., leak repair, drain cleaning)
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: service_date
+      label: Service Date
+      hint: Date the service was performed
+      type: date
+      options: []
+      required: true
+    - id: 7
       name: service_cost
       label: Service Cost
-      hint: null
+      hint: Total cost of parts and labor before tax
       type: number
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 8
       name: payment_method
       label: Payment Method
-      hint: null
-      type: select_multiple
+      hint: How did the customer pay or plan to pay?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Cash
+      - Check
+      - Credit Card
+      - Bank Transfer
+      - Other
       required: false
-    - id: 7
-      name: payment_date
-      label: Payment Date
-      hint: null
+    - id: 9
+      name: payment_status
+      label: Payment Status
+      hint: Current status of this bill
+      type: select_one
+      options:
+      - Paid in Full
+      - Partially Paid
+      - Unpaid
+      - Overdue
+      required: true
+    - id: 10
+      name: payment_due_date
+      label: Payment Due Date
+      hint: When is payment due, if not already paid?
       type: date
       options: []
       required: false
-    - id: 8
-      name: payment_time
-      label: Payment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
     - id: 11
-      name: payment_notes
-      label: Payment Notes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 12
-      name: service_details
-      label: Service Details
-      hint: null
+      name: invoice_notes
+      label: Invoice Notes
+      hint: Any additional billing notes or warranty information
       type: text
       options: []
-      required: true
+      required: false

@@ -5,203 +5,100 @@ inputSchema:
     pages:
     - id: 1
       name: attendee_name
-      label: Attendee Name
-      hint: Enter your name as it appears on your badge
+      label: Full Name
+      hint: Enter your name as it should appear on your badge
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your primary email for confirmation and updates
       type: email
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: phone
+      label: Phone Number
+      hint: Enter a daytime phone number for event contact
+      type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: topic_interests
-      label: Topic interests
-      hint: Select all topics that interest you
-      type: select_multiple
-      options:
-      - Telemedicine
-      - Healthcare
-      - Medical
-      - Technology
-      - Other
+      name: organization
+      label: Organization or Practice
+      hint: Enter your employer, practice, or institution
+      type: text
+      options: []
       required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: Enter your phone number
-      type: text
-      options: []
+      name: professional_role
+      label: Professional Role
+      hint: Select the role that best describes you
+      type: select_one
+      options:
+      - Physician
+      - Nurse or advanced practice provider
+      - Telehealth coordinator or administrator
+      - IT or technical staff
+      - Student or trainee
+      - Other
       required: true
     - id: 6
-      name: consent
-      label: Consent
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: select_one
-      options:
-      - I consent to participate
-      - No consent
-      required: true
-    - id: 8
-      name: confirm_email
-      label: Confirm Email
-      hint: Enter your email
-      type: select_one
-      options:
-      - Confirm
-      - No confirm
-      required: true
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: topic_interests_2
-      label: Topic interests 2
-      hint: Select all prophets that interest you 2
+      name: topic_interests
+      label: Topics of Interest
+      hint: Select all topics you would like covered at the forum
       type: select_multiple
       options:
-      - Health
-      - Medical
-      - Technology
+      - Clinical best practices
+      - Technology and platforms
+      - Reimbursement and policy
+      - Patient engagement and equity
+      - Privacy and security
       - Other
       required: false
+    - id: 7
+      name: experience_level
+      label: Experience With Telemedicine
+      hint: Select your current level of experience with telemedicine
+      type: select_one
+      options:
+      - New to telemedicine
+      - Some experience
+      - Regular provider or user
+      - Program lead or administrator
+      required: false
+    - id: 8
+      name: dietary_accessibility
+      label: Dietary or Accessibility Needs
+      hint: List any dietary restrictions or accessibility accommodations you need
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: how_heard
+      label: How Did You Hear About the Forum?
+      hint: Select how you learned about this event
+      type: select_one
+      options:
+      - Colleague or employer
+      - Professional association
+      - Email announcement
+      - Social media or website
+      - Other
+      required: false
+    - id: 10
+      name: consent_acknowledgment
+      label: Registration Acknowledgment
+      hint: Confirm you understand this is a registration request and you will receive a confirmation
+      type: select_one
+      options:
+      - I understand this is a registration request and I will receive a confirmation with event details
+      required: true
     - id: 11
-      name: confirm_phone
-      label: Confirm Phone
-      hint: Enter your phone
-      type: select_one
-      options:
-      - Confirm
-      - No confirm
-      required: false
-    - id: 12
-      name: comments_2
-      label: Comments 2
-      hint: null
+      name: additional_comments
+      label: Additional Comments or Questions
+      hint: Add any questions for the organizers
       type: text
       options: []
-      required: false
-    - id: 13
-      name: confirm_phone_2
-      label: Confirm Phone 2
-      hint: Enter your phone
-      type: select_one
-      options:
-      - Confirm
-      - No confirm
-      required: false
-    - id: 14
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: confirm_email_2
-      label: Confirm Email 2
-      hint: Enter your email
-      type: select_one
-      options:
-      - Confirm
-      - No confirm
-      required: false
-    - id: 16
-      name: comments_3
-      label: Comments 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: confirm_comments
-      label: Confirm Comments
-      hint: Enter your comments
-      type: select_one
-      options:
-      - Confirm
-      - No confirm
-      required: false
-    - id: 18
-      name: comments_4
-      label: Comments 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: confirm_comments_2
-      label: Confirm Comments 2
-      hint: Enter your comments
-      type: select_one
-      options:
-      - Confirm
-      - No confirm
-      required: false
-    - id: 20
-      name: comments_5
-      label: Comments 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: confirm_comments_3
-      label: Confirm Comments 3
-      hint: Enter your comments
-      type: select_one
-      options:
-      - Confirm
-      - No confirm
-      required: false
-    - id: 22
-      name: comments_6
-      label: Comments 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: comments_7
-      label: Comments 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: comments_8
-      label: Comments 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: confirm_comments_4
-      label: Confirm Comments 4
-      hint: Enter your comments
-      type: select_one
-      options:
-      - Confirm
-      - No confirm
       required: false

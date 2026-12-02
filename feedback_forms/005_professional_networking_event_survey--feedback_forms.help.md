@@ -1,30 +1,30 @@
-# professional networking event survey - Help Guide
+# Professional Networking Event Attendee Feedback Survey — Help Guide
+
 ## Purpose
-This form is designed to collect feedback from attendees of a professional networking event. Your input will help us improve and refine future events.
+This survey collects feedback from attendees of our professional networking events so each edition is better than the last. It captures which session you attended, an overall rating, how valuable the connections were, and how well the event was run. Organizers use the responses to pick future formats, topics, and venues that match what attendees actually want.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
 
-*   Fill out the form with your honest and constructive feedback.
-*   Make sure to provide your name and contact information so we can respond to your feedback.
-*   Answer all questions honestly and to the best of your ability.
+1. Tell us which part of the event you attended.
+2. Rate the event overall from 1 (poor) to 5 (outstanding), then answer the quality questions.
+3. Share specific suggestions for future topics or formats in your own words.
+4. Leave contact details only if you are happy for us to follow up.
 
 ## Field-by-Field Explanation
 
-*   **Event type**: Please select the type of event you attended (e.g., conference, meetup, trade show, etc.).
-*   **Attendee name**: This is your name, which will be used to address your feedback and respond to any questions or comments.
-*   **Feedback**: Share your thoughts and experiences about the event. What did you think about the event? What were your favorite moments or aspects?
-*   **Suggestions**: If you have any suggestions for improvement, share them with us. This will help us refine and tailor future events to better meet your needs.
-*   **Event score**: Rate the event on a scale of 1-5, with 1 being the lowest and 5 being the highest, based on your overall experience.
-*   **Networking score**: Rate the quality of networking opportunities you had during the event, on a scale of 1-5.
-*   **Overall score**: Rate the event as a whole, considering all aspects, on a scale of 1-5.
-*   **Comments**: Share any additional comments or thoughts you have about the event.
-*   **Email address**: Enter your email address so we can contact you if we need more information or would like to follow up on your feedback.
-*   **Phone number**: This is your phone number. Please enter it if you would like us to contact you directly.
-*   **Comments**: If you have any additional comments or thoughts, please share them here.
+* **What is your name?** (`attendee_name`, text): Optional; helps us connect feedback to your registration.
+* **What is your email address?** (`email_address`, email): Only used to follow up on your comments if needed.
+* **Which part of the event did you attend?** (`event_format`, select_one): Breakfast mixer, evening reception, industry talk, speed networking, or several sessions.
+* **Overall, how would you rate the event?** (`overall_rating`, number): Required. 1 (poor) to 5 (outstanding).
+* **How would you rate the quality of the professional connections you made?** (`networking_quality`, select_one): Excellent to Poor — relevance of attendees and how introductions were facilitated.
+* **How well organized was the event?** (`organization_rating`, select_one): Covers check-in, timing, signage, and flow between activities.
+* **Did you leave with at least one useful new contact?** (`connections_made`, select_one): Several, one or two, or not yet.
+* **What topics, formats, or speakers would you like at future events?** (`future_topics`, text): Specific requests are easiest for us to book.
+* **Any other comments about the event?** (`additional_comments`, text): Anything else that worked well or should change.
 
-## Tips
+## Before publishing
 
-*   Please be honest and constructive with your feedback. Your input is valuable to us.
-*   If you have already provided feedback, please do not submit it again.
-*   We will use your feedback to improve and refine future events.
+- Send this survey within 48 hours of the event while impressions are fresh; response rates drop sharply after a week.
+- If results will be shared with sponsors or venue partners, strip attendee names and emails first unless each person consented.
+- Do not promise in the invitation email that every suggestion will be implemented — frame responses as planning input.
+- If you plan follow-up networking (contact lists, intros), say so explicitly at registration rather than through this survey.

@@ -15,37 +15,72 @@ inputSchema:
     title: Event Design Revision Request Form
     pages:
     - id: 1
-      name: event_design_revision_request_form
-      label: Event Design Revision Request Form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: client_feedback
-      label: client_feedback
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Enter the name of the client or person requesting the revision.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: event_design_revision_request_form
-      label: Event Design Revision Request Form
-      hint: null
-      type: note
+      required: true
+    - id: 2
+      name: requester_email
+      label: Email
+      hint: Enter an email address so the design team can reach you.
+      type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the event whose design is being revised.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: event_design_revision_request_form
-      label: Event Design Revision Request Form
-      hint: null
-      type: note
+      name: event_date
+      label: Event Date
+      hint: Enter the date of the event, if known.
+      type: date
       options: []
       required: false
     - id: 5
-      name: client_feedback
-      label: Client Feedback
-      hint: null
+      name: design_element
+      label: Design Element To Revise
+      hint: Select the part of the design that needs to change.
+      type: select_one
+      options:
+      - Color scheme
+      - Layout
+      - Typography
+      - Print materials
+      - Digital graphics
+      - Venue decor
+      - Other
+      required: true
+    - id: 6
+      name: revision_description
+      label: Revision Details
+      hint: Describe the requested changes clearly and specifically.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: revision_reason
+      label: Reason For Revision
+      hint: Briefly explain why the change is needed.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: deadlines
+      label: Deadline
+      hint: Enter the date by which the revision should be completed.
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other context or requirements for the revised design.
       type: text
       options: []
       required: false

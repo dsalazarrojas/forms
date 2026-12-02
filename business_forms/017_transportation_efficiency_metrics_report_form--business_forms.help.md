@@ -1,45 +1,28 @@
-# transportation_efficiency_metrics_report_form - Help Guide
-## Purpose
+# Transportation Efficiency Metrics Report Form - Help Guide
 
-This form is designed to collect data on transportation efficiency metrics for vehicles. The collected data can be used to optimize transportation routes, monitor vehicle performance, and identify areas for improvement.
+## Purpose
+This form collects a periodic summary of transportation efficiency for a fleet or route group. It is used by fleet managers, operations analysts, or dispatch supervisors to report distance, fuel or energy use, and on-time performance over a defined reporting period. The report helps leadership compare efficiency across periods, spot trends, and prioritize routing or maintenance improvements.
 
 ## How To Complete This Form
-
-1. Fill in the required fields: Vehicle Usage, Fuel Consumption, Route Efficiency, Travel Distance, Fuel Type, Vehicle Capacity, Start Date, End Date, Travel Time, Fuel Level, Vehicle Status, Comments, Notes, Email Address, and Vehicle ID.
-2. Select the correct options for Vehicle Type, Location, and Vehicle Model.
-3. Fill in the optional fields: Phone Number, Vehicle ID, Assigned User, Route ID, Department ID, Employee ID, Vehicle Driver, and Vehicle Model.
+1. Enter the report date, the start and end of the reporting period, and your name and email as the submitter.
+2. Specify the vehicle and fuel types covered, then report total distance traveled and total fuel or energy consumed, and optionally average efficiency and on-time rate.
+3. Add notes on route efficiency factors, maintenance or downtime impacts, and any methodology or units the reviewer needs to interpret the figures.
 
 ## Field-by-Field Explanation
+* **Report Date** (`report_date`, date, required): When this report is filed.
+* **Reporting Period Start** (`reporting_period_start`, date, required): First day of the period covered.
+* **Reporting Period End** (`reporting_period_end`, date, required): Last day of the period. Must not be before the start date.
+* **Submitted By** (`submitted_by`, text, required): Person or team accountable for the data in this report.
+* **Submitter Email** (`submitter_email`, email, required): Contact for follow-up questions.
+* **Vehicle Type** (`vehicle_type`, select_one, required): Fleet category this report aggregates.
+* **Primary Fuel Type** (`fuel_type`, select_one, required): Dominant energy source for these vehicles.
+* **Total Distance Traveled** (`total_distance`, number, required): Aggregate distance. Clarify miles vs. kilometers in Additional Notes.
+* **Total Fuel or Energy Consumed** (`fuel_consumed`, number, required): Aggregate consumption. Clarify gallons, liters, or kWh in Additional Notes.
+* **Average Fuel Efficiency** (`average_fuel_efficiency`, text, optional): Computed efficiency figure with units, e.g., "8.2 MPG".
+* **On-Time Performance** (`on_time_rate`, number, optional): Percentage of trips on schedule (0–100).
+* **Route Efficiency Notes** (`route_efficiency_notes`, text, optional): Narrative explaining detours, load factors, or routing changes that influenced efficiency.
+* **Maintenance or Downtime Notes** (`maintenance_issues`, text, optional): Downtime or breakdowns that affected availability or fuel use.
+* **Additional Notes** (`additional_notes`, text, optional): Data sources, calculation methods, or unit conventions.
 
-* **Transportation Efficiency Metrics**: Enter a brief description of the transportation efficiency metrics you want to track.
-* **Vehicle Usage**: Enter the number of times the vehicle has been used.
-* **Fuel Consumption**: Enter the amount of fuel consumed by the vehicle.
-* **Route Efficiency**: Enter a brief description of the route efficiency metrics you want to track.
-* **Travel Distance**: Enter the distance traveled by the vehicle.
-* **Fuel Type**: Select the type of fuel used by the vehicle (Gasoline, Diesel, Electric).
-* **Vehicle Capacity**: Select the capacity of the vehicle (Small, Medium, Large).
-* **Start Date**: Enter the start date of the transportation event.
-* **End Date**: Enter the end date of the transportation event.
-* **Travel Time**: Enter the travel time of the event.
-* **Fuel Level**: Enter the fuel level of the vehicle.
-* **Vehicle Status**: Select the status of the vehicle (Available, Maintenance, Broken).
-* **Comments**: Enter any additional comments about the transportation event.
-* **Notes**: Enter any additional notes about the transportation event.
-* **Email Address**: Enter the email address of the person submitting the form.
-* **Phone Number**: Enter the phone number of the person submitting the form.
-* **Vehicle ID**: Enter the ID number of the vehicle.
-* **Assigned User**: Enter the name of the user assigned to the vehicle.
-* **Route ID**: Enter the ID number of the route.
-* **Vehicle Type**: Select the type of vehicle (Truck, Bus, Train).
-* **Location**: Select the location of the vehicle (City, Town, Suburbs).
-* **Department ID**: Enter the ID number of the department.
-* **Employee ID**: Enter the ID number of the employee.
-* **Vehicle Driver**: Enter the name of the vehicle driver.
-* **Vehicle Model**: Select the model of the vehicle (Toyota, Ford, Chevrolet).
-* **Vehicle ID (Optional)**: If you have a vehicle ID, enter it here. If not, leave it blank.
-* **Assigned User (Optional)**: If you have an assigned user, enter their name here. If not, leave it blank.
-* **Route ID (Optional)**: If you have a route ID, enter it here. If not, leave it blank.
-* **Department ID (Optional)**: If you have a department ID, enter it here. If not, leave it blank.
-* **Employee ID (Optional)**: If you have an employee ID, enter it here. If not, leave it blank.
-* **Vehicle Driver (Optional)**: If you have a vehicle driver, enter their name here. If not, leave it blank.
-* **Vehicle Model (Optional)**: If you have a vehicle model, select it here. If not, leave it blank.
+## Before Publishing
+Make clear that figures are self-reported operational metrics, not certified regulatory or emissions compliance data — do not present the form as verifying fuel-economy standards, safety, or environmental compliance without qualified review and supporting documentation. Require submitters to state Units (miles vs. kilometers, gallons vs. liters vs. kWh) and data sources so reviewers are not left guessing, and validate that the period end is not before the start. Limit access to fleet performance data to staff who need it, retain reports per your operations record-retention schedule, and avoid collecting sensitive personal data (do not ask for driver license numbers, full vehicle identification numbers in bulk, or unrelated employee IDs). If you later add cost or driver-level fields, keep that data restricted and describe its use in your privacy notice.

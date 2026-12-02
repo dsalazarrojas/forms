@@ -1,29 +1,39 @@
-# electronic_communication_consent_form - Help Guide
+# Patient Electronic Communication Consent Form - Help Guide
+
 ## Purpose
-This form is designed to collect electronic communication consent from patients. It is used to gather information about how patients would like to receive communication from medical providers, such as emails, phone calls, or text messages.
+
+This form records a patient's decision about which electronic channels - email, text message, and the patient portal - the practice may use to contact them, and what kinds of messages are allowed on each. It is completed by the patient (or a parent or guardian) so that front-desk staff, nurses, and providers know exactly how appointment reminders, results, refill updates, billing notices, and practice news may be delivered. It also captures how much detail may be left in a voicemail, whether the patient accepts the privacy limits of email and texting, and a signed, dated record of that choice.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure that you have a clear understanding of your communication preferences as a patient.
-2. Fill in the patient name in the text field below.
-3. Choose how you would like to receive communication from us through the "Consent Method" dropdown menu.
-4. If you would like to be contacted by email, enter your email address in the "Email" field.
-5. If you would like to be contacted by phone, enter your phone number in the "Phone" field.
-6. If you have a portal ID that you would like to use for communication, enter it in the "Portal" field.
-7. Check the "HIPAA Compliance" box if you are compliant with HIPAA regulations.
-8. Select a date for your consent in the "Consent Date" field.
+1. Enter your full name and date of birth so this consent is matched to the right patient record.
+2. Tick every category of message you are comfortable receiving electronically.
+3. Select the channels staff may use, then fill in the matching contact details (email address, mobile number, portal username).
+4. Answer the voicemail question so staff know how much they can say if you miss a call.
+5. Read the risk acknowledgement carefully and choose the option that matches your decision.
+6. Record your overall consent decision, type your full name as your signature, and enter today's date.
 
 ## Field-by-Field Explanation
-- **Patient Name** (`patient_name`, text, required): Enter your name as it should be used for communication.
-- **Consent Method** (`consent_method`, select_one, optional): Choose how you would like to receive communication from us:
-  * email: Receive communication via email.
-  * text: Receive communication via text message.
-  * patient portal: Receive communication through the patient portal.
-  * phone: Receive communication via phone call.
-  * mail: Receive communication via mail.
-- **Email** (`email`, email, optional): Enter your email address if you have chosen to receive communication via email.
-- **Phone** (`phone`, text, optional): Enter your phone number if you have chosen to receive communication via phone call.
-- **Portal** (`portal`, text, optional): Enter your patient portal ID if you have chosen to receive communication through the patient portal.
-- **HIPAA Compliance** (`hipaa_compliance`, select_one, optional): Check this box if you are compliant with HIPAA regulations.
-- **Consent Date** (`consent_date`, date, optional): Select a date for your consent.
+
+* **Full Name**: Your name as it appears in our records, used to match this consent to your patient file.
+* **Date of Birth**: A second identifier so your preferences are never applied to another patient with a similar name.
+* **Types of Messages You Agree to Receive Electronically**: The specific categories (reminders, results, refills, billing, general news) you permit by electronic channel. "None" is a valid choice if you prefer phone and mail only.
+* **How May We Contact You?**: The channels staff may actually use for the categories you ticked. Selecting a channel without providing its details will delay your messages.
+* **Email Address**: Where emails are sent. Choose an inbox only you can read, since anyone with access to it may see your health information.
+* **Mobile Phone Number**: Used for text messages and calls. Required only if you selected those channels.
+* **Patient Portal Username**: Identifies your existing portal account for secure messages. Required only if you selected the portal.
+* **May We Leave a Voicemail?**: Controls how much detail staff may include when leaving a message: full details, name and callback number only, or no voicemail at all.
+* **Electronic Communication Risks**: Confirms you understand that email and text are not fully secure and can be seen by others who access your devices or accounts. You can choose to discuss security first or decline.
+* **Consent Decision**: Your overall choice: consent as selected above, or decline electronic messaging entirely (phone and postal mail only).
+* **Typed Signature**: Typing your full legal name acts as your electronic signature on this consent.
+* **Date of Consent**: The date you signed, kept with your signature in your record.
+
+## Tips
+
+* You can withdraw or change this consent at any time by telling staff in writing; changes take effect once processed.
+* Never send urgent medical questions by email or text - use the phone for anything time-sensitive.
+* Update this form whenever your email address, mobile number, or preferences change.
+
+## Before publishing
+
+Customize this template to match your practice's actual policies before enabling it. It does not by itself make your communications HIPAA-compliant or satisfy your security-rule obligations - review it with your compliance officer, and describe in your patient materials what safeguards (encryption, portal security, staff training) you actually have in place. Confirm which channels your systems genuinely support before offering them, state how long signed consents are retained, and add guardian consent fields if minors will use the form. Make sure patients have a documented way to withdraw consent, and never imply that electronic delivery of results is faster or medically preferable to other methods.

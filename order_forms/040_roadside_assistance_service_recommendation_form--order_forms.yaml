@@ -1,51 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: Roadside Assistance Service Recommendation Form
+    title: Roadside Assistance Recommendation Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
-      type: text
+      name: section_request
+      label: -- Breakdown Details --
+      hint: Tell us what happened and where you are so we can recommend the right service
+      type: note
       options: []
       required: false
     - id: 2
-      name: vehicle_info
-      label: Vehicle Information
-      hint: null
+      name: location
+      label: Current Location
+      hint: Your exact location, such as an address, mile marker, or highway exit
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: service_providers
-      label: Service Providers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: service_recommendations
-      label: Service Recommendations
-      hint: null
+      name: breakdown_type
+      label: Type of Breakdown
+      hint: What kind of help do you need
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: contact_info
-      label: Contact Information
-      hint: null
+      - Flat Tire
+      - Dead Battery
+      - Out of Fuel
+      - Locked Out
+      - Towing
+      - Mechanical Breakdown
+      - Accident
+      - Other
+      required: true
+    - id: 4
+      name: vehicle_details
+      label: Vehicle Make and Model
+      hint: E.g. Ford F-150
       type: text
+      options: []
+      required: true
+    - id: 5
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Year of the vehicle, if known
+      type: number
       options: []
       required: false
     - id: 6
-      name: notes
-      label: Notes
-      hint: null
+      name: issue_description
+      label: Description of the Issue
+      hint: A few words on what happened (noises, warning lights, damage)
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: section_contact
+      label: -- Your Contact Details --
+      hint: Who the dispatched provider should contact and how
       type: note
+      options: []
+      required: false
+    - id: 8
+      name: customer_name
+      label: Your Name
+      hint: The driver requesting assistance
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: customer_phone
+      label: Phone Number
+      hint: The number the provider should call on arrival
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: customer_email
+      label: Email Address
+      hint: Where we send your service recommendation
+      type: email
+      options: []
+      required: true
+    - id: 11
+      name: membership_number
+      label: Membership Number (optional)
+      hint: Your membership or policy number, if you have one
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: provider_preference
+      label: Preferred Provider (optional)
+      hint: Name a specific provider, or leave blank for the closest available
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the provider should know before arriving
+      type: text
       options: []
       required: false

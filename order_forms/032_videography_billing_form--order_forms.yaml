@@ -1,137 +1,130 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: videography_billing_form
+    title: Videography Billing Form
     pages:
     - id: 1
-      name: videography_billing_form_first_page
-      label: Videography Billing Form
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Full name of the client or business being billed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: videography_billing_form_client_info
-      label: client_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: videography_billing_form_client_email
-      label: client_email
-      hint: null
+      name: client_email
+      label: Client Email
+      hint: Email address where the invoice and receipts should be sent.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: billing_address
+      label: Billing Address
+      hint: Street address, city, and ZIP or postal code for the invoice.
+      type: text
       options: []
       required: false
     - id: 4
-      name: videography_billing_form_billing_info
-      label: billing_address
-      hint: null
+      name: project_description
+      label: Project Description
+      hint: Briefly describe the videography services this invoice covers, such as the event type, shoot dates, and deliverables.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: videography_billing_form_billing_info
-      label: billing_address
-      hint: null
-      type: text
+      name: invoice_date
+      label: Invoice Date
+      hint: Date this invoice is issued.
+      type: date
       options: []
       required: false
     - id: 6
-      name: videography_billing_form_payment_method
-      label: payment_method
-      hint: null
+      name: event_time
+      label: Shoot Time
+      hint: Start time of the shoot or event, if applicable.
+      type: time
+      options: []
+      required: false
+    - id: 7
+      name: subtotal
+      label: Subtotal
+      hint: Total cost of services before tax and discounts.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: tax_amount
+      label: Tax
+      hint: Sales tax or other applicable tax amount, if any.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: discount_amount
+      label: Discount
+      hint: Any discount applied to this invoice, if any.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: total_due
+      label: Total Due
+      hint: Final amount the client owes after tax and discounts.
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: payment_method
+      label: Payment Method
+      hint: How the client plans to pay this invoice.
       type: select_one
       options:
       - Stripe
       - PayPal
       - Square
+      - Bank Transfer
+      - Other
       required: true
-    - id: 7
-      name: videography_billing_form_total
-      label: total_cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: videography_billing_form_subtotal
-      label: subtotal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: videography_billing_form_tax
-      label: tax
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: videography_billing_form_discount
-      label: discount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: videography_billing_form_grand_total
-      label: grand_total
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 12
-      name: videography_billing_form_payment_status
-      label: payment_status
-      hint: null
+      name: payment_status
+      label: Payment Status
+      hint: Current status of this invoice in your billing workflow.
       type: select_one
       options:
-      - paid
-      - pending
-      - overdue
+      - Unpaid
+      - Paid
+      - Overdue
+      - Partial Payment
       required: true
     - id: 13
-      name: videography_billing_form_payment_terms
-      label: payment_terms
-      hint: null
+      name: payment_terms
+      label: Payment Terms
+      hint: Due date and any deposit or late-fee terms agreed with the client.
       type: text
       options: []
       required: false
     - id: 14
-      name: videography_billing_form_note
-      label: note
-      hint: null
-      type: note
+      name: client_notes
+      label: Client Notes
+      hint: Anything the client wants noted on the invoice.
+      type: text
       options: []
       required: false
     - id: 15
-      name: videography_billing_form_client_note
-      label: client_note
-      hint: null
+      name: internal_notes
+      label: Internal Notes (Staff Use)
+      hint: Bookkeeping or billing notes for your team; do not show this field to clients.
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: videography_billing_form_terms
-      label: terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: videography_billing_form_date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: videography_billing_form_time
-      label: time
-      hint: null
-      type: time
       options: []
       required: false

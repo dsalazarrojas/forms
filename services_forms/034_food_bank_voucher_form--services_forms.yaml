@@ -15,65 +15,99 @@ inputSchema:
     title: Food Bank Voucher Form
     pages:
     - id: 1
-      name: form_title
-      label: Food Bank Voucher Form
-      hint: null
+      name: voucher_number
+      label: Voucher Number
+      hint: The voucher number printed on this voucher, if one exists.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Food Bank
-      - Services
-      - Forms
-      required: false
+      name: issue_date
+      label: Issue Date
+      hint: Date the voucher was issued.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: expiry_date
+      label: Expiry Date
+      hint: Last date the voucher can be redeemed.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: client_name
+      label: Client Name
+      hint: Full name of the person the voucher is issued to.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: description
-      label: A Food Bank Voucher Form is a streamlined template that simplifies the
-        process of distributing essential goods.
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: description
-      label: It helps food banks manage and track their services efficiently, eliminating
-        any documentation chaos.
-      hint: null
-      type: note
+      name: household_size
+      label: Household Size
+      hint: Number of people in the household, if the voucher allowance is based on it.
+      type: text
       options: []
       required: false
     - id: 6
-      name: description
-      label: Become more organized and tackle hunger effectively with this customizable
-        tool.
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: form_description
-      label: A Food Bank Voucher Form is a streamlined template that simplifies the
-        process of distributing essential goods.
-      hint: null
+      name: client_id
+      label: Client Reference Number
+      hint: Internal client number, if your food bank assigns one.
       type: text
       options: []
       required: false
+    - id: 7
+      name: voucher_type
+      label: Voucher Type
+      hint: What this voucher is for.
+      type: select_one
+      options:
+      - Standard
+      - Emergency
+      - Holiday or Special
+      - Referral
+      required: true
     - id: 8
-      name: form_title
-      label: Food Bank Voucher Form
-      hint: null
+      name: item_bundle
+      label: Item Bundle or Allowance
+      hint: The food or goods this voucher is redeemable for.
+      type: select_one
+      options:
+      - Fresh Produce Bundle
+      - Pantry Staples Bundle
+      - Household Essentials Bundle
+      - Standard Weekly Allowance
+      - Other
+      required: true
+    - id: 9
+      name: pickup_location
+      label: Pickup Location
+      hint: Where the client will collect the goods, if you have more than one location.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: staff_name
+      label: Staff Name
+      hint: Staff member who issued the voucher.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: status
+      label: Voucher Status
+      hint: Current state of the voucher in your tracking workflow.
+      type: select_one
+      options:
+      - Active
+      - Redeemed
+      - Expired
+      - Void
+      required: true
+    - id: 12
+      name: notes
+      label: Staff Notes
+      hint: Notes for pickup staff, such as dietary restrictions or accessibility needs.
       type: text
       options: []
       required: false

@@ -1,95 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: lease_policy_understanding_survey
+    title: Lease Policy Understanding Survey
     pages:
     - id: 1
-      name: survey_title
-      label: Survey Title
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Street address of the rental unit the lease covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: survey_questions
-      label: Survey Questions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: tenant_name
+      label: Tenant Name
+      hint: Full name of the tenant completing this review.
+      type: text
+      options: []
+      required: true
     - id: 3
       name: landlord_name
-      label: Landlord Name
-      hint: null
+      label: Landlord or Property Manager Name
+      hint: Person or company responsible for the lease on the other side.
       type: text
       options: []
       required: false
     - id: 4
-      name: tenant_name
-      label: Tenant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: lease_start_date
       label: Lease Start Date
-      hint: null
+      hint: First day of the tenancy under the lease.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: lease_end_date
+      label: Lease End Date
+      hint: Last day of a fixed-term lease. Leave blank for a month-to-month tenancy.
       type: date
       options: []
       required: false
     - id: 6
-      name: lease_end_date
-      label: Lease End Date
-      hint: null
-      type: date
+      name: rent_amount
+      label: Monthly Rent Amount
+      hint: Rent due each month in whole currency units, excluding deposits and fees.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: lease_policy_url
-      label: Lease Policy URL
-      hint: null
-      type: text
+      name: lease_term_length
+      label: Lease Term Length
+      hint: Number of months or years in the fixed term. Leave blank if month-to-month.
+      type: number
       options: []
       required: false
     - id: 8
-      name: rent_amount
-      label: Rent Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: lease_term_length
-      label: Lease Term Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
       name: lease_term_unit
       label: Lease Term Unit
-      hint: null
+      hint: Unit that applies to the term length entered above.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Months
+      - Years
       required: false
-    - id: 11
+    - id: 9
       name: lease_term_type
       label: Lease Term Type
-      hint: null
+      hint: How the lease renews or ends when the initial term runs out.
+      type: select_one
+      options:
+      - Fixed Term, No Auto-Renewal
+      - Fixed Term with Automatic Renewal
+      - Month-to-Month
+      required: false
+    - id: 10
+      name: lease_policy_url
+      label: Lease Policy Document Link
+      hint: Web address where the full written lease or policy document can be viewed.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: policy_topics_reviewed
+      label: Policy Topics Reviewed With Tenant
+      hint: Select every policy section that was walked through with the tenant.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Rent, Due Dates, and Late Fees
+      - Maintenance and Repair Responsibilities
+      - Renewal and Termination Notice Periods
+      - Security Deposit Terms
+      - Pet, Smoking, and Guest Rules
+      - Utilities and Included Services
+      required: true
     - id: 12
+      name: understanding_confirmation
+      label: Tenant Understanding Confirmation
+      hint: The tenant's own statement after reviewing the topics above.
+      type: select_one
+      options:
+      - I Have Read and Understand the Reviewed Sections
+      - I Have Questions to Discuss Before Signing
+      - I Need More Time to Review
+      required: true
+    - id: 13
       name: lease_term_description
-      label: Lease Term Description
-      hint: null
+      label: Special Conditions or Notes
+      hint: Any special clauses discussed, such as furnished items, parking, or early termination terms.
       type: text
       options: []
       required: false

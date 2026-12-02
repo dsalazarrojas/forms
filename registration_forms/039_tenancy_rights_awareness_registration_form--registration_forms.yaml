@@ -6,214 +6,92 @@ inputSchema:
     - id: 1
       name: participant_name
       label: Participant Name
-      hint: null
+      hint: Enter your full name as you want it to appear on registration
       type: text
       options: []
       required: true
     - id: 2
       name: participant_email
       label: Participant Email
-      hint: null
+      hint: Enter the email where we can send event details and updates
       type: email
       options: []
       required: true
     - id: 3
       name: participant_phone
       label: Participant Phone
-      hint: null
+      hint: Enter a phone number where you can be reached about the session
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: why_joining
-      label: Why Joining
-      hint: null
+      name: participant_address_line_1
+      label: Address Line 1
+      hint: Enter your street address
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: other_reasons
-      label: Other Reasons
-      hint: null
+      name: participant_city
+      label: City
+      hint: Enter your city or locality
       type: text
       options: []
       required: false
     - id: 6
-      name: consent_updates
-      label: Receive Updates
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: participant_state
+      label: State or Province
+      hint: Enter your state, province, or region
+      type: text
+      options: []
+      required: false
     - id: 7
-      name: consent_newsletter
-      label: Receive Newsletter
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: participant_postcode
+      label: Postcode
+      hint: Enter your postal or ZIP code
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: participant_address_line_1
-      label: Address Line 1
-      hint: null
+      name: participant_country
+      label: Country
+      hint: Enter your country of residence
       type: text
       options: []
       required: false
     - id: 9
-      name: participant_address_line_2
-      label: Address Line 2
-      hint: null
-      type: text
-      options: []
+      name: preferred_language
+      label: Preferred Language
+      hint: Select the language you prefer for session materials
+      type: select_one
+      options:
+      - English
+      - Spanish
+      - French
+      - Other
       required: false
     - id: 10
-      name: participant_city
-      label: City
-      hint: null
+      name: why_joining
+      label: Why Are You Joining This Session
+      hint: Briefly describe what you hope to learn about tenancy rights
       type: text
       options: []
       required: false
     - id: 11
-      name: participant_state
-      label: State
-      hint: null
+      name: consent_updates
+      label: Receive Session Updates
+      hint: Select Yes to receive updates about this awareness session
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 12
-      name: participant_postcode
-      label: Postcode
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: participant_country
-      label: Country
-      hint: null
+      name: terms_agreement
+      label: Agreement to Terms and Privacy Notice
+      hint: Select Yes to confirm you have read and agree to the terms and privacy notice
       type: select_one
       options:
-      - 'Yes'
+      - 'Yes, I agree'
       - 'No'
       required: true
-    - id: 14
-      name: participant_zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: participant_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: participant_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: participant_other_contact
-      label: Other Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: participant_language
-      label: Language
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: participant_timezone
-      label: Time Zone
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: participant_timezone_offset
-      label: Time Zone Offset
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: participant_note
-      label: Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_agreed
-      label: Agreed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 23
-      name: participant_terms
-      label: Terms
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: participant_privacy_policy
-      label: Privacy Policy
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: participant_referrer
-      label: Referrer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: participant_referrer_phone
-      label: Referrer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: participant_referrer_email
-      label: Referrer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 28
-      name: participant_referrer_other
-      label: Referrer Other
-      hint: null
-      type: text
-      options: []
-      required: false

@@ -1,45 +1,28 @@
-<thinking>... internal checks to ensure the form is completed correctly, such as checking for duplicate participants and ensuring that a participant's address is correctly formatted before proceeding. ...<thinking>
-
 # Tenancy Rights Awareness Registration Form - Help Guide
+
 ## Purpose
-This form is intended for participants to register their awareness of tenancy rights, providing essential information for further communication and record keeping.
+
+This form registers participants for a tenancy rights awareness session. Organizers collect contact details, location for regional guidance, language preference, and the participant's learning goals so they can send the correct session materials and manage attendance. The form is for registration and communication, not for legal advice.
 
 ## How To Complete This Form
-1. Fill out the form completely and accurately.
-2. Enter your Participant Name, Email, and Phone.
-3. Select the correct address format (e.g., country, state, and postcode).
-4. Check the boxes for "Receive Updates" and "Receive Newsletter" according to your preferences.
-5. Select the correct language and time zone.
-6. Review the terms and conditions.
+
+Enter your name and email, then add your phone and address if you want location-specific materials or reminders. Choose your preferred language and briefly explain why you are joining. Select whether you want to receive updates and confirm agreement to the terms before submitting.
 
 ## Field-by-Field Explanation
-* **Participant Name**: <u>Enter your full name, as it will be used for communication purposes.</u>
-* **Participant Email**: <u>Enter a valid email address that we can use to contact you.</u>
-* **Participant Phone**: <u>Enter your phone number for further communication.</u>
-* **Why Joining**: <u>Explain your reason for joining the tenancy rights awareness program.</u>
-* **Other Reasons**: <u>Provide any additional reasons for joining (optional).</u>
-* **Receive Updates**: <u>Check this box to receive updates and news from us.</u>
-* **Receive Newsletter**: <u>Check this box to receive our newsletter with latest news and updates.</u>
-* **Address Line 1**: <u>Enter your address line 1 (street address or building number).</u>
-* **Address Line 2**: <u>Enter your address line 2 (apartment number or floor).</u>
-* **City**: <u>Enter your city name.</u>
-* **State**: <u>Select your state or region.</u>
-* **Postcode**: <u>Enter your postcode or zip code.</u>
-* **Country**: <u>Choose your country.</u>
-* **Zip**: <u>This field is for entering your zip code (if different from postcode).</u>
-* **Phone**: <u>Enter your phone number for further communication.</u>
-* **Email**: <u>This is a duplicate email field, please use the email field above.</u>
-* **Other Contact**: <u>Enter any other contact information.</u>
-* **Language**: <u>Select the language you prefer to communicate in.</u>
-* **Time Zone**: <u>Select your time zone.</u>
-* **Time Zone Offset**: <u>This field is for entering the time zone offset (if different from your time zone).</u>
-* **Note**: <u>Enter any additional notes or comments.</u>
-* **Agreed**: <u>Check this box to confirm you have read and agreed to our terms and conditions.</u>
-* **Terms**: <u>Check this box to confirm you have read and agreed to our privacy policy.</u>
-* **Privacy Policy**: <u>Check this box to confirm you have read and agreed to our privacy policy.</u>
-* **Referrer**: <u>Enter the name of the person who referred you (if applicable).</u>
-* **Referrer Phone**: <u>Enter the phone number of the person who referred you (if applicable).</u>
-* **Referrer Email**: <u>Enter the email of the person who referred you (if applicable).</u>
-* **Referrer Other**: <u>Enter any other contact information for the person who referred you (if applicable).</u>
 
-Note: This guide assumes that the form fields are as described in the inputSchema YAML. If there are any discrepancies or missing fields, please let me know to adjust the guide accordingly.
+* **Participant Name** (text, required): Enter your full name for the attendee list.
+* **Participant Email** (email, required): Enter the email where confirmations and session links should be sent.
+* **Participant Phone** (text, optional): Enter a phone number for urgent updates, such as venue changes.
+* **Address Line 1** (text, optional): Enter your street address if you want localized information.
+* **City** (text, optional): Enter your city to help organizers group attendees by region.
+* **State or Province** (text, optional): Enter your state or province for jurisdiction-specific context.
+* **Postcode** (text, optional): Enter your postal code for regional scheduling.
+* **Country** (text, optional): Enter your country, which determines which tenancy framework will be referenced.
+* **Preferred Language** (select one, optional): Choose English, Spanish, French, or Other for materials and interpretation.
+* **Why Are You Joining This Session** (text, optional): Briefly share your motivation, for example understanding deposit return or eviction process.
+* **Receive Session Updates** (select one, required): Select Yes to get reminders and follow-up resources, or No to register without further emails.
+* **Agreement to Terms and Privacy Notice** (select one, required): Select Yes to confirm you have read the event terms and privacy notice and consent to the use of your contact information for this event.
+
+## Before publishing
+
+This is an information session registration, not legal advice or representation — state clearly that the session provides general information and that attendees should seek qualified legal counsel for individual cases. Do not imply compliance with any tenancy law or government endorsement. Host the form securely, limit access to event staff, and explain how long you will retain registrations and how attendees can withdraw consent or correct their data. Review the terms and privacy notice for your jurisdiction and remove address fields if you do not need location-based grouping, to practice data minimization. Confirm that any follow-up emails honor the update preference selected.

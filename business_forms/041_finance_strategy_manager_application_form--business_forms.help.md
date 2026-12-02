@@ -1,47 +1,30 @@
-# finance_strategy_manager_application_form - Help Guide
+# Finance Strategy Manager Application - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from applicants for a finance strategy manager position.
+This form collects applications for the Finance Strategy Manager role. Recruiters use it to gather contact details, experience, education, and key skills plus a short motivation statement so they can screen candidates and invite qualified applicants to the next interview stage.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Fill in your personal information in the "Personal Information" section.
-2.  Provide your contact information in the "Contact Information" section.
-3.  Share your finance-related information in the "Finance Information" section.
-4.  Describe your experience in the "Experience" section.
-5.  List your education background in the "Education" section.
-6.  Upload your resume in the "Resume" section.
-7.  Provide references in the "References" section.
-8.  Summarize your job application in the "Job Application" section.
+1. Enter your full name, email, phone, current location, and an optional LinkedIn or portfolio link.
+2. Select your years of experience, highest degree, and key skill areas, then summarize why you are a good fit and provide a resume link or reference.
+3. Indicate your work authorization, confirm accuracy, and submit — you will receive a confirmation once the application is received.
 
 ## Field-by-Field Explanation
-- **Personal Information (Personal Information)**: Enter your name, email, and any other personal details relevant to your application.
-  * Type: text
-  * Required: false
-- **Contact Information (Contact Information)**: Enter your contact details such as phone number and address.
-  * Type: text
-  * Required: false
-- **Finance Information (Finance Information)**: Share any relevant finance-related experience or skills you have.
-  * Type: text
-  * Required: false
-- **Experience (Experience)**: Describe your relevant work experience, including job title, company, and duration.
-  * Type: text
-  * Required: false
-- **Education (Education)**: List your educational background, including degree, institution, and graduation date.
-  * Type: text
-  * Required: false
-- **Resume (Resume)**: Upload your resume in a text format or provide a link to a publicly accessible online resume.
-  * Type: text
-  * Required: false
-- **References (References)**: Provide names and contact information of your professional references.
-  * Type: text
-  * Required: false
-- **Job Application (Job Application)**: Summarize your motivation and qualifications for the finance strategy manager position.
-  * Type: text
-  * Required: false
+- **Full Name** (`full_name`, text, required): Name as on official documents.
+- **Email Address** (`email`, email, required): Email for all application correspondence.
+- **Phone Number** (`phone`, text, required): Best number to reach you.
+- **Current Location** (`location`, text, required): City and state or region where you are based.
+- **LinkedIn or Portfolio Link** (`linkedin_or_portfolio`, text, optional): URL to LinkedIn or portfolio.
+- **Years of Relevant Experience** (`years_experience`, select_one, required): Less than 2 years, 2-4, 5-7, 8-10, or More than 10 years.
+- **Highest Degree Earned** (`highest_degree`, select_one, required): Bachelor's, Master's, MBA, Doctorate, Professional Certification, or Other.
+- **Key Skills** (`relevant_skills`, select_multiple, required): Financial Planning and Analysis, Corporate Strategy, Mergers and Acquisitions, Budgeting and Forecasting, Risk Management, Data Analysis and Modelling, Treasury and Capital Management, Other.
+- **Why Are You a Good Fit for This Role?** (`cover_letter_summary`, text, required): Brief motivation and top achievements relevant to finance strategy.
+- **Resume Link or Upload Reference** (`resume_link`, text, required): Link to hosted resume or note on how you will provide it; hiring team will follow up if a file upload is needed.
+- **Work Authorization** (`work_authorization`, select_one, required): Yes, No, or Will Require Sponsorship.
+- **I Confirm My Information Is Accurate** (`consent`, select_one, required): Select I Confirm to certify accuracy.
 
 ## Tips
-* Ensure that you complete all required sections accurately and truthfully.
-* Use clear and concise language when filling out the form.
-* If you have any questions or need help, contact the form administrator or HR department.
-* Double-check your information before submitting the form.
+- Tailor the fit statement to this role rather than pasting a generic cover letter — two concrete achievements are more persuasive than a long paragraph.
+- Double-check that the resume link is publicly accessible or that you have told the team how you will send the file.
+
+## Before Publishing
+This is an application intake form only — submitting it does not guarantee an interview, offer, or specific compensation, and it is not a background or eligibility verification. Route applications to the hiring team only, include an equal-opportunity and privacy notice explaining retention and access, and ensure work-authorization wording matches your legal guidance for the hiring location. Do not request sensitive data such as government ID numbers, salary history beyond what local law permits, or financial account details on this form, and update skills and degree options to reflect the real requirements for this requisition.

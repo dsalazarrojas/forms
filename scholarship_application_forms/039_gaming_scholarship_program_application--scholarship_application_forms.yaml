@@ -4,179 +4,118 @@ inputSchema:
     title: Gaming Scholarship Program Application
     pages:
     - id: 1
-      name: gamer_name
-      label: gaming-scholarship-program-application-gamer-name
-      hint: null
+      name: applicant_first_name
+      label: First Name
+      hint: Enter your legal first name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: gaming_scholarship_program_application_address
-      label: gaming-scholarship-program-application-address
-      hint: null
+      name: applicant_last_name
+      label: Last Name
+      hint: Enter your legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: gaming_scholarship_program_application_email
-      label: gaming-scholarship-program-application-email
-      hint: null
+      name: applicant_email
+      label: Email Address
+      hint: Enter an email address where we can contact you about your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: gaming_scholarship_program_application_phone
-      label: gaming-scholarship-program-application-phone
-      hint: null
+      name: applicant_phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
       required: false
     - id: 5
-      name: gaming_scholarship_program_application_program
-      label: gaming-scholarship-program-application-program
-      hint: null
+      name: applicant_address
+      label: Mailing Address
+      hint: Enter your current street address, city, and state.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: current_school
+      label: Current School or University
+      hint: Enter the name of the school you currently attend or most recently attended.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: gpa
+      label: Current GPA
+      hint: Enter your current cumulative GPA (e.g., 3.5).
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: graduation_year
+      label: Expected Graduation Year
+      hint: Select your expected graduation year.
+      type: select_one
+      options:
+      - Class of 2026
+      - Class of 2027
+      - Class of 2028
+      - Class of 2029
+      - Class of 2030
+      required: false
+    - id: 9
+      name: gaming_platform
+      label: Primary Gaming Platform
+      hint: Select the platform you primarily compete on.
+      type: select_one
+      options:
+      - PC
+      - Console
+      - Mobile
+      - Multiple Platforms
+      required: true
+    - id: 10
+      name: primary_game
+      label: Primary Competitive Game or Title
+      hint: Enter the main game you compete in (e.g., League of Legends, Valorant).
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: team_affiliation
+      label: Team or Organization Affiliation
+      hint: Enter your team name, or write None if you compete independently.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: competitive_achievements
+      label: Competitive Achievements and Rankings
+      hint: Briefly describe your notable achievements, rankings, or tournament placements.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: personal_statement
+      label: Personal Statement
+      hint: In 300 to 500 words, explain why you deserve this scholarship and how it will support your education and gaming goals.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: transcript_consent
+      label: I authorize verification of my academic records
+      hint: Select Yes to confirm you authorize the committee to verify your GPA and enrollment.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 6
-      name: gaming_scholarship_program_application_scholarship
-      label: gaming-scholarship-program-application-scholarship
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: gaming_scholarship_program_application_essay
-      label: gaming-scholarship-program-application-essay
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: gaming_scholarship_program_application_essay_2
-      label: Gaming Scholarship Program Application Essay 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: gaming_scholarship_program_application_essay_3
-      label: Gaming Scholarship Program Application Essay 3
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: gaming_scholarship_program_application_date
-      label: gaming-scholarship-program-application-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: gaming_scholarship_program_application_time
-      label: gaming-scholarship-program-application-time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: gaming_scholarship_program_application_date
-      label: gaming-scholarship-program-application-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: gaming_scholarship_program_application_time
-      label: Gaming Scholarship Program Application Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: gaming_scholarship_program_application_date_1
-      label: gaming-scholarship-program-application-date-1
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 15
-      name: gaming_scholarship_program_application_date_2
-      label: Gaming Scholarship Program Application Date 2
-      hint: null
+      name: application_date
+      label: Application Date
+      hint: Enter the date you are submitting this application.
       type: date
       options: []
-      required: false
-    - id: 16
-      name: gaming_scholarship_program_application_time_1
-      label: gaming-scholarship-program-application-time-1
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: gaming_scholarship_program_application_time_2
-      label: Gaming Scholarship Program Application Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: gaming_scholarship_program_application_date_3
-      label: Gaming Scholarship Program Application Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: gaming_scholarship_program_application_time_3
-      label: Gaming Scholarship Program Application Time 3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: gaming_scholarship_program_application_date_4
-      label: Gaming Scholarship Program Application Date 4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: gamer_scholarship_program_application_date_5
-      label: Gamer Scholarship Program Application Date 5
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: gaming_scholarship_program_application_time_5
-      label: Gaming Scholarship Program Application Time 5
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: gamer_scholarship_program_application_date_6
-      label: Gamer Scholarship Program Application Date 6
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: gaming_scholarship_program_application_time_6
-      label: Gaming Scholarship Program Application Time 6
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: gamer_name_2
-      label: gaming-scholarship-program-application-gamer-name-2
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

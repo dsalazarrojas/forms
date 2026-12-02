@@ -1,44 +1,39 @@
-# pv_array_and_battery_commissioning_form - Help Guide
+# PV Array and Battery Commissioning Form - Help Guide
+
 ## Purpose
-This form is used to document the commissioning of a Photovoltaic (PV) array and battery system. It captures key details of the commissioning process, including system specifications, commissioning dates and locations, and commissioning personnel.
+This form records the commissioning of a photovoltaic (PV) array and battery storage system, so installers and service technicians can document that a new or serviced system was started, tested, and left in a known state. It captures system specifications, test results, safety check outcomes, and the personnel responsible, which supports warranty records, maintenance handoffs, and any follow-up work. Site owners and system operators keep the completed record with the other commissioning documentation for the installation.
 
 ## How To Complete This Form
-
-1. Enter the system details in the "PV System Details" field.
-2. Provide the commissioning date and location in the "Commissioning Date" and "Commissioning Location" fields.
-3. Specify the PV array size and battery capacity in the "PV Array Size" and "Battery Capacity" fields.
-4. Select the battery voltage and current in the "Battery Voltage" and "Battery Current" fields.
-5. Choose the system type and array size units in the "System Type" and "PV Array Size Units" fields.
-6. Select the commissioning type and status in the "Commissioning Type" and "Commissioning Status" fields.
-7. Provide any relevant commissioning notes in the "Commissioning Notes" field.
-8. Specify the commissioning personnel involved in the process in the "Commissioning Personnel" field.
-9. Enter any remarks or comments in the "Remarks" field.
+1. Fill the form out during commissioning, while test results are still fresh, rather than from memory afterwards.
+2. Complete every required field, marked with an asterisk (*).
+3. Only select a test in "Tests Completed" if it was actually carried out and passed; note anything that failed in "Commissioning Notes".
+4. Read the system's voltage and capacity ratings from the equipment nameplates rather than guessing.
+5. Have the responsible technician review the record before submitting.
 
 ## Field-by-Field Explanation
 
-* **PV Array And Battery Commissioning Form** (1): This is the title of the form.
-* **PV System Details** (2): Enter a brief description of the PV system, including its location and any other relevant details.
-* **Battery Details** (3): Enter a brief description of the battery, including its model and manufacturer.
-* **Commissioning Date** (4): Enter the date of commissioning of the PV array and battery system.
-* **PV Array Size** (5): Enter the size of the PV array, in units as specified by the "PV Array Size Units" field.
-* **Battery Capacity** (6): Enter the capacity of the battery.
-* **Inverter Size** (7): Enter the size of the inverter.
-* **Battery Voltage** (8): Enter the voltage of the battery.
-* **Battery Current** (9): Enter the current of the battery.
-* **PV Array Location** (10): Enter the location of the PV array.
-* **Commissioning Location** (11): Enter the location where the commissioning took place.
-* **Commissioning Notes** (12): Enter any additional notes or comments about the commissioning process.
-* **Battery Temperature Range** (13): Select the temperature range of the battery.
-* **Commissioning Type** (14): Select the type of commissioning process used.
-* **Commissioning Status** (15): Select the current status of the commissioning.
-* **Commissioning Notes** (16): Enter any additional notes or comments about the commissioning process.
-* **Commissioning Date And Time** (17): Enter the date and time of commissioning.
-* **System Type** (18): Select the type of PV array and battery system.
-* **PV Array Size Units** (19): Select the units used to specify the PV array size.
-* **Battery Model** (20): Enter the model of the battery.
-* **Battery Manufacturer** (21): Enter the manufacturer of the battery.
-* **System Status** (22): Select the current status of the system.
-* **Commissioning Personnel** (23): Enter the personnel involved in the commissioning process.
-* **Remarks** (24): Enter any additional remarks or comments.
+* **Installation Site Address** (`1`, text, required): Enter the street address where the system is installed so the record can be matched to the correct site.
+* **Commissioning Date** (`2`, date, required): Use the date the commissioning work was performed.
+* **Technician Name** (`3`, text, required): Name of the person who performed the commissioning.
+* **Company Name** (`4`, text, required): The installing or commissioning company responsible for the work.
+* **System Type** (`5`, single-select, required): Choose how the system connects to the grid: "Grid-Tied" (exports to the utility), "Off-Grid" (standalone), or "Hybrid" (battery-backed and grid-connected).
+* **PV Array Size (kW)** (`6`, number, required): Total rated DC capacity of the array in kilowatts, from the module nameplates.
+* **Inverter Size (kW)** (`7`, number, required): Rated AC output of the inverter in kilowatts.
+* **Battery Capacity (kWh)** (`8`, number, required): Usable capacity of the battery in kilowatt-hours.
+* **Battery Voltage (V)** (`9`, number, required): Nominal DC voltage of the battery system in volts.
+* **Battery Model** (`10`, text, required): Model number or name printed on the battery.
+* **Battery Manufacturer** (`11`, text, required): Company that manufactured the battery.
+* **PV Array Location** (`12`, text, required): Where the array is mounted, such as rooftop, ground mount, or carport.
+* **Battery Location** (`13`, text, required): Where the battery is installed, such as a garage, basement, or outdoor enclosure.
+* **Observed Battery Temperature** (`14`, single-select, required): Record whether the battery's operating temperature during the session was low, medium, or high.
+* **Commissioning Type** (`15`, single-select, required): Select what this session covers: initial commissioning, re-commissioning, periodic retest, or troubleshooting.
+* **Commissioning Status** (`16`, single-select, required): The outcome of the session — in progress, passed, failed, or deferred.
+* **Tests Completed** (`17`, multi-select, required): Select every check that was performed and passed, including startup, ground fault detection, insulation resistance, grid connection, and battery charge/discharge cycles.
+* **Safety Checks Passed** (`18`, single-select, required): State whether the electrical and safety checks were passed before the system was left in service.
+* **Safety Notes** (`19`, text, optional): Record any hazards found, lockout/tagout actions, or safety concerns.
+* **System Status After Commissioning** (`20`, single-select, required): The operating state the system was left in — online, offline, or in maintenance.
+* **Commissioning Notes** (`21`, text, optional): Summarize what was verified and any follow-up work required.
+* **Remarks** (`22`, text, optional): Anything else that should be recorded about this commissioning.
 
-Note: This help guide is intended to be used as a reference for completing the form. Please review the form carefully and contact your supervisor or the relevant authorities if you have any questions or concerns.
+## Before publishing
+Before you publish this form, confirm who should complete it (licensed technicians only) and whether you need fields for the technician's license number or signature for your own records. A completed commissioning form documents the work that was done; it is not a code-compliance inspection, interconnection approval, or certificate that the installation meets local electrical codes, so the help text and any confirmation message must not claim otherwise. Electrical work on live PV and battery equipment is hazardous and should only be performed by qualified personnel following lockout/tagout procedures. If the form stores site addresses and technician contact details, restrict access and apply retention rules consistent with your warranty and record-keeping obligations.

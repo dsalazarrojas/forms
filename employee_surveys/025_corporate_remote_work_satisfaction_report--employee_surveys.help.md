@@ -1,39 +1,47 @@
-# corporate_remote_work_satisfaction_report - Help Guide
+# Corporate Remote Work Satisfaction Survey - Help Guide
+
 ## Purpose
-The corporate remote work satisfaction report is a tool to gather feedback from employees on their experiences and perceptions of remote work. This report aims to provide insights on areas of improvement and support for better employee experience and organizational growth.
+
+This survey gathers how employees experience remote and hybrid work — what helps, what grinds, and where the company's setup falls short. It covers collaboration, communication with management and peers, manager support, technology, work-life balance, culture, policy clarity, and whether contributions stay visible outside the office. HR and leadership use the results to adjust policies, tooling, and team practices between review cycles. Expect to spend about ten minutes; one response per employee per cycle.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Answer each question carefully and honestly.
-2. Provide detailed responses to each question.
-3. If you have any additional comments or suggestions, use the "Additional comments" field.
+1. Enter how many days per week you typically work remotely.
+2. Summarize your overall feeling about remote work in a sentence or two.
+3. Work through the topic questions: collaboration, communication, support, technology, balance, culture, policies, and visibility of your work.
+4. Give your 1-to-5 ratings for work-life balance, team satisfaction, and overall job satisfaction using the scales in each hint.
+5. List concrete suggestions that would improve remote work for you or the team.
+6. Add anything the questions missed, then submit.
 
 ## Field-by-Field Explanation
 
-* **Employee Survey Form**: This is the introduction to the form. Please fill out this section to start the survey.
-* **How do you feel about working remotely** (`remote_work_satisfaction`): This question asks about your feelings on working remotely. Provide your honest opinion.
-* **How many days do you work from home per week** (`work_from_home_frequency`): This question is about your work-from-home frequency. Please provide the number of days you work from home.
-* **Collaboration with team members** (`collaboration_with_team_members`): This question is about your collaboration with team members. Describe your experiences and challenges.
-* **Communication with management** (`communication_with_management`): This question is about your communication with management. Share your thoughts and concerns.
-* **Work life balance** (`work_life_balance`): This question is about your work-life balance. Describe how you manage your work and personal life.
-* **Company culture** (`company_culture`): This question is about your perception of the company culture. Share your thoughts and feelings.
-* **Remote work policies** (`remote_work_policies`): This question is about the company's remote work policies. Share your thoughts and concerns.
-* **Support from manager** (`support_from_manager`): This question is about the support you receive from your manager. Describe your experiences and challenges.
-* **Support from team** (`support_from_team`): This question is about the support you receive from your team members. Share your thoughts and feelings.
-* **Technology support** (`technology_support`): This question is about the technology support you receive. Describe your experiences and challenges.
-* **Communication with colleagues** (`communication_with_colleagues`): This question is about your communication with colleagues. Share your thoughts and feelings.
-* **Feedback and contribution** (`feedback_and_contribution`): This question is about your feedback and contribution. Describe your experiences and challenges.
-* **Overall work satisfaction** (`overall_work_satisfaction`): This question is about your overall work satisfaction. Provide your honest opinion.
-* **Suggestions for improvement** (`suggestions_for_improvement`): This question is about your suggestions for improvement. Provide any thoughts and ideas you have.
-* **Additional comments** (`additional_comments`): This section is for any additional comments or suggestions you have.
-* **Manager Survey** (`manager_survey`): This question is for your manager's feedback and rating. Please have them fill out this section.
-* **Team satisfaction** (`team_satisfaction`): This question is about your team's satisfaction. Share your thoughts and feelings.
-* **Work-life balance scale** (`work_life_balance_scale`): This question is about your work-life balance scale. Please rate it from 1-5.
-* **Work-life balance score** (`work_life_balance_score`): This question is about your work-life balance score. Please rate it from 1-5.
-* **Employee survey form rating** (`employee_survey_form_rating`): This question is about your rating of the form. Please rate it from 1-5.
+* **Overall, how do you feel about working remotely?** (`remote_work_satisfaction`, text, optional): A short summary of your experience so far.
+* **Days per week you work remotely** (`work_from_home_frequency`, number, required): Typical count; enter 5 if fully remote.
+* **Collaboration with team members** (`collaboration_with_team_members`, text, optional): What works and what gets harder when the team is distributed.
+* **Communication with management** (`communication_with_management`, text, optional): Whether priorities and decisions reach remote staff clearly.
+* **Communication with colleagues** (`communication_with_colleagues`, text, optional): Day-to-day peer information flow and anything lost while remote.
+* **Support from manager** (`support_from_manager`, text, optional): Guidance, check-ins, and backing received without being in an office.
+* **Support from team** (`support_from_team`, text, optional): Whether teammates help each other across locations.
+* **Technology support** (`technology_support`, text, optional): Equipment, connectivity, software access, and IT responsiveness.
+* **Work-life balance while remote** (`work_life_balance`, text, optional): How boundaries actually hold up week to week.
+* **Work-life balance rating (1-5)** (`work_life_balance_score`, number, optional): 1 unbalanced, 3 workable, 5 healthy boundaries most weeks.
+* **Connection to company culture** (`company_culture`, text, optional): Feeling included in rituals, recognition, and social life while remote.
+* **Remote work policies** (`remote_work_policies`, text, optional): Clarity and fairness of expectations on hours, availability, and office days.
+* **Visibility of your contributions** (`feedback_and_contribution`, text, optional): Whether your work is noticed and credited without being physically present.
+* **Team satisfaction rating (1-5)** (`team_satisfaction`, number, optional): 1 frustrated, 3 mixed, 5 very satisfied with remote teamwork.
+* **Overall job satisfaction rating (1-5)** (`work_satisfaction`, number, required): 1 dissatisfied, 3 neutral, 5 highly satisfied overall.
+* **Suggestions for improvement** (`suggestions_for_improvement`, text, optional): Concrete changes to tools, meetings, policies, or stipends.
+* **Additional comments** (`additional_comments`, text, optional): Anything not covered above.
 
 ## Tips
-* Be honest in your responses.
-* Provide as much detail as you can.
-* Use the additional comments section for any further thoughts or suggestions.
+
+* Be specific: "the Tuesday sync runs over and duplicates the written update" beats "meetings are bad."
+* Rate against a normal week, not your best or worst one.
+* Suggestions carry more weight when they name the problem and a realistic fix.
+* If you raise an urgent issue here, also follow the usual channel (IT ticket, manager, HR) rather than waiting for survey results.
+
+## Before Publishing
+
+Check whether responses are anonymous in this deployment before including anything sensitive; write as if your manager could read it if anonymity is not guaranteed. This survey informs workplace planning — it does not change any entitlements under your employment terms, and requests like equipment stipends or schedule changes still go through their own approval process. Keep client-confidential information out of your answers, and route active security or harassment concerns directly to the proper team instead of relying on this form. If you are fully onsite or your arrangement changes mid-cycle, answer for the arrangement that applies to most of the period.

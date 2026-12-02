@@ -1,7 +1,7 @@
 # Auto Repair Release Form - Help Guide
 ## Purpose
 
-The "Auto Repair Release Form" is a crucial document that ensures customer understanding and agreement on the vehicle's condition, repairs, and warranty after the job is completed. Please take a few minutes to carefully review and complete this form to ensure a smooth handover of your vehicle.
+A repair shop presents this form to a customer at vehicle pickup to document that the work was completed, the customer received their keys and personal belongings, and they release the shop from claims related to the completed repair. It records the customer's details, the vehicle and the repairs performed, the parts and labor warranty terms, and the customer's signed acknowledgment of the vehicle's condition at pickup. The signed form becomes the shop's record that the repair was accepted and that both parties agreed on any outstanding issues at handover.
 
 ## How To Complete This Form
 
@@ -23,7 +23,7 @@ The "Auto Repair Release Form" is a crucial document that ensures customer under
 * **Vehicle Year**: Enter the year of manufacture for your vehicle.
 * **Vehicle Make**: Enter the manufacturer of your vehicle.
 * **Vehicle Model**: Enter the model name of your vehicle.
-* **Vehicle Color**: Select the exterior color of your vehicle from the list provided.
+* **Vehicle Color**: Enter the exterior color of your vehicle.
 * **VIN**: Enter the Vehicle Identification Number (VIN) for your vehicle.
 * **License Plate Number**: Enter the current license plate number for your vehicle.
 * **Mileage In**: Enter the odometer reading at the time of drop-off.
@@ -48,3 +48,11 @@ The "Auto Repair Release Form" is a crucial document that ensures customer under
 * **Witness Signature**: If applicable, sign the form with your shop representative's signature.
 
 Remember to sign the form carefully and ensure that you understand each section before submission. If you have any questions or concerns, don't hesitate to ask your service advisor.
+
+## Before publishing
+- A release is governed by state law, and most states limit how much liability a repair shop can waive. Have the release and warranty language reviewed by legal counsel in each state where the shop operates before using this form.
+- In most states a release covers ordinary negligence but cannot waive liability for gross negligence, fraud, or willful misconduct. Make sure the Release Agreement wording does not claim a broader waiver than the law allows.
+- Auto-repair warranty terms are regulated in many states (including implied warranties that cannot be waived). Confirm the Parts and Labor Warranty options match the shop's actual published warranty and do not contradict state-mandated implied warranties.
+- The Work Completed Satisfactorily, Vehicle Condition, Personal Items Removed, and All Keys Received fields act as a final pickup checklist. Have the shop's own records confirm the vehicle condition before the customer signs, so the two do not conflict later.
+- The form collects a VIN and license plate number. Store the record under the shop's data-retention policy and restrict access to staff who need it for service and warranty claims.
+- The signature here is typed. Confirm your state accepts an electronic signature for a repair release and that the person signing is the customer (or an authorized representative) named on the form.

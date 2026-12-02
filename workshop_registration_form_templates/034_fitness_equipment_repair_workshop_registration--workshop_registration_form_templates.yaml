@@ -4,136 +4,113 @@ inputSchema:
     title: Fitness Equipment Repair Workshop Registration
     pages:
     - id: 1
-      name: workshop_registration
-      label: Workshop registration
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it should appear on the workshop roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: attendee_details
-      label: Attendee details
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: A working email address for confirmation and schedule updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: equipment_issues
-      label: Equipment issues
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional phone number in case of last-minute schedule changes.
       type: text
       options: []
       required: false
     - id: 4
-      name: session_preferences
-      label: Session preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: repair_shop
-      label: Repair shop
-      hint: null
-      type: select_one
-      options:
-      - gym
-      - repair shop
-      - training center
-      required: true
-    - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: organization
+      label: Organization or Facility
+      hint: Your gym, training center, or employer, if registering on behalf of a facility.
       type: text
       options: []
       required: false
-    - id: 8
-      name: date
-      label: Date
-      hint: null
+    - id: 5
+      name: workshop_location
+      label: Workshop Location
+      hint: Where you would like to attend the workshop.
+      type: select_one
+      options:
+      - Gym
+      - Repair Shop
+      - Training Center
+      - Other
+      required: true
+    - id: 6
+      name: preferred_date
+      label: Preferred Session Date
+      hint: The date you would like to attend.
       type: date
       options: []
       required: true
-    - id: 9
-      name: time
-      label: Time
-      hint: null
+    - id: 7
+      name: preferred_time
+      label: Preferred Session Time
+      hint: Your preferred workshop start time.
       type: time
+      options: []
+      required: false
+    - id: 8
+      name: equipment_type
+      label: Equipment to Bring
+      hint: The type of equipment you plan to bring for repair.
+      type: select_one
+      options:
+      - Treadmill
+      - Stationary Bike
+      - Elliptical
+      - Rower
+      - Strength Machine
+      - Other
+      required: true
+    - id: 9
+      name: equipment_brand_model
+      label: Brand and Model
+      hint: The make and model of the equipment, if you know it.
+      type: text
       options: []
       required: false
     - id: 10
-      name: session_time
-      label: Session time
-      hint: null
-      type: time
+      name: equipment_issue
+      label: Equipment Issue
+      hint: Describe the problem so instructors can prepare the right tools and parts.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: session_date
-      label: Session date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: skill_level
+      label: Experience Level
+      hint: Your level of experience with equipment repair so we can place you in the right group.
+      type: select_one
+      options:
+      - New to Equipment Repair
+      - Some Experience
+      - Experienced
+      required: true
     - id: 12
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: tools_and_parts
+      label: Tools and Parts Needed
+      hint: Any specific tools or replacement parts you plan to bring or hope to source at the workshop.
+      type: text
       options: []
       required: false
     - id: 13
-      name: confirm_email
-      label: Confirm email
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
+      name: emergency_contact
+      label: Emergency Contact Name
+      hint: Name of someone we can reach during the workshop.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: confirm_phone
-      label: Confirm phone
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 15
-      name: gym_equipment
-      label: Gym equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: repair_equipment
-      label: Repair equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: training_equipment
-      label: Training equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: comments
+      label: Additional Notes
+      hint: Anything else the organizers should know before the workshop.
+      type: text
+      options: []
       required: false

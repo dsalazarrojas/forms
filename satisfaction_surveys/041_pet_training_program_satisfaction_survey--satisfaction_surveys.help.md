@@ -1,41 +1,38 @@
 # Pet Training Program Satisfaction Survey - Help Guide
+
 ## Purpose
-The Pet Training Program Satisfaction Survey is designed to collect feedback and satisfaction data from individuals who have participated in our pet training program. Your input will help us understand what aspects of the program you enjoyed and where we can improve.
+
+This survey collects feedback from pet owners who completed a training class or program. It asks how satisfied you were with the trainer, the content, communication, and overall value, and what progress you noticed in your pet. Responses help the training team understand what is working and where to improve future classes.
 
 ## How To Complete This Form
-1. Please select the program title from the list below that you participated in.
-2. Fill out the required fields: Name, Email, and Phone.
-3. Select your rating for the program (Excellent, Good, Fair, Poor).
-4. Provide your overall experience with the program (Excellent, Good, Fair, Poor).
-5. Select the staff interaction level you experienced (Extremely Satisfied, Satisfied, Neutral, Dissatisfied, Extremely Dissatisfied).
-6. Choose the aspects of the program content you found valuable (Excellent, Good, Fair, Poor).
-7. Select the level of communication you experienced (Excellent, Good, Fair, Poor).
-8. Choose the schedule of the program (On Time, Sometimes, Late).
-9. Select the price level of the program (Reasonable, Expensive, Very Expensive).
-10. If you recommend this program to friends, select Yes or No.
-11. If you plan to attend another program, select Yes or No.
-12. Fill out the comments section with any additional comments or questions you may have.
+
+1. Enter the name of the program or class you attended so feedback is matched to the right session.
+2. Rate the program on overall quality, trainer helpfulness, content, communication, schedule, and value.
+3. Share whether you saw progress in your pet and whether you would recommend or re-enroll.
+4. Use the open fields to describe what you enjoyed most, what could be better, and any remaining questions. Your name and email are optional — you may submit anonymously.
 
 ## Field-by-Field Explanation
 
-* **Program Title**: Please select the program title from the list below that you participated in.
-* **Name**: Enter your full name as you would like it to be displayed on your survey response.
-* **Email**: Enter your email address to ensure we can contact you with any further questions or concerns.
-* **Phone**: Enter your phone number to enable us to contact you if needed.
-* **Program Rating**: Select your overall rating of the program (Excellent, Good, Fair, Poor).
-* **Overall Experience**: Select your overall experience with the program (Excellent, Good, Fair, Poor).
-* **Staff Interaction**: Choose the level of staff interaction you experienced (Extremely Satisfied, Satisfied, Neutral, Dissatisfied, Extremely Dissatisfied).
-* **Program Content**: Select the aspects of the program content you found valuable (Excellent, Good, Fair, Poor).
-* **Communication**: Select the level of communication you experienced (Excellent, Good, Fair, Poor).
-* **Schedule**: Choose the schedule of the program (On Time, Sometimes, Late).
-* **Price**: Select the price level of the program (Reasonable, Expensive, Very Expensive).
-* **Recommend**: If you recommend this program to friends, select Yes or No.
-* **Next Program**: If you plan to attend another program, select Yes or No.
-* **Comments**: Fill out the comments section with any additional comments or questions you may have.
-* **Program Questions**: Enter any questions or concerns you have about the program.
-* **Program Comments**: Enter any additional comments about the program.
-* **Phone of Contact**: Enter the name of the person who completed the survey.
-* **Email of Contact**: Enter the email address of the person who completed the survey.
-* **Phone of Contact**: Enter the phone number of the person who completed the survey. 
+* **Program Name**: The class title as it appeared on your schedule or receipt.
+* **Your Name**: Optional — include it only if you want your feedback linked to your enrollment.
+* **Email Address**: Optional — only if you want a reply from the program team.
+* **Overall Program Rating**: Your general satisfaction with the program from Excellent to Poor.
+* **Trainer Knowledge and Helpfulness**: How clearly the trainer taught and how well they supported you and your pet.
+* **Training Content and Materials**: Whether handouts, demonstrations, and homework were clear and practical.
+* **Communication Before and During the Program**: Clarity of scheduling, reminders, and answers to your questions.
+* **Class Schedule and Punctuality**: Whether sessions started on time and fit your availability.
+* **Value for Money**: Whether the cost felt appropriate for what was provided.
+* **Progress You Saw in Your Pet**: The change you observed in your pet's behavior or skills.
+* **Would You Recommend This Program to Others?**: Whether you would suggest it to another pet owner.
+* **Would You Enroll in Another Program With Us?**: Your interest in future classes.
+* **What Did You Enjoy Most?**: A highlight or favorite part of the experience.
+* **What Could We Improve?**: Concrete suggestions for the team.
+* **Any Other Comments or Questions**: Anything else you want the team to know.
 
-Note: Please fill out the required fields marked as required (asterisk: *) in order for the survey to be submitted successfully.
+## Before Publishing
+
+* **Keep responses anonymous by default.** Only ask for name and email as optional follow-up fields, and say so clearly. Do not tie survey answers to enrollment or payment records without consent.
+* **Do not promise outcomes.** This survey measures satisfaction and perceived progress, not a certified behavior result. Avoid language suggesting the program guarantees training success.
+* **Use results in aggregate.** Share summaries (e.g., "85% rated trainer helpfulness as Excellent/Good") rather than individual responses, and avoid publishing identifiable quotes without permission.
+* **Separate this from medical advice.** Pet training feedback is not a veterinary assessment; if a respondent reports a health or aggression concern, route it to the appropriate professional channel instead of answering in the survey.
+* **Review your question set before sending.** If you already collect program and trainer ratings elsewhere, remove any overlap so the survey stays short and completion rates stay high.

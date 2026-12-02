@@ -1,202 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: Mental Wellness Among Staff Survey
+    title: Staff Mental Wellness Survey
     pages:
     - id: 1
-      name: mental_wellness_among_staff_survey_1
-      label: mental_wellness_among_staff_survey
-      hint: null
-      type: text
+      name: introduction_note
+      label: About This Survey
+      hint: This short anonymous survey helps us understand how supported staff feel; it is not a medical assessment.
+      type: note
       options: []
       required: false
     - id: 2
-      name: stress_levels
-      label: stress_levels
-      hint: null
+      name: department_role
+      label: Department or Role Group
+      hint: Choose the group that best describes your role; select Prefer not to say if you would rather not share.
+      type: select_one
+      options:
+      - Teaching or Instruction
+      - Administration
+      - Support Staff
+      - Operations or Facilities
+      - Prefer not to say
+      required: false
+    - id: 3
+      name: overall_wellness
+      label: How Would You Rate Your Overall Wellbeing at Work Right Now?
+      hint: Choose the option that best fits your recent experience.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Prefer not to answer
+      required: true
+    - id: 4
+      name: stress_level
+      label: How Often Have You Felt Stressed at Work in the Past Month?
+      hint: Select one.
+      type: select_one
+      options:
+      - Rarely
+      - Sometimes
+      - Often
+      - Almost always
+      - Prefer not to answer
+      required: true
+    - id: 5
+      name: stress_sources
+      label: Main Sources of Stress
+      hint: Check all that apply; this helps prioritize support, not identify individuals.
       type: select_multiple
       options:
-      - High
-      - Low
+      - Workload or deadlines
+      - Staffing levels
+      - Work-life balance
+      - Communication or clarity
+      - Interpersonal or team dynamics
+      - Other
+      - Prefer not to answer
+      required: false
+    - id: 6
+      name: support_awareness
+      label: Are You Aware of Mental Wellness Resources Offered?
+      hint: For example employee assistance program, counseling referrals, or wellness activities.
+      type: select_one
+      options:
+      - Yes, and I know how to access them
+      - Yes, but I am unsure how to access them
+      - 'No'
+      - Prefer not to answer
       required: true
-    - id: 3
-      name: support_needs
-      label: support_needs
-      hint: null
+    - id: 7
+      name: resource_use
+      label: Have You Used Any Workplace Wellness Resources in the Past Six Months?
+      hint: Choose one.
       type: select_one
       options:
       - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: mental_health_programs
-      label: mental_health_programs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: mental_wellness_among_staff_survey_2
-      label: mental_wellness_among_staff_survey_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: stress_level_scale
-      label: stress_level_scale
-      hint: null
-      type: number
-      options: []
+      - No, did not need to
+      - No, did not know about them
+      - No, concerned about privacy or stigma
+      - Prefer not to answer
       required: false
     - id: 8
       name: manager_support
-      label: manager_support
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: mental_wellness_programs
-      label: mental_wellness_programs
-      hint: null
+      label: I Feel Supported by My Manager When I Raise Wellbeing Concerns
+      hint: Choose your level of agreement.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Strongly agree
+      - Agree
+      - Disagree
+      - Strongly disagree
+      - Prefer not to answer
+      required: false
+    - id: 9
+      name: team_culture
+      label: I Feel Comfortable Discussing Workload or Stress With My Team
+      hint: Select one.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Disagree
+      - Strongly disagree
+      - Prefer not to answer
       required: false
     - id: 10
-      name: mental_health_programs
-      label: mental_health_programs
-      hint: null
-      type: text
-      options: []
+      name: desired_supports
+      label: What Supports Would Be Most Helpful?
+      hint: Choose up to three; this guides future planning.
+      type: select_multiple
+      options:
+      - Clearer workload expectations
+      - Flexible scheduling
+      - Manager training on wellbeing
+      - Peer support or debrief spaces
+      - Better access to counseling resources
+      - Wellness breaks or activities
+      - None of these
       required: false
     - id: 11
-      name: mental_health_programs_2
-      label: mental_health_programs_2
-      hint: null
+      name: open_feedback
+      label: What Is One Thing That Would Most Improve Staff Wellbeing Here?
+      hint: Optional free-text; do not include names or personal health details.
       type: text
       options: []
       required: false
     - id: 12
-      name: mental_health_programs_3
-      label: mental_health_programs_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: manager_support_2
-      label: manager_support_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: manager_support_3
-      label: manager_support_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: feedback_2
-      label: feedback_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: mental_health_programs_4
-      label: mental_health_programs_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: mental_wellness_programs_2
-      label: mental_wellness_programs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: manager_support_4
-      label: manager_support_4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: feedback_3
-      label: feedback_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: manager_support_5
-      label: manager_support_5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: mental_health_programs_5
-      label: mental_health_programs_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: mental_wellness_among_staff_survey_3
-      label: mental_wellness_among_staff_survey_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: manager_support_6
-      label: manager_support_6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: mental_wellness_programs_2
-      label: mental_wellness_programs_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: mental_wellness_among_staff_survey_4
-      label: mental_wellness_among_staff_survey_4
-      hint: null
-      type: date
+      name: contact_for_followup
+      label: Would You Like Someone to Follow Up With You?
+      hint: Leave blank to remain anonymous; add an email only if you want a direct follow-up.
+      type: email
       options: []
       required: false

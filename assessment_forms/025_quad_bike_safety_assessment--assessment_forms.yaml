@@ -1,170 +1,161 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: quad_bike_safety_assessment
+    title: Quad Bike Safety Assessment
     pages:
     - id: 1
-      name: pre_ride_check
-      label: Pre Ride Check
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Name of the person conducting this safety assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_safety_check
-      label: Vehicle Safety Check
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: Date the quad bike and rider were assessed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: rider_wear_protection
-      label: Rider Wear Protection
-      hint: null
+      name: location
+      label: Assessment Location
+      hint: Where the assessment took place, e.g., farm name, site, or trail area.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vehicle_maintenance
-      label: Vehicle Maintenance
-      hint: null
+      name: vehicle_identifier
+      label: Vehicle Identifier
+      hint: Registration number, fleet ID, or other identifier for this quad bike.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: first_aid_kit
-      label: First Aid Kit
-      hint: null
+      name: rider_name
+      label: Rider Name
+      hint: Name of the rider being assessed. Leave blank if assessing the vehicle only.
       type: text
       options: []
       required: false
     - id: 6
-      name: safety_instructor
-      label: Safety Instructor
-      hint: null
-      type: text
-      options: []
+      name: rider_experience
+      label: Rider Experience Level
+      hint: Select the rider's experience with quad bikes.
+      type: select_one
+      options:
+      - No Experience
+      - Beginner (less than 20 hours)
+      - Intermediate
+      - Experienced
       required: false
     - id: 7
-      name: emergency_procedure
-      label: Emergency Procedure
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rider_training
+      label: Rider Training Completed
+      hint: Has the rider completed recognized quad bike safety training?
+      type: select_one
+      options:
+      - Yes, Within Last 2 Years
+      - Yes, More Than 2 Years Ago
+      - 'No'
+      - In Progress
+      required: true
     - id: 8
-      name: vehicle_inspection
-      label: Vehicle Inspection
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: protective_equipment
+      label: Protective Equipment Worn
+      hint: Select all protective equipment the rider was wearing or has available.
+      type: select_multiple
+      options:
+      - Helmet (Certified)
+      - Eye Protection
+      - Gloves
+      - Long Sleeves and Long Pants
+      - Sturdy Enclosed Footwear
+      - High-Visibility Vest
+      required: true
     - id: 9
-      name: rider_safety_check
-      label: Rider Safety Check
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: vehicle_condition
+      label: Vehicle Condition
+      hint: Overall condition of the quad bike at the time of assessment.
+      type: select_one
+      options:
+      - Good — No Issues Noted
+      - Acceptable — Minor Issues Noted
+      - Poor — Issues Require Attention
+      - Unsafe — Do Not Operate
+      required: true
     - id: 10
-      name: vehicle_equipment
-      label: Vehicle Equipment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pre_ride_checks
+      label: Pre-Ride Checks Completed
+      hint: Select all pre-ride checks that were completed.
+      type: select_multiple
+      options:
+      - Tyre Pressure and Condition
+      - Brakes
+      - Steering and Controls
+      - Lights and Reflectors
+      - Fuel and Oil Levels
+      - No Checks Completed
+      required: true
     - id: 11
-      name: rider_equipment
-      label: Rider Equipment
-      hint: null
-      type: text
-      options: []
+      name: terrain_type
+      label: Intended Terrain
+      hint: Select the primary terrain where this quad bike will be used.
+      type: select_one
+      options:
+      - Flat Pasture or Yard
+      - Hilly or Uneven Ground
+      - Sandy or Muddy Track
+      - Road or Hard Surface
+      - Mixed
       required: false
     - id: 12
-      name: vehicle_operation
-      label: Vehicle Operation
-      hint: null
+      name: hazards_identified
+      label: Hazards Identified
+      hint: Describe any hazards noted, e.g., steep slopes, obstacles, passengers, load limits.
       type: text
       options: []
       required: false
     - id: 13
-      name: rider_experience
-      label: Rider Experience
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risk_level
+      label: Overall Risk Level
+      hint: Your judgment of overall risk for this rider and vehicle combination.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical — Do Not Operate
+      required: true
     - id: 14
-      name: vehicle_condition
-      label: Vehicle Condition
-      hint: null
+      name: control_measures
+      label: Control Measures or Recommendations
+      hint: List recommended actions, e.g., training, repairs, route changes, supervision.
       type: text
       options: []
       required: false
     - id: 15
-      name: rider_attitude
-      label: Rider Attitude
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: assessment_outcome
+      label: Assessment Outcome
+      hint: Select the outcome of this safety assessment.
+      type: select_one
+      options:
+      - Safe to Operate
+      - Safe to Operate with Conditions
+      - Not Safe — Corrective Action Required
+      - Refer for Specialist Inspection
+      required: true
     - id: 16
-      name: vehicle_safety
-      label: Vehicle Safety
-      hint: null
+      name: assessor_signature
+      label: Assessor Signature
+      hint: Type your full name to confirm this assessment was completed accurately.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: rider_clothing
-      label: Rider Clothing
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: rider_training
-      label: Rider Training
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: vehicle_license
-      label: Vehicle Licence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: vehicle_insurance
-      label: Vehicle Insurance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: vehicle_registration
-      label: Vehicle Registration
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: vehicle_safety_cert
-      label: Vehicle Safety Cert
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other observations about the vehicle, rider, or environment.
       type: text
       options: []
       required: false

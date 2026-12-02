@@ -1,66 +1,35 @@
-# online-store-design-approval-form - Help Guide
+# Online Store Design Approval Form - Help Guide
+
 ## Purpose
-This form is used for design approvals across multiple stakeholders in an online store context. It ensures that all relevant parties, including designers, product managers, and clients, provide their approval or disapproval on the current design. The form includes fields for different roles and options to make it convenient to get feedback on various aspects of the design.
+
+Stakeholders of an online store project use this form to approve or reject a store design as part of the sign-off process. Clients, product managers, and designers submit their role, contact details, and an approval decision, along with any requested changes. The form ties each decision to a specific store design so the team knows exactly what was approved, when, and by whom.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the relevant option from the "Design Approval" field for your role:
-    - For designers: "Client", "Product Manager", or "Other".
-    - For clients: "Yes", "No", or "Maybe".
-    - For product managers: "Yes", "No", or "Maybe".
-2. Fill in your email address and contact information for "Designer Email" and "Designer Phone" fields.
-3. Provide a detailed address for "Designer Address" if required.
-4. Add any additional comments or notes in "Comments" and "Client Notes" fields.
-5. Select the final approval status from "Final Approval" field:
-    - "Yes", "No", or "Maybe".
+1. Enter the name of the store being reviewed, and optionally the URL where the design can be viewed.
+2. If relevant, list the product image and design file links that are part of this review.
+3. Select your role, then enter your name and email so the team can confirm who approved.
+4. Choose your approval decision: Approved, Approved with Changes, or Rejected.
+5. Describe any changes you want in the comments field, add the approval date if you want to record it, and submit.
 
 ## Field-by-Field Explanation
-* **Design Approval Form** (`design-approval-form`, select_one, required: false):
-    - This field is for selecting the approval type for the design from "Client", "Product Manager", or "Other".
-* **Product Images** (`product-images`, text, required: false):
-    - A field for uploading or describing the product images used in the design.
-* **Product URL** (`product-url`, text, required: false):
-    - A field for providing the URL of the product or website.
-* **Store Name** (`store-name`, text, required: false):
-    - A field for providing the name of the store or brand.
-* **Designer Approval** (`designer-approval`, select_one, required: false):
-    - This field is for selecting the designer's approval status: "Client", "Product Manager", or "Other".
-* **Designer Email** (`designer-email`, email, required: false):
-    - A field for the designer's email address.
-* **Designer Phone** (`designer-phone`, text, required: false):
-    - A field for the designer's phone number.
-* **Designer Address** (`designer-address`, text, required: false):
-    - A field for the designer's address.
-* **Designer Notes** (`designer-notes`, text, required: false):
-    - A field for additional comments or notes from the designer.
-* **Design Files** (`design-files`, text, required: false):
-    - A field for uploading or describing design files.
-* **Review Date** (`review-date`, date, required: false):
-    - A field for selecting the date of the review.
-* **Review Time** (`review-time`, time, required: false):
-    - A field for selecting the time of the review.
-* **Review Location** (`review-location`, text, required: false):
-    - A field for providing the location of the review.
-* **Design Approvals** (`design-approvals`, select_multiple, required: false):
-    - This field is for selecting multiple approval types: "Yes", "No", or "Maybe".
-* **Approval Date** (`approval-date`, date, required: false):
-    - A field for selecting the date of the approval.
-* **Approval Time** (`approval-time`, time, required: false):
-    - A field for selecting the time of the approval.
-* **Approval Location** (`approval-location`, text, required: false):
-    - A field for providing the location of the approval.
-* **Store Approvals** (`store-approvals`, select_multiple, required: false):
-    - This field is for selecting multiple approval types: "Yes", "No", or "Maybe".
-* **Comments** (`comments`, text, required: false):
-    - A field for additional comments or notes.
-* **Design Approval Form Notes** (`design-approval-form-notes`, text, required: false):
-    - A field for additional comments or notes on the design approval form.
-* **Product Manager Approval** (`product-manager-approval`, select_multiple, required: false):
-    - This field is for selecting the product manager's approval status: "Yes", "No", or "Maybe".
-* **Client Approval** (`client-approval`, select_multiple, required: false):
-    - This field is for selecting the client's approval status: "Yes", "No", or "Maybe".
-* **Client Notes** (`client-notes`, text, required: false):
-    - A field for additional comments or notes from the client.
-* **Final Approval** (`final-approval`, select_one, required: false):
-    - This field is for selecting the final approval status: "Yes", "No", or "Maybe".
+
+### 1. Design Information
+*   **Store Name** (`store_name`, text, required): The name of the online store whose design is being reviewed.
+*   **Product or Store URL** (`product_url`, text, optional): The URL where the design under review can be viewed.
+*   **Product Images** (`product_images`, text, optional): Links to the product images that are part of the design.
+*   **Design Files** (`design_files`, text, optional): Links to the design files or mockups included in the review.
+
+### 2. Reviewer Details
+*   **Your Role** (`reviewer_role`, select_one, required): Client, Product Manager, Designer, or Other.
+*   **Reviewer Name** (`reviewer_name`, text, required): Your name.
+*   **Reviewer Email** (`reviewer_email`, email, required): Your email, used to confirm receipt of your decision.
+
+### 3. Decision
+*   **Approval Decision** (`approval_decision`, select_one, required): Approved, Approved with Changes, or Rejected.
+*   **Comments or Requested Changes** (`comments`, text, optional): Details of changes you want, or context for your decision.
+*   **Approval Date** (`approval_date`, date, optional): The date the decision was made.
+
+## Before Publishing
+
+Confirm that the approval decision options (Approved, Approved with Changes, Rejected) match your actual sign-off workflow, and add or remove options if your process uses different statuses. Decide who may submit approvals: if only certain roles should sign off, make Your Role a required field (it is required here) and restrict access accordingly. Requiring the reviewer's name and email lets you trace each decision, but consider whether you need both or only one for your records. If changes are required, make sure the Comments field is reviewed and acted on by the design team, and decide whether the approval date should be filled in automatically rather than by the reviewer.

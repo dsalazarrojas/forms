@@ -1,115 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: rail_ticket_booking_form
+    title: Rail Ticket Booking Form
     pages:
     - id: 1
       name: passenger_name
-      label: Enter Passenger Name
-      hint: null
+      label: Passenger Full Name
+      hint: As shown on your ID or passport
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: start_date
-      label: Select Departure Date
-      hint: null
+      label: Departure Date
+      hint: Select the date you wish to travel
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: start_time
-      label: Select Departure Time
-      hint: null
+      label: Departure Time
+      hint: Preferred departure time, if known
       type: time
       options: []
       required: false
     - id: 4
       name: end_date
-      label: Select Return Date
-      hint: null
+      label: Return Date
+      hint: Leave blank for a one-way booking
       type: date
       options: []
       required: false
     - id: 5
       name: end_time
-      label: Select Return Time
-      hint: null
+      label: Return Time
+      hint: Preferred return time, if applicable
       type: time
       options: []
       required: false
     - id: 6
       name: departure_station
       label: Departure Station
-      hint: null
+      hint: City or station name, e.g. London King's Cross
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: arrival_station
       label: Arrival Station
-      hint: null
+      hint: City or station name, e.g. Edinburgh Waverley
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: train_number
       label: Train Number
-      hint: null
+      hint: If known; otherwise leave blank and we will assign
       type: text
       options: []
       required: false
     - id: 9
       name: seat_number
-      label: Seat Number
-      hint: null
+      label: Seat Preference
+      hint: E.g. Window, Aisle, or specific seat if known
       type: text
       options: []
       required: false
     - id: 10
       name: passenger_type
       label: Passenger Type
-      hint: null
+      hint: Select the fare category that applies
       type: select_one
       options:
       - Adult
       - Child
       - Senior
-      required: false
+      required: true
     - id: 11
       name: passenger_count
       label: Number of Passengers
-      hint: null
+      hint: Total travelers including yourself
       type: number
       options: []
-      required: false
+      required: true
     - id: 12
       name: email_address
       label: Email Address
-      hint: null
+      hint: For booking confirmation and e-ticket delivery
       type: email
       options: []
-      required: false
+      required: true
     - id: 13
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: For travel-day contact, including country code if outside UK
       type: text
       options: []
       required: false
     - id: 14
       name: note
-      label: Additional Notes
-      hint: null
+      label: Additional Requests
+      hint: Accessibility needs, luggage, or other requests
       type: note
       options: []
       required: false
     - id: 15
-      name: category
-      label: Category
-      hint: null
+      name: travel_class
+      label: Travel Class
+      hint: Choose your preferred class of service
       type: select_one
       options:
-      - Booking Forms
-      - Other
+      - Standard
+      - First Class
       required: false

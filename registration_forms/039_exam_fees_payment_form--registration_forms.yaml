@@ -1,204 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: exam_fees_payment_form
+    title: Exam Fees Payment Form
     pages:
     - id: 1
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 2
       name: student_name
-      label: student_name
-      hint: Please enter your full name
+      label: Full Name
+      hint: Your full name as registered with the exam board.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Where we send the payment receipt and exam confirmation.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: exam_date
-      label: exam_date
-      hint: null
-      type: date
+      name: phone_number
+      label: Phone Number
+      hint: Optional. A number we can use to reach you about the payment.
+      type: text
       options: []
       required: false
     - id: 4
-      name: amount_paid
-      label: amount_paid
-      hint: null
-      type: number
+      name: student_id
+      label: Student or Registration Number
+      hint: Your student or registration number, if you have one.
+      type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: exam_type
+      label: Exam Type
+      hint: The exam you are paying for.
+      type: select_one
+      options:
+      - Theory exam
+      - Practical exam
+      - Combined theory and practical
+      - Resit / Retake
+      - Other
+      required: true
     - id: 6
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
+      name: exam_date
+      label: Exam Date
+      hint: The date your exam is scheduled for.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: payment_success
-      label: payment_success
-      hint: null
-      type: note
+      name: exam_fee
+      label: Exam Fee Amount
+      hint: The fee for the exam, in the currency shown on your invoice.
+      type: number
       options: []
       required: true
     - id: 8
-      name: payment_failure
-      label: payment_failure
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: submit
-      label: submit
-      hint: null
+      name: payment_currency
+      label: Currency
+      hint: The currency of the payment, for example USD or EUR.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: payment_method
+      label: Payment Method
+      hint: How you are paying the exam fee.
+      type: select_one
+      options:
+      - Bank transfer
+      - Credit or debit card
+      - Cash at the venue
+      - Mobile payment
+      - Other
+      required: true
     - id: 10
-      name: error_message
-      label: error_message
-      hint: null
-      type: note
+      name: transfer_reference
+      label: Transfer or Transaction Reference
+      hint: The reference number if you paid by bank transfer, so we can match your payment.
+      type: text
       options: []
       required: false
     - id: 11
-      name: success_message
-      label: success_message
-      hint: null
-      type: note
+      name: receipt_email
+      label: Receipt Email
+      hint: A different address to receive the receipt, if it is not your main email.
+      type: email
       options: []
       required: false
     - id: 12
-      name: payment_status
-      label: payment_status
-      hint: null
+      name: payment_plan
+      label: Payment Plan
+      hint: Whether this is the full fee or an installment.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Full payment
+      - First installment
+      - Final installment
       required: false
     - id: 13
-      name: payment_amount
-      label: payment_amount
-      hint: null
-      type: number
-      options: []
-      required: true
+      name: scholarship_applied
+      label: Discount or Scholarship Applied
+      hint: Tell us if a discount or scholarship applies to this fee.
+      type: select_one
+      options:
+      - 'No'
+      - Yes, scholarship
+      - Yes, discount
+      required: false
     - id: 14
-      name: exam_type
-      label: exam_type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 15
-      name: exam_section
-      label: exam_section
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 16
-      name: exam_session
-      label: exam_session
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 17
-      name: exam_time
-      label: exam_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: exam_date
-      label: exam_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: exam_duration
-      label: exam_duration
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: exam_fee
-      label: exam_fee
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: payment_currency
-      label: payment_currency
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Anything else about the payment, such as expected bank delays.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: bank_transfer_info
-      label: bank_transfer_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: check_info
-      label: check_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: payment_gateway
-      label: payment_gateway
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 26
-      name: error_message
-      label: error_message
-      hint: null
-      type: note
       options: []
       required: false

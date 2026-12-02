@@ -1,79 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: IBSL Release Of Information_Brannon
+    title: IBSL Release of Information Authorization
     pages:
     - id: 1
-      name: release_of_information_brannon
-      label: release of information brannon
-      hint: null
+      name: requestor_name
+      label: Requestor Name
+      hint: Enter the full name of the person or organization requesting the information release.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_service_forms
-      label: customer service forms
-      hint: null
-      type: select_multiple
+      name: release_authorization
+      label: Authorization to Release
+      hint: Select Yes to authorize the release of the requested information, or No to decline.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 3
       name: release_date
-      label: release date
-      hint: null
+      label: Release Effective Date
+      hint: Enter the date the information release takes effect.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: release_time
-      label: release time
-      hint: null
+      label: Release Time
+      hint: Enter the time the release takes effect if a specific time applies.
       type: time
       options: []
       required: false
     - id: 5
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+      name: information_to_release
+      label: Information to Release
+      hint: Describe exactly what information is authorized to be released, such as account records or service history.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+      name: release_recipient
+      label: Recipient of Information
+      hint: Enter the name and address of the person or organization that will receive the information.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: form_ids
-      label: form ids
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: form_ids
-      label: form ids
-      hint: null
+      name: release_reason
+      label: Reason for Release
+      hint: Explain why the information is being released.
       type: text
+      options: []
+      required: true
+    - id: 8
+      name: authorization_expiration
+      label: Authorization Expiration
+      hint: Enter the date this authorization expires if a time limit applies.
+      type: date
       options: []
       required: false
     - id: 9
-      name: output_file
-      label: output file
-      hint: null
-      type: select_multiple
+      name: output_copy
+      label: Copy of Release
+      hint: Select Yes to keep a copy of this release on file, or No if no copy is needed.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 10
-      name: title
-      label: title
-      hint: null
-      type: text
+      name: signature
+      label: Signature
+      hint: Sign to confirm that you authorize this release of information.
+      type: note
       options: []
-      required: false
+      required: true

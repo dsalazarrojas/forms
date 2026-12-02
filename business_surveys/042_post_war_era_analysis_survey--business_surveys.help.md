@@ -1,20 +1,39 @@
-# post_war_era_analysis_survey - Help Guide
+# Post-War Era Analysis Survey - Help Guide
+
 ## Purpose
-This form is designed to collect demographic information and opinions from individuals to analyze the impact of a specific historical event on various demographics during the post-war era. The form is a crucial tool for researchers to gather valuable insights and opinions from a diverse group of people.
+
+This survey gathers demographic details and personal views from participants for research on how the post-war era is remembered and understood. It is used by researchers, students, and community groups collecting perspectives from a range of age groups and backgrounds. The survey collects age group, location, how the respondent is connected to the era, ratings of social and economic change, and open-ended opinions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the form pages below to understand each section.
-2. Fill in your demographic details on **Page 1: Demographics**.
-3. Share your opinions on **Page 2: In-Depth Opinions**.
-4. For the **Age Group** field (Page 2), select a number that reflects your age group.
-5. Double-check your answers and submit the form.
+To complete the form, follow these steps:
+
+1.  In the "About You" section, select your age group, optionally enter your country or region, and tell us how you are connected to the post-war era.
+2.  In the "Your Views" section, rate the economic and social changes of the era if you have a view.
+3.  Optionally share what lessons from the era you think still matter today.
+4.  Share your in-depth opinions in the final field, then submit the survey.
 
 ## Field-by-Field Explanation
-### Page 1: Demographics
-* **Demographic Details** (Required): Enter your demographic details, including your name, address, and contact information.
-* **Age Group** (Optional): Select a number that represents your age group. For example, 18-25, 26-35, or 36-45.
 
-### Page 2: In-Depth Opinions
-* **In-Depth Opinions** (Required): Share your thoughts and opinions about the historical event in this text field.
+*   **About You** (`intro_header`, `note`): Section heading. No action needed.
+*   **Age Group** (`age_group`, `select_one`, required): The age range that applies to you. This is used to compare views across generations.
+*   **Country or Region** (`residence_region`, `text`, optional): Where you currently live.
+*   **Connection to the Post-War Era** (`era_connection`, `select_one`, required): How you are connected to the era, whether through family, study, or no direct link. This helps interpret your answers correctly.
+*   **Your Views** (`opinions_header`, `note`): Section heading. No action needed.
+*   **Views on Economic Change** (`economic_change`, `select_one`, optional): How you view the economic changes of the post-war era.
+*   **Views on Social Change** (`social_change`, `select_one`, optional): How you view the social changes of the post-war era.
+*   **Lessons for Today** (`lessons_for_today`, `text`, optional): What you think still matters today.
+*   **In-Depth Opinions** (`in_depth_opinions`, `text`, required): Your detailed thoughts about the post-war era.
+
+## Tips
+
+*   Answer the rating questions only if you feel informed enough to have a view; leaving them blank is fine.
+*   Be as specific as you can in the open-ended questions, since that is where the richest data comes from.
+*   If you are unsure which connection option fits, choose the closest one and note the detail in the open-ended field.
+
+## Before Publishing
+
+*   Research surveys should tell respondents how their answers will be used and whether the survey is anonymous. If you collect identifying information, follow your institution's research and ethics guidelines before gathering data.
+*   Keep demographics to what your research plan needs. Do not add sensitive categories such as ethnicity or health status unless your research design and ethics review specifically require them.
+*   Include a "connection to the era" question so answers are not misinterpreted, and frame questions so they do not assume the respondent lived through the era.
+*   Store responses securely, keep them only as long as your plan requires, and report results in aggregate if you promised anonymity.

@@ -1,64 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: identity_verification_authorization_form
+    title: Identity Verification Authorization Form
     pages:
     - id: 1
-      name: client_information
-      label: client_information
-      hint: null
+      name: full_name
+      label: Full Legal Name
+      hint: Enter your full legal name as it appears on your identification document.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: verification_method
-      label: select_method
-      hint: null
-      type: select_one
-      options:
-      - method 1
-      - method 2
-      - method 3
-      required: false
-    - id: 3
-      name: document_upload
-      label: upload_document
-      hint: null
-      type: note
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth for identity matching.
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address where verification results can be sent.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: client_confirmation
-      label: confirm_client
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter your phone number for verification follow-up.
       type: text
       options: []
       required: false
     - id: 5
-      name: user_confirmation
-      label: confirm_user
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: id_type
+      label: Identification Document Type
+      hint: Select the type of document you will present for verification.
+      type: select_one
+      options:
+      - Government-issued photo ID (driver's license, passport, national ID)
+      - Proof of address document (utility bill, bank statement)
+      - Other government or institutional document (describe below)
+      required: true
     - id: 6
-      name: signature
-      label: upload_signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: verification_method
+      label: Preferred Verification Method
+      hint: Choose how you would like to complete verification.
+      type: select_one
+      options:
+      - In-person document review
+      - Secure document upload (handled outside this form by authorized staff)
+      - Video verification call
+      required: true
     - id: 7
-      name: review_results
-      label: review_results
-      hint: null
-      type: note
+      name: id_reference
+      label: Document Reference or Description
+      hint: Enter a non-sensitive reference (e.g., document type and last 4 digits only). Do not enter full ID numbers here.
+      type: text
       options: []
       required: false
     - id: 8
-      name: submit_button
-      label: submit
-      hint: null
+      name: authorization_consent
+      label: Authorization and Consent
+      hint: Confirm you authorize verification of your identity for the stated purpose.
+      type: select_one
+      options:
+      - I authorize verification of my identity and confirm the information provided is accurate.
+      - I do not authorize verification at this time.
+      required: true
+    - id: 9
+      name: signature
+      label: Signature (Type Full Name)
+      hint: Type your full legal name as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: signature_date
+      label: Signature Date
+      hint: Select the date you are authorizing verification.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context for the verifier, such as preferred contact time or accessibility needs.
       type: text
       options: []
       required: false

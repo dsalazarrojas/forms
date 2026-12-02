@@ -1,180 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: pet_adoption_renewal_form
+    title: Pet Adoption Renewal Form
     pages:
     - id: 1
-      name: pet_adopter_info
-      label: Pet Information
-      hint: null
+      name: adopter_name
+      label: Adopter Full Name
+      hint: Your full name as shown on the adoption agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pet_info
-      label: Pet Info
-      hint: null
-      type: text
+      name: adopter_email
+      label: Email Address
+      hint: Best email for renewal confirmation and follow-up.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: text
+      name: adopter_phone
+      label: Phone Number
+      hint: Mobile number where you can be reached if we need clarification.
+      type: phone
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vet_info
-      label: Veterinary Info
-      hint: null
+      name: address
+      label: Current Address
+      hint: Street, city, state, and ZIP where the pet currently resides.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
+      name: pet_name
+      label: Pet Name
+      hint: Name of the pet as listed on the adoption paperwork.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: pet_species_breed
+      label: Species and Breed
+      hint: For example, Dog - Labrador Mix or Cat - Domestic Shorthair.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: adoption_date
+      label: Original Adoption Date
+      hint: Approximate date you adopted this pet.
+      type: date
+      options: []
+      required: true
+    - id: 8
       name: adopted_from
       label: Adopted From
-      hint: null
+      hint: Shelter or rescue organization where the adoption took place.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: pet_renewal_info
-      label: Pet Renewal Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: medical_vet_info
-      label: Medical Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 9
-      name: medical_vet_info_2
-      label: Medical Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: renewal_period
+      label: Renewal Period Requested
+      hint: Select the renewal term you are applying for.
+      type: select_one
+      options:
+      - 6 Months
+      - 12 Months
+      - Other
+      required: true
     - id: 10
-      name: signature
-      label: Signature
-      hint: null
+      name: veterinarian_name
+      label: Veterinarian Name and Clinic
+      hint: Primary vet or clinic currently caring for the pet.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: signature_date
-      label: Date
-      hint: null
-      type: date
+      name: vet_phone
+      label: Veterinarian Phone
+      hint: Clinic phone number for verification if needed.
+      type: phone
       options: []
       required: false
     - id: 12
-      name: medical_vet_info_3
-      label: Medical Info 3
-      hint: null
+      name: medical_update
+      label: Medical and Vaccination Update
+      hint: Note any new conditions, medications, or vaccinations since adoption.
       type: text
       options: []
       required: false
     - id: 13
-      name: medical_vet_info_4
-      label: Medical Info 4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: housing_status
+      label: Current Housing Status
+      hint: Confirm the pet's living situation remains suitable and permitted.
+      type: select_one
+      options:
+      - Own Home with Yard
+      - Own Home without Yard
+      - Rental - Pets Allowed
+      - Other Housing
+      required: true
     - id: 14
-      name: medical_vet_info_5
-      label: Medical Info 5
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: care_confirmation
+      label: Continuing Care Confirmation
+      hint: Confirm you can continue to provide food, shelter, and veterinary care.
+      type: select_one
+      options:
+      - I confirm I can continue providing care
+      required: true
     - id: 15
-      name: medical_vet_info_6
-      label: Medical Info 6
-      hint: null
-      type: text
-      options: []
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: How you would like to receive the renewal decision.
+      type: select_one
+      options:
+      - Email
+      - Phone
       required: false
     - id: 16
-      name: medical_vet_info_7
-      label: Medical Info 7
-      hint: null
+      name: signature
+      label: Signature
+      hint: Type your full name as an electronic signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: medical_vet_info_8
-      label: Medical Info 8
-      hint: null
-      type: text
+      name: signature_date
+      label: Signature Date
+      hint: Date you signed this renewal request.
+      type: date
       options: []
-      required: false
-    - id: 18
-      name: medical_vet_info_9
-      label: Medical Info 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medical_vet_info_10
-      label: Medical Info 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_method
-      label: Contact Method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_info
-      label: Medical Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: signature_info
-      label: Signature Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

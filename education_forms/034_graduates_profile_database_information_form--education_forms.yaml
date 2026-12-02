@@ -1,163 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: graduates_profile_database_information_form
+    title: Graduates Profile Database Information Form
     pages:
     - id: 1
-      name: profile_name
-      label: Profile Name
-      hint: null
-      type: text
+      name: profile_intro
+      label: About Your Profile
+      hint: Tell us about your degree and how you would like to appear in the graduates profile database. The information you provide will be used by alumni relations and communications.
+      type: note
       options: []
       required: false
     - id: 2
-      name: graduation_date
-      label: graduation_date
-      hint: null
-      type: date
+      name: profile_name
+      label: Full Name
+      hint: The name you want shown on your graduate profile.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: graduation_year
-      label: graduation_year
-      hint: null
-      type: number
+      name: profile_description
+      label: Short Bio
+      hint: Optional. One or two sentences about your work or interests since graduating.
+      type: text
       options: []
       required: false
     - id: 4
-      name: major
-      label: major
-      hint: null
-      type: text
+      name: graduation_date
+      label: Graduation Date
+      hint: The date you graduated, so we can group profiles by year.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: university_name
-      label: university_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: degree_earned
+      label: Degree Earned
+      hint: Select the highest degree you received.
+      type: select_one
+      options:
+      - Bachelor's
+      - Master's
+      - Doctorate
+      - Other
+      required: true
     - id: 6
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: contact_phone
-      label: contact_phone
-      hint: null
+      name: major
+      label: Major or Field of Study
+      hint: Your primary area of study, for example Computer Science.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: university_name
+      label: University
+      hint: The institution you graduated from.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: profile_picture
-      label: profile_picture
-      hint: null
+      name: university_location
+      label: University City and Country
+      hint: Optional. For example, Austin, United States.
       type: text
       options: []
       required: false
     - id: 9
-      name: graduation_country
-      label: graduation_country
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: profile_picture
+      label: Profile Picture Link
+      hint: Optional. Paste a link to a photo you want to use on your profile.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: graduate_degree
-      label: graduate_degree
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_email
+      label: Contact Email
+      hint: The email to use for alumni correspondence. This is not shown publicly unless you choose to.
+      type: email
+      options: []
+      required: true
     - id: 11
-      name: major_field
-      label: major_field
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional. A phone number for alumni communications.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: university_country
-      label: university_country
-      hint: null
+      name: profile_visibility
+      label: Profile Visibility
+      hint: Choose whether your profile should appear in the public alumni directory.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Publish my profile
+      - Keep my profile private
+      required: true
     - id: 13
-      name: graduation_month
-      label: graduation_month
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: graduation_year_month
-      label: graduation_year_month
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: graduation_day
-      label: graduation_day
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: contact_number
-      label: contact_number
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else you would like us to know about your profile.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: graduation_year
-      label: graduation_year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: profile_description
-      label: profile_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: major_field_2
-      label: major_field_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: graduation_city
-      label: graduation_city
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

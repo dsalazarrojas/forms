@@ -1,94 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: sports-club-member-application-form
+    title: Sports Club Member Application
     pages:
     - id: 1
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Enter your full legal name as you would like it shown on your membership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where we can send membership information and club updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where we can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: address
-      label: address
-      hint: null
+      label: Home Address
+      hint: Enter your home address, including city and postcode. Optional.
       type: text
       options: []
       required: false
     - id: 5
-      name: age
-      label: age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
       name: birthdate
-      label: birthdate
-      hint: null
+      label: Date of Birth
+      hint: Enter your date of birth. This is used for age groups and member records.
       type: date
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Enter the name of someone to contact in an emergency.
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 7
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter the phone number of the emergency contact.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: emergency_contact_religion
-      label: Emergency Contact Religion
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 8
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: null
+      hint: Select how the emergency contact is related to you.
       type: select_one
       options:
-      - First parent
-      - First spouse/partner
+      - Parent or Guardian
+      - Spouse or Partner
       - Sibling
       - Relative
       - Friend
+      - Other
+      required: true
+    - id: 9
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Enter the emergency contact's email address, if they have one. Optional.
+      type: email
+      options: []
       required: false
-    - id: 11
+    - id: 10
       name: emergency_contact_note
-      label: Emergency Contact Note
-      hint: null
+      label: Emergency Contact Notes
+      hint: Add any important information about the emergency contact or about contacting them. Optional.
       type: note
       options: []
       required: false
-    - id: 12
+    - id: 11
       name: sports_interest
-      label: Sports Interest
-      hint: null
+      label: Primary Sport
+      hint: Select the sport you are most interested in playing at the club.
       type: select_one
       options:
       - Basketball
@@ -97,127 +91,35 @@ inputSchema:
       - Volleyball
       - Baseball
       - Golf
-      - Other (please specify)
-      required: false
-    - id: 13
+      - Swimming
+      - Other
+      required: true
+    - id: 12
       name: availability
       label: Availability
-      hint: null
+      hint: Select all times you would be available to train or play.
       type: select_multiple
       options:
-      - Available all day
-      - Available morning
-      - Available afternoon
-      - Available evening
-      - Available weekend
-      - Not available at all
+      - Weekday Mornings
+      - Weekday Afternoons
+      - Weekday Evenings
+      - Weekend Mornings
+      - Weekend Afternoons
+      required: true
+    - id: 13
+      name: availability_note
+      label: Availability Notes
+      hint: Add any details about your schedule that may help us place you in a team. Optional.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: availability_note
-      label: Availability Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
       name: payment_plan
-      label: Payment Plan
-      hint: null
+      label: Membership Payment Plan
+      hint: Select the payment plan you would like for your membership.
       type: select_one
       options:
-      - Month-to-month
-      - Bi-monthly
-      - Monthly
+      - Month-to-Month
       - Quarterly
       - Yearly
-      - Never pay
-      required: false
-    - id: 16
-      name: emergency_contact_relationship_other
-      label: Emergency Contact Relationship Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: emergency_contact_note
-      label: Emergency Contact Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: emergency_contact_phone_alt
-      label: Emergency Contact Phone Alt
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_contact_alt
-      label: Emergency Contact Alt
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_contact_religion_other
-      label: Emergency Contact Religion Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_contact_note_alt
-      label: Emergency Contact Note Alt
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: emergency_contact_relationship_alt
-      label: Emergency Contact Relationship Alt
-      hint: null
-      type: select_one
-      options:
-      - First parent
-      - First spouse/partner
-      - Sibling
-      - Relative
-      - Friend
-      - Other (please specify)
-      required: false
-    - id: 24
-      name: emergency_contact_interest
-      label: Emergency Contact Interest
-      hint: null
-      type: select_one
-      options:
-      - Sports
-      - Non sports
-      - Both
-      required: false
-    - id: 25
-      name: emergency_contact_interest_alt
-      label: Emergency Contact Interest Alt
-      hint: null
-      type: select_one
-      options:
-      - Sports
-      - Non sports
-      - Both
-      required: false
-    - id: 26
-      name: emergency_contact_alt_alt
-      label: Emergency Contact Alt Alt
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

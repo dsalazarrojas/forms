@@ -1,56 +1,33 @@
-# customer_appreciation_event_invitation_form - Help Guide
+# Customer Appreciation Event Invitation Form - Help Guide
+
 ## Purpose
-This form is designed to help users invite customers to appreciate events.
+This form is for businesses inviting valued customers and guests to a customer appreciation event. It captures the organizer and event details (title, date, time, location), guest contact information, and RSVP responses so hosts can manage invitations and plan attendance.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
-1. Enter a brief title for the customer appreciation event in the **customer_appreciation_event** field.
-2. Provide more details about the event in the **customer_appreciation_event_details** field.
-3. Fill out the **customer_appreciation_event_dates** field with the date of the event.
-4. Specify the location of the event in the **customer_appreciation_event_location** field.
-5. Indicate if the event is a customer appreciation event by selecting **Yes** or **No** in the **customer_appreciation_event_invitation_details** field.
-6. Choose the type of invitation for the event in the **customer_appreciation_event_invitation_type** field.
-7. Select the start time of the event in the **customer_appreciation_event_invitation_start_time** field.
-8. Select the end time of the event in the **customer_appreciation_event_invitation_end_time** field.
-9. Enter the duration of the event in the **customer_appreciation_event_invitation_duration** field.
-10. Enter the date of the event in the **customer_appreciation_event_invitation_date** field.
-11. Enter the time of the event in the **customer_appreciation_event_invitation_time** field.
-12. Add any notes about the event in the **customer_appreciation_event_invitation_note** field.
-13. Enter the email address for the invitation in the **customer_appreciation_event_invitation_email** field.
-14. Enter the phone number for the invitation in the **customer_appreciation_event_invitation_phone** field.
-15. Enter a message for the invitation in the **customer_appreciation_event_invitation_message** field.
-16-20. Enter additional messages for the invitation in the **customer_appreciation_event_invitation_message_2**, **customer_appreciation_event_invitation_message_3**, **customer_appreciation_event_invitation_message_4**, **customer_appreciation_event_invitation_message_5**, and **customer_appreciation_event_invitation_message_6** fields.
+1. Identify the host in **Organizer Name** and **Organizer Email**.
+2. Describe the gathering in **Event Title**, **Event Description**, **Event Date**, **Event Time**, and **Event Location**; note the delivery method in **Invitation Type**.
+3. Address the invitation to a specific guest in **Guest Name**, **Guest Email**, **Guest Phone**, and **Number of Guests**.
+4. Record the reply in **RSVP Response** and add any personal touch in **Personal Message** before submitting.
 
 ## Field-by-Field Explanation
+* **Organizer Name** (`organizer_name`, text, required): Person or team hosting the event.
+* **Organizer Email** (`organizer_email`, email, required): Contact for RSVPs and questions.
+* **Event Title** (`event_title`, text, required): Distinctive title for the event.
+* **Event Description** (`event_description`, text, optional): Purpose and highlights (awards, giveaways, entertainment).
+* **Event Date** (`event_date`, date, required): Date guests should attend.
+* **Event Time** (`event_time`, time, required): Start time at the venue.
+* **Event Location** (`event_location`, text, required): Venue name and address.
+* **Invitation Type** (`invitation_type`, select_one, optional): Delivery method — email, printed, or both.
+* **Guest Name** (`guest_name`, text, required): Invited customer's full name.
+* **Guest Email** (`guest_email`, email, required): Address where the invitation will be sent.
+* **Guest Phone** (`guest_phone`, text, optional): Phone for follow-up or day-of coordination.
+* **Number of Guests** (`number_of_guests`, number, optional): Total party size including the primary guest.
+* **RSVP Response** (`rsvp_response`, select_one, required): Guest's reply — attending, unable to attend, or tentative.
+* **Personal Message** (`personal_message`, text, optional): Optional personal note to the guest.
 
-* **customer_appreciation_event** (`customer_appreciation_event_invitation_form_page1`): Enter a brief title for the customer appreciation event.
-* **customer_appreciation_event_details** (`customer_appreciation_event_invitation_form_page2`): Provide more details about the event, such as its purpose and purpose.
-* **customer_appreciation_event_dates** (`customer_appreciation_event_invitation_form_page3`): Fill out the date of the event.
-* **customer_appreciation_event_location** (`customer_appreciation_event_invitation_form_page4`): Specify the location of the event.
-* **customer_appreciation_event_invitation_details** (`customer_appreciation_event_invitation_form_page5`): Indicate if the event is a customer appreciation event by selecting **Yes** or **No**.
-* **customer_appreciation_event_invitation_type** (`customer_appreciation_event_invitation_form_page6`): Choose the type of invitation for the event.
-* **customer_appreciation_event_invitation_start_time** (`customer_appreciation_event_invitation_form_page7`): Select the start time of the event.
-* **customer_appreciation_event_invitation_end_time** (`customer_appreciation_event_invitation_form_page8`): Select the end time of the event.
-* **customer_appreciation_event_invitation_duration** (`customer_appreciation_event_invitation_form_page9`): Enter the duration of the event.
-* **customer_appreciation_event_invitation_date** (`customer_appreciation_event_invitation_form_page10`): Enter the date of the event.
-* **customer_appreciation_event_invitation_time** (`customer_appreciation_event_invitation_form_page11`): Enter the time of the event.
-* **customer_appreciation_event_invitation_note** (`customer_appreciation_event_invitation_form_page12`): Add any notes about the event.
-* **customer_appreciation_event_invitation_email** (`customer_appreciation_event_invitation_form_page13`): Enter the email address for the invitation.
-* **customer_appreciation_event_invitation_phone** (`customer_appreciation_event_invitation_form_page14`): Enter the phone number for the invitation.
-* **customer_appreciation_event_invitation_message** (`customer_appreciation_event_invitation_form_page15`): Enter a message for the invitation.
-* **customer_appreciation_event_invitation_message_2** (`customer_appreciation_event_invitation_form_page16`): Enter additional message for the invitation.
-* **customer_appreciation_event_invitation_message_3** (`customer_appreciation_event_invitation_form_page17`): Enter an additional message for the invitation.
-* **customer_appreciation_event_invitation_message_4** (`customer_appreciation_event_invitation_form_page18`): Enter an additional message for the invitation.
-* **customer_appreciation_event_invitation_message_5** (`customer_appreciation_event_invitation_form_page19`): Enter an additional message for the invitation.
-* **customer_appreciation_event_invitation_message_6** (`customer_appreciation_event_invitation_form_page20`): Enter an additional message for the invitation.
-* **customer_appreciation_event_invitation_message_7** (`customer_appreciation_event_invitation_form_page21`): Enter an additional message for the invitation.
-* **customer_appreciation_event_invitation_message_8** (`customer_appreciation_event_invitation_form_page22`): Enter an additional message for the invitation.
-* **customer_appreciation_event_invitation_message_9** (`customer_appreciation_event_invitation_form_page23`): Enter an additional message for the invitation.
-* **customer_appreciation_event_invitation_message_10** (`customer_appreciation_event_invitation_form_page24`): Enter an additional message for the invitation.
-* **customer_appreciation_event_invitation_message_11** (`customer_appreciation_event_invitation_form_page25`): Enter an additional message for the invitation.
+## Before publishing
+Tailor the event fields to your actual venue and schedule — confirm date, time, location, capacity, and whether plus-ones are allowed before sending invitations. Clarify the RSVP deadline, check-in process, and how guest contact data will be used (invitation only, not marketing, unless consent is given). Do not imply guaranteed gifts, prizes, or benefits beyond what you can deliver, and ensure accessibility or dietary accommodations are addressed if the venue provides them.
 
 ## Tips
-* Make sure to fill out all required fields to ensure the invitation is sent successfully.
-* Double-check the information entered to ensure it is accurate.
-* Use a clear and concise message in the invitation to ensure the customer understands the event.
-* Test the invitation before sending it to ensure it is correct.
+* Send invitations with enough lead time to manage capacity — track RSVPs as they arrive and follow up with tentative respondents before the deadline.
+* Keep the guest list to contacts who have agreed to receive event communications; do not import unrelated marketing lists into an invitation form.

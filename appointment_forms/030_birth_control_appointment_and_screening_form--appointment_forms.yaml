@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_intro
       label: -- Birth Control Appointment Screening --
-      hint: null
+      hint: Screening questions to complete before your birth control visit.
       type: note
       options: []
       required: false
@@ -20,7 +20,7 @@ inputSchema:
     - id: 3
       name: section_patient_info
       label: -- Patient Information --
-      hint: null
+      hint: Basic details so your provider can identify you.
       type: note
       options: []
       required: false
@@ -69,7 +69,7 @@ inputSchema:
     - id: 10
       name: section_appointment
       label: -- Appointment Information --
-      hint: null
+      hint: Details about your scheduled visit.
       type: note
       options: []
       required: false
@@ -97,7 +97,7 @@ inputSchema:
     - id: 14
       name: section_reproductive_history
       label: -- Reproductive Health History --
-      hint: null
+      hint: Questions about your menstrual cycle and pregnancy history.
       type: note
       options: []
       required: false
@@ -158,14 +158,14 @@ inputSchema:
       hint: Any previous pregnancy loss
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       - Prefer Not to Answer
       required: true
     - id: 22
       name: section_current_contraception
       label: -- Current Contraception --
-      hint: null
+      hint: About any birth control you currently use.
       type: note
       options: []
       required: false
@@ -175,8 +175,8 @@ inputSchema:
       hint: Any form of contraception
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Sure
       required: true
     - id: 24
@@ -226,7 +226,7 @@ inputSchema:
     - id: 27
       name: section_health_history
       label: -- Medical History --
-      hint: null
+      hint: Conditions and medications that can affect birth control choices.
       type: note
       options: []
       required: false
@@ -281,7 +281,7 @@ inputSchema:
     - id: 33
       name: section_lifestyle
       label: -- Lifestyle Factors --
-      hint: null
+      hint: Factors your provider may consider when recommending options.
       type: note
       options: []
       required: false
@@ -291,8 +291,8 @@ inputSchema:
       hint: Are you currently sexually active
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Prefer Not to Answer
       required: false
     - id: 35
@@ -319,7 +319,7 @@ inputSchema:
     - id: 37
       name: section_concerns
       label: -- Concerns and Questions --
-      hint: null
+      hint: Anything you want to discuss at your appointment.
       type: note
       options: []
       required: false

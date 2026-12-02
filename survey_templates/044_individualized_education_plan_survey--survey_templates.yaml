@@ -4,145 +4,122 @@ inputSchema:
     title: Individualized Education Plan Survey
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: The full name of the student the survey is about.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: description
-      label: Description
-      hint: null
+      name: responder_name
+      label: Your Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: category
-      label: Category
-      hint: null
+      name: relationship
+      label: Your Relationship to the Student
+      hint: How you are connected to the student.
       type: select_one
       options:
-      - Survey Templates
+      - Parent or Guardian
+      - Teacher
+      - Case Manager
+      - Therapist or Specialist
+      - Administrator
       - Other
-      - Custom Templates
-      required: false
+      required: true
     - id: 4
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Used only if the IEP team needs to follow up with you.
+      type: email
       options: []
       required: false
     - id: 5
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
+      name: grade_level
+      label: Grade Level
+      hint: The student's current grade level.
+      type: select_one
+      options:
+      - Pre-K
+      - Kindergarten
+      - Elementary (Grades 1-5)
+      - Middle School (Grades 6-8)
+      - High School (Grades 9-12)
       required: false
     - id: 6
-      name: form_title
-      label: Form Title
-      hint: null
+      name: strengths
+      label: Student Strengths
+      hint: What the student does well, both in and out of the classroom.
       type: text
       options: []
       required: false
     - id: 7
-      name: form_notes
-      label: Form Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: educator_notes
-      label: Educator Notes
-      hint: null
+      name: primary_concerns
+      label: Primary Concerns
+      hint: The main areas where the student needs extra support or is struggling.
       type: text
       options: []
+      required: true
+    - id: 8
+      name: support_areas
+      label: Areas of Support Needed
+      hint: Select all areas where the student needs support.
+      type: select_multiple
+      options:
+      - Reading
+      - Writing
+      - Math
+      - Speech and Language
+      - Social-Emotional
+      - Attention and Focus
+      - Fine Motor Skills
+      - Gross Motor Skills
+      - Life Skills
+      - Other
       required: false
     - id: 9
-      name: student_name
-      label: Student Name
-      hint: null
+      name: current_supports
+      label: Current Supports in Place
+      hint: Services or accommodations the student already receives, if any.
       type: text
       options: []
       required: false
     - id: 10
-      name: teacher_name
-      label: Teacher Name
-      hint: null
-      type: text
-      options: []
+      name: recommended_accommodations
+      label: Recommended Accommodations
+      hint: Select all accommodations you believe would help the student.
+      type: select_multiple
+      options:
+      - Extended Time on Assignments
+      - Reduced Assignments
+      - Assistive Technology
+      - Preferential Seating
+      - Movement Breaks
+      - Visual Supports
+      - Test Accommodations
+      - Other
       required: false
     - id: 11
-      name: parent_name
-      label: Parent Name
-      hint: null
+      name: goals
+      label: Goals for This Year
+      hint: The outcomes you hope the student will achieve this school year.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: form_date
-      label: Form Date
-      hint: null
+      name: meeting_date
+      label: IEP Meeting Date
+      hint: Optional. The date of the upcoming IEP meeting, if scheduled.
       type: date
       options: []
       required: false
     - id: 13
-      name: form_time
-      label: Form Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: form_email
-      label: Form Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: form_phone
-      label: Form Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_notes
-      label: Form Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: feedback
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: educator_feedback
-      label: Educator Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: educator_comments
-      label: Educator Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: parent_comments
-      label: Parent Comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you want the IEP team to consider.
       type: text
       options: []
       required: false

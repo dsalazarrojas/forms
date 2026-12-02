@@ -1,55 +1,26 @@
 # Patient Clinician Communication Survey - Help Guide
+
 ## Purpose
-This form is designed to collect feedback and opinions from patients and clinicians on their communication experiences in the healthcare setting.
+This survey measures how clearly and respectfully patients and clinicians communicate during recent care. It is used by clinics, quality teams, and patient experience staff to understand which channels patients use and where communication breaks down. Responses capture interaction frequency, satisfaction, and improvement priorities for a single care episode rather than general impressions.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Select your category of response: Patient, Clinician, or Other
-2. Choose the type of provider you interacted with: General Practitioner, Specialist, or Other
-3. Select the channels you use for communication: Face-to-face, Telephone, Email, SMS, or multiple options
-4. Indicate the frequency of your communication: Rarely, Sometimes, Often, or Very Often
-5. Express your satisfaction level: Very Dissatisfied, Dissatisfied, Neutral, Satisfied, or Very Satisfied
-6. Identify areas for improvement: Understanding, Responsiveness, Communication, or Other
-7. Provide any additional comments
-8. Specify the tool assigned to you for this form (if applicable)
-9. Enter a brief description of this form
-10. Enter a title for this form
-11. If applicable, specify the tool assigned to you for this form
+Answer for your most recent visit or exchange with the named clinician. Select your role and the clinician type, mark all communication channels you used, then rate frequency and overall satisfaction. Choose improvement areas that apply, add the visit date if you recall it, indicate whether you would recommend the clinician, and add optional comments with concrete examples.
 
 ## Field-by-Field Explanation
-* **Patient Categorization** (`patient_categorization`, `select_one`, required: false)
-	+ Select one of the following categories: Patient, Clinician, or Other.
-* **Provider Type** (`provider_type`, `select_one`, required: false)
-	+ Choose the type of provider you interacted with: General Practitioner, Specialist, or Other.
-* **Communication Channels** (`communication_channels`, `select_multiple`, required: false)
-	+ Select all channels you use for communication: Face-to-face, Telephone, Email, SMS, or multiple options.
-* **Frequency** (`frequency`, `select_multiple`, required: false)
-	+ Indicate how often you communicate with healthcare providers: Rarely, Sometimes, Often, or Very Often.
-* **Satisfaction** (`satisfaction`, `select_multiple`, required: false)
-	+ Express your level of satisfaction: Very Dissatisfied, Dissatisfied, Neutral, Satisfied, or Very Satisfied.
-* **Improvement Areas** (`improvement_areas`, `select_multiple`, required: false)
-	+ Identify areas that need improvement: Understanding, Responsiveness, Communication, or Other.
-* **Comments** (`comments`, `text`, required: false)
-	+ Provide any additional comments or thoughts you have about your communication experience.
-* **Assigned Tool** (`assigned_tool`, `select_one`, required: false)
-	+ Specify the tool assigned to you for this form (if applicable).
-* **Output File** (`output_file`, `text`, required: false)
-	+ This field is not used in the form submission, but it's a field for future reference.
-* **Form Ids** (`form_ids`, `text`, required: true)
-	+ Enter a unique identifier for this form.
-* **Category** (`category`, `select_one`, required: false)
-	+ Select the category for this form: Satisfaction Surveys, Feedback Forms.
-* **Description** (`description`, `text`, required: true)
-	+ Enter a brief description of this form.
-* **Form Title** (`form_title`, `text`, required: true)
-	+ Enter a title for this form.
-* **Assigned Tool** (`assigned_tool`, `text`, required: false)
-	+ This field is not used in the form submission, but it's a field for future reference.
-* **Output File** (`output_file`, `text`, required: false)
-	+ This field is not used in the form submission, but it's a field for future reference.
+* **I Am Responding As A** (`respondent_role`, select one, required): Tell us whether you are the patient, a family member or caregiver responding on their behalf, the clinician, or someone else.
+* **Type Of Clinician You Saw Or Are** (`provider_type`, select one, required): Helps segment results — for example, primary care conversations differ from specialist or mental health visits.
+* **How Did You Communicate** (`communication_channels`, select multiple, required): Check every channel used for this episode, including portal messages and video visits, so we can see channel mix.
+* **How Often Do You Communicate With This Clinician** (`frequency`, select one, optional): Your estimate of contact outside scheduled visits; this contextualizes satisfaction scores.
+* **Overall Satisfaction With Communication** (`satisfaction`, select one, required): Single overall rating from Very Dissatisfied to Very Satisfied.
+* **What Could Be Improved** (`improvement_areas`, select multiple, optional): Choose clarity, listening, responsiveness, empathy, or wait time — select all that apply, or Other.
+* **Date Of Most Recent Visit Or Contact** (`visit_date`, date, optional): Approximate date helps link feedback to a specific encounter; leave blank if you do not recall it.
+* **Would You Recommend This Clinician To Others** (`would_recommend`, select one, optional): Quick loyalty signal based only on communication quality.
+* **May We Contact You To Follow Up On Your Responses** (`follow_up_consent`, select one, optional): Opt in if you are willing to discuss your answers confidentially for quality improvement.
+* **Additional Comments** (`comments`, text, optional): Add context, examples, or suggestions not captured above — avoid including sensitive identifiers like full medical record numbers.
+
+## Before publishing
+This is a satisfaction and experience survey, not a clinical assessment or diagnostic tool — do not claim it validates care quality, meets any regulatory standard, or replaces formal complaint processes. If you collect identifiable health information, configure HIPAA-appropriate access controls and a retention schedule, and add your organization's privacy notice and voluntary-participation statement. Tailor the clinician list and channel options to your setting, and route follow-up consent separately from anonymous aggregate reporting.
 
 ## Tips
-* Please answer the questions accurately and honestly to provide valuable feedback.
-* If you're unsure or have questions, please don't hesitate to reach out to your healthcare provider.
-* The information collected will help improve communication in the healthcare setting.
+* Frame questions for the person completing the form, not internal codes — avoid jargon like assigned tool or output file.
+* Keep responses anonymous in reporting; share only aggregate results with improvement teams.

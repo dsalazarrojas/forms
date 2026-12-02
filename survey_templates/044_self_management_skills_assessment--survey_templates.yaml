@@ -1,81 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: Self Management Skills Assessment
+    title: Self-Management Skills Assessment
     pages:
     - id: 1
-      name: self_management_skills_assessment_form
-      label: Self Management Skills Assessment Form
-      hint: null
+      name: assessment_intro
+      label: About This Assessment
+      hint: This short self-assessment helps you reflect on everyday self-management habits
       type: note
       options: []
       required: false
     - id: 2
-      name: self_management_skills_assessment_form_1
-      label: Self Management Skills
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: participant_name
+      label: Your Name
+      hint: Enter your full name or leave blank for an anonymous response
+      type: text
+      options: []
       required: false
     - id: 3
-      name: self_management_skills_assessment_form_1
-      label: Self-Management Skills
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: self_management_skills_form_1
-      label: Skills
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: self_management_skills_form_2
-      label: Self-Management
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: self_management_skills_form
-      label: self-management_skills_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: self_management_skills_form_3
-      label: self-management_skills_3_form
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: self_management_skills_form_4
-      label: Skills 4
-      hint: null
+      name: participant_role
+      label: Your Role or Context
+      hint: Select the context in which you are completing this assessment
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Student
+      - Employee
+      - Manager or Team Lead
+      - Job Seeker
+      - Other
       required: false
+    - id: 4
+      name: time_management
+      label: How well do you manage your time and prioritize tasks?
+      hint: Choose the rating that best describes you
+      type: select_one
+      options:
+      - Strong — I plan and meet deadlines consistently
+      - Good — I usually prioritize well
+      - Developing — I sometimes struggle with priorities
+      - Needs Support — I often miss deadlines or feel overwhelmed
+      required: true
+    - id: 5
+      name: goal_setting
+      label: How clearly do you set and track personal goals?
+      hint: Choose the rating that best describes you
+      type: select_one
+      options:
+      - Strong — I set clear goals and review progress regularly
+      - Good — I set goals but review inconsistently
+      - Developing — I set vague goals
+      - Needs Support — I rarely set goals
+      required: true
+    - id: 6
+      name: emotional_regulation
+      label: How well do you manage stress and emotions under pressure?
+      hint: Choose the rating that best describes you
+      type: select_one
+      options:
+      - Strong — I stay calm and use coping strategies
+      - Good — I manage stress most of the time
+      - Developing — I get overwhelmed at times
+      - Needs Support — Stress often affects my work or relationships
+      required: true
+    - id: 7
+      name: organization
+      label: How organized are your workspace, files, and plans?
+      hint: Choose the rating that best describes you
+      type: select_one
+      options:
+      - Strong — Very organized and easy to find things
+      - Good — Generally organized
+      - Developing — Sometimes disorganized
+      - Needs Support — Often disorganized and lose track
+      required: true
+    - id: 8
+      name: self_motivation
+      label: How well do you stay motivated without close supervision?
+      hint: Choose the rating that best describes you
+      type: select_one
+      options:
+      - Strong — Self-driven and follow through consistently
+      - Good — Usually motivated
+      - Developing — Need occasional prompts
+      - Needs Support — Need frequent reminders
+      required: true
     - id: 9
-      name: self_management_skills_form_5
-      label: self-management
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: adaptability
+      label: How well do you adapt when plans change?
+      hint: Choose the rating that best describes you
+      type: select_one
+      options:
+      - Strong — Adapt quickly and problem-solve
+      - Good — Adapt with some effort
+      - Developing — Find change difficult
+      - Needs Support — Struggle significantly with change
+      required: true
     - id: 10
-      name: self_management_skills_form
-      label: self-management_form
-      hint: null
-      type: number
+      name: biggest_strength
+      label: Which self-management skill is your biggest strength?
+      hint: Select one skill you feel most confident about
+      type: select_one
+      options:
+      - Time Management
+      - Goal Setting
+      - Emotional Regulation
+      - Organization
+      - Self-Motivation
+      - Adaptability
+      required: false
+    - id: 11
+      name: growth_area
+      label: Which skill would you most like to improve?
+      hint: Select one area you want to focus on next
+      type: select_one
+      options:
+      - Time Management
+      - Goal Setting
+      - Emotional Regulation
+      - Organization
+      - Self-Motivation
+      - Adaptability
+      required: false
+    - id: 12
+      name: next_step
+      label: What is one action you will take in the next two weeks?
+      hint: Describe a specific, small step you plan to take
+      type: text
       options: []
       required: false

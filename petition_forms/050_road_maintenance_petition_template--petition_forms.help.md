@@ -1,48 +1,41 @@
-To create a comprehensive help guide for the "road_maintenance_petition_template" form, we must first establish that this form is intended to collect information from users for road maintenance purposes. It is likely used by city or local government staff to track and manage road maintenance petitions submitted by citizens. The form is designed to be completed by a submitter, who will provide details about the road maintenance issue, and the form will be assigned to a specific user for further action or resolution.
-
-Given the various fields in the form, it seems that the form is focused on collecting data about road maintenance issues, assignation of tasks, and follow-up information. However, some fields' labels are unclear or seem to be redundant. Let's break down each field to the best of our understanding:
-
-# road_maintenance_petition_template - Help Guide
+# Road Maintenance Petition Form — Help Guide
 ## Purpose
-The "road_maintenance_petition_template" form is designed to collect information from citizens about road maintenance issues within a city or local government's jurisdiction. This form helps city staff to track and assign tasks for road maintenance.
+This form lets residents submit a formal request for road maintenance, such as pothole repairs, drainage fixes, or new signage, to their city or public works department. Public works staff use it to log each petition with the affected location, the issue type, and the submitter's contact details so work can be triaged and scheduled. It collects the petitioner's name and contact information, the affected road, the issues observed, the urgency, and the outcome requested.
 
 ## How To Complete This Form
 
-1. Provide your basic information such as the name and contact details.
-2. Describe the road maintenance issue in the "Road Info" field.
-3. Choose the specific issues you see in the "Road Maintenance Issues" field.
-4. Specify your goals for the road maintenance in the "Road Maintenance Goals" field.
-5. Select the person to assign this form to in the "Assigned User" field.
-6. Enter your submission status and comments if needed.
-7. Enter your contact information in the "Contact Info" field.
-8. Enter your location.
-9. Select the type of form submission (e.g., "Road Maintenance") in the "Submitter Form Type" field.
-10. Date and time of submission if needed.
-11. Add any additional comments or notes.
+To complete this form, follow these steps:
+
+1. Enter your **full name** and **email address**, plus an optional **phone number**.
+2. Give the **affected road or intersection** and the **neighborhood or district** where the issue is.
+3. Select every **road maintenance issue** you have observed at that location.
+4. Describe the issue in your own words, including where exactly it is and how long it has been a problem.
+5. Rate the **urgency**, tell us whether there is a **safety risk**, and choose the **requested outcome**.
+6. Enter the **petition date**, confirm you are happy to be **contacted**, and submit.
 
 ## Field-by-Field Explanation
 
-* **Basic Info**: A field for your basic information and contact details.
-* **Road Info**: A field to provide details about the road where the issue is located.
-* **Contact Details**: A field to provide additional contact information.
-* **Additional Comments**: A field to add any additional comments or notes.
-* **Road Maintenance Issues**: A field to select multiple road maintenance issues (e.g., potholes, cracks, etc.).
-* **Road Maintenance Goals**: A field to select the goals for the road maintenance (e.g., safety, accessibility, etc.).
-* **Contact Info**: A field to enter your contact information.
-* **Assigned User**: A field to select a person to assign this form to.
-* **Form Status**: A field to track the status of the form.
-* **Form Comments**: A field for form comments.
-* **Submitter**: A field to enter your name.
-* **Submitter Email**: A field to enter your email address.
-* **Submitter Phone**: A field to enter your phone number.
-* **Submitter Notes**: A field for notes.
-* **Submitter Location**: A field to enter your location.
-* **Submitter Form Type**: A field to select the type of form submission (e.g., "Road Maintenance").
-* **Submitter Form Date**: A field to enter the date of submission.
-* **Submitter Form Time**: A field to enter the time of submission.
-* **Submitter Form Assigned User**: A field to select the person assigned to this form.
-* **Submitter Form Location**: A field to enter your location.
-* **Submitter Form Type**: A field to select the type of form submission (e.g., "Road Maintenance").
-* **Submitter Form Date**: A field to enter the date of submission.
+* **Full name**: Your name, so the public works team can follow up.
+* **Email address**: Where the team can reply to your petition.
+* **Phone number**: Optional, if a phone call is more convenient.
+* **Affected road or intersection**: The exact location that needs attention.
+* **Neighborhood or district**: Helps route the petition to the right crew.
+* **Road maintenance issues**: The types of problems you have seen.
+* **Describe the issue**: Your description of what is happening and for how long.
+* **Urgency**: How quickly the issue needs attention.
+* **Safety risk involved**: Whether the issue has already caused a hazard.
+* **Requested outcome**: What you want the public works team to do.
+* **Petition date**: When the petition is submitted.
+* **Consent to be contacted**: Permission for the team to reply to you.
+* **Additional comments**: Extra context that does not fit elsewhere.
 
-Please note that some fields have redundant labels or unclear names, but this guide explains each field to the best of our understanding.
+## Tips
+
+* Be specific about the location — exact cross-streets help crews find the spot faster.
+* Mention if you have seen an accident or near-miss, since that changes how urgent the case is.
+* Use one form per road so each petition is tracked separately.
+* Keep your contact details accurate so the team can update you on the case.
+
+## Before publishing
+
+Before you publish this form, confirm with the public works department who receives the submissions and how they respond, and set expectations in the copy that submitting a petition does not guarantee a repair date or priority. Check your local public-records rules, since petition details and the submitter's identity may be subject to disclosure requests. Avoid wording that implies an imminent inspection or legal obligation — this form documents a citizen request and your department's triage, not a binding commitment. If a paper version is circulated for signatures, note that this form does not itself verify a signer's identity or residence.

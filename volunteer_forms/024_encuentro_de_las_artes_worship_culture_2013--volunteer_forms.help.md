@@ -1,62 +1,30 @@
-# encuentro_de_las_artes_worship_culture_2013 - Help Guide
+# Encuentro de las Artes Volunteer Sign-Up - Help Guide
 ## Purpose
-The encuentro_de_las_artes_worship_culture_2013 form is used to gather information about events related to worship and culture.
+Volunteers use this form to sign up for the Encuentro de las Artes, a community arts and worship culture event. It collects the volunteer's name and contact details, the role they want to fill, their t-shirt size, and the shift they can cover so the volunteer coordinator can build a roster and confirm assignments. It is a sign-up record only and does not create an employment relationship.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Fill in the event name in the "Evento" field.
-2. Select the corresponding category for the event from the "Categoría" fields.
-3. Enter the date of the event in the "Fecha" field.
-4. Enter the time of the event in the "Hora" field.
-5. Fill in the email and phone number of the contact person in the "Email" and "Teléfono" fields, respectively.
+1. Enter your full name, email, and phone number so the coordinator can reach you.
+2. Confirm the event name and choose the volunteer role you would most like to fill.
+3. Select your t-shirt size and the date, start time, and end time of the shift you can cover.
+4. Add any relevant experience or scheduling notes, then submit.
 
 ## Field-by-Field Explanation
 
-* **Evento (Text, Optional)**: The event name.
-* **Talla de Camisetas (Number, Optional)**: The quantity of shirts.
-* **Categoría (Select One, Optional)**: The category of the event.
-* **Categoría (Select Multiple, Optional)**: The categories of the event.
-* **Categoría 2 (Text, Optional)**: The second category of the event.
-* **Fecha (Date, Optional)**: The date of the event.
-* **Hora (Time, Optional)**: The time of the event.
-* **Categoría 3 (Select One, Optional)**: The third category of the event.
-* **Categoría 4 (Select Multiple, Optional)**: The fourth category of the event.
-* **Categoría 5 (Text, Optional)**: The fifth category of the event.
-* **Categoría 6 (Select One, Optional)**: The sixth category of the event.
-* **Categoría 7 (Select Multiple, Optional)**: The seventh category of the event.
-* **Categoría 8 (Text, Optional)**: The eighth category of the event.
-* **Email (Email, Optional)**: The email of the contact person.
-* **Teléfono (Text, Optional)**: The phone number of the contact person.
-* **Categoría 9 (Select One, Optional)**: The ninth category of the event.
-* **Categoría 10 (Select Multiple, Optional)**: The tenth category of the event.
-* **Categoría 10 (Text, Optional)**: The tenth category of the event.
-* **Categoría 11 (Select One, Optional)**: The eleventh category of the event.
-* **Categoría 11 (Select Multiple, Optional)**: The eleventh category of the event.
-* **Categoría 12 (Text, Optional)**: The twelfth category of the event.
-* **Categoría 12 (Select One, Optional)**: The twelfth category of the event.
-* **Categoría 13 (Select Multiple, Optional)**: The thirteenth category of the event.
-* **Categoría 13 (Text, Optional)**: The thirteenth category of the event.
-* **Categoría 14 (Select One, Optional)**: The fourteenth category of the event.
-* **Categoría 14 (Select Multiple, Optional)**: The fourteenth category of the event.
-* **Categoría 15 (Text, Optional)**: The fifteenth category of the event.
-* **Categoría 15 (Select One, Optional)**: The fifteenth category of the event.
-* **Categoría 16 (Select Multiple, Optional)**: The sixteenth category of the event.
-* **Categoría 16 (Text, Optional)**: The sixteenth category of the event.
-* **Categoría 17 (Select One, Optional)**: The seventeenth category of the event.
-* **Categoría 17 (Select Multiple, Optional)**: The seventeenth category of the event.
-* **Categoría 18 (Text, Optional)**: The eighteenth category of the event.
-* **Categoría 18 (Select One, Optional)**: The eighteenth category of the event.
-* **Categoría 19 (Select Multiple, Optional)**: The nineteenth category of the event.
-* **Categoría 19 (Text, Optional)**: The nineteenth category of the event.
-* **Categoría 20 (Select One, Optional)**: The twentieth category of the event.
-* **Categoría 20 (Select Multiple, Optional)**: The twentieth category of the event.
-* **Categoría 21 (Text, Optional)**: The twenty-first category of the event.
-* **Categoría 21 (Select One, Optional)**: The twenty-first category of the event.
-* **Categoría 22 (Select Multiple, Optional)**: The twenty-second category of the event.
-* **Categoría 22 (Text, Optional)**: The twenty-second category of the event.
+* **Full Name** (`full_name`, text, required): Enter your full name as you want it on the volunteer roster.
+* **Email** (`email`, email, required): Enter the email where the coordinator can send shift confirmation.
+* **Phone** (`phone`, text, required): Enter a phone number where you can be reached on the day of the event.
+* **Event Name** (`event_name`, text, required): Enter the arts and worship culture event you are volunteering for.
+* **Volunteer Role** (`volunteer_role`, select_one, required): Choose the role you would most like to fill.
+* **T-Shirt Size** (`shirt_size`, select_one, required): Choose the volunteer t-shirt size you need.
+* **Shift Date** (`shift_date`, date, required): Select the date of the shift you can volunteer for.
+* **Shift Start Time** (`shift_start_time`, time, required): Enter the time your shift starts.
+* **Shift End Time** (`shift_end_time`, time, required): Enter the time your shift ends.
+* **Relevant Experience** (`experience`, text, optional): Note any skills or experience relevant to your chosen role.
+* **Additional Comments** (`comments`, text, optional): Add anything else the coordinator should know about your availability.
 
-## Tips
-* Please fill in all fields as accurately as possible.
-* Make sure to double-check the form before submission.
-* If you have any questions, contact [support email].
+## Before Publishing
+
+This is a volunteer sign-up, not an employment application, so collect only the contact and scheduling information this form asks for and do not request identification numbers, medical, or financial details. Confirm shift times and role availability with the volunteer coordinator before you publish the roster, and keep volunteer contact details private, shared only with the event organizers. If volunteers will work with children or other vulnerable people, confirm your organization's own screening and background-check requirements before the event.

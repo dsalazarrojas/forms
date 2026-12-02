@@ -1,30 +1,36 @@
-# social_work_referral_form - Help Guide
-## Purpose
+# Student Social Work Referral - Help Guide
 
-The social work referral form is designed to collect and manage information for social work referrals in educational settings. It helps gather essential details about students, referrals, and their progress.
+## Purpose
+School staff use this form to refer a student to the school social worker when the student may need additional support, whether for attendance, behavior changes, family circumstances, or wellbeing concerns. It records who is being referred, why, who made the referral, and where the referral sits in the follow-up process. Teachers submit it; the social worker updates the status and case-assignment fields as the referral moves forward.
 
 ## How To Complete This Form
-
-1. Fill out the form with the following information:
-	* Student's name and ID
-	* Referral reason
-	* Referral date
-	* Referral time (optional)
-	* Student's grade level (optional)
-	* Referral status (Active, Inactive, or Archived)
-	* Whether a tool has been assigned to the student (Yes or No)
-	* Whether a teacher is assigned to the student (Yes or No)
+1. Enter the student's first and last name in "Student Name" and their school ID in "Student ID".
+2. Enter your own name in "Referring Teacher" and your staff ID if your school uses one.
+3. Describe what prompted the referral in "Referral Reason" - be specific but stick to facts you have observed.
+4. Enter today's date in "Referral Date", and the time too if timing matters.
+5. Enter the student's grade level if it is not obvious from their ID.
+6. Leave "Referral Status" on Active when submitting a new referral.
+7. Answer "Support Resources Already Assigned" so the social worker knows what is already in place.
+8. Leave "Case Assigned to Social Worker" for the social worker to complete.
 
 ## Field-by-Field Explanation
 
-* **Student Name**: Enter the name of the student being referred.
-* **Student ID**: Enter the student's ID number.
-* **Teacher Name**: Enter the name of the teacher who is being referred.
-* **Teacher ID**: Enter the ID of the teacher who is being referred. (Optional)
-* **Referral Reason**: Provide a clear and concise reason for the referral.
-* **Referral Date**: Enter the date of the referral. Format: `YYYY-MM-DD`.
-* **Referral Time**: Enter the time of the referral if applicable. (Optional)
-* **Student Grade Level**: Enter the student's current grade level. (Optional)
-* **Referral Status**: Select the status of the referral: Active, Inactive, or Archived.
-* **Assigned Tool**: Select whether a tool has been assigned to the student: Yes or No.
-* **Assigned Teacher**: Select whether a teacher has been assigned to the student: Yes or No.
+* **Student Name** (text, required): First and last name of the student being referred.
+* **Student ID** (text, required): The student's school ID number.
+* **Referring Teacher** (text, required): You, as the staff member making the referral.
+* **Staff ID** (number, optional): Your staff ID, if your school tracks referrals by staff member.
+* **Referral Reason** (text, required): A short factual description of what prompted the referral.
+* **Referral Date** (date, required): The date you are submitting the referral.
+* **Referral Time** (time, optional): Useful when an incident's timing matters, such as something that happened that morning.
+* **Student Grade Level** (number, optional): The student's current grade as a number.
+* **Referral Status** (select one, required): Where the referral sits - Active while being worked, Inactive when paused, Archived once closed.
+* **Support Resources Already Assigned** (select one, required): Whether the student already receives supports such as regular check-ins or an intervention program.
+* **Case Assigned to Social Worker** (select one, optional): Completed by the social worker once a case owner takes the referral.
+
+Note: Fields marked required must be completed before submission; optional fields can be left blank.
+
+## Before Publishing
+- This form handles sensitive student information. Confirm who can view submissions, follow your district's student-records rules, and never include details beyond what the referral decision needs.
+- Tell staff clearly that this form is not for emergencies - anyone concerned about immediate danger should contact the front office or crisis procedures directly, not file a referral that may sit unread.
+- Check whether your district requires parent or guardian notification when a referral is made, and build that step into your process rather than assuming the form covers it.
+- Agree on what moves a referral from Inactive to Archived so old cases do not linger open forever.

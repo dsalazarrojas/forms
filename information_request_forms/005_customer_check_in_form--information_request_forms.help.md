@@ -1,26 +1,15 @@
-# customer_check_in_form - Help Guide
 ## Purpose
-The customer_check_in_form is a simple data collection tool designed for customers to check in and provide essential information upon arrival. This form helps the business provide tailored services and support during the visit.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your name, as required in the "Customer Check In" fields.
-2. Choose the purpose of your visit from the "Reason for Visit" field.
-3. Share any reservation or booking details in the "Reservation Information" field (if applicable).
-4. Provide any further instructions you may have in the "Further Instructions" field.
+The Customer Check In Form records each visitor's arrival when they enter your business, whether it is a store, clinic, or service location. It collects the customer's name, the reason for the visit, and their reservation reference so staff can greet them correctly and prepare for the appointment. Front desk and reception staff use the answers to route the customer to the right team and keep a simple log of who came in and when.
 
-## Field-by-Field Explanation
-* **Customer Check In (1)**: Enter your name as you would like to be known during this visit.
-* **Reason for Visit (2)**: Choose the reason for your visit to help our staff prepare for your stay.
-* **Reservation Information (3)**: If you have a reservation or booking reference, please enter the details here to help our staff locate your booking quickly.
-* **Provide Further Instructions (4)**: If you have any specific requests or further information about your visit, please share them here so we can tailor our service to your needs.
-* **Customer Check In (5)**: Please confirm your name as you would like to be known during this visit.
-* **Customer Check In (6)**: This is a duplicate field, please ignore it and focus on confirming your name in the first "Customer Check In" field.
- 
-## Tips
-* Please ensure the information provided is accurate and up-to-date.
-* If you need help or have any concerns, our staff will be happy to assist you throughout your visit. 
-* You can also ask our staff for further guidance on what information is required and how it will be used during your stay. 
-* If you have any trouble accessing the form or submitting it, please don't hesitate to reach out for support. 
-* The data collected through this form is used to enhance customer experience and will be treated confidentially and securely. 
-* You may modify or delete your submitted data at any time by contacting the relevant authorities.
+## What you need before you start
+
+Have the customer's name and, if one was booked, the reservation or booking reference handy so they do not have to dig through their phone. If the customer forgets or does not have a reference, that is fine — the reservation field is optional.
+
+## How to fill it out
+
+Ask the customer for their full name and enter it. Select the main reason for the visit from the list; "General check-in" covers visitors who do not fit the other categories. Add the reservation or booking reference when it exists so staff can pull up the appointment, and enter the appointment or arrival time when you want the log to show when the customer arrived. Use the additional instructions box only for notes staff genuinely needs, such as accessibility needs or a contact person to announce.
+
+## Before publishing
+
+The form collects personal identifiers, so keep the completed log in line with your data protection policy and limit who can view the names and visit reasons. Confirm with the front-desk team that the reason options match how they actually route visitors; editing the options list is a quick change and prevents confusion at the desk. Do not add sensitive fields such as health screening questions unless you have verified the privacy safeguards around them.

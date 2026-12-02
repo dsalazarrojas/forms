@@ -1,94 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: fuels_and_emissions_assessment
+    title: Fuels and Emissions Assessment
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: company_name
-      label: Company Name
-      hint: null
+      label: Company or Organization Name
+      hint: Enter the name of the company owning or operating the vehicle
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person completing this assessment
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: vehicle_type
-      label: Vehicle Type
-      hint: null
-      type: select_one
-      options:
-      - Car
-      - Truck
-      - Other
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this assessment is performed
+      type: date
+      options: []
       required: true
     - id: 4
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
-      type: number
+      name: vehicle_identifier
+      label: Vehicle Identifier
+      hint: Enter a vehicle ID, plate number, or asset code
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: vehicle_fuel_type
-      label: Vehicle Fuel Type
-      hint: null
+      name: vehicle_type
+      label: Vehicle Type
+      hint: Select the category that best describes the vehicle
       type: select_one
       options:
-      - Petrol
-      - Diesel
+      - Passenger car
+      - Light commercial vehicle
+      - Heavy truck
+      - Bus or coach
+      - Off-road or industrial equipment
       - Other
       required: true
     - id: 6
-      name: vehicle_fuel_consumption
-      label: Vehicle Fuel Consumption
-      hint: null
+      name: vehicle_year
+      label: Vehicle Model Year
+      hint: Enter the four-digit model year
       type: number
       options: []
       required: false
     - id: 7
       name: fuel_type
-      label: Fuel Type
-      hint: null
+      label: Primary Fuel Type
+      hint: Select the fuel the vehicle primarily uses
       type: select_one
       options:
-      - Petrol
+      - Petrol / Gasoline
       - Diesel
+      - LPG
+      - CNG
+      - Hybrid
+      - Electric
       - Other
       required: true
     - id: 8
       name: fuel_consumption
-      label: Fuel Consumption
-      hint: null
-      type: number
+      label: Average Fuel Consumption
+      hint: Enter average consumption, e.g., liters per 100 km or mpg, and note the unit
+      type: text
       options: []
       required: false
     - id: 9
-      name: emissions
-      label: Emissions
-      hint: null
-      type: select_multiple
+      name: emissions_rating
+      label: Emissions Rating or Standard
+      hint: Select the known emissions standard or rating, if available
+      type: select_one
       options:
-      - High
-      - Low
+      - Euro 6 / EPA Tier 3 or equivalent
+      - Euro 5 or equivalent
+      - Euro 4 or equivalent
+      - Below Euro 4 / older standard
       - Unknown
-      required: true
+      required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: mileage
+      label: Current Mileage or Hours
+      hint: Enter current odometer reading or engine hours
       type: text
       options: []
       required: false
     - id: 11
-      name: company_name_2
-      label: Company Name 2
-      hint: null
+      name: assessment_notes
+      label: Assessment Notes
+      hint: Add any observations about condition, maintenance, or follow-up needed
       type: text
       options: []
       required: false

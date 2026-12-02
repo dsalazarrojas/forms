@@ -1,38 +1,29 @@
-# research_lab_partnership_inquiry_form - Help Guide
+# Research Lab Partnership Inquiry - Help Guide
+
 ## Purpose
-This form is designed to gather information about potential research partnership opportunities. It allows users to provide details about themselves and their contact information for multiple potential partners.
+
+This form collects partnership inquiries from external researchers, companies, and institutions seeking to collaborate with a research lab. It is used by lab managers and principal investigators to screen incoming requests and prioritize follow-up. The form captures the inquirer's identity, organization, research focus, partnership goals, and preferred contact details.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your name and contact information in the first section.
-2. Provide information about the first potential partner, including their name, email, organization, and best time to contact.
-3. Repeat steps 1-2 for each additional potential partner, filling in the relevant fields as necessary.
-4. Add any additional comments or information in the text fields as needed.
+1. Enter your full name, work email, organization, and role so the lab knows who is inquiring.
+2. Describe your research area and select the partnership goal that best matches your intent.
+3. Use the details field to explain your proposed collaboration, relevant background, and timeline.
+4. Optionally add your phone number, preferred contact window, and desired start date before submitting.
 
 ## Field-by-Field Explanation
-* **Name** (`name`, text, optional): Your name for internal reference purposes.
-* **Email** (`email`, email, optional): Your email address for contact purposes.
-* **Research Area** (`research_area`, text, optional): The area of research you are interested in partnering on.
-* **Organization** (`organization`, text, optional): The name of your organization or institution.
-* **Message** (`message`, note, optional): Any additional comments or information you would like to share.
-* **Name of Contact** (`name_of_contact`, text, optional): The name of the contact person for the potential partner.
-* **Email of Contact** (`email_of_contact`, email, optional): The email address of the contact person for the potential partner.
-* **Phone** (`phone`, text, optional): The phone number of the contact person for the potential partner.
-* **Best Time to Contact** (`best_time_to_contact`, time, optional): The best time of day to contact the potential partner.
-* **Research Area 2** (`research_area_2`, text, optional): The area of research for the second potential partner.
-* **Organization 2** (`organization_2`, text, optional): The name of the organization or institution for the second potential partner.
-* **Message 2** (`message_2`, note, optional): Any additional comments or information for the second potential partner.
-* **Name of Contact 2** (`name_of_contact_2`, text, optional): The name of the contact person for the second potential partner.
-* **Email of Contact 2** (`email_of_contact_2`, email, optional): The email address of the contact person for the second potential partner.
-* **Phone 2** (`phone_2`, text, optional): The phone number of the contact person for the second potential partner.
-* **Best Time to Contact 2** (`best_time_to_contact_2`, time, optional): The best time of day to contact the second potential partner.
-* **Research Area 3** (`research_area_3`, text, optional): The area of research for the third potential partner.
-* **Organization 3** (`organization_3`, text, optional): The name of the organization or institution for the third potential partner.
-* **Message 3** (`message_3`, note, optional): Any additional comments or information for the third potential partner.
-* **Name of Contact 3** (`name_of_contact_3`, text, optional): The name of the contact person for the third potential partner.
-* **Email of Contact 3** (`email_of_contact_3`, email, optional): The email address of the contact person for the third potential partner.
-* **Phone 3** (`phone_3`, text, optional): The phone number of the contact person for the third potential partner.
-* **Best Time to Contact 3** (`best_time_to_contact_3`, time, optional): The best time of day to contact the third potential partner.
-* **Date** (`date`, date, optional): The date for which the partnership is being inquired about.
-* **Time** (`time`, time, optional): The time of day for which the partnership is being inquired about.
+
+* **Full Name** (`full_name`, text, required): Your full name as the primary contact for this inquiry.
+* **Email Address** (`email`, email, required): Your work email address where the lab can send a response.
+* **Organization or Institution** (`organization`, text, required): The university, company, or institution you represent.
+* **Role or Title** (`role_title`, text, optional): Your current role, such as Principal Investigator or R&D Manager.
+* **Research Area or Topic** (`research_area`, text, required): The subject area or project topic you want to collaborate on.
+* **Partnership Goal** (`partnership_goal`, select_one, required): The type of partnership you are seeking, from joint research to facility access.
+* **Details About Your Inquiry** (`message`, note, required): A description of your collaboration idea, background, and timeline.
+* **Phone Number** (`phone`, text, optional): A phone number the lab can use for follow-up if needed.
+* **Best Time to Contact** (`best_time_to_contact`, select_one, optional): Your preferred time window for a call or meeting.
+* **Preferred Start Date** (`preferred_start_date`, date, optional): Your ideal start date for the collaboration, if you have one.
+
+## Before Publishing
+
+Customize the partnership goal options to match what your lab actually offers — remove facility access if you do not host external users, and add any lab-specific collaboration types. This form does not create a legal partnership or funding commitment; include your institution's standard language about review processes and confidentiality, and avoid implying that submission guarantees acceptance. If you collect information from outside your organization, confirm how submissions are stored and who has access before sharing the link externally.

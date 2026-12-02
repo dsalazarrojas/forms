@@ -1,40 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: hotel_staff_check_out_form
+    title: Hotel Staff Check-Out Form
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: Use this form to record a guest's check-out, note any follow-up needed,
+        and capture departure feedback. It should be completed by front desk or housekeeping
+        staff at the time of check-out.
       type: note
       options: []
       required: false
     - id: 2
       name: reason_for_leaving
-      label: reason_for_leaving
-      hint: null
+      label: Reason for departure
+      hint: Briefly describe why the guest checked out, such as the end of a scheduled
+        stay, business travel, or an issue during the stay.
       type: text
       options: []
       required: true
     - id: 3
       name: next_steps
-      label: next_steps
-      hint: null
+      label: Next steps after check-out
+      hint: Note what happens next after the guest leaves, such as scheduling room
+        cleaning, collecting keys, or forwarding the folio to billing.
       type: text
       options: []
       required: false
     - id: 4
       name: feedback
-      label: feedback
-      hint: null
+      label: Guest feedback
+      hint: Record any feedback the guest shared at check-out, including compliments
+        or complaints that should be passed to the front office manager.
       type: text
       options: []
       required: false
     - id: 5
       name: contact_preferences
-      label: contact_preferences
-      hint: null
+      label: Guest available for follow-up contact?
+      hint: Select 'Yes' if the guest would like to be contacted after check-out,
+        for example about a lost item or a post-stay survey. Select 'No' if they
+        prefer not to be contacted.
       type: select_one
       options:
       - 'Yes'
@@ -42,51 +49,41 @@ inputSchema:
       required: false
     - id: 6
       name: contact_details
-      label: contact_details
-      hint: null
+      label: Preferred contact methods
+      hint: Select all the ways the guest prefers to be contacted, such as email,
+        phone, or text message.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone
+      - Text message
+      - Postal mail
       required: false
     - id: 7
       name: next_contact_date
-      label: next_contact_date
-      hint: null
+      label: Next contact date
+      hint: Enter the date the staff member plans to follow up with the guest, if
+        follow-up was requested.
       type: date
       options: []
-      required: true
+      required: false
     - id: 8
       name: next_contact_time
-      label: next_contact_time
-      hint: null
+      label: Next contact time
+      hint: Enter the preferred time of day for the follow-up contact, if one was
+        scheduled.
       type: time
       options: []
-      required: true
+      required: false
     - id: 9
-      name: contact_preferences
-      label: contact_preferences
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: contact_details
-      label: contact_details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
       name: next_contact_method
-      label: next_contact_method
-      hint: null
+      label: Next contact method
+      hint: Choose the method that will be used for the scheduled follow-up, such
+        as phone, email, or text message.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone
+      - Text message
+      - Postal mail
       required: false

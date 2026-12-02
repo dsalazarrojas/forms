@@ -1,192 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: electronic-signature-tool-access-form
+    title: Electronic Signature Tool Access Request
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name as it appears in the company directory
       type: text
       options: []
       required: true
     - id: 2
+      name: email
+      label: Work Email
+      hint: Company email where access confirmation will be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Team or business unit requesting access
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: role
-      label: Role
-      hint: null
+      label: Job Role
+      hint: Your current role to determine permission level
       type: select_one
       options:
       - Administrator
       - Manager
-      - User
+      - Standard User
+      - Auditor or Read-Only
       required: true
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+    - id: 5
+      name: tool_name
+      label: Signature Tool Requested
+      hint: Select the e-signature platform you need access to
+      type: select_one
+      options:
+      - DocuSign
+      - Adobe Acrobat Sign
+      - HelloSign / Dropbox Sign
+      - Internal E-Signature Portal
+      - Other
+      required: true
+    - id: 6
+      name: access_level
+      label: Access Level Needed
+      hint: Choose the minimum level required for your work
+      type: select_one
+      options:
+      - Send and Sign
+      - Sign Only
+      - Template Administration
+      - View and Audit Only
+      required: true
+    - id: 7
+      name: business_justification
+      label: Business Justification
+      hint: Briefly describe why you need access and what documents you will handle
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: requested_start_date
+      label: Requested Start Date
+      hint: When you need access to begin
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: manager_name
+      label: Approving Manager Name
+      hint: Manager who authorizes this access request
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: manager_email
+      label: Approving Manager Email
+      hint: Manager's work email for approval routing
       type: email
       options: []
       required: true
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: true
-    - id: 6
-      name: description
-      label: Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: organization
-      label: Organization
-      hint: null
-      type: select_multiple
-      options:
-      - companyA
-      - companyB
-      - companyC
-      required: true
-    - id: 8
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Business Forms
-      - Other Forms
-      required: true
-    - id: 9
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 11
-      name: assigned_date
-      label: Assigned Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: due_date
-      label: Due Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: form_description
-      label: Form Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: form_category
-      label: Form Category
-      hint: null
+      name: acknowledgment
+      label: Policy Acknowledgment
+      hint: Confirm you will follow the organization's e-signature and data handling policies
       type: select_one
       options:
-      - Electronic Signature Tool Access Form
-      - Other
+      - I acknowledge and agree to follow the e-signature use policy
       required: true
-    - id: 16
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_id_2
-      label: Form Id 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: description_2
-      label: Description 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: assigned_tool_2
-      label: Assigned Tool 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_description_2
-      label: Form Description 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitted_date_2
-      label: Submitted Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: category_2
-      label: Category 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_id_3
-      label: Form Id 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: user_date
-      label: User Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: tool_name
-      label: Tool Name
-      hint: null
-      type: text
-      options: []
-      required: false

@@ -1,39 +1,41 @@
-# salon_client_post_appointment_satisfaction_check_in - Help Guide
+# Salon Client Post-Appointment Satisfaction Check-In - Help Guide
+
 ## Purpose
-This form is designed to collect feedback and satisfaction data from clients after a service has been provided at the salon. The collected data will be used to evaluate and improve the overall experience and service quality.
+
+Clients receive this check-in right after a salon appointment to rate how it went. It captures which services you had, how the result turned out, and how your stylist did, plus whether we may share your comments as a public review. Honest answers go straight to the salon owner and shape coaching, scheduling, and service fixes.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in the required information, such as Client ID, Date of Service, Time of Service, and Client Signature.
-2. Rate your satisfaction with the overall service quality and with the service staff member.
-3. Provide feedback and comments about the service and service staff.
-4. Indicate whether you would recommend the salon to your friends and family.
-5. Sign and date the form to finalize your feedback.
+1. Tell us who you are and when you came in so we can match this to your appointment.
+2. Select the services you received and rate the quality of both the service and your stylist.
+3. Add comments where they help; written details are welcome but only the ratings are required.
+4. Let us know if we may share your comments publicly, confirm the feedback is yours, and submit.
 
 ## Field-by-Field Explanation
 
-* **Client ID (ID: 1, type: number, required: true)**: Please enter your unique client ID, which can be found on your appointment card or receipt.
-* **Salutation (ID: 2, type: select_one, required: false)**: Select one of the following options: Mr., Mrs., Dr., or Ms.
-* **First Name (ID: 3, type: text, required: true)**: Enter your first name.
-* **Last Name (ID: 4, type: text, required: true)**: Enter your last name.
-* **Email (ID: 5, type: email, required: true)**: Enter your email address.
-* **Phone Number (ID: 6, type: text, required: true)**: Enter your phone number.
-* **Date of Service (ID: 7, type: date, required: true)**: Enter the date you received the service.
-* **Time of Service (ID: 8, type: time, required: true)**: Enter the time you received the service.
-* **Service Type (ID: 9, type: select_multiple, required: false)**: Select one or more of the following options: Haircut, Color, Style.
-* **How would you rate our service quality? (ID: 10, type: select_one, required: true)**: Rate your satisfaction with the overall service quality by selecting one of the following options: Excellent, Good, Fair, or Poor.
-* **Please provide feedback for each service (ID: 11, type: text, required: true)**: Provide detailed feedback for each service you received.
-* **Overall Satisfaction (ID: 12, type: number, required: true)**: Rate your overall satisfaction on a scale of 1-5.
-* **Service Staff (ID: 13, type: select_one, required: true)**: Select the service staff member who provided your service.
-* **How satisfied are you with your service staff? (ID: 14, type: select_one, required: true)**: Rate your satisfaction with the service staff member by selecting one of the following options: Excellent, Good, Fair, or Poor.
-* **Please provide feedback about your service staff (ID: 15, type: text, required: true)**: Provide feedback about the service staff member.
-* **Would you recommend our salon to your friends and family? (ID: 16, type: select_one, required: true)**: Indicate whether you would recommend the salon to your friends and family by selecting one of the following options: Yes, No, Undecided.
-* **Why or why not? (ID: 17, type: text, required: false)**: Provide a reason for recommending or not recommending the salon.
-* **Additional Feedback (ID: 18, type: text, required: false)**: Provide any additional feedback or comments.
-* **Comments (ID: 19, type: text, required: false)**: Leave any comments or suggestions.
-* **Client Signature (ID: 20, type: note, required: true)**: Sign and date the form to finalize your feedback.
-* **Date Signed (ID: 21, type: date, required: false)**: Date and time the form was signed.
-* **Time Signed (ID: 22, type: time, required: false)**: Time the form was signed.
+* **Client ID**: Optional. The number on your receipt or appointment card; leave blank if you do not have it handy.
+* **Salutation**: Optional. How we should address you in any reply.
+* **First Name / Last Name**: Your name as we would find it on the booking.
+* **Email**: Where a follow-up about your feedback would go.
+* **Phone Number**: Optional. Only if you prefer a call over email.
+* **Date of Service**: The day of your appointment.
+* **Time of Service**: Optional. Roughly when your appointment started.
+* **Services Received**: Check every service you had, such as haircut, color, styling, treatment, or nails.
+* **Service Quality Rating**: Your verdict on the results themselves, from Excellent to Poor.
+* **Service Feedback**: Optional. Details about any part of the service worth praising or fixing.
+* **Overall Satisfaction**: Rate the whole visit from 1 (poor) to 5 (excellent).
+* **Staff Member Name**: Optional. Who served you, if you remember their name.
+* **Staff Satisfaction Rating**: How happy you were with your stylist or technician, from Excellent to Poor.
+* **Staff Feedback**: Optional. Specifics about the person who served you; these notes go to the owner only.
+* **Recommendation**: Whether you would send friends and family to us: Yes, No, or Undecided.
+* **Why or Why Not?**: Optional. The reasoning behind your recommendation answer.
+* **What Could We Improve?**: Optional. One thing that would make your next visit better.
+* **Review Permission**: Whether we may quote your comments in public reviews or marketing. Saying No changes nothing about your service.
+* **Feedback Confirmation**: Confirm this feedback is yours and accurate. This is a simple acknowledgment, not a legal signature.
 
-Note: Please ensure that all required fields are filled before submitting the form.
+## Before Publishing
+
+- Staff-feedback answers can affect real people's jobs: decide who sees them and set a fair-review process before launch.
+- Honor the Review Permission answer strictly; only quote clients who selected Yes, and keep identifiable feedback internal otherwise.
+- Because name and email are required here, state in your privacy notice how long check-in responses are kept and who can access them.
+- Set a target response time for low scores (for example, the manager contacts anyone rating 2 or below within two business days) so feedback never just disappears into a spreadsheet.

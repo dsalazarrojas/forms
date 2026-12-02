@@ -1,38 +1,37 @@
 # Staff Interview Recording Consent Form - Help Guide
+
 ## Purpose
-The Staff Interview Recording Consent Form is designed to obtain consent from staff members for recording interviews, meetings, or discussions in a professional setting. This form helps ensure that all parties involved are aware of and agree to the recording process.
+The Staff Interview Recording Consent Form records a staff member's consent to being recorded during an interview or meeting, such as an exit interview, onboarding discussion, or training session. The interviewer completes it with the staff member so everyone involved agrees to the recording in writing before it happens. The form collects the staff member's and interviewer's contact details, the purpose and format of the recording, and the staff member's signed consent decision.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form carefully and ensure you're filling it out for a relevant purpose.
-2. Fill out the form accurately and truthfully.
-3. Ensure you've answered all required fields (indicated by a asterisk *).
+To complete this form, fill it out together with the staff member before the interview starts.
+1. Enter the staff member's name, work email, and department.
+2. Enter the interviewer's name and email, and describe why the interview is being recorded.
+3. Choose the recording type, format, and location, and set the interview date.
+4. Confirm the staff member's consent decision, have them sign, and note the consent date.
 
 ## Field-by-Field Explanation
 
-* **Staff Interview Recording Consent Form 1** (`staff_interview_recording_consent_form_1`, text, required): *Enter a brief description of the interview or discussion you want to record, including the date, time, and location.*
-* **Consent Type** (`consent_type`, select_one, required): *Select the type of recording you want to make: Audio, Video, or Both.*
-* **Recording Method** (`recording_method`, select_one, required): *Choose how the recording will be done: Live or Pre-Recorded.*
-* **Recording Location** (`recording_location`, select_multiple, required): *Specify where the recording will take place: On-site or Off-site, or Both.*
-* **Consent Date** (`consent_date`, date, required): *Enter the date you're requesting consent for the recording.*
-* **Recorded By** (`recorded_by`, email, required): *Enter your email address associated with your account.*
-* **Manager Approval** (`manager_approval`, select_one, required): *Choose whether you want to seek manager approval for the recording: Approval or No Approval.*
-* **Recording Consent** (`recording_consent`, select_one, required): *Select whether the staff member consents to the recording: Consent or No Consent.*
-* **Manager Note** (`manager_note`, text, required): *Add any additional notes or comments from the manager.*
-* **Recording Consent Date** (`recording_consent_date`, date, required): *Enter the date of consent for the recording.*
-* **Recorded On** (`recorded_on`, date, required): *Enter the date the recording actually took place.*
-* **Staff Member Name** (`staff_member_name`, text, required): *Enter the name of the staff member being recorded.*
-* **Recording Consent Note** (`recording_consent_note`, text, required): *Add any additional notes or comments for the recording consent.*
-* **Manager Name** (`manager_name`, text, required): *Enter the name of the manager associated with the recording.*
-* **Department** (`department`, text, required): *Enter the department associated with the recording.*
-* **Staff Department** (`staff_department`, text, required): *Enter the department of the staff member being recorded.*
-* **Manager Email** (`manager_email`, email, required): *Enter the email of the manager associated with the recording.*
-* **Recording Consent Email** (`recording_consent_email`, email, required): *Enter the email associated with the recording consent.*
-* **Recorded By Email** (`recorded_by_email`, email, required): *Enter the email associated with the recording.*
-* **Staff Email** (`staff_email`, email, required): *Enter the email of the staff member being recorded.*
-* **Staff Phone** (`staff_phone`, text, required): *Enter the phone number of the staff member being recorded.*
-* **Manager Phone** (`manager_phone`, text, required): *Enter the phone number of the manager associated with the recording.*
-* **Department Phone** (`department_phone`, text, required): *Enter the phone number associated with the recording department.*
-* **Consent Date** (`consent_date`, date, required): *Enter the date you're requesting consent for the recording.*
-* **Recording Method** (`recording_method`, select_one, required): *Choose how the recording will be done: Live, Pre-Recorded, or Both.*
+* **Staff Member Name** (Staff Member Name, text, required): Full name of the staff member being recorded.
+* **Staff Member Email** (Staff Member Email, email, required): Work email address of the staff member being recorded.
+* **Department** (Department, text, required): Department the staff member works in.
+* **Interviewer Name** (Interviewer Name, text, required): Full name of the person conducting the interview.
+* **Interviewer Email** (Interviewer Email, email, required): Work email address of the person conducting the interview.
+* **Purpose of Recording** (Purpose of Recording, text, required): Why the interview is being recorded, such as an exit interview or a training session.
+* **Recording Type** (Recording Type, select one, required): What will be recorded during the interview.
+* **Recording Format** (Recording Format, select one, required): How the interview will be recorded.
+* **Recording Location** (Recording Location, select one, required): Where the interview will take place.
+* **Interview Date** (Interview Date, date, required): Date the interview is scheduled for.
+* **Recording Storage** (Recording Storage, text, optional): Where the recording will be stored and how long it will be kept, if known.
+* **Consent Decision** (Consent Decision, select one, required): The staff member's decision about being recorded.
+* **Consent Date** (Consent Date, date, required): Date this consent decision was made.
+* **Staff Member Signature** (Staff Member Signature, text, required): Type the staff member's full name as their electronic signature.
+* **Manager Name** (Manager Name, text, optional): Name of the manager approving the recording, if approval is required.
+* **Manager Approval** (Manager Approval, select one, optional): Approval status of the recording, if approval is required.
+* **Additional Notes** (Additional Notes, text, optional): Any other notes about the recording or the consent decision.
+
+## Before Publishing
+- Confirm the form meets the consent requirements in your jurisdiction, since some locations require the consent of everyone being recorded. This form documents consent but is not a guarantee of legal compliance.
+- If the staff member selects "I do not consent," do not proceed with the recording; confirm the situation with a manager before the interview.
+- Recordings and this form contain personal data (names, emails, and interview content). Store them according to your organization's data protection and record-retention policy, and state where the recording will be kept in the Recording Storage field.
+- If manager approval is required in your organization, make the manager fields required rather than optional before going live.

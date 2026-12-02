@@ -1,50 +1,32 @@
-# hvac_system_order_form - Help Guide
+# HVAC System Order Form - Help Guide
 ## Purpose
-The HVAC System Order Form is used to collect information from customers or clients for the installation, maintenance, or repair of HVAC systems. This form helps to document the details of the order, ensuring that all necessary information is captured accurately and efficiently.
+The HVAC System Order Form collects the details needed to quote, schedule, and install a heating, ventilation, or air conditioning system at a specific address. It is used by homeowners, property managers, and small businesses ordering a new system or replacement unit. The form captures contact information, system type and model, installation address, and scheduling preferences so the sales and field teams can prepare equipment and permits.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your **Customer Name** in the corresponding field.
-2. Enter your **Customer Email** in the field provided.
-3. Provide your **Customer Phone Number** for easy contact.
-4. Enter the **Order Date** for the service or installation.
-5. Select whether the order requires a **System Type** (e.g., HVAC system, air conditioner, heater).
-6. Check whether the order includes a **System Model** (e.g., specific type of HVAC system).
-7. Enter your **Address** where the HVAC system will be installed or serviced.
-8. Enter your **Zip Code** for shipping or delivery purposes.
-9. Provide a **System Description** of the order, including any special instructions or details.
-10. Add any **Customer Message** to communicate with the assigned contractor or technician.
-11. Indicate whether the order will be assigned to a specific **Contractor** (e.g., for service or maintenance).
-12. Finally, enter the **Tool Assigned** for the job (e.g., specific type of tool required for the task).
+1. Enter your full name, email, and phone number so we can confirm the order and schedule the survey.
+2. Select the Order Date and your Preferred Installation Date if you have one in mind.
+3. Choose the System Type from the list and enter the exact System Model if you already have a quote or preference; otherwise leave it blank and describe capacity needs in System Description.
+4. Provide the full Installation Address and ZIP Code — this is where the crew will work, not necessarily your billing address.
+5. Add any Additional Instructions such as gate codes, attic access, or HOA rules, and note your Preferred Contractor if applicable.
 
 ## Field-by-Field Explanation
-### Customer Name
-* **Customer Name**: Enter your name as it appears on your official identification.
-### Customer Email
-* **Customer Email**: Enter your business or personal email address for correspondence.
-### Customer Phone Number
-* **Customer Phone Number**: Provide your phone number for easy contact and communication.
-### Order Date
-* **Order Date**: Enter the date for the service or installation, if applicable.
-### System Type
-* **System Type**: Indicate whether the order is for a specific type of HVAC system (e.g., air conditioner, heater).
-### System Model
-* **System Model**: Check whether the order includes a specific type of HVAC system model.
-### Address
-* **Address**: Enter the address where the HVAC system will be installed or serviced.
-### Zip Code
-* **Zip Code**: Enter your zip code for shipping or delivery purposes.
-### System Description
-* **System Description**: Provide a detailed description of the order, including any special instructions or details.
-### Customer Message
-* **Customer Message**: Enter any additional comments or messages for the assigned contractor or technician.
-### Assigned Contractor
-* **Assigned Contractor**: Indicate whether the order will be assigned to a specific contractor (e.g., for service or maintenance).
-### Assigned Tool
-* **Assigned Tool**: Enter the tool required for the job, if applicable.
+* **Customer Name**: Your legal or billing name for the order. Required.
+* **Customer Email**: Where we send the proposal and installation window. Must be a valid email address. Required.
+* **Customer Phone Number**: Best contact number for site-access questions. Required.
+* **Order Date**: The date you submit this order. Required.
+* **System Type**: The category of equipment being ordered — central AC, heat pump, furnace, mini-split, packaged unit, or air handler. Required.
+* **System Model**: Manufacturer and model number if known (e.g., Trane XV20i). Optional — leave blank if you need sizing help.
+* **Installation Address**: Street address for delivery and installation. Required.
+* **ZIP Code**: 5-digit postal code used to check service area and permit jurisdiction. Required.
+* **System Description and Capacity**: Tonnage/BTU, SEER2, efficiency needs, zoning, or smart-thermostat requests. Optional but helps us quote accurately.
+* **Preferred Installation Date**: The earliest date you can accommodate a crew on site. Optional.
+* **Preferred Contractor**: Name of a contractor you have worked with before, or leave blank for assignment. Optional.
+* **Additional Instructions**: Anything the installer should know in advance (pets, parking, electrical panel location). Optional.
+
+## Before publishing
+Review local permit and refrigerant rules before publishing: many jurisdictions require a mechanical permit and licensed contractor for HVAC installation, and EPA Section 608 certification for refrigerant handling. This form is an order request, not a permit or a guarantee of equipment availability, pricing, or installation date. Confirm lead times with your distributor, do not collect payment details on this form, and route completed orders only to staff who need installation-address data. If you promise financing or rebates, link to the current terms separately.
 
 ## Tips
-* Please fill in all the required fields accurately and completely.
-* Double-check your information for errors before submitting the form.
-* If you have any questions or concerns, contact the assigned contractor or support team.
+* Include the tonnage and SEER rating in System Description if you have them — it avoids a second site visit.
+* Double-check the Installation Address and ZIP; permits are tied to jurisdiction.
+* If you are replacing an existing system, note the current fuel type (gas/electric) in Additional Instructions.

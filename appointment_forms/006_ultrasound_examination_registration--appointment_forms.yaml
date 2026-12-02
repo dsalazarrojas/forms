@@ -15,68 +15,102 @@ inputSchema:
     title: Ultrasound Examination Registration
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
-      type: text
+      name: introduction
+      label: About This Form
+      hint: Use this form to register for an ultrasound examination. A patient, or medical staff on the patient's behalf, completes it so the imaging department has the details needed to schedule and prepare for the exam.
+      type: note
       options: []
       required: false
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter the patient's full name as it appears on their identification and medical records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: patient_date_of_birth
+      label: Date of Birth
+      hint: Enter the patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_details
-      label: Contact
-      hint: null
+      name: patient_email
+      label: Patient Email
+      hint: Optional. Enter the email address where appointment reminders and results notifications may be sent.
       type: email
       options: []
       required: false
     - id: 5
-      name: appointment_details
-      label: Appointment Details
-      hint: null
+      name: patient_phone
+      label: Patient Phone Number
+      hint: Enter a phone number where the imaging department can reach the patient about the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: examination_details
-      label: Examination Details
-      hint: null
+      name: medical_history
+      label: Relevant Medical History
+      hint: Optional. Describe any medical conditions, allergies, or medications the imaging team should know about before the exam.
       type: text
       options: []
       required: false
     - id: 7
-      name: consent
-      label: Consent
-      hint: null
-      type: note
+      name: examination_type
+      label: Ultrasound Examination Type
+      hint: Select the type of ultrasound examination being scheduled.
+      type: select_one
+      options:
+      - Abdominal ultrasound
+      - Pelvic ultrasound
+      - Obstetric ultrasound
+      - Cardiac ultrasound
+      - Breast ultrasound
+      - Thyroid ultrasound
+      - Other
+      required: true
+    - id: 8
+      name: examination_reason
+      label: Reason for Examination
+      hint: Briefly describe the reason the ultrasound was requested, as provided by the referring clinician.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: Enter your preferred date for the examination.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: preferred_time
+      label: Preferred Appointment Time
+      hint: Optional. Enter your preferred time of day for the appointment.
+      type: time
       options: []
       required: false
-    - id: 8
-      name: doctor_info
-      label: Doctor's Information
-      hint: null
+    - id: 11
+      name: referring_physician
+      label: Referring Physician
+      hint: Optional. Enter the name of the doctor or clinic that requested the ultrasound.
       type: text
       options: []
       required: false
-    - id: 9
-      name: doctor_info
-      label: Doctor
-      hint: null
+    - id: 12
+      name: consent
+      label: Patient Consent
+      hint: Confirm that the patient understands and agrees to undergo the ultrasound examination as described by the attending staff.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes, I consent to the examination'
+      - 'No, I do not consent'
+      required: true
+    - id: 13
+      name: comments
+      label: Additional Comments
+      hint: Optional. Add any other information the imaging department should know when scheduling the exam.
+      type: text
+      options: []
       required: false

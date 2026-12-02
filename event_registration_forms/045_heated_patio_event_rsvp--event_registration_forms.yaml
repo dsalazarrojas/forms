@@ -12,29 +12,61 @@
 inputSchema:
   type: object
   properties:
-    title: heated_patio_event_rsvp
+    title: Heated Patio Event RSVP
     pages:
     - id: 1
+      name: guest_name
+      label: Guest Name
+      hint: Enter your full name.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Enter your email so we can send you a confirmation and event updates.
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: guest_response
-      label: Guest Response
-      hint: null
+      label: Will You Attend?
+      hint: Let us know whether you plan to come.
+      type: select_one
+      options:
+      - Yes, I'll be there
+      - No, I can't make it
+      - Maybe, I'll confirm later
+      required: true
+    - id: 4
+      name: number_of_guests
+      label: Number of Guests
+      hint: Enter how many people, including yourself, will attend.
+      type: number
+      options: []
+      required: false
+    - id: 5
+      name: seating_preference
+      label: Seating Preference
+      hint: Choose your preferred seating area, if you have one.
+      type: select_one
+      options:
+      - Heated patio
+      - Indoor seating
+      - Fire pit area
+      - No preference
+      required: false
+    - id: 6
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: List any allergies or dietary needs so we can accommodate you.
       type: text
       options: []
       required: false
-    - id: 2
-      name: seating_preferences
-      label: Seating Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
+    - id: 7
       name: special_needs
-      label: Special Needs
-      hint: null
+      label: Special Needs or Accessibility Requests
+      hint: Tell us about any accessibility needs or other accommodations you require.
       type: text
       options: []
       required: false

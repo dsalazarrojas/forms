@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: lime_theme_contact_us_form
+    title: Lime Theme Contact Us Form
     pages:
     - id: 1
       name: contact_us
-      label: contact_us
-      hint: null
+      label: Subject
+      hint: Summarize your inquiry in a few words, such as License Question or Bug Report.
       type: text
       options: []
       required: true
     - id: 2
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Your name, so we know who we are speaking with.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We will reply to this address.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional for complex issues where a quick call saves time.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
       name: website
-      label: website
-      hint: null
+      label: Your Website
+      hint: If your question is about a live site, paste its URL here.
       type: text
       options: []
       required: false
     - id: 6
       name: comments
-      label: comments
-      hint: null
+      label: Message
+      hint: Tell us what you need help with. The more detail you give, the faster we can resolve it.
       type: note
       options: []
       required: false
     - id: 7
       name: date
-      label: date
-      hint: null
+      label: Best Date to Reach You
+      hint: Optional. If you would like a call, pick the day that suits you.
       type: date
       options: []
       required: false
     - id: 8
       name: time
-      label: time
-      hint: null
+      label: Best Time to Reach You
+      hint: Optional. A time window in your local timezone when you are available.
       type: time
       options: []
       required: false

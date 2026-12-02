@@ -1,62 +1,37 @@
-This form is intended to facilitate the scheduling and administration of court hearings. It gathers information necessary to organize and manage court hearings, including details about the case, participants, and hearing status. Each field is designed to capture relevant information to ensure accurate and efficient court proceedings. Before filling out this form, ensure you have all the necessary information required for your hearing.
+# Court Hearing Appointment Request Form - Help Guide
 
-# court_hearing_appointment_form - Help Guide
 ## Purpose
-The court_hearing_appointment_form is designed for scheduling and managing court hearings. It requires specific information about cases, participants, and hearing status.
+This form collects the details a court clerk needs to schedule or reschedule a hearing. It is used by attorneys, self-represented litigants, or administrative staff to request a date and time, identify the case and hearing type, and provide contact information for confirmation. The form documents a scheduling request; it does not itself set a hearing on the court's calendar.
 
 ## How To Complete This Form
-
-1. To submit a new hearing, enter the required details in each field. Ensure you provide accurate and complete information.
-2. Enter the case number, the number assigned to the case by the court system.
-3. Select the hearing date, if it is known.
-4. Enter the hearing time, if known.
-5. Enter the location of the hearing, if known.
-6. Enter the name of the judge presiding over the hearing.
-7. Enter the name of the lawyer representing the case.
-8. Enter the name of the court room where the hearing will take place.
-9. Enter the purpose of the hearing.
-10. Select the type of case.
-11. Enter the name of the court administrator responsible for the case.
-12. Enter the name of the court officer attending the hearing.
-13. Enter the names of the witnesses participating in the hearing.
-14. Select if other parties are involved.
-15. Select the status of the hearing.
-16. Enter any comments or notes regarding the hearing.
-17. Enter a valid email address.
-18. Enter a valid phone number.
-19. Enter the name of the person submitting the hearing request.
-20. Enter the date the request was submitted.
-21. Enter the name of the person assigned to handle the hearing.
-22. Enter the date the hearing was assigned to.
-23. Enter the date the hearing was completed.
-24. Enter any additional notes about the hearing.
-25. Select the current status of the hearing.
-26. Click "Submit" to submit the form.
+1. Enter the case number exactly as it appears on your court filing, then select the case type and hearing type.
+2. Choose your preferred hearing date and, if you have a preference, a time. The court may assign a different slot based on availability.
+3. Fill in courthouse location, courtroom, and assigned judge only if they have already been assigned to this case.
+4. Describe the purpose of the hearing in one or two sentences so staff can allocate the right amount of time.
+5. Select expected attendees and provide the contact name, email, and phone for scheduling correspondence.
+6. Use Additional Notes for conflicts, accessibility requests, interpreter needs, or related case numbers, then review and submit.
 
 ## Field-by-Field Explanation
 
-* **Case Number** (`case_number`, number, required): Enter the unique number assigned to the case by the court system.
-* **Hearing Date** (`hearing_date`, date, optional): If known, enter the date of the hearing.
-* **Hearing Time** (`hearing_time`, text, optional): If known, enter the time of the hearing.
-* **Location** (`location`, text, optional): Enter the location of the hearing, if known.
-* **Judge Name** (`judge_name`, text, optional): Enter the name of the judge presiding over the hearing.
-* **Lawyer Name** (`lawyer_name`, text, optional): Enter the name of the lawyer representing the case.
-* **Court Room** (`court_room`, text, optional): Enter the name of the court room where the hearing will take place.
-* **Purpose of Hearing** (`purpose_hearing`, text, optional): Enter the reason or objective of the hearing.
-* **Case Type** (`case_type`, select_one, optional): Select the type of case (e.g., 'Yes' or 'No').
-* **Court Administrator** (`court_administrator`, text, optional): Enter the name of the court administrator responsible for the case.
-* **Court Officer** (`court_officer`, text, optional): Enter the name of the court officer attending the hearing.
-* **Witness** (`witness`, text, optional): Enter the names of the witnesses participating in the hearing.
-* **Other Parties** (`other_parties`, select_multiple, optional): Select if other parties are involved in the hearing.
-* **Hearing Status** (`hearing_status`, select_one, optional): Select the current status of the hearing (e.g., 'Active' or 'Inactive').
-* **Comments** (`comments`, text, optional): Enter any additional comments or notes about the hearing.
-* **Email** (`email`, email, optional): Enter a valid email address.
-* **Phone** (`phone`, text, optional): Enter a valid phone number.
-* **Submitted By** (`submitted_by`, text, optional): Enter the name of the person submitting the hearing request.
-* **Submitted Date** (`submitted_date`, text, optional): Enter the date the request was submitted.
-* **Assigned To** (`assigned_to`, text, optional): Enter the name of the person assigned to handle the hearing.
-* **Assigned Date** (`assigned_date`, text, optional): Enter the date the hearing was assigned to.
-* **Completed Date** (`completed_date`, text, optional): Enter the date the hearing was completed.
-* **Notes** (`notes`, text, optional): Enter any additional notes about the hearing.
-* **Status** (`status`, select_one, optional): Select the current status of the hearing.
-* **Submit** (`submit`, text, optional): Click "Submit" to submit the form.
+* **Case Number** (`case_number`, text, required): The court-assigned docket or case number. Copy it exactly to avoid misfiling.
+* **Case Type** (`case_type`, select_one, required): The legal category of the underlying case. Choose Other and clarify in Purpose if none fits.
+* **Hearing Type** (`hearing_type`, select_one, required): The procedural purpose of the hearing you are requesting.
+* **Preferred Hearing Date** (`hearing_date`, date, required): Your first-choice date. The court will confirm or propose the next available date.
+* **Preferred Hearing Time** (`hearing_time`, time, optional): Your preferred start time. Leave blank if you are flexible.
+* **Courthouse Location** (`court_location`, text, optional): The facility where the hearing should occur, if known.
+* **Courtroom** (`court_room`, text, optional): The assigned courtroom, if already designated.
+* **Assigned Judge** (`judge_name`, text, optional): The judge assigned to the case, if known.
+* **Purpose of Hearing** (`purpose_hearing`, text, required): A concise statement of what the hearing will address.
+* **Expected Attendees** (`attending_parties`, select_multiple, optional): Everyone who intends to be present.
+* **Contact Name** (`contact_name`, text, required): The person to contact about scheduling and any changes.
+* **Contact Email** (`email`, email, required): Used for written confirmation and calendar notices.
+* **Contact Phone** (`phone`, text, optional): A daytime number for urgent scheduling questions.
+* **Additional Notes** (`additional_notes`, text, optional): Scheduling conflicts, accessibility or interpreter needs, or cross-referenced case numbers.
+
+## Tips
+* Double-check the case number and hearing type before submitting; errors are the most common reason requests are returned.
+* If you need an interpreter, assistive listening, or wheelchair access, note it in Additional Notes so the court can arrange accommodations in advance.
+* Do not include sensitive personal identifiers such as Social Security numbers in this form.
+
+## Before publishing
+Tailor this form to your court's actual workflow before using it. Submitting this form is a request, not a confirmed appointment — your scheduling language should say when and how the court will confirm, reschedule, or deny the request, and who to contact with questions. This template does not create a legal filing and does not make any hearing legally sufficient or compliant with local rules; have court counsel review filing requirements, notice periods, and service rules for your jurisdiction. Keep contact information and case details access-controlled and retain submitted requests according to your records-retention policy. If you add payment or e-filing integration, handle it through a separate secure system rather than collecting fees or signatures in this form.

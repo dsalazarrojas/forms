@@ -1,19 +1,29 @@
 # Event Sanitation Staff Booking Form - Help Guide
 ## Purpose
-The Event Sanitation Staff Booking Form is a tool to help event planners book the right sanitation staff for events that require specific services. This form collects information about the event, including details about the staff needed, dates, and services required.
+This form lets event planners book sanitation staff for events that need restroom servicing, waste removal, or general cleaning. It collects contact details, event name and dates, venue location, the number of staff required, and the specific services needed. Event planning teams use the completed form to confirm availability, price the booking, and assign staff to the correct venue and shift.
 
 ## How To Complete This Form
-1. Fill out the form with the required information about the event.
-2. Select the services you need for the event.
-3. Add any additional notes or comments about the event.
+
+1. Enter the contact person's name in the "Contact Person Name" field.
+2. Enter the contact email in the "Contact Email" field.
+3. Enter the event name in the "Event Name" field.
+4. Enter the start and end dates in the "Event Start Date" and "Event End Date" fields.
+5. Enter the venue name and address in the "Event Location" field.
+6. Enter the total number of staff you need in the "Number of Sanitation Staff Needed" field.
+7. Select every service the staff must provide in the "Services Needed" field.
+8. (Optional) Add access notes or other requirements in the "Special Requirements or Notes" field, then submit.
 
 ## Field-by-Field Explanation
-* **Event Sanitation Staff Booking Form** (`event_sanitation_form_page`, text, false): Enter a brief description of the event.
-* **Event Details** (`event_details_form`, text, false): Enter any additional information about the event that may be relevant to the staff.
-* **Event Staffing Needs** (`event_staffing_needs_form`, number, false): Enter the number of staff members you need for the event. This will help us allocate the right number of staff for the event.
-* **Event Dates** (`event_dates_form`, text, false): Enter the start and end dates of the event.
-* **Event Location** (`event_locations_form`, text, false): Enter the address or location of the event.
-* **Event Staffing Needs** (`event_staffing_needs_form`, number, false): Enter the number of staff members you need for each day of the event. This will help us allocate the right number of staff for each day.
-* **Event Services** (`event_services_form`, select_multiple, false): Select the services you need for the event, such as Service A, Service B, or Service C.
-* **Event Notes** (`event_notes_form`, note, false): Enter any additional comments or notes about the event that may be helpful for the staff.
-* **Event Email** (`event_email_form`, email, false): Enter the email address of the person responsible for the event.
+
+* **Contact Person Name** (`contact_name`, text, required): The name of the person arranging the booking.
+* **Contact Email** (`contact_email`, email, required): The address for confirmations and staff updates.
+* **Event Name** (`event_name`, text, required): The name of the event needing sanitation staffing.
+* **Event Start Date** (`event_start_date`, date, required): The date the event begins.
+* **Event End Date** (`event_end_date`, date, required): The date the event ends.
+* **Event Location** (`event_location`, text, required): The venue name and address where staff will work.
+* **Number of Sanitation Staff Needed** (`staff_count`, number, required): The total number of staff you want to book.
+* **Services Needed** (`services_needed`, select_multiple, required): The sanitation services staff must provide.
+* **Special Requirements or Notes** (`special_requirements`, text, optional): Access notes, work windows, or other requirements.
+
+## Before Publishing
+Confirm that your staff and service provider are licensed and insured for the services offered, and check that the number of staff requested meets venue and local health requirements for the event size. Ask clients for loading access, a key contact, and work windows in advance so staff can plan arrival. Put overtime, rescheduling, and cancellation terms in writing before the event so last-minute changes do not create disputes, and verify whether the venue requires the provider's staff to hold any special certifications or clearance.

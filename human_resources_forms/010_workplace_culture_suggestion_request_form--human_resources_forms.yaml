@@ -1,198 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: workplace_culture_suggestion_request_form
+    title: Workplace Culture Suggestion Form
     pages:
     - id: 1
-      name: employee_suggestion
-      label: Employee Suggestion
-      hint: null
+      name: your_name
+      label: Your Name
+      hint: Optional. Enter your name if you want credit for your suggestion, or leave blank to submit anonymously.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Optional. Enter your email if you would like a follow-up about your suggestion.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: department
+      label: Department
+      hint: Select the department you work in so we can route your suggestion to the right team.
+      type: select_one
+      options:
+      - Operations
+      - Sales
+      - Marketing
+      - Finance
+      - Human Resources
+      - IT
+      - Other
+      required: false
     - id: 4
-      name: suggestion_description
-      label: Suggestion Description
-      hint: null
+      name: suggestion_title
+      label: Suggestion Title
+      hint: Give your suggestion a short, clear title so it is easy to find later.
       type: text
       options: []
       required: true
     - id: 5
-      name: suggestion_type
-      label: Suggestion Type
-      hint: null
-      type: select_one
-      options:
-      - suggestion type 1
-      - suggestion type 2
-      - suggestion type 3
-      required: false
-    - id: 6
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - department 1
-      - department 2
-      - department 3
-      required: true
-    - id: 7
-      name: suggestion_impact
-      label: Suggestion Impact
-      hint: null
-      type: select_one
-      options:
-      - suggestion impact 1
-      - suggestion impact 2
-      required: true
-    - id: 8
-      name: suggestion_status
-      label: Suggestion Status
-      hint: null
-      type: select_one
-      options:
-      - suggestion status 1
-      - suggestion status 2
-      required: true
-    - id: 9
-      name: follow_up_date
-      label: Follow-up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: follow_up_time
-      label: Follow-up Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: review_status
-      label: Review Status
-      hint: null
-      type: select_one
-      options:
-      - review status 1
-      - review status 2
-      required: true
-    - id: 12
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: review_time
-      label: Review Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 14
-      name: follow_up_comment
-      label: Follow-up Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: suggestion_frequency
-      label: Suggestion Frequency
-      hint: null
-      type: select_one
-      options:
-      - suggestion frequency 1
-      - suggestion frequency 2
-      required: false
-    - id: 16
-      name: suggestion_priority
-      label: Suggestion Priority
-      hint: null
-      type: select_one
-      options:
-      - suggestion priority 1
-      - suggestion priority 2
-      required: false
-    - id: 17
-      name: suggestion_category
-      label: Suggestion Category
-      hint: null
-      type: select_multiple
-      options:
-      - suggestion category 1
-      - suggestion category 2
-      required: false
-    - id: 18
       name: suggestion_details
       label: Suggestion Details
-      hint: null
+      hint: Describe your suggestion, what it would change, and why it would help.
       type: text
       options: []
       required: true
-    - id: 19
-      name: review_comment
-      label: Review Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: reviewer_comment
-      label: Reviewer Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: reviewer_name
-      label: Reviewer Name
-      hint: null
-      type: text
-      options: []
+    - id: 6
+      name: suggestion_category
+      label: Suggestion Category
+      hint: Select the area your suggestion most relates to.
+      type: select_one
+      options:
+      - Teamwork And Collaboration
+      - Communication
+      - Benefits And Perks
+      - Work-Life Balance
+      - Recognition And Rewards
+      - Office Environment
+      - Training And Development
+      - Other
       required: true
-    - id: 22
-      name: follow_up_user
-      label: Follow-up User
-      hint: null
-      type: text
-      options: []
+    - id: 7
+      name: expected_impact
+      label: Expected Impact
+      hint: Select how you expect your suggestion to affect the workplace.
+      type: select_one
+      options:
+      - Improves Morale
+      - Increases Productivity
+      - Improves Communication
+      - Saves Time Or Money
+      - Improves Wellness
+      - Other
       required: false
-    - id: 23
-      name: review_status_note
-      label: Review Status Note
-      hint: null
-      type: text
-      options: []
+    - id: 8
+      name: priority
+      label: Priority
+      hint: Select how important you think this suggestion is.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
       required: false
-    - id: 24
-      name: follow_up_status_note
-      label: Follow-up Status Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: suggestion_tags
-      label: Suggestion Tags
-      hint: null
+    - id: 9
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any extra context, examples, or background that supports your suggestion.
       type: text
       options: []
       required: false

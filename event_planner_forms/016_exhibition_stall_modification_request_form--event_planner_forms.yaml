@@ -12,67 +12,101 @@
 inputSchema:
   type: object
   properties:
-    title: exhibition_stall_modification_request_form
+    title: Exhibition Stall Modification Request
     pages:
     - id: 1
       name: title
-      label: Exhibition Stall Modification Request Form
-      hint: null
+      label: Exhibitor / Company Name
+      hint: The company whose stall needs to be modified, exactly as it appears on your exhibitor contract.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: contact_name
+      label: Contact Person
+      hint: Who should the operations team contact with questions or to confirm scheduling?
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: contact_email
+      label: Contact Email
+      hint: We send confirmation and scheduling updates here. Use an address you check during the show.
+      type: email
+      options: []
+      required: true
+    - id: 11
+      name: event_name
+      label: Event or Show Name
+      hint: Which exhibition or trade show is this request for?
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: stall_number
+      label: Stall Number or Location
+      hint: The stall number from your floor plan (e.g., Hall B, Stall 214). Add landmarks if you don't have a number yet.
+      type: text
+      options: []
+      required: true
     - id: 2
       name: category
-      label: Category
-      hint: null
+      label: Modification Category
+      hint: What kind of change do you need? Pick the closest match so the request reaches the right crew.
       type: select_one
       options:
-      - Event
-      - Trade Show
-      - Conference
-      required: false
+      - Layout or Floor Plan Change
+      - Signage or Branding
+      - Electrical or Power
+      - Furniture or Fixtures
+      - Internet or AV
+      - Storage or Backwall
+      - Accessibility Adjustment
+      - Other
+      required: true
     - id: 3
       name: description
-      label: Description
-      hint: null
+      label: Describe the Modification Needed
+      hint: Be specific - what should change, where in the stall, and why. Include dimensions if relevant.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: file_upload
-      label: File Upload
-      hint: null
+      label: Links to Plans, Photos, or Diagrams
+      hint: Paste shareable links to sketches, floor plans, or photos of the current setup. This form cannot accept file attachments.
       type: text
       options: []
       required: false
     - id: 5
       name: preferred_date
-      label: Preferred Date
-      hint: null
+      label: Preferred Service Date
+      hint: When do you need the work done? Note that some venues restrict work to move-in or off-hours.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: preferred_time
-      label: Preferred Time
-      hint: null
+      label: Preferred Time Window
+      hint: Optional - a start time or window when someone from your team can be at the stall.
       type: time
       options: []
       required: false
     - id: 7
       name: priority
-      label: Priority
-      hint: null
+      label: Urgency
+      hint: How quickly is this needed? Choose honestly - emergency requests may carry extra labor charges.
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Emergency - show is impacted
+      - High - needed before doors open
+      - Medium - during show hours
+      - Low - anytime during the event
+      required: true
     - id: 8
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Anything else the crew should know - access restrictions, on-site contacts, or vendor account numbers.
+      type: text
       options: []
       required: false

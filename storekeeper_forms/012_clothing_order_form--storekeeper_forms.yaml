@@ -5,89 +5,89 @@ inputSchema:
     pages:
     - id: 1
       name: section_customer
-      label: -- Customer Information --
-      hint: null
+      label: Customer Information
+      hint: Enter the buyer's contact details.
       type: note
       options: []
       required: false
     - id: 2
       name: customer_name
       label: Full Name
-      hint: null
+      hint: The buyer's full name.
       type: text
       options: []
       required: true
     - id: 3
       name: email_address
       label: Email Address
-      hint: null
+      hint: Where order confirmation and tracking will be sent.
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: A number to reach you if delivery details need confirmation.
       type: text
       options: []
       required: true
     - id: 5
       name: section_shipping
-      label: -- Shipping Address --
-      hint: null
+      label: Shipping Address
+      hint: Where the order should be delivered.
       type: note
       options: []
       required: false
     - id: 6
       name: street_address
       label: Street Address
-      hint: null
+      hint: Number and street name.
       type: text
       options: []
       required: true
     - id: 7
       name: city
       label: City
-      hint: null
+      hint: City or town.
       type: text
       options: []
       required: true
     - id: 8
       name: state
-      label: State - Province
-      hint: null
+      label: State or Province
+      hint: State, province, or region.
       type: text
       options: []
       required: true
     - id: 9
       name: postal_code
       label: Postal Code
-      hint: null
+      hint: ZIP or postal code for the shipping address.
       type: text
       options: []
       required: true
     - id: 10
       name: country
       label: Country
-      hint: null
+      hint: Country of the shipping address.
       type: text
       options: []
       required: true
     - id: 11
       name: section_items
-      label: -- Order Items --
-      hint: null
+      label: Order Items
+      hint: Describe the clothing you're ordering.
       type: note
       options: []
       required: false
     - id: 12
       name: item_category
       label: Item Category
-      hint: null
+      hint: Select the category of clothing.
       type: select_one
       options:
-      - T-shirts
-      - Dress shirts
+      - T-Shirts
+      - Dress Shirts
       - Pants
       - Dresses
       - Jackets
@@ -96,15 +96,15 @@ inputSchema:
       required: true
     - id: 13
       name: item_name
-      label: Item Name - Description
-      hint: Specific product name or code
+      label: Item Name or Description
+      hint: Specific product name or code.
       type: text
       options: []
       required: true
     - id: 14
       name: size
       label: Size
-      hint: null
+      hint: Select the size you need.
       type: select_one
       options:
       - XS
@@ -117,71 +117,62 @@ inputSchema:
     - id: 15
       name: color
       label: Color
-      hint: null
+      hint: Preferred color of the item.
       type: text
       options: []
       required: true
     - id: 16
       name: quantity
       label: Quantity
-      hint: Number of items
+      hint: Number of items, as a whole number.
       type: number
       options: []
       required: true
     - id: 17
       name: unit_price
-      label: Unit Price - USD
-      hint: null
+      label: Unit Price in USD
+      hint: Price per item, if you know it; leave blank and the store will confirm.
       type: number
       options: []
-      required: true
-    - id: 18
-      name: add_another_item
-      label: Add another item?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false
-    - id: 19
+    - id: 18
       name: section_options
-      label: -- Order Options --
-      hint: null
+      label: Order Options
+      hint: Choose delivery and any extras.
       type: note
       options: []
       required: false
-    - id: 20
+    - id: 19
       name: delivery_method
       label: Delivery Method
-      hint: null
+      hint: Select how you'd like the order delivered.
       type: select_one
       options:
-      - Standard shipping
-      - Express shipping
+      - Standard Shipping
+      - Express Shipping
       - Overnight
-      - Local pickup
+      - Local Pickup
       required: true
-    - id: 21
+    - id: 20
       name: delivery_date
       label: Preferred Delivery Date
-      hint: null
+      hint: When you'd like the order to arrive, if you have a preference.
       type: date
       options: []
       required: false
-    - id: 22
+    - id: 21
       name: gift_wrap
-      label: Gift wrapping required?
-      hint: null
+      label: Gift Wrapping Required?
+      hint: Let us know if the order is a gift.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 23
+    - id: 22
       name: special_instructions
-      label: Special instructions or notes
-      hint: Any special requirements
+      label: Special Instructions or Notes
+      hint: Any special requirements for the order.
       type: text
       options: []
       required: false

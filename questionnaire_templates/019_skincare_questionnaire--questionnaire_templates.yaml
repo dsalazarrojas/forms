@@ -4,199 +4,157 @@ inputSchema:
     title: Skincare Questionnaire
     pages:
     - id: 1
-      name: skin_care_products_used
-      label: skin_care_products_used
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: questionnaire_intro
+      label: About This Questionnaire
+      hint: Help us recommend products and advice that suit your skin — answer about your current habits
+      type: note
+      options: []
       required: false
     - id: 2
-      name: skin_type
-      label: skin_type
-      hint: null
+      name: age_range
+      label: Age Range
+      hint: Select your age range to help tailor recommendations
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 and over
+      - Prefer not to say
       required: false
     - id: 3
-      name: skin_condition
-      label: skin_condition
-      hint: null
+      name: skin_type
+      label: How would you describe your skin type?
+      hint: Choose the option that best matches your skin most days
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Normal
+      - Dry
+      - Oily
+      - Combination
+      - Sensitive
+      - Not sure
+      required: true
     - id: 4
-      name: skincare_products_interest
-      label: skincare_products_interest
-      hint: null
+      name: skin_concerns
+      label: What are your main skin concerns?
+      hint: Select all that apply
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Acne or breakouts
+      - Dryness or flaking
+      - Oiliness or shine
+      - Sensitivity or redness
+      - Uneven tone or dark spots
+      - Fine lines or wrinkles
+      - Sun damage
+      - None of the above
       required: false
     - id: 5
-      name: skincare_frequency
-      label: skincare_frequency
-      hint: null
+      name: current_routine_frequency
+      label: How often do you follow a skincare routine?
+      hint: Select how regularly you cleanse, moisturize, or treat your skin
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Daily — morning and evening
+      - Daily — once a day
+      - A few times a week
+      - Rarely
+      - Never
+      required: true
     - id: 6
-      name: skin_barriers
-      label: skin_barriers
-      hint: null
-      type: select_one
+      name: products_used
+      label: Which types of products do you currently use?
+      hint: Select all products you use at least weekly
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Cleanser
+      - Toner
+      - Moisturizer
+      - Sunscreen
+      - Serum or treatment
+      - Exfoliant
+      - Face mask
+      - None
       required: false
     - id: 7
-      name: skin_barriers_other
-      label: skin_barriers_other
-      hint: null
+      name: allergies_sensitivities
+      label: Do you have any known allergies or sensitivities?
+      hint: List any ingredients, fragrances, or products that irritate your skin, or write None
       type: text
       options: []
       required: false
     - id: 8
-      name: skincare_favourite_product
-      label: skincare_favourite_product
-      hint: null
+      name: current_favourite
+      label: What is your current favourite product, if any?
+      hint: Enter the product name or write None
       type: text
       options: []
       required: false
     - id: 9
-      name: skincare_frequency_other
-      label: skincare_frequency_other
-      hint: null
-      type: text
-      options: []
+      name: budget_range
+      label: What is your typical budget for skincare per month?
+      hint: Select the range that fits your spending
+      type: select_one
+      options:
+      - Under $25
+      - $25 - $50
+      - $51 - $100
+      - Over $100
+      - Prefer not to say
       required: false
     - id: 10
-      name: skincare_product_purchased
-      label: skincare_product_purchased
-      hint: null
-      type: text
-      options: []
+      name: goals
+      label: What would you like to achieve with your skincare?
+      hint: Select all goals that matter to you
+      type: select_multiple
+      options:
+      - Clearer skin
+      - More hydration
+      - Even tone
+      - Anti-aging support
+      - Sun protection
+      - Simpler routine
+      - Other
       required: false
     - id: 11
-      name: skincare_product_purchased_other
-      label: skincare_product_purchased_other
-      hint: null
-      type: text
-      options: []
+      name: how_discovered
+      label: How did you hear about us or discover skincare products?
+      hint: Select the main way you find new products
+      type: select_one
+      options:
+      - Friend or family recommendation
+      - Social media or influencer
+      - In-store browsing
+      - Online search or review site
+      - Dermatologist or esthetician
+      - Advertisement
+      - Other
       required: false
     - id: 12
-      name: skincare_products_discovery
-      label: skincare_products_discovery
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: how_discovered_other
+      label: If Other, please specify
+      hint: Briefly describe how you discovered products
+      type: text
+      options: []
       required: false
     - id: 13
-      name: skincare_products_discovery_other
-      label: skincare_products_discovery_other
-      hint: null
-      type: text
-      options: []
+      name: recommend_products
+      label: Do you often recommend skincare products to others?
+      hint: Select one
+      type: select_one
+      options:
+      - Yes, frequently
+      - Sometimes
+      - Rarely
+      - Never
       required: false
     - id: 14
-      name: skincare_products_discovery_method
-      label: skincare_products_discovery_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: skincare_products_discovery_method_other
-      label: skincare_products_discovery_method_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: skincare_products_discovery_method_source
-      label: skincare_products_discovery_method_source
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: skincare_products_discovery_method_source_other
-      label: skincare_products_discovery_method_source_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: skincare_products_discovery_method_source_other_source
-      label: skincare_products_discovery_method_source_other_source
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: skincare_products_discovery_method_source_other_source
-      label: skincare_products_discovery_method_source_other_source
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: skincare_product_recommendation
-      label: skincare_product_recommendation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: skincare_product_recommendation_other
-      label: skincare_product_recommendation_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: skincare_products_recommendation_source
-      label: skincare_products_recommendation_source
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: skincare_product_recommendation_source_other
-      label: skincare_product_recommendation_source_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: skincare_product_recommendation_source_other_source
-      label: skincare_product_recommendation_source_other_source
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: skincare_product_recommendation_source_other_source
-      label: skincare_product_recommendation_source_other_source
-      hint: null
+      name: additional_notes
+      label: Anything else you would like us to know?
+      hint: Share any extra details about your skin or preferences
       type: text
       options: []
       required: false

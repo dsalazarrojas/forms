@@ -1,28 +1,30 @@
-# vendor_information_collection_form - Help Guide
+# Vendor Information Collection Form — Help Guide
+
 ## Purpose
-This form is used to collect vendor information for administrative purposes. It helps in maintaining accurate and up-to-date vendor records.
+
+This form collects core contact and business details from new and existing vendors so an administrative or procurement team can maintain an accurate vendor directory. It is used by vendors or their representatives self-registering and by staff onboarding or updating vendor records, capturing who the vendor is, how to reach them, and what they provide.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-1. Select the relevant contact information for the vendor from the form pages.
-2. Fill out the fields with the required information, ensuring that each field is completed accurately.
-3. Review and confirm the information before submission.
+
+1. Enter the legal vendor or company name and the primary contact person.
+2. Provide the contact email and phone number where orders and communications should be sent.
+3. Add the mailing or service address and postal code if the vendor has a physical location relevant to deliveries or site work.
+4. Briefly describe the business and list the primary services or products offered.
+5. Indicate the type of tax or vendor identifier on file, if applicable, and enter the submission date.
 
 ## Field-by-Field Explanation
-- **Contact Information**: Enter the contact details of the vendor, including their name and email.
-  - **Contact Name**: Enter the name of the contact person.
-  - **Company Name**: Enter the name of the company.
-  - **Street Address**: Enter the street address of the company.
-  - **Postal Code**: Enter the postal code or zip code of the company.
-- **Services Offered**: Indicate the services offered by the vendor.
-  - **Yes/No**: Select all the services offered by the vendor.
-- **Email**: Enter the email address of the contact person or a designated email for the company.
-- **Phone Number**: Enter the phone number of the contact person or the company.
-- **Business Description**: Describe the nature of the vendor's business.
-- **Business Description**: Enter a brief description of the company's activities.
-- **Date**: Select the date of the most recent communication or interaction with the vendor.
 
-## Tips
-- Ensure that all fields are filled in accurately and truthfully.
-- Review and confirm information before submission to avoid errors.
-- If you have any questions or concerns, please contact the relevant authorities for assistance.
+- **Company or Vendor Name** (Text, Required): Legal name used on contracts, invoices, and payments.
+- **Primary Contact Name** (Text, Required): The person responsible for responding to procurement questions.
+- **Contact Email** (Email, Required): Where purchase orders, payment notifications, and follow-ups will be sent.
+- **Phone Number** (Text, Optional): Best number for urgent operational questions.
+- **Street Address** (Text, Optional): Physical or mailing address for deliveries, inspections, or site visits.
+- **Postal Code** (Text, Optional): ZIP or postal code matching the address above.
+- **Business Description** (Text, Optional): Short summary of the vendor's industry and capabilities.
+- **Primary Services or Products** (Text, Optional): Comma-separated list of what the vendor sells or delivers.
+- **Tax or Vendor ID Type** (Select One, Optional): The category of identifier the vendor has on record; actual ID numbers should be provided through your secure vendor system, not in this form.
+- **Submission Date** (Date, Optional): When you are submitting or last updating this information.
+
+## Before Publishing
+
+Confirm which fields your procurement policy actually requires and whether any vendor data is stored in an approved system of record with appropriate access controls. This form does not collect the full tax ID number, banking details, insurance certificates, or compliance attestations — collect those through a secure, access-controlled process with retention and verification steps. Note how long vendor records are retained, who can access them, and that providing information here does not guarantee approved-vendor status. Update the options and required flags to match your organization's vendor tiers and approval workflow.

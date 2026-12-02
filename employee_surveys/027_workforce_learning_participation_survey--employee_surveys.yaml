@@ -1,90 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: workforce_learning_participation_survey
+    title: Employee Learning Program Participation Survey
     pages:
     - id: 1
       name: workforcename_1
-      label: what_is_the_learning_program
-      hint: null
+      label: Which learning program are you giving feedback on?
+      hint: The course, workshop, or training name as listed in the catalog
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: workforcename_2
-      label: which_program_was_completed
-      hint: null
+      label: How did you take part in it?
+      hint: Pick the format you actually used most of the time
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - In person
+      - Live online
+      - Self-paced online
+      required: true
     - id: 3
       name: workforcename_3
-      label: how_useful_is_the_program
-      hint: null
+      label: Usefulness rating (1-5)
+      hint: 1 means not useful for your job, 3 means somewhat useful, 5 means immediately applicable
       type: number
       options: []
       required: false
     - id: 4
       name: workforcename_4
-      label: suggestions_for_improvement
-      hint: null
+      label: Suggestions for improvement
+      hint: Concrete changes to content, pace, scheduling, or materials
       type: text
       options: []
       required: false
     - id: 5
       name: workforcename_5
-      label: email_feedback
-      hint: null
+      label: Work email
+      hint: Only used if the training team needs to clarify your feedback
       type: email
       options: []
       required: false
     - id: 6
       name: workforcename_6
-      label: phone_number_feedback
-      hint: null
+      label: Phone number
+      hint: Optional alternative contact for follow-up
       type: text
       options: []
       required: false
     - id: 7
       name: workforcename_7
-      label: date_feedback
-      hint: null
+      label: Date completed or last attended
+      hint: When you finished the program, or your most recent session if still in progress
       type: date
       options: []
       required: false
     - id: 8
-      name: workforcename_8
-      label: time_feedback
-      hint: null
-      type: time
-      options: []
+      name: workforcename_9
+      label: What worked well?
+      hint: Select every element that helped you learn
+      type: select_multiple
+      options:
+      - Hands-on practice
+      - Relevant to my role
+      - Good pacing
+      - Knowledgeable trainer
+      - Materials I can revisit later
+      - Team discussions
       required: false
     - id: 9
-      name: workforcename_9
-      label: select_multiple_option_1
-      hint: null
+      name: workforcename_10
+      label: What got in the way of participating?
+      hint: Select every barrier you personally ran into; leave empty if none
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Workload conflicts
+      - Scheduling conflicts
+      - Poor tools or connectivity
+      - Content too basic
+      - Content too advanced
+      - Unclear relevance to my job
       required: false
     - id: 10
-      name: workforcename_10
-      label: select_multiple_option_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
       name: workforcename_11
-      label: select_multiple_option_3
-      hint: null
+      label: Formats you would like more of
+      hint: Select every format you would realistically sign up for
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - In-person workshops
+      - Live virtual sessions
+      - Self-paced e-learning
+      - Mentoring or shadowing
+      - Discussion groups
+      - Conferences
       required: false

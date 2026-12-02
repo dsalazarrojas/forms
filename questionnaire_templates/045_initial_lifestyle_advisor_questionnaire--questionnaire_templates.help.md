@@ -1,87 +1,37 @@
-# initial_lifestyle_advisor_questionnaire - Help Guide
+# Initial Lifestyle Advisor Questionnaire - Help Guide
+
 ## Purpose
-This form is designed to gather information about an individual's initial lifestyle details, which will be used to create a comprehensive profile for [insert purpose or context]. The form will help us understand your background, work history, education, and emergency contact information.
+This questionnaire gathers background information before a client's first lifestyle advising session. It covers work, education, household, income, and the areas the client wants to focus on, so the advisor can prepare a session tailored to the client's situation. Clients fill it in themselves, and anything they choose not to answer can be discussed in person.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Answer each question carefully and honestly.
-2. Select the relevant options for each field.
-3. Provide detailed information when required.
+1. Enter your name and email address.
+2. Answer the background questions about your age, living situation, work, and education.
+3. The income question is optional, and Prefer not to say is always an acceptable answer.
+4. Select the areas you would like to focus on and, if you wish, describe your goals and current challenges.
+5. Add emergency contact details only if you want them recorded.
+6. Read the confidentiality statement, answer honestly, and submit.
 
 ## Field-by-Field Explanation
+* **Full Name**: Your full name so your advisor can address you correctly.
+* **Email Address**: Where the advisor can send session details and follow-ups.
+* **Phone Number**: Optional - if you would like to be reachable by phone.
+* **Age Group**: The range that applies to you.
+* **Marital Status**: The option that best describes your situation.
+* **Who Lives in Your Home? - Select All That Apply**: Everyone you share your home with (optional).
+* **Employment Status**: The option that best describes your work situation.
+* **Occupation**: Optional - your job title or the kind of work you do.
+* **Employment Industry**: Optional - the industry you work in, such as healthcare or education.
+* **Work Location**: Where you usually work (optional).
+* **Highest Education Level**: The highest level of education you have completed.
+* **Approximate Annual Income Range**: Optional - helps the advisor tailor practical guidance. Prefer not to say is always acceptable.
+* **Areas You Would Like to Focus On - Select All That Apply**: What you want to work on, such as career, finances, or health.
+* **What Are You Hoping to Achieve?**: Optional - your main goals for the next few months.
+* **Current Challenges**: Optional - anything making it hard to reach your goals right now.
+* **Emergency Contact Name**: Optional - someone to contact in an emergency.
+* **Emergency Contact Phone**: Optional - phone number of the emergency contact.
+* **Relationship to Emergency Contact**: Optional - how the emergency contact is related to you.
+* **Confidentiality Consent**: Confirmation that your information will be kept confidential and used only for your sessions.
+* **Additional Comments**: Optional - anything else you would like your advisor to know.
 
-### First Page
-* **First Page** (`1`, `text`, required: false): This is the first page of the form where you will begin to provide your information. Please start by answering any questions or providing details as requested.
-
-### Contact Information
-* **Contact Information** (`2`, `select_one`, required: false): This field is asking about your contact status. Please select one of the options, either "Yes" or "No", to indicate your current contact status.
-
-### Work History
-* **Work History** (`3`, `select_multiple`, required: false): This field is asking about your work experience. Please select all the options that apply to you, such as "Yes" or "No".
-
-### Family Status
-* **Family Status** (`4`, `select_one`, required: false): This field is asking about your family status. Please select one of the options, either "Active" or "Inactive".
-
-### Employment Status
-* **Employment Status** (`5`, `select_one`, required: false): This field is asking about your employment status. Please select one of the options, either "Active" or "Inactive".
-
-### Education Level
-* **Education Level** (`6`, `select_one`, required: false): This field is asking about your education level. Please select one of the options, either "High" or "Low".
-
-### Income Range
-* **Income Range** (`7`, `select_multiple`, required: false): This field is asking about your income range. Please select all the options that apply to you, such as "Yes" or "No".
-
-### Family Income Range
-* **Family Income Range** (`8`, `select_multiple`, required: false): This field is asking about your family income range. Please select all the options that apply to you, such as "Yes" or "No".
-
-### Occupation
-* **Occupation** (`9`, `text`, required: false): This field is asking about your occupation. Please provide a detailed description of your job or profession.
-
-### Education Details
-* **Education Details** (`10`, `text`, required: false): This field is asking for more information about your education. Please provide any additional details about your educational background.
-
-### Work Experience
-* **Work Experience** (`11`, `text`, required: false): This field is asking about your work experience. Please provide any information about your previous work experiences.
-
-### Family Details
-* **Family Details** (`12`, `text`, required: false): This field is asking about your family details. Please provide any information about your family members, such as their names, ages, and relationships.
-
-### Emergency Contact
-* **Emergency Contact** (`13`, `text`, required: false): This field is asking for emergency contact information. Please provide the name and contact details of a person who can be contacted in case of an emergency.
-
-### Next of Kin
-* **Next of Kin** (`14`, `select_one`, required: false): This field is asking about your next of kin. Please select "Yes" or "No" to indicate if you have a next of kin.
-
-### Emergency Contact Details
-* **Emergency Contact Details** (`15`, `text`, required: false): This field is asking for more information about your emergency contact. Please provide their name, address, and phone number.
-
-### Emergency Contact Relationship
-* **Emergency Contact Relationship** (`16`, `select_one`, required: false): This field is asking about your relationship with your emergency contact. Please select "Yes" or "No" to indicate the relationship.
-
-### Employment Status
-* **Employment Status** (`17`, `select_one`, required: false): This field is asking about your employment status again, please select "Active" or "Inactive".
-
-### Marital Status
-* **Marital Status** (`18`, `select_one`, required: false): This field is asking about your marital status. Please select one of the options, either "Active" or "Inactive".
-
-### Employment Type
-* **Employment Type** (`19`, `select_one`, required: false): This field is asking about your employment type. Please select "Yes" or "No" to indicate if you are currently employed.
-
-### Employment Industry
-* **Employment Industry** (`20`, `select_one`, required: false): This field is asking about your employment industry. Please select "Yes" or "No" to indicate if you are currently employed in the industry.
-
-### Work Location
-* **Work Location** (`21`, `select_one`, required: false): This field is asking about your work location. Please select "Yes" or "No" to indicate if you work from home or in an office.
-
-### Occupation Other
-* **Occupation Other** (`22`, `text`, required: false): This field is asking for any other occupation information. Please provide any additional details about your job or profession.
-
-### Education English
-* **Education English** (`23`, `select_one`, required: false): This field is asking about your education level in English. Please select "Yes" or "No" to indicate if you are fluent in English.
-
-### Emergency Contact Phone
-* **Emergency Contact Phone** (`24`, `text`, required: false): This field is asking for the phone number of your emergency contact. Please provide their phone number.
-
-### Emergency Contact Address
-* **Emergency Contact Address** (`25`, `text`, required: false): This field is asking for the address of your emergency contact. Please provide their address.
+## Before publishing
+Before you publish this form, explain clearly what a lifestyle advisor does and does not offer, so clients do not expect regulated financial, medical, or legal advice. Review the questions to collect only what your sessions actually need, and make optional anything sensitive such as income. Because the questionnaire collects personal and financial information, store it securely, follow your local data-protection rules, and tell clients how long their records will be kept and who can see them.

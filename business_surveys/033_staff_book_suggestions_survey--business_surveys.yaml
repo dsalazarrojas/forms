@@ -1,58 +1,88 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Staff Book Suggestions Survey
     pages:
     - id: 1
-      name: page_1
-      label: Page 1
-      hint: null
+      name: your_name
+      label: Your Name
+      hint: Your name, so we can follow up if we have questions about your suggestion.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: page_2
-      label: book-title
-      hint: null
+      name: your_department
+      label: Department or Team
+      hint: The department or team you work in, so we can see which areas the suggestions come from.
       type: text
       options: []
       required: false
     - id: 3
-      name: page_2
-      label: book-author
-      hint: null
+      name: book_title
+      label: Book Title
+      hint: The full title of the book you are suggesting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: page_2
-      label: book-publisher
-      hint: null
+      name: book_author
+      label: Book Author
+      hint: The author of the book, so we can order the right edition.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: page_2
-      label: year-of-publication
-      hint: null
+      name: book_publisher
+      label: Book Publisher
+      hint: The publisher, if you know it. Helps us track down the correct version.
       type: text
       options: []
       required: false
     - id: 6
-      name: page_2
-      label: book-description
-      hint: null
+      name: year_of_publication
+      label: Year of Publication
+      hint: The year the book was published, if you know it (for example, 2023).
       type: text
       options: []
       required: false
+    - id: 7
+      name: book_category
+      label: Book Category
+      hint: Choose the category that best fits this book.
+      type: select_one
+      options:
+      - Professional Development
+      - Management and Leadership
+      - Software and Engineering
+      - Design and User Experience
+      - Sales and Marketing
+      - Finance and Operations
+      - General Interest Fiction
+      - General Interest Non-Fiction
+      - Other
+      required: false
+    - id: 8
+      name: book_link
+      label: Book Link
+      hint: A link to where the book can be bought or borrowed, if you have one.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: book_description
+      label: Book Description
+      hint: A short description of the book and why you think staff would find it useful or interesting.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: how_it_helps
+      label: How This Book Helps
+      hint: Select how this book would benefit the team or company.
+      type: select_one
+      options:
+      - Directly useful for my work
+      - Useful for the team or company
+      - Useful for professional growth
+      - General interest only
+      required: true

@@ -4,34 +4,36 @@ inputSchema:
     title: House Buyers Information Checklist
     pages:
     - id: 1
-      name: address_info
+      name: street_address
       label: Street address
-      hint: null
+      hint: Full street address of the property, including any unit number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: location_type
-      label: location_type
-      hint: null
+      label: Location type
+      hint: Choose which best describes where the property sits.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - City center
+      - Suburban
+      - Small town
+      - Rural
+      required: true
     - id: 3
-      name: home_status
-      label: is_rental
-      hint: null
+      name: is_rental
+      label: Is this a rental property?
+      hint: Select yes if the property is currently let to a tenant.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 4
-      name: home_status
-      label: is_furnished
-      hint: null
+      name: is_furnished
+      label: Is the property furnished?
+      hint: Select yes if major furniture comes with the home.
       type: select_one
       options:
       - 'Yes'
@@ -40,44 +42,42 @@ inputSchema:
     - id: 5
       name: lot_size
       label: Lot size (acres)
-      hint: null
-      type: text
+      hint: Size of the land the home sits on, in acres.
+      type: number
       options: []
       required: false
     - id: 6
-      name: home_size
-      label: Home size (sqft)
-      hint: null
-      type: text
+      name: home_size_sqft
+      label: Home size (sq ft)
+      hint: Interior living area of the home, in square feet.
+      type: number
       options: []
       required: false
     - id: 7
       name: number_of_bedrooms
       label: Number of bedrooms
-      hint: null
-      type: text
+      hint: How many bedrooms does the property have?
+      type: number
       options: []
       required: false
     - id: 8
-      name: year_built
-      label: Year built
-      hint: null
-      type: text
+      name: number_of_bathrooms
+      label: Number of bathrooms
+      hint: How many bathrooms does the property have?
+      type: number
       options: []
       required: false
     - id: 9
       name: year_built
-      label: Year renovated
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: Year built
+      hint: The year the home was constructed.
+      type: number
+      options: []
       required: false
     - id: 10
-      name: property_type
-      label: property_type
-      hint: null
+      name: was_renovated
+      label: Has the property been renovated?
+      hint: Select yes if the home has had recent renovations.
       type: select_one
       options:
       - 'Yes'
@@ -85,17 +85,20 @@ inputSchema:
       required: false
     - id: 11
       name: property_type
-      label: property_type
-      hint: null
+      label: Property type
+      hint: Choose the type of home this property is.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Single-family home
+      - Townhouse
+      - Condo
+      - Manufactured home
+      - Lot only
       required: false
     - id: 12
-      name: lot_size
-      label: Lot size (sqft)
-      hint: null
-      type: text
+      name: asking_price
+      label: Asking price
+      hint: The listed sale price of the property, in whole dollars.
+      type: number
       options: []
       required: false

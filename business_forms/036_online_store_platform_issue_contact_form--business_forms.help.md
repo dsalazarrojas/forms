@@ -1,83 +1,29 @@
-# online_store_platform_issue_contact_form - Help Guide
+# Online Store Platform Issue Report Form - Help Guide
+
 ## Purpose
-This form is used to report issues with the online store platform. If you are experiencing any problems with the platform, please fill out this form so that our support team can assist you.
+
+This form lets customers and staff report problems with an online store — from checkout errors and product display issues to login failures and performance problems. It collects a clear description of the issue, its severity, and the device and browser context so your support and engineering teams can reproduce, prioritise, and resolve the problem.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Enter a detailed description of your issue in the "Issue Description" field. This will help us understand the root cause of the problem.
-2. Select the category of your issue from the list provided in the "Issue Category" field. This will help us prioritize and route your issue to the correct team.
-3. If necessary, provide more details about your issue in the "Issue Details" field.
-4. Enter your contact information, such as your email or phone number, in the "Contact Information" field. This will allow us to get back to you for further information or to resolve the issue.
-5. If you have a screenshot, attachment, or video related to your issue, you can upload it in the "Issue Screenshot", "Issue Attachment", "Issue Video", or "Issue Audio" fields. Please make sure to provide a clear and relevant file.
-6. Specify the device, browser, operating system, and platform you are using when experiencing the issue. This will help us to replicate the issue and resolve it efficiently.
+1. Enter your **Name**, **Email Address**, and the **Store URL** where the issue occurred.
+2. Choose the **Issue Category** and describe the problem in **Issue Description**, including what you expected to happen.
+3. Select the **Severity**, then add the **Device**, **Browser**, **Operating System**, **Platform**, and **Display Language**.
+4. Add **Steps to Reproduce**, a **Screenshot or File Reference** if you have one, and your **Preferred Contact Method** before submitting.
 
 ## Field-by-Field Explanation
-### Issue Description
-* **Issue Description (text)**: Enter a detailed description of your issue. Please be as specific as possible so that our support team can better understand the problem.
 
-### Issue Category
-* **Issue Category (select multiple)**: Select all the categories that apply to your issue. This will help us to prioritize and route your issue to the correct team.
-	+ **Product Issues**: Issues related to products or product listings.
-	+ **Account Issues**: Issues related to your account or login.
-	+ **Payment Issues**: Issues related to payments or transactions.
+* **Your Name**: Full name of the person reporting the issue.
+* **Email Address**: Best email for follow-up.
+* **Store URL**: Web address of the store where the issue occurred.
+* **Issue Category**: Area that best fits the issue — product, account, payment, order, performance, or other.
+* **Issue Description**: What happened, what you expected, and any error messages.
+* **Severity**: Impact on your use of the store, from low to critical.
+* **Device / Browser / Operating System / Platform / Display Language**: Technical context to help reproduce the issue.
+* **Steps to Reproduce**: Numbered steps someone else can follow to see the same issue.
+* **Screenshot or File Reference**: Note how you shared any supporting file (ticket link or attachment name).
+* **Preferred Contact Method**: How support should follow up.
 
-### Issue Details
-* **Issue Details (text)**: Provide more details about your issue if necessary.
+## Before Publishing
 
-### Contact Information
-* **Contact Information (text)**: Enter your contact email or phone number so that we can get back to you for further information or to resolve the issue.
-
-### Issue Screenshot
-* **Issue Screenshot (text)**: Upload a screenshot related to your issue. This will help us to visualize the problem.
-
-### Issue Attachment
-* **Issue Attachment (text)**: Upload an attachment related to your issue. Please ensure it's relevant to the problem.
-
-### Issue Video
-* **Issue Video (text)**: Upload a video related to your issue. This will help us to understand the problem better.
-
-### Issue Audio
-* **Issue Audio (text)**: Upload an audio file related to your issue. Please ensure it's relevant to the problem.
-
-### Issue Location
-* **Issue Location (text)**: Enter the location where you experienced the issue.
-
-### Issue Device
-* **Issue Device (select one)**: Select the device you are using when experiencing the issue.
-	+ **Mobile**: Issues experienced on mobile devices.
-	+ **Desktop**: Issues experienced on desktop devices.
-	+ **Tablet**: Issues experienced on tablet devices.
-
-### Issue Browser
-* **Issue Browser (select one)**: Select the browser you are using when experiencing the issue.
-	+ **Chrome**: Issues experienced on Chrome browser.
-	+ **Firefox**: Issues experienced on Firefox browser.
-	+ **Safari**: Issues experienced on Safari browser.
-
-### Issue OS
-* **Issue OS (select one)**: Select the operating system you are using when experiencing the issue.
-	+ **Windows**: Issues experienced on Windows operating system.
-	+ **macOS**: Issues experienced on macOS operating system.
-	+ **Linux**: Issues experienced on Linux operating system.
-
-### Issue Version
-* **Issue Version (select one)**: Select the version of the platform you are using when experiencing the issue.
-	+ **v8.0**: Issues experienced on version 8.0 of the platform.
-	+ **v9.1**: Issues experienced on version 9.1 of the platform.
-	+ **v10.0**: Issues experienced on version 10.0 of the platform.
-
-### Issue Platform
-* **Issue Platform (select one)**: Select the platform you are using when experiencing the issue.
-	+ **Android**: Issues experienced on Android platform.
-	+ **iOS**: Issues experienced on iOS platform.
-	+ **Web**: Issues experienced on web platform.
-
-### Issue Language
-* **Issue Language (select one)**: Select the language you are using when experiencing the issue.
-	+ **English**: Issues experienced on English language.
-	+ **Spanish**: Issues experienced on Spanish language.
-	+ **French**: Issues experienced on French language.
-
-### Email
-* **Email (email)**: Enter your contact email so that we can get back to you for further information or to resolve the issue.
+Set a visible expectation for response and resolution times near the form, and route submissions to the team that can actually triage store issues — do not leave reports unchecked. Remind users not to include sensitive data such as passwords, payment card numbers, or government IDs in the description or attachments. If you accept file uploads, handle them through your ticketing or file-sharing system rather than storing large binaries in form submissions, and restrict access to reports to support and engineering staff. Keep the category and severity options aligned with your actual triage process so reports are actionable.

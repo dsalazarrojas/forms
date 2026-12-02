@@ -1,185 +1,123 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: refund_eligibility_check_form
+    title: Refund Eligibility Check Form
     pages:
     - id: 1
-      name: customer_service_form
-      label: customer_service_form
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: The name the order was placed under.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: email
+      label: Email Address
+      hint: We send your eligibility result and any follow-up questions here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: order_id
+      label: Order Number
+      hint: From your confirmation email or receipt, e.g. ORD-10234.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: purchase_date
+      label: Purchase Date
+      hint: The date the order was placed.
+      type: date
+      options: []
+      required: true
+    - id: 5
       name: refund_type
-      label: refund_type
-      hint: null
+      label: Refund Type Requested
+      hint: Choose the outcome you would prefer if the request is approved.
       type: select_one
       options:
       - Full Refund
       - Partial Refund
-      - No Refund
-      required: false
-    - id: 3
-      name: reason_for_refund
-      label: reason_for_refund
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: order_id
-      label: order_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: reason_description
-      label: reason_description
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Store Credit
+      - Exchange or Replacement
+      required: true
     - id: 6
-      name: refund_amount
-      label: refund_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: customer_service_team
-      label: customer_service_team
-      hint: null
-      type: select_multiple
+      name: refund_reason
+      label: Reason for Refund
+      hint: Pick the option that best describes why you are requesting a refund.
+      type: select_one
       options:
-      - Team A
-      - Team B
-      required: false
+      - Item Arrived Damaged or Defective
+      - Wrong Item Received
+      - Item Not as Described
+      - Order Never Arrived
+      - Changed Mind
+      - Duplicate Order
+      - Other
+      required: true
+    - id: 7
+      name: reason_description
+      label: Details of the Issue
+      hint: Briefly explain what went wrong, including anything our team should know.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: date_of_refund
-      label: date_of_refund
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: item_condition
+      label: Item Condition
+      hint: The current state of the item you are returning or reporting.
+      type: select_one
+      options:
+      - Unopened and Unused
+      - Opened but Complete
+      - Used or Installed
+      - Damaged in Transit
+      - Item Not Received
+      required: true
     - id: 9
-      name: time_of_refund
-      label: time_of_refund
-      hint: null
-      type: time
-      options: []
+      name: original_packaging
+      label: Original Packaging
+      hint: Eligibility sometimes depends on packaging and tags being retained.
+      type: select_one
+      options:
+      - All Packaging and Tags Retained
+      - Partial Packaging Retained
+      - No Packaging
+      - Not Applicable
       required: false
     - id: 10
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: refund_amount
+      label: Amount Requested
+      hint: For partial refunds only - the amount you believe is due, excluding shipping.
+      type: number
       options: []
       required: false
     - id: 11
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: prior_contact
+      label: Prior Contact With Support
+      hint: Helps us connect this request to any earlier case.
+      type: select_one
+      options:
+      - This Is My First Contact
+      - Contacted Support Once
+      - Contacted Support Multiple Times
       required: false
     - id: 12
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: customer_name
-      label: customer_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: customer_contact_number
-      label: customer_contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: customer_phone_number
-      label: customer_phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_address
-      label: customer_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_postal_code
-      label: customer_postal_code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: customer_country
-      label: customer_country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: customer_city
-      label: customer_city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: customer_state
-      label: customer_state
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: customer_zip
-      label: customer_zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_country_code
-      label: customer_country_code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: customer_time_zone
-      label: customer_time_zone
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: submitted_by
-      label: submitted_by
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else that supports your request, e.g. photos available on request.
       type: text
       options: []
       required: false

@@ -1,38 +1,40 @@
-# duty_manager_daily_checklist - Help Guide
+# Duty Manager Daily Operations Checklist - Help Guide
+
 ## Purpose
-The "duty_manager_daily_checklist" form is a tool designed to help duty managers track and manage their daily tasks effectively. It collects information on tasks' status, priority, and other relevant details for supervisory or administrative purposes.
+
+This checklist records what the duty manager checked, found, and handed over during a single shift. It is used by hotel, club, and facility duty managers whose day mixes walkthroughs, safety verifications, guest contact, and shift handovers. It captures the shift identity, which areas were walked, which routine safety checks were done, any incidents or faults with their escalation status, staffing notes, and whether the handover to the next shift happened. Filled in daily, it gives management a continuous, comparable record of operational condition across shifts.
 
 ## How To Complete This Form
-To complete the "duty_manager_daily_checklist" form, follow these steps:
 
-1.  On the "Daily Tasks" page, enter the tasks you need to accomplish today.
-2.  On the "Task Priority" page, select the priority level of each task:
-    *   High: Important tasks that need immediate attention.
-    *   Medium: Tasks that require moderate attention.
-    *   Low: Less urgent tasks.
-    *   Not Prioritized: Tasks without a specific priority.
-3.  On the "Task Status" page, select the current status of each task:
-    *   Assigned: Tasks that have been assigned to someone.
-    *   Due Today: Tasks with a deadline that falls within today's date.
-    *   Overdue: Tasks that have missed their deadline.
-    *   Not Started: Tasks that are still in the planning stage.
-4.  On the "Notes" page, add any notes or comments about each task.
-5.  You can enter your email address and phone number on the respective fields if you need to be contacted about these tasks.
-6.  If necessary, enter the created date and start/end time of each task.
+Complete the identity fields — your name, the property, date, and shift period — at the start or end of the shift while details are fresh. Check off only the areas you actually walked and the safety checks you actually performed; unchecked items tell the next shift what still needs doing. Describe any incident in the summary with location and time, and use the escalations field to record who was contacted. Finish by confirming whether the handover briefing took place so gaps do not fall between shifts.
 
 ## Field-by-Field Explanation
-*   **Daily Tasks**: A text field where you can list all the tasks you need to accomplish today. This is where you should input all the tasks that you or others are expected to complete.
-*   **Task Priority**: A dropdown field where you need to select the priority level of each task. This helps to categorize tasks based on their urgency and importance.
-*   **Task Status**: A dropdown field to select the current status of each task. This indicates how much progress has been made on each task or where it is in the process.
-*   **Notes**: A note field where you can add comments or details about each task. This is a good place to record any observations or information that might be useful in the future.
-*   **Email**: Enter your email address if you want to be contacted about these tasks or if others need to reach you about them.
-*   **Phone**: Enter your phone number if you need to be contacted about these tasks or if others need to reach you about them.
-*   **Created At**: The date the task was created.
-*   **Start Time**: The time you started working on the task.
-*   **End Time**: The time you finished working on the task.
+
+* **Duty Manager Name** (`manager_name`): You, as the accountable manager for the shift.
+* **Property Or Site Name** (`property_name`): The building covered, useful when several sites share one team.
+* **Shift Date** (`shift_date`): The calendar date of the shift.
+* **Shift Period** (`shift_period`): Morning, afternoon, or night duty.
+* **Previous Handover Reviewed** (`handover_reviewed`): Confirms you read the incoming handover, or flags that none was available.
+* **Areas Walked** (`areas_walked`): The physical zones inspected, from lobby to plant rooms.
+* **Safety Checks Completed** (`safety_checks`): Routine verifications such as fire panel status, clear exits, first aid kit, and defibrillator indicator.
+* **Incidents Or Faults Found** (`incidents_found`): Overall result of the walkthroughs — nothing, minor logged issues, or an escalated major issue.
+* **Incident Summary** (`incident_summary`): What happened, where in the building, and at what time.
+* **Maintenance Requests Raised** (`maintenance_requests`): Count of jobs logged with engineering or contractors.
+* **Guest Feedback Received** (`guest_feedback`): Complaints or compliments worth passing on.
+* **Staffing Notes** (`staffing_notes`): Coverage problems and how they were solved.
+* **Escalations Made** (`escalations`): Who was called or notified about serious matters, and when.
+* **Handover To Next Shift Completed** (`handover_completed`): Whether the incoming manager received a proper briefing.
+* **Additional Notes** (`notes`): Context the record needs that the checkboxes cannot hold.
 
 ## Tips
-*   Make sure to accurately select the priority and status of each task to reflect its actual urgency and progress.
-*   Keep the notes field concise but informative to help in the tracking and reference of each task.
-*   Be cautious when entering sensitive information such as email and phone numbers.
-*   Use the form in accordance with your role and the organization's internal procedures.
+
+* Write incident entries as if reading them cold tomorrow morning — location, time, action taken.
+* Never mark a safety check complete from memory alone; verify the panel light, the kit, the exit path.
+* If the handover did not happen, say so in the notes and message the incoming manager directly.
+
+## Before publishing
+
+* Completing this checklist supports daily oversight but does not replace legally required fire, health, or safety inspections, and does not substitute for your organization's formal incident-reporting process — serious incidents must still follow statutory and company procedures.
+* Adjust the Areas Walked and Safety Checks lists to match your actual property layout and legal obligations.
+* Decide where completed checklists are stored and who reviews them weekly; a checklist nobody reads catches nobody's attention.
+* Do not include guests' personal details or medical information in feedback or incident summaries — reference the incident report number instead.

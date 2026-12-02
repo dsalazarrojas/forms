@@ -1,7 +1,7 @@
 # Biscuit Delivery Order Form - Help Guide
 
 ## Purpose
-The Biscuit Delivery Order Form is designed for customers to place orders for biscuit deliveries. This form helps gather information required for processing and delivering the order efficiently.
+The Biscuit Delivery Order Form lets customers place an order for freshly baked biscuits to be delivered to their home or business. It collects delivery and contact details, the biscuit varieties and quantities wanted, dietary and packaging preferences, and a payment preference. The bakery uses the submitted information to confirm the order, price it, and schedule the delivery.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
@@ -43,6 +43,11 @@ To complete this form, please follow these steps:
 *   **When Will You Pay** (When Will You Pay): When you want to pay for the order.
 *   **Order Confirmation** (Order Confirmation): Confirm or cancel your order.
 *   **Contact me to confirm delivery details** (Contact For Confirmation): If you want us to contact you after confirming the order.
+*   **Biscuit Price, Delivery Fee, Packaging Fee, Total Amount Due** (Optional): These pricing fields can be left blank. The bakery confirms the price, fees, and final total with you before delivery.
+*   **Order Confirmation** (Order Confirmation): Choose "Confirm Order" to place your order, or "Cancel Order" to discard it.
+
+## Before publishing
+This form collects customer contact details (name, email, phone, and delivery address) and accepts orders, so treat it as a food-safety and privacy-sensitive order channel. Confirm your menu and pricing match the varieties listed here before going live, and make sure you can actually deliver on the date and time options offered. Add a privacy notice explaining how addresses, phone numbers, and email addresses are stored, who can access them, and when they are deleted. If you take payment through this form, do not collect full card numbers here — use a PCI-compliant payment processor instead and only record the payment method chosen. Let customers know whether their order is confirmed immediately or only after your team reviews it, since the form itself does not send a confirmation by default. If you advertise options as gluten-free, vegan, or nut-free, follow your local food-handling rules for labeling and allergen cross-contamination.
 
 ## Tips
 Please note that the desired delivery date and time should be considered as estimates. The actual delivery may vary based on availability of biscuits and delivery schedules.

@@ -1,86 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: public_art_project_approval_contact_form
+    title: Public Art Project Approval Contact
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as you would like it to appear in correspondence.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name for official correspondence.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Best email for updates about the approval process.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: A daytime number where you can be reached about the proposal.
       type: text
       options: []
       required: false
     - id: 5
       name: artist_name
       label: Artist Name
-      hint: null
+      hint: Name under which the work will be credited, if different from yours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: organization
-      label: Organization
-      hint: null
+      label: Organization or Studio
+      hint: Group, studio, or nonprofit behind the proposal, if any.
       type: text
       options: []
       required: false
     - id: 7
       name: proposal_date
-      label: Proposal Date
-      hint: null
+      label: Proposal Submission Date
+      hint: When you are submitting this proposal.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: proposal_deadline
-      label: Proposal Deadline
-      hint: null
+      label: Approval Deadline (If Known)
+      hint: Any external deadline the reviewing body should be aware of.
       type: date
       options: []
       required: false
     - id: 9
       name: decision_making_body
-      label: Decision Making Body
-      hint: null
+      label: Reviewing Body
+      hint: Which entity will review and decide on this proposal.
       type: select_one
       options:
-      - Artist
-      - City
-      - County
       - Public Art Board
-      required: false
+      - City Arts Council
+      - County Cultural Affairs
+      - Artist-Led Selection Panel
+      - Other
+      required: true
     - id: 10
       name: decision_making_body_other
-      label: Other
-      hint: null
+      label: If Other, Specify Reviewing Body
+      hint: Name the body not listed above.
       type: text
       options: []
       required: false
     - id: 11
       name: comments
-      label: Comments
-      hint: null
+      label: Project Summary and Comments
+      hint: Briefly describe the proposed artwork, location, and any community impact.
       type: text
       options: []
       required: false

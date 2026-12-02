@@ -1,49 +1,82 @@
-<thinking>
-This form is designed to gather feedback from customers on the effectiveness of their support plan. It's essential to fill this form to help us improve our support services and tailor them to your needs. Please make sure to only fill out this form once, as it's meant for one-time feedback submission.
+# Customer Support Plan Feedback Form - Help Guide
+## Purpose
+This form collects customer feedback on a current support plan and captures interest in extending it. It is filled out by customers and reviewed by the support and account teams. It gathers the customer's rating of the plan, which aspects worked or did not work, service usage, and whether they want to extend their plan and for how long.
 
-Form: customer_support_plan_extension_form
+## How To Complete This Form
+To complete this form, please follow these steps:
 
-### Form Purpose
-The purpose of this form is to provide valuable feedback on how our support plan has helped or not helped you, so we can better understand our customers' needs and make adjustments accordingly.
+1. Enter your **Email Address**, and your **Name** and **Account or Plan Reference** if you wish to provide them.
+2. Optionally indicate how long you have used the support plan.
+3. Rate your **Overall Satisfaction**, then select which aspects were **Most Helpful** and **Least Helpful**.
+4. Select which **Services** you have used, and add any **Suggested Improvements** or **Additional Comments**.
+5. Answer whether you would like to **Extend Your Plan**, and if so, choose a **Preferred Extension Term**.
+6. Submit the form. The support team will confirm receipt and respond about any extension request.
 
-### How To Complete This Form
+## Field-by-Field Explanation
+- **Your Name**: Optional. Enter your name so we can follow up about your feedback.
+  * Required: false
+  * Type: text
+  * Explanation: Lets the support team address your feedback to you directly.
+- **Email Address**: Enter your email address so we can confirm your feedback and respond to any extension request.
+  * Required: true
+  * Type: email
+  * Explanation: The only required contact detail; used for confirmation and follow-up.
+- **Account or Plan Reference**: Optional. Enter your account or plan number if you know it.
+  * Required: false
+  * Type: text
+  * Explanation: Helps the team locate your account records.
+- **How Long Have You Used the Support Plan?**: Optional. Choose the length of time you have been on your current support plan.
+  * Required: false
+  * Type: select_one
+  * Options: Less than a month, 1-3 months, 4-12 months, More than a year
+  * Explanation: Gives context for how much experience your rating is based on.
+- **Overall Satisfaction**: Rate your overall satisfaction with the support plan you receive.
+  * Required: true
+  * Type: select_one
+  * Options: Very Satisfied, Satisfied, Neutral, Dissatisfied, Very Dissatisfied
+  * Explanation: The main measure of how well the plan meets your needs.
+- **What Has Been Most Helpful?**: Optional. Select all the aspects of the support plan that have helped you.
+  * Required: false
+  * Type: select_multiple
+  * Options: Quick response times, Clear communication, Effective issue resolution, Proactive guidance, Other
+  * Explanation: Helps identify what the team should keep doing.
+- **What Has Been Least Helpful?**: Optional. Select all the aspects of the support plan that have not met your expectations.
+  * Required: false
+  * Type: select_multiple
+  * Options: Slow response times, Unclear communication, Inadequate issue resolution, Limited availability, Other
+  * Explanation: Highlights the areas most in need of improvement.
+- **Which Services Have You Used?**: Optional. Select all the support services you have used under your plan.
+  * Required: false
+  * Type: select_multiple
+  * Options: Phone support, Email support, Live chat, On-site support, Other
+  * Explanation: Shows which channels the plan's value is delivered through.
+- **Suggested Improvements**: Optional. Describe how we could improve the support plan for you.
+  * Required: false
+  * Type: text
+  * Explanation: Free-form suggestions that complement the structured questions.
+- **Additional Comments**: Optional. Share any other thoughts about your support plan experience.
+  * Required: false
+  * Type: text
+  * Explanation: Space for anything the other questions did not cover.
+- **Would You Like to Extend Your Plan?**: Tell us whether you are interested in extending your current support plan.
+  * Required: true
+  * Type: select_one
+  * Options: Yes, No
+  * Explanation: Captures interest in renewal so the account team can follow up.
+- **Preferred Extension Term**: Optional. If you want to extend your plan, choose the term you are considering.
+  * Required: false
+  * Type: select_one
+  * Options: 1 month, 3 months, 6 months, 12 months, Not sure
+  * Explanation: Gives the account team a sense of the renewal term you are considering.
 
-*   Please fill out all the required fields (indicated by a asterisk \*) to the best of your ability.
-*   Choose the relevant options for each question, and make sure to read the explanations carefully.
-*   You can fill this form once and then submit it.
+## Before Publishing
+- Do not promise that submitting this form renews or extends a plan. State clearly that an extension request is subject to the account team's review and the terms of the customer's agreement.
+- Let customers know how their email will be used (feedback follow-up and extension discussion) and do not add it to marketing lists without separate consent.
+- Aggregate ratings for reporting and share them internally; keep individual responses accessible only to the support and account teams.
+- Make sure the response expectations are realistic — publish an expected reply time so customers know when to expect follow-up.
+- Do not frame feedback as a commitment that the plan will change; route improvement suggestions to the team that owns plan changes.
 
-### Field-by-Field Explanation
-
-*   **customer_support_plan_extension_form1 (Text)**: \*Please describe your current experience with our support plan, if any. This is your chance to tell us how we've helped or not helped you.
-*   **customer_support_plan_extension_form1 (Select)**: Choose "Yes" if you've found the support plan helpful and "No" otherwise.
-*   **customer_support_plan_extension_form2 (Multi-Select)**: Select all the ways our support plan has been helpful or not helpful to you (e.g. "Quick response times", "Clear communication", "Effective issue resolution", etc.).
-*   **customer_support_plan_extension_form3 (Text)**: \*Please describe how we could improve our support plan for you.
-*   **customer_support_plan_extension_form4 (Text)**: \*Please share any other thoughts or comments about our support plan.
-*   **customer_support_plan_extension_form5 (Date)**: \*If you have any specific dates for when you've experienced our support plan, please fill them in.
-*   **customer_support_plan_extension_form6 (Time)**: \*Please specify the time of day when you typically receive our support.
-*   **customer_support_plan_extension_form7 (Text)**: \*Please describe any specific issues you've faced while using our support plan.
-*   **customer_support_plan_extension_form8 (Number)**: \*Please rate the level of satisfaction with our support plan out of 5.
-*   **customer_support_plan_extension_form9 (Number)**: \*Please rate the quality of service from 1 to 5.
-*   **customer_support_plan_extension_form10 (Select)**: Choose the number of issues you've faced while using our support plan.
-*   **customer_support_plan_extension_form11 (Multi-Select)**: Select all the services we offered that you've utilized or not utilized during our support plan (e.g. "Phone support", "Email support", "Live chat", etc.).
-*   **customer_support_plan_extension_form12 (Multi-Select)**: Select all the services we offered that you haven't utilized during our support plan (e.g. "Phone support", "Email support", "Live chat", etc.).
-*   **customer_support_plan_extension_form13 (Select)**: Choose the number of support plan issues that you've faced.
-*   **customer_support_plan_extension_form14 (Text)**: \*Please describe any specific issues you've faced while using our support plan.
-*   **customer_support_plan_extension_form15 (Multi-Select)**: Select all the ways our support plan has been not helpful to you (e.g. "Slow response times", "Unclear communication", "Inadequate issue resolution", etc.).
-*   **customer_support_plan_extension_form16 (Number)**: \*Please rate the quality of support from 1 to 5.
-*   **customer_support_plan_extension_form17 (Number)**: \*Please rate the overall satisfaction with our support plan out of 5.
-*   **customer_support_plan_extension_form18 (Text)**: \*Please describe any other comments or suggestions you have regarding our support plan.
-*   **customer_support_plan_extension_form19 (Date)**: \*If you have any specific dates for when you've experienced our support plan, please fill them in.
-*   **customer_support_plan_extension_form20 (Time)**: \*Please specify the time of day when you typically receive our support.
-*   **customer_support_plan_extension_form21 (Select)**: Choose the number of support plan issues that you've faced.
-*   **customer_support_plan_extension_form22 (Multi-Select)**: Select all the services we offered that you've utilized or not utilized during our support plan (e.g. "Phone support", "Email support", "Live chat", etc.).
-*   **customer_support_plan_extension_form23 (Multi-Select)**: Select all the services we offered that you haven't utilized during our support plan (e.g. "Phone support", "Email support", "Live chat", etc.).
-*   **customer_support_plan_extension_form24 (Date)**: \*If you have any specific dates for when you've experienced our support plan, please fill them in.
-
-### Tips
-
-*   Please fill out all the fields carefully and accurately, as this will help us better understand your needs.
-*   You can always contact us if you need assistance or clarification on any part of the form.
-*   Thank you for taking the time to provide feedback on our support plan! Your input is invaluable to us. 
-
-This form will help us tailor our support plan to meet your needs more effectively in the future.
+## Tips
+- Fill out the satisfaction and extension questions even if you skip the optional fields.
+- If you select "Other", it helps to explain in the comments what you meant.
+- Contact the support team directly if you need an urgent change to your plan rather than waiting for follow-up.

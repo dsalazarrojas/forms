@@ -1,32 +1,36 @@
-# private_prayer_request_form - Help Guide
+# Private Prayer Request Form - Help Guide
+
 ## Purpose
-The private_prayer_request_form is used to collect information about prayer requests from individuals. This form will be used to gather personal and specific prayer requests to be prayed for by the community.
+
+This form lets members and visitors submit a prayer request privately to the prayer team. It is used by anyone who would like the community to pray for a personal need, and it collects optional contact details, the request itself, and the submitter's preference for how the request is handled. The prayer team uses the request to pray and to follow up if the submitter asks.
 
 ## How To Complete This Form
-To complete this form, simply fill out the required fields and submit the form.
+
+To complete the form, follow these steps:
+
+1.  Optionally, enter your name, email, or phone number. These are only needed if you want to be acknowledged or contacted.
+2.  Write your prayer request in the main field, in as much detail as you are comfortable sharing.
+3.  Choose how you would like the request handled from the three privacy options.
+4.  Submit the form. Your request is passed to the prayer team according to the privacy choice you made.
 
 ## Field-by-Field Explanation
-* **Prayer Request** (`Prayer Request`, `note`, required: false): A note field where you can enter any prayer request you have.
-* **Name** (`Name`, `text`, required: false): A field to enter your name.
-* **Email** (`Email`, `email`, required: false): A field to enter your email address.
-* **Phone** (`Phone`, `text`, required: false): A field to enter your phone number.
-* **Message** (`Message`, `text`, required: false): A field to enter any additional information about your prayer request.
-* **Date** (`Date`, `date`, required: false): A field to select a date for the prayer meeting.
-* **Time** (`Time`, `time`, required: false): A field to select a time for the prayer meeting.
-* **Prayer Request** (`Prayer Request`, `text`, required: false): Another field to enter any additional information about your prayer request.
-* **Option 1** (`Option 1`, `select_multiple`, required: true): Select all options that apply to your prayer request.
-* **Option 2** (`Option 2`, `select_one`, required: true): Select one option that applies to your prayer request.
-* **Name 2** (`Name 2`, `text`, required: false): A field to enter any additional information about yourself.
-* **Name 3** (`Name 3`, `text`, required: false): Another field to enter any additional information about yourself.
-* **Name 4** (`Name 4`, `text`, required: false): Another field to enter any additional information about yourself.
-* **Name 5** (`Name 5`, `text`, required: false): Another field to enter any additional information about yourself.
-* **Name 6** (`Name 6`, `text`, required: false): Another field to enter any additional information about yourself.
-* **Name 7** (`Name 7`, `text`, required: false): Another field to enter any additional information about yourself.
-* **Email 2** (`Email 2`, `email`, required: false): A field to enter any additional email information about yourself.
-* **Phone 2** (`Phone 2`, `text`, required: false): A field to enter any additional phone information about yourself.
-* **Message 2** (`Message 2`, `text`, required: false): A field to enter any additional message information about yourself.
-* **Date 2** (`Date 2`, `date`, required: false): A field to select a date for the prayer meeting.
-* **Time 2** (`Time 2`, `time`, required: false): A field to select a time for the prayer meeting.
-* **Option 3** (`Option 3`, `select_multiple`, required: true): Select all options that apply to your prayer request.
-* **Option 4** (`Option 4`, `select_one`, required: true): Select one option that applies to your prayer request.
-* **Submit 2** (`Submit 2`, `select_one`, required: true): Select the option to submit your prayer request.
+
+*   **Prayer Request** (`prayer_header`, `note`): Section heading. No action needed.
+*   **Your Name** (`name`, `text`, optional): Your name, if you want the team to know who sent the request.
+*   **Email Address** (`email`, `email`, optional): An email address, only if you would like a reply or follow-up.
+*   **Phone Number** (`phone`, `text`, optional): A phone number, only if you would like to be contacted by phone.
+*   **Prayer Request** (`prayer_request`, `text`, required): The prayer request itself.
+*   **How Should We Handle Your Request?** (`confidentiality`, `select_one`, required): Whether the request stays private within the prayer team or is shared with the congregation, with or without your name.
+
+## Tips
+
+*   You do not have to give your name; anonymous requests are welcome.
+*   Share only as much detail as you are comfortable with.
+*   Choose the privacy option that matches what you want, since the team will follow it.
+
+## Before Publishing
+
+*   Prayer requests can include sensitive personal details such as health, financial, or family situations. Restrict access to the prayer team, and do not share a request beyond what the submitter chose in the privacy field.
+*   Frame the form as a request for prayer rather than a promise of a particular outcome, and avoid implying that submitting a request guarantees any specific result.
+*   If you collect names, emails, or phone numbers, publish a short privacy note and use the contact details only for the stated purpose.
+*   Decide how long you keep submitted requests and tell people how they can ask to have theirs removed.

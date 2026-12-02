@@ -1,86 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: intern-information-form
+    title: Intern Information Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your given name as in HR records
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name as in HR records
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Work or school email for internship communications
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Mobile number for scheduling updates
       type: text
       options: []
       required: false
     - id: 5
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: school_name
+      label: School or University
+      hint: Current institution, if applicable
+      type: text
       options: []
       required: false
     - id: 6
-      name: end_date
-      label: End Date
-      hint: null
+      name: start_date
+      label: Internship Start Date
+      hint: First day of the internship
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
+      name: end_date
+      label: Internship End Date
+      hint: Last day of the internship
+      type: date
+      options: []
+      required: true
+    - id: 8
       name: department
       label: Department
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: role
-      label: Role
-      hint: null
+      hint: Team where you will be placed
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Administration
+      - Marketing
+      - Engineering
+      - Design
+      - Operations
+      - Finance
+      - Human Resources
+      - Other
+      required: true
     - id: 9
-      name: job_title
-      label: Job Title
-      hint: null
+      name: role_or_position
+      label: Intern Role or Position
+      hint: Title or focus area (e.g., Marketing Intern)
       type: text
       options: []
       required: false
     - id: 10
-      name: location
-      label: Location
-      hint: null
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Assigned supervisor or mentor
       type: text
       options: []
       required: false
     - id: 11
-      name: job_title_alt
-      label: Job Title Alt
-      hint: null
+      name: location
+      label: Work Location
+      hint: Office, site, or Remote
+      type: select_one
+      options:
+      - On-site
+      - Remote
+      - Hybrid
+      required: false
+    - id: 12
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone of someone to contact in an emergency
       type: text
       options: []
       required: false

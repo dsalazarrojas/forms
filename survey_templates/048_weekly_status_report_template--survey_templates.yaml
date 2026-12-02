@@ -1,85 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: weekly_status_report_template
+    title: Team Weekly Status Report
     pages:
     - id: 1
-      name: weekly_status
-      label: Weekly status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: employee_name
+      label: Employee Name
+      hint: Your full name as it appears on your team roster.
+      type: text
+      options: []
+      required: true
     - id: 2
       name: department
-      label: department
-      hint: null
+      label: Department
+      hint: The team or department you report into.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Engineering
+      - Marketing
+      - Sales
+      - Operations
+      - Finance
+      - Customer Support
+      - Human Resources
+      - Other
+      required: true
     - id: 3
-      name: employee
-      label: Employee
-      hint: null
+      name: report_week_start
+      label: Week Start Date
+      hint: The first day, usually Monday, of the week this report covers.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: report_week_end
+      label: Week End Date
+      hint: The last day, usually Friday, of the week this report covers.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: work_status
+      label: Weekly Work Status
+      hint: An overall status for your work this week.
+      type: select_one
+      options:
+      - On track
+      - At risk
+      - Blocked
+      - Completed
+      required: true
+    - id: 6
+      name: key_accomplishments
+      label: Key Accomplishments
+      hint: The main things you completed or made progress on this week.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: upcoming_work
+      label: Planned Next Week
+      hint: What you plan to work on in the coming week.
       type: text
       options: []
       required: false
-    - id: 4
-      name: week_start
-      label: Week start
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: week_end
-      label: Week end
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: submitted_by
-      label: Submitted by
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 8
-      name: form_data
-      label: Form data
-      hint: null
+      name: blockers
+      label: Blockers
+      hint: Any issue slowing you down that your manager or team should know about.
       type: text
       options: []
       required: false
     - id: 9
-      name: weekly_status
-      label: Weekly status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
+      name: support_needed
+      label: Support Needed
+      hint: Help, tools, or information you need to keep moving.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: comments
+      label: Additional Comments
+      hint: Anything else worth sharing about the week.
+      type: text
+      options: []
       required: false

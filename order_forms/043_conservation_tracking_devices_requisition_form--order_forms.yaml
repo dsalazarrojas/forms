@@ -156,6 +156,13 @@ inputSchema:
       - Leg band
       - Other
       required: true
+    - id: 38
+      name: attachment_method_other
+      label: Other Attachment Method
+      hint: Specify if other selected
+      type: text
+      options: []
+      required: false
     - id: 20
       name: deployment_location
       label: Deployment Location
@@ -195,8 +202,8 @@ inputSchema:
       hint: Will you need service plan
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: data_plan_duration
@@ -250,8 +257,8 @@ inputSchema:
       hint: Prior experience
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 32
       name: training_needed
@@ -259,8 +266,8 @@ inputSchema:
       hint: Do you need device training
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 33
       name: additional_equipment
@@ -272,7 +279,7 @@ inputSchema:
     - id: 34
       name: special_requirements
       label: Special Requirements
-      hint: Any特殊 needs
+      hint: Any special needs
       type: text
       options: []
       required: false

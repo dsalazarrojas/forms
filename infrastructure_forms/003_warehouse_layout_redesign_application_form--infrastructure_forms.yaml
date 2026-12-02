@@ -1,189 +1,139 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: warehouse_layout_redesign_application_form
+    title: Warehouse Layout Redesign Application
     pages:
     - id: 1
-      name: warehouse_details
-      label: Warehouse Details
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Your full name, as the person submitting this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: layout_issues
-      label: layout_issues
-      hint: null
-      type: select_multiple
-      options:
-      - issue 1
-      - issue 2
-      - issue 3
-      required: false
+      name: email
+      label: Email Address
+      hint: Where the redesign team should send updates about this application.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: goals
-      label: goals
-      hint: null
-      type: select_one
-      options:
-      - goal 1
-      - goal 2
-      - goal 3
-      required: false
+      name: warehouse_name
+      label: Warehouse Name and Location
+      hint: The name and location (for example, city or site code) of the warehouse being redesigned.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: required_improvements
-      label: required_improvements
-      hint: null
-      type: select_multiple
-      options:
-      - improvement 1
-      - improvement 2
-      - improvement 3
+      name: warehouse_id
+      label: Warehouse ID
+      hint: Internal warehouse or site ID, if your organization uses one.
+      type: number
+      options: []
       required: false
     - id: 5
-      name: uploaded_documents
-      label: uploaded_documents
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: current_layout_issues
+      label: Current Layout Issues
+      hint: Select all problems with the current layout that motivate this application.
+      type: select_multiple
+      options:
+      - Congestion in aisles
+      - Poor pick-path efficiency
+      - Insufficient storage capacity
+      - Safety hazards
+      - Difficult loading or unloading
+      - Other
+      required: true
     - id: 6
-      name: uploaded_images
-      label: uploaded_images
-      hint: null
+      name: layout_issue_details
+      label: Issue Details
+      hint: Describe each selected issue and where in the warehouse it happens.
       type: text
       options: []
       required: false
     - id: 7
-      name: file_upload
-      label: file_upload
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: redesign_goals
+      label: Redesign Goals
+      hint: Select the outcomes the redesign should achieve.
+      type: select_multiple
+      options:
+      - Increase storage capacity
+      - Improve picking efficiency
+      - Improve safety
+      - Speed up loading or unloading
+      - Reduce travel distance
+      - Other
+      required: true
     - id: 8
-      name: file_upload_2
-      label: file_upload_2
-      hint: null
+      name: goals_details
+      label: Goal Details
+      hint: Explain what success looks like for this redesign in measurable terms.
       type: text
       options: []
       required: false
     - id: 9
-      name: additional_comments
-      label: additional_comments
-      hint: null
+      name: required_improvements
+      label: Proposed Improvements
+      hint: Select the kinds of changes you believe are needed.
+      type: select_multiple
+      options:
+      - Racking changes
+      - Conveyor systems
+      - Zone reconfiguration
+      - Lighting upgrades
+      - Signage and labeling
+      - Other
+      required: false
+    - id: 10
+      name: improvements_details
+      label: Improvement Details
+      hint: Describe the specific changes proposed and any constraints (budget, downtime, permits).
       type: text
       options: []
       required: false
-    - id: 10
-      name: warehouse_id
-      label: warehouse_id
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 11
-      name: layout_design
-      label: layout_design
-      hint: null
+      name: current_layout_diagram
+      label: Current Floor Plan
+      hint: Attach a PDF, CAD file, or image of the current warehouse layout, if available.
       type: text
       options: []
       required: false
     - id: 12
-      name: layout_issues_details
-      label: layout_issues_details
-      hint: null
+      name: warehouse_photos
+      label: Warehouse Photos
+      hint: Attach photos of the affected areas. Check your organization's limits on file size and type.
       type: text
       options: []
       required: false
     - id: 13
-      name: goals_details
-      label: goals_details
-      hint: null
+      name: proposed_layout_design
+      label: Proposed Layout Description
+      hint: Describe the proposed new layout, including zone placement and flow, in as much detail as you can.
       type: text
       options: []
       required: false
     - id: 14
-      name: required_improvements_details
-      label: required_improvements_details
-      hint: null
+      name: project_timeline
+      label: Expected Timeline
+      hint: When would the redesign need to happen, and is there a preferred completion date?
       type: text
       options: []
       required: false
     - id: 15
-      name: additional_comments_2
-      label: additional_comments_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: uploaded_file
-      label: uploaded_file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: uploaded_image
-      label: uploaded_image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: uploaded_file_2
-      label: uploaded_file_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: uploaded_document
-      label: uploaded_document
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: additional_comments
-      label: additional_comments
-      hint: null
+      label: Additional Comments
+      hint: Any other context, approvals, or constraints the redesign team should know.
       type: text
-      options: []
-      required: false
-    - id: 21
-      name: uploaded_document_2
-      label: uploaded_document_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: layout_design_details
-      label: layout_design_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: additional_comments_3
-      label: additional_comments_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: warehouse_layout
-      label: warehouse_layout
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: email
-      label: email
-      hint: null
-      type: email
       options: []
       required: false

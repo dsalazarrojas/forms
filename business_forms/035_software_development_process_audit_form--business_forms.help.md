@@ -1,134 +1,42 @@
-# software_development_process_audit_form - Help Guide
+# Software Development Process Audit — Help Guide
+
 ## Purpose
-This form is used to evaluate the effectiveness of a software development process in place within an organization. It assesses various aspects such as team organization, communication, and adaptability to changes in project scope, timeline, resources, and requirements.
+
+This form is used by internal auditors, engineering managers, or quality leads to assess how a software development team is working. It is completed during a scheduled process review and covers the project's goals, phase, methods, communication, adaptability, and risk management. The audit produces a structured snapshot that supports improvement planning without requiring a formal external certification.
 
 ## How To Complete This Form
-To complete this form, please answer each question based on your experience and knowledge of the software development process in your organization. Please select the most accurate option for each question.
+
+1. Identify the audit: enter the date, your name, the project name, and its current phase.
+2. Work through the assessment questions — rate process definition, agile and CI/CD practices, meeting effectiveness, best-practice adherence, adaptability, risk management, learning and tracking processes, and communication. Choose the option that best matches what you actually observed.
+3. Summarize your key findings and list concrete recommendations, then submit the report to the project lead and stakeholders.
 
 ## Field-by-Field Explanation
-### 1. **What is the overall project goal** (`software_development_process_audit_form_1`): <i>Required</i>
-This question asks about the overall objective of the project. Please select an option that best describes the project's main goal.
 
-*   **High**: The project goal is clearly defined and well-understood by all team members.
-*   **Medium**: The project goal is partially defined and understood by most team members.
-*   **Low**: The project goal is not well-defined or understood by team members.
+- **Audit Date** (`date`, required): The date you conducted the assessment.
+- **Auditor Name** (`text`, required): Your name as the person accountable for the findings.
+- **Project Name** (`text`, required): The product, system, or project under review.
+- **Project Phase** (`select_one`, required): Where the project currently sits in its lifecycle.
+- **Overall Project Goal** (`text`, required): One or two sentences describing what the project is trying to achieve.
+- **How Well Defined Is the Development Process?** (`select_one`, required): Whether the workflow is documented and consistently followed.
+- **Agile Practices in Use** (`select_multiple`, optional): Check each practice currently applied. Select "None / waterfall" if no agile practice is used.
+- **Are Project Meetings Regular and Effective?** (`select_one`, required): Whether meetings have a cadence, agenda, and outcomes.
+- **Is CI/CD Applied?** (`select_one`, required): Whether continuous integration and delivery pipelines are in active use.
+- **Are Development Best Practices Followed?** (`select_one`, required): Code review, testing, and documentation discipline.
+- **Ability to Adapt to Scope and Timeline Changes** (`select_one`, required): How the team handles shifting requirements or dates.
+- **How Well Are Risks and Issues Managed?** (`select_one`, required): Whether risks are identified, tracked, and mitigated.
+- **Continuous Learning and Improvement Process** (`select_one`, required): Whether retrospectives, post-mortems, or training loops exist.
+- **Progress Tracking and Measurement** (`select_one`, required): Whether progress is visible through metrics or dashboards versus informal updates.
+- **Internal and Stakeholder Communication** (`select_one`, required): Timeliness and clarity of communication inside the team and with stakeholders.
+- **Conflict and Disagreement Management** (`text`, optional): How interpersonal disagreements and technical disputes are resolved.
+- **Key Findings** (`text`, required): Your overall observations — strengths, gaps, and patterns.
+- **Recommendations** (`text`, optional): Specific, achievable next steps (e.g., "Introduce sprint retrospectives every two weeks").
 
-### 2. **Is the software development process well-defined** (`software_development_process_audit_form_2`): <i>Required</i>
-This question assesses the level of definition and organization of the software development process.
+## Tips
 
-*   **True**: The process is clearly defined and organized.
-*   **False**: The process is not well-defined or disorganized.
+- Base answers on evidence — tooling, meeting notes, or delivered increments — not impressions alone.
+- If a question does not apply to the project phase, choose the closest option and clarify in Key Findings.
+- Use the Recommendations field to propose at most three priority actions so follow-up stays focused.
 
-### 3. **Is the team organized in an agile way** (`software_development_process_audit_form_3`): <i>Required</i>
-This question asks about the team's organizational structure and agility.
+## Before publishing
 
-*   **True**: The team is organized in an agile way.
-*   **False**: The team is not organized in an agile way.
-
-### 4. **Are project meetings regular and efficient** (`software_development_process_audit_form_4`): <i>Required</i>
-This question evaluates the effectiveness of project meetings.
-
-*   **True**: Project meetings are regular and efficient.
-*   **False**: Project meetings are not regular or are inefficient.
-
-### 5. **Is the team lead experienced in software development** (`software_development_process_audit_form_5`): <i>Required</i>
-This question assesses the experience of the team lead in software development.
-
-*   **True**: The team lead is experienced in software development.
-*   **False**: The team lead is not experienced in software development.
-
-### 6. **Is continuous integration and continuous delivery (CI/CD) applied** (`software_development_process_audit_form_6`): <i>Required</i>
-This question asks about the team's use of CI/CD practices.
-
-*   **True**: CI/CD practices are applied.
-*   **False**: CI/CD practices are not applied.
-
-### 7. **Is the team following the best practices of software development** (`software_development_process_audit_form_7`): <i>Required</i>
-This question evaluates the team's adherence to software development best practices.
-
-*   **True**: The team follows software development best practices.
-*   **False**: The team does not follow software development best practices.
-
-### 8. **Is the team lead able to make decisions quickly** (`software_development_process_audit_form_8`): <i>Required</i>
-This question assesses the team lead's decision-making ability.
-
-*   **True**: The team lead is able to make decisions quickly.
-*   **False**: The team lead is not able to make decisions quickly.
-
-### 9. **Is the team able to adapt to changes in the project scope** (`software_development_process_audit_form_9`): <i>Required</i>
-This question asks about the team's ability to adapt to changes in project scope.
-
-*   **True**: The team is able to adapt to changes in project scope.
-*   **False**: The team is not able to adapt to changes in project scope.
-
-### 10. **Is the team able to adapt to changes in the project timeline** (`software_development_process_audit_form_10`): <i>Required</i>
-This question evaluates the team's ability to adapt to changes in the project timeline.
-
-*   **True**: The team is able to adapt to changes in the project timeline.
-*   **False**: The team is not able to adapt to changes in the project timeline.
-
-### 11. **Is the team able to adapt to changes in the project resources** (`software_development_process_audit_form_11`): <i>Required</i>
-This question asks about the team's ability to adapt to changes in project resources.
-
-*   **True**: The team is able to adapt to changes in project resources.
-*   **False**: The team is not able to adapt to changes in project resources.
-
-### 12. **Is the team able to manage risks and issues effectively** (`software_development_process_audit_form_12`): <i>Required</i>
-This question evaluates the team's risk and issue management.
-
-*   **True**: The team manages risks and issues effectively.
-*   **False**: The team does not manage risks and issues effectively.
-
-### 13. **Does the team have a process for continuous learning and improvement** (`software_development_process_audit_form_13`): <i>Required</i>
-This question asks about the team's process for continuous learning and improvement.
-
-*   **True**: The team has a process for continuous learning and improvement.
-*   **False**: The team does not have a process for continuous learning and improvement.
-
-### 14. **Is the team able to measure and track progress** (`software_development_process_audit_form_14`): <i>Required</i>
-This question evaluates the team's ability to measure and track progress.
-
-*   **True**: The team is able to measure and track progress.
-*   **False**: The team is not able to measure and track progress.
-
-### 15. **Is the team able to adapt to changes in the project requirements** (`software_development_process_audit_form_15`): <i>Required</i>
-This question asks about the team's ability to adapt to changes in project requirements.
-
-*   **True**: The team is able to adapt to changes in project requirements.
-*   **False**: The team is not able to adapt to changes in project requirements.
-
-### 16. **Is the team able to manage conflicts and disagreements among team members** (`software_development_process_audit_form_16`): <i>Required</i>
-This question evaluates the team's ability to manage conflicts and disagreements.
-
-*   **True**: The team is able to manage conflicts and disagreements among team members.
-*   **False**: The team is not able to manage conflicts and disagreements among team members.
-
-### 17. **Is the team able to communicate effectively** (`software_development_process_audit_form_17`): <i>Required</i>
-This question asks about the team's ability to communicate effectively.
-
-*   **True**: The team is able to communicate effectively.
-*   **False**: The team is not able to communicate effectively.
-
-### 18. **Is the team able to manage project risks and issues** (`software_development_process_audit_form_18`): <i>Required</i>
-This question evaluates the team's ability to manage project risks and issues.
-
-*   **True**: The team is able to manage project risks and issues.
-*   **False**: The team is not able to manage project risks and issues.
-
-### 19. **Is the team able to follow industry best practices** (`software_development_process_audit_form_19`): <i>Required</i>
-This question asks about the team's adherence to industry best practices.
-
-*   **True**: The team follows industry best practices.
-*   **False**: The team does not follow industry best practices.
-
-### 20. **Is the team able to manage changes in the project scope** (`software_development_process_audit_form_20`): <i>Required</i>
-This question evaluates the team's ability to manage changes in project scope.
-
-*   **True**: The team is able to manage changes in project scope.
-*   **False**: The team is not able to manage changes in project scope.
-
-### 21. **Is the team able to communicate effectively with stakeholders** (`software_development_process_audit_form_21`): <i>Required</i>
-This question asks about the team's ability to communicate effectively with stakeholders.
-
-*   **True**: The team is able to communicate effectively with stakeholders.
-*   **False**: The team is not able to communicate effectively with stakeholders.
+Make clear who will read and act on audit results and how reports are stored; process audits can contain sensitive assessments of team performance and should have limited distribution. This is an internal improvement tool, not a compliance certification, security audit, or maturity-model appraisal — do not label results as meeting any external standard (such as ISO, CMMI, or SOC) unless a qualified external assessment has been performed. Ensure auditors understand that findings describe the process at a point in time and should be validated with the team before improvement commitments are made.

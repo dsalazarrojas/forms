@@ -1,92 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: documentation_notes_survey
+    title: Documentation Quality Feedback Survey
     pages:
     - id: 1
       name: business_surveys
-      label: business_surveys
-      hint: null
+      label: Business Areas Surveyed
+      hint: Select the option that best describes business areas surveyed.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Process Documentation
+      - Product Documentation
+      - Policy Documentation
+      - Training Materials
       required: false
     - id: 2
       name: feedback_surveys
-      label: feedback_surveys
-      hint: null
+      label: Feedback Topics
+      hint: Select the option that best describes feedback topics.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Reviewed for Accuracy
+      - Reviewed for Completeness
+      - Needs Update
+      - Approved as Is
       required: false
     - id: 3
       name: documentation_notes_survey_form
-      label: documentation_notes_survey_form
-      hint: null
+      label: Documentation Notes
+      hint: Enter your documentation notes.
       type: text
       options: []
       required: false
     - id: 4
       name: product_or_process_documentation
-      label: product_or_process_documentation
-      hint: null
+      label: Product or Process Documented
+      hint: Enter your product or process documented.
       type: text
       options: []
       required: false
     - id: 5
       name: clarity
-      label: clarity
-      hint: null
+      label: Clarity Rating
+      hint: Enter a number for clarity rating.
       type: number
       options: []
       required: false
     - id: 6
       name: usefulness
-      label: usefulness
-      hint: null
+      label: Usefulness Rating
+      hint: Enter a number for usefulness rating.
       type: number
       options: []
       required: false
     - id: 7
       name: target_improvements
-      label: target_improvements
-      hint: null
+      label: Suggested Improvements
+      hint: Enter your suggested improvements.
       type: text
       options: []
       required: false
     - id: 8
       name: collected_by
-      label: collected_by
-      hint: null
+      label: Collected By
+      hint: Select the option that best describes collected by.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Self
+      - Colleague
+      - Manager
+      - External Reviewer
       required: false
     - id: 9
       name: collected_by_other
-      label: collected_by_other
-      hint: null
+      label: Collected By (Other Person)
+      hint: Enter your collected by (other person).
       type: text
       options: []
       required: false
     - id: 10
       name: improvement_action
-      label: improvement_action
-      hint: null
+      label: Recommended Improvement Actions
+      hint: Select the option that best describes recommended improvement actions.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Revise Content
+      - Add Examples
+      - Fix Formatting
+      - Update Screenshots
+      - No Action Needed
       required: false
     - id: 11
       name: submitted_by
-      label: submitted_by
-      hint: null
+      label: Submitted By
+      hint: Select the option that best describes submitted by.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Author
+      - Reviewer
+      - Manager
+      - Quality Assurance
       required: false

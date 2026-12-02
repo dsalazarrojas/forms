@@ -1,51 +1,29 @@
-# scaffolding_incident_report - Help Guide
+# Scaffolding Incident Report - Help Guide
 ## Purpose
-The Scaffolding Incident Report form is a tool used to document and report incidents that have occurred within a scaffolding construction site. It helps gather relevant information about the incident, including details about the incident itself, witness statements, and reporter information.
+
+This report documents incidents involving scaffolding — falls, collapses, dropped materials, or near misses — so safety managers can investigate and prevent recurrence. Site supervisors, safety officers, or witnesses use it to record when and where the event happened, what was occurring, who was affected, and what was done immediately afterward. It creates a consistent record for review and follow-up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Review each page carefully to ensure you are filling out the form completely and accurately.
-* For each field, provide detailed and relevant information about the incident.
-* If you are unsure about any field, you can refer to the field-by-field explanations below for clarification.
+1. Summarize the incident and enter the date, time, and scaffold location with level and site address.
+2. Write a detailed description of the sequence, scaffold condition, task, and any contributing factors, then note injuries, damage, or a near-miss outcome.
+3. Add witness names and statements, your reporter information, the reporting date/time, and immediate actions taken before submitting.
 
 ## Field-by-Field Explanation
 
-* **Incident Details**
-	+ <label>Incident Details</label> (`name`: `incident_details`, `type`: `text`, `required`: `false`)
-	+ This field is used to provide a brief description of the incident. Please provide as much detail as possible about what happened.
-* **Incident Date**
-	+ <label>Incident Date</label> (`name`: `incident_date`, `type`: `date`, `required`: `false`)
-	+ This field is used to record the date the incident occurred. Please enter the date in the format MM/DD/YYYY.
-* **Incident Time**
-	+ <label>Incident Time</label> (`name`: `incident_time`, `type`: `time`, `required`: `false`)
-	+ This field is used to record the time the incident occurred. Please enter the time in the format HH:MM AM/PM.
-* **Incident Location**
-	+ <label>Incident Location</label> (`name`: `incident_location`, `type`: `text`, `required`: `false`)
-	+ This field is used to record the location where the incident occurred. Please provide the exact location, including the address or area where the incident took place.
-* **Incident Description**
-	+ <label>Incident Description</label> (`name`: `incident_description`, `type`: `text`, `required`: `false`)
-	+ This field is used to provide a detailed description of the incident. Please provide as much information as possible about what happened, including any relevant details or circumstances surrounding the incident.
-* **Incident Image**
-	+ <label>Incident Image</label> (`name`: `incident_image`, `type`: `text`, `required`: `false`)
-	+ This field is used to upload or link to an image related to the incident. This can be a useful tool for documenting visual evidence.
-* **Witness Details**
-	+ <label>Witness Details</label> (`name`: `witness_details`, `type`: `text`, `required`: `false`)
-	+ This field is used to record any details about witnesses who may have been present during the incident. Please provide any relevant information about the witnesses, including their names, positions, or any other relevant details.
-* **Witness Statement**
-	+ <label>Witness Statement</label> (`name`: `witness_statement`, `type`: `text`, `required`: `false`)
-	+ This field is used to record a statement from any witnesses who may have seen or experienced the incident. Please provide a clear and detailed statement from the witness.
-* **Incident Reporter**
-	+ <label>Incident Reporter</label> (`name`: `incident_reporter`, `type`: `text`, `required`: `false`)
-	+ This field is used to record the name or title of the person reporting the incident. Please enter the name or title of the person completing this report.
-* **Reporting Date**
-	+ <label>Reporting Date</label> (`name`: `reporting_date`, `type`: `date`, `required`: `false`)
-	+ This field is used to record the date this incident report is being submitted. Please enter the date in the format MM/DD/YYYY.
-* **Reporting Time**
-	+ <label>Reporting Time</label> (`name`: `reporting_time`, `type`: `time`, `required`: `false`)
-	+ This field is used to record the time this incident report is being submitted. Please enter the time in the format HH:MM AM/PM.
+* **Incident Summary** (required): One-line overview of the event.
+* **Incident Date** (required): When the incident occurred.
+* **Incident Time** (optional): Time the event began.
+* **Incident Location** (required): Scaffold bay, level, building, and site address.
+* **Detailed Description** (required): Step-by-step account including work being performed, equipment state, and environmental factors.
+* **Injuries or Property Damage** (optional): Harm caused or "None — near miss" with details.
+* **Witness Name and Contact** (optional): Anyone who saw the incident and how to reach them.
+* **Witness Statement** (optional): Brief account in the witness's own words.
+* **Reporter Name** (required): Person filing the report for follow-up.
+* **Reporting Date** (required): When this report is submitted.
+* **Reporting Time** (optional): Time of submission.
+* **Immediate Actions Taken** (optional): Area cordoned, work stopped, first aid, supervisor notified.
 
-## Tips
-* Please fill out the form completely and accurately to ensure that all relevant information about the incident is documented.
-* If you are unsure about any field, refer to the field-by-field explanations above for clarification.
-* If you have any issues or concerns while filling out this form, please contact form@gic.mx for assistance.
+## Before publishing
+
+This form is an internal administrative record — it is not a certified safety-engineering assessment and does not replace a legally required workplace-injury or OSHA-equivalent report. Ensure incidents are also reported through your organization's formal safety and workers' compensation channels where required, that injured persons receive prompt medical care, and that scaffolding is inspected by a qualified person before reuse. Restrict access to completed reports, retain them per your safety-record retention schedule, and tailor scaffold-type, permit, and inspection references to your site. Do not promise investigation outcomes or compensation in the form or its help text.

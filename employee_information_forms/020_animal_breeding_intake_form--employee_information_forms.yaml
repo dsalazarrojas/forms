@@ -147,7 +147,7 @@ inputSchema:
       - Yes - 3 generation
       - Yes - 5 generation
       - Yes - limited
-      - 'False'
+      - No - not available
       required: false
     - id: 20
       name: health_screening
@@ -254,7 +254,7 @@ inputSchema:
       options:
       - Yes - standard contract
       - Yes - custom contract
-      - 'False'
+      - No - not required
       required: false
     - id: 32
       name: puppy_kitten_disposition
@@ -275,7 +275,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I agree
-      - 'False'
+      - No - I do not agree
       required: true
     - id: 34
       name: owner_signature

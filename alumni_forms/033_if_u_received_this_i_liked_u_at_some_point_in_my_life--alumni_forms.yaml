@@ -1,141 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: if_u_received_this_i_liked_u_at_some_point_in_my_life
+    title: Alumni Memory and Reconnection Form
     pages:
     - id: 1
       name: first_name
-      label: first name
-      hint: null
+      label: First Name
+      hint: Your first name as you would like it to appear.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Your last name or name while in school if it has changed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Best email to reach you for a reconnection reply.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: graduation_date
-      label: graduation_date
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: Optional mobile number if you prefer a text reply.
+      type: phone
       options: []
       required: false
     - id: 5
-      name: phone
-      label: phone
-      hint: null
+      name: graduation_year
+      label: Graduation Year
+      hint: Year you graduated or last attended.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: how_we_knew_each_other
+      label: How We Knew Each Other
+      hint: Select the setting that best describes how we connected.
+      type: select_one
+      options:
+      - Same Class or Grade
+      - Sports Team or Club
+      - Work or Volunteering
+      - Met Through Friends
+      - Online
+      - Other
+      required: true
+    - id: 7
+      name: favorite_memory
+      label: Favorite Memory Together
+      hint: Share a brief memory or moment that stands out to you.
       type: text
       options: []
       required: false
-    - id: 6
-      name: if_i_recognized_u_at
-      label: if I knew you at
-      hint: null
-      type: select_one
-      options:
-      - I was in school
-      - I met online
-      - I met through a friend
-      - I met through a family member
-      - I met at work
-      - I met at a club or group
-      - I met in a class
-      - Other (tell us about it)
-      required: false
-    - id: 7
-      name: if_u_recognized_u_at
-      label: if you recognized me at
-      hint: null
-      type: select_multiple
-      options:
-      - school
-      - online
-      - at a party
-      - at a restaurant
-      - at a store
-      - at a park
-      - at a beach
-      - Other (describe)
-      required: false
     - id: 8
-      name: why_i_recognized_u_at
-      label: why I recognized you at
-      hint: null
+      name: how_you_are_doing
+      label: How You Are Doing Now
+      hint: A short update on what you are up to these days.
       type: text
       options: []
       required: false
     - id: 9
-      name: if_i_was_in_your_class
-      label: if I was in your class
-      hint: null
+      name: reconnect_interest
+      label: Would You Like to Reconnect
+      hint: Let us know if you are open to staying in touch.
       type: select_one
       options:
-      - 5th
-      - 6th
-      - 7th
-      - 8th
-      - 9th
-      - 10th
-      - 11th
-      - 12th
-      - Other (tell us about it)
-      required: false
+      - Yes, please reach out
+      - Maybe, keep it light
+      - No, just wanted to share a memory
+      required: true
     - id: 10
-      name: if_i_knew_u
-      label: if I knew you
-      hint: null
-      type: note
-      options: []
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: How you would like to be contacted if you chose yes or maybe.
+      type: select_one
+      options:
+      - Email
+      - Phone or Text
+      - Social Media
+      - No Contact Needed
       required: false
     - id: 11
-      name: if_i_recognized_u_before
-      label: if I recognized you before
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 12
-      name: if_i_recognized_u_before_other
-      label: if I recognized you before other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: if_i_recognized_u_before_other_details
-      label: if I recognized you before other details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: why_i_recognized_u_before_other
-      label: why I recognized you before
-      hint: null
-      type: select_one
-      options:
-      - face
-      - voice
-      - name
-      - other
-      required: false
-    - id: 15
-      name: if_i_recognized_u_before_other_other
-      label: if I recognized you before other other
-      hint: null
+      name: additional_message
+      label: Additional Message
+      hint: Anything else you would like to add.
       type: text
       options: []
       required: false

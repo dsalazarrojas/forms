@@ -1,75 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: late_winter_2020_vitality_society_course_content_submission
+    title: Vitality Society Late Winter 2020 Course Submission
     pages:
     - id: 1
       name: course_name
-      label: course_name
-      hint: null
+      label: Course Title
+      hint: Full title as it should appear in the catalog, e.g. Gentle Yoga for Vitality
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: course_description
-      label: course_description
-      hint: null
+      label: Course Summary
+      hint: Two to three sentences describing the course for prospective students
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: instructor_name
-      label: instructor_name
-      hint: null
+      label: Instructor Full Name
+      hint: Name of the instructor as it should appear in the catalog
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: instructor_email
-      label: instructor_email
-      hint: null
+      label: Instructor Email Address
+      hint: Email for course communications and catalog confirmation
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: instructor_phone
-      label: instructor_phone
-      hint: null
+      label: Instructor Phone Number
+      hint: Phone for urgent scheduling contact, optional
       type: text
       options: []
       required: false
     - id: 6
       name: course_start_date
-      label: course_start_date
-      hint: null
+      label: Course Start Date
+      hint: First session date for this term
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: course_end_date
-      label: course_end_date
-      hint: null
+      label: Course End Date
+      hint: Final session date for this term
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: course_content
-      label: course_content
-      hint: null
+      label: Course Content Outline
+      hint: Session-by-session outline or key topics, materials, and activities
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: course_outcome
-      label: course_outcome
-      hint: null
+      label: Expected Learning Outcome
+      hint: Single sentence stating the primary takeaway for participants
       type: text
       options: []
       required: false
     - id: 10
       name: course_outcome_description
-      label: course_outcome_description
-      hint: null
+      label: Outcome Details
+      hint: Expand on how you will measure or observe the outcome, prerequisites, and who benefits most
       type: text
       options: []
       required: false

@@ -1,117 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: Fire_Safety_Hazard_Assessment
+    title: Fire Safety Hazard Assessment
     pages:
     - id: 1
-      name: fire_safety_hazard_assessment_page
-      label: fire_safety_hazard_assessment
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person completing this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date the walkthrough was completed.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: location
+      label: Location or Area Assessed
+      hint: Give the building, floor, and room or area so the record is easy to trace.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: facility_type
+      label: Type of Facility
+      hint: Choose the category that best fits the space being assessed.
+      type: select_one
+      options:
+      - Office
+      - Retail
+      - Warehouse or Storage
+      - Kitchen or Food Service
+      - Industrial
+      - Residential
+      - School
+      - Other
+      required: true
+    - id: 5
+      name: hazards_observed
+      label: Hazards Observed
+      hint: Select every hazard you actually saw. If none apply, leave the list unselected and note that in Additional Notes.
+      type: select_multiple
+      options:
+      - Blocked or locked fire exit
+      - Fire extinguisher missing, expired, or blocked
+      - Exposed wiring or damaged electrical cords
+      - Overloaded outlets or power strips
+      - Combustible materials stored near heat or ignition sources
+      - Blocked evacuation route or corridor
+      - Clutter or combustible waste buildup
+      - Inoperative smoke or fire alarm
+      - Open flame or smoking in a prohibited area
+      - Kitchen or cooking hazards
+      required: false
+    - id: 6
+      name: hazard_severity
+      label: Worst-Case Severity
+      hint: Rate the most serious hazard observed, considering likelihood and potential harm.
+      type: select_one
+      options:
+      - Low
+      - Moderate
+      - High
+      - Critical
+      required: true
+    - id: 7
+      name: immediate_actions
+      label: Immediate Actions Taken
+      hint: Describe anything done on the spot, such as clearing a blocked exit or removing a damaged cord.
       type: text
       options: []
       required: false
-    - id: 2
-      name: section_1
-      label: section_1
-      hint: null
-      type: note
+    - id: 8
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: List the fixes needed and any equipment or repair that must be requested.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: follow_up_owner
+      label: Follow-Up Owner
+      hint: Enter the person or team responsible for completing the corrective actions.
+      type: text
       options: []
       required: false
-    - id: 3
-      name: section_1_1
-      label: section_1_1
-      hint: null
-      type: select_multiple
-      options:
-      - fire hazard 1
-      - fire hazard 2
-      - fire hazard 3
-      - fire hazard 4
-      - fire hazard 5
-      required: false
-    - id: 4
-      name: section_1_2
-      label: section_1_2
-      hint: null
-      type: select_one
-      options:
-      - fire hazard 1
-      - fire hazard 2
-      - fire hazard 3
-      - fire hazard 4
-      - fire hazard 5
-      required: false
-    - id: 5
-      name: section_1_3
-      label: section_1_3
-      hint: null
-      type: select_one
-      options:
-      - fire hazard 1
-      - fire hazard 2
-      - fire hazard 3
-      required: false
-    - id: 6
-      name: section_2
-      label: section_2
-      hint: null
-      type: select_multiple
-      options:
-      - fire hazard 4
-      - fire hazard 5
-      - fire hazard 6
-      required: false
-    - id: 7
-      name: section_3
-      label: section_3
-      hint: null
-      type: select_multiple
-      options:
-      - fire hazard 7
-      - fire hazard 8
-      - fire hazard 9
-      required: false
-    - id: 8
-      name: section_4
-      label: section_4
-      hint: null
-      type: select_multiple
-      options:
-      - fire hazard 10
-      - fire hazard 11
-      - fire hazard 12
-      required: false
-    - id: 9
-      name: section_5_goals
-      label: section_5_goals
-      hint: null
-      type: select_one
-      options:
-      - fire hazard 13
-      - fire hazard 14
-      - fire hazard 15
-      required: false
     - id: 10
-      name: section_5_goals
-      label: section_5_goals
-      hint: null
-      type: select_multiple
-      options:
-      - fire hazard 16
-      - fire hazard 17
-      - fire hazard 18
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Set a target date for re-checking that the corrective actions are done.
+      type: date
+      options: []
       required: false
     - id: 11
-      name: signature
-      label: signature
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Add context such as a sketch reference, photos taken, or hazards that were ruled out.
       type: text
       options: []
       required: false
     - id: 12
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: assessment_confirmation
+      label: Confirmation
+      hint: Confirm that the observations above are accurate and complete to the best of your knowledge.
+      type: select_one
+      options:
+      - 'Yes, This Assessment Is Accurate'
+      - 'No, I Need to Review It First'
+      required: true

@@ -4,207 +4,144 @@ inputSchema:
     title: Safety Standards Compliance Approval Form
     pages:
     - id: 1
-      name: form_header
-      label: safety_standards_compliance_approval_form
-      hint: null
-      type: note
+      name: activity_description
+      label: Activity or Task Assessed
+      hint: Describe the activity, task, or process covered by this assessment.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: section_1
-      label: section_1
-      hint: null
+      name: location
+      label: Location or Worksite
+      hint: Where this activity takes place, such as the department, site, or building.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: section_2
-      label: section_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: date_completed
-      label: date_completed
-      hint: null
+      label: Assessment Date
+      hint: The date this assessment was completed (MM/DD/YYYY).
       type: date
       options: []
-      required: false
-    - id: 5
-      name: completed_by
-      label: completed_by
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: completed_by_user
-      label: completed_by_user
-      hint: null
+      required: true
+    - id: 4
+      name: completed_by_name
+      label: Assessor Name
+      hint: Your name as the person completing this assessment.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: completed_by_role
+      label: Assessor Role or Title
+      hint: Your role, such as safety officer, supervisor, or team lead.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: hazards_identified
+      label: Were Any Hazards Identified?
+      hint: Answer yes if any safety hazard was found during the assessment.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
-      name: approved_by
-      label: approved_by
-      hint: null
+      name: hazard_details
+      label: Hazards Found and How They Were Addressed
+      hint: List the hazards identified and any immediate corrective action taken.
       type: text
       options: []
       required: false
     - id: 8
-      name: approval_date
-      label: approval_date
-      hint: null
-      type: date
+      name: controls_in_place
+      label: Safety Controls in Place
+      hint: For example, machine guards, warning signage, ventilation, or written procedures.
+      type: text
       options: []
       required: false
     - id: 9
-      name: approved_by_name
-      label: approved_by_name
-      hint: null
-      type: text
-      options: []
+      name: ppe_used
+      label: Personal Protective Equipment Used
+      hint: Select all PPE used for this activity.
+      type: select_multiple
+      options:
+      - Hard hat
+      - Safety glasses
+      - Gloves
+      - Safety boots
+      - Hearing protection
+      - Respirator
+      - None
       required: false
     - id: 10
-      name: approved_by_title
-      label: approved_by_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: section_3
-      label: section_3
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: section_4
-      label: section_4
-      hint: null
+      name: training_complete
+      label: Workers Trained on This Task
+      hint: Confirm that the people doing this task have received the required training.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: overall_status
+      label: Overall Compliance Status
+      hint: Your overall judgment of compliance with your organization's safety standards.
+      type: select_one
+      options:
+      - Compliant
+      - Non-compliant
+      required: true
+    - id: 12
+      name: corrective_actions
+      label: Corrective Actions Needed
+      hint: Describe any corrective actions required and by when they must be done.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: section_5
-      label: section_5
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: assessor_signature
+      label: Assessor Signature
+      hint: Type your full name to confirm the assessment is accurate.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: date_approved
-      label: date_approved
-      hint: null
+      name: approved_by_name
+      label: Approved By Name
+      hint: Full name of the manager or safety lead approving this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: approved_by_title
+      label: Approved By Title
+      hint: The approver's role, such as safety manager or operations lead.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: approval_date
+      label: Approval Date
+      hint: The date this assessment was approved (MM/DD/YYYY).
       type: date
       options: []
-      required: false
-    - id: 15
-      name: approved_by_user
-      label: approved_by_user
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: approved_by_name
-      label: approved_by_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 17
-      name: approved_by_title
-      label: approved_by_title
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: approval_decision
+      label: Approval Decision
+      hint: Record whether the assessment was approved and under what conditions.
+      type: select_one
+      options:
+      - Approved
+      - Approved with conditions
+      - Not approved
+      required: true
     - id: 18
-      name: section_6
-      label: section_6
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: section_7
-      label: section_7
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: section_8
-      label: section_8
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: section_9
-      label: section_9
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: section_10
-      label: section_10
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: section_11
-      label: section_11
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: section_12
-      label: section_12
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: form_footer
-      label: safety_standards_compliance_approval_form_footer
-      hint: null
-      type: note
+      name: approval_comments
+      label: Approval Comments
+      hint: Conditions, follow-up items, or notes from the approver.
+      type: text
       options: []
       required: false

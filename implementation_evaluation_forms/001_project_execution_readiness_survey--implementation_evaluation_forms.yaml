@@ -6,35 +6,35 @@ inputSchema:
     - id: 1
       name: project_execution_readiness_survey_1
       label: Project Description
-      hint: null
+      hint: Give a short description of the project so the reviewer knows what it covers.
       type: text
       options: []
       required: true
     - id: 2
       name: project_execution_readiness_survey_2
       label: Team Lead's Name
-      hint: null
+      hint: The name of the person responsible for executing this project.
       type: text
       options: []
       required: true
     - id: 3
       name: project_execution_readiness_survey_3
       label: Project Start Date
-      hint: null
+      hint: The date the project execution phase begins.
       type: date
       options: []
       required: true
     - id: 4
       name: project_execution_readiness_survey_4
       label: Number of Projects Executed
-      hint: null
+      hint: How many projects has your team executed successfully in the past 12 months?
       type: number
       options: []
       required: true
     - id: 5
       name: project_execution_readiness_survey_5
       label: Project Type
-      hint: null
+      hint: Select the methodology this project will follow.
       type: select_one
       options:
       - Waterfall
@@ -44,14 +44,14 @@ inputSchema:
     - id: 6
       name: project_execution_readiness_survey_6
       label: Project Duration
-      hint: null
+      hint: Estimated total duration of the project in months, for example 6.
       type: number
       options: []
       required: true
     - id: 7
       name: project_execution_readiness_survey_7
       label: Project Status
-      hint: null
+      hint: Select the option that best describes the project right now.
       type: select_one
       options:
       - In Progress
@@ -62,77 +62,77 @@ inputSchema:
     - id: 8
       name: project_execution_readiness_survey_8
       label: Team Size
-      hint: null
+      hint: How many people are assigned to this project?
       type: number
       options: []
       required: true
     - id: 9
       name: project_execution_readiness_survey_9
       label: Project Lead's Email
-      hint: null
+      hint: Work email where the project lead can be reached.
       type: email
       options: []
       required: true
     - id: 10
       name: project_execution_readiness_survey_10
       label: Project Lead's Phone Number
-      hint: null
+      hint: Work phone number for the project lead, if you are happy to provide it.
       type: text
       options: []
       required: false
     - id: 11
       name: project_execution_readiness_survey_11
       label: Project Lead's Availability
-      hint: null
+      hint: Describe when the lead is available, for example full-time, part-time, or specific days each week.
       type: text
       options: []
       required: false
     - id: 12
       name: project_execution_readiness_survey_12
       label: Project Execution Date
-      hint: null
+      hint: The target date by which the project is expected to be executed or delivered.
       type: date
       options: []
       required: true
     - id: 13
       name: project_execution_readiness_survey_13
       label: Project Budget
-      hint: null
+      hint: Total approved budget for the project in your reporting currency, for example 50000.
       type: number
       options: []
       required: true
     - id: 14
       name: project_execution_readiness_survey_14
       label: Project Timeline
-      hint: null
+      hint: Summarize the key phases and milestones, with dates where possible.
       type: text
       options: []
       required: false
     - id: 15
       name: project_execution_readiness_survey_15
       label: Project Goals
-      hint: null
+      hint: List the main goals or success criteria for this project.
       type: text
       options: []
       required: false
     - id: 16
       name: project_execution_readiness_survey_16
       label: Project Risks
-      hint: null
+      hint: Note any known risks that could affect delivery, and how likely they are.
       type: text
       options: []
       required: false
     - id: 17
       name: project_execution_readiness_survey_17
       label: Project Challenges
-      hint: null
+      hint: Describe any resourcing, scheduling, or other challenges you anticipate.
       type: text
       options: []
       required: false
     - id: 18
       name: project_execution_readiness_survey_18
       label: Additional Comments
-      hint: null
-      type: note
+      hint: Add anything else the reviewer should know about readiness for this project.
+      type: text
       options: []
       required: false

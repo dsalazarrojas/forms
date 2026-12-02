@@ -1,52 +1,42 @@
-<thinking>
-
-This help guide will cover the dental implant consent form, ensuring that the user is aware of the form's purpose and has a clear understanding of each field's requirement and function.
-
-To complete this form, please follow these steps:
-
-1. Start by filling in the patient's name, address, contact number, date of birth, and medical insurance information (if applicable) on the first page.
-2. Next, provide the emergency contact information, including the contact's name, relationship, and phone number.
-3. On the second page, sign and date the form as the patient.
-4. The dentist and clinic will complete the rest of the form, including their name, title, contact information, and clinic details.
-5. Finally, both the patient and dentist must sign the form to complete the consent.
-
-Here is a detailed breakdown of each field:
+# Dental Implant Consent Form - Help Guide
 
 ## Purpose
-The dental implant consent form is a crucial document that captures the necessary information for dental implant procedures. This form ensures that both the patient and dentist are informed and agreed upon the process and details of the treatment.
+This form records a patient's consent to a dental implant procedure and captures the information a clinic needs to keep on file. It is completed by the patient and the treating dentist together: the patient provides identifying and contact details, chooses whether they consent to the procedure, and signs; the dentist confirms their own details, the clinic details, and signs as well. It collects the patient's name, address, date of birth, insurance provider, and emergency contact, the dentist's name and license information, the clinic's address and contact details, and the signatures and date of both parties.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1. **Page 1: Patient Information**
-	*   **Patient Name** (`patient_name`, `text`, required): Enter the patient's name.
-	*   **Patient Address** (`patient_address`, `text`, optional): Enter the patient's address.
-	*   **Contact Number** (`contact_number`, `text`, required): Enter the patient's contact number.
-	*   **Date of Birth** (`date_of_birth`, `date`, optional): Enter the patient's date of birth.
-	*   **Medical Insurance** (`medical_insurance`, `text`, optional): If the patient has medical insurance, enter the name of the insurance provider.
-	*   **Emergency Contact 1** (`emergency_contact1_name`, `text`, optional): Enter the name of the emergency contact.
-	*   **Relationship to Patient** (`emergency_contact1_relationship`, `text`, optional): Describe the relationship of the emergency contact to the patient.
-	*   **Contact Number of Emergency Contact 1** (`emergency_contact1_phone`, `text`, optional): Enter the phone number of the emergency contact.
-2. **Page 2: Patient Acknowledgement**
-	*   **Patient Signature** (`patient_signature`, `note`, required): Sign and date the form as the patient.
-3. **Page 3: Dentist and Clinic Details**
-	*   **Dentist Signature** (`dentist_signature`, `note`, required): Sign and date the form as the dentist.
-	*   **Date** (`date`, `date`, required): Enter the date of the consent.
-	*   **Dentist Name** (`dentist_name`, `text`, required): Enter the name of the dentist.
-	*   **Doctor Title** (`doctor_title`, `text`, required): Enter the title of the doctor.
-	*   **Doctor Name** (`doctor_name`, `text`, required): Enter the name of the doctor.
-	*   **Doctor Contact Number** (`doctor_contact_number`, `text`, required): Enter the contact number of the doctor.
-	*   **Doctor License Number** (`doctor_license_number`, `text`, required): Enter the license number of the doctor.
-	*   **Doctor Specialty** (`doctor_specialty`, `text`, required): Enter the specialty of the doctor.
-	*   **Doctor Email** (`doctor_email`, `email`, required): Enter the email of the doctor.
-	*   **Clinic Phone** (`clinic_phone`, `text`, required): Enter the phone number of the clinic.
-	*   **Clinic Fax** (`clinic_fax`, `text`, optional): Enter the fax number of the clinic.
-	*   **Clinic Address** (`clinic_address`, `text`, required): Enter the address of the clinic.
+1. The patient fills in **Patient Name**, **Patient Address**, **Contact Number**, and **Date of Birth**, and adds their **Medical Insurance Provider** if they have one.
+2. After discussing the procedure with the dentist, the patient selects one option in **Consent Decision** — this is the core of the form.
+3. The patient may provide an **Emergency Contact** name, relationship, and phone number.
+4. The dentist or clinic staff completes the **Dentist Name**, **Dentist License Number**, **Dentist Phone**, and **Clinic Address** and **Clinic Phone**, plus optional title, specialty, email, and fax.
+5. Both the patient and the dentist sign (**Patient Signature** and **Dentist Signature**) and set the **Consent Date**. The form should not be submitted until both signatures are present.
 
-## Tips
+## Field-by-Field Explanation
+* **Patient Name** (`patient_name`, `text`, required: true): Full legal name of the patient receiving the implant treatment.
+* **Patient Address** (`patient_address`, `text`, required: true): Current home address, for the consent record.
+* **Contact Number** (`contact_number`, `text`, required: true): Phone number where the clinic can reach the patient.
+* **Date of Birth** (`date_of_birth`, `date`, required: true): The patient's date of birth, used to confirm identity and eligibility.
+* **Medical Insurance Provider** (`medical_insurance`, `text`, required: false): The patient's insurance or dental plan provider, if any.
+* **Consent Decision** (`consent_decision`, `select_one`, required: true): Whether the patient consents to the procedure after discussing it with the dentist.
+* **Emergency Contact Name** (`emergency_contact_name`, `text`, required: false): Person to contact in an emergency, if provided.
+* **Emergency Contact Relationship** (`emergency_contact_relationship`, `text`, required: false): How the contact is related to the patient.
+* **Emergency Contact Phone** (`emergency_contact_phone`, `text`, required: false): Phone number for the emergency contact.
+* **Dentist Name** (`dentist_name`, `text`, required: true): The dentist who will perform or supervise the procedure.
+* **Dentist Title** (`dentist_title`, `text`, required: false): Professional title, for example DDS or DMD.
+* **Dentist License Number** (`dentist_license_number`, `text`, required: true): License number from the clinic record.
+* **Dentist Specialty** (`dentist_specialty`, `text`, required: false): Specialty such as oral surgery or prosthodontics, if applicable.
+* **Dentist Phone** (`dentist_phone`, `text`, required: true): Phone number for the dentist or clinic.
+* **Dentist Email** (`dentist_email`, `email`, required: false): Email for the dentist or clinic, if used for correspondence.
+* **Clinic Address** (`clinic_address`, `text`, required: true): Address of the clinic where the treatment will take place.
+* **Clinic Phone** (`clinic_phone`, `text`, required: true): Main phone number of the clinic.
+* **Clinic Fax** (`clinic_fax`, `text`, required: false): Fax number, if records are sent by fax.
+* **Patient Signature** (`patient_signature`, `text`, required: true): The patient's signature confirming the information is correct and the consent decision is their own.
+* **Dentist Signature** (`dentist_signature`, `text`, required: true): The dentist's signature confirming the procedure was discussed and the record is complete.
+* **Consent Date** (`consent_date`, `date`, required: true): The date both parties signed.
 
-*   Please fill out the form carefully and accurately to avoid errors.
-*   Ensure that both the patient and dentist sign and date the form.
-*   Review the form with the patient before completing it.
-*   Keep the original copy of the form for your records.
-
-Please review the form carefully and ask if you have any questions or concerns.
+## Before Publishing
+- This form captures information and records consent, but submitting it does not by itself make the treatment legally or medically valid. Informed consent comes from the discussion between dentist and patient; this form is the record of that decision. Review it with whoever carries professional or legal responsibility before using it as the official consent record for implant treatment.
+- Store submissions as protected health information. Consent forms contain identity, contact, and medical details, so the clinic's usual security and retention rules apply, and access should be restricted to staff who need it.
+- Require **Patient Name**, **Date of Birth**, **Consent Decision**, **Patient Signature**, **Dentist Signature**, and **Consent Date** in your publishing settings. Both signatures and the date must be present before the form is considered complete.
+- Do not claim this form is valid for minors or legally appointed representatives; those cases need different consent arrangements and should be handled by the clinic, not by changing this form.

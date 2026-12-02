@@ -1,81 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_agent_payment_portal
+    title: Real Estate Agent Payment Portal
     pages:
     - id: 1
-      name: real_estate_agent_payment_portal
-      label: ประก
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
       name: payment_amount
-      label: payment_amount
-      hint: null
+      label: Payment Amount
+      hint: Enter the exact amount received for this transaction
       type: number
       options: []
       required: true
-    - id: 3
+    - id: 2
       name: payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
+      label: Payment Method
+      hint: Select how the client submitted this payment
+      type: select_one
       options:
       - Online Payment
       - Bank Transfer
       - Cash
-      required: false
-    - id: 4
+      - Check
+      required: true
+    - id: 3
       name: agent_name
-      label: agent_name
-      hint: null
+      label: Agent Name
+      hint: Your full name as the agent recording the payment
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: client_name
+      label: Client Name
+      hint: Full name of the client making the payment
       type: text
       options: []
       required: true
     - id: 5
-      name: client_name
-      label: client_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
       name: transaction_date
-      label: transaction_date
-      hint: null
+      label: Transaction Date
+      hint: The date the payment was received
       type: date
       options: []
       required: true
-    - id: 7
+    - id: 6
       name: property_address
-      label: property_address
-      hint: null
+      label: Property Address
+      hint: Address of the property this payment relates to
       type: text
       options: []
       required: true
-    - id: 8
+    - id: 7
       name: payment_status
-      label: payment_status
-      hint: null
+      label: Payment Status
+      hint: Choose the current status of this payment
       type: select_one
       options:
       - Unpaid
       - Paid
       - Partially Paid
       required: true
-    - id: 9
+    - id: 8
       name: notes
-      label: notes
-      hint: null
+      label: Additional Notes
+      hint: Any extra context, such as reference numbers or follow-up reminders
       type: note
       options: []
-      required: true
-    - id: 10
-      name: payment_amount
-      label: payment_amount
-      hint: null
-      type: number
-      options: []
-      required: true
+      required: false

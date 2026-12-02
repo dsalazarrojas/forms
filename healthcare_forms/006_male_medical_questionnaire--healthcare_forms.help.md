@@ -1,52 +1,43 @@
 # Male Medical Questionnaire - Help Guide
 ## Purpose
-This form is designed to collect medical information from male patients.
+This questionnaire collects basic health information from male patients as part of a medical intake or routine assessment. Patients or clinic staff use it to record medical history, allergies, current medications, emergency contacts, and physical measurements such as height, weight, and body circumferences. The information gives care providers a starting picture of the patient before a consultation, so they can focus the visit on the right concerns.
 
 ## How To Complete This Form
-1. Begin by filling out the personal info section with your basic demographic information.
-2. Select your gender from the options provided.
-3. If you have any medical history, please describe it in the text area provided.
-4. If you have any allergies, select all that apply from the options provided.
-5. Enter your contact information for emergency purposes.
-6. If you have any existing medical conditions, select all that apply from the options provided.
-7. Enter any medication you are currently taking.
-8. Enter the date of your last medical check-up or health assessment.
-9. If you have a medical condition, select it from the options provided.
-10. Enter your blood pressure reading (if applicable).
-11. Enter your height measurement.
-12. Enter your weight measurement.
-13. Enter your body mass index (BMI) measurement.
-14. Enter your head circumference measurement.
-15. Enter your neck circumference measurement.
-16. Enter your waist circumference measurement.
-17. Enter your hip circumference measurement.
-18. Enter your body length measurement (in the selected units).
-19. Enter your body mass measurement (in the selected units).
-20. Enter your blood pressure reading (if applicable).
+To complete this form, follow these steps:
+
+1. Start with the personal information field and enter your name or patient ID so the form can be matched to your record.
+2. Select your gender as it appears in your records.
+3. Describe your medical history, then enter the date of your last checkup if you remember it.
+4. Select any allergies you have, and list any existing medical conditions and current medications.
+5. Provide contact information and an emergency contact.
+6. If a primary condition is the main reason for the visit, select it.
+7. Enter the physical measurements requested: blood pressure, height, weight, and the body measurements that apply to you.
+8. For any measurement that has a units question, enter the number first and then choose the unit used (for example, kilograms or pounds).
 
 ## Field-by-Field Explanation
-- **personal_info** (text, optional): Enter your basic demographic information.
-- **gender** (select_one, required): Select your gender from the options provided.
-- **medical_history** (text, optional): If you have any medical history, please describe it in this text area.
-- **medical_history_date** (date, optional): Enter the date of your last medical check-up or health assessment.
-- **allergies** (select_multiple, optional): Select all allergies that apply from the options provided.
-- **contact_info** (text, optional): Enter your contact information for emergency purposes.
-- **medical_conditions** (select_multiple, optional): Select all existing medical conditions that apply from the options provided.
-- **medication** (text, optional): Enter any medication you are currently taking.
-- **emergency_contact** (text, optional): Enter the contact information for your emergency contact.
-- **blood_pressure** (number, optional): Enter your blood pressure reading (if applicable).
-- **body_mass_index** (number, optional): Enter your body mass index (BMI) measurement.
-- **height** (number, optional): Enter your height measurement.
-- **weight** (number, optional): Enter your weight measurement.
-- **head_circumference** (number, optional): Enter your head circumference measurement.
-- **waist_circumference** (number, optional): Enter your waist circumference measurement.
-- **hip_circumference** (number, optional): Enter your hip circumference measurement.
-- **body_length** (number, optional): Enter your body length measurement.
-- **body_mass** (number, optional): Enter your body mass measurement.
-- **blood_pressure_units** (select_one, optional): Select the units for your blood pressure reading.
-- **body_mass_units** (select_one, optional): Select the units for your body mass measurement.
-- **neck_circumference** (number, optional): Enter your neck circumference measurement.
-- **hip_circumference** (number, optional): Enter your hip circumference measurement.
-- **height_units** (select_one, optional): Select the units for your height measurement.
-- **blood_pressure** (number, optional): Enter your blood pressure reading.
-- **body_length_units** (select_one, optional): Select the units for your body length measurement.
+- **Personal Information** (text, required): Your name or patient ID and date of birth.
+- **Gender** (single choice): Male or Female, as it appears in your records.
+- **Medical History** (text): Past illnesses, surgeries, or conditions relevant to your care.
+- **Date of Last Medical Checkup** (date): When you last had a checkup, if you know it.
+- **Allergies** (check all): Penicillin, sulfa, or other allergies.
+- **Contact Information** (text): A phone number or email where you can be reached.
+- **Existing Medical Conditions** (check all): Conditions you have been diagnosed with.
+- **Emergency Contact** (text): Someone to reach in an emergency, with a phone number.
+- **Current Medications** (text): Medications you take regularly, with doses if known.
+- **Primary Medical Condition** (single choice): The main reason for this visit, if applicable.
+- **Blood Pressure (Systolic)** (number): The top number of your blood pressure reading.
+- **Blood Pressure Units** (single choice): mmHg or inHg for the reading above.
+- **Height** (number): Your height in the unit chosen below.
+- **Weight** (number): Your weight in the unit chosen below.
+- **Body Mass Index (BMI)** (number): Your BMI if you know it, otherwise leave blank.
+- **Head / Neck / Waist / Hip Circumference** (number): Body measurements in centimeters, taken where described in the hint.
+- **Body Length** (number): Length measured lying down, in the unit selected.
+- **Body Length Units** (single choice): cm, m, or in.
+- **Body Mass** (number): Your weight in the unit selected.
+- **Body Mass Units** (single choice): kg or lbs.
+
+## Before publishing
+- This form collects personal health information. Keep completed questionnaires in a secure, access-controlled system and follow your organization's policies for storing and sharing patient data; do not store health information in unsecured email or spreadsheets.
+- The questionnaire is a data-collection tool, not a diagnosis or medical assessment. Do not add language suggesting the completed form is a medical clearance, and remind staff that clinical decisions must be made by qualified providers.
+- Several measurements (head, neck, waist, hip circumference) are specific to certain exams. Confirm which measurements your clinic actually needs and remove the rest so patients are not asked for unnecessary data.
+- The blood pressure field captures only the systolic (top) number. If your workflow also needs the diastolic (bottom) number, add a second field so the reading is clinically complete.

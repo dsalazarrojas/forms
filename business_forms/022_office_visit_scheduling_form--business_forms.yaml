@@ -1,188 +1,190 @@
 inputSchema:
   type: object
   properties:
-    title: office_visit_scheduling_form
+    title: Office Visit Scheduling Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, as you want it shown on the visitor record.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name, as you want it shown on the visitor record.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: A working email address where the office can send your visit confirmation.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: A phone number where the office can reach you about your visit.
       type: text
       options: []
       required: true
     - id: 5
       name: date
-      label: Date
-      hint: null
+      label: Visit Date
+      hint: The day you would like to visit the office.
       type: date
       options: []
       required: true
     - id: 6
       name: time
-      label: Time
-      hint: null
+      label: Visit Time
+      hint: The time you would like your visit to start.
       type: time
       options: []
       required: true
     - id: 7
       name: duration
-      label: Duration
-      hint: null
+      label: Visit Duration
+      hint: How long you expect the visit to last, for example 30 minutes or 1 hour.
       type: text
       options: []
       required: false
     - id: 8
       name: visit_reason
       label: Visit Reason
-      hint: null
+      hint: Briefly explain why you need to visit the office, for example a meeting, a document pickup, or an onboarding session.
       type: text
       options: []
       required: true
     - id: 9
       name: staff_name
-      label: Staff Name
-      hint: null
+      label: Staff Member to Meet
+      hint: The name of the staff member you are visiting, if you already know it.
       type: text
       options: []
       required: true
     - id: 10
       name: department
       label: Department
-      hint: null
+      hint: The department you are visiting, for example Human Resources or IT Support.
       type: text
       options: []
       required: true
     - id: 11
       name: schedule_visit
-      label: Schedule Visit
-      hint: null
-      type: select_multiple
+      label: Preferred Time of Day
+      hint: If you are flexible on the exact time, the part of the day that works best for you.
+      type: select_one
       options:
       - Morning
+      - Afternoon
       - Other
-      required: true
+      required: false
     - id: 12
       name: available_time_slots
       label: Available Time Slots
-      hint: null
+      hint: Choose a time slot from the list your contact offered you, if one was provided.
       type: select_one
       options:
       - 09:00 - 10:00
+      - 10:00 - 11:00
+      - 11:00 - 12:00
+      - 14:00 - 15:00
+      - 15:00 - 16:00
       - Other
-      required: true
+      required: false
     - id: 13
       name: preferred_language
       label: Preferred Language
-      hint: null
+      hint: The language you would prefer the office to use when communicating about your visit.
       type: select_one
       options:
       - English
+      - Spanish
+      - French
       - Other
       required: true
     - id: 14
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Anything else the office should know about your visit, such as accessibility needs or materials to prepare.
       type: text
       options: []
       required: false
     - id: 15
       name: visitor_type
       label: Visitor Type
-      hint: null
+      hint: Choose the option that best describes who you are visiting as, for example a customer, a business contact, or a student.
       type: select_one
       options:
       - Individual
+      - Business
+      - Student
       - Other
       required: false
     - id: 16
       name: staff_email
       label: Staff Email
-      hint: null
+      hint: The email address of the staff member you are meeting, if you have it.
       type: email
       options: []
       required: false
     - id: 17
       name: staff_phone
       label: Staff Phone
-      hint: null
+      hint: The phone number of the staff member you are meeting, if you have it.
       type: text
       options: []
       required: false
     - id: 18
-      name: staff_name
-      label: Staff Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
       name: staff_title
       label: Staff Title
-      hint: null
+      hint: The job title of the staff member you are meeting, for example Office Manager or Accountant.
       type: text
       options: []
-      required: true
-    - id: 20
+      required: false
+    - id: 19
       name: office_location
       label: Office Location
-      hint: null
+      hint: The building or address where the visit will take place, if you know it.
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: meeting_room
+      label: Meeting Room
+      hint: The name or number of the room where the meeting will be held, if it has been assigned.
       type: text
       options: []
       required: false
     - id: 21
-      name: meeting_room
-      label: Meeting Room
-      hint: null
+      name: conference_room
+      label: Conference Room
+      hint: The name of the conference room booked for the visit, if one was reserved.
       type: text
       options: []
       required: false
     - id: 22
-      name: conference_room
-      label: Conference Room
-      hint: null
+      name: meeting_equipment
+      label: Meeting Equipment
+      hint: Any equipment you will need for the meeting, for example a projector or a video call unit.
       type: text
       options: []
       required: false
     - id: 23
-      name: meeting_equipment
-      label: Meeting Equipment
-      hint: null
+      name: parking_info
+      label: Parking Information
+      hint: Whether you will arrive by car and any parking instructions you should know, such as visitor bays or permit requirements.
       type: text
       options: []
       required: false
     - id: 24
-      name: parking_info
-      label: Parking Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: emergency_contact
       label: Emergency Contact
-      hint: null
+      hint: A name and phone number for someone to contact in case of an emergency during your visit.
       type: text
       options: []
       required: false

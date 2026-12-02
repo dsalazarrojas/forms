@@ -12,66 +12,119 @@
 inputSchema:
   type: object
   properties:
-    title: wayland-conference-registration-form-andrew-jimenez
+    title: Wayland Conference Registration
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: personal_info
-      label: Personal Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_method
-      label: Contact Method
-      hint: null
-      type: select_one
-      options:
-      - I Agree
-      - I do not Agree
-      required: true
-    - id: 4
-      name: name
+      name: full_name
       label: Full Name
-      hint: null
+      hint: Your name as it should appear on your badge.
       type: text
       options: []
       required: true
-    - id: 5
+    - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where your confirmation, schedule updates, and joining instructions are sent.
       type: email
       options: []
       required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional - used only for urgent conference-day notices.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: organization
+      label: Company Or Organization
+      hint: Who you are attending on behalf of; write "Independent" if none.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: job_title
+      label: Job Title
+      hint: Shown on your badge to make networking easier.
+      type: text
+      options: []
+      required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
       name: role
-      label: Role
-      hint: null
+      label: Participation Role
+      hint: How you are taking part in the conference.
       type: select_one
       options:
       - Attendee
-      - Speaker
-      - Sponsor
+      - Speaker or presenter
+      - Sponsor or exhibitor
+      - Press or media
+      - Volunteer
       required: true
+    - id: 7
+      name: attendance_plan
+      label: Attendance Plan
+      hint: Whether you will attend the full conference or just one day.
+      type: select_one
+      options:
+      - Full conference
+      - Single day only
+      required: true
+    - id: 8
+      name: attendance_day
+      label: Which Day
+      hint: If attending one day only, tell us the date you plan to come.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: session_interests
+      label: Session Types Of Interest
+      hint: Choose all that apply so we can plan room assignments and send relevant follow-ups.
+      type: select_multiple
+      options:
+      - Keynotes
+      - Hands-on workshops
+      - Panel discussions
+      - Networking sessions
+      - Exhibitor hall
+      required: false
+    - id: 10
+      name: first_time_attending
+      label: First Time Attending
+      hint: First-timers are invited to the welcome orientation.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 11
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: For catered meals and breaks; leave blank if none.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Anything the organizers can arrange so the venue and sessions work for you.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: marketing_consent
+      label: Future Event Updates
+      hint: Whether we may email you about future conferences after this one.
+      type: select_one
+      options:
+      - Yes, keep me informed
+      - No, this event only
+      required: false
+    - id: 14
+      name: questions_or_requests
+      label: Questions Or Special Requests
+      hint: Anything else the organizers should know before the conference.
+      type: text
+      options: []
+      required: false

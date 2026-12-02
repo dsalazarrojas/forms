@@ -1,27 +1,40 @@
-# team_practice_gear_reorder_form - Help Guide
+# Team Practice Gear Reorder Form - Help Guide
 ## Purpose
-This form is for team members to reorder practice equipment that they need for their practice sessions. 
+This form lets players and coaches request a reorder of practice equipment for their team. It collects who is requesting the gear, which team it is for, the equipment and quantity needed, and how and when it should be delivered. The person who manages team equipment uses the submitted requests to place the order with suppliers.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Review the options for the equipment you need in the "practice_equipment_needs" field.
-2. Select the correct options that apply to you.
-3. Enter your name in the "player_name" field.
-4. Enter your phone number in the "player_phone" field (optional).
-5. Specify your delivery preference in the "delivery_preference" field (optional).
-6. Enter the address where you'd like to receive your reordered equipment (optional).
-7. Enter the item you'd like to reorder in the "reorder_item" field.
-8. Specify the quantity of the item you'd like to reorder.
-9. If you know the ID of the item you'd like to reorder, enter it in the "reorder_item_id" field (optional).
-10. Review your form for any errors before submitting.
+To complete this form, please follow these steps:
+
+1. Enter your name and a contact phone number in **Requester Name** and **Contact Phone**.
+2. Name the team or squad in **Team Name**.
+3. Specify the equipment in **Equipment to Reorder** and include the **Item Number or SKU** if you know it.
+4. Enter the **Quantity Needed** - a number only, so double-check it before submitting.
+5. Choose **When Needed** to indicate the urgency.
+6. Select your **Delivery Preference**, and if you chose home delivery, add the **Delivery Address**.
+7. Use **Additional Notes** for any special instructions.
 
 ## Field-by-Field Explanation
 
-* **practice_equipment_needs** (`select_one`, required: false): Choose the equipment you need for your practice sessions. Please select the options that apply to you.
-* **player_name** (`text`, required: false): Enter your name.
-* **player_phone** (`text`, required: false): Enter your phone number.
-* **delivery_preference** (`select_one`, required: false): Choose your delivery preference.
-* **delivery_address** (`text`, required: false): Enter the delivery address where you'd like to receive your reordered equipment.
-* **reorder_item** (`text`, required: false): Enter the name of the equipment you'd like to reorder.
-* **quantity** (`number`, required: false): Specify the quantity of the equipment you'd like to reorder.
-* **reorder_item_id** (`text`, required: false): If you know the ID of the equipment, enter it here.
+- **Requester Name**: The player or coach requesting the gear, so the equipment manager knows who to follow up with.
+- **Contact Phone**: Used only if there is a question about the order.
+- **Team or Squad**: Which group the gear is for.
+- **Equipment to Reorder**: The item your team needs restocked.
+- **Item Number or SKU**: The catalog identifier, if available, to help order the exact item.
+- **Quantity Needed**: The number of units required.
+- **When Needed**: The deadline that drives the order.
+- **Delivery Preference**: How you want to receive the gear.
+- **Delivery Address**: Only needed for home delivery; for team or pickup options, leave it blank.
+- **Additional Notes**: Size, brand, or timing details that matter for the order.
+
+## Tips
+
+- Include the SKU whenever you can - it prevents ordering the wrong variant or size.
+- If you are not sure of the quantity, check with your coach or equipment manager before submitting.
+- One request per item keeps orders easy to track; submit separate requests for different equipment.
+
+## Before Publishing
+
+- **Confirm the approval workflow**: This form records a request, not a confirmed purchase. Decide who reviews and approves reorders (coach, manager, or budget holder) and make sure that process is in place before going live.
+- **Check stock and pricing assumptions**: Do not promise that items are in stock or that orders will arrive by a certain date - that depends on your supplier and budget. The **When Needed** field is a request deadline, not a guarantee.
+- **Budget and quantities**: Team gear costs money. If there is a per-request budget or quantity limit, state it in the form introduction and consider making **Quantity Needed** a bounded choice.
+- **Delivery policy**: Confirm how home delivery addresses are handled and stored, and whether your team actually ships to players' homes before offering that option.

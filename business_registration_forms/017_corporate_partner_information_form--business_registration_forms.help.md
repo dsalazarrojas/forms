@@ -1,59 +1,39 @@
-# corporate_partner_information_form - Help Guide
+# Corporate Partner Information - Help Guide
 ## Purpose
-The corporate partner information form is designed to collect essential details from corporate partners, including their name, contact information, and agreement status. This form ensures that all corporate partners are properly registered and informed about the terms of service and privacy policy.
+This form registers a corporate partner by collecting company details, primary contact information, and agreement acceptance. It is used by prospective partners and business development teams during onboarding or annual record updates. The form captures legal identity, industry, contact channels, and the status of partnership terms so both parties have a shared record before work begins.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your first and last name in the "First Name" and "Last Name" fields, respectively.
-2. Select your company type from the "Company Type" dropdown menu.
-3. Choose your industry from the "Industry" field by selecting one or multiple options.
-4. Enter your company's address in the "Address" field.
-5. Enter your company's ZIP code in the "ZIP" field.
-6. Enter your email address in the "Email" field.
-7. Enter your phone number in the "Phone" field.
-8. Enter your company's website in the "Website" field.
-9. Enter the name of the contact person in the "Contact Person" field.
-10. Enter your job title in the "Job Title" field.
-11. Enter your department in the "Department" field.
-12. Select your role from the "Role" dropdown menu.
-13. Enter your fax number in the "Fax" field.
-14. Enter the date and time of the agreement in the "Date" and "Time" fields, respectively.
-15. Enter any additional notes in the "Note" field.
-16. Indicate if the agreement has been signed by selecting "True" in the "Agreement Signed" field.
-17. Confirm acceptance of the terms of service by selecting "Terms and Conditions" or "Acceptance of Terms" in the "Terms of Service" field.
-18. Confirm acceptance of the privacy policy by selecting "Privacy and Data Security" or "Acceptance of Privacy" in the "Privacy Policy" field.
-19. Enter the agreement date in the "Agreement Date" field.
-20. Enter the agreement time in the "Agreement Time" field (if applicable).
-21. Enter any additional notes about the agreement in the "Agreement Note" field.
-22. Enter the date the agreement was signed in the "Agreement Signed Date" field (if applicable).
-23. Enter the time the agreement was signed in the "Agreement Signed Time" field (if applicable).
+1. Enter the Primary Contact First and Last Name, Company Legal Name, Company Type, and Industry, then add Business Address, ZIP or Postal Code, Work Email Address, and Phone.
+2. Complete the Company Website, Additional Contact Person, Job Title, Department, Role in Partnership, and Fax Number if applicable.
+3. Enter the Submission Date and Time, add General Notes, then set the Partnership Agreement Status, Terms of Service Acceptance, and Privacy Policy Acceptance. Add the Agreement Effective Date and Notes and the Authorized Signatory Name and Title before submitting.
 
 ## Field-by-Field Explanation
+* **First Name** (`first_name`, text, required): Primary contact first name.
+* **Last Name** (`last_name`, text, required): Primary contact last name.
+* **Company Legal Name** (`company_name`, text, required): Full legal entity name.
+* **Company Type** (`company_type`, select_one, optional): Corporation, Limited Liability Company (LLC), Partnership, Nonprofit, or Other.
+* **Industry** (`industry`, select_multiple, optional): Finance, Technology, Healthcare, Manufacturing, Retail and Consumer Goods, Education, Professional Services, or Other.
+* **Business Address** (`address`, text, optional): Main street address with city and state or region.
+* **ZIP or Postal Code** (`zip_code`, text, optional): Postal code for the business address.
+* **Work Email Address** (`email`, email, required): Primary email for partnership correspondence.
+* **Business Phone Number** (`phone`, text, optional): Primary phone with country code if needed.
+* **Company Website** (`website`, text, optional): Full URL (https://example.com).
+* **Additional Contact Person** (`contact_person`, text, optional): Secondary contact if different from primary.
+* **Job Title** (`job_title`, text, optional): Title of the primary contact.
+* **Department** (`department`, text, optional): Owning department (e.g., Business Development).
+* **Role in Partnership** (`role`, select_one, optional): CEO, COO, Director, Partnership Manager, Authorized Representative, or Other.
+* **Fax Number** (`fax`, text, optional): Fax if used; otherwise blank.
+* **Submission Date** (`submission_date`, date, required): Date of this submission.
+* **Submission Time** (`submission_time`, time, optional): Time of submission.
+* **General Notes** (`general_notes`, note, optional): Context such as referral source or expected start date.
+* **Partnership Agreement Status** (`agreement_status`, select_one, required): Signed, Pending Signature, Under Review, or Not Applicable.
+* **Terms of Service Acceptance** (`terms_acceptance`, select_one, required): Accepted, Not Accepted, or Pending Review.
+* **Privacy Policy Acceptance** (`privacy_acceptance`, select_one, required): Accepted, Not Accepted, or Pending Review.
+* **Agreement Effective Date** (`agreement_date`, date, optional): When the agreement takes effect.
+* **Agreement Effective Time** (`agreement_time`, time, optional): Effective time if specified.
+* **Agreement Notes** (`agreement_notes`, note, optional): Notes on negotiated terms.
+* **Authorized Signatory Name** (`authorized_signatory_name`, text, optional): Signatory if different from primary contact.
+* **Authorized Signatory Title** (`authorized_signatory_title`, text, optional): Title of the signatory.
 
-* **First Name** (`First Name`, text, required): Enter your first name.
-* **Last Name** (`Last Name`, text, required): Enter your last name.
-* **Company** (`Company`, text, optional): Enter your company's name.
-* **Company Type** (`Company Type`, select_one, optional): Select the type of company you represent (Limited, Unlimited, Other).
-* **Industry** (`Industry`, select_multiple, required): Choose one or multiple industries related to your company.
-* **Address** (`Address`, text, optional): Enter your company's address.
-* **ZIP** (`ZIP`, number, optional): Enter your company's ZIP code.
-* **Email** (`Email`, email, optional): Enter your email address.
-* **Phone** (`Phone`, text, optional): Enter your phone number.
-* **Website** (`Website`, text, optional): Enter your company's website URL.
-* **Contact Person** (`Contact Person`, text, optional): Enter the name of the contact person.
-* **Job Title** (`Job Title`, text, optional): Enter your job title.
-* **Department** (`Department`, text, optional): Enter your department.
-* **Role** (`Role`, select_one, optional): Select your role (CEO, COO, Other).
-* **Fax** (`Fax`, text, optional): Enter your fax number.
-* **Date** (`Date`, date, optional): Enter the date of the agreement.
-* **Time** (`Time`, time, optional): Enter the time of the agreement.
-* **Note** (`Note`, note, optional): Enter any additional notes.
-* **Agreement Signed** (`Agreement Signed`, select_one, required): Indicate if the agreement has been signed.
-* **Terms of Service** (`Terms of Service`, select_multiple, required): Confirm acceptance of the terms of service.
-* **Privacy Policy** (`Privacy Policy`, select_multiple, required): Confirm acceptance of the privacy policy.
-* **Agreement Date** (`Agreement Date`, date, required): Enter the date of the agreement.
-* **Agreement Time** (`Agreement Time`, time, optional): Enter the time of the agreement.
-* **Agreement Note** (`Agreement Note`, note, optional): Enter any additional notes about the agreement.
-* **Agreement Signed Date** (`Agreement Signed Date`, date, optional): Enter the date the agreement was signed.
-* **Agreement Signed Time** (`Agreement Signed Time`, time, optional): Enter the time the agreement was signed.
+## Before Publishing
+Link the Terms of Service and Privacy Policy acceptance fields to your actual published documents and version dates — do not collect acceptance without providing the documents and a way to record which version was accepted. Decide whether a wet or electronic signature is required beyond this form, and clarify that submitting information does not by itself create a binding partnership until countersigned through your formal contracting process. Limit access to partner personal data, define retention, and note that the information will be used only for partnership administration and communications in line with your privacy notice.

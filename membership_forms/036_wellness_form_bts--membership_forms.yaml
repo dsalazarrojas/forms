@@ -1,200 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: Wellness Form BTS
+    title: Wellness Membership Registration Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where you want membership confirmations sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter the best phone number to reach you about your membership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: select_one
-      label: Select One
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: text
-      label: Text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: integer
-      label: Integer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: decimal
-      label: Decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: date
-      label: Date
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth. Some programs have age requirements.
       type: date
       options: []
-      required: false
-    - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      required: true
+    - id: 5
+      name: membership_type
+      label: Membership Type
+      hint: Select the membership you are interested in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: category
-      label: Category
-      hint: null
+      - Basic
+      - Standard
+      - Premium
+      - Family
+      - Corporate
+      required: true
+    - id: 6
+      name: primary_goal
+      label: Primary Wellness Goal
+      hint: Choose the goal you most want to work toward.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: assigned_tool2
-      label: Assigned Tool 2
-      hint: null
+      - Weight management
+      - Stress reduction
+      - Improved fitness
+      - Better sleep
+      - General well-being
+      required: true
+    - id: 7
+      name: current_activity_level
+      label: Current Activity Level
+      hint: Describe your typical activity over a normal week.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Sedentary
+      - Lightly active
+      - Moderately active
+      - Very active
       required: false
-    - id: 18
-      name: category2
-      label: Category 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: description2
-      label: Description 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: output_file2
-      label: Output File 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: select_one2
-      label: Select One 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: select_multiple2
-      label: Select Multiple 2
-      hint: null
+    - id: 8
+      name: health_conditions
+      label: Health Conditions to Consider
+      hint: Select any conditions you want our team to be aware of when recommending activities. This is not a medical assessment.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - None
+      - High blood pressure
+      - Diabetes
+      - Asthma
+      - Joint or back problems
+      - Other
       required: false
-    - id: 23
-      name: form_id2
-      label: Form ID 2
-      hint: null
-      type: text
+    - id: 9
+      name: how_did_you_hear
+      label: How Did You Hear About Us?
+      hint: Select how you learned about our wellness program.
+      type: select_one
+      options:
+      - Friend or family
+      - Social media
+      - Online search
+      - Workplace program
+      - Other
+      required: false
+    - id: 10
+      name: preferred_contact_time
+      label: Preferred Contact Time
+      hint: Choose when you prefer to be contacted about next steps.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      required: false
+    - id: 11
+      name: comments
+      label: Additional Comments
+      hint: Add anything else you would like us to know.
+      type: note
       options: []
-      required: false
-    - id: 24
-      name: category2
-      label: Category 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

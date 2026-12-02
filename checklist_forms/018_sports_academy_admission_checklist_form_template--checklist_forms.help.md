@@ -1,31 +1,44 @@
-# sports_academy_admission_checklist_form_template - Help Guide
+# Sports Academy Admission Checklist — Help Guide
+
 ## Purpose
-This form template is designed to assist sports academies in the process of gathering necessary information from students and their parents before admission. It helps to ensure that all relevant details are collected in a structured and organized manner, reducing the likelihood of missing important information.
+This checklist keeps a youth sports admission from stalling: one form covers the athlete's details, guardian contacts, emergency contacts, health notes, required documents, trial preferences, and payment arrangement. Front-desk staff use the completed form to verify that every enrollment requirement is met before the athlete's first session. It is written for academies enrolling school-age children, so a parent or legal guardian fills it out on the athlete's behalf.
 
 ## How To Complete This Form
 
-1. Begin by filling in the introduction page, if you wish to provide context or a brief welcome message.
-2. On the next page, enter the relevant details about the sports academy, such as its name, location, contact information, and any additional information you deem necessary to share with applicants.
-3. On the following page, provide your personal information as a student, including your name, contact details, and any other relevant details that you feel is necessary to share.
-4. If you are a parent, please enter your personal information and that of your child on the next page.
-5. On the following page, provide emergency contact information for the student, including name, contact information, and relationship to the student.
-6. The next page is for medical information, such as any allergies or medical conditions that may impact the student's participation in sports activities.
-7. The following page is for student details, including name, date of birth, contact information, and any other relevant details that you feel is necessary to share.
-8. On this page, please describe any requirements that must be met for admission to the sports academy, such as prerequisites or eligibility criteria.
-9. On the last page, confirm your payment information, including payment method and amount.
-10. Finally, read and agree to the terms and conditions of the sports academy, which outlines the rules and expectations for participation.
+1. Choose the program you are applying for.
+2. Enter the athlete's full legal name and date of birth.
+3. Add the parent or guardian's name, email, and daytime phone.
+4. Name an emergency contact the academy can call if you cannot be reached.
+5. Answer the health question and add any notes coaches should know about.
+6. Tick every document you are submitting with the application.
+7. Pick a preferred trial date if you have one in mind.
+8. Tell us how the registration fee will be paid.
+9. Answer the photo and video consent question.
+10. Read and accept the academy terms to finish.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (Page 1, text): A brief welcome message or context about the sports academy.
-* **Sports Academy Info** (Page 2, text): Information about the sports academy, including its name, location, contact details, and any other relevant information.
-* **Personal Info** (Page 3, text, required): Student's name, contact details, and any other relevant personal information.
-* **Parent Info** (Page 4, text, optional): Parent's name, contact information, and any other relevant personal information about themselves and their child.
-* **Emergency Contact Info** (Page 5, text): Emergency contact information for the student, including name, contact information, and relationship to the student.
-* **Medical Info** (Page 6, text): Medical information about the student, including any allergies or medical conditions that may impact their participation in sports activities.
-* **Student Details** (Page 7, text, required): Student's name, date of birth, contact information, and any other relevant details.
-* **Admission Requirements** (Page 8, text, optional): Requirements that must be met for admission to the sports academy, such as prerequisites or eligibility criteria.
-* **Payment Info** (Page 9, text): Information about payment method and amount for the sports academy's programs or services.
-* **Terms and Conditions** (Page 10, text): A statement outlining the rules and expectations for participation in the sports academy, which includes liability waiver, consent, and other relevant agreements.
+* **Which program are you applying for?** (choose one, required): The academy program this admission covers, such as soccer, swimming, or the multi-sport foundation program.
+* **Athlete's full legal name** (text, required): First and last name exactly as written on the birth certificate or school ID, so records match official documents.
+* **Athlete's date of birth** (date, required): Determines the age group and training squad placement.
+* **Parent or guardian full name** (text, required): The adult responsible for this application and for fees.
+* **Parent or guardian email** (email, required): Admission decisions, trial schedules, and payment receipts are sent to this address.
+* **Parent or guardian phone** (text, required): Best daytime number, including area code.
+* **Emergency contact name** (text, required): Who the academy calls first if your child is injured and you cannot be reached.
+* **Emergency contact phone** (text, required): A number answered during training hours, including area code.
+* **Relationship to the athlete** (choose one, required): How the emergency contact is related to your child.
+* **Known medical conditions** (choose one, required): Conditions coaching staff should know about so sessions can be planned safely; choose "None" if there are none.
+* **Health notes for coaches** (text, optional): If you selected a condition, describe triggers, medication, and what coaches should do in an emergency.
+* **Documents included with this application** (choose any, required): Tick every item you are handing in, such as the birth certificate copy, photo, report card, doctor's clearance note, or proof of address.
+* **Preferred trial session date** (date, optional): Your preferred tryout date; the academy confirms the final slot by email.
+* **How will the registration fee be paid?** (choose one, required): Whether you have paid online, will pay at the front desk, or are requesting a fee waiver.
+* **Photo and video consent** (choose one, optional): Whether the academy may photograph or film your child during training for newsletters and social media.
+* **Academy terms and conditions** (choose one, required): Confirms you have read and accept the code of conduct, pickup policy, and liability waiver.
 
-Note that this form template has no affiliation or endorsement from other form platforms, but has been designed to provide a useful tool for sports academies to collect necessary information from applicants in a structured and organized manner.
+## Before Publishing
+
+- Replace the sample program list with your academy's real programs, age groups, and season dates.
+- Point families to your actual price sheet or payment link; this form records the payment arrangement, it does not process money.
+- Have your own lawyer or insurer review the terms, liability waiver, and consent wording before publishing — this template is not legal advice and is not tailored to any jurisdiction's youth-sports or data-protection rules.
+- Decide who can view the health answers, and limit access to head coaches or medical staff rather than the whole club.
+- Attach or link the full terms document so the acceptance answer refers to something families can actually read.

@@ -15,93 +15,83 @@ inputSchema:
     title: Smart Water Usage Report Request Form
     pages:
     - id: 1
-      name: report_request
-      label: Report Request
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: report_period
-      label: Report Period
-      hint: null
-      type: select_multiple
-      options:
-      - January
-      - February
-      - March
-      - April
-      - May
-      - June
-      - July
-      - August
-      - September
-      - October
-      - November
-      - December
-      required: false
+      name: requester_email
+      label: Requester Email Address
+      hint: Email address where the report should be delivered.
+      type: email
+      options: []
+      required: true
     - id: 3
+      name: property_address
+      label: Property Address
+      hint: Street address of the property whose water usage should be reported.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: property_type
       label: Property Type
-      hint: null
+      hint: Whether the property is residential, commercial, or industrial.
       type: select_one
       options:
       - Residential
       - Commercial
       - Industrial
-      required: false
-    - id: 4
-      name: reporting_period
-      label: Reporting Period
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 5
       name: report_start_date
       label: Report Start Date
-      hint: null
+      hint: First day of the period the report should cover.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: report_end_date
       label: Report End Date
-      hint: null
+      hint: Last day of the period the report should cover.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: report_frequency
       label: Report Frequency
-      hint: null
+      hint: How often this report should be generated, if it is a recurring request.
       type: select_one
       options:
+      - One-time
       - Daily
       - Weekly
       - Monthly
       - Quarterly
-      - Semi-annually
-      - Annually
       required: false
     - id: 8
-      name: report_notes
-      label: Report Notes
-      hint: null
-      type: note
-      options: []
+      name: report_format
+      label: Preferred Report Format
+      hint: The file format you want for the report.
+      type: select_one
+      options:
+      - PDF
+      - Excel
+      - CSV
       required: false
     - id: 9
-      name: property_address
-      label: Property Address
-      hint: null
+      name: property_manager_name
+      label: Property Manager Name
+      hint: Name of the property manager, if different from the requester.
       type: text
       options: []
       required: false
     - id: 10
-      name: property_manager_name
-      label: Property Manager Name
-      hint: null
-      type: text
+      name: report_notes
+      label: Report Notes
+      hint: Any additional details, such as which meter or building the report should cover.
+      type: note
       options: []
       required: false

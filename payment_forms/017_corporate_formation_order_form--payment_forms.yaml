@@ -1,193 +1,162 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_formation_order_form
+    title: Corporate Formation Order Form
     pages:
     - id: 1
       name: company_name
       label: Company Name
-      hint: null
+      hint: Enter the company name exactly as it should appear on formation documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: address
-      label: address
-      hint: null
+      label: Registered Address
+      hint: Enter the street address the company will use for official records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: city
       label: City
-      hint: null
+      hint: Enter the city of the company's registered address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: state
       label: State
-      hint: null
+      hint: Enter the state where the company will be formed or registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: zip_code
-      label: Zip Code
-      hint: null
+      label: ZIP Code
+      hint: Enter the ZIP or postal code of the company's registered address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: formation_type
       label: Formation Type
-      hint: Select the type of corporate formation
+      hint: Select whether you are forming a new entity, registering an existing one, or setting up a non-profit.
       type: select_one
       options:
-      - Formation of an existing corporation
       - Formation of a new corporation
+      - Formation of an existing corporation
       - Formation of a non-profit
-      required: false
+      required: true
     - id: 7
-      name: payment_method
-      label: Payment Method
-      hint: Select the payment method
-      type: select_one
-      options:
-      - Credit Card
-      - Bank Account
-      - Check or Money Order
-      required: false
-    - id: 8
-      name: amount
-      label: Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: payment_time
-      label: Payment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: fax
-      label: Fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: company_type
       label: Company Type
-      hint: Select the type of company
+      hint: Select the legal structure you want to set up.
       type: select_one
       options:
       - Corporation
       - LLC
       - Sole Proprietorship
-      required: false
-    - id: 15
+      required: true
+    - id: 8
       name: officers
-      label: Officers
-      hint: List the company officers
+      label: Officers to Appoint
+      hint: Select every officer position the company will appoint at formation.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - President
+      - Vice President
+      - Secretary
+      - Treasurer
+      - Director
+      - CEO
       required: false
-    - id: 16
+    - id: 9
       name: order_date
       label: Order Date
-      hint: null
+      hint: Enter the date the order was placed.
       type: date
+      options: []
+      required: true
+    - id: 10
+      name: email
+      label: Contact Email
+      hint: Enter a valid email address for order updates and correspondence.
+      type: email
+      options: []
+      required: true
+    - id: 11
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where the company can be reached about this order.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: payment_method
+      label: Payment Method
+      hint: Select how the formation fee will be paid.
+      type: select_one
+      options:
+      - Credit Card
+      - Bank Account
+      - Check or Money Order
+      required: true
+    - id: 13
+      name: amount
+      label: Order Amount
+      hint: Enter the total amount charged for the formation order.
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: payment_date
+      label: Payment Date
+      hint: Enter the date the payment was received.
+      type: date
+      options: []
+      required: false
+    - id: 15
+      name: payment_time
+      label: Payment Time
+      hint: Enter the time the payment was received.
+      type: time
+      options: []
+      required: false
+    - id: 16
+      name: comments
+      label: Comments
+      hint: Enter any notes or special requests about the order, such as expedited filing.
+      type: note
       options: []
       required: false
     - id: 17
       name: submitted
-      label: Submitted
-      hint: Has this order been submitted?
+      label: Order Submitted
+      hint: Select Yes once the order has been submitted for processing.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 18
       name: submitted_date
       label: Submitted Date
-      hint: null
+      hint: Enter the date the order was submitted, if it has been submitted.
       type: date
       options: []
       required: false
     - id: 19
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: submitted_by
+      label: Submitted By
+      hint: Enter the name of the staff member who submitted the order.
+      type: text
       options: []
       required: false
     - id: 20
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitted_date_time
-      label: Submitted Date Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: submitted_date_time
-      label: Submission Date Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: submission_date_time
-      label: Submission Date Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
       name: payment_status
       label: Payment Status
-      hint: Select the payment status
+      hint: Select the current status of the order payment.
       type: select_one
       options:
       - Payment Pending

@@ -1,95 +1,64 @@
 inputSchema:
   type: object
   properties:
-    title: self_love_experience_rsvp
+    title: Self-Love Experience RSVP
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: We will send your confirmation and event details to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Best number to reach you if the schedule changes.
       type: text
       options: []
       required: false
     - id: 5
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: rsvp_response
+      label: RSVP Response
+      hint: Will you attend the Self-Love Experience?
+      type: select_one
+      options:
+      - Yes, I will attend
+      - Maybe, I will confirm later
+      - No, I cannot attend
+      required: true
     - id: 6
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
+      name: guest_details
+      label: Guest Details
+      hint: Enter the names of any guests attending with you.
+      type: text
       options: []
       required: false
     - id: 7
-      name: event_time_end
-      label: Event Time End
-      hint: null
-      type: time
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: Let us know about any dietary needs we should arrange for.
+      type: text
       options: []
       required: false
     - id: 8
-      name: rsvp_status
-      label: RSVP Status
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Maybe
-      required: false
-    - id: 9
-      name: guest_details
-      label: Guest Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: special_requests
       label: Special Requests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: rsvp_status
-      label: RSVP Status
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Maybe
-      required: false
-    - id: 12
-      name: first_name_2
-      label: First Name
-      hint: null
+      hint: Accessibility needs, questions, or anything else the organizers should know.
       type: text
       options: []
       required: false

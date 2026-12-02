@@ -1,195 +1,137 @@
 inputSchema:
   type: object
   properties:
-    title: jewelry-appraisal-form
+    title: Jewelry Appraisal Form
     pages:
     - id: 1
-      name: item_information
-      label: item information
-      hint: null
+      name: client_full_name
+      label: Full Name
+      hint: Enter your full name as the person requesting the appraisal.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: item_description
-      label: description
-      hint: null
-      type: text
+      name: client_email
+      label: Email Address
+      hint: Appraisal updates and the completed report will be sent here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: weight
-      label: weight
-      hint: null
-      type: number
+      name: client_phone
+      label: Phone Number
+      hint: Best number to discuss the piece or schedule a viewing.
+      type: text
       options: []
       required: false
     - id: 4
+      name: item_type
+      label: Jewelry Item Type
+      hint: Select the type of item to be appraised.
+      type: select_one
+      options:
+      - Ring
+      - Necklace
+      - Bracelet
+      - Earrings
+      - Brooch or Pin
+      - Watch
+      - Other
+      required: true
+    - id: 5
+      name: item_description
+      label: Item Description
+      hint: Briefly describe the piece, e.g., yellow gold ring with oval center stone.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: metal_type
+      label: Metal Type
+      hint: If known, select the metal. Choose Unknown if unsure.
+      type: select_one
+      options:
+      - Yellow Gold
+      - White Gold
+      - Rose Gold
+      - Platinum
+      - Silver
+      - Unknown
+      required: false
+    - id: 7
+      name: gemstone_type
+      label: Primary Gemstone Type
+      hint: Enter the main stone, e.g., diamond, ruby, sapphire, emerald, or Unknown.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: gemstone_carat
+      label: Gemstone Carat Weight
+      hint: Enter total carat weight if known, numbers only. Leave blank if unknown.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: gemstone_clarity
+      label: Gemstone Clarity
+      hint: Select clarity if documented on a grading report.
+      type: select_one
+      options:
+      - Not Documented
+      - IF - Internally Flawless
+      - VVS
+      - VS
+      - SI
+      - I
+      required: false
+    - id: 10
+      name: gemstone_color
+      label: Gemstone Color Grade
+      hint: Select color grade if documented. Otherwise choose Not Documented.
+      type: select_one
+      options:
+      - Not Documented
+      - D-E (Colorless)
+      - F-G (Near Colorless)
+      - H-J (Near Colorless)
+      - K-M (Faint)
+      - Other
+      required: false
+    - id: 11
       name: gemstone_quality
-      label: gemstone quality
-      hint: null
+      label: Overall Condition
+      hint: How would you describe the piece's condition?
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
-      required: false
-    - id: 5
-      name: appraisal_date
-      label: appraisal date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: appraised_value
-      label: appraised value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: assessor_name
-      label: assessor name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: assessor_note
-      label: assessor note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: certification
-      label: certification
-      hint: null
+      - Needs Repair
+      required: true
+    - id: 12
+      name: appraisal_purpose
+      label: Purpose of Appraisal
+      hint: Why are you requesting the appraisal?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: gemstone_type
-      label: gemstone type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: appraisal_report_file
-      label: appraisal report file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: certification_document
-      label: certification document
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Insurance Replacement
+      - Resale or Estate Valuation
+      - Purchase Verification
+      - Personal Records
+      - Other
+      required: true
     - id: 13
-      name: assessor_signature
-      label: assessor signature
-      hint: null
-      type: text
+      name: appraisal_date_requested
+      label: Requested Appraisal Date
+      hint: Choose your preferred date for evaluation.
+      type: date
       options: []
       required: false
     - id: 14
-      name: assessor_name_2
-      label: Assessor Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: assessor_title
-      label: assessor title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: gemstone_carat
-      label: gemstone carat
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: gemstone_weight_unit
-      label: gemstone weight unit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: gemstone_weight
-      label: gemstone weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: appraiser_form_type
-      label: appraiser form type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: gemstone_clarity
-      label: gemstone clarity
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: appraisal_date_time
-      label: Appraisal Date Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: assessor_note_2
-      label: Assessor Note 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: gemstone_color
-      label: gemstone color
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: assessor_signature_2
-      label: Assessor Signature 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: assessor_telephone
-      label: assessor telephone
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Provenance, prior certificates, or questions for the appraiser.
       type: text
       options: []
       required: false

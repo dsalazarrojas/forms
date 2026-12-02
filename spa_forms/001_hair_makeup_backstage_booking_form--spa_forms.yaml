@@ -4,58 +4,30 @@ inputSchema:
     title: Hair & Makeup Backstage Booking Form
     pages:
     - id: 1
-      name: booking_details
-      label: Booking Details
-      hint: null
+      name: name
+      label: Name
+      hint: Enter your full name.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Enter a working email address so we can send your booking confirmation.
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: Enter the best phone number to reach you on the day of the event.
       type: text
       options: []
       required: true
-    - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 7
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
+    - id: 4
       name: event_type
       label: Event Type
-      hint: null
+      hint: Select the kind of backstage service you are booking.
       type: select_one
       options:
       - Backstage Hair
@@ -64,38 +36,59 @@ inputSchema:
       - Makeup Show
       - Other
       required: true
-    - id: 9
+    - id: 5
+      name: event_name
+      label: Event or Show Name
+      hint: Enter the name of the event or show this booking is for, if it has one. Optional.
+      type: text
+      options: []
+      required: false
+    - id: 6
       name: event_date
       label: Event Date
-      hint: null
+      hint: Enter the date of the event or show.
       type: date
       options: []
       required: true
-    - id: 10
+    - id: 7
       name: event_time
       label: Event Time
-      hint: null
+      hint: Enter the time the event or show is scheduled to start.
       type: time
       options: []
       required: true
+    - id: 8
+      name: appointment_start_time
+      label: Requested Start Time
+      hint: Enter the time you want hair and makeup services to begin backstage. This may differ from the event start time.
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: appointment_end_time
+      label: Requested End Time
+      hint: Enter the time services should be finished, if you know it. Optional.
+      type: time
+      options: []
+      required: false
+    - id: 10
+      name: number_of_people
+      label: Number of People
+      hint: Enter how many people need hair or makeup services. Optional.
+      type: number
+      options: []
+      required: false
     - id: 11
       name: backstage_details
       label: Backstage Details
-      hint: null
+      hint: Describe any details we should know, such as where to check in backstage, access or dressing room arrangements, or special requests. Optional.
       type: text
       options: []
       required: false
     - id: 12
       name: notes
       label: Notes
-      hint: null
+      hint: Add anything else about your booking. Optional.
       type: text
       options: []
       required: false
-    - id: 13
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true

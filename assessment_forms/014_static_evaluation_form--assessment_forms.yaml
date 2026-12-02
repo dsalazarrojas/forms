@@ -1,207 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: static_evaluation_form
+    title: Project Evaluation Form
     pages:
     - id: 1
-      name: static_evaluation_form
-      label: Static Evaluation Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: project_name
       label: Project Name
-      hint: null
+      hint: Name of the project or initiative being evaluated.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: person_name
-      label: Person Name
-      hint: null
+      required: true
+    - id: 2
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Your full name, the person completing this evaluation.
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: evaluator_email
+      label: Evaluator Email
+      hint: Your email so the review team can follow up on this evaluation.
+      type: email
       options: []
       required: false
     - id: 4
       name: evaluation_date
       label: Evaluation Date
-      hint: null
+      hint: Date this evaluation is being completed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: evaluation_score
-      label: Evaluation Score
-      hint: null
-      type: number
+      name: evaluation_period
+      label: Evaluation Period
+      hint: Time period the evaluation covers, for example Q1 2026 or 2026-01-01 to 2026-06-30.
+      type: text
       options: []
       required: false
     - id: 6
-      name: recommendations
-      label: Recommendations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: evaluation_notes
-      label: Evaluation Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Category 1
-      - Category 2
-      - Category 3
-      required: false
-    - id: 9
-      name: sub_category
-      label: Sub Category
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      - Option 10
-      required: false
-    - id: 10
-      name: evaluation_status
-      label: Evaluation Status
-      hint: null
-      type: select_one
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
-      required: false
-    - id: 11
       name: evaluation_type
       label: Evaluation Type
-      hint: null
+      hint: What kind of evaluation this is.
       type: select_one
       options:
-      - Type 1
-      - Type 2
-      - Type 3
-      required: false
-    - id: 12
-      name: project_status
-      label: Project Status
-      hint: null
+      - Initial Assessment
+      - Mid-term Review
+      - Final Evaluation
+      - Annual Review
+      - Other
+      required: true
+    - id: 7
+      name: category
+      label: Project Category
+      hint: Main area the project belongs to, if known.
       type: select_one
       options:
-      - Status 1
-      - Status 2
-      - Status 3
+      - Quality Assurance
+      - Compliance
+      - Operational
+      - Financial
+      - Technical
       required: false
-    - id: 13
-      name: evaluation_scope
+    - id: 8
+      name: scope
       label: Evaluation Scope
-      hint: null
+      hint: Select every area this evaluation covers.
       type: select_multiple
       options:
-      - Scope 1
-      - Scope 2
-      - Scope 3
-      - Scope 4
-      - Scope 5
-      required: false
-    - id: 14
-      name: evaluation_period
-      label: Evaluation Period
-      hint: null
-      type: date
+      - Process
+      - Output
+      - Outcome
+      - Risk
+      - Compliance
+      required: true
+    - id: 9
+      name: overall_rating
+      label: Overall Rating
+      hint: Your overall judgement of the project at this point.
+      type: select_one
+      options:
+      - Exceeds Expectations
+      - Meets Expectations
+      - Partially Meets Expectations
+      - Does Not Meet Expectations
+      required: true
+    - id: 10
+      name: key_findings
+      label: Key Findings
+      hint: The most important strengths and issues you found, one per line if possible.
+      type: text
       options: []
       required: false
-    - id: 15
+    - id: 11
+      name: recommendations
+      label: Recommendations
+      hint: Concrete next steps the project team should take based on this evaluation.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: evaluation_status
+      label: Evaluation Status
+      hint: Current state of this evaluation in your review workflow.
+      type: select_one
+      options:
+      - Draft
+      - In Progress
+      - Completed
+      - Approved
+      required: true
+    - id: 13
       name: evaluation_due_date
       label: Evaluation Due Date
-      hint: null
+      hint: Deadline for completing the evaluation, if one is set.
       type: date
       options: []
       required: false
-    - id: 16
-      name: static_evaluation_form
-      label: Static Evaluation Form 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: static_evaluation_form_2
-      label: Static Evaluation Form 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: static_evaluation_form_3
-      label: Static Evaluation Form 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: static_evaluation_form_4
-      label: Static Evaluation Form 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: static_evaluation_form_5
-      label: Static Evaluation Form 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: static_evaluation_form_6
-      label: Static Evaluation Form 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: static_evaluation_form_7
-      label: Static Evaluation Form 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: static_evaluation_form_8
-      label: Static Evaluation Form 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: static_evaluation_form_9
-      label: Static Evaluation Form 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: static_evaluation_form_10
-      label: Static Evaluation Form 10
-      hint: null
+    - id: 14
+      name: evaluation_notes
+      label: Additional Notes
+      hint: Anything else that does not fit in the other fields.
       type: text
       options: []
       required: false

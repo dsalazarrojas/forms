@@ -1,39 +1,33 @@
-# library_services_award_nomination_form - Help Guide
+# Library Services Award Nomination Form - Help Guide
+
 ## Purpose
-This form is used to collect information for a library services award nomination, intended to recognize and reward outstanding library services.
+This form is used by librarians and library staff to nominate a colleague, team, program, or library for a library services award. It gathers the name and contact details of the nominator, information about the nominee, and a description of why the service deserves recognition. The review committee uses these responses to shortlist candidates and confirm that each nomination meets the award's eligibility rules.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the title of the library service being nominated for the award.
-2. Provide the name of the nominator and their contact information (name, email, phone, and institution).
-3. Enter the name and job title of the nominee being nominated.
-4. Choose the award category for the nomination (Public Library, Academic Library, or Other).
-5. Enter the year the award was given for this service.
-6. Select the date and time of the nomination.
-7. If desired, add any additional comments about the nomination.
+1. Start by naming the library service or program you are nominating and explaining what makes it stand out.
+2. Enter your own details as the nominator so the committee can contact you about the submission.
+3. Provide the nominee's name, role, and library, then select the award category and year.
+4. Use the supporting notes field for anything that does not fit in the description.
+5. Review the form before submitting so the contact details are accurate.
 
 ## Field-by-Field Explanation
 
-* **library_services_form_1** (1): Enter a brief description of the library service being nominated.
-* **nominator_name** (2): Enter your name as the person nominating the library service.
-* **nominator_email** (3): Enter your email address.
-* **nominator_phone** (4): Enter your phone number.
-* **nominee_name** (5): Enter the name of the library service's user or team member being nominated.
-* **nominee_job_title** (6): Enter the job title of the person being nominated.
-* **award_name** (7): Enter the name of the award being nominated.
-* **nominating_librarian_name** (8): Enter your name as the librarian submitting the nomination.
-* **nominating_librarian_title** (9): Enter your job title.
-* **institution_name** (10): Enter the name of the library institution.
-* **institution_address** (11): Enter the address of the library institution.
-* **nominator_institution** (12): Enter the name of your institution.
-* **nominator_phone** (13): Enter your phone number.
-* **nominator_email** (14): Enter your email.
-* **nominator_notes** (15): If desired, add any additional comments about the nomination. (Optional)
-* **award_year** (16): Enter the year the award was given for this service.
-* **nominator_date** (17): Select the date of the nomination.
-* **nominator_time** (18): Select the time of the nomination.
-* **award_category** (19): Choose the category of the award (Public Library, Academic Library, or Other).
-* **nominator_comments** (20): If desired, add any additional comments about the nomination. (Optional)
+* **Library service or program name** (`text`, required): The name of the library service or program being nominated.
+* **Why this service deserves the award** (`text`, required): Describe the service, who it serves, and what makes it stand out.
+* **Nominator name** (`text`, required): Your name as the person submitting this nomination.
+* **Nominator email** (`email`, required): Where we can reach you with questions about this nomination.
+* **Nominator phone** (`text`, optional): Optional phone number for follow-up.
+* **Nominator organization** (`text`, required): The library or organization you represent.
+* **Nominator role** (`text`, optional): Your job title or role within the library.
+* **Nominee name** (`text`, required): Name of the person, team, or library being nominated.
+* **Nominee role** (`text`, optional): Job title or role of the nominee, if nominating an individual.
+* **Nominee library** (`text`, required): The library where the nominee works, if applicable.
+* **Award name** (`text`, required): The specific library services award this nomination is for.
+* **Award category** (`select_one`, required): Choose the category that best fits the nominee.
+* **Award year** (`number`, required): The year of the award cycle this nomination is for.
+* **Nomination date** (`date`, required): The date the nomination is submitted.
+* **Supporting notes** (`text`, optional): Anything else the review committee should consider.
+* **Nominee address** (`text`, optional): The nominee's library address, if the award requires mailing details.
 
-Note: Fields marked as "Optional" can be left blank if not applicable.
+## Before publishing
+Before you go live, confirm the award's eligibility rules and deadline, and state them on your site or in the form intro so nominations meet the right criteria. Decide whether self-nominations are allowed and make that clear to applicants. The form collects contact details for both nominator and nominee, so publish it with a privacy notice that explains who sees the responses and how long they are retained. If winning details will be announced publicly, tell nominators what information, such as nominee name and library, may be published.

@@ -1,56 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: vendor_commission_adjustment_application_form
+    title: Vendor Commission Adjustment Request Form
     pages:
     - id: 1
-      name: vendor_commission_adjustment
-      label: vendor_commission_adjustment
-      hint: null
+      name: vendor_name
+      label: Vendor Name
+      hint: Enter your business or vendor name as it appears in the vendor system.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: request_date
-      label: request_date
-      hint: null
-      type: date
+      name: vendor_id
+      label: Vendor ID
+      hint: Enter your vendor or account ID if you have one.
+      type: text
       options: []
       required: false
     - id: 3
-      name: request_time
-      label: request_time
-      hint: null
-      type: time
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where the adjustment decision should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
+      name: request_date
+      label: Request Date
+      hint: Select the date you are submitting this request.
+      type: date
+      options: []
+      required: true
+    - id: 5
       name: adjustment_type
-      label: adjustment_type
-      hint: null
+      label: Adjustment Type
+      hint: Select the type of adjustment you are requesting.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: vendor_name
-      label: vendor_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Rate Correction
+      - Missing Commission
+      - Overpayment Refund
+      - Tier or Volume Bonus Adjustment
+      - Other
+      required: true
     - id: 6
-      name: reason_for_adjustment
-      label: reason_for_adjustment
-      hint: null
-      type: text
+      name: original_commission_amount
+      label: Original Commission Amount
+      hint: Enter the commission amount as originally calculated or paid.
+      type: number
       options: []
       required: false
     - id: 7
-      name: adjustment_amount
-      label: adjustment_amount
-      hint: null
+      name: requested_adjustment_amount
+      label: Requested Adjustment Amount
+      hint: Enter the amount you believe should be added or deducted.
       type: number
+      options: []
+      required: true
+    - id: 8
+      name: reason_for_adjustment
+      label: Reason for Adjustment
+      hint: Explain why the adjustment is needed and reference the relevant sales, order, or pay period.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: supporting_reference
+      label: Supporting Reference
+      hint: Enter an order number, invoice number, pay period, or other reference that supports your request.
+      type: text
       options: []
       required: false

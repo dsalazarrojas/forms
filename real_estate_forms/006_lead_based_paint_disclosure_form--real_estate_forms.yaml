@@ -4,104 +4,104 @@ inputSchema:
     title: Lead Based Paint Disclosure Form
     pages:
     - id: 1
-      name: home_info
-      label: Home Information
-      hint: null
+      name: property_address
+      label: Property address
+      hint: Full street address of the home being sold or leased.
       type: text
       options: []
       required: true
     - id: 2
-      name: lead_paint_info
-      label: Lead Paint Information
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: construction_year
+      label: Year home was built
+      hint: If built in or before 1978 it may contain lead-based paint.
+      type: number
+      options: []
       required: true
     - id: 3
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: homebuyers_info
-      label: Homebuyers Information
-      hint: null
-      type: select_multiple
-      options:
-      - optionA
-      - optionB
-      required: false
-    - id: 5
-      name: additional_info
-      label: Additional Information
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: lead_based_paint_disclosure
-      label: Lead-Based Paint Disclosure
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: agreement
-      label: Agreement
-      hint: null
+      name: lead_evaluation_known
+      label: Has the property been evaluated for lead-based paint?
+      hint: Select which applies based on any records you have.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Yes, known to contain lead-based paint
+      - Yes, tested and found lead-free
+      - No, the property was never evaluated
+      - No knowledge either way
+      required: true
+    - id: 4
+      name: lead_reports_available
+      label: Are any lead inspection reports on file?
+      hint: Select if you have written test or risk-assessment reports to share.
+      type: select_one
+      options:
+      - Yes, a copy is provided with this form
+      - Yes, another report is available on request
+      - No, no report exists
+      required: true
+    - id: 5
+      name: disclosure_pamphlet
+      label: Provide the EPA lead hazard pamphlet
+      hint: The required federal pamphlet was given to buyer or tenant.
+      type: select_one
+      options:
+      - Yes, pamphlet was provided
+      - No, pamphlet was not provided
+      required: true
+    - id: 6
+      name: seller_name
+      label: Seller or landlord legal name
+      hint: Name of the owner disclosing the property's condition.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: buyer_name
+      label: Buyer or tenant legal name
+      hint: Name of the person accepting the property as-is.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: signature
-      label: Signature
-      hint: null
+      name: agent_name
+      label: Sales agent name (if any)
+      hint: Name of the listing or buyer's agent who is a party to this disclosure.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: signature_date
+      label: Signature date
+      hint: Date all parties signed this disclosure form.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: seller_signature
+      label: Seller or landlord signature
+      hint: The owner signs to confirm the disclosure is true as they know it.
       type: text
       options: []
       required: true
-    - id: 9
-      name: additional_info
-      label: Additional Information
-      hint: null
-      type: select_multiple
-      options:
-      - optionA
-      - optionB
-      required: false
-    - id: 10
-      name: lead_based_paint_disclosure
-      label: Lead-Based Paint Disclosure
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 11
-      name: signature
-      label: Signature
-      hint: null
+      name: buyer_signature
+      label: Buyer or tenant signature
+      hint: The buyer or tenant signs to confirm they received the disclosure.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: additional_info
-      label: Additional Information
-      hint: null
-      type: note
-      options: []
+      name: agent_disclosure
+      label: Agent disclosure statement
+      hint: Agents should also confirm they have advised their client of the obligation.
+      type: select_one
+      options:
+      - Agent advised seller or landlord of his obligations
+      - Not applicable, no agent involved
       required: false
     - id: 13
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: select_multiple
-      options:
-      - optionA
-      - optionB
+      name: additional_comments
+      label: Additional comments
+      hint: Any other notes about the paint condition or the disclosures made.
+      type: note
+      options: []
       required: false

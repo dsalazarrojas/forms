@@ -1,113 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: roc_performance_therapy_client_consent_form
+    title: Performance Therapy Client Consent and Screening Form
     pages:
     - id: 1
-      name: client_consent
-      label: Client Consent
-      hint: null
-      type: text
+      name: intake_notice
+      label: Performance Therapy Client Consent and Screening
+      hint: Please complete this form before your first session. It records your contact details, health background, current symptom status, and your consent to receive performance therapy services.
+      type: note
       options: []
       required: false
     - id: 2
-      name: roc_therapy
-      label: roc_therapy
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: coronavirus_symptoms
-      label: coronavirus_symptoms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: client_name
-      label: client_name
-      hint: null
+      label: Full Name
+      hint: Your legal name as it appears on your identification.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_info
+      label: Phone Number and Email
+      hint: How we should reach you about appointments and session updates.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: client_address
+      label: Home Address
+      hint: Street, city, state, and ZIP code.
       type: text
       options: []
       required: false
     - id: 5
-      name: contact_info
-      label: contact_info
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact Name and Phone
+      hint: Someone we can reach during your session if an urgent situation comes up.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: client_address
-      label: client_address
-      hint: null
+      name: emergency_contact_relationship
+      label: Relationship to Emergency Contact
+      hint: For example spouse, parent, sibling, or friend.
       type: text
       options: []
       required: false
     - id: 7
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: medical_condition
+      label: Do You Have Any Medical Conditions We Should Know About?
+      hint: Conditions such as injuries, heart or respiratory issues, diabetes, or pregnancy that could affect safe participation.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
+      name: medical_condition_details
+      label: Medical Condition Details
+      hint: If you answered yes, briefly describe the condition and anything our staff should watch for during exercise.
       type: text
       options: []
       required: false
     - id: 9
-      name: medical_condition
-      label: medical_condition
-      hint: null
+      name: treatment_plan_details
+      label: Current Medications, Therapies, or Treatment Programs
+      hint: List anything you are currently undergoing, including physical therapy, medications, or physician-directed programs.
       type: text
       options: []
       required: false
     - id: 10
-      name: medical_condition_details
-      label: medical_condition_details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: coronavirus_symptoms
+      label: Are You Currently Experiencing Fever, Cough, Shortness of Breath, or Other Illness Symptoms?
+      hint: Answer for today. If yes, staff will contact you to reschedule before you come in.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: treatment_plan
-      label: treatment_plan
-      hint: null
+      name: insurance_info
+      label: Insurance Provider and Policy Number
+      hint: Leave blank if you are paying out of pocket.
       type: text
       options: []
       required: false
     - id: 12
-      name: treatment_plan_details
-      label: treatment_plan_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: insurance_info
-      label: insurance_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: consent
-      label: consent
-      hint: null
+      label: Consent to Receive Performance Therapy Services
+      hint: Select one. You may withdraw consent at any time by telling your therapist or clinic staff.
       type: select_one
       options:
-      - Client Consent Form 1
-      - Client Consent Form 2
-      - Client Consent Form 3
+      - I have read the service information and I consent to receive performance therapy services.
+      - I do not consent at this time.
       required: true
-    - id: 15
+    - id: 13
       name: client_notes
-      label: client_notes
-      hint: null
+      label: Anything Else We Should Know?
+      hint: Goals, concerns, accessibility needs, or questions for your therapist.
       type: text
       options: []
       required: false

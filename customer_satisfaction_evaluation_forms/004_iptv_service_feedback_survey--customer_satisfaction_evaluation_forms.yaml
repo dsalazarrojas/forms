@@ -1,109 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: iptv_service_feedback_survey
+    title: IPTV Service Feedback Survey
     pages:
     - id: 1
-      name: iptv_service_satisfaction
-      label: IPTV Service Feedback Survey
-      hint: null
-      type: text
-      options: []
+      name: usage_duration
+      label: How Long Have You Used Our IPTV Service?
+      hint: Select how long you have been a subscriber.
+      type: select_one
+      options: [Less than 1 month, 1-6 months, 7-12 months, More than 1 year]
       required: true
     - id: 2
-      name: iptv_provider
-      label: IPTV Provider
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: channel
-      label: Channel
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
       name: channel_quality
       label: Channel Quality
-      hint: On a scale of 1-5, what's your rating for the quality of our channels?
-      type: number
-      options: []
-      required: false
+      hint: Rate the audio and picture quality of the channels, where 1 is very poor and 5 is excellent.
+      type: select_one
+      options: [1 - Very poor, 2 - Poor, 3 - Average, 4 - Good, 5 - Excellent]
+      required: true
+    - id: 3
+      name: channel_selection
+      label: Channel Selection
+      hint: Rate how well the available channels match what you want to watch.
+      type: select_one
+      options: [1 - Very poor, 2 - Poor, 3 - Average, 4 - Good, 5 - Excellent]
+      required: true
+    - id: 4
+      name: video_streaming_quality
+      label: Video Streaming Quality
+      hint: Rate how smoothly videos play, including buffering and resolution.
+      type: select_one
+      options: [1 - Very poor, 2 - Poor, 3 - Average, 4 - Good, 5 - Excellent]
+      required: true
     - id: 5
-      name: video_content
-      label: Video Content
-      hint: null
+      name: content_preferences
+      label: What Content Do You Watch?
+      hint: Select all types of content you typically watch on the service.
       type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      options: [Sports, Movies, TV shows, Documentaries, News, Kids programming]
       required: false
     - id: 6
       name: service_availability
-      label: Service Availability
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: How Often Do You Experience Service Outages?
+      hint: Select how frequently you notice outages or the service being unavailable.
+      type: select_one
+      options: [Never, Rarely, Occasionally, Frequently]
+      required: true
     - id: 7
-      name: overall_experience
-      label: Overall Experience
-      hint: On a scale of 1-5, how would you rate your overall experience with our
-        IPTV service?
-      type: number
-      options: []
+      name: customer_support
+      label: How Would You Rate Customer Support?
+      hint: Rate the support team's helpfulness, where 1 is very poor and 5 is excellent.
+      type: select_one
+      options: [1 - Very poor, 2 - Poor, 3 - Average, 4 - Good, 5 - Excellent]
       required: false
     - id: 8
-      name: improvement_ideas
-      label: Improvement Ideas
-      hint: Share your ideas on how we can improve our service.
-      type: text
-      options: []
+      name: overall_experience
+      label: Overall Experience
+      hint: Rate your overall experience with the IPTV service, where 1 is very poor and 5 is excellent.
+      type: select_one
+      options: [1 - Very poor, 2 - Poor, 3 - Average, 4 - Good, 5 - Excellent]
       required: true
     - id: 9
-      name: iptv_service_satisfaction
-      label: Would you recommend our IPTV service to a friend or family member?
-      hint: null
+      name: recommendation
+      label: Would You Recommend Our IPTV Service?
+      hint: Select whether you would recommend the service to a friend or family member.
       type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      options: ['Yes', 'No', Not sure]
+      required: true
     - id: 10
+      name: improvement_ideas
+      label: Improvement Ideas
+      hint: Share your ideas on how we can improve the service.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: comments
       label: Additional Comments
-      hint: null
+      hint: Provide any other feedback about your IPTV service.
       type: text
       options: []
-      required: true
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false
     - id: 12
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: submitted_on
-      label: Submitted On
-      hint: null
-      type: date
+      name: email
+      label: Email (Optional)
+      hint: Enter your email if you would like us to follow up on your feedback.
+      type: email
       options: []
       required: false

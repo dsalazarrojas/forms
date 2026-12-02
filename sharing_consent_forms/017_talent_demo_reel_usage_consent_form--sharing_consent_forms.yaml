@@ -1,188 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: talent_demo_reel_usage_consent_form
+    title: Talent Demo Reel Usage Consent Form
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: talent_name
+      label: Talent Full Name
+      hint: Enter the full name of the person whose demo reel this consent covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: consent_agreement
-      label: Do you agree
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: talent_email
+      label: Talent Email
+      hint: Enter an email address where consent confirmation can be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: talent_phone
+      label: Talent Phone
+      hint: Enter a phone number if the team may need to reach you about this usage.
+      type: text
       options: []
       required: false
     - id: 4
-      name: signature
-      label: Signature
-      hint: null
+      name: demo_reel_link
+      label: Demo Reel Link
+      hint: Paste the link to the demo reel this consent applies to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: contact_details_2
-      label: Additional Contact Information
-      hint: Please provide a phone number and email
+      name: demo_reel_description
+      label: Demo Reel Description
+      hint: Briefly describe what the demo reel shows, so the usage can be clearly matched to it.
       type: text
       options: []
       required: false
     - id: 6
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: intended_usage
+      label: Intended Usage
+      hint: Explain how and where the demo reel will be used, such as a website, portfolio, pitch, or social channel.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: usage_period
+      label: Usage Period
+      hint: Enter how long the reel may be used, such as 12 months or until a specific date.
       type: text
       options: []
       required: false
-    - id: 7
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 8
-      name: additional_contact_info
-      label: Additional Contact Information
-      hint: null
+      name: usage_territories
+      label: Territories or Markets
+      hint: List the regions or markets where the reel may be shown, if this is limited.
       type: text
       options: []
       required: false
     - id: 9
-      name: demo_reel_usage
-      label: Demo Reel Usage
-      hint: null
+      name: credit_attribution
+      label: Credit and Attribution
+      hint: Describe how the talent will be credited when the reel is shown, if applicable.
       type: text
       options: []
       required: false
     - id: 10
-      name: demo_reel_link
-      label: Demo Reel Link
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_decision
+      label: Consent Decision
+      hint: Choose whether you consent to the demo reel being used as described above.
+      type: select_one
+      options:
+      - I Consent
+      - I Do Not Consent
+      required: true
     - id: 11
-      name: additional_agreement
-      label: Additional Agreement
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: terms_acknowledged
+      label: Terms Acknowledgment
+      hint: Confirm that you have read and understand the usage terms for this demo reel.
+      type: select_one
+      options:
+      - Yes, I have read and understand the terms
+      - No, I need to review the terms again
+      required: true
     - id: 12
-      name: additional_agreement_2
-      label: Additional Agreement 2
-      hint: null
-      type: note
+      name: signature
+      label: Signature
+      hint: Type your full name to sign this consent record. A typed name is recorded as your signature for this form.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: terms_conditions
-      label: Terms and Conditions
-      hint: null
-      type: note
+      name: signature_date
+      label: Date Signed
+      hint: Enter today's date.
+      type: date
       options: []
-      required: false
-    - id: 14
-      name: contact_details_3
-      label: Additional Contact Information 2
-      hint: Please provide more information
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contact_number_2
-      label: Contact Number 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_email_2
-      label: Contact Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: contact_info_2
-      label: Contact Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: signature_2
-      label: Signature 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: terms_agreement
-      label: Terms of Agreement
-      hint: null
-      type: select_one
-      options:
-      - I Agree
-      - I Do Not Agree
-      required: false
-    - id: 20
-      name: agreement_terms
-      label: Agreement Terms
-      hint: null
-      type: select_one
-      options:
-      - Agree
-      - Disagree
-      required: false
-    - id: 21
-      name: terms_agreement
-      label: Terms of Agreement 2
-      hint: null
-      type: select_one
-      options:
-      - Agree
-      - Disagree
-      required: false
-    - id: 22
-      name: demo_reel_usage_2
-      label: Demo Reel Usage 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: demo_reel_link_2
-      label: Demo Reel Link 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: demo_reel_usage_3
-      label: Demo Reel Usage 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: terms_of_use
-      label: Terms of Use
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

@@ -1,126 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: website_publishing_permission_form
+    title: Website Content Publishing Permission Form
     pages:
     - id: 1
-      name: publisher_name
-      label: Publisher Name
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Enter your full name as the person requesting publishing permission.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: Enter your email address for follow-up about this request.
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: website_url
       label: Website URL
-      hint: null
+      hint: Enter the full URL where the content would be published (e.g., https://example.com/blog).
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: content_description
       label: Content Description
-      hint: null
+      hint: Briefly describe the content you want to publish — title, topic, and purpose.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: content_type
       label: Content Type
-      hint: null
+      hint: Select the primary type of content in your submission.
       type: select_one
       options:
-      - Text
-      - Image
+      - Text / Article
+      - Image / Photo
       - Video
-      - Audio
-      required: false
-    - id: 5
-      name: content_status
-      label: Content Status
-      hint: null
-      type: select_multiple
-      options:
-      - Draft
-      - Published
-      - Unpublished
-      required: false
+      - Audio / Podcast
+      - Mixed Media
+      required: true
     - id: 6
-      name: content_location
-      label: Content Location
-      hint: null
-      type: select_multiple
-      options:
-      - Web
-      - Mobile
-      - Offline
-      required: false
-    - id: 7
       name: copyright_holder
-      label: Copyright Holder
-      hint: null
+      label: Copyright Holder or Owner
+      hint: Enter the name of the person or organization that owns the rights to this content.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: permission_basis
+      label: Basis for Permission
+      hint: Select how you have the right to publish this content.
+      type: select_one
+      options:
+      - I am the copyright holder
+      - I have written permission from the holder
+      - Licensed for this use (e.g., Creative Commons, stock license)
+      - Public domain
+      - Other — explain in comments
+      required: true
     - id: 8
-      name: date_published
-      label: Date Published
-      hint: null
+      name: requested_publish_date
+      label: Requested Publication Date
+      hint: Select the date you would like the content to go live.
       type: date
       options: []
       required: false
     - id: 9
-      name: time_published
-      label: Time Published
-      hint: null
-      type: time
-      options: []
+      name: permission_granted
+      label: Publisher Decision — Permission Granted?
+      hint: For authorized reviewers only. Select whether publishing is approved.
+      type: select_one
+      options:
+      - Pending Review
+      - Approved
+      - Approved with Modifications
+      - Not Approved
       required: false
     - id: 10
-      name: permission_granted
-      label: Permission Granted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: phone
-      label: Phone
-      hint: null
+      name: reviewer_comments
+      label: Reviewer Comments
+      hint: For reviewers — add conditions, required edits, or reasons for the decision.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

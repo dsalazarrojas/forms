@@ -5,85 +5,85 @@ inputSchema:
     pages:
     - id: 1
       name: delivery_basics_header
-      label: -- Delivery Details --
-      hint: null
+      label: Delivery Details
+      hint: Confirm when the catering order should arrive at the event.
       type: note
       options: []
       required: false
     - id: 2
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Your full name or the account name the order is under.
       type: text
       options: []
       required: true
     - id: 3
       name: delivery_date
       label: Date of Delivery
-      hint: null
+      hint: The date the order should be delivered.
       type: date
       options: []
       required: true
     - id: 4
       name: requested_arrival_time
       label: Requested Arrival Time
-      hint: We recommend arrival 30-45 minutes before service
+      hint: We recommend arrival 30-45 minutes before service.
       type: time
       options: []
       required: true
     - id: 5
       name: service_start_time
       label: Service/Eating Start Time
-      hint: null
+      hint: When guests will actually start eating, so food is ready on time.
       type: time
       options: []
       required: true
     - id: 6
       name: section_address
-      label: -- Delivery Location --
-      hint: null
+      label: Delivery Location
+      hint: Tell us exactly where to bring the catering order.
       type: note
       options: []
       required: false
     - id: 7
       name: delivery_address
       label: Delivery Street Address
-      hint: null
+      hint: Street address, including city and ZIP code.
       type: text
       options: []
       required: true
     - id: 8
       name: venue_room_suite
       label: Building, Room, or Suite Number
-      hint: null
+      hint: Include the building name, room, or suite where the food should go.
       type: text
       options: []
       required: false
     - id: 9
       name: access_instructions
       label: Gate Codes, Elevator Info, or Parking Instructions
-      hint: null
+      hint: Any codes, loading dock, or parking details the driver needs to reach you.
       type: text
       options: []
       required: false
     - id: 10
       name: onsite_contact_name
       label: Onsite Contact Name
-      hint: The person who will receive the delivery
+      hint: The person who will receive the delivery.
       type: text
       options: []
       required: true
     - id: 11
       name: onsite_contact_phone
       label: Onsite Contact Phone Number
-      hint: null
+      hint: A number the driver can call when they arrive.
       type: text
       options: []
       required: true
     - id: 12
       name: section_food_setup
-      label: -- Food and Setup --
-      hint: null
+      label: Food and Setup
+      hint: Let us know what is being delivered and how much setup you need.
       type: note
       options: []
       required: false
@@ -97,7 +97,7 @@ inputSchema:
     - id: 14
       name: setup_required_level
       label: Level of Setup Required
-      hint: null
+      hint: Choose how much work the delivery team should do onsite.
       type: select_one
       options:
       - Drop-off only
@@ -114,7 +114,7 @@ inputSchema:
     - id: 16
       name: warming_instructions_needed
       label: Do you require warming or reheating instructions
-      hint: null
+      hint: Tell us if the food will need to be kept warm or reheated.
       type: select_one
       options:
       - 'Yes'
@@ -123,14 +123,14 @@ inputSchema:
     - id: 17
       name: driver_name_internal
       label: Assigned Driver (Internal Use)
-      hint: null
+      hint: For the catering team - name of the driver assigned to this delivery.
       type: text
       options: []
       required: false
     - id: 18
       name: delivery_status_notes
       label: Delivery Status/Notes
-      hint: To be filled upon completion
+      hint: For the catering team - record the delivery outcome and any notes.
       type: text
       options: []
       required: false

@@ -1,65 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: field_data_collection_authorization_form
+    title: Field Data Collection Authorization Form
     pages:
     - id: 1
-      name: field_data_collection_authorization_form_first_page
-      label: field_data_collection_authorization_form_first_page
-      hint: null
+      name: participant_full_name
+      label: Full Name
+      hint: Your legal name as it should appear on this authorization record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: field_data_collection_authorization_form_second_page
-      label: field_data_collection_authorization_form_second_page
-      hint: null
+      name: authorized_data_types
+      label: Data Types You Authorize
+      hint: Select every type of data you permit the field team to collect from you. Leave blank to decline all.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Interview responses
+      - Survey questionnaire answers
+      - Photographs
+      - Audio recordings
+      - GPS or location readings
       required: false
     - id: 3
-      name: field_data_collection_authorization_form_third_page
-      label: field_data_collection_authorization_form_third_page
-      hint: null
+      name: authorization_decision
+      label: Authorization Decision
+      hint: Confirm whether the field team may collect the data types you selected above.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - I authorize the data collection described above
+      - I decline - do not collect my data
       required: true
     - id: 4
-      name: field_data_collection_authorization_form_date_of_birth
-      label: field_data_collection_authorization_form_date_of_birth
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used only to verify your identity on this consent record.
       type: date
       options: []
       required: false
     - id: 5
-      name: field_data_collection_authorization_form_time_of_birth
-      label: field_data_collection_authorization_form_time_of_birth
-      hint: null
+      name: preferred_contact_time
+      label: Preferred Contact Time
+      hint: Best time of day for us to reach you with questions about your authorization.
       type: time
       options: []
       required: false
     - id: 6
-      name: field_data_collection_authorization_form_note
-      label: field_data_collection_authorization_form_note
-      hint: null
+      name: usage_restrictions
+      label: Conditions or Restrictions
+      hint: Note any limits on how your data may be used, such as no publication of photos or no sharing with third parties.
       type: note
       options: []
       required: false
     - id: 7
-      name: field_data_collection_authorization_form_email
-      label: field_data_collection_authorization_form_email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: We use this to send you a copy of your signed authorization.
       type: email
       options: []
       required: false
     - id: 8
-      name: field_data_collection_authorization_form_phone
-      label: field_data_collection_authorization_form_phone
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Include the country code if dialing from outside the United States.
       type: text
       options: []
       required: false

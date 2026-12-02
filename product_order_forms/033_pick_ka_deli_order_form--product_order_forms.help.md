@@ -1,48 +1,36 @@
-# pick_ka_deli_order_form - Help Guide
+# Pick Ka Deli Order Form - Help Guide
+
 ## Purpose
-The pick_ka_deli_order_form is used to place an order at a deli.
+Use this form to place an order at Pick Ka Deli, whether you want your food delivered or ready for pickup. It is for customers who want to order ahead so their food is prepared and waiting when they arrive or arrive at their door. The form collects the customer's name and contact details, the items they want, their preferred delivery or pickup time, and how they plan to pay.
 
 ## How To Complete This Form
-
 To complete this form, follow these steps:
-
-1. Fill in the Order Details page with the relevant information about your order.
-2. Enter the Customer Info page with your contact details.
-3. Provide the Contact Details, including phone and address.
-4. Select the Payment Method and choose the correct payment option.
-5. Enter the Order Total, Delivery Date, and Delivery Time, if applicable.
-6. Add any additional Notes if required.
-7. Provide the Email and Phone number of the customer.
-8. Enter the Address, City, and Zip Code of the customer.
-9. Select the Payment Method Options and Order Total Currency, if applicable.
-10. Enter the Store Info and Store Hours, if required.
-11. Finally, review the form to ensure all fields are completed accurately.
+1. Enter your full name so the deli knows whose order this is.
+2. Enter a phone number the deli can call to confirm your order.
+3. Optional: enter your email if you would like a confirmation sent.
+4. Choose whether you want Delivery or Pickup.
+5. If you chose Delivery, enter the full delivery address, city, state, and ZIP code.
+6. List the items you want to order, including quantities.
+7. Choose how you plan to pay when the order is ready.
+8. Optional: choose the date and time you want your order delivered or ready for pickup.
+9. Optional: add instructions about allergies, substitutions, or preparation preferences.
+10. Optional: add any additional comments, then submit your order.
 
 ## Field-by-Field Explanation
+* **Full Name** (Text, required: true): Your name, so the deli knows whose order this is.
+* **Phone Number** (Text, required: true): A number the deli can call to confirm your order.
+* **Email Address** (Email, required: false): Where an order confirmation can be sent.
+* **Delivery or Pickup** (Select One, required: true): Whether you want Delivery or Pickup.
+* **Delivery Address** (Text, required: false): Full address, required if you chose Delivery.
+* **City** (Text, required: false): City for the delivery address.
+* **State** (Text, required: false): State for the delivery address.
+* **ZIP Code** (Text, required: false): ZIP code for the delivery address.
+* **Order Items** (Text, required: true): What you want to order, with quantities.
+* **Payment Method** (Select One, required: true): Cash, card, mobile payment, or other.
+* **Delivery or Pickup Date** (Date, required: false): When you want the order ready.
+* **Delivery or Pickup Time** (Time, required: false): What time you want the order ready.
+* **Order Instructions** (Text, required: false): Allergies, substitutions, or preparation preferences.
+* **Additional Comments** (Text, required: false): Anything else the deli should know.
 
-* **Order Details** (`order_details`, text, required: false): Enter the details of your order, including the products or items you'd like to purchase.
-* **Customer Info** (`customer_info`, text, required: false): Enter the customer's contact details, including their email and phone number.
-* **Contact Details** (`contact_details`, text, required: false): Enter the customer's contact address, phone number, and email.
-* **Payment Method** (`payment_method`, select_one, required: false): Select the payment method for your order, choosing between 'Yes' or 'No'.
-* **Order Total** (`order_total`, number, required: false): Enter the total cost of your order.
-* **Delivery Date** (`delivery_date`, date, required: false): Enter the date you'd like to receive your order.
-* **Delivery Time** (`delivery_time`, time, required: false): Enter the time you'd like to receive your order.
-* **Notes** (`notes`, note, required: false): Add any additional comments or instructions for the staff.
-* **Email** (`email`, email, required: false): Enter the customer's email address.
-* **Phone** (`phone`, text, required: false): Enter the customer's phone number.
-* **Address** (`address`, text, required: false): Enter the customer's address.
-* **City** (`city`, text, required: false): Enter the city of the customer.
-* **State** (`state`, text, required: false): Enter the state of the customer.
-* **Zip Code** (`zip_code`, text, required: false): Enter the customer's zip code.
-* **Order Instructions** (`order_instructions`, text, required: false): Enter any additional instructions for the staff.
-* **Order Comments** (`order_comments`, text, required: false): Enter any comments or messages for the customer.
-* **Store Info** (`store_info`, text, required: false): Enter the store information, including name and address.
-* **Store Hours** (`store_hours`, text, required: false): Enter the store hours of operation.
-* **Payment Method Options** (`payment_method_options`, select_multiple, required: false): Select the payment method options, choosing between 'Yes' or 'No'.
-* **Order Total Currency** (`order_total_currency`, select_one, required: false): Select the currency for the order total, choosing between 'Yes' or 'No'.
-* **Order Total** (`order_total`, number, required: false): Enter the total cost of your order.
-* **Store** (`store`, text, required: false): Enter the store name.
-* **Manager** (`manager`, text, required: false): Enter the manager's name.
-* **Customer** (`customer`, text, required: false): Enter the customer's name.
-
-This guide should help users complete the form accurately and efficiently. If you have any further questions or need clarification, please don't hesitate to ask.
+## Before publishing
+Because this form collects food orders, make sure the staff can see and act on allergy and ingredient notes in the Order Instructions field before preparing the order, and train them to confirm any flagged allergies with the customer. Confirm your pickup and delivery times match the store's real hours, or the form may promise a slot the kitchen cannot honor. Do not collect full card numbers in this form; take card payments through a secure payment processor or at the register instead.

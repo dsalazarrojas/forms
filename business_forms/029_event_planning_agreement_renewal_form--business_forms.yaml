@@ -1,145 +1,172 @@
 inputSchema:
   type: object
   properties:
-    title: event_planning_agreement_renewal_form
+    title: Event Planning Agreement Renewal Form
     pages:
     - id: 1
-      name: event_planning_agreement_renewal_form_page
-      label: Event Planning Agreement Renewal Form
-      hint: null
-      type: text
+      name: client_information
+      label: Client Information
+      hint: Tell us who is renewing the event planning agreement.
+      type: note
       options: []
       required: false
     - id: 2
-      name: event_planning_agreement_renewal_form_client
-      label: Client Information
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: event_planning_agreement_renewal_form_event
-      label: Event Information
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: event_planning_agreement_renewal_form_date_time
-      label: Date and Time
-      hint: null
-      type: date
+      name: client_name
+      label: Client Full Name
+      hint: Enter the full name of the client renewing the agreement.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: client_email
+      label: Email Address
+      hint: Enter the contact email for the client.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: client_phone
+      label: Phone Number
+      hint: Enter a contact phone number for the client.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: event_planning_agreement_renewal_form_location
-      label: Location
-      hint: null
+      name: client_address
+      label: Mailing Address
+      hint: Enter the client's mailing address if it has changed.
       type: text
       options: []
       required: false
     - id: 6
-      name: event_planning_agreement_renewal_form_agreement
-      label: Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: event_planning_agreement_renewal_form_signature
-      label: Signature
-      hint: null
+      name: event_information
+      label: Event Information
+      hint: Describe the event the renewed agreement covers.
       type: note
       options: []
       required: false
-    - id: 8
-      name: event_planning_agreement_renewal_form_phone
-      label: Phone
-      hint: null
+    - id: 7
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the event this renewal covers.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: event_planning_agreement_renewal_form_email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: event_planning_agreement_renewal_form_agreement_date
-      label: Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: event_planning_agreement_renewal_form_event_type
+      required: true
+    - id: 8
+      name: event_type
       label: Event Type
-      hint: null
+      hint: Select the type of event being planned.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Wedding
+      - Corporate Event
+      - Birthday Party
+      - Social Gathering
+      - Conference
+      - Other
+      required: true
+    - id: 9
+      name: event_date
+      label: Event Date
+      hint: Select the date of the event.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: event_location
+      label: Event Location
+      hint: Enter the venue or location where the event will be held.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: renewal_details
+      label: Renewal Details
+      hint: Tell us what is being renewed and what services it covers.
+      type: note
+      options: []
       required: false
     - id: 12
-      name: event_planning_agreement_renewal_form_additional_info
-      label: Additional Information
-      hint: null
+      name: existing_agreement_number
+      label: Existing Agreement Number
+      hint: Enter the reference number of the agreement being renewed, if one exists.
       type: text
       options: []
       required: false
     - id: 13
-      name: event_planning_agreement_renewal_form_agreement_details
-      label: Agreement Details
-      hint: null
-      type: text
+      name: renewal_reason
+      label: Renewal Reason
+      hint: Explain why the agreement is being renewed, such as a new event, extended term, or updated scope.
+      type: textarea
       options: []
-      required: false
+      required: true
     - id: 14
-      name: event_planning_agreement_renewal_form_event_details
-      label: Event Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: renewal_term
+      label: Renewal Term
+      hint: Select the length of the renewed agreement term.
+      type: select_one
+      options:
+      - 3 months
+      - 6 months
+      - 12 months
+      - Other term
+      required: true
     - id: 15
-      name: event_planning_agreement_renewal_form_agreement_status
-      label: Agreement Status
-      hint: null
-      type: select_one
+      name: services_included
+      label: Services Included
+      hint: Select the services covered by the renewed agreement.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Full event planning
+      - Venue coordination
+      - Catering coordination
+      - Decor and design
+      - Day-of coordination
+      - Vendor management
+      required: true
     - id: 16
-      name: event_planning_agreement_renewal_form_agreement_type
-      label: Agreement Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: agreement_confirmation
+      label: Agreement Confirmation
+      hint: Confirm the terms and sign the renewal.
+      type: note
+      options: []
       required: false
     - id: 17
-      name: event_planning_agreement_renewal_form_event_status
-      label: Event Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: renewal_fee
+      label: Renewal Fee
+      hint: Enter the fee for the renewed term, if applicable.
+      type: number
+      options: []
       required: false
     - id: 18
-      name: event_planning_agreement_renewal_form_event_type
-      label: Event Type
-      hint: null
+      name: agreement_status
+      label: Agreement Status
+      hint: Select the current status of the renewed agreement.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Draft
+      - In Review
+      - Signed
+      - Declined
+      required: false
+    - id: 19
+      name: agreement_date
+      label: Agreement Date
+      hint: Select the date the renewal agreement is confirmed.
+      type: date
+      options: []
+      required: true
+    - id: 20
+      name: client_signature
+      label: Client Signature
+      hint: Type or enter the client's full name to confirm the renewal.
+      type: text
+      options: []
+      required: true
+    - id: 21
+      name: notes
+      label: Notes
+      hint: Add any additional notes about the renewal.
+      type: textarea
+      options: []
       required: false

@@ -4,72 +4,58 @@ inputSchema:
     title: Branch Visit Report Form
     pages:
     - id: 1
-      name: section_header_visit
-      label: -- Visit Information --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: visit_date
       label: Visit Date
-      hint: Date of branch visit
+      hint: Select the date of the branch visit
       type: date
       options: []
       required: true
-    - id: 3
+    - id: 2
       name: visit_time_start
       label: Visit Start Time
-      hint: When visit began
+      hint: Enter the time the visit began
       type: time
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: visit_time_end
       label: Visit End Time
-      hint: When visit ended
+      hint: Enter the time the visit ended
       type: time
       options: []
       required: false
-    - id: 5
+    - id: 4
       name: branch_location
       label: Branch Location Visited
-      hint: Which branch
+      hint: Enter the branch name or address that was visited
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: visitor_name
+      label: Visitor Name
+      hint: Enter the name of the person conducting the visit
       type: text
       options: []
       required: true
     - id: 6
-      name: section_header_staff
-      label: -- Staff Activities --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
       name: staff_present
       label: Staff Members Present
-      hint: Who was present during visit
+      hint: List the staff members you met with during the visit
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 7
       name: staff_count
-      label: Total Staff Count
-      hint: Number of employees present
+      label: Total Staff Count on Site
+      hint: Enter the number of employees present during the visit
       type: number
       options: []
       required: false
-    - id: 9
-      name: section_header_operations
-      label: -- Operations Review --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
+    - id: 8
       name: customer_activity
       label: Customer Activity Level
-      hint: Assess current customer volume
+      hint: Assess the volume of customer activity during the visit
       type: select_one
       options:
       - Very busy
@@ -78,10 +64,10 @@ inputSchema:
       - Slow
       - Very slow
       required: false
-    - id: 11
+    - id: 9
       name: operations_status
       label: Operations Status
-      hint: Overall operational status
+      hint: Select the overall operational status observed
       type: select_one
       options:
       - Running smoothly
@@ -89,24 +75,17 @@ inputSchema:
       - Significant issues
       - Critical problems
       required: true
-    - id: 12
-      name: section_header_observations
-      label: -- Observations --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
+    - id: 10
       name: staff_performance
       label: Staff Performance Observations
-      hint: How well team is performing
+      hint: Note how well the team was performing customer service and procedures
       type: text
       options: []
       required: false
-    - id: 14
+    - id: 11
       name: facility_condition
       label: Facility Condition
-      hint: Cleanliness and maintenance
+      hint: Rate the cleanliness and maintenance of the branch
       type: select_one
       options:
       - Excellent
@@ -115,10 +94,10 @@ inputSchema:
       - Needs improvement
       - Poor
       required: false
-    - id: 15
+    - id: 12
       name: customer_satisfaction
       label: Customer Satisfaction Observed
-      hint: Customer feedback or behavior
+      hint: Summarize customer mood or any feedback you observed
       type: select_one
       options:
       - Very satisfied
@@ -127,49 +106,35 @@ inputSchema:
       - Some complaints
       - Major complaints
       required: false
-    - id: 16
-      name: section_header_issues
-      label: -- Issues and Concerns --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
+    - id: 13
       name: issues_identified
       label: Issues Identified
-      hint: Problems or concerns found
+      hint: Describe any problems or concerns found during the visit
       type: text
       options: []
       required: false
-    - id: 18
+    - id: 14
       name: action_items
       label: Action Items Required
-      hint: What needs to be done
+      hint: List what needs to be done and who should do it
       type: text
       options: []
       required: false
-    - id: 19
-      name: section_header_recommendations
-      label: -- Recommendations and Follow-up --
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
+    - id: 15
       name: follow_up_needed
-      label: Follow-up Visit Needed
-      hint: Will return visit be necessary
+      label: Follow-Up Visit Needed
+      hint: Indicate whether a return visit is needed and how soon
       type: select_one
       options:
-      - Yes, urgent
-      - Yes, scheduled
-      - Maybe
-      - 'False'
+      - Yes, urgent follow-up needed
+      - Yes, schedule routine follow-up
+      - No follow-up needed
+      - Follow-up at next scheduled visit
       required: false
-    - id: 21
-      name: notes
+    - id: 16
+      name: additional_notes
       label: Additional Notes
-      hint: Any other comments or observations
+      hint: Add any other comments or observations from the visit
       type: text
       options: []
       required: false

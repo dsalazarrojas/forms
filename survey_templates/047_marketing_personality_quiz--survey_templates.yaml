@@ -1,212 +1,156 @@
 inputSchema:
   type: object
   properties:
-    title: marketing_personality_quiz
+    title: Marketing Personality Quiz
     pages:
     - id: 1
-      name: intro_question
-      label: intro_question
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Optional. We use it to personalize your results.
       type: text
       options: []
       required: false
     - id: 2
-      name: marketing_preferences
-      label: marketing_preferences
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: email_address
+      label: Email Address
+      hint: Optional. We will send your results here if provided.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: customer_behavior
-      label: customer_behavior
-      hint: null
-      type: select_multiple
+      name: marketing_role
+      label: What Is Your Marketing Role?
+      hint: Choose the option that best describes what you do.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Marketing Manager
+      - Content Creator
+      - Social Media Specialist
+      - SEO or PPC Specialist
+      - Brand Strategist
+      - Business Owner
+      - Student
+      - Other
+      required: true
     - id: 4
-      name: lead_generation
-      label: lead_generation
-      hint: null
+      name: campaign_feeling
+      label: What Excite You Most About a New Campaign?
+      hint: Think about the part of the process that gets you energized.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - The big-picture strategy
+      - The storytelling and copy
+      - The visuals and design
+      - The numbers and analytics
+      - The customer conversations
+      required: true
     - id: 5
-      name: tailored_strategies
-      label: tailored_strategies
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 6
-      name: marketing_channels
-      label: marketing_channels
-      hint: null
+      name: best_week
+      label: Which Work Style Describes Your Best Week?
+      hint: Pick the scenario that sounds most like a great week for you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Locking down a detailed plan and budget
+      - Brainstorming creative ideas with the team
+      - Refining and testing one big campaign concept
+      - Analyzing results and optimizing live campaigns
+      - Networking and building customer relationships
+      required: true
+    - id: 6
+      name: favorite_metric
+      label: Which Metric Do You Watch First?
+      hint: Choose the number you check most often in your reports.
+      type: select_one
+      options:
+      - Return on ad spend (ROAS)
+      - Engagement rate
+      - Conversion rate
+      - Brand awareness and reach
+      - Customer lifetime value
+      required: true
     - id: 7
-      name: customer_engagement
-      label: customer_engagement
-      hint: null
-      type: select_multiple
+      name: ideal_team_member
+      label: How Do You Contribute to a Team?
+      hint: Pick the role you naturally fall into.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - The organizer who keeps everyone on track
+      - The idea generator who sparks creative directions
+      - The analyst who turns data into decisions
+      - The communicator who rallies the audience
+      - The detail checker who catches what others miss
+      required: true
     - id: 8
-      name: target_audience
-      label: target_audience
-      hint: null
-      type: select_multiple
+      name: struggling_campaign
+      label: How Do You Handle a Struggling Campaign?
+      hint: There is no wrong answer - choose your natural instinct.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Pause and review the data to find the cause
+      - Refresh the creative to make it more compelling
+      - Ask customers for direct feedback
+      - Simplify the message and audience targeting
+      - Stay the course and let results stabilize
+      required: true
     - id: 9
-      name: marketing_strategy
-      label: marketing_strategy
-      hint: null
-      type: select_multiple
+      name: favorite_platform
+      label: Which Platform Feels Most Like Home?
+      hint: Pick the one you know best or enjoy using most.
+      type: select_one
       options:
-      - Good
-      - Fair
-      required: false
+      - LinkedIn
+      - Instagram or TikTok
+      - YouTube
+      - Email and newsletters
+      - Search engine ads
+      required: true
     - id: 10
-      name: customer_satisfaction
-      label: customer_satisfaction
-      hint: null
-      type: select_multiple
+      name: campaign_goal
+      label: What Is Your Primary Campaign Goal?
+      hint: Choose the outcome that matters most to you.
+      type: select_one
       options:
-      - Satisfied
-      - Dissatisfied
-      required: false
+      - Building brand awareness
+      - Generating leads
+      - Driving direct sales
+      - Retaining loyal customers
+      - Educating the market
+      required: true
     - id: 11
-      name: customer_value_proposition
-      label: customer_value_proposition
-      hint: null
+      name: marketing_strengths
+      label: Which Marketing Skills Are Your Strengths?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Creative writing and content
+      - Data analysis and reporting
+      - Paid advertising
+      - Social media community building
+      - Email marketing
+      - Brand and strategy
+      - Web design and UX
+      required: true
     - id: 12
-      name: marketing_personality
-      label: marketing_personality
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: new_campaign_priority
+      label: When Starting Something New, You Are Most Focused On...
+      hint: Choose the priority that guides your first decisions.
+      type: select_one
+      options:
+      - Understanding the audience deeply
+      - Defining a clear message
+      - Setting measurable goals and KPIs
+      - Choosing the right channels
+      - Getting quick results to prove value
+      required: true
     - id: 13
-      name: lead_gen_channels
-      label: lead_gen_channels
-      hint: null
-      type: select_multiple
+      name: personality_type
+      label: Which Marketing Personality Best Describes You?
+      hint: For fun - how would you describe your style in one word?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: target_marketing_channels
-      label: target_marketing_channels
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: marketing_strategy_channels
-      label: marketing_strategy_channels
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 16
-      name: marketing_channels_used
-      label: marketing_channels_used
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: customer_value_proposition
-      label: customer_value_proposition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_satisfaction
-      label: customer_satisfaction
-      hint: null
-      type: select_multiple
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 19
-      name: customer_personality
-      label: customer_personality
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: marketing_personality_score
-      label: marketing_personality_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: customer_value_score
-      label: customer_value_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: customer_personality_score
-      label: customer_personality_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: customer_engagement_score
-      label: customer_engagement_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: marketing_strategy_score
-      label: marketing_strategy_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: customer_satisfaction_score
-      label: customer_satisfaction_score
-      hint: null
-      type: number
-      options: []
-      required: false
+      - The Strategist
+      - The Storyteller
+      - The Analyst
+      - The Connector
+      - The Optimizer
+      required: true

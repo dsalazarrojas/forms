@@ -1,64 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: zoom_liability_waiver
+    title: Zoom Liability Waiver
     pages:
     - id: 1
       name: participant_name
-      label: Participant Name
-      hint: null
+      label: Participant Full Name
+      hint: Enter your full legal name as it should appear on the waiver
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_contact_info
-      label: Participant Contact Info
-      hint: null
-      type: text
+      name: participant_email
+      label: Participant Email Address
+      hint: Enter the email where the waiver confirmation should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
+      name: activity_date
+      label: Activity Date
+      hint: Select the date of the Zoom session or activity covered by this waiver
+      type: date
+      options: []
+      required: true
+    - id: 4
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Enter the full name of the person to contact in an emergency
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter the primary phone number for your emergency contact
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 6
       name: emergency_contact_relationship
-      label: Relationship
-      hint: null
+      label: Emergency Contact Relationship
+      hint: Select how the emergency contact is related to you
       type: select_one
       options:
       - Parent
       - Guardian
-      - Emergency Contact
-      required: false
-    - id: 6
-      name: emergency_contact_relationship_other
-      label: Other (if not listed above)
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Spouse or Partner
+      - Family Member
+      - Friend
+      - Other
+      required: true
     - id: 7
-      name: emergency_contact_phone_ext
-      label: Phone
-      hint: null
+      name: emergency_contact_relationship_other
+      label: If Other, Specify Relationship
+      hint: If you selected Other, describe the relationship
       type: text
       options: []
       required: false
     - id: 8
-      name: participant_signature
-      label: Participant Signature
-      hint: null
-      type: note
+      name: alternate_emergency_phone
+      label: Alternate Emergency Phone
+      hint: Enter a secondary phone number for the emergency contact, if available
+      type: text
       options: []
       required: false
+    - id: 9
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm you understand this is an assumption-of-risk acknowledgment
+      type: select_one
+      options:
+      - I have read the activity description and voluntarily assume related risks
+      - I do not wish to sign at this time
+      required: true

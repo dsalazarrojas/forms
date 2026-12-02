@@ -1,90 +1,30 @@
 # Museum Knowledge Assessment - Help Guide
 ## Purpose
-The Museum Knowledge Assessment form is designed to collect information from users on different aspects of a museum's knowledge, likely for evaluation or research purposes.
+This self-assessment measures how familiar a visitor, student, or volunteer is with a museum's collections and how well they understand what the museum is known for and how it cares for its objects. It collects a name and email, the date, and self-rated answers about gallery themes, preservation, and exhibit clarity. Museums and educators use the results to understand what visitors already know and to plan tours, labels, and learning programs that fit that level.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Review each page carefully and answer the questions based on your knowledge and experience.
-2. Fill in the required fields marked as "required" with accurate and relevant information.
-3. Use any provided hints for guidance on specific questions.
-4. If you are unsure about any question, do not hesitate to ask for clarification.
+1. Enter your name (or "Anonymous") and email so results can be shared if requested.
+2. Choose the answer that best matches your own experience for each question.
+3. There are no right or wrong answers for the confidence and preference questions, so answer honestly.
+4. Use the optional fields to suggest what would help you learn more.
 
 ## Field-by-Field Explanation
-### First Page (First Page)
-**First Page** (`first_page`, text, not required): This page is intended for general comments or introduction about the museum.
 
-### Second Page (Second)
-**Second Page** (`second_page`, number, required): This page asks for a specific numerical response.
+* **Participant Name** (`participant_name`, text, required): Enter your name, or "Anonymous" if you prefer not to give it.
+* **Participant Email** (`participant_email`, email, required): Enter your email if you want a copy of your results.
+* **Assessment Date** (`assessment_date`, date, required): Select the date you complete the assessment.
+* **Visit Experience** (`visit_experience`, select_one, required): Choose the option that best describes your connection to the museum.
+* **Gallery Knowledge** (`gallery_knowledge`, select_one, required): Rate your confidence identifying the museum's main gallery themes.
+* **Interest Areas** (`interest_areas`, select_multiple, optional): Select every museum topic area that interests you.
+* **Preservation Knowledge** (`preservation_knowledge`, select_one, required): Choose the option that matches your knowledge of how museums care for and preserve objects.
+* **Collection Focus** (`collection_focus`, select_one, required): Choose what the museum is best known for.
+* **Exhibit Clarity** (`exhibit_clarity`, select_one, required): Rate how clear the exhibit descriptions were, or choose "I have not visited yet."
+* **Learning Suggestion** (`learning_suggestion`, text, optional): Suggest tours, labels, guides, or programs that would help you learn more.
+* **Additional Comments** (`comments`, text, optional): Add anything else about the assessment.
 
-### Third Page (Third Page)
-**Third Page** (`third_page`, select_multiple, not required): This page allows multiple choices for responses on specific aspects of the museum.
+## Before Publishing
 
-### Fourth Page (Fourth Page)
-**Fourth Page** (`fourth_page`, text, not required): This page is for general comments or information on the museum.
-
-### Fifth Page (Fifth Page)
-**Fifth Page** (`fifth_page`, select_one, not required): This page asks for a single choice response on a specific aspect of the museum.
-
-### Sixth Page (Sixth Page)
-**Sixth Page** (`sixth_page`, date, not required): This page is for a date or a specific event.
-
-### Seventh Page (Seventh Page)
-**Seventh Page** (`seventh_page`, time, not required): This page is for a time or schedule.
-
-### Eighth Page (Eighth Page)
-**Eighth Page** (`eighth_page`, note, not required): This page is for additional comments or notes.
-
-### Ninth Page (Ninth Page)
-**Ninth Page** (`ninth_page`, email, not required): This page asks for an email address.
-
-### Tenth Page (Tenth Page)
-**Tenth Page** (`tenth_page`, text, not required): This page is for general comments or information.
-
-### Eleventh Page (Eleventh Page)
-**Eleventh Page** (`eleventh_page`, text, not required): This page is for general comments or information.
-
-### Twelfth Page (Twelfth Page)
-**Twelfth Page** (`twelfth_page`, text, not required): This page is for general comments or information.
-
-### Thirteenth Page (Thirteenth Page)
-**Thirteenth Page** (`thirteenth_page`, text, not required): This page is for general comments or information.
-
-### Fourteenth Page (Fourteenth Page)
-**Fourteenth Page** (`fourteenth_page`, text, not required): This page is for general comments or information.
-
-### Fifteenth Page (Fifteenth Page)
-**Fifteenth Page** (`fifteenth_page`, text, not required): This page is for general comments or information.
-
-### Sixteenth Page (Sixteenth Page)
-**Sixteenth Page** (`sixteenth_page`, text, not required): This page is for general comments or information.
-
-### Seventeenth Page (Seventeenth Page)
-**Seventeenth Page** (`seventeenth_page`, text, not required): This page is for general comments or information.
-
-### Eighteenth Page (Eighteenth Page)
-**Eighteenth Page** (`eighteenth_page`, text, not required): This page is for general comments or information.
-
-### Nineteenth Page (Nineteenth Page)
-**Nineteenth Page** (`nineteenth_page`, text, not required): This page is for general comments or information.
-
-### Twentieth Page (Twentieth Page)
-**Twentieth Page** (`twentieth_page`, text, not required): This page is for general comments or information.
-
-### Twentyfirst Page (Twentyfirst Page)
-**Twentyfirst Page** (`twentyfirst_page`, text, not required): This page is for general comments or information.
-
-### Twentysecond Page (Twentysecond Page)
-**Twentysecond Page** (`twentysecond_page`, text, not required): This page is for general comments or information.
-
-### Twentythird Page (Twentythird Page)
-**Twentythird Page** (`twentythird_page`, text, not required): This page is for general comments or information.
-
-### Twentyfourth Page (Twentyfourth Page)
-**Twentyfourth Page** (`twentyfourth_page`, text, not required): This page is for general comments or information.
-
-### Twentyfifth Page (Twentyfifth Page)
-**Twentyfifth Page** (`twentyfifth_page`, text, not required): This page is for general comments or information.
-
-### Sixth Page (Sixth Page)
-**Sixth Page** (`sixth_page`, text, not required): This page has a hint for additional information. Please use this hint to guide your response.
+This is a self-assessment of opinions and self-reported familiarity, not a validated or scored knowledge test, so do not use its results to make hiring, volunteer-placement, or credentialing decisions. Review the museum-specific answer to the collection focus question so it matches the actual museum before publishing. Keep participant names and emails private, and offer an anonymous option if the assessment will be shared or analyzed.

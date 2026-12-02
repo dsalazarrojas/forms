@@ -15,183 +15,81 @@ inputSchema:
     title: Performance Analytics Awareness Survey
     pages:
     - id: 1
-      name: business_screens
-      label: Business Screens
-      hint: null
+      name: team_name
+      label: Team or Department Name
+      hint: Enter the name of the team or department you work in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: performance_indicators
-      label: Performance Indicators
-      hint: null
+      name: knows_key_indicators
+      label: Do You Know Your Team's Key Performance Indicators?
+      hint: Select whether you know which metrics your team is measured against.
       type: select_one
       options:
-      - Performance Indicators 1
-      - Performance Indicators 2
-      - Performance Indicators 3
-      required: false
+      - 'Yes'
+      - Partially
+      - 'No'
+      required: true
     - id: 3
-      name: reporting_frequency
-      label: Reporting Frequency
-      hint: null
-      type: time
+      name: indicators_examples
+      label: Examples of Indicators You Know
+      hint: Optional. List the performance indicators you are aware of.
+      type: text
       options: []
       required: false
     - id: 4
+      name: reporting_frequency
+      label: How Often Is Performance Reported to You?
+      hint: Select how often you receive performance updates or reports.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Rarely or never
+      required: true
+    - id: 5
       name: reporting_methods
-      label: Reporting Methods
-      hint: null
+      label: How Do You Receive Performance Reports?
+      hint: Select every way performance information is shared with you.
       type: select_multiple
       options:
-      - Reporting Method 1
-      - Reporting Method 2
-      - Reporting Method 3
-      required: false
-    - id: 5
-      name: reporting_methods_note
-      label: Reporting Methods Note
-      hint: null
-      type: note
-      options: []
+      - Dashboard
+      - Email report
+      - Meetings
+      - Spreadsheets
+      - Other
       required: false
     - id: 6
-      name: reporting_frequency_awareness
-      label: Reporting Frequency Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: knows_data_sources
+      label: Do You Know Where Your Data Comes From?
+      hint: Select whether you know the systems or sources behind your performance data.
+      type: select_one
+      options:
+      - 'Yes'
+      - Partially
+      - 'No'
+      required: true
     - id: 7
-      name: performance_indicators_awareness
-      label: Performance Indicators Awareness
-      hint: null
-      type: text
+      name: awareness_gaps
+      label: Where Would You Like More Clarity?
+      hint: Describe the areas of performance reporting you would like to understand better.
+      type: note
       options: []
       required: false
     - id: 8
-      name: reporting_methods_awareness
-      label: Reporting Methods Awareness
-      hint: null
-      type: text
+      name: improvement_suggestions
+      label: Improvement Suggestions
+      hint: Share ideas for making performance information easier to understand or more useful.
+      type: note
       options: []
       required: false
     - id: 9
-      name: data_source_awareness
-      label: Data Source Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: reporting_channels
-      label: Reporting Channels
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: reporting_channels_awareness
-      label: Reporting Channels Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: reporting_frequency_note
-      label: Reporting Frequency Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: performance_indicators_note
-      label: Performance Indicators Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: reporting_methods_note
-      label: Reporting Methods Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: reporting_frequency_awareness_note
-      label: Reporting Frequency Awareness Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: performance_indicators_awareness_note
-      label: Performance Indicators Awareness Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: reporting_methods_awareness_note
-      label: Reporting Methods Awareness Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: reporting_channels_note
-      label: Reporting Channels Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: reporting_channels_awareness_note
-      label: Reporting Channels Awareness Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: reporting_channels_awareness_note
-      label: Reporting Channels Awareness Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: reporting_methods_awareness_note
-      label: Reporting Methods Awareness Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: data_source_awareness_note
-      label: Data Source Awareness Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: reporting_frequency_note
-      label: Reporting Frequency Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: reporting_frequency_awareness_note
-      label: Reporting Frequency Awareness Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: reporting_channels_awareness_note
-      label: Reporting Channels Awareness Note
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback about performance reporting in your organization.
       type: note
       options: []
       required: false

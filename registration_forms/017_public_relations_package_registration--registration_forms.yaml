@@ -1,189 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: public-relations-package-registration
+    title: Public Relations Package Registration
     pages:
     - id: 1
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: The company or agency registering this PR package.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pr_package_details
-      label: PR Package Details
-      hint: null
+      name: contact_name
+      label: Contact Person
+      hint: Name of the person who manages this registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: prospects_and_relationships
-      label: Prospects and Relationships
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where the PR team should send updates about the package.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: campaign_timelines
-      label: Campaign Timelines
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional — a direct line in case of scheduling questions.
       type: text
       options: []
       required: false
     - id: 5
-      name: contact_preference
-      label: Contact Preference
-      hint: null
+      name: package_name
+      label: PR Package Name
+      hint: Give the package or campaign a short working name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: email_preferences
-      label: Email Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: package_type
+      label: Package Type
+      hint: Choose the closest match to what the package includes.
+      type: select_one
+      options:
+      - Press release only
+      - Press release and media outreach
+      - Full campaign (release, outreach, and social)
+      - Other
+      required: true
     - id: 7
-      name: notes_and_feedback
-      label: Notes and Feedback
-      hint: null
+      name: package_description
+      label: Package Description
+      hint: What does the package cover — the deliverables, inclusions, and any limits?
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: submission_status
-      label: Submission Status
-      hint: null
+      name: target_audience
+      label: Target Audience
+      hint: Who should this campaign reach — by industry, role, or geography?
       type: text
       options: []
       required: false
     - id: 9
-      name: submission_date
-      label: Submission Date
-      hint: null
+      name: campaign_start_date
+      label: Campaign Start Date
+      hint: When the campaign or coverage window begins.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
+      name: campaign_end_date
+      label: Campaign End Date
+      hint: Optional — when the campaign is expected to end.
+      type: date
       options: []
       required: false
     - id: 11
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: target_outlets
+      label: Target Media Outlets
+      hint: Select the types of outlets you want the package to reach. Skip if not decided yet.
+      type: select_multiple
+      options:
+      - Local media
+      - National media
+      - Industry trade press
+      - Online news outlets
+      - Broadcast and podcasts
+      - Influencers and bloggers
       required: false
     - id: 12
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: campaign_start_date
-      label: Campaign Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: campaign_end_date
-      label: Campaign End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: prospects
-      label: Prospects
-      hint: null
-      type: select_multiple
-      options:
-      - Agency A
-      - Agency B
-      - Agency C
-      required: false
-    - id: 20
-      name: relationships
-      label: Relationships
-      hint: null
-      type: select_multiple
-      options:
-      - Relationship 1
-      - Relationship 2
-      - Relationship 3
-      required: false
-    - id: 21
-      name: submission_status
-      label: Submission Status
-      hint: null
+      name: media_relationships
+      label: Existing Media Contacts
+      hint: Whether you can already get introductions to specific reporters or editors.
       type: select_one
       options:
-      - Draft
-      - Published
-      - In Progress
+      - 'No'
+      - 'Yes'
       required: false
-    - id: 22
-      name: email_1
-      label: Email 1
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: email_3
-      label: Email 3
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 13
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: How you prefer the PR team to reach you with updates.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      required: true
+    - id: 14
+      name: notes
+      label: Notes
+      hint: Anything else the PR team should know about this package.
+      type: text
       options: []
       required: false

@@ -1,67 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: packaging_prototype_program_application_form
+    title: Packaging Prototype Program Application
     pages:
     - id: 1
-      name: project_description
-      label: Project Description
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter your full name as the primary contact for this application
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_type
-      label: Project Type
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
+      name: company_name
+      label: Company or Organization
+      hint: Enter your company name; leave blank if applying as an individual
+      type: text
+      options: []
       required: false
     - id: 3
-      name: design_file
-      label: Design File
-      hint: null
+      name: project_description
+      label: Project Description
+      hint: Describe your product, packaging goals, and what you want to prototype in 2-3 sentences
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: application_file
-      label: Application File
-      hint: null
+      name: prototype_type
+      label: Prototype Type
+      hint: Select the type of packaging prototype you are requesting
+      type: select_one
+      options:
+      - Primary Packaging
+      - Secondary or Shipping Packaging
+      - Sustainable Material Trial
+      - Structural Redesign
+      - Other
+      required: true
+    - id: 5
+      name: design_file_link
+      label: Design File Link
+      hint: Paste a shareable link to your artwork or dieline PDF; enter N/A if not ready yet
       type: text
       options: []
-      required: false
-    - id: 5
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      - C
       required: false
     - id: 6
-      name: project_budget
-      label: Project Budget
-      hint: null
-      type: number
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where program updates and review decisions should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: evaluation_date
-      label: Evaluation Date
-      hint: null
-      type: date
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number for follow-up questions
+      type: text
       options: []
       required: false
     - id: 8
-      name: evaluation_time
-      label: Evaluation Time
-      hint: null
-      type: time
+      name: project_budget
+      label: Estimated Prototype Budget (USD)
+      hint: Enter the amount allocated for prototyping; leave blank if you need a cost estimate
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: preferred_review_date
+      label: Preferred Review Date
+      hint: Select the date by which you would like your prototype reviewed, if you have a deadline
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Add material preferences, quantity needed, sustainability goals, or anything else reviewers should know
+      type: text
       options: []
       required: false

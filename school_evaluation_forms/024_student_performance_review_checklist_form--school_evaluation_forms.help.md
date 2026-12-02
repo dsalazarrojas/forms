@@ -1,31 +1,27 @@
 # Student Performance Review Checklist Form - Help Guide
 ## Purpose
-This form is designed to provide a structured way to evaluate student performance during the school term. It aims to capture relevant information about the student, their school term, and their performance in various areas. The goal is to help teachers and evaluators conduct a thorough and fair assessment of the student's progress.
+This form gives teachers and evaluators a structured way to review a student's performance during a school term. It collects the student's grade level, the term being reviewed, ratings for academic performance, participation, behavior, and attendance, along with narrative notes on strengths, areas for improvement, and recommendations. It is used to support regular progress reviews and parent-teacher conversations.
 
 ## How To Complete This Form
-1. Enter the student's name in the "Student Name" field.
-2. Select the school term the student was in during the evaluation period.
-3. Choose the date of the evaluation from the calendar.
-4. Select the correct evaluation date.
-5. Choose the student's level of performance in each relevant area (High, Middle, or College).
-6. Select the specific student levels that apply to the areas where you have marked "High" performance.
-7. Check "Yes" or "No" to indicate if the evaluation was conducted by a counselor.
-8. Select the name of the counselor who conducted the evaluation.
-9. Describe the student's performance in the "Student Performance" field.
-10. List the student's strengths and areas of improvement in the "Strengths Areas" and "Areas For Improvement" fields.
-11. Add any comments or recommendations in the "Comments" and "Recommendations" fields.
+Enter the student's name, grade level, and the term the review covers, then record the date of the review and your name as the evaluator. Rate the student from 1 to 5 in each performance area, and add short notes for strengths, areas for improvement, and any recommended next steps. Submit the form to save the completed checklist.
 
 ## Field-by-Field Explanation
-* **Student Name** (`student_name`, text, required/optional): Enter the student's name as it appears on their school record.
-* **School Term** (`school_term`, text, required/optional): Select the school term the student was in during the evaluation period.
-* **Date Of Evaluation** (`date_of_evaluation`, date, required/optional): Choose the date of the evaluation from the calendar.
-* **Evaluation Date** (`evaluation_date`, date, required/optional): Select the date of the evaluation.
-* **Student Level** (`student_level`, select_multiple, required/optional): Select the level of performance in each relevant area (High, Middle, or College).
-* **Select All That Apply** (`student_level_options`, select_one, required/optional): Select the specific student levels that apply to the areas where you have marked "High" performance.
-* **Evaluation Counselor** (`evaluation_counselor`, select_one, required/optional): Check "Yes" or "No" to indicate if the evaluation was conducted by a counselor.
-* **Evaluation Counselor** (`evaluation_counselor`, select_one, required/optional): Select the name of the counselor who conducted the evaluation.
-* **Student Performance** (`student_performance`, text, required/optional): Describe the student's performance in this area.
-* **Strengths Areas** (`strengths_areas`, text, required/optional): List the student's strengths and areas of improvement.
-* **Areas For Improvement** (`areas_for_improvement`, text, required/optional): List the areas where the student needs improvement.
-* **Comments** (`comments`, text, required/optional): Add any comments or feedback about the student's performance.
-* **Recommendations** (`recommendations`, text, required/optional): Add any recommendations for the student.
+* **Student Name** (Required, text): The student's full name as it appears on their school record.
+* **Grade Level** (Required, select one): Elementary, Middle School, High School, or College.
+* **School Term** (Required, text): The term or semester this review covers, such as "Fall 2026."
+* **Evaluation Date** (Required, date): The date the review was completed.
+* **Evaluator Name** (Required, text): The teacher or staff member completing the review.
+* **Academic Performance** (Required, select one): Rate from 1 (needs significant support) to 5 (excellent).
+* **Class Participation** (Required, select one): Rate engagement from 1 (rarely participates) to 5 (actively engaged).
+* **Behavior and Conduct** (Required, select one): Rate conduct from 1 (needs significant attention) to 5 (excellent).
+* **Attendance** (Required, select one): Rate attendance and punctuality from 1 (frequent absences) to 5 (excellent).
+* **Strengths** (Required, text): Areas where the student is performing well.
+* **Areas for Improvement** (Required, text): Areas where the student could improve.
+* **Recommendations** (Required, text): Recommended next steps, supports, or goals.
+* **Additional Comments** (Optional, text): Any other observations.
+
+## Before Publishing
+- This form is a teacher's progress-review checklist; it is not a diagnostic, medical, or special-education eligibility assessment. Keep the language in hints and any guidance consistent with that limited purpose.
+- Reviews become part of the student's educational record, so restrict who can view and edit them and follow your school's policies on sharing student information with parents and staff.
+- Ratings combine multiple behaviors; make sure evaluators understand the scale is one person's assessment for reporting purposes, not a definitive grade or a comparison between students.
+- Keep descriptions specific and factual so the written notes remain fair and useful, and avoid making claims about learning difficulties or disabilities that the reviewer is not qualified to make.

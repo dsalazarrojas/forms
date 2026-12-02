@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: creative_portfolio_review_booking_form
+    title: Creative Portfolio Review Booking
     pages:
     - id: 1
       name: review_session
-      label: review_session
-      hint: null
+      label: Preferred Review Date
+      hint: The date you want your one-on-one portfolio review. Sessions run on published review days only.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: portfolio_link
-      label: portfolio_link
-      hint: null
+      label: Portfolio Link
+      hint: URL to your online portfolio (personal site, Behance, Dropbox PDF, etc.). If your work is physical or not online, leave this blank and bring it with you.
       type: text
       options: []
       required: false
     - id: 3
       name: review_time
-      label: review_time
-      hint: null
+      label: Preferred Start Time
+      hint: Your preferred start time on the review date. We confirm the exact slot by email — requests are first come, first served.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_details
-      label: contact_details
-      hint: null
+      label: What Happens Next
+      hint: We confirm your slot by email within two business days. Reviews run 20 minutes; arrive five minutes early with your work ready to show.
       type: note
       options: []
       required: false
     - id: 5
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where we send your confirmation, assigned reviewer, and any schedule changes.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number (Optional)
+      hint: Only used for same-day schedule changes we cannot reach you about by email.
       type: text
       options: []
       required: false
     - id: 7
       name: submit
-      label: submit
-      hint: null
+      label: Full Name
+      hint: Name under which your review reservation should be held.
       type: text
       options: []
-      required: false
+      required: true

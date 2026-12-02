@@ -1,60 +1,46 @@
-# flower_seeds_order_form - Help Guide
+# Flower Seeds Order Form - Help Guide
+
 ## Purpose
-This form is used to gather information about a customer's order for flowers and seeds.
+
+This form is used by customers to order flower seeds from a garden or seed supplier. It collects the customer's contact details, the type and quantity of seeds they want, their shipping and delivery preferences, and how they intend to pay. The shop uses the submitted details to fulfill the order and confirm delivery.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your **customer name** in the "customer name" field. This is a required field and should be filled in carefully.
-2. Enter your **email address** in the "email" field. This is also a required field and should be checked for accuracy.
-3. Fill in your **phone number** in the "phone" field. This is a required field and should be correct.
-4. Select the **seed type** from the options provided. This is a required field and can be either "Petunia", "Viola", or "Daffodil".
-5. Enter the **quantity** of seeds you are ordering. This is a required field and should be a number.
-6. Fill in your **shipping address** in the "shipping address" field. This is a required field and should be correct.
-7. Choose a **payment method** from the options provided. This is a required field and can be either "Credit Card" or "PayPal".
-8. (Optional) Enter any additional **note** you may have. This field is not required.
-9. (Optional) Specify the **flower type** and **seed color** of the seeds you are ordering. These fields are not required.
-10. (Optional) Specify the **flower size** of the seeds you are ordering. This field is not required.
-11. (Optional) Enter the **seed count** of seeds you are ordering. This is not required.
-12. Choose the **delivery method** for your order. This field is not required.
-13. (Optional) Enter the **seed price** of the seeds you are ordering. This field is not required.
-14. The **total price** of your order will be automatically calculated and displayed.
-15. Select the **payment status** of your order from the options provided. This is a required field and can be "Paid", "Partially paid", or "Unpaid".
-16. Choose the **status** of your order from the options provided. This is a required field and can be either "Active" or "Inactive".
-17. (Optional) Enter the **seed weight** of the seeds you are ordering. This field is not required.
-18. (Optional) Enter the **seed length** of the seeds you are ordering. This field is not required.
-19. (Optional) Enter the **seed count** of seeds you are ordering again. This is not required.
-20. Enter the **delivery date** for your order. This field is not required.
-21. Enter the **delivery time** for your order. This field is not required.
-22. Enter your **delivery address** for your order. This field is not required.
-23. (Optional) Choose whether or not to use **delivery method** for your order. This field is not required.
+1. Enter your name, email address, and phone number so the shop can contact you about the order.
+2. Select the type of seeds you want and enter the number of packs you are ordering.
+3. Enter the address where the seeds should be shipped.
+4. Choose how you will pay, then enter the order date.
+5. Use the optional fields to add details like preferred seed color, bloom color, or flower size.
+6. If you need the order delivered by a certain date, enter your preferred delivery date and time.
+7. Select a delivery method, and add any special instructions in the notes field.
+8. Submit the form. The shop's team will confirm your order and payment before shipping.
 
 ## Field-by-Field Explanation
 
-* **Customer Name**: This field is required and should be filled in with your actual customer name.
-* **Email**: This field is required and should be entered in the correct format (e.g., username@domain.com).
-* **Phone**: This field is required and should be the correct phone number of the customer.
-* **Seed Type**: This is a required field where you can select the type of seeds you are ordering (Petunia, Viola, or Daffodil).
-* **Quantity**: This field is required and should be the number of seeds you are ordering.
-* **Shipping Address**: This field is required and should be the correct address where the seeds will be shipped.
-* **Order Date**: This field is required and should be the date of the order.
-* **Payment Method**: This field is required and should be selected as either "Credit Card" or "PayPal".
-* **Note**: This field is optional and any additional note you may have can be entered here.
-* **Flower Type**: This field is not required and can be used to specify the type of flower you are ordering.
-* **Seed Color**: This field is not required and should be used to specify the color of the seeds.
-* **Flower Size**: This field is not required and can be used to specify the size of the flower.
-* **Seed Count**: This field is not required and can be used to specify the count of seeds.
-* **Seed Price**: This field is not required and should be used to specify the price of the seeds.
-* **Total Price**: This field is automatically calculated and displayed.
-* **Payment Status**: This field is required and should be selected as either "Paid", "Partially paid", or "Unpaid".
-* **Status**: This field is required and should be selected as either "Active" or "Inactive".
-* **Seed Weight**: This field is not required and can be used to specify the weight of the seeds.
-* **Seed Length**: This field is not required and can be used to specify the length of the seeds.
-* **Seed Count**: This field is not required and can be used to specify the count of seeds.
-* **Delivery Date**: This field is not required and can be used to specify the delivery date for the order.
-* **Delivery Time**: This field is not required and can be used to specify the delivery time for the order.
-* **Delivery Address**: This field is not required and can be used to specify the address where the delivery should be made.
-* **Delivery Method**: This field is not required and can be used to specify whether or not to use delivery method for the order.
-* **Seed Price**: This field is not required and can be used to specify the price of the seeds.
-* **Payment Status**: This field is required and should be selected as either "Paid", "Partially paid", or "Unpaid".
-* **Status**: This field is required and should be selected as either "Active" or "Inactive".
+* **Customer Name** (required): Your full name as it appears on your payment method.
+* **Email Address** (required): Your email for order and shipping updates.
+* **Phone Number** (required): A phone number for delivery questions.
+* **Seed Type** (required): The flower seeds you want to order, such as Petunia, Viola, or Daffodil.
+* **Quantity** (required): How many packs of seeds you are ordering.
+* **Shipping Address** (required): The full address where seeds should be shipped.
+* **Order Date** (required): The date the order is placed.
+* **Payment Method** (required): Credit Card, PayPal, or Bank Transfer.
+* **Additional Notes**: Special instructions, such as a gift message or delivery preferences.
+* **Flower Type**: The specific flower variety if the seed type has several.
+* **Seed Color**: The bloom color you prefer, such as pink, white, or mixed.
+* **Flower Size**: Expected plant or flower size if the variety offers options.
+* **Seeds per Pack**: The number of seeds you expect in each pack if the listing varies.
+* **Preferred Delivery Date**: A date you would like the order delivered.
+* **Preferred Delivery Time**: A time window for delivery if available.
+* **Delivery Address**: An alternate address if delivery should go somewhere else.
+* **Delivery Method**: Standard Shipping, Express Shipping, or Local Pickup.
+* **Seed Price**: The unit price per pack if you are tracking pricing.
+* **Total Price**: The total amount for the order.
+* **Payment Status**: Paid, Partially Paid, or Unpaid. Usually completed by the shop.
+* **Order Status**: Pending, Confirmed, Shipped, Delivered, or Cancelled. Usually completed by the shop.
+* **Seed Weight**: The weight per pack if it matters for your order.
+* **Seed Length**: The seed size in millimeters if it helps identify the variety.
+
+## Before Publishing
+
+Decide who will receive these orders and how they will be processed before publishing the form, since customers expect a confirmation after submitting. Make sure the seed types and delivery options listed match what you actually sell and ship, and confirm you have a process for handling payment details securely if customers enter them. Review your shipping terms, such as delivery windows and pickup options, so the choices on the form match your real policies. This template does not provide legal advice about sales contracts or payment processing rules.

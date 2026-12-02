@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: studio_guest_feature_consent_form
+    title: Studio Guest Feature Consent Form
     pages:
     - id: 1
       name: guest_consent
-      label: Guest Consent
-      hint: null
+      label: Guest Consent Statement
+      hint: Paste or describe the consent statement the guest is agreeing to for this feature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Contact Information to Collect
+      hint: Select the contact details you are collecting from the guest. Choose all that apply.
       type: select_multiple
       options:
       - Name
@@ -22,162 +22,162 @@ inputSchema:
       required: false
     - id: 3
       name: signature
-      label: Signature
-      hint: Please sign above.
+      label: Guest Signature
+      hint: Sign to confirm you consent to being featured in this production.
       type: note
       options: []
-      required: false
+      required: true
     - id: 4
       name: date_signed
       label: Date Signed
-      hint: null
+      hint: Enter the date the guest signed this consent form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: time_signed
       label: Time Signed
-      hint: null
+      hint: Enter the time the guest signed the form.
       type: time
       options: []
       required: false
     - id: 6
       name: email_signature
-      label: Email Signature
-      hint: null
+      label: Guest Email Address
+      hint: Enter the guest's email address for records and correspondence.
       type: email
       options: []
       required: false
     - id: 7
       name: note
-      label: Note
-      hint: null
+      label: Guest Notes
+      hint: Add any notes about the guest's consent or the production details.
       type: text
       options: []
       required: false
     - id: 8
       name: contact_number
-      label: Contact Number
-      hint: null
+      label: Guest Phone Number
+      hint: Enter the guest's phone number, including area code.
       type: text
       options: []
       required: false
     - id: 9
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Guest Email (Secondary)
+      hint: Enter an additional email address for the guest if needed.
       type: email
       options: []
       required: false
     - id: 10
       name: name
-      label: Name
-      hint: null
+      label: Guest Full Name
+      hint: Enter the guest's full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: address
-      label: Address
-      hint: null
+      label: Guest Home Address
+      hint: Enter the guest's home address, including city, state, and ZIP code.
       type: text
       options: []
       required: false
     - id: 12
       name: contact_address
-      label: Contact Address
-      hint: null
+      label: Guest Contact Address
+      hint: Enter the address the guest prefers for production correspondence.
       type: text
       options: []
       required: false
     - id: 13
       name: name_of_guest
       label: Name of Guest
-      hint: null
+      hint: Enter the guest's name exactly as it should appear in production credits.
       type: text
       options: []
       required: false
     - id: 14
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Guest Contact Phone
+      hint: Enter the best phone number to reach the guest during production.
       type: text
       options: []
       required: false
     - id: 15
       name: name_of_host
-      label: Name of Host
-      hint: null
+      label: Host Name
+      hint: Enter the name of the studio host who will feature the guest.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
       name: contact_email_host
-      label: Contact Email Host
-      hint: null
+      label: Host Email Address
+      hint: Enter the host's primary email address for production correspondence.
       type: email
       options: []
       required: false
     - id: 17
       name: contact_number_host
-      label: Contact Number Host
-      hint: null
+      label: Host Phone Number
+      hint: Enter the host's phone number, including area code.
       type: text
       options: []
       required: false
     - id: 18
       name: name_of_contact
-      label: Name of Contact
-      hint: null
+      label: Studio Contact Name
+      hint: Enter the name of the studio staff member who manages this consent.
       type: text
       options: []
       required: false
     - id: 19
       name: signature_host
-      label: Signature of Host
-      hint: Please sign above.
+      label: Host Signature
+      hint: The host signs to confirm they have reviewed the guest's consent.
       type: note
       options: []
       required: false
     - id: 20
       name: date_signed_host
-      label: Date Signed Host
-      hint: null
+      label: Host Date Signed
+      hint: Enter the date the host signed the form.
       type: date
       options: []
       required: false
     - id: 21
       name: time_signed_host
-      label: Time Signed Host
-      hint: null
+      label: Host Time Signed
+      hint: Enter the time the host signed the form.
       type: time
       options: []
       required: false
     - id: 22
       name: email_signature_host
-      label: Email Signature Host
-      hint: null
+      label: Host Email for Signature
+      hint: Enter the email address used for the host's signature record.
       type: email
       options: []
       required: false
     - id: 23
-      name: contact_number_host
-      label: Contact Number Host
-      hint: null
+      name: host_phone_alt
+      label: Host Phone (Alternate)
+      hint: Enter a second phone number for the host if needed.
       type: text
       options: []
       required: false
     - id: 24
-      name: contact_email_host
-      label: Contact Email Host
-      hint: null
+      name: host_email_alt
+      label: Host Email (Alternate)
+      hint: Enter an alternate email address for the host if needed.
       type: email
       options: []
       required: false
     - id: 25
       name: note_host
-      label: Note Host
-      hint: null
+      label: Host Notes
+      hint: Add any notes about the host's review or the production schedule.
       type: text
       options: []
       required: false

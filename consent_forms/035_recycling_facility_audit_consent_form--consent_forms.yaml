@@ -1,81 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: recycling_facility_audit_consent_form
+    title: Recycling Facility Audit Consent Form
     pages:
     - id: 1
       name: facility_details
-      label: facility_details
-      hint: null
+      label: Facility Name and Address
+      hint: Legal name and street address of the facility being audited.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: preferred_audit_dates
-      label: preferred_audit_dates
-      hint: null
+      label: Preferred Audit Windows
+      hint: Which scheduling windows suit your operation. Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Weekday mornings
+      - Weekday afternoons
+      - Weekends
+      - Any day
+      required: true
     - id: 3
       name: facility_contacts
-      label: facility_contacts
-      hint: null
+      label: On-Site Contact Available
+      hint: Whether a staff member can accompany auditors throughout the visit.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 4
       name: facility_contacts_2
-      label: facility_contacts_2
-      hint: null
+      label: Photography Permitted
+      hint: Whether auditors may photograph equipment, processes, and records during the audit.
       type: select_one
       options:
       - 'Yes'
+      - With restrictions
       - 'No'
-      required: false
+      required: true
     - id: 5
       name: consent
-      label: consent
-      hint: null
-      type: note
-      options: []
-      required: false
+      label: Audit Consent
+      hint: Your agreement to the audit as described in the accompanying audit plan, including its objectives and scope.
+      type: select_one
+      options:
+      - I Consent
+      - I Do Not Consent
+      required: true
     - id: 6
       name: preferred_audit_date
-      label: preferred_audit_date
-      hint: null
+      label: Proposed Audit Date
+      hint: The specific date you propose for the audit to begin.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: facility_contact
-      label: facility_contact
-      hint: null
+      label: Primary Facility Contact
+      hint: Name, role, phone, and email of the person coordinating the audit on site.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: facility_contact_2
-      label: facility_contact_2
-      hint: null
+      label: Secondary Contact
+      hint: Backup contact reachable if the primary contact is unavailable.
       type: text
       options: []
       required: false
     - id: 9
       name: assigned_tool
-      label: assigned_tool
-      hint: null
+      label: Assigned Auditor
+      hint: Coordinator use only. The auditor assigned to conduct this audit.
       type: text
       options: []
       required: false
     - id: 10
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Additional Notes or Access Restrictions
+      hint: Safety requirements, restricted zones, PPE rules, or anything else auditors must know before arriving.
+      type: text
       options: []
       required: false

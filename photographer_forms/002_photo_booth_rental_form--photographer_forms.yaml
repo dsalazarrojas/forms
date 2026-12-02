@@ -1,110 +1,110 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Photo Booth Rental Form
     pages:
     - id: 1
-      name: customer_name
-      label: customer name
-      hint: null
-      type: text
+      name: contact_section
+      label: Contact and Event Details
+      hint: Tell us who you are and when and where the event takes place.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: customer_name
+      label: Full Name
+      hint: Enter the name of the person booking the photo booth.
+      type: text
       options: []
       required: true
     - id: 3
-      name: phone
-      label: phone
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Enter the email address where we should send the rental confirmation and quote.
+      type: email
       options: []
       required: true
     - id: 4
-      name: address
-      label: address
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about your booking.
       type: text
       options: []
       required: true
     - id: 5
-      name: city
-      label: city
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: What is the event? For example, wedding, corporate party, or birthday.
       type: text
       options: []
       required: true
     - id: 6
-      name: state
-      label: state
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 7
-      name: photo_booth_type
-      label: photoประกbooth type
-      hint: null
-      type: select_multiple
-      options:
-      - Single
-      - Multi
-      required: true
-    - id: 8
-      name: date
-      label: date
-      hint: null
+      name: event_date
+      label: Event Date
+      hint: Select the date of your event.
       type: date
       options: []
       required: true
-    - id: 9
-      name: time
-      label: time
-      hint: null
+    - id: 7
+      name: event_start_time
+      label: Event Start Time
+      hint: Select the time the photo booth should be ready by.
       type: time
       options: []
       required: true
-    - id: 10
-      name: photo_booth_rental_hours
-      label: photo booth rental hours
-      hint: null
-      type: number
-      options: []
+    - id: 8
+      name: rental_duration
+      label: Rental Duration
+      hint: Select how long you would like the photo booth at your event.
+      type: select_one
+      options:
+      - 2 Hours
+      - 3 Hours
+      - 4 Hours
+      - 5 Hours
+      - Full Day
       required: true
-    - id: 11
-      name: photo_booth_rental_price
-      label: photo booth rental price
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 12
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+    - id: 9
+      name: event_location
+      label: Event Location
+      hint: Enter the venue name and city, for example "Grand Hotel, Austin."
       type: text
       options: []
       required: true
-    - id: 14
-      name: photo_booth_rental_status
-      label: photo booth rental status
-      hint: null
+    - id: 10
+      name: photo_booth_type
+      label: Photo Booth Type
+      hint: Select the style of photo booth you would like.
       type: select_one
       options:
-      - Available
-      - Rented
-      - Not Available
+      - Classic Enclosed Booth
+      - Open Air Booth
+      - Mirror Booth
+      - 360 Video Booth
+      - GIF or Animated Booth
       required: true
+    - id: 11
+      name: theme_preferences
+      label: Theme or Customization Preferences
+      hint: Optional. Describe any theme, backdrop, or print customization you want.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Additional Notes
+      hint: Optional. Share anything else we should know about your event.
+      type: text
+      options: []
+      required: false

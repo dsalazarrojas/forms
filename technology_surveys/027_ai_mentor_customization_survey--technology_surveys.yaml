@@ -13,7 +13,7 @@ inputSchema:
     - id: 2
       name: full_name
       label: Full Name
-      hint: null
+      hint: Your name, so we can personalize your mentoring sessions
       type: text
       options: []
       required: true
@@ -33,7 +33,7 @@ inputSchema:
     - id: 4
       name: skill_level_baseline
       label: Current Skill Level in this Domain
-      hint: null
+      hint: How experienced you already are in this area
       type: select_one
       options:
       - Novice (Just starting)
@@ -44,7 +44,7 @@ inputSchema:
     - id: 5
       name: mentorship_style_header
       label: '--- Mentorship Style & Tone ---'
-      hint: null
+      hint: Choose how you want your AI mentor to communicate with you.
       type: note
       options: []
       required: false
@@ -62,7 +62,7 @@ inputSchema:
     - id: 7
       name: mentor_tone
       label: Desired Mentor Tone
-      hint: null
+      hint: The tone you would find most helpful
       type: select_one
       options:
       - Professional / Formal
@@ -73,7 +73,7 @@ inputSchema:
     - id: 8
       name: interaction_frequency
       label: How often do you want 'Proactive' check-ins from your mentor?
-      hint: null
+      hint: How frequently you want the mentor to reach out on its own
       type: select_one
       options:
       - Daily (Morning/Evening Sync)
@@ -84,7 +84,7 @@ inputSchema:
     - id: 9
       name: customization_details_header
       label: '--- Content and Logistics ---'
-      hint: null
+      hint: Shape the content, tools, and privacy of your mentoring experience.
       type: note
       options: []
       required: false
@@ -98,7 +98,7 @@ inputSchema:
     - id: 11
       name: depth_of_response
       label: Preferred Depth of Technical Explanations
-      hint: null
+      hint: How detailed you want answers to be
       type: select_one
       options:
       - High-level / Conceptual
@@ -108,7 +108,7 @@ inputSchema:
     - id: 12
       name: preferred_input_method
       label: Preferred Interaction Method
-      hint: null
+      hint: The formats you want to use with your mentor
       type: select_multiple
       options:
       - Text Chat
@@ -119,7 +119,7 @@ inputSchema:
     - id: 13
       name: tool_integrations
       label: Which tools should the AI Mentor integrate with?
-      hint: null
+      hint: The tools you would like the mentor to connect to
       type: select_multiple
       options:
       - Google Calendar
@@ -130,7 +130,7 @@ inputSchema:
     - id: 14
       name: data_memory_preference
       label: Conversation Memory & Privacy
-      hint: null
+      hint: How much the mentor should remember about you
       type: select_one
       options:
       - Full Memory (Retain all context indefinitely)
@@ -140,21 +140,21 @@ inputSchema:
     - id: 15
       name: primary_language
       label: Preferred Interaction Language
-      hint: null
+      hint: The language you want the mentor to use
       type: text
       options: []
       required: true
     - id: 16
       name: contact_email
       label: Email (to sync your preferences across devices)
-      hint: null
+      hint: Where we should send your saved preferences
       type: email
       options: []
       required: true
     - id: 17
       name: survey_completion_date
       label: Date
-      hint: null
+      hint: The date you are completing this survey
       type: date
       options: []
       required: true

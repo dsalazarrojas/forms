@@ -1,5 +1,5 @@
 # AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
+# Not affiliated with, endorsed by, derived from any form platform
 # This form was created by AI using only public survey topic metadata
 # (title + industry/category) as inspiration. It is an original adaptation
 # and does not copy, extract, or use proprietary content from Jotform,
@@ -12,192 +12,179 @@
 inputSchema:
   type: object
   properties:
-    title: rugby_league_registration_form
+    title: Rugby League Player Registration Form
     pages:
     - id: 1
-      name: player_info
-      label: Player Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the player's legal full name as it appears on identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: The player's birth date is used to confirm age eligibility for the division.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emergency_contacts
-      label: Emergency Contacts
-      hint: null
-      type: text
-      options: []
+      name: gender
+      label: Gender
+      hint: Select how the player identifies for team placement and records.
+      type: select_one
+      options:
+      - Male
+      - Female
+      - Non-binary
+      - Prefer not to say
       required: false
     - id: 4
-      name: emergency_contact_relationships
-      label: Emergency Contact Relationships
-      hint: null
-      type: select_multiple
-      options:
-      - John Doe
-      - Jane Doe
-      required: false
+      name: home_address
+      label: Home Address
+      hint: Full street address, including city and postal code, where the player resides.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: A phone number where the player or a parent or guardian can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: medical_notes
-      label: Medical Notes
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Used to send registration confirmation and team updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: insurance_info
-      label: Insurance Info
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Name of the person to reach in case of an injury or emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: player_experience
-      label: Player Experience
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone Number
+      hint: A phone number where the emergency contact can be reached at all times during play.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: emergency_contact_info
-      label: Emergency Contact Info
-      hint: null
-      type: text
-      options: []
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: How the emergency contact is related to the player.
+      type: select_one
+      options:
+      - Parent or guardian
+      - Spouse or partner
+      - Sibling
+      - Other family member
+      - Friend
+      - Other
       required: false
     - id: 10
-      name: emergency_contact_relationships
-      label: Emergency Contact Relationships
-      hint: null
-      type: select_multiple
-      options:
-      - John Doe
-      - Jane Doe
+      name: known_medical_conditions
+      label: Known Medical Conditions
+      hint: List any conditions such as asthma, epilepsy, or heart issues that coaches and first aiders should know about.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: medical_certificate
-      label: Medical Certificate
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any allergies, including to foods, insect stings, or medications.
       type: text
       options: []
       required: false
     - id: 12
-      name: player_info_confirmation
-      label: Player Info Confirmation
-      hint: null
+      name: current_medication
+      label: Current Medication
+      hint: Note any medication the player regularly takes that could matter in an emergency.
       type: text
       options: []
       required: false
     - id: 13
-      name: emergency_contact_relationships2
-      label: Emergency Contact Relationships 2
-      hint: null
-      type: select_multiple
-      options:
-      - John Doe
-      - Jane Doe
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Name of the medical or sports insurance provider covering the player.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: medical_history2
-      label: Medical History 2
-      hint: null
+      name: insurance_policy_number
+      label: Insurance Policy Number
+      hint: The policy number on the player's insurance card.
       type: text
       options: []
       required: false
     - id: 15
-      name: medical_notes2
-      label: Medical Notes 2
-      hint: null
-      type: text
-      options: []
+      name: playing_experience
+      label: Playing Experience
+      hint: Select the level that best describes the player's rugby league experience.
+      type: select_one
+      options:
+      - Never played
+      - Less than one season
+      - One to three seasons
+      - More than three seasons
       required: false
     - id: 16
-      name: emergency_contact_info2
-      label: Emergency Contact Info 2
-      hint: null
-      type: text
-      options: []
+      name: preferred_position
+      label: Preferred Position
+      hint: Pick the position the player would most like to play, if any.
+      type: select_one
+      options:
+      - Prop
+      - Hooker
+      - Second row
+      - Loose forward
+      - Scrum half
+      - Stand off
+      - Centre
+      - Wing
+      - Fullback
+      - No preference
       required: false
     - id: 17
-      name: emergency_contact_relationships3
-      label: Emergency Contact Relationships 3
-      hint: null
-      type: select_multiple
+      name: jersey_size
+      label: Jersey Size
+      hint: Select the shirt size needed for the team jersey.
+      type: select_one
       options:
-      - John Doe
-      - Jane Doe
+      - Youth Small
+      - Youth Medium
+      - Youth Large
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      - Adult XL
+      - Adult XXL
       required: false
     - id: 18
-      name: medical_certificate2
-      label: Medical Certificate 2
-      hint: null
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: Required for players under 18. This person accepts responsibility for the registration.
       type: text
       options: []
       required: false
     - id: 19
-      name: player_info2
-      label: Player Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_acknowledgement
+      label: Consent and Acknowledgement
+      hint: Confirm you understand the physical nature of rugby league and that participation is at your own risk.
+      type: select_one
+      options:
+      - I understand and agree
+      - I do not agree
+      required: true
     - id: 20
-      name: emergency_contact_info2
-      label: Emergency Contact Info 2
-      hint: null
-      type: text
+      name: date_of_registration
+      label: Registration Date
+      hint: The date this registration is submitted.
+      type: date
       options: []
-      required: false
-    - id: 21
-      name: emergency_contact_relationships4
-      label: Emergency Contact Relationships 4
-      hint: null
-      type: select_multiple
-      options:
-      - John Doe
-      - Jane Doe
-      required: false
-    - id: 22
-      name: medical_history3
-      label: Medical History 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_notes3
-      label: Medical Notes 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: emergency_contact_info3
-      label: Emergency Contact Info 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: emergency_contact_relationships5
-      label: Emergency Contact Relationships 5
-      hint: null
-      type: select_multiple
-      options:
-      - John Doe
-      - Jane Doe
       required: false

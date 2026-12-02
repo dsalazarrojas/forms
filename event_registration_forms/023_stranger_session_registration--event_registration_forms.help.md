@@ -1,46 +1,30 @@
 # Stranger Session Registration - Help Guide
 ## Purpose
-This form is intended for registering participants for a stranger session. It is designed to collect necessary information for the session's organization and management.
+This form registers participants for a stranger session, a guided social meetup where people who do not know each other come together for conversation and connection. The organizer uses it to collect names and contact details, confirm which session each participant wants, and manage fees. It also captures scheduling preferences and any accessibility or dietary needs in advance.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter session details on page 1.
-2. Choose the scheduling preferences for the session.
-3. Provide participant details, including confirming their participation.
-4. Confirm agreement with terms and conditions.
-5. Confirm payment terms and conditions.
-6. Confirm session details.
+1. Enter your name and a valid email so the organizer can confirm your spot.
+2. Identify the session you are registering for from the organizer's announcement.
+3. Choose how you would like to handle the fee and read the terms before agreeing.
+4. Double-check your contact details before submitting.
 
 ## Field-by-Field Explanation
-* **Session Details** (`session_details`): Enter the session title and other relevant details.
-* **Scheduling Preferences** (`scheduling_preferences`): Choose how you would like to schedule the session (e.g., "Pay on arrival" or "Pay online").
-* **Participant Details** (`participant_details`): Provide your name, contact information, and other relevant participant details.
-* **Confirm Participation** (`confirm_participant`): Confirm that you have read and understood the terms and conditions and that you are participating in the session.
-* **Terms and Conditions** (`terms_and_conditions`): Read and agree to the terms and conditions of the session.
-* **Participant Agreement** (`participant_agreement`): Confirm that you have read and understood the participant agreement.
-* **Payment Preferences** (`payment`): Choose how you would like to pay for the session (e.g., "Pay on arrival" or "Pay online").
-* **Payment Method** (`payment_method`): Choose the payment method (e.g., "Bank Transfer", "Cash", "Online Payment").
-* **Confirm Payment Terms** (`payment_confirmation`): Confirm that you have read and understood the payment terms and conditions.
-* **Confirm Session** (`confirm_session`): Confirm that you have read and understood the session terms and conditions.
-* **Participant Payment Terms** (`participant_payment_terms`): Confirm that you have read and understood the participant payment terms and conditions.
-* **Session Agreement** (`session_agreement`): Confirm that you have read and understood the session agreement.
-* **Session Notes Agreement** (`session_notes_agreement`): Confirm that you have read and understood the session notes agreement.
-* **Additional Details** (`additional_details`): Enter any additional details about the session.
-* **Session Notes** (`session_notes`): Enter any session-specific notes.
-* **Participant Notes** (`participant_notes`): Enter any participant-specific notes.
-* **Confirm Participant Agreement** (`confirm_participant_agreement`): Confirm that you have read and understood the participant agreement.
-* **Confirm Session Notes Agreement** (`confirm_session_notes_agreement`): Confirm that you have read and understood the session notes agreement.
-* **Payment Terms** (`payment_terms`): Confirm that you have read and understood the payment terms and conditions.
-* **Confirm Session** (`confirm_session`): Confirm that you have read and understood the session terms and conditions.
-* **Terms and Conditions** (`terms_and_conditions`): Read and confirm the terms and conditions of the session.
-* **Confirm Participant Agreement** (`confirm_participant_agreement`): Confirm that you have read and understood the participant agreement.
-* **Payment Confirmation** (`payment_confirmation`): Confirm that you have read and understood the payment terms and conditions.
-* **Session Confirmation** (`confirm_session`): Confirm that you have read and understood the session terms and conditions.
+* **What is your name?**: Enter your full name so the organizer can confirm your registration and greet you at the session.
+* **What email should we use to confirm your registration?**: The address where the session details, reminders, and updates will be sent.
+* **Which session are you registering for?**: Enter the session name or date exactly as shown in the organizer's announcement.
+* **What is your preferred day and time?**: Optional. Mention any scheduling constraints, such as weekday evenings only.
+* **How many people are in your party?**: Optional. Enter 1 if you are coming alone, or the total number including yourself if you are registering a small group.
+* **How would you like to handle the session fee?**: Pick the option the organizer set for this event. Choose "Free" if the session has no fee.
+* **Anything the organizer should know?**: Optional. Share dietary needs, accessibility requirements, or questions so the organizer can prepare.
+* **Do you agree to the session terms and conditions?**: Read the terms and conditions provided by the organizer, then choose "I agree" to complete your registration.
 
-Tips:
+## Before Publishing
+Before you share this form, review the following:
 
-* Make sure to read and understand the terms and conditions before confirming participation.
-* Double-check your details and agreements to ensure accuracy.
-* Review the form carefully before submitting it.
-* If you have any issues or concerns, contact the session organizer for assistance.
+* Make sure the terms and conditions you reference actually exist and are shared somewhere the participant can read them before the "agree" question. A checkbox that points to nothing is a liability.
+* If the session fee is not free, confirm how refunds, cancellations, and no-shows work and state that policy in your announcement; the form only records the payment preference.
+* Stranger sessions bring people together in person, so include a line in your session announcement about the expected conduct and how participants can report concerns to the organizer.
+* Let participants know who receives their personal details and how long they are kept, and delete registrations after the session if you do not need them.
+* If the session involves minors, confirm your site's rules about parental consent and adjust the required fields before publishing.

@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: team_uniform_order_form
+    title: Team Uniform Order Form
     pages:
     - id: 1
       name: order_info
-      label: Order Information
-      hint: null
+      label: Order Details
+      hint: Include uniform style, quantity per size, and any custom numbering or lettering
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_info
-      label: Customer Info
-      hint: null
+      label: Contact Name
+      hint: Full name of the person placing the order
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: shipping
-      label: Shipping Info
-      hint: null
+      label: Shipping Address
+      hint: Street, city, state, and ZIP where uniforms should be delivered
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: customer_notes
-      label: Customer Notes
-      hint: null
+      label: Additional Notes
+      hint: Any special instructions about colors, logos, or delivery timing
       type: note
       options: []
       required: false
     - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send order confirmation and updates to this address
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Mobile or day phone in case we have sizing questions
       type: text
       options: []
       required: false
     - id: 7
       name: team_info
-      label: Team Info
-      hint: null
+      label: Team Name and League
+      hint: Team name, age group or division, and league if applicable
       type: text
       options: []
-      required: false
+      required: true

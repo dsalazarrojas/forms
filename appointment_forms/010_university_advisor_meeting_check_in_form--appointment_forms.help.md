@@ -1,41 +1,33 @@
-# university_advisor_meeting_check_in_form - Help Guide
+# University Advisor Meeting Check-In Form - Help Guide
+
 ## Purpose
-This form is used to capture information about university advisor meetings.
+
+This form records a check-in for a meeting between a student and their university advisor. It is used by students to confirm attendance and share discussion topics, and by advisors to document what was covered and what follow-up is needed. The form collects who met, when, the topic, and any agreed next steps.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-* Fill in the required fields as accurately as possible.
-* Enter the meeting details, including time and date.
-* Enter the advisor and student information.
-* Specify the meeting topic.
-* Add any notes from the student and advisor.
-* Enter the planned meeting duration.
-* Choose the follow-up actions that apply to the meeting.
-* Select the date and time for follow-up actions.
-* Specify the details for follow-up actions.
-* Choose the next meeting option from the available choices.
+1. Enter your full name, university email, and your advisor's name.
+2. Confirm the meeting date, time, and main topic (course selection, degree planning, career guidance, or other).
+3. Add the expected duration and any notes or questions you want to bring to the meeting.
+4. Select follow-up actions discussed, add a follow-up date if one was set, choose your next-meeting preference, and submit.
 
 ## Field-by-Field Explanation
 
-* **Meeting Details** (`meeting_details`, text, required): Enter a brief description of the meeting, including any relevant context or background information.
-* **Meeting Time** (`meeting_time`, time, required): Enter the time the meeting took place.
-* **Meeting Date** (`meeting_date`, date, required): Enter the date the meeting took place.
-* **Advisor Name** (`advisor_name`, text, required): Enter the name of the advisor who met with the student.
-* **Meeting Topic** (`meeting_topic`, text, required): Enter a brief description of the meeting topic or discussion.
-* **Student Notes** (`student_notes`, text, optional): Enter any notes from the student.
-* **Advisor Notes** (`advisor_notes`, text, optional): Enter any notes from the advisor.
-* **Meeting Duration** (`meeting_duration`, number, optional): Enter the duration of the meeting in minutes.
-* **Follow-up Action** (`follow_up_action`, select_multiple, optional): Choose one or more follow-up actions that apply to the meeting.
-* **Follow-up Date** (`follow_up_date`, date, optional): Enter the date for the follow-up action.
-* **Follow-up Time** (`follow_up_time`, time, optional): Enter the time for the follow-up action.
-* **Follow-up Details** (`follow_up_details`, text, optional): Enter any details for the follow-up action.
-* **Next Meeting** (`next_meeting`, select_one, optional): Choose the next meeting option from the available choices.
+* **Student Name** (`student_name`, text, required): Full name as in university records.
+* **Student Email** (`student_email`, email, required): University email for follow-up.
+* **Advisor Name** (`advisor_name`, text, required): Advisor you are meeting with.
+* **Meeting Date** (`meeting_date`, date, required): Date of the meeting.
+* **Meeting Time** (`meeting_time`, time, required): Scheduled start time.
+* **Meeting Topic** (`meeting_topic`, select_one, required): Course selection, degree planning, career guidance, academic concern, or other.
+* **Meeting Duration** (`meeting_duration`, number, optional): Length in minutes.
+* **Student Notes** (`student_notes`, text, optional): Questions or topics to discuss.
+* **Follow-Up Action** (`follow_up_action`, select_multiple, optional): Next steps such as scheduling, submitting documents, or registering.
+* **Follow-Up Date** (`follow_up_date`, date, optional): Next meeting date or deadline.
+* **Next Meeting Preference** (`next_meeting_preference`, select_one, optional): In person, video call, phone, or to be determined.
 
-## Tips
+## Before publishing
 
-* Make sure to enter accurate and complete information for each field.
-* If a field is marked as optional, it is not required for submission.
-* This form is designed to be a regular data collection tool, so make sure to complete it for each meeting.
-* If you are unsure about any field, ask your supervisor or the system administrator for clarification.
+* **Clarify who completes the form.** Decide whether the student checks in before the meeting, the advisor documents after, or both have access — and make that clear on the page so duplicate submissions are expected or prevented.
+* **Handle education records appropriately.** Meeting notes and follow-up details may be part of the student's education record — limit access to authorized staff and follow your institution's retention policy.
+* **This is documentation, not a scheduling system.** The form records that a meeting occurred and what was discussed; actual calendar booking still happens through your advising appointment system.
+* **Provide support resources.** If the meeting topic involves an academic concern, link to the relevant support services so students know where to get help before or after the check-in.

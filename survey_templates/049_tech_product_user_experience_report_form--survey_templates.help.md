@@ -1,120 +1,52 @@
-# tech_product_user_experience_report_form - Help Guide
+# Tech Product User Experience Report - Help Guide
 
 ## Purpose
-This form is designed to gather user feedback on technical products, covering various aspects such as user experience, product usability, and support channels.
+
+This form collects detailed feedback from people who have used a tech product so the product team can understand what works, what frustrates, and what to build next. Users report which product and platform they used, rate overall satisfaction and ease of use, and describe issues, missing features, and their experience with support. The responses help prioritize improvements and spot usability problems across devices.
 
 ## How To Complete This Form
 
-1. Select the relevant information for each field to provide an honest representation of your experience with the technical product.
-2. Be as specific as possible when answering questions, especially when it comes to usability issues and support channels.
-3. If a question doesn't apply to your experience, select "No" or "N/A" (Not Applicable).
+1. Answer the required fields, marked with an asterisk (*) after each label.
+2. Identify the product and version up front so your feedback is attached to the right release.
+3. Rate the product, then describe what worked well and any problems you hit — specifics help the team reproduce and fix issues.
+4. Share feature ideas and support feedback if they apply to your experience.
+5. Provide your email only if you want a follow-up; otherwise leave it blank.
+6. Click submit to send your report.
 
 ## Field-by-Field Explanation
 
-* **User Info (1)**: This section is for providing basic user information, such as your name and contact details.
-	+ Label: User Info
-	+ Type: Note
-	+ Required: No
-* **Product Info (2)**: Select the product you are providing feedback on from the list.
-	+ Label: Product Info
-	+ Type: Select One
-	+ Required: No
-* **User Experience (3)**: Indicate whether you have had a positive or negative user experience with the product.
-	+ Label: User Experience
-	+ Type: Select Multiple
-	+ Required: No
-* **Issues (4)**: Select the date when you first experienced any issues with the product.
-	+ Label: Issues
-	+ Type: Date
-	+ Required: No
-* **Improvement Priorities (5)**: Indicate which improvements you would like to see in the product.
-	+ Label: Improvement Priorities
-	+ Type: Select Multiple
-	+ Required: No
-* **Tech Products (6)**: Select which technical products you are familiar with.
-	+ Label: Tech Products
-	+ Type: Select Multiple
-	+ Required: No
-* **Tech Teams (7)**: Select the technical team that supports the product.
-	+ Label: Tech Teams
-	+ Type: Select One
-	+ Required: No
-* **Tech Products Teams (8)**: Indicate which technical teams support the product.
-	+ Label: Tech Products Teams
-	+ Type: Select Multiple
-	+ Required: No
-* **Tech Product Issues (9)**: Select any technical issues you experienced with the product.
-	+ Label: Tech Product Issues
-	+ Type: Select Multiple
-	+ Required: No
-* **User Rating (10)**: Provide a numerical rating of your experience with the product (1-5).
-	+ Label: User Rating
-	+ Type: Number
-	+ Required: No
-* **User Feedback (11)**: Share any additional feedback you have about the product.
-	+ Label: User Feedback
-	+ Type: Text
-	+ Required: No
-* **Tech Product Improvements (12)**: Suggest any improvements for the product.
-	+ Label: Tech Product Improvements
-	+ Type: Text
-	+ Required: No
-* **Improvement Suggestions (13)**: Share any suggestions for improvement.
-	+ Label: Improvement Suggestions
-	+ Type: Text
-	+ Required: No
-* **Tech Product Usability (14)**: Rate the product's usability (1-5).
-	+ Label: Tech Product Usability
-	+ Type: Number
-	+ Required: No
-* **Usability Issues (15)**: Select any usability issues you experienced.
-	+ Label: Usability Issues
-	+ Type: Text
-	+ Required: No
-* **Tech Product Support (16)**: Indicate whether you received support from the product's technical team.
-	+ Label: Tech Product Support
-	+ Type: Select One
-	+ Required: No
-* **Support Channels (17)**: Select the support channels you used.
-	+ Label: Support Channels
-	+ Type: Select One
-	+ Required: No
-* **Tech Product Design (18)**: Indicate how you rate the product's design (1-5).
-	+ Label: Tech Product Design
-	+ Type: Select One
-	+ Required: No
-* **Tech Product Usability Features (19)**: Select which usability features you find essential.
-	+ Label: Tech Product Usability Features
-	+ Type: Select Multiple
-	+ Required: No
-* **Tech Product Support Channels (20)**: Select the support channels you find most useful.
-	+ Label: Tech Product Support Channels
-	+ Type: Select Multiple
-	+ Required: No
-* **Tech Product Usability Issues (21)**: Select any usability issues you experienced.
-	+ Label: Tech Product Usability Issues
-	+ Type: Select Multiple
-	+ Required: No
-* **Tech Product Usability Features (22)**: Select which usability features you found helpful.
-	+ Label: Tech Product Usability Features
-	+ Type: Select Multiple
-	+ Required: No
-* **Tech Product Support Teams (23)**: Select the technical team that supports the product.
-	+ Label: Tech Product Support Teams
-	+ Type: Select One
-	+ Required: No
-* **Tech Product Usability Features Improvements (24)**: Suggest any improvements for the product's usability features.
-	+ Label: Tech Product Usability Features Improvements
-	+ Type: Text
-	+ Required: No
-* **Tech Product Support Channels Improvements (25)**: Suggest any improvements for the product's support channels.
-	+ Label: Tech Product Support Channels Improvements
-	+ Type: Text
-	+ Required: No
+* **Product Name** (`product_name`, text, *required*):
+	+ Enter the name of the tech product you used so the report is filed correctly.
+* **Product Version** (`product_version`, text, *optional*):
+	+ Enter the version or build number you used, if you know it. This helps the team match your report to a release.
+* **What platform did you use?** (`platform_used`, select_one, *required*):
+	+ Select the device or platform you used the product on — desktop, mobile, tablet, web, or Other.
+* **How often do you use the product?** (`usage_frequency`, select_one, *required*):
+	+ Select how frequently you use it, from Daily to This was my first time.
+* **Overall, how would you rate the product?** (`overall_rating`, select_one, *required*):
+	+ Choose a rating from 1 (Very poor) to 5 (Excellent).
+* **How easy was the product to use?** (`ease_of_use_rating`, select_one, *required*):
+	+ Choose a rating from 1 (Very difficult) to 5 (Very easy).
+* **What worked well?** (`what_worked_well`, text, *required*):
+	+ Describe the features or functions that worked well and are worth keeping.
+* **What issues did you experience?** (`issues_experienced`, text, *optional*):
+	+ Describe any errors, crashes, or confusing parts of the product. Include steps to reproduce if you can.
+* **How serious were the issues you experienced?** (`issue_severity`, select_one, *optional*):
+	+ Select the severity of the problems you described, or choose I did not experience issues.
+* **What features would you like added?** (`feature_requests`, text, *optional*):
+	+ Describe any features or capabilities you wish the product had.
+* **Did you contact product support?** (`support_contacted`, select_one, *optional*):
+	+ Select Yes, No, or Not applicable if support was not available.
+* **How was your experience with support?** (`support_experience`, select_one, *optional*):
+	+ Rate the support you received, or choose I did not contact support.
+* **Additional Suggestions** (`additional_suggestions`, text, *optional*):
+	+ Add any other feedback or suggestions for improving the product.
+* **Your Email** (`respondent_email`, email, *optional*):
+	+ Enter your email only if you would like the product team to follow up with you about your report.
 
-## Tips
+## Before Publishing
 
-* Answer each question honestly and thoroughly to provide accurate feedback.
-* Be specific when describing issues or improvements you suggest.
-* If unsure about any question, try to provide as much information as possible.
-* This form is designed to help us better understand your experience with the product.
+- This form captures individual perceptions, not measured data. Do not present the results as statistically representative research unless you have collected responses from a valid sample of your user base.
+- If you plan to quote or publish any responses, collect explicit permission first — do not assume the form's terms cover public use of someone's words.
+- The email field is optional on purpose. Keep it optional if you want more responses and follow up with users only when they invite it.
+- Confirm the product name and platform options reflect the products you actually support before publishing, so reports land in the right queue.

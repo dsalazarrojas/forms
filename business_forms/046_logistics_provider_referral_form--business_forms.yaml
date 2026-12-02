@@ -1,67 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: logistics_provider_referral_form
+    title: Logistics Provider Referral
     pages:
     - id: 1
-      name: logistcics_providers
-      label: Logistcs Providers
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: provider_company_name
+      label: Logistics Company Name
+      hint: Full legal or trading name of the provider you are referring.
+      type: text
+      options: []
+      required: true
     - id: 2
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Primary contact at the logistics provider.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Work email for the provider's sales or operations team.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: Phone Number
-      hint: null
+      label: Contact Phone
+      hint: Direct phone or dispatch number.
       type: text
       options: []
       required: false
     - id: 5
       name: services
-      label: Services
-      hint: null
+      label: Services Offered
+      hint: Briefly list what they handle, for example cold-chain transport, warehousing, last-mile delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: experience
-      label: Experience
-      hint: null
+      label: How Long Have You Worked With Them?
+      hint: Your relationship history — choose the closest fit.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Less Than 6 Months
+      - 6 Months to 2 Years
+      - More Than 2 Years
+      - No Direct Experience (Heard Recommended)
+      required: true
     - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: referral_reason
+      label: Why Are You Recommending This Provider?
+      hint: Strengths you observed, such as on-time performance, cost, or customer service.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Your Name (Referrer)
+      hint: Your full name so we can follow up about this referral.
+      type: text
+      options: []
+      required: true

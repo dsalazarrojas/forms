@@ -4,185 +4,126 @@ inputSchema:
     title: Real Estate Settlement Claim Form
     pages:
     - id: 1
-      name: claim_details
-      label: Claim Details
-      hint: null
+      name: claimant_name
+      label: Claimant Full Name
+      hint: Your full name as the person filing the claim
       type: text
       options: []
       required: true
     - id: 2
-      name: seller_info
-      label: seller
-      hint: null
-      type: text
-      options: []
+      name: claimant_role
+      label: Your Role in the Transaction
+      hint: Whether you were the buyer or seller in the settlement
+      type: select_one
+      options:
+      - Buyer
+      - Seller
+      - Both
       required: true
     - id: 3
-      name: buyer_info
-      label: buyer
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Where we'll send updates about your claim
+      type: email
       options: []
       required: true
     - id: 4
-      name: property_info
-      label: Property Info
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: A number we can reach you at if we need more details
       type: text
       options: []
       required: true
     - id: 5
-      name: closing_details
-      label: Closing Details
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: The address of the property involved in the settlement
       type: text
       options: []
       required: true
     - id: 6
-      name: supporting_documents
-      label: Supporting Documents
-      hint: null
-      type: text
+      name: closing_date
+      label: Closing Date
+      hint: The date the settlement closed
+      type: date
       options: []
       required: true
     - id: 7
-      name: signatures
-      label: Signatures
-      hint: null
+      name: loan_number
+      label: Loan Number
+      hint: The loan number from the settlement, if you have it
       type: text
       options: []
       required: false
     - id: 8
-      name: review_notes
-      label: Review Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: claim_type
+      label: Claim Type
+      hint: What your claim is about
+      type: select_one
+      options:
+      - Settlement cost dispute
+      - Undisclosed property issue
+      - Title or lien issue
+      - Escrow discrepancy
+      - Closing delay damages
+      - Other
+      required: true
     - id: 9
-      name: seller_signature
-      label: Seller Signature
-      hint: null
+      name: claim_description
+      label: Claim Description
+      hint: Describe what happened and what you are disputing
       type: text
       options: []
       required: true
     - id: 10
-      name: buyer_signature
-      label: Buyer Signature
-      hint: null
-      type: text
+      name: claim_amount
+      label: Claim Amount
+      hint: The dollar amount you are claiming, if you know it
+      type: number
       options: []
-      required: true
+      required: false
     - id: 11
-      name: broker_signature
-      label: Broker Signature
-      hint: null
-      type: text
+      name: issue_date
+      label: Date of Issue
+      hint: When the issue you are claiming about occurred
+      type: date
       options: []
-      required: true
+      required: false
     - id: 12
-      name: settlement_company_signature
-      label: Settlement Company Signature
-      hint: null
-      type: text
-      options: []
+      name: supporting_documents
+      label: Supporting Documents
+      hint: Which documents you can provide to back up your claim
+      type: select_multiple
+      options:
+      - Settlement statement (Closing Disclosure)
+      - Contract or purchase agreement
+      - Title report
+      - Loan documents
+      - Inspection report
+      - Repair receipts
+      - Email or written correspondence
+      - Other
       required: true
     - id: 13
-      name: property_manager_signature
-      label: Property Manager Signature
-      hint: null
+      name: document_notes
+      label: Document Notes
+      hint: Any details about the documents you are attaching
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
-      name: other_party
-      label: Other Party
-      hint: null
+      name: additional_information
+      label: Additional Information
+      hint: Anything else that helps us understand your claim
       type: text
       options: []
       required: false
     - id: 15
-      name: claim_amount
-      label: Claim Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 16
-      name: claim_date
-      label: Claim Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: claim_type
-      label: Claim Type
-      hint: null
+      name: acknowledgment
+      label: Acknowledgment
+      hint: I confirm the information above is accurate to the best of my knowledge
       type: select_one
       options:
-      - Real Estate Settlement
-      - Other
-      required: true
-    - id: 18
-      name: claim_description
-      label: Claim Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: property_address
-      label: Property Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: loan_number
-      label: Loan Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: loan_date
-      label: Loan Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: other_party_info
-      label: Other Party Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: claim_status
-      label: Claim Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Closed
-      - Denied
-      required: true
-    - id: 24
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: supporting_document_type
-      label: Supporting Document
-      hint: null
-      type: select_multiple
-      options:
-      - Proof of Loss
-      - Proof of Damage
-      - Proof of Repair
+      - Yes, I confirm
+      - 'No'
       required: true

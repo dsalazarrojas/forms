@@ -1,35 +1,34 @@
-# inventory_management_feedback_form - Help Guide
+# Inventory Management Feedback Survey - Help Guide
+
 ## Purpose
-The purpose of this form is to gather feedback on the performance of our business's inventory management systems, helping us identify areas for improvement and make necessary updates.
+This survey gathers front-line feedback from everyone who touches inventory in their daily work — warehouse staff, purchasing, sales, and operations managers — about how well the current stock process actually functions. It measures record accuracy, replenishment speed, recurring challenges, and the quality of support from the inventory team. Leadership uses the results to prioritize tooling fixes, counting routines, and supplier changes based on where the real friction is.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-*   Fill in all the required fields, indicated by an asterisk (\*).
-*   Provide your honest feedback, suggestions, and comments on the inventory management systems.
+1. Select the role that best matches your day-to-day involvement with stock.
+2. List the systems or spreadsheets you actually work in.
+3. Rate how closely system records match physical stock, from 1 to 5.
+4. Rate your overall experience of the inventory process, from 1 to 5.
+5. Say whether replenishment usually lands before items run out.
+6. Tick every challenge you hit regularly — stockouts, overstock, data errors, unclear ownership, slow suppliers, or poor integration.
+7. Describe concrete improvements that would help, rate the inventory team's support, and add any final comments.
 
 ## Field-by-Field Explanation
 
-*   **Inventory Management Systems**: Enter your thoughts and observations about our inventory management systems.
-*   **Rating**: Rate your experience with our inventory management systems on a scale of 1-5, where 1 is the lowest and 5 is the highest.
-*   **Customer Service**: Share any feedback or suggestions you have on how we can improve our customer service related to inventory management.
-*   **Overall Experience**: Rate your overall experience with our inventory management systems on a scale of 1-5.
-*   **Comments**: Provide any additional comments or suggestions you have on our inventory management systems.
-*   **Email**: Enter your email address so we can contact you for further clarification or follow-up on your feedback.
-*   **Phone Number**: Enter your phone number if you would like to be contacted by phone.
-*   **Suggestions**: Share any general suggestions or ideas you have on how we can improve our inventory management systems.
-*   **Submitted By**: Select whether you are submitting this feedback as an admin or a user.
-*   **Submitted On**: Select the date when you submitted this feedback.
-*   **Submitted At**: Select the time when you submitted this feedback.
-*   **Form Category**: Select all relevant categories for this form submission.
-*   **Business Process Improvement**: Share any ideas or suggestions on how we can improve our business processes.
-*   **Customer Service Improvement**: Share any feedback or suggestions you have on how we can improve our customer service.
-*   **Form Description**: Enter a brief description of your feedback, if necessary.
+* **Your Role**: Required so results can be compared across teams — purchasing and warehouse staff see very different failure points.
+* **Systems You Work In**: Identifies which tools the feedback applies to, including informal spreadsheets.
+* **Stock Record Accuracy (1-5)**: Required honesty check on how much the numbers can be trusted.
+* **Overall Process Experience (1-5)**: Required summary score for the whole workflow from ordering to shelf.
+* **Replenishment Timeliness**: Shows whether restocking keeps pace with demand.
+* **Biggest Challenges**: Multi-select of the recurring problems worth fixing first.
+* **Process Improvement Ideas**: Your specific proposals — one worked example beats a general wish list.
+* **Support From the Inventory Team**: Rates responsiveness when problems were escalated.
+* **Comments**: Open space for anything the structured questions missed.
+* **Email Address** / **Submission Date**: Optional contact route and a timestamp for tracking changes between survey rounds.
 
-## Tips
+## Before publishing
 
-*   Please be honest and provide constructive feedback.
-*   Keep your comments and suggestions clear and concise.
-*   If you have any attachments or additional information to support your feedback, please attach them to your submission.
-*   We appreciate your feedback and will use it to make necessary improvements to our inventory management systems.
+- Make clear this is a process review, not an individual performance audit — staff will underreport data-entry errors if they fear blame.
+- Report results aggregated by role; identifying individuals' answers will end honest participation after one round.
+- Pair low accuracy scores with a physical cycle count before investing in new software; sometimes the fix is routine, not tooling.
+- Assign an owner to publish what changed within a set period after each survey round, or response rates and candor will decline each time it reruns.

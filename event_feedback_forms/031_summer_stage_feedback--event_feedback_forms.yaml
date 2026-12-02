@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: summer_stage_feedback
+    title: Summer Stage Feedback Survey
     pages:
     - id: 1
       name: event_date
       label: Event Date
-      hint: null
+      hint: Pick the date of the Summer Stage event you attended.
       type: date
       options: []
       required: true
     - id: 2
       name: event_name
       label: Event Name
-      hint: null
+      hint: Which performance or act did you see? For example, "Friday Night Jazz".
       type: text
       options: []
       required: true
     - id: 3
       name: event_location
       label: Event Location
-      hint: null
+      hint: Where was it held? The venue, park, or stage name is fine.
       type: text
       options: []
       required: true
     - id: 4
       name: feedback
-      label: Feedback
-      hint: null
+      label: Your Feedback
+      hint: What worked well, and what could be better next time? A few sentences helps us most.
       type: note
       options: []
       required: true
     - id: 5
       name: event_organizer
       label: Event Organizer
-      hint: null
+      hint: If you know who hosted or organized the event, share their name or organization. Leave blank if unsure.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We'll only use this to follow up on your feedback if you ask for a reply.
       type: email
       options: []
       required: true
     - id: 7
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only include this if you'd rather we call you back.
       type: text
       options: []
-      required: true
+      required: false

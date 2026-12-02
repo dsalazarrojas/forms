@@ -1,46 +1,29 @@
-# rental_agreement_declaration_form - Help Guide
+# Rental Agreement Declaration - Help Guide
+
 ## Purpose
-The rental agreement declaration form is a template used for internal administrative purposes to collect information about rental properties, tenants, and agreement terms.
+This declaration captures the key terms of a residential or commercial rental so tenant and landlord can confirm them in one record. It is used by tenants, landlords, or property managers at the start or renewal of a lease to declare the property, parties, rent, and lease dates before filing. The form creates a concise summary that matches the signed lease without replacing it.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill in the rental property's details on page 1, including the name and description of the property.
-2. Select the rent frequency on page 2, which can be Weekly, Monthly, or Annually.
-3. Enter the rent amount on page 2.
-4. Enter the start date of the rent on page 3.
-5. Provide the tenant's contact information, including their name, phone number, and any additional details on page 4.
-6. Select the payment method on page 5, which can be Cash, Bank Transfer, or Cheque.
-7. Review and confirm the agreement terms on page 6.
-8. Enter the lease duration on page 6.
-9. Enter the lease start and end dates on page 6.
-10. Select the rent status on page 6, which can be Active or Passive.
-11. Review and submit the form.
+Enter the property address and a short description, then fill in the tenant and landlord contact details exactly as they appear on the lease. Record the monthly rent, payment frequency, lease start and end dates, duration, and how rent will be paid. Review everything, check the declaration box to confirm accuracy, and add the declaration date and any extra notes about deposits or utilities.
 
 ## Field-by-Field Explanation
+* **Rental Property Address** (`property_address`, text, required): Street address including unit number and city.
+* **Property Description** (`property_description`, text, optional): E.g., "2-bedroom, unfurnished, 85 sqm."
+* **Tenant Full Name** (`tenant_name`, text, required): Primary tenant's legal name.
+* **Tenant Phone Number** (`tenant_phone`, text, required): Best contact number.
+* **Tenant Email** (`tenant_email`, email, optional): For sending confirmations.
+* **Landlord Full Name** (`landlord_name`, text, required): Owner or company name on the lease.
+* **Landlord Phone Number** (`landlord_phone`, text, required): Best contact number.
+* **Landlord Email** (`landlord_email`, email, optional): Agent or owner email.
+* **Monthly Rent Amount** (`rent_amount`, number, required): Numeric amount only; omit currency symbols.
+* **Rent Payment Frequency** (`rent_frequency`, select_one, required): Weekly, Monthly, Quarterly, or Annually.
+* **Lease Start Date** (`lease_start_date`, date, required): Tenancy start.
+* **Lease End Date** (`lease_end_date`, date, required): Initial term end.
+* **Lease Duration** (`lease_duration`, select_one, optional): Quick reference for common terms.
+* **Payment Method** (`payment_method`, select_one, required): Bank Transfer, Cash, Cheque, or Direct Debit.
+* **I Confirm the Agreement Terms Are True and Complete** (`agreement_terms_ack`, select_one, required): Declare that the information matches the signed lease.
+* **Declaration Date** (`declaration_date`, date, required): Today's date or signing date.
+* **Additional Notes** (`additional_notes`, text, optional): Deposits, utilities included, or special conditions.
 
-* **rental_agreement_details** (Text, Optional): Enter a brief description of the rental property.
-* **rent_frequency** (Select One, Optional): Select the frequency of the rent, which can be Weekly, Monthly, or Annually.
-* **rent_amount** (Number, Optional): Enter the amount of rent to be paid.
-* **rent_start_date** (Date, Optional): Enter the start date of the rent.
-* **tenant_details** (Text, Optional): Enter any additional details about the tenant.
-* **tenant_name** (Text, Optional): Enter the name of the tenant.
-* **tenant_phone** (Text, Optional): Enter the phone number of the tenant.
-* **landlord_details** (Text, Optional): Enter any additional details about the landlord.
-* **landlord_name** (Text, Optional): Enter the name of the landlord.
-* **landlord_phone** (Text, Optional): Enter the phone number of the landlord.
-* **agreement_terms** (Note, Optional): Review and confirm the agreement terms.
-* **rent_period** (Select Multiple, Optional): Select the duration of the rent period, which can be 30, 60, or 90 days.
-* **rent_frequency_period** (Select One, Optional): Select the rent frequency period, which can be Month or Months.
-* **lease_date** (Date, Optional): Enter the start date of the lease.
-* **lease_end_date** (Date, Optional): Enter the end date of the lease.
-* **rent_status** (Select One, Optional): Select the status of the rent, which can be Active or Passive.
-* **payment_method** (Select One, Optional): Select the payment method, which can be Cash, Bank Transfer, or Cheque.
-
-## Tips
-
-* Make sure to review the agreement terms carefully before submitting the form.
-* Ensure that the tenant's contact information is accurate and up-to-date.
-* If you are unsure about any field, please seek guidance from the relevant authorities.
-* The form can be saved and edited as a template for future use.
+## Before Publishing
+This form is an administrative summary and not a substitute for a legally executed lease. Have a qualified person review your lease template for local tenancy-law requirements (notice periods, deposit handling, and required disclosures) before you collect declarations, and avoid language that implies legal approval of the terms. Store completed declarations securely, limit access to authorized staff, and ensure tenants understand this is a declaration of what was agreed, not the agreement itself.

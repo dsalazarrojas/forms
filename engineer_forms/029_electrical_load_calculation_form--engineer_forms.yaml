@@ -4,189 +4,125 @@ inputSchema:
     title: Electrical Load Calculation Form
     pages:
     - id: 1
-      name: electrical_load_calculation_form_first_page
-      label: electrical_load_calculation_form_first_page_label
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Enter the name of the project or building the load calculation is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: input1
-      label: input1_label
-      hint: null
+      name: project_address
+      label: Project Address
+      hint: Enter the street address of the project site.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: input2
-      label: input2_label
-      hint: null
+      name: calculation_date
+      label: Calculation Date
+      hint: Enter the date the load calculation is being performed.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: engineer_name
+      label: Engineer Name
+      hint: Enter the name of the engineer performing the calculation.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: select_one
-      label: select_one_label
-      hint: null
+      required: true
+    - id: 5
+      name: service_voltage
+      label: Service Voltage
+      hint: Select the nominal service voltage of the installation.
       type: select_one
       options:
-      - Option 1 label
-      - Option 2 label
-      - Option 3 label
-      required: false
-    - id: 5
-      name: select_multiple
-      label: select_multiple_label
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1 label
-      - Option 2 label
-      - Option 3 label
-      required: false
+      - 120V
+      - 120/240V
+      - 120/208V
+      - 277/480V
+      required: true
     - id: 6
-      name: input3
-      label: input3_label
-      hint: null
+      name: square_footage
+      label: Heated Area (Square Feet)
+      hint: Enter the heated floor area of the building or dwelling in square feet.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: input4
-      label: input4_label
-      hint: null
+      name: general_lighting_load
+      label: General Lighting And Receptacle Load (VA)
+      hint: Enter the calculated general lighting and receptacle load in volt-amperes.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: input5
-      label: input5_label
-      hint: null
+      name: small_appliance_load
+      label: Small Appliance And Laundry Load (VA)
+      hint: Enter the small appliance and laundry circuit load in volt-amperes.
       type: number
       options: []
       required: false
     - id: 9
-      name: date
-      label: date_label
-      hint: null
-      type: date
+      name: cooking_load
+      label: Cooking Equipment Load (VA)
+      hint: Enter the electric range or cooking equipment load in volt-amperes.
+      type: number
       options: []
       required: false
     - id: 10
-      name: time
-      label: time_label
-      hint: null
-      type: time
+      name: dryer_load
+      label: Clothes Dryer Load (VA)
+      hint: Enter the electric clothes dryer load in volt-amperes.
+      type: number
       options: []
       required: false
     - id: 11
-      name: note
-      label: note_label
-      hint: null
-      type: note
+      name: water_heater_load
+      label: Water Heater Load (VA)
+      hint: Enter the electric water heater load in volt-amperes.
+      type: number
       options: []
       required: false
     - id: 12
-      name: email
-      label: email_label
-      hint: null
-      type: email
+      name: hvac_load
+      label: HVAC Load (VA)
+      hint: Enter the heating, ventilation, and air conditioning load in volt-amperes.
+      type: number
       options: []
       required: false
     - id: 13
-      name: phone
-      label: phone_label
-      hint: null
-      type: text
+      name: motor_load
+      label: Motor And Other Loads (VA)
+      hint: Enter any motor or miscellaneous load in volt-amperes.
+      type: number
       options: []
       required: false
     - id: 14
-      name: input6
-      label: input6_label
-      hint: null
-      type: text
+      name: computed_total
+      label: Computed Total Load (Amps)
+      hint: Enter the computed total demand load in amperes after applying demand factors.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 15
-      name: input7
-      label: input7_label
-      hint: null
-      type: text
+      name: selected_service_size
+      label: Service Or Feeder Size (Amps)
+      hint: Enter the service or feeder size selected based on the calculated load.
+      type: number
       options: []
       required: false
     - id: 16
-      name: input8
-      label: input8_label
-      hint: null
-      type: text
+      name: engineer_email
+      label: Engineer Email
+      hint: Enter an email address for questions about the calculation.
+      type: email
       options: []
       required: false
     - id: 17
-      name: input9
-      label: input9_label
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add assumptions, demand factors, or other details relevant to the calculation.
       type: text
-      options: []
-      required: false
-    - id: 18
-      name: select_one_2
-      label: select_one_2_label
-      hint: null
-      type: select_one
-      options:
-      - Option 1 label
-      - Option 2 label
-      - Option 3 label
-      required: false
-    - id: 19
-      name: select_multiple_2
-      label: select_multiple_2_label
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1 label
-      - Option 2 label
-      - Option 3 label
-      required: false
-    - id: 20
-      name: input10
-      label: input10_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: input11
-      label: input11_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: input12
-      label: input12_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: input13
-      label: input13_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: date
-      label: date_label
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: time
-      label: time_label
-      hint: null
-      type: time
       options: []
       required: false

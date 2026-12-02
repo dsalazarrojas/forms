@@ -1,74 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: youth_program_donation_form
+    title: Youth Program Donation Form
     pages:
     - id: 1
-      name: form_details
-      label: form_details
-      hint: null
+      name: donor_name
+      label: Full Name
+      hint: Your full name as it should appear on your donation receipt and any recognition materials.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: donor_info
-      label: donor_info
-      hint: null
-      type: text
+      name: donor_email
+      label: Email Address
+      hint: We send your donation receipt and recurring-gift notices to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: donation_amount
-      label: donation_amount
-      hint: null
-      type: number
+      name: donor_phone
+      label: Phone Number
+      hint: Optional. Only used if we need to reach you about this gift.
+      type: text
       options: []
       required: false
     - id: 4
+      name: donation_amount
+      label: Donation Amount (USD)
+      hint: The dollar amount you wish to give. For recurring gifts, this is the amount per payment.
+      type: number
+      options: []
+      required: true
+    - id: 5
       name: donation_frequency
-      label: donation_frequency
-      hint: null
+      label: Donation Frequency
+      hint: Choose how often this gift repeats. Recurring gifts continue until you ask us to stop them.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
+      - One-time gift
+      - Monthly
+      - Quarterly
+      - Annually
+      required: true
+    - id: 6
       name: donation_date
-      label: donation_date
-      hint: null
+      label: Donation or First Payment Date
+      hint: For one-time gifts, the date of your donation. For recurring gifts, the date of the first payment.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: designation
+      label: Program Designation
+      hint: Where you would like your gift directed. Leave it on "Where It's Needed Most" for unrestricted support.
+      type: select_one
+      options:
+      - Where It's Needed Most
+      - General Youth Programs
+      - Scholarship Fund
+      - Equipment and Supplies
+      - Special Events
+      required: false
+    - id: 8
+      name: payment_method
+      label: Payment Method
+      hint: How you plan to pay. Our team contacts you securely to complete payment. Never enter card or bank account numbers on this form.
+      type: select_one
+      options:
+      - Credit or debit card
+      - Bank transfer (ACH)
+      - Check by mail
+      - Employer payroll giving
+      required: true
+    - id: 9
+      name: public_recognition
+      label: Public Recognition Preference
+      hint: How we may use your name in event programs, newsletters, and donor walls.
+      type: select_one
+      options:
+      - You may list my name
+      - List my name as anonymous
+      - Do not publish my name anywhere
+      required: false
+    - id: 10
+      name: matching_gift_employer
+      label: Employer Matching Gift
+      hint: If your employer matches charitable gifts, enter its name and we will confirm eligibility and send you the next steps.
       type: text
       options: []
       required: false
-    - id: 6
-      name: donation_time
-      label: donation_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - Payment Method 1
-      - Payment Method 2
-      - Payment Method 3
-      required: false
-    - id: 8
-      name: donor_email
-      label: donor_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: donor_phone
-      label: donor_phone
-      hint: null
+    - id: 11
+      name: donation_notes
+      label: Donation Notes or Dedication
+      hint: Optional dedication (for example, "in honor of Coach Rivera") or anything else we should know about this gift.
       type: text
       options: []
       required: false

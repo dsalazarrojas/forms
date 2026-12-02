@@ -1,39 +1,35 @@
-# hose_specification_survey - Help Guide
+# Hose Specification Survey
+
 ## Purpose
-The purpose of this form is to collect information about the specifications of a hose for internal business operations.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+This survey collects detailed technical requirements for a hose purchase or quotation. It is used by procurement, engineering, and sales teams to capture the application, dimensions, pressure and temperature needs, and material preferences so a supplier can recommend or quote the correct hose assembly.
 
-1. Fill out the required fields with accurate and relevant information.
-2. Select the correct options for each field from the dropdown menus.
-3. Make sure to enter your contact information in the relevant fields.
-4. Double-check your information before submitting the form.
+## How to Complete
 
-## Field-by-Field Explanation
-- **Hose ID**: Enter the unique identifier for the hose.
-- **Size**: Select the size of the hose from the options (small, medium, large).
-- **Color**: Select multiple colors that apply to the hose from the options (blue, red, green).
-- **Length**: Enter the length of the hose.
-- **Material**: Select the material of the hose from the options (steel, plastic, wood).
-- **Diameter**: Enter the diameter of the hose.
-- **Wall Thickness**: Enter the wall thickness of the hose.
-- **Material Thickness**: Enter the material thickness of the hose.
-- **Weight**: Enter the weight of the hose.
-- **Height**: Enter the height of the hose.
-- **Manufacturer**: Select the manufacturer of the hose from the options (abc, def, ghi).
-- **Notes**: Enter any additional notes or comments about the hose.
-- **Email**: Enter your email address.
-- **Contact Person**: Enter the name of the contact person.
-- **Department**: Select the department involved in the hose specification (sales, engineering, quality assurance).
-- **Phone**: Enter the phone number of the contact person.
-- **Fax**: Enter the fax number of the contact person.
-- **Mobile**: Enter the mobile number of the contact person.
-- **Address**: Enter the address of the contact person.
-- **City**: Enter the city of the contact person.
-- **State**: Enter the state of the contact person.
-- **Zip Code**: Enter the zip code of the contact person.
-- **Country**: Enter the country of the contact person.
-- **Submit**: Click the submit button to complete the form.
+1. Enter your contact details and company so the supplier can follow up on the specification.
+2. Fill in the application and hose type, then provide the critical dimensions — inner diameter and required length — along with the working pressure.
+3. Add any additional constraints you know (temperature range, material, reinforcement, end fittings) and leave fields blank where you are unsure; note special certifications or requests in **Additional Requirements**.
 
-Please note that this form is for internal business use only, and all fields are optional unless specified as required.
+## Field Guide
+
+- **Your Name / Contact Email** — Person to contact for clarifications. Both are required.
+- **Company Name** — Customer or end-user organization for the quotation.
+- **Intended Application** — Free text describing the use case, e.g. "coolant transfer on CNC line."
+- **Hose Type** — Broad category; choose the closest match or "Industrial" for general use.
+- **Inner Diameter / Outer Diameter / Required Length** — Enter value with units (mm, inch, m, ft). Inner diameter and length are required for quoting.
+- **Working Pressure / Burst Pressure Requirement** — Maximum continuous pressure and minimum burst if specified by your system.
+- **Temperature Range** — Operating range; helps determine material compatibility.
+- **Material Preference** — Preferred construction; leave as default if you need a recommendation.
+- **Reinforcement Type** — Structural reinforcement; select "Not Sure" if you want engineering guidance.
+- **End Fittings** — Thread or coupling type needed on each end.
+- **Quantity Needed** — Estimated order quantity for pricing.
+- **Additional Requirements** — Certifications (FDA, MSHA), color, abrasion resistance, or other notes.
+
+## Before Publishing
+
+Replace the sample hose types, materials, and reinforcement options with the actual catalog your business stocks or can source — remove any that do not apply. This form gathers inquiry information only; it is not an engineering certification, and any pressure, temperature, or compatibility claims must be validated by the hose manufacturer's datasheet before the hose is put into service. Review pressure and temperature fields with engineering to ensure units are collected consistently (bar vs PSI, Celsius vs Fahrenheit) and add explicit unit hints if your audience mixes standards. Do not use this survey to collect sensitive personal data beyond business contact information.
+
+## Tips
+
+- If you do not know the exact burst pressure or reinforcement, leave those fields blank and let the supplier propose a safe option.
+- Attaching a system schematic is helpful but should be done through a separate secure file-share, not by adding file-upload fields that store large files in form storage.

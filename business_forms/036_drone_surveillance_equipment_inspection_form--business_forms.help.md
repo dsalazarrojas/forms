@@ -1,43 +1,33 @@
-# drone_surveillance_equipment_inspection_form - Help Guide
+# Drone Surveillance Equipment Inspection Form - Help Guide
+
 ## Purpose
-This form is designed to collect and document information about drone surveillance equipment inspections. The data collected will be used to maintain accurate records, identify potential issues, and ensure compliance with regulatory requirements.
+
+This form documents routine and follow-up inspections of drone surveillance aircraft and their sensor payloads. It is used by maintenance staff, operators, and supervisors to record the condition of the airframe and payload, the outcome of the inspection, and any corrective actions so that equipment readiness and service history are traceable in one place.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the relevant section for each field and enter the required information accurately.
-2. Fill out the form carefully, ensuring all fields are completed, and any relevant remarks are entered in the corresponding fields.
-3. Review the form for completeness and accuracy before submitting it.
+1. Enter the **Inspector Name**, **Inspection Date**, and **Equipment ID** (plus **Serial Number** if available).
+2. Select the **Drone Type**, **Inspection Type**, and assess the **Equipment Condition** and **Surveillance Payload Status**.
+3. Record the **Certification Status** if applicable, choose the overall **Inspection Result**, and describe any **Issues Found** and **Corrective Actions** required.
+4. Add the **Last** and **Next Inspection Dates** and any **Additional Remarks** before submitting.
 
 ## Field-by-Field Explanation
-### Page 1: General Information
-* **General Information** (`general_info`, text, required: false): Enter any relevant general information about the equipment and inspection.
-* **Equipment Details** (`equipment_details`, text, required: false): Enter details about the equipment being inspected, including make, model, and any other relevant characteristics.
-* **Inspection Schedule** (`inspection_schedule`, text, required: false): Enter the schedule for the current and next inspections.
 
-### Page 2: Equipment Details
-* **Drone Type** (`drone_type`, select_multiple, required: false): Select the type of drone (Fixed Wing, Rotorcraft, Hybrid).
-* **Drone Condition** (`condition`, number, required: false): Enter the current condition of the equipment on a scale from 1-5.
+* **Inspector Name**: Full name of the person conducting the inspection.
+* **Inspection Date**: Date the inspection was carried out.
+* **Equipment ID**: Asset tag or inventory number for the drone or payload.
+* **Drone Type**: Category of aircraft — fixed wing, rotorcraft, or hybrid VTOL.
+* **Serial Number**: Manufacturer serial number of the aircraft or sensor unit.
+* **Inspection Type**: Whether the inspection was scheduled, unscheduled, or a pre-deployment check.
+* **Equipment Condition**: Overall physical condition observed.
+* **Surveillance Payload Status**: Operational status of cameras, sensors, or other payload.
+* **Certification Status**: Current certification or airworthiness status, if applicable.
+* **Inspection Result**: Overall outcome — passed, passed with notes, failed, or pending.
+* **Issues Found**: Defects, wear, or anomalies observed.
+* **Corrective Action Required**: Repairs, replacements, or follow-up actions needed.
+* **Date of Last Inspection / Next Inspection Due Date**: Previous and upcoming inspection dates.
+* **Additional Remarks**: Other observations for the maintenance record.
 
-### Page 3: Inspection Schedule
-* **Date Last Inspection** (`date_last_inspection`, date, required: false): Enter the date of the previous inspection.
-* **Date Next Inspection** (`date_next_inspection`, date, required: false): Enter the date of the next scheduled inspection.
+## Before Publishing
 
-### Page 4: Inspection Results
-* **Inspection Results** (`inspection_results`, text, required: false): Enter the results of the current inspection.
-* **Inspection Frequency** (`inspection_frequency`, number, required: false): Enter the frequency of inspections for the equipment.
-* **Inspection Status** (`inspection_status`, select_one, required: false): Select the status of the inspection (Passed, Failed, Pending).
-* **Remarks** (`remarks`, text, required: false): Enter any remarks related to the inspection.
-
-### Page 5: Equipment Condition and Certification
-* **Certification Status** (`certification_status`, select_one, required: false): Select the certification status (Valid, Invalid).
-* **Serial No** (`serial_no`, text, required: false): Enter the serial number of the equipment.
-* **Certification Validity** (`certification_validity`, number, required: false): Enter the validity of the certification on a scale from 1-5.
-* **Removals** (`remarks_certification`, text, required: false): Enter any remarks related to the certification.
-* **Equipment Condition** (`equipment_condition`, select_one, required: false): Select the condition of the equipment (Good, Fair, Poor, Not Applicable).
-* **Removals** (`remarks_equipment_condition`, text, required: false): Enter any remarks related to the equipment condition.
-
-## Tips
-- Ensure all fields are completed accurately to maintain the effectiveness of the form.
-- Enter relevant remarks for each field to provide additional context.
-- Review the form for completeness and accuracy before submitting it.
+This form is a maintenance and readiness record — it does not itself certify airworthiness, regulatory compliance, or legal authority to conduct surveillance flights. Inspections must be performed by trained personnel following the manufacturer's maintenance manual and the aviation and privacy regulations that apply in your jurisdiction; failed or conditional results must trigger a documented grounding and re-test before the equipment returns to service. Do not use this form to record flight operations or to imply authorisation for surveillance of people or property — ensure surveillance use complies with applicable privacy and aviation laws. Retain completed inspections for the period required by your maintenance program.

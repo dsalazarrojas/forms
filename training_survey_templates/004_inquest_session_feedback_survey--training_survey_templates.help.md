@@ -1,29 +1,35 @@
-# inquest_session_feedback_survey - Help Guide
+# Inquest Session Feedback Survey - Help Guide
 
 ## Purpose
-This form is designed to gather feedback from participants after a training session. It helps us evaluate the effectiveness of our training programs and make improvements for future sessions.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This survey collects feedback from professionals who attend an inquest-focused training session, such as investigators, legal staff, and coroner or medical examiner personnel. It measures how well the session was delivered and how useful the content was for their daily inquest work. The form collects ratings of the session, facilitator, content, and materials, along with optional suggestions and a request for follow-up materials.
 
-1. Review the form carefully and answer each question truthfully.
-2. Be as detailed as possible when providing feedback, especially in the "Additional Comments" field.
-3. If you have any suggestions or ideas for improvement, please share them in the "Suggestions" field.
-4. If you have any follow-up questions or need further clarification, please feel free to contact us.
+## How To Complete This Survey
 
-## Field-by-Field Explanation
-* **Introduction** (Text, Optional): Provide a brief introduction to the session or training program. This can include any background information or context that may be helpful for our evaluation.
-* **Facilitator Rating** (Select One, Optional): Rate the effectiveness of the facilitator. Choose from the following options: Good, Fair.
-* **Training Content** (Text, Optional): Share your thoughts about the training content. Were there any areas that you found particularly helpful or challenging?
-* **Feedback** (Text, Optional): Provide any additional feedback or comments about the session. This is a great place to share your thoughts and suggestions.
-* **Session Rating** (Select One, Optional): Rate the overall quality of the session. Choose from the following options: Good, Fair.
-* **Participant Experience** (Text, Optional): Share your thoughts about your experience as a participant. Were there any areas that you found particularly challenging or enjoyable?
-* **Suggestions** (Text, Optional): Share any suggestions or ideas you have for improving future sessions.
-* **Participant Rating** (Select Multiple, Optional): Rate the participant's experience. Choose from the following options: Good, Fair.
-* **Follow Up** (Text, Optional): Share any additional comments or questions you have about the session.
-* **Participant Follow Up** (Text, Optional): Share any additional comments or questions you have about your follow-up with the facilitator.
-* **Session Follow Up** (Text, Optional): Share any additional comments or questions you have about the session follow-up.
-* **Additional Comments** (Text, Optional): Share any further thoughts or comments about the session.
-* **Session Improvement** (Text, Optional): Share any suggestions or ideas you have for improving future sessions.
-* **Participant Rating** (Select Multiple, Optional): Rate the participant's experience. Choose from the following options: Good, Fair.
-* **Session** (Text, Optional): Share any additional comments or questions you have about the session.
+1. Fill in your name only if you are comfortable being identified; the rest of the survey works fine anonymously.
+2. Select your role and enter the date of the session you attended.
+3. Rate the session using the scale from Excellent to Very poor.
+4. Add optional notes on what was most useful and what could be improved.
+5. Tell us whether you would recommend the session and whether you want follow-up materials.
+6. Submit the survey; feedback is used to improve future sessions.
+
+## Field Guide
+
+- **Participant Name** (optional): Identifying yourself is voluntary. Leave blank if you prefer to stay anonymous.
+- **Your Role** (optional): Helps the training team understand which audience found the session useful.
+- **Session Date** (required): The date of the session you are rating, so feedback can be matched to the right event.
+- **Overall Session Rating** (required): Your overall impression of the session.
+- **Facilitator Rating** (required): How clearly and effectively the presenter delivered the material.
+- **Content Relevance** (required): How well the content applied to real inquest work.
+- **Session Pace** (required): Whether the session moved too slowly, too quickly, or about right.
+- **Training Materials Quality** (optional): Rate the handouts and slides; pick "Did not receive materials" if none were provided.
+- **What Was Most Useful?** (optional): Concrete examples help the team keep what works.
+- **What Could Be Improved?** (optional): Specific suggestions are more actionable than general comments.
+- **Would You Recommend This Session?** (required): A useful overall signal for whether to repeat the session.
+- **Would You Like Follow-Up Materials?** (required): Tells the organizer whether to prepare a summary or references.
+- **Email for Follow-Up Materials** (optional): Only needed if you requested materials; this address is used solely for that purpose.
+- **Additional Comments** (optional): Venue, logistics, or anything else worth noting.
+
+## Before Publishing
+
+This is a training feedback survey and does not evaluate the accuracy or legal adequacy of any inquest procedure, so do not present its results as a measure of legal compliance. Before publishing, add the name of the specific session or course to the header and replace the example role options with the actual roles in your organization. Decide whether the session date should remain required and whether participant email should be requested at all, since anonymous feedback often gets more honest answers. Note that feedback will typically be reviewed internally; if you plan to quote responses in reports or external materials, add a consent checkbox and state how the data will be used.

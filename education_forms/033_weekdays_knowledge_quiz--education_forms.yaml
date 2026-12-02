@@ -4,191 +4,117 @@ inputSchema:
     title: Weekdays Knowledge Quiz
     pages:
     - id: 1
-      name: weekday_questions
-      label: Weekday Questions
-      hint: null
+      name: q_after_monday
+      label: Which day comes right after Monday?
+      hint: Choose the day that immediately follows Monday.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
       required: true
     - id: 2
-      name: selected_weekday
-      label: Selected Weekday
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: student_name
-      label: Student Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: student_email
-      label: Student Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: weekday_answer
-      label: Weekday Answer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: weekday_answer_comment
-      label: Weekday Answer Comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      name: q_before_saturday
+      label: Which day comes right before Saturday?
+      hint: Choose the day that immediately precedes Saturday.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Thursday
+      - Friday
+      - Sunday
+      - Monday
+      required: true
+    - id: 3
+      name: q_weekend
+      label: Which two days make up the weekend?
+      hint: Select the two days that are usually considered the weekend.
+      type: select_multiple
+      options:
+      - Saturday
+      - Sunday
+      - Monday
+      - Friday
+      required: true
+    - id: 4
+      name: q_first_weekday
+      label: Which day is usually considered the start of the week?
+      hint: Pick the day most calendars place at the beginning of the week.
+      type: select_one
+      options:
+      - Sunday
+      - Monday
+      - Tuesday
+      - Friday
+      required: true
+    - id: 5
+      name: q_days_in_week
+      label: How many days are there in a week?
+      hint: Count all the days in a full week.
+      type: select_one
+      options:
+      - Five
+      - Six
+      - Seven
+      - Ten
+      required: true
+    - id: 6
+      name: q_mid_week
+      label: Which day is the middle of a Monday-to-Friday work week?
+      hint: Pick the day that sits in the middle of Monday through Friday.
+      type: select_one
+      options:
+      - Tuesday
+      - Wednesday
+      - Thursday
+      required: true
+    - id: 7
+      name: q_yesterday
+      label: Today is Wednesday. What day was yesterday?
+      hint: Work backward one day from Wednesday.
+      type: select_one
+      options:
+      - Monday
+      - Tuesday
+      - Thursday
+      - Friday
+      required: true
     - id: 8
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: q_two_days_later
+      label: Today is Friday. What day will it be in two days?
+      hint: Count two days forward from Friday.
+      type: select_one
+      options:
+      - Saturday
+      - Sunday
+      - Monday
+      - Tuesday
+      required: true
     - id: 9
-      name: form_submitted
-      label: Form Submitted
-      hint: null
-      type: time
+      name: student_name
+      label: Student Name
+      hint: Enter the full name of the student taking the quiz.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: weekday_answer_date
-      label: Weekday Answer Date
-      hint: null
-      type: number
+      name: student_email
+      label: Student Email
+      hint: Enter the student's email address so the quiz results can be returned to the right place.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 11
-      name: weekday_answer_time
-      label: Weekday Answer Time
-      hint: null
-      type: number
+      name: student_phone
+      label: Student Phone
+      hint: Optional. Enter a phone number in case we need to reach the student's family.
+      type: text
       options: []
       required: false
     - id: 12
-      name: weekday_answer_note
-      label: Weekday Answer Note
-      hint: null
+      name: teacher_name
+      label: Teacher or Parent Name
+      hint: Optional. Enter the name of the teacher or parent who supervised the quiz.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: student_phone
-      label: Student Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: weekday_answer_email
-      label: Weekday Answer Email
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: weekday_answer_status
-      label: Weekday Answer Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 16
-      name: weekday_answer_status_note
-      label: Weekday Answer Status Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: weekday_answer_status_comment
-      label: Weekday Answer Status Comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: weekday_answer_status_email
-      label: Weekday Answer Status Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: submitted_to
-      label: Submitted to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: weekday_answer_status_at
-      label: Weekday Answer Status At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: weekday_answer_status_date
-      label: Weekday Answer Status Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: weekday_answer_status_comment
-      label: Weekday Answer Status Comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: weekday_answer_status_phone
-      label: Weekday Answer Status Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: weekday_answer_status_email
-      label: Weekday Answer Status Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

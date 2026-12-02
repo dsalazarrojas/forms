@@ -1,100 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: seint_beauty_color_match
+    title: Seint Beauty Color Match Request
     pages:
     - id: 1
-      name: user_input
-      label: user_input
-      hint: null
+      name: name
+      label: Full Name
+      hint: The name your color match results should be addressed to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: color_match_image
-      label: upload_color_match_image
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: customer_email
-      hint: null
+      label: Email Address
+      hint: Your personalized shade recommendations are sent to this address.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional - only if you would prefer a call or text from your artist.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: customer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: color_match_seint_type
+      label: Products To Color Match
+      hint: Choose everything you want shade recommendations for.
+      type: select_multiple
+      options:
+      - Foundation shade
+      - Contour and highlight
+      - Blush
+      - Bronzer
+      - Lip color
+      - Eyeshadow
+      required: true
     - id: 5
-      name: name
-      label: customer_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: color_match_seint_color
+      label: Skin Tone Family
+      hint: Pick the tone that best describes your skin in natural daylight.
+      type: select_one
+      options:
+      - Fair
+      - Light
+      - Medium
+      - Tan
+      - Deep
+      - Not sure
+      required: true
     - id: 6
-      name: date_of_birth
-      label: customer_date_of_birth
-      hint: null
-      type: date
-      options: []
+      name: color_match_undertone
+      label: Undertone
+      hint: Cool means pink or reddish hues, warm means yellow or golden, neutral is a mix. Choose not sure if you do not know.
+      type: select_one
+      options:
+      - Cool
+      - Warm
+      - Neutral
+      - Not sure
       required: false
     - id: 7
-      name: color_match_seint_id
-      label: seint_color_match_id
-      hint: null
-      type: number
+      name: current_makeup_shades
+      label: Current Foundation Brand And Shade
+      hint: If you already wear foundation, tell us the brand and shade so we can find your closest match.
+      type: text
       options: []
       required: false
     - id: 8
-      name: color_match_seint_type
-      label: seint_color_match_type
-      hint: null
+      name: skin_type
+      label: Skin Type
+      hint: This helps us recommend finishes that will wear well on you.
       type: select_one
       options:
-      - red
-      - blue
-      - green
-      - orange
-      - yellow
-      - purple
+      - Dry
+      - Oily
+      - Combination
+      - Sensitive
+      - Normal
       required: false
     - id: 9
-      name: color_match_seint_color
-      label: seint_color_match
-      hint: null
-      type: select_one
-      options:
-      - red
-      - blue
-      - green
-      - orange
-      - yellow
-      - purple
+      name: user_input
+      label: Skin Concerns Or Notes
+      hint: Texture, tone concerns, allergies, or anything else your artist should know.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: color_match_seint_other_color
-      label: seint_other_color
-      hint: ประก
-      type: select_multiple
-      options:
-      - red
-      - blue
-      - green
-      - orange
-      - yellow
-      - purple
-      required: false
-    - id: 11
       name: color_match_seint_image
-      label: seint_color_match_image
-      hint: null
-      type: text
+      label: After You Submit
+      hint: For the most accurate match, send your artist a daylight selfie with a bare face after submitting - stand near a window with no filters.
+      type: note
       options: []
       required: false

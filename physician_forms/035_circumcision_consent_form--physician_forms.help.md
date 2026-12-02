@@ -1,6 +1,6 @@
 # Circumcision Consent Form - Help Guide
 ## Purpose
-This form is used to obtain consent and ensure understanding from patients before performing a circumcision procedure.
+Clinicians use this form to document informed consent before a circumcision procedure, whether performed on an adult patient or a minor with guardian consent. It collects the patient's identifying and health information, confirms that the procedure, its risks, and alternatives have been explained and understood, and records the patient's or guardian's explicit acknowledgment of each risk before consent is given. The completed form becomes part of the medical record supporting that consent was obtained.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
@@ -39,3 +39,11 @@ To complete this form, please follow these steps:
 * Ensure the patient understands each section and field before completing the form.
 * Review the patient's responses to ensure accuracy and completeness.
 * Verify the patient's signature and date of consent before proceeding with the procedure.
+
+## Before publishing
+- This is a template, not legal or medical advice. Have your legal counsel and a physician review it before use, and confirm it meets the informed-consent requirements of your jurisdiction before you rely on it.
+- If the patient is a minor, verify who is legally authorized to consent in your jurisdiction (one or both parents, or court involvement) and record that relationship on the form.
+- Configure the form so that any "I do not acknowledge," "I do not consent," or "I do not confirm" answer halts submission or routes the record to a clinician for follow-up — consent that has been refused is not valid consent, and the procedure must not proceed on it.
+- Make sure the risks listed (bleeding, infection, anesthesia, permanent change) match what your facility actually discusses; never present a risk or benefit you cannot support in your own materials.
+- The informed-consent discussion must still happen in person before the form is signed; this form documents that discussion, it does not replace it.
+- Electronic signatures and storage of the consent record must comply with your local health-record and e-signature regulations.

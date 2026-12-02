@@ -4,217 +4,109 @@ inputSchema:
     title: Heavy Equipment Safety Knowledge Check
     pages:
     - id: 1
-      name: general_questions
-      label: Heavy Equipment Safety Knowledge Check
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: ppe_use
-      label: ppe_use
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: procedure_familiarity
-      label: procedure_familiarity
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: policy_acknowledgment
-      label: policy_acknowledgment
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: This short self-assessment checks your familiarity with safe heavy equipment operation. Answer honestly; your responses help identify where extra training may be needed.
       type: note
       options: []
       required: false
+    - id: 2
+      name: operator_name
+      label: Operator Name
+      hint: Your name, so your supervisor can review your results if needed.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: date
+      label: Date
+      hint: Today's date when you complete the check.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: equipment_types
+      label: Which types of heavy equipment have you operated?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Excavator
+      - Backhoe
+      - Bulldozer
+      - Forklift
+      - Loader
+      - Crane
+      - Skid Steer
+      - Other
+      required: true
     - id: 5
-      name: procedure_familiarity_question_1
-      label: have_you_ever_used_a_backhoe
-      hint: null
+      name: ppe_use
+      label: Do you always wear the required personal protective equipment (PPE) when operating equipment?
+      hint: Answer honestly based on your usual practice on site.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 6
-      name: ppe_use_question_1
-      label: ppe_use_question_1
-      hint: null
+      name: pre_shift_inspection
+      label: Do you perform a pre-shift inspection before using equipment?
+      hint: Choose Sometimes if you inspect only when the equipment looks damaged.
       type: select_one
       options:
       - 'Yes'
+      - Sometimes
       - 'No'
-      required: false
+      required: true
     - id: 7
-      name: procedure_familiarity_question_2
-      label: ppe_familiarity
-      hint: null
+      name: procedure_familiarity
+      label: Are you familiar with your site's safe operating procedures for the equipment you use?
+      hint: Rate your familiarity with the written procedures for your equipment.
+      type: select_one
+      options:
+      - 'Yes'
+      - Somewhat
+      - 'No'
+      required: true
+    - id: 8
+      name: emergency_procedures
+      label: Do you know the emergency shutdown and hazard-reporting procedures for the equipment you operate?
+      hint: For example, how to shut down in an emergency and who to report a hazard to.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 8
-      name: policy_acknowledgment_question_1
-      label: policy_acknowledgment_question_1
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 9
-      name: policy_acknowledgment_question_2
-      label: policy_acknowledgment_question_2
-      hint: null
-      type: note
-      options: []
+      name: lockout_tagout
+      label: Are you trained in lockout/tagout procedures for maintenance and servicing?
+      hint: Optional. Choose Not Applicable if you never service or maintain the equipment.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
       required: false
     - id: 10
-      name: policy_acknowledgment_question_3
-      label: policy_acknowledgment_question_3
-      hint: null
-      type: note
+      name: policy_acknowledgment
+      label: I confirm I will follow all posted safety policies and report hazards to my supervisor.
+      hint: Read the statement carefully before answering.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I do not agree
+      required: true
+    - id: 11
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Optional. The supervisor who should receive a copy of this check.
+      type: text
       options: []
       required: false
-    - id: 11
-      name: policy_acknowledgment_question_4
-      label: policy_acknowledgment_question_4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 12
-      name: heavy_equipment_used
-      label: heavy_equipment_used
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: comments
+      label: Additional Comments
+      hint: Optional. Note any equipment or procedure you would like more training on.
+      type: text
+      options: []
       required: false
-    - id: 13
-      name: procedure_familiarity_question_2
-      label: procedure_familiarity_question_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: ppe_used
-      label: ppe_used
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: policy_familiarity
-      label: policy_familiarity
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: heavy_equipment_familiarity
-      label: heavy_equipment_familiarity
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: procedure_familiarity_question_1
-      label: procedure_familiarity_question_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: policy_familiarity_question_1
-      label: policy_familiarity_question_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: ppe_familiarity
-      label: ppe_familiarity
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: procedure_familiarity_question_2
-      label: procedure_familiarity_question_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: policy_familiarity_question_2
-      label: policy_familiarity_question_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 22
-      name: ppe_used_question_1
-      label: ppe_used_question_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: heavy_equipment_used_question_1
-      label: heavy_equipment_used_question_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: ppe_used_question_2
-      label: ppe_used_question_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: policy_familiarity_question_3
-      label: policy_familiarity_question_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true

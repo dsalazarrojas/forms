@@ -1,62 +1,56 @@
-This form is designed to register global brand collaboration requests. It's meant for employees to submit requests for collaboration with internal or external brands. The form should only be submitted by the assigned team members. 
+# Global Brand Collaboration Registration Form - Help Guide
 
-The form's purpose is to capture essential information about the collaboration request, such as brand name, contact person, email, phone number, collaboration type, start and end dates, notes, assigned tool, category, sub category, tags, collaborators, collaborators' email, submitted by and submitted to information, and assigned to team member.
-
-Before starting, please ensure that you are the correct person to submit this form. If you're unsure, please reach out to your team lead or assigned team member for clarification. 
-
-Also, please be aware that some fields are mandatory and cannot be left blank. 
-
-</thinking>
-
-# global_brand_collaboration_registration_form - Help Guide
 ## Purpose
-The global brand collaboration registration form is a tool for employees to submit requests for collaboration with internal or external brands.
+Marketing, partnerships, and brand teams use this form to request a collaboration with an internal or external brand, such as a co-marketing campaign, product tie-in, or content partnership. Employees submit it to register the brand's contact details, the collaboration scope and timeline, and the internal team members involved. The information collected routes the request to the right reviewers and populates your team's project tracker.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill in the Brand Name field with the name of the brand you're requesting collaboration with.
-2. Enter the contact person's name and email in the Contact Person and Email fields respectively.
-3. Enter the contact person's phone number in the Phone field.
-4. Select the Collaboration Type from the dropdown menu.
-5. Enter the Start and End Dates of the collaboration.
-6. If applicable, add any additional notes in the Notes field.
-7. Select the Assigned Tool.
-8. Enter the Category and Sub Category of the collaboration.
-9. Add any relevant Tags.
-10. Select the collaborators and their email addresses.
-11. Submit the form once you've reviewed and filled out all required fields.
+1. Enter the name of the brand you're requesting to collaborate with in the Brand Name field.
+2. Provide the brand contact's name, email, and phone number in the Contact Person, Email, and Phone fields.
+3. Select the Collaboration Type. Choose all that apply, and if you select "Other", describe the type in the Other (Collaboration Type) field.
+4. Enter the Start Date and End Date of the collaboration. Even one-time projects need an end date.
+5. If helpful, add context such as goals or deliverables in the Notes field.
+6. Enter the Assigned Tool, Category, Sub Category, and Tags so the request can be routed and searched.
+7. List the other team members involved (Collaborators) and their email addresses.
+8. Enter your name and work email (Submitted By / Submitted By Email) and the team lead or department that should receive the request (Submitted To).
+9. Review your submission and submit once all required fields are complete.
 
 ## Field-by-Field Explanation
-* **Brand Name** (`brand_name`, `text`, required): Enter the name of the brand you're requesting collaboration with. This field is mandatory.
-* **Contact Person** (`contact_person`, `text`, required): Enter the name of the contact person for the brand.
-* **Email** (`email`, `email`, required): Enter the email of the contact person.
-* **Phone** (`phone`, `text`, required): Enter the contact person's phone number.
-* **Collaboration Type** (`collaboration_type`, `select_multiple`, required): Select the type of collaboration. This can be one-time, ongoing, or other.
-* **Start Date** (`start_date`, `date`, required): Enter the start date of the collaboration.
-* **End Date** (`end_date`, `date`, required): Enter the end date of the collaboration.
-* **Notes** (`notes`, `text`, optional): Add any additional notes about the collaboration.
-* **Assigned Tool** (`assigned_tool`, `text`, required): Select the assigned tool for the collaboration.
-* **Category** (`category`, `text`, required): Enter the category of the collaboration.
-* **Sub Category** (`sub_category`, `text`, required): Enter the sub category of the collaboration.
-* **Tags** (`tags`, `text`, required): Add any relevant tags for the collaboration.
-* **Collaborators** (`collaborators`, `text`, required): Select the collaborators involved in the collaboration.
-* **Collaborators Email** (`collaborators_email`, `email`, required): Enter the email addresses of the collaborators.
-* **Submitted By** (`submitted_by`, `text`, required): Enter your name as the submitter.
-* **Submitted To** (`submitted_to`, `text`, required): Enter the name of the person or team you're submitting the collaboration request to.
-* **Submitted At** (`submitted_at`, `time`, required): Enter the time you're submitting the collaboration request.
-* **Submitted By Email** (`submitted_by_email`, `email`, required): Enter your email address as the submitter.
-* **Assigned to** (`assigned_to`, `text`, required): Select the team member assigned to manage the collaboration.
-* **Assigned At** (`assigned_at`, `time`, required): Enter the time the collaboration was assigned to.
-* **Other (Collaboration Type)** (`collaboration_type_other`, `text`, optional): If you selected other as the collaboration type, enter a brief description of the type.
-* **One-Time Collaboration** (`collaboration_type_one_time`, `select_one`, optional): Select yes or no for one-time collaboration.
-* **Ongoing Collaboration** (`collaboration_type_ongoing`, `select_one`, optional): Select yes or no for ongoing collaboration.
-* **Assigned Tool** (`assigned_tool`, `text`, optional): Select the assigned tool for the collaboration.
+* **Brand Name** (`brand_name`, text, required): Official or commonly used name of the brand you want to collaborate with.
+* **Contact Person** (`contact_person`, text, required): Full name of the person at the brand who owns the relationship or decision.
+* **Email** (`email`, email, required): Work email of the brand's contact person.
+* **Phone** (`phone`, text, required): Phone number of the brand's contact person, including country code for international brands.
+* **Collaboration Type** (`collaboration_type`, select_multiple, required): How you expect to work with this brand. Select all that apply.
+* **Start Date** (`start_date`, date, required): First day the collaboration is scheduled to begin.
+* **End Date** (`end_date`, date, required): Last day of the collaboration. Required even for one-time projects.
+* **Notes** (`notes`, text, optional): Add context such as goals, deliverables, or budget expectations.
+* **Assigned Tool** (`assigned_tool`, text, required): Internal system your team will use to manage the collaboration (e.g. CRM, project tracker).
+* **Category** (`category`, text, required): Business area the collaboration supports (e.g. marketing, product, events).
+* **Sub Category** (`sub_category`, text, required): More specific area within the category, if applicable.
+* **Tags** (`tags`, text, required): Keywords that help route and search this request (comma-separated).
+* **Collaborators** (`collaborators`, text, required): Names of other team members involved in the collaboration, separated by commas.
+* **Collaborators Email** (`collaborators_email`, email, required): Work emails of the collaborators listed above, separated by commas.
+* **Submitted By** (`submitted_by`, text, required): Your full name.
+* **Submitted To** (`submitted_to`, text, required): Team lead or department that reviews this request.
+* **Submitted At** (`submitted_at`, time, required): Time the request was submitted (usually filled automatically).
+* **Submitted By Email** (`submitted_by_email`, email, required): Your work email address.
+* **Assigned to** (`assigned_to`, text, required): Team member responsible for managing the collaboration once approved.
+* **Assigned At** (`assigned_at`, time, required): Time the request was assigned to the responsible team member (usually filled automatically).
+* **Other (Collaboration Type)** (`collaboration_type_other`, text, optional): If you selected "Other", briefly describe the collaboration type.
+* **One-Time Collaboration** (`collaboration_type_one_time`, select_one, optional): Confirm whether this is a one-time collaboration. Not needed if already clear from the options above.
+* **Ongoing Collaboration** (`collaboration_type_ongoing`, select_one, optional): Confirm whether this is an ongoing collaboration. Not needed if already clear from the options above.
 
-Note that all fields with an asterisk (\*) mark are required fields. 
+Note that all fields with an asterisk (\*) mark are required fields.
+
+## Before publishing
+* Confirm you have the brand contact's permission to share their details and that your team is authorized to request this collaboration before submitting.
+* Align the Start and End Dates with any internal approval or signed agreement first — do not commit to dates that haven't been approved.
+* Review the Collaboration Type carefully, since it drives how the request is routed to reviewers.
+* Internal routing fields such as Assigned Tool, Assigned To, and the submission timestamps are managed by your team and may be populated automatically; focus your edits on the brand and contact information.
 
 ## Tips
-* Ensure you have filled out all required fields before submitting the form.
-* Double check your email addresses for correctness before submitting.
-* Be clear and concise in your submission, especially in the collaboration type and assigned tool fields. 
-* If you're unsure about any field, don't hesitate to reach out to your team lead or assigned team member for clarification.
+* Double-check email addresses before submitting — typos here delay the review.
+* Use comma-separated keywords in the Tags field to make the request easy to find later.
+* Be specific in the Notes field about deliverables or goals so reviewers can evaluate the request quickly.
+* If you're unsure about any field, reach out to your team lead or assigned team member for clarification.

@@ -4,183 +4,104 @@ inputSchema:
     title: Promo Code Validation Survey
     pages:
     - id: 1
-      name: introduction
-      label: What was your experience with this promo code
-      hint: null
+      name: promo_code
+      label: Promo Code You Used
+      hint: Enter the exact promo code you applied at checkout.
       type: text
       options: []
       required: true
     - id: 2
-      name: code_used
-      label: Was this promo code used on this purchase
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: code_type
-      label: Promo code type
-      hint: null
+      name: code_applied_successfully
+      label: Did the promo code apply successfully?
+      hint: Select whether the code was accepted at checkout.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Yes, it applied correctly
+      - No, it was rejected or did not apply
+      - I did not try to use it
       required: true
+    - id: 3
+      name: promo_code_source
+      label: Where did you find the promo code?
+      hint: Select where you first saw or received this promo code.
+      type: select_one
+      options:
+      - Email newsletter
+      - Social media
+      - Store website or app
+      - Friend or referral
+      - Advertisement
+      - Other
+      required: false
     - id: 4
-      name: discount_amount
-      label: Discount amount of promo code
-      hint: null
-      type: number
+      name: discount_received
+      label: Discount You Received
+      hint: Enter the discount amount or percentage you received, if any.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 5
       name: purchase_date
-      label: Date of purchase
-      hint: null
+      label: Date of Purchase
+      hint: Select the date you made the purchase.
       type: date
       options: []
       required: false
     - id: 6
-      name: product
-      label: Product purchased with promo code
-      hint: null
+      name: product_purchased
+      label: Product Purchased
+      hint: Briefly describe the product you bought with the promo code.
       type: text
       options: []
       required: false
     - id: 7
-      name: store
-      label: Store where purchase made
-      hint: null
+      name: store_location
+      label: Store or Website Where You Purchased
+      hint: Enter the store name or website where you used the code.
       type: text
       options: []
       required: false
     - id: 8
-      name: purchase_time
-      label: Time of purchase
-      hint: null
-      type: time
-      options: []
+      name: ease_of_use
+      label: How easy was it to apply the promo code?
+      hint: Select the option that best describes your experience.
+      type: select_one
+      options:
+      - Very easy
+      - Somewhat easy
+      - Somewhat difficult
+      - Very difficult
       required: true
     - id: 9
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: note
+      name: issue_description
+      label: If you had an issue, please describe it
+      hint: Briefly explain any error message or problem you encountered.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: feedback
-      label: How did you find the use of this promo code
-      hint: null
-      type: select_multiple
+      name: overall_satisfaction
+      label: Overall satisfaction with the promo code experience
+      hint: Select your overall satisfaction level.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: false
     - id: 11
       name: other_comments
-      label: Other comments about promo code
-      hint: null
+      label: Additional Comments
+      hint: Share any other feedback about the promo code or checkout experience.
       type: text
       options: []
       required: false
     - id: 12
       name: contact_email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email if you would like a follow-up about your feedback.
       type: email
-      options: []
-      required: false
-    - id: 13
-      name: contact_phone
-      label: Phone number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: contact_name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: contact_store
-      label: Store
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_website
-      label: Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: contact_email
-      label: Additional Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: contact_phone
-      label: Additional Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_fax
-      label: Fax Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contact_other
-      label: Other
-      hint: null
-      type: text
       options: []
       required: false

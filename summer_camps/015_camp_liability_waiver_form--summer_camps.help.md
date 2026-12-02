@@ -46,3 +46,9 @@ This form is a legal release of liability for your camper, allowing them to part
 - Ensure that all fields are completed accurately and truthfully.
 - If you have any questions, contact the camp staff for clarification.
 - Keep a copy of the signed form for your records.
+
+## Before Publishing
+- **Legal review of the waiver clauses**: Release of liability and assumption of risk wording is judged state by state, and courts regularly reject waivers that are overly broad or that try to excuse gross negligence. Have an attorney who handles camp or youth-program liability review the exact clauses here before you treat the form as your camp's waiver.
+- **Who actually signs matters**: This form is filled out for a minor, and the release is only meaningful if signed by a parent or legal guardian — the "I Confirm I Am the Legal Guardian" field is not a substitute for a custodial parent's signature where your state requires one. Confirm your state's rules on who may sign for a minor, and keep the signed original on file with registration.
+- **Verify the "No" answers are handled, not collected**: Fields like Assumption of Risk, Release of Liability, and Medical Treatment Authorization let a parent answer "No." Decide in advance how camp staff will act on a "No" (no enrollment, restricted activities, or a call from the camp director) — a form that silently accepts "No" and lets the camper attend creates a coverage gap.
+- **Back up emergency and medical data**: Because campers are children and the form collects medical conditions, allergies, and physician contacts, store submissions in access-restricted systems, share only with authorized staff and medical responders, and destroy the records after the retention period your state requires.

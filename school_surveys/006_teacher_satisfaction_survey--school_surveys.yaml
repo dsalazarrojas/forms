@@ -4,195 +4,147 @@ inputSchema:
     title: Teacher Satisfaction Survey
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
       name: teacher_id
-      label: teacher_id
-      hint: null
+      label: Teacher ID
+      hint: Your staff ID, if your school uses one. Leave blank to answer anonymously.
       type: number
       options: []
-      required: true
-    - id: 3
+      required: false
+    - id: 2
       name: teacher_name
-      label: teacher_name
-      hint: null
+      label: Teacher Name
+      hint: Your full name, or leave blank if you prefer to answer anonymously.
       type: text
       options: []
-      required: true
-    - id: 4
+      required: false
+    - id: 3
       name: department
-      label: department
-      hint: null
+      label: Department
+      hint: The department or subject area you teach.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Language Arts
+      - Math
+      - Science
+      - Social Studies
+      - Arts and Music
+      - Physical Education
+      - Special Education
+      - Administration
+      - Other
+      required: false
+    - id: 4
+      name: school_year
+      label: School Year
+      hint: The school year this survey applies to.
+      type: select_one
+      options:
+      - '2024-2025'
+      - '2025-2026'
+      - Other
       required: false
     - id: 5
-      name: school_year
-      label: school_year
-      hint: null
+      name: years_experience
+      label: Years of Teaching Experience
+      hint: How many years you have been teaching.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - 0-2 years
+      - 3-5 years
+      - 6-10 years
+      - 11-15 years
+      - 16+ years
+      required: false
     - id: 6
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: suggestions
-      label: suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: needs
-      label: needs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: select_multiple
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: How satisfied are you overall working at this school?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 7
+      name: resource_satisfaction
+      label: Resources And Support
+      hint: How satisfied are you with the classroom resources and administrative support available to you?
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 8
+      name: workload_satisfaction
+      label: Workload
+      hint: How satisfied are you with your current workload and work-life balance?
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 9
+      name: development_satisfaction
+      label: Professional Development
+      hint: How satisfied are you with the professional development opportunities offered?
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 10
-      name: comments
-      label: comments
-      hint: null
+      name: what_is_working
+      label: What Is Working Well
+      hint: Share what you appreciate most about your role or the school.
       type: text
       options: []
       required: false
     - id: 11
-      name: attachment
-      label: attachment
-      hint: null
-      type: note
+      name: what_needs_improvement
+      label: What Needs Improvement
+      hint: Tell us what would most improve your experience at this school.
+      type: text
       options: []
       required: false
     - id: 12
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: suggestions
+      label: Suggestions
+      hint: Any ideas, big or small, you would like the school to consider.
+      type: text
       options: []
       required: false
     - id: 13
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: would_recommend
+      label: Would You Recommend Working Here?
+      hint: Would you recommend this school to another educator?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: false
     - id: 14
-      name: meeting_date
-      label: meeting_date
-      hint: null
-      type: date
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like to share about your experience.
+      type: text
       options: []
       required: false
     - id: 15
-      name: meeting_time
-      label: meeting_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: meeting_location
-      label: meeting_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: meeting_notes
-      label: meeting_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: follow_up_action
-      label: follow_up_action
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: follow_up_notes
-      label: follow_up_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: next_steps
-      label: next_steps
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: follow_up_status
-      label: follow_up_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 22
-      name: next_step
-      label: next_step
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: follow_up_next_steps
-      label: follow_up_next_steps
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: meeting_notes
-      label: meeting_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: follow_up_notes
-      label: follow_up_notes
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Optional — include only if you want a follow-up conversation about your answers.
+      type: email
       options: []
       required: false

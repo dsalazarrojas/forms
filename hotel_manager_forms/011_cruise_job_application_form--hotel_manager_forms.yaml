@@ -6,56 +6,56 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first (given) name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name or surname as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: We will use this to contact you about your application.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: "Optional: a number where we can reach you, including the country code."
       type: text
       options: []
       required: false
     - id: 5
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter the title you are applying for, as listed in the cruise line's vacancy.
       type: text
       options: []
       required: true
     - id: 6
       name: job_description
       label: Job Description
-      hint: null
+      hint: Summarize the duties and expectations of the role, or paste the official description.
       type: text
       options: []
       required: true
     - id: 7
       name: work_experience
       label: Work Experience
-      hint: null
+      hint: Describe your relevant experience, including employers, roles held, and years worked.
       type: text
       options: []
       required: true
     - id: 8
       name: job_type
       label: Job Type
-      hint: null
+      hint: Choose the position you are applying for.
       type: select_one
       options:
       - Cruise Director
@@ -65,7 +65,7 @@ inputSchema:
     - id: 9
       name: job_status
       label: Job Status
-      hint: null
+      hint: Choose the employment arrangement you are seeking.
       type: select_one
       options:
       - Full-time
@@ -76,112 +76,49 @@ inputSchema:
     - id: 10
       name: available_date
       label: Available Date
-      hint: null
+      hint: The date you can start, if you have one.
       type: date
       options: []
       required: false
     - id: 11
       name: available_time
       label: Available Time
-      hint: null
+      hint: "Optional: the time you can start, if the ship has a specific boarding window."
       type: time
       options: []
       required: false
     - id: 12
       name: resume
       label: Resume
-      hint: null
+      hint: Provide a link to your resume, or paste the key details of your experience and qualifications.
       type: text
       options: []
       required: true
     - id: 13
       name: portfolio
       label: Portfolio
-      hint: null
+      hint: "Optional: a link to a portfolio, certifications, or other supporting documents."
       type: text
       options: []
       required: false
     - id: 14
       name: reference1
       label: Reference 1
-      hint: null
+      hint: Name and contact details for your first reference.
       type: text
       options: []
       required: true
     - id: 15
       name: reference2
       label: Reference 2
-      hint: null
+      hint: "Optional: name and contact details for a second reference."
       type: text
       options: []
       required: false
     - id: 16
       name: reference3
       label: Reference 3
-      hint: null
+      hint: "Optional: name and contact details for a third reference."
       type: text
-      options: []
-      required: false
-    - id: 17
-      name: submit_button
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: first_name_error
-      label: First Name Error
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: last_name_error
-      label: Last Name Error
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: email_error
-      label: Email Error
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: phone_error
-      label: Phone Error
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: job_title_error
-      label: Job Title Error
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: job_description_error
-      label: Job Description Error
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: work_experience_error
-      label: Work Experience Error
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: job_type_error
-      label: Job Type Error
-      hint: null
-      type: note
       options: []
       required: false

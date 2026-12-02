@@ -1,34 +1,39 @@
-# mah_jongg_participation_survey - Help Guide
+# Mah Jongg Participation Survey - Help Guide
+
 ## Purpose
-The purpose of this form is to gather information and feedback about mahjong participations and events.
+
+This survey helps a mah jongg club understand who is playing and how they feel about recent events. Club members complete it after a tournament, social game, or meeting so the organizers can measure attendance and gather feedback on what to keep, change, or try next. It collects the player's name, optional contact details, event details, and their preferences for future games.
 
 ## How To Complete This Form
 
-To complete this form, simply fill in the relevant fields with the requested information and select the options that apply to your experience. 
+1. Enter your **Player Name** so the club knows who responded.
+2. Add your **Email Address** only if you want the club to reach you about upcoming games.
+3. Choose the club you play with from the list, if you belong to one.
+4. Select the **Event Type** that best matches what you attended.
+5. Enter the **Event Date** if you remember it.
+6. Tell the club whether you attended the event.
+7. Give a rough count of **How Many Players Attended**, if you know it.
+8. Rate the experience under **How Was Your Experience**.
+9. Mark the **Event Preferences** you would like to see more of.
+10. Add any **Event Suggestions** or final **Comments**.
 
 ## Field-by-Field Explanation
 
-* **Player Name** (`player_name`, text, required): Please enter your name as you would like it to be displayed on any official communication from the club.
-* **What is your club?** (`club_name`, select_one, optional): Choose the name of your club, if applicable.
-* **Event Type** (`event_type`, select_one, optional): Select the type of event you participated in, such as Mah Jongg or Other.
-* **Feedback** (`feedback`, note, optional): Write any comments or feedback you have about the event.
-* **Event Date** (`event_date`, date, optional): Enter the date of the event if you know it.
-* **Start Time** (`start_time`, time, optional): Enter the start time of the event if you know it.
-* **End Time** (`end_time`, time, optional): Enter the end time of the event if you know it.
-* **Location** (`location`, text, optional): Enter the location of the event if you know it.
-* **Attended** (`attended`, select_one, optional): Indicate if you attended the event, with options Yes, No, or Not Sure.
-* **Attended Other** (`attended_other`, select_one, optional): If you answered Not Sure, choose Other to specify why.
-* **How many attended** (`attended_count`, number, optional): Enter the number of people who attended the event if you know it.
-* **Comments** (`comments`, text, optional): Write any comments or feedback about the event.
-* **Email** (`email`, email, optional): Enter your email address for communication purposes.
-* **Phone** (`phone`, text, optional): Enter your phone number for communication purposes.
-* **Player Feedback** (`player_feedback`, select_multiple, optional): Choose how you felt about your experience, with options I had fun, I did not have fun, or I had some fun.
-* **Event Preferences** (`event_preferences`, select_multiple, optional): Choose your preferences for future events, with options Easy going, Challenging, Easy, or Fun.
-* **Club Preferences** (`club_preferences`, select_multiple, optional): Choose your club preferences, with options Easy going, Challenging, Easy, or Fun.
-* **Host Preferences** (`host_preferences`, select_multiple, optional): Choose your preferences for hosts, with options Easy going, Challenging, Easy, or Fun.
-* **Other Preferences** (`other_preferences`, select_multiple, optional): Choose your other preferences, with options Easy going, Challenging, Easy, or Fun.
-* **How many attended** (`attended_count`, number, optional): Enter the number of people who attended the event if you know it.
-* **Player Comments** (`player_comments`, text, optional): Write any comments or feedback about the event.
-* **Event Host** (`event_host`, text, optional): Enter the name of the event host if you know it.
-* **Event Coordinators** (`event_coordinators`, text, optional): Enter the names of the event coordinators if you know them.
-* **Event Suggestions** (`event_suggestions`, text, optional): Write any event suggestions or ideas you have.
+- **Player Name** (`player_name`, text, required): Your name, used only for club follow-up.
+- **Email Address** (`email`, email, optional): Provided only if you want to hear about future games.
+- **Which club do you play with?** (`club_name`, select, optional): Your mah jongg club, from the list of local groups.
+- **What kind of event did you attend?** (`event_type`, select, required): Tournament, social game, meeting, or other.
+- **Event Date** (`event_date`, date, optional): The date of the event, if you remember it.
+- **Did you attend this event?** (`attended`, select, required): Whether you were present.
+- **How many players attended?** (`attended_count`, number, optional): A rough headcount for planning purposes.
+- **How was your experience?** (`player_feedback`, select, required): How you felt about the event.
+- **What would make future events more fun?** (`event_preferences`, select, optional): Preferences that help shape future scheduling.
+- **Event Suggestions** (`event_suggestions`, text, optional): Ideas for games, formats, or venues.
+- **Additional Comments** (`comments`, text, optional): Anything else you want the organizers to know.
+
+## Before Publishing
+
+- This survey collects player names and optional contact details, so add a short privacy note explaining that responses are seen by club organizers only and not shared publicly.
+- Because email and phone are optional, word the survey so members understand providing them is not required to respond.
+- Aggregate attendance counts and feedback before sharing summaries with the wider club so individual responses stay private.
+- If this survey is used repeatedly, note in the summary how responses are stored and how long they are kept.

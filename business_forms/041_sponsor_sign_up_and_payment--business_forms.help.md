@@ -1,37 +1,43 @@
-# sponsor_sign_up_and_payment - Help Guide
+# Sponsor Sign-Up and Payment Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from sponsors who want to support a business or organization financially.
+
+This form collects sponsor sign-ups and payment preferences for an event, program, or organization. It is used by individuals or companies who want to support a cause financially at a chosen sponsorship level. The form captures the sponsor's contact details, organization, sponsorship tier and amount, payment method, billing address, and recognition preference so the organizer can confirm and acknowledge the sponsorship.
+
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in your name and email address in the "First Name" and "Email" fields.
-2. Enter the amount you are willing to sponsor in the "Amount" field.
-3. Select your preferred payment method from the "Payment Method" field.
-4. Enter any additional payment terms or conditions in the "Payment Terms" field.
-5. Choose the type of sponsor you are (Sponsor, Co-Sponsor, or Donor) in the "Sponsor Details" field.
-6. Enter your organization's name in the "Organization" field.
-7. Enter your phone number in the "Phone Number" field.
-8. Enter your address in the "Address" field.
-9. Enter your city in the "City" field.
-10. Enter your state in the "State" field.
-11. Enter your zip code in the "Zip" field.
-12. Enter your country in the "Country" field.
-13. Enter your tax ID (if applicable) in the "Tax ID" field.
-14. Add any additional notes or comments in the "Notes" field.
+
+1. Enter your full name and contact information for confirmations and receipts.
+2. Add your organization name if the sponsorship is on behalf of a company.
+3. Select a sponsorship level and enter the amount you are pledging.
+4. Choose your payment method and provide your billing address if required for invoicing.
+5. Set your recognition preference and add any notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **First Name** (text, required): Enter your name as it appears on your identification documents.
-* **Email** (email, required): Enter your email address.
-* **Amount** (number, required): Enter the amount you are willing to sponsor.
-* **Payment Method** (select_multiple, required): Select one or more payment methods (Cash, Credit Card, PayPal, Bank Transfer, Other).
-* **Payment Terms** (note, optional): Enter any additional payment terms or conditions.
-* **Sponsor Details** (select_one, required): Choose the type of sponsor you are (Sponsor, Co-Sponsor, Donor).
-* **Organization** (text, optional): Enter the name of your organization.
-* **Phone Number** (text, optional): Enter your phone number.
-* **Address** (text, optional): Enter your physical address.
-* **City** (text, optional): Enter your city.
-* **State** (text, optional): Enter your state or region.
-* **Zip** (text, optional): Enter your zip code.
-* **Country** (text, optional): Enter your country of residence.
-* **Tax ID** (text, optional): Enter your tax ID (if applicable).
-* **Notes** (note, optional): Add any additional notes or comments.
+* **Sponsor Full Name** (`sponsor_full_name`, text, required): Primary contact for the sponsorship.
+* **Sponsor Email** (`sponsor_email`, email, required): For confirmation and receipt delivery.
+* **Sponsor Phone** (`sponsor_phone`, text, optional): For questions about the sponsorship.
+* **Organization or Company Name** (`organization_name`, text, optional): Company affiliation, if any.
+* **Sponsorship Level** (`sponsorship_level`, select_one, required): Tier of support.
+* **Sponsorship Amount** (`sponsorship_amount`, number, required): Pledged amount.
+* **Payment Method** (`payment_method`, select_one, required): How you will pay.
+* **Billing Address** (`billing_address`, text, optional): Street address for invoicing.
+* **City** (`city`, text, optional): Your city.
+* **State or Province** (`state_province`, text, optional): State or region.
+* **Postal Code** (`postal_code`, text, optional): Zip or postal code.
+* **Country** (`country`, text, optional): Country of residence.
+* **Recognition Preference** (`display_preference`, select_one, optional): How you wish to be acknowledged.
+* **Additional Notes** (`additional_notes`, text, optional): Special requests or messages.
+
+## Tips
+
+* Check that the sponsorship amount matches the selected tier's published range before submitting.
+* Use an email you monitor — payment instructions and receipts will be sent there.
+
+## Before publishing
+
+* Publish sponsorship tiers, benefits, and exact amounts alongside the form so sponsors know what each level includes; tier names alone are not enough.
+* Do not collect card numbers, bank account numbers, or tax IDs directly in this form. Route actual payment through a PCI-compliant processor or invoicing system and state that clearly.
+* Explain how and when sponsors will be recognized, and honor anonymity requests.
+* Clarify tax treatment: state whether sponsorship payments are tax-deductible or not based on your organization's status; do not promise deductibility without verification.
+* Describe refund and cancellation terms if sponsorship commitments can be withdrawn.

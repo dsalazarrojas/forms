@@ -1,27 +1,41 @@
-# customer_retention_strategy_evaluation_form - Help Guide
+# Customer Retention Strategy Evaluation - Help Guide
+
 ## Purpose
-The "Customer Retention Strategy Evaluation Form" is designed to gather data on your company's customer satisfaction and retention strategies. This form helps evaluate the effectiveness of your existing strategies and identify areas for improvement. It is typically used by customer-facing teams to assess customer satisfaction, retention rates, and strategies employed to retain customers.
+
+This evaluation captures how well a company's customer retention efforts performed over a recent period, combining hard numbers (retention rate, satisfaction scores) with the team's judgment on what is and isn't working. It is completed by the person closest to the retention data — typically a customer success, account management, or CX lead. Results are used to compare strategies across periods and decide where to invest next.
 
 ## How To Complete This Form
 
-1. Fill in the required fields with the relevant information for each field.
-2. For select multiple options, select all applicable strategies from the dropdown menu.
-3. Review and submit the form to evaluate your customer retention strategy.
+1. Name the company and identify yourself — these two fields are required.
+2. State your role and the department closest to the customers being evaluated.
+3. Set the evaluation period in months so the numbers below have context.
+4. Enter your satisfaction score, effectiveness rating, and retention rate if tracked.
+5. Describe your feedback cadence and whether satisfaction is improving, stable, or declining.
+6. Select every retention program that was actively running during the period.
 
 ## Field-by-Field Explanation
-* **Company Name** (`company_name`, Text, Optional): Enter your company's name for reference and identification.
-* **Job Function** (`job_function`, Text, Optional): Describe the job function of the person completing this form.
-* **Employee Name** (`employee_name`, Text, Optional): Enter your name for accountability and reference.
-* **Department** (`department`, Text, Optional): Type of department or team responsible for customer interactions.
-* **Retention Period** (`retention_period`, Number, Optional): The length of time a customer retains your service or product.
-* **Satisfaction** (`satisfaction`, Number, Optional): Measure of customer satisfaction on a scale (e.g., 1-10).
-* **Strategy Effectiveness** (`strategy_effectiveness`, Number, Optional): Measure of effectiveness of customer retention strategies (e.g., 1-10).
-* **Retention Rate** (`retention_rate`, Number, Optional): Rate at which customers remain with your company.
-* **Feedback Frequency** (`feedback_frequency`, Number, Optional): How often customers provide feedback (e.g., 1-10).
-* **Customer Satisfaction** (`customer_satisfaction`, Number, Optional): Overall customer satisfaction level (e.g., 1-10).
-* **Customer Retention Strategy** (`customer_retention_strategy`, Select Multiple, Optional): Select all applicable customer retention strategies from the dropdown menu.
+
+* **Company Name** (text, required): Whose results are being evaluated.
+* **Your Role** (text): Your position for context when results are reviewed.
+* **Completed By** (text, required): Who submitted this evaluation.
+* **Department or Team** (text): The customer-facing team this evaluation reflects.
+* **Evaluation Period (Months)** (number): Length of the period covered, e.g. 3.
+* **Average Customer Satisfaction Score (1-10)** (number): From your own surveys during the period.
+* **Strategy Effectiveness Rating (1-10)** (number): The team's qualitative verdict on current efforts.
+* **Customer Retention Rate (%)** (number): Customers retained as a percentage; blank if untracked.
+* **How Often You Collect Customer Feedback** (select_one): Weekly through rarely or never.
+* **Satisfaction Trend Over the Period** (select_one): Improving, stable, declining, or not measured.
+* **Retention Strategies Currently in Use** (select_multiple): Loyalty programs, win-back offers, onboarding improvements, and more.
 
 ## Tips
-* Please be specific and accurate when filling out the form to ensure meaningful data for evaluation.
-* Review the help guide and form instructions for clarity and completeness.
-* If unsure about any field, refer to the field-by-field explanation above.
+
+* If you don't track a metric formally, leave it blank rather than guessing — a blank beats a fabricated number in trend reviews.
+* The effectiveness rating is deliberately subjective: it captures frontline judgment that raw rates miss.
+* Only select strategies that ran for most of the period; newly launched experiments belong in the next evaluation.
+
+## Before publishing
+
+- These figures are self-reported and unaudited — do not present them externally (investors, partners) as verified performance data.
+- Agree on metric definitions (what counts as "retained", which survey feeds the satisfaction score) before comparing submissions across teams or periods.
+- A "Rarely or Never" feedback cadence alongside high effectiveness ratings is a red flag worth discussing, not dismissing.
+- Schedule evaluations at fixed intervals (quarterly works well) and review trends rather than single submissions.

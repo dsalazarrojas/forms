@@ -4,142 +4,92 @@ inputSchema:
     title: Fitness Centre Booking Form
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as shown on your membership or booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: booking_details
-      label: Booking Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We will send your booking confirmation to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: availability
-      label: Availability
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. Use this only if staff need to reach you about a change to your booking.
       type: text
       options: []
       required: false
     - id: 4
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: membership_number
+      label: Membership Number
+      hint: Enter your membership number if you have one, to speed up check-in.
       type: text
       options: []
       required: false
     - id: 5
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: session_booking
-      label: Session Booking
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: session_details
-      label: Session Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: session_options
-      label: Session Options
-      hint: null
-      type: select_multiple
+      name: booking_type
+      label: What Would You Like to Book?
+      hint: Choose the type of session you want to reserve.
+      type: select_one
       options:
-      - 09:00
-      - '10:00'
-      - '11:00'
-      - '12:00'
+      - Group Fitness Class
+      - Gym Time Slot
+      - Personal Training Session
+      - Court or Studio Hire
+      required: true
+    - id: 6
+      name: preferred_date
+      label: Preferred Date
+      hint: Pick the date you want your session to take place.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: preferred_time
+      label: Preferred Time
+      hint: Choose a start time. Staff will confirm the exact slot.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: duration
+      label: Duration in Minutes
+      hint: Enter the length you need, for example 60. Leave blank if your booking type has a fixed length.
+      type: number
+      options: []
       required: false
     - id: 9
-      name: session_date
-      label: Session Date
-      hint: null
-      type: date
+      name: participants
+      label: Number of Participants
+      hint: Enter how many people this booking covers, including yourself.
+      type: number
       options: []
       required: false
     - id: 10
-      name: class_booking
-      label: Class Booking
-      hint: null
+      name: special_requests
+      label: Special Requests or Equipment
+      hint: Note anything staff should know, such as accessibility needs or equipment to reserve.
       type: text
       options: []
       required: false
     - id: 11
-      name: class_info
-      label: Class Info
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any other details about your booking.
       type: text
       options: []
       required: false
     - id: 12
-      name: class_options
-      label: Class Options
-      hint: null
-      type: select_multiple
+      name: terms_acceptance
+      label: Booking and Cancellation Terms
+      hint: Confirm that you accept the centre's booking and cancellation policy.
+      type: select_one
       options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      - Saturday
-      - Sunday
-      required: false
-    - id: 13
-      name: class_date
-      label: Class Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: class_time
-      label: Class Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: class_duration
-      label: Class Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: class_price
-      label: Class Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: class_capacity
-      label: Class Capacity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: class_coaches
-      label: Class Coaches
-      hint: null
-      type: select_multiple
-      options:
-      - John
-      - Jane
-      - Bob
-      required: false
+      - 'I Agree to the Booking and Cancellation Terms'
+      - 'I Do Not Agree'
+      required: true

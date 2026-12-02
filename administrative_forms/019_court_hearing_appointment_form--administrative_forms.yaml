@@ -1,188 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: court_hearing_appointment_form
+    title: Court Hearing Appointment Request Form
     pages:
     - id: 1
       name: case_number
       label: Case Number
-      hint: null
-      type: number
+      hint: Enter the court-assigned case or docket number exactly as it appears on your filing.
+      type: text
       options: []
       required: true
     - id: 2
+      name: case_type
+      label: Case Type
+      hint: Select the category that best describes this case.
+      type: select_one
+      options:
+      - Civil
+      - Criminal
+      - Family
+      - Probate
+      - Small Claims
+      - Other
+      required: true
+    - id: 3
+      name: hearing_type
+      label: Hearing Type
+      hint: Choose the type of hearing you are requesting.
+      type: select_one
+      options:
+      - Arraignment
+      - Pre-Trial Conference
+      - Motion Hearing
+      - Trial
+      - Sentencing
+      - Status Conference
+      - Other
+      required: true
+    - id: 4
       name: hearing_date
-      label: Hearing Date
-      hint: null
+      label: Preferred Hearing Date
+      hint: Select your first-choice date. The court will confirm or propose an alternative.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: hearing_time
-      label: Hearing Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: judge_name
-      label: Judge Name
-      hint: null
-      type: text
+      name: hearing_time
+      label: Preferred Hearing Time
+      hint: Select a preferred time if you have one; leave blank if flexible.
+      type: time
       options: []
       required: false
     - id: 6
-      name: lawyer_name
-      label: Lawyer Name
-      hint: null
+      name: court_location
+      label: Courthouse Location
+      hint: Enter the courthouse name or address where the hearing should be held.
       type: text
       options: []
       required: false
     - id: 7
       name: court_room
-      label: Court Room
-      hint: null
+      label: Courtroom
+      hint: If you have been assigned a courtroom, enter it here.
       type: text
       options: []
       required: false
     - id: 8
-      name: purpose_hearing
-      label: Purpose of Hearing
-      hint: null
+      name: judge_name
+      label: Assigned Judge
+      hint: Enter the assigned judge's name if known.
       type: text
       options: []
       required: false
     - id: 9
-      name: case_type
-      label: Case Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: purpose_hearing
+      label: Purpose of Hearing
+      hint: Briefly describe what the hearing will address, e.g., motion to continue or settlement conference.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: court_administrator
-      label: Court Administrator
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: court_officer
-      label: Court Officer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: witness
-      label: Witness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: other_parties
-      label: Other Parties
-      hint: null
+      name: attending_parties
+      label: Expected Attendees
+      hint: Select all parties who plan to attend.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Plaintiff / Petitioner
+      - Defendant / Respondent
+      - Attorneys
+      - Witnesses
+      - Interpreter Needed
+      - Other
       required: false
-    - id: 14
-      name: hearing_status
-      label: Hearing Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 15
-      name: comments
-      label: Comments
-      hint: null
+    - id: 11
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person the court should contact about scheduling.
       type: text
       options: []
-      required: false
-    - id: 16
+      required: true
+    - id: 12
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Enter the best email for scheduling correspondence.
       type: email
       options: []
-      required: false
-    - id: 17
+      required: true
+    - id: 13
       name: phone
-      label: Phone
-      hint: null
+      label: Contact Phone
+      hint: Enter a phone number where you can be reached during business hours.
       type: text
       options: []
       required: false
-    - id: 18
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: assigned_date
-      label: Assigned Date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: completed_date
-      label: Completed Date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any scheduling constraints, accessibility needs, or other details for the clerk.
       type: text
       options: []
       required: false

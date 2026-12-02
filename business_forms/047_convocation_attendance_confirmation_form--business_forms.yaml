@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -6,63 +17,63 @@ inputSchema:
     - id: 1
       name: graduate_name
       label: Graduate Full Name
-      hint: Legal name of graduate
+      hint: "Enter your legal name as it appears on your graduation records."
       type: text
       options: []
       required: true
     - id: 2
       name: student_id
       label: Student ID Number
-      hint: University identification number
+      hint: "Enter your student identification number exactly as shown on your university records."
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email Address
-      hint: Primary email for communication
+      hint: "Enter the email address where you want to receive convocation updates."
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone Number
-      hint: Best contact number
+      hint: "Enter the phone number where you can be reached before the ceremony."
       type: text
       options: []
       required: true
     - id: 5
       name: section_degree_info
-      label: -- Degree Information --
-      hint: null
+      label: Degree Information
+      hint: "About the degree you are receiving."
       type: note
       options: []
       required: false
     - id: 6
       name: degree_program
       label: Degree Program
-      hint: What degree are you receiving
+      hint: "Enter the full name of the degree you are receiving."
       type: text
       options: []
       required: true
     - id: 7
       name: major
       label: Major
-      hint: Field of study
+      hint: "Enter your primary field of study."
       type: text
       options: []
       required: true
     - id: 8
       name: minor
       label: Minor
-      hint: If applicable
+      hint: "Enter your minor, if you have one."
       type: text
       options: []
       required: false
     - id: 9
       name: honors_distinction
       label: Honors or Distinction
-      hint: If applicable
+      hint: "Select any honors or distinction that will appear on your credential, or None."
       type: select_one
       options:
       - Summa Cum Laude
@@ -73,43 +84,43 @@ inputSchema:
       required: false
     - id: 10
       name: section_convocation_details
-      label: -- Convocation Details --
-      hint: null
+      label: Convocation Details
+      hint: "About the ceremony itself."
       type: note
       options: []
       required: false
     - id: 11
       name: convocation_date
       label: Convocation Date
-      hint: Date of ceremony
+      hint: "Enter the date of the ceremony."
       type: date
       options: []
       required: true
     - id: 12
       name: convocation_time
       label: Convocation Time
-      hint: Time of ceremony
+      hint: "Enter the scheduled start time of the ceremony."
       type: time
       options: []
       required: true
     - id: 13
       name: venue_location
       label: Venue Location
-      hint: Where will ceremony be held
+      hint: "Enter the building or hall where the ceremony will be held."
       type: text
       options: []
       required: true
     - id: 14
       name: section_attendance
-      label: -- Attendance Confirmation --
-      hint: null
+      label: Attendance Confirmation
+      hint: "Confirm whether you will attend."
       type: note
       options: []
       required: false
     - id: 15
       name: will_attend
-      label: Will you attend the convocation
-      hint: null
+      label: Will you attend the convocation?
+      hint: "Select Yes if you will attend the ceremony in person."
       type: select_one
       options:
       - Yes - I will attend
@@ -118,28 +129,28 @@ inputSchema:
     - id: 16
       name: number_of_guests
       label: Number of Guests
-      hint: How many guests will accompany you
+      hint: "Enter how many guests will accompany you to the ceremony."
       type: number
       options: []
       required: false
     - id: 17
       name: guest_names
       label: Guest Names
-      hint: List names of guests
+      hint: "List the full names of your guests."
       type: text
       options: []
       required: false
     - id: 18
       name: section_regalia
-      label: -- Regalia --
-      hint: null
+      label: Regalia
+      hint: "About your cap and gown."
       type: note
       options: []
       required: false
     - id: 19
       name: cap_gown_size
       label: Cap and Gown Size
-      hint: null
+      hint: "Select your cap and gown size."
       type: select_one
       options:
       - XS
@@ -153,7 +164,7 @@ inputSchema:
     - id: 20
       name: regalia_pickup
       label: Regalia Pickup Preference
-      hint: null
+      hint: "Choose how you will get your regalia."
       type: select_one
       options:
       - Pick Up on Campus
@@ -162,96 +173,96 @@ inputSchema:
       required: false
     - id: 21
       name: section_accessibility
-      label: -- Accessibility --
-      hint: null
+      label: Accessibility
+      hint: "Tell us about any accessibility support you need."
       type: note
       options: []
       required: false
     - id: 22
       name: accessibility_needs
-      label: Do you have any accessibility needs
-      hint: null
+      label: Do you have any accessibility needs?
+      hint: "Select Yes so we can make arrangements."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 23
       name: accessibility_details
       label: Accessibility Details
-      hint: Describe any accommodations needed
+      hint: "Describe the accommodations you need, such as seating or assistance."
       type: text
       options: []
       required: false
     - id: 24
       name: wheelchair_access_required
-      label: Is wheelchair access required
-      hint: null
+      label: Is wheelchair access required?
+      hint: "Select Yes if you or a guest need wheelchair access."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 25
       name: section_parking
-      label: -- Parking --
-      hint: null
+      label: Parking
+      hint: "Tell us about your parking needs."
       type: note
       options: []
       required: false
     - id: 26
       name: parking_required
-      label: Will you need parking
-      hint: null
+      label: Will you need parking?
+      hint: "Select Yes if you will drive to the venue."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 27
       name: number_of_vehicles
       label: Number of Vehicles
-      hint: How many vehicles need parking
+      hint: "Enter how many vehicles will need parking."
       type: number
       options: []
       required: false
     - id: 28
       name: disability_parking
-      label: Is disability parking required
-      hint: null
+      label: Is disability parking required?
+      hint: "Select Yes if you need a disability parking space."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 29
       name: section_reception
-      label: -- Reception --
-      hint: null
+      label: Reception
+      hint: "About the post-ceremony reception."
       type: note
       options: []
       required: false
     - id: 30
       name: attending_reception
-      label: Will you attend the reception
-      hint: null
+      label: Will you attend the reception?
+      hint: "Select whether you plan to attend the reception."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Maybe
       required: false
     - id: 31
       name: reception_guests
       label: Number of Reception Guests
-      hint: Including yourself
+      hint: "Enter the total number of people attending the reception, including yourself."
       type: number
       options: []
       required: false
     - id: 32
       name: dietary_requirements
       label: Dietary Requirements
-      hint: For reception catering
+      hint: "Select the option that best fits your dietary needs for the reception catering."
       type: select_one
       options:
       - None
@@ -264,15 +275,15 @@ inputSchema:
       required: false
     - id: 33
       name: section_contact_preferences
-      label: -- Contact Preferences --
-      hint: null
+      label: Contact Preferences
+      hint: "How we should reach you."
       type: note
       options: []
       required: false
     - id: 34
       name: preferred_contact_method
       label: Preferred Contact Method
-      hint: null
+      hint: "Select how you prefer to receive updates."
       type: select_one
       options:
       - Email
@@ -281,29 +292,29 @@ inputSchema:
       required: false
     - id: 35
       name: section_additional
-      label: -- Additional Information --
-      hint: null
+      label: Additional Information
+      hint: "Anything else we should know."
       type: note
       options: []
       required: false
     - id: 36
       name: special_requests
       label: Special Requests
-      hint: Any special requirements
+      hint: "Enter any special requirements for your ceremony experience."
       type: text
       options: []
       required: false
     - id: 37
       name: additional_comments
       label: Additional Comments
-      hint: Any other information
+      hint: "Add any other information you want the organizers to know."
       type: text
       options: []
       required: false
     - id: 38
       name: confirmation_date
       label: Confirmation Date
-      hint: Date of this confirmation
+      hint: "Enter the date this confirmation is submitted."
       type: date
       options: []
       required: true

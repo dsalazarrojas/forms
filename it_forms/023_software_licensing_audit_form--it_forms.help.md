@@ -1,56 +1,28 @@
-# software_licensing_audit_form - Help Guide
+# Software Licensing Audit Form - Help Guide
 ## Purpose
-This form is designed to guide users through the software licensing audit process, ensuring accurate and thorough data collection.
+This form collects the information needed to audit the software licenses and agreements your organization uses. IT and procurement staff use it to record the vendors, license types, seat counts, and contract details involved in each product under review. The results help the organization confirm what it is actually licensed to run, identify unused or expired entitlements, and plan renewals before they lapse.
 
 ## How To Complete This Form
-To complete this form, simply fill out the following fields as instructed:
-
-1. **Software Licensing Audit** (`software_licensing_audit_form_1`): A text field where you can describe the purpose or scope of the audit.
-2. **Software Licensing Agreements** (`software_licensing_agreements`): A text field for any relevant agreements or contracts associated with the software.
-3. **Select One Agreement** (`software_licensing_agreements_2`): Select one of the provided options to indicate the type of agreement or contract related to the software.
-4. **Select Multiple Agreements** (`software_licensing_agreements_4`): Select one or more agreements or contracts related to the software from the provided options.
-5. **Software Licensing Agreement Date** (`software_licensing_agreements_5`): Enter the date of the software licensing agreement if applicable.
-6. **Software Licensing Agreement Issue Date** (`software_licensing_agreements_10`): Enter the date of the software licensing issue if applicable.
-7. **Software Licensing Agreement Comments** (`software_licensing_agreements_6`): A text field for any comments related to the software licensing agreement.
-8. **Software Licensing Agreement Issue Status** (`software_licensing_agreements_12`): Select one of the provided options to indicate the status of the issue.
-9. **Company Name** (`company_name`): Enter the name of the company associated with the software licensing agreement.
-10. **License Number** (`license_number`): Enter the license number if applicable.
-11. **Issue Description** (`issue_description`): Describe the issue related to the software licensing agreement.
-12. **Issue Status** (`issue_status`): Select one of the provided options to indicate the status of the issue.
-13. **Issue Status Notes** (`issue_status_1`): Enter any additional notes related to the issue status.
-14. **Issue Status Date** (`issue_status_2`): Enter the date of the issue status update if applicable.
-15. **Issue Status Time** (`issue_status_3`): Enter the time of the issue status update if applicable.
-16. **Comments** (`comments`): A text field for any additional comments or feedback.
-17. **Software Licensing Agreements 1** (`software_licensing_agreements_8`): Select one or more agreements or contracts related to the software.
-18. **Software Licensing Agreements 2** (`software_licensing_agreements_9`): Select one or more agreements or contracts related to the software.
-19. **Software Licensing Agreements 3** (`software_licensing_agreements_10`): Select one or more agreements or contracts related to the software.
-20. **Software Licensing Agreements 4** (`software_licensing_agreements_11`): Select one or more agreements or contracts related to the software.
-21. **Software Licensing Agreements 5** (`software_licensing_agreements_12`): Select one or more agreements or contracts related to the software.
-22. **Submit** (`submit`): This is the submission button to save your progress.
+1. Enter your organization name and contact details so the audit team can follow up.
+2. Describe the scope of the audit and the software vendor involved.
+3. Select the license type and enter the seat count and license reference if you have them.
+4. Add the expiration date, deployment status, and any issues you have found.
+5. Add any additional comments and submit the form.
 
 ## Field-by-Field Explanation
 
-* **Software Licensing Audit** (`software_licensing_audit_form_1`): Enter a brief description of the software licensing audit purpose or scope.
-* **Software Licensing Agreements** (`software_licensing_agreements`): Enter any relevant software licensing agreements or contracts associated with the software.
-* **Select One Agreement** (`software_licensing_agreements_2`): Select one of the provided options to indicate the type of software licensing agreement or contract related to the software.
-* **Select Multiple Agreements** (`software_licensing_agreements_4`): Select one or more agreements or contracts related to the software.
-* **Software Licensing Agreement Date** (`software_licensing_agreements_5`): Enter the date of the software licensing agreement if applicable.
-* **Software Licensing Agreement Issue Date** (`software_licensing_agreements_10`): Enter the date of the software licensing issue if applicable.
-* **Software Licensing Agreement Comments** (`software_licensing_agreements_6`): Enter any comments related to the software licensing agreement.
-* **Software Licensing Agreement Issue Status** (`software_licensing_agreements_12`): Select one of the provided options to indicate the status of the issue.
-* **Email Address** (`email_address`): Enter the email address associated with the software licensing agreement.
-* **Phone Number** (`phone_number`): Enter the phone number associated with the software licensing agreement.
-* **Company Name** (`company_name`): Enter the name of the company associated with the software licensing agreement.
-* **License Number** (`license_number`): Enter the license number if applicable.
-* **Issue Description** (`issue_description`): Describe the issue related to the software licensing agreement.
-* **Issue Status** (`issue_status`): Select one of the provided options to indicate the status of the issue.
-* **Issue Status Notes** (`issue_status_1`): Enter any additional notes related to the issue status.
-* **Issue Status Date** (`issue_status_2`): Enter the date of the issue status update if applicable.
-* **Issue Status Time** (`issue_status_3`): Enter the time of the issue status update if applicable.
-* **Comments** (`comments`): Enter any additional comments or feedback.
+* **Company Name** (text): Enter the full name of your organization.
+* **Contact Email** (email): We will use this address to follow up about the audit.
+* **Contact Phone** (text): Optional. Add a number only if you prefer to be reached by phone.
+* **Audit Scope** (text): Describe which products, systems, or departments this audit covers.
+* **Software Vendor** (text): Enter the name of the vendor whose software is being audited.
+* **License Type** (select one): Select the type of license in place, such as perpetual, subscription, volume licensing, or open source.
+* **Number of Licensed Seats** (number): Optional. Enter how many seats, users, or licenses the agreement covers.
+* **License Key or Reference** (text): Optional. Enter the license key, purchase order number, or contract reference if you have it.
+* **License Expiration Date** (date): Optional. Enter the date the license or agreement expires if known.
+* **Deployment Status** (select one): Optional. Select the current status, such as actively used, installed but unused, needs renewal, or being decommissioned.
+* **Describe Any Issues** (text): Optional. Describe any licensing or compliance issues you have identified.
+* **Additional Comments** (note): Add any other details relevant to this audit.
 
-## Tips
-* Make sure to fill out each field accurately and thoroughly.
-* Review each field carefully to ensure you have provided the correct information.
-* If you are unsure about any field, please contact your supervisor or the IT department for guidance.
-* This form is designed to guide you through the software licensing audit process. If you have any questions or concerns, please do not hesitate to reach out.
+## Before publishing
+This form collects commercially sensitive information — license keys, contract references, seat counts, and renewal dates — so keep submissions restricted to the IT or procurement staff running the audit and do not expose them publicly or to non-IT teams. License keys and references should be treated as credentials and stored securely. This template supports an internal audit but does not provide legal advice and does not guarantee compliance with a vendor's licensing terms or with any law; consult your vendor agreement and legal counsel before relying on the results. Decide in advance who owns follow-up for expired or unused entitlements so the data collected actually leads to action.

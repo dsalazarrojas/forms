@@ -4,191 +4,136 @@ inputSchema:
     title: Medical Device Survey
     pages:
     - id: 1
-      name: medical_device_survey_performance
-      label: Performance
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: respondent_role
+      label: How Do You Use This Device?
+      hint: Tell us your role so we can understand the context of your feedback.
+      type: select_one
+      options:
+      - nurse or other clinician
+      - physician
+      - medical technician
+      - patient or caregiver
+      - other
+      required: true
     - id: 2
-      name: medical_device_survey_usability
-      label: Usability
-      hint: null
+      name: device_name
+      label: Device Name
+      hint: The name of the device you are giving feedback on (e.g., "Omron BP786 blood pressure monitor").
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_device_survey_safety
-      label: Safety
-      hint: null
+      name: device_model
+      label: Device Model or Serial Number
+      hint: If you know it, the model number helps us identify the exact device.
       type: text
       options: []
       required: false
     - id: 4
-      name: medical_device_survey_goals
-      label: Goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: prophets_and_sages
-      label: Prophets and Sages
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: device_model
-      label: Device Model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: device_category
       label: Device Category
-      hint: null
+      hint: The type of device you are providing feedback about.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      required: false
+      - diagnostic
+      - therapeutic
+      - monitoring
+      - assistive or mobility
+      - other
+      required: true
+    - id: 5
+      name: frequency_of_use
+      label: How Often Do You Use It?
+      hint: Roughly how often the device is used in your work or care.
+      type: select_one
+      options:
+      - daily
+      - weekly
+      - monthly
+      - rarely
+      required: true
+    - id: 6
+      name: performance_rating
+      label: Performance Rating
+      hint: How well does the device do what it is supposed to do? (1 = very poor, 5 = excellent)
+      type: select_one
+      options:
+      - 1 - very poor
+      - 2 - poor
+      - 3 - acceptable
+      - 4 - good
+      - 5 - excellent
+      required: true
+    - id: 7
+      name: usability_rating
+      label: Usability Rating
+      hint: How easy is the device to set up and use? (1 = very difficult, 5 = very easy)
+      type: select_one
+      options:
+      - 1 - very difficult
+      - 2 - difficult
+      - 3 - acceptable
+      - 4 - easy
+      - 5 - very easy
+      required: true
     - id: 8
-      name: medical_device_survey_safety_hazard
-      label: Safety Hazard
-      hint: null
+      name: safety_concerns
+      label: Safety Concerns Experienced
+      hint: Select any safety issues you have experienced with this device.
       type: select_multiple
       options:
-      - Option 9
-      - Option 10
-      - Option 11
-      required: false
+      - device malfunction or error
+      - unclear or missing instructions
+      - unexpected alarms
+      - a near-miss or injury occurred
+      - none
+      required: true
     - id: 9
-      name: medical_device_survey_safety_hazard2
-      label: Safety Hazard 2
-      hint: null
-      type: select_one
-      options:
-      - Option 12
-      - Option 13
-      - Option 14
+      name: safety_hazard_detail
+      label: Describe Any Safety Concern
+      hint: If you selected any safety concern above, describe what happened in as much detail as you can.
+      type: textarea
+      options: []
       required: false
     - id: 10
-      name: medical_device_survey_usability2
-      label: Usability 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: usability_issues
+      label: Usability Issues Experienced
+      hint: Select any usability problems you have run into with this device.
+      type: select_multiple
+      options:
+      - hard to operate
+      - hard to read display or labels
+      - takes too long to set up
+      - required training I did not receive
+      - no usability issues
+      required: true
     - id: 11
-      name: medical_device_survey_performance
-      label: Performance
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reliability_rating
+      label: Reliability Rating
+      hint: How reliable has the device been in your experience?
+      type: select_one
+      options:
+      - always reliable
+      - mostly reliable
+      - sometimes fails
+      - frequently fails
+      required: true
     - id: 12
-      name: medical_device_survey_safety
-      label: Safety
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Your overall impression of this device. (1 = very dissatisfied, 5 = very satisfied)
+      type: select_one
+      options:
+      - 1 - very dissatisfied
+      - 2 - dissatisfied
+      - 3 - neutral
+      - 4 - satisfied
+      - 5 - very satisfied
+      required: true
     - id: 13
-      name: medical_device_survey_usability3
-      label: Usability 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: medical_device_survey_usability4
-      label: Usability 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: medical_device_report
-      label: Report
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: medical_device_survey_usability5
-      label: Usability 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: medical_device_survey_safety3
-      label: Safety 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_device_survey_safety4
-      label: Safety 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medical_device_survey_usability6
-      label: Usability 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_device_survey_safety5
-      label: Safety 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: medical_device_survey_usability7
-      label: Usability 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_device_survey_safety6
-      label: Safety 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_device_survey_usability8
-      label: Usability 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_device_survey_safety7
-      label: Safety 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medical_device_survey_usability9
-      label: Usability 9
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else about the device you would like to share with the survey team.
+      type: textarea
       options: []
       required: false

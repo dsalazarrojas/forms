@@ -1,58 +1,42 @@
 # Jacket Order Form - Help Guide
+
 ## Purpose
-The Jacket Order Form is used by storekeepers to record orders from customers, capturing essential information about each sale.
+
+This form lets storekeepers record a customer jacket order in one place — who ordered, which jacket and size, how they paid, where to ship it, and who on staff is handling it. It is used at the counter, by phone, or for online orders that need manual entry.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in the customer's name.
-2. Enter the quantity of items ordered.
-3. Record the price of the order.
-4. Enter any additional comments about the order.
-5. Choose the payment method used.
-6. Enter the customer's email address.
-7. Enter the customer's phone number.
-8. Enter the storekeeper's name.
-9. Record any notes for the storekeeper.
-10. Choose the sale method.
-11. Select the order status.
-12. Enter any customer notes.
-13. Record the sale date and time.
-14. Enter the employee assigned to handle the order.
-15. Enter the customer's address details (city, state, zip, country).
+Enter the customer's name and contact details first so confirmation can be sent. Select the jacket style, size, and quantity, and add color and unit price if known. Choose payment and sale methods and the current order status, then fill in the shipping address (or write "Pickup") and the order date. Finish with the assigned storekeeper and any special notes about embroidery or delivery.
 
 ## Field-by-Field Explanation
 
-* **Customer Name** (`customer_name`, text, required): Enter the customer's full name.
-* **Quantity** (`quantity`, number, required): Record the number of items ordered.
-* **Price** (`price`, number, optional): Enter the total price of the order.
-* **Order Comments** (`order_comments`, note, optional): Add any comments about the order.
-* **Payment Method** (`payment_method`, select_one, required): Choose the method used for payment (e.g., cash, credit card, etc.).
-* **Email** (`email`, email, required): Enter the customer's email address.
-* **Phone** (`phone`, text, required): Enter the customer's phone number.
-* **Storekeeper** (`storekeeper`, text, required): Enter your name and contact information.
-* **Storekeeper Notes** (`storekeeper_notes`, note, optional): Add any notes for the storekeeper.
-* **Sale Method** (`sale_method`, select_one, required): Choose the method used for sale (e.g., in-store, online, etc.).
-* **Order Status** (`order_status`, select_one, required): Select the current status of the order (e.g., pending, shipped, etc.).
-* **Customer Notes** (`customer_notes`, note, optional): Add any notes about the customer.
-* **Sale Date** (`sale_date`, date, optional): Record the date of the sale.
-* **Sale Time** (`sale_time`, time, optional): Record the time of the sale.
-* **Assigned** (`assigned`, text, required): Enter the employee assigned to handle the order.
-* **Assigned To** (`assigned_to`, text, optional): Enter the name of the employee handling the order.
-* **Customer Address** (`customer_address`, text, required): Enter the customer's address.
-* **Customer City** (`customer_city`, text, required): Enter the customer's city.
-* **Customer State** (`customer_state`, text, required): Enter the customer's state or region.
-* **Customer Zip** (`customer_zip`, text, required): Enter the customer's zip code.
-* **Customer Country** (`customer_country`, text, required): Enter the customer's country.
-* **Storekeeper Notes** (`storekeeper_notes`, note, optional): Add any notes for the storekeeper.
-* **Order Date** (`order_date`, date, optional): Record the date of the order.
-* **Storekeeper** (`storekeeper`, text, required): Enter your name and contact information.
-* **Storekeeper Phone** (`storekeeper_phone`, text, required): Enter your phone number.
+* **Customer Name** (`customer_name`, text, required): Full name of the person placing the order.
+* **Customer Email** (`customer_email`, email, required): Email for confirmation and tracking.
+* **Customer Phone** (`customer_phone`, text, required): Best phone number to reach the customer.
+* **Jacket Style** (`jacket_style`, select_one, required): Model being ordered.
+* **Size** (`size`, select_one, required): Garment size from XS to XXL.
+* **Color** (`color`, text, optional): Color name or code.
+* **Quantity** (`quantity`, number, required): Number of jackets for this line item.
+* **Unit Price** (`unit_price`, number, optional): Price per jacket before fees.
+* **Payment Method** (`payment_method`, select_one, required): How the customer paid.
+* **Sale Method** (`sale_method`, select_one, required): Channel where the order originated.
+* **Order Status** (`order_status`, select_one, required): Where the order sits in fulfillment.
+* **Shipping Address** (`shipping_address`, text, required): Street address or "Pickup".
+* **City** (`shipping_city`, text, required): Delivery city.
+* **State or Region** (`shipping_state`, text, required): State or province.
+* **ZIP or Postal Code** (`shipping_zip`, text, required): Postal code.
+* **Country** (`shipping_country`, text, required): Destination country.
+* **Order Date** (`order_date`, date, required): Date the order was taken.
+* **Assigned Storekeeper** (`assigned_storekeeper`, text, required): Staff member responsible.
+* **Storekeeper Phone** (`storekeeper_phone`, text, optional): Staff contact for handoff.
+* **Order Notes** (`order_notes`, text, optional): Special instructions such as embroidery or rush handling.
 
 ## Tips
 
-* Be thorough when filling out the form to avoid errors.
-* Double-check the customer's information for accuracy.
-* Use the form to improve communication between storekeepers and customers.
-* Store the completed form for reference and record-keeping purposes.
+* Confirm spelling of the customer's email before submitting; most fulfillment errors trace back to a typo there.
+* If the customer orders multiple styles or sizes, submit one form per line item so inventory and pricing stay accurate.
+* Update Order Status as the jacket moves from Pending to Delivered rather than creating a new entry.
+
+## Before Publishing
+
+Replace the Jacket Style and Size options with the SKUs and sizes you actually stock, and set the Unit Price field to required only if you want price capture at order time rather than from your POS. Decide how long customer contact and address data will be stored and who on the team may access it, and add your store's return, exchange, and delivery timelines to the confirmation message so customers know what to expect.

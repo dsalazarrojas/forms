@@ -1,127 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: HipPainPhysicalTherapistForm
+    title: Hip Pain Physical Therapy Intake Form
     pages:
     - id: 1
-      name: patient_history
-      label: Patient History
-      hint: null
-      type: note
+      name: patient_name
+      label: Patient Name
+      hint: Your full legal name.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pain_details
-      label: Pain Details
-      hint: null
-      type: select_one
-      options:
-      - 'Pain Location: Hip'
-      - 'Pain Location: Knee'
-      - 'Pain Location: Other'
-      required: false
-    - id: 3
-      name: pain_severity
-      label: Pain Severity
-      hint: null
-      type: number
+      name: date_of_birth
+      label: Date of Birth
+      hint: Your date of birth.
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Best number to reach you.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: therapy_goals
-      label: Therapy Goals
-      hint: null
-      type: select_multiple
-      options:
-      - Reduce pain
-      - Improve mobility
-      - Increase strength
+      name: email_address
+      label: Email Address
+      hint: Optional. Used to send appointment reminders.
+      type: email
+      options: []
       required: false
     - id: 5
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: medication
-      label: Medication
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: allergies
-      label: Allergies
-      hint: null
+      name: pain_location
+      label: Where Is Your Pain?
+      hint: Select all locations that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: medical_condition
-      label: Medical Condition
-      hint: null
+      - Right hip
+      - Left hip
+      - Both hips
+      - Groin or thigh
+      - Lower back
+      - Other
+      required: true
+    - id: 6
+      name: pain_severity
+      label: Pain Severity (0-10)
+      hint: Rate your typical pain from 0 (no pain) to 10 (worst imaginable).
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: pain_duration
+      label: How Long Have You Had This Pain?
+      hint: How long the hip pain has been present.
       type: select_one
       options:
-      - Hip Replacement
-      - Osteoarthritis
-      - Other
-      required: false
-    - id: 9
-      name: pain_trigger
-      label: Pain Trigger
-      hint: null
+      - Less than 1 month
+      - 1 to 3 months
+      - 3 to 6 months
+      - More than 6 months
+      required: true
+    - id: 8
+      name: pain_triggers
+      label: What Makes the Pain Worse?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Activity
-      - Rest
-      - Other
+      - Walking or standing
+      - Climbing stairs
+      - Sitting for a long time
+      - Resting or at night
+      - Certain movements
+      - Nothing specific
+      required: true
+    - id: 9
+      name: medical_history
+      label: Relevant Medical History
+      hint: Optional. List conditions such as arthritis, hip surgery, or injuries that may relate to your pain.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: treatment_goals
-      label: Treatment Goals
-      hint: null
-      type: select_multiple
-      options:
-      - Improve pain management
-      - Improve mobility
-      - Increase strength
+      name: medications
+      label: Current Medications
+      hint: Optional. List medications you take, including over-the-counter pain relievers.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: follow_up_appointment
-      label: Follow-Up Appointment
-      hint: null
-      type: date
+      name: allergies
+      label: Allergies
+      hint: Optional. List any allergies, especially to medications or tape/bandages.
+      type: text
       options: []
       required: false
     - id: 12
-      name: therapist_notes
-      label: Therapist Notes
-      hint: null
-      type: note
+      name: previous_treatments
+      label: Previous Treatments Tried
+      hint: Optional. Describe anything you have already tried, such as rest, ice, or chiropractic care.
+      type: text
       options: []
       required: false
     - id: 13
-      name: patient_signature
-      label: Patient Signature
-      hint: null
+      name: therapy_goals
+      label: Therapy Goals
+      hint: What do you hope to accomplish with physical therapy?
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Signature Date
+      hint: Today's date, confirming the information above is accurate.
       type: date
       options: []
-      required: false
-    - id: 14
-      name: medical_image
-      label: Medical Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: medical_report
-      label: Medical Report
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

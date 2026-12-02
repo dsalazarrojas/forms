@@ -1,193 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: seed_order
+    title: Garden Seed Order Form
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Name for the order confirmation and shipping label.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Credit Card
-      - Bank Transfer
-      required: false
+      name: email
+      label: Email Address
+      hint: Your confirmation and tracking updates go here.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
+      name: phone
+      label: Phone Number (optional)
+      hint: Only used if there is a problem with your shipment.
+      type: text
       options: []
       required: false
     - id: 4
-      name: date_ordered
-      label: Date Ordered
-      hint: null
+      name: shipping_address
+      label: Street Address
+      hint: Street and house or apartment number for delivery.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: shipping_city
+      label: City
+      hint: City or town for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: shipping_state
+      label: State or Province
+      hint: Full state, province, or region name.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: shipping_zip
+      label: ZIP or Postal Code
+      hint: Postal code for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: shipping_country
+      label: Country
+      hint: Where the seeds should be shipped.
+      type: select_one
+      options:
+      - USA
+      - Canada
+      - Mexico
+      required: true
+    - id: 9
+      name: seed_variety
+      label: Seed Variety and Catalog Number
+      hint: Exactly as listed in our catalog, e.g. "Brandywine Tomato (#TOM-104)".
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: seed_type
+      label: Seed Category
+      hint: What kind of plant the seeds grow.
+      type: select_one
+      options:
+      - Vegetable
+      - Herb
+      - Flower
+      - Fruit
+      - Cover Crop
+      required: true
+    - id: 11
+      name: packet_size
+      label: Packet Size
+      hint: Approximate seed count per unit.
+      type: select_one
+      options:
+      - Standard Packet (about 50 seeds)
+      - 1 oz
+      - 4 oz
+      - 1 lb
+      - Bulk (5 lb or more)
+      required: true
+    - id: 12
+      name: quantity
+      label: Quantity
+      hint: How many units at this packet size you want to order.
+      type: number
+      options: []
+      required: true
+    - id: 13
+      name: needed_by_date
+      label: Needed By Date (optional)
+      hint: Your planting deadline, if the seeds must arrive before a sowing window closes.
       type: date
       options: []
       required: false
-    - id: 5
-      name: time_ordered
-      label: Time Ordered
-      hint: null
-      type: time
+    - id: 14
+      name: growing_zone
+      label: Growing Zone (optional)
+      hint: Your USDA hardiness zone, or closest regional equivalent, so we can flag varieties that won't thrive for you.
+      type: text
       options: []
       required: false
-    - id: 6
-      name: total_amount
-      label: Total Amount
-      hint: null
+    - id: 15
+      name: payment_method
+      label: Payment Method
+      hint: How you will pay once we confirm availability and total.
+      type: select_one
+      options:
+      - Credit Card
+      - PayPal
+      - Bank Transfer
+      required: true
+    - id: 16
+      name: quoted_order_total
+      label: Quoted Order Total (USD)
+      hint: Leave blank if you have not received a quote; we confirm pricing before charging anything.
       type: number
       options: []
       required: false
-    - id: 7
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: shipping_address
-      label: Shipping Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: shipping_city
-      label: Shipping City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: shipping_state
-      label: Shipping State
-      hint: null
-      type: select_one
-      options:
-      - CA
-      - NY
-      required: false
-    - id: 13
-      name: shipping_zip
-      label: Shipping Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: shipping_country
-      label: Shipping Country
-      hint: null
-      type: select_one
-      options:
-      - Canada
-      - Mexico
-      - USA
-      required: false
-    - id: 15
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - Closed
-      - In Progress
-      required: false
-    - id: 16
-      name: order_type
-      label: Order Type
-      hint: null
-      type: select_one
-      options:
-      - Seed Sale
-      - Seed Purchase
-      required: false
     - id: 17
-      name: product_info
-      label: Product Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: product_price
-      label: Product Price
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: product_image
-      label: Product Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: seed_info
-      label: Seed Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: seed_quantity
-      label: Seed Quantity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: seed_price
-      label: Seed Price
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: seed_description
-      label: Seed Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: seed_image
-      label: Seed Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: seed_type
-      label: Seed Type
-      hint: null
+      name: notes
+      label: Order Notes
+      hint: Substitutions you would accept, gift wrapping, or delivery instructions.
       type: text
       options: []
       required: false

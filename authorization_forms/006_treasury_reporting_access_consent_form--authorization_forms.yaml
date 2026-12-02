@@ -1,29 +1,29 @@
 inputSchema:
   type: object
   properties:
-    title: treasury_reporting_access_consent_form
+    title: Treasury Reporting Access Consent
     pages:
     - id: 1
       name: user_info
-      label: User Info
-      hint: null
+      label: Requester's Full Name and Job Title
+      hint: Enter your full legal name and your current role or department.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: reporting_access
-      label: Reporting Access
-      hint: null
+      label: Reporting Access Level Requested
+      hint: Choose the level that matches your duties — ask your manager if unsure.
       type: select_one
       options:
-      - Level 1
-      - Level 2
-      - Level 3
-      required: false
+      - Level 1 — View Own Account Reports Only
+      - Level 2 — View Team and Department Reports
+      - Level 3 — View and Export Organization-Wide Treasury Reports
+      required: true
     - id: 3
       name: reporting_frequency
-      label: Reporting Frequency
-      hint: null
+      label: How Often Will You Access Reports?
+      hint: Select all frequencies that reflect your expected use.
       type: select_multiple
       options:
       - Daily
@@ -32,52 +32,52 @@ inputSchema:
       required: false
     - id: 4
       name: reporting_date
-      label: Reporting Date
-      hint: null
+      label: Requested Access Start Date
+      hint: Date you need access to begin, format YYYY-MM-DD.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: reporting_time
-      label: Reporting Time
-      hint: null
+      label: Preferred Setup Time (Optional)
+      hint: If you have a preferred time for onboarding or training, enter it here.
       type: time
       options: []
       required: false
     - id: 6
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Business Justification
+      hint: In 1–2 sentences, explain why you need this access and which reports you will use.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: email
-      label: Email
-      hint: null
+      label: Work Email Address
+      hint: Use your organization email. Confirmations and access notices go here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: phone_number
-      label: Phone Number
-      hint: null
+      label: Work Phone Number
+      hint: Direct line or mobile where the access team can reach you.
       type: text
       options: []
       required: false
     - id: 9
       name: signature
-      label: Signature
-      hint: null
+      label: Electronic Signature — Type Your Full Name
+      hint: Typing your name confirms you understand the responsibilities of this access.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: confirm_reporting_access
-      label: Confirm Reporting Access
-      hint: null
+      label: Do You Confirm You Understand and Accept the Reporting Access Terms?
+      hint: Select Yes to consent, or No if you wish to cancel this request.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 'Yes, I consent and understand the terms'
+      - 'No, I do not consent — cancel this request'
+      required: true

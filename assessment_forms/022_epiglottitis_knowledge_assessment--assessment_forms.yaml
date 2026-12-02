@@ -4,203 +4,110 @@ inputSchema:
     title: Epiglottitis Knowledge Assessment
     pages:
     - id: 1
-      name: form_page_1
-      label: introduction
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: This self-assessment helps healthcare professionals review their knowledge of epiglottitis. Answer honestly - results are for your own learning and are not graded.
       type: note
       options: []
       required: false
     - id: 2
-      name: section_1
-      label: Clinical Knowledge
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: section_2
-      label: Confidence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: section_3
-      label: Review
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: section_4
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: form_page_2
-      label: clinical_knowledge_1
-      hint: null
+      name: professional_role
+      label: Professional Role
+      hint: Select the role that best matches your current position.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: form_page_2
-      label: clinical_knowledge_2
-      hint: null
+      - Physician
+      - Nurse
+      - Nurse practitioner
+      - Paramedic
+      - Respiratory therapist
+      - Medical student
+      - Other
+      required: true
+    - id: 3
+      name: experience_level
+      label: Years in Clinical Practice
+      hint: Select the range that matches your years of clinical practice.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-5 years
+      - 6-10 years
+      - More than 10 years
+      required: true
+    - id: 4
+      name: definition_knowledge
+      label: How Would You Define Epiglottitis?
+      hint: Choose the definition you believe is correct.
+      type: select_one
+      options:
+      - Inflammation and swelling of the epiglottis
+      - Infection of the vocal cords
+      - Inflammation of the laryngeal cartilages
+      - Narrowing of the bronchi
+      required: true
+    - id: 5
+      name: classic_signs
+      label: Which Are Classic Signs of Epiglottitis?
+      hint: Select all signs you would expect to see. Some options are distractors.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Drooling
+      - High fever
+      - Stridor
+      - Muffled hot-potato voice
+      - Productive cough
+      - Nasal congestion
+      required: true
+    - id: 6
+      name: urgency_knowledge
+      label: How Should Epiglottitis Be Managed?
+      hint: Choose the statement you believe best describes the recommended approach.
+      type: select_one
+      options:
+      - As a medical emergency requiring immediate airway assessment
+      - As an outpatient illness treated with antibiotics
+      - As a routine viral infection
+      - As a condition that can wait for a specialist referral
+      required: true
+    - id: 7
+      name: confidence_recognition
+      label: Confidence Recognizing Epiglottitis
+      hint: Rate how confident you are in recognizing the early signs.
+      type: select_one
+      options:
+      - Not confident
+      - Somewhat confident
+      - Confident
+      - Very confident
+      required: true
     - id: 8
-      name: form_page_2
-      label: clinical_knowledge_3
-      hint: null
+      name: confidence_airway
+      label: Confidence Managing the Airway
+      hint: Rate how confident you are in managing the airway in a suspected case.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Not confident
+      - Somewhat confident
+      - Confident
+      - Very confident
+      required: true
     - id: 9
-      name: clinical_knowledge_4
-      label: clinical_knowledge_4
-      hint: null
-      type: select_one
+      name: training_topics
+      label: Topics for More Training
+      hint: Optional. Select the topics you would like additional training on.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Recognition and early signs
+      - Airway management
+      - Pediatric considerations
+      - Antibiotic protocols
+      - Imaging and differential diagnosis
       required: false
     - id: 10
-      name: form_page_3
-      label: confidence_1
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: form_page_3
-      label: confidence_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: form_page_3
-      label: confidence_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: confidence_4
-      label: confidence_4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: review_1
-      label: review_1
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add any comments about your knowledge or training needs.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: review_2
-      label: review_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: review_3
-      label: review_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: review_4
-      label: review_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: additional_notes
-      label: additional_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_page_4
-      label: epiglottitis_knowledge_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: form_page_4
-      label: epiglottitis_knowledge_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: epiglottitis_knowledge_3
-      label: epiglottitis_knowledge_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: epiglottitis_knowledge_4
-      label: epiglottitis_knowledge_4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: form_page_5
-      label: epiglottitis_confidence_1
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: epiglottitis_confidence_2
-      label: epiglottitis_confidence_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: epiglottitis_confidence_3
-      label: epiglottitis_confidence_3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

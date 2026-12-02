@@ -1,53 +1,27 @@
-# halloween_candy_gram_order_form - Help Guide
+# Halloween Candy Gram Order - Help Guide
+
 ## Purpose
-This form is designed for customers to order Halloween candies. Please fill out the required fields to ensure your order is successful.
+This form orders a Halloween candy gram: a small treat package paired with your personal card, delivered to someone's home, workplace, or school front office around October 31. Buyers fill it out for each recipient they want to surprise - friends, coworkers, students, or family. The form records who is sending and receiving, where and when to deliver, which treat package to include, and the message to write on the card.
 
 ## How To Complete This Form
-To fill out this form, follow these steps:
-
-1. Enter your customer name in the `customer_name` field.
-2. Enter your email address in the `email` field.
-3. Enter your phone number in the `phone` field.
-4. Enter your shipping name in the `shipping_name` field.
-5. Enter your shipping address in the `shipping_address` field.
-6. Enter your shipping city in the `shipping_city` field.
-7. Enter your shipping zip code in the `shipping_zip` field.
-8. Choose a date for shipping or order in the `shipping_date` field. (Note: Please ensure the date is in the correct format for your location.)
-9. Select your candy type preference from the options in the `candy_type` field.
-10. Enter the quantity of the candy you'd like to order in the `quantity` field. (Note: Please be sure to enter a whole number, as this will affect the order quantity.)
-11. You may optionally add a message in the `message` field if you need to provide additional information.
+1. Enter your name, email, and phone number as the buyer.
+2. Tell us who the gram is for and exactly where it should be delivered.
+3. Pick your preferred delivery date, ideally on or just before Halloween.
+4. Choose the candy gram package and write the personal message for the card.
+5. Say how many grams you want (identical copies), and add delivery notes if the address needs explanation.
 
 ## Field-by-Field Explanation
-* **Customer Name**: 
-  * (customer_name, text, required)
-  Enter your name as you'd like to be addressed in the Halloween candy grams.
-* **Email**: 
-  * (email, email, required)
-  Enter your email address so we can get in touch with you about your order.
-* **Phone**: 
-  * (phone, text, required)
-  Enter your phone number so we can get in touch with you about your order.
-* **Shipping Name**: 
-  * (shipping_name, text, optional)
-  Enter the name of the person who will be receiving the candy grams, if different from your name.
-* **Shipping Address**: 
-  * (shipping_address, text, required)
-  Enter the address where the candy will be shipped.
-* **Shipping City**: 
-  * (shipping_city, text, required)
-  Enter the city where the address is located.
-* **Shipping Zip**: 
-  * (shipping_zip, text, required)
-  Enter the zip code of the address where the candy will be shipped.
-* **Shipping Date**: 
-  * (shipping_date, date, required)
-  Choose a date for shipping or order in the correct format for your location.
-* **Candy Type**: 
-  * (candy_type, select_one, required)
-  Select the type of candy you'd like to order.
-* **Message**: 
-  * (message, text, optional)
-  Add any additional information you'd like to provide about your order.
-* **Quantity**: 
-  * (quantity, number, required)
-  Enter the whole number of candies you'd like to order.
+
+* **Your Name** (text, required): The buyer's name - it appears on the order confirmation, not on the gram unless you sign your message.
+* **Your Email** (email, required): Where we send your order confirmation and delivery updates.
+* **Your Phone** (text, required): A number we can call if there's a problem with the delivery address.
+* **Recipient's Name** (text, required): Who the candy gram is for - the person who will receive and open it.
+* **Delivery Address / City / ZIP or Postal Code** (text, required): Street address where the gram should arrive - home, workplace, or school front office.
+* **Preferred Delivery Date** (date, required): Pick a date on or just before Halloween; grams are not guaranteed to arrive on the exact day.
+* **Candy Gram Package** (select_one, required): Which treat package comes with your card - classic chocolate bar, gummy mix, peanut-free chocolate, or mixed treats.
+* **Personal Message** (text, required): What we'll write on the gram card - keep it kind and tell us how to sign it (or stay anonymous).
+* **Number of Grams** (number, required): How many identical grams to send in this order.
+* **Delivery Notes** (text, optional): Apartment or room number, school office hours, gate codes, or recipient allergies.
+
+## Before Publishing
+Replace the package options with the treats actually in stock this season, with prices shown on the class page or payment step, and set an order cutoff so deliveries can be scheduled honestly. State clearly that grams are prepared alongside common allergens: the peanut-free option avoids peanuts but does not guarantee an allergen-free product. Confirm your delivery area covers the addresses you'll accept, get front-office approval before promising school deliveries, and remind buyers that messages are read by delivery volunteers - publish a content rule for cards rather than screening them silently. Do not collect card numbers through this form; route payment through your existing checkout platform.

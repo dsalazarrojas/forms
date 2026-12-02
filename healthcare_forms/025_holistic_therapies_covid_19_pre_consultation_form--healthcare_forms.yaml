@@ -1,85 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: Holistic Therapies Covid 19 Pre Consultation Form
+    title: Holistic Therapies COVID-19 Pre-Consultation Form
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: Enter your name
+      name: first_name
+      label: First Name
+      hint: Enter your first name as it appears on your appointment records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: surname
-      label: surname
-      hint: Enter your surname
+      name: last_name
+      label: Last Name
+      hint: Enter your surname or family name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where you would like to receive confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter the phone number the clinic can use to reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: address
-      label: address
-      hint: Enter your address
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: medical_center
-      label: medical_center
-      hint: Enter your medical center
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: interested
-      label: interested
-      hint: null
-      type: select_one
-      options:
-      - COVID-19 Vaccine
-      - Booster Dose
-      - Other
-      required: false
-    - id: 10
-      name: other
-      label: other
-      hint: Please specify what else you're interested in
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: contact_method
-      label: contact_method
-      hint: null
+      label: Preferred Contact Method
+      hint: Select how you would prefer the clinic to contact you.
       type: select_multiple
       options:
       - Phone
@@ -87,10 +42,55 @@ inputSchema:
       - SMS
       - Other
       required: false
+    - id: 6
+      name: visit_date
+      label: Preferred Visit Date
+      hint: Select the date you would like your pre-consultation appointment.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: visit_time
+      label: Preferred Visit Time
+      hint: Select the time of day that suits you best.
+      type: time
+      options: []
+      required: false
+    - id: 8
+      name: address
+      label: Home Address
+      hint: Enter your street address so the clinic can confirm your location.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: medical_center
+      label: Medical Center
+      hint: Enter the medical center or clinic you usually attend, if any.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: interest
+      label: What Are You Interested In?
+      hint: Select the service you are interested in for your pre-consultation.
+      type: select_one
+      options:
+      - COVID-19 Vaccine
+      - Booster Dose
+      - Other
+      required: true
+    - id: 11
+      name: interest_other
+      label: Other Interest Details
+      hint: If you chose Other, describe what you are interested in.
+      type: text
+      options: []
+      required: false
     - id: 12
       name: preferred_language
-      label: preferred_language
-      hint: null
+      label: Preferred Language
+      hint: Select the language you prefer for clinic communication.
       type: select_one
       options:
       - English
@@ -98,37 +98,9 @@ inputSchema:
       - Spanish
       required: false
     - id: 13
-      name: follow_up
-      label: follow_up
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: phone
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: email
-      label: email_address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
       name: medical_specialties
-      label: medical_specialties
-      hint: null
+      label: Medical Specialties
+      hint: Select any specialties relevant to your pre-consultation.
       type: select_multiple
       options:
       - Cardiology
@@ -137,24 +109,38 @@ inputSchema:
       - Gastroenterology
       - Other
       required: false
-    - id: 18
-      name: medical_specialties_others
-      label: other_specialties
-      hint: Please specify other medical specialties
+    - id: 14
+      name: medical_specialties_other
+      label: Other Specialties
+      hint: If you chose Other, list the specialties that apply.
       type: text
       options: []
       required: false
-    - id: 19
-      name: available_at
-      label: available_at
-      hint: null
+    - id: 15
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Select a date if a follow-up visit is needed.
+      type: date
+      options: []
+      required: false
+    - id: 16
+      name: available_from
+      label: Available From
+      hint: Enter the time you become available for a phone call.
       type: time
       options: []
       required: false
-    - id: 20
-      name: available_to
-      label: available_to
-      hint: null
+    - id: 17
+      name: available_until
+      label: Available Until Date
+      hint: Enter the date through which you are available to be contacted.
       type: date
+      options: []
+      required: false
+    - id: 18
+      name: comments
+      label: Comments
+      hint: Use this space for any other details you want the clinic to know.
+      type: note
       options: []
       required: false

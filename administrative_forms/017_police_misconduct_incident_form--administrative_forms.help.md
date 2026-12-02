@@ -1,44 +1,31 @@
-# police_misconduct_incident_form - Help Guide
+# Police Misconduct Incident Report - Help Guide
+
 ## Purpose
-This form is used to document and track police misconduct incidents within the police department. It helps to maintain accurate and detailed records of incidents, ensuring prompt action can be taken in cases of misconduct.
+
+This form collects a report of alleged police misconduct for review by the appropriate oversight or review authority. It is used by members of the public, witnesses, or department staff to provide a factual account of what happened, when and where, who was involved, and what supporting information is available. The submission is an intake record for a formal review process, not itself a finding or legal determination.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Select the type of incident that occurred (e.g., Officer involved, Other agency personnel, Public, or Unknown).
-2. Provide a detailed description of the incident.
-3. Enter the date of the incident.
-4. Enter the time of the incident.
-5. Specify the location of the incident.
-6. Indicate if witnesses were present.
-7. Enter the officer's name and badge number.
-8. Enter any incident details.
-9. Select the action taken (e.g., Arrested, Cited, Warned, or Other).
-10. Specify the police department involved.
-11. Report how the incident was initially reported (e.g., Online, In-person, Phone, or Other).
-12. Choose the contact method used to report the incident.
-13. Indicate if follow-up is required.
-14. Provide any follow-up details.
-15. Enter the name of the person who submitted the report.
-16. Enter the date the report was submitted.
-17. Specify the department that submitted the report.
+1. Enter the date, time, and location of the incident and any officer or department information you know.
+2. Select the type of misconduct alleged and describe the incident in factual, chronological detail; add witness information and describe any supporting evidence.
+3. Indicate whether the incident has already been reported elsewhere, choose your preferred contact method, and provide your name and contact information or indicate anonymous reporting if that option is permitted.
 
 ## Field-by-Field Explanation
-* **Incident Type** (`incident_type`, required): Select the type of incident that occurred, such as Officer involved, Other agency personnel, Public, or Unknown.
-* **Description** (`description`, required): Enter a detailed description of the incident, including any relevant details.
-* **Date of the Incident** (`date`, required): Enter the date the incident occurred.
-* **Time of the Incident** (`time`, required): Enter the time the incident occurred.
-* **Location of the Incident** (`location`, required): Specify the location where the incident took place.
-* **Witnesses** (`witnesses`, required): Indicate if witnesses were present.
-* **Officer's Name (Badge Number)** (`officer_name`, required): Enter the officer's name and badge number.
-* **Officer ID** (`officer_id`, required): Enter the officer's ID number.
-* **Incident Details** (`incident_details`, required): Enter any additional details about the incident.
-* **Action Taken** (`action_taken`, required): Select the action taken in response to the incident, such as Arrested, Cited, Warned, or Other.
-* **Police Department** (`police_department`, required): Specify the police department involved in the incident.
-* **Incident Reported** (`incident_reported`, required): Report how the incident was initially reported, such as Online, In-person, Phone, or Other.
-* **Contact Method** (`contact_method`, required): Choose the method used to contact the person who reported the incident, such as Email, Phone, or In-person.
-* **Follow-up** (`follow_up`, required): Indicate if follow-up is required.
-* **Follow-up Details** (`follow_up_details`, required): Enter any follow-up details.
-* **Submitted By** (`submitted_by`, required): Enter the name of the person who submitted the report.
-* **Submitted On** (`submitted_on`, required): Enter the date the report was submitted.
-* **Submitted By Department** (`submitted_by_department`, required): Specify the department that submitted the report.
+
+* **Incident Date** (`incident_date`, date, required): When the incident occurred.
+* **Incident Time** (`incident_time`, time, required): Approximate time of occurrence.
+* **Incident Location** (`incident_location`, text, required): Street address, intersection, or facility.
+* **Officer Information** (`officer_info`, text, optional): Name and badge number if known; write Unknown otherwise.
+* **Police Department or Agency** (`department`, text, optional): Department or agency involved.
+* **Type of Misconduct Alleged** (`incident_type`, select_one, required): Excessive Force, Harassment or Discrimination, Unlawful Stop or Search, Failure to Follow Procedure, Retaliation or Intimidation, or Other.
+* **Description of Incident** (`description`, text, required): Factual, chronological account.
+* **Witness Information** (`witnesses`, text, optional): Witness names and contact details.
+* **Supporting Evidence** (`evidence`, text, optional): Description of photos, video, or documents available.
+* **Previously Reported To** (`reported_to`, select_one, optional): Whether the incident was already reported and where.
+* **Preferred Contact Method** (`contact_preference`, select_one, required): Email, Phone, In Person, or Do Not Contact.
+* **Reporter Name** (`reporter_name`, text, optional): Your name or Anonymous if permitted.
+* **Reporter Contact Information** (`reporter_contact`, text, optional): Phone or email for follow-up.
+
+## Before publishing
+
+This form handles sensitive allegations about law-enforcement conduct — restrict access to authorized reviewers, encrypt submissions in transit and at rest, and retain them only as long as your records policy and applicable law require. Do not promise outcomes, confidentiality, or anonymity beyond what your process can actually guarantee; explain clearly who will see the report, what anti-retaliation protections exist, and how the reporter will be updated. Filing or submitting this report does not determine that misconduct occurred and does not substitute for filing with the appropriate oversight body, internal affairs unit, or legal counsel where required. Provide instructions for urgent safety concerns and ensure the form does not collect more personal data than necessary for intake and follow-up.

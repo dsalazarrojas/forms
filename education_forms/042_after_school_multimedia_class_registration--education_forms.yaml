@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -6,28 +17,28 @@ inputSchema:
     - id: 1
       name: student_information_section
       label: Student Information
-      hint: null
+      hint: "About the student being registered."
       type: note
       options: []
       required: false
     - id: 2
       name: student_full_name
       label: Student Full Name
-      hint: Enter the student's complete legal name
+      hint: "Enter the student's complete legal name."
       type: text
       options: []
       required: true
     - id: 3
       name: student_date_of_birth
       label: Student Date of Birth
-      hint: Date of birth for the student
+      hint: "Enter the student's date of birth."
       type: date
       options: []
       required: true
     - id: 4
       name: student_grade
       label: Current Grade Level
-      hint: What grade is the student currently in?
+      hint: "Select the grade the student is currently in."
       type: select_one
       options:
       - 3rd Grade
@@ -44,28 +55,28 @@ inputSchema:
     - id: 5
       name: student_school
       label: School Attended
-      hint: Name of the school the student attends
+      hint: "Enter the name of the school the student attends."
       type: text
       options: []
       required: true
     - id: 6
       name: student_id_number
       label: Student ID Number
-      hint: Student identification number (if available)
+      hint: "Enter the student's identification number, if available."
       type: text
       options: []
       required: false
     - id: 7
       name: multimedia_class_selection_section
       label: Multimedia Class Selection
-      hint: null
+      hint: "About the class your child wants to join."
       type: note
       options: []
       required: false
     - id: 8
       name: selected_class
       label: Select Multimedia Class
-      hint: Which multimedia class would you like your child to join?
+      hint: "Select the multimedia class your child would like to join."
       type: select_one
       options:
       - Video Production
@@ -83,7 +94,7 @@ inputSchema:
     - id: 9
       name: class_level
       label: Class Level
-      hint: What level of class is appropriate for your child?
+      hint: "Select the level that fits your child's experience with this subject."
       type: select_one
       options:
       - Beginner
@@ -93,7 +104,7 @@ inputSchema:
     - id: 10
       name: class_schedule_preference
       label: Class Schedule Preference
-      hint: Which days would you prefer for the class?
+      hint: "Select the days of the week that work best for the class."
       type: select_multiple
       options:
       - Monday
@@ -105,7 +116,7 @@ inputSchema:
     - id: 11
       name: class_time_preference
       label: Class Time Preference
-      hint: What time works best for the class?
+      hint: "Select the time of day that works best for the class."
       type: select_one
       options:
       - 3:00 PM - 4:00 PM
@@ -117,21 +128,21 @@ inputSchema:
     - id: 12
       name: parent_guardian_information_section
       label: Parent/Guardian Information
-      hint: null
+      hint: "About the adult responsible for the student."
       type: note
       options: []
       required: false
     - id: 13
       name: parent_guardian_name
       label: Parent/Guardian Full Name
-      hint: Enter your complete legal name
+      hint: "Enter your complete legal name."
       type: text
       options: []
       required: true
     - id: 14
       name: parent_guardian_relationship
       label: Relationship to Student
-      hint: Your relationship to the student
+      hint: "Select your relationship to the student."
       type: select_one
       options:
       - Mother
@@ -144,76 +155,76 @@ inputSchema:
     - id: 15
       name: parent_guardian_email
       label: Email Address
-      hint: Email for class updates and communication
+      hint: "Enter the email address for class updates and communication."
       type: email
       options: []
       required: true
     - id: 16
       name: parent_guardian_phone
       label: Phone Number
-      hint: Primary phone number for contact
+      hint: "Enter the primary phone number for contact."
       type: text
       options: []
       required: true
     - id: 17
       name: emergency_contact_information_section
       label: Emergency Contact Information
-      hint: null
+      hint: "Who to contact if the student needs help and the parent or guardian cannot be reached."
       type: note
       options: []
       required: false
     - id: 18
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: Name of emergency contact person
+      hint: "Enter the name of the emergency contact person."
       type: text
       options: []
       required: true
     - id: 19
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: Relationship of emergency contact to the student
+      hint: "Enter the emergency contact's relationship to the student."
       type: text
       options: []
       required: true
     - id: 20
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: Phone number for emergency contact
+      hint: "Enter the phone number for the emergency contact."
       type: text
       options: []
       required: true
     - id: 21
       name: technology_access_section
       label: Technology Access
-      hint: null
+      hint: "About the technology available to the student at home."
       type: note
       options: []
       required: false
     - id: 22
       name: computer_access
       label: Computer Access
-      hint: Does your child have access to a computer/laptop at home?
+      hint: "Select Yes if your child has a computer or laptop available at home for this class."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Shared access
       required: true
     - id: 23
       name: internet_access
       label: Internet Access
-      hint: Is reliable internet access available at home?
+      hint: "Select Yes if reliable internet is available at home for the class."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Limited
       required: true
     - id: 24
       name: technology_experience
       label: Technology Experience
-      hint: What is your child's experience level with technology?
+      hint: "Select your child's overall experience level with technology."
       type: select_one
       options:
       - Beginner
@@ -224,49 +235,49 @@ inputSchema:
     - id: 25
       name: software_experience
       label: Software Experience
-      hint: Does your child have experience with multimedia software?
+      hint: "Describe your child's experience with multimedia software, if any."
       type: text
       options: []
       required: false
     - id: 26
       name: medical_information_section
       label: Medical Information
-      hint: null
+      hint: "About the student's health, shared so staff can keep the student safe during class."
       type: note
       options: []
       required: false
     - id: 27
       name: medical_conditions
       label: Medical Conditions
-      hint: Does your child have any medical conditions we should know about?
+      hint: "List any medical conditions staff should know about, or leave blank if none."
       type: text
       options: []
       required: false
     - id: 28
       name: medications
       label: Current Medications
-      hint: Is your child currently taking any medications?
+      hint: "List any medications the student is currently taking, or leave blank if none."
       type: text
       options: []
       required: false
     - id: 29
       name: allergies
       label: Allergies
-      hint: Does your child have any allergies (food, medication, environmental)?
+      hint: "List any food, medication, or environmental allergies, or leave blank if none."
       type: text
       options: []
       required: false
     - id: 30
       name: transportation_information_section
       label: Transportation Information
-      hint: null
+      hint: "How the student will get home after class."
       type: note
       options: []
       required: false
     - id: 31
       name: transportation_method
       label: Transportation Method
-      hint: How will your child get home from the after-school program?
+      hint: "Select how the student will get home from the after-school program."
       type: select_one
       options:
       - Picked up by parent/guardian
@@ -278,56 +289,55 @@ inputSchema:
     - id: 32
       name: authorized_adults
       label: Other Authorized Adults
-      hint: List any other adults authorized to pick up your child
+      hint: "List any other adults authorized to pick up your child."
       type: text
       options: []
       required: false
     - id: 33
       name: dismissal_instructions
       label: Dismissal Instructions
-      hint: Special instructions for dismissing your child
+      hint: "Enter any special instructions for dismissing your child."
       type: text
       options: []
       required: false
     - id: 34
       name: registration_agreements_section
       label: Registration Agreements
-      hint: null
+      hint: "Confirm the program's terms before registering."
       type: note
       options: []
       required: false
     - id: 35
       name: terms_agreement
       label: Terms and Conditions Agreement
-      hint: I agree to the terms and conditions of the multimedia class program
+      hint: "Select Yes if you agree to the terms and conditions of the multimedia class program."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 36
       name: photo_release_agreement
       label: Photo Release Agreement
-      hint: I give permission for my child to be photographed during class activities
+      hint: "Select Yes to give permission for your child to be photographed during class activities."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 37
       name: technology_use_agreement
       label: Technology Use Agreement
-      hint: I agree that my child will use technology responsibly and follow all digital
-        citizenship guidelines
+      hint: "Select Yes if you agree that your child will use technology responsibly and follow the digital citizenship guidelines."
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 38
       name: signature
       label: Parent/Guardian Signature
-      hint: Electronic signature to confirm registration
+      hint: "Type your name to confirm the registration."
       type: text
       options: []
       required: true

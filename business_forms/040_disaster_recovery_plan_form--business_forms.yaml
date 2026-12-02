@@ -1,53 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: Disaster Recovery Plan Form
+    title: Business Disaster Recovery Plan Form
     pages:
     - id: 1
-      name: disaster_recovery_plan_form
-      label: What is a disaster recovery plan?
-      hint: null
-      type: text
+      name: form_intro
+      label: About This Form
+      hint: A disaster recovery plan describes how your business will keep operating and restore services after a disruption such as a fire, power outage, cyberattack, or severe weather. Use this form to document your plan and keep it updated.
+      type: note
       options: []
       required: false
     - id: 2
-      name: recovery_strategies
-      label: What are your recovery strategies?
-      hint: null
+      name: business_name
+      label: Business Name
+      hint: The name of the organization this plan covers
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: services_recovery
-      label: What services will be restored first?
-      hint: null
+      name: plan_owner
+      label: Plan Owner
+      hint: The person responsible for keeping this plan current
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: primary_contact
+      label: Primary Emergency Contact
+      hint: Who staff should call first during a disruption (name or role)
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: contact_phone
+      label: Emergency Contact Number
+      hint: A phone number that is answered around the clock
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: critical_services
+      label: Services to Restore First
+      hint: Select the services that must come back online before anything else
       type: select_multiple
       options:
-      - Emergency services
-      - Critical services
-      - Other services
-      required: false
-    - id: 4
-      name: time_to_recover
-      label: How much time do you expect to take to recover?
-      hint: null
-      type: number
+      - IT systems and data
+      - Customer communications
+      - Payroll and billing
+      - Physical facilities
+      - Supply chain and logistics
+      - Other
+      required: true
+    - id: 7
+      name: recovery_time_target
+      label: Target Recovery Time
+      hint: How soon each critical service needs to be working again, for example 4 hours, 24 hours, or 3 days
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: recovery_strategies
+      label: Recovery Strategies
+      hint: The steps you will take to recover, such as using backups, an alternate site, or cloud services
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: personnel_involved
+      label: Recovery Team
+      hint: Which people or roles are involved in the recovery process
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: backup_procedures
+      label: Backup Procedures
+      hint: Optional. Where your data backups live and how often they are taken
+      type: text
       options: []
       required: false
-    - id: 5
-      name: services_minimized
-      label: Which services will be minimized during the recovery?
-      hint: null
+    - id: 11
+      name: communication_plan
+      label: Communication Plan
+      hint: Optional. How you will notify employees, customers, and partners during a disruption
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: disruptions_covered
+      label: Disruptions Covered
+      hint: Optional. Select which types of disruption the plan addresses
       type: select_multiple
       options:
-      - Emergency services
-      - Critical services
-      - Other services
+      - Fire or flood
+      - Power outage
+      - Cyberattack or data breach
+      - Severe weather
+      - Supply chain disruption
+      - Extended equipment failure
+      - Other
       required: false
-    - id: 6
-      name: personnel_involved
-      label: Who is involved in the recovery process?
-      hint: null
-      type: text
+    - id: 13
+      name: next_review_date
+      label: Next Review Date
+      hint: Optional. When the plan should next be reviewed and tested
+      type: date
       options: []
       required: false

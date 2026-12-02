@@ -1,27 +1,30 @@
 # Deli Order Form For In Store Pickup - Help Guide
+
 ## Purpose
-This form is used for customers to place orders for in-store pickup at a deli. It helps you gather information about the customer's order, including their preferred category, sandwich selection, quantity, salad choice, and contact details.
+This form lets customers place a deli order to be picked up in store. A customer fills it out online to choose their sandwich, quantity, add-ons, and salad, and to select a pickup date and time. The deli uses it to prepare the order ahead of arrival and to keep the customer's contact details for confirmation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter your title or name in the "Deli Order Form" field.
-2. Select your preferred category from the "Category" dropdown menu. This will help us understand your order preferences.
-3. If you've selected "Yes" to a category, enter your description in the "Description" field.
-4. Select your preferred sandwich options in the "Sandwiches" field (multiple selection is allowed).
-5. Enter the quantity you'd like to order in the "Quantity" field.
-6. Select your preferred salad options in the "Salad" field (multiple selection is allowed).
-7. Enter your email address in the "Email" field for contact purposes.
-8. Enter your phone number in the "Phone" field for further contact.
-9. Finally, enter a brief description of your order in the "Description" field if needed.
+To fill out this form, follow these steps:
+
+1. Enter your full name, email address, and phone number.
+2. Choose the "Pickup Date" and "Pickup Time" when you will collect your order.
+3. Select your "Sandwich Choice" and enter the "Sandwich Quantity".
+4. Optionally choose a "Bread Choice", select any "Add-Ons", and add salads.
+5. Add any "Special Instructions", such as allergy notes or preparation preferences.
 
 ## Field-by-Field Explanation
-* **Deli Order Form** (title, text, required/optional): Enter your title or name here.
-* **Category** (category, select one, required/optional): Select the category of food you're interested in ordering. You can choose from "Yes" or "No".
-* **Description** (description, text, required/optional): If you've selected "Yes" to a category, enter a brief description of your order.
-* **Form Id** (form_id, text, required/optional): Enter a unique identifier for your order, if needed.
-* **Sandwiches** (sandwiches, select multiple, required/optional): Select the type of sandwich you'd like to order. You can choose multiple options: Grilled Chicken, Turkey, Veggie, Tuna, or Ham.
-* **Quantity** (quantity, number, required/optional): Enter the number of sandwiches you'd like to order.
-* **Salad** (salad, select multiple, required/optional): Select the type of salad you'd like to accompany your order. You can choose multiple options: Garden, Caesar, Greek, or Spinach.
-* **Email** (email, email, required/optional): Enter your email address for further contact and order tracking.
-* **Phone** (phone, text, required/optional): Enter your phone number for easy contact and order update.
-* **Description** (description, text, required/optional): Enter a brief description of your order if needed.
+
+* **Full Name** (`customer_name`, `text`, required): Your name, to identify your order when you pick it up.
+* **Email Address** (`email`, `email`, required): A contact email for order confirmation.
+* **Phone Number** (`phone`, `text`, required): A phone number in case we need to reach you about your order.
+* **Pickup Date** (`pickup_date`, `date`, required): The date you plan to pick up your order.
+* **Pickup Time** (`pickup_time`, `time`, required): The time you will arrive to pick up your order.
+* **Sandwich Choice** (`sandwich`, `select_one`, required): Choose the sandwich you would like to order.
+* **Sandwich Quantity** (`sandwich_quantity`, `number`, required): Enter how many of this sandwich you would like.
+* **Bread Choice** (`bread`, `select_one`, optional): Choose your preferred bread, if you have one.
+* **Add-Ons** (`add_ons`, `select_multiple`, optional): Select any additional toppings you would like.
+* **Salad** (`salad`, `select_multiple`, optional): Select any salads you would like to add to your order.
+* **Special Instructions** (`special_instructions`, `text`, optional): Add any special requests, such as allergy notes or preparation preferences.
+
+## Before Publishing
+Since this form collects customer contact details, make sure your store's privacy notice covers how you use this information. Confirm that the pickup-date and pickup-time options match your deli's actual operating hours, and review the item list (sandwiches, breads, add-ons, salads) to keep it in line with your current menu and pricing. Encourage customers to note allergies in "Special Instructions" so kitchen staff can handle them.

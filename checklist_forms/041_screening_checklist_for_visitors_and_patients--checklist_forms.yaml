@@ -12,75 +12,75 @@
 inputSchema:
   type: object
   properties:
-    title: screening_checklist_for_visitors_and_patients
+    title: Visitor and Patient Health Screening Checklist
     pages:
     - id: 1
       name: visitor_information
-      label: Visitor Information
-      hint: null
+      label: Visitor Name and Contact Information
+      hint: Enter your full name, phone number, and email address so staff can reach you if follow-up is needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: patient_information
-      label: Patient Information
-      hint: null
+      label: Patient Name and Relevant Medical History
+      hint: If you are completing this form on behalf of a patient, enter their full name plus any allergies or medical conditions staff should know about.
       type: text
       options: []
       required: false
     - id: 3
       name: travel_history
-      label: Travel History
-      hint: null
+      label: Recent Travel History
+      hint: List destinations you visited in the last 14 days, including departure and return dates.
       type: text
       options: []
       required: false
     - id: 4
       name: symptoms
-      label: Symptoms
-      hint: null
+      label: Current Symptoms
+      hint: Describe any symptoms you are currently experiencing, such as fever, cough, or shortness of breath. Write "None" if you have no symptoms.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_trace
-      label: Contact Trace
-      hint: null
+      label: Known Exposure to Illness
+      hint: Note any recent close contact with someone diagnosed with a communicable illness, including the date of contact if you know it.
       type: text
       options: []
       required: false
     - id: 6
       name: testing
-      label: Testing
-      hint: null
+      label: Recent Test Results
+      hint: Include any relevant test dates and results, such as a recent COVID-19, influenza, or other screening test.
       type: text
       options: []
       required: false
     - id: 7
       name: vaccination
-      label: Vaccination
-      hint: null
+      label: Vaccination Status
+      hint: State your vaccination status for vaccines relevant to current facility screening, such as influenza or COVID-19, including the date of your most recent dose if known.
       type: text
       options: []
       required: false
     - id: 8
       name: travel_restrictions
-      label: Travel Restrictions
-      hint: null
+      label: Travel Through Restricted Areas
+      hint: Note whether you have traveled through or from any area currently under a travel advisory or restriction order, and where.
       type: text
       options: []
       required: false
     - id: 9
       name: medical_clearance
-      label: Medical Clearance
-      hint: null
+      label: Existing Medical Clearance
+      hint: If a healthcare provider has already cleared you to visit or be admitted, note who issued the clearance and when.
       type: text
       options: []
       required: false
     - id: 10
       name: screening_result
-      label: Screening Result
-      hint: null
+      label: Screening Outcome (Staff Use Only)
+      hint: Completed by staff after review - record whether the individual was cleared to proceed, referred for further evaluation, or asked to reschedule.
       type: text
       options: []
       required: false

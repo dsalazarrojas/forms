@@ -4,74 +4,79 @@ inputSchema:
     title: Diversity and Inclusion Survey
     pages:
     - id: 1
-      name: introduction
-      label: What is this survey about
-      hint: null
+      name: survey_intro
+      label: About This Survey
+      hint: This survey asks about your experience of inclusion at work. Your answers are anonymous and reported only in aggregate. You can skip any question with "Prefer not to say" or leave it blank.
       type: note
       options: []
       required: false
     - id: 2
-      name: demographics
-      label: What is your job title
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: job_title
+      label: What Is Your Job Title
+      hint: Optional — used to understand results across roles.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: demographics
-      label: What is your department
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: department
+      label: What Is Your Department
+      hint: Optional — only if you are comfortable sharing it.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: demographics
-      label: What is your job level
-      hint: null
+      name: job_level
+      label: What Is Your Job Level
+      hint: Choose the level that best describes your role.
       type: select_one
       options:
-      - High
-      - Low
-      required: true
+      - Individual contributor
+      - Team lead or supervisor
+      - Manager
+      - Director or above
+      - Prefer not to say
+      required: false
     - id: 5
-      name: demographics
-      label: What is your years of service
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 6
-      name: perceptions
-      label: How do you feel about being in a team where you are different
-      hint: null
+      name: years_service
+      label: Years at This Organization
+      hint: How long have you worked here?
       type: select_one
       options:
-      - Strongly disagree
-      - Somewhat disagree
-      - Neutral
-      - Somewhat agree
-      - Strongly agree
+      - Less than 1 year
+      - 1 to 2 years
+      - 3 to 5 years
+      - 6 to 10 years
+      - More than 10 years
+      - Prefer not to say
+      required: false
+    - id: 6
+      name: inclusion_feeling
+      label: How Included Do You Feel at Work
+      hint: Overall, how included do you feel in your day-to-day work?
+      type: select_one
+      options:
+      - Completely included
+      - Mostly included
+      - Somewhat included
+      - Not very included
+      - Not at all included
       required: true
     - id: 7
-      name: perceptions
-      label: How often do you share your opinions and ideas
-      hint: null
-      type: select_multiple
+      name: team_difference
+      label: Comfortable When Different From the Team
+      hint: "I feel comfortable being on a team where I am different from most members."
+      type: select_one
       options:
-      - Never
-      - Rarely
-      - Sometimes
-      - Often
-      - Almost always
-      required: false
+      - Strongly agree
+      - Somewhat agree
+      - Neutral
+      - Somewhat disagree
+      - Strongly disagree
+      required: true
     - id: 8
-      name: perceptions
-      label: How often do you feel you are able to be yourself
-      hint: null
+      name: share_opinions
+      label: How Often Do You Share Opinions and Ideas
+      hint: How often do you feel comfortable speaking up with your ideas?
       type: select_one
       options:
       - Never
@@ -81,124 +86,92 @@ inputSchema:
       - Almost always
       required: true
     - id: 9
-      name: actions
-      label: What actions have you taken recently that promote diversity and inclusion
-      hint: null
-      type: select_multiple
+      name: authentic_self
+      label: How Often Can You Be Your True Self
+      hint: How often do you feel able to bring your whole self to work?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Almost always
+      required: true
+    - id: 10
+      name: respect_treatment
+      label: Treated With Respect and Dignity
+      hint: How often do you feel treated with respect at work?
+      type: select_one
+      options:
+      - Always
+      - Most of the time
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
+    - id: 11
+      name: equal_growth
+      label: Equal Opportunities for Growth
+      hint: Do you feel you have fair opportunities to grow and advance here?
+      type: select_one
+      options:
+      - 'Yes, fully'
+      - 'Mostly'
+      - 'Partially'
+      - 'No'
+      - 'Not sure'
+      required: true
+    - id: 12
+      name: unfair_treatment
+      label: Experienced Unfair Treatment
+      hint: Have you witnessed or experienced unfair treatment related to your identity?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Prefer not to say
       required: false
-    - id: 10
-      name: actions
-      label: What is your suggestion to promote diversity and inclusion
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: actions
-      label: Have you experienced any negative or positive outcomes from diversity
-        and inclusion actions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: comments
-      label: Additional comments
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 13
-      name: comments
-      label: Additional comments2
-      hint: null
-      type: text
-      options: []
+      name: concerns_heard
+      label: Were Your Concerns Heard
+      hint: If you have raised concerns, did you feel they were taken seriously?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - I have not raised concerns
+      - Not applicable
       required: false
     - id: 14
-      name: comments
-      label: Additional comments3
-      hint: null
-      type: text
-      options: []
+      name: diversity_actions
+      label: Actions That Promote Diversity and Inclusion
+      hint: Select any actions you have taken. Leave blank if none apply.
+      type: select_multiple
+      options:
+      - Mentoring or sponsoring others
+      - Challenging biased behavior
+      - Joining an employee resource group
+      - Attending diversity training
+      - Other
       required: false
     - id: 15
-      name: comments
-      label: Additional comments4
-      hint: null
+      name: improvement_suggestion
+      label: One Suggestion to Improve Inclusion
+      hint: Optional — what is one change that would improve inclusion here?
       type: text
       options: []
       required: false
     - id: 16
-      name: comments
-      label: Additional comments5
-      hint: null
+      name: outcome_experience
+      label: Outcomes You Have Seen From Diversity Efforts
+      hint: Optional — share positive or negative outcomes you have observed.
       type: text
       options: []
       required: false
     - id: 17
-      name: comments
-      label: Additional comments6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: comments
-      label: Additional comments7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: comments
-      label: Additional comments8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: comments
-      label: Additional comments9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: comments
-      label: Additional comments10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: comments
-      label: Additional comments11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: comments
-      label: Additional comments12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: comments
-      label: Additional comments13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: comments
-      label: Additional comments14
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like the organization to know.
       type: text
       options: []
       required: false

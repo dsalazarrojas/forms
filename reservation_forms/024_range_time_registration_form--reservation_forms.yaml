@@ -1,124 +1,129 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Range Time Registration Form
     pages:
     - id: 1
-      name: shootertime
-      label: shootertime
-      hint: null
+      name: shooter_name
+      label: Shooter Name
+      hint: Enter your full name as it appears on your identification.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: visit_date
+      label: Visit Date
+      hint: Enter the date you plan to visit the range.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: check_in_time
+      label: Check-In Time
+      hint: Enter the time you expect to arrive at the range.
       type: time
       options: []
-      required: false
-    - id: 2
-      name: shootercity
-      label: Shooter City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: shootername
-      label: Shooter Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: shootertel
-      label: Shooter Phone
-      hint: null
-      type: text
+      name: duration_hours
+      label: Shooting Duration (Hours)
+      hint: Enter how many hours of range time you are booking.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: shooteralarm
-      label: Shooter Alarm
-      hint: null
+      name: phone
+      label: Contact Phone
+      hint: Enter a phone number the range can use to reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: shootercity
-      label: Shooter City
-      hint: null
+      name: home_city
+      label: Home City
+      hint: Enter the city where you live, if you wish to provide it.
       type: text
       options: []
       required: false
     - id: 7
-      name: shootervisitor
-      label: Shooter Visitor
-      hint: null
+      name: age_group
+      label: Age Group
+      hint: Choose the age group that applies to you so we can follow the correct range rules.
       type: select_one
       options:
-      - Adult
-      - Senior
-      - Junior
-      - Youth
-      required: false
+      - Adult (18+)
+      - Junior (12-17)
+      - Youth (11 and under)
+      required: true
     - id: 8
-      name: shootervisitor_type
-      label: Shooter Visitor Type
-      hint: null
-      type: select_multiple
-      options:
-      - Adult
-      - Senior
-      - Junior
-      - Youth
-      required: false
-    - id: 9
-      name: shootertarget
-      label: Shooter Target
-      hint: null
+      name: shooting_discipline
+      label: Shooting Discipline
+      hint: Select which activity you are registering for.
       type: select_one
       options:
-      - Archery
       - Rifle
-      - Shotgun
       - Pistol
-      required: false
-    - id: 10
-      name: shootertime
-      label: Shoot Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: shootertimeframe
-      label: Shoot Time Frame
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: shootertype
-      label: Shooter Type
-      hint: null
+      - Shotgun
+      - Archery
+      required: true
+    - id: 9
+      name: booking_type
+      label: Booking Type
+      hint: Indicate whether you are booking as an individual or through an organized event.
       type: select_one
       options:
       - Private
       - Public
+      required: true
+    - id: 10
+      name: group_name
+      label: Group or Team Name
+      hint: If you are registering as part of a group, enter its name.
+      type: text
+      options: []
       required: false
+    - id: 11
+      name: experience_level
+      label: Range Experience
+      hint: Tell us about your experience so we can assign appropriate supervision and instruction.
+      type: select_one
+      options:
+      - None
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 12
+      name: emergency_contact
+      label: Emergency Contact Name
+      hint: Enter the name of a person to contact in an emergency.
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: shootergroup
-      label: Shooter Group
-      hint: null
+      name: emergency_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of the emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: shootervisitorgroup
-      label: Shooter Visitor Group
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: shooterrange
-      label: Shooter Range
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rules_acknowledgment
+      label: I Agree to Follow Range Rules
+      hint: Confirm that you understand and will follow the range safety rules during your visit.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

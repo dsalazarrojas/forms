@@ -1,195 +1,173 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_legally_binding_agreement_form
+    title: Real Estate Agent Agreement Form
     pages:
     - id: 1
-      name: real_estate_legally_binding_agreement_form
-      label: real_estate_legally_binding_agreement_form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Name
+      hint: Enter the full legal name of the client entering this agreement.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: client_address
+      label: Client Address
+      hint: Enter the client's mailing address for the agreement.
       type: text
       options: []
       required: false
     - id: 3
-      name: client_address
-      label: client_address
-      hint: null
+      name: real_estate_agent_name
+      label: Real Estate Agent Name
+      hint: Enter the full name of the real estate agent or the agent's company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: real_estate_agent_name
-      label: real_estate_agent_name
-      hint: null
+      name: real_estate_agent_address
+      label: Real Estate Agent Address
+      hint: Enter the mailing address of the real estate agent or the agent's company.
       type: text
       options: []
       required: false
     - id: 5
-      name: real_estate_agent_address
-      label: real_estate_agent_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: start_date
-      label: start_date
-      hint: null
+      label: Agreement Start Date
+      hint: Enter the date on which the agreement takes effect.
       type: date
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: end_date
-      label: end_date
-      hint: null
+      label: Agreement End Date
+      hint: Enter the date on which the agreement expires.
       type: date
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 7
       name: real_estate_agreement_term
-      label: real_estate_agreement_term
-      hint: null
+      label: Agreement Type
+      hint: Select the type of agency agreement being entered.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
+      - Listing Agreement
+      - Exclusive Right to Sell
+      - Exclusive Agency
+      - Open Listing
+      required: true
+    - id: 8
       name: real_estate_agreement_term_duration
-      label: real_estate_agreement_term_duration
-      hint: null
-      type: select_multiple
+      label: Agreement Duration
+      hint: Select the length of time the agreement will remain in effect.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 30 days
+      - 60 days
+      - 90 days
+      - 6 months
+      - 1 year
+      - 2 years
+      required: true
+    - id: 9
+      name: notice_period
+      label: Notice Period
+      hint: Enter how much advance notice either party must give to end the agreement.
+      type: number
+      options: []
       required: false
     - id: 10
-      name: notice_period
-      label: notice_period
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
       name: notice_period_unit
-      label: notice_period_unit
-      hint: null
+      label: Notice Period Unit
+      hint: Select whether the notice period is measured in days, weeks, or months.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Days
+      - Weeks
+      - Months
       required: false
-    - id: 12
-      name: notice_period_duration
-      label: notice_period_duration
-      hint: null
+    - id: 11
+      name: real_estate_agent_fee
+      label: Agent Fee
+      hint: Enter the fee amount the client will pay the agent for services.
       type: number
       options: []
-      required: false
+      required: true
+    - id: 12
+      name: real_estate_agent_fee_rate
+      label: Agent Fee Rate
+      hint: Enter the fee rate or percentage that determines the agent's commission.
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: real_estate_agent_fee
-      label: real_estate_agent_fee
-      hint: null
+      name: client_fee
+      label: Client Fee
+      hint: Enter any fee the client is responsible for, if applicable.
       type: number
       options: []
       required: false
     - id: 14
-      name: real_estate_agent_fee_rate
-      label: real_estate_agent_fee_rate
-      hint: null
-      type: text
-      options: []
+      name: termination_reason
+      label: Termination Reason
+      hint: Select the reason for terminating the agreement, if it is being ended early.
+      type: select_one
+      options:
+      - Mutual Agreement
+      - Expiration of Term
+      - Breach of Contract
+      - Withdrawal of Property
+      - Other
       required: false
     - id: 15
-      name: client_fee
-      label: client_fee
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: real_estate_agent_fee_rate
-      label: real_estate_agent_fee_rate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: termination_reason
-      label: termination_reason
-      hint: null
-      type: select_multiple
-      options:
-      - reason1
-      - reason2
-      - reason3
-      required: false
-    - id: 18
       name: termination_date
-      label: termination_date
-      hint: null
+      label: Termination Date
+      hint: Enter the date the agreement is terminated.
       type: date
       options: []
       required: false
-    - id: 19
+    - id: 16
       name: termination_notice_period
-      label: termination_notice_period
-      hint: null
+      label: Termination Notice Period
+      hint: Enter the notice period required for this termination, if any.
       type: number
       options: []
       required: false
-    - id: 20
+    - id: 17
       name: termination_notice_period_unit
-      label: termination_notice_period_unit
-      hint: null
+      label: Termination Notice Period Unit
+      hint: Select whether the termination notice period is measured in days, weeks, or months.
       type: select_one
       options:
-      - unit1
-      - unit2
-      - unit3
+      - Days
+      - Weeks
+      - Months
       required: false
-    - id: 21
+    - id: 18
       name: termination_reason_details
-      label: termination_reason_details
-      hint: null
+      label: Termination Reason Details
+      hint: Provide any additional details explaining the reason for termination.
       type: text
       options: []
       required: false
-    - id: 22
+    - id: 19
       name: client_signature
-      label: client_signature
-      hint: null
+      label: Client Signature
+      hint: Enter the client's name as their signature.
       type: text
       options: []
-      required: false
-    - id: 23
+      required: true
+    - id: 20
       name: agent_signature
-      label: agent_signature
-      hint: null
+      label: Agent Signature
+      hint: Enter the agent's name as their signature.
       type: text
       options: []
-      required: false
-    - id: 24
-      name: termination_date_note
-      label: termination_date_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
+      required: true
+    - id: 21
       name: real_estate_agreement_form_notes
-      label: real_estate_agreement_form_notes
-      hint: null
+      label: Agreement Notes
+      hint: Add any additional comments or notes about the agreement.
       type: text
       options: []
       required: false

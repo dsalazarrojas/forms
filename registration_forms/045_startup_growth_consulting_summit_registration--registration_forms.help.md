@@ -1,35 +1,36 @@
 # Startup Growth Consulting Summit Registration - Help Guide
+
 ## Purpose
-The Startup Growth Consulting Summit Registration form is used to gather information from attendees for the event. The form is designed to collect essential details that will enable us to manage and tailor the event according to our attendees' needs.
+
+This form registers attendees for the Startup Growth Consulting Summit, a business conference focused on scaling early-stage ventures through workshops, consulting sessions, and networking. It is used by founders, operators, and advisors to secure a seat, share their company stage and interests so organizers can tailor breakouts, and select in-person or virtual attendance. One submission per attendee.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill out the form with your personal details, such as your name and email.
-2. Select your interests from the list provided.
-3. Choose your preferred options for consent and other relevant choices.
-4. Upload any additional files or documents you wish to share with us.
-5. Review and submit your form.
+1. Enter your full name, email, and company details including role and stage.
+2. Select the topics you most want to cover and your attendance format.
+3. Note any dietary or accessibility needs, tell us how you heard about the summit, and choose your consents for photos and updates.
+4. Submit — you will receive a confirmation email with venue, agenda, and payment details if a fee applies.
 
 ## Field-by-Field Explanation
-### Attendee Details (Page 1)
-* **Name** (`name`, `text`, optional): This field is for your personal name, which will be used to address you during the event.
-* **Email** (`email`, `email`, optional): Please enter your valid email address so we can reach you if needed.
-* **Note** (`note`, `note`, optional): This is a text field for any additional notes or comments you would like to include.
 
-### Interests (Page 2)
-* **Interests** (`interests`, `select_multiple`, optional): Please select the areas of interest that you would like to learn more about during the summit.
+* **Full Name** (`full_name`, text, required): Name for your badge and attendee list.
+* **Email Address** (`email`, email, required): Sends confirmation and pre-summit logistics.
+* **Phone Number** (`phone`, text, optional): Only for urgent logistics such as venue changes.
+* **Company or Startup Name** (`company_name`, text, required): Your venture or employer, or Independent.
+* **Job Title or Role** (`job_title`, text, required): Helps with networking and group assignment.
+* **Company Stage** (`company_stage`, select_one, required): Current stage this quarter.
+* **Topics You Most Want to Cover** (`interests`, select_multiple, optional): Shapes breakout groups and speaker emphasis.
+* **Attendance Format** (`attendance_format`, select_one, required): In person, virtual, or still deciding.
+* **Dietary or Accessibility Needs** (`dietary_accessibility`, text, optional): So catering and venue teams can plan; write None if not applicable.
+* **How Did You Hear About the Summit?** (`referral_source`, text, optional): Helps measure outreach.
+* **Photography and Recording Consent** (`photo_consent`, select_one, required): Controls use of your likeness in summit materials.
+* **Send Me Summit Updates** (`updates_consent`, select_one, required): Opt in to agendas and announcements versus confirmation only.
 
-### Preferences (Page 3)
-* **Consent** (`consent`, `select_one`, optional): Please choose how you would like to be contacted.
-* **Phone** (`phone`, `text`, optional): This is a field for your phone number, which will be used to contact you if needed.
-* **Company** (`company`, `text`, optional): If you are representing a company, please enter the name of your company.
+## Tips
 
-### Upload Files (Page 4)
-* **File 1**, **File 2**, **File 3** (`file1`, `file2`, `file3`, `text`, optional): Please upload any relevant files or documents you wish to share with us.
+* Use the email you check regularly — venue changes and schedule updates go there.
+* If attending as a team, register each person separately so dietary needs and badges are accurate.
 
-### Additional Questions (Page 5)
-* **Checkbox 1**, **Checkbox 2**, **Checkbox 3**, **Checkbox 4** (`checkbox1`, `checkbox2`, `checkbox3`, `checkbox4`, `select_multiple`, optional): Please select your preferences or choices for the following questions.
-* **Radio 1**, **Radio 2**, **Radio 3**, **Radio 4** (`radio1`, `radio2`, `radio3`, `radio4`, `select_one`, optional): Please choose your preferred option for the following question.
+## Before Publishing
 
-Note: Please review the fields carefully and ensure that the information provided is accurate and up-to-date. If you have any questions or concerns, feel free to contact us.
+Update the venue, dates, ticket price or fee structure, capacity, and cancellation or refund policy to match the actual summit before publishing, and make clear that submission is a registration request that is only confirmed after payment if a fee applies. Confirm attendance format details — what in-person and virtual actually include — so registrants know what to expect. Honor photography opt-outs by briefing the photo team and offering a no-photo identifier at check-in. Handle contact data only for summit operations, explain who has access and how long data is retained, and do not promise consulting outcomes or funding as a result of attending.

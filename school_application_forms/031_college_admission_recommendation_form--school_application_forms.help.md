@@ -17,7 +17,7 @@ To complete this form, please follow these steps:
 6. Assess college readiness: Evaluate whether the student is prepared for college-level work.
 7. Provide an overall recommendation: Choose the level of enthusiasm you recommend the student for college.
 8. Add any additional comments: You can include any other relevant information that supports or contextualizes your recommendation.
-9. Sign and date the form: Confirm that your recommendation is accurate and genuine.
+9. Certify your recommendation: Confirm that your recommendation is accurate and genuine.
 
 ## Field-by-Field Explanation
 
@@ -83,3 +83,10 @@ To complete this form, please follow these steps:
 	+ Enter any other relevant information that supports or contextualizes your recommendation.
 * **Recommender Certification** (Required): Confirm your recommendation.
 	+ Choose to certify that your recommendation is accurate and genuine.
+
+## Before publishing
+
+* **Respect student privacy.** Recommendation letters contain sensitive personal information about a specific applicant. Share the completed form only with the admissions office or scholarship committee the student designated, and follow your institution's letter-of-recommendation policy — including FERPA rules in the US, which give students rights over their education records.
+* **Confirm the student authorized you.** Only submit this form when the student has named you as a recommender. If you plan to reuse or forward the letter elsewhere, check with the student and your registrar first.
+* **Base comments on direct observation.** Ratings and written answers should reflect what you saw in class, on a team, or in the workplace. Avoid statements that promise admission or guarantee performance, and never name other students or include their identifying details.
+* **Set expectations for requesters.** This form is a personal evaluation, not an official transcript or school record. Make clear to anyone receiving it that the ratings reflect your assessment alone.

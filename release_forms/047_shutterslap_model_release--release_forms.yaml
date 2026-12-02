@@ -1,122 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: shutterslap_model_release
+    title: ShutterSlap Model Release Form
     pages:
     - id: 1
-      name: form_name
-      label: Release Name
-      hint: null
+      name: photographer_name
+      label: Photographer Name
+      hint: The photographer who took the photos being submitted.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: release_date
-      label: Release Date
-      hint: null
+      name: model_name
+      label: Model Name
+      hint: Full name of the person photographed who is granting the release.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: shoot_date
+      label: Shoot Date
+      hint: The date the photos were taken.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: photographer_credit
-      label: Photographer Credit
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: location
-      label: Location
-      hint: null
+      name: shoot_location
+      label: Shoot Location
+      hint: Where the photos were taken, such as a studio, city, or venue.
       type: text
       options: []
       required: false
     - id: 5
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: The email to use if someone needs to verify this release.
       type: email
+      options: []
+      required: true
+    - id: 6
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number for follow-up if the email is not answered.
+      type: text
       options: []
       required: false
     - id: 7
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: model_release_on_file
+      label: Model Release on File
+      hint: Select Yes if a signed model release from the person photographed is already on file.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
-      name: photographer_credit_hint
-      label: Photographer Credit
-      hint: Enter the photographer's name, or 'n/a' if not applicable
-      type: text
-      options: []
-      required: false
+      name: property_release_on_file
+      label: Property Release on File
+      hint: Select Yes if a property release is on file for any recognizable private property in the photos.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: location
-      label: Location
-      hint: null
+      name: release_rights_holder
+      label: Who Holds the Rights to the Content?
+      hint: Select who controls the rights to the submitted content.
+      type: select_one
+      options:
+      - Photographer
+      - Model
+      - Artist's Agent
+      - Client
+      - Other
+      required: true
+    - id: 10
+      name: right_manager_name
+      label: Right Manager Name
+      hint: The person who manages the rights for the content, if different from the contact above.
       type: text
       options: []
       required: false
-    - id: 10
-      name: model_release
-      label: Model Release
-      hint: null
-      type: select_multiple
-      options:
-      - Model
-      - Property of the Artist
-      - Artist's Agent
-      required: true
     - id: 11
-      name: property_release
-      label: Property Release
-      hint: null
-      type: select_multiple
-      options:
-      - Property of the Artist
-      - Property of the Client
-      required: true
+      name: right_manager_email
+      label: Right Manager Email
+      hint: The email address of the right manager, if one is designated.
+      type: email
+      options: []
+      required: false
     - id: 12
-      name: right_manager
-      label: Right Manager
-      hint: null
+      name: right_manager_phone
+      label: Right Manager Phone
+      hint: The phone number of the right manager, if one is designated.
       type: text
       options: []
       required: false
     - id: 13
-      name: right_manager_phone
-      label: Right Manager Phone
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: The client or company the content was produced for, if any.
       type: text
       options: []
       required: false
     - id: 14
-      name: right_manager_email
-      label: Right Manager Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: client_name
-      label: Client Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
       name: client_contact
       label: Client Contact
-      hint: null
+      hint: A contact person at the client company, if applicable.
       type: text
       options: []
       required: false

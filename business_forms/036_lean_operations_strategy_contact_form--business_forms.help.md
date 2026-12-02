@@ -1,34 +1,21 @@
-# lean_operations_strategy_contact_form - Help Guide
+# Lean Operations Strategy Consultation Request
+
 ## Purpose
-This form is used to collect contact information and specific details from clients or customers who need help with Lean Operations strategies. It helps us understand their needs and provide tailored support or solutions.
+This form is for companies considering lean operations support — assessments, process improvement projects, or strategy coaching. Your team uses it to learn who is reaching out, what area they want help with, and what constraints or timeline they have, so you can propose a right-sized engagement rather than a generic pitch.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your name and email address.
-2. Enter your phone number (if applicable).
-3. Provide your company name and URL (if applicable).
-4. Select the type of inquiry you are making (Consult, Process Improvement, or Strategy Support).
-5. Describe the details of your request.
-6. If you have a specific tool assigned, select 'Yes' or 'No'.
+Enter your name, work email, and company first, then select the type of help you are looking for and the operational area it applies to. In the description field, explain the specific process or pain point in a few sentences and note when you would ideally like to start. All required fields must be completed for us to respond effectively.
 
 ## Field-by-Field Explanation
+- **Your Name** (`contact_name`, text, required): Person we should contact about this inquiry.
+- **Work Email** (`contact_email`, email, required): Primary channel for our response.
+- **Phone Number** (`phone_number`, text, optional): Alternate if email is delayed.
+- **Company Name** (`company_name`, text, required): Used to check for existing relationships and industry context.
+- **Company Website** (`company_url`, text, optional): Optional context so the consultant can prepare before the call.
+- **How Can We Help?** (`inquiry_type`, select_one, required): Engagement type — choose the closest match.
+- **Focus Area** (`focus_area`, select_one, optional): Operational domain where lean support is needed.
+- **Describe Your Situation** (`request_details`, text, required): 2–4 sentences outlining the process, bottleneck, or goal.
+- **Desired Timeline** (`timeline`, select_one, optional): Helps us prioritize and propose a realistic project window.
 
-* **Form Submission** (`form_submission`, `text`, required: false): A description of your request or problem you are trying to solve.
-* **Name** (`name`, `text`, required: false): A field to enter your name.
-* **Email** (`email`, `email`, required: false): A field to enter your email address.
-* **Phone Number** (`phone_number`, `text`, required: false): A field to enter your phone number.
-* **Company Name** (`company_name`, `text`, required: false): A field to enter your company name.
-* **Company URL** (`company_url`, `text`, required: false): A field to enter your company URL.
-* **Inquiry Type** (`inquiry_type`, `select_one`, required: false): A field to select the type of inquiry you are making (Consult, Process Improvement, or Strategy Support).
-	+ Consult: For consultation on a specific topic.
-	+ Process Improvement: For help improving a business process.
-	+ Strategy Support: For strategic support or guidance.
-* **Assigned Tool** (`assigned_tool`, `select_one`, required: false): A field to select if you have been assigned a specific tool.
-	+ 'Yes': I have been assigned a tool.
-	+ 'No': I do not have a tool assigned.
-* **Request Details** (`request_details`, `text`, required: false): A field to describe the details of your request.
-
-## Tips
-- Make sure to enter accurate and up-to-date information to help us respond to your inquiry effectively.
-- If you are having trouble with the form, contact us for assistance.
+## Before Publishing
+This is a consultation inquiry, not a scoped proposal — avoid quoting fees, timelines, or guaranteed savings in the auto-reply before someone reviews the details. Verify that inquiry types and focus areas match services you actually deliver, and remove any option you cannot staff. Keep company information accessible only to the consulting team and retain it per your client-confidentiality policy. Do not imply regulatory certification or lean standard compliance unless your practice holds that credential.

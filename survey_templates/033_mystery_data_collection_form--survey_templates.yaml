@@ -1,57 +1,59 @@
 inputSchema:
   type: object
   properties:
-    title: mystery_data_collection_form
+    title: Participant Demographics Survey
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter a valid email address so we can reach you about this survey.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: age
-      label: age
-      hint: null
+      label: Age
+      hint: Optional. Enter your age in years.
       type: number
       options: []
       required: false
     - id: 5
       name: gender
-      label: gender
-      hint: null
-      type: select_multiple
+      label: Gender
+      hint: Optional. Select the option you identify with.
+      type: select_one
       options:
-      - male
-      - female
-      - other
+      - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
+      - Other
       required: false
     - id: 6
       name: occupation
-      label: occupation
-      hint: null
+      label: Occupation
+      hint: Optional. Enter your job title or occupation.
       type: text
       options: []
       required: false
     - id: 7
       name: company
-      label: company
-      hint: null
+      label: Company
+      hint: Optional. Enter the name of the company or organization you work for.
       type: text
       options: []
       required: false

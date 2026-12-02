@@ -1,192 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: daily_management_report_and_performance_log_form
+    title: Daily Management Report and Performance Log
     pages:
     - id: 1
-      name: task_title
-      label: task_title
-      hint: null
-      type: text
+      name: report_heading
+      label: Daily Management Report
+      hint: Use this form to record what was accomplished today, how work
+        progressed, and any issues or actions needed.
+      type: note
       options: []
       required: false
     - id: 2
-      name: employee_tasks
-      label: employee_tasks
-      hint: null
-      type: number
+      name: report_date
+      label: Report Date
+      hint: The day this report covers.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: task_performance
-      label: task_performance
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Name of the manager or lead completing the report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: employee_performance
-      label: employee_performance
-      hint: null
-      type: number
+      name: department
+      label: Department or Team
+      hint: Which team this report covers.
+      type: text
       options: []
       required: false
     - id: 5
-      name: task_description
-      label: task_description
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Name of the employee whose work is being logged.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: employee_description
-      label: employee_description
-      hint: null
+      name: task_title
+      label: Task Title
+      hint: Short name of the main task or project worked on.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: task_status
-      label: task_status
-      hint: null
-      type: select_one
-      options:
-      - completed
-      - pending
-      - in progress
-      - cancelled
+      name: task_description
+      label: Task Description
+      hint: What the task involved and what was done today.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: employee_status
-      label: employee_status
-      hint: null
+      name: task_status
+      label: Task Status
+      hint: Where does this task stand right now?
       type: select_one
       options:
-      - active
-      - inactive
-      - on leave
-      required: false
+      - Completed
+      - In Progress
+      - Pending
+      - Cancelled
+      required: true
     - id: 9
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
+      name: task_priority
+      label: Task Priority
+      hint: How important or urgent was this task?
+      type: select_one
+      options:
+      - High
+      - Medium
+      - Low
       required: false
     - id: 10
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: hours_worked
+      label: Hours Worked
+      hint: Time spent on this task today, in hours.
+      type: number
       options: []
       required: false
     - id: 11
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: performance_rating
+      label: Performance Rating
+      hint: Overall rating for the work logged today.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
       required: false
     - id: 12
-      name: phone
-      label: phone
-      hint: null
+      name: performance_notes
+      label: Performance Notes
+      hint: Specific examples that support the rating.
       type: text
       options: []
       required: false
     - id: 13
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: issues_encountered
+      label: Issues or Blockers
+      hint: Anything that slowed work down or needs escalation.
+      type: text
       options: []
       required: false
     - id: 14
-      name: employee
-      label: employee
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Bob
+      name: action_items
+      label: Action Items
+      hint: Next steps and who is responsible for each.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: manager
-      label: manager
-      hint: null
+      name: approval_status
+      label: Manager Approval
+      hint: Has this report been reviewed and accepted?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Approved
+      - Needs Revision
       required: false
     - id: 16
-      name: form_title
-      label: form_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_description
-      label: form_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_category
-      label: form_category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_description
-      label: form_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_issuer
-      label: form_issuer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: form_assigned_tool
-      label: form_assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_category
-      label: form_category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_created_by
-      label: form_created_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_updated_by
-      label: form_updated_by
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else worth recording for this period.
       type: text
       options: []
       required: false

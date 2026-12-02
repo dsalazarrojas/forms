@@ -12,180 +12,160 @@
 inputSchema:
   type: object
   properties:
-    title: new_year_s_safety_checklist_form
+    title: New Year's Event Safety Checklist
     pages:
     - id: 1
-      name: new_year_s_safety_questions
-      label: New Year&#39;s Safety Questions
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Name of the New Year's event or venue this checklist covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: emergency_contact_info
-      label: emergency Contact Info
-      hint: null
-      type: text
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the safety inspection is carried out.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: fire_safety_procedures
-      label: Fire Safety Procedures
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Name of the person completing the checklist.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: first_aid_kit
-      label: first aid kit
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: fire_extinguishers_available
+      label: Fire Extinguishers Available and In Date
+      hint: Are fire extinguishers present and within their service date?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 5
-      name: emergency_exit_plan
-      label: emergency exit plan
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: fire_extinguishers_accessible
+      label: Fire Extinguishers in Accessible Locations
+      hint: Are extinguishers mounted where they can be reached quickly in an emergency?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 6
-      name: fire_extinguishers
-      label: fire extinguishers
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: fire_alarm_tested
+      label: Fire Alarm System Tested and Working
+      hint: Has the fire alarm system been tested and confirmed working?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 7
-      name: fire_safety_equipment
-      label: fire safety equipment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: exits_unobstructed
+      label: Emergency Exit Routes Clear and Unobstructed
+      hint: Are all exit routes and doors free of obstructions?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 8
-      name: fire_safety_procedures
-      label: fire safety procedures
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: exit_signs_visible
+      label: Emergency Exit Signs Visible
+      hint: Are exit signs lit and visible along every route?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 9
-      name: electrical_equipment
-      label: electrical equipment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: escape_routes_posted
+      label: Fire Escape Routes Posted
+      hint: Are floor plans showing escape routes posted in visible areas?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 10
-      name: electrical_hazard_control
-      label: electrical hazard control
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_numbers_posted
+      label: Emergency Phone Numbers Posted
+      hint: Are local emergency numbers posted near phones and exits?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 11
-      name: chemical_safety_equipment
-      label: chemical safety equipment
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: first_aid_kit_stocked
+      label: First Aid Kit Available and Stocked
+      hint: Is a first aid kit present, stocked, and not past its expiry?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 12
-      name: chemical_hazard_control
-      label: chemical hazard control
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: electrical_equipment_safe
+      label: Electrical Equipment in Safe Condition
+      hint: Are plugs, cords, and equipment free of visible damage or overload?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 13
-      name: first_aid_services
-      label: first aid services
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: chemicals_stored_safely
+      label: Chemical Materials Stored Safely
+      hint: Are any chemicals or fuels stored away from heat, ignition, and foot traffic?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 14
-      name: emergency_phone_numbers
-      label: emergency phone numbers
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: fire_drills_conducted
+      label: Fire Drills Conducted
+      hint: Has staff practiced the evacuation plan ahead of the event?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 15
-      name: fire_escape_routes
-      label: fire escape routes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: procedures_reviewed
+      label: Fire Safety Procedures Reviewed With Staff
+      hint: Have fire safety procedures and roles been reviewed with all staff?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
+      required: true
     - id: 16
-      name: alarm_system
-      label: alarm system
-      hint: null
+      name: comments
+      label: Comments and Corrective Actions
+      hint: Note anything that failed the check and what action is needed before the event.
       type: text
       options: []
       required: false
     - id: 17
-      name: fire_drills
-      label: fire drills
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: emergency_exit_signs
-      label: emergency exit signs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: fire_supervision
-      label: fire supervision
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: emergency_contact
-      label: emergency contact
-      hint: null
+      label: Emergency Contact Name and Number
+      hint: Contact person and phone number to call if a safety issue is found.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: fire_alarm_system
-      label: fire alarm system
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: fire_extinguishers_locations
-      label: fire extinguishers locations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: fire_safety_equipment_locations
-      label: fire safety equipment locations
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: fire_safety_equipment_status
-      label: fire safety equipment status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: other_fire_safety_measures
-      label: other fire safety measures
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

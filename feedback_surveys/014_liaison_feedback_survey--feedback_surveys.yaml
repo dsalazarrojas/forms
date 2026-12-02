@@ -4,191 +4,146 @@ inputSchema:
     title: Liaison Feedback Survey
     pages:
     - id: 1
-      name: liaison_communication
-      label: Liaison Communication
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: professionalism
-      label: Professionalism
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: responsiveness
-      label: Responsiveness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
       name: liaison_name
       label: Liaison Name
-      hint: null
+      hint: Full name of the liaison you interacted with, as it appears in their email signature or correspondence.
       type: text
       options: []
       required: true
-    - id: 6
-      name: liaison_email
-      label: Liaison Email
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: liaison_phone
-      label: Liaison Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
+    - id: 2
       name: liaison_department
       label: Liaison Department
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: rating_1_1
-      label: Rating 1-1
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 11
-      name: rating_2_5
-      label: Rating 2-5
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 12
-      name: rating_3_5
-      label: Rating 3-5
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: rating_4_5
-      label: Rating 4-5
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: rating_5_5
-      label: Rating 5-5
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 15
-      name: select_one_1
-      label: Select One 1
-      hint: null
+      hint: Which team the liaison works in. Choose 'Not Sure' if you do not know.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Client Services
+      - Billing and Accounts
+      - Technical Support
+      - Scheduling and Bookings
+      - Not Sure
       required: true
-    - id: 16
-      name: select_multiple_1
-      label: Select Multiple 1
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 17
-      name: select_multiple_2
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      required: false
-    - id: 18
-      name: select_one_2
-      label: Select One 2
-      hint: null
-      type: select_one
-      options:
-      - Option 8
-      - Option 9
-      - Option 10
-      - Option 11
-      - Option 12
-      required: false
-    - id: 19
-      name: date
-      label: Date
-      hint: null
+    - id: 3
+      name: interaction_date
+      label: Date of Interaction
+      hint: The date your most recent interaction with this liaison took place.
       type: date
       options: []
-      required: false
-    - id: 20
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
       required: true
-    - id: 23
-      name: phone
-      label: Phone
-      hint: null
+    - id: 4
+      name: contact_reason
+      label: Reason for Contact
+      hint: The main reason you reached out to this liaison.
+      type: select_one
+      options:
+      - Account or Billing Question
+      - Technical Problem
+      - Booking or Scheduling
+      - Product or Service Inquiry
+      - General Follow-Up
+      - Other
+      required: true
+    - id: 5
+      name: communication_rating
+      label: Communication Rating
+      hint: How clear and effective was the liaison's communication? 1 is very poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 6
+      name: professionalism_rating
+      label: Professionalism Rating
+      hint: How professional and courteous was the liaison? 1 is very poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 7
+      name: responsiveness_rating
+      label: Responsiveness Rating
+      hint: How quickly and reliably did the liaison respond to you? 1 is very poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 8
+      name: helpfulness_rating
+      label: Helpfulness Rating
+      hint: How helpful was the liaison in resolving your question or issue? 1 is very poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 9
+      name: overall_satisfaction_rating
+      label: Overall Satisfaction Rating
+      hint: Overall, how satisfied are you with this interaction? 1 is very poor, 5 is excellent.
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 10
+      name: what_went_well
+      label: What Went Well
+      hint: Share anything the liaison did especially well during your interaction.
       type: text
       options: []
-      required: true
-    - id: 24
-      name: liaison_email
-      label: Liaison Email
-      hint: null
-      type: email
+      required: false
+    - id: 11
+      name: improvement_suggestions
+      label: What Could Be Improved
+      hint: Suggest anything the liaison or our team could do differently next time.
+      type: text
       options: []
       required: false
-    - id: 25
-      name: liaison_phone
-      label: Liaison Phone
-      hint: null
+    - id: 12
+      name: recommend_liaison
+      label: Would You Recommend This Liaison?
+      hint: Would you work with this liaison again, or recommend them to a colleague?
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
+      required: true
+    - id: 13
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other feedback about your experience you would like to share.
       type: text
+      options: []
+      required: false
+    - id: 14
+      name: responder_name
+      label: Your Name
+      hint: Optional. Your name so our team can follow up if you would like.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: responder_email
+      label: Your Email
+      hint: Optional. Only needed if you would like a response or follow-up about this feedback.
+      type: email
       options: []
       required: false

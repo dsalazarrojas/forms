@@ -1,55 +1,55 @@
 inputSchema:
   type: object
   properties:
-    title: lash_technician_course_registration_form
+    title: Lash Technician Course Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as shown on your ID.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as shown on your ID.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Where we will send your enrollment confirmation.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: A phone number we can reach you at if a class changes.
       type: text
       options: []
       required: true
     - id: 5
       name: course_date
       label: Course Start Date
-      hint: null
+      hint: The date the course session begins.
       type: date
       options: []
       required: true
     - id: 6
       name: course_time
       label: Course Start Time
-      hint: null
+      hint: The time the course session starts.
       type: time
       options: []
       required: true
     - id: 7
       name: lash_technician_certificate
-      label: Lash Technician Certificate
-      hint: null
-      type: select_multiple
+      label: Do You Already Hold a Lash Technician Certificate
+      hint: Choose Yes if you have completed lash training before.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
@@ -57,124 +57,97 @@ inputSchema:
     - id: 8
       name: lash_technician_certificate_id
       label: Lash Technician Certificate ID
-      hint: null
+      hint: The number on your certificate, if you have one.
       type: text
       options: []
       required: false
     - id: 9
-      name: course_start_time
-      label: Course Start Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 10
       name: course_duration
       label: Course Duration
-      hint: null
+      hint: Length of the course in days, as shown in the course listing.
       type: number
       options: []
       required: true
-    - id: 11
+    - id: 10
       name: course
-      label: Course
-      hint: null
+      label: Course Type
+      hint: Choose the enrollment option you want to register for.
       type: select_one
       options:
       - Full Course
-      - Partially Full Course
+      - Part-Time Course
       required: true
-    - id: 12
+    - id: 11
       name: lash_technician_course_fee
       label: Lash Technician Course Fee
-      hint: null
+      hint: The fee for the course, as listed in the course description.
+      type: number
+      options: []
+      required: true
+    - id: 12
+      name: total_fees
+      label: Total Fees
+      hint: The full amount due, including any additional charges.
       type: number
       options: []
       required: true
     - id: 13
-      name: total_fees
-      label: Total Fees
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
       name: payment_method
       label: Payment Method
-      hint: null
-      type: select_multiple
+      hint: How you plan to pay the course fee.
+      type: select_one
       options:
       - Cash
       - Credit Card
       - PayPal
       required: true
-    - id: 15
+    - id: 14
       name: payment_date
       label: Payment Date
-      hint: null
+      hint: The date the payment was or will be made.
       type: date
       options: []
       required: true
-    - id: 16
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - Cash
-      - Credit Card
-      - PayPal
-      required: true
-    - id: 17
+    - id: 15
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Set by staff to show whether payment has cleared.
       type: select_one
       options:
       - Pending
       - Completed
-      required: true
-    - id: 18
+      required: false
+    - id: 16
       name: instructor_name
       label: Instructor Name
-      hint: null
+      hint: The instructor teaching your course, if you already know it.
       type: text
       options: []
-      required: true
-    - id: 19
-      name: instructors
-      label: Instructors
-      hint: null
-      type: select_multiple
-      options:
-      - Instructor 1
-      - Instructor 2
-      - Instructor 3
       required: false
-    - id: 20
+    - id: 17
       name: course_level
       label: Course Level
-      hint: null
+      hint: The level you are enrolling in.
       type: select_one
       options:
       - Beginner
       - Intermediate
       - Advanced
       required: true
-    - id: 21
+    - id: 18
       name: course_language
       label: Course Language
-      hint: null
+      hint: The language the course will be taught in.
       type: select_one
       options:
       - English
       - Spanish
       - French
       required: true
-    - id: 22
+    - id: 19
       name: total_classes
       label: Total Classes
-      hint: null
+      hint: The number of classes included in this course.
       type: number
       options: []
       required: true

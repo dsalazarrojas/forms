@@ -4,30 +4,23 @@ inputSchema:
     title: Sensory Evaluation Form
     pages:
     - id: 1
-      name: consumer_rating
-      label: Overall Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
       name: product_name
       label: Product Name
-      hint: null
+      hint: Enter the name of the product exactly as it appears on the label or packaging.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: product_description
-      label: Description
-      hint: null
+      label: Product Description
+      hint: In a few words, describe the product so reviewers can tell which item you tried.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: appearance
       label: Appearance
-      hint: null
+      hint: Rate how the product looks — its color, shape, and visual appeal.
       type: select_one
       options:
       - Very good
@@ -35,23 +28,11 @@ inputSchema:
       - Neutral
       - Bad
       - Very bad
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: taste
       label: Taste
-      hint: null
-      type: select_multiple
-      options:
-      - Very good
-      - Good
-      - Neutral
-      - Bad
-      - Very bad
-      required: false
-    - id: 6
-      name: smell
-      label: Smell
-      hint: null
+      hint: Rate the flavor of the product.
       type: select_one
       options:
       - Very good
@@ -59,11 +40,35 @@ inputSchema:
       - Neutral
       - Bad
       - Very bad
-      required: false
-    - id: 7
+      required: true
+    - id: 5
+      name: smell
+      label: Smell
+      hint: Rate the aroma of the product.
+      type: select_one
+      options:
+      - Very good
+      - Good
+      - Neutral
+      - Bad
+      - Very bad
+      required: true
+    - id: 6
       name: texture
       label: Texture
-      hint: null
+      hint: Rate the feel of the product, such as its crunchiness or creaminess.
+      type: select_one
+      options:
+      - Very good
+      - Good
+      - Neutral
+      - Bad
+      - Very bad
+      required: true
+    - id: 7
+      name: mouthfeel
+      label: Mouthfeel
+      hint: Rate how the product feels in your mouth while you eat it.
       type: select_one
       options:
       - Very good
@@ -73,9 +78,9 @@ inputSchema:
       - Very bad
       required: false
     - id: 8
-      name: mouthfeel
-      label: Mouthfeel
-      hint: null
+      name: presentation
+      label: Presentation
+      hint: Rate how the product is displayed or served.
       type: select_one
       options:
       - Very good
@@ -85,16 +90,21 @@ inputSchema:
       - Very bad
       required: false
     - id: 9
-      name: price
-      label: Price
-      hint: How much did you pay?
-      type: number
-      options: []
+      name: packaging
+      label: Packaging
+      hint: Rate the quality and convenience of the product's packaging.
+      type: select_one
+      options:
+      - Very good
+      - Good
+      - Neutral
+      - Bad
+      - Very bad
       required: false
     - id: 10
-      name: overall_impression
-      label: Overall Impression
-      hint: null
+      name: quality
+      label: Quality
+      hint: Rate the overall quality of the product.
       type: select_one
       options:
       - Very good
@@ -104,72 +114,21 @@ inputSchema:
       - Very bad
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      name: value
+      label: Value for Money
+      hint: Rate whether the product is worth what it costs.
+      type: select_one
+      options:
+      - Very good
+      - Good
+      - Neutral
+      - Bad
+      - Very bad
       required: false
     - id: 12
-      name: recommended
-      label: Recommended
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Neutral
-      required: false
-    - id: 13
-      name: would_recommend
-      label: Would you recommend
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Neutral
-      required: false
-    - id: 14
-      name: will_revisit
-      label: Will Revisit
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Neutral
-      required: false
-    - id: 15
-      name: rating
-      label: Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: quality
-      label: Quality
-      hint: On a scale of 1-100
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: presentation
-      label: Presentation
-      hint: null
-      type: select_multiple
-      options:
-      - Very good
-      - Good
-      - Neutral
-      - Bad
-      - Very bad
-      required: false
-    - id: 18
       name: service
       label: Service
-      hint: null
+      hint: If you tried this product in a store or restaurant, rate the service you received.
       type: select_one
       options:
       - Very good
@@ -178,71 +137,54 @@ inputSchema:
       - Bad
       - Very bad
       required: false
-    - id: 19
-      name: packaging
-      label: Packaging
-      hint: null
-      type: select_one
-      options:
-      - Very good
-      - Good
-      - Neutral
-      - Bad
-      - Very bad
-      required: false
-    - id: 20
-      name: value
-      label: Value
-      hint: null
-      type: select_one
-      options:
-      - Very good
-      - Good
-      - Neutral
-      - Bad
-      - Very bad
-      required: false
-    - id: 21
-      name: will_buy
-      label: Will Buy
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Neutral
-      required: false
-    - id: 22
-      name: would_recommend
-      label: Would Recommend
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Neutral
-      required: false
-    - id: 23
-      name: will_revisit
-      label: Will Revisit
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Neutral
-      required: false
-    - id: 24
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+    - id: 13
+      name: price
+      label: Price Paid
+      hint: How much did you pay for the product?
+      type: number
       options: []
       required: false
-    - id: 25
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
+    - id: 14
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate your overall experience with this product on a scale of 1 to 10, where 10 is excellent.
+      type: number
+      options: []
+      required: true
+    - id: 15
+      name: would_recommend
+      label: Would You Recommend This Product
+      hint: Tell us whether you would recommend this product to a friend or family member.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: true
+    - id: 16
+      name: will_buy
+      label: Would You Buy This Product Again
+      hint: Tell us whether you would purchase this product again in the future.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: false
+    - id: 17
+      name: will_revisit
+      label: Would You Visit This Store Again
+      hint: If you bought this product in a store or restaurant, tell us whether you would return.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: false
+    - id: 18
+      name: comments
+      label: Comments
+      hint: Share anything else that would help us improve this product, such as what you liked most or least.
+      type: note
       options: []
       required: false

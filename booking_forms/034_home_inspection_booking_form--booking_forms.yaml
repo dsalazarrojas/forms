@@ -4,92 +4,84 @@ inputSchema:
     title: Home Inspection Booking Form
     pages:
     - id: 1
-      name: user_details
-      label: User Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name as the booking contact for the inspection.
       type: text
       options: []
       required: true
     - id: 2
-      name: preferred_date
-      label: Preferred Date
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: We will send availability and report delivery details to this address.
+      type: email
       options: []
       required: true
     - id: 3
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you to confirm access to the property.
+      type: phone
       options: []
       required: true
     - id: 4
-      name: inspection_details
-      label: Inspection Details
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Full street address, city, and zip code of the home to be inspected.
       type: text
       options: []
       required: true
     - id: 5
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: property_type
+      label: Property Type
+      hint: Choose the type that best describes the property.
+      type: select_one
+      options:
+      - Single Family Home
+      - Condo
+      - Townhouse
+      - Multi-Family
+      - New Construction
+      required: true
     - id: 6
-      name: selected_option
-      label: Select Option
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: preferred_date
+      label: Preferred Inspection Date
+      hint: Choose your first-choice date. We will confirm availability.
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: selected_option
-      label: Another Select Option
-      hint: null
-      type: select_multiple
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred start time window.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Morning
+      - Afternoon
+      - Flexible
       required: false
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: inspection_type
+      label: Inspection Type
+      hint: Select the inspection scope you are requesting.
+      type: select_one
+      options:
+      - Standard Home Inspection
+      - Pre-Listing Inspection
+      - New Construction Phase
+      - Re-Inspection
+      required: true
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: square_footage
+      label: Approximate Square Footage
+      hint: Rough size helps estimate duration and fee. Enter a number, for example 1800.
+      type: number
       options: []
       required: false
     - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: home_address
-      label: Home Address
-      hint: null
+      name: additional_details
+      label: Additional Details
+      hint: Share age of home, access instructions, or specific concerns like roof or foundation.
       type: text
       options: []
-      required: true
-    - id: 12
-      name: selected_option
-      label: Select Option
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -1,61 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: matilda_jane_february_2022_pre_order_form
+    title: Matilda Jane February 2022 Pre-Order Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name so we can label your pre-order correctly.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name so we can label your pre-order correctly.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Provide a valid email so we can send your order confirmation and tracking updates.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
-      type: text
+      label: Phone Number
+      hint: Enter the phone number the shipping carrier can use if they have questions about delivery.
+      type: phone
       options: []
       required: true
     - id: 5
       name: order_date
-      label: order_date
-      hint: null
+      label: Pre-Order Date
+      hint: Select the date you are placing this pre-order.
       type: date
       options: []
       required: true
     - id: 6
-      name: quantity
-      label: quantity
-      hint: null
+      name: item_name
+      label: Item Name
+      hint: Enter the name of the piece you are pre-ordering from the collection.
       type: text
       options: []
       required: true
     - id: 7
-      name: shipping_cost
-      label: shipping_cost
-      hint: null
-      type: number
+      name: item_color
+      label: Color
+      hint: Select or enter the colorway of the item you are pre-ordering.
+      type: text
       options: []
       required: true
     - id: 8
+      name: item_size
+      label: Size
+      hint: Enter the size you want. Refer to the size chart in the product listing before ordering.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: quantity
+      label: Quantity
+      hint: Enter the number of items you want to pre-order.
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: shipping_cost
+      label: Shipping Cost
+      hint: Enter the shipping cost for this order, if it was quoted at checkout.
+      type: number
+      options: []
+      required: true
+    - id: 11
       name: shipping_cost_currency
-      label: shipping_cost_currency
-      hint: null
+      label: Shipping Cost Currency
+      hint: Select the currency for the shipping cost you entered.
       type: select_one
       options:
       - USD
@@ -64,58 +85,58 @@ inputSchema:
       - JPY
       - CNY
       required: true
-    - id: 9
+    - id: 12
       name: shipping_cost_tax
-      label: shipping_cost_tax
-      hint: null
-      type: select_multiple
+      label: Does the Shipping Cost Include Tax?
+      hint: Choose whether the shipping cost already includes tax.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - NA
+      - 'Yes'
+      - 'No'
+      - Not Applicable
       required: true
-    - id: 10
+    - id: 13
       name: shipping_method
-      label: shipping_method
-      hint: null
+      label: Shipping Method
+      hint: Select the shipping carrier you prefer for this pre-order.
       type: select_one
       options:
       - USPS
       - UPS
       - FedEx
       required: true
-    - id: 11
-      name: shipping_address
-      label: shipping_address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: shipping_postal_code
-      label: shipping_postal_code
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: shipping_city
-      label: shipping_city
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 14
-      name: shipping_state
-      label: shipping_state
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the street address where the order should be delivered.
       type: text
       options: []
       required: true
     - id: 15
+      name: shipping_city
+      label: Shipping City
+      hint: Enter the city for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: shipping_state
+      label: Shipping State or Province
+      hint: Enter the state or province for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: shipping_postal_code
+      label: Shipping Postal Code
+      hint: Enter the ZIP or postal code for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 18
       name: shipping_country
-      label: shipping_country
-      hint: null
+      label: Shipping Country
+      hint: Select the country where the order should be delivered.
       type: select_one
       options:
       - USA
@@ -123,73 +144,17 @@ inputSchema:
       - UK
       - Other
       required: true
-    - id: 16
-      name: order_notes
-      label: order_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_notes
-      label: customer_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: product_id
-      label: product_id
-      hint: null
-      type: number
-      options: []
-      required: true
     - id: 19
-      name: item_name
-      label: item_name
-      hint: null
+      name: order_notes
+      label: Order Notes
+      hint: Include anything else we should know about your order, such as gift wrapping or a delivery deadline.
       type: text
       options: []
-      required: true
+      required: false
     - id: 20
-      name: item_description
-      label: item_description
-      hint: null
+      name: customer_notes
+      label: Customer Notes
+      hint: Leave a note for the team if you have specific instructions or preferences for your order.
       type: text
       options: []
-      required: true
-    - id: 21
-      name: item_color
-      label: item_color
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: item_size
-      label: item_size
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: item_weight
-      label: item_weight
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: item_length
-      label: item_length
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: order_date
-      label: order_date
-      hint: null
-      type: date
-      options: []
-      required: true
+      required: false

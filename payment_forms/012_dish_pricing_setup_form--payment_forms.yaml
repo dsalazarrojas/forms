@@ -4,63 +4,61 @@ inputSchema:
     title: Dish Pricing Setup Form
     pages:
     - id: 1
-      name: menu_items
-      label: Menu Items
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      name: menu_item_name
+      label: Menu Item Name
+      hint: Enter the exact name of the dish as it appears on the menu.
+      type: text
+      options: []
+      required: true
     - id: 2
       name: effective_price
       label: Effective Price
-      hint: null
+      hint: Enter the new selling price as a number (for example, 12.50).
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: price_updates
-      label: Price Updates
-      hint: null
+      name: price_change_type
+      label: Price Change Type
+      hint: Why is this price being set or updated.
       type: select_one
       options:
-      - Update 1
-      - Update 2
-      - Update 3
-      - Update 4
-      - Update 5
-      required: false
+      - New Dish Introduction
+      - Ingredient Cost Change
+      - Seasonal Menu Change
+      - Promotion or Temporary Discount
+      - Routine Price Adjustment
+      required: true
     - id: 4
       name: price_update_frequency
-      label: Update Frequency
-      hint: null
+      label: Price Update Frequency
+      hint: How often this price should be reviewed or reapplied.
       type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
       - Yearly
+      - One-Time
       required: false
     - id: 5
       name: price_update_date
-      label: Price Update Date
-      hint: null
+      label: Price Effective Date
+      hint: The date this new price should take effect.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: price_update_time
-      label: Price Update Time
-      hint: null
+      label: Price Effective Time
+      hint: The time of day this price takes effect, if it matters for your venue.
       type: time
       options: []
       required: false
     - id: 7
       name: effective_price_currency
       label: Currency
-      hint: null
+      hint: The currency the price is quoted in.
       type: select_one
       options:
       - USD
@@ -68,18 +66,18 @@ inputSchema:
       - GBP
       - AUD
       - JPY
-      required: false
+      required: true
     - id: 8
       name: price_update_reason
       label: Price Update Reason
-      hint: null
+      hint: Optional notes explaining the change for your records (for example, a supplier increase).
       type: text
       options: []
       required: false
     - id: 9
-      name: menu_items_description
-      label: Menu Items Description
-      hint: null
+      name: menu_item_description
+      label: Menu Item Description
+      hint: Optional short description of the dish, useful when a menu has similar-sounding items.
       type: text
       options: []
       required: false

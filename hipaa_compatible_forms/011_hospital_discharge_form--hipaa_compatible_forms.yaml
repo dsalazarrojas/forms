@@ -6,24 +6,24 @@ inputSchema:
     - id: 1
       name: discharge_date
       label: Discharge Date
-      hint: null
+      hint: Enter the date the patient is being discharged.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: patient_id
       label: Patient ID
-      hint: Enter patient identification number
+      hint: Enter the patient's identification number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: physician_name
       label: Physician Name
-      hint: Enter name of attending physician
+      hint: Enter the name of the attending physician.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: discharge_time
       label: Discharge Time
@@ -34,10 +34,10 @@ inputSchema:
     - id: 5
       name: medical_condition
       label: Medical Condition
-      hint: null
+      hint: Enter a short description of the reason the patient was under care.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: discharge_status
       label: Discharge Status
@@ -58,14 +58,14 @@ inputSchema:
     - id: 8
       name: patient_name
       label: Patient Name
-      hint: Enter patient name
+      hint: Enter the patient's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: patient_address
       label: Patient Address
-      hint: null
+      hint: Enter the patient's home address for follow-up and records.
       type: text
       options: []
       required: false
@@ -93,7 +93,7 @@ inputSchema:
     - id: 13
       name: medication_allergies
       label: Medication Allergies
-      hint: null
+      hint: List any allergies the patient has to medications.
       type: text
       options: []
       required: false
@@ -107,17 +107,17 @@ inputSchema:
     - id: 15
       name: signature
       label: Signature of Discharging Provider
-      hint: Signature of discharging healthcare provider
+      hint: Sign with the name of the discharging healthcare provider to confirm the discharge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
       name: discharge_reason
       label: Discharge Reason
-      hint: Short reason for discharging patient
+      hint: Enter a short reason for discharging the patient.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
       name: discharge_location
       label: Discharge Location
@@ -135,22 +135,8 @@ inputSchema:
     - id: 19
       name: contact_address
       label: Contact Address
-      hint: null
+      hint: Enter the address of the patient's contact person.
       type: text
-      options: []
-      required: false
-    - id: 20
-      name: contact_phone
-      label: Contact Phone
-      hint: Phone number of contact person
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
       options: []
       required: false
     - id: 22

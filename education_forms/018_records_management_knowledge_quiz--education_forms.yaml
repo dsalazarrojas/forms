@@ -1,229 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: records_management_knowledge_quiz
+    title: Records Management Knowledge Check Quiz
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: This short quiz checks your grasp of records management basics after the training module. It usually takes under five minutes.
       type: note
       options: []
       required: false
     - id: 2
-      name: question_1
-      label: What is records management?
-      hint: null
+      name: role
+      label: Which Best Describes Your Role With Records?
+      hint: Pick the closest match.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - I create records as part of my everyday work
+      - I file or manage records for my team
+      - I am a records or information manager
+      - I work in IT or compliance
       required: true
     - id: 3
-      name: question_2
-      label: What is records management?
-      hint: null
-      type: select_multiple
+      name: what_is_record
+      label: Which Statement Best Defines a Record?
+      hint: Choose the single best answer.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Any document or data that provides evidence of business activity
+      - Only paper documents kept in filing cabinets
+      - Only emails flagged as important
+      - Only financial paperwork
       required: true
     - id: 4
-      name: question_3
-      label: How do you typically search for records?
-      hint: null
-      type: select_one
+      name: record_examples
+      label: Which Items Are Typically Considered Records?
+      hint: Select every item that qualifies.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
+      - An email approving a purchase
+      - A signed contract
+      - Meeting minutes
+      - A personal sticky note with reminders
+      - A report used to make a business decision
       required: true
     - id: 5
-      name: question_4
-      label: How often do you review your records?
-      hint: null
+      name: retention_meaning
+      label: What Does a Retention Schedule Tell You?
+      hint: Choose the single best answer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - How long to keep each type of record before archiving or disposing of it
+      - Where to physically store records
+      - Who is allowed to read a record
+      - What font to use for official documents
       required: true
     - id: 6
-      name: question_5
-      label: How confident are you with records management?
-      hint: null
+      name: disposal_practice
+      label: What Should Happen When a Record Passes Its Retention Date?
+      hint: Choose the single best answer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - It goes through the organization's approved disposal or archival process
+      - Anyone can delete it immediately
+      - It must be kept forever, just in case
+      - Only paper copies get shredded
       required: true
     - id: 7
-      name: question_6
-      label: How would you rate your experience with records management software?
-      hint: null
+      name: email_records
+      label: Can Business Emails Count as Records?
+      hint: Choose the most accurate answer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Yes, when they document business decisions or approvals
+      - No, emails never count as records
+      - Only if they are printed out
+      - Only emails still sitting in the inbox
       required: true
     - id: 8
-      name: question_7
-      label: How often do you use records management software?
-      hint: null
-      type: select_one
+      name: challenges
+      label: Which Challenges Do You Run Into Most Often?
+      hint: Select every challenge you experience regularly.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
+      - Finding the right file quickly
+      - Too many duplicate versions
+      - Unclear who owns which records
+      - Running out of storage space
+      - Colleagues not following filing procedures
       required: true
     - id: 9
-      name: question_8
-      label: What is your role in records management?
-      hint: null
+      name: confidence
+      label: How Confident Are You Applying Retention Rules to Your Own Work?
+      hint: Be honest — results shape future training.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      - Not sure what retention rules apply to me
       required: true
     - id: 10
-      name: question_9
-      label: What type of records do you typically manage?
-      hint: null
+      name: refresher_preference
+      label: How Often Would Refresher Training Help?
+      hint: Your preference, not a commitment.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Every quarter
+      - Once a year
+      - Only during onboarding
+      - Refresher training is not needed
       required: true
     - id: 11
-      name: question_10
-      label: How long have you been working with records management?
-      hint: null
+      name: digital_benefit
+      label: What Is the Biggest Benefit of Digitizing Paper Records?
+      hint: Choose the single best answer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Faster search and retrieval
+      - Less need for physical storage space
+      - Easier backup and disaster recovery
+      - All of the above
       required: true
     - id: 12
-      name: question_11
-      label: How confident are you that you know what constitutes a record?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 13
-      name: question_12
-      label: What are the consequences of not managing records properly?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 14
-      name: question_13
-      label: How important do you think records management is in the workplace?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 15
-      name: question_14
-      label: What are the benefits of effective records management?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 16
-      name: question_15
-      label: What are the risks of poor records management?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 17
-      name: question_16
-      label: What are the consequences of inadequate records management?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 18
-      name: question_17
-      label: How do you think records management training would benefit your organization?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 19
-      name: question_19
-      label: What are some common challenges you face in managing records?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 20
-      name: question_20
-      label: What steps do you take to prevent records loss or destruction?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 21
-      name: question_21
-      label: How do you maintain the integrity of records?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 22
-      name: question_22
-      label: What is the role of records management in digital transformation?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 23
-      name: question_23
-      label: What are the key factors that influence the effectiveness of records
-        management?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 24
-      name: question_24
-      label: How do you ensure that records management is integrated into your organization's
-        overall risk management strategy?
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 25
-      name: question_25
-      label: Is there anything else you would like to share about the quiz or records
-        management?
-      hint: null
+      name: comments
+      label: Anything Else You'd Like to Share?
+      hint: Comments about this quiz or records management where you work.
       type: text
       options: []
       required: false

@@ -1,177 +1,99 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: weekly_feedback_survey
+    title: Weekly Feedback Survey
     pages:
     - id: 1
-      name: survey_title
-      label: Weekly Feedback Survey
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: rating_1
-      label: Overall Experience
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 3
-      name: rating_2
-      label: Rate your experience with our services?
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: rating_3
-      label: Ease of Use
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: rating_4
-      label: Rate the quality of our services?
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 6
-      name: rating_5
-      label: How likely are you to recommend us?
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 7
-      name: feedback
-      label: Additional feedback
-      hint: null
+      name: ratings_section
+      label: Your Ratings
+      hint: Rate your experience this week on each of the questions below.
       type: note
       options: []
       required: false
+    - id: 2
+      name: overall_rating
+      label: Overall Experience
+      hint: How would you rate your overall experience with us this week?
+      type: select_one
+      options:
+      - Very Poor
+      - Poor
+      - Average
+      - Good
+      - Excellent
+      required: true
+    - id: 3
+      name: service_quality
+      label: Quality of Our Services
+      hint: How would you rate the quality of the services you received?
+      type: select_one
+      options:
+      - Very Poor
+      - Poor
+      - Average
+      - Good
+      - Excellent
+      required: true
+    - id: 4
+      name: ease_of_use
+      label: Ease of Use
+      hint: How easy was it to use our services or products?
+      type: select_one
+      options:
+      - Very Difficult
+      - Difficult
+      - Neutral
+      - Easy
+      - Very Easy
+      required: true
+    - id: 5
+      name: recommendation_likelihood
+      label: How Likely Are You to Recommend Us?
+      hint: How likely are you to recommend us to others?
+      type: select_one
+      options:
+      - Very Unlikely
+      - Unlikely
+      - Neutral
+      - Likely
+      - Very Likely
+      required: true
+    - id: 6
+      name: what_went_well
+      label: What Went Well
+      hint: Optional. Tell us what you appreciated about your experience.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: improvements
+      label: What Could We Improve?
+      hint: Optional. Suggest anything that could have been better.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: contact_details
-      label: Contact details
-      hint: null
+      name: additional_feedback
+      label: Additional Feedback
+      hint: Optional. Add any other comments or suggestions.
       type: text
       options: []
       required: false
     - id: 9
-      name: contact_details_email
-      label: Contact details Email
-      hint: null
+      name: follow_up_email
+      label: Email for Follow-Up
+      hint: Optional. Enter your email only if you would like us to contact you about your feedback.
       type: email
-      options: []
-      required: false
-    - id: 10
-      name: contact_details_phone
-      label: Contact details Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: contact_details_address
-      label: Contact details Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: contact_details_zip
-      label: Contact details Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_details_state
-      label: Contact details State
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: contact_details_country
-      label: Contact details Country
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: contact_details_company
-      label: Contact details Company
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: contact_details_job
-      label: Contact details Job
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: contact_details_position
-      label: Contact details Position
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: contact_details_department
-      label: Contact details Department
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: contact_details_floor
-      label: Contact details Floor
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: contact_details_room
-      label: Contact details Room
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: contact_details_city
-      label: Contact details City
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: contact_details_state
-      label: Contact details State
-      hint: null
-      type: text
       options: []
       required: false

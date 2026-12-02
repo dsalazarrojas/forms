@@ -1,183 +1,172 @@
 inputSchema:
   type: object
   properties:
-    title: small_business_fund_application_form
+    title: Small Business Fund Application
     pages:
     - id: 1
       name: business_info
-      label: Business Information
-      hint: null
+      label: Business Description
+      hint: Briefly describe what your business does, its main products or services, and who its customers are.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: business_type
-      label: Business Type
-      hint: null
+      label: Legal Structure
+      hint: Select the legal structure your business is registered as.
       type: select_one
       options:
-      - Small Business
-      - Medium Business
-      - Large Business
-      required: false
+      - Sole Proprietorship
+      - Partnership
+      - LLC (Limited Liability Company)
+      - Corporation
+      - Nonprofit
+      - Other
+      required: true
     - id: 3
       name: business_name
       label: Business Name
-      hint: null
+      hint: Enter the full legal name of your business exactly as it appears on your registration documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Contact Person
+      hint: Name of the person we should contact about this application, if different from the owner. Leave blank if the owner handles all communication.
       type: text
       options: []
       required: false
     - id: 5
       name: owner_info
-      label: Owner Information
-      hint: null
+      label: Owner Full Name
+      hint: Enter the full name of the business owner or primary applicant.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: business_details
-      label: Business Details
-      hint: null
-      type: text
+      label: Annual Revenue (USD)
+      hint: Approximate gross revenue for your most recent complete fiscal year. A close estimate is acceptable.
+      type: number
       options: []
       required: false
     - id: 7
       name: funding_details
-      label: Funding Details
-      hint: null
-      type: text
+      label: Amount Requested (USD)
+      hint: Enter the total funding amount you are applying for, rounded to whole dollars.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: financial_info
-      label: Financial Information
-      hint: null
+      label: Intended Use of Funds
+      hint: Describe how you plan to use the funds, for example equipment, inventory, hiring, or working capital.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: tax_id
-      label: Tax ID
-      hint: null
+      label: Tax ID (EIN)
+      hint: Enter your federal Employer Identification Number if you have one. Do not enter your Social Security number here.
       type: text
       options: []
       required: false
     - id: 10
       name: date_opened
-      label: Date Opened
-      hint: null
+      label: Date Business Opened
+      hint: Enter the date your business first opened or was officially registered.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: business_license
-      label: Business License
-      hint: null
+      label: Business License Number
+      hint: Enter the license or registration number issued by your city or state, if your business holds one.
       type: text
       options: []
       required: false
     - id: 12
       name: employee_count
       label: Employee Count
-      hint: null
+      hint: Enter your current total number of employees, combining full-time and part-time staff.
       type: number
       options: []
-      required: false
+      required: true
     - id: 13
       name: industry
       label: Industry
-      hint: null
+      hint: Enter the industry your business mainly operates in, such as retail, construction, or food service.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 15
       name: address_line1
-      label: Address Line 1
-      hint: null
+      label: Business Street Address
+      hint: Enter the street address of your main business location, including suite or unit number if applicable.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
       name: city
       label: City
-      hint: null
+      hint: Enter the city where your business is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
       name: state
       label: State
-      hint: null
+      hint: Enter the state where your business is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP Code
+      hint: Enter the ZIP code for your business address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
       name: owner_phone
-      label: Owner Phone
-      hint: null
+      label: Owner Phone Number
+      hint: Enter a phone number where the owner can be reached during business hours.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: owner_phone2
-      label: Owner Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 21
       name: business_phone
-      label: Business Phone
-      hint: null
+      label: Business Phone Number
+      hint: Enter the public phone number for your business, if it has one.
       type: text
       options: []
       required: false
     - id: 22
       name: business_email
       label: Business Email
-      hint: null
+      hint: Enter the email address where application updates and decisions should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 23
       name: owner_email
       label: Owner Email
-      hint: null
+      hint: Enter the owner's direct email address if it differs from the business email above.
       type: email
       options: []
       required: false
     - id: 24
       name: website
-      label: Website
-      hint: null
+      label: Website or Social Media
+      hint: Enter your business website or main social media page so reviewers can learn more about you.
       type: text
       options: []
       required: false
     - id: 25
       name: notes
-      label: Notes
-      hint: null
+      label: Application Notes
+      hint: Use this space for anything else that supports your application, such as recent growth, awards, or community involvement.
       type: note
       options: []
       required: false

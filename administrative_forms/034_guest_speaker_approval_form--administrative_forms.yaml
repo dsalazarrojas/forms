@@ -1,61 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: guest_speaker_approval_form
+    title: Guest Speaker Approval Form
     pages:
     - id: 1
-      name: guest_speaker_info
-      label: Guest Speaker Information
-      hint: null
+      name: speaker_full_name
+      label: Speaker Full Name
+      hint: Legal name of the proposed guest speaker.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: speaker_email
+      label: Speaker Email
+      hint: Best email to reach the speaker for coordination.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: speaker_phone
+      label: Speaker Phone
+      hint: Phone number for day-of-event contact (optional).
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: speaker_organization
+      label: Speaker Organization or Affiliation
+      hint: Company, university, or organization the speaker represents.
       type: text
       options: []
       required: false
     - id: 5
-      name: bio
-      label: Bio
-      hint: null
+      name: speaker_bio
+      label: Speaker Biography
+      hint: Brief bio (2-4 sentences) highlighting expertise relevant to the event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: accept_terms
-      label: Accept Terms
-      hint: null
+      name: talk_title
+      label: Talk or Workshop Title
+      hint: Proposed title of the talk or session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: speaker_image
-      label: Speaker Image
-      hint: null
+      name: talk_description
+      label: Talk Description
+      hint: Summary of the content, format (lecture, workshop, panel), and key takeaways.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: workshop_name
-      label: Workshop Name
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Event where the speaker would present.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: event_date
+      label: Event Date
+      hint: Date of the event or requested presentation date.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: requested_by
+      label: Requested By
+      hint: Name of the staff member or organizer submitting this request.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: speaker_materials_link
+      label: Speaker Materials Link
+      hint: Link to slides, website, or headshot if available (optional).
       type: text
       options: []
       required: false
+    - id: 12
+      name: approval_status
+      label: Approval Status
+      hint: Current review status for this request.
+      type: select_one
+      options:
+      - Pending review
+      - Approved
+      - Conditionally approved
+      - Not approved
+      required: false
+    - id: 13
+      name: terms_acknowledgment
+      label: Terms and Honorarium Acknowledgment
+      hint: Confirm the speaker has reviewed event terms, including honorarium, travel, and recording consent.
+      type: select_one
+      options:
+      - I acknowledge and agree
+      - Needs discussion
+      required: true

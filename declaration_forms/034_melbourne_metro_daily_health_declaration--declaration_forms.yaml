@@ -12,80 +12,80 @@
 inputSchema:
   type: object
   properties:
-    title: melbourne_metro_daily_health_declaration
+    title: Melbourne Metro Daily Health Declaration
     pages:
     - id: 1
       name: user_details
-      label: User Details
-      hint: null
+      label: Full Name
+      hint: Your full name as it appears on your roster or employee ID, so this declaration can be matched to your shift.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: travel_history
-      label: travel_history
-      hint: null
+      label: Areas Traveled Through In The Last 14 Days
+      hint: Include your usual commute. Select all that apply.
       type: select_multiple
       options:
-      - Melbourne
-      - Victoria
-      required: false
+      - Greater Melbourne
+      - Regional Victoria
+      - Interstate
+      - Overseas
+      - None Of The Above
+      required: true
     - id: 3
       name: health_status
-      label: Health Status
-      hint: null
+      label: Current Health Status
+      hint: How you are feeling right now, before starting your shift.
       type: select_one
       options:
       - Healthy
       - Unwell
       - Hospitalized
       - Isolated
-      required: false
+      required: true
     - id: 4
       name: symptoms
-      label: symptoms
-      hint: null
+      label: Symptoms You Are Experiencing
+      hint: List symptoms such as fever, cough, sore throat, or shortness of breath. Write "None" if you have no symptoms.
       type: text
       options: []
       required: false
     - id: 5
       name: contact_details
-      label: Contact Details
-      hint: null
-      type: select_multiple
-      options:
-      - Phone
-      - Email
-      required: false
-    - id: 6
-      name: location
-      label: Location
-      hint: null
+      label: Best Contact Number
+      hint: A phone number you can be reached on during your shift if follow-up is needed.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: location
+      label: Current Work Location
+      hint: The station, depot, or site where you are working today.
+      type: text
+      options: []
+      required: true
     - id: 7
       name: travel_companion_details
       label: Travel Companion Details
-      hint: null
+      hint: If you traveled to work with someone from another household, note their name and contact number. Leave blank if you traveled alone.
       type: text
       options: []
       required: false
     - id: 8
       name: other_symptoms
-      label: Other Symptoms
-      hint: null
+      label: Other Health Notes
+      hint: Anything else about your health or possible exposure that your supervisor should know. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 9
       name: declaration_status
       label: Declaration Status
-      hint: null
+      hint: Confirm the declaration you are making today. This should match your answers above.
       type: select_one
       options:
-      - Declared Healthy
-      - Declared Unhealthy
-      - Not Declared
-      - Declined To Answer
-      required: false
+      - I Declare I Am Fit For Duty
+      - I Declare I Am Unwell
+      - I Decline To Answer
+      required: true

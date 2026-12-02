@@ -1,40 +1,43 @@
-# home_management_checklist - Help Guide
+# Home Management Checklist — Help Guide
+
 ## Purpose
-This form is designed to collect information on various aspects of home management, helping you to have a better understanding of your household's daily activities, expenses, and other related details.
+This checklist turns household upkeep into a repeatable routine instead of a mental to-do list. Each round captures which cleaning jobs got done, whether key safety and maintenance checks were made, what supplies are running low, and where the household budget stands. It works for families, roommates, or a household manager who wants a dated record of what was handled and what slipped.
 
 ## How To Complete This Form
-1. Read through each page carefully and fill in the relevant sections.
-2. For each field, provide as much detail as possible.
-3. Ensure that all required fields are filled in, indicated by an asterisk (\*).
+
+1. Pick the cycle you are working through — weekly, monthly, or quarterly deep clean.
+2. Enter the start date of the period and your name.
+3. Mark each cleaning task done, skipped, or needing attention.
+4. Work through the three checks: air filter, smoke alarms, and leaks.
+5. Describe anything that needs repair in the maintenance notes.
+6. Tick every supply that should go on the shopping list.
+7. Record where the household bills stand this period.
+8. Set your top priorities for the next round and add any final notes.
 
 ## Field-by-Field Explanation
-* **General Info** (`1`, `text`, optional): This section is a brief overview of the household, including its location, size, and any notable features.
-* **Household Tasks** (`2`, `text`, optional): List the tasks that need to be completed on a daily or weekly basis, such as laundry, cooking, or cleaning.
-* **Maintenance Scheduling** (`3`, `text`, optional): Provide the schedule for any regular maintenance tasks, like cleaning, repairs, or maintenance checks.
-* **Maintenance Tasks** (`4`, `text`, optional): List any one-time or irregular maintenance tasks, like replacing a filter or fixing a leaky faucet.
-* **Household Expenses** (`5`, `text`, optional): Record any notable expenses for the household, such as utility bills, groceries, or entertainment costs.
-* **Household Members** (`6`, `text`, optional): List the names and ages of all household members.
-* **Household Pets** (`7`, `text`, optional): Describe any household pets, including their names, ages, and breeds.
-* **Household Equipment** (`8`, `text`, optional): List any notable household equipment, such as appliances, furniture, or fixtures.
-* **Household Furniture** (`9`, `text`, optional): Describe any notable furniture pieces, including their condition and location within the household.
-* **Household Decor** (`10`, `text`, optional): Describe any notable decorations, artwork, or other aesthetic elements in the household.
-* **Household Plants** (`11`, `text`, optional): List any household plants, including their names, types, and location within the household.
-* **Household Waste** (`12`, `text`, optional): Record any notable waste-related issues, such as recycling or trash disposal.
-* **Welcome** (`13`, `text`, optional): Write a welcome message for visitors or guests.
-* **Household Purpose** (`14`, `text`, optional): Describe the purpose or function of the household, such as a residence or office.
-* **Notes** (`15`, `text`, optional): Add any additional comments or notes about the household.
-* **Email** (`16`, `email`, optional): Enter a contact email address for the household.
-* **Phone** (`17`, `text`, optional): Enter a contact phone number for the household.
-* **Date** (`18`, `date`, optional): Record the current date.
-* **Time** (`19`, `time`, optional): Record the current time.
-* **Note** (`20`, `note`, optional): Add any additional notes or comments.
-* **Select One** (`21`, `select_one`, optional): Choose one option from the list, such as A, B, or C.
-* **Select Multiple** (`22`, `select_multiple`, optional): Choose multiple options from the list, such as A, B, C, D, or E.
-* **Integer** (`23`, `number`, optional): Enter a whole number, such as 1, 2, or 3.
-* **Decimal** (`24`, `number`, optional): Enter a decimal number, such as 3.14 or 0.5.
-* **Text** (`25`, `text`, optional): Enter any additional text information.
 
-## Tips
-* Be thorough when filling out this form to ensure accurate information.
-* If unsure about a field, try to provide the best information available.
-* This form is designed to be a snapshot of the current state of the household, so updates should be made regularly to reflect changes.
+* **What period does this checklist cover?** (choose one, required): Whether this round is the weekly routine, the monthly routine, or a quarterly deep clean.
+* **Period starting** (date, required): The first day of the week or month being tracked, so records sort chronologically.
+* **Completed by** (text, required): Who did the work, useful when several people share the household.
+* **Kitchen cleaned** (choose one, required): Counters wiped, sink empty, stovetop and appliances wiped down.
+* **Bathrooms cleaned** (choose one, required): Toilet, shower, sink, and mirrors scrubbed and toiletries restocked.
+* **Floors vacuumed and mopped** (choose one, optional): All main rooms, including under furniture where reachable.
+* **Laundry done** (choose one, optional): Washed, dried, and put away rather than left in baskets.
+* **Trash and recycling taken out** (choose one, optional): Bins emptied to the curb or collection point on schedule.
+* **Air filter checked** (choose one, optional): Pull the HVAC filter and judge whether it is still clean, needs replacing, or was skipped this round.
+* **Smoke alarm test** (choose one, optional): Press each alarm's test button; note any that do not sound or chirp for low battery.
+* **Water leak check** (choose one, optional): Look under sinks, around the water heater, and at appliance hoses for drips or dampness.
+* **Maintenance notes** (text, optional): What needs fixing, who you contacted, and when — so nothing gets reported twice or forgotten.
+* **Supplies running low** (choose any, optional): Everything that belongs on the next shopping list, from dish soap to trash bags.
+* **Household bills status** (choose one, optional): Whether rent or mortgage, utilities, insurance, and subscriptions are all paid, partly pending, or behind.
+* **Budget notes** (text, optional): Anything unusual this period, such as a large repair, a refund, or a bill that jumped.
+* **Top priorities for next period** (text, optional): The two or three things that must happen before the next checklist round.
+* **Additional notes** (text, optional): Anything else worth remembering about how the period went.
+
+## Before Publishing
+
+- Trim or extend the task list to match your actual home — drop tasks like yard work if they do not apply, and add ones that do.
+- Set the cadence deliberately: weekly for the cleaning items, monthly or quarterly for filter and alarm checks, so the form matches how often people will actually fill it in.
+- Follow your smoke and carbon monoxide alarm manufacturers' instructions for testing intervals; this checklist is a household reminder, not a substitute for professional inspections or landlord obligations in your lease or local housing codes.
+- Share the published form with everyone in the household and agree who owns each task, or the record will only reflect one person's rounds.
+- If you rent, separate the tasks that are your responsibility from those your landlord must handle before assigning them here.

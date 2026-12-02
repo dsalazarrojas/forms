@@ -1,33 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: farm_business_registration_form
+    title: Farm Business Registration Form
     pages:
     - id: 1
-      name: farm_business_form_1
-      label: enter_farm_name
-      hint: null
+      name: farm_name
+      label: Farm Name
+      hint: Legal or trading name of the farm business.
       type: text
       options: []
       required: true
     - id: 2
-      name: farm_business_address
-      label: enter_farm_address
-      hint: null
+      name: farm_address
+      label: Farm Address
+      hint: Street address of the farm's primary location.
       type: text
       options: []
       required: true
     - id: 3
-      name: farm_business_city
-      label: enter_farm_city
-      hint: null
+      name: farm_city
+      label: City
+      hint: City where the farm is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: farm_business_state
-      label: enter_farm_state
-      hint: null
+      name: farm_state
+      label: State
+      hint: State where the farm operates.
       type: select_one
       options:
       - AL
@@ -76,228 +76,78 @@ inputSchema:
       - WV
       - WI
       - WY
-      required: false
+      required: true
     - id: 5
-      name: farm_business_zip
-      label: enter_farm_zip
-      hint: null
+      name: farm_zip
+      label: ZIP Code
+      hint: ZIP code of the farm location.
       type: text
       options: []
       required: true
     - id: 6
-      name: farm_business_phone
-      label: enter_farm_phone
-      hint: null
+      name: farm_phone
+      label: Farm Phone
+      hint: Primary phone number for the farm business.
       type: text
       options: []
       required: true
     - id: 7
-      name: farm_business_email
-      label: enter_farm_email
-      hint: null
+      name: farm_email
+      label: Farm Email
+      hint: Contact email for registration correspondence.
       type: email
       options: []
       required: true
     - id: 8
-      name: farm_business_website
-      label: enter_farm_website
-      hint: null
+      name: farm_website
+      label: Farm Website
+      hint: Website URL if you have one; otherwise leave blank.
       type: text
       options: []
       required: false
     - id: 9
-      name: farm_business_fax
-      label: enter_farm_fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: farm_business_notes
-      label: farm_business_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: farm_business_type
-      label: what_kind_of_farm
-      hint: null
+      name: farm_type
+      label: Farm Type
+      hint: Check all categories that describe your operation.
       type: select_multiple
       options:
-      - Dairy
+      - Crop Production
       - Livestock
-      - Organic
-      - Aquaculture
+      - Dairy
       - Poultry
-      - Honey
-      - Vineyard
-      - Winery
-      - Orchard
-      - Beef
-      - Sheep
-      - Goat
-      - Pig
-      - Turkey
-      - Hemp
-      - Grass
-      - Aquaponic
-      - Honeydew
-      - Pomegranate
-      - Vine
-      - Fruit
-      - Vegetable
+      - Aquaculture
+      - Orchard or Vineyard
       - Greenhouse
-      - Farmers Market
-      - Farmers Coop
-      - Farmers Assn
-      - Farmers McCoy
-      - Farmers Mkt
-      - Farmers Mkt 2
-      - Farmers Mkt 3
-      - Farmers Mkt 4
-      - Farmers Mkt 5
-      - Farmers Mkt 6
-      - Farmers Mkt 7
-      - Farmers Mkt 8
-      - Farmers Mkt 9
-      - Farmers Mkt 10
-      - Farmers Mkt 11
-      - Farmers Mkt 12
-      - Farmers Mkt 13
-      - Farmers Mkt 14
-      - Farmers Mkt 15
-      - Farmers Mkt 16
-      - Farmers Mkt 17
-      - Farmers Mkt 18
-      - Farmers Mkt 19
-      - Farmers Mkt 20
-      - Farmers Mkt 21
-      - Farmers Mkt 22
-      - Farmers Mkt 23
-      - Farmers Mkt 24
-      - Farmers Mkt 25
-      - Farmers Mkt 26
-      - Farmers Mkt 27
-      - Farmers Mkt 28
-      - Farmers Mkt 29
-      - Farmers Mkt 30
-      - Farmers Mkt 31
-      - Farmers Mkt 32
-      - Farmers Mkt 33
-      - Farmers Mkt 34
-      - Farmers Mkt 35
-      - Farmers Mkt 36
-      - Farmers Mkt 37
-      - Farmers Mkt 38
-      - Farmers Mkt 39
-      - Farmers Mkt 40
-      - Farmers Mkt 41
-      - Farmers Mkt 42
-      - Farmers Mkt 43
-      - Farmers Mkt 44
-      - Farmers Mkt 45
-      - Farmers Mkt 46
-      - Farmers Mkt 47
-      - Farmers Mkt 48
-      - Farmers Mkt 49
-      - Farmers Mkt 50
+      - Organic
+      required: true
+    - id: 10
+      name: business_structure
+      label: Business Structure
+      hint: Legal structure of the farm business.
+      type: select_one
+      options:
+      - Sole Proprietorship
+      - Partnership
+      - LLC
+      - Corporation
+      - Cooperative
+      required: true
+    - id: 11
+      name: certifications
+      label: Certifications
+      hint: Check any certifications your farm currently holds.
+      type: select_multiple
+      options:
+      - USDA Organic
+      - Certified Naturally Grown
+      - GAP Certified
+      - None
+      - Other
       required: false
     - id: 12
-      name: farm_business_licenses
-      label: enter_farm_licenses
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Maybe
-      - Pending
-      - Required
-      - Optional
-      required: false
-    - id: 13
-      name: farm_business_certifications
-      label: enter_farm_certifications
-      hint: null
-      type: select_multiple
-      options:
-      - USDA
-      - NOP
-      - Organic
-      - Certified
-      - Non Certified
-      - 'Yes'
-      - 'No'
-      - Maybe
-      - Pending
-      - Required
-      - Optional
-      required: false
-    - id: 14
-      name: farm_business_insurance
-      label: enter_farm_insurance
-      hint: null
-      type: select_multiple
-      options:
-      - Insurance
-      - 'No'
-      - 'Yes'
-      - Maybe
-      - Pending
-      - Required
-      - Optional
-      required: false
-    - id: 15
-      name: farm_business_bankruptcy
-      label: enter_farm_bankruptcy
-      hint: null
-      type: select_multiple
-      options:
-      - Bankruptcy
-      - 'No'
-      - Maybe
-      - Pending
-      - Required
-      - Optional
-      required: false
-    - id: 16
-      name: farm_business_liability
-      label: enter_farm_liability
-      hint: null
-      type: select_multiple
-      options:
-      - Liability
-      - 'No'
-      - Maybe
-      - Pending
-      - Required
-      - Optional
-      required: false
-    - id: 17
-      name: farm_business_fines
-      label: enter_farm_fines
-      hint: null
-      type: select_multiple
-      options:
-      - Fines
-      - 'No'
-      - Maybe
-      - Pending
-      - Required
-      - Optional
-      required: false
-    - id: 18
-      name: farm_business_other
-      label: enter_farm_other
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any additional details about your farm operation.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: farm_business_notes2
-      label: enter_farm_notes2
-      hint: null
-      type: note
       options: []
       required: false

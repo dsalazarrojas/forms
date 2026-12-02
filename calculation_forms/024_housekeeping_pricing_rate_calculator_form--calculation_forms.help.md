@@ -1,41 +1,29 @@
-# housekeeping_pricing_rate_calculator_form - Help Guide
+# Housekeeping Service Rate Calculator — Help Guide
+
 ## Purpose
-This form is designed to calculate the pricing rate for housekeeping services. It will guide you through a series of questions and calculations to arrive at a final calculation result.
+This form produces a personalized rate estimate for professional housekeeping services before any money changes hands. Homeowners, renters, landlords, and short-term-rental hosts describe their property, choose a service type and add-ons, and receive an emailed estimate based on published base rates. It saves both sides the back-and-forth of phone quotes and lets customers compare service tiers side by side.
 
 ## How To Complete This Form
-1. Select the property details from the options provided.
-2. Choose the pricing rate from the options provided.
-3. Select the property size from the options provided.
-4. Enter the service duration.
-5. Review the calculation results.
+1. Describe the property, then pick the service type that matches your situation — standard upkeep, deep clean, move-out, turnover, or office.
+2. Choose your home size and bathroom count, and add estimated hours only if you know them.
+3. Select any add-on services and your preferred date, time, and frequency.
+4. Leave your name and email so the written estimate reaches you, plus anything we should know about access or scope.
 
 ## Field-by-Field Explanation
-* **Property Details** (`property_details`, `text`, required/optional): Enter a brief description of the property.
-* **Pricing Rate** (`pricing_rate`, `select_one`, true): Select the pricing rate that applies to your property details.
-* **Property Size** (`property_size`, `select_multiple`, true): Select the size of the property.
-* **Service Duration** (`service_duration`, `number`, true): Enter the duration of the service.
-* **Rate Calculator** (`rate_calculator`, `note`, true): This field is a note to guide you through the calculation process.
-* **Calculation Result** (`calculation_result`, `date`, false): This is the result of the calculation.
-* **Calculation Result 2** (`calculation_result_2`, `time`, false): This is another result of the calculation.
-* **Calculation Result 3** (`calculation_result_3`, `number`, false): This is yet another result of the calculation.
-* **Calculation Result 4** (`calculation_result_4`, `email`, false): This is the result of the calculation in email format.
-* **Calculation Result 5** (`calculation_result_5`, `text`, false): This is the final result of the calculation.
-* **Calculation Result 6** (`calculation_result_6`, `text`, false): This is another result of the calculation.
-* **Calculation Result 7** (`calculation_result_7`, `text`, false): This is yet another result of the calculation.
-* **Calculation Result 8** (`calculation_result_8`, `text`, false): This is the result of the calculation.
-* **Calculation Result 9** (`calculation_result_9`, `text`, false): This is another result of the calculation.
-* **Calculation Result 10** (`calculation_result_10`, `text`, false): This is the final result of the calculation.
-* **Calculation Result 11** (`calculation_result_11`, `text`, false): This is another result of the calculation.
-* **Calculation Result 12** (`calculation_result_12`, `text`, false): This is yet another result of the calculation.
-* **Calculation Result 13** (`calculation_result_13`, `text`, false): This is the result of the calculation.
-* **Calculation Result 14** (`calculation_result_14`, `text`, false): This is another result of the calculation.
-* **Calculation Result 15** (`calculation_result_15`, `text`, false): This is the final result of the calculation.
-* **Calculation Result 16** (`calculation_result_16`, `text`, false): This is another result of the calculation.
-* **Calculation Result 17** (`calculation_result_17`, `text`, false): This is yet another result of the calculation.
-* **Calculation Result 18** (`calculation_result_18`, `text`, false): This is the result of the calculation.
-* **Calculation Result 19** (`calculation_result_19`, `text`, false): This is another result of the calculation.
-* **Calculation Result 20** (`calculation_result_20`, `text`, false): This is the final result of the calculation.
+* **Property Address or Description** — Where the service happens; a neighborhood description is enough until booking.
+* **Service Type** — Standard, deep, move-in/move-out, post-construction, vacation rental turnover, or office cleaning.
+* **Home Size** — Bedroom count band from studio to 5+, the main driver of the base rate.
+* **Number of Bathrooms** — Full and half baths combined; more bathrooms means more time.
+* **Estimated Service Hours** — Your own expectation of duration; blank is fine, we will estimate it.
+* **How Your Estimate Is Calculated** — Explains the formula so the numbers in your quote are never a surprise.
+* **Cleaning Frequency** — One-time or recurring; recurring schedules unlock discounted per-visit rates.
+* **Add-On Services** — Oven, fridge, windows, laundry, pet hair, balcony, or none.
+* **Preferred Service Date** — Your ideal first visit date, subject to availability.
+* **Preferred Arrival Time** — Approximate arrival window you want.
+* **Your Name** — Who the quote is addressed to.
+* **Email Address** — Where the itemized estimate is sent.
+* **Phone Number** — Optional fast channel for day-of coordination.
+* **Special Instructions** — Access notes, pets, parking, or areas to skip. Do not include door codes here.
 
-## Tips
-* Please ensure that you have filled out all required fields before submitting the form.
-* If you are unsure about any of the options, please refer to the form's title or contact your administrator.
+## Before publishing
+Keep the underlying base rates behind this calculator synchronized with your current price sheet — an estimator that drifts from real prices generates complaints at booking time, not bookings. State clearly on the results page that the figure is a non-binding estimate and that final pricing follows a walkthrough or photo review, especially for move-out and post-construction jobs where scope varies wildly. Publish your travel-fee zones, supply charges, and cancellation window alongside the form so estimates can be compared fairly against competitors. Never collect door codes, alarm codes, or key locations through this form — those belong in a secure booking system after a job is confirmed. This tool provides pricing estimates only; it does not constitute a contract, and services are performed under your signed service agreement and insurance coverage, not under this form.

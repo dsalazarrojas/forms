@@ -1,125 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: film production intake form
+    title: Film Production Intake Form
     pages:
     - id: 1
-      name: project_details
-      label: project details
-      hint: null
+      name: production_company
+      label: Production Company
+      hint: The company behind the project. Independent producers may write "Independent".
       type: text
       options: []
       required: true
     - id: 2
-      name: crew_availability
-      label: crew availability
-      hint: Select all relevant crew members
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: budget_estimates
-      label: budget estimates
-      hint: Enter budget in dollars
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: filming_locations
-      label: filming locations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: filming_dates
-      label: filming dates
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: filming_times
-      label: filming times
-      hint: Select start time
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 7
-      name: notes
-      label: notes
-      hint: null
+      name: project_lead
+      label: Project Lead
+      hint: The person we contact about logistics, permits, and scheduling.
       type: text
       options: []
       required: true
-    - id: 8
+    - id: 3
       name: email
-      label: email
-      hint: Email for communication
+      label: Email Address
+      hint: Where we send availability, quotes, and next steps.
       type: email
       options: []
       required: true
-    - id: 9
+    - id: 4
       name: phone
-      label: phone
-      hint: Phone number for communication
+      label: Phone Number
+      hint: A direct line to the project lead during business hours.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: production_type
+      label: Production Type
+      hint: What kind of production you are planning.
+      type: select_one
+      options:
+      - Feature Film
+      - TV Series
+      - Commercial
+      - Music Video
+      - Documentary
+      - Student Film
+      - Photo Shoot
+      - Other
+      required: true
+    - id: 6
+      name: project_details
+      label: Project Overview
+      hint: Two or three sentences on what you are shooting and what your scenes need from our spaces.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: filming_locations
+      label: Spaces Needed
+      hint: Select every space you expect to use; adjust after the site visit if needed.
+      type: select_multiple
+      options:
+      - Sound Stage
+      - Backlot / Exterior Grounds
+      - Office Interior
+      - Industrial / Warehouse Space
+      - Rooftop
+      - Street Or On-Location
+      required: true
+    - id: 8
+      name: crew_availability
+      label: Departments On Site
+      hint: Which departments will be working at the location, so we can plan access and safety coverage.
+      type: select_multiple
+      options:
+      - Direction / Production
+      - Camera
+      - Sound
+      - Lighting / Grip
+      - Art / Set Dressing
+      - Wardrobe / Makeup
+      - Stunts / SFX
+      required: false
+    - id: 9
+      name: filming_dates
+      label: Filming Date Range
+      hint: First and last planned day of filming, plus prep or strike days if you need them.
       type: text
       options: []
       required: true
     - id: 10
-      name: project_lead
-      label: project lead
-      hint: Name of project lead
+      name: filming_times
+      label: Typical Shooting Window
+      hint: The hours you expect to work each day, e.g. "07:00–19:00" or "overnight exteriors".
       type: text
       options: []
       required: true
     - id: 11
-      name: production_company
-      label: production company
-      hint: Name of production company
-      type: text
+      name: budget_estimates
+      label: Estimated Budget (USD)
+      hint: A rough total production budget in US dollars helps us match spaces and services to your level.
+      type: number
       options: []
       required: true
     - id: 12
-      name: production_type
-      label: production type
-      hint: Type of production
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
       name: project_notes
-      label: project notes
-      hint: null
+      label: Additional Notes And Links
+      hint: Special requirements, treatment or reel links, expected crew size, parking needs, or anything else we should know.
       type: text
       options: []
-      required: true
-    - id: 14
-      name: production_notes
-      label: production notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: submission_date
-      label: submission date
-      hint: Submission date
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: submission_time
-      label: submission time
-      hint: Submission time
-      type: time
-      options: []
-      required: true
+      required: false

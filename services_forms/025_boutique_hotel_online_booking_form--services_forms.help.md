@@ -58,3 +58,10 @@ The Boutique Hotel Online Booking Form is designed to collect essential informat
 
 * Double-check your submission before submitting to ensure all required fields are filled.
 * If you have any doubts or questions, please contact us to ensure a smooth and enjoyable stay.
+
+## Before Publishing
+
+* **Guest privacy**: This form collects guest names, contact details, home address, and payment preferences. Make sure your privacy policy covers how you store and use this data, and only share it with the staff members who need it to complete the reservation.
+* **Payment method is a preference, not a charge**: The Payment Method field records how the guest plans to pay. It does not authorize a payment or collect card details, so be clear on your site that this form is a booking request and the actual charge happens at checkout or on arrival.
+* **Accessibility requests**: The Accessibility Needs field captures real accommodation requests such as wheelchair access or grab bars. Confirm those room features are actually available at your property before you accept a booking that depends on them, so you never over-promise in a confirmation.
+* **Keep policies in sync**: The Terms and Conditions and Cancellation Policy acknowledgments reference your official policies. Review them before publishing so the wording matches your current cancellation and deposit rules — a guest who agreed to different terms than you actually enforce can dispute the booking.

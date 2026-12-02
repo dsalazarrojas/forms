@@ -1,36 +1,44 @@
-# hr_analytics_consultation_request_form - Help Guide
+# HR Analytics Consultation Request - Help Guide
+
 ## Purpose
-The purpose of this form is to request an analytics consultation with our team. This will help us understand your specific needs and schedule a consultation to discuss further.
+This form requests a one-on-one consultation with our HR analytics team. It is built for HR managers, people operations leads, and business owners who want help turning workforce data into practical decisions. It collects your contact details, a short description of the questions you want your HR data to answer, and your scheduling preferences. We use your answers to assign the right consultant and arrive at the call prepared.
 
 ## How To Complete This Form
-To complete this form, simply fill in the requested information, and we'll be in touch with you to confirm your consultation.
+Fill in your name and email, describe your analytics needs in a sentence or two, and add a preferred date and time if you have one. Only the four required fields must be completed before you can submit; everything else is optional. Most people finish in under five minutes.
 
 ## Field-by-Field Explanation
+
 ### First Name
- * **First Name** (`First Name`, text, optional): Please enter your full first name.
+ * **First Name** (`First Name`, text, required): Your first name, so we know who to address when we reply.
 
 ### Last Name
- * **Last Name** (`Last Name`, text, optional): Please enter your full last name.
+ * **Last Name** (`Last Name`, text, required): Your last name, so we can greet you correctly on the consultation call.
 
 ### Contact Number
- * **Contact Number** (`Contact Number`, text, optional): Please enter your contact number to ensure we can reach you to schedule the consultation.
+ * **Contact Number** (`Contact Number`, text, optional): A phone number lets us reach you quickly if there is a scheduling conflict. Email alone is fine if you prefer.
 
 ### Email
- * **Email** (`Email`, email, optional): Please enter your email address so we can reach you for further instructions or to provide updates.
+ * **Email** (`Email`, email, required): We send your confirmation and consultation details to this address, so double-check it before submitting.
 
 ### Analytics Needs
- * **Analytics Needs** (`Analytics Needs`, text, optional): Describe your specific analytics needs or questions, and we'll tailor the consultation to address them.
+ * **Analytics Needs** (`Analytics Needs`, text, required): Describe what you want your HR data to answer, such as turnover trends, hiring funnel metrics, absence patterns, or headcount planning. The more specific you are, the better prepared your consultant will be.
 
 ### Preferred Date
- * **Preferred Date** (`Preferred Date`, date, optional): If you have a specific date in mind for the consultation, please enter it here. If not, we'll contact you to schedule a date that suits you.
+ * **Preferred Date** (`Preferred Date`, date, optional): Pick a date that suits you and we will do our best to accommodate it. If you leave this blank, we will propose times after reviewing your request.
 
 ### Preferred Time
- * **Preferred Time** (`Preferred Time`, time, optional): If you have a specific time in mind for the consultation, please enter it here. If not, we'll contact you to schedule a time that suits you.
+ * **Preferred Time** (`Preferred Time`, time, optional): Include your time zone if you are outside our standard business hours so the proposed slot works for both sides.
 
 ### Additional Information
- * **Additional Information** (`Additional Information`, text, optional): If there's anything else you'd like to share about your consultation, please let us know in the "Additional Information" field.
+ * **Additional Information** (`Additional Information`, text, optional): Anything else that helps us prepare, such as the HR or payroll systems you use, your approximate team size, or whether other stakeholders will join the call.
 
 ## Tips
-* Be sure to check your email and contact number for updates and confirmations from our team.
-* If you have any issues or concerns, don't hesitate to contact us.
-* Please note that we'll contact you to confirm your consultation details once we receive your request.
+* Check that your email address is correct; confirmations and rescheduling notices go there.
+* Submit one request per organization so we can route it to a single consultant.
+* Expect a reply within two business days confirming the time or proposing alternatives.
+
+## Before Publishing
+* State plainly on the page whether the consultation is free or paid; this form does not communicate pricing and submitters will ask.
+* Link your privacy policy next to the submit button. This form collects personal contact details, and visitors will expect to know how they are stored.
+* Tell submitters not to include confidential employee records (names paired with salaries, medical details, disciplinary files) in the free-text fields. Those belong in the consultation itself, shared through channels your organization controls.
+* Review the Analytics Needs hint and adjust the example topics to the services your team actually offers, and set up the confirmation email so submitters know when to expect contact.

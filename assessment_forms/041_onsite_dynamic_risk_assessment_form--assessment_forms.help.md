@@ -1,29 +1,29 @@
-# onsite_dynamic_risk_assessment_form - Help Guide
+# Onsite Dynamic Risk Assessment Form - Help Guide
+
 ## Purpose
-The onsite dynamic risk assessment form is a tool used to evaluate and document potential risks associated with a site or location. This form helps assessors gather and record relevant information about the risks present at the site, enabling informed decision-making and risk management.
+
+This form supports a quick, point-in-time risk check by the person accountable for safety at a specific location and task. It is used by site supervisors, event leads, or field staff to name the hazard they see, judge likelihood and consequence before and after controls, and record what must be done right now to make the work safe. The completed form creates a time-stamped record of the decision to proceed, proceed with controls, or stop work.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the form's purpose and the site's specific context before starting.
-2. Ensure you have all necessary information and resources readily available.
-3. Complete the form by answering each question accurately and thoroughly.
-4. Select the relevant risk level, probability, and consequence for each identified risk.
-5. Provide clear and concise text explanations for the risk prevention and onsite dynamic risk fields.
-6. Review and submit the completed form.
+Complete the form onsite before the task starts or as soon as conditions change, while you can still see the hazard. Identify the site, date, and task first, describe one hazard per form submission, then rate likelihood and consequence, note existing controls, and write the specific additional actions, owner, and residual risk. End by making an explicit can-proceed decision and do not start work if you mark stop.
 
 ## Field-by-Field Explanation
-* **onsite_header** (`onsite_header`, `note`, required: false): This is a placeholder note field to add any additional context or information about the site.
-* **onsite_dynamic_risk_assessment_form_header** (`onsite_risk_assessment_form_header`, `text`, required: false): This field is used to add a header or title for the risk assessment form.
-* **onsite_risk_level** (`onsite_risk_level`, `select_one`, required: false): Select one of the three options: Low, Medium, or High, to indicate the level of risk associated with the site.
-* **onsite_risk_probability** (`onsite_risk_probability`, `number`, required: false): Enter a numeric value between 0 and 100 to indicate the probability of the risk occurring.
-* **onsite_risk_probability_frequency** (`onsite_risk_probability_frequency`, `select_multiple`, required: false): Select one or multiple options (Low, Medium, High) to indicate how often the risk is expected to occur.
-* **onsite_risk_consequence** (`onsite_risk_consequence`, `select_one`, required: false): Select one of the three options: Low, Medium, or High, to indicate the severity of the risk's consequence.
-* **onsite_risk_prevention** (`onsite_risk_prevention`, `text`, required: false): Provide a clear and concise explanation of the measures that can be taken to prevent the risk from occurring.
-* **onsite_dynamic_risk** (`onsite_dynamic_risk`, `note`, required: false): This field is used to provide a summary of the identified risks and their associated details.
-* **onsite_recommendations** (`onsite_recommendations`, `text`, required: false): Enter any recommendations or suggested actions to mitigate or address the identified risks.
 
-## Tips
-- Be thorough and accurate when assessing and documenting risks.
-- Use clear and concise language in the risk prevention and onsite dynamic risk fields.
-- Review and update the form regularly to reflect any changes or updates in the site's risk profile.
+* **Site Name or Location** (`site_name`, text, required): Where the work is happening; be specific enough for another person to find the spot.
+* **Assessment Date** (`assessment_date`, date, required): Date of this dynamic check, not the project start date.
+* **Assessor Name** (`assessor_name`, text, required): Person making the judgment and accountable for the decision.
+* **Task or Activity Being Assessed** (`task_description`, text, required): What is being done right now, for example unloading deliveries at the north entrance.
+* **Hazard Identified** (`hazard_identified`, text, required): One clear hazard per form; submit a separate form for each distinct hazard.
+* **Risk Level Before Controls** (`risk_level`, select_one, required): Overall rating before new controls.
+* **Likelihood of Harm** (`likelihood`, select_one, required): How likely harm is without further action.
+* **Consequence if Harm Occurs** (`consequence`, select_one, required): Worst realistic outcome, not the most optimistic one.
+* **Existing Controls in Place** (`controls_in_place`, text, optional): Barriers, procedures, or PPE already in use.
+* **Additional Actions Required** (`additional_actions`, text, required): Concrete steps to be taken immediately, with enough detail to verify completion.
+* **Action Owner** (`action_owner`, text, optional): Person responsible for the additional actions by name, not just a role.
+* **Residual Risk After Actions** (`residual_risk`, select_one, optional): Expected risk once the additional actions are done.
+* **Can Work Proceed?** (`can_proceed`, select_one, required): Explicit go, go-with-controls, or stop decision.
+
+## Before publishing
+
+This form captures a judgment made with the information available at the time and does not certify that a site is safe, compliant with any health and safety regulation, or free from liability. It is not a substitute for a formal risk assessment, method statement, or advice from a qualified safety professional, and the rating scales must be calibrated to your organization's risk matrix before use. Require that stop-work decisions are respected without penalty, that forms are retained per your safety-management policy, and that supervisors are trained to recognize when conditions exceed this dynamic check and a full reassessment is needed. Customize hazard examples and action-owner requirements to match your sector's hazards.

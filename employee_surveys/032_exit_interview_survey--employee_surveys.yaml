@@ -1,185 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: exit_interview_survey
+    title: Employee Exit Interview Survey
     pages:
     - id: 1
       name: introduction
       label: Welcome to the Exit Interview Survey
-      hint: null
+      hint: Thank you for taking the time to share your experience. Your honest feedback helps us improve the workplace; your individual responses stay confidential.
       type: note
       options: []
       required: false
     - id: 2
-      name: employee_info
-      label: Employee Information
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: reason_for_leaving
-      label: Reason for Leaving
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Your full name, used only to match this interview to your employee record.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: job_title
       label: Job Title
-      hint: null
+      hint: The title of the position you are leaving.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: department
+      label: Department
+      hint: The department or team you currently work in.
       type: text
       options: []
       required: false
     - id: 5
       name: supervisor_name
       label: Supervisor Name
-      hint: null
+      hint: The name of the person you report to, so we can route trends correctly without naming you.
       type: text
       options: []
       required: false
     - id: 6
-      name: feedback
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: suggestions
-      label: Suggestions for Improvement
-      hint: null
-      type: select_multiple
+      name: length_of_employment
+      label: How Long Did You Work Here?
+      hint: Pick the range that best describes your tenure.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
+      - Less than 1 year
+      - 1 to 2 years
+      - 3 to 5 years
+      - More than 5 years
+      required: true
+    - id: 7
+      name: reason_for_leaving
+      label: Main Reason for Leaving
+      hint: The primary reason you decided to leave the organization.
+      type: select_one
+      options:
+      - Better compensation
+      - Career advancement
+      - Work-life balance
+      - Job responsibilities
+      - Management
+      - Personal or family relocation
+      - Retirement
+      required: true
     - id: 8
-      name: recommendations
-      label: Recommendations for Future Improvements
-      hint: null
+      name: reason_details
+      label: More About Your Reason
+      hint: Add any detail that helps us understand what motivated your decision.
       type: text
       options: []
       required: false
     - id: 9
-      name: open_ended_comments
-      label: Open-Ended Comments
-      hint: null
+      name: feedback
+      label: Feedback on Your Experience
+      hint: Describe what it was like to work here, what worked well, and what stood out.
       type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: suggestions
+      label: Suggestions for Improvement
+      hint: Select the areas where the organization should focus.
+      type: select_multiple
+      options:
+      - Compensation and benefits
+      - Management and leadership
+      - Career growth
+      - Work environment
+      - Culture
+      - Onboarding and training
+      required: true
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: open_ended_comments
+      label: Open-Ended Comments
+      hint: Anything else you may want to share about your time at the company.
       type: text
       options: []
       required: false
     - id: 12
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: would_recommend
+      label: Would You Recommend?
+      hint: Would you recommend this organization as a good place to work?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Maybe
+      required: true
     - id: 13
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: email
+      label: Email
+      hint: Optional. Include if you would like HR to follow up with you about your feedback.
+      type: email
       options: []
       required: false
     - id: 14
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: assigned_to
-      label: Assigned to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: assigned_by
-      label: Assigned By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: submitted_date
-      label: Submitted Date
-      hint: null
+      label: Submission Date
+      hint: The date you complete this survey.
       type: date
-      options: []
-      required: false
-    - id: 19
-      name: status
-      label: Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: attachment
-      label: Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: attachment_description
-      label: Attachment Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: attachment_name
-      label: Attachment Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_id_1
-      label: Form ID 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_id_2
-      label: Form ID 2
-      hint: null
-      type: text
       options: []
       required: false

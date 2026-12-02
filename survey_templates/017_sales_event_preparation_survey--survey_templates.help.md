@@ -1,98 +1,31 @@
-</thinking>
-
 # Sales Event Preparation Survey - Help Guide
 
 ## Purpose
 
-This survey is designed to help assess the preparation status of sales events. It is intended for sales teams to provide information on the readiness of their events, allowing for better planning and resource allocation.
+This survey captures how ready a sales event is in the days before launch. It is completed by sales managers or event coordinators to report event details, team ownership, readiness ratings, and priority resource gaps. Leadership uses the responses to reallocate staff, inventory, or marketing support before the event date.
 
 ## How To Complete This Form
 
-1. Please fill out the form with the required information for the sales event you are preparing.
-2. Select the correct options for each field based on your knowledge and experience with the event.
-3. Answer all required fields, as indicated by the asterisk (\*) symbol.
+1. Enter the basic event details — name, date, venue, team, manager, and coordinator — so the response can be matched to the correct event.
+2. Rate overall readiness on the 1–10 scale and briefly explain what is solid and what still needs work in the text field below it.
+3. Select the single priority resource area that needs the most help and describe what is needed, then set the planning status. Use the final comments field for risks or questions.
 
 ## Field-by-Field Explanation
 
-* **sales_event_preparation_survey** (Text)
-	+ Enter a brief description of the sales event.
-	+ This field is not required.
-* **event_id** (Number)
-	+ Enter the unique identifier for the sales event.
-	+ This field is required.
-* **event_name** (Text)
-	+ Enter the name of the sales event.
-	+ This field is not required.
-* **event_date** (Date)
-	+ Enter the date of the sales event.
-	+ This field is required.
-* **event_time** (Time)
-	+ Enter the time of the sales event.
-	+ This field is not required.
-* **event_venue** (Text)
-	+ Enter the location or venue of the sales event.
-	+ This field is not required.
-* **sales_team** (Select One)
-	+ Select the sales team involved in the event.
-	+ Options: Team A, Team B, Team C.
-	+ This field is not required.
-* **sales_manager** (Text)
-	+ Enter the name of the sales manager responsible for the event.
-	+ This field is not required.
-* **event_coordinator** (Text)
-	+ Enter the name of the event coordinator.
-	+ This field is not required.
-* **sales_event_readiness** (Text)
-	+ Enter a brief description of the sales event's readiness.
-	+ This field is not required.
-* **sales_event_readiness_scale** (Number)
-	+ Enter a number between the minimum and maximum values to indicate the sales event's readiness.
-	+ Options: 0-100.
-	+ This field is not required.
-* **sales_event_readiness_scale_max** (Number)
-	+ Enter the maximum value for the sales event's readiness scale.
-	+ This field is not required.
-* **sales_event_readiness_scale_min** (Number)
-	+ Enter the minimum value for the sales event's readiness scale.
-	+ This field is not required.
-* **sales_event_readiness_scale_comment** (Text)
-	+ Enter a comment for the sales event's readiness scale.
-	+ This field is not required.
-* **priority_resources** (Select One)
-	+ Select the priority level of resources required for the event.
-	+ Options: High, Low, Medium.
-	+ This field is required.
-* **resource_allocation** (Text)
-	+ Enter a brief description of the resource allocation plan.
-	+ This field is not required.
-* **resource_allocation_max** (Number)
-	+ Enter the maximum value for the resource allocation.
-	+ This field is not required.
-* **resource_allocation_min** (Number)
-	+ Enter the minimum value for the resource allocation.
-	+ This field is not required.
-* **resource_allocation_comment** (Text)
-	+ Enter a comment for the resource allocation.
-	+ This field is not required.
-* **event_planning_status** (Select One)
-	+ Select the status of the event planning.
-	+ Options: In Progress, Completed, Not Started.
-	+ This field is required.
-* **sales_event_readiness_score** (Number)
-	+ Enter a score for the sales event's readiness.
-	+ Options: 0-100.
-	+ This field is not required.
-* **sales_event_readiness_score_comment** (Text)
-	+ Enter a comment for the sales event's readiness score.
-	+ This field is not required.
-* **event_planning_status_comment** (Text)
-	+ Enter a comment for the event planning status.
-	+ This field is not required.
-* **sales_event_readiness_scale_comment** (Text)
-	+ Enter a comment for the sales event's readiness scale.
-	+ This field is not required.
-* **resource_allocation_comment** (Text)
-	+ Enter a comment for the resource allocation.
-	+ This field is not required.
+* **Sales Event Name** (`event_name`, text, required): Official name of the promotion, trunk show, or sales event.
+* **Event Date** (`event_date`, date, required): Scheduled calendar date of the event.
+* **Event Start Time** (`event_time`, time, optional): Planned start time (e.g., 09:00). Leave blank for all-day events.
+* **Event Venue or Location** (`event_venue`, text, required): Physical store, hall, or online platform where customers will attend.
+* **Responsible Sales Team** (`sales_team`, select_one, required): Choose Retail, Corporate, Field Sales, or Cross-Team Collaboration — the group owning execution.
+* **Sales Manager Name** (`sales_manager`, text, required): Manager accountable for readiness and final sign-off.
+* **Event Coordinator Name** (`event_coordinator`, text, optional): Day-of point person; leave blank if the manager is also coordinating.
+* **Overall Readiness Rating** (`readiness_rating`, select_one, required): 1 (not started) through 10 (fully ready). Pick the number that best reflects today.
+* **What Is Most Ready and What Still Needs Work?** (`readiness_details`, text, optional): 2–3 sentences — name one strength and one gap (e.g., "Staff trained, still waiting on signage").
+* **Priority Resource Needs** (`priority_resources`, select_one, required): The single category needing most attention — staffing, inventory, marketing, technology/POS, or venue/logistics.
+* **Resource Details** (`resource_details`, text, optional): Concrete need for the area above (e.g., "Two additional cashiers for Saturday peak").
+* **Planning Status** (`planning_status`, select_one, required): Not Started, In Progress — On Track, In Progress — At Risk, or Completed — Ready to Launch.
+* **Additional Comments or Risks** (`additional_comments`, text, optional): Risks, dependencies, or questions for leadership. Leave blank if none.
 
-Note: This help guide is based on the provided YAML fields and explanations of each field. If you have any questions or need further clarification, please ask.
+## Before Publishing
+
+Adjust the team names and resource categories to match your organization before sending this survey — generic options like "Team A" should be replaced with real team labels. Keep the 1–10 readiness scale only if your team calibrates it the same way; otherwise switch to the planning-status field alone. This survey is an operational check-in, not a performance review — avoid linking responses to compensation or disciplinary outcomes. Set a single collection window (e.g., one week before the event) and close the form after the event date to avoid stale responses.

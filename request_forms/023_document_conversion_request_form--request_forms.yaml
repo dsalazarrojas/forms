@@ -1,213 +1,163 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: document_conversion_request_form
+    title: Document Conversion Service Request
     pages:
     - id: 1
-      name: file_upload
-      label: File Upload
-      hint: null
-      type: number
+      name: requestor_name
+      label: Requestor Name
+      hint: Enter your full name so the team knows who is making this request.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: document_type
-      label: document_type
-      hint: null
-      type: select_one
-      options:
-      - pdf
-      - docx
-      - jpg
-      - png
-      - mp3
-      - mp4
-      - mpg
-      - tif
-      - tiff
-      - mov
-      - mp2
-      required: false
+      name: requestor_email
+      label: Requestor Email
+      hint: Enter your work email address for updates about the conversion.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: file_format
-      label: file_format
-      hint: null
-      type: select_multiple
-      options:
-      - pdf
-      - docx
-      - jpg
-      - png
-      - mp3
-      - mp4
-      - mpg
-      - tif
-      - tiff
-      - mov
-      - mp2
-      required: false
-    - id: 4
-      name: urgency_level
-      label: urgency_level
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: priority_level
-      label: priority_level
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: required_fields
-      label: required_fields
-      hint: null
-      type: select_multiple
-      options:
-      - field1
-      - field2
-      - field3
-      - field4
-      - field5
-      - field6
-      - field7
-      - field8
-      required: false
-    - id: 7
-      name: additional_info
-      label: additional_info
-      hint: Additional information or special requests.
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: contact_name
-      label: contact_name
-      hint: null
+      name: contact_number
+      label: Contact Number
+      hint: Enter a phone number where the team can reach you if needed.
       type: text
       options: []
       required: false
-    - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
+    - id: 4
+      name: company
+      label: Company
+      hint: Enter the name of your company or organization.
+      type: text
       options: []
       required: false
+    - id: 5
+      name: department
+      label: Department
+      hint: Enter the department requesting the conversion, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: source_format
+      label: Original Format
+      hint: Select the current format of the document you need converted.
+      type: select_one
+      options:
+      - PDF
+      - DOCX
+      - JPG
+      - PNG
+      - TIFF
+      - MP3
+      - MP4
+      - MOV
+      - Other
+      required: true
+    - id: 7
+      name: target_format
+      label: Desired Output Format
+      hint: Select the format you want the document converted to.
+      type: select_one
+      options:
+      - PDF
+      - DOCX
+      - JPG
+      - PNG
+      - TIFF
+      - MP3
+      - MP4
+      - MOV
+      - Other
+      required: true
+    - id: 8
+      name: conversion_type
+      label: Conversion Type
+      hint: Select the kind of conversion you need, if the formats above do not describe it fully.
+      type: select_one
+      options:
+      - Document to PDF
+      - Scan to Text
+      - Image Conversion
+      - Audio Conversion
+      - Video Conversion
+      - Other
+      required: false
+    - id: 9
+      name: urgency_level
+      label: Urgency Level
+      hint: Select how quickly you need the conversion completed.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Urgent
+      required: true
     - id: 10
-      name: company
-      label: company
-      hint: null
+      name: file_upload
+      label: How Will You Provide the File?
+      hint: Tell the team how the file will be delivered, for example by email, shared drive link, or upload.
       type: text
       options: []
       required: false
     - id: 11
-      name: contact_number
-      label: contact_number
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Enter the name of the project this conversion belongs to, if any.
       type: text
       options: []
       required: false
     - id: 12
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
+      name: project_number
+      label: Project Number
+      hint: Enter the project number or reference, if one exists.
+      type: text
       options: []
       required: false
     - id: 13
-      name: contact_number
-      label: contact_number
-      hint: null
+      name: project_description
+      label: Project Description
+      hint: Briefly describe the project and how the converted document will be used.
       type: text
       options: []
       required: false
     - id: 14
-      name: department
-      label: department
-      hint: null
-      type: text
+      name: project_deadline
+      label: Project Deadline
+      hint: Enter the date the converted document is needed by.
+      type: date
       options: []
       required: false
     - id: 15
-      name: contact_person
-      label: contact_person
-      hint: null
-      type: text
+      name: project_start_date
+      label: Project Start Date
+      hint: Enter when the related project starts, if relevant.
+      type: date
       options: []
       required: false
     - id: 16
-      name: project_name
-      label: project_name
-      hint: null
-      type: text
+      name: project_end_date
+      label: Project End Date
+      hint: Enter when the related project ends, if relevant.
+      type: date
       options: []
       required: false
     - id: 17
-      name: project_number
-      label: project_number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: project_status
-      label: project_status
-      hint: null
-      type: select_one
-      options:
-      - ongoing
-      - complete
-      - pending
-      required: false
-    - id: 19
-      name: project_deadline
-      label: project_deadline
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: project_start_date
-      label: project_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: project_end_date
-      label: project_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: project_description
-      label: project_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: requestor_email
-      label: requestor_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: requestor_name
-      label: requestor_name
-      hint: null
+      name: additional_info
+      label: Additional Information
+      hint: Add any special instructions, such as layout preferences, quality requirements, or file size limits.
       type: text
       options: []
       required: false

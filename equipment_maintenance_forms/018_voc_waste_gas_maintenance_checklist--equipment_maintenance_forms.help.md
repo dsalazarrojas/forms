@@ -1,39 +1,36 @@
->thinking
-This form is intended to collect information regarding the maintenance and inspection of the gas system in various facilities. It is designed to ensure that all necessary components are inspected and properly functioning, and that all maintenance activities are up-to-date. It is possible that the facility already has a similar form in place, but if that is the case, this form should only be used for specific or critical systems that require immediate attention. Please review and ensure that this form does not overlap with existing processes.
-</thinking>
+# VOC Waste Gas System Maintenance Checklist — Help Guide
 
-# voc_waste_gas_maintenance_checklist - Help Guide
 ## Purpose
-This form is used to collect information about the maintenance and inspection of gas systems in facilities. It ensures that all necessary components are inspected and properly functioning, and that all maintenance activities are up-to-date.
+
+Use this checklist to record the routine inspection and upkeep of an industrial VOC (volatile organic compound) waste-gas treatment system, such as a scrubber or adsorption line serving production equipment. It is filled in by the maintenance technicians who physically inspect the unit, and it gives plant managers a dated record of what was checked, what was serviced, and how the system performed. Each submission captures the unit identifier, the components inspected, the maintenance tasks completed, any inlet/outlet readings, and the findings that need follow-up. Over time these records show degradation trends and justify parts orders before a failure stops production.
 
 ## How To Complete This Form
-1. Start by selecting the components of the gas system that you want to inspect and maintain. You can choose from the following options:
-	* Valve 1
-	* Valve 2
-	* Valve 3
-2. Next, select the maintenance activities that need to be performed on the chosen components. You can choose from the following options:
-	* Maintenance Activity 1
-	* Maintenance Activity 2
-	* Maintenance Activity 3
-3. If you have any additional comments or information, you can add them in the "Additional Comments" section.
-4. Enter the facility's email address and phone number in the corresponding fields.
-5. Click the "Submit" button to complete the form.
+
+Walk the system in its normal process order — intake, blower, media beds, ducting, stack — checking each item on the list. Record which components you inspected, then tick off the maintenance tasks you actually performed rather than the ones you planned to. If the unit has pressure or concentration gauges, copy down both the inlet and outlet readings with their units so treatment performance can be compared between visits. Describe anything abnormal in the findings field while you're still at the machine; details noted later tend to be vague.
 
 ## Field-by-Field Explanation
-* **Inspection of Gas System Components** (`gas_system_inspection`): Select all the components of the gas system that you want to inspect.
-* **Gas Inlet** (`gas_inlet`): Enter the gas inlet information.
-* **Gas Outlet** (`gas_outlet`): Enter the gas outlet information.
-* **Comments** (`comments`): Enter any additional comments or information you have about the maintenance and inspection of the gas system.
-* **Additional Comments** (`page_4`): Enter any additional comments or information you have about the maintenance and inspection of the gas system.
-* **Facility Email** (`facility_email`): Enter the facility's email address.
-* **Facility Phone** (`facility_phone`): Enter the facility's phone number.
-* **Submit** (`submit_button`): Click this button to complete the form and submit the information.
-* **Facility Email 2** (`facility_email_2`): Enter the facility's secondary email address.
-* **Facility Phone 2** (`facility_phone_2`): Enter the facility's secondary phone number.
-* **Submit Button 2** (`submit_button_2`): Click this button to complete the form and submit the information. 
+
+* **Completed By** (Text, Required): Your name, so the record shows who verified the system's condition.
+* **Date of Inspection** (Date, Required): When the physical walk-down happened. Keep records aligned to actual inspection dates, not form-filing dates.
+* **System or Unit Identifier** (Text, Required): The asset tag or unit number from the equipment label (for example, "VG-02 scrubber line"). Plants often run several parallel lines, so this pins the record to one machine.
+* **Components Inspected** (Multiple choice, Required): Every subsystem you checked — dampers and valves, blower/fan assembly, filter or adsorption media beds, ductwork and connections, and pressure gauges/flow sensors. Select all that apply.
+* **Maintenance Activities Performed** (Multiple choice, Optional): The work you carried out, such as replacing media, cleaning screens, lubricating bearings, resealing ducts, or calibrating instruments. Leave empty for visual-only inspections.
+* **Inlet Reading (If Metered)** (Text, Optional): The VOC concentration or pressure measured entering the system, including units. Enter "not metered" if the unit has no gauge.
+* **Outlet / Stack Reading (If Metered)** (Text, Optional): The reading downstream of treatment. Comparing inlet against outlet over time reveals when media is saturating.
+* **Findings and Corrective Actions** (Text, Optional): Abnormal wear, leaks, noise, vibration, out-of-range readings, and the fix applied to each. Note anything deferred so it isn't forgotten.
+* **Additional Comments** (Text, Optional): Parts to order, recommended interval for the next check, or operational conditions worth remembering.
+* **Facility Contact Email** (Email, Required): Where follow-up questions about this record or ordered parts should go.
+* **Facility Contact Phone** (Text, Optional): A daytime number in case the reviewer needs to reach someone at the site quickly.
 
 ## Tips
-* Make sure to inspect all the necessary components of the gas system.
-* Select all the required maintenance activities for the inspected components.
-* Enter all the necessary contact information for the facility.
-* Double-check all the entered information before submitting the form.
+
+- Inspect and log in the same visit — a checklist written from memory days later loses readings and small defects.
+- Always capture inlet *and* outlet readings together; one without the other can't show treatment performance.
+- Photograph damaged media, corroded ducts, or leaking seals and attach the links to your submission.
+
+## Before Publishing
+
+- This checklist supports your internal preventive-maintenance program. It does not by itself satisfy any legally mandated inspection, emissions-monitoring, or permit obligation that applies to your facility or equipment — confirm those requirements separately with your compliance team.
+- Decide who receives submissions (plant manager, EHS mailbox, contractor portal) and how overdue inspections get flagged, then state that expectation wherever the form is published.
+- If outside contractors perform the maintenance, confirm whether they should file this same checklist or their own service report, so records stay in one place.
+- Consider requiring photo links for failed components so warranty or vendor claims are supported by evidence.

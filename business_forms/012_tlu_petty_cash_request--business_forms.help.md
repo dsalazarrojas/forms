@@ -1,32 +1,26 @@
-# tlu_petty_cash_request - Help Guide
+# TLU Petty Cash Request Form - Help Guide
+
 ## Purpose
-The tlu_petty_cash_request form is used to collect information for petty cash requests from users. This form will help the finance department to track and manage these requests efficiently.
+This form collects requests for small, routine petty cash disbursements at TLU (Texas Lutheran University or the requesting institution). It is used by staff and faculty to request funds for minor purchases before they are made. The finance office uses it to approve the amount, record the budget impact, and track receipt reconciliation.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Select the "User" field to enter your name.
-2. Enter the date you are making the request for in the "Date" field.
-3. Enter the amount you are requesting in the "Amount" field.
-4. Provide any additional notes or comments in the "Notes" field.
-5. Enter your email address in the "Email" field.
-6. Enter your phone number in the "Phone" field.
-7. Choose whether the request has been assigned to someone else by selecting "Yes" or "No" in the "Assigned to" field.
-8. Select the current status of the request as "Active" or "Inactive" in the "Status" field.
-9. If required, select any applicable categories that this request falls under in the "Category" field.
-10. Enter any additional comments in the "Comments" field.
-11. Finally, select "Yes" or "No" in the "Submit" field to submit the form.
+Enter your name, department, and the date of submission, then state the amount, currency, and specific purpose for the funds. Choose the expense category, when the funds are needed, and your preferred disbursement method, and note how receipts will be reconciled. Provide your email and your supervisor or budget approver's name so finance can route the approval; use the notes field for any additional context.
 
 ## Field-by-Field Explanation
+- **Requester Full Name** (`requester_name`, text, required): Person requesting the funds and responsible for reconciliation.
+- **Department or Unit** (`department`, text, required): Department or office the expense will be charged to.
+- **Request Date** (`request_date`, date, required): Date of submission.
+- **Amount Requested** (`amount_requested`, number, required): Amount in numbers only; do not include currency symbols.
+- **Currency** (`currency`, select_one, required): Currency of the request.
+- **Purpose of Request** (`purpose`, text, required): Concrete description of what the cash will pay for. Be specific.
+- **Expense Category** (`expense_category`, select_one, required): Budget category for tracking.
+- **Funds Needed By** (`needed_by_date`, date, required): Deadline for disbursement.
+- **Preferred Disbursement Method** (`payment_method`, select_one, required): How you wish to receive approved funds.
+- **Receipt and Reconciliation Plan** (`receipts_plan`, select_one, required): When and how you will submit receipts; overdue reconciliation may affect future requests.
+- **Contact Email Address** (`email`, email, required): Finance will send approval status here.
+- **Contact Phone Number** (`phone`, text, optional): For urgent follow-up.
+- **Supervisor or Budget Approver Name** (`approver_name`, text, required): Authorized approver in your reporting line.
+- **Additional Notes** (`additional_notes`, text, optional): Supporting context or "None."
 
-* **User** (`User`, text, required/optional): Enter your name as the user making the request.
-* **Date** (`Date`, date, required): Enter the date you are making the request for.
-* **Amount** (`Amount`, number, required): Enter the amount you are requesting.
-* **Notes** (`Notes`, note, required/optional): Provide any additional notes or comments about the request.
-* **Email** (`Email`, email, required): Enter your email address for contact purposes.
-* **Phone** (`Phone`, text, required): Enter your phone number for contact purposes.
-* **Assigned to** (`Assigned to`, select_one, required): Choose whether the request has been assigned to someone else by selecting "Yes" or "No".
-* **Status** (`Status`, select_multiple, required): Select the current status of the request as "Active" or "Inactive".
-* **Category** (`Category`, select_multiple, required/optional): If required, select any applicable categories that this request falls under.
-* **Comments** (`Comments`, text, required/optional): Enter any additional comments about the request.
-* **Submit** (`Submit`, select_one, required): Select "Yes" to submit the form.
+## Before publishing
+Tailor the TLU acronym, approval thresholds, and receipt deadlines to your institution before publishing — amounts, timelines, and approver rules in this template are placeholders. Do not use the form to collect bank account numbers or card details; route any transfer through your secure finance system. State that submission is a request, not an approval, and publish the current spending limits, allowable purchases, and retention period for financial records. Limit who can view submissions to finance and authorized approvers and require itemized receipts for every disbursement.

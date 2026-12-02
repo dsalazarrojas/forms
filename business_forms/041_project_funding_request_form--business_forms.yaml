@@ -1,203 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: project_funding_request_form
+    title: Project Funding Request Form
     pages:
     - id: 1
-      name: project_title
-      label: Project Title
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter the full name of the person requesting funding
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_description
-      label: Project Description
-      hint: null
-      type: text
+      name: applicant_email
+      label: Applicant Email
+      hint: Enter the best email for funding decision updates
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: project_budget
-      label: Project Budget
-      hint: null
-      type: number
+      name: applicant_phone
+      label: Applicant Phone
+      hint: Enter a phone number for clarifying questions about the request
+      type: text
       options: []
       required: false
     - id: 4
-      name: project_funding_goal
-      label: Project Funding Goal
-      hint: null
-      type: number
+      name: organization_name
+      label: Organization Name
+      hint: Enter your organization, company, or team name if applicable
+      type: text
       options: []
       required: false
     - id: 5
-      name: project_start_date
-      label: Project Start Date
-      hint: null
-      type: date
+      name: project_title
+      label: Project Title
+      hint: Enter a short, specific title for the project seeking funding
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: project_end_date
-      label: Project End Date
-      hint: null
-      type: date
+      name: project_description
+      label: Project Description
+      hint: Describe the project's goals, activities, and expected outcomes
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: project_location
       label: Project Location
-      hint: null
+      hint: Enter where the project will be carried out
       type: text
       options: []
       required: false
     - id: 8
-      name: project_leads
-      label: Project Leads
-      hint: null
-      type: select_multiple
-      options:
-      - Lead 1
-      - Lead 2
-      - Lead 3
-      required: false
-    - id: 9
-      name: project_funding_sources
-      label: Project Funding Sources
-      hint: null
-      type: select_multiple
-      options:
-      - Source 1
-      - Source 2
-      - Source 3
-      required: false
-    - id: 10
-      name: project_contacts
-      label: Project Contacts
-      hint: null
-      type: note
+      name: start_date
+      label: Project Start Date
+      hint: Select the planned start date
+      type: date
       options: []
       required: false
-    - id: 11
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+    - id: 9
+      name: end_date
+      label: Project End Date
+      hint: Select the planned end date
+      type: date
+      options: []
       required: false
+    - id: 10
+      name: total_budget
+      label: Total Project Budget
+      hint: Enter the total cost of the project in your local currency
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: funding_requested
+      label: Funding Amount Requested
+      hint: Enter the amount you are requesting through this form
+      type: number
+      options: []
+      required: true
     - id: 12
-      name: project_status_details
-      label: Project Status Details
-      hint: null
-      type: select_one
+      name: funding_sources
+      label: Other Funding Sources
+      hint: Select any other sources already secured or applied for
+      type: select_multiple
       options:
-      - Detailed
-      - Other
+      - Internal budget
+      - Government grant
+      - Private foundation
+      - Corporate sponsor
+      - Crowdfunding
+      - No other sources
       required: false
     - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: budget_breakdown
+      label: Budget Breakdown
+      hint: Briefly explain how the requested funds will be used
+      type: text
       options: []
       required: false
     - id: 14
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: project_leads_2
-      label: Project Leads 2
-      hint: null
-      type: select_multiple
-      options:
-      - Lead 1
-      - Lead 2
-      - Lead 3
-      required: false
-    - id: 16
-      name: project_budget_2
-      label: Project Budget 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: project_funding_goal_2
-      label: Project Funding Goal 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: project_start_date_2
-      label: Project Start Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: project_end_date_2
-      label: Project End Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: project_location_2
-      label: Project Location 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: project_leads_3
-      label: Project Leads 3
-      hint: null
-      type: select_multiple
-      options:
-      - Lead 1
-      - Lead 2
-      - Lead 3
-      required: false
-    - id: 22
-      name: project_funding_sources_2
-      label: Project Funding Sources 2
-      hint: null
-      type: select_multiple
-      options:
-      - Source 1
-      - Source 2
-      - Source 3
-      required: false
-    - id: 23
-      name: project_contacts_2
-      label: Project Contacts 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: project_status_2
-      label: Project Status 2
-      hint: null
+      name: project_status
+      label: Current Project Status
+      hint: Select the current stage of the project
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 25
-      name: project_status_details_2
-      label: Project Status Details 2
-      hint: null
-      type: select_one
-      options:
-      - Detailed
-      - Other
-      required: false
+      - Concept or planning
+      - In progress
+      - Ready to launch
+      - Ongoing — seeking continuation funding
+      required: true

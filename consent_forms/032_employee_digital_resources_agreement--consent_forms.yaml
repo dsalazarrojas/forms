@@ -1,12 +1,12 @@
 inputSchema:
   type: object
   properties:
-    title: employee_digital_resources_agreement
+    title: Employee Digital Resources and Equipment Agreement
     pages:
     - id: 1
       name: company
-      label: Company Name
-      hint: null
+      label: Company or Business Unit
+      hint: Select the part of the organization you work for.
       type: select_one
       options:
       - Alpha Group
@@ -14,8 +14,8 @@ inputSchema:
       required: true
     - id: 2
       name: role
-      label: Role
-      hint: null
+      label: Your Role
+      hint: Select every role that applies to you.
       type: select_multiple
       options:
       - Software Developer
@@ -23,100 +23,122 @@ inputSchema:
       - HR Coordinator
       required: true
     - id: 3
+      name: employee_name
+      label: Employee Full Name
+      hint: Your full name as it appears in HR records.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email
+      label: Work Email Address
+      hint: Used to confirm the assignment and deliver account credentials.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone
+      label: Phone Number
+      hint: Optional. A number IT can reach you on about this request.
+      type: text
+      options: []
+      required: false
+    - id: 6
       name: device_type
       label: Device Type
-      hint: null
+      hint: Select the type of equipment you are requesting, if any.
       type: select_one
       options:
       - Laptop
       - Smartphone
       - Tablet
       required: false
-    - id: 4
+    - id: 7
       name: device_id
-      label: Device ID
-      hint: null
+      label: Device Asset Tag
+      hint: The asset tag or serial number, if the device is already in your
+        possession.
       type: text
       options: []
       required: false
-    - id: 5
+    - id: 8
       name: start_date
-      label: Start Date
-      hint: null
+      label: Access Start Date
+      hint: The first day you need this resource or device.
       type: date
       options: []
       required: true
-    - id: 6
+    - id: 9
       name: end_date
-      label: End Date
-      hint: null
+      label: Access End Date
+      hint: The last day of use. Leave blank for permanent assignments.
       type: date
       options: []
-      required: true
-    - id: 7
+      required: false
+    - id: 10
       name: assigned_resource
-      label: Assigned Resource
-      hint: null
+      label: Resource Requested
+      hint: The software license, system account, or equipment you are asking for,
+        e.g. a CRM seat or design software.
       type: text
       options: []
       required: true
-    - id: 8
+    - id: 11
       name: resource_uses_prophets
-      label: Resource Uses Prophets
-      hint: null
+      label: Shared User Count
+      hint: If other employees will share this resource, how many people in total
+        will use it? Enter 1 for your use only.
       type: number
       options: []
       required: false
-    - id: 9
+    - id: 12
       name: location
-      label: Location
-      hint: null
+      label: Work Location
+      hint: Where you will primarily use this resource.
       type: select_one
       options:
       - HQ
       - Branch Office
+      - Remote
       required: false
-    - id: 10
+    - id: 13
       name: team
       label: Team
-      hint: null
+      hint: The team this assignment should be billed or reported under.
       type: select_one
       options:
       - Alpha Team
       - Beta Team
       required: false
-    - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 13
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 14
       name: manager_name
       label: Manager's Name
-      hint: null
+      hint: Your direct manager, who approves this request.
       type: text
       options: []
       required: true
     - id: 15
       name: manager_phone
       label: Manager's Phone
-      hint: null
+      hint: Optional. Used only if IT needs approval details quickly.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: policy_agreement
+      label: Acceptable Use Agreement
+      hint: Your decision on the IT acceptable use and data protection policy that
+        governs this resource.
+      type: select_one
+      options:
+      - I agree to the acceptable use and data protection policy
+      - I do not agree
+      required: true
+    - id: 17
+      name: notes
+      label: Additional Notes
+      hint: Anything else IT should know, such as required software or accessibility
+        needs.
       type: text
       options: []
       required: false

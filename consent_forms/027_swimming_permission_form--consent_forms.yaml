@@ -1,63 +1,64 @@
 inputSchema:
   type: object
   properties:
-    title: swimming_permission_form
+    title: Child Swimming Lessons Parental Consent Form
     pages:
     - id: 1
       name: parent_name
-      label: parent name
-      hint: null
+      label: Parent or Guardian Name
+      hint: Your full name as the child's parent or legal guardian.
       type: text
       options: []
       required: true
     - id: 2
       name: child_name
-      label: child name
-      hint: null
+      label: Child's Full Name
+      hint: The child who will be attending swimming lessons.
       type: text
       options: []
       required: true
     - id: 3
       name: swimmer_level
-      label: swimmer level
-      hint: null
+      label: Child's Age
+      hint: Your child's age in years, used to group children into appropriate classes.
       type: number
       options: []
       required: true
     - id: 4
       name: swimmer_ability
-      label: swimmer ability
-      hint: null
+      label: Swimming Ability
+      hint: Choose the description that best matches your child's current swimming.
       type: select_one
       options:
-      - beginner
-      - intermediate
-      - advanced
+      - Beginner - first time in lessons or nervous in the water
+      - Intermediate - can float and swim short distances
+      - Advanced - swims confidently across the pool
       required: true
     - id: 5
       name: swimmer_frequency
-      label: swimmer frequency
-      hint: Enter how many times per week
-      type: select_multiple
+      label: How Often Your Child Swims
+      hint: How often your child swims outside of lessons.
+      type: select_one
       options:
-      - daily
+      - Daily
       - 2-3 times a week
-      - 1 time a week
-      - less than once a week
+      - Once a week
+      - Less than once a week
       required: true
     - id: 6
       name: swimmer_experience
-      label: swimmer experience
-      hint: null
+      label: Previous Swim Lessons
+      hint: Has your child taken formal swimming lessons before?
       type: select_one
       options:
-      - 'yes'
-      - 'no'
+      - 'Yes - has taken lessons before'
+      - 'No - these are their first lessons'
       required: true
     - id: 7
       name: instructor
-      label: instructor
-      hint: null
+      label: Preferred Instructor
+      hint: Select your preferred instructor from the current roster. Requests are
+        accommodated where possible but placement cannot be guaranteed.
       type: select_one
       options:
       - Jimmy
@@ -66,55 +67,58 @@ inputSchema:
       required: true
     - id: 8
       name: contact_method
-      label: contact method
-      hint: How would you like to be contacted about your child?
+      label: Preferred Contact Method
+      hint: How we should reach you about schedules and your child's progress.
       type: select_one
       options:
-      - email
-      - phone
-      - text
+      - Email
+      - Phone
+      - Text message
       required: true
     - id: 9
       name: emergency_contact
-      label: emergency contact
-      hint: null
+      label: Emergency Contact Name
+      hint: An adult we can call during lessons if you cannot be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: emergency_phone
-      label: emergency phone
-      hint: null
+      label: Emergency Contact Phone
+      hint: A phone number that is answered during lesson hours.
       type: text
       options: []
       required: true
     - id: 11
       name: notes
-      label: notes
-      hint: null
+      label: Additional Notes
+      hint: Optional. Anything else the instructor should know, such as a fear of
+        water or a previous injury.
       type: text
       options: []
       required: false
     - id: 12
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Used for lesson confirmations, schedule changes, and progress updates.
       type: email
       options: []
       required: true
     - id: 13
       name: parent_permission
-      label: Parent permission for lessons
-      hint: null
+      label: Parental Consent
+      hint: Select Yes only if you give permission for your child to participate in
+        swimming lessons.
       type: select_one
       options:
-      - 'yes'
-      - 'no'
+      - 'Yes - I give permission for my child to participate'
+      - 'No - I do not give permission'
       required: true
     - id: 14
       name: medical_conditions
-      label: Medical conditions
-      hint: null
+      label: Medical Conditions or Allergies
+      hint: List conditions pool staff should know about, such as asthma or
+        epilepsy. Write None if there are none.
       type: text
       options: []
       required: true

@@ -1,184 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: supermarket_survey
+    title: Supermarket Customer Satisfaction Survey
     pages:
     - id: 1
-      name: welcome
-      label: Welcome to the Supermarket Survey
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: customer_info
-      label: customer_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: store_info
-      label: store_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: product_info
-      label: products_purchased
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: customer_preferences
-      label: customer_preferences
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: satisfaction
-      label: overall_satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: satisfaction_2
-      label: satisfaction_with_service
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: satisfaction_3
-      label: satisfaction_with_value_for_money
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: satisfaction_4
-      label: satisfaction_with_price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: satisfaction_5
-      label: satisfaction_with_quality_of_items
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: satisfaction_6
-      label: satisfaction_with_service_quality
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: satisfaction_7
-      label: satisfaction_with_parking_and_facilities
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: satisfaction_8
-      label: satisfaction_with_store_atmosphere
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: satisfaction_9
-      label: satisfaction_with_services
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: satisfaction_10
-      label: satisfaction_with_staff
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: satisfaction_11
-      label: satisfaction_with_staff_friendliness
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: satisfaction_12
-      label: satisfaction_with_staff_service
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: date
-      label: date
-      hint: null
+      name: visit_date
+      label: Visit Date
+      hint: The date of your visit to the supermarket.
       type: date
       options: []
       required: false
-    - id: 23
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
+    - id: 2
+      name: products_purchased
+      label: Products Purchased
+      hint: Which product categories did you buy during your visit?
+      type: select_multiple
+      options:
+      - Fresh produce
+      - Meat and poultry
+      - Bakery
+      - Dairy
+      - Packaged groceries
+      - Household items
+      - Ready-made meals
+      - Other
       required: false
-    - id: 24
-      name: submit
-      label: submit
-      hint: null
+    - id: 3
+      name: shopping_frequency
+      label: Shopping Frequency
+      hint: How often do you shop at this supermarket?
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Occasionally
+      - This was my first visit
+      required: false
+    - id: 4
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Overall, how satisfied were you with your visit?
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 5
+      name: rating_customer_service
+      label: Customer Service Rating
+      hint: How would you rate the customer service you received?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
+    - id: 6
+      name: rating_value_for_money
+      label: Value for Money Rating
+      hint: How would you rate the value for money of your purchases?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
+    - id: 7
+      name: rating_product_quality
+      label: Product Quality Rating
+      hint: How would you rate the quality of the products available?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
+    - id: 8
+      name: rating_cleanliness
+      label: Store Cleanliness Rating
+      hint: How would you rate the store's cleanliness and atmosphere?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
+    - id: 9
+      name: rating_checkout_speed
+      label: Checkout Speed Rating
+      hint: How would you rate the speed and ease of the checkout process?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Very poor
+      required: true
+    - id: 10
+      name: likelihood_to_recommend
+      label: Likelihood to Recommend
+      hint: How likely are you to recommend this supermarket to friends or family?
+      type: select_one
+      options:
+      - Very likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Very unlikely
+      required: true
+    - id: 11
+      name: areas_to_improve
+      label: Areas to Improve
+      hint: What could the supermarket improve to make your next visit better?
+      type: select_multiple
+      options:
+      - Checkout speed
+      - Product selection
+      - Prices
+      - Staff availability
+      - Store cleanliness
+      - Parking
+      - Other
+      required: false
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other feedback about your visit.
       type: text
       options: []
       required: false
-    - id: 25
-      name: submit
-      label: None
-      hint: null
-      type: text
+    - id: 13
+      name: contact_email
+      label: Contact Email
+      hint: Email address if you would like to be contacted about your feedback.
+      type: email
       options: []
       required: false

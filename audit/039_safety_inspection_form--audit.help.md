@@ -1,42 +1,31 @@
-# safety_inspection_form - Help Guide
+# Workplace Safety Inspection Form - Help Guide
+
 ## Purpose
-This form is designed to collect information for a safety inspection in an auditing context.
+This form documents a workplace safety inspection so managers and auditors have a consistent record of what was checked, what was found, and what must be fixed. It is used by site supervisors, safety officers, or internal auditors during routine audits or follow-ups after an incident. The record captures the location, hazard area, findings, risk level, and assigned corrective action.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Choose the category of the inspection (e.g., Audit).
-2. Enter a brief description of the safety inspection.
-3. Select the assigned tool used for the inspection.
-4. Choose the output type (e.g., PDF, Excel, CSV).
-5. Select the output format (e.g., default, compact, wide).
-6. Enter the output name and path.
-7. Add a description of the output file.
-8. Enter the name of the assigned user and the assigned date and time.
-9. Enter the form ID and version.
-10. Enter the category, description, and assigned tool for the form.
+1. Enter the inspector name, inspection date, site location, and inspection type at the top — these identify the record.
+2. Describe the findings in plain language, select the hazard category and risk level, and note any corrective action, responsible person, and target date.
+3. Review the summary for accuracy and type your full name as a signature confirmation before submitting.
 
 ## Field-by-Field Explanation
+- **Inspector Name** (`inspector_name`, text, required): Person who performed the walkthrough. Use the full name.
+- **Inspection Date** (`inspection_date`, date, required): Date the inspection occurred.
+- **Site or Location Inspected** (`site_location`, text, required): Specific area inspected, e.g., Warehouse B — loading dock.
+- **Inspection Type** (`inspection_type`, select_one, required): Routine audit, follow-up, incident follow-up, pre-shift check, or external audit.
+- **Area or Hazard Category** (`hazard_category`, select_one, optional): Primary hazard area reviewed, e.g., fire safety or PPE.
+- **Findings Summary** (`findings_summary`, text, required): What was observed, including hazards and any compliant conditions.
+- **Risk Level** (`risk_level`, select_one, required): Overall risk — low, medium, high, or critical.
+- **Corrective Action Required** (`corrective_action`, text, optional): What must be done to address the finding. Be specific.
+- **Person Responsible for Corrective Action** (`responsible_person`, text, optional): Owner of the follow-up task.
+- **Target Completion Date** (`target_completion_date`, date, optional): Deadline for the corrective action.
+- **Photo or Evidence Reference** (`photo_evidence`, text, optional): Reference to any photos or attachments stored outside the form.
+- **Inspector Signature (Type Full Name)** (`inspector_signature`, text, required): Typed confirmation that the record is accurate.
 
-* **Category** (`category`, select_one, required: false): Select the category of the inspection (e.g., Audit).
-* **Description** (`description`, text, required: false): Enter a brief description of the safety inspection.
-* **Assigned Tool** (`assigned_tool`, select_one, required: false): Choose the tool assigned for the inspection (e.g., chatjimmy).
-* **Form Version** (`form_version`, select_one, required: false): Select the version of the form (e.g., 1, 2, 3).
-* **Output Type** (`output_type`, select_one, required: false): Choose the output type (e.g., PDF, Excel, CSV).
-* **Output Format** (`output_format`, select_one, required: false): Select the output format (e.g., default, compact, wide).
-* **Output Name** (`output_name`, text, required: false): Enter the name of the output file.
-* **Output Path** (`output_path`, text, required: false): Enter the path where the output file will be saved.
-* **Output Description** (`output_description`, text, required: false): Add a description of the output file.
-* **Assigned User** (`assigned_user`, text, required: false): Enter the name of the assigned user.
-* **Assigned Date** (`assigned_date`, date, required: false): Enter the assigned date of the inspection.
-* **Assigned Time** (`assigned_time`, time, required: false): Enter the assigned time of the inspection.
-* **Form ID** (`safety_inspection_form_id`, text, required: false): Enter the ID of the form.
-* **Form Version** (`safety_inspection_form_version`, text, required: false): Enter the version of the form.
-* **Form Category** (`safety_inspection_form_category`, text, required: false): Enter the category of the form.
-* **Form Description** (`safety_inspection_form_description`, text, required: false): Enter a description of the form.
-* **Form Assigned Tool** (`safety_inspection_form_assigned_tool`, text, required: false): Enter the tool assigned to the form.
-* **Form Output Type** (`safety_inspection_form_output_type`, text, required: false): Enter the output type of the form.
-* **Form Output Format** (`safety_inspection_form_output_format`, text, required: false): Enter the output format of the form.
-* **Form Output Name** (`safety_inspection_form_output_name`, text, required: false): Enter the name of the output file of the form.
-* **Form Output Path** (`safety_inspection_form_output_path`, text, required: false): Enter the path where the output file of the form will be saved.
-* **Form Output Description** (`safety_inspection_form_output_description`, text, required: false): Enter a description of the output file of the form.
-* **Form Output File** (`safety_inspection_form_output_file`, text, required: false): Enter the name of the output file of the form.
+## Tips
+- Write findings as observable facts, not assumptions about cause.
+- Assign one owner and one date per corrective action so follow-up is traceable.
+- Attach or reference photos separately; do not embed sensitive system paths.
+
+## Before publishing
+This form creates an internal inspection record, not a certification of regulatory compliance — do not label it as proof of OSHA, ISO, or other standards compliance. Route completed inspections through your normal review and retention process and restrict access to safety and management staff. Verify that hazard categories and risk levels match the terminology your organization actually uses, and pair this record with qualified follow-up inspections where required by local safety rules. A typed name is an acknowledgment, not a legally binding electronic signature unless your system provides compliant e-signature controls.

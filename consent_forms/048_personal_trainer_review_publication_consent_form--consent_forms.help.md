@@ -1,43 +1,41 @@
-The form "personal-trainer-review-publication-consent-form" is used to obtain consent from a personal trainer to publish their review, testimonial, or ratings and ratings information on a website. This form is designed to be completed by the personal trainer, and its purpose is to ensure that they are aware of how their information will be used and published online. By filling out this form, the personal trainer can choose whether they consent to the publication of their review, testimonial, or ratings and ratings information.
+# Personal Trainer Review Consent Form - Help Guide
 
-To complete this form, please follow the instructions below:
+## Purpose
+
+The Personal Trainer Review Consent Form gives clients a clear way to authorize the studio to publish their review or testimonial about a personal trainer, along with a rating and their name. It collects the client's contact details, the review text, the channels where it may appear, and the trainer it is about. The trainer and the client fill it out together, and only publish the review after the client has confirmed their consent.
 
 ## How To Complete This Form
-Please fill out the form in the following steps:
 
-1.  Enter your name in the "name" field.
-2.  Enter your phone number in the "phone-number" field.
-3.  Enter your email address in the "email" field.
-4.  Enter your social media handle in the "social-media-handle" field.
-5.  Share your testimonial or review in the "testimonial" field.
-6.  Rate your experience with a number in the "ratings-rating" field.
-7.  Rate your experience with stars in the "ratings-stars" field.
-8.  Choose whether to publish your website in the "publish-website" field.
-9.  Choose whether to grant social media publishing permission in the "social-media-publishing-permission" field.
-10. Choose whether to grant consent to publish your review, testimonial, or ratings and ratings information in the "consent" field.
-11. If you wish to, enter a date for the publication consent in the "publication-consent-date" field.
-12. If you wish to, enter a time for the publication consent in the "publication-consent-time" field.
-13. If you have any notes or additional comments, you can add them in the "publication-consent-notes" field.
+1. Read this help guide carefully before starting the form, so you know exactly what you are authorizing.
+2. Enter your full name and email address, and add a phone number or social media handle only if you want to be contacted or tagged.
+3. Enter the trainer's name, and write the review or testimonial exactly as you would like it published. Keep it honest and respectful.
+4. Choose the star rating and check every channel where you allow the review to be used.
+5. Decide whether your name can appear with the review or if you prefer to stay anonymous.
+6. Confirm your consent, enter the date and time, and type your full name as your electronic signature.
+7. Review what you have written, and press submit only if you are comfortable with it.
 
 ## Field-by-Field Explanation
-* **name** (text, required): Enter your name as it is to be published on the website.
-* **phone-number** (text, optional): Enter your phone number as it is to be published on the website.
-* **email** (email, optional): Enter your email address as it is to be published on the website.
-* **social-media-handle** (text, optional): Enter your social media handle as it is to be published on the website.
-* **testimonial** (text, optional): Share your testimonial or review about your experience with us.
-* **ratings-rating** (number, optional): Rate your experience with a number (e.g., 1-5).
-* **ratings-stars** (number, optional): Rate your experience with stars (e.g., 1-5).
-* **publish-website** (select one, optional): Choose whether to publish your website.
-* **social-media-publishing-permission** (select multiple, optional): Choose whether to grant social media publishing permission.
-* **consent** (select multiple, optional): Choose whether to grant consent to publish your review, testimonial, or ratings and ratings information.
-* **publication-consent-date** (date, optional): Enter a date for the publication consent.
-* **publication-consent-time** (time, optional): Enter a time for the publication consent.
-* **publication-consent-form** (note, optional): Add any additional notes or comments related to the publication consent.
-* **publication-consent-notes** (note, optional): Add any additional notes or comments related to the publication consent.
+
+- **Your Full Name** (text, required): How your name is shown when the review is published, or the name on the consent record. It is your choice.
+- **Your Email Address** (email, required): Used only to confirm your consent and for follow-up. It is not published.
+- **Your Phone Number** (text, optional): Optional way to confirm the consent, if you provide it.
+- **Your Social Media Handle** (text, optional): Allows the studio to tag you when the review is shared. It is only shared if you add it here.
+- **Personal Trainer** (text, required): The name of the trainer your review is about, so the right person gets credit.
+- **Your Testimonial** (text, required): The full review text you want to appear. Keep it factual and avoid sharing private details about your workouts.
+- **Rating** (select, required): The star rating shown with your review, from 1 to 5 stars.
+- **Publication** (select multiple, required): Every channel that may display your review: website, Google, Facebook, Instagram, YouTube, or other.
+- **Show My Name** (select, required): Choose whether your name and photo appear with the review, or you remain anonymous.
+- **Consent to Publication** (select, required): Choose "any public records and testimonials may be shared" to proceed, or decline here.
+- **Consent Date / Time** (date, time, required): When you give the consent, so the record logs the exact time.
+- **Electronic Signature** (text, required): Typing your full name is the same as a signature, so only sign if you genuinely agree to the publication terms.
+- **Additional Notes** (text, optional): Any preference, such as reviewing the final version before it goes live.
 
 ## Tips
-* Please make sure to fill out all required fields.
-* If you are unsure about any field, please ask for clarification.
-* If you have any questions or concerns, please contact us.
 
-Note: This help guide is based on the provided YAML fields and is meant to be a general explanation of the form. The actual form fields and their labels might be subject to change, and this guide might not cover all possible scenarios.
+- Write a review you would be comfortable showing to your employer, because online content may surface in a search or the internet can resurface it.
+- Avoid mentioning private health or billing information in the review text; it will be visible to the public.
+- If you change your mind after signing, contact the studio as soon as possible — content already published cannot be guaranteed, but they may be able to unpublish it.
+
+## Before Publishing
+
+Only publish a client's review after they have confirmed consent, and only on the channels they approved. Honor an anonymous request, and do not claim their name, photo, or other identifying details if they did not authorize them. Respect the client's right to withdraw or edit their review, and consider that consent rules and privacy law, such as the GDPR or CCPA, may apply. Before you go live with this form, make sure your staff understands that publishing consent applies to the specific channels and content the client defined, and review the form with your legal or privacy advisor.

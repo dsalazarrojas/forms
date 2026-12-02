@@ -1,89 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: coronavirus-self-assessment-form-heath-ryan-coaching-orange
+    title: Coronavirus Self-Assessment Form for Heath Ryan Coaching Orange
     pages:
     - id: 1
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_1
-      label: form-label-1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_2
-      label: form-label-2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_3
-      label: form-label-3
-      hint: null
-      type: select_one
-      options:
-      - option-1
-      - option-2
-      - option-3
-      required: false
-    - id: 4
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_4
-      label: form-label-4
-      hint: null
-      type: select_multiple
-      options:
-      - option-1
-      - option-2
-      - option-3
-      - option-4
-      required: false
-    - id: 5
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_5
-      label: form-label-5
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_6
-      label: form-label-6
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_7
-      label: form-label-7
-      hint: null
+      name: screening_header
+      label: -- Daily Self-Assessment --
+      hint: ""
       type: note
       options: []
       required: false
-    - id: 8
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_8
-      label: form-label-8
-      hint: null
+    - id: 2
+      name: full_name
+      label: Your full name
+      hint: So we can reach you if a follow-up is needed
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_email
+      label: Email address
+      hint: Best email to reach you about your screening result
       type: email
       options: []
-      required: false
-    - id: 9
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_9
-      label: form-label-9
-      hint: null
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Phone number
+      hint: Optional, in case we need to contact you quickly
       type: text
       options: []
       required: false
-    - id: 10
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_10
-      label: form-label-10
-      hint: null
-      type: number
+    - id: 5
+      name: assessment_date
+      label: Assessment date
+      hint: The date you are completing this screening
+      type: date
       options: []
+      required: true
+    - id: 6
+      name: symptoms
+      label: Which symptoms do you have today?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Fever or chills
+      - Cough
+      - Shortness of breath
+      - Fatigue
+      - Loss of taste or smell
+      - Sore throat
+      - None of these
+      required: true
+    - id: 7
+      name: close_contact
+      label: Have you been in close contact with someone diagnosed with COVID-19 in the last 14 days?
+      hint: "Close contact means within about 1.5 metres for 15 minutes or more"
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 8
+      name: positive_test
+      label: Have you tested positive for COVID-19 in the last 14 days?
+      hint: Include rapid antigen and PCR test results
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: travel_history
+      label: Have you travelled internationally in the last 14 days?
+      hint: Optional, to help us follow current public health guidance
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
-    - id: 11
-      name: coronavirus_self_assessment_form_heath_ryan_coaching_orange_page_11
-      label: form-label-11
-      hint: null
+    - id: 10
+      name: notes
+      label: Additional notes
+      hint: Anything else we should know about your health status today
       type: text
       options: []
       required: false

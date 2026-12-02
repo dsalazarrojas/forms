@@ -1,65 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: recruitment_software_requisition_form
+    title: Recruitment Software Requisition Form
     pages:
     - id: 1
-      name: requisition_form
-      label: requisition_form
-      hint: null
+      name: request_title
+      label: Requisition Title
+      hint: Short title for this software request, e.g. department or hiring need
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: requisition_details
-      label: requisition_details
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: required_documents
-      label: required_documents
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: department
+      label: Department
+      hint: Department or team submitting the request
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: software_solutions
-      label: software_solutions
-      hint: null
+      name: request_details
+      label: Request Details
+      hint: Describe the recruitment need and what the software should help you do
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: software_category
+      label: Software Category
+      hint: Select the type of recruitment software you are requesting
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: evaluation_criteria
-      label: evaluation_criteria
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Applicant Tracking System (ATS)
+      - Candidate Sourcing Tool
+      - Interview Scheduling Platform
+      - Assessment and Testing Suite
+      - Onboarding System
+      - Other
+      required: true
     - id: 6
-      name: budget_allocation
-      label: budget_allocation
-      hint: null
-      type: text
-      options: []
+      name: required_documents
+      label: Required Supporting Documents
+      hint: Supporting documents you can attach, if any
+      type: select_multiple
+      options:
+      - Business case or justification memo
+      - Vendor quotes or proposals
+      - Data privacy and security review
+      - IT compatibility assessment
+      - Budget approval form
+      - None required at this stage
       required: false
     - id: 7
-      name: timeline
-      label: timeline
-      hint: null
+      name: evaluation_criteria
+      label: Evaluation Criteria
+      hint: How should vendors or solutions be compared? e.g. features, integrations, support
       type: text
       options: []
       required: false
     - id: 8
+      name: budget_allocation
+      label: Estimated Budget
+      hint: Estimated budget or budget range for this purchase
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: timeline
+      label: Desired Timeline
+      hint: When do you need the software live? e.g. target go-live date
+      type: date
+      options: []
+      required: false
+    - id: 10
       name: additional_comments
-      label: additional_comments
-      hint: null
+      label: Additional Comments
+      hint: Anything else the reviewer should know
       type: text
       options: []
       required: false

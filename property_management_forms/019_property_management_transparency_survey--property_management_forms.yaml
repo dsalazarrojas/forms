@@ -1,226 +1,157 @@
 inputSchema:
   type: object
   properties:
-    title: Property Management Transparency Survey
+    title: Property Management Transparency and Service Survey
     pages:
     - id: 1
-      name: communication
-      label: how_would_you_rate_communication
-      hint: null
-      type: number
-      options: []
+      name: resident_type
+      label: Your Relationship to the Property
+      hint: Select the option that best describes you
+      type: select_one
+      options:
+      - Current tenant or resident
+      - Prospective tenant
+      - Property owner
+      - Other
       required: false
     - id: 2
-      name: transparency
-      label: how_transparent_do_you_find_our_company
-      hint: null
+      name: property_name
+      label: Property Name or Address
+      hint: Enter the property this feedback is about
       type: text
       options: []
       required: false
     - id: 3
-      name: issue_resolution
-      label: how_would_you_rate_issue_resolution
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: tenant_experience
-      label: what_is_your_experience_of_working_with_us
-      hint: null
+      name: communication_rating
+      label: How Would You Rate Communication From Management?
+      hint: Rate clarity and timeliness of updates and notices
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very poor
+      required: true
+    - id: 4
+      name: transparency_rating
+      label: How Transparent Do You Find Management About Fees and Policies?
+      hint: Rate openness about charges, rules, and decisions
+      type: select_one
+      options:
+      - Very transparent
+      - Somewhat transparent
+      - Neutral
+      - Not very transparent
+      - Not at all transparent
+      required: true
     - id: 5
-      name: comments
-      label: do_you_have_any_comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: issue_resolution_rating
+      label: How Would You Rate Issue Resolution?
+      hint: Rate how well maintenance and other issues are resolved
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very poor
+      required: true
     - id: 6
-      name: email
-      label: email_address
-      hint: null
-      type: email
-      options: []
+      name: response_time
+      label: How Long Does It Typically Take to Get a Response?
+      hint: Select the time frame that matches your experience
+      type: select_one
+      options:
+      - Within 24 hours
+      - 1 to 3 days
+      - 4 to 7 days
+      - More than a week
+      - No response received
       required: false
     - id: 7
-      name: phone
-      label: phone_number
-      hint: null
-      type: text
-      options: []
+      name: resolution_time
+      label: How Long Does It Take to Resolve an Issue After You Report It?
+      hint: Select the typical time to full resolution
+      type: select_one
+      options:
+      - Within a few days
+      - One to two weeks
+      - Several weeks
+      - More than a month
+      - Issue not yet resolved
       required: false
     - id: 8
-      name: communication_method
-      label: how_do_you_prefer_to_receive_communication_from_us
-      hint: null
+      name: preferred_contact_method
+      label: How Do You Prefer to Contact Management?
+      hint: Select all methods you prefer to use
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Email
+      - Phone
+      - Online portal or app
+      - In person
+      - Text message
       required: false
     - id: 9
-      name: issue_resolution_method
-      label: how_do_you_want_to_receive_issue_resolution
-      hint: null
+      name: preferred_communication_method
+      label: How Do You Prefer to Receive Updates From Management?
+      hint: Select all ways you would like to receive notices
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Email
+      - Phone
+      - Online portal or app
+      - Posted notice
+      - Text message
       required: false
     - id: 10
-      name: frequency_of_communication
-      label: how_frequent_do_you_receive_communication_from_us
-      hint: null
-      type: select_one
+      name: issue_types
+      label: What Types of Issues Have You Experienced?
+      hint: Select all that apply
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Maintenance or repairs
+      - Billing or fees
+      - Noise or neighbor concerns
+      - Safety or security
+      - Communication or policy clarity
+      - No issues experienced
       required: false
     - id: 11
-      name: communication_style
-      label: what_style_of_communication_do_you_prefer
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: recent_issue_description
+      label: Describe a Recent Issue You Experienced
+      hint: Briefly describe what happened and how it was handled
+      type: text
+      options: []
       required: false
     - id: 12
-      name: issue_frequency
-      label: how_frequent_are_issues_raised_with_us
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: what_is_working
+      label: What Is Working Well?
+      hint: Share what management is doing well
+      type: text
+      options: []
       required: false
     - id: 13
-      name: issue_type
-      label: what_type_of_issues_do_you_experience
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: suggestions
+      label: Suggestions for Improvement
+      hint: Share ideas to improve transparency and service
+      type: text
+      options: []
       required: false
     - id: 14
-      name: response_time
-      label: how_long_does_it_takes_to_resolve_an_issue
-      hint: null
+      name: follow_up_preference
+      label: Would You Like a Follow-Up on Your Feedback?
+      hint: Select whether you would like someone to follow up with you
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Yes, please follow up
+      - No follow-up needed
       required: false
     - id: 15
-      name: contact_person
-      label: is_there_a_particular_person_you_like_to_contact
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
-      name: contact_method
-      label: how_do_you_prefer_to_contact_us
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: issue_description
-      label: describe_an_issue_you_recently_experienced
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: response_time_range
-      label: how_long_does_it_take_to_get_a_response_from_us
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: feedback
-      label: do_you_have_any_other_comments_or_suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: email_notification
-      label: do_you_want_to_receive_email_updates
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: contact_email_notification
-      label: do_you_want_to_receive_email_notifications_when_issues_are_raised
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: phone_notification
-      label: do_you_want_to_receive_phone_notifications_when_issues_are_raised
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: follow_up
-      label: would_you_like_to_receive_a_follow_up_on_your_issue
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: email
-      label: email_address
-      hint: null
+      name: contact_email
+      label: Email Address for Follow-Up
+      hint: Enter an email if you requested follow-up
       type: email
-      options: []
-      required: false
-    - id: 25
-      name: issue_frequency
-      label: how_frequent_are_issues_raised_with_property_management
-      hint: null
-      type: number
       options: []
       required: false

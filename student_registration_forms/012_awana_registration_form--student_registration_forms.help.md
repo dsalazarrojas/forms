@@ -88,3 +88,10 @@ To complete this form, please follow the instructions below:
 * If you are registering multiple children, please complete this form for each child.
 * If you have any questions or concerns, please contact us.
 * We appreciate your cooperation in providing accurate and complete information.
+
+## Before Publishing
+* Update the Program Year options to the current Awana club year before each registration season — a stale year list causes parents to pick the wrong term.
+* Have your church leadership or insurance advisor review the Medical Release Authorization and Liability Waiver wording; this form does not provide legal advice and waivers must be valid in your jurisdiction.
+* Treat the Photo/Video Permission consent carefully: only use a child's images for the exact promotional purposes the parent approved, and honor "No, do not use photos" responses.
+* Keep children's medical, insurance, and contact information secure and limit who can view it. Check applicable child-data privacy rules (for example, COPPA in the U.S.) before storing submissions.
+* The medical and allergy fields are for care coordination during club meetings only and are not a substitute for professional medical advice.

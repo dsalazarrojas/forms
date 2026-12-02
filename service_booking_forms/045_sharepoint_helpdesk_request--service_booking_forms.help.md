@@ -1,27 +1,29 @@
-# sharepoint_helpdesk_request - Help Guide
-## Purpose
+# SharePoint Helpdesk Request - Help Guide
 
-This form is used to submit a request to the helpdesk for assistance with SharePoint site updates.
+## Purpose
+This form lets employees request SharePoint assistance from the IT helpdesk, so site and permission changes are tracked instead of being handled ad hoc. Any staff member who needs access changes, a new site, or a site removed submits this request with the affected site and users. It collects the requester's contact details, the type of change, the site involved, the affected users, and any additional context the helpdesk needs.
 
 ## How To Complete This Form
-
 To complete this form, follow these steps:
 
-1. Fill in your **Name**, **Email**, and **Phone** fields with the required information.
-2. Enter a brief **Subject** that describes the nature of your request.
-3. Provide a detailed **Description** of your issue or problem.
-4. Select the relevant **Sharepoint Site Update** option that best describes your issue.
-5. If applicable, select the personnel involved in the issue using the **Add Personnel** and **Remove Personnel** fields.
-6. Finally, click the submit button to send your request to the helpdesk.
+1.  Enter your full name and work email, plus a phone number if the helpdesk may call you.
+2.  Write a short subject and a clear description of what you need done.
+3.  Select the request type that best matches the action, such as adding a user to a group or creating a site.
+4.  Enter the name or URL of the affected SharePoint site, and list the users affected by the change.
+5.  Add any extra details and select which teams should be notified before submitting.
 
 ## Field-by-Field Explanation
 
-* **Name** (`name`, `text`, required): Enter your name to allow the helpdesk to address you correctly.
-* **Email** (`email`, `email`, required): Enter your email address so that the helpdesk can contact you.
-* **Phone** (`phone`, `text`, required): Enter your phone number so that the helpdesk can contact you in case of further questions.
-* **Subject** (`subject`, `text`, required): Describe the nature of your request in a few words.
-* **Description** (`description`, `text`, required): Provide a detailed description of your issue or problem.
-* **Sharepoint Site Update** (`sharepoint_site_update`, `select_one`, required): Select the option that best describes your issue, such as adding a user to a group.
-* **Add Personnel** (`sharepoint_site_update_details`, `select_multiple`, optional): Select the personnel involved in the issue, such as IT Department or Sharepoint Admin.
-* **Remove Personnel** (`remove_personnel`, `select_multiple`, optional): Select the personnel to be removed from the issue.
-* **Sharepoint Site Update Details** (`sharepoint_site_update_details`, `text`, optional): Provide any additional details about the issue.
+* **Full Name** (`name`, text, required): Your name, so the helpdesk can address you and route the request correctly.
+* **Email Address** (`email`, email, required): Your work email for updates on the request.
+* **Phone Number** (`phone`, text, optional): A phone number, if the helpdesk may need to reach you by phone.
+* **Subject** (`subject`, text, required): A one-line summary of the request.
+* **Description of Request** (`description`, text, required): The problem or change you need, detailed enough that the helpdesk can act on it.
+* **Request Type** (`request_type`, select_one, required): The SharePoint action required: add or remove a user from a group, update permissions, create or delete a site, or other assistance.
+* **Affected Site or Site Collection** (`affected_site`, text, required): The name or URL of the site the request applies to. Without this, the helpdesk cannot act on the request.
+* **Users Affected** (`affected_users`, text, optional): The names or work emails of the users whose access is being added, removed, or changed.
+* **Additional Details** (`details`, note, optional): Extra context such as the group or permission level involved, or a deadline.
+* **Notify These Teams** (`notify_teams`, select_multiple, optional): The teams to notify about the request, such as IT Department or SharePoint Admin, so the right people review it.
+
+## Before publishing
+Access and permission changes affect security, so confirm with your IT team that this form will not act on requests without the appropriate approval — for example, adding a user to a sensitive group should require a manager's sign-off, not just this form. Before going live, verify the request-type options match the workflows your SharePoint admins actually support, and add any fields you need for approval or cost tracking if your organization requires them. Handle the names and emails of affected users according to your organization's data-protection rules, since this form can contain personal data.

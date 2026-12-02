@@ -1,29 +1,33 @@
 # Utility Locating Field Report - Help Guide
-
 ## Purpose
-This form is used for reporting on utility locating field activities. It is meant to provide a record of the inspection process and any issues discovered or noted during the inspection.
+This form records the details of a utility locating field activity, so that each site visit has an accurate written record of what was inspected and what was found. It is filled out by the technician or field worker who performed the locate. The form collects the project and site details, the specific locations inspected, any damage or buried ducts encountered, inspection date and time, the tool used, and photo and comment references for the field record.
 
 ## How To Complete This Form
-To complete this form, simply fill in the required fields with as much information as you have available. Make sure to include as much detail as possible about the locations you inspected.
+Fill in the project name, site address, and the date and time of the inspection first — these identify the record. Then use the numbered Location fields to describe each point you inspected, such as a gas line, water main, or telecom cable; enter each located point in its own field and leave the rest blank. Record any damage or buried ducts you encountered, note the tool used, and add the file name or path of any photo you took. Use Notes and Comments for anything that doesn't fit the other fields.
 
 ## Field-by-Field Explanation
-* **Utility Locating Field Report** (1): This is the title of the form.
-* **Project Name** (2): Enter the name of the project or job you are working on.
-* **Site Address** (3): Enter the address of the location being inspected.
-* **Location 1** (4), **Location 2** (5), **Location 3** (6), **Location 4** (7), **Location 5** (8), **Location 6** (9), **Location 7** (10), **Location 8** (11), **Location 9** (12), **Location 10** (13), **Location 11** (14), **Location 12** (15), **Location 16** (17), **Location 17** (18), **Location 18** (19), **Location 20** (21), **Location 21** (22), **Location 22** (23): These fields are for noting any locations you inspected during the field activity.
-* **Notes** (26): Use this field to add any additional notes or comments about the inspection.
-* **Location of Damage** (27): If you discovered any damage, enter the location of the damaged area.
-* **Location of Buried Duct** (28): If you encountered any buried ducts, enter the location of the duct.
-* **Photo** (29): If you took a photo during the inspection, enter the file name or location of the photo.
-* **Assigned to** (30): Enter the name of the person responsible for this field activity.
-* **Date Inspected** (31): Enter the date of the inspection.
-* **Time Inspected** (32): Enter the time of the inspection.
-* **Assigned Tool** (33): Enter the name of the tool used for the inspection.
-* **Tool Number** (34): Enter the number of the tool used.
-* **Comments** (35): Use this field to add any additional comments about the inspection.
-* **Submit** (36): Once you have completed the form, click this button to submit your report.
+- **Project Name** — The name of the project or job this locate was performed for. (Required)
+- **Site Address** — The street address of the site inspected. (Required)
+- **Location 1 through Location 22** — Each numbered field holds one located point, such as a gas line, water main, or telecom cable. Use as many as you need and leave the rest blank.
+- **Notes** — Additional notes about the inspection.
+- **Location of Damage** — If damage was found, describe where it is located.
+- **Location of Buried Duct** — The location of any buried duct encountered during the locate.
+- **Photo** — The file name or path of the inspection photo, if one was taken.
+- **Assigned To** — The name of the technician responsible for this field activity.
+- **Date Inspected** — The date the inspection took place. (Required)
+- **Time Inspected** — The time the inspection took place. (Required)
+- **Assigned Tool** — The name of the locating tool or equipment used.
+- **Tool Number** — The serial or ID number of the tool used.
+- **Comments** — Any additional comments about the inspection.
 
 ## Tips
-* Make sure to include as much detail as possible when filling out the form.
-* If you have any questions or need clarification about a field, please contact the relevant personnel.
-* This form is for reporting on utility locating field activities. If you are not sure what this form is for, please contact the relevant personnel for guidance.
+- Enter each located point in its own Location field so the record stays legible and easy to search later.
+- Take a photo of anything unusual, such as damage or a buried duct, and note the file name in the Photo field so the photo can be matched to this report.
+- Record the date and time at the site, not from memory at the end of the day — accurate timestamps are important for field records.
+- If you encounter damage to a utility, follow your company's damage-reporting procedure in addition to filling out this form.
+
+## Before publishing
+- This form is a field record used by utility locating companies; it captures location data, technician names, and inspection details. Make sure responses are stored securely and are only accessible to the crew and management who need them, since site and project details can be operationally sensitive.
+- Do not imply that this form satisfies regulatory damage-reporting or one-call/locate-marking requirements on its own. Follow your jurisdiction's excavation and utility damage reporting rules separately.
+- Confirm that the Location fields match how your team actually records locate points; if you routinely inspect more locations than the form provides, add fields before publishing.
+- Decide who reviews completed reports (for example, a field supervisor or safety coordinator) and make sure the workflow is set up before the form goes live.

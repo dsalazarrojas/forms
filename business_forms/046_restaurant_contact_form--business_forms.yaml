@@ -1,102 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: restaurant_contact_form
+    title: Restaurant Contact Form
     pages:
     - id: 1
-      name: contact_form
-      label: Contact Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so we can reply to you directly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where you would like to receive our reply.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you, including area code.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: inquiry_type
+      label: Reason for Contacting
+      hint: Select the reason that best matches your message.
+      type: select_one
+      options:
+      - Reservation
+      - Takeout or Delivery Question
+      - Catering Inquiry
+      - Feedback on a Visit
+      - Private Event
+      - Other
+      required: true
     - id: 5
       name: message
       label: Message
-      hint: null
+      hint: Write your message with any relevant details such as party size, date, or order number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: select_one
-      label: Select One
-      hint: null
+      name: preferred_contact
+      label: Preferred Reply Method
+      hint: Choose how you would like us to reply.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone
+      - Either
       required: false
     - id: 7
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: date
-      label: Date
-      hint: null
+      name: visit_date
+      label: Visit or Event Date
+      hint: If your message is about a specific visit or event, select the date.
       type: date
       options: []
       required: false
-    - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
+    - id: 8
+      name: party_size
+      label: Party Size
+      hint: If requesting a reservation or event, enter the number of guests.
+      type: number
       options: []
       required: false
-    - id: 11
-      name: email_hint
-      label: Email Hint
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 12
-      name: phone_hint
-      label: Phone Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: select_date
-      label: Select Date
-      hint: null
+    - id: 9
+      name: newsletter_opt_in
+      label: Join Mailing List
+      hint: Choose whether you want occasional updates about specials and events.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Yes, Add Me to the List
+      - No Thanks
       required: false

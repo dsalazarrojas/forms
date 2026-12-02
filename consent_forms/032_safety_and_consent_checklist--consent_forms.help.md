@@ -1,27 +1,41 @@
-# Safety And Consent Checklist - Help Guide
+# Safety and Consent Checklist — Guide
 
 ## Purpose
-The Safety And Consent Checklist form is used to gather necessary contact information and ensure the individual has given their consent for certain procedures or treatments.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This checklist records that a participant has read the safety rules for an organized activity, understands the participation terms, and has given their consent before taking part. Organizers use it to confirm every participant meets the entry requirements and to keep a record of who acknowledged the rules and accepted the risks. The form collects the participant's name, date of birth, contact details, optional emergency contact, self-declaration of any health concern, consent to participate, an optional photo release, and a typed signature.
 
-1. Enter your contact information in the fields on the first page, including email, phone number, name, address, city, state, and country.
-2. Review and select the declaration of consent on the second page to confirm your agreement or disagreement.
-3. Provide any additional comments you may have.
+## How the form works
 
-## Field-by-Field Explanation
+The form is a single checklist of yes/no questions followed by contact details. The consent questions are deliberately one-answer choices, not open checkboxes, so there is no ambiguity about what each participant agreed to. A typed name plus today's date acts as the signature line.
 
-### 1. **Name** (`name`, `text`, required/optional): Enter your name as it appears on your official documents.
-### 2. **Phone** (`phone`, `text`, required/optional): Enter your phone number for contact purposes.
-### 3. **Email** (`email`, `email`, required/optional): Enter your email address for communication.
-### 4. **Address** (`address`, `text`, required/optional): Enter your address for contact purposes.
-### 5. **City** (`city`, `text`, required/optional): Enter the city where you reside or work.
-### 6. **State** (`state`, `text`, required/optional): Enter the state where you reside or work.
-### 7. **Country** (`country`, `text`, required/optional): Enter the country where you reside or work.
-### 8. **Declaration of Consent** (`declaration_of_consent`, `select_multiple`, required/optional): Choose how you intend to proceed with the consent.
-### 9. **Consent** (`consent`, `select_multiple`, required/optional): Select how you intend to proceed with the consent.
-### 10. **Comments** (`comments`, `text`, required/optional): Provide any additional comments or information about your consent.
-### 11. **Another Declaration of Consent** (`consent`, `select_multiple`, required/optional): Another opportunity to confirm your consent status. 
+- The health declaration is self-reported; organizers may follow up before allowing someone to take part, and they should if the answer is yes.
+- The photo release is a separate optional question, so declining photos does not affect participation.
+- If you are under the minimum age for the activity, a parent or guardian should complete the checklist on your behalf.
 
-Note: The fields on this form are optional, but please provide accurate and relevant information to ensure proper communication and consent procedures are followed.
+## Before publishing
+
+- This form records acknowledgment and consent but is not legal advice and does not replace the terms your own counsel prepares for your activity. Have the participation terms and risk wording reviewed before you rely on them.
+- The health question is a self-declaration, not a medical clearance. If your activity has real health requirements (fitness levels, existing conditions, doctor's clearance), put a separate clearance process in place; do not treat this question as one.
+- The form only supports the participant signing for themselves. If minors take part, either restrict this checklist to adults or add a parent or guardian signature line.
+- Keep completed checklists for the retention period your records policy requires, and say how the personal data (including the photo release) will be used.
+- Update the safety rules each time the activity changes, and tell participants what changed, because consent is only meaningful for the rules they actually read.
+
+## Questions and response options
+
+Below is the full field list for this form.
+
+| Field | Label | Type |
+| --- | --- | --- |
+| participant_name | Full name | Text |
+| date_of_birth | Date of birth | Date |
+| email | Email address | Email |
+| phone_number | Phone number | Text (optional) |
+| emergency_contact_name | Emergency contact name | Text (optional) |
+| emergency_contact_phone | Emergency contact phone | Text (optional) |
+| safety_rules_acknowledged | I have read and understand the safety rules for this activity. | Choice (Yes/No) |
+| health_self_declaration | Do you have any health condition that could make participation unsafe, or has a doctor advised against this activity? | Choice (Yes/No) |
+| consent_to_participate | I consent to participate and accept the risks described in the safety briefing. | Choice (Yes/No) |
+| photo_release | May we take photos or video during the activity for promotional purposes? | Choice (optional) |
+| signature_name | Type your full name as your signature | Text |
+| date_signed | Date | Date |
+| comments | Questions or concerns | Text (optional) |

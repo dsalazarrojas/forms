@@ -1,48 +1,35 @@
-# press_release_writer_referral_form - Help Guide
+# Press Release Writer Referral Form - Help Guide
+
 ## Purpose
-This form is used to refer potential candidates for job openings at companies in the marketing and press release writing fields.
+This form collects referrals of press release writers from people who have worked with them directly, such as colleagues, managers, and clients. Staffing and communications teams use it to gather the candidate's contact details, strengths, and a recommendation so they can evaluate the referral. Referrals submitted here do not guarantee the candidate a job, only a review.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill in your name, company, and email address to help us get in touch with you.
-2. Choose the type of company you represent (public, private, or other).
-3. Select the industry of the company.
-4. Choose the size of the company.
-5. Choose the location of the company.
-6. Select the job title of the position.
-7. Provide a brief job description.
-8. Confirm if the job opening currently exists.
-9. Provide a job opening description, if applicable.
-10. Choose the status of the job opening.
-11. Choose the type of job (full-time, part-time, or contract).
-12. Provide the city of the company location.
-13. Fill in any other required fields.
+1. Enter your own contact details so we can follow up with you about the referral.
+2. Provide the candidate's name, email, and any portfolio or sample links.
+3. Describe how you know the candidate, their experience, and why you recommend them.
+4. Confirm the candidate knows about this referral before submitting.
 
 ## Field-by-Field Explanation
+* **Your Name** (`id: 1`, `type: text`, required: yes): Your full name so we know who made the referral.
+* **Your Email** (`id: 2`, `type: email`, required: yes): We may contact you to confirm details about the candidate.
+* **Your Phone** (`id: 3`, `type: text`, required: no): A phone number with country and area code, if you can be reached.
+* **Your Company** (`id: 4`, `type: text`, required: no): The organization you are referring the candidate from.
+* **Candidate Name** (`id: 5`, `type: text`, required: yes): Full name of the press release writer you are referring.
+* **Candidate Email** (`id: 6`, `type: email`, required: yes): The candidate's best email address for follow-up.
+* **Candidate Phone** (`id: 7`, `type: text`, required: no): A phone number with country and area code, if known.
+* **Portfolio or Writing Samples** (`id: 8`, `type: text`, required: no): A link to the candidate's portfolio, LinkedIn, or sample releases.
+* **How Do You Know the Candidate?** (`id: 9`, `type: select_one`, required: yes): Your relationship to the candidate, such as colleague, manager, or client.
+* **Years of Press Release Experience** (`id: 10`, `type: select_one`, required: no): Roughly how long the candidate has written press releases or PR content.
+* **Candidate Strengths** (`id: 11`, `type: select_multiple`, required: no): Every area where the candidate is strongest.
+* **Why Do You Recommend Them?** (`id: 12`, `type: text`, required: yes): Specific examples of their writing or results.
+* **Candidate Consent** (`id: 13`, `type: select_one`, required: yes): Whether the candidate knows about and agrees to this referral.
 
-* **Name** (1, text, required): Please fill in your name.
-* **Company** (2, text, required): This is the name of the company you represent.
-* **Email** (3, email, required): Please provide your email address so we can get in touch with you.
-* **Phone** (4, text, required): This is the phone number of the person referring this job opening.
-* **Description** (5, note, optional): Please provide a brief description of the company and job opening.
-* **Company Website** (6, text, optional): If the company has a website, please provide the URL.
-* **Company Type** (7, select_one, required): This is the type of company you represent (public, private, or other).
-* **Industry** (8, select_multiple, required): Select all the industries that apply to the company.
-* **Company Size** (9, select_multiple, required): Select the size of the company (large, medium, small, or other).
-* **Location** (10, select_multiple, required): Select the location of the company (north america, europe, asia, africa, or other).
-* **Job Title** (11, select_one, required): This is the title of the job opening.
-* **Job Description** (12, text, required): Please provide a brief description of the job opening.
-* **Contact Person** (13, text, required): This is the name of the person who can be contacted about the job opening.
-* **Job Opening** (14, select_one, required): Confirm if the job opening currently exists.
-* **Job Opening Description** (15, text, optional): If the job opening exists, please provide a brief description of the job.
-* **Job Status** (16, select_one, required): This is the status of the job opening (open, closed).
-* **Job Start Date** (17, date, optional): If the job opening is open, provide the expected start date.
-* **Job End Date** (18, date, optional): If the job opening is closed, provide the end date.
-* **Job Type** (19, select_multiple, required): This is the type of job (full-time, part-time, or contract).
-* **Job Hours** (20, text, optional): If applicable, provide the number of hours worked.
-* **Job Description** (21, text, optional): This is an additional description of the job.
-* **Company Address** (22, text, optional): If applicable, provide the company address.
-* **Country** (23, text, optional): If applicable, provide the country of the company.
-* **City** (24, text, required): This is the city of the company location.
-* **State** (25, text, optional): If applicable, provide the state of the company location.
+## Tips
+* Do not refer a candidate without their knowledge; confirm they are comfortable being put forward.
+* Concrete examples in Why Do You Recommend Them? make the referral much easier to evaluate.
+* Double-check the candidate's email, since all follow-up goes there.
+
+## Before publishing
+Let referrers know that a referral is a recommendation, not a job offer or a promise of employment. Consider adding a privacy notice explaining how candidate contact details will be stored and how long they will be kept. If your organization runs a referral incentive, link to its terms rather than describing them in the form.

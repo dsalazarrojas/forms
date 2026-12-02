@@ -1,205 +1,216 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_partner_information_form
+    title: Corporate Partner Information
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the first name of the primary contact for this partnership.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the last name of the primary contact.
       type: text
       options: []
       required: true
     - id: 3
-      name: company
-      label: Company
-      hint: null
+      name: company_name
+      label: Company Legal Name
+      hint: Enter the full legal name of the partner company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: company_type
       label: Company Type
-      hint: null
+      hint: Select the legal structure of the company.
       type: select_one
       options:
-      - Limited
-      - Unlimited
+      - Corporation
+      - Limited Liability Company (LLC)
+      - Partnership
+      - Nonprofit
       - Other
       required: false
     - id: 5
       name: industry
       label: Industry
-      hint: null
+      hint: Select all industries that describe the company's primary business.
       type: select_multiple
       options:
       - Finance
       - Technology
       - Healthcare
-      required: true
+      - Manufacturing
+      - Retail and Consumer Goods
+      - Education
+      - Professional Services
+      - Other
+      required: false
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Business Address
+      hint: Enter the main business street address, including city and state or region.
       type: text
       options: []
       required: false
     - id: 7
-      name: zip
-      label: ZIP
-      hint: null
-      type: number
+      name: zip_code
+      label: ZIP or Postal Code
+      hint: Enter the ZIP or postal code for the business address.
+      type: text
       options: []
       required: false
     - id: 8
       name: email
-      label: Email
-      hint: null
+      label: Work Email Address
+      hint: Enter the best email for partnership correspondence.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: phone
-      label: Phone
-      hint: null
+      label: Business Phone Number
+      hint: Enter the primary phone number, including country code if outside the US.
       type: text
       options: []
       required: false
     - id: 10
       name: website
-      label: Website
-      hint: null
+      label: Company Website
+      hint: Enter the company website URL (e.g., https://example.com).
       type: text
       options: []
       required: false
     - id: 11
       name: contact_person
-      label: Contact Person
-      hint: null
+      label: Additional Contact Person
+      hint: If someone other than the primary contact should receive partnership updates, enter their name.
       type: text
       options: []
       required: false
     - id: 12
       name: job_title
       label: Job Title
-      hint: null
+      hint: Enter the primary contact's job title (e.g., Partnership Manager).
       type: text
       options: []
       required: false
     - id: 13
       name: department
       label: Department
-      hint: null
+      hint: Enter the department responsible for this partnership (e.g., Business Development).
       type: text
       options: []
       required: false
     - id: 14
       name: role
-      label: Role
-      hint: null
+      label: Role in Partnership
+      hint: Select the role of the primary contact in relation to this partnership.
       type: select_one
       options:
-      - CEO
-      - COO
+      - Chief Executive Officer (CEO)
+      - Chief Operating Officer (COO)
+      - Director
+      - Partnership Manager
+      - Authorized Representative
       - Other
       required: false
     - id: 15
       name: fax
-      label: Fax
-      hint: null
+      label: Fax Number
+      hint: Enter the fax number if you still use one for formal correspondence. Leave blank otherwise.
       type: text
       options: []
       required: false
     - id: 16
-      name: date
-      label: Date
-      hint: null
+      name: submission_date
+      label: Submission Date
+      hint: Select the date you are submitting this information.
       type: date
       options: []
-      required: false
+      required: true
     - id: 17
-      name: time
-      label: Time
-      hint: null
+      name: submission_time
+      label: Submission Time
+      hint: Enter the time of submission for record keeping. Leave blank if not needed.
       type: time
       options: []
       required: false
     - id: 18
-      name: note
-      label: Note
-      hint: null
+      name: general_notes
+      label: General Notes
+      hint: Add any context about the partnership, such as referral source or expected start date.
       type: note
       options: []
       required: false
     - id: 19
-      name: agreement_signed
-      label: Agreement Signed
-      hint: null
+      name: agreement_status
+      label: Partnership Agreement Status
+      hint: Indicate whether the partnership agreement has been signed, is pending, or is under review.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Pending
+      - Signed
+      - Pending Signature
+      - Under Review
+      - Not Applicable
       required: true
     - id: 20
-      name: terms_of_service
-      label: Terms of Service
-      hint: null
-      type: select_multiple
+      name: terms_acceptance
+      label: Terms of Service Acceptance
+      hint: Confirm that you have reviewed and accept the terms of service for the partnership.
+      type: select_one
       options:
-      - Terms and Conditions
-      - Acceptance of Terms
-      - Both
+      - Accepted
+      - Not Accepted
+      - Pending Review
       required: true
     - id: 21
-      name: privacy_policy
-      label: Privacy Policy
-      hint: null
-      type: select_multiple
+      name: privacy_acceptance
+      label: Privacy Policy Acceptance
+      hint: Confirm that you have reviewed and accept the privacy policy governing partner data.
+      type: select_one
       options:
-      - Privacy and Data Security
-      - Acceptance of Privacy
-      - Both
+      - Accepted
+      - Not Accepted
+      - Pending Review
       required: true
     - id: 22
       name: agreement_date
-      label: Agreement Date
-      hint: null
+      label: Agreement Effective Date
+      hint: Enter the date the agreement becomes effective, if applicable.
       type: date
       options: []
-      required: true
+      required: false
     - id: 23
       name: agreement_time
-      label: Agreement Time
-      hint: null
+      label: Agreement Effective Time
+      hint: Enter the effective time if your agreement specifies one. Otherwise leave blank.
       type: time
       options: []
       required: false
     - id: 24
-      name: agreement_note
-      label: Agreement Note
-      hint: null
+      name: agreement_notes
+      label: Agreement Notes
+      hint: Add any notes about negotiated terms or conditions that reviewers should know.
       type: note
       options: []
       required: false
     - id: 25
-      name: agreement_signed_date
-      label: Agreement Signed Date
-      hint: null
-      type: date
+      name: authorized_signatory_name
+      label: Authorized Signatory Name
+      hint: Enter the full name of the person authorized to sign on behalf of the company, if different from the primary contact.
+      type: text
       options: []
       required: false
     - id: 26
-      name: agreement_signed_time
-      label: Agreement Signed Time
-      hint: null
-      type: time
+      name: authorized_signatory_title
+      label: Authorized Signatory Title
+      hint: Enter the title of the authorized signatory (e.g., CEO, General Counsel).
+      type: text
       options: []
       required: false

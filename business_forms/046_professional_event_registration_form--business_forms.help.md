@@ -1,24 +1,33 @@
-# Professional Event Registration Form - Help Guide
+# Professional Event Registration — Help Guide
+
 ## Purpose
-This form is used to collect and manage professional event information, including events such as conferences, workshops, or seminars.
+
+This form registers individuals for a professional event such as a conference, workshop, or seminar. It is used by attendees, speakers, and sponsor representatives to reserve a seat, indicate attendance type, and provide payment preferences. The form collects event details, timing, venue, and registration specifics so organizers can manage capacity and communication.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the event name in the `event_name` field.
-2. Select the event date and time in the `event_date` and `event_time` fields, respectively.
-3. Provide the event location in the `event_location` field.
-4. Choose the event organizers in the `event_organizers` field.
-5. Select the attendees in the `event_attendees` field.
-6. Enter the registration count in the `event_registrations_count` field.
+1. Select your registration type, enter the event name, date, preferred arrival or session time, and the venue or online location.
+2. Tell us how you heard about the event and note any additional guests or accommodation needs.
+3. Enter the number of tickets and your payment status, then submit. You will receive a confirmation email with next steps.
 
 ## Field-by-Field Explanation
-* **Event Details** (`event_details`, `text`, required: false): This field is optional and can be used to provide additional notes or details about the event.
-* **event_name** (`event_name`, `text`, required: false): Enter the name of the event, e.g. "Conference on Artificial Intelligence".
-* **event_date** (`event_date`, `date`, required: false): Select the date of the event, e.g. "2022-09-01".
-* **event_time** (`event_time`, `time`, required: false): Select the time of the event, e.g. "09:00 AM".
-* **event_location** (`event_location`, `text`, required: false): Enter the location of the event, e.g. "New York City, USA".
-* **event_organizers** (`event_organizers`, `select_one`, required: false): Choose one of the provided options for the event organizers, e.g. "Organizer 1".
-* **event_attendees** (`event_attendees`, `select_multiple`, required: false): Select multiple attendees for the event, e.g. "Attendee 1, Attendee 2, Attendee 3".
-* **event_registrations** (`event_registrations`, `number`, required: false): Enter the number of registrations for the event, e.g. "10".
-* **event_registrations_count** (`event_registrations_count`, `select_one`, required: false): Choose the number of registrations count for the event, e.g. "1", "2", or "3".
+
+* **Registration Type** (required): Choose In-Person Attendee, Virtual Attendee, Speaker or Panelist, or Sponsor Representative.
+* **Event Name** (required): Exact name of the conference or seminar, e.g. "Annual Finance Leadership Forum."
+* **Event Date** (required): First day of the event; add multi-day details in confirmation follow-up.
+* **Arrival or Session Time** (optional): Preferred arrival or session start time.
+* **Event Location or Venue** (required): City and venue or "Online" for virtual attendance.
+* **How Did You Hear About This Event?** (optional): Employer or Colleague, Professional Association, Social Media, Email Invitation, or Past Attendee.
+* **Additional Guests** (optional): Check any that apply: No Additional Guests, One Guest, Accessibility Accommodation Requested, or Dietary Requirement to Note.
+* **Number of Tickets** (required): Total seats including yourself. Enter a number such as 1 or 2.
+* **Payment Status** (optional): Pay Now, Pay at Event, Invoice My Organization, or Complimentary or Sponsored.
+
+## Before Publishing
+
+Map registration types to your actual ticket logic and capacity limits — especially speaker versus sponsor quotas. Clarify refund, transfer, and cancellation terms near the submit button rather than only in this guide. This form collects intent to attend; it does not confirm a seat until payment or approval is processed, so state your confirmation timeline. If you collect accessibility or dietary information, describe how you will use and protect it and who will have access. Review data-retention needs for attendee lists after the event.
+
+## Tips
+
+* Register early if you need unique accommodation — lead time helps organizers plan.
+* Double-check the event date and venue before travel, especially for multi-day events across time zones.
+* Keep one submission per person; add group members as additional tickets rather than separate registrations if your system aggregates by email.

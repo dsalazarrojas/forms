@@ -1,74 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: leadership_development_audit_form
+    title: Leadership Development Audit Form
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: auditor_name
+      label: Auditor Name
+      hint: Enter your name as the person completing the audit
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: leader_effectiveness
-      label: leadership_effectiveness
-      hint: null
-      type: number
+      name: department
+      label: Department or Team
+      hint: Enter the department or team being audited
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: team_dynamics
-      label: team_dynamics
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: audit_date
+      label: Audit Date
+      hint: Enter the date you are conducting this audit
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: leader_skills
-      label: leadership_skills
-      hint: null
+      name: leader_effectiveness
+      label: Overall Leadership Effectiveness
+      hint: Rate overall leadership effectiveness on a scale of 1 (low) to 5 (high)
       type: select_one
       options:
-      - Skill 1
-      - Skill 2
-      - Skill 3
-      required: false
+      - 1 - Needs significant improvement
+      - 2 - Below expectations
+      - 3 - Meets expectations
+      - 4 - Above expectations
+      - 5 - Exceptional
+      required: true
     - id: 5
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
+      name: team_dynamics
+      label: Team Dynamics Observed
+      hint: Select all dynamics that describe the team you are auditing
+      type: select_multiple
+      options:
+      - Collaborative and supportive
+      - Clear goals and roles
+      - Regular feedback and coaching
+      - Accountability for results
+      - Open communication and trust
+      - Needs improvement in cohesion
       required: false
     - id: 6
-      name: recommendations
-      label: recommendations
-      hint: null
-      type: text
-      options: []
+      name: leadership_strengths
+      label: Key Leadership Strengths
+      hint: Select the strongest leadership skills demonstrated
+      type: select_multiple
+      options:
+      - Communication
+      - Decision-making
+      - Coaching and mentoring
+      - Strategic planning
+      - Conflict resolution
+      - Change management
+      - Emotional intelligence
       required: false
     - id: 7
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: development_gaps
+      label: Development Gaps
+      hint: Describe the most important gaps or growth areas you observed
       type: text
       options: []
       required: false
     - id: 8
-      name: assigned_tool_other
-      label: other_assigned_tool
-      hint: null
+      name: feedback_summary
+      label: Feedback Summary
+      hint: Summarize key feedback from team members or stakeholders
       type: text
       options: []
       required: false
     - id: 9
-      name: submit
-      label: submit
-      hint: null
+      name: recommendations
+      label: Recommendations
+      hint: Suggest specific development actions, training, or coaching
       type: text
       options: []
+      required: false
+    - id: 10
+      name: priority_level
+      label: Priority Level
+      hint: Select the priority for acting on these findings
+      type: select_one
+      options:
+      - Low - monitor
+      - Medium - plan within quarter
+      - High - act within 30 days
       required: false

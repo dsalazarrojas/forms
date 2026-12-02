@@ -1,67 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: job_progress_tracker
+    title: Job Progress Tracker
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: job_name
+      label: Job or Project Name
+      hint: Enter the name of the job you are tracking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_tasks
-      label: Project Tasks
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: deadlines
-      label: Deadlines
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Select the date of this progress update.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: assigned_lead
+      label: Assigned Lead
+      hint: Enter the name of the person responsible for this job.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: milestone_info
-      label: Milestone Info
-      hint: null
+      name: current_phase
+      label: Current Phase
+      hint: Choose the phase that best describes where the job stands.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Not started
+      - In progress
+      - Review
+      - Blocked
+      - Completed
+      required: true
     - id: 5
-      name: team_members
-      label: Team Members
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: task_progress
-      label: Task Progress
-      hint: null
+      name: progress_percent
+      label: Progress
+      hint: Enter overall completion as a percentage from 0 to 100.
       type: number
+      options: []
+      required: true
+    - id: 6
+      name: upcoming_deadline
+      label: Next Deadline
+      hint: Select the next key deadline for this job.
+      type: date
       options: []
       required: false
     - id: 7
-      name: deadline_date
-      label: Deadline
-      hint: null
-      type: date
+      name: milestones
+      label: Key Milestones
+      hint: List completed and upcoming milestones for this period.
+      type: text
       options: []
       required: false
     - id: 8
-      name: assigned_team_lead
-      label: Assigned Team Lead
-      hint: null
+      name: blockers_notes
+      label: Blockers and Notes
+      hint: Describe any blockers, risks, or decisions needed.
       type: text
       options: []
       required: false

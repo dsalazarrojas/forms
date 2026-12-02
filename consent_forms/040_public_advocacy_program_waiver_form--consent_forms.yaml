@@ -1,188 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: public_advocacy_program_waiver_form
+    title: Public Advocacy Program Participation Waiver Form
     pages:
     - id: 1
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: participant_full_name
+      label: Participant Full Legal Name
+      hint: Your name as it should appear on the program roster and this signed waiver.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: program_details
-      label: Program Details
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: risks
-      label: Risks
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: legal_protections
-      label: Legal Protections
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: advocacy_agreement
-      label: Advocacy Agreement
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Used to send event details, schedule changes, and your signed waiver copy.
       type: email
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Mobile Phone Number
+      hint: A number reachable on the day of the activity in case of schedule changes or emergencies.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: program_activity
+      label: Activity You Are Signing Up For
+      hint: Choose the advocacy activity covered by this waiver.
+      type: select_one
+      options:
+      - Community canvassing or door-knocking
+      - Public rally, march, or demonstration
+      - Lobby day or legislative visit
+      - Speaker panel, tabling, or community event
+      - Other activity described in notes
+      required: true
+    - id: 5
+      name: activity_date
+      label: Activity Date
+      hint: The scheduled date of the activity listed on your confirmation materials.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone not attending the activity who can be reached if there is an incident.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: emergency_contact_phone
+      label: Emergency Contact Phone Number
+      hint: The best number for your emergency contact during activity hours.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: waiver
-      label: Waiver
-      hint: null
+      name: medical_conditions
+      label: Relevant Medical or Accessibility Needs
+      hint: Optional - anything event staff should know to support you or respond in an emergency. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 9
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: note
-      label: Note
-      hint: null
+      name: risk_acknowledgment
+      label: Risks of Participation
+      hint: Advocacy activities may involve extended time outdoors in varying weather, prolonged standing or walking, crowded venues, travel between locations, and interaction with members of the public who may disagree strongly with the campaign. Property you bring is your responsibility. By continuing, you acknowledge these general risks; the full waiver posted by the program contains the complete terms.
       type: note
       options: []
       required: false
-    - id: 12
-      name: select_one
-      label: Select One
-      hint: null
+    - id: 10
+      name: risk_acceptance
+      label: Assumption of Risk
+      hint: Select only after reading the full waiver provided with your registration materials.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
+      - I have read the waiver and voluntarily assume the described risks
+      - I do not accept - please contact me about alternatives
+      required: true
+    - id: 11
+      name: conduct_agreement
+      label: Code of Conduct Agreement
+      hint: Participants must follow staff instructions, remain nonviolent, and treat community members and fellow volunteers with respect.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: date_time
-      label: Date/Time
-      hint: null
+      - I agree to follow the program's code of conduct
+      - I do not agree
+      required: true
+    - id: 12
+      name: media_consent
+      label: Photo and Video Consent
+      hint: Program photographers may document events for reports and promotion.
+      type: select_one
+      options:
+      - Yes - I consent to being photographed or recorded for program promotional use
+      - No - please do not photograph or record me for promotional use
+      required: true
+    - id: 13
+      name: participation_notes
+      label: Additional Notes
+      hint: Optional - describe any other activity you selected, dietary needs for catered events, or questions for the organizers.
       type: text
       options: []
       required: false
+    - id: 14
+      name: participant_signature
+      label: Participant Signature
+      hint: Type your full legal name to sign this waiver electronically.
+      type: text
+      options: []
+      required: true
     - id: 15
-      name: program_particpant_agreement
-      label: Program/Particpant Agreement
-      hint: null
-      type: number
+      name: guardian_signature
+      label: Parent or Guardian Signature
+      hint: Required only if the participant is under 18. Typing your name confirms you are the parent or legal guardian and accept these terms on the participant's behalf.
+      type: text
       options: []
       required: false
     - id: 16
-      name: advocacy_agreement_date
-      label: Advocacy Agreement Date
-      hint: null
+      name: date_signed
+      label: Date Signed
+      hint: The date this waiver was completed.
       type: date
       options: []
-      required: false
-    - id: 17
-      name: participant_declaration
-      label: Participant Declaration
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: participant_signature
-      label: Participant Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: program_manager_signature
-      label: Program Manager Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: date_program_manager_signature
-      label: Date Program Manager Signature
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: program_manager_name
-      label: Program Manager Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: program_manager_email
-      label: Program Manager Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: program_manager_phone
-      label: Program Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: date_program_manager_phone
-      label: Date Program Manager Phone
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: participant_agreement_date
-      label: Participant Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

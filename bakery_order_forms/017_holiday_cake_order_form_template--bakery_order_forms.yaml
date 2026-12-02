@@ -1,183 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: holiday_cake_order_form_template
+    title: Holiday Cake Order Form
     pages:
     - id: 1
-      name: delivery_details
-      label: Delivery details
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter your full name for the order
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_details
-      label: Customer details
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: Email for order confirmation and updates
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: order_details
-      label: Order details
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Phone number where we can reach you about the order
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: billing_details
-      label: Billing details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: cake_size
+      label: Cake Size
+      hint: Choose the size you need for your gathering
+      type: select_one
+      options:
+      - 6-inch (serves 6-8)
+      - 8-inch (serves 10-12)
+      - 10-inch (serves 16-20)
+      - Sheet Cake (serves 24-30)
+      required: true
     - id: 5
-      name: order_summary
-      label: Order summary
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: cake_flavor
+      label: Cake Flavor
+      hint: Select your preferred cake flavor
+      type: select_one
+      options:
+      - Vanilla
+      - Chocolate
+      - Red Velvet
+      - Carrot
+      - Lemon
+      required: true
     - id: 6
-      name: payment_details
-      label: Payment details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: frosting_type
+      label: Frosting Type
+      hint: Choose frosting for the cake
+      type: select_one
+      options:
+      - Buttercream
+      - Cream Cheese
+      - Whipped Cream
+      - Chocolate Ganache
+      required: true
     - id: 7
-      name: delivery_address
-      label: Delivery address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: holiday_theme
+      label: Holiday Theme or Design
+      hint: Select the holiday design or describe custom decor
+      type: select_one
+      options:
+      - Classic Holiday (Wreath / Snowflake)
+      - Christmas Tree and Gifts
+      - Hanukkah
+      - New Year Celebration
+      - Custom Design (describe below)
+      required: true
     - id: 8
-      name: delivery_time
-      label: Delivery time
-      hint: null
+      name: custom_message
+      label: Custom Message on Cake
+      hint: Text to write on the cake, or leave blank for no message
       type: text
       options: []
       required: false
     - id: 9
-      name: delivery_method
-      label: Delivery method
-      hint: null
-      type: select_one
-      options:
-      - Delivery to Home
-      - Delivery to Office
-      - Delivery to Other
+      name: allergen_notes
+      label: Allergies or Dietary Notes
+      hint: List allergies or dietary needs, e.g. nut-free, gluten-free
+      type: text
+      options: []
       required: false
     - id: 10
-      name: customer_notes
-      label: Notes
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: How many cakes of this design do you need?
+      type: number
       options: []
-      required: false
+      required: true
     - id: 11
-      name: order_notes
-      label: Order notes
-      hint: null
-      type: text
+      name: needed_date
+      label: Needed Date
+      hint: Date you need the cake ready
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: billing_address
-      label: Billing address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pickup_method
+      label: Pickup or Delivery
+      hint: Choose how you want to receive your order
+      type: select_one
+      options:
+      - Store Pickup
+      - Local Delivery
+      required: true
     - id: 13
-      name: billing_phone
-      label: Billing phone
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Street address for delivery, if applicable
       type: text
       options: []
       required: false
     - id: 14
-      name: customer_email
-      label: Customer email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: billing_email
-      label: Billing email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: delivery_phone
-      label: Delivery phone
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Any extra details for the baker
       type: text
-      options: []
-      required: false
-    - id: 17
-      name: delivery_email
-      label: Delivery email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: delivery_notes
-      label: Delivery notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: order_instructions
-      label: Order instructions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: billing_notes
-      label: Billing notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: custom_message
-      label: Custom message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: order_status
-      label: Order status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: order_date
-      label: Order date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: order_time
-      label: Order time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: order_total
-      label: Order total
-      hint: null
-      type: number
       options: []
       required: false

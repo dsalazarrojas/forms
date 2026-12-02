@@ -1,57 +1,45 @@
-# semi_structured_interview_guide - Help Guide
-
+# Semi-Structured Interview Guide - Help Guide
 ## Purpose
-The Semi-Structured Interview Guide is a form designed to collect detailed information from researchers and interviewees. It captures crucial details about the research process, including researcher and interviewee information, interview settings, and the structure of the interviews. This guide is essential for conducting thorough and comprehensive interviews, ensuring that all necessary data is collected for analysis and reporting.
+
+This guide is a planning and logging tool for researchers conducting semi-structured interviews. It captures who conducted the interview, the participant identifier, the setting and method, the interview goal, and the question list, plus space for notes afterward. The completed guide gives the research team a consistent record of each interview for analysis and reporting.
 
 ## How To Complete This Form
 
-1. Begin by filling in your researcher information, which includes your name, contact details, and any other relevant details.
-2. Enter the interview information, such as the number of questions, the interview location, and the date.
-3. Provide a list of questions for the interview, specifying whether they are open-ended, closed-ended, or both.
-4. Select the type of questionnaire to be used, whether open-ended, closed-ended, or both.
-5. Enter any notes or comments from the researcher and interviewee.
-6. Indicate if the interview was conducted by you or someone else.
-7. Specify the time required for the interview.
-8. Enter the location and any other details about the interview setting.
-9. Select the skills you, as the researcher, possess, such as active listening and questioning.
-10. Enter any comments or notes from the researcher.
-11. Enter any additional details about the interview plan.
-12. Finally, enter the interviewee's information, including their phone number and email address.
+To complete this form, follow these steps:
+
+1. Read the introduction to confirm what the guide is for.
+2. Enter the researcher's name and email, and a participant code for the interviewee.
+3. Record the interview date, setting, method, and expected duration in minutes.
+4. Write the interview goal in one or two sentences.
+5. Select the question style and paste or write out the question list in order.
+6. Optionally select the interviewer skills you will apply.
+7. After the interview, add researcher notes and verbatim interviewee comments, then submit.
 
 ## Field-by-Field Explanation
 
-* **Researcher Information** (Researcher Information, note, required): Enter your name, contact details, and any other relevant information.
-* **Interview Information** (Interview Information, text, required): Enter details about the interview, including the number of questions, location, and date.
-* **Researcher Notes** (Researcher Notes, note, required): Enter any notes or comments from the researcher.
-* **Interview Plan** (Interview Plan, text, required): Enter a list of questions for the interview, specifying whether they are open-ended, closed-ended, or both.
-* **Interviewee Information** (Interviewee Information, text, required): Enter details about the interviewee, including any relevant contact information.
-* **List of Questions** (List of Questions, select_multiple, required): Select the type of questions to be asked in the interview, whether open-ended, closed-ended, or both.
-* **Questions** (Questions, text, optional): Enter any additional questions or notes.
-* **Questionnaire** (Questionnaire, select_one, required): Select the type of questionnaire to be used, whether open-ended, closed-ended, or both.
-* **Researcher Comments** (Researcher Comments, text, optional): Enter any comments or notes from the researcher.
-* **Interviewee Comments** (Interviewee Comments, text, optional): Enter any comments or notes from the interviewee.
-* **Interview Conducted By** (Interview Conducted By, select_one, required): Indicate if you or someone else conducted the interview.
-* **Time Required** (Time Required, number, required): Specify the time required for the interview.
-* **Date** (Date, date, required): Enter the date of the interview.
-* **Interview Location** (Interview Location, text, required): Enter the location of the interview.
-* **Interviewer Skills** (Interviewer Skills, select_multiple, required): Select the skills you, as the researcher, possess, such as active listening and questioning.
-* **Interviewer Notes** (Interviewer Notes, note, optional): Enter any notes or comments from the researcher.
-* **Interview Plan 2** (Interview Plan 2, text, optional): Enter any additional details about the interview plan.
-* **Interview Plan Details** (Interview Plan Details, text, optional): Enter any additional details about the interview.
-* **Researcher Skills** (Researcher Skills, select_multiple, required): Select the skills you, as the researcher, possess, such as active listening and questioning.
-* **Researcher Comments** (Researcher Comments, text, optional): Enter any comments or notes from the researcher.
-* **Interviewee Information 2** (Interviewee Information 2, text, required): Enter additional details about the interviewee.
-* **Interview Prophets** (Interview Prophets, select_one, required): Indicate if the interview has a prophet or not.
-* **Phone** (Phone, text, required): Enter the interviewee's phone number.
-* **Email** (Email, email, required): Enter the interviewee's email address.
-* **Researcher Email** (Researcher Email, email, optional): Enter your contact email address.
-* **Interviewer Skills 2** (Interviewer Skills 2, select_multiple, optional): Select any additional skills you possess, such as nonverbal and calm.
-* **Interviewer Notes 2** (Interviewer Notes 2, note, optional): Enter any additional notes or comments from the researcher.
+* **Researcher Name**: The researcher running the interview, for attribution in the study records.
+* **Researcher Email**: The researcher's contact, used by the study team for follow-up.
+* **Interviewee Identifier**: A participant code (such as P-07) rather than a real name, to keep responses anonymous.
+* **Interview Date**: When the interview took place.
+* **Interview Setting**: The physical or virtual place where the interview happened.
+* **Interview Method**: Whether it was in person, by video call, by phone, or another format.
+* **Expected Duration (Minutes)**: The planned length of the interview in minutes.
+* **Interview Goal**: A concise statement of what the interview explores, used to keep the conversation on track.
+* **Question Style**: Whether the questions are open-ended, closed-ended, or a mix.
+* **Question List**: The ordered questions or topic prompts to cover.
+* **Interviewer Skills to Apply**: Optional reminder of skills to use, such as active listening and empathy.
+* **Researcher Notes**: Optional observations and follow-up prompts that worked.
+* **Interviewee Comments**: Optional verbatim quotes or key points worth capturing for analysis.
 
-## Tips
+Tips:
 
-* Make sure to complete all required fields before submitting the form.
-* Double-check the accuracy of the information entered.
-* Be thorough and detailed in providing information.
-* Follow the guidelines provided above to ensure a smooth and error-free form submission.
-* If you have any doubts or concerns, feel free to reach out to us for assistance.
+* Fill out the planning fields before the interview and the notes fields right after, while details are fresh.
+* Use a participant code, not a full name, so the interview record stays anonymized.
+* Keep the question list to what you can cover in the expected duration to avoid rushing the participant.
+
+## Before publishing
+
+- Check whether your institution requires ethics board or IRB review before interviews with human participants. Using this guide does not grant that approval — keep the approval decision with your institution.
+- Do not collect more identifying information than the study needs. This guide asks for a participant code; remind researchers not to type real names or other identifiers into the free-text fields.
+- Confirm participants have given informed consent to be interviewed and, if you plan to record, consent to recording. Note the recording policy in your study materials.
+- Store completed guides where only the research team can access them, and plan how long the records will be kept before deletion.

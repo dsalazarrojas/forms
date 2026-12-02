@@ -1,65 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: customer_support_escalation_request_form
+    title: Customer Support Escalation Request
     pages:
     - id: 1
       name: customer_support_escalation_request
-      label: Customer Support Escalation Request
-      hint: null
+      label: Existing ticket or case number (if any)
+      hint: The reference from your original support request. Leave blank if this is your first contact about the issue.
       type: text
       options: []
       required: false
     - id: 2
-      name: customer_issue
-      label: Customer Issue
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: issue_description
-      label: Issue Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Your name
+      hint: The person our escalation team should address updates to.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: customer_contact_email
+      label: Email address
+      hint: Status updates and resolution notes are sent here.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: customer_contact_phone
+      label: Phone number (optional)
+      hint: For critical issues we may call to work through the problem live.
       type: text
       options: []
       required: false
     - id: 5
+      name: customer_support_email
+      label: Company or account name
+      hint: Optional - helps us find your records faster if you're a business customer.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: customer_issue
+      label: One-line summary of the issue
+      hint: A short subject, e.g. "Dashboard won't load since Tuesday's update".
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: issue_description
+      label: What's happening, since when, and what have you already tried?
+      hint: Include error messages, affected features, how many users are impacted, and any steps from your original ticket.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: issue_priority
-      label: Issue Priority
-      hint: null
+      label: How urgent is this issue?
+      hint: Critical = stopped work or data loss; High = major feature unusable; Medium = workaround exists; Low = question or minor glitch.
       type: select_one
       options:
       - Critical
       - High
       - Medium
       - Low
-      required: false
-    - id: 6
-      name: customer_contact_email
-      label: Customer Contact E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: customer_contact_phone
-      label: Customer Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: customer_support_email
-      label: Customer Support E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true

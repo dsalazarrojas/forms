@@ -46,6 +46,15 @@ The Camp Staff Application Form is used to collect information from potential st
 * **Applicant Signature** (`applicant_signature`, text, required): Sign your name as the applicant.
 * **Date Signed** (`signature_date`, date, required): Enter the date you signed the form.
 
+## Before Publishing
+
+Review this form with your HR or camp director before going live:
+
+- **Background checks**: make the background-check consent question required, and confirm the consent language matches what your screening provider needs. Also check that a background check is legally permitted and does not vary by state or region where you hire.
+- **Certifications**: if roles like lifeguard or activity specialist require proof of current certification (CPR, first aid, water safety), add a step in your review workflow to request and verify copies before an offer is made — the form collects the claim, not the proof.
+- **References**: only collect reference contact details after applicants confirm they can provide them, and make sure your team actually reaches out to references before extending an offer.
+- **Minor safety**: because staff work with children, note in your internal review that all applicants must be screened against your organization's policies for working with minors, separate from this form.
+
 ## Tips
 * Make sure to answer every question accurately and completely.
 * Review the form carefully before submitting it to ensure you have not missed any required fields.

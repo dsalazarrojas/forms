@@ -15,60 +15,71 @@ inputSchema:
     title: Retail Terms And Conditions Agreement
     pages:
     - id: 1
-      name: terms_and_conditions
-      label: Terms and Conditions
-      hint: null
-      type: text
+      name: agreement_notice
+      label: About This Agreement
+      hint: This form records your acceptance of the store's terms and conditions, including our return, exchange, warranty, and privacy policies.
+      type: note
       options: []
       required: false
     - id: 2
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - I accept
-      - I decline
-      - Maybe
-      required: false
-    - id: 3
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the full name of the person accepting these terms.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: email_address
+      label: Email Address
+      hint: The email where we will send a copy of this signed agreement.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: store_policies
-      label: Store Policies
-      hint: null
+      name: phone_number
+      label: Phone Number (Optional)
+      hint: Provide a phone number only if you would like to be contacted about this agreement.
       type: text
       options: []
       required: false
     - id: 5
-      name: signature
-      label: Sign
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: customer_service
-      label: Customer Service
-      hint: null
-      type: select_multiple
-      options:
-      - Customer Service 1
-      - Customer Service 2
-      - Customer Service 3
-      required: false
-    - id: 7
-      name: data_collection
-      label: Data Collection
-      hint: null
+      name: consent
+      label: Do you accept these terms and conditions?
+      hint: Select "I accept" to confirm you have read the full terms and agree to them.
       type: select_one
       options:
-      - With Consent
-      - Without Consent
-      - Not Specified
-      required: false
+      - I accept
+      - I decline
+      required: true
+    - id: 6
+      name: return_policy_acknowledgment
+      label: Return and Exchange Policy
+      hint: Confirm you have read and understand the store's return and exchange policy.
+      type: select_one
+      options:
+      - I have read and understand the return and exchange policy
+      - I have questions and will contact the store before agreeing
+      required: true
+    - id: 7
+      name: data_collection_consent
+      label: Data Collection Consent
+      hint: Select whether you agree to the store keeping your contact and purchase details for order processing and service follow-up.
+      type: select_one
+      options:
+      - Yes, I consent to my data being kept for order processing and follow-up
+      - No, I do not consent to my data being kept beyond this transaction
+      required: true
+    - id: 8
+      name: signature
+      label: Electronic Signature
+      hint: Type your full legal name as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: signature_date
+      label: Date of Signature
+      hint: The date you signed this agreement.
+      type: date
+      options: []
+      required: true

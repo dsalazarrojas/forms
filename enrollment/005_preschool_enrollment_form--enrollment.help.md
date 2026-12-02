@@ -1,65 +1,34 @@
-# preschool_enrollment_form - Help Guide
+# Preschool Enrollment Application Form — Help Guide
+
 ## Purpose
-This form is designed to collect information from families and parents for preschool enrollment purposes, including family and student details, payment methods, and contact information.
+Families use this form to apply for a seat in our preschool program. It collects the child's identity and age-placement details, the enrolling parent or guardian's information, emergency pickup and medical notes, and how you plan to handle tuition. The school uses these answers to confirm eligibility, prepare your enrollment packet, and set up billing. Submitting it does not guarantee a placement — staff will confirm available seats by email or phone.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
-
-1. Fill in the Family Information section with your family's details.
-2. Provide the student's information, including name, date of birth, grade level, and address.
-3. Select the payment type and method.
-4. Add any additional payment details.
-5. Enter the contact person's name and contact information.
+Start with your child's details, then complete the parent, address, and contact sections so we can reach you about placement. Answer the pickup authorization and allergy questions carefully — preschool staff rely on them from the first day. Finish with your payment preferences; only the deposit status is needed before a seat is confirmed.
 
 ## Field-by-Field Explanation
+* **Adults Authorized to Pick Up Your Child** (optional) — list each adult who may collect your child, with their relationship.
+* **Allergies, Medical Conditions, or Care Notes** (optional) — food allergies, medications, naps, or routines teachers should know.
+* **Emergency Contact Name and Phone** (optional) — someone other than a parent whom the school can call first.
+* **Tuition Questions or Billing Notes** (optional) — special arrangements such as split payments or employer billing.
+* **Second Parent or Guardian Name** (optional) — leave blank if listing only one guardian.
+* **Preferred Payment Type** (optional) — cash, check, credit card, or bank transfer.
+* **Billing Address for Card Payments** (optional) — the address on your card statement; never enter a full card number here.
+* **Subsidy or Agency Payment Reference** (optional) — reference number if a childcare subsidy or employer program pays part of tuition.
+* **Child's Full Name** (required) — as it appears on official documents.
+* **Child's Date of Birth** (required) — used to confirm age-group placement.
+* **Child's Age** (required) — age in years when the program begins.
+* **Payment Frequency** (optional) — monthly, quarterly, semester, or annual tuition payments.
+* **Child's Home Street Address / City / State / ZIP Code** (optional) — where the child lives.
+* **Parent or Guardian Full Name** (required) — the person enrolling the child.
+* **Parent or Guardian Street Address / City / State / ZIP Code** (optional) — the enrolling guardian's mailing address.
+* **Best Person to Contact About This Application** (optional) — often the same as the enrolling guardian.
+* **Contact Email** (required) — where placement confirmation and paperwork are sent.
+* **Contact Phone** (required) — a daytime number for questions about your application.
+* **Registration Deposit Status** (optional) — whether the deposit is paid, partially paid, or not yet paid.
 
-* **Family Information** (`family_info`, text, required: false)
-Family Information is a text field where you can enter a brief description of your family.
-* **Student Information** (`student_info`, text, required: false)
-Provide the student's name in this field.
-* **Contact Information** (`contact_info`, text, required: false)
-Enter the contact person's name and relevant contact details.
-* **Payment Information** (`payment_info`, text, required: false)
-Enter any additional payment details.
-* **Parent Information** (`parent_info`, text, required: false)
-Provide any relevant information about the parent.
-* **Payment Type** (`payment_type`, select_one, required: false)
-Select the type of payment method you would like to use. Options include: Cash, Check, Credit Card, and Bank Transfer.
-* **Credit Card Information** (`credit_card_info`, text, required: false)
-Enter the credit card details if you selected Credit Card as the payment method.
-* **Payment Details** (`payment_details`, text, required: false)
-Enter any additional payment details.
-* **Student Name** (`student_name`, text, required: false)
-Enter the student's name.
-* **Student DOB** (`student_dob`, date, required: false)
-Enter the student's date of birth.
-* **Student Grade** (`student_grade`, number, required: false)
-Enter the student's grade level.
-* **Payment Method** (`payment_method`, select_one, required: false)
-Select the method of payment. Options include: Credit, Debit, Online Banking, or Other.
-* **Student Address** (`student_address`, text, required: false)
-Enter the student's address.
-* **Student City** (`student_city`, text, required: false)
-Enter the student's city.
-* **Student State** (`student_state`, text, required: false)
-Enter the student's state.
-* **Student Zip** (`student_zip`, number, required: false)
-Enter the student's zip code.
-* **Parent Name** (`parent_name`, text, required: false)
-Enter the parent's name.
-* **Parent Address** (`parent_address`, text, required: false)
-Enter the parent's address.
-* **Parent City** (`parent_city`, text, required: false)
-Enter the parent's city.
-* **Parent State** (`parent_state`, text, required: false)
-Enter the parent's state.
-* **Parent Zip** (`parent_zip`, number, required: false)
-Enter the parent's zip code.
-* **Contact Name** (`contact_name`, text, required: false)
-Enter the contact person's name.
-* **Contact Email** (`contact_email`, email, required: false)
-Enter the contact person's email address.
-* **Contact Phone** (`contact_phone`, text, required: false)
-Enter the contact person's phone number.
-* **Payment Status** (`payment_status`, select_multiple, required: false)
-Select the status of payment. Options include: Paid, Partially Paid, and Not Paid.
+## Before publishing
+- Attach or link your current tuition schedule and fee list so "deposit" and "tuition" amounts are unambiguous before families submit.
+- Confirm which fields your licensing or state childcare rules require you to collect (immunization records and health forms usually belong in a separate packet, not this form).
+- Keep card numbers out of this form entirely: take card payments through your payment processor, not free-text fields, and say so on your confirmation page.
+- Review the pickup-authorization and allergy answers with staff before the child's first day; do not treat this form as a signed medical or legal authorization on its own.

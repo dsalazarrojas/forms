@@ -1,183 +1,176 @@
 inputSchema:
   type: object
   properties:
-    title: tbd-festival
+    title: Festival Vendor Application Form
     pages:
     - id: 1
       name: user_information
       label: User Information
-      hint: null
+      hint: Enter the name of the person submitting this application and their role in the business.
       type: text
       options: []
       required: true
     - id: 2
       name: contact_information
       label: Contact Information
-      hint: null
+      hint: Provide the primary contact phone number and the best time of day to reach you.
       type: text
       options: []
       required: true
     - id: 3
       name: business_information
       label: Business Information
-      hint: null
+      hint: Give a short description of your business and what you plan to sell or offer at the festival.
       type: text
       options: []
       required: false
     - id: 4
       name: payment_information
       label: Payment Information
-      hint: null
+      hint: Describe how you will pay for the vendor space and how you prefer to receive payment for sales, such as card, cash, or bank transfer.
       type: text
       options: []
       required: true
     - id: 5
       name: shipping_information
       label: Shipping Information
-      hint: null
+      hint: Enter the address where festival materials, booth supplies, or invoices should be sent.
       type: text
       options: []
       required: false
     - id: 6
       name: order_notes
       label: Order Notes
-      hint: null
+      hint: Add notes about your booth, setup needs, or any special requests for the organizer.
       type: text
       options: []
       required: false
     - id: 7
       name: order_total
       label: Order Total
-      hint: null
+      hint: Enter the total amount for this vendor order if it has already been agreed with the organizer.
       type: number
       options: []
-      required: true
+      required: false
     - id: 8
       name: vendor_name
       label: Vendor Name
-      hint: null
+      hint: Enter the legal name of the business that will appear on the vendor listing.
       type: text
       options: []
       required: true
     - id: 9
       name: vendor_email
       label: Vendor Email
-      hint: null
+      hint: Enter the email address where the organizer can send confirmation and event updates.
       type: email
       options: []
       required: true
     - id: 10
       name: vendor_phone
       label: Vendor Phone
-      hint: null
+      hint: Enter a phone number where the festival team can reach you during the event.
       type: text
       options: []
       required: false
     - id: 11
       name: vendor_address
       label: Vendor Address
-      hint: null
-      type: note
+      hint: Enter your business street address, including the street number and any building details.
+      type: text
       options: []
       required: false
     - id: 12
       name: vendor_city
       label: Vendor City
-      hint: null
+      hint: Enter the city where your business is located.
       type: text
       options: []
       required: false
     - id: 13
       name: vendor_state
       label: Vendor State
-      hint: null
+      hint: Enter the state, province, or region where your business is located.
       type: text
       options: []
       required: false
     - id: 14
       name: vendor_zip
       label: Vendor Zip
-      hint: null
+      hint: Enter the postal or ZIP code for your business address.
       type: text
       options: []
       required: false
     - id: 15
       name: vendor_country
       label: Vendor Country
-      hint: null
+      hint: Enter the country where your business is registered.
       type: text
       options: []
       required: false
     - id: 16
       name: vendor_fax
       label: Vendor Fax
-      hint: null
+      hint: Enter a fax number only if your business still uses one; otherwise leave this blank.
       type: text
       options: []
       required: false
     - id: 17
       name: vendor_tax_id
       label: Vendor Tax ID
-      hint: null
+      hint: Enter your business tax identification number if the organizer requires it for payment.
       type: text
       options: []
       required: false
     - id: 18
       name: vendor_vat_id
-      label: Vendor Vat ID
-      hint: null
+      label: Vendor VAT ID
+      hint: Enter your VAT registration number if you are based in a country that uses VAT.
       type: text
       options: []
       required: false
     - id: 19
       name: vendor_gst_id
-      label: Vendor Gst ID
-      hint: null
+      label: Vendor GST ID
+      hint: Enter your GST registration number if your business is registered for goods and services tax.
       type: text
       options: []
       required: false
     - id: 20
       name: vendor_terms
       label: Vendor Terms
-      hint: null
+      hint: Note any payment or participation terms agreed with the festival organizer, such as booth fees or cancellation conditions.
       type: text
       options: []
       required: false
     - id: 21
       name: order_comments
       label: Order Comments
-      hint: null
+      hint: Add any additional comments about your application or the vendor order.
       type: text
       options: []
       required: false
     - id: 22
       name: order_date
       label: Order Date
-      hint: null
+      hint: Enter the date the application or order was placed.
       type: date
       options: []
       required: false
     - id: 23
       name: order_time
       label: Order Time
-      hint: null
+      hint: Enter the time the application or order was placed, if relevant.
       type: time
       options: []
       required: false
     - id: 24
       name: order_status
       label: Order Status
-      hint: null
+      hint: Set by the festival organizer to track the application. Vendors can leave this unchanged.
       type: select_one
       options:
-      - active
-      - cancelled
-      - on-hold
-      required: true
-    - id: 25
-      name: order_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      - Active
+      - Cancelled
+      - On Hold
       required: false

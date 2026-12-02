@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_client_registration_form_template
+    title: Real Estate Client Registration Form
     pages:
     - id: 1
       name: contact_information
-      label: contact_information
-      hint: null
+      label: Contact Information
+      hint: Your full name and the best email or phone number for the agency to reach you about this registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_person
-      label: contact_person
-      hint: null
+      label: Transaction Contact Person
+      hint: Name of the person who will handle the transaction on your behalf, if different from you.
       type: text
       options: []
       required: false
     - id: 3
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Transaction Contact Email
+      hint: Email address for the transaction contact named above.
       type: email
       options: []
       required: false
     - id: 4
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Transaction Contact Phone
+      hint: Phone number for the transaction contact named above.
       type: text
       options: []
       required: false
     - id: 5
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Name
+      hint: Full legal name of the client registering for real estate services.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: address
-      label: address
-      hint: null
+      label: Current Address
+      hint: Your current mailing address, including city, state, and ZIP code.
       type: text
       options: []
       required: false
     - id: 7
       name: agent_name
-      label: agent_name
-      hint: null
+      label: Assigned Agent
+      hint: Name of the real estate agent assisting you, if one has already been assigned.
       type: text
       options: []
       required: false
     - id: 8
       name: real_estate_type
-      label: real_estate_type
-      hint: null
+      label: Property Type
+      hint: Select the category of property this registration covers.
       type: select_one
       options:
       - Residential
@@ -66,55 +66,50 @@ inputSchema:
       required: false
     - id: 9
       name: property_address
-      label: property_address
-      hint: null
-      type: select_multiple
-      options:
-      - 123 main st
-      - 456 main st
-      - 789 main st
-      - 012 main st
-      - 345 main st
+      label: Property Address
+      hint: Street address of the property involved, including unit number, city, state, and ZIP code.
+      type: text
+      options: []
       required: false
     - id: 10
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Used only where identity verification is required by a lender, landlord, or title company.
       type: date
       options: []
       required: false
     - id: 11
       name: time_of_birth
-      label: time_of_birth
-      hint: null
+      label: Time of Birth (If Requested)
+      hint: Rarely needed for a real estate transaction — complete this only if your lender or landlord specifically asks for it.
       type: time
       options: []
       required: false
     - id: 12
       name: date_of_move_in
-      label: date_of_move_in
-      hint: null
+      label: Anticipated Move-In Date
+      hint: The date you expect to occupy the property, if known.
       type: date
       options: []
       required: false
     - id: 13
       name: time_of_move_in
-      label: time_of_move_in
-      hint: null
+      label: Preferred Move-In Time
+      hint: Preferred arrival time on your move-in date; many buildings require move-ins to be scheduled in advance.
       type: time
       options: []
       required: false
     - id: 14
       name: agent_note
-      label: agent_note
-      hint: null
+      label: Agent Notes
+      hint: Space for the agent to record follow-up items or requirements discussed with the client.
       type: note
       options: []
       required: false
     - id: 15
       name: client_note
-      label: client_note
-      hint: null
+      label: Additional Notes
+      hint: Anything else the agency should know about your needs, timeline, or questions.
       type: note
       options: []
       required: false

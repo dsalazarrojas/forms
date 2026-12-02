@@ -6,111 +6,111 @@ inputSchema:
     - id: 1
       name: service_partner_payment_policy_survey
       label: Service Partner Payment Policy Survey
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: payment_frequency
-      label: Payment Frequency
-      hint: null
-      type: select_one
-      options:
-      - weekly
-      - biweekly
-      - monthly
-      - quarterly
-      - yearly
-      required: false
-    - id: 3
-      name: payment_methods
-      label: Payment Methods
-      hint: null
-      type: select_multiple
-      options:
-      - online
-      - offline
-      - bank transfer
-      required: false
-    - id: 4
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - paid
-      - pending
-      - rejected
-      - unknown
-      required: false
-    - id: 6
-      name: payment_issues
-      label: Payment Issues
-      hint: Please describe any issues you encountered with payment
+      hint: Thank you for helping us review how we pay our service partners. Your answers help us improve our payment processes.
       type: note
       options: []
       required: false
-    - id: 7
-      name: finance_team_contact
-      label: Finance Team Contact
-      hint: null
+    - id: 2
+      name: service_partner
+      label: Service Partner
+      hint: Enter the name of your company or the partner you represent.
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: payment_frequency
+      label: Payment Frequency
+      hint: How often do you currently receive payments from us?
+      type: select_one
+      options:
+      - Weekly
+      - Biweekly
+      - Monthly
+      - Quarterly
+      - Yearly
+      required: true
+    - id: 4
+      name: payment_methods
+      label: Payment Methods
+      hint: Select every method your organization currently uses to receive payment.
+      type: select_multiple
+      options:
+      - Online
+      - Offline
+      - Bank Transfer
+      required: true
+    - id: 5
+      name: payment_amount
+      label: Typical Payment Amount
+      hint: Enter the average amount you receive per payment, in your local currency.
+      type: number
+      options: []
+      required: false
+    - id: 6
+      name: payment_status
+      label: Current Payment Status
+      hint: How would you describe the status of payments from us right now?
+      type: select_one
+      options:
+      - Paid
+      - Pending
+      - Rejected
+      - Unknown
+      required: true
+    - id: 7
+      name: payment_issues
+      label: Payment Issues
+      hint: Please describe any delays, errors, or problems you have encountered with payments.
+      type: note
       options: []
       required: false
     - id: 8
-      name: operations_team_contact
-      label: Operations Team Contact
-      hint: null
+      name: finance_team_contact
+      label: Finance Team Contact
+      hint: Enter the name and email or phone of your finance contact, if known.
       type: text
       options: []
       required: false
     - id: 9
-      name: communication_channel
-      label: Communication Channel
-      hint: null
-      type: select_one
-      options:
-      - email
-      - phone
-      - chat
+      name: operations_team_contact
+      label: Operations Team Contact
+      hint: Enter the name and email or phone of your operations contact, if known.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: payment_policy_update_frequency
-      label: Update Frequency
-      hint: null
+      name: communication_channel
+      label: Preferred Communication Channel
+      hint: How would you prefer to receive payment-related updates?
       type: select_one
       options:
-      - monthly
-      - quarterly
-      - yearly
+      - Email
+      - Phone
+      - Chat
       required: false
     - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      name: payment_policy_update_frequency
+      label: Policy Update Frequency
+      hint: How often would you like to receive updates about our payment policy?
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Yearly
       required: false
     - id: 12
-      name: service_partner
-      label: Service Partner
-      hint: null
+      name: payment_terms_and_conditions
+      label: Do you agree to the updated payment terms and conditions?
+      hint: We will apply the updated terms to future payments once you agree.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: comments
+      label: Comments
+      hint: Add any other feedback about our payment policy or processes.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: payment_terms_and_conditions
-      label: Payment Terms And Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
       required: false

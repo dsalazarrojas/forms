@@ -1,35 +1,34 @@
-# eviction_notice_declaration_form - Help Guide
+# Eviction Notice Declaration Form - Help Guide
+
 ## Purpose
-This form is used to declare a tenant's eviction notice, which is a formal document used to inform a tenant that they are being evicted. Please ensure that you have the necessary legal authority and permissions before completing this form.
+This form records a declaration that an eviction-related notice has been prepared or delivered for a specific rental unit. It is used by landlords, property managers, or their authorized staff to document the tenant, property, grounds for the notice, and delivery details in one place. The form collects the facts for internal records and does not itself create or serve a legal notice.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the form fields as needed. Some fields are optional, so only fill them out if required.
-2. Enter the tenant's name in the `Tenant Name` field.
-3. Select the reason for the eviction in the `reason_for_eviction` field. If the reason is not listed, select "Other" and provide an explanation.
-4. Enter the date of the first notification sent to the tenant in the `date_of_first_notification` field.
-5. Enter the date of the last notification sent to the tenant in the `date_of_last_notification` field.
-6. If applicable, provide the reason for the non-compliance in the `reason_for_non_compliance` field.
-7. Enter the name of the contact person for the tenant in the `tenant_contact_name` field.
-8. Enter the name of the contact person for the landlord in the `landlord_contact_name` field.
-9. Enter the tenant's phone number in the `tenant_phone` field.
-10. Enter the tenant's email address in the `tenant_email` field.
-11. Enter the landlord's phone number in the `landlord_phone` field.
+1. Enter the declaration date and the full address of the rental property, then the tenant's legal name and the landlord or manager's name.
+2. Select the reason for the notice, describe the specific facts and lease sections involved, and provide the lease start and vacate-or-cure deadline dates.
+3. Select the delivery method and, if applicable, the dates of prior related notifications.
+4. Add your name, title, and contact email, and include any additional notes or attachment references before submitting.
 
 ## Field-by-Field Explanation
-* **Tenant Name**: Enter the name of the tenant being evicted.
-* **reason_for_eviction**: Select the reason for the eviction from the list or enter "Other" and provide an explanation.
-* **date_of_first_notification**: Enter the date of the first notification sent to the tenant.
-* **date_of_last_notification**: Enter the date of the last notification sent to the tenant.
-* **reason_for_non_compliance**: Enter the reason the tenant failed to comply with the lease agreement (optional).
-* **tenant_contact_name**: Enter the name of the contact person for the tenant.
-* **landlord_contact_name**: Enter the name of the contact person for the landlord.
-* **tenant_phone**: Enter the tenant's phone number.
-* **tenant_email**: Enter the tenant's email address.
-* **landlord_phone**: Enter the landlord's phone number.
+* **Declaration Date** (date, required): When you are making this declaration.
+* **Rental Property Address** (text, required): Complete address of the unit subject to the notice.
+* **Tenant Full Name** (text, required): Legal tenant name as on the lease.
+* **Landlord or Property Manager Name** (text, required): Party issuing or authorizing the notice.
+* **Reason for Notice** (select one, required): Nonpayment, lease violation, expiration, or other lease term.
+* **Details of Violation or Grounds** (text, required): Specific factual basis with dates and amounts.
+* **Lease Start Date** (date, optional): Current lease or occupancy start date.
+* **Date Tenant Must Vacate or Cure By** (date, required): Deadline stated in the notice.
+* **Method of Delivery** (select one, required): Personal service, posting and mailing, certified mail, or other.
+* **Date of First Prior Notification** (date, optional): Earliest related notice if any.
+* **Date of Most Recent Prior Notification** (date, optional): Latest related notice if any.
+* **Declarant Name and Title** (text, required): Person making the declaration.
+* **Declarant Contact Email** (email, required): Contact for verification.
+* **Additional Notes** (text, optional): References to attached copies or other facts.
 
 ## Tips
-* Ensure that you have the necessary legal authority and permissions to complete this form.
-* Verify that all information entered is accurate and complete.
-* This form is intended for administrative use only and not for external communication.
+* Use exact dates, dollar amounts, and lease section numbers rather than summaries; vague grounds delay any next step.
+* Keep a signed copy of the underlying notice and proof of delivery separate from this form.
+* Do not include sensitive payment details or full account numbers in this form.
+
+## Before publishing
+This form only records information you provide — it does not create a legally sufficient eviction notice, certify compliance with state or local law, or provide legal advice. Eviction rules, required notices, timelines, and delivery methods vary by jurisdiction and lease, so have an attorney or qualified housing advisor review the underlying notice and deadlines before use. Verify that required fields, reason categories, and delivery methods match your lease and local requirements, and limit access to this data to authorized staff with appropriate retention. Remove or avoid collecting unnecessary personal information and confirm consent for any email contact.

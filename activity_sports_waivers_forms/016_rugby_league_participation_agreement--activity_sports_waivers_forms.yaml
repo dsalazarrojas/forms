@@ -1,182 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: rugby_league_participation_agreement
+    title: Rugby League Participation Agreement
     pages:
     - id: 1
       name: first_name
-      label: First Name
-      hint: null
+      label: Participant First Name
+      hint: Enter the participant's first name as it appears on their ID.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: Last Name
-      hint: null
+      label: Participant Last Name
+      hint: Enter the participant's last name as it appears on their ID.
       type: text
       options: []
       required: true
     - id: 3
-      name: emergency_contact_first_name
-      label: Emergency Contact First Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: emergency_contact_last_name
-      label: Emergency Contact Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: emergency_contact_relationship
-      label: Relationship to Participant
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter the participant's date of birth in the format MM/DD/YYYY.
       type: date
       options: []
       required: true
-    - id: 7
+    - id: 4
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Email we can use to send team announcements and this signed agreement.
       type: email
       options: []
       required: true
-    - id: 8
+    - id: 5
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Phone number where a coach can reach the participant or a parent.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: emergency_contact_name
+      label: Emergency Contact Full Name
+      hint: Full name of the person to be called if the participant is injured.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: emergency_contact_relationship
+      label: Relationship to Participant
+      hint: How the emergency contact is related to the participant (e.g. parent, guardian).
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Reachable phone number for the emergency contact.
       type: text
       options: []
       required: true
     - id: 9
       name: medical_condition
-      label: Medical Condition
-      hint: null
+      label: Medical Conditions
+      hint: List any conditions the coaching staff should know about (e.g. asthma, concussion history).
       type: text
       options: []
       required: false
     - id: 10
       name: medical_allergies
-      label: Medical Allergies
-      hint: null
+      label: Allergies
+      hint: List any allergies, especially severe ones that could need immediate treatment.
       type: text
       options: []
       required: false
     - id: 11
       name: medical_medication
-      label: Medical Medications
-      hint: null
+      label: Current Medications
+      hint: List medications the participant takes that coaches or medics should know about.
       type: text
       options: []
       required: false
     - id: 12
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: emergency_contact_relationship
-      label: Relationship to Participant
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: signature_first_name
-      label: Signature First Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: signature_last_name
-      label: Signature Last Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: signature_title
-      label: Signature Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: emergency_signature_date
-      label: Emergency Contact Signature Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: emergency_signature_first_name
-      label: Emergency Signature First Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: emergency_signature_last_name
-      label: Emergency Signature Last Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: emergency_signature_title
-      label: Emergency Signature Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: player_dob
-      label: Player Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 24
-      name: player_dob_day
-      label: Day of Birth
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
       name: consent_to_participation
       label: Consent to Participation
-      hint: null
+      hint: Select "I agree" to confirm the participant may take part in rugby league activities.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - I agree
+      - I do not agree
       required: true
+    - id: 13
+      name: participant_signature
+      label: Participant Signature
+      hint: Type the participant's full name to sign this agreement electronically.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Signature Date
+      hint: Today's date, MM/DD/YYYY.
+      type: date
+      options: []
+      required: true
+    - id: 15
+      name: guardian_name
+      label: Parent or Guardian Signature
+      hint: A parent or legal guardian must sign if the participant is under 18.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: guardian_relationship
+      label: Guardian Relationship
+      hint: The guardian's relationship to the participant (e.g. parent, legal guardian).
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: guardian_signature_date
+      label: Guardian Signature Date
+      hint: Today's date, MM/DD/YYYY, if a guardian is signing.
+      type: date
+      options: []
+      required: false

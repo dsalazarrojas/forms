@@ -5,33 +5,41 @@ inputSchema:
     pages:
     - id: 1
       name: donation_frequency
-      label: Donations Frequency
-      hint: null
+      label: How many times a year do you typically donate to charities?
+      hint: Enter a number, for example 4 for about once a quarter.
       type: number
       options: []
       required: false
     - id: 2
       name: favorite_organizations
-      label: Favorite Organisations
-      hint: null
+      label: Which types of organizations do you most like to support?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Education
+      - Health and medicine
+      - Environment
+      - Poverty relief
+      - Animal welfare
+      - Arts and culture
+      - Religious
+      - Other
       required: false
     - id: 3
       name: communication_channels
-      label: Preferred Communication
-      hint: null
+      label: How would you prefer to hear from us?
+      hint: Choose the channel you check most often.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone
+      - Mail
+      - Text message
       required: false
     - id: 4
       name: preferred_language
-      label: Preferred Language
-      hint: null
+      label: Preferred language
+      hint: Select the language you prefer for our communications.
       type: select_one
       options:
       - English
@@ -40,17 +48,20 @@ inputSchema:
       required: false
     - id: 5
       name: donation_amounts
-      label: Donations Amounts
-      hint: null
+      label: Which donation amounts are comfortable for you?
+      hint: Select all amounts you would consider giving.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Under $50
+      - $50 to $100
+      - $101 to $250
+      - $251 to $500
+      - Over $500
       required: false
     - id: 6
       name: time_of_year
-      label: Time Of Year
-      hint: null
+      label: What is the best time of year to reach you about giving?
+      hint: Choose the month when you are most likely to give.
       type: select_one
       options:
       - January
@@ -68,126 +79,153 @@ inputSchema:
       required: false
     - id: 7
       name: recognition_preferences
-      label: Recognition Preferences
-      hint: null
+      label: How would you like to be recognized for your support?
+      hint: Select all forms of recognition you would welcome.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Named in a printed program
+      - Named on our website
+      - Social media shoutout
+      - Private thank-you note
+      - No public recognition
       required: false
     - id: 8
       name: volunteer_opportunities
-      label: Volunteer Opportunities
-      hint: null
+      label: Which volunteer opportunities interest you?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Event day help
+      - Committee or planning roles
+      - Office and admin support
+      - Skilled volunteering
+      - One-time projects
+      - Other
       required: false
     - id: 9
       name: social_media
-      label: Social Media
-      hint: null
+      label: Which social media platforms do you use?
+      hint: Select all platforms where you are active.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Facebook
+      - Instagram
+      - X (Twitter)
+      - LinkedIn
+      - YouTube
+      - TikTok
+      - Other
       required: false
     - id: 10
       name: volunteer_frequency
-      label: Volunteer Frequency
-      hint: null
+      label: How many hours a month could you volunteer?
+      hint: Enter a number of hours, for example 5.
       type: number
       options: []
       required: false
     - id: 11
       name: contact_method
-      label: Contact Method
-      hint: null
+      label: What is your preferred contact method?
+      hint: Choose how we should reach you with updates.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone call
+      - Text message
+      - Postal mail
       required: false
     - id: 12
       name: contact_frequency
-      label: Contact Frequency
-      hint: null
+      label: How often would you like to hear from us?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Monthly
+      - Quarterly
+      - Only before fundraising events
+      - Only for urgent appeals
+      - Other
       required: false
     - id: 13
       name: volunteer_types
-      label: Volunteer Types
-      hint: null
+      label: What kinds of volunteer work do you enjoy?
+      hint: Select all types you would consider doing.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Working with people
+      - Administrative tasks
+      - Outdoor and physical tasks
+      - Creative and design work
+      - Data and technical tasks
+      - Other
       required: false
     - id: 14
       name: event_type
-      label: Event Type
-      hint: null
+      label: Which fundraising event style do you prefer?
+      hint: Choose the style you would most likely attend.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Gala or formal dinner
+      - Casual community event
+      - Online or virtual event
+      - Sports or physical challenge
+      - Concert or performance
+      - Other
       required: false
     - id: 15
       name: event_location
-      label: Event Location
-      hint: null
+      label: Where would you prefer events to be held?
+      hint: Choose the setting that works best for you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: donation_frequency
-      label: Donations Frequency
-      hint: null
-      type: number
-      options: []
+      - Downtown or city center
+      - Local community hall
+      - Outdoor venue
+      - Online
+      - Other
       required: false
     - id: 17
       name: donation_amount
-      label: Donations Amount
-      hint: null
+      label: What amount do you usually give in a single donation?
+      hint: Enter the dollar amount you typically give, for example 100.
       type: number
       options: []
       required: false
     - id: 18
       name: volunteer_time
-      label: Volunteer Time
-      hint: null
+      label: How many hours per month can you realistically volunteer?
+      hint: Enter a number, for example 4.
       type: number
       options: []
       required: false
     - id: 19
       name: volunteer_time_period
-      label: Volunteer Time Period
-      hint: null
+      label: When are you usually available to volunteer?
+      hint: Choose the time of day or week that works best.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Weekdays during the day
+      - Weekday evenings
+      - Weekends
+      - Anytime
+      - Other
       required: false
     - id: 20
       name: volunteer_frequency_period
-      label: Volunteer Frequency Period
-      hint: null
+      label: How regularly would you like to volunteer?
+      hint: Select all frequencies that suit you.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Weekly
+      - Monthly
+      - A few times a year
+      - Once a year
+      - Only for one-off events
       required: false
     - id: 21
       name: volunteer_status
-      label: Volunteer Status
-      hint: null
+      label: What is your current volunteer status?
+      hint: Active means you have volunteered with us in the last year.
       type: select_one
       options:
       - Active
@@ -195,31 +233,22 @@ inputSchema:
       required: false
     - id: 22
       name: volunteer_status_other
-      label: Volunteer Status Other
-      hint: null
+      label: If your status is not listed, describe it.
+      hint: For example, new to volunteering or a former volunteer.
       type: text
       options: []
       required: false
     - id: 23
       name: volunteer_status_other_details
-      label: Volunteer Status Other Details
-      hint: null
+      label: Provide additional details about your volunteer status.
+      hint: "Optional: add dates, interests, or reasons."
       type: text
       options: []
       required: false
-    - id: 24
-      name: recognition_preferences
-      label: Recognition Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 25
       name: contact_info
-      label: Contact Info
-      hint: null
+      label: What is the best email to reach you?
+      hint: We will use this only for communications you ask for.
       type: email
       options: []
       required: false

@@ -1,72 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: time-tracker-form
+    title: Daily Time Tracker
     pages:
     - id: 1
-      name: time_tracker_form_1
-      label: time_tracker_form_1_label
-      hint: null
+      name: task_description
+      label: Task Description
+      hint: Briefly describe the task or activity you worked on
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: time_spent
-      label: time_spent_label
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Enter the project or client this task belongs to
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: work_date
+      label: Work Date
+      hint: Select the date the work was performed
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: start_time
+      label: Start Time
+      hint: When did you start this task?
+      type: time
+      options: []
+      required: true
+    - id: 5
+      name: end_time
+      label: End Time
+      hint: When did you finish this task?
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: total_hours
+      label: Total Hours
+      hint: Enter total hours worked, e.g. 2.5
       type: number
       options: []
-      required: false
-    - id: 3
-      name: project_name
-      label: project_name_label
-      hint: null
+      required: true
+    - id: 7
+      name: task_category
+      label: Task Category
+      hint: Choose the category that best fits this work
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: project_name_options
-      label: project_name_options_label
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: start_time
-      label: start_time_label
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: end_time
-      label: end_time_label
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: time_spent_notes
-      label: time_spent_notes_label
-      hint: null
-      type: note
-      options: []
-      required: false
+      - Client Work
+      - Internal Project
+      - Meetings
+      - Research and Planning
+      - Administrative
+      - Other
+      required: true
     - id: 8
-      name: email
-      label: email_label
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: billable
+      label: Billable?
+      hint: Is this time billable to a client?
+      type: select_one
+      options:
+      - Billable
+      - Non-Billable
+      required: true
     - id: 9
-      name: phone
-      label: phone_label
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any context, blockers, or extra detail (optional)
       type: text
       options: []
       required: false
+    - id: 10
+      name: submitted_by
+      label: Submitted By
+      hint: Your full name
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: email
+      label: Email Address
+      hint: Your work email for follow-up questions
+      type: email
+      options: []
+      required: true

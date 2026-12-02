@@ -1,143 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: volunteer_registration_form
+    title: Volunteer Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, as it should appear on volunteer records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We'll send your schedule and event details to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: phone
+      label: Phone Number
+      hint: Optional — only if we need to reach you the day of an event.
+      type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Optional — some programs require volunteers to be a minimum age.
+      type: date
       options: []
       required: false
     - id: 6
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
+      name: event_type
+      label: Event Type
+      hint: Choose the kind of volunteer opportunity you're interested in.
+      type: select_one
+      options:
+      - One-Time Event
+      - Ongoing Program
+      - Fundraiser
+      - Other
+      required: true
+    - id: 7
+      name: volunteer_event_start
+      label: Availability Start Date
+      hint: The first date you are available to volunteer.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: volunteer_event_end
+      label: Availability End Date
+      hint: The last date you are available, if this is a fixed window.
       type: date
       options: []
       required: false
-    - id: 7
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - event1
-      - event2
-      - event3
-      required: false
-    - id: 8
-      name: volunteer_group
-      label: Volunteer Group
-      hint: null
-      type: select_multiple
-      options:
-      - group1
-      - group2
-      - group3
-      required: true
     - id: 9
-      name: volunteer_project
-      label: Volunteer Project
-      hint: null
+      name: volunteer_shift
+      label: Preferred Shift
+      hint: Pick the time of day that works best for you.
       type: select_one
       options:
-      - project1
-      - project2
-      - project3
-      required: true
+      - Morning
+      - Afternoon
+      - Evening
+      required: false
     - id: 10
-      name: volunteer_event_start
-      label: Start Date
-      hint: null
-      type: date
+      name: volunteer_event_location
+      label: Preferred Location
+      hint: Optional — the area or site where you would prefer to volunteer.
+      type: text
       options: []
       required: false
     - id: 11
-      name: volunteer_event_end
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: volunteer_event_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: volunteer_event_location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: volunteer_shift
-      label: Shift
-      hint: null
-      type: select_one
-      options:
-      - shift1
-      - shift2
-      - shift3
-      required: true
-    - id: 15
       name: volunteer_notes
       label: Notes
-      hint: null
+      hint: Anything else we should know, such as relevant skills or accessibility needs.
       type: note
-      options: []
-      required: false
-    - id: 16
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: event_id
-      label: Event ID
-      hint: null
-      type: text
       options: []
       required: false

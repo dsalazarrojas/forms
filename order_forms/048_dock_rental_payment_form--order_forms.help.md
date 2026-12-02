@@ -1,39 +1,32 @@
 # Dock Rental Payment Form - Help Guide
+
 ## Purpose
-The Dock Rental Payment Form is used to collect payment information and details for a dock rental reservation.
+The Dock Rental Payment Form collects reservation and payment details from customers renting a dock slip, boat lift, or berth at a marina. Marina office staff use it to record who is renting which unit, the rental period, and the amount paid. It gathers the renter's contact information, the unit and reservation dates, the total cost, and how payment was made. Submit it after finalizing the rental so the office can confirm the reservation and apply the payment.
 
 ## How To Complete This Form
-1. Ensure you have all the required information ready, including the reservation date, unit number, and other relevant details.
-2. Fill in the reservation details section, including the reservation date and unit number.
-3. Select the unit type and reservation status.
-4. Choose the payment method and select the payment status.
-5. Fill in the payment method details and other relevant information.
-6. Review and submit the form.
+1. Have your rental agreement handy so you can copy the unit number, dates, and total cost accurately.
+2. Enter the renter's name and contact details.
+3. Select the unit type, enter the unit number, and set the start and end dates of the rental.
+4. Enter the total cost, choose a payment method, and add any payment reference details.
+5. Add any notes the marina should know, then review and submit.
 
 ## Field-by-Field Explanation
 
-* **Reservation Details** (`reservation_details`, text, optional): Enter the details of the reservation, including any relevant notes.
-* **Reservation Date** (`reservation_date`, date, optional): Enter the date of the reservation in the correct date format.
-* **Start Date** (`reservation_date`, date, optional): Enter the start date of the reservation in the correct date format.
-* **End Date** (`reservation_date_end`, date, optional): Enter the end date of the reservation in the correct date format.
-* **Unit Number** (`unit_number`, number, optional): Enter the unit number of the dock rental.
-* **Unit Type** (`unit_type`, select_one, optional): Select the type of unit (Docker, Boat Lift, Slip, or Berth).
-* **Reservation Status** (`reservation_status`, select_one, optional): Select the status of the reservation (New, Pending, or Confirmed).
-* **Payment Status** (`payment_status`, select_one, optional): Select the payment status (Unpaid or Paid).
-* **Total Cost** (`total_cost`, number, optional): Enter the total cost of the reservation.
-* **Payment Method** (`payment_method`, select_one, optional): Select the payment method (Cash, Credit Card, or Bank Transfer).
-* **Notes** (`notes`, note, optional): Enter any additional notes about the reservation.
-* **Email** (`email`, email, optional): Enter the email of the contact person.
-* **Phone** (`phone`, text, optional): Enter the phone number of the contact person.
-* **Contact Person** (`contact_person`, text, optional): Enter the name of the contact person.
-* **Contact Email** (`contact_email`, email, optional): Enter the email of the contact person.
-* **Contact Phone** (`contact_phone`, text, optional): Enter the phone number of the contact person.
-* **Order ID** (`order_id`, text, optional): Enter the ID of the reservation.
-* **Customer ID** (`customer_id`, text, optional): Enter the ID of the customer.
-* **Created By** (`created_by`, text, optional): Enter the name of the person who created the reservation.
-* **Updated By** (`updated_by`, text, optional): Enter the name of the person who updated the reservation.
-* **Created At** (`created_at`, text, optional): Enter the date and time the reservation was created.
-* **Updated At** (`updated_at`, text, optional): Enter the date and time the reservation was updated.
-* **Payment At** (`payment_at`, text, optional): Enter the date and time the payment was made.
-* **Payment Method Details** (`payment_method_details`, text, optional): Enter any additional details about the payment method.
-* **Additional Notes** (`notes`, note, optional): Enter any additional notes about the reservation.
+* **Renter Name** (`renter_name`, text, required): Enter the full name of the person responsible for this dock rental.
+* **Email** (`email`, email, required): Enter an email address where the marina can send the payment receipt and reservation confirmation.
+* **Phone** (`phone`, text, optional): Enter a phone number the marina can call if there are questions about the rental or payment.
+* **Unit Number** (`unit_number`, text, required): Enter the number or letter of the dock unit being rented (for example, D-12 or 34). Contact the marina office if you don't know it.
+* **Unit Type** (`unit_type`, select_one, required): Select the kind of unit you are renting (Docker, Boat Lift, Slip, or Berth).
+* **Reservation Start Date** (`reservation_start_date`, date, required): Enter the first day of your rental period.
+* **Reservation End Date** (`reservation_end_date`, date, required): Enter the last day of your rental period, on or after the start date.
+* **Total Cost** (`total_cost`, number, required): Enter the total amount due for the rental period in dollars (for example, 350 for $350.00).
+* **Payment Method** (`payment_method`, select_one, required): Select how you plan to pay, or have paid, for this rental (Cash, Credit Card, or Bank Transfer).
+* **Payment Method Details** (`payment_method_details`, text, optional): Add a transaction reference such as the last four digits of a card or a transfer confirmation number. Never enter your full card number.
+* **Payment Date** (`payment_date`, date, optional): Enter the date the payment was made, or leave blank if it is made on submission.
+* **Notes** (`notes`, note, optional): Add anything else the marina should know, such as boat size or expected arrival time.
+
+## Before publishing
+- Decide whether renters pay online or after submitting this form, and update the payment method options to match how you actually collect payments.
+- Never use this form to collect or store full credit card numbers; route card payments through a PCI-compliant processor and record only a reference here.
+- Confirm the dock unit list (numbers and types) matches your current inventory so the dropdown and free-text unit entry stay accurate.
+- Check with your marina's business office whether rental fee records need to be kept for tax or reporting purposes, and how long to retain them.

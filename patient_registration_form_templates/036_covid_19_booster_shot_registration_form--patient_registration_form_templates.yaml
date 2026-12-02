@@ -1,7 +1,7 @@
 inputSchema:
   type: object
   properties:
-    title: COVID 19 Booster Shot Registration Form
+    title: COVID-19 Booster Shot Registration Form
     pages:
     - id: 1
       name: patient_name
@@ -151,7 +151,7 @@ inputSchema:
       - Long-term care resident
       - Underlying medical condition
       - High risk occupation
-      - congregate setting
+      - Congregate setting
       - Other
       required: true
     - id: 20
@@ -179,7 +179,7 @@ inputSchema:
       options:
       - Yes - Confirmed
       - Yes - Suspected
-      - 'False'
+      - 'No'
       required: true
     - id: 23
       name: allergies
@@ -205,7 +205,7 @@ inputSchema:
       hint: Did you have adverse reaction
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes - Mild reaction
       - Yes - Severe reaction
       required: true
@@ -227,8 +227,8 @@ inputSchema:
       hint: Weakened immune system
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 28
@@ -255,8 +255,8 @@ inputSchema:
       hint: Do you need a ride
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 31
       name: interpreter_needed
@@ -264,7 +264,7 @@ inputSchema:
       hint: Language assistance
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes - Spanish
       - Yes - Other
       required: false
@@ -287,8 +287,8 @@ inputSchema:
       hint: I consent to receive booster
       type: select_one
       options:
-      - Yes I Consent
-      - 'False'
+      - Yes, I consent
+      - 'No'
       required: true
     - id: 34
       name: patient_signature

@@ -1,43 +1,33 @@
-# plumbing-services-billing-form - Help Guide
+# Plumbing Services Billing Form - Help Guide
+
 ## Purpose
-The purpose of this form is to record and document customer interactions, including billing details for services provided to customers.
+
+This form creates a billing record for plumbing work done at a customer's property. It is used by plumbers, office staff, or contractors after a service visit to capture who was served, what work was done, what it cost, and how payment will be handled. The completed record serves as the basis for an invoice or receipt.
 
 ## How To Complete This Form
-1. Fill in the form with the customer's information and billing details.
-2. Enter the customer's name and email address in the respective fields.
-3. Select the appropriate service provider from the list.
-4. Enter a brief description of the service provided.
-5. Enter the cost of the service.
-6. Choose whether or not the payment method is used.
-7. Enter the payment date.
-8. Choose the payment time.
-9. Enter the payment amount.
-10. Select the status of the payment as active or inactive.
-11. Enter any additional notes about the payment.
-12. Enter a detailed description of the service provided.
+
+1. Enter the customer's name, contact details, and the address where the work was performed.
+2. Describe the service in plain language and enter the service date and total cost.
+3. Select the payment method and the current payment status; if the bill is unpaid, add a due date.
+4. Use the notes field for warranty terms, follow-up instructions, or any other billing detail the customer should see.
 
 ## Field-by-Field Explanation
 
-* **Customer Name** (`customer_name`, text): Enter the customer's name.
-* **Customer Email** (`customer_email`, email): Enter the customer's email address.
-* **Service Provider** (`service_provider`, select_multiple): Select the service provider from the list.
-	+ Select 'Yes' if the service provider was used.
-	+ Select 'No' if not used.
-* **Service Description** (`service_description`, text): Enter a brief description of the service provided.
-* **Service Cost** (`service_cost`, number): Enter the cost of the service.
-* **Payment Method** (`payment_method`, select_multiple): Choose whether or not the payment method is used.
-	+ Select 'Yes' if the payment method was used.
-	+ Select 'No' if not used.
-* **Payment Date** (`payment_date`, date): Enter the date of the payment.
-* **Payment Time** (`payment_time`, time): Choose the time of the payment.
-* **Payment Amount** (`payment_amount`, number): Enter the payment amount.
-* **Payment Status** (`payment_status`, select_one): Select the status of the payment as active or inactive.
-* **Payment Notes** (`payment_notes`, note): Enter any additional notes about the payment.
-* **Service Details** (`service_details`, text): Enter a detailed description of the service provided. This field is required.
-* **Payment Status is not actually used in the form, it seems like an error in the schema. Please ignore this field.**
+* **Customer Name** (`customer_name`, text, required): Who is being billed.
+* **Customer Email** (`customer_email`, email, optional): For sending the invoice.
+* **Customer Phone** (`customer_phone`, text, optional): For billing follow-up.
+* **Service Address** (`service_address`, text, required): Location where work was done.
+* **Service Description** (`service_description`, text, required): What plumbing work was performed.
+* **Service Date** (`service_date`, date, required): When the work was completed.
+* **Service Cost** (`service_cost`, number, required): Total charge before any separate tax line.
+* **Payment Method** (`payment_method`, select_one, optional): How payment was or will be made.
+* **Payment Status** (`payment_status`, select_one, required): Whether the bill is paid, partially paid, unpaid, or overdue.
+* **Payment Due Date** (`payment_due_date`, date, optional): Due date if payment is still outstanding.
+* **Invoice Notes** (`invoice_notes`, text, optional): Extra billing or warranty notes.
 
-## Tips
-- Ensure that all fields are filled in correctly to ensure accurate records.
-- Use clear and concise language when entering descriptions and notes.
-- If a service provider was not used, select "No" in the service provider field.
-- This form is for documenting customer interactions, ensure to document all interactions accurately.
+## Before Publishing
+
+* This form is a billing record, not a payment processor. Do not collect credit card numbers, bank details, or other sensitive payment credentials directly in this form — use a PCI-compliant payment service for actual charges.
+* Verify that the service cost reflects your real pricing including parts, labor, and any tax. Have your pricing or tax treatment reviewed by your finance team before invoicing from these records.
+* Keep customer contact and address information access-controlled and retain billing records according to your local business and tax retention rules.
+* A submitted form does not by itself create a legally binding invoice or guarantee payment. Generate your formal invoice from this data and follow your usual collections and receipt process.

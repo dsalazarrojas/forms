@@ -1,91 +1,33 @@
-# public_awareness_of_sustainable_tourism_survey - Help Guide
-
+# Public Awareness of Sustainable Tourism Survey - Help Guide
 ## Purpose
-This survey aims to understand public awareness and attitudes towards sustainable tourism, gathering information on demographics, travel habits, and opinions on sustainable tourism.
+
+This survey measures public awareness of and attitudes toward sustainable tourism. Researchers, tourism boards, and community organizations use it to understand how informed the public is, which benefits of sustainable travel people value, and how much travelers consider the environment when planning trips. It collects ratings of knowledge and attitudes, selected benefits, optional travel habits and demographic details, and open-ended feedback.
 
 ## How To Complete This Form
 
-1. Please answer all questions honestly to provide valuable insights for the tourism industry.
-2. Select only one option for questions where applicable.
-3. If you're unsure or don't know the answer, please select "Other" or "Not at all informed" where relevant.
-4. You can review and adjust your answers at any time before submission.
+1. Read the introduction, then answer the questions about your knowledge of and attitudes toward sustainable tourism.
+2. Select all benefits of sustainable tourism that matter most to you.
+3. Answer the optional questions about how often you travel and your background, including your occupation, region, age, and education level.
+4. Optionally, add any additional feedback at the end.
 
 ## Field-by-Field Explanation
 
-* **Introduction**: A brief note explaining the purpose of this survey.
-* **What is sustainable tourism?** (`sustainable_tourism`, `text`): A text field where you can briefly describe sustainable tourism in your own words.
-* **Benefits of sustainable tourism** (`benefits`, `select_multiple`): Please select all benefits that you agree are important for sustainable tourism:
-	+ Option 1
-	+ Option 2
-	+ Option 3
-* **What is your level of knowledge about sustainable tourism?** (`knowledge`, `select_one`): Choose your level of knowledge about sustainable tourism:
-	+ Not at all informed
-	+ Somewhat informed
-	+ Very informed
-	+ Extremely informed
-* **How do you feel about sustainable tourism?** (`attitudes`, `select_multiple`): Please select all opinions that align with your feelings about sustainable tourism:
-	+ Strongly disagree
-	+ Somewhat disagree
-	+ Neutral
-	+ Somewhat agree
-	+ Strongly agree
-* **Do you have any feedback about sustainable tourism?** (`feedback`, `text`): Share any thoughts or comments you have about sustainable tourism.
-* **Which of the following best describes your occupation?** (`demographics`, `select_one`): Select the occupation that best fits you:
-	+ Student
-	+ Educator
-	+ Traveler
-	+ Tour Guide
-	+ Other
-* **What is your location?** (`location`, `select_one`): Select your location:
-	+ Asia
-	+ Europe
-	+ North America
-	+ South America
-	+ Africa
-	+ Other
-* **How often do you travel?** (`travel_frequency`, `select_one`): Choose how frequently you travel:
-	+ Never
-	+ Rarely
-	+ Occasionally
-	+ Frequently
-* **What is your age?** (`age`, `number`): Type your age in numbers.
-* **What is your sex?** (`sex`, `select_one`): Select your sex:
-	+ Male
-	+ Female
-	+ Other
-* **What is your income?** (`income`, `number`): Type your income in numbers.
-* **What is your education level?** (`education_level`, `select_one`): Select your education level:
-	+ Primary school
-	+ Secondary school
-	+ University
-	+ Higher
-	+ Other
-* **How would you rate your travel expertise?** (`travel_expertise`, `number`): Type your travel expertise level in numbers.
-* **How interested are you in travel?** (`travel_interest`, `number`): Type your level of interest in travel in numbers.
-* **What is your travel budget?** (`travel_budget`, `number`): Type your travel budget in numbers.
-* **How many hours do you spend on travel in a month?** (`travel_time`, `number`): Type the number of hours you spend on travel in a month.
-* **How many times did you travel last year?** (`travel_frequency_last_year`, `number`): Type the number of trips you took last year.
-* **How often do you plan trips?** (`travel_planning`, `number`): Type how often you plan trips.
-* **What type of travel documents do you need?** (`travel_documentation`, `select_multiple`): Select all travel documents you require:
-	+ Passport
-	+ Visa
-	+ ID
-	+ Boarding pass
-	+ Hotel reservation
-	+ Flight ticket
-	+ Health insurance
-	+ Other
-* **What destination do you like most?** (`travel_destination`, `select_multiple`): Select all destinations you prefer:
-	+ Asia
-	+ Europe
-	+ Africa
-	+ Americas
-* **What is your preferred mode of transport when traveling?** (`travel_mode`, `select_multiple`): Select all modes of transport you prefer:
-	+ By plane
-	+ By train
-	+ By car
-	+ By bus
-	+ Other
-* **What is the distance of your last trip?** (`travel_distance`, `number`): Type the distance of your last trip.
-* **How long do you usually stay on a trip?** (`travel_length`, `number`): Type the length of your trips.
-* **How many trips do you take in a year?** (`travel_frequency_last_year`, `number`): Type the number of trips you take in a year.
+* **Introduction** (note): A short message explaining the purpose of the survey.
+* **How informed do you feel about sustainable tourism?** (select one, required): Select the option that best matches your current level of knowledge.
+* **In your own words, what does sustainable tourism mean to you?** (text, optional): Share your understanding in a sentence or two.
+* **Which benefits of sustainable tourism matter most to you?** (select multiple, required): Select all that apply, such as protecting natural environments or supporting local communities.
+* **I try to choose travel options that are environmentally friendly.** (select one, required): Select how much you agree with this statement.
+* **When planning a trip, how much do you consider the environmental impact?** (select one, required): Select the option that best describes your planning habits.
+* **How often do you travel?** (select one, optional): Select how frequently you travel.
+* **Which of the following best describes your occupation?** (select one, optional): Select the closest match, or choose Other.
+* **Which region do you live in?** (select one, optional): Select the region where you currently live.
+* **What is your age?** (number, optional): Enter your age in years.
+* **What is your highest education level?** (select one, optional): Select the highest level you have completed.
+* **Do you have any additional feedback about sustainable tourism?** (text, optional): Share any thoughts or suggestions.
+
+## Before Publishing
+
+- This survey measures reported awareness and attitudes only. It is not a validated scientific instrument, and results should not be presented as a formal measurement of sustainability practices or behavior.
+- The benefit and attitude questions use fixed wording. If your organization defines sustainable tourism differently, align the question wording with your own materials so respondents are not confused.
+- The demographic fields (region, age, education) are optional and collected for analysis only. If you collect them, tell respondents how the data will be used and follow your organization's privacy policy.
+- Test the survey with a small group first to make sure the wording is clear for the audience you plan to send it to.

@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: applicant_organization_information_section
       label: Applicant/Organization Information
-      hint: null
+      hint: Tell us about the organization submitting this application.
       type: note
       options: []
       required: false
@@ -69,7 +69,7 @@ inputSchema:
     - id: 9
       name: project_overview_section
       label: Project Overview
-      hint: null
+      hint: Describe the expansion project you are proposing.
       type: note
       options: []
       required: false
@@ -104,7 +104,7 @@ inputSchema:
     - id: 14
       name: housing_units_details_section
       label: Housing Units Details
-      hint: null
+      hint: Provide details about the housing units planned in the expansion.
       type: note
       options: []
       required: false
@@ -154,7 +154,7 @@ inputSchema:
     - id: 20
       name: funding_financing_section
       label: Funding and Financing
-      hint: null
+      hint: Explain the project budget and how the expansion will be financed.
       type: note
       options: []
       required: false
@@ -189,7 +189,7 @@ inputSchema:
     - id: 25
       name: community_impact_section
       label: Community Impact
-      hint: null
+      hint: Describe the benefits the expansion will bring to the community.
       type: note
       options: []
       required: false
@@ -224,7 +224,7 @@ inputSchema:
     - id: 30
       name: compliance_regulations_section
       label: Compliance and Regulations
-      hint: null
+      hint: Confirm the project's compliance with zoning, environmental, and fair housing requirements.
       type: note
       options: []
       required: false
@@ -234,8 +234,8 @@ inputSchema:
       hint: Is the project compliant with local zoning regulations?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Pending Approval
       required: true
     - id: 32
@@ -244,8 +244,8 @@ inputSchema:
       hint: Has environmental clearance been obtained or applied for?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - In Progress
       required: true
     - id: 33
@@ -258,7 +258,7 @@ inputSchema:
     - id: 34
       name: application_review_section
       label: Application Review
-      hint: null
+      hint: List your supporting documents and authorize the application.
       type: note
       options: []
       required: false

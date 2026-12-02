@@ -1,65 +1,76 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: printing_services_request_form
+    title: Printing Services Request Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: Enter your full name for the print job.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
+      name: contact_email
+      label: Email Address
+      hint: Enter the email where proofs and updates should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: order_details
-      label: Order Details
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Enter a phone number for questions about your order.
       type: text
       options: []
       required: false
     - id: 4
-      name: delivery_details
-      label: Delivery Details
-      hint: null
+      name: service_type
+      label: Printing Service Needed
+      hint: Choose the type of printing service you need.
+      type: select_one
+      options:
+      - Business Cards
+      - Brochures or Flyers
+      - Posters or Large Format
+      - Booklets or Catalogs
+      - Other
+      required: true
+    - id: 5
+      name: order_details
+      label: Order Details
+      hint: Describe quantity, paper stock, colors, and finishing, e.g. '500 brochures, 100lb gloss, double-sided'.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 6
+      name: delivery_method
+      label: Delivery Method
+      hint: Choose how you would like to receive the finished order.
+      type: select_one
+      options:
+      - Pickup
+      - Local Delivery
+      - Shipping
+      required: true
+    - id: 7
       name: delivery_address
       label: Delivery Address
-      hint: null
+      hint: Enter the address for delivery or shipping, if applicable.
       type: text
       options: []
       required: false
-    - id: 6
-      name: printing_services
-      label: Printing Services
-      hint: null
-      type: text
+    - id: 8
+      name: needed_by_date
+      label: Needed By Date
+      hint: Select the date you need the order ready.
+      type: date
       options: []
       required: false
-    - id: 7
-      name: review_and_accept
-      label: Review and Accept
-      hint: null
+    - id: 9
+      name: file_link
+      label: Artwork File Link
+      hint: Paste a link to your print-ready file, or note that you will email it.
       type: text
       options: []
       required: false

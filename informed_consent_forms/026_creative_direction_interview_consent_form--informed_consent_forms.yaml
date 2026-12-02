@@ -1,51 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: creative_direction_interview_consent_form
+    title: Creative Direction Interview Consent Form
     pages:
     - id: 1
       name: participant_details
       label: Participant Details
-      hint: null
+      hint: Enter the participant's full name and a contact email or phone number so the project team can follow up about the interview.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: creative_direction
       label: Creative Direction
-      hint: null
+      hint: Briefly describe the creative direction being explored so the participant knows what the interview will cover before consenting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: project_use
       label: Project Use
-      hint: null
+      hint: Explain the project this interview feeds into and how the material will be used, so the participant can give informed consent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: participant_agreement
       label: Participant Agreement
-      hint: null
+      hint: Present the consent statement the participant reviews, including how the interview will be recorded and stored and how they can withdraw.
       type: note
       options: []
       required: false
     - id: 5
       name: signature
-      label: Signature
-      hint: null
+      label: Participant Signature Obtained
+      hint: Select Yes only after the participant has read the agreement and signed the consent form. Keep the signed copy on file.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 6
-      name: project_use
-      label: Project Use
-      hint: null
+      name: authorized_uses
+      label: Authorized Uses
+      hint: Select every way the participant has agreed the recorded interview may be used. Only select uses the participant approved.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Portfolio or showreel
+      - Company website
+      - Social media
+      - Marketing and advertising
+      - Internal research only
+      required: true

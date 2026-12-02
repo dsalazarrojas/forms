@@ -1,61 +1,33 @@
-# virtual_intelligence_agency_solutions_llc_it_forms - Help Guide
-
+# IT Form Submission Request - Help Guide
 ## Purpose
-
-This form is used to capture information about IT forms submitted by users. It provides fields to record details about the form id, company name, description, assigned tool, category, date submitted, time submitted, email, phone number, note, form version, created by, modified by, created at, modified at, created by name, modified by name, form version id, assigned to, submitted by, submission date, form status, and form id.
+This form is used by employees to request or log a form submission through the IT department. It tells the IT team which form is involved, what it is for, which tool it will live on, and how urgent the work is. It also captures the requestor's contact details so the IT team can follow up and track the request to completion.
 
 ## How To Complete This Form
-
-1. **Form id**: Enter a unique identifier for the form.
-2. **Company name**: Enter the name of the company associated with the form.
-3. **Description**: Enter a brief description of the form.
-4. **Assigned tool**: Select the tool assigned to the form.
-5. **Category**: Select the category for the form (e.g., IT Forms).
-6. **Category**: Select additional categories for the form (e.g., Other).
-7. **Date submitted**: Enter the date the form was submitted.
-8. **Time submitted**: Enter the time the form was submitted.
-9. **Email**: Enter the email address associated with the form.
-10. **Phone**: Enter the phone number associated with the form.
-11. **Note**: Enter any additional notes about the form.
-12. **Form version**: Enter the version of the form.
-13. **Created by**: Enter the name of the person who created the form.
-14. **Modified by**: Enter the name of the person who modified the form.
-15. **Created at**: Enter the date the form was created.
-16. **Modified at**: Enter the date the form was last modified.
-17. **Created by name**: Enter the name of the person who created the form.
-18. **Modified by name**: Enter the name of the person who modified the form.
-19. **Form version id**: Enter the unique identifier for the form version.
-20. **Assigned to**: Enter the person assigned to the form.
-21. **Submitted by**: Enter the name of the person who submitted the form.
-22. **Submission date**: Enter the date the form was submitted.
-23. **Form status**: Enter the status of the form.
-24. **Form id**: Enter the unique identifier for the form.
-25. **User**: Enter the name of the user submitting the form.
+1. Enter your name, department, and work contact details so the IT team can reach you.
+2. Describe the form you are submitting or requesting - what it is called and what it collects.
+3. Select the category, assigned tool, and priority so the request is routed correctly.
+4. Set the submission date, choose the current status, then confirm your details are accurate before submitting.
 
 ## Field-by-Field Explanation
+* **Requestor Name** (`requestor_name`, text, required): Enter your full name so the IT team knows who submitted this request.
+* **Department** (`department`, text, optional): Enter the department you work in, if applicable.
+* **Email Address** (`requestor_email`, email, required): Enter your work email address for follow-up.
+* **Phone Number** (`requestor_phone`, text, optional): Enter a phone number where you can be reached, if needed.
+* **Form Name** (`form_name`, text, required): Enter the name of the form you are submitting or requesting.
+* **Form Description** (`form_description`, text, required): Describe what this form is used for and what it collects.
+* **Form Category** (`form_category`, select one, required): Select the category that best describes this form, such as IT, Human Resources, Finance, Operations, or Customer Support.
+* **Assigned Tool** (`assigned_tool`, select one, required): Select the tool or platform where this form will live, such as an internal system, Google Forms, Jotform, or Microsoft Forms.
+* **Priority** (`priority`, select one, required): Select how urgent this request is - Low, Medium, High, or Urgent.
+* **Submission Date** (`submission_date`, date, required): Select the date you are submitting this request.
+* **Current Status** (`form_status`, select one, required): Select the current status of this form - Submitted, In Review, In Progress, Completed, or Rejected.
+* **Assigned To** (`assigned_to`, text, optional): Enter the name of the IT staff member handling this request, if already assigned.
+* **Additional Notes** (`additional_notes`, text, optional): Add any extra context, links, or requirements that will help the IT team.
+* **Information Confirmation** (`information_confirmation`, select one, required): Confirm that the details you provided are accurate.
 
-* **Form id** (`form_id`, text, required): Enter a unique identifier for the form.
-* **Company name** (`company_name`, text, optional): Enter the name of the company associated with the form.
-* **Description** (`description`, text, optional): Enter a brief description of the form.
-* **Assigned tool** (`assigned_tool`, text, required): Select the tool assigned to the form.
-* **Category** (`category`, select_one, required): Select the category for the form (e.g., IT Forms).
-* **Category** (`category`, select_multiple, optional): Select additional categories for the form (e.g., Other).
-* **Date submitted** (`date_submitted`, date, optional): Enter the date the form was submitted.
-* **Time submitted** (`time_submitted`, time, optional): Enter the time the form was submitted.
-* **Email** (`email`, email, required): Enter the email address associated with the form.
-* **Phone** (`phone`, text, required): Enter the phone number associated with the form.
-* **Note** (`note`, note, optional): Enter any additional notes about the form.
-* **Form version** (`form_version`, number, required): Enter the version of the form.
-* **Created by** (`created_by`, text, required): Enter the name of the person who created the form.
-* **Modified by** (`modified_by`, text, required): Enter the name of the person who modified the form.
-* **Created at** (`created_at`, date, optional): Enter the date the form was created.
-* **Modified at** (`modified_at`, date, optional): Enter the date the form was last modified.
-* **Created by name** (`created_by_name`, text, optional): Enter the name of the person who created the form.
-* **Modified by name** (`modified_by_name`, text, optional): Enter the name of the person who modified the form.
-* **Form version id** (`form_version_id`, number, required): Enter the unique identifier for the form version.
-* **Assigned to** (`assigned_to`, text, required): Enter the person assigned to the form.
-* **Submitted by** (`submitted_by`, text, required): Enter the name of the person who submitted the form.
-* **Submission date** (`submission_date`, date, required): Enter the date the form was submitted.
-* **Form status** (`form_status`, text, required): Enter the status of the form.
-* **Form id** (`form_id`, text, required): Enter the unique identifier for the form.
-* **User** (`user`, text, optional): Enter the name of the user submitting the form.
+## Before publishing
+Decide who should see this form and where the responses will be stored before you go live. If the form will collect personal data such as employee contact details or business information, keep the response storage restricted to the IT team and follow your company's data handling and retention policies. Review the category and tool lists so they match the systems your IT team actually supports, and update the Assigned To workflow if your team routes requests differently.
+
+## Tips
+* Fill in the form description with enough detail that a new IT team member could act on it without asking questions.
+* Attach any relevant links or file references in Additional Notes.
+* Set an honest priority - marking everything urgent delays genuinely urgent work.

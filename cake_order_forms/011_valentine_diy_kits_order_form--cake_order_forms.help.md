@@ -1,35 +1,36 @@
-# valentine diy kits order form - Help Guide
+# Valentine's Day DIY Baking Kit Order Form — Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from customers for ordering DIY craft kits for Valentine's Day. The form is designed to be completed by customers who want to purchase these kits online.
+This order form is for customers who want to bake and decorate at home this Valentine's Day using our do-it-yourself kits — pre-measured ingredients, decorations, and step-by-step instructions packed by the bakery. It suits couples, families, and gift-givers who want the fun of decorating without baking from scratch. The form captures who you are, which kits and quantities you want, how you will pay, and where the box should go between February 12 and 14. We confirm every order by email within one business day.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the "customer info" section with your name, email, and any other relevant details you'd like to share.
-2. In the "contact info" section, provide your address, phone number, and any other contact preferences.
-3. In the "product info" section, choose the specific DIY craft kit you'd like to order and provide any additional comments or special requests.
-4. In the "payment info" section, select your preferred payment method (e.g., credit card, PayPal, etc.).
-5. Finally, in the "delivery info" section, choose your preferred delivery date and any additional delivery instructions.
+1. List the exact kits and quantities you want — check the current menu for this season's lineup and prices first.
+2. Tell us whether the box is for delivery or pickup, and give complete details either way.
+3. Choose a payment method; we never take card numbers on this form.
+4. Use the notes field for delivery-date preferences, allergies, and gift messages.
 
 ## Field-by-Field Explanation
-* **Customer Info**:
-  - This field is used to collect your name, email, and any other relevant details about you.
-  - Enter your full name as it appears on your identification or driver's license.
-  - Use your personal email address where you can be reached.
+### Your Full Name
+The name for the order. If the kit is a gift, add the recipient's name too so the box is addressed correctly.
 
-* **Contact Info**:
-  - This section is used to gather your address and phone number to ensure we can contact you about your order.
-  - Enter your full mailing address, including street number and apartment number if applicable.
-  - Provide your phone number so we can reach you if needed.
+### Email and Phone
+Where your confirmation, payment link, and delivery-day updates go. A phone number matters most on delivery day.
 
-* **Product Info**:
-  - Choose the specific DIY craft kit you'd like to order from the list provided.
-  - Enter any additional comments or special requests you have about your order, such as customization options.
+### Kits and Quantities
+Exactly what you are ordering, written out plainly — for example "2x Cupcake Decorating Kit, 1x Heart Cookie Kit." Ambiguous orders slow down confirmation.
 
-* **Payment Info**:
-  - Select your preferred payment method, such as credit card or PayPal.
-  - Enter your payment details as required for your chosen method.
+### Payment Method
+How you want to pay: a secure card payment link emailed to you, payment at pickup, or bank transfer. Card details should never be typed into this form under any circumstance.
 
-* **Delivery Info**:
-  - Choose your preferred delivery date for your order.
-  - Enter any additional delivery instructions, such as "deliver to the front door" or "leave on the porch".
+### Delivery or Pickup Details
+For delivery: full address with postcode and a safe place to leave the box. For pickup: say "pickup" and your preferred day so we can have the kit boxed and chilled.
+
+### Order Notes
+Preferred delivery date (February 12–14), allergy information, a gift message for the box lid, or gate codes and access instructions.
+
+## Before publishing
+- This form must never collect card numbers or take payment directly — keep payment strictly on the secure link, at pickup, or by transfer, and say so wherever the form is embedded.
+- Publish the order cutoff date prominently (we recommend noon on February 10 for delivery orders); late orders are the top source of February 14 disappointment.
+- Add your allergen notice next to the form: kits are produced in a kitchen that handles wheat, dairy, eggs, and nuts, and decorations may contain soy and gelatin.
+- State your delivery area and weather policy — mid-February storms have delayed every one of the last three seasons, and customers plan around honest expectations.
+- Gift messages are transcribed onto box lids verbatim; publish a note that the bakery may decline messages containing content it cannot stand behind.

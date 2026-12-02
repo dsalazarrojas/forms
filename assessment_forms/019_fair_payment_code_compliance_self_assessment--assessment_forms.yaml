@@ -1,113 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: fair_payment_code_compliance_self_assessment
+    title: Fair Payment Code Compliance Self-Assessment
     pages:
     - id: 1
-      name: assessment_title
-      label: Assessment Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: organization_name
       label: Organization Name
-      hint: null
+      hint: Legal name of the organization completing this self-assessment.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Name of the person responsible for this assessment.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Work email for follow-up on this submission.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: assessment_period_start
+      label: Assessment Period Start Date
+      hint: Start date of the period you are assessing, e.g., last quarter or year.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
+      name: assessment_period_end
+      label: Assessment Period End Date
+      hint: End date of the period you are assessing.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: assessment_start_date
-      label: Assessment Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: assessment_end_date
-      label: Assessment End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: assessment_frequency
-      label: Assessment Frequency
-      hint: null
+      name: standard_payment_terms
+      label: Standard Payment Terms
+      hint: Your standard terms for supplier payments, e.g., 30 days from invoice.
       type: text
       options: []
+      required: true
+    - id: 7
+      name: average_payment_time
+      label: Average Time to Pay Suppliers
+      hint: Select the average time your organization takes to pay valid invoices.
+      type: select_one
+      options:
+      - Under 30 Days
+      - 30 to 45 Days
+      - 46 to 60 Days
+      - Over 60 Days
+      - Not Tracked
+      required: true
+    - id: 8
+      name: on_time_payment_rate
+      label: Invoices Paid Within Terms
+      hint: Select the approximate share of invoices paid within your standard terms during the period.
+      type: select_one
+      options:
+      - 95 to 100 Percent
+      - 80 to 94 Percent
+      - 50 to 79 Percent
+      - Below 50 Percent
+      - Not Measured
       required: false
     - id: 9
-      name: assessment_methodology
-      label: Assessment Methodology
-      hint: null
-      type: text
-      options: []
+      name: payment_policy_documented
+      label: Payment Policy Documented and Communicated
+      hint: Has your payment policy been documented and shared with staff and suppliers?
+      type: select_one
+      options:
+      - Yes, Fully Documented and Shared
+      - Partially Documented
+      - Not Documented
       required: false
     - id: 10
-      name: assessment_frequency_method
-      label: Assessment Frequency Method
-      hint: null
+      name: supplier_communication
+      label: Supplier Communication on Payment Practices
+      hint: How do you communicate payment practices and dispute resolution to suppliers?
       type: text
       options: []
       required: false
     - id: 11
-      name: payment_schedule
-      label: Payment Schedule
-      hint: null
+      name: dispute_process
+      label: Payment Dispute Process
+      hint: Briefly describe how payment disputes or late-payment queries are handled.
       type: text
       options: []
       required: false
     - id: 12
-      name: payment_schedule_method
-      label: Payment Schedule Method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
       name: compliance_status
-      label: Compliance Status
-      hint: null
+      label: Overall Compliance Self-Rating
+      hint: Your overall judgment against the Fair Payment Code principles for this period.
       type: select_one
       options:
       - Compliant
+      - Largely Compliant with Minor Gaps
+      - Partially Compliant
       - Not Compliant
       - In Progress
+      required: true
+    - id: 13
+      name: improvement_actions
+      label: Improvement Actions Planned
+      hint: Describe concrete actions to improve payment timeliness or processes.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: challenges
+      label: Challenges or Barriers
+      hint: Note any barriers to timely payment, e.g., invoice approval delays or system issues.
+      type: text
       options: []
       required: false
     - id: 15
       name: signed_by
       label: Signed By
-      hint: null
+      hint: Type your full name as confirmation that this self-assessment is accurate to the best of your knowledge.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: signature_date
+      label: Signature Date
+      hint: Date you signed this self-assessment.
+      type: date
+      options: []
+      required: true
+    - id: 17
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other context or supporting information for this assessment.
       type: text
       options: []
       required: false

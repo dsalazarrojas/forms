@@ -1,112 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: sku_deactivation_approval_request_form
+    title: SKU Deactivation Approval Request
     pages:
     - id: 1
-      name: request_details
-      label: Request Details
-      hint: null
+      name: request_action
+      label: Request Action
+      hint: Select the outcome you are requesting or, if you are the approver, the decision
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Request Deactivation
+      - Approve Deactivation
+      - Reject Deactivation
+      required: true
     - id: 2
       name: sku_id
-      label: S KU ID
-      hint: null
-      type: number
+      label: SKU ID
+      hint: Enter the SKU exactly as in the product master, e.g., SKU-12345
+      type: text
       options: []
       required: true
     - id: 3
       name: reason_for_deactivation
-      label: Reason For Deactivation
-      hint: null
+      label: Reason for Deactivation
+      hint: Explain why this SKU should be deactivated, e.g., end of life, low demand, compliance issue
       type: text
       options: []
       required: true
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: requester_comments
+      label: Requester Comments
+      hint: Add inventory on hand, replacement SKU, or customer impact if relevant
+      type: text
       options: []
       required: false
     - id: 5
       name: approver_name
       label: Approver Name
-      hint: null
+      hint: Enter the name of the manager who will approve this request
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: approver_email
-      label: Approver E-mail
-      hint: null
+      label: Approver Email
+      hint: Enter the approver's email for routing and confirmation
       type: email
       options: []
       required: true
     - id: 7
       name: approver_phone
       label: Approver Phone
-      hint: null
+      hint: Enter the approver's phone number if phone follow-up is needed
       type: text
       options: []
       required: false
     - id: 8
       name: date_approved
-      label: Date Approved
-      hint: null
+      label: Decision Date
+      hint: Approver enters the date the decision was made; leave blank if submitting for approval
       type: date
       options: []
       required: false
     - id: 9
       name: time_approved
-      label: Time Approved
-      hint: null
+      label: Decision Time
+      hint: Approver enters the time of decision; leave blank if not needed
       type: time
       options: []
       required: false
     - id: 10
       name: approver_notes
       label: Approver Notes
-      hint: null
-      type: note
+      hint: Approver adds rationale, conditions, or next steps such as inventory disposition
+      type: text
       options: []
       required: false
     - id: 11
       name: submitter_id
-      label: Submitter ID
-      hint: null
-      type: number
+      label: Submitter Employee ID
+      hint: Enter your employee ID if required by your department
+      type: text
       options: []
       required: false
     - id: 12
       name: submitter_email
-      label: Submitter E-mail
-      hint: null
+      label: Submitter Email
+      hint: Enter your work email for status updates
       type: email
       options: []
-      required: false
+      required: true
     - id: 13
       name: submitter_phone
       label: Submitter Phone
-      hint: null
+      hint: Enter your phone number for questions about this SKU
       type: text
       options: []
       required: false
     - id: 14
       name: submitter_name
       label: Submitter Name
-      hint: null
+      hint: Enter your full name as the requester
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
       name: submitter_department
       label: Submitter Department
-      hint: null
+      hint: Enter your department, e.g., Merchandising, Supply Chain, or Product
       type: text
       options: []
       required: false

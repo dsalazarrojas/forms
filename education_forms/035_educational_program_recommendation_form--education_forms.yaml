@@ -1,134 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: educational_program_recommendation_form
+    title: Educational Program Recommendation Form
     pages:
     - id: 1
-      name: form_header
-      label: form_header
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: name
-      hint: null
+      name: your_name
+      label: Your Full Name
+      hint: So the committee can contact you about your proposal.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where the review outcome is sent.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: your_role
+      label: Your Role
+      hint: Puts the recommendation in context of your experience with the school.
+      type: select_one
+      options:
+      - Student
+      - Parent or guardian
+      - Teacher or faculty member
+      - School administrator
+      - Community member
+      required: true
     - id: 4
       name: program_name
-      label: program_name
-      hint: null
+      label: Program Name
+      hint: The specific program you are recommending or discussing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: course_level
-      label: course_level
-      hint: null
+      name: recommendation_type
+      label: Recommendation Type
+      hint: What you are asking the committee to consider.
       type: select_one
       options:
-      - High
-      - Low
-      required: false
+      - Add this new program
+      - Keep and improve an existing program
+      - Change an existing program
+      required: true
     - id: 6
-      name: course_level_other
-      label: course_level_other
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: program_level
+      label: Program Level
+      hint: The grade or study level the program serves.
+      type: select_one
+      options:
+      - Elementary
+      - Middle school
+      - High school
+      - Undergraduate
+      - Graduate
+      - Adult or continuing education
+      required: true
     - id: 7
-      name: faculty_member
-      label: faculty_member
-      hint: null
+      name: program_category
+      label: Program Category
+      hint: The subject area the program belongs to.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - STEM
+      - Arts and humanities
+      - Career and technical education
+      - World languages
+      - Health and wellness
+      - Other
+      required: true
     - id: 8
-      name: faculty_member_other
-      label: faculty_member_other
-      hint: null
+      name: rationale
+      label: Why This Program Is Needed
+      hint: The heart of your proposal. Describe the gap it fills, who benefits, and why current offerings do not meet the need.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: department
-      label: department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: intended_participants
+      label: Intended Participants
+      hint: Optional. Who the program is designed for and roughly how many students might enroll.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: department_other
-      label: department_other
-      hint: null
-      type: text
-      options: []
+      name: estimated_length
+      label: Estimated Program Length
+      hint: Optional. A rough duration helps initial planning.
+      type: select_one
+      options:
+      - One semester or term
+      - One academic year
+      - Multi-year
+      - Ongoing
       required: false
     - id: 11
-      name: program_length
-      label: program_length
-      hint: null
-      type: number
+      name: similar_programs
+      label: Similar Programs Elsewhere
+      hint: Optional. Examples at other schools strengthen the case.
+      type: text
       options: []
       required: false
     - id: 12
-      name: program_length_other
-      label: program_length_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: program_type
-      label: program_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: program_type_other
-      label: program_type_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: recommendation
-      label: recommendation
-      hint: null
+      name: resources_needed
+      label: Resources You Expect It Needs
+      hint: Select all that apply. Estimates are fine; the committee verifies feasibility.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - New staff or instructors
+      - New equipment or lab space
+      - External partnership
+      - Additional funding
+      - Minimal, existing resources suffice
       required: false
-    - id: 16
-      name: recommendation_other
-      label: recommendation_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: comments
-      label: comments
-      hint: null
+    - id: 13
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else the committee should consider, including any interest you have in a vendor or provider tied to this proposal.
       type: text
       options: []
       required: false

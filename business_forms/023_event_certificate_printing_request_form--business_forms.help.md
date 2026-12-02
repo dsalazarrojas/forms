@@ -1,43 +1,32 @@
-# event_certificate_printing_request_form - Help Guide
+# Event Certificate Printing Request - Help Guide
+
 ## Purpose
-This form is used to request an event certificate, which is a document that confirms an individual's participation in an event.
+This form lets event organizers request printed certificates for participants, speakers, or volunteers. It is used by anyone coordinating an event who needs a batch of certificates produced with consistent names and wording. The form collects the event details, how many certificates are needed, how the recipient names will be provided, finish preferences, and delivery timing.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Enter the "Event Name" of the event you are requesting the certificate for.
-2. Enter the "Speaker Name" associated with the event.
-3. Select whether you need a "Certificate Type" (Yes/No).
-4. List any "Attendees" (Yes/No) attending the event.
-5. Provide "Delivery Details" about how you want the certificate to be delivered (e.g. email, mail, etc.).
-6. Select your preferred "Delivery Method" (Yes/No, e.g. email, mail, etc.).
-7. Enter the "Delivery Date" when you want the certificate to be delivered.
-8. Enter the "Delivery Time" when you want the certificate to be delivered.
-9. Enter the "Delivery Address" where the certificate should be delivered.
-10. Enter the "Delivery City" where the certificate should be delivered.
-11. Enter the "Delivery State" where the certificate should be delivered.
-12. Enter the "Delivery Zip" for the delivery address.
-13. Select whether to include "Delivery Country" information (Yes/No).
-14. Enter the "Certificate Number" if required.
+Enter your contact information first so the print team can send a proof, then describe the event and the exact certificate type so the template is correct. Provide the quantity and tell the team how the name list will be delivered — if you choose Same Name or Print Blank, you do not need to attach a spreadsheet. Select a finish and delivery method, and fill in the mailing address only if you chose Mail. Finish by setting the date you need the certificates in hand and adding any special wording or logo notes.
 
 ## Field-by-Field Explanation
-* **Event Name (Text)**: Enter the name of the event for which you are requesting a certificate.
-* **Speaker Name (Text)**: Enter the name of the speaker associated with the event.
-* **Certificate Type (Select One)**: Select "Yes" if you need a certificate.
-* **Attendees (Select Multiple)**: List "Yes" for each attendee associated with the event.
-* **Delivery Details (Text)**: Provide a description of how you want the certificate to be delivered (e.g. email, mail, etc.).
-* **Delivery Method (Select One)**: Select how you want the certificate to be delivered (e.g. email, mail, etc.).
-* **Delivery Date (Date)**: Enter the date when you want the certificate to be delivered.
-* **Delivery Time (Time)**: Enter the time when you want the certificate to be delivered.
-* **Delivery Address (Text)**: Enter the address where the certificate should be delivered.
-* **Delivery City (Text)**: Enter the city where the certificate should be delivered.
-* **Delivery State (Text)**: Enter the state where the certificate should be delivered.
-* **Delivery Zip (Text)**: Enter the zip code for the delivery address.
-* **Delivery Country (Select One)**: Select whether to include country information (Yes/No).
-* **Certificate Number (Text)**: Enter the certificate number if required. 
+
+* **Requester Name** (`requester_name`, text, required): Person responsible for the request and for approving the proof.
+* **Requester Email** (`requester_email`, email, required): Email for proofs and delivery updates. Use an address you check regularly.
+* **Event Name** (`event_name`, text, required): Name as it should be printed on the certificate. Check spelling and capitalization.
+* **Event Date** (`event_date`, date, required): Date the event occurred or will occur. This appears on most certificate templates.
+* **Certificate Type** (`certificate_type`, select_one, required): Choose Participation, Completion, Achievement/Award, Speaker/Presenter, Volunteer Recognition, or Other.
+* **Number of Certificates Needed** (`number_of_certificates`, number, required): Total count to print. Enter a whole number and include a small buffer if attendance is still final.
+* **Recipient List Delivery** (`recipient_list_method`, select_one, required): How names will be supplied — an attached spreadsheet, a follow-up email, the same name for all, or blank certificates to fill by hand.
+* **Paper and Finish** (`paper_finish`, select_one, optional): Preference for cardstock and finish. Choose Printer's Choice if you have no preference.
+* **Delivery Method** (`delivery_method`, select_one, required): Whether you want a PDF by email, will pick up printed copies, or need them mailed.
+* **Delivery Address** (`delivery_address`, text, optional): Full mailing address. Required only if you selected Mail to Address Below.
+* **Needed By Date** (`needed_by_date`, date, required): Deadline for receiving the finished certificates. Allow time for proof approval.
+* **Special Instructions** (`special_instructions`, text, optional): Logos, signatures, custom wording, or layout requests. Be specific so the proof matches your expectations.
+
+## Before Publishing
+
+Certificates often carry the organizer's name and the event's reputation — a typo or wrong date undermines both. Before publishing, verify that the certificate types and paper options match what your print team actually offers, that the recipient-list instructions align with your data handling (names are personal data — collect them securely and delete lists after printing if policy requires), and that the Needed By Date guidance sets realistic turnaround and proof-approval time. Do not promise delivery dates the team cannot meet, and clarify who approves the final proof before anything is printed.
 
 ## Tips
-* Make sure to fill in all required fields.
-* If you are unsure about any field, please contact the administrator for assistance.
-* Please note that the "Delivery Details" field is a free text field for you to describe your delivery requirements. 
 
-Note: The above explanation is based on the given YAML structure and tries to provide the most likely correct explanation based on business logic without inventing unsupported business logic.
+* Attach or send the recipient list with names exactly as they should be printed — proofreading 100 names takes time, so plan for it.
+* If the event is still being scheduled, provide the best estimate for Event Date and note in Special Instructions that it may shift.
+* For mailed batches, include a complete address with postal code and country to avoid delivery delays.

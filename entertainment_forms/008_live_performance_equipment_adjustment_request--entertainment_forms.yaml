@@ -5,43 +5,43 @@ inputSchema:
     pages:
     - id: 1
       name: artist_input
-      label: artist_input
-      hint: null
+      label: Artist or Performer Name
+      hint: Your name, or the name of the performer the adjustment is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: venue_input
-      label: venue_input
-      hint: null
+      label: Venue Name
+      hint: The venue or stage where the performance is taking place.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: av_team_input
-      label: av_team_input
-      hint: null
+      label: AV Team Contact
+      hint: Name of the audio or visual crew member coordinating the adjustment, if you know it.
       type: text
       options: []
       required: false
     - id: 4
       name: equipment_input
-      label: equipment_input
-      hint: null
+      label: Equipment Involved
+      hint: List the specific equipment that needs attention, such as a microphone, mixer, or lighting rig.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: request_description
-      label: request_description
-      hint: null
+      label: Describe the Request
+      hint: Explain what adjustment is needed and why, so the crew knows exactly what to do.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: sound_request
-      label: sound_request
-      hint: null
+      label: Sound Adjustments Needed
+      hint: Select every sound-related adjustment your request covers.
       type: select_multiple
       options:
       - Sound Board Adjustment
@@ -50,8 +50,8 @@ inputSchema:
       required: false
     - id: 7
       name: lighting_request
-      label: lighting_request
-      hint: null
+      label: Lighting Adjustments Needed
+      hint: Select every lighting-related adjustment your request covers.
       type: select_multiple
       options:
       - Lighting System Check
@@ -60,8 +60,8 @@ inputSchema:
       required: false
     - id: 8
       name: stage_request
-      label: stage_request
-      hint: null
+      label: Stage Adjustments Needed
+      hint: Select every stage-related adjustment your request covers.
       type: select_multiple
       options:
       - Stage Setup
@@ -70,18 +70,18 @@ inputSchema:
       required: false
     - id: 9
       name: priority
-      label: priority
-      hint: null
+      label: Priority Level
+      hint: How urgent is the adjustment? Use High only for issues that affect the show or audience safety.
       type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
+      required: true
     - id: 10
       name: status
-      label: status
-      hint: null
+      label: Current Status
+      hint: Leave as New for a fresh request, or update this when following up on one already being handled.
       type: select_one
       options:
       - New
@@ -90,43 +90,43 @@ inputSchema:
       required: false
     - id: 11
       name: date
-      label: date
-      hint: null
+      label: Preferred Date
+      hint: The date the adjustment should be made, ideally before the performance starts.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: time
-      label: time
-      hint: null
+      label: Preferred Time
+      hint: The time the adjustment should be completed by. Leave this blank if the timing is flexible.
       type: time
       options: []
       required: false
     - id: 13
       name: note
-      label: note
-      hint: null
+      label: Review Before Submitting
+      hint: This is informational. Double-check that the equipment list and preferred timing are accurate.
       type: note
       options: []
       required: false
     - id: 14
       name: email
-      label: email
-      hint: null
+      label: Contact Email
+      hint: Where the AV or venue team should send updates about your request.
       type: email
       options: []
-      required: false
+      required: true
     - id: 15
       name: phone
-      label: phone
-      hint: null
+      label: Contact Phone
+      hint: A phone number in case the team needs to reach you quickly on the day of the show.
       type: text
       options: []
       required: false
     - id: 16
       name: submitted_by
-      label: submitted_by
-      hint: null
+      label: Submitted By
+      hint: Name of the person completing this form, if different from the performer.
       type: text
       options: []
       required: false

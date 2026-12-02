@@ -1,113 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: photography_portrait_session_booking_form
+    title: Portrait Photography Session Booking Form
     pages:
     - id: 1
-      name: session_details
-      label: Session Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - PayPal
-      - Stripe
-      required: false
-    - id: 3
-      name: session_type
-      label: Session Type
-      hint: null
-      type: select_one
-      options:
-      - Portrait
-      - Event
-      required: false
-    - id: 4
       name: client_name
-      label: Client Name
-      hint: null
+      label: Your Full Name
+      hint: Enter the name the booking should be held under
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We'll send your booking confirmation and gallery link here
       type: email
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Include country code if outside the studio's region
       type: text
+      options: []
+      required: true
+    - id: 4
+      name: session_type
+      label: Session Type
+      hint: Choose the session that best matches your needs
+      type: select_one
+      options:
+      - Individual Portrait
+      - Family Portrait
+      - Couple / Engagement
+      - Maternity / Newborn
+      - Corporate Headshot
+      - Graduation / Senior
+      required: true
+    - id: 5
+      name: preferred_date
+      label: Preferred Session Date
+      hint: Select your first-choice date; we'll confirm availability
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: alternative_date
+      label: Alternative Date
+      hint: Optional second-choice date if your first choice is unavailable
+      type: date
       options: []
       required: false
     - id: 7
       name: start_time
-      label: Start Time
-      hint: null
+      label: Preferred Start Time
+      hint: Studio hours are typically 8 AM to 6 PM
       type: time
       options: []
-      required: false
+      required: true
     - id: 8
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
+      name: party_size
+      label: Number of People in Session
+      hint: Include all subjects being photographed
+      type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: location
-      label: Location
-      hint: null
+      name: location_preference
+      label: Location Preference
+      hint: Select where you'd like the session to take place
+      type: select_one
+      options:
+      - Studio
+      - Outdoor — Photographer's Recommended Location
+      - Client's Home
+      - Other (describe below)
+      required: true
+    - id: 10
+      name: location_details
+      label: Location Details
+      hint: If Outdoor, Home, or Other, provide address or landmarks
       type: text
       options: []
       required: false
-    - id: 10
-      name: services
-      label: Services
-      hint: null
-      type: select_multiple
-      options:
-      - Standard
-      - Premium
-      - Basic
-      required: false
     - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: payment_status
-      label: Payment Status
-      hint: null
+      name: package_selection
+      label: Package Selection
+      hint: Choose the package; full pricing is on the studio website
       type: select_one
       options:
-      - Paid
-      - Pending
-      - Failed
+      - Mini (up to 30 minutes, 10 edited images)
+      - Classic (60 minutes, 25 edited images)
+      - Extended (90 minutes, 50 edited images)
+      - Custom / Not Sure — Needs Consultation
+      required: true
+    - id: 12
+      name: add_ons
+      label: Add-On Interests
+      hint: Select any extras you'd like pricing for
+      type: select_multiple
+      options:
+      - Hair and Makeup Referral
+      - Additional Edited Images
+      - Prints or Album
+      - Rush Delivery (48 hours)
       required: false
     - id: 13
-      name: total_cost
-      label: Total Cost
-      hint: null
-      type: number
+      name: special_requests
+      label: Special Requests or Inspiration
+      hint: Share wardrobe ideas, poses, props, or reference links
+      type: text
       options: []
       required: false
     - id: 14
-      name: client_id
-      label: Client Id
-      hint: null
-      type: number
-      options: []
+      name: referral_source
+      label: How Did You Hear About Us?
+      hint: Helps us thank referrers; choose the closest option
+      type: select_one
+      options:
+      - Instagram / Social Media
+      - Google Search
+      - Friend or Family Referral
+      - Previous Client
+      - Other
       required: false

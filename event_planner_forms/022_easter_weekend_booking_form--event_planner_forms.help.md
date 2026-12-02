@@ -1,83 +1,38 @@
-# easter_weekend_booking_form - Help Guide
+# Easter Weekend Retreat Booking Form - Help Guide
+
 ## Purpose
-The Easter Weekend Booking Form is designed to help users plan and book their activities or accommodations for the Easter weekend. This form is used to collect information about users' arrival and departure dates, guest information, and their selections of activities or accommodations.
+This form reserves lodging and weekend activities for guests staying with us over Easter weekend. It is used by families, couples, and groups who want a confirmed room plus seats at the weekend's meals and events. You will enter your arrival and departure dates, party size, room preference, the activities you want spots for, and any dietary needs. The events team uses these answers to assign rooms, brief the kitchen, and confirm your itinerary before you arrive.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Enter your **Arrival Date** (id: 1) - The date of arrival for your activities or accommodations.
-2. Enter your **Departure Date** (id: 2) - The date of departure for your activities or accommodations.
-3. Enter your **Name** (id: 3) - The name of the guest.
-4. Enter the **Number of Guests** (id: 4) - The number of guests planning to arrive.
-5. Enter your **Email** (id: 5) - Contact email for the guest.
-6. Enter your **Phone** (id: 6) - Contact phone number for the guest.
-7. Enter any **Notes** (id: 7) - Any additional notes or requests.
-8. Select your **Select Type** (id: 8) - A single selection of an activity or accommodation type.
-9. Select multiple **Select Type 2** (id: 9) - Multiple selections of activities or accommodation types.
-10. Select multiple **Select Type 3** (id: 10) - Multiple selections of activities or accommodation types.
-11. Select multiple **Select Type 4** (id: 11) - Multiple selections of activities or accommodation types.
-12. Select a single **Select Type 5** (id: 12) - A single selection of an activity or accommodation type.
+1. Choose your check-in day under "Arrival Date."
+2. Choose your check-out day under "Departure Date."
+3. Enter the lead guest's name in "Full Name."
+4. Tell us how many adults and children are traveling in "Total Guests in Your Party."
+5. Provide the email address that should receive your confirmation in "Email Address."
+6. Add a phone number so we can reach you quickly during the arrival weekend.
+7. Use "Special Requests or Notes" for cots, accessibility needs, or celebrations we should prepare for.
+8. Pick what your reservation covers under "Booking Type" — lodging only, activities only, or both.
+9. Choose your preferred lodging under "Room Type," subject to availability.
+10. Select every event you want seats for under "Easter Activities You Plan to Join."
+11. Tell us about dietary requirements so the kitchen can plan.
+12. Optionally answer "How Did You Hear About Us?" to help our planning.
 
 ## Field-by-Field Explanation
-### Arrival Date (id: 1) 
-* Label: Arrival Date
-* Type: date
-* Required: false
 
-### Departure Date (id: 2) 
-* Label: Departure Date
-* Type: date
-* Required: false
+* **Arrival Date** (date, required): The first night of your stay.
+* **Departure Date** (date, required): The morning you check out.
+* **Full Name** (text, required): Lead guest name on the reservation.
+* **Total Guests in Your Party** (number, required): Everyone in your group, adults and children included.
+* **Email Address** (email, required): Where confirmation and the schedule are sent.
+* **Phone Number** (text): A fast way to reach you if anything changes last minute.
+* **Special Requests or Notes** (free text): Anything from extra bedding to a birthday cake.
+* **Booking Type** (select one, required): Whether you need rooms, activity passes, or the combined package.
+* **Room Type** (select one): Your lodging preference; we confirm by email based on availability.
+* **Easter Activities You Plan to Join** (multiple choice): The dinners, egg hunt, walk, service, or brunch you want spots reserved for.
+* **Dietary Requirements** (multiple choice): Helps the kitchen cater every meal safely; choose "Other" and explain in Notes if needed.
+* **How Did You Hear About Us?** (select one): Optional marketing question.
 
-### Name (id: 3) 
-* Label: Name
-* Type: text
-* Required: false
+## Before Publishing
 
-### Number of Guests (id: 4) 
-* Label: Number of Guests
-* Type: number
-* Required: false
-
-### Email (id: 5) 
-* Label: Email
-* Type: email
-* Required: false
-
-### Phone (id: 6) 
-* Label: Phone
-* Type: text
-* Required: false
-
-### Notes (id: 7) 
-* Label: Notes
-* Type: note
-* Required: false
-
-### Select Type (id: 8) 
-* Label: Select Type
-* Type: select_one
-* Required: false
-
-### Select Type 2 (id: 9) 
-* Label: Select Type 2
-* Type: select_multiple
-* Required: false
-
-### Select Type 3 (id: 10) 
-* Label: Select Type 3
-* Type: select_multiple
-* Required: false
-
-### Select Type 4 (id: 11) 
-* Label: Select Type 4
-* Type: select_multiple
-* Required: false
-
-### Select Type 5 (id: 12) 
-* Label: Select Type 5
-* Type: select_one
-* Required: false
-
-## Tips
-Please make sure to select the correct options for the activities or accommodations you have chosen. If you are unsure about any information, please contact us for further assistance.
+Before sharing this form, update it for the actual year — remove any activities that are not running this season and double-check that listed meal events match your venue's calendar. Decide whether deposits are required: this form does not collect payment, so state clearly in your confirmation email how and when guests should pay. Room types are requests, not guarantees, so say so in your confirmation message rather than implying availability. If your kitchen cannot fully accommodate severe allergies, follow up with those guests directly instead of relying solely on this form's Dietary Requirements field.

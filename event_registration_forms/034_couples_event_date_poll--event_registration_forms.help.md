@@ -1,56 +1,29 @@
-# couples_event_date_poll - Help Guide
+# Couples Event Date Poll - Help Guide
+
 ## Purpose
-This form is designed to collect information from couples about their event dates and preferences. It's used for surveying or polling purposes to gather insights on events.
+This poll finds the date that works for the most couples before the next get-together is booked. Each couple submits one response listing every candidate date both partners can attend, plus a preference on the style of event and whether they could host. The organizers tally the votes, book the winning date and format, and email everyone who responded.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the event date using the date field.
-2. Choose the event time using the time field.
-3. Enter the event time duration using the time duration field.
-4. For both partners, fill out their name, response, email, phone number, and message fields.
-5. Select their status from the status field.
-6. Enter any additional event details in the event details field.
-7. For each partner, select their status and follow-up options.
+1. Enter both partners' names so we can count one response per couple.
+2. Add a contact email for the winning-date announcement (phone optional).
+3. Tick every date option that works for both of you - tick all that apply rather than only your favorite.
+4. Say which kind of get-together suits you best, and whether you might be able to host.
+5. Note any dietary needs restaurants or hosts should plan for, add comments, and submit.
 
 ## Field-by-Field Explanation
+* **About This Poll**: An organizer note covering the one-response-per-couple rule and voting deadline; nothing to fill in.
+* **Your Names**: Both partners, for example "Alex & Sam".
+* **Contact Email**: Where the winning date and event details are announced.
+* **Phone Number**: Optional; used only for day-of changes.
+* **Dates That Work for Both of You**: The five candidate dates and times; select every one both partners can make.
+* **Preferred Get-Together Style**: Restaurant dinner, clubhouse game night, picnic or BBQ, potluck at a member's home, or no preference.
+* **Could You Host?** Whether you could host roughly 10-12 people, maybe, or not this time.
+* **Dietary Needs**: Allergies or restrictions to plan around; write "none" if not applicable.
+* **Comments**: Date conflicts, suggestions, anything else.
 
-* **Event Date**: Select the date of the event.
-* **Event Time**: Choose the time of the event.
-* **Event Time Duration**: Enter the duration of the event.
-* **Partner 1 Name**: Enter your partner's name.
-* **Partner 1 Response**: Provide your response or feedback about the event.
-* **Partner 1 Email**: Enter your partner's email.
-* **Partner 1 Phone**: Enter your partner's phone number.
-* **Partner 1 Message**: Enter any additional message for your partner.
-* **Partner 1 Status**: Select your status regarding the event.
-* **Partner 1 Note**: Enter any notes related to the event for your partner.
-* **Partner 1 Status Message**: Enter a status message for your partner.
-* **Partner 1 Followup**: Choose a follow-up option for your partner.
-* **Partner 2 Name**: Enter your partner's name.
-* **Partner 2 Response**: Provide your partner's response or feedback about the event.
-* **Partner 2 Email**: Enter your partner's email.
-* **Partner 2 Phone**: Enter your partner's phone number.
-* **Partner 2 Message**: Enter any additional message for your partner.
-* **Partner 2 Status**: Select your partner's status regarding the event.
-* **Partner 2 Note**: Enter any notes related to the event for your partner.
-* **Partner 2 Status Message**: Enter a status message for your partner.
-* **Partner 2 Followup**: Choose a follow-up option for your partner.
-* **Event Status**: Select the status of the event.
-* **Event Status 2**: Select a secondary status for the event.
-* **Event Status 3**: Select a tertiary status for the event.
-* **Event Details**: Enter any additional details about the event.
-* **Partner 1 Status**: Select your partner's status.
-* **Partner 2 Status**: Select your partner's status.
-* **Partner 1 Followup**: Select a follow-up option for your partner.
-* **Partner 2 Followup**: Select a follow-up option for your partner.
-* **Event Message**: Enter a message about the event.
-
-## Tips
-
-* Make sure to fill out all required fields.
-* Double-check the event date and time to ensure accuracy.
-* Be thorough when filling out the status and follow-up fields.
-* Proofread your entries before submitting the form.
-
-Note: The form's design and fields can be adjusted based on further clarification or feedback. This help guide serves as a starting point, and modifications will be made as necessary.
+## Before Publishing
+- Replace the five sample dates with your real candidate options and hold the venue (or check restaurant availability) for at least the two most likely ones before opening the poll - announcing dates that cannot be booked burns goodwill fast.
+- State the vote-closing date clearly somewhere visible; this note says two weeks before the earliest option - adjust it to match reality and honor it when tallying.
+- Decide how ties break (for example, most total availability first, then organizer pick) and mention it when announcing results.
+- Follow up privately with anyone who offers to host before publishing their name or contact details anywhere.
+- If restaurant dinner wins, forward dietary notes to the venue and confirm they can accommodate them before sending the invitation.

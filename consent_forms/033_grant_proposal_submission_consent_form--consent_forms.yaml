@@ -1,84 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: grant_proposal_submission_consent_form
+    title: Grant Proposal Submission Consent Form
     pages:
     - id: 1
       name: grant_proposal_submission_consent_form
-      label: grant proposal submission consent form
-      hint: null
+      label: Proposal Title
+      hint: The exact title used on your application materials.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: grant_amount
-      label: grant amount
-      hint: null
+      label: Amount Requested
+      hint: Total dollar amount you are asking the funder for.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: grant_start_date
-      label: grant start date
-      hint: null
+      label: Grant Period Start
+      hint: When funds would first be spent if awarded.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: grant_end_date
-      label: grant end date
-      hint: null
+      label: Grant Period End
+      hint: When the funded work is expected to be complete.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: organization_name
-      label: organization name
-      hint: null
+      label: Organization Name
+      hint: Legal name of the applying organization, matching your registration documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: organization_address
-      label: organization address
-      hint: null
+      label: Organization Address
+      hint: Mailing address including city, state or province, and postal code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: contact_person
-      label: contact person
-      hint: null
+      label: Contact Person
+      hint: Who reviewers should contact with questions during evaluation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: contact_email
-      label: contact email
-      hint: null
+      label: Contact Email
+      hint: A monitored inbox for all correspondence about this submission.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: contact_phone
-      label: contact phone
-      hint: null
+      label: Contact Phone
+      hint: Daytime phone number including area code.
       type: text
       options: []
       required: false
     - id: 10
       name: grant_type
-      label: grant type
-      hint: null
+      label: Grant Type
+      hint: Select every category that describes this request.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Program funding
+      - Capital project
+      - Research
+      - General operating support
+      - Scholarship or award
+      required: true
     - id: 11
       name: grant_purpose
-      label: grant purpose
-      hint: null
+      label: Purpose and Expected Impact
+      hint: Two or three sentences on what the funds will accomplish and who benefits.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 12
+      name: submission_consent
+      label: Submission Authorization
+      hint: Confirm you are authorized to submit this proposal on your organization's behalf.
+      type: select_one
+      options:
+      - I Confirm
+      - I Do Not Confirm
+      required: true

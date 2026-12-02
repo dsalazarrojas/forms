@@ -1,98 +1,138 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: midwifery_client_intake_medical_history_form
+    title: Midwifery Client Intake Medical History Form
     pages:
     - id: 1
-      name: client_info
-      label: client_info
-      hint: null
+      name: client_full_name
+      label: Full Name
+      hint: How your chart, labs, and prescriptions will be labeled.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: medical_history
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: birth_preferences
-      label: birth_preferences
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 4
-      name: medical_history_2
-      label: medical_history_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: medical_history_3
-      label: medical_history_3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: medical_history_4
-      label: medical_history_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: medical_history_5
-      label: medical_history_5
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      required: false
-    - id: 8
-      name: medical_history_6
-      label: medical_history_6
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Confirms we are filing information under the right person.
       type: date
       options: []
-      required: false
-    - id: 9
-      name: medical_history_7
-      label: medical_history_7
-      hint: null
-      type: time
+      required: true
+    - id: 3
+      name: estimated_due_date
+      label: Estimated Due Date
+      hint: Your best current due date from LMP or an early ultrasound.
+      type: date
       options: []
-      required: false
-    - id: 10
-      name: medical_history_8
-      label: medical_history_8
-      hint: null
+      required: true
+    - id: 4
+      name: phone_number
+      label: Phone Number
+      hint: For appointment reminders and urgent calls from your care team.
+      type: tel
+      options: []
+      required: true
+    - id: 5
+      name: emergency_contact
+      label: Emergency Contact
+      hint: One person we would call in an emergency — name, relationship, and number.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: previous_pregnancies
+      label: Previous Pregnancies
+      hint: Count every pregnancy, including miscarriages and abortions.
+      type: select_one
+      options:
+      - None
+      - One
+      - Two
+      - Three or more
+      required: true
+    - id: 7
+      name: birth_history
+      label: Previous Birth Experiences
+      hint: For each prior birth, where it happened and how it went, including any complications.
       type: text
       options: []
       required: false
-    - id: 11
-      name: medical_history_9
-      label: medical_history_9
-      hint: null
+    - id: 8
+      name: current_medications
+      label: Current Medications and Supplements
+      hint: Include prenatal vitamins, herbs, and doses. Type "None" if you take nothing.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: allergies
+      label: Allergies
+      hint: Medications, foods, latex, or anything else that causes a reaction. Type "None" if none.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: chronic_conditions
+      label: Ongoing Health Conditions
+      hint: Check everything a doctor has told you that you have.
       type: select_multiple
       options:
-      - option 1
-      - option 2
+      - Anemia
+      - High blood pressure
+      - Diabetes or gestational diabetes
+      - Thyroid disorder
+      - Asthma
+      - Epilepsy
+      - Mental health condition
+      - None of these
+      required: true
+    - id: 11
+      name: prior_surgeries
+      label: Prior Surgeries
+      hint: Especially any cesarean or other uterine surgery, with the year.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: medical_history_10
-      label: medical_history_10
-      hint: null
+      name: substance_use
+      label: Tobacco, Alcohol, or Other Substances
+      hint: Confidential and used only to plan your care — honest answers never disqualify you.
+      type: select_one
+      options:
+      - None
+      - Used in the past, stopped before pregnancy
+      - Stopped after becoming pregnant
+      - Still using and would like support
+      required: true
+    - id: 13
+      name: birth_preferences
+      label: Birth Preferences
+      hint: Check what you would like to discuss for your birth plan. Nothing here is a promise.
       type: select_multiple
       options:
-      - option 1
-      - option 2
+      - Medication pain relief discussion
+      - Water birth if available
+      - Partner present throughout labor
+      - Delayed cord clamping
+      - Immediate skin-to-skin contact
+      - Vaginal birth after prior cesarean (VBAC)
       required: false
+    - id: 14
+      name: care_consent
+      label: Consent to Midwifery Care
+      hint: Confirms you agree to be cared for by this practice during pregnancy, birth, and postpartum.
+      type: select_one
+      options:
+      - I consent to midwifery care
+      - I have questions before consenting
+      required: true

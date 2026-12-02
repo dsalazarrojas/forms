@@ -1,140 +1,148 @@
 inputSchema:
   type: object
   properties:
-    title: thanksgiving_feast_template
+    title: Thanksgiving Feast Planner Form
     pages:
     - id: 1
-      name: main_course
-      label: Main Course
-      hint: null
-      type: select_multiple
-      options:
-      - turkey
-      - lamb
-      - vegetarian
-      - other
+      name: host_name
+      label: Host Name
+      hint: Enter the name of the person organizing the feast.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: side_dish
-      label: Side Dish
-      hint: null
-      type: text
+      name: host_email
+      label: Host Email
+      hint: Guests can reach the host through this email for questions about the feast.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: drink
-      label: Drink
-      hint: null
+      name: host_phone
+      label: Host Phone
+      hint: Optional. A phone number where the host can be reached.
       type: text
       options: []
-      required: true
-    - id: 4
-      name: guests
-      label: Number of Guests
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 5
-      name: guest_diet
-      label: Guest Diet
-      hint: null
-      type: select_one
-      options:
-      - vegetarian
-      - non vegetarian
-      - other
-      required: true
-    - id: 6
-      name: special_diet
-      label: Special Diet
-      hint: Please select special diet options
-      type: select_one
-      options:
-      - none
-      - 'yes'
-      - unknown
       required: false
-    - id: 7
-      name: host_dish
-      label: Host Dish
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: host_contact
-      label: Host Contact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: potluck_time
-      label: Potluck Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 10
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
+    - id: 4
       name: event_date
       label: Event Date
-      hint: null
+      hint: Select the date of the Thanksgiving feast.
       type: date
       options: []
       required: true
-    - id: 12
-      name: appetizer
-      label: Appetizer
-      hint: null
-      type: select_multiple
-      options:
-      - green bean
-      - yam
-      - carrot
-      required: true
-    - id: 13
-      name: main_course
-      label: Main Course
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: dessert
-      label: Dessert
-      hint: null
-      type: select_multiple
-      options:
-      - apple
-      - mashed potatoes
-      - pumpkin
-      required: true
-    - id: 15
-      name: coordination_contact
-      label: Coordination Contact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: coordination_time
-      label: Coordination Time
-      hint: null
+    - id: 5
+      name: event_time
+      label: Event Time
+      hint: Set the time the meal will be served.
       type: time
       options: []
       required: true
-    - id: 17
-      name: notes
-      label: Notes
-      hint: null
+    - id: 6
+      name: event_location
+      label: Event Location
+      hint: Enter the address or venue where the feast will be held.
       type: text
       options: []
+      required: false
+    - id: 7
+      name: guest_count
+      label: Number of Guests
+      hint: Enter how many people will attend so the menu can be planned accordingly.
+      type: number
+      options: []
       required: true
+    - id: 8
+      name: main_course
+      label: Main Course
+      hint: Select the main dish for the feast.
+      type: select_one
+      options:
+      - Turkey
+      - Ham
+      - Lamb
+      - Vegetarian main
+      - Other
+      required: true
+    - id: 9
+      name: side_dishes
+      label: Side Dishes
+      hint: Select all side dishes that will be served.
+      type: select_multiple
+      options:
+      - Mashed potatoes
+      - Green beans
+      - Stuffing
+      - Cranberry sauce
+      - Sweet potatoes
+      - Dinner rolls
+      - Salad
+      - Other
+      required: true
+    - id: 10
+      name: appetizers
+      label: Appetizers
+      hint: Optional. Select any appetizers that will be served.
+      type: select_multiple
+      options:
+      - Deviled eggs
+      - Cheese and crackers
+      - Vegetable tray
+      - Soup
+      - Other
+      required: false
+    - id: 11
+      name: desserts
+      label: Desserts
+      hint: Select all desserts that will be served.
+      type: select_multiple
+      options:
+      - Pumpkin pie
+      - Apple pie
+      - Pecan pie
+      - Chocolate dessert
+      - Cheesecake
+      - Other
+      required: false
+    - id: 12
+      name: drink
+      label: Drinks
+      hint: Enter the drinks that will be offered, such as water, tea, or punch.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: dietary_needs
+      label: Dietary Needs to Accommodate
+      hint: Select all dietary needs you need to plan around.
+      type: select_multiple
+      options:
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Dairy-free
+      - Nut allergy
+      - No dietary restrictions
+      - Other
+      required: true
+    - id: 14
+      name: guest_allergies
+      label: Guest Allergies
+      hint: List any specific allergies or food sensitivities among guests so dishes can be labeled.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: potluck_dish
+      label: Dish You Will Bring
+      hint: If this is a potluck, enter the dish you plan to bring.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: notes
+      label: Notes
+      hint: Add any other details about the feast, such as a theme or a suggested dress code.
+      type: text
+      options: []
+      required: false

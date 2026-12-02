@@ -1,61 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_recovery_strategy_course_registration
+    title: Corporate Recovery Strategy Course Registration
     pages:
     - id: 1
       name: participant_name
-      label: Participants Name
-      hint: null
+      label: Participant Full Name
+      hint: The name of the person attending, as it should appear on the certificate of completion.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: company
-      label: Company
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current role - for example CFO, operations director, or turnaround consultant.
       type: text
       options: []
       required: false
     - id: 3
-      name: course_title
-      label: Course Title
-      hint: null
+      name: company
+      label: Company
+      hint: The organization you represent, if registering through an employer.
       type: text
       options: []
       required: false
     - id: 4
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Work Email Address
+      hint: Where we will send your confirmation, invoice copy, and pre-course materials.
       type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone
+      label: Phone Number
+      hint: Optional - used for urgent schedule changes only.
+      type: text
       options: []
       required: false
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: course_title
+      label: Course Module Selection
+      hint: Choose the module you want to attend; each runs as its own session.
+      type: select_one
+      options:
+      - Corporate Turnaround Fundamentals
+      - Financial Restructuring and Cash-Flow Recovery
+      - Operational Recovery and Supply-Chain Resilience
+      - Leadership During Organizational Crisis
+      - Post-Recovery Growth Planning
+      required: true
     - id: 7
-      name: submit_and_save
-      label: Submit and Save
-      hint: null
-      type: text
+      name: start_date
+      label: Preferred Cohort Start Date
+      hint: Pick your preferred start date; we will confirm the closest available cohort.
+      type: date
       options: []
       required: false
     - id: 8
+      name: seats_needed
+      label: Number of Seats Needed
+      hint: Enter 1 for yourself, or more if enrolling colleagues from the same organization.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: billing_reference
+      label: Purchase Order or Billing Reference
+      hint: Optional - add your PO number or billing code if your finance team requires it on invoices.
+      type: text
+      options: []
+      required: false
+    - id: 10
       name: confirmation
-      label: Confirm Registration
-      hint: null
+      label: Review Before Submitting
+      hint: Check your name, email, and module choice - your confirmation and materials go to the address above.
       type: note
       options: []
       required: false

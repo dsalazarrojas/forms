@@ -1,148 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: library_services_award_nomination_form
+    title: Library Services Award Nomination Form
     pages:
     - id: 1
-      name: library_services_form_1
-      label: library_services_form_1_label
-      hint: null
+      name: service_name
+      label: Library service or program name
+      hint: The name of the library service or program being nominated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: nominator_name
-      label: nominator_name_label
-      hint: null
+      name: service_description
+      label: Why this service deserves the award
+      hint: Describe the service, who it serves, and what makes it stand out.
       type: text
       options: []
       required: true
     - id: 3
-      name: nominator_email
-      label: nominator_email_label
-      hint: null
-      type: email
+      name: nominator_name
+      label: Nominator name
+      hint: Your name as the person submitting this nomination.
+      type: text
       options: []
       required: true
     - id: 4
-      name: nominator_phone
-      label: nominator_phone_label
-      hint: null
-      type: text
+      name: nominator_email
+      label: Nominator email
+      hint: Where we can reach you with questions about this nomination.
+      type: email
       options: []
       required: true
     - id: 5
-      name: nominee_name
-      label: nominee_name_label
-      hint: null
+      name: nominator_phone
+      label: Nominator phone
+      hint: Optional phone number for follow-up.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: nominee_job_title
-      label: nominee_job_title_label
-      hint: null
+      name: nominator_institution
+      label: Nominator organization
+      hint: The library or organization you represent.
       type: text
       options: []
       required: true
     - id: 7
-      name: award_name
-      label: award_name_label
-      hint: null
+      name: nominator_role
+      label: Nominator role
+      hint: Your job title or role within the library.
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
-      name: nominating_librarian_name
-      label: nominating_librarian_name_label
-      hint: null
+      name: nominee_name
+      label: Nominee name
+      hint: Name of the person, team, or library being nominated.
       type: text
       options: []
       required: true
     - id: 9
-      name: nominating_librarian_title
-      label: nominating_librarian_title_label
-      hint: null
+      name: nominee_role
+      label: Nominee role
+      hint: Job title or role of the nominee, if nominating an individual.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: institution_name
-      label: institution_name_label
-      hint: null
+      name: nominee_institution
+      label: Nominee library
+      hint: The library where the nominee works, if applicable.
       type: text
       options: []
       required: true
     - id: 11
-      name: institution_address
-      label: institution_address_label
-      hint: null
+      name: award_name
+      label: Award name
+      hint: The specific library services award this nomination is for.
       type: text
       options: []
       required: true
     - id: 12
-      name: nominator_institution
-      label: nominator_institution_label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: nominator_phone
-      label: nominator_phone_label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: nominator_email
-      label: nominator_email_label
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 15
-      name: nominator_notes
-      label: nominator_notes_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: award_year
-      label: award_year_label
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: nominator_date
-      label: nominator_date_label
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 18
-      name: nominator_time
-      label: nominator_time_label
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 19
       name: award_category
-      label: award_category_label
-      hint: null
+      label: Award category
+      hint: Choose the category that best fits the nominee.
       type: select_one
       options:
       - Public Library
       - Academic Library
       - Other
       required: true
-    - id: 20
-      name: nominator_comments
-      label: nominator_comments_label
-      hint: null
+    - id: 13
+      name: award_year
+      label: Award year
+      hint: The year of the award cycle this nomination is for.
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: nomination_date
+      label: Nomination date
+      hint: The date the nomination is submitted.
+      type: date
+      options: []
+      required: true
+    - id: 15
+      name: nominator_notes
+      label: Supporting notes
+      hint: Anything else the review committee should consider.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: institution_address
+      label: Nominee address
+      hint: The nominee's library address, if the award requires mailing details.
       type: text
       options: []
       required: false

@@ -1,222 +1,179 @@
 inputSchema:
   type: object
   properties:
-    title: Strengths And Difficulties Questionnaire
+    title: Strengths and Difficulties Self-Assessment
     pages:
     - id: 1
-      name: social_behaviors
-      label: Social behaviors
-      hint: null
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name, or leave blank if you prefer to answer anonymously.
       type: text
       options: []
       required: false
     - id: 2
-      name: inter_personal_distance
-      label: Interpersonal distance
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: inter_personality
-      label: Interpersonal style
-      hint: null
+      name: age_group
+      label: Age Group
+      hint: Select your age group, or skip if you prefer not to say.
       type: select_one
       options:
-      - Agreeable
-      - Assertive
-      - Conscientious
+      - Under 18
+      - 18-25
+      - 26-40
+      - 41-60
+      - Over 60
+      - Prefer not to say
       required: false
+    - id: 3
+      name: social_comfort
+      label: Comfort in Social Situations
+      hint: Select how comfortable you generally feel in social situations.
+      type: select_one
+      options:
+      - Very comfortable
+      - Mostly comfortable
+      - Neutral
+      - Somewhat uncomfortable
+      - Very uncomfortable
+      required: true
     - id: 4
-      name: intrapersonal
-      label: Intrapersonal
-      hint: null
-      type: select_multiple
+      name: close_relationships
+      label: Close Relationships
+      hint: Select the statement that best describes your close relationships.
+      type: select_one
       options:
-      - Active
-      - Ambitious
-      - Adventurous
-      required: false
+      - I have several close, supportive relationships
+      - I have a few close relationships
+      - I mostly keep to myself
+      - Not sure
+      required: true
     - id: 5
-      name: interpersonal
-      label: Interpersonal
-      hint: How do you generally interact with others?
-      type: text
-      options: []
-      required: false
+      name: communication_style
+      label: Communication Style
+      hint: Select all statements that describe how you usually communicate.
+      type: select_multiple
+      options:
+      - Direct and assertive
+      - Warm and supportive
+      - Reserved and quiet
+      - Humorous
+      - Prefer written communication
+      required: true
     - id: 6
-      name: intrapersonal_str
-      label: Intrapersonal (strengths)
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Ambitious
-      - Adventurous
-      required: false
-    - id: 7
-      name: intrapersonal_diff
-      label: Intrapersonal (difficulties)
-      hint: null
-      type: select_multiple
-      options:
-      - Agreeable
-      - Conscientious
-      required: false
-    - id: 8
-      name: social_behaviors_str
-      label: Social behaviors (strengths)
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Ambitious
-      - Adventurous
-      required: false
-    - id: 9
-      name: social_behaviors_diff
-      label: Social behaviors (difficulties)
-      hint: null
-      type: select_multiple
-      options:
-      - Agreeable
-      - Conscientious
-      required: false
-    - id: 10
       name: emotional_regulation
-      label: Emotional regulation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
+      label: Managing Strong Feelings
+      hint: Select the statement that best describes how you handle strong emotions.
+      type: select_one
+      options:
+      - I usually manage strong feelings well
+      - It depends on the situation
+      - I often struggle with strong feelings
+      - Not sure
+      required: true
+    - id: 7
+      name: stress_coping
+      label: Coping With Stress
+      hint: Select the statement that best describes how you cope with stress.
+      type: select_one
+      options:
+      - I have healthy ways to cope
+      - I cope most of the time
+      - I often feel overwhelmed
+      - Not sure
+      required: true
+    - id: 8
       name: self_concept
-      label: Self-concept
-      hint: How do you view yourself?
-      type: text
-      options: []
-      required: false
+      label: How You View Yourself Overall
+      hint: Select the statement that best describes your overall view of yourself.
+      type: select_one
+      options:
+      - Mostly positively
+      - Mixed
+      - Mostly negatively
+      - Not sure
+      required: true
+    - id: 9
+      name: self_confidence
+      label: Self-Confidence
+      hint: Select how confident you generally feel in yourself.
+      type: select_one
+      options:
+      - High
+      - Moderate
+      - Low
+      - Not sure
+      required: true
+    - id: 10
+      name: perseverance
+      label: Sticking With Difficult Tasks
+      hint: Select the statement that best describes how you handle difficult tasks.
+      type: select_one
+      options:
+      - I usually push through
+      - I sometimes give up
+      - I often give up quickly
+      - Not sure
+      required: true
+    - id: 11
+      name: attention_focus
+      label: Attention and Focus
+      hint: Select the statement that best describes your ability to focus.
+      type: select_one
+      options:
+      - I focus well most of the time
+      - It depends on the situation
+      - I often get distracted
+      - Not sure
+      required: true
     - id: 12
-      name: self_concept_str
-      label: Self-concept (strengths)
-      hint: null
+      name: key_strengths
+      label: Key Strengths
+      hint: Select the strengths that best describe you.
       type: select_multiple
       options:
-      - Active
-      - Ambitious
-      - Adventurous
-      required: false
+      - Good listener
+      - Organized
+      - Creative
+      - Reliable
+      - Empathetic
+      - Problem solver
+      - Resilient
+      - Team player
+      required: true
     - id: 13
-      name: self_concept_diff
-      label: Self-concept (difficulties)
-      hint: null
+      name: areas_of_difficulty
+      label: Areas of Difficulty
+      hint: Select any areas where you find things more difficult.
       type: select_multiple
       options:
-      - Agreeable
-      - Conscientious
-      required: false
+      - Social situations
+      - Managing emotions
+      - Staying organized
+      - Concentrating
+      - Confidence or self-esteem
+      - Handling stress
+      - None of these
+      required: true
     - id: 14
-      name: self_image_prophets
-      label: Self-image prophets
-      hint: null
+      name: change_wanted
+      label: What You Would Like to Improve
+      hint: Describe one or two areas you would like to work on.
       type: text
       options: []
       required: false
     - id: 15
-      name: self_image_str
-      label: Self-image (strengths)
-      hint: null
-      type: select_multiple
+      name: support_interest
+      label: Would You Like Support
+      hint: Indicate whether you would like to be connected with resources or support.
+      type: select_one
       options:
-      - Active
-      - Ambitious
-      - Adventurous
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: false
     - id: 16
-      name: self_image_diff
-      label: Self-image (difficulties)
-      hint: null
-      type: select_multiple
-      options:
-      - Agreeable
-      - Conscientious
-      required: false
-    - id: 17
-      name: social_behaviors_str
-      label: Social behaviors (strengths)
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Ambitious
-      - Adventurous
-      required: false
-    - id: 18
-      name: social_behaviors_diff
-      label: Social behaviors (difficulties)
-      hint: null
-      type: select_multiple
-      options:
-      - Agreeable
-      - Conscientious
-      required: false
-    - id: 19
-      name: social_skills
-      label: Social skills
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any other comments about your strengths, difficulties, or goals.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: social_skills_str
-      label: Social skills (strengths)
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Ambitious
-      - Adventurous
-      required: false
-    - id: 21
-      name: reported_behavioral_skills
-      label: Reported behavioral skills
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: reported_behavioral_skills_str
-      label: Reported behavioral skills (strengths)
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Ambitious
-      - Adventurous
-      required: false
-    - id: 23
-      name: reported_behavioral_skills_diff
-      label: Reported behavioral skills (difficulties)
-      hint: null
-      type: select_multiple
-      options:
-      - Agreeable
-      - Conscientious
-      required: false
-    - id: 24
-      name: behavioral_skills
-      label: Behavioral skills
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: behavioral_skills_str
-      label: Behavioral skills (strengths)
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Ambitious
-      - Adventurous
       required: false

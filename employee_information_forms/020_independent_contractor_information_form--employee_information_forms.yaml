@@ -1,213 +1,142 @@
 inputSchema:
   type: object
   properties:
-    title: independent_contractor_information_form
+    title: Independent Contractor Information Form
     pages:
     - id: 1
-      name: main
-      label: main_section
-      hint: null
-      type: note
+      name: contractor_name
+      label: Contractor Name
+      hint: Enter the full legal name of the contractor.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contract_info
-      label: contract_info
-      hint: null
-      type: number
+      name: contractor_email
+      label: Contractor Email
+      hint: Enter the email address where the contractor receives work correspondence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_info
-      label: contact_number
-      hint: null
-      type: select_one
-      options:
-      - phone|
-      - email|
-      required: false
+      name: contractor_phone
+      label: Contractor Phone
+      hint: Enter a phone number where the contractor can be reached during business hours.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: tax_id
-      label: tax_id
-      hint: null
-      type: number
+      name: contractor_address
+      label: Street Address
+      hint: Enter the contractor's full street address.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: payment_terms
-      label: payment_terms
-      hint: null
-      type: select_multiple
-      options:
-      - net 30|
-      - gross 30|
-      - net 60|
-      - gross 60|
-      - net 90|
-      - gross 90|
-      required: false
+      name: contractor_city
+      label: City
+      hint: Enter the city of the contractor's address.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: contract_start
-      label: contract_start
-      hint: null
-      type: date
+      name: contractor_state
+      label: State or Province
+      hint: Enter the state or province of the contractor's address.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: contract_end
-      label: contract_end
-      hint: null
+      name: contractor_zip
+      label: Postal Code
+      hint: Enter the postal or ZIP code of the contractor's address, e.g. 10001.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: tax_id_type
+      label: Tax ID Type
+      hint: Select the type of tax identification number the contractor will provide.
+      type: select_one
+      options:
+      - SSN
+      - EIN
+      - ITIN
+      - Other
+      required: true
+    - id: 9
+      name: tax_id_number
+      label: Tax ID Number
+      hint: Enter the contractor's tax identification number. This information is confidential.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: contract_start_date
+      label: Contract Start Date
+      hint: Enter the date the contract begins.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: contract_notes
-      label: contract_notes
-      hint: null
-      type: select_multiple
-      options:
-      - hourly|
-      - flat fee|
-      - project fee|
-      - milestone fee|
-      required: false
-    - id: 9
-      name: contract_terms
-      label: contract_terms
-      hint: null
-      type: select_one
-      options:
-      - yes|
-      - no|
-      required: false
-    - id: 10
-      name: payment_frequency
-      label: payment_frequency
-      hint: null
-      type: select_one
-      options:
-      - weekly|
-      - bi weekly|
-      - bi monthly|
-      - bi quarterly|
-      - bi annually|
-      required: false
+      required: true
     - id: 11
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_one
-      options:
-      - check|
-      - direct deposit|
-      - bank transfer|
+      name: contract_end_date
+      label: Contract End Date
+      hint: Optional. Enter the contract end date if the engagement has a defined end date.
+      type: date
+      options: []
       required: false
     - id: 12
-      name: tax_id_type
-      label: tax_id_type
-      hint: null
+      name: payment_frequency
+      label: Payment Frequency
+      hint: Select how often the contractor is paid.
       type: select_one
       options:
-      - social security|
-      - ein|
-      - other|
-      required: false
+      - Weekly
+      - Bi-weekly
+      - Bi-monthly
+      - Monthly
+      - Per milestone
+      required: true
     - id: 13
-      name: tax_id_number
-      label: tax_id_number
-      hint: null
-      type: number
-      options: []
+      name: payment_terms
+      label: Payment Terms
+      hint: Optional. Select the net payment terms agreed in the contract, if any.
+      type: select_one
+      options:
+      - Net 15
+      - Net 30
+      - Net 60
+      - Net 90
+      - Other
       required: false
     - id: 14
-      name: contract_duration
-      label: contract_duration
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: Select how the contractor will be paid.
+      type: select_one
+      options:
+      - Check
+      - Direct deposit
+      - Bank transfer
+      - Other
+      required: true
     - id: 15
-      name: contract_start_date
-      label: contract_start_date
-      hint: null
-      type: date
+      name: payment_amount
+      label: Payment Amount
+      hint: Optional. Enter the agreed rate or amount per payment period.
+      type: number
       options: []
       required: false
     - id: 16
-      name: contract_end_date
-      label: contract_end_date
-      hint: null
-      type: date
+      name: payment_terms_note
+      label: Payment Notes
+      hint: Optional. Add any details about payment that are not covered by the fields above.
+      type: text
       options: []
       required: false
     - id: 17
-      name: payment_terms_frequency
-      label: payment_terms_frequency
-      hint: null
-      type: select_one
-      options:
-      - weekly|
-      - bi weekly|
-      - bi monthly|
-      - bi quarterly|
-      - bi annually|
-      required: false
-    - id: 18
-      name: payment_terms_method
-      label: payment_terms_method
-      hint: null
-      type: select_one
-      options:
-      - check|
-      - direct deposit|
-      - bank transfer|
-      required: false
-    - id: 19
-      name: payment_terms_amount
-      label: payment_terms_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: payment_terms_note
-      label: payment_terms_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
       name: contract_notes
-      label: contract_notes
-      hint: null
+      label: Contract Notes
+      hint: Optional. Add any other relevant details about the engagement.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: contractor_address
-      label: contractor_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contractor_city
-      label: contractor_city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contractor_state
-      label: contractor_state
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contractor_zip
-      label: contractor_zip
-      hint: null
-      type: number
       options: []
       required: false

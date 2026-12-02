@@ -1,60 +1,55 @@
 # Chiropractic Wellness Talk Registration Form - Help Guide
+
 ## Purpose
-This form is for attendees to register for a chiropractic wellness talk. It gathers information about the attendee, including contact details, event preferences, and registration information. The form helps us to better understand the attendee's needs and preferences, ensuring a smooth and enjoyable experience for them.
 
-## How To Complete This Form
+This form registers attendees for a chiropractic wellness talk, such as a session on spinal health, stress management, ergonomics, or nutrition. It is for anyone who wants to reserve a spot, and it collects the attendee's contact details, which session and location they prefer, how many people are attending, any dietary or accessibility needs, and how they will pay for the registration. The clinic uses it to plan seating, materials, and refreshments, and to confirm each registration.
 
-To complete this form, follow these steps:
+## How to complete this form
 
-*   Fill out the **Attendee Information** section with your contact details, including **First Name**, **Last Name**, **Phone Number**, and **Email Address**.
-*   Choose the **Wellness Talk Session** you are interested in by selecting one of the options in the **Event Selection** field.
-*   Select your preferred **Event Date** and **Event Location** from the respective dropdown menus.
-*   If you are bringing any guests, enter their names in the **Names of Additional Attendees** field.
-*   Indicate whether you have any **Dietary Restrictions** and provide further details if applicable.
-*   Let us know if you have any **Accessibility Needs** and provide further details if applicable.
-*   Select your **Registration Category** (Individual, Couple, Family, etc.).
-*   Choose how you **Hear about this Event** (Email invitation, Social media, etc.).
-*   Select your preferred **Registration Fee** and **Payment Method**.
-*   Indicate your **Payment Status** (Paid in full, Pending, etc.).
-*   If you have any **Additional Information** or **Questions for the Speaker**, please provide them in the respective fields.
-*   Finally, sign the form with your digital signature.
+1. Enter your contact details in the attendee information section (first and last name, phone, and email are required).
+2. Choose the wellness talk session you want, your preferred date and time, and where you will attend (in person or online).
+3. If you are bringing guests, say how many people are attending and list their names. Also let us know any dietary restrictions and accessibility accommodations you need.
+4. Choose the registration category and fee that apply, and how you will pay.
+5. Add any questions for the speaker or special requests, choose whether you want event and newsletter updates, confirm your contact consent, and sign the form.
 
-## Field-by-Field Explanation
+## Field guide
 
-*   **Attendee Information**: Enter your personal contact details.
-*   **First Name**: Your first name.
-*   **Last Name**: Your last name.
-*   **Phone Number**: Your contact phone number.
-*   **Email Address**: Your email address.
-*   **Event Selection**: Choose the wellness talk session you are interested in.
-*   **Event Date**: Select your preferred event date.
-*   **Event Location**: Select your preferred event location.
-*   **Names of Additional Attendees**: If you are bringing guests, enter their names here.
-*   **Dietary Restrictions**: If you have any dietary restrictions, select the relevant option and provide further details if applicable.
-*   **Do you have any dietary restrictions**: Indicate whether you have any dietary restrictions.
-*   **Please Specify Dietary Restrictions**: If you have dietary restrictions, provide further details.
-*   **Accessibility Needs**: If you have any accessibility needs, let us know and provide further details.
-*   **Do you require any accessibility accommodations**: Indicate whether you require any accessibility accommodations.
-*   **Please Specify Accessibility Needs**: If you require accessibility accommodations, provide further details.
-*   **Registration Category**: Select your registration category (Individual, Couple, Family, etc.).
-*   **How did you hear about this event**: Choose how you heard about this event (Email invitation, Social media, etc.).
-*   **Registration Fee**: Select your preferred registration fee.
-*   **Payment Method**: Choose your preferred payment method (Credit card, Debit card, etc.).
-*   **Payment Status**: Indicate your payment status (Paid in full, Pending, etc.).
-*   **Additional Information**: If you have any further questions or comments, please provide them here.
-*   **Do you have specific questions for the speaker**: If you have questions for the speaker, please provide them here.
-*   **Special Requests**: If you have any special requests, please provide them here.
-*   **Would you like to be notified about future events**: Indicate whether you would like to be notified about future events.
-*   **Would you like to join our wellness newsletter**: Indicate whether you would like to join our wellness newsletter.
-*   **I consent to being contacted about this event**: Indicate whether you consent to being contacted about this event.
-*   **Attendee Signature**: Sign the form with your digital signature.
-*   **Date of Registration**: This field will be auto-populated with the current date.
+- **First Name** (`first_name`, text, required): Your first name.
+- **Last Name** (`last_name`, text, required): Your last name.
+- **Title** (`title`, text, optional): Mr, Ms, Dr, etc., if you wish to include it.
+- **Organization or Company** (`organization`, text, optional): Your organization, if registering through one.
+- **Phone Number** (`phone`, text, required): Your contact phone number.
+- **Email Address** (`email`, email, required): Your email address, used for event updates and confirmation.
+- **Address** (`address`, text, optional): Street, city, state, and zip.
+- **Wellness Talk Session** (`event_name`, select, required): The session you would like to attend, such as Spinal Health Fundamentals or the Complete Wellness Series.
+- **Preferred Date** (`event_date`, date, required): Your preferred event date.
+- **Preferred Time** (`event_time`, time, optional): Your preferred time, if a time is offered.
+- **Event Location** (`event_location`, select, required): Main office, community center, online webinar, corporate location, or Other.
+- **Number of Attendees** (`number_attending`, number, required): Total people attending, including yourself.
+- **Names of Additional Attendees** (`additional_attendees`, text, optional): Names of guests, if applicable.
+- **Are you bringing guests** (`guest_attendees`, select, required): Yes or No.
+- **Topics of Interest** (`interests_topics`, select multiple, optional): Select all topics you want covered.
+- **Do you have any dietary restrictions** (`dietary_restrictions`, select, optional): Choose the one that applies, or None.
+- **Please Specify Dietary Restrictions** (`dietary_details`, text, optional): Describe your restrictions if you chose Other.
+- **Do you require any accessibility accommodations** (`accessibility_required`, select, optional): Choose No or the accommodations you need.
+- **Please Specify Accessibility Needs** (`accessibility_details`, text, optional): Describe accommodations if you chose Other.
+- **Registration Category** (`registration_category`, select, required): Individual, Couple, Family, Corporate group, or Community organization.
+- **How did you hear about this event** (`referral_source`, select, required): The channel that brought you here.
+- **Registration Fee** (`registration_fee`, select, required): Free event or the applicable per-person rate.
+- **Payment Method** (`payment_method`, select, optional): Credit card, debit card, check, cash at door, invoice, or already paid.
+- **Payment Status** (`payment_status`, select, optional): Paid in full, pending, will pay at event, or invoice requested.
+- **Do you have specific questions for the speaker** (`questions_for_speaker`, text, optional): Questions you want addressed.
+- **Special Requests** (`special_requests`, text, optional): Any other requests.
+- **Would you like to be notified about future events** (`future_events`, select, required): Yes or No.
+- **Would you like to join our wellness newsletter** (`newsletter_signup`, select, required): Yes or No.
+- **I consent to being contacted about this event** (`consent_contact`, select, required): Yes, I consent, or No, I do not consent.
+- **Attendee Signature** (`attendee_signature`, text, required): Type your name to confirm your registration.
+- **Date of Registration** (`registration_date`, date, required): The date the registration is submitted.
 
-## Tips
+## Before publishing
 
-*   Please ensure that all fields are filled out accurately and completely.
-*   Make sure to select the correct event session and location.
-*   If you have any dietary restrictions, please indicate them and provide further details.
-*   If you require any accessibility accommodations, please indicate them and provide further details.
-*   Ensure that your payment method is selected correctly.
-*   If you have any questions or comments, please provide them in the **Additional Information** field.
+- This form registers people for a wellness talk; it does not provide medical advice, diagnosis, or treatment. Do not imply that attending changes or replaces any individual's medical care, and make sure the session descriptions do not promise health outcomes.
+- Confirm the registration fees, session dates, times, and locations shown in the dropdowns are current before sharing, and make the free/corporate/group rate rules clear so attendees pick the right option.
+- If the event is paid, decide how payment happens (at the door, invoice, or online) and who follows up on pending payments; do not send attendees to a payment link that is not set up yet.
+- Only contact attendees for the reasons they consented to: keep the future-events and newsletter opt-ins separate from the required event contact consent.
+- Test the submission path, confirmation message, and attendee list export with non-production data before publishing.

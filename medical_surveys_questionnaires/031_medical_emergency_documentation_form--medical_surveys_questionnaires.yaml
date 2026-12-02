@@ -15,112 +15,152 @@ inputSchema:
     title: Medical Emergency Documentation Form
     pages:
     - id: 1
-      name: emergency_details
-      label: Emergency Details
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: The person completing this documentation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: patient_info
-      label: Patient Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reporter_role
+      label: Reporter Role
+      hint: Your role at the time of the emergency, for example staff, first responder, or supervisor.
+      type: select_one
+      options:
+      - First responder
+      - Staff
+      - Supervisor
+      - Manager
+      - Volunteer
+      - Other
+      required: true
     - id: 3
-      name: witness_info
-      label: Witness Info
-      hint: null
+      name: reporter_contact
+      label: Reporter Contact
+      hint: A phone number or email where you can be reached for follow-up questions.
       type: text
       options: []
       required: false
     - id: 4
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: The name of the person who experienced the medical emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: incident_info
-      label: Incident Info
-      hint: null
-      type: text
+      name: patient_dob
+      label: Patient Date of Birth
+      hint: Optional — include it if you know it and it helps identify the correct records.
+      type: date
       options: []
       required: false
     - id: 6
-      name: treatment_details
-      label: Treatment Details
-      hint: null
-      type: text
+      name: incident_date
+      label: Incident Date
+      hint: The date the emergency occurred.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: witness_statements
-      label: Witness Statements
-      hint: null
-      type: text
+      name: incident_time
+      label: Incident Time
+      hint: The time the emergency occurred, as close as you can recall.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 8
-      name: medical_emergency_services
-      label: Medical Emergency Services
-      hint: null
+      name: incident_location
+      label: Incident Location
+      hint: Where the emergency happened, for example building, room, or area name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: other_info
-      label: Other Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: witness_list
-      label: Witness List
-      hint: null
+      name: incident_type
+      label: Type of Emergency
+      hint: Select everything that describes what happened.
       type: select_multiple
       options:
-      - Witness 1
-      - Witness 2
-      - Witness 3
-      - Witness 4
-      - Witness 5
-      required: false
-    - id: 11
-      name: witness_name
-      label: Witness Name
-      hint: null
+      - Fainting or collapse
+      - Breathing difficulty
+      - Chest pain
+      - Allergic reaction
+      - Seizure
+      - Bleeding or injury
+      - Poisoning or overdose
+      - Loss of consciousness
+      - Other
+      required: true
+    - id: 10
+      name: incident_description
+      label: Description of What Happened
+      hint: Describe what happened in as much detail as you can, in the order it occurred.
       type: text
       options: []
+      required: true
+    - id: 11
+      name: patient_condition
+      label: Patient Condition on Arrival
+      hint: How the patient appeared when you first reached them.
+      type: select_one
+      options:
+      - Conscious and responsive
+      - Conscious but confused
+      - Unresponsive
+      - Not breathing
+      - Breathing with difficulty
+      - Other
       required: false
     - id: 12
-      name: medical_history_1
-      label: Medical History 1
-      hint: null
+      name: first_aid_applied
+      label: First Aid or Care Given
+      hint: Any first aid or care administered before emergency services arrived, including by whom.
       type: text
       options: []
       required: false
     - id: 13
-      name: medical_history_2
-      label: Medical History 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_services_called
+      label: Were Emergency Services Called?
+      hint: Whether you called the local emergency number for this incident.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 14
-      name: incident_date
-      label: Incident Date
-      hint: null
-      type: date
+      name: response_time
+      label: Time Emergency Services Arrived
+      hint: The time medical responders arrived on scene, if they did.
+      type: time
       options: []
       required: false
     - id: 15
-      name: incident_time
-      label: Incident Time
-      hint: null
-      type: time
+      name: medical_history
+      label: Known Conditions or Medications
+      hint: Anything known about the patient's conditions, allergies, or current medications that is relevant to the incident.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: witness_statements
+      label: Witness Statements
+      hint: A summary of what witnesses observed, with their names if they agree to be recorded.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: followup_actions
+      label: Follow-Up Actions Taken
+      hint: Next steps, such as notifying a family member, contacting a supervisor, or arranging follow-up care.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else that should be recorded about the incident.
+      type: text
       options: []
       required: false

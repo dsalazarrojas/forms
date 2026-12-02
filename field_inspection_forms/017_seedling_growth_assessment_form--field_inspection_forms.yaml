@@ -4,122 +4,170 @@ inputSchema:
     title: Seedling Growth Assessment Form
     pages:
     - id: 1
-      name: seedling_growth_assessment_form_1
-      label: seedling_growth_assessment_form_1
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Use this form during a field visit to record the growth and condition of a batch of seedlings. Fill in the measurements and observations for the specific block or bed you are inspecting.
+      type: note
       options: []
       required: false
     - id: 2
-      name: seedling_growth_form_data_date
-      label: seedling_growth_form_data_date
-      hint: null
-      type: date
+      name: site_location
+      label: Site or Block Location
+      hint: Enter the nursery, greenhouse, or field block you are inspecting, for example "Greenhouse A, Bed 3".
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: seedling_growth_form_data_time
-      label: seedling_growth_form_data_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: seedling_growth_nutrient_form
-      label: seedling_growth_nutrient_form
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: seedling_growth_ph_form
-      label: seedling_growth_p_h_form
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: seedling_growth_moisture_form
-      label: seedling_growth_moisture_form
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: seedling_growth_temperature_form
-      label: seedling_growth_temperature_form
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: seedling_growth_soil_moisture_form
-      label: seedling_growth_soil_moisture_form
-      hint: null
-      type: select_one
-      options:
-      - Option 4
-      - Option 5
-      - Option 6
-      required: false
-    - id: 9
-      name: seedling_growth_notes_form
-      label: seedling_growth_notes_form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: seedling_growth_assessment_submitter
-      label: seedling_growth_assessment_submitter
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: seedling_growth_assessment_submitter_phone
-      label: seedling_growth_assessment_submitter_phone
-      hint: null
+      name: species_variety
+      label: Species or Variety
+      hint: Enter the seedling species or variety, if it is known.
       type: text
       options: []
       required: false
+    - id: 4
+      name: data_date
+      label: Assessment Date
+      hint: Select the date the assessment was carried out.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: data_time
+      label: Assessment Time
+      hint: Select the time of day the assessment was carried out.
+      type: time
+      options: []
+      required: false
+    - id: 6
+      name: plants_assessed
+      label: Number of Seedlings Assessed
+      hint: Enter how many seedlings this assessment covers.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: average_height_cm
+      label: Average Height (cm)
+      hint: Enter the average height of the assessed seedlings in centimeters.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: average_leaf_count
+      label: Average Leaf Count
+      hint: Enter the average number of true leaves per seedling.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: overall_health
+      label: Overall Seedling Health
+      hint: Rate the overall health of the batch based on what you observe.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 10
+      name: nutrient_level
+      label: Nutrient Level
+      hint: Record the nutrient level if it has been measured, or choose "Not measured".
+      type: select_one
+      options:
+      - Low
+      - Adequate
+      - High
+      - Not measured
+      required: false
+    - id: 11
+      name: ph_level
+      label: Soil pH
+      hint: Enter the measured soil pH reading, for example 6.5.
+      type: number
+      options: []
+      required: false
     - id: 12
-      name: seedling_growth_assessment_submitter_email
-      label: seedling_growth_assessment_submitter_email
-      hint: null
+      name: soil_moisture
+      label: Soil Moisture
+      hint: Choose the option that best describes current soil moisture.
+      type: select_one
+      options:
+      - Dry
+      - Moderate
+      - Moist
+      - Saturated
+      required: false
+    - id: 13
+      name: air_temperature
+      label: Air Temperature (C)
+      hint: Enter the air temperature in degrees Celsius at the time of the visit.
+      type: number
+      options: []
+      required: false
+    - id: 14
+      name: light_exposure
+      label: Light Exposure
+      hint: Choose the light conditions where the seedlings are growing.
+      type: select_one
+      options:
+      - Full sun
+      - Partial shade
+      - Full shade
+      required: false
+    - id: 15
+      name: pests_or_disease
+      label: Signs of Pests or Disease?
+      hint: Select 'True' if you observed any pests, damage, or disease symptoms.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: pest_disease_details
+      label: Pest or Disease Details
+      hint: If pests or disease were observed, describe the symptoms and any affected plants.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: watering_frequency
+      label: Watering Frequency
+      hint: Choose how often this batch is currently being watered.
+      type: select_one
+      options:
+      - Daily
+      - Every few days
+      - Weekly
+      - As needed
+      required: false
+    - id: 18
+      name: growth_notes
+      label: Growth Notes
+      hint: Add any other observations about growth, development, or issues to follow up on.
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter your name so the team knows who completed the assessment.
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: assessor_email
+      label: Assessor Email
+      hint: Enter your email address in case the team needs to follow up on this assessment.
       type: email
       options: []
       required: false
-    - id: 13
-      name: seedling_growth_assessment_submitter
-      label: seedling_growth_assessment_submitter
-      hint: null
-      type: select_one
-      options:
-      - Option 7
-      - Option 8
-      - Option 9
-      required: false
-    - id: 14
-      name: seedling_growth_assessment_submitter_phone
-      label: seedling_growth_assessment_submitter_phone
-      hint: null
-      type: select_one
-      options:
-      - Option 10
-      - Option 11
-      - Option 12
-      required: false
-    - id: 15
-      name: seedling_growth_notes
-      label: seedling_growth_notes
-      hint: null
-      type: note
+    - id: 21
+      name: assessor_phone
+      label: Assessor Phone
+      hint: Optional - enter a phone number where you can be reached if needed.
+      type: text
       options: []
       required: false

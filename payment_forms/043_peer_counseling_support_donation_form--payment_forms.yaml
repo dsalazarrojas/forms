@@ -1,42 +1,42 @@
 inputSchema:
   type: object
   properties:
-    title: peer_counseling_support_donation_form
+    title: Peer Counseling Support Donation Form
     pages:
     - id: 1
-      name: form_info
-      label: form_info
-      hint: null
+      name: donor_name
+      label: Donor Name
+      hint: Enter the full name of the person making this donation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: donor_info
-      label: donor_info
-      hint: null
+      name: additional_donor_details
+      label: Additional Donor Details
+      hint: Optional. Add anything else about you or the organization you represent.
       type: text
       options: []
       required: false
     - id: 3
       name: donation_amount
-      label: donation_amount
-      hint: null
+      label: Donation Amount
+      hint: Enter the amount you would like to donate in your local currency.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: donation_frequency
-      label: donation_frequency
-      hint: null
+      label: Donation Frequency
+      hint: Choose whether this is a one-time gift or a recurring donation.
       type: select_one
       options:
       - One-time
       - Recurring
-      required: false
+      required: true
     - id: 5
       name: recurring_frequency
-      label: frequency
-      hint: null
+      label: Recurring Donation Interval
+      hint: If you selected Recurring, choose how often the donation should repeat.
       type: select_one
       options:
       - Daily
@@ -45,64 +45,55 @@ inputSchema:
       required: false
     - id: 6
       name: donation_date
-      label: donation_date
-      hint: null
+      label: Donation Date
+      hint: Enter the date your first donation will be made.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: donor_email
-      label: donor_email
-      hint: null
+      label: Donor Email
+      hint: We will send your donation receipt to this email address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: donor_phone
-      label: donor_phone
-      hint: null
+      label: Donor Phone
+      hint: Optional. Provide a phone number if we may reach you by phone.
       type: text
       options: []
       required: false
     - id: 9
       name: payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
+      label: Payment Method
+      hint: Select how you would like to make your payment.
+      type: select_one
       options:
       - Card
       - PayPal
       - Bank
-      required: false
+      required: true
     - id: 10
       name: payment_details
-      label: payment_details
-      hint: null
+      label: Payment Details
+      hint: Optional. Add a reference number or special instructions for your payment.
       type: note
       options: []
       required: false
     - id: 11
       name: form_comments
-      label: form_comments
-      hint: null
+      label: Comments
+      hint: Optional. Share any questions or notes about your donation.
       type: note
       options: []
       required: false
     - id: 12
       name: form_submit
-      label: form_submit
-      hint: null
+      label: Submission Confirmation
+      hint: Confirm you are ready to submit this donation form.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 13
-      name: form_submit
-      label: form_submission
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true

@@ -1,37 +1,33 @@
 # Milestone Sharing Survey - Help Guide
 ## Purpose
-The "Milestone Sharing Survey" is a form used to collect feedback on project milestones from project team members. This form helps to ensure that all team members' contributions are captured and acknowledged, fostering a culture of collaboration and shared responsibility.
+This survey gives project team members a place to share recent milestone wins and progress updates. Team members use it to report what their project has achieved, in which phase, and how it has helped the team or customers. The form collects your name, optional email, department, project name and phase, a description of the milestone wins, optional impact and suggestions, an overall satisfaction rating, and any additional comments.
 
 ## How To Complete This Form
-1. Select the project you are providing feedback on (Milestone Sharing, Project Management, etc.).
-2. Enter the project name and description (Project).
-3. Choose the project phase (Initiation, Planning, etc.) and provide a brief description (Project Phase).
-4. Select the wins achieved (Project Wins, Departmental Wins, etc.).
-5. Describe the wins in detail (Wins Details).
-6. Add any comments or suggestions (Comments).
-7. Choose the project lead and team member responsible (Project Lead, Team Member).
-8. Select the department (Department).
-9. Enter the date and time of submission.
-10. Attach any relevant files (File, Additional File).
-11. Add any additional comments or suggestions (Additional Comments).
+Please fill out the survey following these steps:
+
+1. Enter your name in the "Your Name" field.
+2. (Optional) Add your work email in the "Work Email" field if you want updates on how your feedback is used.
+3. Choose your department in the "Department" field.
+4. Enter the project name in the "Project Name" field.
+5. Select the current phase of the project in the "Project Phase" field.
+6. Describe the recent wins or milestones in the "Milestone Wins" field.
+7. (Optional) Share how these wins helped the project, team, or customers in the "Impact" field.
+8. (Optional) Add ideas to keep momentum going in the "Suggestions" field.
+9. Rate your overall satisfaction with progress in the "Overall Satisfaction" field.
+10. (Optional) Add anything else in the "Additional Comments" field, then submit.
 
 ## Field-by-Field Explanation
-* **Project** (`title`, `text`, **required**): Enter the project name and description.
-* **Project Phase** (`name`, `select_one`, **required**): Choose the project phase (Initiation, Planning, etc.).
-* **Project Phase Details** (`name`, `text`, **required**): Enter a brief description of the project phase.
-* **Wins** (`name`, `select_multiple`, **required**): Select the wins achieved (Project Wins, Departmental Wins, etc.).
-* **Wins Details** (`name`, `text`, **required**): Describe the wins in detail.
-* **Comments** (`name`, `text`, **optional**): Add any additional comments or suggestions.
-* **Additional Comments** (`name`, `text`, **optional**): Add any additional comments or suggestions.
-* **Satisfied** (`name`, `select_one`, **required**): Choose how satisfied you are with the current state of the project.
-* **Date Submitted** (`name`, `date`, **required**): Enter the date of submission.
-* **Time Submitted** (`name`, `time`, **required**): Enter the time of submission.
-* **Email** (`name`, `email`, **optional**): Enter your email address.
-* **Phone** (`name`, `text`, **optional**): Enter your phone number.
-* **File** (`name`, `text`, **optional**): Attach any relevant files.
-* **Additional File** (`name`, `text`, **required**): Attach an additional file.
-* **Project Lead** (`name`, `select_one`, **required**): Choose the project lead.
-* **Team Member** (`name`, `select_multiple`, **required**): Select the team members involved.
-* **Department** (`name`, `select_one`, **required**): Choose the department responsible.
-* **Date** (`name`, `date`, **required**): Enter the date of submission.
-* **Time** (`name`, `time`, **required**): Enter the time of submission.
+
+* **Your Name** (`your_name`, text, required): Your name for follow-up.
+* **Work Email** (`email`, email, optional): Email if you want updates on your feedback.
+* **Department** (`department`, select_one, required): The department you belong to.
+* **Project Name** (`project_name`, text, required): The project the milestone comes from.
+* **Project Phase** (`project_phase`, select_one, required): The current phase of the project.
+* **Milestone Wins** (`milestone_wins`, note, required): Recent wins or milestones your team has hit.
+* **Impact** (`impact`, note, optional): How the wins helped the project, team, or customers.
+* **Suggestions** (`suggestions`, note, optional): Ideas to keep momentum going.
+* **Overall Satisfaction** (`satisfaction`, select_one, required): Your satisfaction with project progress.
+* **Additional Comments** (`additional_comments`, note, optional): Anything else your team should know.
+
+## Before Publishing
+Before you publish, replace the example department list with the actual teams you want to track, and confirm who reviews the submissions so wins are acknowledged and not left unreported. Decide whether names are shown when wins are shared publicly, and note that in your guidance since the form collects names and emails. This survey is for sharing progress and feedback only and should not be used as a formal performance review or a project status audit.

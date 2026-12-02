@@ -5,190 +5,88 @@ inputSchema:
     pages:
     - id: 1
       name: shared_application_form_data
-      label: Shared Application Form Data
-      hint: null
-      type: text
+      label: This form collects the supporting evidence and consents for a joint application submitted by two applicants. Have both applicants' documents ready before you begin.
+      hint: This is an informational introduction. No response is needed here.
+      type: note
       options: []
       required: false
     - id: 2
-      name: applicant_1_form_data
-      label: Applicant 1 Form Data
-      hint: null
+      name: application_reference
+      label: Application Reference
+      hint: The reference or case number for the joint application, if one was provided.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: applicant_2_form_data
-      label: Applicant 2 Form Data
-      hint: null
+      name: applicant_1_name
+      label: Applicant 1 Full Name
+      hint: Full name of the first applicant, as it appears on the application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: upload_shared_applicant_docs
-      label: Upload Shared Applicant Docs
-      hint: null
-      type: text
+      name: applicant_1_email
+      label: Applicant 1 Email
+      hint: Email address for the first applicant, for correspondence about the evidence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: upload_evidences
-      label: Upload Evidences
-      hint: null
+      name: applicant_1_evidence
+      label: Applicant 1 Evidence
+      hint: Describe or attach the documents supporting Applicant 1's part of the application.
       type: text
       options: []
       required: false
     - id: 6
-      name: upload_evidences_1
-      label: Upload Evidences 1
-      hint: null
+      name: applicant_2_name
+      label: Applicant 2 Full Name
+      hint: Full name of the second applicant, as it appears on the application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: upload_evidences_2
-      label: Upload Evidences 2
-      hint: null
-      type: text
+      name: applicant_2_email
+      label: Applicant 2 Email
+      hint: Email address for the second applicant, for correspondence about the evidence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 8
-      name: review_evidences
-      label: Review Evidences
-      hint: null
+      name: applicant_2_evidence
+      label: Applicant 2 Evidence
+      hint: Describe or attach the documents supporting Applicant 2's part of the application.
       type: text
       options: []
       required: false
     - id: 9
-      name: review_evidences_1
-      label: Review Evidences 1
-      hint: null
+      name: shared_documents
+      label: Shared Documents
+      hint: List or attach the documents that apply to both applicants, such as proof of address or joint statements.
       type: text
       options: []
       required: false
     - id: 10
-      name: review_evidences_2
-      label: Review Evidences 2
-      hint: null
+      name: additional_evidence
+      label: Additional Evidence
+      hint: Any further supporting documents for the joint application.
       type: text
       options: []
       required: false
     - id: 11
-      name: file_upload_1
-      label: File Upload 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_checklist
+      label: Consent and Declarations
+      hint: Select every declaration that applies. Make sure both applicants agree before submitting.
+      type: select_multiple
+      options:
+      - The evidence provided is accurate and complete
+      - Both applicants consent to sharing their information with the reviewing body
+      - I agree to be contacted about the application status
+      required: true
     - id: 12
-      name: file_upload_2
-      label: File Upload 2
-      hint: null
+      name: submitted_by
+      label: Submitted By
+      hint: Name of the person submitting the form on behalf of the applicants.
       type: text
       options: []
-      required: false
-    - id: 13
-      name: file_upload_3
-      label: File Upload 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: file_upload_4
-      label: File Upload 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: file_upload_5
-      label: File Upload 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: file_upload_6
-      label: File Upload 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: file_upload_7
-      label: File Upload 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: file_upload_8
-      label: File Upload 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: consent_form
-      label: Consent Form
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 20
-      name: consent_form
-      label: Consent Form
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 21
-      name: consent_form
-      label: Consent Form
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 22
-      name: consent_form
-      label: Consent Form
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 23
-      name: consent_form_1
-      label: Consent Form 1
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 24
-      name: consent_form_1
-      label: Consent Form 1
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 25
-      name: consent_form_2
-      label: Consent Form 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
       required: false

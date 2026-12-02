@@ -4,186 +4,128 @@ inputSchema:
     title: Educational Design Thinking Workshop Request Form
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Your name so the workshop coordinator can reach you.
       type: text
       options: []
       required: true
     - id: 2
-      name: dates_and_duration
-      label: Dates and Duration
-      hint: null
-      type: number
+      name: contact_email
+      label: Contact Email
+      hint: Your email for workshop confirmation and scheduling.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: goals
-      label: Goals
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: goals_details
-      label: Goals Details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: logistics
-      label: Logistics
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: workshop_location
-      label: Workshop Location
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number where you can be reached.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 4
+      name: organization
+      label: Organization
+      hint: The school, department, or group requesting the workshop.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: contact_job_title
+      label: Job Title
+      hint: Your role within the organization.
+      type: text
+      options: []
+      required: false
+    - id: 6
       name: workshop_type
       label: Workshop Type
-      hint: null
+      hint: The kind of design thinking workshop you have in mind.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Innovation Sprint
+      - Curriculum Design
+      - Team Facilitation
+      - Problem-Solving Session
+      - Other
+      required: true
+    - id: 7
+      name: goals
+      label: Workshop Goals
+      hint: What you want participants to learn or accomplish.
+      type: note
+      options: []
+      required: true
     - id: 8
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: workshop_location
+      label: Workshop Location
+      hint: Where the workshop will take place, if you have a venue in mind.
       type: text
       options: []
       required: false
     - id: 9
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: workshop_start_date
+      label: Workshop Start Date
+      hint: The date you would like the workshop to begin.
+      type: date
       options: []
       required: false
     - id: 10
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
+      name: workshop_end_date
+      label: Workshop End Date
+      hint: The date the workshop would end.
+      type: date
       options: []
       required: false
     - id: 11
-      name: organization
-      label: Organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: contact_job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: workshop_start_date
-      label: Workshop Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: workshop_end_date
-      label: Workshop End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
       name: workshop_start_time
       label: Workshop Start Time
-      hint: null
+      hint: The preferred start time for the workshop.
       type: time
       options: []
       required: false
-    - id: 18
+    - id: 12
       name: workshop_duration
       label: Workshop Duration
-      hint: null
+      hint: How long the workshop should last, in hours.
       type: number
       options: []
       required: false
-    - id: 19
-      name: workshop_location
-      label: Workshop Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: workshop_type
-      label: Workshop Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
+    - id: 13
       name: workshop_frequency
       label: Workshop Frequency
-      hint: null
+      hint: Whether this is a one-time session or recurring.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - One-time
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Other
       required: false
-    - id: 22
+    - id: 14
       name: workshop_capacity
-      label: Workshop Capacity
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: Expected Participants
+      hint: How many participants you expect to attend.
+      type: number
+      options: []
       required: false
-    - id: 23
+    - id: 15
       name: workshop_language
       label: Workshop Language
-      hint: null
+      hint: The language the workshop should be delivered in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - English
+      - Spanish
+      - French
+      - Other
       required: false
-    - id: 24
+    - id: 16
       name: workshop_additional_info
-      label: Workshop Additional Information
-      hint: null
-      type: text
+      label: Additional Information
+      hint: Anything else the coordinator should know.
+      type: note
       options: []
       required: false

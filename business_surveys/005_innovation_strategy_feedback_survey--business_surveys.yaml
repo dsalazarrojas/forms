@@ -1,66 +1,69 @@
 inputSchema:
   type: object
   properties:
-    title: innovation_strategy_feedback_survey
+    title: Innovation Strategy Feedback Survey
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: About This Survey
+      hint: We are collecting feedback on the company's innovation strategy — which parts work well and which need attention. The survey takes about five minutes.
       type: note
       options: []
       required: false
     - id: 2
       name: innovation_initiatives
-      label: innovation_initiatives
-      hint: null
+      label: Which Area Of The Innovation Strategy Does Your Feedback Focus On?
+      hint: Pick the one area you know best or your comments mostly relate to.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Product and service innovation
+      - Process and operations innovation
+      - Business model and market strategy
       required: false
     - id: 3
       name: feedback
-      label: feedback
-      hint: null
+      label: Which Parts Of The Current Approach Work Well?
+      hint: Select every aspect that you think is working; leave blank if none do.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Idea generation and brainstorming
+      - Leadership support for new ideas
+      - Budget and resourcing
+      - Cross-team collaboration
+      - Communication of strategy goals
       required: false
     - id: 4
       name: date_submitted
-      label: date_submitted
-      hint: null
+      label: Date Submitted
+      hint: The date you completed this survey, for example 2026-08-20.
       type: date
       options: []
       required: false
     - id: 5
       name: submission_time
-      label: submission_time
-      hint: null
+      label: Submission Time
+      hint: The approximate time you completed this survey.
       type: time
       options: []
       required: false
     - id: 6
       name: email
-      label: email
-      hint: null
+      label: Your Email
+      hint: Only used if you ask for follow-up on your comments. Leave blank to stay anonymous.
       type: email
       options: []
       required: false
     - id: 7
       name: phone
-      label: phone
-      hint: null
+      label: Your Phone
+      hint: Optional contact number if you would prefer a call about your feedback.
       type: text
       options: []
       required: false
     - id: 8
       name: submission_comments
-      label: submission_comments
-      hint: null
+      label: Additional Comments Or Suggestions
+      hint: Anything else about the innovation strategy — ideas, frustrations, or changes you would like to see.
       type: text
       options: []
       required: false

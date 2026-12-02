@@ -1,39 +1,28 @@
 # Digital Transformation Workshop Registration Form - Help Guide
+
 ## Purpose
-This guide is designed to help you complete the Digital Transformation Workshop Registration Form accurately and efficiently.
+This form registers an attendee for a digital transformation workshop and captures the information needed to plan the session. It is completed by prospective participants and collects contact details, work context, session preference, and any support needs. Organizers use it to confirm seats, send materials, and tailor content.
 
-## How To Complete This Form
-To complete the form, please follow these steps:
-
-1. Go through each section in order: Registration information, Attendee details, Payment information, Preferences, and Contact details.
-2. Fill out each field as prompted, and make sure to fill out all required fields (indicated by an asterisk *).
+## How to Complete This Form
+1. Enter your full name, email, and optional phone, then add your company and job title.
+2. Choose your primary role focus, preferred workshop date, attendance mode, and experience level.
+3. Briefly describe what you hope to learn and list any dietary or accessibility needs.
+4. Tell us how you heard about the workshop and confirm you have read the terms before submitting.
 
 ## Field-by-Field Explanation
+* **Full Name** (`full_name`, required): Name for badge and roster.
+* **Email Address** (`email_address`, required): Where confirmation goes.
+* **Phone Number** (`phone_number`, optional): For day-of updates.
+* **Company or Organization** (`company_organization`, required): Affiliation for name tag and grouping.
+* **Job Title** (`job_title`, optional): Current role.
+* **Primary Role Focus** (`role_focus`, optional): Area closest to your work.
+* **Preferred Workshop Date** (`workshop_date`, required): Session you plan to attend.
+* **Attendance Mode** (`attendance_mode`, required): In person or live online.
+* **Experience With Digital Transformation** (`experience_level`, required): Self-rated background.
+* **What Do You Hope to Learn?** (`learning_goals`, optional): Desired outcomes.
+* **Dietary or Accessibility Needs** (`dietary_accessibility`, optional): Support needs for planning.
+* **How Did You Hear About This Workshop?** (`referral_source`, optional): Source of discovery.
+* **Terms Acknowledgment** (`terms_acknowledgment`, required): Confirms you read the cancellation and privacy notice.
 
-* **Registration Information** (`registration_form`, text, required: false): This section is where you enter your registration details for the workshop. Please enter your name as it appears on your identification.
-* **Attendee Details** (`attendee_details`, text, required: false): Here, you can fill out any additional information about the attendee, such as their role or job title.
-* **Payment Information** (`payment_details`, text, required: false): This section is for payment details, such as the method of payment and amount paid.
-* **Preferences** (`preferences`, text, required: false): You can indicate your preferences for the workshop, such as language or dietary needs.
-* **Email** (`email`, text, required: false): Please enter your email address.
-* **Phone** (`phone`, text, required: false): Enter your phone number.
-* **Name** (`name`, text, required: false): Enter the name of the attendee.
-* **Email** (`email`, text, required: false): Please enter the email address of the attendee.
-* **Phone** (`phone`, text, required: false): Enter the phone number of the attendee.
-* **Company** (`company`, text, required: false): Enter the company name of the attendee.
-* **Role** (`role`, select_one, required: false): Select the role of the attendee from the options provided.
-* **Location** (`location`, select_multiple, required: false): Select the location(s) where the attendee will be attending the workshop.
-* **Payment Method** (`payment_method`, select_one, required: false): Select the payment method from the options provided.
-* **Amount** (`amount`, number, required: false): Enter the amount paid for the workshop.
-* **Payment Date** (`payment_date`, date, required: false): Enter the date of payment.
-* **Time** (`time`, time, required: false): Enter the time of payment.
-* **Notes** (`notes`, note, required: false): Enter any additional notes or comments.
-* **Status** (`payment_status`, text, required: false): Enter the status of the payment.
-* **Company Address** (`company_address`, text, required: false): Enter the address of the company of the attendee.
-* **City** (`city`, text, required: false): Enter the city of the attendee.
-* **State** (`state`, text, required: false): Enter the state of the attendee.
-* **Zip** (`zip`, text, required: false): Enter the zip code of the attendee.
-* **Country** (`country`, text, required: false): Enter the country of the attendee.
-* **Email Confirmation** (`email_confirmation`, email, required: false): Enter the email confirmation.
-* **Phone Confirmation** (`phone_confirmation`, text, required: false): Enter the phone confirmation.
-
-Please note that some fields are marked as optional, but please ensure that you fill out all required fields marked with an asterisk (*). If you are unsure about any field, please refer to your workshop confirmation email for more information.
+## Before Publishing
+A submission is a registration request, not a guarantee of a seat — confirm capacity, waitlist handling, and cancellation deadlines in your communications. Before publishing, replace the sample date labels with real dates, venues, and time zones, and link to the detailed agenda, fee schedule, and privacy notice referenced in the acknowledgment. Do not collect payment card details on this form; direct any payment to your secure checkout or invoicing system. Keep dietary and accessibility data limited to what is needed for this event and restrict access to the organizing team.

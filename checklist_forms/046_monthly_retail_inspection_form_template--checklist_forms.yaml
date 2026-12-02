@@ -1,57 +1,57 @@
 inputSchema:
   type: object
   properties:
-    title: monthly_retail_inspection_form_template
+    title: Monthly Retail Store Inspection
     pages:
     - id: 1
       name: inspection_dates
-      label: Inspection Dates
-      hint: null
-      type: number
+      label: Inspection Date
+      hint: Date you carried out this month's walk-through.
+      type: date
       options: []
       required: true
     - id: 2
       name: store_address
-      label: store address
-      hint: null
+      label: Store Address
+      hint: Street address of the location being inspected.
       type: text
       options: []
       required: false
     - id: 3
       name: store_manager
-      label: store manager
-      hint: null
+      label: Store Manager on Duty
+      hint: Name of the manager who accompanied you or is responsible for the store.
       type: text
       options: []
       required: true
     - id: 4
       name: store_hours
-      label: store hours
-      hint: null
+      label: Store Opening Time
+      hint: Time the store opens to customers; note any special hours in the comments.
       type: time
       options: []
       required: true
     - id: 5
       name: store_manager_phone
-      label: store manager phone
-      hint: null
+      label: Manager Phone Number
+      hint: Phone number for the store manager in case follow-up is needed.
       type: text
       options: []
       required: true
     - id: 6
       name: store_email
-      label: store email
-      hint: null
+      label: Store Email Address
+      hint: Shared inbox the store uses for official communication.
       type: email
       options: []
       required: true
     - id: 7
       name: inspection_areas
-      label: inspection areas
-      hint: null
+      label: Areas Inspected
+      hint: Tick every area you actually walked during this inspection.
       type: select_multiple
       options:
-      - Floor
+      - Sales Floor
       - Stockroom
       - Office
       - Restrooms
@@ -60,204 +60,204 @@ inputSchema:
       required: false
     - id: 8
       name: areas_in_need_of_attention
-      label: areas_in_need_of_attention
-      hint: null
+      label: Area Needing Most Attention
+      hint: The single area with the most urgent problems this month; choose None if all looked fine.
       type: select_one
       options:
       - None
-      - Floors
-      - Stockrooms
-      - Offices
+      - Sales Floor
+      - Stockroom
+      - Office
       - Restrooms
       - Parking Lot
       - Parking Garage
       required: false
     - id: 9
       name: overall_satisfaction
-      label: overall satisfaction
-      hint: null
+      label: Overall Store Impression
+      hint: Your gut rating of the store as a whole this month.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: true
     - id: 10
       name: cleanliness
-      label: cleanliness
-      hint: null
+      label: Cleanliness
+      hint: Floors, surfaces, windows, and restrooms free of dirt and clutter.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 11
       name: organization
-      label: organization
-      hint: null
+      label: Stock Organization
+      hint: Shelves neatly faced, stockroom orderly, backstock easy to find.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 12
       name: appearance
-      label: appearance
-      hint: null
+      label: Storefront Appearance
+      hint: Window displays, signage, and entrance presentation from the street.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 13
       name: staff
-      label: staff
-      hint: null
+      label: Staff Presentation
+      hint: Uniforms, name badges, and general readiness of staff on shift.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 14
       name: products
-      label: products
-      hint: null
+      label: Product Availability
+      hint: Shelves full, sizes and key items in stock, no empty gaps.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 15
       name: services
-      label: services
-      hint: null
+      label: Service Counter Experience
+      hint: Wait times and smoothness at checkout and service desks.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 16
       name: equipment
-      label: equipment
-      hint: null
+      label: Equipment Condition
+      hint: Tills, scanners, carts, and other equipment working and maintained.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 17
       name: facilities
-      label: facilities
-      hint: null
+      label: Customer Facilities
+      hint: Restrooms, fitting rooms, and seating areas clean and functional.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 18
       name: parking
-      label: parking
-      hint: null
+      label: Parking Area Condition
+      hint: Lot or garage clean, well lit, lines visible, no hazards.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 19
       name: store_facilities
-      label: store facilities
-      hint: null
+      label: Building Condition
+      hint: Structure itself — lighting, ceilings, walls, heating and cooling.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 20
       name: store_operations
-      label: store operations
-      hint: null
+      label: Checkout Operations
+      hint: Queue length, register uptime, and opening/closing routine discipline.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 21
       name: customer_service
-      label: customer service
-      hint: null
+      label: Customer Service Quality
+      hint: Greeting, helpfulness, and product knowledge observed during your visit.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: false
     - id: 22
       name: overall_score
-      label: overall score
-      hint: null
+      label: Final Monthly Score
+      hint: The official score this store carries for the month after all areas are weighed.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - '1 - Poor'
+      - '2 - Fair'
+      - '3 - Good'
+      - '4 - Very Good'
+      - '5 - Excellent'
       required: true
     - id: 23
       name: comments
-      label: comments
-      hint: null
+      label: Inspector Comments
+      hint: Specific observations, photos taken, or commitments the manager made on site.
       type: note
       options: []
       required: false
     - id: 24
       name: signature
-      label: signature
-      hint: null
+      label: Inspector Sign-Off
+      hint: Type your full name and today's date to confirm you completed this inspection.
       type: note
       options: []
       required: false
     - id: 25
       name: assigned_tool
-      label: assigned tool
-      hint: null
+      label: Checklist Version Used
+      hint: Which version of the inspection checklist or app you used, e.g. v2.1 mobile.
       type: text
       options: []
       required: false

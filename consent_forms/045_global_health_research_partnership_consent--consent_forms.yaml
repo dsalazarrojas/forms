@@ -1,106 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: global_health_research_partnership_consent
+    title: Global Health Research Partnership Consent
     pages:
     - id: 1
       name: introduction
       label: Global Health Research Partnership Consent
-      hint: null
+      hint: This form records your institution's agreement to join the research partnership described by the coordinating team. Complete it only if you are authorized to speak for your institution.
       type: note
       options: []
       required: false
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Your Full Name
+      hint: The person completing this consent on behalf of the participating institution or organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Your Email Address
+      hint: Used by the partnership coordinator for correspondence about the collaboration.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Phone Number
+      hint: Include the country code if you are based outside the coordinating team's region.
       type: text
       options: []
       required: false
     - id: 5
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Institutional Or Administrative Email
+      hint: A shared or administrative address, such as a research office, that should also receive partnership notices.
       type: email
       options: []
       required: false
     - id: 6
       name: department
-      label: Department
-      hint: null
+      label: Department Or Unit
+      hint: The part of your institution that will take part in the collaboration.
       type: text
       options: []
       required: false
     - id: 7
       name: research_institution
-      label: Research Institution
-      hint: null
+      label: Institution You Represent
+      hint: The legal name of the hospital, university, ministry, or organization consenting to the partnership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: contact_institution
-      label: Contact Institution
-      hint: null
+      label: Coordinating Institution Or Study Sponsor
+      hint: The institution leading the global health research partnership you are joining.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: address
-      label: Address
-      hint: null
+      label: Institution Address
+      hint: The primary mailing address of the institution you represent.
       type: text
       options: []
       required: false
     - id: 10
       name: research_project
-      label: Research Project
-      hint: null
+      label: Research Project Or Study Name
+      hint: The specific study or program this consent covers, as described in your partnership discussions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: consent
-      label: Consent
-      hint: null
+      label: Partnership Consents Given
+      hint: Select every statement that applies to this consent. Leave a statement unselected if it is not part of your agreement.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - I am authorized to consent on behalf of the institution named above
+      - Our institution agrees to take part in the project named above
+      - Our institution agrees to the data-sharing arrangements described by the coordinating team
+      - Our institution agrees to be named as a partner site in communications about this project
       required: true
     - id: 12
       name: date_signed
       label: Date Signed
-      hint: null
+      hint: The date this consent is completed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 13
       name: signature
-      label: Signature
-      hint: null
-      type: time
+      label: Electronic Signature
+      hint: Type your full legal name exactly as entered above to sign this consent.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: uploaded_documents
-      label: Uploaded Documents
-      hint: null
+      label: Supporting Documents
+      hint: This form does not accept file uploads. The coordinating team will request letters of support, institutional approvals, or agreements by secure email after you submit.
       type: note
       options: []
       required: false

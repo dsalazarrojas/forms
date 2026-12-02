@@ -1,32 +1,36 @@
-# covid_19_waxing_boutique_waiver_form - Help Guide
+# COVID-19 Waxing Service Waiver And Screening Form - Help Guide
 
 ## Purpose
-
-This form is intended to gather information from a medical facility for COVID-19 waxing services. The form is required for all medical facilities to provide information about their medical conditions, allergies, and facility details in order to process a waxing service request at the boutique.
+Clients complete this form before a waxing appointment at the boutique so that service can happen safely during COVID-19 conditions. It combines three things in one place: your contact details, a short health screening for symptoms and recent exposure, and your signed acknowledgment of the boutique's waiver and safety protocols. Estheticians review the screening answers before you arrive, and anyone reporting symptoms or recent close contact is rescheduled free of charge. The signed record is then kept on file as part of your client history.
 
 ## How To Complete This Form
-
-1. Review each page carefully and ensure you have all the necessary information before proceeding.
-2. For each page, select the appropriate option or enter the required information.
-3. Once you have completed all the pages, review the form for accuracy and completeness.
-4. Sign and date the form to confirm your information.
+1. Enter your name, phone number, email, and an optional emergency contact.
+2. Fill in the date and approximate time of your booked appointment.
+3. Answer the two screening questions about symptoms and close contact honestly.
+4. Disclose any health conditions, allergies, or skin sensitivities relevant to waxing.
+5. Read each acknowledgment carefully, agree to the ones that apply, and type your name to sign.
 
 ## Field-by-Field Explanation
 
-* **Medical Conditions** (`High Blood Pressure`, `Diabetes`, `Allergic Reaction`, `None`): Select the medical condition(s) that apply to you or your staff. This field is required.
-* **Allergies** (text): Enter any allergies that you or your staff have. This field is required.
-* **Doctor's Name** (text): Enter the name of the doctor or medical professional that will be performing the waxing service. This field is required.
-* **Medical Facility Address** (text): Enter the physical address of the medical facility. This field is required.
-* **Phone Number** (text): Enter the phone number of the medical facility. This field is required.
-* **Email** (email): Enter the email address of the medical facility. This field is required.
-* **License** (text): Enter the license number of the medical facility. This field is required.
-* **State License** (text): Enter the state license number of the medical facility. This field is required.
-* **City** (text): Enter the city of the medical facility. This field is required.
-* **Zip Code** (text): Enter the zip code of the medical facility. This field is required.
-* **Country** (text): Enter the country of the medical facility. This field is required.
-* **State** (text): Enter the state of the medical facility. This field is required.
-* **Federal License** (text): Enter the federal license number of the medical facility. This field is required.
-* **Signature** (`signature`): This field is optional, please use if necessary. Date and time of signature can be any valid timestamp.
-* **Website** (text): Enter the website of the medical facility. This field is required.
+* **Full Name**: Your legal name, which becomes your electronic signature at the end of the form.
+* **Mobile Phone Number**: For confirmations and same-day changes; also used for contact-tracing notification only if public health rules ever require it.
+* **Email Address**: Where your confirmation and waiver copy are sent.
+* **Emergency Contact Name And Phone**: Optional but recommended - who to reach if you have an unexpected reaction during treatment.
+* **Appointment Date**: The day your service is booked.
+* **Preferred Appointment Time**: Roughly when you are scheduled; this helps the front desk plan cleaning windows between clients.
+* **Have You Experienced Any Covid 19 Symptoms In The Last 48 Hours**: Fever, cough, shortness of breath, or loss of taste or smell mean you should reschedule rather than attend.
+* **Have You Had Close Contact With A Confirmed Covid 19 Case In The Last 10 Days**: If Yes, call the boutique instead of coming in; you will not be charged for rescheduling.
+* **Do Any Of These Health Conditions Apply To You**: Conditions such as diabetes or immune compromise can affect skin healing after waxing, so your esthetician may adapt products or timing.
+* **Allergies Or Skin Sensitivities**: Reactions to waxes, oils, talcs, adhesives, or skin-thinning medications directly change which products can be used on you.
+* **Covid 19 Vaccination Status**: Optional; used only if scheduling requirements apply on your visit date.
+* **Risk Acknowledgment**: Confirms you understand waxing is a close-contact personal care service and you choose to proceed voluntarily.
+* **Waiver Consent**: Confirms you have actually read the boutique's waiver document and accept its terms, including any limits on liability described there.
+* **Safety Protocol Agreement**: Covers hand sanitizing on arrival, the mask policy in effect, and telling us promptly if you feel unwell mid-appointment.
+* **Client Signature**: Typing your full legal name signs the form electronically.
 
-Note: The medical facility must be a licensed and accredited facility to be eligible for COVID-19 waxing services. Please ensure that you have all the necessary documents and certifications to support your information.
+## Tips
+* Complete this form on the day of your appointment if possible, since the screening questions ask about the last 48 hours.
+* If anything changes after you submit - symptoms start, exposure occurs - phone the boutique rather than arriving as planned.
+
+## Before publishing
+Boutique owners should align this waiver with their local public health orders and get legal advice on the liability language before publishing it - requirements differ by city and state and change over time. Collecting vaccination status is optional in this template; keep it only where permitted and handle answers as sensitive personal information. This form supports your own policies and professional judgment; it is not medical advice, and clients unsure whether waxing is safe for them should consult their physician. Retain signed waivers for the period your local regulations require, then dispose of them securely.

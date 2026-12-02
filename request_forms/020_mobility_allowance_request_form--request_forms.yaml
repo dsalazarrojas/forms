@@ -4,107 +4,102 @@ inputSchema:
     title: Mobility Allowance Request Form
     pages:
     - id: 1
-      name: form_title
-      label: Mobility Allowance Request Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it appears on your identification.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it appears on your identification.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where updates about your request should be sent.
       type: email
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Best number to reach you during business hours.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: mobility_type
-      label: Mobility Type
-      hint: null
-      type: select_one
-      options:
-      - Wheelchair
-      - Scooter
-      - Manual Wheelchair
-      - Commuter
-      required: false
-    - id: 7
-      name: frequency
-      label: Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 8
-      name: reason
-      label: Reason for Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: date
-      label: Date Requested
-      hint: null
+      required: true
+    - id: 5
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to confirm your eligibility for the allowance.
       type: date
       options: []
+      required: true
+    - id: 6
+      name: mobility_device
+      label: Mobility Device Used
+      hint: Select the device you use most often to get around.
+      type: select_one
+      options:
+      - Manual Wheelchair
+      - Powered Wheelchair
+      - Mobility Scooter
+      - Walking Aid or Cane
+      - No Device Used
+      - Other
+      required: true
+    - id: 7
+      name: frequency_of_need
+      label: How Often You Need Mobility Support
+      hint: How frequently you rely on transport or mobility assistance.
+      type: select_one
+      options:
+      - Daily
+      - Several Times a Week
+      - Weekly
+      - Monthly
+      - Rarely
+      required: true
+    - id: 8
+      name: reason_for_request
+      label: Reason for Request
+      hint: Explain why you are applying for the allowance and how it would help you.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: supporting_documents
+      label: Documents You Can Provide
+      hint: Select the documents you are able to attach to support your request.
+      type: select_multiple
+      options:
+      - Medical Assessment
+      - Proof of Address
+      - Bank or Income Statement
+      - Prior Eligibility Assessment
+      - None
       required: false
+    - id: 10
+      name: date_of_request
+      label: Date of Request
+      hint: Date you are submitting this request.
+      type: date
+      options: []
+      required: true
     - id: 11
-      name: time
-      label: Time Requested
-      hint: null
-      type: time
+      name: location_region
+      label: Region or Area
+      hint: The region or city you live in, if this affects which office processes the request.
+      type: text
       options: []
       required: false
     - id: 12
-      name: location
-      label: Location
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you want the assessor to know about your situation.
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: submitted_on
-      label: Submitted On
-      hint: null
-      type: date
       options: []
       required: false

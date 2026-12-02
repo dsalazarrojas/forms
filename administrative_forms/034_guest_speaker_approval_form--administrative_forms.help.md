@@ -1,31 +1,33 @@
-# guest_speaker_approval_form - Help Guide
+# Guest Speaker Approval Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from guest speakers for a workshop or event.
+This form is used by event organizers or faculty to request approval for a guest speaker at a workshop, class, or conference. It collects the speaker's contact and background, the proposed talk details and event date, and the requester's information so reviewers can evaluate fit, logistics, and terms before confirming.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill out the Guest Speaker Information section with your name.
-2. Enter your Email address.
-3. Provide your Phone number.
-4. Enter a brief Bio about yourself.
-5. If applicable, upload a Speaker Image.
-6. Review and accept the terms in the Accept Terms field.
-7. Enter the Workshop Name.
+1. Enter the speaker's full name, email, phone, and organization, and provide a concise biography.
+2. Add the talk or workshop title and a description covering content, format, and takeaways.
+3. Enter the event name and date and your name as the requester, then add a link to any speaker materials.
+4. Set the approval status if you are a reviewer and confirm the terms acknowledgment before submitting.
 
 ## Field-by-Field Explanation
-
-* **Guest Speaker Information** (`guest_speaker_info`, text, optional): This section is meant for you to enter any necessary details about yourself as a guest speaker.
-* **Name** (`name`, text, optional): Enter your full name.
-* **Email** (`email`, text, email, optional): Enter your email address that we can contact you at.
-* **Phone** (`phone`, text, optional): Enter your phone number where we can contact you.
-* **Bio** (`bio`, text, optional): This is a text area for you to enter a short description about yourself.
-* **Speaker Image** (`speaker_image`, text, optional): This field is not actively specified, but it is assumed to be an optional upload or link to a speaker image.
-* **Accept Terms** (`accept_terms`, text, optional): Review and accept the terms by entering 'Yes' or a similar affirmation.
-* **Workshop Name** (`workshop_name`, text, optional): Enter the name of the workshop you are associated with, if applicable.
+* **Speaker Full Name** (text, required): Legal name of the proposed speaker.
+* **Speaker Email** (email, required): Primary contact email.
+* **Speaker Phone** (text, optional): Day-of-event phone.
+* **Speaker Organization or Affiliation** (text, optional): Employer or affiliation.
+* **Speaker Biography** (text, required): 2-4 sentence bio focused on relevant expertise.
+* **Talk or Workshop Title** (text, required): Proposed session title.
+* **Talk Description** (text, required): Content summary and format.
+* **Event Name** (text, required): Event where they would present.
+* **Event Date** (date, required): Event date.
+* **Requested By** (text, required): Organizer submitting the request.
+* **Speaker Materials Link** (text, optional): Website, slides, or headshot link.
+* **Approval Status** (select one, optional): Pending, approved, conditionally approved, or not approved.
+* **Terms and Honorarium Acknowledgment** (select one, required): Confirms review of honorarium, travel, and recording terms.
 
 ## Tips
-- If you are having trouble uploading a speaker image, ensure it is in a supported format and not exceeding the size limits.
-- Ensure you enter a clear and concise bio about yourself.
-- Double-check the accuracy of your entered details before submitting the form.
+* Include the talk's learning objectives and any technical requirements to speed review.
+* Verify the speaker's availability on the event date before submitting for approval.
+* Attach or link to a current bio and headshot rather than pasting long resumes.
+
+## Before publishing
+This request records a proposal for consideration — approval is not guaranteed and does not constitute a contract or commitment of honorarium, travel, or recording rights. Have the event owner confirm that speaker topics align with the event's audience and policies, and that terms for fees, travel, and media release are reviewed with finance and legal if applicable. Verify that the approval status options match your real workflow and that honorarium and recording language is accurate before publishing. Limit access to speaker contact data and retain submissions per your records policy.

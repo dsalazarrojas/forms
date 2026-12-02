@@ -1,60 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: vacation rental inquiry form
+    title: Vacation Rental Inquiry Form
     pages:
     - id: 1
-      name: guest_info
-      label: Guest Info
-      hint: null
+      name: guest_name
+      label: Full Name
+      hint: Enter your full name for the inquiry.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: We will reply to this address with availability and rates.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional — best number for quicker follow-up.
       type: text
       options: []
       required: false
-    - id: 2
-      name: contact
-      label: Contact
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: date_inquiry
-      label: Date Inquiry
-      hint: null
+    - id: 4
+      name: check_in_date
+      label: Check-In Date
+      hint: Your planned arrival date.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: stay_length
-      label: Stay Length
-      hint: null
+      required: true
+    - id: 5
+      name: check_out_date
+      label: Check-Out Date
+      hint: Your planned departure date.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: number_of_guests
+      label: Number of Guests
+      hint: Adults and children staying.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: accommodation_type
+      label: Preferred Accommodation Type
+      hint: Choose the type that interests you most.
       type: select_one
       options:
-      - short
-      - long
-      - flexible
+      - House
+      - Apartment
+      - Cabin
+      - Villa
+      - No Preference
       required: false
-    - id: 5
-      name: accommodation_type
-      label: Accommodation Type
-      hint: null
-      type: select_multiple
+    - id: 8
+      name: budget_range
+      label: Budget Range Per Night
+      hint: Optional — helps us suggest fitting options.
+      type: select_one
       options:
-      - house
-      - apartment
-      - other
+      - Under \$100
+      - \$100 - \$250
+      - \$250 - \$500
+      - Over \$500
+      - Flexible
       required: false
-    - id: 6
+    - id: 9
       name: arrival_time
-      label: Arrival Time
-      hint: null
+      label: Estimated Arrival Time
+      hint: e.g., afternoon, evening, or a specific time.
       type: time
       options: []
       required: false
-    - id: 7
+    - id: 10
       name: inquiry_message
-      label: Inquiry Message
-      hint: null
+      label: Message or Questions
+      hint: Ask about amenities, pet policy, accessibility, or anything else.
       type: text
       options: []
       required: false

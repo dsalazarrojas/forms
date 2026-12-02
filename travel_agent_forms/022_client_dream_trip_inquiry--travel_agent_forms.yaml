@@ -41,21 +41,21 @@ inputSchema:
     - id: 6
       name: traveler_city
       label: City
-      hint: null
+      hint: City of your home address.
       type: text
       options: []
       required: true
     - id: 7
       name: traveler_state
       label: State
-      hint: null
+      hint: State or province of your home address.
       type: text
       options: []
       required: true
     - id: 8
       name: traveler_zip
       label: ZIP Code
-      hint: null
+      hint: ZIP or postal code of your home address.
       type: text
       options: []
       required: true
@@ -250,11 +250,11 @@ inputSchema:
     - id: 27
       name: travel_insurance
       label: Are You Interested in Travel Insurance?
-      hint: Trip protection
+      hint: Select whether you would like to hear about trip protection options.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Sure
       required: true
     - id: 28
@@ -284,7 +284,7 @@ inputSchema:
     - id: 31
       name: inquiry_date
       label: Inquiry Date
-      hint: null
+      hint: The date this inquiry was submitted.
       type: date
       options: []
       required: true

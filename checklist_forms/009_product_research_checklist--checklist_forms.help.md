@@ -1,43 +1,41 @@
-# Product Research Checklist - Help Guide
+# Product Research Checklist — Help Guide
+
 ## Purpose
-The Product Research Checklist is a form designed to gather and organize information about a product. It helps users to efficiently gather and track product details, research areas, scores, and personal preferences.
+This checklist organizes product research for a team evaluating whether to stock, build, or promote a product. Researchers use it to record the product details, competitive and pricing notes, an overall score, and a recommendation. The completed checklist gives the team a consistent basis for go/no-go decisions.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in the product name and URL if available.
-2. Provide a brief description of the product.
-3. Choose relevant research areas related to the product.
-4. Enter a score for the product based on your assessment.
-5. Add any personal comments or notes about the product.
-6. Select relevant team members for further evaluation.
-7. Provide any additional comments or notes if needed.
+- Enter the researcher's name, the product name, and a link to the product page if available.
+- Summarize what the product is and does.
+- Select the research areas you covered.
+- Add notes on the target market, competitors, and pricing or margins.
+- Give the product an overall score from 1 to 5 and explain your reasoning.
+- Record your recommendation and any risks or open questions.
+- Assign follow-up to a team member, set the status, and enter today's date.
 
 ## Field-by-Field Explanation
-- **Product Info** (`product_info`, `text`, required: false): Enter a brief summary of the product.
-- **Product Description** (`product_description`, `text`, required: false): Provide a more detailed description of the product.
-- **Research Areas** (`research_areas`, `select_multiple`, required: false): Choose relevant areas of research related to the product (e.g., technical, marketing, financial).
-- **Product Score** (`product_score`, `number`, required: false): Enter a score for the product based on your assessment.
-- **Product Score Hints** (`product_score_hints`, `text`, required: false): Provide additional comments or notes about the product score.
-- **Score Breakdown** (`score_breakdown`, `text`, required: false): Elaborate on the score you provided.
-- **Product Recommendation** (`product_recommendation`, `select_one`, required: false): Indicate whether you strongly recommend, somewhat recommend, or do not recommend the product.
-- **Product Recommendation Hints** (`product_recommendation_hints`, `text`, required: false): Provide additional comments or notes about your recommendation.
-- **Sharing Preferences** (`sharing_preferences`, `select_multiple`, required: false): Select your sharing preferences for the product (e.g., public, private).
-- **Team Member Info** (`team_member_info`, `select_multiple`, required: false): Choose relevant team members for further evaluation.
-- **Product Name** (`product_name`, `text`, required: false): Enter a name for the product, if not already provided.
-- **Product URL** (`product_url`, `text`, required: false): Provide the URL for the product, if available.
-- **Research Notes** (`research_notes`, `text`, required: false): Add any additional comments or notes about the product.
-- **Research Areas Hints** (`research_areas_hints`, `text`, required: false): Provide additional comments or notes about the research areas.
-- **Team Members** (`team_members`, `select_multiple`, required: false): Choose relevant team members for further evaluation.
-- **Product URL Hints** (`product_url_hints`, `text`, required: false): Provide additional comments or notes about the product URL.
-- **Research Notes Hints** (`research_notes_hints`, `text`, required: false): Add any additional comments or notes about the research notes.
-- **Product Score Hints** (`product_score_hints`, `text`, required: false): Provide additional comments or notes about the product score.
-- **Product Score Hints 2** (`product_score_hints_2`, `text`, required: false): Add any additional comments or notes about the product score.
-- **Product Recommendation Hints** (`product_recommendation_hints_2`, `text`, required: false): Provide additional comments or notes about the product recommendation.
-- **Sharing Preferences Hints** (`sharing_preferences_hints`, `text`, required: false): Add any additional comments or notes about the sharing preferences.
-- **Team Member Info Hints** (`team_member_info_hints`, `text`, required: false): Provide additional comments or notes about the team member information.
-- **Product Name Hints** (`product_name_hints`, `text`, required: false): Add any additional comments or notes about the product name.
-- **Product URL Hints** (`product_url_hints`, `text`, required: false): Provide additional comments or notes about the product URL.
-- **Research Notes Hints 2** (`research_notes_hints_2`, `text`, required: false): Add any additional comments or notes about the research notes.
+- **Researcher Name** (`researcher_name`, text, required): Your name or the person completing this research.
+- **Product Name** (`product_name`, text, required): The name of the product being researched.
+- **Product URL** (`product_url`, text, optional): A link to the product page or listing.
+- **Product Description** (`product_description`, text, required): A brief summary of what the product is and does.
+- **Research Areas** (`research_areas`, select_multiple, required): The areas of research you covered for this product.
+- **Target Market** (`target_market`, text, optional): Who the product is intended for.
+- **Competitor Notes** (`competitor_notes`, text, optional): Key competitors and how this product compares.
+- **Pricing and Margin Notes** (`pricing_notes`, text, optional): Suggested price, cost, and expected margin.
+- **Overall Product Score** (`product_score`, select_one, required): Your overall assessment of the product.
+- **Score Rationale** (`score_rationale`, text, required): Explain why you gave this score.
+- **Recommendation** (`recommendation`, select_one, required): Your go/no-go recommendation.
+- **Risks and Open Questions** (`risks`, text, optional): Anything unresolved, such as quality, shipping, or regulation concerns.
+- **Assigned To** (`assigned_to`, text, optional): The team member responsible for follow-up.
+- **Status** (`status`, select_one, required): The current stage of this research item.
+- **Research Date** (`research_date`, date, required): Today's date when the research is recorded.
 
-Note: This guide is based on the provided YAML form fields.
+## Tips
+- Keep the description and score rationale concise but specific enough for someone else to follow your reasoning.
+- Use the same scoring scale for every product so comparisons stay consistent.
+- Note any open questions in the risks field so follow-up is not forgotten.
+
+## Before publishing
+- This is an internal research worksheet for a team, not a published consumer review or rating product.
+- If the research touches regulated products (such as food, supplements, or medical devices), keep compliance notes factual and verify them against the relevant regulations before sharing.
+- Define the scoring criteria with the team before publishing so scores are consistent across researchers.
+- Clear any competitive or confidential data with management before sharing results outside the team.

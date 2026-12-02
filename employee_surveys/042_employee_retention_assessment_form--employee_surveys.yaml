@@ -12,75 +12,104 @@
 inputSchema:
   type: object
   properties:
-    title: employee_retention_assessment_form
+    title: Employee Retention Assessment Survey
     pages:
     - id: 1
       name: employee_retention
-      label: Employee Retention
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: How likely are you to still be working here in 12 months?
+      hint: Your best honest guess right now — there is no wrong answer
+      type: select_one
+      options:
+      - Very likely
+      - Likely
+      - Unsure
+      - Unlikely
+      - Very unlikely
+      required: true
     - id: 2
       name: job_satisfaction
-      label: Job Satisfaction
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Overall job satisfaction
+      hint: How you generally feel about your role, not just this week
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 3
       name: workplace_culture
-      label: Workplace Culture
-      hint: null
-      type: text
+      label: Workplace culture rating (1-5)
+      hint: 1 means poor culture, 3 means mixed, 5 means a culture you would recommend to a friend
+      type: number
       options: []
       required: false
     - id: 4
       name: engagement
-      label: Engagement
-      hint: null
-      type: text
-      options: []
+      label: Engagement at work
+      hint: How absorbed and motivated you feel during a typical week
+      type: select_one
+      options:
+      - Highly engaged
+      - Engaged
+      - Neutral
+      - Disengaged
       required: false
     - id: 5
       name: communication
-      label: Communication
-      hint: null
-      type: text
-      options: []
+      label: Communication quality
+      hint: Whether information you need reaches you clearly and on time
+      type: select_one
+      options:
+      - Effective
+      - Somewhat effective
+      - Ineffective
       required: false
     - id: 6
       name: job_security
-      label: Job Security
-      hint: null
-      type: text
-      options: []
+      label: Feeling of job security
+      hint: Your sense of stability in your current role
+      type: select_one
+      options:
+      - Very secure
+      - Secure
+      - Uncertain
+      - Insecure
       required: false
     - id: 7
       name: growth_opportunities
-      label: Growth Opportunities
-      hint: null
-      type: text
-      options: []
+      label: Growth opportunities here
+      hint: Realistic chances to advance or build skills within the company
+      type: select_one
+      options:
+      - Abundant
+      - Some
+      - Few
+      - None
       required: false
     - id: 8
       name: job_satisfaction_2
-      label: Job Satisfaction 2
-      hint: null
+      label: What would most increase your likelihood of staying?
+      hint: One change that would matter most — compensation, flexibility, manager, workload, or anything else
       type: text
       options: []
       required: false
     - id: 9
       name: work_life_balance
-      label: Work Life Balance
-      hint: null
-      type: text
-      options: []
+      label: Work-life balance
+      hint: How sustainable your current schedule and workload feel
+      type: select_one
+      options:
+      - Healthy
+      - Manageable
+      - Strained
+      - Overwhelmed
       required: false
     - id: 10
       name: job_security_2
-      label: Job Security 2
-      hint: null
+      label: What factors could push you to leave?
+      hint: Be candid — aggregate results are what drive changes, not individual answers
       type: text
       options: []
       required: false

@@ -1,87 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: request_for_leave
+    title: Request for Leave Form
     pages:
     - id: 1
-      name: employee_id
-      label: employee_id
-      hint: null
-      type: number
+      name: employee_name
+      label: Employee Name
+      hint: Your full name as it appears in HR records.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason
-      label: reason
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Your employee identifier, if your organization uses one.
       type: text
       options: []
       required: false
     - id: 3
-      name: from_date
-      label: from_date
-      hint: null
-      type: date
+      name: department
+      label: Department
+      hint: The department or team you work in.
+      type: text
       options: []
       required: false
     - id: 4
-      name: to_date
-      label: to_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: days_required
-      label: days_required
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: return_date
-      label: return_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: manager_approval
-      label: manager_approval
-      hint: null
+      name: leave_type
+      label: Type of Leave
+      hint: Choose the category that best describes your request.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
+      - Annual or vacation leave
+      - Sick leave
+      - Personal leave
+      - Parental or family leave
+      - Bereavement leave
+      - Other
+      required: true
+    - id: 5
+      name: reason_for_leave
+      label: Reason for Leave
+      hint: Briefly explain the reason for your request. Keep it concise — detailed medical information is not required here.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: from_date
+      label: Leave Start Date
+      hint: First day you will be away.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: to_date
+      label: Leave End Date
+      hint: Last day you will be away, inclusive.
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: employee_signature
-      label: employee_signature
-      hint: null
-      type: note
+      name: total_days
+      label: Total Working Days Requested
+      hint: Number of working days covered by this request, excluding weekends and holidays per your local policy.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: manager_signature
-      label: manager_signature
-      hint: null
-      type: note
+      name: return_date
+      label: Expected Return Date
+      hint: The date you plan to return to work.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 10
-      name: employee_comment
-      label: employee_comment
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Your direct manager or supervisor who will review this request.
       type: text
       options: []
       required: false
     - id: 11
-      name: manager_comment
-      label: manager_comment
-      hint: null
+      name: employee_signature
+      label: Employee Signature
+      hint: Type your full name to sign and date this request.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional — anything else your manager should know, such as handover or coverage notes.
       type: text
       options: []
       required: false

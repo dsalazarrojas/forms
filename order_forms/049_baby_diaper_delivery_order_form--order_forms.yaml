@@ -5,71 +5,71 @@ inputSchema:
     pages:
     - id: 1
       name: section_customer_info
-      label: -- Customer Information --
-      hint: null
+      label: Customer Information
+      hint: Your contact details so we can confirm the order and reach you about delivery.
       type: note
       options: []
       required: false
     - id: 2
       name: customer_name
       label: Customer Name
-      hint: Full name
+      hint: Full name of the person placing the order.
       type: text
       options: []
       required: true
     - id: 3
       name: customer_email
       label: Email Address
-      hint: For order confirmation
+      hint: Used for the order confirmation and delivery updates.
       type: email
       options: []
       required: true
     - id: 4
       name: customer_phone
       label: Phone Number
-      hint: null
+      hint: Best number to reach you about the delivery, including the area code.
       type: text
       options: []
       required: true
     - id: 5
       name: section_delivery_info
-      label: -- Delivery Information --
-      hint: null
+      label: Delivery Information
+      hint: Where and when the diapers should be delivered.
       type: note
       options: []
       required: false
     - id: 6
       name: delivery_address
       label: Delivery Address
-      hint: Full street address
+      hint: Full street address, including apartment or unit number if applicable.
       type: text
       options: []
       required: true
     - id: 7
       name: city
       label: City
-      hint: null
+      hint: City for the delivery address.
       type: text
       options: []
       required: true
     - id: 8
       name: state_zip
       label: State and ZIP Code
-      hint: null
+      hint: State and ZIP code for the delivery address.
       type: text
       options: []
       required: true
     - id: 9
       name: phone_at_delivery
       label: Phone Number at Delivery Address
-      hint: For delivery coordination
+      hint: A number the driver can call on delivery day, if it differs from the number above.
       type: text
       options: []
       required: false
     - id: 10
       name: preferred_delivery_day
       label: Preferred Delivery Day
-      hint: null
+      hint: The day of the week you would most like the delivery to arrive.
       type: select_one
       options:
       - Monday
@@ -84,7 +84,7 @@ inputSchema:
     - id: 11
       name: preferred_delivery_time
       label: Preferred Delivery Time
-      hint: null
+      hint: The time window you prefer, if the delivery service offers windows.
       type: select_one
       options:
       - Morning (8am-12pm)
@@ -94,15 +94,15 @@ inputSchema:
       required: false
     - id: 12
       name: section_diaper_details
-      label: -- Diaper Order Details --
-      hint: null
+      label: Diaper Order Details
+      hint: The diapers you would like delivered, including brand, size, and quantity.
       type: note
       options: []
       required: false
     - id: 13
       name: diaper_brand
       label: Preferred Diaper Brand
-      hint: null
+      hint: The brand you want, or choose "No preference" if any brand works.
       type: select_one
       options:
       - Pampers
@@ -115,7 +115,7 @@ inputSchema:
     - id: 14
       name: diaper_size
       label: Diaper Size Needed
-      hint: null
+      hint: The size your baby currently wears.
       type: select_one
       options:
       - Newborn
@@ -129,7 +129,7 @@ inputSchema:
     - id: 15
       name: diaper_type
       label: Diaper Type
-      hint: null
+      hint: The style of diaper you want, such as disposable or overnight.
       type: select_one
       options:
       - Disposable
@@ -141,56 +141,28 @@ inputSchema:
     - id: 16
       name: quantity_packages
       label: Number of Packages
-      hint: How many packages to deliver?
+      hint: How many packages of this size would you like delivered?
       type: number
       options: []
       required: true
     - id: 17
       name: quantity_per_package
       label: Count per Package
-      hint: Diapers per pack
+      hint: Diapers per package, if the size you want comes in more than one pack count.
       type: number
       options: []
       required: false
     - id: 18
-      name: section_pricing
-      label: -- Pricing and Checkout --
-      hint: null
+      name: section_order_payment
+      label: Order and Payment
+      hint: Choose how often you want deliveries and how you will pay.
       type: note
       options: []
       required: false
     - id: 19
-      name: unit_price
-      label: Unit Price per Package
-      hint: In dollars
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: subtotal
-      label: Subtotal
-      hint: Calculated total
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: delivery_fee
-      label: Delivery Fee
-      hint: In dollars
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: total_amount
-      label: Total Amount Due
-      hint: In dollars
-      type: number
-      options: []
-      required: true
-    - id: 23
       name: recurring_order
       label: Is This a Recurring Order?
-      hint: Do you want regular deliveries?
+      hint: Whether you want regular deliveries or just this one order.
       type: select_one
       options:
       - Yes, weekly
@@ -198,10 +170,10 @@ inputSchema:
       - Yes, monthly
       - No, one-time order
       required: true
-    - id: 24
+    - id: 20
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: How you plan to pay. Your card or account details are collected securely at checkout, not in this form.
       type: select_one
       options:
       - Credit Card
@@ -210,10 +182,10 @@ inputSchema:
       - Bank Transfer
       - Cash on Delivery
       required: true
-    - id: 25
+    - id: 21
       name: special_instructions
       label: Special Instructions
-      hint: Placement instructions, entry details, etc.
+      hint: Placement instructions, gate codes, or any notes for the delivery driver.
       type: text
       options: []
       required: false

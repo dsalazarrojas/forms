@@ -1,19 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: social_work_appointment_request_form
+    title: Social Work Appointment Request Form
     pages:
     - id: 1
-      name: form_title
-      label: social_work_appointment_request_form
-      hint: null
+      name: client_name
+      label: Full Name
+      hint: Enter the full name of the person requesting the appointment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Optional but recommended — we use this to send confirmation and updates about your appointment.
+      type: email
+      options: []
+      required: false
+    - id: 4
+      name: address
+      label: Home Address
+      hint: Optional — helps us understand your location and any travel needs.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 5
       name: select_service
-      label: select_service
-      hint: null
+      label: Service Needed
+      hint: Select the type of social work service you are requesting.
       type: select_one
       options:
       - Adult Services
@@ -21,179 +42,56 @@ inputSchema:
       - Developmental Services
       - Mental Health Services
       required: true
-    - id: 3
-      name: select_service_other
-      label: select_service_other
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: appointment_date
-      label: select_appointment_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: appointment_time
-      label: select_appointment_time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 6
-      name: client_name
-      label: client_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: service_type
-      label: service_type
-      hint: null
+      label: Appointment Type
+      hint: Choose how you would like to attend this appointment.
       type: select_one
       options:
       - In-person
       - Phone
       - Video
       - Email
+      required: true
+    - id: 7
+      name: appointment_location
+      label: Preferred Location
+      hint: If you chose in-person, tell us the office or site you would prefer.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: appointment_date
+      label: Preferred Date
+      hint: Pick a date that works for you; we will confirm availability.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: appointment_time
+      label: Preferred Time
+      hint: Pick a time that works for you; we will confirm availability.
+      type: time
+      options: []
+      required: false
+    - id: 10
+      name: appointment_duration
+      label: Appointment Length
+      hint: Tell us how long you think you will need so we can book the right slot.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: service_frequency
+      label: How Often You Need Support
+      hint: Optional — tell us if you are hoping for ongoing sessions, for example weekly or monthly.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: appointment_location
-      label: appointment_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: select_service_1
-      label: select_service_1
-      hint: null
-      type: select_multiple
-      options:
-      - Adult Services
-      - Child and Family Services
-      - Developmental Services
-      required: true
-    - id: 14
-      name: select_service_2
-      label: select_service_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: service_frequency
-      label: service_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: service_frequency_1
-      label: service_frequency_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: select_service_3
-      label: select_service_3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: select_service_4
-      label: select_service_4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: service_frequency_2
-      label: service_frequency_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: service_frequency_3
-      label: service_frequency_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: appointment_duration
-      label: appointment_duration
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: appointment_duration_1
-      label: appointment_duration_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: service_frequency_1
-      label: service_frequency_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: select_service_1
-      label: select_service_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_submit
-      label: form_submit
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Share anything else that will help us prepare, such as accessibility needs or what you would like to discuss.
       type: text
       options: []
       required: false

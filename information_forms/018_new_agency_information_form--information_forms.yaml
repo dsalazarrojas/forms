@@ -4,157 +4,129 @@ inputSchema:
     title: New Agency Information Form
     pages:
     - id: 1
-      name: agency_name
-      label: agency_name
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Please provide your agency's details below so we can review your application and tailor our support. Fields marked as required must be completed before you can submit.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_person
-      label: contact_person
-      hint: null
+      name: agency_name
+      label: Agency Name
+      hint: The official name of your agency as it appears on any registration or licensing documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: agency_phone
-      label: agency_phone
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Full name of the person who manages this application and can answer follow-up questions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: agency_address
-      label: agency_address
-      hint: null
+      name: position_or_title
+      label: Position or Title
+      hint: The role the contact person holds at the agency, such as Director or Coordinator.
       type: text
       options: []
       required: false
     - id: 5
-      name: agency_city
-      label: agency_city
-      hint: null
+      name: agency_phone
+      label: Agency Phone
+      hint: A phone number where the agency can be reached. Include the country code for international numbers, for example +1 555 123 4567.
       type: text
       options: []
       required: false
     - id: 6
-      name: agency_region
-      label: agency_region
-      hint: null
-      type: text
+      name: agency_email
+      label: Agency Email
+      hint: The main email address your agency uses for correspondence.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 7
-      name: agency_postal_code
-      label: agency_postal_code
-      hint: null
+      name: agency_website
+      label: Agency Website
+      hint: The URL of your agency's website, if you have one.
       type: text
       options: []
       required: false
     - id: 8
-      name: agency_email
-      label: agency_email
-      hint: null
-      type: email
+      name: agency_address
+      label: Agency Address
+      hint: The street address of your agency's main office.
+      type: text
       options: []
       required: false
     - id: 9
-      name: agency_website
-      label: agency_website
-      hint: null
+      name: agency_city
+      label: Agency City
+      hint: The city where your agency is located.
       type: text
       options: []
       required: false
     - id: 10
-      name: how_did_you_hear_about_us
-      label: how_did_you_hear_about_us
-      hint: null
+      name: agency_region
+      label: Agency Region
+      hint: The state, province, or region where your agency is located.
       type: text
       options: []
       required: false
     - id: 11
-      name: what_do_you_offer
-      label: what_do_you_offer
-      hint: null
+      name: agency_postal_code
+      label: Agency Postal Code
+      hint: The ZIP or postal code for your agency's address.
       type: text
       options: []
       required: false
     - id: 12
-      name: number_of_students
-      label: number_of_students
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
       name: agency_type
-      label: agency_type
-      hint: null
+      label: Agency Type
+      hint: Select the type of agency you represent.
       type: select_one
       options:
       - Local Agency
       - International Agency
       - Both
       required: true
+    - id: 13
+      name: how_did_you_hear_about_us
+      label: How Did You Hear About Us
+      hint: Tell us how you found out about our program, for example a referral, an event, or an online search.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: agency_description
+      label: Agency Description
+      hint: Briefly describe your agency, the services or programs you provide, and the students or clients you typically serve.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: number_of_students_served
+      label: Number of Students Served
+      hint: How many students your agency currently serves. Enter a whole number, or leave blank if this does not apply.
+      type: number
+      options: []
+      required: false
     - id: 16
-      name: how_long_have_you_worked
-      label: how_long_have_you_worked
-      hint: null
-      type: select_multiple
+      name: how_long_operating
+      label: How Long Has Your Agency Been Operating
+      hint: Choose the option that best describes how long your agency has been providing services.
+      type: select_one
       options:
       - Less than 6 months
       - 6 months to 1 year
       - 1 to 2 years
-      - 2-5 years
+      - 2 to 5 years
       - More than 5 years
       required: true
     - id: 17
-      name: how_many_students_served
-      label: how_many_students_served
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: what_is_your_position
-      label: what_is_your_position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: what_is_your_role
-      label: what_is_your_role
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: agency_description
-      label: agency_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
       name: how_do_you_plan_to_use
-      label: how_do_you_plan_to_use
-      hint: null
+      label: How Do You Plan to Use Our Services
+      hint: Select how you intend to work with our organization.
       type: select_one
       options:
       - Internship Program
@@ -162,31 +134,24 @@ inputSchema:
       - Both
       - Other
       required: true
-    - id: 22
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: number_of_students_served
-      label: number_of_students_served
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
+    - id: 18
       name: start_date
-      label: start_date
-      hint: null
+      label: Collaboration Start Date
+      hint: The date you expect the internship or project to begin, if you have one in mind.
       type: date
       options: []
       required: false
-    - id: 25
+    - id: 19
       name: end_date
-      label: end_date
-      hint: null
+      label: Collaboration End Date
+      hint: The date you expect the internship or project to end, if you have one in mind.
       type: date
+      options: []
+      required: false
+    - id: 20
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for anything else we should know about your agency or application.
+      type: text
       options: []
       required: false

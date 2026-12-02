@@ -1,60 +1,32 @@
 # IP Backup Processing Survey - Help Guide
+
 ## Purpose
-This survey is designed to collect information on the current state of your organization's backup and disaster recovery practices. It is intended to be filled out by IT administrators or system owners who are responsible for ensuring the security and integrity of data.
+This survey collects information about how your organization runs and protects its data backups, for internal improvement of backup and disaster recovery practices. IT administrators, system owners, and anyone responsible for data integrity fill it out on behalf of their team or department. The responses capture backup frequency, method, storage location, retention, security, testing, and disaster recovery planning so the team can see where processes are strong and where they need work.
 
 ## How To Complete This Form
-
-1. Select the options that best describe your backup and disaster recovery practices for each question.
-2. Be honest and accurate in your responses. This survey is meant to help us improve our processes and ensure data security.
-3. If you have any questions or concerns, feel free to reach out to us.
+1. Answer from your actual current setup, not your target or planned setup.
+2. Complete every required question, marked with an asterisk (*).
+3. On multi-select questions, choose every option that applies — for example, if some backups are automated and others are manual, select both.
+4. If you are unsure about a detail, choose "Not Sure" rather than guessing.
+5. Optional open-ended fields are there to capture context; use them if they add useful detail.
 
 ## Field-by-Field Explanation
 
-* **What is your department?** (Department 1, Department 2, Department 3)
-	+ Select the department that you are part of.
-* **How often do you perform backups?** (Daily, Weekly, Monthly, Quarterly, Never)
-	+ Select how often you perform backups.
-* **What method do you use for backups?** (Automated, Manual, Hybrid)
-	+ Select the method you use for backups.
-* **Where do you store your backups?** (External cloud storage, On-premises server, Local drive)
-	+ Select where you store your backups.
-* **Where do you keep your backup location information?** (In backup software, In documentation, On sticky notes, Other)
-	+ Select where you keep your backup location information.
-* **What level of security do you have in place for backups?** (High, Medium, Low)
-	+ Select the level of security you have in place for backups.
-* **Do you have backup policies in place?** ('True', 'False')
-	+ Select whether you have backup policies in place.
-* **Are your backup procedures well documented?** ('True', 'False')
-	+ Select whether your backup procedures are well documented.
-* **How often do you review your backups?** (Daily, Weekly, Monthly, Quarterly, Never)
-	+ Select how often you review your backups.
-* **What is your disaster recovery plan?** (In place, Not in place)
-	+ Select whether you have a disaster recovery plan in place.
-* **How many backups do you typically retain?** ('3', '6', '9', '12')
-	+ Select the number of backups you typically retain.
-* **How frequently do you test your backups?** (Daily, Weekly, Monthly, Quarterly, Never)
-	+ Select how frequently you test your backups.
-* **Do you have backup audit logs?** ('True', 'False')
-	+ Select whether you have backup audit logs.
-* **Are your backups archived?** ('True', 'False')
-	+ Select whether your backups are archived.
-* **Is your disaster recovery plan written?** ('True', 'False')
-	+ Select whether your disaster recovery plan is written.
-* **How long do you keep backed up data?** (1 year, 5 years, 10 years)
-	+ Select how long you keep backed up data.
-* **Where do you store your backed up data?** (External cloud storage, On-premises server, Local drive)
-	+ Select where you store your backed up data.
-* **How often do you backup data?** (Daily, Weekly, Monthly, Quarterly, Never)
-	+ Select how often you backup data.
-* **What is the location of your backups?** (On-site, Off-site)
-	+ Select the location of your backups.
-* **Method for backup?** (Automatic, Manual)
-	+ Select the method for backup.
-* **Purpose of backup?** (Data protection, Disaster recovery, Regulatory compliance)
-	+ Select the purpose of backup.
-* **Status of backup?** (Completed, In progress)
-	+ Select the status of backup.
-* **Type of backup?** (Full, Incremental)
-	+ Select the type of backup.
-* **What is the utilization of your backups?** (High, Medium, Low)
-	+ Select the utilization of your backups.
+* **What department or team do you belong to?** (`1`, text, optional): Names the team so survey results can be grouped. Leave blank if you prefer not to say.
+* **How often do you or your team run backups?** (`2`, single-select, required): Choose the cadence that matches your current routine.
+* **How are your backups run?** (`3`, multi-select, required): Select all that apply — automated, manual, or a hybrid of both.
+* **Where are your backups stored?** (`4`, multi-select, required): Select every location where copies are kept, such as cloud storage, an on-premises server, or a local drive.
+* **How long do you retain backed-up data?** (`5`, single-select, required): The longest period backup copies are kept before deletion or overwrite.
+* **Do you have documented backup policies?** (`6`, single-select, required): Whether a formal policy exists that defines what is backed up, how often, and who is responsible.
+* **How well are your backup procedures documented?** (`7`, single-select, required): Whether someone unfamiliar with the setup could follow the runbooks and restore steps.
+* **How often do you test restoring from backups?** (`8`, single-select, required): A real restore test, not merely confirming a backup completed.
+* **Do you keep audit logs of backup activity?** (`9`, single-select, required): Logs that record when backups ran and whether they succeeded or failed.
+* **How would you rate the security of your backups?** (`10`, single-select, required): Consider encryption, access control, and protection from tampering.
+* **What are your backups primarily for?** (`11`, multi-select, required): Select every reason backups are taken, such as data protection, disaster recovery, or regulatory compliance.
+* **Does your organization have a disaster recovery plan?** (`12`, single-select, required): A documented plan for restoring systems after a major failure or outage.
+* **Is the disaster recovery plan written down?** (`13`, single-select, optional): Answer only if you indicated you have a plan.
+* **Has the disaster recovery plan been tested in the past 12 months?** (`14`, single-select, optional): Answer only if you have a plan.
+* **What part of your backup process most needs improvement?** (`15`, text, optional): Examples include testing, documentation, storage capacity, or automation.
+
+## Before publishing
+Before you publish this survey, decide whether responses are anonymous or attributed to teams and say so in your invitation so people answer honestly. Survey results describe what participants report about their environment; they are not an audit, a compliance certification, or a guarantee that backups are recoverable, so do not present them as such in reports or marketing. Questions that mention regulatory compliance should not imply the organization meets any specific standard. If the survey will be shown to people outside the backup team, review the questions and the help text to make sure no internal system details or procedures are disclosed that you do not want shared.

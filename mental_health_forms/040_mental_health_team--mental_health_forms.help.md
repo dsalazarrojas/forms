@@ -1,90 +1,39 @@
-# mental_health_team - Help Guide
+# Mental Health Team Referral Form - Help Guide
+
 ## Purpose
-This form is designed to collect information regarding mental health referrals from patients.
+
+This form is used by school, clinic, and community staff to refer a person for mental health support from a care team. Referrers (clinicians, counselors, teachers, or family members) use it to explain why the person needs help, what kind of support they are asking for, and how urgently follow-up is needed. The information collected lets the team triage the referral, match it to the right services, and contact the patient or their guardian to arrange care.
 
 ## How To Complete This Form
-1.  Begin by filling out the referral form, which includes details about the referral type, date, and time.
-2.  Move on to the patient information section, where you will input the patient's name, age, and other relevant details.
-3.  Complete the referral status and comments section, where you can provide a brief description of the referral and its current status.
-4.  Finally, review your completed form to ensure all required fields are filled and proceed with submitting.
+
+1. Start with the Referrer sections: enter your full name, a work email address, and your role relative to the person being referred.
+2. Enter the patient's details, including their full name, date of birth, and a phone number where they or their guardian can be reached.
+3. Select the type of support needed and the urgency of the referral, then describe the reasons and any relevant history in your own words.
+4. Confirm you have permission to share this information, add a preferred follow-up time if useful, and submit. The team will use what you wrote to decide next steps.
 
 ## Field-by-Field Explanation
-### Referral Form (id: 1)
-• **Referral Form** (`referral_form`, `text`, required: false): Enter a brief description of the referral.
 
-### Referral Type (id: 2)
-• **Referral Type** (`referral_type`, `select_one`, required: false): Select the type of referral, such as Psychiatric, Mental Health, or Other.
-
-### Mental Health Referral (id: 3)
-• **Mental Health Referral** (`mental_health_referral`, `text`, required: false): Enter details about the mental health referral.
-
-### Referral Date (id: 4)
-• **Referral Date** (`referral_date`, `date`, required: false): Enter the referral date in the format MM/DD/YYYY.
-
-### Referral Time (id: 5)
-• **Referral Time** (`referral_time`, `time`, required: false): Enter the referral time in 24-hour format.
-
-### Mental Health Provider (id: 6)
-• **Mental Health Provider** (`mental_health_provider`, `select_multiple`, required: false): Select whether the patient is a mental health provider.
-
-### Mental Health Department (id: 7)
-• **Mental Health Department** (`mental_health_department`, `select_one`, required: false): Select whether the mental health department is active.
-
-### Mental Health Urgent (id: 8)
-• **Mental Health Urgent** (`mental_health_urgent`, `select_one`, required: false): Select whether the referral is urgent.
-
-### Referral Reason (id: 9)
-• **Referral Reason** (`referral_reason`, `text`, required: false): Enter a brief description of the referral reason.
-
-### Patient Name (id: 10)
-• **Patient Name** (`patient_name`, `text`, required: false): Enter the patient's name.
-
-### Patient Age (id: 11)
-• **Patient Age** (`patient_age`, `number`, required: false): Enter the patient's age.
-
-### Referral Date (id: 12)
-• **Referral Date** (`referral_date`, `date`, required: false): Enter the referral date in the format MM/DD/YYYY.
-
-### Referral Time (id: 13)
-• **Referral Time** (`referral_time`, `time`, required: false): Enter the referral time in 24-hour format.
-
-### Mental Health Form (id: 14)
-• **Mental Health Form** (`mental_health_form`, `select_one`, required: false): Select whether the mental health form is completed.
-
-### Mental Health Department Name (id: 15)
-• **Mental Health Department Name** (`mental_health_department_name`, `text`, required: false): Enter the mental health department name.
-
-### Mental Health Referral Status (id: 16)
-• **Mental Health Referral Status** (`mental_health_referral_status`, `select_one`, required: false): Select the referral status, such as Active or Inactive.
-
-### Mental Health Referral Comments (id: 17)
-• **Mental Health Referral Comments** (`mental_health_referral_comments`, `text`, required: false): Enter a brief description of the referral comments.
-
-### Referral Status (id: 18)
-• **Referral Status** (`referral_status`, `select_one`, required: false): Select the referral status, such as Active or Inactive.
-
-### Mental Health Follow-Up Date (id: 19)
-• **Mental Health Follow-Up Date** (`mental_health_follow_up_date`, `date`, required: false): Enter the follow-up date in MM/DD/YYYY format.
-
-### Mental Health Form Completed (id: 20)
-• **Mental Health Form Completed** (`mental_health_form_completed`, `select_one`, required: false): Select whether the mental health form is completed.
-
-### Mental Health Referral ID (id: 21)
-• **Mental Health Referral ID** (`mental_health_referral_id`, `number`, required: false): Enter a unique referral ID.
-
-### Mental Health Referral Notes (id: 22)
-• **Mental Health Referral Notes** (`mental_health_referral_notes`, `text`, required: false): Enter a brief description of the referral notes.
-
-### Mental Health Referral Date End (id: 23)
-• **Mental Health Referral Date End** (`mental_health_referral_date_end`, `date`, required: false): Enter the referral end date in MM/DD/YYYY format.
-
-### Mental Health Referral Time End (id: 24)
-• **Mental Health Referral Time End** (`mental_health_referral_time_end`, `time`, required: false): Enter the referral end time in 24-hour format.
-
-### Mental Health Referral Status (id: 25)
-• **Mental Health Referral Status** (`mental_health_referral_status`, `select_one`, required: false): Select the referral status, such as Active or Inactive.
+- **Referrer Full Name** (`referrer_name`, text, required): Your full name as the person making the referral.
+- **Referrer Email** (`referrer_email`, email, required): A work email address the team can use to ask clarifying questions.
+- **Referrer Role** (`referrer_role`, select_one, required): Your relationship to the patient, such as Clinician, School Counselor, Teacher, Family Member, or Self.
+- **Patient Name** (`patient_name`, text, required): The full name of the person being referred.
+- **Patient Date of Birth** (`patient_dob`, date, required): The patient's date of birth, used to identify the correct record.
+- **Patient Contact Phone** (`patient_phone`, text, optional): A phone number where the patient or guardian can be reached.
+- **Type of Support Needed** (`referral_type`, select_one, required): The kind of help being requested, such as counseling, a psychiatric evaluation, medication management, or group therapy.
+- **Referral Urgency** (`referral_urgency`, select_one, required): Whether the team should follow up on a routine or urgent basis.
+- **Reason for Referral** (`referral_reason`, text, required): The concerns, symptoms, or situations that prompted the referral.
+- **Previous Mental Health Care** (`previous_services`, text, optional): Any prior counseling or treatment, if known.
+- **Known Conditions or Medications** (`known_conditions`, text, optional): Relevant diagnoses or medications you are aware of.
+- **Permission to Share Information** (`consent_acknowledged`, select_one, required): Confirmation that you are authorized to share this information.
+- **Preferred Follow-Up Time** (`preferred_contact_time`, text, optional): Best days or times for the team to reach out.
+- **Additional Notes** (`referral_notes`, text, optional): Any other details that could help the team prepare.
 
 ## Tips
-* Please ensure all required fields are filled before proceeding.
-* Review each section and field to ensure accuracy and completeness.
-* If you have any doubts or concerns, refer to the relevant section or field explanation above.
+
+- Be specific in the Reason for Referral field; clear details help the team triage more accurately.
+- Only submit information you are authorized to share. If you do not yet have permission, note that in the form and follow up with the team separately.
+- Review your entries before submitting, especially the patient's name and date of birth.
+
+## Before Publishing
+
+This form collects protected mental-health information, so keep submissions routed only to the mental health team and stored in a secure, access-controlled location. Follow your organization's policies on consent, guardian authorization for minors, and data retention. Make it clear on your site that this form is for non-emergency referrals only and that anyone in crisis should call local emergency services or a crisis line instead. Consider whether the Referrer Role options cover all the people who will realistically use this form at your organization, and update the list before publishing. The form records a referral request and does not by itself authorize treatment or establish eligibility for services.

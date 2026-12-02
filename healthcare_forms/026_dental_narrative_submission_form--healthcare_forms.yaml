@@ -12,180 +12,138 @@
 inputSchema:
   type: object
   properties:
-    title: dental_narrative_submission_form
+    title: Dental Narrative Submission Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
+      name: patient_first_name
+      label: Patient First Name
+      hint: Enter the patient's legal first name as it appears on their records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: patient_last_name
+      label: Patient Last Name
+      hint: Enter the patient's legal last name as it appears on their records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: current_disease_state
-      label: Current Disease State
-      hint: null
-      type: text
+      name: patient_date_of_birth
+      label: Date of Birth
+      hint: Select the patient's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: dental_condition
-      label: Dental Condition
-      hint: null
+      name: patient_phone
+      label: Patient Phone Number
+      hint: Provide a contact number for the patient, if available.
       type: text
       options: []
       required: false
     - id: 5
-      name: patient_medication
-      label: Patient Medication
-      hint: null
-      type: text
+      name: narrative_date
+      label: Narrative Date
+      hint: Select the date this dental narrative was prepared.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: allergy_info
-      label: Allergy Info
-      hint: null
+      name: reason_for_narrative
+      label: Reason for Narrative
+      hint: Explain why this narrative is being submitted, such as a referral, insurance preauthorization, or a patient request for records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: treatment_plan
-      label: Treatment Plan
-      hint: null
+      name: chief_complaint
+      label: Chief Complaint
+      hint: Describe the patient's primary dental concern, ideally in the patient's own words.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: dental_procedure
-      label: Dental Procedure
-      hint: null
+      name: medical_history_summary
+      label: Medical History Summary
+      hint: Summarize relevant medical conditions that could affect dental care.
       type: text
       options: []
       required: false
     - id: 9
-      name: patient_outcome
-      label: Patient Outcome
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List medications the patient takes that could influence dental treatment, including dosages.
       type: text
       options: []
       required: false
     - id: 10
-      name: doctor_info
-      label: Doctor Info
-      hint: null
+      name: allergies
+      label: Known Allergies
+      hint: Note any drug or material allergies, such as penicillin or latex, that are relevant to dental care.
       type: text
       options: []
       required: false
     - id: 11
       name: dental_history
       label: Dental History
-      hint: null
+      hint: Describe prior dental treatments, surgeries, or significant events.
       type: text
       options: []
       required: false
     - id: 12
-      name: dental_narrative
-      label: Dental Narrative
-      hint: null
+      name: clinical_findings
+      label: Clinical Findings
+      hint: Record the objective findings from the dental examination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: diagnosis
+      label: Diagnosis
+      hint: State the dental diagnosis or diagnoses based on the examination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: allergy_info
-      label: Allergy Info
-      hint: null
+      name: treatment_provided
+      label: Treatment Provided
+      hint: Describe treatment already completed, including dates where applicable.
       type: text
       options: []
       required: false
     - id: 15
-      name: dental_narrative_submission_form_1
-      label: Dental Narrative Submission Form 1
-      hint: null
+      name: treatment_plan
+      label: Treatment Plan
+      hint: Describe the proposed or ongoing treatment plan for the patient.
       type: text
       options: []
       required: false
     - id: 16
-      name: dental_narrative_submission_form_2
-      label: Dental Narrative Submission Form 2
-      hint: null
+      name: prognosis
+      label: Prognosis
+      hint: Describe the expected outcome of treatment for the patient's condition.
       type: text
       options: []
       required: false
     - id: 17
-      name: dental_narrative_submission_form_3
-      label: Dental Narrative Submission Form 3
-      hint: null
+      name: dentist_name
+      label: Dentist Name
+      hint: Enter the full name and credentials of the dentist preparing this narrative.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: dental_narrative_submission_form_4
-      label: Dental Narrative Submission Form 4
-      hint: null
+      name: dentist_license_number
+      label: Dentist License Number
+      hint: Enter the dentist's state license number, if required by your organization.
       type: text
       options: []
       required: false
     - id: 19
-      name: dental_narrative_submission_form_5
-      label: Dental Narrative Submission Form 5
-      hint: null
+      name: provider_attestation
+      label: Provider Attestation
+      hint: Type your full name to confirm this narrative is accurate and complete to the best of your knowledge.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: dental_narrative_submission_form_6
-      label: Dental Narrative Submission Form 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: dental_narrative_submission_form_7
-      label: Dental Narrative Submission Form 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: dental_narrative_submission_form_8
-      label: Dental Narrative Submission Form 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: dental_narrative_submission_form_9
-      label: Dental Narrative Submission Form 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: dental_narrative_submission_form_10
-      label: Dental Narrative Submission Form 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: dental_narrative_submission_form_11
-      label: Dental Narrative Submission Form 11
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

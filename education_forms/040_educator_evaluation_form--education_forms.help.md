@@ -1,48 +1,29 @@
 # Educator Evaluation Form - Help Guide
-
 ## Purpose
-This form is designed to collect feedback and ratings on educators' performance in the classroom and educational institution.
+This form collects structured feedback on an educator's performance over a review period. Administrators and instructional supervisors use it to rate an educator's subject knowledge, teaching methods, classroom management, student engagement, and communication, and to record strengths and areas for growth. The results support professional development planning and periodic performance reviews. One form should be completed per educator per evaluation period.
 
 ## How To Complete This Form
-
-1. To get started, please provide the educator's name, their title or position, and any other relevant information about them.
-2. Evaluate the educator's knowledge and application of teaching methods by providing a rating between 1 and 10.
-3. Assess the educator's classroom management skills by giving a rating between 1 and 10.
-4. Provide any additional comments or feedback about the educator in the "Comments" field, if applicable.
-5. Rate the overall performance of the educator on a scale of 1 to 10.
-6. Indicate whether or not you would recommend this educator to others, with a rating between 1 and 10.
-7. For the "Rating" fields, provide a rating between 1 and 10 for each of the listed criteria.
+1. Enter the educator's name and role, your own name as the evaluator, and the subject taught if applicable.
+2. Rate the educator on each criterion from 1 (poor) to 10 (excellent).
+3. Note the educator's strengths and areas for growth.
+4. Select your overall recommendation.
+5. Submit the form.
 
 ## Field-by-Field Explanation
 
-* **Teacher Name** (`teacher_name`, text, required): Enter the name of the educator being evaluated.
-* **Teacher Title** (`teacher_title`, text, required): Enter the educator's title or position.
-* **Prophet's Name** (`prophets_name`, text, required): Note: This field's purpose is unclear, but it might be an alternative name or alias for the educator. Please provide any relevant name associated with the educator.
-* **Knowledge** (`rating_1`, number, required): Rate the educator's knowledge on a scale of 1 to 10.
-* **Application** (`rating_2`, number, required): Rate the educator's application of teaching methods on a scale of 1 to 10.
-* **Classroom Management** (`rating_3`, number, required): Rate the educator's classroom management skills on a scale of 1 to 10.
-* **Comments** (`feedback`, note, optional): Provide any additional comments or feedback about the educator.
-* **Overall** (`rating_4`, number, required): Rate the overall performance of the educator on a scale of 1 to 10.
-* **Recommendation** (`rating_5`, number, required): Indicate whether or not you would recommend this educator to others, with a rating between 1 and 10.
-* **Rating** (`rating_6`, number, required): Rate the educator on a scale of 1 to 10 for the criteria listed.
-* **Rating 1** (`rating_8`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 2** (`rating_9`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 3** (`rating_10`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 4** (`rating_11`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 5** (`rating_12`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 6** (`rating_13`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 7** (`rating_7`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 8** (`rating_8`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 9** (`rating_9`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 10** (`rating_10`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 11** (`rating_11`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 12** (`rating_12`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 13** (`rating_13`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
-* **Rating 14** (`rating_14`, number, required): Rate the educator on a scale of 1 to 10 for this specific criterion.
+* **Educator Name** (text): Enter the name of the educator being evaluated.
+* **Educator Role** (text): Enter the educator's title or role, such as classroom teacher or subject specialist.
+* **Evaluator Name** (text): Enter your name as the person completing this evaluation.
+* **Subject or Course Taught** (text): Optional. Enter the subject or course the educator teaches.
+* **Subject Knowledge Rating** (number): Rate the educator's knowledge of their subject from 1 (poor) to 10 (excellent).
+* **Teaching Application Rating** (number): Rate the educator's use of effective teaching methods from 1 to 10.
+* **Classroom Management Rating** (number): Rate the educator's classroom management skills from 1 to 10.
+* **Student Engagement Rating** (number): Rate how well the educator engages students from 1 to 10.
+* **Communication Rating** (number): Rate the educator's communication with students, families, and colleagues from 1 to 10.
+* **Overall Performance Rating** (number): Rate the educator's overall performance from 1 to 10.
+* **Strengths** (note): Describe the educator's notable strengths observed during this evaluation period.
+* **Areas for Growth** (note): Describe areas where the educator could improve, with specific suggestions where possible.
+* **Recommendation** (select one): Select your overall recommendation, from strongly recommend to do not recommend.
 
-## Tips
-
-* Please be honest and provide constructive feedback when filling out this form.
-* Take your time and answer each question accurately and thoughtfully.
-* If you are unsure about any question, please ask for clarification before submitting your feedback.
-* Your feedback is invaluable to helping us improve our educators and educational institutions.
+## Before publishing
+This form records evaluations of individual educators, which is sensitive personnel information. Restrict submissions to administrators and supervisors involved in the review process, and follow your institution's policies for storing and retaining staff evaluation records. Evaluators should base ratings on observed evidence and documented criteria rather than personal impressions. This template supports an internal performance review but is not a formal legal or disciplinary record, and it should be used in line with your institution's collective agreements and evaluation policies. Confirm that your rating criteria match your published evaluation standards before use.

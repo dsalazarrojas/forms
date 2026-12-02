@@ -1,175 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: copyright_use_authorization_form
+    title: Copyright Use Authorization
     pages:
     - id: 1
       name: copyright_holder
-      label: Copyright Holder
-      hint: Name of the copyright holder
+      label: Copyright Holder Name
+      hint: Full name of the person or organization that owns the copyright to the work.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email_address
-      label: Email Address
-      hint: null
+      label: Copyright Holder Email
+      hint: Email address where the copyright holder can be reached to confirm this authorization.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: organization
+      label: Organization
+      hint: Company or organization the copyright holder represents, if any.
       type: text
       options: []
       required: false
     - id: 4
-      name: copyright_holder_email
-      label: Copyright Holder Email
-      hint: Email of the copyright holder
+      name: contact_number
+      label: Contact Number
+      hint: Phone number where the copyright holder or a representative can be reached.
       type: text
       options: []
       required: false
     - id: 5
-      name: organization
-      label: Organization
-      hint: null
+      name: address
+      label: Mailing Address
+      hint: Street address associated with the copyright holder, if you are required to provide one.
       type: text
       options: []
       required: false
     - id: 6
-      name: address
-      label: Address
-      hint: null
+      name: city
+      label: City
+      hint: City for the mailing address.
       type: text
       options: []
       required: false
     - id: 7
-      name: city
-      label: City
-      hint: null
+      name: state
+      label: State or Province
+      hint: State or province for the mailing address.
       type: text
       options: []
       required: false
     - id: 8
-      name: state
-      label: State
-      hint: null
+      name: zip
+      label: ZIP or Postal Code
+      hint: ZIP or postal code for the mailing address.
       type: text
       options: []
       required: false
     - id: 9
-      name: zip
-      label: Zip
-      hint: null
+      name: country
+      label: Country
+      hint: Country for the mailing address.
       type: text
       options: []
       required: false
     - id: 10
-      name: country
-      label: Country
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Name of the person to contact about this authorization, if it is not the copyright holder.
       type: text
       options: []
       required: false
     - id: 11
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: contact_title
+      label: Contact Title
+      hint: Job title or role of the contact person.
       type: text
       options: []
       required: false
     - id: 12
-      name: contact_title
-      label: Contact Title
-      hint: null
+      name: contact_department
+      label: Contact Department
+      hint: Department of the contact person, such as Legal or Licensing.
       type: text
       options: []
       required: false
     - id: 13
-      name: contact_department
-      label: Contact Department
-      hint: null
+      name: work_title
+      label: Work Title
+      hint: Title of the copyrighted work you are authorizing us to use, such as an article, photograph, or video.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: work_description
+      label: Work Description
+      hint: Short description of the work so it can be clearly identified, including format and publication date if known.
       type: text
       options: []
       required: false
     - id: 15
-      name: fax
-      label: Fax
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rights_granted
+      label: Rights Being Authorized
+      hint: Select every use you are permitting. Choose all that apply.
+      type: select_multiple
+      options:
+      - Reproduce the work
+      - Distribute the work
+      - Display the work
+      - Publish the work online
+      - Modify or adapt the work
+      - Perform the work publicly
+      - Include the work in a compilation
+      required: true
     - id: 16
-      name: copyright_license_number
-      label: Copyright License Number
-      hint: null
-      type: number
+      name: authorization_start_date
+      label: Authorization Start Date
+      hint: Date the permission begins. Leave blank if it starts immediately.
+      type: date
       options: []
       required: false
     - id: 17
-      name: copyright_license_type
-      label: Copyright License Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: authorization_end_date
+      label: Authorization End Date
+      hint: Date the permission ends. Leave blank if the authorization is ongoing.
+      type: date
+      options: []
       required: false
     - id: 18
-      name: copyright_license_start_date
-      label: Start Date of Copyright
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: copyright_license_end_date
-      label: End Date of Copyright
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: copyright_license_expiration_date
-      label: Expiration Date of Copyright
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: copyright_license_renewal_date
-      label: Renewal Date of Copyright
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: copyright_license_renewal_notice_date
-      label: Renewal Notice Date of Copyright
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: copyright_license_renewal_fee
-      label: Renewal Fee of Copyright
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: copyright_license_renewal_fee_currency
-      label: Renewal Fee Currency
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: copyright_holder_confirmation
+      label: Authorization Confirmation
+      hint: Confirm that you hold the necessary rights to this work and grant permission for the uses selected above.
+      type: select_one
+      options:
+      - 'Yes, I confirm and grant permission'
+      - 'No'
+      required: true

@@ -1,49 +1,44 @@
-# Detailed Real Estate - Help Guide
+# Real Estate Client Contact and Follow-up Tracker - Help Guide
 
 ## Purpose
-This form is designed to collect detailed information about real estate transactions, including contact details, follow-up information, and notes related to the agent's interactions with the client. The form is used to document and track the progress of real estate transactions, ensuring that all relevant information is captured accurately and efficiently.
+
+This form is a lead-tracking worksheet for real estate agents. Agents use it to log every client contact from the moment a lead first gets in touch through each follow-up, recording who was involved, how the contact happened, and what was discussed. It keeps a complete, dated record of interactions so the agent can follow up consistently and never loses track of where a lead stands.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the contact type (e.g., First Contact, Re-Opening Contact, etc.) and provide the first contact date if applicable.
-2. Choose the contact frequency (e.g., Daily, Weekly, etc.) and the source of the first contact (e.g., Email, Phone, etc.).
-3. Enter the phone number and email of the contact person or realtor.
-4. Provide notes related to the initial contact, contact person, and follow-up activities.
-5. Select the follow-up type (e.g., First Follow-up, Second Follow-up, etc.) and follow-up frequency (e.g., Weekly, Monthly, etc.).
-6. Choose the source and method of follow-up (e.g., Email, Phone, etc.).
-7. Enter notes related to the follow-up activities.
+Fill out the details of the initial contact first: what type of contact it was, when it happened, and how the lead reached you. Then record the lead's contact information and assign the agent responsible. After each follow-up, complete the follow-up fields and add a note. Keep one entry per contact session, or use the follow-up section to extend a single lead's record over time.
 
 ## Field-by-Field Explanation
 
-* **Initial Contact** (1) (Text, Required: False): Enter the initial contact details, including the contact type and date.
-* **Contact Type** (2) (Select One, Required: False): Select the type of contact (e.g., First Contact, Re-Opening Contact, etc.).
-* **First Contact Date** (3) (Date, Required: False): Enter the date of the first contact if applicable.
-* **Contact Frequency** (4) (Select One, Required: False): Choose the frequency of contact (e.g., Daily, Weekly, etc.).
-* **First Contact Source** (5) (Select One, Required: False): Select the source of the first contact (e.g., Email, Phone, etc.).
-* **Phone Number** (6) (Text, Required: False): Enter the contact person's phone number.
-* **Email** (7) (Email, Required: False): Enter the contact person's email address.
-* **Contact Method** (8) (Select One, Required: False): Select the method of contact (e.g., Voice, Email, etc.).
-* **Lead Source** (9) (Select One, Required: False): Select the source of the lead (e.g., Realtor Website, Realtor Social Media, etc.).
-* **Agent Name** (10) (Text, Required: False): Enter the realtor's name.
-* **Agent Email** (11) (Email, Required: False): Enter the realtor's email address.
-* **Agent Phone Number** (12) (Text, Required: False): Enter the realtor's phone number.
-* **Contact Person** (13) (Text, Required: False): Enter the contact person's name.
-* **Contact Person Phone Number** (14) (Text, Required: False): Enter the contact person's phone number.
-* **Agent Note** (15) (Text, Required: False): Enter notes related to the realtor's interactions with the client.
-* **Contact Note** (16) (Text, Required: False): Enter notes related to the contact activities.
-* **Realtor Note** (17) (Text, Required: False): Enter notes related to the realtor's interactions with the client.
-* **Follow-up Type** (18) (Select One, Required: False): Select the follow-up type (e.g., First Follow-up, Second Follow-up, etc.).
-* **Follow-up Frequency** (19) (Select One, Required: False): Choose the follow-up frequency (e.g., Weekly, Monthly, etc.).
-* **Follow-up Source** (20) (Select One, Required: False): Select the source of follow-up (e.g., Email, Phone, etc.).
-* **Follow-up Method** (21) (Select One, Required: False): Select the method of follow-up (e.g., Voice, Email, etc.).
-* **Follow-up Source** (22) (Select One, Required: False): Select the source of follow-up (e.g., Realtor Website, Realtor Social Media, etc.).
-* **Follow-up Person** (23) (Text, Required: False): Enter the follow-up person's name.
-* **Follow-up Person Phone Number** (24) (Text, Required: False): Enter the follow-up person's phone number.
-* **Follow-up Note** (25) (Text, Required: False): Enter notes related to follow-up activities.
+- **Initial Contact**: Name or short description of the person making first contact.
+- **Contact Type**: Whether this was a first contact, a re-opening of an old relationship, a referral, or a phone call.
+- **First Contact Date**: The date the first contact was made.
+- **Contact Frequency**: How often this contact would like to be reached (Daily, Weekly, Monthly, Quarterly, or Never).
+- **Source of First Contact**: The channel the lead first came through (Email, Phone, Referral, Online Ad, or Print Ad).
+- **Phone Number**: The lead's phone number.
+- **Email**: The lead's email address.
+- **Contact Method**: How this contact prefers to be reached — by voice, email, or text.
+- **Lead Source**: Where this lead originated (Realtor Website, Social Media, Realtor Email, Email Blaster, Email Template, Print Ad, or Online Ad).
+- **Agent Name / Agent Email / Agent Phone Number**: The realtor handling this client.
+- **Contact Person / Contact Person Phone Number**: The main point of contact and their phone number.
+- **Agent Note / Realtor Note**: Internal notes on the agent's or realtor's interactions with the client.
+- **Contact Note**: Notes captured from the contact itself.
+- **Follow-up Type**: Which follow-up this is (First, Second, Third, or Never Follow-up).
+- **Follow-up Frequency**: How often follow-ups should happen (Weekly, Monthly, Quarterly, or Never).
+- **Source of Follow-up / Follow-up Source**: The channel or origin of the follow-up contact.
+- **Follow-up Method**: How the follow-up was made — by voice, email, or text.
+- **Follow-up Person / Follow-up Person Phone Number**: Who made the follow-up and their phone number.
+- **Follow-up Note**: Notes from the follow-up conversation.
 
 ## Tips
-* Make sure to enter accurate and relevant information for each field.
-* Review and update the form regularly to ensure that all fields are up-to-date and accurate.
-* Use the form as a reference guide to track and document real estate transactions.
-* If you're unsure about any field, refer to the form instructions or consult with a realtor or team member.
+
+- Record the contact date the moment it happens so the timeline stays accurate.
+- Keep notes factual and specific — this record may be referenced later when the lead is ready to move forward.
+- If a lead asks not to be contacted, set Contact Frequency or Follow-up Type to "Never" and note it, so you don't reach out again by accident.
+
+## Before Publishing
+
+- This form collects personal contact information (names, phone numbers, email addresses) and records of business interactions. Before sharing it, confirm you have a privacy notice explaining how you store and use this data, and that you comply with applicable data-protection and marketing-consent rules in your area.
+- If you use it to track leads for outbound marketing, remember that contacting leads who have opted out — or who haven't consented — may violate local telemarketing and anti-spam rules.
+- Do not treat this record as a client representation agreement. A separate, signed agency agreement is still required before you represent a buyer or seller.
+- The follow-up frequency and contact preferences fields are recorded for the agent's internal use; make sure only authorized staff can view or edit this contact log.

@@ -4,37 +4,68 @@ inputSchema:
     title: Product Innovation Showcase RSVP
     pages:
     - id: 1
-      name: rsvp_first_name
+      name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it should appear on your event badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: rsvp_last_name
+      name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it should appear on your event badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: rsvp_email
-      label: Email
-      hint: null
+      name: email
+      label: Email Address
+      hint: We use this to send your event confirmation and any updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: rsvp_phone
-      label: Phone
-      hint: Optional
+      name: phone
+      label: Phone Number
+      hint: Optional. We only call if we need to reach you about the event.
       type: text
       options: []
       required: false
     - id: 5
+      name: company
+      label: Company or Organization
+      hint: Optional. List the company or organization you represent.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: job_title
+      label: Job Title
+      hint: Optional. Your role within your organization.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: attendance
+      label: Will You Attend?
+      hint: Let us know if you plan to join the showcase.
+      type: select_one
+      options:
+      - Yes, I Will Attend
+      - Maybe
+      - No, I Cannot Attend
+      required: true
+    - id: 8
+      name: guests
+      label: Number of Guests
+      hint: Optional. Enter how many additional guests you are bringing, if any.
+      type: number
+      options: []
+      required: false
+    - id: 9
       name: session_interests
       label: Session Interests
-      hint: null
+      hint: Select the topics or sessions you are most interested in.
       type: select_multiple
       options:
       - Machine Learning
@@ -42,53 +73,39 @@ inputSchema:
       - Data Science
       - Computer Vision
       - Robotics
-      required: false
-    - id: 6
-      name: rsvp_session_time
-      label: Session Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: rsvp_special_requirements
-      label: Special Requirements
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: rsvp_session_interests_comments
-      label: Session Interests Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: rsvp_session_preferences
-      label: Session Preferences
-      hint: null
-      type: note
-      options: []
+      - Product Design
+      - Other
       required: false
     - id: 10
-      name: rsvp_session_date
-      label: Session Date
-      hint: null
+      name: preferred_session
+      label: Preferred Session
+      hint: Optional. Select which showcase session you plan to attend.
+      type: select_one
+      options:
+      - Keynote Address
+      - Product Demo
+      - Panel Discussion
+      - Networking Hour
+      - All Sessions
+      required: false
+    - id: 11
+      name: session_date
+      label: Preferred Session Date
+      hint: Optional. Select the showcase date you plan to attend.
       type: date
       options: []
       required: false
-    - id: 11
-      name: rsvp_session_time
-      label: Session Time
-      hint: null
+    - id: 12
+      name: session_time
+      label: Preferred Session Time
+      hint: Optional. Select the time slot that works best for you.
       type: time
       options: []
       required: false
-    - id: 12
-      name: rsvp_session_location
-      label: Session Location
-      hint: null
+    - id: 13
+      name: session_location
+      label: Preferred Location
+      hint: Optional. Select the city where you plan to attend.
       type: select_one
       options:
       - New York
@@ -97,94 +114,43 @@ inputSchema:
       - Boston
       - Dallas
       required: false
-    - id: 13
-      name: rsvp_session_preferences_comments
-      label: Session Preferences Comments
-      hint: null
+    - id: 14
+      name: dietary_restrictions
+      label: Dietary Restrictions
+      hint: Optional. Tell us about any food allergies or dietary needs so we can accommodate you.
       type: text
       options: []
       required: false
-    - id: 14
-      name: rsvp_dietary_restrictions
-      label: Dietary Restrictions
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 15
-      name: rsvp_other
-      label: Other
-      hint: Optional
+      name: accessibility_needs
+      label: Accessibility or Special Requirements
+      hint: Optional. Let us know about any accessibility needs or other accommodations.
       type: text
       options: []
       required: false
     - id: 16
-      name: rsvp_additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
+      name: how_heard
+      label: How Did You Hear About the Showcase?
+      hint: Optional. Helps us understand which invitations worked.
+      type: select_one
+      options:
+      - Colleague
+      - Social Media
+      - Email Invitation
+      - Website
+      - Other
       required: false
     - id: 17
-      name: rsvp_dietary_restrictions_notes
-      label: Dietary Restrictions Notes
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else the event team should know.
+      type: text
       options: []
       required: false
     - id: 18
-      name: rsvp_dietary_restrictions_comments
-      label: Dietary Restrictions Comments
-      hint: null
-      type: text
+      name: rsvp_date
+      label: RSVP Date
+      hint: Enter today's date. This records when you submitted your RSVP.
+      type: date
       options: []
-      required: false
-    - id: 19
-      name: rsvp_other_notes
-      label: Other Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: rsvp_other_comments
-      label: Other Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: rsvp_additional_notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: rsvp_session_date_comments
-      label: Session Date Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: rsvp_session_time_comments
-      label: Session Time Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: rsvp_session_location_comments
-      label: Session Location Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: rsvp_session_preferences_comments
-      label: Session Preferences Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

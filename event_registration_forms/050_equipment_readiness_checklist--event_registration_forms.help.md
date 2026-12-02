@@ -1,61 +1,35 @@
-<thinking>
-
-Before diving into the help guide, I'd like to ensure that I understand the form's purpose and relevance. The form's title "equipment_readiness_checklist" suggests it's designed to check the readiness of equipment for some sort of maintenance or service. Upon reviewing the form's fields, I see that it includes various equipment attributes like status, type, and maintenance history, which further supports this assumption. However, I'm not entirely sure what kind of service this form is intended for (e.g., maintenance, repair, or replacement). If the purpose of this form is to assess equipment readiness for any specific maintenance or service, I'd like to confirm it to provide an accurate help guide.
-
-Assuming this form is for a general equipment readiness check for maintenance purposes, I'll proceed to create the help guide.
-
-# equipment_readiness_checklist - Help Guide
+# Equipment Readiness Checklist - Help Guide
 ## Purpose
-
-This form is designed to assess the readiness of equipment for maintenance purposes. It helps to gather information about the current status, history, and schedule of equipment maintenance to ensure that equipment is properly serviced and updated.
+The Equipment Readiness Checklist is used by event staff or a facilities coordinator to confirm that each piece of equipment is in a usable condition before an event. It captures identifying details such as the name, asset tag, and storage location, and records the operator's judgment of condition plus any maintenance dates. It ends with a decision on whether the item is ready to use for the upcoming event and what follow-up actions are needed if it is not.
 
 ## How To Complete This Form
-
-1. Review the form carefully and ensure you have the necessary information before proceeding.
-2. Select the status of the equipment from the dropdown list for "Equipment Status".
-3. Enter the type of equipment in the "Equipment Type" field.
-4. Enter the last service date in the "Last Service Date" field.
-5. Enter the last service due date in the "Last Service Due Date" field.
-6. Select the maintenance status of the equipment from the dropdown list for "Maintenance Status".
-7. Enter the next service frequency in the "Next Service Frequency" field.
-8. Enter the equipment ID, asset tag, manufacturer, model number, and serial number in their respective fields.
-9. Indicate whether the equipment is located in the same location ("Yes" or "No") in the "Location" field.
-10. Enter any maintenance notes in the "Maintenance Notes" field.
-11. Enter the last service cost and next service cost in their respective fields.
-12. Select the condition of the equipment from the dropdown list for "Equipment Condition".
-13. Enter the equipment status history in the "Equipment Status History" field.
-14. Enter any maintenance history in the "Maintenance History" field.
-15. Enter the maintenance schedule in the "Maintenance Schedule" field.
-16. Enter the next service date in the "Next Service Date" field.
-17. Enter the next service frequency in the "Next Service Frequency" field.
-18. Enter any additional notes in the "Notes" field.
-19. Enter any service history in the "Service History" field.
-20. Enter the total service cost and usage count in their respective fields.
+1. Enter the equipment name and, if available, its Equipment ID and asset tag.
+2. Indicate where the equipment is stored or assigned.
+3. Optionally add the manufacturer, model, and notes about service dates and maintenance.
+4. Select the current equipment condition, and add any maintenance notes.
+5. Enter your name and the date the check was performed.
+6. Decide whether the equipment is ready for this event, and describe any follow up that is still needed.
+7. Add any additional notes and click "Submit".
 
 ## Field-by-Field Explanation
+- **Equipment Name** (text, required): A plain-English name identifying the item.
+- **Equipment ID** (text, optional): The tracking number used on your asset inventory.
+- **Asset Tag** (text, optional): The barcode or tag reference on the physical item.
+- **Storage or Assignment Location** (text, required): Where the equipment is kept or used.
+- **Manufacturer** (text, optional): Who made the equipment, useful for repair orders.
+- **Model Number** (text, optional): Model reference for service lookup.
+- **Equipment Condition** (select_one, required): Your observed condition from Good to Not Working.
+- **Last Service Date** (date, optional): Last time the item was serviced.
+- **Next Service Date** (date, optional): When the next scheduled service is due.
+- **Maintenance Notes** (text, optional): Notes on repairs or known issues.
+- **Checked By** (text, required): Who completed the readiness check.
+- **Check Date** (date, required): When the check was done.
+- **Ready for Use This Event** (select_one, required): The overall go/no-go call.
+- **Required Follow Up** (text, optional): Details needed when "With Follow Up" is selected.
+- **Additional Notes** (text, optional): Anything else the event or maintenance teams should know.
 
-* **Equipment Status**: Select the current status of the equipment from the dropdown list.
-* **Equipment Type**: Enter the type of equipment (e.g., machine, vehicle, etc.).
-* **Last Service Date**: Enter the date when the equipment was last serviced.
-* **Last Service Due Date**: Enter the date when the equipment is due for its next service.
-* **Maintenance Status**: Select the maintenance status of the equipment from the dropdown list.
-* **Next Service Frequency**: Enter the frequency of the next service (e.g., daily, weekly, monthly, etc.).
-* **Equipment ID**: Enter a unique identifier for the equipment.
-* **Asset Tag**: Enter the asset tag of the equipment.
-* **Manufacturer**: Enter the manufacturer of the equipment.
-* **Model Number**: Enter the model number of the equipment.
-* **Serial Number**: Enter the serial number of the equipment.
-* **Location**: Indicate whether the equipment is located in the same location ("Yes" or "No").
-* **Maintenance Notes**: Enter any notes about the maintenance of the equipment.
-* **Last Service Cost**: Enter the cost of the last service.
-* **Next Service Cost**: Enter the estimated cost of the next service.
-* **Equipment Condition**: Select the condition of the equipment from the dropdown list.
-* **Equipment Status History**: Enter the history of the equipment status changes.
-* **Maintenance History**: Enter any maintenance history of the equipment.
-* **Maintenance Schedule**: Enter the schedule of the maintenance of the equipment.
-* **Next Service Date**: Enter the date of the next service.
-* **Next Service Frequency**: Enter the frequency of the next service.
-* **Notes**: Enter any additional notes about the equipment.
-* **Service History**: Enter the history of the services performed on the equipment.
-* **Total Service Cost**: Enter the total cost of the services performed on the equipment.
-* **Usage Count**: Enter the count of the usage of the equipment.
+## Before Publishing
+- Confirm which equipment assets your team needs to check for a typical event, and keep the location and ID options aligned with your asset inventory so the collected data maps to real records.
+- Review your operational safety policy; this checklist records an operator's condition assessment and does not replace an engineer or qualified inspector's sign-off for safety-critical equipment.
+- Clarify with the maintenance team how items marked "With Follow Up" get assigned, so the follow up field is not leaving the item unusable at the event.
+- Decide whether check results should be exported to works orders; if so, align the Equipment ID format with your maintenance system.

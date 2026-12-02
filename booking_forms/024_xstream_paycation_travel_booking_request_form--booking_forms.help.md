@@ -1,36 +1,32 @@
-# xstream_paycation_travel_booking_request_form - Help Guide
+# Travel Booking Request Form — Help Guide
 
 ## Purpose
-The xstream_paycation_travel_booking_request_form is a form used to request travel bookings, providing a platform for users to enter their travel preferences and requirements.
+
+This form collects a travel booking request so an agent can research and quote options for you. It is used by individual travelers or group organizers who want help finding flights, lodging, or packages, and by the booking team who needs destination, dates, party size, and contact details to prepare an itinerary.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
 
-1. Fill out the required fields as indicated by the asterisk (*) symbol.
-2. Enter your travel date in the format MM/DD/YY (month/day/year).
-3. Select the destination of your travel from the available options (if any).
-4. Enter the duration of your stay in numerical format (e.g., 3 for 3 days).
-5. Choose whether you have a 'Yes' or 'No' answer for the type of travel (e.g., business, leisure).
-6. Enter your expected arrival time.
-7. Indicate whether you will be traveling with 'Yes' or 'No' people.
-8. Provide the name and contact information of the person you'd like to be the contact person.
-9. Enter your phone number.
-10. Enter your email address.
-11. If you have any special requests, enter them in the text field.
+1. Enter your name, email, and phone so the agent can follow up with your quote.
+2. Tell us where you want to go and your departure and return dates.
+3. Choose the trip type and how many people are traveling, then add a budget range if you have one.
+4. Include any special requests — such as wheelchair access, dietary needs, or baggage — and submit.
 
 ## Field-by-Field Explanation
-* **booking_date** (`booking_date`, date, required: false): Enter the date of your travel in the format MM/DD/YY.
-* **travel_destination** (`travel_destination`, text, required: false): Type in the destination of your travel.
-* **travel_duration** (`travel_duration`, number, required: false): Enter the duration of your stay in numerical format (e.g., 3 for 3 days).
-* **travel_type** (`travel_type`, select_one, required: false): Choose 'Yes' or 'No' for the type of travel (e.g., business, leisure).
-* **arrival_time** (`arrival_time`, time, required: false): Enter your expected arrival time.
-* **travelers** (`travelers`, select_multiple, required: false): Indicate whether you are traveling with people, choosing 'Yes' or 'No'.
-* **contact_person** (`contact_person`, text, required: false): Enter the name of the person you'd like to be the contact person.
-* **phone_number** (`phone_number`, text, required: false): Enter your phone number.
-* **email_address** (`email_address`, email, required: false): Enter your email address.
-* **special_requests** (`special_requests`, text, required: false): If you have any special requests, enter them in this field.
 
-## Tips
-- Please fill out the form accurately and completely to ensure that your travel request is processed correctly.
-- If you have any special requests, be as detailed as possible to help us better serve you.
-- If you are unsure about any field, refer to the above explanations or contact us for assistance.
+* **Full Name** (`traveler_name`, text, required): Your name as on your ID or passport.
+* **Email Address** (`email_address`, email, required): For your itinerary, confirmations, and updates.
+* **Phone Number** (`phone_number`, text, required): Best number for quick questions about availability.
+* **Destination** (`travel_destination`, text, required): City, region, or country you plan to visit.
+* **Departure Date** (`departure_date`, date, required): Your planned departure day.
+* **Return Date** (`return_date`, date, optional): Leave blank for one-way travel.
+* **Trip Type** (`travel_type`, select_one, required): Leisure, business, family visit, group tour, or other.
+* **Number of Travelers** (`number_of_travelers`, number, required): Total in the party including yourself.
+* **Budget Range** (`budget_range`, select_one, optional): Helps the agent filter options. Choose Flexible if you just want a quote.
+* **Special Requests** (`special_requests`, text, optional): Anything that affects the booking — accessibility, meals, seating preferences, baggage, or timing.
+
+## Before Publishing
+
+* **This is a request, not a confirmed booking.** Make clear that submission does not hold a reservation or price — an agent will confirm availability and pricing before any purchase. State your typical response time.
+* **Remove branding you do not need.** The original title referenced a past affiliate program ("Xstream Paycation"). If that branding does not apply to your agency, the neutral title above is ready to use; if it does, replace it and clarify the relationship.
+* **Handle contact data carefully.** You collect email and phone for itinerary delivery. Explain who receives the data, how long you retain it, and that prices and availability change until ticketed or booked.
+* **Add booking-specific policies.** Before going live, add links to your terms, cancellation and refund policy, and travel-insurance information so requesters understand next steps and costs.

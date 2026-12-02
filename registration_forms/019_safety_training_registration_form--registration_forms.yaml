@@ -4,54 +4,92 @@ inputSchema:
     title: Safety Training Registration Form
     pages:
     - id: 1
-      name: registration_form
-      label: registration_form
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Full name of the person attending the training.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_information
-      label: participant_information
-      hint: null
+      name: participant_email
+      label: Email
+      hint: Email for your registration confirmation and any course materials.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: participant_phone
+      label: Phone Number
+      hint: Phone number in case the training schedule changes.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: program_choice
-      label: program_choice
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
       required: false
     - id: 4
-      name: training_date
-      label: training_date
-      hint: null
-      type: date
+      name: department
+      label: Department or Team
+      hint: Department or team you belong to, if registrations are tracked by department.
+      type: text
       options: []
       required: false
     - id: 5
-      name: training_time
-      label: training_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: location
-      label: location
-      hint: null
+      name: manager_name
+      label: Supervisor or Manager
+      hint: Name of your supervisor, if your organization requires approval before attending.
       type: text
       options: []
       required: false
+    - id: 6
+      name: program_choice
+      label: Training Session
+      hint: Which safety training you are registering for.
+      type: select_one
+      options:
+      - General Workplace Safety
+      - Fire Safety and Evacuation
+      - First Aid and CPR
+      - Personal Protective Equipment
+      - Hazard Communication
+      - Other
+      required: true
     - id: 7
+      name: training_date
+      label: Training Date
+      hint: The date the training session is held or your preferred date.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: training_time
+      label: Training Time
+      hint: The time the training session starts.
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: location
+      label: Training Location
+      hint: Room, site, or venue where the training takes place.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: accommodations
+      label: Special Accommodations
+      hint: Anything the trainer should know, such as accessibility needs or language preference.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: comments
-      label: comments
-      hint: null
+      label: Additional Comments
+      hint: Any questions or notes for the training coordinator.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: participation_notice
+      label: Participation Notice
+      hint: By registering, you confirm you are able to take part in the activities this training may include.
       type: note
       options: []
       required: false

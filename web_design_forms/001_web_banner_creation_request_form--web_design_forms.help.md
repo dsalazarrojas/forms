@@ -1,59 +1,34 @@
 # Web Banner Creation Request Form - Help Guide
 ## Purpose
-This form is used to request the creation of a web banner with specific details and options.
+The Web Banner Creation Request Form lets your team request a web banner from the design team with all the details in one place. It collects the banner text, size, format, colors, fonts, and deadline so the designer can produce the asset without follow-up questions. Use it for any web or mobile ad banner, from leaderboards to social media rectangles.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the title of the banner you want to create.
-2. Select the type of banner you need.
-3. Choose the size of the banner.
-4. Select the color scheme for the banner.
-5. Choose the font scheme for the banner.
-6. Enter a brief description of the banner.
-7. Set the deadline for the banner.
-8. Upload the banner image.
-9. Select the options for submission.
-10. Provide any additional comments about the banner.
-11. Enter your contact email and phone number.
-12. Choose whether to use your email and phone number.
-13. Enter the time for the banner creation.
-14. Enter any notes about the banner.
-15. Select the assigned tool for the banner creation.
-16. Enter the category for the banner.
-17. Enter a brief description of the banner.
-18. Enter the output file for the banner.
-19. (Optional) Enter any additional comments about the form.
-20. (Optional) Enter the form ID and the person assigned to the banner.
+1. Give the banner a short name for tracking.
+2. Enter your name and contact details so the design team can reach you.
+3. Select the banner size or sizes you need, or choose "Not Sure" for guidance.
+4. Choose the banner format, color scheme, and font preferences.
+5. Paste the text you want displayed and add the call-to-action and destination URL.
+6. Provide the filename or URL of any image or logo to use.
+7. Set the deadline and add any other notes, then submit.
 
 ## Field-by-Field Explanation
-* **Title** (`1`, `text`, required): Enter a brief title for the banner.
-* **Form Type** (`2`, `select_one`, required): Select the type of banner you need (e.g., Banner).
-* **Banner Size** (`3`, `select_multiple`, required): Choose the size of the banner (e.g., Small, Medium, Large).
-* **Color Scheme** (`4`, `select_one`, required): Select the color scheme for the banner (e.g., Blue, Red, Green).
-* **Font Scheme** (`5`, `select_multiple`, required): Choose the font scheme for the banner (e.g., Arial, Helvetica, Times New Roman).
-* **Description** (`6`, `text`, required): Enter a brief description of the banner.
-* **Deadline** (`7`, `date`, required): Set the deadline for the banner creation.
-* **Banner Image** (`8`, `text`, required): Upload or enter the banner image.
-* **Submit** (`9`, `select_one`, required): Select the options for submission (e.g., Submit).
-* **Additional Comments** (`10`, `select_multiple`, optional): Enter any additional comments about the banner.
-* **Email** (`12`, `email`, required): Enter your contact email.
-* **Phone** (`13`, `text`, required): Enter your contact phone number.
-* **Use Email/Phone** (`14`, `select_one`, optional): Choose whether to use your email and phone number.
-* **Time** (`15`, `time`, required): Enter the time for the banner creation.
-* **Notes** (`16`, `note`, optional): Enter any notes about the banner.
-* **Assigned Tool** (`17`, `text`, required): Select the assigned tool for the banner creation.
-* **Category** (`18`, `text`, required): Enter the category for the banner.
-* **Description** (`19`, `text`, required): Enter a brief description of the banner.
-* **Output File** (`20`, `text`, required): Enter the output file for the banner.
-* **Form ID** (`21`, `text`, optional): (Optional) Enter the form ID.
-* **Assigned To** (`22`, `text`, optional): (Optional) Enter the person assigned to the banner.
-* **Assigned User** (`23`, `text`, optional): (Optional) Enter the person assigned to the banner.
-* **Form Comments** (`24`, `text`, optional): (Optional) Enter any comments about the banner.
-* **Form Notes** (`25`, `text`, optional): (Optional) Enter any notes about the form.
+* **Banner Name** (`form_data`, text, required): Give the banner a short tracking name, such as "Summer Sale Leaderboard".
+* **Your Name** (`requester_name`, text, required): Enter your full name.
+* **Your Email** (`email`, email, required): Enter the email for confirmation and design updates.
+* **Your Phone Number** (`phone`, text, optional): Enter a phone number if you want to be reachable by phone.
+* **Banner Size** (`banner_size`, select_multiple, required): Select the standard ad size or sizes you need.
+* **Banner Type** (`banner_type`, select_one, required): Select the delivery format, such as static image or HTML5.
+* **Color Scheme** (`color_scheme`, select_one, required): Select the colors for the design, or "Use My Brand Colors".
+* **Font Preference** (`font_scheme`, select_multiple, optional): Select preferred fonts, or "No Preference".
+* **Banner Text** (`description`, text, required): Paste the text or message to display on the banner.
+* **Call-to-Action Text** (`call_to_action`, text, optional): Enter button or link text such as "Shop Now".
+* **Destination URL** (`destination_url`, text, optional): Enter the address the banner opens when clicked.
+* **Image or Logo File** (`banner_image`, text, optional): Provide the filename or URL of any image or logo to use.
+* **Deadline** (`deadline`, date, required): Select the date the finished banner is needed.
+* **Additional Notes** (`note`, note, optional): Add brand guidelines, animation notes, or any other requirements.
 
-## Tips
-* Make sure to complete all required fields before submitting the form.
-* Double-check your information for accuracy.
-* Ensure that the banner details are clear and concise.
-* Use the provided examples to guide your selections.
-* If you have any questions or need further assistance, contact the assigned person or tool.
+## Before Publishing
+- Confirm the **Banner Size** and **Banner Type** options match the placements your team actually delivers, so requesters don't choose sizes the design team can't produce.
+- If the banner will run in paid ad platforms, check that the standard sizes listed here match the platform's accepted dimensions; some sizes (for example, 970x90 Billboard) are platform-specific.
+- Let requesters know the turnaround time that applies to the Deadline field so the design team can plan workload.
+- This form collects the banner requirements only — it does not automatically generate, host, or publish the banner.

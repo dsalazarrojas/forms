@@ -1,77 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: vendor_invoice_submission_form
+    title: Vendor Invoice Submission Form
     pages:
     - id: 1
       name: vendor_name
-      label: Vendors Name
-      hint: null
+      label: Vendor Contact Name
+      hint: Full name of the person submitting this invoice on behalf of the vendor.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: vendor_company_name
       label: Vendor Company Name
-      hint: null
+      hint: Legal business name as it appears on the invoice and purchase order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address
-      label: Address
-      hint: null
+      name: vendor_address
+      label: Vendor Address
+      hint: Remittance address where payment should be sent.
       type: text
       options: []
       required: false
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Vendor Email Address
+      hint: Email for payment status updates and questions about this invoice.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone_number
-      label: Phone Number
-      hint: null
+      label: Vendor Phone Number
+      hint: Phone number for invoice-related follow-up, including country code if outside the US.
       type: text
       options: []
       required: false
     - id: 6
-      name: invoice_date
-      label: Invoice Date
-      hint: null
-      type: date
+      name: invoice_number
+      label: Invoice Number
+      hint: Unique number from the vendor's invoice. Check for duplicates before submitting.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: invoice_total
-      label: Invoice Total
-      hint: null
-      type: number
+      name: purchase_order_number
+      label: Purchase Order Number
+      hint: PO number this invoice references, if applicable. Leave blank if the work was not PO-based.
+      type: text
       options: []
       required: false
     - id: 8
-      name: assigned_users
-      label: Assigned User
-      hint: null
+      name: invoice_date
+      label: Invoice Date
+      hint: Date shown on the invoice itself (MM/DD/YYYY), not the date you are submitting this form.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: invoice_total
+      label: Invoice Total
+      hint: Total amount due including tax and fees, in numbers only (e.g., 2450.00).
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: currency
+      label: Currency
+      hint: Currency for the total above.
       type: select_one
       options:
-      - chatjimmy
-      - chat jim
-      required: false
-    - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      - USD
+      - EUR
+      - GBP
+      - CAD
+      - Other — Specify in Description
+      required: true
+    - id: 11
+      name: description_of_goods
+      label: Description of Goods or Services
+      hint: Brief description of what was delivered — items, quantities, service period, or project reference.
+      type: text
       options: []
-      required: false
-    - id: 10
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: time
+      required: true
+    - id: 12
+      name: notes
+      label: Additional Notes
+      hint: Payment instructions, early-payment discount terms, or anything the approver should know. Do not include bank account numbers here.
+      type: text
       options: []
       required: false

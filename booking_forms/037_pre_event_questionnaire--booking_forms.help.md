@@ -1,37 +1,22 @@
-# pre_event_questionnaire - Help Guide
+# Pre-Event Questionnaire - Help Guide
+
 ## Purpose
-The pre_event_questionnaire is a form used to collect essential details about an event to share with attendees and other stakeholders.
+This questionnaire helps event organizers share key details with speakers, vendors, and attendees before the event. It is used by the organizing team to provide the event title, date, location, expected attendance, and goals, and to capture expectations for keynote sessions. The responses guide scheduling, venue setup, and content planning.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Start by filling out the first page, **event_details**.
-2. In **event_details**, provide a brief description of the event.
-3. Move to the **attendee_details** page, and provide a count of the expected number of attendees.
-4. Continue to the **event_details** page to fill out the expected **event_duration**, **event_format**, and **event_content**.
-5. Move to the **speaker_details** page, and enter the name and brief bio of the speaker(s).
-6. Proceed to the **event_location** page, and enter the location of the event.
-7. Fill out the **event_start_time** and **event_end_time** on the respective pages.
-8. Finally, enter a brief description of the event in the **event_description** field.
+Enter the organizer's name and email, then provide the event title, date, and location. Add the expected attendee count and any speaker details you have. Select what you expect from the keynote and choose a preferred session format, then describe the event's goals in the final field.
 
 ## Field-by-Field Explanation
-- **Event Details** (`event_details`, text, required/optional): Describe the event in a few words.
-  - Enter a brief description of the event.
-- **Attendees Details** (`attendee_details`, text, required/optional): Enter the expected number of attendees.
-  - Enter the number of attendees expected.
-- **Event Details** (`event_details`, text, required/optional): Describe the event format and duration.
-  - Enter the expected duration and format of the event.
-- **Speaker Details** (`speaker_details`, text, required/optional): Enter the speaker's name and bio.
-  - Enter the name and brief bio of the speaker.
-- **Location** (`event_location`, text, required/optional): Enter the location of the event.
-  - Enter the physical location of the event.
-- **Event Start Time** (`event_start_time`, time, required/optional): Enter the start time of the event.
-  - Enter the start time of the event.
-- **Event End Time** (`event_end_time`, time, required/optional): Enter the end time of the event.
-  - Enter the end time of the event.
-- **Event Duration** (`event_duration`, text, required/optional): Describe the expected event duration.
-  - Enter the expected duration of the event.
-- **Event Description** (`event_description`, text, required/optional): Enter a brief description of the event.
-  - Enter a brief description of the event.
+* **Organizer Full Name**: Person filling out this questionnaire. Required.
+* **Organizer Email**: For follow-up questions. Required.
+* **Event Title**: Name of the upcoming event. Required.
+* **Event Date**: Primary date of the event. Required.
+* **Event Location**: Venue name and city. Required.
+* **Expected Number of Attendees**: Approximate headcount.
+* **Speaker or Keynote Details**: Names and short backgrounds of confirmed speakers.
+* **What Do You Expect From the Keynote?**: Inspiring Opening, Industry Insights, Practical Takeaways, Audience Q&A, or Networking.
+* **Preferred Session Format**: In-Person, Virtual, or Hybrid.
+* **Event Goals and Description**: What a successful event looks like.
 
-Note: The fields marked as optional may not be required to be filled out, but they are recommended for a more detailed and informative pre-event questionnaire.
+## Before publishing
+Keep organizer and attendee contact details private and handle them under your privacy policy — do not publish identifiable information without consent. This questionnaire gathers planning inputs, not commitments; do not present estimated attendance or speaker lists as confirmed. If the event involves minors, paid tickets, or contractual speakers, ensure proper consent, ticketing terms, and speaker agreements are handled outside this form. Verify venue, date, and capacity details before sharing publicly.

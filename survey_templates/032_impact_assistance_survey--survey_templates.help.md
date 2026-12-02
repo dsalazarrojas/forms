@@ -1,37 +1,37 @@
-<thinking>
-**Impact Assistance Survey - Help Guide**
+# Impact Assistance Survey
 
-This guide will explain the purpose and process of completing the Impact Assistance Survey. Please carefully read through each section to ensure you understand the survey's purpose, how to complete it, and what each field is intended to represent.
+## Purpose
 
-Before starting the survey, please note that it's designed to collect information about the impact of various outcomes on a specific set of participants. This survey is used to gather data for research purposes.
+This survey collects feedback from people who received assistance — such as housing, food, financial, or employment support — about how that assistance affected their lives. Program staff and case workers use your answers to understand what worked, what didn't, and how their support can be improved. The form gathers your contact information, the type of assistance you received, and your own assessment of the outcomes you experienced.
 
-**Purpose**
-The Impact Assistance Survey is a tool designed to collect data on the outcomes of a specific intervention or program. The survey aims to measure the effects of these outcomes on participants, providing valuable insights for researchers, administrators, and policymakers.
+## How to Complete This Form
 
-**How To Complete This Form**
+1. Enter your contact details so the program team can follow up with you if needed.
+2. Select the type of assistance you received and the date you received it.
+3. Choose the outcomes you experienced and describe their impact in your own words.
+4. Review your answers for accuracy before submitting.
 
-To complete the Impact Assistance Survey, follow these steps:
+## Field-by-Field Guide
 
-1. Select the relevant sections and questions that apply to your experience or situation.
-2. Answer each question thoroughly and accurately, providing as much detail as possible.
-3. Review your responses for completeness and consistency before submitting the survey.
+* **Participant Information** (text, required): Enter your name, email address, and any other contact details so the team can reach you about your responses.
+* **Type of Assistance Received** (single choice, required): Select the kind of assistance you received. Choose the option that best matches your situation.
+* **Date Assistance Was Received** (date, required): Enter the date you received the assistance.
+* **Organization That Provided Assistance** (text, optional): Enter the name of the organization, program, or case worker who provided the assistance.
+* **Outcomes Experienced** (multiple choice, required): Select all outcomes that apply to your situation after receiving the assistance.
+* **Describe the Impact on Your Situation** (text, required): In your own words, explain how the assistance changed your day-to-day life. Specific examples are most helpful.
+* **Overall Impact Rating** (number, optional): Rate the overall impact of the assistance on your life from 1 (no impact) to 5 (major impact).
+* **Would You Recommend This Program?** (single choice, required): Tell us whether you would recommend this program to others in a similar situation.
+* **Additional Comments** (text, optional): Add anything else you would like the program team to know.
 
-**Field-by-Field Explanation**
+## Tips
 
-* **participant_information**: This section collects basic information about the participant, including their name, email address, and other relevant details. 
-  - **participant_information** (text, required): Please provide your name and any other relevant contact information.
-* **aid_outcomes_1**: This question asks about the specific outcomes related to your experience or situation. 
-  - **aid_outcomes_1** (text, required): Describe the outcome in as much detail as possible.
-* **aid_outcomes_2**: This question is similar to the previous one and is also required. 
-  - **aid_outcomes_2** (text, required): Again, provide detailed information about the outcome.
-* ...
-* **aid_outcomes_96**: This question is similar to the previous ones and is also required. 
-  - **aid_outcomes_96** (text, required): Provide detailed information about the outcome.
+* Answer as specifically as you can — concrete examples help program staff understand real impact.
+* You can skip any question you are not comfortable answering; only the fields marked required are mandatory.
+* Contact the survey administrator if you have questions about how your answers will be used.
 
-Note: The survey has many fields with the same label pattern, **aid_outcomes_1** to **aid_outcomes_96**. Each of these fields is similar to the previous ones and is used to collect detailed information about the outcomes related to your experience or situation. Please answer each question thoroughly and accurately, providing as much detail as possible.
+## Before Publishing
 
-**Tips**
-
-* Be as detailed as possible when answering each question.
-* If you have any questions or concerns about a particular field, please don't hesitate to contact the survey administrators for clarification.
-* Please submit the survey only once you have completed all required fields.
+* Review your assistance-type options so every program you offer appears in the dropdown — people should be able to match their own experience exactly.
+* Decide who needs contact details. If follow-up is not required, make the participant information field optional to reduce the amount of personal data you collect.
+* Tell respondents how their answers will be used (for example, program evaluation or grant reporting) before they submit.
+* Remember that this is a self-report survey. Results show what participants said, not proof that the program caused specific outcomes, so avoid stating otherwise in any reporting.

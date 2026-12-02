@@ -1,175 +1,31 @@
 # Hospitality Industry Trend Poll - Help Guide
 ## Purpose
-This guide will walk you through the Hospitality Industry Trend Poll form, which aims to gather insights on the trends and challenges faced by hospitality professionals.
+This poll gathers input from hospitality professionals about the trends and challenges shaping their business today. It asks about your role, organization type, region, current challenges, the market trends you are noticing, and how your business plans and reviews performance. The results help industry analysts and operators understand where the sector is heading.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Select your role in the hospitality industry from the options provided.
-2. Choose your region from the list of available regions.
-3. Select the type of organization you are associated with from the options provided.
-4. Identify the challenges you are currently facing in your work.
-5. Indicate the trends you are currently facing in your work.
-6. Specify the time frames for your benchmarking, reporting, and planning activities.
-7. Choose the frequency of your reporting and planning activities.
-8. Repeat the process for each page of the form, as needed.
+1. Answer each question from the perspective of your current organization and role.
+2. For the questions that say "select all that apply," choose every option that fits.
+3. For single-choice questions, pick the option that best matches your situation.
+4. Submit the form once you have reviewed your answers.
 
 ## Field-by-Field Explanation
+* **What is your role in the hospitality industry?**: Choose the option that best describes your position, such as owner, director, or operations manager.
+* **What type of organization do you work for?**: Select the kind of business you work in, such as a hotel, restaurant, or resort chain.
+* **Which region do you operate in?**: Choose the region where your main operation is based.
+* **Which challenges are you currently facing?**: Select every challenge that applies, such as staff retention, financial performance, or rising costs.
+* **Which trends are affecting your business?**: Select the trends you have noticed, such as increased competition or a shift to digital booking.
+* **How far ahead does your business typically plan?**: Pick the planning horizon that matches your usual cycle, from under a month to over a year.
+* **What area would you most like benchmark data on?**: Choose the area you would find most useful to compare against the industry, such as pricing or guest satisfaction.
+* **How often do you review business performance?**: Choose how frequently your team reviews performance data.
+* **Any additional trends or challenges you would like to share?**: Optional. Use this space for anything not covered by the questions above.
 
-* **User Role** (`user_role`): Select your role in the hospitality industry. Options include:
-	+ Account Manager
-	+ Director
-	+ Manager
-	+ Operations
-	+ Owner
-	+ Other
-* **Region** (`region`): Choose your location in the world. Options include:
-	+ Asia
-	+ Europe
-	+ Latin America
-	+ North America
-	+ Oceania
-	+ Other
-* **Organization Type** (`org_type`): Select the type of organization you are associated with. Options include:
-	+ Hotel
-	+ Restaurant
-	+ Bar or Club
-	+ Resort or Hotel Chain
-	+ Other
-* **Challenges Facing** (`challenge_face`): Identify the challenges you are currently facing in your work. Options include:
-	+ Staff Retention
-	+ Financial Performance
-	+ Guest Satisfaction
-	+ Guest Expectations
-	+ Other
-* **Trends Faced** (`trend_face`): Indicate the trends you are currently facing in your work. Options include:
-	+ Increased Competition
-	+ Reduced Guest Expectations
-	+ Shift to Digital
-	+ Other
-* **Planning Time** (`planning_time`): Specify the time frame for your planning activities. Options include:
-	+ Less than 1 month
-	+ 1-3 months
-	+ 3-6 months
-	+ 6-12 months
-	+ More than 12 months
-* **Research Area** (`research_area`): Select the area of focus for your research. Options include:
-	+ Benchmarking
-	+ Reporting
-	+ Planning
-	+ Other
-* **Benchmarking Time** (`benchmarking_time`): Indicate the time frame for your benchmarking activities. Options include:
-	+ Monthly
-	+ Quarterly
-	+ Semi-Annually
-	+ Annual
-* **Reporting Time** (`reporting_time`): Specify the time frame for your reporting activities. Options include:
-	+ Daily
-	+ Weekly
-	+ Monthly
-	+ Quarterly
-	+ Semi-Annually
-	+ Annually
-* **Planning Time** (`planning_time`): Specify the time frame for your planning activities. Options include:
-	+ Less than 1 month
-	+ 1-3 months
-	+ 3-6 months
-	+ 6-12 months
-	+ More than 12 months
-* **Reporting Frequency** (`reporting_frequency`): Choose the frequency of your reporting activities. Options include:
-	+ Daily
-	+ Weekly
-	+ Monthly
-	+ Quarterly
-	+ Semi-Annually
-	+ Annually
-* **Planning Frequency** (`planning_frequency`): Choose the frequency of your planning activities. Options include:
-	+ Daily
-	+ Weekly
-	+ Monthly
-	+ Quarterly
-	+ Semi-Annually
-	+ Annually
-* **Research Area 2** (`research_area_2`): Select the area of focus for your research. Options include:
-	+ Benchmarking
-	+ Reporting
-	+ Planning
-	+ Other
-* **Benchmarking Time 2** (`benchmarking_time_2`): Indicate the time frame for your benchmarking activities. Options include:
-	+ Monthly
-	+ Quarterly
-	+ Semi-Annually
-	+ Annually
-* **Reporting 2** (`reporting_2`): Specify the time frame for your reporting activities. Options include:
-	+ Daily
-	+ Weekly
-	+ Monthly
-	+ Quarterly
-	+ Semi-Annually
-	+ Annually
-* **Planning 2** (`planning_2`): Specify the time frame for your planning activities. Options include:
-	+ Less than 1 month
-	+ 1-3 months
-	+ 3-6 months
-	+ 6-12 months
-	+ More than 12 months
-* **User Role 2** (`user_role_2`): Select your role in the hospitality industry. Options include:
-	+ Account Manager
-	+ Director
-	+ Manager
-	+ Operations
-	+ Owner
-	+ Other
-* **Region 2** (`region_2`): Choose your location in the world. Options include:
-	+ Asia
-	+ Europe
-	+ Latin America
-	+ North America
-	+ Oceania
-	+ Other
-* **Organization Type 2** (`org_type_2`): Select the type of organization you are associated with. Options include:
-	+ Hotel
-	+ Restaurant
-	+ Bar or Club
-	+ Resort or Hotel Chain
-	+ Other
-* **Challenge Face 2** (`challenge_face_2`): Identify the challenges you are currently facing in your work. Options include:
-	+ Staff Retention
-	+ Financial Performance
-	+ Guest Satisfaction
-	+ Guest Expectations
-	+ Other
-* **Trend Face 2** (`trend_face_2`): Indicate the trends you are currently facing in your work. Options include:
-	+ Increased Competition
-	+ Reduced Guest Expectations
-	+ Shift to Digital
-	+ Other
-* **Planning Time 2** (`planning_time_2`): Specify the time frame for your planning activities. Options include:
-	+ Less than 1 month
-	+ 1-3 months
-	+ 3-6 months
-	+ 6-12 months
-	+ More than 12 months
-* **Research Area 3** (`research_area_3`): Select the area of focus for your research. Options include:
-	+ Benchmarking
-	+ Reporting
-	+ Planning
-	+ Other
-* **Benchmarking Time 3** (`benchmarking_time_3`): Indicate the time frame for your benchmarking activities. Options include:
-	+ Monthly
-	+ Quarterly
-	+ Semi-Annually
-	+ Annually
-* **Reporting 2** (`reporting_2`): Specify the time frame for your reporting activities. Options include:
-	+ Daily
-	+ Weekly
-	+ Monthly
-	+ Quarterly
-	+ Semi-Annually
-	+ Annually
+## Before Publishing
+Before you share this poll, review the following:
 
-## Tips
-* Please be honest and accurate in your responses.
-* Select the options that best fit your experience and knowledge.
-* If you are unsure about any of the options, please choose the one that best reflects your situation.
-* If you have any questions or need clarification about any of the questions, please contact form@gic.mx.
+* Replace or expand the challenge and trend options so they reflect the specific market you are polling. The current lists are a reasonable starting point, but a real poll should match what your audience actually talks about.
+* Decide who sees the results. If this is an internal industry survey, keep the open comment field optional and let respondents know whether their answers are reported anonymously.
+* The poll asks about business performance habits but does not collect revenue figures; keep it that way if you want higher response rates. Avoid adding questions that ask for specific financials unless you need them and can protect them.
+* Do not present the results as market research with statistical authority; this is a convenience poll and responses reflect only the people who chose to answer.
+* If you plan to publish the results, tell respondents how they will be reported before they submit, and remove anything in the open comment field that identifies a specific business.

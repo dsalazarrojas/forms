@@ -1,81 +1,31 @@
 # Sports Event Media Interview Request Form - Help Guide
+
 ## Purpose
-This form is used for requesting media coverage for sports events.
+This form lets journalists, photographers, and broadcasters request a one-on-one or small-group interview with an athlete, coach, or official around a specific sports event. It is used by media relations teams to review, schedule, and approve interview access while balancing competition schedules and athlete availability.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Fill out the required fields, marked with an asterisk (\*), and select the options that apply to your event.
-2. For each field, provide as much detail as possible.
-3. Review your form carefully before submitting it.
+Enter your personal and outlet details, specify the event and who you want to interview, and choose your preferred format, date, and topics. Submit one request per interview subject so the media team can respond individually to each.
 
 ## Field-by-Field Explanation
-### 1. Sports Event Media Interview Request
-* **Sportseventmediainterviewrequestformpage1** (Text, Required): This is the main title of the request. It should describe the event and the reason for the media request.
-* **Select a Player** (Select One, Optional): Choose the player that is best suited for the media request.
-* **Media Request Details** (Text, Optional): Provide additional details about the media request, such as any specific equipment or personnel required.
+* **Requester Full Name** — Your name as the requesting journalist or coordinator. Required.
+* **Media Organization** — Outlet, publication, or broadcaster you represent. Required.
+* **Media Type** — Primary medium (print/online, TV/video, radio/podcast, photography, or multimedia). Required.
+* **Contact Email** — For confirmation and scheduling updates. Required.
+* **Contact Phone** — Daytime number where you can be reached.
+* **Event Name** — Name of the sports event you want to cover. Required.
+* **Event Date** — Date of the competition or event day. Required.
+* **Interview Subject** — Athlete, coach, or official you are requesting. Required.
+* **Interview Format** — In-person at venue, video call, phone, written Q&A, or press conference slot. Required.
+* **Preferred Interview Date** — When you would like the interview to take place. Required.
+* **Preferred Interview Time** — Approximate start time.
+* **Interview Topics** — Brief list of topics or questions you plan to cover. Required.
+* **Equipment Needs** — Cameras, lighting, or audio gear you will bring.
+* **Accreditation Status** — Whether you are already accredited, pending, not yet applied, or do not need it.
 
-### 2. Session Details
-* **Session Details** (Text, Optional): Provide information about the session, such as the time and location.
+## Before Publishing
+Connect this form to your real media accreditation workflow — submission does not guarantee access, and all requests should state a review timeline and approval criteria before you share the link. Confirm that interview subjects have consented to be available for media, and align time windows with competition and training schedules so requests do not conflict with athlete obligations. If you photograph or record minors, ensure parental consent is collected separately. Keep contact data only for the event's media operations and remove it after the retention window set by your privacy policy.
 
-### 3. Equipment Required
-* **Equipment Required** (Text, Optional): List any specialized equipment required for the media request.
-
-### 4. Availability
-* **Availability** (Date, Optional): Enter the date and time of the event.
-
-### 5. Request Status
-* **Request Status** (Select One, Optional): Choose the status of the request (Pending, Approved, Rejected).
-
-### 6. Request Reason
-* **Request Reason** (Text, Optional): Provide a brief explanation of the request.
-
-### 7. Contact Person
-* **Contact Person** (Text, Optional): Enter the name and title of the contact person.
-
-### 8. Contact Email
-* **Contact Email** (Email, Optional): Enter the contact email of the person.
-
-### 9. Contact Phone
-* **Contact Phone** (Text, Optional): Enter the contact phone number of the person.
-
-### 10. Request Date
-* **Request Date** (Date, Optional): Enter the date of the request.
-
-### 11. Request Time
-* **Request Time** (Time, Optional): Enter the time of the request.
-
-### 12. Title
-* **Title** (Text, Optional): Enter the title of the request.
-
-### 13. Description
-* **Description** (Text, Optional): Enter a brief description of the request.
-
-### 14. Attachment
-* **Attachment** (Text, Optional): Attach any supporting documents or images.
-
-### 15. Reference
-* **Reference** (Text, Optional): Provide any additional reference or notes.
-
-### 16. Additional Information
-* **Additional Information** (Text, Optional): Enter any additional information about the request.
-
-### 17. Review and Submit
-* **Review and Submit** (Text, Optional): Review the form and submit it to complete the request.
-
-### 18. Back to Top
-* **Back to Top** (Text, Optional): This is not a field for filling out, but rather a link to return to the top of the form.
-
-### 19. Logotype
-* **Logotype** (Text, Optional): This is a placeholder for any logotype or logo.
-
-### 20. Footer Text
-* **Footer Text** (Text, Optional): Enter any text to be displayed at the bottom of the form.
-
-### 21. Error Message
-* **Error Message** (Text, Optional): This field will display any error messages.
-
-### 22. External ID
-* **External ID** (Text, Optional): Enter the external ID for the request.
-
-Please review the form carefully before submitting it. If you have any questions or need help, contact the administrator.
+## Tips
+* Request only one subject per submission; file separate requests for additional interviewees.
+* Propose two or three alternative time slots in the topics field if your schedule is flexible.
+* Bring confirmation of accreditation to the venue — this form alone is not a press pass.

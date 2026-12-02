@@ -4,187 +4,135 @@ inputSchema:
     title: Daily Operations Log For Crews
     pages:
     - id: 1
-      name: shift
-      label: Shift
-      hint: null
-      type: number
+      name: log_date
+      label: Date
+      hint: The date this operations log covers.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: operational_note
-      label: Operational Note
-      hint: null
-      type: text
+      name: log_time
+      label: Time
+      hint: The time the log is being submitted.
+      type: time
       options: []
       required: true
     - id: 3
-      name: crew_id
-      label: Crew ID
-      hint: null
-      type: number
+      name: crew_name
+      label: Crew Name
+      hint: Name of the crew completing this log.
+      type: text
       options: []
       required: true
     - id: 4
-      name: supervisor_id
-      label: Supervisor ID
-      hint: null
-      type: number
+      name: crew_lead
+      label: Crew Lead
+      hint: Name of the crew lead or foreman for this shift.
+      type: text
       options: []
       required: true
     - id: 5
-      name: shift_notes
-      label: Shift Notes
-      hint: null
+      name: supervisor_name
+      label: Supervisor
+      hint: Name of the supervisor for this shift, if assigned.
       type: text
       options: []
       required: false
     - id: 6
-      name: weather
-      label: Weather
-      hint: null
+      name: work_site
+      label: Work Site
+      hint: Name or address of the site where the work took place.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: department
+      label: Department
+      hint: The department responsible for the work.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Operations
+      - Maintenance
+      - Construction
+      - Utilities
+      - Other
+      required: true
     - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: shift_type
+      label: Shift Type
+      hint: Which shift this log covers.
+      type: select_one
+      options:
+      - Day
+      - Swing
+      - Night
+      - Weekend
       required: true
     - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: weather_conditions
+      label: Weather Conditions
+      hint: Weather at the work site during this shift.
+      type: select_one
+      options:
+      - Clear
+      - Rain
+      - Snow
+      - Wind
+      - Extreme heat
+      - Other
       required: true
     - id: 10
-      name: location
-      label: Location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: site_id
-      label: Site ID
-      hint: null
-      type: number
+      name: tasks_completed
+      label: Tasks Completed
+      hint: Briefly describe the work completed during this shift.
+      type: text
       options: []
+      required: true
+    - id: 11
+      name: safety_incidents
+      label: Were There Any Safety Incidents?
+      hint: Report any safety incident. Contact your supervisor immediately for a serious incident.
+      type: select_one
+      options:
+      - No incidents
+      - Minor incident
+      - Serious incident
       required: true
     - id: 12
-      name: department_id
-      label: Department ID
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: site_name
-      label: Site Name
-      hint: null
+      name: issues_encountered
+      label: Issues or Incidents
+      hint: Equipment problems, delays, or other issues that occurred during the shift.
       type: text
       options: []
       required: false
+    - id: 13
+      name: equipment_status
+      label: Equipment Status
+      hint: Overall status of the equipment used during this shift.
+      type: select_one
+      options:
+      - All in service
+      - Some in repair
+      - Out of service
+      required: false
     - id: 14
-      name: shift_id
-      label: Shift ID
-      hint: null
-      type: number
+      name: materials_used
+      label: Materials Used
+      hint: List materials consumed so they can be restocked.
+      type: text
       options: []
       required: false
     - id: 15
-      name: operational_note
-      label: Operational Note
-      hint: null
-      type: text
+      name: hours_worked
+      label: Hours Worked
+      hint: Total hours the crew worked this shift.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 16
-      name: weather_id
-      label: Weather ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: site_location
-      label: Site Location
-      hint: null
+      name: handoff_notes
+      label: Handoff Notes
+      hint: Information the next shift or supervisor needs to know.
       type: text
       options: []
-      required: false
-    - id: 18
-      name: department
-      label: Department
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: crew_name
-      label: Crew Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: site
-      label: Site
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: supervisor_name
-      label: Supervisor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: crew
-      label: Crew
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: site_shift_id
-      label: Site Shift ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: site_department
-      label: Site Department
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

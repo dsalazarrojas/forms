@@ -4,207 +4,125 @@ inputSchema:
     title: Play Comprehension Assessment
     pages:
     - id: 1
-      name: play_title
-      label: Play Title
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter your full name
       type: text
       options: []
       required: true
     - id: 2
-      name: play_type
-      label: Play Type
-      hint: null
+      name: student_id
+      label: Student ID
+      hint: Enter your student ID number
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: play_description
-      label: Play Description
-      hint: null
+      name: class_name
+      label: Class or Grade
+      hint: Enter your class, grade, or group name (e.g. Grade 6B)
       type: text
       options: []
       required: false
     - id: 4
-      name: audience_reaction
-      label: Audience Reaction
-      hint: null
+      name: teacher_name
+      label: Teacher Name
+      hint: Enter your teacher's name
       type: text
       options: []
       required: true
     - id: 5
-      name: play_imagination
-      label: How did the play help you use your imagination?
-      hint: null
+      name: play_title
+      label: Play Title
+      hint: Enter the title of the play you watched or performed
       type: text
       options: []
       required: true
     - id: 6
-      name: play_emotion
-      label: How did the play make you feel?
-      hint: null
+      name: play_author
+      label: Playwright
+      hint: Enter the playwright's name if known, or write Unknown
       type: text
       options: []
       required: false
     - id: 7
-      name: play_liking
-      label: How much did you like the play?
-      hint: null
-      type: number
+      name: viewing_date
+      label: Viewing Date
+      hint: Select the date you watched or performed the play
+      type: date
       options: []
       required: true
     - id: 8
-      name: play_recommend
-      label: Would you recommend this play?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Undecided
+      name: main_characters
+      label: Who were the main characters?
+      hint: List 2-4 main characters and briefly describe each one
+      type: text
+      options: []
       required: true
     - id: 9
-      name: play_imagination_liking
-      label: How much did the play help you use your imagination?
-      hint: null
-      type: select_multiple
-      options:
-      - Very much
-      - Somewhat
-      - A little
-      - Not at all
+      name: plot_summary
+      label: What happened in the play?
+      hint: Summarize the main events in 3-5 sentences
+      type: text
+      options: []
       required: true
     - id: 10
-      name: play_emotion_liking
-      label: How much did the play make you feel?
-      hint: null
-      type: select_multiple
-      options:
-      - Strongly
-      - Somewhat
-      - Neither
-      - Not at all
+      name: central_theme
+      label: What was the central theme or message?
+      hint: Describe the play's main theme or what you think it was trying to say
+      type: text
+      options: []
       required: true
     - id: 11
-      name: play_suggestion
-      label: What suggestions do you have for the play?
-      hint: null
+      name: favorite_scene
+      label: What was your favorite scene and why?
+      hint: Describe one scene that stood out and explain what you liked about it
       type: text
       options: []
       required: false
     - id: 12
-      name: play_comments
-      label: Comments
-      hint: null
+      name: character_motivation
+      label: Why did the main character make their key decision?
+      hint: Explain what motivated the main character's most important choice
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: student_id
-      label: Student ID
-      hint: Enter your student ID number
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: teacher_name
-      label: Teacher Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: teacher_email
-      label: Teacher Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: teacher_phone
-      label: Teacher Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: teacher_notes
-      label: Teacher Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 19
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: submission_method
-      label: How was the play submitted to you?
-      hint: null
+      name: comprehension_rating
+      label: How well did you understand the play?
+      hint: Choose the option that best describes your understanding
       type: select_one
       options:
-      - In-person
-      - Video
-      - Online
-      - Other
-      required: false
-    - id: 21
-      name: submission_location
-      label: Where was the play submitted to you?
-      hint: null
-      type: select_multiple
+      - Understood completely
+      - Understood most of it
+      - Understood some parts
+      - Found it confusing
+      required: true
+    - id: 14
+      name: enjoyment_rating
+      label: How much did you enjoy the play?
+      hint: Select one rating for your overall enjoyment
+      type: select_one
       options:
-      - Theater
-      - School
-      - Home
-      - Other
-      - No answer
-      required: false
-    - id: 22
-      name: submission_device
-      label: What device was used to submit the play?
-      hint: null
-      type: select_multiple
+      - Loved it
+      - Liked it
+      - It was okay
+      - Did not enjoy it
+      required: true
+    - id: 15
+      name: would_recommend
+      label: Would you recommend this play to a classmate?
+      hint: Select Yes, No, or Not sure
+      type: select_one
       options:
-      - Desktop
-      - Tablet
-      - Mobile
-      - Other
-      - No answer
-      required: false
-    - id: 23
-      name: submission_browser
-      label: What browser was used to submit the play?
-      hint: null
-      type: select_multiple
-      options:
-      - Chrome
-      - Safari
-      - Firefox
-      - Other
-      - No answer
-      required: false
-    - id: 24
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 16
+      name: suggestions
+      label: Suggestions or Additional Comments
+      hint: Share any suggestions for how the play could be improved, or add other thoughts (optional)
+      type: text
       options: []
       required: false

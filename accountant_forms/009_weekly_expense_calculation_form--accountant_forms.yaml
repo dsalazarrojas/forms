@@ -1,146 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: weekly_expense_calculation_form
+    title: Weekly Expense Calculation Form
     pages:
     - id: 1
-      name: weekly_expenses
-      label: Weekly Expenses
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name for this weekly expense record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: total_income
-      label: Total Income
-      hint: null
-      type: number
+      name: email_address
+      label: Email Address
+      hint: Enter the email where a copy of the expense summary should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: total_expenses
-      label: Total Expenses
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: date_last_updated
-      label: Date Last Updated
-      hint: null
+      name: week_start_date
+      label: Week Start Date
+      hint: Select the Monday or first day of the week you are reporting.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: week_end_date
+      label: Week End Date
+      hint: Select the last day of the reporting week.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: expense_1
-      label: Expense 1
-      hint: null
-      type: text
+      name: total_income
+      label: Total Income for the Week
+      hint: Enter total income received this week, for example 1250.00.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: expense_2
-      label: Expense 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: expense_3
-      label: Expense 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: expense_4
-      label: Expense 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: expense_5
-      label: Expense 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: expense_6
-      label: Expense 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: total_expenses_total
-      label: Total Expenses Total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: total_income_total
-      label: Total Income Total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: total_net
-      label: Total Net
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
       name: category
-      label: Category
-      hint: null
+      label: Expense Category
+      hint: Choose whether these expenses are primarily personal, business, or other.
       type: select_one
       options:
       - Personal
       - Business
       - Other
-      required: false
-    - id: 16
+      required: true
+    - id: 7
       name: currency
       label: Currency
-      hint: null
-      type: select_multiple
+      hint: Select the currency for all amounts on this form.
+      type: select_one
       options:
       - USD
       - EUR
-      - AUD
+      - GBP
       - CAD
-      - MXN
-      - CNY
+      - AUD
       - JPY
-      - INR
-      - BRL
-      - KRW
-      - HKD
-      - CHF
-      - MYR
-      - TWD
-      - SGD
-      - AED
-      - QAR
-      - SAR
-      - KWD
+      - MXN
+      required: true
+    - id: 8
+      name: housing_expense
+      label: Housing and Utilities
+      hint: Enter amount spent on rent, mortgage, or utilities this week.
+      type: number
+      options: []
       required: false
-    - id: 17
-      name: submit
-      label: Submit
-      hint: null
+    - id: 9
+      name: food_expense
+      label: Food and Groceries
+      hint: Enter amount spent on groceries and dining this week.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: transport_expense
+      label: Transportation
+      hint: Enter amount spent on fuel, transit, or vehicle costs this week.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: healthcare_expense
+      label: Healthcare
+      hint: Enter amount spent on medical, pharmacy, or insurance costs this week.
+      type: number
+      options: []
+      required: false
+    - id: 12
+      name: other_expense
+      label: Other Expenses
+      hint: Enter any other expenses not listed above this week.
+      type: number
+      options: []
+      required: false
+    - id: 13
+      name: expense_notes
+      label: Notes on Expenses
+      hint: Add context for any unusual or one-time expenses this week.
       type: text
       options: []
       required: false
+    - id: 14
+      name: calculation_acknowledgment
+      label: Calculation Acknowledgment
+      hint: Confirm that the amounts you entered are accurate to the best of your knowledge.
+      type: select_one
+      options:
+      - I confirm the amounts entered are accurate to the best of my knowledge
+      required: true

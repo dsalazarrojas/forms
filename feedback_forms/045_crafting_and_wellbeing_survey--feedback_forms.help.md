@@ -1,35 +1,30 @@
-<thinking>
-This form is designed to gather information about an individual's experiences and feelings related to crafting and its impact on their wellbeing. Crafting activities can have a profound effect on one's mental and emotional state, and this form aims to capture the positive effects of crafting on wellbeing. The form is meant to be a helpful tool for understanding the benefits of crafting and how it can be promoted within communities.
+# Crafting and Wellbeing Survey - Help Guide
+## Purpose
+This survey explores how crafting activities relate to people's wellbeing, for example whether regular crafting is associated with lower stress or a better mood. It is filled out by anyone who crafts for enjoyment, whether alone or in a group, and collects how often they craft, what they make, and the effects they notice. The responses help organizers understand the wellbeing benefits people experience so that crafting and community programs can be planned around what participants actually report.
 
-To complete this form, follow these steps:
-
-## Crafting and Wellbeing Survey - Help Guide
 ## How To Complete This Form
-### Step 1: Introduction
-This is an introduction page, and you can read through it without entering any information.
-### Step 2: How many hours do you spend on crafting activities per week?
-- **How many hours do you spend on crafting activities per week?** (`crafting_frequency`, `number`, required/optional): Please estimate the amount of time you spend on crafting activities each week.
-### Step 3: What positive impact do you feel crafting has on your wellbeing?
-- **What positive impact do you feel crafting has on your wellbeing?** (`wellbeing_impact`, `select_multiple`, required/optional): Choose one or more of the options that best describe the positive effects of crafting on your wellbeing.
-- **Other wellbeing benefits of crafting** (`wellbeing_impact_other`, `text`, required/optional): If none of the above options apply, please describe any other benefits you feel crafting has on your wellbeing.
-### Step 4: What type of crafting activities do you enjoy?
-- **What type of crafting activities do you enjoy?** (`craft_type`, `select_one`, required/optional): Choose the type of crafting that you enjoy the most.
-### Step 5: Have you been involved in a crafting community or group?
-- **Have you been involved in a crafting community or group?** (`community_involvement`, `select_one`, required/optional): Choose whether you have been involved in a crafting community or group.
-### Step 6: Where do you usually do your crafting?
-- **Where do you usually do your crafting?** (`craft_location`, `select_one`, required/optional): Choose the location where you usually do your crafting.
-### Step 7: Other places where you do your crafting
-- **Other places where you do your crafting** (`craft_frequency_other`, `text`, required/optional): If you craft in any other places not listed above, please describe them here.
-### Step 8: Why do you think crafting affects your wellbeing?
-- **Why do you think crafting affects your wellbeing?** (`wellbeing_impact_other_why`, `text`, required/optional): If you have any other reasons why you think crafting affects your wellbeing, please describe them here.
-### Step 9: Other ways crafting has helped you
-- **Other ways crafting has helped you** (`craft_help_other`, `text`, required/optional): If you would like to share any other ways crafting has helped you, please describe them here.
-### Step 10: Who supports or encourages you in your crafting activities?
-- **Who supports or encourages you in your crafting activities?** (`wellbeing_support`, `select_multiple`, required/optional): Choose one or more people who support or encourage you in your crafting activities.
-- **Other people who support your crafting activities** (`wellbeing_support_other`, `text`, required/optional): If none of the above options apply, please describe any other people who support your crafting activities.
-### Tips
+To complete this form, please follow these steps:
 
-- Please be as specific and detailed as possible when answering the questions.
-- You can choose multiple options for some of the questions.
-- If you have any other thoughts or comments, feel free to add them in the "Other wellbeing benefits of crafting" or "Other ways crafting has helped you" fields.
-- If you have any difficulties or concerns while filling out this form, contact [support contact information].
+* Read the introduction, then estimate how many hours you spend crafting in a typical week.
+* Select all the positive effects you notice and the crafting activity you enjoy most.
+* Answer whether you are part of a crafting community and where you usually craft, using the Other fields if your situation is not listed.
+* Use the text fields to share any other benefits, reasons, or people who support your crafting.
+* Add any final comments and submit the survey.
+
+## Field-by-Field Explanation
+* **Introduction** (`1`, note): An opening note explaining the survey. No answer is needed here.
+* **How Many Hours Do You Craft Per Week?** (`2`, number, required): The hours you spend crafting in a typical week.
+* **Positive Effects of Crafting on Your Wellbeing** (`3`, select multiple, required): The positive effects you personally notice.
+* **Other Wellbeing Benefits** (`4`, text, optional): Any wellbeing benefits not listed.
+* **Crafting Activities You Enjoy** (`5`, select, required): The crafting activity you enjoy most.
+* **Involved in a Crafting Community or Group?** (`6`, select, optional): Whether you take part in a crafting community or group.
+* **Where Do You Usually Craft?** (`7`, select, optional): The place where you usually craft.
+* **Other Crafting Locations** (`8`, text, optional): Any other places where you usually craft.
+* **Why Crafting Affects Your Wellbeing** (`9`, text, optional): Your own thoughts on why crafting affects your wellbeing.
+* **Other Ways Crafting Has Helped You** (`10`, text, optional): Additional ways crafting has helped you.
+* **Who Supports or Encourages Your Crafting?** (`11`, select multiple, optional): The people who support your crafting.
+* **Other People Who Support Your Crafting** (`12`, text, optional): Anyone else who supports your crafting.
+* **Additional Comments** (`13`, text, optional): Any final thoughts about crafting and wellbeing.
+
+## Before publishing
+This survey records people's own experiences and is not medical or mental-health evidence, so do not present its results as proof that crafting treats, prevents, or improves any condition. If you share the findings, keep responses anonymous, describe them as reported experiences, and do not call the survey a wellbeing assessment or screening tool. Make clear that taking part is voluntary and that the survey does not provide health advice. If the survey will be promoted in community or healthcare settings, review how responses and any identifying details will be stored and follow your organization's data-handling rules.

@@ -1,42 +1,38 @@
->thinking
-This form is designed to be used by customers to submit a warranty claim for a product that they believe is defective or malfunctioning. The form is intended to collect relevant information about the customer's issue, including details about the product, purchase, and claim process. It is essential to fill out this form accurately and thoroughly to ensure that your claim is processed efficiently. 
-> 
 # Warranty Claim Form - Help Guide
+
 ## Purpose
-This form is for customers to submit a warranty claim for a product that they believe is defective or malfunctioning. Please fill out the form with accurate and complete information to ensure a smooth claim process.
+
+This form is used by customers to submit a warranty claim for a product they believe is defective or malfunctioning. It collects the customer's contact information, purchase details, the product's model and serial number, and a description of the problem. The customer service team reviews the claim against the warranty terms and responds with a decision.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill out the required fields (indicated by *) with accurate information.
-2. Provide as much detail as possible in the text fields.
-3. Ensure that the date and time fields are in the correct format (MM/DD/YYYY for dates and HH:MM AM/PM for times).
-4. Choose the correct status for your claim from the dropdown list.
-5. Sign and date the form once you have completed it.
+1. Fill in all required fields, which are marked as "required".
+2. Have your purchase receipt handy so you can provide the purchase date accurately.
+3. Describe the problem in as much detail as you can, including when it started.
+4. Select the resolution you would like; the final decision depends on the warranty terms.
 
 ## Field-by-Field Explanation
 
-* **First Name (First Name, text, required)**: Enter your first name as it appears on your identification.
-* **Last Name (Last Name, text, required)**: Enter your last name as it appears on your identification.
-* **Email Address (Email Address, email, required)**: Enter your email address to ensure we can contact you about your claim.
-* **Phone Number (Phone Number, text, required)**: Enter your phone number for us to contact you if needed.
-* **Product Serial Number (Product Serial Number, text, optional)**: If you have a serial number for the product, enter it here.
-* **Problem Description (Problem Description, text, optional)**: Describe the issue with your product in as much detail as possible.
-* **Claim Date (Claim Date, date, required)**: Enter the date you are submitting this claim.
-* **Claim Time (Claim Time, time, optional)**: Enter the time you are submitting this claim.
-* **Product Model (Product Model, text, optional)**: If you know the model of your product, enter it here.
-* **Purchase Date (Purchase Date, date, required)**: Enter the date you purchased the product.
-* **Purchase Time (Purchase Time, time, required)**: Enter the time you purchased the product.
-* **Purchase Location (Purchase Location, text, optional)**: Enter the location where you purchased the product.
-* **Warranty Provider (Warranty Provider, text, optional)**: If you know the warranty provider, enter it here.
-* **Warranty Issue (Warranty Issue, text, optional)**: Describe the issue with your warranty.
-* **Claim Status (Claim Status, select_one, optional)**: Choose the status of your claim from the list.
-* **Reason For Claim (Reason For Claim, text, optional)**: If you know why you are making this claim, enter it here.
-* **Resolution Note (Resolution Note, text, optional)**: If your claim has been resolved, enter any notes here.
-* **Customer Name (Customer Name, text, required)**: Enter your name as it appears on your identification.
-* **Product Image (Product Image, text, optional)**: If you have an image of the product, you can upload it here.
-* **Customer Signature (Customer Signature, text, required)**: Sign your name to confirm that you are submitting this claim.
-* **Claim Date (Claim Date, date, optional)**: Enter the date you are submitting this claim (this field is a duplicate of Claim Date above, please use the first one).
-* **Claim Time (Claim Time, time, optional)**: Enter the time you are submitting this claim (this field is a duplicate of Claim Time above, please use the first one).
+* **First Name** (`first_name`, `text`, required): Your first name as it appears on the purchase receipt.
+* **Last Name** (`last_name`, `text`, required): Your last name as it appears on the purchase receipt.
+* **Email Address** (`email`, `email`, required): Where we will send updates about your claim.
+* **Phone Number** (`phone`, `text`, optional): The best phone number to reach you if needed.
+* **Purchase Date** (`purchase_date`, `date`, required): The date you bought the product.
+* **Purchase Location** (`purchase_location`, `text`, optional): The store or website where you bought the product.
+* **Product Name** (`product_name`, `text`, required): The name of the product you are filing the claim for.
+* **Product Model Or Number** (`product_model`, `text`, optional): The model number printed on the product or its packaging.
+* **Product Serial Number** (`product_serial_number`, `text`, optional): The serial number, usually found on a label on the product.
+* **Problem Description** (`problem_description`, `text`, required): The issue, when it started, and any troubleshooting you have already tried.
+* **Desired Resolution** (`desired_resolution`, `select_one`, required): What you would like the warranty to cover (repair, replacement, refund, or other).
+* **Additional Details** (`additional_details`, `text`, optional): Anything else that may help us process your claim.
 
-Note: All fields marked as required are mandatory and must be filled out for the form to be processed.
+## Tips
+
+* Keep your original receipt, since it is usually required to verify a claim.
+* Include the product's serial number and model if you can find them; it speeds up the review.
+* Describe what the product does wrong rather than just how you feel about it.
+* Track your claim reference number and save the confirmation you receive after submitting.
+
+## Before Publishing
+
+Before you make this form live, state clearly that submitting a claim does not guarantee coverage and that every claim is reviewed against the applicable warranty terms. Tell customers what documentation they must keep or provide, such as a receipt, and what information you will collect from them. If the form covers products sold by your company, do not imply that coverage is automatic; link to the full warranty terms. Handle customer contact details and claim information confidentially and use them only to process the claim.

@@ -1,75 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: drone-light-show-booking-form
+    title: Drone Light Show Booking Form
     pages:
     - id: 1
-      name: drone_light_show_booking_form
-      label: Drone Light Show Booking
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: The name of the event the show is for
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: show_date
-      label: show_date
-      hint: null
+      label: Show Date
+      hint: Date of the drone light show
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: start_time
-      label: start_time
-      hint: null
+      label: Start Time
+      hint: Planned start time of the show
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
-      name: end_time
-      label: end_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: duration_minutes
+      label: Show Duration
+      hint: Approximate length of the show
+      type: select_one
+      options:
+      - 5 minutes
+      - 10 minutes
+      - 15 minutes
+      - 20 minutes
+      - Custom — describe in notes
+      required: true
     - id: 5
-      name: booking_date
-      label: booking_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: customer_name
-      label: customer_name
-      hint: null
+      name: venue_location
+      label: Venue Location
+      hint: Address or site where the show will take place
       type: text
       options: []
+      required: true
+    - id: 6
+      name: expected_audience
+      label: Expected Audience Size
+      hint: Approximate number of spectators
+      type: select_one
+      options:
+      - Under 100
+      - 100 – 500
+      - 500 – 2,000
+      - Over 2,000
       required: false
     - id: 7
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: customer_phone
-      label: customer_phone
-      hint: null
+      name: customer_name
+      label: Contact Name
+      hint: Who we should coordinate logistics with
       type: text
       options: []
-      required: false
-    - id: 9
-      name: drone_id
-      label: drone_id
-      hint: null
-      type: number
+      required: true
+    - id: 8
+      name: customer_email
+      label: Email Address
+      hint: For your quote and booking confirmation
+      type: email
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: customer_phone
+      label: Phone Number
+      hint: For day-of coordination
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: booking_comment
-      label: booking_comment
-      hint: null
-      type: note
+      name: drone_count
+      label: Number of Drones Requested
+      hint: Leave as No Preference if you want us to recommend
+      type: select_one
+      options:
+      - No Preference — Please Advise
+      - 50 – 100 drones
+      - 100 – 300 drones
+      - 300+ drones
+      required: false
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Creative theme, music sync, permits you already hold, or other details
+      type: text
       options: []
       required: false

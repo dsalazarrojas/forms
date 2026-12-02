@@ -1,216 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: which_disney_character_are_you
+    title: Which Disney Character Are You
     pages:
     - id: 1
-      name: select_disney_character
-      label: Select Disney Character
-      hint: null
-      type: select_multiple
+      name: free_time_activity
+      label: How would you spend a free afternoon?
+      hint: Choose the option that sounds most like you.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Exploring somewhere new
+      - Relaxing at home
+      - Helping a friend
+      - Planning a big adventure
       required: true
     - id: 2
-      name: select_gender
-      label: Select Gender
-      hint: null
+      name: favorite_activity
+      label: Which activity sounds the most fun?
+      hint: Pick the one you would enjoy most.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Singing or performing
+      - Dancing
+      - Solving puzzles
+      - Cooking and baking
       required: true
     - id: 3
-      name: select_age
-      label: Select Age
-      hint: null
+      name: dream_power
+      label: If you could have one magical power, which would you pick?
+      hint: Choose the power you would want most.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Talking to animals
+      - Super strength
+      - Invisibility
+      - Making people laugh
+      required: true
     - id: 4
-      name: select_hair
-      label: Select Hair Color
-      hint: null
+      name: friend_description
+      label: How would your friends describe you?
+      hint: Pick the word that fits you best.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Brave
+      - Kind
+      - Funny
+      - Loyal
       required: true
     - id: 5
-      name: select_eye_color
-      label: Select Eye Color
-      hint: null
+      name: dream_location
+      label: Where would you most like to be right now?
+      hint: Choose the place that appeals to you most.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - In a castle
+      - In an enchanted forest
+      - On a tropical island
+      - In a magical kingdom
       required: true
     - id: 6
-      name: select_eyes_type
-      label: Select Eye Shape
-      hint: null
+      name: top_value
+      label: What matters most to you?
+      hint: Choose the value that is most important to you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Adventure
+      - Family and friends
+      - Standing up for what is right
+      - Having fun
       required: true
     - id: 7
-      name: select_skin_tone
-      label: Select Skin Tone
-      hint: null
+      name: favorite_color
+      label: Pick your favorite color.
+      hint: Choose the color you like best.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Red
+      - Blue
+      - Green
+      - Gold
       required: true
     - id: 8
-      name: select_nation
-      label: Select Nationality
-      hint: null
+      name: dream_pet
+      label: If you could have any pet, what would you choose?
+      hint: Pick the animal you would love to have.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - A dog
+      - A cat
+      - A bird
+      - A dragon
       required: true
     - id: 9
-      name: select_race
-      label: Select Race
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: select_occupation
-      label: Select Occupation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 11
-      name: select_hair_type
-      label: Select Hair Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 12
-      name: select_body_type
-      label: Select Body Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: select_height
-      label: Select Height
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: select_weight
-      label: Select Weight
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: select_shirt_size
-      label: Select Shirt Size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: select_pant_size
-      label: Select Pant Size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: select_dress_size
-      label: Select Dress Size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: select_shoe_size
-      label: Select Shoe Size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: email
-      label: Email
-      hint: null
+      name: result_email
+      label: Email for Your Result
+      hint: Optional — enter your email if you would like your character result sent to you.
       type: email
-      options: []
-      required: true
-    - id: 21
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 24
-      name: date_time
-      label: Date And Time
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: note
-      label: Additional Note
-      hint: null
-      type: note
       options: []
       required: false

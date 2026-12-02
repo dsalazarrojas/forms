@@ -61,3 +61,12 @@ To complete this form, follow these steps:
 * **Signature Date** (Date, Required): Date the form with the signature.
 
 Note: This form is for registration purposes only and is required for participation in the baseball league. Please ensure all fields are completed accurately and thoroughly to avoid any issues with registration.
+
+## Before publishing
+
+- Make the full liability waiver and code of conduct available to families before they sign. This form records their agreement, so the waiver and rules text they are agreeing to must be visible and readable on the registration page or linked from it.
+- The medical conditions, medications, and insurance fields collect health-related information about minors. Treat these as sensitive personal data: store them securely, restrict access to coaches and staff who need them for player safety, and add a short privacy note explaining how the information is used and how long it is kept.
+- If you take photos or video at games or team events, add a separate photo and video release before collecting any media.
+- League roles that involve contact with children (head coach, assistant coach, team parent) may require background checks depending on your state or local requirements. Confirm what applies to your league before assigning volunteers.
+- Make sure the registration fee options (paid in full, payment plan, scholarship) match what the league actually offers, including any fee assistance policy.
+- This form is an acknowledgment and consent record, not a legal guarantee. It does not replace insurance coverage, and the liability waiver does not shield the league from responsibility for negligence. If you are unsure about the legal effect of your waiver, have it reviewed by a lawyer.

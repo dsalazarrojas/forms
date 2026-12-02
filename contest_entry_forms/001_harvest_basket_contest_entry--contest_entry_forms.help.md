@@ -1,48 +1,32 @@
-# harvest_basket_contest_entry - Help Guide
+# Harvest Basket Contest Entry - Help Guide
 ## Purpose
 
-This form is designed to collect information from participants of a harvest basket contest, event, or activity. It is intended to gather essential details about each entry, including category, description, contact information, and submission details.
+This form is for anyone wanting to enter a basket in the harvest basket contest — a home baker, a family, a school group, a farmer, or a local business. It collects the basket name, its contents, who created it, and how it will be delivered, so the organizer can register each entry, judge it in the right category, and contact the winner. Contestants fill it out before the contest deadline, once per entry.
 
 ## How To Complete This Form
 
-1. **Harvest Basket Contest Entry**: Enter a brief title for your entry.
-2. **Category**: Select the category where your entry fits (e.g., fairs, markets, schools, or local businesses).
-3. **Description**: Provide a detailed description of your entry.
-4. **Email**: Enter your email address.
-5. **Phone**: Enter your phone number.
-6. **Contact Name**: Enter the name of the person or organization associated with your entry.
-7. **Photo URLs**: If you have any photos related to your entry, provide their URLs.
-8. **Contact Label**: Enter a label for the contact person or organization.
-9. **Contact E**, **Contact P**, **Contact Ad**, **Contact T**: Enter the email address, phone number, address, title, and other relevant contact information.
-10. **Notes**: Add any additional notes about your entry.
-11. **Submission**: Provide a brief summary or description of your submission.
-12. **Submission Date**: Enter the date and time of your submission.
-13. **Submission Time**: Enter the time of your submission.
-14. **Submission Note**: Add any additional information about your submission.
-15. **Title**: Enter a title for the contact person or organization.
-16. **Submission By**: Choose whether your submission was made by the "assigned tool" or "other".
+To complete this form, follow these steps:
+
+* Give the basket a memorable name and pick the category you're entering (county fair, market, local business display, or school contest).
+* Describe the basket's theme and what is inside it, so judges understand the entry without seeing it in person.
+* Enter the entrant's name and a working email, then a phone number if you can be called about delivery.
+* Pick how the basket will be delivered, add any notes like allergens or special handling, and confirm you agree to the rules.
+* Submit, then watch your email for drop-off instructions and the winner announcement.
 
 ## Field-by-Field Explanation
 
-* **Harvest Basket Contest Entry**: A brief title for your entry. (required)
-* **Category**: Select the category where your entry fits from the options provided. (required)
-* **Description**: A detailed description of your entry. (required)
-* **Email**: Enter your email address for communication purposes. (required)
-* **Phone**: Enter your phone number for communication purposes. (required)
-* **Contact Name**: Enter the name of the person or organization associated with your entry. (required)
-* **Photo URLs**: Enter URLs of any photos related to your entry, separated by commas. (optional)
-* **Contact Label**: Enter a label for the contact person or organization. (required)
-* **Contact E**: Enter the email address of the contact person or organization. (optional)
-* **Contact P**: Enter the phone number of the contact person or organization. (optional)
-* **Contact Ad**: Enter the address of the contact person or organization. (required)
-* **Contact T**: Enter the title of the contact person or organization. (required)
-* **Contact M, Contact F, Contact Other**: Enter any other contact information for the person or organization. (optional)
-* **Notes**: Add any additional notes about your entry. (optional)
-* **Submission**: Provide a brief summary or description of your submission. (required)
-* **Submission Date**: Enter the date and time of your submission. (required)
-* **Submission Time**: Enter the time of your submission. (required)
-* **Submission Note**: Add any additional information about your submission. (optional)
-* **Title**: Enter a title for the contact person or organization. (required)
-* **Submission By**: Choose whether your submission was made by the "assigned tool" or "other". (required)
+* **Entry Title** (`entry_title`, text, required): The name of your basket, e.g. "Autumn Orchard Basket."
+* **Entry Category** (`entry_category`, select_one, required): County Fair, Farmers Market, School Contest, or Local Business Display. Entries are graded within their category.
+* **Basket Description** (`entry_description`, text, required): The theme and story of the basket, in a few sentences.
+* **Basket Items** (`basket_items`, text, required): The main items separated by commas (apples, honey, jam, gourds...).
+* **Entrant Name** (`entrant_name`, text, required): The person, family, group, or organization entering the contest.
+* **Contact Email** (`contact_email`, email, required): Where the winner notification and updates will be sent.
+* **Contact Phone** (`contact_phone`, text, optional): A number you can be reached at if delivery timing needs to be confirmed.
+* **Photo URL** (`photo_url`, text, optional): A link to a photo of the finished basket, useful when it is not at the venue.
+* **How Will You Deliver Your Basket** (`delivery_method`, select_one, required): In-person drop-off, shipping, or already at the venue.
+* **Additional Notes** (`entry_notes`, text, optional): Special handling, allergens, or anything the organizer should know.
+* **I agree to the contest rules and judging criteria** (`agree_rules`, select_one, required): Must be Yes for the entry to be accepted.
 
-Please make sure to fill out the form accurately and completely to ensure that your entry is correctly registered for the contest.
+## Before Publishing
+
+A prize contest creates legal, disclosure, and often tax obligations for the organizer that this form does not remove. Before publishing, confirm the official rules, deadlines, and judging criteria with someone qualified (and an attorney if prizes are for real value), and put a link to the rules next to the form. Do not imply that entering here changes whether the contest is licensed or lawful — it does not. Because baskets are physical items that travel to the venue, keep the delivery-method question and capture allergen or handling notes rather than suggesting they are irrelevant. Do not collect payment or process money through this entry form, and do not publish the form claiming entry is free without the organizer's legal review of the prize terms. After the draw, delete or archive the personally-identifying contact data in line with your stated privacy policy rather than keeping it indefinitely. (The exact drop-off rules for baskets depend on your actual venue arrangements—confirm the months and times and put the real numbers in the description.)

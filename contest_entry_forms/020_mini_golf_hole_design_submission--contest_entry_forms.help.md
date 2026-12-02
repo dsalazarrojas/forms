@@ -1,48 +1,26 @@
-# mini-golf-hole-design-submission - Help Guide
-## Purpose
+# Mini Golf Hole Design Submission - Help Guide
 
-This form is used for submitting and sharing ideas and designs for a mini golf hole submission. It can be used to showcase your creation and share it with others for feedback and review. The form is used to gather information about your name, contact information, and details about the submission such as course ideas, descriptions, and images/videos.
+## Purpose
+This form collects hole designs for a mini golf design contest run by a course, community group, or event organizer. Players, families, and aspiring designers use it to pitch an original hole: its name, look, layout, and how it is played. Organizers review every entry, shortlist favorites, and may build winning designs on a real course. One submission per hole; enter as many different holes as you like.
 
 ## How To Complete This Form
-
-To complete this form, follow the steps below:
-
-1. Fill in your name in the "Your Name" field.
-2. Enter your email address in the "Email" field.
-3. Provide your phone number in the "Phone" field.
-4. Describe your course ideas in the "Course Ideas" field.
-5. Upload sketches related to your submission in the "Sketches" field.
-6. Write a detailed description of your submission in the "Description" field.
-7. Specify any rules for the mini golf hole in the "Mini Golf Rules" field.
-8. Choose a category for your submission from the "Category" dropdown menu.
+1. Tell us who you are: your name, plus an email (and phone if you like) for contest updates.
+2. Give your hole a memorable name and pick the category it fits best.
+3. Describe the design: the layout, obstacles, theme, and suggested par.
+4. Add any special playing rules, or leave that blank if standard putting rules apply.
+5. Paste links to a sketch, video walkthrough, or 3D model if you have them, then submit.
 
 ## Field-by-Field Explanation
+* **Your Name** (required): The designer name that will be credited if your hole is selected.
+* **Email Address** (required): Where we send contest updates, questions, and results.
+* **Phone Number** (optional): Only used if we need to reach you quickly about your design.
+* **Hole Name** (required): A short, memorable name for your hole, such as "Windmill Lagoon".
+* **Design Category** (required): The style your hole fits best: classic, themed, water feature, or other.
+* **Design Description** (required): What the hole looks like and how it plays: layout, obstacles, theme, and your suggested par.
+* **Playing Rules** (optional): Any special rules for your hole, such as stroke limits or one-of-a-kind hazards. Leave blank if standard putting rules apply.
+* **Sketch or Diagram Link** (optional): A link to your hand-drawn or digital sketch, hosted anywhere judges can open it.
+* **Video Walkthrough Link** (optional): A link to a short video showing or explaining the hole in action.
+* **3D Model Link** (optional): A link to a 3D model of your design, if you made one.
 
-* **Your Name**: Enter your name to be associated with your submission.
-* **Email**: Enter your email address so we can contact you for further information.
-* **Phone**: Enter your phone number for contact purposes.
-* **Course Ideas**: Describe your course ideas for the mini golf hole.
-* **Sketches**: Upload sketches related to your submission.
-* **Description**: Provide a detailed description of your submission.
-* **Mini Golf Rules**: Specify any rules or instructions for the mini golf hole.
-* **Category**: Choose a category for your submission from the options Theme, Water Park, Theme Park, or Other.
-* **Submission Date/Time**: This is where your submission date and time will be recorded. You can enter it manually.
-* **Submission File**: Upload a file related to your submission.
-* **Submission Attachment**: Upload an attachment related to your submission.
-* **Submission Image**: Upload an image related to your submission.
-* **Submission Video**: Upload a video related to your submission.
-* **Submission Audio**: Upload an audio file related to your submission.
-* **3D Model**: Upload a 3D model related to your submission.
-* **Submission File 2**: Upload another file related to your submission.
-* **Submission Audio 2**: Upload another audio file related to your submission.
-* **Submission Video 2**: Upload another video related to your submission.
-* **Submission Image 2**: Upload another image related to your submission.
-* **Submission Description**: Provide another description of your submission.
-
-## Tips
-
-* Be as descriptive and creative as possible when filling out the form.
-* Ensure that all required fields are filled out to avoid any submission issues.
-* You can upload multiple files and images to showcase your submission.
-* Review and edit your submission before submitting it.
-* If you need help or have questions, contact us and we will be happy to assist you.
+## Before Publishing
+This form accepts links rather than file uploads, so tell entrants where to host their sketches and videos and make sure your judges can open those links (some entrants will paste private-drive URLs by accident). State the deadline, judging criteria, and whether winning holes will actually be built before you share the form. Decide and publish who owns the winning designs; many contests require permission to build and photograph entries, and entrants should know that up front. If winning holes will be built for real play, have someone check each design for safety and accessibility before construction. Finally, confirm the notification inbox is monitored, because entrants will reply to confirmation emails with questions.

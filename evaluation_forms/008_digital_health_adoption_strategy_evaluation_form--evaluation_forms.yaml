@@ -4,189 +4,235 @@ inputSchema:
     title: Digital Health Adoption Strategy Evaluation Form
     pages:
     - id: 1
-      name: page_1
+      name: introduction
       label: Introduction
-      hint: null
+      hint: This evaluation measures how effectively your organization is adopting digital health tools and what is blocking or accelerating that progress. Answer the questions that apply to you; nothing here should require access to sensitive patient data.
       type: note
       options: []
       required: true
     - id: 2
-      name: page_2
-      label: Section 1
-      hint: null
+      name: respondent_role
+      label: Your Role or Title
+      hint: Enter your position or role, for example "IT Director" or "Clinical Program Lead", so your answers can be interpreted in context.
       type: text
-      options: []
-      required: false
-    - id: 3
-      name: section_1
-      label: section_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: section_1
-      label: section_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: page_3
-      label: page-3
-      hint: null
-      type: time
       options: []
       required: true
-    - id: 6
-      name: page_3
-      label: page-4
-      hint: null
+    - id: 3
+      name: current_state
+      label: Current State of Digital Health Adoption
+      hint: Briefly describe how digital health tools are currently used across the organization. Keep it factual and concise.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: page_4
-      label: page-5
-      hint: null
+      required: true
+    - id: 4
+      name: adoption_stage
+      label: Adoption Stage
+      hint: Choose the stage that best reflects the current rollout of digital health initiatives in your organization.
+      type: select_one
+      options:
+      - Not started
+      - Piloting a program
+      - Partial rollout
+      - Organization-wide rollout
+      - Fully embedded
+      required: true
+    - id: 5
+      name: staff_using_tools
+      label: Staff Using Digital Health Tools
+      hint: Enter the estimated number of employees or clinicians actively using digital health tools today.
       type: number
       options: []
       required: false
+    - id: 6
+      name: tools_in_use
+      label: Digital Health Tools in Use
+      hint: Enter how many distinct digital health tools or platforms the organization currently uses.
+      type: number
+      options: []
+      required: false
+    - id: 7
+      name: primary_goal
+      label: Primary Adoption Goal
+      hint: Select the main goal your organization expects to achieve through digital health adoption.
+      type: select_one
+      options:
+      - Improve patient outcomes
+      - Increase operational efficiency
+      - Reduce costs
+      - Enhance data collection
+      - Expand patient access
+      - Other
+      required: true
     - id: 8
-      name: page_4
-      label: page-6
-      hint: null
+      name: target_goal_date
+      label: Target Date for Goals
+      hint: Enter the date by which the organization expects to reach its digital health adoption goals.
       type: date
       options: []
       required: false
     - id: 9
-      name: page_5
-      label: page-7
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: page_6
-      label: page-8
-      hint: null
+      name: benefits_observed
+      label: Benefits Observed So Far
+      hint: Select all benefits your organization has observed since beginning digital health adoption.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Improved patient outcomes
+      - Increased operational efficiency
+      - Better data quality
+      - Cost savings
+      - Improved staff satisfaction
+      - Other
+      required: false
+    - id: 10
+      name: key_challenges
+      label: Key Challenges
+      hint: Select all challenges that have slowed or complicated digital health adoption.
+      type: select_multiple
+      options:
+      - Budget constraints
+      - Staff resistance
+      - Training gaps
+      - Integration issues
+      - Data security concerns
+      - Vendor limitations
+      - Other
       required: false
     - id: 11
-      name: page_6
-      label: page-9
-      hint: null
+      name: primary_driver
+      label: Primary Driver of Adoption
+      hint: Choose the single strongest factor driving your organization's move to digital health.
+      type: select_one
+      options:
+      - Leadership mandate
+      - Regulatory requirements
+      - Patient demand
+      - Operational efficiency
+      - Competitive pressure
+      - Other
+      required: true
+    - id: 12
+      name: secondary_drivers
+      label: Secondary Drivers
+      hint: Select any additional factors that support the adoption effort.
+      type: select_multiple
+      options:
+      - Leadership mandate
+      - Regulatory requirements
+      - Patient demand
+      - Operational efficiency
+      - Competitive pressure
+      - Other
+      required: false
+    - id: 13
+      name: departments_involved
+      label: Departments Involved
+      hint: List the departments or care areas participating in digital health adoption, separated by commas.
       type: text
       options: []
       required: false
-    - id: 12
-      name: page_6
-      label: page-10
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: page_7
-      label: page-11
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 14
-      name: page_7
-      label: page-12
-      hint: null
-      type: number
+      name: adoption_champion
+      label: Adoption Lead or Champion
+      hint: Enter the name and title of the person responsible for driving the digital health program.
+      type: text
       options: []
       required: false
     - id: 15
-      name: page_7
-      label: page-13
-      hint: null
-      type: text
-      options: []
+      name: ehr_integration
+      label: Electronic Health Record Integration
+      hint: Describe how well digital health tools connect with your existing electronic health record system.
+      type: select_one
+      options:
+      - Fully integrated
+      - Partially integrated
+      - Not integrated
+      - Not applicable
       required: false
     - id: 16
-      name: page_8
-      label: page-14
-      hint: null
-      type: text
-      options: []
+      name: staff_training
+      label: Staff Training Status
+      hint: Select the option that best describes training delivered to staff using the digital health tools.
+      type: select_one
+      options:
+      - No training provided
+      - Initial training only
+      - Ongoing training
+      - Advanced or certified training
       required: false
     - id: 17
-      name: page_8
-      label: page-15
-      hint: null
-      type: date
-      options: []
+      name: patient_adoption
+      label: Patient Adoption Level
+      hint: Rate how actively patients are engaging with the digital health tools being offered.
+      type: select_one
+      options:
+      - Low
+      - Moderate
+      - High
+      - Not applicable
       required: false
     - id: 18
-      name: page_9
-      label: page-16
-      hint: null
-      type: number
-      options: []
+      name: data_security_measures
+      label: Data Security Measures
+      hint: Select all data security controls currently in place for the digital health tools.
+      type: select_multiple
+      options:
+      - Encryption
+      - Role-based access controls
+      - Audit logging
+      - Regular risk assessments
+      - Vendor security reviews
+      - Not sure
       required: false
     - id: 19
-      name: page_10
-      label: page-17
-      hint: null
+      name: regulatory_notes
+      label: Regulatory and Compliance Notes
+      hint: Note any regulatory or compliance requirements affecting this program, such as local health data laws.
       type: text
       options: []
       required: false
     - id: 20
-      name: page_10
-      label: page-18
-      hint: null
-      type: number
-      options: []
+      name: evaluation_cadence
+      label: Evaluation Cadence
+      hint: Select how often the digital health adoption strategy is formally reviewed.
+      type: select_one
+      options:
+      - Quarterly
+      - Semi-annually
+      - Annually
+      - Ad hoc
       required: false
     - id: 21
-      name: page_11
-      label: page-19
-      hint: null
+      name: success_metrics
+      label: Success Metrics Used
+      hint: Describe the metrics or KPIs used to measure whether the adoption strategy is working.
       type: text
       options: []
       required: false
     - id: 22
-      name: page_12
-      label: page-20
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: annual_budget
+      label: Annual Digital Health Budget
+      hint: Enter the approximate annual budget allocated to digital health initiatives, in your organization's currency.
+      type: number
+      options: []
       required: false
     - id: 23
-      name: page_12
-      label: page-21
-      hint: null
+      name: future_plans
+      label: Future Plans
+      hint: Describe planned next steps or expansions to the digital health adoption strategy.
       type: text
       options: []
       required: false
     - id: 24
-      name: page_13
-      label: page-22
-      hint: null
+      name: readiness_rating
+      label: Overall Readiness Rating
+      hint: Rate the organization's overall readiness for digital health adoption from 1 (not ready) to 10 (fully ready).
+      type: number
+      options: []
+      required: true
+    - id: 25
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for anything not covered by the other questions.
       type: text
       options: []
-      required: false
-    - id: 25
-      name: page_13
-      label: page-23
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

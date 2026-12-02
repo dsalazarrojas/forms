@@ -1,36 +1,31 @@
 # Gaming Scholarship Program Application - Help Guide
+
 ## Purpose
-The Gaming Scholarship Program Application form is designed for individuals to apply for a scholarship related to gaming. The scholarship program aims to support and recognize gamers' skills and achievements.
+This form collects applications for a competitive gaming scholarship. It is used by student gamers to provide their contact information, academic background, competitive gaming experience, and a personal statement so a review committee can evaluate eligibility and merit. The form gathers identity, schooling, platform and title details, achievements, and a short essay.
 
 ## How To Complete This Form
-To complete the Gaming Scholarship Program Application form, follow these steps:
-
-1. Enter your name and contact information, including address, email, and phone number.
-2. Indicate if you are applying for the scholarship program ("Yes" or "No").
-3. Provide information about your availability, using the "Date" fields.
-4. Enter information about your gaming experience and availability, using the "Time" fields.
-5. Write essays to provide more context about your application (Essay 1, Essay 2, and Essay 3).
-6. Review and submit your application.
+1. Enter your full legal name, email, phone, and mailing address so the committee can contact you.
+2. Provide your current school, GPA, and expected graduation year.
+3. Select your primary gaming platform and enter your main competitive title, team affiliation, and a summary of your achievements and rankings.
+4. Write your personal statement explaining your academic and gaming goals and how the scholarship would help.
+5. Confirm you authorize academic verification, enter the application date, and submit.
 
 ## Field-by-Field Explanation
+* **First Name** (`applicant_first_name`, text, required): Your legal first name.
+* **Last Name** (`applicant_last_name`, text, required): Your legal last name.
+* **Email Address** (`applicant_email`, email, required): Where decision notifications will be sent.
+* **Phone Number** (`applicant_phone`, text, optional): An alternate contact number.
+* **Mailing Address** (`applicant_address`, text, optional): Your current mailing address.
+* **Current School or University** (`current_school`, text, required): The institution you currently attend.
+* **Current GPA** (`gpa`, text, optional): Your cumulative GPA; self-reported and subject to verification.
+* **Expected Graduation Year** (`graduation_year`, select_one, optional): Choose the year you expect to graduate.
+* **Primary Gaming Platform** (`gaming_platform`, select_one, required): The platform where you primarily compete.
+* **Primary Competitive Game or Title** (`primary_game`, text, required): Your main competitive game.
+* **Team or Organization Affiliation** (`team_affiliation`, text, optional): Team name or None.
+* **Competitive Achievements and Rankings** (`competitive_achievements`, text, required): Tournaments, ladders, or rankings that demonstrate your competitive level.
+* **Personal Statement** (`personal_statement`, text, required): 300 to 500 words on your goals and why you merit the award.
+* **I authorize verification of my academic records** (`transcript_consent`, select_one, required): Consent to verify enrollment and GPA.
+* **Application Date** (`application_date`, date, required): Submission date.
 
-* **Gamer Name (1)**: Enter your name as it appears on your official documents.
-* **Address**: Enter your current address, including street address and any other relevant information.
-* **Email**: Enter your email address where you can be contacted.
-* **Phone**: Enter your phone number where you can be contacted.
-* **Gaming Scholarship Program Application** (Program): Check "Yes" if you are applying for the scholarship program.
-* **Gaming Scholarship Program Application (Scholarship)**: Enter a number to indicate how many scholarships you are applying for.
-* **Gaming Scholarship Program Application Essay (1)**: Write a short essay explaining why you are a good fit for the scholarship program.
-* **Gaming Scholarship Program Application Essay (2)**: Write another short essay providing more context about your application.
-* **Gaming Scholarship Program Application Essay (3)**: Write a final essay summarizing your thoughts.
-* **Gaming Scholarship Program Application Date 1**: Select a date for your availability.
-* **Gaming Scholarship Program Application Time 1**: Select a time for your availability.
-* **Gaming Scholarship Program Application Date 2**: Select a date for your availability.
-* **Gaming Scholarship Program Application Time 2**: Select a time for your availability.
-* **Gaming Scholarship Program Application Date 3**: Select a date for your availability.
-* **Gaming Scholarship Program Application Time 3**: Select a time for your availability.
-* **Gaming Scholarship Program Application Date 4**: Select a date for your availability.
-* **Gaming Scholarship Program Application Time 4**: Select a time for your availability.
-* **Gamer Name 2**: Enter your name again (this field seems to be a duplicate field, please ignore).
-
-Note: The "Gamer Name 2" field is not necessary and can be removed or replaced with more relevant fields.
+## Before publishing
+Tailor the school list, graduation years, and platform/game options to the programs you actually support and verify they match your eligibility rules. This form collects an application only; submitting it does not guarantee an award, and any GPA or achievement claims should be verified against transcripts and official records before selection. Do not imply accreditation or affiliation with any game publisher unless you have it. Store personal and academic data securely, limit access to the review committee, and set a clear retention and deletion schedule. Confirm the consent language and privacy notice meet your institution's requirements and applicable student-privacy rules.

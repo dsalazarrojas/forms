@@ -1,59 +1,37 @@
-# small_claims_case_intake_form - Help Guide
+# Small Claims Case Intake Form - Help Guide
+
 ## Purpose
-The small claims case intake form is a template for capturing data from both plaintiffs and defendants for new cases. It is intended to gather user information, case details, and party information.
+
+This intake form collects initial information about a small claims dispute so a clerk, legal-aid volunteer, or clinic can decide whether and how to help. The person seeking assistance uses it to describe who is involved, what the dispute is about, how much is at stake, and where the case stands. It gathers only what is needed for a first screening — not the full evidentiary record.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill out the user information section with your name and contact information.
-2. Provide details about the case, including the type, value, and description.
-3. Enter information about the plaintiff and defendant, including their names, addresses, and other relevant details.
-4. Specify the court and case status.
-5. Enter any additional information about the case, such as the filing fee and filing date.
+Fill in your own contact information, then the other party's name and any address you have. Describe the dispute in plain language and enter the dollar amount at issue. Note whether you have already filed or been served and what documents you can provide. Be brief and factual — you will have a chance to share details with staff after this intake is reviewed.
 
 ## Field-by-Field Explanation
 
-* **User Information** (`user_info`, text, required: false): 
-  * Enter your name and contact information, including phone and email.
-* **Case Details** (`case_details`, text, required: false): 
-  * Provide a brief description of the case.
-* **Contact Information** (`contact_information`, text, required: false): 
-  * Enter your name and contact information, including phone and email.
-* **Plaintiff Party Info** (`plaintiff_party_info`, text, required: false): 
-  * Enter the name and address of the plaintiff.
-* **Defendant Party Info** (`defendant_party_info`, text, required: false): 
-  * Enter the name and address of the defendant.
-* **Case Type** (`case_type`, select_one, required: false): 
-  * Select the type of case (Small Claims, Eviction, or Other).
-* **Case Value** (`case_value`, number, required: false): 
-  * Enter the monetary value of the case.
-* **Case Description** (`case_description`, text, required: false): 
-  * Provide a brief description of the case.
-* **Court** (`case_court`, select_one, required: false): 
-  * Select the court that the case is being filed in (City, County, or Municipal).
-* **Case Status** (`case_status`, select_one, required: false): 
-  * Select the current status of the case (Filing, Pending, or Dismissed).
-* **Filing Fee** (`case_filing_fee`, number, required: false): 
-  * Enter the filing fee for the case.
-* **Filing Date** (`case_filing_date`, date, required: false): 
-  * Enter the date the case was filed.
-* **Close Date** (`case_close_date`, date, required: false): 
-  * Enter the date the case was closed.
-* **Close Result** (`case_close_result`, select_one, required: false): 
-  * Select the result of the case (Win, Lose, or Settled).
-* **Plaintiff Party Name** (`plaintiff_party_name`, text, required: false): 
-  * Enter the name of the plaintiff.
-* **Plaintiff Party Address** (`plaintiff_party_address`, text, required: false): 
-  * Enter the address of the plaintiff.
-* **Defendant Party Name** (`defendant_party_name`, text, required: false): 
-  * Enter the name of the defendant.
-* **Defendant Party Address** (`defendant_party_address`, text, required: false): 
-  * Enter the address of the defendant.
-* **Attorney** (`attorney`, text, required: false): 
-  * Enter the name of the attorney.
-* **Case Number** (`case_number`, text, required: false): 
-  * Enter the number of the case.
-* **Other** (`case_type_other`, select_one, required: false): 
-  * If the case type is Other, select 'Yes'. 
+* **Intake Taken By** (`intake_taken_by`, optional): Staff or volunteer who helped complete the intake, if someone assisted you.
+* **Client Full Name** (`client_full_name`, required): Legal name of the person seeking help with the small claim.
+* **Client Email** (`client_email`, optional): Email for follow-up. Provide phone instead if email is not reliable.
+* **Client Phone** (`client_phone`, required): Best phone number for scheduling or questions about this intake.
+* **Client Mailing Address** (`client_mailing_address`, optional): Mailing address for correspondence about the matter.
+* **Opposing Party Name** (`opposing_party_name`, required): Full name of the person or business on the other side.
+* **Opposing Party Address if Known** (`opposing_party_address`, optional): Last known address that might be used for service — leave blank if unknown.
+* **Category of Dispute** (`dispute_category`, required): Choose the type that fits closest; select Other when none match and explain in the summary.
+* **Amount in Dispute** (`amount_in_dispute`, required): Dollar amount sought. Leave the currency as dollars unless staff tells you otherwise.
+* **Brief Summary of the Dispute** (`dispute_summary`, required): A few factual sentences — what was agreed, what went wrong, when it happened, and what outcome you want.
+* **Expected County or Court** (`county_or_court`, optional): County where you believe the case belongs, if you know it.
+* **Have You Already Filed or Been Served** (`prior_action`, required): Current procedural posture so staff can spot urgent deadlines.
+* **Supporting Documents You Have** (`supporting_documents`, optional): Check any categories you can produce; bring the actual documents to your appointment.
+* **Deadline or Hearing Date if Any** (`deadline_or_hearing_date`, optional): Next date you must act by — a hearing, answer deadline, or service deadline.
+* **Potential Conflict of Interest** (`conflict_check`, optional): Flags whether the opposing party has a relationship with the intake organization so a conflicts check can be run.
 
-This guide is intended to help the user understand the purpose and use of the small claims case intake form.
+## Before publishing
+
+This form is an intake worksheet, not legal advice, and filing or screening with this form does not create an attorney-client relationship — say that explicitly on the form and the confirmation page. Small-claims dollar limits, filing fees, and court names vary by state and county, so add a jurisdiction line (e.g., "For ___ County, California — limit $10,000") rather than hard-coding limits that may be wrong elsewhere. Do not promise representation, a filing, or any outcome at intake. Keep intake records confidential, store them with access controls, and do not request Social Security numbers, account numbers, or full document uploads on an unauthenticated public form. Have someone familiar with local court rules review the published form before you use it.
+
+## Tips
+
+* Stick to facts and dates in the summary — save arguments about who was at fault for the consultation.
+* If you do not know the opposing party's address, write "unknown" rather than guessing.
+* Gather your documents before the appointment even if you checked "None Yet" here — contracts, receipts, photos, and prior letters matter more than a long written summary.

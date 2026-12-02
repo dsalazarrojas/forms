@@ -1,114 +1,135 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: location_task_checklist
+    title: Location Task Checklist
     pages:
     - id: 1
-      name: location_1
-      label: location_1
-      hint: null
+      name: checklist_title
+      label: Checklist Title
+      hint: Give this checklist a short name, for example "Downtown Store — Weekly Opening Checklist"
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_1
-      label: contact_1
-      hint: null
+      name: location_name
+      label: Location Name
+      hint: Enter the site, store, or office this checklist covers
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: manager_1
-      label: manager_1
-      hint: null
+      name: location_address
+      label: Location Address
+      hint: Street address or site identifier for this location
       type: text
       options: []
       required: false
     - id: 4
-      name: date_1
-      label: date_1
-      hint: null
-      type: date
+      name: responsible_person
+      label: Responsible Person
+      hint: Who is accountable for completing this checklist at this location
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: time_1
-      label: time_1
-      hint: null
-      type: time
+      name: supervisor_name
+      label: Supervisor or Manager
+      hint: Manager who will review and sign off on this checklist
+      type: text
       options: []
       required: false
     - id: 6
-      name: task_1
-      label: task_1
-      hint: null
-      type: text
+      name: checklist_date
+      label: Checklist Date
+      hint: Date these tasks are being completed
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: task_2
-      label: task_2
-      hint: null
-      type: text
+      name: checklist_time
+      label: Time Started
+      hint: Time you began working through the checklist
+      type: time
       options: []
       required: false
     - id: 8
-      name: task_3
-      label: task_3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: task_category
+      label: Task Category
+      hint: Choose the area these tasks belong to
+      type: select_one
+      options:
+      - Opening and Closing
+      - Cleaning and Safety
+      - Inventory and Stock
+      - Customer Service
+      - Maintenance and Equipment
+      - Other
+      required: true
     - id: 9
-      name: task_4
-      label: task_4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: task_1_status
+      label: Task 1 — Status
+      hint: Mark the status of the first task on your list
+      type: select_one
+      options:
+      - Not Started
+      - In Progress
+      - Completed
+      - Not Applicable
+      required: true
     - id: 10
-      name: task_5
-      label: task_5
-      hint: null
+      name: task_1_details
+      label: Task 1 — Description
+      hint: Describe the first task, for example "Check fire exits are clear and unlocked"
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: notes_1
-      label: notes_1
-      hint: null
-      type: note
-      options: []
+      name: task_2_status
+      label: Task 2 — Status
+      hint: Mark the status of the second task
+      type: select_one
+      options:
+      - Not Started
+      - In Progress
+      - Completed
+      - Not Applicable
       required: false
     - id: 12
-      name: notes_2
-      label: notes_2
-      hint: null
-      type: note
+      name: task_2_details
+      label: Task 2 — Description
+      hint: Describe the second task
+      type: text
       options: []
       required: false
     - id: 13
-      name: notes_3
-      label: notes_3
-      hint: null
-      type: note
-      options: []
+      name: task_3_status
+      label: Task 3 — Status
+      hint: Mark the status of the third task
+      type: select_one
+      options:
+      - Not Started
+      - In Progress
+      - Completed
+      - Not Applicable
       required: false
     - id: 14
-      name: location_2
-      label: location_2
-      hint: null
+      name: task_3_details
+      label: Task 3 — Description
+      hint: Describe the third task
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: issues_found
+      label: Issues or Exceptions Found
+      hint: Note anything incomplete, damaged, or needing follow-up
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: completion_notes
+      label: Completion Notes
+      hint: Any final comments before submitting or handing off this checklist
       type: text
       options: []
       required: false

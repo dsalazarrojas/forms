@@ -1,211 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: retail_innovation_lab_registration_form
+    title: Retail Innovation Lab Registration
     pages:
     - id: 1
       name: first_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Enter your first name as it should appear on your badge
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter your work email for registration confirmation
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached during the event
+      type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: company
-      label: company
-      hint: null
+      label: Company or Organization
+      hint: Enter your employer or organization name
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: job_title
+      label: Job Title
+      hint: Enter your current job title
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: role
-      label: role
-      hint: null
+      name: department
+      label: Department
+      hint: Enter your department or business unit
       type: text
       options: []
       required: false
     - id: 8
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
+      name: industry
+      label: Industry Sector
+      hint: Select the industry sector that best describes your organization
+      type: select_one
+      options:
+      - Retail
+      - E-Commerce
+      - Consumer Goods
+      - Technology
+      - Logistics and Supply Chain
+      - Marketing and Agency
+      - Other
       required: false
     - id: 9
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
+      name: job_level
+      label: Seniority Level
+      hint: Select your current seniority level
+      type: select_one
+      options:
+      - Individual Contributor
+      - Team Lead
+      - Manager
+      - Director
+      - VP or Above
+      - Founder or Owner
       required: false
     - id: 10
-      name: team
-      label: team
-      hint: null
-      type: text
-      options: []
+      name: job_type
+      label: Employment Type
+      hint: Select your employment arrangement
+      type: select_one
+      options:
+      - Full-Time
+      - Part-Time
+      - Contractor
+      - Founder or Self-Employed
+      - Student or Researcher
       required: false
     - id: 11
-      name: job_title
-      label: job_title
-      hint: null
+      name: location
+      label: City and Region
+      hint: Enter the city and region you will be traveling from
       type: text
       options: []
       required: false
     - id: 12
       name: innovation_description
-      label: innovation_description
-      hint: null
-      type: text
+      label: Innovation Interest
+      hint: In 2-4 sentences, describe the innovation, challenge, or idea you want
+        to explore at the lab
+      type: note
       options: []
-      required: false
+      required: true
     - id: 13
-      name: contact
-      label: contact
-      hint: null
+      name: company_representative
+      label: Emergency or Alternate Contact
+      hint: Enter an alternate contact name and phone or email
       type: text
       options: []
       required: false
     - id: 14
-      name: company_representative
-      label: company_representative
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: job_type
-      label: job_type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      required: false
-    - id: 16
-      name: industry
-      label: industry
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 17
-      name: job_level
-      label: job_level
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 18
-      name: job_type_1
-      label: job_type_1
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 19
-      name: job_type_2
-      label: job_type_2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 20
-      name: job_type_3
-      label: job_type_3
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 21
-      name: job_title_2
-      label: job_title_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: job_title_3
-      label: job_title_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: job_title_4
-      label: job_title_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: job_title_5
-      label: job_title_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: job_title_6
-      label: job_title_6
-      hint: null
-      type: text
+      name: date
+      label: Preferred Lab Date
+      hint: Select your preferred session date
+      type: date
       options: []
       required: false

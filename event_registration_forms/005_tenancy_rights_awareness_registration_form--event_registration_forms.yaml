@@ -15,62 +15,58 @@ inputSchema:
     title: Tenancy Rights Awareness Registration Form
     pages:
     - id: 1
-      name: participant_contact_details
-      label: Participant Contact Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it shown on the attendance list.
       type: text
       options: []
       required: true
     - id: 2
-      name: reasons_for_joining
-      label: Reasons for Joining
-      hint: Please provide a short description of why you are joining this event
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the email address where you want to receive event details.
+      type: email
       options: []
       required: true
     - id: 3
-      name: consent_updates
-      label: Consent for Updates
-      hint: null
+      name: current_role
+      label: Your Situation
+      hint: Select the option that best describes your current housing situation.
       type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      options: [Tenant, Landlord or Property Manager, Housing Advocate, Student, Other]
       required: true
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
+      name: reasons_for_joining
+      label: Reason for Joining
+      hint: Tell us briefly what you hope to learn from the session.
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: participant_interests
-      label: Participant Interests
-      hint: List of participant interests (e.g. Hiking, reading, etc.)
-      type: text
-      options: []
-      required: true
+      name: topics_of_interest
+      label: Topics of Interest
+      hint: Select the tenancy topics you most want the session to cover.
+      type: select_multiple
+      options: [Deposits and Rent, Repairs and Maintenance, Eviction and Notices, Lease Terms and Renewals, Discrimination and Harassment, Subletting and Assigning, Other]
+      required: false
     - id: 6
-      name: consent_participation
-      label: Consent for Participation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 7
-      name: additional_info
-      label: Additional Info
-      hint: null
+      name: accommodation_needs
+      label: Accessibility Needs
+      hint: Optional. Let us know of any accessibility needs so we can arrange the venue.
       type: text
       options: []
+      required: false
+    - id: 7
+      name: consent_updates
+      label: Consent to Receive Updates
+      hint: Choose whether we may email you updates about this and future sessions.
+      type: select_one
+      options: ["Yes, please send updates", "No"]
       required: true
     - id: 8
-      name: participant_interests_2
-      label: Participant Interests 2
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any questions or comments you would like the organizers to know.
       type: text
       options: []
       required: false

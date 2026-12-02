@@ -4,215 +4,147 @@ inputSchema:
     title: Podcast Production Survey
     pages:
     - id: 1
-      name: show_details
-      label: Show Details
-      hint: null
+      name: contact_name
+      label: Your Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: show_target_audience
-      label: Show Target Audience
-      hint: Who do you want to reach with your podcast?
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_email
+      label: Email Address
+      hint: An email address where we can reach you about your podcast.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: show_format
-      label: Show Format
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_phone
+      label: Phone Number
+      hint: An optional phone number where we can reach you.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: show_duration
-      label: Show Duration
-      hint: null
-      type: number
+      name: show_name
+      label: Podcast Show Name
+      hint: The name of your podcast show.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: show_language
-      label: Show Language
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: show_frequency
-      label: Show Frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: show_status
-      label: Show Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 8
-      name: contact_info
-      label: Contact Info
-      hint: How would you like to be contacted about this show?
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: service_needs
-      label: Service Needs
-      hint: What services are you looking for from our team?
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
       name: show_description
       label: Show Description
-      hint: Please describe your podcast show in 100 words or less.
+      hint: Describe your podcast show in 100 words or less.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: show_genre
+      label: Show Genre
+      hint: Choose the genre that best describes your podcast.
+      type: select_one
+      options:
+      - Comedy
+      - Education
+      - News
+      - True Crime
+      - Business
+      - Health
+      - Technology
+      - Other
+      required: true
+    - id: 7
+      name: show_format
+      label: Show Format
+      hint: Choose the format of your episodes.
+      type: select_one
+      options:
+      - Solo
+      - Interview
+      - Co-hosted
+      - Panel
+      - Narrative
+      - Other
+      required: true
+    - id: 8
+      name: show_language
+      label: Show Language
+      hint: The primary language of your podcast.
       type: text
       options: []
       required: false
-    - id: 11
-      name: target_audience_size
-      label: Target Audience Size
-      hint: How many people listen to your podcast per episode?
-      type: number
-      options: []
-      required: false
-    - id: 12
+    - id: 9
       name: episodes_per_month
       label: Episodes Per Month
       hint: How many episodes do you release per month?
       type: number
       options: []
-      required: false
-    - id: 13
-      name: engagement_strategy
-      label: Engagement Strategy
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 14
-      name: production_level
-      label: Production Level
-      hint: null
+      required: true
+    - id: 10
+      name: episode_length
+      label: Typical Episode Length
+      hint: Choose the typical length of your episodes.
       type: select_one
       options:
-      - High
-      - Low
-      required: false
-    - id: 15
-      name: recording_platform
-      label: Recording Platform
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: desired_outcome
-      label: Desired Outcome
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: show_budget
-      label: Show Budget
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: contact_method
-      label: Contact Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: preferred_communication
-      label: Preferred Communication
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: notes
-      label: Additional Notes
-      hint: null
+      - Under 20 minutes
+      - 20 to 40 minutes
+      - 40 to 60 minutes
+      - Over 60 minutes
+      required: true
+    - id: 11
+      name: target_audience
+      label: Target Audience
+      hint: Describe who your podcast is for and what you want to reach them.
       type: text
       options: []
+      required: true
+    - id: 12
+      name: audience_size
+      label: Audience Size Per Episode
+      hint: Approximately how many people listen to each episode? This is optional.
+      type: number
+      options: []
       required: false
-    - id: 21
-      name: show_genre
-      label: Show Genre
-      hint: null
+    - id: 13
+      name: current_stage
+      label: Current Stage
+      hint: Where is your podcast in its development right now?
+      type: select_one
+      options:
+      - Planning
+      - Recording
+      - Publishing
+      - Growing
+      required: true
+    - id: 14
+      name: production_needs
+      label: Production Services Needed
+      hint: Select the services you are looking for. Choose all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Editing
+      - Recording Equipment
+      - Show Notes
+      - Distribution
+      - Social Media
+      - Intro And Outro Music
+      - Other
       required: false
-    - id: 22
-      name: show_style
-      label: Show Style
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: show_niche
-      label: Show Niche
-      hint: null
+    - id: 15
+      name: budget_range
+      label: Budget Range
+      hint: Choose the budget range you have in mind for production support. This helps us tailor our proposal.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Under $500
+      - $500 to $1,500
+      - $1,500 to $5,000
+      - Over $5,000
       required: false
-    - id: 24
-      name: show_format
-      label: Show Format
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: show_status
-      label: Show Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details about your show or goals.
+      type: text
+      options: []
       required: false

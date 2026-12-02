@@ -1,40 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: nonprofit_nominee_evaluation_survey
+    title: Nonprofit Award Nominee Evaluation Survey
     pages:
     - id: 1
-      name: evaluation_scale
-      label: evaluation_scale
-      hint: null
-      type: number
+      name: nominee_name
+      label: Nominee Full Name
+      hint: The person being evaluated.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: leadership_scale
-      label: leadership_scale
-      hint: null
-      type: number
+      name: nominee_organization
+      label: Nominee Organization
+      hint: The nonprofit or community organization the nominee serves.
+      type: text
       options: []
       required: false
     - id: 3
-      name: service_scale
-      label: service_scale
-      hint: null
-      type: number
+      name: nominee_email
+      label: Nominee Email Address
+      hint: The nominee's email address, if you know it.
+      type: email
       options: []
       required: false
     - id: 4
-      name: impact_scale
-      label: impact_scale
-      hint: null
+      name: evaluation_scale
+      label: Overall Rating
+      hint: Rate the nominee's overall performance from 1 (needs improvement) to 10 (exceptional).
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
+      name: leadership_scale
+      label: Leadership Rating
+      hint: Rate the nominee's leadership on the same 1-10 scale.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: service_scale
+      label: Service Rating
+      hint: Rate the nominee's service to the community on the same 1-10 scale.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: impact_scale
+      label: Community Impact Rating
+      hint: Rate the tangible difference the nominee's work made, from 1 to 10.
+      type: number
+      options: []
+      required: true
+    - id: 8
       name: leadership_characteristics
-      label: leadership_characteristics
-      hint: null
+      label: Strongest Leadership Quality
+      hint: Choose the one leadership trait that best describes this nominee.
       type: select_one
       options:
       - Nominee demonstrates strong leadership skills
@@ -42,10 +63,10 @@ inputSchema:
       - Nominee is effective at communicating the vision of the nonprofit
       - Nominee has a strong work ethic
       required: false
-    - id: 6
+    - id: 9
       name: service_characteristics
-      label: service_characteristics
-      hint: null
+      label: Strongest Service Quality
+      hint: Choose the one service trait that best describes this nominee.
       type: select_one
       options:
       - Nominee provides excellent service to the community
@@ -53,65 +74,57 @@ inputSchema:
       - Nominee has a strong understanding of community needs
       - Nominee is passionate about their work
       required: false
-    - id: 7
+    - id: 10
       name: impact_characteristics
-      label: impact_characteristics
-      hint: null
+      label: Most Significant Impact
+      hint: Choose the statement that best captures the nominee's community impact.
       type: select_one
       options:
-      - Nominee has a strong understanding of the community they serve
-      - Nominee is effective at managing their time
-      - Nominee is highly organized
-      - Nominee is a strong communicator
-      required: false
-    - id: 8
-      name: evaluation_comments
-      label: evaluation_comments
-      hint: Please share your evaluation of the nominee's performance
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: nominee_name
-      label: nominee_name
-      hint: Nominee name
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: nominee_organization
-      label: nominee_organization
-      hint: Nominee’s organization
-      type: text
-      options: []
+      - Delivered programs that clearly met a documented community need
+      - Expanded services or reach beyond the previous year
+      - Built partnerships that increased the organization's capacity
+      - Produced measurable improvements for the people served
       required: false
     - id: 11
-      name: committee_member
-      label: committee_member
-      hint: Are you a member of the selection committee?
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 12
-      name: evaluation_score
-      label: evaluation_score
-      hint: Enter your evaluation score
-      type: number
+      name: evaluation_comments
+      label: Supporting Comments
+      hint: One or two specific examples that support your ratings.
+      type: text
       options: []
       required: false
+    - id: 12
+      name: committee_member
+      label: Committee Member Status
+      hint: Are you currently serving on the selection committee for this award?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: nominee_email
-      label: nominee_email
-      hint: Nominee’s email address
-      type: email
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Your full name so the committee knows who submitted this evaluation.
+      type: text
       options: []
       required: false
     - id: 14
+      name: evaluator_relationship
+      label: Evaluator Relationship To Nominee
+      hint: How do you know the nominee? Select the closest match.
+      type: select_one
+      options:
+      - Board or staff colleague
+      - Volunteer who worked alongside the nominee
+      - Supervisor or manager
+      - Beneficiary of the organization's services
+      - Community partner or funder
+      - Other
+      required: false
+    - id: 15
       name: committee_name
-      label: committee_name
-      hint: Committee name
+      label: Selection Committee Name
+      hint: Which committee or award cycle this evaluation belongs to.
       type: text
       options: []
       required: false

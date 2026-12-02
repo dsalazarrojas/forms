@@ -1,30 +1,29 @@
-# packaging_prototype_program_application_form - Help Guide
+# Packaging Prototype Program Application
+
 ## Purpose
-The "packaging_prototype_program_application_form" is designed to collect detailed project information for project proposals, program applications, or other project-related activities.
+This application is for designers, founders, and product teams seeking entry to a packaging prototype program. It is used by the applicant to describe the product, the packaging challenge, and the prototype type requested. The form collects project context, design links, contact details, and timing so reviewers can assess fit and feasibility.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter a brief description of the project in the "Project Description" field.
-2. Select the project type from the list provided in the "Project Type" field.
-3. Upload relevant files (e.g., design files, application files) in the corresponding fields.
-4. Provide contact information in the "Contact Information" field.
-5. Enter the project budget in the "Project Budget" field.
-6. Enter the evaluation date and time in the "Evaluation Date" and "Evaluation Time" fields, respectively.
+1. Enter your name, company, and a concise project description.
+2. Select the prototype type that best matches your goal.
+3. Add links to design files, your contact email and phone, estimated budget, and any preferred review date.
+4. Use Additional Notes for material or sustainability requirements, then submit.
 
 ## Field-by-Field Explanation
-* **Project Description** (project_description): Enter a brief description of the project, including its objectives, goals, and key features.
-* **Project Type** (project_type): Select the type of project (e.g., A, B, or C) that best describes the project.
-* **Design File** (design_file): Upload a relevant design file that supports the project proposal.
-* **Application File** (application_file): Upload a relevant application file that supports the project proposal.
-* **Contact Information** (contact_info): Select the relevant contact information (e.g., A, B, or C) that applies to the project.
-* **Project Budget** (project_budget): Enter the project's budget, including all relevant costs and expenses.
-* **Evaluation Date** (evaluation_date): Enter the date when the project will be evaluated.
-* **Evaluation Time** (evaluation_time): Enter the time when the project will be evaluated.
 
-## Tips
-* Ensure that all required fields are filled out accurately and completely.
-* Use the "Contact Information" field to provide relevant contact details.
-* Use the "Project Budget" field to provide a realistic budget that includes all relevant costs.
-* Ensure that the "Evaluation Date" and "Evaluation Time" fields are filled out according to the project's evaluation schedule.
-* Review and double-check the form for completeness and accuracy before submission.
+- **Applicant Name** — Primary contact who will receive the decision and next steps.
+- **Company or Organization** — Your business or studio name; individuals may leave this blank.
+- **Project Description** — 2–3 sentences on the product, target user, and what success looks like for the prototype (e.g., "compostable mailer for 30ml serum that survives drop testing").
+- **Prototype Type** — The focus of the build: primary pack, shipper, material trial, structural redesign, or other.
+- **Design File Link** — A viewable link to artwork, dieline, or CAD. Set sharing to "anyone with link can view" or enter N/A.
+- **Contact Email** — Where the acceptance, waitlist, or request-for-more-info will be sent.
+- **Contact Phone** — Optional but helpful if reviewers need quick clarification.
+- **Estimated Prototype Budget (USD)** — Your allocated budget. Honest numbers help reviewers scope materials and quantity.
+- **Preferred Review Date** — Your ideal timeline. The program will confirm whether it can be met.
+- **Additional Notes** — Quantity needed, material constraints, certifications sought (e.g., FSC, compostable), and any prior prototypes attempted.
+
+## Before publishing
+- Acceptance to the program does not guarantee production, funding, or intellectual-property protection. State selection criteria, cohort timing, and what participants receive (e.g., number of prototypes, feedback sessions) alongside the form.
+- Applicants should not upload proprietary files directly if the form storage is not access-controlled — use shareable links with appropriate permissions and remind them to remove sensitive pricing or trade secrets.
+- Customize the Prototype Type options and Budget guidance to match the current cohort's scope and replace the generic review date with the actual application window and decision date.
+- Limit access to submissions to program staff, retain them per your data policy, and do not imply certification or market approval will result from participation.

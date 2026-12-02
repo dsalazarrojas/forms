@@ -1,71 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: material_return_form
+    title: Material Return Form
     pages:
     - id: 1
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Enter the full name of the person returning the material
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_email
-      label: customer_email
-      hint: null
+      label: Customer Email
+      hint: Enter the email where return confirmation should be sent
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: item_description
-      label: Item Description
-      hint: null
+      name: order_reference
+      label: Order or Reference Number
+      hint: Enter the original order, invoice, or asset reference
       type: text
       options: []
       required: false
     - id: 4
-      name: item_quantity
-      label: Item Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: reason_for_return
-      label: Reason For Return
-      hint: null
+      name: item_description
+      label: Item Description
+      hint: Describe the material being returned
       type: text
       options: []
-      required: false
-    - id: 6
-      name: item_condition
-      label: Item Condition
-      hint: null
-      type: select_one
-      options:
-      - Damaged
-      - Defective
-      - Not Needed
-      required: false
-    - id: 7
-      name: item_value
-      label: Item Value
-      hint: null
+      required: true
+    - id: 5
+      name: item_quantity
+      label: Quantity Being Returned
+      hint: Enter the number of units being returned
       type: number
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: reason_for_return
+      label: Reason for Return
+      hint: Select the primary reason for returning the material
+      type: select_one
+      options:
+      - Damaged in Transit
+      - Defective or Not to Specification
+      - Excess or Not Needed
+      - Wrong Item Sent
+      - Other
+      required: true
+    - id: 7
+      name: item_condition
+      label: Current Condition of Material
+      hint: Select the condition of the material as you are returning it
+      type: select_one
+      options:
+      - Unopened and Unused
+      - Opened but Unused
+      - Used
+      - Damaged
+      required: true
     - id: 8
-      name: customer_note
-      label: Customer Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: date_received
-      label: Date Received
-      hint: null
+      name: return_date
+      label: Return Request Date
+      hint: Select the date you are submitting this return
       type: date
+      options: []
+      required: true
+    - id: 9
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any details about packaging, handling, or pickup needs
+      type: text
       options: []
       required: false

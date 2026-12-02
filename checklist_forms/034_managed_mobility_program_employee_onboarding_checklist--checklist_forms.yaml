@@ -6,134 +6,111 @@ inputSchema:
     - id: 1
       name: new_hire_details
       label: New Hire Details
-      hint: null
+      hint: Enter the new hire's full name and employee ID number.
       type: text
       options: []
       required: true
     - id: 2
-      name: device_handoff
-      label: Device Handoff
-      hint: null
-      type: text
+      name: employee_email
+      label: Employee Email
+      hint: The new hire's work email address.
+      type: email
       options: []
       required: true
     - id: 3
+      name: employee_phone
+      label: Employee Phone
+      hint: The new hire's direct phone number.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: services_offered
       label: Services Offered
-      hint: null
-      type: select_one
+      hint: Select every mobility service the new hire will be enrolled in.
+      type: select_multiple
       options:
-      - Mobility Service 1
-      - Mobility Service 2
-      - Mobility Service 3
-      required: false
-    - id: 4
-      name: mobility_services
-      label: Mobility Services
-      hint: null
-      type: select_one
-      options:
-      - Mobility Service 1
-      - Mobility Service 2
-      - Mobility Service 3
-      required: false
+      - Corporate Mobile Phone
+      - Data Plan
+      - Laptop with VPN
+      - Company Car Scheme
+      - Parking Permit
+      - Other
+      required: true
     - id: 5
-      name: date_of_handoff
-      label: Date Of Handoff
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: requestor
+      label: Requestor
+      hint: Select who is requesting this onboarding.
+      type: select_one
+      options:
+      - Hiring Manager
+      - HR Representative
+      - IT Administrator
+      - Department Head
+      - Other
+      required: true
     - id: 6
-      name: time_of_handoff
-      label: Time Of Handoff
-      hint: null
-      type: time
+      name: requestor_email
+      label: Requestor Email
+      hint: Email of the person submitting this checklist, for follow-up questions.
+      type: email
       options: []
       required: false
     - id: 7
-      name: requestor
-      label: Requestor
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      name: requestor_phone
+      label: Requestor Phone
+      hint: Phone number of the person submitting this checklist.
       type: text
       options: []
       required: false
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: approval_date
-      label: Approval Date
-      hint: null
+    - id: 8
+      name: date_of_handoff
+      label: Date Of Handoff
+      hint: Date the devices and services are scheduled to be handed over.
       type: date
       options: []
       required: true
-    - id: 12
-      name: approved_by
-      label: Approved By
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+    - id: 9
+      name: time_of_handoff
+      label: Time Of Handoff
+      hint: Time scheduled for the handoff.
+      type: time
+      options: []
       required: false
-    - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+    - id: 10
+      name: approval_date
+      label: Approval Date
+      hint: Date the onboarding request was approved.
+      type: date
       options: []
       required: true
-    - id: 14
-      name: device_handoff_status
-      label: Device Handoff Status
-      hint: null
+    - id: 11
+      name: approved_by
+      label: Approved By
+      hint: Select the people or teams who approved this onboarding.
       type: select_multiple
       options:
+      - Mobility Program Manager
+      - HR
+      - IT
+      - Finance
+      - Department Head
+      required: false
+    - id: 12
+      name: device_handoff_status
+      label: Device Handoff Status
+      hint: Current status of the device handoff.
+      type: select_one
+      options:
+      - Not Started
       - In Progress
       - Done
       - N/A
+      required: true
+    - id: 13
+      name: notes
+      label: Notes
+      hint: Add any additional notes or comments about the onboarding.
+      type: note
+      options: []
       required: false
-    - id: 15
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: requestor_phone
-      label: Requestor Phone
-      hint: null
-      type: text
-      options: []
-      required: true

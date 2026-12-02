@@ -12,54 +12,62 @@
 inputSchema:
   type: object
   properties:
-    title: grant-proposal-coaching-registration-form
+    title: Grant Proposal Coaching Registration Form
     pages:
     - id: 1
       name: participant_details
-      label: Participant Details
-      hint: null
+      label: Your Name and Organization
+      hint: Your full name plus the nonprofit, school, or organization on whose behalf you are applying.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: scheduling_preferences
-      label: Scheduling Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Preferred Session Format
+      hint: How you would like to meet your coach.
+      type: select_one
+      options:
+      - Video call (Zoom or Google Meet)
+      - Phone call
+      - In person
+      required: true
     - id: 3
       name: goals_and_goals
-      label: Goals
-      hint: null
+      label: Coaching Goals
+      hint: What you want to achieve, e.g. a specific grant deadline, a funder you are targeting, or a section that keeps getting criticized.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      label: Email Address
+      hint: Used for session confirmations, coach introductions, and sharing annotated drafts.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: scheduling_date_time
-      label: Scheduling Date and Time
-      hint: null
-      type: text
+      label: Preferred Date for First Session
+      hint: The earliest date you could start. Leave blank if you are flexible on start timing.
+      type: date
       options: []
       required: false
     - id: 6
       name: grant_writing_support_needs
-      label: Grant Writing Support Needs
-      hint: null
-      type: text
-      options: []
+      label: Grant Writing Support Needed
+      hint: Choose every stage where you want hands-on help.
+      type: select_multiple
+      options:
+      - Finding and shortlisting grant opportunities
+      - Outlining and structuring the proposal
+      - Drafting narrative sections
+      - Budget narrative and justification
+      - Editing and proofreading a near-final draft
       required: false
     - id: 7
       name: scheduling_availability
-      label: Scheduling Availability
-      hint: null
+      label: Weekly Availability
+      hint: Recurring days and time windows with your time zone, e.g. "Tue/Thu 10am-12pm CT".
       type: text
       options: []
-      required: false
+      required: true

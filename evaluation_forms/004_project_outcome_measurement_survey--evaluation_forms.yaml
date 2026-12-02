@@ -4,203 +4,177 @@ inputSchema:
     title: Project Outcome Measurement Survey
     pages:
     - id: 1
-      name: page_one
-      label: Project Information
-      hint: null
-      type: note
+      name: project_name
+      label: Project Name
+      hint: Enter the name of the project or program being evaluated.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_information
-      label: Participant Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: respondent_role
+      label: Your Role
+      hint: Choose the role that best describes how you are involved with this project.
+      type: select_one
+      options: [Project Participant, Community Member, Staff Member, Partner Organization, Other]
+      required: true
     - id: 3
-      name: participant_survey
-      label: Participant Survey
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: participant_survey_1
-      label: Project Outcome
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: participant_survey_2
-      label: Project Impact
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: project_outcome_scale
-      label: Project Outcome Scale
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: participant_outcome_scale_1
-      label: Project Outcome Scale 1
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: participant_outcome_scale_2
-      label: Project Outcome Scale 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: project_outcome_scale_3
-      label: Project Outcome Scale 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: participant_outcome_scale_4
-      label: Project Outcome Scale 4
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: participant_outcome_scale_5
-      label: Project Outcome Scale 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: participant_outcome_scale_6
-      label: Project Outcome Scale 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: participant_outcome_scale_7
-      label: Project Outcome Scale 7
-      hint: null
+      name: survey_date
+      label: Survey Date
+      hint: Enter the date you are completing this survey.
       type: date
       options: []
+      required: true
+    - id: 4
+      name: knowledge_change
+      label: Knowledge Gained
+      hint: Rate how much new knowledge you gained through the project.
+      type: select_one
+      options: ["1 - None", "2 - A little", "3 - Some", "4 - Quite a bit", "5 - A great deal"]
+      required: true
+    - id: 5
+      name: skills_change
+      label: Skills Gained
+      hint: Rate how much the project improved your practical skills.
+      type: select_one
+      options: ["1 - None", "2 - A little", "3 - Some", "4 - Quite a bit", "5 - A great deal"]
+      required: true
+    - id: 6
+      name: attitude_change
+      label: Change in Attitude
+      hint: Rate how much the project changed your awareness or attitudes about the topic.
+      type: select_one
+      options: ["1 - None", "2 - A little", "3 - Some", "4 - Quite a bit", "5 - A great deal"]
+      required: true
+    - id: 7
+      name: behavior_change
+      label: Change in Behavior
+      hint: Rate how much the project changed the way you act in daily life.
+      type: select_one
+      options: ["1 - None", "2 - A little", "3 - Some", "4 - Quite a bit", "5 - A great deal"]
+      required: true
+    - id: 8
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Rate your overall satisfaction with the project experience.
+      type: select_one
+      options: ["1 - Very dissatisfied", "2 - Dissatisfied", "3 - Neutral", "4 - Satisfied", "5 - Very satisfied"]
+      required: true
+    - id: 9
+      name: goals_met
+      label: Were Project Goals Met?
+      hint: Indicate how well the project achieved the goals it set out to accomplish.
+      type: select_one
+      options: ["Fully met", "Mostly met", "Partially met", "Not met", "Unsure"]
+      required: true
+    - id: 10
+      name: outcomes_apply_to_future
+      label: Will You Apply What You Learned?
+      hint: Tell us whether you expect to use the knowledge or skills gained in the future.
+      type: select_one
+      options: ["Yes, definitely", "Probably", "Unsure", "Probably not", "No"]
+      required: true
+    - id: 11
+      name: recommend_project
+      label: Would You Recommend This Project?
+      hint: Choose the option that best reflects whether you would recommend the project to others.
+      type: select_one
+      options: ["Yes", "No", "Unsure"]
+      required: true
+    - id: 12
+      name: benefits_received
+      label: Main Benefits Received
+      hint: Select all of the benefits you received from the project.
+      type: select_multiple
+      options: [New Knowledge, New Skills, New Connections, Personal Confidence, Job or Study Opportunities, Improved Well-Being, Other]
+      required: false
+    - id: 13
+      name: challenges_faced
+      label: Challenges Faced
+      hint: Select any challenges you experienced while taking part in the project.
+      type: select_multiple
+      options: [Time Constraints, Travel or Access, Cost, Lack of Information, None, Other]
       required: false
     - id: 14
-      name: participant_outcome_scale_8
-      label: Project Outcome Scale 8
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: participant_outcome_scale_9
-      label: Project Outcome Scale 9
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: participant_outcome_scale_10
-      label: Project Outcome Scale 10
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: participant_outcome_scale_11
-      label: Project Outcome Scale 11
-      hint: null
+      name: most_valuable_aspect
+      label: Most Valuable Aspect
+      hint: Describe the single most valuable part of the project for you.
       type: text
       options: []
       required: false
-    - id: 18
-      name: participant_outcome_scale_12
-      label: Project Outcome Scale 12
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: participant_outcome_scale_13
-      label: Project Outcome Scale 13
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: participant_outcome_scale_14
-      label: Project Outcome Scale 14
-      hint: null
-      type: number
+    - id: 15
+      name: least_valuable_aspect
+      label: Least Valuable Aspect
+      hint: Describe anything about the project that you found least useful or valuable.
+      type: text
       options: []
       required: false
-    - id: 21
-      name: participant_outcome_scale_15
-      label: Project Outcome Scale 15
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 16
+      name: improvements_suggested
+      label: Suggested Improvements
+      hint: Suggest anything the project team could change to improve the experience.
+      type: text
+      options: []
       required: false
+    - id: 17
+      name: participation_frequency
+      label: How Often Did You Take Part?
+      hint: Select how frequently you participated in project activities.
+      type: select_one
+      options: ["Every session", "Most sessions", "Some sessions", "One or two sessions"]
+      required: false
+    - id: 18
+      name: length_appropriate
+      label: Was the Project Length Appropriate?
+      hint: Tell us whether the overall duration of the project felt right.
+      type: select_one
+      options: ["Too short", "About right", "Too long"]
+      required: true
+    - id: 19
+      name: materials_quality
+      label: Quality of Materials
+      hint: Rate the quality of the materials, activities, and resources provided.
+      type: select_one
+      options: ["1 - Poor", "2 - Fair", "3 - Good", "4 - Very good", "5 - Excellent"]
+      required: true
+    - id: 20
+      name: staff_support
+      label: Support From Staff
+      hint: Rate the support and guidance you received from project staff.
+      type: select_one
+      options: ["1 - Poor", "2 - Fair", "3 - Good", "4 - Very good", "5 - Excellent"]
+      required: true
+    - id: 21
+      name: measured_outcome
+      label: Most Important Outcome
+      hint: Select the outcome you think matters most as a result of this project.
+      type: select_one
+      options: [Knowledge Gain, Skill Development, Behavior Change, Community Impact, Participant Satisfaction]
+      required: true
     - id: 22
-      name: participant_outcome_scale_16
-      label: Project Outcome Scale 16
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback that would help us evaluate the project.
       type: text
       options: []
       required: false
     - id: 23
-      name: project_outcome_scale_17
-      label: Project Outcome Scale 17
-      hint: null
-      type: date
+      name: follow_up_contact_consent
+      label: May We Contact You for Follow-Up?
+      hint: Choose whether we may contact you for a follow-up interview about the project.
+      type: select_one
+      options: ["Yes, I consent", "No, thank you"]
+      required: true
+    - id: 24
+      name: contact_email
+      label: Contact Email
+      hint: Optional email if you consented to follow-up contact.
+      type: email
       options: []
       required: false
-    - id: 24
-      name: participant_outcome_scale_18
-      label: Project Outcome Scale 18
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 25
-      name: participant_outcome_scale_19
-      label: Project Outcome Scale 19
-      hint: null
+      name: feedback_permission
+      label: May We Quote Your Feedback?
+      hint: Tell us whether we may quote your written feedback in reports.
       type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      options: ["Yes, anonymously", "Yes, with my name", "No"]
+      required: true

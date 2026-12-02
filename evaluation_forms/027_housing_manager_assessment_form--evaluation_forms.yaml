@@ -1,75 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: housing_manager_assessment_form
+    title: Housing Manager Performance Assessment Form
     pages:
     - id: 1
       name: supervisor_name
-      label: supervisor_name
-      hint: null
+      label: Supervisor Name
+      hint: Enter your full name and job title as the person conducting this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: evaluation_date
       label: Evaluation Date
-      hint: null
+      hint: Enter the date you completed the assessment.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: rating_overall_performance
-      label: rating_overall_performance
-      hint: null
+      label: Overall Performance Rating
+      hint: Score total job performance from 1 (unsatisfactory) to 5 (outstanding), using whole numbers.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: comment_overall_performance
-      label: comment_overall_performance
-      hint: null
+      label: Overall Performance Comments
+      hint: Give specific examples supporting the score. Required in spirit for any rating of 2 or below.
       type: text
       options: []
       required: false
     - id: 5
       name: rating_leadership
-      label: rating_leadership
-      hint: null
+      label: Leadership Rating
+      hint: Score how the manager sets direction, delegates, and supports residence staff, from 1 to 5.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: comment_leadership
-      label: comment_leadership
-      hint: null
+      label: Leadership Comments
+      hint: Describe an observed example, such as handling an emergency or covering a staffing gap.
       type: text
       options: []
       required: false
     - id: 7
       name: rating_communication
-      label: rating_communication
-      hint: null
+      label: Communication Rating
+      hint: Score clarity and timeliness with residents, staff, and senior management, from 1 to 5.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: comment_communication
-      label: comment_communication
-      hint: null
+      label: Communication Comments
+      hint: Note strengths or gaps, such as responsiveness to resident complaints or quality of staff briefings.
       type: text
       options: []
       required: false
     - id: 9
       name: rating_teamwork
-      label: rating_teamwork
-      hint: null
+      label: Teamwork Rating
+      hint: Score collaboration across departments and fairness in sharing workload, from 1 to 5.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
       name: comment_teamwork
-      label: comment_teamwork
-      hint: null
+      label: Teamwork Comments
+      hint: Describe how the manager works with maintenance, front desk, or partner departments, with an example if possible.
       type: text
       options: []
       required: false

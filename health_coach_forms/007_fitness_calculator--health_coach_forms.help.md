@@ -1,52 +1,39 @@
-# fitness_calculator - Help Guide
+# Fitness Calculator — Help Guide
+
 ## Purpose
-This form is designed to help users calculate their fitness goals and track their progress by providing a set of fields to input various aspects of their physical activity, exercise routines, and other relevant factors.
+This form is used by clients of a health coach to provide their basic measurements and activity habits so the coach can calculate fitness estimates — such as daily calorie targets, body mass index, and training volume — and tailor a workout plan. It collects your age, height, current weight, and optional target weight, your fitness goal, and details about how often, how long, and how intensely you exercise. The coach uses this information to set realistic starting points and adjust the plan over time.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To complete this form, please follow the instructions below:
 
-1. Enter your height, weight, age, exercise duration, and rest days.
-2. Select your exercise frequency, exercise level, and type.
-3. Choose your workout days and time of day for exercise.
-4. Select your goal (weight loss, gain, maintain, or improve overall fitness).
-5. Enter your goal frequency.
-6. Provide your current weight.
-7. Input your target weight.
-8. Choose your exercise type (cardio, strength, flexibility, balance, stretching, or other).
-9. Select your exercise intensity (high, low, or medium).
-10. Choose your workout type (weightlifting, cardio, stretching, or resting).
-11. Input your exercise time (optional).
-12. Select your rest type (morning, evening, afternoon, or any time).
-13. Choose your exercise time of day (morning, evening, afternoon, or any time).
-14. Enter your exercise frequency.
-15. Enter your rest frequency.
-16. Enter your form submission comments (optional).
+1. Enter your name if you want your results matched to your account.
+2. Provide your age, height in inches, and current weight in pounds. Add a target weight if you have one.
+3. Select your main fitness goal.
+4. Tell your coach how often, how long, and how intensely you exercise, and on which days.
+5. Optionally note your rest days, daily water intake, and average sleep.
+6. Use the Health Notes field to flag any injuries, conditions, or limitations your coach should know about, then submit.
 
 ## Field-by-Field Explanation
 
-* **height**: Enter your height in inches.
-* **weight**: Enter your weight in pounds.
-* **age**: Enter your age in years.
-* **exercise_duration**: Enter the duration of your exercises in minutes.
-* **rest_days**: Enter the number of rest days you have per week.
-* **exercise_frequency**: Select how frequently you exercise per week (number).
-* **exercise_level**: Choose your exercise level (Low, Medium, High).
-* **exercise_type**: Select the types of exercises you perform (cardio, strength, flexibility, balance, stretching, or other).
-* **exercise_intensity**: Choose your exercise intensity (High, Low, Medium).
-* **workout_days**: Select the days you perform your workouts (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday).
-* **workout_time**: Enter the time you exercise (optional).
-* **sleep_quality**: Currently not included in the YAML, but it would be a good idea to include this field.
-* **goal**: Choose your fitness goal (Lose weight, Gain weight, Maintain weight, Improve overall fitness).
-* **goal_frequency**: Enter how often you want to achieve your goal (number).
-* **current_weight**: Enter your current weight in pounds.
-* **target_weight**: Enter your target weight in pounds.
-* **exercise_type**: Select the types of exercises you perform (cardio, strength, flexibility, balance, stretching, or other).
-* **workout_type**: Choose your workout type (weightlifting, cardio, stretching, or resting).
-* **workout_time**: Enter the time you spend working out (optional).
-* **rest_type**: Select the time of day you rest (morning, evening, afternoon, or any time).
-* **exercise_time_of_day**: Choose the time of day you exercise (morning, evening, afternoon, or any time).
-* **exercise_frequency**: Select how frequently you exercise (number).
-* **rest_frequency**: Enter the number of rest days you have per week.
-* **form_submission**: Enter any additional comments about your form submission (optional).
+* **Your Name**: Optional. So your coach can match results to your account.
+* **Age**: Your age in years, used in calorie and fitness estimates.
+* **Height**: Your height in inches (for example, 67).
+* **Current Weight**: Your current weight in pounds.
+* **Target Weight**: Optional. Your goal weight in pounds.
+* **Fitness Goal**: Lose weight, gain weight, maintain weight, or improve overall fitness.
+* **Exercise Frequency**: How many days per week you typically exercise.
+* **Exercise Duration**: The average length of one workout, in minutes.
+* **Exercise Intensity**: Low, medium, or high intensity.
+* **Workout Days**: The days of the week you normally work out.
+* **Preferred Workout Time**: Optional. Morning, afternoon, or evening.
+* **Exercise Types**: Cardio, strength training, flexibility, balance, stretching, or other.
+* **Rest Days per Week**: Optional. How many full rest days you take.
+* **Daily Water Intake**: Optional. About how many glasses of water per day.
+* **Average Sleep per Night**: Optional. Hours of sleep on an average night.
+* **Health Notes**: Optional. Injuries, conditions, or limitations your coach should know about.
 
-Note: This help guide is based on the provided YAML, but some fields may not be included due to missing information (e.g., **sleep_quality**).
+## Before Publishing
+- Fitness estimates from this form are general estimates, not medical assessments. Include a note that the results are informational and are not a diagnosis or treatment plan.
+- Encourage clients to check with a qualified healthcare provider before starting a new exercise program, especially if they have a health condition or have been inactive.
+- The Health Notes field may collect sensitive health information. Make sure this data is stored securely and shared only with the client's own coach.
+- Age, height, and weight are required because they feed the calculation. If you change the calculation method, confirm the form's units (inches and pounds) match what your formulas expect.

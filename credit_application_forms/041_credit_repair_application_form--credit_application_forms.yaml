@@ -1,187 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: credit_repair_application_form
+    title: Credit Repair Service Application
     pages:
     - id: 1
-      name: user_info
-      label: user_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: full_name
-      label: full_name
-      hint: null
+      label: Full Name
+      hint: Enter your full legal name as it appears on your government-issued ID.
       type: text
       options: []
       required: true
-    - id: 3
+    - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We will use this email to send you updates about your application and your service agreement.
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Enter the phone number where you can be reached during business hours.
       type: text
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Your date of birth helps us match you to the correct credit report.
       type: date
       options: []
       required: true
-    - id: 6
+    - id: 5
       name: address
-      label: address
-      hint: null
+      label: Current Mailing Address
+      hint: Enter your current street address, city, state, and ZIP code.
       type: text
       options: []
       required: true
-    - id: 7
+    - id: 6
       name: employment_status
-      label: employment_status
-      hint: null
+      label: Employment Status
+      hint: Select the option that best describes your current work situation.
       type: select_one
       options:
       - Employed
+      - Self-Employed
       - Unemployed
-      required: true
-    - id: 8
+      - Retired
+      required: false
+    - id: 7
       name: income
-      label: income
-      hint: null
+      label: Monthly Gross Income
+      hint: Optional. Enter your approximate monthly income before taxes to help us understand your financial picture.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: credit_score
+      label: Current Credit Score
+      hint: Enter the credit score you most recently saw. If you are not sure, give your best estimate.
       type: number
       options: []
       required: true
     - id: 9
-      name: loan_amount
-      label: loan_amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 10
-      name: credit_score
-      label: credit_score
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 11
-      name: loan_terms
-      label: loan_terms
-      hint: null
-      type: select_multiple
-      options:
-      - '30'
-      - '60'
-      - '90'
-      required: true
-    - id: 12
-      name: credit_agency
-      label: credit_agency
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: client_id
-      label: client_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: client_type
-      label: client_type
-      hint: null
+      name: credit_bureau
+      label: Credit Bureau Used
+      hint: Select the credit bureau whose report or score you are referencing, if you know it.
       type: select_one
       options:
-      - Business
-      - Personal
+      - Equifax
+      - Experian
+      - TransUnion
+      - Not Sure
+      required: false
+    - id: 10
+      name: primary_goal
+      label: Primary Credit Goal
+      hint: Tell us what you most want help with so we can tailor your service plan.
+      type: select_one
+      options:
+      - Remove inaccurate negative items
+      - Reduce outstanding balances
+      - Raise my credit score
+      - Understand my credit report
+      - Not sure yet
       required: true
-    - id: 15
-      name: loan_terms_note
-      label: loan_terms_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: loan_amount_note
-      label: loan_amount_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: credit_score_note
-      label: credit_score_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: credit_agency_note
-      label: credit_agency_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: employment_status_note
-      label: employment_status_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: loan_terms_note
-      label: loan_terms_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: client_id_note
-      label: client_id_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: loan_amount_note
-      label: loan_amount_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: employment_status_note
-      label: employment_status_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: credit_score_note
-      label: credit_score_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: credit_agency_note
-      label: credit_agency_note
-      hint: null
-      type: note
-      options: []
-      required: false
+    - id: 11
+      name: client_type
+      label: Application Type
+      hint: Let us know whether this application is for your personal credit file or a business credit file.
+      type: select_one
+      options:
+      - Personal
+      - Business
+      required: true

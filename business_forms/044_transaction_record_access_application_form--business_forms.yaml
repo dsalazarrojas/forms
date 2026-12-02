@@ -1,47 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: transaction_record_access_application_form
+    title: Transaction Record Access Application
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name as it appears in company records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name as it appears in company records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used only to verify identity for restricted records.
       type: date
       options: []
       required: false
     - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Your company email where approval updates will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone_number
-      label: Phone Number
-      hint: null
+      label: Work Phone Number
+      hint: Best number to reach you if records need clarification.
       type: text
       options: []
       required: false
     - id: 6
       name: department
       label: Department
-      hint: null
+      hint: Select the department that owns or requested the transaction.
       type: select_one
       options:
       - Accounting
@@ -50,70 +50,63 @@ inputSchema:
       - IT
       - Sales
       - Marketing
-      required: false
+      required: true
     - id: 7
       name: job_title
       label: Job Title
-      hint: null
+      hint: Your current role, for example Senior Accountant.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: job_description
-      label: Job Description
-      hint: null
+      label: Role Summary
+      hint: One sentence describing your responsibilities relevant to this access.
       type: text
       options: []
       required: false
     - id: 9
       name: transaction_id
       label: Transaction ID
-      hint: null
+      hint: The exact ID from the ledger or receipts system.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: transaction_date
       label: Transaction Date
-      hint: null
+      hint: Date the transaction was posted, if known.
       type: date
       options: []
       required: false
     - id: 11
       name: access_duration
-      label: Access Duration
-      hint: null
+      label: Access Duration (Days)
+      hint: Number of days you need access, for example 7.
       type: number
       options: []
-      required: false
+      required: true
     - id: 12
       name: reason_for_request
       label: Reason for Request
-      hint: null
+      hint: Briefly explain why you need this record and how you will use it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: manager_approval
-      label: Manager Approval
-      hint: null
-      type: select_multiple
+      label: Manager Decision
+      hint: To be completed by your manager only.
+      type: select_one
       options:
       - Approve
       - Reject
-      - Hold
+      - Hold for More Information
       required: false
     - id: 14
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Any extra context for the reviewer.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: submit
-      label: Submit
-      hint: null
-      type: note
       options: []
       required: false

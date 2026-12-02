@@ -80,3 +80,9 @@ The Community Sustainability Application form is used by community members to ap
 * Check the submission guidelines for specific requirements and deadlines.
 
 This help guide will assist you in filling out the Community Sustainability Application form. Remember to review and edit your answers carefully and ensure all required fields are completed accurately. Good luck with your application!
+
+## Before Publishing
+- **Publish the eligibility and criteria before you take applications**: This form asks for a budget request and project details, so applicants need to know the funding range, what the program prioritizes, and who is eligible (individual vs. organization) before they invest time filling it in. Link those rules from the form page so responses are usable.
+- **Say what happens with the financial numbers**: Budget Requested, Total Project Budget, and funding-source answers are sensitive. Be clear on the form about who reviews them and whether they stay confidential, and limit access to the review committee.
+- **Set expectations for follow-up**: The Reporting Commitment field lets applicants choose their reporting cadence. Agree on a single default (quarterly is common) and document it in the award letter, or applicants will pick "upon request" and you'll have no reliable reporting schedule.
+- **Define how incomplete or ineligible applications are handled**: Before opening the form, decide whether you notify applicants who aren't funded, how long you keep their data, and whether you can reuse a strong application for a future cycle with their permission.

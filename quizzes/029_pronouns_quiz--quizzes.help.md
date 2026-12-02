@@ -1,36 +1,34 @@
 # Pronouns Quiz - Help Guide
+
 ## Purpose
-This form is designed to test your knowledge and understanding of pronouns. It consists of multiple sections that require you to select the correct answers based on the provided sentences.
+
+This quiz is used by language teachers and learners to practice choosing the correct English pronoun for a sentence. Each question gives a sentence with a blank and four pronoun options, and the learner picks the one that fits. It is a self-assessment exercise for classroom practice or self-study, not a graded or official examination.
 
 ## How To Complete This Form
-1. Read each question carefully and choose the correct answer from the provided options.
-2. Make sure to fill out all required fields.
-3. Double-check your answers before submitting the form.
+
+* Read each sentence, including the clue in parentheses, before choosing an answer.
+* Pick the single option that best completes the sentence; there is only one correct answer per question.
+* If you are unsure, choose your best guess and note the question under Questions or Feedback so a teacher can go over it.
+* Answer all 10 questions; the Introduction is informational and has nothing to answer.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (1, note, required: false): This is a brief introduction to the quiz. Read it carefully before proceeding.
-* **Gender** (2, select_one, required: false): Choose 'Yes' if the sentence contains a pronoun that corresponds to a specific gender. Choose 'No' otherwise.
-* **Gender Identity** (3, select_multiple, required: false): Select all pronouns that match the gender identity of the subject in the sentence.
-* **Pronouns** (4, select_multiple, required: false): Select all pronouns that are present in the sentence.
-* **Verb Form** (5, select_one, required: false): Choose 'Yes' if the sentence uses the correct verb form to match the subject-verb agreement.
-* **Verb Tense** (6, select_multiple, required: false): Select all verb tenses that are present in the sentence.
-* **Correct Response** (7, select_multiple, required: false): Choose 'Yes' if the sentence is correct in terms of pronoun usage.
-* **Incorrect Response** (8, select_multiple, required: false): Choose 'Yes' if the sentence is incorrect in terms of pronoun usage.
-* **Correct Verb Form** (9, select_multiple, required: false): Select all correct verb forms that match the subject-verb agreement.
-* **Correct Verb Tense** (10, select_multiple, required: false): Select all correct verb tenses that match the subject-verb agreement.
-* **Score** (11, number, required: true): Enter your total score out of the total number of questions.
-* **Score Label** (12, text, required: true): Enter a label to describe your score, e.g., "Number of correct answers out of 20".
-* **Correct Pronouns** (13, select_multiple, required: false): Select all correct pronouns that match the subject-predicate agreement.
-* **Correct Verb Form Label** (14, text, required: true): Enter a label to describe the correct verb form, e.g., "Agreement between subject and verb".
-* **Correct Verb Tense Label** (15, text, required: true): Enter a label to describe the correct verb tense, e.g., "Agreement between subject and verb".
-* **Correct Verb Tense** (16, select_multiple, required: false): Select all correct verb tenses that match the subject-verb agreement.
-* **Correct Verb Form** (17, select_multiple, required: false): Select all correct verb forms that match the subject-verb agreement.
-* **Correct Pronoun** (18, select_multiple, required: false): Select all correct pronouns that match the subject-predicate agreement.
-* **Correct Verb** (19, select_multiple, required: false): Select all correct verb forms that match the subject-verb agreement.
-* **End Game** (20, text, required: false): Enter a message to describe the end of the game, e.g., "Congratulations, you completed the quiz!"
-* **End Text** (21, text, required: true): Enter a brief message to describe the end of the quiz, e.g., "Thanks for playing!"
-* **End Game Score** (22, number, required: true): Enter your final score out of the total number of questions.
-* **End Game Label** (23, text, required: true): Enter a label to describe the end of the game, e.g., "Final score: 20/20".
-* **End Text Label** (24, text, required: true): Enter a label to describe the end text, e.g., "Quiz completed".
-* **End Score** (25, number, required: true): Enter the total number of questions answered correctly.
+* **Introduction (1)** (`note`): This quiz checks your understanding of English pronouns. Read each sentence and choose the pronoun that fits correctly. There are 10 questions.
+* **Question 1 (2)** (`select_one`): Choose the pronoun that correctly completes: "___ is going to the store." (Maria)
+* **Question 2 (3)** (`select_one`): Choose the pronoun that correctly completes: "Please give the book to ___." (the students)
+* **Question 3 (4)** (`select_one`): Choose the pronoun that correctly completes: "___ built this bookshelf together." (you and your sister)
+* **Question 4 (5)** (`select_one`): Choose the pronoun that correctly completes: "The dog wagged ___ tail."
+* **Question 5 (6)** (`select_one`): Choose the pronoun that correctly completes: "Each student must bring ___ own pencil."
+* **Question 6 (7)** (`select_one`): Choose the pronoun that correctly completes: "Between you and ___, this is difficult."
+* **Question 7 (8)** (`select_one`): Choose the pronoun that correctly completes: "___ are the winners of the contest." (the red team)
+* **Question 8 (9)** (`select_one`): Choose the pronoun that correctly completes: "The report is on the desk; please read ___ carefully." (the report)
+* **Question 9 (10)** (`select_one`): Choose the pronoun that correctly completes: "My mother baked this cake for ___." (me)
+* **Question 10 (11)** (`select_one`): Choose the pronoun that correctly completes: "___ was a sunny morning."
+* **Questions or Feedback (12)** (`text`): Add any questions about the quiz or feedback for the organizer.
+
+## Before publishing
+
+* Check every answer key: Question 5 accepts "their" as the intended answer, but some style guides prefer "his or her"; decide which you are teaching and say so, or both options will look correct to careful students.
+* Keep the quiz framed as a grammar exercise. It tests pronoun choice in sentences and should not be presented as measuring anything about a person's identity.
+* If you reuse the quiz for graded work, remove or adapt questions with commonly debated answers (like Question 5) so grading is unambiguous.
+* Preview the quiz from the learner's side to confirm the hints and options display correctly on mobile devices.

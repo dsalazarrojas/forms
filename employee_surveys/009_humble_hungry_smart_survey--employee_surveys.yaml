@@ -1,195 +1,153 @@
 inputSchema:
   type: object
   properties:
-    title: humble_hungry_smart_survey
+    title: Humble Hungry Smart Teammate Feedback Survey
     pages:
     - id: 1
       name: intro_page
-      label: introduction
-      hint: null
+      label: About this survey
+      hint: Rate how consistently this teammate shows the three team-player traits — humble, hungry, and people smart — and back it up with one concrete example
       type: note
       options: []
       required: false
     - id: 2
       name: team_members
-      label: team_members
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      label: Teammate being reviewed
+      hint: The colleague you are giving feedback on; complete one survey per person
+      type: text
+      options: []
+      required: true
     - id: 3
       name: feedback_questions
-      label: feedback_questions
-      hint: null
+      label: How long have you worked closely with this teammate?
+      hint: Pick the range that best describes how much you have directly observed their work
       type: select_one
       options:
-      - Option 4
-      - Option 5
-      required: false
+      - Less than 6 months
+      - 6 to 12 months
+      - 1 to 3 years
+      - More than 3 years
+      required: true
     - id: 4
+      name: submission_status
+      label: How often do they stay humble?
+      hint: Humble means putting the team first, owning mistakes, and sharing credit instead of seeking it
+      type: select_one
+      options:
+      - Rarely
+      - Sometimes
+      - Usually
+      - Almost always
+      required: true
+    - id: 5
+      name: team_members_aware_of_survey
+      label: How often do they show hunger?
+      hint: Hungry means self-motivated — they take on hard work, follow through, and push for results without being chased
+      type: select_one
+      options:
+      - Rarely
+      - Sometimes
+      - Usually
+      - Almost always
+      required: true
+    - id: 6
+      name: survey_submission_status
+      label: How often do they show people smarts?
+      hint: Smart means reading situations and people well — communicating appropriately and handling group dynamics thoughtfully
+      type: select_one
+      options:
+      - Rarely
+      - Sometimes
+      - Usually
+      - Almost always
+      required: true
+    - id: 7
       name: performance_rating
-      label: performance_rating
-      hint: null
+      label: Overall collaboration rating (1-10)
+      hint: Your gut rating of this teammate as a collaborator, where 1 is very difficult and 10 is exceptional
       type: number
       options: []
       required: false
-    - id: 5
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: submission_date
-      label: submission_date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 8
-      name: submission_time
-      label: submission_time
-      hint: null
-      type: time
+      name: feedback
+      label: Example of these traits in action
+      hint: One specific recent situation that shows the teammate at their best or worst — what happened, what they did
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: team_development_areas
-      label: team_development_areas
-      hint: null
+      label: Growth areas
+      hint: Select up to two areas where this teammate could develop; leave empty if none apply
       type: select_multiple
       options:
-      - Option 6
-      - Option 7
+      - Listening before speaking
+      - Taking initiative without being asked
+      - Owning mistakes openly
+      - Sharing credit with others
+      - Reading the room in conversations
+      - Supporting teammates under pressure
       required: false
     - id: 10
-      name: submission_status
-      label: submission_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
+      name: team_development_goals
+      label: One suggestion to help them grow
+      hint: A single practical idea, phrased the way you would say it to them face to face
+      type: text
+      options: []
+      required: false
     - id: 11
-      name: submission_date_time
-      label: submission_date_time
-      hint: null
-      type: date
+      name: additional_comments
+      label: Anything else about working with them
+      hint: Context the ratings cannot capture, such as how they behave with clients or during crunch periods
+      type: text
       options: []
       required: false
     - id: 12
-      name: submission_comments
-      label: submission_comments
-      hint: null
-      type: text
+      name: notes
+      label: Privacy note
+      hint: Responses go to the employee's manager and HR. Written examples may be discussed with the teammate, but your name is not attached unless you choose to sign below
+      type: note
       options: []
       required: false
     - id: 13
-      name: manager_name
-      label: manager_name
-      hint: null
+      name: submission_comments
+      label: Confidential comments for HR only
+      hint: Sensitive concerns you want HR — not the direct manager — to see, such as conduct issues
       type: text
       options: []
       required: false
     - id: 14
-      name: team_lead_name
-      label: team_lead_name
-      hint: null
+      name: manager_name
+      label: Manager coordinating this review
+      hint: The manager collecting these surveys, if known
       type: text
       options: []
       required: false
     - id: 15
-      name: team_members_aware_of_survey
-      label: team_members_aware_of_survey
-      hint: null
-      type: select_one
-      options:
-      - Option 12
-      - Option 13
-      - Option 14
+      name: team_lead_name
+      label: Team lead for the reviewed teammate
+      hint: The day-to-day lead of the person being reviewed, if different from the manager
+      type: text
+      options: []
       required: false
     - id: 16
-      name: survey_completion_date
-      label: survey_completion_date
-      hint: null
+      name: submission_date
+      label: Date completed
+      hint: Today's date
       type: date
       options: []
       required: false
     - id: 17
-      name: survey_completion_time
-      label: survey_completion_time
-      hint: null
+      name: submission_time
+      label: Time completed
+      hint: Roughly what time you finished this survey
       type: time
       options: []
       required: false
     - id: 18
-      name: survey_submission_status
-      label: survey_submission_status
-      hint: null
-      type: select_one
-      options:
-      - Option 15
-      - Option 16
-      - Option 17
-      required: false
-    - id: 19
-      name: team_development_goals
-      label: team_development_goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: feedback_questions_comments
-      label: feedback_questions_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submission_notes
-      label: submission_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: survey_completion_comments
-      label: survey_completion_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: survey_submission_date
-      label: survey_submission_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: team_development_areas_comments
-      label: team_development_areas_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: manager_notes
-      label: manager_notes
-      hint: null
+      label: Survey administrator notes
+      hint: Filled in later by the manager summarizing themes across all responses — leave blank as a respondent
       type: text
       options: []
       required: false

@@ -6,28 +6,28 @@ inputSchema:
     - id: 1
       name: candidate_name
       label: What is your name?
-      hint: null
+      hint: Enter your full legal name as you would like it to appear on correspondence.
       type: text
       options: []
       required: true
     - id: 2
       name: email
       label: What is your email address?
-      hint: null
+      hint: Use the address you check regularly so recruiters can reach you with next steps.
       type: email
       options: []
       required: true
     - id: 3
       name: experience
       label: How many years of experience do you have in the fintech industry?
-      hint: null
+      hint: Enter a whole number. Include full-time, part-time, and relevant internship experience.
       type: number
       options: []
       required: true
     - id: 4
       name: programming_languages
       label: What programming languages are you proficient in?
-      hint: null
+      hint: Select all that apply. Choose the languages you use regularly in your work.
       type: select_multiple
       options:
       - Python
@@ -40,214 +40,168 @@ inputSchema:
     - id: 5
       name: job_role
       label: What is your current job role?
-      hint: null
+      hint: Enter your title, e.g. Software Engineer, Data Analyst, or Risk Analyst.
       type: text
       options: []
       required: true
     - id: 6
       name: company
       label: What is your current company?
-      hint: null
+      hint: Enter the company you currently work for, or N/A if you are between roles.
       type: text
       options: []
       required: true
     - id: 7
       name: expected_salary
       label: What is your expected salary range?
-      hint: null
+      hint: Enter the lowest figure you would accept for this role.
       type: number
       options: []
       required: true
     - id: 8
       name: education
       label: What is your highest level of education?
-      hint: null
+      hint: Enter the highest degree or credential you have completed, e.g. Bachelor's, Master's, or PhD.
       type: text
       options: []
       required: true
     - id: 9
       name: field_of_interest
       label: What is your field of interest in fintech?
-      hint: null
+      hint: Examples include payments, lending, wealth management, insurtech, and digital banking.
       type: text
       options: []
       required: true
     - id: 10
       name: area_of_expertise
       label: What is your area of expertise in fintech?
-      hint: null
+      hint: Name the area where you have the deepest hands-on experience, such as data science, cybersecurity, or compliance.
       type: text
       options: []
       required: true
     - id: 11
       name: experience_with_tools
       label: Can you describe your experience with fintech tools?
-      hint: null
+      hint: Mention specific platforms and tools you have used, such as payment gateways, banking APIs, or analytics software.
       type: text
       options: []
       required: true
     - id: 12
       name: knowledge_of_fintech
       label: How would you rate your knowledge of fintech?
-      hint: null
+      hint: Rate yourself from 1 (beginner) to 10 (expert).
       type: number
       options: []
       required: true
     - id: 13
       name: fintech_project
       label: Can you give an example of a fintech project you worked on?
-      hint: null
+      hint: Describe the goal, your role, and the outcome in a few sentences.
       type: text
       options: []
       required: true
     - id: 14
       name: experience_with_analysis
       label: Can you describe your experience with data analysis?
-      hint: null
+      hint: Mention tools and techniques, such as SQL, Python, spreadsheets, or statistical modeling.
       type: text
       options: []
       required: true
     - id: 15
       name: financial_modeling
       label: Can you explain the concept of financial modeling?
-      hint: null
+      hint: Define it in your own words, e.g. building a mathematical representation of a company's financial performance.
       type: text
       options: []
       required: true
     - id: 16
       name: company_example
       label: Can you give an example of a fintech company you worked with?
-      hint: null
+      hint: Name the company and describe what you did for them, or enter N/A if not applicable.
       type: text
       options: []
       required: true
     - id: 17
       name: fintech_concept
       label: Can you describe your experience with AI and machine learning?
-      hint: null
+      hint: Share relevant projects or coursework, or describe how you have applied these technologies.
       type: text
       options: []
       required: true
     - id: 18
       name: blockchain
       label: Can you explain the concept of blockchain?
-      hint: null
+      hint: Explain it in plain terms, covering how transactions are recorded across a distributed ledger.
       type: text
       options: []
       required: true
     - id: 19
       name: fintech_regulations
       label: Can you explain the concept of fintech regulations?
-      hint: null
+      hint: Mention rules like KYC, AML, or data protection that govern fintech companies.
       type: text
       options: []
       required: true
     - id: 20
       name: fintech_article
       label: Can you give an example of a fintech-related article you read?
-      hint: null
+      hint: Share the title or source and one takeaway from the article.
       type: text
       options: []
       required: true
     - id: 21
       name: innovation
       label: Can you describe your experience with fintech innovation?
-      hint: null
+      hint: Give an example of a new product, process, or idea you helped develop or adopt.
       type: text
       options: []
       required: true
     - id: 22
       name: event
       label: Can you give an example of a fintech event you attended?
-      hint: null
+      hint: Name the event and what you gained from it, or enter N/A if not applicable.
       type: text
       options: []
       required: true
     - id: 23
       name: book
       label: Can you describe your experience with fintech-related books?
-      hint: null
+      hint: Mention a book title and one idea it taught you, or enter N/A if not applicable.
       type: text
       options: []
       required: true
     - id: 24
       name: research
       label: Can you give an example of a fintech research paper you read?
-      hint: null
+      hint: Share the paper's title or topic and its main finding.
       type: text
       options: []
       required: true
     - id: 25
       name: course
       label: Can you describe your experience with fintech-related courses?
-      hint: null
+      hint: List any courses, bootcamps, or certifications you have completed.
       type: text
       options: []
       required: true
     - id: 26
       name: trends
       label: Can you explain the concept of fintech trends?
-      hint: null
+      hint: Define what you mean by a fintech trend, such as open banking, embedded finance, or AI-driven services.
       type: text
       options: []
       required: true
     - id: 27
       name: trend_example
       label: Can you give an example of a fintech trend you follow?
-      hint: null
+      hint: Name one trend you track and why it matters to you.
       type: text
       options: []
       required: true
     - id: 28
       name: news
       label: Can you describe your experience with fintech-related news sources?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 29
-      name: question_29
-      label: Question 29
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 30
-      name: question_30
-      label: Question 30
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 31
-      name: expected_salary_2
-      label: Expected Salary 2
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 32
-      name: submission_status
-      label: Submission Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 33
-      name: submitted
-      label: Submitted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 34
-      name: submission
-      label: Submission
-      hint: null
+      hint: List the publications, newsletters, or podcasts you follow regularly.
       type: text
       options: []
       required: true

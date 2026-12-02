@@ -1,57 +1,148 @@
 inputSchema:
   type: object
   properties:
-    title: online_screen_addiction_survey
+    title: Online Screen Use Habits Survey
     pages:
     - id: 1
-      name: screen_use
-      label: Screen Use
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: screen_type
-      label: Screen Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: time_spent
-      label: Time Spent
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: screen_use_harms
-      label: Screen Use Harms
-      hint: null
-      type: select_one
-      options:
-      - Screen addiction harms
-      - Social media addiction
-      - Online game addiction
-      - Mobile phone addiction
-      - Internet addiction
-      - Video game addiction
-      - Computer addiction
-      - Other screen addiction
-      required: false
-    - id: 5
-      name: online_behaviors
-      label: Online Behaviors
-      hint: null
+      name: introduction
+      label: About This Survey
+      hint: This survey asks about your screen use habits and experiences; it is not a medical diagnosis
       type: note
       options: []
       required: false
+    - id: 2
+      name: age_group
+      label: Age Group
+      hint: Select the range that includes your age
+      type: select_one
+      options:
+      - Under 18
+      - 18–24
+      - 25–34
+      - 35–44
+      - 45–54
+      - 55+
+      - Prefer not to say
+      required: false
+    - id: 3
+      name: primary_devices
+      label: Devices You Use Regularly
+      hint: Select all that you use at least several times a week
+      type: select_multiple
+      options:
+      - Smartphone
+      - Computer / Laptop
+      - Tablet
+      - Gaming Console
+      - Television / Streaming Device
+      required: false
+    - id: 4
+      name: daily_screen_time
+      label: Average Daily Screen Time (Outside Work or School)
+      hint: Estimate leisure screen time on a typical day
+      type: select_one
+      options:
+      - Less than 1 hour
+      - 1–2 hours
+      - 3–4 hours
+      - 5–6 hours
+      - More than 6 hours
+      required: true
+    - id: 5
+      name: main_activities
+      label: Main Online Activities
+      hint: Choose the activities you spend the most time on
+      type: select_multiple
+      options:
+      - Social Media
+      - Video Streaming (YouTube, Netflix, etc.)
+      - Gaming
+      - Messaging / Chat
+      - Browsing / Shopping
+      - Work / Study
+      - Other
+      required: false
     - id: 6
+      name: control_difficulty
+      label: Difficulty Reducing Screen Time
+      hint: How often you find it harder than you would like to cut back
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 7
+      name: sleep_impact
+      label: Impact on Sleep
+      hint: Has screen use affected how long or how well you sleep?
+      type: select_one
+      options:
+      - No impact
+      - Minor impact — occasionally sleep later
+      - Moderate impact — regularly lose sleep
+      - Significant impact — frequently very short sleep
+      required: false
+    - id: 8
+      name: daily_life_impact
+      label: Impact on Daily Life
+      hint: Select any areas where you feel screen use has gotten in the way
+      type: select_multiple
+      options:
+      - Work or Study Performance
+      - Family or Relationship Time
+      - Physical Activity or Health
+      - Mood or Stress
+      - No Noticeable Impact
+      required: false
+    - id: 9
+      name: concerns
+      label: Concerns You Experience
+      hint: Select any concerns that apply, or None
+      type: select_multiple
+      options:
+      - Losing track of time while online
+      - Feeling restless when not online
+      - Unsuccessful attempts to cut back
+      - Others have commented on my screen time
+      - No concerns
+      required: false
+    - id: 10
+      name: coping_strategies
+      label: Strategies You Already Use
+      hint: What helps you manage screen time, if anything
+      type: select_multiple
+      options:
+      - Screen Time Limits or App Timers
+      - Scheduled Breaks or Offline Periods
+      - Physical Activity or Hobbies
+      - Support from Family or Friends
+      - None Yet
+      required: false
+    - id: 11
       name: family_involvement
-      label: Family Involvement
-      hint: null
+      label: Family or Household Involvement
+      hint: How family or household members are involved in your screen habits, if at all
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: support_interest
+      label: Interest in Support or Resources
+      hint: What kind of follow-up would be helpful, if any
+      type: select_one
+      options:
+      - Tips for healthier screen habits
+      - Information about counseling or support services
+      - No follow-up needed
+      - Prefer not to say
+      required: false
+    - id: 13
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you'd like to share about your screen use
       type: text
       options: []
       required: false

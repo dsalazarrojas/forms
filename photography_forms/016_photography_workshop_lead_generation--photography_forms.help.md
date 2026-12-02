@@ -1,70 +1,43 @@
-<thinking>
-
-Before creating this form, I need to confirm that it's a photography workshop lead generation form. This form is intended to capture information from users to help generate leads for a photography workshop. I'll review the form fields to ensure I understand their purpose and provide clear explanations for the user.
-
-Upon reviewing the form, I notice that it includes various fields such as email, phone number, date, time, notes, and select multiple, select one, and date range fields. I'll make sure to explain each field in a way that's easy to understand and concise.
-
-Here's the help guide for the form:
-
 # Photography Workshop Lead Generation - Help Guide
 ## Purpose
-This form is designed to collect information for a photography workshop lead generation. Please fill out this form to help us generate leads for your workshop.
+
+This form lets a photography educator or workshop organizer submit the details of their upcoming workshop so the platform can match them with interested leads. The organizer provides their contact information, the workshop title, class type, style, location, dates, time zone, and other details that describe what the workshop offers. It is used at the start of a partnership, not by students, and it does not confirm bookings or sell workshop tickets.
 
 ## How To Complete This Form
 
-1. Start by filling out the required fields. The form requires the following fields:
-	* Email: Enter your email address to contact you.
-	* Note: Add any additional notes or comments.
-
-You can also add optional fields to provide more detailed information about your workshop:
-	* Phone: Enter your phone number for further contact.
-	* Date: Select the date of your workshop.
-	* Time: Select the time of your workshop.
-	* Class Type: Choose the type of class you're offering.
-	* Workshop Location: Select the location of your workshop.
-	* Start Date: Enter the start date of your workshop.
-	* End Date: Enter the end date of your workshop.
-	* Additional Notes: Add any additional comments or notes.
-	* Educator Name: Enter the name of the educator or instructor.
-	* Workshop Style: Choose the style of your workshop.
-	* Available Dates: Select the available dates of your workshop.
-	* Time Zone: Select the time zone of your workshop.
-	* Duration: Select the duration of your workshop.
-	* Level: Choose the level of your workshop.
-	* Specialties: Choose the specialties offered by your workshop.
-	* Format 2: Choose the format of your workshop.
-	* Format 3: Choose the format of your workshop.
-	* Format 4: Choose the format of your workshop.
-	* Format 5: Choose the format of your workshop.
-	* Availability: Select your workshop's availability.
-	* Format 2: Choose the format of your workshop.
-	* Format 3: Choose the format of your workshop.
-	* Format 4: Choose the format of your workshop.
-	* Format 5: Choose the format of your workshop.
+1. **Add your contact details**: Enter the contact name and email, and add a phone number if you want to be reached that way.
+2. **Describe the workshop**: Give the workshop a title, choose the class type and style, and enter the location.
+3. **Set the dates**: Enter the workshop start date and, if it runs longer than one day, the end date.
+4. **Add scheduling details**: Choose the time zone, duration, level, format, and your preferred availability.
+5. **List specialties**: Select the photography specialties the workshop covers.
+6. **Add any notes**: Share anything else we should know when matching you with leads.
 
 ## Field-by-Field Explanation
 
-* **Email** (`email`, optional): Enter your email address to contact you.
-* **Phone** (`phone`, optional): Enter your phone number for further contact.
-* **Date** (`date`, optional): Select the date of your workshop.
-* **Time** (`time`, optional): Select the time of your workshop.
-* **Note** (`note`, optional): Add any additional comments or notes.
-* **Class Type** (`select_multiple`, optional): Choose the type of class you're offering.
-* **Workshop Location** (`select_one`, optional): Select the location of your workshop.
-* **Start Date** (`date_range`, optional): Enter the start date of your workshop.
-* **End Date** (`date_range`, optional): Enter the end date of your workshop.
-* **Additional Notes** (`note`, optional): Add any additional comments or notes.
-* **Educator Name** (`email`, optional): Enter the name of the educator or instructor.
-* **Workshop Style** (`select_one`, optional): Choose the style of your workshop.
-* **Available Dates** (`select_multiple`, optional): Select the available dates of your workshop.
-* **Time Zone** (`select_one`, optional): Select the time zone of your workshop.
-* **Duration** (`select_one`, optional): Select the duration of your workshop.
-* **Level** (`select_one`, optional): Choose the level of your workshop.
-* **Specialties** (`select_multiple`, optional): Choose the specialties offered by your workshop.
-* **Format 2** (`select_one`, optional): Choose the format of your workshop.
-* **Format 3** (`select_one`, optional): Choose the format of your workshop.
-* **Format 4** (`select_one`, optional): Choose the format of your workshop.
-* **Format 5** (`select_one`, optional): Choose the format of your workshop.
-* **Availability** (`select_one`, optional): Select your workshop's availability.
+* **Contact Name** (Required): Your name, or the name of the person in charge of the workshop.
+* **Email Address** (Required): We will use this to contact you about your lead matches.
+* **Phone Number** (Optional): The best number for us to reach you about the workshop.
+* **Educator Name** (Optional): The instructor teaching the workshop, if different from the contact.
+* **Workshop Title** (Required): A short title for your photography workshop.
+* **Class Type** (Required): The type of photography class you are offering.
+* **Workshop Style** (Required): How the workshop is taught.
+* **Workshop Location** (Required): The city and venue where the workshop takes place.
+* **Workshop Start Date** (Required): The first day of the workshop.
+* **Workshop End Date** (Optional): The last day of the workshop, if it runs longer than one day.
+* **Time Zone** (Required): The time zone your workshop times are listed in.
+* **Duration** (Optional): How long the workshop runs.
+* **Level** (Optional): The skill level the workshop is designed for.
+* **Specialties** (Optional): The photography specialties the workshop covers.
+* **Format** (Optional): How the workshop is delivered — In Person, Online, or Hybrid.
+* **Preferred Availability** (Optional): The times you are available to run the workshop.
+* **Additional Notes** (Optional): Anything else we should know when matching you with interested leads.
 
-Please fill out the form carefully and accurately to ensure that we can generate the best leads for your workshop. If you have any questions or need further assistance, feel free to contact us.
+## Before Publishing
+
+Tell the organizer clearly what happens after they submit: who will contact them, within what time frame, and whether their contact details will be shared with leads or kept private. If you will send them promotional email after the initial match, add an opt-in consent option so you comply with email-marketing rules in your region. Review the class type, style, and specialty options so they match the workshops you actually support, and confirm the time zone list covers the regions your organizers work in.
+
+## Tips
+
+* Give the workshop a specific title — "Outdoor Portrait Workshop" beats "Photography Class."
+* List dates in the time zone you choose so leads are not confused about scheduling.
+* Be accurate about the level and format so you are matched with leads who are the right fit.

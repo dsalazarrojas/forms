@@ -1,137 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: rental_agreement_declaration_form
+    title: Rental Agreement Declaration
     pages:
     - id: 1
-      name: rental_agreement_details
-      label: rental_agreement_details
-      hint: null
+      name: property_address
+      label: Rental Property Address
+      hint: Full street address of the unit being declared
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: rent_frequency
-      label: rent_frequency
-      hint: null
-      type: select_one
-      options:
-      - Rent Weekly
-      - Rent Monthly
-      - Rent Annually
+      name: property_description
+      label: Property Description
+      hint: Type and size of property, e.g., 2-bed apartment, furnished
+      type: text
+      options: []
       required: false
     - id: 3
-      name: rent_amount
-      label: rent_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: rent_start_date
-      label: rent_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: tenant_details
-      label: tenant_details
-      hint: null
+      name: tenant_name
+      label: Tenant Full Name
+      hint: Legal name of the tenant as it appears on the lease
       type: text
+      options: []
+      required: true
+    - id: 4
+      name: tenant_phone
+      label: Tenant Phone Number
+      hint: Mobile or landline where the tenant can be reached
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: tenant_email
+      label: Tenant Email
+      hint: Email address for sending the signed declaration
+      type: email
       options: []
       required: false
     - id: 6
-      name: tenant_name
-      label: tenant_name
-      hint: null
+      name: landlord_name
+      label: Landlord Full Name
+      hint: Legal name of the landlord or management company
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: tenant_phone
-      label: tenant_phone
-      hint: null
+      name: landlord_phone
+      label: Landlord Phone Number
+      hint: Contact number for the landlord or agent
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: landlord_details
-      label: landlord_details
-      hint: null
-      type: text
+      name: landlord_email
+      label: Landlord Email
+      hint: Email address for the landlord or agent
+      type: email
       options: []
       required: false
     - id: 9
-      name: landlord_name
-      label: landlord_name
-      hint: null
-      type: text
+      name: rent_amount
+      label: Monthly Rent Amount
+      hint: Agreed rent per month in local currency, numbers only
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: landlord_phone
-      label: landlord_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: agreement_terms
-      label: agreement_terms
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: rent_period
-      label: rent_period
-      hint: null
-      type: select_multiple
-      options:
-      - '30'
-      - '60'
-      - '90'
-      required: false
-    - id: 13
-      name: rent_frequency_period
-      label: rent_frequency_period
-      hint: null
+      name: rent_frequency
+      label: Rent Payment Frequency
+      hint: How often rent is due under this agreement
       type: select_one
       options:
-      - Month
-      - Months
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Annually
+      required: true
+    - id: 11
+      name: lease_start_date
+      label: Lease Start Date
+      hint: First day the tenancy takes effect
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: lease_end_date
+      label: Lease End Date
+      hint: Last day of the initial lease term
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: lease_duration
+      label: Lease Duration
+      hint: Length of the initial term for quick reference
+      type: select_one
+      options:
+      - 3 Months
+      - 6 Months
+      - 12 Months
+      - Month-to-Month
+      - Other (specify in notes)
       required: false
     - id: 14
-      name: lease_date
-      label: lease_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: lease_end_date
-      label: lease_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: rent_status
-      label: rent_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Passive
-      required: false
-    - id: 17
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Payment Method
+      hint: Primary way rent will be paid
       type: select_one
       options:
+      - Bank Transfer
       - Cash
-      - Bank transfer
       - Cheque
+      - Direct Debit
+      required: true
+    - id: 15
+      name: agreement_terms_ack
+      label: I Confirm the Agreement Terms Are True and Complete
+      hint: Check to declare that all information above matches the signed lease
+      type: select_one
+      options:
+      - Yes, I declare the above is accurate
+      - No, I need to correct information before submitting
+      required: true
+    - id: 16
+      name: declaration_date
+      label: Declaration Date
+      hint: Date you are signing this declaration
+      type: date
+      options: []
+      required: true
+    - id: 17
+      name: additional_notes
+      label: Additional Notes
+      hint: Any extra conditions, deposits, or utilities included
+      type: text
+      options: []
       required: false

@@ -1,24 +1,34 @@
-# floor Direction Sticker Order Form - Help Guide
+# Floor Direction Sticker Order Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information for ordering floor direction stickers from a customer.
+The Floor Direction Sticker Order Form lets facilities and businesses order directional floor stickers to guide foot traffic. Customers select the sticker designs and quantities they need and provide their contact and delivery details. The fulfillment team uses the order to print, pack, and ship the stickers.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the delivery information field with your delivery address and any other relevant details.
-2. Select the contact details for how the customer would like to be contacted.
-3. Fill out the contact details field with the customer's name and any other relevant information.
-4. Describe the order details in the order details field.
-5. Select the products that you would like to order, ensuring that all required fields are completed.
+1. Enter your name, email, and the delivery address for the order.
+2. Select every sticker design you want and enter the quantity and size for each.
+3. Add any custom text, colors, or special instructions in the order details field.
+4. Review your order details and submit.
 
 ## Field-by-Field Explanation
-* **delivery_information (Text, Required)**: This field is where you can input your delivery address and any other relevant delivery information.
-* **contact_details (Select One, Optional)**: This is where you can select the contact method the customer would like to be contacted with (e.g. email, phone, etc.).
-* **contact_details (Text, Optional)**: This field is where you can input the customer's name and any other relevant contact information.
-* **order_details (Text, Optional)**: This is where you can describe the order details, such as the quantity and type of products ordered.
-* **products (Select Multiple, Required)**: This field is where you can select all the products you would like to order. Ensure that you have selected all 10 available products to complete the form.
+### Customer Name
+* **Customer Name** (`text`, required): Enter the full name of the person placing the order.
+### Email Address
+* **Email Address** (`email`, required): We will send the order confirmation and tracking to this address.
+### Phone Number
+* **Phone Number** (`text`, optional): Use this number if the fulfillment team needs to reach you about your order.
+### Delivery Address
+* **Delivery Address** (`text`, required): Enter the address where the stickers should be shipped.
+### Sticker Products
+* **Sticker Products** (`select_multiple`, required): Select every sticker design you want to order.
+### Quantity and Sizes
+* **Quantity and Sizes** (`text`, required): For each selected sticker type, enter the quantity and size, for example "10 straight arrows, 6-inch".
+### Order Details
+* **Order Details** (`text`, optional): Add custom text, colors, or any special instructions for the stickers.
+### Additional Notes
+* **Additional Notes** (`text`, optional): Add anything else the fulfillment team should know about your order.
 
-## Tips
-* Make sure to fill out all required fields to ensure that your order can be processed successfully.
-* If you have any special requests or instructions, make sure to include them in the order details field. 
-* If you have any questions or concerns, please do not hesitate to contact us.
+## Before Publishing
+- List the available sizes, materials, and any minimum order quantities so customers order correctly the first time.
+- Ask customers to double-check any custom text and spelling, since corrections after printing may not be possible.
+- State production and shipping turnaround times so customers know when to expect delivery.
+- If stickers will be used for exit or safety path markings, confirm they meet the applicable building or fire-code requirements before selling them as safety signage.

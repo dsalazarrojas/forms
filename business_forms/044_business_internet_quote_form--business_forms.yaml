@@ -5,50 +5,50 @@ inputSchema:
     pages:
     - id: 1
       name: section_business_internet_identity
-      label: -- Business Identity and Location --
-      hint: null
+      label: Business Identity And Location
+      hint: Tell us about your business and where you need service.
       type: note
       options: []
       required: false
     - id: 2
       name: business_name_internet_quote
       label: Business Name
-      hint: null
+      hint: The legal or commonly used name of your business.
       type: text
       options: []
       required: true
     - id: 3
       name: installation_address_full
       label: Installation Address
-      hint: Street, City, State, and Zip Code
+      hint: Street, city, state, and ZIP code where the service will be installed.
       type: text
       options: []
       required: true
     - id: 4
       name: current_internet_provider_name
       label: Current Internet Provider
-      hint: Leave blank if new service
+      hint: Your current provider, if you already have service. Leave blank for a new connection.
       type: text
       options: []
       required: false
     - id: 5
       name: total_number_of_internet_users
-      label: Number of Users
-      hint: Total employees requiring internet access at this location
+      label: Number Of Users
+      hint: Total number of employees who need internet access at this location.
       type: number
       options: []
       required: true
     - id: 6
       name: section_service_requirements_internet
-      label: -- Service Requirements --
-      hint: null
+      label: Service Requirements
+      hint: Choose the internet service your business needs.
       type: note
       options: []
       required: false
     - id: 7
       name: desired_speed_tier_selection
       label: Desired Speed Tier
-      hint: Select based on your bandwidth needs
+      hint: Select the speed tier that matches your bandwidth needs.
       type: select_one
       options:
       - Small Office (Up to 100 Mbps)
@@ -59,7 +59,7 @@ inputSchema:
     - id: 8
       name: required_internet_features_selection
       label: Required Features
-      hint: Select all that apply to your business
+      hint: Select all features your business needs.
       type: select_multiple
       options:
       - Static IP Address
@@ -72,7 +72,7 @@ inputSchema:
     - id: 9
       name: contract_length_preference_internet
       label: Contract Length Preference
-      hint: null
+      hint: How long you would prefer to commit to service.
       type: select_one
       options:
       - No Contract (Month-to-Month)
@@ -83,49 +83,49 @@ inputSchema:
     - id: 10
       name: current_monthly_spend_internet
       label: Current Monthly Internet Spend (USD)
-      hint: Helpful for matching or beating current pricing
+      hint: Your current monthly cost, to help us match or beat your existing pricing.
       type: number
       options: []
       required: false
     - id: 11
       name: section_contact_internet_quote
-      label: -- Contact Information --
-      hint: null
+      label: Contact Information
+      hint: Who should we contact about this quote request?
       type: note
       options: []
       required: false
     - id: 12
       name: internet_quote_contact_name
       label: Primary Contact Name
-      hint: null
+      hint: The name of the person we should contact about this quote.
       type: text
       options: []
       required: true
     - id: 13
       name: internet_quote_contact_email
       label: Contact Email
-      hint: null
+      hint: The email address where we will send the quote.
       type: email
       options: []
       required: true
     - id: 14
       name: internet_quote_contact_phone
       label: Contact Phone Number
-      hint: null
+      hint: A phone number where we can reach you during business hours.
       type: text
       options: []
       required: true
     - id: 15
       name: requested_quote_expiry_date
-      label: Date by which Quote is Needed
-      hint: null
+      label: Date By Which Quote Is Needed
+      hint: The date by which you need the quote in hand.
       type: date
       options: []
       required: false
     - id: 16
       name: internet_quote_submission_date
       label: Request Date
-      hint: null
+      hint: The date you are submitting this quote request.
       type: date
       options: []
       required: true

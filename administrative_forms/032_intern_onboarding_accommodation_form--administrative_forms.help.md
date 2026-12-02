@@ -1,29 +1,26 @@
-# Intern Onboarding Accommodation Form - Help Guide
+# Intern Accommodation Request Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information about the new intern's onboarding process, including their accommodation preferences and contact details.
+This form collects housing preferences from incoming interns so the onboarding team can arrange a suitable stay near the internship site. It is used during the onboarding window to capture dates, preferred accommodation type and location, and any accessibility needs. Submitting the form is a request — placement depends on availability and program budget.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the form on the designated page.
-2. Enter your first name in the "First Name" field.
-3. Enter your last name in the "Last Name" field.
-4. Select your preferred accommodation type in the "Accommodation Type" field.
-5. Choose your preferred location from the list of available options in the "Preferred Location" field.
-6. Enter the date you would like to check-in in the "Check-in Date" field.
-7. Enter the date you would like to check-out in the "Check-out Date" field.
-8. Enter your contact number in the "Contact Number" field.
+Enter your full name, email, and internship program, then choose your preferred accommodation type and the location or campus you'd like to be near. Add your check-in and check-out dates and note any accessibility or special requirements so housing can be arranged appropriately. Include a phone number for arrival-day contact and any additional preferences.
 
 ## Field-by-Field Explanation
-* **First Name** (`name`, `text`, required: false): Enter your first name as it appears on your identification documents.
-* **Last Name** (`surname`, `text`, required: false): Enter your last name as it appears on your identification documents.
-* **Accommodation Type** (`accommodation_type`, `select_multiple`, required: false): Select the type of accommodation you prefer, such as "house", "apartment", or "hotel".
-* **Preferred Location** (`preferred_location`, `select_one`, required: false): Choose the location you prefer from the list of available options.
-* **Check-in Date** (`check_in_date`, `date`, required: false): Enter the date you would like to check-in on.
-* **Check-out Date** (`check_out_date`, `date`, required: false): Enter the date you would like to check-out on.
-* **Contact Number** (`contact_number`, `text`, required: false): Enter your contact number for any last-minute updates or concerns.
+* **Full Name** (`intern_name`, text, required): Name as on your offer letter.
+* **Contact Email** (`intern_email`, email, required): For housing updates.
+* **Internship Program or Department** (`internship_program`, text, optional): Your assigned team.
+* **Preferred Accommodation Type** (`accommodation_type`, select_one, required): Shared apartment, single apartment, university residence, hotel, or no accommodation needed.
+* **Preferred Location** (`preferred_location`, text, optional): Neighborhood, campus, or city.
+* **Check-In Date** (`check_in_date`, date, required): First night needed.
+* **Check-Out Date** (`check_out_date`, date, required): Last night before departure.
+* **Accessibility or Special Requirements** (`accessibility_needs`, text, optional): Mobility, allergy, or other needs, or "None."
+* **Contact Phone** (`contact_number`, text, optional): Mobile for arrival coordination.
+* **Additional Notes** (`additional_notes`, text, optional): Roommate or budget notes.
+
+## Before publishing
+Accommodation is subject to availability, budget approval, and local housing rules — do not imply that submitting this form guarantees a specific type, location, or cost. Confirm which options your program actually provides, typical check-in processes, and whether interns pay any portion, and reflect that in the form description. Handle personal data and any accessibility information as sensitive and limit access to the onboarding team. Replace example locations and dates with your real housing options before publishing.
 
 ## Tips
-* Ensure that you have a valid reason for filling out this form.
-* Double-check your answers for accuracy before submitting.
-* If you have any doubts or concerns, feel free to ask your HR representative for assistance.
+* Submit as soon as you receive your offer — housing near popular campuses fills quickly.
+* If your dates are flexible, mention that in Additional Notes so the coordinator has more options.

@@ -12,266 +12,155 @@
 inputSchema:
   type: object
   properties:
-    title: Friendship Survey
+    title: Student Friendship and Support Survey
     pages:
     - id: 1
       name: student_name
-      label: student name
-      hint: null
+      label: Your name
+      hint: Enter your first and last name so your responses can be matched to you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: friendship_type
-      label: what kind of friendship
-      hint: null
+      name: grade_level
+      label: What grade are you in?
+      hint: Choose the grade level you are currently in.
       type: select_one
       options:
-      - Close
-      - Distant
-      - Acquaintance
-      - Friend
-      required: false
+      - 6th grade
+      - 7th grade
+      - 8th grade
+      - 9th grade
+      - Other
+      required: true
     - id: 3
       name: friend_name
-      label: friend name
-      hint: null
+      label: Friend you are describing
+      hint: If you want to describe a specific friendship, enter that friend's first name.
       type: text
       options: []
       required: false
     - id: 4
-      name: support_level
-      label: support level
-      hint: null
-      type: select_multiple
+      name: friendship_type
+      label: How would you describe this friendship?
+      hint: Pick the option that best fits the friendship you have in mind.
+      type: select_one
       options:
-      - Low
-      - Medium
-      - High
-      required: false
+      - Close friend
+      - Friend
+      - Acquaintance
+      - Not sure
+      required: true
     - id: 5
-      name: feelings
-      label: feelings
-      hint: null
-      type: select_multiple
+      name: time_spent_together
+      label: How often do you spend time with this friend?
+      hint: Count time together both in and outside of school.
+      type: select_one
       options:
-      - Positive
-      - Negative
-      - Mixed
+      - Daily
+      - A few times a week
+      - Weekly
+      - Rarely
+      - Hardly ever
       required: false
     - id: 6
-      name: time_spent
-      label: time spent
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: support_needs
-      label: support needs
-      hint: null
-      type: select_multiple
-      options:
-      - Emotional
-      - Financial
-      - Social
-      - Physical
-      required: false
-    - id: 8
-      name: support_given
-      label: support given
-      hint: null
-      type: select_multiple
-      options:
-      - Emotional
-      - Financial
-      - Social
-      - Physical
-      required: false
-    - id: 9
       name: communication
-      label: communication
-      hint: null
+      label: How do you usually stay in touch with this friend?
+      hint: Select all the ways you communicate.
       type: select_multiple
       options:
       - Face-to-face
-      - Digital
-      - Phone
+      - Text or instant message
+      - Phone call
+      - Social media
       - Email
+      required: false
+    - id: 7
+      name: support_given
+      label: What kind of support do you give this friend?
+      hint: Select all that apply. Choose "None" if this does not apply.
+      type: select_multiple
+      options:
+      - Emotional
+      - Academic
+      - Social
+      - Practical
+      - None
+      required: false
+    - id: 8
+      name: support_received
+      label: What kind of support do you receive from this friend?
+      hint: Select all that apply. Choose "None" if this does not apply.
+      type: select_multiple
+      options:
+      - Emotional
+      - Academic
+      - Social
+      - Practical
+      - None
+      required: false
+    - id: 9
+      name: trust
+      label: How much do you trust this friend?
+      hint: Choose the answer that best reflects how you feel.
+      type: select_one
+      options:
+      - A lot
+      - Somewhat
+      - A little
+      - Not at all
       required: false
     - id: 10
       name: conflict
-      label: conflict
-      hint: null
+      label: Have you experienced conflicts with this friend?
+      hint: Select all that apply. Choose "No conflicts" if you have not.
       type: select_multiple
       options:
-      - Physical
-      - Verbal
-      - Emotional
+      - Arguments
+      - Misunderstandings
+      - Jealousy
+      - No conflicts
       required: false
     - id: 11
-      name: trust
-      label: trust
-      hint: null
-      type: select_multiple
+      name: feelings_friends
+      label: Overall, how do you feel about your friendships right now?
+      hint: Choose the option that best describes how you feel overall.
+      type: select_one
       options:
-      - Low
-      - Medium
-      - High
+      - Positive
+      - Mixed
+      - Negative
       required: false
     - id: 12
-      name: support_from_friends
-      label: support from friends
-      hint: null
+      name: parent_support
+      label: What kind of support do you receive from your parents or guardians?
+      hint: Select all that apply. Choose "None" if this does not apply.
       type: select_multiple
       options:
       - Emotional
+      - Academic
       - Financial
-      - Social
-      - Physical
+      - Practical
+      - None
       required: false
     - id: 13
-      name: support_from_others
-      label: support from others
-      hint: null
+      name: teacher_support
+      label: What kind of support do you receive from teachers or school staff?
+      hint: Select all that apply. Choose "None" if this does not apply.
       type: select_multiple
       options:
       - Emotional
-      - Financial
-      - Social
-      - Physical
+      - Academic
+      - Practical
+      - None
       required: false
     - id: 14
-      name: feelings_towards_friends
-      label: feelings towards friends
-      hint: null
-      type: select_multiple
+      name: feelings_school_relationships
+      label: Overall, how do you feel about your relationships at school?
+      hint: Choose the option that best describes how you feel overall.
+      type: select_one
       options:
       - Positive
-      - Negative
       - Mixed
-      required: false
-    - id: 15
-      name: feelings_towards_parents
-      label: feelings towards parents
-      hint: null
-      type: select_multiple
-      options:
-      - Positive
       - Negative
-      - Mixed
-      required: false
-    - id: 16
-      name: parent_name
-      label: parent name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: teacher_name
-      label: teacher name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: student_name
-      label: student name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: friend_group
-      label: friend group
-      hint: null
-      type: select_multiple
-      options:
-      - Close
-      - Distant
-      - Acquaintance
-      - Friend
-      required: false
-    - id: 20
-      name: student_group
-      label: student group
-      hint: null
-      type: select_multiple
-      options:
-      - Close
-      - Distant
-      - Acquaintance
-      - Friend
-      required: false
-    - id: 21
-      name: support_from_parents
-      label: support from parents
-      hint: null
-      type: select_multiple
-      options:
-      - Emotional
-      - Financial
-      - Social
-      - Physical
-      required: false
-    - id: 22
-      name: parent_group
-      label: parent group
-      hint: null
-      type: select_multiple
-      options:
-      - Close
-      - Distant
-      - Acquaintance
-      - Friend
-      required: false
-    - id: 23
-      name: time_spent_parents
-      label: time spent parents
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: feelings_towards_parents
-      label: feelings towards parents
-      hint: null
-      type: select_multiple
-      options:
-      - Positive
-      - Negative
-      - Mixed
-      required: false
-    - id: 25
-      name: teacher_support
-      label: teacher support
-      hint: null
-      type: select_multiple
-      options:
-      - Emotional
-      - Financial
-      - Social
-      - Physical
-      required: false
-    - id: 26
-      name: student_support
-      label: student support
-      hint: null
-      type: select_multiple
-      options:
-      - Emotional
-      - Financial
-      - Social
-      - Physical
-      required: false
-    - id: 27
-      name: feelings_towards_teacher
-      label: feelings towards teacher
-      hint: null
-      type: select_multiple
-      options:
-      - Positive
-      - Negative
-      - Mixed
       required: false

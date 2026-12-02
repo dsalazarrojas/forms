@@ -1,178 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: social_innovation_in_learning_cohort_registration_form
+    title: Social Innovation in Learning Cohort Registration Form
     pages:
     - id: 1
       name: applicant_first_name
-      label: applicant_first_name
-      hint: null
+      label: First Name
+      hint: Enter your first name as shown on your ID.
       type: text
       options: []
       required: true
     - id: 2
       name: applicant_last_name
-      label: applicant_last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name as shown on your ID.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Enter the email address where we can reach you.
       type: email
       options: []
       required: true
     - id: 4
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: application_type
-      label: application_type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: application_form
-      label: application_form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: address
-      label: address
-      hint: null
+      name: phone
+      label: Phone
+      hint: Enter your phone number, including the country code if you are outside the United States.
       type: text
       options: []
       required: true
+    - id: 5
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter your date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: application_type
+      label: Application Type
+      hint: Select the type of application you are submitting.
+      type: select_one
+      options: [New applicant, Returning participant, Referred by partner organization]
+      required: true
+    - id: 7
+      name: current_role
+      label: Current Role
+      hint: Select the role that best describes you.
+      type: select_one
+      options: [Student, Teacher, Education administrator, Community organizer, Non-profit staff, Other]
+      required: true
     - id: 8
-      name: city
-      label: city
-      hint: null
+      name: address
+      label: Street Address
+      hint: Enter your street address.
       type: text
       options: []
       required: true
     - id: 9
-      name: state
-      label: state
-      hint: null
+      name: city
+      label: City
+      hint: Enter your city.
       type: text
       options: []
       required: true
     - id: 10
-      name: postal_code
-      label: postal_code
-      hint: null
+      name: state
+      label: State or Province
+      hint: Enter your state or province.
       type: text
       options: []
       required: true
     - id: 11
-      name: phone
-      label: phone
-      hint: null
+      name: postal_code
+      label: Postal Code
+      hint: Enter your postal or ZIP code.
       type: text
       options: []
       required: true
     - id: 12
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: submitter
-      label: submitter
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 14
-      name: submitter_info
-      label: submitter_info
-      hint: null
+      name: motivation
+      label: Why Do You Want to Join This Cohort?
+      hint: Briefly describe your interest in social innovation in learning and what you hope to gain.
       type: text
       options: []
       required: true
+    - id: 13
+      name: hear_about
+      label: How Did You Hear About This Cohort?
+      hint: Select how you learned about the program.
+      type: select_one
+      options: [Social media, Partner organization, School or university, Word of mouth, Email newsletter, Other]
+      required: false
+    - id: 14
+      name: supporting_document
+      label: Supporting Document
+      hint: Attach any supporting document, such as a resume or letter of intent.
+      type: text
+      options: []
+      required: false
     - id: 15
       name: signature
-      label: signature
-      hint: null
+      label: Signature
+      hint: Type your full legal name to sign the application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
       name: date_signed
-      label: date_signed
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: time_signed
-      label: time_signed
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: timestamp
-      label: timestamp
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: file_upload
-      label: file_upload
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: file
-      label: file
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: file1
-      label: file1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: file2
-      label: file2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: date
-      label: date
-      hint: null
+      label: Date Signed
+      hint: Enter today's date.
       type: date
       options: []
       required: true

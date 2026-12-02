@@ -1,199 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: facility_cleaning_quality_survey
+    title: Facility Cleaning Quality Survey
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: Introduction
+      hint: This survey evaluates how well a facility area is being cleaned so we can spot problem areas and track improvements over time.
       type: note
       options: []
       required: false
     - id: 2
-      name: location
-      label: location
-      hint: null
+      name: area_being_evaluated
+      label: Area Being Evaluated
+      hint: Enter the name or location of the area you are evaluating, for example Main Lobby or 2nd Floor Restrooms.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: cleanliness
-      label: cleanliness
-      hint: null
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Enter the date you visited and assessed this area.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: overall_cleanliness
+      label: Overall Cleanliness Rating
+      hint: Rate the overall cleanliness of the area during your visit.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: rating
-      label: rating
-      hint: null
-      type: number
-      options: []
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
     - id: 5
-      name: comment
-      label: comment
-      hint: null
-      type: text
-      options: []
+      name: cleaning_frequency
+      label: Observed Cleaning Frequency
+      hint: Select how often this area appears to be cleaned.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Occasionally
+      - Never
       required: false
     - id: 6
-      name: inspector
-      label: inspector
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: staff
-      label: staff
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: frequency
-      label: frequency
-      hint: null
+      name: supplies_availability
+      label: Supplies and Equipment Availability
+      hint: Select how well stocked this area is with cleaning supplies and equipment.
       type: select_one
       options:
-      - daily
-      - weekly
-      - monthly
-      - never
+      - Fully Stocked
+      - Partially Stocked
+      - Not Stocked
+      - Not Applicable
+      required: false
+    - id: 7
+      name: staff_professionalism
+      label: Cleaning Staff Professionalism
+      hint: Rate how courteous and professional the cleaning staff appeared, if any were present.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - No Staff Observed
+      required: false
+    - id: 8
+      name: areas_needing_improvement
+      label: Areas Needing Improvement
+      hint: Select all parts of the area that need more attention.
+      type: select_multiple
+      options:
+      - Floors
+      - Restrooms
+      - Windows and Glass
+      - Trash Removal
+      - Desks and Surfaces
+      - Other
       required: false
     - id: 9
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: cleanliness_comments
+      label: Cleaning Comments
+      hint: Describe anything specific you noticed, such as spills, clutter, or supplies running low.
+      type: text
       options: []
       required: false
     - id: 10
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter your name so we can follow up on your observations if needed.
+      type: text
       options: []
       required: false
     - id: 11
-      name: email
-      label: email
-      hint: null
+      name: inspector_email
+      label: Inspector Email
+      hint: Enter your email address if you are open to follow-up questions.
       type: email
       options: []
       required: false
     - id: 12
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      name: follow_up_needed
+      label: Follow-up Needed
+      hint: Tell us whether this area needs a follow-up visit or action.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
       required: false
     - id: 13
-      name: signature
-      label: signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: location_comments
-      label: location_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: location
-      label: location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: area
-      label: area
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: section
-      label: section
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: section_comments
-      label: section_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: equipment
-      label: equipment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: section_frequency
-      label: section_frequency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: section_time
-      label: section_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: section_location
-      label: section_location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: section_comments
-      label: section_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: facility_cleaning
-      label: facility_cleaning
-      hint: null
-      type: select_one
-      options:
-      - excellent
-      - fair
-      - poor
-      required: false
-    - id: 25
-      name: facility_cleaning_comments
-      label: facility_cleaning_comments
-      hint: null
+      name: overall_feedback
+      label: Overall Feedback
+      hint: Add any final comments about the facility cleaning quality or suggested improvements.
       type: text
       options: []
       required: false

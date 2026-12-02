@@ -4,61 +4,83 @@ inputSchema:
     title: Light Pollution Awareness Survey
     pages:
     - id: 1
-      name: main
-      label: Main
-      hint: null
+      name: community_context
+      label: Where Do You Live?
+      hint: Choose the setting that best describes your area.
       type: select_one
       options:
-      - Strongly Agree
-      - Somewhat Agree
-      - Neither
-      - Somewhat Disagree
-      - Strongly Disagree
-      required: false
+      - Large city
+      - Small city or town
+      - Suburban area
+      - Rural area
+      - Near a protected park or observatory
+      required: true
     - id: 2
-      name: community_feedback
-      label: Community Feedback
-      hint: null
+      name: night_sky_visibility
+      label: How Often Can You See Stars at Night?
+      hint: Consider how clearly stars are visible from where you live.
       type: select_one
       options:
-      - Low
-      - Medium
-      - High
-      - Very High
-      required: false
+      - Always clear
+      - Mostly clear
+      - Occasionally visible
+      - Rarely visible
+      - Never visible
+      required: true
     - id: 3
-      name: energy_use
-      label: Energy Use
-      hint: null
+      name: local_light_levels
+      label: Night-time Lighting Levels
+      hint: Rate how bright outdoor night lighting is in your area.
+      type: select_one
+      options:
+      - Very bright
+      - Somewhat bright
+      - Moderate
+      - Somewhat dim
+      - Very dim
+      required: true
+    - id: 4
+      name: awareness_level
+      label: How Aware Are You of Light Pollution?
+      hint: Choose how much you know about light pollution.
+      type: select_one
+      options:
+      - Not aware
+      - A little aware
+      - Somewhat aware
+      - Very aware
+      - Actively involved
+      required: true
+    - id: 5
+      name: main_concerns
+      label: What Concerns You Most?
+      hint: Mark any concerns about light pollution that matter to you.
       type: select_multiple
       options:
-      - Less
-      - More
-      - Much More
-      - Much Much More
-      required: false
-    - id: 4
-      name: skyglow
-      label: Skyglow
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      - Very High
-      required: false
-    - id: 5
-      name: additional_feedback
-      label: Additional Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
+      - Wasted energy
+      - Disrupted sleep
+      - Impact on wildlife
+      - Reduced star visibility
+      - Impact on astronomy
+      - Street lighting costs
+      - None
+      required: true
     - id: 6
-      name: submission
-      label: Submit
-      hint: null
+      name: supported_actions
+      label: What Actions Would You Support?
+      hint: Mark the measures you would support in your community.
+      type: select_multiple
+      options:
+      - Shielded streetlights
+      - Timers and motion sensors
+      - Dark-sky friendly lighting rules
+      - Public awareness campaigns
+      - None
+      required: true
+    - id: 7
+      name: additional_comments
+      label: Additional Comments
+      hint: Share anything else about light pollution in your area.
       type: text
       options: []
       required: false

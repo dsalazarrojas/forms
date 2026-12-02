@@ -4,129 +4,111 @@ inputSchema:
     title: Draft Review Checklist
     pages:
     - id: 1
-      name: draft_review_checklist_page
-      label: Draft Review Checklist
-      hint: null
+      name: draft_title
+      label: Draft Title
+      hint: Enter the title of the draft being reviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: page_with_questions
-      label: Review Questions
-      hint: null
+      name: draft_version
+      label: Draft Version
+      hint: Enter the version number being reviewed, for example 1.2.
       type: text
       options: []
       required: false
     - id: 3
-      name: page_with_checkboxes
-      label: Checklist
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter your name as the reviewer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: page_with_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: page_with_date
-      label: Draft Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: page_with_email
-      label: Email
-      hint: null
+      name: reviewer_email
+      label: Reviewer Email
+      hint: Enter your email address for follow-up questions.
       type: email
       options: []
-      required: false
-    - id: 7
-      name: page_with_phone
-      label: Phone
-      hint: null
-      type: text
+      required: true
+    - id: 5
+      name: review_date
+      label: Review Date
+      hint: Select the date the review is completed.
+      type: date
       options: []
-      required: false
-    - id: 8
-      name: page_with_note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: page_with_select
-      label: Reviewer
-      hint: null
+      required: true
+    - id: 6
+      name: accuracy_check
+      label: Content Is Factually Accurate
+      hint: Indicate whether the information in the draft is correct.
       type: select_one
       options:
-      - Manager 1
-      - Editor 1
-      - Reviewer 2
-      - Reviewer 3
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: completeness_check
+      label: Content Is Complete
+      hint: Indicate whether all required sections and details are present.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: clarity_check
+      label: Content Is Clear and Well Written
+      hint: Indicate whether the wording is easy to understand.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: formatting_check
+      label: Formatting Is Consistent
+      hint: Indicate whether headings, spacing, and styling follow the template.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
-      name: page_with_select
-      label: Status
-      hint: null
+      name: links_check
+      label: Links Work Correctly
+      hint: Indicate whether all included links point to working pages.
       type: select_one
       options:
-      - Draft
-      - Published
+      - 'Yes'
+      - 'No'
       required: false
     - id: 11
-      name: page_with_select
-      label: Category
-      hint: null
+      name: review_outcome
+      label: Review Outcome
+      hint: Choose the outcome of this review.
       type: select_one
       options:
-      - Administrative Forms
-      - General Forms
-      required: false
+      - Approved
+      - Approved with Changes
+      - Needs Major Revision
+      - Rejected
+      required: true
     - id: 12
-      name: page_with_time
-      label: Time
-      hint: null
-      type: time
+      name: feedback
+      label: Reviewer Feedback
+      hint: Describe what needs to change before the draft is published.
+      type: text
       options: []
       required: false
     - id: 13
-      name: page_with_text
-      label: Reviewer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: page_with_text
-      label: Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: page_with_text
-      label: Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: page_with_integer
-      label: Page Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: page_with_boolean
-      label: Published
-      hint: null
-      type: text
-      options: []
+      name: next_steps
+      label: Next Steps
+      hint: Choose who should act on this review.
+      type: select_one
+      options:
+      - Send to Editor
+      - Return to Author
+      - Ready to Publish
+      - Needs Further Review
       required: false

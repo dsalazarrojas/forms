@@ -6,70 +6,70 @@ inputSchema:
     - id: 1
       name: patient_name
       label: Patient Full Name
-      hint: null
+      hint: Your full name as it appears on your identification.
       type: text
       options: []
       required: true
     - id: 2
       name: patient_email
       label: Email Address
-      hint: null
+      hint: Where we can send appointment confirmations and reminders.
       type: email
       options: []
       required: true
     - id: 3
       name: patient_phone
       label: Phone Number
-      hint: null
+      hint: A number where we can reach you about your appointment.
       type: text
       options: []
       required: true
     - id: 4
       name: patient_dob
       label: Date of Birth
-      hint: null
+      hint: Your date of birth, used to confirm eligibility and identity.
       type: date
       options: []
       required: true
     - id: 5
       name: registration_section
       label: -- Patient Registration --
-      hint: null
+      hint: Your basic contact and address details.
       type: note
       options: []
       required: false
     - id: 6
       name: street_address
       label: Street Address
-      hint: null
+      hint: Your residential street address.
       type: text
       options: []
       required: true
     - id: 7
       name: city
       label: City
-      hint: null
+      hint: The city where you live.
       type: text
       options: []
       required: true
     - id: 8
       name: state
       label: State
-      hint: null
+      hint: The state or province where you live.
       type: text
       options: []
       required: true
     - id: 9
       name: zip_code
       label: Zip Code
-      hint: null
+      hint: Your ZIP or postal code.
       type: text
       options: []
       required: true
     - id: 10
       name: insurance_status
       label: Insurance Status
-      hint: null
+      hint: Select the option that best describes your coverage.
       type: select_one
       options:
       - Insured
@@ -81,28 +81,28 @@ inputSchema:
     - id: 11
       name: appointment_section
       label: -- Appointment Scheduling --
-      hint: null
+      hint: Choose when you would like to receive the vaccine.
       type: note
       options: []
       required: false
     - id: 12
       name: preferred_date
       label: Preferred Appointment Date
-      hint: null
+      hint: Pick a date from the calendar.
       type: date
       options: []
       required: true
     - id: 13
       name: preferred_time
       label: Preferred Appointment Time
-      hint: null
+      hint: Choose a time that works for you.
       type: time
       options: []
       required: true
     - id: 14
       name: dose_number
       label: Dose Number
-      hint: null
+      hint: Which dose are you registering for.
       type: select_one
       options:
       - First dose
@@ -113,7 +113,7 @@ inputSchema:
     - id: 15
       name: vaccine_preference
       label: Vaccine Type Preference
-      hint: null
+      hint: Your preference, if you have one.
       type: select_one
       options:
       - Pfizer
@@ -124,14 +124,14 @@ inputSchema:
     - id: 16
       name: consent_section
       label: -- Informed Consent --
-      hint: null
+      hint: Please read each statement and confirm your understanding.
       type: note
       options: []
       required: false
     - id: 17
       name: received_information
       label: I received and understood vaccine information
-      hint: null
+      hint: Confirm you were given and understood the vaccine information.
       type: select_one
       options:
       - I agree
@@ -140,7 +140,7 @@ inputSchema:
     - id: 18
       name: understand_benefits
       label: I understand the benefits of vaccination
-      hint: null
+      hint: Confirm you understand the potential benefits.
       type: select_one
       options:
       - I agree
@@ -149,7 +149,7 @@ inputSchema:
     - id: 19
       name: understand_risks
       label: I understand the risks and side effects
-      hint: null
+      hint: Confirm you understand the possible risks and side effects.
       type: select_one
       options:
       - I agree
@@ -158,7 +158,7 @@ inputSchema:
     - id: 20
       name: medical_history_disclosed
       label: I have disclosed my complete medical history
-      hint: null
+      hint: Confirm you shared your full medical history accurately.
       type: select_one
       options:
       - I agree
@@ -167,7 +167,7 @@ inputSchema:
     - id: 21
       name: medication_disclosed
       label: I have disclosed all current medications
-      hint: null
+      hint: Confirm you listed all medications you currently take.
       type: select_one
       options:
       - I agree
@@ -176,7 +176,7 @@ inputSchema:
     - id: 22
       name: allergies_disclosed
       label: I have disclosed all allergies
-      hint: null
+      hint: Confirm you shared all known allergies, including any to vaccine components.
       type: select_one
       options:
       - I agree
@@ -185,7 +185,7 @@ inputSchema:
     - id: 23
       name: pregnancy_disclosed
       label: I have accurately reported pregnancy status
-      hint: null
+      hint: Confirm your pregnancy status is reported accurately.
       type: select_one
       options:
       - I agree
@@ -194,16 +194,16 @@ inputSchema:
     - id: 24
       name: questions_answered
       label: All my questions have been answered
-      hint: null
+      hint: Confirm any questions you had were answered.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: voluntary_participation
       label: I voluntarily consent to vaccination
-      hint: null
+      hint: Confirm you are choosing to be vaccinated voluntarily.
       type: select_one
       options:
       - I consent
@@ -212,7 +212,7 @@ inputSchema:
     - id: 26
       name: right_to_refuse
       label: I understand I can refuse without penalty
-      hint: null
+      hint: Confirm you know you can decline vaccination without penalty.
       type: select_one
       options:
       - I understand
@@ -221,7 +221,7 @@ inputSchema:
     - id: 27
       name: liability_release
       label: I release the facility and providers from liability
-      hint: null
+      hint: Confirm you understand and accept this release.
       type: select_one
       options:
       - I agree
@@ -230,48 +230,48 @@ inputSchema:
     - id: 28
       name: screening_section
       label: -- Health Screening --
-      hint: null
+      hint: Answer these questions as accurately as you can.
       type: note
       options: []
       required: false
     - id: 29
       name: fever_present
       label: Do you currently have a fever
-      hint: null
+      hint: Answer honestly before your appointment.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 30
       name: acute_illness
       label: Do you have acute illness or symptoms
-      hint: null
+      hint: Answer honestly before your appointment.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 31
       name: severe_allergies
       label: History of severe allergic reactions
-      hint: null
+      hint: Tell us if you have had a severe allergic reaction in the past.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 32
       name: authorization_section
       label: -- Authorization --
-      hint: null
+      hint: Final authorization and emergency contact details.
       type: note
       options: []
       required: false
     - id: 33
       name: authorize_vaccination
       label: I authorize this facility to administer the vaccine
-      hint: null
+      hint: Confirm you authorize this facility to give you the vaccine.
       type: select_one
       options:
       - I authorize
@@ -280,21 +280,21 @@ inputSchema:
     - id: 34
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Someone we can contact in an emergency.
       type: text
       options: []
       required: true
     - id: 35
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: A phone number for your emergency contact.
       type: text
       options: []
       required: true
     - id: 36
       name: consent_date
       label: Consent Date
-      hint: null
+      hint: Today's date, when you are giving consent.
       type: date
       options: []
       required: true

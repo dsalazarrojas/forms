@@ -5,114 +5,80 @@ inputSchema:
     pages:
     - id: 1
       name: first_name
-      label: FirstName
-      hint: null
+      label: First Name
+      hint: Enter your first name as it should appear on the webinar registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: LastName
-      hint: null
+      label: Last Name
+      hint: Enter your last name as it should appear on the webinar registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address where we will send your webinar confirmation and join link.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: 'Optional: provide a phone number in case we need to reach you about the webinar.'
       type: text
       options: []
       required: false
     - id: 5
       name: timezone
       label: Timezone
-      hint: null
+      hint: Select the timezone you are joining from so we can share the correct webinar time.
       type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: timezone_options
-      label: Timezone Options
-      hint: null
-      type: select_multiple
       options:
       - Pacific Time (UTC-8)
       - Mountain Time (UTC-7)
       - Central Time (UTC-6)
       - Eastern Time (UTC-5)
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: date
-      label: Date
-      hint: null
+      label: Preferred Webinar Date
+      hint: Select the date you would like to attend the webinar, or choose the next scheduled session.
       type: date
       options: []
       required: false
-    - id: 8
+    - id: 7
       name: time
-      label: Time
-      hint: null
+      label: Preferred Webinar Time
+      hint: Select the time of day that works best for you, and we will confirm the available session.
       type: time
       options: []
       required: false
-    - id: 9
+    - id: 8
       name: note
-      label: Note
-      hint: null
+      label: Questions or Comments
+      hint: Add any questions you would like the host to answer during the webinar.
       type: note
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: registrant_type
       label: Registrant Type
-      hint: null
+      hint: Select how you are registering — In-house, Out-of-house, or Remote — so we can tailor the session.
       type: select_multiple
       options:
       - In-house
       - Out-of-house
       - Remote
       required: false
-    - id: 11
-      name: integrations
-      label: Integrations
-      hint: null
-      type: select_multiple
-      options:
-      - Zoom
-      - 100+ Apps
-      required: false
-    - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+    - id: 10
+      name: consent_join_link
+      label: Send Me the Join Link
+      hint: Confirm you would like the webinar confirmation and Zoom join link sent to your email.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 13
-      name: assigned_tool_options
-      label: Assigned Tool Options
-      hint: null
-      type: select_multiple
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 14
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

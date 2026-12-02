@@ -5,64 +5,64 @@ inputSchema:
     pages:
     - id: 1
       name: form_title
-      label: Title
-      hint: null
+      label: Project Title
+      hint: Give your project a clear, descriptive name.
       type: text
       options: []
       required: true
     - id: 2
       name: form_category
-      label: Category
-      hint: null
+      label: Project Category
+      hint: What kind of creative work is this? For example, Brand Design, Content Writing, Video Production, or a Marketing Campaign.
       type: text
       options: []
       required: false
     - id: 3
       name: form_description
-      label: Description
-      hint: null
+      label: Project Description
+      hint: Summarize what the project involves, its goals, and what success looks like.
       type: text
       options: []
       required: false
     - id: 4
       name: form_form_ids
-      label: Form IDs
-      hint: null
+      label: Estimated Budget
+      hint: Enter the estimated budget for the project in USD, if known.
       type: number
       options: []
       required: false
     - id: 5
       name: form_assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Tools or Software
+      hint: List the tools, software, or services the team plans to use for this project.
       type: text
       options: []
       required: false
     - id: 6
       name: form_output_file
-      label: Output File
-      hint: null
+      label: Deliverables
+      hint: Describe the final outputs the project should produce, such as a logo, a landing page, or a script.
       type: text
       options: []
       required: false
     - id: 7
-      name: form_description
-      label: Description
-      hint: null
+      name: form_target_audience
+      label: Target Audience
+      hint: Describe who this project is for, such as customers, staff, or the general public.
       type: text
       options: []
       required: false
     - id: 8
-      name: form_category
-      label: Category
-      hint: null
-      type: text
+      name: form_deadline
+      label: Target Completion Date
+      hint: Enter the date the project should be finished in YYYY-MM-DD format.
+      type: date
       options: []
       required: false
     - id: 9
       name: form_notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Add any other details, references, or constraints that will help the team plan the project.
       type: note
       options: []
       required: false

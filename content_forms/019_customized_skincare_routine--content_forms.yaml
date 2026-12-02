@@ -1,118 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: customized_skincare_routine
+    title: Customized Skincare Routine Builder
     pages:
     - id: 1
       name: user_name
-      label: User Name
-      hint: null
+      label: First Name
+      hint: So your routine doesn't open with "Dear customer."
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: Where your personalized routine arrives.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: age_range
+      label: Age Range
+      hint: Broad brackets only; helps calibrate suggestions like retinol use.
+      type: select_one
+      options:
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - '55 and over'
+      required: true
     - id: 4
-      name: birthdate
-      label: Birthdate
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
       name: skin_type
       label: Skin Type
-      hint: null
-      type: select_multiple
+      hint: If unsure, pick "Not sure" and describe your skin in the notes field.
+      type: select_one
       options:
       - Normal
       - Dry
+      - Oily
       - Combination
       - Sensitive
-      required: false
-    - id: 6
+      - Not sure
+      required: true
+    - id: 5
       name: skin_concerns
       label: Skin Concerns
-      hint: null
+      hint: Everything you'd like to improve. Check all that apply.
       type: select_multiple
       options:
-      - Acne
-      - Hyper-pigmentation
-      - Fine lines & wrinkles
+      - Acne and breakouts
+      - Dark spots and hyperpigmentation
+      - Fine lines and wrinkles
       - Dullness
-      - Pores
+      - Large pores
+      - Redness
+      - Dehydration
       required: false
-    - id: 7
+    - id: 6
       name: routine_goals
       label: Routine Goals
-      hint: null
+      hint: What you want out of the routine overall.
       type: select_multiple
       options:
-      - Moisturizing
+      - Build a basic routine from scratch
+      - Hydration
       - Brightening
-      - Hydrating
-      - Protecting
+      - Anti-aging prevention
+      - Oil control
+      - Better sun protection habits
       required: false
-    - id: 8
+    - id: 7
       name: products_used
-      label: Products Used
-      hint: null
-      type: select_multiple
-      options:
-      - Cleansers
-      - Exfoliants
-      - Serums
-      - Moisturizers
-      - Masks
-      required: false
-    - id: 9
-      name: product_recommendations
-      label: Product Recommendations
-      hint: null
+      label: Products You Already Use
+      hint: Prevents us recommending a routine that ignores your shelf.
       type: select_multiple
       options:
       - Cleanser
       - Exfoliant
       - Serum
       - Moisturizer
-      - Mask
+      - Face mask
+      - Sunscreen
+      - Nothing regularly yet
+      required: false
+    - id: 8
+      name: recommendation_categories
+      label: Categories You Want Recommendations For
+      hint: We'll suggest options only for these.
+      type: select_multiple
+      options:
+      - Cleanser
+      - Exfoliant
+      - Serum
+      - Moisturizer
+      - Face mask
       - Sunscreen
       required: false
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+    - id: 9
+      name: allergies_or_sensitivities
+      label: Known Allergies or Sensitivities
+      hint: Ingredients to avoid, e.g. fragrance or salicylic acid. Leave blank if none.
+      type: text
       options: []
       required: false
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+    - id: 10
+      name: daily_routine_time
+      label: Time You'll Actually Spend
+      hint: A ten-step routine you abandon in week one helps nobody.
       type: select_one
       options:
-      - ChatJim
-      - ChatJane
-      - ChatBob
+      - Under 5 minutes
+      - 5-10 minutes
+      - 10+ minutes
       required: false
-    - id: 12
-      name: output_file
-      label: Output File
-      hint: null
-      type: select_one
-      options:
-      - 019 customized skincare routine--content forms.yaml
-      - Other
+    - id: 11
+      name: notes
+      label: Notes
+      hint: Anything else relevant — topical medications, climate, past reactions.
+      type: text
+      options: []
       required: false

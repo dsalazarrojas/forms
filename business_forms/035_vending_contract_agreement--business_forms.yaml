@@ -1,191 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: vending_contract_agreement
+    title: Vending Machine Contract Agreement Form
     pages:
     - id: 1
-      name: machine_id
-      label: machine id
-      hint: null
-      type: select_one
-      options:
-      - '1234'
-      - '5678'
-      - '9012'
-      required: false
+      name: business_name
+      label: Business or Property Name
+      hint: The business or property where the vending machine will be placed.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: contract_start_date
-      label: contract start date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: contract_end_date
-      label: contract end date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: payment_terms
-      label: payment terms
-      hint: Specify payment terms such as frequency and amount
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: responsibilities
-      label: responsibilities
-      hint: Specify responsibilities of both parties
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: vending_operator
-      label: vending operator
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      required: false
-    - id: 7
       name: location
-      label: location
-      hint: Specify location of the vending machine
+      label: Machine Location
+      hint: The specific placement, such as the lobby, break room, or a particular floor.
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: vending_operator
+      label: Vending Operator
+      hint: The company or person operating and servicing the machine.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: machine_serial
+      label: Machine Serial or ID
+      hint: The serial number or ID of the vending machine covered by this agreement.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: contract_start_date
+      label: Contract Start Date
+      hint: The date this agreement takes effect.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: contract_end_date
+      label: Contract End Date
+      hint: The date this agreement ends or is due for renewal.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: commission_or_fee
+      label: Commission or Fee
+      hint: Optional. The agreed percentage or fixed fee paid for the machine. Enter the amount as a number.
+      type: number
       options: []
       required: false
     - id: 8
-      name: contract_duration
-      label: contract duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: payment_method
-      label: payment method
-      hint: null
+      name: payment_frequency
+      label: Payment Frequency
+      hint: How often the commission or fee is paid.
       type: select_one
       options:
-      - A
-      - B
-      required: false
-    - id: 10
-      name: payment_frequencies
-      label: payment frequencies
-      hint: Specify payment frequencies such as weekly, bi-weekly etc.
-      type: text
+      - Weekly
+      - Bi-Weekly
+      - Monthly
+      - Quarterly
+      - Other
+      required: true
+    - id: 9
+      name: operator_responsibilities
+      label: Operator Responsibilities
+      hint: Describe what the operator provides and maintains, such as stocking, servicing, and repairs.
+      type: note
       options: []
-      required: false
+      required: true
+    - id: 10
+      name: property_responsibilities
+      label: Property Owner Responsibilities
+      hint: Describe what the property provides, such as power, access, or cleaning around the machine.
+      type: note
+      options: []
+      required: true
     - id: 11
-      name: payment_terms_frequency
-      label: payment terms frequency
-      hint: Specify payment terms frequency such as weekly, bi-weekly etc.
-      type: text
+      name: additional_terms
+      label: Additional Terms or Notes
+      hint: Optional. Any other agreed terms, such as notice period, exclusivity, or utilities.
+      type: note
       options: []
       required: false
     - id: 12
-      name: payment_amount
-      label: payment amount
-      hint: null
-      type: number
+      name: authorized_signer
+      label: Authorized Signer
+      hint: Name of the person signing on behalf of the business or property.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: payment_schedule
-      label: payment schedule
-      hint: Specify payment schedule such as monthly
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: contract_type
-      label: contract type
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      required: false
-    - id: 15
-      name: contract_version
-      label: contract version
-      hint: Specify contract version such as 1.0
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: payment_terms_notes
-      label: payment terms notes
-      hint: Specify any notes about payment terms
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: payment_frequencies_notes
-      label: payment frequencies notes
-      hint: Specify any notes about payment frequencies
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: payment_schedule_notes
-      label: payment schedule notes
-      hint: Specify any notes about payment schedule
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contract_notes
-      label: contract notes
-      hint: Specify any notes about the contract
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: contract_signers
-      label: contract signers
-      hint: null
-      type: select_multiple
-      options:
-      - A
-      - B
-      required: false
-    - id: 21
-      name: contract_sign_date
-      label: contract sign date
-      hint: null
+      name: sign_date
+      label: Signature Date
+      hint: The date the authorized signer completes and signs this agreement.
       type: date
       options: []
-      required: false
-    - id: 22
-      name: contract_end_notes
-      label: contract end notes
-      hint: Specify any notes about the contract end date
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contract_start_notes
-      label: contract start notes
-      hint: Specify any notes about the contract start date
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contract_duration_notes
-      label: contract duration notes
-      hint: Specify any notes about the contract duration
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: payment_terms_notes
-      label: payment terms notes
-      hint: Specify any notes about payment terms
-      type: text
-      options: []
-      required: false
+      required: true

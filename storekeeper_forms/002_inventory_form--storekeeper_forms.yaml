@@ -1,72 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: Inventory Form
+    title: Store Inventory Check Form
     pages:
     - id: 1
-      name: inventory_form
-      label: inventory_form
-      hint: null
-      type: note
+      name: store_name
+      label: Store or Location Name
+      hint: Which store, warehouse, or stockroom this count is for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: products
-      label: products
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: count_date
+      label: Count Date
+      hint: The date this inventory was counted.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: product_name
-      label: product_name
-      hint: null
+      name: counted_by
+      label: Counted By
+      hint: Name of the person who performed the count.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: location
-      label: location
-      hint: null
+      name: product_name
+      label: Product Name
+      hint: Name as it appears on the shelf label or system.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: product_location
-      label: product_location
-      hint: null
+      required: true
+    - id: 5
+      name: product_category
+      label: Product Category
+      hint: E.g., produce, dairy, dry goods, supplies.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Produce
+      - Dairy
+      - Dry goods
+      - Beverages
+      - Supplies
+      - Other
       required: false
-    - id: 7
-      name: product_amount
-      label: product_amount
-      hint: null
+    - id: 6
+      name: quantity_on_hand
+      label: Quantity on Hand
+      hint: Number of units physically counted.
       type: number
       options: []
+      required: true
+    - id: 7
+      name: unit
+      label: Unit of Measure
+      hint: E.g., pieces, boxes, kilograms, liters.
+      type: select_one
+      options:
+      - Pieces
+      - Boxes or cases
+      - Kilograms
+      - Liters
+      - Packs
       required: false
     - id: 8
-      name: product_description
-      label: product_description
-      hint: null
+      name: storage_location
+      label: Storage Location
+      hint: Aisle, shelf, cooler, or stockroom location.
       type: text
       options: []
       required: false
     - id: 9
-      name: storekeeper_forms
-      label: storekeeper_forms
-      hint: null
-      type: note
+      name: condition
+      label: Item Condition
+      hint: Whether any units are damaged, expired, or need attention.
+      type: select_one
+      options:
+      - Good condition
+      - Damaged packaging
+      - Near expiry
+      - Expired
+      - Needs reorder
+      required: false
+    - id: 10
+      name: notes
+      label: Notes
+      hint: Any discrepancies, adjustments, or observations about this item.
+      type: text
       options: []
       required: false

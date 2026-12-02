@@ -1,34 +1,30 @@
-# record_of_court_proceedings_form - Help Guide
+# Record of Court Proceedings Form - Help Guide
+
 ## Purpose
-This form is used to record and track court proceedings, allowing for the collection of data on various aspects of court cases.
+
+The Record of Court Proceedings Form is an administrative worksheet for noting what happened during a court hearing, such as who appeared, what testimony and evidence were presented, and what the court decided. It is used by legal staff, court clerks, paralegals, or interns who need a consistent internal summary of a hearing. The form collects identifying case information, attendance, and a factual summary of events for the file.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
 
-1.  Enter the Case Number, which is a unique identifier for the case.
-2.  Enter the Court Number, which is also a unique identifier for the court.
-3.  Enter the Judge Name, if applicable.
-4.  Enter the Court Date, if applicable.
-5.  Enter the Court Time, if applicable.
-6.  Select the Witness List from the given options, as this field is required.
-7.  Enter the Witness Name and Witness Position, if applicable.
-8.  Select the Ruling, which is a required field.
-9.  Enter any Testimony, if applicable.
-10.  Select whether or not there is Evidence.
-11.  Select whether or not the Deposition is involved.
-12.  Select the Ruling Type from the given options, as this field is required.
+Enter the case number, court name, and hearing date so the record can be matched to the correct file. Add the presiding judge, hearing type, and who was present. Summarize witness testimony, evidence, and the ruling or next steps in your own factual notes. Record who completed the form and when.
 
 ## Field-by-Field Explanation
-- **Case Number** (`case_number`, Number, Required): Enter a unique identifier for the case.
-- **Court Number** (`court_number`, Number, Required): Enter a unique identifier for the court.
-- **Judge Name** (`judge_name`, Text, Optional): Enter the name of the judge, if applicable.
-- **Court Date** (`court_date`, Date, Optional): Enter the date of the court proceeding.
-- **Court Time** (`court_time`, Time, Optional): Enter the time of the court proceeding.
-- **Witness List** (`witness_list`, Select Multiple, Required): Select all applicable witnesses from the given options.
-- **Witness Name** (`witness_name`, Text, Optional): Enter the name of the witness.
-- **Witness Position** (`witness_position`, Text, Optional): Enter the position of the witness.
-- **Ruling** (`ruling`, Select One, Required): Select the ruling outcome.
-- **Testimony** (`testimony`, Note, Optional): Enter any relevant testimony.
-- **Evidence** (`evidence`, Select One, Required): Select whether or not there is evidence.
-- **Deposition** (`deposition`, Select Multiple, Required): Select whether or not the deposition is involved.
-- **Ruling Type** (`ruling_type`, Select Multiple, Required): Select the type of ruling from the given options.
+
+- **Case Number** (`case_number`, text, required): Enter the court-assigned case or docket number exactly as shown on the filing.
+- **Court Name** (`court_name`, text, required): Enter the full name of the court where the proceeding was held.
+- **Presiding Judge** (`judge_name`, text, optional): Enter the name of the judge who presided over the proceeding.
+- **Hearing Date** (`hearing_date`, date, required): Select the date the proceeding took place.
+- **Hearing Time** (`hearing_time`, time, optional): Enter the time the proceeding began.
+- **Hearing Type** (`hearing_type`, select one, required): Select the type of hearing, such as arraignment, motion hearing, trial, or status conference.
+- **Parties Present** (`parties_present`, text, optional): List the parties, counsel, and other participants who appeared.
+- **Witnesses Called** (`witnesses_called`, text, optional): List each witness who testified and their role, one per line.
+- **Summary of Testimony** (`testimony_summary`, text, optional): Summarize the key testimony given during the proceeding.
+- **Evidence Presented** (`evidence_presented`, text, optional): Describe exhibits or evidence admitted, including exhibit numbers.
+- **Ruling or Outcome** (`ruling_or_outcome`, text, optional): Describe the court's ruling, order, or next steps decided at this hearing.
+- **Next Hearing Date** (`next_hearing_date`, date, optional): If a future hearing was scheduled, enter the date.
+- **Recorded By** (`recorded_by`, text, required): Enter the name of the person completing this record.
+- **Date Recorded** (`record_date`, date, required): Enter the date this record was completed.
+
+## Before Publishing
+
+This form creates an informal internal summary, not an official court transcript or certified record — do not present it as a legal filing or proof of what the court ordered. Have a supervising attorney review any record before it is relied on or shared, and obtain the official transcript or court order for authoritative information. Because proceedings may involve sensitive personal information, restrict access, avoid collecting more detail than needed, and retain records only under your organization's retention policy. Customize the hearing-type options to the courts you practice in.

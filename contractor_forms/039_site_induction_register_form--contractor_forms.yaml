@@ -1,184 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: site_induction_register_form--contractor_forms
+    title: Site Induction Register Form
     pages:
     - id: 1
-      name: site_induction_form_1
-      label: site_induction_form_1
-      hint: null
+      name: induction_completed
+      label: Has the site induction been completed?
+      hint: Select Yes only once the worker has attended the full induction session.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 2
-      name: site_induction_form_2
-      label: site_induction_form_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: worker_full_name
+      label: Worker Full Name
+      hint: Enter the full name of the contractor worker being inducted.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: site_induction_form_3
-      label: site_induction_form_3
-      hint: null
+      name: company_employer
+      label: Company / Employer
+      hint: Enter the contracting company this worker works for.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: trade_or_role
+      label: Trade or Role on Site
+      hint: For example electrician, scaffolder, labourer, plant operator or site manager.
       type: text
       options: []
       required: false
-    - id: 4
-      name: site_induction_form_4
-      label: site_induction_form_4
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 5
-      name: site_induction_form_5
-      label: site_induction_form_5
-      hint: null
-      type: number
+      name: site_project_name
+      label: Site or Project Name
+      hint: Enter the name or address of the site where the induction took place.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: site_induction_form_6
-      label: site_induction_form_6
-      hint: null
+      name: induction_date
+      label: Date of Induction
+      hint: Enter the calendar date on which the induction session was delivered.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: site_induction_form_7
-      label: site_induction_form_7
-      hint: null
+      name: induction_time
+      label: Time of Induction
+      hint: Enter the start time of the induction session.
       type: time
       options: []
       required: false
     - id: 8
-      name: site_induction_form_8
-      label: site_induction_form_8
-      hint: null
-      type: note
+      name: delivered_by
+      label: Induction Delivered By
+      hint: Enter the name of the supervisor or safety officer who delivered the induction.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: site_induction_form_9
-      label: site_induction_form_9
-      hint: null
+      name: worker_email
+      label: Worker Email Address
+      hint: Optional. Used to send the worker a copy of their induction record.
       type: email
       options: []
       required: false
     - id: 10
-      name: site_induction_form_10
-      label: site_induction_form_10
-      hint: null
-      type: text
+      name: workers_attending
+      label: Number of Workers Attending
+      hint: If this is a group induction, enter how many workers are attending in total.
+      type: number
       options: []
       required: false
     - id: 11
-      name: site_induction_form_11
-      label: site_induction_form_11
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: topics_covered
+      label: Induction Topics Covered
+      hint: Select every topic that was covered during this induction session.
+      type: select_multiple
+      options:
+      - Site rules and conduct
+      - PPE requirements
+      - Emergency procedures and assembly points
+      - First aid arrangements
+      - Hazard reporting
+      - Welfare facilities
+      - Traffic management and plant movement
+      required: true
     - id: 12
-      name: site_induction_form_12
-      label: site_induction_form_12
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: acknowledgement_received
+      label: Worker Acknowledgement Received?
+      hint: Select Yes only after the worker has confirmed they understand and will follow the site rules.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: site_induction_form_13
-      label: site_induction_form_13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: site_induction_form_14
-      label: site_induction_form_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: site_induction_form_15
-      label: site_induction_form_15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: site_induction_form_16
-      label: site_induction_form_16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: site_induction_form_17
-      label: site_induction_form_17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: site_induction_form_18
-      label: site_induction_form_18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: site_induction_form_19
-      label: site_induction_form_19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: site_induction_form_20
-      label: site_induction_form_20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: site_induction_form_21
-      label: site_induction_form_21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: site_induction_form_22
-      label: site_induction_form_22
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: site_induction_form_23
-      label: site_induction_form_23
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: site_induction_form_24
-      label: site_induction_form_24
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: site_induction_form_25
-      label: site_induction_form_25
-      hint: null
-      type: text
+      name: register_notes
+      label: Register Notes
+      hint: Record any follow-up actions, refusals to sign, or other comments about this induction entry.
+      type: note
       options: []
       required: false

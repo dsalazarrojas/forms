@@ -6,199 +6,135 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: The email where the department can contact you about alumni activities.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: graduation_year
+      label: Graduation Year
+      hint: The year you graduated, so the department can group responses by cohort.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: department
-      label: What department did you graduate from?
-      hint: null
+      name: degree_level
+      label: Degree Level
+      hint: Select the highest degree you earned from the department.
       type: select_one
       options:
-      - Department of Art
-      - Department of Classics
-      - Department of Engineering
-      - Department of Music
-      required: false
+      - Undergraduate
+      - Master's
+      - Doctoral
+      - Other
+      required: true
     - id: 6
-      name: current_job
-      label: What is your current job title?
-      hint: null
-      type: select_multiple
+      name: current_employment_status
+      label: Current Employment Status
+      hint: Select the option that best describes your situation today.
+      type: select_one
       options:
-      - Software Engineer
-      - Data Scientist
-      - Artist
-      - Teacher
-      required: false
+      - Employed full-time
+      - Employed part-time
+      - Freelance or self-employed
+      - Looking for work
+      - Retired
+      - On leave
+      - Other
+      required: true
     - id: 7
-      name: graduation_year
-      label: Graduation year
-      hint: null
-      type: number
+      name: current_job_title
+      label: Current Job Title
+      hint: Enter your current job title, or your most recent role if retired.
+      type: text
       options: []
       required: false
     - id: 8
-      name: career_description
-      label: What do you do in your career?
-      hint: null
+      name: current_employer
+      label: Current Employer or Organization
+      hint: Enter the name of your employer or organization, if applicable.
       type: text
       options: []
       required: false
     - id: 9
-      name: career_start_date
-      label: When did you start your career?
-      hint: null
-      type: date
-      options: []
+      name: industry
+      label: Industry
+      hint: Select the industry you work in, or choose Other.
+      type: select_one
+      options:
+      - Education
+      - Law
+      - Government and Public Service
+      - Arts and Culture
+      - Business and Finance
+      - Technology
+      - Nonprofit
+      - Other
       required: false
     - id: 10
-      name: career_end_date
-      label: When did you end your career?
-      hint: null
-      type: date
+      name: career_year_started
+      label: Year You Began Your Career
+      hint: The year you began your professional career after graduation.
+      type: number
       options: []
       required: false
     - id: 11
-      name: career_achievement
-      label: Career Achievement
-      hint: null
-      type: select_one
-      options:
-      - Award
-      - Grant
-      - Publication
-      - Patent
+      name: brief_career_description
+      label: Brief Description of Your Career
+      hint: In a few sentences, describe the kind of work you have done.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: current_job_title
-      label: Current job title
-      hint: null
+      name: classics_influence
+      label: Influence of Classics on Your Career
+      hint: Describe how your Classics background has influenced your career, if at all.
       type: text
       options: []
       required: false
     - id: 13
-      name: current_company
-      label: Current company
-      hint: null
+      name: notable_achievement
+      label: Notable Career Achievement
+      hint: Share one achievement you are particularly proud of, such as an award, publication, or project.
       type: text
       options: []
       required: false
     - id: 14
-      name: career_education
-      label: Education
-      hint: null
+      name: current_location
+      label: Current City and Country
+      hint: Enter the city and country where you currently live.
       type: text
       options: []
       required: false
     - id: 15
-      name: career_location
-      label: Current location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: mentoring_available
+      label: Willing to Advise Current Students
+      hint: Tell the department whether current students may contact you for career advice.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 16
-      name: career_description_short
-      label: What is your short description of your career?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: career_start_date
-      label: Start date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: career_end_date
-      label: End date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: career_current_employment
-      label: Are you currently employed?
-      hint: null
+      name: publish_consent
+      label: Consent to Share Your Profile
+      hint: May the department include your name and career details in alumni profiles and newsletters?
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 20
-      name: career_current_job_type
-      label: What type of job do you have?
-      hint: null
-      type: select_one
-      options:
-      - Full-time
-      - Part-time
-      - Freelance
-      - Intern
-      required: false
-    - id: 21
-      name: career_current_work_status
-      label: What is the current status of your work?
-      hint: null
-      type: select_one
-      options:
-      - Working
-      - Retired
-      - Looking for work
-      - On leave
-      required: false
-    - id: 22
-      name: career_current_work_hours
-      label: Work hours
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: career_current_work_location
-      label: Work location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: career_current_job_type
-      label: Current job type
-      hint: null
-      type: select_one
-      options:
-      - Working
-      - Not working
-      required: false
-    - id: 25
-      name: career_current_company
-      label: Current company
-      hint: null
-      type: text
-      options: []
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

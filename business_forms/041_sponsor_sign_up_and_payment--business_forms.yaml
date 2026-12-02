@@ -1,118 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: sponsor_sign_up_and_payment
+    title: Sponsor Sign-Up and Payment Form
     pages:
     - id: 1
-      name: name
-      label: First Name
-      hint: null
+      name: sponsor_full_name
+      label: Sponsor Full Name
+      hint: Enter your full name or the primary contact name for the sponsorship
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: sponsor_email
+      label: Sponsor Email
+      hint: Enter the email for sponsorship confirmations and receipts
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: amount
-      label: Amount
-      hint: null
-      type: number
+      name: sponsor_phone
+      label: Sponsor Phone
+      hint: Enter a phone number for questions about your sponsorship
+      type: text
       options: []
       required: false
     - id: 4
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - Cash
-      - Credit Card
-      - PayPal
-      - Bank Transfer
-      - Other
-      required: false
-    - id: 5
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: sponsor_details
-      label: Sponsor Details
-      hint: null
-      type: select_one
-      options:
-      - Sponsor
-      - Co-Sponsor
-      - Donor
-      required: false
-    - id: 7
-      name: organization
-      label: Organization
-      hint: null
+      name: organization_name
+      label: Organization or Company Name
+      hint: Enter your organization name if the sponsorship is on behalf of a company
       type: text
       options: []
       required: false
+    - id: 5
+      name: sponsorship_level
+      label: Sponsorship Level
+      hint: Select the sponsorship tier you wish to contribute at
+      type: select_one
+      options:
+      - Title Sponsor
+      - Gold Sponsor
+      - Silver Sponsor
+      - Bronze Sponsor
+      - Community Supporter
+      required: true
+    - id: 6
+      name: sponsorship_amount
+      label: Sponsorship Amount
+      hint: Enter the amount you are pledging for this sponsorship
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: payment_method
+      label: Payment Method
+      hint: Select how you would like to pay
+      type: select_one
+      options:
+      - Credit Card
+      - Debit Card
+      - Bank Transfer
+      - Check
+      - PayPal
+      - Other
+      required: true
     - id: 8
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: billing_address
+      label: Billing Address
+      hint: Enter the street address for billing and receipts
       type: text
       options: []
       required: false
     - id: 9
-      name: address
-      label: Address
-      hint: null
+      name: city
+      label: City
+      hint: Enter your city
       type: text
       options: []
       required: false
     - id: 10
-      name: city
-      label: City
-      hint: null
+      name: state_province
+      label: State or Province
+      hint: Enter your state, province, or region
       type: text
       options: []
       required: false
     - id: 11
-      name: state
-      label: State
-      hint: null
+      name: postal_code
+      label: Postal Code
+      hint: Enter your postal or zip code
       type: text
       options: []
       required: false
     - id: 12
-      name: zip
-      label: Zip
-      hint: null
+      name: country
+      label: Country
+      hint: Enter your country of residence
       type: text
       options: []
       required: false
     - id: 13
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
+      name: display_preference
+      label: Recognition Preference
+      hint: How would you like to be recognized as a sponsor?
+      type: select_one
+      options:
+      - Display my name and organization publicly
+      - Display organization only
+      - Keep my sponsorship anonymous
       required: false
     - id: 14
-      name: tax_id
-      label: Tax ID
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any special requests or messages for the event team
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: notes
-      label: Notes
-      hint: null
-      type: note
       options: []
       required: false

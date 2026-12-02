@@ -1,47 +1,67 @@
 # Hazard Assessment Form - Help Guide
+
 ## Purpose
-The Hazard Assessment Form is designed to identify and assess potential hazards and risks in a work area. It provides a structured approach to documenting and managing these hazards, ensuring a safe working environment.
+The Hazard Assessment Form records a review of a specific work area to identify hazards, rate their risk, and plan how to control them. It is completed by a supervisor, manager, or safety lead who is familiar with the area being assessed. The form collects the work area and assessor details, a description of any hazards found, a risk rating, the control measures taken and mitigation actions planned, and a follow-up date for checking that the actions were completed.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+Walk the area before you start so your answers describe what is actually present.
 
-1. Select the Main work area from the provided options.
-2. Indicate whether hazards have been identified for the selected area.
-3. Rate the level of risk associated with the identified hazards.
-4. Document any planned mitigation actions for the identified hazards.
-5. Record the control measures taken to mitigate the identified hazards.
-6. Schedule a follow-up review or action.
-7. Specify the next review date or follow-up date.
-8. Identify the individual or team responsible for the assigned task.
-9. Record the review status and frequency.
-10. Document follow-up comments or actions.
+1. Enter the work area, your name, and the assessment date.
+2. Select whether you identified any hazards and describe them in detail.
+3. Rate the overall risk of the hazards you found.
+4. Record the control measures already taken and any mitigation actions still planned.
+5. Enter who is responsible for the actions, a follow-up date, and how often the area should be reassessed.
 
 ## Field-by-Field Explanation
 
-* **Main work area** (`work_area`): Select the specific work area that you are assessing for hazards.
-* **Hazards Identified** (`hazards_identified`): Indicate whether hazards have been identified for the selected area. Options are `Yes` or `No`.
-* **Risk Rating** (`risk_rating`): Rate the level of risk associated with the identified hazards. (Note: Not currently applicable in this version)
-* **Mitigation actions planned** (`mitigation_actions_planned`): Document any planned actions to mitigate the identified hazards. (Select one option)
-* **Control measures taken** (`control_measures`): Record the control measures taken to mitigate the identified hazards. (Note: Not currently applicable in this version)
-* **Follow-up** (`follow_up`): Schedule a follow-up review or action for the identified hazards.
-* **Next review date** (`next_review_date`): Specify the next review date for the identified hazards.
-* **Assigned to** (`assigned_to`): Identify the individual or team responsible for the assigned task.
-* **Review by** (`review_by`): Identify the person or team that reviewed the hazard assessment.
-* **Comments** (`comments`): Record any comments or observations regarding the hazard assessment.
-* **Submitted by** (`submitted_by`): Identify the person or team that submitted the hazard assessment.
-* **Submitted date** (`submitted_date`): Record the date the hazard assessment was submitted.
-* **Last review date** (`last_review_date`): Record the date of the last review for the hazard assessment.
-* **Status** (`status`): Indicate the status of the hazard assessment (Active or Inactive).
-* **Review frequency** (`review_frequency`): Schedule the review frequency for the hazard assessment (Daily, Weekly, or Monthly).
-* **Submitted** (`submitted`): Record the date the hazard assessment was submitted. (Note: Not currently applicable in this version)
-* **Review by** (`review_by`): Identify the person or team that reviewed the hazard assessment. (Note: Not currently applicable in this version)
-* **Follow-up status** (`follow_up_status`): Record the status of the follow-up review or action (None, In Progress, or Complete).
-* **Review Date** (`review_date`): Record the date of the review for the hazard assessment.
-* **Next follow-up date** (`next_follow_up_date`): Schedule the next follow-up date for the hazard assessment.
-* **Assigned by** (`assigned_by`): Identify the person or team that assigned the task.
-* **Submit** (`submit`): Identify the person or team that submitted the hazard assessment.
-* **Date** (`submitted_date`): Record the date the hazard assessment was submitted. (Note: Not currently applicable in this version)
-* **Follow-up by** (`follow_up_by`): Identify the person or team that followed up on the hazard assessment.
-* **Follow-up comments** (`follow_up_comments`): Record any comments or observations regarding the follow-up review or action.
+### Main Work Area (1)
+* **Main Work Area**: Enter the area, room, or site you are assessing, for example "Warehouse A" or "Third-floor lab".
+* *This field is required.*
 
-Note: This guide is based on the provided YAML fields, and any inconsistencies or missing information may not be explicitly mentioned in the explanations.
+### Assessor Name (2)
+* **Assessor Name**: Enter your name as the person completing this assessment.
+* *This field is required.*
+
+### Assessment Date (3)
+* **Assessment Date**: Select the date the assessment was performed.
+* *This field is required.*
+
+### Hazards Identified (4)
+* **Hazards Identified**: Select "Yes" if you found any hazards in this area.
+* *This field is required.*
+
+### Hazard Description (5)
+* **Hazard Description**: Describe the hazards you found, including their location and what could go wrong.
+* *This field is required.*
+
+### Risk Rating (6)
+* **Risk Rating**: Rate the overall risk of the hazards — Low (unlikely and minor harm), Medium, or High (likely and serious harm).
+* *This field is required.*
+
+### Control Measures Taken (7)
+* **Control Measures Taken**: Describe the control measures already in place or being put in place to reduce the risk.
+* *This field is required.*
+
+### Mitigation Actions Planned (8)
+* **Mitigation Actions Planned**: Describe any further actions planned to eliminate or reduce the hazards. Optional.
+
+### Assigned To (9)
+* **Assigned To**: Enter the name of the person or team responsible for completing the mitigation actions. Optional.
+
+### Follow-Up Date (10)
+* **Follow-Up Date**: Select a date to check that the mitigation actions have been completed. Optional.
+
+### Review Frequency (11)
+* **Review Frequency**: Select how often this area should be reassessed. Optional.
+
+### Comments (12)
+* **Comments**: Add any other observations or notes about the area. Optional.
+
+## Before Publishing
+Review these points before you share this form:
+
+- This form is an internal hazard assessment tool, not a compliance certificate. Completing it does not mean an area is compliant with OSHA, ISO 45001, or any other standard — check your local workplace safety regulations and have qualified staff verify the assessment process.
+- A risk rating and text fields are not a substitute for a formal safety audit by a trained professional, especially for high-risk hazards.
+- Decide who reviews completed assessments and who is responsible for acting on them, and make sure follow-up dates are actually checked, not just recorded.
+- Keep hazard descriptions factual and free of blame so workers feel safe reporting hazards.
+- Confirm the person who signs off on an assessment has the authority to do so in your organization.

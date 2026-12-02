@@ -1,43 +1,65 @@
 # Open Resource Sharing Community Registration - Help Guide
+
 ## Purpose
-This form is designed to collect registration information from potential volunteers for the Open Resource Sharing Community. This information will be used to match volunteers with individuals or organizations in need of help in specific areas.
+
+This registration form introduces volunteers to the Open Resource Sharing Community, a group that matches people who can offer emergency resources - food, shelter, housing, transportation, or clothing - with people who need them. It collects contact details, where the person lives, and what help they can offer or need, so the coordinator can build local matches. The answers let organizers keep a current list of who can help, what they can provide, and who is waiting for support.
 
 ## How To Complete This Form
-To complete this form, please follow the instructions below:
 
-1. Fill in your First Name, Last Name, and Email address.
-2. Create a strong password and confirm it to secure your account.
-3. Provide your contact number and a brief description of how you can be contacted.
-4. Select the areas you are willing to offer help with (Emergency Food, Emergency Shelter, Emergency Housing, or Other).
-5. Specify the types of resources you have to offer (Food, Shelter, Housing, Clothing, or Other).
-6. Provide additional notes about yourself and your expertise.
-7. Fill in any community information, organization details, and your role within it.
-8. Confirm your availability and time preferences using the provided date and time inputs.
-9. Choose your timezone and timezone offset (if applicable).
+1. Enter your first and last name, the email address where the coordinator can reach you, and a contact number.
+2. Tell us the city or area where you live so matches can be made nearby.
+3. Answer whether you can offer help and select all the categories you can assist with, or select the ones you need help with - or both.
+4. If you can help, describe when you are generally available.
+5. Add an organization name and role only if you are registering on behalf of a group, then confirm that you agree to be contacted about matches before submitting.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, `text`, **required**): Please fill in your first name.
-* **Last Name** (`last_name`, `text`, **required**): Please fill in your last name.
-* **Email** (`email`, `email`, **required**): Please provide a valid email address.
-* **Password** (`password`, `text`, **required**): Create a strong password to secure your account.
-* **Confirm Password** (`confirm_password`, `text`, **required**): Re-enter your password to confirm it.
-* **Contact Number** (`contact_number`, `text`, **required**): Provide your contact number.
-* **Can you offer help with?** (`offer_help`, `select_one`, **optional**): Select the areas you are willing to offer help with (Emergency Food, Emergency Shelter, Emergency Housing, or Other).
-* **Are you in need of help with?** (`need_help`, `select_multiple`, **optional**): Specify the areas you are in need of help with (Emergency Food, Emergency Shelter, Emergency Housing, or Other).
-* **What type of resource do you have to offer?** (`resource_types`, `select_multiple`, **optional**): Select the types of resources you have to offer (Food, Shelter, Housing, Clothing, or Other).
-* **Additional Notes** (`notes`, `note`, **optional**): Provide any additional information about yourself and your expertise.
-* **Community Information** (`community_info`, `text`, **optional**): Fill in any community information.
-* **Organization** (`organization`, `text`, **optional**): Specify the organization you are affiliated with.
-* **Role** (`role`, `text`, **optional**): Describe your role within the organization.
-* **Contact Name** (`contact_name`, `text`, **optional**): Fill in the name of the contact person.
-* **Location** (`location`, `text`, **optional**): Specify the location of the organization or community.
-* **Availability** (`availability`, `date`, **optional**): Confirm your availability using the date input.
-* **Time** (`time`, `time`, **optional**): Choose your preferred time using the time input.
-* **Timezone** (`timezone`, `select_one`, **optional**): Select your timezone (EST, PST, CST, MST, or Other).
-* **Timezone Offset** (`timezone_offset`, `number`, **optional**): Specify your timezone offset (if applicable).
-* **Confirm Time** (`confirm_time`, `time`, **optional**): Re-enter your preferred time to confirm it.
-* **Confirm Timezone** (`confirm_time_zone`, `select_one`, **optional**): Re-select your timezone to confirm it.
-* **Confirm Timezone Offset** (`confirm_time_zone_offset`, `number`, **optional**): Re-enter your timezone offset to confirm it.
-* **Confirm Availability** (`confirm_availability`, `date`, **optional**): Re-enter your availability to confirm it.
-* **Confirm Location** (`confirm_location`, `text`, **optional**): Re-enter your location to confirm it.
+* **First Name**: The volunteer's first name.
+	+ Type: Text
+	+ Required: True
+* **Last Name**: The volunteer's last name.
+	+ Type: Text
+	+ Required: True
+* **Email**: The address where the community coordinator can reach the registrant.
+	+ Type: Email
+	+ Required: True
+* **Contact Number**: The phone number where the registrant can be reached.
+	+ Type: Text
+	+ Required: True
+* **City or Area**: The area where the registrant lives, used to make local matches.
+	+ Type: Text
+	+ Required: True
+* **Are You Able to Offer Help?**: Whether the registrant can offer help to others.
+	+ Type: Select One
+	+ Required: True
+* **What Help Can You Offer?**: The categories of help the registrant can provide.
+	+ Type: Select Multiple
+	+ Required: False
+* **Are You in Need of Help?**: Whether the registrant is currently looking for help.
+	+ Type: Select One
+	+ Required: True
+* **What Help Do You Need?**: The categories of help the registrant is looking for.
+	+ Type: Select Multiple
+	+ Required: False
+* **Availability**: When the registrant is generally available to help.
+	+ Type: Text
+	+ Required: False
+* **Organization (Optional)**: An organization the registrant is affiliated with, if any.
+	+ Type: Text
+	+ Required: False
+* **Role in Organization**: The registrant's role, when registering on behalf of an organization.
+	+ Type: Text
+	+ Required: False
+* **Community Information**: Additional context about the registrant's community or situation.
+	+ Type: Text
+	+ Required: False
+* **I Agree to Be Contacted About Matches**: Confirms the registrant is comfortable being contacted with potential matches.
+	+ Type: Select One
+	+ Required: True
+
+## Before Publishing
+
+- This form connects volunteers with people in need; it is not an emergency response service. Make clear that matches are made as organizers are able and that no one should rely on this form for immediate emergency help - in an emergency, contact local emergency services.
+- Matching requires sharing contact details with the matched person or organization. State that clearly and respect the consent field - do not share a registrant's information with anyone who has not agreed to be contacted.
+- Do not collect sensitive information beyond what the form asks for, and tell registrants how their details will be stored and how long they will be kept.
+- If vulnerable people may be matched (for example, emergency housing), describe how your community verifies participants and what safeguards are in place before publishing.

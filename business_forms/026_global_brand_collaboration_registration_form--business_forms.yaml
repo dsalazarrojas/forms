@@ -1,40 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: global_brand_collaboration_registration_form
+    title: Global Brand Collaboration Registration Form
     pages:
     - id: 1
       name: brand_name
       label: Brand Name
-      hint: null
+      hint: Official or commonly used name of the brand you want to collaborate with.
       type: text
       options: []
       required: true
     - id: 2
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Full name of the person at the brand who owns the relationship or decision.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Work email of the brand's contact person.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Phone number of the brand's contact person, including country code for international brands.
       type: text
       options: []
       required: true
     - id: 5
       name: collaboration_type
       label: Collaboration Type
-      hint: null
+      hint: How you expect to work with this brand. Select all that apply.
       type: select_multiple
       options:
       - One-Time Collaboration
@@ -44,144 +44,130 @@ inputSchema:
     - id: 6
       name: start_date
       label: Start Date
-      hint: null
+      hint: First day the collaboration is scheduled to begin.
       type: date
       options: []
       required: true
     - id: 7
       name: end_date
       label: End Date
-      hint: null
+      hint: Last day of the collaboration. Required even for one-time projects.
       type: date
       options: []
       required: true
     - id: 8
       name: notes
       label: Notes
-      hint: null
+      hint: Add context such as goals, deliverables, or budget expectations.
       type: text
       options: []
       required: false
     - id: 9
       name: assigned_tool
       label: Assigned Tool
-      hint: null
+      hint: Internal system your team will use to manage the collaboration (e.g. CRM, project tracker).
       type: text
       options: []
       required: true
     - id: 10
       name: category
       label: Category
-      hint: null
+      hint: Business area the collaboration supports (e.g. marketing, product, events).
       type: text
       options: []
       required: true
     - id: 11
       name: sub_category
       label: Sub Category
-      hint: null
+      hint: More specific area within the category, if applicable.
       type: text
       options: []
       required: true
     - id: 12
       name: tags
       label: Tags
-      hint: null
+      hint: Keywords that help route and search this request (comma-separated).
       type: text
       options: []
       required: true
     - id: 13
-      name: tags
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: collaborators
       label: Collaborators
-      hint: null
+      hint: Names of other team members involved in the collaboration, separated by commas.
       type: text
       options: []
       required: true
-    - id: 15
+    - id: 14
       name: collaborators_email
       label: Collaborators Email
-      hint: null
+      hint: Work emails of the collaborators listed above, separated by commas.
       type: email
       options: []
       required: true
-    - id: 16
+    - id: 15
       name: submitted_by
       label: Submitted By
-      hint: null
+      hint: Your full name.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: submitted_to
+      label: Submitted To
+      hint: Team lead or department that reviews this request.
       type: text
       options: []
       required: true
     - id: 17
-      name: submitted_to
-      label: Submitted To
-      hint: null
-      type: text
+      name: submitted_at
+      label: Submitted At
+      hint: Time the request was submitted (usually filled automatically).
+      type: time
       options: []
       required: true
     - id: 18
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 19
       name: submitted_by_email
       label: Submitted By Email
-      hint: null
+      hint: Your work email address.
       type: email
       options: []
       required: true
-    - id: 20
+    - id: 19
       name: assigned_to
       label: Assigned to
-      hint: null
+      hint: Team member responsible for managing the collaboration once approved.
       type: text
       options: []
       required: true
-    - id: 21
+    - id: 20
       name: assigned_at
       label: Assigned At
-      hint: null
+      hint: Time the request was assigned to the responsible team member (usually filled automatically).
       type: time
       options: []
       required: true
-    - id: 22
+    - id: 21
       name: collaboration_type_other
       label: Other (Collaboration Type)
-      hint: null
+      hint: If you selected "Other", briefly describe the collaboration type.
       type: text
       options: []
       required: false
-    - id: 23
+    - id: 22
       name: collaboration_type_one_time
       label: One-Time Collaboration
-      hint: null
+      hint: Confirm whether this is a one-time collaboration. Not needed if already clear from the options above.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 24
+    - id: 23
       name: collaboration_type_ongoing
       label: Ongoing Collaboration
-      hint: null
+      hint: Confirm whether this is an ongoing collaboration. Not needed if already clear from the options above.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 25
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: true

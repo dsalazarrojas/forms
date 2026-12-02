@@ -1,79 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: new_vendor_setup_form
+    title: Event Vendor Booth Setup Registration Form
     pages:
     - id: 1
-      name: vendor_info
-      label: Vendor Info
-      hint: null
+      name: vendor_name
+      label: Vendor Name
+      hint: The business name that will appear at the event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: business_type
+      label: Vendor Category
+      hint: Select the type of products or services the vendor offers.
+      type: select_one
+      options:
+      - Food and beverages
+      - Arts and crafts
+      - Clothing and accessories
+      - Services and information
+      - Other
+      required: true
     - id: 3
-      name: vendor_details
-      label: Vendor Details
-      hint: null
+      name: contact_name
+      label: Contact Person's Name
+      hint: The primary contact for setup and event day communication.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vendor_setup
-      label: Vendor Setup
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: The email the event team should use to confirm the setup.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: agreement_terms
-      label: Agreement Terms
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number for the event day contact.
       type: text
       options: []
       required: false
     - id: 6
-      name: vendor_type
-      label: Type
-      hint: null
-      type: number
+      name: website
+      label: Website or Social Media
+      hint: The vendor's website or social media account for the directory, if one exists.
+      type: text
       options: []
       required: false
     - id: 7
-      name: number_of_spaces
-      label: Number of Spaces
-      hint: null
+      name: spaces_needed
+      label: Number of Spaces Needed
+      hint: How many booth or table spaces the vendor requires.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: table_size
-      label: Table Size
-      hint: null
+      label: Preferred Table Size
+      hint: Select the table or booth size the vendor prefers. Custom sizes must be arranged in advance.
       type: select_one
       options:
       - 6x6
       - 6x8
       - 8x4
       - Custom
-      required: false
+      required: true
     - id: 9
-      name: vendor_setup
-      label: None
-      hint: null
-      type: number
+      name: setup_requirements
+      label: Setup Requirements
+      hint: Note any power, water, tent, or display needs for the booth.
+      type: text
       options: []
       required: false
     - id: 10
-      name: table_setup
-      label: Table Setup
-      hint: null
-      type: number
+      name: agreement_terms
+      label: Accept Vendor Agreement
+      hint: Check this box to confirm the vendor accepts the event's vendor terms and tent setup rules.
+      type: select_one
+      options:
+      - I accept the vendor agreement
+      - I do not accept the vendor agreement yet
+      required: true
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the event coordinators should know about the setup.
+      type: text
       options: []
       required: false

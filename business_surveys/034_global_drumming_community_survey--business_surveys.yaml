@@ -1,77 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: global_drumming_community_survey
+    title: Global Drumming Community Survey
     pages:
     - id: 1
       name: introduction
-      label: Global Drumming Community Survey
-      hint: null
+      label: About This Survey
+      hint: This short survey helps the global drumming community plan the styles, programs, and events members actually want. It takes about three minutes.
       type: note
       options: []
       required: false
     - id: 2
       name: experience
-      label: What's your drumming experience?
-      hint: null
+      label: Years of Drumming Experience
+      hint: How many years have you been playing drums in any setting? Use 0 if you are just starting out.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: styles
-      label: What drumming styles do you typically play?
-      hint: Jazz, Rock, etc.
+      label: Styles You Play
+      hint: Select every style you currently play, not just your main one.
       type: select_multiple
       options:
-      - Jazz
       - Rock
-      - Classical
-      required: false
+      - Jazz
+      - Classical / Orchestral
+      - Metal
+      - Funk / R&B
+      - Latin / Afro-Cuban
+      - Hip-Hop
+      - Marching / Percussion Ensemble
+      - World / Hand Drumming
+      - Other
+      required: true
     - id: 4
       name: involvement
-      label: How involved are you with the global drumming community?
-      hint: null
+      label: Community Involvement Level
+      hint: How involved are you with the drumming community today, whether online or in person?
       type: select_one
       options:
-      - Slightly involved
-      - Moderately involved
-      - Highly involved
+      - Slightly Involved
+      - Moderately Involved
+      - Highly Involved
       required: false
     - id: 5
       name: programs
-      label: What types of drumming programs would you like to see more of?
-      hint: null
+      label: Programs You Want More Of
+      hint: Select all program types you would attend if they were offered.
       type: select_multiple
       options:
       - Workshops
       - Lessons
-      - Meetups
+      - Meetups / Jam Sessions
+      - Performance Opportunities
+      - Online Masterclasses
       required: false
     - id: 6
       name: styles_programs
-      label: Which of the following drumming styles would you like to see more?
-      hint: null
+      label: Styles You Want More Programming For
+      hint: Which styles should future workshops, lessons, and events focus on?
       type: select_multiple
       options:
-      - Jazz
       - Rock
-      - Classical
+      - Jazz
+      - Classical / Orchestral
+      - Metal
+      - Funk / R&B
+      - Latin / Afro-Cuban
+      - Hip-Hop
+      - Marching / Percussion Ensemble
+      - World / Hand Drumming
       - Other
       required: false
     - id: 7
       name: community
-      label: How would you describe your relationship with the drumming community?
-      hint: null
+      label: How You Connect With Other Drummers
+      hint: Select all the ways you currently meet or interact with other drummers.
       type: select_multiple
       options:
-      - Very close
-      - Somewhat close
-      - Not very close
+      - Local drum circles or meetups
+      - Online forums and social media
+      - Classes or workshops
+      - Performances and gigs
+      - I mostly play alone
       required: false
     - id: 8
       name: feedback
-      label: Do you have any other feedback for the drumming community?
-      hint: null
-      type: note
+      label: Other Feedback
+      hint: Anything else the community organizers should know — ideas, frustrations, or offers to help.
+      type: text
       options: []
       required: false

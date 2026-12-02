@@ -1,27 +1,34 @@
 # Pedagogical Innovation Showcase Consent Form - Help Guide
+
 ## Purpose
-This form is a consent form for a pedagogical innovation showcase. It is designed to collect user information, details about their teaching projects, and their sharing preferences.
+This form collects your information and teaching project details so your work can be considered for a pedagogical innovation showcase, and it records how you are comfortable having that work shared. It is completed by the teacher, student, or parent or guardian submitting a project. The form gathers contact details, a description of the project, and your explicit sharing and consent decisions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1.  Complete the User Information section with your name and contact information.
-2.  Answer the question "Are you part of a teaching project?" by selecting either "True", "False", "Not Sure" or "Other".
-3.  If you selected "True" or "Not Sure", use the field "Project Prophets and Suggestion" to provide any prophetic ideas or suggestions related to your project.
-4.  If you selected "True", use the field "Teaching Project Details" to provide additional project details.
-5.  If you're a student, use the field "Student Works" to provide any relevant student work.
-6.  Select how you prefer to share your work or information, by choosing "Public", "Private", or "Other" in the "Sharing Preferences" field.
-7.  Provide your consent for your parent/guardian to share your information, by selecting either "I consent" or "Not consent" in the "Parent/Guardian Consent" field.
-8.  Use the "Other Details" field to capture any additional information not covered in other fields.
+
+1.  Enter the participant's name and choose the role that best describes them.
+2.  Provide an email address where the showcase organizers can reach you.
+3.  Give your project a title and describe what it does and who it is for.
+4.  Tell us whether the project includes any student work.
+5.  Select every way you are comfortable having the work shared.
+6.  If the participant is under 18, a parent or guardian must enter their name and make the consent decision.
+7.  Review the sharing choices and consent before submitting.
 
 ## Field-by-Field Explanation
-*   **User Information** (`User Information`, `text`, required): Complete this field with your name and contact information.
-*   **Teaching Project** (`Teaching Project`, `select_multiple`, required): Answer whether you are part of a teaching project or not.
-    +   If "True", provide additional details about your project in the "Project Prophets and Suggestion" field.
-    +   If "False", skip to the next field.
-    +   If "Not Sure", provide additional project-related information in the "Project Prophets and Suggestion" field.
-*   **Prophets and Suggestion** (`Prophets and Suggestion`, `note`, required): Provide any prophetic ideas or suggestions related to your project. This field is only visible if you selected "True" or "Not Sure" in the "Teaching Project" field.
-*   **Project Prophets and Suggestion** (`Project Prophets and Suggestion`, `note`, required): Provide additional project-related details. This field is only visible if you selected "True" in the "Teaching Project" field.
-*   **Student Works** (`Student Works`, `note`, required): Provide any relevant student work related to your project. This field is only visible if you are a student.
-*   **Sharing Preferences** (`Sharing Preferences`, `select_one`, required): Select how you prefer to share your work or information, whether "Public", "Private", or "Other".
-*   **Parent/Guardian Consent** (`Parent/Guardian Consent`, `select_multiple`, required): Provide your consent for your parent/guardian to share your information, by selecting either "I consent" or "Not consent".
-*   **Other Details** (`Other Details`, `note`, required): Use this field to capture any additional information not covered in other fields.
+
+*   **Participant Name**: Your full name (or the participant's name, if you are completing this on their behalf).
+*   **I Am a**: Your role in relation to the project — teacher, student, parent or guardian, or other.
+*   **Email Address**: The address the showcase organizers should use to contact you.
+*   **Project Title**: The name of the teaching project or innovation you are entering.
+*   **Project Description**: A short summary of what the project does, how it works, and who it serves.
+*   **Does the Project Include Student Work**: Choose "Yes" if the project contains samples, projects, or creative work produced by students.
+*   **Ways We May Share Your Work**: Select all of the sharing channels you consent to, from a public website to keeping it in-person only. Choose "Do not share outside the event" if you want the work restricted to the showcase itself.
+*   **Parent or Guardian Name**: The full name of the adult giving consent — required whenever the participant is under 18.
+*   **Consent Decision**: Choose "I consent" if you approve the sharing choices selected above, or "I do not consent" if you do not.
+*   **Anything Else We Should Know**: Optional space for any other details about the project or your consent.
+
+## Before Publishing
+
+*   Make sure the sharing options match what the showcase actually does. If a project will be posted online, the form must offer and clearly describe that channel so consent is informed.
+*   For participants under 18, obtain a parent or guardian's name and signature before the work is shared publicly, and keep a record of this consent.
+*   Review any school, district, or organization policies on student work and image rights before collecting submissions, since they can restrict how student-created work may be used.
+*   Confirm with the organizers whether they intend to share projects publicly; if they do, this consent form should not be published alongside the work itself.

@@ -1,100 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: urban_planning_review_report_form
+    title: Urban Planning Review Report Form
     pages:
     - id: 1
-      name: project_details
-      label: project_details
-      hint: null
+      name: project_title
+      label: Project Title
+      hint: Official title of the urban planning project under review.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: project_location
-      label: project_location
-      hint: null
+      label: Project Location
+      hint: Street address or planning area for the project.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: project_type
-      label: project_type
-      hint: null
+      label: Project Type
+      hint: Select the category that best describes this project.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Residential Development
+      - Commercial or Mixed-Use
+      - Transportation and Infrastructure
+      - Parks and Public Space
+      - Zoning or Policy Amendment
+      required: true
     - id: 4
       name: project_status
-      label: project_status
-      hint: null
+      label: Project Status
+      hint: Current stage of the project in the planning process.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Pre-Application
+      - Under Review
+      - Conditionally Approved
+      - Approved
+      - Requires Revision
+      required: true
     - id: 5
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: applicant_name
+      label: Applicant or Developer Name
+      hint: Person or organization that submitted the project for review.
       type: text
       options: []
       required: false
     - id: 6
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Contact Email
+      hint: Email for follow-up questions about this review.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Contact Phone
+      hint: Phone number with area code for urgent planning correspondence.
       type: text
       options: []
       required: false
     - id: 8
       name: project_description
-      label: project_description
-      hint: null
+      label: Project Description
+      hint: Brief summary of scope, scale, and key features (a paragraph is enough).
       type: text
       options: []
       required: false
     - id: 9
-      name: project_notes
-      label: project_notes
-      hint: null
-      type: note
+      name: review_summary
+      label: Review Summary
+      hint: High-level findings — compliance, impacts, and conditions that warrant attention.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: review_comments
-      label: review_comments
-      hint: null
+      label: Detailed Review Comments
+      hint: Section-by-section comments referencing the plans or code sections reviewed.
       type: text
       options: []
       required: false
     - id: 11
       name: review_date
-      label: review_date
-      hint: null
+      label: Review Date
+      hint: Date this review report was prepared.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: review_time
-      label: review_time
-      hint: null
+      label: Review Time
+      hint: Time the review meeting or site visit occurred, if applicable.
       type: time
       options: []
       required: false
     - id: 13
       name: review_location
-      label: review_location
-      hint: null
+      label: Review Location
+      hint: Where the review took place (e-City Hall, site visit, virtual meeting).
       type: text
       options: []
       required: false

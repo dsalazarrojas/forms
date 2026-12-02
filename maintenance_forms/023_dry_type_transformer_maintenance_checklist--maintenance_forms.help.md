@@ -1,63 +1,39 @@
 # Dry Type Transformer Maintenance Checklist - Help Guide
+
 ## Purpose
-This form is a checklist for the regular maintenance and inspection of dry type transformers. It gathers information on the transformer's condition, maintenance history, and other relevant details.
+
+This checklist is used by maintenance technicians to record the periodic inspection of a dry type transformer. The technician fills it out to log the transformer's identification, the date and frequency of the inspection, and the result of each visual and operational check. It provides a documented maintenance record for the transformer and flags any item that needs corrective action.
 
 ## How To Complete This Form
 
-1. Fill in the `equipment_inspection_date` field with the date of the equipment inspection.
-2. Select the status of the equipment inspection in the `equipment_inspection_status` field (Passed/Failed).
-3. Check the overall condition of the equipment in the `equipment_condition` field (Passed/Failed).
-4. Select all applicable items from the `dry_transformer_inspection_items` field (Dry coupling, Ground fault, Insulated, etc.).
-5. Add any comments about the inspection in the `comments` field.
-6. Enter your signature in the `maintenance_form_signature` field.
-7. Enter the date of this maintenance action in the `maintenance_form_date` field.
-8. Select the frequency of inspection for this equipment in the `inspection_frequency` field (Daily, Weekly, Monthly, etc.).
-9. Enter the transformer model in the `transformer_model` field.
-10. Enter the transformer serial number in the `transformer_serial_number` field.
-11. Enter the location of this inspection in the `location` field.
-12. Add any additional notes in the `notes` field.
-13. Enter your name in the `inspector` field.
-14. Enter your organization in the `organization` field.
-15. Enter your phone number in the `phone` field.
-16. Enter your email in the `email` field.
-17. Add any additional comments about this inspection in the `comments` field.
-18. Select the termination status of the equipment in the `termination` field (Not terminated, '2', '3', etc.).
-19. Enter the age of this transformer in the `transformer_age` field.
-20. Check the condition of the dry coupling in the `dry_coupling_condition` field (Good, Fair, Bad, Failed).
-21. Enter the transformer model number in the `transformer_model_number` field.
-22. Enter your ID in the `inspector_id` field.
-23. Enter your organization in the `organization` field.
+To complete this form, follow these steps:
+
+1. Enter the transformer model, serial number, and location, taken from the unit's nameplate and installation records.
+2. Enter the inspection date, and the scheduled frequency if the transformer is on a recurring program.
+3. Work through each check - windings, enclosure, connections, cooling, and abnormal noise - and mark Passed or Failed.
+4. Select the overall inspection result (Passed or Failed).
+5. Enter your name, and your ID and organization if required.
+6. In the maintenance notes, record any corrective action needed, parts required, or follow-up work.
 
 ## Field-by-Field Explanation
 
-* **maintenance_form** (1): This is the header of the form.
-* **equipment_inspection_date** (2): The date of the equipment inspection.
-* **equipment_inspection_status** (3): The status of the equipment inspection (Passed/Failed).
-* **equipment_condition** (4): The overall condition of the equipment (Passed/Failed).
-* **dry_transformer_inspection_items** (5): Check all applicable items for dry transformer inspection.
-* **comments** (6): Add any comments about this inspection.
-* **maintenance_form_signature** (7): Enter your signature here.
-* **maintenance_form_date** (8): Enter the date of this maintenance action.
-* **inspection_frequency** (9): Select the frequency of inspection for this equipment (Daily, Weekly, etc.).
-* **transformer_model** (10): Enter the transformer model.
-* **transformer_serial_number** (11): Enter the transformer serial number.
-* **location** (12): Enter the location of this inspection.
-* **notes** (13): Add any additional notes.
-* **inspector** (14): Enter your name.
-* **organization** (15): Enter your organization.
-* **phone** (16): Enter your phone number.
-* **email** (17): Enter your email.
-* **comments** (18): Add any additional comments about this inspection.
-* **termination** (19): Select the termination status of the equipment (Not terminated, '2', '3', etc.).
-* **transformer_age** (20): Enter the age of this transformer.
-* **dry_coupling_condition** (21): Check the condition of the dry coupling.
-* **transformer_model_number** (22): Enter the transformer model number.
-* **inspector_id** (24): Enter your ID.
-* **organization** (25): Enter your organization.
+* **Transformer Model** (`transformer_model`, text, required): Model number of the transformer being inspected.
+* **Serial Number** (`transformer_serial_number`, text, required): Serial number printed on the transformer nameplate.
+* **Transformer Location** (`transformer_location`, text, required): Where the transformer is installed, such as building or bay number.
+* **Transformer Age (Years)** (`transformer_age`, number, optional): Approximate age of the transformer in years.
+* **Inspection Date** (`inspection_date`, date, required): Date the inspection was performed.
+* **Inspection Frequency** (`inspection_frequency`, select_one, optional): How often this transformer is scheduled to be inspected - Monthly, Quarterly, Semi-Annually, or Annually.
+* **Windings Visually Clean and Dry** (`winding_visual_condition`, select_one, required): Confirm there is no dust, moisture, or discoloration on the windings.
+* **Enclosure and Guards Intact** (`enclosure_condition`, select_one, required): Confirm the enclosure, doors, and guards are secure and undamaged.
+* **Terminals and Connections Tight** (`connections_condition`, select_one, required): Confirm terminals and bus connections show no signs of overheating or looseness.
+* **Cooling System Working** (`cooling_condition`, select_one, required): Confirm fans and ventilation are clear and operating correctly - Passed, Failed, or Not Applicable.
+* **No Abnormal Noise or Vibration** (`abnormal_noise`, select_one, required): Confirm there is no unusual humming, buzzing, or vibration from the unit.
+* **Overall Inspection Result** (`overall_result`, select_one, required): Overall outcome of the inspection - Passed or Failed.
+* **Inspector Name** (`inspector_name`, text, required): Name of the technician who performed the inspection.
+* **Inspector ID** (`inspector_id`, text, optional): Employee or license ID of the inspector.
+* **Organization** (`inspector_organization`, text, optional): Company or department the inspector works for.
+* **Maintenance Notes** (`maintenance_notes`, note, optional): Details of any corrective action needed, parts required, or follow-up work.
 
-## Tips
-* Fill out the form carefully and accurately to ensure that it is used for maintenance and inspection purposes.
-* Ensure that you are filling out the correct information about the equipment, including its condition and inspection status.
-* Review your comments and notes before submitting the form to ensure they are clear and relevant.
-* Use the form to track and document the maintenance and inspection history of dry type transformers.
-* Ensure that all required fields are filled out before submitting the form.
+## Before Publishing
+
+This form records an electrical maintenance activity, so it should only be completed by technicians qualified to work on and inspect electrical equipment, and it must not be used as a substitute for procedures required by your facility's electrical safety program or applicable codes. The checks here are visual and operational only - do not claim that a "Passed" result certifies the transformer as electrically safe or compliant with standards such as IEEE or NETA. Add a place to record the equipment number or asset tag if your facility tracks transformers by asset ID, and retain completed checklists as part of the transformer's maintenance history.

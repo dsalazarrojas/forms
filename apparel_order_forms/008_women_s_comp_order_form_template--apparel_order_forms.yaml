@@ -1,49 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: women_s_comp_order_form_template
+    title: Women S Comp Apparel Order Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: note
+      name: customer_full_name
+      label: Customer Full Name
+      hint: Enter your full name as it should appear on the order
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_details
-      label: Customer Details
-      hint: null
-      type: text
+      name: customer_email
+      label: Email Address
+      hint: Enter your email for order confirmation and shipping updates
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: order_details
-      label: Order Details
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter street, city, ZIP, and country for delivery
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: order_products
-      label: Order Products
-      hint: null
-      type: select_multiple
+      name: competition_division
+      label: Competition Division
+      hint: Select your competition division
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Open Division
+      - Masters Division
+      - Novice Division
+      - Youth Division
+      required: true
     - id: 5
-      name: order_payments
-      label: Order Payments
-      hint: null
+      name: apparel_items
+      label: Apparel Items Ordered
+      hint: Describe items, sizes, and quantities (e.g., 2x Medium Tees, 1x Small Tank)
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: total_amount
+      label: Order Total Amount
+      hint: Enter the total amount due as shown in your cart or invoice
       type: number
       options: []
-      required: false
-    - id: 6
-      name: form_footer
-      label: Form Footer
-      hint: null
-      type: note
+      required: true
+    - id: 7
+      name: payment_method
+      label: Payment Method
+      hint: Select how you will pay for this order
+      type: select_one
+      options:
+      - Credit Card
+      - PayPal
+      - Bank Transfer
+      required: true
+    - id: 8
+      name: order_notes
+      label: Order Notes
+      hint: Add sizing notes or special requests if any
+      type: text
       options: []
       required: false

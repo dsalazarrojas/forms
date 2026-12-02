@@ -5,22 +5,22 @@ inputSchema:
     pages:
     - id: 1
       name: intro
-      label: intro
-      hint: null
+      label: About This Questionnaire
+      hint: This questionnaire gathers honest, structured feedback about how your team collaborates, communicates, and works through obstacles. It takes about 5 to 8 minutes to complete. Your answers help identify team strengths and areas to improve; they are not used to evaluate any individual's performance.
       type: note
       options: []
       required: false
     - id: 2
       name: team_name
-      label: team name
-      hint: null
+      label: Team Name
+      hint: Enter the name of the team you are giving feedback about. Leave this blank if you prefer to answer anonymously.
       type: text
       options: []
       required: false
     - id: 3
       name: role
-      label: team role
-      hint: null
+      label: Your Role
+      hint: Select the option that best describes your position on this team.
       type: select_one
       options:
       - Team Lead
@@ -29,239 +29,71 @@ inputSchema:
       required: false
     - id: 4
       name: feedback
-      label: feedback
-      hint: null
+      label: Overall Feedback
+      hint: Describe how the team works together overall. What is going well, and what should the team focus on improving?
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: communication
-      label: communication
-      hint: null
+      label: Communication
+      hint: How effectively does the team share information and keep everyone in the loop? Give a specific example if you can.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: team_dynamics
-      label: team dynamics
-      hint: null
+      label: Team Dynamics
+      hint: Describe the working relationships and morale on the team. Do people support one another?
       type: text
       options: []
       required: false
     - id: 7
-      name: suggestions
-      label: suggestions
-      hint: null
+      name: collaboration
+      label: Collaboration
+      hint: How well do team members work together on shared tasks and decisions?
       type: text
       options: []
       required: false
     - id: 8
-      name: collaboration
-      label: collaboration
-      hint: null
+      name: obstacles
+      label: Obstacles
+      hint: What gets in the way of the team doing its best work? For example, heavy workload, unclear goals, or a lack of resources.
       type: text
       options: []
       required: false
     - id: 9
-      name: obstacles
-      label: obstacles
-      hint: null
+      name: team_leadership
+      label: Team Leadership
+      hint: How does the team's leadership support the team? What could they do differently?
       type: text
       options: []
       required: false
     - id: 10
-      name: team_leadership
-      label: team leadership
-      hint: null
+      name: team_developments
+      label: Areas for Development
+      hint: What skills or behaviors should the team develop to work together more effectively?
       type: text
       options: []
       required: false
     - id: 11
-      name: team_developments
-      label: team developments
-      hint: null
-      type: text
-      options: []
+      name: communication_channels
+      label: Communication Channels
+      hint: Which channel does your team rely on most for everyday collaboration?
+      type: select_one
+      options:
+      - Instant messaging (Slack, Teams, Discord)
+      - Email
+      - Video calls
+      - In-person meetings
+      - Project management tools (Jira, Trello, Asana)
+      - Shared documents (Google Docs, Notion)
+      - Other
       required: false
     - id: 12
-      name: communication_channels
-      label: communication channels
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: team_developments_channels
-      label: team developments channels
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: team_developments_channels_2
-      label: team developments channels 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: team_developments_channels_3
-      label: team developments channels 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: team_developments_channels_4
-      label: team developments channels 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: team_developments_channels_5
-      label: team developments channels 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: team_developments_channels_6
-      label: team developments channels 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: team_developments_channels_7
-      label: team developments channels 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: team_developments_channels_8
-      label: team developments channels 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: team_developments_channels_9
-      label: team developments channels 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: team_developments_channels_10
-      label: team developments channels 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: team_developments_channels_11
-      label: team developments channels 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: team_developments_channels_12
-      label: team developments channels 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: team_developments_channels_13
-      label: team developments channels 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: team_developments_channels_14
-      label: team developments channels 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: team_developments_channels_15
-      label: team developments channels 15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: team_developments_channels_16
-      label: team developments channels 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: team_developments_channels_17
-      label: team developments channels 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: team_developments_channels_18
-      label: team developments channels 18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: team_developments_channels_19
-      label: team developments channels 19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: team_developments_channels_20
-      label: team developments channels 20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: team_developments_channels_21
-      label: team developments channels 21
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: team_developments_channels_22
-      label: team developments channels 22
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: team_developments_channels_23
-      label: team developments channels 23
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: team_developments_channels_24
-      label: team developments channels 24
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 37
-      name: team_developments_channels_25
-      label: team developments channels 25
-      hint: null
+      name: suggestions
+      label: Suggestions
+      hint: Share any other ideas for improving how this team collaborates and communicates.
       type: text
       options: []
       required: false

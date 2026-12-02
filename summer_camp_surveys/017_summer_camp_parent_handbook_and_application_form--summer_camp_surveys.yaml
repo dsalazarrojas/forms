@@ -12,89 +12,131 @@
 inputSchema:
   type: object
   properties:
-    title: summer_camp_parent_handbook_and_application_form
+    title: Summer Camp Parent Handbook and Application Form
     pages:
     - id: 1
-      name: camp_info
-      label: Camp Info
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Full Name
+      hint: Enter the name of the parent or guardian completing this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: Enter the email address where the camp can send updates and confirmations.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medical_info
-      label: Medical Info
-      hint: null
+      name: parent_phone
+      label: Parent or Guardian Phone
+      hint: Enter the best phone number to reach you during camp hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: camper_name
+      label: Camper Full Name
+      hint: Enter the full name of the child who will attend camp.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: emergency_contact_info
-      label: Emergency Contact Info
-      hint: null
-      type: text
+      name: camper_age
+      label: Camper Age
+      hint: Enter the camper's age at the time camp begins.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: camp_details
-      label: Camp Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: camp_session
+      label: Camp Session
+      hint: Select which session your child will attend.
+      type: select_one
+      options:
+      - Week 1
+      - Week 2
+      - Week 3
+      - Week 4
+      - Full Summer
+      required: true
     - id: 7
       name: camp_location
       label: Camp Location
-      hint: null
+      hint: Enter the camp site or campus your child will attend, if the camp has more than one location.
       type: text
       options: []
       required: false
     - id: 8
-      name: dates_attending
-      label: Dates Attending
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any food, insect, medication, or other allergies camp staff must know about, or enter "None."
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: dates_info
-      label: Dates Info
-      hint: null
+      name: medical_conditions
+      label: Medical Conditions and Medications
+      hint: List any medical conditions, such as asthma, diabetes, or seizures, and any medications the camper takes during camp hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: camper_info
-      label: Camper Info
-      hint: null
+      name: dietary_needs
+      label: Dietary Restrictions
+      hint: Enter any dietary restrictions or preferences beyond allergies that the kitchen should accommodate.
       type: text
       options: []
       required: false
     - id: 11
-      name: medical_info
-      label: Medical Info
-      hint: null
+      name: emergency_name
+      label: Emergency Contact Name
+      hint: Enter the full name of a person to contact if camp staff cannot reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: emergency_contact_info
-      label: Emergency Contact Info
-      hint: null
+      name: emergency_phone
+      label: Emergency Contact Phone
+      hint: Enter a phone number where the emergency contact can be reached during camp hours.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: emergency_relationship
+      label: Relationship to Camper
+      hint: Describe how the emergency contact is related to the camper, for example grandparent or aunt.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: photo_release
+      label: Photo and Video Release
+      hint: Select "Yes" to allow the camp to use photos or video of your child in camp materials and social media.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
+      name: pickup_authorization
+      label: Authorized Pickup Contacts
+      hint: List any other adults you authorize to pick up your child, other than yourself.
       type: text
       options: []
       required: false
+    - id: 16
+      name: signature
+      label: Parent or Guardian Signature
+      hint: Sign to confirm the information is accurate and that you have read the camp handbook.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: date_signed
+      label: Date Signed
+      hint: Enter today's date.
+      type: date
+      options: []
+      required: true

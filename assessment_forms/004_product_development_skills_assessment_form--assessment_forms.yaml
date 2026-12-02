@@ -1,107 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: product_development_skills_assessment_form
+    title: Product Development Skills Assessment
     pages:
     - id: 1
-      name: product_development_skills_assessment
-      label: Section 1 - Product Development Skills
-      hint: null
+      name: participant_name
+      label: Your Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: participant_role
+      label: Current Role
+      hint: Enter your job title, e.g., Product Manager, Designer, Engineer.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: product_development_process
-      label: Product Development Process
-      hint: What is your experience with Agile, Scrum, or Waterfall?
+      label: Primary Development Process You Use
+      hint: Select the process you work with most often.
       type: select_one
       options:
       - Agile
       - Scrum
+      - Kanban
       - Waterfall
-      required: false
-    - id: 3
-      name: product_development_skills
-      label: Product Development Skills
-      hint: null
-      type: select_multiple
-      options:
-      - Data Analysis
-      - Project Management
-      - Communication
-      required: false
+      - Hybrid
+      required: true
     - id: 4
-      name: product_development_technologies
-      label: Which product development technologies have you used?
-      hint: null
+      name: product_development_skills
+      label: Core Product Development Skills
+      hint: Select all skills you actively apply in your current role.
       type: select_multiple
       options:
-      - Python
-      - JavaScript
-      - C++
+      - User Research
+      - Data Analysis
+      - Roadmapping
+      - Project Management
+      - Prototyping
+      - Communication and Collaboration
+      - Technical Architecture
       required: false
     - id: 5
-      name: product_development_teams
-      label: Product Development Team Size
-      hint: How many people are on your product development team?
-      type: number
-      options: []
+      name: product_development_technologies
+      label: Technologies and Tools You Use
+      hint: Select all tools and languages you use for product development.
+      type: select_multiple
+      options:
+      - Figma or Sketch
+      - Jira or Azure Boards
+      - Python
+      - JavaScript or TypeScript
+      - SQL
+      - Cloud Platforms (AWS, GCP, Azure)
+      - Other
       required: false
     - id: 6
-      name: product_development_time
-      label: Time spent on Product Development
-      hint: How many hours per week do you spend on product development?
+      name: product_development_team_size
+      label: Team Size
+      hint: How many people are on your immediate product team, including yourself?
       type: number
       options: []
       required: false
     - id: 7
-      name: product_development_initiatives
-      label: Product Development Initiatives
-      hint: What product development initiatives have you worked on?
-      type: text
+      name: product_development_time
+      label: Hours Per Week on Product Development
+      hint: Enter the approximate hours per week you spend on product development tasks.
+      type: number
       options: []
       required: false
     - id: 8
-      name: product_development_success
-      label: Product Development Success
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
+      name: product_development_initiatives
+      label: Recent Product Initiatives
+      hint: Briefly describe one or two product initiatives you contributed to recently.
+      type: text
+      options: []
       required: false
     - id: 9
       name: product_development_challenges
-      label: Challenges in Product Development
-      hint: What are some challenges you have faced in product development?
+      label: Biggest Challenge in Product Development
+      hint: Describe the most significant challenge you face and how you handle it.
       type: note
       options: []
       required: false
     - id: 10
       name: product_development_improvement
-      label: Product Development Improvement
-      hint: What improvements do you see for product development?
+      label: Area You Most Want to Improve
+      hint: What skill or process would you most like to improve in the next 6 months?
       type: text
       options: []
       required: false
     - id: 11
       name: product_development_skills_level
-      label: Product Development Skills Level
-      hint: null
+      label: Self-Rated Skill Level
+      hint: How would you rate your overall product development skill level today?
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
-      required: false
+      - Beginner — still learning core practices
+      - Intermediate — comfortable with fundamentals
+      - Advanced — can mentor others
+      - Expert — recognized specialist
+      required: true
     - id: 12
       name: product_development_satisfaction
-      label: Product Development Satisfaction
-      hint: null
+      label: Satisfaction with Growth Opportunities
+      hint: How satisfied are you with opportunities to grow your product development skills?
       type: select_one
       options:
-      - High
-      - Medium
-      - Low
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
       required: false

@@ -6,77 +6,77 @@ inputSchema:
     - id: 1
       name: registration_header
       label: -- Building Management Cloud Registration --
-      hint: Register your property for cloud-based management
+      hint: Register your property for cloud-based management.
       type: note
       options: []
       required: false
     - id: 2
       name: manager_name
       label: Property manager or owner name
-      hint: null
+      hint: Name of the person responsible for the property.
       type: text
       options: []
       required: true
     - id: 3
       name: manager_title
       label: Job title
-      hint: null
+      hint: Their role, such as property manager or building owner.
       type: text
       options: []
       required: true
     - id: 4
       name: company_name
       label: Company or organization name
-      hint: null
+      hint: Name of the business that owns or manages the property.
       type: text
       options: []
       required: true
     - id: 5
       name: manager_email
       label: Email address
-      hint: null
+      hint: Where we send the registration confirmation.
       type: email
       options: []
       required: true
     - id: 6
       name: manager_phone
       label: Phone number
-      hint: null
+      hint: Best number to reach the property contact.
       type: text
       options: []
       required: true
     - id: 7
       name: property_info
       label: -- Property Information --
-      hint: null
+      hint: Details about the property you are registering.
       type: note
       options: []
       required: false
     - id: 8
       name: property_name
       label: Property name
-      hint: null
+      hint: Name of the building or property.
       type: text
       options: []
       required: true
     - id: 9
       name: property_address
       label: Property address
-      hint: null
+      hint: Street address of the property.
       type: text
       options: []
       required: true
     - id: 10
       name: city_state_zip
       label: City, state, and ZIP code
-      hint: null
+      hint: City, state, and ZIP for the property.
       type: text
       options: []
       required: true
     - id: 11
       name: property_type
       label: Property type
-      hint: null
+      hint: Choose the category that best describes the property.
       type: select_one
       options:
       - Single family home
@@ -93,7 +93,7 @@ inputSchema:
     - id: 12
       name: property_size
       label: Total square footage
-      hint: null
+      hint: Approximate total square footage is fine.
       type: number
       options: []
       required: true
@@ -107,21 +107,21 @@ inputSchema:
     - id: 14
       name: year_built
       label: Year built
-      hint: null
+      hint: Year the property was constructed, if known.
       type: number
       options: []
       required: false
     - id: 15
       name: management_setup
       label: -- Current Management Setup --
-      hint: null
+      hint: How the property is currently managed.
       type: note
       options: []
       required: false
     - id: 16
       name: current_systems
       label: Current management systems in use
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Spreadsheets
@@ -136,21 +136,21 @@ inputSchema:
     - id: 17
       name: staff_count
       label: Management staff count
-      hint: null
+      hint: Number of people who manage the property.
       type: number
       options: []
       required: true
     - id: 18
       name: management_needs
       label: -- Management Needs and Goals --
-      hint: null
+      hint: What you want to improve with cloud management.
       type: note
       options: []
       required: false
     - id: 19
       name: pain_points
       label: Current pain points or challenges
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Data scattered across systems
@@ -167,7 +167,7 @@ inputSchema:
     - id: 20
       name: primary_goals
       label: Primary goals for cloud management
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Centralize property data
@@ -184,14 +184,14 @@ inputSchema:
     - id: 21
       name: service_interests
       label: -- Service and Feature Interests --
-      hint: null
+      hint: Which features would be most useful to you.
       type: note
       options: []
       required: false
     - id: 22
       name: interested_features
       label: Services and features of interest
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Maintenance management
@@ -210,54 +210,54 @@ inputSchema:
     - id: 23
       name: integration_needs
       label: Need to integrate with existing systems
-      hint: null
+      hint: Whether you need the system to connect with tools you already use.
       type: select_one
       options:
       - Yes - critical
       - Yes - helpful
       - Maybe
-      - 'False'
+      - 'No'
       - Unsure
       required: true
     - id: 24
       name: integration_systems
       label: Systems needing integration
-      hint: null
+      hint: Name the systems you need to connect to.
       type: text
       options: []
       required: false
     - id: 25
       name: user_access
       label: -- User Access and Team --
-      hint: null
+      hint: Who will use the system.
       type: note
       options: []
       required: false
     - id: 26
       name: primary_user
       label: Primary user name
-      hint: null
+      hint: Name of the main account holder.
       type: text
       options: []
       required: true
     - id: 27
       name: primary_user_email
       label: Primary user email
-      hint: null
+      hint: Email address for the primary account.
       type: email
       options: []
       required: true
     - id: 28
       name: additional_users
       label: Number of additional users needed
-      hint: null
+      hint: How many more people will need access.
       type: number
       options: []
       required: false
     - id: 29
       name: user_roles
       label: Types of user roles needed
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Administrator
@@ -271,14 +271,14 @@ inputSchema:
     - id: 30
       name: implementation
       label: -- Implementation and Support --
-      hint: null
+      hint: Timeline and support preferences.
       type: note
       options: []
       required: false
     - id: 31
       name: timeline_preference
       label: Preferred implementation timeline
-      hint: null
+      hint: How quickly you want to get started.
       type: select_one
       options:
       - Immediate - within 2 weeks
@@ -289,7 +289,7 @@ inputSchema:
     - id: 32
       name: training_needs
       label: Training and support needed
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - On-site training
@@ -303,7 +303,7 @@ inputSchema:
     - id: 33
       name: data_migration
       label: Need help migrating existing data
-      hint: null
+      hint: Whether you need help moving your current data into the system.
       type: select_one
       options:
       - Yes, full migration help
@@ -314,14 +314,14 @@ inputSchema:
     - id: 34
       name: budget_range
       label: -- Budget and Expectations --
-      hint: null
+      hint: Your expected budget for the service.
       type: note
       options: []
       required: false
     - id: 35
       name: budget_info
       label: Budget range for cloud management
-      hint: null
+      hint: Select the range that fits your plans.
       type: select_one
       options:
       - Under 500/month
@@ -334,21 +334,21 @@ inputSchema:
     - id: 36
       name: roi_expectations
       label: Expected ROI or benefits
-      hint: null
+      hint: What you hope to gain from the system.
       type: text
       options: []
       required: false
     - id: 37
       name: compliance_requirements
       label: -- Compliance and Security --
-      hint: null
+      hint: Any compliance or security needs we should know about.
       type: note
       options: []
       required: false
     - id: 38
       name: compliance_needs
       label: Compliance requirements
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Data privacy (GDPR, CCPA)
@@ -361,14 +361,14 @@ inputSchema:
     - id: 39
       name: security_concerns
       label: Security and data protection concerns
-      hint: null
+      hint: Any concerns you want us to address.
       type: text
       options: []
       required: false
     - id: 40
       name: additional_info
       label: Additional information or comments
-      hint: null
+      hint: Anything else we should know.
       type: text
       options: []
       required: false

@@ -1,40 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: information_technology_application_form
+    title: Information Technology Job Application
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Enter the email address you check regularly, where the hiring team can reach you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where you can be reached during business hours.
       type: text
       options: []
       required: false
     - id: 5
       name: role
-      label: role
-      hint: null
+      label: Desired Role
+      hint: Choose the IT or technology area you are applying for.
       type: select_one
       options:
       - IT
@@ -44,22 +44,22 @@ inputSchema:
       required: false
     - id: 6
       name: resume_upload
-      label: resume_upload
-      hint: null
+      label: Resume
+      hint: Paste the text of your resume here, or include a link if your resume is hosted online.
       type: note
       options: []
       required: false
     - id: 7
       name: cover_letter
-      label: cover_letter
-      hint: null
+      label: Cover Letter
+      hint: Paste your cover letter here, briefly explaining why you are a good fit for the role.
       type: note
       options: []
       required: false
     - id: 8
       name: skills
-      label: skills
-      hint: null
+      label: Skills
+      hint: Select all the skill areas you have experience with.
       type: select_multiple
       options:
       - Development
@@ -69,8 +69,8 @@ inputSchema:
       required: false
     - id: 9
       name: education_level
-      label: education_level
-      hint: null
+      label: Highest Education Level
+      hint: Select the highest level of education you have completed.
       type: select_one
       options:
       - Bachelor
@@ -79,15 +79,15 @@ inputSchema:
       required: false
     - id: 10
       name: work_experience
-      label: work_experience
-      hint: null
+      label: Years of Experience
+      hint: Enter the number of years you have worked in an IT or technology role.
       type: number
       options: []
       required: false
     - id: 11
       name: job_type
-      label: job_type
-      hint: null
+      label: Desired Job Type
+      hint: Select the type of employment you are seeking.
       type: select_one
       options:
       - Full-time
@@ -96,105 +96,95 @@ inputSchema:
       required: false
     - id: 12
       name: salary_range
-      label: salary_range
-      hint: null
+      label: Desired Salary (Annual, USD)
+      hint: Enter your expected annual salary as a number, or leave blank if open to negotiation.
       type: number
       options: []
       required: false
     - id: 13
       name: job_start_date
-      label: job_start_date
-      hint: null
+      label: Job Start Date
+      hint: Enter the date you started your current or most recent job.
       type: date
       options: []
       required: false
     - id: 14
       name: job_end_date
-      label: job_end_date
-      hint: null
+      label: Job End Date
+      hint: Enter the date you left the role, if you are no longer in it.
       type: date
       options: []
       required: false
     - id: 15
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: Enter the title of your current or most recent job.
       type: text
       options: []
       required: false
     - id: 16
       name: work_place
-      label: work_place
-      hint: null
+      label: Workplace
+      hint: Enter the company or organization where you held this job.
       type: text
       options: []
       required: false
     - id: 17
       name: job_description
-      label: job_description
-      hint: null
+      label: Job Description
+      hint: Briefly describe your duties and responsibilities in that role.
       type: text
       options: []
       required: false
     - id: 18
       name: job_status
-      label: job_status
-      hint: null
+      label: Job Status
+      hint: Select whether this job is current or past.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Current
+      - Former
       - Retired
       required: false
     - id: 19
-      name: job_type
-      label: job_type
-      hint: null
-      type: select_one
-      options:
-      - Full-time
-      - Part-time
-      - Freelance
+      name: resume_link
+      label: Resume Link
+      hint: If your resume is hosted online, paste the full URL here.
+      type: text
+      options: []
       required: false
     - id: 20
-      name: resume_link
-      label: resume_link
-      hint: null
+      name: portfolio_link
+      label: Portfolio Link
+      hint: Paste a link to your portfolio or code samples if you have one.
       type: text
       options: []
       required: false
     - id: 21
-      name: portfolio_link
-      label: portfolio_link
-      hint: null
+      name: linkedin_link
+      label: LinkedIn Link
+      hint: Paste the URL of your LinkedIn profile if you have one.
       type: text
       options: []
       required: false
     - id: 22
-      name: linkedin_link
-      label: linkedin_link
-      hint: null
+      name: work_license
+      label: Work License
+      hint: List any professional work licenses you hold.
       type: text
       options: []
       required: false
     - id: 23
-      name: work_license
-      label: work_license
-      hint: null
+      name: certification
+      label: Certifications
+      hint: List any relevant certifications (for example, CompTIA, AWS, Cisco) and the year earned.
       type: text
       options: []
       required: false
     - id: 24
-      name: certification
-      label: certification
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: skills
-      label: skills
-      hint: null
+      name: additional_skills
+      label: Other Skills
+      hint: Enter any other skills or tools not listed above.
       type: text
       options: []
       required: false

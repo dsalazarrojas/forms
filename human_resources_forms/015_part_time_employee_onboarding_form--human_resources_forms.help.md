@@ -1,41 +1,31 @@
-# part_time_employee_onboarding_form - Help Guide
+# Part-Time Employee Onboarding Form — Help Guide
+
 ## Purpose
-The "part_time_employee_onboarding_form" is a comprehensive form used by HR personnel to onboard new part-time employees and update their records. This form collects essential information about the employee's contact details, emergency contact information, job title, department, and other relevant details.
+This form is completed by HR staff to register a new part-time employee and create their personnel and payroll record. It collects the employee's personal and contact details, their job and manager assignment, start date and pay rate, benefits eligibility, and an emergency contact. The information feeds the employee record that HR, payroll, and the employee's manager will use from the first day of work.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form carefully before starting.
-2. Fill in the required fields marked as required.
-3. Use the options provided for select fields to select the correct options.
-4. Use the date fields to select the start and end dates for the employee's part-time position.
-5. Make sure to provide accurate information about the employee's contact details and emergency contact information.
-6. Enter any additional notes or comments if necessary.
-7. Submit the form once you've completed all the required fields.
+Gather the details from the new hire's signed offer and any identification they provided before filling it in. Enter dates in YYYY-MM-DD format and pay rate in your local currency. Complete every required field — an incomplete record can delay the employee's start, pay setup, or access. Leave the end date blank unless this is a fixed-term position.
 
 ## Field-by-Field Explanation
-* **New Employee Information** (`new_employee_info`): Enter the new employee's basic information, such as their name, email, and other relevant details.
-* **Contact Information** (`contact_info`): Provide the new employee's contact information, including their address, phone number, and other relevant details.
-* **Emergency Contact Information** (`emergency_contact_info`): Check if the emergency contact is available and select the relationship (e.g., family member) if applicable.
-* **Emergency Contact Relationship** (`emergency_contact_relationship`): Select the relationship with the emergency contact (e.g., family member).
-* **Emergency Contact Phone** (`emergency_contact_phone`): Enter the emergency contact's phone number.
-* **Emergency Contact Note** (`emergency_contact_note`): Add any additional notes about the emergency contact.
-* **Manager's Note** (`manager_note`): Add any additional notes for the manager.
-* **Job Title** (`job_title`): Enter the new employee's job title.
-* **Department** (`department`): Select the new employee's department.
-* **Manager's Name** (`manager_name`): Enter the manager's name.
-* **Manager's Job Title** (`manager_title`): Enter the manager's job title.
-* **Start Date** (`start_date`): Select the start date for the new employee's part-time position.
-* **End Date** (`end_date`): Select the end date for the new employee's part-time position.
-* **Pay Rate** (`pay_rate`): Enter the new employee's pay rate.
-* **Employee Status** (`employee_status`): Select the new employee's status (e.g., active, inactive, etc.).
-* **Benefits** (`benefits`): Check if the new employee is eligible for benefits.
-* **Benefits (Employers)** (`benefits_employer`): Check if the new employee's employer is eligible for benefits.
-* **Benefits (Self)** (`benefits_self`): Check if the new employee is eligible for benefits as a self-employed individual.
-* **Notes** (`notes`): Add any additional notes about the new employee.
-* **Emergency Contact Name** (`emergency_contact_name`): Enter the emergency contact's name.
-* **Emergency Contact Phone** (`emergency_contact_phone`): Enter the emergency contact's phone number.
-* **Date** (`date`): Enter the current date.
-* **Is emergency contact a family member?** (`emergency_contact_relationship_other`): Check if the emergency contact is a family member.
-* **List Emergency Contacts** (`emergency_contacts`): List any additional emergency contacts.
-* **Employee Information** (`employee_info`): Enter any additional employee information.
+
+* **Full name** (required): The employee's full legal name as it should appear on records and payroll.
+* **Email address** (required): Where the employee receives company correspondence.
+* **Phone number** (required): A number where the employee can be reached.
+* **Date of birth** (required): Entered as YYYY-MM-DD; used for payroll and administrative records.
+* **Street address** (required): The employee's current residential address.
+* **Job title** (required): The position being filled.
+* **Department** (required): The team the employee joins.
+* **Manager's name** (required): Who the employee reports to.
+* **Start date** (required): The first working day.
+* **End date (if fixed term)** (optional): Leave blank for ongoing employment.
+* **Expected weekly hours** (required): The scheduled weekly hours for this role.
+* **Hourly pay rate** (required): The agreed hourly rate in local currency.
+* **Employee status** (required): Initial status — Active, Probationary, or Inactive.
+* **Benefits eligibility** (required): Whether the role qualifies for benefits, per your current policy; choose "Not sure — needs review" if it must be checked.
+* **Emergency contact name** (required): Who to contact in an emergency.
+* **Relationship to employee** (required): The contact's relationship to the employee.
+* **Emergency contact phone** (required): A working number for the emergency contact.
+* **Additional notes** (optional): Scheduling, equipment, or access requests.
+
+## Before publishing
+Have HR review this form and confirm what it feeds — the payroll setup, benefits review, and manager notification all depend on its fields being routed correctly. Verify that the benefits question matches your current policy for part-time roles and update the options if eligibility rules change. Do not use this form to collect or imply any specific benefit entitlement, tax, or work-authorization status; check identity and work eligibility through your established HR process before the employee's start date. Add a privacy notice explaining that the personal details collected are used for employment administration and are stored securely, and decide who can view the completed records and how long they are retained.

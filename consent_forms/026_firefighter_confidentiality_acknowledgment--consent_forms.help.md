@@ -1,32 +1,50 @@
 # Firefighter Confidentiality Acknowledgment - Help Guide
+
 ## Purpose
-The Firefighter Confidentiality Acknowledgment form is used by fire departments to track the acknowledgment of departmental confidentiality requirements from all their firefighters.
+
+This form records a firefighter's acknowledgment that they have read, understood, and agreed to their department's confidentiality requirements. Fire departments use it to track that personnel handling sensitive information - patient records, dispatch details, or internal operations - have formally acknowledged their obligations. The completed form gives the department a dated record of each acknowledgment for personnel files.
 
 ## How To Complete This Form
-To complete this form, simply follow the steps below:
-1. Enter the title of the form, which is a brief description of what the form is for.
-2. Select the category of the form from the provided options.
-3. Enter a description of what the form is for and why it's essential to complete it.
-4. Enter the title of the form again to confirm.
-5. Enter a description of what documents firefighters have read, understood, and agreed to.
-6. Select the category of the form from the provided options.
-7. Enter the name of the output file, which is the file that will contain the completed form data.
-8. Enter the name of the assigned tool, which is the tool that will process the form data.
-9. Enter a unique number for the form ID, which is the unique identifier for the form.
+
+1. Enter your full name, badge or employee number (if your department assigns one), and the name of your fire department.
+2. Select today's date as the Date of Acknowledgment.
+3. Read the department's confidentiality policy, then answer the three confirmation questions honestly - select Yes only if you have actually read and understood the policy and agree to follow it.
+4. Use the Questions or Concerns field to note anything you want clarified before signing.
+5. Type your full name in the Signature field to act as your electronic signature, then submit.
 
 ## Field-by-Field Explanation
-* **Firefighter Confidentiality Acknowledgment** (`form_title`, required: false): A brief description of what the form is for.
-* **Category** (`category`, required: false): Select the category of the form from the options provided, which is either "Consent Forms" or "Firefighter Forms".
-* **Description** (`description`, required: false): A detailed description of the form and why it's essential to complete it. 
-* **Firefighter Confidentiality Acknowledgment Form** (`form_title`, required: false): Confirm the title of the form.
-* **Category** (`form_category`, required: false): Confirm the category of the form from the options provided, which is either "Consent Forms" or "Firefighter Forms".
-* **Output File** (`output_file`, required: false): Enter the name of the output file that will contain the completed form data.
-* **Assigned Tool** (`assigned_tool`, required: false): Enter the name of the assigned tool that will process the form data.
-* **Form IDs** (`form_ids`, required: false): Enter a unique number for the form ID.
 
-## Tips
-* Make sure to complete all fields accurately to ensure that the form is correctly processed.
-* If you're unsure about any field, refer to the description provided.
-* Complete the form only if you have access to it.
-* If you have any issues or concerns, contact the form administrator.
-* Ensure that you've selected the correct category to ensure that the form is correctly filed.
+* **Full Name**: The firefighter's full legal name.
+	+ Type: Text
+	+ Required: True
+* **Badge or Employee Number**: The department-issued badge or employee number, if applicable.
+	+ Type: Text
+	+ Required: False
+* **Fire Department**: The fire department or station the firefighter belongs to.
+	+ Type: Text
+	+ Required: True
+* **Date of Acknowledgment**: The date the acknowledgment is signed.
+	+ Type: Date
+	+ Required: True
+* **I Have Read the Departmental Confidentiality Policy**: Confirms the firefighter has read and understood the policy.
+	+ Type: Select One
+	+ Required: True
+* **I Understand My Confidentiality Obligations**: Confirms the firefighter understands what the policy requires when handling sensitive information.
+	+ Type: Select One
+	+ Required: True
+* **I Agree to Abide by the Confidentiality Policy**: Confirms the firefighter agrees to follow the policy in the course of their duties.
+	+ Type: Select One
+	+ Required: True
+* **Questions or Concerns**: Space to note questions about the policy before signing.
+	+ Type: Text
+	+ Required: False
+* **Signature**: The typed name acting as the electronic signature.
+	+ Type: Text
+	+ Required: True
+
+## Before Publishing
+
+- This form is an internal departmental acknowledgment, not a legal contract or a substitute for the policy itself. Link to the full confidentiality policy so firefighters can actually read what they are confirming, and have the form wording reviewed by the department's counsel or HR before publishing.
+- Do not claim the form provides legal protection or satisfies a specific law or regulation - its only purpose is to record that personnel acknowledged the department's requirements.
+- If any of the three confirmation questions is answered No, decide and document how the department will follow up (for example, pausing sensitive assignments until the policy is reviewed).
+- Treat the signature and the acknowledgment record as sensitive personnel data: restrict who can view completed responses and follow your department's record-retention rules.

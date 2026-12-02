@@ -1,94 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: subscription_giveaway_entry
+    title: Subscription Giveaway Entry Form
     pages:
     - id: 1
-      name: entry_form
-      label: entry_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so we can verify your entry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: plan
-      label: plan
-      hint: null
-      type: select_one
-      options:
-      - Plan A
-      - Plan B
-      - Plan C
-      required: false
+      name: email
+      label: Email Address
+      hint: We'll use this address to contact you if you win.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: plan_a_details
-      label: plan_a_details
-      hint: null
+      name: phone
+      label: Phone Number (Optional)
+      hint: Only needed if you'd prefer to be notified by phone.
       type: text
       options: []
       required: false
     - id: 4
-      name: plan_b_details
-      label: plan_b_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: plan_c_details
-      label: plan_c_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: channel
-      label: channel
-      hint: null
+      name: preferred_plan
+      label: Preferred Subscription Plan
+      hint: Pick the plan you'd like to receive if you win the giveaway.
       type: select_one
       options:
-      - Channel A
-      - Channel B
+      - Monthly plan
+      - Quarterly plan
+      - Annual plan
+      - Lifetime plan
+      - Not sure yet
+      required: true
+    - id: 5
+      name: heard_about
+      label: How Did You Hear About This Giveaway?
+      hint: Choose the option that best describes where you found out about it.
+      type: select_one
+      options:
+      - Social media
+      - Email newsletter
+      - Friend or family
+      - Website or blog
+      - Podcast
+      - Other
+      required: false
+    - id: 6
+      name: preferred_start
+      label: Preferred Start Date (Optional)
+      hint: If you win, when would you like your subscription to begin?
+      type: date
+      options: []
       required: false
     - id: 7
-      name: channel_a_details
-      label: channel_a_details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rules_agreement
+      label: I Agree to the Giveaway Rules
+      hint: You must agree to the official rules for your entry to count.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I don't agree
+      required: true
     - id: 8
-      name: channel_b_details
-      label: channel_b_details
-      hint: null
+      name: comments
+      label: Comments or Questions (Optional)
+      hint: Anything you'd like to tell us about your entry.
       type: text
-      options: []
-      required: false
-    - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: time_of_day
-      label: time_of_day
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: date
-      label: date
-      hint: null
-      type: date
       options: []
       required: false

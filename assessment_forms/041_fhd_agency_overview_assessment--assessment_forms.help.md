@@ -1,37 +1,32 @@
-# fhd_agency_overview_assessment - Help Guide
+# FHD Agency Overview Assessment - Help Guide
+
 ## Purpose
-This form is used to collect information about an agency, including its services, performance, and other relevant details. It is designed to be completed by the agency itself or by someone evaluating the agency.
+
+This form captures a structured overview of a Family and Human Development (FHD) agency — its contact details, services, populations served, and current strengths and improvement areas. It is completed by agency staff or an external reviewer as part of an annual review, quality-improvement cycle, or readiness assessment, and provides a shared record for planning next steps.
 
 ## How To Complete This Form
-1. Answer each section of the form carefully and accurately, providing as much detail as possible.
-2. Fill in the required fields with the correct information about the agency.
-3. Use the available options for select fields to choose the most accurate answer.
-4. Review and complete all sections of the form before submission.
+
+Enter the agency name, address, and primary contact details. Check the services and populations that apply, then describe the focus of this assessment and the key strengths and areas for improvement you observed. Select the operating status, enter the assessment and reviewer details, and close with recommended next steps and any additional comments.
 
 ## Field-by-Field Explanation
 
-* **Agency Info** (`agency_info`, text, required: false): Enter a brief description of the agency, including its name, purpose, or a brief overview.
-* **Recruiter Info** (`recruiter_info`, text, required: false): Provide information about the person or team responsible for the agency's operations.
-* **Contact Info** (`contact_info`, text, required: false): Enter the contact information for the agency, including email, phone number, or physical address.
-* **Assessment Info** (`assessment_info`, text, required: false): Write a brief summary of the assessment or evaluation process used by the agency.
-* **Agency Services** (`agency_services`, text, required: false): List the services offered by the agency, including any additional services or products.
-* **Assessment Questions** (`assessment_questions`, text, required: false): Enter any additional questions or comments related to the agency's performance or services.
-* **Agency Services Provided** (`agency_services_provided`, text, required: false): List the services or products offered by the agency, including any additional details.
-* **Assessment Questions 2** (`assessment_questions_2`, text, required: false): Enter any additional comments or questions related to the agency's performance or services.
-* **Additional Comments** (`additional_comments`, text, required: false): Provide any additional comments or feedback about the agency.
-* **Assessment Completed** (`assessment_completed`, text, required: false): Confirm that the assessment or evaluation is completed.
-* **Review and Next Steps** (`review_and_next_steps`, text, required: false): Provide any additional comments or suggestions for future evaluation or action.
-* **Completed Date** (`completed_date`, date, required: false): Enter the date the assessment or evaluation was completed.
-* **Completed Time** (`completed_time`, time, required: false): Enter the time the assessment or evaluation was completed.
-* **Reviewer** (`reviewer`, select_one, required: false): Choose the person or team responsible for the assessment or evaluation.
-* **Reviewer Note** (`reviewer_note`, text, required: false): Enter any notes or comments from the reviewer.
-* **Agency Name** (`agency_name`, text, required: false): Enter the name of the agency.
-* **Assessment Status** (`assessment_status`, select_multiple, required: false): Choose the status of the assessment or evaluation, such as Active, Inactive, or Completed.
-* **Completed By** (`completed_by`, select_one, required: false): Choose the person or team responsible for completing the assessment or evaluation.
-* **Agency Status** (`agency_status`, select_multiple, required: false): Choose the status of the agency, such as Active, Inactive, or Completed.
-* **Completed Date 2** (`completed_date_2`, date, required: false): Enter the second completed date.
-* **Completed Time 2** (`completed_time_2`, time, required: false): Enter the second completed time.
-* **Contact Person** (`contact_person`, text, required: false): Enter the name of the contact person responsible for the agency.
-* **Contact Number** (`contact_number`, text, required: false): Enter the phone number of the contact person.
-* **Completed By 2** (`completed_by_2`, text, required: false): Enter the person or team responsible for completing the second assessment or evaluation.
-* **Agency Address** (`agency_address`, text, required: false): Enter the address of the agency.
+- **Agency Name** (text, required): Enter the agency's full legal name.
+- **Agency Address** (text, optional): Enter the primary location where the agency operates.
+- **Primary Contact Person** (text, required): Enter the name of the person responsible for this assessment.
+- **Contact Email** (email, required): Enter the email for follow-up correspondence.
+- **Contact Phone Number** (text, optional): Enter the best phone number for the primary contact.
+- **Core Services Provided** (select multiple): Check every service the agency currently delivers.
+- **Populations Served** (select multiple): Check the groups the agency serves.
+- **Focus of This Assessment** (text, required): Briefly state the purpose of this assessment cycle.
+- **Key Strengths** (text, optional): List notable strengths in operations or service delivery.
+- **Areas for Improvement** (text, optional): List priority areas to strengthen.
+- **Agency Operating Status** (select one, required): Select the status that best describes current operations.
+- **Assessment Date** (date, required): Select when the assessment was completed.
+- **Assessor Name** (text, required): Enter the name of the assessor.
+- **Reviewer Name** (text, optional): Enter the reviewer's name if someone else will review the submission.
+- **Recommended Next Steps** (text, optional): Describe agreed actions and timing.
+- **Additional Comments** (note, optional): Add any remaining context.
+
+## Before publishing
+
+This is an internal overview tool, not a regulatory audit, accreditation decision, or funding determination — phrase the published description accordingly and avoid implying that completing the form confers any official status. Limit how long you retain agency contact and assessment narratives and restrict access to staff who need it for quality-improvement planning. If the assessment will be shared outside the agency, tell respondents in advance who will see their answers and how to request corrections. Have a program lead review service and population categories so they match how your network actually describes its work.

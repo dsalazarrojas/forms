@@ -1,36 +1,38 @@
-<thinking>
-# emergency_services_records_release_form - Help Guide
+# Emergency Services Records Release Authorization Form — Help Guide
+
 ## Purpose
-The Emergency Services Records Release Form is designed to collect information about emergency services provided to a patient. This form is used to document the details of the services rendered, including the date and time of the service, the reason for the service, and the patient's contact preferences. The form is typically used by healthcare providers to record and release information about emergency services, such as paramedic services, hospital visits, or other emergency situations.
+Patients and their authorized representatives use this form to ask an ambulance service, fire department, or EMS agency to release records from an emergency response — such as the patient care report, billing records, or dispatch times — to a named recipient. It documents who is requesting the records, their authority to do so, exactly which record categories may be released, and where the records should go. Agencies use the signed form as the authorization they need before disclosing protected information.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in the patient's name.
-2. Provide the date of birth of the patient, if available.
-3. Select the emergency service provider that provided care to the patient.
-4. Enter the date and time of the emergency service.
-5. Explain the reason for the emergency service.
-6. Select your preferred contact method (phone, email, or mail) for follow-up or additional information.
-7. Enter a detailed record of the emergency service, including any relevant information.
-8. Finally, sign and date the form to indicate your acknowledgment of the information provided.
+1. Enter your **Requester Full Name** and select your **Relationship to Patient**.
+2. Provide the **Patient Full Legal Name** and **Date of Birth** for the person who received care.
+3. Give the **Date of the Emergency Incident** and, if you know it, the **Approximate Location** and any **Run or Incident Number**.
+4. Name the **Agency Holding the Records**.
+5. Check every category under **Records Being Requested**.
+6. Identify the **Recipient** and choose a **Delivery Method**.
+7. Select the **Purpose of Request** and add any helpful **Notes**.
+8. Read the **Certification**, then sign with your legal name and enter the **Date Signed**.
 
 ## Field-by-Field Explanation
+- **Requester Full Name (required)**: Who is making the request.
+- **Requester's Relationship to Patient (required)**: Establishes your authority; representatives may need to attach documentation such as a power of attorney.
+- **Patient Full Legal Name / Date of Birth (required)**: Identifies whose records are being released.
+- **Date of Emergency Incident (required)**: Pins the request to a specific response.
+- **Approximate Incident Location (optional)**: Helps staff find the right run report when several happened that day.
+- **Agency Holding the Records (required)**: The EMS provider you are directing the request to.
+- **Run or Incident Number (optional)**: Speeds up processing if you have it from billing paperwork.
+- **Records Being Requested (required, choose all that apply)**: The patient care report, billing records, dispatch/response times, or any combination.
+- **Recipient Name and Address (required)**: Exactly who may receive the released records.
+- **Delivery Method (required)**: Secure electronic delivery, mail, or pickup with photo ID.
+- **Purpose of Request (required)**: Personal copies, insurance, legal proceedings, continuity of care, or another stated purpose.
+- **Additional Notes (optional)**: Date ranges, alternate names, or locating details.
+- **Certification (informational)**: The statement you are attesting to by signing, including identity verification and possible copying fees.
+- **Signature / Date Signed (required)**: Typing your legal name signs the authorization.
 
-* **Patient Name (Patient Name)** (`patient_name`, required, true): Enter the name of the patient who received emergency services.
-* **Date of Birth (Date of Birth)** (`date_of_birth`, optional, false): If you have the patient's date of birth, please provide it. If not, you can leave this field blank.
-* **Emergency Service Provider (Emergency Service Provider)** (`emergency_service_provider`, optional, false): Select the name of the emergency service provider that provided care to the patient.
-	+ Options:
-		- Emergency services provider 1
-		- Emergency services provider 2
-		- Emergency services provider 3
-* **Emergency Service Date (Emergency Service Date)** (`emergency_service_date`, optional, false): Enter the date of the emergency service.
-* **Emergency Service Time (Emergency Service Time)** (`emergency_service_time`, optional, false): Enter the time of the emergency service.
-* **Reason for Service (Reason for Service)** (`reason_for_service`, required, true): Explain the reason for the emergency service provided to the patient.
-* **Contact Preference (Contact Preference)** (`contact_preference`, optional, false): Select how you would like to be contacted for follow-up or additional information:
-	+ Options:
-		- Phone
-		- Email
-		- Mail
-* **Emergency Service Record (Emergency Service Record)** (`emergency_service_record`, required, true): Enter a detailed record of the emergency service, including any relevant information.
-* **Signature (Signature)** (`signature`, optional, false): This is a note field for your signature to acknowledge the information provided.
+## Tips
+* Attach a copy of your photo ID if you are requesting in person or by mail — agencies verify identity before releasing patient information.
+* If you are a legal representative, include your documentation (power of attorney, guardianship order) with the first request to avoid delays.
+* Expect processing to take one to two weeks; legal and insurance deadlines should account for that window.
+
+## Before Publishing
+Have counsel review this template against HIPAA, state patient-records statutes, and any public-records rules that apply to EMS agencies in your jurisdiction — many agencies are required to use their own statutory release forms, charge regulated fees, or follow specific identity-verification procedures before disclosure. Confirm the delivery methods offered meet your security requirements, and make sure staff know how to handle requests involving minors, deceased patients, or court orders, which often follow different rules. This form handles routine record requests only — it is not an emergency channel, does not substitute for subpoenas or court orders, and must not be presented as guaranteeing release where law prohibits it.

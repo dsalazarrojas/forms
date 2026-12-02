@@ -1,126 +1,44 @@
 # Hybrid Learning Survey - Help Guide
+
 ## Purpose
-This survey aims to collect your opinions and experiences on hybrid learning, a combination of traditional face-to-face and online learning methods. Your input will help us understand its effectiveness, benefits, and challenges.
+The Hybrid Learning Survey collects student, teacher, and family opinions on hybrid learning - the mix of in-person classes and online instruction. Schools and districts use the results to understand how well hybrid learning is working and what to improve. It gathers the respondent's grade level, their experience and comfort with hybrid learning, their views on how it affects student and teacher outcomes, and suggestions for improvement.
 
 ## How To Complete This Form
-To complete this survey, follow these steps:
-
-1. Carefully read each question and understand what it is asking.
-2. Select the options that best reflect your opinions and experiences.
-3. Provide any comments or suggestions you have for hybrid learning.
+1. Read each question and answer based on your own experience with hybrid learning.
+2. For "select all that apply" questions, choose every option that is true for you.
+3. There are no right or wrong answers - honest feedback is the most useful.
+4. Provide any suggestions you have in the final open-ended question.
 
 ## Field-by-Field Explanation
-* **Introduction** (1): This is a brief introduction to the survey, explaining its purpose and scope.
-	+ Type: Note
-	+ Purpose: Provide background information about the survey.
-* **What is your current grade level?** (2): Please select your current grade level.
-	+ Type: Select One
-	+ Purpose: This helps us understand your position in the educational system.
-* **What do you think is most important in hybrid learning?** (3): This question asks about your priorities for hybrid learning.
-	+ Type: Text
-	+ Purpose: Share your thoughts on what matters most in hybrid learning.
-* **How do you feel about hybrid learning?** (4): Select your opinion on hybrid learning.
-	+ Type: Select Multiple
-	+ Purpose: Share your positive or negative feelings about hybrid learning.
-* **Have you participated in hybrid learning?** (5): Please select your experience with hybrid learning.
-	+ Type: Select One
-	+ Purpose: This helps us understand your level of engagement with hybrid learning.
-* **How do you feel about using technology in school?** (6): Select your opinion on technology use in school.
-	+ Type: Time
-	+ Purpose: This question assesses your comfort level with technology in educational settings.
-* **Question 5** (7): Select your opinion on hybrid learning.
-	+ Type: Select One
-	+ Purpose: Share your opinion on hybrid learning.
-* **What do you like or dislike about hybrid learning?** (8): Share your positive or negative thoughts about hybrid learning.
-	+ Type: Text
-	+ Purpose: Provide specific examples or reasons for your opinions.
-* **Have you ever been satisfied with hybrid learning?** (9): Select your satisfaction level with hybrid learning.
-	+ Type: Select One
-	+ Purpose: This question assesses your level of satisfaction with hybrid learning.
-* **Do you like the idea of hybrid learning?** (10): Select your opinion on hybrid learning.
-	+ Type: Select One
-	+ Purpose: Share your positive or negative feelings about hybrid learning.
-* **Have you ever used a virtual learning environment?** (11): Select your experience with virtual learning environments.
-	+ Type: Select Multiple
-	+ Purpose: This helps us understand your level of engagement with virtual learning environments.
-* **How do you rate hybrid learning?** (12): Rate your opinion on hybrid learning.
-	+ Type: Number
-	+ Purpose: This question assesses your level of satisfaction with hybrid learning.
-* **Would you recommend hybrid learning to others?** (13): Select whether you would recommend hybrid learning.
-	+ Type: Select One
-	+ Purpose: Share your willingness to recommend hybrid learning to others.
-* **Question 12** (14): Select your opinion on hybrid learning.
-	+ Type: Select One
-	+ Purpose: Share your opinion on hybrid learning.
-* **Do you think hybrid learning will increase or decrease student engagement?** (15): Select your opinion on hybrid learning's impact on student engagement.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on student engagement.
-* **Do you think hybrid learning will increase or decrease student motivation?** (16): Select your opinion on hybrid learning's impact on student motivation.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on student motivation.
-* **Do you think hybrid learning will increase or decrease student satisfaction?** (17): Select your opinion on hybrid learning's impact on student satisfaction.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on student satisfaction.
-* **Do you think hybrid learning will increase or decrease student performance?** (18): Select your opinion on hybrid learning's impact on student performance.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on student performance.
-* **Do you think hybrid learning will increase or decrease student retention?** (19): Select your opinion on hybrid learning's impact on student retention.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on student retention.
-* **Question 18** (20): Share your opinions on hybrid learning.
-	+ Type: Text
-	+ Purpose: Provide specific examples or reasons for your opinions.
-* **Have you ever used a virtual learning environment in a class?** (21): Select your experience with virtual learning environments in class.
-	+ Type: Select Multiple
-	+ Purpose: This helps us understand your level of engagement with virtual learning environments in class.
-* **Do you think hybrid learning will increase or decrease class engagement?** (22): Select your opinion on hybrid learning's impact on class engagement.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on class engagement.
-* **Do you think hybrid learning will increase or decrease class motivation?** (23): Select your opinion on hybrid learning's impact on class motivation.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on class motivation.
-* **Do you think hybrid learning will increase or decrease class satisfaction?** (24): Select your opinion on hybrid learning's impact on class satisfaction.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on class satisfaction.
-* **Do you think hybrid learning will increase or decrease class performance?** (25): Select your opinion on hybrid learning's impact on class performance.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on class performance.
-* **Do you think hybrid learning will increase or decrease class retention?** (26): Select your opinion on hybrid learning's impact on class retention.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on class retention.
-* **Do you think hybrid learning will increase or decrease teacher engagement?** (27): Select your opinion on hybrid learning's impact on teacher engagement.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on teacher engagement.
-* **Do you think hybrid learning will increase or decrease teacher motivation?** (28): Select your opinion on hybrid learning's impact on teacher motivation.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on teacher motivation.
-* **Do you think hybrid learning will increase or decrease teacher satisfaction?** (29): Select your opinion on hybrid learning's impact on teacher satisfaction.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on teacher satisfaction.
-* **Do you think hybrid learning will increase or decrease teacher performance?** (30): Select your opinion on hybrid learning's impact on teacher performance.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on teacher performance.
-* **Do you think hybrid learning will increase or decrease teacher retention?** (31): Select your opinion on hybrid learning's impact on teacher retention.
-	+ Type: Select One
-	+ Purpose: This question assesses your opinion on hybrid learning's effect on teacher retention.
-* **Have you ever been to a hybrid learning training?** (32): Select your experience with hybrid learning training.
-	+ Type: Select One
-	+ Purpose: This question helps us understand your level of engagement with hybrid learning training.
-* **How often do you use learning management systems (LMS) in school?** (33): Select your level of engagement with LMS.
-	+ Type: Select One
-	+ Purpose: This question assesses your comfort level with LMS.
-* **How often do you use virtual meetings in school?** (34): Select your level of engagement with virtual meetings.
-	+ Type: Select One
-	+ Purpose: This question assesses your comfort level with virtual meetings.
-* **Do you use learning apps in school?** (35): Select your level of engagement with learning apps.
-	+ Type: Select Multiple
-	+ Purpose: This helps us understand your engagement with learning apps.
-* **How important is it to you that hybrid learning is flexible?** (36): Select your opinion on the importance of flexibility in hybrid learning.
-	+ Type: Select One
-	+ Purpose: Share your thoughts on the flexibility of hybrid learning.
+
+* **Introduction**: Read this before starting the survey. It explains why your feedback matters.
+* **What is your current grade level?**: Choose the option that best describes you. If you are a teacher, parent, or other respondent, choose "Not a student."
+* **What do you think is most important in hybrid learning?**: Share what matters most to you, such as flexible schedules, teacher feedback, access to materials, or social connection.
+* **How do you feel about hybrid learning? Select all that apply.**: Choose every statement that matches your feelings, such as flexibility, convenience, or difficulty staying focused.
+* **Have you participated in hybrid learning?**: Indicate whether you have taken at least one hybrid class.
+* **How comfortable are you using technology for schoolwork?**: Rate your confidence using devices and online tools for class.
+* **What do you like or dislike about hybrid learning?**: Describe what worked well for you and what did not.
+* **Overall, how satisfied are you with hybrid learning?**: Choose the option that reflects your overall impression. If you have not tried hybrid learning, choose "I have not tried it."
+* **Do you like the idea of hybrid learning?**: Whether the concept appeals to you, even if you have not tried it.
+* **Have you ever used a virtual learning environment?**: For example, Google Classroom, Canvas, or Moodle.
+* **How do you rate hybrid learning overall?**: Enter a number from 1 (poor) to 5 (excellent).
+* **Would you recommend hybrid learning to others?**: Whether you would suggest it to a friend or colleague.
+* **Do you think hybrid learning increases or decreases student engagement/motivation/satisfaction/performance/retention?**: For each, choose whether you think hybrid learning increases, decreases, leaves unchanged, or has an uncertain effect on that outcome.
+* **Do you think hybrid learning increases or decreases teacher engagement/motivation/satisfaction/performance/retention?**: The same set of questions, but about the effect on teachers.
+* **How often do you use learning management systems (LMS) in school?**: For example, Google Classroom, Canvas, or Moodle.
+* **How often do you attend virtual classes or video meetings for school?**: Live online sessions held with your class or teacher.
+* **Do you use learning apps in school?**: Apps such as quiz tools, study apps, or educational games.
+* **How important is it that hybrid learning is flexible?**: Whether having control over where and when you learn matters to you.
+* **Have you attended training on how to use hybrid learning tools?**: Orientations or tutorials on the online platforms used for class.
+* **What improvements would you suggest for hybrid learning?**: Optional; share anything that would make hybrid learning work better for you.
 
 ## Tips
+* Answer honestly and based on your real experiences.
+* Skip questions you do not feel comfortable answering, if the option to skip is available.
+* If you have comments or suggestions, include them in the text fields.
 
-* Please answer the questions honestly and based on your real experiences.
-* If you have any comments or suggestions, please provide them in the text fields.
-* Thank you for taking the time to complete this survey!
+## Before publishing
+- Confirm the grade-level options match the population that will take this survey - if only teachers or only students will respond, adjust the options and "Not a student" choice accordingly.
+- The impact questions (increases/decreases/no change/not sure) measure opinion, not measured outcomes; do not present the results as evidence that hybrid learning actually changes engagement, performance, or retention.
+- If the survey will be administered to students under the age of consent, check your school or district's policy on parental consent and student privacy before collecting responses.
+- Decide who can see the open-ended responses (teachers, administrators, or researchers) and note it on the survey so respondents know what happens to their comments.

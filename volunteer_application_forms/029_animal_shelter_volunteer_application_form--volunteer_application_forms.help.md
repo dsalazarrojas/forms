@@ -122,7 +122,20 @@ Type your full name as an electronic signature.
 ### 30. Application Date
 Date of application.
 
-### 31. Application Date
+### 30. Please Describe Any Limitations
+If you have any physical limitations, describe them so we can match you to a suitable role.
+
+### 31. Electronic Signature
+Type your full name as an electronic signature.
+
+### 32. Application Date
 Date of application.
 
 Please note that this form is not a substitute for a formal application or interview process, and that our team will review your application thoroughly before making any decisions.
+
+## Before Publishing
+- The application collects personal data (address, date of birth, emergency contact, references, and allergy information). Store submissions in a restricted system, keep them only for as long as your shelter's volunteer records policy allows, and never share them publicly.
+- Date of birth and the background-check question involve sensitive information. Only the volunteer coordinator and relevant staff should see them, and background checks must be run through your shelter's approved process (with the applicant's written consent) — do not describe this form as a completed background check.
+- Allergy answers are health-related information for a volunteer setting; treat them as confidential medical data and do not use them to make hiring or scheduling decisions outside the shelter's documented policy.
+- Before going live, have your shelter's policies and liability documents reviewed so the "I Agree to Follow All Shelter Policies" field refers to policies that actually exist and are current.
+- Confirm your minimum-age and minimum-commitment rules in the form match your real requirements; the Date of Birth hint currently says "18 or older" — make sure that matches your rules for every role.

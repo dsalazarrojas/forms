@@ -12,180 +12,145 @@
 inputSchema:
   type: object
   properties:
-    title: fda_importer_registration_form
+    title: FDA Importer Registration Intake
     pages:
     - id: 1
       name: importer_name
-      label: Importer Name
-      hint: null
+      label: Importer Legal Name
+      hint: Registered legal name of the importing company or individual.
       type: text
       options: []
       required: true
     - id: 2
       name: street_address
       label: Street Address
-      hint: null
+      hint: Primary business address of the importer.
       type: text
       options: []
       required: true
     - id: 3
       name: city
       label: City
-      hint: null
+      hint: City of the importer address.
       type: text
       options: []
       required: true
     - id: 4
       name: state
-      label: State
-      hint: null
+      label: State or Province
+      hint: State, province, or region.
       type: text
       options: []
       required: true
     - id: 5
       name: country
       label: Country
-      hint: null
+      hint: Country of the importer address.
       type: text
       options: []
       required: true
     - id: 6
       name: postal_code
       label: Postal Code
-      hint: null
+      hint: ZIP or postal code.
       type: text
       options: []
       required: true
     - id: 7
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Contact Person Name
+      hint: Primary contact for FDA-related correspondence.
       type: text
       options: []
       required: true
     - id: 8
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Contact phone with country code if outside the U.S.
       type: text
       options: []
       required: true
     - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Business email for registration updates.
       type: email
       options: []
       required: true
     - id: 10
       name: facility_name
-      label: Facility Name
-      hint: null
+      label: Foreign Facility or Manufacturer Name
+      hint: Name of the facility manufacturing or processing the product abroad.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
       name: facility_address
       label: Facility Address
-      hint: null
+      hint: Full address of the foreign facility, if known.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: state_fda
-      label: State FDA Number
-      hint: null
+      name: fda_identifiers
+      label: FDA Identifiers (if known)
+      hint: e.g., Facility Registration Number or prior FDA numbers. Leave blank if unknown.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
       name: product_name
       label: Product Name
-      hint: null
+      hint: Common or trade name of the product to be imported.
       type: text
       options: []
       required: true
     - id: 14
       name: product_description
       label: Product Description
-      hint: null
-      type: text
+      hint: Brief description — category, intended use, and key ingredients or components.
+      type: note
       options: []
       required: true
     - id: 15
       name: import_date
-      label: Import Date
-      hint: null
+      label: Expected Import Date
+      hint: Anticipated arrival or entry date.
       type: date
       options: []
       required: true
     - id: 16
-      name: import_time
-      label: Import Time
-      hint: null
-      type: time
+      name: shipping_country
+      label: Country of Export / Shipping Origin
+      hint: Country from which the shipment will be exported.
+      type: text
       options: []
       required: true
     - id: 17
-      name: shipping_country
-      label: Shipping Country
-      hint: null
+      name: shipping_address
+      label: Shipping Origin Address
+      hint: Address of the shipping origin or exporter.
       type: text
       options: []
       required: true
     - id: 18
-      name: shipping_address
-      label: Shipping Address
-      hint: null
+      name: shipping_contact_name
+      label: Shipping Contact Name
+      hint: Contact person at the shipping or exporting organization.
       type: text
       options: []
       required: true
     - id: 19
-      name: shipping_city
-      label: Shipping City
-      hint: null
+      name: shipping_phone_number
+      label: Shipping Contact Phone
+      hint: Phone for the shipping contact.
       type: text
       options: []
       required: true
     - id: 20
-      name: shipping_state
-      label: Shipping State
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: shipping_postal_code
-      label: Shipping Postal Code
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: shipping_country_2
-      label: Shipping Country
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: shipping_contact_name
-      label: Shipping Contact Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: shipping_phone_number
-      label: Shipping Phone Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
       name: shipping_email
-      label: Shipping Email
-      hint: null
+      label: Shipping Contact Email
+      hint: Email for the shipping or exporter contact.
       type: email
       options: []
       required: true

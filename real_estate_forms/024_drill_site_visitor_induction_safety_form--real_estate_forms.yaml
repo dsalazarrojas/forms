@@ -5,256 +5,254 @@ inputSchema:
     pages:
     - id: 1
       name: drill_site_details
-      label: Drill Site Details
-      hint: null
+      label: Drill site details
+      hint: Site name, operator, or well number being visited.
       type: text
       options: []
       required: false
     - id: 2
       name: visitor_info
-      label: Visitor Information
-      hint: null
+      label: Visitor company or organization
+      hint: The company or organization the visitor works for.
       type: text
       options: []
       required: false
     - id: 3
       name: visitor_name
-      label: Visitor Name
-      hint: null
+      label: Visitor name
+      hint: Full name of the person visiting the site.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: visitor_email
-      label: Visitor Email
-      hint: null
+      label: Visitor email
+      hint: Email address for the induction record and pre-visit notices.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: visitor_phone
-      label: Visitor Phone
-      hint: null
+      label: Visitor phone
+      hint: Phone number where the visitor can be reached on site.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      label: Emergency contact (name)
+      hint: Name of the person to contact in an emergency.
       type: text
       options: []
       required: false
     - id: 7
       name: emergency_contact_2
-      label: Emergency Contact 2
-      hint: null
+      label: Emergency contact (phone number)
+      hint: Phone number for the emergency contact above.
       type: text
       options: []
       required: false
     - id: 8
       name: emergency_contact_3
-      label: Emergency Contact 3
-      hint: null
+      label: Emergency contact (relationship)
+      hint: Relationship to the visitor, such as spouse or manager.
       type: text
       options: []
       required: false
     - id: 9
       name: visitor_induction_date
-      label: Visitor Induction Date
-      hint: null
+      label: Visitor induction date
+      hint: Date the safety induction is held.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: visitor_induction_time
-      label: Visitor Induction Time
-      hint: null
+      label: Visitor induction time
+      hint: Time the safety induction is held.
       type: time
       options: []
-      required: false
+      required: true
     - id: 11
       name: drill_site_access
-      label: Drill Site Access
-      hint: null
+      label: Drill site access level
+      hint: The access level approved for this visitor.
       type: select_one
       options:
-      - Drill Site Access 1
-      - Drill Site Access 2
-      - Drill Site Access 3
-      - Drill Site Access 4
-      - Drill Site Access 5
-      - Drill Site Access 6
-      - Drill Site Access 7
-      - Drill Site Access 8
-      required: false
+      - Full site access
+      - Designated work area only
+      - Escort required at all times
+      - Office and visitor area only
+      required: true
     - id: 12
       name: drill_site_equipment
-      label: Drill Site Equipment
-      hint: null
+      label: Drill site equipment
+      hint: Select the equipment the visitor will be near or operate.
       type: select_multiple
       options:
-      - Drill Site Equipment 1
-      - Drill Site Equipment 2
-      - Drill Site Equipment 3
-      - Drill Site Equipment 4
-      required: false
+      - Drilling machinery
+      - Well control equipment
+      - Haul or service trucks
+      - None; walk-through only
+      required: true
     - id: 13
       name: drill_site_risk_assessment
-      label: Drill Site Risk Assessment
-      hint: null
+      label: Drill site risk assessment
+      hint: Confirm the visitor has reviewed the risk assessment for this visit.
       type: select_one
       options:
-      - Drill Site Risk Assessment 1
-      - Drill Site Risk Assessment 2
-      - Drill Site Risk Assessment 3
-      - Drill Site Risk Assessment 4
-      required: false
+      - Reviewed and understood today
+      - Reviewed on a prior visit
+      - Not yet shown; needs a briefing
+      required: true
     - id: 14
       name: drill_site_emergency_exit
-      label: Drill Site Emergency Exit
-      hint: null
+      label: Drill site emergency exit
+      hint: Select the emergency features the visitor was shown.
       type: select_multiple
       options:
-      - Drill Site Emergency Exit 1
-      - Drill Site Emergency Exit 2
-      - Drill Site Emergency Exit 3
-      - Drill Site Emergency Exit 4
-      required: false
+      - Primary exit shown
+      - Muster point shown
+      - Alarm signal explained
+      - Assembly roll call confirmed
+      required: true
     - id: 15
       name: drill_site_emergency_procedure
-      label: Drill Site Emergency Procedure
-      hint: null
+      label: Drill site emergency procedure
+      hint: What should the visitor do in an alarm, such as stop work, exit, and report to the muster point.
       type: note
       options: []
       required: false
     - id: 16
       name: drill_site_safety_equipment
-      label: Drill Site Safety Equipment
-      hint: null
+      label: Drill site safety equipment (PPE)
+      hint: Personal protective equipment the visitor must wear.
       type: select_one
       options:
-      - Drill Site Safety Equipment 1
-      - Drill Site Safety Equipment 2
-      - Drill Site Safety Equipment 3
-      required: false
+      - Basic PPE (helmet, safety glasses, steel-toe boots)
+      - Additional task-specific PPE required
+      - General walk-through only; basic PPE
+      required: true
     - id: 17
       name: drill_site_safety_procedure
-      label: Drill Site Safety Procedure
-      hint: null
+      label: Drill site safety procedure
+      hint: The safety procedure the visitor must follow while on site.
       type: select_one
       options:
-      - Drill Site Safety Procedure 1
-      - Drill Site Safety Procedure 2
-      - Drill Site Safety Procedure 3
-      required: false
+      - Standard site procedures apply
+      - Permit-to-work required for entry
+      - Additional task-specific procedure required
+      required: true
     - id: 18
       name: drill_site_safety_inspection
-      label: Drill Site Safety Inspection
-      hint: null
+      label: Drill site safety inspection
+      hint: Was the work area inspected before the visit began?
       type: select_one
       options:
-      - Drill Site Safety Inspection 1
-      - Drill Site Safety Inspection 2
-      - Drill Site Safety Inspection 3
-      required: false
+      - Yes, inspected and confirmed ready
+      - No, inspection still pending
+      required: true
     - id: 19
       name: drill_site_safety_equipment_inspection
-      label: Drill Site Safety Equipment Inspection
-      hint: null
+      label: Drill site safety equipment inspection
+      hint: Was the visitor's PPE checked and found serviceable?
       type: select_one
       options:
-      - Drill Site Safety Equipment Inspection 1
-      - Drill Site Safety Equipment Inspection 2
-      - Drill Site Safety Equipment Inspection 3
-      required: false
+      - Inspected and serviceable
+      - Not yet inspected
+      - Needs replacement
+      required: true
     - id: 20
       name: drill_site_safety_training
-      label: Drill Site Safety Training
-      hint: null
+      label: Drill site safety training
+      hint: The training that applies to this visitor's work on site.
       type: select_one
       options:
-      - Drill Site Safety Training 1
-      - Drill Site Safety Training 2
-      - Drill Site Safety Training 3
-      required: false
+      - Site induction only
+      - Site induction and task briefing
+      - Emergency response training completed
+      required: true
     - id: 21
       name: drill_site_safety_equipment_location
-      label: Drill Site Safety Equipment Location
-      hint: null
+      label: Drill site safety equipment locations
+      hint: Select the equipment locations shown to the visitor.
       type: select_multiple
       options:
-      - Drill Site Safety Equipment Location 1
-      - Drill Site Safety Equipment Location 2
-      - Drill Site Safety Equipment Location 3
+      - Fire extinguishers
+      - Spill response kits
+      - First aid station
+      - Emergency shutoffs
       required: false
     - id: 22
       name: drill_site_safety_procedure_training
-      label: Drill Site Safety Procedure Training
-      hint: null
+      label: Drill site safety procedure training
+      hint: Whether the visitor completed the required procedure briefing.
       type: select_one
       options:
-      - Drill Site Safety Procedure Training 1
-      - Drill Site Safety Procedure Training 2
-      required: false
+      - Briefing completed and understood
+      - Training certificate required
+      - Refresher briefing recommended
+      required: true
     - id: 23
       name: drill_site_induction_certificate
-      label: Drill Site Induction Certificate
-      hint: null
+      label: Drill site induction certificate
+      hint: Whether an induction certificate is issued for this visit.
       type: select_one
       options:
-      - Drill Site Induction Certificate 1
-      - Drill Site Induction Certificate 2
+      - Certificate issued on completion
+      - Certificate not required
+      - Certificate to be issued later
       required: false
     - id: 24
       name: drill_site_induction_date_time
-      label: Drill Site Induction Date/Time
-      hint: null
+      label: Drill site induction date and time (confirm)
+      hint: Confirm or amend the scheduled date and time of the induction.
       type: text
       options: []
       required: false
     - id: 25
       name: drill_site_emergency_exit_path
-      label: Drill Site Emergency Exit Path
-      hint: null
+      label: Drill site emergency exit path
+      hint: Where the emergency exit path leads and how to reach the muster point.
       type: text
       options: []
       required: false
     - id: 26
       name: drill_site_first_aider_name
-      label: Drill Site First Aider
-      hint: null
+      label: First aider (primary)
+      hint: Name of the designated first aider on shift for this visit.
       type: text
       options: []
       required: false
     - id: 27
       name: drill_site_first_aider
-      label: Drill Site First Aider (2)
-      hint: null
+      label: First aider (secondary)
+      hint: Backup first aider if the primary is unavailable.
       type: text
       options: []
       required: false
     - id: 28
       name: drill_site_first_aider_2
-      label: Drill Site First Aider (3)
-      hint: null
+      label: First aider (tertiary)
+      hint: Additional backup first aider, if assigned.
       type: text
       options: []
       required: false
     - id: 29
       name: drill_site_first_aider_3
-      label: Drill Site First Aider (4)
-      hint: null
+      label: First aider (fourth)
+      hint: Additional backup first aider, if assigned.
       type: text
       options: []
       required: false
     - id: 30
       name: drill_site_induction_location
-      label: Drill Site Induction Location
-      hint: null
+      label: Drill site induction location
+      hint: Location where the induction briefing was given.
       type: select_multiple
       options:
-      - Drill Site Induction Location 1
-      - Drill Site Induction Location 2
-      - Drill Site Induction Location 3
+      - Site office
+      - Control room
+      - Visitor reception area
+      - Remote or off-site briefing
       required: false

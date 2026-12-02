@@ -1,102 +1,90 @@
-# realtor_review_template - Help Guide
+# Realtor Review Form - Help Guide
+
 ## Purpose
-This form is designed for realtors to collect feedback and reviews from clients on their performance. It helps realtors to evaluate and improve their communication style, response time, and overall service experience.
+
+This form lets clients share feedback about their real estate agent after a sale or purchase. Clients rate the realtor's communication, response time, market knowledge, and negotiation skills, and leave a written review. The information is used by the brokerage to recognize strong agents and improve service for future clients.
 
 ## How To Complete This Form
-1. Enter the rector's name in the 'realtor name' field.
-2. Choose the type of review (e.g., Excellent, Good, Fair, Poor) in the 'review type' dropdown.
-3. Enter the rector's contact information in the 'realtor contact' field.
-4. Enter the rector's email in the 'realtor email' field.
-5. Enter the purchase price in the 'purchase price' field.
-6. Enter feedback in the 'feedback' field.
-7. Write a review in the 'review' field.
-8. Enter the agent's name in the 'agent name' field.
-9. Enter the agent's phone number in the 'agent phone' field.
-10. Enter the agent's email in the 'agent email' field.
-11. Enter the agent's agency in the 'agent agency' field.
-12. Enter the purchased property in the 'purchased property' field.
-13. Enter the purchase date in the 'purchase date' field.
-14. Select whether the review was agreed upon by the rector in the 'review agent' field.
-15. Select whether the review was agreed upon by the agent in the 'review agreed' field.
-16. Select whether the review was reviewed in the 'reviewed' field.
-17. Enter the rector's license in the 'realtor license' field.
-18. Enter the date the review was agreed upon in the 'review agreed date' field.
-19. Enter the date the review was reviewed in the 'reviewed date' field.
-20. Enter the property that was reviewed in the 'reviewed property' field.
-21. Enter the agent's name in the 'realtor agent' field.
-22. Enter the date the review was reviewed by the agent in the 'review agent date' field.
-23. Select the rector's name from the dropdown list in the 'realtor name' field.
+
+Fill in your contact details and the name of the realtor you worked with, then rate each area of their service using the dropdowns. Add a written review describing your experience and tell us whether we may publish it. Submit the form and you will receive a confirmation at the email you provide.
 
 ## Field-by-Field Explanation
 
-* **realtor name**: This is the name of the realtor who provided service.
-	+ Type: Text
-	+ Required: Yes
-* **review type**: This is the type of review (e.g., Excellent, Good, Fair, Poor).
-	+ Type: Select Multiple
-	+ Required: No
-* **communication style**: This field is not required and does not have an explanation.
-* **response time**: This field is not required and does not have an explanation.
-* **realtor contact**: This is the contact information of the realtor.
-	+ Type: Text
-	+ Required: Yes
-* **realtor email**: This is the email of the realtor.
-	+ Type: Email
-	+ Required: Yes
-* **purchase price**: This is the price of the purchased property.
-	+ Type: Number
-	+ Required: Yes
-* **feedback**: This is a text field for clients to provide feedback.
-	+ Type: Text
-	+ Required: Yes
-* **review**: This is a text field for clients to write a review.
-	+ Type: Note
-	+ Required: Yes
-* **agent name**: This is the name of the agent who provided service.
-	+ Type: Text
-	+ Required: Yes
-* **agent phone**: This is the phone number of the agent.
-	+ Type: Text
-	+ Required: Yes
-* **agent email**: This is the email of the agent.
-	+ Type: Email
-	+ Required: Yes
-* **agent agency**: This is the agency of the agent.
-	+ Type: Text
-	+ Required: Yes
-* **purchased property**: This is the property that was purchased.
-	+ Type: Text
-	+ Required: Yes
-* **purchase date**: This is the date the property was purchased.
-	+ Type: Date
-	+ Required: Yes
-* **review agent**: This is a field to select whether the review was agreed upon by the agent.
-	+ Type: Select One
-	+ Required: No
-* **review agreed**: This is a field to select whether the review was agreed upon by the agent.
-	+ Type: Select One
-	+ Required: No
-* **reviewed**: This is a field to select whether the review was reviewed.
-	+ Type: Select One
-	+ Required: No
-* **realtor license**: This is the license of the realtor.
-	+ Type: Text
-	+ Required: Yes
-* **review agreed date**: This is the date the review was agreed upon.
-	+ Type: Date
-	+ Required: Yes
-* **reviewed date**: This is the date the review was reviewed.
-	+ Type: Date
-	+ Required: Yes
-* **reviewed property**: This is the property that was reviewed.
-	+ Type: Text
-	+ Required: Yes
-* **realtor agent**: This is the name of the agent.
-	+ Type: Text
-	+ Required: Yes
-* **review agent date**: This is the date the review was reviewed by the agent.
-	+ Type: Date
-	+ Required: Yes
-* **realtor name**: This is the name of the realtor who provided service.
-	+ Type: Select One
-	+ Required: No
+* **Your Name** (1):
+  * Type: text
+  * Required: true
+  * Purpose: Enter your full name so the brokerage knows who the review is from.
+* **Your Email** (2):
+  * Type: email
+  * Required: true
+  * Purpose: Enter the email address where you want the review confirmation sent.
+* **Your Phone** (3):
+  * Type: text
+  * Required: false
+  * Purpose: Optionally enter a phone number in case the brokerage needs to reach you about your review.
+* **Realtor Name** (4):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the name of the realtor you are reviewing.
+* **Agency Name** (5):
+  * Type: text
+  * Required: false
+  * Purpose: Enter the agency the realtor works with, if you know it.
+* **Property Address** (6):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the address of the property you bought or sold with this realtor.
+* **Transaction Date** (7):
+  * Type: date
+  * Required: false
+  * Purpose: Enter when the sale or purchase closed, if you remember.
+* **Purchase Price** (8):
+  * Type: number
+  * Required: false
+  * Purpose: Enter the final price of the property, if you are comfortable sharing it.
+* **Communication Rating** (9):
+  * Type: select_one
+  * Required: true
+  * Purpose: Rate how well the realtor kept you informed throughout the process.
+* **Response Time Rating** (10):
+  * Type: select_one
+  * Required: true
+  * Purpose: Rate how quickly the realtor responded to your calls and messages.
+* **Market Knowledge Rating** (11):
+  * Type: select_one
+  * Required: true
+  * Purpose: Rate the realtor's knowledge of the local market and pricing.
+* **Negotiation Skill Rating** (12):
+  * Type: select_one
+  * Required: true
+  * Purpose: Rate how well the realtor negotiated on your behalf.
+* **Overall Rating** (13):
+  * Type: select_one
+  * Required: true
+  * Purpose: Rate your overall experience working with this realtor.
+* **Your Review** (14):
+  * Type: text
+  * Required: true
+  * Purpose: Write what it was like working with this realtor, good or bad.
+* **Would You Recommend This Realtor?** (15):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select whether you would recommend this realtor to friends or family.
+* **May We Publish Your Review?** (16):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select whether we may publish your review on our website or marketing materials.
+* **Review Date** (17):
+  * Type: date
+  * Required: false
+  * Purpose: Enter the date you are submitting this review.
+
+## Tips
+
+* Be specific in your review — mention what the realtor did well and where service could improve.
+* Only share information you are comfortable with; details like purchase price are optional.
+* If you work with more than one agent, submit a separate form for each realtor you want to review.
+
+## Before publishing
+
+Reviews collected through this form are client opinions, not verified transaction data, so do not present them as verified purchases or imply the brokerage endorses every statement in a review. Publish only reviews you are comfortable standing behind, and leave out any that contain defamatory claims, personal attacks, or confidential details about a client or transaction. Make sure your privacy policy explains how contact details are used and whether the reviewer's name appears with the published review. If you attach a realtor's name to a review, confirm your workflow is consistent with your state's real estate advertising rules and the terms of any review platform you use.

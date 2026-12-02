@@ -1,184 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: robotics_training_evaluation_form
+    title: Robotics Training Evaluation Form
     pages:
     - id: 1
       name: training_session_date
       label: Training Session Date
-      hint: null
+      hint: The date the training session took place (MM/DD/YYYY).
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: participant_name
-      label: participant name
-      hint: null
+      label: Participant Name
+      hint: Full name of the participant being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: participant_id
-      label: participant id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: training_evaluator
-      label: training evaluator
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: evaluation_result
-      label: evaluation result
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: participant_rating
-      label: participant rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
+      name: participant_email
+      label: Participant Email
+      hint: The participant's email address, if you have it.
       type: email
       options: []
       required: false
+    - id: 4
+      name: participant_department
+      label: Department
+      hint: The department the participant belongs to.
+      type: select_one
+      options:
+      - Engineering
+      - Manufacturing
+      - Maintenance
+      - Quality Control
+      - Research and Development
+      - Other
+      required: false
+    - id: 5
+      name: robot_model
+      label: Robot Model Trained On
+      hint: The make and model of the robot used in the training.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: training_duration
+      label: Training Duration (Hours)
+      hint: Total hours of training completed, e.g. 8.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: training_location
+      label: Training Location
+      hint: Where the training took place.
+      type: select_one
+      options:
+      - On-site lab
+      - Classroom
+      - Remote
+      - Customer site
+      - Other
+      required: true
+    - id: 8
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Your name as the person completing this evaluation.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: attendance_status
+      label: Attendance Status
+      hint: How much of the session the participant attended.
+      type: select_one
+      options:
+      - Present (full session)
+      - Partially present
+      - Absent
+      required: true
+    - id: 10
+      name: core_skills_rating
+      label: Overall Skills Rating
+      hint: Rate the participant's overall performance with the robot on a scale of 1 to 5.
+      type: select_one
+      options:
+      - 1 - Needs significant improvement
+      - 2 - Below expectations
+      - 3 - Meets expectations
+      - 4 - Above expectations
+      - 5 - Excellent
+      required: true
+    - id: 11
+      name: safety_practices_rating
+      label: Safety Practices Rating
+      hint: Rate how well the participant followed safety procedures on a scale of 1 to 5.
+      type: select_one
+      options:
+      - 1 - Needs significant improvement
+      - 2 - Below expectations
+      - 3 - Meets expectations
+      - 4 - Above expectations
+      - 5 - Excellent
+      required: true
+    - id: 12
+      name: completed_tasks
+      label: Key Skills or Tasks Demonstrated
+      hint: List the skills or tasks the participant successfully demonstrated.
       type: text
       options: []
       required: false
-    - id: 10
-      name: department
-      label: Department
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: training_status
-      label: Training Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: training_location
-      label: Training Location
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 13
-      name: robot_model
-      label: Robot Model
-      hint: null
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Skills the participant still needs to work on.
       type: text
       options: []
       required: false
     - id: 14
-      name: training_hours
-      label: Training Hours
-      hint: null
-      type: number
+      name: evaluator_comments
+      label: Evaluator Comments
+      hint: Additional notes from the evaluator about the participant's performance.
+      type: text
       options: []
       required: false
     - id: 15
-      name: training_duration
-      label: Training Duration
-      hint: null
-      type: date
+      name: participant_feedback
+      label: Participant Feedback
+      hint: Any feedback the participant shared about the training.
+      type: text
       options: []
       required: false
     - id: 16
-      name: participant_feedback
-      label: Participant Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: training_notes
-      label: Training Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: participant_attendance
-      label: Participant Attendance
-      hint: null
+      name: follow_up_needed
+      label: Follow-Up Training Needed
+      hint: Whether the participant should attend additional training.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: training_evaluator_rating
-      label: Training Evaluator Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: participant_attendance_rating
-      label: Participant Attendance Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: training_evaluator_comments
-      label: Training Evaluator Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: participant_feedback_rating
-      label: Participant Feedback Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: participant_attendance
-      label: Participant Attendance
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

@@ -17,76 +17,79 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, so we can follow up if needed.
       type: text
       options: []
       required: false
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name, if you'd like to share it.
       type: text
       options: []
       required: false
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where should we send a thank-you or a reply to your feedback?
       type: email
       options: []
       required: false
     - id: 4
       name: event_date
-      label: Event Date
-      hint: null
+      label: Screening Date
+      hint: The date of the screening or festival day you attended.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: event_time
-      label: Event Time
-      hint: null
+      label: Screening Time
+      hint: The time of the screening you attended, if you remember it.
       type: time
       options: []
       required: false
     - id: 6
       name: event_location
-      label: Event Location
-      hint: null
+      label: Venue or Screening Location
+      hint: Which theater, screen, or outdoor venue you attended.
       type: text
       options: []
       required: false
     - id: 7
       name: rating
-      label: Rating
-      hint: null
+      label: Overall Event Rating
+      hint: How would you rate your overall festival experience?
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
       - Poor
-      required: false
+      required: true
     - id: 8
       name: rating_reason
-      label: Why did you rate this event as
-      hint: null
+      label: What Made You Give This Rating?
+      hint: Tell us what stood out, either positively or negatively.
       type: text
       options: []
       required: false
     - id: 9
       name: comments
-      label: Comments
-      hint: null
-      type: note
+      label: Additional Comments
+      hint: Any other thoughts about the films, venue, seating, or staff.
+      type: text
       options: []
       required: false
     - id: 10
       name: would_recommend
-      label: Would you recommend this event to a friend?
-      hint: null
-      type: select_multiple
+      label: Would You Recommend This Festival?
+      hint: Select one option so we can gauge overall satisfaction.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Yes, definitely
+      - Probably
+      - Not sure
+      - Probably not
+      - 'No'
+      required: true

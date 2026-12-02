@@ -1,6 +1,6 @@
 # Community Shift Report - Help Guide
 ## Purpose
-The Community Shift Report form is used to gather information from shift workers to report their activities, issues, and other important details after their shifts. This form helps management or team leads to stay informed and make data-driven decisions.
+The Community Shift Report lets shift workers record what happened during their shift so the next shift and management stay informed. Team leads and supervisors use the reports to track completed tasks, incidents, handover notes, and shift metrics for the community or service location. It collects the worker's details and shift schedule, the tasks and activities completed, any incidents or issues and how they were handled, handover information for the next shift, and quantitative metrics such as people served and calls handled.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -61,3 +61,9 @@ To complete this form, follow these steps:
 * **Recommendations for Improvement**: Provide any suggestions for improvement.
 * **Additional Comments**: Add any additional comments.
 * **Report Submission**: Select 'Yes - Submit Report' to finalize your submission.
+
+## Before publishing
+- This form may capture sensitive incident information, including details about people involved in an incident or a visitor. Confirm with your supervisor or compliance team whether incident descriptions should be limited to actions taken rather than including personal identifying details, and who is authorized to view submissions.
+- Decide whether the incident and issues questions should always require a written description when answered "Yes"; as written, someone could mark an incident and leave the description blank, which weakens the report trail.
+- The shift metrics fields (people served, calls handled, requests completed) are optional and generic - confirm the numeric categories match what your location actually tracks, or workers will guess or skip them.
+- Establish a deadline for submitting shift reports (e.g., before the next shift starts) and communicate it, so handover notes reach the incoming shift in time to be useful.

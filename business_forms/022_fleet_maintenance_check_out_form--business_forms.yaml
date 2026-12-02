@@ -1,193 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: fleet_maintenance_check_out_form
+    title: Fleet Vehicle Maintenance Check-Out Form
     pages:
     - id: 1
       name: vehicle_info
-      label: Vehicle Info
-      hint: null
-      type: text
+      label: Vehicle Information
+      hint: Identify the vehicle being checked out for maintenance.
+      type: note
       options: []
       required: false
     - id: 2
-      name: service_history
-      label: Service History
-      hint: null
+      name: vehicle_number
+      label: Vehicle Number
+      hint: Fleet-assigned number or unit identifier.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: vin
+      label: VIN
+      hint: 17-character Vehicle Identification Number.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: mileage
+      label: Current Mileage
+      hint: Odometer reading at check-out.
+      type: number
+      options: []
+      required: true
+    - id: 5
       name: maintenance_tasks
-      label: Maintenance Tasks
-      hint: null
+      label: Maintenance Tasks Required
+      hint: Select the primary service being requested.
       type: select_one
       options:
       - Oil Change
       - Tire Rotation
       - Tire Inspection
-      required: false
-    - id: 4
+      - Brake Inspection
+      - General Service
+      required: true
+    - id: 6
       name: vehicle_condition
-      label: Vehicle Condition
-      hint: null
-      type: select_multiple
+      label: Vehicle Condition at Check-Out
+      hint: Overall condition as assessed at check-out.
+      type: select_one
       options:
       - Good
-      - Bad
       - Fair
+      - Poor
+      - Needs Immediate Attention
       required: true
-    - id: 5
-      name: vehicle_condition_note
-      label: Vehicle Condition Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: maintenance_status
-      label: Maintenance Status
-      hint: null
-      type: select_multiple
-      options:
-      - Completed
-      - Pending
-      - Cancelled
-      required: false
     - id: 7
-      name: technician_name
-      label: Technician Name
-      hint: null
+      name: vehicle_condition_note
+      label: Condition Details
+      hint: Describe any damage, warnings, or issues observed.
       type: text
       options: []
       required: false
     - id: 8
-      name: technician_signature
-      label: Technician Signature
-      hint: null
+      name: maintenance_status
+      label: Maintenance Status
+      hint: Current status of the maintenance request.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Scheduled
+      - In Progress
+      - Completed
+      - Cancelled
       required: true
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+      name: due_date
+      label: Due Date
+      hint: Date by which maintenance should be completed.
+      type: date
       options: []
       required: false
     - id: 10
-      name: vehicle_id
-      label: Vehicle Id
-      hint: null
-      type: number
+      name: actual_completion_date
+      label: Actual Completion Date
+      hint: Date when maintenance was actually finished, if completed.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 11
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - User 1
-      - User 2
+      name: technician_name
+      label: Technician Name
+      hint: Name of the technician assigned or who performed service.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: due_date
-      label: Due Date
-      hint: null
-      type: date
+      name: technician_signature
+      label: Technician Signature
+      hint: Type the technician's full name as sign-off.
+      type: text
       options: []
       required: false
     - id: 13
-      name: actual_completion_date
-      label: Actual Completion Date
-      hint: null
-      type: date
+      name: service_notes
+      label: Service Notes
+      hint: Any additional notes about parts used or work performed.
+      type: text
       options: []
       required: false
     - id: 14
-      name: vehicle_number
-      label: Vehicle Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: vin
-      label: VIN
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: mileage
-      label: Mileage
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: maintenance_frequency
-      label: Maintenance Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: service_notes
-      label: Service Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Email of the fleet manager or requester.
       type: email
       options: []
       required: true
-    - id: 21
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: zip
-      label: Zip
-      hint: null
+    - id: 15
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number for service updates.
       type: text
       options: []
       required: true

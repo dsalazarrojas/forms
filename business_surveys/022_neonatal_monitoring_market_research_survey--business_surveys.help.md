@@ -1,33 +1,36 @@
-# neonatal_monitoring_market_research_survey - Help Guide
+# Neonatal Monitoring Market Research Survey - Help Guide
+
 ## Purpose
-This survey aims to gather information on your experiences and perceptions regarding neonatal monitoring devices. Your input will help us understand your needs and preferences, which will contribute to the development and improvement of these devices.
+
+This survey collects the opinions and buying behavior of healthcare professionals who use or make purchasing decisions about neonatal monitoring devices. Manufacturers and market researchers use the results to understand usage patterns, satisfaction, purchase cycles, and the barriers to adopting new devices. It asks only for professional opinions and organizational context — it does not collect patient data or personal identifiers.
 
 ## How To Complete This Form
-1. Read each question carefully and answer accordingly.
-2. Select the options that best fit your experiences or preferences.
-3. Provide more details when requested in the text fields.
-4. Ensure all required fields are filled out.
+
+1. Answer the usage and satisfaction questions based on your own experience with the devices you work with.
+2. Select every option that applies in the multi-select questions (for example, adoption barriers).
+3. Use the optional text fields when you want to explain an answer in more detail.
+4. In the demographic section, give your best estimate for experience, budget, and device counts.
+5. "Additional Comments" is optional — add anything else that is relevant.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (`introduction`, `text`, required/optional): This is the start of our survey where we want to ensure you're aware of the purpose and goals of this research.
-* **What is this survey about** (`What is this survey about`, `text`, required/true): Please provide a brief explanation of what this survey is about.
-* **How often do you use a neonatal monitoring device?** (`device_usage`, `select_multiple`, required/optional): Select from the options: Frequently, Occasionally, Rarely, Never.
-* **On a scale of 1-10, how satisfied are you with the neonatal monitoring device you use?** (`device_satisfaction`, `number`, required/true): Rate your satisfaction level with the device you're using.
-* **Can you provide more details about your satisfaction with the neonatal monitoring device?** (`device_satisfaction_details`, `text`, required/optional): Please provide any additional comments or thoughts about your satisfaction.
-* **On a scale of 1-10, how often do you buy a new neonatal monitoring device?** (`buying_cycle`, `number`, required/optional): Rate your frequency of buying new devices.
-* **Can you provide more details about your buying cycle with the neonatal monitoring device?** (`buying_cycle_details`, `text`, required/optional): Please elaborate on your buying process.
-* **What barriers do you face when adopting a neonatal monitoring device?** (`adoption_barriers`, `select_one`, required/true): Select from the options: Lack of awareness, Cost, Regulatory, Other.
-* **Can you provide more details about your adoption barriers with the neonatal monitoring device?** (`adoption_barriers_details`, `text`, required/optional): Share any additional insights or challenges you face.
-* **What are the key characteristics of the neonatal monitoring device you use?** (`device_characteristics`, `select_multiple`, required/optional): Choose from the options: Accuracy, Ease of use, Cost, Other.
-* **How many years of experience do you have in the healthcare industry?** (`demographic_1`, `number`, required/true): Rate your years of experience.
-* **What is your job title or role?** (`demographic_2`, `select_one`, required/true): Select from the options: Respiratory Therapist, Nurse Practitioner, Doctor, Other.
-* **What is your level of authority in purchasing decisions?** (`demographic_3`, `select_one`, required/true): Select from the options: Low, Medium, High.
-* **What is your level of expertise with neonatal monitoring devices?** (`demographic_4`, `select_one`, required/true): Choose from the options: Beginner, Intermediate, Advanced.
-* **What is your primary role in the organization?** (`demographic_5`, `select_one`, required/true): Select from the options: Research, Clinical, Management, Other.
-* **What is the size of your healthcare organization?** (`demographic_6`, `select_one`, required/true): Choose from the options: Less than 100, 100-500, 500-1000, More than 1000.
-* **What is your annual budget for neonatal monitoring devices?** (`demographic_7`, `number`, required/true): Rate your annual budget.
-* **How many neonatal monitoring devices do you currently use?** (`demographic_8`, `number`, required/true): Count the number of devices you're using.
-* **Any follow-up question or concern?** (`follow_up_question`, `text`, required/optional): Share any additional thoughts or questions you have.
+* **How Often Do You Use a Neonatal Monitoring Device?** (required): Your typical usage frequency.
+* **How Satisfied Are You With the Neonatal Monitoring Device You Use?** (required): Your overall satisfaction rating.
+* **Satisfaction Details** (optional): What you like or dislike about the device.
+* **How Often Does Your Organization Purchase New Neonatal Monitoring Devices?** (required): The organization's buying pattern.
+* **Buying Cycle Details** (optional): How purchases are planned and made.
+* **What Barriers Do You Face When Adopting a Neonatal Monitoring Device?** (required): Cost, Regulatory Approval, Staff Training, Lack of Awareness, Compatibility With Existing Systems, and/or Other.
+* **Barrier Details** (optional): More detail on the barriers selected.
+* **What Characteristics Matter Most in the Device You Use?** (optional): Accuracy, Ease of Use, Cost, Portability, Integration, and/or Other.
+* **How Many Years of Experience Do You Have in Healthcare?** (required): Your total experience.
+* **Job Title or Role** (required): Your role, e.g. Neonatologist, Nurse Practitioner, or Hospital Administrator.
+* **Level of Authority in Purchasing Decisions** (required): Low, Medium, or High.
+* **Level of Expertise With Neonatal Monitoring Devices** (required): Beginner, Intermediate, or Advanced.
+* **Size of Your Healthcare Organization** (required): Organization headcount band.
+* **Annual Budget for Neonatal Monitoring Devices** (required): Budget band, or "Prefer Not to Say."
+* **Neonatal Monitoring Devices Currently in Use** (required): Approximate number of devices in use.
+* **Additional Comments** (optional): Anything else worth sharing.
 
-Please note: The required fields are marked with `required/true` and should be filled out. The optional fields are marked with `required/optional` and can be left blank if not applicable.
+## Before Publishing
+
+This is market research about opinions and purchasing, not a clinical or regulatory evaluation — do not present the results as evidence of a device's medical safety, accuracy, or efficacy, and do not imply that participation certifies or approves any product. Do not collect patient data, patient names, or personal identifiers, and keep respondent identities confidential when reporting results. If the survey will be used for academic or published research, confirm whether institutional ethics review is required before distributing it.

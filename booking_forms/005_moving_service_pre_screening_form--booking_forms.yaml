@@ -1,187 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: moving-service-pre-screening-form
+    title: Moving Service Pre-Screening Form
     pages:
     - id: 1
-      name: client_name
-      label: Client Name
-      hint: null
+      name: client_full_name
+      label: Full Name
+      hint: Person requesting the moving estimate
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: contact_email
+      label: Email Address
+      hint: For your estimate and scheduling updates
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: phone
-      label: Phone
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Best number for a quick pre-screen call
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: move_in_date
-      label: Move In Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: move_out_date
-      label: Move Out Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: move_in_time
-      label: Move In Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: move_out_time
-      label: Move Out Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: move_in_time_est
-      label: Move In Time Est
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: move_out_time_est
-      label: Move Out Time Est
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: move_duration
-      label: Move Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
       name: move_type
       label: Move Type
-      hint: null
+      hint: Choose the kind of move you need
       type: select_one
       options:
-      - Apartment
-      - House
-      - Other
+      - Local (within the same metro area)
+      - Long distance (between cities or states)
+      - Office or commercial
+      - Storage-related (into or out of storage)
+      required: true
+    - id: 5
+      name: dwelling_type
+      label: Current Dwelling Type
+      hint: Helps estimate crew size and truck space
+      type: select_one
+      options:
+      - Studio apartment
+      - 1-bedroom apartment
+      - 2-bedroom apartment or home
+      - 3-bedroom home
+      - 4+ bedroom home
+      - Office or commercial space
+      required: true
+    - id: 6
+      name: current_address
+      label: Moving From (Address or Neighborhood)
+      hint: Street address or neighborhood and ZIP
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: destination_address
+      label: Moving To (Address or Neighborhood)
+      hint: Street address or neighborhood and ZIP
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: estimated_move_date
+      label: Preferred Move Date
+      hint: Your first-choice date for the move
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: flexible_dates
+      label: Are Your Dates Flexible?
+      hint: Flexibility can affect availability and pricing
+      type: select_one
+      options:
+      - Yes, I can shift a few days
+      - No, the date is fixed
+      - I need options for two different dates
       required: false
+    - id: 10
+      name: inventory_size
+      label: Approximate Inventory Size
+      hint: Rough size of the load
+      type: select_one
+      options:
+      - Small (a few large items)
+      - Medium (1-2 rooms of furniture)
+      - Large (3-4 rooms)
+      - Extra large (5+ rooms or full household)
+      required: true
+    - id: 11
+      name: special_items
+      label: Special or Heavy Items
+      hint: Select any that apply
+      type: select_multiple
+      options:
+      - Piano (upright or grand)
+      - Large appliances (fridge, washer/dryer)
+      - Antiques or fragile art
+      - Large safe
+      - No special items
+      required: false
+    - id: 12
+      name: service_level
+      label: Service Level Needed
+      hint: How much help you want from the crew
+      type: select_one
+      options:
+      - Transportation only (I pack)
+      - Loading and transportation (I pack)
+      - Full service (pack, load, transport, unload)
+      required: true
     - id: 13
-      name: move_distance
-      label: Move Distance
-      hint: null
-      type: number
+      name: access_notes
+      label: Access Notes
+      hint: Stairs, elevator, long carry, parking limits, or narrow streets
+      type: text
       options: []
       required: false
     - id: 14
-      name: move_weight
-      label: Move Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: move_weight_est
-      label: Move Weight Est
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: move_duration_est
-      label: Move Duration Est
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: move_distance_est
-      label: Move Distance Est
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: move_weight_u
-      label: Move Weight Unit
-      hint: null
+      name: how_heard
+      label: How Did You Hear About Us
+      hint: Optional
       type: select_one
       options:
-      - pounds
-      - ounces
-      - kilograms
-      - grams
+      - Referral
+      - Online search
+      - Social media
+      - Saw our trucks or ads
+      - Other
       required: false
-    - id: 19
-      name: move_notes
-      label: Notes
-      hint: null
+    - id: 15
+      name: additional_details
+      label: Additional Details
+      hint: Anything else we should know to prepare your estimate
       type: note
-      options: []
-      required: false
-    - id: 20
-      name: move_questions
-      label: Questions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: move_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: move_references
-      label: References
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: move_preferred_date
-      label: Preferred Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: move_estimated_move_date
-      label: Estimated Move Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: move_reason
-      label: Reason for Move
-      hint: null
-      type: text
       options: []
       required: false

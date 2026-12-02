@@ -1,38 +1,40 @@
-# marketing_statement_of_work - Help Guide
+# Marketing Statement of Work - Help Guide
+
 ## Purpose
-This form is used to create a Marketing Statement of Work for a project.
+
+Use this form to draft a marketing statement of work that both the client and delivery team can sign. It is for marketing managers, project managers, and account leads who need to record scope, deliverables, timeline, and budget in a single agreed document. A completed form becomes the reference for what will be delivered, by when, and at what cost.
 
 ## How To Complete This Form
 
-1. Start by filling out the **Project Details** field. This field should include a brief description of the project.
-2. Next, fill out the **Project Scope** field. This field should describe the specific objectives and deliverables of the project.
-3. In the **Deliverables** field, select all the deliverables that apply to your project. A deliverable is a specific item or outcome that will be delivered as a result of the project.
-4. Set a **Timeline** for your project by selecting the expected start and end dates.
-5. Enter the **Budget** for your project.
-6. If your project has a **Team Lead**, indicate this in the field. A Team Lead is responsible for overseeing the project.
-7. If your project has a **Project Manager**, enter their contact information.
-8. If your project has a **Marketing Manager**, enter their contact information.
-9. If your project has a **Sales Manager**, enter their contact information.
-10. Finally, fill out the **Customer** field with the name of the customer.
-11. Enter the **Customer Email** of the customer.
-12. Enter the **Customer Phone** of the customer.
-13. If your project has a **Project Manager**, enter their email address and phone number.
-14. Finally, fill out the **Project Status** field with a brief description of the current status of your project.
+1. Enter a project title and summary, then describe the full scope including what is out of scope.
+2. Select all deliverables that apply and set the expected timeline and approved budget.
+3. Fill in the team lead and manager contacts so approvers and day-to-day owners are clear.
+4. Add client name, email, and phone for the primary approval contact.
+5. Set the project status to reflect whether this draft is still under review or approved.
 
 ## Field-by-Field Explanation
 
-* **Project Details** (Project Details, text, required): A brief description of the project.
-* **Project Scope** (Project Scope, text, required): A description of the specific objectives and deliverables of the project.
-* **Deliverables** (Deliverables, select multiple, required): Select all the deliverables that apply to your project.
-* **Timeline** (Timeline, date, required): The expected start and end dates of the project.
-* **Budget** (Budget, number, required): The budget for your project.
-* **Team Lead** (Team Lead, select one, required): Indicate if your project has a Team Lead.
-* **Project Manager** (Project Manager, text, optional): Enter the contact information for the Project Manager.
-* **Marketing Manager** (Marketing Manager, text, optional): Enter the contact information for the Marketing Manager.
-* **Sales Manager** (Sales Manager, text, optional): Enter the contact information for the Sales Manager.
-* **Customer** (Customer, text, optional): The name of the customer.
-* **Customer Email** (Customer Email, email, required): The email address of the customer.
-* **Customer Phone** (Customer Phone, text, optional): The phone number of the customer.
-* **Project Manager Email** (Project Manager Email, email, optional): The email address of the Project Manager.
-* **Project Manager Phone** (Project Manager Phone, text, optional): The phone number of the Project Manager.
-* **Project Status** (Project Status, text, optional): A brief description of the current status of your project.
+* **Project Title and Summary** (`project_details`, text, required): Concise title plus 1-2 sentence overview of the engagement.
+* **Project Scope** (`project_scope`, note, required): Objectives, boundaries, and explicit exclusions.
+* **Deliverables** (`deliverables`, select_multiple, required): Tangible outputs — Campaign Strategy, Brand/Creative Assets, Content Production, Media Planning and Buying, Analytics and Reporting, Event Support, or Other.
+* **Timeline** (`timeline`, date, required): Expected start and end dates.
+* **Approved Budget** (`budget`, number, required): Total approved budget for the engagement.
+* **Team Lead** (`team_lead`, text, required): Person accountable for delivery.
+* **Project Manager** (`project_manager`, text, optional): Day-to-day coordination owner.
+* **Marketing Manager** (`marketing_manager`, text, optional): Creative and messaging approver.
+* **Sales Manager** (`sales_manager`, text, optional): Go-to-market and handoff owner.
+* **Client / Customer Name** (`customer`, text, required): Client organization or primary contact name.
+* **Client Email** (`customer_email`, email, required): Primary client email for approvals and status updates.
+* **Client Phone** (`customer_phone`, text, optional): Client phone number.
+* **Project Manager Email** (`project_manager_email`, email, optional): Project manager email for updates.
+* **Project Manager Phone** (`project_manager_phone`, text, optional): Project manager phone number.
+* **Project Status** (`project_status`, select_one, optional): Current stage — Draft, Under Review, Approved, In Progress, or Completed.
+
+## Before Publishing
+
+Replace the example deliverables with the services you actually sell and add your standard terms, payment schedule, and revision limits either as linked terms or additional fields. If the statement of work will be signed, add signature and date fields and a reference to your master services agreement. This form captures working agreement details — it is not a substitute for legal review of contract language.
+
+## Tips
+
+* Be explicit about what is not included — exclusions prevent scope creep more than any other sentence.
+* Keep the scope description to one paragraph of objectives plus a short exclusions list for readability.

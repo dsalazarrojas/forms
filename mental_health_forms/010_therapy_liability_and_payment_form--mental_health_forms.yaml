@@ -4,193 +4,141 @@ inputSchema:
     title: Therapy Liability And Payment Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: consent
-      label: Consent
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: payment_terms
-      label: Payment Terms
-      hint: null
+      name: section_client
+      label: -- Client Information --
+      hint: Identifying and contact details for the therapy client.
       type: note
       options: []
       required: false
+    - id: 2
+      name: client_full_name
+      label: Client Full Name
+      hint: The client's legal name as it appears on their ID.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: client_email
+      label: Client Email
+      hint: Email used for invoices, receipts, and session reminders.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: Preferred phone number if the practice needs to reach the client.
       type: text
       options: []
       required: false
     - id: 5
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: section_consent
+      label: -- Consent and Liability --
+      hint: Acknowledgment of the therapy and payment policies.
+      type: note
+      options: []
       required: false
     - id: 6
-      name: client_payment
-      label: Client Payment
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: consent_acknowledgment
+      label: I have read and agree to the practice policies
+      hint: Confirms you understand the session terms and liability policies.
+      type: select_one
+      options:
+      - I agree
+      - I disagree
+      required: true
     - id: 7
-      name: session_payment
-      label: Session Payment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: consent_date
+      label: Consent Date
+      hint: The date this acknowledgment was given.
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: section_payment
+      label: -- Payment Details --
+      hint: How the session will be paid and the current payment status.
+      type: note
+      options: []
       required: false
     - id: 9
-      name: payment_amount
-      label: Payment Amount
-      hint: null
+      name: payment_method
+      label: Payment Method
+      hint: How you intend to pay for this session, or if it goes through insurance.
+      type: select_one
+      options:
+      - Credit or debit card
+      - Cash
+      - Bank transfer
+      - Insurance claim
+      - Other
+      required: true
+    - id: 10
+      name: session_fee
+      label: Session Fee
+      hint: The agreed fee for this session, in whole dollars.
       type: number
       options: []
-      required: false
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 11
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: note
+      name: amount_paid
+      label: Amount Paid
+      hint: What you have paid toward this session so far; leave blank if none yet.
+      type: number
       options: []
       required: false
     - id: 12
-      name: payment_gateway
-      label: Payment Gateway
-      hint: null
+      name: payment_status
+      label: Payment Status
+      hint: Current status of the payment. Choose Outstanding for an unpaid balance.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Paid in full
+      - Partially paid
+      - Outstanding
+      - Pending insurance
+      required: true
     - id: 13
-      name: payment_gateway_error
-      label: Payment Gateway Error
-      hint: null
-      type: text
+      name: section_refund
+      label: -- Refund Information --
+      hint: Complete this section only when a refund has been requested.
+      type: note
       options: []
       required: false
     - id: 14
-      name: session_details
-      label: Session Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: payment_refund
-      label: Payment Refund
-      hint: null
+      name: refund_requested
+      label: Refund Requested
+      hint: Select Yes if a refund has been requested for this session.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 15
+      name: refund_reason
+      label: Refund Reason
+      hint: Why the refund is being requested, for example because the session was cancelled or was covered by insurance.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: payment_refund_reason
-      label: Refund Reason
-      hint: null
-      type: text
+      name: refund_amount
+      label: Refund Amount
+      hint: Total amount being refunded, in whole dollars.
+      type: number
       options: []
       required: false
     - id: 17
-      name: payment_refund_amount
-      label: Refund Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: payment_refund_status
-      label: Refund Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 19
-      name: payment_refund_notes
-      label: Refund Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: payment_refund_date
+      name: refund_date
       label: Refund Date
-      hint: null
+      hint: Date the refund was issued, once the refund is processed.
       type: date
       options: []
       required: false
-    - id: 21
-      name: payment_refund_time
-      label: Refund Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: payment_refund_method
-      label: Refund Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: payment_refund_status
-      label: Refund Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
-      name: payment_refund_amount
-      label: Refund Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: payment_refund_notes
+    - id: 18
+      name: refund_notes
       label: Refund Notes
-      hint: null
-      type: note
+      hint: Any notes about the refund decision or process.
+      type: text
       options: []
       required: false

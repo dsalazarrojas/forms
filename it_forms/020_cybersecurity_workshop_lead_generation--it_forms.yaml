@@ -12,26 +12,94 @@
 inputSchema:
   type: object
   properties:
-    title: cyber_security_workshop_lead_generation
+    title: Cybersecurity Workshop Lead Generation Form
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so we can address your registration confirmation personally.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: attendee_info
-      label: Attendee Information
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Provide the email where you want to receive workshop details and a confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Add a number in case the organizers need to reach you about last-minute schedule changes.
       type: text
       options: []
       required: false
-    - id: 3
-      name: attendee_info
-      label: Attendee Info
-      hint: null
+    - id: 4
+      name: organization
+      label: Organization or Company
+      hint: Optional. Tell us the company or organization you represent.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: job_title
+      label: Job Title
+      hint: Optional. Enter your role, for example IT Manager or Security Analyst, so we can tailor the content.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: workshop_topic
+      label: Workshop Topic of Interest
+      hint: Select the security topic you would like to learn about most.
+      type: select_one
+      options:
+      - Ransomware defense basics
+      - Phishing and social engineering
+      - Cloud security fundamentals
+      - Incident response essentials
+      - Password and identity security
+      - General security awareness
+      required: true
+    - id: 7
+      name: attendance_format
+      label: Preferred Attendance Format
+      hint: Choose whether you would attend in person or virtually.
+      type: select_one
+      options:
+      - In person
+      - Virtual
+      - Either one
+      required: true
+    - id: 8
+      name: preferred_date
+      label: Preferred Workshop Date
+      hint: Pick the session timing that works best for your schedule.
+      type: select_one
+      options:
+      - Weekday morning
+      - Weekday afternoon
+      - Weekday evening
+      - Weekend
+      required: true
+    - id: 9
+      name: referral_source
+      label: How Did You Hear About This Workshop?
+      hint: Select how you learned about the workshop so we know which channels work best.
+      type: select_one
+      options:
+      - Social media
+      - Search engine
+      - Colleague or friend
+      - Email newsletter
+      - Company announcement
+      - Other
+      required: false
+    - id: 10
+      name: questions_or_notes
+      label: Questions or Notes
+      hint: Optional. Ask anything about the workshop content, prerequisites, or logistics.
       type: text
       options: []
       required: false

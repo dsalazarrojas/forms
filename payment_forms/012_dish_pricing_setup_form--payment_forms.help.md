@@ -1,29 +1,34 @@
 # Dish Pricing Setup Form - Help Guide
 ## Purpose
-The Dish Pricing Setup Form is a crucial tool for managing menu pricing and updates. This form collects and processes essential information for setting up and maintaining accurate menu prices.
-
+The Dish Pricing Setup Form is used by restaurant owners, kitchen managers, and front-of-house staff to record the selling price of a menu item and schedule when that price takes effect. It collects the dish name, the new price, the currency, the effective date, and any notes explaining why the price changed, so the menu stays accurate and pricing history is easy to track.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select your options for "Menu Items". Choose whether or not to include menu items in the pricing setup.
-2. Enter the effective price for the selected menu items.
-3. Choose from the available options for price updates (Update 1, Update 2, Update 3, Update 4, or Update 5).
-4. Select the update frequency (Daily, Weekly, Monthly, or Yearly).
-5. Set a price update date for the selected price updates.
-6. Choose a price update time (if applicable).
-7. Select the currency for the effective price (USD, EUR, GBP, AUD, or JPY).
-8. Provide a reason for the price update (optional, but recommended for tracking purposes).
-9. Describe the menu items (optional, but recommended for better understanding and reference).
+1. Enter the name of the dish exactly as it appears on the menu.
+2. Enter the new selling price as a number (no currency symbol).
+3. Choose what kind of price change this is.
+4. Pick the update frequency, if the price will recur or be reviewed.
+5. Set the date the new price takes effect.
+6. Set a time of day, if your venue needs one.
+7. Select the currency the price is quoted in.
+8. Add a short reason for the change, if useful for your records.
+9. Describe the dish briefly, if the menu has similar-sounding items.
+10. Review and submit.
 
 ## Field-by-Field Explanation
 
-* **Menu Items** (select_one): Choose whether or not to include menu items in the pricing setup. This field allows you to select "Yes" or "No" to indicate whether to include menu items.
-* **Effective Price** (number): Enter the effective price for the selected menu items. This is the price that will be applied to the menu.
-* **Price Updates** (select_one): Select from the available options (Update 1, Update 2, Update 3, Update 4, or Update 5) to choose the type of price update to be applied.
-* **Update Frequency** (select_one): Choose the update frequency for the selected price updates (Daily, Weekly, Monthly, or Yearly).
-* **Price Update Date** (date): Set a price update date for the selected price updates.
-* **Price Update Time** (time): Choose a price update time (if applicable).
-* **Currency** (select_one): Select the currency for the effective price (USD, EUR, GBP, AUD, or JPY).
-* **Price Update Reason** (text): Provide a reason for the price update (optional, but recommended for tracking purposes).
-* **Menu Items Description** (text): Describe the menu items (optional, but recommended for better understanding and reference).
+* **Menu Item Name** (text, required): Enter the exact name of the dish as it appears on the menu. Spelling matters here because the price will be matched to this name.
+* **Effective Price** (number, required): Enter the new selling price as a number, e.g. 12.50. Do not include the currency symbol — that is captured separately.
+* **Price Change Type** (select_one, required): Choose the reason the price is being set: New Dish Introduction, Ingredient Cost Change, Seasonal Menu Change, Promotion or Temporary Discount, or Routine Price Adjustment.
+* **Price Update Frequency** (select_one, optional): How often the price is reviewed or reapplied: Daily, Weekly, Monthly, Yearly, or One-Time. If this is a single price change, choose One-Time.
+* **Price Effective Date** (date, required): The date this new price takes effect. Backdated changes will update your pricing history; make sure the date matches when the price actually applies.
+* **Price Effective Time** (time, optional): The time of day the price takes effect, if your venue sells by daypart (for example, a lunch-to-dinner price switch).
+* **Currency** (select_one, required): The currency the price is quoted in: USD, EUR, GBP, AUD, or JPY.
+* **Price Update Reason** (text, optional): Notes explaining the change for your records, e.g. "supplier increase on seafood".
+* **Menu Item Description** (text, optional): A short description of the dish, useful when the menu has similar-sounding items that must not be confused.
+
+## Before publishing
+
+- **Currency and pricing accuracy:** the form stores the price as a plain number plus a currency selection. Decide before launch whether one currency is enough or whether multi-currency venues need a separate currency conversion step, and confirm the price field's rounding matches your point-of-sale system so the menu doesn't display conflicting amounts.
+- **Permission and workflow:** decide who is allowed to submit or change prices (owner, manager, or staff) and whether a second approval is required before a price goes live. The form does not include an approval step, so plan a review process outside the form if needed.
+- **Effective-date handling:** prices set with a future effective date will not change the live menu until that date. Make sure whoever processes submissions knows to apply the effective date rather than the submission date, or customers may be quoted the wrong price.
+- **Price history and promotions:** if promotional or temporary discount prices are stored here, confirm they expire correctly and do not permanently overwrite the base price in your menu records.

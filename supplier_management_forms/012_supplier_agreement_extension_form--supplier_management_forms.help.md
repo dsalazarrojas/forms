@@ -1,33 +1,34 @@
 # Supplier Agreement Extension Form - Help Guide
+
 ## Purpose
-The Supplier Agreement Extension Form is used to extend a supplier agreement, updating relevant information and providing a new extension date and other details. This form is essential for managing supplier contracts and maintaining accurate records.
+
+The Supplier Agreement Extension Form requests an extension of a supplier agreement before its current end date. It is filled out by the procurement or purchasing team member who manages the supplier account. The form records the supplier and contract details, the current contract status and end date, the requested new end date and the reason for extending, and the supplier contact's details.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide the supplier's details, including their name and ID.
-2. Confirm or reject the agreement, specifying whether to extend it.
-3. Enter the extension date and other relevant information.
-4. Enter the contract number and other details.
-5. Provide reasons for the extension, if applicable.
-6. Confirm the supplier's contact details, including email and phone number.
-7. Enter any additional notes or comments.
+1. Enter the supplier's name and ID, the contract number, and the contract's current end date and status.
+2. Set the requested new end date for the agreement.
+3. Explain why the agreement is being extended.
+4. Provide the supplier contact's name, phone number, and email.
+5. Add any notes for procurement, then submit.
 
 ## Field-by-Field Explanation
 
-* **Supplier** (`supplier`, `number`, required): Enter the supplier's ID number.
-* **Agreement** (`agreement`, `select_one`, required): Confirm whether to extend the agreement (Yes or No).
-* **Extension Date** (`extension_date`, `date`, optional): Enter the date to extend the agreement (if applicable).
-* **Contract Number** (`contract_number`, `text`, required): Enter the contract number.
-* **Reason** (`reason`, `text`, optional): Enter the reason for extension, if applicable.
-* **Supplier Name** (`supplier_name`, `select_multiple`, required): Select the supplier's name.
-* **Contract Status** (`contract_status`, `select_one`, optional): Choose the current contract status (Active or Inactive).
-* **Notes** (`notes`, `note`, optional): Enter any additional notes or comments.
-* **Email** (`email`, `email`, required): Enter the supplier's email address.
-* **Contact Number** (`contact_number`, `text`, required): Enter the supplier's contact phone number.
-* **Contact Person** (`contact_person`, `text`, required): Enter the contact person's name.
-* **Contract End Date** (`contract_end_date`, `date`, required): Enter the contract end date.
-* **Supplier ID** (`supplier_id`, `number`, required): Enter the supplier's ID number.
-* **Reason** (`reason`, `text`, optional): Enter any additional reason, if applicable.
-* **Contract Number** (`contract_number`, `text`, optional): Enter the contract number (if required).
-* **Notes** (`notes`, `note`, optional): Enter any additional notes, if applicable.
+* **Supplier Name** (required): The name of the supplier.
+* **Supplier ID** (required): The supplier's account or ID number.
+* **Contract Number** (required): The number on the current contract.
+* **Current End Date** (required): The current end date of the agreement.
+* **Contract Status** (required): The current status of the contract (active, expiring soon, or expired).
+* **Requested New End Date** (required): The new end date after the extension.
+* **Reason for Extension** (required): Why the agreement is being extended.
+* **Contact Person** (required): The name of the supplier's contact.
+* **Contact Number** (required): The phone number for the contact.
+* **Contact Email** (required): The email address for the contact.
+* **Additional Notes** (optional): Anything else procurement should know about this request.
+
+## Before Publishing
+
+- Extending an agreement can change legal and commercial terms. Confirm who has authority to approve extensions and what approval workflow sits behind this form — the form is a request, not the approval itself.
+- Make sure the current and requested end dates line up with your contract-management system, and consider validating that the requested new end date is later than the current one.
+- If the extension changes pricing or service terms, capture those changes in a separate amendment and link or attach it rather than relying on this form alone.
+- Supplier contact details can be personal data; keep access to submissions restricted to the procurement team.

@@ -1,186 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: lease_extension_amendment_approval_form
+    title: Lease Extension Amendment Approval Form
     pages:
     - id: 1
-      name: landlord_details
-      label: Landlord Details
-      hint: null
+      name: landlord_name
+      label: Landlord Name
+      hint: Full legal name of the landlord or management company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: tenant_details
-      label: Tenant Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: extension_request
-      label: Lease Extension Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: lease_start_date
-      label: Lease Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: lease_end_date
-      label: Lease End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: reason_for_extension
-      label: Reason For Extension
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: approved_by
-      label: Approved By
-      hint: null
-      type: select_one
-      options:
-      - Administrator
-      - Manager
-      - Landlord
-      required: false
-    - id: 8
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: Email
-      hint: null
+      name: landlord_email
+      label: Landlord Email
+      hint: Email for approval correspondence. Leave blank if the landlord will sign in person.
       type: email
       options: []
       required: false
-    - id: 11
-      name: phone
-      label: Phone
-      hint: null
+    - id: 3
+      name: tenant_name
+      label: Tenant Name
+      hint: Full legal name of the tenant requesting the extension.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: address
-      label: Address
-      hint: null
+      required: true
+    - id: 4
+      name: tenant_email
+      label: Tenant Email
+      hint: Email where approval outcome will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: property_address
+      label: Property Address
+      hint: Street address and unit number of the leased premises.
       type: text
+      options: []
+      required: true
+    - id: 6
+      name: original_lease_start
+      label: Original Lease Start Date
+      hint: Start date of the current lease agreement.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: original_lease_end
+      label: Original Lease End Date
+      hint: End date of the current lease before extension.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: extension_length
+      label: Requested Extension Length
+      hint: Select the length of the requested extension.
+      type: select_one
+      options:
+      - 1 Month
+      - 3 Months
+      - 6 Months
+      - 12 Months
+      - Other (specify in notes)
+      required: true
+    - id: 9
+      name: new_lease_end_date
+      label: Proposed New End Date
+      hint: The new lease end date if the extension is approved.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: reason_for_extension
+      label: Reason for Extension
+      hint: Briefly explain why the extension is requested.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: rent_terms
+      label: Rent Terms During Extension
+      hint: Will rent stay the same, increase, or change? Describe the agreed terms.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: rent_amount
+      label: Monthly Rent Amount
+      hint: Enter the monthly rent for the extension period in your local currency.
+      type: number
       options: []
       required: false
     - id: 13
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
+      name: approval_status
+      label: Approval Status
+      hint: For approver use only — current status of this request.
+      type: select_one
+      options:
+      - Pending Review
+      - Approved
+      - Approved with Conditions
+      - Denied
       required: false
     - id: 14
-      name: state
-      label: State
-      hint: null
+      name: approved_by
+      label: Approved By
+      hint: Name and title of the person authorizing the decision.
       type: text
       options: []
       required: false
     - id: 15
-      name: zip
-      label: Zip
-      hint: null
-      type: text
+      name: approval_date
+      label: Approval Date
+      hint: Date the decision was made.
+      type: date
       options: []
       required: false
     - id: 16
-      name: country
-      label: Country
-      hint: null
+      name: tenant_signature
+      label: Tenant Signature
+      hint: Type your full legal name to sign this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: lease_length
-      label: Lease Length
-      hint: null
-      type: number
+      name: landlord_signature
+      label: Landlord Signature
+      hint: Landlord types full legal name here when approving. Leave blank until approved.
+      type: text
       options: []
       required: false
     - id: 18
-      name: extension_length
-      label: Extension Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: rent_amount
-      label: Rent Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: approved_by_title
-      label: Approved By Title
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any conditions, amendments, or comments related to the extension.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: approval_date_title
-      label: Approval Date Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: reason_for_extension_title
-      label: Reason For Extension Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: tenant_signature
-      label: Tenant Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: landlord_signature
-      label: Landlord Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: approval_status
-      label: Approval Status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Pending
-      - Denied
       required: false

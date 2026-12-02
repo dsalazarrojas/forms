@@ -1,184 +1,90 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: mini-golf-hole-design-submission
+    title: Mini Golf Hole Design Submission
     pages:
     - id: 1
-      name: form_control
-      label: Mini Golf Submission
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: name
+      name: designer_name
       label: Your Name
-      hint: null
+      hint: The designer name that will be credited if your hole is selected.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send contest updates, questions, and results.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Only used if we need to reach you quickly about your design.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: hole_name
+      label: Hole Name
+      hint: A short, memorable name for your hole, such as "Windmill Lagoon".
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: course_ideas
-      label: Course Ideas
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: design_category
+      label: Design Category
+      hint: The style your hole fits best.
+      type: select_one
+      options:
+      - Classic
+      - Themed
+      - Water Feature
+      - Other
+      required: true
     - id: 6
-      name: sketches
-      label: Sketches
-      hint: null
+      name: design_description
+      label: Design Description
+      hint: 'What the hole looks like and how it plays: layout, obstacles, theme, and your suggested par.'
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: description
-      label: Description
-      hint: null
+      name: playing_rules
+      label: Playing Rules
+      hint: Any special rules for your hole. Leave blank if standard putting rules apply.
       type: text
       options: []
       required: false
     - id: 8
-      name: rules
-      label: Mini Golf Rules
-      hint: null
+      name: sketch_link
+      label: Sketch or Diagram Link
+      hint: A link to your hand-drawn or digital sketch, hosted anywhere judges can open it.
       type: text
       options: []
       required: false
     - id: 9
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
+      name: video_link
+      label: Video Walkthrough Link
+      hint: A link to a short video showing or explaining the hole in action.
+      type: text
       options: []
       required: false
     - id: 10
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: image_url
-      label: Image URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: video_url
-      label: Video URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Theme
-      - Water Park
-      - Theme Park
-      - Other
-      required: false
-    - id: 14
-      name: submission_date_time
-      label: Submission Date/Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submission_file
-      label: Submission File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submission_attachment
-      label: Submission Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submission_image
-      label: Submission Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submission_video
-      label: Submission Video
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: submission_audio
-      label: Submission Audio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submission_3d_model
-      label: 3D Model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submission_file_2
-      label: Submission File 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submission_audio_2
-      label: Submission Audio 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submission_video_2
-      label: Submission Video 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submission_image_2
-      label: Submission Image 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submission_description
-      label: Submission Description
-      hint: null
+      name: model_3d_link
+      label: 3D Model Link
+      hint: A link to a 3D model of your design, if you made one.
       type: text
       options: []
       required: false

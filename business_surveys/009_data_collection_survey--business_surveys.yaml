@@ -1,203 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: Data Collection Survey
+    title: Business Contact Data Collection Survey
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: introduction
+      label: Thank you for taking a moment to share your business contact details. We use this information to keep our records current, personalize our communications, and understand the businesses we work with.
+      hint: Please provide accurate details so we can reach you. Any field marked optional can be skipped.
+      type: note
+      options: []
+      required: true
+    - id: 2
+      name: full_name
+      label: Full name
+      hint: Your first and last name.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true
     - id: 3
       name: company
-      label: Company
-      hint: null
+      label: Company or organization
+      hint: The business you represent.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: job_title
+      label: Job title
+      hint: Optional. Your role within the company.
       type: text
       options: []
       required: false
-    - id: 4
-      name: select_one_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Business
-      - Feedback
-      required: false
     - id: 5
-      name: select_multiple_tags
-      label: Tags
-      hint: null
-      type: select_multiple
-      options:
-      - Marketing
-      - Sales
-      - Support
-      required: false
+      name: business_email
+      label: Business email
+      hint: Use a work email address where we can reliably reach you.
+      type: email
+      options: []
+      required: true
     - id: 6
-      name: note
-      label: Description
-      hint: null
-      type: note
+      name: phone_number
+      label: Phone number
+      hint: Optional. Include your country code if you are outside the United States.
+      type: text
       options: []
       required: false
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: industry
+      label: Industry
+      hint: The industry your company operates in.
+      type: select_one
+      options:
+      - Technology
+      - Retail
+      - Manufacturing
+      - Healthcare
+      - Finance
+      - Education
+      - Construction
+      - Other
+      required: true
     - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: company_size
+      label: Company size
+      hint: Optional. Approximate number of employees.
+      type: select_one
+      options:
+      - 1-10 employees
+      - 11-50 employees
+      - 51-200 employees
+      - 201-1,000 employees
+      - More than 1,000 employees
+      - Not sure
       required: false
     - id: 9
-      name: decimal
-      label: Salary
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: country_region
+      label: Country or region
+      hint: Where your company is based.
+      type: select_one
+      options:
+      - United States
+      - Canada
+      - United Kingdom
+      - European Union
+      - Latin America
+      - Asia-Pacific
+      - Other
+      required: true
     - id: 10
-      name: integer
-      label: Number
-      hint: null
-      type: number
-      options: []
+      name: purchasing_role
+      label: What best describes your role in purchasing decisions?
+      hint: Optional. Helps us send the right kind of information.
+      type: select_one
+      options:
+      - Decision maker
+      - Influencer
+      - End user
+      - Not involved
       required: false
     - id: 11
-      name: select_one_status
-      label: Status
-      hint: null
+      name: consent_to_contact
+      label: May we store your details and contact you about our products and services?
+      hint: Your details are only used for the purpose described. You can unsubscribe or ask us to delete them at any time.
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Rejected
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: select_multiple_languages
-      label: Languages
-      hint: null
-      type: select_multiple
-      options:
-      - English
-      - Spanish
-      - French
-      required: false
-    - id: 13
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: decimal
-      label: Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: select_multiple_education
-      label: Education
-      hint: null
-      type: select_multiple
-      options:
-      - High School Diploma
-      - College
-      - University
-      required: false
-    - id: 16
-      name: select_one_country
-      label: Country
-      hint: null
-      type: select_one
-      options:
-      - USA
-      - Canada
-      - UK
-      required: false
-    - id: 17
-      name: select_multiple_hobbies
-      label: Hobbies
-      hint: null
-      type: select_multiple
-      options:
-      - Reading
-      - Sports
-      - Traveling
-      required: false
-    - id: 18
-      name: date
-      label: Birthday
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: time
-      label: Time
-      hint: null
+      name: preferred_contact_time
+      label: Preferred time to be contacted
+      hint: Optional. Only applies if you agreed to be contacted.
       type: time
       options: []
       required: false
-    - id: 20
-      name: select_one_gender
-      label: Gender
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
-      - Other
-      required: false
-    - id: 21
-      name: phone
-      label: Mobile
-      hint: null
+    - id: 13
+      name: additional_info
+      label: Anything else you would like us to know?
+      hint: Optional. For example, a preferred topic, a current project, or a request.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: integer
-      label: Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: decimal
-      label: Height
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: date
-      label: Anniversary
-      hint: null
-      type: date
       options: []
       required: false

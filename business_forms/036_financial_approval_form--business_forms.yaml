@@ -1,67 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: financial_approval_form
+    title: Financial Approval Request
     pages:
     - id: 1
-      name: financial_approval_form_page_1
-      label: first_page
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: budget_request_form
-      label: budget_request
-      hint: null
+      name: requester_email
+      label: Requester Email
+      hint: Enter your work email address
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Enter your department or cost center
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: request_type
+      label: Type of Request
+      hint: Select the type of financial request
       type: select_one
       options:
-      - Expense Reimbursement
-      - Funding Allocation
-      - Budget Request
-      required: false
-    - id: 3
-      name: budget_request_amount
-      label: request_amount
-      hint: null
+      - Budget allocation
+      - Expense reimbursement
+      - Purchase approval
+      - Funding request
+      required: true
+    - id: 5
+      name: request_amount
+      label: Amount Requested
+      hint: Enter the amount in your local currency, e.g., 1500.00
       type: number
       options: []
+      required: true
+    - id: 6
+      name: currency
+      label: Currency
+      hint: Select the currency for this request
+      type: select_one
+      options:
+      - USD
+      - EUR
+      - GBP
+      - Other
       required: false
-    - id: 4
-      name: expense_reimbursement_form
-      label: expense_reimbursement
-      hint: null
+    - id: 7
+      name: justification
+      label: Purpose and Justification
+      hint: Explain why this funding is needed and how it will be used
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: expense_category
+      label: Expense Category
+      hint: Select the category that best fits this expense
       type: select_multiple
       options:
-      - Travel Reimbursement
-      - Food Reimbursement
-      - Miscellaneous Reimbursement
+      - Travel
+      - Equipment or supplies
+      - Services or consulting
+      - Marketing
+      - Training or development
+      - Other
       required: false
-    - id: 5
-      name: approval_date
-      label: approval_date
-      hint: null
+    - id: 9
+      name: needed_by_date
+      label: Needed By Date
+      hint: When do you need the funds or approval?
       type: date
       options: []
       required: false
-    - id: 6
-      name: approval_time
-      label: approval_time
-      hint: null
-      type: time
+    - id: 10
+      name: supporting_notes
+      label: Supporting Notes
+      hint: Add any additional context, invoice numbers, or references
+      type: text
       options: []
       required: false
-    - id: 7
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+    - id: 11
+      name: manager_name
+      label: Manager or Approver Name
+      hint: Enter the name of the manager who should review this request
+      type: text
       options: []
       required: false

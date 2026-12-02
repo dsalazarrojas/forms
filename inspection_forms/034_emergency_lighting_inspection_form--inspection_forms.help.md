@@ -1,44 +1,46 @@
-# emergency_lighting_inspection_form - Help Guide
+# Emergency Lighting Inspection - Help Guide
 ## Purpose
-The emergency lighting inspection form is designed to document the status of emergency lighting systems within a building or facility. This form helps identify any potential defects or deficiencies in the systems and ensures that they are functioning correctly.
+This form records a periodic inspection of a building's emergency lighting
+and exit signs. It is used by facilities staff, maintenance teams, or a
+contracted inspector. It captures the types of emergency lighting present,
+the condition of each system, whether exit signs and emergency lights work
+when tested, any defects found, and the overall inspection result, and the
+completed form serves as a record that testing and maintenance were carried
+out.
 
 ## How To Complete This Form
-1. Select the relevant options for each field based on the actual status of the emergency lighting systems.
-2. Ensure that all fields are completed accurately and thoroughly.
-3. Sign and date the form to confirm that the inspection has been conducted.
+1. Enter the facility name, the inspection date, and the inspector's name.
+2. Select every type of emergency lighting present in the facility.
+3. Test each item and choose Pass, Fail, or Needs attention for the visual check, exit signs, emergency lights, and battery condition. Be honest — a Fail or Needs attention is expected when work is outstanding.
+4. Fill in the optional checks (charger indicator, exit paths, monthly and annual tests) only if they apply to this facility.
+5. Note any defects and whether corrective action is required.
+6. Type your full name as the signature and set the overall Inspection Result before submitting.
 
 ## Field-by-Field Explanation
-* **emergency_lighting_inspection_form** (`emergency_lighting_inspection_form`, select_one, required): Select the overall status of the emergency lighting system (Yes/No).
-* **emergency_lighting_type** (`emergency_lighting_type`, select_multiple, optional): Indicate the type of emergency lighting system(s) installed (e.g., LED, fluorescent, incandescent).
-* **installed_lighting_systems** (`installed_lighting_systems`, select_multiple, optional): List the emergency lighting systems currently installed (e.g., exit signs, stairwell lighting, etc.).
-* **emergency_lighting_systems** (`emergency_lighting_systems`, select_multiple, optional): Indicate whether the emergency lighting system is functional (Yes/No).
-* **installed_lighting_systems_1** (`installed_lighting_systems_1`, select_multiple, optional): List additional emergency lighting systems installed (e.g., backup power systems).
-* **emergency_exit_paths** (`emergency_exit_paths`, select_one, optional): Indicate the status of emergency exit paths (Yes/No).
-* **emergency_exit_paths_1** (`emergency_exit_paths_1`, select_one, optional): Indicate the status of additional emergency exit paths.
-* **emergency_exit_paths_2** (`emergency_exit_paths_2`, select_one, optional): Indicate the status of further emergency exit paths.
-* **emergency_exit_paths_3** (`emergency_exit_paths_3`, select_one, optional): Indicate the status of more emergency exit paths.
-* **emergency_exit_paths_4** (`emergency_exit_paths_4`, select_one, optional): Indicate the status of even more emergency exit paths.
-* **exit_signs** (`exit_signs`, select_multiple, optional): Indicate the status of exit signs (Yes/No).
-* **exit_signs_1** (`exit_signs_1`, select_multiple, optional): List additional exit signs.
-* **exit_signs_2** (`exit_signs_2`, select_multiple, optional): Indicate the status of further exit signs.
-* **emergency_exit_paths_5** (`emergency_exit_paths_5`, select_one, optional): Indicate the status of even more emergency exit paths.
-* **electrical_systems** (`electrical_systems`, select_multiple, optional): Indicate the status of electrical systems powering the emergency lighting (Yes/No).
-* **electrical_systems_1** (`electrical_systems_1`, select_multiple, optional): List additional electrical systems powering the emergency lighting.
-* **electrical_systems_2** (`electrical_systems_2`, select_multiple, optional): Indicate the status of further electrical systems powering the emergency lighting.
-* **emergency_lighting_inspection_form_1** (`emergency_lighting_inspection_form_1`, select_multiple, optional): Indicate the status of this inspection form.
-* **inspection_date** (`inspection_date`, date, optional): Date of inspection (not required, but recommended).
-* **inspector_comments** (`inspector_comments`, select_multiple, optional): Add any additional comments or notes from the inspector.
-* **inspector_signature** (`inspector_signature`, text, optional): Sign and date the form to confirm that the inspection has been conducted.
-* **emergency_inspection_form_version** (`emergency_inspection_form_version`, text, optional): Version of the inspection form used.
-* **form_completed_by** (`form_completed_by`, text, optional): Name and title of the person completing the form.
-* **emergency_inspection_status** (`emergency_inspection_status`, text, optional): Status of the emergency lighting inspection (e.g., passed, failed, pending).
-* **inspection_date** (`inspection_date`, date, optional): Date of inspection (not required, but recommended).
-* **inspector_signature** (`inspector_signature`, text, optional): Sign and date the form to confirm that the inspection has been conducted.
-* **form_completed_by** (`form_completed_by`, text, optional): Name and title of the person completing the form.
-* **emergency_inspection_status** (`emergency_inspection_status`, text, optional): Status of the emergency lighting inspection (e.g., passed, failed, pending).
+- **Facility Name**: The building or site being inspected.
+- **Inspection Date**: The date the inspection was carried out.
+- **Inspector Name**: Who performed the inspection.
+- **Emergency Lighting Types Present**: The kinds of emergency lighting installed, chosen from the list.
+- **Visual Condition Check**: Whether the units are intact, securely mounted, and reasonably clean.
+- **Exit Signs Illuminate Correctly**: Whether exit signs light up and are clearly visible on the escape routes.
+- **Emergency Lights Illuminate Correctly**: Whether the luminaires activate and illuminate the routes when tested.
+- **Battery Condition**: Whether batteries hold charge for the full test period.
+- **Charger Indicator Light Functioning**: The state of each unit's charger indicator, if it has one.
+- **Emergency Exit Paths Clear**: Whether escape routes are unobstructed.
+- **Monthly Functional Test Completed**: Whether the routine monthly test was done.
+- **Annual Duration Test Completed**: Whether the full-duration annual test was done by qualified personnel.
+- **Defects Identified**: Description and location of anything that failed.
+- **Corrective Action Required**: Whether fixes are needed before the next inspection.
+- **Inspector Signature**: The inspector's confirmation that the record is accurate.
+- **Inspection Result**: Overall outcome — Pass, Pass with conditions, or Fail.
 
-## Tips
-* Ensure that all fields are completed accurately and thoroughly.
-* Sign and date the form to confirm that the inspection has been conducted.
-* Review the form for any errors or discrepancies before submitting it.
-* Keep a copy of the form for reference and record-keeping purposes.
+## Before publishing
+Emergency lighting is a fire-safety requirement, and inspection records are
+often audited by fire marshals, insurers, or regulators. Before you publish
+this form, check with your compliance or facilities team that the checklist
+matches the code or standard you are inspected against, such as NFPA 101
+(Life Safety Code) or local equivalents. A completed form is evidence of
+inspection, not proof of compliance on its own: failed systems must still be
+corrected and re-tested, and formal tests such as the annual duration test
+should be carried out by qualified personnel. Keep completed records for the
+retention period your jurisdiction requires.

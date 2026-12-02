@@ -5,67 +5,68 @@ inputSchema:
     pages:
     - id: 1
       name: shift_coverage
-      label: Shift coverage
-      hint: null
+      label: Shift Coverage
+      hint: Describe how the support desk is staffed during this schedule, for example 24/7 rotation, business hours only, or overnight coverage.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: defined_period
-      label: Defined period
-      hint: null
+      label: Schedule Period
+      hint: Select how long this schedule covers. Pick "Custom" if you will enter specific dates below.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Custom
       required: true
     - id: 3
       name: team_members
-      label: Team members
-      hint: null
+      label: Number of Team Members
+      hint: Enter how many people are scheduled to cover support during this period.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: start_date
-      label: Start date
-      hint: null
+      label: Start Date
+      hint: Select the first date of the schedule period.
       type: date
       options: []
       required: false
     - id: 5
       name: end_date
-      label: End date
-      hint: null
+      label: End Date
+      hint: Select the last date of the schedule period. It should be on or after the start date.
       type: date
       options: []
       required: false
     - id: 6
       name: start_time
-      label: Start time
-      hint: null
+      label: Daily Start Time
+      hint: Select the time the support window begins each scheduled day.
       type: time
       options: []
       required: false
     - id: 7
       name: end_time
-      label: End time
-      hint: null
+      label: Daily End Time
+      hint: Select the time the support window ends each scheduled day.
       type: time
       options: []
       required: false
     - id: 8
       name: shift_notes
-      label: Shift notes
-      hint: null
+      label: Shift Notes
+      hint: Optional. Add any details the team should know, such as on-call rotations, holidays, or coverage gaps.
       type: text
       options: []
       required: false
     - id: 9
       name: contact_details
-      label: Contact details
-      hint: null
+      label: Contact Details
+      hint: Enter the primary contact for this schedule, such as a team lead's name, email, or extension.
       type: text
       options: []
       required: false

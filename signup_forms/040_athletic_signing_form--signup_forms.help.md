@@ -1,6 +1,6 @@
 # Athletic Signing Form - Help Guide
 ## Purpose
-The Athletic Signing Form is used to gather essential information from athletes and their parents or guardians to ensure a smooth and safe participation experience.
+The Athletic Signing Form collects the roster, contact, emergency, and medical details a school or club needs before an athlete joins a team. High school athletic departments, coaches, and club administrators use it to register student-athletes for a season and gather the parent or guardian consent that most programs require. It captures everything from grade level and sport to insurance and physician information, plus the risk acknowledgments and signatures that must be on file before an athlete can practice or compete.
 
 ## How To Complete This Form
 1. Review the form carefully to ensure you're providing accurate and up-to-date information.
@@ -43,3 +43,9 @@ The Athletic Signing Form is used to gather essential information from athletes 
 * **Athlete Signature** (`athlete_signature`, text, required): Sign your name with your full name.
 * **Parent or Guardian Signature** (`parent_guardian_signature`, text, required): Sign your name as your parent or guardian.
 * **Signature Date** (`signature_date`, date, required): Enter the date of your signature.
+
+## Before Publishing
+- **Parent or guardian consent for minors**: Most athletes filling this out are under 18. Confirm whether your league, school district, or state athletic association requires a parent or guardian signature alongside the athlete's, and keep the signed copy on file before the athlete is allowed to practice or compete.
+- **Medical information is sensitive**: This form collects health details such as conditions, medications, insurance, and physician contact. Store completed forms in an access-restricted location that meets your student-privacy obligations, and limit who can view the medical fields. Never publish or share this data.
+- **Verify the physical and clearance step**: Confirm the medical clearance requirement matches your program's actual policy — many schools require a physician-signed physical within the past 12 months. The "Medical Clearance Status" field should be completed by an authorized staff member or medical provider, not self-reported by the athlete or family.
+- **Customize program-specific policies**: Point the code of conduct, sportsmanship, media release, and assumption-of-risk statements at your actual handbook or league rules, and have legal counsel review the risk and medical-treatment wording for your state before publishing.

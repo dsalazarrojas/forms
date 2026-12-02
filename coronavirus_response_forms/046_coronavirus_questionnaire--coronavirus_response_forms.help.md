@@ -1,51 +1,31 @@
-# coronavirus_questionnaire - Help Guide
+# COVID-19 Screening Questionnaire - Help Guide
 ## Purpose
-The "coronavirus_questionnaire" form is designed to gather information about an individual's exposure to potential COVID-19 risks. It is used to identify people who may be at risk of infection or have been infected.
+The COVID-19 Screening Questionnaire collects self-reported information about potential exposure to COVID-19 from people entering a workplace, event, or facility. The person completing it reports any current symptoms, recent close contact with a confirmed case, recent international travel, and public places visited. The responses help the organization decide on next steps, such as asking the person to follow up with their supervisor or with official public health guidance. This form is a screening tool and does not provide a diagnosis or medical advice.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Click on the first page and select 'Have you been in any of the following places?'
-2. Choose all the places where you have been in the last month from the provided options (airport, store, restaurant, public event)
-3. Click on the next page and select the symptoms you have experienced in the last month
-4. Choose all the symptoms you have experienced from the provided options (fever, sore throat, headache)
-5. If you have traveled to any foreign countries in the last month, enter the name of the country or countries you have visited
-6. If you have had close contact with any confirmed cases, enter 'True' or 'False'
-7. If you have attended any public events in the last month, enter the name of the event
+1. Enter your full name, email, and an optional phone number.
+2. Select any symptoms you are currently experiencing, or "None of the above".
+3. Answer whether you have had close contact with a confirmed case or traveled internationally in the last 14 days.
+4. Optionally note which public places you have visited and any travel details.
+5. Enter today's date as the screening date and submit.
 
 ## Field-by-Field Explanation
-
-### Have you been in any of the following places?
-* **Have you been in any of the following places?** (`have_you_been_in_any_of_the_following_places`, `select_multiple`, required: false)
-	+ This question asks if you have visited any of the places listed, such as airports, stores, restaurants, or public events, in the last month.
-* **Have you had any of the following symptoms?**
-* **Have you traveled to any foreign countries?**
-* **Have you had close contact with any confirmed cases?**
-* **Have you had close contact with any confirmed cases?**
-* **Have you been in any public events?**
-* **Have you traveled to any foreign countries?**
-
-### Have you had any of the following symptoms?
-* **Have you had any of the following symptoms?** (`have_you_had_any_of_the_following_symptoms`, `select_multiple`, required: false)
-	+ This question asks if you have experienced any of the symptoms listed, such as fever, sore throat, or headache, in the last month.
-
-### Have you traveled to any foreign countries?
-* **Have you traveled to any foreign countries?** (`have_you_traveled_to_any_foreign_countries`, `text`, required: false)
-	+ This question asks for the name of any foreign countries you have visited in the last month.
-
-### Have you had close contact with any confirmed cases?
-* **Have you had close contact with any confirmed cases?** (`have_you_had_close_contact_with_any_confirmed_cases`, `text`, required: false)
-	+ This question asks if you have had close contact with anyone who has been confirmed to have COVID-19.
-
-### Have you had close contact with any confirmed cases?
-* **Have you had close contact with any confirmed cases?** (`have_you_had_close_contact_with_any_confirmed_cases_2`, `select_one`, required: false)
-	+ This question asks if you have had close contact with anyone who has been confirmed to have COVID-19, and you can choose between 'True' or 'False'.
-
-### Have you been in any public events?
-* **Have you been in any public events?** (`have_you_been_in_any_public_event`, `text`, required: false)
-	+ This question asks for the name of any public events you have attended in the last month.
+* **Full Name** (`full_name`, text, required): Enter your full name.
+* **Email Address** (`contact_email`, email, required): Where we can reach you about your responses.
+* **Phone Number** (`phone`, text, optional): A number in case we need to contact you quickly.
+* **Which Symptoms Are You Currently Experiencing?** (`current_symptoms`, select multiple, required): Select all symptoms you have right now, or "None of the above".
+* **Close Contact With a Confirmed Case in the Last 14 Days** (`recent_covid_exposure`, select, required): Answer yes if you have had close contact with someone who tested positive for COVID-19 in the last two weeks.
+* **International Travel in the Last 14 Days** (`recent_travel`, select, required): Answer yes if you have traveled internationally in the last two weeks.
+* **Travel Details** (`travel_details`, text, optional): If you traveled, list the countries or places you visited.
+* **Public Places Visited in the Last 14 Days** (`visited_public_places`, select multiple, optional): Select the public places you have visited recently, if any.
+* **Screening Date** (`screening_date`, date, required): Enter the date you are completing this questionnaire.
+* **Additional Notes** (`notes`, text, optional): Anything else you want to report to the screening team.
 
 ## Tips
-* Please answer the questions truthfully and to the best of your ability.
-* If you are unsure about any of the questions, please select 'Don't know' or 'Not sure'.
-* If you have any doubts or questions, please contact your healthcare provider or relevant authorities.
+* Answer truthfully and to the best of your knowledge; the accuracy of the screening depends on your responses.
+* If you have symptoms and need guidance on testing or care, contact your healthcare provider or follow official public health guidance in your area.
+* This form does not replace medical advice - if you feel unwell, seek proper care.
+* If you are unsure whether an experience counts as close contact, report it and let the screening team follow up.
+
+## Before publishing
+Before you publish this form, confirm with your organization or public health authority that a self-reported questionnaire is the appropriate screening method for your setting, and keep the symptom list and the 14-day windows aligned with current official guidance in your region. This form collects health-related personal data - treat responses as confidential, restrict who can view them, and comply with your local data protection rules. Do not use the results to make medical decisions or to claim that someone is free of infection; state clearly that a completed form does not confirm a person is healthy. Tell respondents what happens after they submit and who will review their answers.

@@ -1,114 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: drama_club_audition_form
+    title: Drama Club Audition Form
     pages:
     - id: 1
-      name: name
+      name: full_name
       label: Full Name
-      hint: null
+      hint: Enter your full name as it appears on your school or photo ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: age
       label: Age
-      hint: null
+      hint: Enter your age in years.
       type: number
       options: []
       required: false
     - id: 3
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Enter an email where the drama club can reach you about auditions.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter a phone number where you can be reached, or leave blank if you prefer email.
       type: text
       options: []
       required: false
     - id: 5
       name: performance_experience
       label: Performance Experience
-      hint: null
+      hint: Select the level that best describes your prior performance background.
       type: select_one
       options:
       - High School Drama
       - Community Theater
-      - College/University Theater
+      - College or University Theater
       - Professional Theater Company
-      required: false
+      - No Prior Experience
+      required: true
     - id: 6
       name: availability_date
-      label: Availability Date
-      hint: null
+      label: Audition Availability Date
+      hint: Select the date you are available to audition.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: availability_time
-      label: Availability Time
-      hint: null
+      label: Audition Availability Time
+      hint: Select the time you are available on that date.
       type: time
       options: []
-      required: false
+      required: true
     - id: 8
       name: drama_type
-      label: Drama Type
-      hint: null
+      label: Preferred Roles or Genres
+      hint: Select the genres you would most like to be considered for.
       type: select_multiple
       options:
       - Drama
       - Comedy
       - Musical
+      - Improvisation
+      - Other
       required: false
     - id: 9
       name: conflict_date
-      label: Conflict Date
-      hint: null
+      label: Scheduling Conflict Date
+      hint: If you have a known conflict with rehearsals, enter the date here. Leave blank if none.
       type: date
       options: []
       required: false
     - id: 10
-      name: conflict_time
-      label: Conflict Time
-      hint: null
-      type: time
+      name: conflict_details
+      label: Conflict Details
+      hint: Briefly describe any scheduling conflicts or time restrictions.
+      type: text
       options: []
       required: false
     - id: 11
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: audition_notes
+      label: Additional Notes for Audition Panel
+      hint: Share anything else the panel should know, such as special skills or accessibility needs.
+      type: text
       options: []
       required: false
     - id: 12
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      name: guardian_consent
+      label: Guardian Consent for Auditions Under 18
+      hint: If you are under 18, confirm a parent or guardian has approved your audition.
       type: select_one
       options:
-      - chatjimmy
-      - johndoe
-      - janedoe
-      - other
-      required: false
-    - id: 13
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
+      - I am 18 or older
+      - I have guardian approval to audition
       required: false

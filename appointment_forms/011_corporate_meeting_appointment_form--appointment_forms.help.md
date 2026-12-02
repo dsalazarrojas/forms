@@ -1,33 +1,30 @@
-# corporate_meeting_appointment_form - Help Guide
+# Corporate Meeting Appointment Request - Help Guide
+
 ## Purpose
-The corporate meeting appointment form is used for scheduling corporate meetings. It's intended for meetings between staff members and stakeholders within the organization.
+This form schedules corporate meetings by capturing organizer details, topic, date and time, location, attendee list, and any setup needs. It is used by staff organizers, attendees, and office coordinators to align calendars and reserve resources.
 
 ## How To Complete This Form
-1.  Enter the meeting topic in the "Meeting Topic" field.
-2.  Select a meeting date in the "Meeting Date" field.
-3.  Enter the meeting start time in the "Start Time" field.
-4.  Indicate the duration of the meeting in the "Meeting Duration" field.
-5.  Enter the meeting end time in the "End Time" field.
-6.  Provide the meeting location in the "Meeting Location" field.
-7.  Specify any meeting preferences in the "Meeting Preferences" field.
-8.  Indicate if staff members are invited by selecting "Yes" or "No" in the "Attendees" field.
+1. Enter your name and work email as the organizer.
+2. Provide a clear meeting topic and select the date, start time, and end time.
+3. Enter the location including room or video link.
+4. List required attendees by name and email so invites reach the right people.
+5. Add an agenda and any catering or equipment needs before submitting.
 
 ## Field-by-Field Explanation
+* **Requester Full Name** (`requester_name`, text, required): Organizer's legal name.
+* **Requester Email Address** (`requester_email`, email, required): For confirmations and calendar invites.
+* **Meeting Topic** (`meeting_topic`, text, required): Short purpose or title.
+* **Meeting Date** (`meeting_date`, date, required): Requested calendar date.
+* **Start Time** (`start_time`, time, required): When the meeting begins.
+* **End Time** (`end_time`, time, required): When the meeting ends.
+* **Meeting Location** (`meeting_location`, text, required): Physical room or video conference link.
+* **Attendees** (`attendees`, text, required): Names and emails of required participants.
+* **Meeting Agenda or Notes** (`meeting_agenda`, text, optional): Agenda items or links to pre-reads.
+* **Catering or Equipment Needs** (`catering_or_equipment`, text, optional): Food, AV, or room setup notes.
 
-*   **Meeting Topic**: Enter a brief summary of the meeting's objective.
-*   **Meeting Date**: Select the date on which the meeting is to be held.
-*   **Meeting Time**: Enter the start time of the meeting.
-*   **Meeting Duration**: Indicate the duration of the meeting in minutes or hours.
-*   **Meeting Location**: Enter the location of the meeting (e.g., conference room, office, or external site).
-*   **Meeting Preferences**: Specify any special preferences or requirements for the meeting (e.g., catering, equipment).
-*   **Attendees**: Select "Yes" if staff members are invited, "No" otherwise.
-*   **Start Time**: Enter the start time of the meeting.
-*   **End Time**: Enter the end time of the meeting.
-*   **Meeting Notes**: Provide a brief description or notes about the meeting.
+## Before publishing
+Confirm that date and time handling matches your organization's time zone and calendar system, and that location options reflect actual room availability. This form requests a meeting but does not itself reserve a room or send invites until connected to your scheduling system — integrate with your calendar or facilities booking before going live. Define who approves or confirms requests.
 
 ## Tips
-- Make sure to include all required fields.
-- Enter the meeting duration in minutes or hours.
-- If no attendees are invited, select "No" for the "Attendees" field.
-
-Note: This document is a guide for users, not an exhaustive guide for form creators or implementers. The fields are explained to ensure that end-users understand their purpose and use the form correctly.
+* Keep the topic actionable so attendees know the expected outcome.
+* Include agenda links ahead of time to reduce meeting duration.

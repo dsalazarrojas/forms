@@ -1,35 +1,30 @@
-# return_to_work_notification_form - Help Guide
+# Return to Work Notification - Help Guide
+
 ## Purpose
-This form is used to notify your manager of your return to work after a leave. Please fill out this form to provide your manager with the necessary information to update your work status.
+This form lets an employee notify their manager that they plan to return to work after a period of leave, remote work, or other absence. It is used by the returning employee and by managers and HR staff who confirm the return and arrange any needed adjustments. It collects employee identification, return date, type of return, and contact information.
 
 ## How To Complete This Form
-1. Select one of the following options:
-	* If you are returning to work, select "Yes" for the "Employee Returning" field.
-	* If you are not returning to work, select "No" for the "Employee Returning" field.
-2. Enter the date you plan to return to work in the "Return Date" field.
-3. Provide any comments or information you'd like to share with your manager in the "Manager Comments" and "Employee Comments" fields.
-4. Sign and date the "Manager Signature" and "Employee Signature" fields if applicable.
-5. If you are returning to work due to a specific reason, select the corresponding option for the "Return Reason" field.
-6. If applicable, enter the date you left work and the date you plan to return in the "Leave Start Date" and "Leave End Date" fields.
-7. Select "Yes" for the "Manager Approval" field to confirm that you have your manager's approval to return to work.
-8. Enter the date you received confirmation of your return in the "Return Date Confirmation" field.
-9. Select "Yes" or "No" for the "Form Submitted" field to indicate whether this is a new or updated return to work notification.
+1. Enter your name, employee ID if assigned, department, and the manager who should receive the notification.
+2. Select the planned return date and the type of return that applies.
+3. Add the leave period and any work arrangements for your return, note whether supporting documentation is available, and provide a contact email before submitting.
 
 ## Field-by-Field Explanation
-* **Employee Returning** (`Employee Returning`): This field confirms whether you are returning to work or not. Please select "Yes" if you are returning to work.
-* **Return Date** (`Return Date`): Enter the date you plan to return to work. Please format the date in the correct date format (e.g., MM/DD/YYYY).
-* **Manager Comments** (`Manager Comments`): Enter any comments or information you'd like to share with your manager about your return to work.
-* **Employee Comments** (`Employee Comments`): Enter any comments or information you'd like to share with your manager about your return to work.
-* **Manager Signature** (`Manager Signature`): Sign and date this field to confirm that you have your manager's approval to return to work.
-* **Employee Signature** (`Employee Signature`): Sign and date this field to confirm that you are returning to work.
-* **Return Reason** (`Return Reason`): Select the reason for your return to work from the options provided. If you are returning to work due to a specific reason, please select the corresponding option.
-* **Leave Start Date** (`Leave Start Date`): Enter the date you left work. If you are unsure, please ask your HR representative for assistance.
-* **Leave End Date** (`Leave End Date`): Enter the date you plan to return to work. If you are unsure, please ask your HR representative for assistance.
-* **Manager Approval** (`Manager Approval`): Select "Yes" to confirm that you have your manager's approval to return to work.
-* **Return Date Confirmation** (`Return Date Confirmation`): Enter the date you received confirmation of your return to work from your manager.
-* **Form Submitted** (`Form Submitted`): Select "Yes" or "No" to indicate whether this is a new or updated return to work notification.
+
+* **Employee Name** (`employee_name`, text, required): Full name of the employee returning.
+* **Employee ID** (`employee_id`, text, optional): Staff or employee number, if your organization uses one.
+* **Department or Team** (`department`, text, required): Team you are returning to.
+* **Manager or Supervisor Name** (`manager_name`, text, required): Manager who will receive and confirm the notification.
+* **Planned Return Date** (`return_date`, date, required): Date you plan to resume work.
+* **Type of Return** (`return_type`, select_one, required): Return from leave, sick leave, remote work, travel/secondment, or Other.
+* **Leave Period** (`leave_dates`, text, optional): Start and end dates of the absence, written in plain text.
+* **Work Arrangements on Return** (`work_arrangements`, text, optional): Any phased hours, modified duties, or accommodations discussed with your manager. Leave blank if none.
+* **Supporting Documentation Available** (`supporting_docs`, select_one, optional): Yes, No, or Not applicable, depending on your organization's documentation policy.
+* **Contact Email** (`employee_email`, email, required): Email for confirmation.
+* **Notification Acknowledgement** (`confirmation_note`, note): Reminder that submission notifies your manager but the return is finalized after manager review.
 
 ## Tips
-* Make sure to review and understand the fields before filling out the form.
-* If you are unsure about any field, please ask your HR representative for assistance.
-* Please be accurate and truthful when filling out the form.
+* Submit the notification as early as your organization's notice period requires so staffing can be planned.
+* Keep the work-arrangements note brief and factual — save detailed discussions for your manager conversation.
+
+## Before publishing
+Align this form with your actual return-to-work process: required notice period, who must approve the return, what documentation is required for specific leave types, and how confirmations are sent. Do not imply medical clearance, fitness-for-duty determination, or automatic approval by submitting the form — those steps depend on your HR and occupational-health policies and require separate verification. Limit access to submissions to managers and HR staff and handle any health-related details under your privacy and data-retention policies; avoid collecting medical diagnoses in the form itself.

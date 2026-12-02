@@ -1,192 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: Philosophy Quiz
+    title: Introduction to Philosophy Quiz
     pages:
     - id: 1
-      name: form_title
-      label: Philosophy Quiz
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Optional. Enter your name so your instructor can match your answers to you.
       type: text
       options: []
       required: false
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Education
-      - Quizzes
+      name: student_email
+      label: Student Email
+      hint: Optional. Your instructor may use this to return your quiz score.
+      type: email
+      options: []
       required: false
     - id: 3
-      name: description
-      label: Test philosophy students online with this free, customizable quiz template
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_socratic_method
+      label: Which philosopher is most associated with the Socratic method?
+      hint: Choose the best answer from the options below.
+      type: select_one
+      options:
+      - Socrates
+      - Plato
+      - Aristotle
+      - Rene Descartes
+      required: true
     - id: 4
-      name: title
-      label: Title
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_meditations
+      label: Who wrote 'Meditations on First Philosophy'?
+      hint: Choose the best answer from the options below.
+      type: select_one
+      options:
+      - Rene Descartes
+      - Immanuel Kant
+      - Friedrich Nietzsche
+      - David Hume
+      required: true
     - id: 5
-      name: description_2
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_metaphysics
+      label: Which branch of philosophy studies the nature of being and reality?
+      hint: Choose the best answer from the options below.
+      type: select_one
+      options:
+      - Metaphysics
+      - Epistemology
+      - Ethics
+      - Aesthetics
+      required: true
     - id: 6
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_cogito
+      label: "'I think, therefore I am' is a famous statement by which philosopher?"
+      hint: Choose the best answer from the options below.
+      type: select_one
+      options:
+      - Rene Descartes
+      - Socrates
+      - Jean-Paul Sartre
+      - Thomas Aquinas
+      required: true
     - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: q_categorical_imperative
+      label: Which philosopher is best known for the 'categorical imperative'?
+      hint: Choose the best answer from the options below.
       type: select_one
       options:
-      - chatjimmy
-      - chat
-      required: false
+      - Immanuel Kant
+      - Jeremy Bentham
+      - John Stuart Mill
+      - G.W.F. Hegel
+      required: true
     - id: 8
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_epistemology
+      label: The study of knowledge, belief, and certainty is called what?
+      hint: Choose the best answer from the options below.
+      type: select_one
+      options:
+      - Epistemology
+      - Ontology
+      - Ethics
+      - Logic
+      required: true
     - id: 9
-      name: category_2
-      label: Category 2
-      hint: null
-      type: select_one
-      options:
-      - Education
-      - Form
-      required: false
-    - id: 10
-      name: form_title_2
-      label: Form Title 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: description_3
-      label: Description 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: output_file_2
-      label: Output File 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool_2
-      label: Assigned Tool 2
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 14
-      name: form_id_2
-      label: Form ID 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: description_4
-      label: Description 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_title_3
-      label: Form Title 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: description_5
-      label: Description 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_id_3
-      label: Form ID 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: assigned_tool_2_2
-      label: Assigned Tool 2 2
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 20
-      name: form_id_4
-      label: Form ID 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_title_4
-      label: Form Title 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: description_6
-      label: Description 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_id_5
-      label: Form ID 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chat
-      - Other
-      required: false
-    - id: 25
-      name: form_title_5
-      label: Form Title 5
-      hint: null
+      name: quiz_feedback
+      label: Optional Feedback
+      hint: Optional. Add any questions or comments for your instructor.
       type: text
       options: []
       required: false

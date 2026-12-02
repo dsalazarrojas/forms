@@ -1,43 +1,37 @@
-# icu_sedation_quiz - Help Guide
+# ICU Sedation Knowledge Quiz - Help Guide
+
 ## Purpose
-This form is designed to help you assess your understanding of sedation principles, risks, and management practices in a medical setting.
+
+This quiz checks foundational knowledge of sedation principles, assessment, and monitoring for adults in the intensive care unit. It is designed for medical trainees, ICU nurses, respiratory therapists, and pharmacists preparing for or refreshing ICU practice. The form collects the participant's role and ten knowledge checks covering sedation scales, target depth, drug properties, monitoring frequency, awakening trials, delirium screening, and non-drug measures.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Read each question carefully and choose the correct answer based on your knowledge.
-* Select the correct option for each question.
-* Make sure to answer all required questions.
+1. Enter your name and current role so scores can be grouped by training level.
+2. Answer each knowledge question on its own merits; most items are single-choice and one item allows multiple selections.
+3. Choose the best available answer even if you are uncertain — there is no penalty for guessing.
+4. Review all answers before submitting.
 
 ## Field-by-Field Explanation
-* **Sedation Risks** (`sedation_risks`): This question assesses your understanding of the potential risks associated with sedation.
-* **Sedation Levels** (`sedation_levels`): This question tests your knowledge of the different levels of sedation and their implications.
-* **Pharmacology of Sedatives** (`pharmacology_of_sedatives`): This question evaluates your understanding of the pharmacology of sedatives, including their properties and effects.
-* **Sedation Indications** (`sedation_indications`): This question checks if you know the indications for sedation, including when it is used and for whom.
-* **Contraindications** (`contraindications`): This question assesses your understanding of the situations where sedation is not recommended.
-* **Monitor and Manage Vital Signs** (`monitor_and_manage_vital_signs`): This question evaluates your knowledge of the importance of monitoring and managing vital signs during sedation.
-* **Complications of Sedation** (`complications_of_sedation`): This question tests your understanding of the potential complications associated with sedation.
-* **Post-Implementation** (`post_implementation`): This question checks if you know what to do after sedation has been implemented.
-* **Sedation Principles** (`sedation_principles`): This question evaluates your understanding of the fundamental principles of sedation.
-* **Sedation Meds** (`sedation_meds`): This question assesses your knowledge of the medications used for sedation.
-* **Sedation Side Effects** (`sedation_side_effects`): This question tests your understanding of the potential side effects of sedation.
-* **Monitor and Manage Ventilation** (`monitor_and_manage_ventilation`): This question evaluates your knowledge of the importance of monitoring and managing ventilation during sedation.
-* **Sedation Levels 2** (`sedation_levels2`): This question tests your understanding of the different levels of sedation, similar to the previous question.
-* **Complications 2** (`complications2`): This question evaluates your understanding of the potential complications associated with sedation, similar to the previous question.
-* **Sedation Principles 2** (`sedation_principles2`): This question assesses your understanding of the fundamental principles of sedation, similar to the previous question.
-* **Sedation Meds 2** (`sedation_meds2`): This question tests your knowledge of the medications used for sedation, similar to the previous question.
-* **Sedation Risks 2** (`sedation_risks2`): This question evaluates your understanding of the potential risks associated with sedation, similar to the previous question.
-* **Sedation Principles 3** (`sedation_principles3`): This question assesses your understanding of the fundamental principles of sedation, similar to the previous question.
-* **Sedation Side Effects 2** (`sedation_side_effects2`): This question tests your understanding of the potential side effects of sedation, similar to the previous question.
-* **Sedation Levels 3** (`sedation_levels3`): This question evaluates your understanding of the different levels of sedation, similar to the previous question.
-* **Sedation Meds 3** (`sedation_meds3`): This question tests your knowledge of the medications used for sedation, similar to the previous question.
-* **Sedation Risks 3** (`sedation_risks3`): This question assesses your understanding of the potential risks associated with sedation, similar to the previous question.
-* **Sedation Levels 4** (`sedation_levels4`): This question evaluates your understanding of the different levels of sedation, similar to the previous question.
-* **Sedation Meds 4** (`sedation_meds4`): This question tests your knowledge of the medications used for sedation, similar to the previous question.
-* **Sedation Levels 5** (`sedation_levels5`): This question assesses your understanding of the different levels of sedation, similar to the previous question.
+
+* **Your Name** (`participant_name`, text, required): Your full name for scoring and feedback.
+* **Role or Training Level** (`participant_role`, select_one, required): Your clinical role, used to interpret results by cohort.
+* **Which scale is most widely used to assess sedation depth in adult ICU patients?** (`sedation_scale`, select_one, required): Knowledge check — RASS, GCS, APACHE II, or Braden.
+* **What is the generally recommended RASS target for most mechanically ventilated ICU patients?** (`sedation_target`, select_one, required): Target depth — light sedation (-2 to 0) versus deeper or agitated ranges.
+* **Which agent is commonly used for analgosedation and has analgesic properties?** (`pharmacology_sedatives`, select_one, required): Drug properties — dexmedetomidine, propofol, fentanyl, or lorazepam.
+* **Which condition is a key concern when using prolonged high-dose propofol infusion?** (`contraindication_propofol`, select_one, required): Adverse effect — propofol infusion syndrome versus other syndromes.
+* **How often should sedation depth be reassessed in a mechanically ventilated ICU patient?** (`monitoring_sedation`, select_one, required): Monitoring interval check.
+* **Which is a recognized risk of prolonged deep sedation in the ICU?** (`sedation_complications`, select_multiple, optional): Select all complications that apply.
+* **What does a daily spontaneous awakening trial involve?** (`sedation_interruption`, select_one, required): Purpose and conduct of an awakening trial.
+* **Which tool is commonly used to screen for delirium in ICU patients?** (`delirium_assessment`, select_one, required): Delirium screening — CAM-ICU versus other scores.
+* **Why is close ventilator and respiratory monitoring essential during deep sedation?** (`ventilation_monitoring`, select_one, required): Rationale for respiratory monitoring.
+* **Which non-pharmacologic measures help reduce the need for deep sedation?** (`non_pharmacologic_measures`, select_multiple, optional): Environmental and care measures that support lighter sedation.
 
 ## Tips
-* Be sure to answer all questions carefully and to the best of your knowledge.
-* If you are unsure about a question, try to answer based on your general knowledge or experience.
-* Take your time to read each question carefully before selecting an answer.
-* Review your answers before submitting the form to ensure accuracy.
+
+* Read each stem and all options before choosing; some distractors are plausible but not the best answer.
+* For the two "select all that apply" items, consider each option independently.
+* Use your results to identify topics to review — this is a formative check, not a certification exam.
+
+## Before Publishing
+
+This is an educational self-assessment — it does not certify clinical competence, does not replace institution-specific sedation protocols, and must not be used to guide patient care decisions without supervision. Have a qualified intensivist, ICU pharmacist, or clinical educator review all questions and answer keys before use, and update them when guidelines change. Do not imply that a passing score qualifies someone to manage sedation independently. Store identifiable results securely and handle them under your organization's education and privacy policies.

@@ -1,23 +1,32 @@
-# rental_equipment_check_out_form - Help Guide
+# Rental Equipment Check-Out Form - Help Guide
+
 ## Purpose
-The rental equipment check out form is used to request the use of equipment outside of work hours or for a specific period. This form helps the organization track and manage the equipment and its usage.
+
+This form lets staff, students, or members request to borrow equipment and records who is responsible for it while it is out. It is used for short-term check-outs of items such as cameras, projectors, audio kits, laptops, and outdoor gear. The form collects borrower details, the item requested, dates and location, and an acknowledgment of responsibility so inventory can be tracked and returns can be enforced.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields with accurate and complete information.
-2. Review the form carefully before submitting it.
-3. Make sure to provide any additional comments or comments if necessary.
+1. Enter your full name, email, phone, and department or group so staff can confirm eligibility and send due-date reminders.
+2. Choose the equipment you need and add item details such as a model or asset tag if you know them, then briefly describe the purpose.
+3. Select the pickup and return dates and the location where you will collect and return the equipment.
+4. Read the responsibility statement carefully and confirm that you will return items on time, in the same condition, and report damage right away, then add any comments about accessories or help you need.
 
 ## Field-by-Field Explanation
 
-* **User Input** (`user_input`, text, optional): This field is for the user to provide any additional information that may be required.
-* **equipment** (`rental_equipment`, select_one, optional): Please select 'Yes' if the equipment is being rented or 'No' if it is not.
-* **duration** (`rental_duration`, date, optional): Select a date for the duration of the rental period.
-* **location** (`rental_location`, text, optional): Enter the location where the equipment will be used.
-* **equipment_details** (`equipment_details`, text, optional): Provide any additional details about the equipment being rented.
-* **Contact Info** (`contact_info`, text, optional): Enter your contact information if necessary.
-* **Comments** (`comments`, text, optional): Add any comments or notes about the rental request.
-* **Assigned To** (`assigned_tool`, text, optional): Enter the name or initials of the person assigned to use the equipment.
-* **Submitted By** (`submitted_by`, text, optional): Enter your name or initials.
-* **Submitted** (`submitted`, text, optional): This field will automatically be populated with the date and time of submission.
+* **Full Name** (`requester_full_name`, text, required): Person who will be responsible for the equipment until it is returned and checked in.
+* **Email Address** (`contact_email`, email, required): For approval notices and automated due-date reminders.
+* **Phone Number** (`contact_phone`, text, required): For questions about pickup, return, or overdue follow-up.
+* **Department or Group** (`department_or_group`, text, optional): Team, class, or event associated with the request.
+* **Equipment Requested** (`equipment_requested`, select_one, required): Category of item. Choose "Other" and describe in the next field if your item is not listed.
+* **Item Details** (`equipment_details`, text, optional): Specific model, asset number, or quantity if you know it.
+* **Purpose of Use** (`purpose_of_use`, text, required): One or two sentences about the planned use, which helps staff prioritize and suggest alternatives.
+* **Pickup Date** (`pickup_date`, date, required): First day you need the equipment. Must be today or later.
+* **Return Date** (`return_date`, date, required): Expected return day. Late returns may incur fees or affect future borrowing.
+* **Pickup and Return Location** (`pickup_location`, select_one, required): Desk or office that holds the inventory.
+* **Responsibility Acknowledgment** (`condition_acknowledgment`, select_one, required): Agreement to care for the equipment, return it on time, and report loss or damage promptly.
+* **Additional Comments** (`comments`, text, optional): Accessories, setup help, or delivery requests.
+* **Staff Use Notes** (`checkout_notes`, note, optional): For staff to record condition, accessories issued, and any checkout checklist items at handover.
+
+## Before publishing
+
+Confirm that this form is a request and approval workflow, not an automatic reservation — submissions require staff approval and in-person check-out, and availability is not guaranteed until confirmed in writing. Replace the generic equipment list with the actual inventory you lend, publish loan periods, late-return fees, and liability for loss or damage beside the form, and ensure the responsibility statement matches your current borrowing policy. Do not use this form to collect government IDs, payment card data, or security deposits — route those through your official checkout or point-of-sale system and store borrowing records only as long as needed for inventory and audit purposes.

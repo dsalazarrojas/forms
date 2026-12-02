@@ -1,56 +1,59 @@
 inputSchema:
   type: object
   properties:
-    title: delivery_schedule_form_template
+    title: Delivery Schedule
     pages:
     - id: 1
       name: delivery_schedule_form
-      label: Delivery Schedule Form
-      hint: null
+      label: Delivery Reference
+      hint: Internal reference for this schedule, e.g. PO-2408 or route code
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: delivery_date
       label: Delivery Date
-      hint: null
+      hint: Planned delivery date
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: delivery_time
-      label: Delivery Time
-      hint: null
+      label: Delivery Time Window
+      hint: Expected arrival window, e.g. 09:00–11:00
       type: time
       options: []
       required: false
     - id: 4
       name: delivery_status
       label: Delivery Status
-      hint: null
+      hint: Current state of this delivery
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Scheduled
+      - In Transit
+      - Delivered
+      - Delayed
+      - Canceled
+      required: true
     - id: 5
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Customer Full Name
+      hint: Recipient of the delivery
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: customer_email
-      label: Customer EMail
-      hint: null
+      label: Customer Email Address
+      hint: Email for delivery updates and confirmation
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: customer_phone
-      label: Customer Phone
-      hint: null
+      label: Customer Phone Number
+      hint: Mobile number for driver coordination or delivery alerts
       type: text
       options: []
       required: false

@@ -1,37 +1,27 @@
-# financial_planning_appointment_form - Help Guide
+# Financial Planning Appointment Form - Help Guide
+
 ## Purpose
-The financial_planning_appointment_form is used to schedule a meeting or appointment with a client.
+This form lets clients request a one-on-one appointment with a financial planner to discuss goals, review current finances, or plan for retirement and other milestones. It is used by individuals seeking personal financial guidance and by advisory staff to schedule the meeting with the right planner and format. The collection covers personal contact information, the planning topic, preferred date and time, and any background the client wishes to share.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Enter the client's information in the Client Information section.
-2.  Provide the details of the meeting, including the dates and times, in the Meeting Details section.
-3.  Specify the client's preferred meeting dates and time in the Preferred Meeting Dates and Meeting Time section.
-4.  Ensure that the client has a valid email address and a phone number for communication.
-5.  Choose the meeting location from the provided options in the Meeting Location section.
-6.  Add any additional meeting notes that may be helpful for follow-up communication in the Meeting Notes section.
+Enter your full name, email, and phone number so staff can confirm the appointment. Select the planning topic that best matches your needs and choose your preferred date, time, and meeting format, adding a location if you prefer to meet in person. Briefly describe your current financial situation and add any questions for the planner in Additional Notes.
 
 ## Field-by-Field Explanation
-### Client Information
-*   **Client Name** (text): Enter the client's name to identify who the meeting is with.
-*   **Email** (email): Enter the client's email address to ensure they can be reached for follow-up communication.
-*   **Phone** (text): Enter the client's phone number to facilitate direct communication.
-
-### Meeting Details
-*   **Meeting Details** (text): Provide a brief description of the meeting and its purpose.
-*   **Meeting Dates** (text): Specify the date or dates of the meeting.
-*   **Meeting Time** (text): Specify the time of the meeting.
-
-### Meeting Location
-*   **Meeting Location** (select multiple): Choose the location where the meeting will take place. Options include "Option 1", "Option 2", and "Option 3".
-
-### Meeting Notes
-*   **Meeting Notes** (text): Add any additional notes that may be helpful for follow-up communication.
+* **Financial Planning Appointment Request** (`intro_note`, note, Optional): Read this before filling out the form.
+* **Full Name** (`client_name`, text, Required): Your legal name for the appointment record.
+* **Email Address** (`client_email`, email, Required): Where confirmation and preparation instructions will be sent.
+* **Phone Number** (`client_phone`, text, Required): Best number for scheduling follow-up.
+* **Planning Topic** (`planning_topic`, select-one, Required): Retirement Planning, Investment Review, Budget and Savings, Tax-Efficient Planning, Estate Planning, or General Financial Checkup.
+* **Preferred Date** (`appointment_date`, date, Required): Your first-choice date.
+* **Preferred Time** (`appointment_time`, time, Required): Your preferred time slot.
+* **Meeting Format** (`meeting_format`, select-one, Required): In Person, Video Call, or Phone Call.
+* **Preferred Location** (`meeting_location`, text, Optional): Office or city if meeting in person.
+* **Current Financial Situation** (`current_situation`, text, Optional): Brief background, for example saving for retirement.
+* **Additional Notes** (`meeting_notes`, text, Optional): Questions or details for the planner.
 
 ## Tips
-*   Before filling out this form, please ensure that you have checked for any existing appointments that may be relevant to the information you are providing.
-*   Be as specific as possible when providing the client's information, meeting details, and preferred meeting dates and time.
-*   Double-check your email address and phone number to ensure they are accurate.
-*   Choose the most suitable meeting location based on the client's preferences.
-*   Keep the meeting notes concise and clear for follow-up communication.
+* Choose the planning topic that most closely matches your primary goal; you can discuss additional topics during the appointment.
+* Use Current Financial Situation to give the planner context, but avoid entering account numbers or sensitive financial credentials in this scheduling form.
+
+## Before publishing
+This form schedules an appointment only and does not provide financial advice, create an advisory relationship, or guarantee any outcome. Do not imply that the meeting is licensed financial, tax, or legal advice — ensure the assigned planner's qualifications and disclaimers are presented separately. Keep the planning topics and meeting formats matched to services you actually offer and confirm the confirmation workflow before going live. Handle contact information securely and advise clients not to submit account numbers, passwords, or other sensitive credentials through this form.

@@ -5,15 +5,15 @@ inputSchema:
     pages:
     - id: 1
       name: personal_info
-      label: personal_info
-      hint: null
+      label: Personal Information
+      hint: Your full name or patient ID and date of birth, so results can be matched to you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: gender
-      label: gender
-      hint: null
+      label: Gender
+      hint: Select the option that matches your records.
       type: select_one
       options:
       - Male
@@ -21,22 +21,22 @@ inputSchema:
       required: false
     - id: 3
       name: medical_history
-      label: medical_history
-      hint: null
+      label: Medical History
+      hint: Describe past illnesses, surgeries, or conditions that are relevant to your care.
       type: text
       options: []
       required: false
     - id: 4
       name: medical_history_date
-      label: medical_history_date
-      hint: null
+      label: Date of Last Medical Checkup
+      hint: Enter the date of your most recent checkup, if you know it.
       type: date
       options: []
       required: false
     - id: 5
       name: allergies
-      label: allergies
-      hint: null
+      label: Allergies
+      hint: Select every allergy you have. If your allergy is not listed, choose Other.
       type: select_multiple
       options:
       - Penicillin
@@ -45,15 +45,15 @@ inputSchema:
       required: false
     - id: 6
       name: contact_info
-      label: contact_info
-      hint: null
+      label: Contact Information
+      hint: A phone number or email where you can be reached.
       type: text
       options: []
       required: false
     - id: 7
       name: medical_conditions
-      label: medical_conditions
-      hint: null
+      label: Existing Medical Conditions
+      hint: Select every condition you have been diagnosed with. Choose Other if needed.
       type: select_multiple
       options:
       - Diabetes
@@ -62,29 +62,22 @@ inputSchema:
       required: false
     - id: 8
       name: emergency_contact
-      label: emergency_contact
-      hint: null
+      label: Emergency Contact
+      hint: Name and phone number of someone to reach in an emergency.
       type: text
       options: []
       required: false
     - id: 9
       name: medication
-      label: medication
-      hint: null
+      label: Current Medications
+      hint: List any medications you take regularly, including doses if you know them.
       type: text
-      options: []
-      required: false
-    - id: 10
-      name: medical_history_date
-      label: medical_history_date
-      hint: null
-      type: date
       options: []
       required: false
     - id: 11
       name: medical_condition
-      label: medical_condition
-      hint: null
+      label: Primary Medical Condition
+      hint: Select the single condition that is the main reason for this visit, if applicable.
       type: select_one
       options:
       - Diabetic
@@ -93,71 +86,71 @@ inputSchema:
       required: false
     - id: 12
       name: blood_pressure
-      label: blood_pressure
-      hint: null
+      label: Blood Pressure (Systolic)
+      hint: Enter the systolic (top) blood pressure reading, for example 120.
       type: number
       options: []
       required: false
     - id: 13
       name: height
-      label: height
-      hint: null
+      label: Height
+      hint: Enter your height in the unit you select for body length.
       type: number
       options: []
       required: false
     - id: 14
       name: weight
-      label: weight
-      hint: null
+      label: Weight
+      hint: Enter your weight in the unit you select for body mass.
       type: number
       options: []
       required: false
     - id: 15
       name: body_mass_index
-      label: body_mass_index
-      hint: null
+      label: Body Mass Index (BMI)
+      hint: Enter your BMI if you know it. It is usually calculated from height and weight by your provider.
       type: number
       options: []
       required: false
     - id: 16
       name: head_circumference
-      label: head_circumference
-      hint: null
+      label: Head Circumference
+      hint: Measure around the head at its widest point, in centimeters.
       type: number
       options: []
       required: false
     - id: 17
       name: neck_circumference
-      label: neck_circumference
-      hint: null
+      label: Neck Circumference
+      hint: Measure around the neck just below the larynx, in centimeters.
       type: number
       options: []
       required: false
     - id: 18
       name: waist_circumference
-      label: waist_circumference
-      hint: null
+      label: Waist Circumference
+      hint: Measure around the waist at the level of the navel, in centimeters.
       type: number
       options: []
       required: false
     - id: 19
       name: hip_circumference
-      label: hip_circumference
-      hint: null
+      label: Hip Circumference
+      hint: Measure around the widest part of the hips, in centimeters.
       type: number
       options: []
       required: false
     - id: 20
       name: body_length
-      label: body_length
-      hint: null
+      label: Body Length
+      hint: Enter body length (height measured lying down, for example) in the unit selected below.
       type: number
       options: []
       required: false
     - id: 21
       name: body_length_units
-      label: body_length_units
-      hint: null
+      label: Body Length Units
+      hint: Choose the unit used for the body length measurement.
       type: select_one
       options:
       - cm
@@ -166,31 +159,24 @@ inputSchema:
       required: false
     - id: 22
       name: body_mass
-      label: body_mass
-      hint: null
+      label: Body Mass
+      hint: Enter body mass (weight) in the unit selected below.
       type: number
       options: []
       required: false
     - id: 23
       name: body_mass_units
-      label: body_mass_units
-      hint: null
+      label: Body Mass Units
+      hint: Choose the unit used for the body mass measurement.
       type: select_one
       options:
       - kg
       - lbs
       required: false
-    - id: 24
-      name: blood_pressure
-      label: blood_pressure
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 25
       name: blood_pressure_units
-      label: blood_pressure_units
-      hint: null
+      label: Blood Pressure Units
+      hint: Choose the unit for the blood pressure reading. mmHg is the standard clinical unit.
       type: select_one
       options:
       - mmHg

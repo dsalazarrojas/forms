@@ -1,205 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: veterinary_appointment_form
+    title: Veterinary Appointment Booking Form
     pages:
     - id: 1
-      name: pet_info
-      label: pet information
-      hint: null
+      name: pet_name
+      label: Pet Name
+      hint: Enter the name of your pet so the clinic has a record to look up.
       type: text
       options: []
       required: true
     - id: 2
-      name: appointment_date
-      label: appointment date
-      hint: null
-      type: date
-      options: []
+      name: pet_type
+      label: Pet Type
+      hint: Select the type of animal you are booking an appointment for.
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Bird
+      - Other
       required: true
     - id: 3
-      name: appointment_time
-      label: appointment time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 4
-      name: reason_for_visit
-      label: reason for visit
-      hint: null
+      name: pet_breed
+      label: Breed
+      hint: Enter your pet's breed if you know it.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 4
+      name: pet_age
+      label: Pet Age
+      hint: Enter your pet's age in years, if known.
+      type: number
+      options: []
+      required: false
     - id: 5
-      name: veterinarian
-      label: veterinarian
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: owner_name
+      label: Owner Name
+      hint: Enter the name of the pet's owner for the appointment.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: pet_type
-      label: pet type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: owner_phone
+      label: Owner Phone
+      hint: Enter the best phone number to reach you about this appointment.
+      type: text
+      options: []
       required: true
     - id: 7
-      name: owner_name
-      label: owner name
-      hint: null
-      type: text
+      name: owner_email
+      label: Owner Email
+      hint: Enter your email so the clinic can send appointment confirmations.
+      type: email
       options: []
       required: true
     - id: 8
-      name: contact_info
-      label: contact information
-      hint: null
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Tell us why you are bringing your pet in, such as a checkup or a specific problem.
       type: text
       options: []
       required: true
     - id: 9
-      name: special_requests
-      label: special requests
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: additional_notes
-      label: additional notes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 11
-      name: payment_method
-      label: payment method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 12
-      name: estimated_time
-      label: estimated time
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: payment_status
-      label: payment status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 14
-      name: payment_date
-      label: payment date
-      hint: null
+      name: appointment_date
+      label: Appointment Date
+      hint: Choose the day you would like the appointment.
       type: date
       options: []
       required: true
-    - id: 15
-      name: payment_method_details
-      label: payment method details
-      hint: null
-      type: text
+    - id: 10
+      name: appointment_time
+      label: Appointment Time
+      hint: Choose your preferred time, if the clinic has openings.
+      type: time
       options: []
       required: true
-    - id: 16
-      name: payment_amount
-      label: payment amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: payment_notes
-      label: payment notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: schedule
-      label: schedule
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: client_signature
-      label: client signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: staff_signature
-      label: staff signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: confirm_appointment
-      label: confirm appointment
-      hint: null
+    - id: 11
+      name: preferred_veterinarian
+      label: Preferred Veterinarian
+      hint: Select a doctor you prefer, or the first available option.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 23
-      name: reschedule_request
-      label: reschedule request
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: cancel_request
-      label: cancel request
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: payment_amount
-      label: payment amount
-      hint: null
-      type: number
+      - First available vet
+      - Dr. Carter
+      - Dr. Nguyen
+      - Dr. Patel
+      required: false
+    - id: 12
+      name: special_requests
+      label: Special Requests
+      hint: Add anything like parking needs, mobility help, or preferred visit length.
+      type: text
       options: []
-      required: true
-    - id: 26
-      name: additional_fields
-      label: additional fields
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any context that will help the vet prepare for your visit.
+      type: note
+      options: []
+      required: false

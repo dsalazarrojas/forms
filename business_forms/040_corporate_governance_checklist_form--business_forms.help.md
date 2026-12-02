@@ -1,32 +1,42 @@
-This form is designed to collect information on corporate governance practices, compliance standards, data collection, management processes, and other relevant details. The form consists of multiple pages with various fields that require users to provide input on different aspects of corporate governance. Before filling out this form, please ensure that you have reviewed the relevant documentation and understand the context in which the form is being used. Additionally, please note that some fields are required while others are optional, and you should fill them accordingly.
+# Corporate Governance Checklist - Help Guide
 
-# corporate_governance_checklist_form - Help Guide
 ## Purpose
-This form is designed to collect information on corporate governance practices, compliance standards, data collection, management processes, and other relevant details.
+
+This checklist helps board members, compliance officers, or governance leads systematically review an organization's governance practices. It is used during periodic governance reviews to assess board structure, compliance, risk management, audit oversight, transparency, and stakeholder engagement. The form captures who performed the review and the status of each governance area so gaps and action items are visible.
 
 ## How To Complete This Form
 
-1. Review the form carefully and ensure you have all the necessary information before starting to fill it out.
-2. Start by filling out the required fields (indicated by a *) on each page.
-3. For fields with multiple options, select the relevant option that best represents your response.
-4. Use the available space provided for fields marked as "note" to provide additional information or explanations.
-5. Enter your email address and phone number in the respective fields.
-6. Enter the date and time in the "date" and "time" fields respectively.
-7. Finally, review your entries carefully and ensure they are accurate before submitting the form.
+1. Enter the organization name, assessment date, and your contact details.
+2. Work through each governance area, selecting the option that best describes the current state.
+3. Set the review frequency and next scheduled review date to keep governance on a regular cycle.
+4. Use the overall assessment field to summarize key findings or next steps.
+5. Review your responses for accuracy before submitting; share the completed checklist only with authorized stakeholders.
 
 ## Field-by-Field Explanation
 
-* **Governance Practices** (`corporate_governance_checklist_form_page`, text, true): Briefly describe the current governance practices in your organization.
-* **Compliance Standards** (`corporate_governance_checklist_form_page_2`, multiple select, true): Check the boxes that apply to your organization's compliance standards.
-* **Data Collection** (`corporate_governance_checklist_form_page_3`, number, true): Enter the number of data points collected for compliance purposes.
-* **Management Processes** (`corporate_governance_checklist_form_page_4`, note, true): Describe the management processes in place for data collection and governance.
-* **Email** (`corporate_governance_checklist_form_page_5`, email, true): Enter your email address for contact and communication purposes.
-* **Phone** (`corporate_governance_checklist_form_page_6`, text, true): Enter your phone number for communication purposes.
-* **Date** (`corporate_governance_checklist_form_page_7`, date, true): Enter the date in the format mm/dd/yyyy.
-* **Time** (`corporate_governance_checklist_form_page_8`, time, true): Enter the time in 24-hour format (HH:MM).
-* **Comments** (`corporate_governance_checklist_form_page_9`, note, false): Provide any additional comments or explanations if required.
-* **Corporate Governance Checkpoint** (`corporate_governance_checklist_form_page_21`, text, true): Enter the checkpoint description.
-* **Corporate Governance Risk Assessment** (`corporate_governance_checklist_form_page_22`, text, true): Enter the risk assessment details.
-* **Corporate Governance Score** (`corporate_governance_checklist_form_page_23`, text, true): Enter the score details.
-* **Corporate Governance Scorecard** (`corporate_governance_checklist_form_page_24`, text, true): Enter the scorecard details.
-* **Corporate Governance Review Date** (`corporate_governance_checklist_form_page_25`, date, true): Enter the review date in the format mm/dd/yyyy.
+* **Organization Name** (`organization_name`, text, required): Legal name of the organization under review.
+* **Assessment Date** (`assessment_date`, date, required): When this checklist is completed.
+* **Assessed By** (`assessed_by`, text, required): Person completing the assessment.
+* **Assessor Email** (`assessor_email`, email, required): Contact email for follow-up.
+* **Board Composition Reviewed** (`board_composition_reviewed`, select_one, required): Whether board composition and independence have been evaluated.
+* **Board Roles and Responsibilities Defined** (`board_roles_defined`, select_one, required): Whether charters and mandates are documented.
+* **Compliance Framework in Place** (`compliance_framework`, select_one, required): Existence of a documented compliance program.
+* **Risk Management Process Active** (`risk_management`, select_one, required): Whether enterprise risk management is active.
+* **Audit and Oversight Mechanism** (`audit_oversight`, select_one, required): Level of independent oversight.
+* **Disclosure and Transparency Practices** (`disclosure_transparency`, select_one, required): Adequacy of stakeholder disclosure.
+* **Stakeholder Engagement Process** (`stakeholder_engagement`, select_one, required): Regularity of stakeholder communication.
+* **Governance Review Frequency** (`governance_review_frequency`, select_one, optional): Cadence of formal reviews.
+* **Next Scheduled Review Date** (`next_review_date`, date, optional): Next planned review.
+* **Overall Governance Assessment** (`overall_assessment`, text, optional): Summary of findings and action items.
+
+## Tips
+
+* Answer based on documented evidence, not recollection — attach or reference supporting policies where your process allows.
+* If an item is "In progress" or "Needs work," note the owner and target date in the overall assessment field.
+
+## Before publishing
+
+* This checklist is an internal review aid. It does not by itself constitute legal compliance, certification, or conformity with any governance code (such as SOX, King IV, or local corporate law). Do not present a completed checklist as proof of compliance.
+* Tailor the items to your jurisdiction and industry: add or remove governance areas to match the framework your board actually follows.
+* Restrict access to completed assessments — they may contain sensitive evaluations of board and management practices.
+* Schedule the next review when you publish the form so governance assessment stays on a regular cadence rather than ad hoc.

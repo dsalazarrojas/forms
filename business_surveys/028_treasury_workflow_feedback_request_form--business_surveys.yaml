@@ -1,65 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: treasury_workflow_feedback_request_form
+    title: Treasury Workflow Feedback Survey
     pages:
     - id: 1
       name: workflow_efficiency
-      label: workflow_efficiency
-      hint: null
-      type: select_multiple
+      label: Overall Workflow Efficiency
+      hint: How efficient is the current treasury workflow for the tasks you handle? Consider payment approvals, cash positioning, reconciliation, and reporting steps.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Very Efficient
+      - Somewhat Efficient
+      - Neither Efficient Nor Inefficient
+      - Somewhat Inefficient
+      - Very Inefficient
       required: true
     - id: 2
       name: clarity
-      label: clarity
-      hint: null
-      type: text
-      options: []
+      label: Clarity of Workflow Steps
+      hint: How clear are the instructions, approval rules, and hand-offs at each step of the workflow?
+      type: select_one
+      options:
+      - Very Clear
+      - Mostly Clear
+      - Somewhat Unclear
+      - Very Unclear
       required: true
     - id: 3
       name: issues
-      label: issues
-      hint: null
+      label: Issues Encountered
+      hint: Describe specific problems you have run into, such as delays, unclear approvals, duplicate data entry, or system errors. If none, write None.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
       name: process_improvements
-      label: process_improvements
-      hint: null
+      label: Suggested Improvements
+      hint: What single change would most improve your day-to-day experience of this workflow?
       type: text
       options: []
       required: false
     - id: 5
       name: comments
-      label: comments
-      hint: null
+      label: Additional Comments
+      hint: Anything else about the treasury workflow the team should know.
       type: text
       options: []
       required: false
     - id: 6
-      name: submit_button
-      label: submit
-      hint: null
+      name: follow_up_consent
+      label: May We Contact You About Your Feedback?
+      hint: If you are open to a short follow-up conversation, let us know how you prefer to be reached.
       type: select_one
       options:
-      - 'Yes'
+      - 'Yes, by email'
+      - 'Yes, by phone'
+      - 'Yes, either is fine'
       - 'No'
-      required: true
+      required: false
     - id: 7
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Needed only if you asked to be contacted by email.
       type: email
       options: []
       required: false
     - id: 8
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Include the country code if you are outside the head-office region. Needed only if you asked to be contacted by phone.
       type: text
       options: []
       required: false

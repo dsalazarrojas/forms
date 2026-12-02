@@ -1,196 +1,248 @@
 inputSchema:
   type: object
   properties:
-    title: lyft_inspection_form_checklist_forms
+    title: Lyft Vehicle Inspection Checklist
     pages:
     - id: 1
-      name: vehicle_make
-      label: vehicle make
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: vehicle_year
-      label: vehicle year
-      hint: Enter a four digit year
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: vehicle_model
-      label: vehicle model
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: vehicle_vin
-      label: vehicle vin
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: vehicle_color
-      label: vehicle color
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: engine_number
-      label: engine number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: engine_type
-      label: engine type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: transmission
-      label: transmission
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: fuel_type
-      label: fuel type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: vehicle_condition
-      label: vehicle condition
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: inspection_result
-      label: inspection result
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: notes
-      label: notes
-      hint: null
+      name: driver_vehicle_note
+      label: Driver and vehicle details
+      hint: Identify the driver and the exact vehicle before recording any inspection findings.
       type: note
       options: []
       required: false
-    - id: 13
-      name: signature
-      label: signature
-      hint: null
+    - id: 2
+      name: driver_name
+      label: Driver name
+      hint: Full name of the driver who uses this vehicle for rideshare trips.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: inspector_name
-      label: inspector name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: inspector_title
-      label: inspector title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
+      required: true
+    - id: 3
       name: inspection_date
-      label: inspection date
-      hint: null
+      label: Inspection date
+      hint: Date the vehicle was physically examined.
       type: date
       options: []
-      required: false
-    - id: 17
-      name: inspection_time
-      label: inspection time
-      hint: null
-      type: time
+      required: true
+    - id: 4
+      name: vehicle_make
+      label: Vehicle make
+      hint: Manufacturer shown on the registration, such as Toyota or Ford.
+      type: text
       options: []
-      required: false
-    - id: 18
-      name: mileage
-      label: mileage
-      hint: null
+      required: true
+    - id: 5
+      name: vehicle_model
+      label: Vehicle model
+      hint: Model name or designation, such as Camry or F-150.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: vehicle_year
+      label: Vehicle year
+      hint: Four-digit model year of the vehicle.
       type: number
       options: []
-      required: false
-    - id: 19
-      name: vehicle_id
-      label: vehicle id
-      hint: null
+      required: true
+    - id: 7
+      name: license_plate
+      label: License plate number
+      hint: Plate on the vehicle at inspection time, so the record matches one specific car.
       type: text
       options: []
+      required: true
+    - id: 8
+      name: odometer_reading
+      label: Odometer reading
+      hint: Current mileage, whole numbers only.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: safety_checks_note
+      label: Mechanical and safety checks
+      hint: Rate each system from your own examination. Any Poor or Not working safety item should drive an overall Fail.
+      type: note
+      options: []
       required: false
-    - id: 20
-      name: vehicle_status
-      label: vehicle status
-      hint: null
+    - id: 10
+      name: brakes
+      label: Brakes
+      hint: Check pedal feel, stopping performance, pad wear, and any warning lights. Poor or Not working means the vehicle fails.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 11
+      name: steering
+      label: Steering
+      hint: Look for excessive play, unusual noise when turning, or pulling to one side.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 12
+      name: suspension
+      label: Suspension
+      hint: Listen for clunks over bumps and check for uneven stance or excessive bounce.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 13
+      name: tires
+      label: Tires
+      hint: Measure tread depth, check for dry rot, bulges, and mismatched sizes; confirm pressure is set to the door placard.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 14
+      name: lights_and_signals
+      label: Lights and signals
+      hint: Test headlights high and low, brake lights, turn signals, hazards, and plate light with a helper outside.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 15
+      name: glass_windshield_and_mirrors
+      label: Glass, windshield, and mirrors
+      hint: Note cracks or chips in the driver's sight line, and confirm both mirrors adjust and hold position.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 16
+      name: seat_belts
+      label: Seat belts
+      hint: Buckle every belt in the passenger area and confirm it latches, retracts, and locks.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 17
+      name: horn_and_wipers
+      label: Horn and wipers
+      hint: Sound the horn and run the wipers with washer fluid on a wetted windshield.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 18
+      name: exhaust_system
+      label: Exhaust system
+      hint: Listen for leaks under load and check for visible smoke or loose hangers.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 19
+      name: engine_condition
+      label: Engine condition
+      hint: Note warning lights, rough idle, fluid leaks, or overheating signs.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
+    - id: 20
+      name: battery
+      label: Battery
+      hint: Test state of charge and clean any corrosion from the terminals.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not working
+      required: true
     - id: 21
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      name: interior_condition
+      label: Interior condition
+      hint: Cosmetic rating for seats, carpets, and dash; worth recording but not usually disqualifying.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Damaged
       required: false
     - id: 22
-      name: vehicle_status_reason
-      label: vehicle status reason
-      hint: null
-      type: text
-      options: []
+      name: frame_and_body
+      label: Frame and body
+      hint: Note dents, rust, or prior collision damage that affects structure or doors closing properly.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Damaged
       required: false
     - id: 23
-      name: vehicle_status_comment
-      label: vehicle status comment
-      hint: null
-      type: text
+      name: other_damage_or_issues
+      label: Other damage or issues
+      hint: Anything outside the systems listed above that the driver or platform should know about.
+      type: textarea
       options: []
       required: false
     - id: 24
-      name: vehicle_status_notes
-      label: vehicle status notes
-      hint: null
+      name: overall_result
+      label: Overall inspection result
+      hint: Pass only if every required safety system is Good or Fair. Any Poor or Not working safety item means Fail.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      required: true
+    - id: 25
+      name: mechanic_name
+      label: Mechanic name
+      hint: Full name of the person who performed the inspection.
+      type: text
+      options: []
+      required: true
+    - id: 26
+      name: mechanic_license_number
+      label: Mechanic license or certification number
+      hint: Your inspector license number if your state requires it on inspection records.
       type: text
       options: []
       required: false
-    - id: 25
-      name: vehicle_status_image
-      label: vehicle status image
-      hint: null
+    - id: 27
+      name: shop_name
+      label: Shop name and location
+      hint: Business where the inspection was performed.
       type: text
       options: []
       required: false

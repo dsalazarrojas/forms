@@ -1,226 +1,144 @@
 inputSchema:
   type: object
   properties:
-    title: easter_brunch_order_form
+    title: Easter Brunch Order Form
     pages:
     - id: 1
-      name: easter_brunch_guests
-      label: easter_brunch_guests
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: brunch_time
-      label: brunch_time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 3
-      name: special_request
-      label: special request
-      hint: null
-      type: note
+      name: customer_full_name
+      label: Full Name
+      hint: Name for the order and pickup
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: contact_email
+      label: Contact Email
+      hint: For order confirmation and pickup reminder
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Contact Phone
+      hint: In case we need to confirm substitutions or pickup time
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: order_details
-      label: order details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
+      name: pickup_date
+      label: Pickup Date
+      hint: Choose your Easter weekend pickup date
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: easter_eggs
-      label: easter eggs
-      hint: null
+      name: pickup_time
+      label: Pickup Time
+      hint: Select your preferred pickup window
+      type: select_one
+      options:
+      - 8:00 AM - 9:00 AM
+      - 9:00 AM - 10:00 AM
+      - 10:00 AM - 11:00 AM
+      - 11:00 AM - 12:00 PM
+      required: true
+    - id: 6
+      name: guest_count
+      label: Number of Guests
+      hint: How many people you are serving
       type: number
       options: []
-      required: false
-    - id: 6
-      name: brunch_time_2
-      label: what time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: easter_baskets
-      label: easter baskets
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 8
-      name: easter_cake
-      label: easter cake
-      hint: null
+      name: brunch_package
+      label: Brunch Package
+      hint: Choose the package that fits your party size
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Classic Brunch for 4 (quiche, pastries, fruit, juice)
+      - Family Brunch for 8 (adds bacon, potatoes, extra pastries)
+      - Grand Brunch for 12 (adds smoked salmon platter and desserts)
+      - A la carte only (no package)
+      required: true
+    - id: 8
+      name: pastry_selection
+      label: Pastry Selection
+      hint: Choose pastries included with your package or a la carte
+      type: select_multiple
+      options:
+      - Croissants
+      - Cinnamon rolls
+      - Hot cross buns
+      - Scones with clotted cream
+      - Assorted muffins
+      - No pastries
       required: false
     - id: 9
-      name: special_request_2
-      label: Special Request 2
-      hint: null
-      type: select_multiple
+      name: main_dish
+      label: Main Dish Add-On
+      hint: Select a main if not included in your package
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
+      - Quiche Lorraine
+      - Spinach and feta quiche
+      - Ham and cheddar bake
+      - Smoked salmon platter
+      - No main needed
       required: false
     - id: 10
-      name: easter_egg_hunt
-      label: easter egg hunt
-      hint: null
-      type: note
-      options: []
+      name: side_selection
+      label: Sides
+      hint: Choose any sides you would like to add
+      type: select_multiple
+      options:
+      - Roasted potatoes
+      - Fresh fruit platter
+      - Mixed green salad
+      - Bacon or sausage
+      - Yogurt and granola
       required: false
     - id: 11
-      name: order_total
-      label: order total
-      hint: null
-      type: number
-      options: []
+      name: dessert_add_on
+      label: Dessert Add-On
+      hint: Optional Easter sweets
+      type: select_multiple
+      options:
+      - Easter sugar cookies
+      - Carrot cake slices
+      - Lemon tartlets
+      - Chocolate mini eggs
+      - No dessert add-on
       required: false
     - id: 12
-      name: name
-      label: name
-      hint: null
+      name: beverage_add_on
+      label: Beverages
+      hint: Choose drinks to include with your order
+      type: select_multiple
+      options:
+      - Fresh orange juice (1 liter)
+      - Coffee box (serves 8)
+      - Mimosas kit (juice + sparkling, 21+ ID at pickup)
+      - Hot chocolate box
+      - No beverages
+      required: false
+    - id: 13
+      name: dietary_notes
+      label: Dietary Restrictions or Allergies
+      hint: List allergies or dietary needs so we can flag substitutions
       type: text
       options: []
       required: false
-    - id: 13
-      name: easter_brunch_attendees
-      label: how many are attending
-      hint: null
-      type: number
+    - id: 14
+      name: special_instructions
+      label: Special Instructions
+      hint: Cutting, packaging, or greeting-card message requests
+      type: text
       options: []
       required: false
-    - id: 14
-      name: easter_desserts
-      label: easter desserts
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
     - id: 15
-      name: easter_coffee
-      label: easter coffee
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: easter_presents
-      label: easter presents
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 17
-      name: easter_presents_2
-      label: Easter Presents 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: easter_fruit
-      label: easter fruit
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 19
-      name: easter_choclate
-      label: easter chocolate
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: easter_flowers
-      label: easter flowers
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: easter_favors
-      label: easter favors
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 22
-      name: easter_cards
-      label: easter cards
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 23
-      name: easter_cake_2
-      label: Easter Cake 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: easter_cookie
-      label: easter cookie
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: easter_fruit_2
-      label: Easter Fruit 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
+      name: order_notes
+      label: Anything Else We Should Know
+      hint: Any other details about your Easter brunch
+      type: note
+      options: []
       required: false

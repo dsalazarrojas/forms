@@ -1,43 +1,39 @@
-<thinking>
-**Internal Reasoning Block:**
+# Reopening Attendance Confirmation Form - Help Guide
 
-This form is meant to gather information for the reopening of an appointment or a series of appointments. The purpose of this form is to ensure that all relevant details are collected for the confirmation and scheduling of future appointments. It's crucial to understand who the user is, what date and time they wish to schedule, and what type of confirmation is required. 
-
-Before proceeding with this form, please check if you have already filled out a similar form in the past. If you're unsure about the type of form you're filling out or the purpose of this form, please contact the relevant department for assistance.
-
-**reopening_attendance_confirmation_form - Help Guide**
 ## Purpose
-This form is used for the reopening of appointments and confirmation of schedules. It collects information from the user for the purpose of confirming appointment schedules and ensuring that all parties are aware of the dates and times.
+
+This form confirms which customers, members, or clients plan to attend when a venue, facility, or service reopens after a closure or pause. It is filled out by the attendee themselves, and it collects their name and contact details, whether they plan to attend, how many people are coming, their preferred date and time, and any accessibility needs. The organization uses the responses to plan staffing, seating, and capacity for the reopening period.
 
 ## How To Complete This Form
 
-To fill out this form, follow these steps:
-
-1. Enter your name in the **User Name** field.
-2. Provide your email address in the **Email** field.
-3. Confirm your **Confirmation Status** by selecting either **True** or **False**.
-4. Add any additional **Comments** if needed.
-5. Set the date for the appointment in the **Date** field.
-6. Set the time for the appointment in the **Time** field.
-7. Enter your phone number in the **Phone** field.
-8. Confirm the date and time for the appointment in the **Confirm Date** and **Confirm Time** fields.
-9. Repeat steps 7-8 for multiple appointments.
+1. Enter your name and email address.
+2. Add a phone number if you want to be reachable that way.
+3. Select whether you will attend.
+4. If attending, enter how many people will come with you and your preferred date and time.
+5. Note any accessibility needs so arrangements can be made.
+6. Add any comments and submit.
 
 ## Field-by-Field Explanation
-* **User Name**: Enter your name as it appears on your records.
-* **Email**: Enter your email address as it appears on your records.
-* **Confirmation**: Confirm that you will be attending or not attending the appointment.
-* **Comments**: Add any additional comments or information about your attendance.
-* **Date**: Enter the date of the appointment.
-* **Time**: Enter the time of the appointment.
-* **Phone**: Enter your phone number for further contact.
-* **Confirm Date**: Confirm the date of the appointment.
-* **Confirm Time**: Confirm the time of the appointment.
-* **Phone 2**: Enter your phone number for further contact (this field is optional).
-* **Confirmation 2**: Confirm that you will be attending or not attending the appointment (this field is optional).
-* **Date 2**: Enter the date of the appointment (this field is optional).
-* **Time 2**: Enter the time of the appointment (this field is optional).
 
-Note: The fields with **2** in their names are repeated for multiple appointments.
+* **Full Name** (text, required): The name of the person confirming attendance.
+* **Email Address** (email, required): Where your confirmation details will be sent.
+* **Phone Number** (phone, optional): A number to reach you if needed.
+* **Will You Attend the Reopening?** (select one, required): Whether you plan to attend. Choose "I am not sure yet" if your plans aren't final.
+* **Number of People Attending** (number, optional): Total attendees including yourself. Only fill this in if you are attending.
+* **Date of Attendance** (date, optional): The day you plan to come.
+* **Preferred Time** (time, optional): Your preferred arrival time.
+* **Accessibility or Special Needs** (text, optional): Any accommodations needed. Enter "None" if not applicable.
+* **Additional Comments** (text, optional): Questions or notes about your attendance.
 
-Please be aware that this form is used for the reopening of appointments, and the fields are designed to gather information for this specific purpose. If you have any questions or concerns, please contact the relevant department for assistance.
+## Tips
+
+* Submit one form per person or group so the counts are accurate.
+* If your plans change after submitting, contact the organization directly rather than resubmitting.
+* Give as much notice as possible so the team can plan capacity and accommodations.
+
+## Before publishing
+
+* **Capacity planning:** Use the attendance counts to plan real capacity, but treat them as estimates — confirmations are not reservations, and walk-ins or no-shows are common.
+* **Accessibility commitments:** If you ask about accessibility needs, make sure you have a process in place to actually act on the responses before the reopening date.
+* **Contact data handling:** The form collects personal contact details. Store them securely, limit who can view them, and only use them for attendance coordination.
+* **No medical claim:** If reopening involves health requirements, do not imply that this form verifies vaccination status, test results, or compliance with any public-health rules. Direct attendees to the official guidelines if such checks are required.

@@ -6,56 +6,56 @@ inputSchema:
     - id: 1
       name: bim_access_header
       label: -- Building Information Model Access Application --
-      hint: Request access to the project BIM
+      hint: Request access to the project BIM.
       type: note
       options: []
       required: false
     - id: 2
       name: applicant_name
       label: Full name
-      hint: null
+      hint: Your full name as it appears on your official identification.
       type: text
       options: []
       required: true
     - id: 3
       name: applicant_email
       label: Email address
-      hint: null
+      hint: Your work email associated with this request.
       type: email
       options: []
       required: true
     - id: 4
       name: applicant_phone
       label: Phone number
-      hint: null
+      hint: Your work phone number.
       type: text
       options: []
       required: true
     - id: 5
       name: company_name
       label: Company name
-      hint: null
+      hint: The company or organization you represent.
       type: text
       options: []
       required: true
     - id: 6
       name: job_title
       label: Job title or position
-      hint: null
+      hint: Your title or role within the company.
       type: text
       options: []
       required: true
     - id: 7
       name: role_discipline
       label: -- Professional Role --
-      hint: null
+      hint: Your discipline and type of firm.
       type: note
       options: []
       required: false
     - id: 8
       name: discipline
       label: Discipline or specialty
-      hint: null
+      hint: Select your area of expertise.
       type: select_one
       options:
       - Architecture
@@ -73,7 +73,7 @@ inputSchema:
     - id: 9
       name: firm_type
       label: Firm type
-      hint: null
+      hint: Select the type of organization you represent.
       type: select_one
       options:
       - Design firm
@@ -87,28 +87,28 @@ inputSchema:
     - id: 10
       name: project_info
       label: -- Project Information --
-      hint: null
+      hint: Which project you are requesting access to.
       type: note
       options: []
       required: false
     - id: 11
       name: project_name
       label: Project name
-      hint: null
+      hint: The name of the project you need BIM access to.
       type: text
       options: []
       required: true
     - id: 12
       name: project_number
       label: Project number
-      hint: null
+      hint: The project's number, if you know it.
       type: text
       options: []
       required: false
     - id: 13
       name: project_phase
       label: Current project phase
-      hint: null
+      hint: Select the current phase of the project.
       type: select_one
       options:
       - Schematic design
@@ -121,14 +121,14 @@ inputSchema:
     - id: 14
       name: access_request
       label: -- Access Request Details --
-      hint: null
+      hint: What access you need and why.
       type: note
       options: []
       required: false
     - id: 15
       name: access_level_needed
       label: Required access level
-      hint: null
+      hint: Select the level of access you need.
       type: select_one
       options:
       - View only - No editing
@@ -140,7 +140,7 @@ inputSchema:
     - id: 16
       name: model_components
       label: BIM components/models needed
-      hint: null
+      hint: Select all the models you need access to.
       type: select_multiple
       options:
       - Architectural model
@@ -154,14 +154,14 @@ inputSchema:
     - id: 17
       name: specific_elements
       label: Specific elements or areas of focus
-      hint: null
+      hint: Any particular elements or areas you will be working with.
       type: text
       options: []
       required: false
     - id: 18
       name: access_purpose
       label: Purpose of BIM access
-      hint: null
+      hint: Select the main purpose of your access.
       type: select_one
       options:
       - Project design
@@ -178,21 +178,21 @@ inputSchema:
     - id: 19
       name: purpose_description
       label: Detailed description of intended use
-      hint: null
+      hint: Describe how you intend to use the project BIM.
       type: text
       options: []
       required: true
     - id: 20
       name: access_duration
       label: -- Duration and Timeline --
-      hint: null
+      hint: How long you need access.
       type: note
       options: []
       required: false
     - id: 21
       name: duration_needed
       label: How long do you need access?
-      hint: null
+      hint: Select the duration you require.
       type: select_one
       options:
       - 1 month
@@ -205,49 +205,49 @@ inputSchema:
     - id: 22
       name: start_date_needed
       label: When do you need access to start?
-      hint: null
+      hint: The date you need access to begin.
       type: date
       options: []
       required: true
     - id: 23
       name: end_date_needed
       label: Expected end date for access
-      hint: If not ongoing
+      hint: If not ongoing.
       type: date
       options: []
       required: false
     - id: 24
       name: team_members
       label: -- Additional Team Members --
-      hint: null
+      hint: Others who also need access.
       type: note
       options: []
       required: false
     - id: 25
       name: additional_users
       label: Other team members needing access
-      hint: null
+      hint: Names and email addresses of additional team members.
       type: text
       options: []
       required: false
     - id: 26
       name: team_size
       label: Total number of team members needing access
-      hint: null
+      hint: How many people in total need access.
       type: number
       options: []
       required: false
     - id: 27
       name: platform_info
       label: -- Technology and Platform --
-      hint: null
+      hint: The software you will use.
       type: note
       options: []
       required: false
     - id: 28
       name: software_platform
       label: BIM software platform to be used
-      hint: null
+      hint: Select the platform you will use.
       type: select_one
       options:
       - Revit
@@ -264,14 +264,14 @@ inputSchema:
     - id: 29
       name: software_version
       label: Software version
-      hint: null
+      hint: The version of the software you will use.
       type: text
       options: []
       required: false
     - id: 30
       name: bim_experience
       label: BIM experience level
-      hint: null
+      hint: Select your level of BIM experience.
       type: select_one
       options:
       - Expert - Extensive BIM experience
@@ -282,14 +282,14 @@ inputSchema:
     - id: 31
       name: security_info
       label: -- Security and Compliance --
-      hint: null
+      hint: Agreements required before access is granted.
       type: note
       options: []
       required: false
     - id: 32
       name: nda_agreement
       label: Confidentiality/NDA agreement status
-      hint: null
+      hint: Select your NDA status.
       type: select_one
       options:
       - Already signed
@@ -300,47 +300,47 @@ inputSchema:
     - id: 33
       name: security_training
       label: Completed BIM security training
-      hint: null
+      hint: Whether you have completed the required security training.
       type: select_one
       options:
-      - 'True'
+      - Yes, completed
       - No, but willing to complete
-      - 'False'
+      - 'No'
       required: true
     - id: 34
       name: data_handling
       label: Agreement to proper BIM data handling
-      hint: null
+      hint: Confirm you agree to the data protection requirements.
       type: select_one
       options:
       - Yes, I agree to data protection requirements
-      - 'False'
+      - No, I do not agree
       required: true
     - id: 35
       name: approval_section
       label: -- Manager Approval --
-      hint: null
+      hint: Your manager will be notified to approve the request.
       type: note
       options: []
       required: false
     - id: 36
       name: manager_name
       label: Direct manager or supervisor name
-      hint: null
+      hint: The name of the manager who will approve this request.
       type: text
       options: []
       required: true
     - id: 37
       name: manager_email
       label: Manager email for approval notification
-      hint: null
+      hint: Email where the approval notification should be sent.
       type: email
       options: []
       required: true
     - id: 38
       name: additional_notes
       label: Additional information or special requests
-      hint: null
+      hint: Anything else we should know about your request.
       type: text
       options: []
       required: false

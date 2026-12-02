@@ -1,85 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: wedding_accommodation_request_form
+    title: Wedding Accommodation Request Form
     pages:
     - id: 1
       name: guest_name
-      label: Guest Name
-      hint: null
+      label: Guest Full Name
+      hint: Name as you would like it to appear on the accommodation booking.
       type: text
       options: []
       required: true
     - id: 2
       name: guest_email
-      label: Guest Email
-      hint: null
+      label: Email Address
+      hint: We will send confirmation and accommodation details here.
       type: email
       options: []
       required: true
     - id: 3
       name: guest_phone
-      label: Guest Phone
-      hint: null
+      label: Phone Number
+      hint: Optional, for urgent updates about your stay.
       type: text
       options: []
       required: false
     - id: 4
-      name: accommodation_request
-      label: Accommodation Request
-      hint: null
-      type: text
+      name: party_size
+      label: Number of Guests in Your Party
+      hint: Include yourself — e.g., 2 for you plus a partner.
+      type: number
       options: []
       required: true
     - id: 5
-      name: special_request
-      label: Special Request
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: accommodation_type
+      label: Preferred Accommodation Type
+      hint: Choose the option that best fits your needs and budget.
+      type: select_one
+      options:
+      - Hotel Room (Couple's Block)
+      - Airbnb / Rental Nearby
+      - Hostel or Budget Stay
+      - No Preference — Please Advise
+      required: true
     - id: 6
+      name: room_preference
+      label: Room Preference
+      hint: Bed configuration or room type you prefer.
+      type: select_one
+      options:
+      - Double / King Room
+      - Twin Room (Two Beds)
+      - Family Room
+      - No Preference
+      required: false
+    - id: 7
       name: arrival_date
       label: Arrival Date
-      hint: null
+      hint: When you plan to check in.
       type: date
       options: []
       required: true
-    - id: 7
-      name: arrival_time
-      label: Arrival Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 8
       name: departure_date
       label: Departure Date
-      hint: null
+      hint: When you plan to check out.
       type: date
       options: []
       required: true
     - id: 9
-      name: accommodation_type
-      label: Accommodation Type
-      hint: null
+      name: needs_transport
+      label: Do You Need Help With Transport to the Venue?
+      hint: We can share shuttle or transfer information.
       type: select_one
       options:
-      - Hotel
-      - Airbnb
-      - Hostel
-      required: true
+      - Yes, Please Send Transport Details
+      - No, I Will Arrange My Own Transport
+      required: false
     - id: 10
-      name: accommodation_address
-      label: Accommodation Address
-      hint: null
+      name: special_requests
+      label: Special Requests or Accessibility Needs
+      hint: Dietary, mobility, crib, or other needs we should know about.
       type: text
       options: []
       required: false
     - id: 11
-      name: additional_info
-      label: Additional Info
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else about your stay you want the couple or planner to know.
       type: text
       options: []
       required: false

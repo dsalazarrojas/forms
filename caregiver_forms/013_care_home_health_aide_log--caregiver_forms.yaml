@@ -20,35 +20,35 @@ inputSchema:
     - id: 3
       name: shift_date
       label: Shift Date
-      hint: null
+      hint: Enter the date this shift took place.
       type: date
       options: []
       required: true
     - id: 4
       name: shift_start_time
       label: Shift Start Time
-      hint: null
+      hint: Enter the time the shift began.
       type: time
       options: []
       required: true
     - id: 5
       name: shift_end_time
       label: Shift End Time
-      hint: null
+      hint: Enter the time the shift ended.
       type: time
       options: []
       required: true
     - id: 6
       name: resident_name
       label: Resident Name
-      hint: null
+      hint: Enter the resident's full name.
       type: text
       options: []
       required: true
     - id: 7
       name: resident_room_number
       label: Resident Room Number
-      hint: null
+      hint: Enter the resident's room number.
       type: text
       options: []
       required: true
@@ -113,7 +113,7 @@ inputSchema:
     - id: 15
       name: mobility_status
       label: Mobility Status During Shift
-      hint: null
+      hint: Select how the resident moved during the shift.
       type: select_one
       options:
       - Independent
@@ -150,7 +150,7 @@ inputSchema:
     - id: 18
       name: bowel_movements
       label: Bowel Movements
-      hint: null
+      hint: Record the number of bowel movements observed this shift.
       type: select_one
       options:
       - None
@@ -162,7 +162,7 @@ inputSchema:
     - id: 19
       name: urinary_output
       label: Urinary Output
-      hint: null
+      hint: Select the urinary output level observed this shift.
       type: select_one
       options:
       - Normal
@@ -230,7 +230,7 @@ inputSchema:
     - id: 24
       name: social_interactions
       label: Social Interactions
-      hint: null
+      hint: Select how the resident engaged with staff and others this shift.
       type: select_one
       options:
       - Very social and engaged
@@ -249,7 +249,7 @@ inputSchema:
     - id: 26
       name: family_visitors
       label: Family or Visitor Contact
-      hint: null
+      hint: Record whether family or visitors contacted the resident this shift.
       type: select_one
       options:
       - Yes - family visited
@@ -278,7 +278,7 @@ inputSchema:
     - id: 28
       name: sleep_patterns
       label: Sleep Patterns Observed
-      hint: null
+      hint: Describe the resident's sleep, including naps and restlessness.
       type: text
       options: []
       required: false
@@ -299,7 +299,7 @@ inputSchema:
     - id: 31
       name: supervisor_notification
       label: Was Supervisor Notified of Any Concerns
-      hint: null
+      hint: Confirm whether the supervisor was told about any concerns this shift.
       type: select_one
       options:
       - Yes - see notes
@@ -316,7 +316,7 @@ inputSchema:
     - id: 33
       name: log_completion_time
       label: Log Completion Time
-      hint: null
+      hint: Enter the time the log was finished.
       type: time
       options: []
       required: true

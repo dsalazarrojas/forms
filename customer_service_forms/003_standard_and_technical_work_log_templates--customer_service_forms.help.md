@@ -1,30 +1,42 @@
-The form "standard_and_technical_work_log_templates" is designed to provide a template for recording standard and technical work logs. This form can be used by individuals responsible for maintaining equipment, facilities, or services to document issues that arise during troubleshooting and technical activities. The form will help users to systematically record and track problems, errors, or anomalies, making it easier to identify patterns, causes, and solutions.
+# Standard and Technical Work Log
 
-The purpose of this form is to facilitate the maintenance and improvement of equipment, facilities, or services by collecting data on standard and technical work performed, issues encountered, and actions taken to resolve them. By completing this form, users can ensure that their work is documented accurately and consistently, reducing errors and improving future performance.
+## Purpose
 
-## How To Complete This Form
+This form is a work log for customer service and field service teams to record the standard maintenance and technical troubleshooting work they perform for each customer. Technicians, service reps, and facility staff use it to document what task was done, how the problem was diagnosed and resolved, and whether follow-up is still needed. The form collects the customer name, service date and time, work category, a description of the issue and its resolution, and any notes worth keeping on file.
 
-### Step 1: Select the Type of Log
-- Click on "Trouble Shooting Log" or "Technical Log" page to start the logging process.
+## Before you start
 
-### Step 2: Fill in the Relevant Information
-- Enter the description of the issue, error, or problem that you encountered.
-- Be as specific as possible, including details like date, time, and location.
+Have this information ready before you begin:
 
-### Step 3: Add Customer Information (Optional)
-- If you are interacting with a customer, enter their name.
+- The customer name and service date for the job, if known.
+- A clear description of the issue or task.
+- Any troubleshooting steps or diagnostic notes you took.
+- The final resolution or outcome of the work.
 
-## Field-by-Field Explanation
+## Completing the form
 
-### Trouble Shooting Log
-* **Trouble Shooting Log** (`trouble_shooting_log`, text, required): This is the main section where you can describe the issue or problem you are trying to troubleshoot.
-* **Technical Log** (`technical_log`, text, required): Similar to the trouble shooting log, this section is for documenting technical issues or problems.
-* **Customer Name** (`customer_name`, text, optional): If you are interacting with a customer, enter their name to keep track of their contact information.
+Work through the fields in order. Required fields must be filled in before the log can be submitted.
 
-## Tips
+* **Log Type** (required): Select whether this is a standard work log or a technical work log.
+* **Customer Name** (optional): The customer or client this work was performed for, if applicable.
+* **Service Date** (required): The date the work was performed.
+* **Service Time** (optional): The time the work was performed.
+* **Work Category** (required): Select the category that best describes the work performed.
+* **Issue or Task Description** (required): Describe the problem you addressed or the task you completed. Be specific about the symptoms or the request.
+* **Troubleshooting Steps** (optional): List the steps you took to diagnose the issue, if applicable.
+* **Resolution and Outcome** (optional): Describe how the issue was resolved and the final result.
+* **Equipment or System** (optional): The equipment, system, or facility the work relates to.
+* **Time Spent** (optional): Approximate time spent on this job, for example 2 hours.
+* **Follow-Up Needed** (required): Indicate whether follow-up work is still needed.
+* **Additional Notes** (optional): Add any other details that should be kept in the record.
 
-* Make sure to fill in all required fields to ensure that your work is properly documented.
-* Use specific and descriptive language when filling in the trouble shooting log and technical log sections.
-* If you are interacting with a customer, be sure to enter their name and any relevant details about your interaction with them. 
+Before submitting, confirm the issue description and resolution are complete enough that someone else could understand what was done without asking you.
 
-This form is designed to be a helpful tool for users to document their standard and technical work. By following these steps and filling in the required fields, users can create a comprehensive record of their work, making it easier to identify areas for improvement and provide better service to customers.
+## Before publishing
+
+Customize this form to fit your service team before you make it live:
+
+- Work categories: adjust the options in the Work Category list so they match the actual job types your team performs; add or remove categories instead of relying on the generic "Other" fallback.
+- Customer name: decide whether the Customer Name field should be required. If your company policy requires every log to be tied to a customer or work order, mark it required; otherwise keep it optional.
+- Follow-up workflow: if your team routes unresolved work into a ticketing or dispatch system, confirm the Follow-Up Needed answer can be exported or connected to that system so no log gets lost.
+- Service records: check your data retention rules for service logs. If this form stores customer data, confirm it is handled in line with your company's privacy and record-keeping policy before collecting it.

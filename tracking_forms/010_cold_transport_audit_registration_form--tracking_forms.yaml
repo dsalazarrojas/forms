@@ -201,11 +201,11 @@ inputSchema:
     - id: 22
       name: pre_trip_inspection
       label: Pre-Trip Inspection Completed
-      hint: Was inspection done
+      hint: Was the pre-trip inspection completed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Documented
       required: true
     - id: 23
@@ -252,11 +252,11 @@ inputSchema:
     - id: 27
       name: odor_present
       label: Unusual Odors Present
-      hint: Any strange smells
+      hint: Were any unusual odors detected
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 28
       name: door_seals_condition
@@ -307,12 +307,12 @@ inputSchema:
     - id: 32
       name: emergency_procedures
       label: Emergency Procedures Documented
-      hint: Breakdown procedures
+      hint: Are breakdown procedures documented
       type: select_one
       options:
-      - Yes Available
-      - Yes Not Available
-      - 'False'
+      - Yes, Available
+      - No, Not Available
+      - Not Verified
       required: true
     - id: 33
       name: compliance_issues
@@ -350,11 +350,11 @@ inputSchema:
     - id: 37
       name: follow_up_required
       label: Follow-Up Audit Required
-      hint: Is re-audit needed
+      hint: Is a re-audit needed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - To Be Determined
       required: true
     - id: 38

@@ -1,175 +1,72 @@
 # Roommate Agreement Form Template - Help Guide
 ## Purpose
-This Roommate Agreement Form Template is a document that helps you establish clear expectations and rules for shared living spaces. It's designed to manage co-occupancy by gathering information about roommates, utilities, rent, and lease duration.
+This form helps a group of roommates set out the ground rules for sharing a home: who pays what rent and utility share, how cleaning is handled, and what notice is expected before someone moves out. It is filled out together by the roommates who share the lease or living space, and each roommate's expectations about the rent, the licenses periods, responsibilities across utilities and cleaning can be recorded in the repeated sections for the second and third roommate. The result is a written record each person can refer back to if a disagreement comes up.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in the required fields with the relevant information.
-2. Select the correct options for each field.
-3. Review the form carefully to ensure you've covered all the necessary details.
+1. Enter the full names of all roommates this agreement covers.
+2. Choose the date the roommates move in.
+3. Enter the rent amount each roommate pays each month.
+4. Estimate the typical monthly utilities cost so the split is clear.
+5. Select how cleaning duty will be handled (self-clearing, rotating, or a hired service).
+6. Choose who keeps the common areas tidy.
+7. Enter how many kitchen utensils or appliances are shared.
+8. Enter the number of shared bathrooms.
+9. Choose who is named on the utility accounts.
+10. Complete the "renter type" fields for each roommate covered by the agreement, and note any lease or move-out notice terms agreed.
+11. Select the utilities that will be split, and indicate who pays the bills.
+12. Use the "Additional comments" field to record any other rules the group agrees to.
 
 ## Field-by-Field Explanation
 
-### Roommates Name (1)
-* **roommates_name**: Enter the name of each roommates (e.g., John Doe, Jane Doe).
+### Roommate Names (1)
+* **roommates_name** (text, required): The first and last names of every roommate covered by this agreement.
+* **move_in_date** (date, required): The date the roommates move into the shared home.
+* **room_rent** (number, required): The monthly rent amount per roommate, in dollars.
+* **utilities_cost** (number, required): The estimated monthly cost of shared utilities.
+* **cleaning_schedule** (select_multiple, optional): How cleaning duties will be handled - clean up after yourself, a rotating schedule, or a hired service.
+* **common_area_cleaning** (select_one, optional): Who is responsible for keeping the common areas tidy.
+* **shared_kitchen** (number, optional): Number of kitchen utensils or appliances that are shared.
+* **shared_bathroom** (number, optional): Number of bathroom facilities shared between roommates.
+* **utilities_billed_to** (select_one, optional): Who is named on the utility accounts for the home.
+* **renter_type** (select_multiple, optional): The standing of the first roommate on the lease (tenant, owner, or noted occupant).
+* **renter_status** (select_multiple, optional): Whether this person's account or lease line is active.
+* **notice_period** (select_one, optional): Days of notice a roommate must give before moving out (30 to 120).
+* **lease_duration** (select_one, optional): Length of the lease in months for the first roommate.
+* **roommates** (select_one, optional): Whether the agreement reaches more than one roommate.
 
-### Move-in Date (2)
-* **move_in_date**: Select the date you plan to move in (e.g., 2023-02-15).
+### Second Roommate Sections (2)
+* **renter_type_2** (select_multiple): The second roommate's standing on the lease, if applicable.
+* **renter_status_2** (select_multiple): Whether the second roommate's lease line is active.
+* **notice_period_2** (select_one): Move-out notice period in days for the second roommate.
+* **lease_duration_2** (select_one): Lease length in months for the second roommate.
+* **roommates_2** (select_one): Whether a second roommate is bound by the agreement.
 
-### Room Rent (3)
-* **room_rent**: Enter the rent amount for the shared space (e.g., $1,000).
+### Third Roommate (19)
+* **renter_type_3** (select_multiple): The third roommate's standing on the lease, if applicable.
+* **renter_status_3** (select_multiple): Whether the third roommate's lease line is active.
+* **notice_period_3** (select_one): Notice period in days for the third roommate.
+* **lease_duration_3** (select_one): Lease length in months for the third roommate.
+* **roommates_3** (select_one): Whether the third roommate is covered by this agreement.
 
-### Utilities Cost (4)
-* **utilities_cost**: Enter the estimated cost of utilities for the shared space (e.g., $100).
-
-### Cleaning Schedule (5)
-* **cleaning_schedule**: Select how you plan to handle cleaning duties:
-	+ Clean up after yourself
-	+ Clean up after each other
-	+ Hire a cleaning service
-	+ Other (please specify)
-
-### Common Area Cleaning (6)
-* **common_area_cleaning**: Choose who will be responsible for cleaning common areas:
-	+ You
-	+ Roommates
-	+ Neither
-
-### Shared Kitchen (7)
-* **shared_kitchen**: Enter the number of kitchen utensils or appliances shared (e.g., 1).
-
-### Shared Bathroom (8)
-* **shared_bathroom**: Enter the number of bathroom facilities shared (e.g., 1).
-
-### Utilities Billed To (9)
-* **utilities_billed_to**: Select who will pay for utilities:
-	+ You
-	+ Roommates
-	+ Neither
-
-### Renter Type (10)
-* **renter_type**: Choose the type of renter you are (e.g., Tenant, Owner).
-
-### Renter Status (11)
-* **renter_status**: Select your status as a renter:
-	+ Active
-	+ Inactive
-	+ Both
-
-### Notice Period (12)
-* **notice_period**: Choose the notice period for lease duration:
-	+ 30
-	+ 60
-	+ 90
-	+ 120
-
-### Lease Duration (13)
-* **lease_duration**: Select the length of the lease:
-	+ 1
-	+ 6
-	+ 12
-	+ 18
-
-### Roommates (14)
-* **roommates**: Choose if you have roommates:
-	+ Yes
-	+ No
-
-### Renter Type 2 (15)
-* **renter_type_2**: Choose the type of renter you are (e.g., Tenant, Owner).
-
-### Renter Status 2 (16)
-* **renter_status_2**: Select your status as a renter:
-	+ Active
-	+ Inactive
-	+ Both
-
-### Notice Period 2 (17)
-* **notice_period_2**: Choose the notice period for lease duration:
-	+ 30
-	+ 60
-	+ 90
-	+ 120
-
-### Lease Duration 2 (18)
-* **lease_duration_2**: Select the length of the lease:
-	+ 1
-	+ 6
-	+ 12
-	+ 18
-
-### Roommates 2 (19)
-* **roommates_2**: Choose if you have roommates:
-	+ Yes
-	+ No
-
-### Renter Type 3 (20)
-* **renter_type_3**: Choose the type of renter you are (e.g., Tenant, Owner).
-
-### Renter Status 3 (21)
-* **renter_status_3**: Select your status as a renter:
-	+ Active
-	+ Inactive
-	+ Both
-
-### Notice Period 3 (22)
-* **notice_period_3**: Choose the notice period for lease duration:
-	+ 30
-	+ 60
-	+ 90
-	+ 120
-
-### Lease Duration 3 (23)
-* **lease_duration_3**: Select the length of the lease:
-	+ 1
-	+ 6
-	+ 12
-	+ 18
-
-### Roommates 3 (24)
-* **roommates_3**: Choose if you have roommates:
-	+ Yes
-	+ No
-
-### Utilities (25)
-* **utilities**: Select which utilities you will pay for:
-	+ Water
-	+ Electricity
-	+ Gas
-	+ Internet
-	+ Cable TV
-	+ Other (please specify)
-
-### Renter Utilities (26)
-* **renter_utilities**: Choose if you will pay for utilities:
-	+ Yes
-	+ No
-
-### Utilities Billed To 2 (27)
-* **utilities_billed_to_2**: Select who will pay for utilities:
-	+ You
-	+ Roommates
-	+ Neither
-
-### Renter Utilities 2 (28)
-* **renter_utilities_2**: Choose if you will pay for utilities:
-	+ Yes
-	+ No
-
-### Utilities Billed To 3 (30)
-* **utilities_billed_to_3**: Select who will pay for utilities:
-	+ You
-	+ Roommates
-	+ Neither
-
-### Renter Utilities 3 (31)
-* **renter_utilities_3**: Choose if you will pay for utilities:
-	+ Yes
-	+ No
+### Shared Costs and Utilities (25)
+* **notes** (note, optional): Any other agreements between the roommates.
+* **utilities** (select_multiple, optional): Which utilities the roommates split (water, electricity, gas, internet, cable, other).
+* **renter_utilities** (select_one, optional): Whether the first roommate is responsible for a utility bill.
+* **utilities_billed_to_2** (select_one, optional): Who is billed for the second roommate's utility share.
+* **renter_utilities_2** (select_one, optional): Whether the second roommate covers a utility bill.
+* **utilities_billed_to_3** (select_one, optional): Who is billed for the third roommate's utility share.
+* **renter_utilities_3** (select_one, optional): Whether the third roommate covers a utility bill.
 
 ## Tips
 
-* Review the form carefully to ensure you've covered all the necessary details.
-* Discuss any questions or concerns with your roommates.
-* Keep a copy of this form for your records.
+* Discuss each section with your roommates before filling the form out, especially the notice period and the cleaning schedule.
+* Keep a copy of this form for each roommate and store it somewhere everyone can reach.
+* Update it when a housemate changes (a lease is a living record, not a one-time document).
+
+## Before Publishing
+
+* This template records household arrangements but is not a lease or a legal agreement substitute. Have a landlord or legal advisor check wording mirrors any main lease and follows local landlord-tenant rules, especially for notice periods and security deposits.
+* The form contains blank sections for a second and third roommate, which is only needed if that many people actually share the home. Remove any unused sections or fill them consistent with the real household.
+* Do not publish examples like "$1,000" as actual amounts in a shared guide; keep dollar figures placeholders so landlords and tenants fill in their own numbers.
+* Review who each utility bill and covers before submitting; mislaying who pays what can lead to a real dispute.

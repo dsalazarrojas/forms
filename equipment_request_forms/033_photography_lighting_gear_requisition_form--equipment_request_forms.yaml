@@ -1,84 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: photography_lighting_gear_requisition_form
+    title: Photography Lighting Gear Requisition
     pages:
     - id: 1
       name: photography_lighting_gear_requisition_form_page
-      label: Requester Information
-      hint: null
+      label: Requester Name
+      hint: Name of the photographer or crew member responsible for this requisition.
       type: text
       options: []
       required: true
     - id: 2
       name: requested_equipment
-      label: Equipment
-      hint: null
+      label: Lighting Gear Needed
+      hint: Select every type of lighting equipment this shoot requires; give quantities and specifications in Equipment Details.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Strobes and Flash Heads
+      - Continuous LED Panels
+      - Softboxes and Modifiers
+      - Umbrellas and Reflectors
+      - Light Stands and C-Stands
+      - Boom Arms and Counterweights
+      - Grids, Snoots, and Gels
+      - Wireless Triggers and Sync Cables
+      - Battery Packs and Power Supplies
+      - Background Support Systems
+      - Other
+      required: true
     - id: 3
       name: requested_equipment_details
       label: Equipment Details
-      hint: null
-      type: note
+      hint: List each item with quantity and any must-have specs, e.g. "2x 1200W strobes with modeling lamps, 1x 5ft octabox".
+      type: text
       options: []
       required: false
     - id: 4
       name: delivery_date
       label: Desired Delivery Date
-      hint: null
+      hint: Date you need the gear in hand for pre-shoot testing or setup.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: delivery_time
-      label: Desired Time
-      hint: null
+      label: Desired Delivery Time
+      hint: Preferred time of day for delivery, within business hours where possible.
       type: time
       options: []
       required: false
     - id: 6
       name: pickup_date
-      label: Pickup Date
-      hint: null
+      label: Collection Date After the Shoot
+      hint: If the equipment room collects gear from your location, the date they should pick it up.
       type: date
       options: []
       required: false
     - id: 7
       name: pickup_time
-      label: Pickup Time
-      hint: null
+      label: Collection Time After the Shoot
+      hint: Preferred collection window on that date.
       type: time
       options: []
       required: false
     - id: 8
       name: return_date
-      label: Return Date
-      hint: null
+      label: Self-Return Date
+      hint: If you are bringing the gear back yourself, the day you will return it.
       type: date
       options: []
       required: false
     - id: 9
       name: return_time
-      label: Return Time
-      hint: null
+      label: Self-Return Time
+      hint: Approximate time you'll be at the equipment counter to return everything.
       type: time
       options: []
       required: false
     - id: 10
       name: return_notes
-      label: Return Notes
-      hint: null
-      type: note
+      label: Return Instructions or Notes
+      hint: Anything the equipment team should know about the return — packing preferences, damaged accessories, extension requests.
+      type: text
       options: []
       required: false
     - id: 11
       name: contact_person
-      label: Contact Person
-      hint: null
+      label: On-Site Contact Person
+      hint: Who should receive or hand off the gear on shoot day, if different from the requester — include a phone number in the details.
       type: text
       options: []
       required: false

@@ -1,21 +1,27 @@
-# tool_and_equipment_allocation_form - Help Guide
+# Tool and Equipment Allocation Form - Help Guide
+
 ## Purpose
-This form is used to manage the allocation of tools and equipment for projects within the organization.
+This form records who is taking which tools and equipment out of storage and for how long, so the equipment stock stays accounted for. It is used by team members and supervisors to request equipment for a project, note the specific items and quantities issued, and set a return date. The form collects the requester, department, project, and the categories of equipment needed so the equipment manager can allocate stock and follow up on returns.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the project requirements and select all tools and equipment that are necessary for the project.
-2. Select the tools and equipment that are actually being used on the project by choosing "Yes" from the "Tool And Equipment" dropdown.
-3. If the project does not require any tools and equipment, select "No" from the "Tool And Equipment" dropdown.
-4. If you are not sure which tools and equipment are required for the project, you can select "Yes" on the "Tool And Equipment" dropdown and add comments or notes to help clarify the requirements.
-5. Select the project that this form is being allocated for by choosing "Yes" or "No" from the "Project" dropdown.
-6. Enter the date when the allocated tools and equipment are due back by in the "Due Back" field, if applicable.
+Start with your name, department, and the project the equipment is for. Then select the categories of tools and equipment you need and, where useful, name the specific items and quantities. Finish with the return date and any handling notes.
 
 ## Field-by-Field Explanation
 
-* **Tool And Equipment** (`tool_and_equipment`, select_multiple, required: false): Select all tools and equipment that are necessary for the project. Choose "Yes" for each tool and equipment that you know will be used on the project.
-* **Assigned Tool** (`assigned_tool`, text, required: false): Enter the name of the tool or equipment that is assigned to this project, if applicable. This is useful if you want to keep a record of which specific tool or equipment is allocated.
-* **Project** (`project`, select_one, required: false): Select the project that this form is being allocated for. You can only choose "Yes" for a single project.
-* **Due Back** (`due_back`, date, required: false): Enter the date when the allocated tools and equipment are due back, if applicable.
-* **Tool And Equipment** (`tool_and_equipment`, select_multiple, required: false): This field is a duplicate of the first "Tool And Equipment" field, and is intended to confirm that the project requires tools and equipment.
+* **Requester Name (Page 1)**: Enter the name of the person requesting the equipment.
+* **Department (Page 1)**: Enter the department or team this request is for.
+* **Project (Page 1)**: Enter the project this equipment will be used for.
+* **Tools and Equipment Needed (Page 2)**: Select the categories of tools and equipment you need. You can choose more than one.
+* **Assigned Tool or Equipment (Page 2)**: Enter the specific item assigned to you, such as its name or serial number.
+* **Quantity (Page 2)**: Enter how many of the item you need.
+* **Due Back Date (Page 2)**: Enter the date the equipment must be returned.
+* **Expected Return Condition (Page 3)**: Select the expected condition of the equipment when it is returned.
+* **Notes (Page 3)**: Add any notes about how the equipment will be used or handled.
+
+## Before publishing
+This form tracks company-owned equipment, so make sure the equipment list is checked against your actual inventory before it goes live. Set a clear expectation for return dates and responsibility for damage, and have the equipment manager follow up on items past their due date. Do not use this form to approve high-risk or safety-critical equipment without the review process your organization already uses.
+
+## Tips
+* Name the specific items or serial numbers whenever possible so the equipment manager can identify what was issued.
+* Set a realistic due back date and return items on time so others can use them.
+* Report any equipment that is damaged on return so it can be repaired or retired.

@@ -80,7 +80,7 @@ This form is designed to guide you through the process of submitting a refund cl
   * Type: `select_one`
   * Required: `true`
   * Options:
-    - `True`
+    - Yes
     - `False`
 - **Authorize Claim**: Authorize the processing of your claim.
   * Type: `select_one`
@@ -92,7 +92,7 @@ This form is designed to guide you through the process of submitting a refund cl
   * Type: `select_one`
   * Required: `true`
   * Options:
-    - `True`
+    - Yes
     - `False`
 - **Date of Submission**: Select the date when you submitted this form.
   * Type: `date`

@@ -1,98 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: happy-hr-waitlist-sign-up
+    title: Happy Hour Waitlist Sign-Up
     pages:
     - id: 1
-      name: happy_hr_waitlist_sign_up_page1
-      label: Happy Hour Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: The name the table reservation should be under.
       type: text
       options: []
       required: true
     - id: 2
-      name: customer_name
-      label: customer-name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where we send your waitlist confirmation and any schedule changes.
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Mobile Number
+      hint: Optional - we can text you when your table is ready instead of emailing.
       type: text
       options: []
       required: false
-    - id: 5
-      name: number_in_people
-      label: number-in-people
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 6
-      name: date_and_time
-      label: date-and-time
-      hint: null
+    - id: 4
+      name: visit_date
+      label: Happy Hour Date
+      hint: Which day's happy hour you want to join.
       type: date
       options: []
       required: true
+    - id: 5
+      name: arrival_window
+      label: Preferred Arrival Window
+      hint: When you expect to arrive so we can hold your place for that stretch.
+      type: select_one
+      options:
+      - 4-5 PM
+      - 5-6 PM
+      - 6-7 PM
+      required: true
+    - id: 6
+      name: party_size
+      label: Party Size
+      hint: How many people are coming, including yourself.
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: table_size
-      label: table-size
-      hint: null
+      name: seating_preference
+      label: Seating Preference
+      hint: We do our best to match your preference, subject to availability.
+      type: select_one
+      options:
+      - Indoor table
+      - Patio table
+      - Bar high tops
+      - Booth
+      - No preference
+      required: false
+    - id: 8
+      name: special_occasion
+      label: Special Occasion
+      hint: Tell us if you're celebrating - we'll mention it when confirming your table.
+      type: select_one
+      options:
+      - Birthday
+      - Team or work gathering
+      - Catching up with friends
+      - No occasion - just happy hour
+      required: false
+    - id: 9
+      name: notes
+      label: Anything Else We Should Know
+      hint: Accessibility needs, high chairs, or other requests. We'll do our best to accommodate.
       type: text
       options: []
       required: false
-    - id: 8
-      name: waitlist_position
-      label: waitlist-position
-      hint: null
-      type: select_one
-      options:
-      - First in line
-      - Second in line
-      - Third in line
-      required: true
-    - id: 9
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 10
-      name: confirmation
-      label: confirmation
-      hint: null
+      name: waitlist_acknowledgement
+      label: Waitlist Acknowledgement
+      hint: Joining the waitlist does not guarantee a table - seats are confirmed by our team as space opens up.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 11
-      name: confirmation_2
-      label: confirmation-2
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 12
-      name: confirmation_3
-      label: confirmation-3
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      - Yes, I understand this is a request, not a confirmed table
+      required: true

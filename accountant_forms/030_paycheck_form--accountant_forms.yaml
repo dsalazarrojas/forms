@@ -1,73 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: paycheck form
+    title: Paycheck Information Form
     pages:
     - id: 1
-      name: paycheck_form_employee
-      label: Paycheck Form Employee
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: employee_full_name
+      label: Employee Full Name
+      hint: Enter the employee's full legal name as it appears on payroll records.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: paycheck_form_employer
-      label: Paycheck Form Employer
-      hint: null
-      type: select_one
-      options:
-      - ABC Company
-      - DEF Company
-      - GHI Company
-      required: false
+      name: employee_email
+      label: Employee Email Address
+      hint: Enter the work email where the pay stub should be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: paycheck_form_salary
-      label: Paycheck Form Salary
-      hint: null
-      type: number
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID or payroll number, for example EMP-04218.
+      type: text
       options: []
       required: false
     - id: 4
-      name: paycheck_form_tax
-      label: Paycheck Form Tax
-      hint: null
+      name: employer_name
+      label: Employer or Company Name
+      hint: Enter the legal name of the employer issuing the paycheck.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: pay_period_start
+      label: Pay Period Start Date
+      hint: Select the first day of the pay period.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: pay_period_end
+      label: Pay Period End Date
+      hint: Select the last day of the pay period.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: pay_date
+      label: Pay Date
+      hint: Select the date the paycheck is issued or will be issued.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: gross_pay
+      label: Gross Pay Amount
+      hint: Enter gross pay for the period before taxes and deductions.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: total_deductions
+      label: Total Taxes and Deductions
+      hint: Enter total taxes, benefits, and other withholdings for the period.
       type: number
       options: []
       required: false
-    - id: 5
-      name: paycheck_form_date
-      label: Paycheck Form Date
-      hint: null
-      type: date
+    - id: 10
+      name: net_pay
+      label: Net Pay Amount
+      hint: Enter net pay after deductions, if known; leave blank if it should be calculated by payroll.
+      type: number
       options: []
       required: false
-    - id: 6
-      name: paycheck_form_time
-      label: Paycheck Form Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: paycheck_form_note
-      label: Paycheck Form Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: paycheck_form_email
-      label: Paycheck Form Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: paycheck_form_phone
-      label: Paycheck Form Phone
-      hint: null
+    - id: 11
+      name: payment_method
+      label: Payment Method
+      hint: Select how the paycheck will be delivered.
+      type: select_one
+      options:
+      - Direct Deposit
+      - Paper Check
+      - Payroll Card
+      - Other
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any clarification for payroll, for example corrections to a prior period.
       type: text
       options: []
       required: false

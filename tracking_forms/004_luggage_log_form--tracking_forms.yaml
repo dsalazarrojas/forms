@@ -1,67 +1,95 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Luggage Log Form
     pages:
     - id: 1
-      name: form_title
-      label: form_title
-      hint: null
+      name: passenger_name
+      label: Passenger Name
+      hint: Enter the full name as shown on the travel document
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: form_category
-      hint: null
-      type: select_multiple
-      options:
-      - Tracking Forms
-      - Travel Agent Forms
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where you can be reached about your luggage
+      type: text
+      options: []
       required: false
     - id: 3
-      name: form_description
-      label: form_description
-      hint: null
+      name: luggage_tag_number
+      label: Luggage Tag Number
+      hint: Enter the tag number from your baggage receipt, for example 1234567890
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form_form_ids
-      label: form_form_ids
-      hint: null
+      name: flight_number
+      label: Flight Number
+      hint: Enter the flight number, for example AA123
       type: text
       options: []
       required: false
     - id: 5
-      name: form_title
-      label: title
-      hint: null
+      name: departure_airport
+      label: Departure Airport
+      hint: Enter the departure airport code or name
       type: text
       options: []
       required: false
     - id: 6
-      name: form_description
-      label: description
-      hint: null
+      name: arrival_airport
+      label: Arrival Airport
+      hint: Enter the destination airport code or name
       type: text
       options: []
       required: false
     - id: 7
-      name: form_output_file
-      label: output_file
-      hint: null
+      name: luggage_description
+      label: Luggage Description
+      hint: Describe the luggage, for example black 24-inch hard-shell suitcase
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: check_in_date
+      label: Check-In Date
+      hint: Select the date the luggage was checked in
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: check_in_time
+      label: Check-In Time
+      hint: Select the time the luggage was handed over
+      type: time
+      options: []
+      required: false
+    - id: 10
+      name: current_status
+      label: Current Status
+      hint: Select the current handling status of the luggage
+      type: select_one
+      options:
+      - Checked In
+      - In Transit
+      - Arrived
+      - Delivered to Passenger
+      - Delayed
+      - Lost or Missing
+      required: true
+    - id: 11
+      name: storage_location
+      label: Storage Location
+      hint: Enter the current storage or claim area, if known
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: handler_notes
+      label: Handler Notes
+      hint: Add any handling notes, such as fragile or priority tag
       type: text
       options: []
       required: false

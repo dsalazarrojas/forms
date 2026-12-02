@@ -1,199 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: pre-competition-anxiety-assessment
+    title: Pre-Competition Anxiety Self-Assessment
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: athlete_name
+      label: Athlete Full Name
+      hint: Enter your name as the athlete completing this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email
+      hint: Enter your email in case we need to confirm your submission.
+      type: email
+      options: []
+      required: false
+    - id: 3
+      name: sport
+      label: Sport
+      hint: Enter the sport you will be competing in.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: team_name
+      label: Team Name
+      hint: Enter the name of your team or club, if you compete for one.
       type: text
       options: []
       required: false
-    - id: 2
-      name: anxiety_level
-      label: anxiety-level
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 3
-      name: anxiety_frequency
-      label: frequency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: anxiety_duration
-      label: duration
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 5
-      name: anxiety_symptoms
-      label: symptoms
-      hint: null
+      name: competition_name
+      label: Competition Name
+      hint: Enter the name of the upcoming competition, such as the regional championship.
       type: text
       options: []
       required: true
     - id: 6
-      name: anxiety_impact
-      label: anxiety-impact
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: competition_date
+      label: Competition Date
+      hint: Enter the date of the competition you are preparing for.
+      type: date
+      options: []
       required: false
     - id: 7
-      name: anxiety_strategies
-      label: strategies
-      hint: null
+      name: currently_anxious
+      label: How Anxious Do You Feel Right Now?
+      hint: Rate how anxious you feel today from 1 (calm) to 10 (extremely anxious).
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: anxiety_frequency
+      label: How Often Do You Feel Anxious?
+      hint: Choose the option that best describes how often worrying about performance affects you.
+      type: select_one
+      options:
+      - Rarely or never
+      - Sometimes, before bigger competitions
+      - Often, before most competitions
+      required: true
+    - id: 9
+      name: anxiety_duration
+      label: When Does the Anxiety Start?
+      hint: Select when anxious feelings usually begin before a competition.
+      type: select_multiple
+      options:
+      - The night before
+      - The morning of
+      - Right before I compete
+      - Not sure
+      required: false
+    - id: 10
+      name: anxiety_symptoms
+      label: What Symptoms Do You Notice?
+      hint: Describe what you feel, such as racing heart, sweating, restlessness, or trouble concentrating.
       type: text
       options: []
       required: false
-    - id: 8
-      name: anxiety_reduction
-      label: reduction
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: overall_anxiety
-      label: anxiety-level
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 11
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
+      name: anxiety_impact
+      label: How Does Anxiety Affect You?
+      hint: Select all the ways anxious feelings affect you on competition day.
+      type: select_multiple
+      options:
+      - Trouble sleeping
+      - Hard to focus
+      - Jittery or tense body
+      - Loss of confidence
+      - Stomach or appetite changes
+      required: false
     - id: 12
-      name: phone
-      label: phone
-      hint: null
+      name: coping_strategies
+      label: What Helps You Manage It?
+      hint: Tell us what tends to help, such as breathing exercises, a warm-up routine, or talking to a coach.
       type: text
       options: []
       required: false
     - id: 13
-      name: athlete_name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: wants_support
+      label: Would You Like Follow-Up Support?
+      hint: Choose whether you would like confidence or relaxation tips from a coach or sports psychologist.
+      type: select_one
+      options:
+      - Yes, I would like support
+      - Not right now
+      required: false
     - id: 14
-      name: competition_name
-      label: competition
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: team_name
-      label: team
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: event_name
-      label: event
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: sport
-      label: sport
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: sport_type
-      label: type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: competition_level
-      label: competition-level
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: anxiety_level_numeric
-      label: anxiety-level-numeric
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: anxiety_frequency_numeric
-      label: frequency-numeric
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: overall_anxiety_numeric
-      label: overall-anxiety-numeric
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 26
-      name: comments
-      label: comments
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else about how you've felt preparing for this competition.
       type: note
       options: []
       required: false

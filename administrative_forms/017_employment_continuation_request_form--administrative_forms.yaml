@@ -1,156 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: employment_continuation_request_form
+    title: Employment Continuation Request Form
     pages:
     - id: 1
-      name: employee_details
-      label: Employee Details
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: employment_start_date
-      label: employment_start_date
-      hint: null
-      type: date
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee or payroll ID, if you have one. Optional.
+      type: text
       options: []
       required: false
     - id: 3
-      name: employment_end_date
-      label: employment_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: reason_for_leaving
-      label: reason_for_leaving
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: supporting_documents
-      label: supporting_documents
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: employee_signature
-      label: employee_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: manager_signature
-      label: manager_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: department
       label: Department
-      hint: null
+      hint: Select the department you work in.
       type: select_one
       options:
       - HR
       - Sales
       - Marketing
       - IT
+      - Other
       required: true
-    - id: 9
-      name: location
-      label: Location
-      hint: null
+    - id: 4
+      name: job_title
+      label: Job Title
+      hint: Enter your current job title.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: work_location
+      label: Work Location
+      hint: Enter your primary work location. Optional.
       type: text
       options: []
       required: false
+    - id: 6
+      name: employment_start_date
+      label: Employment Start Date
+      hint: Enter the date your current employment began. Optional.
+      type: date
+      options: []
+      required: false
+    - id: 7
+      name: current_end_date
+      label: Current Employment End Date
+      hint: Enter the date your current employment or contract is scheduled to end.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: continuation_start_date
+      label: Requested Continuation Start Date
+      hint: Enter the date you are requesting employment to continue from.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: reason_for_request
+      label: Reason for Request
+      hint: Select the reason you are requesting to continue your employment.
+      type: select_one
+      options:
+      - Contract Renewal
+      - Return From Leave
+      - Reorganization Continuation
+      - Other
+      required: true
     - id: 10
-      name: job_title
-      label: Job Title
-      hint: null
+      name: request_details
+      label: Request Details
+      hint: Explain the circumstances behind your request. Optional.
       type: text
       options: []
       required: false
     - id: 11
-      name: reason_for_leaving
-      label: reason_for_leaving
-      hint: null
-      type: select_multiple
-      options:
-      - Relocation
-      - Career Change
-      - Retirement
-      - Other
-      required: true
+      name: supporting_documents
+      label: Supporting Documents
+      hint: Attach any supporting documents, such as a contract, leave paperwork, or other references. Optional.
+      type: text
+      options: []
+      required: false
     - id: 12
+      name: employee_signature
+      label: Employee Signature
+      hint: Type your full name to confirm the information above is accurate.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: employee_signature_date
+      label: Employee Signature Date
+      hint: Enter today's date.
+      type: date
+      options: []
+      required: true
+    - id: 14
       name: manager_name
       label: Manager Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: manager_contact_number
-      label: Manager Contact Number
-      hint: null
+      hint: Enter the name of your manager or the person who will approve this request. Optional.
       type: text
       options: []
       required: false
     - id: 15
       name: manager_email
       label: Manager Email
-      hint: null
+      hint: Enter the manager's email address for approval routing. Optional.
       type: email
       options: []
       required: false
     - id: 16
-      name: manager_department
-      label: Manager Department
-      hint: null
+      name: manager_signature
+      label: Manager Signature
+      hint: For approval use. The manager types their full name here.
       type: text
       options: []
       required: false
     - id: 17
-      name: manager_job_title
-      label: Manager Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: date_of_last_evaluation
-      label: Date Of Last Evaluation
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: reason_for_requesting_termination
-      label: reason_for_requesting_termination
-      hint: null
-      type: select_multiple
-      options:
-      - Unemployment
-      - Redundancy
-      - Other
-      required: true
-    - id: 20
       name: manager_signature_date
       label: Manager Signature Date
-      hint: null
+      hint: For approval use. The manager enters the date of approval.
       type: date
       options: []
       required: false

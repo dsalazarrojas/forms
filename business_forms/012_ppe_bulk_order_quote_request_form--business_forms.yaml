@@ -1,72 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: ppe_bulkoorder_quote_request_form
+    title: PPE Bulk Order Quote Request Form
     pages:
     - id: 1
       name: business_name
       label: Business Name
-      hint: null
+      hint: Legal or trading name for the quotation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_name
-      label: contact_name
-      hint: null
+      label: Contact Name
+      hint: Person the supplier should contact about this quote.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Contact Email
+      hint: For the written quote and follow-up.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Contact Phone
+      hint: Optional number for urgent clarifications.
       type: text
       options: []
       required: false
     - id: 5
       name: business_address
-      label: business_address
-      hint: null
+      label: Business Address
+      hint: Delivery or billing address to estimate shipping.
       type: text
       options: []
       required: false
     - id: 6
-      name: quote_date
-      label: quote_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: delivery_date
-      label: delivery_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
       name: items_needed
-      label: items_needed
-      hint: List the items you are interested in ordering.
+      label: Items Needed
+      hint: Select all PPE categories you want quoted.
       type: select_multiple
       options:
-      - Hard hat
-      - Safety glasses
-      - Earplugs
-      - Face shield
+      - Hard Hats
+      - Safety Glasses / Goggles
+      - Earplugs / Ear Muffs
+      - Face Shields
+      - Gloves (Nitrile / Latex / Work)
+      - Coveralls / Gowns
+      - High-Visibility Vests
+      - Respirators / Masks
+      - Other (describe below)
+      required: true
+    - id: 7
+      name: quantities
+      label: Estimated Quantities
+      hint: Approximate quantity per item, e.g. 200 gloves, 50 hard hats. Rough estimates are fine.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: needed_by_date
+      label: Needed-By Date
+      hint: When you need the order delivered. Helps the supplier confirm stock and lead time.
+      type: date
+      options: []
       required: false
     - id: 9
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
+      name: additional_details
+      label: Additional Details
+      hint: Sizes, colours, brands, certification requirements, or budget range.
+      type: text
       options: []
       required: false

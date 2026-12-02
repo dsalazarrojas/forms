@@ -5,120 +5,88 @@ inputSchema:
     pages:
     - id: 1
       name: employee_id
-      label: employee_id
-      hint: null
+      label: Employee ID
+      hint: Optional. Enter the employee's ID as shown in the HR system.
       type: text
       options: []
       required: false
     - id: 2
       name: employee_name
-      label: Employee Name
-      hint: null
+      label: Employee name
+      hint: Enter the full name of the employee whose salary is changing.
       type: text
       options: []
       required: true
     - id: 3
-      name: salary_change_date
-      label: Salary Change Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 4
-      name: salary_change_amount
-      label: Salary Change Amount
-      hint: null
+      name: current_salary
+      label: Current salary
+      hint: Enter the employee's current salary before this change.
       type: number
       options: []
       required: true
+    - id: 4
+      name: salary_change_type
+      label: Type of salary change
+      hint: Choose the kind of change being requested.
+      type: select_one
+      options:
+      - Increase
+      - Decrease
+      - Correction
+      required: true
     - id: 5
-      name: reason_for_request
-      label: Reason for Request
-      hint: null
-      type: text
+      name: new_salary
+      label: New salary amount
+      hint: Enter the salary amount after the change is applied.
+      type: number
       options: []
       required: true
     - id: 6
-      name: approval_status
-      label: Approval Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Denied
+      name: salary_change_date
+      label: Effective date of the change
+      hint: Choose the date the salary change should take effect.
+      type: date
+      options: []
       required: true
     - id: 7
-      name: comments
-      label: Comments
-      hint: null
+      name: reason_for_request
+      label: Reason for the request
+      hint: Explain why the salary adjustment is being requested.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: employee_comments
-      label: Employee Comments
-      hint: null
+      name: supporting_details
+      label: Supporting details
+      hint: Optional. Add context such as performance review results, market adjustment, or a promotion.
       type: text
       options: []
       required: false
     - id: 9
-      name: approver_id
-      label: Approver ID
-      hint: null
+      name: requester_name
+      label: Requested by
+      hint: Enter the name of the person submitting the request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: approver_name
-      label: Approver Name
-      hint: null
+      name: requester_title
+      label: Requester's title
+      hint: Optional. Enter the job title of the person submitting the request.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: approver_comments
-      label: Approver Comments
-      hint: null
+      name: approver_name
+      label: Approving manager
+      hint: Enter the name of the manager who will approve the change.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
       required: true
-    - id: 16
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
+    - id: 12
+      name: comments
+      label: Additional comments
+      hint: Optional. Add any other information the approver should know.
+      type: text
+      options: []
       required: false

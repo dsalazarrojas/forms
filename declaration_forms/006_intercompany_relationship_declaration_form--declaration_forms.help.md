@@ -1,56 +1,37 @@
 # Intercompany Relationship Declaration Form - Help Guide
+
 ## Purpose
-This form is used to declare a relationship between an individual and your company. It captures information about the individual, such as their name, contact details, and relationship type, to verify their affiliation with your company.
+This form lets an employee, contractor, or board member declare a personal or business relationship with an outside party that interacts with the company, such as a business partner, client, supplier, or colleague. It collects the declarant's contact details, the identity and nature of the related party, and any ownership interest, so the organization can flag potential conflicts of interest and keep accurate relationship records. Completed declarations are typically reviewed by HR, compliance, or finance before they are filed.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
 
-1. Enter the individual's first name in the "First Name" field.
-2. Enter the individual's last name in the "Last Name" field.
-3. Enter your position within the company in the "Position" field.
-4. Enter the individual's date of birth in the "Date of Birth" field.
-5. Enter the individual's email address in the "Email" field.
-6. Select the type of relationship between the individual and the company from the "Relationship Type" field.
-7. Enter a brief description of the individual's relationship with the company in the "Related Party" field.
-8. Enter the percentage of ownership or control held by the individual in the "Percentage Owned" field.
-9. Select the date on which the declaration was made in the "Declaration Date" field.
-10. Select the status of the submission from the "Submission Status" field.
-11. Select the type of submitter from the "Submitter" field.
-12. Enter any comments or notes about the submission in the "Comments" field.
-13. Enter any notes about the declaration in the "Declaration Notes" field.
-14. Enter any notes about the submission in the "Submission Notes" field.
-15. Indicate whether the declaration has been signed by the individual in the "Declaration Signed?" field.
-16. Enter the email address of the submitter in the "Submitter Email" field.
-17. Enter the phone number of the submitter in the "Submitter Phone" field.
-18. Select the type of relationship between the submitter and the company from the "Submitter Relationship Type" field.
-19. Enter the email address of the related party in the "Related Party Email" field.
-20. Enter the phone number of the related party in the "Related Party Phone" field.
-21. Select the date on which the submission was made in the "Submission Date" field.
+1. Enter your full name in the "Full Name" field.
+2. Enter the role you hold within the company in the "Position / Job Title" field.
+3. Enter your company email address in the "Work Email" field.
+4. Enter the department or business unit you belong to in the "Company / Department" field.
+5. Select the option that best describes the party you are declaring a relationship with from the "Relationship Type" field.
+6. Enter the name of the person or organization in the "Related Party Name" field.
+7. If applicable, briefly describe the connection in the "Relationship Details" field.
+8. If the related party holds an ownership interest in the company, enter the percentage in the "Ownership Percentage" field.
+9. Select the date you are completing the declaration in the "Declaration Date" field.
+10. Select "Yes" in the "I Confirm the Declaration" field to confirm the information is accurate and complete, then submit.
 
 ## Field-by-Field Explanation
 
-* **First Name**: Enter the individual's first name as it appears on their official identification.
-* **Last Name**: Enter the individual's last name as it appears on their official identification.
-* **Position**: Enter your position within the company.
-* **Date of Birth**: Enter the individual's date of birth in the format MM/DD/YYYY.
-* **Email**: Enter the individual's email address.
-* **Company**: Enter the name of the company with which the individual is related.
-* **Job Title**: Enter the individual's job title.
-* **Relationship Type**: Select the type of relationship between the individual and the company (Business Partner, Client, Colleague, Other).
-* **Related Party**: Briefly describe the individual's relationship with the company.
-* **Percentage Owned**: Enter the percentage of ownership or control held by the individual.
-* **Declaration Date**: Enter the date on which the declaration was made.
-* **Submission Date**: Enter the date on which the submission was made.
-* **Submission Status**: Select the status of the submission (Pending, Approved, Rejected).
-* **Submitter**: Select the type of submitter (User, Manager, Other).
-* **Comments**: Enter any comments or notes about the submission.
-* **Declaration Notes**: Enter any notes about the declaration.
-* **Submission Notes**: Enter any notes about the submission.
-* **Declaration Signed?**: Indicate whether the declaration has been signed by the individual.
-* **Submitter Email**: Enter the submitter's email address.
-* **Submitter Phone**: Enter the submitter's phone number.
-* **Submitter Relationship Type**: Select the type of relationship between the submitter and the company (Business Partner, Client, Colleague, Other).
-* **Related Party Email**: Enter the email address of the related party.
-* **Related Party Phone**: Enter the phone number of the related party.
-* **Declaration Date**: Enter the date on which the declaration was made.
-* **Submission Date**: Enter the date on which the submission was made.
+* **Full Name**: Enter your full legal name as it appears on company records.
+* **Position / Job Title**: Enter the role you hold within the company.
+* **Work Email**: Enter your company email address so the review team can reach you about this declaration.
+* **Company / Department**: Enter the department or business unit you belong to.
+* **Relationship Type**: Select the option that best describes the party you are declaring a relationship with (Business Partner, Client, Supplier / Vendor, Colleague, Family Member, Other).
+* **Related Party Name**: Enter the name of the person or organization this relationship involves.
+* **Relationship Details**: Briefly describe how you are connected to the related party, such as the nature of your dealings with them.
+* **Ownership Percentage**: If the related party holds an ownership or financial interest in the company, enter the percentage (0-100). Leave blank if not applicable.
+* **Declaration Date**: Enter the date you are completing this declaration.
+* **I Confirm the Declaration**: Select "Yes" to confirm the information above is accurate and complete to the best of your knowledge. A "No" response indicates the declaration should not be submitted.
+
+## Before publishing
+- Decide which team owns and reviews these declarations (for example HR, compliance, or finance) and add that team's contact details to the form instructions before making it public.
+- This form records a self-reported relationship only. It does not replace a formal conflict-of-interest or transfer-pricing policy, so route completed declarations to the appropriate reviewer rather than treating submission as final approval.
+- Review how the collected personal data (names, contact details, ownership information) will be handled against your organization's privacy and confidentiality obligations before enabling the form.
+- If you keep the ownership-percentage question, clarify in your internal instructions whether it refers to voting shares, equity, or other interests so responses are interpreted consistently.

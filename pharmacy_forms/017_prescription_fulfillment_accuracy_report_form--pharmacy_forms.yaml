@@ -4,238 +4,160 @@ inputSchema:
     title: Prescription Fulfillment Accuracy Report Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: report_intro
+      label: Prescription Accuracy Report
+      hint: Record a prescription fulfillment accuracy issue, the corrective action taken, and the management follow-up.
       type: note
       options: []
       required: false
     - id: 2
-      name: location_id
+      name: location
       label: Location
-      hint: Select your location
+      hint: The pharmacy or store where the prescription was filled.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Location 1
+      - Location 2
+      - Location 3
+      - Other
+      required: true
     - id: 3
-      name: date_of_submission
+      name: submission_date
       label: Date of Submission
-      hint: null
+      hint: The date this report is filed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: prescription_id
       label: Prescription ID
-      hint: null
-      type: number
+      hint: The prescription number from the label, bag, or pharmacy system.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: The patient's name as it appears on the prescription. This is protected health information.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: pharmacist_name
       label: Pharmacist Name
-      hint: null
+      hint: The pharmacist or technician who filled the prescription.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: fulfillment_status
       label: Fulfillment Status
-      hint: Select fulfillment status
+      hint: What was wrong with this fulfillment, if anything.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Filled Correctly
+      - Error - Wrong Drug
+      - Error - Wrong Strength
+      - Error - Wrong Quantity
+      - Error - Wrong Patient
+      - Error - Wrong Labeling
+      - Other Error
+      required: true
     - id: 8
       name: accuracy_rating
       label: Accuracy Rating
-      hint: null
-      type: number
-      options: []
-      required: false
+      hint: Internal rating of the fulfillment - accurate, minor discrepancy, or significant error.
+      type: select_one
+      options:
+      - 3 - Accurate
+      - 2 - Minor Discrepancy
+      - 1 - Significant Error
+      required: true
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
+      name: incident_description
+      label: Description of the Issue
+      hint: Describe what happened in plain detail, such as what was expected versus what was dispensed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: action_taken
       label: Action Taken
-      hint: null
+      hint: The correction made, such as re-filling, contacting the prescriber, or notifying the patient.
       type: text
       options: []
       required: false
     - id: 11
       name: action_taken_by
-      label: Action Taken by
-      hint: null
+      label: Action Taken By
+      hint: Who carried out the corrective action.
       type: text
       options: []
       required: false
     - id: 12
       name: action_taken_date
       label: Action Taken Date
-      hint: null
+      hint: When the corrective action was completed.
       type: date
       options: []
       required: false
     - id: 13
-      name: location_comments
-      label: Location Comments
-      hint: null
+      name: location_manager_comments
+      label: Location Manager Comments
+      hint: The location manager's assessment of the incident and any staffing or process notes.
       type: text
       options: []
       required: false
     - id: 14
-      name: pharmacist_comments
-      label: Pharmacist Comments
-      hint: null
+      name: regional_manager_comments
+      label: Regional Manager Comments
+      hint: The regional manager's review notes, if applicable.
       type: text
       options: []
       required: false
     - id: 15
-      name: location_manager_comments
-      label: Location Manager Comments
-      hint: null
+      name: regional_director_comments
+      label: Regional Director Comments
+      hint: The regional director's review notes, if applicable.
       type: text
       options: []
       required: false
     - id: 16
-      name: regional_manager_comments
-      label: Regional Manager Comments
-      hint: null
+      name: improvement_actions
+      label: Improvement Actions
+      hint: Changes to prevent recurrence, such as workflow, double-check, or training updates.
       type: text
       options: []
       required: false
     - id: 17
-      name: regional_director_comments
-      label: Regional Director Comments
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Follow-up Date
+      hint: The date the follow-up is scheduled or completed.
+      type: date
       options: []
       required: false
     - id: 18
-      name: accuracy_rating_scale
-      label: Accuracy Rating Scale
-      hint: null
+      name: follow_up_status
+      label: Follow-up Status
+      hint: The current state of the follow-up.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Open
+      - In Progress
+      - Resolved
+      - Escalated
       required: false
     - id: 19
-      name: improvement_actions
-      label: Improvement Actions
-      hint: null
+      name: follow_up_notes
+      label: Follow-up Notes
+      hint: The outcome of the follow-up and any remaining actions.
       type: text
       options: []
       required: false
     - id: 20
-      name: follow_up_date
-      label: Follow-up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: follow_up_comments
-      label: Follow-up Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: follow_up_status
-      label: Follow-up Status
-      hint: Select follow-up status
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
       name: follow_up_by
-      label: Follow-up by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: follow_up_comment
-      label: Follow-up Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: follow_up_date_time
-      label: Follow-up Date/Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 26
-      name: follow_up_location
-      label: Follow-up Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: follow_up_pharmacist
-      label: Follow-up Pharmacist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: follow_up_pharmacist_comments
-      label: Follow-up Pharmacist Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: follow_up_regional_director
-      label: Follow-up Regional Director Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: follow_up_regional_manager
-      label: Follow-up Regional Manager Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: follow_up_regional_manager_name
-      label: Follow-up Regional Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: follow_up_regional_director_name
-      label: Follow-up Regional Director
-      hint: null
+      label: Follow-up Completed By
+      hint: The name of the person who completed or is responsible for the follow-up.
       type: text
       options: []
       required: false

@@ -12,110 +12,94 @@
 inputSchema:
   type: object
   properties:
-    title: fiberglass_extension_ladder_inventory_form
+    title: Fiberglass Extension Ladder Inventory Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: location
-      label: location
-      hint: null
+      name: ladder_id
+      label: Ladder ID / Asset Tag
+      hint: The unique number painted on or tagged to this specific ladder; reuse it on every future record.
       type: text
       options: []
       required: true
+    - id: 2
+      name: storage_location
+      label: Storage Location
+      hint: Where the ladder physically sits when not in use (e.g., "Warehouse B, rack 4").
+      type: text
+      options: []
+      required: false
     - id: 3
-      name: ladder_inventory
-      label: Ladder inventory
-      hint: null
-      type: select_multiple
+      name: duty_rating
+      label: Duty Rating
+      hint: The working-load rating printed on the ladder's side-rail label.
+      type: select_one
       options:
-      - Ladder 1
-      - Ladder 2
-      - Ladder 3
-      - Ladder 4
-      - Ladder 5
-      - Ladder 6
-      - Ladder 7
-      - Ladder 8
-      - Ladder 9
-      - Ladder 10
+      - Type IAA (375 lb)
+      - Type IA (300 lb)
+      - Type I (250 lb)
+      - Type II (225 lb)
+      - Type III (200 lb)
       required: true
     - id: 4
+      name: equipment_status
+      label: Equipment Status
+      hint: Current availability; tag the physical ladder to match anything other than "Available for use".
+      type: select_one
+      options:
+      - Available for use
+      - In maintenance
+      - Out of service
+      required: true
+    - id: 5
       name: inspection_date
-      label: Inspection date
-      hint: null
+      label: Inspection Date
+      hint: When this ladder was most recently checked against your inspection checklist.
       type: date
       options: []
       required: true
-    - id: 5
-      name: inspection_location
-      label: Inspection location
-      hint: null
+    - id: 6
+      name: condition_after_inspection
+      label: Condition After Inspection
+      hint: The inspector's verdict after checking rails, rungs, feet, ropes, and locks.
       type: select_one
       options:
-      - Facility 1
-      - Facility 2
-      - Facility 3
-      - Facility 4
-      - Facility 5
-      - Facility 6
-      - Facility 7
-      - Facility 8
-      - Facility 9
-      - Facility 10
-      required: true
-    - id: 6
-      name: notes
-      label: Notes
-      hint: null
+      - Passes visual inspection
+      - Minor wear — monitor
+      - Needs repair before use
+      - Remove from service
+      required: false
+    - id: 7
+      name: inspection_notes
+      label: Inspection Notes
+      hint: What the inspector saw — cracked rung, sticky locks, worn feet, heat exposure.
       type: text
       options: []
       required: false
-    - id: 7
-      name: equipment_status
-      label: Equipment status
-      hint: null
-      type: select_one
-      options:
-      - Available
-      - Not available
-      - In maintenance
-      required: true
     - id: 8
-      name: assigned_to
-      label: Assigned to
-      hint: null
-      type: select_one
-      options:
-      - Person 1
-      - Person 2
-      - Person 3
-      - Person 4
-      - Person 5
-      required: true
-    - id: 9
-      name: assigned_to_date
-      label: Assigned to date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 10
-      name: inspection_notes
-      label: Inspection notes
-      hint: null
+      name: notes
+      label: Notes
+      hint: Anything else about this ladder worth recording, such as accessories stored with it.
       type: text
+      options: []
+      required: false
+    - id: 9
+      name: assigned_to
+      label: Assigned To
+      hint: The person currently responsible for the ladder; leave blank if it lives in shared storage.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: assignment_date
+      label: Assignment Date
+      hint: When the current assignment began.
+      type: date
       options: []
       required: false
     - id: 11
-      name: next_inspection
-      label: Next inspection
-      hint: null
+      name: next_inspection_due
+      label: Next Inspection Due
+      hint: When the ladder should next be checked so nothing drifts past its interval.
       type: date
       options: []
       required: false

@@ -1,191 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: data_bundle_feedback_survey
+    title: Data Bundle Feedback Survey
     pages:
     - id: 1
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Enter your name so we can follow up with you if needed.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email address so we can follow up about your feedback if you choose to be contacted.
       type: email
       options: []
       required: true
     - id: 3
       name: feedback
-      label: Feedback
-      hint: null
+      label: Overall Feedback
+      hint: Share your overall experience with data bundles, including what you like and what could be better.
       type: note
       options: []
       required: true
     - id: 4
       name: satisfaction
-      label: How satisfied are you with data bundles?
-      hint: null
+      label: Satisfaction Rating
+      hint: Rate your overall satisfaction from 1 (very dissatisfied) to 5 (very satisfied).
       type: number
       options: []
       required: true
     - id: 5
-      name: prophets_who_is_satisfied
-      label: Prophets
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: speed_rating
+      label: Data Speed Rating
+      hint: Rate the data speeds you experience from 1 (very poor) to 10 (excellent).
+      type: number
+      options: []
       required: false
     - id: 6
-      name: additional_prophet
-      label: Additional Prophets
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      name: coverage_rating
+      label: Coverage Rating
+      hint: Rate the network coverage you experience from 1 (very poor) to 10 (excellent).
+      type: number
+      options: []
       required: false
     - id: 7
-      name: reason
-      label: reason
-      hint: null
+      name: value_rating
+      label: Value for Money Rating
+      hint: Rate the bundle's value for the price from 1 (poor value) to 10 (excellent value).
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: recommended
+      label: Would You Recommend?
+      hint: Select whether you would recommend our data bundles to others.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
-    - id: 8
-      name: other_reason
-      label: other_reason
-      hint: null
-      type: text
-      options: []
+      - Not sure
       required: true
     - id: 9
-      name: rating
-      label: Prophets rating
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: recommend_reason
+      label: Reason for Recommendation
+      hint: Briefly explain why you would or would not recommend the bundle.
       type: text
       options: []
-      required: true
-    - id: 11
-      name: recommended
-      label: Recommended
-      hint: null
-      type: select_one
+      required: false
+    - id: 10
+      name: issues
+      label: Issues Experienced
+      hint: Select every issue you have experienced with the bundle, or leave blank if none.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Slow speeds
+      - Patchy coverage
+      - Unreliable connection
+      - Data runs out too quickly
+      - Pricing too high
+      - Poor customer support
+      - Billing errors
+      - Other
+      required: false
+    - id: 11
+      name: improvement
+      label: Suggested Improvements
+      hint: Tell us what changes would improve your experience with data bundles.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: recommended_other
-      label: other_recommended
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other comments about your experience that you want us to know.
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: email_follow_up
-      label: Email for follow-up
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 15
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: rating_scale
-      label: Rating scale
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: rating_value
-      label: rating_value
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: customer_message
-      label: message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
       name: date
-      label: Date
-      hint: null
+      label: Experience Date
+      hint: Enter the date you experienced the issue or most recently used the bundle.
       type: date
       options: []
       required: false
-    - id: 20
+    - id: 14
       name: time
-      label: Time
-      hint: null
+      label: Experience Time
+      hint: Enter the time of day you typically use the data bundle, if relevant.
       type: time
       options: []
       required: false
-    - id: 21
+    - id: 15
       name: time_zone
-      label: Time zone
-      hint: null
+      label: Time Zone
+      hint: Select the time zone you are in so we interpret your usage times correctly.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - GMT-8 (Pacific)
+      - GMT-6 (Central)
+      - GMT-5 (Eastern)
+      - GMT+0 (UK and Ireland)
+      - GMT+1 (Central Europe)
+      - GMT+2 (Eastern Europe)
+      - GMT+8 (Asia)
+      - Other
       required: false
-    - id: 22
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: contact
-      label: Contact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: other
-      label: Other
-      hint: null
-      type: text
-      options: []
-      required: true

@@ -1,40 +1,37 @@
 # Office Information Coordination Survey - Help Guide
+
 ## Purpose
-This form is designed to help us better understand the communication preferences and challenges of your office. Please fill it out carefully, and provide as much detail as possible.
+
+This survey collects information about how an office shares information and coordinates work across departments. Staff use it to report which communication tools they rely on, the challenges they face getting or passing on information, and ideas for improvement. The office name, department, and optional manager details let the coordination team route feedback to the right people without requiring staff to identify themselves if they prefer not to.
 
 ## How To Complete This Form
-1. Select your office department from the options provided.
-2. Choose the communication tools you use or want to use for communication.
-3. Describe any challenges you are facing with communication.
-4. If you have any improvement ideas, feel free to provide them.
-5. Provide any additional comments or feedback you have.
-6. Specify the communication tool assigned to you by your manager.
-7. Provide your feedback to your manager and assistant.
-8. Select your manager's contact information and title.
-9. Select the department of your manager.
-10. Enter your manager's contact information.
-11. Enter your manager's email address.
-12. Enter your manager's phone number.
-13. Enter your manager's address.
-</thinking>
 
-# Office Information Coordination Survey - Help Guide
+1. Enter your office name and select the department you belong to.
+2. Optionally add your name and work email if you are comfortable being contacted about your answers.
+3. Select the communication tools you use and the primary tool your office relies on.
+4. Describe the biggest coordination challenges you face, giving a concrete example if you can.
+5. Optionally share improvement ideas and your manager's contact details.
+6. Use the final comments field for anything else that would help the coordination team.
+
 ## Field-by-Field Explanation
-- **Office Department**: Select the department you belong to (e.g., Office of Operations, Office of Finance, Office of Human Resources).
-- **Communication Tools**: Select all communication tools you use or want to use (e.g., Email, Phone, Chat, Intranet).
-	+ Note: You can select multiple options.
-- **Challenges**: Describe any challenges you are facing with communication (e.g., difficulty reaching your manager, poor email response rate).
-- **Improvement Ideas**: If you have any ideas on how to improve communication, provide them here.
-- **Comments**: If you have any additional feedback or comments, enter them here.
-- **Assigned Tool**: Choose the communication tool assigned to you by your manager.
-- **Feedback to Manager**: Provide your feedback to your manager.
-- **Feedback to Assistant**: Provide your feedback to your assistant.
-- **Manager's Contact Information**: Enter your manager's name, title, and department.
-- **Manager's Email**: Enter your manager's email address.
-- **Manager's Phone**: Enter your manager's phone number.
-- **Manager's Address**: Enter your manager's address.
 
-## Tips
-- Make sure to fill out all required fields.
-- If a field is not required, you can still provide additional information if you want.
-- If you're unsure about any field, ask your manager or assistant for help.
+* **Office Information Survey**: An introduction to the survey — share how your office coordinates information and where communication could improve.
+* **Office Name**: The name of your office or team.
+* **Department**: The department you belong to.
+* **Your Name**: Your full name, if you are comfortable sharing it.
+* **Your Email**: Your work email address, in case the team needs to follow up.
+* **Communication Tools You Use**: Select every tool you use to coordinate with your office.
+* **Primary Coordination Tool**: The main tool your office uses for official communication.
+* **Coordination Challenges**: Describe the biggest challenges you face getting or sharing information, with examples.
+* **Improvement Ideas**: Optional ideas for making information flow more smoothly in your office.
+* **Manager's Name**: Your manager's full name.
+* **Manager's Title**: Your manager's job title.
+* **Manager's Department**: The department your manager works in.
+* **Manager's Email**: Your manager's work email address.
+* **Manager's Phone**: Your manager's work phone number.
+* **Manager's Office Address**: Your manager's office or mailing address, if needed for coordination.
+* **Additional Comments**: Anything else you would like to share about information coordination in your office.
+
+## Before Publishing
+
+All personal details, including names, emails, phones, and manager information, are optional so staff can respond anonymously if they prefer. Keep collected contact information internal to the coordination team and use it only to follow up on survey responses. Before launching, let staff know how the results will be used — for example, choosing a primary communication tool or improving information flow — and where the summary will be shared.

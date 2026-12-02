@@ -1,86 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: maintenance_communication_logging_consent_form
+    title: Maintenance Communication Logging Consent Form
     pages:
     - id: 1
-      name: maintenance_communication_logging_consent_form_title
-      label: Maintenance Communication Logging Consent Form
-      hint: null
+      name: resident_name
+      label: Resident Name
+      hint: Enter your full legal name.
       type: text
       options: []
       required: true
     - id: 2
-      name: maintenance_communication_logging_consent_form_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Informed Consent Forms
-      - Other
-      required: false
-    - id: 3
-      name: maintenance_communication_logging_consent_form_description
-      label: Description
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Enter the address and unit number of the property.
       type: text
       options: []
       required: true
-    - id: 4
-      name: maintenance_communication_logging_consent_form_category_description
-      label: Category Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: maintenance_communication_logging_consent_form_category_description
-      label: Category Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: maintenance_communication_logging_consent_form_submitter_name
-      label: Submitter Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: maintenance_communication_logging_consent_form_submitter_email
-      label: Submitter Email
-      hint: Required for record-keeping and service quality
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address where maintenance can reach you.
       type: email
       options: []
       required: true
-    - id: 8
-      name: maintenance_communication_logging_consent_form_date
-      label: Date
-      hint: null
-      type: date
+    - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter the phone number maintenance can use to reach you.
+      type: text
       options: []
       required: true
+    - id: 5
+      name: consent_to_log
+      label: Do You Consent to Communication Logging?
+      hint: Select whether you agree to maintenance logging communications about your property.
+      type: select_one
+      options: ['Yes', 'No']
+      required: true
+    - id: 6
+      name: communication_types
+      label: What Communications May Be Logged?
+      hint: Select the types of maintenance communications you consent to being logged.
+      type: select_multiple
+      options: [Scheduling and appointment reminders, Status updates on work orders, Emergency notifications, Noise and entry notifications, Phone conversations]
+      required: true
+    - id: 7
+      name: preferred_method
+      label: Preferred Contact Method
+      hint: Select how maintenance should contact you.
+      type: select_one
+      options: [Email, Phone, Text message]
+      required: true
+    - id: 8
+      name: recording_consent
+      label: Do You Consent to Call Recording?
+      hint: Select whether you consent to phone calls being recorded and kept as part of the maintenance log.
+      type: select_one
+      options: ['Yes', 'No']
+      required: true
     - id: 9
-      name: maintenance_communication_logging_consent_form_time
-      label: Time
-      hint: null
-      type: time
+      name: signature
+      label: Signature
+      hint: Type your full legal name to confirm your consent.
+      type: text
       options: []
       required: true
     - id: 10
-      name: maintenance_communication_logging_consent_form_note
-      label: Note
-      hint: null
-      type: note
+      name: date_signed
+      label: Date Signed
+      hint: Enter today's date.
+      type: date
       options: []
       required: true
     - id: 11
-      name: maintenance_communication_logging_consent_form_submit
-      label: Submit
-      hint: Click to submit the form
-      type: select_one
-      options:
-      - Click to submit the form
-      - Other
+      name: comments
+      label: Additional Comments
+      hint: Add any notes about your consent preferences.
+      type: text
+      options: []
       required: false

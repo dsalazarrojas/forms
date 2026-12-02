@@ -1,31 +1,27 @@
-# theater_audition_evaluation_form - Help Guide
+# Theater Audition Evaluation Form
 
 ## Purpose
-The purpose of this form is to record the evaluation of an actor's performance in a theatrical audition. The form collects information on the actor, the audition date and time, the role performed, and the director's opinion on their performance. It's used to provide an evaluation and feedback to the actor after the audition.
+
+This form captures a structured evaluation of a single actor's audition for a theater production. It is used by directors, casting panelists, or stage managers during or immediately after auditions to record who was seen, what was performed, and how the performance landed for the role. The notes support callback and casting decisions and provide a consistent record across evaluators.
 
 ## How To Complete This Form
 
-1. Fill out the form completely and accurately.
-2. Enter the name of the actor being evaluated.
-3. Provide the date and time of the audition.
-4. Select the role performed during the audition.
-5. Describe the scene(s) performed (e.g., monologue, scene from a play).
-6. Indicate whether or not the director was impressed by the performance (Yes or No).
-7. Enter any comments or feedback you may have on the actor's performance.
+Complete one form per actor per audition slot. Enter the actor's name, the date and time of the audition, the role, and the piece performed. Select an overall performance rating and add specific notes on vocal work and movement where relevant. Include your name as evaluator and any callback or casting suggestions before submitting.
 
 ## Field-by-Field Explanation
 
-* **Actor**: Enter the name of the person being auditioned.
-* **Audition Date**: Enter the date of the audition in the format `YYYY-MM-DD`.
-* **Time**: Enter the time of the audition in the format `HH:MM:SS` (24-hour format).
-* **Role**: Enter the role or part the actor was auditioning for.
-* **Scene**: Describe the scene or monologue performed by the actor.
-* **Performance**: Indicate whether or not the director was impressed by the actor's performance. Select "Yes" if the performance was impressive, "No" otherwise.
-* **Director**: Enter the name of the director who evaluated the performance.
-* **Comments**: Enter any additional feedback or comments on the actor's performance.
+* **Audition Evaluation** (note): Header for reference — one submission per actor.
+* **Actor Name** (text, required): Full name of the performer.
+* **Audition Date** (date, required): Day the audition took place.
+* **Audition Time** (time, optional): Scheduled slot; helpful when comparing notes across a day of auditions.
+* **Role Auditioned For** (text, required): The specific role or a general note like "General Call."
+* **Scene or Monologue Performed** (text, required): Title or brief description (e.g., "Hamlet Act 3, Scene 1").
+* **Overall Performance Rating** (select_one, required): Select the single best fit. Use Additional Comments for nuance.
+* **Evaluator Name** (text, required): Your name so casting discussions can attribute notes correctly.
+* **Vocal Performance Notes** (text, optional): Comments on projection, articulation, accent work, or singing if relevant.
+* **Movement and Stage Presence Notes** (text, optional): Comments on physical choices and command of the space.
+* **Additional Comments** (text, optional): Overall strengths, concerns, or specific callback ideas.
 
-## Tips
+## Before Publishing
 
-* Make sure to fill out all required fields.
-* Use clear and concise language when entering comments or feedback.
-* If you're unsure about any of the fields, refer back to the form's purpose and instructions above.
+Decide who may view evaluations and how long you will keep them — audition notes are internal deliberation and should not be shared with actors without a clear policy. Do not collect protected characteristics (age, disability, ethnicity, etc.) unless you have a lawful, documented casting rationale, and apply your organization's equal-opportunity practices. This form records opinions for casting discussion; it is not a contract, offer, or guarantee of a role. Keep the evaluator attribution accurate and store forms securely with restricted access.

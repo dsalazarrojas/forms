@@ -1,83 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: overtime_report_form
+    title: Overtime Report Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Your full name as it appears on your employment record
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Your employee ID or badge number
       type: text
       options: []
       required: false
-    - id: 2
-      name: report_date
-      label: Report Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 3
-      name: total_hours
-      label: Total Hours
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
       name: department
       label: Department
-      hint: Select Department
+      hint: Department where the overtime was worked
       type: select_one
       options:
       - Accounting
       - Engineering
       - Human Resources
-      required: false
+      - Operations
+      - Sales
+      - Other
+      required: true
+    - id: 4
+      name: report_date
+      label: Report Date
+      hint: Date you are submitting this overtime report
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: manager_approval
-      label: Manager Approval
-      hint: null
-      type: select_multiple
-      options:
-      - Approve
-      - Deny
-      - Delegate
-      required: false
+      name: overtime_date
+      label: Date Overtime Was Worked
+      hint: Date the overtime hours were performed
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: employee_signature
-      label: Employee Signature
-      hint: null
-      type: text
+      name: total_hours
+      label: Total Overtime Hours
+      hint: Number of overtime hours claimed for this date (e.g., 2.5)
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: manager_signature
-      label: Manager Signature
-      hint: null
+      name: reason
+      label: Reason for Overtime
+      hint: Briefly describe why overtime was required
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
+      name: manager_name
+      label: Manager Name
+      hint: Name of the manager who authorized or will review this overtime
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: manager_decision
+      label: Manager Decision
+      hint: To be completed by the manager during review — leave as Pending on submission
+      type: select_one
+      options:
+      - Pending — Awaiting Review
+      - Approved
+      - Denied — See Comments
+      - Needs More Information
+      required: false
+    - id: 10
       name: approval_date
-      label: Approval Date
-      hint: null
+      label: Manager Approval Date
+      hint: Date the manager made their decision (completed by manager)
       type: date
       options: []
       required: false
-    - id: 9
-      name: overtime_claim
-      label: Overtime Claim
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
+    - id: 11
       name: comments
       label: Comments
-      hint: null
+      hint: Additional notes from employee or manager about this claim
       type: text
       options: []
       required: false

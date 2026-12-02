@@ -1,83 +1,25 @@
 # Cultural Festival Media Upload Form - Help Guide
 ## Purpose
-This form is used to collect media and information about cultural festivals, including participant details, festival dates and times, location, and organizers.
+This form lets a participant submit photos, video, audio, or written material captured at a cultural festival and state how the festival may use it. It is used by performers, vendors, volunteers, and attendees who want to share their media with the festival organizers. The form collects the participant's name and contact details, identifies the festival event the media is from, describes the media, and records the participant's explicit consent for how it may be published.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the **Festival Name** field with the name of the cultural festival.
-2. In the **Participant Media** field, describe any media that will be used during the festival, such as photos, videos, or performances.
-3. For **Participant Photo**, select the number of photos to be uploaded.
-4. Answer **Participant Video** by selecting whether or not video will be part of the festival program.
-5. Answer **Participant Audio** by selecting whether or not audio will be part of the festival program.
-6. For **Upload Files**, select whether or not files will be uploaded as part of the festival media.
-7. Enter the **Festival Date** and **Festival Time** fields with the actual dates and times of the festival.
-8. Select the correct **Festival Start Time** and **Festival Finish Time** from the time options.
-9. For **Festival Organizer**, select whether or not the festival has an organizer.
-10. Enter the **Festival Email** address of the festival organizer.
-11. In the **Festival Website** field, provide the URL of the festival website (if applicable).
-12. Describe the **Festival Description** in the text box (if required).
-13. Select the **Festival Location** by choosing the correct options from the dropdown menu.
-14. Select the **Festival Venue** by choosing the correct options from the dropdown menu.
+1. Enter your full name and, optionally, an email where the festival team can reach you.
+2. Name the festival and enter the date and location of the event your media is from.
+3. Select the types of media you are submitting and describe what it shows.
+4. Choose the consent option that matches how you want the festival to use your media.
+5. Type your full name as your acknowledgment and enter today's date, then submit.
 
 ## Field-by-Field Explanation
+* **Participant Full Name** (text, required): The person submitting the media.
+* **Email** (email, optional): A way for the festival team to reach you about your submission.
+* **Festival Name** (text, required): The festival your media is from.
+* **Festival Date** (date, required): The date the event took place.
+* **Festival Location** (text, required): The city or venue of the event.
+* **Media Type** (select, required): Photos, Video, Audio, Text or documents, or Other.
+* **Media Description** (text, optional): What the media shows or when it was recorded.
+* **Media Usage Consent** (select, required): Whether the festival may use your media, may use it only after your review, or may not publish it.
+* **Participant Name Acknowledgment** (text, required): Your typed full name confirming you own the media and agree to the usage choice.
+* **Date Signed** (date, required): Today's date.
 
-### Festival Name (<name>: <type>: <required> 
-* **Festival Name** (text): The name of the cultural festival.
-
-### Participant Media (<name>): <type>: <required>
-* **Participant Media** (text): A brief description of any media to be used during the festival, such as photos, videos, or performances.
-
-### Participant Photo (<name>): <type>: <required>
-* **Participant Photo** (number): Enter the number of photos to be uploaded.
-
-### Participant Video (<name>): <type>: <required>
-* **Participant Video** (select one): Select whether or not video will be part of the festival program.
-
-### Participant Audio (<name>): <type>: <required>
-* **Participant Audio** (select multiple): Select whether or not audio will be part of the festival program.
-
-### Upload Files (<name>): <type>: <required>
-* **Upload Files** (select multiple): Select whether or not files will be uploaded as part of the festival media.
-
-### Festival Date (<name>): <type>: <required>
-* **Festival Date** (date): Enter the actual date of the festival.
-
-### Festival Time (<name>): <type>: <required>
-* **Festival Time** (time): Enter the time of the festival.
-
-### Festival Start Time (<name>): <type>: <required>
-* **Festival Start Time** (time): Select the correct start time of the festival.
-
-### Festival Finish Time (<name>): <type>: <required>
-* **Festival Finish Time** (time): Select the correct finish time of the festival.
-
-### Festival Organizer (<name>): <type>: <required>
-* **Festival Organizer** (select one): Select whether or not the festival has an organizer.
-
-### Festival Email (<name>): <type>: <required>
-* **Festival Email** (email): Enter the email address of the festival organizer.
-
-### Festival Website (<name>): <type>: <optional>
-* **Festival Website** (text): Enter the URL of the festival website.
-
-### Festival Description (<name>): <type>: <optional>
-* **Festival Description** (text): A brief description of the festival, if required.
-
-### Festival Location (<name>): <type>: <required>
-* **Festival Location** (select multiple): Select the correct location of the festival.
-
-### Festival Venue (<name>): <type>: <required>
-* **Festival Venue** (select multiple): Select the correct venue of the festival.
-
-Note to the form designer and technical writer: 
-
-* Please review the provided YAML and ensure that the help guide is accurate and reflects the actual form functionality.
-* If any fields are missing or have an unclear label, please add the necessary information or correct the label to make it more descriptive.
-* Ensure that the help guide is written in a clear, concise, and user-friendly manner. 
-
-This guide should be reviewed and updated as necessary to reflect any changes to the form. 
-
-Please let me know if you have any questions or need further clarification on any part of the guide. 
-
-I've created a comprehensive help guide that covers all the necessary fields and steps to complete the form. I've also provided field-by-field explanations for each field, along with additional notes for the form designer and technical writer.
+## Before publishing
+This form involves consent to use someone's photos or recordings, so confirm your festival's privacy notice explains how media is stored and who may see it, and keep the consent on file with the media it covers. Respect the choice in "Media Usage Consent": if a participant selects review-before-publication or no-publication, your team must honor that before publishing anything. This is a template, not legal advice, and should be reviewed by counsel if your festival publishes media commercially or uses participants under 18. Make clear that submitting the form is not a guarantee that the media will be published.

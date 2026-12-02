@@ -1,6 +1,3 @@
-> thinking
-This form is designed to assist car rental companies with collecting essential information from customers to schedule appointments for car rentals. The form aims to provide a seamless experience for both the customer and the rental company. It is intended to be completed by customers to provide their details, preferences, and requirements for the car rental appointment.
-
 # Car Rental Appointment Form - Help Guide
 ## Purpose
 This form is designed for customers to schedule car rental appointments with the company. It collects essential information to ensure a smooth and efficient car rental experience.
@@ -57,3 +54,9 @@ This form is designed for customers to schedule car rental appointments with the
 * **Appointment Request Date** (`appointment_date_submitted`, date, required): This field is automatically populated with today's date.
 
 Note: Please review the form carefully and ensure all required fields are completed before submitting.
+
+## Before publishing
+- Update the vehicle category, location, and additional service choices to match what the rental company actually offers.
+- Confirm that appointments are routed to the right location and that the requested rental dates are checked for availability before confirming.
+- Make clear that submitting this form requests an appointment and does not confirm a rental contract or final pricing.
+- Test the complete submission path, confirmation message, notification destination, and export with non-production data before sharing the public URL.

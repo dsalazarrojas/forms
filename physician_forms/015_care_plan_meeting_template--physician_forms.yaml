@@ -6,35 +6,35 @@ inputSchema:
     - id: 1
       name: patient_full_name
       label: Patient Full Name
-      hint: null
+      hint: Full legal name as it appears on the medical record
       type: text
       options: []
       required: true
     - id: 2
       name: medical_record_number
       label: Medical Record Number
-      hint: null
+      hint: Unique identifier used in your records system
       type: text
       options: []
       required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to confirm patient identity
       type: date
       options: []
       required: true
     - id: 4
       name: meeting_date
       label: Meeting Date
-      hint: null
+      hint: Date this care plan meeting takes place
       type: date
       options: []
       required: true
     - id: 5
       name: meeting_time
       label: Meeting Time
-      hint: null
+      hint: Start time of this care plan meeting
       type: time
       options: []
       required: true
@@ -48,7 +48,7 @@ inputSchema:
     - id: 7
       name: meeting_type
       label: Meeting Type
-      hint: null
+      hint: Choose the reason this meeting is being held
       type: select_one
       options:
       - Initial care plan
@@ -102,11 +102,11 @@ inputSchema:
     - id: 12
       name: patient_advocate_present
       label: Patient Advocate Present
-      hint: null
+      hint: Indicate whether an advocate is supporting the patient in this meeting
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: primary_diagnosis
@@ -144,7 +144,7 @@ inputSchema:
     - id: 17
       name: cognitive_status
       label: Cognitive Status
-      hint: null
+      hint: Level of alertness and cognition observed at the meeting
       type: select_one
       options:
       - Alert and oriented
@@ -219,7 +219,7 @@ inputSchema:
     - id: 26
       name: nutritional_needs
       label: Nutritional Needs and Diet Orders
-      hint: null
+      hint: Diet orders, restrictions, or nutrition concerns to note
       type: text
       options: []
       required: true
@@ -264,7 +264,7 @@ inputSchema:
     - id: 30
       name: next_meeting_date
       label: Next Care Plan Meeting Date
-      hint: null
+      hint: Date agreed for the next review, if one is scheduled
       type: date
       options: []
       required: false
@@ -278,11 +278,11 @@ inputSchema:
     - id: 32
       name: patient_consent
       label: Patient Consents to Care Plan
-      hint: null
+      hint: Confirm who provided consent and how
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unable to consent
       - Consent by proxy
       required: true
@@ -303,7 +303,7 @@ inputSchema:
     - id: 35
       name: documentation_completed_by
       label: Documentation Completed By
-      hint: null
+      hint: Name and title of the person completing this record
       type: text
       options: []
       required: true

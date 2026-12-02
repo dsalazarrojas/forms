@@ -4,16 +4,9 @@ inputSchema:
     title: EuroPassport Eligibility Assessment
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: nationality
-      label: nationality
-      hint: null
+      name: current_nationality
+      label: Current Nationality
+      hint: Select the nationality you hold today.
       type: select_one
       options:
       - Irish
@@ -32,28 +25,20 @@ inputSchema:
       - Greek
       - Cypriot
       - Maltese
-      - Cypriot (Dual)
-      - British Overseas
       - Other
-      - Other (please specify)
+      required: true
+    - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth.
+      type: date
+      options: []
       required: true
     - id: 3
-      name: passport_type
-      label: Passport Type
-      hint: null
+      name: country_of_residence
+      label: Current Country of Residence
+      hint: Select the country where you currently live.
       type: select_one
-      options:
-      - Full
-      - Biometric
-      - Biometric (with residence permit)
-      - Other
-      - Other (please specify)
-      required: true
-    - id: 4
-      name: eu_country
-      label: EU Country of Residence
-      hint: null
-      type: select_multiple
       options:
       - Ireland
       - United Kingdom
@@ -73,164 +58,65 @@ inputSchema:
       - Malta
       - Other
       required: true
+    - id: 4
+      name: length_of_residence
+      label: Length of Residence
+      hint: How long have you lived in your current country of residence?
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1 to 3 years
+      - 4 to 5 years
+      - More than 5 years
+      required: true
     - id: 5
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
+      name: residence_permit
+      label: Residence Permit
+      hint: Do you hold a residence permit or permanent residence status in your current country of residence?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: true
     - id: 6
-      name: address_1
-      label: Address 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: parent_eu_nationality
+      label: Parent or Grandparent EU Nationality
+      hint: Does a parent or grandparent hold (or have they held) a European passport?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 7
-      name: address_2
-      label: Address 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: married_to_eu_citizen
+      label: Married or in a Civil Partnership With an EU Citizen
+      hint: Are you married to or in a civil partnership with a citizen of an EU or EEA country?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 8
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address where we can send your assessment results.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 9
-      name: other_info
-      label: Other Info
-      hint: null
+      name: additional_info
+      label: Additional Information
+      hint: Add anything else that may be relevant, such as previous nationality or residency history.
       type: text
       options: []
       required: false
     - id: 10
-      name: upload_docs
-      label: Upload Documents
-      hint: null
+      name: disclaimer
+      label: About This Assessment
+      hint: This assessment is a general screening tool based only on the answers you provide. It is not legal advice and does not guarantee or confirm eligibility for any passport.
       type: note
-      options: []
-      required: false
-    - id: 11
-      name: review_and_follow_up
-      label: Review and Follow Up
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Not applicable
-      required: true
-    - id: 12
-      name: follow_up_date
-      label: Follow Up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: follow_up_time
-      label: Follow Up Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: follow_up_method
-      label: Follow Up Method
-      hint: null
-      type: select_one
-      options:
-      - Phone Call
-      - Email
-      - Other
-      - Other (please specify)
-      required: true
-    - id: 15
-      name: follow_up_notes
-      label: Follow Up Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: follow_up_remarks
-      label: Follow Up Remarks
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: follow_up_actions
-      label: Follow Up Actions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: follow_up_comments
-      label: Follow Up Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: follow_up_remarks_2
-      label: Follow Up Remarks 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: follow_up_actions_2
-      label: Follow Up Actions 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: follow_up_comments_2
-      label: Follow Up Comments 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: follow_up_remarks_3
-      label: Follow Up Remarks 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: follow_up_actions_3
-      label: Follow Up Actions 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: follow_up_comments_3
-      label: Follow Up Comments 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: follow_up_date
-      label: Follow Up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 26
-      name: follow_up_time
-      label: Follow Up Time
-      hint: null
-      type: time
       options: []
       required: false

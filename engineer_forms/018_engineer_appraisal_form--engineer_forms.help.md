@@ -1,25 +1,22 @@
-<Thinking>
-This form is intended to collect information from engineers about their appraisal or evaluation of a particular project or proposal. It will be used to gather feedback on specific questions and allow users to provide additional comments or notes. The form is not mandatory, and users can choose to fill it out or not, depending on their willingness to provide feedback. The purpose of the form is to facilitate communication and gather insights from engineers, and it should not be used for any other purpose. Before filling out the form, please note that it will be reviewed by relevant personnel, but your responses will be treated as confidential. 
-</Thinking>
+# Engineering Project Appraisal Form — Help Guide
 
-# engineer_appraisal_form - Help Guide
 ## Purpose
-This form is designed to gather feedback and opinions from engineers about a particular project or proposal. It consists of a series of questions and an optional text field for additional comments or notes.
+Engineers use this form to appraise an active project on the three dimensions review boards care about most: technical standards, schedule, and budget. Each question asks for a clear Yes/No judgment plus a short written basis, so reviewers see not just that a concern exists but what is driving it. Responses are collected from the engineers doing or overseeing the work and are compiled into the project's appraisal summary. Most people complete it in under ten minutes.
 
 ## How To Complete This Form
-To complete this form, simply navigate through the pages by clicking on the "Next" button or use the "Submit" button to save your progress and continue later. The form is divided into several pages, each with one or more questions. For each question, select the corresponding answer from the dropdown menu, and for the text fields, type your response directly into the field. When finished, click "Submit" to send your completed form.
+Answer each Yes/No question, then use the matching explanation box to give the specifics behind your answer. The explanation boxes are optional, but a rating without context is much harder to act on. Add any extra observations or recommendations in the comments field, and leave an email address only if you are willing to discuss your answers further.
 
 ## Field-by-Field Explanation
-* **first_question** (select_one, required: false): This question asks whether the project or proposal meets the expected standards. Choose "Yes" if you believe it meets the standards, or "No" if it does not.
-* **answer_1_label** (text, required: false): This field allows you to provide a brief description of your answer to the previous question.
-* **second_question** (select_one, required: false): This question asks whether the project or proposal meets the expected timelines. Choose "Yes" if it does, or "No" if it does not.
-* **answer_2_label** (text, required: false): This field allows you to provide a brief description of your answer to the previous question.
-* **third_question** (select_one, required: false): This question asks whether the project or proposal meets the expected budget. Choose "Yes" if it does, or "No" if it does not.
-* **answer_3_label** (text, required: false): This field allows you to provide a brief description of your answer to the previous question.
-* **notes** (note, required: false): This is an optional field for providing additional comments or notes about the project or proposal.
-* **contact_email** (email, required: false): This is an optional field for providing your contact email address, in case we need to get back to you with further questions or concerns.
+* **Does the project meet the expected technical standards?** (required) — judge whether specifications, code reviews, and test results meet what was agreed.
+* **Describe the basis for your technical standards answer** (optional) — cite the deliverables, tests, or review findings behind your rating.
+* **Is the project tracking against its expected timeline?** (required) — consider milestones already completed late or forecast to slip.
+* **Describe the schedule risks or delays you identified** (optional) — name the affected milestone and the driver of the delay.
+* **Does the project stay within its approved budget?** (required) — include committed spend plus forecast costs through completion.
+* **Describe any budget variances or concerns** (optional) — note overruns by category such as labor, materials, or subcontractors.
+* **Additional comments or recommendations** (optional) — anything the ratings above do not capture, including suggested corrective actions.
+* **Your email address** (optional) — only if you accept follow-up questions about your responses.
 
-## Tips
-- Please answer the questions to the best of your ability, and feel free to provide additional comments or notes if you have anything else you'd like to mention.
-- You can save your progress and continue later by clicking on the "Submit" button.
-- If you are experiencing any issues while filling out the form, please don't hesitate to contact us.
+## Before publishing
+- Replace the generic "expected technical standards," "timeline," and "budget" wording with your project's actual baselines (spec revision, milestone dates, budget figure) so answers are comparable across reviewers.
+- Decide who receives submissions and whether responses are treated as anonymous; the email field is optional precisely so reviewers can skip identifying themselves.
+- This form records one engineer's professional opinion. It is not a compliance audit, certification, or contractual acceptance document — route those through your organization's official sign-off process.

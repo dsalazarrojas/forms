@@ -1,81 +1,121 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Guest Self Declaration Form COVID 19
     pages:
     - id: 1
-      name: guest_self_declaration_form_covid_19_page_1
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name as shown on your identification.
       type: text
       options: []
       required: true
     - id: 2
-      name: guest_self_declaration_form_covid_19_page_1
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Enter your last name as shown on your identification.
       type: text
       options: []
       required: true
     - id: 3
-      name: guest_self_declaration_form_covid_19_page_1
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Provide a valid email where we can reach you during your stay.
       type: email
       options: []
       required: true
     - id: 4
-      name: guest_self_declaration_form_covid_19_page_1
-      label: date_of_arrival
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: guest_self_declaration_form_covid_19_page_1
-      label: contact_phone
-      hint: null
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Provide a phone number where staff can reach you if needed.
       type: text
       options: []
       required: true
+    - id: 5
+      name: date_of_arrival
+      label: Date of Arrival
+      hint: Select the date you are arriving or have arrived.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: guest_self_declaration_form_covid_19_page_1
-      label: address
-      hint: null
+      name: country_of_origin
+      label: Country of Origin
+      hint: Enter the country you are traveling from.
       type: text
       options: []
       required: true
     - id: 7
-      name: guest_self_declaration_form_covid_19_page_1
-      label: travel_documents
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: mode_of_transport
+      label: Mode of Transport
+      hint: Tell us how you traveled here (for example, plane, train, bus, or car).
+      type: text
+      options: []
       required: true
     - id: 8
-      name: guest_self_declaration_form_covid_19_page_1
-      label: mode_of_transport
-      hint: null
+      name: travel_documents
+      label: Do you have valid travel documents?
+      hint: Confirm that you are carrying valid documents such as a passport or visa.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 9
-      name: guest_self_declaration_form_covid_19_page_1
-      label: travel_history
-      hint: null
-      type: select_multiple
+      name: recent_travel_history
+      label: Have you traveled outside your current region in the past 14 days?
+      hint: Answer based on where you have been during the two weeks before arrival.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
     - id: 10
-      name: guest_self_declaration_form_covid_19_page_1
-      label: country
-      hint: null
+      name: current_symptoms
+      label: Which of these symptoms do you currently have?
+      hint: Select all that apply. Choose "None of the above" if you have no symptoms.
+      type: select_multiple
+      options:
+      - Fever
+      - Cough
+      - Sore throat
+      - Shortness of breath
+      - Loss of taste or smell
+      - None of the above
+      required: true
+    - id: 11
+      name: contact_with_case
+      label: Have you been in close contact with someone who tested positive for COVID-19 in the past 14 days?
+      hint: Answer honestly - this information helps us protect other guests and staff.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: agree_to_guidelines
+      label: Do you agree to follow the venue's health guidelines during your stay?
+      hint: This includes masking, distancing, or other rules in place at the venue.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: declaration_signature
+      label: Declaration Signature
+      hint: Type your full name to confirm that the information above is true and accurate.
       type: text
       options: []
       required: true

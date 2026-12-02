@@ -1,142 +1,185 @@
 inputSchema:
   type: object
   properties:
-    title: family_management_survey
+    title: Family Assessment Intake Questionnaire
     pages:
     - id: 1
-      name: family_dynamics
-      label: family_dynamics
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: family_members
-      label: family_members
-      hint: null
+      name: household_members
+      label: Who Makes Up the Household? - Select All That Apply
+      hint: Choose everyone who lives in the home.
       type: select_multiple
       options:
-      - Member 1
-      - Member 2
-      - Member 3
-      - Member 4
-      - Member 5
-      required: false
-    - id: 3
-      name: family_relationships
-      label: family_relationships
-      hint: null
+      - Mother
+      - Father
+      - Stepparent
+      - Grandparent
+      - Children
+      - Other relatives
+      - Non-family members
+      required: true
+    - id: 2
+      name: primary_caregiver
+      label: Primary Caregiver
+      hint: Who is mainly responsible for day-to-day care?
       type: select_one
       options:
       - Mother
       - Father
-      - Both
+      - Both Parents
+      - Grandparent
       - Other
-      required: false
-    - id: 4
-      name: family_goals
-      label: family_goals
-      hint: null
+      required: true
+    - id: 3
+      name: household_notes
+      label: Household Composition Notes
+      hint: Optional - anything important about who lives in the home.
       type: text
       options: []
       required: false
+    - id: 4
+      name: family_relationships
+      label: Relationships Within the Family
+      hint: How would you describe the relationships between family members?
+      type: select_one
+      options:
+      - Close and supportive
+      - Generally positive
+      - Strained
+      - Conflict-heavy
+      - Other
+      required: true
     - id: 5
-      name: family_practices
-      label: family_practices
-      hint: null
+      name: family_goals
+      label: Family Goals
+      hint: What is the family hoping to achieve or work toward?
       type: text
       options: []
       required: false
     - id: 6
+      name: family_practices
+      label: Family Routines and Practices
+      hint: Optional - regular routines, traditions, or habits in the home.
+      type: text
+      options: []
+      required: false
+    - id: 7
       name: management_styles
-      label: management_styles
-      hint: null
+      label: Parenting or Management Styles Used - Select All That Apply
+      hint: Which approaches best describe how the household is run?
       type: select_multiple
       options:
       - Authoritarian
       - Permissive
       - Democratic
+      - Mixed approaches
       - Other
-      required: false
-    - id: 7
-      name: family_dynamics
-      label: family_dynamics
-      hint: null
-      type: note
-      options: []
       required: false
     - id: 8
       name: family_stresses
-      label: family_stresses
-      hint: null
+      label: Current Family Stressors - Select All That Apply
+      hint: Choose every area that is currently causing stress for the family.
       type: select_multiple
       options:
       - Financial
-      - Conflict
-      - Parenting
+      - Conflict between members
+      - Parenting stress
+      - Housing
+      - Health issues
+      - Work-related
       - Other
-      required: false
+      required: true
     - id: 9
       name: support_systems
-      label: support_systems
-      hint: null
+      label: Does the Family Have a Support System?
+      hint: For example, supportive relatives, friends, or community groups.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      - Partially
+      required: true
     - id: 10
-      name: family_counseling
-      label: family_counseling
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: family_counseling_frequency
-      label: family_counseling_frequency
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: family_counseling_duration
-      label: family_counseling_duration
-      hint: null
+      name: support_system_notes
+      label: Support System Notes
+      hint: Optional - who the support system is and how they help.
       type: text
       options: []
       required: false
-    - id: 13
-      name: family_dynamics_2
-      label: family_dynamics_2
-      hint: null
-      type: select_multiple
+    - id: 11
+      name: counseling_history
+      label: Has the Family Received Counseling or Therapy?
+      hint: Include current or past counseling for any family member.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 12
+      name: last_counseling_date
+      label: Date of Last Counseling Session
+      hint: Only fill in if the family has been to counseling before.
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: counseling_frequency
+      label: How Often Does the Family Attend Counseling?
+      hint: Only fill in if counseling is currently happening.
+      type: select_one
+      options:
+      - Weekly
+      - Every two weeks
+      - Monthly
+      - Less often
+      - Not currently attending
       required: false
     - id: 14
-      name: family_relationships_2
-      label: family_relationships_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: counseling_duration
+      label: How Long Has Counseling Been Ongoing?
+      hint: Optional - for example, three months or two years.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: management_styles_2
-      label: management_styles_2
-      hint: null
-      type: select_multiple
+      name: family_strengths
+      label: Family Strengths
+      hint: What does the family do well or rely on in hard times?
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: main_concerns
+      label: Main Concerns for This Family
+      hint: What are the most important concerns the family wants help with?
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: referral_source
+      label: Who Referred the Family?
+      hint: How the family came to be completing this questionnaire.
+      type: select_one
+      options:
+      - School
+      - Court or legal services
+      - Healthcare provider
+      - Self-referral
+      - Community organization
+      - Other
+      required: true
+    - id: 18
+      name: consent
+      label: Consent to Share Information
+      hint: Does the family agree to share these details with their case worker?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 16
-      name: family_dynamics_3
-      label: family_dynamics_3
-      hint: null
-      type: note
+      required: true
+    - id: 19
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional - anything else the case worker should know.
+      type: text
       options: []
       required: false

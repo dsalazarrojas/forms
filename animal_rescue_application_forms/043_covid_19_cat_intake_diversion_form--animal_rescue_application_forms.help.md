@@ -1,7 +1,7 @@
-# COVID 19 Cat Intake Diversion Form - Help Guide
+# COVID-19 Cat Intake Diversion Form - Help Guide
 
 ## Purpose
-The COVID 19 Cat Intake Diversion Form is a document used to collect information from individuals surrendering their cat due to the challenges posed by the COVID-19 pandemic. This form helps the animal rescue organization assess the situation and provide assistance or alternative solutions to ensure the cat's well-being.
+This form is used by animal rescue organizations to record intake requests from cat owners who are surrendering their pet, often because of hardship linked to the COVID-19 pandemic. It collects the owner's contact information, a full description of the cat (identity, health, behavior, and household compatibility), and the reason for surrender. Intake staff use the answers to assess whether the cat can be diverted away from shelter intake through alternatives such as food assistance, temporary foster care, or rehoming support, and to document the surrender decision, fees, and records if intake is unavoidable.
 
 ## How To Complete This Form
 
@@ -46,17 +46,17 @@ To complete this form, follow these steps:
 *   **Cat Gender (`cat_gender`, select_one, required):** Select the cat's gender (Male, Female, or Unknown).
 *   **Cat Breed (`cat_breed`, text, optional):** If known, enter the cat's breed.
 *   **Cat Color (`cat_color`, text, required):** Enter the primary color of the cat.
-*   **Spayed or Neutered (`spayed_neutered`, select_one, required):** Select the cat's spayed or neutered status (True, False, or Unknown).
+*   **Spayed or Neutered (`spayed_neutered`, select_one, required):** Select whether the cat has been spayed or neutered (Yes, No, or Unknown).
 *   **Vaccination Status (`vaccination_status`, select_one, required):** Select the cat's current vaccination status (Yes - Current, No - Overdue, Never vaccinated, or Unknown).
-*   **Microchipped (`microchipped`, select_one, required):** Select if the cat has an ID chip implanted (True, False, or Unknown).
+*   **Microchipped (`microchipped`, select_one, required):** Select if the cat has an ID chip implanted (Yes, No, or Unknown).
 *   **Microchip Number (`microchip_number`, text, optional):** If known, enter the microchip number.
 *   **Current Health Status (`health_status`, select_one, required):** Select the cat's current health status (Healthy, Minor issues, Chronic condition, Serious illness, or Unknown).
 *   **Health Details (`health_details`, text, optional):** Describe any health conditions.
 *   **Behavior and Temperament (`behavior_temperament`, select_one, required):** Select the cat's behavior and temperament (Friendly and social, Shy but friendly, Independent, Aggressive or fearful, or Unknown).
-*   **Good with Children (`good_with_children`, select_one, optional):** Select if the cat is good with children (True, False, or Unknown).
-*   **Good with Other Cats (`good_with_other_cats`, select_one, optional):** Select if the cat is good with other cats (True, False, or Unknown).
-*   **Good with Dogs (`good_with_dogs`, select_one, optional):** Select if the cat is good with dogs (True, False, or Unknown).
-*   **Litter Box Trained (`litter_box_trained`, select_one, required):** Select if the cat is house-trained (True, False, or Sometimes).
+*   **Good with Children (`good_with_children`, select_one, optional):** Select if the cat is good with children (Yes, No, or Unknown).
+*   **Good with Other Cats (`good_with_other_cats`, select_one, optional):** Select if the cat is good with other cats (Yes, No, or Unknown).
+*   **Good with Dogs (`good_with_dogs`, select_one, optional):** Select if the cat is good with dogs (Yes, No, or Unknown).
+*   **Litter Box Trained (`litter_box_trained`, select_one, required):** Select if the cat is house-trained (Yes, No, or Sometimes).
 *   **Indoor or Outdoor (`indoor_outdoor`, select_one, required):** Select where the cat lives (Indoor only, Outdoor only, or Both).
 *   **Reason for Surrender (`reason_for_surrender`, select_one, required):** Select the reason for surrender (Housing issues, Financial constraints, Allergies, Behavior problems, etc.).
 *   **Surrender Details (`surrender_details`, text, required):** Enter a brief description of the reason for surrender.
@@ -78,3 +78,10 @@ To complete this form, follow these steps:
 *   We appreciate your cooperation and understanding in this challenging time for our community.
 *   We are committed to supporting you and your pet in any way we can.
 *   Thank you for your understanding and cooperation.
+
+## Before Publishing
+* **No guaranteed assistance**: The diversion-options section lists alternatives, but help is always subject to availability and eligibility. Make sure the form and any accompanying messaging do not promise food, vet, or foster assistance that the organization cannot actually provide, and let owners know who will contact them about options.
+* **Current intake guidance**: Before launch, confirm the organization's current intake rules, capacity, and any health or quarantine procedures for surrendered animals, and make sure the intake-date and diversion workflow on the form matches those rules.
+* **Privacy of surrender records**: The form collects owner contact details, home address, and the cat's medical and behavioral history. Treat these as confidential, limit who can view submissions, and store records according to your organization's retention policy.
+* **Veterinary accuracy**: Health status, vaccination, and spay/neuter answers are self-reported by the owner. Do not rely on them as verified medical records; arrange a veterinary assessment where the organization's policy requires it, and note that medical records are confirmed separately on the form.
+* **COVID-19 framing**: The "COVID-19 hardship" surrender reason should match how your organization actually labels pandemic-related hardship cases. If pandemic-specific assistance programs have ended, remove or relabel this option so the form does not look outdated.

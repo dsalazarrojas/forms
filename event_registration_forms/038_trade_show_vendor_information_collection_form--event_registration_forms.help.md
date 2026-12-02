@@ -1,54 +1,44 @@
-# trade_show_vendor_information_collection_form - Help Guide
+# Trade Show Vendor Profile and Booth Request Form
+
 ## Purpose
-The trade_show_vendor_information_collection_form is designed to collect essential information from vendors participating in a trade show or event. This form helps event organizers gather details about vendors, such as their name, contact person, and event dates, which are crucial for event planning and execution.
+Exhibitors use this form to register for a trade show and request their booth space. It collects your business identity, contact details, the product categories you plan to showcase, and your booth's space, power, and setup needs. Show organizers use these answers to build the show directory, assign booths, order electrical service, and schedule move-in windows. Filling it out completely helps ensure your booth is ready when doors open.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the vendor's name in the "Vendors Name" field.
-2. Provide the contact person's name in the "Contact Person" field.
-3. Enter the company name in the "Company Name" field.
-4. Fill in the booth number in the "Booth Number" field.
-5. Choose the product categories relevant to the vendor from the "Product Categories" dropdown list.
-6. Enter a brief description of the vendor's business or products in the "Description" field.
-7. Provide the vendor's contact email address in the "Contact E-mail" field.
-8. Enter the vendor's phone number in the "Contact Phone" field.
-9. If applicable, provide the vendor's website in the "Website" field.
-10. Upload a logo for the vendor in the "Logo" field.
-11. Enter the event date in the "Event Date" field.
-12. Enter the event start and end times in the "Event Start Time" and "Event End Time" fields, respectively.
-13. Select the booth size from the "Booth Size" dropdown list.
-14. Choose the vendor type from the "Vendor Type" dropdown list.
-15. Select the vendor status from the "Status" dropdown list.
-16. Provide a brief description of the vendor's status in the "Status Description" field.
-17. Choose the payment method from the "Payment Method" dropdown list.
-18. Enter any additional payment information in the "Payment Info" field.
-19. Enter any additional notes about the vendor in the "Additional Notes" field.
-20. Enter any booth layout details in the "Booth Layout" field.
+1. Enter your **Business Name** exactly as it should appear in printed materials.
+2. Name the **Primary Contact Person** organizers should call or email about your booth.
+3. Provide a **Contact Email** (and optionally a phone number) for confirmations and invoices.
+4. Add your **Website** and a **Logo File Link** if you want your brand featured in the directory.
+5. Select all applicable **Product Categories** so you are listed in the right sections.
+6. Write a short **Products or Services Description** for the show directory listing.
+7. If the show spans multiple days, enter your **First Exhibit Date**, plus your preferred **Move-In Start Time** and **Setup Complete By** times.
+8. Leave **Booth Number** blank unless one has already been assigned to you.
+9. Request your **Booth Size** in square feet and choose any **Electrical Service Needed**.
+10. List special requests under **Booth Requirements** and describe your display arrangement under **Booth Layout Plan**.
+11. Choose your **Exhibitor Type** so we can tailor orientation support.
+12. Indicate your **Preferred Payment Method** and billing contact or purchase order number — never card numbers.
+13. Add anything else under **Additional Notes**.
 
 ## Field-by-Field Explanation
-- **Vendors Name** (`Vendors Name`, text, required): Enter the name of the vendor.
-- **Contact Person** (`Contact Person`, text, required): Provide the name of the contact person for the vendor.
-- **Company Name** (`Company Name`, text, required): Enter the name of the company.
-- **Booth Number** (`Booth Number`, number, required): Enter the booth number assigned to the vendor.
-- **Product Categories** (`Product Categories`, select_multiple, required): Choose the categories relevant to the vendor's products or services.
-- **Description** (`Description`, text, required): Enter a brief description of the vendor's business or products.
-- **Contact E-mail** (`Contact E-mail`, email, required): Enter the vendor's contact email address.
-- **Contact Phone** (`Contact Phone`, text, required): Enter the vendor's phone number.
-- **Website** (`Website`, text, optional): If applicable, enter the vendor's website.
-- **Logo** (`Logo`, text, required): Upload a logo for the vendor.
-- **Event Date** (`Event Date`, date, required): Enter the date of the event.
-- **Event Start Time** (`Event Start Time`, time, required): Enter the start time of the event.
-- **Event End Time** (`Event End Time`, time, required): Enter the end time of the event.
-- **Booth Size** (`Booth Size`, number, required): Select the size of the booth from the dropdown list.
-- **Vendor Type** (`Vendor Type`, select_one, required): Choose the type of vendor from the dropdown list.
-- **Status** (`Status`, select_one, required): Select the status of the vendor from the dropdown list.
-- **Status Description** (`Status Description`, text, required): Provide a brief description of the vendor's status.
-- **Payment Method** (`Payment Method`, select_one, required): Choose the payment method from the dropdown list.
-- **Payment Info** (`Payment Info`, text, required): Enter any additional payment information.
-- **Booth Details** (`Booth Details`, text, required): Enter any booth layout details.
-- **Booth Layout** (`Booth Layout`, text, required): Enter any additional notes about the booth layout.
-- **Additional Notes** (`Additional Notes`, text, required): Enter any additional notes about the vendor.
-- **Event Location** (`Event Location`, text, optional): Enter the location of the event.
+- **Business Name** (`text`, required): Your legal or trading name as it should appear on signage and in the program.
+- **Primary Contact Person** (`text`, required): Who organizers contact about booth logistics and billing.
+- **Contact Email** (`email`, required): Where booth confirmation, invoice, and load-in instructions are sent.
+- **Contact Phone** (`text`, optional): Daytime number with extension, if any.
+- **Website** (`text`, optional): Business website or online storefront.
+- **Logo File Link** (`text`, optional): Link to a high-resolution logo file (PNG or JPG preferred).
+- **Product Categories** (`select_multiple`, required): Every category fitting what you will exhibit or sell.
+- **Products or Services Description** (`text`, required): One to three sentences for the show directory.
+- **First Exhibit Date** (`date`, optional): First day your booth is open; leave blank for single-day shows.
+- **Move-In Start Time** (`time`, optional): Earliest access time you need on setup day.
+- **Setup Complete By** (`time`, optional): Deadline by which your booth must be fully assembled.
+- **Booth Number** (`text`, optional): Assigned after registration is confirmed; blank if not yet assigned.
+- **Booth Size (sq ft)** (`number`, required): Floor space requested; standard inline booths are typically 100 sq ft (10 x 10).
+- **Electrical Service Needed** (`select_one`, optional): None, standard 120V outlet, dedicated circuit, or multiple outlets.
+- **Booth Requirements** (`text`, optional): Wi-Fi, furniture, corner location, aisle proximity, and similar requests.
+- **Booth Layout Plan** (`text`, optional): Planned arrangement of tables, racks, and displays, or a link to a drawing.
+- **Exhibitor Type** (`select_one`, required): First-time exhibitor, returning exhibitor, or nonprofit/community organization.
+- **Preferred Payment Method** (`select_one`, optional): Check, credit card, ACH bank transfer, or PayPal — used when invoicing.
+- **Billing Contact or PO Number** (`text`, optional): Invoice recipient plus purchase order number if required. Do not enter card or bank account numbers here.
+- **Additional Notes** (`text`, optional): Anything else organizers should know.
 
-This form is designed to gather essential information from vendors participating in a trade show or event. By filling out this form, vendors can provide accurate and complete information, allowing event organizers to better plan and execute the event.
+## Before Publishing
+Before opening this form to exhibitors, replace nothing but verify: confirm the booth fee amount and payment deadlines appear in your event emails, since this form deliberately does not collect card numbers and invoices are sent separately. Check that the Product Categories list matches the actual sections of your show — edit the options if your event focuses on different industries. Verify the Booth Size default guidance (100 sq ft standard inline) matches your venue's floor plan packages, and that your insurance requirements for exhibitors (for example, a certificate of insurance naming the organizer as additional insured) are stated in your exhibitor kit, because this form does not collect proof of insurance itself. Finally, confirm the move-in window referenced in the setup fields matches the venue's actual access hours before publishing.

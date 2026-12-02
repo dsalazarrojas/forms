@@ -58,3 +58,12 @@ Please confirm that you have completed the form accurately and truthfully.
 - If you have any special needs or requirements, please describe them in the "Accommodation Needed" field.
 - Please submit your application fee and confirm that you have done so.
 - If you have a teacher recommendation, please ensure that it is attached to your application.
+
+## Before Publishing
+- Most applicants will be minors, so confirm your process for collecting and storing their personal data (name, date of birth, school, home address, and parent/guardian contact). Restrict responses to the audition committee and retain them only as long as your district's or organization's records policy allows.
+- The form collects a parent/guardian's name, email, and phone, plus a student email. Before going live, confirm parental awareness of the application — many youth programs require the parent or guardian to submit or co-sign the form, so make sure that requirement is clear in your process if you adopt it.
+- Student-reported information (years playing, scales, sight-reading ability, honors) is not verified by the form. Do not publish this form as an official ranking or qualification check; it is an application record.
+- Confirm the audition date, location, and time options match the actual audition schedule for the current season before publishing, so students don't commit to dates you can't offer.
+- If you collect an application fee, make sure the fee payment process is separate from this form (the form only records status) and that your fee-waiver process is real and published.
+- Recording submissions and teacher recommendations should have clear deadlines and instructions; make sure the "Recording Submitted" and "Teacher Recommendation Attached" options line up with your actual submission workflow so students aren't marked complete prematurely.
+- Accessibility: if you offer accommodations, describe how students can request them and who reviews them; do not ask students to disclose a diagnosis — keep the accommodation field about the support they need, not their medical condition.

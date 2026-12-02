@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: respondent_type
       label: Respondent Category
-      hint: null
+      hint: Select whether you are a staff member, student, or parent filling out this survey.
       type: select_one
       options:
       - Staff
@@ -16,23 +16,28 @@ inputSchema:
     - id: 2
       name: program_recognition
       label: Do you recognize the name of the current Anti-Bullying Program?
-      hint: null
+      hint: Choose True if you can identify the program by name when it is mentioned at school or in communications.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 3
       name: material_rating
       label: Quality of Program Materials and Resources
-      hint: 1 to 5 scale
-      type: number
-      options: []
+      hint: Rate the quality of the program materials and resources.
+      type: select_one
+      options:
+      - Very Poor
+      - Poor
+      - Neutral
+      - Good
+      - Excellent
       required: true
     - id: 4
       name: culture_impact
       label: Impact on Overall School Culture
-      hint: null
+      hint: Choose the option that best describes how the program has affected the overall school culture.
       type: select_one
       options:
       - Significant Improvement
@@ -43,7 +48,7 @@ inputSchema:
     - id: 5
       name: reporting_accessibility
       label: Accessibility of Reporting Tools
-      hint: How easy is it to report an incident?
+      hint: Rate how easy it is to report an incident using the current reporting tools.
       type: select_one
       options:
       - Very Easy
@@ -54,7 +59,7 @@ inputSchema:
     - id: 6
       name: response_time_rating
       label: Administrative Response Time to Reported Issues
-      hint: null
+      hint: Rate how quickly the administration responds to incidents that are reported.
       type: select_one
       options:
       - Very Fast
@@ -65,31 +70,31 @@ inputSchema:
     - id: 7
       name: helpful_sessions
       label: Which workshops or sessions were most helpful?
-      hint: null
+      hint: List the workshops, assemblies, or sessions you found most useful. Optional.
       type: text
       options: []
       required: false
     - id: 8
       name: ongoing_safety_concerns
       label: Areas of the school where you feel least safe
-      hint: e.g. Locker rooms, playground, online
+      hint: For example, locker rooms, playground, online spaces, or specific routes between classes. Optional.
       type: text
       options: []
       required: false
     - id: 9
       name: staff_support_adequacy
       label: Do you feel staff are adequately trained to handle bullying?
-      hint: null
+      hint: Choose True if you believe staff handle bullying reports well, False if not, or Unsure if you do not know.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 10
       name: additional_feedback
       label: Other Comments for Program Coordinators
-      hint: null
+      hint: Add any other feedback for the program coordinators. Optional.
       type: text
       options: []
       required: false

@@ -1,33 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: Greenhorizons COVID 19 Screening Survey
+    title: Greenhorizons COVID-19 Screening Survey
     pages:
     - id: 1
-      name: main_page
-      label: Main Page
-      hint: null
-      type: text
+      name: intro_note
+      label: About This Screening
+      hint: This questionnaire asks about symptoms, recent travel, and exposure to help keep Greenhorizons safe. It is a self-report health questionnaire, not a medical diagnosis.
+      type: note
       options: []
       required: false
     - id: 2
       name: patient_name
-      label: Patient Name
-      hint: null
+      label: Full Name
+      hint: Enter the name of the person being screened.
       type: text
       options: []
       required: true
     - id: 3
       name: age
       label: Age
-      hint: null
+      hint: Enter the person's age in years.
       type: number
       options: []
       required: true
     - id: 4
+      name: phone
+      label: Phone Number
+      hint: A phone number where we can reach you for follow-up.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: email
+      label: Email Address
+      hint: The email where a copy of your screening results can be sent.
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: address
+      label: Address (Optional)
+      hint: Your address, only if the screening team needs it for records.
+      type: text
+      options: []
+      required: false
+    - id: 7
       name: symptoms
-      label: Symptoms
-      hint: null
+      label: Which of these symptoms are you experiencing today?
+      hint: Select all that apply. Choose "None of the above" if you have no symptoms.
       type: select_multiple
       options:
       - Fever
@@ -35,64 +56,58 @@ inputSchema:
       - Shortness of Breath
       - Fatigue
       - Muscle and Joint Pain
+      - Loss of Taste or Smell
+      - None of the above
       required: true
-    - id: 5
+    - id: 8
       name: recent_travel
-      label: Recent Travel
-      hint: null
+      label: Have you traveled recently?
+      hint: If yes, select when the most recent trip happened.
       type: select_one
       options:
+      - No travel
       - Within the last 14 days
       - More than 14 days ago
       required: true
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 8
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 9
-      name: healthcare
-      label: Healthcare
-      hint: null
+      name: close_contact
+      label: Have you had close contact with someone who tested positive for COVID-19?
+      hint: Answer honestly; this information helps protect others at Greenhorizons.
       type: select_one
       options:
-      - Private
-      - Public
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: true
     - id: 10
+      name: healthcare
+      label: Healthcare Coverage
+      hint: Select the option that describes your healthcare coverage, if any.
+      type: select_one
+      options:
+      - Private insurance
+      - Public coverage
+      - No coverage
+      - Prefer not to say
+      required: true
+    - id: 11
       name: follow_up
-      label: Follow-Up
-      hint: null
+      label: Follow-Up Appointment Date
+      hint: The date of any follow-up screening or appointment, if one is scheduled.
       type: date
       options: []
       required: false
-    - id: 11
+    - id: 12
       name: follow_up_time
-      label: Follow-up Time
-      hint: null
+      label: Follow-Up Time
+      hint: The time of the follow-up appointment, if scheduled.
       type: time
       options: []
       required: false
-    - id: 12
-      name: note
-      label: Note
-      hint: null
+    - id: 13
+      name: closing_note
+      label: What Happens Next
+      hint: Thank you. A staff member will follow up with you if your screening shows any concern.
       type: note
       options: []
       required: false

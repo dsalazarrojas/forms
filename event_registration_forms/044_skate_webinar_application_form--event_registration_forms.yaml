@@ -1,192 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: skate_webinar_application_form
+    title: Skate Webinar Application Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so we can address you during the webinar.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Enter the email where we should send the webinar link and details.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_details
-      label: Event Details
-      hint: null
+      name: phone
+      label: Phone
+      hint: Optional. Enter a phone number if you would like to be contacted directly.
       type: text
       options: []
       required: false
     - id: 4
-      name: webinar_details
-      label: Webinar Details
-      hint: null
+      name: state_or_region
+      label: State or Region
+      hint: Optional. Tell us where you are joining from so we can consider timing and time zones.
       type: text
       options: []
       required: false
     - id: 5
-      name: participant_preferences
-      label: Participant Preferences
-      hint: null
-      type: text
-      options: []
+      name: skating_experience
+      label: Skating Experience Level
+      hint: Choose the option that best describes your experience so we can tailor the content.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Not sure
       required: false
     - id: 6
-      name: payment_info
-      label: Payment Info
-      hint: null
+      name: webinar_name
+      label: Webinar You Are Applying For
+      hint: Enter the name of the webinar you are applying to attend, if there are multiple.
       type: text
       options: []
       required: false
     - id: 7
-      name: submit_form
-      label: Submit Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: participant_name
-      label: participant name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: participant_email
-      label: participant email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: participant_phone
-      label: participant phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: participant_address
-      label: participant address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: participant_zip
-      label: participant zip
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: participant_state
-      label: participant state
-      hint: null
-      type: select_one
-      options:
-      - California
-      - New York
-      - Texas
-      - Florida
-      required: false
-    - id: 14
-      name: event_name
-      label: event name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: event_date
-      label: event date
-      hint: null
+      name: preferred_date
+      label: Preferred Date
+      hint: Optional. Choose a date that works best for you, if scheduling is flexible.
       type: date
       options: []
       required: false
-    - id: 16
-      name: event_time
-      label: event time
-      hint: null
+    - id: 8
+      name: preferred_time
+      label: Preferred Time
+      hint: Optional. Choose a time that works best for you, if scheduling is flexible.
       type: time
       options: []
       required: false
-    - id: 17
-      name: event_location
-      label: event location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: participant_preferences_description
-      label: participant preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: participant_language
-      label: participant language
-      hint: null
+    - id: 9
+      name: language_preference
+      label: Language Preference
+      hint: Select the language(s) you would like the webinar to be delivered in.
       type: select_multiple
       options:
       - English
       - Spanish
       - French
-      required: false
-    - id: 20
-      name: participant_interests
-      label: participant interests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: payment_method
-      label: payment method
-      hint: null
-      type: select_one
-      options:
-      - PayPal
-      - Bank Transfer
-      - Cash
-      required: false
-    - id: 22
-      name: payment_amount
-      label: payment amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: payment_status
-      label: payment status
-      hint: null
-      type: select_one
-      options:
-      - Paid
-      - Unpaid
+      - Other
       required: true
-    - id: 24
-      name: participant_comments
-      label: participant comments
-      hint: null
+    - id: 10
+      name: interests
+      label: Topics You Are Interested In
+      hint: Optional. Tell us which skating topics you would like covered, such as technique, equipment, or competition.
       type: text
       options: []
       required: false
-    - id: 25
-      name: submit_form
-      label: submit form
-      hint: null
+    - id: 11
+      name: hear_about_us
+      label: How Did You Hear About This Webinar?
+      hint: Optional. Choose how you found out about the webinar.
+      type: select_one
+      options:
+      - Social media
+      - Friend or colleague
+      - Website
+      - Other
+      required: false
+    - id: 12
+      name: questions_or_comments
+      label: Questions or Comments
+      hint: Optional. Add anything you would like the organizers to know.
       type: text
       options: []
       required: false

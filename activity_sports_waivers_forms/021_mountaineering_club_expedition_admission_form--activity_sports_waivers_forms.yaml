@@ -1,191 +1,150 @@
 inputSchema:
   type: object
   properties:
-    title: mountaineering_club_expedition_admission_form
+    title: Mountaineering Club Expedition Admission Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter an email where organizers can reach you before and during the expedition.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter a mobile number where you can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: birth_date
-      label: birth_date
-      hint: null
+      label: Date of Birth
+      hint: Select your date of birth for age verification.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: emergency_contact_first_name
-      label: emergency_contact_first_name
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter a person to contact in an emergency who is not on the expedition.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: emergency_contact_last_name
-      label: emergency_contact_last_name
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Enter your relationship to the emergency contact, for example parent or spouse.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: emergency_contact_email
-      label: emergency_contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
       name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
+      label: Emergency Contact Phone
+      hint: Enter the emergency contact's phone number.
       type: text
+      options: []
+      required: true
+    - id: 9
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Enter the emergency contact's email if available.
+      type: email
       options: []
       required: false
     - id: 10
-      name: expedition_leader
-      label: expedition_leader
-      hint: null
+      name: expedition_name
+      label: Expedition Name
+      hint: Enter the name of the expedition you are applying to join.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: expedition_start_date
-      label: expedition_start_date
-      hint: null
+      label: Expedition Start Date
+      hint: Select the start date of the expedition.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: expedition_end_date
-      label: expedition_end_date
-      hint: null
+      label: Expedition End Date
+      hint: Select the end date of the expedition.
       type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: expedition_duration
-      label: expedition_duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
       name: expedition_type
-      label: expedition_type
-      hint: null
+      label: Expedition Type
+      hint: Select the type of expedition you are applying for.
       type: select_one
       options:
       - Mountaineering
       - Hiking
-      - Climbing
-      - Skiing
+      - Rock Climbing
+      - Ski Mountaineering
       - Other
-      required: false
-    - id: 15
+      required: true
+    - id: 14
       name: expedition_location
-      label: expedition_location
-      hint: null
+      label: Expedition Location
+      hint: Enter the mountain range or destination for this expedition.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 15
+      name: experience_level
+      label: Previous Mountaineering Experience
+      hint: Briefly describe your relevant experience, training, and any certifications.
+      type: text
+      options: []
+      required: true
     - id: 16
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_conditions
-      label: medical_conditions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: allergies
-      label: allergies
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_certificate
-      label: medical_certificate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: expedition_experience
-      label: expedition_experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: expedition_experience_type
-      label: expedition_experience_type
-      hint: null
+      name: experience_types
+      label: Experience Types
+      hint: Select all areas you have prior experience in.
       type: select_multiple
       options:
       - Rock Climbing
       - Mountaineering
       - Hiking
-      - Climbing
+      - Ice Climbing
       - Skiing
       - Other
       required: false
-    - id: 23
-      name: safety_plan
-      label: safety_plan
-      hint: null
+    - id: 17
+      name: medical_conditions
+      label: Medical Conditions
+      hint: List any medical conditions the leaders should know about, or enter None.
       type: text
       options: []
       required: false
-    - id: 24
-      name: trip_leaders
-      label: trip_leaders
-      hint: null
+    - id: 18
+      name: allergies
+      label: Allergies
+      hint: List any allergies, or enter None.
       type: text
       options: []
       required: false
-    - id: 25
-      name: emergency_contact_phone_2
-      label: emergency_contact_phone_2
-      hint: null
-      type: text
-      options: []
-      required: false
+    - id: 19
+      name: fitness_acknowledgement
+      label: Fitness and Risk Acknowledgement
+      hint: Confirm you understand the physical demands and inherent risks of mountaineering.
+      type: select_one
+      options:
+      - I understand and accept the risks
+      required: true

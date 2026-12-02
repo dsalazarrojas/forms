@@ -1,43 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: electrical_safety_checklist_form
+    title: Electrical Safety Checklist
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: Use this checklist to document the condition of electrical systems at one
+        location during a routine safety inspection.
       type: note
       options: []
       required: false
     - id: 2
-      name: electrical_systems
-      label: Electrical systems
-      hint: null
-      type: select_multiple
-      options:
-      - Electrical panel
-      - Electrical wiring
-      - Lighting
+      name: facility_or_site_name
+      label: Facility or Site Name
+      hint: Name of the building, site, or area where the inspection is being performed.
+      type: text
+      options: []
       required: true
     - id: 3
       name: equipment_location
       label: Equipment Location
-      hint: null
+      hint: Specific room, floor, panel board, or equipment inspected (e.g., Panel LP-2,
+        Basement).
       type: text
       options: []
       required: true
     - id: 4
-      name: electrical_systems_risk_assessment
-      label: Electrical systems Risk Assessment
-      hint: null
-      type: number
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person performing this checklist.
+      type: text
       options: []
       required: true
     - id: 5
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the checklist was completed.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: electrical_systems
+      label: Systems Inspected
+      hint: Select every system covered during this inspection.
+      type: select_multiple
+      options:
+      - Electrical panel and breakers
+      - Wiring and circuits
+      - Lighting fixtures
+      - Grounding and bonding
+      - Outlets and switches
+      - Emergency and backup power
+      required: true
+    - id: 7
+      name: electrical_systems_risk_assessment
+      label: Risk Assessment Rating
+      hint: Overall hazard level observed for the systems inspected.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
+    - id: 8
       name: electrical_systems_inspection_frequency
-      label: Electrical systems inspection frequency
-      hint: null
+      label: Required Inspection Frequency
+      hint: How often this equipment is scheduled to be inspected under your maintenance
+        program.
       type: select_one
       options:
       - Daily
@@ -47,85 +78,46 @@ inputSchema:
       - Semi-Annually
       - Annually
       required: true
-    - id: 6
-      name: electrical_systems_inspection_frequency_how_many_days
-      label: Electrical systems inspection frequency how many days
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 7
-      name: electrical_systems_inspection_frequency_how_many_months
-      label: Electrical systems inspection frequency how many months
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: electrical_systems_inspection_frequency_how_many_years
-      label: Electrical systems inspection frequency how many years
-      hint: null
-      type: number
-      options: []
-      required: true
     - id: 9
-      name: electrical_systems_inspection_frequency_how_many_times
-      label: Electrical systems inspection frequency how many times
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 10
-      name: electrical_systems_inspection_frequency_last_time
-      label: Electrical systems inspection frequency last time
-      hint: null
+      name: last_inspection_date
+      label: Date of Last Inspection
+      hint: When this equipment was last inspected, if known.
       type: date
       options: []
-      required: true
-    - id: 11
-      name: electrical_systems_inspection_frequency_last_time_time
-      label: Electrical systems inspection frequency last time
-      hint: null
-      type: time
+      required: false
+    - id: 10
+      name: findings_and_observations
+      label: Findings and Observations
+      hint: Describe any damage, overheating signs, exposed conductors, tripped breakers,
+        or other conditions noted.
+      type: text
       options: []
+      required: false
+    - id: 11
+      name: corrective_action_required
+      label: Corrective Action Required
+      hint: Indicate what follow-up the findings call for.
+      type: select_one
+      options:
+      - No action needed
+      - Minor repair scheduled
+      - Immediate repair required
+      - Licensed electrician evaluation needed
       required: true
     - id: 12
-      name: electrical_systems_inspection_frequency_last_time_date
-      label: Electrical systems inspection frequency last time date
-      hint: null
-      type: date
+      name: corrective_action_details
+      label: Corrective Action Details
+      hint: Describe the repair, who is responsible, and the target completion date.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: electrical_systems_inspection_frequency_last_time_date_time
-      label: Electrical systems inspection frequency last time date time
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 14
-      name: electrical_systems_inspection_frequency_last_time_date_time_comment
-      label: Electrical systems inspection frequency last time date time comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: electrical_systems_inspection_frequency_last_time_date_time_additional_info
-      label: Electrical systems inspection frequency last time date time additional
-        info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: electrical_systems_inspection_frequency_last_time_date_time_last_inspection_status
-      label: Electrical systems inspection frequency last time date time last inspection
-        status
-      hint: null
+      name: overall_inspection_status
+      label: Overall Inspection Status
+      hint: Result of this checklist.
       type: select_one
       options:
       - Passed
       - Failed
-      - Pending
+      - Pending re-inspection
       required: true

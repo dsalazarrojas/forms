@@ -1,39 +1,24 @@
-# credit_card_statement_communication_form - Help Guide
+# Credit Card Statement Inquiry Form - Help Guide
+
 ## Purpose
-This form is used for communication and management of credit card statements, including processing disputes, responding to customer inquiries, and managing statement frequency.
+This form lets cardholders ask questions about a specific transaction on their statement, dispute a charge, or request a copy of a statement. It is used by customers and handled by billing or support staff to route the inquiry to the right team. Each submission captures who you are, which transaction you mean, and how you want to be contacted.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1.  Enter the customer's name in the "customer name" field.
-2.  Select the transaction date from the calendar or enter it manually.
-3.  Enter the account number associated with the transaction.
-4.  Provide a brief description of the transaction or issue.
-5.  Enter the amount involved in the transaction.
-6.  Indicate if there's a dispute related to the transaction.
-7.  If you're disputing the transaction, provide a reason for the dispute.
-8.  Select the type of communication you're making (Dispute, Inquiry, or Other).
-9.  Choose the frequency at which the customer receives statements (Monthly, Bimonthly, or Quarterly).
-10.  Enter the customer's email address.
-11.  Enter the customer's phone number.
-12.  Add any additional message or comment for the customer.
+Enter your name and the last four digits of the account, then identify the transaction by date, amount, and the description shown on the statement. Choose the inquiry type and, if disputing, explain why. Select how often you want statements and how you prefer to be contacted, then provide the corresponding email or phone and any extra context.
 
 ## Field-by-Field Explanation
+* **Customer Full Name** (`customer_name`, text, required): As printed on the card.
+* **Account Number (Last 4 Digits)** (`account_last_four`, text, required): Only the last 4 digits — never the full card number.
+* **Transaction Date** (`transaction_date`, date, required): Date from the statement.
+* **Transaction Amount** (`transaction_amount`, number, required): Exact amount without currency symbol.
+* **Statement Description** (`statement_description`, text, required): Copy the merchant/description field verbatim.
+* **Inquiry Type** (`inquiry_type`, select_one, required): Dispute a Charge, Request Transaction Details, Statement Copy Request, or Other Inquiry.
+* **Reason for Dispute** (`dispute_reason`, text, optional): One to two sentences on the issue (e.g., "Charged twice for same purchase on 05/02").
+* **Preferred Statement Frequency** (`statement_frequency`, select_one, optional): Monthly, Bimonthly, Quarterly, or Paperless Only.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, required): Email, Phone, or Mail.
+* **Email Address** (`contact_email`, email, optional): Required if you chose Email.
+* **Phone Number** (`contact_phone`, text, optional): Required if you chose Phone.
+* **Additional Message** (`additional_message`, text, optional): Reference numbers or supporting details.
 
-* **customer name** (`customer name`, required/optional): Enter the name of the customer associated with the transaction.
-* **transaction date** (`transaction date`, required/optional): Select the date of the transaction from the calendar or enter it manually.
-* **account number** (`account number`, required/optional): Enter the account number associated with the transaction.
-* **description** (`description`, required/optional): Provide a brief description of the transaction or issue.
-* **transaction amount** (`transaction amount`, required/optional): Enter the amount involved in the transaction.
-* **dispute** (`dispute`, required/optional): Indicate if there's a dispute related to the transaction.
-* **reason** (`reason`, required/optional): If you're disputing the transaction, provide a reason for the dispute.
-* **communication type** (`communication type`, required/optional): Select the type of communication you're making (Dispute, Inquiry, or Other).
-* **statement frequency** (`statement frequency`, required/optional): Choose the frequency at which the customer receives statements (Monthly, Bimonthly, or Quarterly).
-* **email** (`email`, required/optional): Enter the customer's email address.
-* **phone** (`phone`, required/optional): Enter the customer's phone number.
-* **message** (`message`, required/optional): Add any additional message or comment for the customer.
-
-## Tips
-* Make sure to enter accurate and complete information to ensure efficient communication and resolution.
-* If disputing a transaction, provide a clear reason for the dispute.
-* Use the correct communication type (Dispute, Inquiry, or Other) to categorize your message.
+## Before Publishing
+This form handles sensitive financial information. Do not ask for or store full card numbers, CVVs, PINs, or expiration dates, and ensure submissions are encrypted and access-limited to authorized billing staff only. Include your dispute-window policy and a note that submitting this form does not guarantee a charge reversal — disputes are reviewed under your cardholder agreement and applicable law. Confirm with compliance before changing retention or routing rules.

@@ -1,61 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: parent_teacher_meeting_form
+    title: Parent-Teacher Meeting Request Form
     pages:
     - id: 1
-      name: meeting_date
-      label: Meeting Date
-      hint: null
-      type: date
+      name: parent_name
+      label: Your Full Name
+      hint: So staff know who is requesting the meeting.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: meeting_time
-      label: Meeting Time
-      hint: null
-      type: time
+      name: email
+      label: Email Address
+      hint: Where the confirmation and any schedule changes are sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: teacher_name
-      label: Teacher Name
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. A faster channel if the meeting has to move at short notice.
       type: text
       options: []
       required: false
     - id: 4
-      name: parent_name
-      label: Parent Name
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: The student the meeting concerns.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: student_grade_level
+      label: Student Grade Level
+      hint: Routes your request to the right part of the school.
+      type: select_one
+      options:
+      - Elementary (K-5)
+      - Middle School (6-8)
+      - High School (9-12)
+      required: true
     - id: 6
-      name: student_name
-      label: Student Name
-      hint: null
+      name: class_or_subject
+      label: Class or Subject
+      hint: Optional. Fill this in if your concern is about one specific class.
       type: text
       options: []
       required: false
     - id: 7
-      name: student_grade
-      label: Student Grade
-      hint: null
-      type: number
+      name: teacher_name
+      label: Teacher You Want to Meet
+      hint: The teacher whose calendar gets checked first.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: preferred_date
+      label: Preferred Meeting Date
+      hint: Your first-choice date. School days only.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: preferred_time_window
+      label: Preferred Time of Day
+      hint: The school assigns an exact slot inside this window and confirms by email.
+      type: select_one
+      options:
+      - Morning (8-10 AM)
+      - Midday (10 AM-12 PM)
+      - Early afternoon (12-3 PM)
+      - Late afternoon (3-5 PM)
+      required: true
+    - id: 10
+      name: meeting_format
+      label: Meeting Format
+      hint: How you would like to meet.
+      type: select_one
+      options:
+      - In person at school
+      - Phone call
+      - Video call
+      required: true
+    - id: 11
+      name: main_topic
+      label: Main Topic
+      hint: Helps the teacher prepare materials before you meet.
+      type: select_one
+      options:
+      - Academic progress
+      - Behavior or classroom concerns
+      - Attendance
+      - Special education or support services
+      - College or career planning
+      - Other
+      required: true
+    - id: 12
+      name: topic_details
+      label: What Would You Like to Discuss?
+      hint: A short summary is enough. Keep documents and records for the meeting itself.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: interpreter_language
+      label: Interpreter Language Needed
+      hint: Optional. If anyone attending needs an interpreter, tell us which language so we can arrange one.
+      type: text
       options: []
       required: false
-    - id: 8
-      name: meeting_subject
-      label: Meeting Subject
-      hint: null
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Alternative dates that work for you, or anything else we should know.
       type: text
       options: []
       required: false

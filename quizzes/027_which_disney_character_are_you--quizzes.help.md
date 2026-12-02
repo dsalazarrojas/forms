@@ -1,38 +1,26 @@
-# which_disney_character_are_you - Help Guide
+# Which Disney Character Are You - Help Guide
+
 ## Purpose
-This form is designed to collect information about a user's characteristics and preferences to create a digital representation or avatar of the user.
+This quiz matches you to a Disney character based on your answers to a few fun questions about your personality and preferences. Anyone who wants to play can fill it out — it is meant purely for entertainment. It collects your answers to eight short questions and, if you choose, an email address so your character result can be sent to you.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
 
-1. Choose the correct options for each field to accurately represent your characteristics and preferences.
-2. Select the options that best match your physical and demographic characteristics.
-3. Enter your contact information (email and phone number) and scheduling information (date and time).
-4. If you have any additional notes or comments, use the "Additional Note" field.
+1. Answer each question by choosing the option that sounds most like you.
+2. There are no right or wrong answers — go with your first instinct.
+3. If you would like your result emailed to you, enter your email in the last field; otherwise leave it blank.
 
 ## Field-by-Field Explanation
 
-* **Select Disney Character** (Select Disney Character): Choose the Disney character that best represents you.
-* **Select Gender** (Select Gender): Choose your gender.
-* **Select Age** (Select Age): Choose your age group.
-* **Select Hair Color** (Select Hair Color): Choose your hair color.
-* **Select Eye Color** (Select Eye Color): Choose your eye color.
-* **Select Eye Shape** (Select Eye Shape): Choose your eye shape.
-* **Select Skin Tone** (Select Skin Tone): Choose your skin tone.
-* **Select Nationality** (Select Nationality): Choose your nationality.
-* **Select Race** (Select Race): Choose your race.
-* **Select Occupation** (Select Occupation): Choose your occupation.
-* **Select Hair Type** (Select Hair Type): Choose your hair type.
-* **Select Body Type** (Select Body Type): Choose your body type.
-* **Select Height** (Select Height): Choose your height.
-* **Select Weight** (Select Weight): Choose your weight.
-* **Select Shirt Size** (Select Shirt Size): Choose your shirt size.
-* **Select Pant Size** (Select Pant Size): Choose your pant size.
-* **Select Dress Size** (Select Dress Size): Choose your dress size.
-* **Select Shoe Size** (Select Shoe Size): Choose your shoe size.
-* **Email** (Email): Enter your email address.
-* **Phone** (Phone): Enter your phone number.
-* **Date** (Date): Enter the date.
-* **Time** (Time): Enter the time.
-* **Date And Time** (Date And Time): Enter the date and time.
-* **Additional Note** (Additional Note): Enter any additional notes or comments.
+- **How would you spend a free afternoon?** (`free_time_activity`, select_one, required): Choose the option that sounds most like you.
+- **Which activity sounds the most fun?** (`favorite_activity`, select_one, required): Pick the one you would enjoy most.
+- **If you could have one magical power, which would you pick?** (`dream_power`, select_one, required): Choose the power you would want most.
+- **How would your friends describe you?** (`friend_description`, select_one, required): Pick the word that fits you best.
+- **Where would you most like to be right now?** (`dream_location`, select_one, required): Choose the place that appeals to you most.
+- **What matters most to you?** (`top_value`, select_one, required): Choose the value that is most important to you.
+- **Pick your favorite color.** (`favorite_color`, select_one, required): Choose the color you like best.
+- **If you could have any pet, what would you choose?** (`dream_pet`, select_one, required): Pick the animal you would love to have.
+- **Email for Your Result** (`result_email`, email, optional): Optional — enter your email if you would like your character result sent to you.
+
+## Before publishing
+
+This is an entertainment quiz, not a personality or psychological assessment, so do not present the character match as scientific or predictive of real behavior. If you collect an email address, use it only to deliver the quiz result and follow applicable privacy rules — make the field optional, as it is here, and do not share the addresses. Only reference Disney characters and films you are licensed or otherwise allowed to use, and avoid pairing characters with negative stereotypes or assumptions about any group.

@@ -4,318 +4,329 @@ inputSchema:
     title: Safety Standards Verification Form
     pages:
     - id: 1
-      name: general_information
-      label: general-information
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter the full legal name of your organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: company_information
-      label: company-information
-      hint: null
+      name: facility_name
+      label: Facility or Location
+      hint: Enter the specific facility, site, or location being verified.
       type: text
       options: []
       required: false
     - id: 3
-      name: safety_regulatory_framework
-      label: safety-regulatory-framework
-      hint: null
-      type: number
+      name: verifier_name
+      label: Verifier Name
+      hint: Enter the full name of the person completing this verification.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: standard_compliance
-      label: standard-compliance
-      hint: Please provide details of the standard
+      name: verifier_role
+      label: Verifier Role
+      hint: Enter your job title or role, for example Safety Manager or Facility Lead.
       type: text
       options: []
       required: false
     - id: 5
-      name: safety_training_and_assessment
-      label: safety-training-and-assessment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: verification_date
+      label: Verification Date
+      hint: Select the date this safety standards verification was completed.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: risk_management_plan
-      label: risk-management-plan
-      hint: Please provide details of the risk management plan
+      name: regulatory_framework
+      label: Applicable Regulations and Standards
+      hint: List the safety regulations or standards this facility must meet, such as OSHA rules or local fire codes.
       type: text
       options: []
       required: false
     - id: 7
-      name: incident_management_plan
-      label: incident-management-plan
-      hint: Please provide details of the incident management plan
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: emergency_procedure
-      label: emergency-procedure
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: emergency_protocol
-      label: emergency-protocol
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: safety_equipment
-      label: safety-equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: fire_evacuation_procedure
-      label: fire-evacuation-procedure
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: fire_protection_measures
-      label: fire-protection-measures
-      hint: null
+      name: standards_met
+      label: Are all applicable safety standards currently met?
+      hint: Select "No" or "Partially" if any gaps were found during the verification.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - 'Partially'
+      required: true
+    - id: 8
+      name: standards_gaps
+      label: Compliance Gaps
+      hint: Describe any standards that are not currently met and the steps planned to address them.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: safety_training_current
+      label: Is safety training current for all employees?
+      hint: Confirm new hires receive safety orientation and current staff complete required refresher training.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: safety_training_notes
+      label: Safety Training Notes
+      hint: Note any training that is overdue or needs to be scheduled.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: risk_assessment_current
+      label: Has the workplace risk assessment been completed this year?
+      hint: Confirm the risk assessment is up to date and covers all work areas.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: risk_management_plan
+      label: Risk Management Plan Details
+      hint: Describe the controls in place for the highest-identified risks.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: fire_safety_equipment
-      label: fire-safety-equipment
-      hint: null
-      type: select_multiple
+      name: incident_management_plan_documented
+      label: Is there a written incident management plan?
+      hint: Confirm a documented plan exists for reporting and responding to incidents.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 14
-      name: fire_safety_precautions
-      label: fire-safety-precautions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: incident_plan_notes
+      label: Incident Plan Notes
+      hint: Summarize the incident response plan or note where it is stored.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: fire_safety_rules_and_procedures
-      label: fire-safety-rules-and-procedures
-      hint: Please provide details of the fire safety rules and procedures
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: electrical_safety_equipment
-      label: electrical-safety-equipment
-      hint: null
-      type: select_multiple
+      name: emergency_procedures_posted
+      label: Are emergency procedures posted and up to date?
+      hint: Check that evacuation routes and emergency contacts are visible in all work areas.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
+    - id: 16
+      name: emergency_contacts_current
+      label: Are posted emergency contact numbers current?
+      hint: Verify that the phone numbers and contacts shown are still accurate.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 17
-      name: electrical_safety_rules_and_procedures
-      label: electrical-safety-rules-and-procedures
-      hint: Please provide details of the electrical safety rules and procedures
-      type: text
-      options: []
-      required: false
+      name: safety_equipment_available
+      label: Is required safety equipment available and in good condition?
+      hint: Includes personal protective equipment (PPE) and other gear workers need for their tasks.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 18
-      name: chemical_safety
-      label: chemical-safety
-      hint: Please provide details of the chemical safety measures
+      name: safety_equipment_notes
+      label: Safety Equipment Notes
+      hint: List any equipment that is missing, damaged, or needs replacement.
       type: text
       options: []
       required: false
     - id: 19
-      name: chemical_safety_equipment
-      label: chemical-safety-equipment
-      hint: null
-      type: select_multiple
+      name: fire_exits_clear
+      label: Are fire exits and evacuation routes clear?
+      hint: Confirm exits are unobstructed, marked, and accessible.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 20
-      name: chemical_safety_rules_and_procedures
-      label: chemical-safety-rules-and-procedures
-      hint: Please provide details of the chemical safety rules and procedures
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: biological_safety_equipment
-      label: biological-safety-equipment
-      hint: null
-      type: select_multiple
+      name: fire_extinguishers_serviced
+      label: Are fire extinguishers serviced and within date?
+      hint: Check that extinguishers have been inspected and are not expired.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
+    - id: 21
+      name: fire_alarm_system_working
+      label: Is the fire alarm system tested and working?
+      hint: Confirm the alarm and detection system was tested recently.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 22
-      name: biological_safety_rules_and_procedures
-      label: biological-safety-rules-and-procedures
-      hint: Please provide details of the biological safety rules and procedures
+      name: fire_safety_notes
+      label: Fire Safety Notes
+      hint: Record any fire safety deficiencies found during the verification.
       type: text
       options: []
       required: false
     - id: 23
-      name: radiation_safety_equipment
-      label: radiation-safety-equipment
-      hint: null
-      type: select_multiple
+      name: electrical_safety_compliant
+      label: Are electrical systems and equipment in compliance?
+      hint: Confirm wiring, panels, and equipment show no obvious hazards such as exposed wires or overloaded outlets.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 24
-      name: radiation_safety_rules_and_procedures
-      label: radiation-safety-rules-and-procedures
-      hint: Please provide details of the radiation safety rules and procedures
+      name: electrical_safety_notes
+      label: Electrical Safety Notes
+      hint: Describe any electrical hazards observed and any corrective action taken.
       type: text
       options: []
       required: false
     - id: 25
-      name: general_hazards
-      label: general-hazards
-      hint: Please provide details of the general hazards
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: general_hazards_safety_measures
-      label: general-hazards-safety-measures
-      hint: Please provide details of the general hazards safety measures
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: medical_safety_equipment
-      label: medical-safety-equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 28
-      name: medical_safety_rules_and_procedures
-      label: medical-safety-rules-and-procedures
-      hint: Please provide details of the medical safety rules and procedures
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: medical_safety_hazards
-      label: medical-safety-hazards
-      hint: Please provide details of the medical safety hazards
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: environmental_safety_hazards
-      label: environmental-safety-hazards
-      hint: Please provide details of the environmental safety hazards
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: medical_safety_training
-      label: medical-safety-training
-      hint: null
+      name: chemical_storage_compliant
+      label: Are chemicals stored safely and labeled?
+      hint: Confirm containers are labeled and stored away from incompatible materials.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 32
-      name: medical_safety_equipment
-      label: medical-safety-equipment
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 26
+      name: chemical_sds_available
+      label: Are safety data sheets (SDS) available to workers?
+      hint: Confirm SDS are accessible for every chemical kept on site.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 27
+      name: chemical_safety_notes
+      label: Chemical Safety Notes
+      hint: Note any chemical handling, labeling, or storage issues.
+      type: text
+      options: []
       required: false
+    - id: 28
+      name: biological_safety_controls
+      label: Are biological hazards properly controlled?
+      hint: Answer "N/A" if the facility does not handle biological materials; otherwise confirm controls are in place.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - 'N/A'
+      required: false
+    - id: 29
+      name: radiation_safety_controls
+      label: Are radiation safety controls in place?
+      hint: Answer "N/A" if the facility does not use radiation sources; otherwise confirm shielding, monitoring, and permits are current.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - 'N/A'
+      required: false
+    - id: 30
+      name: general_hazards_identified
+      label: Are general hazards identified and controlled?
+      hint: Check for slips, trips, falls, and other common hazards in work areas.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 31
+      name: general_hazard_notes
+      label: General Hazard Notes
+      hint: List any general hazards observed and the corrective actions taken.
+      type: text
+      options: []
+      required: false
+    - id: 32
+      name: first_aid_protocols
+      label: Are first aid and medical emergency protocols in place?
+      hint: Confirm first aid kits are stocked and staff know what to do in a medical emergency.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 33
-      name: emergency_response_plan
-      label: emergency-response-plan
-      hint: Please provide details of the emergency response plan
+      name: medical_safety_notes
+      label: Medical Safety Notes
+      hint: Note any first aid supplies that need restocking or training gaps.
       type: text
       options: []
       required: false
     - id: 34
-      name: emergency_procedure_equipment
-      label: emergency-procedure-equipment
-      hint: null
-      type: select_multiple
+      name: environmental_hazards_assessed
+      label: Have environmental hazards been assessed?
+      hint: Confirm hazards such as noise, dust, heat, or waste are assessed and controlled.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 35
-      name: emergency_procedure_rules_and_procedures
-      label: emergency-procedure-rules-and-procedures
-      hint: Please provide details of the emergency procedure rules and procedures
+      name: environmental_hazard_notes
+      label: Environmental Hazard Notes
+      hint: Describe any environmental risks and the controls in place for them.
       type: text
       options: []
       required: false
     - id: 36
-      name: fire_incident_reporting
-      label: fire-incident-reporting
-      hint: null
+      name: incident_reporting_procedure
+      label: Is there a written incident reporting procedure?
+      hint: Confirm employees know how and when to report an incident.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 37
-      name: incident_management_plan
-      label: incident-management-plan
-      hint: Please provide details of the incident management plan
+      name: fire_incident_review
+      label: Are fire incidents reported and reviewed?
+      hint: Confirm fire incidents are recorded, investigated, and reviewed.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 38
+      name: safety_management_system
+      label: Is there an active safety management system?
+      hint: Confirm a documented system exists for planning, reviewing, and improving safety performance.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 39
+      name: safety_meetings_held
+      label: Are regular safety meetings held?
+      hint: Confirm the team holds scheduled safety briefings or meetings.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 40
+      name: overall_verification_notes
+      label: Overall Verification Notes
+      hint: Summarize the overall safety posture and any actions required before the next review.
       type: text
       options: []
-      required: false
-    - id: 38
-      name: general_safety_measures
-      label: general-safety-measures
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 39
-      name: safety_management_system
-      label: safety-management-system
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 40
-      name: general_safety_precautions
-      label: general-safety-precautions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

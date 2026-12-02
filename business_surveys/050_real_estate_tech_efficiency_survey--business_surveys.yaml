@@ -1,181 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_tech_efficiency_survey
+    title: Real Estate Tech Efficiency Survey
     pages:
     - id: 1
       name: real_estate_tech_efficiency_survey_page_1
-      label: real_estate_tech_efficiency_survey
-      hint: null
+      label: About This Survey
+      hint: This survey measures how well your real estate technology stack supports daily work, from lead capture to closing. One response per organization, about six minutes.
       type: note
       options: []
       required: false
     - id: 2
       name: contact_info
-      label: contact_info
-      hint: null
+      label: Who Is Responding?
+      hint: Pick the option that best describes your organization so results group cleanly.
       type: select_one
       options:
-      - Company
-      - Individual
+      - Real Estate Agency or Brokerage
+      - Property Management Company
+      - Individual Agent or Broker
+      - Proptech Vendor
       required: true
     - id: 3
       name: company_details_field_1
-      label: company_details_field_1
-      hint: null
+      label: Organization Name
+      hint: Your agency or company name as it should appear in any shared results.
       type: text
       options: []
       required: false
     - id: 4
       name: company_details_field_2
-      label: company_details_field_2
-      hint: null
-      type: text
+      label: Team Size
+      hint: Number of agents and staff who actually use your tools day to day.
+      type: number
       options: []
       required: false
     - id: 5
       name: software_used
-      label: software_used
-      hint: null
+      label: Platforms and Software in Use
+      hint: Select every category you actively pay for today — not free trials and not abandoned tools.
       type: select_multiple
       options:
-      - Zillow
-      - Realtor
-      - Realtor 2
+      - MLS Platform
+      - CRM (Lead Follow-Up)
+      - Transaction Management
+      - E-Signature
+      - Listing Syndication (Zillow, Realtor.com, etc.)
+      - Virtual Tour Software
+      - Accounting / Back Office
+      - Marketing Automation
+      - Other
       required: true
     - id: 6
       name: company_details_field_3
-      label: company_details_field_3
-      hint: null
+      label: Primary Market Area
+      hint: The city or region where most of your business happens.
       type: text
       options: []
       required: false
     - id: 7
       name: software_used_field_1
-      label: software_used_field_1
-      hint: null
+      label: Years Using Your Primary Platform
+      hint: How many years your core system has been in continuous use.
       type: number
       options: []
       required: false
     - id: 8
       name: software_used_field_2
-      label: software_used_field_2
-      hint: null
+      label: Monthly Tech Spend per Agent (USD)
+      hint: Combined tool cost divided by agent count. Enter 0 if the brokerage covers all tool costs centrally.
       type: number
       options: []
       required: false
     - id: 9
       name: company_details_field_4
-      label: company_details_field_4
-      hint: null
+      label: Biggest Tech Frustration
+      hint: The recurring problem that wastes the most time each week — slow syncs, double entry, missing integrations, support quality.
       type: text
       options: []
       required: false
     - id: 10
       name: software_used_field_3
-      label: software_used_field_3
-      hint: null
+      label: Date of Last Major Tool Rollout
+      hint: Roughly when you last adopted or switched a significant platform.
       type: date
       options: []
       required: false
     - id: 11
-      name: company_details_field_5
-      label: company_details_field_5
-      hint: null
-      type: text
+      name: software_used_field_4
+      label: Preferred Time for a Follow-Up Call
+      hint: If you welcome a short conversation about your answers, pick the time of day that usually works best.
+      type: time
       options: []
       required: false
     - id: 12
-      name: software_used_field_4
-      label: software_used_field_4
-      hint: null
-      type: time
+      name: company_details_field_5
+      label: Tasks Where Tech Saves the Most Time
+      hint: Daily work your current stack genuinely accelerates.
+      type: text
       options: []
       required: false
     - id: 13
       name: company_details_field_6
-      label: company_details_field_6
-      hint: null
+      label: Tasks Still Done Manually
+      hint: Workarounds, spreadsheets, and re-entry that persist despite paying for tools.
       type: text
       options: []
       required: false
     - id: 14
       name: company_details_field_7
-      label: company_details_field_7
-      hint: null
+      label: Tech Training Needs
+      hint: Skills gaps that better onboarding or training would close for your team.
       type: text
       options: []
       required: false
     - id: 15
       name: company_details_field_8
-      label: company_details_field_8
-      hint: null
-      type: text
+      label: Overall Stack Efficiency (1-10)
+      hint: Honest end-to-end score of how well your tools work together. 1 means they fight you, 10 means everything just works.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 16
-      name: company_details_field_9
-      label: company_details_field_9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: company_details_field_10
-      label: company_details_field_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: company_details_field_11
-      label: company_details_field_11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: company_details_field_12
-      label: company_details_field_12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: company_details_field_13
-      label: company_details_field_13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: company_details_field_14
-      label: company_details_field_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: company_details_field_15
-      label: company_details_field_15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: company_details_field_16
-      label: company_details_field_16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: submitted_by
-      label: submitted_by
-      hint: null
+      label: Your Role
+      hint: Your position in the organization, so responses can be weighted by proximity to decisions.
       type: select_one
       options:
       - Admin
       - Staff
       - Manager
+      - Owner / Broker
       required: true

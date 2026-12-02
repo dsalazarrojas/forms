@@ -1,45 +1,31 @@
 # Trade Association Standards Voting Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect ratings and reviews from committee members on trade association standards. It helps the committee gather feedback and make informed decisions about standards adoption or modification.
+This form collects individual committee members' votes on whether to adopt or revise a trade association standard. It gathers voter identification, the specific draft being considered, an overall assessment, and the formal vote with rationale so the association can tally results and address comments in the next draft. Each submission represents one designated member's official position.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-* Review the committee members on each page and select either "Yes" or "No" for each.
-* Rate the standards on the "Standards Rating" page using the provided options: Good, Fair, or other (if available).
-* Enter your contact information, including Committee Name, Committee Email, Committee Phone, Committee Address, Committee City, and Committee Country, on the "Committee Information" page.
-* Provide any additional notes on the "Committee Rating Note", "Committee Review Note", and "Committee Review Rating Note" pages.
-* Confirm your vote on the "Committee Review Voting Form" page by selecting "Yes" or "No".
+Enter your full name, organization, email, and optional phone as listed on the committee roster, then identify the committee, standard title, and version or draft number. Confirm you have completed your review, choose your overall assessment and formal vote, and explain your rationale and any clause-specific technical comments. Enter the submission date, confirm the attestation, and submit once — do not submit on behalf of another member.
 
 ## Field-by-Field Explanation
-### Committee Review (1)
-* **Committee Review**: Select "Yes" or "No" to indicate whether the committee members have reviewed the standards.
-* **Committee Review Note**: Enter any additional comments or notes on the review process.
-* **Committee Review Voting Form**: Select "Yes" or "No" to confirm your vote on the review.
+* **Voter Full Name** (`voter_full_name`, text, required): Your name as it appears on the roster. Used for quorum and record-keeping.
+* **Organization or Company Name** (`organization_name`, text, required): Member organization you represent.
+* **Email Address** (`voter_email`, email, required): Vote confirmation and follow-up will be sent here.
+* **Phone Number** (`voter_phone`, text, optional): Optional contact for clarification of your vote.
+* **Committee Name** (`committee_name`, text, required): Working group or committee conducting the ballot, e.g., Safety Standards Committee.
+* **Standard Title** (`standard_title`, text, required): Full title of the standard under ballot.
+* **Standard Version or Draft Number** (`standard_version`, text, required): Version identifier, e.g., v2.1 Draft or 2025-03 Ballot Draft.
+* **Review Confirmation** (`review_status`, select_one, required): Confirm you have reviewed the draft and supporting materials.
+* **Overall Assessment** (`standards_rating`, select_one, required): Strongly Support, Support, Support with Minor Comments, or Do Not Support - Needs Revision.
+* **Formal Vote** (`vote`, select_one, required): Approve, Approve with Comments, Abstain, or Negative with Comments - Do Not Approve.
+* **Rationale for Vote** (`vote_rationale`, text, optional): Explanation for your vote. Required by policy if you vote with comments or negative.
+* **Technical Comments** (`technical_comments`, text, optional): Detailed clause or page-referenced comments for revision.
+* **Submission Date** (`submission_date`, date, required): Today's date.
+* **Attestation** (`attestation`, select_one, required): Confirms this is your own individual vote and not a duplicate.
 
-### Standards Rating (3)
-* **Standards Rating**: Rate the standards as Good, Fair, or other (if available).
+## Tips
+* Reference specific clauses or page numbers in Technical Comments so editors can locate and address each point.
+* If you vote Negative with Comments, be explicit about what would change your vote to Approve — that guidance is essential for consensus.
+* Keep a copy of your submitted rationale until the ballot closes in case the committee requests clarification.
 
-### Committee Information (6)
-* **Committee Name**: Enter the name of the committee.
-* **Committee Email**: Enter the email address of the committee.
-* **Committee Phone**: Enter the phone number of the committee.
-* **Committee Address**: Enter the address of the committee.
-* **Committee City**: Enter the city of the committee.
-* **Committee Country**: Enter the country of the committee.
-* **Committee Zipcode**: Enter the ZIP code of the committee.
-
-### Committee Rating (5)
-* **Committee Rating**: Rate the committee members' performance on this standard.
-* **Committee Rating Note**: Enter any additional comments or notes on the rating process.
-
-### Committee Review Rating (16)
-* **Committee Review Rating Note**: Enter any additional comments or notes on the review process.
-
-### Committee Voting Form (18)
-* **Committee Review Voting Form**: Select "Yes" or "No" to confirm your vote on the review.
-
-### Tips
-* Ensure that you are submitting your own vote and not duplicating a previous vote.
-* Review the instructions carefully before filling out the form.
-* Provide any additional comments or notes if needed.
+## Before publishing
+Tailor the organization, committee, and standard identifiers to your association's actual roster and ballot, and align the voting options and attestation language with your bylaws and voting procedures — including quorum, approval thresholds, and how abstentions are counted. This form records individual member positions; it does not by itself certify compliance with any standard and should not be presented as a regulatory approval. Store votes with access restricted to ballot administrators, retain them per your records policy, and ensure personal contact data is used only for ballot administration. Publish the ballot period, document distribution method, and how and when results will be shared, and clarify that duplicate or proxy votes are not permitted.

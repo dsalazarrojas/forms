@@ -1,40 +1,39 @@
-# Qualitative Fit Test Form - Help Guide
+# Respirator Qualitative Fit Test Record - Help Guide
+
 ## Purpose
-The Qualitative Fit Test Form is designed to collect data on the fit test results of patients for respirators, allowing for assessment and improvement of the fit and usability of the respirator.
+
+Safety coordinators, occupational health staff, and trained program administrators use this form to record the result of a qualitative fit test performed on a worker who wears a tight-fitting respirator. The record captures who was tested, which make, model, and size of respirator was used, which detection agent the protocol called for, and whether the wearer passed or failed. Fit tests are model-specific, so this record becomes part of the worker's respiratory protection file and determines which respirator they may rely on.
 
 ## How To Complete This Form
-1. Please select the type of respirator being tested (Resoirator Type).
-2. Choose the patient's gender (Patient Gender).
-3. Select the patient's size for the test (Patient Size).
-4. Choose the fit test result for the patient (Fit Test Result).
-5. Choose the size of the respirator being tested (Resoirator Size).
-6. Select the patient's height (Patient Height).
-7. Choose the patient's weight range (Patient Weight).
-8. Provide the name of the medical professional conducting the test (Medical Professional).
-9. Enter the patient's name (Patient Name).
-10. Enter the patient's birthday (Patient Birthday).
-11. Enter the patient's phone number (Patient Phone).
-12. Enter the patient's email address (Patient Email).
-13. Enter any additional comments about the test (Additional Comments).
-14. Enter the model of the respirator being tested (Resoirator Model).
+
+1. Enter the employee's name, ID, and the role that requires respiratory protection.
+2. Record the test date.
+3. Select the respirator type, then enter its exact make and model and the size worn.
+4. Choose the fit test agent your protocol specifies (for example Bitrex or saccharin mist).
+5. Confirm whether a user seal check was done immediately before testing.
+6. Work through your protocol's exercise sequence, then record Pass or Fail.
+7. If the result was Fail, describe what happened and assign next steps.
+8. Sign off with your name as administrator; add comments if relevant.
 
 ## Field-by-Field Explanation
-* **Resoirator Type** (`respirator_type`, select_one): Select the type of respirator being tested.
-* **Patient Gender** (`patient_gender`, select_one): Choose the patient's gender.
-* **Patient Size** (`patient_size`, select_multiple): Select the patient's size for the test.
-* **Fit Test Result** (`fit_test_result`, select_one): Choose the fit test result for the patient.
-* **Resoirator Size** (`respirator_size`, select_multiple): Select the size of the respirator being tested.
-* **Patient Height** (`patient_height`, select_multiple): Select the patient's height.
-* **Patient Weight** (`patient_weight`, select_multiple): Choose the patient's weight range.
-* **Medical Professional** (`medical_professional`, text): Enter the name of the medical professional conducting the test.
-* **Patient Name** (`patient_name`, text): Enter the patient's name.
-* **Patient Birthday** (`patient_birthday`, date): Enter the patient's birthday.
-* **Patient Phone** (`patient_phone`, text): Enter the patient's phone number.
-* **Patient Email** (`patient_email`, email): Enter the patient's email address.
-* **Additional Comments** (`additional_comments`, note): Enter any additional comments about the test.
-* **Resoirator Model** (`respirator_model`, text): Enter the model of the respirator being tested.
 
-## Tips
-* Please ensure that the information provided is accurate and up-to-date.
-* If you are unsure about any of the fields, please contact your supervisor or medical professional.
-* This form is designed to be completed once per patient, so please do not duplicate effort by completing this form multiple times.
+* **Employee Full Name**: The worker being tested.
+* **Employee ID**: Your internal employee number, if used.
+* **Job Role or Department**: Why this worker needs a respirator.
+* **Test Date**: When the test took place.
+* **Respirator Type**: Filtering facepiece, elastomeric half- or full-facepiece, or other tight-fitting type.
+* **Make and Model**: Exact manufacturer and model - results are valid only for this model.
+* **Respirator Size Tested**: Small, medium/regular, or large.
+* **Fit Test Agent Used**: The challenge agent defined by your qualitative protocol.
+* **Pre-Test User Seal Check Performed**: Confirms the wearer checked the seal before exercises began.
+* **Overall Fit Test Result**: Pass if the agent was never detected; Fail otherwise.
+* **About the Exercise Battery**: Informational reminder of the standard exercise sequence - not an input field.
+* **Failure Details**: Which exercise detected leakage, for failed tests only.
+* **Next Steps Assigned**: Retest, different model or size, or work restrictions until a pass.
+* **Fit Test Administrator**: You, as the trained tester.
+* **Employee Email**: Optional, for sending employees their own record.
+* **Additional Comments**: Facial-hair discussion, PPE compatibility, or other context.
+
+## Before Publishing
+
+This form records the outcome of a fit test; by itself it does not make your respiratory protection program compliant with anything. A valid program typically also requires a written program, medical evaluation before fit testing, training on use and limitations, and retesting at set intervals or whenever the model or the wearer's facial condition changes - confirm these requirements against the regulations that apply in your jurisdiction before relying on this record. Only administrators trained in your specific qualitative protocol should conduct tests and complete this form. Fit results apply to one make, model, and size only; note in your program documentation that switching models requires a new test. Test records can contain health-related information, so keep collected details minimal, store submissions securely, and limit access to program administrators.

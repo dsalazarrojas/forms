@@ -1,86 +1,37 @@
-<thinking>...thinking>
-
-The provided YAML defines a form for evaluating a portfolio of jobs, gathering information on job title, duration, performance, comments, and other relevant details. This form appears to be designed for employers or evaluators to provide feedback on a candidate's performance in a job. The form is titled "portfolio_evaluation_survey" and is likely used in a hiring or evaluation process.
-
-To create a user-facing help guide for this form, we'll break down the explanation into the required sections: Purpose, How To Complete This Form, Field-by-Field Explanation, and Tips.
+# Portfolio Evaluation Survey - Help Guide
 
 ## Purpose
-This form is used by employers or evaluators to assess a candidate's portfolio of jobs, providing feedback on job performance, duration, and other relevant aspects.
+The Portfolio Evaluation Survey is used by hiring managers, recruiters, or reviewers to assess a candidate's portfolio as part of an application or review process. Evaluators complete it to record an overall quality rating, job-performance rating, a hiring recommendation, and written feedback. The form collects the evaluator's identity, the candidate's name and portfolio, ratings, recommendation, and supporting comments.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+To complete this form, follow these steps:
 
-* Ensure all required fields (indicated by the star symbol next to the field name) are filled out.
-* Enter the job title, duration, and performance details for each job listed in the portfolio.
-* Choose "Highly Recommended," "Somewhat Recommended," or "Not Recommended" for the job recommendation fields.
-* Enter any additional comments or feedback for the employer or job applicant.
-* Ensure the job application date, start date, and end date are accurate.
-* Enter the employer's name, email, and job applicant's email.
-* Review and submit the form once all required fields are completed.
+1. Enter your name and email so we know who completed the evaluation.
+2. Enter the candidate's name and the title of the portfolio you reviewed.
+3. Record the date of the evaluation and rate the portfolio's overall quality and the candidate's job performance.
+4. Rate how relevant the portfolio is to the role, if that applies.
+5. Choose your recommendation and whether you would hire the candidate.
+6. List the candidate's strengths and any areas for improvement.
+7. Add any extra comments and submit the survey.
 
 ## Field-by-Field Explanation
-### Job Title
-* **Job Title** (`job_title`, `text`, required): Enter the title of the job listed in the portfolio.
 
-### Job Duration
-* **Job Duration** (`job_duration`, `number`, required): Enter the duration of the job in months or years.
+* **Evaluator Name** (`1`, `text`, required): Enter your full name.
+* **Evaluator Email** (`2`, `email`, required): Enter your email address so we can follow up on the evaluation.
+* **Candidate Name** (`3`, `text`, required): Enter the name of the candidate whose portfolio you are evaluating.
+* **Portfolio Title** (`4`, `text`, optional): Enter the title or topic of the portfolio being evaluated.
+* **Evaluation Date** (`5`, `date`, required): Enter the date of this evaluation.
+* **Overall Portfolio Rating** (`6`, `number`, required): Rate the overall quality of the portfolio from 1 (poor) to 5 (excellent).
+* **Job Performance Rating** (`7`, `number`, required): Rate the candidate's demonstrated job performance from 1 (poor) to 5 (excellent).
+* **Skill Relevance Rating** (`8`, `number`, optional): Rate how relevant the portfolio is to the role being considered, from 1 (not relevant) to 5 (highly relevant).
+* **Recommendation** (`9`, `select_one`, required): Choose how strongly you recommend the candidate.
+* **Strengths** (`10`, `text`, required): List the candidate's main strengths shown in the portfolio.
+* **Areas for Improvement** (`11`, `text`, optional): Note any areas where the candidate could improve.
+* **Would You Hire This Candidate?** (`12`, `select_one`, required): Choose whether you would hire the candidate based on this portfolio.
+* **Comments** (`13`, `text`, optional): Add any additional comments about the portfolio or the candidate.
 
-### Job Performance
-* **Job Performance** (`job_performance`, `number`, required): Enter a rating from 1-100 for the job performance.
+## Before publishing
 
-### Comments
-* **Comments** (`job_comments`, `note`, required): Enter any additional comments or feedback for the job applicant.
-
-### Job Recommendation
-* **Job Recommendation** (`job_recommendation`, `select_one`, required): Choose "Highly Recommended," "Somewhat Recommended," or "Not Recommended" for the job.
-
-### Employer Comments
-* **Employer Comments** (`employer_comments`, `text`, optional): Enter any additional comments or feedback for the employer.
-
-### Rating 1-4
-* **Rating 1-4** (`rating2`, `rating3`, `rating4`, `number`, optional): Enter a rating from 1-100 for each of the specified goals or criteria.
-
-### Employer Feedback
-* **Employer Feedback** (`employer_feedback_goals`, `text`, optional): Enter any feedback or comments from the employer on the goals or criteria.
-
-### Job Application Date
-* **Job Application Date** (`job_application_date`, `date`, required): Enter the date the job application was submitted.
-
-### Job Start Date
-* **Job Start Date** (`job_start_date`, `date`, required): Enter the start date of the job.
-
-### Job End Date
-* **Job End Date** (`job_end_date`, `date`, required): Enter the end date of the job.
-
-### Job References
-* **Job References** (`job_references`, `text`, optional): Enter any relevant job references.
-
-### Job Recomm.
-* **Job Recomm.** (`job`, `select_one`, optional): Choose "Highly Recommended," "Somewhat Recommended," or "Not Recommended" for the job.
-
-### Employer Name
-* **Employer Name** (`employer_name`, `text`, optional): Enter the name of the employer.
-
-### Employer Email
-* **Employer Email** (`employer_email`, `email`, required): Enter the email of the employer.
-
-### Job Applicant Name
-* **Job Applicant Name** (`job_applicant_name`, `text`, required): Enter the name of the job applicant.
-
-### Job Applicant Email
-* **Job Applicant Email** (`job_applicant_email`, `email`, required): Enter the email of the job applicant.
-
-### Job Application Date
-* **Job Application Date** (`job_application_date_goals`, `date`, optional): Enter the date the job application was submitted for the goals or criteria.
-
-### Job Start Date
-* **Job Start Date** (`job_start_date_goals`, `date`, optional): Enter the start date of the job for the goals or criteria.
-
-### Tips
-
-* Be accurate when entering dates to ensure correct job performance and duration calculations.
-* Use the correct email for the job applicant and employer to ensure proper communication.
-* Enter any relevant job references for future reference.
-* Review and submit the form once all required fields are completed to avoid errors.
-
-This help guide aims to make the form easy to understand and use by employers or evaluators, ensuring they can provide accurate and relevant feedback on a candidate's portfolio of jobs.
+- Confirm the 1 to 5 rating scale matches the scale your review process uses, and update the hint text if your team uses a different range.
+- Decide whether Skill Relevance Rating should stay optional, since it may not apply to every role or portfolio.
+- This survey is an input to a hiring decision and is not itself a binding offer of employment. Ensure your hiring process explains how evaluations are used and how they are combined with other stages of review.

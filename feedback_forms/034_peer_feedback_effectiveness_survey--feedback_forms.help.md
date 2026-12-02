@@ -1,44 +1,44 @@
-# peer_feedback_effectiveness_survey - Help Guide
+# Peer Feedback Effectiveness Survey - Help Guide
 ## Purpose
-This form is designed to gather feedback on a team member's effectiveness and collaboration. It's used to assess their strengths and weaknesses, identify areas for improvement, and provide suggestions for growth.
+
+This form collects structured peer feedback on a team member's collaboration and overall effectiveness during a performance review cycle. Team members use it to rate the individual's contributions, call out their most valuable skills, and suggest concrete areas for growth. The responses are compiled into a summary that team leads use to plan development conversations and follow-up support.
 
 ## How To Complete This Form
 
 To complete this form, follow these steps:
 
-1. Read the introduction to understand the purpose and context of the survey.
-2. Answer question 1: "What is the current level of collaboration in your team?" This question helps to gauge the overall team dynamic.
-3. Rate your team member's effectiveness in question 2.
-4. Identify important skills for your role in question 3.
-5. Suggest areas for improvement in question 4.
-6. Provide a recommendation for improvement in question 5.
-7. Rate your experience in this survey in question 9.
-8. Choose how you'd like your organization to follow up with you on improvement in question 10.
-9. Add any additional comments in question 11.
-10. Review and submit the form.
+1. Read the introduction to understand what the survey covers.
+2. Rate the current level of collaboration in your team.
+3. Rate your team member's overall effectiveness.
+4. Select the skills they bring that are most valuable to the team.
+5. Describe specific areas where they could improve.
+6. Suggest a recommendation to help them grow.
+7. Choose how you would like your organization to follow up.
+8. Rate your experience completing the survey.
+9. Add any additional comments, then review and submit.
 
 ## Field-by-Field Explanation
 
-* **Introduction**: A brief overview of the purpose and context of the survey.
-* **What is the current level of collaboration in your team?**: This question helps gauge the overall team dynamic. Please answer based on your experience.
-* **How do you rate your team member's effectiveness?**: Rate their performance based on your expectations and observations.
-* **What aspects of your skills are most important to your role?**: Identify the skills that are crucial for your position.
-* **What areas can your team member improve on?**: Suggest specific areas where they can improve for better collaboration and effectiveness.
-* **What is your recommendation for improvement?**: Provide a concrete suggestion for growth and development.
-* **What's your experience with this survey?**: Rate your overall experience with this survey.
-* **How would you like your organization to follow up with you on improvement?**: Choose how you'd like to be contacted for further discussion or support.
-* **Additional comments?**: Share any other thoughts or comments that may be helpful for your team member's growth.
-* **Any other comments?**: Share any other comments or suggestions that may be helpful for your team member's development.
-* **Question 13-19 (Select Multiple)**: These questions are meant to be answered by selecting multiple options. They help to identify areas of improvement and growth opportunities.
-* **Question 9 (Select One)**: This question helps to gauge your experience with this survey. 
-* **Question 10 (Select Multiple)**: This question helps to identify how you'd like to be followed up with regarding improvement.
-* **Question 11 (Text)**: This question is for any additional comments or feedback you may have.
-* **Question 12 (Text)**: This question is for any other comments or suggestions you may have.
-* **Question 13-19 (Select Multiple)**: These questions are meant to be answered by selecting multiple options. They help to identify areas of improvement and growth opportunities.
+* **About this survey**: A brief overview of what this feedback form covers and how responses are used.
+* **Current collaboration level**: Rate how openly and effectively your team shares information and works toward shared goals, based on your day-to-day experience.
+* **Overall effectiveness**: Rate how well this team member contributes, is reliable, and helps the team reach its goals.
+* **Valuable skills**: Select all the skills this team member brings that the team relies on most (for example, communication or technical expertise).
+* **Areas for improvement**: Describe specific, behavior-based areas where the team member could improve. Avoid comments about personality.
+* **Recommendation for growth**: Suggest concrete actions, training, or support that would help this team member develop.
+* **Follow-up preference**: Select all the ways you would like your organization to follow up on this feedback, if at all.
+* **Survey experience**: Rate how easy or comfortable the survey was to complete so we can improve the process.
+* **Additional comments**: Optional space for anything else that would help the feedback be useful.
 
 Tips:
 
-* Be honest and objective when answering the questions.
-* Provide specific examples or anecdotes to support your answers.
-* Take your time to carefully consider each question before answering.
-* Remember, this form is meant to help your team member grow and improve, so be constructive and respectful in your feedback.
+* Be honest, specific, and constructive — the goal is to help your team member grow.
+* Use examples or concrete situations to support your ratings.
+* Take your time and answer every required question before submitting.
+* Feedback is compiled into a summary; avoid remarks that identify others or that could be seen as retaliation.
+
+## Before publishing
+
+- Let people know who will see their responses. If reviews are anonymous or aggregated into a summary, state that clearly on the form or in the instructions before launch.
+- Decide whether responses must be completed before the performance review cycle starts, and give reviewers enough time to fill them out.
+- Make sure the follow-up options you offer (one-on-one discussion, written summary, training session) are actions your organization can actually deliver.
+- If your organization uses this form to inform formal performance decisions, have HR review the wording so the survey does not imply a legally binding evaluation process.

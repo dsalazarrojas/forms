@@ -1,58 +1,31 @@
-# swimming_pool_maintenance_checklist_form - Help Guide
+# Swimming Pool Daily Maintenance Checklist - Help Guide
+
 ## Purpose
-This form is designed for pool maintenance staff to record and report on their work, including tasks performed, issues identified, and related information.
+
+This checklist is for pool service technicians, facility managers, and property owners to document each routine maintenance visit. It captures who performed the work, what tasks were completed, water chemistry readings, equipment issues, and safety verifications so managers can track upkeep and spot recurring problems. Use one submission per visit to create a dated service history.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Choose the correct category for the maintenance activity (e.g., "Maintenance Tasks").
-2. Enter or select the relevant information in each field, according to the field explanation below.
-3. Click "Submit" to save your entries.
+
+Start at the top with the facility name and date, then check off every task you actually performed — do not check items you skipped. Record chemistry readings exactly as measured and select the single most relevant equipment issue or choose None if all systems are normal. Finish with the next due date and any notes about chemicals added or parts to order before submitting.
 
 ## Field-by-Field Explanation
-### **Maintenance Tasks (1)** (`text`, optional): 
-Enter a brief description of the maintenance task performed, such as "Cleaned the pool floor" or "Replaced the filter."
 
-### **Equipment Issues (2)** (`select_one`, optional): 
-Select one of the following issues:
-* Alarms: Identify any alarm issues or malfunctions.
-* Leaks: Report any leaks or water loss.
-* Clogged Filters: Report any issues with pool filters.
-* Pump Issues: Report any issues with the pool pump.
+- **How to Use This Checklist** (`introduction`, note): Reminder to complete the form on-site before leaving, while observations are fresh.
+- **Facility or Property Name** (`facility_name`, text, required): As shown on the work order or contract. Example: "Sunset Apartments Main Pool."
+- **Inspection Date** (`inspection_date`, date, required): Date the work was done — defaults to today if your device sets it.
+- **Inspected By** (`inspected_by`, text, required): Full name of the technician. This creates accountability and lets managers follow up.
+- **Tasks Completed Today** (`tasks_completed`, select_multiple): Check all that apply. If a task was not needed (e.g., vacuuming on a clean day), leave it unchecked.
+- **Water Chemistry Readings** (`chemical_readings`, text): Free-form. Example: "pH 7.4, Free Cl 2.0 ppm, Temp 82F." Leave blank only if testing was not part of this visit.
+- **Equipment Issues Found** (`equipment_issues`, select_one): Pick the most urgent issue. Choose "None — All Equipment Normal" for a clean visit and detail anything marked Other in Notes.
+- **Safety Checks Verified** (`safety_checks`, select_multiple): Confirm each safety item you physically inspected. Do not check fencing if you did not walk the perimeter.
+- **Next Service Due Date** (`next_service_date`, date): Schedule the next routine visit based on your service agreement or chemical read.
+- **Additional Notes or Parts Needed** (`additional_notes`, text): Chemicals dosed, filter parts ordered, or customer requests. Be specific: "Added 2 lbs stabilizer, order new skimmer basket."
 
-### **Safety Guidelines (3)** (`select_multiple`, optional): 
-Select any relevant safety guidelines that apply to the maintenance task, such as:
-* Electrical: Identify electrical safety concerns.
-* Chemical: Report any chemical-related safety concerns.
-* Structural: Identify structural safety concerns.
-* Other: Select any other safety guidelines relevant to the maintenance task.
+## Before publishing
 
-### **Maintenance Frequency (4)** (`date`, optional): 
-Enter the date when the maintenance task was performed or is due to be performed.
-
-### **Last Maintenance (5)** (`date`, optional): 
-Enter the date of the last maintenance task performed.
-
-### **Notes (6)** (`note`, optional): 
-Enter any additional notes or comments about the maintenance task.
-
-### **Assigned Tool (7)** (`select_one`, optional): 
-Select the tool or equipment used to perform the maintenance task, such as:
-* chatjimmy: Select if chatjimmy was used.
-* Other: Select if another tool was used.
-
-### **Output File (8)** (`text`, optional): 
-Enter a file name or location to associate with this maintenance record.
-
-### **Category (9)** (`text`, optional): 
-Enter a category or classification for the maintenance task, such as "Pool Cleaning" or "Equipment Repair".
-
-### **Description (10)** (`text`, optional): 
-Enter a brief description of the maintenance task or issue.
-
-### **Form ID (11)** (`text`, optional): 
-Enter a unique identifier for this maintenance record, if required or desired.
+Customize the task list to match your service agreement — a residential weekly route and a commercial daily facility have different expectations, so remove tasks your crew never performs. This checklist records observations; it does not certify water safety or compliance with local health codes. Pair it with certified lab testing and your jurisdiction's pool operation log requirements, and add your company's chemical handling safety disclaimer before use.
 
 ## Tips
-* Use this form only for specific pool maintenance tasks, as it is designed for this purpose.
-* Ensure all required fields are filled in before submitting the form.
-* Enter accurate and relevant information in each field to ensure accurate reporting and record-keeping.
+
+- Keep the form on a phone or tablet poolside so readings are entered immediately, not from memory later.
+- Require the technician name and date to prevent incomplete submissions from being filed.

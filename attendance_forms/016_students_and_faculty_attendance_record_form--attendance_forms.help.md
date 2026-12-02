@@ -1,31 +1,29 @@
 # Students And Faculty Attendance Record Form - Help Guide
+
 ## Purpose
-The Students And Faculty Attendance Record Form is used to track student and faculty attendance. This form helps administrators and other authorized users record and maintain accurate attendance data for students and faculty members. The form is typically used in educational settings where attendance is a crucial aspect of student and faculty monitoring.
+The Students And Faculty Attendance Record Form records daily attendance for a student or faculty member in an educational setting. Teachers, administrators, or office staff use it to capture who attended, who was absent, late, or excused, and on which date. The form collects the person's role, name, ID, attendance status and date, plus optional course, contact, and note details for follow-up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the student's name in the "Student Name" field (id: 1).
-2. Provide the student's ID (id: 2) if applicable.
-3. Enter the attendance date (id: 3) in the format of MM/DD/YYYY.
-4. Select the attendance status (id: 4) from the dropdown menu (Present, Absent, or Late).
-5. If applicable, enter the faculty name (id: 5) who is responsible for the student's attendance.
-6. Enter the faculty ID (id: 6) if applicable.
-7. Repeat steps 3 and 4 for the faculty member's attendance (id: 7 and 8).
-8. Add any relevant notes (id: 9) for the student or faculty member's attendance.
-9. Enter the email address (id: 10) of the student or faculty member if applicable.
-10. Enter the phone number (id: 11) of the student or faculty member if applicable.
+To complete this form, have the attendee's name and ID available, then record one entry per person per date.
+1. Select whether the record is for a Student or a Faculty member.
+2. Enter the attendee's full name and their school ID number.
+3. Choose the attendance date and the status (Present, Absent, Late, or Excused).
+4. Add the course or subject, contact details, and any notes if needed, then submit.
 
 ## Field-by-Field Explanation
 
-* **Student Name** (`student_name`, text, optional): Enter the full name of the student, e.g., John Doe.
-* **Student ID** (`student_id`, number, optional): If applicable, enter the student's ID number.
-* **Attendance Date** (`attendance_date`, date, optional): Enter the date of attendance in the format MM/DD/YYYY.
-* **Attendance Status** (`attendance_status`, select_one, optional): Select Present, Absent, or Late to indicate the student's or faculty member's attendance status.
-* **Faculty Name** (`faculty_name`, text, optional): If applicable, enter the name of the faculty member responsible for the student's attendance.
-* **Faculty ID** (`faculty_id`, number, optional): If applicable, enter the faculty member's ID number.
-* **Attendance Date** (`attendance_date`, date, optional): Repeat the same attendance date for the faculty member.
-* **Attendance Status** (`attendance_status`, select_one, optional): Repeat the same attendance status for the faculty member.
-* **Notes** (`notes`, note, optional): Provide any additional notes or comments regarding the student or faculty member's attendance.
-* **Email Address** (`email_address`, email, optional): If applicable, enter the email address of the student or faculty member.
-* **Phone Number** (`phone_number`, text, optional): If applicable, enter the phone number of the student or faculty member.
+* **Person Type** (Person Type, select one, required): Whether this attendance record is for a student or a faculty member.
+* **Attendee Name** (Attendee Name, text, required): Full name of the student or faculty member being recorded.
+* **Student or Faculty ID** (Student or Faculty ID, text, required): ID number of the attendee, as shown on their school ID card.
+* **Attendance Date** (Attendance Date, date, required): The date this attendance record applies to.
+* **Attendance Status** (Attendance Status, select one, required): Whether the person was present, absent, late, or excused on this date.
+* **Course or Subject** (Course or Subject, text, optional): Class or subject this attendance record is for, if applicable.
+* **Contact Email** (Contact Email, email, optional): Email address to notify about this attendance record, if needed.
+* **Contact Phone** (Contact Phone, text, optional): Phone number to notify about this attendance record, if needed.
+* **Notes** (Notes, text, optional): Any additional notes about this attendance record.
+
+## Before Publishing
+- Submit one record per person per date, and use the Person Type field to keep student and faculty attendance in separate records for reporting.
+- The form collects personal information about students and faculty (name, ID, and optional contact details). Store it in the school's attendance system and follow your institution's data protection and record-retention policy.
+- Confirm whether your school requires parent or guardian notification for absences, and route the contact fields accordingly.
+- Add or remove attendance statuses (for example, "Excused") to match your school's absence policy before publishing.

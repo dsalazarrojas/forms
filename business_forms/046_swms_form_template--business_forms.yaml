@@ -1,90 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: swms_form_template
+    title: Safe Work Method Statement Template
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
-      type: text
+      name: work_details_header
+      label: -- Work Details --
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 2
-      name: risk_assessment
-      label: risk_assessment
-      hint: null
+      name: activity_description
+      label: Description of the work activity
+      hint: Describe the high-risk work being carried out
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: controls
-      label: controls
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: controls_type
-      label: controls_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: controls_description
-      label: controls_description
-      hint: null
+      name: location
+      label: Work location
+      hint: Site and address where the work will take place
       type: text
       options: []
-      required: false
-    - id: 6
-      name: controls_hazard
-      label: controls_hazard
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: controls_precautions
-      label: controls_precautions
-      hint: null
+      required: true
+    - id: 4
+      name: company_name
+      label: Company or principal contractor
+      hint: The business responsible for carrying out the work
       type: text
+      options: []
+      required: true
+    - id: 5
+      name: supervisor_name
+      label: Supervisor in charge
+      hint: Name of the person responsible for the work on site
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: date_prepared
+      label: Date prepared
+      hint: When this safe work method statement was written
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: review_date
+      label: Review date
+      hint: When the statement should be reviewed or revised
+      type: date
       options: []
       required: false
     - id: 8
-      name: controls_precautions_2
-      label: controls_precautions_2
-      hint: null
-      type: text
+      name: hazard_assessment_header
+      label: -- Hazard and Risk Assessment --
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 9
-      name: controls_precautions_3
-      label: controls_precautions_3
-      hint: null
+      name: hazards_identified
+      label: Hazards identified
+      hint: List the hazards associated with the activity
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: controls_precautions_4
-      label: controls_precautions_4
-      hint: null
+      name: risk_rating
+      label: Risk rating
+      hint: The overall risk level for this activity after controls are applied
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Extreme
+      required: true
+    - id: 11
+      name: control_measures
+      label: Control measures
+      hint: Steps taken to eliminate or reduce each identified risk
       type: text
       options: []
-      required: false
-    - id: 11
-      name: controls_hazard
-      label: controls_hazard
-      hint: null
+      required: true
+    - id: 12
+      name: ppe_required
+      label: PPE required
+      hint: Select all personal protective equipment workers must wear
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Hard hat
+      - Safety glasses
+      - Hi-vis clothing
+      - Steel-capped boots
+      - Gloves
+      - Hearing protection
+      - Respiratory protection
+      required: true
+    - id: 13
+      name: additional_precautions
+      label: Additional precautions
+      hint: Extra safety measures beyond the controls already listed
+      type: text
+      options: []
       required: false
+    - id: 14
+      name: workers_acknowledged
+      label: Have all workers read and understood this statement?
+      hint: Confirmation that the statement has been reviewed with the work crew
+      type: select_one
+      options:
+      - Yes, all workers confirmed
+      - No, not yet confirmed
+      required: true

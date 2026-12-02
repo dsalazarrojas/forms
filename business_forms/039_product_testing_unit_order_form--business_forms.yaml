@@ -1,117 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: product_testing_unit_order_form
+    title: Product Testing Unit Order Form
     pages:
     - id: 1
-      name: order_form
-      label: Order Form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_info
-      label: Customer Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: customer_name
-      label: customer_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: customer_email
-      label: customer_email
-      hint: null
+      name: requester_email
+      label: Work Email
+      hint: Enter your work email for order updates.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: company_name
+      label: Company Name
+      hint: Enter your organization name.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: product_name
+      label: Product Name
+      hint: Enter the product to be tested.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: product_info
-      label: Product Information
-      hint: null
+      name: product_code
+      label: Product Code or SKU
+      hint: Enter the model or SKU if known.
       type: text
       options: []
       required: false
     - id: 6
-      name: product_code
-      label: product_code
-      hint: null
+      name: quantity_requested
+      label: Quantity Requested
+      hint: Enter number of test units needed.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: testing_purpose
+      label: Purpose of Testing
+      hint: Briefly describe the evaluation you will perform.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: unit_price
-      label: unit_price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: unit_price_currency
-      label: unit_price_currency
-      hint: null
-      type: select_one
-      options:
-      - USD
-      - EUR
-      - CNY
-      required: false
-    - id: 10
-      name: order_date
-      label: order_date
-      hint: null
+      name: desired_delivery_date
+      label: Desired Delivery Date
+      hint: Select when you need the units by.
       type: date
       options: []
       required: false
-    - id: 11
-      name: test_unit_status
-      label: test_unit_status
-      hint: null
-      type: select_multiple
-      options:
-      - pending
-      - shipped
-      - delivered
-      - returned
-      required: false
-    - id: 12
-      name: shipping_status
-      label: shipping_status
-      hint: null
-      type: select_multiple
-      options:
-      - pending
-      - shipped
-      - delivered
-      - returned
-      required: false
-    - id: 13
-      name: test_unit_request_id
-      label: test_unit_request_id
-      hint: null
-      type: number
+    - id: 9
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the full delivery address for the test units.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: special_handling
+      label: Special Handling Notes
+      hint: Enter storage or handling requirements if any.
+      type: text
       options: []
       required: false
-    - id: 14
-      name: order_status
-      label: order_status
-      hint: null
+    - id: 11
+      name: agreement_confirmation
+      label: Testing Agreement
+      hint: Confirm you will return or dispose of units per policy.
       type: select_one
       options:
-      - pending
-      - completed
-      - cancelled
-      required: false
+      - I Agree to Testing Terms and Return Policy
+      - I Need More Information Before Agreeing
+      required: true

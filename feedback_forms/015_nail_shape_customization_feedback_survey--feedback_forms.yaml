@@ -5,17 +5,17 @@ inputSchema:
     pages:
     - id: 1
       name: nail_shape_customization_feedback_survey_form
-      label: feedback_survey
-      hint: null
+      label: Did You Use the Nail Shape Customization Option?
+      hint: Tell us whether you asked for nail shape customization at your last visit.
       type: select_multiple
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 2
       name: nail_shape_customization_preferences
-      label: nail_shape_preferences
-      hint: null
+      label: Preferred Nail Shape
+      hint: The nail shape you prefer, so we know what to offer.
       type: select_one
       options:
       - Squovaline
@@ -23,25 +23,25 @@ inputSchema:
       - Square
       - Round
       - Other
-      required: false
+      required: true
     - id: 3
       name: nail_length_inch
-      label: nail_length
-      hint: null
+      label: Nail Length (in)
+      hint: Your nail length in inches, if you know it.
       type: number
       options: []
       required: false
     - id: 4
       name: nail_width_inch
-      label: nail_width
-      hint: null
+      label: Nail Width (in)
+      hint: Your nail width in inches, if you know it.
       type: number
       options: []
       required: false
     - id: 5
       name: satisfaction_level
-      label: satisfaction_level
-      hint: null
+      label: Overall Satisfaction
+      hint: How satisfied were you with your visit overall?
       type: select_one
       options:
       - Very Satisfied
@@ -49,11 +49,11 @@ inputSchema:
       - Neutral
       - Somewhat Dissatisfied
       - Very Dissatisfied
-      required: false
+      required: true
     - id: 6
       name: nail_shape_customization_satisfaction_level
-      label: nail_shape_customization_satisfaction_level
-      hint: null
+      label: Satisfaction With Shape Customization
+      hint: How satisfied were you with the nail shape customization itself?
       type: select_one
       options:
       - Very Satisfied
@@ -64,8 +64,8 @@ inputSchema:
       required: false
     - id: 7
       name: nail_service_quality
-      label: nail_service_quality
-      hint: null
+      label: Service Quality
+      hint: How would you rate the overall quality of the nail service?
       type: select_one
       options:
       - Excellent
@@ -75,8 +75,8 @@ inputSchema:
       required: false
     - id: 8
       name: nail_professionalism
-      label: nail_professionalism
-      hint: null
+      label: Technician Professionalism
+      hint: How would you rate the professionalism of the technician who served you?
       type: select_one
       options:
       - Excellent
@@ -86,8 +86,8 @@ inputSchema:
       required: false
     - id: 9
       name: nail_shape_customization_improvement_areas
-      label: nail_shape_customization_improvement_areas
-      hint: null
+      label: Areas to Improve
+      hint: Select the areas you would like us to improve.
       type: select_multiple
       options:
       - Nail shape variety
@@ -98,22 +98,22 @@ inputSchema:
       required: false
     - id: 10
       name: additional_feedback
-      label: additional_feedback
-      hint: null
+      label: Additional Feedback
+      hint: Any other comments about your nail shape or your visit.
       type: text
       options: []
       required: false
     - id: 11
       name: email
-      label: email
-      hint: null
+      label: Your Email
+      hint: Optional. Leave your email only if you would like a follow-up about your feedback.
       type: email
       options: []
       required: false
     - id: 12
       name: phone
-      label: phone
-      hint: null
+      label: Your Phone
+      hint: Optional. Leave a number only if you are happy to be called about your feedback.
       type: text
       options: []
       required: false

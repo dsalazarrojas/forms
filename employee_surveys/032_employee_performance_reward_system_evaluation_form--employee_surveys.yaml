@@ -1,95 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: employee_performance_reward_system_evaluation_form
+    title: Employee Performance Reward Evaluation Form
     pages:
     - id: 1
-      name: employee_performance_reward_system_evaluation_form
-      label: employee_performance_reward_system_evaluation_form
-      hint: null
+      name: name
+      label: Employee full name
+      hint: The person being nominated for recognition, as shown in payroll
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: job_title
-      label: job_title
-      hint: null
+      label: Job title
+      hint: The employee's current role
       type: text
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: employee_type
-      label: employee_type
-      hint: null
+      label: Employment type
+      hint: Full-time, part-time, contractor, or similar
       type: text
       options: []
       required: false
-    - id: 5
-      name: performance_rating
-      label: performance_rating
-      hint: null
-      type: select_multiple
-      options:
-      - Exceeded expectations
-      - Met expectations
-      - Below expectations
-      required: true
-    - id: 6
-      name: reward
-      label: reward
-      hint: null
-      type: select_multiple
-      options:
-      - Cash
-      - Non-cash
-      - Bonus
-      required: true
-    - id: 7
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: email
-      hint: Enter a valid email address
-      type: email
-      options: []
-      required: true
-    - id: 11
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
+    - id: 4
       name: category
-      label: category
-      hint: null
+      label: Department
+      hint: Select the department the employee works in
       type: select_one
       options:
       - Sales
@@ -98,3 +36,53 @@ inputSchema:
       - Finance
       - Operations
       required: true
+    - id: 5
+      name: performance_rating
+      label: Performance rating
+      hint: Overall rating for the period — exceeded, met, or below expectations; base it on documented results
+      type: select_one
+      options:
+      - Exceeded expectations
+      - Met expectations
+      - Below expectations
+      required: true
+    - id: 6
+      name: note
+      label: Achievements being recognized
+      hint: Two or three specific results that justify this nomination, with numbers where possible
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: reward
+      label: Recommended reward types
+      hint: Select every option that fits this case; final decisions belong to HR and budget holders
+      type: select_multiple
+      options:
+      - Cash award
+      - Bonus
+      - Non-cash gift
+      - Extra paid time off
+      - Public recognition
+      required: true
+    - id: 8
+      name: date
+      label: Evaluation date
+      hint: The date you completed this assessment
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: email
+      label: Your work email
+      hint: Address HR can reach you at about this nomination
+      type: email
+      options: []
+      required: true
+    - id: 10
+      name: phone
+      label: Your phone number
+      hint: Optional alternative contact for the reviewing team
+      type: text
+      options: []
+      required: false

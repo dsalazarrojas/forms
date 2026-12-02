@@ -1,180 +1,154 @@
 inputSchema:
   type: object
   properties:
-    title: dental_implant_consent_form
+    title: Dental Implant Consent Form
     pages:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Full legal name of the patient receiving the implant treatment.
       type: text
       options: []
       required: true
     - id: 2
       name: patient_address
-      label: patient_address
-      hint: null
+      label: Patient Address
+      hint: Current home address of the patient, for the consent record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_number
-      label: contact_number
-      hint: null
+      label: Contact Number
+      hint: Phone number where the clinic can reach the patient.
       type: text
       options: []
       required: true
     - id: 4
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: The patient's date of birth, used to confirm identity and check treatment eligibility.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
       name: medical_insurance
-      label: medical_insurance
-      hint: null
+      label: Medical Insurance Provider
+      hint: Name of the insurance or dental plan provider, if the patient has one.
       type: text
       options: []
       required: false
     - id: 6
-      name: emergency_contact1_name
-      label: emergency_contact1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_decision
+      label: Consent Decision
+      hint: The patient must choose one option after discussing the procedure with the dentist.
+      type: select_one
+      options:
+      - I consent to the dental implant procedure as explained to me
+      - I do not consent to the procedure
+      required: true
     - id: 7
-      name: emergency_contact1_relationship
-      label: emergency_contact1_relationship
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Name of the person to contact in an emergency, if the patient provides one.
       type: text
       options: []
       required: false
     - id: 8
-      name: emergency_contact1_phone
-      label: emergency_contact1_phone
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: How the emergency contact is related to the patient, such as spouse or parent.
       type: text
       options: []
       required: false
     - id: 9
-      name: emergency_contact2_name
-      label: emergency_contact2
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact.
       type: text
       options: []
       required: false
     - id: 10
-      name: emergency_contact2_relationship
-      label: emergency_contact2_relationship
-      hint: null
+      name: dentist_name
+      label: Dentist Name
+      hint: Full name of the dentist who will perform or supervise the procedure.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: emergency_contact2_phone
-      label: emergency_contact2_phone
-      hint: null
+      name: dentist_title
+      label: Dentist Title
+      hint: Professional title of the dentist, for example DDS or DMD.
       type: text
       options: []
       required: false
     - id: 12
-      name: patient_signature
-      label: patient_signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 13
-      name: dentist_signature
-      label: dentist_signature
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 14
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 15
-      name: dentist_name
-      label: dentist_name
-      hint: null
+      name: dentist_license_number
+      label: Dentist License Number
+      hint: License number of the dentist as shown on the clinic record.
       type: text
       options: []
       required: true
+    - id: 13
+      name: dentist_specialty
+      label: Dentist Specialty
+      hint: Specialty of the dentist, such as oral surgery or prosthodontics, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: dentist_phone
+      label: Dentist Phone
+      hint: Phone number where the dentist or the clinic can be reached.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: dentist_email
+      label: Dentist Email
+      hint: Email address for the dentist or clinic, if used for correspondence.
+      type: email
+      options: []
+      required: false
     - id: 16
       name: clinic_address
-      label: clinic_address
-      hint: null
+      label: Clinic Address
+      hint: Address of the clinic where the treatment will take place.
       type: text
       options: []
       required: true
     - id: 17
-      name: doctor_title
-      label: doctor_title
-      hint: null
+      name: clinic_phone
+      label: Clinic Phone
+      hint: Main phone number of the clinic.
       type: text
       options: []
       required: true
     - id: 18
-      name: doctor_name
-      label: doctor_name
-      hint: null
+      name: clinic_fax
+      label: Clinic Fax
+      hint: Fax number of the clinic, if records are sent by fax.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
-      name: doctor_contact_number
-      label: doctor_contact_number
-      hint: null
+      name: patient_signature
+      label: Patient Signature
+      hint: The patient signs here to confirm the information above is correct and the consent decision is their own.
       type: text
       options: []
       required: true
     - id: 20
-      name: doctor_license_number
-      label: doctor_license_number
-      hint: null
+      name: dentist_signature
+      label: Dentist Signature
+      hint: The dentist signs here to confirm the procedure was discussed and the record is complete.
       type: text
       options: []
       required: true
     - id: 21
-      name: doctor_specialty
-      label: doctor_specialty
-      hint: null
-      type: text
+      name: consent_date
+      label: Consent Date
+      hint: Date the form was signed by both the patient and the dentist.
+      type: date
       options: []
       required: true
-    - id: 22
-      name: doctor_email
-      label: doctor_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 23
-      name: clinic_phone
-      label: clinic_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: clinic_fax
-      label: clinic_fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: clinic_address
-      label: clinic_address
-      hint: null
-      type: text
-      options: []
-      required: false

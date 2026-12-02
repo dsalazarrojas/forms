@@ -20,6 +20,7 @@ const CORE_QUESTION_TYPES = [
   { value: 'rating', label: 'Rating' },
   { value: 'select_multiple', label: 'Select Multiple' },
   { value: 'select_one', label: 'Select One' },
+  { value: 'payment', label: 'Payment' },
   { value: 'signature', label: 'Signature' },
   { value: 'text', label: 'Text' },
   { value: 'trigger', label: 'Trigger' },
@@ -42,7 +43,7 @@ const LEGACY_TYPE_ALIASES = {
 
 const QUESTION_FIELDS = {
   core: ['id', 'name', 'label', 'hint', 'type', 'options', 'required'],
-  passthrough: ['visible_when', 'calculate']
+  passthrough: ['visible_when', 'calculate', 'upload', 'payment']
 };
 
 const SETTINGS_FIELDS = [
@@ -52,6 +53,7 @@ const SETTINGS_FIELDS = [
   'password',
   'redirect_url',
   'redirect_delay_seconds',
+  'stripe_payment_link',
   'thank_you_message',
   'notify_owner_email'
 ];
@@ -62,6 +64,7 @@ const DEFAULT_SETTINGS = {
   duplicate_prevention: 'off',
   redirect_url: '',
   redirect_delay_seconds: 3,
+  stripe_payment_link: '',
   thank_you_message: '',
   notify_owner_email: ''
 };
@@ -125,6 +128,19 @@ function normalizeOptions(options) {
   return Array.isArray(options) ? options.map((option, index) => normalizeOption(option, index)) : [];
 }
 
+function normalizePaymentMetadata(value) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
+  const result = {};
+  const currency = String(value.currency || '').trim().toLowerCase();
+  if (currency) result.currency = currency;
+  const amount = value.amount_minor ?? value.amountMinor;
+  if (Number.isSafeInteger(Number(amount)) && Number(amount) > 0) result.amount_minor = Number(amount);
+  else if (value.amount !== undefined && value.amount !== null && Number.isFinite(Number(value.amount)) && Number(value.amount) > 0) result.amount = Number(value.amount);
+  const expression = value.amount_expression ?? value.amountExpression ?? value.calculate ?? value.expression;
+  if (expression !== undefined && expression !== null && String(expression).trim()) result.amount_expression = String(expression).trim();
+  return Object.keys(result).length ? result : {};
+}
+
 function finalizeQuestion(raw, index) {
   const source = raw && typeof raw === 'object' ? raw : {};
   const fallbackLabel = source.text ? source.text : `Question ${index + 1}`;
@@ -143,7 +159,24 @@ function finalizeQuestion(raw, index) {
   };
 
   for (const key of QUESTION_FIELDS.passthrough) {
-    if (Object.prototype.hasOwnProperty.call(source, key)) record[key] = source[key];
+    if (!Object.prototype.hasOwnProperty.call(source, key)) continue;
+    if (key === 'upload') {
+      if (!source.upload || typeof source.upload !== 'object' || Array.isArray(source.upload)) continue;
+      const accept = Array.isArray(source.upload.accept)
+        ? source.upload.accept.map(value => String(value).trim()).filter(Boolean).slice(0, 20)
+        : String(source.upload.accept || '').trim();
+      const maxBytes = Number(source.upload.max_bytes ?? source.upload.maxBytes);
+      record.upload = {};
+      if (accept.length) record.upload.accept = accept;
+      if (Number.isSafeInteger(maxBytes) && maxBytes > 0) record.upload.max_bytes = maxBytes;
+      continue;
+    }
+    if (key === 'payment') {
+      const payment = normalizePaymentMetadata(source.payment);
+      if (payment) record.payment = payment;
+      continue;
+    }
+    record[key] = source[key];
   }
   return record;
 }
@@ -185,6 +218,15 @@ function finalizeSettings(raw) {
       ? Math.min(30, Math.max(1, Math.round(value)))
       : DEFAULT_SETTINGS.redirect_delay_seconds;
   }
+  if (Object.prototype.hasOwnProperty.call(source, 'stripe_payment_link')) {
+    const value = source.stripe_payment_link == null ? '' : String(source.stripe_payment_link).trim();
+    try {
+      const url = new URL(value);
+      settings.stripe_payment_link = url.protocol === 'https:' && url.hostname === 'buy.stripe.com' ? url.toString() : '';
+    } catch (_) {
+      settings.stripe_payment_link = '';
+    }
+  }
   if (Object.prototype.hasOwnProperty.call(source, 'thank_you_message')) {
     settings.thank_you_message = source.thank_you_message == null ? '' : String(source.thank_you_message);
   }
@@ -207,6 +249,7 @@ return {
   normalizeOption,
   normalizeOptionLabel,
   normalizeOptions,
+  normalizePaymentMetadata,
   normalizeLegacyType
 };
 })();

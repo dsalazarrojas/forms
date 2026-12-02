@@ -12,35 +12,35 @@
 inputSchema:
   type: object
   properties:
-    title: executive_coaching_appointment_form
+    title: Executive Coaching Appointment Form
     pages:
     - id: 1
-      name: form_section1
-      label: coaching_appointment_details
-      hint: null
-      type: text
+      name: form_section_details
+      label: Coaching Appointment Details
+      hint: Select your preferred day, time, and duration for the coaching session.
+      type: note
       options: []
       required: false
     - id: 2
       name: select_day
-      label: select_day
-      hint: null
-      type: select_multiple
+      label: Preferred Appointment Day
+      hint: Choose the day of the week that works best for your coaching session.
+      type: select_one
       options:
       - Monday
       - Tuesday
       - Wednesday
       - Thursday
       - Friday
-      required: false
+      required: true
     - id: 3
       name: select_time
-      label: select_time
-      hint: null
-      type: select_multiple
+      label: Preferred Appointment Time
+      hint: Choose the time of day that works best for your coaching session.
+      type: select_one
       options:
-      - 08:00
-      - 09:00
+      - '08:00'
+      - '09:00'
       - '10:00'
       - '11:00'
       - '12:00'
@@ -50,70 +50,70 @@ inputSchema:
       - '16:00'
       - '17:00'
       - '18:00'
-      required: false
+      required: true
     - id: 4
       name: select_duration
-      label: select_duration
-      hint: null
-      type: select_multiple
+      label: Appointment Duration
+      hint: Choose how long you would like the coaching session to last.
+      type: select_one
       options:
-      - '15'
-      - '30'
-      - '60'
-      required: false
+      - 15 minutes
+      - 30 minutes
+      - 60 minutes
+      required: true
     - id: 5
-      name: form_section1
-      label: client_information
-      hint: null
-      type: text
+      name: form_section_client
+      label: Client Information
+      hint: Provide your contact details so the coach can confirm the appointment.
+      type: note
       options: []
       required: false
     - id: 6
       name: client_name
-      label: client_name
-      hint: null
+      label: Client Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: The coach will use this address to send confirmation and any session materials.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: phone
-      label: phone
-      hint: null
+      label: Phone
+      hint: An optional phone number in case the coach needs to reach you about the session.
       type: text
       options: []
       required: false
     - id: 9
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Session Notes
+      hint: Add anything you would like the coach to know before the session, such as goals or topics to cover.
+      type: text
       options: []
       required: false
     - id: 10
-      name: form_section2
-      label: coach_preferences
-      hint: null
-      type: text
+      name: form_section_coach
+      label: Coach Preferences
+      hint: Tell us which coach you would like and share any notes for them.
+      type: note
       options: []
       required: false
     - id: 11
       name: coach_name
-      label: coach_name
-      hint: null
+      label: Preferred Coach
+      hint: The coach you would like to see, if you have a preference.
       type: text
       options: []
       required: false
     - id: 12
       name: coach_notes
-      label: coach_notes
-      hint: null
+      label: Coach Notes
+      hint: Notes the coach should review before your session.
       type: text
       options: []
       required: false

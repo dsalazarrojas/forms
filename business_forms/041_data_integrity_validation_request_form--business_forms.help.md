@@ -1,34 +1,32 @@
-# data_integrity_validation_request_form - Help Guide
+# Data Integrity Validation Request — Help Guide
+
 ## Purpose
-This form is used to request data integrity validation from users.
+This form lets any employee or data steward request a formal check that a dataset, report, or system still holds accurate and complete information. It is used by operations, finance, compliance, and IT teams before audits, migrations, or month-end closes. The request captures who is asking, which data is in scope, what kinds of integrity checks are needed, and when results are due so the data team can prioritize and document the review.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the required fields, such as First Name, Last Name, Email (if provided), and Select.
-2. If applicable, provide your phone number and Date and Time for reference.
-3. Select the relevant options for Select Multiple and Select Multiple 2.
-4. Enter a note if necessary.
-5. Fill in User and Date 2.
-6. Select 'Yes' or 'No' for Select Multiple 2.
-7. Enter an integer value for Integer.
-8. Enter a decimal value for Decimal.
-9. Enter a time value for Time 2.
+1. Enter your name, work email, department, and optional phone number.
+2. Identify the dataset or system by name and where it lives.
+3. Choose the primary validation type and the specific checks you want.
+4. Set the date range and estimated record count to define scope.
+5. Select a priority level and explain the business justification; add any ticket or reference link.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`user_input`, `text`, required): Enter your first name.
-* **Last Name** (`user_last_name`, `text`, required): Enter your last name.
-* **Email** (`email_input`, `email`, optional): Enter your email address.
-* **Phone** (`phone_input`, `text`, required): Enter your phone number.
-* **Date** (`date_input`, `date`, optional): Enter a date in YYYY-MM-DD format.
-* **Time** (`time_input`, `time`, optional): Enter a time in HH:MM:SS format.
-* **Select** (`select_one_input`, `select_one`, required): Select one option from the list.
-* **Select Multiple** (`select_multiple_input`, `select_multiple`, required): Select multiple options from the list.
-* **Note** (`note_input`, `note`, optional): Enter a note or description.
-* **User** (`user_input2`, `text`, required): Enter a user name or ID.
-* **Select Multiple 2** (`select_multiple_input2`, `select_multiple`, required): Select multiple options from the list.
-* **Date 2** (`date_input2`, `date`, required): Enter a date in YYYY-MM-DD format.
-* **Integer** (`integer_input`, `number`, required): Enter an integer value.
-* **Decimal** (`decimal_input`, `number`, required): Enter a decimal value.
-* **Time 2** (`time_input2`, `time`, required): Enter a time in HH:MM:SS format.
+* **Requester Full Name** (`requester_name`, text, required): Person accountable for this request.
+* **Requester Email** (`requester_email`, email, required): Where the validation report will be delivered.
+* **Department or Business Unit** (`requester_department`, text, required): Helps route to the right data owner.
+* **Phone Number** (`requester_phone`, text, optional): For clarification if scope is unclear.
+* **Dataset or System Name** (`dataset_system_name`, text, required): Specific table, file, or application.
+* **Data Source Location** (`data_source_location`, text, required): Schema, path, or environment (e.g., prod warehouse `sales.orders`).
+* **Primary Validation Type** (`validation_type`, select_one, required): High-level purpose; choose Full Suite if unsure.
+* **Data Date Range Start / End** (`date_range_start`, `date_range_end`, date, required): Bounds the check; use the same day for a point-in-time snapshot.
+* **Estimated Record Count** (`estimated_record_count`, number, optional): Lets the team estimate effort.
+* **Specific Checks Requested** (`checks_requested`, select_multiple, required): Concrete tests you expect; pick at least one.
+* **Priority and Due Date** (`priority`, select_one, required): Select Urgent only with a business reason in the next field.
+* **Business Justification** (`business_justification`, note, required): One to two sentences on why integrity matters here (e.g., upcoming audit).
+* **Reference Ticket or Supporting Details** (`supporting_reference`, text, optional): Link to Jira, audit plan, or prior incident.
+
+## Before publishing
+
+Tailor the validation types and check options to the approval workflow you actually support, and connect Priority choices to your published SLAs so expectations are enforceable. Do not imply this request alone certifies regulatory compliance (for example SOX, GDPR, or HIPAA) or guarantees that data is error-free — results are point-in-time findings, not a legal attestation. Route completed requests to a named data owner and retain them per your record-retention policy; avoid asking requesters to paste sensitive personal or customer data into the justification field, and instead reference the data by location.
+

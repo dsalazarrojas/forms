@@ -1,114 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: credit_card_renewal_form
+    title: Credit Card Renewal Request Form
     pages:
     - id: 1
       name: form_header
-      label: Header
-      hint: null
+      label: Renewal Request Information
+      hint: Use this form to request renewal or reissue of a card on file; do not enter full card numbers here
       type: note
       options: []
       required: false
     - id: 2
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: Cardholder Full Name
+      hint: Name as it appears on the card
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: customer_email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Email where renewal confirmation will be sent
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: card_type
       label: Card Type
-      hint: null
+      hint: Select the type of card you are requesting to renew
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Visa
+      - Mastercard
+      - American Express
+      - Discover
+      - Other
+      required: true
     - id: 5
       name: exp_month
-      label: Expiration Month
-      hint: null
+      label: Current Expiration Month
+      hint: Select the month shown on your current card
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 01 - January
+      - 02 - February
+      - 03 - March
+      - 04 - April
+      - 05 - May
+      - 06 - June
+      - 07 - July
+      - 08 - August
+      - 09 - September
+      - 10 - October
+      - 11 - November
+      - 12 - December
       required: false
     - id: 6
       name: exp_year
-      label: Expiration Year
-      hint: null
+      label: Current Expiration Year
+      hint: Four-digit year shown on your current card, for example 2027
       type: number
       options: []
       required: false
     - id: 7
-      name: cvv
-      label: CVV (Card Verification Value)
-      hint: null
-      type: number
+      name: last_four
+      label: Last Four Digits on Card
+      hint: Enter only the last four digits for verification, not the full card number
+      type: text
       options: []
       required: false
     - id: 8
-      name: cvc
-      label: CVV (Card Verification Code)
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: renewal_reason
+      label: Reason for Renewal
+      hint: Select why you are requesting renewal or reissue
+      type: select_one
+      options:
+      - Card expiring soon
+      - Card expired
+      - Card lost or stolen
+      - Card damaged
+      - Information update
+      required: true
     - id: 9
       name: card_number
-      label: Card Number
-      hint: null
-      type: text
+      label: Reference Instruction
+      hint: For security, do not enter your full card number here; we will contact you through a secure channel if needed
+      type: note
       options: []
       required: false
     - id: 10
       name: billing_zip
-      label: Billing Zip
-      hint: null
+      label: Billing ZIP or Postal Code
+      hint: Postal code associated with the billing address
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: billing_city
       label: Billing City
-      hint: null
+      hint: City for the billing address on file
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: billing_state
-      label: Billing State
-      hint: null
+      label: Billing State or Province
+      hint: State, province, or region for the billing address
       type: text
       options: []
       required: false
     - id: 13
       name: billing_country
       label: Billing Country
-      hint: null
+      hint: Country for the billing address
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: billing_address_1
-      label: Billing Address 1
-      hint: null
+      label: Billing Address Line 1
+      hint: Street address for the billing address
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
       name: billing_address_2
-      label: Billing Address 2
-      hint: null
+      label: Billing Address Line 2
+      hint: Apartment, suite, or additional address line if needed
       type: text
       options: []
       required: false

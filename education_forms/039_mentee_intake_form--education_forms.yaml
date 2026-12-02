@@ -1,142 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: mentee_intake_form
+    title: Mentee Intake Form
     pages:
     - id: 1
-      name: student_info
-      label: Student Information
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter the full name of the student joining the program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: academic_interests
-      label: Student Interests
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: student_email
+      label: Student Email
+      hint: Enter the student's email address.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: academic_background
-      label: Academic Background
-      hint: null
+      name: student_phone
+      label: Student Phone
+      hint: Enter a phone number where the student can be reached.
       type: text
       options: []
       required: false
     - id: 4
-      name: academic_programs
-      label: Academic Programs
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: date_of_birth
+      label: Date of Birth
+      hint: Enter the student's date of birth.
+      type: date
+      options: []
       required: false
     - id: 5
+      name: academic_interests
+      label: Academic Interests
+      hint: Select the subjects or areas the student is most interested in.
+      type: select_multiple
+      options:
+      - Science and technology
+      - Arts and humanities
+      - Business and finance
+      - Sports and health
+      - Social sciences
+      - Other
+      required: true
+    - id: 6
+      name: academic_background
+      label: Academic Background
+      hint: Describe the student's current school, year, and any relevant achievements.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: academic_goals
+      label: Academic Goals
+      hint: Describe what the student hopes to achieve through this program.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: support_preferences
       label: Support Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: student_info
-      label: Additional Student Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: parent_info
-      label: Parent Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: contact_info
-      label: Contact Information
-      hint: null
+      hint: Note any communication, language, or accommodation needs.
       type: text
       options: []
       required: false
     - id: 9
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: time_commitment
+      label: Weekly Time Commitment
+      hint: Choose how many hours per week the student can commit to mentoring.
+      type: select_one
+      options:
+      - 1 to 2 hours
+      - 3 to 4 hours
+      - 5 or more hours
+      required: true
+    - id: 10
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: Enter the full name of the parent or guardian.
       type: text
       options: []
       required: false
-    - id: 10
-      name: student_signature
-      label: Student Signature
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 11
-      name: parent_signature
-      label: Parent Signature
-      hint: null
-      type: note
+      name: parent_guardian_email
+      label: Parent or Guardian Email
+      hint: Enter the parent or guardian's email address.
+      type: email
       options: []
       required: false
     - id: 12
-      name: staff_signature
-      label: Staff Signature
-      hint: null
-      type: note
+      name: parent_guardian_phone
+      label: Parent or Guardian Phone
+      hint: Enter the parent or guardian's phone number.
+      type: text
       options: []
       required: false
     - id: 13
-      name: mentor_info
-      label: Mentor Information
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of the person to contact in an emergency.
       type: text
       options: []
       required: false
     - id: 14
-      name: mentor_signature
-      label: Mentor Signature
-      hint: null
-      type: note
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of the emergency contact.
+      type: text
       options: []
       required: false
     - id: 15
-      name: program_info
-      label: Program Information
-      hint: null
+      name: mentor_preferences
+      label: Mentor Preferences
+      hint: Note any preferences for a mentor, such as field of expertise.
       type: text
       options: []
       required: false
     - id: 16
-      name: submit
-      label: Submit
-      hint: null
+      name: additional_information
+      label: Additional Information
+      hint: Add anything else the program coordinators should know.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: student_signature
+      label: Student Consent
+      hint: Type the student's full name to confirm they agree to participate and follow the program rules.
       type: text
       options: []
       required: true
-    - id: 17
-      name: cancel
-      label: Cancel
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 18
-      name: save
-      label: Save Draft
-      hint: null
-      type: text
+      name: consent_date
+      label: Consent Date
+      hint: Enter today's date to confirm when consent was given.
+      type: date
       options: []
-      required: false
-    - id: 19
-      name: submit_draft
-      label: Submit Draft
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

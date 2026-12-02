@@ -1,83 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: hd_monitoring_survey
+    title: HD Monitoring Service Customer Survey
     pages:
     - id: 1
       name: service_type
-      label: Service Type
-      hint: null
+      label: Which Service Do You Have?
+      hint: The monitoring plan on your account, as shown on your monthly statement.
       type: select_one
       options:
-      - Monitoring
-      - Non-Monitoring
+      - HD camera monitoring with live agent response
+      - Self-monitored HD cameras
+      - Alarm-only monitoring
+      - Video doorbell plan
       required: false
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Your Name
+      hint: Optional. Needed only if you request a callback below.
       type: text
       options: []
       required: false
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Optional. Used only to follow up on a specific issue you describe in the comments.
       type: email
       options: []
       required: false
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Optional. Only used if you ask for a service review call.
       type: text
       options: []
       required: false
     - id: 5
       name: service_quality
-      label: Quality of Service
-      hint: null
+      label: Overall Service Quality
+      hint: Considering the last six months — camera uptime, alert accuracy, and agent response — how would you rate the service?
       type: select_one
       options:
-      - Very Good
+      - Excellent
       - Good
       - Satisfactory
-      required: false
+      - Poor
+      - Very poor
+      required: true
     - id: 6
       name: comment
-      label: Additional Comments
-      hint: null
+      label: About This Survey
+      hint: This takes about three minutes. Operations reviews responses monthly, and recurring issues are raised directly with the monitoring station.
       type: note
       options: []
       required: false
     - id: 7
       name: service_type_frequency
-      label: How often do you use HD Monitoring Service?
-      hint: null
+      label: How Often You Check Your Camera Feeds
+      hint: How frequently you actually view live or recorded footage from your cameras.
       type: select_one
       options:
-      - Once in a while
-      - Every few months
-      - Frequently
-      - Regularly
+      - Daily
+      - A few times a week
+      - Weekly
+      - Rarely
       required: false
     - id: 8
       name: email_frequency
-      label: How often do you send emails?
-      hint: null
+      label: Are Our Alert Emails Useful?
+      hint: When motion or alarm alerts arrive by email, how often do they describe something you actually needed to know?
       type: select_one
       options:
-      - Never
-      - Rarely
-      - Occasionally
-      - Frequently
+      - Usually useful
+      - Sometimes useful
+      - Rarely useful
+      - I do not read them
+      - I do not receive them
       required: false
     - id: 9
       name: service_request
-      label: Would you like to request a service?
-      hint: null
+      label: Would You Like a Service Review Call?
+      hint: A technician or account specialist can review your camera placement, alert settings, and plan fit in a 20-minute call.
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - Yes, please contact me
+      - No thank you
       required: false

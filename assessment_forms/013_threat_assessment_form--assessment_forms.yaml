@@ -1,80 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: threat_assessment_form
+    title: Threat Assessment Form
     pages:
     - id: 1
-      name: threat_assessment_form_page_1
-      label: threat_assessment_form_page_1_label
-      hint: null
-      type: note
+      name: assessment_title
+      label: Assessment Title
+      hint: Brief title for this assessment, e.g., Office Access Review — March 2026.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: threat_assessment_form_page_2
-      label: threat_assessment_form_page_2_label
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Name of the person completing this assessment.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: assessment_date
+      label: Assessment Date
+      hint: Date this threat assessment was conducted.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: threat_description
+      label: Threat Description
+      hint: Describe the potential threat or scenario being assessed.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: threat_cause
+      label: Threat Cause or Source
+      hint: What could cause or trigger this threat, if known.
       type: text
       options: []
       required: false
-    - id: 3
-      name: risk_level
-      label: risk_level_label
-      hint: null
-      type: select_one
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 4
+    - id: 6
       name: threat_type
-      label: threat_type_label
-      hint: null
+      label: Threat Type
+      hint: Select all categories that apply to this threat.
       type: select_multiple
       options:
       - Cyber
       - Physical
       - Environmental
+      - Operational
+      - Reputational
       required: false
-    - id: 5
+    - id: 7
+      name: risk_level
+      label: Risk Level
+      hint: Your judgment of overall risk if this threat occurs.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
+    - id: 8
       name: threat_frequency
-      label: threat_frequency_label
-      hint: null
-      type: select_multiple
+      label: Expected Frequency
+      hint: How often this type of threat might be expected to occur.
+      type: select_one
       options:
       - Rare
       - Occasional
       - Frequent
+      - Ongoing
       required: false
-    - id: 6
+    - id: 9
       name: threat_probability
-      label: threat_probability_label
-      hint: null
+      label: Estimated Probability
+      hint: Estimated likelihood as a percentage (0-100), if you have data to support it.
       type: number
       options: []
       required: false
-    - id: 7
-      name: recommendation
-      label: recommendation_label
-      hint: null
-      type: select_one
-      options:
-      - Accept
-      - Mitigate
-      - Refuse
-      required: false
-    - id: 8
-      name: additional_comments
-      label: additional_comments_label
-      hint: null
+    - id: 10
+      name: potential_impact
+      label: Potential Impact
+      hint: Briefly describe the impact if this threat were realized.
       type: text
       options: []
       required: false
-    - id: 9
-      name: threat_cause
-      label: threat_cause_label
-      hint: null
+    - id: 11
+      name: current_controls
+      label: Current Controls or Mitigations
+      hint: List any existing controls, procedures, or safeguards already in place.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: recommendation
+      label: Recommended Action
+      hint: Select the recommended next step for this threat.
+      type: select_one
+      options:
+      - Accept Risk
+      - Mitigate with Additional Controls
+      - Transfer Risk
+      - Avoid Activity
+      - Escalate for Further Review
+      required: false
+    - id: 13
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other context, assumptions, or follow-up notes.
       type: text
       options: []
       required: false

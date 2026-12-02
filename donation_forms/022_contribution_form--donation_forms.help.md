@@ -1,47 +1,66 @@
-# Contribution Form - Help Guide
+# Political Contribution Form - Help Guide
 ## Purpose
-This form is used to collect donations from contributors and ensure that all required information is provided.
+
+This form collects the information needed to record a contribution to a candidate, party, or political organization. It gathers the contributor's identity, address, employer and occupation, the amount and purpose of the contribution, the payment method, and the source of the funds. The contributor also answers eligibility questions (such as US citizenship and whether the funds are their own) and certifies that the information is accurate. Organizations use the completed form to record, acknowledge, and report contributions as required.
 
 ## How To Complete This Form
-1.  Fill in your personal information, including your full name, address, city, state, zip code, email, and phone number.
-2.  Provide your employment information, including your employer's name and address.
-3.  Specify the amount and date of your contribution.
-4.  Choose the type and purpose of your contribution.
-5.  Select the method of payment and any additional payment details.
-6.  Confirm your eligibility to make a contribution and your understanding of federal contribution limits.
-7.  Declare the source of your funds and any other relevant information.
-8.  Provide the recipient's name and type.
-9.  Certify that all information provided is accurate and sign the form.
+
+1. Enter your legal name, mailing address, and contact details at the top of the form.
+2. Provide your employer's name and your occupation — these are often required for political contribution records.
+3. Enter the contribution amount, date, type, and purpose, then choose the payment method.
+4. Answer the legal compliance questions truthfully (citizenship, ownership of funds, and whether the contribution will be reimbursed).
+5. Confirm the recipient, certify the information, enter today's date, and submit.
 
 ## Field-by-Field Explanation
-- **Contributor Full Name** (`contributor_name`, text, required): Fill in your legal name as it appears on your official documents.
-- **Contributor Address** (`contributor_address`, text, required): Enter your full mailing address.
-- **City** (`contributor_city`, text, required): Enter the city of your residence.
-- **State** (`contributor_state`, text, required): Enter the state of your residence.
-- **ZIP Code** (`contributor_zip`, text, required): Enter your postal code.
-- **Email Address** (`contributor_email`, email, required): Enter your contact email address.
-- **Phone Number** (`contributor_phone`, text, optional): If you want to be contacted, enter your phone number.
-- **Employer Name** (`employer_name`, text, required): Enter your employer's name as it appears on official documents.
-- **Employer Address** (`employer_address`, text, optional): Enter your employer's business address.
-- **Occupation** (`occupation`, text, required): Enter your job title or profession.
-- **Contribution Amount** (`contribution_amount`, number, required): Enter the amount of the contribution in dollars.
-- **Contribution Date** (`contribution_date`, date, required): Enter the date of the contribution.
-- **Type of Contribution** (`contribution_type`, select_one, required): Choose the type of contribution (Monetary Donation, In-Kind Services, Fundraising Event, Bundled Contribution, or Other).
-- **Purpose of Contribution** (`contribution_purpose`, select_one, required): Choose the purpose of the contribution (Campaign Support, General Fund, Specific Initiative, Event Sponsorship, or Other).
-- **Method of Payment** (`payment_method`, select_one, required): Choose the method of payment (Check, Credit Card, Wire Transfer, Cash, In-Kind, or Other).
-- **Check Number** (`check_number`, text, optional): If paying by check, enter the check number.
-- **Credit Card Type** (`card_type`, select_one, optional): If paying by card, choose the type of card (Visa, MasterCard, American Express, Discover, Not Applicable).
-- **Are you a US citizen or permanent resident?** (`us_citizen`, select_one, required): Choose whether you are a US citizen or permanent resident.
-- **Are these funds your own?** (`funds_own`, select_one, required): Declare whether these funds are your own.
-- **Will you NOT be reimbursed for this contribution?** (`not_reimbursed`, select_one, required): Declare whether you will not be reimbursed for this contribution.
-- **I understand federal contribution limits apply** (`federal_limit_compliance`, select_one, required): Confirm your understanding of federal contribution limits.
-- **Source of Funds** (`source_of_funds`, select_one, required): Choose the source of the funds (Personal Savings, Salary, Investment Returns, Business Profits, Loan, Gift, or Other).
-- **Source Details** (`source_details`, text, optional): If other, provide additional information about the source of funds.
-- **Recipient Name** (`recipient_name`, text, required): Enter the name of the recipient.
-- **Recipient Type** (`recipient_type`, select_one, required): Choose the type of recipient (Political Candidate, Political Action Committee, Political Party, Advocacy Group, or Other).
-- **I certify that all information provided is accurate** (`information_accurate`, select_one, required): Confirm that all information provided is accurate.
-- **I am at least 18 years of age** (`legal_age`, select_one, required): Confirm that you are at least 18 years of age.
-- **Signature Date** (`signature_date`, date, required): Enter the date of certification.
-- **Additional Comments** (`additional_comments`, text, optional): Provide any additional relevant information.
 
-Please note that some fields may be optional, but filling them out can help ensure that your contribution is accurately recorded and reported.
+* **Contributor Full Name**: Your legal name as it appears on official documents.
+* **Contributor Address**: Your full mailing address.
+* **City**: The city where you live.
+* **State**: The state where you live.
+* **ZIP Code**: Your ZIP or postal code.
+* **Email Address**: Where you can be contacted about this contribution.
+* **Phone Number**: Optional — a phone number where you can be reached.
+* **Employment Information** (section): Your work details, used for reporting.
+  * **Employer Name**: Your employer's name as it appears on official records.
+  * **Employer Address**: Your employer's business address, if known.
+  * **Occupation**: Your job title or profession.
+* **Contribution Details** (section): About the contribution.
+  * **Contribution Amount**: The dollar amount of this contribution.
+  * **Contribution Date**: The date the contribution is being made.
+  * **Type of Contribution**: Monetary donation, in-kind services, fundraising event, bundled contribution, or other.
+  * **Purpose of Contribution**: What the contribution supports (campaign, general fund, specific initiative, event sponsorship, or other).
+* **Payment Method** (section): How you will pay.
+  * **Method of Payment**: Check, credit card, wire transfer, cash, in-kind, or other.
+  * **Check Number**: The check number, if paying by check.
+  * **Credit Card Type**: Visa, MasterCard, American Express, Discover, or not applicable.
+* **Legal Compliance** (section): Your eligibility statements.
+  * **Are you a US citizen or permanent resident?**: Confirm your citizenship status.
+  * **Are these funds your own?**: Confirm the funds come from your own account and you make the contribution decision.
+  * **Will you NOT be reimbursed for this contribution?**: Confirm that no one is reimbursing you.
+  * **I understand federal contribution limits apply**: Confirm you understand that federal limits apply.
+* **Source of Funds** (section): Where the money comes from.
+  * **Source of Funds**: Personal savings, salary, investment returns, business profits, loan, gift, or other.
+  * **Source Details**: If you selected "Other", explain the source.
+* **Recipient Information** (section): Who receives the contribution.
+  * **Recipient Name**: The candidate, committee, or organization receiving the contribution.
+  * **Recipient Type**: Political candidate, political action committee, political party, advocacy group, or other.
+* **Certification** (section): Your confirmation.
+  * **I certify that all information provided is accurate**: Confirms the information you entered is accurate.
+  * **I am at least 18 years of age**: Confirms you are 18 or older.
+  * **Signature Date**: Today's date, as the date of certification.
+* **Additional Comments**: Any other relevant information.
+
+## Before Publishing
+
+- This template is for recording contributions and does not, by itself, make you compliant with campaign finance law. Contribution limits, citizenship rules, and reporting obligations vary by jurisdiction and change frequently — have the recipient's legal or compliance team confirm the questions and limits before you collect contributions.
+- Verify that your recipient is registered and authorized to accept contributions, and confirm whether they need contributor details (such as employer and occupation) reported to any election authority.
+- This form is not a payment processor. If you accept credit card or check payments, connect the form to your own secure payment flow and never ask contributors to send card numbers in a form field.
+- Keep the eligibility questions (citizenship, ownership of funds, reimbursement) mandatory, and make sure a "No" answer is flagged for review rather than silently recorded.
+- Protect the personal information you collect: restrict who can view contribution records and follow your retention and reporting requirements.
+
+## Tips
+
+- Gather your identification and address details before you start so the form can be completed accurately.
+- If your employer and occupation are required by the recipient, fill them in even if you consider them optional on your screen.
+- If you are contributing on behalf of a company or in an official capacity, check with the recipient first — different rules may apply.
+- Keep a copy of your completed form and any payment confirmation for your records.

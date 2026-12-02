@@ -100,3 +100,11 @@ The Camp Participant Registration Form is a crucial document that helps the camp
 	+ Previous attendee
 	+ Community flyer
 	+ Other
+
+## Before publishing
+
+* **Keep medical and insurance data secure.** The form captures medical conditions, allergies, medications, and insurance policy numbers for minors. Restrict access to staff who need it for care and emergencies, and follow the privacy laws that apply where you operate. Policy numbers should never appear on schedules, rosters, or photo releases.
+* **Confirm your authority to administer care.** Before asking families to share physician and medication details, make sure your camp's medical-care and medication-administration policies — and the training of staff who would use this information — are already in place. This form gathers information; it is not a medical authorization and not a substitute for your camp's health screening.
+* **Plan for special-needs support.** When a parent indicates special needs, have a follow-up process ready so accommodations are arranged before the session starts, not on arrival day.
+* **Confirm consent and emergency authority.** Registration alone does not grant emergency medical consent or photo permissions. Confirm that the parent or guardian signing has legal authority for the participant, and align this form with any separate consent and photo-release documents you already collect.
+* **Set expectations for "None" answers.** "Medical Conditions" and "Allergies" are required even when the answer is "None" — tell families not to leave them blank, and give them a way to update medical details closer to their session.

@@ -12,45 +12,76 @@
 inputSchema:
   type: object
   properties:
-    title: teacher_emotional_health_support_request_form
+    title: Teacher Emotional Health Support Request Form
     pages:
     - id: 1
-      name: teacher_emotional_health_support_request_form_page_1
-      label: Teacher Emotional Health Support Request Form
-      hint: null
+      name: teacher_name
+      label: Teacher Name
+      hint: Enter your full name. Only the support team will see this.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: teacher_emotional_health_support_request_form_page_2
-      label: Teacher Emotional Health Support Request Form
-      hint: null
+      name: school_name
+      label: School or Campus
+      hint: Enter the school or campus where you work.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: teacher_emotional_health_support_request_form_page_3
-      label: Teacher Emotional Health Support Request Form
-      hint: null
-      type: text
+      name: email
+      label: Contact Email
+      hint: Enter the email address where the support team can reach you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: teacher_emotional_health_support_request_form_page_4
-      label: Support Request
-      hint: null
+      name: support_reason
+      label: What Kind of Support Are You Seeking?
+      hint: Select all that apply. Choose the last option if you would rather talk to someone first.
+      type: select_multiple
+      options:
+      - Stress or burnout
+      - Workload and time management
+      - Anxiety or low mood
+      - Difficult conversation or conflict at work
+      - Grief or personal hardship
+      - Guidance on resources and referrals
+      - Not sure - I'd like to talk to someone
+      required: true
+    - id: 5
+      name: urgency
+      label: How Soon Do You Need Support?
+      hint: Tell us how urgent your request is so we can respond appropriately.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      - As soon as possible
+      - Within the next week
+      - Within the next month
+      - Not urgent - exploring options
+      required: true
+    - id: 6
+      name: request_details
+      label: Tell Us More (Optional)
+      hint: Share as much or as little as you feel comfortable with. This stays confidential.
+      type: text
+      options: []
       required: false
-    - id: 5
-      name: teacher_emotional_health_support_request_form_page_5
-      label: Emotional Support Requests
-      hint: null
+    - id: 7
+      name: preferred_contact_time
+      label: Preferred Time to Be Contacted
+      hint: Choose when you would prefer to be contacted.
+      type: select_one
+      options:
+      - During school hours
+      - Evening
+      - Weekend
+      - No preference
+      required: false
+    - id: 8
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for anything else you want the support team to know.
       type: text
       options: []
       required: false

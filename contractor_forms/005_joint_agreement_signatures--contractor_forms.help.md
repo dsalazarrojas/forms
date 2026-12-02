@@ -1,37 +1,61 @@
-# joint_agreement_signatures - Help Guide
+# Contractor Subcontractor Agreement Sign-Off - Help Guide
+
 ## Purpose
-The joint agreement signatures form is designed to collect information about a joint agreement between a contractor and a subcontractor. It is intended for use in situations where both parties need to sign off on an agreement.
+
+General contractors and subcontractors use this record to document that both parties have reviewed and signed off on the same agreement for a specific project. It captures which agreement document and version was approved, a short summary of the scope it covers, the legal companies and authorized signers on each side, and each party's explicit confirmation. Project files use this record to show who agreed to what, and when.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in the details of Party A (Contractor) in the "Party A" section.
-2. Fill in the details of Party B (Subcontractor) in the "Party B" section.
-3. Enter the date on which the agreement was signed in the "Date" field.
-4. Enter the time on which the agreement was signed in the "Time" field.
-5. Fill in your name as the Contractor in the "Contractor" field.
-6. Fill in your name as the Subcontractor in the "Subcontractor" field.
+1. Enter the **Project Name Or Number** the agreement belongs to.
+2. Type the exact **Agreement Document Title** and version both parties reviewed.
+3. Summarize the **Scope Of Work Covered** in one or two sentences.
+4. Fill in Party A's **Company**, **Authorized Signer**, and signer title.
+5. Fill in Party B's **Company**, **Authorized Signer**, and signer title.
+6. Set the **Effective Date** of the sign-off.
+7. Each party's authorized signer answers their own **Sign-Off Confirmation**.
+8. Optionally record a **Witness Name** if someone observed the signing.
 
 ## Field-by-Field Explanation
-### Party A (Contractor)
-* **Party A** (`party_a`, text, optional): Please fill in the details of Party A, typically the name and contact information of the contractor.
 
-### Party B (Subcontractor)
-* **Party B** (`party_b`, text, optional): Please fill in the details of Party B, typically the name and contact information of the subcontractor.
+### Project Name Or Number
+*   Text. The project or contract this agreement is tied to. Required.
 
-### Date
-* **Date** (`signature_date`, date, optional): Enter the date on which the agreement was signed.
+### Agreement Document Title
+*   Text. Exact title and version of the agreement being signed off. Required.
 
-### Time
-* **Time** (`signature_time`, time, optional): Enter the time on which the agreement was signed.
+### Scope Of Work Covered
+*   Text. Brief summary of the work or terms covered by this agreement. Required.
 
-### Contractor
-* **Contractor** (`contractor_name`, text, optional): Fill in your name as the Contractor.
+### Party A Company
+*   Text. Legal name of the general contractor party. Required.
 
-### Subcontractor
-* **Subcontractor** (`subcontractor_name`, text, optional): Fill in your name as the Subcontractor.
+### Party A Authorized Signer
+*   Text. Person authorized to bind Party A. Required.
 
-## Tips
-* Make sure to fill in all the required fields before submitting the form.
-* Double-check that the information you fill in is accurate and complete.
-* If you need to make changes to the form or have any questions, please contact form@gic.mx.
+### Party A Signer Title
+*   Text. The signer's role, such as Project Manager or Owner.
+
+### Party B Company
+*   Text. Legal name of the subcontractor party. Required.
+
+### Party B Authorized Signer
+*   Text. Person authorized to bind Party B. Required.
+
+### Party B Signer Title
+*   Text. The signer's role, such as Principal or Operations Manager.
+
+### Effective Date
+*   Date. When both parties completed sign-off. Required.
+
+### Party A Sign-Off Confirmation
+*   Select one. Party A's signer confirms review and agreement with the full document. Required.
+
+### Party B Sign-Off Confirmation
+*   Select one. Party B's signer confirms review and agreement with the full document. Required.
+
+### Witness Name
+*   Text. Optional witness to the sign-off, if any.
+
+## Before Publishing
+
+This record documents a sign-off but is not itself a contract: attach or link the full written agreement, and have counsel confirm whether a typed confirmation satisfies e-signature requirements in your jurisdiction — many agreements still need a compliant electronic signature or wet ink. Verify that each named signer actually has authority to bind their company before accepting the confirmation, since unauthorized sign-offs are a common dispute trigger. Decide where completed records are stored and who can access them, since they reveal commercial terms; keep tax IDs, banking details, and insurance certificates out of this form and in your contract file instead.

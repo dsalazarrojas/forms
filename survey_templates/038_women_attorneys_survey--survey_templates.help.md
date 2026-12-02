@@ -1,81 +1,29 @@
 # Women Attorneys Survey - Help Guide
+
 ## Purpose
-The Women Attorneys Survey is designed to collect information about the demographics, work experience, and other details of women attorneys. This data will be used for research and analysis to better understand the profession and industry.
+This survey gathers perspectives from women attorneys about their employment setting, practice areas, years of experience, and current role. It also asks which career challenges and supports they have experienced, so organizations and associations can better understand what drives retention in the profession. The results are intended for research and program-planning purposes, not for evaluating any individual respondent.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Start by reviewing the form's pages, which are:
-    *   intro_page: This page will provide context and instructions for the survey.
-    *   demographics_page: This page is for collecting demographic information about the respondent.
-    *   work_experience_page: This page is for selecting the types of experiences and practices the respondent has.
-    *   firm_size_page: This page is for selecting the firm size of the respondent.
-    *   practice_areas_page: This page is for selecting multiple practice areas.
-    *   work_type_page: This page is for selecting a single work type.
-    *   work_type_other_page: This page is for selecting a custom work type that is not listed.
-    *   work_type_other_other_page: This page is for adding additional custom work types.
-    *   firm_size_other_page: This page is for selecting a custom firm size.
-    *   firm_size_other_other_page: This page is for adding additional custom firm sizes.
-    *   firm_size_other_other_other_page: This page is for selecting more custom firm sizes.
-
-2.  Complete each page by selecting the relevant answers or adding your comments as required.
+1. Answer the questions about your current employment situation first; these are required.
+2. The questions about challenges and supports are optional, so select them only if they apply to you.
+3. Leave the follow-up email blank unless you want to be contacted for a follow-up conversation.
+4. Review your answers before submitting, then confirm your submission.
 
 ## Field-by-Field Explanation
-### intro_page
 
-*   **title** (`title`, `text`, required/optional): Enter a brief title for your response.
+* **About this survey** (`intro`): A note explaining that the survey is voluntary, anonymous, and brief. It does not require an answer.
+* **What best describes your current employment setting?** (`employment_setting`): Select where you currently work, such as a private law firm, in-house counsel, government, nonprofit, academia, or solo practice.
+* **About how many lawyers work at your organization?** (`firm_size`): Select the range that matches the number of lawyers at your organization, counting lawyers only.
+* **Which practice areas best describe your work?** (`practice_areas`): Select all practice areas you currently work in, such as corporate and commercial, litigation, family law, or intellectual property.
+* **How many years have you practiced law?** (`years_of_practice`): Select the range that matches your years of experience since bar admission.
+* **Which best describes your current role?** (`primary_role`): Select the title closest to your current position, such as partner, associate, staff attorney, or general counsel.
+* **Which challenges have you experienced in your legal career?** (`challenges_experienced`): Optional. Select any challenges you have faced, such as work-life balance, advancement opportunities, compensation equity, or mentorship access.
+* **What most supports your long-term retention in the profession?** (`retention_factors`): Optional. Select the supports that matter most to you, such as flexible work arrangements, mentorship, or equitable compensation.
+* **Is there anything else you would like to share?** (`additional_feedback`): Optional. Add any comments the questions above did not cover.
+* **Are you open to being contacted for a follow-up conversation?** (`follow_up_interest`): Optional. Choose no to keep your response fully anonymous.
+* **Email address for follow-up** (`follow_up_email`): Optional. Provide an email only if you selected yes to a follow-up conversation.
 
-*   **hint** (`hint`, `text`, required/optional): Enter a brief note or description to help explain your response, if needed.
-
-### demographics_page
-
-*   **demographic information** (`demographic_information`, `note`, required/optional): Enter your demographic information as required.
-
-### work_experience_page
-
-*   **work experience** (`work_experience`, `select_multiple`, required/optional): Select all the types of experiences and practices you have had.
-
-### work_experience_questions_page
-
-*   **work experience questions** (`work_experience_questions`, `select_one`, required/optional): Select the most relevant work experience question that applies to you.
-
-### firm_size_page
-
-*   **firm size** (`firm_size`, `select_one`, required/optional): Select the size of your firm.
-
-### practice_areas_page
-
-*   **practice areas** (`practice_areas`, `select_multiple`, required/optional): Select all the practice areas you have experience in.
-
-### work_type_page
-
-*   **work type** (`work_type`, `select_one`, required/optional): Select the type of work you do.
-
-### work_type_other_page
-
-*   **other work type** (`work_type_other`, `text`, required/optional): Enter an alternate work type that is not listed.
-
-### work_type_other_other_page
-
-*   **other other work type** (`work_type_other_other`, `text`, required/optional): Enter another alternate work type that is not listed.
-
-### firm_size_other_page
-
-*   **other firm size** (`firm_size_other`, `select_one`, required/optional): Select if you have an alternate firm size.
-
-### firm_size_other_other_page
-
-*   **other other firm size** (`firm_size_other_other`, `text`, required/optional): Enter an alternate firm size that is not listed.
-
-### firm_size_other_other_other_page
-
-*   **other other other firm size** (`firm_size_other_other_other`, `text`, required/optional): Enter another alternate firm size that is not listed.
-
-### firm_size_other_other_other_page
-
-*   **other other other other firm size** (`firm_size_other_other_other_other`, `text`, required/optional): Enter a further alternate firm size that is not listed.
-
-## Tips
-*   Please answer each question to the best of your abilities and honestly.
-*   If you are unsure about any question or field, please seek assistance from a knowledgeable person.
-*   Double-check your answers before submitting the form to ensure accuracy.
+## Before Publishing
+- This survey asks about employment conditions and career experiences, which are sensitive topics, so confirm that your organization has the necessary research or human-resources approval before distributing it and do not use it to evaluate any individual respondent.
+- Keep the survey anonymous by default. The follow-up interest and email fields are the only identifiers, so make sure it is clear that choosing no keeps the response fully anonymous.
+- If you plan to share or publish results, let respondents know how the data will be aggregated and used, and confirm whether you need ethics or institutional review before collecting the data.

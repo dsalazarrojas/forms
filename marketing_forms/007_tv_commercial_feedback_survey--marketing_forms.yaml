@@ -1,208 +1,131 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: tv_commercial_feedback_survey
+    title: TV Commercial Feedback Survey
     pages:
     - id: 1
-      name: viewer_insights
-      label: Viewer Insights
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate the commercial overall, from 1 (strongly disliked) to 5 (loved it).
+      type: select_one
+      options:
+      - 1 - Strongly disliked
+      - 2 - Disliked
+      - 3 - Neutral
+      - 4 - Liked
+      - 5 - Loved it
+      required: true
     - id: 2
-      name: advertisement_effectiveness
-      label: Advertisement Effectiveness
-      hint: null
+      name: ad_effectiveness
+      label: Interest in the Product
+      hint: After watching, would you be interested in learning more about the product?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 3
+      name: memorability
+      label: Memorability
+      hint: How well do you remember the commercial?
+      type: select_one
+      options:
+      - Very memorable
+      - Somewhat memorable
+      - Not memorable
+      - I do not remember it
+      required: false
+    - id: 4
+      name: message_clarity
+      label: Message Clarity
+      hint: Was it clear what the commercial was advertising?
+      type: select_one
+      options:
+      - Very clear
+      - Somewhat clear
+      - Confusing
+      - I was not sure what it was advertising
+      required: false
+    - id: 5
+      name: call_to_action
+      label: Would You Take Action
+      hint: Did the commercial make you want to visit the website, make a purchase, or share it?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Maybe
+      required: false
+    - id: 6
+      name: watched_repeatedly
+      label: Seen Before
+      hint: Have you seen this commercial more than once?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 3
-      name: future_marketing_strategies
-      label: Future Marketing Strategies
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: age_group
+      label: Age Group
+      hint: Select the age range that includes you.
+      type: select_one
       options:
-      - Good
-      - Fair
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 or older
       required: false
-    - id: 4
-      name: feedback
-      label: Feedback
-      hint: null
+    - id: 8
+      name: gender
+      label: Gender
+      hint: Optional - used only to understand audience reach.
+      type: select_one
+      options:
+      - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
+      required: false
+    - id: 9
+      name: location
+      label: City and State
+      hint: Optional - helps us see which regions the commercial reached.
       type: text
       options: []
       required: false
-    - id: 5
-      name: commercial_rating
-      label: Commercial Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: watched
-      label: Watched
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: age
-      label: Age
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: time_spent_watching
-      label: Time Spent Watching
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: commercial_time
-      label: Commercial Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 10
-      name: watched_before
-      label: Watched Before
-      hint: null
-      type: date
+      name: liked_most
+      label: What You Liked Most
+      hint: What stood out to you - the message, the music, the humor, or the visuals?
+      type: text
       options: []
       required: false
     - id: 11
-      name: watched_again
-      label: Watched Again
-      hint: null
-      type: date
+      name: suggested_improvements
+      label: Suggested Improvements
+      hint: What could make this commercial better?
+      type: text
       options: []
       required: false
     - id: 12
-      name: watched_again_before
-      label: Watched Again Before
-      hint: null
-      type: date
+      name: additional_feedback
+      label: Additional Feedback
+      hint: Any other thoughts about the commercial.
+      type: text
       options: []
-      required: false
-    - id: 13
-      name: watched_again_count
-      label: Watched Again Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: watched_again_time
-      label: Watched Again Time
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: commercial_again
-      label: Commercial Again
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: gender
-      label: Gender
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: location
-      label: Location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: watched_commercial
-      label: Watched Commercial
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: commercial_type
-      label: Commercial Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: feedback_important
-      label: Feedback Important
-      hint: null
-      type: select_multiple
-      options:
-      - Very Important
-      - Not Important
-      required: false
-    - id: 21
-      name: age_group
-      label: Age Group
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: age_group_category
-      label: Age Group Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: commercial_length
-      label: Commercial Length
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: time_watched
-      label: Time Watched
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: watched_commercial
-      label: Watched Commercial
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

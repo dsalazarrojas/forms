@@ -1,76 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: reasons_for_choosing_accounting_services
+    title: Why Clients Choose Our Accounting Services
     pages:
     - id: 1
-      name: client_perspective
-      label: Client Perspective
-      hint: null
+      name: client_name
+      label: Your Full Name
+      hint: Name of the person completing this form
       type: text
       options: []
       required: true
     - id: 2
-      name: service_selection
-      label: What services do you require?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: client_email
+      label: Your Email
+      hint: Where we can follow up if you request it
+      type: email
+      options: []
       required: true
     - id: 3
-      name: service_level
-      label: What level of service do you require?
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: true
+      name: business_type
+      label: Business Type or Industry
+      hint: e.g., Retail, Construction, Freelance, Nonprofit
+      type: text
+      options: []
+      required: false
     - id: 4
-      name: communication_frequency
-      label: How often do you prefer to communicate with us?
-      hint: null
-      type: select_one
+      name: services_of_interest
+      label: Which Services Interest You?
+      hint: Select all that apply
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Bookkeeping
+      - Tax Preparation and Filing
+      - Payroll Services
+      - Financial Statements and Reporting
+      - Business Advisory and Planning
+      - Audit Support
       required: true
     - id: 5
-      name: communication_method
-      label: How do you prefer to communicate with us?
-      hint: null
+      name: primary_reason
+      label: Primary Reason for Choosing Us
+      hint: What mattered most in your decision
+      type: select_one
+      options:
+      - Reputation and Referrals
+      - Range of Services Offered
+      - Transparent Fees
+      - Responsiveness and Communication
+      - Industry Expertise
+      - Convenience and Location
+      - Recommended by Another Professional
+      required: true
+    - id: 6
+      name: service_level
+      label: Level of Service You Expect
+      hint: Choose the ongoing support level you prefer
+      type: select_one
+      options:
+      - Full Service — we handle everything
+      - Collaborative — we handle filings, you handle day-to-day
+      - Advisory Only — guidance when you need it
+      required: true
+    - id: 7
+      name: communication_preference
+      label: How Do You Prefer to Communicate?
+      hint: Select all methods you are comfortable with
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: service_frequency
-      label: How often do you require our services?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: communication_frequency_2
-      label: How often do you prefer to communicate with us?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      - Email
+      - Phone Call
+      - Video Meeting
+      - In-Person Meeting
+      - Messaging App
       required: false
     - id: 8
-      name: communication_method_2
-      label: How do you prefer to communicate with us?
-      hint: null
-      type: select_multiple
+      name: communication_frequency
+      label: How Often Do You Want Updates?
+      hint: Choose your preferred cadence
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Weekly
+      - Monthly
+      - Quarterly
+      - As Needed Only
+      required: false
+    - id: 9
+      name: additional_reason
+      label: Anything Else That Influenced Your Choice?
+      hint: Optional — share any other detail that mattered
+      type: text
+      options: []
       required: false

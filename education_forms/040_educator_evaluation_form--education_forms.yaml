@@ -4,177 +4,97 @@ inputSchema:
     title: Educator Evaluation Form
     pages:
     - id: 1
-      name: educator_evaluation_form_1
-      label: teacher_name
-      hint: null
+      name: educator_name
+      label: Educator Name
+      hint: Enter the name of the educator being evaluated.
       type: text
       options: []
       required: true
     - id: 2
-      name: educator_evaluation_form_2
-      label: teacher_title
-      hint: null
+      name: educator_role
+      label: Educator Role
+      hint: Enter the educator's title or role, such as classroom teacher or subject specialist.
       type: text
       options: []
       required: true
     - id: 3
-      name: educator_evaluation_form_3
-      label: prophets_name
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Enter your name as the person completing this evaluation.
       type: text
       options: []
       required: true
     - id: 4
-      name: rating_1
-      label: knowledge
-      hint: null
-      type: number
+      name: subject_taught
+      label: Subject or Course Taught
+      hint: Enter the subject or course the educator teaches.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: rating_2
-      label: application
-      hint: null
+      name: knowledge_rating
+      label: Subject Knowledge Rating
+      hint: Rate the educator's knowledge of their subject from 1 (poor) to 10 (excellent).
       type: number
       options: []
       required: true
     - id: 6
-      name: rating_3
-      label: classroom_management
-      hint: null
+      name: teaching_application_rating
+      label: Teaching Application Rating
+      hint: Rate the educator's use of effective teaching methods from 1 (poor) to 10 (excellent).
       type: number
       options: []
       required: true
     - id: 7
-      name: feedback
-      label: comments
-      hint: null
-      type: note
+      name: classroom_management_rating
+      label: Classroom Management Rating
+      hint: Rate the educator's classroom management skills from 1 (poor) to 10 (excellent).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: rating_4
-      label: overall
-      hint: null
+      name: engagement_rating
+      label: Student Engagement Rating
+      hint: Rate how well the educator engages students from 1 (poor) to 10 (excellent).
       type: number
       options: []
       required: true
     - id: 9
-      name: rating_5
-      label: recommendation
-      hint: null
+      name: communication_rating
+      label: Communication Rating
+      hint: Rate the educator's communication with students, families, and colleagues from 1 (poor) to 10 (excellent).
       type: number
       options: []
       required: true
     - id: 10
-      name: rating_6
-      label: feedback
-      hint: null
+      name: overall_rating
+      label: Overall Performance Rating
+      hint: Rate the educator's overall performance from 1 (poor) to 10 (excellent).
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: strengths
+      label: Strengths
+      hint: Describe the educator's notable strengths observed during this evaluation period.
       type: note
       options: []
       required: false
-    - id: 11
-      name: rating_7
-      label: rating
-      hint: null
-      type: number
-      options: []
-      required: true
     - id: 12
-      name: rating_8
-      label: rating_1
-      hint: null
-      type: number
+      name: areas_for_growth
+      label: Areas for Growth
+      hint: Describe areas where the educator could improve, with specific suggestions where possible.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 13
-      name: rating_9
-      label: rating_2
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: rating_10
-      label: rating_3
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 15
-      name: rating_11
-      label: rating_4
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 16
-      name: rating_12
-      label: rating_5
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: rating_13
-      label: rating_6
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: rating_7
-      label: rating_7
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: rating_8
-      label: rating_8
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: rating_9
-      label: rating_9
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: rating_10
-      label: rating_10
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: rating_11
-      label: rating_11
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: rating_12
-      label: rating_12
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: rating_13
-      label: rating_13
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: rating_14
-      label: rating_14
-      hint: null
-      type: number
-      options: []
+      name: recommendation
+      label: Recommendation
+      hint: Select your overall recommendation for this educator.
+      type: select_one
+      options:
+      - Strongly recommend
+      - Recommend
+      - Recommend with reservations
+      - Do not recommend
       required: true

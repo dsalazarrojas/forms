@@ -1,52 +1,35 @@
-# videoconferencing_product_survey - Help Guide
+# Video Conferencing Product Usage Survey - Help Guide
+
 ## Purpose
-This form is designed to collect information about your experiences and preferences regarding video conferencing products. It will help us understand how you use these products and what features are important to you.
+
+This survey collects how people currently use video conferencing tools so the team can decide which features to prioritize or which product to adopt. It asks how often respondents join video calls, what they use them for, and how long typical sessions last. Answers are used for product evaluation and are not tied to individual identities unless the respondent adds details.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
 
-1. Start by reviewing the introduction page, which provides context for the form.
-2. For each question, read the provided text carefully and choose the answer that best fits your experience.
-3. If you're unsure about a question, don't hesitate to ask for clarification.
-4. Take your time to answer each question thoughtfully.
+To complete this form, follow these steps:
+
+1.  Read the "Introduction" note for a quick overview of the survey.
+2.  In "How often do you use video conferencing?", choose the option that best matches your usage.
+3.  In "What do you use video conferencing for?", select every purpose that applies to you.
+4.  Estimate the length of a typical call in "How long is a typical session?".
+5.  In "Which video conferencing products have you used?", select all products you have tried.
+6.  Choose the product you use most often in "Which product do you use most often?" and rate it in "How satisfied are you with your main product?".
+7.  Optionally list the features that matter most to you and add any other feedback.
 
 ## Field-by-Field Explanation
-### 1. Introduction
-* This page provides an introduction to the form and its purpose.
 
-### 2. Video conferencing frequency
-* **Videoconferencing frequency**: This question asks about how often you use video conferencing products. Please select all that apply from the options.
-	+ Option 1: Rarely
-	+ Option 2: Occasionally
-	+ Option 3: Frequently
+* **Introduction** (Note): A section header explaining the survey and its expected length.
+* **How often do you use video conferencing?** (Select One): How regularly you join video calls — rarely, occasionally, frequently, or daily.
+* **What do you use video conferencing for?** (Select Multiple): All the ways you use video calls, such as team meetings, training, interviews, or client calls.
+* **How long is a typical session?** (Select One): Your estimate of the usual length of your video calls.
+* **Which video conferencing products have you used?** (Select Multiple): Optional — all the products you have tried, from Zoom to other tools.
+* **Which product do you use most often?** (Select One): The product you use most frequently.
+* **How satisfied are you with your main product?** (Select One): Your overall satisfaction rating for that product.
+* **What features matter most to you?** (Text): Optional — the features you cannot work without or wish existed.
+* **Anything else?** (Text): Optional — additional feedback.
 
-### 3. Video conferencing uses
-* **Videoconferencing uses**: This question asks about the types of video conferencing you've used. Please select all that apply from the options.
-	+ Option 1: Meetings
-	+ Option 2: Training
-	+ Option 3: Other (please specify)
+## Before Publishing
 
-### 4. Video conferencing frequency of use
-* **Videoconferencing frequency of use**: This question asks about how often you use a video conferencing product. Please select from the options.
-	+ Option 1: Less than 1 hour
-	+ Option 2: 1-2 hours
-	+ Option 3: More than 2 hours
-
-### 5. Video conferencing product uses
-* **Videoconferencing product uses**: This question asks about the specific video conferencing products you've used. Please select all that apply from the options.
-	+ Option 1: Product A
-	+ Option 2: Product B
-	+ Option 3: Other (please specify)
-
-### 6. Video conferencing uses frequency
-* **Videoconferencing uses frequency**: This question asks about how often you use specific video conferencing products. Please select from the options.
-	+ Option 1: Less than 1 hour
-	+ Option 2: 1-2 hours
-	+ Option 3: More than 2 hours
-
-### 7-25. (These questions are similar to 4, 5, and 6 and are repeated with minor variations.)
-
-### Tips
-- Take your time to answer each question thoughtfully.
-- If you're unsure about a question, don't hesitate to ask for clarification.
-- Please provide honest and accurate answers to help us better understand your experiences and preferences.
+* The product lists in "Which video conferencing products have you used?" and "Which product do you use most often?" must stay in sync — if you edit one, update the other so respondents can compare the same set.
+* Do not claim the survey is representative or statistically valid; it is an internal usage snapshot. Add a response volume goal if you want to report percentages.
+* If the survey is anonymous, do not add fields that collect names or company email addresses without updating the privacy note to respondents.

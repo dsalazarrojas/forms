@@ -1,93 +1,51 @@
 # Birth Photography Contract Form - Help Guide
 ## Purpose
-This form is a standard contract for birth photography services, outlining the terms and conditions for both the photographer and the client.
+This form records a birth photography agreement between a photographer and a client, covering service details, deliverables, fees, payment schedule, photo usage rights, privacy, and cancellation terms. It is used before the birth so both parties have a written record of what is included, what it costs, and how the photos may be used. It is not a substitute for independent legal advice on the photographer's specific terms.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in your contact information as the photographer (fields 3-7).
-2. Fill in your contact information as the client (fields 9-12).
-3. Specify the service details, including the expected birth date, location, and duration (fields 14-16).
-4. Choose the deliverables and payment options (fields 20-23 and 25-30).
-5. Agree to the terms and conditions, including photo rights, usage, and confidentiality (fields 34-36 and 38-39).
+1. Fill in the photographer's details first, then the client's details.
+2. Describe the service: expected birth date, location, on-call duration, and any included pre- or post-birth sessions.
+3. Set the deliverables: how many photos, the delivery timeline, formats, and retouching level.
+4. Enter the fees, deposit, balance due date, payment methods, and cancellation policy.
+5. Agree to the photo usage rights, privacy terms, and the contract agreement, then date the contract.
 
 ## Field-by-Field Explanation
 
-* **-- Birth Photography Contract --**:
-	+ This is a section header for the introduction to the contract.
-* **Please review and complete this contract**:
-	+ This is a note section that serves as an introduction to the contract.
-* **-- Photographer Information --**:
-	+ This section is for the photographer to fill in their contact information.
-* **Photographer Full Name** (field 4):
-	+ This is the full name of the photographer.
-* **Photographer Business Name** (field 5):
-	+ This is the name of the photographer's business or studio.
-* **Photographer Email** (field 6):
-	+ This is the email address of the photographer.
-* **Photographer Phone** (field 7):
-	+ This is the phone number of the photographer.
-* **-- Client Information --**:
-	+ This section is for the client to fill in their contact information.
-* **Client Full Name** (field 9):
-	+ This is the full name of the client (parent or guardian).
-* **Client Email** (field 10):
-	+ This is the email address of the client.
-* **Client Phone** (field 11):
-	+ This is the phone number of the client.
-* **Client Address** (field 12):
-	+ This is the street address of the client.
-* **-- Service Details --**:
-	+ This section is for the client to specify the service details.
-* **Expected Birth/Service Date** (field 14):
-	+ This is the estimated due date for the photography service.
-* **Birth Location** (field 15):
-	+ This is where the birth will take place (hospital, birth center, or home).
-* **Photographer Service Duration** (field 16):
-	+ This is the time frame for the photographer's service.
-* **Included Pre-Birth Sessions** (field 17):
-	+ This is the number of prenatal shoots included in the contract.
-* **Included Post-Birth Sessions** (field 18):
-	+ This is the number of postpartum shoots included in the contract.
-* **-- Deliverables --**:
-	+ This section is for the client to choose the deliverables.
-* **Estimated Number of Final Photos** (field 20):
-	+ This is the approximate number of photos to be delivered.
-* **Timeline for Edited Photos Delivery** (field 21):
-	+ This is when the edited photos will be ready for delivery.
-* **Photo Delivery Format** (field 22):
-	+ This is how the photos will be delivered (digital files, USB drive, album, etc.).
-* **Level of Retouching Included** (field 23):
-	+ This is the level of editing included in the contract.
-* **-- Fees and Payment --**:
-	+ This section is for the client to review and agree to the payment terms.
-* **Session Fee** (field 25):
-	+ This is the cost for the photography service.
-* **Additional Charges** (field 26):
-	+ This is for any additional charges (travel, prints, etc.).
-* **Total Contract Fee** (field 27):
-	+ This is the sum of all fees.
-* **Deposit Required** (field 28):
-	+ This is the amount due to secure the date.
-* **Deposit Due Date** (field 29):
-	+ This is when the deposit is due.
-* **Balance Due Date** (field 30):
-	+ This is when the final payment is due.
-* **Accepted Payment Methods** (field 31):
-	+ This is how payment can be made (check, credit card, etc.).
-* **Cancellation Policy** (field 32):
-	+ This is the policy for cancellation of the contract.
-* **-- Photo Rights and Usage --**:
-	+ This section is for the client to agree to the photo rights and usage.
-* **Client Rights to Photos** (field 34):
-	+ This is what the client can do with the photos.
-* **Photographer Rights to Use Photos** (field 35):
-	+ This is what the photographer can do with the photos.
-* **Privacy and Confidentiality Agreement** (field 36):
-	+ This is the agreement to keep the photos confidential.
-* **Backup Photographer Provided** (field 38):
-	+ This is whether a backup photographer will be provided in case of emergency.
-* **I Agree to the Terms of this Contract** (field 39):
-	+ This is the final agreement to the terms of the contract.
-* **Contract Date** (field 40):
-	+ This is the date the contract is signed.
+* **Photographer Full Name** (text, required): The photographer's legal name.
+* **Business Name** (text, required): The studio or business name on the contract.
+* **Photographer Email** (email, required): The photographer's contact email.
+* **Photographer Phone** (text, required): The photographer's contact phone number.
+* **Client Full Name** (text, required): The parent or guardian signing the contract.
+* **Client Email** (email, required): The client's contact email.
+* **Client Phone** (text, required): The client's contact phone number.
+* **Client Address** (text, required): The client's street address for billing and correspondence.
+* **Expected Birth/Service Date** (date, required): The estimated due date — used to schedule on-call availability, not an exact commitment.
+* **Birth Location** (text, required): Hospital, birth center, or home birth location.
+* **Photographer Service Duration** (text, required): How long the photographer is on call (e.g. "4 hours from first call").
+* **Included Pre-Birth Sessions** (number, optional): Number of prenatal shoots included.
+* **Included Post-Birth Sessions** (number, optional): Number of postpartum shoots included.
+* **Estimated Number of Final Photos** (number, required): Approximate number of edited photos the client can expect.
+* **Timeline for Edited Photos Delivery** (text, required): When the edited photos will be ready (e.g. "6 weeks after birth").
+* **Photo Delivery Format** (select_multiple, required): Digital Files, USB Drive, Photo Album, Prints, Online Gallery, or Backup Drive.
+* **Level of Retouching Included** (text, required): What editing is included, e.g. "basic color correction" versus "extensive retouching".
+* **Session Fee** (number, required): The base photography fee.
+* **Additional Charges** (text, optional): Travel, prints, albums, or other add-on costs.
+* **Total Contract Fee** (number, required): The total of all fees in the contract.
+* **Deposit Required** (number, required): Amount due to secure the date.
+* **Deposit Due Date** (date, required): When the deposit is due.
+* **Balance Due Date** (date, required): When the remaining balance is due.
+* **Accepted Payment Methods** (text, required): Check, credit card, bank transfer, etc.
+* **Cancellation Policy** (text, required): What happens if the birth happens early, the client cancels, or the photographer misses the birth.
+* **Client Rights to Photos** (select_one, required): Full Ownership and Rights, Personal Use Only, Limited Sharing Rights, or Other.
+* **Photographer Rights to Use Photos** (select_one, required): No Use Without Permission, Limited Portfolio Use, Social Media and Marketing Use, or Full Use With Watermark.
+* **Privacy and Confidentiality Agreement** (select_one, required): Whether photos stay confidential if requested: Yes, I Agree, No, or With Conditions.
+* **Backup Photographer Provided** (select_one, required): Whether a backup is provided in case of emergency: Yes, Provided, No, or Upon Request.
+* **I Agree to the Terms of this Contract** (select_one, required): Both parties must select I Agree for the contract to be valid.
+* **Contract Date** (date, required): The date the contract is signed.
+
+## Before publishing
+
+- **Not legal advice:** this form captures the agreement but does not guarantee the contract is enforceable. Have a qualified professional review the cancellation policy, deposit terms, and liability clauses before using it with real clients, and adapt it to your local jurisdiction.
+- **Birth photography is time-sensitive:** confirm the on-call window, backup-photographer plan, and cancellation terms match what you actually promise — a birth can happen weeks early or miss the window entirely, and the contract should say clearly what happens in each case.
+- **Consent to share:** photographing a birth involves highly sensitive and private moments. Make the privacy and confidentiality options prominent, and do not assume a "no response" counts as consent to publish or market photos.
+- **Fee clarity:** verify the total contract fee matches the session fee plus any additional charges, and that deposit and balance due dates are realistic for your payment process.

@@ -1,114 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: marketing_statement_of_work
+    title: Marketing Statement of Work
     pages:
     - id: 1
       name: project_details
-      label: Project Details
-      hint: null
+      label: Project Title and Summary
+      hint: Enter a concise project title and 1-2 sentence summary of what will be
+        delivered
       type: text
       options: []
       required: true
     - id: 2
       name: project_scope
       label: Project Scope
-      hint: null
-      type: text
+      hint: Describe objectives, boundaries, and what is explicitly out of scope
+      type: note
       options: []
       required: true
     - id: 3
       name: deliverables
       label: Deliverables
-      hint: null
+      hint: Select all tangible outputs this engagement will produce
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Campaign Strategy
+      - Brand / Creative Assets
+      - Content Production
+      - Media Planning and Buying
+      - Analytics and Reporting
+      - Event or Activation Support
+      - Other
       required: true
     - id: 4
       name: timeline
       label: Timeline
-      hint: null
+      hint: Enter the expected start and end dates for the work
       type: date
       options: []
       required: true
     - id: 5
       name: budget
-      label: Budget
-      hint: null
+      label: Approved Budget
+      hint: Enter the total approved budget for this statement of work
       type: number
       options: []
       required: true
     - id: 6
       name: team_lead
       label: Team Lead
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      hint: Enter the name of the person accountable for delivery
+      type: text
+      options: []
       required: true
     - id: 7
       name: project_manager
       label: Project Manager
-      hint: null
+      hint: Enter the project manager coordinating day-to-day execution
       type: text
       options: []
       required: false
     - id: 8
       name: marketing_manager
       label: Marketing Manager
-      hint: null
+      hint: Enter the marketing lead who will approve creative and messaging
       type: text
       options: []
       required: false
     - id: 9
       name: sales_manager
       label: Sales Manager
-      hint: null
+      hint: Enter the sales lead who will align on go-to-market handoff
       type: text
       options: []
       required: false
     - id: 10
       name: customer
-      label: Customer
-      hint: null
+      label: Client / Customer Name
+      hint: Enter the client organization or contact name
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: customer_email
-      label: Customer Email
-      hint: null
+      label: Client Email
+      hint: Enter the primary client contact email for approvals
       type: email
       options: []
       required: true
     - id: 12
       name: customer_phone
-      label: Customer Phone
-      hint: null
+      label: Client Phone
+      hint: Enter the client contact phone number
       type: text
       options: []
       required: false
     - id: 13
       name: project_manager_email
       label: Project Manager Email
-      hint: null
+      hint: Enter the project manager email for status updates
       type: email
       options: []
       required: false
     - id: 14
       name: project_manager_phone
       label: Project Manager Phone
-      hint: null
+      hint: Enter the project manager phone number
       type: text
       options: []
       required: false
     - id: 15
       name: project_status
       label: Project Status
-      hint: null
-      type: text
-      options: []
+      hint: Select the current stage of this statement of work
+      type: select_one
+      options:
+      - Draft
+      - Under Review
+      - Approved
+      - In Progress
+      - Completed
       required: false

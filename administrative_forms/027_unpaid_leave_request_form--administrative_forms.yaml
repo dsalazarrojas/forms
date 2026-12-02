@@ -1,94 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: unpaid leave request form
+    title: Unpaid Leave Request Form
     pages:
     - id: 1
       name: employee_name
       label: Employee Name
-      hint: Please enter your name
+      hint: Your full name as in HR records
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: employee_id
       label: Employee ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: start_date
-      label: Start Date
-      hint: The date you want to start on
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: end_date
-      label: End Date
-      hint: The date you want to end on
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: reason_for_leave
-      label: Reason for Leave
-      hint: Please provide the reason for your request
+      hint: As shown on your badge or payslip
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Team or department you work in
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: manager_name
+      label: Manager Name
+      hint: Direct supervisor who will review this request
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: manager_email
+      label: Manager Email
+      hint: Work email of your manager for approval routing
+      type: email
       options: []
       required: false
     - id: 6
-      name: leave_type
-      label: Leave Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: start_date
+      label: Leave Start Date
+      hint: First day of requested unpaid leave
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: manager_approval
-      label: Manager Approval
-      hint: null
-      type: select_multiple
-      options:
-      - Option 4
-      - Option 5
-      required: false
+      name: end_date
+      label: Leave End Date
+      hint: Last day of requested unpaid leave (inclusive)
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: manager_name
-      label: Manager Name
-      hint: null
-      type: text
+      name: total_days
+      label: Total Working Days Requested
+      hint: Number of workdays, excluding weekends and holidays
+      type: number
       options: []
       required: false
     - id: 9
-      name: department_name
-      label: Department Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: leave_reason
+      label: Reason for Leave
+      hint: Brief, factual reason (no medical details needed here)
+      type: select_one
+      options:
+      - Personal / Family Matter
+      - Education / Training
+      - Medical (Self)
+      - Care for Family Member
+      - Other
+      required: true
     - id: 10
-      name: department_manager_name
-      label: Department Manager Name
-      hint: null
+      name: reason_details
+      label: Additional Details
+      hint: Provide context your manager needs; keep health details minimal
       type: text
       options: []
       required: false
     - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: coverage_plan
+      label: Work Coverage Plan
+      hint: How your duties will be covered or handed over
+      type: text
       options: []
       required: false
     - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: contact_during_leave
+      label: Contact During Leave
+      hint: Phone or email where you can be reached if needed (optional)
+      type: text
       options: []
       required: false
+    - id: 13
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm you understand unpaid leave terms
+      type: select_one
+      options:
+      - I understand this leave is unpaid and subject to approval per company policy
+      - I have questions and will discuss with HR before approval
+      required: true

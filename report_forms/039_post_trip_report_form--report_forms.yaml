@@ -1,88 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: post_trip_report_form
+    title: Post-Trip Report Form
     pages:
     - id: 1
-      name: form_title
-      label: Post Trip Report Form
-      hint: null
+      name: report_title
+      label: Report Title
+      hint: Give this post-trip report a short, descriptive title so it is easy to identify later (for example, "Vendor Visit - Spring Expo").
       type: text
       options: []
       required: false
     - id: 2
       name: trip_supervisor
-      label: trip_supervisor
-      hint: null
+      label: Trip Supervisor
+      hint: Select the supervisor who approved the trip or who will review this report.
       type: select_one
       options:
-      - John Doe
-      - Jane Doe
-      - Bob Smith
+      - Maria Rodriguez
+      - James Chen
+      - Aisha Patel
       required: true
     - id: 3
       name: trip_dates
-      label: Trip Dates
-      hint: null
+      label: Trip Departure Date
+      hint: Select the date the trip began.
       type: date
       options: []
       required: false
     - id: 4
       name: travel_destination
       label: Travel Destination
-      hint: null
+      hint: Enter the city and state or country you traveled to.
       type: text
       options: []
       required: false
     - id: 5
       name: travel_reason
       label: Travel Reason
-      hint: null
+      hint: Briefly describe the business purpose of the trip.
       type: text
       options: []
       required: false
     - id: 6
       name: travel_cost
       label: Travel Cost
-      hint: null
+      hint: Enter the total trip cost in your local currency, using numbers only (for example, 450.00).
       type: number
       options: []
       required: false
     - id: 7
       name: travel_duration
-      label: Travel Duration
-      hint: null
+      label: Travel Duration (Days)
+      hint: Enter the length of the trip in days (for example, 3).
       type: number
       options: []
       required: false
     - id: 8
       name: travel_notes
       label: Travel Notes
-      hint: null
-      type: note
+      hint: Add extra details such as clients or vendors visited, outcomes, and any expenses that need reimbursement.
+      type: text
       options: []
       required: false
     - id: 9
       name: form_comments
-      label: Form Comments
-      hint: null
+      label: Additional Comments
+      hint: Use this space for any other comments about the trip or this report.
       type: text
       options: []
       required: false
     - id: 10
       name: form_submitted_by
       label: Form Submitted By
-      hint: null
-      type: select_multiple
-      options:
-      - John Doe
-      - Jane Doe
-      - Bob Smith
+      hint: Enter the full name of the person submitting this report.
+      type: text
+      options: []
       required: true
     - id: 11
       name: form_submitted_date
       label: Form Submitted Date
-      hint: null
+      hint: Select the date this report is submitted.
       type: date
       options: []
       required: false

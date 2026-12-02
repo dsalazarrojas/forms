@@ -1,72 +1,79 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: data_privacy_agreement_for_groups
+    title: Group Data Privacy Agreement Form
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: group_name
+      label: Group or Organization Name
+      hint: Enter the full name of the group agreeing to these privacy terms.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: data_handling
-      label: Data Handling
-      hint: null
+      name: representative_name
+      label: Representative Full Name
+      hint: Enter the name of the person signing on behalf of the group.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: data_protection
-      label: Data Protection
-      hint: null
-      type: text
+      name: representative_email
+      label: Representative Email
+      hint: Enter an email where privacy notices can be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: representative_role
+      label: Representative Role or Title
+      hint: Enter your role in the group, for example coordinator or president.
       type: text
       options: []
       required: false
     - id: 5
-      name: agreement_terms
-      label: Agreement Terms
-      hint: null
+      name: data_collected
+      label: Types of Personal Data Collected
+      hint: Briefly describe what personal data the group collects from members.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: review
-      label: Review
-      hint: null
+      name: data_purpose
+      label: Purpose of Data Use
+      hint: Explain why the group needs this data and how it will be used.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: signature
-      label: Signature
-      hint: null
+      name: data_protection_measures
+      label: Data Protection Measures
+      hint: Describe how the group will store and protect data, such as access controls or retention limits.
       type: text
       options: []
       required: false
     - id: 8
-      name: review2
-      label: Review 2
-      hint: null
-      type: text
+      name: sharing_policy
+      label: Data Sharing Policy
+      hint: State whether data will be shared outside the group and with whom.
+      type: select_one
+      options:
+      - No sharing outside the group
+      - Shared only with named service providers
+      - Shared with consent for each case
+      required: true
+    - id: 9
+      name: agreement_date
+      label: Agreement Date
+      hint: Select the date this agreement is signed.
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 10
+      name: agreement_acknowledgement
+      label: Agreement Acknowledgement
+      hint: Confirm you have read and agree to these data privacy terms on behalf of the group.
+      type: select_one
+      options:
+      - I have read and agree to these terms on behalf of the group
+      required: true

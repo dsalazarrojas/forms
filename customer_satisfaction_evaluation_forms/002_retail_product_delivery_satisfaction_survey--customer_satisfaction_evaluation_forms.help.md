@@ -1,31 +1,32 @@
-# retail_product_delivery_satisfaction_survey - Help Guide
+# Retail Product Delivery Satisfaction Survey - Help Guide
 
 ## Purpose
-This form is designed to gather feedback from customers about their experience with a retail product, specifically regarding delivery experience, product quality, and other related aspects.
+
+Customers who recently received a retail delivery fill out this survey to rate how the experience went. It covers whether the order arrived on time and undamaged, how the product itself holds up, whether the price felt fair, and how well we communicated along the way. The operations team reviews every response weekly and routes complaints to the right department.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Please answer the questions honestly and to the best of your ability.
-2. Select the options that best describe your experience with the product and delivery.
+1. Rate each aspect of your experience using the scales provided; most questions take a single click.
+2. Use the open comment box to tell us anything the ratings miss, especially if something arrived damaged or late.
+3. Submitting takes under three minutes and you do not need to include your name.
 
 ## Field-by-Field Explanation
 
-* **How was your delivery experience** (`delivery_experience`, `note`, required: false): This field is for you to describe your overall experience with the delivery process. Please provide any comments or details about your experience in this field.
-* **What was the quality of the product** (`product_quality`, `number`, required: false): This field is to rate the quality of the product you received. Please select the number that best describes your level of satisfaction with the product's quality.
-* **How satisfied are you with the product** (`product_satisfaction`, `select_one`, required: false): This field is for you to rate your level of satisfaction with the product. Please select one of the options: Very Satisfied, Somewhat Satisfied, Neutral, Somewhat Dissatisfied, or Very Dissatisfied.
-* **How fast was the delivery speed** (`delivery_speed`, `time`, required: false): This field is to rate the speed of the delivery. Please select the option that best describes your experience with the delivery speed.
-* **How clear were our communication** (`communication`, `select_multiple`, required: false): This field is for you to rate the clarity of our communication. Please select one or more of the options: Very Clear, Somewhat Clear, Neutral, Somewhat Unclear, or Not Clear.
-* **How reasonable was the price** (`product_price`, `number`, required: false): This field is for you to rate the reasonableness of the product price. Please select the number that best describes your level of satisfaction with the price.
-* **How fast was the delivery** (`delivery_punctuality`, `select_one`, required: false): This field is to rate the punctuality of the delivery. Please select one of the options: On Time, Late, or Not on Time.
-* **How reliable is the product** (`product_reliability`, `select_multiple`, required: false): This field is for you to rate the reliability of the product. Please select one or more of the options: Very Reliable, Somewhat Reliable, Neutral, Somewhat Unreliable, or Not Reliable.
-* **How often did we contact you** (`communication_frequency`, `select_multiple`, required: false): This field is to rate the frequency of our communication with you. Please select one or more of the options: Very Often, Somewhat Often, Neutral, Somewhat Not Often, or Not Often.
-* **What was the quality of the product after using it** (`product_quality_complaints`, `select_multiple`, required: false): This field is for you to rate the quality of the product after using it. Please select one or more of the options: No Complaints, Some Complaints, or Many Complaints.
-* **How fast was the delivery after using the product** (`delivery_speed_complaints`, `select_one`, required: false): This field is to rate the speed of the delivery after using the product. Please select one of the options: On Time, Late, or Not on Time.
+* **Overall Delivery Experience**: Open comment box for anything about the delivery worth sharing, good or bad.
+* **Product Quality Rating**: Rate quality from 1 (poor) to 5 (excellent).
+* **Overall Product Satisfaction**: From Very Satisfied to Very Dissatisfied, your verdict on the product as a whole.
+* **Delivery Speed**: Whether delivery was faster than expected, about what you expected, or slower than expected.
+* **Communication Clarity**: How clear our order updates and notifications were, from Very Clear to Not Clear.
+* **Price Fairness**: Rate value for money from 1 (poor value) to 5 (excellent value).
+* **On-Time Arrival**: Whether the order arrived On Time or Late, based on the promised window.
+* **Product Reliability**: How the product has performed since you started using it, from Very Reliable to Not Reliable.
+* **Update Frequency**: Whether we contacted you too often, about right, or too little during fulfillment.
+* **Problems Since Purchase**: Whether you have had no problems, minor issues, or major issues with the product since receiving it.
+* **Order Condition on Arrival**: Whether everything arrived complete and undamaged, or what went wrong.
 
-## Tips
+## Before Publishing
 
-* Please answer the questions honestly and to the best of your ability.
-* If you have any additional comments or feedback, feel free to use the "How was your delivery experience" field to provide more details.
-* Your feedback is valuable to us, and we appreciate your time in completing this form.
+- Decide and state whether responses are anonymous; this template collects no name or order number, so you cannot follow up on individual complaints unless you ask for contact details.
+- Send the survey within a few days of delivery while the experience is fresh; older surveys get lower response rates and vaguer answers.
+- Set up an internal path for damage and missing-item reports before launch, and never promise refunds or replacements in the survey itself.
+- If you change carriers or delivery regions, review the questions so they still match what customers actually experience.

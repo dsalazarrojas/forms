@@ -1,41 +1,46 @@
-# photography_session_booking_contract_form - Help Guide
+# Photography Session Booking Contract - Help Guide
+
 ## Purpose
-This form is designed to facilitate the booking of photography sessions between photographers and their clients. It collects the necessary information for both parties to establish contact and schedule the session.
+This form is used by a photographer to formalize a paid photography session before it takes place. Clients complete it with their contact details, the date and time of the shoot, the location, and the package they booked, while the photographer records the assigned photographer and any session-specific notes. The form doubles as the booking record and the terms the client agrees to, so both parties start from the same understanding of what is scheduled and what is expected.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter your details in the first section, "Enter Your Details".
-2. Provide the date and time of the photography session in the "Date And Time" field.
-3. Specify the location of the session in the "Location" field.
-4. Enter your photographer details in the "Photographer Details" field.
-5. You can add any contract details or notes in the "Contract" field.
-6. Enter your client's details in the "Client Details" field.
-7. Read and agree to the "Terms And Conditions" in the "Terms And Conditions" field (though this field is intended for the photographer to provide, it's a good idea for the client to be aware of the terms).
+1. Enter the client's full name, email address, and phone number.
+2. Pick the session date and start time.
+3. Provide the location where the session will take place.
+4. Enter the name of the photographer assigned to the session.
+5. Select the package type booked for the session.
+6. Add any notes or special requests in the Session Notes field.
+7. Read the Terms And Conditions and confirm your agreement before submitting.
 
 ## Field-by-Field Explanation
-### Enter Your Details
-- **Enter Your Details** (text, required/optional): Enter your name, email, and any other relevant contact information.
+### Client Full Name
+- **Client Full Name** (text, required): Enter the full legal name of the person booking the session. This is who the contract and invoice are issued to.
+- **Client Email** (email, required): Enter the address where the confirmation and invoice should be sent. Double-check it for typos so you don't miss the booking.
+- **Client Phone Number** (text, optional): Provide a direct number in case the photographer needs to reach you about timing or location on the day.
 
-### Date And Time
-- **Date And Time** (text, required/optional): Provide the date and time of the photography session, including the start and end times.
+### Session Date
+- **Session Date** (date, required): Select the calendar day your photography session is scheduled for.
+- **Session Start Time** (time, required): Indicate the time the session should begin. If the session runs for a fixed duration, that will be confirmed in your notes or contract.
 
-### Location
-- **Location** (text, required/optional): Specify the location where the photography session will take place.
+### Session Location
+- **Session Location** (text, required): Enter the full address or venue name where the session will take place, so the photographer knows where to meet you.
 
-### Photographer Details
-- **Photographer Details** (text, required/optional): Enter your name, contact information, and any other details you'd like to share with the client.
+### Photographer Name
+- **Photographer Name** (text, required): Enter the name of the photographer who will be handling the session, so the booking is assigned to the right person.
 
-### Contract
-- **Contract** (note, required/optional): Add any contract details or notes that need to be discussed between you and the client. This can be used to outline expectations, payment terms, or other important information.
+### Package Type
+- **Package Type** (select, required): Select the package you booked. Options are Portrait Session, Family Session, Wedding Session, or Event Session. Choose the one that matches what you agreed to.
 
-### Client Details
-- **Client Details** (text, required/optional): Enter your client's name, contact information, and any other relevant details.
+### Session Notes
+- **Session Notes** (text, optional): Use this field for any special requests, specific shot ideas, wardrobe notes, or anything else the photographer should know before the session.
 
 ### Terms And Conditions
-- **Terms And Conditions** (note, required/optional): This field is intended to be used by the photographer to provide the terms of the contract. The client should review and agree to these terms before the session. While optional for the client, it's essential for the photographer to document these terms.
+- **Terms And Conditions** (note, required): Read the booking terms and cancellation policy shown here and confirm you agree. This documents that both parties understand the payment, rescheduling, and cancellation expectations for this session.
 
-Tips:
-- Make sure to provide accurate and clear information to avoid miscommunication.
-- Use this form as a starting point for further discussion and agreement with your client.
-- Review and agree to the terms and conditions before proceeding.
+## Before Publishing
+- This form captures personal contact details and acts as a booking contract, so confirm your studio's actual cancellation, rescheduling, and payment terms are written into the Terms And Conditions note before you publish it. Do not leave placeholder wording in that field.
+- If you collect the client's name and contact information for the session itself, let them know how the data will be used and how long you will keep it; photography businesses commonly keep client records for follow-up marketing, which should be disclosed.
+- Because this is a contract, avoid presenting it as legal advice. If your studio needs enforceable terms, have the language reviewed by someone qualified to do so for your jurisdiction.
+- Verify that the Package Type options match the packages you actually offer, and update the required field settings if you want to make the phone number or session notes mandatory for your workflow.

@@ -1,86 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: demo_submission_form
+    title: Product Demo Request Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, so we address the invitation correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Work Email Address
+      hint: Where we send your confirmation, calendar invite, and demo link.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional; useful as a backup if the video connection fails on the day.
       type: text
       options: []
       required: false
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: company
+      label: Company Name
+      hint: The business you represent, so we tailor examples to your world.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: category
+      label: Your Business Category
+      hint: Select every category that fits; demos work best when examples match your industry.
+      type: select_multiple
+      options:
+      - Retail or e-commerce
+      - Professional services
+      - Food and hospitality
+      - Technology or software
+      - Manufacturing or trades
+      - Other
       required: false
     - id: 7
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: assigned_tool
+      label: Preferred Demo Format
+      hint: How you would like to see the product demonstrated.
+      type: select_one
+      options:
+      - Live video walkthrough
+      - Pre-recorded video link
+      - In-person demonstration
+      required: true
     - id: 8
-      name: message
-      label: Message
-      hint: null
-      type: text
+      name: date
+      label: Preferred Demo Date
+      hint: Your ideal day for the session; we confirm within one business day.
+      type: date
       options: []
       required: true
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: true
-    - id: 10
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - entrepreneur forms
-      - other
-      required: false
-    - id: 11
-      name: category_option
-      label: Category Option
-      hint: null
-      type: text
+      name: time
+      label: Preferred Time
+      hint: Your preferred start time, including your time zone if you are outside ours.
+      type: time
       options: []
       required: false
+    - id: 10
+      name: message
+      label: What Should the Demo Focus On?
+      hint: The tasks, problems, or features you most want to see, plus team size if relevant.
+      type: text
+      options: []
+      required: true

@@ -1,51 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: salon_client_survey
+    title: Salon Client Satisfaction Survey
     pages:
     - id: 1
       name: overall_satisfaction
       label: Overall Satisfaction
-      hint: null
+      hint: Rate your overall experience with us today on a scale of 1 (very dissatisfied) to 10 (very satisfied).
       type: number
       options: []
-      required: false
+      required: true
     - id: 2
-      name: services_rating
-      label: Services
-      hint: null
+      name: services_received
+      label: Services Received
+      hint: Select every service you received during this visit. Choose all that apply.
       type: select_multiple
       options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
+      - Haircut
+      - Styling
+      - Color
+      - Manicure
+      - Pedicure
+      - Facial
+      - Massage
+      - Waxing
+      - Other
       required: false
     - id: 3
+      name: likelihood_to_recommend
+      label: Likelihood to Recommend
+      hint: How likely are you to recommend our salon to a friend or family member?
+      type: select_one
+      options:
+      - Extremely likely
+      - Somewhat likely
+      - Neutral
+      - Somewhat unlikely
+      - Extremely unlikely
+      required: true
+    - id: 4
       name: comments
       label: Comments
-      hint: null
+      hint: Share any additional feedback about your visit, your stylist, or how we could improve.
       type: note
-      options: []
-      required: false
-    - id: 4
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
       options: []
       required: false
     - id: 5
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Only provide this if you would like us to call you about a follow-up or a future appointment.
+      type: text
       options: []
       required: false
     - id: 6
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: email_address
+      label: Email Address
+      hint: Optional. Only provide this if you would like to receive offers or updates from us.
+      type: email
       options: []
       required: false

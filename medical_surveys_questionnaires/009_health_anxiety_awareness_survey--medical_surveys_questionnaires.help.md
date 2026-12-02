@@ -1,125 +1,30 @@
-# health_anxiety_awareness_survey - Help Guide
+# Health Anxiety Awareness Survey - Help Guide
 ## Purpose
-This form is designed to assess your health anxiety level, identify your coping strategies, and provide insight into your mental health experiences and resources. It is intended to be a comprehensive tool for individuals seeking to better understand their mental well-being and identify areas for improvement.
+This survey collects self-reported information about how people experience worry about their health, so that an awareness or research team can better understand common concerns, coping strategies, and support needs. Anyone who experiences health-related worry can fill it out, and responses are anonymous unless the respondent chooses to share more. It collects a self-rated measure of how much health worry affects daily life, the worries people experience, the coping strategies and support they use, and their experience with professional support.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Review each question carefully and answer honestly.
-2. Select all that apply for multiple-choice questions.
-3. Provide detailed answers for text fields.
-4. Ensure all required fields are filled out.
+To complete this form, follow these steps:
+1. Read each question and answer honestly - there are no right or wrong answers.
+2. Select all options that apply for the multi-select questions.
+3. Rate your experience on the 1 to 5 scale based on how health worry affects your daily life.
+4. Fill in the optional text questions only if you are comfortable doing so.
+5. Review your answers before submitting. You can skip optional questions without affecting the survey.
 
 ## Field-by-Field Explanation
-### Survey Background (id: 1)
-* **Survey Background**: This is a text field where you can briefly describe the context of your mental health experiences.
-### Health-related Worries (id: 2)
-* **Health-related Worries**: Please select all that apply from the options:
-	+ Anxiety
-	+ Depression
-	+ Insomnia
-	+ Other (please specify)
-### Coping Strategies (id: 3)
-* **Coping Strategies**: This is a text field where you can describe the strategies you use to manage your mental health.
-### Health Experiences (id: 4)
-* **Health Experiences**: This is a text field where you can describe your mental health experiences.
-### Healthcare Support (id: 5)
-* **Healthcare Support**: Please select all that apply from the options:
-	+ Family and Friends
-	+ Health Professional
-	+ Online Resources
-	+ Other (please specify)
-### Wellness Activities (id: 6)
-* **Wellness Activities**: This is a text field where you can describe any wellness activities you participate in.
-### Mental Health Providers (id: 7)
-* **Mental Health Providers**: Please select all that apply from the options:
-	+ In-person
-	+ Online
-	+ Other (please specify)
-### Additional Comments (id: 8)
-* **Additional Comments**: This is a text field where you can provide any additional comments or information.
-### Health Anxiety Level (id: 9)
-* **Health Anxiety Level**: Please select a number from 1-5 to indicate your current level of anxiety.
-### Health Caregiver Support (id: 10)
-* **Health Caregiver Support**: Please select all that apply from the options:
-	+ Family
-	+ Friends
-	+ Mental Health Professional
-	+ Other (please specify)
-### Health Coping Strategies (id: 11)
-* **Health Coping Strategies**: Please select all that apply from the options:
-	+ Mindfulness/Meditation
-	+ Deep Breathing
-	+ Journaling/Writing
-	+ Exercise
-	+ Other (please specify)
-### Mental Health Resources (id: 12)
-* **Mental Health Resources**: This is a text field where you can describe any mental health resources you use.
-### Mental Health Caregiver (id: 13)
-* **Mental Health Caregiver**: Please select all that apply from the options:
-	+ Family
-	+ Friends
-	+ Mental Health Professional
-	+ Other (please specify)
-### Mental Health Support (id: 14)
-* **Mental Health Support**: Please select all that apply from the options:
-	+ Support Group
-	+ Online Support Group
-	+ One-on-One Therapy
-	+ Other (please specify)
-### Mental Health Professional (id: 15)
-* **Mental Health Professional**: Please select all that apply from the options:
-	+ Psychologist
-	+ Therapist
-	+ Counselor
-	+ Other (please specify)
-### Mental Health Specialties (id: 16)
-* **Mental Health Specialties**: Please select all that apply from the options:
-	+ Anxiety
-	+ Depression
-	+ Trauma
-	+ Other (please specify)
-### Anxiety Experiences (id: 17)
-* **Anxiety Experiences**: This is a text field where you can describe any anxiety experiences you have had.
-### Anxiety Causes (id: 18)
-* **Anxiety Causes**: This is a text field where you can describe any causes of your anxiety.
-### Healthcare Caregiver (id: 19)
-* **Healthcare Caregiver**: Please select all that apply from the options:
-	+ Family
-	+ Friends
-	+ Mental Health Professional
-	+ Other (please specify)
-### Anxiety Treatment (id: 20)
-* **Anxiety Treatment**: Please select all that apply from the options:
-	+ Cognitive-behavioral Therapy
-	+ Medication
-	+ Other (please specify)
-### Health Care (id: 21)
-* **Health Care**: Please select all that apply from the options:
-	+ Primary care provider
-	+ Specialist
-	+ Other (please specify)
-### Mental Health Professionals (id: 22)
-* **Mental Health Professionals**: Please select all that apply from the options:
-	+ Psychologist
-	+ Therapist
-	+ Counselor
-	+ Other (please specify)
-### Mental Health Treatment (id: 23)
-* **Mental Health Treatment**: Please select all that apply from the options:
-	+ Cognitive-behavioral Therapy
-	+ Medication
-	+ Other (please specify)
-### Healthcare Support Systems (id: 24)
-* **Healthcare Support Systems**: Please select all that apply from the options:
-	+ Support Group
-	+ Online Support Group
-	+ One-on-One Therapy
-	+ Other (please specify)
-### Mental Health Resources (id: 25)
-* **Mental Health Resources**: This is a text field where you can describe any mental health resources you use.
 
-### Tips
-* Take your time and answer honestly.
-* If you're unsure about any question, please ask for help.
-* This form is intended to be a helpful tool for your mental health journey, not a replacement for professional advice. If you're experiencing severe mental health issues, please reach out to a mental health professional for support.
+* **Reason for Taking This Survey** (`Reason for Taking This Survey`, `text`, optional): What led you to complete this survey. Share as much or as little as you like.
+* **Which Health-Related Worries Do You Experience?** (`Which Health-Related Worries Do You Experience?`, `select_multiple`, required): The worries that best describe your experience, such as worrying about symptoms, test results, or a family member's health.
+* **How Often Do You Worry About Your Health?** (`How Often Do You Worry About Your Health?`, `select_one`, required): How frequently health-related worries come up, from Rarely to Almost always.
+* **How Much Does Health Worry Affect Your Daily Life?** (`How Much Does Health Worry Affect Your Daily Life?`, `select_one`, required): A 1 to 5 self-rating, where 1 means it rarely affects your day and 5 means it affects you almost every day.
+* **Which Coping Strategies Do You Use?** (`Which Coping Strategies Do You Use?`, `select_multiple`, required): The strategies you find helpful, such as mindfulness, deep breathing, journaling, or exercise.
+* **Who Do You Turn To for Support?** (`Who Do You Turn To for Support?`, `select_multiple`, required): The people or resources you find helpful, including family, friends, professionals, or online communities.
+* **Have You Sought Professional Support for Health Worry?** (`Have You Sought Professional Support for Health Worry?`, `select_one`, required): Whether you are currently receiving, have received, or would like professional support.
+* **Types of Support You Have Used** (`Types of Support You Have Used`, `select_multiple`, optional): The types of professional support you have tried, such as therapy, medication, counseling, or a support group.
+* **Wellness Activities You Find Helpful** (`Wellness Activities You Find Helpful`, `text`, optional): Activities or habits that help you manage worry about your health.
+* **What Triggers Health Worry for You?** (`What Triggers Health Worry for You?`, `text`, optional): Situations or thoughts that tend to bring up health-related worry.
+* **Additional Comments** (`Additional Comments`, `text`, optional): Anything else you would like to share about your experience or the survey itself.
+
+Tips: Answer only what you feel comfortable sharing - optional questions can be left blank. If completing this survey becomes distressing, you are welcome to stop at any time and step away. Your responses are your own, and this survey is not a test you can pass or fail.
+
+## Before publishing
+This is an awareness survey, not a diagnostic or screening tool: its results do not measure, diagnose, or treat any medical condition, so avoid describing it as a health assessment or claiming that scores indicate a condition. Do not collect more identifying information than the survey needs, keep responses confidential, and be transparent with participants about how the data will be used and stored. If this survey is open to the general public, include a note directing anyone in distress to professional support or a local crisis line, rather than relying on the survey itself to provide help. If responses are part of a research study, confirm with the appropriate ethics or institutional review process before launching, and describe any limits on anonymity in your privacy notice.

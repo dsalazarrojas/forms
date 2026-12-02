@@ -1,60 +1,36 @@
-# university_faculty_performance_feedback_form - Help Guide
+# University Faculty Performance Feedback - Help Guide
+
 ## Purpose
-This form is designed to gather feedback and ratings from students about their instructors' performance in a university setting.
+
+This form collects structured performance feedback on a university instructor for a specific course and term. Students, peer faculty, or administrators use it to rate overall teaching, teaching effectiveness, and engagement, and to leave written feedback. The ratings and comments give the department a consistent, comparable record to support teaching review conversations.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Enter the instructors' name in the "Instructors Name" field.
-2. Enter the course name in the "Course Name" field.
-3. Enter the term abbreviation in the "Term Abbreviation" field.
-4. Select the academic program from the options provided in the "Academic Program" field.
-5. Enter the department name in the "Department Name" field.
-6. Rate the instructor's performance by selecting the desired rating in the "Rating" field.
-7. Select the degree of teaching effectiveness in the "Teaching Effectiveness" field.
-8. Choose the engagement level of the instructor in the "Engagement Level" field.
-9. Provide any additional feedback in the "Student Feedback" field.
-10. Enter any additional comments in the "Additional Comments" field (if applicable).
-11. Enter your name and title as the evaluator in the "Faculty Evaluation Form Submitter" field.
-12. Choose the evaluation date from the date picker in the "Evaluation Date" field.
-13. Choose the evaluation time from the time picker in the "Evaluation Time" field.
-14. Enter the university ID in the "University ID" field.
-15. Enter the assigned tool name in the "Assigned Tool" field.
-16. Enter the output filename in the "Output Filename" field.
-17. Enter the form version in the "Form Version" field.
-18. Select the category in the "Category" field.
-19. Enter a brief description of the form in the "Description" field.
-20. Enter the form ID in the "Form ID" field.
-21. Enter the form title in the "Form Title" field.
-22. Enter the assigned tool name in the "Assigned Tool Name" field.
-23. Enter the output file in the "Output File" field.
-24. Enter the output filename in the "Output Filename" field.
-25. Enter the assigned tool ID in the "Assigned Tool ID" field.
+1. Enter the **Instructor Name**, **Course Name**, **Academic Program**, and **Term** for the course being reviewed. All are required.
+2. Rate the instructor's **Overall Rating**: Excellent, Good, Fair, or Needs Improvement.
+3. Choose the **Teaching Effectiveness** option that best fits: Highly Effective, Moderately Effective, or Minimally Effective.
+4. Select the **Engagement Level** you observed: High, Medium, or Low.
+5. Write your **Student Feedback** — what the instructor did well and where there is room to improve.
+6. Add optional **Additional Comments** if you have anything else to share.
+7. Tell us your **Your Role** (Student, Peer Faculty, or Administrator) so results can be read in context.
+8. Set the **Evaluation Date** and submit.
 
 ## Field-by-Field Explanation
 
-* **Instructors Name (1)**: Enter the name of the instructor being evaluated.
-* **Course Name (2)**: Enter the name of the course being evaluated.
-* **Term Abbreviation (3)**: Enter the abbreviation of the term the course is being taken.
-* **Academic Program (4)**: Select the academic program of the course.
-* **Department Name (5)**: Enter the name of the department offering the course.
-* **Rating (6)**: Rate the instructor's performance as Excellent, Good, Fair, or Needs Improvement.
-* **Teaching Effectiveness (7)**: Select how effective the instructor is in teaching, as Highly Effective, Moderately Effective, or Minimally Effective.
-* **Engagement Level (8)**: Choose the level of engagement of the instructor, as High, Medium, or Low.
-* **Student Feedback (9)**: Provide any additional feedback about the instructor.
-* **Additional Comments (10)**: Provide any additional comments about the instructor (if applicable).
-* **Faculty Evaluation Form Submitter (11)**: Enter your name and title as the evaluator.
-* **Evaluation Date (12)**: Choose the date of the evaluation.
-* **Evaluation Time (13)**: Choose the time of the evaluation.
-* **University ID (14)**: Enter the ID of the university being evaluated.
-* **Assigned Tool (15)**: Enter the name of the tool assigned to the instructor.
-* **Output Filename (16)**: Enter the filename of the output file.
-* **Form Version (17)**: Enter the version of the form being used.
-* **Category (18)**: Select the category of the form.
-* **Description (19)**: Enter a brief description of the form.
-* **Form ID (20)**: Enter the ID of the form.
-* **Form Title (21)**: Enter the title of the form.
-* **Assigned Tool Name (22)**: Enter the name of the assigned tool.
-* **Output File (23)**: Enter the output file.
-* **Output Filename (24)**: Enter the filename of the output file.
-* **Assigned Tool ID (25)**: Enter the ID of the assigned tool.
+* **Instructor Name** (`instructor_name`): The instructor being evaluated. Required.
+* **Course Name** (`course_name`): The course this evaluation refers to. Required.
+* **Academic Program** (`academic_program`): The program the course belongs to. Required.
+* **Term** (`term`): Which term the course took place in, for example Fall 2025. Required.
+* **Overall Rating** (`instructor_rating`): Excellent, Good, Fair, or Needs Improvement. Required.
+* **Teaching Effectiveness** (`teaching_effectiveness`): One option only — Highly, Moderately, or Minimally Effective. Required.
+* **Engagement Level** (`engagement_level`): High, Medium, or Low. Required.
+* **Student Feedback** (`student_feedback`): What the instructor did well and where there is room to improve. Required.
+* **Additional Comments** (`additional_comments`): Optional — anything else you would like to share.
+* **Your Role** (`evaluator_role`): Student, Peer Faculty, or Administrator. Required.
+* **Evaluation Date** (`evaluation_date`): The date the evaluation is submitted. Required.
+
+## Before Publishing
+
+If students complete these forms, decide whether responses should be anonymous and tell them so, and keep ratings out of view of the instructor until the review cycle closes. Confirm with your department whether these evaluations feed into promotion or tenure decisions, and only present them as an official performance record if your institution's policy says they are. Adjust the rating scale and role options to match how your department actually runs reviews, and remove any field that will not be read. Check your institution's data-retention rules before keeping submissions for longer than the review cycle.

@@ -1,201 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: Marketing Agents Registration Form
+    title: Marketing Agent Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: A working email address we can use to reach you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: The best phone number to reach you, if needed.
       type: text
       options: []
       required: false
     - id: 5
       name: agency_name
       label: Agency Name
-      hint: null
+      hint: The name of the marketing agency you work for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: address
-      label: Address
-      hint: null
+      name: position
+      label: Position At The Agency
+      hint: Your role at the agency, for example account manager or creative lead.
       type: text
       options: []
       required: false
     - id: 7
-      name: city
-      label: City
-      hint: null
+      name: address
+      label: Work Address
+      hint: Your agency's work address, if you want it on your profile.
       type: text
       options: []
       required: false
     - id: 8
-      name: state
-      label: State
-      hint: null
-      type: select_one
-      options:
-      - New York
-      - California
-      - Florida
-      required: false
-    - id: 9
-      name: country
-      label: Country
-      hint: null
-      type: select_multiple
-      options:
-      - USA
-      - Canada
-      required: false
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: city
+      label: City
+      hint: The city where you work.
+      type: text
       options: []
       required: false
-    - id: 11
-      name: agent_status
-      label: Agent Status
-      hint: null
+    - id: 9
+      name: state
+      label: State Or Province
+      hint: The state or province where you work.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: country
+      label: Country
+      hint: Select the country where you are based.
       type: select_one
       options:
-      - active
-      - inactive
+      - United States
+      - Canada
+      - Other
+      required: true
+    - id: 11
+      name: years_of_experience
+      label: Years Of Marketing Experience
+      hint: Select how long you have worked in marketing.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1 to 3 years
+      - 4 to 7 years
+      - 8 years or more
       required: false
     - id: 12
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
+      name: specialties
+      label: Marketing Specialties
+      hint: Select all areas of marketing you specialize in.
+      type: select_multiple
       options:
-      - chatjimmy
+      - Digital Marketing
+      - Social Media
+      - Content Marketing
+      - SEO
+      - Email Marketing
+      - Branding
+      - Event Marketing
       - Other
       required: false
     - id: 13
-      name: assigned_agent
-      label: Assigned Agent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: created_at
-      label: Created
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: updated_at
-      label: Updated
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: created_by
-      label: Created By
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know about your registration.
       type: text
-      options: []
-      required: false
-    - id: 17
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
-      required: false
-    - id: 21
-      name: active_status
-      label: Active Status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
-      required: false
-    - id: 22
-      name: inactive_status
-      label: Inactive Status
-      hint: null
-      type: select_one
-      options:
-      - inactive
-      - active
-      required: false
-    - id: 23
-      name: active_status_0
-      label: Active Status 0
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
-      required: false
-    - id: 24
-      name: inactive_status_0
-      label: Inactive Status 0
-      hint: null
-      type: select_one
-      options:
-      - inactive
-      - active
-      required: false
-    - id: 25
-      name: created_at_time
-      label: Created At Time
-      hint: null
-      type: time
       options: []
       required: false

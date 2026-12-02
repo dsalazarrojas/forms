@@ -1,210 +1,157 @@
 inputSchema:
   type: object
   properties:
-    title: grade_level_review_quiz
+    title: Grade Level Review Quiz
     pages:
     - id: 1
       name: grade_level
       label: Grade Level
-      hint: null
+      hint: Select the grade this review quiz targets.
+      type: select_one
+      options:
+      - Pre-K
+      - Kindergarten
+      - Grade 1
+      - Grade 2
+      - Grade 3
+      - Grade 4
+      - Grade 5
+      - Grade 6
+      - Grade 7
+      - Grade 8
+      - Grade 9
+      - Grade 10
+      - Grade 11
+      - Grade 12
+      required: true
+    - id: 2
+      name: subject
+      label: Subject
+      hint: Enter the subject the quiz reviews, e.g. Math, Science, or English.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: quiz_title
+      label: Quiz Title
+      hint: Give this review quiz a short, recognizable name.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: quiz_description
+      label: Quiz Description
+      hint: Add a brief note about the quiz's content or purpose.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: assessment_type
+      label: Assessment Type
+      hint: Choose the kind of assessment this quiz counts as.
+      type: select_one
+      options:
+      - Practice Quiz
+      - Unit Test
+      - Midterm Exam
+      - Final Exam
+      - Formative Check
+      required: false
+    - id: 6
+      name: question_type
+      label: Question Types
+      hint: Select all question formats used on this quiz.
+      type: select_multiple
+      options:
+      - Multiple Choice
+      - True/False
+      - Fill in the Blank
+      - Short Answer
+      - Essay
+      required: false
+    - id: 7
+      name: quiz_duration
+      label: Quiz Duration (Minutes)
+      hint: Enter how many minutes students have to complete the quiz.
       type: number
       options: []
       required: false
-    - id: 2
-      name: review_quiz
-      label: Review Quiz
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: assessment_type
-      label: Assessment Type
-      hint: Select one
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: question_type
-      label: Question Type
-      hint: Select multiple
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: quiz_duration
-      label: Quiz Duration
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: subject
-      label: Subject
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 8
-      name: end_date
-      label: End Date
-      hint: null
+      name: start_date
+      label: Quiz Start Date
+      hint: Enter the first day the quiz is available to students.
       type: date
       options: []
       required: false
     - id: 9
-      name: quiz_title
-      label: Quiz Title
-      hint: null
-      type: text
+      name: end_date
+      label: Quiz End Date
+      hint: Enter the last day the quiz can be completed.
+      type: date
       options: []
       required: false
     - id: 10
       name: assessment_frequency
       label: Assessment Frequency
-      hint: Select multiple
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: question_weightage
-      label: Question Weightage
-      hint: Select one
+      hint: Choose how often this quiz is given.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Once
+      - Weekly
+      - Monthly
+      - Per Unit
+      - Per Quarter
+      required: false
+    - id: 11
+      name: question_number
+      label: Question Number
+      hint: Enter the quiz question this record refers to, e.g. Q1 or 1-10 for a range.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: student_name
-      label: Student Name
-      hint: null
-      type: text
+      name: question_weightage
+      label: Question Weightage
+      hint: Enter the percentage this question counts toward the quiz score, e.g. 10.
+      type: number
       options: []
       required: false
     - id: 13
-      name: grade_level_weightage
-      label: Grade Level Weightage
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: question_number
-      label: Question Number
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter the student whose result you are recording.
       type: text
       options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 14
       name: student_grade_level
       label: Student Grade Level
-      hint: Select one
+      hint: Select the student's current grade.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Pre-K
+      - Kindergarten
+      - Grade 1
+      - Grade 2
+      - Grade 3
+      - Grade 4
+      - Grade 5
+      - Grade 6
+      - Grade 7
+      - Grade 8
+      - Grade 9
+      - Grade 10
+      - Grade 11
+      - Grade 12
       required: false
-    - id: 16
-      name: grade_level
-      label: Grade Level
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
+    - id: 15
       name: student_performance
       label: Student Performance
-      hint: null
-      type: select_multiple
+      hint: Choose how well the student did on this quiz.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: quiz_description
-      label: Quiz Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: student_performance2
-      label: Student Performance 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: performance_level
-      label: Performance Level
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: student_performance3
-      label: Student Performance 3
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: grade_level2
-      label: Grade Level 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: quiz_duration2
-      label: Quiz Duration 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: student_name2
-      label: Student Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: student_performance4
-      label: Student Performance 4
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Excellent
+      - Good
+      - Satisfactory
+      - Needs Improvement
       required: false

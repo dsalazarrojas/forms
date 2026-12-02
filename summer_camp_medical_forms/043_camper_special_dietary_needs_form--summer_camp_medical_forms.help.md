@@ -48,3 +48,11 @@ The Camper Special Dietary Needs Form is used to gather essential information ab
 * **Date Signed** (`35`, `date`, `required`): Enter the date you signed the form.
 
 Please review the form carefully and ensure all required fields are completed before submitting it to us. If you have any questions or concerns, don't hesitate to contact us.
+
+## Before Publishing
+
+* **This form is a communication tool, not medical advice**: The allergy severity, medication, and medical-condition answers are provided by parents, not by a clinician. Do not present this form as a medical evaluation, allergy diagnosis, or substitute for the camp's own medical screening and physician clearance process.
+* **Anaphylaxis answers require a human follow-up**: If a parent marks a Severe or Life-threatening allergy, or states an EpiPen will be provided, a staff member should confirm the plan with the parent by phone before camp starts — the form alone is not enough to guarantee safety.
+* **Health information is sensitive**: The form collects allergy, medication, and medical-condition details about a child. Restrict these answers to the kitchen and medical staff who need them, store them securely, and check your local rules (such as GDPR or HIPAA-style obligations) before accepting submissions.
+* **Make the cross-contamination commitment realistic**: The cross-contamination field asks for a strict-avoidance level. Only offer this option if your kitchen can actually guarantee a separate prep surface and clean-down procedure for that camper.
+* **Confirm who the signature belongs to**: The Parent or Guardian Signature field is signed by the parent or guardian, not the camper. Keep that field visible and mandatory before a minor's dietary plan is acted on.

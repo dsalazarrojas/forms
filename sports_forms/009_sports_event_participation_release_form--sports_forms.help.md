@@ -1,31 +1,34 @@
-# sports_event_participation_release_form - Help Guide
-## Purpose
+# Sports Event Participation Release Form - Help Guide
 
-The "sports_event_participation_release_form" is a form designed to capture information from participants in a sports event. This form is used to gather essential details about the participant, including their name, contact information, medical history, and emergency contact details. The form's primary purpose is to ensure that participants are aware of and acknowledge any risks associated with the event and to provide critical contact information in case of an emergency.
+## Purpose
+This form collects the details event organizers need to register a participant in a sports event and to contact them or their emergency contact on the day. It is filled out by the participant or, for participants under 18, by a parent or legal guardian. The form gathers contact information, relevant medical conditions, an emergency contact, and an acknowledgement that sports participation carries inherent risk.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. **Enter your name**: Type your full name in the "participant_name" field.
-2. **Provide contact information**: Enter your email address and phone number in the "participant_phone" and "participant_email" fields, respectively.
-3. **Enter date of birth**: Enter your date of birth in the "participant_dob" field in the format MM/DD/YY.
-4. **Enter address**: Enter your address in the "participant_address" field.
-5. **Enter medical information**: If you have any medical conditions that may affect your participation in the event, enter that information in the "participant_medical" field.
-6. **Acknowledge risks**: Read and acknowledge any risks associated with the event by checking the box next to "risk_acknowledgement".
-7. **Select emergency contact**: Choose how you are related to the emergency contact person from the dropdown menu next to "emergency_contact_relationship".
-8. **Enter emergency contact information**: Enter the name, address, phone number, and email of the emergency contact person in the "emergency_contact_info" field.
+1. **Complete the participant details first**, including date of birth, so event staff can verify eligibility and age groups.
+2. **List any medical conditions that matter on the day** — allergies, asthma, medications, or a recent injury. This is used by event staff, not shared broadly.
+3. **Provide an emergency contact** who can be reached during the event and give a phone number, not just a name.
+4. **Read the risk acknowledgement before agreeing.** Selecting "Yes, I agree" confirms you understand that participation involves risk and that you will follow safety rules.
 
 ## Field-by-Field Explanation
 
-* **participant_name** (`participant_name`, text, required: false): Enter your full name.
-* **parent_or_guardian** (`parent_or_guardian`, text, required: false): Enter the name of your parent or guardian if you are a minor.
-* **emergency_contact** (`emergency_contact`, text, required: false): Enter the name of the emergency contact person.
-* **date_of_birth** (`participant_dob`, date, required: false): Enter your date of birth in MM/DD/YY format.
-* **participant_address** (`participant_address`, text, required: false): Enter your address.
-* **participant_email** (`participant_email`, email, required: false): Enter your email address.
-* **participant_phone** (`participant_phone`, text, required: false): Enter your phone number.
-* **participant_medical** (`participant_medical`, text, required: false): If you have any medical conditions, enter them here.
-* **risk_acknowledgement** (`risk_acknowledgement`, note, required: false): Check the box to acknowledge any risks associated with the event.
-* **emergency_contact_relationship** (`emergency_contact_relationship`, select_one, required: true): Choose how you are related to the emergency contact person.
-* **emergency_contact_info** (`emergency_contact_info`, text, required: false): Enter the emergency contact person's name, address, phone number, and email.
+* **Participant's Full Name** (text, required): The participant's name as it should appear on event records.
+* **Participant's Date of Birth** (date, required): Used to confirm age eligibility and age group.
+* **Parent or Guardian** (text, optional): Required when the participant is under 18 — the adult giving consent should provide their full name here.
+* **Participant's Address** (text, optional): Home address, including city and state.
+* **Participant's Email** (email, optional): Where the participant can be reached with event updates.
+* **Participant's Phone Number** (text, optional): A number where the participant can be reached on the day.
+* **Medical Conditions or Allergies** (text, optional): Medical conditions, allergies, or medications event staff should know about to keep the participant safe.
+* **Emergency Contact Name** (text, required): Who to contact if there is an emergency during the event.
+* **Emergency Contact Relationship** (select, required): How the emergency contact is related to the participant.
+* **Emergency Contact Phone Number** (text, required): A number where the emergency contact is reachable during the event.
+* **Risk Acknowledgement** (note): A summary of the inherent risks of sports participation.
+* **I Have Read and Understand the Risk Acknowledgement** (select, required): Your explicit confirmation that you accept the risk statement.
+
+## Tips
+* Double-check the emergency contact phone number — it is what staff will use if something happens.
+* If the participant is a minor, the parent or guardian should fill out this form themselves.
+* Keep the medical conditions field practical: you do not need a full medical history, only what staff must know to respond safely.
+
+## Before publishing
+This form records personal, medical, and emergency-contact information, so keep submissions private and share details only with staff who need them. The risk acknowledgement is an internal participation note, not a substitute for a legally reviewed waiver — if your event needs an enforceable release of liability, have one drafted or reviewed by a lawyer. For participants under 18, the parent or guardian must complete and agree to the form; do not accept consent from a minor.

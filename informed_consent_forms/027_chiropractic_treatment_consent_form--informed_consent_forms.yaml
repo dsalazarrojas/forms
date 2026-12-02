@@ -24,28 +24,28 @@ inputSchema:
       - id: 2
         name: patient_first_name
         label: Patient First Name
-        hint: null
+        hint: Enter the patient's legal first name.
         type: text
         options: []
         required: true
       - id: 3
         name: patient_last_name
         label: Patient Last Name
-        hint: null
+        hint: Enter the patient's legal last name.
         type: text
         options: []
         required: true
       - id: 4
         name: date_of_birth
         label: Date of Birth
-        hint: null
+        hint: Enter the patient's date of birth.
         type: date
         options: []
         required: true
       - id: 5
         name: treatment_date
         label: Date of Treatment
-        hint: null
+        hint: Enter the date of the treatment or first visit this consent covers.
         type: date
         options: []
         required: true
@@ -59,7 +59,7 @@ inputSchema:
       - id: 7
         name: understand_treatment
         label: I understand that chiropractic treatment involves manual adjustments
-        hint: null
+        hint: Confirm you understand that chiropractic treatment involves manual adjustments.
         type: select_one
         options:
           - Yes, I understand
@@ -68,7 +68,7 @@ inputSchema:
       - id: 8
         name: treatment_purpose
         label: I understand the purpose is to improve spinal function and health
-        hint: null
+        hint: Confirm you understand the stated purpose of the treatment.
         type: select_one
         options:
           - Yes, I understand
@@ -84,7 +84,7 @@ inputSchema:
       - id: 10
         name: consent_adjustments
         label: I consent to spinal adjustments
-        hint: null
+        hint: Confirm whether you consent to spinal adjustments.
         type: select_one
         options:
           - Yes, I consent
@@ -93,7 +93,7 @@ inputSchema:
       - id: 11
         name: consent_manipulation
         label: I consent to joint manipulation
-        hint: null
+        hint: Confirm whether you consent to joint manipulation.
         type: select_one
         options:
           - Yes, I consent
@@ -136,7 +136,7 @@ inputSchema:
       - id: 16
         name: understand_risks_exist
         label: I understand that all healthcare treatments carry risks
-        hint: null
+        hint: Confirm you understand that all healthcare treatments carry some risk.
         type: select_one
         options:
           - Yes, I understand
@@ -145,7 +145,7 @@ inputSchema:
       - id: 17
         name: risks_explained
         label: The potential risks have been explained to me
-        hint: null
+        hint: Indicate how fully the potential risks were explained to you.
         type: select_one
         options:
           - Yes, completely
@@ -188,7 +188,7 @@ inputSchema:
       - id: 22
         name: benefits_explained
         label: The potential benefits have been explained to me
-        hint: null
+        hint: Indicate how fully the potential benefits were explained to you.
         type: select_one
         options:
           - Yes, completely
@@ -215,7 +215,7 @@ inputSchema:
       - id: 25
         name: alternatives_explained
         label: Alternative treatments have been explained to me
-        hint: null
+        hint: Indicate how fully alternative treatments were explained to you.
         type: select_one
         options:
           - Yes, completely
@@ -265,7 +265,7 @@ inputSchema:
       - id: 31
         name: had_opportunity_to_ask
         label: I have had the opportunity to ask questions
-        hint: null
+        hint: Confirm you had the chance to ask questions before consenting.
         type: select_one
         options:
           - Yes, I asked questions
@@ -275,7 +275,7 @@ inputSchema:
       - id: 32
         name: questions_answered
         label: All my questions have been answered
-        hint: null
+        hint: Indicate whether your questions were answered.
         type: select_one
         options:
           - Yes, all answered
@@ -293,7 +293,7 @@ inputSchema:
       - id: 34
         name: consent_is_voluntary
         label: My consent is given voluntarily without coercion
-        hint: null
+        hint: Confirm your consent is given voluntarily and without pressure.
         type: select_one
         options:
           - Yes, voluntary
@@ -302,7 +302,7 @@ inputSchema:
       - id: 35
         name: read_and_understand
         label: I have read and understand this consent form
-        hint: null
+        hint: Confirm how you reviewed and understood this form.
         type: select_one
         options:
           - Yes, I read and understand
@@ -319,7 +319,7 @@ inputSchema:
       - id: 37
         name: signature_date
         label: Date of Signature
-        hint: null
+        hint: Enter the date the patient signs the form.
         type: date
         options: []
         required: true
@@ -333,14 +333,14 @@ inputSchema:
       - id: 39
         name: doctor_signature
         label: Doctor Signature
-        hint: null
+        hint: The treating clinician types their full name to confirm they explained the form.
         type: text
         options: []
         required: true
       - id: 40
         name: doctor_signature_date
         label: Doctor Signature Date
-        hint: null
+        hint: Enter the date the clinician signs the form.
         type: date
         options: []
         required: true

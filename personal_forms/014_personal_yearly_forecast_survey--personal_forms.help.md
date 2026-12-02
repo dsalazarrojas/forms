@@ -1,67 +1,48 @@
-# Personal Yearly Forecast Survey - Help Guide
+# Personal Yearly Forecast Survey — Help Guide
+
 ## Purpose
-The Personal Yearly Forecast Survey is a tool to help you reflect on your past, present, and future goals, growth, and relationships. It's designed to help you gain insights into your personal development and identify areas for improvement.
+This survey is a personal reflection tool to help you look back on the past year and plan the year ahead. It is completed by one person, usually at the start of the new year, and it gathers what went well, what was hard, and which goals, habits, and themes you want to carry forward. It is a self-assessment, not an evaluation by anyone else — the value comes from answering honestly.
 
 ## How To Complete This Form
-1. Take your time to carefully read each question and think about your responses before selecting an answer.
-2. Answer each question honestly and to the best of your ability.
-3. If you're unsure about a question, don't worry! Just do your best to respond with a thoughtful answer.
+1. Answer in one seated session, ideally when you have 10–15 quiet minutes.
+2. Every question is optional — skip any question you don't want to answer.
+3. For the multiple-choice questions you may select one or several answers, depending on the question.
+4. On free-text questions (highlight, lesson, challenge, goal) write concise sentences that will still make sense to you when you re-read them.
 
 ## Field-by-Field Explanation
 
-**Past Year Experience (1)**
-* **past_year_experience**: A space to note any significant events or experiences from the past year. This can be a good place to reflect on what worked well and what didn't.
+**About the survey (id 1):** A short intro. Nothing to fill in.
 
-**Past Year Learning (2)**
-* **past_year_learning**: A field to note any new skills or knowledge you acquired in the past year. This can be a helpful way to track your personal growth and development.
+**Past year —**
+- **How Would You Describe Your Past Year Overall?**: A single overall verdict on the year.
+- **Where Did You Learn The Most Last Year?**: Which area of life gave you the most learning.
+- **Did You Grow As A Person Last Year?**: How much personal growth you felt.
+- **Name One Highlight From The Past Year**: One proud moment.
+- **What Lesson Will You Carry Forward?**: The main takeaway you want to keep.
+- **Which Kinds Of Achievements Did You Have?**: Tick one or more categories where you achieved.
+- **How Did Your Relationships Change Last Year?**: The direction your relationships moved toward.
+- **Note On Relationships**: Anything specific worth noting about a relationship.
+- **Did You Meet The Goals You Set For Last Year?**: Yes / Mostly / No.
+- **What Was Hardest About The Past Year?**
 
-**Past Year Growth (3)**
-* **past_year_growth**: A question to reflect on whether you felt you grew or developed as a person in the past year. Select 'Yes' if you feel you progressed in your personal growth, and 'No' if you felt you didn't.
+Select all areas that felt draining or difficult.
+- **Describe Your Biggest Challenge**: Optional detail on the hardest part.
 
-**Past Year Achievements (4)**
-* **past_year_achievements**: A field to list any notable accomplishments or achievements from the past year. You can select multiple options to indicate areas where you felt accomplished.
+**Looking ahead —**
+- **What Do You Want To Work Toward In The Upcoming Year?**: Areas of life you want to improve.
+- **What Is Your Single Most Important Goal For The New Year?**: The highest-priority plan.
+- **What Can You Do In The First Month To Start It?**: First concrete 30-day step.
+- **Which Area Needs Focus In The Upcoming Year?**: The single main area of attention.
+- **What Might Stand In Your Way?**: Anticipated obstacles so your plan can prepare.
+- **What Kind Of Relationships Do You Want Next Year?**: The quality of relationships you want to build.
+- **List One New Habit You Want To Build / Reduce**: The new habit you start, and the old one you stop.
+- **How Do You Want To Grow Next Year?**: Self-development directions you'd like to build.
+- **How Will You Celebrate Your Progress?**: A way to reward yourself as you go.
+- **What Pattern Do You Expect For The Year?**: One sentence describing your predicted 'feel' for the year.
+- **Give The Year A Theme Or Word**: One word (e.g. "steady", "bolder") summarizing your outlook.
+- **Can We Keep Your Forecast On File?**: If yes, your summary is saved for future review; if no, answers are not kept.
 
-**Past Year Relationships (5)**
-* **past_year_relationships**: A note field to write about any significant relationships or interactions from the past year. This can be a good place to reflect on how you connected with others.
-
-**Past Year Goals (6)**
-* **past_year_goals**: A question to reflect on whether you met or made progress towards your goals in the past year. Select 'Yes' if you achieved your goals, and 'No' if you didn't.
-
-**Upcoming Year Goals (7)**
-* **upcoming_year_goals**: A question to reflect on your goals for the upcoming year. Select 'Yes' if you're committed to achieving these goals, and 'No' if you're unsure or haven't set goals yet.
-
-**New Year Resolution (8)**
-* **new_year_resolution**: A field to list any resolutions or commitments you're making for the upcoming year. This can be a helpful way to set intentions and track progress.
-
-**Past Year Pain Points (9)**
-* **past_year_pain_points**: A field to identify any pain points or challenges you faced in the past year. Select multiple options to indicate areas where you struggled.
-
-**Upcoming Year Focus (10)**
-* **upcoming_year_focus**: A question to reflect on where you'd like to focus your efforts in the upcoming year. Select 'Yes' if you're committed to focusing on this area, and 'No' if you're unsure or haven't decided yet.
-
-**Upcoming Year Obstacles (11)**
-* **upcoming_year_obstacles**: A field to identify any potential obstacles or challenges you anticipate facing in the upcoming year. Select multiple options to indicate areas where you might struggle.
-
-**New Year Pain Points (12)**
-* **new_year_pain_points**: A field to identify any pain points or challenges you expect to face in the upcoming year. Select multiple options to indicate areas where you might struggle.
-
-**Personal Growth (13)**
-* **personal_growth**: A question to reflect on whether you feel you're growing or developing as a person. Select 'Yes' if you feel you're progressing, and 'No' if you don't.
-
-**New Year Goals (14)**
-* **new_year_goals**: A field to list any new goals or objectives you're setting for the upcoming year. You can select multiple options to indicate areas where you'd like to focus.
-
-**Upcoming Year Focus Areas (15)**
-* **upcoming_year_focus_areas**: A field to identify areas where you'd like to focus your efforts in the upcoming year. Select multiple options to indicate where you'd like to concentrate.
-
-**New Year Focus Points (16)**
-* **new_year_focus_points**: A field to note any specific focus points or areas of focus you'd like to prioritize in the upcoming year. Select multiple options to indicate where you'd like to focus.
-
-**Relationships (17)**
-* **relationships**: A note field to write about any significant relationships or interactions you're anticipating in the upcoming year. This can be a good place to reflect on how you'd like to connect with others.
-
-**Upcoming Year Goals (24)**
-* **upcoming_year_goals**: A question to reflect on your goals for the upcoming year. Select 'Yes' if you're committed to achieving these goals, and 'No' if you're unsure or haven't set goals yet.
-
-**New Year Focus Areas (25)**
-* **new_year_focus_areas**: A field to identify areas where you'd like to focus your efforts in the upcoming year. Select multiple options to indicate where you'd like to concentrate.
+## Before Publishing
+- **Low sensitivity**: This form collects personal reflection data but nothing medical, financial, or legally binding. Tailor the reminder that people do not have to answer every question — making them all "optional" is intentional and user-friendly.
+- **Preview for tone**: Read the questions back as a survey-taker. Template questions should never feel like a personality test or a performance review; this is a personal planning tool.
+- **No forecasting promises**: Do not put wording implying that the survey "predicts" how the year will go. It creates a summary of the person's own outlook, not a forecast of events. Keep that framing weak to avoid unfounded expectations.

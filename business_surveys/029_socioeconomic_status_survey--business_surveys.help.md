@@ -1,35 +1,54 @@
-# socioeconomic_status_survey - Help Guide
+# Household Socioeconomic Status Survey — Help Guide
+
 ## Purpose
-The socioeconomic_status_survey form is designed to collect socioeconomic data about individuals or households. This data may be used for research, statistical analysis, or other business purposes.
+This survey gathers household socioeconomic information — income, household composition, employment, education, and which basic expenses feel tightest — so the sponsoring organization can understand the circumstances of the people it serves. It is intended for adult members of households participating in the organization's research panel, community programs, or customer research. Every question is optional, and several include a "Prefer not to say" choice so you can skip anything you would rather not share. Answers are combined into group-level statistics; individual responses are never published on their own.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Answer each question according to your knowledge and understanding.
-2. Fill in the required fields, denoted by asterisks (\*). If a field is optional, you can choose not to fill it in.
-3. Make sure to review your answers before submitting the form.
+1. Answer only the questions you are comfortable with — nothing here is mandatory.
+2. For income and counts, a close estimate is more useful than an exact figure you have to look up.
+3. Where a question offers "Prefer not to say," choosing it still records that the question was seen.
+4. Review your answers before submitting; you cannot edit them once the survey is returned.
 
 ## Field-by-Field Explanation
+### Annual Household Income (USD)
+Total before-tax income for everyone in your household over the last 12 months. Reported only in broad ranges during analysis, never individually.
 
-* **household_income** (number): Please enter your household's annual income. This field is optional.
-* **household_size** (number): Enter the number of people living in your household. This field is optional.
-* **occupation** (select_one): Check if anyone in your household has a job. This field is optional.
-	+ 'Yes' means that at least one person in the household has a job.
-	+ 'No' means that no one in the household has a job.
-* **education_level** (select_multiple): Indicate the level of education of the household members. This field is optional.
-	+ High: Household members have achieved a higher level of education.
-	+ Low: Household members have achieved a lower level of education.
-* **employment_status** (select_one): Check the employment status of the household members. This field is optional.
-	+ Active: At least one household member is actively employed.
-	+ Inactive: No household member is actively employed.
-* **income_frequency** (number): Please enter the frequency of income for the household. This field is optional.
-* **household_assets** (number): Enter the number of assets your household possesses. This field is optional.
-* **education_field_of_study** (text): Describe the field of education or study of the household members. This field is optional.
-* **occupation_field_of_study** (text): Describe the field of occupation or work experience of the household members. This field is optional.
-* **employment_field_of_study** (text): Describe the field of employment or work experience of the household members. This field is optional.
-* **education_level_of_education_field_of_study** (select_multiple): Indicate the level of education related to the field of education or study. This field is optional.
-	+ High: The household members have a high level of education related to the field.
-	+ Low: The household members have a low level of education related to the field.
-* **employment_status_of_employment_field_of_study** (select_one): Check the employment status related to the field of employment or work experience. This field is optional.
-	+ Active: At least one household member is actively employed in the related field.
-	+ Inactive: No household member is actively employed in the related field.
+### People in Household
+Everyone who lives in your home most of the year, counting yourself.
+
+### Main Earner Employment Status
+The work situation of whoever contributes the largest share of household income — full-time, part-time, self-employed, not currently employed, retired, or prefer not to say.
+
+### Education Levels in Household
+Select every education level completed by adults in the household; multiple selections are expected in multi-adult homes.
+
+### Income Stability Month to Month
+How predictable your household's income is between months, from Very stable to Highly unpredictable. This helps distinguish low-but-steady incomes from irregular ones.
+
+### Number of Earners
+How many household members brought in any income in the past 12 months, including part-time or seasonal work.
+
+### Dependents Under Age 18
+Children or dependents under 18 living in the household. This contextualizes income relative to household size.
+
+### Primary Occupation
+The main earner's job title or kind of work, in plain terms — for example "registered nurse" or "forklift operator."
+
+### Industry or Field of Work
+The sector the main earner works in, such as healthcare, construction, education, hospitality, or retail.
+
+### Biggest Financial Pressure
+An open-text answer describing the cost that strains your household most right now. Write as much or as little as you like.
+
+### Expenses That Are Hard to Cover
+Select any basic expenses your household struggled to pay in the last 12 months. If none apply, choose "None of these."
+
+### Confidence Covering an Unexpected Expense
+If a surprise bill of roughly $400 arrived this month, how confident are you your household could absorb it? This is a widely used financial-resilience indicator.
+
+## Before publishing
+- Every question is deliberately optional because this form collects sensitive personal and financial information. Do not mark any field required before publishing, and do not tie responses to eligibility decisions without a legal review of your jurisdiction's rules.
+- Include a short privacy notice with the invitation stating who runs the survey, why the data is being collected, how long it is kept, and who can access raw responses.
+- Report results only in aggregate with a minimum group size (a common floor is 10 responses per category) so individuals cannot be re-identified in small segments.
+- If you translate this survey, have the translation reviewed — income and expense questions are easy to misread, and bad translations skew the data.
+- This survey measures self-reported conditions only; it does not qualify respondents for any benefit, discount, or program on its own.

@@ -1,49 +1,53 @@
 inputSchema:
   type: object
   properties:
-    title: photo_calendar_submissions
+    title: Community Photo Calendar Submission
     pages:
     - id: 1
       name: upload_photo
-      label: Upload Photo
-      hint: null
+      label: Photo Link or File Name
+      hint: Paste a public link to your photo (Google Photos, Dropbox, or similar), or the file name if the calendar team asked you to send the image another way. High-resolution photos print best.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: description
-      label: description
-      hint: null
+      label: Photo Description
+      hint: In two or three sentences, tell us what the photo shows, where and when it was taken, and why it captures the spirit of our community.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: category
-      label: Category
-      hint: null
-      type: select_multiple
+      label: Photo Category
+      hint: Choose the single category that best fits this photo. If you are submitting several photos, pick a different category for each one.
+      type: select_one
       options:
-      - farming
-      - agriculture
-      required: false
+      - Seasons and Weather
+      - Landscapes and Nature
+      - Family and Pets
+      - Community Events
+      - Food and Farming
+      - Travel and Local Places
+      required: true
     - id: 4
       name: submitter
-      label: Submitter
-      hint: null
+      label: Your Full Name
+      hint: This is how we will credit you in print next to your photo if it is selected for the calendar.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: submitter_email
-      label: Submitter Email
-      hint: null
+      label: Your Email Address
+      hint: Used only to confirm we received your entry and to notify you if your photo is selected.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: submitter_phone
-      label: Submitter Phone
-      hint: null
+      label: Your Phone Number
+      hint: Optional. We will only call or text this number if we cannot reach you by email about your submission.
       type: text
       options: []
       required: false

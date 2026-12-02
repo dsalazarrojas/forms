@@ -5,64 +5,64 @@ inputSchema:
     pages:
     - id: 1
       name: trial_header
-      label: -- Free Trial Sign-up --
-      hint: Experience premium cable and high-speed internet for 14 days
+      label: Free Trial Sign-Up
+      hint: Register for a 14-day free trial of our cable and high-speed internet service.
       type: note
       options: []
       required: false
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as shown on your identification or utility bill.
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as shown on your identification or utility bill.
       type: text
       options: []
       required: true
     - id: 4
       name: service_address
       label: Service Installation Address
-      hint: null
+      hint: Give the address where the service will be installed, including unit or apartment number.
       type: text
       options: []
       required: true
     - id: 5
       name: email_address
       label: Email Address
-      hint: null
+      hint: We will send your trial confirmation and reminders to this address.
       type: email
       options: []
       required: true
     - id: 6
       name: phone_number
       label: Contact Phone Number
-      hint: null
+      hint: Enter the best phone number to reach you for scheduling your installation.
       type: text
       options: []
       required: true
     - id: 7
       name: current_provider
-      label: Who is your current provider
-      hint: if any
+      label: Current Provider
+      hint: Optional. Let us know who provides your service today, if anyone.
       type: text
       options: []
       required: false
     - id: 8
       name: package_interest_header
-      label: -- Trial Package Selection --
-      hint: null
+      label: Trial Package Selection
+      hint: Choose the package you would like to try.
       type: note
       options: []
       required: false
     - id: 9
       name: selected_trial_bundle
       label: Select Trial Package
-      hint: null
+      hint: Pick the package you want to try for free.
       type: select_one
       options:
       - Internet 1 Gig Free Trial
@@ -73,7 +73,7 @@ inputSchema:
     - id: 10
       name: installation_pref
       label: Installation Preference
-      hint: null
+      hint: Choose how you want to get set up. Professional installation has a fee.
       type: select_one
       options:
       - Self-Install Kit (Free)
@@ -81,8 +81,8 @@ inputSchema:
       required: true
     - id: 11
       name: preferred_contact_time
-      label: Best time to call for scheduling
-      hint: null
+      label: Best Time to Call for Scheduling
+      hint: Pick the time of day that works best for the scheduling call.
       type: select_one
       options:
       - Morning
@@ -91,8 +91,8 @@ inputSchema:
       required: false
     - id: 12
       name: referral_info
-      label: How did you hear about this trial offer
-      hint: null
+      label: How Did You Hear About This Offer?
+      hint: Tell us how you found this trial offer.
       type: select_one
       options:
       - Direct Mail
@@ -103,43 +103,42 @@ inputSchema:
       required: false
     - id: 13
       name: terms_header
-      label: -- Terms and Conditions --
-      hint: null
+      label: Terms and Conditions
+      hint: Please read and confirm the trial terms below.
       type: note
       options: []
       required: false
     - id: 14
       name: age_verification
-      label: I am at least 18 years of age
-      hint: null
+      label: Age Confirmation
+      hint: Confirm that you are at least 18 years old.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: trial_agreement
-      label: I understand the trial automatically converts to a paid plan after 14
-        days unless cancelled
-      hint: null
+      label: Trial Terms Agreement
+      hint: Confirm you understand that the trial converts to a paid plan after 14 days unless you cancel.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes, I Understand'
+      - 'No, I Do Not Understand'
       required: true
     - id: 16
       name: privacy_policy_ack
-      label: I agree to the Privacy Policy
-      hint: null
+      label: Privacy Policy Agreement
+      hint: Confirm that you agree to the privacy policy.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes, I Agree'
+      - 'No, I Do Not Agree'
       required: true
     - id: 17
       name: submission_date
       label: Registration Date
-      hint: null
+      hint: Select today's date, the day you are registering.
       type: date
       options: []
       required: true

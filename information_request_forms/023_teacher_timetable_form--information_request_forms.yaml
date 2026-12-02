@@ -4,171 +4,119 @@ inputSchema:
     title: Teacher Timetable Form
     pages:
     - id: 1
-      name: teacher_id
-      label: teacher_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: teacher_name
-      label: teacher_name
-      hint: null
+      label: Teacher Name
+      hint: Full name of the teacher whose timetable this is.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: class_id
-      label: class_id
-      hint: null
-      type: number
+      required: true
+    - id: 2
+      name: school_year
+      label: School Year
+      hint: The academic year this timetable applies to, for example 2025-2026.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: subject
+      label: Subject
+      hint: The subject this timetable entry is for.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: class_name
-      label: class_name
-      hint: null
+      label: Class or Group
+      hint: The name of the class or group taught, for example 7B or Math-Gr3.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: start_time
-      label: start_time
-      hint: null
-      type: date
-      options: []
+      name: class_year_group
+      label: Class Year Group
+      hint: The year group or level this class belongs to.
+      type: select_one
+      options:
+      - Reception
+      - Year 1
+      - Year 2
+      - Year 3
+      - Year 4
+      - Year 5
+      - Year 6
+      - Year 7
+      - Year 8
+      - Year 9
+      - Year 10
+      - Year 11
       required: false
     - id: 6
-      name: end_time
-      label: end_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: day
-      label: day
-      hint: null
+      name: day_of_week
+      label: Day of the Week
+      hint: Select every day this class meets.
       type: select_multiple
       options:
       - Monday
-      - Other
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+      required: true
+    - id: 7
+      name: class_start_time
+      label: Class Start Time
+      hint: The time the class begins.
+      type: time
+      options: []
       required: true
     - id: 8
-      name: subject
-      label: subject
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: class_time
-      label: class_time
-      hint: null
+      name: class_end_time
+      label: Class End Time
+      hint: The time the class ends.
       type: time
+      options: []
+      required: true
+    - id: 9
+      name: class_duration
+      label: Class Duration (Minutes)
+      hint: Length of the class in minutes, if it is not clear from the start and end times.
+      type: number
       options: []
       required: false
     - id: 10
       name: room_number
-      label: room_number
-      hint: null
+      label: Room Number
+      hint: The room where the class takes place.
       type: text
       options: []
       required: false
     - id: 11
-      name: timetable_data
-      label: timetable_data
-      hint: null
-      type: note
+      name: class_size
+      label: Class Size
+      hint: Expected number of students in the class, if known.
+      type: number
       options: []
       required: false
     - id: 12
-      name: teacher_comment
-      label: teacher_comment
-      hint: null
-      type: text
+      name: term_start_date
+      label: Term Start Date
+      hint: The date this timetable entry takes effect.
+      type: date
       options: []
       required: false
     - id: 13
-      name: class_number
-      label: class_number
-      hint: null
-      type: text
+      name: term_end_date
+      label: Term End Date
+      hint: The date this timetable entry ends.
+      type: date
       options: []
       required: false
     - id: 14
-      name: school_year
-      label: school_year
-      hint: null
+      name: teacher_comment
+      label: Comments
+      hint: Clashes, room or access needs, or other notes about this timetable entry.
       type: text
       options: []
       required: false
-    - id: 15
-      name: class_group
-      label: class_group
-      hint: null
-      type: select_one
-      options:
-      - Y1
-      - Y2
-      - Y3
-      - Y4
-      - Y5
-      - Y6
-      - Y7
-      - Y8
-      - Y9
-      - Y10
-      - Y11
-      - Y12
-      - Y13
-      - Y14
-      - Y15
-      - Y16
-      - Y17
-      - Y18
-      - Y19
-      - Y20
-      required: true
-    - id: 16
-      name: class_size
-      label: class_size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: start_time
-      label: start_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: end_time
-      label: end_time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 21
-      name: total_class_duration
-      label: total_class_duration
-      hint: null
-      type: number
-      options: []
-      required: true

@@ -6,21 +6,21 @@ inputSchema:
     - id: 1
       name: section_business_details
       label: -- Business Entity Information --
-      hint: null
+      hint: Information about the business applying for the loan.
       type: note
       options: []
       required: false
     - id: 2
       name: business_legal_name
       label: Legal Name of Business
-      hint: null
+      hint: The legal name exactly as registered for tax purposes.
       type: text
       options: []
       required: true
     - id: 3
       name: business_structure
       label: Business Structure
-      hint: null
+      hint: Select the entity type under which the business operates.
       type: select_one
       options:
       - Sole Proprietorship
@@ -33,7 +33,7 @@ inputSchema:
     - id: 4
       name: tax_id_number
       label: Federal Tax ID (EIN)
-      hint: null
+      hint: Employer Identification Number assigned by the IRS.
       type: text
       options: []
       required: true
@@ -47,28 +47,28 @@ inputSchema:
     - id: 6
       name: years_in_business
       label: Years in Operation
-      hint: null
+      hint: Number of years the business has been operating.
       type: number
       options: []
       required: true
     - id: 7
       name: annual_revenue
       label: Estimated Annual Gross Revenue
-      hint: null
+      hint: Estimated gross annual revenue in whole dollars.
       type: number
       options: []
       required: true
     - id: 8
       name: section_loan_request
       label: -- Loan Request Details --
-      hint: null
+      hint: Requested amount, purpose, and collateral for the loan.
       type: note
       options: []
       required: false
     - id: 9
       name: requested_loan_amount
       label: Requested Loan Amount
-      hint: null
+      hint: Total amount of financing you are requesting in whole dollars.
       type: number
       options: []
       required: true
@@ -88,74 +88,74 @@ inputSchema:
     - id: 11
       name: collateral_offered
       label: Description of Collateral
-      hint: null
+      hint: Describe assets offered as security; leave blank if this is an unsecured loan request.
       type: text
       options: []
       required: false
     - id: 12
       name: section_applicant_contact
       label: -- Authorized Representative --
-      hint: null
+      hint: Contact details for the person authorized to submit the application.
       type: note
       options: []
       required: false
     - id: 13
       name: applicant_name
       label: Full Name of Applicant
-      hint: null
+      hint: Your full legal name as it appears in tax filings.
       type: text
       options: []
       required: true
     - id: 14
       name: applicant_title
       label: Title/Position in Business
-      hint: null
+      hint: Your official position or title in the business.
       type: text
       options: []
       required: true
     - id: 15
       name: applicant_email
       label: Business Email Address
-      hint: null
+      hint: The business email used for all correspondence about the application.
       type: email
       options: []
       required: true
     - id: 16
       name: applicant_phone
       label: Business Phone Number
-      hint: null
+      hint: The best business phone number to reach you.
       type: text
       options: []
       required: true
     - id: 17
       name: section_declarations
       label: -- Declarations and Authorization --
-      hint: null
+      hint: Statements you must confirm before the application is reviewed.
       type: note
       options: []
       required: false
     - id: 18
       name: bankruptcy_disclosure
       label: Has the business or any principal ever filed for bankruptcy?
-      hint: null
+      hint: Select true only if the business or any principal has filed for bankruptcy.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 19
       name: credit_check_authorization
-      label: I authorize the lender to perform a credit check
-      hint: null
+      label: Credit Check Authorization
+      hint: Select whether you authorize a credit check. Selecting No will stop the application from proceeding.
       type: select_one
       options:
-      - I Authorize
-      - Other
+      - Yes, I authorize a credit check
+      - No, I do not authorize
       required: true
     - id: 20
       name: application_date
       label: Date of Application
-      hint: null
+      hint: The date this application is submitted.
       type: date
       options: []
       required: true

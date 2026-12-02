@@ -1,96 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: school_age_personal_analysis_questionnaire
+    title: School-Age Student Analysis Questionnaire
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: This questionnaire collects a student's academic preferences and personal interests so the school can build a fuller picture of how the child learns. Please answer alongside the student's regular teacher or caregiver.
       type: note
       options: []
       required: false
     - id: 2
       name: student_name
-      label: student_name
-      hint: null
+      label: Student Name
+      hint: First and last name of the student being profiled.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: school_year
-      label: school_year
-      hint: null
+      name: student_age
+      label: Student Age
+      hint: The student's age in years, for example 8.
       type: number
       options: []
       required: false
     - id: 4
       name: student_grade
-      label: student_grade
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: student_subjects
-      label: student_subjects
-      hint: null
-      type: select_one
-      options:
-      - English
-      - Math
-      - Science
-      - Language
-      - Social Studies
-      - Physical Education
-      - Arts
-      - Health and Physical Education
-      required: true
-    - id: 6
-      name: student_subjects_other
-      label: student_subjects_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: student_interest
-      label: student_interest
-      hint: null
-      type: select_multiple
-      options:
-      - Music
-      - Art
-      - Drama
-      - Dance
-      - Physical Education
-      required: false
-    - id: 8
-      name: school_subjects
-      label: school_subjects
-      hint: null
-      type: select_one
-      options:
-      - English
-      - Math
-      - Science
-      - Language
-      - Social Studies
-      - Physical Education
-      - Arts
-      - Health and Physical Education
-      required: true
-    - id: 9
-      name: school_subjects_other
-      label: school_subjects_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: school_year
-      label: school_year
-      hint: null
+      label: Student Grade
+      hint: The grade level the student is currently enrolled in.
       type: select_one
       options:
       - Grade 1
@@ -102,31 +39,79 @@ inputSchema:
       - Grade 7
       - Grade 8
       required: true
-    - id: 11
-      name: teacher_name
-      label: teacher_name
-      hint: null
+    - id: 5
+      name: student_subjects
+      label: Favorite Subjects
+      hint: Choose every subject the student enjoys or is especially good at.
+      type: select_multiple
+      options:
+      - English
+      - Math
+      - Science
+      - Language Arts
+      - Social Studies
+      - Physical Education
+      - Arts
+      - Health and Physical Education
+      required: true
+    - id: 6
+      name: student_subjects_other
+      label: Other Subjects or Interests
+      hint: List any subjects or extracurricular interests not shown above.
       type: text
       options: []
       required: false
-    - id: 12
+    - id: 7
+      name: student_interest
+      label: On-School Interests
+      hint: Select the extracurricular or arts-based activities the student takes part in.
+      type: select_multiple
+      options:
+      - Music
+      - Art
+      - Drama
+      - Dance
+      - Sports Club
+      required: false
+    - id: 8
+      name: student_strengths
+      label: Academic Strengths
+      hint: Share what the student does especially well, such as reading comprehension, math reasoning, or collaboration.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: student_challenges
+      label: Areas for Support
+      hint: Describe any areas where the student would benefit from extra help or accommodation.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: teacher_name
+      label: Teacher or Caregiver Name
+      hint: Name of the adult completing this profile.
+      type: text
+      options: []
+      required: true
+    - id: 11
       name: teacher_email
-      label: teacher_email
-      hint: null
+      label: Teacher or Caregiver Email
+      hint: A contact address for follow-up questions about this profile.
       type: email
+      options: []
+      required: true
+    - id: 12
+      name: teacher_phone
+      label: Teacher or Caregiver Phone
+      hint: A contact number for the person completing the questionnaire.
+      type: text
       options: []
       required: false
     - id: 13
-      name: teacher_phone
-      label: teacher_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: teacher_notes
-      label: teacher_notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Any other context the school should know about this student's learning needs.
+      type: text
       options: []
       required: false

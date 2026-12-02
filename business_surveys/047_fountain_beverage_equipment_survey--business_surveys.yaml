@@ -1,26 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: FOUNTAIN_BEVERAGE_EQUIPMENT_SURVEY
+    title: Fountain Beverage Equipment Survey
     pages:
     - id: 1
       name: fountainequipmentpage_1
       label: Equipment Checklist
-      hint: null
+      hint: List the equipment that makes up this fountain station, such as the pump, filter, and dispenser.
       type: text
       options: []
       required: false
     - id: 2
       name: fountainingpage_2
       label: Pump Type
-      hint: null
+      hint: Enter the type of pump installed on this fountain, for example submersible or external.
       type: text
       options: []
       required: true
     - id: 3
       name: fountainingpage_3
       label: Pump Condition
-      hint: null
+      hint: Select the current condition of the pump.
       type: select_one
       options:
       - Good
@@ -30,65 +30,65 @@ inputSchema:
     - id: 4
       name: fountainingpage_4
       label: Water Level
-      hint: null
+      hint: Enter the measured water level for this fountain.
       type: number
       options: []
       required: true
     - id: 5
       name: fountainingpage_5
       label: Leaks
-      hint: null
-      type: select_multiple
+      hint: Indicate whether any leaks were found during this check.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
       name: fountainingpage_6
       label: Filter
-      hint: null
+      hint: Describe the filter in use and its condition, such as the model and how dirty it is.
       type: text
       options: []
       required: true
     - id: 7
       name: fountainingpage_7
       label: Drain Check
-      hint: null
+      hint: Enter the result of the drain check.
       type: number
       options: []
       required: true
     - id: 8
       name: fountainingpage_8
       label: Last Inspection
-      hint: null
+      hint: Enter the date the fountain was last inspected.
       type: date
       options: []
       required: true
     - id: 9
       name: fountainingpage_9
       label: Next Inspection
-      hint: null
+      hint: Enter the date the next inspection is scheduled.
       type: date
       options: []
       required: true
     - id: 10
       name: fountainingpage_10
       label: Last Maintenance
-      hint: null
+      hint: Enter the date of the most recent maintenance.
       type: date
       options: []
       required: true
     - id: 11
       name: fountainingpage_11
       label: Maintenance Due
-      hint: null
+      hint: Enter the date when the next maintenance is due.
       type: date
       options: []
       required: true
     - id: 12
       name: fountainingpage_12
       label: Notes
-      hint: null
+      hint: Use this space for any additional observations or follow-up needed.
       type: note
       options: []
-      required: true
+      required: false

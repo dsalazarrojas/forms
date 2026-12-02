@@ -1,37 +1,29 @@
 # Festival Experience Questionnaire - Help Guide
 ## Purpose
-This form is designed to gather information about your experience at the festival. Your feedback will help us understand what we're doing well and what we can improve on.
+This questionnaire collects feedback from attendees after a festival, so organizers can see what worked well and what to improve for the next edition. It is completed by festival-goers, usually at the event or shortly after. It gathers an overall rating, the attendee's impressions of staff and the venue layout, their favorite performances, and open suggestions for change.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Answer each question honestly and thoroughly.
-2. Use your real name and email address for identification purposes.
-3. Select your response from the options provided or type a detailed answer if the option doesn't fit your experience.
-4. Make sure to fill out all required fields (indicated by an asterisk \*).
+1. Answer based on your own experience at the festival. There are no wrong answers.
+2. Use the rating scales for the structured questions, and be as specific as you like in the open-text fields.
+3. The open-text fields are optional, but concrete examples (names of staff or acts) make the feedback far more useful.
+4. Skip any question that does not apply to you. Only the required questions must be answered.
 
 ## Field-by-Field Explanation
+* **Overall Experience** (`overall_experience`): Your overall rating of the festival, from Very good to Very bad.
+* **Visit Date** (`visit_date`): Which day of the festival you attended, if it ran over multiple days.
+* **Festival or Venue Name** (`venue`): The name of the festival or venue you attended, so responses can be grouped correctly.
+* **Favorite Performance** (`favorite_performance`): The performance or act that stood out most for you.
+* **Favorite Artist** (`favorite_artist`): Your favorite artist or performer at the festival.
+* **Staff Interaction Rating** (`staff_interaction_rating`): How you would rate your interactions with festival staff.
+* **What Staff Did Well** (`staff_praise`): Things staff did well, including anyone who went above and beyond.
+* **Staff Improvement Areas** (`staff_improvement`): Where staff could improve, or any issues you encountered.
+* **Venue Layout Rating** (`venue_layout_rating`): How the venue layout felt, covering signage, accessibility, and comfort.
+* **Festival Highlight** (`highlight`): The single best part of your festival experience.
+* **Suggestions for Next Year** (`improvement_suggestion`): What you would change, add, or improve for the next edition.
+* **Would You Attend Again?** (`attend_again`): Whether you would come back to the festival.
 
-* **Overall Experience** (`overall_experience`, `select_one`, required): Rate your overall experience at the festival. Choose from the options: Very good, Somewhat good, Neutral, Very bad.
-* **Date and Time** (`date_and_time`, `date`, required): Enter the date and time you attended the festival.
-* **Time of Day** (`time_of_day`, `time`, required): Enter the time you attended the festival.
-* **Staff Interaction** (`staff_interaction`, `text`, optional): Who did you encounter during the festival? (e.g., staff, performers, vendors, etc.)
-* **Staff Interaction 2** (`staff_interaction_2`, `text`, optional): Were there any issues with staff during the festival? If so, please describe them.
-* **Venue** (`venue`, `text`, required): What is the name of the venue where you attended the festival?
-* **Venue Layout** (`venue_layout`, `text`, optional): How would you rate the layout of the venue? (e.g., accessibility, comfort, etc.)
-* **Overall Suggestion** (`overall_suggestion`, `text`, optional): Do you have any general suggestions or comments about the festival?
-* **Staff Interaction 3** (`staff_interaction_3`, `text`, optional): What would you do differently next time? (This will help us improve the festival experience.)
-* **Staff Interaction 4** (`staff_interaction_4`, `text`, optional): What did the staff do well? (This will help us keep up the good work.)
-* **Staff Interaction 5** (`staff_interaction_5`, `text`, optional): What did the staff do poorly? (This will help us identify areas for improvement.)
-* **Staff Interaction 6** (`staff_interaction_6`, `text`, optional): Was there any staff who stood out as exceptional? If so, please describe them.
-* **Music Performance 1** (`music_performance`, `text`, optional): Describe your favorite music performance.
-* **Music Performance 2** (`music_performance_2`, `text`, optional): Describe your favorite music performance.
-* **Music Performance 3** (`music_performance_3`, `text`, optional): Describe your favorite music performance.
-* **Artist** (`artist`, `text`, optional): Who was your favorite artist?
-* **Artist 2** (`artist_2`, `text`, optional): Who was your favorite artist?
-* **Artist 3** (`artist_3`, `text`, optional): Who was your favorite artist?
-* **Overall Suggestion 2** (`overall_suggestion_2`, `text`, optional): Do you have any general suggestions or comments about the festival?
-* **Overall Suggestion 3** (`overall_suggestion_3`, `text`, optional): Do you have any general suggestions or comments about the festival?
-* **Overall Suggestion 4** (`overall_suggestion_4`, `text`, optional): Do you have any general suggestions or comments about the festival?
-* **Overall Suggestion 5** (`overall_suggestion_5`, `text`, optional): Do you have any general suggestions or comments about the festival?
-* **Overall Suggestion 6** (`overall_suggestion_6`, `text`, optional): Do you have any general suggestions or comments about the festival?
+## Before publishing
+- Tell attendees how the feedback will be used and who sees it. Sharing a short summary of what changed because of previous feedback encourages more responses.
+- Do not collect names, email addresses, or other identifiers unless you have a specific reason and a privacy policy that covers them. Anonymity leads to more honest event feedback.
+- Keep free-text answers optional so people are not forced to write responses, and moderate open-text fields for offensive or personal content before publishing anything publicly.
+- Be clear about response times and follow-up; avoid promising specific changes that the team has not committed to.

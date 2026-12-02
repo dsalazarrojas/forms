@@ -1,62 +1,43 @@
 # Warehouse Inspection Checklist - Help Guide
 
 ## Purpose
-## How To Complete This Form
+This checklist guides a safety inspection of a warehouse facility. It is completed by safety officers, supervisors, or maintenance staff during a walkthrough of the building. It records the facility's identifying details and rates the condition of floors, aisles, lighting, structure, fire safety equipment, and personal protective equipment so deficiencies can be identified and corrected.
 
-1. Start by entering the general information about the facility, including its name, address, phone number, and email.
-2. Evaluate the condition of the facility, focusing on the floor conditions, secure areas, and other relevant aspects.
-3. Check the availability and condition of safety equipment, such as fire extinguishers, first aid kits, and emergency exit lights.
-4. Verify that all necessary safety signs, such as fire safety signs, are present and properly displayed.
-5. Assess the condition and availability of emergency exit doors, exit doors, and fire safety equipment.
-6. Record your observations and answers to each question, using the provided fields to document your findings.
+## How To Complete This Form
+1. Enter the facility's name and address, along with your name and the inspection date.
+2. Walk through the facility and rate each checklist item as Satisfactory, Needs Attention, or N/A if the item does not apply to this facility.
+3. Base each rating on what you actually observe — do not skip items.
+4. Use the Inspection Comments field to describe any deficiencies and the corrective actions needed.
+5. Submit the form so the results can be reviewed and acted on.
 
 ## Field-by-Field Explanation
+* **Facility Name** (`facility_name`): The name of the warehouse facility being inspected.
+* **Facility Address** (`facility_address`): The street address of the facility being inspected.
+* **Inspector Name** (`inspector_name`): Your full name, as the person conducting the inspection.
+* **Inspection Date** (`inspection_date`): The date the inspection is carried out.
+* **Floor Conditions** (`floor_conditions`): Rate whether floors are free of spills, damage, and tripping hazards.
+* **Aisles and Walkways Clear** (`aisles_clear`): Rate whether aisles are free of obstructions, with clear paths to exits.
+* **Lighting** (`lighting`): Rate whether lighting is adequate throughout the warehouse, including exit paths.
+* **Building Structure** (`building_structure`): Rate whether walls, ceilings, and windows are free of visible damage or leaks.
+* **Doors** (`doors_condition`): Rate whether interior and roll-up doors open and close properly and are in good condition.
+* **Exit Doors** (`exit_doors`): Rate whether exit doors are accessible, unobstructed, and clearly marked.
+* **Facility Security** (`facility_security`): Rate whether external doors and loading docks are secured when not in use.
+* **Fire Extinguishers** (`fire_extinguishers`): Rate whether extinguishers are present, charged, unobstructed, and within their service date.
+* **Fire Suppression System** (`fire_suppression_system`): Rate whether the sprinkler or suppression system is in place with no visible issues.
+* **Fire Safety Signs** (`fire_safety_signs`): Rate whether fire safety signage is present, visible, and legible.
+* **Fire Hoses and Stations** (`fire_hoses`): Rate whether fire hose stations are present, accessible, and in good condition.
+* **Emergency Exit Lights** (`emergency_exit_lights`): Rate whether exit lights are illuminated and working.
+* **First Aid Kits** (`first_aid_kits`): Rate whether first aid kits are available, accessible, and stocked.
+* **First Responder Equipment** (`first_responder_equipment`): Rate whether first responder equipment, such as an AED or responder kit, is present and in date.
+* **Safety Helmets** (`safety_helmets`): Rate whether head protection is available and in good condition.
+* **Safety Vests** (`safety_vests`): Rate whether high-visibility vests are available and in good condition.
+* **Safety Gloves** (`safety_gloves`): Rate whether work gloves are available and in good condition.
+* **Safety Shoes** (`safety_shoes`): Rate whether protective footwear is available and in good condition.
+* **Warning Tapes** (`warning_tapes`): Rate whether warning tapes are available for marking hazards.
+* **Inspection Comments** (`inspection_comments`): Note any deficiencies found and any corrective actions needed.
 
-* **General Information** (Text, Optional): Enter the name of the facility being inspected.
-* **Facility Name** (Text, Optional): Enter the name of the facility being inspected.
-* **Facility Address** (Text, Optional): Enter the address of the facility being inspected.
-* **Facility Phone** (Text, Optional): Enter the phone number of the facility being inspected.
-* **Facility Email** (Email, Optional): Enter the email address of the facility being inspected.
-* **Floor Conditions** (Number, Optional): Rate the condition of the floors in the facility, using the provided scale.
-* **Secure** (Number, Optional): Evaluate the security of the facility, using the provided scale.
-* **Dry** (Number, Optional): Check if the facility has adequate fire prevention measures in place.
-* **Well-Lit** (Number, Optional): Evaluate the lighting conditions in the facility, using the provided scale.
-* **Clear** (Number, Optional): Check if the facility has clear paths and exit routes.
-* **Walls** (Number, Optional): Evaluate the condition and adequacy of the walls in the facility.
-* **Floors** (Number, Optional): Check the condition and adequacy of the floors in the facility.
-* **Ceilings** (Number, Optional): Evaluate the condition and adequacy of the ceilings in the facility.
-* **Windows** (Number, Optional): Check the condition and adequacy of the windows in the facility.
-* **Doors** (Number, Optional): Evaluate the condition and adequacy of the doors in the facility.
-* **Fire Extinguishers** (Number, Optional): Check if the facility has adequate fire extinguishers.
-* **Fire Suppression System** (Number, Optional): Check if the facility has a functioning fire suppression system.
-* **First Aid Kits** (Number, Optional): Verify the availability and condition of first aid kits.
-* **Emergency Exit Lights** (Number, Optional): Check if emergency exit lights are working properly.
-* **Fire Safety Signs** (Number, Optional): Verify that fire safety signs are present and properly displayed.
-* **Safety Helmets** (Number, Optional): Check if safety helmets are present and in good condition.
-* **Safety Vests** (Number, Optional): Verify that safety vests are present and in good condition.
-* **Safety Gloves** (Number, Optional): Check if safety gloves are present and in good condition.
-* **Safety Shoes** (Number, Optional): Verify that safety shoes are present and in good condition.
-* **First Responder Equipment** (Number, Optional): Check the availability and condition of first responder equipment.
-* **Fire Hose** (Number, Optional): Check if fire hoses are present and in good condition.
-* **Safety Bands** (Number, Optional): Verify that safety bands are present and in good condition.
-* **Warning Tapes** (Number, Optional): Check if warning tapes are present and in good condition.
-* **Fire Extinguisher Stations** (Number, Optional): Verify that fire extinguisher stations are present and in good condition.
-* **Fire Hose Carts** (Number, Optional): Check if fire hose carts are present and in good condition.
-* **Fire Hose Reels** (Number, Optional): Verify that fire hose reels are present and in good condition.
-* **Fire Hose Stations** (Number, Optional): Check if fire hose stations are present and in good condition.
-* **First Responder Kits** (Number, Optional): Verify that first responder kits are present and in good condition.
-* **Emergency Exit Signs** (Number, Optional): Check if emergency exit signs are present and properly displayed.
-* **Fire Safety Equipment** (Number, Optional): Verify that fire safety equipment is present and in good condition.
-* **Fire Safety Signs** (Number, Optional): Verify that fire safety signs are present and properly displayed.
-* **Exit Doors** (Number, Optional): Check if exit doors are present and properly marked.
-* **Fire Extinguisher** (Number, Optional): Verify that fire extinguishers are present and in good condition.
-* **Fire Safety Signs 2** (Number, Optional): Verify that fire safety signs 2 are present and properly displayed.
-* **Emergency Exit Doors** (Number, Optional): Check if emergency exit doors are present and properly marked.
-* **Fire Extinguisher Stations** (Number, Optional): Verify that fire extinguisher stations are present and in good condition.
-
-## Tips
-
-* Be thorough and detailed in your inspection, checking each section carefully.
-* Use the provided scales to evaluate the conditions and adequacy of each item.
-* Record your observations and answers to each question accurately and truthfully.
-* Review the form carefully before submitting it to ensure that all required information is complete and accurate.
+## Before Publishing
+- **Not a compliance guarantee**: Completing this checklist does not certify that the facility meets specific regulations such as OSHA standards. If you use it as part of a compliance program, have it reviewed against the standards that apply to your facility.
+- **Rating consistency**: Keep the rating scale (Satisfactory, Needs Attention, N/A) consistent across inspections so results can be compared over time.
+- **Act on results**: Establish a process for responding to Needs Attention findings rather than only recording them, including who is responsible for corrective actions and deadlines.
+- **Record retention**: The inspector's name and inspection date are collected. Store inspection records for the period required by your organization's retention policies.

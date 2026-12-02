@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: venture-capital-knowledge-quiz
+    title: Venture Capital Knowledge Quiz
     pages:
     - id: 1
-      name: venture_capital_knowledge_quiz
+      name: quiz_introduction
       label: Introduction
-      hint: null
+      hint: Read the overview below before you begin the quiz.
       type: text
       options: []
-      required: true
+      required: false
     - id: 2
-      name: venture_capital_knowledge_quiz
-      label: Category
-      hint: null
+      name: knowledge_category
+      label: Knowledge Category
+      hint: Select the topic area you want to be tested on.
       type: select_one
       options:
       - Venture Capital
@@ -21,102 +21,82 @@ inputSchema:
       - Corporate Finance
       required: true
     - id: 3
-      name: venture_capital_knowledge_quiz
+      name: full_name
       label: Name
-      hint: Enter your name
+      hint: Enter your full name as you would like it to appear on your quiz record.
       type: text
       options: []
       required: true
     - id: 4
-      name: venture_capital_knowledge_quiz
-      label: Email
-      hint: null
+      name: email
+      label: Email Address
+      hint: Your quiz results will be sent to this email address.
       type: email
       options: []
       required: true
     - id: 5
-      name: venture_capital_knowledge_quiz
-      label: Phone
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Enter a contact number in case we need to reach you about your results.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: venture_capital_knowledge_quiz
-      label: Date
-      hint: null
+      name: quiz_date
+      label: Quiz Date
+      hint: Enter today's date.
       type: date
       options: []
       required: true
     - id: 7
-      name: venture_capital_knowledge_quiz
-      label: Time
-      hint: null
+      name: start_time
+      label: Start Time
+      hint: Enter the time you begin the quiz so we can track your completion.
       type: time
       options: []
       required: true
     - id: 8
-      name: venture_capital_knowledge_quiz
-      label: Question 1
-      hint: What is venture capital?
+      name: question_one
+      label: What is venture capital?
+      hint: Select the best answer from the choices below.
       type: select_one
       options:
-      - An investment firm that offers loans
-      - An investment firm that buys stakes
-      - A financing firm that lends money
+      - Investing in high-growth startups in exchange for equity
+      - Lending money to established companies at interest
+      - Managing public stock portfolios for retail investors
+      - Insuring businesses against financial loss
       required: true
     - id: 9
-      name: venture_capital_knowledge_quiz
-      label: Quiz 1 Answer
-      hint: Enter answer
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: venture_capital_knowledge_quiz
-      label: Question 2
-      hint: What is venture capital used for?
+      name: question_two
+      label: What is venture capital primarily used for?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Startups
-      - Small business
-      - Large enterprise
+      - Funding startups and early-stage companies
+      - Supporting established public companies
+      - Acquiring controlling stakes in large firms
       required: true
-    - id: 11
-      name: venture_capital_knowledge_quiz
-      label: Quiz 2 Answer
-      hint: Enter answer
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: venture_capital_knowledge_quiz
-      label: Question 3
-      hint: What is a venture capital fund?
+    - id: 10
+      name: question_three
+      label: What is a venture capital fund?
+      hint: Select the best answer from the choices below.
       type: select_one
       options:
-      - Investment firm that invests in startups
-      - Firm that manages venture capital
+      - A pooled investment vehicle that funds startups in exchange for equity
+      - A firm that manages venture capital investments on behalf of investors
       - Both A and B
       required: true
-    - id: 13
-      name: venture_capital_knowledge_quiz
-      label: Quiz 3 Answer
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: venture_capital_knowledge_quiz
-      label: Note
-      hint: null
+    - id: 11
+      name: quiz_note
+      label: Notes
+      hint: Optional. Use this space for questions or comments about the quiz.
       type: note
       options: []
       required: false
-    - id: 15
-      name: venture_capital_knowledge_quiz
+    - id: 12
+      name: submit_button
       label: Submit
-      hint: null
+      hint: Click submit to send your quiz answers.
       type: text
       options: []
-      required: true
+      required: false

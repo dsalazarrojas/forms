@@ -1,82 +1,110 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Family Holiday Survey
     pages:
     - id: 1
-      name: tour_organization
-      label: Tour Organization
-      hint: null
-      type: text
+      name: holiday_preferences_section
+      label: Holiday Preferences
+      hint: Tell us what your family is looking for in a holiday.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: school
-      label: School
-      hint: null
+      name: family_name
+      label: Family Name
+      hint: Enter your family name or the name of the person planning the trip.
       type: text
       options: []
       required: true
     - id: 3
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
+      name: number_of_people
+      label: Number of Travelers
+      hint: Select how many people the holiday should cover, including children.
+      type: select_one
+      options:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6 or More
       required: true
     - id: 4
-      name: family_name
-      label: Family Name
-      hint: null
+      name: preferred_destination
+      label: Preferred Destination
+      hint: Name the place or region your family would like to visit.
       type: text
       options: []
       required: true
     - id: 5
-      name: holiday_experience
-      label: Holiday Experience
-      hint: null
-      type: text
+      name: start_date
+      label: Preferred Start Date
+      hint: Select the earliest date your family can travel.
+      type: date
       options: []
       required: true
     - id: 6
-      name: location
-      label: Location
-      hint: null
-      type: text
+      name: end_date
+      label: Preferred End Date
+      hint: Select the latest date your family can travel.
+      type: date
       options: []
       required: true
     - id: 7
-      name: date_start
-      label: Date Start
-      hint: null
-      type: date
-      options: []
+      name: holiday_style
+      label: Preferred Holiday Style
+      hint: Choose the type of holiday your family enjoys most.
+      type: select_one
+      options:
+      - Beach
+      - City
+      - Mountain
+      - Countryside
+      - Cruise
+      - Theme Park
+      - Other
       required: true
     - id: 8
-      name: date_end
-      label: Date End
-      hint: null
-      type: date
-      options: []
-      required: true
+      name: budget_range
+      label: Budget Range
+      hint: Optional. Helps us suggest options that fit. Select "Prefer Not to Say" to skip.
+      type: select_one
+      options:
+      - Under $500
+      - $500 to $1,500
+      - $1,500 to $3,000
+      - Over $3,000
+      - Prefer Not to Say
+      required: false
     - id: 9
-      name: feedback
-      label: Feedback
-      hint: null
-      type: note
+      name: special_requirements
+      label: Special Requirements
+      hint: Optional. Note accessibility needs, dietary requirements, or children's ages so we can plan accordingly.
+      type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: Email
-      hint: Enter a valid email address
-      type: email
+      name: feedback
+      label: Feedback or Additional Requests
+      hint: Optional. Share anything else that would help us plan your family holiday.
+      type: text
       options: []
       required: false
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: email
+      label: Email for Follow-Up
+      hint: Optional. Enter an email address if you would like us to contact you with options.
+      type: email
       options: []
-      required: true
+      required: false

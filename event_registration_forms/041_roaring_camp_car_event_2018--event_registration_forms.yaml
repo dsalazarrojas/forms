@@ -1,80 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: roaring_camp_car_event_2018
+    title: Roaring Camp Car Event Vehicle Registration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it should appear on your exhibitor check-in card.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name as it should appear on your exhibitor check-in card.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Where we send your confirmation, gate pass, and any schedule changes.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Daytime number we can reach during load-in weekend if plans change.
       type: text
       options: []
       required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: contact_method
-      label: Contact Method
-      hint: null
+    - id: 5
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How you would like us to reach you before and during the event.
       type: select_one
       options:
-      - Call
-      - Message
       - Email
-      required: true
-    - id: 5
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
+      - Phone call
+      - Text message
       required: true
     - id: 6
-      name: event_start_time
-      label: Event Start Time
-      hint: null
-      type: time
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Model year of the vehicle you are registering.
+      type: number
       options: []
       required: true
     - id: 7
-      name: event_end_time
-      label: Event End Time
-      hint: null
-      type: time
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Manufacturer such as Ford, Chevrolet, or Packard.
+      type: text
       options: []
       required: true
     - id: 8
-      name: event_location
-      label: Event Location
-      hint: null
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Model name or series, such as Mustang, Bel Air, or Model A.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: event_description
-      label: Event Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: vehicle_class
+      label: Show Class
+      hint: Determines where you park and which judging group you join. Pick the closest fit; staff may adjust.
       type: select_one
       options:
-      - chatjimmy
+      - Antique (pre-1950)
+      - Classic (1950-1979)
+      - Modern classic (1980-1999)
+      - Truck or commercial
       - Other
+      required: true
+    - id: 10
+      name: vehicle_description
+      label: Vehicle Story
+      hint: Two or three sentences about your vehicle's history, restoration, or special features. Our announcer uses this when you roll in.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: arrival_date
+      label: Arrival Date
+      hint: The day you plan to enter the show field. Leave blank if arriving on the main show day.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: arrival_time
+      label: Estimated Arrival Time
+      hint: Roughly when you expect to reach the gate, so we can stagger load-in traffic.
+      type: time
+      options: []
+      required: false
+    - id: 13
+      name: departure_time
+      label: Estimated Departure Time
+      hint: When you expect to leave the show field, so exit lanes can be planned.
+      type: time
+      options: []
+      required: false
+    - id: 14
+      name: overnight_camping
+      label: Overnight Camping
+      hint: Whether you need a campsite near the show field for the weekend.
+      type: select_one
+      options:
+      - Yes - reserve a campsite
+      - No - day visit only
+      required: true
+    - id: 15
+      name: tshirt_size
+      label: Exhibitor T-Shirt Size
+      hint: One commemorative shirt is included with each registered vehicle.
+      type: select_one
+      options:
+      - Small
+      - Medium
+      - Large
+      - XL
+      - 2XL
+      - No thank you
+      required: false
+    - id: 16
+      name: waiver_acknowledged
+      label: Event Waiver Acknowledgment
+      hint: Confirm you have read the event rules and waiver. You will still sign the paper waiver at check-in.
+      type: select_one
+      options:
+      - I have read and accept the event rules and waiver
+      - Please email me a copy before the event
       required: true

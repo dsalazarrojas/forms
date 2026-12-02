@@ -1,34 +1,31 @@
-# inventory_management_form - Help Guide
+# Inventory Management Form - Help Guide
+
 ## Purpose
-This form is for managing inventory. It allows users to input and store information about stores, employees, products, and suppliers. This includes store ID, employee ID, product ID, quantity, product name, product description, price, reorder point, reorder quantity, vendor status, supplier ID, and supplier name.
+
+This form records a single inventory item or a single stock update for day-to-day inventory control. It is used by store managers, warehouse staff, or inventory clerks to log product details, quantity on hand, storage location, pricing, and reorder thresholds. Each submission updates the record for one product or SKU and helps keep counts, reorder decisions, and supplier information current.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-*   Enter the Store ID (field 1).
-*   Enter the Employee ID (field 2).
-*   Enter the Product ID (field 3).
-*   Enter the Quantity (field 4).
-*   Enter the Product Name (field 5).
-*   Enter the Product Description (field 6).
-*   Enter the Price (field 7).
-*   Enter the Reorder Point (field 8).
-*   Enter the Reorder Quantity (field 9).
-*   Select the Vendor status (field 10).
-*   Enter the Supplier ID (field 11).
-*   Enter the Supplier Name (field 12).
+1. Enter the product name and SKU, and select its category.
+2. Enter the quantity on hand, unit of measure, and storage location.
+3. Add the unit price, reorder point, reorder quantity, supplier name, and the name of the person making the update.
+4. Include any handling or expiration notes before submitting.
 
 ## Field-by-Field Explanation
 
-*   **Store ID (1)** (`number`, required: false): Enter the unique identifier for the store.
-*   **Employee ID (2)** (`number`, required: false): Enter the unique identifier for the employee.
-*   **Product ID (3)** (`number`, required: false): Enter the unique identifier for the product.
-*   **Quantity (4)** (`number`, required: false): Enter the current quantity of the product.
-*   **Product Name (5)** (`text`, required: false): Enter the name of the product.
-*   **Product Description (6)** (`text`, required: false): Enter a brief description of the product.
-*   **Price (7)** (`number`, required: false): Enter the price of the product.
-*   **Reorder Point (8)** (`number`, required: false): Enter the quantity at which the product should be reordered.
-*   **Reorder Quantity (9)** (`number`, required: false): Enter the quantity to order when the reorder point is reached.
-*   **Vendor (10)** (`select_one`, required: false): Select whether the product is from a vendor or not.
-*   **Supplier ID (11)** (`number`, required: false): Enter the unique identifier for the supplier.
-*   **Supplier Name (12)** (`text`, required: false): Enter the name of the supplier.
+- **Product Name** (`Product Name`, text, required): Enter the product name exactly as it appears in your inventory system.
+- **Product SKU** (`Product SKU`, text, optional): Enter the stock keeping unit code for precise matching.
+- **Product Category** (`Product Category`, select_one, optional): Select the category this product belongs to.
+- **Quantity on Hand** (`Quantity on Hand`, number, required): Enter the current count from a physical check or your inventory app.
+- **Unit of Measure** (`Unit of Measure`, select_one, optional): Select the counting unit for this product.
+- **Storage Location** (`Storage Location`, text, optional): Enter the aisle, shelf, or warehouse bay where this item is stored.
+- **Unit Price** (`Unit Price`, number, optional): Enter the unit price for valuation or ordering reference.
+- **Reorder Point** (`Reorder Point`, number, optional): Enter the quantity threshold that triggers a new order.
+- **Reorder Quantity** (`Reorder Quantity`, number, optional): Enter how much to order when the reorder point is reached.
+- **Supplier Name** (`Supplier Name`, text, optional): Enter the primary supplier for reordering.
+- **Last Updated By** (`Last Updated By`, text, optional): Enter the name of the person submitting this update for accountability.
+- **Notes** (`Notes`, text, optional): Add any handling, expiration, or quality notes.
+
+## Before Publishing
+
+This form captures a point-in-time inventory snapshot, not a full inventory management system. Each submission covers one product or SKU — instruct users to submit once per item rather than combining many products into a single text field. Verify that quantities, prices, and reorder thresholds match your inventory system before acting on them, and restrict editing access to staff who handle stock. For regulated or perishable goods, pair this form with your lot-tracking and expiration controls rather than relying on a general notes field.

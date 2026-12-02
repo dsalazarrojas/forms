@@ -1,188 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: e-portfolio-public-link-display-consent-form
+    title: E-Portfolio Public Link Consent
     pages:
     - id: 1
-      name: form_data
-      label: form data
-      hint: null
-      type: number
+      name: user_name
+      label: Full Name
+      hint: Your full name as it should appear on the consent record.
+      type: text
       options: []
       required: true
     - id: 2
-      name: participant_info
-      label: participant info
-      hint: null
-      type: text
+      name: user_email
+      label: Email Address
+      hint: The email address where we can reach you about this consent.
+      type: email
       options: []
       required: true
     - id: 3
-      name: public_link_info
-      label: public link info
-      hint: null
-      type: select_one
-      options:
-      - 'yes'
-      - 'no'
-      required: true
-    - id: 4
-      name: portfolio_link_url
-      label: portfolio link url
-      hint: null
+      name: portfolio_url
+      label: Portfolio Link
+      hint: The public URL of the e-portfolio being displayed.
       type: text
       options: []
       required: true
-    - id: 5
-      name: consent_date
-      label: consent date
-      hint: null
-      type: date
+    - id: 4
+      name: portfolio_title
+      label: Portfolio Title
+      hint: A short title or name to show on the public page, if any.
+      type: text
       options: []
       required: false
-    - id: 6
-      name: assigned_portfolio_id
-      label: assigned portfolio id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 7
-      name: assigned_tool_id
-      label: assigned tool id
-      hint: null
+    - id: 5
+      name: display_consent
+      label: Consent to Public Display
+      hint: Choose whether you allow your e-portfolio to be shown publicly.
       type: select_one
       options:
-      - chatjimmy
-      - other
+      - Yes, I Consent
+      - No, I Do Not Consent
+      required: true
+    - id: 6
+      name: display_scope
+      label: What May Be Displayed
+      hint: Select everything you agree to have shown publicly.
+      type: select_multiple
+      options:
+      - My Work Samples
+      - My Name
+      - My Photo
+      - My Contact Email
+      required: false
+    - id: 7
+      name: consent_date
+      label: Consent Date
+      hint: The date you are giving this consent.
+      type: date
+      options: []
       required: true
     - id: 8
-      name: user_email
-      label: user email
-      hint: null
-      type: email
+      name: school_name
+      label: School or Organization
+      hint: Your school or the organization hosting the public display, if applicable.
+      type: text
       options: []
       required: false
     - id: 9
-      name: user_phone
-      label: user phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: user_name
-      label: user name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: user_title
-      label: user title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: school_name
-      label: school name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: school_url
-      label: school url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: user_password
-      label: user password
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
       name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: assigned_school_id
-      label: assigned school id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: assigned_school_name
-      label: assigned school name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: assigned_school_url
-      label: assigned school url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: assigned_tool_name
-      label: assigned tool name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: assigned_tool_url
-      label: assigned tool url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: assigned_tool_id
-      label: assigned tool id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 22
-      name: assigned_tool_type
-      label: assigned tool type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: assigned_tool_url
-      label: assigned tool url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: assigned_tool_version
-      label: assigned tool version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: assigned_tool_domain
-      label: assigned tool domain
-      hint: null
+      label: Notes
+      hint: Anything else you want the person publishing the portfolio to know.
       type: text
       options: []
       required: false

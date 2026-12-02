@@ -1,196 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: ประกy Job Application
+    title: Professional Job Application
     pages:
     - id: 1
-      name: job_application_1
-      label: Resume Upload
-      hint: null
+      name: applicant_full_name
+      label: Full Name
+      hint: Enter your legal name as it should appear on employment records
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
+      name: applicant_email
+      label: Email Address
+      hint: We will use this for all application updates
+      type: email
       options: []
       required: true
     - id: 3
-      name: job_title
-      label: job title
-      hint: null
+      name: applicant_phone
+      label: Phone Number
+      hint: Include country code if outside the hiring region
       type: text
       options: []
       required: true
     - id: 4
-      name: work_experience_1
-      label: work experience 1
-      hint: null
+      name: position_applied
+      label: Position Applied For
+      hint: e.g., Marketing Coordinator, Software Engineer, Store Manager
       type: text
       options: []
       required: true
     - id: 5
-      name: work_experience_2
-      label: work experience 2
-      hint: null
-      type: text
-      options: []
+      name: preferred_location
+      label: Preferred Work Location
+      hint: Choose your primary preference
+      type: select_one
+      options:
+      - On-site
+      - Hybrid
+      - Remote
+      - Open to any
       required: true
     - id: 6
-      name: job_description
-      label: Job Description
-      hint: null
-      type: text
-      options: []
+      name: employment_type
+      label: Desired Employment Type
+      hint: Select one
+      type: select_one
+      options:
+      - Full-time
+      - Part-time
+      - Contract
+      - Internship
       required: true
     - id: 7
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
+      name: years_experience
+      label: Years of Relevant Experience
+      hint: Overall years in this field
+      type: number
       options: []
       required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: recent_job_title
+      label: Most Recent Job Title
+      hint: Your current or last role
+      type: text
       options: []
       required: true
     - id: 9
-      name: resume_upload_1
-      label: Resume Upload 1
-      hint: null
-      type: text
+      name: work_history_summary
+      label: Brief Work History Summary
+      hint: Summarize 2–3 recent roles, employers, and key achievements in 3–5 sentences
+      type: note
       options: []
       required: true
     - id: 10
-      name: resume_upload_2
-      label: Resume Upload 2
-      hint: null
+      name: highest_education
+      label: Highest Education Completed
+      hint: Select your highest credential
+      type: select_one
+      options:
+      - High School / GED
+      - Associate Degree
+      - Bachelor Degree
+      - Master Degree
+      - Doctorate
+      - Other / In Progress
+      required: true
+    - id: 11
+      name: resume_link
+      label: Resume Link or File Name
+      hint: Paste a shareable link or the exact file name you will email to hiring
       type: text
       options: []
       required: true
-    - id: 11
-      name: resume_upload_3
-      label: Resume Upload 3
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 12
-      name: resume_upload_4
-      label: Resume Upload 4
-      hint: null
+      name: portfolio_link
+      label: Portfolio or LinkedIn URL
+      hint: Optional link to portfolio, LinkedIn, or work samples
       type: text
       options: []
       required: false
     - id: 13
-      name: resume_upload_5
-      label: Resume Upload 5
-      hint: null
-      type: text
+      name: available_start_date
+      label: Earliest Available Start Date
+      hint: When you could begin if offered the role
+      type: date
       options: []
-      required: false
+      required: true
     - id: 14
-      name: referees
-      label: referees
-      hint: null
+      name: referees_available
+      label: Professional References Available
+      hint: Can you provide two professional references on request?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Yes — available on request
+      - Yes — contact details attached in resume
+      - No — please discuss at interview
+      required: true
     - id: 15
-      name: referees_2
-      label: referees 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: job_application_status
-      label: Job Application Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 17
-      name: work_experience_3
-      label: work experience 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: referees_3
-      label: referees 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: referees_4
-      label: referees 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: referees_5
-      label: referees 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: referees_6
-      label: referees 6
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: referees_7
-      label: referees 7
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: upload_resume_1
-      label: Resume 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: upload_resume_2
-      label: Resume 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: upload_resume
-      label: Resume
-      hint: null
-      type: text
+      name: additional_information
+      label: Additional Information
+      hint: Anything else the hiring team should know — eligibility, accommodations, or notes
+      type: note
       options: []
       required: false

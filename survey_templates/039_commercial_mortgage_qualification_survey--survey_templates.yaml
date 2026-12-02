@@ -5,43 +5,43 @@ inputSchema:
     pages:
     - id: 1
       name: section_broker_info
-      label: -- Referral/Broker Information --
-      hint: null
+      label: Referral or Broker Information
+      hint: Fill in this section when a broker or referral partner introduced the borrower.
       type: note
       options: []
       required: false
     - id: 2
       name: referring_broker
-      label: Name of Referring Broker (If applicable)
-      hint: null
+      label: Name of referring broker
+      hint: The name of the broker or referral partner who sent the borrower to us, if any.
       type: text
       options: []
       required: false
     - id: 3
       name: section_borrower_info
-      label: -- Borrower and Property Details --
-      hint: null
+      label: Borrower and Property Details
+      hint: Enter the details of the borrower and the property in question.
       type: note
       options: []
       required: false
     - id: 4
       name: borrower_name
-      label: Entity or Individual Borrower Name
-      hint: null
+      label: Entity or individual borrower name
+      hint: The legal name of the business entity or the person applying for the loan.
       type: text
       options: []
       required: true
     - id: 5
       name: property_address
-      label: Subject Property Address
-      hint: null
+      label: Subject property address
+      hint: The street address of the property the loan would be secured against.
       type: text
       options: []
       required: true
     - id: 6
       name: property_type
-      label: Property Type
-      hint: null
+      label: Property type
+      hint: Pick the category that best describes the property.
       type: select_one
       options:
       - Multi-Family
@@ -55,8 +55,8 @@ inputSchema:
       required: true
     - id: 7
       name: property_status
-      label: Property Status
-      hint: null
+      label: Property status
+      hint: Is the property used by the owner, rented to tenants, or being developed?
       type: select_one
       options:
       - Owner Occupied
@@ -65,36 +65,36 @@ inputSchema:
       required: true
     - id: 8
       name: occupancy_rate
-      label: Current Occupancy Rate (%)
-      hint: null
+      label: Current occupancy rate (percentage)
+      hint: The share of the property that is currently occupied, if it is leased.
       type: number
       options: []
       required: false
     - id: 9
       name: section_loan_terms
-      label: -- Proposed Loan Terms --
-      hint: null
+      label: Proposed Loan Terms
+      hint: Describe the loan you are looking for based on your best current estimates.
       type: note
       options: []
       required: false
     - id: 10
       name: estimated_property_value
-      label: Estimated Current Property Value
-      hint: null
+      label: Estimated current property value
+      hint: The value you believe the property is worth today, in your local currency.
       type: number
       options: []
       required: true
     - id: 11
       name: mortgage_loan_amount
-      label: Desired Loan Amount
-      hint: null
+      label: Desired loan amount
+      hint: The amount you would like to borrow, in your local currency.
       type: number
       options: []
       required: true
     - id: 12
       name: loan_transaction_type
-      label: Transaction Type
-      hint: null
+      label: Transaction type
+      hint: What kind of loan you are seeking with the numbers you entered.
       type: select_one
       options:
       - Purchase
@@ -104,8 +104,8 @@ inputSchema:
       required: true
     - id: 13
       name: estimated_credit_score
-      label: Borrower Estimated Credit Score
-      hint: null
+      label: Borrower estimated credit score range
+      hint: Pick the range that best matches the borrower's current credit score.
       type: select_one
       options:
       - 740+ (Excellent)
@@ -115,36 +115,36 @@ inputSchema:
       required: true
     - id: 14
       name: section_borrower_contact
-      label: -- Contact Information --
-      hint: null
+      label: Contact Information
+      hint: Enter the details of the person we should contact about this request.
       type: note
       options: []
       required: false
     - id: 15
       name: primary_contact_name
-      label: Primary Contact Full Name
-      hint: null
+      label: Primary contact full name
+      hint: The name of the person responsible for this loan request.
       type: text
       options: []
       required: true
     - id: 16
       name: primary_contact_email
-      label: Email Address
-      hint: null
+      label: Email address
+      hint: A working email where the loan team can reach the contact.
       type: email
       options: []
       required: true
     - id: 17
       name: primary_contact_phone
-      label: Phone Number
-      hint: null
+      label: Phone number
+      hint: A phone number where the contact can be reached during business hours.
       type: text
       options: []
       required: true
     - id: 18
       name: additional_loan_notes
-      label: Additional Loan or Property Details
-      hint: null
+      label: Additional loan or property details
+      hint: Include anything that would help us understand the request, such as existing debt or a timeline.
       type: text
       options: []
       required: false

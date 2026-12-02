@@ -1,42 +1,59 @@
 # Tech Competition Project Submission Form - Help Guide
+
 ## Purpose
-This form is for submitting project proposals to a tech competition. It captures essential information about the project, including team details and project tags.
+
+This form lets a team or individual submit a project for entry into a technology competition. It collects the submitter's contact details, team information, and a description of the project so judges can sort entries by category and reach the team if something is missing. Competition organizers use the answers to confirm eligibility, prepare the judging pool, and communicate deadlines and results.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your First Name and Last Name in the required fields.
-2. Enter your Email address.
-3. Provide a brief description of your project, including a link to the project's web URL if applicable.
-4. Confirm that you are submitting a project proposal (select "Team Project Submission" or other options).
-5. Confirm that the team members are correctly represented (select "Team Member 1" to "Team Member 5", or other options).
-6. Confirm that the files are correctly selected (select "File 1" to "File 5", or other options).
-7. Choose relevant project and team tags.
-8. Select a category for your project.
-9. Optionally, you can provide additional project and team tags.
-10. Finally, submit your project proposal.
+1. Enter your first and last name and the email address where you want competition updates sent.
+2. Provide your team name and the number of people on the team (enter 1 if you are competing alone).
+3. Give your project a clear title, choose the category that fits it best, and write a short description of what it does.
+4. If you have a demo, code repository, or submission file, add the links in the Project URL and Project File Link fields.
+5. Select the tags that describe your project, then confirm that you have read the competition rules before submitting.
 
 ## Field-by-Field Explanation
 
-* **First Name** (Text, Required): Enter your first name.
-* **Last Name** (Text, Required): Enter your last name.
-* **Email** (Email, Required): Enter your email address.
-* **Phone** (Text, Optional): Enter your phone number (not required).
-* **Team Size** (Number, Optional): Enter the number of team members.
-* **Project Title** (Text, Optional): Enter a brief title for your project.
-* **Project Description** (Text, Optional): Enter a description of your project.
-* **Project URL** (Text, Optional): Enter the URL of your project (if available).
-* **Project File** (Text, Optional): Enter the path to a file associated with your project.
-* **Confirm Project** (Select, Optional): Confirm that this is a project proposal.
-* **Confirm Team** (Select, Optional): Confirm that the team members listed are correct.
-* **Confirm File** (Select, Optional): Confirm that the files listed are correct.
-* **Project Tags** (Select, Multiple, Optional): Choose relevant tags for your project.
-* **Team Tags** (Select, Multiple, Optional): Choose relevant tags for your team.
-* **Project Category** (Select, Multiple, Optional): Choose a category for your project.
-* **Project Tags** (Text, Optional): Enter additional project tags.
-* **Team Tags** (Text, Optional): Enter additional team tags.
-* **Project Description 2** (Text, Optional): Enter an extended description of your project.
-* **Project Tags 2** (Select, Multiple, Optional): Choose additional tags for your project.
-* **Team Tags 2** (Select, Multiple, Optional): Choose additional tags for your team.
-* **Project Category 2** (Select, Multiple, Optional): Choose an additional category for your project.
-* **Project File 2** (Text, Optional): Enter the path to an additional file associated with your project.
+* **First Name**: The submitter's first name.
+	+ Type: Text
+	+ Required: True
+* **Last Name**: The submitter's last name.
+	+ Type: Text
+	+ Required: True
+* **Email**: The address where competition updates and judging results are sent.
+	+ Type: Email
+	+ Required: True
+* **Team Name**: The team's name, or the submitter's own name for individual entries.
+	+ Type: Text
+	+ Required: True
+* **Team Size**: The total number of people on the team, including the submitter.
+	+ Type: Number
+	+ Required: True
+* **Project Title**: A short, descriptive title for the project.
+	+ Type: Text
+	+ Required: True
+* **Project Category**: The competition category that best fits the project.
+	+ Type: Select One
+	+ Required: True
+* **Project Description**: A summary of what the project does, who it is for, and how it works.
+	+ Type: Text
+	+ Required: True
+* **Project URL**: A link to a demo, code repository, or website for the project.
+	+ Type: Text
+	+ Required: False
+* **Project File Link**: A link to the submission file or package provided for judging.
+	+ Type: Text
+	+ Required: False
+* **Project Tags**: Tags that describe the project and help judges sort submissions.
+	+ Type: Select Multiple
+	+ Required: False
+* **I Confirm I Have Read the Competition Rules**: Confirms the submitter has read and agrees to the competition rules and deadlines.
+	+ Type: Select One
+	+ Required: True
+
+## Before Publishing
+
+- Link to the full competition rules document and the eligibility criteria (age, location, team limits) from this page so submitters can actually verify the rules before checking the confirmation box.
+- State the submission deadline and whether late entries are accepted, and remind submitters that the Project URL and Project File Link fields cannot be changed after submission if your system does not support edits.
+- Warn submitters not to include personal data, proprietary company information, or unpublished ideas beyond what the form asks for, especially if submissions may be shown publicly.
+- Confirm your data retention and privacy policy for submitted projects before publishing, and note who will have access to the entries during judging.

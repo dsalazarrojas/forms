@@ -1,40 +1,36 @@
-# Surgical Precision Evaluation Survey - Help Guide
+# Surgical Precision Evaluation Survey — Help Guide
 
 ## Purpose
-This form is designed to evaluate the precision of surgical procedures. It gathers information on various aspects of the surgery, including case type, duration, peer and self-satisfaction, and other relevant factors. The form is used to assess the quality of surgical precision in different contexts.
+This survey collects peer and self evaluations of surgical case precision for training and review purposes. Surgeons or trainees complete it after a case to rate precision, note their satisfaction, and recommend follow-up. The results support informal feedback and discussion — they are not a formal competency or credentialing assessment.
 
 ## How To Complete This Form
-
-1. Review the form carefully before filling it out.
-2. Answer each question based on your experience and observation.
-3. Be as specific and detailed as possible in your responses.
-4. Fill out the form completely, but do not feel obligated to answer questions that do not apply.
+- Enter your name, or leave it blank if you prefer an anonymous response.
+- Describe the case: its type and how long it took.
+- Rate the surgical precision and explain the basis for your rating.
+- Indicate how satisfied you and any peers were with the case.
+- Add specific observations about technique and any recommended follow-up.
+- Add any additional comments, then enter today's date.
 
 ## Field-by-Field Explanation
+- **Evaluator Name** (`evaluator_name`, text, optional): Your name; leave blank for an anonymous response.
+- **Case Type** (`case_type`, select_one, required): The type of case being evaluated.
+- **Case Duration** (`case_duration`, select_one, required): How long the case took.
+- **Precision Rating** (`precision_rating`, select_one, required): Your rating of surgical precision for this case.
+- **Rating Reason** (`rating_reason`, text, required): Explain the basis for your rating.
+- **Self Satisfaction** (`self_satisfaction`, select_one, required): Your own satisfaction with how the case went.
+- **Peer Satisfaction** (`peer_satisfaction`, select_one, required): The satisfaction level of peers reviewing the case.
+- **Technique Feedback** (`technique_feedback`, text, optional): Specific observations about technique and precision.
+- **Recommended Follow-Up** (`recommended_action`, select_one, optional): What should happen next for this case or surgeon.
+- **Additional Comments** (`comments`, text, optional): Any other feedback relevant to the review.
+- **Review Date** (`review_date`, date, required): Today's date when the evaluation is completed.
 
-* **introduction**: This is a brief introduction to the form. Please read it carefully before proceeding.
-* **case_type**: Indicate whether the case was of a simple or complex nature. Choose the option that best describes the case.
-* **rating**: Provide your rating of the surgical precision based on your assessment. The options are:
-	+ Not rated
-	+ Satisfactory
-	+ Unsatisfactory
-	+ Not assessed
-* **comments**: Provide any comments you have on the case.
-* **rating_reason**: Explain the reason for your rating.
-* **surgical_precisoin**: Enter the numerical value of surgical precision.
-* **surgical_precision_out**: Enter the numerical value of surgical precision out.
-* **case_type_out**: Indicate the type of case (None, Simple, Complex).
-* **case_duration**: Indicate the duration of the case (Less than 30 minutes, 30-60 minutes, More than 1 hour).
-* **peer_satisfaction**: Indicate your satisfaction with peer feedback.
-* **self_satisfaction**: Indicate your satisfaction with the procedure.
-* **peer_comments**: Provide any comments on peer feedback.
-* **self_comments**: Provide any comments on your satisfaction.
-* **surgical_precision_out_comments**: Enter any comments on surgical precision out.
-* **case_duration_comments**: Enter any comments on the duration of the case.
-* **case_type_comments**: Provide any comments on the type of case.
-* **rating_out_comments**: Enter any comments on your rating.
-* **other_comments**: Enter any other comments or feedback.
+## Tips
+- Be specific in the rating reason and technique feedback so the review is useful.
+- Keep your comments professional and constructive, since this is shared in a training setting.
+- Do not include any patient-identifying information in your responses.
 
-Please note that some fields are marked as "required" and others as "not required". Make sure to fill out only the fields that are required and leave the rest optional. 
-
-This guide will help you complete the form efficiently and effectively, providing valuable insights into surgical precision.
+## Before publishing
+- This survey is a peer- and self-evaluation tool for training review; it is not a validated clinical assessment and should not be used alone to determine competency, credentialing, or clinical privileges.
+- Do not collect patient identifiers in this form; keep responses focused on technique and process.
+- Results should be used within your training program's established feedback procedures, not as an official skill certification.
+- If responses are stored or shared, follow your institution's privacy and quality-review protections.

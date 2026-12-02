@@ -1,62 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_hazard_control_report_form
+    title: Industrial Hazard Control Report
     pages:
     - id: 1
       name: company_name
       label: Company Name
-      hint: null
+      hint: Enter the name of the company or site where the hazard was found.
       type: text
       options: []
       required: true
     - id: 2
       name: location
       label: Location
-      hint: null
+      hint: Building, floor, department, or machine area where the hazard exists.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: job_title
-      label: Job Title
-      hint: null
+      label: Reporter Job Title
+      hint: Your position within the company, so safety staff know who to reach.
       type: text
       options: []
       required: false
     - id: 4
       name: hazard_id
-      label: Hazard Id
-      hint: null
-      type: number
+      label: Hazard ID (if assigned)
+      hint: Leave this blank unless the site already assigned the hazard a tracking number.
+      type: text
       options: []
       required: false
     - id: 5
       name: hazard_level
-      label: Hazard Level
-      hint: null
-      type: number
-      options: []
-      required: false
+      label: Hazard Severity
+      hint: Rate how serious an injury or damage the hazard could cause.
+      type: select_one
+      options:
+      - Low
+      - Moderate
+      - High
+      - Critical
+      required: true
     - id: 6
       name: date_identified
       label: Date Identified
-      hint: null
+      hint: The day you first noticed the hazard.
       type: date
       options: []
       required: true
     - id: 7
       name: date_reported
       label: Date Reported
-      hint: null
+      hint: The day this report is being filed.
       type: date
       options: []
       required: true
     - id: 8
       name: hazard_type
       label: Hazard Type
-      hint: null
-      type: select_multiple
+      hint: Select every category that applies to this hazard.
+      type: select_one
       options:
       - Fire
       - Chemical
@@ -67,21 +71,21 @@ inputSchema:
     - id: 9
       name: hazard_description
       label: Hazard Description
-      hint: null
+      hint: Describe where the hazard is and why it is dangerous in plain detail.
       type: text
       options: []
       required: true
     - id: 10
-      name: corrective_action
-      label: Corrective Action
-      hint: null
+      name: immediate_action_taken
+      label: Immediate Action Taken
+      hint: What was done at once to reduce the risk (e.g. cordoned off, shut down).
       type: text
       options: []
       required: true
     - id: 11
       name: prevention_method
       label: Prevention Method
-      hint: null
+      hint: Choose the main way this hazard should be prevented in the future.
       type: select_one
       options:
       - Regular inspections
@@ -92,64 +96,57 @@ inputSchema:
       required: true
     - id: 12
       name: preventive_measures
-      label: Preventive Measures
-      hint: null
+      label: Additional Preventive Measures
+      hint: Note any extra steps beyond the chosen prevention method.
       type: text
       options: []
       required: false
     - id: 13
       name: notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Anything else safety staff should know about this hazard.
       type: text
       options: []
       required: false
     - id: 14
       name: submitter
-      label: Submitter
-      hint: null
+      label: Submitter Name
+      hint: Full name of the person filing this report.
       type: text
       options: []
       required: true
     - id: 15
       name: reviewer
-      label: Reviewer
-      hint: null
+      label: Reviewer Name
+      hint: Leave blank unless you are the reviewer recording your review.
       type: text
       options: []
       required: false
     - id: 16
       name: approver
-      label: Approver
-      hint: null
+      label: Approver Name
+      hint: Name of the person authorizing the corrective action (if applicable).
       type: text
       options: []
       required: false
     - id: 17
       name: approved_date
       label: Approved Date
-      hint: null
+      hint: The day the corrective action was approved (if applicable).
       type: date
       options: []
       required: false
     - id: 18
-      name: submitted_date
-      label: Submitted Date
-      hint: null
+      name: completed_date
+      label: Completed Date
+      hint: The day all corrective actions were completed (if applicable).
       type: date
       options: []
       required: false
     - id: 19
-      name: completed_date
-      label: Completed Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
       name: status
-      label: Status
-      hint: null
+      label: Report Status
+      hint: Update this as the report moves toward resolution.
       type: select_one
       options:
       - Open
@@ -158,31 +155,24 @@ inputSchema:
       - Duplicate
       - Closed
       required: true
-    - id: 21
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
+    - id: 20
       name: follow_up
-      label: Follow-up
-      hint: null
+      label: Follow-up Action
+      hint: Describe next steps or actions that still need to happen.
       type: text
       options: []
       required: false
-    - id: 23
+    - id: 21
       name: follow_up_date
       label: Follow-up Date
-      hint: null
+      hint: The target date for the next follow-up.
       type: date
       options: []
       required: false
-    - id: 24
+    - id: 22
       name: follow_up_status
       label: Follow-up Status
-      hint: null
+      hint: Current state of the follow-up action, separate from overall report status.
       type: select_one
       options:
       - Open
@@ -191,10 +181,10 @@ inputSchema:
       - Duplicate
       - Closed
       required: false
-    - id: 25
+    - id: 23
       name: assigned_to
-      label: Assigned to
-      hint: null
+      label: Assigned To
+      hint: Name of the person responsible for resolving this hazard.
       type: text
       options: []
       required: false

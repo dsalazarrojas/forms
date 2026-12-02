@@ -158,7 +158,7 @@ inputSchema:
       options:
       - Yes - Fully explained
       - Yes - Partially explained
-      - 'False'
+      - No - Not explained
       required: true
     - id: 20
       name: information_understanding
@@ -177,8 +177,8 @@ inputSchema:
       hint: Did you explain consequences
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: risks_details
@@ -193,8 +193,8 @@ inputSchema:
       hint: Did you offer other options
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: true
     - id: 24
@@ -210,8 +210,8 @@ inputSchema:
       hint: Did anyone witness the refusal
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 26
       name: witness_names
@@ -226,8 +226,8 @@ inputSchema:
       hint: Were family members present or consulted
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 28
       name: family_details
@@ -242,8 +242,8 @@ inputSchema:
       hint: Will you follow up with client
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 30
       name: follow_up_date
@@ -272,8 +272,8 @@ inputSchema:
       hint: Has management been informed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 34
       name: report_status

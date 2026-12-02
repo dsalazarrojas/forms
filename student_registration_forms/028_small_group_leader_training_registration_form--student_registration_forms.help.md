@@ -1,38 +1,29 @@
-<thinking>
-# small_group_leader_training_registration_form - Help Guide
+# Small Group Leader Training Registration - Help Guide
 
-This form is for students to register for small group leader training sessions. The training sessions are typically offered on specific dates and students must register with their full name, email, and phone number to secure their spot. The form also collects date of birth and additional notes about the student.
-
-Before proceeding, please ensure that you are not already registered for this training session and that you have not filled this form previously.
-
-The form is divided into multiple sections, each with a specific field that requires attention. Below is a step-by-step guide on how to complete this form correctly.
+## Purpose
+Use this form to register for small group leader training. It is filled out by new and returning leaders, and it collects their contact details, their preferred training session, and whether they have led a small group before so the coordinator can seat them in the right track. A spot is reserved in the selected session once the form is submitted.
 
 ## How To Complete This Form
-
-To complete this form, follow the steps below:
-
-1. Enter your full name in the "Full Name" field.
-2. Enter your email address in the "Email" field.
-3. If you have a phone number, enter it in the "Phone" field. This is not required but recommended for communication purposes.
-4. If you have a date of birth, enter it in the "Date of Birth" field. This is not required but may be needed for specific training session prerequisites.
-5. Select your preferred training session date from the "Training Session" dropdown menu.
-6. If you have been assigned a tool, enter it in the "Assigned Tool" field. This is not required but may be relevant for training purposes.
-7. If you have any additional notes, enter them in the "Additional Notes" field. This is not required but recommended for providing context.
+1. Enter your name and email so we can send your confirmation and training materials.
+2. Pick the session that fits your schedule from the dropdown; the exact dates are listed on the training calendar.
+3. Tell us whether you have led a small group before so we can place you in the appropriate track.
+4. Use the notes field for anything that affects your participation, such as accessibility or scheduling needs.
 
 ## Field-by-Field Explanation
-
-* **Full Name** (`full_name`, `text`, required): Enter your full name as it appears on your official documents.
-* **Email** (`email`, `text`, required): Enter a valid email address where you can be reached for updates and information.
-* **Phone** (`phone`, `text`, optional): Enter your phone number for easier communication.
-* **Date of Birth** (`date_of_birth`, `date`, optional): Enter your date of birth if it's required for this training session.
-* **Training Session** (`training_session`, `select_one`, required): Select the date of your preferred training session from the dropdown menu.
-* **Assigned Tool** (`assigned_tool`, `text`, optional): If you have been assigned a specific tool, enter it here.
-* **Additional Notes** (`additional_notes`, `note`, optional): Enter any additional information that may be relevant for your training session.
+* **Full Name** (`full_name`, text, required): Your full legal name.
+* **Email Address** (`email`, email, required): Where confirmation and materials are sent.
+* **Phone Number** (`phone`, text, optional): A backup way to reach you about the session.
+* **Date of Birth** (`date_of_birth`, date, optional): Only if the training has an age requirement.
+* **Preferred Training Session** (`training_session`, select_one, required): Tuesday Evening, Wednesday Evening, or Saturday Morning.
+* **Have You Led a Small Group Before?** (`previous_experience`, select_one, required): Yes or No, used to choose the right track.
+* **Additional Notes** (`additional_notes`, text, optional): Needs or context the coordinator should know.
 
 ## Tips
+* Register early; sessions can fill up, and the form reserves a spot in the session you select.
+* Check the training calendar for the exact dates before choosing a session.
+* If you need to switch sessions after registering, contact the training coordinator rather than submitting a second form.
 
-* Ensure that you are not already registered for this training session.
-* Double-check that you have entered the correct information in each field.
-* If you need help or have questions, contact your instructor or the training coordinator.
-
-This form is designed to collect necessary information for your small group leader training session. Please complete it accurately and thoroughly to ensure a smooth experience.
+## Before publishing
+* Confirm the session names and dates in the Training Session options match the actual schedule before publishing, so people don't register for a session that doesn't exist.
+* If you keep the Date of Birth field, tell users why it's collected and, if leaders may be minors, make sure you have the right consent and privacy measures in place.
+* Decide who reviews registrations and how people are notified of their confirmed session; the form only collects the request, it does not send confirmations by itself.

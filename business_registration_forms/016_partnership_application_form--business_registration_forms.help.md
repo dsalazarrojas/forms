@@ -1,67 +1,34 @@
-# partnership_application_form - Help Guide
+# Business Partnership Application Form - Help Guide
+
 ## Purpose
-The partnership application form is used to collect information about a partnership application. This includes details about the partner's name, business name, contact information, and the reason for the application.
+
+This form lets businesses and individuals apply to become an official partner — reseller, referral, technology, or strategic ally — of the organization. It collects applicant identity, business details, the type of partnership sought, and a brief case for why the relationship would be mutually beneficial. Reviewers use the submission to assess fit, verify the business, and decide on next steps.
 
 ## How To Complete This Form
 
-1.  Enter the **partner name** in the text field provided. This is the name of the person or entity applying for the partnership.
-2.  Enter the **business name** in the text field provided. This is the name of the business or organization the partner is associated with.
-3.  Enter your **email address** in the correct format (e.g., `example@example.com`). This is the contact information for the partner or their representative.
-4.  Enter your **phone number** in the format `XXX-XXX-XXXX` or `XXX XXX XXX`. This is the phone number for the partner or their representative.
-5.  Provide a brief description of the **application reason** in the text field provided. This will help the reviewing authority understand the purpose of the application.
-6.  Select a **status** for the application from the dropdown menu. Choose from Active, Pending, or Denied.
-7.  Enter your **partner address** in the text field provided. This is the address of the partner or their representative.
-8.  Enter your **business address** in the text field provided. This is the address of the business or organization the partner is associated with.
-9.  Select the **business type** from the available options. This will help the reviewing authority understand the nature of the business.
-10.  Enter the **partner duration** in the numeric field provided. This is the number of months, days, or years the partner has been associated with the business.
-11.  Select the **partner duration unit** from the dropdown menu. Choose from Month, Day, or Year.
-12.  Enter the **partner duration year** in the numeric field provided. This is the year the partner has been associated with the business.
-13.  Enter the **partner duration month** in the numeric field provided. This is the month the partner has been associated with the business.
-14.  Enter the **partner duration day** in the numeric field provided. This is the day the partner has been associated with the business.
-15.  Enter the **partner duration time** in the format `HH:MM AM/PM`. This is the time of day the partner has been associated with the business.
-16.  Select the **partner duration period** from the dropdown menu. Choose from AM, PM, or Both.
-17.  Select the **partner duration frequency** from the dropdown menu. Choose from Week, Day, Month, or Year.
-18.  Enter the **partner duration start time** in the format `HH:MM AM/PM`. This is the start time of the partner’s duration.
-19.  Enter the **partner duration start date** in the format `MM/DD/YYYY`. This is the start date of the partner’s duration.
-20.  Select the **partner duration start period** from the dropdown menu. Choose from AM, PM, or Both.
-21.  Select the **partner duration start frequency** from the dropdown menu. Choose from Week, Day, Month, or Year.
-22.  Enter the **partner duration end time** in the format `HH:MM AM/PM`. This is the end time of the partner’s duration.
-23.  Enter the **partner duration end date** in the format `MM/DD/YYYY`. This is the end date of the partner’s duration.
-24.  Select the **partner duration end period** from the dropdown menu. Choose from AM, PM, or Both.
-25.  Select the **partner duration end frequency** from the dropdown menu. Choose from Week, Day, Month, or Year.
-26.  Enter a **partner duration note** in the text field provided. This is any additional information about the partner’s duration.
+Start with your personal and business legal names and address, then choose your business type and the partnership model you want. Write concise, specific descriptions of your business and your partnership goals — reviewers prioritize clarity over length — and finish by confirming how long you have operated, entering today's date, and signing with your full legal name.
 
 ## Field-by-Field Explanation
 
-* **partner_name**: Enter the name of the partner.
-* **business_name**: Enter the name of the business or organization the partner is associated with.
-* **email**: Enter your email address in the correct format (e.g., `example@example.com`).
-* **phone_number**: Enter your phone number in the format `XXX-XXX-XXXX` or `XXX XXX XXX`.
-* **application_reason**: Provide a brief description of the application reason.
-* **status**: Select a status for the application from the dropdown menu.
-* **partner_address**: Enter your partner address in the text field provided.
-* **business_address**: Enter your business address in the text field provided.
-* **business_type**: Select the business type from the available options.
-* **partner_since**: Enter the partner duration in the numeric field provided.
-* **partner_since_unit**: Select the unit of the partner duration from the dropdown menu.
-* **partner_since_year**: Enter the year the partner has been associated with the business.
-* **partner_since_month**: Enter the month the partner has been associated with the business.
-* **partner_since_day**: Enter the day the partner has been associated with the business.
-* **partner_since_time**: Enter the time of day the partner has been associated with the business.
-* **partner_since_period**: Select the period of the partner duration from the dropdown menu.
-* **partner_since_frequency**: Select the frequency of the partner duration from the dropdown menu.
-* **partner_since_start_time**: Enter the start time of the partner’s duration in the format `HH:MM AM/PM`.
-* **partner_since_start_date**: Enter the start date of the partner’s duration in the format `MM/DD/YYYY`.
-* **partner_since_start_period**: Select the start period of the partner duration from the dropdown menu.
-* **partner_since_start_frequency**: Select the start frequency of the partner duration from the dropdown menu.
-* **partner_since_end_time**: Enter the end time of the partner’s duration in the format `HH:MM AM/PM`.
-* **partner_since_end_date**: Enter the end date of the partner’s duration in the format `MM/DD/YYYY`.
-* **partner_since_end_period**: Select the end period of the partner duration from the dropdown menu.
-* **partner_since_end_frequency**: Select the end frequency of the partner duration from the dropdown menu.
-* **partner_since_note**: Enter any additional information about the partner’s duration.
+- **Partnership Application Overview** (`introduction`, note): Explains the review is confidential and that submitting the form is an application, not an approval.
+- **Applicant Full Name** (`applicant_name`, text, required): Legal name of the primary contact applying on behalf of the business.
+- **Business or Organization Name** (`business_name`, text, required): Legal business name as registered. Example: "Riverstone Media LLC."
+- **Business Type** (`business_type`, select_one, required): Legal structure of the business — LLC, corporation, sole proprietorship, etc.
+- **Business Address** (`business_address`, text, required): Principal office address for verification and correspondence.
+- **Contact Email** (`contact_email`, email, required): Primary contact email. Must be valid format.
+- **Contact Phone** (`contact_phone`, text): Best phone for follow-up. Example: "555-123-4567."
+- **Type of Partnership Sought** (`partnership_type`, select_one, required): Reseller, referral, integration, co-branding, or strategic alliance.
+- **Brief Business Description** (`business_description`, text, required): 2–3 sentences on what you do and who you serve. Example: "We provide accounting software for independent retailers."
+- **Partnership Goals and Expected Benefits** (`partnership_goals`, text, required): Why you want this partnership and mutual value. Be specific: "We would resell your POS system to our 200 retail clients."
+- **Years in Operation** (`years_in_operation`, select_one): Business maturity bracket.
+- **Application Date** (`application_date`, date, required): Submission date — usually today.
+- **Applicant Signature** (`signature`, text, required): Type your full legal name as an electronic signature.
+
+## Before publishing
+
+Customize the partnership-type and business-type lists to match the programs you actually offer — offering a "Technology Integration" that you don't support creates unfulfillable expectations. This application collects business information for review only; it does not guarantee partnership approval, enrollment, or compliance with any business-registration regulation. Add your eligibility criteria, review timeline, and privacy notice explaining how applicant data is used, stored, and retained, and link to your partnership terms.
 
 ## Tips
 
-* Make sure to fill in all required fields before submitting the form.
-* If you're unsure about any field, reach out to the relevant department or authority for clarification.
-* Double-check your entries for accuracy before submitting the form.
+- Keep descriptions short but concrete — reviewers should understand your customer base and value proposition in under a minute.
+- Make only identity and intent fields required; keep phone and years in operation optional to reduce abandonment from new businesses.

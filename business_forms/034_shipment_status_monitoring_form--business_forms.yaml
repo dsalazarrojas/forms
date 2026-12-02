@@ -1,97 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: shipment_status_monitoring_form
+    title: Shipment Status Monitoring Form
     pages:
     - id: 1
-      name: shipment_status
-      label: Shipments Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: tracking_number
       label: Tracking Number
-      hint: null
+      hint: The tracking number assigned to this shipment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: carrier
+      label: Carrier
+      hint: Courier or carrier handling the shipment.
       type: text
       options: []
       required: false
     - id: 3
       name: shipment_date
       label: Shipment Date
-      hint: null
+      hint: Date the shipment was sent.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: shipment_time
       label: Shipment Time
-      hint: null
+      hint: Time the shipment was sent, if known.
       type: time
       options: []
       required: false
     - id: 5
-      name: shipment_status
-      label: Status
-      hint: null
+      name: current_status
+      label: Current Status
+      hint: Where the shipment is right now. Update this as the shipment moves.
       type: select_one
       options:
-      - On the way
+      - In Transit
+      - Out for Delivery
+      - Delivered
       - Delayed
       - Cancelled
-      - Arrived
-      required: false
+      - Returned to Sender
+      required: true
     - id: 6
-      name: shipper_name
-      label: Shipper Name
-      hint: null
-      type: text
+      name: status_date
+      label: Status Update Date
+      hint: Date of this status update, so history stays accurate.
+      type: date
       options: []
       required: false
     - id: 7
-      name: shipper_phone
-      label: Shipper Phone
-      hint: null
-      type: text
+      name: estimated_delivery
+      label: Estimated Delivery Date
+      hint: Expected delivery date, if the carrier has provided one.
+      type: date
       options: []
       required: false
     - id: 8
+      name: shipper_name
+      label: Shipper Name
+      hint: Company or person who sent the shipment.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: shipper_email
       label: Shipper Email
-      hint: null
+      hint: Contact email for the shipper.
       type: email
       options: []
       required: false
-    - id: 9
-      name: shipper_address
-      label: Shipper Address
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 10
-      name: consignment_note
-      label: Consignment Note
-      hint: null
+      name: shipper_phone
+      label: Shipper Phone
+      hint: Contact phone for the shipper.
       type: text
       options: []
       required: false
     - id: 11
-      name: shipper_message
-      label: Shipper Message
-      hint: null
+      name: consignment_note
+      label: Consignment Note
+      hint: Reference numbers or notes on the consignment, such as a packing list number.
       type: text
       options: []
       required: false
     - id: 12
-      name: shipment_status_history
-      label: Shipment Status History
-      hint: null
-      type: select_multiple
-      options:
-      - On the way
-      - Delayed
-      - Cancelled
-      - Arrived
+      name: update_notes
+      label: Update Notes
+      hint: Details about this status update, such as a delay reason or proof of delivery.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: status_notice
+      label: Status Notice
+      hint: Update Current Status as the shipment moves and log each change with its date so the history stays complete.
+      type: note
+      options: []
       required: false

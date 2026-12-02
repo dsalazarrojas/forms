@@ -1,38 +1,36 @@
-# reading_progress_log - Help Guide
+# Student Reading Progress Log - Help Guide
+
 ## Purpose
-The reading_progress_log form is designed to track a student's reading progress, goals, and activities.
+
+Use this log to track a student's reading progress over the school year. Teachers and parents record each reading session, including the book, time spent, reading frequency, and goal, along with notes on comprehension and growth. The log helps you spot patterns, set realistic reading goals, and share progress at parent-teacher conferences. It is a record of observations, not a formal assessment.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the student's unique "Student ID" number.
-2. Select the "Date" of the reading activity.
-3. Choose the "Reading Activity" (e.g., "Reading a chapter, reading a book, etc.").
-4. Select the "Reading Level" (e.g., "1", "2", etc.).
-5. Enter the "Reading Time" (in minutes).
-6. Enter the "Book Title".
-7. Enter the "Author".
-8. Select the "Reading Frequency" (e.g., "Every day, 2-3 times a week, etc.")).
-9. Choose the "Reading Duration" (e.g., "15-30 minutes, 1-2 hours, etc.")).
-10. Select the "Reading Goal" (e.g., "Reach 1-100 pages, 100-500 pages, etc.")).
-11. Choose the "Reading Level Progress" (e.g., "A", "B", etc.).
-12. Enter any additional comments about the student's reading level.
-13. If applicable, select any additional "Reading Goals" (e.g., "Finish 5-10 chapters, etc.")).
-14. Enter any comments about reading aloud or reading comprehension.
+1. Enter the student's ID or roster number and the date of the reading session.
+2. Record the book title and author, the activity, and the minutes spent reading.
+3. Choose how often the student reads and the length of a typical session.
+4. Select the reading goal and add any notes on progress, independence, or comprehension.
 
 ## Field-by-Field Explanation
 
-* **Student ID (1)**: Enter the student's unique identifier (required).
-* **Date (2)**: Enter the date of the reading activity (required).
-* **Reading Activity (3)**: Choose the type of reading activity (e.g., reading a book, reading a chapter, etc.) (required).
-* **Reading Level (4)**: Select the current reading level (e.g., 1, 2, etc.) (optional).
-* **Reading Time (5)**: Enter the time spent reading (in minutes) (optional).
-* **Book Title (6)**: Enter the title of the book being read (required).
-* **Author (7)**: Enter the author of the book (optional).
-* **Reading Frequency (11)**: Select how often the student reads (required).
-* **Reading Duration (12)**: Select the time spent reading (required).
-* **Reading Goal (13)**: Select the student's reading goal (required).
-* **Reading Level Progress (14)**: Select the current reading level progress (optional).
-* **Reading Level Comment (15)**: Enter any comments about the student's reading level (optional).
-* **Read Aloud (16)**: Enter any comments about reading aloud (optional).
-* **Reading Comprehension (17)**: Enter any comments about reading comprehension (optional).
+* **Student ID** (number, Required): Enter the student's ID or class roster number so the record can be matched to the right student.
+* **Date** (date, Required): Enter the date of this reading session.
+* **Reading Activity** (text, Required): Describe what the student did, such as reading a chapter or a whole book.
+* **Book Title** (text, Required): Enter the title of the book the student read.
+* **Author** (text, Optional): Enter the author of the book if you know it.
+* **Reading Time (Minutes)** (number, Required): Enter how many minutes the student spent reading.
+* **Reading Frequency** (select_one, Required): Choose how often the student reads at home.
+* **Typical Reading Session** (select_one, Required): Choose how long a typical session lasts.
+* **Reading Goal** (select_one, Required): Select the goal the student is currently working toward.
+* **Progress Notes** (text, Optional): Add notes on the student's growth, confidence, or areas to work on.
+* **Read Together Notes** (text, Optional): Note whether the student read independently or with help.
+* **Comprehension Notes** (text, Optional): Describe how well the student understood what they read.
+
+Enter one log entry per reading session, or use the frequency and goal fields for a weekly overview.
+
+## Before Publishing
+
+- The log collects student-identifying information and may count as an education record — follow your school or district's student-data privacy rules, including who may view and edit the entries.
+- Keep the Student ID consistent with your roster system so entries can be matched, and remove records when a student transfers or when they are no longer needed.
+- This form records observations and self-set goals; do not present it as a formal reading assessment, grade, or official evaluation of the student.
+- Decide which staff and family members can access the log and set that access before sharing the link; this form does not enforce access controls on its own.

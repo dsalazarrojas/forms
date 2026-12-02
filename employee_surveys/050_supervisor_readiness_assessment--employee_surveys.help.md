@@ -1,40 +1,32 @@
-# supervisor_readiness_assessment - Help Guide
-## Purpose
+# Supervisor Readiness Assessment - Help Guide
 
-The supervisor_readiness_assessment form is used to evaluate the readiness and skills of supervisors in leading their teams. The assessment aims to provide an objective evaluation of a supervisor's strengths and areas of improvement. 
+## Purpose
+This assessment gathers structured feedback on how ready a person is to take on a supervisory role, helping managers and HR plan development rather than guess. Managers, peers, and sometimes the person themselves rate communication, leadership, and problem-solving skills and describe strengths and development needs. The form collects the supervisor's name, the assessor's relationship, readiness ratings, key strengths, development needs, and recommended next steps.
 
 ## How To Complete This Form
-
-- Start by reviewing each question carefully and providing your honest opinion about your supervisor's skills and readiness.
-- Answer each question with either 'Yes' or 'No' or 'text' as required.
-- You can provide additional comments in the 'next_steps' field if you have any suggestions or ideas on how to improve the supervisor's performance.
-- If you are unsure about any question, you can always consult with your supervisor or your manager for guidance.
+1. Enter the name of the person being assessed and select your relationship to them.
+2. Rate their overall readiness and their communication, leadership, and problem-solving skills.
+3. Rate your confidence in their ability to lead a team.
+4. Describe their key strengths and the areas that need development, with concrete examples where you can.
+5. Optionally select recommended development actions and add any other comments, then submit.
 
 ## Field-by-Field Explanation
-
-* **confidence_in_leadership** (Number)
-  A measure of how much confidence you have in your supervisor's leadership abilities.
-* **development_planning** (Select Multiple)
-  Check the areas where you would like to see more development planning from your supervisor.
-* **performance_reviews** (Text)
-  Briefly describe your thoughts about your supervisor's performance reviews.
-* **strengths_identification** (Select One)
-  Identify one area where you think your supervisor excels.
-* **development_needs** (Text)
-  Specify any areas that you believe your supervisor needs further development in.
-* **next_steps** (Select Multiple)
-  Check the actions you would like to see your supervisor take to improve their performance.
-* **communication_skills** (Select Multiple)
-  Evaluate your supervisor's communication skills, such as listening, verbal, or written communication.
-* **leadership_skills** (Select Multiple)
-  Assess your supervisor's leadership skills, such as conflict resolution, time management, or decision making.
-* **problem_solving** (Select Multiple)
-  Rate your supervisor's problem-solving skills, such as analyzing data, resolving conflicts, or critical thinking.
-* **next_steps** (Text)
-  Add any additional suggestions or comments on how your supervisor can improve their performance.
+* **Supervisor Name**: Enter the name of the supervisor being assessed.
+* **Your Relationship to This Person**: Select whether you are their manager, a peer, doing a self-assessment, or in Human Resources.
+* **Overall Readiness**: Choose the rating that best describes this person's readiness to lead a team.
+* **Communication Skills**: Rate communication skills such as active listening and giving clear instructions.
+* **Leadership Skills**: Rate leadership skills such as giving feedback and managing team dynamics.
+* **Problem-Solving Skills**: Rate problem-solving skills such as analyzing issues and making sound decisions.
+* **Confidence in This Person's Leadership**: Rate how confident you are in this person's ability to lead a team.
+* **Key Strengths**: List the person's strengths that are most relevant to leading a team.
+* **Development Needs**: Describe the areas the person should develop before or while taking on a supervisory role.
+* **Recommended Development Actions**: Optional. Select the development actions you would recommend, such as leadership training or a mentorship program.
+* **Additional Comments**: Optional. Add any other feedback or context for the assessment.
 
 ## Tips
+* Give concrete examples in the strengths and development needs fields so the feedback is actionable.
+* Rate skills honestly rather than favorably, since the goal is to plan real development.
+* Keep comments professional and focused on behaviors relevant to supervision.
 
-- Be honest and provide your best judgment when answering the questions.
-- Remember that the purpose of this form is to help your supervisor grow and improve, not to evaluate or criticize them.
-- If you have any concerns or questions, do not hesitate to discuss them with your supervisor or manager.
+## Before Publishing
+Before you publish this assessment, decide who fills it out and how the responses will be used, and tell respondents whether their answers are confidential. Make clear that this assessment informs development planning and is not by itself a hiring or promotion decision, and avoid wording that implies a passing score qualifies someone for a position. If self-assessments are included, state that separately so expectations are clear. Keep the raw responses private to HR or the assessment lead, and do not use the ratings as the sole basis for any employment action without a proper review process.

@@ -1,36 +1,48 @@
 # Home Office Allowance Application Form - Help Guide
+
 ## Purpose
-This form is meant for employees to apply for home office allowance. If you're an employee seeking to work from home, this form will help us understand your needs and determine the feasibility of allowing you to work from home.
+
+This form is used by employees to request a home office allowance, typically to cover costs of working from home such as utilities, equipment, or an agreed contribution on top of regular pay. It collects the employee's identity and contact details, the home office address, the period the allowance should cover, the amount requested, and the justification. The completed request goes to the employee's supervisor and HR for review and approval.
 
 ## How To Complete This Form
-1. Ensure you have the permission to work from home from your manager or supervisor.
-2. Fill out the form carefully, providing all required information.
-3. Double-check your answers before submitting the form.
+
+1. Enter your name, job title, department, and supervisor so the request is routed to the right approvers.
+2. Provide your work email and phone number for follow-up, and your home office address.
+3. Enter the allowance start date, an end date if the allowance is not ongoing, and the amount you are requesting.
+4. State how many days per week you work from home and explain why you need the allowance.
+5. Add any extra notes, then submit the form for supervisor and HR review.
 
 ## Field-by-Field Explanation
 
-* **Home Office Allowance Application Form**: This is the title of the form, which you are currently filling out.
-* **Employee Name**: This field is for your employee ID or name, which helps us identify you in our system.
-* **Prophets**: Select the correct prophet that you would like to work with, if any. 
-* **Allowance Amount**: Enter the amount of time (in hours) you are requesting as home office allowance. This will be used to calculate your actual allowance. 
-* **Employee Type**: Select the type of employee you are (e.g. Employee A, Employee B, etc.).
-* **Start Date** and **End Date**: These fields are used to determine the dates you would like to work from home. 
-* **Work Hours**: Enter the number of hours you work per week. 
-* **Benefits**: If you'd like to add any notes about your benefits, please use this field to explain.
-* **Email**: This is your contact email address, where we will send you any follow-up questions or approval notifications.
-* **Phone Number**: If you'd like, please provide your contact phone number for easy communication.
-* **Address**: Enter your work address, which is where you'd like to work from home.
-* **Work Location**: If you'd like, please specify where your work location will be.
-* **Job Title**: Enter your job title, which will help us understand your role.
-* **Department**: Enter your department, which will help us understand your work context.
-* **Supervisor**: Enter your supervisor's name, which will help us understand your work flow.
-* **Prophets**: Select the correct prophets that you would like to work with.
-* **Work Hours Per Week**: Enter the number of hours you work per week.
-* **Work Hours Per Day**: Enter the number of hours you work per day.
-* **Days Worked Per Week**: Enter the number of days you work per week.
-* **Start Time** and **End Time**: These fields are used to determine your work hours and schedule.
-* **Hours Prophets**: Select the number of prophets you have worked with in the past.
-* **Submitted Date**: This field is automatically populated with the date you submit the form.
-* **Phone Number**: This is your contact phone number, which will be used for communication. 
+* **Employee Name**: Your full name as it appears on company records.
+	+ Enter your first and last name.
+* **Job Title**: Your job title.
+	+ Enter your current position.
+* **Department**: The department or team you work in.
+	+ Enter the department name.
+* **Supervisor Name**: The manager who must approve the request.
+	+ Enter your supervisor's name so the form is routed correctly.
+* **Work Email**: Your work email address.
+	+ Use the address where you want approval notifications and follow-ups.
+* **Phone Number**: A phone number where you can be reached.
+	+ Provide a number if you want to be contacted by phone.
+* **Home Office Address**: The address where you will work from home.
+	+ Enter the full address that qualifies for the allowance.
+* **Allowance Start Date**: The date the allowance should begin.
+	+ Select the date you want coverage to start.
+* **Allowance End Date**: The date the allowance period ends, if it is not ongoing.
+	+ Leave blank if the allowance is ongoing or indefinite.
+* **Requested Allowance Amount**: The amount you are requesting in your local currency.
+	+ Enter a specific amount consistent with your company's allowance policy.
+* **Days Working From Home Per Week**: How many days per week you work from home.
+	+ Enter a whole number between 1 and the days in your work week.
+* **Justification**: Why you need the allowance.
+	+ Explain the costs or circumstances, such as regular remote work and related expenses.
+* **Additional Notes**: Any other information relevant to the request.
+	+ Add anything that helps reviewers understand your situation.
 
-Please fill out this form carefully, and don't hesitate to reach out if you have any questions or need help with any of the fields.
+## Before Publishing
+
+This is an internal request and approval form; submitting it does not guarantee that an allowance will be granted or that any amount will be paid. Amounts and eligibility should match the company's actual home office allowance policy, so confirm the applicable limits before publishing. Because the form collects personal details such as an employee ID-adjacent information, home address, and phone number, store submissions in the HR system used for other personnel records rather than a public or shared drive. Do not describe the allowance as legally required unless your organization has actually established such an obligation.
+
+Note: This help guide is intended to be concrete, concise, and practical. If any field label is unclear, the explanation is based on the best-effort interpretation of the field's purpose.

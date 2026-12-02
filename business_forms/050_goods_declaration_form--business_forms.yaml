@@ -1,72 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: goods_declaration_form
+    title: Goods Declaration Form
     pages:
     - id: 1
-      name: goods_declaration_form_1
-      label: what_is_the_business_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: goods_declaration_form_2
-      label: what_is_the_good_description
-      hint: null
+      name: declarant_name
+      label: Declarant Name
+      hint: Full name of the person or business submitting this declaration.
       type: text
       options: []
       required: true
+    - id: 2
+      name: business_name
+      label: Business Name
+      hint: Registered business name, if applicable.
+      type: text
+      options: []
+      required: false
     - id: 3
-      name: goods_declaration_form_3
-      label: what_are_the_goods
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: goods_description
+      label: Goods Description
+      hint: Detailed description of the goods (type, quantity, packaging).
+      type: note
+      options: []
       required: true
     - id: 4
-      name: goods_declaration_form_4
-      label: what_is_the_country_of_origin
-      hint: null
+      name: goods_category
+      label: Goods Category
+      hint: Select the category that best describes the goods.
+      type: select_one
+      options:
+      - Commercial Merchandise
+      - Personal Effects
+      - Samples / Promotional Items
+      - Raw Materials
+      - Other
+      required: true
+    - id: 5
+      name: country_of_origin
+      label: Country of Origin
+      hint: Country where the goods were manufactured or produced.
       type: text
       options: []
       required: true
-    - id: 5
-      name: goods_declaration_form_5
-      label: what_is_the_customs_clearance_number
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 6
-      name: goods_declaration_form_6
-      label: what_is_the_value_of_goods
-      hint: null
+      name: customs_reference
+      label: Customs Reference Number
+      hint: If already assigned, enter the reference. Otherwise leave blank.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: declared_value
+      label: Declared Value
+      hint: Total value of goods in the declared currency.
       type: number
       options: []
       required: true
-    - id: 7
-      name: goods_declaration_form_7
-      label: what_is_the_date_of_importation
-      hint: null
+    - id: 8
+      name: currency
+      label: Currency
+      hint: Currency for the declared value.
+      type: select_one
+      options:
+      - USD
+      - EUR
+      - GBP
+      - MXN
+      - Other
+      required: true
+    - id: 9
+      name: import_date
+      label: Date of Import
+      hint: Expected or actual date the goods cross the border.
       type: date
       options: []
       required: true
-    - id: 8
-      name: goods_declaration_form_8
-      label: what_is_the_time_of_importation
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 9
-      name: goods_declaration_form_9
-      label: what_are_the_goods_description
-      hint: null
-      type: text
+    - id: 10
+      name: additional_details
+      label: Additional Details
+      hint: Anything else the declarant or broker needs to know.
+      type: note
       options: []
       required: false

@@ -1,110 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: no_trespassing_signage_request_form
+    title: No Trespassing Signage Request Form
     pages:
     - id: 1
-      name: property_details
-      label: Property Details
-      hint: null
+      name: requestor_name
+      label: Requestor Name
+      hint: Enter the full name of the person submitting this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: request_details
-      label: Request Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: authorization
-      label: Authorization
-      hint: null
-      type: select_multiple
+      name: requestor_role
+      label: Your Role With This Property
+      hint: Select the option that best describes who you are in relation to the property.
+      type: select_one
       options:
-      - HOAs
-      - Facilities Teams
-      - Property Owners
-      required: false
+      - Property owner
+      - HOA board member
+      - Property manager or facilities team
+      - Tenant or other party
+      required: true
+    - id: 3
+      name: email
+      label: Contact Email
+      hint: We will send confirmation and any follow-up questions to this address.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: timing
-      label: Timing
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: Optional. A number where we can reach you about scheduling the installation.
+      type: text
       options: []
       required: false
     - id: 5
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
+      name: property_address
+      label: Property Address
+      hint: Enter the street address of the property where the signage will be posted.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
+      name: property_description
+      label: Property Description
+      hint: Optional. Describe the area or landmarks so the installer can locate the correct spots, such as "main entrance gate" or "north fence line."
+      type: text
       options: []
       required: false
     - id: 7
-      name: no_trespassing_signage_request_form_description
-      label: Description
-      hint: null
-      type: text
+      name: number_of_signs
+      label: Number of Signs
+      hint: Optional. Enter how many signs you would like installed.
+      type: number
       options: []
       required: false
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: text
+      name: sign_wording
+      label: Preferred Sign Wording
+      hint: Optional. Enter the exact message you want on the signs. If left blank, we will use a standard No Trespassing wording.
+      type: note
       options: []
       required: false
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: authority_to_post
+      label: Authority to Post Signage
+      hint: Confirm that you are authorized to post signage on this property.
+      type: select_one
+      options:
+      - Yes, I own the property
+      - Yes, I manage the property
+      - Yes, I represent the HOA
+      - No or not sure
+      required: true
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: installation_date
+      label: Preferred Installation Date
+      hint: Optional. Pick a date you would like the signs installed.
+      type: date
       options: []
       required: false
     - id: 11
-      name: submit
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - Submit
-      - Cancel
-      required: false
-    - id: 12
-      name: confirm
-      label: Confirm
-      hint: null
-      type: select_one
-      options:
-      - Confirm
-      - Cancel
-      required: false
-    - id: 13
-      name: no_trespassing_signage_request_form_category
-      label: Category
-      hint: null
-      type: text
+      name: installation_start_time
+      label: Installation Start Time
+      hint: Optional. The earliest time an installer may arrive.
+      type: time
       options: []
       required: false
-    - id: 14
-      name: no_trespassing_signage_request_form_description
-      label: Description
-      hint: null
-      type: text
+    - id: 12
+      name: installation_end_time
+      label: Installation End Time
+      hint: Optional. The latest time an installer may arrive.
+      type: time
+      options: []
+      required: false
+    - id: 13
+      name: notes
+      label: Additional Notes
+      hint: Optional. Share any other instructions for the installation team.
+      type: note
       options: []
       required: false

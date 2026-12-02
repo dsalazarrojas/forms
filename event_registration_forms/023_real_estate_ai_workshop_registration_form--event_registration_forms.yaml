@@ -1,75 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_ai_workshop_registration_form
+    title: Real Estate AI Workshop Registration
     pages:
     - id: 1
-      name: attendee_details
-      label: Attendee Details
-      hint: null
+      name: attendee_name
+      label: Attendee Name
+      hint: Your full name as it should appear on the registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email
-      label: Email
-      hint: null
+      name: attendee_email
+      label: Attendee Email
+      hint: We will send the workshop confirmation and materials to this email.
       type: email
       options: []
       required: true
     - id: 3
       name: phone
       label: Phone
-      hint: null
+      hint: Best phone number to reach you about last-minute changes.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: role
+      label: Your Role
+      hint: Your primary role in real estate.
+      type: select_one
+      options:
+      - Real Estate Agent
+      - Broker
+      - Investor
+      - Appraiser
+      - Other
+      required: true
     - id: 5
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
+      name: experience_level
+      label: Experience With AI Tools
+      hint: Your current experience using AI tools in your work.
+      type: select_one
+      options:
+      - None
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
     - id: 6
-      name: state
-      label: State
-      hint: null
+      name: address
+      label: Address
+      hint: Mailing address, only needed if materials will be sent to you.
       type: text
       options: []
       required: false
     - id: 7
-      name: zip_code
-      label: Zip Code
-      hint: null
+      name: city
+      label: City
+      hint: City portion of your mailing address.
       type: text
       options: []
       required: false
     - id: 8
-      name: workshop_date
-      label: Workshop Date
-      hint: null
-      type: date
+      name: state
+      label: State
+      hint: State or province portion of your mailing address.
+      type: text
       options: []
       required: false
     - id: 9
-      name: workshop_time
-      label: Workshop Time
-      hint: null
-      type: time
+      name: zip_code
+      label: Zip Code
+      hint: Postal code portion of your mailing address.
+      type: text
       options: []
       required: false
     - id: 10
+      name: workshop_date
+      label: Workshop Date
+      hint: The workshop date you are registering for.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: workshop_time
+      label: Workshop Time
+      hint: The workshop session time you plan to attend.
+      type: time
+      options: []
+      required: true
+    - id: 12
+      name: how_heard
+      label: How Did You Hear About This Workshop
+      hint: Let us know how you learned about the workshop.
+      type: select_one
+      options:
+      - Real estate agent referral
+      - Social media
+      - Email invitation
+      - Industry association
+      - Other
+      required: false
+    - id: 13
       name: additional_info
       label: Additional Info
-      hint: null
+      hint: Anything the organizers should know, such as accessibility needs or questions.
       type: text
       options: []
       required: false

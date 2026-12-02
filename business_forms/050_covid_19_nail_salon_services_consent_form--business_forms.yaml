@@ -1,90 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: covid 19 nail salon services consent form
+    title: COVID-19 Nail Salon Service Consent and Screening Form
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
-      type: text
+      name: introduction
+      label: About This Consent Form
+      hint: Please read carefully and answer honestly before your appointment.
+      type: note
       options: []
       required: false
     - id: 2
-      name: service_info
-      label: Services
-      hint: Select all services
-      type: select_multiple
-      options:
-      - Nail Shaping
-      - Nail Coloring
-      - Nail Engraving
-      - Nail Art
-      required: false
+      name: client_name
+      label: Client Full Name
+      hint: Enter your legal name as it appears on your ID.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: Best number to reach you about this appointment. Example 555-123-4567
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
+      name: client_email
+      label: Email Address
+      hint: For appointment confirmation. Use a valid email format.
       type: email
       options: []
       required: false
-    - id: 6
-      name: date
-      label: Date
-      hint: null
+    - id: 5
+      name: appointment_date
+      label: Appointment Date
+      hint: Select your scheduled service date.
       type: date
       options: []
+      required: true
+    - id: 6
+      name: services_requested
+      label: Services Requested
+      hint: Select all services you plan to receive today.
+      type: select_multiple
+      options:
+      - Manicure
+      - Gel or Shellac Manicure
+      - Pedicure
+      - Nail Extension or Acrylic
+      - Nail Art
+      - Polish Change Only
       required: false
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: health_screening
+      label: In the last 10 days, have you experienced any of the following?
+      hint: Check all that apply. Be honest so staff can ensure safety.
+      type: select_multiple
+      options:
+      - Fever or Chills
+      - Cough or Shortness of Breath
+      - Loss of Taste or Smell
+      - Close Contact With Someone Who Tested Positive for COVID-19
+      - None of the Above
+      required: true
     - id: 8
-      name: note
-      label: Note
-      hint: null
+      name: safety_acknowledgment
+      label: Safety Acknowledgment
+      hint: Confirm you understand the salon's safety practices.
       type: note
       options: []
       required: false
     - id: 9
-      name: terms
-      label: Terms
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: consent_agreement
+      label: I understand the risks and voluntarily consent to receive nail services
+      hint: Select Yes to provide consent. Select No if you do not wish to proceed.
+      type: select_one
+      options:
+      - Yes, I Consent to Receive Services
+      - No, I Do Not Consent
+      required: true
     - id: 10
-      name: consent
-      label: Consent
-      hint: Yes or No
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: signature
+      label: Client Signature
+      hint: Type your full name to sign electronically.
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: terms_read
-      label: Have you read the terms and conditions
-      hint: Yes or No
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: signature_date
+      label: Signature Date
+      hint: Date you are signing this form.
+      type: date
+      options: []
+      required: true

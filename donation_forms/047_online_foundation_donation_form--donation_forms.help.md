@@ -1,71 +1,25 @@
-# online-foundation-donation-form - Help Guide
+# Online Foundation Donation Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from individuals who have decided to make a donation to the online foundation. It will capture details about the donation, including the amount, type, and method, as well as contact information for the donor.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+Use this form to make a donation to the foundation and tell us where you want your gift to go. It collects your contact details, the amount and type of donation, how you will pay, and preferences such as whether the donation is anonymous or whether you would like a receipt. Submit it once per donation so our team can process your gift and send your confirmation.
 
-1. Fill in the required fields, marked with \*.
-2. For each field, enter the information as prompted.
-3. Review your information carefully before submitting the form.
+## Field guide
 
-## Field-by-Field Explanation
-### Donation Amount (\*)
-* Donation Amount (`donation_amount`, number, required/optional): Enter the amount you would like to donate to the foundation.
+* **Full name** (text, required): Enter the name of the person making this donation.
+* **Email address** (email, required): Your donation confirmation and receipt will be sent to this address.
+* **Phone number** (text, optional): Provide a phone number only if our team may contact you about your donation.
+* **Donation amount** (number, required): Enter the amount you would like to donate.
+* **Donation type** (select one, required): Choose whether this is a one-time gift or a recurring donation.
+* **Donation designation** (select one, optional): Choose where you would like your gift to be applied.
+* **Payment method** (select one, required): Choose how you will make this donation.
+* **Make this donation anonymous** (select one, required): Choose Yes to keep your name out of our acknowledgement and donor lists.
+* **Request a donation receipt** (select one, required): Choose Yes if you would like a receipt sent to your email address.
+* **Message to the foundation** (text, optional): Share a short message or note with your donation.
 
-### Donation Type (\*)
-* Donation Type (`donation_type`, select_multiple, optional): Select the type of donation you would like to make.
+## Before publishing
 
-### Name (donor_name, text, optional)
-* Name (donor_name, text, optional): Enter your name.
-
-### Email (donor_email, email, optional)
-* Email (donor_email, email, optional): Enter your email address.
-
-### Phone (donor_phone, text, optional)
-* Phone (donor_phone, text, optional): Enter your phone number.
-
-### Message (donor_message, note, optional)
-* Message (donor_message, note, optional): Enter any additional information you would like to share with the foundation.
-
-### Donor Type (\*)
-* Donor Type (`donor_type`, select_one, optional): Select the type of donor you are.
-
-### Donor Message (donor_message, note, optional)
-* Donor Message (donor_message, note, optional): Enter any additional information you would like to share with the foundation.
-
-### Donor Method (\*)
-* Donor Method (`donor_method`, select_multiple, optional): Select the method of donation.
-
-### Donor Amount (\*)
-* Donor Amount (donor_amount, number, optional): Enter the amount of the donation.
-
-### Confirm Donation (confirm_donation, select_one, required)
-* Confirm Donation (confirm_donation, select_one, required): Confirm the type of donation you made.
-
-### Confirm Donor Name (\*)
-* Confirm Donor Name (confirm_donor_name, select_multiple, optional): Select how the foundation will contact you.
-
-### Confirm Donor Method (\*)
-* Confirm Donor Method (confirm_donor_method, select_multiple, optional): Select how the foundation will contact you.
-
-### Confirm Donor Amount (\*)
-* Confirm Donor Amount (confirm_donor_amount, number, optional): Confirm the amount of the donation.
-
-### Confirm Donor Type (confirm_donor_type, select_multiple, optional)
-* Confirm Donor Type (confirm_donor_type, select_multiple, optional): Select how the type of donation you made.
-
-### Confirm Message (donor_message, note, optional)
-* Confirm Message (donor_message, note, optional): Enter any additional information you would like to share with the foundation.
-
-### Confirm Name (confirm_name, text, optional)
-* Confirm Name (confirm_name, text, optional): Enter your name.
-
-### Confirm Email (confirm_email, email, optional)
-* Confirm Email (confirm_email, email, optional): Enter your email address.
-
-### Confirm Phone (confirm_phone, text, optional)
-* Confirm Phone (confirm_phone, text, optional): Enter your phone number.
-
-### Confirm Amount (confirm_amount, number, optional)
-* Confirm Amount (confirm_amount, number, optional): Confirm the amount of the donation.
+* This form records donation preferences and the chosen payment method but does not process card payments. Route card details through your payment provider's secure checkout rather than collecting card numbers in this form.
+* Tax-deductibility of donations varies by jurisdiction and by your organization's tax status. If you offer donation receipts, do not promise that every donation is tax-deductible; state your organization's status and direct donors to a tax advisor when in doubt.
+* Decide before publishing how anonymous donations are handled — whether the donor's name is omitted from receipts, acknowledgement lists, and public donor rolls — and make sure your records reflect that choice.
+* Only request a phone number if your team will actually use it, and store donor contact details securely and privately.

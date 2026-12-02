@@ -1,91 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: new_year_s_eve_dinner_reservation
+    title: New Year's Eve Dinner Reservation
     pages:
     - id: 1
-      name: new_year_s_eve_dinner_reservation
-      label: New Years Eve Dinner Reservation
-      hint: null
+      name: guest_name
+      label: Guest Full Name
+      hint: Enter the name the reservation should be held under.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: guest_details
-      label: Guest Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We will send the reservation confirmation and any menu updates to this email.
+      type: email
       options: []
       required: true
     - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional - a number we can reach for last-minute changes to your table.
+      type: text
+      options: []
+      required: false
+    - id: 4
       name: party_size
       label: Party Size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: reservation_time
-      label: Reservation Time
-      hint: null
-      type: date
+      hint: Number of people in your party, so we can hold the correct size of table for NYE.
+      type: number
       options: []
       required: true
     - id: 5
-      name: special_request
-      label: Special Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: guest_name
-      label: Guest Name
-      hint: null
-      type: text
+      name: reservation_date
+      label: Reservation Date
+      hint: The evening you would like the table - New Year's Eve.
+      type: date
       options: []
       required: true
+    - id: 6
+      name: reservation_time
+      label: Reservation Time
+      hint: Your preferred seating time for the evening.
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: seating_preference
+      label: Seating Preference
+      hint: Choose your preferred area - indoor, outdoor, or at the bar - subject to availability.
+      type: select_one
+      options:
+      - Indoor Dining
+      - Outdoor Dining
+      - Window Seating
+      - No Preference
+      required: true
+    - id: 8
+      name: dietary_requests
+      label: Dietary Requests
+      hint: Tell us about food allergies or dietary needs so the kitchen can prepare for your group.
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: guest_phone
-      label: Guest Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: guest_email
-      label: Guest Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: special_request
-      label: Special Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: note
-      label: Note
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Add any special occasion, decorations, or other notes for your evening.
       type: text
       options: []
       required: false

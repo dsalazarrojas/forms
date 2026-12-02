@@ -1,92 +1,39 @@
-# inspector_qualification_assessment_form - Help Guide
+# Inspector Qualification Assessment Form
+
 ## Purpose
-The form is used to assess and evaluate the qualifications of inspectors.
 
-## How To Complete This Form
+This form is used by a supervisor, quality manager, or certification body to assess whether an inspector meets the knowledge, experience, and credential requirements for a specific inspection scope. It records who was assessed, their relevant background and certifications, how and when the evaluation was conducted, and the resulting qualification decision so future assignments and re-assessments are traceable.
 
-1.  Fill out the form with accurate and thorough information.
-2.  Review each section carefully to ensure that all required fields are filled out.
+## How to Complete This Form
+
+1. Enter the inspector's name, ID, and area of inspection, then summarize experience and current certifications.
+2. Record the assessment date, evaluator name, evaluation method, and the qualification rating with supporting comments.
+3. Note any required training, set the next review date, and select the final assessment status.
 
 ## Field-by-Field Explanation
 
-### Introduction
-*   **Introduction** (`1`, `text`, required: false): A brief introduction or description of the inspector's qualifications.
-
-### inspector_name
-*   **inspector_name** (`2`, `text`, required: true): The name of the inspector being assessed.
-
-### inspector_experience
-*   **inspector_experience** (`3`, `text`, required: false): A description of the inspector's experience.
-
-### inspector_certifications
-*   **inspector_certifications** (`4`, `text`, required: false): A list of the inspector's certifications.
-
-### evaluation_scale
-*   **evaluation_scale** (`5`, `number`, required: true): A numerical assessment of the inspector's qualifications.
-
-### evaluation_comments
-*   **evaluation_comments** (`6`, `text`, required: false): Additional comments on the assessment.
-
-### evaluation_date
-*   **evaluation_date** (`7`, `date`, required: false): The date of the evaluation.
-
-### evaluation_time
-*   **evaluation_time** (`8`, `time`, required: false): The time of the evaluation.
-
-### training_plans
-*   **training_plans** (`9`, `text`, required: false): A description of the training plans.
-
-### next_evaluation_cycle
-*   **next_evaluation_cycle** (`10`, `text`, required: false): A description of the next evaluation cycle.
-
-### next_evaluation_cycle_date
-*   **next_evaluation_cycle_date** (`11`, `date`, required: false): The date of the next evaluation cycle.
-
-### next_evaluation_cycle_time
-*   **next_evaluation_cycle_time** (`12`, `time`, required: false): The time of the next evaluation cycle.
-
-### evaluation_frequency
-*   **evaluation_frequency** (`13`, `text`, required: false): A description of the evaluation frequency.
-
-### evaluation_method
-*   **evaluation_method** (`14`, `text`, required: false): A description of the evaluation method.
-
-### next_evaluation_cycle_comments
-*   **next_evaluation_cycle_comments** (`15`, `text`, required: false): Additional comments on the next evaluation cycle.
-
-### training_plans_2
-*   **training_plans_2** (`16`, `text`, required: false): A description of the training plans.
-
-### next_evaluation_cycle_comments_2
-*   **next_evaluation_cycle_comments_2** (`17`, `text`, required: false): Additional comments on the next evaluation cycle.
-
-### evaluation_score
-*   **evaluation_score** (`18`, `number`, required: false): A numerical score for the evaluation.
-
-### evaluation_status
-*   **evaluation_status** (`19`, `select_one`, required: false): A status of the evaluation (Active or Inactive).
-
-### evaluation_status_comments
-*   **evaluation_status_comments** (`20`, `text`, required: false): Comments on the evaluation status.
-
-### inspector_qualification_form_status
-*   **inspector_qualification_form_status** (`21`, `select_one`, required: true): A status of the inspector qualification form (Active or Inactive).
-
-### evaluation_frequency_frequency
-*   **evaluation_frequency_frequency** (`22`, `text`, required: false): A description of the evaluation frequency.
-
-### evaluation_frequency_unit
-*   **evaluation_frequency_unit** (`23`, `text`, required: false): A description of the evaluation unit.
-
-### evaluation_frequency_interval
-*   **evaluation_frequency_interval** (`24`, `number`, required: false): A numerical interval for the evaluation frequency.
-
-### notes
-*   **notes** (`25`, `text`, required: false): Additional comments or notes.
+* **Inspector Name** (`inspector_name`, text, required): Full name of the inspector being qualified.
+* **Inspector ID or Badge Number** (`inspector_id`, text, optional): Internal or certification identifier.
+* **Area of Inspection** (`inspection_area`, text, required): Discipline or site type the inspector is being qualified for.
+* **Relevant Experience** (`experience_summary`, text, optional): Years and highlights of prior inspection work.
+* **Certifications and Licenses Held** (`certifications`, text, optional): Current credentials with issuer and expiry; attach copies separately if required.
+* **Assessment Date** (`assessment_date`, date, required): Date the assessment took place.
+* **Evaluator Name** (`evaluator_name`, text, required): Person who performed the assessment.
+* **Evaluation Method** (`evaluation_method`, select one, required): How competence was evaluated.
+* **Qualification Rating** (`qualification_rating`, select one, required): Overall judgment on readiness.
+* **Assessment Comments** (`assessment_comments`, text, optional): Specific strengths, gaps, and evidence references.
+* **Required Training or Remediation** (`training_required`, text, optional): Remedial steps before full qualification or next review.
+* **Next Review Date** (`next_review_date`, date, optional): Scheduled date for the next qualification check.
+* **Assessment Status** (`assessment_status`, select one, required): Final approval decision.
+* **Additional Notes** (`additional_notes`, text, optional): Any supporting references or attachments listed.
 
 ## Tips
 
-*   This form is intended for internal use only.
-*   Ensure that each section is filled out only once to minimize duplication.
-*   Review each field carefully to provide accurate and thorough information.
-*   If you need help or clarification on any field, contact your supervisor or support team.
+* Attach or reference objective evidence (certificates, observation checklists, test scores) rather than relying on the rating alone.
+* Set the next review date according to your inspection program's cycle, not just the calendar year.
+
+## Before Publishing
+
+* This form documents an internal qualification judgment; it does not by itself certify legal compliance, regulatory approval, or competence to work unsupervised. Have a qualified authority sign off and confirm that your assessment criteria match applicable industry or regulatory requirements.
+* Treat ratings and comments as personnel records — store them securely, limit access, and apply your retention policy.
+* Review the rating scale and approval workflow with your quality team before first use so decisions are applied consistently across inspectors.

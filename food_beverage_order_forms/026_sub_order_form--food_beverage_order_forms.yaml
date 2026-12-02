@@ -1,176 +1,34 @@
 inputSchema:
   type: object
   properties:
-    title: sub_order_form
+    title: Sub Order Form
     pages:
     - id: 1
-      name: order_details
-      label: Order Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the name the order should be placed under.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter an email address so we can send your order confirmation.
       type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number in case we need to reach you about your order.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Stripe
-      - PayPal
-      - Cash
       required: true
-    - id: 6
-      name: payment_gateway
-      label: Payment Gateway
-      hint: null
-      type: select_one
-      options:
-      - Stripe
-      - PayPal
-      - Cash
-      required: true
-    - id: 7
-      name: order_total
-      label: Order Total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: order_notes
-      label: Order Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: order_comments
-      label: Order Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: order_status
-      label: Order Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Processing
-      - Completed
-      required: true
-    - id: 13
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: customer_message
-      label: Customer Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: order_number
-      label: Order Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: order_total
-      label: Total Sub Total
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: order_items
-      label: Order Items
-      hint: null
-      type: select_multiple
-      options:
-      - Sub
-      - Chips
-      - Drink
-      - Cookie
-      required: true
-    - id: 19
-      name: customer_message_sub
-      label: Customer Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: sub_count
-      label: Sub Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: sub_size
-      label: Sub Size
-      hint: null
-      type: select_one
-      options:
-      - Small
-      - Medium
-      - Large
-      required: true
-    - id: 22
+    - id: 4
       name: sub_type
       label: Sub Type
-      hint: null
-      type: select_multiple
+      hint: Choose the type of sub you would like to order.
+      type: select_one
       options:
       - Veggie
       - Meat
@@ -179,21 +37,31 @@ inputSchema:
       - Chicken
       - Fish
       required: true
-    - id: 23
+    - id: 5
+      name: sub_size
+      label: Sub Size
+      hint: Choose the size of your sub.
+      type: select_one
+      options:
+      - Small
+      - Medium
+      - Large
+      required: true
+    - id: 6
       name: bread
       label: Bread
-      hint: null
-      type: select_multiple
+      hint: Choose the bread for your sub.
+      type: select_one
       options:
       - Whole Wheat
       - White
       - Rye
       - Gluten Free
       required: true
-    - id: 24
-      name: condiment
-      label: Condiment
-      hint: null
+    - id: 7
+      name: condiments
+      label: Condiments
+      hint: Choose any condiments you would like on your sub.
       type: select_multiple
       options:
       - Mayonnaise
@@ -201,11 +69,41 @@ inputSchema:
       - Ketchup
       - Relish
       - Ranch
+      required: false
+    - id: 8
+      name: quantity
+      label: Quantity
+      hint: Enter how many subs of this type you are ordering.
+      type: number
+      options: []
       required: true
-    - id: 25
+    - id: 9
+      name: pickup_date
+      label: Pickup Date
+      hint: Optional. Choose the date you would like to pick up your order.
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: pickup_time
+      label: Pickup Time
+      hint: Optional. Choose the time you would like to pick up your order.
+      type: time
+      options: []
+      required: false
+    - id: 11
+      name: payment_method
+      label: Payment Method
+      hint: Choose how you would like to pay for your order.
+      type: select_one
+      options:
+      - Pay at Pickup
+      - Pay Online
+      required: false
+    - id: 12
       name: special_instructions
       label: Special Instructions
-      hint: null
+      hint: Optional. Add any special instructions, such as allergies or specific requests.
       type: text
       options: []
       required: false

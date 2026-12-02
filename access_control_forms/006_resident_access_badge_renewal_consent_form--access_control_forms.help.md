@@ -1,30 +1,31 @@
-# resident_access_badge_renewal_consent_form - Help Guide
+# Resident Access Badge Renewal Consent Form - Help Guide
+
 ## Purpose
-The resident_access_badge_renewal_consent_form is used for renewing access badges for residents. Before filling out this form, please make sure you meet the necessary criteria to use it.
+This form lets current residents request renewal of a building access badge — the card or fob used to enter common areas, amenities, and their unit. It is used by residents whose badges are expiring, lost, damaged, or need updated information. The property team uses the submission to verify residency, issue or reactivate a badge, and record consent for access management.
 
 ## How To Complete This Form
-
-1. Review each field carefully and fill out your information accordingly.
+1. Enter your full name, email, phone, street address, unit number, and date of birth for identity verification.
+2. Select your badge type, enter your current badge number and expiration date, and choose the reason for renewal.
+3. Read the access terms acknowledgement, type your full legal name as your signature, enter today's date, and check the consent to data processing.
+4. Submit. The property office will verify your residency and notify you when the renewed badge is ready for pickup.
 
 ## Field-by-Field Explanation
+* **Full Name** — Name as it appears on your lease or residency record.
+* **Email Address** — For confirmation and pickup notification.
+* **Phone Number** — For urgent follow-up about your renewal.
+* **Street Address / Unit Number** — Your building address and unit as listed on your lease.
+* **Date of Birth** — Identity verification only; not printed on the badge.
+* **Badge Type** — Whether you are renewing your own resident badge, a household member's badge, or a temporary/guest badge.
+* **Current Badge Number** — Number on the back of the badge you currently hold.
+* **Current Badge Expiration Date** — Date printed on the existing badge.
+* **Reason for Renewal** — Why you are requesting renewal (expiry, loss, damage, information change, or other).
+* **Access Terms Acknowledgement** — Confirms you understand the badge is personal, must be returned when you move out, and misuse can lead to deactivation.
+* **Resident Signature** — Type your full legal name to sign.
+* **Date** — Date of signing.
+* **Consent to Data Processing** — Your consent for the property team to use the information provided to process the renewal and manage building access.
 
-* **First Name** (First Name, text, required): Please enter your first name as you would like it to appear on your badge.
-* **Last Name** (Last Name, text, required): Please enter your last name as you would like it to appear on your badge.
-* **Email** (Email, email, required): Please enter your email address to ensure we can contact you with updates and information regarding your badge.
-* **Phone Number** (Phone Number, text, required): Please enter your phone number in the format of XXX-XXX-XXXX.
-* **Street Address** (Street Address, text, required): Please enter your street address as it appears on official documents.
-* **Unit Number** (Unit Number, text, required): Please enter your unit number as it appears on your lease or official documents.
-* **Date of Birth** (Date of Birth, date, required): Please enter your date of birth in the format of MM/DD/YYYY.
-* **Badge Type** (Badge Type, select_one, required): Please choose 'Yes' if your badge is a resident, 'No' if your badge is a guest or other type of badge.
-* **Badge Number** (Badge Number, text, required): Please enter the number on your badge.
-* **Badge Expiration Date** (Badge Expiration Date, date, required): Please enter the date you wish to renew your badge for.
-* **Reason for Renewal** (Reason for Renewal, select_multiple, required): Please choose the reason why you are renewing your badge, 'Yes' if you are renewing due to a change in your lease, 'No' if you are renewing due to other reasons.
-* **Signature** (Signature, text, required): Please sign below to confirm you have read and understand the terms and conditions.
-* **Consent** (Consent, select_multiple, required): Please choose 'Yes' if you consent to the terms and conditions of the access badge renewal process.
-* **Property Manager Signature** (Property Manager Signature, text, required): Please sign below to confirm you have read and understand the terms and conditions.
-* **Property Manager Notes** (Property Manager Notes, text, optional): Please enter any additional notes or comments the property manager may need to know.
-* **Date** (Date, date, required): Please enter the date you are submitting this form.
-* **Terms and Conditions** (Terms and Conditions, note, not required): Please read and understand the terms and conditions before signing this form.
-* **Reason for Renewal** (Reason for Renewal, select_multiple, required): Not to be confused with the previous field, this field is used to confirm the reason for renewal.
-
-Note: This help guide is a general guide and is subject to change based on the specific requirements and regulations of the property management company. Always review the terms and conditions for the most up-to-date information.
+## Before Publishing
+* **Verify lease and residency before issuing:** This form is a request for renewal, not automatic approval. Staff must verify the applicant's active lease, residency status, and any outstanding obligations before reactivating or issuing a badge. Do not deactivate or activate access until verification is complete.
+* **Badge security and return:** State where and how renewed badges are collected, the fee (if any) for lost or damaged badges, what to do if a badge is found after a replacement is issued, and the requirement to return badges upon move-out. Ensure deactivated badges cannot still open doors.
+* **Data minimization and retention:** Collect only what is needed for access management. Date of birth is sensitive — store it securely, restrict access to property management staff, and do not print it on the badge or share it beyond verification. Retain badge records according to your building's privacy notice and local data-protection rules.
+* **No property-manager signature in the resident form:** Manager approval, if needed, should be recorded in an internal workflow, not as a field residents must fill. Remove or gate any internal approval before residents see the form.

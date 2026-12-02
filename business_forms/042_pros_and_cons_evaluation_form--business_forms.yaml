@@ -1,69 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: pros_and_cons_evaluation_form
+    title: Pros and Cons Decision Evaluation Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: decision_topic
+      label: Decision or Proposal Being Evaluated
+      hint: Briefly name the decision, proposal, or option you are weighing (e.g., 'Open a second location').
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pros
-      label: pros
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 3
-      name: cons
-      label: cons
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 4
-      name: decision_making_process
-      label: decision_making_process
-      hint: null
+      name: context
+      label: Background and Context
+      hint: Provide a sentence or two of context so reviewers understand the situation.
       type: text
       options: []
       required: false
+    - id: 3
+      name: pros
+      label: Advantages (Pros)
+      hint: Select all advantages that apply. Choose at least one.
+      type: select_multiple
+      options:
+      - Cost savings or revenue growth
+      - Improved efficiency or productivity
+      - Better customer or employee experience
+      - Strategic or competitive advantage
+      - Lower risk or greater stability
+      - Alignment with goals or values
+      required: true
+    - id: 4
+      name: cons
+      label: Disadvantages (Cons)
+      hint: Select all disadvantages that apply. Choose at least one.
+      type: select_multiple
+      options:
+      - High cost or resource demand
+      - Significant time or effort required
+      - Risk of negative outcomes
+      - Complexity or coordination challenges
+      - Potential stakeholder resistance
+      - Conflicts with other priorities
+      required: true
     - id: 5
-      name: next_steps
-      label: next_steps
-      hint: null
+      name: decision_making_process
+      label: How Was This Evaluation Made?
+      hint: Briefly describe who was consulted, what data was reviewed, and how the pros and cons were weighed.
       type: text
       options: []
       required: false
     - id: 6
-      name: review
-      label: review
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: recommendation
+      label: Your Recommendation
+      hint: Select the outcome you recommend based on this evaluation.
+      type: select_one
+      options:
+      - Proceed as proposed
+      - Proceed with modifications
+      - Defer — revisit later
+      - Do not proceed
+      - Needs further analysis
+      required: true
     - id: 7
-      name: conclusion
-      label: conclusion
-      hint: null
-      type: note
+      name: next_steps
+      label: Next Steps and Owner
+      hint: List the immediate next actions, who is responsible, and any deadlines.
+      type: text
       options: []
       required: false
     - id: 8
-      name: submit
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any remaining considerations, assumptions, or information reviewers should know.
+      type: text
+      options: []
+      required: false

@@ -1,222 +1,303 @@
 inputSchema:
   type: object
   properties:
-    title: machine_learning_engineer_survey
+    title: Machine Learning Engineer Skills Survey
     pages:
     - id: 1
       name: general_info
-      label: general_info
-      hint: null
+      label: Your Name and Title
+      hint: Your full name and current role, for example "Alex Chen — Senior ML Engineer."
       type: text
       options: []
       required: true
     - id: 2
       name: ml_skills
-      label: ml_skills
-      hint: null
+      label: Core ML Skill Areas
+      hint: Select every area where you have hands-on project experience, not just coursework familiarity.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Supervised learning
+      - Unsupervised learning
+      - Deep learning
+      - Natural language processing
+      - Computer vision
+      - Recommender systems
+      - Reinforcement learning
+      - MLOps and deployment
       required: false
     - id: 3
       name: years_of_experience
-      label: years_of_experience
-      hint: null
+      label: Years of ML Experience
+      hint: Whole number of years you have worked on machine learning problems professionally. Count part-time or research work proportionally.
       type: number
       options: []
       required: false
     - id: 4
       name: ml_tools
-      label: ml_tools
-      hint: null
+      label: ML Tools and Libraries
+      hint: Select the tools you have used in real projects.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - scikit-learn
+      - XGBoost or LightGBM
+      - Hugging Face Transformers
+      - MLflow
+      - Weights & Biases
+      - Airflow or Prefect
+      - Docker and Kubernetes
       required: false
     - id: 5
       name: ml_frameworks
-      label: ml_frameworks
-      hint: null
+      label: Deep Learning Frameworks
+      hint: Frameworks you write model code in regularly.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - PyTorch
+      - TensorFlow or Keras
+      - JAX
+      - ONNX Runtime
+      - Other
       required: false
     - id: 6
       name: data_visualization_tools
-      label: data_visualization_tools
-      hint: null
+      label: Data Visualization Tools
+      hint: Tools you use to explore data or communicate results.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Matplotlib or Seaborn
+      - Plotly
+      - Tableau
+      - Power BI
+      - Grafana
+      - Streamlit or Dash
       required: false
     - id: 7
       name: programming_languages
-      label: programming_languages
-      hint: null
+      label: Programming Languages
+      hint: Languages you can productively build ML work in today.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Python
+      - R
+      - SQL
+      - C++
+      - Java or Scala
+      - Julia
+      - JavaScript or TypeScript
       required: false
     - id: 8
       name: machine_learning_models
-      label: machine_learning_models
-      hint: null
+      label: Model Types You Have Built
+      hint: Select every model family you have personally trained or fine-tuned.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Linear or logistic models
+      - Tree-based ensembles
+      - Convolutional networks
+      - Transformer models
+      - Time-series models
+      - Generative models (GANs, diffusion)
+      - LLM fine-tuning
       required: false
     - id: 9
       name: ml_techniques
-      label: ml_techniques
-      hint: null
+      label: Techniques You Use Regularly
+      hint: Methods that show up in your day-to-day modeling work.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Feature engineering
+      - Cross-validation and hyperparameter tuning
+      - Class imbalance handling
+      - Model interpretability (SHAP, LIME)
+      - Transfer learning
+      - Distributed training
+      - Quantization or pruning
       required: false
     - id: 10
       name: machine_learning_platforms
-      label: machine_learning_platforms
-      hint: null
+      label: ML Platforms
+      hint: Managed platforms you have trained or deployed models on.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - AWS SageMaker
+      - Google Vertex AI
+      - Azure Machine Learning
+      - Databricks
+      - Snowflake
+      - On-premise only
       required: false
     - id: 11
       name: ml_education
-      label: ml_education
-      hint: null
+      label: Educational Background
+      hint: Select all that describe how you learned ML.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Computer science or engineering degree
+      - Statistics or mathematics degree
+      - Bootcamp or certificate program
+      - Online specializations or MOOCs
+      - Self-taught
       required: false
     - id: 12
       name: ml_publications
-      label: ml_publications
-      hint: null
+      label: Publications and Writing
+      hint: Select everything you have authored or co-authored.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Peer-reviewed papers
+      - Conference workshop papers
+      - Technical blog posts
+      - Internal whitepapers
+      - None yet
       required: false
     - id: 13
       name: ml_certifications
-      label: ml_certifications
-      hint: null
+      label: Certifications Held
+      hint: Current, unexpired certifications only.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - AWS Certified Machine Learning
+      - Google Cloud Professional ML Engineer
+      - Azure Data Scientist Associate
+      - Databricks Machine Learning
+      - None yet
       required: false
     - id: 14
       name: ml_conferences
-      label: ml_conferences
-      hint: null
+      label: Conferences Attended
+      hint: Events you attended in the last two years, in person or virtual.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - NeurIPS
+      - ICML
+      - ICLR
+      - KDD
+      - PyData or SciPy
+      - Local meetups only
+      - None yet
       required: false
     - id: 15
       name: ml_lectures
-      label: ml_lectures
-      hint: null
+      label: Speaking and Teaching
+      hint: Select any setting in which you have presented ML material to an audience.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Conference talk
+      - Meetup talk
+      - Internal tech talk
+      - University guest lecture
+      - Course or tutorial instructor
+      - None yet
       required: false
     - id: 16
       name: ml_blogs
-      label: ml_blogs
-      hint: null
+      label: Blog and Community Writing
+      hint: Places your writing about ML has appeared.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Personal blog
+      - Medium or Substack
+      - Company engineering blog
+      - Open-source documentation contributions
+      - None yet
       required: false
     - id: 17
       name: ml_websites
-      label: ml_websites
-      hint: null
+      label: Projects Published Online
+      hint: Public artifacts of your work that live on the web.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Personal portfolio site
+      - Deployed demo apps
+      - Maintained open-source projects
+      - Kaggle competition entries
+      - None yet
       required: false
     - id: 18
       name: ml_forums
-      label: ml_forums
-      hint: null
+      label: Communities You Participate In
+      hint: Where you ask and answer questions or follow discussions.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Stack Overflow
+      - r/MachineLearning
+      - Kaggle forums
+      - Hugging Face community
+      - Discord or Slack groups
+      - None yet
       required: false
     - id: 19
       name: ml_books
-      label: ml_books
-      hint: null
+      label: ML Books You Have Read
+      hint: Select books you have read cover to cover or used as a working reference.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Hands-On Machine Learning (Géron)
+      - Deep Learning (Goodfellow et al.)
+      - Designing Machine Learning Systems (Huyen)
+      - Pattern Recognition and Machine Learning (Bishop)
+      - None yet
       required: false
     - id: 20
       name: ml_videos
-      label: ml_videos
-      hint: null
+      label: Video Courses and Talks You Follow
+      hint: Video-based learning you have used in the last year.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Fast.ai
+      - Coursera or edX specializations
+      - Conference recordings
+      - YouTube technical channels
+      - Internal training videos
       required: false
     - id: 21
       name: ml_papers
-      label: ml_papers
-      hint: null
+      label: Keeping Up With Research
+      hint: How you currently stay current with new papers.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Weekly arXiv reading
+      - Reproducing papers with code
+      - Team journal club
+      - Blog summaries only
+      - Not currently
       required: false
     - id: 22
       name: ml_apis
-      label: ml_apis
-      hint: null
+      label: APIs Built or Consumed
+      hint: Select the API patterns you have worked with in ML systems.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - REST model-serving APIs
+      - gRPC services
+      - Third-party AI APIs
+      - Streaming inference pipelines
+      - None yet
       required: false
     - id: 23
       name: ml_cloud
-      label: ml_cloud
-      hint: null
+      label: Cloud Services Used
+      hint: Infrastructure services you have used for ML workloads.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - GPU compute instances
+      - Managed notebooks
+      - Serverless inference
+      - Object storage for datasets
+      - Managed vector databases
+      - None yet
       required: false
     - id: 24
       name: ml_other
-      label: ml_other
-      hint: null
+      label: Current Focus Area
+      hint: The ML problem you are working on right now, in a sentence or two.
       type: text
       options: []
       required: false
     - id: 25
       name: ml_other_comments
-      label: ml_other_comments
-      hint: null
+      label: Additional Comments
+      hint: Anything the checkboxes missed — niche skills, tools you wish the team adopted, or support you need.
       type: text
       options: []
       required: false

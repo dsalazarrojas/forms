@@ -1,42 +1,42 @@
-# legalConsultationIntakeForm - Help Guide
+# Legal Consultation Intake Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from clients and intake new cases for lawyers or paralegals based on their specialization and case type.
+
+This form is for prospective clients requesting an initial consultation with our law office. It collects your contact details, the area of law involved, a description of your situation, and your scheduling preferences so our intake team can route your request to the right attorney and confirm a consultation time. Submitting this form is a request for a consultation only; it does not hire our office or start a representation.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1. Fill in the client information section (pages 1-2).
-2. Select the relevant case details in the case details section (page 3).
-3. Choose the legal specialization and contact method of the assigned lawyer or paralegal (pages 4-5).
-4. Enter contact information, including phone number and email (pages 6-7).
-5. Add any additional notes or comments about the case (page 8).
-6. Select the case type and priority (pages 9-10).
-7. Enter a description of the case (page 11).
-8. Assign a lawyer or paralegal to the case (pages 12-13).
-9. Enter the intake date, time, and location (pages 14-15).
-10. Review and submit the form.
+1. Enter your full name, email address, and phone number so we can reach you.
+2. Choose how you prefer to be contacted.
+3. Select the area of law that best matches your situation.
+4. Tell us where your matter currently stands (new, ongoing, or just researching).
+5. Describe your matter briefly in your own words. Avoid sharing sensitive information until you have spoken with an attorney.
+6. Choose how soon you need help and, optionally, your preferred date and time.
+7. Confirm that we may contact you, then submit.
 
 ## Field-by-Field Explanation
 
-* **Client Info (page 1)**: Enter the client's name, address, and any other identifying information.
-* **Case Details (page 2)**: Describe the nature of the case and any relevant background information.
-* **Legal Specialization (page 3)**: Select the area of law that applies to this case, such as family law or criminal law.
-* **Contact Info (page 4)**: Choose the method of contact, such as phone or email.
-* **Contact Person (page 5)**: Select the person who will be handling the case.
-* **Case Type (page 6)**: Select the type of case, such as civil or criminal.
-* **Contact Number (page 7)**: Enter the client's phone number.
-* **Contact Email (page 8)**: Enter the client's email address.
-* **Case Notes (page 9)**: Add any additional notes or comments about the case.
-* **Case Priority (page 10)**: Indicate the priority of the case, such as urgent or non-urgent.
-* **Case Description (page 11)**: Describe the case in detail.
-* **Assigned Lawyer/Paralegal (page 12)**: Select the lawyer or paralegal assigned to the case.
-* **Lawyer/Paralegal Name (page 13)**: Enter the name of the assigned lawyer or paralegal.
-* **Intake Date (page 14)**: Enter the date the case was intaked.
-* **Intake Time (page 15)**: Enter the time the case was intaked.
-* **Intake Location (page 16)**: Enter the location where the case was intaked.
-* **Case File Number (page 17)**: Enter the case file number.
-* **Case Status (page 18)**: Select the current status of the case.
-* **Case File (page 19)**: Enter any additional case file information.
-* **Case Priority (page 20)**: Indicate the priority of the case.
-* **Assigned Paralegal (page 21)**: Enter the name of the assigned paralegal.
-* **Notes (page 22)**: Add any additional notes or comments about the case.
+* **Full name**: Your first and last name so we can identify you.
+* **Email address**: Where we will send your consultation confirmation and any follow-up documents.
+* **Phone number**: The number where we can reach you about scheduling.
+* **Preferred contact method**: Whether you want us to reach you by email, phone, or text message.
+* **Area of law**: The legal category that best fits your situation so we can match you with the right attorney.
+* **Where is your matter now?**: Whether this is a brand-new concern, an ongoing matter, or a general question.
+* **Tell us about your matter**: A short description of your situation. Keep it high level - you can share private details directly with your attorney later.
+* **How soon do you need help?**: Your sense of urgency so we can schedule you appropriately.
+* **Preferred consultation date**: A date that works for you, if you have one in mind.
+* **Preferred time of day**: Morning, afternoon, or evening availability for the consultation.
+* **How did you hear about us?**: Where you found our office.
+* **May we contact you about your matter?**: Your permission for us to use the contact details you provided.
+
+## Before Publishing
+
+Before this form goes live, review these points with whoever owns the intake process:
+
+* Add a short disclaimer near the form stating that submitting it does not create an attorney-client relationship and that information shared before a formal engagement is not protected by privilege. This form alone should not imply otherwise.
+* Confirm there is a real person or process behind the "preferred consultation date" and "preferred time of day" fields - if your office cannot honor them, remove them or label them as requests only.
+* Make sure the "Area of law" list matches the practice areas your office actually covers; remove any option you cannot handle.
+* Review where submitted descriptions go and how they are stored - intake forms can contain sensitive personal information and should be handled with appropriate confidentiality.
+* If your jurisdiction requires particular notices for legal marketing or for collecting personal data, have the form reviewed before publishing.

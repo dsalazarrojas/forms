@@ -1,35 +1,30 @@
-# sports_media_interview_consent_form - Help Guide
+# Sports Media Interview Consent Form - Help Guide
+
 ## Purpose
-This form is designed to capture information for sports media interviews, including details about the interview, contact information, and consent statements. It is a critical document that ensures the interviewee's rights are respected and their consent is obtained for the interview process.
+This form records an athlete's, coach's, or official's consent to be interviewed and recorded by a sports media producer. It is completed by the interviewee before recording begins, so both sides agree on the topic, format, timing, and where the content may appear. It documents who is speaking, which outlets are involved, what will be discussed, and signed permission to record and publish.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Fill in the Interview Details section with the relevant information about the interview, including the date, time, location, and media outlet involved.
-2.  Provide your name and contact information in the Name, Contact Info, and Email Address fields.
-3.  Specify the media outlets you are affiliated with, if any, in the Media Outlet field.
-4.  Indicate your consent to the interview and recording process in the Consent Statement field.
-5.  Provide any additional recording details, such as the recording format and location, in the Recording Details and Recording Location fields.
-6.  Fill out the Recording Notes field with any further information about the recording process.
+1. Read the interview topic and agreed topics so you know exactly what will be asked.
+2. Enter your name, team or organization, and contact details.
+3. Choose the recording format and confirm where the content may be published.
+4. Answer the Recording Consent question, then sign and note the date, time, and location.
 
 ## Field-by-Field Explanation
-- **Interview Details** (id: 1, Interview Details, text, optional): This field is used to capture the details about the interview, including the date, time, and location.
-- **Name** (id: 2, Name, text, optional): This field is used to capture your name, which is used for identification purposes.
-- **Contact Info** (id: 3, Contact Info, text, optional): This field is used to capture your contact information, including any relevant details that may be needed for follow-up.
-- **Email Address** (id: 4, Email Address, email, optional): This field is used to capture your email address, which will be used for communication purposes.
-- **Phone Number** (id: 5, Phone Number, text, optional): This field is used to capture your phone number, which may be needed for contact purposes.
-- **Consent Statement** (id: 6, Consent Statement, text, optional): This field is used to obtain your consent to the interview and recording process.
-- **Media Outlet** (id: 7, Media Outlet, select_multiple, optional): This field is used to specify the media outlets you are affiliated with, if any.
-- **Recording Details** (id: 8, Recording Details, text, optional): This field is used to capture any additional details about the recording process, including the recording format and location.
-- **Recording Format** (id: 9, Recording Format, select_one, optional): This field is used to specify the format of the recording, such as video, audio, or photo.
-- **Interview Date** (id: 10, Interview Date, date, optional): This field is used to capture the date of the interview.
-- **Interview Time** (id: 11, Interview Time, time, optional): This field is used to capture the time of the interview.
-- **Location** (id: 12, Location, text, optional): This field is used to capture the location of the interview.
-- **Recording Location** (id: 13, Recording Location, text, optional): This field is used to capture the location of the recording.
-- **Recording Notes** (id: 14, Recording Notes, text, optional): This field is used to capture any additional notes about the recording process.
 
-## Tips
-- Make sure to fill out all fields that are marked as "required" to ensure the form is complete and accurate.
-- Use the correct media outlet if you are affiliated with any.
-- If you have any additional recording notes, use the Recording Notes field to provide further information.
-- Review the form carefully before submitting to ensure all information is accurate and complete.
+* **Interview Topic** (`interview_details`, text, required): What the conversation will cover, in a sentence or two.
+* **Full Name** (`name`, text, required): The name of the person being interviewed, as it should appear in credits.
+* **Team or Organization** (`contact_info`, text, not required): The club, school, or organization you are representing in this interview.
+* **Email Address** (`email_address`, email, required): Where the producer sends scheduling details and a link after publication.
+* **Phone Number** (`phone_number`, text, not required): Daytime number for day-of logistics such as finding the set.
+* **Recording Consent** (`consent_statement`, select_one, required): Your permission to be recorded and for the content to be edited and published by the outlets listed here.
+* **Media Outlets Involved** (`media_outlet`, select_multiple, required): The kinds of outlets producing this interview — TV broadcast, radio, podcast, newspaper or magazine, online publication, or team/league media.
+* **Agreed Topics** (`recording_details`, text, not required): Topics the interviewer will cover; anything not listed stays off the agenda unless you agree on the day.
+* **Recording Format** (`recording_format`, select_one, required): How the interview is captured — video only, audio only, photo only, video and audio, or video, audio, and photo.
+* **Interview Date** (`interview_date`, date, required): The day the interview takes place.
+* **Interview Time** (`interview_time`, time, required): When recording starts.
+* **Interview Location** (`location`, text, required): Facility, field, or studio address where the interview happens.
+* **Publishing Platforms** (`recording_location`, select_multiple, required): Where the recorded content may appear — team website, social media, broadcast TV or radio, or print/online articles.
+* **Restrictions and Notes** (`recording_notes`, text, not required): Anything that must stay off the record, or conditions on how clips may be used.
+
+## Before Publishing
+This form grants permission to record and publish; it does not transfer copyright or ownership of the footage unless your release language says so explicitly — have counsel review if your outlet needs rights beyond publication. Interviewees under 18 need a parent or guardian to complete and sign this form. State whether and how an interviewee can withdraw consent before publication, since once content airs, recall is rarely possible. Customize the outlet types and publishing platforms to match your production reality, and keep signed forms on file per your outlet's retention policy.

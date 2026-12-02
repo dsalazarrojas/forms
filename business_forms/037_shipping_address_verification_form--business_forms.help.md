@@ -1,24 +1,28 @@
-# shipping_address_verification_form - Help Guide
+# Shipping Address Verification Form
+
 ## Purpose
-The shipping address verification form is used for verifying shipping addresses for orders or order groups, preventing shipping errors and ensuring correct delivery.
+This form is for customers or staff to confirm a shipping address before an order is dispatched. It is used at checkout or during order verification to ensure the delivery address, address type, and contact details are accurate so parcels arrive correctly. Information collected includes recipient name, full address, shipping method, address type, and contact email and phone.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-1. Fill out the form with the correct shipping address information for the order or order group.
-2. Select the correct shipping method from the available options.
-3. Enter the delivery date and time if required.
-4. Enter any relevant contact information, including email and phone number.
+Enter the recipient name and full address exactly as it should appear on the shipping label, including apartment or suite if applicable. Select the shipping method and address type that match the destination — choose "P.O. Box" only if the carrier delivers there. Provide a contact email for tracking updates and a phone number if the carrier may need to reach you.
 
 ## Field-by-Field Explanation
-* **Street Address** (street_address, text, optional): Enter the physical address of the shipping location.
-* **Apartment Number** (apartment_number, text, optional): Enter the apartment number if applicable.
-* **City** (city, text, optional): Enter the city of the shipping address.
-* **State** (state, text, optional): Enter the state of the shipping address.
-* **Zip** (postal_code, text, optional): Enter the zip code of the shipping address.
-* **Country** (country, text, optional): Enter the country of the shipping address.
-* **Shipping Method** (shipping_method_1, select_one, optional): Select one of the available shipping methods.
-* **Additional Shipping Methods** (shipping_method_2, select_multiple, optional): Select any additional shipping methods applicable.
-* **Delivery Date** (delivery_date, date, optional): Enter the delivery date if required.
-* **Delivery Time** (delivery_time, time, optional): Enter the delivery time if required.
-* **Email** (email, email, optional): Enter an email address for contact purposes.
-* **Phone Number** (phone, text, optional): Enter a phone number for contact purposes.
+
+- **Recipient Name**: Person or business receiving the shipment.
+- **Street Address**: Street number and name; include building or suite in this line or the next.
+- **Apartment or Suite**: Unit number if applicable; leave blank otherwise.
+- **City / State or Province / ZIP or Postal Code / Country**: Destination address components.
+- **Shipping Method**: Standard, Expedited, Overnight, or International.
+- **Address Type**: Residential, Business, or P.O. Box — some carriers and methods restrict P.O. Box delivery.
+- **Delivery Instructions**: Optional notes such as "Leave at front desk" or "Ring bell".
+- **Contact Email**: Email for shipping confirmation and tracking.
+- **Contact Phone**: Optional phone for delivery questions.
+
+## Before publishing
+
+Connect this form to your order system so verified addresses map to the correct order ID and are not used for unrelated shipments. Make clear whether the address will be stored for future orders and how the customer can update it. If you ship internationally, add guidance on customs and import duties, and note that some shipping methods are not available for P.O. boxes. Use standard data-protection measures for contact details and do not request payment information through this form.
+
+## Tips
+
+- Double-check ZIP/postal code and country — these are the most common causes of failed delivery.
+- If the address was auto-filled, have the customer confirm each line rather than relying on the suggestion alone.

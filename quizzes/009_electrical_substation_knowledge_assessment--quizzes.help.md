@@ -1,45 +1,39 @@
-# electrical_substation_knowledge_assessment - Help Guide
+# Electrical Substation Knowledge Assessment - Help Guide
 ## Purpose
-This form is designed to assess your knowledge about electrical substations, focusing on their design, safety, security, testing, and maintenance procedures, as well as safety measures and guidelines.
+This assessment is a multiple-choice quiz used in electrical training to check a trainee's awareness of basic substation concepts and safety principles. It is taken by electrical trainees and field workers, and its results are reviewed by trainers and supervisors to identify knowledge gaps before hands-on work. The form collects the trainee's name, the completion date, and answers to twelve questions covering substation components, their functions, and fundamental safety rules.
 
 ## How To Complete This Form
-Complete this form by following the instructions below:
+To complete this form, follow the instructions below:
 
-1. Carefully read each question and select the most accurate answer from the available options.
-2. For text fields, provide detailed answers in the space provided.
-3. For select_multiple fields, choose all applicable options.
-4. For select_one fields, choose only one option.
-5. Ensure you complete all required fields and submit the form once you've finished.
+1. Read the introduction on the first page, which explains that this quiz is for training awareness and is not a certification.
+2. Enter your name and today's date.
+3. Answer each multiple-choice question by selecting the single best answer.
+4. Review your answers before submitting; your trainer may discuss your results with you afterwards.
 
 ## Field-by-Field Explanation
-
-* **Substation Fundamentals** (page 1, text): Describe your understanding of the fundamental concepts of electrical substations.
-* **Safety Knowledge** (page 2, select_multiple): Choose all options that apply to your knowledge of safety procedures in electrical substations.
-* **Substation Safety** (page 3, date): Note down any specific date-related knowledge or practices relevant to electrical substation safety.
-* **Electrical System** (page 4, number): Answer any numerical questions related to electrical system design or operation.
-* **Safety Procedures** (page 5, text): Describe your knowledge of safety procedures in electrical substations.
-* **Substation Layout** (page 6, select_one): Choose the most accurate description of the electrical substation layout.
-* **Electrical Substation Knowledge** (page 7, select_multiple): Choose all options that apply to your knowledge of electrical substation principles.
-* **Substation Design** (page 8, text): Describe your knowledge of electrical substation design.
-* **Electrical System Design** (page 9, number): Answer any numerical questions related to electrical system design.
-* **Electrical Substation Safety** (page 10, time): Note down any specific time-related knowledge or practices relevant to electrical substation safety.
-* **Electrical Substation Security** (page 11, text): Describe your knowledge of electrical substation security practices.
-* **Electrical Substation Equipments** (page 12, select_multiple): Choose all options that apply to your knowledge of electrical substation equipment.
-* **Electrical Substation Testing** (page 13, select_one): Choose the most accurate description of electrical substation testing procedures.
-* **Electrical Substation Inspection** (page 14, select_multiple): Choose all options that apply to your knowledge of electrical substation inspection procedures.
-* **Electrical Substation Maintenance** (page 15, text): Describe your knowledge of electrical substation maintenance practices.
-* **Electrical Substation Upgrades** (page 16, text): Describe any electrical substation upgrades you are familiar with.
-* **Electrical Substation Safety Measures** (page 17, select_multiple): Choose all options that apply to your knowledge of electrical substation safety measures.
-* **Electrical Substation Safety Practices** (page 18, select_one): Choose the most accurate description of electrical substation safety practices.
-* **Electrical Substation Safety Training** (page 19, select_multiple): Choose all options that apply to your knowledge of electrical substation safety training.
-* **Electrical Substation Safety Guidelines** (page 20, select_one): Choose the most accurate description of electrical substation safety guidelines.
-* **Electrical Substation Safety Measures** (page 21, text): Describe your knowledge of electrical substation safety measures.
-* **Electrical Substation Safety Measures 2** (page 22, text): Describe any additional electrical substation safety measures you are familiar with.
-* **Electrical Substation Safety Measures 3** (page 23, text): Describe any additional electrical substation safety measures you are familiar with.
-* **Electrical Substation Safety Measures 4** (page 24, text): Describe any additional electrical substation safety measures you are familiar with.
-* **Electrical Substation Safety Measures 5** (page 25, text): Describe any additional electrical substation safety measures you are familiar with.
+* **About This Assessment** (Page 1, id: 1): A note explaining the purpose of the quiz and that it does not qualify anyone to work on energized equipment. No answer is needed here.
+* **Trainee Name** (Page 2, id: 2): The name of the person taking the assessment. **This field is required.**
+* **Date Completed** (Page 3, id: 3): Today's date. **This field is required.**
+* **What is the primary purpose of an electrical substation?** (Page 4, id: 4): Transform voltage levels and route power between circuits. **This field is required.**
+* **Which component steps voltage up or down within a substation?** (Page 5, id: 5): The transformer. **This field is required.**
+* **What is the primary function of a circuit breaker in a substation?** (Page 6, id: 6): It interrupts current flow automatically during a fault. **This field is required.**
+* **A disconnect switch is typically used to:** (Page 7, id: 7): Isolate equipment for maintenance with a visible open gap. **This field is required.**
+* **What is the purpose of a busbar in a substation?** (Page 8, id: 8): It provides a common conductor connecting multiple circuits. **This field is required.**
+* **What does the minimum approach distance to energized equipment depend mainly on?** (Page 9, id: 9): The voltage level of the equipment. **This field is required.**
+* **Which of the following is normally part of minimum PPE before entering a live substation bay?** (Page 10, id: 10): Hard hat, safety glasses, arc-rated clothing, and voltage-rated gloves. **This field is required.**
+* **Why are substations enclosed by fences and warning signs?** (Page 11, id: 11): To keep unauthorized people away from energized equipment. **This field is required.**
+* **What should you do before touching equipment you believe is de-energized?** (Page 12, id: 12): Verify it is de-energized with proper test instruments. **This field is required.**
+* **Why is grounding substation equipment important before work?** (Page 13, id: 13): It protects workers by stabilizing voltage and draining stray energy. **This field is required.**
+* **Who is authorized to operate substation switching devices?** (Page 14, id: 14): Only qualified, authorized personnel. **This field is required.**
+* **What does a warning sign reading "Danger High Voltage" indicate to a worker?** (Page 15, id: 15): Live equipment nearby that requires qualified PPE and procedures. **This field is required.**
 
 ## Tips
-- Double-check your answers to ensure accuracy and completeness.
-- If unsure about any question, refer to official documentation or seek guidance from an expert.
-- If you have any questions or need further clarification, reach out to your supervisor or support team.
+* This quiz checks awareness only; your employer's training program, site rules, and local regulations remain the authority on safe work practices.
+* If you do not know an answer, answer honestly so your trainer can follow up with the right instruction.
+* Read each question carefully; several options are plausible but only one is the best answer.
+
+## Before Publishing
+* Make clear wherever this quiz is shared that it is a training assessment, not a certification or a substitute for formal electrical safety training.
+* Have a qualified instructor review the questions and answer keys before use; an error in a safety quiz is itself a hazard.
+* If results are stored with trainee names, confirm they are kept in line with your training records policy and any privacy requirements.
+* Do not present the quiz as proof of regulatory compliance or as satisfying the competency requirements of any standard; state that formal qualification is separate.

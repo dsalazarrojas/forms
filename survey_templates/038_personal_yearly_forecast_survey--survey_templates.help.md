@@ -1,65 +1,29 @@
 # Personal Yearly Forecast Survey - Help Guide
+
 ## Purpose
-This form is designed to gather information about your past, current, and future goals, relationships, obstacles, habits, and other relevant aspects of your personal life. This data will be used to generate a personalized yearly forecast for you, providing you with insights and suggestions to achieve your goals and improve your overall well-being.
+
+This survey helps individuals reflect on the past year and articulate goals for the year ahead. It is used for personal planning, coaching, or group workshops where participants share reflections and set intentions. The responses create a simple forecast of priorities, habits, and support needs rather than a prediction of the future.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
 
-1. Answer each question honestly and accurately.
-2. Choose the correct options for each field.
-3. Make sure to provide your email address so we can send you your forecast.
+Start with the year you are reviewing and briefly note a highlight and any challenges you faced. Rate your current satisfaction, then select the goal areas for next year and choose one primary focus. Describe habits you want to build or change, indicate support that would help, and rate your confidence before adding any final thoughts.
 
 ## Field-by-Field Explanation
 
-* **Past Year** (`past_year`, text, required: false): 
-  Please enter the year you are currently in.
-* **Goals** (`goals`, select_multiple, required: false): 
-  Please select whether you have achieved your goals in the past year. If yes, which ones?
-* **Past Relationships** (`past_relationships`, select_one, required: false): 
-  Please select whether you have relationships that have ended in the past year. If yes, which ones?
-* **Current Relationships** (`current_relationships`, select_multiple, required: false): 
-  Please select whether you have any relationships currently. If yes, which ones?
-* **Past Goals** (`past_goals`, select_multiple, required: false): 
-  Please select whether you have any goals that were achieved in the past year. If yes, which ones?
-* **Past Obstacles** (`past_obstacles`, select_multiple, required: false): 
-  Please select any obstacles you faced in the past year. If yes, which ones?
-* **Next Year** (`next_year`, text, required: false): 
-  Please enter the year you are looking forward to. This will be used as the base for your yearly forecast.
-* **Next Goals** (`next_goals`, select_multiple, required: false): 
-  Please select whether you have any goals for the next year. If yes, which ones?
-* **Next Relationships** (`next_relationships`, select_multiple, required: false): 
-  Please select whether you expect any relationships to start or end in the next year. If yes, which ones?
-* **Next Obstacles** (`next_obstacles`, select_multiple, required: false): 
-  Please select any obstacles you expect to face in the next year. If yes, which ones?
-* **Self Care** (`self_care`, select_multiple, required: false): 
-  Please select any self-care activities you have been doing recently. If yes, which ones?
-* **Next Year Goals** (`next_year_goals`, select_multiple, required: false): 
-  Please select any goals you have for the next year. If yes, which ones?
-* **Current Obstacles** (`current_obstacles`, select_multiple, required: false): 
-  Please select any current obstacles you are facing. If yes, which ones?
-* **Next Year Obstacles** (`next_year_obstacles`, select_multiple, required: false): 
-  Please select any obstacles you expect to face in the next year. If yes, which ones?
-* **Past Habits** (`past_habits`, select_multiple, required: false): 
-  Please select any habits you have had in the past year. If yes, which ones?
-* **Next Habits** (`next_habits`, select_multiple, required: false): 
-  Please select any habits you expect to form in the next year. If yes, which ones?
-* **Next Year Habits** (`next_year_habits`, select_multiple, required: false): 
-  Please select any habits you plan to have in the next year. If yes, which ones?
-* **Past** (`past`, date, required: false): 
-  Please enter the date your past year started.
-* **Past** (`past_date`, date, required: false): 
-  Please enter the date your past year ended.
-* **Current Date** (`current_date`, date, required: false): 
-  Please enter the date your current year started.
-* **Next** (`next`, date, required: false): 
-  Please enter the date your next year starts.
-* **Next Date** (`next_date`, date, required: false): 
-  Please enter the date your next year ends.
-* **Time** (`time`, time, required: false): 
-  Please enter your typical wake-up time.
-* **Time** (`next_time`, time, required: false): 
-  Please enter your typical wake-up time in the next year.
-* **Email** (`email`, email, required: false): 
-  Please enter your email address so we can send you your forecast.
+* **Your Name** (text, optional): Enter your name or nickname, or leave blank to respond anonymously.
+* **Email for Forecast Summary** (email, optional): Enter your email only if you want a copy of your responses sent to you.
+* **Year You Are Reflecting On** (number, required): Enter the four-digit year you are reviewing, for example 2025.
+* **Biggest Highlight From the Past Year** (text, optional): Describe one accomplishment or positive moment in a sentence or two.
+* **Challenges You Faced Last Year** (select multiple, optional): Choose Health, Relationships, Work or Studies, Finances, Time Management, or Other.
+* **Current Life Satisfaction** (select one, optional): Select Very Satisfied to Very Dissatisfied to indicate your overall satisfaction right now.
+* **Goals for the Next Year** (select multiple, required): Select every area where you intend to set a goal, such as Health and Wellness or Career or Education.
+* **Primary Focus for Next Year** (select one, required): Choose the single area you most want to prioritize next year.
+* **Habits You Want to Build** (text, optional): Describe a habit to start, like exercising three times per week.
+* **Habits You Want to Change** (text, optional): Describe a habit to reduce, like late-night screen time.
+* **Support That Would Help You** (select multiple, optional): Select Accountability Partner, Mentorship, Financial Planning, Community, Health Resources, or None Needed.
+* **Confidence About Next Year** (select one, optional): Rate your confidence from Very Confident to Not At All Confident.
+* **Anything Else You Would Like to Share** (text, optional): Add reflections, hopes, or context not covered above.
 
-Please note that all fields are optional, and you can select as many options as you feel are relevant to you.
+## Before publishing
+
+This is a self-reflection tool, not a psychological assessment, forecast, or advice service — do not present results as predictions, diagnoses, or guaranteed outcomes. Keep the survey voluntary and allow anonymous responses; if you request email, explain why and how long you will keep it. Review your goal and challenge options to match your workshop or publication context before sharing, and avoid collecting sensitive health or financial details beyond what participants choose to share. Store responses securely and make clear whether answers will be kept private or shared in aggregate during group activities.

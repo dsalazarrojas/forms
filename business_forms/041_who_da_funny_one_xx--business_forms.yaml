@@ -1,202 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: who_da_funny_one_xx
+    title: Office Funniest Colleague Nomination Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: nominator_first_name
+      label: Your First Name
+      hint: Enter your first name as the person submitting this nomination
       type: text
       options: []
       required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: nominator_last_name
+      label: Your Last Name
+      hint: Enter your last name
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: nominator_email
+      label: Your Work Email
+      hint: Enter your work email so we can follow up about the nomination
       type: email
       options: []
       required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: nominator_department
+      label: Your Department
+      hint: Select the department you work in
+      type: select_one
+      options:
+      - Marketing
+      - Sales
+      - Operations
+      - Engineering
+      - Finance
+      - Human Resources
+      - Customer Support
+      - Other
+      required: true
     - id: 5
-      name: note
-      label: Note
-      hint: null
+      name: nominee_first_name
+      label: Nominee First Name
+      hint: Enter the first name of the colleague you are nominating
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: birthday
-      label: Birthday
-      hint: null
-      type: date
+      name: nominee_last_name
+      label: Nominee Last Name
+      hint: Enter the last name of the colleague you are nominating
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: date_of_visit
-      label: Date of Visit
-      hint: null
-      type: date
-      options: []
+      name: nominee_department
+      label: Nominee Department
+      hint: Select the department the nominee works in
+      type: select_one
+      options:
+      - Marketing
+      - Sales
+      - Operations
+      - Engineering
+      - Finance
+      - Human Resources
+      - Customer Support
+      - Other
       required: false
     - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: select_one
-      label: Select One
-      hint: null
+      name: nomination_category
+      label: Award Category
+      hint: Choose the category that best fits why this person is the funniest
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Best Storyteller
+      - Quickest Wit
+      - Best Impression
+      - Most Cheerful Presence
+      - Best Office Prank (Harmless)
+      - Funniest Presentation Style
+      required: true
+    - id: 9
+      name: funny_moment_description
+      label: What Made Them Funny?
+      hint: Describe a specific moment or example that shows their sense of humor (2-5 sentences)
+      type: text
+      options: []
       required: true
     - id: 10
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      name: date_of_moment
+      label: Date of Moment (If Applicable)
+      hint: When did this funny moment happen? Leave blank if it is an ongoing trait
+      type: date
+      options: []
       required: false
     - id: 11
-      name: decimal
-      label: Decimal
-      hint: null
-      type: number
-      options: []
-      required: true
+      name: relationship_to_nominee
+      label: Your Relationship to the Nominee
+      hint: Select how you work with this person
+      type: select_one
+      options:
+      - Teammate on Same Team
+      - Cross-Team Collaborator
+      - Direct Report
+      - Manager
+      - Other
+      required: false
     - id: 12
-      name: integer
-      label: Integer
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: text_area
-      label: Text Area
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional — provide a phone number if you are willing to be contacted about the nomination
       type: text
       options: []
+      required: false
+    - id: 13
+      name: consent_to_share
+      label: May We Share Your Story at the Event?
+      hint: Choose whether we may read your description aloud or in the program if the nominee is shortlisted
+      type: select_one
+      options:
+      - 'Yes, you may share my name and story'
+      - 'Share the story but keep me anonymous'
+      - 'No, keep this nomination private for judges only'
       required: true
     - id: 14
-      name: checkbox
-      label: Checkbox
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: radio
-      label: Radio
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: text
-      label: Text
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: date_time
-      label: Date Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: select_multiple_2
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      required: false
-    - id: 19
-      name: select_one_2
-      label: Select One 2
-      hint: null
-      type: select_one
-      options:
-      - Option 8
-      - Option 9
-      - Option 10
-      required: true
-    - id: 20
-      name: integer_2
-      label: Integer 2
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: decimal_2
-      label: Decimal 2
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: text_area_2
-      label: Text Area 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: checkbox_2
-      label: Checkbox 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: radio_2
-      label: Radio 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: text_2
-      label: Text 2
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other context you would like the judges to know
       type: text
       options: []
       required: false

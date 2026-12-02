@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: senior_presentation_event_registration_form
+    title: Senior Presentation Event Registration
     pages:
     - id: 1
       name: attendee_name
       label: Attendee Name
-      hint: null
+      hint: Full name of the person attending the presentation. Family members and caregivers may enter the senior's name on their behalf.
       type: text
       options: []
       required: true
     - id: 2
       name: presenter_name
-      label: presenter_name
-      hint: null
+      label: Presenter Name
+      hint: Name of the speaker giving the session, if it has been announced. Leave blank if unknown.
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
       name: event_date
-      label: Event Date
-      hint: null
+      label: Session Date
+      hint: The date of the presentation you want to attend.
       type: date
       options: []
       required: true
     - id: 4
       name: event_time
-      label: Event Time
-      hint: null
+      label: Session Time
+      hint: The start time of the presentation session.
       type: time
       options: []
       required: true
     - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Used to send your registration confirmation and any schedule changes.
       type: email
       options: []
       required: true
     - id: 6
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A daytime phone number we can call if the session time or location changes.
       type: text
       options: []
       required: true
     - id: 7
       name: event_location
-      label: Event Location
-      hint: null
+      label: Session Location
+      hint: Where the presentation takes place, such as the community room or branch name.
       type: text
       options: []
       required: true
     - id: 8
       name: comments
-      label: Comments
-      hint: null
+      label: Accessibility Needs Or Questions
+      hint: Tell us about seating needs, mobility access, hearing support, or anything else that helps us host you comfortably.
       type: text
       options: []
       required: false

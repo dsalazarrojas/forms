@@ -1,155 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_entry_and_exit_log
+    title: Vehicle Entry and Exit Log
     pages:
     - id: 1
       name: entry_date
       label: Entry Date
-      hint: null
+      hint: Select the date the vehicle entered
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: entry_time
       label: Entry Time
-      hint: null
+      hint: Enter the time the vehicle entered
       type: time
       options: []
-      required: false
+      required: true
     - id: 3
       name: vehicle_type
       label: Vehicle Type
-      hint: null
+      hint: Select the type of vehicle
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Car
+      - Van
+      - Truck
+      - Motorcycle
+      - Bus
+      - Other
+      required: true
     - id: 4
-      name: vehicle_id
-      label: Vehicle ID
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: vehicle_identifier
+      label: License Plate or Vehicle ID
+      hint: Enter the license plate number or internal vehicle ID
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: entry_location
-      label: Entry Location
-      hint: null
+      name: driver_name
+      label: Driver Name
+      hint: Enter the full name of the driver
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: exit_location
-      label: Exit Location
-      hint: null
+      name: entry_location
+      label: Entry Gate or Location
+      hint: Enter the gate or checkpoint where the vehicle entered
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: exit_date
-      label: Exit Date
-      hint: null
-      type: date
+      name: purpose_of_visit
+      label: Purpose of Visit
+      hint: Briefly state the reason for entry (e.g., delivery, maintenance, visitor)
+      type: text
       options: []
       required: false
     - id: 8
-      name: exit_time
-      label: Exit Time
-      hint: null
-      type: time
+      name: exit_date
+      label: Exit Date
+      hint: Select the date the vehicle exited (leave blank if still on site)
+      type: date
       options: []
       required: false
     - id: 9
-      name: operator_id
-      label: Operator ID
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: entry_time_2
-      label: Entry Time 2
-      hint: null
+      name: exit_time
+      label: Exit Time
+      hint: Enter the time the vehicle exited (leave blank if still on site)
       type: time
       options: []
       required: false
+    - id: 10
+      name: exit_location
+      label: Exit Gate or Location
+      hint: Enter the gate or checkpoint where the vehicle exited
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: operator_name
+      label: Security Operator or Attendant
+      hint: Enter the name of the staff member who logged the entry/exit
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 15
-      name: form_ids
-      label: Form ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Administrative Forms
-      - Other
-      required: false
-    - id: 18
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: description_2
-      label: Description 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: description_3
-      label: Description 3
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any observations, cargo details, or discrepancies
       type: text
       options: []
       required: false

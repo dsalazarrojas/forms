@@ -1,81 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: crowdfund_crowdfunding_campaign_quotation_form
+    title: Crowdfunding Campaign Quotation Form
     pages:
     - id: 1
-      name: campaign_info
-      label: campaign_info
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: Person requesting the quotation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: requester_email
+      label: Email Address
+      hint: Where the quotation and follow-up questions will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: campaign_name
-      label: campaign_name
-      hint: null
+      label: Campaign Name
+      hint: Working title for the campaign, even if not final.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: target_amount
-      label: target_amount
-      hint: null
+      required: true
+    - id: 4
+      name: campaign_type
+      label: Campaign Type
+      hint: Select the model that best fits your project.
+      type: select_one
+      options:
+      - Reward-Based
+      - Donation-Based
+      - Equity Crowdfunding
+      - Subscription / Membership
+      required: true
+    - id: 5
+      name: funding_goal
+      label: Funding Goal
+      hint: Target amount in your local currency, numbers only.
       type: number
       options: []
-      required: false
-    - id: 4
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
+      name: campaign_duration
+      label: Campaign Duration
+      hint: How long you plan to run the campaign.
+      type: select_one
+      options:
+      - Up to 30 days
+      - 30 - 60 days
+      - 60 - 90 days
+      - More than 90 days
       required: false
     - id: 7
-      name: goal_amount
-      label: goal_amount
-      hint: null
-      type: number
+      name: start_date
+      label: Desired Start Date
+      hint: When you would like the campaign to launch.
+      type: date
       options: []
       required: false
     - id: 8
-      name: campaign_type
-      label: campaign_type
-      hint: null
-      type: select_one
+      name: services_needed
+      label: Services Needed
+      hint: Select all services you would like quoted.
+      type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Campaign Strategy and Planning
+      - Page Copy and Storytelling
+      - Video Production
+      - Design and Visual Assets
+      - Marketing and Promotion
+      - Fulfillment Support
       required: false
     - id: 9
-      name: backers
-      label: backers
-      hint: null
-      type: number
+      name: campaign_description
+      label: Campaign Description
+      hint: Briefly describe the project, audience, and what funds will be used for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: goal_frequency
-      label: goal_frequency
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: additional_notes
+      label: Additional Notes
+      hint: Links to prior campaigns, product samples, or questions for the quoting team.
+      type: text
+      options: []
       required: false

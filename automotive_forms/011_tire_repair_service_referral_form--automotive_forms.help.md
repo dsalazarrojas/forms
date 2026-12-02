@@ -1,44 +1,37 @@
-# tire_repair_service_referral_form - Help Guide
+# Tire Repair Service Referral Form - Help Guide
 ## Purpose
-The tire repair service referral form is designed to collect essential information from customers for the purpose of referring them to a tire repair service.
+This form is used by a shop, dealership service center, insurance partner, or fleet coordinator to refer a customer's vehicle to the tire repair team. It captures who is being referred, the vehicle details, what tire problems were observed, and the service needed so the repair shop can book the appointment and prepare the right equipment and parts.
 
 ## How To Complete This Form
-To complete this form, please follow the below steps:
+To complete this form, follow these steps:
 
-1. Fill in your First Name, Last Name, Phone Number, and Email address.
-2. Provide information about your Vehicle Make, Year, and Model.
-3. Indicate if you need any additional services (e.g., wheel alignment, tire rotation).
-4. Specify if the vehicle is being submitted by you or someone else.
-5. Enter the date and time you submitted the form.
-6. If applicable, provide notes for further reference.
+1. Enter the customer's name, email, and phone number so the shop can confirm the appointment.
+2. Provide the vehicle year, make, model, and if known the color and license plate for pickup identification.
+3. Select the tire issues observed, choosing all that apply.
+4. Select the repair service being referred for, or "Not sure - needs inspection" if the cause is unclear.
+5. Indicate who is making the referral.
+6. Pick the preferred service date and, optionally, an approximate time.
+7. Add any referral notes with context the repair team should have.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, `text`, required): Enter your first name.
-* **Last Name** (`last_name`, `text`, required): Enter your last name.
-* **Phone Number** (`phone_number`, `text`, required): Enter your phone number.
-* **Email** (`email`, `email`, required): Enter your email address.
-* **Vehicle Make** (`vehicle_make`, `text`, required): Enter the make of your vehicle.
-* **Year** (`vehicle_year`, `number`, required): Enter the year of your vehicle.
-* **Model** (`vehicle_model`, `text`, required): Enter the model of your vehicle.
-* **Repair Service** (`repair_service`, `select_one`, required): Select 'Yes' if you require repair service.
-* **Additional Services** (`additional_services`, `select_multiple`, required): Select 'Yes' for any additional services needed.
-* **Comments** (`comments`, `text`, optional): Provide any additional comments or information.
-* **Submitted By** (`submitted_by`, `select_one`, optional): Select 'Yes' if you are submitting by yourself or 'No' if someone else is submitting.
-* **Submitter's Date** (`submitted_date`, `date`, optional): Enter the date you submitted the form.
-* **Form Completed Date** (`form_completed_date`, `date`, optional): Enter the date this form was completed.
-* **Time** (`submitted_time`, `time`, optional): Enter the time you submitted the form.
-* **Referral** (`referral`, `date`, optional): Enter the date of the referral.
-* **Submitted** (`submitted`, `select_one`, optional): Select 'Yes' if this form has been submitted.
-* **Notes** (`notes`, `note`, optional): Enter any additional notes for further reference.
-* **Email** (`email`, `email`, optional): Enter your email address (this is a redundant field, please use the first email field).
-* **Phone** (`phone_number`, `text`, optional): Enter your phone number (this is a redundant field, please use the first phone number field).
-* **Year** (`vehicle_year`, `number`, optional): Enter the year of your vehicle (this is a redundant field, please use the first vehicle year field).
-* **Color** (`vehicle_color`, `text`, optional): Enter the color of your vehicle.
-* **License** (`vehicle_license`, `text`, optional): Enter the license plate number of your vehicle.
-* **Type** (`vehicle_type`, `text`, optional): Enter the type of your vehicle.
-* **Location** (`location`, `text`, optional): Enter the location of the vehicle.
-* **Make** (`vehicle_make`, `text`, optional): Enter the make of your vehicle (this is a redundant field, please use the first vehicle make field).
+* **Customer Name**: Name of the customer being referred for tire repair.
+* **Customer Email**: Email address for appointment and estimate updates.
+* **Customer Phone**: Best number to reach the customer.
+* **Vehicle Year**: Four-digit model year of the vehicle.
+* **Vehicle Make**: Manufacturer of the vehicle, such as Toyota or Ford.
+* **Vehicle Model**: Model of the vehicle, such as Camry or F-150.
+* **Vehicle Color**: Color of the vehicle, for pickup identification.
+* **License Plate**: Plate number and state, if available.
+* **Tire Issue**: Select all issues that apply (Flat or punctured tire, Tread wear, Sidewall damage, Valve stem leak, Wheel vibration, Alignment problem, or Other).
+* **Repair Service Needed**: Select the service being referred for (Tire repair, Tire replacement, Tire rotation, Wheel balance, Wheel alignment, or Not sure - needs inspection).
+* **Referral Source**: Who is making this referral (Customer, Dealership service center, Insurance or towing partner, Fleet program, or Other).
+* **Preferred Service Date**: Date the customer would like to come in.
+* **Preferred Time**: Approximate time that works best.
+* **Referral Notes**: Any additional context the repair team should know.
 
-## Tips
-Please ensure that you fill in all the required fields to ensure efficient processing of your repair service request. If you are unsure about any field, please contact our support team for assistance.
+## Before publishing
+- Confirm which tire services your shop actually offers and edit the Repair Service Needed list accordingly.
+- If referrals come from insurance or towing partners, verify you have authorization to collect and use their customer contact information.
+- Replacing a tire may be required for legal minimum tread depth in your state; make clear in confirmation messages that final work is subject to inspection.
+- Test the complete submission path, confirmation message, notification destination, and export with non-production data before sharing the public URL.

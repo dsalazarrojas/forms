@@ -1,22 +1,28 @@
-# emergency_evacuation_drill_evaluation_form - Help Guide
+# Emergency Evacuation Drill Evaluation - Help Guide
+
 ## Purpose
-The emergency_evacuation_drill_evaluation_form is used to collect feedback and evaluation data for emergency evacuation drills. This form is essential for understanding the effectiveness of the drill and identifying areas for improvement.
+This form records how a single evacuation drill went so the safety team can fix problems before the next one. It is filled out by the drill coordinator (or a floor warden acting for them) right after the exercise ends. It captures the drill's name, date and start time, the number of participants counted at the muster point, and structured notes on what worked, what failed, and what to change.
 
 ## How To Complete This Form
-This form consists of several sections, each designed to gather specific information about the emergency evacuation drill. Please follow the instructions below:
+Complete this form as soon as possible after the drill while details are fresh.
 
-1. Fill in the required fields with the accurate information about the drill.
-2. Provide as much detail as possible in the optional fields to help with evaluation.
+1. Enter the drill name, date, start time, participant headcount, and coordinator name.
+2. In the assessment fields, describe how the evacuation ran, any problems observed, and the feedback participants gave.
+3. Close with concrete suggestions for the next drill.
 
 ## Field-by-Field Explanation
-* **Emergency Evacuation Drill** (`emergency_evacuation_drill`, text, optional): This field is for the drill's title.
-* **Drill Participants Attended** (`drill_participants_attended`, number, optional): Enter the number of participants who attended the drill.
-* **Emergency Evacuation Drill Date** (`emergency_evacuation_drill_date`, date, optional): Enter the date of the drill.
-* **Emergency Evacuation Drill Time** (`emergency_evacuation_drill_time`, time, optional): Enter the time of the drill.
-* **Emergency Evacuation Drill Facilitator** (`emergency_evacuation_drill_facilitator`, text, optional): Enter the name of the facilitator.
-* **Facilitator Experience** (`facilitator_experience`, text, optional): Briefly describe your experience as a facilitator.
-* **Facilitator Comments** (`facilitator_comments`, text, optional): Provide any comments about the facilitator's performance.
-* **Participant Comments** (`participant_comments`, text, optional): Share any feedback or comments from the participants.
-* **Suggestions for Improvement** (`suggestions`, text, optional): Suggest ways to improve the emergency evacuation drill.
+* **Drill Name or Identifier** (text, required): A short label distinguishing this drill, e.g. "Q3 Full-Building Drill".
+* **Participants Who Took Part** (number, required): Headcount from muster-point roll call where available.
+* **Drill Date** (date, required): When the drill took place.
+* **Drill Start Time** (time, required): Local time the alarm was triggered.
+* **Drill Coordinator** (text, required): Who planned and ran the drill.
+* **Coordinator Overall Assessment** (text, optional): Alarm audibility, route usage, and approximate total evacuation time from the coordinator's perspective.
+* **Problems Observed During the Drill** (text, optional): Confusion at exits, bottlenecks, missed roll calls, or equipment faults.
+* **Participant Feedback Summary** (text, optional): Recurring comments heard from participants.
+* **Suggestions for Improvement** (text, optional): Specific changes to timing, routes, signage, communication, or training.
 
-Note: The fields with "optional" label are not required, but it's recommended to fill them in for more comprehensive evaluation.
+## Before publishing
+- This evaluation is an internal training record. It does not by itself demonstrate compliance with OSHA requirements, fire code, or insurer conditions — keep pairing it with whatever official drill log your regulator or landlord requires.
+- Decide whether "participants" means everyone in the building or only the zone drilled, and state the convention in your announcement email so headcounts are comparable across drills.
+- There is no file-upload field here; attach stopwatch timings, muster sheets, or photos in your document system and reference them by name in the assessment fields.
+- Route completed evaluations to the same owner who schedules drills so the suggestions are actually reviewed before the next exercise.

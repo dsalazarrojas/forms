@@ -4,78 +4,78 @@ inputSchema:
     title: Simple Quiz Template
     pages:
     - id: 1
-      name: form_questions
-      label: Form Questions
-      hint: null
+      name: participant_name
+      label: Your Name
+      hint: Optional. Enter your name so we can match you to your quiz result.
       type: text
       options: []
       required: false
     - id: 2
-      name: multiple_choice_question
-      label: Multiple Choice Question
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: date_question
-      label: Date Question
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: time_question
-      label: Time Question
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: note_question
-      label: Note Question
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: email_question
-      label: Email Question
-      hint: null
+      name: participant_email
+      label: Email Address
+      hint: Optional. Enter your email if you would like your score sent to you.
       type: email
       options: []
       required: false
-    - id: 7
-      name: phone_question
-      label: Phone Question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: form_actions
-      label: Form Actions
-      hint: null
-      type: select_multiple
+    - id: 3
+      name: question_1
+      label: What Is the Capital of France
+      hint: Choose the correct answer from the options below.
+      type: select_one
       options:
-      - Action 1
-      - Action 2
-      - Action 3
-      required: false
-    - id: 9
-      name: form_comments
-      label: Form Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: form_tags
-      label: Form Tags
-      hint: null
-      type: text
+      - Paris
+      - London
+      - Berlin
+      - Madrid
+      required: true
+    - id: 4
+      name: question_2
+      label: How Many Continents Are There
+      hint: Count the major landmasses of the world.
+      type: select_one
+      options:
+      - Five
+      - Six
+      - Seven
+      - Eight
+      required: true
+    - id: 5
+      name: question_3
+      label: Which Planet Is Known as the Red Planet
+      hint: Think about the planet named for its rusty color.
+      type: select_one
+      options:
+      - Mars
+      - Venus
+      - Jupiter
+      - Saturn
+      required: true
+    - id: 6
+      name: question_4
+      label: What Is the Largest Ocean on Earth
+      hint: Choose the ocean that covers the most area.
+      type: select_one
+      options:
+      - Pacific Ocean
+      - Atlantic Ocean
+      - Indian Ocean
+      - Arctic Ocean
+      required: true
+    - id: 7
+      name: question_5
+      label: Who Wrote Romeo and Juliet
+      hint: Choose the playwright who wrote this famous tragedy.
+      type: select_one
+      options:
+      - William Shakespeare
+      - Charles Dickens
+      - Mark Twain
+      - Jane Austen
+      required: true
+    - id: 8
+      name: feedback
+      label: Comments
+      hint: Optional. Tell us anything about the quiz, such as questions you found unclear.
+      type: note
       options: []
       required: false

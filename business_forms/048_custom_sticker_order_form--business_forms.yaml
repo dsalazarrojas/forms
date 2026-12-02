@@ -1,88 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: custom_sticker_order_form
+    title: Custom Sticker Order Form
     pages:
     - id: 1
-      name: customer_info
-      label: customer_info
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Full name for order contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: product_design
-      label: product_design
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: sticker_type
-      label: sticker_type
-      hint: null
+      label: Design Source
+      hint: Where the artwork comes from.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Upload my own artwork
+      - Use a stock design
+      - Need custom design help
+      required: true
+    - id: 3
+      name: sticker_type
+      label: Sticker Type
+      hint: Choose the material and finish that fits your use.
+      type: select_one
+      options:
+      - Vinyl Die-Cut
+      - Clear / Transparent
+      - Holographic
+      - Matte
+      - Gloss
+      - Transfer / Decal
+      required: true
     - id: 4
       name: sticker_quantity
-      label: sticker_quantity
-      hint: null
+      label: Quantity
+      hint: Number of stickers, e.g., 250.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: shipping_info
-      label: shipping_info
-      hint: null
+      name: sticker_size
+      label: Sticker Size
+      hint: Width x height, e.g., 3 in x 3 in or 50 mm circle.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: For proof approval and shipping updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional — for urgent proof questions only.
       type: text
       options: []
       required: false
     - id: 8
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: shipping_address
+      label: Shipping Address
+      hint: Full address including city, state, and ZIP.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: business_info
-      label: business_info
-      hint: null
+      label: Business or Event Name
+      hint: Name to include on invoice, if different from customer name.
       type: text
       options: []
       required: false
     - id: 10
-      name: custom_design
-      label: custom_design
-      hint: null
+      name: custom_design_details
+      label: Custom Design Details
+      hint: Describe colors, text, logo, or reference images you will upload separately.
       type: text
       options: []
       required: false
     - id: 11
-      name: custom_sticker_info
-      label: custom_sticker_info
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Deadline, packaging, or cutting instructions.
       type: text
       options: []
       required: false

@@ -1,86 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: virtual_workshop_registration_form
+    title: Virtual Workshop Registration Form
     pages:
     - id: 1
       name: registration_page
-      label: Registration
-      hint: null
+      label: Which Workshop Are You Registering For?
+      hint: Use the exact workshop title from the event listing.
       type: text
       options: []
       required: true
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Your name as it should appear on the attendance list and certificate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send the joining link, materials, and reminders here.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only used if the platform fails and we need to reach you live.
       type: text
       options: []
       required: false
     - id: 5
       name: date
-      label: Date
-      hint: null
+      label: Preferred Session Date
+      hint: Pick the date of the session you want to attend.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: time
-      label: Time
-      hint: null
+      label: Preferred Session Start Time
+      hint: Start time of your chosen session, in your local time zone.
       type: time
       options: []
-      required: false
+      required: true
     - id: 7
       name: note
-      label: Note
-      hint: null
+      label: Questions or Topics to Cover
+      hint: Optional. Tell the instructor what you most want to learn.
       type: text
       options: []
       required: false
     - id: 8
       name: select_one
-      label: Select One
-      hint: null
+      label: Do You Need a Certificate of Attendance?
+      hint: Choose Yes if you need proof of participation for an employer.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: select_multiple
-      label: Select Multiple
-      hint: null
+      label: What Do You Want From the Session?
+      hint: Select all that apply so the instructor can pace the workshop.
       type: select_multiple
       options:
-      - Option A
-      - Option B
+      - Hands-on practice exercises
+      - Live Q&A with the instructor
+      - Recording after the session
+      - Meeting other attendees
       required: false
     - id: 10
       name: decimal
-      label: Decimal
-      hint: null
+      label: Optional Donation ($)
+      hint: Sessions are free or low-cost thanks to donations. Enter any amount, or leave blank.
       type: number
       options: []
       required: false
     - id: 11
       name: integer
-      label: Integer
-      hint: null
+      label: Number of Seats Needed
+      hint: How many people will attend from your side, including you. Enter 1 for just yourself.
       type: number
       options: []
-      required: false
+      required: true

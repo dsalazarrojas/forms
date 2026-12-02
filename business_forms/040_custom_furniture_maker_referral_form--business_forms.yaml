@@ -1,204 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: custom_furniture_maker_referral_form
+    title: Custom Furniture Maker Referral
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: your_name
+      label: Your Full Name
+      hint: Your name as the person making the referral
       type: text
       options: []
       required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: your_email
+      label: Your Email Address
+      hint: Email where we can thank you and follow up
       type: email
       options: []
       required: true
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: company
-      label: Company
-      hint: null
+    - id: 3
+      name: your_phone
+      label: Your Phone Number
+      hint: Best number to reach you (optional)
       type: text
       options: []
       required: false
+    - id: 4
+      name: relationship
+      label: Your Relationship to the Maker
+      hint: How do you know this maker?
+      type: select_one
+      options:
+      - Past Client
+      - Friend or Family
+      - Colleague or Business Partner
+      - Saw Their Work Online
+      - Other
+      required: true
+    - id: 5
+      name: maker_name
+      label: Furniture Maker's Name
+      hint: Full name of the maker you are referring
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: department
-      label: Department
-      hint: null
+      name: maker_business_name
+      label: Maker's Business Name
+      hint: Business or studio name, if they have one
       type: text
       options: []
       required: false
     - id: 7
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
+      name: maker_email
+      label: Maker's Email Address
+      hint: Email where the maker can be contacted
+      type: email
       options: []
       required: false
     - id: 8
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: maker_phone
+      label: Maker's Phone Number
+      hint: Phone number for the maker, if available
       type: text
       options: []
       required: false
     - id: 9
-      name: company_website
-      label: Company Website
-      hint: null
+      name: maker_website
+      label: Maker's Website or Portfolio
+      hint: Link to website, Instagram, or portfolio (optional)
       type: text
       options: []
       required: false
     - id: 10
-      name: referral_source
-      label: Referral Source
-      hint: null
-      type: text
-      options: []
+      name: specialty
+      label: Maker's Specialty
+      hint: Select all specialties that apply
+      type: select_multiple
+      options:
+      - Tables and Dining
+      - Chairs and Seating
+      - Cabinets and Storage
+      - Bedroom Furniture
+      - Outdoor Furniture
+      - Custom Millwork
+      - Restoration
+      - Other
       required: true
     - id: 11
-      name: business_type
-      label: Business Type
-      hint: null
-      type: select_one
-      options:
-      - Company
-      - Partner
-      - Freelance
+      name: project_description
+      label: Project You Are Referring
+      hint: Briefly describe the project that prompted this referral
+      type: text
+      options: []
       required: true
     - id: 12
-      name: business_location
-      label: Business Location
-      hint: null
-      type: select_multiple
-      options:
-      - New York
-      - Chicago
-      - Los Angeles
-      - Miami
-      - Dallas
-      - Houston
-      required: true
-    - id: 13
-      name: job_function
-      label: Job Function
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: industry
-      label: Industry
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: job_description
-      label: Job Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: years_of_experience
-      label: Years of Experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: job_level
-      label: Job Level
-      hint: null
+      name: permission_to_contact
+      label: May We Mention Your Name to the Maker?
+      hint: Choose whether we can share your name when we reach out
       type: select_one
       options:
-      - Director
-      - Manager
-      - Assistant Manager
-      - Team Lead
-      - Team Member
-      - Intern
-      - Entry Level
+      - Yes, You May Mention My Name
+      - No, Please Keep Me Anonymous
+      - Ask Me First
       required: true
-    - id: 18
-      name: job_salary
-      label: Job Salary
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: job_status
-      label: Job Status
-      hint: null
-      type: select_multiple
-      options:
-      - Full-time
-      - Part-time
-      - Contractor
-      - Freelance
-      required: true
-    - id: 20
-      name: job_type
-      label: Job Type
-      hint: null
-      type: select_multiple
-      options:
-      - Full-time
-      - Part-time
-      - Contractor
-      - Freelance
-      required: true
-    - id: 21
-      name: job_start_date
-      label: Job Start Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 22
-      name: job_end_date
-      label: Job End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: job_title_notes
-      label: Job Title Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: job_title_notes_2
-      label: Job Title Notes 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: job_notes
-      label: Job Notes
-      hint: null
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know about this maker or referral (optional)
       type: text
       options: []
       required: false

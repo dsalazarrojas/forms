@@ -1,210 +1,158 @@
 inputSchema:
   type: object
   properties:
-    title: electrical_substation_knowledge_assessment
+    title: Electrical Substation Knowledge Assessment
     pages:
     - id: 1
-      name: page1
-      label: substation_fundamentals
-      hint: null
-      type: text
+      name: introduction
+      label: About This Assessment
+      hint: This quiz checks awareness of basic electrical substation concepts and safety principles for training purposes. It is not a certification exam and does not qualify anyone to work on energized equipment. Always follow your employer's training and site-specific procedures.
+      type: note
       options: []
       required: false
     - id: 2
-      name: safety_knowledge
-      label: safety_knowledge
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: trainee_name
+      label: Trainee Name
+      hint: Enter the name of the person taking the assessment.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: substation_safety
-      label: substation_safety
-      hint: null
+      name: completion_date
+      label: Date Completed
+      hint: Select today's date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: electrical_system
-      label: electrical_system
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: q_substation_purpose
+      label: What is the primary purpose of an electrical substation?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Transform voltage levels and route power between circuits
+      - Generate electricity from fuel
+      - Store electricity for later use
+      - Provide internet connectivity
+      required: true
     - id: 5
-      name: safety_procedures
-      label: safety_procedures
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_transformer_function
+      label: Which component steps voltage up or down within a substation?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Transformer
+      - Busbar
+      - Disconnect switch
+      - Insulator
+      required: true
     - id: 6
-      name: substation_layout
-      label: substation_layout
-      hint: null
+      name: q_circuit_breaker
+      label: What is the primary function of a circuit breaker in a substation?
+      hint: Choose the best answer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Interrupt current flow automatically during a fault
+      - Change voltage levels
+      - Measure energy usage
+      - Cool the equipment
+      required: true
     - id: 7
-      name: electrical_substation_knowledge
-      label: electrical_substation_knowledge
-      hint: null
-      type: select_multiple
+      name: q_disconnect_switch
+      label: What is a disconnect switch typically used for?
+      hint: Choose the best answer.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Isolate equipment for maintenance with a visible open gap
+      - Automatically clear faults
+      - Step voltage up
+      - Store electrical charge
+      required: true
     - id: 8
-      name: substation_design
-      label: substation_design
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_busbar
+      label: What is the purpose of a busbar in a substation?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Provide a common conductor connecting multiple circuits
+      - Protect against lightning
+      - Convert AC to DC
+      - Regulate frequency
+      required: true
     - id: 9
-      name: electrical_system_design
-      label: electrical_system_design
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: q_approach_distance
+      label: What does the minimum approach distance to energized equipment depend mainly on?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - The voltage level of the equipment
+      - The age of the equipment
+      - The time of day
+      - The equipment's paint color
+      required: true
     - id: 10
-      name: electrical_substation_safety
-      label: electrical_substation_safety
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: q_ppe
+      label: Which of the following is normally part of minimum PPE before entering a live substation bay?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Hard hat, safety glasses, arc-rated clothing, and voltage-rated gloves
+      - Casual clothing and sturdy shoes
+      - Hearing protection only
+      - A hard hat only
+      required: true
     - id: 11
-      name: electrical_substation_security
-      label: electrical_substation_security
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_enclosure
+      label: Why are substations enclosed by fences and warning signs?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - To keep unauthorized people away from energized equipment
+      - For decorative purposes
+      - To reduce operating noise
+      - To protect the equipment from weather
+      required: true
     - id: 12
-      name: electrical_substation_equipments
-      label: electrical_substation_equipments
-      hint: null
-      type: select_multiple
+      name: q_verify_deenergized
+      label: What should you do before touching equipment you believe is de-energized?
+      hint: Choose the best answer.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Verify it is de-energized with proper test instruments
+      - Assume it is safe because it should be off
+      - Rely on what the previous shift said
+      - Touch it with a bare hand to test it
+      required: true
     - id: 13
-      name: electrical_substation_testing
-      label: electrical_substation_testing
-      hint: null
+      name: q_grounding
+      label: Why is grounding substation equipment important before work?
+      hint: Choose the best answer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - It protects workers by stabilizing voltage and draining stray energy
+      - It reduces the electricity bill
+      - It is mainly for appearance
+      - It is optional when the weather is dry
+      required: true
     - id: 14
-      name: electrical_substation_inspection
-      label: electrical_substation_inspection
-      hint: null
-      type: select_multiple
+      name: q_authorized_operations
+      label: Who is authorized to operate substation switching devices?
+      hint: Choose the best answer.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Only qualified, authorized personnel
+      - Any worker on site
+      - Any site visitor
+      - Contractors without specific training
+      required: true
     - id: 15
-      name: electrical_substation_maintenance
-      label: electrical_substation_maintenance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: electrical_substation_upgrades
-      label: electrical_substation_upgrades
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: electrical_substation_safety_measures
-      label: electrical_substation_safety_measures
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: electrical_substation_safety_practices
-      label: electrical_substation_safety_practices
-      hint: null
+      name: q_signs_grounding
+      label: What does a warning sign reading "Danger High Voltage" indicate to a worker?
+      hint: Choose the best answer.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: electrical_substation_safety_training
-      label: electrical_substation_safety_training
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: electrical_substation_safety_guidelines
-      label: electrical_substation_safety_guidelines
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: electrical_substation_safety_measures
-      label: electrical_substation_safety_measures
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: electrical_substation_safety_measures_2
-      label: electrical_substation_safety_measures_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: electrical_substation_safety_measures_3
-      label: electrical_substation_safety_measures_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: electrical_substation_safety_measures_4
-      label: electrical_substation_safety_measures_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: electrical_substation_safety_measures_5
-      label: electrical_substation_safety_measures_5
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Live equipment nearby that requires qualified PPE and procedures
+      - The area is safe when it is raining
+      - Only electricians should wear shoes here
+      - The equipment is due for replacement
+      required: true

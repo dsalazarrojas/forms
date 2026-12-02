@@ -1,63 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: expert_accelerator_contact_form
+    title: Expert Accelerator Program Contact Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your given name, so we know who to reply to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your surname.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where our team sends its reply.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: company
-      label: Company
-      hint: null
+      label: Company or Organization
+      hint: Optional — leave blank if you're writing in a personal capacity.
       type: text
       options: []
       required: false
     - id: 5
       name: role
-      label: Role
-      hint: null
+      label: I Am A...
+      hint: Pick the description closest to you so your message reaches the right team.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Founder or executive
+      - Subject-matter expert
+      - Consultant or advisor
+      - Investor
+      - Student or career changer
+      - Other
+      required: true
     - id: 6
       name: department
-      label: Department
-      hint: null
+      label: Area of Expertise
+      hint: Optional — your field, such as marketing, software, finance, or healthcare.
       type: text
       options: []
       required: false
     - id: 7
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — only if you'd prefer a call over email.
       type: text
       options: []
       required: false
     - id: 8
       name: message
-      label: Message
-      hint: null
+      label: How Can We Help?
+      hint: Tell us what you're after — joining as an expert, hiring experts, partnering, or a question about the program.
       type: text
       options: []
-      required: false
+      required: true

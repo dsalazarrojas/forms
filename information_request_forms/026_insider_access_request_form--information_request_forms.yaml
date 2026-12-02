@@ -12,58 +12,84 @@
 inputSchema:
   type: object
   properties:
-    title: insider_access_request_form
+    title: Insider Access Request Form
     pages:
     - id: 1
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as it appears on your employee or member records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason_for_access
-      label: reason_for_access
-      hint: null
+      name: work_email
+      label: Work Email
+      hint: Enter your work email address so the request can be routed back to you.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department or Team
+      hint: Enter your department or team name, if applicable.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: preferred_timing
-      label: preferred_timing
-      hint: null
-      type: select_one
-      options:
-      - 1 hour
-      - 8 hours
-      - 12 hours
-      - 24 hours
       required: false
     - id: 4
-      name: reason_for_access
-      label: reason_for_access
-      hint: null
+      name: resource_requested
+      label: Resource or System Requested
+      hint: Name the system, data set, building area, or room you need access to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: additional_info
-      label: additional_info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: access_level
+      label: Access Level Requested
+      hint: Select the highest level of access you are asking for.
+      type: select_one
+      options:
+      - Read Only
+      - Edit or Contribute
+      - Administrative
+      - Physical Entry
+      required: true
     - id: 6
-      name: contact_details_1
-      label: contact_details_1
-      hint: null
+      name: reason_for_access
+      label: Business Justification
+      hint: Explain why you need this access and the work it supports.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: access_duration
+      label: How Long Is Access Needed?
+      hint: Select how long you expect to need the access. Choose Ongoing if it has no planned end date.
+      type: select_one
+      options:
+      - 1 Day
+      - 1 Week
+      - 1 Month
+      - 3 Months
+      - Ongoing
+      required: false
+    - id: 8
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: Select the date you would like access to begin, if you have a deadline.
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: supervisor_name
+      label: Manager or Approver Name
+      hint: Enter the name of the person who should approve this request, if you know who that is.
       type: text
       options: []
       required: false
-    - id: 7
-      name: contact_details_2
-      label: contact_details_2
-      hint: null
+    - id: 10
+      name: additional_info
+      label: Additional Information
+      hint: Add any context that will help the access team review your request faster.
       type: text
       options: []
       required: false

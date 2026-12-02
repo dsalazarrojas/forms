@@ -1,38 +1,32 @@
-# doodle_notebook_dummy_form - Help Guide
+# Doodle Notebook Order Form - Help Guide
+
 ## Purpose
-The "doodle_notebook_dummy_form" form is a tool used for customizing and purchasing doodle notebooks. It allows users to provide input on whether they want to customize their notebook or order one. The form is primarily used for internal purposes within the organization, and its completion helps the team in better understanding customer preferences and needs.
+This form is used by a stationery shop or brand to let customers order customized doodle notebooks. It collects the customer's contact and delivery information, the notebook size and interior style they want, any cover or personalization details, and the quantity they're ordering. It also captures marketing consent, so the business can confirm the order and follow up with interested customers in line with their preferences.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. **Customise Your Doodle Notebook**: Enter your desired customization for your doodle notebook.
-2. Select your preferred **Notebook Size**: Choose whether you want a small or large notebook.
-3. Specify how many **Doodle Notebooks** you want to order.
-4. (Optional) Enter your **Email** address to ensure we can contact you for further details.
-5. (Optional) Provide your **Phone Number** if you would like to be contacted directly.
-6. Enter your **Date of Birth** for identification purposes.
-7. (Optional) Select your preferred **Time** for any additional information or follow-up.
-8. (Optional) Add a **Note** for any additional comments or requirements.
-9. Indicate whether you want to **Use Marketing Form**: Choose 'Yes' if you want to use the marketing form.
-10. (Optional) Enter any **Customize Your Doodle Notebook Note** for further details.
-11. Confirm your **Email** address again (if you didn't enter it in the previous step).
-12. Choose your preferred **Notebook Size 1** (this field appears to be a redundant option; its purpose is not clearly defined in this example, but it seems to be a duplicate of "Select your preferred Notebook Size" in step 2).
+To complete this form, provide your contact and delivery details, then choose the notebook size and interior style you'd like. Add any cover design or personalization details, enter the quantity, and pick a preferred ship date if you have one. Indicate whether you'd like to receive updates, add any final notes, and submit to place the order.
 
 ## Field-by-Field Explanation
-* **Customise Your Doodle Notebook (Text, Optional)**: Enter any desired customization for your doodle notebook.
-* **Select your preferred Notebook Size (Select Multiple, Required)**: Choose whether you want a small or large notebook.
-* **Specify how many Doodle Notebooks you want to order (Number, Required)**: Enter the number of notebooks you want to order.
-* **Email (Email, Optional)**: Enter your email address for us to contact you.
-* **Phone Number (Text, Optional)**: Provide your phone number for us to contact you.
-* **Date of Birth (Date, Optional)**: Enter your date of birth for identification purposes.
-* **Time (Time, Optional)**: Select your preferred time for any additional information or follow-up.
-* **Note (Note, Optional)**: Add any additional comments or requirements for your order.
-* **Use Marketing Form (Select One, Required)**: Choose 'Yes' if you want to use the marketing form.
-* **Customise Your Doodle Notebook Note (Text, Optional)**: Enter any additional notes for your doodle notebook.
-* **Email (Email, Optional)**: Enter your email address again (if not already entered).
-* **Notebook Size 1 (Select One, Optional)**: Choose your preferred notebook size (this field seems to be redundant; please refer to "Select your preferred Notebook Size" in step 2).
+### Contact And Delivery
+- **Full Name** (text, required): Enter your name.
+- **Email Address** (email, required): Provide the address where order confirmations and updates will be sent.
+- **Phone Number** (text, optional): Enter a number in case the team needs to reach you about the order.
+- **Delivery Address** (text, required): Enter the full shipping address for the notebooks.
 
-## Tips
-* Make sure to provide your email address for any follow-up or contact.
-* Double-check your input for any errors or inconsistencies.
-* If you have any additional questions or need further clarification, feel free to ask.
+### Notebook Details
+- **Notebook Size** (select, required): Choose the size you want: Compact, Standard, or Large.
+- **Interior Style** (select, required): Select the page style: Dotted, Grid, Lined, or Blank.
+- **Cover Design Or Style** (text, optional): Describe the cover design, color, or theme you want.
+- **Customization Details** (text, optional): Describe any personalization, such as a name or custom artwork to include.
+- **Number Of Notebooks** (number, required): Enter how many doodle notebooks you'd like to order.
+- **Preferred Ship Date** (date, optional): Pick a target date for the order to ship if you need it by then.
+
+### Update Preferences
+- **Can We Send You Updates** (select, required): Choose Yes if you'd like occasional product news and offers, or No if not.
+- **Additional Notes** (note, optional): Add any other details or special requests about your order.
+
+## Before Publishing
+- This is a marketing and e-commerce order form, so it collects personal contact and delivery data plus marketing consent. Tell customers how their information is used and how to opt out, and do not sign them up to marketing lists without their explicit permission.
+- Only collect what you need to fulfill the order. The phone number, cover design, customization, and ship-date fields are optional so customers aren't forced to share unneeded details.
+- Confirm the notebook sizes and interior styles match what you actually offer, and keep the quantity and delivery address required so orders are complete and shippable.
+- If you plan to use the collected orders for marketing analysis, mention that in your privacy note rather than presenting the form as purely for the purchase.

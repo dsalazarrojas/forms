@@ -1,40 +1,26 @@
-To confirm meetings and keep track of participants and meeting details, you need to fill out this meeting confirmation form. Before starting, please make sure to have all the required information ready and that you've reviewed this guide. This form is intended for one-time use and will be completed by each participant.
+# Meeting Confirmation Form - Help Guide
 
-# meeting_confirmation_form - Help Guide
 ## Purpose
-This form is designed to collect meeting-specific details and participant information for the purpose of confirmation.
+This form lets participants confirm whether they will attend a scheduled meeting and share the details organizers need to finalize attendance. It is used by invitees responding to a meeting invitation and by organizers tracking confirmations, declines, and tentative replies. The collection covers attendee contact information, the meeting date and time being confirmed, and the participant's attendance status.
 
 ## How To Complete This Form
-1. Scroll through the pages and fill out each section according to the instructions below.
-2. Ensure you've filled out all required fields before submitting the form.
-3. Double-check your answers before confirming.
+Enter your full name, email, and phone number so the organizer can update the attendee list and send any changes. Select your attendance status, then choose the meeting date and time you are confirming and add the location and title if needed. Finally, include any notes for the organizer such as questions or accessibility requirements.
 
 ## Field-by-Field Explanation
+* **Confirm Your Meeting** (`intro_note`, note, Optional): Read this before filling out the form.
+* **Your Full Name** (`participant_name`, text, Required): Your name as it should appear on the attendee list.
+* **Email Address** (`participant_email`, email, Required): Where meeting details and updates will be sent.
+* **Phone Number** (`participant_phone`, text, Optional): A number where you can be reached if plans change.
+* **Attendance Status** (`participant_status`, select-one, Required): Confirmed, Declined, Tentative, or No Response Yet.
+* **Meeting Date** (`meeting_date`, date, Required): The date of the meeting you are confirming.
+* **Meeting Time** (`meeting_time`, time, Required): The scheduled start time.
+* **Meeting Location** (`meeting_location`, text, Optional): Physical address or video link.
+* **Meeting Title or Purpose** (`meeting_title`, text, Optional): Name or brief purpose of the meeting.
+* **Notes for the Organizer** (`participant_notes`, text, Optional): Questions or additional context.
 
-* **Meeting Details (`meeting_details`):** Enter a brief description of the meeting.
-* **Attendee Details (`attendee_details`):** Enter your details in this field.
-* **Participant Status (`participant_status`):** Choose how you intend to participate in the meeting (Confirmed, Declined, Pending, or No Response).
-* **Participant Notes (`participant_notes`):** Leave any additional comments or notes for the participant.
-* **Participant Email (`participant_email`):** Enter your email address associated with the participant.
-* **Participant Phone (`participant_phone`):** Enter the participant's phone number.
-* **Participant Date (`participant_date`):** Enter the date of the participant's appointment.
-* **Meeting Location (`meeting_location`):** Enter the location of the meeting.
-* **Meeting Time (`meeting_time`):** Enter the scheduled time of the meeting.
-* **Meeting Duration (`meeting_duration`):** Enter the duration of the meeting.
-* **Participant Count (`participant_count`):** Enter the number of participants.
-* **Participant Status Label (`participant_status_label`):** Enter the participant's status label.
-* **Meeting Description (`meeting_description`):** Enter a description of the meeting.
-* **Participant Id (`participant_id`):** Enter the participant's ID number.
-* **Meeting Date (`meeting_date`):** Enter the date of the meeting.
-* **Meeting Time 2 (`meeting_time_2`):** Enter an additional meeting time.
-* **Participant Email Label (`participant_email_label`):** Enter the label for the participant's email.
-* **Participant Phone Label (`participant_phone_label`):** Enter the participant's phone label.
-* **Participant Notes Label (`participant_notes_label`):** Enter the label for the participant's notes.
-* **Meeting Location Label (`meeting_location_label`):** Enter the label for the meeting location.
-* **Participant Count Label (`participant_count_label`):** Enter the label for the participant count.
-* **Participant Status Label 2 (`participant_status_label_2`):** Enter the label for the participant status.
-* **Meeting Duration Label (`meeting_duration_label`):** Enter the label for the meeting duration.
-* **Meeting Description Label (`meeting_description_label`):** Enter the label for the meeting description.
-* **Participant Id Label (`participant_id_label`):** Enter the label for the participant's ID.
+## Tips
+* Update your attendance status as soon as your plans change so the organizer has an accurate count.
+* Double-check the meeting date and time before submitting to avoid confirming the wrong session.
 
-Please ensure you fill out all required fields and review your answers carefully before submitting. If you have any questions or concerns, contact support.
+## Before publishing
+This form records attendance intent only and does not automate calendar invites. Test that the meeting date field is tied to an actual scheduled meeting or populate it with a fixed value if you send the form for a specific event. Keep the attendance options aligned with how you track responses in your system. Handle contact information securely and limit access to organizers. If the meeting has restricted attendance, ensure invitations are verified separately rather than relying solely on this confirmation.

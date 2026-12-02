@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: senior-housing-request-form
+    title: Senior Housing Request Form
     pages:
     - id: 1
       name: user_info
       label: User Info
-      hint: null
+      hint: Enter your name and any relevant personal details for this request.
       type: text
       options: []
       required: false
     - id: 2
       name: contact_info
       label: Contact Info
-      hint: null
+      hint: Select how you prefer to be contacted. Choose all that apply.
       type: select_multiple
       options:
       - Email
@@ -22,14 +22,14 @@ inputSchema:
     - id: 3
       name: housing_needs
       label: Housing Needs
-      hint: Describe your current housing situation
+      hint: Describe your current housing situation and what you are looking for.
       type: text
       options: []
       required: true
     - id: 4
       name: housing_preference
       label: Housing Preference
-      hint: null
+      hint: Select the type of area you prefer for housing.
       type: select_one
       options:
       - Urban
@@ -37,157 +37,120 @@ inputSchema:
       - Rural
       required: true
     - id: 5
-      name: follow_up_preference
-      label: Follow Up
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: next_follow_up_date
-      label: Next Follow Up Date
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: follow_up_comments
-      label: Follow Up Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
       name: user_notes
       label: User Comments
-      hint: null
+      hint: Add any comments about your housing situation or this request.
       type: text
       options: []
       required: false
-    - id: 9
+    - id: 6
       name: property_name
       label: Property Name
-      hint: null
+      hint: Name of the senior housing property you are requesting.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: property_manager_name
+      label: Property Manager Name
+      hint: Name of the property manager or owner.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: property_email
+      label: Property Email
+      hint: Email of the property or its main office.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: property_phone
+      label: Property Phone
+      hint: Phone number of the property.
       type: text
       options: []
       required: true
     - id: 10
-      name: property_manager_name
-      label: Property Manager Name
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Street address of the property.
       type: text
       options: []
       required: true
     - id: 11
-      name: property_email
-      label: Property Email
-      hint: null
+      name: property_manager_email
+      label: Property Manager Email
+      hint: Email of the property manager specifically.
       type: email
       options: []
       required: true
     - id: 12
-      name: property_phone
-      label: Property Phone
-      hint: null
+      name: property_manager_phone
+      label: Property Manager Phone
+      hint: Phone number of the property manager.
       type: text
       options: []
       required: true
     - id: 13
-      name: property_address
-      label: Property Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: property_manager_email
-      label: Property Manager Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 15
-      name: property_manager_phone
-      label: Property Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
       name: property_manager_notes
       label: Property Manager Notes
-      hint: null
+      hint: Notes for the property manager, such as access or timing details.
       type: text
       options: []
       required: false
-    - id: 17
+    - id: 14
       name: property_visit_date
       label: Property Visit Date
-      hint: null
+      hint: Date you would like to visit the property.
       type: date
       options: []
       required: false
-    - id: 18
-      name: follow_up_plan
-      label: Follow Up Plan
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 19
+    - id: 15
       name: user_availability
       label: User Availability
-      hint: null
+      hint: When you are available for a follow-up call or visit.
       type: select_one
       options:
       - Morning
       - Afternoon
       - Evening
       required: true
-    - id: 20
+    - id: 16
       name: follow_up_status
       label: Follow Up Status
-      hint: null
+      hint: Current status of the follow-up, set by the housing team.
       type: select_one
       options:
       - Scheduled
       - Rescheduled
       - Missed
       required: true
-    - id: 21
+    - id: 17
       name: next_follow_up_date
       label: Next Follow Up Date
-      hint: null
+      hint: Date of the next follow-up contact.
       type: date
       options: []
       required: false
-    - id: 22
+    - id: 18
       name: next_follow_up_time
       label: Next Follow Up Time
-      hint: null
+      hint: Time of the next follow-up contact.
       type: time
       options: []
       required: false
-    - id: 23
+    - id: 19
       name: follow_up_comments
       label: Follow Up Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: notes_to_user
-      label: Notes to User
-      hint: null
+      hint: Comments from the user or the housing team about the follow-up.
       type: text
       options: []
       required: false
-    - id: 25
+    - id: 20
       name: user_agreement
       label: User Agreement
-      hint: null
+      hint: Type your name to confirm you have read and agree to the terms of this request.
       type: text
       options: []
       required: false

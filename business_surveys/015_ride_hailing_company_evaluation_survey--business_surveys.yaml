@@ -1,35 +1,38 @@
 inputSchema:
   type: object
   properties:
-    title: ride-hailing-company-evaluation-survey
+    title: Ride-Hailing Company Evaluation Survey
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Survey
+      hint: Tell us about your recent rides. This survey takes about three minutes, and your answers go directly to the operations team that trains drivers and sets service standards.
       type: note
       options: []
       required: false
     - id: 2
       name: rate_your_experience
-      label: rate-your-experience
-      hint: null
+      label: Overall Experience Rating (1-5)
+      hint: Rate your overall experience with your recent rides, where 1 is terrible and 5 is excellent.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: overall_satisfaction
-      label: overall-satisfaction
-      hint: null
+      label: Overall Satisfaction
+      hint: How satisfied are you with the service overall?
       type: select_one
       options:
+      - Very satisfied
       - Satisfied
+      - Neutral
       - Dissatisfied
+      - Very dissatisfied
       required: false
     - id: 4
       name: city
-      label: city
-      hint: null
+      label: Cities Where You Rode
+      hint: Select every city where you have used this service recently.
       type: select_multiple
       options:
       - New York
@@ -48,18 +51,19 @@ inputSchema:
       - Seattle
       - Indianapolis
       - Boston
+      - Other
       required: false
     - id: 5
       name: price
-      label: price
-      hint: null
+      label: Price Fairness Rating (1-5)
+      hint: Rate how fair the fares felt for the value you received, where 1 is very overpriced and 5 is very fairly priced.
       type: number
       options: []
       required: false
     - id: 6
       name: service
-      label: service
-      hint: null
+      label: Got the Service You Requested?
+      hint: Did the ride you received match what you booked (vehicle type, pickup point, route)?
       type: select_one
       options:
       - 'Yes'
@@ -67,16 +71,16 @@ inputSchema:
       required: false
     - id: 7
       name: cleanliness
-      label: cleanliness
-      hint: null
+      label: Vehicle Cleanliness Rating (1-5)
+      hint: Rate the cleanliness of the vehicles you rode in, where 1 is very dirty and 5 is spotless.
       type: number
       options: []
       required: false
     - id: 8
       name: safety
-      label: safety
-      hint: null
-      type: select_multiple
+      label: How Often You Felt Safe
+      hint: Pick the one option that best describes how safe you felt during your rides.
+      type: select_one
       options:
       - Always
       - Most of the time
@@ -86,38 +90,39 @@ inputSchema:
       required: false
     - id: 9
       name: communication
-      label: communication
-      hint: null
+      label: Driver Communication
+      hint: Did your driver communicate clearly and on time about arrival, route, or delays?
       type: select_one
       options:
-      - 'Yes'
+      - Yes, clear and timely
+      - Yes, but often delayed
       - 'No'
       required: false
     - id: 10
       name: rating
-      label: rating
-      hint: null
+      label: Driver Professionalism Rating (1-5)
+      hint: Rate driver courtesy, safe driving, and helpfulness, where 1 is poor and 5 is excellent.
       type: number
       options: []
       required: false
     - id: 11
       name: satisfaction
-      label: satisfaction
-      hint: null
+      label: Likelihood to Recommend (1-5)
+      hint: How likely are you to recommend this service to a friend, where 1 is not at all likely and 5 is extremely likely?
       type: number
       options: []
       required: false
     - id: 12
       name: comments
-      label: comments
-      hint: null
+      label: Comments or Suggestions
+      hint: Describe anything that stood out, good or bad. Mention the city or trip details if relevant.
       type: text
       options: []
       required: false
     - id: 13
       name: contact_info
-      label: contact-info
-      hint: null
+      label: Email for Follow-Up
+      hint: Optional. Only used if our support team needs more detail about your feedback.
       type: email
       options: []
       required: false

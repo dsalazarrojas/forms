@@ -1,77 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: sharepoint_helpdesk_request
+    title: SharePoint Helpdesk Request
     pages:
     - id: 1
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Enter your full name so the helpdesk can address you correctly.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your work email so the helpdesk can contact you about the request.
       type: email
       options: []
       required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number if the helpdesk may need to reach you by phone.
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
       name: subject
       label: Subject
-      hint: null
+      hint: Summarize the request in a few words, such as "Add Jane to the finance team site."
       type: text
       options: []
       required: true
     - id: 5
       name: description
-      label: Description
-      hint: null
+      label: Description of Request
+      hint: Describe the problem or change you need in enough detail that the helpdesk can act without asking follow-ups.
       type: text
       options: []
       required: true
     - id: 6
-      name: sharepoint_site_update
-      label: Sharepoint Site Update
-      hint: null
+      name: request_type
+      label: Request Type
+      hint: Select the SharePoint action your request asks for.
       type: select_one
       options:
-      - 'Sharepoint Site Update: Add User to Group'
-      - 'Sharepoint Site Update: Remove User from Group'
-      - 'Sharepoint Site Update: Update User Permissions'
-      - 'Sharepoint Site Update: Create Site'
-      - 'Sharepoint Site Update: Delete Site'
+      - Add user to group
+      - Remove user from group
+      - Update user permissions
+      - Create site
+      - Delete site
+      - Other SharePoint assistance
       required: true
     - id: 7
-      name: sharepoint_site_update_details
-      label: Sharepoint Site Update Details
-      hint: null
+      name: affected_site
+      label: Affected Site or Site Collection
+      hint: Enter the name or URL of the SharePoint site the request applies to.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: affected_users
+      label: Users Affected
+      hint: Enter the names or work emails of the users whose access should be added, removed, or changed.
       type: text
       options: []
       required: false
-    - id: 8
-      name: sharepoint_site_update_details
-      label: Add Personnel
-      hint: null
-      type: select_multiple
-      options:
-      - IT Department
-      - Sharepoint Admin
-      required: true
     - id: 9
-      name: remove_personnel
-      label: Remove Personnel
-      hint: null
+      name: details
+      label: Additional Details
+      hint: Add any extra context, such as the group or permission level involved or a deadline.
+      type: note
+      options: []
+      required: false
+    - id: 10
+      name: notify_teams
+      label: Notify These Teams
+      hint: Select every team that should be notified about this request so the right people review it.
       type: select_multiple
       options:
       - IT Department
-      - Sharepoint Admin
-      required: true
+      - SharePoint Admin
+      required: false

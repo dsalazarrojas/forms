@@ -1,82 +1,26 @@
-# oppositional_defiant_disorder_odd_assessment_questionnaire - Help Guide
+# Oppositional Defiant Disorder Assessment Questionnaire — Help Guide
+
 ## Purpose
-This form is designed to assess the presence and impact of Oppositional Defiant Disorder (ODD) in individuals. It helps identify potential risk factors, behaviors, and consequences associated with ODD. The form is used to gather information on the individual's history, family dynamics, and environment that may contribute to the development and maintenance of ODD.
+This questionnaire gathers structured information about behaviors commonly associated with Oppositional Defiant Disorder (ODD) in a child or individual, along with how long the behaviors have been present and where they cause problems. It is filled out by a parent or guardian, teacher, clinician, or the individual themselves, and it also collects basic identifying information and optional family context. The completed form is intended as a starting point for discussion with a qualified professional — it is a screening questionnaire, not a diagnostic instrument.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Answer the questions on each page according to your understanding of the individual's situation.
-2. For select multiple and select one questions, choose the options that best describe the individual's situation.
-3. For text questions, provide a brief description of the individual's history or environment.
-4. Make sure to answer all questions truthfully and to the best of your knowledge.
+1. Enter the individual's name and date of birth, plus your own name and your relationship to them.
+2. For each behavior question, select the option that best matches how often the behavior happens.
+3. State how long the behaviors have been present and select every setting where they cause problems.
+4. Add family context if you wish, then confirm the information is accurate before submitting.
 
 ## Field-by-Field Explanation
-* **oppositional_defiant_disorder_odd_early_childhood**: This question asks about the presence of Oppositional Defiant Disorder (ODD) in the individual's early childhood. Please select one of the options that best describes the individual's situation: 
-  * Oppositional defiant disorder (ODD) has been present since
-  * Oppositional defiant disorder (ODD) has not been present
-  * Oppositional defiant disorder (ODD) has been present, but it has been present for a long time
-* **oppositional_defiant_disorder_odd_later_childhood**: This question asks about the presence of ODD in the individual's later childhood. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_adolescence**: This question asks about the presence of ODD in the individual's adolescence. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_adult**: This question asks about the presence of ODD in the individual's adult life. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history**: This question asks about the individual's family history of ODD. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_parental_involvement**: This question asks about the level of parental involvement in the individual's life. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_parental_mental_health**: This question asks about the mental health of the individual's parents. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_parental_socioeconomic_status**: This question asks about the socio-economic status of the individual's parents. Please select all that apply:
-  * Active
-  * Inactive
-* **oppositional_defiant_disorder_odd_family_history_parental_substance_use**: This question asks about the substance use of the individual's parents. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_family_environment**: This question asks about the family environment. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_other**: This question allows you to provide any additional information about the individual's family history. Please enter a brief description.
-* **oppositional_defiant_disorder_odd_family_history_other_specify**: This question is for providing more details about the individual's family history. Please enter a brief description.
-* **oppositional_defiant_disorder_odd_family_history_siblings**: This question asks about the individual's siblings. Please select one of the options:
-  * Oppositional defiant disorder (ODD) is more common among siblings
-  * Oppositional defiant disorder (ODD) is less common among siblings
-  * Oppositional defiant disorder (ODD) has no effect on siblings
-* **oppositional_defiant_disorder_odd_family_history_other_parent**: This question asks about the other parent's involvement. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_parent_with_od**: This question asks about the individual's parent with ODD. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_parent_without_od**: This question asks about the individual's parent without ODD. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_family_culture**: This question asks about the family culture. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_family_structure**: This question asks about the family structure. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_family_dynamics**: This question asks about the family dynamics. Please select all that apply:
-  * Yes
-  * No
-* **oppositional_defiant_disorder_odd_family_history_family_socioeconomic_status**: This question asks about the family socio-economic status. Please select all that apply:
-  * Active
-  * Inactive
-* **oppositional_defiant_disorder_odd_family_history_family_environment_score**: This question asks about the family environment score. Please enter a number value.
-* **oppositional_defiant_disorder_odd_family_history_family_environment**: This question asks about the family environment. Please enter a brief description.
-* **oppositional_defiant_disorder_odd_consequences**: This question asks about the consequences of ODD. Please select all that apply:
-  * Yes
-  * No
+* **Individual's Name** (text, required): The name of the child or individual the questionnaire is about.
+* **Date of Birth** (date, required): The individual's date of birth.
+* **Completed By** (text, required): The name of the person completing the questionnaire.
+* **Relationship to the Individual** (select one, required): Parent or Guardian, Teacher or School Staff, Clinician, Self, or Other.
+* **Date Completed** (date, required): Today's date.
+* **Loses Temper** through **Spiteful or Vindictive** (select one, required for each): Rate how often each behavior occurs — Never, Rarely, Sometimes, Often, or Very Often.
+* **How Long Have These Behaviors Been Present?** (select one, required): Less than 6 months, 6 months or longer, or Not sure.
+* **Where Do These Behaviors Cause Problems?** (select multiple, required): Every setting where the behaviors cause difficulty — At Home, At School, With Peers, In the Community, or Other Settings.
+* **Family History of Related Conditions** (select one, optional): Whether there is a family history of ODD, ADHD, or related behavioral conditions.
+* **Additional Family or Environment Notes** (text, optional): Relevant family or environment context.
+* **Confirmation** (select one, required): Confirms the answers are accurate to the best of your knowledge.
 
-## Tips
-* Please answer all questions truthfully and to the best of your knowledge.
-* If you are unsure about any question, please select the option that best describes your understanding.
-* If you need help or clarification, please contact us.
-* This form is designed to be used as a starting point for further assessment and diagnosis. Please consult a professional for a comprehensive evaluation and diagnosis.
+## Before publishing
+This form is a screening questionnaire, not a diagnostic tool: it does not diagnose ODD, is not clinically validated, and its results must not be used to reach a diagnosis or treatment decision. State clearly on the form and in any outreach that a qualified mental health professional must interpret the results, and that the behaviors rated overlap with other conditions. Because it collects a child's identity, date of birth, and sensitive behavioral and family information, restrict access to authorized staff, store responses securely, and follow your organization's rules for handling health and personal data. If the questionnaire is used outside a clinical setting (for example in a school), confirm with your legal or clinical team how results are shared with families and what consent is required.

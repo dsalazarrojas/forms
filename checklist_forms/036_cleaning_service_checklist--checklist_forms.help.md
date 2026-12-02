@@ -1,61 +1,63 @@
 # Cleaning Service Checklist - Help Guide
 ## Purpose
-This form is designed to collect information about a cleaning service provided to a client. It helps track the details of the service, including the client's information, the address and date of the service, and a checklist of tasks completed during the service.
+This checklist lets a cleaning crew document exactly what was done at a client's home or office so the service is verified and nothing is skipped. The cleaner records the client's details, marks every task as completed (or notes when it did not apply or needs attention), and closes the job with start and end times plus client confirmation. Clients review the checklist and add a satisfaction rating and signature before submitting.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in your client's name and contact information in the `client_name` field.
-2. Enter the address of the service in the `service_address` field.
-3. Enter the date of the service in the `service_date` field.
-4. Identify the type of service provided in the `service_type` field.
-5. Review the living areas checklist and select the correct completion status for each task.
-6. Review the kitchen checklist and select the correct completion status for each task.
-7. Review the bathrooms checklist and select the correct completion status for each task.
-8. Review the general tasks checklist and select the correct completion status for each task.
-9. Enter the start and end times of the service in the `service_start_time` and `service_end_time` fields.
-10. Enter the total time spent on the service in the `total_time_spent` field.
-11. Rate your satisfaction with the service using the `client_satisfaction` field.
-12. Provide any feedback in the `client_comments` field.
-13. Sign the form electronically with your full name in the `client_signature` field.
-14. Enter your full name for your electronic signature in the `cleaner_signature` field.
+1. Enter the client's name and the address where the service was provided.
+2. Select the type of service (for example, Regular Cleaning, Deep Cleaning, or Move-In or Move-Out).
+3. Work through each section and mark every task as "Completed", "Not Applicable", or "Needs Attention" as you finish it.
+4. Record the start and end times of the service and the total time spent.
+5. Have the client rate their satisfaction and add any comments.
+6. Both the client and the cleaner should type their full name as an electronic signature before the job is submitted.
 
 ## Field-by-Field Explanation
-* **Client Name (client_name)**: Enter the name of the client.
-* **Service Address (service_address)**: Enter the address where the service was provided.
-* **Service Date (service_date)**: Enter the date of the service.
-* **Cleaner Name (cleaner_name)**: Enter the name of the cleaner or team member.
-* **Service Type (service_type)**: Select the type of service provided (e.g. Regular Cleaning, Deep Cleaning, etc.).
-* **Living Room - All Surfaces Dusted (living_room_dusted)**: Check when the living room all surfaces are dusted.
-* **Living Room - Floors Vacuumed or Swept (living_room_floors)**: Check when the living room floors are vacuumed or swept.
-* **Dining Room - Cleaned (dining_room_cleaned)**: Check when the dining room is cleaned.
-* **Bedrooms - Cleaned (bedrooms_cleaned)**: Check when the bedrooms are cleaned.
-* **Beds Made (beds_made)**: Check when the beds are made.
-* **Kitchen - Counters Cleaned (kitchen_counters)**: Check when the kitchen counters are cleaned.
-* **Kitchen - Appliances Cleaned (Exterior) (kitchen_appliances)**: Check when the kitchen appliances are cleaned.
-* **Kitchen - Sink Cleaned and Sanitized (kitchen_sink)**: Check when the kitchen sink is cleaned and sanitized.
-* **Kitchen - Floors Swept and Mopped (kitchen_floors)**: Check when the kitchen floors are swept and mopped.
-* **Kitchen - Cabinet Fronts Wiped (kitchen_cabinets)**: Check when the kitchen cabinet fronts are wiped.
-* **Bathrooms - Toilets Cleaned and Disinfected (bathroom_toilets)**: Check when the bathrooms toilets are cleaned and disinfected.
-* **Bathrooms - Showers or Tubs Cleaned (bathroom_showers)**: Check when the bathrooms showers or tubs are cleaned.
-* **Bathrooms - Sinks Cleaned (bathroom_sinks)**: Check when the bathrooms sinks are cleaned.
-* **Bathrooms - Mirrors Cleaned (bathroom_mirrors)**: Check when the bathrooms mirrors are cleaned.
-* **Bathrooms - Floors Cleaned (bathroom_floors)**: Check when the bathrooms floors are cleaned.
-* **Windows - Interior Glass Cleaned (windows_cleaned)**: Check when the windows are cleaned.
-* **Baseboards - Dust and Wipe (baseboards_cleaned)**: Check when the baseboards are dusted and wiped.
-* **Light Switches and Handles - Disinfected (light_switches)**: Check when the light switches and handles are disinfected.
-* **Trash - All Bins Emptied (trash_removed)**: Check when the trash is emptied.
-* **All Carpets - Vacuumed (all_floors_vacuumed)**: Check when all carpets are vacuumed.
-* **All Hard Floors - Mopped (all_hard_floors)**: Check when all hard floors are mopped.
-* **Service Start Time (service_start_time)**: Enter the time the service began.
-* **Service End Time (service_end_time)**: Enter the time the service ended.
-* **Total Time Spent (total_time_spent)**: Enter the total time spent on the service.
-* **Client Satisfaction Rating (client_satisfaction)**: Rate your satisfaction with the service.
-* **Client Comments (client_comments)**: Provide any feedback about the service.
-* **Client Signature (client_signature)**: Sign the form electronically with your full name.
-* **Cleaner Signature (cleaner_signature)**: Enter your full name for your electronic signature.
+* **Client Name**: Enter the name of the client.
+* **Service Address**: Enter the address where the service was provided.
+* **Service Date**: Enter the date of the service.
+* **Cleaner Name**: Enter the name of the cleaner or team member.
+* **Service Type**: Select the type of service provided (e.g., Regular Cleaning, Deep Cleaning, etc.).
+* **Living Areas Checklist**: Mark each task as Completed, Not Applicable, or Needs Attention.
+* **Living Room - All Surfaces Dusted**: Mark when the living room surfaces are dusted.
+* **Living Room - Floors Vacuumed or Swept**: Mark when the living room floors are vacuumed or swept.
+* **Dining Room - Cleaned**: Mark when the dining room is cleaned.
+* **Bedrooms - Cleaned**: Mark when the bedrooms are cleaned.
+* **Beds Made**: Mark when the beds are made.
+* **Kitchen Checklist**: Mark each task as Completed, Not Applicable, or Needs Attention.
+* **Kitchen - Counters Cleaned**: Mark when the kitchen counters are cleaned.
+* **Kitchen - Appliances Cleaned (Exterior)**: Mark when the kitchen appliances are cleaned.
+* **Kitchen - Sink Cleaned and Sanitized**: Mark when the kitchen sink is cleaned and sanitized.
+* **Kitchen - Floors Swept and Mopped**: Mark when the kitchen floors are swept and mopped.
+* **Kitchen - Cabinet Fronts Wiped**: Mark when the kitchen cabinet fronts are wiped.
+* **Bathrooms Checklist**: Mark each task as Completed, Not Applicable, or Needs Attention.
+* **Bathrooms - Toilets Cleaned and Disinfected**: Mark when the bathroom toilets are cleaned and disinfected.
+* **Bathrooms - Showers or Tubs Cleaned**: Mark when the bathroom showers or tubs are cleaned.
+* **Bathrooms - Sinks Cleaned**: Mark when the bathroom sinks are cleaned.
+* **Bathrooms - Mirrors Cleaned**: Mark when the bathroom mirrors are cleaned.
+* **Bathrooms - Floors Cleaned**: Mark when the bathroom floors are cleaned.
+* **General Tasks Checklist**: Mark each task as Completed, Not Applicable, or Needs Attention.
+* **Windows - Interior Glass Cleaned**: Mark when the interior window glass is cleaned.
+* **Baseboards - Dust and Wipe**: Mark when the baseboards are dusted and wiped.
+* **Light Switches and Handles - Disinfected**: Mark when light switches and handles are disinfected.
+* **Trash - All Bins Emptied**: Mark when the trash bins are emptied.
+* **All Carpets - Vacuumed**: Mark when all carpets are vacuumed.
+* **All Hard Floors - Mopped**: Mark when all hard floors are mopped.
+* **Client Confirmation**: Times, rating, and signatures to close out the job.
+* **Service Start Time**: Enter the time the service began.
+* **Service End Time**: Enter the time the service ended.
+* **Total Time Spent**: Enter the total time spent on the service.
+* **Client Satisfaction Rating**: Rate overall satisfaction with the service.
+* **Client Comments**: Provide any feedback about the service.
+* **Client Signature Confirming Completion (Type Full Name)**: The client types their full name as an electronic signature.
+* **Cleaner Signature (Type Full Name)**: The cleaner types their full name as an electronic signature.
 
 ## Tips
-* Please ensure that you complete each task accurately and truthfully.
-* Review the form carefully before submitting it to ensure all fields are complete and accurate.
-* If you are unsure about any field, please ask your cleaner or supervisor for guidance.
+* Mark each task as you complete it rather than filling the whole checklist at the end — that keeps the record accurate.
+* Use "Not Applicable" when a room or task does not exist at the property, and "Needs Attention" for anything you could not finish.
+* Confirm the start and end times match what the client saw, since the times are part of the service record.
+* Review the checklist with the client before they sign so there are no surprises after submission.
+
+## Before Publishing
+- The checklist tasks should match the services your company actually performs. Review each item and add or remove tasks so staff are never forced to mark a task that is outside their scope.
+- The client's full name is used as an electronic signature. Confirm with your own policy (or legal review) whether a typed name is an acceptable signature for your service agreements, and make the signature fields required if your records need them.
+- This form captures addresses, phone-adjacent details, and client feedback. Keep completed checklists accessible only to staff who need them, and follow any local data-protection rules that apply to your cleaning business.
+- Do not imply that completing this checklist certifies sanitation, disinfection, or compliance with any health or safety standard — it documents the tasks performed for the client, nothing more.

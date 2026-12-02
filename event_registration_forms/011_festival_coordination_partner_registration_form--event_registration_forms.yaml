@@ -6,65 +6,77 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it should appear on the partnership agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it should appear on the partnership agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: We'll use this address for all partnership correspondence.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: A phone number where the coordination team can reach you during planning.
       type: text
       options: []
       required: false
     - id: 5
       name: event_type
       label: Event Type
-      hint: null
+      hint: What kind of event are you registering as a partner for?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - music festival
+      - food and drink festival
+      - arts and crafts market
+      - cultural festival
+      - corporate event
+      - community celebration
+      - other
+      required: true
     - id: 6
       name: event_dates
       label: Event Dates
-      hint: null
+      hint: Select the start date of the event. If it runs over several days, add the full date range in the event description.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: event_location
       label: Event Location
-      hint: null
+      hint: Enter the venue or city where the event will take place.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: description
-      label: Description
-      hint: null
+      label: Event Description
+      hint: Briefly describe the event and your role as a partner — for example, the activities, products, or services you'll contribute.
       type: text
       options: []
       required: false
     - id: 9
       name: assigned_tool
-      label: Assisted By
-      hint: null
+      label: How did you hear about this festival?
+      hint: Tell us how you found us — for example a friend, social media, or a mailing list. Optional.
       type: text
+      options: []
+      required: false
+    - id: 10
+      name: submit
+      label: Submit registration
+      hint: Review your details, then press submit to send your partner registration to the coordination team.
+      type: submit
       options: []
       required: false

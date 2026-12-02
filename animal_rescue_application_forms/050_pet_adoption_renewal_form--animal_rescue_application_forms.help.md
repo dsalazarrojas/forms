@@ -1,66 +1,41 @@
-# pet_adoption_renewal_form - Help Guide
+# Pet Adoption Renewal Form - Help Guide
+
 ## Purpose
-This form is designed to facilitate the renewal of pet adoption. It collects information about your pet, including medical conditions, veterinary information, and contact details. This form is essential for ensuring a smooth and secure renewal process.
+
+This form lets an adopter request renewal or annual verification of an existing pet adoption. It is used by adopters and shelter staff to confirm the pet is still in a safe home, update medical and contact information, and document continuing-care commitment. It collects adopter details, pet identification, veterinary information, and a signed renewal request.
 
 ## How To Complete This Form
-1. Review the form carefully to understand what information is required.
-2. Fill in the necessary fields with accurate and detailed information about your pet.
-3. Ensure that all required fields are completed, indicated by an asterisk (*) next to the label.
-4. Double-check your information for accuracy before submitting the form.
+
+1. Enter your full name, current address, and contact information exactly as the shelter should have it on file after renewal.
+2. Identify your pet, the original adoption date and organization, and the renewal term you are requesting.
+3. Add your veterinarian's details, a brief medical update, housing status, and your care confirmation, then sign and date the form.
 
 ## Field-by-Field Explanation
 
-* **Pet Information** (`pet_adopter_info`, text, required: false): This field is for the pet owner or adopter to provide a brief description of their pet, including its species, breed, age, and any other relevant details.
+* **Adopter Full Name** (`adopter_name`, text, required): Legal name on the adoption agreement.
+* **Email Address** (`adopter_email`, email, required): For confirmation and any compliance notices.
+* **Phone Number** (`adopter_phone`, phone, required): Mobile number for quick follow-up.
+* **Current Address** (`address`, text, required): Where the pet lives now. Update if you have moved.
+* **Pet Name** (`pet_name`, text, required): Name on the adoption paperwork. Note in the medical update if it has changed.
+* **Species and Breed** (`pet_species_breed`, text, required): Helps staff match the correct record.
+* **Original Adoption Date** (`adoption_date`, date, required): Helps verify tenure and schedule.
+* **Adopted From** (`adopted_from`, text, required): Shelter or rescue name.
+* **Renewal Period Requested** (`renewal_period`, select_one, required): Desired term. Choose Other and explain in the medical update if needed.
+* **Veterinarian Name and Clinic** (`veterinarian_name`, text, required): Current provider for welfare checks.
+* **Veterinarian Phone** (`vet_phone`, phone, optional): For verification with your consent.
+* **Medical and Vaccination Update** (`medical_update`, text, optional): New diagnoses, medications, or shots since last verification.
+* **Current Housing Status** (`housing_status`, select_one, required): Confirms housing still allows the pet.
+* **Continuing Care Confirmation** (`care_confirmation`, select_one, required): Attests you can still provide adequate care.
+* **Preferred Contact Method** (`contact_preference`, select_one, optional): How you want the decision notification.
+* **Signature** (`signature`, text, required): Typed full name as electronic signature for this request.
+* **Signature Date** (`signature_date`, date, required): Date of signing.
 
-* **Pet Info** (`pet_info`, text, required: false): This field is for additional information about your pet, such as its vaccination history, health status, or any special needs or allergies.
+## Before Publishing
 
-* **Medical Conditions** (`medical_conditions`, text, required: false): If your pet has any medical conditions or allergies, please list them here.
-
-* **Veterinary Info** (`vet_info`, text, required: false): Provide information about your pet's vaccination history, including the type of vaccinations, dates administered, and any other relevant veterinary information.
-
-* **Adopted From** (`adopted_from`, text, required: false): If your pet was adopted from a specific shelter or organization, please indicate the name and contact information of the adoption agency.
-
-* **Pet Renewal Info** (`pet_renewal_info`, text, required: false): This field is for any additional information about your pet's renewal status, such as any changes in contact information or medical conditions.
-
-* **Contact Info** (`contact_info`, text, required: false): Provide your contact information, including your name, address, and phone number, so we can easily contact you about your pet's renewal.
-
-* **Medical Info** (`medical_vet_info`, text, required: false): If your pet has any medical conditions or allergies, please list them here.
-
-* **Medical Info 2** (`medical_vet_info_2`, text, required: false): Additional medical information about your pet.
-
-* **Medical Info 3** (`medical_vet_info_3`, text, required: false): More medical information about your pet.
-
-* **Medical Info 4** (`medical_vet_info_4`, text, required: false): Medical information about your pet.
-
-* **Medical Info 5** (`medical_vet_info_5`, text, required: false): Additional medical information.
-
-* **Medical Info 6** (`medical_vet_info_6`, text, required: false): Medical information about your pet.
-
-* **Medical Info 7** (`medical_vet_info_7`, text, required: false): More medical information.
-
-* **Medical Info 8** (`medical_vet_info_8`, text, required: false): Medical information.
-
-* **Medical Info 9** (`medical_vet_info_9`, text, required: false): Additional medical information.
-
-* **Medical Info 10** (`medical_vet_info_10`, text, required: false): Medical information.
-
-* **Contact Method** (`contact_method`, text, required: false): Indicate how you would like to be contacted, such as phone or email.
-
-* **Email** (`email`, email, required: false): Enter your email address.
-
-* **Phone** (`phone`, text, required: false): Enter your phone number.
-
-* **Address** (`address`, text, required: false): Enter your address.
-
-* **Medical Info** (`medical_info`, text, required: false): Additional medical information.
-
-* **Signature Info** (`signature_info`, text, required: false): Your signature, indicating that you have reviewed and completed the form accurately.
-
-* **Signature** (`signature`, text, required: false): Your digital signature, indicating that you have reviewed and completed the form accurately.
-
-* **Date** (`signature_date`, date, required: false): The date you signed the form.
+Renewal is a verification step, not a re-adoption guarantee — review each submission against your adoption contract, local animal-control rules, and veterinary records before approving. This form collects personal and pet health information, so limit access to placement staff, encrypt stored submissions, and retain only as long as your policy requires. Do not present a typed name as a legally binding signature unless your jurisdiction and policy qualify it as one, and do not promise medical or behavioral outcomes from the renewal. If you contact a veterinarian for verification, obtain the adopter's consent first.
 
 ## Tips
-- Please ensure that all required fields are completed before submitting the form.
-- Double-check your information for accuracy before submitting the form.
-- If you have any questions or concerns, contact us for assistance.
+
+* Have vaccination records handy so the medical update is accurate and complete.
+* If your address or housing has changed, say so explicitly rather than leaving the old address on file.
+* Submit before the renewal deadline on your adoption agreement to avoid a lapse notice.

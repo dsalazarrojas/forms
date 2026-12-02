@@ -4,204 +4,120 @@ inputSchema:
     title: Psychological Program Evaluation Form
     pages:
     - id: 1
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: number
+      name: program_name
+      label: Program Name
+      hint: Enter the name of the psychological program you are evaluating
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: assessment_scale_score
-      label: Assessment Scale Score
-      hint: null
-      type: number
+      name: program_dates
+      label: Program Dates
+      hint: Enter the start and end dates, for example Jan 10 - Mar 10, 2026
+      type: text
       options: []
       required: false
     - id: 3
-      name: assessment_scale_name
-      label: Assessment Scale Name
-      hint: null
+      name: participant_group
+      label: Participant Group
+      hint: Describe the participant group, for example adults in outpatient support group
       type: text
       options: []
       required: false
     - id: 4
-      name: assessment_scale_frequency
-      label: Assessment Scale Frequency
-      hint: null
+      name: number_of_participants
+      label: Number of Participants
+      hint: Enter the approximate number of participants who attended the program
       type: number
       options: []
       required: false
     - id: 5
-      name: psychological_program_goals
-      label: Psychological Program Goals
-      hint: null
+      name: program_goals
+      label: Program Goals Addressed
+      hint: Select all goals this program aimed to address
       type: select_multiple
       options:
-      - Goal 1
-      - Goal 2
-      - Goal 3
-      - Goal 4
-      - Goal 5
-      required: false
+      - Coping Skills
+      - Stress Management
+      - Interpersonal Communication
+      - Behavioral Support
+      - Emotional Regulation
+      - Other
+      required: true
     - id: 6
-      name: psychological_program_participants
-      label: Psychological Program Participants
-      hint: null
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Select your overall satisfaction with the program
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
+    - id: 7
+      name: goal_achievement
+      label: Goal Achievement
+      hint: Select how well the program met its stated goals
+      type: select_one
+      options:
+      - Fully Achieved
+      - Mostly Achieved
+      - Partially Achieved
+      - Not Achieved
+      required: true
+    - id: 8
+      name: effectiveness_rating
+      label: Program Effectiveness Rating
+      hint: Rate the overall effectiveness of the program from 1 low to 5 high
+      type: select_one
+      options:
+      - '5 - Excellent'
+      - '4 - Good'
+      - '3 - Fair'
+      - '2 - Limited'
+      - '1 - Poor'
+      required: true
+    - id: 9
+      name: most_valuable_aspect
+      label: Most Valuable Aspect
+      hint: Describe what was most helpful or valuable about the program
       type: text
       options: []
       required: false
-    - id: 7
-      name: psychological_program_length
-      label: Psychological Program Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: psychological_program_evaluator_rating
-      label: Psychological Program Evaluator Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: psychological_program_comments
-      label: Psychological Program Comments
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 10
-      name: assessment_scale_scale
-      label: Assessment Scale Scale
-      hint: null
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Describe any areas where the program could be improved
       type: text
       options: []
       required: false
     - id: 11
-      name: psychological_program_evaluator_name
-      label: Psychological Program Evaluator Name
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Enter your full name as the person completing this evaluation
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: overall_satisfaction_frequency
-      label: Overall Satisfaction Frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: psychological_program_evaluator_title
-      label: Psychological Program Evaluator Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: psychological_program_evaluator_department
-      label: Psychological Program Evaluator Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: psychological_program_evaluator_email
-      label: Psychological Program Evaluator Email
-      hint: null
+      name: evaluator_email
+      label: Evaluator Email
+      hint: Enter your email for follow-up about this evaluation
       type: email
       options: []
       required: false
-    - id: 16
-      name: psychological_program_evaluator_phone
-      label: Psychological Program Evaluator Phone
-      hint: null
-      type: text
+    - id: 13
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Select the date you are completing this evaluation
+      type: date
       options: []
-      required: false
-    - id: 17
-      name: overall_satisfaction_scale
-      label: Overall Satisfaction Scale
-      hint: null
-      type: select_one
-      options:
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Neutral
-      - Somewhat Dissatisfied
-      - Very Dissatisfied
-      required: false
-    - id: 18
-      name: assessment_scale_score_frequency
-      label: Assessment Scale Score Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Scale 1
-      - Scale 2
-      - Scale 3
-      - Scale 4
-      - Scale 5
-      - Scale 6
-      required: false
-    - id: 19
-      name: overall_satisfaction_scale_frequency
-      label: Overall Satisfaction Scale Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Scale 1
-      - Scale 2
-      - Scale 3
-      - Scale 4
-      - Scale 5
-      required: false
-    - id: 20
-      name: psychological_program_participant_type
-      label: Psychological Program Participant Type
-      hint: null
+      required: true
+    - id: 14
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback you would like to share
       type: text
-      options: []
-      required: false
-    - id: 21
-      name: overall_satisfaction_scale
-      label: Overall Satisfaction Scale
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: psychological_program_evaluator_department
-      label: Psychological Program Evaluator Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: overall_satisfaction_level
-      label: Overall Satisfaction Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Moderate
-      - Low
-      required: false
-    - id: 24
-      name: overall_satisfaction_level_frequency
-      label: Overall Satisfaction Level Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Scale 1
-      - Scale 2
-      - Scale 3
-      required: false
-    - id: 25
-      name: overall_satisfaction_scale_score
-      label: Overall Satisfaction Scale Score
-      hint: null
-      type: number
       options: []
       required: false

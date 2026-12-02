@@ -1,6 +1,6 @@
 # Cleaning Shift Checkout Form - Help Guide
 ## Purpose
-The Cleaning Shift Checkout Form is a tool used by cleaning staff to document their completion of a shift, including tasks, quality checks, and other essential details. This guide will walk you through the form's purpose, how to complete it, and each field's explanation.
+The Cleaning Shift Checkout Form is used by cleaning staff at the end of each shift to confirm that assigned tasks were completed, quality checks were done, and supplies and equipment were left in order. It records security steps (locked areas, lights, windows, alarm), what was handed off to the next shift, and supervisor sign-off. Facility managers use these records to track shift completion, spot recurring issues, and keep a written account of each day's work.
 
 ## How To Complete This Form
 
@@ -75,6 +75,13 @@ To fill out the Cleaning Shift Checkout Form, follow these steps:
 - **Supervisor Approval** (Field 38): Check if you've approved the shift as a supervisor.
 - **Supervisor Signature** (Field 39): Sign your name as a supervisor.
 - **Checkout Date** (Field 40): Enter the date of your checkout.
+
+## Before Publishing
+
+- Because checkout verifies locked doors, windows, and the alarm, this form is part of the facility's security record: decide who can see submitted checkouts and how long you keep them, so a later question about whether a door was left open can be answered.
+- Make the handoff explicit to staff: confirm which crew is responsible for acting on the "Pending Tasks for Next Shift" and "Notes for Next Shift" entries, otherwise unresolved items can fall through between teams.
+- Review the wording of the quality and equipment questions against your actual inspection standards, and align the final-walkthrough question with who is allowed to sign off solo versus with a supervisor.
+- Do not use this form as proof of compliance beyond what it actually documents; it records what staff reported and is not itself an audit of cleaning or safety standards.
 
 ## Tips
 

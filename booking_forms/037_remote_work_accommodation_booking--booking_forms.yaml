@@ -5,186 +5,151 @@ inputSchema:
     pages:
     - id: 1
       name: company_id
-      label: Company Id
-      hint: null
+      label: Company ID
+      hint: Enter your company ID if one has been assigned; otherwise leave this blank.
       type: text
       options: []
       required: false
     - id: 2
       name: user_id
-      label: User Id
-      hint: null
+      label: User ID
+      hint: Enter your user ID if one has been assigned; otherwise leave this blank.
       type: text
       options: []
       required: false
     - id: 3
       name: start_date
-      label: Start Date
-      hint: null
+      label: Work Start Date
+      hint: Select the date your remote work period begins.
       type: date
       options: []
       required: true
     - id: 4
       name: end_date
-      label: End Date
-      hint: null
+      label: Work End Date
+      hint: Select the date your remote work period ends.
       type: date
       options: []
       required: true
     - id: 5
       name: checkin_date
-      label: Checkin Date
-      hint: null
+      label: Check-in Date
+      hint: Select the date you will arrive at the accommodation.
       type: date
       options: []
       required: true
     - id: 6
       name: checkout_date
-      label: Checkout Date
-      hint: null
+      label: Check-out Date
+      hint: Select the date you will leave the accommodation.
       type: date
       options: []
       required: true
     - id: 7
-      name: status
-      label: Status
-      hint: null
+      name: booking_status
+      label: Booking Status
+      hint: Set by the booking coordinator to track the request. Submitters can leave it as Pending.
       type: select_one
       options:
+      - Pending
       - Active
-      - Inactive
-      required: true
+      - Cancelled
+      required: false
     - id: 8
       name: booking_terms
       label: Booking Terms
-      hint: null
+      hint: Review the booking terms and conditions before confirming your stay.
       type: note
       options: []
       required: false
     - id: 9
       name: accommodation_type
       label: Accommodation Type
-      hint: null
-      type: select_multiple
+      hint: Select the type of accommodation you are booking.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Apartment
+      - Serviced Apartment
+      - Hotel Room
+      - Shared Office Space
+      - House
       required: true
     - id: 10
-      name: accommodation_details
-      label: Accommodation Details
-      hint: null
+      name: accommodation_name
+      label: Accommodation Name
+      hint: Enter the name of the accommodation, such as a hotel, residence, or building.
       type: text
       options: []
       required: false
     - id: 11
       name: accommodation_id
-      label: Accommodation Id
-      hint: null
+      label: Accommodation ID
+      hint: Enter the internal ID for the accommodation if you know it; otherwise leave this blank.
       type: text
       options: []
       required: false
     - id: 12
-      name: accommodation_name
-      label: Accommodation Name
-      hint: null
+      name: accommodation_details
+      label: Accommodation Details
+      hint: Add details such as room configuration, amenities, or anything the coordinator should know.
       type: text
       options: []
       required: false
     - id: 13
-      name: booking_status
-      label: Booking Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
+      name: accommodation_address
+      label: Accommodation Address
+      hint: Enter the street address of the accommodation.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: approved_by
-      label: Approved By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: accommodation_phone
+      label: Accommodation Phone
+      hint: Enter the accommodation's phone number, if available.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: approved_on
-      label: Approved On
-      hint: null
-      type: date
+      name: accommodation_email
+      label: Accommodation Email
+      hint: Enter the accommodation's contact email, if available.
+      type: email
       options: []
       required: false
     - id: 16
-      name: approved_by_user
-      label: Approved By User
-      hint: null
+      name: approved_by
+      label: Approved By
+      hint: Reserved for the coordinator to enter the name of the person who approved the booking.
       type: text
       options: []
       required: false
     - id: 17
-      name: approved_on_user
-      label: Approved On User
-      hint: null
-      type: text
+      name: approved_on
+      label: Approved On
+      hint: Reserved for the coordinator to enter the date the booking was approved.
+      type: date
       options: []
       required: false
     - id: 18
       name: reason_for_rejection
-      label: Reason For Rejection
-      hint: null
-      type: note
+      label: Reason for Rejection
+      hint: Reserved for the coordinator to explain why a booking was not approved, if applicable.
+      type: text
       options: []
       required: false
     - id: 19
       name: terms_agreed
       label: Terms Agreed
-      hint: null
-      type: select_multiple
+      hint: Confirm that you have read and agree to the booking terms.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 20
       name: booking_notes
       label: Booking Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: accommodation_id
-      label: Accommodation Id
-      hint: null
+      hint: Add any other notes or requests relevant to your booking.
       type: text
-      options: []
-      required: false
-    - id: 22
-      name: accommodation_type
-      label: Accommodation Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: accommodation_address
-      label: Accommodation Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: accommodation_phone
-      label: Accommodation Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: accommodation_email
-      label: Accommodation Email
-      hint: null
-      type: email
       options: []
       required: false

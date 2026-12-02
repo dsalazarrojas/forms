@@ -1,39 +1,43 @@
-# vlan_knowledge_assessment - Help Guide
+# VLAN Configuration Knowledge Assessment - Help Guide
+
 ## Purpose
-The vlan_knowledge_assessment form is designed to assess users' knowledge on VLAN (Virtual Local Area Network) configurations, interfaces, connections, and other related aspects. This form is meant to be used by network administrators or engineers to gauge their understanding of VLAN concepts and identify areas that require improvement.
+This assessment measures how well you understand VLAN fundamentals: what VLANs are, why networks are segmented with them, and how trunk ports, native VLANs, and inter-VLAN routing behave. It is intended for network technicians, junior administrators, and students preparing for switch-configuration coursework or on-the-job switching duties. Answers are used to identify knowledge gaps and to plan follow-up training, not to certify competency.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have a basic understanding of VLAN concepts and terminology.
-2. Review each field carefully and provide answers based on your knowledge.
-3. Fill in the fields with your thoughts and answers.
+1. Enter your name so your results can be matched to your training record.
+2. Answer the multiple-choice questions based on your own knowledge — no lookup help.
+3. For the scenario question, write two to four sentences describing your approach in plain language.
+4. Finish by selecting any topics you would like covered again in a review session.
 
 ## Field-by-Field Explanation
 
-* **vlan_config** (`vlan_config`, Text, Optional): This field is meant for you to describe your current VLAN configuration experience. Provide a concise but detailed answer about your experience with VLAN configurations.
+* **Your Name** (Text, Required): Your full name, so results can be recorded against the right trainee.
 
-* **network_interfaces** (`network_interfaces`, Select One, Optional): Select one of the following: `interface`, `switch`, or `router`, to indicate which type of network interface you are familiar with.
+* **How Many Years of Networking Experience Do You Have?** (Select One, Required): Helps the instructor calibrate expectations; count hands-on switching work rather than classroom time alone.
 
-* **cable_connections** (`cable_connections`, Number, Optional): This field is for you to provide the number of cable connections you are familiar with. Be as specific as possible.
+* **What Does the Acronym VLAN Stand For?** (Select One, Required): A warm-up question checking that core terminology is solid before moving to configuration concepts.
 
-* **vlan_id** (`vlan_id`, Select Multiple, Optional): Select all the VLAN IDs you are familiar with. You can select multiple options.
+* **Which of the Following Is a Primary Benefit of Using VLANs?** (Select One, Required): Tests whether you understand segmentation itself, as opposed to speed, encryption, or addressing myths.
 
-* **vlan_name** (`vlan_name`, Text, Optional): Provide the name of a VLAN you are familiar with.
+* **Which VLAN Is the Default on Most Managed Switches?** (Select One, Optional): Checks familiarity with out-of-the-box switch behavior that matters during audits and troubleshooting.
 
-* **vlan_description** (`vlan_description`, Text, Optional): Describe the purpose or function of the VLAN you selected in the previous field.
+* **What Is the Main Purpose of a Trunk Port?** (Select One, Optional): Distinguishes trunks from access ports — a distinction every switch config depends on.
 
-* **vlan_status** (`vlan_status`, Select One, Optional): Choose the status of the VLAN you are familiar with from the options: `active`, `inactive`, or `pending`.
+* **How Does Traffic Move Between Two Different VLANs?** (Select One, Optional): Confirms you know that routing, not switching, moves traffic between VLANs.
 
-* **vlan_priority** (`vlan_priority`, Number, Optional): If applicable, provide the priority of the VLAN you are familiar with.
+* **What Happens to Untagged Frames Arriving on a Trunk Port?** (Select One, Optional): Tests understanding of the native VLAN and 802.1Q tagging behavior.
 
-* **vlan_comments** (`vlan_comments`, Note, Optional): This field is for you to provide any comments or notes about the VLAN you are familiar with.
+* **Briefly Describe How You Would Isolate Guest Wi-Fi Traffic From the Corporate Network Using VLANs** (Text, Optional): An open-ended design question showing whether you can apply VLAN concepts to a realistic requirement.
 
-* **vlan_solutions** (`vlan_solutions`, Select Multiple, Optional): If you have experience with VLAN solutions, select all the applicable options, `Yes`, or `No`.
+* **Which Topics Would You Like to Review Further?** (Select Multiple, Optional): Your input here directly shapes the content of the next training session.
 
 ## Tips
 
-* Be as accurate and detailed as possible when completing each field.
-* Review each field carefully to ensure you have provided relevant information.
-* If you are unsure about any field, leave it blank or indicate that it's unknown.
-* This form is meant to be a self-assessment, so take your time and be thorough.
+* Answer without reference material — guessed-but-honest answers reveal more useful gaps than looked-up ones.
+* The scenario question is graded for reasoning, not for matching one exact answer.
+* If a question covers something you have never touched, it is fine to leave it blank rather than guess at random.
+
+## Before publishing
+
+This is a self-scored knowledge check, not an accredited certification: do not present completion as a qualification. Before using results in hiring or advancement decisions, confirm the questions match your organization's actual curriculum and have a subject-matter expert review the answer key. If you want automatic scoring, add scoring logic or an answer key to the form configuration first — as published, responses are simply collected. Consider stating a time limit (most takers finish in under 15 minutes) so results are comparable across trainees.

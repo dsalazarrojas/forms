@@ -1,85 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: law-office-client-intake-form
+    title: Law Office Client Intake Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name as it should appear on case documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name as it should appear on case documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Used to confirm your consultation and send follow-up documents.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: The best number for the office to reach you during business hours.
       type: text
       options: []
       required: false
     - id: 5
       name: company
-      label: Company
-      hint: null
+      label: Company or Organization
+      hint: If your matter involves a business, its name; leave blank for personal matters.
       type: text
       options: []
       required: false
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Mailing Address
+      hint: Street, city, state, and ZIP where you can receive mail.
       type: text
       options: []
       required: false
     - id: 7
       name: date
-      label: Date
-      hint: null
+      label: Preferred Consultation Date
+      hint: The date you would like to meet; the office will confirm availability.
       type: date
       options: []
       required: false
     - id: 8
       name: time
-      label: Time
-      hint: null
+      label: Preferred Consultation Time
+      hint: Your preferred time of day, e.g. 10:30; final times are confirmed by staff.
       type: time
       options: []
       required: false
     - id: 9
       name: assigned
-      label: Assigned
-      hint: null
+      label: Staff Preference
+      hint: Who you would prefer to meet with, if you have a preference.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - No preference
+      - Senior attorney
+      - Associate attorney
+      - Paralegal
+      required: false
     - id: 10
       name: note
-      label: Note
-      hint: null
+      label: Brief Description of Your Matter
+      hint: One or two sentences only — do not include highly sensitive details until after the conflict check.
       type: note
       options: []
       required: false
     - id: 11
       name: email_verified
-      label: Email Verified
-      hint: null
+      label: Email Verification Code
+      hint: If the office emailed you a verification code, enter it here; otherwise leave blank.
       type: text
       options: []
       required: false

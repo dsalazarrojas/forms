@@ -1,33 +1,49 @@
-# short_story_contest_voting - Help Guide
+# Short Story Contest Vote Submission - Help Guide
+
 ## Purpose
-The form is used for users to participate in a short story contest by submitting their votes and ratings for each participating story.
+
+Registered readers use this form to submit their vote in the current round of the short story contest. A submission identifies the voter, names the single story they are voting for by entry number and title, rates it on a five-point scale, and notes which elements stood out. Judges weigh these ballots for the reader-choice award, and organizers rely on the eligibility confirmation to keep judging fair.
 
 ## How To Complete This Form
 
-- To complete this form, follow these steps:
-    1. Click on the "Submit" button to start the form.
-    2. Enter your User Details in the "User Details" field.
-    3. Select the stories you want to vote for in the "Choose A Story" field.
-    4. Choose the type of vote in the "Vote Type" field.
-    5. Rate each story in the "Rate the Story" field.
-    6. Optionally, enter your comment in the "Comment" field.
-    7. Review your form details before submitting.
+1. Enter **Your Name** and **Email Address** so your ballot can be verified.
+2. Find your chosen story on this round's list and enter its **Story Entry Number**.
+3. Type the matching **Story Title**.
+4. Choose an **Overall Rating** from 5 (Outstanding) to 1 (Poor).
+5. Mark what worked for you under **What Stood Out** — select all that apply.
+6. Optionally add a short **Comment For The Judges**.
+7. Choose whether to receive results in **Results Opt-In**.
+8. Answer the **Eligibility Confirmation**, then submit before the round closes.
 
 ## Field-by-Field Explanation
-### User Details
-* **User Details** (`user_details`, `text`, required/optional): Enter your name, email address, or any other relevant details to help us track your participation in the contest.
 
-### Choose A Story
-* **Choose A Story** (`story_choice`, `select_multiple`, required): Select all the stories you want to vote for. Available options are "The Great Gatsby", "The Catcher in the Rye", "The Great Expectations", and "The Old Man and the Sea".
+### Your Name
+*   Text. Verifies you against the registered reader list. Required.
 
-### Vote Type
-* **Vote Type** (`vote_type`, `select_one`, required): Choose the type of vote you want to submit. Options are "For the win" or "Against the win".
+### Email Address
+*   Email. One ballot per reader is tracked here; also used for results if you opt in. Required.
 
-### Rate the Story
-* **Rate the Story** (`rating`, `number`, required): Rate each selected story on a scale. The higher the rate, the better.
+### Story Entry Number
+*   Number. The number beside your chosen story on the current round's list. Required.
 
-### Comment
-* **Comment** (`comment`, `note`, optional): Optionally, enter any comment or feedback for each selected story.
+### Story Title
+*   Text. Title of your chosen story, cross-checked against the entry number. Required.
 
-### Submit
-* **Submit** (`submit_button`, `text`, required): Review and submit your form after filling all required fields.
+### Overall Rating
+*   Select one. Five-point scale from 5 - Outstanding to 1 - Poor. Required.
+
+### What Stood Out
+*   Select multiple. Plot, Characters, Voice And Style, Ending, World-Building, or Emotional Impact.
+
+### Comment For The Judges
+*   Text. Optional brief explanation of your rating; shared with judges anonymously.
+
+### Results Opt-In
+*   Select one. Yes or No — whether you want winner announcements by email.
+
+### Eligibility Confirmation
+*   Select one. Confirms you are not a judge, entrant, or immediate family of either this round. Required.
+
+## Before Publishing
+
+Swap the entry-number references each round so voters always match ballots to the current story list, and retire ballots from earlier rounds before opening new ones. State publicly how duplicate submissions are detected and what happens to extra ballots, since trust in the result depends on visible fairness. Decide whether comments are shared verbatim with authors or summarized by judges, and strip voter names from anything forwarded. Keep email addresses confidential in results announcements, set a retention date for ballot data after winners are declared, and confirm the eligibility rule wording matches your contest's official rules document.

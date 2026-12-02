@@ -1,33 +1,38 @@
-# internal_communication_form - Help Guide
+# Internal Communication Update Form - Help Guide
 ## Purpose
-This form is designed for internal communication within your organization. It allows you to share feedback, updates, and internal communications with your team, colleagues, or superiors. The form is divided into sections to help you categorize and manage your internal messages effectively.
+This form helps employees share updates, announcements, feedback, and questions with their team or manager in a consistent, reviewable format. It is used by anyone who needs to communicate internally — whether that is a project status update, a suggestion, or recognition of a coworker. The form collects who is sending the message, what it is about, who should see it, and how urgently it needs attention.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Select the type of internal communication you want to share:
-	* Update: Share updates, news, or information within your organization.
-	* Feedback: Provide feedback or suggestions to your colleagues or superiors.
-2. Type your message in the designated text field.
-3. Review and submit your message.
+1. Enter your name, department, and work email so your message can be attributed and you can be reached with questions.
+2. Choose the type of communication (project update, announcement, feedback, recognition, or question).
+3. Write a clear subject line and the full message in the details field.
+4. Select the audience and priority level, then set a response deadline if action is required.
+5. Review your message and submit.
 
 ## Field-by-Field Explanation
-- **internal_update_form** (Text, optional): Share updates, news, or information within your organization.
-- **share_feedback** (Text, optional): Provide feedback or suggestions to your colleagues or superiors.
-- **share_updates** (Text, optional): Share updates or news with your team or colleagues.
-- **internal_feedback** (Text, optional): Share internal feedback or suggestions.
-- **share_update** (Text, optional): Share updates or news with your team or colleagues.
-- **internal_update** (Text, optional): Share internal updates.
-- **internal_feedback** (Text, optional): Share internal feedback.
-- **update_internal** (Text, optional): Share internal updates or news.
-- **internal_communication** (Text, optional): Share internal communication, such as messages or comments.
-- **share_updates_and** (Text, optional): Share updates and feedback with your team or colleagues.
-- **internal_feedback_and** (Text, optional): Share internal feedback and updates.
-- **updates_and_feedback** (Text, optional): Share updates and internal feedback.
-- **internal_update_form_13** (Text, optional): This field is currently not clearly labeled for a specific purpose. It seems to be a placeholder or a redundant field, and you can ignore it for now. 
+- **Your Full Name** (Text, required): Enter your first and last name so your team knows who the message is from.
+- **Department or Team** (Text, optional): Enter the department or team you belong to, such as Sales, Engineering, or Human Resources.
+- **Work Email Address** (Email, required): Provide the email where your team can reach you if they have follow-up questions.
+- **Date of Communication** (Date, optional): Select the date you are submitting this update or message.
+- **Type of Communication** (Single choice, required): Choose the category that best describes your message — project update, announcement, feedback, recognition, or question.
+- **Subject Line** (Text, required): Write a short, clear subject that tells readers what this message is about.
+- **Message Details** (Text, required): Write the full message, including what changed, why it matters, and any next steps.
+- **Intended Audience** (Multiple choice, optional): Select who should see this message — your team, manager, department leadership, or the entire company.
+- **Priority Level** (Single choice, optional): Mark how urgently this message needs attention.
+- **Response Needed By** (Date, optional): If a reply or action is required, select the date it is needed.
+- **Related Project or Topic** (Text, optional): If this message relates to a specific project, initiative, or topic, name it here.
+- **Additional Notes** (Text, optional): Add any extra context that will help colleagues understand or act on the message.
+- **Preferred Contact Method** (Text, optional): Tell your team how to reach you with questions, such as email, phone, or chat.
 
-# Tips
-* Be concise and clear in your internal communication to ensure efficient information exchange.
-* Use this form for official internal communication within your organization.
-* You can also use this form to share internal news or updates.
-* If you're unsure about the purpose of any field, please ask your supervisor or HR representative for guidance.
+## Before Publishing
+- Review your organization's confidentiality and social media policies before sharing. Keep sensitive staffing, salary, or personal details out of general-company announcements and route them through your manager or HR instead.
+- Choose the intended audience carefully. A message meant for your direct manager may not be appropriate for the entire company.
+- Set a realistic priority level and response deadline so colleagues can plan their work accordingly — mark messages urgent only when they truly are.
+- Proofread the message before submitting. Internal messages are often forwarded and may reflect on the whole team.
+
+## Tips
+* Be concise and specific — a clear subject line and a few focused paragraphs are easier to act on than a long wall of text.
+* Use this form for official internal communication so there is a consistent record of updates and decisions.
+* If you are unsure which audience to select or how urgent the message is, ask your supervisor for guidance.

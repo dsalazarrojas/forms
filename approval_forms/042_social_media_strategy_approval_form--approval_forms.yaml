@@ -1,63 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: social_media_strategy_approval_form
+    title: Social Media Strategy Approval Form
     pages:
     - id: 1
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Approval Forms
-      - Other
-      required: true
-    - id: 2
-      name: description
-      label: Description
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as the strategy owner.
       type: text
       options: []
       required: true
+    - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: Enter your work email for approval notifications.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: title
-      label: Title
-      hint: null
+      name: department_team
+      label: Department / Team
+      hint: e.g., Marketing, Communications, Brand.
       type: text
       options: []
       required: true
     - id: 4
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 6
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: strategy_title
+      label: Strategy Title
+      hint: A clear title for this strategy, e.g., Q3 Product Launch Campaign.
       type: text
       options: []
       required: true
+    - id: 5
+      name: platforms
+      label: Target Platforms
+      hint: Select all platforms this strategy covers.
+      type: select_multiple
+      options:
+      - Instagram
+      - Facebook
+      - LinkedIn
+      - X (Twitter)
+      - TikTok
+      - YouTube
+      - Other
+      required: true
+    - id: 6
+      name: campaign_goals
+      label: Campaign Goals
+      hint: Select the primary goals this strategy aims to achieve.
+      type: select_multiple
+      options:
+      - Brand Awareness
+      - Lead Generation
+      - Community Engagement
+      - Product Launch
+      - Event Promotion
+      - Customer Support
+      required: false
     - id: 7
-      name: output_file
-      label: Output File
-      hint: null
+      name: target_audience
+      label: Target Audience
+      hint: Describe the intended audience, e.g., Gen Z consumers in the US, B2B tech buyers.
       type: text
       options: []
       required: true
     - id: 8
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+      name: strategy_description
+      label: Strategy Description
+      hint: Summarize key themes, content pillars, posting frequency, and tone of voice.
+      type: text
       options: []
       required: true
+    - id: 9
+      name: start_date
+      label: Proposed Start Date
+      hint: When this strategy will go live.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: end_date
+      label: Proposed End Date
+      hint: When the strategy period ends, if applicable.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: budget_estimate
+      label: Estimated Budget
+      hint: Estimated paid-media or production budget in your local currency, if any.
+      type: number
+      options: []
+      required: false
+    - id: 12
+      name: supporting_documents
+      label: Supporting Documents Link
+      hint: Link to the full strategy deck, content calendar, or asset folder (URL or file reference).
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: approval_decision
+      label: Approval Decision
+      hint: For approver use only — select the outcome of the review.
+      type: select_one
+      options:
+      - Approved
+      - Approved with Revisions
+      - Revisions Required
+      - Not Approved
+      required: false
+    - id: 14
+      name: approver_comments
+      label: Approver Comments
+      hint: Feedback on required revisions, brand or legal notes, or next steps.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: approver_name
+      label: Approver Name
+      hint: Name of the manager or director signing off on this strategy.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: approval_date
+      label: Approval Date
+      hint: Date the approval decision was made.
+      type: date
+      options: []
+      required: false

@@ -1,190 +1,172 @@
 inputSchema:
   type: object
   properties:
-    title: field_research_permission_form
+    title: Field Research Permission Form
     pages:
     - id: 1
       name: researcher_details
-      label: Researchers Details
-      hint: null
-      type: text
+      label: Researcher Details
+      hint: Information about the researcher and their institution
+      type: note
       options: []
       required: false
     - id: 2
-      name: participant_details
-      label: Participants Details
-      hint: null
+      name: researcher_name
+      label: Researcher Name
+      hint: Your full name
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: researcher_institution
+      label: Research Institution
+      hint: Institution conducting the study
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: institution_address
+      label: Research Institution Address
+      hint: Street address of the institution
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: research_group
+      label: Research Group
+      hint: Group or department running the study
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 6
+      name: contact_person
+      label: Contact Person
+      hint: Name of the person to contact about the study
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: contact_person_title
+      label: Contact Person Title
+      hint: Title or role of the contact person
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number where the research team can be reached
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: contact_email
+      label: Contact Email
+      hint: Email address for research inquiries
+      type: email
+      options: []
+      required: false
+    - id: 10
       name: study_description
       label: Study Description
       hint: Briefly describe your study
       type: text
       options: []
       required: true
-    - id: 4
-      name: study_start_date
-      label: Study Start Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: study_end_date
-      label: Study End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 6
-      name: research_team
-      label: Research Team
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: participant_consent
-      label: Participant Consent
-      hint: The participant has given consent to participate in this study
-      type: select_one
-      options:
-      - I have given consent to participate in this study
-      - I have not given consent to participate in this study
-      required: true
-    - id: 8
-      name: research_institution
-      label: Research Institution
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: research_institution_address
-      label: Research Institution Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 11
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: study_location
+      label: Study Location
+      hint: Where the research will take place
       type: text
       options: []
       required: false
     - id: 12
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: study_start_date
+      label: Study Start Date
+      hint: Date the study is expected to begin
+      type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: participant_informed_consent_document
-      label: Participant Informed Consent Document
-      hint: Upload or link to participant informed consent document
+      name: study_end_date
+      label: Study End Date
+      hint: Date the study is expected to end
+      type: date
+      options: []
+      required: true
+    - id: 14
+      name: research_team
+      label: Research Team
+      hint: Will a research team work on this study?
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
-    - id: 14
-      name: research_institutional_review_board
-      label: Research Institutional Review Board
-      hint: null
-      type: text
-      options: []
-      required: true
+      required: false
     - id: 15
-      name: study_institutional_review_board
-      label: Study Institutional Review Board
-      hint: null
+      name: institutional_review_board
+      label: Institutional Review Board
+      hint: Name of the IRB or ethics committee reviewing this study
       type: text
       options: []
       required: true
     - id: 16
-      name: participant_signature
-      label: Participant Signature
-      hint: null
+      name: participant_details
+      label: Participant Details
+      hint: Information about the participant and their consent
       type: note
       options: []
-      required: true
+      required: false
     - id: 17
-      name: researcher_signature
-      label: Researcher Signature
-      hint: null
-      type: note
+      name: participant_name
+      label: Participant Name
+      hint: Full name of the participant
+      type: text
       options: []
       required: true
     - id: 18
+      name: participant_consent
+      label: Participant Consent
+      hint: Has the participant agreed to take part in this study?
+      type: select_one
+      options:
+      - I agree to participate in this study
+      - I do not agree to participate in this study
+      required: true
+    - id: 19
+      name: informed_consent_document
+      label: Informed Consent Document
+      hint: Has the participant received and reviewed a copy of the informed consent document?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 20
+      name: participant_signature
+      label: Participant Signature
+      hint: Full name of the participant, typed as acknowledgment of consent
+      type: text
+      options: []
+      required: true
+    - id: 21
+      name: researcher_signature
+      label: Researcher Signature
+      hint: Full name of the researcher confirming this record
+      type: text
+      options: []
+      required: true
+    - id: 22
       name: date
       label: Date
-      hint: Date completed
+      hint: Date this permission form was completed
       type: date
       options: []
       required: true
-    - id: 19
+    - id: 23
       name: time
       label: Time
-      hint: Time completed
+      hint: Time this permission form was completed
       type: time
       options: []
-      required: false
-    - id: 20
-      name: research_institution
-      label: Research Institution
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: research_institution_name
-      label: Research Institution Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: research_institution_address
-      label: Research Institution Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: research_group
-      label: Research Group
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_person_title
-      label: Contact Person Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: participant_informed_consent
-      label: Participant Informed Consent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

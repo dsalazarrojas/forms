@@ -6,202 +6,200 @@ inputSchema:
     - id: 1
       name: test_materials
       label: Test Materials
-      hint: null
+      hint: Describe the packaging material you are submitting for testing, including type and any reference details.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: test_method
-      label: Test Method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: sample_id
+      label: Sample ID
+      hint: Unique identifier for the sample, usually printed on the sample label.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: testing_date
-      label: Testing Date
-      hint: null
-      type: date
+      name: batch_id
+      label: Batch ID
+      hint: Production batch or lot the sample was taken from.
+      type: text
       options: []
       required: false
     - id: 4
+      name: test_type
+      label: Test Type
+      hint: Select the category of test this registration covers.
+      type: select_one
+      options:
+      - Routine
+      - Certification
+      - Pre-shipment
+      - Customer Complaint
+      - Research and Development
+      required: false
+    - id: 5
+      name: test_method
+      label: Test Method
+      hint: Choose the standard or procedure the test will follow.
+      type: select_one
+      options:
+      - ASTM D642
+      - ISTA 2A
+      - ISO 2206
+      - Internal Standard
+      - Other
+      required: true
+    - id: 6
+      name: testing_date
+      label: Testing Date
+      hint: Date the testing is scheduled to take place.
+      type: date
+      options: []
+      required: true
+    - id: 7
       name: testing_time
       label: Testing Time
-      hint: null
+      hint: Time the testing session is expected to start.
       type: time
       options: []
       required: false
-    - id: 5
+    - id: 8
       name: testing_duration
-      label: Testing Duration
-      hint: null
+      label: Testing Duration (Hours)
+      hint: Estimated length of the test session in hours.
       type: number
       options: []
       required: false
-    - id: 6
-      name: results
-      label: Results
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
       name: testing_lab
       label: Testing Lab
-      hint: null
+      hint: Select the lab that will carry out the testing.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: testing_equipment
-      label: Testing Equipment
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
+      - In-house Lab
+      - Third-Party Lab
+      - Customer Lab
+      - University Lab
+      - Other
+      required: true
+    - id: 10
       name: testing_location
       label: Testing Location
-      hint: null
+      hint: Where on site the testing will be performed.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Plant Floor
+      - Warehouse
+      - Quality Control Room
+      - Off-site Facility
+      - Other
       required: false
+    - id: 11
+      name: testing_equipment
+      label: Testing Equipment
+      hint: Select all equipment the test requires.
+      type: select_multiple
+      options:
+      - Universal Testing Machine
+      - Drop Tester
+      - Compression Tester
+      - Tensile Tester
+      - Caliper
+      - Other
+      required: false
+    - id: 12
+      name: testing_group
+      label: Testing Group
+      hint: Select the team or department requesting the test.
+      type: select_one
+      options:
+      - Packaging Engineering
+      - Quality Control
+      - Production
+      - Research and Development
+      - Customer Service
+      required: false
+    - id: 13
+      name: assigned_to
+      label: Assigned To
+      hint: Select the person or team responsible for running the test.
+      type: select_one
+      options:
+      - Quality Control Technician
+      - Lab Technician
+      - Production Supervisor
+      - External Contractor
+      - Unassigned
+      required: true
     - id: 14
-      name: sample_id
-      label: Sample ID
-      hint: null
-      type: text
-      options: []
+      name: testing_status
+      label: Testing Status
+      hint: Current status of this testing registration.
+      type: select_one
+      options:
+      - Scheduled
+      - In Progress
+      - Completed
+      - On Hold
+      - Cancelled
       required: false
     - id: 15
-      name: batch_id
-      label: Batch ID
-      hint: null
-      type: text
-      options: []
+      name: results
+      label: Results
+      hint: Select the outcome of the test once it is complete.
+      type: select_multiple
+      options:
+      - Pass
+      - Fail
+      - Pass with Conditions
+      - Needs Retest
+      - Inconclusive
       required: false
     - id: 16
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Name of the customer whose material is being tested.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: Email address for sending the customer's test results.
       type: email
       options: []
       required: false
     - id: 18
       name: customer_phone
       label: Customer Phone
-      hint: null
+      hint: Phone number for the customer contact.
       type: text
       options: []
       required: false
     - id: 19
       name: customer_address
       label: Customer Address
-      hint: null
+      hint: Address where samples or reports should be returned.
       type: text
       options: []
       required: false
     - id: 20
-      name: testing_date
-      label: Date
-      hint: null
-      type: date
+      name: submitter_email
+      label: Submitter Email
+      hint: Email of the person completing this form, for follow-up questions.
+      type: email
       options: []
       required: false
     - id: 21
-      name: testing_time
-      label: Time
-      hint: null
-      type: time
+      name: submitter_phone
+      label: Submitter Phone
+      hint: Phone number of the person completing this form.
+      type: text
       options: []
       required: false
     - id: 22
-      name: test_type
-      label: Test Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: testing_group
-      label: Testing Group
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: testing_status
-      label: Testing Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
       name: notes
       label: Notes
-      hint: null
+      hint: Add any extra details about the material, schedule, or requirements.
       type: note
       options: []
       required: false

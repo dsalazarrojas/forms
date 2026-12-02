@@ -1,99 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_meeting_appointment_form
+    title: Corporate Meeting Appointment
     pages:
     - id: 1
       name: meeting_topic
       label: Meeting Topic
-      hint: null
+      hint: Clear title for the meeting, e.g. Q3 budget review or Vendor onboarding
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: attendees
       label: Attendees
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: Names and titles of required participants, comma-separated
+      type: text
+      options: []
+      required: true
     - id: 3
       name: date
-      label: Date
-      hint: null
+      label: Meeting Date
+      hint: Date the meeting will be held
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: start_time
       label: Start Time
-      hint: null
+      hint: Meeting start time in your local timezone
       type: time
       options: []
-      required: false
+      required: true
     - id: 5
       name: end_time
       label: End Time
-      hint: null
+      hint: Meeting end time in your local timezone
       type: time
       options: []
-      required: false
+      required: true
     - id: 6
       name: duration
-      label: Duration
-      hint: null
+      label: Duration in Minutes
+      hint: Auto-calculated or entered length, e.g. 60
       type: number
       options: []
       required: false
     - id: 7
       name: location
-      label: Location
-      hint: null
+      label: Location or Meeting Link
+      hint: Room name or video link, e.g. Boardroom A or https://meet.company.com/ops
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: notes
-      label: Notes
-      hint: null
+      label: Agenda and Notes
+      hint: Agenda items, pre-read links, and any preparation requested of attendees
       type: note
       options: []
       required: false
     - id: 9
       name: preferences
-      label: Preferences
-      hint: null
+      label: Meeting Preferences
+      hint: Select any special requirements for this meeting
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Catering Needed
+      - AV or Projector Required
+      - Confidential — NDA Attendees Only
+      - Recording Requested
+      - None
       required: false
     - id: 10
       name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      label: Resource or Equipment Needed
+      hint: Room booking or equipment associated with this appointment
       type: select_one
       options:
-      - assigned tool1
-      - assigned tool2
+      - Standard Meeting Room
+      - Boardroom with Video Conferencing
+      - Training Room
+      - No Additional Resource
       required: false
     - id: 11
       name: availability
-      label: Availability
-      hint: null
-      type: select_multiple
+      label: Attendee Availability Confirmed?
+      hint: Whether required attendees have confirmed they can attend
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - All Confirmed
+      - Awaiting Responses
+      - Conflict — Reschedule Needed
       required: false
     - id: 12
       name: meeting_type
       label: Meeting Type
-      hint: null
+      hint: Category that determines calendar visibility and preparation
       type: select_one
       options:
-      - meeting type1
-      - meeting type2
+      - Internal Team Meeting
+      - Client or External Meeting
+      - Executive Review
+      - Training or Workshop
+      - One-on-One
       required: false

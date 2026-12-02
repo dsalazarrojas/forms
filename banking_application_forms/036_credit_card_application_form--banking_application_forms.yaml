@@ -1,196 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: credit_card_application_form
+    title: Credit Card Application
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
+      name: applicant_full_name
+      label: Full Legal Name
+      hint: As it appears on your government-issued ID
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: surname
-      label: Surname
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: birth_date
-      label: Birth Date
-      hint: null
+      name: date_of_birth
+      label: Date of Birth
+      hint: Must be 18 or older to apply
       type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: residential_address
+      label: Residential Address
+      hint: Street, city, state, and ZIP where you currently live
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: phone_number
+      label: Phone Number
+      hint: Best number to reach you about the application
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: For application updates and disclosures
       type: email
+      options: []
+      required: true
+    - id: 6
+      name: employment_status
+      label: Employment Status
+      hint: Select your current status
+      type: select_one
+      options:
+      - Employed full time
+      - Employed part time
+      - Self-employed
+      - Student
+      - Retired
+      - Not currently employed
+      required: true
+    - id: 7
+      name: employer_name
+      label: Employer Name
+      hint: If employed, your current employer
+      type: text
       options: []
       required: false
     - id: 8
-      name: employment_status
-      label: Employment Status
-      hint: null
-      type: select_one
-      options:
-      - Employed
-      - Unemployed
-      - Retired
+      name: years_at_employer
+      label: Years at Current Employer
+      hint: Enter 0 if less than one year
+      type: number
+      options: []
       required: false
     - id: 9
-      name: employment_type
-      label: Employment Type
-      hint: null
-      type: select_multiple
-      options:
-      - Full time
-      - Part time
-      - Self employed
-      required: false
+      name: annual_income
+      label: Annual Gross Income
+      hint: Before taxes, from all sources you want considered
+      type: number
+      options: []
+      required: true
     - id: 10
-      name: employment_years
-      label: Employment Years
-      hint: null
+      name: monthly_housing_cost
+      label: Monthly Housing Cost
+      hint: Rent or mortgage payment
       type: number
       options: []
       required: false
     - id: 11
-      name: annual_income
-      label: Annual Income
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: credit_score
-      label: Credit Score
-      hint: null
+      name: card_preference
+      label: Card Preference
+      hint: Choose the card you are applying for
       type: select_one
       options:
-      - Excellent
-      - Good
-      - Fair
-      - Bad
+      - Cash Rewards
+      - Low Rate
+      - Balance Transfer
+      - Secured Card
+      - Student Card
+      - Unsure — please recommend
+      required: true
+    - id: 12
+      name: balance_transfer_interest
+      label: Balance Transfer Interest
+      hint: Are you interested in transferring an existing balance?
+      type: select_one
+      options:
+      - 'No'
+      - Yes — I will provide details if approved
       required: false
     - id: 13
-      name: credit_card_provider
-      label: Credit Card Provider
-      hint: null
+      name: referral_source
+      label: How Did You Hear About Us
+      hint: Optional — helps us improve our outreach
       type: select_one
       options:
-      - Master Card
-      - Visa
-      - American Express
+      - Branch or staff referral
+      - Mail or email offer
+      - Online search or ad
+      - Friend or family
+      - Other
       required: false
     - id: 14
-      name: account_type
-      label: Account Type
-      hint: null
+      name: consent_acknowledgment
+      label: Consent and Acknowledgment
+      hint: Confirm you have read the disclosures and agree to a credit check
       type: select_one
       options:
-      - Gold
-      - Silver
-      - Platinum
-      required: false
+      - I confirm I am 18 or older, the information is accurate, and I authorize a credit inquiry and agree to the disclosures provided separately
+      - I do not yet agree — I need more information
+      required: true
     - id: 15
-      name: account_provider
-      label: Account Provider
-      hint: null
+      name: additional_comments
+      label: Additional Information
+      hint: Anything else you want the reviewer to know
       type: text
       options: []
       required: false
     - id: 16
-      name: credit_limit
-      label: Credit Limit
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: credit_rate
-      label: Credit Rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: account_number
-      label: Account Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: cvv
-      label: CVV
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: pin
-      label: PIN
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: signature
-      label: Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_submit_btn
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_cancel_btn
-      label: Cancel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_reset_btn
-      label: Reset
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: error_message
-      label: Error Message
-      hint: null
+      name: important_notice
+      label: Important Notice
+      hint: Do not enter card numbers, CVV, PIN, or social security numbers in this form
       type: note
       options: []
       required: false

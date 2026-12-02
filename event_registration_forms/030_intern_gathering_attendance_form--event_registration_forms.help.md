@@ -1,41 +1,34 @@
-# intern_gathering_attendance_form - Help Guide
+# Intern Gathering Attendance Form - Help Guide
+
 ## Purpose
-The "intern_gathering_attendance_form" is a registration form for collecting information about an internal gathering or event within a company. This form is used to gather details about the event, attendance, and contact information.
+This form records which interns plan to attend an internal company gathering, such as a team meetup, workshop, or social event. Interns use it to register their attendance, share dietary needs, and let the organizers know in advance if they cannot make it. The responses give the organizing team an accurate headcount for catering, seating, and logistics.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill out the required fields, which are marked with an asterisk (\*).
-2. Enter the necessary information for each field.
-3. Review your answers for accuracy before submitting the form.
+1. Enter your name and work email so the organizers can match your response to your record.
+2. Provide the name, date, and location of the gathering you are registering for.
+3. Tell the organizers whether you plan to attend, and add any dietary or guest details if relevant.
+4. Review your answers for accuracy before submitting the form.
 
 ## Field-by-Field Explanation
-* **Event Details** (`id: 1`, `type: text`, required: false): Enter the name of the event or gathering.
-* **Attendance Info** (`id: 2`, `type: text`, required: false): Provide information about the number of attendees, their names, and any other relevant details.
-* **Event Attendance** (`id: 3`, `type: text`, required: false): Enter the number of attendees and any other relevant information.
-* **Event Outcome** (`id: 4`, `type: text`, required: false): Describe the outcome or results of the event.
-* **Intern Details** (`id: 5`, `type: text`, required: false): Enter the name and email of the intern attending the event.
-* **Manager Details** (`id: 6`, `type: text`, required: false): Enter the name and email of the manager or person in charge of the event.
-* **Contact Info** (`id: 7`, `type: text`, required: false): Enter your contact information, including your name, email, and phone number.
-* **Event Location** (`id: 8`, `type: text`, required: false): Enter the location of the event.
-* **Event Date** (`id: 9`, `type: text`, required: false): Enter the date of the event.
-* **Event Time** (`id: 10`, `type: text`, required: false): Enter the time of the event.
-* **Manager Name** (`id: 11`, `type: text`, required: false): Enter the name of the manager or person in charge of the event.
-* **Manager Email** (`id: 12`, `type: text`, required: false): Enter the email of the manager or person in charge of the event.
-* **Intern Name** (`id: 13`, `type: text`, required: false): Enter the name of the intern attending the event.
-* **Intern Email** (`id: 14`, `type: text`, required: false): Enter the email of the intern attending the event.
-* **Contact Number** (`id: 15`, `type: text`, required: false): Enter your contact phone number.
-* **Company Name** (`id: 16`, `type: text`, required: false): Enter the name of the company.
-* **Company Email** (`id: 17`, `type: text`, required: false): Enter the email of the company.
-* **Company Address** (`id: 18`, `type: text`, required: false): Enter the address of the company.
-* **Job Title** (`id: 19`, `type: text`, required: false): Enter your job title.
-* **Department** (`id: 20`, `type: text`, required: false): Enter your department.
-* **Company Phone** (`id: 21`, `type: text`, required: false): Enter the phone number of the company.
-* **Manager Phone** (`id: 22`, `type: text`, required: false): Enter the phone number of the manager or person in charge of the event.
-* **Attendance Date** (`id: 23`, `type: text`, required: false): Enter the date of attendance.
-* **Form Submit** (`id: 24`, `type: text`, required: false): This is a submit button, click it to submit your form.
+* **Intern Full Name** (`id: 1`, `type: text`, required: yes): Your full name as it appears on your internship records.
+* **Work Email** (`id: 2`, `type: email`, required: yes): The email address associated with your internship.
+* **Department or Team** (`id: 3`, `type: text`, required: no): The team or department you belong to, if known.
+* **Event Name** (`id: 4`, `type: text`, required: yes): The name of the gathering you are registering to attend.
+* **Event Date** (`id: 5`, `type: date`, required: yes): The date the gathering takes place.
+* **Event Location** (`id: 6`, `type: text`, required: yes): The building, room, or virtual meeting link where the gathering happens.
+* **Will You Attend?** (`id: 7`, `type: select_one`, required: yes): Choose whether you plan to attend.
+* **Reason for Absence** (`id: 8`, `type: text`, required: no): If you cannot attend, a brief explanation for the organizers.
+* **Dietary Restrictions or Allergies** (`id: 9`, `type: text`, required: no): Any allergies or dietary needs for catering.
+* **Number of Guests** (`id: 10`, `type: number`, required: no): How many guests you will bring, or 0 if none.
+* **Coordinator Name** (`id: 11`, `type: text`, required: no): The organizer who will track attendance, for your reference.
+* **Additional Notes** (`id: 12`, `type: textarea`, required: no): Anything else the organizers should know.
 
 ## Tips
-* Make sure to review your answers for accuracy before submitting the form.
-* If you have any questions or concerns, contact the form administrator.
-* If you are having trouble with the form, try refreshing the page or clearing your browser cache.
+* Double-check the event date and location before submitting, since those are used for planning.
+* Submit one response per intern; guests should not receive a separate response.
+* If your plans change after submitting, contact the event organizer directly with your updated availability.
+
+## Before publishing
+Confirm the gathering date, time, and venue with the event host before sending this form, and set a submission deadline that gives catering and security time to prepare. Check with Human Resources whether attendance is mandatory or voluntary, and keep the attendance list confidential among the organizing team. If you plan to share dietary or guest information with a vendor, review your company's data-privacy policy first.

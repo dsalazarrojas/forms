@@ -1,65 +1,50 @@
-thinking
-We have designed the senior-housing-request-form to support the needs of seniors and their caregivers in seeking housing solutions. This form will guide you through the essential information required to process a senior housing request. The form consists of multiple fields categorized into sections for a more organized and efficient completion process. Please ensure that you complete this form accurately and thoroughly to enable us to better understand your needs and provide the necessary support.
+# Senior Housing Request Form - Help Guide
 
-# senior-housing-request-form - Help Guide
 ## Purpose
-The senior-housing-request-form is designed to collect information from senior citizens and their caregivers to facilitate the process of finding suitable housing solutions.
+This form requests senior housing placement or information from a housing agency or senior living property. Seniors or their caregivers use it to describe their current housing situation and preferences, provide contact details, and identify the property they are interested in. The housing team uses the request to arrange a visit, schedule follow-ups, and coordinate with the property manager.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Provide your basic user information in the "User Info" section.
-2. Enter your contact information, including your preferred contact method (Email or Phone), in the "Contact Info" section.
-3. Describe your current housing situation in the "Housing Needs" section.
-4. Select your preferred type of housing in the "Housing Preference" section.
-5. Set a follow-up schedule and provide any additional comments if necessary in the "Follow Up" section.
-6. Enter the property manager's information in the "Property Manager" section.
-7. Finalize your application by agreeing to the user agreement terms and submitting the form.
+1. Enter your name and any relevant personal details in the User Info field.
+2. Select how you prefer to be contacted (Email, Phone, or both) in Contact Info.
+3. Describe your current housing situation in Housing Needs, and select your Housing Preference (Urban, Suburban, or Rural).
+4. Provide the property details: the Property Name, the property manager's name and contact details, and the Property Address.
+5. If you would like to tour the property, set a Property Visit Date and note your User Availability.
+6. Confirm the User Agreement by typing your name, then submit the form.
 
 ## Field-by-Field Explanation
+* **User Info** (`user_info`, text, optional): Enter your name and any relevant personal details for this request.
+* **Contact Info** (`contact_info`, select_multiple, optional): Select how you prefer to be contacted — by Email, Phone, or both.
+* **Housing Needs** (`housing_needs`, text, required): Describe your current housing situation and what you are looking for.
+* **Housing Preference** (`housing_preference`, select_one, required): Select the type of area you prefer for housing — Urban, Suburban, or Rural.
+* **User Comments** (`user_notes`, text, optional): Add any comments about your housing situation or this request.
+* **Property Name** (`property_name`, text, required): Name of the senior housing property you are requesting.
+* **Property Manager Name** (`property_manager_name`, text, required): Name of the property manager or owner.
+* **Property Email** (`property_email`, email, required): Email of the property or its main office.
+* **Property Phone** (`property_phone`, text, required): Phone number of the property.
+* **Property Address** (`property_address`, text, required): Street address of the property.
+* **Property Manager Email** (`property_manager_email`, email, required): Email of the property manager specifically.
+* **Property Manager Phone** (`property_manager_phone`, text, required): Phone number of the property manager.
+* **Property Manager Notes** (`property_manager_notes`, text, optional): Notes for the property manager, such as access or timing details.
+* **Property Visit Date** (`property_visit_date`, date, optional): Date you would like to visit the property.
+* **User Availability** (`user_availability`, select_one, required): When you are available for a follow-up call or visit — Morning, Afternoon, or Evening.
+* **Follow Up Status** (`follow_up_status`, select_one, required): Current status of the follow-up, set by the housing team (Scheduled, Rescheduled, or Missed).
+* **Next Follow Up Date** (`next_follow_up_date`, date, optional): Date of the next follow-up contact.
+* **Next Follow Up Time** (`next_follow_up_time`, time, optional): Time of the next follow-up contact.
+* **Follow Up Comments** (`follow_up_comments`, text, optional): Comments from the user or the housing team about the follow-up.
+* **User Agreement** (`user_agreement`, text, optional): Type your name to confirm you have read and agree to the terms of this request.
 
-* **User Info** (Required: False)
-    * This section is for providing your personal information to us. Please fill in your name and any other relevant details.
-* **Contact Info** (Required: False)
-    * You can choose to provide either your Email or Phone number for us to contact you.
-* **Housing Needs** (Required: True)
-    * Describe your current housing situation to help us better understand your needs.
-* **Housing Preference** (Required: True)
-    * Select your preferred type of housing, whether Urban, Suburban, or Rural.
-* **Follow Up** (Required: False)
-    * Set a follow-up schedule and provide any additional comments if necessary.
-* **Property Name** (Required: True)
-    * Enter the name of the property where you reside or would like to reside.
-* **Property Manager Name** (Required: True)
-    * Provide the name of the property manager or owner.
-* **Property Email** (Required: True)
-    * Enter the email of the property manager or owner.
-* **Property Phone** (Required: True)
-    * Enter the phone number of the property manager or owner.
-* **Property Address** (Required: True)
-    * Enter the address of the property where you reside or would like to reside.
-* **Property Manager Email** (Required: True)
-    * Enter the email of the property manager or owner.
-* **Property Manager Phone** (Required: True)
-    * Enter the phone number of the property manager or owner.
-* **Property Manager Notes** (Required: False)
-    * Add any additional comments or information for the property manager.
-* **Property Visit Date** (Required: False)
-    * Set a date for a potential property visit.
-* **Follow Up Plan** (Required: True)
-    * Select when you would like to be followed up on, whether True or False.
-* **User Availability** (Required: True)
-    * Select a time slot when you are available for follow-up, whether Morning, Afternoon, or Evening.
-* **Follow Up Status** (Required: True)
-    * Select the status of your follow-up, whether Scheduled, Rescheduled, or Missed.
-* **Next Follow Up Date** (Required: False)
-    * Set a date for the next follow-up.
-* **Next Follow Up Time** (Required: False)
-    * Set a time for the next follow-up.
-* **Follow Up Comments** (Required: False)
-    * Add any additional comments for the follow-up.
-* **Notes to User** (Required: False)
-    * Leave any additional notes for the user.
-* **User Agreement** (Required: False)
-    * Read and agree to the terms of the user agreement.
-```
+Note that all fields with an asterisk (\*) mark are required fields.
+
+## Before publishing
+* Be clear that this form helps match seniors with housing options, but it does not provide medical advice and does not guarantee placement — state what the requesting agency can and cannot do.
+* Keep personal and health-related information confidential: restrict who can view submissions and follow your organization's data-handling policy.
+* If you are submitting for a senior on someone else's behalf (for example, as a caregiver), make sure you have the senior's consent to share their details.
+* Make sure a human reviews urgent housing situations directly — a web form should not be the only route for time-sensitive needs.
+
+## Tips
+* Be accurate in Housing Needs and Housing Preference so the housing team can match you with the right option.
+* Double-check the property contact details (email and phone) so the manager can reach you.
+* Select a User Availability time that reflects when you can actually take a call or visit.
+* Contact the housing team directly if your situation is urgent or if you have questions about the process.

@@ -1,130 +1,145 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: hiring-procedure-checklist
+    title: Candidate Hiring Process Checklist
     pages:
     - id: 1
-      name: hiring_procedure_checklist
-      label: Hiring Procedure Checklist
-      hint: null
+      name: position_title
+      label: Position Being Filled
+      hint: The role this hiring process is about.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: requisition_id
+      label: Requisition Or Job ID
+      hint: Links this checklist to your recruitment system.
       type: text
       options: []
       required: false
-    - id: 2
-      name: candidate_interview
-      label: Candidate Interview
-      hint: null
-      type: select_one
-      options:
-      - phone
-      - email
-      - in-person
-      required: false
     - id: 3
-      name: background_checks
-      label: Background Checks
-      hint: Verify employment history, education, and personal references
-      type: select_multiple
-      options:
-      - Employment verification
-      - Education verification
-      - Personal reference check
-      required: false
+      name: hiring_manager
+      label: Hiring Manager Name
+      hint: Who owns the hiring decision for this role.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: reference_checks
-      label: Reference Checks
-      hint: null
-      type: select_multiple
-      options:
-      - Professional reference
-      - Personal reference
-      required: false
+      name: candidate_reference
+      label: Candidate Reference Code
+      hint: Identifier from your applicant-tracking system, preferred over storing names here.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: hiring_manager_approval
-      label: Hiring Manager Approval
-      hint: null
+      name: job_posted
+      label: Job Posting Completed
+      hint: Whether the role was advertised before screening began.
       type: select_one
       options:
-      - Approve
-      - Reject
+      - 'Yes'
+      - 'No'
+      - Not applicable, internal move
       required: false
     - id: 6
-      name: candidate_offer
-      label: Candidate Offer
-      hint: null
-      type: select_one
+      name: screening_steps
+      label: Screening Steps Completed
+      hint: Check each stage this candidate actually completed.
+      type: select_multiple
       options:
-      - Accept
-      - Decline
+      - Resume review
+      - Phone screen
+      - Skills assessment
+      - Panel interviews
+      - Work sample or task
       required: false
     - id: 7
-      name: candidate_start_date
-      label: Candidate Start Date
-      hint: null
-      type: date
-      options: []
+      name: interview_format
+      label: Interview Format Used
+      hint: How the interview round was conducted.
+      type: select_one
+      options:
+      - In person
+      - Video call
+      - Phone
+      - Mixed formats
       required: false
     - id: 8
-      name: candidate_end_date
-      label: Candidate End Date
-      hint: null
+      name: references_status
+      label: Reference Check Status
+      hint: Whether requested references were contacted and documented.
+      type: select_one
+      options:
+      - All requested references completed
+      - Partially completed
+      - Not required for this role
+      required: false
+    - id: 9
+      name: background_check_status
+      label: Background Check Status
+      hint: Initiate only where lawful and after required consent per your counsel's guidance.
+      type: select_one
+      options:
+      - Initiated
+      - Cleared
+      - Pending results
+      - Not applicable
+      required: false
+    - id: 10
+      name: offer_extended
+      label: Offer Extended
+      hint: Whether an offer was made to the candidate.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Pending internal approval
+      required: false
+    - id: 11
+      name: offer_response
+      label: Candidate Response
+      hint: How the candidate answered the offer.
+      type: select_one
+      options:
+      - Accepted
+      - Declined
+      - Awaiting response
+      required: false
+    - id: 12
+      name: start_date
+      label: Agreed Start Date
+      hint: The confirmed first day, once an offer is accepted.
       type: date
       options: []
       required: false
-    - id: 9
-      name: hiring_manager_comments
-      label: Hiring Manager Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: assistant_comments
-      label: Assistant Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: candidate_comments
-      label: Candidate Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: hiring_decision
-      label: Hiring Decision
-      hint: null
+    - id: 13
+      name: onboarding_initiated
+      label: Onboarding Initiated
+      hint: Whether pre-start paperwork and setup have begun.
       type: select_one
       options:
-      - Hire
-      - Decline
-      required: false
-    - id: 13
-      name: assistant_hiring_manager_comments
-      label: Assistant Hiring Manager Comments
-      hint: null
-      type: note
-      options: []
+      - 'Yes'
+      - 'No'
+      - Pending start date
       required: false
     - id: 14
-      name: assistant_hiring_decision
-      label: Assistant Hiring Decision
-      hint: null
-      type: select_one
-      options:
-      - Hire
-      - Decline
+      name: decision_notes
+      label: Decision Notes
+      hint: Short job-related rationale tied to your scoring criteria.
+      type: text
+      options: []
       required: false
+    - id: 15
+      name: completed_by
+      label: Checklist Completed By
+      hint: Who finalized this record.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: completion_date
+      label: Completion Date
+      hint: When the checklist was closed out.
+      type: date
+      options: []
+      required: true

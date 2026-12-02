@@ -1,84 +1,137 @@
 inputSchema:
   type: object
   properties:
-    title: Receiving CheckList
+    title: Receiving Checklist
     pages:
     - id: 1
-      name: job_number
-      label: Job Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: delivery_company
-      label: Delivery Company
-      hint: null
+      name: receiver_name
+      label: Receiver Name
+      hint: Enter the name of the person receiving the vehicle.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: job_number
+      label: Job Number
+      hint: Enter the job number assigned to this vehicle delivery.
+      type: number
+      options: []
+      required: true
     - id: 3
+      name: delivery_company
+      label: Delivery Company
+      hint: Enter the name of the company that delivered the vehicle.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: vehicle_type
       label: Vehicle Type
-      hint: null
+      hint: Select the type of vehicle being received.
       type: select_one
       options:
       - Truck
       - Car
+      - Van
       - Motorcycle
-      required: false
-    - id: 4
+      - Other
+      required: true
+    - id: 5
       name: delivery_date
       label: Delivery Date
-      hint: null
+      hint: Select the date the vehicle was delivered.
       type: date
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 6
+      name: headlights
+      label: Headlights
+      hint: Check whether the headlights are working.
+      type: select_one
+      options:
+      - Working
+      - Not Working
+      required: true
+    - id: 7
       name: side_lights
       label: Side Lights
-      hint: null
-      type: select_multiple
+      hint: Check whether the side lights are working.
+      type: select_one
       options:
       - Working
       - Not Working
-      required: false
-    - id: 6
-      name: fog_lights
-      label: Fog Lights
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 8
+      name: brake_lights
+      label: Brake Lights
+      hint: Check whether the brake lights are working.
+      type: select_one
       options:
       - Working
       - Not Working
-      required: false
-    - id: 7
+      required: true
+    - id: 9
+      name: indicators
+      label: Turn Indicators
+      hint: Check whether the turn indicators are working.
+      type: select_one
+      options:
+      - Working
+      - Not Working
+      required: true
+    - id: 10
       name: main_beam
       label: Main Beam
-      hint: null
-      type: select_multiple
+      hint: Check whether the main beam headlights are working.
+      type: select_one
       options:
       - Working
       - Not Working
+      required: true
+    - id: 11
+      name: fog_lights
+      label: Fog Lights
+      hint: Check whether the fog lights are working, if the vehicle is fitted with them.
+      type: select_one
+      options:
+      - Working
+      - Not Working
+      - Not Fitted
       required: false
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: job_number
-      label: Job Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: delivery_company
-      label: Delivery Company
-      hint: null
+    - id: 12
+      name: tire_condition
+      label: Tire Condition
+      hint: Inspect the tires and select the option that best matches their condition.
+      type: select_one
+      options:
+      - Good
+      - Worn
+      - Damaged
+      required: true
+    - id: 13
+      name: exterior_damage
+      label: Exterior Damage
+      hint: Note whether the vehicle body shows any damage on arrival.
+      type: select_one
+      options:
+      - None
+      - Minor
+      - Major
+      required: true
+    - id: 14
+      name: overall_condition
+      label: Overall Vehicle Condition
+      hint: Select an overall rating for the vehicle as received.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 15
+      name: receiving_notes
+      label: Receiving Notes
+      hint: Record any damage, missing items, or issues found while receiving the vehicle.
       type: text
       options: []
       required: false

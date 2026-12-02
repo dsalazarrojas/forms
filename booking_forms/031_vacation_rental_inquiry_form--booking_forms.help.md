@@ -1,29 +1,28 @@
-# vacation rental inquiry form - Help Guide
+# Vacation Rental Inquiry Form — Help Guide
 
 ## Purpose
-This form is designed for guests to submit their inquiries for vacation rentals. It collects information about the guest, their contact details, travel dates, accommodation preferences, and any additional inquiries they may have.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form lets prospective guests inquire about availability, rates, and suitability of a vacation rental property. It is used by travelers comparing houses, apartments, cabins, or villas who want to check dates, guest capacity, and amenities before booking. The host or manager uses the inquiry to reply with availability, pricing, and next steps.
 
-1. Provide your guest information, including any relevant details about yourself.
-2. Enter your contact information, including phone number and email.
-3. Choose your preferred check-in and check-out dates for the inquiry.
-4. Select your desired stay length (short, long, or flexible).
-5. Choose the type of accommodation you are interested in (house, apartment, or other).
-6. If you have a preferred arrival time, select it from the options.
-7. Enter any additional messages or questions you have about the rental.
+## How to Complete This Form
+
+1. Enter your full name, email address, and an optional phone number so the host can reply with availability and rates.
+2. Select your check-in and check-out dates, number of guests, preferred accommodation type, and budget range.
+3. Add an estimated arrival time and any questions about amenities, pet policy, or accessibility, then submit and watch for a reply.
 
 ## Field-by-Field Explanation
-* **Guest Info** (`guest_info`, text, optional): Enter your name and any other relevant details about yourself.
-* **Contact** (`contact`, number, optional): Enter your phone number or other contact information.
-* **Date Inquiry** (`date_inquiry`, date, optional): Choose your preferred check-in and check-out dates for the inquiry.
-* **Stay Length** (`stay_length`, select_one, optional): Select how long you plan to stay (short, long, or flexible).
-* **Accommodation Type** (`accommodation_type`, select_multiple, optional): Choose the type of accommodation you are interested in (house, apartment, or other).
-* **Arrival Time** (`arrival_time`, time, optional): Select your preferred arrival time if applicable.
-* **Inquiry Message** (`inquiry_message`, text, optional): Enter any additional messages or questions you have about the rental.
 
-## Tips
-* Make sure to fill out all required fields to ensure your inquiry is complete and accurate.
-* If you have any specific requests or requirements, such as a preferred accommodation type, make sure to include them in the inquiry message.
-* If you have any questions or need further clarification, do not hesitate to contact us.
+* **Full Name** (`guest_name`, text, required): Name for the inquiry and reply.
+* **Email Address** (`email`, email, required): Where availability and rate information will be sent.
+* **Phone Number** (`phone`, text, optional): For faster follow-up if you prefer a call or text.
+* **Check-In Date** (`check_in_date`, date, required): Planned arrival date.
+* **Check-Out Date** (`check_out_date`, date, required): Planned departure date.
+* **Number of Guests** (`number_of_guests`, number, required): Total guests including children.
+* **Preferred Accommodation Type** (`accommodation_type`, select_one, optional): House, apartment, cabin, villa, or no preference.
+* **Budget Range Per Night** (`budget_range`, select_one, optional): Helps the host suggest suitable options.
+* **Estimated Arrival Time** (`arrival_time`, time, optional): Approximate arrival window.
+* **Message or Questions** (`inquiry_message`, text, optional): Space for amenity, policy, or accessibility questions.
+
+## Before Publishing
+
+Make clear that an inquiry does not hold the property — state whether a deposit or signed agreement is needed to confirm a booking and how long a quote remains valid. Publish accurate occupancy limits, pet and smoking policies, cancellation terms, and any local lodging-tax or registration disclosures that apply to short-term rentals in your jurisdiction. Do not collect payment details in this inquiry form; send a secure payment link or invoice only after you have confirmed availability. Keep response times prompt and let inquirers know when to expect a reply.

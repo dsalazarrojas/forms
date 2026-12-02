@@ -1,83 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: football_survey
+    title: Football Game Day Fan Experience Survey
     pages:
     - id: 1
       name: football_survey_page_1
-      label: introduction
-      hint: null
+      label: Welcome — About This Survey
+      hint: Read this overview before you start. No response needed on this page.
       type: note
       options: []
       required: false
     - id: 2
       name: football_game_experience
-      label: what_was_your_experience_at_the_football_game
-      hint: null
+      label: How Would You Describe Your Overall Game Day Experience?
+      hint: In a few sentences, tell us what stood out — atmosphere, crowd, entertainment, or anything else.
       type: text
       options: []
       required: false
     - id: 3
       name: team_performance
-      label: how_did_the_home_team_perform
-      hint: null
+      label: How Would You Rate the Home Team's Performance?
+      hint: Choose the one answer that best matches your view of the game.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Did Not Watch Closely
       required: false
     - id: 4
       name: player_performance
-      label: how_did_the_away_team_perform
-      hint: null
+      label: How Would You Rate the Away Team's Performance?
+      hint: Choose the one answer that best matches your view of the game.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Did Not Watch Closely
       required: false
     - id: 5
       name: food_and_drink
-      label: what_was_the_quality_of_the_food_and_drinks
-      hint: null
+      label: How Would You Rate the Food and Drink Options?
+      hint: Select all that apply to your visit to the concessions.
       type: select_multiple
       options:
-      - Good
-      - Poor
+      - Wide variety available
+      - Good value for money
+      - Fresh and well prepared
+      - Long wait times
+      - Limited healthy options
       required: false
     - id: 6
       name: staff
-      label: how_well_was_the_staff_attending_to_your_needs
-      hint: null
+      label: How Helpful and Attentive Was the Event Staff?
+      hint: Select all that describe your interactions with ushers, security, and concessions staff.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Friendly and welcoming
+      - Gave clear directions
+      - Responded quickly when asked for help
+      - Hard to find or reach
+      - Seemed understaffed
       required: false
     - id: 7
       name: stadium
-      label: what_was_your_experience_of_the_stadium
-      hint: null
+      label: What Did You Think of the Stadium Facilities?
+      hint: Comment on seating, cleanliness, restrooms, signage, or accessibility.
       type: text
       options: []
       required: false
     - id: 8
       name: score
-      label: what_do_you_think_of_the_game
-      hint: null
+      label: Overall Game Day Rating (1–10)
+      hint: Enter a number from 1 (very poor) to 10 (outstanding) for your full day.
       type: number
       options: []
       required: false
     - id: 9
       name: email
-      label: email
-      hint: enter_your_email
+      label: Email Address for Follow-Up
+      hint: Optional. Provide your email if you want updates on future games or survey results.
       type: email
       options: []
       required: false
     - id: 10
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number (Optional)
+      hint: Optional. Only needed if you prefer a phone follow-up about your feedback.
       type: text
       options: []
       required: false

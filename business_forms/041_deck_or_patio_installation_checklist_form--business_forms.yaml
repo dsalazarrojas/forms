@@ -6,67 +6,77 @@ inputSchema:
     - id: 1
       name: site_survey
       label: Site survey
-      hint: null
+      hint: Complete the site survey before any other work begins and record the findings.
       type: note
       options: []
       required: false
     - id: 2
       name: design
-      label: Design
-      hint: null
-      type: text
-      options: []
+      label: Design approval status
+      hint: Choose the current status of the design review. Installation should not start until the design is approved.
+      type: select_one
+      options:
+      - Approved
+      - Pending changes
+      - Rejected
       required: true
     - id: 3
       name: permit
-      label: Permit
-      hint: null
-      type: text
-      options: []
+      label: Building permit status
+      hint: Select whether a permit was needed and where it stands. Keep the permit number and approval letter with the job file.
+      type: select_one
+      options:
+      - Not required
+      - Applied
+      - Pending
+      - Approved
       required: true
     - id: 4
       name: inspection
-      label: Inspection
-      hint: null
+      label: Site inspection result
+      hint: Select the result of the pre-installation site inspection.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Passed
+      - Needs correction
+      - Not yet scheduled
+      required: true
     - id: 5
       name: deck_details
-      label: Deck details
-      hint: null
+      label: Project description
+      hint: Describe the project, for example "12 x 16 ft pressure-treated deck with stairs and railing."
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: deck_design
-      label: Deck design
-      hint: null
-      type: select_multiple
+      label: Deck design type
+      hint: Choose the design that best matches the project.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Single level
+      - Multi level
+      - Covered patio
+      - Freestanding
+      required: true
     - id: 7
       name: materials
-      label: Materials
-      hint: null
+      label: Materials confirmed on site
+      hint: List the materials that arrived and were checked on site, such as lumber, concrete, fasteners, and railings.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: measurements
-      label: Measurements
-      hint: null
-      type: time
+      label: Final measurements
+      hint: Record the final on-site measurements in feet and inches, for example "12 ft x 16 ft, 8 ft height."
+      type: text
       options: []
       required: true
     - id: 9
       name: installation
-      label: Installation
-      hint: null
+      label: Installation complete
+      hint: Confirm whether the deck or patio installation has been completed.
       type: select_one
       options:
       - 'Yes'
@@ -74,79 +84,85 @@ inputSchema:
       required: true
     - id: 10
       name: inspection_checklist
-      label: Inspection checklist
-      hint: null
+      label: Inspection items completed
+      hint: Mark every item that passed the install inspection. Only mark items that are fully finished.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Ledger board secured
+      - Guardrails installed
+      - Decking fastened
+      - Drainage in place
+      - Slip-resistant finish applied
+      required: true
     - id: 11
       name: final_inspection
-      label: Final inspection
-      hint: null
+      label: Final inspection result
+      hint: Select the result of the final inspection that closes out the project.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Passed
+      - Needs correction
+      - Pending
+      required: true
     - id: 12
       name: completion_date
       label: Completion date
-      hint: null
+      hint: Enter the date the installation work was finished.
       type: date
       options: []
       required: true
     - id: 13
       name: completion_time
       label: Completion time
-      hint: null
+      hint: Enter the time the crew finished on the completion date.
       type: time
       options: []
       required: true
     - id: 14
       name: total_cost
       label: Total cost
-      hint: null
+      hint: Enter the total project cost in dollars, including materials, labor, and permit fees.
       type: number
       options: []
       required: false
     - id: 15
       name: payment_terms
       label: Payment terms
-      hint: null
+      hint: State the agreed payment terms, such as deposit amount and balance due on completion.
       type: text
       options: []
       required: false
     - id: 16
       name: payment_status
       label: Payment status
-      hint: null
+      hint: Select how much of the invoice has been paid so far.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Unpaid
+      - Partial payment
+      - Paid in full
+      required: true
     - id: 17
       name: warranty_period
       label: Warranty period
-      hint: null
+      hint: Enter the warranty term that applies, for example "5 years labor and materials."
       type: text
       options: []
       required: false
     - id: 18
       name: warranty_status
       label: Warranty status
-      hint: null
+      hint: Select the current state of the warranty coverage for this installation.
       type: select_one
       options:
       - Active
-      - Inactive
+      - Expired
+      - Not applicable
       required: false
     - id: 19
       name: comments
       label: Comments
-      hint: null
+      hint: Add any notes for the crew or office, such as follow-up work or site conditions.
       type: text
       options: []
       required: false

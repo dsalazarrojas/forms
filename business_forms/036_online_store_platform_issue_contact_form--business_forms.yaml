@@ -1,138 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: online_store_platform_issue_contact_form
+    title: Online Store Platform Issue Report Form
     pages:
     - id: 1
-      name: issue_description
-      label: Issue Description
-      hint: Please enter a detailed description of your issue
+      name: reporter_name
+      label: Your Name
+      hint: Full name of the person reporting the issue
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: issue_category
-      label: Issue Category
-      hint: null
-      type: select_multiple
-      options:
-      - Product Issues
-      - Account Issues
-      - Payment Issues
-      required: false
+      name: email
+      label: Email Address
+      hint: Best email for follow-up about this issue
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: issue_details
-      label: Issue Details
-      hint: null
+      name: store_url
+      label: Store URL
+      hint: Web address of the store where the issue occurred
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_info
-      label: Contact Information
-      hint: Provide your contact email or phone number
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: issue_screenshot
-      label: Issue Screenshot
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: issue_attachment
-      label: Issue Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: issue_video
-      label: Issue Video
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: issue_audio
-      label: Issue Audio
-      hint: Please provide audio file
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: issue_location
-      label: Issue Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: issue_device
-      label: Issue Device
-      hint: null
+      name: issue_category
+      label: Issue Category
+      hint: Select the area that best fits your issue
       type: select_one
       options:
-      - Mobile
-      - Desktop
+      - Product or catalogue issue
+      - Account or login issue
+      - Payment or checkout issue
+      - Order or fulfilment issue
+      - Performance or error
+      - Other
+      required: true
+    - id: 5
+      name: issue_description
+      label: Issue Description
+      hint: Describe what happened, what you expected, and steps to reproduce
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: severity
+      label: Severity
+      hint: How much this issue affects your use of the store
+      type: select_one
+      options:
+      - Low — cosmetic or minor inconvenience
+      - Medium — workaround available
+      - High — major feature unusable
+      - Critical — store down or payments blocked
+      required: true
+    - id: 7
+      name: issue_device
+      label: Device
+      hint: Device you were using when the issue occurred
+      type: select_one
+      options:
+      - Mobile phone
       - Tablet
+      - Desktop or laptop
       required: false
-    - id: 12
+    - id: 8
       name: issue_browser
-      label: Issue Browser
-      hint: null
+      label: Browser
+      hint: Browser you were using, if applicable
       type: select_one
       options:
       - Chrome
       - Firefox
       - Safari
+      - Edge
+      - Other
       required: false
-    - id: 13
+    - id: 9
       name: issue_os
-      label: Issue OS
-      hint: null
+      label: Operating System
+      hint: Operating system on the device
       type: select_one
       options:
       - Windows
       - macOS
       - Linux
-      required: false
-    - id: 14
-      name: issue_version
-      label: Issue Version
-      hint: null
-      type: select_one
-      options:
-      - v8.0
-      - v9.1
-      - v10.0
-      required: false
-    - id: 15
-      name: issue_platform
-      label: Issue Platform
-      hint: null
-      type: select_one
-      options:
       - Android
       - iOS
-      - Web
+      - Other
       required: false
-    - id: 16
+    - id: 10
+      name: issue_platform
+      label: Platform
+      hint: Where you experienced the issue
+      type: select_one
+      options:
+      - Website
+      - Mobile app (Android)
+      - Mobile app (iOS)
+      required: false
+    - id: 11
       name: issue_language
-      label: Issue Language
-      hint: null
+      label: Display Language
+      hint: Language the store was displaying when the issue occurred
       type: select_one
       options:
       - English
       - Spanish
       - French
+      - German
+      - Other
+      required: false
+    - id: 12
+      name: steps_to_reproduce
+      label: Steps to Reproduce
+      hint: Numbered steps someone else can follow to see the same issue
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: screenshot_reference
+      label: Screenshot or File Reference
+      hint: If you have a screenshot or recording, note how you shared it (ticket link, attachment name)
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How should support follow up with you?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - In-app message
       required: false

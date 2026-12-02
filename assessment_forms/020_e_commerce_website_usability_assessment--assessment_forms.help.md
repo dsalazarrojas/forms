@@ -1,39 +1,32 @@
 # E-Commerce Website Usability Assessment - Help Guide
+
 ## Purpose
-The E-Commerce Website Usability Assessment form is designed to help you provide feedback on your experience with an e-commerce website. This form will guide you through a series of questions that will help us understand your thoughts on the usability of the website, including various aspects such as navigation, design, search, payment process, and more.
+
+This assessment gathers feedback on how easy and pleasant an online store is to use. It is completed by customers or test shoppers after browsing, searching, and purchasing (or trying to purchase) on the site. Responses cover navigation, design, product information, checkout, payment, shipping, and returns, helping the store identify friction points and prioritize improvements.
 
 ## How To Complete This Form
-To complete this form, please go through each section below and answer the questions according to your experience. For most questions, you will be presented with a scale from Very Good to Very Poor. Please select the option that best describes your experience.
+
+1. Read the introductory note and optionally enter your email and the device you used.
+2. Rate each area — navigation, design, search, product information, cart and checkout, payment, shipping, and returns — on a scale from Very Poor to Very Good based on your recent visit.
+3. Give an overall usability rating, note which area was most frustrating if any, and add specific suggestions for improvement. Then submit.
 
 ## Field-by-Field Explanation
 
-* **User Experience** (`user_experience`, select_multiple, not required): This question asks about your overall experience with the website, including how easy it was to navigate and find what you were looking for.
-* **Navigation** (`navigation`, select_multiple, not required): This question assesses how easy or difficult it was to navigate the website, including finding what you needed.
-* **Website Design** (`website_design`, select_one, not required): This question asks about the visual appeal and overall design of the website, including how well it looks and feels.
-* **Search** (`search`, select_one, not required): This question evaluates how easy or difficult it was to find specific products or information on the website.
-* **Contact Us** (`contact_us`, select_multiple, not required): This question assesses how easy or difficult it was to contact the website's customer support or get help.
-* **Accessibility** (`accessibility`, select_one, not required): This question asks about the website's accessibility, including how well it works for users with disabilities.
-* **Overall Satisfaction** (`overall_satisfaction`, select_one, required): This question asks about your overall satisfaction with the website, on a scale from Very Good to Very Poor.
-* **Mobile Experience** (`mobile_experience`, select_one, not required): This question evaluates how well the website performs on a mobile device, including how easy or difficult it was to use.
-* **Tablet Experience** (`tablet_experience`, select_one, not required): This question assesses how well the website performs on a tablet device, including how easy or difficult it was to use.
-* **Desktop Experience** (`desktop_experience`, select_one, not required): This question evaluates how well the website performs on a desktop computer, including how easy or difficult it was to use.
-* **Cart and Checkout** (`cart_and_checkout`, select_multiple, not required): This question assesses how easy or difficult it was to navigate the checkout process and complete a purchase.
-* **Payment Process** (`payment_process`, select_multiple, not required): This question asks about the ease or difficulty of the payment process, including payment methods and processing speed.
-* **Product Info** (`product_info`, select_one, not required): This question evaluates how well the website provides information about products, including product details and product reviews.
-* **Shipping** (`shipping`, select_one, not required): This question asks about the shipping process, including delivery speed and reliability.
-* **Returns** (`returns`, select_multiple, not required): This question assesses how easy or difficult it was to return products, including the return policy and process.
-* **Overall Usability** (`overall_usability`, select_one, not required): This question asks about the overall usability of the website, including how easy or difficult it was to use.
-* **Mobile Usability** (`mobile_usability`, select_one, not required): This question evaluates how well the website performs on a mobile device, including how easy or difficult it was to use.
-* **Tablet Usability** (`tablet_usability`, select_one, not required): This question assesses how well the website performs on a tablet device, including how easy or difficult it was to use.
-* **Cart Usability** (`cart_usability`, select_multiple, not required): This question assesses how easy or difficult it was to navigate the cart and checkout process.
-* **Payment Usability** (`payment_usability`, select_multiple, not required): This question asks about the ease or difficulty of the payment process, including payment methods and processing speed.
-* **Product Usability** (`product_usability`, select_multiple, not required): This question evaluates how well the website provides information about products, including product details and product reviews.
-* **Shipping Usability** (`shipping_usability`, select_multiple, not required): This question asks about the shipping process, including delivery speed and reliability.
-* **Returns Usability** (`returns_usability`, select_multiple, not required): This question assesses how easy or difficult it was to return products, including the return policy and process.
-* **Overall Satisfaction** (`overall_satisfaction`, select_one, required): This question asks about your overall satisfaction with the website, on a scale from Very Good to Very Poor.
+* **About This Assessment** (note): Explains that answers will be used to improve the store's usability.
+* **Your Email** (email, optional): For follow-up questions about your feedback.
+* **Device You Used Most Recently** (select one, optional): The device for your last visit.
+* **How easy was it to navigate the site?** (select one, required): Navigation clarity and findability.
+* **How would you rate the website design and visual appeal?** (select one, optional): Visual design and layout.
+* **How easy was it to find products using search?** (select one, optional): Search accuracy and ease.
+* **How clear and helpful was the product information?** (select one, optional): Descriptions, images, and reviews.
+* **How easy was the cart and checkout process?** (select one, optional): Adding to cart and completing purchase.
+* **How smooth was the payment process?** (select one, optional): Payment options and processing.
+* **How satisfied were you with shipping information and options?** (select one, optional): Shipping costs, timing, and choices.
+* **How easy was it to understand the returns process?** (select one, optional): Return policy clarity.
+* **Overall, how usable was the website?** (select one, required): Your overall impression.
+* **Which area was most frustrating, if any?** (select one, optional): The biggest pain point, or None.
+* **What would most improve your experience?** (text, optional): Open suggestions.
 
-## Tips
+## Before publishing
 
-* Please answer each question honestly and to the best of your ability.
-* If you're unsure about a particular question, please select the option that best describes your experience.
-* This form is designed to help us improve the website, so your feedback is greatly appreciated!
+Results reflect subjective shopper impressions at a point in time, not an accessibility audit, security review, or guaranteed measure of conversion. Do not claim that high scores mean the site meets WCAG, PCI DSS, or any other compliance standard without a separate expert review. Explain whether responses are anonymous, who will see them, and whether email addresses will be used for follow-up. If you test with a preview or staging site, make clear the timeframe and that the live experience may differ. Keep individual feedback confidential and avoid publishing identifiable comments without permission.

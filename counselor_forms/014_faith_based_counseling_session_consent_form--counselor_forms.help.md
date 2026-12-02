@@ -1,36 +1,37 @@
-# Faith-Based Counseling Session Consent Form - Help Guide
-## Purpose
+# Faith-Based Counseling Session Consent Form — Help Guide
 
-This form is for collecting information about faith-based counseling sessions between counselors and clients. It is essential to ensure that both parties are aware of the session details, which helps in the counseling process.
+## Purpose
+This form records consent for a faith-based counseling session between a counselor and a client, including the session details and the client's acknowledgment of confidentiality and participation. The counselor and client complete it before the first session. It documents the client's agreement to participate in pastoral counseling, which is not a substitute for licensed medical or mental-health care.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Please fill in your name as the counselor.
-2. Enter your email address for contact purposes.
-3. Provide your phone number for easy communication.
-4. Enter the client's name.
-5. Enter the client's email address for contact purposes.
-6. Enter the client's phone number for easy communication.
-7. Select the date of the counseling session.
-8. Choose the time of the session.
-9. Indicate the duration of the session.
+- Enter the client's full name, email, and optional phone number.
+- Enter the counselor's name and the date, time, and expected duration of the session.
+- Choose the type of session being scheduled.
+- Confirm that you understand how confidentiality works and its limits.
+- Choose whether you consent to participate.
+- Type the client's full name as a signature and enter today's date.
 
 ## Field-by-Field Explanation
-
-* **Counselor Name** (`counselor_name`, text, required): Enter your name as the counselor who will be conducting the session.
-* **Email** (`email`, email, required): Enter your email address to ensure we can contact you about the session details and any follow-ups.
-* **Phone** (`phone`, text, required): Provide your phone number so we can easily contact you about the session.
-* **Client Name** (`client_name`, text, required): Enter the client's name to help us keep track of the session records.
-* **Email (Client's Email)** (`email`, email, required): Enter the client's email address for easy communication about the session.
-* **Phone (Client’s Phone)** (`phone`, text, required): Enter the client’s phone number for us to contact them about the session.
-* **Date** (`date`, date, required): Select the date when the counseling session will take place.
-* **Time** (`time`, time, required): Choose the time of the counseling session.
-* **Session Duration** (`session_duration`, text, required): Enter the expected duration of the session.
+- **Client Name** (`client_name`, text, required): Your full name.
+- **Client Email** (`client_email`, email, required): An email address for session confirmations and follow-ups.
+- **Client Phone** (`client_phone`, text, optional): A phone number where you can be reached.
+- **Counselor Name** (`counselor_name`, text, required): The name of the counselor conducting the session.
+- **Session Date** (`session_date`, date, required): The date of the counseling session.
+- **Session Time** (`session_time`, time, required): The time of the counseling session.
+- **Session Duration** (`session_duration`, text, required): The expected length of the session, for example 60 minutes.
+- **Session Type** (`session_type`, select_one, required): The kind of support being provided in this session.
+- **Confidentiality and Limits** (`confidentiality`, select_one, required): Your acknowledgment that confidentiality applies and that there are limits, such as when someone may be at risk of harm.
+- **Consent to Participate** (`consent`, select_one, required): Your decision to participate in the session.
+- **Signature** (`signature`, text, required): Type your full name as your signature.
+- **Signature Date** (`signature_date`, date, required): Today's date when the form is signed.
 
 ## Tips
+- Review the session date and time carefully before signing.
+- Ask the counselor any questions about confidentiality before you consent.
+- Keep a copy of the signed form for your records.
 
-- Please ensure that all fields are filled accurately to avoid any miscommunication or confusion.
-- If you have any questions or concerns, feel free to contact us for assistance.
-- Remember to review and verify the session details before proceeding with the counseling session.
+## Before publishing
+- Faith-based counseling may not be licensed psychotherapy; describe the nature of the service clearly so clients understand what it is and is not.
+- Confirm the stated limits of confidentiality (such as mandatory reporting of risk of harm) match your jurisdiction and your actual practice before publishing.
+- Do not present this form as medical or mental-health treatment; if a client needs clinical care, refer them to an appropriate licensed provider.
+- Have a supervisor or legal adviser review the consent wording before using the form.

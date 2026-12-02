@@ -15,74 +15,78 @@ inputSchema:
     title: Hair Spa Scalp Massage Consent Form
     pages:
     - id: 1
-      name: client_health_details
-      label: Client Health Details
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Your full name as it appears on the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: appointment_info
-      label: Appointment Info
-      hint: null
-      type: text
+      name: appointment_date
+      label: Appointment Date
+      hint: The date of the treatment.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: consent_signed
-      label: Signed Consent
-      hint: null
-      type: select_multiple
+      name: medical_procedure
+      label: Treatment
+      hint: Select the service you're receiving.
+      type: select_one
       options:
-      - Client understands and agrees to the terms and conditions of the service
-      - Client is aware of the risks and benefits of the service
-      - Client grants permission to perform the service
-      required: false
+      - Scalp Massage
+      - Hair Spa
+      - Hair Treatment
+      required: true
     - id: 4
       name: health_info
-      label: Health Info
-      hint: null
+      label: About Your Health
+      hint: Your answers below help your therapist check whether the treatment is suitable for you. This is not medical advice.
       type: note
       options: []
       required: false
     - id: 5
       name: medical_condition
       label: Medical Conditions
-      hint: null
+      hint: List any scalp conditions or health issues the therapist should know about. Write "None" if none.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: medications
       label: Medications
-      hint: null
+      hint: List any medications that could affect the treatment.
       type: text
       options: []
       required: false
     - id: 7
       name: allergies
       label: Allergies
-      hint: null
+      hint: List any allergies, especially to oils, fragrances, or hair products.
       type: text
       options: []
       required: false
     - id: 8
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
-      type: select_one
+      name: consent_signed
+      label: Consent Acknowledgment
+      hint: Tick each statement you agree to. The treatment cannot proceed until all three are confirmed.
+      type: select_multiple
       options:
-      - Scalp Massage
-      - Hair Spa
-      - Hair Treatment
-      required: false
+      - I understand and agree to the terms and conditions of the service
+      - I am aware of the risks and benefits of the treatment
+      - I give permission for the treatment to be performed
+      required: true
     - id: 9
       name: client_signature
       label: Client Signature
-      hint: null
-      type: select_one
-      options:
-      - Date
-      - Name
-      - Address
-      required: false
+      hint: Type your full name as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: consent_date
+      label: Consent Date
+      hint: The date you sign the form.
+      type: date
+      options: []
+      required: true

@@ -1,81 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: sedentary_behaviour_questionnaire
+    title: Sedentary Behaviour Questionnaire
     pages:
     - id: 1
-      name: sedentary_behaviour_questionnaire_questions
-      label: sedentary_behaviour_questionnaire_questions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: sedentary_behaviour_questionnaire_inactivity
-      label: sedentary_behaviour_questionnaire_inactivity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: sedentary_behaviour_questionnaire_frequency
-      label: sedentary_behaviour_questionnaire_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: sedentary_behaviour_questionnaire_duration
-      label: sedentary_behaviour_questionnaire_duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: sedentary_behaviour_questionnaire_days
-      label: sedentary_behaviour_questionnaire_days
-      hint: null
+      name: sitting_hours
+      label: How many hours per day do you spend sitting or lying down (excluding sleep)?
+      hint: Estimate your typical day, including screen time, commuting, and relaxing.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Less than 4 hours
+      - 4 to 7 hours
+      - 7 to 10 hours
+      - More than 10 hours
+      required: true
+    - id: 2
+      name: work_day_sitting
+      label: During your work or study day, how much of it do you spend sitting?
+      hint: Think about a typical work or school day.
+      type: select_one
+      options:
+      - Almost all day
+      - Most of the day
+      - About half the day
+      - Very little
+      required: true
+    - id: 3
+      name: sedentary_activities
+      label: Which of these do you usually do while sitting or lying down?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Watching TV
+      - Using a computer
+      - Reading
+      - Driving or commuting
+      - Using a phone or tablet
+      - Playing video games
+      required: true
+    - id: 4
+      name: break_frequency
+      label: How often do you take a break to stand up or move during long sitting periods?
+      hint: Choose the option that best describes your habit.
+      type: select_one
+      options:
+      - Every hour or more often
+      - About every 2 hours
+      - Rarely
+      - Never
+      required: true
+    - id: 5
+      name: activity_days
+      label: How many days per week do you do any physical activity (such as walking or sport)?
+      hint: Even a short walk counts.
+      type: select_one
+      options:
+      - 0 days
+      - 1 to 2 days
+      - 3 to 4 days
+      - 5 or more days
+      required: true
     - id: 6
-      name: sedentary_behaviour_questionnaire_days_of_week
-      label: sedentary_behaviour_questionnaire_days_of_week
-      hint: null
-      type: time
+      name: occupational_sitting
+      label: Work or study setting
+      hint: Describe your typical setting and how much of it involves sitting.
+      type: text
       options: []
       required: false
     - id: 7
-      name: sedentary_behaviour_questionnaire_days_of_week
-      label: sedentary_behaviour_questionnaire_days_of_week
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: sedentary_behaviour_questionnaire_comments
-      label: sedentary_behaviour_questionnaire_comments
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Anything else about your daily activity you would like to share.
       type: note
       options: []
       required: false
-    - id: 9
-      name: sedentary_behaviour_questionnaire_email
-      label: sedentary_behaviour_questionnaire_email
-      hint: null
+    - id: 8
+      name: email
+      label: Email
+      hint: Optional. Only if you would like to receive a summary of your answers.
       type: email
-      options: []
-      required: false
-    - id: 10
-      name: sedentary_behaviour_questionnaire_phone
-      label: sedentary_behaviour_questionnaire_phone
-      hint: null
-      type: text
       options: []
       required: false

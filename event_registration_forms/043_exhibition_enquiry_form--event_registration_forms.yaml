@@ -1,78 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: exhibition_enquiry_form
+    title: Exhibition Booking Enquiry Form
     pages:
     - id: 1
-      name: exhibition_enquiry_form_page_1
-      label: exhibition_enquiry_form_page_1_label
-      hint: null
+      name: contact_name
+      label: Your Name
+      hint: The person we should reply to about this enquiry.
       type: text
       options: []
       required: true
     - id: 2
-      name: exhibition_enquiry_form_page_1_exhibition_details
-      label: exhibition_enquiry_form_page_1_exhibition_details_label
-      hint: null
+      name: organisation
+      label: Organisation Or Collective
+      hint: Gallery, school, business, or group behind the exhibition, if there is one.
       type: text
       options: []
-      required: true
-    - id: 3
-      name: exhibition_enquiry_form_page_1_exhibition_type
-      label: exhibition_enquiry_form_page_1_exhibition_type_label
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false
+    - id: 3
+      name: email
+      label: Email Address
+      hint: We send our response and availability calendar to this address.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: exhibition_enquiry_form_page_1_exhibition_type_options
-      label: exhibition_enquiry_form_page_1_exhibition_type_options_label
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: phone
+      label: Phone Number
+      hint: Optional, useful if your dates are flexible and we want to talk options.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: exhibition_enquiry_form_page_1_sponsorship_type
-      label: exhibition_enquiry_form_page_1_sponsorship_type_label
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: exhibition_enquiry_form_page_1_sponsorship_type_options
-      label: exhibition_enquiry_form_page_1_sponsorship_type_options_label
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: exhibition_enquiry_form_page_1_event_details
-      label: exhibition_enquiry_form_page_1_event_details_label
-      hint: null
+      name: exhibition_title
+      label: Working Title
+      hint: The provisional name of your exhibition, even if it might change later.
       type: text
       options: []
       required: true
+    - id: 6
+      name: exhibition_type
+      label: Exhibition Type
+      hint: Pick the closest match so we route your enquiry to the right curator.
+      type: select_one
+      options:
+      - Art & Photography
+      - Trade & Industry
+      - Science & Discovery
+      - History & Heritage
+      - Community & Education
+      - Other
+      required: true
+    - id: 7
+      name: preferred_dates
+      label: Preferred Dates
+      hint: Roughly when you would like to exhibit, e.g. "early October for three weeks". Exact dates can be settled later.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: exhibition_enquiry_form_page_1_additional_notes
-      label: exhibition_enquiry_form_page_1_additional_notes_label
-      hint: null
+      name: space_requirements
+      label: Space Requirements
+      hint: Approximate floor area, wall count, plinths, screens, power, or anything else you need.
       type: text
       options: []
       required: false
     - id: 9
-      name: exhibition_enquiry_form_page_1_organizers
-      label: exhibition_enquiry_form_page_1_organizers_label
-      hint: null
-      type: select_multiple
+      name: sponsorship_interest
+      label: Sponsorship
+      hint: Tell us whether you are looking for sponsors or offering to sponsor the space yourself.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Seeking sponsorship
+      - Offering sponsorship
+      - Not applicable
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Notes And Portfolio Links
+      hint: Anything else about the show, including links to images or past exhibitions since this form does not accept file uploads.
+      type: text
+      options: []
       required: false

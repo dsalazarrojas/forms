@@ -1,26 +1,24 @@
-# global_project_needs_assessment - Help Guide
+# Global Project Needs Assessment - Help Guide
+
 ## Purpose
-The global_project_needs_assessment form is designed to gather information about a project's objectives, challenges, resource needs, project scope, project scope details, and business impact. This form is essential for project stakeholders to understand the project's needs and plan accordingly.
+This assessment captures what a proposed project needs before planning and budgeting begin: its objectives, expected challenges, resource requirements, scope, and an estimate of yearly business impact. Project managers and sponsors complete it when proposing work that will draw on shared or international resources, and the results go to the PMO or planning committee for prioritization. It gives reviewers a consistent picture of every candidate project before any commitment is made.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-* Click on the "Submit" button to start filling in the form.
-* Scroll through the form's pages and select the page you want to answer.
-* For each page, fill in the relevant fields with your answers.
-* Make sure to provide as much detail as possible for each field.
-* Once you have filled in all the required fields, click on the "Submit" button to save your answers.
+1. State the project's objectives in two or three sentences — this is the one required field.
+2. List the challenges or constraints you expect, such as budget limits, timelines, or skill gaps.
+3. Describe the people, equipment, budget, or materials the project needs.
+4. Summarize the scope (what is in and out), then list deliverables, milestones, and dependencies in the details field.
+5. Enter your estimate of annual business impact in local currency, positive for gains or savings, negative for expected losses.
+6. Review your answers for completeness before submitting to the planning committee.
 
 ## Field-by-Field Explanation
-* **Project Objectives** (Project Objectives, text, optional)
-	+ This field is where you should describe the project's objectives, goals, and objectives.
-* **Project Challenges** (Project Challenges, text, optional)
-	+ This field is where you can list the project's challenges, obstacles, or constraints.
-* **Resource Needs** (Resource Needs, text, optional)
-	+ This field is where you should describe the resources required to complete the project, such as personnel, equipment, or materials.
-* **Project Scope** (Project Scope, text, optional)
-	+ This field is where you should describe the project's scope, boundaries, and limitations.
-* **Project Scope Details** (Project Scope Details, text, optional)
-	+ This field is where you can provide more details about the project's scope, if needed.
-* **Business Impact** (Business Impact, number, optional)
-	+ This field is where you should estimate the potential business impact of the project, using a numerical value.
+
+* **Project Objectives** (`text`, required): What the project will achieve and why it matters to the business.
+* **Project Challenges** (`text`, optional): Expected obstacles or constraints, such as budget limits, tight timelines, or missing skills.
+* **Resource Needs** (`text`, optional): People, equipment, budget, or materials required, with rough quantities if known.
+* **Project Scope Summary** (`text`, optional): What is included in the project and what is explicitly out of bounds.
+* **Scope Details - Deliverables And Dependencies** (`text`, optional): Key deliverables, milestones, and dependencies on other teams or vendors.
+* **Estimated Annual Business Impact** (`number`, optional): Best estimate of yearly financial impact in local currency; positive for revenue gained or cost saved, negative for expected loss.
+
+## Before Publishing
+Agree on how impact estimates are entered before launch — specify the currency and whether figures should be net (gains minus costs) — so numbers from different regions are comparable; the form records self-reported estimates and does not validate them as forecasts. Make clear to submitters whether completed assessments feed directly into budget decisions or only into a shortlisting discussion, since that changes how conservative their impact figures tend to be. If certain fields matter for your stage gate (for example, resource needs), mark them required in your copy of the form rather than relying on follow-up emails.

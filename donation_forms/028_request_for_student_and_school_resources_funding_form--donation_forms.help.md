@@ -1,44 +1,35 @@
-# request_for_student_and_school_resources_funding_form - Help Guide
+# Student and School Resources Funding Request - Help Guide
+
 ## Purpose
-This form is designed to provide school administrators with a way to request financial support from the assigned user for student and school resources. Please use this form to provide accurate and clear information to help facilitate the processing of your request.
+
+This form lets school administrators, teachers, and parent-organization leaders request funding for classroom and school-wide resources from our donation program. Reviewers use it to understand who is asking, what the money or equipment will buy, and how urgent the need is. It collects your school's profile (enrollment, location, student-to-faculty ratio), the specific resources and funding type requested, and contact details for follow-up.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the school information and financial situation.
-2. Answer all the relevant fields accurately.
-3. Provide detailed notes if necessary.
+1. Describe your school: enrollment level, location, total students, and student-to-faculty ratio.
+2. Summarize your financial situation in a few sentences - what budget pressures make this request necessary?
+3. Select every **Area Needing Support** and choose the **Funding Type Requested** that would help most.
+4. Enter the **Amount Needed** in US dollars and list the exact resources it will purchase.
+5. Provide an official school email so reviewers can reach you, plus phone, address, and public website/social links if available.
+6. Submit the form. The Assigned User field is completed by program staff when your request is routed for review.
 
 ## Field-by-Field Explanation
-### School Enrollment
-* **School Enrollment** (`school_enrollment`, `text`, required: false): Enter the number of students enrolled in the school.
-* **Financial Situation** (`financial_situation`, `text`, required: false): Describe the school's current financial situation.
-* **School Resources** (`school_resources`, `text`, required: false): Specify the types of resources needed (e.g., textbooks, equipment, etc.).
-* **School Location** (`school_location`, `text`, required: false): Enter the school's location (city, state, country, etc.).
-* **Total Students** (`total_students`, `number`, required: false): Enter the total number of students.
-* **Student to Faculty Ratio** (`student_to_faculty_ratio`, `select_one`, required: false):
-	+ Yes: Select if the school has a high student-to-faculty ratio.
-	+ No: Select if the school does not have a high student-to-faculty ratio.
-* **Financial Support Needed** (`financial_support_needed`, `select_multiple`, required: false):
-	+ Yes: Select if financial support is needed for student resources.
-	+ No: Select if financial support is not needed.
-* **Financial Support Type** (`financial_support_type`, `select_one`, required: false):
-	+ Yes: Select if the school needs financial support for resources other than student resources.
-	+ No: Select if the school does not need financial support for resources other than student resources.
-* **Amount Needed** (`amount_needed`, `number`, required: false): Enter the exact amount of financial support needed.
-* **School Email** (`school_email`, `email`, required: false): Enter the school's email address.
-* **School Phone** (`school_phone`, `text`, required: false): Enter the school's phone number.
-* **School Address** (`school_address`, `note`, required: false): Enter the school's address.
-* **School Website** (`school_website`, `text`, required: false): Enter the school's website URL.
-* **School Facebook** (`school_facebook`, `text`, required: false): Enter the school's Facebook URL.
-* **School Twitter** (`school_twitter`, `text`, required: false): Enter the school's Twitter URL.
-* **School Instagram** (`school_instagram`, `text`, required: false): Enter the school's Instagram URL.
-* **School YouTube** (`school_youtube`, `text`, required: false): Enter the school's YouTube URL.
-* **School Other Social Media** (`school_other_social_media`, `text`, required: false): Enter the school's other social media URL.
-* **Assigned User** (`assigned_user`, `text`, required: false): Enter the name of the assigned user.
-* **Notes** (`notes`, `note`, required: false): Enter any additional notes or comments.
 
-## Tips
-* Please ensure that all fields are filled out accurately and thoroughly.
-* If you have any doubts or concerns, please contact the assigned user directly.
-* The assigned user will review and process your request as soon as possible.
+*   **School Enrollment** (text, optional): Your school's level, e.g. elementary, high, K-12.
+*   **Financial Situation** (text, optional): Short summary of current budget pressures.
+*   **School Resources Needed** (text, optional): The specific items or programs funding would cover.
+*   **School Location** (text, required): City and state of the school.
+*   **Total Students** (number, optional): Current enrollment count.
+*   **Student to Faculty Ratio** (select one, optional): Closest ratio range for your school.
+*   **Areas Needing Support** (select multiple, optional): All areas where funding is needed - technology, textbooks, supplies, repairs, transportation, extracurriculars, teacher training.
+*   **Funding Type Requested** (select one, required): One-time grant, recurring sponsorship, equipment donation, matching funds, or emergency fund.
+*   **Amount Needed** (number, required): Total dollars requested.
+*   **School Email** (email, required): Where the response is sent.
+*   **School Phone / School Address** (text, optional): Main office contact details.
+*   **School Website and social media fields** (text, optional): Public links that help reviewers verify your school.
+*   **Assigned User** (text): Staff use only - leave blank.
+*   **Additional Notes** (note, optional): Anything else reviewers should know.
+
+## Before publishing
+
+Submitting this form is a request, not a guarantee of funding; decisions depend on program capacity and eligibility screening. Do not include individually identifiable student information (names, grades, records) in any free-text field - describe needs at the school level only. Before going live, confirm which school types and regions are eligible, and update the Assigned User routing to match your actual review team.

@@ -1,86 +1,101 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: eye_prescription_form
+    title: Eye Prescription Appointment Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: patient_name
+      label: Patient Full Name
+      hint: Enter your full name as it should appear on the appointment
       type: text
       options: []
       required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to identify your record and verify age
+      type: date
       options: []
       required: true
     - id: 3
-      name: prescription_info
-      label: Prescription Info
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you to confirm the appointment
       type: text
       options: []
       required: true
     - id: 4
-      name: medication_info
-      label: Medication Info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where to send confirmation and preparation instructions
+      type: email
       options: []
       required: true
     - id: 5
-      name: medical_history_2
-      label: Medical History 2
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: When you would like to be seen
+      type: date
       options: []
       required: true
     - id: 6
-      name: prophets
-      label: Prophets
-      hint: null
-      type: text
-      options: []
+      name: preferred_time
+      label: Preferred Time
+      hint: Choose the time window that works for you
+      type: select_one
+      options:
+      - Morning (8 AM - 12 PM)
+      - Afternoon (12 PM - 5 PM)
+      - Evening (5 PM - 7 PM)
       required: true
     - id: 7
-      name: prescription_info_2
-      label: Prescription Info 2
-      hint: null
-      type: text
-      options: []
+      name: visit_reason
+      label: Reason for Visit
+      hint: Select the main reason for this appointment
+      type: select_one
+      options:
+      - New Prescription / Eye Exam
+      - Prescription Renewal
+      - Contact Lens Fitting
+      - Follow-Up Visit
+      - Other
       required: true
     - id: 8
-      name: patient_info_2
-      label: Patient Info 2
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: current_glasses_or_contacts
+      label: Do you currently wear glasses or contact lenses?
+      hint: Helps the provider prepare the right exam
+      type: select_one
+      options:
+      - Glasses Only
+      - Contact Lenses Only
+      - Both
+      - Neither
+      required: false
     - id: 9
-      name: medical_history_3
-      label: Medical History 3
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List any medications you take, including eye drops, or write None
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: question
-      label: Patient Question
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: Eye-related or medication allergies, or write None
       type: text
       options: []
-      required: true
+      required: false
+    - id: 11
+      name: vision_concerns
+      label: Vision Concerns or Symptoms
+      hint: Describe any changes, discomfort, or specific questions for the provider
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: insurance_info
+      label: Vision Insurance (Optional)
+      hint: Plan name or member ID if you would like benefits checked in advance
+      type: text
+      options: []
+      required: false

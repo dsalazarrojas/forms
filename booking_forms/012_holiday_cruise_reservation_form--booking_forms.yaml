@@ -1,127 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: holiday_cruise_reservation_form
+    title: Holiday Cruise Reservation
     pages:
     - id: 1
       name: destination
       label: Destination
-      hint: null
+      hint: Which port or itinerary is this holiday cruise sailing to?
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: departure_date
       label: Departure date
-      hint: null
+      hint: Select the date your cruise departs.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: departure_time
       label: Departure time
-      hint: null
+      hint: Enter the scheduled sailing time so you arrive at the terminal before boarding closes.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
       name: departure_time_zone
       label: Time zone
-      hint: null
+      hint: Choose the time zone of the departure port so the departure time is read correctly.
       type: select_one
       options:
       - EST
-      - EDT
-      - CDT
-      - PDT
-      required: false
+      - CST
+      - MST
+      - PST
+      - AKST
+      - HST
+      required: true
     - id: 5
       name: travel_agent
-      label: Travel Agent
-      hint: null
+      label: Travel agent name
+      hint: If a travel agent is handling this booking, enter their name or ID. Leave blank if booking directly.
       type: text
       options: []
       required: false
     - id: 6
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Contact email
+      hint: The booking confirmation and boarding documents will be sent to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Contact phone
+      hint: A number where the reservations team can reach the lead traveler if needed.
       type: text
       options: []
       required: false
     - id: 8
       name: number_of_guests
-      label: Number of Guests
-      hint: null
+      label: Number of guests
+      hint: How many travelers are in your party for this sailing?
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: travel_documents
-      label: Travel Documents
-      hint: null
+      label: Travel documents available
+      hint: Select the travel documents every guest in your party will bring for boarding.
       type: select_multiple
       options:
       - passport
-      - id
+      - government-issued ID
       - driver license
-      - health insurance
-      required: false
+      - health insurance card
+      required: true
     - id: 10
       name: payment_method
-      label: Payment Method
-      hint: null
+      label: Payment method
+      hint: Choose how you would like to pay for this reservation.
       type: select_one
       options:
       - credit card
       - bank transfer
       - wire transfer
-      required: false
+      required: true
     - id: 11
       name: payment_amount
-      label: Payment Amount
-      hint: null
+      label: Payment amount
+      hint: Enter the amount to be charged or transferred for this booking.
       type: number
       options: []
-      required: false
+      required: true
     - id: 12
       name: special_requests
-      label: Special Requests
-      hint: null
+      label: Special requests
+      hint: Add dietary needs, accessibility requirements, or cabin preferences here.
       type: text
       options: []
       required: false
     - id: 13
       name: confirm_reservations
-      label: Confirm Reservations
-      hint: null
+      label: Confirm reservation details
+      hint: Confirm that the sailing, cabin, and guest details above are correct.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
       name: confirm_email
-      label: Confirm Email
-      hint: null
+      label: Confirm email address
+      hint: Confirm the contact email address is correct before submitting.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 15
       name: confirm_phone
-      label: Confirm Phone
-      hint: null
+      label: Confirm phone number
+      hint: Confirm the contact phone number is correct before submitting.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

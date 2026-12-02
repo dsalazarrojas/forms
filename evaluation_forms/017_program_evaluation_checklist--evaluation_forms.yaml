@@ -16,79 +16,81 @@ inputSchema:
     pages:
     - id: 1
       name: program_evaluation_checklist_page_1
-      label: Program Evaluation Checklist Overview
-      hint: null
+      label: Use this checklist to plan and document how your program is evaluated. Work through each section before the evaluation gets underway.
+      hint: This is an informational overview. No response is needed here.
       type: note
       options: []
       required: false
     - id: 2
       name: evaluation_criteria
       label: Evaluation Criteria
-      hint: null
+      hint: Select what the evaluation will measure for this program.
       type: select_multiple
       options:
       - Program goals
       - Program objectives
       - Outcome metrics
-      required: false
+      required: true
     - id: 3
       name: evaluation_methods
       label: Evaluation Methods
-      hint: null
+      hint: Choose the primary method the evaluation will use to collect evidence.
       type: select_one
       options:
       - Surveys
       - Interviews
       - Focus Groups
-      required: false
+      required: true
     - id: 4
       name: stakeholders_involved
       label: Stakeholders Involved
-      hint: null
+      hint: Select who should be consulted or informed throughout the evaluation.
       type: select_multiple
       options:
       - Participants
-      - Program managers
-      - Stakeholders
+      - Program staff
+      - Funders
+      - Community partners
       required: false
     - id: 5
       name: evaluation_schedule
       label: Evaluation Schedule
-      hint: null
+      hint: The date the evaluation is scheduled to begin.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: evaluation_frequency
       label: Evaluation Frequency
-      hint: null
+      hint: How often the evaluation activities will run.
       type: select_one
       options:
       - Quarterly
       - Semiannually
       - Annually
-      required: false
+      required: true
     - id: 7
       name: evaluation_tools
       label: Evaluation Tools
-      hint: null
+      hint: Select the practical tools the team will use to collect or analyze the data.
       type: select_multiple
       options:
-      - Surveys
-      - Focus Groups
-      - Interviews
+      - Survey software
+      - Spreadsheet templates
+      - Data analysis software
+      - Reporting templates
       required: false
     - id: 8
       name: evaluation_process
       label: Evaluation Process
-      hint: null
+      hint: Describe the steps you will follow, from launching the evaluation to collecting and reviewing the data.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: evaluation_outcomes
-      label: Evaluation Outcomes
-      hint: null
+      label: Expected Outcomes
+      hint: Select the outcomes the program is expected to show in the evaluation.
       type: select_multiple
       options:
       - Increased knowledge
@@ -98,24 +100,25 @@ inputSchema:
     - id: 10
       name: review_revision
       label: Review and Revision
-      hint: null
+      hint: Select how findings will be used to keep the program on track.
       type: select_multiple
       options:
-      - Regularly
-      - Periodically
-      - As needed
+      - Review findings with stakeholders
+      - Adjust program activities
+      - Revise outcome metrics
+      - Update program goals
       required: false
     - id: 11
       name: evaluation_report
       label: Evaluation Report
-      hint: null
+      hint: Describe what the final evaluation report will cover and who will receive it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: evaluation_timeline
       label: Evaluation Timeline
-      hint: null
+      hint: The target date for completing the evaluation and sharing the results.
       type: date
       options: []
-      required: false
+      required: true

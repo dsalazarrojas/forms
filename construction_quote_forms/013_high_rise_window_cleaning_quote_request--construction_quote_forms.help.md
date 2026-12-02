@@ -1,40 +1,31 @@
-# High-Rise Window Cleaning Quote Request - Help Guide
+# High-Rise Window Cleaning Quote Request
+
 ## Purpose
-This form is a quote request for high-rise window cleaning services. Please provide detailed information to enable service providers to accurately assess your project and provide a comprehensive quote.
+This form lets a building owner or property manager request pricing for professional high-rise window cleaning. It captures the building's dimensions, the cleaning scope, which access methods the site allows, and who coordinates site access. Contractors use these details to decide on equipment and crew before quoting — and to flag jobs they are not equipped to take.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
-
-1.  Navigate through each page carefully and fill out the required fields.
-2.  Make sure to select the correct options for the "Project Type" field.
-3.  Enter accurate measurements for "Building Height", "Building Width", "Building Story Count", and "Building Floor Area".
-4.  Provide a valid contact person's name, email, and phone number.
-5.  Select the correct service provider and payment terms from the available options.
-6.  Add any relevant comments about the project.
-7.  Finally, sign the form to confirm the submission.
+1. Choose your **Cleaning Scope** — exterior, interior, or both.
+2. Enter the building's height, facade width, story count, and approximate glass area in feet and square feet; a best estimate is fine for glass area.
+3. Name the person contractors should coordinate with, plus their email and phone.
+4. Tick every **Access Method** your building permits (rope access, swing stage, water-fed pole, boom lift) so bidders can plan equipment.
+5. Add your budget target and accepted payment methods if your organization has them set.
+6. Note any site constraints in **Site Notes**, then type your name to confirm the details are accurate.
 
 ## Field-by-Field Explanation
-### **High-Rise Window Cleaning Quote Request** (page 1, required)
-*   **Project Type** (page 1, select_one): Select the type of project you are undertaking, which can be Exterior, Interior, or Other.
 
-### **Project Type** (page 2, required)
-*   **Building Height** (page 2, number): Enter the height of the building in meters or feet.
-*   **Building Width** (page 2, number): Enter the width of the building in meters or feet.
-*   **Building Story Count** (page 2, number): Enter the number of stories in the building.
-*   **Building Floor Area** (page 2, number): Enter the total floor area of the building.
+* **Quote Request Overview** (note): Summary of what this form collects and why it matters for pricing.
+* **Cleaning Scope** (select one, required): Exterior-only work is priced very differently from interior plus exterior.
+* **Building Height / Facade Width / Number of Stories** (number, required): The core numbers contractors use to estimate time and equipment.
+* **Approximate Glass Area** (number, optional): Sharpens the quote if you have it from drawings or past invoices.
+* **Contact Person / Email / Phone** (required): Who arranges the walkthrough and receives the quote.
+* **Preferred Access Method** (select multiple, required): What your building physically allows — anchor points, roof access, and ground space all matter.
+* **Approximate Budget** (number, optional): Helps contractors propose a scope that fits, or decline early.
+* **Payment Methods Accepted** (select multiple, optional): Saves back-and-forth about invoicing later.
+* **Site Notes and Constraints** (note, optional): Loading docks, quiet hours, anchor certification dates, or parking restrictions.
+* **Signature (Type Your Full Name)** (text, required): Confirms the measurements you provided are accurate to the best of your knowledge.
 
-### **Service Details** (page 3, required)
-*   **Contact Person** (page 3, text): Enter the name of the person responsible for contact.
-*   **Contact Email** (page 3, email): Enter the email address of the contact person.
-*   **Contact Phone** (page 3, text): Enter the phone number of the contact person.
-
-### **Service Provider Information** (page 4, required)
-*   **Service Provider** (page 4, select_multiple): Select the service provider that you would like to work with. Please choose one or more options.
-*   **Estimated Cost** (page 4, number): Enter the estimated cost for the service.
-*   **Payment Terms** (page 4, select_multiple): Select the payment terms that apply to your project, such as Cash, Bank, Other, or Credit.
-
-### **Additional Information** (page 5, optional)
-*   **Comments** (page 5, note): Add any additional comments or information about the project.
-
-### **Quote Submission** (page 6, required)
-*   **Signature** (page 6, note): Sign this form to confirm the submission of your quote request.
+## Before Publishing
+- Require proof of current liability insurance and relevant rope-access certification (for example IRATA or SPRAT) from any bidder before allowing site access — high-rise exterior work is genuinely hazardous and this form does not verify anyone's qualifications.
+- Expect contractors to want a site visit before committing to a final price; treat every number returned as an estimate until then.
+- Confirm your city's permit requirements for sidewalk closures or suspended platforms and mention them in Site Notes if they apply.
+- If your building has anchor points, include their last inspection date so bidders can judge whether recertification is needed first.

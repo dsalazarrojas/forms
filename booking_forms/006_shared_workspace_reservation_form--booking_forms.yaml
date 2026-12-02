@@ -1,95 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: shared_workspace_reservation_form
+    title: Shared Workspace Reservation Form
     pages:
     - id: 1
+      name: full_name
+      label: Full Name
+      hint: Enter the name for the reservation holder
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Enter the email where the confirmation should be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: workspace_type
       label: Workspace Type
-      hint: null
+      hint: Select the type of workspace you would like to reserve
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Hot Desk
+      - Dedicated Desk
+      - Private Office
+      - Meeting Room
+      - Conference Room
+      required: true
     - id: 4
-      name: start_time
-      label: start_time
-      hint: null
-      type: time
+      name: room_preference
+      label: Room or Area Preference
+      hint: Enter a preferred room, floor, or zone (e.g., 2nd Floor East Wing)
+      type: text
       options: []
       required: false
     - id: 5
-      name: end_time
-      label: end_time
-      hint: null
+      name: start_date
+      label: Start Date
+      hint: Select the first day of your reservation
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: end_date
+      label: End Date
+      hint: Select the last day of your reservation
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: start_time
+      label: Start Time
+      hint: Select the time you will arrive
       type: time
       options: []
-      required: false
-    - id: 6
-      name: room_id
-      label: room_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: capacity
-      label: capacity
-      hint: null
-      type: number
+      name: end_time
+      label: End Time
+      hint: Select the time you will check out
+      type: time
       options: []
-      required: false
+      required: true
     - id: 9
-      name: guests
-      label: guests
-      hint: null
+      name: guest_count
+      label: Number of Guests
+      hint: Enter how many people will use the workspace including yourself
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: contact
-      label: contact
-      hint: null
-      type: email
+      name: purpose
+      label: Purpose of Visit
+      hint: Briefly describe what you will use the space for (e.g., focused work, client meetings)
+      type: text
       options: []
       required: false
     - id: 11
-      name: comments
-      label: comments
-      hint: null
+      name: special_requests
+      label: Special Requests or Comments
+      hint: List any equipment, accessibility, or setup needs
       type: text
       options: []
-      required: false
-    - id: 12
-      name: booking_user_id
-      label: booking_user_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

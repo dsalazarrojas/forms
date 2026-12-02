@@ -1,195 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: sustainable_materials_partner_contact_form
+    title: Sustainable Materials Partner Contact Form
     pages:
     - id: 1
-      name: partner_name
-      label: Partner Name
-      hint: null
+      name: full_name
+      label: Your Full Name
+      hint: First and last name of the person submitting this inquiry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: organization
       label: Organization
-      hint: null
+      hint: Company, nonprofit, university, or agency you represent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: job_title
       label: Job Title
-      hint: null
+      hint: Your role, e.g., Sustainability Manager or Procurement Lead.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email
+      label: Email Address
+      hint: Work email where we can reach you about this partnership.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone
+      label: Phone Number
+      hint: Optional phone number for follow-up.
       type: text
       options: []
       required: false
     - id: 6
-      name: role
-      label: Role
-      hint: null
-      type: select_one
-      options:
-      - Sustainability Manager
-      - Researcher
-      - Supply Chain Manager
+      name: website
+      label: Organization Website
+      hint: Link to your organization's homepage or sustainability page.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: partnership_interest
+      label: Partnership Interest
+      hint: What type of collaboration are you exploring?
+      type: select_one
+      options:
+      - Sourcing Sustainable Materials
+      - Supplying Sustainable Materials
+      - Joint Research or Innovation
+      - Certification or Standards Alignment
+      - Other
+      required: true
     - id: 8
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: materials_of_interest
+      label: Materials of Interest
+      hint: Select all material categories relevant to your inquiry.
+      type: select_multiple
+      options:
+      - Recycled Content
+      - Bio-Based / Renewable
+      - Low-Carbon / Low-Embodied-Energy
+      - Reclaimed / Salvaged
+      - Certified Wood (FSC/PEFC)
+      - Other
+      required: true
     - id: 9
-      name: company
-      label: Company
-      hint: null
+      name: project_description
+      label: Project or Partnership Description
+      hint: Briefly describe the project, volume, timeline, or goals.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: website
-      label: Website
-      hint: null
+      name: sustainability_goals
+      label: Sustainability Goals
+      hint: Key environmental or social goals this partnership would support.
       type: text
       options: []
       required: false
     - id: 11
-      name: job_functions
-      label: Job Functions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: about_us
-      label: About Us
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: why_do_you
-      label: Why Do You
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: what_do_you
-      label: What Do You
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: what_else
-      label: What Else
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_preferences
-      label: Contact Preferences
-      hint: null
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: How would you like us to follow up?
       type: select_one
       options:
-      - Phone
       - Email
-      - In Person
-      required: false
-    - id: 17
-      name: contact_preferences_other
-      label: Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_preferences_frequency
-      label: Contact Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Monthly
-      - Quarterly
-      - Bi-Weekly
-      required: false
-    - id: 19
-      name: how_would_you
-      label: How Would You
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: what_would_you
-      label: What Would You
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: what_else_would
-      label: What Else Would
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: other_contact
-      label: Other Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: follow_up
-      label: Follow-up
-      hint: null
+      - Phone
+      - Either
+      required: true
+    - id: 12
+      name: follow_up_timing
+      label: Best Time to Follow Up
+      hint: When should we reach out, e.g., this week or next quarter?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: follow_up_frequency
-      label: Follow-up Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Weekly
-      - Bi-Weekly
-      - Monthly
-      - Quarterly
-      required: false
-    - id: 25
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: text
-      options: []
+      - Within a few days
+      - Within 2 weeks
+      - Within a month
+      - Just exploring — no rush
       required: false

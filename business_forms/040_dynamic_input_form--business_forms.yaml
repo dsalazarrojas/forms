@@ -1,87 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: dynamic_input_form
+    title: Dynamic Business Input Form
     pages:
     - id: 1
-      name: entry1
-      label: entry_1_label
-      hint: null
+      name: submitter_name
+      label: Your Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: entry2
-      label: entry_2_label
-      hint: null
-      type: text
+      name: submitter_email
+      label: Work Email
+      hint: Enter your work email for follow-up.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: consent
-      label: consent_label
-      hint: This is the consent label
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: entries_list
-      label: entries_list_label
-      hint: null
+      name: department
+      label: Department
+      hint: Select the department this input relates to.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 5
-      name: entries_list_2
-      label: entries_list_2_label
-      hint: null
-      type: select_multiple
+      - Sales
+      - Operations
+      - Marketing
+      - Finance
+      - Human Resources
+      required: true
+    - id: 4
+      name: input_category
+      label: Input Category
+      hint: Choose the type of input you are submitting.
+      type: select_one
       options:
-      - option 4
-      - option 5
+      - Suggestion
+      - Issue Report
+      - Data Correction
+      - Feature Request
+      - Other
+      required: true
+    - id: 5
+      name: priority_level
+      label: Priority
+      hint: Select the urgency of this input.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Urgent
       required: false
     - id: 6
-      name: date
-      label: date_label
-      hint: null
+      name: subject_title
+      label: Subject Title
+      hint: Enter a short title for your input.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: detailed_description
+      label: Detailed Description
+      hint: Provide full details for review.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: related_date
+      label: Related Date
+      hint: Select the date this input refers to, if applicable.
       type: date
       options: []
       required: false
-    - id: 7
-      name: time
-      label: time_label
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: file
-      label: file_label
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 9
-      name: email
-      label: email_label
-      hint: null
-      type: email
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter your phone number for clarifications.
+      type: text
       options: []
       required: false
     - id: 10
-      name: phone
-      label: phone_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: note
-      label: note_label
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: consent_confirmation
+      label: Information Accuracy Confirmation
+      hint: Confirm the information provided is accurate.
+      type: select_one
+      options:
+      - I Confirm the Information Is Accurate
+      - I Need to Revise Before Confirming
+      required: true

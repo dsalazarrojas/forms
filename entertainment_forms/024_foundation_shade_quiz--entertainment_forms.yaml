@@ -5,357 +5,258 @@ inputSchema:
     pages:
     - id: 1
       name: foundation_shade_quiz_form
-      label: foundation_shade_quiz_form
-      hint: null
+      label: Your name (optional)
+      hint: We'll use your name to personalize your shade recommendation. You can leave this blank.
       type: text
       options: []
       required: false
     - id: 2
       name: foundation_shade_quiz_skin_type
-      label: foundation_shade_quiz_skin_type
-      hint: null
+      label: Skin type
+      hint: Pick the option that best matches how your skin feels most of the time.
       type: select_one
       options:
-      - fair
-      - fair with a slightly yellow tint
-      - fair with a slightly yellow tint and a slightly red tint
-      - olive
-      - olive with a slightly yellow tint
-      - olive with a slightly yellow tint and a slightly red tint
-      - neutral
-      - cool
-      - cool with a slightly red tint
-      - warm
-      - warm with a slightly red tint
+      - oily
+      - dry
       - combination
-      - combination with a slightly red tint
-      - combination with a slightly yellow tint
+      - normal
+      - sensitive
       required: false
     - id: 3
       name: foundation_shade_quiz_foundation_type
-      label: foundation_shade_quiz_foundation_type
-      hint: null
+      label: Foundation formula
+      hint: Which formula and finish do you usually reach for?
       type: select_one
       options:
+      - liquid
       - cream
-      - fair
-      - fair with a slightly yellow tint
-      - fair with a slightly yellow tint and a slightly red tint
-      - fair with a slightly yellow tint and a slightly brown tint
-      - fair with a slightly yellow tint and a slightly green tint
-      - fair with a slightly red tint
-      - fair with a slightly red tint and a slightly yellow tint
-      - fair with a slightly red tint and a slightly brown tint
-      - fair with a slightly yellow tint and a slightly white tint
-      - olive
-      - olive with a slightly red tint
-      - neutral
-      - combination
-      - cool
-      - combination with a slightly red tint
-      - combination with a slightly yellow tint
-      - warm
-      - warm with a slightly red tint
-      - cool with a slightly red tint
-      - cool with a slightly yellow tint
-      - combination with a slightly white tint
-      - combination with a slightly brown tint
-      - combination with a slightly green tint
+      - powder
+      - stick
+      - cushion
+      - mousse
       required: false
     - id: 4
       name: foundation_shade_quiz_foundation_color
-      label: foundation_shade_quiz_foundation_color
-      hint: null
+      label: Shade undertone
+      hint: The undertone you want your foundation to have, not your brand shade number.
       type: select_one
       options:
+      - cool (pink undertone)
       - neutral
-      - cool
-      - cool with a slightly red tint
-      - warm
-      - warm with a slightly white tint
-      - fair
-      - combination
-      - combination with a slightly red tint
-      - combination with a slightly white tint
-      - combination with a slightly brown tint
+      - warm (yellow undertone)
+      - olive
       required: false
     - id: 5
       name: foundation_shade_quiz_eye_shape
-      label: foundation_shade_quiz_eye_shape
-      hint: null
+      label: Eye shape
+      hint: If you are not sure, compare your eyes with a makeup eye-shape guide.
       type: select_one
       options:
-      - round
-      - oval
-      - heart
-      - square
       - almond
-      - heart with a pointy tip
-      - almond with a pointed tip
+      - round
+      - hooded
+      - monolid
+      - upturned
+      - downturned
       required: false
     - id: 6
       name: foundation_shade_quiz_facial_structure
-      label: foundation_shade_quiz_facial_structure
-      hint: null
+      label: Cheekbone height
+      hint: High cheekbones sit close to the eyes; low cheekbones sit closer to the jaw.
       type: select_one
       options:
-      - normal
-      - normal with a slightly high cheek bone
-      - normal with a slightly low cheek bone
       - high
-      - high with a slightly high cheek bone
-      - high with a slightly low cheek bone
-      - high with a high cheek bone
+      - average
       - low
-      - low with a slightly high cheek bone
-      - low with a slightly low cheek bone
-      - low with a low cheek bone
-      - high with a low cheek bone
+      - not sure
       required: false
     - id: 7
       name: foundation_shade_quiz_face_shape
-      label: foundation_shade_quiz_face_shape
-      hint: null
+      label: Face shape
+      hint: Trace your jawline in a mirror and compare with a face-shape guide.
       type: select_one
       options:
-      - round
       - oval
+      - round
       - square
       - heart
-      - almond
       - diamond
-      - hexagonal
-      - heart with a pointy tip
-      - almond with a pointed tip
+      - oblong
       required: false
     - id: 8
       name: foundation_shade_quiz_skin_condition
-      label: foundation_shade_quiz_skin_condition
-      hint: null
+      label: Current skin condition
+      hint: Choose the main concern you want your foundation to address today.
       type: select_one
       options:
-      - normal
-      - normal with a minor acne
-      - normal with a minor redness
-      - normal with a minor blackhead
-      - normal with a minor whitehead
-      - normal with a minor olive tone
-      - normal with a minor yellow tone
-      - normal with a minor green tone
-      - normal with a minor brown tone
-      - normal with a minor purple tone
-      - normal with a minor black tone
-      - normal with a minor white tone
-      - normal with a minor red tone
-      - normal with a minor pink tone
-      - normal with a minor grey tone
-      - normal with a minor blue tone
+      - clear and even
+      - minor redness
+      - occasional breakouts
+      - dull or tired-looking
+      - enlarged pores
+      - uneven tone
       required: false
     - id: 9
       name: foundation_shade_quiz_pigmentation
-      label: foundation_shade_quiz_pigmentation
-      hint: null
+      label: Pigmentation concerns
+      hint: Select any pigmentation you would like to cover or work around.
       type: select_multiple
       options:
-      - normal
-      - normal with a minor acne
-      - normal with a minor redness
-      - normal with a minor blackhead
-      - normal with a minor whitehead
-      - normal with a minor olive tone
-      - normal with a minor yellow tone
-      - normal with a minor green tone
-      - normal with a minor brown tone
-      - normal with a minor purple tone
-      - normal with a minor black tone
-      - normal with a minor white tone
-      - normal with a minor red tone
-      - normal with a minor pink tone
-      - normal with a minor grey tone
-      - normal with a minor blue tone
+      - none
+      - dark spots
+      - sun spots
+      - freckles
+      - melasma
+      - uneven patches
       required: false
     - id: 10
       name: foundation_shade_quiz_acne_scars
-      label: foundation_shade_quiz_acne_scars
-      hint: null
+      label: Acne scars
+      hint: Pick any acne scars you have so we can suggest a non-drying formula.
       type: select_multiple
       options:
-      - normal
-      - normal with a minor acne
-      - normal with a minor blackhead
-      - normal with a minor whitehead
-      - normal with a minor olive tone
-      - normal with a minor yellow tone
-      - normal with a minor green tone
-      - normal with a minor brown tone
-      - normal with a minor purple tone
-      - normal with a minor black tone
-      - normal with a minor white tone
-      - normal with a minor red tone
-      - normal with a minor grey tone
+      - none
+      - shallow boxcar scars
+      - rolling scars
+      - ice pick scars
+      - leftover red marks
       required: false
     - id: 11
       name: foundation_shade_quiz_acne_scars_2
-      label: foundation_shade_quiz_acne_scars_2
-      hint: null
+      label: Current breakouts
+      hint: Tell us about current breakouts so we can suggest coverage that will not clog pores.
       type: select_multiple
       options:
-      - normal
-      - normal with a minor acne
-      - normal with a minor blackhead
-      - normal with a minor whitehead
-      - normal with a minor olive tone
-      - normal with a minor yellow tone
-      - normal with a minor green tone
-      - normal with a minor brown tone
-      - normal with a minor purple tone
-      - normal with a minor black tone
-      - normal with a minor white tone
-      - normal with a minor red tone
-      - normal with a minor grey tone
+      - none
+      - occasional pimples
+      - frequent breakouts
+      - mild persistent acne
+      - inflamed acne
       required: false
     - id: 12
       name: foundation_shade_quiz_hair_type
-      label: foundation_shade_quiz_hair_type
-      hint: null
+      label: Hair texture
+      hint: Texture describes how your strands naturally sit — straight, wavy, curly, or coily.
       type: select_multiple
       options:
-      - normal
-      - normal with a minor curly
-      - normal with a minor wavy
-      - normal with a minor straight
-      - normal with a minor blonde
-      - normal with a minor brown
-      - normal with a minor black
-      - normal with a minor red
-      - normal with a minor purple
-      - normal with a minor grey
-      - normal with a minor green
+      - straight
+      - wavy
+      - curly
+      - coily
       required: false
     - id: 13
       name: foundation_shade_quiz_hair_length
-      label: foundation_shade_quiz_hair_length
-      hint: null
+      label: Hair length
+      hint: Select any that apply — for example, medium if your hair sits around shoulder length.
       type: select_multiple
       options:
-      - normal
-      - normal with a minor long
-      - normal with a minor medium
-      - normal with a minor short
-      - normal with a minor very long
-      - normal with a minor very short
+      - very short
+      - short
+      - medium
+      - long
+      - very long
       required: false
     - id: 14
       name: foundation_shade_quiz_hair_texture
-      label: foundation_shade_quiz_hair_texture
-      hint: null
+      label: Hair density
+      hint: Density is how thick or fine your hair feels between your fingers.
       type: select_multiple
       options:
-      - normal
-      - normal with a minor straight
-      - normal with a minor wavy
-      - normal with a minor curly
-      - normal with a minor pony
-      - normal with a minor blonde
-      - normal with a minor brown
-      - normal with a minor black
-      - normal with a minor red
-      - normal with a minor purple
-      - normal with a minor grey
-      - normal with a minor green
+      - fine
+      - medium
+      - thick
+      - very thick
       required: false
     - id: 15
       name: foundation_shade_quiz_hair_color
-      label: foundation_shade_quiz_hair_color
-      hint: null
+      label: Natural hair color
+      hint: Select the color of your hair at the roots, before any dye.
       type: select_multiple
       options:
-      - normal
-      - normal with a minor black
-      - normal with a minor blonde
-      - normal with a minor brown
-      - normal with a minor grey
-      - normal with a minor green
-      - normal with a minor purple
-      - normal with a minor red
+      - black
+      - dark brown
+      - brown
+      - blonde
+      - red
+      - grey
       required: false
     - id: 16
       name: foundation_shade_quiz_hair_color_2
-      label: foundation_shade_quiz_hair_color_2
-      hint: null
+      label: Current dyed hair color
+      hint: If your hair is dyed, choose the current color. Skip if your hair is natural.
       type: select_multiple
       options:
-      - normal
-      - normal with a minor black
-      - normal with a minor blonde
-      - normal with a minor brown
-      - normal with a minor grey
-      - normal with a minor green
-      - normal with a minor purple
+      - not dyed
+      - blonde
+      - brown
+      - black
+      - red
+      - purple
+      - grey or silver
       required: false
     - id: 17
       name: submit
-      label: foundation_shade_quiz_submit
-      hint: null
-      type: text
+      label: Submit my quiz answers
+      hint: Review your answers, then press submit to get your foundation recommendation.
+      type: submit
       options: []
       required: false
     - id: 18
       name: foundation_shade_quiz_important_question_1
-      label: foundation_shade_quiz_important_question_1
-      hint: How long have you had acne or acne scarring on your face?
+      label: How long have you had acne or acne scarring on your face?
+      hint: Roughly is fine — for example, "a few months" or "since high school."
       type: text
       options: []
       required: false
     - id: 19
       name: foundation_shade_quiz_important_question_2
-      label: foundation_shade_quiz_important_question_2
-      hint: Do you have any skin allergies?
+      label: Do you have any skin allergies?
+      hint: List any ingredients or products you know irritate your skin.
       type: text
       options: []
       required: false
     - id: 20
       name: foundation_shade_quiz_important_question_3
-      label: foundation_shade_quiz_important_question_3
-      hint: Have you ever had any skin cancer?
+      label: Have you ever had skin cancer or suspicious skin lesions?
+      hint: We ask so we only suggest products for healthy, unbroken skin.
       type: text
       options: []
       required: false
     - id: 21
       name: foundation_shade_quiz_important_question_4
-      label: foundation_shade_quiz_important_question_4
-      hint: Do you take any medication that may interact with foundations, like Retin-A?
+      label: Do you take any medication that affects your skin, such as retinoids like Retin-A?
+      hint: Some skin treatments make skin more sensitive to new products.
       type: text
       options: []
       required: false
     - id: 22
       name: foundation_shade_quiz_important_question_5
-      label: foundation_shade_quiz_important_question_5
-      hint: Are you allergic to any ingredients in this quiz?
+      label: Are you allergic to any ingredients listed in this quiz?
+      hint: Select any ingredient you are allergic to, if you know.
       type: select_multiple
       options:
-      - normal
-      - normal with a minor sodium-lauryr-sulfate
-      - normal with a minor olive
+      - none that I know of
+      - sodium lauryl sulfate
+      - olive oil
       required: false
     - id: 23
       name: foundation_shade_quiz_important_question_6
-      label: foundation_shade_quiz_important_question_6
-      hint: Have you had any major surgeries in the past 6 months?
+      label: Have you had any major facial surgery in the past 6 months?
+      hint: Healing skin needs gentler formulas — tell us so we can suggest them.
       type: text
       options: []
       required: false
     - id: 24
       name: foundation_shade_quiz_important_question_7
-      label: foundation_shade_quiz_important_question_7
-      hint: Are you pregnant, or have you been pregnant in the past 3 months?
+      label: Are you currently pregnant or have you been in the past 3 months?
+      hint: Hormonal changes can shift your skin tone and sensitivity.
       type: text
       options: []
       required: false
     - id: 25
       name: foundation_shade_quiz_important_question_8
-      label: foundation_shade_quiz_important_question_8
-      hint: Have you been in the sun recently?
+      label: Have you been in the sun recently?
+      hint: Recent sun exposure can change your skin tone — mention it so we can adjust the match.
       type: text
       options: []
       required: false

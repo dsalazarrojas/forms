@@ -1,81 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: ski_equipment_rental_order_form
+    title: Ski Equipment Rental Order Form
     pages:
     - id: 1
-      name: equipment
-      label: equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 2
-      name: equipment_size
-      label: equipment_size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: equipment_type
-      label: equipment_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Your Name
+      hint: Enter your full name for the rental
       type: text
       options: []
       required: true
-    - id: 5
+    - id: 2
       name: customer_email
-      label: customer_email
-      hint: null
+      label: Email Address
+      hint: Where we should send your rental confirmation
       type: email
       options: []
       required: true
+    - id: 3
+      name: customer_phone
+      label: Phone Number
+      hint: Best number to reach you about this rental
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: equipment_type
+      label: Equipment Type
+      hint: Select the equipment you would like to rent
+      type: select_multiple
+      options:
+      - Skis
+      - Snowboard
+      - Boots
+      - Poles
+      - Helmet
+      required: true
+    - id: 5
+      name: equipment_size
+      label: Boot or Board Size
+      hint: Enter your boot size, board length, or ski size if known
+      type: text
+      options: []
+      required: false
     - id: 6
       name: pickup_date
-      label: pickup_date
-      hint: null
+      label: Pickup Date
+      hint: When would you like to pick up the equipment?
       type: date
       options: []
       required: true
     - id: 7
       name: dropoff_date
-      label: dropoff_date
-      hint: null
+      label: Return Date
+      hint: When will you return the equipment?
       type: date
       options: []
       required: true
     - id: 8
       name: pickup_location
-      label: pickup_location
-      hint: null
-      type: text
-      options: []
+      label: Pickup Location
+      hint: Where would you like to collect the equipment?
+      type: select_one
+      options:
+      - Main Shop
+      - Mountain Base
+      - Hotel Delivery
       required: true
     - id: 9
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: phone
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Height, weight, skill level, or other fitting details
       type: text
       options: []
-      required: true
+      required: false

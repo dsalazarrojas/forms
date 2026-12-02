@@ -1,53 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: retail onboarding quiz
+    title: Retail Team Onboarding Quiz
     pages:
     - id: 1
-      name: customer_satisfaction
-      label: Customer Satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: sales_tactics
-      label: Sales Tactics
-      hint: null
-      type: select_multiple
-      options:
-      - Option A
-      - Option B
-      - Option C
-      required: false
-    - id: 3
-      name: customer_engagement
-      label: Customer Engagement
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: customer_satisfaction_2
-      label: Customer Satisfaction 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: onboarding_strategy
-      label: Onboarding Strategy
-      hint: null
+      name: employee_name
+      label: Your Full Name
+      hint: Enter your name as it appears in HR records
       type: text
       options: []
-      required: false
-    - id: 6
-      name: retail_channels
-      label: Retail Channels
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 2
+      name: employee_email
+      label: Work Email Address
+      hint: Your store or corporate email
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: store_location
+      label: Store Location
+      hint: Select your primary store or team location
+      type: select_one
       options:
-      - Option A
-      - Option B
-      - Option C
+      - Downtown Flagship
+      - Mall Location
+      - Outlet Store
+      - Warehouse
+      - Corporate Office
+      - Other
+      required: true
+    - id: 4
+      name: start_date
+      label: Start Date
+      hint: When did you join the retail team?
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: q_customer_greeting
+      label: How Should You Greet a Customer Entering the Store?
+      hint: Select the best answer
+      type: select_one
+      options:
+      - Acknowledge within 30 seconds with a friendly greeting and offer help
+      - Wait until the customer approaches you
+      - Greet only if the store is not busy
+      - A quick nod is sufficient
+      required: true
+    - id: 6
+      name: q_return_policy
+      label: What Is Our Standard Return Window?
+      hint: Choose the correct policy
+      type: select_one
+      options:
+      - 14 days with receipt
+      - 30 days with receipt
+      - 60 days with receipt
+      - No returns accepted
+      required: true
+    - id: 7
+      name: q_pos_steps
+      label: What Are the Correct Steps to Close a Sale at the Register?
+      hint: Select the best sequence
+      type: select_one
+      options:
+      - Scan items, confirm total, process payment, offer receipt, thank the customer
+      - Process payment first, then scan items
+      - Scan items and hand over the bag without a receipt
+      - Ask for payment before confirming the total
+      required: true
+    - id: 8
+      name: q_loss_prevention
+      label: What Should You Do If You Suspect Shoplifting?
+      hint: Select the correct procedure
+      type: select_one
+      options:
+      - Follow the loss-prevention protocol and notify a manager discreetly
+      - Confront and physically stop the person
+      - Ignore it to avoid conflict
+      - Post about it on social media
+      required: true
+    - id: 9
+      name: q_safety
+      label: Where Is the Emergency Exit and First Aid Kit at Your Location?
+      hint: Confirm your knowledge
+      type: select_one
+      options:
+      - I have located both and know how to access them
+      - I know the exit but not the first aid kit
+      - I know the first aid kit but not the exit
+      - I have not yet located either
+      required: true
+    - id: 10
+      name: additional_questions
+      label: Questions About Onboarding
+      hint: Anything you are still unsure about after the quiz (optional)
+      type: text
+      options: []
       required: false

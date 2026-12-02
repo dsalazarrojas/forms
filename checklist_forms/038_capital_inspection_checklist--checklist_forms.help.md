@@ -1,84 +1,121 @@
 # Capital Inspection Checklist - Help Guide
+
 ## Purpose
-The Capital Inspection Checklist is used to document the condition of capital assets and identify maintenance needs.
+This checklist is used by facility inspectors to document the condition of capital assets and identify maintenance needs. It captures inspection details, asset identification, condition ratings, safety concerns, and recommended actions in one structured record. The completed checklist supports maintenance planning, budgeting, and replacement decisions for physical assets.
 
 ## How To Complete This Form
 This form should be completed by the inspector after inspecting a capital asset. Please follow the steps below:
 
-1.  Read the introduction to understand the purpose and importance of the form.
-2.  Complete the required fields as accurately as possible.
-3.  Use the sections to rate and describe the condition of the asset.
-4.  Select all recommended actions based on the condition of the asset.
-5.  Enter the estimated repair or maintenance cost if applicable.
-6.  Complete any additional comments or observations.
+1.  Record the inspection date and your details in the Inspection Information section.
+2.  Identify the asset being inspected with its ID or number and a short description.
+3.  Rate each condition area (functionality, safety, cleanliness, structure, and wear) based on what you observe.
+4.  Note any damage or safety concerns in the text fields provided.
+5.  Select all recommended actions and set a priority and timeline.
+6.  Add any final comments and indicate whether photos are attached or a follow-up is needed.
 
 ## Field-by-Field Explanation
-*   **Inspection Date**: Enter the date of the inspection.
-    *   (Required)
-*   **Inspector Name**: Enter your name as the inspector.
-    *   (Required)
-*   **Inspector Role/Title**: Enter your role or title.
-    *   (Required)
-*   **Organization or Facility**: Enter the name of the organization or facility being inspected.
-    *   (Required)
-*   **Location or Site**: Enter the location or site of the organization or facility.
-    *   (Required)
-*   **Asset ID or Number**: Enter the unique identifier or number assigned to the asset.
-    *   (Required)
-*   **Asset Type**: Select the type of asset being inspected (e.g., building, equipment, vehicle, etc.).
-    *   (Required)
-*   **Asset Description**: Enter a detailed description of the asset.
-    *   (Required)
-*   **Acquisition/Installation Date**: Enter the date the asset was acquired or installed.
-    *   (Not Required)
-*   **Asset Original Value**: Enter the original value of the asset.
-    *   (Not Required)
-*   **Warranty Status**: Select the status of the asset's warranty.
-    *   (Not Required)
-*   **Overall Condition**: Rate the overall condition of the asset (Excellent, Good, Fair, Poor, or Critical).
-    *   (Required)
-*   **Functionality Status**: Select the status of the asset's functionality (Fully operational, Operational with limitations, Partially operational, or Non-operational).
-    *   (Required)
-*   **Safety Concerns**: Select whether there are safety concerns (No concerns, Minor concerns, Moderate concerns, or Critical safety issues).
-    *   (Required)
-*   **Safety Concerns Details**: If there are safety concerns, enter a description of the issues.
-    *   (Optional)
-*   **Cleanliness Level**: Rate the cleanliness level of the asset (Excellent, Good, Fair, or Poor).
-    *   (Required)
-*   **Cosmetic Damage**: Select the level of cosmetic damage on the asset (None, Minor, Moderate, or Significant).
-    *   (Required)
-*   **Damage Description**: Describe any visible damage on the asset.
-    *   (Optional)
-*   **Structural Integrity**: Rate the structural integrity of the asset (Sound, Good, Fair, or Poor).
-    *   (Required)
-*   **Wear and Tear**: Select the level of wear and tear on the asset (Minimal, Moderate, Significant, or Severe).
-    *   (Required)
-*   **Maintenance Needed**: Select whether maintenance is needed (No maintenance needed, Routine maintenance needed, Significant maintenance needed, Immediate repairs required, or Replacement recommended).
-    *   (Required)
-*   **Maintenance Details**: If maintenance is needed, enter a description of the required maintenance.
-    *   (Optional)
-*   **Estimated Repair Cost**: Enter the estimated repair or maintenance cost of the asset.
-    *   (Optional)
-*   **Recommended Actions**: Select all recommended actions for the asset (e.g., continue in service, monitor condition, schedule maintenance, etc.).
-    *   (Required)
-*   **Priority Level for Action**: Select the priority level for the recommended action (Routine, Medium, High, Critical, or No action needed).
-    *   (Required)
-*   **Timeline for Recommended Action**: Select the timeline for the recommended action (Immediate, Within 1 month, Within 3 months, Within 6 months, Within 1 year, or No urgent timeline).
-    *   (Optional)
-*   **Inspector Comments**: Enter any additional comments or observations.
-    *   (Optional)
-*   **Photos Attached**: Select whether photos were attached.
-    *   (Optional)
-*   **Follow-up Inspection Required**: Select whether a follow-up inspection is required.
-    *   (Optional)
+- **Inspection Date** (`inspection_date`, date, required): The date the inspection took place.
+- **Inspector Name** (`inspector_name`, text, required): Your name as the inspector.
+- **Inspector Role/Title** (`inspector_role`, text, optional): Your position or job title.
+- **Organization or Facility** (`organization_name`, text, required): The name of the organization or facility where the asset is located.
+- **Location or Site** (`location`, text, required): The specific location or site of the asset within the facility.
+- **Asset ID or Number** (`asset_id`, text, required): The unique identifier or number assigned to the asset.
+- **Asset Type** (`asset_type`, select_one, required): The category of asset being inspected.
+  * Building/Structure
+  * Equipment
+  * Vehicle
+  * Technology/IT
+  * Infrastructure
+  * Furniture
+  * Other
+- **Asset Description** (`asset_description`, text, required): A detailed description of the asset.
+- **Acquisition/Installation Date** (`acquisition_date`, date, optional): When the asset was acquired or installed.
+- **Asset Original Value** (`asset_value`, number, optional): The original purchase or installed value of the asset.
+- **Warranty Status** (`warranty_status`, select_one, optional): The asset's warranty situation.
+  * Under warranty
+  * Warranty expired
+  * No warranty
+  * Unknown
+- **Overall Condition** (`overall_condition`, select_one, required): Your overall rating of the asset's condition.
+  * Excellent - Like new
+  * Good - Well maintained
+  * Fair - Minor wear
+  * Poor - Significant damage
+  * Critical - Unusable
+- **Functionality Status** (`functionality`, select_one, required): How well the asset currently functions.
+  * Fully operational
+  * Operational with limitations
+  * Partially operational
+  * Non-operational
+- **Any Safety Concerns?** (`safety_concerns`, select_one, required): Whether you observed any safety issues.
+  * No concerns
+  * Minor concerns
+  * Moderate concerns
+  * Critical safety issues
+- **Safety Concerns Details** (`safety_details`, text, optional): Describe any safety concerns you identified.
+- **Cleanliness Level** (`cleanliness`, select_one, required): How clean the asset is.
+  * Excellent - Very clean
+  * Good - Clean
+  * Fair - Some dirt
+  * Poor - Dirty
+- **Cosmetic Damage** (`cosmetic_damage`, select_one, required): The level of cosmetic damage present.
+  * None
+  * Minor damage
+  * Moderate damage
+  * Significant damage
+- **Damage Description** (`damage_description`, text, optional): Describe any visible damage on the asset.
+- **Structural Integrity** (`structural_integrity`, select_one, required): Your rating of the asset's structural condition.
+  * Sound - No issues
+  * Good - Minor issues
+  * Fair - Some concerns
+  * Poor - Significant issues
+- **Wear and Tear Assessment** (`wear_and_tear`, select_one, required): The level of wear and tear observed.
+  * Minimal - Light wear
+  * Moderate - Normal wear
+  * Significant - Heavy use
+  * Severe - Excessive wear
+- **Is Maintenance Needed?** (`maintenance_needed`, select_one, required): The type of maintenance required.
+  * No maintenance needed
+  * Routine maintenance needed
+  * Significant maintenance needed
+  * Immediate repairs required
+  * Replacement recommended
+- **Maintenance Details** (`maintenance_details`, text, optional): Describe the maintenance or repairs needed.
+- **Estimated Repair/Maintenance Cost** (`estimated_repair_cost`, number, optional): The estimated cost of repairs or maintenance.
+- **Recommended Actions** (`recommended_actions`, select_multiple, required): Select all actions recommended for this asset.
+  * Continue in service
+  * Monitor condition
+  * Schedule maintenance
+  * Urgent repairs needed
+  * Replacement planned
+  * Disposal/Salvage
+- **Priority Level for Action** (`priority_level`, select_one, required): How urgent the recommended actions are.
+  * Routine
+  * Medium
+  * High
+  * Critical
+  * No action needed
+- **Timeline for Recommended Action** (`timeline_for_action`, select_one, optional): When the action should be completed.
+  * Immediate
+  * Within 1 month
+  * Within 3 months
+  * Within 6 months
+  * Within 1 year
+  * No urgent timeline
+- **Inspector Comments** (`inspector_comments`, text, optional): Any additional observations from the inspection.
+- **Photos Attached?** (`photos_attached`, select_one, optional): Whether photos were attached to this inspection record.
+  * Yes
+  * No
+- **Follow-up Inspection Required?** (`followup_required`, select_one, optional): Whether a follow-up inspection is needed.
+  * Yes
+  * No
+  * To be determined
 
-</thinking>
+## Tips
+- Use this checklist for capital assets only — routine or low-value items may have a simpler inspection process.
+- Complete every rating field, even if the answer is "No concerns" or "No maintenance needed", so the record is complete.
+- If you are unsure about any field, refer to your facility's inspection guidelines or contact facility management.
+- Attach photos of any damage or safety concerns when possible to support your recommendations.
 
-**Tips**
-
-*   This form is used to document the condition of capital assets and identify maintenance needs.
-*   The form is divided into several sections, each addressing a different aspect of the asset's condition.
-*   Complete the form accurately and thoroughly to ensure that the asset is properly maintained and any issues are addressed in a timely manner.
-*   Use the form for capital assets only.
-*   If you are unsure about any field, please refer to the relevant section for clarification.
-*   If you have any questions or concerns, please contact your supervisor or facility management.
+## Before Publishing
+This checklist is used for safety-related inspections, so it must not imply that an inspection clears an asset as fully safe or compliant — a completed checklist is a record of observations, not a certification. Before publishing it, confirm with your facility or safety team which fields they need to be required (for example, safety details whenever a safety concern is reported), and decide whether the note sections should display the raw "-- Section --" markers or clean section titles. Since asset values and repair costs are collected, check whether cost data should be visible to all inspectors or restricted to management, and ensure inspection records are stored per your asset-management and document-retention policies.

@@ -1,95 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: programming_course_enrollment_form
+    title: Programming Course Enrollment Form
     pages:
     - id: 1
       name: first_name
-      label: first name
-      hint: null
+      label: First Name
+      hint: Your given name as it should appear on the class roster.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: last name
-      hint: null
+      label: Last Name
+      hint: Your family name as it should appear on the class roster.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where we will send your confirmation, schedule, and course materials.
       type: email
       options: []
       required: true
     - id: 4
       name: birth_date
-      label: birth date
-      hint: null
+      label: Date of Birth
+      hint: Used to confirm age eligibility for the course you chose.
       type: date
       options: []
       required: true
     - id: 5
       name: phone_number
-      label: phone number
-      hint: null
+      label: Phone Number
+      hint: Optional - used only if a class change or cancellation needs a quick notice.
       type: text
       options: []
       required: false
     - id: 6
       name: course_id
-      label: course id
-      hint: null
+      label: Course Selection
+      hint: Pick the course you want to enroll in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Intro to Python
+      - Web Development Fundamentals (HTML, CSS, JavaScript)
+      - Java Programming
+      - Data Structures and Algorithms
+      - SQL and Databases
       required: true
     - id: 7
       name: enrolled_date
-      label: enrolled date
-      hint: null
+      label: Enrollment Date
+      hint: The date you submitted this enrollment - usually today.
       type: date
       options: []
       required: false
     - id: 8
-      name: course_name
-      label: course name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: student_grade
-      label: student grade
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: enrolled_by
-      label: enrolled by
-      hint: null
+      name: preferred_schedule
+      label: Preferred Schedule
+      hint: When you would like to attend; we place you in the closest available section.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Weekday evenings
+      - Weekday mornings
+      - Weekends
+      - Self-paced online
+      required: true
+    - id: 9
+      name: experience_level
+      label: Programming Experience Level
+      hint: Be honest - this helps instructors pace the class; there is no wrong answer.
+      type: select_one
+      options:
+      - Complete beginner
+      - Some experience (tutorials or school classes)
+      - Intermediate (built small projects)
+      - Advanced (professional or long-term practice)
+      required: true
+    - id: 10
+      name: enrolled_by
+      label: Enrolling As
+      hint: Who is completing this enrollment.
+      type: select_one
+      options:
+      - Myself
+      - Parent or guardian
+      - School counselor or teacher
+      - Employer sponsor
       required: false
     - id: 11
       name: program_year
-      label: program year
-      hint: null
+      label: Program Year
+      hint: The academic year you are enrolling for, for example 2026.
       type: number
       options: []
       required: true
     - id: 12
       name: program_name
-      label: program name
-      hint: null
+      label: Program or Cohort Name
+      hint: Optional - if you were told to join a specific cohort or certificate track, enter it here.
       type: text
       options: []
       required: false

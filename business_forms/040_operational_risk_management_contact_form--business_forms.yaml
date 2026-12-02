@@ -1,73 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: operational_risk_management_contact_form
+    title: Operational Risk Management Contact Form
     pages:
     - id: 1
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: staff_name
-      label: staff_name
-      hint: null
+      name: reporter_name
+      label: Your Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: reporter_email
+      label: Work Email
+      hint: Enter your work email for follow-up.
+      type: email
+      options: []
+      required: true
     - id: 3
       name: department
-      label: department
-      hint: null
+      label: Department
+      hint: Select the department affected or reporting the risk.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Operations
+      - Finance
+      - Compliance
+      - IT and Security
+      - Human Resources
+      - Other
+      required: true
     - id: 4
-      name: description
-      label: description
-      hint: null
+      name: risk_title
+      label: Risk Title
+      hint: Enter a short title for the risk.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: risk_type
-      label: risk_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: risk_description
+      label: Risk Description
+      hint: Describe the risk, its cause, and potential impact.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: risk_level
-      label: risk_level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: false
-    - id: 7
       name: risk_category
-      label: risk_category
-      hint: null
+      label: Risk Category
+      hint: Select the primary risk category.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Process Failure
+      - People and Staffing
+      - Systems and Technology
+      - External Event
+      - Compliance and Legal
+      required: true
+    - id: 7
+      name: risk_level
+      label: Risk Level
+      hint: Assess the severity if the risk materializes.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
     - id: 8
-      name: risk_frequency
-      label: risk_frequency
-      hint: null
+      name: likelihood
+      label: Likelihood
+      hint: Estimate how likely the risk is to occur.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Rare
+      - Unlikely
+      - Possible
+      - Likely
+      - Almost Certain
+      required: true
+    - id: 9
+      name: mitigation_status
+      label: Mitigation Status
+      hint: Indicate whether controls are already in place.
+      type: select_one
+      options:
+      - No Action Yet
+      - Mitigation Planned
+      - Controls in Place
+      - Monitoring Ongoing
+      required: false
+    - id: 10
+      name: desired_follow_up
+      label: Preferred Follow-Up Method
+      hint: Choose how the risk team should contact you.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - In-Person Meeting
       required: false

@@ -1,208 +1,154 @@
 inputSchema:
   type: object
   properties:
-    title: it_system_access_offboarding_form
+    title: IT System Access Offboarding Form
     pages:
     - id: 1
-      name: user_info
-      label: user_info
-      hint: null
+      name: employee_name
+      label: Employee name
+      hint: Full name of the employee whose system access is being removed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: employee_id
-      label: employee_id
-      hint: null
-      type: number
+      label: Employee ID
+      hint: Internal employee number or HR reference used to find the person.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: job_title
-      label: job_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: last_login_date
-      label: last_login_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: system_access_date
-      label: system_access_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: reason_for_offboarding
-      label: reason_for_offboarding
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: manager_confirmation
-      label: manager_confirmation
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: system_admin
-      label: system_admin
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: user_info_1
-      label: user_info_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: it_department
-      label: it_department
-      hint: null
+      name: department
+      label: Department
+      hint: Department the employee belonged to at the time of departure.
       type: select_one
       options:
       - HR
       - IT
       - Marketing
       - Finance
+      - Operations
+      - Legal
+      - Other
+      required: true
+    - id: 4
+      name: job_title
+      label: Job title
+      hint: The employee's most recent title.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: last_working_day
+      label: Last working day
+      hint: The official last day the employee works.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: access_removal_date
+      label: Access removal date
+      hint: The date this offboarding request is processed.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: offboarding_reason
+      label: Offboarding reason
+      hint: Why the employee is leaving and their access must be revoked.
+      type: select_one
+      options:
+      - Resignation
+      - Termination
+      - Contract ended
+      - Internal transfer
+      - Retirement
+      - Other
+      required: true
+    - id: 8
+      name: systems_to_revoke
+      label: Systems to revoke access to
+      hint: Select every system the employee should lose access to. If in doubt, list all systems the person used.
+      type: select_multiple
+      options:
+      - Email
+      - VPN or network
+      - HR portal
+      - Finance systems
+      - CRM
+      - Internal wiki
+      - Code repository
+      - Shared drives
+      - SaaS admin consoles
+      - Company phone
+      - Building access
+      - All systems
+      required: true
+    - id: 9
+      name: manager_name
+      label: Manager name
+      hint: Name of the employee's manager approving this offboarding.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: manager_approval
+      label: Manager approval
+      hint: Confirm the manager approves removing this employee's access.
+      type: select_one
+      options:
+      - Approved
+      - Not approved
       required: true
     - id: 11
-      name: system_password
-      label: system_password
-      hint: null
+      name: hr_reference
+      label: HR offboarding reference
+      hint: Ticket, case, or notice number from HR confirming the departure.
       type: text
       options: []
       required: false
     - id: 12
-      name: system_access
-      label: system_access
-      hint: null
+      name: devices_to_recover
+      label: Devices to recover
+      hint: Select any company devices the employee should return.
       type: select_multiple
       options:
-      - Access to email
-      - Access to network
-      - Access to phone
-      - Access to shared files
-      - Access to system resources
-      - Access to system admin tools
-      - Access to company database
-      - Access to user profiles
-      - Access to system backups
-      - Access to security logs
-      - Access to system configurations
-      - Access to system updates
-      - Access to all systems
-      required: true
+      - Laptop
+      - Desktop
+      - Monitor
+      - Phone
+      - Tablet
+      - Access badge
+      - Peripherals
+      - None
+      required: false
     - id: 13
-      name: comments
-      label: comments
-      hint: null
+      name: it_admin_name
+      label: IT administrator
+      hint: Name of the person executing the access removal.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: date_of_offboarding
-      label: date_of_offboarding
-      hint: null
+      name: removal_completed_date
+      label: Removal completion date
+      hint: When access was actually revoked across the selected systems.
       type: date
       options: []
       required: false
     - id: 15
-      name: it_support_contact
-      label: it_support_contact
-      hint: null
+      name: revocation_confirmed
+      label: Access revocation confirmed
+      hint: Confirm that access was successfully removed in every selected system.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 16
+      name: notes
+      label: Notes
+      hint: Anything else relevant to this offboarding, such as follow-ups or exceptions.
       type: text
       options: []
       required: false
-    - id: 16
-      name: it_support_email
-      label: it_support_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: system_admin_notes
-      label: system_admin_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: system_user
-      label: system_user
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Deleted
-      - Blocked
-      - Locked
-      - Pending
-      - Suspend
-      - Unknown
-      required: true
-    - id: 19
-      name: system_access_date
-      label: system_access_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: manager_confirmation
-      label: manager_confirmation
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: it_systems
-      label: it_systems
-      hint: null
-      type: select_multiple
-      options:
-      - Email
-      - Network
-      - System Resources
-      - System Admin Tools
-      - Company Database
-      - User Profiles
-      - System Backups
-      - Security Logs
-      - System Configurations
-      - System Updates
-      - All Systems
-      required: true
-    - id: 22
-      name: it_system_access
-      label: it_system_access
-      hint: null
-      type: select_multiple
-      options:
-      - Access to email
-      - Access to network
-      - Access to phone
-      - Access to shared files
-      - Access to system resources
-      - Access to system admin tools
-      - Access to company database
-      - Access to user profiles
-      - Access to system backups
-      - Access to security logs
-      - Access to system configurations
-      - Access to system updates
-      - Access to all systems
-      required: true

@@ -1,29 +1,41 @@
 # Education Platform Interview Question Form - Help Guide
 ## Purpose
-This form is designed to collect information about a candidate's education background, work experience, skills, and other relevant details for educational purposes.
+This form collects background information from candidates applying for teaching or education roles on an online learning platform. It is filled out by the applicant before the interview to give the interview team an overview of their experience, skills, languages, and availability. The form captures contact details, education background, experience level, subject expertise, and scheduling availability.
 
 ## How To Complete This Form
-- Read each section carefully and fill in the required information accurately.
-- Select the appropriate options from the dropdown menus where applicable.
-- Fill in the text fields with your current and desired job titles, education background, and any other relevant details.
-- Make sure to include your current email and phone number for contact purposes.
+To complete this form, follow these steps:
+
+1. Enter your full name, email, and phone number so the interview team can contact you.
+2. Select your current location, experience level, and English proficiency.
+3. Select the skills, languages, and subject areas that apply to you.
+4. Add your education background, current job title, and preferred availability.
+5. Add any additional notes, select today's date, and submit.
 
 ## Field-by-Field Explanation
-- **candidate_name (Text, Optional)**: Enter your name as you would like it to be displayed on the platform.
-- **email (Email, Optional)**: Enter your professional email address.
-- **phone_number (Text, Optional)**: Enter your contact phone number.
-- **what_is_your_current_location (Select One, Optional)**: Select your current location.
-- **what_skills_are_you_familiar_with (Select Multiple, Optional)**: Select the skills you are familiar with.
-- **what_is_your_education_background (Text, Optional)**: Describe your education background.
-- **date_of_birth (Date, Optional)**: Enter your date of birth.
-- **time_of_day (Time, Optional)**: Enter your available time of day.
-- **note (Note, Optional)**: Add any additional notes or comments about your experience.
-- **what_is_your_level_of_experience (Select Multiple, Optional)**: Select your level of experience.
-- **date_of_application (Date, Optional)**: Enter the date you are applying.
-- **what_is_your_current_job_title (Select One, Optional)**: Select your current job title.
-- **what_is_your_language (Select Multiple, Optional)**: Select your language proficiency.
-- **note (Note, Optional)**: Add any additional notes or comments.
-- **what_is_your_level_of_english_proficiency (Select One, Optional)**: Select your level of English proficiency.
-- **what_is_your_area_of_expertise (Select Multiple, Optional)**: Select your areas of expertise.
+- **Candidate Full Name** (Text, required): Enter your full name as you would like it shown on your application.
+- **Email Address** (Email, required): Enter the email address where the interview team can contact you.
+- **Phone Number** (Text, optional): Enter a phone number where you can be reached for interview scheduling.
+- **Current Location** (Single choice, required): Select the region where you are currently based.
+- **Skills You Are Familiar With** (Multiple choice, optional): Select all the skills you have experience with.
+- **Education Background** (Text, optional): Describe your education, including degrees, certifications, and institutions.
+- **Current Job Title** (Text, optional): Enter your current job title, if you are employed.
+- **Level of Experience** (Single choice, required): Select the level of experience that best describes you.
+- **Languages You Speak** (Multiple choice, optional): Select all the languages you can work in.
+- **English Proficiency** (Single choice, required): Select the level of English proficiency that best describes your speaking and writing.
+- **Area of Expertise** (Multiple choice, optional): Select the subject areas you can teach or support.
+- **Preferred Availability** (Multiple choice, optional): Select the times of day you are generally available.
+- **Additional Notes** (Text, optional): Add any other information you want the interview team to know.
+- **Application Date** (Date, optional): Select the date you are submitting this form.
 
-Please note that some fields are optional, and you should only fill them in if you feel they are relevant to your application. If you have any doubts or questions, please reach out to the platform administrators.
+## Before Publishing
+- This form collects personal information such as name, contact details, and education history. Check your platform's privacy policy and any applicable data protection rules before collecting it, and tell candidates how their data will be used.
+- Only require fields you genuinely need to screen candidates. Location, experience level, and English proficiency are marked required here; adjust them to match your actual hiring criteria.
+- If the role requires teaching credentials, certifications, or background checks, ask about them explicitly and confirm your requirements rather than assuming a degree implies authorization to teach.
+- Make clear what happens after submission, such as how long candidates should wait to hear back, so applicants are not left guessing.
+- Do not imply that completing this form guarantees an interview, a job offer, or any credential.
+
+## Tips
+* Fill in your contact details accurately — the interview team will use them to reach you.
+* Select only the skills, languages, and subject areas you genuinely have, so the interviewer can plan appropriate questions.
+* Be honest about your experience level; the interview will explore what you listed.
+* If a field does not apply to you, leave it blank rather than guessing.

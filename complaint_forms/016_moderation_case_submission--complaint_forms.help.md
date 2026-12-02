@@ -1,47 +1,53 @@
-# moderation_case_submission - Help Guide
+# Moderation Case Submission Form - Help Guide
+
 ## Purpose
-The "moderation_case_submission" form is designed for submitting incident reports for moderation review. It helps track and manage incidents, including their priority, status, and follow-up details.
+
+The Moderation Case Submission Form lets community team members log content and user reports that need review, so incidents can be triaged, assigned and followed up in a consistent order. It collects the reason for the report, the affected content or user, the date and priority of the case, and contact details so reviewers can follow up with the reporter. Any moderation team with a review queue can use it to keep track of open, in-progress, and resolved cases.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. **Provide clear and detailed description** of the incident in the "Incident Description" field.
-2. Select the **priority** of the incident from the dropdown menu (Low, Medium, High).
-3. Choose the **status** of the incident from the dropdown menu (In Progress, Completed, Resolved).
-4. Enter the **date** and **time** of the incident in the respective fields.
-5. Specify the **case manager** and **incident reporter** (optional).
-6. Enter the **incident reporter's email** and **phone number** (optional).
-7. **Enter any additional follow-up details** in the "Follow-up Details" field (optional).
-8. Schedule the **follow-up date** and **next update date** (optional).
-9. **Track follow-up status** from the dropdown menu (In Progress, Completed, Resolved).
-10. **Mark the last updated date** and **next update date** (optional).
-11. Select the **assigned tool** for the case.
-12. Enter the **created by** and **updated by** fields (optional).
-13. **Enter the form ID**.
-14. Finally, ensure that all fields are filled out completely, as marked as "required" in the form.
+1. Read this help guide carefully before starting the form, so you know what the form collects.
+2. Choose the reason for the report from the dropdown, and describe the incident in detail.
+3. Enter the date and time of the incident, and the exact URL or username that you are reporting.
+4. Set the case priority and status, and name the case manager assigned to review it.
+5. Add the reporter contact details and any supporting evidence that can help the team act.
+6. Record any action already taken, such as a warning or a content removal.
+7. If a follow-up is needed, set a follow-up date and note who is responsible for it.
+8. Add anything confidential in Internal Notes, which is only meant for the moderation team.
 
 ## Field-by-Field Explanation
-### Incident Details
-* **Incident Description**: Please provide a clear and detailed description of what happened.
-* **Incident Date**: Enter the date of the incident.
-* **Incident Time**: Enter the time of the incident.
-* **Incident Status**: Select the status of the incident (In Progress, Completed, Resolved).
-* **Case Priority**: Choose the priority of the incident (Low, Medium, High).
-* **Case Manager**: Enter the name of the case manager.
-* **Incident Reporter**: Enter the name of the incident reporter (optional).
-* **Incident Reporter Email**: Enter the email of the incident reporter (optional).
-* **Incident Reporter Phone**: Enter the phone number of the incident reporter (optional).
-* **Follow-up Details**: Provide any additional follow-up details (optional).
-* **Follow-up Schedule**: Schedule the next follow-up date and time (optional).
-* **Follow-up Manager**: Enter the name of the follow-up manager (optional).
-* **Follow-up Note**: Enter any follow-up notes (optional).
-* **Follow-up Status**: Track the follow-up status (optional).
-* **Form ID**: Enter the form ID.
-* **Assigned Tool**: Enter the assigned tool for the case.
-* **Created By**: Enter the name of who created the form.
-* **Created At**: Enter the date and time the form was created.
-* **Updated By**: Enter the name of who updated the form (optional).
-* **Updated At**: Enter the date and time the form was updated (optional).
-* **Incident Tags**: Enter keywords separated by commas to categorize the incident.
-* **Tags**: Select multiple tags to categorize the incident.
-* **Last Updated**: Track the last updated date for the form.
+
+- **Reason for Report** (select_one, required): Pick the category the report falls under, such as harassment, spam, or copyright infringement.
+- **Incident Description** (text, required): Explain what happened, who was involved, and when, in enough detail for a moderator who was not there.
+- **Incident Date** (date, required): The date the incident occurred.
+- **Incident Time** (time, required): The time of the incident, in 24-hour format.
+- **Reported Content or User** (text, required): The URL of the content or the username being reported, so the team can find it.
+- **Case Priority** (select, required): How urgent the case is, from low to urgent, where urgent is for active harm or repeat violations.
+- **Case Status** (select, required): Open, in progress, resolved, or closed, to reflect the current state of the case.
+- **Case Manager** (text, optional): The moderation team member handling the case.
+- **Reporter Name** (text, optional): The person filing the report.
+- **Reporter Email** (email, optional): A way to reach the reporter with further questions.
+- **Reporter Phone** (text, optional): Optional phone contact for the reporter.
+- **Affected Account** (text, optional): The account affected by the incident, when it differs from the registered user that is being reported.
+- **Action Taken** (select_multiple, optional): Warnings, content removals, account suspensions, escalations, or deferrals already applied.
+- **Case Number** (text, optional): Internal reference number, if your system uses one.
+- **Moderation Tool Used** (text, optional): The tool or queue the case was routed through.
+- **Evidence Notes** (text, optional): Screenshots, timestamps, or transcripts that support the report.
+- **Follow-Up Needed** (select, required): Whether the case needs a scheduled follow-up.
+- **Follow-Up Date** (date, optional): When the next follow-up is due.
+- **Follow-Up Manager** (text, optional): Who is responsible for the follow-up.
+- **Follow-Up Note** (text, optional): What still needs to happen before the case can close.
+- **Follow-Up Status** (select, optional): Pending, in progress, or completed.
+- **Policy Violated** (select, optional): The policy or guidelines the report appears to violate, if known.
+- **Internal Notes** (text, optional): Confidential notes for the moderation team only, not for publication.
+- **Report Source** (text, optional): How the report was received, e.g. in-app report, email, or the portal.
+
+## Tips
+
+- The more specific the reported URL or username, the faster the team can resolve the case.
+- Capture screenshots before content is removed, so evidence is preserved.
+- Update the case status after every action and add a follow-up note, so the next person opening the case can see what is left to do.
+
+## Before Publishing
+
+This is a general template for moderation case management, not a legal or regulatory tool. Review it so the priority levels, statuses, and "Action taken" options reflect the workflow your team actually performs, and remove any routes and actions your team does not support. Reports can contain personal data of both the reporter and the reported user, so confirm how the data will be stored, who can access it, and when it will be deleted or handled, that the platform's terms of service, privacy policy, and relevant local law are respected. Review this guidance before publishing the form.

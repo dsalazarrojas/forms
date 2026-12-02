@@ -1,72 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: forestry_equipment_check_out_form
+    title: Forestry Equipment Check-Out Form
     pages:
     - id: 1
+      name: borrower_name
+      label: Borrower Name
+      hint: Full name of the person taking the equipment
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: borrower_email
+      label: Borrower Email
+      hint: Work email for return reminders
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: borrower_phone
+      label: Borrower Phone
+      hint: Cell or office number where you can be reached in the field
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: department_crew
+      label: Department or Crew
+      hint: e.g., Silviculture, Fire Crew, Inventory Team
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: equipment_type
       label: Equipment Type
-      hint: null
+      hint: Select the primary equipment being checked out
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: equipment_size
-      label: Equipment Size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
+      - Chainsaw
+      - Brush Cutter
+      - Increment Borer
+      - Diameter Tape and Clinometer Kit
+      - GPS Unit
+      - Safety Kit — Helmet, Chaps, Gloves
+      - Other — Describe Below
+      required: true
+    - id: 6
+      name: equipment_id
+      label: Equipment ID or Serial Number
+      hint: Tag or serial from the tool room inventory list
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: quantity
       label: Quantity
-      hint: null
+      hint: Number of units being checked out
       type: number
       options: []
-      required: false
-    - id: 4
-      name: start_date
-      label: Start Date
-      hint: null
+      required: true
+    - id: 8
+      name: condition_at_checkout
+      label: Condition at Check-Out
+      hint: Note any existing damage or wear before taking it
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: checkout_date
+      label: Check-Out Date
+      hint: Date you take possession
       type: date
       options: []
-      required: false
-    - id: 5
-      name: end_date
-      label: End Date
-      hint: null
+      required: true
+    - id: 10
+      name: expected_return_date
+      label: Expected Return Date
+      hint: Date you will return the equipment to the tool room
       type: date
       options: []
-      required: false
-    - id: 6
-      name: equipment_description
-      label: Equipment Description
-      hint: null
-      type: note
+      required: true
+    - id: 11
+      name: work_location
+      label: Work Location
+      hint: Forest unit, stand, or site where equipment will be used
+      type: text
       options: []
-      required: false
-    - id: 7
-      name: contact_name
-      label: Contact Name
-      hint: null
+      required: true
+    - id: 12
+      name: intended_use
+      label: Intended Use
+      hint: Briefly describe the task, e.g., timber marking, hazard tree felling
       type: text
       options: []
       required: false
-    - id: 8
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+    - id: 13
+      name: supervisor_approval
+      label: Supervisor Approval
+      hint: Supervisor confirms the borrower is trained for this equipment
+      type: select_one
+      options:
+      - Approved — Borrower Trained
+      - Approved with Conditions
+      - Not Approved
+      required: true
+    - id: 14
+      name: return_condition
+      label: Condition at Return
+      hint: To be completed at return — note damage, cleaning, fuel level
       type: text
       options: []
       required: false

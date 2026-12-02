@@ -68,3 +68,9 @@ This form is designed to register volunteers for conservation activities. It hel
 *   **Additional Comments** (33, `additional_comments`, optional): Provide any additional comments or information you think we should know.
 *   **Your Signature** (34, `volunteer_signature`, required): Sign your name to confirm your registration.
 *   **Registration Status** (35, `registration_status`, required): Check your registration status for our administrative records.
+
+## Before Publishing
+* This form collects health and safety-relevant information (physical ability, limitations, emergency contacts) and includes consent fields for minors and a background check. Confirm that field volunteers and their leaders are covered by your liability policy, and that the liability waiver has been reviewed by someone authorized to accept it on your organization's behalf.
+* The "Are You Under 18" field must be paired with a real process for collecting parent or guardian consent before a minor can join an event. Do not rely on the form alone.
+* If you run background checks, confirm that your process follows applicable local rules for screening volunteers and handling the results.
+* Verify that the liability waiver and photo release language matches your current legal documents. The form does not, by itself, establish insurance coverage or legal protection, so have the waiver language reviewed before publishing.

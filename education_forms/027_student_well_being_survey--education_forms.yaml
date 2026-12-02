@@ -4,201 +4,144 @@ inputSchema:
     title: Student Well Being Survey
     pages:
     - id: 1
-      name: student_school_experience
+      name: school_experience
       label: How do you feel when at school?
-      hint: null
+      hint: Select the words that best describe how you usually feel at school.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Happy
+      - Comfortable
+      - Stressed
+      - Anxious
+      - Safe
+      - Bored
+      required: true
     - id: 2
-      name: student_school_experience_score
-      label: How would you rate your school experience?
-      hint: null
+      name: school_experience_rating
+      label: How would you rate your overall school experience?
+      hint: Rate it from 1 (very poor) to 10 (excellent).
       type: number
       options: []
       required: false
     - id: 3
-      name: student_home_experience
+      name: home_experience
       label: How do you feel when at home?
-      hint: null
+      hint: Select the words that best describe how you usually feel at home.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Happy
+      - Comfortable
+      - Stressed
+      - Anxious
+      - Safe
+      - Bored
+      required: true
     - id: 4
-      name: student_home_experience_score
-      label: How would you rate your home experience?
-      hint: null
+      name: home_experience_rating
+      label: How would you rate your overall home experience?
+      hint: Rate it from 1 (very poor) to 10 (excellent).
       type: number
       options: []
       required: false
     - id: 5
-      name: student_family_support
-      label: How much family support do you have?
-      hint: null
-      type: select_multiple
+      name: family_support
+      label: How much support do you get from your family?
+      hint: Select the option that best describes the support you receive at home.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - A lot of support
+      - Some support
+      - A little support
+      - No support
+      required: true
     - id: 6
-      name: student_family_support_score
-      label: How much family support do you have?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: friends_support
+      label: How much support do you get from your friends?
+      hint: Select the option that best describes the support you receive from friends.
+      type: select_one
+      options:
+      - A lot of support
+      - Some support
+      - A little support
+      - No support
+      required: true
     - id: 7
-      name: student_friends_support
-      label: How much friend support do you have?
-      hint: null
+      name: class_experience
+      label: How do you feel when in class?
+      hint: Select the words that best describe how you usually feel during class.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Engaged
+      - Comfortable
+      - Stressed
+      - Anxious
+      - Confused
+      - Bored
+      required: true
     - id: 8
-      name: student_friends_support_score
-      label: How much friend support do you have?
-      hint: null
+      name: class_experience_rating
+      label: How would you rate your class experience?
+      hint: Rate it from 1 (very poor) to 10 (excellent).
       type: number
       options: []
       required: false
     - id: 9
-      name: student_class_experience
-      label: How do you feel when in class?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: student_class_support
-      label: Do you have class support?
-      hint: null
+      name: teacher_support
+      label: How often do you get help from teachers when you need it?
+      hint: Select the option that best describes how often you receive help.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Always
+      - Often
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
+    - id: 10
+      name: learning_style_rating
+      label: How well do you feel you learn in your classes?
+      hint: Rate it from 1 (very poorly) to 10 (very well).
+      type: number
+      options: []
       required: false
     - id: 11
-      name: student_class_experience_score
-      label: How would you rate your class experience?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: emotion_regulation
+      label: How would you describe the way you manage your emotions?
+      hint: Select the option that best describes your experience.
+      type: select_one
+      options:
+      - I usually manage them well
+      - I manage them most of the time
+      - I sometimes struggle
+      - I often struggle
+      required: true
     - id: 12
-      name: student_teaching_style_prophets
-      label: How do you feel when the teacher talks?
-      hint: null
-      type: select_multiple
+      name: sense_of_control
+      label: How often do you feel in control of your life?
+      hint: Select the option that best describes how often you feel in control.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Always
+      - Often
+      - Sometimes
+      - Rarely
+      - Never
+      required: true
     - id: 13
-      name: student_teaching_style_prophets_score
-      label: How would you rate your teaching style?
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: self_acceptance
+      label: How would you describe the way you accept yourself?
+      hint: Select the option that best describes your experience.
+      type: select_one
+      options:
+      - I accept myself as I am
+      - I mostly accept myself
+      - I sometimes struggle to accept myself
+      - I often struggle to accept myself
+      required: true
     - id: 14
-      name: student_teaching_style_prophets
-      label: How often do you get help from teachers?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: student_teaching_style_prophets_score
-      label: How often would you rate getting help from teachers?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: student_learning_style_prophets
-      label: How do you learn best?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: student_learning_style_prophets_score
-      label: prophets how would you rate how you learn best?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: student_teaching_style_prophets_score_2
-      label: How would you rate how often you get help from teachers?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: student_learning_style_prophets_score_2
-      label: How would you rate how often do you learn best?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: student_self_regulation
-      label: How do you regulate your emotions?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: student_self_regulation_score
-      label: How often do you regulate your emotions?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: student_self_mastery
-      label: prophets do you feel in control?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: student_self_mastery_score
-      label: How often do you feel in control?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: student_self_acceptance
-      label: How do you accept yourself?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: student_self_acceptance_score
-      label: How often do you accept yourself?
-      hint: null
-      type: number
+      name: additional_comments
+      label: Anything else you would like to share?
+      hint: Add any other thoughts about your well-being at school or home.
+      type: text
       options: []
       required: false

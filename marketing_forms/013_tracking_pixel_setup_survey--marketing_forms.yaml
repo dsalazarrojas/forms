@@ -1,201 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: tracking_pixel_setup_survey
+    title: Tracking Pixel Setup Survey
     pages:
     - id: 1
-      name: tracking_pixel_survey_id
-      label: tracking_pixel_survey_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
       name: company_name
-      label: company_name
-      hint: null
+      label: Company Name
+      hint: Enter your company's name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: website_url
+      label: Website URL
+      hint: Enter the full website URL where tracking pixels will be installed.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: website_domain
-      label: website_domain
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person responsible for this setup.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email where the setup team can reach you.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional. Enter a phone number for the contact.
       type: text
       options: []
       required: false
-    - id: 4
+    - id: 6
+      name: current_tracking
+      label: Tracking Tools Already in Place
+      hint: Optional. Select any tracking tools that are already installed on your site.
+      type: select_multiple
+      options:
+      - Google Analytics
+      - Google Ads Pixel
+      - Meta (Facebook) Pixel
+      - LinkedIn Insight Tag
+      - None
+      - Not Sure
+      required: false
+    - id: 7
+      name: google_pixel_id
+      label: Google Pixel ID
+      hint: Optional. If you already have a Google Ads pixel ID, paste it here.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: meta_pixel_id
+      label: Meta (Facebook) Pixel ID
+      hint: Optional. If you already have a Meta pixel ID, paste it here.
+      type: text
+      options: []
+      required: false
+    - id: 9
       name: implementation_status
-      label: implementation_status
-      hint: null
+      label: Implementation Status
+      hint: Choose the current status of your tracking pixel setup.
       type: select_one
       options:
       - Not Started
       - In Progress
       - Implemented
-      required: false
-    - id: 5
-      name: google_pixel_id
-      label: google_pixel_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: google_tag_id
-      label: google_tag_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: facebook_pixel_id
-      label: facebook_pixel_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: google_pixel_tracking_status
-      label: google_pixel_tracking_status
-      hint: null
-      type: select_one
-      options:
-      - Enabled
-      - Disabled
-      - Not Required
-      required: false
-    - id: 9
-      name: facebook_pixel_tracking_status
-      label: facebook_pixel_tracking_status
-      hint: null
-      type: select_one
-      options:
-      - Enabled
-      - Disabled
-      - Not Required
-      required: false
+      required: true
     - id: 10
-      name: google_pixel_tracking_error_messages
-      label: google_pixel_tracking_error_messages
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: facebook_pixel_tracking_error_messages
-      label: facebook_pixel_tracking_error_messages
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: tracking_report_frequency
-      label: tracking_report_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: tracking_pixel_setup_comments
-      label: tracking_pixel_setup_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: contact_information
-      label: contact_information
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: website_url
-      label: website_url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: tracking_pixel_setup_report_frequency
-      label: tracking_pixel_setup_report_frequency
-      hint: null
-      type: select_multiple
+      name: report_frequency
+      label: Reporting Frequency
+      hint: Optional. Choose how often you would like to receive tracking reports.
+      type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
       required: false
-    - id: 19
-      name: tracking_pixel_setup_report_timezone
-      label: tracking_pixel_setup_report_timezone
-      hint: null
-      type: select_one
+    - id: 11
+      name: tracking_goals
+      label: What Do You Want Tracking to Help With?
+      hint: Optional. Select the goals you hope the tracking setup will support.
+      type: select_multiple
       options:
-      - UTC
-      - GMT
-      - Local Time
+      - Increase Website Traffic
+      - Track Conversions
+      - Retarget Visitors
+      - Measure Ad Campaigns
+      - Other
       required: false
-    - id: 20
-      name: tracking_pixel_setup_report_start_time
-      label: tracking_pixel_setup_report_start_time
-      hint: null
-      type: time
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add any details about your setup or questions for the team.
+      type: text
       options: []
-      required: false
-    - id: 21
-      name: tracking_pixel_setup_report_time
-      label: tracking_pixel_setup_report_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: tracking_pixel_setup_report_end_time
-      label: tracking_pixel_setup_report_end_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: tracking_pixel_setup_report_timezone
-      label: tracking_pixel_setup_report_timezone
-      hint: null
-      type: select_one
-      options:
-      - UTC
-      - GMT
-      - Local Time
-      required: false
-    - id: 24
-      name: tracking_pixel_setup_report_timezone_offset
-      label: tracking_pixel_setup_report_timezone_offset
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: tracking_pixel_setup_report_timezone_offset_unit
-      label: tracking_pixel_setup_report_timezone_offset_unit
-      hint: null
-      type: select_one
-      options:
-      - Hours
-      - Minutes
-      - Seconds
       required: false

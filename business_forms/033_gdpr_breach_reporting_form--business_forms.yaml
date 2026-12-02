@@ -1,144 +1,90 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: gdpr_breach_reporting_form
+    title: GDPR Breach Internal Reporting Form
     pages:
     - id: 1
-      name: incident_date
-      label: Incident Date
-      hint: null
+      name: reporter_name
+      label: Reported By
+      hint: Full name of the person submitting this internal report.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: report_date
+      label: Report Date
+      hint: Date you are submitting this report.
       type: date
       options: []
-      required: false
-    - id: 2
-      name: report_type
-      label: Report Type
-      hint: null
+      required: true
+    - id: 3
+      name: incident_date
+      label: Date Breach Was Discovered
+      hint: When the potential breach was first identified.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: breach_type
+      label: Breach Type
+      hint: Select the category that best describes the breach.
       type: select_one
       options:
-      - Confidentiality
-      - Integrity
-      - Availability
-      required: false
-    - id: 3
-      name: affected_data
-      label: Affected Data
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Confidentiality (unauthorized disclosure)
+      - Integrity (unauthorized alteration)
+      - Availability (loss of access)
+      required: true
     - id: 5
       name: breach_location
-      label: Breach Location
-      hint: null
-      type: select_one
-      options:
-      - Headquarters
-      - Data Center
-      - Cloud
+      label: Breach Location / System
+      hint: Where the breach occurred — e.g., headquarters, data center, cloud service, or endpoint.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: affected_people
-      label: Affected People
-      hint: null
+      name: affected_data
+      label: Categories of Data Affected
+      hint: Describe the types of personal data involved, e.g., names, emails, health data.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: incident_status
-      label: Incident Status
-      hint: null
-      type: select_one
-      options:
-      - In Progress
-      - Resolved
-      - Unknown
+      name: affected_individuals
+      label: Number of Individuals Potentially Affected
+      hint: Best estimate; write Unknown if not yet determined.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: incident_status_note
-      label: Incident Status Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: incident_category
-      label: Incident Category
-      hint: null
-      type: select_one
-      options:
-      - Technical
-      - Human
-      required: false
-    - id: 10
-      name: incident_category_note
-      label: Incident Category Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: affected_assets
-      label: Affected Assets
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: incident_type
-      label: Incident Type
-      hint: null
-      type: select_one
-      options:
-      - Confidentiality
-      - Integrity
-      - Availability
-      required: false
-    - id: 13
       name: incident_description
-      label: Incident Description
-      hint: null
+      label: Description of Incident
+      hint: What happened, how it was discovered, and what has been done so far.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: incident_location
-      label: Incident Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: incident_category_2
-      label: Incident Category 2
-      hint: null
+      required: true
+    - id: 9
+      name: containment_status
+      label: Containment Status
+      hint: Current state of containment.
       type: select_one
       options:
-      - Technical
-      - Human
-      required: false
-    - id: 16
-      name: incident_category_2_note
-      label: Incident Category 2 Note
-      hint: null
+      - Contained
+      - In Progress
+      - Not Yet Contained
+      required: true
+    - id: 10
+      name: dpo_notified
+      label: Data Protection Officer Notified?
+      hint: Has the DPO or privacy team been informed?
+      type: select_one
+      options:
+      - 'Yes'
+      - No — Will Notify Immediately
+      required: true
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other relevant context, risks identified, or next steps.
       type: text
       options: []
       required: false

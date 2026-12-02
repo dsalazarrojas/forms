@@ -128,7 +128,7 @@ inputSchema:
       options:
       - Yes - all current
       - Some due soon
-      - 'False'
+      - No - not current
       - Not applicable
       required: false
     - id: 15
@@ -258,7 +258,7 @@ inputSchema:
       options:
       - Yes - definitely
       - Yes - if required
-      - 'False'
+      - 'No'
       required: true
     - id: 27
       name: home_visit
@@ -267,7 +267,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I consent
-      - 'False'
+      - No - I decline
       required: true
     - id: 28
       name: background_check
@@ -276,7 +276,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I consent
-      - 'False'
+      - No - I decline
       required: true
     - id: 29
       name: motivation

@@ -12,180 +12,82 @@
 inputSchema:
   type: object
   properties:
-    title: step_ten_daily_inventory
+    title: Step Ten Daily Inventory
     pages:
     - id: 1
-      name: step_ten_daily_inventory_1
-      label: introduction
-      hint: null
-      type: text
+      name: inventory_date
+      label: Inventory Date
+      hint: Select the date this daily inventory covers.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: intro_1
-      label: what_is_wrong_with_your_life
-      hint: null
+      name: day_summary
+      label: How Was Your Day?
+      hint: In a few sentences, summarize your day before you begin your inventory.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: step_ten_daily_inventory_1
-      label: what_do_you_feel_when_you_think_about_your_life
-      hint: null
+      name: selfish_moments
+      label: Where Was I Selfish Today?
+      hint: Note any moments when your own wants or needs came before someone else's.
       type: text
       options: []
       required: false
     - id: 4
-      name: step_ten_daily_inventory_2
-      label: what_do_you_feel_when_people_mistreat_you
-      hint: null
+      name: dishonest_moments
+      label: Where Was I Dishonest Today?
+      hint: Consider half-truths, exaggerations, or moments when you withheld the truth.
       type: text
       options: []
       required: false
     - id: 5
-      name: step_ten_daily_inventory_3
-      label: how_long_have_your_feelings_of_worthlessness_feelings_of_inadequacy
-      hint: null
+      name: resentments
+      label: Who Or What Am I Resentful Toward?
+      hint: Name any grudges, annoyances, or anger you are holding onto today.
       type: text
       options: []
       required: false
     - id: 6
-      name: step_ten_daily_inventory_4
-      label: when_your_parents_mistreated_you
-      hint: null
+      name: fears
+      label: What Fears Came Up Today?
+      hint: Describe any worries or fears that surfaced, even small ones.
       type: text
       options: []
       required: false
     - id: 7
-      name: step_ten_daily_inventory_5
-      label: have_you_ever_feel_inferior_to_others
-      hint: null
+      name: harm_caused
+      label: Did I Harm Anyone Today?
+      hint: Reflect on your words, actions, or inaction that may have hurt someone.
       type: text
       options: []
       required: false
     - id: 8
-      name: step_ten_daily_inventory_6
-      label: step_ten_daily_inventory_6
-      hint: null
+      name: amends_needed
+      label: What Do I Need To Make Right?
+      hint: If you caused harm, note who was affected and how you might correct it.
       type: text
       options: []
       required: false
     - id: 9
-      name: step_ten_daily_inventory_7
-      label: do_you_feel_like_you_re_not_belonging_to_the_human_group
-      hint: null
+      name: gratitude
+      label: What Am I Grateful For Today?
+      hint: List at least one thing you are thankful for today.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: step_ten_daily_inventory_8
-      label: do_you_feel_like_you_re_inadequate
-      hint: null
+      name: improvement_plan
+      label: What Will I Do Differently Tomorrow?
+      hint: Choose one concrete action you want to carry forward.
       type: text
       options: []
       required: false
     - id: 11
-      name: step_ten_daily_inventory_9
-      label: do_you_feel_like_yourself
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: step_ten_daily_inventory_10
-      label: do_you_feel_like_your_moods
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: step_ten_daily_inventory_11
-      label: do_you_feel_like_your_moods_affect_your_feelings
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: step_ten_daily_inventory_12
-      label: do_you_feel_like_your_moods_affect_your_actions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: step_ten_daily_inventory_13
-      label: do_you_feel_like_your_moods_affect_your_physical_health
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: step_ten_daily_inventory_14
-      label: step_ten_daily_inventory_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: step_ten_daily_inventory_15
-      label: do_you_feel_like_your_moods_affect_your_relationships
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: step_ten_daily_inventory_14_5
-      label: do_you_feel_like_your_moods_affect_your_relationships__5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: step_ten_daily_inventory_14_10
-      label: do_you_feel_like_your_moods_affect_your_relationships__10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: step_ten_daily_inventory_14_15
-      label: do_you_feel_like_your_moods_affect_your_relationships__15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: step_ten_daily_inventory_16
-      label: do_your_moods_affect_your_thoughts_of_your_body
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: step_ten_daily_inventory_17
-      label: do_your_moods_affect_your_thoughts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: step_ten_daily_inventory_18
-      label: do_your_moods_affect_your_thoughts__2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: step_ten_daily_inventory_19
-      label: do_your_moods_affect_your_thoughts__3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: step_ten_daily_inventory_20
-      label: do_your_moods_affect_your_thoughts__4
-      hint: null
+      name: additional_reflections
+      label: Additional Reflections
+      hint: Use this space for anything else that came up during your inventory.
       type: text
       options: []
       required: false

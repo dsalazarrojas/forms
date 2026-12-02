@@ -1,33 +1,38 @@
 # Montessori School Class Enhancement Form - Help Guide
+
 ## Purpose
-The Montessori School Class Enhancement Form is designed to gather feedback from teachers and staff on the performance of a Montessori class. This form will help the school administration to identify areas of improvement and make informed decisions for enhancing the class.
+
+This form lets Montessori teachers and staff submit suggestions for improving a class, such as adding or updating learning materials, adjusting the classroom environment, refining curriculum activities, or improving parent communication. School administration uses the collected suggestions to identify practical enhancements and decide which changes to implement. It captures who is submitting the idea, which class it relates to, the area of focus, and the concrete suggestion.
 
 ## How To Complete This Form
-1. Review the options for "Class Enhancement Form" and select the most accurate answer.
-2. Provide any additional comments or explanations in the "Class Enhancement Form Comments" field.
-3. Select a teacher's name from the list of options.
-4. Select a date and time for the class you're referring to.
-5. Enter the email address of the teacher or staff member providing the feedback.
-6. Enter the contact phone number of the teacher or staff member providing the feedback.
-7. Provide additional comments or explanations in the "Class Enhancement Form Additional Comments" field.
-8. Select a category for the feedback, such as "Feedback Forms" or "Other".
-9. Provide a brief description of the feedback in the "Description" field.
-10. Finally, provide any additional comments or explanations in the "Additional Comments" field.
+
+1. Enter your name and an email or phone number so the administration can follow up.
+2. Name the Montessori class the suggestion relates to and the date the idea was observed.
+3. Select the enhancement area that best fits your suggestion.
+4. Describe the suggestion clearly, including why it would benefit the students.
+5. Add any supporting examples in the additional comments, then submit.
 
 ## Field-by-Field Explanation
-* **Class Enhancement Form** (`class_enhancement_form`, select_one, required/optional): Select this form to provide feedback on the performance of the Montessori class. This is a yes/no option to indicate whether you have any suggestions for improvement.
-* **Class Enhancement Form Comments** (`class_enhancement_form_comments`, text, required/optional): Provide any additional comments or explanations about your feedback.
-* **Teacher** (`teacher_name`, select_one, required/optional): Select the teacher who taught the class you're providing feedback on.
-* **Teacher** (`teacher_name`, select_multiple, required/optional): Select all the teachers who taught the class you're providing feedback on.
-* **Date** (`date`, date, required/optional): Enter the date for the class you're referring to.
-* **Time** (`time`, time, required/optional): Enter the time for the class you're referring to.
-* **Email** (`email`, email, required/optional): Enter the email address of the teacher or staff member providing the feedback.
-* **Phone** (`phone`, text, required/optional): Enter the contact phone number of the teacher or staff member providing the feedback.
-* **Class Enhancement Form Comments** (`class_enhancement_form_comments`, note, required/optional): Provide additional comments or explanations about your feedback.
-* **Category** (`montessori_class_enhancement_form_category`, select_one, required/optional): Select a category for the feedback, such as "Feedback Forms" or "Other".
-* **Description** (`class_enhancement_form_description`, text, required/optional): Provide a brief description of the feedback.
-* **Additional Comments** (`class_enhancement_form_additional_comments`, text, required/optional): Provide additional comments or explanations about your feedback.
 
-## Tips
-* Make sure to select the correct category for the feedback to help the school administration filter and prioritize the suggestions.
-* Keep the feedback brief and to the point, as it's for the enhancement of the Montessori class.
+* **Teacher Name**: The name of the teacher or staff member submitting the suggestion.
+	+ Enter your full name.
+* **Email**: An email address for follow-up.
+	+ Provide an address the administration can use to contact you about the suggestion.
+* **Phone**: A phone number for follow-up, if preferred.
+	+ Provide a number where you can be reached.
+* **Class Name**: The Montessori class the suggestion relates to.
+	+ Enter the class name or level, such as the primary or elementary class.
+* **Date**: The date the class took place or the suggestion was observed.
+	+ Select the date when applicable.
+* **Enhancement Area**: The focus of the suggestion.
+	+ Choose the area that best matches, such as learning materials, the classroom environment, or curriculum.
+* **Suggestion Description**: The enhancement you are suggesting and why it would help.
+	+ Describe the change concretely and explain the benefit to the students.
+* **Additional Comments**: Any other details or examples.
+	+ Add anything that supports the suggestion, such as observed student responses.
+
+## Before Publishing
+
+This is an internal suggestions and feedback form, not a commitment that any suggestion will be implemented. Administration should have a clear process for reviewing and responding to submissions so staff feedback is acknowledged. Keep the enhancement areas aligned with the school's actual classrooms and curriculum rather than adding categories that do not apply. If suggestions will be shared publicly or with parents, treat teacher contact details as private and only share with the administration team.
+
+Note: This help guide is intended to be concrete, concise, and practical. If any field label is unclear, the explanation is based on the best-effort interpretation of the field's purpose.

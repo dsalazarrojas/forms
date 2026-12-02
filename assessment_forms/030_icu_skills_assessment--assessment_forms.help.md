@@ -1,89 +1,32 @@
-# icu_skills_assessment - Help Guide
+# ICU Skills Self-Assessment for Critical Care Staff - Help Guide
+
 ## Purpose
-The icu_skills_assessment form is designed to evaluate the skills of healthcare professionals in ICU settings. This form assesses their knowledge and proficiency in various domains such as basic life support, airway management, medical complications identification, and more.
+
+This form is a self-assessment for nurses, physicians, respiratory therapists, and other critical care staff to reflect on their confidence and competence across core ICU domains. It helps individuals identify strengths and development priorities, and helps educators and unit managers plan targeted training, mentoring, and competency validation. It is not an official competency certification or performance evaluation.
 
 ## How To Complete This Form
-To complete this form, simply select the corresponding options for each domain. For select_one questions, choose only one option. For select_multiple questions, choose all relevant options that apply.
+
+Answer honestly based on what you can do independently today, not what you hope to do after future training. For rating questions choose one level; for checklist questions select all items you can perform without direct supervision. Use the development goals field to note the 1-2 skills you most want to strengthen.
 
 ## Field-by-Field Explanation
-- **Basic Life Support** (select_one, id: 1): Select one of the following options for basic life support: 
-  - CPR
-  - Intubation
-  - Ventilation
-  - Others
 
-- **Airway Management** (select_multiple, id: 2): Select all relevant options for airway management:
-  - Intubation
-  - Ventilation
-  - Oxygenation
+- **Your Full Name** (text, required): Enter your full name for tracking completion and follow-up planning.
+- **Your Role** (select one, required): Choose the clinical role that matches your current assignment.
+- **Years of ICU Experience** (select one, required): Select your total ICU experience so results can be interpreted in context.
+- **Basic Life Support Proficiency** (select one, required): Rate your confidence performing CPR and basic resuscitation. Choose the level that reflects your current need for supervision.
+- **Airway Management Skills** (select multiple): Check every airway skill you can perform without direct supervision.
+- **Cardiac Care Skills** (select multiple): Check the cardiac monitoring and intervention tasks you are competent to perform.
+- **Respiratory Care Skills** (select multiple): Check the ventilator, ABG, and respiratory care tasks you handle independently.
+- **Neurological Care Skills** (select multiple): Check the neurological assessment and monitoring skills you perform.
+- **Medication Management** (select multiple): Check the medication administration and titration tasks you perform independently under protocol.
+- **Patient Safety Practices** (select multiple): Check the safety bundles and practices you routinely apply in daily care.
+- **Pain and Sedation Management** (select multiple): Check the pain and sedation assessment and management approaches you use.
+- **Communication and Teamwork** (select one, required): Rate your confidence with SBAR handovers, interdisciplinary rounds, and closed-loop communication.
+- **Prioritization and Clinical Decision Making** (select one, required): Rate your ability to triage and sequence care when managing multiple critically ill patients.
+- **Error Identification and Management** (select multiple): Check the actions you take when you recognize near-misses or errors.
+- **Priority Development Goals** (text, optional): Briefly list the 1-2 skills you most want to develop in the coming months.
+- **Assessment Date** (date, required): Select the date you completed this assessment.
 
-- **Medical Complications Identification** (select_multiple, id: 3): Select all relevant options for medical complications identification:
-  - Hypertension
-  - Hypoglycemia
-  - Hypoxemia
-  - others
+## Before publishing
 
-- **Cardiac Care** (select_multiple, id: 4): Select all relevant options for cardiac care:
-  - Monitoring
-  - Interventions
-  - Medecine
-
-- **Respiratory Care** (select_multiple, id: 5): Select all relevant options for respiratory care:
-  - Ventilation
-  - Oxygenation
-  - Pneumonia
-
-- **Neurological Care** (text, id: 6): Enter your answer for neurological care:
-
-- **Cardiovascular Care** (select_multiple, id: 7): Select all relevant options for cardiovascular care:
-  - Monitoring
-  - Interventions
-  - Medecine
-
-- **Trauma Care** (select_multiple, id: 8): Select all relevant options for trauma care:
-  - Triage
-  - Resuscitation
-  - Surgery
-
-- **General Principles of Care** (select_multiple, id: 9): Select all relevant options for general principles of care:
-  - Communication
-  - Teamwork
-  - Decision Making
-
-- **Prioritization and Management of Care** (select_multiple, id: 10): Select all relevant options for prioritization and management of care:
-  - Assess
-  - Plan
-  - Intervention
-
-- **Airway Care** (select_multiple, id: 11): Select all relevant options for airway care:
-  - Intubation
-  - Ventilation
-  - Oxygenation
-
-- **Medication Management** (select_multiple, id: 12): Select all relevant options for medication management:
-  - Administer
-  - Monitor
-  - Titrate
-
-- **Patient Safety** (select_multiple, id: 13): Select all relevant options for patient safety:
-  - Fall Prevention
-  - Ventilation
-  - Oxygenation
-
-- **Pain Management** (select_multiple, id: 14): Select all relevant options for pain management:
-  - Administer
-  - Titrate
-  - Monitor
-
-- **Sedation** (select_multiple, id: 15): Select all relevant options for sedation:
-  - Administer
-  - Monitor
-  - Titrate
-
-- **Error Identification and Management** (select_multiple, id: 16): Select all relevant options for error identification and management:
-  - Recognize
-  - Report
-  - Correct
-
-**Tips**
-Please complete each section carefully and accurately, as this form is designed to assess your skills and knowledge in ICU settings. If you are unsure about any option, please ask your supervisor or a colleague for guidance.
+This is a reflective self-assessment, not a validated competency exam, credential, or regulatory compliance check. Scores do not certify readiness to practice independently and should not replace direct observation, supervised practice, or institution-specific competency sign-off. Avoid collecting sensitive health information about patients; this form asks only about the respondent's own skills. Store responses securely with access limited to the education or management team, retain only as long as needed for development planning, and tell respondents how their data will be used and how to request correction or deletion. Have a clinical educator review the final wording so it matches your unit's scope of practice and terminology.

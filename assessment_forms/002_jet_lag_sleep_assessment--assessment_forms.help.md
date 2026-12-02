@@ -1,34 +1,35 @@
-# jet_lag_sleep_assessment - Help Guide
+# Jet Lag Sleep Assessment - Help Guide
+
 ## Purpose
-The "jet_lag_sleep_assessment" form is designed to assess the number of hours slept over a 24-day period to evaluate the potential effects of jet lag on an individual's sleep patterns.
+
+This form helps travelers and their coaches, instructors, or wellness staff track how jet lag is affecting sleep after crossing time zones. It collects travel details, recent sleep hours, and daytime symptoms over the first few nights after arrival so patterns can be discussed and practical recovery steps can be planned.
+
 ## How To Complete This Form
-To complete this form, simply answer the questions for each day listed on the form. Enter the number of hours slept each day, and submit the form once you have finished answering all 24 questions.
+
+Enter your travel date, direction, and how many time zones you crossed, then record how many hours you slept before travel and on each of the first nights after arrival. Rate your daytime sleepiness and any trouble falling or staying asleep, and note other symptoms or use of caffeine or sleep aids. Answer based on what you actually experienced — estimates are fine when you do not have exact hours.
+
 ## Field-by-Field Explanation
 
-* **Day 1 Hours** (Required: true): Enter the number of hours you slept on Day 1.
-* **Day 2 Hours** (Required: true): Enter the number of hours you slept on Day 2.
-* **Day 3 Hours** (Required: true): Enter the number of hours you slept on Day 3.
-* **Day 4 Hours** (Required: true): Enter the number of hours you slept on Day 4.
-* **Day 5 Hours** (Required: true): Enter the number of hours you slept on Day 5.
-* **Day 6 Hours** (Required: true): Enter the number of hours you slept on Day 6.
-* **Day 7 Hours** (Required: true): Enter the number of hours you slept on Day 7.
-* **Day 8 Hours** (Required: true): Enter the number of hours you slept on Day 8.
-* **Day 9 Hours** (Required: true): Enter the number of hours you slept on Day 9.
-* **Day 10 Hours** (Required: true): Enter the number of hours you slept on Day 10.
-* **Day 11 Hours** (Required: true): Enter the number of hours you slept on Day 11.
-* **Day 12 Hours** (Required: true): Enter the number of hours you slept on Day 12.
-* **Day 13 Hours** (Required: true): Enter the number of hours you slept on Day 13.
-* **Day 14 Hours** (Required: true): Enter the number of hours you slept on Day 14.
-* **Day 15 Hours** (Required: true): Enter the number of hours you slept on Day 15.
-* **Day 16 Hours** (Required: true): Enter the number of hours you slept on Day 16.
-* **Day 17 Hours** (Required: true): Enter the number of hours you slept on Day 17.
-* **Day 18 Hours** (Required: true): Enter the number of hours you slept on Day 18.
-* **Day 19 Hours** (Required: true): Enter the number of hours you slept on Day 19.
-* **Day 20 Hours** (Required: true): Enter the number of hours you slept on Day 20.
-* **Day 21 Hours** (Required: true): Enter the number of hours you slept on Day 21.
-* **Day 22 Hours** (Required: true): Enter the number of hours you slept on Day 22.
-* **Day 23 Hours** (Required: true): Enter the number of hours you slept on Day 23.
-* **Day 24 Hours** (Required: true): Enter the number of hours you slept on Day 24.
+* **Your Name** (`traveler_name`, text, required): So responses can be matched to the right traveler.
+* **Date of Travel** (`travel_date`, date, required): The arrival date at your destination after crossing time zones.
+* **Direction of Travel** (`direction_of_travel`, select_one, required): Eastward, westward, or round trip.
+* **Number of Time Zones Crossed** (`time_zones_crossed`, number, required): Approximate count — check your itinerary if unsure.
+* **Usual Bedtime at Home** (`departure_time_home`, time, optional): Your normal bedtime in your home time zone, useful context for the reviewer.
+* **Hours Slept the Night Before Travel** (`sleep_hours_before_travel`, number, optional): Sleep the night before you traveled.
+* **Hours Slept — Night 1 After Arrival** (`sleep_hours_night_1`, number, required): First night after arriving.
+* **Hours Slept — Night 2 After Arrival** (`sleep_hours_night_2`, number, required): Second night.
+* **Hours Slept — Night 3 After Arrival** (`sleep_hours_night_3`, number, optional): Third night, if you have it yet.
+* **Daytime Sleepiness Since Arrival** (`daytime_sleepiness`, select_one, required): How sleepy you feel during the day.
+* **Difficulty Falling or Staying Asleep** (`difficulty_falling_asleep`, select_one, required): Trouble with sleep onset or waking during the night.
+* **Other Symptoms You Have Noticed** (`other_symptoms`, select_multiple, optional): Headache, concentration, mood, stomach, or fatigue symptoms — or None.
+* **Caffeine, Alcohol, or Sleep Aid Use** (`caffeine_or_sleep_aid_use`, text, optional): Anything that may have affected your sleep.
+* **Additional Notes** (`additional_notes`, text, optional): Any other relevant detail about your sleep or travel.
+
+## Before Publishing
+
+This is a self-reported wellness tracking tool, not a medical diagnosis. Do not describe it as detecting a sleep disorder or providing medical advice, and do not promise that completing it will resolve jet lag. If you collect this data from employees, students, or athletes, explain who will see the responses and how long they are kept, and keep health-related details access-limited. For anyone reporting severe or persistent sleep problems, include a note outside the form directing them to a clinician rather than relying on this assessment alone.
 
 ## Tips
-To ensure accurate results, please answer each question to the best of your ability and provide honest information. If you have any concerns or questions about the form, please contact us.
+
+* Complete the form at the same time each day for the first two or three nights so the hours are comparable.
+* If you are adapting this for a team, consider whether you need a follow-up contact field — avoid collecting it by default if you already have it on file.

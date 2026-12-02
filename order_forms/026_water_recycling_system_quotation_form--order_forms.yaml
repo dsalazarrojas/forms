@@ -1,189 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: water_recycling_system_quotation_form
+    title: Water Recycling System Quotation Form
     pages:
     - id: 1
-      name: quotation_form
-      label: Quotation Form
-      hint: null
+      name: supplier_name
+      label: Supplier Name
+      hint: Enter the name of the supplier providing the water recycling system.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: supplier_selection
-      label: Select A Supplier
-      hint: Select a supplier
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
       name: supplier_address
       label: Supplier Address
-      hint: null
+      hint: Enter the supplier's full business address.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: supplier_phone
+      label: Supplier Phone
+      hint: Enter the supplier's phone number.
       type: text
       options: []
       required: false
     - id: 4
-      name: customer_address
-      label: Customer Address
-      hint: null
-      type: text
+      name: supplier_email
+      label: Supplier Email
+      hint: Enter the supplier's email address for quotation correspondence.
+      type: email
       options: []
       required: false
     - id: 5
-      name: customer_contact
-      label: Customer Contact
-      hint: null
+      name: supplier_comments
+      label: Supplier Comments
+      hint: Add any comments from the supplier that should accompany the quotation.
       type: text
       options: []
       required: false
     - id: 6
-      name: quotation_details
-      label: Quotation Details
-      hint: null
+      name: customer_address
+      label: Customer Address
+      hint: Enter the customer's full delivery or site address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: quotation_date
-      label: Quotation Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: quotation_time
-      label: Quotation Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
       name: customer_phone
       label: Customer Phone
-      hint: null
+      hint: Enter the customer's phone number.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: customer_email
+      label: Customer Email
+      hint: Enter the customer's email address for sending the quotation.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: customer_contact
+      label: Customer Contact Person
+      hint: Enter the name of the customer contact person, if it differs from the account holder.
       type: text
       options: []
       required: false
     - id: 10
-      name: quotation_amount
-      label: Quotation Amount
-      hint: null
-      type: number
+      name: quotation_date
+      label: Quotation Date
+      hint: Enter the date this quotation is issued.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: quotation_notes
-      label: Quotation Notes
-      hint: null
-      type: note
+      name: quotation_time
+      label: Quotation Time
+      hint: Enter the time this quotation is issued, if you want to record it.
+      type: time
       options: []
       required: false
     - id: 12
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
+      name: quotation_due_date
+      label: Quotation Due Date
+      hint: Enter the date by which the customer should respond to this quotation.
+      type: date
       options: []
       required: false
     - id: 13
+      name: quotation_delivery_date
+      label: Quotation Delivery Date
+      hint: Enter the expected date the system or materials would be delivered.
+      type: date
+      options: []
+      required: false
+    - id: 14
+      name: quotation_amount
+      label: Quotation Amount
+      hint: Enter the total amount quoted for the water recycling system.
+      type: number
+      options: []
+      required: true
+    - id: 15
       name: quotation_status
       label: Quotation Status
-      hint: null
+      hint: Select the current status of this quotation.
       type: select_one
       options:
       - Active
       - Inactive
       - Cancelled
       required: false
-    - id: 14
-      name: quotation_due_date
-      label: Quotation Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: quotation_delivery_date
-      label: Quotation Delivery Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 16
-      name: quotation_remarks
-      label: Quotation Remarks
-      hint: null
+      name: quotation_details
+      label: Quotation Details
+      hint: Describe the system configuration or scope of work this quotation covers.
       type: text
       options: []
       required: false
     - id: 17
-      name: quotation_terms
-      label: Quotation Terms
-      hint: null
+      name: quotation_notes
+      label: Quotation Notes
+      hint: Add any additional notes about the quotation that the customer should know.
       type: note
       options: []
       required: false
     - id: 18
-      name: quotation_comments
-      label: Quotation Comments
-      hint: null
-      type: text
+      name: quotation_terms
+      label: Quotation Terms
+      hint: List the payment and delivery terms that apply to this quotation.
+      type: note
       options: []
       required: false
     - id: 19
-      name: supplier_comments
-      label: Supplier Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: quotation_attachments
       label: Quotation Attachments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: supplier_name
-      label: Supplier Name
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: supplier_phone
-      label: Supplier Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: supplier_address
-      label: Supplier Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: supplier_email
-      label: Supplier Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: form_submit
-      label: Form Submit
-      hint: null
+      hint: List any documents attached to this quotation, such as datasheets, drawings, or warranty information.
       type: text
       options: []
       required: false

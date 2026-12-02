@@ -1,114 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: periodontal_anatomy_quiz
+    title: Periodontal Anatomy Quiz
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: participant_name
+      label: Your Name
+      hint: Enter your full name for scoring.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: demographic_info
-      label: Student Information
-      hint: null
+      name: participant_group
+      label: Course or Study Group
+      hint: Enter your class, cohort, or study group.
       type: text
       options: []
       required: false
     - id: 3
-      name: demographic_info_questionnaire
-      label: Student Information Questionnaire
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: question_one
+      label: What structure attaches the tooth root to the alveolar bone?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - Periodontal ligament
+      - Gingiva
+      - Enamel
+      - Dental pulp
+      required: true
     - id: 4
-      name: demographic_info_section
-      label: Demographic Information
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: demographic_info_answer
-      label: Demographic Information Answer
-      hint: null
+      name: question_two
+      label: Where is the cementoenamel junction located?
+      hint: Select the correct answer.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - At the boundary between the crown and the root
+      - At the tip of the root apex
+      - Inside the pulp chamber
+      - Along the incisal edge
+      required: true
+    - id: 5
+      name: question_three
+      label: What is the primary function of the periodontal ligament?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - To support and cushion the tooth and transmit occlusal forces
+      - To produce enamel
+      - To supply the tooth with its blood supply alone
+      - To form the outer surface of the root
+      required: true
     - id: 6
-      name: demographic_info_questionnaire_2
-      label: Additional Information
-      hint: null
+      name: question_four
+      label: Which tissue forms the socket that surrounds the tooth root?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - Alveolar bone
+      - Dentin
+      - Cementum
+      - Oral mucosa
+      required: true
+    - id: 7
+      name: question_five
+      label: What type of connective tissue is the gingiva?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - Keratinized masticatory mucosa
+      - Non-keratinized lining mucosa
+      - Specialized sensory mucosa
+      - Serous glandular tissue
+      required: true
+    - id: 8
+      name: question_six
+      label: Which fibers of the periodontal ligament are most numerous and provide the main support against vertical forces?
+      hint: Select the correct answer.
+      type: select_one
+      options:
+      - Oblique fibers
+      - Apical fibers
+      - Horizontal fibers
+      - Gingival fibers
+      required: true
+    - id: 9
+      name: additional_comments
+      label: Questions or Comments
+      hint: Optionally share any questions about the material or feedback on the quiz.
       type: note
       options: []
-      required: false
-    - id: 7
-      name: quiz_section
-      label: Quiz
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: quiz_question
-      label: What is the name of the structure located just below the gum line?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: quiz_question_2
-      label: Where is the location of the tooth root?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: quiz_question_3
-      label: What is the primary function of the periodontal ligament?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: quiz_question_4
-      label: What does the periodontal ligament attach to?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: quiz_question_5
-      label: What is the location of the periodontal ligament?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: quiz_question_6
-      label: What is the primary function of the periodontal ligament?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

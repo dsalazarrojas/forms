@@ -1,106 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: return_to_office_survey
+    title: Return to Office Survey
     pages:
     - id: 1
-      name: return_to_office_survey
-      label: office_survey
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name so we can route your feedback to your team lead.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: frequency_of_travel
-      label: travel_frequency
-      hint: null
+      name: department
+      label: Department
+      hint: Select the department you currently belong to.
       type: select_one
       options:
-      - Always
-      - Rarely
-      - Occasionally
-      - Never
-      required: false
+      - Executive
+      - Finance
+      - Human Resources
+      - Information Technology
+      - Marketing
+      - Operations
+      - Sales
+      - Other
+      required: true
     - id: 3
-      name: reasons_for_returning
-      label: reasons_for_returning
-      hint: null
-      type: select_multiple
-      options:
-      - Commute time
-      - Work life balance
-      - Social interaction
-      - Job security
-      - Personal purpose
-      required: false
-    - id: 4
-      name: return_to_office
-      label: return_to_office
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: work_situation
-      label: work_situation
-      hint: null
+      name: current_work_situation
+      label: Current Work Situation
+      hint: How are you working today, before any return-to-office policy changes?
       type: select_one
       options:
       - Remote
       - Hybrid
       - In office
-      required: false
+      required: true
+    - id: 4
+      name: current_office_frequency
+      label: How Often Do You Currently Work From the Office?
+      hint: Choose the option that best matches how often you are in the office now.
+      type: select_one
+      options:
+      - Always
+      - Most days
+      - Occasionally
+      - Rarely
+      - Never
+      required: true
+    - id: 5
+      name: preferred_office_frequency
+      label: How Often Would You Prefer to Work From the Office?
+      hint: Tell us your ideal number of in-office days, assuming a full working week.
+      type: select_one
+      options:
+      - Always
+      - Most days
+      - Occasionally
+      - Rarely
+      - Never
+      - Not sure
+      required: true
     - id: 6
-      name: impact_of_returning
-      label: impact_of_returning
-      hint: null
+      name: reasons_for_returning
+      label: Reasons You Would Return to the Office
+      hint: Select all the reasons that would motivate you to come back, if any.
       type: select_multiple
       options:
-      - Increased productivity
-      - Improved culture
-      - Increased satisfaction
-      - Decreased turnover
-      - Improved communication
+      - Shorter commute time
+      - Better work-life balance
+      - Social interaction with colleagues
+      - Job security
+      - Personal purpose or routine
+      - Manager or team preference
+      - None of these
       required: false
     - id: 7
-      name: return_on_investment
-      label: return_on_investment
-      hint: null
+      name: days_per_week_preference
+      label: Preferred Days Per Week in the Office
+      hint: If you would prefer a hybrid schedule, enter the number of in-office days per week you would choose (1 to 5).
       type: number
       options: []
       required: false
     - id: 8
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      name: concerns
+      label: Concerns About Returning to the Office
+      hint: Select any concerns that would make returning to the office difficult for you.
+      type: select_multiple
+      options:
+      - Commute time and cost
+      - Childcare or eldercare responsibilities
+      - Health or safety concerns
+      - Loss of flexibility
+      - Cost of parking or transit
+      - No concerns
       required: false
     - id: 9
-      name: open_ended_comments
-      label: open_ended_comments
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Share any other thoughts about a return-to-office policy that were not covered above.
       type: text
       options: []
       required: false
     - id: 10
       name: email
-      label: email
-      hint: null
+      label: Work Email
+      hint: Optional. Provide your work email if you are open to a follow-up conversation about your responses.
       type: email
-      options: []
-      required: false
-    - id: 11
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: return_to_office
-      label: return_to_office
-      hint: null
-      type: text
       options: []
       required: false

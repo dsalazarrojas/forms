@@ -20,7 +20,7 @@ inputSchema:
     - id: 3
       name: grade_level
       label: Grade Level
-      hint: null
+      hint: Select your current grade level.
       type: select_one
       options:
       - Kindergarten
@@ -36,28 +36,28 @@ inputSchema:
     - id: 4
       name: teacher_name
       label: Teacher Name
-      hint: null
+      hint: Enter your teacher's name, if you know it.
       type: text
       options: []
       required: false
     - id: 5
       name: quiz_date
       label: Quiz Date
-      hint: null
+      hint: Enter the date you are taking this quiz.
       type: date
       options: []
       required: true
     - id: 6
       name: quiz_instructions
       label: Quiz Instructions
-      hint: Read each question carefully
+      hint: Read each question carefully and pick the best answer.
       type: note
       options: []
       required: false
     - id: 7
       name: question_1
       label: Question 1 - What does it mean to sweep the floor
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - To clean with a broom
@@ -68,7 +68,7 @@ inputSchema:
     - id: 8
       name: question_2
       label: Question 2 - Which chore involves using soap and water
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Washing dishes
@@ -79,7 +79,7 @@ inputSchema:
     - id: 9
       name: question_3
       label: Question 3 - What is another word for tidying up
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Organizing
@@ -90,7 +90,7 @@ inputSchema:
     - id: 10
       name: question_4
       label: Question 4 - Where do you put dirty clothes
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Laundry basket
@@ -101,7 +101,7 @@ inputSchema:
     - id: 11
       name: question_5
       label: Question 5 - What do you use to vacuum
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Vacuum cleaner
@@ -112,7 +112,7 @@ inputSchema:
     - id: 12
       name: question_6
       label: Question 6 - What does dusting mean
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Removing dirt from surfaces
@@ -123,7 +123,7 @@ inputSchema:
     - id: 13
       name: question_7
       label: Question 7 - Which chore comes first
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Wash dishes, then dry them
@@ -134,7 +134,7 @@ inputSchema:
     - id: 14
       name: question_8
       label: Question 8 - What is a synonym for garbage
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Trash
@@ -145,7 +145,7 @@ inputSchema:
     - id: 15
       name: question_9
       label: Question 9 - What do you do with recyclables
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Put in recycling bin
@@ -156,7 +156,7 @@ inputSchema:
     - id: 16
       name: question_10
       label: Question 10 - What does to organize mean
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - To arrange neatly
@@ -167,7 +167,7 @@ inputSchema:
     - id: 17
       name: question_11
       label: Question 11 - Which is a bedroom chore
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Making the bed
@@ -178,7 +178,7 @@ inputSchema:
     - id: 18
       name: question_12
       label: Question 12 - What do you need to mop the floor
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Mop and bucket
@@ -189,7 +189,7 @@ inputSchema:
     - id: 19
       name: question_13
       label: Question 13 - What does scrub mean
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - To clean by rubbing hard
@@ -200,7 +200,7 @@ inputSchema:
     - id: 20
       name: question_14
       label: Question 14 - Which chore is done outside
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Raking leaves
@@ -211,7 +211,7 @@ inputSchema:
     - id: 21
       name: question_15
       label: Question 15 - What is a household
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - A home and the people in it
@@ -222,7 +222,7 @@ inputSchema:
     - id: 22
       name: question_16
       label: Question 16 - Match the word - Laundry
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Washing clothes
@@ -233,7 +233,7 @@ inputSchema:
     - id: 23
       name: question_17
       label: Question 17 - Match the word - Errands
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Short trips to do tasks
@@ -244,7 +244,7 @@ inputSchema:
     - id: 24
       name: question_18
       label: Question 18 - What does responsibility mean
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Something you are in charge of
@@ -255,7 +255,7 @@ inputSchema:
     - id: 25
       name: question_19
       label: Question 19 - Which word means very clean
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - Spotless
@@ -266,7 +266,7 @@ inputSchema:
     - id: 26
       name: question_20
       label: Question 20 - What is a routine
-      hint: null
+      hint: Pick the best answer.
       type: select_one
       options:
       - A regular way of doing things
@@ -291,7 +291,7 @@ inputSchema:
     - id: 29
       name: confidence_level
       label: How confident are you about chore vocabulary
-      hint: null
+      hint: How sure are you about your answers on this quiz?
       type: select_one
       options:
       - Very confident
@@ -302,7 +302,7 @@ inputSchema:
     - id: 30
       name: difficulty_rating
       label: How difficult was this quiz
-      hint: null
+      hint: How hard was the quiz for you?
       type: select_one
       options:
       - Very easy
@@ -321,41 +321,41 @@ inputSchema:
     - id: 32
       name: do_chores_at_home
       label: Do you do chores at home
-      hint: null
+      hint: Do you help with chores at home?
       type: select_one
       options:
       - Yes, many
       - Yes, some
       - Yes, a few
-      - 'False'
+      - 'No'
       required: true
     - id: 33
       name: favorite_chore
       label: What is your favorite chore
-      hint: null
+      hint: Which chore do you like the most?
       type: text
       options: []
       required: false
     - id: 34
       name: least_favorite_chore
       label: What is your least favorite chore
-      hint: null
+      hint: Which chore do you like the least?
       type: text
       options: []
       required: false
     - id: 35
       name: want_to_learn
       label: Are there chores you want to learn
-      hint: null
+      hint: Are there chores you would like to learn how to do?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 36
       name: which_chores
       label: Which chores do you want to learn
-      hint: null
+      hint: List the chores you would like to learn.
       type: text
       options: []
       required: false
@@ -369,14 +369,14 @@ inputSchema:
     - id: 38
       name: student_signature
       label: Student Signature
-      hint: Your name
+      hint: Type your name to show you finished the quiz.
       type: text
       options: []
       required: true
     - id: 39
       name: quiz_completion_date
       label: Quiz Completion Date
-      hint: null
+      hint: Enter today's date when you finish the quiz.
       type: date
       options: []
       required: true

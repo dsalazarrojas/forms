@@ -1,182 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: life_skills_attendance_confirmation
+    title: Life Skills Session Attendance Confirmation Form
     pages:
     - id: 1
-      name: session_details
-      label: Session Details
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Full name of the person who attended the life skills session.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: program_or_class
+      label: Program or Class Name
+      hint: Which life skills program, class, or workshop was this session part of?
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: attendance_confirmation
-      label: Attendance Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
+      name: session_date
+      label: Session Date
+      hint: Date of the session you are confirming attendance for.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: session_dates
-      label: Session Dates
-      hint: null
-      type: select_multiple
-      options:
-      - '2022-01-01'
-      - '2022-01-02'
       required: true
-    - id: 7
-      name: session_time
-      label: Session Time
-      hint: null
+    - id: 4
+      name: attendance_status
+      label: Attendance Status
+      hint: How much of the session did the participant attend?
+      type: select_one
+      options:
+      - Attended the full session
+      - Attended part of the session
+      - Did not attend (submitting a correction)
+      required: true
+    - id: 5
+      name: arrival_time
+      label: Arrival Time
+      hint: Approximate arrival time, if the participant attended only part of the session.
       type: time
       options: []
       required: false
+    - id: 6
+      name: departure_time
+      label: Departure Time
+      hint: Approximate departure time, if the participant left before the session ended.
+      type: time
+      options: []
+      required: false
+    - id: 7
+      name: skills_practiced
+      label: Skill Areas Covered
+      hint: Select the life skill areas that this session focused on.
+      type: select_multiple
+      options:
+      - Cooking and meal preparation
+      - Money management and budgeting
+      - Personal hygiene and grooming
+      - Using public transportation
+      - Job and interview skills
+      - Social and communication skills
+      - Household chores and home maintenance
+      - Health and medication management
+      required: false
     - id: 8
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
+      name: hours_attended
+      label: Hours Attended
+      hint: Total hours attended, if your program tracks hours for credit, billing, or reporting.
+      type: number
       options: []
       required: false
     - id: 9
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: participant_email
       label: Participant Email
-      hint: null
+      hint: Email address to receive a copy of this confirmation. Leave blank if not needed.
       type: email
       options: []
       required: false
+    - id: 10
+      name: verifier_role
+      label: Submitted By
+      hint: Who is completing this confirmation?
+      type: select_one
+      options:
+      - Participant (self-reported)
+      - Parent or guardian
+      - Support worker or caregiver
+      - Program instructor or staff
+      required: true
     - id: 11
-      name: participant_address
-      label: Participant Address
-      hint: null
+      name: verifier_name
+      label: Verifier Name
+      hint: Name of the parent, guardian, support worker, or staff member confirming this attendance, if other than the participant.
       type: text
       options: []
       required: false
     - id: 12
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: accuracy_confirmation
+      label: Is This Attendance Record Accurate?
+      hint: Select Yes to confirm this record accurately reflects attendance at this session.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: participant_signature
-      label: Participant Signature
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Anything else the program coordinator should know about this session.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: participant_agreement
-      label: Participant Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: attendance_confirmation_signature
-      label: Attendance Confirmation Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: attendance_confirmation_agreement
-      label: Attendance Confirmation Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: workshop_agreement
-      label: Workshop Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: workshop_details
-      label: Workshop Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: session_agreement
-      label: Session Agreement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: session_agree
-      label: Session Agree
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: agree
-      label: Agree
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: session_agreement_date
-      label: Session Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: participant_agreement_date
-      label: Participant Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: workshop_agreement_date
-      label: Workshop Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: attendance_confirmation_agreement_date
-      label: Attendance Confirmation Agreement Date
-      hint: null
-      type: date
       options: []
       required: false

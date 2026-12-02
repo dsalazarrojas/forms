@@ -1,25 +1,27 @@
-# hotel_booking_payment_form - Help Guide
+# Hotel Booking and Payment Form - Help Guide
+
 ## Purpose
-The hotel_booking_payment_form is used for booking and payment details for hotel rooms. This form captures the guest's details, dates of stay, room selection, and contact information.
+This form collects a hotel stay request and confirms payment and contact details for the reservation. It is used by guests booking directly with a hotel and by front-desk staff taking phone or in-person bookings. The form captures who is staying, travel dates, room choice and occupancy, and how to reach the guest about payment and confirmation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the "Guest Details" section to provide your personal details.
-2. Choose a date for your stay under "Date In" and "Date Out" fields.
-3. Choose a room type from the options provided under "Room Type".
-4. Enter your contact information, including your name, email, and phone number in the corresponding fields.
-5. Provide any special requests or comments in the "Special Requests" field.
+Fill in all required fields, then review dates and guest count before submitting. Choose a room type from the list, enter a valid email and phone so the hotel can send your confirmation, and use Special Requests for accessibility or bedding needs. You will receive a confirmation once the hotel accepts the request — this submission alone does not guarantee a room until payment is confirmed.
 
 ## Field-by-Field Explanation
 
-* **Guest Details**: This is the personal information of the guest, such as their name.
-* **Date In**: Choose the date you would like to check-in to the hotel.
-* **Date Out**: Choose the date you would like to check-out from the hotel.
-* **Room Type**: Choose the type of room you would like to book. This could be a different room type such as single, double, or family.
-* **Room Number**: Enter the room number you would like to book.
-* **Total Guests**: Enter the total number of guests in your party.
-* **Contact Name**: Enter the name of the person booking the room.
-* **Contact Email**: Enter the email address of the person booking the room.
-* **Contact Phone**: Enter the phone number of the person booking the room.
-* **Special Requests**: Enter any special requests or comments you would like to make for your stay.
+* **Guest Full Name**: Your legal name for the reservation. Required.
+* **Check-In Date**: Arrival date. Must be today or later and before your check-out date.
+* **Check-Out Date**: Departure date. Must be after check-in.
+* **Room Type**: Select Standard Room, Deluxe Room, Suite, or Family Room. Required.
+* **Number of Rooms**: Enter how many rooms you need.
+* **Total Guests**: Enter all adults and children staying. Used to check room occupancy limits.
+* **Contact Name**: Optional if you are booking for someone else.
+* **Contact Email**: Where confirmation and receipt will be sent. Required.
+* **Contact Phone**: Mobile for arrival updates and any booking questions. Required.
+* **Special Requests**: Optional. Mention accessibility needs, extra bed, late check-in, or quiet room preference.
+
+## Before publishing
+Tailor room types, occupancy limits, check-in/out times, and cancellation terms to your property before publishing — do not copy the examples verbatim if they do not match your inventory. This form collects a booking request, not a guaranteed reservation; state clearly when payment is taken, whether the room is held, and your refund policy. Do not request full card numbers or CVVs in this form — collect payment through a PCI-compliant processor and link to your privacy policy. Display or link to the rate, taxes, and fees so guests know the total before they submit.
+
+## Tips
+* Double-check that check-out is after check-in and that total guests does not exceed the selected room type's maximum.
+* If you need multiple room types, submit one form per type or add a field for it before publishing.

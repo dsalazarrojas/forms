@@ -1,201 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: road_maintenance_petition_template
+    title: Road Maintenance Petition Form
     pages:
     - id: 1
-      name: basic_info
-      label: Basic Info
-      hint: null
+      name: petitioner_name
+      label: Full name
+      hint: Your full name so the public works team can follow up.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: road_info
-      label: Road Info
-      hint: Enter road details here
-      type: text
+      name: petitioner_email
+      label: Email address
+      hint: Where the public works team can reach you about this petition.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: petitioner_phone
+      label: Phone number
+      hint: Optional phone number if a phone call is easier than email.
       type: text
       options: []
       required: false
     - id: 4
-      name: additional_comments
-      label: Additional Comments
-      hint: Additional Comments
-      type: note
+      name: affected_road
+      label: Affected road or intersection
+      hint: The exact road, intersection, or stretch where the issue is.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: road_maintenance_issues
-      label: Road Maintenance Issues
-      hint: null
-      type: select_multiple
-      options:
-      - potholes
-      - cracks
-      - lack of sidewalks
-      - inadequate traffic signs
-      - other
+      name: neighborhood
+      label: Neighborhood or district
+      hint: The neighborhood or district so the petition reaches the right crew.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: road_maintenance_goals
-      label: Road Maintenance Goals
-      hint: null
-      type: select_one
+      name: issue_type
+      label: Road maintenance issues
+      hint: Select every issue you have observed at this location.
+      type: select_multiple
       options:
-      - safety
-      - accessibility
-      - economic vitality
-      - quality of life
-      required: false
+      - Potholes
+      - Cracks
+      - Drainage problems
+      - Poor lighting
+      - Inadequate traffic signs
+      - Damaged guardrails
+      - Missing or damaged sidewalks
+      - Other
+      required: true
     - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: issue_description
+      label: Describe the issue
+      hint: What you are seeing, where exactly, and how long it has been a problem.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: assigned_user
-      label: Assigned User
-      hint: Select a person to assign this form to
+      name: severity
+      label: Urgency
+      hint: How urgent the issue feels, from safety-critical to minor.
       type: select_one
       options:
-      - John
-      - Jane
-      - chatjimmy
-      required: false
+      - Urgent safety concern
+      - Moderate
+      - Minor
+      required: true
     - id: 9
-      name: form_status
-      label: Form Status
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: safety_risk
+      label: Safety risk involved
+      hint: Has this issue already caused a hazard or a near-miss?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: form_comments
-      label: Form Comments
-      hint: Form Comments
-      type: note
-      options: []
-      required: false
+      name: desired_outcome
+      label: Requested outcome
+      hint: What you are asking the public works team to do.
+      type: select_one
+      options:
+      - Repair the issue
+      - Reassess road condition
+      - Add new signage
+      - Pave or resurface
+      - Other
+      required: true
     - id: 11
-      name: submitter
-      label: Submitter
-      hint: null
-      type: text
+      name: petition_date
+      label: Petition date
+      hint: The date this petition is submitted.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: consent_to_contact
+      label: Consent to be contacted
+      hint: Allow the public works team to reply using your email or phone.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Anything else the public works team should know about this request.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: submitter_notes
-      label: Submitter Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: submitter_location
-      label: Submitter Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: submitter_form_type
-      label: Form Type
-      hint: null
-      type: select_one
-      options:
-      - Road Maintenance
-      - Road Repair
-      - Other
-      required: false
-    - id: 17
-      name: submitter_form_date
-      label: Form Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: submitter_form_time
-      label: Form Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: submitter_form_note
-      label: Form Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: submitter_form_status
-      label: Form Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitter_form_comments
-      label: Form Comments
-      hint: Form Comments
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: submitter_form_assigned_user
-      label: Submitter Form Assigned User
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - chatjimmy
-      required: false
-    - id: 23
-      name: submitter_form_location
-      label: Submitter Form Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_form_type
-      label: Submitter Form Type
-      hint: null
-      type: select_one
-      options:
-      - Road Maintenance
-      - Road Repair
-      - Other
-      required: false
-    - id: 25
-      name: submitter_form_date
-      label: Submitter Form Date
-      hint: null
-      type: date
       options: []
       required: false

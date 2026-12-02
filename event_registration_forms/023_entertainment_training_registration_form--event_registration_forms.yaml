@@ -1,192 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: entertainment_training_registration_form
+    title: Entertainment Training Program Registration
     pages:
     - id: 1
-      name: participant_info
-      label: participant information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: The name you'd like on your certificate and class roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: participant name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Receives your enrollment confirmation, schedule, and materials list.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: participant_type
-      label: participant type
-      hint: null
-      type: select_one
-      options:
-      - student
-      - instructor
-      - staff
-      required: false
-    - id: 5
-      name: workshop_name
-      label: workshop name
-      hint: null
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: For last-minute room changes or session cancellations.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: experience_level
+      label: Experience Level
+      hint: Helps instructors pace each cohort appropriately.
+      type: select_one
+      options:
+      - Brand new to the industry
+      - Some classes or amateur experience
+      - Semi-professional
+      - Working professional refreshing skills
+      required: true
+    - id: 5
+      name: training_track
+      label: Training Track
+      hint: Which program are you enrolling in?
+      type: select_one
+      options:
+      - Stage performance
+      - Screen acting
+      - Live event production
+      - Stage management
+      - Technical theater and lighting
+      - Hosting and MC work
+      required: true
     - id: 6
-      name: training_start_date
-      label: training start date
-      hint: null
-      type: date
+      name: cohort_choice
+      label: Cohort or Session Dates
+      hint: Write the cohort exactly as listed on the published schedule, e.g. "Evening Cohort, Sept 8 - Oct 15".
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: training_end_date
-      label: training end date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: payment_preference
+      label: Payment Preference
+      hint: We'll send a secure payment link matching your choice after enrollment.
+      type: select_one
+      options:
+      - Pay in full online
+      - Deposit now, balance by week two
+      - Invoice my employer
+      - Pay at the door on day one
+      required: true
     - id: 8
-      name: training_days
-      label: training days
-      hint: null
-      type: number
+      name: emergency_contact
+      label: Emergency Contact Name and Number
+      hint: Needed only for hands-on tracks like stage combat, rigging, or lighting; someone we can call during sessions.
+      type: text
       options: []
       required: false
     - id: 9
-      name: participant_status
-      label: participant status
-      hint: participant status
-      type: select_one
-      options:
-      - confirmed
-      - pending
-      - cancelled
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Anything we can adjust - step-free access, seating, captioning, materials in large print.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: participant_status_note
-      label: participant status note
-      hint: participant status note
+      name: learning_goals
+      label: What Do You Want to Get From the Training?
+      hint: A sentence is plenty; instructors read these before day one.
       type: text
       options: []
       required: false
     - id: 11
-      name: additional_info
-      label: additional info
-      hint: null
-      type: note
-      options: []
+      name: referral_source
+      label: How Did You Hear About Us?
+      hint: Optional - helps us focus our outreach.
+      type: select_one
+      options:
+      - Friend or colleague
+      - Social media
+      - Internet search
+      - Venue flyer or poster
+      - Industry newsletter
+      - Other
       required: false
     - id: 12
-      name: payment_method
-      label: payment method
-      hint: null
+      name: terms_acceptance
+      label: Enrollment Terms Acceptance
+      hint: Confirms you've read the attendance, cancellation, and refund policy linked on this page.
       type: select_one
       options:
-      - online payment
-      - offline payment
-      - payment pending
-      required: false
-    - id: 13
-      name: payment_status
-      label: payment status
-      hint: null
-      type: select_one
-      options:
-      - paid
-      - unpaid
-      - payment pending
-      required: false
-    - id: 14
-      name: payment_method_note
-      label: payment method note
-      hint: payment method note
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: participant_email
-      label: participant email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: participant_phone
-      label: participant phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: participant_address
-      label: participant address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: workshop_location
-      label: workshop location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: instructor_name
-      label: instructor name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: instructor_email
-      label: instructor email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: instructor_phone
-      label: instructor phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: instructor_address
-      label: instructor address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: course_description
-      label: course description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: course_materials
-      label: course materials
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: workshop_schedule
-      label: workshop schedule
-      hint: null
-      type: text
-      options: []
-      required: false
+      - I accept the enrollment terms
+      - I do not accept
+      required: true

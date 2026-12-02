@@ -4,181 +4,151 @@ inputSchema:
     title: Relationship Attachment Style Questionnaire
     pages:
     - id: 1
-      name: relationship_survey
-      label: Relationship Survey
-      hint: null
+      name: current_relationship_status
+      label: Current Relationship Status
+      hint: Choose the option that best describes your relationship situation right now.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - in a relationship
+      - not currently, but have been in the past
+      - never been in a romantic relationship
+      required: true
     - id: 2
-      name: attachment_style
-      label: Attachment Style
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: attachment_level
-      label: Attachment Level
-      hint: null
-      type: select_multiple
+      name: comfort_with_closeness
+      label: "I feel comfortable being close to my partner."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
       options:
-      - High
-      - Low
-      required: false
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
+    - id: 3
+      name: fear_of_abandonment
+      label: "I worry about being abandoned by my partner."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 4
-      name: attachment_depth
-      label: Attachment Depth
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: comfort_with_independence
+      label: "I prefer to keep some distance in relationships."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 5
-      name: attachment_depth_level
-      label: Attachment Depth Level
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: trust_in_partner
+      label: "I find it easy to trust my partner."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 6
-      name: attachment_level_2
-      label: Attachment Level 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: need_for_reassurance
+      label: "I often need reassurance that my partner still cares about me."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 7
-      name: attachment_depth_2
-      label: Attachment Depth 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: sharing_feelings
+      label: "I am comfortable sharing my feelings with my partner."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 8
-      name: relationship_insights
-      label: Relationship Insights
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: anxiety_when_apart
+      label: "I feel anxious when my partner needs time on their own."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 9
-      name: attachment_style_1
-      label: Attachment Style 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: ease_of_opening_up
+      label: "I find it hard to open up to my partner."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 10
-      name: attachment_level_1
-      label: Attachment Level 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: comfort_depending_on_partner
+      label: "I am comfortable depending on my partner when I need support."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 11
-      name: attachment_depth_1
-      label: Attachment Depth 1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reaction_to_distance
+      label: "When my partner seems distant, I assume I have done something wrong."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 12
-      name: attachment_style_2
-      label: Attachment Style 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: relationship_satisfaction
+      label: "Overall, I am satisfied with my current or most recent relationship."
+      hint: How much does this statement reflect your experience in relationships?
+      type: select_one
+      options:
+      - strongly agree
+      - agree
+      - neutral
+      - disagree
+      - strongly disagree
+      required: true
     - id: 13
-      name: attachment_level_2
-      label: Attachment Level 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: attachment_depth_2
-      label: Attachment Depth 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: attachment_depth_level_2
-      label: Attachment Depth Level 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: attachment_level_3
-      label: Attachment Level 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: attachment_depth_level_3
-      label: Attachment Depth Level 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: attachment_level_4
-      label: Attachment Level 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: attachment_depth_level_4
-      label: Attachment Depth Level 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: attachment_level_5
-      label: Attachment Level 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: attachment_depth_level_5
-      label: Attachment Depth Level 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: attachment_level_6
-      label: Attachment Level 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: attachment_depth_level_6
-      label: Attachment Depth Level 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: attachment_level_7
-      label: Attachment Level 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: attachment_depth_level_7
-      label: Attachment Depth Level 7
-      hint: null
-      type: text
+      name: additional_insights
+      label: Additional Insights
+      hint: Optional. Anything else about how you experience closeness, distance, or trust in relationships.
+      type: textarea
       options: []
       required: false

@@ -1,208 +1,157 @@
 inputSchema:
   type: object
   properties:
-    title: lash_training_center_partnership_application_form
+    title: Lash Training Center Partnership Application
     pages:
     - id: 1
-      name: business_details
-      label: Business Details
-      hint: null
-      type: text
+      name: application_intro
+      label: Partnership Application Overview
+      hint: Tell us about your training center and the partnership you are seeking. We review applications within 10 business days.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: business_name
+      label: Training Center Business Name
+      hint: Legal or trading name of your training center
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: training_center_details
-      label: Training Center Details
-      hint: null
+      name: business_abn
+      label: Business Registration Number (if applicable)
+      hint: For example ABN, EIN, or company number — leave blank if not applicable
       type: text
       options: []
       required: false
     - id: 4
-      name: training_center_address
+      name: center_address
       label: Training Center Address
-      hint: null
+      hint: Full street address of the location you are applying with
       type: text
       options: []
       required: true
     - id: 5
-      name: training_center_location
-      label: Training Center Location
-      hint: null
-      type: select_one
-      options:
-      - Brisbane
-      - Melbourne
-      - Sydney
+      name: center_city
+      label: City and State or Region
+      hint: For example "Brisbane, QLD" or "Sydney, NSW"
+      type: text
+      options: []
       required: true
     - id: 6
       name: partnership_interest
-      label: Partnership Interest
-      hint: null
+      label: Partnership Interest Type
+      hint: What kind of partnership are you seeking
       type: select_one
       options:
-      - General Interest
-      - Specific Interest
-      - Referral
+      - Co-Branded Training Program
+      - Referral Partnership
+      - Product and Kit Supply
+      - Guest Educator Arrangement
+      - Other
       required: true
     - id: 7
-      name: training_center_hours
-      label: Training Center Hours
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
-      name: training_center_capacity
-      label: Training Center Capacity
-      hint: null
+      name: training_capacity
+      label: Training Capacity
+      hint: How many students can you accommodate per session
       type: number
       options: []
       required: true
-    - id: 9
-      name: training_center_equipment
-      label: Training Center Equipment
-      hint: null
+    - id: 8
+      name: services_offered
+      label: Services Offered
+      hint: Select all services your center provides
       type: select_multiple
       options:
+      - Lash Extensions
       - Lash Lifting
-      - Brow Lifting
-      - Brow Tinting
-      - Lash Tinting
-      - Nail Art
-      - Other
+      - Brow Shaping and Tinting
+      - Nail Services
+      - Makeup Artistry
+      - Other Beauty Services
+      required: true
+    - id: 9
+      name: licensing_status
+      label: Licensing Status
+      hint: Current licensing standing of your training center
+      type: select_one
+      options:
+      - Licensed and Active
+      - Licensed — Renewal Pending
+      - Application in Progress
+      - Not Applicable — No License Required in My Region
       required: true
     - id: 10
-      name: training_center_services
-      label: Training Center Services
-      hint: null
-      type: select_multiple
+      name: has_insurance
+      label: Do You Carry Professional or Public Liability Insurance
+      hint: Insurance covering training and client services
+      type: select_one
       options:
-      - Training
-      - Certification
-      - Consultation
-      - Other
+      - 'Yes'
+      - 'No'
+      - Application in Progress
       required: true
     - id: 11
-      name: partner_contact
-      label: Partner Contact
-      hint: null
-      type: email
-      options: []
-      required: true
+      name: certified_services
+      label: Certified Services
+      hint: Which services are delivered by a certified trainer at your center
+      type: select_multiple
+      options:
+      - Lash Extensions
+      - Lash Lifting
+      - Brow Shaping and Tinting
+      - Nail Services
+      - Makeup Artistry
+      - Other
+      required: false
     - id: 12
-      name: partner_phone
-      label: Partner Phone
-      hint: null
+      name: contact_full_name
+      label: Contact Person Full Name
+      hint: Primary contact for partnership communications
       type: text
       options: []
       required: true
     - id: 13
-      name: partner_email
-      label: Partner Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 14
-      name: partner_name
-      label: Partner Name
-      hint: null
+      name: contact_title
+      label: Contact Person Title
+      hint: For example Owner, Director, or Lead Educator
       type: text
       options: []
       required: true
+    - id: 14
+      name: contact_email
+      label: Contact Email
+      hint: Best email for partnership correspondence
+      type: email
+      options: []
+      required: true
     - id: 15
-      name: partner_company
-      label: Partner Company
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number including country and area code
       type: text
       options: []
       required: true
     - id: 16
-      name: partner_title
-      label: Partner Title
-      hint: null
+      name: website_or_portfolio
+      label: Website or Portfolio Link
+      hint: Optional link to your center's website or social profile
       type: text
       options: []
-      required: true
+      required: false
     - id: 17
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: additional_details
+      label: Additional Details
+      hint: Anything else you would like us to know about your center or proposal
+      type: text
       options: []
       required: false
     - id: 18
-      name: submission_terms
-      label: Submission Terms and Conditions
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: partner_agreement
-      label: Partner Agreement
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: training_center_licensing
-      label: Training Center Licensing
-      hint: null
+      name: agreement_confirmation
+      label: Agreement Confirmation
+      hint: I confirm the information is accurate and I agree to be contacted about this partnership application.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Pending
+      - I confirm and agree
+      - I do not yet agree — I need more information
       required: true
-    - id: 21
-      name: training_center_insurance
-      label: Training Center Insurance
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 22
-      name: training_center_certification
-      label: Training Center Certification
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 23
-      name: training_center_certified_professionals
-      label: Training Center Certified Professionals
-      hint: null
-      type: select_multiple
-      options:
-      - Lash Lifting
-      - Brow Lifting
-      - Brow Tinting
-      - Lash Tinting
-      - Nail Art
-      required: true
-    - id: 24
-      name: submission
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: reset
-      label: Reset
-      hint: null
-      type: text
-      options: []
-      required: false

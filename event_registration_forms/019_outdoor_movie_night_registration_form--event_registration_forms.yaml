@@ -1,98 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: outdoor_movie_night_registration_form
+    title: Outdoor Movie Night Registration Form
     pages:
     - id: 1
-      name: participant_information
-      label: Participant Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: participant_name
-      label: participant_name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as it should appear on the check-in list at the gate.
       type: text
       options: []
       required: true
-    - id: 3
+    - id: 2
       name: email_address
-      label: email_address
-      hint: null
+      label: Email Address
+      hint: Where we'll send your confirmation and any schedule or location changes.
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Mobile Phone Number
+      hint: Used for same-day updates only, such as a weather delay or move to the rain date.
       type: text
       options: []
       required: true
-    - id: 5
-      name: participant_details
-      label: Participant Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: event_date
-      label: Event Date
-      hint: null
+    - id: 4
+      name: screening_date
+      label: Screening Date
+      hint: Choose which movie night you are registering to attend.
       type: date
       options: []
       required: true
+    - id: 5
+      name: party_size
+      label: Total Attendees in Your Group
+      hint: Count yourself plus everyone coming with you, including children.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: seating_setup
+      label: Seating Setup
+      hint: Helps us arrange the lawn so every group has enough space.
+      type: select_one
+      options:
+      - Blanket on the lawn
+      - Bringing our own low-back chairs
+      - Please provide chairs for us
+      - Space for a wheelchair or mobility device needed
+      required: true
     - id: 7
-      name: event_time
-      label: Event Time
-      hint: null
-      type: time
-      options: []
-      required: true
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Only needed if you plan to buy or pre-order snacks from the concession stand.
+      type: select_multiple
+      options:
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Dairy-free
+      - Nut allergy
+      - Halal
+      - Kosher
+      - No restrictions
+      required: false
     - id: 8
-      name: venue_name
-      label: Venue Name
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: volunteer_help
+      label: Volunteer Help
+      hint: Optional - let us know if you can lend a hand before or after the film.
+      type: select_one
+      options:
+      - Just attending
+      - Can help with setup
+      - Can help with cleanup
+      - Can staff the concession table
+      required: false
     - id: 9
-      name: participant_comments
-      label: Participant Comments
-      hint: null
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Describe anything that would make the evening work better for you, such as captioning, a reserved front-row space, or a short walking route.
       type: text
       options: []
       required: false
     - id: 10
-      name: participant_contribution
-      label: Participant Contribution
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 11
-      name: participant_dietary_requirements
-      label: Participant Dietary Requirements
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: participant_hall_of_fame_status
-      label: Participant Hall of Fame Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: comments
+      label: Comments for the Organizers
+      hint: Anything else we should know, like arriving late or celebrating a birthday.
+      type: text
+      options: []
       required: false

@@ -1,67 +1,63 @@
-# moment_reflection_survey - Help Guide
+# Moment Reflection Survey - Help Guide
+
 ## Purpose
-The "moment_reflection_survey" form is designed to capture an individual's thoughts, feelings, and experiences at a particular moment. It is meant to gather information for reflection, self-awareness, and potentially for other purposes such as research or analysis.
+The Moment Reflection Survey is a short self-awareness check-in for anyone who wants to capture what they are thinking and feeling at a particular moment. It is used by individuals journaling on their own, or by groups such as classrooms and teams closing out a session with a guided reflection. The form collects a snapshot of your current mood, emotions, values, physical sensations, and actions, plus an open-ended note about what you want to remember and your next steps.
 
 ## How To Complete This Form
+There are no right answers — answer honestly in the way that matches your moment.
 
-1. **What's on your mind**: Enter a brief description of what's on your mind at the moment.
-2. **How are you feeling today?**: Select one or multiple options to indicate your current emotional state.
-3. **What was your top thought today?**: Enter a brief description of your top thought or concern.
-4. **What emotions did you experience?**: Select all the emotions that apply to your current state.
-5. **What values did you express today?**: Select all the values that are relevant to your actions or thoughts.
-6. **What physical sensations are you experiencing?**: Select all the physical sensations that apply to your current state.
-7. **What actions did you take?**: Select all the actions you took or planned to take.
-8. **What do you want to remember from this moment?**: Enter a brief description of what you want to remember or takeaway.
-9. **What are your next steps?**: Enter a brief description of your next steps or plans.
-10. **Moment Reflection**: This is a freeform text entry for any additional thoughts or comments.
-11. **Time**: Enter the time of the moment being reflected on.
-12. **Date**: Enter the date of the moment being reflected on.
-13. **Email**: Enter your email address (for identification or contact purposes).
-14. **Phone**: Enter your phone number (for identification or contact purposes).
-15. **Moment Reflection Survey**: Select one of the two options ( Moment Reflection Survey or Other Survey).
-16. **Moment Reflection Survey**: This is a duplicate field, possibly for internal purposes.
-17. **Category**: Select one of the two options (Survey Templates or Other).
-18. **Tags**: Select all the tags that apply to your current state or actions.
-19. **Created At**: Select whether the form was created at a specific moment.
-20. **Updated At**: Select whether the form was updated at a specific moment.
-21. **Deleted At**: Select whether the form was deleted at a specific moment.
-22. **Created By**: Select the person who created the form ( chatjimmy or other).
-23. **Updated By**: Select the person who updated the form ( chatjimmy or other).
-24. **Deleted By**: Select the person who deleted the form ( chatjimmy or other).
-25. **Form ID**: Enter the unique identifier for the form.
+1. Write what is on your mind in the first field.
+2. Rate your mood, then select the emotions, values, sensations, and actions that fit.
+3. If you like, add what you want to remember and your next steps.
+4. Enter the date and time of the moment you are reflecting on, if it is not right now.
+5. Submit. Only "What's on Your Mind" and "How Are You Feeling Today?" are required; everything else is optional.
 
 ## Field-by-Field Explanation
 
-* **What's on your mind**: (`moment_reflection`, text, optional) Enter a brief description of what's on your mind at the moment.
-* **How are you feeling today?**: (`feelings`, select_one, optional) Select one or multiple options to indicate your current emotional state.
-* **What was your top thought today?**: (`thoughts`, text, optional) Enter a brief description of your top thought or concern.
-* **What emotions did you experience?**: (`emotions`, select_multiple, optional) Select all the emotions that apply to your current state.
-* **What values did you express today?**: (`values`, select_multiple, optional) Select all the values that are relevant to your actions or thoughts.
-* **What physical sensations are you experiencing?**: (`physical_sensations`, select_multiple, optional) Select all the physical sensations that apply to your current state.
-* **What actions did you take?**: (`actions`, select_multiple, optional) Select all the actions you took or planned to take.
-* **What do you want to remember from this moment?**: (`reflection`, text, optional) Enter a brief description of what you want to remember or takeaway.
-* **What are your next steps?**: (`next_steps`, text, optional) Enter a brief description of your next steps or plans.
-* **Moment Reflection**: (`moment_reflection`, note, optional) This is a freeform text entry for any additional thoughts or comments.
-* **Time**: (`time`, time, optional) Enter the time of the moment being reflected on.
-* **Date**: (`date`, date, optional) Enter the date of the moment being reflected on.
-* **Email**: (`email`, email, optional) Enter your email address (for identification or contact purposes).
-* **Phone**: (`phone`, text, optional) Enter your phone number (for identification or contact purposes).
-* **Moment Reflection Survey**: (`moment_reflection_survey`, select_one, optional) Select one of the two options ( Moment Reflection Survey or Other Survey).
-* **Moment Reflection Survey**: ( duplicate field, select_one, optional) This is a duplicate field, possibly for internal purposes.
-* **Category**: (`category`, select_one, optional) Select one of the two options (Survey Templates or Other).
-* **Tags**: (`tags`, select_multiple, optional) Select all the tags that apply to your current state or actions.
-* **Created At**: (`created_at`, select_one, optional) Select whether the form was created at a specific moment.
-* **Updated At**: (`updated_at`, select_one, optional) Select whether the form was updated at a specific moment.
-* **Deleted At**: (`deleted_at`, select_one, optional) Select whether the form was deleted at a specific moment.
-* **Created By**: (`created_by`, select_one, optional) Select the person who created the form ( chatjimmy or other).
-* **Updated By**: (`updated_by`, select_one, optional) Select the person who updated the form ( chatjimmy or other).
-* **Deleted By**: (`deleted_by`, select_one, optional) Select the person who deleted the form ( chatjimmy or other).
-* **Form ID**: (`form_id`, number, optional) Enter the unique identifier for the form.
+### What's on Your Mind (1)
+* **What's on Your Mind**: Write a few lines about what is on your mind right now.
+* *This field is required.*
 
-## Tips
+### How Are You Feeling Today? (2)
+* **How Are You Feeling Today?**: Choose the option that best matches your mood right now.
+* *This field is required.*
 
-* Take your time to answer each question carefully to ensure accuracy.
-* Select all the options that apply to your current state or actions.
-* Enter a brief description for text fields to keep your responses concise.
-* Use the freeform text entry for Moment Reflection for any additional thoughts or comments.
-* If you are unsure about any field, ask for clarification.
+### What Was Your Top Thought Today? (3)
+* **What Was Your Top Thought Today?**: Describe the thought that stood out most today. Optional.
+
+### What Emotions Did You Experience? (4)
+* **What Emotions Did You Experience?**: Select every emotion you felt today. Optional.
+
+### What Values Did You Express Today? (5)
+* **What Values Did You Express Today?**: Select the values your actions showed today. Optional.
+
+### What Were Your Physical Sensations? (6)
+* **What Were Your Physical Sensations?**: Select the sensations you noticed in your body. Optional.
+
+### What Actions Did You Take? (7)
+* **What Actions Did You Take?**: Select the actions that describe what you did today. Optional.
+
+### What Do You Want to Remember From This Moment? (8)
+* **What Do You Want to Remember From This Moment?**: Write the takeaway you want to keep from this moment. Optional.
+
+### What Are Your Next Steps? (9)
+* **What Are Your Next Steps?**: Describe what you plan to do next. Optional.
+
+### Date of the Moment (10)
+* **Date of the Moment**: Select the date this moment happened. Leave blank if it is today. Optional.
+
+### Time of the Moment (11)
+* **Time of the Moment**: Select the approximate time of the moment. Optional.
+
+### Email (12)
+* **Email**: Enter your email if you would like a copy of your reflections sent to you. Optional.
+
+## Before Publishing
+Review these points before you share this survey:
+
+- This is a reflection exercise, not a mental-health screening or diagnostic tool. If you plan to use it to support people in distress, pair it with access to professional support and say so.
+- A reflection survey can touch on personal feelings, so tell people how their answers will be used and who will see them before they start.
+- Keep the email field optional and explain why it is collected, so participants can answer anonymously.
+- If the survey is used with a class or team, remind participants that reflections are personal and nothing is judged or graded.
+- Check your organization's policy on storing personal data if reflections are saved, and give participants a way to request deletion.
+- If you change the emotion or value options, keep the list short and neutral so every option is one a person could genuinely select.

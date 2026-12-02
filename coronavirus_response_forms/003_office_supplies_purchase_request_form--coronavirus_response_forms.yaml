@@ -1,95 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: office_supplies_purchase_request_form
+    title: Office Supplies Purchase Request
     pages:
     - id: 1
       name: office_supplies
-      label: Office Supplies
-      hint: null
+      label: Request Overview
+      hint: Use this form to ask the procurement team to buy or restock supplies for your team. One request per submission - submit again for additional items.
       type: note
       options: []
       required: false
     - id: 2
       name: department
-      label: Department
-      hint: null
+      label: Department or Cost Center
+      hint: Which team or budget this purchase should be charged to, e.g. Front Desk, Operations, Response Team B.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: category
-      label: Category
-      hint: null
+      label: Supply Category
+      hint: Pick the category that best fits your main request.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Office Stationery
+      - Printer & Toner
+      - Cleaning & Sanitizing
+      - Personal Protective Equipment
+      - Breakroom
+      - Technology Accessories
+      - Other
+      required: true
     - id: 4
       name: quantity
-      label: Quantity
-      hint: null
+      label: Estimated Total Quantity
+      hint: Roughly how many units you need in total across the items listed below.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
       name: item
-      label: Item
-      hint: null
+      label: Items Requested
+      hint: Select everything you need; add specifics (brands, sizes, part numbers) in Additional Details.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Paper & Notebooks
+      - Pens & Markers
+      - Printer Toner
+      - Disinfectant Wipes & Sprays
+      - Hand Sanitizer
+      - Face Masks
+      - Disposable Gloves
+      - Coffee & Breakroom Staples
+      - Cables & Adapters
+      - Other (describe below)
+      required: true
     - id: 6
       name: date
-      label: Date
-      hint: null
+      label: Date Needed By
+      hint: When you need the supplies in hand, not when you are submitting the request.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: time
-      label: Time
-      hint: null
+      label: Preferred Delivery Time
+      hint: Optional - a delivery window that suits your location, e.g. mornings before 10 AM.
       type: time
       options: []
       required: false
     - id: 8
       name: email
-      label: Email
-      hint: null
+      label: Your Email Address
+      hint: Where order confirmations and status updates will be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: phone
-      label: Phone
-      hint: null
+      label: Contact Phone Number
+      hint: Optional - helps the courier or procurement team reach you about delivery issues.
       type: text
       options: []
       required: false
     - id: 10
       name: address
-      label: Address
-      hint: null
+      label: Delivery Address
+      hint: Full street address, room or desk number, and any building access notes for the delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: message
-      label: Message
-      hint: null
+      label: Additional Details
+      hint: Brands, model numbers, links to the exact product, or anything else the buyer should know.
       type: text
       options: []
       required: false
     - id: 12
       name: category_2
-      label: Category 2
-      hint: null
+      label: Urgency
+      hint: How quickly this order needs to be processed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Standard (next ordering cycle)
+      - Rush (needed within 48 hours)
+      - Planned bulk order
       required: false

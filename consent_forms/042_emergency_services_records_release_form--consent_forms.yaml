@@ -12,74 +12,133 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_services_records_release_form
+    title: Emergency Services Records Release Authorization Form
     pages:
     - id: 1
-      name: patient_name
-      label: patient name
-      hint: null
+      name: requester_full_name
+      label: Requester Full Name
+      hint: The person asking for the records - usually the patient or their authorized representative.
       type: text
       options: []
       required: true
     - id: 2
-      name: date_of_birth
-      label: date of birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: emergency_service_provider
-      label: emergency service provider
-      hint: null
+      name: relationship_to_patient
+      label: Requester's Relationship to Patient
+      hint: Confirms your authority to request these records.
       type: select_one
       options:
-      - emergency services provider 1
-      - emergency services provider 2
-      - emergency services provider 3
-      required: false
+      - I am the patient
+      - Parent or legal guardian of a minor patient
+      - Spouse or domestic partner
+      - Adult child of the patient
+      - Authorized legal representative (attach documentation)
+      required: true
+    - id: 3
+      name: patient_full_name
+      label: Patient Full Legal Name
+      hint: The name of the person who received emergency care, as it appeared on scene.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: emergency_service_date
-      label: emergency service date
-      hint: null
+      name: patient_date_of_birth
+      label: Patient Date of Birth
+      hint: Used to match the request to the correct patient record.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: emergency_service_time
-      label: emergency service time
-      hint: null
-      type: time
+      name: incident_date
+      label: Date of Emergency Incident
+      hint: The date the ambulance or emergency service responded.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: incident_location
+      label: Approximate Incident Location
+      hint: Optional but helpful - the street address or cross streets where the response occurred.
+      type: text
       options: []
       required: false
-    - id: 6
-      name: reason_for_service
-      label: reason for service
-      hint: null
+    - id: 7
+      name: ems_agency_name
+      label: Agency Holding the Records
+      hint: The ambulance service, fire department, or EMS agency you are asking to release the records.
       type: text
       options: []
       required: true
-    - id: 7
-      name: contact_preference
-      label: contact preference
-      hint: null
+    - id: 8
+      name: run_number
+      label: Run or Incident Number
+      hint: Optional - if your paperwork references an incident or run number, include it here to speed up processing.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: records_requested
+      label: Records Being Requested
+      hint: Select every category you are authorizing for release.
       type: select_multiple
       options:
-      - phone
-      - email
-      - mail
-      required: false
-    - id: 8
-      name: emergency_service_record
-      label: emergency service record
-      hint: null
+      - Complete patient care report (run sheet)
+      - Billing and invoice records
+      - Dispatch and response time records
+      required: true
+    - id: 10
+      name: recipient_details
+      label: Recipient Name and Address
+      hint: The person or organization authorized to receive the records, such as yourself, an insurer, or an attorney.
       type: text
       options: []
       required: true
-    - id: 9
-      name: signature
-      label: signature
-      hint: null
+    - id: 11
+      name: delivery_method
+      label: Delivery Method
+      hint: How the released records should be sent.
+      type: select_one
+      options:
+      - Secure electronic delivery
+      - Postal mail
+      - In-person pickup with photo ID
+      required: true
+    - id: 12
+      name: purpose_of_request
+      label: Purpose of Request
+      hint: Why the records are needed.
+      type: select_one
+      options:
+      - Personal copies for my own files
+      - Insurance claim or billing dispute
+      - Legal or court proceeding
+      - Continuation of care with a healthcare provider
+      - Other purpose described in notes
+      required: true
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional - date ranges, alternate names, or details that help staff locate the correct record.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: certification_notice
+      label: Certification
+      hint: By signing, you certify that the information in this request is true and that you are the patient or an authorized representative. Requests made under false pretenses may be subject to penalties under applicable law. The agency may verify your identity before releasing records and may charge standard copying fees where permitted.
       type: note
       options: []
       required: false
+    - id: 15
+      name: signature
+      label: Signature
+      hint: Type your full legal name to sign this authorization.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: signed_date
+      label: Date Signed
+      hint: The date this request was completed.
+      type: date
+      options: []
+      required: true

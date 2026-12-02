@@ -1,207 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: online-foundation-donation-form
+    title: Online Foundation Donation Form
     pages:
     - id: 1
-      name: donation_amount
-      label: Donation Amount
-      hint: null
-      type: number
+      name: donor_name
+      label: Full name
+      hint: Enter the name of the person making this donation.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: donation_type
-      label: Donation Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: donor_email
+      label: Email address
+      hint: We will send your donation confirmation and receipt to this address.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: name
-      label: Name
-      hint: null
+      name: donor_phone
+      label: Phone number
+      hint: Optional. Provide a phone number only if our team may contact you about your donation.
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: donation_amount
+      label: Donation amount
+      hint: Enter the amount you would like to donate.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: donation_type
+      label: Donation type
+      hint: Choose whether this is a one-time gift or a recurring donation.
+      type: select_one
+      options:
+      - One-time
+      - Monthly
+      - Annual
+      required: true
     - id: 6
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
+      name: donation_designation
+      label: Donation designation
+      hint: Optional. Choose where you would like your gift to be applied.
+      type: select_one
+      options:
+      - General fund
+      - Education program
+      - Community outreach
+      - Other
       required: false
     - id: 7
       name: payment_method
-      label: Payment Method
-      hint: null
+      label: Payment method
+      hint: Choose how you will make this donation.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - credit card
+      - bank transfer
+      - PayPal
       required: true
     - id: 8
-      name: confirm_donation
-      label: Confirm Donation
-      hint: null
+      name: anonymous_donation
+      label: Make this donation anonymous
+      hint: Choose Yes to keep your name out of our acknowledgement and donor lists.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
-      name: confirm_donation_name
-      label: Confirm Donor Name
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: confirm_payment_method
-      label: Confirm Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: confirm_donation_amount
-      label: Confirm Donation Amount
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: confirm_donation_type
-      label: Confirm Donation Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: confirm_message
-      label: Confirm Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: confirm_name
-      label: Confirm Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: confirm_amount
-      label: Confirm Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: donor_name
-      label: Donor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: donor_email
-      label: Donor Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: donor_phone
-      label: Donor Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: donor_message
-      label: Donor Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: donor_type
-      label: Donor Type
-      hint: null
+      name: request_receipt
+      label: Request a donation receipt
+      hint: Choose Yes if you would like a receipt sent to your email address.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
       name: donor_message
-      label: Donor Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: donor_method
-      label: Donor Method
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: donor_amount
-      label: Donor Amount
-      hint: null
-      type: number
+      label: Message to the foundation
+      hint: Optional. Share a short message or note with your donation.
+      type: text
       options: []
       required: false

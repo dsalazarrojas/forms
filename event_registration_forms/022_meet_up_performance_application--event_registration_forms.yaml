@@ -4,185 +4,95 @@ inputSchema:
     title: Meet Up Performance Application
     pages:
     - id: 1
-      name: meet_up_performance_application_form
-      label: Meet Up Application
-      hint: null
+      name: performer_name
+      label: Performer Name
+      hint: Enter your full name or stage name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: performer_details
-      label: Performer Info
-      hint: null
-      type: text
+      name: performer_email
+      label: Performer Email
+      hint: Enter an email address where the organizers can reach you about your application.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: act_details
-      label: Act Details
-      hint: null
+      name: performer_phone
+      label: Performer Phone
+      hint: Enter a phone number where you can be reached on the day of the event.
       type: text
       options: []
       required: false
     - id: 4
-      name: sample_act
-      label: Sample Act
-      hint: null
+      name: act_name
+      label: Name of Act
+      hint: Enter the name of your act or performance.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: review_sample_act
-      label: Review Sample Act
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: manage_applications
-      label: Manage Applications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: application_status
-      label: Application Status
-      hint: null
-      type: select_multiple
+      name: act_type
+      label: Type of Performance
+      hint: Select the category that best describes your act.
+      type: select_one
       options:
-      - Active
-      - Inactive
+      - Music
+      - Comedy
+      - Poetry or spoken word
+      - Dance
+      - Theater
+      - Magic or circus
+      - Other
+      required: true
+    - id: 6
+      name: act_description
+      label: Description of Act
+      hint: Describe your act so the organizers know what to expect and can introduce
+        you to the audience.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: act_length_minutes
+      label: Act Length (Minutes)
+      hint: Enter how long your act runs, in minutes.
+      type: number
+      options: []
       required: true
     - id: 8
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: number
+      name: sample_act_link
+      label: Sample of Your Act
+      hint: Paste a link to a video or audio sample of your act, if you have one.
+      type: text
       options: []
       required: false
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: preferred_date
+      label: Preferred Performance Date
+      hint: Select your preferred performance date if the meetup spans multiple dates.
+      type: date
       options: []
       required: false
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: prior_experience
+      label: Prior Performing Experience
+      hint: Briefly describe any prior performing experience, if you have any.
       type: text
       options: []
       required: false
     - id: 11
-      name: submit
-      label: Submit
-      hint: null
+      name: technical_needs
+      label: Technical or Equipment Needs
+      hint: List any needs such as a microphone, keyboard, projector, or specific stage
+        space.
       type: text
       options: []
       required: false
     - id: 12
-      name: back_to_previous_page
-      label: Back to Previous Page
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the organizers should know about your application.
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: save_draft
-      label: Save Draft
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: delete_draft
-      label: Delete Draft
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: manage_drafts
-      label: Manage Drafts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: manage_draft
-      label: Manage Draft
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: draft
-      label: Draft
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: save_draft
-      label: Save Draft
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: back_to_drafts
-      label: Back to Drafts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: draft_status
-      label: Draft Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 21
-      name: performance_details
-      label: Performance Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: performance_info
-      label: Performance Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: performance_status
-      label: Performance Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 24
-      name: performance_date
-      label: Performance Date
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: performance_time
-      label: Performance Time
-      hint: null
-      type: number
       options: []
       required: false

@@ -1,39 +1,36 @@
-# intern_shift_report_form - Help Guide
+# Intern Shift Report Form — Help Guide
+
 ## Purpose
-The intern_shift_report_form is used to collect information related to an intern's shift work, which includes start and end times, shift hours, task name, progress, comments, supervisor name, assigned tool, and their own name. This form helps track and record the details of an intern's work schedule and performance during their shifts.
+
+This form is used by interns to report what they did during a single work shift. It is completed by the intern at the end of each shift and reviewed by their supervisor. The form captures the shift date and hours, department, supervisor, tasks completed, progress status, and any challenges or learnings to create a clear daily record of the internship.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the date of the shift you wish to report on.
-2. Enter the start time of the shift.
-3. Enter the end time of the shift.
-4. Record the total hours worked during the shift.
-5. Enter the name of the task assigned to you during the shift.
-6. Provide a brief description of your progress on the task.
-7. Add any comments about your shift, if necessary.
-8. Enter the name of your supervisor who assigned the shift.
-9. Specify any tool or equipment assigned to you for the shift.
-10. Enter your name, as required.
+1. Enter your name, the shift date, and the start and end times; add total hours if you track them separately.
+2. Fill in your department or team, your supervisor's name, and a concise list of tasks you completed.
+3. Select your progress status, note any challenges, share key learnings, and outline your plan for the next shift before submitting.
 
 ## Field-by-Field Explanation
-* **Shift Date** (id: 1, type: date, required: false)
-	+ This field is used to select the date of the shift you wish to report on. Select the date from the available options.
-* **Start Time** (id: 2, type: time, required: false)
-	+ Enter the start time of the shift. This is typically the time you began your work on the assigned task.
-* **End Time** (id: 3, type: time, required: false)
-	+ Enter the end time of the shift. This is the time you completed your work or the shift ended.
-* **Shift Hours** (id: 4, type: number, required: false)
-	+ Record the total hours worked during the shift. This can be calculated manually or using a time-tracking system.
-* **Task Name** (id: 5, type: text, required: false)
-	+ Enter the name of the task assigned to you during the shift.
-* **Progress** (id: 6, type: text, required: false)
-	+ Provide a brief description of your progress on the assigned task. This can include details about what was achieved during the shift.
-* **Comments** (id: 7, type: text, required: false)
-	+ Add any comments or feedback about your shift. This can be used to note any issues or successes you experienced.
-* **Supervisor Name** (id: 8, type: text, required: false)
-	+ Enter the name of your supervisor who assigned the shift. This helps track communication and accountability.
-* **Assigned Tool** (id: 9, type: text, required: false)
-	+ Specify any tools or equipment assigned to you for the shift. This can include software, hardware, or other resources used.
-* **Intern Name** (id: 10, type: text, required: false)
-	+ Enter your name, as the intern reporting on the shift. This is a required field for your identification.
+
+- **Intern Name** (`text`, required): Your full name as it appears on your internship record.
+- **Shift Date** (`date`, required): The calendar date of the shift you are reporting.
+- **Start Time** (`time`, required): When you began work on this shift.
+- **End Time** (`time`, required): When you finished work on this shift.
+- **Total Hours Worked** (`number`, optional): Total hours, including any breaks excluded per your program's rules. Enter a decimal number (e.g., 6.5 for six and a half hours).
+- **Department or Team** (`text`, optional): The group you were assigned to for this shift.
+- **Supervisor Name** (`text`, required): The supervisor who oversaw this shift.
+- **Tasks Completed** (`text`, required): A brief bullet-style list of what you worked on.
+- **Progress Status** (`select_one`, required): Whether the work was completed as planned, is still in progress, delayed, or blocked.
+- **Challenges or Issues** (`text`, optional): Any blockers, unclear instructions, or problems that affected the work.
+- **Key Learnings** (`text`, optional): Skills practiced, feedback received, or insights gained.
+- **Plan for Next Shift** (`text`, optional): Tasks you intend to continue or start next time.
+
+## Tips
+
+- Complete the report on the same day as the shift while details are fresh.
+- Be honest about blockers — marking "Blocked — supervisor help needed" triggers support rather than counting against you.
+- Keep each task description to one sentence so the supervisor can scan reports quickly.
+
+## Before publishing
+
+Set expectations for who reviews these reports and how quickly interns receive feedback; a report that is never read quickly stops being filled out. Clarify whether reported hours are for learning records or for formal timekeeping — if hours affect payroll or academic credit, link this form to your approved time-tracking system rather than treating it as the sole record. Store intern reports securely and limit access to supervisors and program coordinators, since they may contain performance notes.

@@ -1,84 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: point_of_sale_system_quotation_form
+    title: Point of Sale System Quotation Form
     pages:
     - id: 1
-      name: quotation_form
-      label: quotation_form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter the full name of the person requesting the quotation
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: sales_systems
-      label: sales_systems
-      hint: null
-      type: select_multiple
-      options:
-      - POS System
-      - POS Terminal
-      - Other
-      required: false
-    - id: 3
-      name: client_requirements
-      label: client_requirements
-      hint: Please list the client's requirements for the POS system.
+      name: company_name
+      label: Company Name
+      hint: Enter the business name needing the POS system
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: requester_email
+      label: Email Address
+      hint: Enter the email where the quotation should be sent
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: installation_location
-      label: installation_location
-      hint: null
+      name: requester_phone
+      label: Phone Number
+      hint: Enter the best phone number for follow-up questions
       type: text
       options: []
       required: false
     - id: 5
+      name: installation_location
+      label: Installation Location
+      hint: Enter the address or site where the system will be installed
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: system_type
+      label: System Type Needed
+      hint: Select the type of POS setup you are requesting
+      type: select_multiple
+      options:
+      - Full POS System
+      - POS Terminal Only
+      - Mobile or Tablet POS
+      - Self-Service Kiosk
+      - Other
+      required: true
+    - id: 7
       name: hardware_requirements
-      label: hardware_requirements
-      hint: null
+      label: Hardware Requirements
+      hint: Select all hardware components you need included in the quote
       type: select_multiple
       options:
       - Cash Drawer
-      - Cash Register
+      - Receipt Printer
+      - Barcode Scanner
+      - Card Reader or Payment Terminal
+      - Customer Display
       - Other
       required: false
-    - id: 6
+    - id: 8
       name: software_requirements
-      label: software_requirements
-      hint: null
+      label: Software Requirements
+      hint: Select the software features you need quoted
       type: select_multiple
       options:
       - Inventory Management
-      - Reporting
+      - Sales Reporting and Analytics
+      - Employee Management
+      - Customer Loyalty Program
+      - E-commerce Integration
       - Other
       required: false
-    - id: 7
-      name: quote_deadline
-      label: quote_deadline
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: sales_person
-      label: sales_person
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 9
-      name: contact_phone
-      label: contact_phone
-      hint: null
-      type: text
+      name: number_of_terminals
+      label: Number of Terminals
+      hint: Enter how many POS terminals or registers you need
+      type: number
       options: []
       required: false
     - id: 10
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
+      name: client_requirements
+      label: Additional Requirements
+      hint: Describe any special needs such as integrations, training, or support expectations
+      type: text
       options: []
+      required: false
+    - id: 11
+      name: quote_deadline
+      label: Quote Deadline
+      hint: Enter the date by which you need to receive the quotation
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Select how you would like the sales team to reach you
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either
       required: false

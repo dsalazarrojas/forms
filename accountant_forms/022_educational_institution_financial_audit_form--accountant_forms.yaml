@@ -5,179 +5,149 @@ inputSchema:
     pages:
     - id: 1
       name: institution_name
-      label: institution_name
-      hint: null
+      label: Institution Name
+      hint: Enter the full legal name of the school, college, or university being audited.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: auditor_name
-      label: auditor_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: audit_date
-      label: audit_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: institution_address
-      label: institution_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: auditor_title
-      label: auditor_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: audit_results
-      label: audit_results
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: supporting_documentation
-      label: supporting_documentation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: reporting_frequency
-      label: reporting_frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
       name: institution_type
-      label: institution_type
-      hint: null
-      type: select_multiple
+      label: Institution Type
+      hint: Select the type of institution being audited.
+      type: select_one
       options:
       - High School
       - College
       - University
-      required: false
-    - id: 10
+      - Other
+      required: true
+    - id: 3
+      name: institution_address
+      label: Institution Address
+      hint: Enter the street address of the institution's main campus.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: campus_location
-      label: campus_location
-      hint: null
+      label: Campus Location
+      hint: Enter the city or additional location details, if different from the main address.
       type: text
       options: []
       required: false
-    - id: 11
+    - id: 5
       name: institution_phone
-      label: institution_phone
-      hint: null
+      label: Institution Phone
+      hint: Enter the main phone number for the institution's finance office.
       type: text
       options: []
       required: false
-    - id: 12
+    - id: 6
       name: institution_email
-      label: institution_email
-      hint: null
+      label: Institution Email
+      hint: Enter the email address used for financial correspondence with the institution.
+      type: email
+      options: []
+      required: false
+    - id: 7
+      name: institution_website
+      label: Institution Website
+      hint: Enter the institution's website address, if available.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: audit_date
+      label: Audit Date
+      hint: Enter the date the audit fieldwork was completed.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: audit_period
+      label: Audit Period
+      hint: Enter the fiscal period covered by this audit, for example FY 2025.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: auditor_name
+      label: Auditor Name
+      hint: Enter the full name of the auditor or audit team lead performing the audit.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: auditor_title
+      label: Auditor Title
+      hint: Enter the auditor's title or position, such as Staff Accountant or Lead Auditor.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: auditor_email
+      label: Auditor Email
+      hint: Enter the auditor's email address for follow-up questions.
       type: email
       options: []
       required: false
     - id: 13
-      name: institution_website
-      label: institution_website
-      hint: null
+      name: auditor_phone
+      label: Auditor Phone
+      hint: Enter the auditor's phone number, if follow-up by phone is expected.
       type: text
       options: []
       required: false
     - id: 14
-      name: auditor_phone
-      label: auditor_phone
-      hint: null
-      type: text
+      name: audit_results
+      label: Audit Results
+      hint: Summarize the findings of the audit, including any discrepancies, concerns, or material findings identified.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 15
-      name: auditor_email
-      label: auditor_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: auditor_notes
-      label: auditor_notes
-      hint: null
+      name: supporting_documentation
+      label: Supporting Documentation
+      hint: List the documents reviewed during the audit, such as bank statements, ledgers, receipts, and budget reports.
       type: note
       options: []
       required: false
+    - id: 16
+      name: reporting_frequency
+      label: Reporting Frequency
+      hint: Select how often the institution submits financial reports to the auditor or oversight body.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Annually
+      - Other
+      required: false
     - id: 17
-      name: institution_notes
-      label: institution_notes
-      hint: null
+      name: auditor_comments
+      label: Auditor Comments
+      hint: Add any additional observations from the auditor that were not captured in the results summary.
       type: note
       options: []
       required: false
     - id: 18
-      name: auditor_goals
-      label: auditor_goals
-      hint: null
-      type: text
+      name: institution_comments
+      label: Institution Comments
+      hint: Add any response or clarification provided by the institution regarding the audit findings.
+      type: note
       options: []
       required: false
     - id: 19
-      name: auditor_comments
-      label: auditor_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: institution_comments
-      label: institution_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
       name: auditor_signature
-      label: auditor_signature
-      hint: null
+      label: Auditor Signature
+      hint: The auditor signs here to confirm the results recorded are accurate to the best of their knowledge.
       type: text
       options: []
-      required: false
-    - id: 22
+      required: true
+    - id: 20
       name: institution_signature
-      label: institution_signature
-      hint: null
+      label: Institution Signature
+      hint: A representative of the institution signs here to acknowledge receipt of the audit results.
       type: text
-      options: []
-      required: false
-    - id: 23
-      name: auditor_title
-      label: auditor_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: institution_address
-      label: institution_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: institution_frequency
-      label: institution_frequency
-      hint: null
-      type: number
       options: []
       required: false

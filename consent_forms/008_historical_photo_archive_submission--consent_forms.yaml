@@ -1,194 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: historical_photo_archive_submission
+    title: Historical Photo Archive Submission Form
     pages:
     - id: 1
-      name: photo_details
-      label: Photo Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: contributor_details
-      label: Contributor Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: submission_details
-      label: Submission Details
-      hint: null
+      name: contributor_name
+      label: Contributor Name
+      hint: Your name as the person donating or submitting the photo.
       type: text
       options: []
       required: true
+    - id: 2
+      name: contributor_email
+      label: Contributor Email
+      hint: We may contact you to confirm details about your submission.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: contributor_address
+      label: Contributor Address
+      hint: Optional mailing address in case the archive needs to reach you by mail.
+      type: text
+      options: []
+      required: false
     - id: 4
+      name: photo_description
+      label: Photo Description
+      hint: Describe what the photo shows, including any people, places, or events you recognize.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: photo_year
+      label: Photo Year
+      hint: The year the photo was taken, if known.
+      type: number
+      options: []
+      required: false
+    - id: 6
       name: photo_tags
       label: Photo Tags
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: file_upload_1
-      label: File Upload 1
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: file_upload_2
-      label: File Upload 2
-      hint: null
+      hint: Keywords for the photo separated by commas, such as "downtown, 1950s, parade".
       type: text
       options: []
       required: false
     - id: 7
-      name: photo_license
-      label: Photo License
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: submission_type
-      label: Submission Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: file_upload_1
+      label: Photo File
+      hint: Upload the photo. If you cannot upload it, provide a direct link in the Photo File URL field instead.
+      type: text
+      options: []
       required: true
-    - id: 9
-      name: photo_year
-      label: Photo Year
-      hint: null
-      type: number
+    - id: 8
+      name: file_url
+      label: Photo File URL
+      hint: A direct link to the photo if you are providing a URL instead of an upload.
+      type: text
       options: []
       required: false
+    - id: 9
+      name: photo_license
+      label: Photo License
+      hint: Select the license status of the photo, which tells the archive how it may be used.
+      type: select_one
+      options:
+      - Public domain
+      - Creative Commons license
+      - Copyright held by contributor
+      - Other or not sure
+      required: true
     - id: 10
+      name: submission_type
+      label: Submission Type
+      hint: Select whether this is a new submission or an addition to a photo you have already contributed.
+      type: select_one
+      options:
+      - New photo submission
+      - Additional photo for an existing submission
+      required: true
+    - id: 11
       name: submission_date
       label: Submission Date
-      hint: null
+      hint: The date you are submitting this photo. Leave blank to use today's date.
       type: date
       options: []
       required: false
-    - id: 11
-      name: photo_tags
-      label: Photo Tags
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 12
-      name: contributor_address
-      label: Contributor Address
-      hint: null
-      type: text
+      name: consent_note
+      label: Usage Consent
+      hint: By submitting, you confirm that you own the photo or have the right to donate it, and you agree to the archive's terms for storing, displaying, and sharing it for historical and research purposes.
+      type: note
       options: []
       required: false
     - id: 13
-      name: contributor_email
-      label: Contributor Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: contributor_name
-      label: Contributor Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: file_url
-      label: File URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: file_url_2
-      label: File URL 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: photo_description
-      label: Photo Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: photo_tags_2
-      label: Photo Tags 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: submission_date_time
-      label: Submission Date Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: submission_date_2
-      label: Submission Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: file_upload_3
-      label: File Upload 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: photo_license_2
-      label: Photo License 2
-      hint: null
+      name: consent_acceptance
+      label: Consent Confirmation
+      hint: Confirm whether you agree to the archive terms described above. The photo can only be archived if you agree.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: submission_type_2
-      label: Submission Type 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: file_upload_4
-      label: File Upload 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submission_date_3
-      label: Submission Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
+      - I agree to the archive terms
+      - I do not agree to the archive terms
+      required: true

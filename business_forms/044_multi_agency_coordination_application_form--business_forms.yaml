@@ -1,86 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: multi-agency-coordination-application-form
+    title: Multi-Agency Coordination Application
     pages:
     - id: 1
-      name: proposed_project
-      label: Proposed Project
-      hint: null
+      name: lead_organization
+      label: Lead Organization
+      hint: Agency or organization submitting the application
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participating_organizations
-      label: Participating Organizations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: lead_contact_name
+      label: Lead Contact Name
+      hint: Person authorized to coordinate on behalf of the lead
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: shared_resources
-      label: Shared Resources
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: lead_contact_email
+      label: Lead Contact Email
+      hint: Primary coordination email
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: lead_contact_phone
+      label: Lead Contact Phone
+      hint: Optional direct line
       type: text
       options: []
       required: false
     - id: 5
-      name: organization_details
-      label: Organization Details
-      hint: null
+      name: proposed_project_title
+      label: Proposed Project Title
+      hint: Short title for the coordinated effort
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: project_description
+      label: Project Description and Objectives
+      hint: What the joint effort will deliver and why coordination is needed
       type: note
       options: []
-      required: false
-    - id: 6
-      name: project_status
-      label: Project Status
-      hint: null
+      required: true
+    - id: 7
+      name: participating_agencies
+      label: Participating Agencies
+      hint: Select all agencies you intend to involve
+      type: select_multiple
+      options:
+      - Emergency Management
+      - Law Enforcement
+      - Fire and Rescue
+      - Public Health
+      - Transportation and Public Works
+      - Education or School System
+      - Nonprofit or Community Partner
+      - Other — describe in notes
+      required: true
+    - id: 8
+      name: shared_resources
+      label: Shared Resources Needed
+      hint: Select all resources that will be shared or pooled
+      type: select_multiple
+      options:
+      - Personnel and staffing
+      - Facilities or meeting space
+      - Equipment and vehicles
+      - Data and communications systems
+      - Funding or grants
+      - Training and exercises
+      required: true
+    - id: 9
+      name: project_location
+      label: Project Location or Jurisdiction
+      hint: Where the coordination is focused
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: project_start_date
+      label: Proposed Start Date
+      hint: When coordination would begin
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: project_end_date
+      label: Proposed End Date
+      hint: When the coordinated effort is expected to conclude
       type: date
       options: []
       required: false
-    - id: 7
-      name: project_budget
-      label: Project Budget
-      hint: null
+    - id: 12
+      name: estimated_budget
+      label: Estimated Shared Budget
+      hint: Approximate total pooled or shared costs, numbers only
       type: number
       options: []
       required: false
-    - id: 8
-      name: project_start_date
-      label: Project Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: project_end_date
-      label: Project End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: project_location
-      label: Project Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: project_description
-      label: Project Description
-      hint: null
-      type: text
-      options: []
-      required: false
+    - id: 13
+      name: coordination_status
+      label: Current Coordination Status
+      hint: Where this proposal stands
+      type: select_one
+      options:
+      - Concept — seeking partners
+      - Partners identified — agreement in draft
+      - Formal agreement pending signature
+      - Active coordinated effort
+      required: true

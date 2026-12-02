@@ -1,72 +1,88 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: sales_strategy_planning_appointment_form
+    title: Sales Strategy Planning Appointment Form
     pages:
     - id: 1
-      name: sales_strategy_planning_appointment_form_page
-      label: sales_strategy_planning_appointment_form_page
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Full name of the customer or prospect
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_name
-      label: customer_name
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Organization you are meeting with, or N/A for individual clients
       type: text
       options: []
       required: false
     - id: 3
-      name: sales_manager_name
-      label: sales_manager_name
-      hint: null
-      type: text
+      name: customer_email
+      label: Customer Email
+      hint: For appointment confirmation and follow-up materials
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: appointment_date
-      label: appointment_date
-      hint: null
-      type: date
+      name: customer_phone
+      label: Customer Phone
+      hint: Optional — best number for schedule changes
+      type: text
       options: []
       required: false
     - id: 5
+      name: sales_manager_name
+      label: Sales Manager Name
+      hint: Your name as the meeting owner
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: appointment_date
+      label: Appointment Date
+      hint: Preferred date for the planning session
+      type: date
+      options: []
+      required: true
+    - id: 7
       name: appointment_time
-      label: appointment_time
-      hint: null
+      label: Appointment Time
+      hint: e.g. 10:00 AM — we will confirm with the customer
       type: time
       options: []
-      required: false
-    - id: 6
-      name: sales_strategy
-      label: sales_strategy
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: meeting_location
-      label: meeting_location
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
+      name: meeting_location
+      label: Meeting Location
+      hint: Office, customer site, or video call link location
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: sales_strategy
+      label: Strategy Focus
+      hint: Main objective for this session
+      type: select_one
+      options:
+      - Quarterly Planning
+      - Account Expansion or Cross-Sell
+      - New Product Introduction
+      - Pricing and Proposal Review
+      - Pipeline and Forecast Review
+      - Other — Describe Below
+      required: true
+    - id: 10
+      name: strategy_details
+      label: Strategy Details or Agenda
+      hint: Key topics, goals, or questions to cover in the appointment
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: preparation_notes
+      label: Preparation Notes
+      hint: Materials to prepare or data the customer should bring
+      type: text
       options: []
       required: false

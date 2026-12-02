@@ -1,40 +1,56 @@
-The form "Innovation Contest Approval Form" is designed to collect input for the Innovation Contest, which allows users to submit and manage their innovations. This form serves as a tool for the innovation management team to approve or reject submitted innovations based on their quality and relevance. It's essential to fill out the form correctly to ensure that your innovation is properly assessed. Please note that this form is not a substitute for the actual contest submission process, and you must have a valid account and access rights to access it.
+# Innovation Contest Approval Form - Help Guide
 
-# innovation_contest_approval_form - Help Guide
 ## Purpose
-The Innovation Contest Approval Form is a tool for managing innovations submitted to the contest. This form helps evaluate and approve or reject submitted innovations based on their quality and relevance.
+This form is the contest review panel's record of how an innovation entry was evaluated and decided. It captures the entry's core facts (title, submitter, stage, materials), the reviewer's assessment of how well it fits the contest theme, and the final approval decision with written reasoning. One form is completed per entry so every decision in the contest has a consistent, auditable trail.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Review each field carefully, making sure to fill out the required information accurately.
-2.  Select the correct options for each field according to your innovation's details.
-3.  Fill out any additional comments or information in the Comments field if needed.
-4.  Once you have filled out all the required information, review your submission carefully before submitting it for approval.
-5.  Click the "Submit" button to send your submission for review and approval.
+1. Record the entry's title, lead submitter, and the date it was received.
+2. Summarize what the innovation does and link any supporting materials you reviewed.
+3. Note the development stage and complete your theme-alignment rating.
+4. Write your reviewer notes explaining the decision, then record the decision itself.
+5. Submit the completed record before the round's judging deadline.
 
 ## Field-by-Field Explanation
+### Innovation Title
+* **Innovation Title** (`innovation_title`, text, required): The entry name exactly as submitted, so this record matches the public entry list.
 
-*   **Submission Form (id: 1)** (`text`, required: false): 
-    This field is for providing a brief overview or summary of your innovation. 
-*   **Prophets (id: 2)** (`select_multiple`, required: false): 
-    Select any relevant prophets or individuals that have contributed to the innovation. 
-*   **Date and Time (id: 3)** (`date`, required: false): 
-    Provide the date and time when the innovation was submitted or when it was expected to be completed. 
-*   **Innovation Description (id: 4)** (`text`, required: false): 
-    This is the main description of your innovation, describing its concept, features, and goals. 
-*   **Team Members (id: 5)** (`select_multiple`, required: false): 
-    List any team members who contributed to the innovation, including their roles and responsibilities. 
-*   **Submission Details (id: 6)** (`text`, required: false): 
-    Provide any additional details about the submission, such as files or links to relevant resources. 
-*   **Innovation Status (id: 7)** (`select_one`, required: false): 
-    Select the current status of your innovation, such as "Draft," "In Progress," or "Completed." 
-*   **Comments (id: 8)** (`text`, required: false): 
-    Use this field to add any comments or feedback you'd like to provide about your innovation. 
-*   **Approval Details (id: 9)** (`text`, required: false): 
-    This field is for providing additional information about the approval or rejection process. 
-*   **Innovation Contest Approve/Reject (id: 10/11)** (`number`, required: false): 
-    Enter a numerical value to indicate whether to approve or reject the innovation. 
-    -  Approve: enter 1
-    -  Reject: enter 2 or 3
-    Note: This field is only for the approval team members.
+### Lead Submitter Name
+* **Lead Submitter Name** (`lead_submitter_name`, text, required): Who receives the decision and any follow-up questions.
+
+### Submission Date
+* **Submission Date** (`submission_date`, date, required): When the contest received the entry; confirms it met the round deadline.
+
+### Innovation Summary
+* **Innovation Summary** (`innovation_summary`, text, required): A short restatement of the concept, problem solved, and intended users, in the reviewer's own words.
+
+### Team Members
+* **Team Members** (`team_members`, text, optional): Additional contributors and their roles, if the entry names any.
+
+### Supporting Materials Link
+* **Supporting Materials Link** (`supporting_materials_link`, text, optional): Links to the deck, demo, video, or prototype you actually reviewed.
+
+### Development Stage
+* **Development Stage** (`development_stage`, select_one, required): From concept only through piloted-with-users; judges weighting favor demonstrated progress.
+
+### Reviewer Name
+* **Reviewer Name** (`reviewer_name`, text, required): The panel member accountable for this evaluation.
+
+### Review Date
+* **Review Date** (`review_date`, date, required): The date the evaluation was recorded, which may differ from the submission date.
+
+### Alignment With Contest Theme
+* **Alignment With Contest Theme** (`theme_alignment`, select_one, required): Your rating of how well the entry fits the current theme and rules.
+
+### Reviewer Notes
+* **Reviewer Notes** (`reviewer_notes`, text, required): Strengths, concerns, and any conditions attached to approval. Write these knowing the summary may be shared with the submitter.
+
+### Approval Decision
+* **Approval Decision** (`approval_decision`, select_one, required): Approved, Approved With Conditions, Revise and Resubmit, or Rejected.
+
+## Before Publishing
+- Restrict this form to the review committee; it records internal deliberation and should not be exposed to contestants.
+- Do not publish decisions or notes until every submitter for the round has been notified directly; share reviewer-note summaries, not raw notes, when giving feedback.
+- Keep the theme-alignment wording synchronized with the published contest rules for the current year so ratings stay comparable across reviewers.
+- Require reviewers to recuse themselves and log the recusal when they have a personal or financial stake in an entry.
+- Retain completed approval records for at least one full contest cycle so appeals or disputes can be checked against the original reasoning.
+- This form documents a contest decision only; it grants no intellectual-property rights and does not constitute endorsement of the innovation's safety or market viability.

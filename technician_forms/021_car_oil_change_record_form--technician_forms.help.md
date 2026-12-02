@@ -85,3 +85,9 @@ This form is designed for technicians to record and document information about o
 * Enter any additional comments or notes as required.
 * Confirm the customer's approval of the service.
 * Update the form as needed to reflect any changes in vehicle or service details.
+
+## Before Publishing
+- **Treat VIN and plate numbers as sensitive customer data**: The VIN and License Plate fields identify the customer and their vehicle. Store completed records in an access-restricted system, limit who can search by plate or VIN, and follow your shop's data-retention and privacy obligations when disposing of old records.
+- **Don't present recommended intervals as fact**: The Next Service Mileage and Next Service Date fields reflect your shop's guidance, but real intervals vary by manufacturer, driving conditions, and the oil used. Add a note on the printed record that the recommendation is advisory and the customer should follow the vehicle manufacturer's schedule for their model.
+- **Keep warranty claims supportable**: If your shop backs the service with a warranty, the record must stand on its own — keep the Oil Brand, Filter Brand, Drain Plug Gasket, Service Cost, and Warranty Information fields filled for every job so there's an auditable record if a customer comes back with a claim.
+- **Use "Not applicable" correctly**: The Customer Signature Confirmation and Drain Plug Gasket fields can be marked "Not applicable." Decide who records that (e.g., the service writer for walk-in work with no customer present) so a blank or N/A entry doesn't read as a completed approval.

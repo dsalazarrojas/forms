@@ -1,45 +1,39 @@
-# travel_information_form - Help Guide
+# Corporate Travel Information Form - Help Guide
+
 ## Purpose
-This form is designed to collect travel-related information for corporate or business travel purposes.
+
+This form collects the details a corporate travel coordinator or booking agency needs to arrange an employee's business trip, including travel dates, destination, purpose, travel mode, hotel needs, and meal preferences. Employees complete it before the trip so bookings can be made in one pass instead of through back-and-forth emails. The form also gathers meeting details, accessibility needs, and emergency contact information so the trip is covered end to end.
 
 ## How To Complete This Form
-1. Read through each section carefully and provide information as needed.
-2. Enter travel dates in the format MM/DD/YYYY (month/day/year).
-3. For fields with select options, choose the relevant option for each question.
-4. For text fields, enter a brief description or information.
-5. For number fields, enter the corresponding numeric value.
-6. For date fields, enter dates in the format MM/DD/YYYY.
-7. Submit the form once you have completed all required and desired fields.
 
-## Field-by-Field Explanation
-* **Travel Dates** (`travel_dates`): Enter the travel dates in the format MM/DD/YYYY.
-* **Destination City** (`destination_city`): Enter the city of your travel destination.
-* **Destination Country** (`destination_country`): Choose 'Yes' or 'No' to indicate if you have a destination country.
-* **Travel Mode** (`travel_mode`): Choose 'Yes' or 'No' to indicate if you have a travel mode.
-* **Travel Reason** (`travel_reason`): Choose 'Yes' or 'No' to indicate if you have a travel reason.
-* **Travel Group** (`travel_group`): Choose 'Yes' or 'No' for each travel group you are with.
-* **Travel Arrival Time** (`travel_arrival_time`): Enter the travel arrival time in 12-hour format (e.g., 01:45 PM).
-* **Travel Duration** (`travel_duration`): Enter the duration of your travel.
-* **Travel Currency** (`travel_currency`): Choose 'Yes' or 'No' to indicate if you have a travel currency.
-* **Hotel Reservation** (`hotel_reservation`): Choose 'Yes' or 'No' to indicate if you have a hotel reservation.
-* **Meeting Details** (`meeting_details`): Enter a brief description of your meeting details.
-* **Meeting Location** (`meeting_location`): Enter the location of your meeting.
-* **Meeting Duration** (`meeting_duration`): Enter the duration of your meeting.
-* **Meal Preferences** (`meal_preferences`): Choose 'Yes' or 'No' for each meal preference.
-* **Meeting Attendees** (`meeting_attendees`): Choose 'Yes' or 'No' for each meeting attendee.
-* **Meeting Agenda** (`meeting_agenda`): Enter a brief description of your meeting agenda.
-* **Meeting Notes** (`meeting_notes`): Enter any additional meeting notes.
-* **Return Date** (`return_date`): Enter the return date in the format MM/DD/YYYY.
-* **Return Time** (`return_time`): Enter the return time in 12-hour format (e.g., 01:45 PM).
-* **Additional Info** (`additional_info`): Enter any additional information about your trip.
-* **Language** (`language`): Choose 'Yes' or 'No' to indicate if you have a specific language requirement.
-* **Currency** (`currency`): Choose 'Yes' or 'No' to indicate if you have a currency requirement.
-* **Currency Amount** (`currency_amount`): Enter the currency amount.
-* **Meeting Start** (`meeting_start`): Enter the meeting start date in the format MM/DD/YYYY.
-* **Meeting End** (`meeting_end`): Enter the meeting end date in the format MM/DD/YYYY.
+1. Enter your name, work email, phone, and department.
+2. Enter your departure and return dates, destination city and country, and the purpose of the trip.
+3. Choose your preferred travel mode and add an estimated arrival time if relevant.
+4. Tell the coordinator whether you need a hotel, and if so, your check-in and check-out dates and any area preference.
+5. Select any meal preferences and note whether you have business meetings scheduled.
+6. Add accessibility needs and emergency contact details, then submit the form.
 
-## Tips
-* Double-check your entries for accuracy before submitting the form.
-* Use the provided format for date and time entries.
-* Choose the correct options for each field as necessary.
-* Provide all required and desired information to ensure accurate travel coordination.
+## Field Guide
+
+- **Traveler Full Name** (required): Your name as it appears on your travel documents, so bookings match your ID.
+- **Work Email Address** (required): Where itineraries and confirmations are sent.
+- **Work Phone Number** (optional): A number you can be reached at during the trip.
+- **Department** (optional): Used to route billing to the correct cost center.
+- **Departure Date / Return Date** (required): The trip window; the coordinator builds the itinerary around these.
+- **Destination City / Destination Country** (required): Where you are traveling; the country matters for visa and insurance checks.
+- **Purpose of Trip** (required): Determines which booking policy and budget rules apply.
+- **Travel Mode Preference** (required): How you want to get there, such as air, rail, or car rental.
+- **Estimated Arrival Time** (optional): Helps the coordinator time the hotel check-in or car pickup.
+- **Is a Hotel Booking Required?** (required): Tells the coordinator whether to book accommodation.
+- **Hotel Check-In Date / Check-Out Date** (optional): The nights you actually need; leave blank if no hotel is needed.
+- **Hotel Area Preference** (optional): A preferred neighborhood near your meetings or the office.
+- **Meal Preferences** (optional): Dietary needs that should be noted on bookings and reservations.
+- **Will You Have Business Meetings?** (required): Confirms whether the itinerary needs meeting slots.
+- **Meeting Details** (optional): Dates, locations, and attendees so the coordinator can map the trip around them.
+- **Accessibility or Other Needs** (optional): Mobility or special requirements the coordinator must arrange in advance.
+- **Emergency Contact Name / Phone** (optional): Who to contact if something happens during the trip.
+- **Additional Notes** (optional): Anything else that affects the booking.
+
+## Before Publishing
+
+This is a general corporate travel intake form, not a travel policy or a contract with any airline, hotel, or agency, and it does not itself approve or fund any trip. Before publishing, align the purpose options and the required fields with your company's actual travel policy, including any pre-approval workflow and booking rules (for example, minimum advance booking or preferred vendors). Do not collect passport or other sensitive identity documents through this form unless your security and privacy team has approved it, and note how long the personal data will be retained. Decide whether the emergency contact fields should be required for international trips.

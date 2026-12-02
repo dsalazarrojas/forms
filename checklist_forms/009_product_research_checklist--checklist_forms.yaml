@@ -4,192 +4,124 @@ inputSchema:
     title: Product Research Checklist
     pages:
     - id: 1
-      name: product_info
-      label: Product Info
-      hint: null
+      name: researcher_name
+      label: Researcher Name
+      hint: Your name or the person completing this research.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_description
-      label: Product Description
-      hint: null
+      name: product_name
+      label: Product Name
+      hint: The name of the product being researched.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: research_areas
-      label: Research Areas
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: product_url
+      label: Product URL
+      hint: Optional. A link to the product page or listing.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: product_score
-      label: Product Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: product_score_hints
-      label: Product Score Hints
-      hint: null
+      name: product_description
+      label: Product Description
+      hint: A brief summary of what the product is and does.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: research_areas
+      label: Research Areas
+      hint: The areas of research you covered for this product.
+      type: select_multiple
+      options:
+      - Market demand
+      - Competitors
+      - Pricing
+      - Customer reviews
+      - Supplier and sourcing
+      - Compliance and regulations
+      required: true
     - id: 6
-      name: score_breakdown
-      label: Score Breakdown
-      hint: null
+      name: target_market
+      label: Target Market
+      hint: Optional. Who the product is intended for.
       type: text
       options: []
       required: false
     - id: 7
-      name: product_recommendation
-      label: Product Recommendation
-      hint: null
-      type: select_one
-      options:
-      - Strongly Recommend
-      - Somewhat Recommend
-      - Not Recommend
+      name: competitor_notes
+      label: Competitor Notes
+      hint: Optional. Key competitors and how this product compares.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: product_recommendation_hints
-      label: Product Recommendation Hints
-      hint: null
+      name: pricing_notes
+      label: Pricing and Margin Notes
+      hint: Optional. Suggested price, cost, and expected margin.
       type: text
       options: []
       required: false
     - id: 9
-      name: sharing_preferences
-      label: Sharing Preferences
-      hint: null
-      type: select_multiple
+      name: product_score
+      label: Overall Product Score
+      hint: Your overall assessment of the product.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Maybe
-      required: false
+      - 1 - Poor
+      - 2 - Fair
+      - 3 - Good
+      - 4 - Very good
+      - 5 - Excellent
+      required: true
     - id: 10
-      name: team_member_info
-      label: Team Member Info
-      hint: null
-      type: select_multiple
-      options:
-      - Team Member 1
-      - Team Member 2
-      - Team Member 3
-      required: false
-    - id: 11
-      name: product_name
-      label: Product Name
-      hint: null
+      name: score_rationale
+      label: Score Rationale
+      hint: Explain why you gave this score.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 11
+      name: recommendation
+      label: Recommendation
+      hint: Your go or no-go recommendation.
+      type: select_one
+      options:
+      - Strongly recommend
+      - Somewhat recommend
+      - Do not recommend
+      required: true
     - id: 12
-      name: product_url
-      label: Product URL
-      hint: null
+      name: risks
+      label: Risks and Open Questions
+      hint: Optional. Anything unresolved, such as quality, shipping, or regulation concerns.
       type: text
       options: []
       required: false
     - id: 13
-      name: research_notes
-      label: Research Notes
-      hint: null
+      name: assigned_to
+      label: Assigned To
+      hint: Optional. The team member responsible for follow-up.
       type: text
       options: []
       required: false
     - id: 14
-      name: research_areas_hints
-      label: Research Areas Hints
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: team_members
-      label: Team Members
-      hint: null
-      type: select_multiple
+      name: status
+      label: Status
+      hint: The current stage of this research item.
+      type: select_one
       options:
-      - Team Member 1
-      - Team Member 2
-      - Team Member 3
-      required: false
-    - id: 16
-      name: product_url_hints
-      label: Product URL Hints
-      hint: null
-      type: text
+      - Not started
+      - In progress
+      - Complete
+      required: true
+    - id: 15
+      name: research_date
+      label: Research Date
+      hint: Today's date when the research is recorded.
+      type: date
       options: []
-      required: false
-    - id: 17
-      name: research_notes_hints
-      label: Research Notes Hints
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: product_score_hints
-      label: Product Score Hints
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: product_score_hints_2
-      label: Product Score Hints 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: product_recommendation_hints_2
-      label: Product Recommendation Hints 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: sharing_preferences_hints
-      label: Sharing Preferences Hints
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: team_member_info_hints
-      label: Team Member Info Hints
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: product_name_hints
-      label: Product Name Hints
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: product_url_hints
-      label: Product URL Hints
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: research_notes_hints_2
-      label: Research Notes Hints 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

@@ -1,40 +1,34 @@
-# corporate_social_responsibility_news_south_africa_interview_release_form - Help Guide
+# Corporate Social Responsibility Interview Release Form South Africa
 
 ## Purpose
-This form is designed to capture essential information from individuals who have participated in interviews for corporate social responsibility news articles in South Africa. The purpose of this form is to ensure that their personal experiences, remarks, and recollections are used for the intended purpose. It also helps to obtain their consent for using personal and document data. The form is intended for South African residents who have participated in interviews.
 
-## How To Complete This Form
-To complete this form, please follow the steps below:
+This form records informed consent from individuals interviewed for a corporate social responsibility news story in South Africa. It is used by interviewees to authorize specific uses of their remarks, photographs, or documents and by the publishing organization to document that permission. It collects the interviewee's identity, interview details, the scope of the release, intended channels, and a signed consent statement.
 
-1. Fill out the required fields with your personal information, including first name, last name, email address, phone number, date of birth, and interview details (date, time, location).
-2. Provide your consent for using your personal experiences, photographs, and documents in the intended context.
-3. Sign and date the form to confirm your consent.
-4. If you have any additional comments or notes, please provide them in the "Notes" field.
+## How to Complete This Form
+
+1. Enter your name, email, and optional phone, organization, and role.
+2. Enter the interview date and location, then select the release scope and intended use channels that match what you are authorizing.
+3. Choose the consent statement that reflects your decision, type your full name as your signature, select the signature date, and add any notes or restrictions before submitting.
 
 ## Field-by-Field Explanation
 
-* **First Name** (1) (`First Name`, text, required): Enter your full first name.
-* **Last Name** (2) (`Last Name`, text, required): Enter your full last name.
-* **Email Address** (3) (`Email Address`, email, required): Enter your valid email address.
-* **Phone Number** (4) (`Phone Number`, text, required): Enter your phone number.
-* **Company** (5) (`Company`, text, optional): If you are representing a company, enter its name.
-* **Job Title** (6) (`Job Title`, text, optional): If you have a job title, enter it.
-* **Department** (7) (`Department`, text, optional): If you have a department, enter its name.
-* **Date of Birth** (8) (`Date of Birth`, date, required): Enter your date of birth in YYYY-MM-DD format.
-* **Interview Date** (9) (`Interview Date`, date, required): Enter the date of the interview.
-* **Interview Time** (10) (`Interview Time`, time, required): Enter the time of the interview.
-* **Interview Location** (11) (`Interview Location`, text, optional): If you'd like to provide the location of the interview.
-* **Interview Materials** (12) (`Interview Materials`, text, optional): If you'd like to provide materials used during the interview.
-* **Consent** (13) (`Consent`, select_one, required): Select one of the three options to grant consent for the use of personal experiences, photographs, and documents.
-* **Agreement** (14) (`Agreement`, select_one, required): Select one of the two options to confirm your agreement.
-* **Signature** (15) (`Signature`, note, optional): If you'd like to sign the form, please provide your signature.
-* **Date** (16) (`Date`, date, required): Enter the date you sign the form.
-* **Time** (17) (`Time`, time, required): Enter the time you sign the form.
-* **IP Address** (18) (`IP Address`, text, optional): If you'd like to provide your IP address.
-* **Country** (19) (`Country`, text, optional): If you'd like to provide your country.
-* **City** (20) (`City`, text, optional): If you'd like to provide your city.
-* **State** (21) (`State`, text, optional): If you'd like to provide your state or province.
-* **Zip** (22) (`Zip`, text, optional): If you'd like to provide your zip code or postal code.
-* **Address** (23) (`Address`, text, optional): If you'd like to provide your physical address.
-* **Notes** (24) (`Notes`, text, optional): If you'd like to provide any additional comments or notes.
-* **Agreement Date** (25) (`Agreement Date`, date, optional): If you'd like to provide the date of your agreement.
+- **First Name** (text, required): Your first name as it should appear in the release.
+- **Last Name** (text, required): Your last name.
+- **Email Address** (email, required): Email for follow-up about the release.
+- **Phone Number** (text, optional): Phone number for follow-up.
+- **Organization or Community** (text, optional): Organization you represent, if any.
+- **Role or Title** (text, optional): Your role or title, if applicable.
+- **Interview Date** (date, required): Date the interview was conducted.
+- **Interview Location** (text, optional): Where the interview took place.
+- **Release Scope** (select_multiple, required): Remarks, photographs, or documents you authorize for use.
+- **Intended Use and Channels** (select_multiple, required): Where the material may appear.
+- **Consent Statement** (select_one, required): Confirmation of informed consent or withdrawal.
+- **Signature (Type Full Name)** (text, required): Typed full name as electronic signature.
+- **Signature Date** (date, required): Date of signing.
+- **Additional Notes or Restrictions** (text, optional): Restrictions or preferences, such as anonymization requests.
+
+## Before publishing
+
+- **South Africa privacy and consent:** This release involves personal information and likeness. Ensure your process aligns with the Protection of Personal Information Act (POPIA) and any other applicable South African requirements: explain the purpose, retention period, and how to withdraw consent, and store signed releases securely with access limited to staff who need them. Do not collect date of birth, ID numbers, physical address, or IP addresses through this form — they are not needed for a media release and increase risk.
+- **Voluntary and specific consent:** Do not imply that signing is required to access services or that consent is irrevocable. Describe the specific story or program this release covers, how long the material will remain published, and provide a contact for revocation or correction requests. If interviewees are minors or vulnerable persons, require a parent or legal guardian co-signature outside this form.
+- **Not legal advice:** This form documents permission but is not a substitute for legal review of your publication terms. Have your communications or legal team review the release scope, channel list, and consent language before publishing, and tailor the options to the actual story rather than leaving broad catch-all permissions.

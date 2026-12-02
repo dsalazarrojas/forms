@@ -1,76 +1,87 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: hr_personnel_offboarding_form
+    title: HR Personnel Offboarding Form
     pages:
     - id: 1
-      name: form_title
-      label: hr_personnel_offboarding_form
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Full name as shown in HR records
       type: text
       options: []
       required: true
     - id: 2
-      name: employee_name
-      label: employee_name
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: HR ID or payroll number
       type: text
       options: []
-      required: true
+      required: false
     - id: 3
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: Position held at departure
       type: text
       options: []
       required: true
     - id: 4
-      name: reason_for_departure
-      label: reason_for_departure
-      hint: null
+      name: department
+      label: Department
+      hint: Team or department name
       type: text
       options: []
       required: false
     - id: 5
+      name: reason_for_departure
+      label: Reason for Departure
+      hint: Select the category that best describes the departure
+      type: select_one
+      options:
+      - Resignation
+      - Retirement
+      - End of Contract
+      - Transfer
+      - Termination
+      - Other
+      required: false
+    - id: 6
       name: last_day_of_work
-      label: last_day_of_work
-      hint: null
+      label: Last Working Day
+      hint: Final scheduled work date
       type: date
       options: []
       required: true
-    - id: 6
+    - id: 7
       name: equipment_returns
-      label: equipment_returns
-      hint: null
+      label: Equipment to Return
+      hint: Check all items you will return to IT or Facilities
       type: select_multiple
       options:
       - Laptop
       - Phone
       - Headset
+      - Badge / Access Card
+      - Keys
       - Other
       required: true
-    - id: 7
+    - id: 8
       name: feedback
-      label: feedback
-      hint: null
+      label: Feedback on Your Experience
+      hint: Optional — what went well or could be improved during your time here
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 9
+      name: forwarding_email
+      label: Personal Email for Final Documents
+      hint: Where to send tax forms or reference letters after departure
+      type: email
+      options: []
+      required: false
+    - id: 10
       name: comments
-      label: comments
-      hint: null
-      type: note
+      label: Additional Comments for HR
+      hint: Anything else HR should know — forwarding address, handover notes
+      type: text
       options: []
       required: false

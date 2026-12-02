@@ -1,40 +1,34 @@
-# mental_health_counseling_booking_form - Help Guide
+# Mental Health Counseling Booking Form - Help Guide
+
 ## Purpose
-The purpose of this form is to book an appointment with a mental health counselor.
+
+This form lets new and returning clients request an appointment with a mental health counselor. It is used by individuals, couples, and families to choose a session type, pick a preferred date and time, and tell the counseling office what they'd like to work on so the counselor can prepare. The form collects contact information, scheduling preferences, and a short summary of the reason for the session. It is a booking request only - it does not collect health records, insurance details, or emergency information.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your client information, including your name, phone number, and email address.
-2. Select the availability of the therapist you would like to book a session with.
-3. Choose the session length and start and end times for your appointment.
-4. Enter any additional notes or comments for your booking.
-5. Confirm your booking by selecting the correct option.
+1. Enter your name, age, email, and a phone number we can use to reach you.
+2. Choose the type of session you want (individual, couples, family, group, or telehealth).
+3. Optionally let us know if you already have a preferred counselor.
+4. Pick your appointment date, start time, and desired session length.
+5. Tell us briefly what you'd like to focus on so the counselor can prepare.
+6. Review your details and confirm the booking request.
 
 ## Field-by-Field Explanation
-* **Client Name** (`client_name`, Text, Optional): Enter your name as it appears on your ID or identification.
-* **Client Phone** (`client_phone`, Text, Optional): Enter your phone number so we can contact you about your appointment.
-* **Therapist** (`therapist`, Text, Optional): Select the therapist you would like to book a session with. Please note that not all therapists may be available.
-* **Availability** (`available_dates`, Select Multiple, Optional): Select the date(s) you are available to attend the session.
-* **Start Time** (`start_time`, Time, Optional): Choose the start time for your session.
-* **End Time** (`end_time`, Time, Optional): Choose the end time for your session.
-* **Session Length** (`session_length`, Select One, Optional): Select the length of your session, 30, 60, or 90 minutes.
-* **Booking Notes** (`booking_notes`, Text, Optional): Enter any additional notes or comments for your booking.
-* **Booking Summary** (`form_information`, Text, Optional): Enter a brief summary of your booking.
-* **Confirm Booking** (`confirm_booking`, Select One, Optional): Select 'True' to confirm your booking.
-* **Cancel Booking** (`cancel_booking`, Select One, Optional): Select 'True' to cancel your booking.
-* **Email** (`email`, Email, Optional): Enter your email address so we can contact you about your appointment.
-* **Client Email** (`client_email`, Email, Optional): Enter the email address of the person booking the session.
-* **Session Notes** (`notes`, Text, Optional): Enter any additional notes or comments for the session.
-* **Appointment Date** (`appointment_date`, Date, Optional): Select the date of your appointment.
-* **Appointment Time** (`appointment_time`, Time, Optional): Select the time of your appointment.
-* **Appointment Location** (`appointment_location`, Text, Optional): Enter the location of your appointment.
-* **Client Address** (`client_address`, Text, Optional): Enter your address.
-* **Client City** (`client_city`, Text, Optional): Enter the city of the location of your appointment.
-* **Client State** (`client_state`, Text, Optional): Enter the state of the location of your appointment.
-* **Client Zip** (`client_zip`, Text, Optional): Enter the zip code of the location of your appointment.
-* **Client Country** (`client_country`, Text, Optional): Enter the country of the location of your appointment.
-* **Session Type** (`session_type`, Text, Optional): Select the type of session you would like to book.
-* **Client Age** (`client_age`, Text, Optional): Enter your age.
-* **Confirm** (`confirm_booking`, Select One, Optional): Select 'True' to confirm your booking.
-* **Cancel** (`cancel_booking`, Select One, Optional): Select 'True' to cancel your booking.
+
+* **Full Name** (`client_name`, Text, Required): Enter your name as you'd like it to appear on your appointment record.
+* **Age** (`client_age`, Text, Optional): Your age helps the office match you with an appropriate counselor and session.
+* **Email Address** (`client_email`, Email, Required): We'll send your confirmation and appointment reminders here.
+* **Phone Number** (`client_phone`, Text, Required): A number where the counseling office can reach you if your appointment changes.
+* **Session Type** (`session_type`, Select One, Required): Choose the format that fits your situation, such as an individual, couples, family, group, or telehealth session.
+* **Preferred Counselor** (`preferred_counselor`, Text, Optional): Name a specific counselor if you already have one; leave blank to be matched by availability.
+* **Appointment Date** (`appointment_date`, Date, Required): The calendar date you'd like to be seen.
+* **Start Time** (`start_time`, Time, Required): The time you'd like your session to begin.
+* **Session Length** (`session_length`, Select One, Required): How long your session should last. Your counselor can confirm what is appropriate for your needs.
+* **Appointment Location** (`appointment_location`, Text, Optional): The office address, room number, or video link where the session will take place.
+* **Reason for Your Session** (`reason_for_session`, Text, Required): A short note on what you'd like to focus on so the counselor can come prepared. Keep it to a sentence or two.
+* **Additional Notes** (`booking_notes`, Text, Optional): Anything else the office should know, such as accessibility needs or scheduling limitations.
+* **Confirm Booking Request** (`confirm_booking`, Select One, Required): Say yes only after double-checking that your date, time, and contact details are correct.
+
+## Before Publishing
+
+This form schedules appointments; it does not provide or confirm clinical care. Do not mark it as a substitute for a clinical intake or for urgent help - if someone is in crisis, a booking request is not the right path, and you should add a visible note directing visitors to call emergency services or a local crisis line. Keep the "Reason for Your Session" field a brief summary; do not ask clients to type diagnoses, medications, or detailed health history into this form, since those details carry privacy and confidentiality obligations that a simple form workflow does not meet. Verify that every counselor referenced is actually licensed and available to practice in your location, and make sure the notice you show clients does not imply services or insurance coverage you don't offer. Finally, store completed responses somewhere with restricted access, and review that any email confirmations you send do not leak sensitive context about the session.

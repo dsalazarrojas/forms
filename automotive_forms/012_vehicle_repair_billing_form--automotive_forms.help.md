@@ -1,47 +1,30 @@
-**vehicle_repair_billing_form - Help Guide**
+# Vehicle Repair Billing Form - Help Guide
 
 ## Purpose
-This form is used to record the repair details, vehicle information, labor costs, parts costs, total cost, payment information, and customer details for vehicle repairs.
+This form bills a customer for vehicle repair work and records what was done, what it cost, and how it will be paid. It is used by auto repair shops, service advisors, or fleet maintenance teams invoicing a customer after service. The form captures customer contact, vehicle identity, repair description, itemized costs, payment method, and customer acknowledgment.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. **Enter the vehicle repair details** in the "Repair Details" field. This is an open-text field where you can enter any relevant information about the repair.
-2. **Enter vehicle information** in the "Vehicle Info" field. This field is a text box where you can enter information about the vehicle being repaired.
-3. **List labor costs** in the "Labor Costs" field. This field is a text box where you can list any labor costs associated with the repair.
-4. **Enter parts costs** in the "Parts Costs" field. This field is a text box where you can list any costs associated with parts used in the repair.
-5. **Enter the total cost** of the repair in the "Total Cost" field. This field should reflect the combined labor and parts costs.
-6. **Provide payment information** in the "Payment Info" field. This field is a text box where you can enter any relevant information about the payment.
-7. **Choose the payment method** by selecting one of the options in the "Payment Method" field. This field is a dropdown menu with two options: "Yes" and "No".
-8. **Enter the payment date** in the "Payment Date" field. This field is a date field where you can enter the date of payment.
-9. **Enter the payment time** in the "Payment Time" field. This field is a time field where you can enter the time of payment.
-10. **Provide customer information** in the "Customer Info" field. This field is a text box where you can enter any relevant information about the customer.
-11. **Enter the customer's name** in the "Customer Name" field. This field is a text box where you can enter the name of the customer.
+1. Enter the customer name, email, phone, and a clear vehicle description including year, make, model, and plate.
+2. Describe the repair performed and enter labor cost, parts cost, and total cost as numbers, then select the payment method and billing date.
+3. Review all amounts for accuracy and have the customer type their full name as an acknowledgment before submitting.
 
 ## Field-by-Field Explanation
+- **Customer Name** (`customer_name`, text, required): Person authorizing or paying for the repair. Use the full legal name.
+- **Customer Email** (`customer_email`, email, required): Where the invoice and receipt will be sent.
+- **Customer Phone** (`customer_phone`, text, optional): Contact number for billing or pickup follow-up.
+- **Vehicle Description** (`vehicle_description`, text, required): Year, make, model, and plate — enough to identify the vehicle.
+- **Repair Description** (`repair_description`, text, required): Work performed, e.g., brake pad replacement and fluid flush.
+- **Labor Cost** (`labor_cost`, number, required): Labor charge as a number, e.g., 150.00.
+- **Parts Cost** (`parts_cost`, number, required): Total parts charge as a number, e.g., 85.50.
+- **Total Cost** (`total_cost`, number, required): Combined amount due. Verify it matches labor plus parts plus any tax or fees you itemize outside this total.
+- **Payment Method** (`payment_method`, select_one, required): How payment will be made — cash, credit card, debit card, bank transfer, or insurance claim.
+- **Billing Date** (`billing_date`, date, required): Date the bill was issued.
+- **Customer Signature (Type Full Name)** (`customer_signature`, text, required): Typed name acknowledging the charges.
 
-* **Repair Details**: Enter a brief description of the vehicle repair. (`repair_details`, text, required: false)
-	+ This field is where you can enter any relevant information about the repair, such as the type of repair, the date of repair, and any special notes.
-* **Vehicle Info**: Enter information about the vehicle being repaired. (`vehicle_info`, text, required: false)
-	+ This field is where you can enter information about the vehicle's make, model, year, and any other relevant details.
-* **Labor Costs**: List any labor costs associated with the repair. (`labor_costs`, text, required: false)
-	+ This field is where you can list any costs associated with labor, such as the hours worked and the cost per hour.
-* **Parts Costs**: Enter any costs associated with parts used in the repair. (`parts_costs`, text, required: false)
-	+ This field is where you can list any costs associated with parts, such as the cost of new parts and used parts.
-* **Total Cost**: Enter the combined labor and parts costs. (`total_cost`, text, required: false)
-	+ This field should reflect the combined labor and parts costs for the repair.
-* **Payment Info**: Enter any relevant information about the payment. (`payment_info`, text, required: false)
-	+ This field is where you can enter any details about the payment, such as the payment method and any relevant notes.
-* **Payment Method**: Choose how the payment was made. (`payment_method`, select_one, required: false)
-	+ This field is a dropdown menu with two options: "Yes" and "No", indicating whether payment was made or not.
-* **Payment Date**: Enter the date of payment. (`payment_date`, date, required: false)
-	+ This field is where you can enter the date of payment, in date format.
-* **Payment Time**: Enter the time of payment. (`payment_time`, time, required: false)
-	+ This field is where you can enter the time of payment, in time format.
-* **Customer Info**: Enter any relevant information about the customer. (`customer_info`, text, required: false)
-	+ This field is where you can enter any details about the customer, such as their contact information and any notes.
-* **Customer Name**: Enter the name of the customer. (`customer_name`, text, required: false)
-	+ This field is where you can enter the name of the customer.
+## Tips
+- Enter costs as numbers without currency symbols so totals calculate consistently.
+- Attach or reference the detailed work order and parts list outside this billing summary.
+- Send the invoice and receipt to the email on file and keep a copy until payment clears.
 
-Note: The "required: false" label on all fields means that they are optional, but it's recommended to provide as much information as possible to ensure accurate and thorough record-keeping.
+## Before publishing
+This billing summary is not itself a tax invoice or proof of payment — ensure your invoicing system applies correct pricing, tax, and any regulatory disclosures for your jurisdiction. Never collect full card numbers, bank account numbers, or CVV codes in this form; use a PCI-compliant payment processor. A typed name is an acknowledgment, not a legally binding electronic signature unless your system provides compliant e-signature controls, and pricing language should be reviewed to avoid implying guarantees or warranties beyond your actual terms.

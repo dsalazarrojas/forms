@@ -1,182 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: drama festival registration form
+    title: Drama Festival Registration Form
     pages:
     - id: 1
-      name: individual_details
-      label: Individual details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: individual_details_1
-      label: First name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: individual_details_2
-      label: Last name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: contact_email
-      label: Contact email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: contact_phone
-      label: Contact phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: production_details
-      label: Production details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: group_details
-      label: Group details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: individual_details_2
-      label: Individual or group
-      hint: null
+      name: registration_type
+      label: Registration Type
+      hint: Choose whether you are registering as a solo performer or as a group or company.
       type: select_one
       options:
       - Individual
       - Group
+      required: true
+    - id: 2
+      name: first_name
+      label: First Name
+      hint: Enter the first name of the main contact for this entry.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: last_name
+      label: Last Name
+      hint: Enter the last name of the main contact for this entry.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: We will send your registration confirmation and schedule details to this address.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: contact_phone
+      label: Contact Phone
+      hint: A number the festival team can call if they have questions about your entry.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: production_title
+      label: Production Title
+      hint: Enter the title of the piece you will perform at the festival.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: production_type
+      label: Production Type
+      hint: Choose the type of performance you are entering.
+      type: select_one
+      options:
+      - Play
+      - Musical
+      - Improvisation
+      - Monologue
+      - Other
+      required: true
+    - id: 8
+      name: director_name
+      label: Director Name
+      hint: Enter the name of the director, if your production has one.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: event_details
-      label: Event details
-      hint: null
+      name: scriptwriter
+      label: Scriptwriter
+      hint: Enter who wrote the script, if applicable.
       type: text
       options: []
       required: false
     - id: 10
-      name: event_details_1
-      label: Event name
-      hint: null
+      name: production_company
+      label: Production Company
+      hint: Enter your company or group name if it is different from your personal name.
       type: text
       options: []
       required: false
     - id: 11
-      name: event_details_2
-      label: Scheduling request
-      hint: null
+      name: performance_location
+      label: Preferred Location
+      hint: Enter the venue or stage you would prefer to perform at, if you have one.
       type: text
       options: []
       required: false
     - id: 12
-      name: event_details_3
-      label: Production details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: event_details_4
-      label: Event type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: event_details_5
-      label: Date
-      hint: null
+      name: performance_date
+      label: Preferred Date
+      hint: Pick a preferred performance date during the festival, if you have one.
       type: date
       options: []
       required: false
-    - id: 15
-      name: event_details_6
-      label: Time
-      hint: null
+    - id: 13
+      name: performance_time
+      label: Preferred Time
+      hint: Pick a preferred performance time, if you have one.
       type: time
       options: []
       required: false
-    - id: 16
-      name: group_details_1
-      label: Group name
-      hint: null
+    - id: 14
+      name: scheduling_notes
+      label: Scheduling Requests
+      hint: Tell us about scheduling conflicts, technical needs, or anything else the festival should know.
+      type: note
+      options: []
+      required: false
+    - id: 15
+      name: group_name
+      label: Group Name
+      hint: For group entries, enter the name your group performs under.
       type: text
+      options: []
+      required: false
+    - id: 16
+      name: group_size
+      label: Group Size
+      hint: For group entries, enter how many performers are in the group.
+      type: number
       options: []
       required: false
     - id: 17
-      name: group_details_2
-      label: Group size
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: group_details_3
-      label: Group contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: group_details_4
-      label: Group type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: group_details_5
-      label: Scheduling request group
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: production_details_1
-      label: Production details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: production_details_2
-      label: Director
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: production_details_3
-      label: Scriptwriter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: production_details_4
-      label: Production company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: production_details_5
-      label: Location
-      hint: null
+      name: group_contact
+      label: Group Contact
+      hint: For group entries, enter a contact person other than the email address above.
       type: text
       options: []
       required: false

@@ -1,180 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: professional_recommendation_letter_form
+    title: Professional Recommendation Letter Request Form
     pages:
     - id: 1
-      name: name
-      label: Name
-      hint: null
+      name: candidate_name
+      label: Candidate Full Name
+      hint: Enter the full name of the person you are recommending, as it should appear in the letter.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: title
-      label: Title
-      hint: null
+      name: position_applied_for
+      label: Position or Opportunity
+      hint: Enter the job title, program, or opportunity the candidate is applying for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: recommender_name
+      label: Recommender Full Name
+      hint: Enter your full name as the person providing the recommendation.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: recommender_title
+      label: Recommender Title
+      hint: Enter your current job title, e.g., Senior Manager, Professor, Director.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: organization
+      label: Organization or Company
+      hint: Enter the organization where you work or where you supervised the candidate.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: recommender_email
+      label: Recommender Email Address
+      hint: Enter your work email so the recipient can verify the recommendation if needed.
       type: email
       options: []
-      required: false
-    - id: 4
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: date_employed
-      label: Date Employed
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: length_of_employment
-      label: Length of Employment
-      hint: null
-      type: number
+      name: recommender_phone
+      label: Recommender Phone Number
+      hint: Enter a phone number where you can be reached for verification. Optional.
+      type: text
       options: []
       required: false
     - id: 8
-      name: job_function
-      label: Job Function
-      hint: null
+      name: relationship_to_candidate
+      label: Relationship to Candidate
+      hint: Describe how you know the candidate, e.g., direct supervisor for 2 years, professor for one course.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: job_title_supervisor
-      label: Job Title Supervisor
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: duration_known
+      label: How Long Have You Known the Candidate
+      hint: Select the length of your professional relationship with the candidate.
+      type: select_one
+      options:
+      - Less than 6 months
+      - 6 to 12 months
+      - 1 to 3 years
+      - More than 3 years
+      required: true
     - id: 10
-      name: supervisor_name
-      label: Supervisor Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: recommendation_strength
+      label: Overall Recommendation Strength
+      hint: Choose the statement that best reflects your recommendation.
+      type: select_one
+      options:
+      - Highly Recommend
+      - Recommend
+      - Recommend with Reservations
+      - Do Not Recommend
+      required: true
     - id: 11
-      name: supervisor_title
-      label: Supervisor Title
-      hint: null
+      name: written_recommendation
+      label: Written Recommendation
+      hint: Write your recommendation in your own words, focusing on specific skills, accomplishments, and work habits you observed directly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: work_phone
-      label: Work Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: permission_to_contact
+      label: May We Contact You for Verification
+      hint: Select whether the recipient may contact you to verify this recommendation.
+      type: select_one
+      options:
+      - Yes, You May Contact Me
+      - No, Please Do Not Contact Me
+      required: true
     - id: 13
-      name: job_title_2
-      label: Job Title 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: job_function_2
-      label: Job Function 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: date_employed_2
-      label: Date Employed 2
-      hint: null
+      name: recommendation_date
+      label: Date
+      hint: Select the date you are completing this recommendation.
       type: date
       options: []
-      required: false
-    - id: 16
-      name: work_phone_2
-      label: Work Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: job_title_3
-      label: Job Title 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: job_function_3
-      label: Job Function 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: date_employed_3
-      label: Date Employed 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: work_phone_3
-      label: Work Phone 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: job_title_4
-      label: Job Title 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: job_function_4
-      label: Job Function 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: date_employed_4
-      label: Date Employed 4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: work_phone_4
-      label: Work Phone 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: job_title_5
-      label: Job Title 5
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

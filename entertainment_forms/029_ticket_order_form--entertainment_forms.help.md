@@ -1,47 +1,38 @@
-# ticket_order_form - Help Guide
+# Event Ticket Order Form — Help Guide
+
 ## Purpose
-The ticket_order_form is used to order tickets for events. You will need to provide event details, select a package, specify the quantity of tickets, and confirm various details to complete the form.
+
+This form lets customers reserve tickets for shows, screenings, and live events run by our box office. It is used by individuals and small groups (up to 10 people) who want to lock in seats before paying or picking up at will-call. An order records which event you're attending, your chosen package, how many tickets you need, the date and start time, and where to send confirmation. The box office confirms availability by email, then completes payment or pickup with you directly.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Provide event details in the Event Details field.
-2. Select the package type from the Select Package field.
-3. Enter the quantity of tickets in the Quantity field.
-4. Choose the type of tickets for each ticket in the Ticket Type field.
-5. Select the date for the event in the Date field.
-6. Enter the time for the event in the Time field.
-7. Provide a note for the tickets in the Note field (optional).
-8. Enter your email address in the Email field (optional).
-9. Enter your phone number in the Phone field (optional).
-10. Confirm your email address in the Confirm Email field.
-11. Confirm your phone number in the Confirm Phone field.
-12. Confirm your selected package type in the Confirm Package field.
-13. Confirm the quantity of tickets in the Confirm Quantity field.
-14. Confirm the type of tickets in the Confirm Ticket Type field (optional).
-15. Confirm the date for the event in the Confirm Date field.
-16. Confirm the time for the event in the Time field.
-17. Confirm your tickets in the Confirm Tickets field.
-18. Confirm additional tickets in the Confirm Tickets 2 and Confirm Tickets 3 fields (if applicable).
+
+1. Name the event you're attending, including the venue if it hosts several that day.
+2. Pick a ticket package: Standard (general admission), Premium (reserved seating), or VIP (front-row access plus extras).
+3. Enter how many tickets you need — up to 10 per order.
+4. Choose the event date and the start time from the listing.
+5. Add any accessibility or special requests so we can prepare for your group.
+6. Enter the email address where tickets should be sent; phone number is optional.
 
 ## Field-by-Field Explanation
 
-* **Event Details** (Event Details, text, optional): Enter the title of the event you are ordering tickets for.
-* **Select Package** (Select Package, select, required): Choose the package type for the event: Standard, Premium, or VIP.
-* **Quantity** (Quantity, number, required): Enter the number of tickets you want to order.
-* **Ticket Type** (Ticket Type, select multiple, optional): Select the type of tickets for each ticket (Standard, Premium, or VIP).
-* **Date** (Date, date, required): Enter the date of the event.
-* **Time** (Time, time, required): Enter the time of the event.
-* **Note** (Note, note, optional): Add a note or description for the tickets.
-* **Email** (Email, email, optional): Enter your email address.
-* **Phone** (Phone, text, optional): Enter your phone number.
-* **Confirm Email** (Confirm Email, email, required): Confirm your email address.
-* **Confirm Phone** (Confirm Phone, text, required): Confirm your phone number.
-* **Confirm Package** (Confirm Package, select, required): Confirm the package type you selected.
-* **Confirm Quantity** (Confirm Quantity, number, required): Confirm the quantity of tickets.
-* **Confirm Ticket Type** (Confirm Ticket Type, select multiple, optional): Confirm the type of tickets (if selected).
-* **Confirm Date** (Confirm Date, date, required): Confirm the date of the event.
-* **Confirm Time** (Confirm Time, time, required): Confirm the time of the event.
-* **Confirm Tickets** (Confirm Tickets, number, required): Confirm the number of tickets.
-* **Confirm Tickets 2** (Confirm Tickets 2, number, optional): Confirm additional tickets (if applicable).
-* **Confirm Tickets 3** (Confirm Tickets 3, number, optional): Confirm additional tickets (if applicable).
-* **Confirm Tickets 2** and **Confirm Tickets 3** fields are only required if you are ordering more than one ticket.
+* **Which Event Are You Attending?** (`event_details`, text, required): Event name and venue. If two events share a name, add the venue to disambiguate.
+* **Ticket Package** (`select_package`, select_one, required): Standard, Premium, or VIP. Package perks are listed in the hint and on the event page.
+* **Number of Tickets** (`quantity`, number, required): 1–10 per order. Parties larger than 10 should call the box office for group rates.
+* **Event Date** (`date`, date, required): The date you plan to attend — double-check it against the listing.
+* **Event Start Time** (`time`, time, required): Doors usually open 30–60 minutes before this.
+* **Accessibility & Special Requests** (`note`, text, optional): Wheelchair spaces, assisted listening, VIP dietary needs, celebrations we can acknowledge, etc.
+* **Email Address** (`email`, email, required): Tickets and your order confirmation are delivered here, so check it after ordering.
+* **Phone Number** (`phone`, text, optional): Used only if something about your order needs a quick conversation.
+
+## Tips
+
+* Order early for weekend shows — Standard seating sells out first, and Premium/VIP are limited.
+* One order per group keeps seats together; splitting an order across two submissions can separate your party.
+* If your plans change, reply to your confirmation email rather than submitting a new order.
+
+## Before publishing
+
+* This form collects no payment information — connect a payment processor or invoice buyers by email afterward, and never ask customers to send card details by message or email.
+* Publish your refund, exchange, and weather-cancellation policy next to the form; buyers assume the posted policy applies.
+* The form does not check seat inventory, so reconcile orders against remaining capacity regularly to avoid overselling a package tier.
+* State when tickets arrive (for example, within one business day) and what buyers should present at the door.

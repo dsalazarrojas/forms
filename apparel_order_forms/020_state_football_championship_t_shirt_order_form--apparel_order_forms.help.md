@@ -1,40 +1,31 @@
-# state_football_championship_t_shirt_order_form - Help Guide
+# State Football Championship T-Shirt Order Form - Help Guide
 
 ## Purpose
-This form is designed to help users create a custom state football championship t-shirt that represents their team spirit. Users can select from various options such as T-Shirt size, color, and text to create a unique design that shows off their team's name, number, and style.
+This order form is for fans, families, and supporters who want to purchase commemorative t-shirts for the state football championship. It is used to collect the buyer's contact information, team details, shirt customization, and payment and delivery preferences. Organizers use the responses to fulfill and track merchandise orders for the championship event.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the User Information section with your name, email, and any other contact information you would like to provide.
-2. In the Custom Shirt Info section, enter the text you would like to appear on your t-shirt, such as your team's name or number.
-3. Select the T-Shirt Size and T-Shirt Color that you prefer.
-4. Enter the T-Shirt Number you would like to feature on your t-shirt.
-5. Choose the quantity of t-shirts you would like to order.
-6. Select the payment method you would like to use for your order.
-7. Finally, enter any additional order details in the Order Details section.
+1. Enter your full name, email address, and optional phone number.
+2. Fill in the team name and any custom text or jersey number you want printed.
+3. Select the shirt size, color, and quantity, then choose a payment method and whether you want pickup or delivery.
+4. Add any special instructions and submit your order.
 
 ## Field-by-Field Explanation
+* **Full Name** (`full_name`, text, required): Your full name for the order.
+* **Email Address** (`email`, email, required): Where to send order confirmation and updates.
+* **Phone Number** (`phone`, text, optional): A number where you can be reached about the order.
+* **Team Name** (`team_name`, text, required): The team name to print on the shirt.
+* **T-Shirt Size** (`t_shirt_size`, select_one, required): Choose from youth and adult sizes.
+* **T-Shirt Color** (`t_shirt_color`, select_one, required): Select the shirt color.
+* **Custom Text** (`t_shirt_text`, text, optional): Text to print, such as a player name or slogan.
+* **Jersey Number** (`t_shirt_number`, text, optional): A jersey number to print, if desired.
+* **Order Quantity** (`order_quantity`, number, required): How many shirts you are ordering.
+* **Payment Method** (`payment_method`, select_one, required): How you would like to pay.
+* **Pickup or Delivery** (`pickup_or_delivery`, select_one, required): Whether you will pick up at the event or have the order shipped.
+* **Special Instructions** (`special_instructions`, text, optional): Any additional requests for the order.
 
-* **User Information** (`user_info`, `text`, optional): Enter your name and any other contact information you would like to provide.
-* **Custom Shirt Info** (`custom_shirt_info`, `text`, optional): Enter the text you would like to appear on your t-shirt, such as your team's name or number.
-* **T-Shirt Size** (`t_shirt_size`, `select_one`, optional): Select the size of the T-shirt you prefer.
-	+ Small
-	+ Medium
-	+ Large
-	+ X-Large
-	+ XX-Large
-* **T-Shirt Color** (`t_shirt_color`, `select_one`, optional): Select the color of the T-shirt you prefer.
-	+ Blue
-	+ Red
-	+ Green
-	+ Yellow
-	+ White
-* **T-Shirt Number** (`t_shirt_number`, `text`, optional): Enter the number you would like to feature on your t-shirt.
-* **Order Quantity** (`order_quantity`, `number`, optional): Enter the number of t-shirts you would like to order.
-* **Payment Method** (`payment_method`, `select_one`, optional): Select the payment method you would like to use for your order.
-	+ Cash
-	+ Credit Card
-	+ PayPal
-	+ Apple Pay
-* **Order Details** (`order_details`, `note`, optional): Enter any additional details or instructions for your order.
+## Before Publishing
+Update the size, color, and payment options to match the inventory and payment methods you actually offer, and add prices, deadlines, and shipping costs where buyers will see them before submitting. This form collects contact and order details — it does not process payments itself, so do not ask for card numbers or bank details in any field. Share delivery timelines and pickup location clearly, and keep order data in a restricted system until fulfillment is complete.
+
+## Tips
+* Double-check spelling of custom text and jersey numbers before submitting — printed items cannot be easily corrected.
+* If you need multiple sizes or colors, submit a separate line per variation or note it in the instructions field.

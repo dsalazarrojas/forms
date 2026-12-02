@@ -1,40 +1,25 @@
-# professional disclosure statement and informed consent - Help Guide
+# Professional Disclosure and Informed Consent - Help Guide
+
 ## Purpose
-This form is designed to be a template for a professional disclosure statement and informed consent in a healthcare setting. It aims to provide a clear and transparent understanding of the patient-provider relationship, ensuring that both parties are aware of their roles and responsibilities.
 
-## How To Complete This Form
+This form documents that a patient has received a professional disclosure and given informed consent before receiving healthcare services. It records the patient's and provider's identifying details, the date of service, an explicit acknowledgment of consent, and signatures from both the patient and the provider. Use it once per service period so a dated record is kept in the patient's file.
 
-To complete this form, please follow these steps:
+## Field guide
 
-1. Fill in the patient's personal details:
-	* **Patient Name**: Enter the patient's name as it appears on their official identification documents.
-	* **Date of Birth**: Enter the patient's date of birth in the correct format (DD/MM/YY).
-	* **Date of Service**: Enter the date of the consultation or appointment.
-2. Fill in the healthcare provider's details:
-	* **Healthcare Provider Name**: Enter the healthcare provider's name as it appears on their official identification documents.
-	* **Healthcare Provider Title**: Enter the healthcare provider's title or profession.
-3. Sign and verify:
-	* **Patient Signature**: Sign the form to acknowledge that you have read and understood the terms of the consent.
-	* **Healthcare Provider Signature**: Sign the form to confirm that you have read and understood the terms of the consent.
-4. Confirm the information:
-	* **Patient Name Check**: Verify the patient's name for accuracy.
-	* **Healthcare Provider Title Check**: Verify the healthcare provider's title for accuracy.
+* **Patient name** (text, required): Enter the patient's full legal name.
+* **Patient date of birth** (date, required): Select the patient's date of birth.
+* **Date of service** (date, required): Select the date of the consultation or service covered by this consent.
+* **Healthcare provider name** (text, required): Enter the name of the healthcare provider.
+* **Healthcare provider title** (text, required): Enter the provider's professional title or role.
+* **I have read the disclosure and consent to the services described** (select one, required): Choose Yes only if you have read the disclosure and had your questions answered.
+* **Patient signature** (text, required): Type the patient's full name to sign.
+* **Signature date** (date, required): Select the date the patient signed this form.
+* **Healthcare provider signature** (text, required): Type the provider's full name to confirm the disclosure was reviewed with the patient.
+* **Provider signature date** (date, required): Select the date the provider signed this form.
 
-## Field-by-Field Explanation
+## Before publishing
 
-* **Patient Name** (`patient_name`, text, required): Enter the patient's name as it appears on their official identification documents.
-* **Date of Birth** (`date_of_birth`, date, required): Enter the patient's date of birth in the correct format (DD/MM/YY).
-* **Date of Service** (`date_of_service`, date, required): Enter the date of the consultation or appointment.
-* **Patient Signature** (`patient_signature`, text, required): Sign the form to acknowledge that you have read and understood the terms of the consent.
-* **Healthcare Provider Name** (`healthcare_provider_name`, text, required): Enter the healthcare provider's name as it appears on their official identification documents.
-* **Healthcare Provider Title** (`healthcare_provider_title`, text, required): Enter the healthcare provider's title or profession.
-* **Healthcare Provider Signature** (`healthcare_provider_title`, text, required): Sign the form to confirm that you have read and understood the terms of the consent.
-* **Patient Name Check** (`patient_name_check`, text, required): Verify the patient's name for accuracy.
-* **Healthcare Provider Title Check** (`healthcare_provider_title_check`, text, required): Verify the healthcare provider's title for accuracy.
-* **Date** (`date`, date, required): Enter the current date in the correct format (DD/MM/YY).
-
-## Tips
-
-* Make sure to fill in all required fields accurately and completely.
-* Review the form carefully before signing to ensure you understand the terms of the consent.
-* Keep a copy of the signed form for your records.
+* This form is a record-keeping template, not legal advice, and it does not by itself guarantee that consent is valid. Have the disclosure reviewed by a qualified professional to confirm it meets the requirements for your profession and jurisdiction, including any minimum content for informed consent.
+* A signed form does not replace a conversation: consent is informed only if the patient was given the opportunity to read the disclosure, ask questions, and have them answered before signing.
+* The patient's date of birth and signature are sensitive personal and health information. Limit access to the patient's file, store the form securely, and follow your organization's and jurisdiction's requirements for handling and retaining health records.
+* Confirm that the patient has the legal capacity to consent, or that a parent, guardian, or other authorized person signs when the patient cannot.

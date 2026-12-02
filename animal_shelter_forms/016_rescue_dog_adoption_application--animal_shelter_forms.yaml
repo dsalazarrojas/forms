@@ -1,86 +1,95 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: rescue_dog_adoption_application
+    title: Rescue Dog Adoption Application
     pages:
     - id: 1
-      name: personal_details
-      label: Personal Details
-      hint: null
+      name: applicant_name
+      label: Full Name
+      hint: Your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: household_details
-      label: Household Details
-      hint: null
-      type: text
+      name: applicant_email
+      label: Email Address
+      hint: Email where shelter staff can contact you about your application.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: pet_experience
-      label: Pet Experience
-      hint: null
+      name: applicant_phone
+      label: Phone Number
+      hint: Best phone number to reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: desired_pet
-      label: Desired Pet
-      hint: null
+      name: home_address
+      label: Home Address
+      hint: Street address, city, and state where the dog will live.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: conditions
-      label: Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: housing_type
+      label: Housing Type
+      hint: Select the type of home you live in.
+      type: select_one
+      options:
+      - House with Yard
+      - House without Yard
+      - Apartment
+      - Other
+      required: true
     - id: 6
-      name: contact
-      label: Contact
-      hint: null
+      name: household_members
+      label: Household Members
+      hint: Number and ages of people living in the household, including children.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: submission
-      label: Submission
-      hint: null
+      name: current_pets
+      label: Current Pets
+      hint: List any pets currently in the household, including species and ages.
       type: text
       options: []
       required: false
     - id: 8
-      name: confirm_submission
-      label: Confirm Submission
-      hint: null
+      name: desired_dog
+      label: Dog You Are Interested In
+      hint: Name or ID of the dog, or describe the size and temperament you prefer.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: confirm_details
-      label: Confirm Details
-      hint: null
+      name: experience_with_dogs
+      label: Experience with Dogs
+      hint: Briefly describe your experience caring for dogs.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: confirm_submission2
-      label: Confirm Submission 2
-      hint: null
+      name: veterinarian_info
+      label: Veterinarian Information
+      hint: Clinic name and phone, or 'None yet' if you do not have a current vet.
       type: text
       options: []
       required: false
+    - id: 11
+      name: reference_contact
+      label: Personal Reference
+      hint: Name and phone of a reference who can speak to your ability to care for a pet.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: agreement
+      label: Adoption Agreement
+      hint: Confirm you understand a home check or interview may be required.
+      type: select_one
+      options:
+      - I understand and agree
+      - I do not agree
+      required: true

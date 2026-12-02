@@ -1,42 +1,25 @@
-# ประก IV Flow Log Form - Help Guide
+# IV Flow Log Form — Help Guide
+
 ## Purpose
-The "ประก IV Flow Log Form" is a medical record-keeping form used to document IV fluid administration events. It captures essential information about patients, IV treatment details, and related activities.
+This form is used by nursing and clinical staff to document an IV fluid administration. It records the patient, the fluid and rate ordered, the times the infusion started and ended, and the actual volume infused. The completed log supports accurate fluid documentation and continuity of care between shifts.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Ensure you have the required information and permissions to access patient data.
-2. Choose the correct fields to fill in, depending on your role and task.
-3. Fill in your selections or inputs accordingly, following the guidelines below for each field.
+Fill in one entry per IV fluid administration, close to the time it happens. Enter the patient's name and identifier, the fluid and rate exactly as ordered, and record start and end times in HH:MM format. Update the volume infused and status as the infusion progresses. If you are not the nurse managing the infusion, confirm the details with the nurse who is before submitting.
 
 ## Field-by-Field Explanation
 
-### Patient ID
-• **Patient ID (1)**: Enter the unique identifier of the patient being treated, if any.
-### Patient Name
-• **Patient Name (2)**: Enter the patient's name, if known.
-### IV Date
-• **IV Date (3)**: Input the date of the IV fluid administration event.
-### Nurse ID
-• **Nurse ID (4)**: Select the ID of the nurse responsible for administering the IV fluid, if applicable.
-### IV Fluid
-• **IV Fluid (5)**: Describe the type or composition of the IV fluid used.
-### Rate
-• **Rate (6)**: Record the administration rate of the IV fluid (e.g., rate of infusion).
-### Volume
-• **Volume (7)**: Log the total volume of IV fluid administered.
-### Start Time
-• **Start Time (8)**: Input the start time of IV fluid administration.
-### Total
-• **Total (9)**: Record the total volume of IV fluid administered, if required.
-### Comments
-• **Comments (10)**: Add any additional comments or notes about the IV treatment.
-### Status
-• **Status (11)**: Set the status of the IV flow record as Active, Inactive, or Pending.
-### Comments
-• **Comments (12)**: Enter any additional comments or remarks about the event.
+* **Patient name** (required): The patient's full name.
+* **Patient identifier** (required): The medical record or hospital number used in your system.
+* **Administration date** (required): The date the IV fluid was given, in YYYY-MM-DD format.
+* **Start time** (required): When the infusion began, in HH:MM format.
+* **End time** (optional): When the infusion ended or was stopped; leave blank while in progress.
+* **Nurse name** (required): The nurse who set up and monitored the infusion.
+* **IV fluid type** (required): The fluid and composition, for example Normal Saline 0.9%.
+* **Prescribed rate** (required): The ordered rate in mL per hour.
+* **Prescribed volume** (required): The total volume ordered, in mL.
+* **Volume infused** (required): The actual volume infused, in mL.
+* **Infusion status** (required): Ongoing, Completed, Interrupted, or Stopped.
+* **Comments** (optional): Observations relevant to the infusion, such as patient response or site issues.
 
-## Tips
-- Double-check your inputs for accuracy and completeness before saving the form.
-- Ensure you have the necessary permissions and clearance to access patient data.
-- If unsure about any field, refer to your institution's medical guidelines or seek guidance from a medical professional.
+## Before publishing
+This is a clinical documentation tool, so the accuracy of every entry matters — confirm the correct clinical team reviews submissions and that this log feeds your facility's record-keeping workflow. Present it as a documentation aid used according to your facility's IV administration policy; it is not a substitute for the patient's official medical record and must not imply compliance with any specific clinical or regulatory standard. Patient information is sensitive: add a privacy notice describing who can access completed logs and how long they are kept, and require the appropriate staff credentials to view or edit patient data.

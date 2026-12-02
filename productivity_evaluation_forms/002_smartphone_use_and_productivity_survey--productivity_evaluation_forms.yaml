@@ -4,203 +4,110 @@ inputSchema:
     title: Smartphone Use And Productivity Survey
     pages:
     - id: 1
-      name: smartphone_use
-      label: Smartphone Use
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: smartphone_use_frequency
+      label: Smartphone Use Frequency
+      hint: How often do you use your smartphone during a typical work or school day?
+      type: select_one
+      options:
+      - Almost constantly
+      - Frequently
+      - Occasionally
+      - Rarely
+      - Never
+      required: true
     - id: 2
-      name: workplace_smartphone_use
-      label: Workplace Smartphone Use
-      hint: null
-      type: text
+      name: hours_per_day
+      label: Hours Per Day
+      hint: Approximately how many hours per day do you use your smartphone for personal activities? Enter a number.
+      type: number
       options: []
       required: false
     - id: 3
-      name: productivity
-      label: Productivity
-      hint: null
+      name: work_use
+      label: Smartphone Use for Work or School
+      hint: In what ways do you use your smartphone for work or school? Select all that apply.
+      type: select_multiple
+      options:
+      - Checking email
+      - Messaging and calls
+      - Scheduling and calendar
+      - Productivity apps
+      - Research or browsing
+      - Social media
+      - Other
+      required: true
+    - id: 4
+      name: social_media_use
+      label: Social Media Platforms
+      hint: Which social media platforms do you use during work or school hours? Select all that apply.
+      type: select_multiple
+      options:
+      - Facebook
+      - Instagram
+      - Twitter / X
+      - LinkedIn
+      - TikTok
+      - YouTube
+      - Other
+      required: false
+    - id: 5
+      name: productivity_impact
+      label: Productivity Impact
+      hint: How would you describe the overall impact of smartphone use on your productivity?
+      type: select_one
+      options:
+      - Improves my productivity
+      - No real impact
+      - Slightly reduces my productivity
+      - Significantly reduces my productivity
+      required: true
+    - id: 6
+      name: productivity_rating
+      label: Productivity Rating
+      hint: Rate your overall productivity on a scale of 1 to 5, where 1 is low and 5 is high. Enter a number.
       type: number
       options: []
       required: false
-    - id: 4
-      name: smartphone_use_at_work
-      label: Smartphone Use At Work
-      hint: null
+    - id: 7
+      name: distractions
+      label: Distractions
+      hint: What do you find most distracting about smartphone use during work or school? Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: smartphone_use_at_work_hours
-      label: Smartphone Use At Work Hours
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: email_notification
-      label: Email Notification
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
+      - Notifications
+      - Social media scrolling
+      - Messaging
+      - Calls
+      - Games
+      - Other
       required: false
     - id: 8
-      name: smartphone_app_use
-      label: Smartphone App Use
-      hint: null
+      name: app_categories
+      label: App Categories
+      hint: Which types of apps do you use most on your smartphone? Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Productivity apps
+      - Communication apps
+      - Social media
+      - Entertainment
+      - News
+      - Other
       required: false
     - id: 9
-      name: smartphone_frequency
-      label: Smartphone Frequency
-      hint: null
+      name: self_assessment
+      label: Do Your Habits Affect Your Productivity?
+      hint: Do you think your smartphone habits affect your productivity at work or school?
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Not sure
+      required: true
     - id: 10
-      name: social_media
-      label: Social Media
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: smartphone_use_for_work
-      label: Smartphone Use For Work
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: smartphone_use_for_work_hours
-      label: Smartphone Use For Work Hours
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: email_notification_at_work
-      label: Email Notification At Work
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone_number_at_work
-      label: Phone Number At Work
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like to share about your smartphone habits and productivity.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: smartphone_app_use_at_work
-      label: Smartphone App Use At Work
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: smartphone_frequency_at_work
-      label: Smartphone Frequency At Work
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: smartphone_use_at_workplace
-      label: Smartphone Use At Workplace
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: smartphone_use_at_workplace_hours
-      label: Smartphone Use At Workplace Hours
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: smartphone_app_use_at_workplace
-      label: Smartphone App Use At Workplace
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: smartphone_frequency_at_workplace
-      label: Smartphone Frequency At Workplace
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: email_notification_at_workplace
-      label: Email Notification At Workplace
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: phone_number_at_workplace
-      label: Phone Number At Workplace
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: smartphone_app_use_at_workplace
-      label: Smartphone App Use At Workplace
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: smartphone_frequency_at_workplace
-      label: Smartphone Frequency At Workplace
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: smartphone_use_at_school
-      label: Smartphone Use At School
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

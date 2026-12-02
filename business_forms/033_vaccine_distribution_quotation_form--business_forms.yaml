@@ -1,134 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: vaccine_distribution_quotation_form
+    title: Vaccine Distribution Quotation Request Form
     pages:
     - id: 1
-      name: supplier_name
-      label: Supplier Name
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Person requesting the quotation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: supplier_location
-      label: supplier_location
-      hint: null
+      name: organization_name
+      label: Organization or Facility Name
+      hint: Clinic, pharmacy, hospital, or distributor requesting supply.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: supplier_email
-      label: Supplier Email
-      hint: null
+      name: requester_email
+      label: Requester Email
+      hint: Email where the quotation should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: supplier_phone
-      label: Supplier Phone
-      hint: null
+      name: requester_phone
+      label: Requester Phone
+      hint: Phone for clarification about the quotation.
       type: text
       options: []
       required: false
     - id: 5
-      name: supplier_quote
-      label: Supplier Quote
-      hint: null
+      name: vaccine_name
+      label: Vaccine Name
+      hint: Commercial or generic name of the vaccine requested.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: patient_name
-      label: Patient Name
-      hint: null
+      name: dosage_form
+      label: Dosage Form
+      hint: e.g., single-dose vial, multi-dose vial, pre-filled syringe.
       type: text
       options: []
       required: false
     - id: 7
-      name: patient_age
-      label: Patient Age
-      hint: null
+      name: quantity_requested
+      label: Quantity Requested
+      hint: Number of doses or units needed.
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: vaccine_name
-      label: Vaccine Name
-      hint: null
+      name: delivery_location
+      label: Delivery Location
+      hint: City and facility address or region for delivery estimate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: vaccine_dosage
-      label: Vaccine Dosage
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: vaccine_price
-      label: Vaccine Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: patient_gender
-      label: Patient Gender
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
-      - Other
-      required: false
-    - id: 12
-      name: patient_birthday
-      label: Patient Birthday
-      hint: null
+      name: required_delivery_date
+      label: Required Delivery Date
+      hint: When you need the supply delivered by.
       type: date
       options: []
       required: false
-    - id: 13
-      name: patient_address
-      label: Patient Address
-      hint: null
+    - id: 10
+      name: cold_chain_requirements
+      label: Cold Chain Requirements
+      hint: Any storage or transport temperature requirements you must meet.
+      type: select_one
+      options:
+      - Standard 2-8 C refrigeration
+      - Frozen -20 C
+      - Ultra-cold -70 C
+      - Not sure — please advise
+      required: false
+    - id: 11
+      name: budget_range
+      label: Budget Range
+      hint: Optional range to help tailor the quotation.
       type: text
       options: []
       required: false
-    - id: 14
-      name: vaccine_date
-      label: Vaccine Date
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: vaccine_time
-      label: Vaccine Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: note
-      label: Note
-      hint: Write a note about the order
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_ids
-      label: Form ID
-      hint: null
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Licensing, handling certifications, or other details relevant to the quote.
       type: text
       options: []
       required: false

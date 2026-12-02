@@ -1,47 +1,39 @@
-# process_control_dashboard_add_on_order_form - Help Guide
+# Process Control Dashboard Add-On Order Form - Help Guide
+
 ## Purpose
-This form is designed to collect and manage order-related data, enabling efficient processing and decision-making within the organization.
+This form is for customers who want to order a process control dashboard add-on for their existing control system or SCADA platform. It is filled out by a plant, operations, or purchasing contact who is buying the dashboard module and arranging its installation. The form collects company and contact details, the customer's current control platform, the dashboard type and number of licenses, delivery and installation preferences, and billing or purchase-order information so a quote can be confirmed and fulfilled.
 
 ## How To Complete This Form
-- Fill out each section carefully, providing accurate and up-to-date information for each field.
-- Ensure that you have the necessary permissions and access rights to access this form.
+- Fill in each section with the details that apply to your order; leave a field blank only if it does not apply to you.
+- Have your purchase order number and billing contact ready before you start, since they are used to match the invoice.
+- If you are not sure which platform your system runs, select "Other" and describe it in the Technical Requirements field.
 
 ## Field-by-Field Explanation
-- **Order Details** (id: 1): A text field for entering order-specific information. This field is optional.
-- **Customer Info** (id: 2): Enter relevant customer details here. This field is optional.
-- **Payment Info** (id: 3): Enter payment information related to the order. This field is optional.
-- **Delivery Info** (id: 4): Enter details related to the delivery of the order. This field is optional.
-- **Technical Requirements** (id: 5): Enter any technical requirements related to the order. This field is optional.
-- **Scheduling** (id: 6): Schedule any appointments or meetings related to the order. This field is optional.
-- **Order Status** (id: 7): Enter the current order status. This field is optional.
-- **Customer Confirmation** (id: 8): Verify customer confirmation of the order details. This field is optional.
-- **Additional Info** (id: 9): Enter any additional relevant information. This field is optional.
-- **Payment Terms** (id: 10): Select the payment terms applicable to the order. This field is optional.
-- **Billing Info** (id: 11): Enter billing information related to the order. This field is optional.
-- **Contact Info** (id: 12): Enter contact information for the customer. This field is optional.
-- **Notes** (id: 13): Enter any notes or comments related to the order. This field is optional.
-- **Delivery Terms** (id: 14): Enter any delivery terms applicable to the order. This field is optional.
-- **Order Total** (id: 15): Enter the total cost of the order. This field is optional, and it should be a numerical value.
-- **Delivery Date** (id: 16): Enter the date of delivery. This field is optional.
-- **Delivery Time** (id: 17): Enter the time of delivery. This field is optional.
-- **Delivery Date/Time** (id: 18): Enter both the date and time of delivery. This field is optional.
-- **Payment Method** (id: 19): Select all applicable payment methods for the order. This field is required, and multiple options can be selected.
-- **Shipping Info** (id: 20): Enter shipping information related to the order. This field is optional.
-- **Customer Note** (id: 21): Enter any notes or messages from the customer. This field is optional.
-- **Sales Contact** (id: 22): Enter contact information for the sales representative. This field is optional.
-- **Tech Support** (id: 23): Enter contact information for technical support. This field is optional.
-- **Order Notes** (id: 24): Enter any notes or comments for the order. This field is optional.
-- **Payment Terms** (id: 25): Select the payment terms applicable to the order. This field is required, and only one option can be selected.
-- **Billing Info** (id: 26): Enter billing information related to the order. This field is optional.
-- **Contact Info** (id: 27): Enter contact information for the customer. This field is optional.
-- **Payment Method** (id: 28): Enter payment method used for the order. This field is optional.
-- **Order ID** (id: 29): Enter the unique ID of the order. This field is optional.
-- **Payment Terms** (id: 30): Enter payment terms related to the order. This field is optional.
-- **Order Status** (id: 31): Enter the current order status. This field is optional.
-- **Notes** (id: 32): Enter any notes or comments for the order. This field is optional. 
+- **Company Name** (id: 1): The legal or operating name of the company placing the order. This is required so the invoice and license can be issued correctly.
+- **Contact Person** (id: 2): Full name of the person managing this order and its installation. Required.
+- **Work Email** (id: 3): Where we send the order confirmation and dashboard access details. Required.
+- **Phone Number** (id: 4): A direct number in case we need to clarify delivery or installation details. Optional.
+- **Current Control System Platform** (id: 5): Select the process control or SCADA platform your dashboard add-on must integrate with. This determines compatibility, so it is required. Choose "Other" if yours is not listed.
+- **Dashboard Add-On Type** (id: 6): Choose the dashboard module you are ordering. Required.
+- **Number of Licenses or Screens** (id: 7): Enter how many operator seats or dashboard screens this order covers. Required so we can price the order correctly.
+- **Technical Requirements** (id: 8): Describe any integration needs, data sources, or I/O points the dashboard must connect to. Optional, but recommended if your setup is unusual.
+- **Plant or Site Name** (id: 9): The plant, line, or site the dashboard will be installed on, if known. Optional.
+- **Desired Delivery Date** (id: 10): When you need the dashboard licensed and available. Optional; we will confirm lead time when we quote the order.
+- **Installation Support Needed** (id: 11): Select whether you want remote installation, on-site installation, or will self-install. Required.
+- **Delivery Address** (id: 12): Street address for shipping any physical materials, such as licenses or gateway hardware. Optional if nothing physical is being shipped.
+- **Purchase Order Number** (id: 13): Your PO number so your accounts payable team can match the invoice. Optional but recommended.
+- **Payment Method** (id: 14): Choose how this order will be paid. Required.
+- **Billing Email** (id: 15): Where invoices and payment receipts should be sent. Optional if it is the same as your Work Email.
+- **Additional Notes** (id: 16): Anything else our sales or technical team should know before processing this order. Optional.
 
 ## Tips
-- Double-check the accuracy and completeness of information entered in this form to prevent errors and ensure timely processing.
-- Use the correct payment terms and methods for each order to avoid confusion.
-- Enter all relevant details to ensure efficient order management and communication.
-- Refer to the relevant organizational policies and guidelines for payment terms and methods.
+- Confirm the exact version of your control system with your automation team before ordering, since the dashboard must match the installed platform.
+- List your data sources or I/O points in Technical Requirements so the dashboard can be scoped correctly the first time.
+- Keep your purchase order number and billing contact handy to avoid delays in invoicing.
+- For a custom build, expect a longer lead time; let us know your desired delivery date so we can set expectations.
+
+## Before publishing
+- Verify that the options in "Current Control System Platform" and "Dashboard Add-On Type" match the packages you currently sell, and remove any discontinued products before this form goes live.
+- Confirm which of the platforms you actually support for integration; if a platform is listed here, your support team must be able to back it up.
+- Add a note or help text about lead times and whether custom builds require a separate engineering quote, so customers understand the form is a request, not an automatic order confirmation.
+- The form captures a payment method but no card details. If you later add a card-number field, route it through a PCI-compliant payment processor rather than collecting raw card data in this form.

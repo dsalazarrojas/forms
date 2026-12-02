@@ -1,66 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: public_awareness_of_sustainable_tourism_survey
+    title: Public Awareness of Sustainable Tourism Survey
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: This survey gathers public views on sustainable tourism to help inform awareness and education efforts.
       type: note
       options: []
       required: false
     - id: 2
-      name: sustainable_tourism
-      label: What is sustainable tourism?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: benefits
-      label: Benefits of sustainable tourism
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
       name: knowledge
-      label: What is your level of knowledge about sustainable tourism?
-      hint: null
+      label: How informed do you feel about sustainable tourism?
+      hint: Select the option that best matches your current level of knowledge.
       type: select_one
       options:
       - Not at all informed
       - Somewhat informed
       - Very informed
       - Extremely informed
+      required: true
+    - id: 3
+      name: definition
+      label: In your own words, what does sustainable tourism mean to you?
+      hint: Optional - share your understanding in a sentence or two.
+      type: text
+      options: []
       required: false
+    - id: 4
+      name: benefits
+      label: Which benefits of sustainable tourism matter most to you?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Protects natural environments
+      - Supports local communities
+      - Reduces carbon footprint
+      - Preserves cultural heritage
+      - Creates local jobs
+      required: true
     - id: 5
       name: attitudes
-      label: How do you feel about sustainable tourism?
-      hint: null
-      type: select_multiple
+      label: I try to choose travel options that are environmentally friendly.
+      hint: Select how much you agree with this statement.
+      type: select_one
       options:
       - Strongly disagree
       - Somewhat disagree
       - Neutral
       - Somewhat agree
       - Strongly agree
-      required: false
+      required: true
     - id: 6
-      name: feedback
-      label: Do you have any feedback about sustainable tourism?
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consideration
+      label: When planning a trip, how much do you consider the environmental impact?
+      hint: Select the option that best describes your planning habits.
+      type: select_one
+      options:
+      - Not at all
+      - A little
+      - Somewhat
+      - A great deal
+      required: true
     - id: 7
-      name: demographics
+      name: travel_frequency
+      label: How often do you travel?
+      hint: Optional - select how frequently you travel.
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Occasionally
+      - Frequently
+      required: false
+    - id: 8
+      name: occupation
       label: Which of the following best describes your occupation?
-      hint: null
+      hint: Optional - select the closest match, or choose Other.
       type: select_one
       options:
       - Student
@@ -69,10 +86,10 @@ inputSchema:
       - Tour Guide
       - Other
       required: false
-    - id: 8
-      name: location
-      label: What is your location?
-      hint: null
+    - id: 9
+      name: region
+      label: Which region do you live in?
+      hint: Optional - select the region where you currently live.
       type: select_one
       options:
       - Asia
@@ -80,47 +97,20 @@ inputSchema:
       - North America
       - South America
       - Africa
+      - Oceania
       - Other
-      required: false
-    - id: 9
-      name: travel_frequency
-      label: How often do you travel?
-      hint: null
-      type: select_one
-      options:
-      - Never
-      - Rarely
-      - Occasionally
-      - Frequently
       required: false
     - id: 10
       name: age
       label: What is your age?
-      hint: null
+      hint: Optional - enter your age in years.
       type: number
       options: []
       required: false
     - id: 11
-      name: sex
-      label: What is your sex?
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
-      - Other
-      required: false
-    - id: 12
-      name: income
-      label: What is your income?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
       name: education_level
-      label: What is your education level?
-      hint: null
+      label: What is your highest education level?
+      hint: Optional - select the highest level you have completed.
       type: select_one
       options:
       - Primary school
@@ -129,104 +119,10 @@ inputSchema:
       - Higher
       - Other
       required: false
-    - id: 14
-      name: travel_expertise
-      label: How would you rate your travel expertise?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: travel_interest
-      label: How interested are you in travel?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: travel_budget
-      label: What is your travel budget?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: travel_time
-      label: How many hours do you spend on travel in a month?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: travel_frequency_last_year
-      label: How many times did you travel last year?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: travel_planning
-      label: How often do you plan trips?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: travel_documentation
-      label: What type of travel documents do you need?
-      hint: null
-      type: select_multiple
-      options:
-      - Passport
-      - Visa
-      - ID
-      - Boarding pass
-      - Hotel reservation
-      - Flight ticket
-      - Health insurance
-      - Other
-      required: false
-    - id: 21
-      name: travel_destination
-      label: What destination do you like most?
-      hint: null
-      type: select_multiple
-      options:
-      - Asia
-      - Europe
-      - Africa
-      - Americas
-      required: false
-    - id: 22
-      name: travel_mode
-      label: What is your preferred mode of transport when traveling?
-      hint: null
-      type: select_multiple
-      options:
-      - By plane
-      - By train
-      - By car
-      - By bus
-      - Other
-      required: false
-    - id: 23
-      name: travel_distance
-      label: What is the distance of your last trip?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: travel_length
-      label: How long do you usually stay on a trip?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: travel_frequency_last_year
-      label: How many trips do you take in a year?
-      hint: null
-      type: number
+    - id: 12
+      name: feedback
+      label: Do you have any additional feedback about sustainable tourism?
+      hint: Optional - share any thoughts or suggestions.
+      type: text
       options: []
       required: false

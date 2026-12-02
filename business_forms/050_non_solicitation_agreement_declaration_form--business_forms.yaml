@@ -1,87 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: non_solicitation_agreement_declaration_form
+    title: Non-Solicitation Agreement Declaration Form
     pages:
     - id: 1
-      name: non_solicitation_agreement_declaration_form_1
-      label: non_solicitation_agreement_declaration_form_1_label
-      hint: null
-      type: text
+      name: introduction
+      label: Important Notice
+      hint: This form records a declaration only. It is not legal advice.
+      type: note
       options: []
       required: false
     - id: 2
-      name: business_name
-      label: business_name
-      hint: null
+      name: declarant_name
+      label: Declarant Full Name
+      hint: Enter your full legal name as it will appear on the agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: business_address
-      label: business_address
-      hint: null
+      name: business_name
+      label: Business or Company Name
+      hint: Legal name of the company covered by the non-solicitation terms.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: solicitation_agreement
-      label: solicitation_agreement
-      hint: null
-      type: select_one
-      options:
-      - 'No'
-      - 'Yes'
+      name: business_address
+      label: Business Address
+      hint: Street address, city, state, and ZIP for the business.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: employee_names
-      label: employee_names
-      hint: null
+      name: relationship_type
+      label: Your Relationship to the Business
+      hint: Select the role that this declaration applies to.
+      type: select_one
+      options:
+      - Current Employee
+      - Former Employee
+      - Independent Contractor
+      - Business Partner or Owner
+      - Job Applicant
+      - Other
+      required: true
+    - id: 6
+      name: agreement_scope
+      label: Non-Solicitation Scope You Are Acknowledging
+      hint: Check each restriction you are agreeing to observe.
       type: select_multiple
       options:
-      - John
-      - Doe
-      - Jane
-      required: false
-    - id: 6
-      name: employee_titles
-      label: employee_titles
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Will Not Solicit Employees or Contractors
+      - Will Not Solicit Clients or Customers
+      - Will Not Solicit Vendors or Suppliers
+      - Will Not Recruit Through Third Parties
+      required: true
     - id: 7
-      name: employee_dates_of_service_start
-      label: employee_dates_of_service_start
-      hint: null
-      type: date
-      options: []
+      name: restricted_period
+      label: Restricted Period
+      hint: Enter the time period the restriction covers as stated in your agreement.
+      type: select_one
+      options:
+      - 6 Months After Separation
+      - 12 Months After Separation
+      - 24 Months After Separation
+      - Duration of Employment / Engagement Only
+      - Other Period (Specify in Notes)
       required: false
     - id: 8
-      name: employee_dates_of_service_end
-      label: employee_dates_of_service_end
-      hint: null
+      name: effective_start_date
+      label: Agreement Effective Start Date
+      hint: When does the non-solicitation obligation begin?
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: signature
-      label: signature
-      hint: null
+      name: additional_notes
+      label: Additional Details or Exceptions
+      hint: List any agreed exceptions, territories, or notes. Leave blank if none.
       type: text
       options: []
       required: false
     - id: 10
-      name: date
-      label: date
-      hint: null
+      name: declarant_signature
+      label: Declarant Signature
+      hint: Type your full legal name to sign this declaration.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: signature_date
+      label: Signature Date
+      hint: Date you are signing this declaration.
       type: date
       options: []
-      required: false
-    - id: 11
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true

@@ -1,58 +1,106 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: modern_hotel_booking_form_mobile_responsive
+    title: Modern Hotel Booking Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: guest_name
+      label: Guest Full Name
+      hint: Enter your full name as on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: travel_info
-      label: Travel Information
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Confirmation and pre-arrival details will be sent here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: pickup_info
-      label: Pick Up Information
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Best number for booking updates.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: check_in_date
+      label: Check-In Date
+      hint: Select your arrival date.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select your departure date.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: number_of_guests
+      label: Number of Guests
+      hint: Adults and children staying in the room(s).
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: room_type
+      label: Room Type
+      hint: Choose the room that fits your stay.
+      type: select_one
+      options:
+      - Standard Room
+      - Deluxe Room
+      - Suite
+      - Family Room
+      required: true
+    - id: 8
+      name: number_of_rooms
+      label: Number of Rooms
+      hint: How many rooms do you need?
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: pickup_needed
+      label: Do You Need Airport or Station Pickup?
+      hint: Select Yes if you want us to arrange transfer.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 10
+      name: pickup_details
+      label: Pickup Details
+      hint: If Yes above, add arrival time, flight or train number, and location.
       type: text
       options: []
       required: false
-    - id: 4
+    - id: 11
       name: special_requests
       label: Special Requests
-      hint: null
+      hint: e.g., early check-in, accessibility, crib, dietary needs.
       type: text
       options: []
       required: false
-    - id: 5
-      name: payment_info
-      label: Payment Information
-      hint: null
-      type: text
-      options: []
+    - id: 12
+      name: payment_preference
+      label: Preferred Payment Method
+      hint: Card details are collected securely via payment link or at the hotel, not in this form.
+      type: select_one
+      options:
+      - Credit Card
+      - Debit Card
+      - Pay at Property
       required: false
-    - id: 6
-      name: confirm_info
-      label: Confirm Information
-      hint: null
-      type: text
-      options: []
-      required: false
+    - id: 13
+      name: agree_to_terms
+      label: I Agree to the Booking and Cancellation Terms
+      hint: You will receive a summary of terms with your confirmation.
+      type: select_one
+      options:
+      - I Agree
+      required: true

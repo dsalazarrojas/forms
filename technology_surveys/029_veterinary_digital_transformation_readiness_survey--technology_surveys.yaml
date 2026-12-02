@@ -12,145 +12,122 @@
 inputSchema:
   type: object
   properties:
-    title: veterinary_digital_transformation_readiness_survey
+    title: Veterinary Digital Transformation Readiness Survey
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: practice_name
+      label: Practice Name
+      hint: Enter the name of the veterinary practice being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: technology_info
-      label: Technology Info
-      hint: null
+      name: your_role
+      label: Your Role
+      hint: Enter your role, for example Practice Owner, Clinic Manager, or IT Lead.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: communication_info
-      label: Communication Info
-      hint: null
+      name: current_systems
+      label: Current Digital Systems
+      hint: List the systems you use today, such as practice management software, online booking, or telehealth tools.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: digital_maturity
-      label: Digital Maturity
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: record_keeping
+      label: How Are Patient Records Stored?
+      hint: Choose the option that best describes how patient records are kept at your practice.
+      type: select_one
+      options:
+      - Fully digital
+      - Mostly digital with some paper
+      - Mostly paper with some digital
+      - Fully paper
+      required: true
     - id: 5
-      name: future_planning
-      label: Future Planning
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: online_booking
+      label: Do You Offer Online Appointment Booking?
+      hint: Select whether clients can currently book appointments online.
+      type: select_one
+      options:
+      - Yes, clients can book online
+      - No, but we want to add it
+      - No, and we don't plan to
+      required: true
     - id: 6
-      name: data_security
-      label: Data Security
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: telehealth
+      label: Do You Offer Telehealth Or Remote Consultations?
+      hint: Select whether your practice provides video or phone consultations.
+      type: select_one
+      options:
+      - Yes, we offer remote consultations
+      - No, but we are considering it
+      - 'No'
+      required: true
     - id: 7
-      name: training_info
-      label: Training Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: digital_payments
+      label: Do You Accept Digital Payments?
+      hint: Select whether clients can pay by card, bank transfer, or online payment methods.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 8
-      name: change_management
-      label: Change Management
-      hint: null
+      name: data_security
+      label: Data Security Measures
+      hint: Describe how you protect client and patient data, such as encrypted storage, regular backups, or access controls.
       type: text
       options: []
       required: false
     - id: 9
-      name: testing_and_qa
-      label: Testing and QA
-      hint: null
+      name: barriers
+      label: Biggest Barriers
+      hint: What is holding your practice back from going further digital, such as cost, time, or staff resistance?
       type: text
       options: []
       required: false
     - id: 10
-      name: support_info
-      label: Support Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: staff_confidence
+      label: Staff Digital Confidence
+      hint: How confident do you feel your team is with using digital tools day to day?
+      type: select_one
+      options:
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      - Not confident
+      required: true
     - id: 11
-      name: vendor_selection
-      label: Vendor Selection
-      hint: null
-      type: text
-      options: []
+      name: training_commitment
+      label: Training Availability
+      hint: Select how much time or support you can dedicate to staff training on new systems.
+      type: select_one
+      options:
+      - We can dedicate regular time to training
+      - Training time is limited
+      - We would need external training support
       required: false
     - id: 12
-      name: testing_info
-      label: Testing Info
-      hint: null
+      name: budget_planning
+      label: Budget And Timeline
+      hint: Do you have a budget or timeline in mind for digital upgrades? Give a rough idea if you do.
       type: text
       options: []
       required: false
     - id: 13
-      name: change_management_info
-      label: Change Management Info
-      hint: null
+      name: priorities
+      label: Top Priorities
+      hint: Which areas matter most to you, such as booking, payments, records, client communication, or reporting?
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: training_info
-      label: Training Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: vendor_selection_info
-      label: Vendor Selection Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: testing_qa_info
-      label: Testing and QA Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: digital_transform_info
-      label: Digital Transformation Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: testing_qa_result
-      label: Testing and QA Result
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: vendor_info
-      label: Vendor Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: change_info
-      label: Change Info
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Use this space for anything else about your practice's digital readiness.
       type: text
       options: []
       required: false

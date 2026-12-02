@@ -1,23 +1,25 @@
-# printing_services_request_form - Help Guide
+# Printing Services Request Form - Help Guide
+
 ## Purpose
-The printing services request form is designed to gather necessary information from users for the processing and delivery of their printing services.
+
+This form collects everything a print shop needs to quote and produce an order. Customers use it to describe the service type, quantities and specifications, and how they want the job delivered. Staff use it to prioritize, prepare proofs, and follow up with accurate timelines.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide your contact information in the "Contact Information" field.
-2. In the "Order Details" field, describe the specific printing services you need.
-3. In the "Delivery Details" field, specify the delivery address and any other delivery instructions.
-4. Optionally, you can add more details about the printing services in the "Printing Services" field.
-5. In the "Review and Accept" field, review and accept the terms of the service.
-6. Finally, submit the form to initiate your printing services request.
+Start with your contact details so proofs reach you directly, then choose the service type and describe the job concretely including quantity, paper, colors, and finishing. Select a delivery method and provide an address only if delivery or shipping is needed, add your deadline, and share a link to your artwork or note how you will send it.
 
 ## Field-by-Field Explanation
 
-* **User Input** (`1`, `User Input`, required: false): This is a blank field where you can type any additional comments or requests you have for the printing services.
-* **Contact Information** (`2`, `Contact Information`, required: false): Enter your name, email address, and phone number so that we can contact you for further instructions.
-* **Order Details** (`3`, `Order Details`, required: false): Describe the specific printing services you need, including the type of service, quantity, and any other relevant details.
-* **Delivery Details** (`4`, `Delivery Details`, required: false): Specify the delivery address and any special delivery instructions.
-* **Delivery Address** (`5`, `Delivery Address`, required: false): This field is where you can type the physical address of where you would like to receive the printing services.
-* **Printing Services** (`6`, `Printing Services`, required: false): If you have more details about the printing services you need, you can add them in this field.
-* **Review and Accept** (`7`, `Review and Accept`, required: false): Review the terms of the service and accept them before submitting the form.
+* **Your Full Name** (`requester_name`, text, required): Name for the order.
+* **Email Address** (`contact_email`, email, required): Where proofs and status updates go.
+* **Phone Number** (`contact_phone`, text, optional): For quick questions.
+* **Printing Service Needed** (`service_type`, select_one, required): Business Cards, Brochures/Flyers, Posters/Large Format, Booklets/Catalogs, or Other.
+* **Order Details** (`order_details`, text, required): Quantity, size, paper stock, ink, and finishing.
+* **Delivery Method** (`delivery_method`, select_one, required): Pickup, Local Delivery, or Shipping.
+* **Delivery Address** (`delivery_address`, text, optional): Required only if you chose delivery or shipping.
+* **Needed By Date** (`needed_by_date`, date, optional): Target completion date.
+* **Artwork File Link** (`file_link`, text, optional): Link to print-ready file or note to email it.
+
+## Before Publishing
+
+Update turnaround estimates, price disclaimers, and delivery fees to match your actual services before publishing — submitting this form requests a quote and does not confirm price or delivery date. State your file requirements (bleed, resolution, accepted formats) and how proofs are approved so customers provide usable artwork. Clarify data handling for addresses and files, and note that final pricing and schedule are confirmed after artwork review, not at submission.

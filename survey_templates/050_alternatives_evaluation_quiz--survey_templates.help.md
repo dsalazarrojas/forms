@@ -1,6 +1,6 @@
 # Alternatives Evaluation Quiz - Help Guide
 ## Purpose
-The Alternatives Evaluation Quiz is a tool used to gather data and insights about the evaluation process of alternatives. This form helps to structure and document a systematic evaluation process to aid decision-making. 
+The Alternatives Evaluation Quiz helps someone on a project or purchasing team compare up to three options side by side — a vendor, software product, equipment, or supplier. The evaluator records each alternative's details, scores, and criteria weights, then documents a final recommendation with next steps. The result is a structured decision record the team can review and share.
 
 ## How To Complete This Form
 To complete this form, please answer each question in relation to your current or proposed alternatives evaluation.
@@ -8,6 +8,7 @@ To complete this form, please answer each question in relation to your current o
 ### Step 1: Enter your contact information
 * Evaluator Name: Enter your full name.
 * Email Address: Enter your contact email address.
+* Department: Enter your department or team.
 
 ### Step 2: Evaluation Details
 * Project/Decision Name: Enter the name of the project or decision being evaluated.
@@ -41,7 +42,7 @@ To complete this form, please answer each question in relation to your current o
 ### Step 5: Finalize Your Recommendation
 * Preferred Alternative: Choose the alternative that you recommend.
 * Recommendation Rationale: Enter a brief explanation for your choice.
-* Confidence Level: Rate your confidence level from 1-5.
+* Confidence Level: Select how confident you are in your recommendation.
 * Next Steps: Enter the recommended next steps.
 
 ## Tips
@@ -53,4 +54,10 @@ To complete this form, please answer each question in relation to your current o
 - Review and refine your evaluation process as needed.
 - Consider sharing your evaluation with others.
 
-Note: The form requires some fields to be optional, as indicated by the "required: false" property in the YAML. You can complete the form without filling them if they are not applicable to your situation.
+## Before publishing
+
+- Responses include the evaluator's name and their scoring of real purchasing or vendor decisions. Decide who should be able to see the results, and keep them internal to the evaluation team unless you have permission to share them.
+- Scores and importance ratings in this form are the evaluator's judgment, not objective measurements. Do not present them as a formal scoring methodology or a vendor benchmark.
+- Make sure the evaluation criteria and importance questions match the procurement process you actually use, so scores can be compared fairly across alternatives.
+- Decide how long you keep completed evaluations, especially ones that contain pricing or budget information, and record that retention in your internal records policy.
+- The form documents a recommendation, but the final decision still rests with the decision maker. Treat the evaluation as supporting documentation rather than a binding approval.

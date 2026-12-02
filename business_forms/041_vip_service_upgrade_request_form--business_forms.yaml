@@ -1,106 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: Vip Service Upgrade Request Form
+    title: VIP Service Upgrade Request Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the first name of the person requesting the upgrade.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the last name as it appears on the account.
       type: text
       options: []
       required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: We will send confirmation and any billing updates to this address.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Used only if we need to reach you about your upgrade request.
       type: text
       options: []
       required: true
     - id: 5
+      name: company_name
+      label: Company Name
+      hint: Fill this in only if the account is registered to a business.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: address
+      label: Billing Address
+      hint: The address you want associated with your upgraded service.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: city
+      label: City
+      hint: The city for the address above.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: country
+      label: Country
+      hint: The country where the service is billed or delivered.
+      type: text
+      options: []
+      required: false
+    - id: 9
       name: vip_package
-      label: VIP Package
-      hint: null
+      label: Requested VIP Package
+      hint: Choose the package level you would like to upgrade to.
       type: select_one
       options:
       - Basic
       - Premium
       - VIP
-      required: false
-    - id: 6
-      name: special_requirements
-      label: Special Requirements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
       required: true
     - id: 10
-      name: city
-      label: City
-      hint: null
+      name: special_requirements
+      label: Special Requirements
+      hint: Tell us about any accessibility needs, preferred start dates, or other notes for our team.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 14
       name: comments
       label: Comments
-      hint: null
+      hint: Add anything else we should know before processing your upgrade.
       type: note
       options: []
       required: false

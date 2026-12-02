@@ -1,54 +1,42 @@
-# Sensory Evaluation Form - Help Guide
+# Sensory Evaluation Form — Help Guide
 
 ## Purpose
-This form is designed to collect feedback on the sensory aspects of a product or service. It helps gather information on the overall rating, description, and sensory qualities such as appearance, taste, smell, texture, and mouthfeel. Additionally, it collects information on the product's price, quality, presentation, service, packaging, and value.
+
+This form collects consumer feedback on the sensory qualities of a product. Customers or panelists rate appearance, taste, smell, texture, and mouthfeel, plus supporting factors such as packaging, value, and service. The team uses the ratings and comments to decide which products to keep, reformulate, or retire.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1.  Select the page with the Overall Rating question and choose your rating.
-2.  Fill in the product name as it appears on the label or packaging.
-3.  Write a brief description of the product.
-4.  Select the options for each sensory question, such as Appearance, Taste, Smell, Texture, and Mouthfeel, to rate the product. Please note that for each question, you can choose one option: Very good, Good, Neutral, Bad, or Very bad.
-5.  Enter the price you paid for the product.
-6.  Provide an overall impression of the product.
-7.  Check the box to indicate if you would recommend this product.
-8.  Check the box to indicate if you would buy this product again.
-9.  Check the box to indicate if you would visit the store to buy this product again.
-10. Enter any additional comments or feedback about the product.
-11. Finally, check the boxes for the additional questions, such as Will Revisit, Would Recommend, and Will Buy, to provide more information about your experience.
+Start by entering the product name exactly as it appears on the label, then add a short description so reviewers can tell which item you tried. Rate each sensory attribute — Appearance, Taste, Smell, Texture, and Mouthfeel — choosing one option per question from Very good to Very bad. For products bought in a store or restaurant, also rate Presentation, Packaging, Quality, Value for Money, and Service if they apply. Enter the price you paid, then give an overall rating from 1 to 10 (10 is excellent). Finish by answering whether you would recommend the product, buy it again, or visit the store again, and use the Comments field for anything else the team should know, such as the biggest thing you liked or disliked.
 
 ## Field-by-Field Explanation
 
-* **Overall Rating (1)**: Rate your overall satisfaction with the product.
-* **Product Name (2)**: Enter the name of the product as it appears on the label or packaging.
-* **Description (3)**: Write a brief description of the product.
-* **Appearance (4)**: Rate the product's appearance.
-* **Taste (5)**: Rate the product's taste.
-* **Smell (6)**: Rate the product's smell.
-* **Texture (7)**: Rate the product's texture.
-* **Mouthfeel (8)**: Rate the product's mouthfeel.
-* **Price (9)**: Enter the price you paid for the product.
-* **Overall Impression (10)**: Provide an overall impression of the product.
-* **Recommended (11)**: Check the box to indicate if you would recommend this product.
-* **Will Revisit (12)**: Check the box to indicate if you would visit the store to buy this product again.
-* **Comments (13)**: Enter any additional comments or feedback about the product.
-* **Additional Comments (14)**: Enter any additional comments or feedback about the product.
-* **Will Buy (15)**: Check the box to indicate if you would buy this product again.
-* **Would Recommend (16)**: Check the box to indicate if you would recommend this product.
-* **Will Revisit (17)**: Check the box to indicate if you would visit the store to buy this product again.
-* **Rating (18)**: Enter a numerical rating for the product.
-* **Quality (19)**: Rate the product's quality on a scale of 1-100.
-* **Presentation (20)**: Rate the product's presentation.
-* **Service (21)**: Rate the service provided with the product.
-* **Packaging (22)**: Rate the product's packaging.
-* **Value (23)**: Rate the value of the product.
-* **Would Recommend (24)**: Check the box to indicate if you would recommend this product.
-* **Will Revisit (25)**: Check the box to indicate if you would visit the store to buy this product again.
+- **Product Name (1)**: Enter the name of the product as it appears on the label or packaging.
+- **Product Description (2)**: Write a brief description of the product so reviewers can identify it.
+- **Appearance (3)**: Rate the product's color, shape, and visual appeal.
+- **Taste (4)**: Rate the flavor of the product.
+- **Smell (5)**: Rate the aroma of the product.
+- **Texture (6)**: Rate the feel of the product, such as crunchiness or creaminess.
+- **Mouthfeel (7)**: Rate how the product feels in your mouth while eating it.
+- **Presentation (8)**: Rate how the product is displayed or served.
+- **Packaging (9)**: Rate the quality and convenience of the packaging.
+- **Quality (10)**: Rate the overall quality of the product.
+- **Value for Money (11)**: Rate whether the product is worth what it costs.
+- **Service (12)**: Rate the service you received if you bought it in a store or restaurant.
+- **Price Paid (13)**: Enter how much you paid for the product.
+- **Overall Rating (14)**: Give your overall experience a score from 1 to 10, where 10 is excellent.
+- **Would You Recommend This Product (15)**: Choose Yes, No, or Not Sure.
+- **Would You Buy This Product Again (16)**: Choose Yes, No, or Not Sure.
+- **Would You Visit This Store Again (17)**: Choose Yes, No, or Not Sure if you bought it at a store or restaurant.
+- **Comments (18)**: Add any additional feedback that will help improve the product.
 
 ## Tips
 
-* Please take a few minutes to carefully read and complete each question to provide accurate and informative feedback.
-* If you have any additional comments or feedback, please use the Comments field to provide more information.
-* This form is designed to help us improve our products and services. Thank you for taking the time to provide your feedback!
+- Take a few minutes to complete each question so your feedback is accurate and useful.
+- If a question does not apply to your purchase, leave it blank rather than guessing.
+- Your answers help the team decide which products to keep, improve, or stop selling. Thank you for taking the time to respond.
+
+## Before Publishing
+
+- Confirm the product list this form is attached to only includes items the team actually reviews, so ratings from this form are not mistaken for broader customer sentiment.
+- If responses are used for public claims (for example, "9 out of 10 testers preferred our product"), verify you have permission from the reviewers and that the survey sample is large enough to support the claim.
+- Sensory results are most useful when collected from a consistent panel; note on your team's copy who filled this form out if you run it across different locations or dates.

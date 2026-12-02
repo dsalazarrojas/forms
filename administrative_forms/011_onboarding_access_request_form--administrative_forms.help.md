@@ -1,35 +1,26 @@
-# onboarding_access_request_form - Help Guide
+# Onboarding Access Request Form - Help Guide
+
 ## Purpose
 
-This form is designed to help employees request access to the onboarding process, allowing them to provide necessary information to be integrated into our onboarding process. To request access to the onboarding process, fill out this form accurately and completely.
+This form requests the accounts, building access, and systems a new hire needs before their first day. It is submitted by a hiring manager or HR coordinator to provision email, business systems, and facilities access in one place. The submission collects the employee's identity, role, start date, and manager for approval so IT and facilities can prepare on time.
 
 ## How To Complete This Form
 
-To complete this form, follow the steps below:
-
-1. Start by filling out each of the requested fields. You can type in your employee name and ID, select your role and department, enter your date of joining, and provide any other requested information.
-2. Ensure that you are requesting access for the correct manager and providing their name and email accurately.
-3. Review your submission before submitting it.
+1. Enter the new hire's full name, job title, department, and start date; add the employee ID if HR has already issued one.
+2. Select every system and access type the person needs — email, HR or finance systems, building card, VPN, licenses, or shared drives.
+3. Enter the manager's name and email for approval routing and submit the request.
 
 ## Field-by-Field Explanation
 
-* **Employee Name**: (`employee_name`, text, optional)
-  Enter your name as it appears on your official records.
-* **Employee ID**: (`employee_id`, number, optional)
-  Enter your employee ID as assigned by the HR department.
-* **Role**: (`role`, select_one, optional)
-  Select your role in the company, whether Manager, Team Lead, or Employee.
-* **Department**: (`department`, select_multiple, optional)
-  Select the department(s) you belong to, such as HR, Finance, Marketing, or IT.
-* **Date of Joining**: (`date_of_joining`, date, optional)
-  Enter your date of joining in the company.
-* **Manager Name**: (`manager_name`, text, optional)
-  Enter your manager's name as it appears on official records.
-* **Manager Email**: (`manager_email`, email, optional)
-  Enter your manager's email address.
-* **Manager Phone**: (`manager_phone`, text, optional)
-  Enter your manager's phone number.
+* **Employee Full Name** (`employee_name`, text, required): Legal name of the new hire.
+* **Employee ID** (`employee_id`, text, optional): HR-assigned ID; leave blank if not yet created.
+* **Job Title** (`job_title`, text, required): Position the new hire was hired into.
+* **Department** (`department`, select_one, required): Team they will join.
+* **Start Date** (`start_date`, date, required): First day of employment.
+* **Access and Systems Requested** (`access_needed`, select_multiple, required): All accounts and physical access needed on day one.
+* **Manager Name** (`manager_name`, text, required): Hiring manager for approval.
+* **Manager Email** (`manager_email`, email, required): Manager's email for confirmation.
 
-## Tips
+## Before publishing
 
-Please ensure that you provide accurate information, as it will be used to process your onboarding request. If you have any questions or concerns, please reach out to your HR department.
+Route access requests through your organization's approval workflow — submitting this form does not automatically grant access, and IT should verify identity and need-to-know before provisioning. Request only the minimum access required for the role on day one; additional access can be added after approval. Protect personal data entered here under your privacy policy and retain requests only as long as your audit and offboarding policies require. Confirm that building access, VPN, and system licenses will actually be ready by the start date before you tell the new hire they are provisioned.

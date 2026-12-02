@@ -1,90 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: personnel_activity_report_form_for_federal_grants
+    title: Personnel Activity Report for Federal Grants
     pages:
     - id: 1
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Business Forms
-      - Other
+      name: employee_name
+      label: Employee Name
+      hint: Full name of the employee whose effort is being reported.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: description
-      label: description
-      hint: null
+      name: employee_title
+      label: Job Title
+      hint: Official title or role on the grant, e.g., Research Assistant.
       type: text
       options: []
       required: true
     - id: 3
       name: grant_number
-      label: grant_number
-      hint: null
-      type: number
+      label: Federal Grant Number
+      hint: The award or agreement number as shown on the notice of award.
+      type: text
       options: []
       required: true
     - id: 4
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
+      name: grant_title
+      label: Grant Title
+      hint: Short title of the funded project or program.
+      type: text
       options: []
       required: true
     - id: 5
-      name: end_date
-      label: end_date
-      hint: null
+      name: reporting_period_start
+      label: Reporting Period Start Date
+      hint: First day of the period this report covers.
       type: date
       options: []
       required: true
     - id: 6
-      name: name
-      label: grant_administrator
-      hint: null
-      type: text
+      name: reporting_period_end
+      label: Reporting Period End Date
+      hint: Last day of the period this report covers.
+      type: date
       options: []
       required: true
     - id: 7
       name: effort_type
-      label: effort_type
-      hint: null
+      label: Type of Effort
+      hint: Select the category that best describes the work performed.
       type: select_one
       options:
-      - Personnel
-      - Equipment
-      - Supplies
+      - Direct — Grant-Funded Activity
+      - Cost-Share / Match Activity
+      - Administrative Support
       required: true
     - id: 8
-      name: hours_worked
-      label: hours_worked
-      hint: null
-      type: number
+      name: effort_percentage
+      label: Percentage of Effort on This Grant
+      hint: Share of total compensated effort during the period, e.g., 50%.
+      type: text
       options: []
       required: true
     - id: 9
-      name: rate_per_hour
-      label: rate_per_hour
-      hint: null
+      name: total_hours
+      label: Total Hours Worked on Grant
+      hint: Total hours attributable to this grant in the reporting period.
       type: number
       options: []
       required: true
     - id: 10
-      name: total_cost
-      label: total_cost
-      hint: null
-      type: number
+      name: activities_description
+      label: Description of Activities
+      hint: Briefly describe the work performed under the grant during this period.
+      type: text
       options: []
       required: true
     - id: 11
-      name: personnel_affected
-      label: personnel_affected
-      hint: null
-      type: select_multiple
+      name: supervisor_name
+      label: Supervisor or Grant Administrator Name
+      hint: Person who can verify the reported effort.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: certification_statement
+      label: Certification
+      hint: By typing your name you certify the effort reported is accurate.
+      type: select_one
       options:
-      - John
-      - Jane
-      - Joe
+      - I certify that the effort reported above is an accurate reflection of work performed
+      - I need to revise — the information above is not yet accurate
+      required: true
+    - id: 13
+      name: certification_date
+      label: Certification Date
+      hint: Date you are signing this report.
+      type: date
+      options: []
       required: true

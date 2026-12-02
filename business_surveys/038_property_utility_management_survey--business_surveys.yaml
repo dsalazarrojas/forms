@@ -4,195 +4,140 @@ inputSchema:
     title: Property Utility Management Survey
     pages:
     - id: 1
-      name: tenant_name
-      label: tenant name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the name of the person completing this survey.
       type: text
       options: []
       required: true
     - id: 2
-      name: property_type
-      label: property type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 3
       name: property_address
-      label: property address
-      hint: null
+      label: Property Address
+      hint: Enter the full address of the property this survey is about.
       type: text
       options: []
       required: true
-    - id: 4
-      name: service_type
-      label: service type
-      hint: null
+    - id: 3
+      name: property_type
+      label: Property Type
+      hint: Select the type of property this survey covers.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Apartment
+      - House
+      - Condominium
+      - Office
+      - Commercial Unit
+      - Other
+      required: true
+    - id: 4
+      name: utility_types
+      label: Which Utilities Are Managed at This Property?
+      hint: Select every utility that applies to this property.
+      type: select_multiple
+      options:
+      - Electricity
+      - Water
+      - Gas
+      - Internet
+      - Sewage
+      - Trash Collection
+      - Other
       required: true
     - id: 5
-      name: start_date
-      label: start date
-      hint: null
-      type: date
+      name: current_provider
+      label: Current Utility Provider(s)
+      hint: List the companies that currently supply the utilities you selected above.
+      type: text
       options: []
       required: true
     - id: 6
-      name: end_date
-      label: end date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: service_frequency
-      label: service frequency
-      hint: null
+      name: billing_method
+      label: Billing Method
+      hint: Select how utility charges are billed for this property.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Included in Rent
+      - Billed Separately
+      - Pass-Through
+      - Prepaid
+      - Other
       required: true
-    - id: 8
-      name: contact_name
-      label: contact name
-      hint: null
-      type: text
+    - id: 7
+      name: monthly_utility_cost
+      label: Average Monthly Utility Cost
+      hint: Enter the approximate total monthly utility cost in your local currency, if known.
+      type: number
       options: []
-      required: true
+      required: false
+    - id: 8
+      name: meter_type
+      label: Metering Arrangement
+      hint: Select how this property is metered for utilities. Choose Unsure if you do not know.
+      type: select_one
+      options:
+      - Individual Meter
+      - Shared Meter
+      - Sub-metered
+      - Not Metered
+      - Unsure
+      required: false
     - id: 9
-      name: contact_email
-      label: contact email
-      hint: null
-      type: email
+      name: service_start_date
+      label: Service Start Date
+      hint: Enter the date current utility service began at this property, if known.
+      type: date
       options: []
       required: false
     - id: 10
-      name: contact_phone
-      label: contact phone
-      hint: null
-      type: text
-      options: []
+      name: billing_frequency
+      label: Billing Frequency
+      hint: Select how often utility bills are issued for this property.
+      type: select_one
+      options:
+      - Monthly
+      - Bimonthly
+      - Quarterly
+      - Annually
+      - Other
       required: false
     - id: 11
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person who handles utility matters for this property.
+      type: text
       options: []
       required: false
     - id: 12
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Enter the best email address for utility-related communication.
+      type: email
+      options: []
+      required: false
+    - id: 13
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter the best phone number for utility-related communication.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: satisfaction
+      label: Overall Satisfaction With Utility Management
+      hint: Select the option that best reflects your experience managing utilities at this property.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 13
-      name: created_by
-      label: created by
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: updated_by
-      label: updated by
-      hint: null
-      type: text
-      options: []
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
       required: false
     - id: 15
-      name: created_at
-      label: created at
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: updated_at
-      label: updated at
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: form_id
-      label: form id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: output_file
-      label: output file
-      hint: null
+      name: issues_notes
+      label: Utility Issues or Comments
+      hint: Describe any billing problems, outages, or other concerns you want to flag.
       type: text
-      options: []
-      required: false
-    - id: 19
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 20
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: assigned_tool
-      label: assigned tool
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 22
-      name: assigned_date
-      label: assigned date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: form_id
-      label: form id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: submitted_at
-      label: submitted at
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: comments
-      label: comments
-      hint: null
-      type: note
       options: []
       required: false

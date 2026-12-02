@@ -12,75 +12,151 @@
 inputSchema:
   type: object
   properties:
-    title: sports_academy_admission_checklist_form_template
+    title: Sports Academy Admission Checklist
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: sport_program
+      label: Which program are you applying for?
+      hint: "Pick the academy program this admission is for."
+      type: select_one
+      options:
+      - Soccer
+      - Basketball
+      - Swimming
+      - Track and field
+      - Volleyball
+      - Multi-sport foundation program
+      required: true
     - id: 2
-      name: sports_academy_info
-      label: sports_academy_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: personal_info
-      label: personal_info
-      hint: null
+      name: student_full_name
+      label: Athlete's full legal name
+      hint: "First and last name exactly as written on the birth certificate or school ID."
       type: text
       options: []
       required: true
+    - id: 3
+      name: student_date_of_birth
+      label: Athlete's date of birth
+      hint: "This sets the age group and training squad your child is placed in."
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: parent_info
-      label: parent_info
-      hint: null
+      name: guardian_full_name
+      label: Parent or guardian full name
+      hint: "The adult responsible for this application and for fees."
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: emergency_contact_info
-      label: emergency_contact_info
-      hint: null
-      type: text
+      name: guardian_email
+      label: Parent or guardian email
+      hint: "Admission decisions, trial schedules, and receipts are sent here."
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: medical_info
-      label: medical_info
-      hint: null
+      name: guardian_phone
+      label: Parent or guardian phone
+      hint: "Best daytime number, including area code."
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: student_details
-      label: student_details
-      hint: null
+      name: emergency_contact_name
+      label: Emergency contact name
+      hint: "Who we call first if your child is injured and you cannot be reached."
       type: text
       options: []
       required: true
     - id: 8
-      name: admission_requirements
-      label: admission_requirements
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency contact phone
+      hint: "A number answered during training hours, including area code."
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: payment_info
-      label: payment_info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: emergency_contact_relationship
+      label: Relationship to the athlete
+      hint: "How the emergency contact is related to your child."
+      type: select_one
+      options:
+      - Mother
+      - Father
+      - Stepparent
+      - Grandparent
+      - Aunt or uncle
+      - Older sibling
+      - Family friend
+      - Other
+      required: true
     - id: 10
-      name: terms_and_conditions
-      label: terms_and_conditions
-      hint: null
+      name: known_medical_conditions
+      label: Known medical conditions
+      hint: "Shared only with coaching staff so sessions can be planned safely."
+      type: select_one
+      options:
+      - None
+      - Asthma
+      - Food allergies
+      - Insect sting allergies
+      - Diabetes
+      - Epilepsy or seizures
+      - Heart condition
+      - Other
+      required: true
+    - id: 11
+      name: medical_notes
+      label: Health notes for coaches
+      hint: "If you selected a condition above, describe triggers, medication, and what coaches should do in an emergency."
       type: text
       options: []
       required: false
+    - id: 12
+      name: documents_submitted
+      label: Documents included with this application
+      hint: "Tick every item you are handing in today."
+      type: select_multiple
+      options:
+      - Copy of birth certificate
+      - Passport-style photo
+      - Previous school report card
+      - Doctor's clearance note
+      - Proof of address
+      required: true
+    - id: 13
+      name: preferred_trial_date
+      label: Preferred trial session date
+      hint: "We will confirm the final slot by email."
+      type: date
+      options: []
+      required: false
+    - id: 14
+      name: registration_fee_arrangement
+      label: How will the registration fee be paid?
+      hint: "The fee amount for your chosen program is listed on the academy price sheet."
+      type: select_one
+      options:
+      - Paid online already
+      - Paying at the front desk
+      - Requesting a fee waiver
+      required: true
+    - id: 15
+      name: photo_media_consent
+      label: Photo and video consent
+      hint: "May we photograph or film your child during training for academy newsletters and social media?"
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 16
+      name: terms_acceptance
+      label: Academy terms and conditions
+      hint: "Covers the code of conduct, pickup policy, and liability waiver."
+      type: select_one
+      options:
+      - I have read and accept the terms
+      - I do not accept
+      required: true

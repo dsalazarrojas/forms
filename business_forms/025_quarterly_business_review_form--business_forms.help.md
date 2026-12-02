@@ -1,63 +1,40 @@
-# quarterly_business_review_form - Help Guide
+# Quarterly Business Review Form - Help Guide
+
 ## Purpose
-The quarterly business review form is used to collect information on a business's quarterly review process. This includes details on review date, client name, review topic, and other relevant information.
+
+The Quarterly Business Review Form records the outcome of a scheduled business review between your firm and a client, held once per quarter. It is filled out by the account lead or consultant who runs the review session. The form captures the review date and period, the topics discussed, the outcome, recommendations, agreed next steps, and the client's business and contact details so each session can be tracked and followed up.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Select the review date for the current quarter.
-2. Enter the client's name.
-3. Choose the review period from the available options.
-4. Select relevant review topics.
-5. Enter the review outcome.
-6. Provide review recommendations.
-7. Outline the next steps.
-8. Add any review comments.
-9. Enter the business lead's name.
-10. Enter the business email address.
-11. Provide the business address.
-12. Enter the contact name.
-13. Enter the contact phone number.
-14. Enter the contact email address.
-15. Choose the review frequency.
-16. Enter the assigned tool.
-17. Enter the form ID (if necessary).
-18. Enter the created by name.
-19. Enter the form category.
-20. Enter the form description.
-21. Enter the output file (if applicable).
-22. Choose the form status.
-23. Enter the form version.
+1. Enter the date of the review and the client's name.
+2. Select the quarter this review covers (Quarter 1 through Quarter 4).
+3. Select every topic covered in the session, such as Business Goals or Financial Performance.
+4. Summarize the outcome, your recommendations, and the agreed next steps.
+5. Add any additional comments about the session.
+6. Enter the client's business lead and contact details so the right people can follow up.
+7. Note the review frequency if it differs from the standard quarterly schedule.
 
 ## Field-by-Field Explanation
-- **Review Date** (`review_date`, `date`, **required: false**): This is the date for the current quarter's review. Please select the date when the review will take place.
-  - **Client Name** (`client_name`, `text`, **required: false**): This is the name of the client.
-  - **Review Period** (`review_period`, `select_one`, **required: false**): This is the period for the review, which can be Quarter 1, 2, 3, or 4.
-  - **Review Topic** (`review_topic`, `select_multiple`, **required: false**): Select one or more relevant topics for the review, such as Business Goals, Business Strategies, Client Feedback, or Goal Alignment.
-  - **Review Outcome** (`review_outcome`, `text`, **required: false**): This is the expected outcome of the review.
-  - **Review Recommendations** (`review_recommendations`, `text`, **required: false**): Provide any recommendations that can be implemented.
-  - **Review Next Steps** (`review_next_steps`, `text`, **required: false**): Outline the next steps for the review.
-  - **Review Comments** (`review_comments`, `note`, **required: false**): Add any comments about the review.
-  - **Business Lead** (`business_lead`, `text`, **required: false**): This is the name of the business lead or contact person.
-  - **Business Email** (`business_email`, `email`, **required: false**): Enter the business email address.
-  - **Business Address** (`business_address`, `text`, **required: false**): Enter the business address.
-  - **Contact Name** (`contact_name`, `text`, **required: false**): This is the contact person's name.
-  - **Contact Phone** (`contact_phone`, `text`, **required: false**): This is the contact phone number.
-  - **Contact Email** (`contact_email`, `email`, **required: false**): Enter the contact email address.
-  - **Review Frequency** (`review_frequency`, `text`, **required: false**): Choose the frequency of the review.
-  - **Assigned Tool** (`assigned_tool`, `text`, **required: false**): Enter the tool assigned for the review.
-  - **Form ID** (`form_id`, `number`, **required: false**): Enter the form ID.
-  - **Created By** (`created_by`, `text`, **required: false**): Enter the name of the person who created this form.
-  - **Form Category** (`form_category`, `text`, **required: false**): Enter the form category.
-  - **Form Description** (`form_description`, `text`, **required: false**): Enter a description of the form.
-  - **Output File** (`output_file`, `text`, **required: false**): Enter the output file (if applicable).
-  - **Form Status** (`form_status`, `select_one`, **required: false**): Choose the status of the form, which can be Active, Inactive, or Disabled.
-  - **Form Version** (`form_version`, `text`, **required: false**): Enter the form version.
 
-## Tips
-- Please ensure that you select the correct review date and period for the current quarter.
-- Double-check the review topics to ensure they are relevant to the review.
-- Enter the business lead's and contact person's name correctly.
-- Enter the correct business and contact email addresses.
-- Enter the correct business and contact phone numbers.
-- Double-check the form status to ensure it is Active, Inactive, or Disabled.
+* **Review Date** (required): The date this quarterly review is held.
+* **Client Name** (required): The company or person this review is for.
+* **Review Period** (required): The quarter this review covers.
+* **Review Topics** (required): Select every topic you covered, such as Business Goals, Client Feedback, or Financial Performance.
+* **Review Outcome** (optional): A short summary of what the review accomplished.
+* **Review Recommendations** (optional): Actions you recommended during the review.
+* **Review Next Steps** (optional): Agreed next steps and who owns them.
+* **Review Comments** (optional): Additional notes about the session.
+* **Business Lead** (optional): The primary business contact at the client.
+* **Business Email** (optional): Email address for the primary business contact.
+* **Business Address** (optional): The client's business address.
+* **Contact Name** (optional): The day-to-day contact, if different from the business lead.
+* **Contact Phone** (optional): Phone number for day-to-day contact.
+* **Contact Email** (optional): Email address for day-to-day contact.
+* **Review Frequency** (optional): How often these reviews take place, if different from quarterly.
+
+## Before Publishing
+
+- This form stores client contact and business details. Confirm your data-processing agreement with the client allows it and limit who can view submissions to the account team.
+- Recommendations and next steps recorded here may be shared back with the client, so avoid noting anything confidential that was not discussed in the session.
+- Check that the review topics and quarter options match how your practice runs reviews (for example, whether Quarter 4 also covers annual planning).
+- This form records a meeting outcome; it is not itself a binding agreement. Keep any scope or liability wording in your engagement contract current.

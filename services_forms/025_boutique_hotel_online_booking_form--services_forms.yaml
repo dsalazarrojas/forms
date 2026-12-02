@@ -194,7 +194,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, if available
-      - 'False'
+      - 'No'
       - Will arrive early
       required: false
     - id: 23
@@ -204,7 +204,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, if available
-      - 'False'
+      - 'No'
       required: false
     - id: 24
       name: transportation_needed
@@ -215,7 +215,7 @@ inputSchema:
       - Yes, airport pickup
       - Yes, airport dropoff
       - Yes, both
-      - 'False'
+      - 'No'
       required: false
     - id: 25
       name: package_preference
@@ -276,8 +276,8 @@ inputSchema:
       hint: Are you a member of our loyalty program
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Want to join
       required: true
     - id: 30

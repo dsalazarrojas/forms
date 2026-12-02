@@ -6,14 +6,14 @@ inputSchema:
     - id: 1
       name: intro
       label: Introduction
-      hint: null
+      hint: This short questionnaire asks which online marketing channels you use and which strategies deliver the best results for your organization. It takes about five minutes to complete.
       type: note
       options: []
       required: false
     - id: 2
       name: marketing_channels
-      label: Marketing channels
-      hint: null
+      label: Marketing Channels
+      hint: Select all the channels your organization currently uses for marketing.
       type: select_multiple
       options:
       - Digital
@@ -24,15 +24,20 @@ inputSchema:
       required: true
     - id: 3
       name: marketing_channels_frequency
-      label: How often do you use marketing channels?
-      hint: null
-      type: number
-      options: []
+      label: How Often Do You Use Marketing Channels?
+      hint: Choose the option that best describes how frequently your team runs marketing activities.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Occasionally
+      - Other
       required: true
     - id: 4
       name: marketing_channels_persuasion
-      label: What is the most persuasive marketing channel?
-      hint: null
+      label: What Is the Most Persuasive Marketing Channel?
+      hint: Choose the channel that most often convinces your customers or audience to take action.
       type: select_one
       options:
       - Digital
@@ -44,7 +49,7 @@ inputSchema:
     - id: 5
       name: roles
       label: Roles
-      hint: null
+      hint: Select the roles involved in planning or running marketing at your organization.
       type: select_multiple
       options:
       - Marketing
@@ -56,7 +61,7 @@ inputSchema:
     - id: 6
       name: industries
       label: Industries
-      hint: null
+      hint: Select the industries your organization operates in.
       type: select_multiple
       options:
       - Finance
@@ -67,15 +72,15 @@ inputSchema:
       required: true
     - id: 7
       name: challenges
-      label: What are some of the challenges you face using online marketing?
-      hint: null
+      label: What Challenges Do You Face Using Online Marketing?
+      hint: List any difficulties, such as limited budget, low engagement, or a small team.
       type: text
       options: []
       required: false
     - id: 8
       name: effectiveness
-      label: What's the most effective online marketing strategy?
-      hint: null
+      label: What Is the Most Effective Online Marketing Strategy?
+      hint: Choose the strategy that delivers the best results for your organization.
       type: select_one
       options:
       - Digital
@@ -86,8 +91,8 @@ inputSchema:
       required: true
     - id: 9
       name: comparison
-      label: How do you compare the effectiveness of online marketing strategies?
-      hint: null
-      type: note
+      label: How Do You Compare the Effectiveness of Online Marketing Strategies?
+      hint: Describe how you evaluate which strategies are working, for example by tracking sales, website traffic, or engagement.
+      type: text
       options: []
       required: false

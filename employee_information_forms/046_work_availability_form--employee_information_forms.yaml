@@ -1,72 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: work_availability_form
+    title: Employee Work Availability Form
     pages:
     - id: 1
-      name: work_availability_form_page_1
-      label: Work Availability Form
-      hint: null
+      name: employee_name
+      label: Employee name
+      hint: Your full name as it appears on the published work schedule
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: employee_name
-      label: Employee Name
-      hint: null
-      type: select_one
+      name: available_days
+      label: Days you can work
+      hint: Select every day of the week you are generally available for shifts
+      type: select_multiple
       options:
-      - Select an Option
-      - Select Another Option
-      required: false
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+      required: true
     - id: 3
       name: start_time
-      label: Start Time
-      hint: Select a start time
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: end_time
-      label: End Time
-      hint: Select an end time
+      label: Earliest start time
+      hint: The earliest time on an available day that you can begin a shift
       type: time
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: end_time
+      label: Latest end time
+      hint: The latest time on an available day that you can stay on shift
+      type: time
+      options: []
+      required: true
     - id: 5
-      name: work_availability_form_page_2
-      label: Work Availability Form
-      hint: null
+      name: available_from
+      label: Available from
+      hint: The first date this availability takes effect, such as the coming Monday
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: phone_number
+      label: Phone number
+      hint: Best number for scheduling calls or last-minute shift changes
       type: text
       options: []
       required: false
-    - id: 6
-      name: manager_name
-      label: Manager Name
-      hint: null
-      type: select_one
-      options:
-      - Select an Option
-      - Select Another Option
-      required: false
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: email
+      label: Email
+      hint: Address where you receive schedules and shift updates
+      type: email
       options: []
       required: false
     - id: 8
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: manager_name
+      label: Manager name
+      hint: The supervisor who maintains your schedule, if you know it
       type: text
       options: []
       required: false
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: notes
+      label: Notes
+      hint: Anything else affecting when you can work, like classes, a second job, or transportation limits
+      type: text
       options: []
       required: false

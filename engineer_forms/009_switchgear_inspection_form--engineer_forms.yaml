@@ -12,146 +12,94 @@
 inputSchema:
   type: object
   properties:
-    title: switchgear_inspection_form
+    title: Switchgear Inspection Report
     pages:
     - id: 1
-      name: switchgear_item_page
-      label: What is the name of the switchgear item?
-      hint: null
+      name: switchgear_item_id
+      label: Switchgear Unit Name or ID
+      hint: The equipment name or asset tag printed on the switchgear panel being inspected (for example "SWGR-A1").
       type: text
       options: []
       required: true
     - id: 2
-      name: switchgear_location_page
-      label: Where was the switchgear item inspected?
-      hint: null
+      name: facility_location
+      label: Facility and Panel Location
+      hint: Building, room, or electrical room where the unit is installed, so follow-up work can find it.
       type: text
       options: []
       required: true
     - id: 3
-      name: switchgear_condition_page
-      label: What was the condition of the switchgear item during inspection?
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person who performed this inspection.
       type: text
       options: []
       required: true
     - id: 4
-      name: switchgear_inspection_type_page
-      label: What type of inspection was performed on the switchgear item?
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: The date the inspection was carried out.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: inspection_type
+      label: Inspection Type
+      hint: Choose the kind of inspection performed during this visit.
       type: select_one
       options:
       - Visual Inspection
       - Mechanical Inspection
-      - Functional Inspection
+      - Functional Test
+      - Thermal (Infrared) Scan
       required: true
-    - id: 5
-      name: switchgear_result_page
-      label: What was the result of the inspection?
-      hint: null
+    - id: 6
+      name: overall_condition
+      label: Overall Condition
+      hint: Your assessment of the equipment based on what you observed.
+      type: select_one
+      options:
+      - Good - No defects found
+      - Fair - Minor wear, monitor at next inspection
+      - Poor - Deterioration noted, repair soon
+      - Defective - Do not operate until repaired
+      required: true
+    - id: 7
+      name: findings
+      label: Findings and Observations
+      hint: Describe what you saw, heard, or measured - discoloration, arcing traces, loose terminations, corrosion, unusual noise, recent nuisance tripping.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: inspection_result
+      label: Inspection Result
+      hint: The overall outcome of this inspection.
       type: select_one
       options:
       - Pass
       - Fail
-      - Pending
-      required: true
-    - id: 6
-      name: switchgear_status_page
-      label: What is the status of the inspection?
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Rejected
-      - Pending
-      required: true
-    - id: 7
-      name: switchgear_recommendation_action_page
-      label: What is the recommended action for the switchgear item?
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: switchgear_recommendation_date_page
-      label: What is the date of the inspection recommendation?
-      hint: null
-      type: date
-      options: []
+      - Needs Repair
+      - Pending Re-inspection
       required: true
     - id: 9
-      name: switchgear_recommendation_time_page
-      label: What is the time of the inspection recommendation?
-      hint: null
-      type: time
+      name: recommended_action
+      label: Recommended Action
+      hint: What should happen next - for example tighten terminations, schedule an infrared re-scan, replace a breaker, or remove from service.
+      type: text
       options: []
       required: true
     - id: 10
-      name: switchgear_recommendation_note_page
-      label: Is there a note for the inspection recommendation?
-      hint: null
-      type: note
+      name: followup_due_date
+      label: Follow-Up Due Date
+      hint: Target date for completing the recommended action, if one applies.
+      type: date
       options: []
       required: false
     - id: 11
-      name: switchgear_recommendation_comments_page
-      label: Are there any comments for the inspection recommendation?
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else maintenance staff should know - parts needed, lockout/tagout applied, photos filed separately.
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: switchgear_recommendation_status_page
-      label: What is the status of the inspection recommendation?
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Rejected
-      - Pending
-      required: true
-    - id: 13
-      name: switchgear_recommendation_comments_page_2
-      label: Switchgear Recommendation Comments Page 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: switchgear_recommendation_comments_text_page
-      label: Switchgear Recommendation Comments Text Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: switchgear_result_page_2
-      label: What is the result of the inspection?
-      hint: null
-      type: select_one
-      options:
-      - Pass
-      - Fail
-      - Pending
-      required: true
-    - id: 16
-      name: switchgear_recommendation_date_page_2
-      label: Switchgear Recommendation Date Page 2
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: switchgear_recommendation_time_page_2
-      label: Switchgear Recommendation Time Page 2
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 18
-      name: switchgear_recommendation_note_page_2
-      label: Switchgear Recommendation Note Page 2
-      hint: null
-      type: note
       options: []
       required: false

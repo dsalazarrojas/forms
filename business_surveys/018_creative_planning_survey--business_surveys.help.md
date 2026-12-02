@@ -1,26 +1,36 @@
-# Creative Planning Survey - Help Guide
+This guide explains the Creative Planning Survey and how to fill it out.
+
 ## Purpose
-The Creative Planning Survey is a form used to collect and organize information about creative projects. It helps to identify key details such as title, category, description, and assigned tool. This form is used to create a comprehensive understanding of a project's scope and requirements.
+The Creative Planning Survey collects the key details of a creative project so the team can plan scope, resources, and timelines before work begins. It is used by project managers and team leads to gather the project title, category, description, budget, tools, deliverables, target audience, and completion date. The answers give everyone a shared understanding of what the project must deliver and how it will be done.
 
 ## How To Complete This Form
-To complete the Creative Planning Survey, follow these steps:
-
-1. Enter the **Title** of the project in the "Title" field. This is the main heading of the project.
-2. Select the **Category** of the project in the "Category" field. This field is used to classify the project for easy filtering and searching.
-3. Provide a brief **Description** of the project in the "Description" field. This is a short summary of the project's goals and objectives.
-4. Enter a list of **Form IDs** (if applicable) in the "Form IDs" field. This field is used to identify associated forms or projects.
-5. Select the **Assigned Tool** used for the project in the "Assigned Tool" field. This field is used to identify the tool or software used to manage or execute the project.
-6. Enter a file name in the "Output File" field for the project's output file.
-7. Provide an optional **Description** of the project in the "Description" field. This is an additional, more detailed explanation of the project.
-8. Select a **Category** for the project (if not already selected). This field is used to further classify the project.
+1. Enter a clear, descriptive name for the project in the "Project Title" field.
+2. Describe the type of creative work in the "Project Category" field, such as Brand Design, Content Writing, or Video Production.
+3. Summarize the project's goals in the "Project Description" field.
+4. Enter the estimated budget in USD in the "Estimated Budget" field, if known.
+5. List the tools or software the team plans to use in the "Tools or Software" field.
+6. Describe the final outputs in the "Deliverables" field.
+7. Describe who the project is for in the "Target Audience" field.
+8. Enter the target completion date in the "Target Completion Date" field in YYYY-MM-DD format.
+9. Add any other details in the "Additional Notes" field.
 
 ## Field-by-Field Explanation
-* **Title (Text, Required)**: Enter a brief title for the project.
-* **Category (Text, Optional)**: Select a category for the project to make it easier to find and filter.
-* **Description (Text, Optional)**: Enter a short description of the project.
-* **Form IDs (Number, Optional)**: Enter any associated form IDs (if applicable).
-* **Assigned Tool (Text, Optional)**: Select the tool or software used for the project.
-* **Output File (Text, Optional)**: Enter a file name for the project's output.
-* **Description (Text, Optional)**: Enter a more detailed description of the project.
-* **Category (Text, Optional)**: Select a category for the project.
-* **Notes (Note, Optional)**: Enter any notes or additional information about the project.
+- **Project Title (text, required)**: A clear, descriptive name for the project.
+- **Project Category (text)**: The type of creative work the project involves.
+- **Project Description (text)**: A short summary of the project's goals and objectives.
+- **Estimated Budget (number)**: The estimated cost of the project in USD, when known.
+- **Tools or Software (text)**: The tools, software, or services the team plans to use.
+- **Deliverables (text)**: The final outputs the project should produce.
+- **Target Audience (text)**: Who the project is meant for.
+- **Target Completion Date (date)**: When the project should be finished.
+- **Additional Notes (note)**: Any other details, references, or constraints.
+
+## Tips
+- Be specific in the title and description so the team can tell projects apart.
+- Include an estimate in the budget field even if it is rough; it helps with resource planning.
+- Only fill in the fields that apply to your project.
+
+## Before publishing
+- Review the published survey to confirm the field list matches the creative planning process your team actually uses before sharing it.
+- Keep the budget field optional if budgets are decided later in the planning cycle.
+- If the survey will be shared outside the team, remove any internal project names or references before publishing.

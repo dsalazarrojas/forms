@@ -1,32 +1,41 @@
 inputSchema:
   type: object
   properties:
-    title: find_your_perfect_book_match_quiz
+    title: Find Your Perfect Book Match Quiz
     pages:
     - id: 1
       name: first_question
-      label: What is your favorite color?
-      hint: null
+      label: Pick the Palette You Gravitate Toward
+      hint: Go with your gut — the colors you reach for say a lot about the worlds you enjoy.
       type: select_one
       options:
       - Red
       - Green
       - Blue
+      - Earth tones
+      - Pastels
+      - Dark and moody
+      - Bright and bold
       required: false
     - id: 2
       name: second_question
-      label: What is your favorite animal?
-      hint: null
+      label: Choose Your Spirit Animal
+      hint: No wrong answers. This one feeds the fun side of your match.
       type: select_one
       options:
       - Cat
       - Dog
       - Bird
+      - Horse
+      - Wolf
+      - Fox
+      - Owl
+      - Something reptilian
       required: false
     - id: 3
       name: third_question
-      label: What is your favorite book genre?
-      hint: null
+      label: Which Genres Pull You In?
+      hint: Check every genre you actually finish, not just the ones you wish you read.
       type: select_multiple
       options:
       - Science fiction
@@ -35,191 +44,192 @@ inputSchema:
       - Mystery
       - Thriller
       - Horror
-      required: false
+      - Historical fiction
+      - Young adult
+      - Non-fiction
+      required: true
     - id: 4
       name: fourth_question
-      label: How long do you like to read per session?
-      hint: null
+      label: Name a Book You Couldn't Put Down
+      hint: Title and author if you remember them. The closest thing there is to a fingerprint for your taste.
       type: text
       options: []
       required: false
     - id: 5
       name: fifth_question
-      label: How many books do you read per month?
-      hint: null
+      label: Books You Finish in a Typical Month
+      hint: Whole numbers, and zero is a perfectly good answer.
       type: number
       options: []
       required: false
     - id: 6
       name: sixth_question
-      label: How often do you like to read?
-      hint: null
+      label: How Often Do You Read?
+      hint: Pick the rhythm that fits most weeks of your life right now.
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Rarely
+      - Every day
+      - Most days
+      - A few times a month
+      - Occasionally
+      - Rarely, but I want to change that
       required: false
     - id: 7
       name: seventh_question
-      label: What do you like to read most?
-      hint: null
+      label: What Keeps You Turning Pages?
+      hint: Select up to three. This shapes whether your matches lean plot-driven or character-driven.
       type: select_multiple
       options:
-      - Fiction
-      - Non-Fiction
-      - Non-Fiction/Non-Fiction
+      - Complex characters
+      - Twisty plots
+      - Rich world-building
+      - Beautiful prose
+      - Learning something new
+      - An emotional gut-punch
       required: false
     - id: 8
       name: eighth_question
-      label: What is your reading speed?
-      hint: null
+      label: Your Reading Speed
+      hint: Be honest — pacing matters when matching doorstopper novels.
       type: select_one
       options:
-      - Slow
-      - Medium
+      - Slow and savoring
+      - Steady
       - Fast
+      - Varies wildly by mood
       required: false
     - id: 9
       name: ninth_question
-      label: What do you like to read most often?
-      hint: null
+      label: Format You Reach For Most
+      hint: The format you default to when given the choice.
       type: select_one
       options:
       - Ebooks
       - Paperback
       - Hardback
+      - Audiobooks
       required: false
     - id: 10
       name: tenth_question
-      label: What do you read on?
-      hint: null
+      label: Where Do You Do Most of Your Reading?
+      hint: Your setting influences book length and chapter structure we will suggest.
       type: select_one
       options:
-      - Phone
-      - Tablet
-      - Computer
-      - Ereader
+      - In bed
+      - While commuting
+      - Cafes and public places
+      - At a desk
+      - Anywhere quiet
       required: false
     - id: 11
       name: eleventh_question
-      label: What time of the day do you usually read?
-      hint: null
+      label: Usual Reading Time
+      hint: Roughly when your reading sessions usually start — morning coffee, lunch break, or late night.
       type: time
       options: []
       required: false
     - id: 12
       name: twelfth_question
-      label: On average, how much time do you spend reading each day?
-      hint: null
+      label: Minutes You Typically Read Per Day
+      hint: A rough average across a normal week.
       type: number
       options: []
       required: false
     - id: 13
       name: thirteenth_question
-      label: What do you do after finishing a book?
-      hint: null
+      label: What Happens When You Finish a Book?
+      hint: Pick the ending ritual closest to yours.
       type: select_one
       options:
-      - Recommend to others
-      - Leave a review
-      - Donate
-      - Give away
-      - Discard
+      - Recommend it to everyone I know
+      - Leave an online review
+      - Pass it on or donate it
+      - Start the next book immediately
+      - Sit with it for days
       required: false
     - id: 14
       name: fourteenth_question
-      label: What do you do when you get to a new page?
-      hint: null
+      label: How Do You Choose Your Next Book?
+      hint: Select all the ways you discover what to read next.
       type: select_multiple
       options:
-      - Turn the page
-      - Read the next chapter
-      - Skip to the end
-      - Read the back cover
+      - Covers and titles
+      - Reviews and ratings
+      - BookTok or Bookstagram
+      - Bestseller lists
+      - Friends' recommendations
+      - Browsing library shelves
+      - Book club picks
       required: false
     - id: 15
       name: fifteenth_question
-      label: What do you do after finishing a series?
-      hint: null
+      label: After Finishing a Series, You...
+      hint: How series endings leave you shapes our sequels-versus-standalone suggestions.
       type: select_one
       options:
-      - Start a new series
-      - Read a related book
-      - Take a break
+      - Start a new series immediately
+      - Read something short as a palate cleanser
+      - Reread old favorites
+      - Take a break from reading altogether
       required: false
     - id: 16
       name: sixteenth_question
-      label: How much money do you have to spend?
-      hint: null
+      label: Books Waiting on Your To-Be-Read Pile
+      hint: A ballpark count. A towering pile is nothing to be ashamed of here.
       type: number
       options: []
       required: false
     - id: 17
       name: seventeenth_question
-      label: On what device do you prefer to read?
-      hint: null
+      label: Preferred Reading Device
+      hint: If you read on paper, choose the last option — it counts too.
       type: select_one
       options:
       - Ereader
       - Phone
       - Tablet
-      - Computer
+      - Laptop or computer
+      - Paper books win every time
       required: false
     - id: 18
       name: eighteenth_question
-      label: How do you get your books?
-      hint: null
+      label: How Do You Get Your Books?
+      hint: Select every channel you use regularly.
       type: select_multiple
       options:
-      - Buy
-      - Borrow
-      - Download
-      - Free
+      - Buy new
+      - Buy used
+      - Public library
+      - Library apps like Libby
+      - Subscription service
+      - Free ebook promotions
       required: false
     - id: 19
       name: nineteenth_question
-      label: What do you read most often?
-      hint: null
+      label: Fiction or Non-Fiction?
+      hint: Your overall split across a year of reading.
       type: select_one
       options:
-      - Fiction
-      - Non-Fiction
-      - Non-Fiction/Non-Fiction
+      - Mostly fiction
+      - Mostly non-fiction
+      - About half and half
+      - Whatever the mood demands
       required: false
-    - id: 20
-      name: twentieth_question
-      label: What time do you prefer to read?
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: twenty_first_question
-      label: On average, how much do you spend?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: twenty_second_question
-      label: Do you get any discounts?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 23
       name: twenty_third_question
-      label: What is your average reading time?
-      hint: null
-      type: select_multiple
+      label: Standalones or Series?
+      hint: Some readers want closure in one volume; others want to move in for ten books.
+      type: select_one
       options:
-      - Less than 15 minutes
-      - 15-30 minutes
-      - 30-60 minutes
-      - More than 60 minutes
+      - Standalones only
+      - Series when I love the world
+      - Either works
+      - Depends entirely on my mood
+      required: false
+    - id: 24
+      name: result_email
+      label: Email for Your Book Matches
+      hint: Optional. We will send your personalized match list to this address and use it for nothing else.
+      type: email
+      options: []
       required: false

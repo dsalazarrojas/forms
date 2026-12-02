@@ -1,27 +1,28 @@
-# fire_safety_plan_validation_form - Help Guide
+# Fire Safety Plan Validation Form - Help Guide
+
 ## Purpose
-The fire safety plan validation form is used to validate and review the fire safety plan. This form ensures that the fire safety plan is being followed and reviewed regularly.
+This form records a periodic review of a building's fire safety plan by a designated reviewer. It is used by facility managers, safety officers, or fire marshals to document which version of the plan was checked, whether contacts and evacuation routes are current, and what corrective actions are required. The completed form creates an auditable validation record for internal follow-up.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill in all the required fields. The required fields are marked as **required** and are necessary to complete the form accurately.
-2. Select all the options that apply from the select options fields.
-3. Review the form carefully before submission.
+Enter the site name and the version of the plan you are reviewing, along with your name and the validation date. Work through the verification items — emergency contacts, evacuation routes, and equipment — and note any findings. Select the overall outcome and set a next review date so updates do not lapse.
 
 ## Field-by-Field Explanation
-* **General Information** (`1`, `text`, required/optional): This field is where you can input any general information related to the fire safety plan.
-* **fire_safety_plan** (`2`, `text`, required/optional): This field is where you can input the fire safety plan details.
-* **emergency_contact** (`3`, `select_multiple`, required/optional): This field is where you can select all the emergency contacts that apply.
-* **emergency_contact_information** (`4`, `text`, required/optional): This field is where you can input the emergency contact information.
-* **fire_safety_plan_implementation** (`5`, `select_one`, required/optional): This field is where you can select whether the fire safety plan is implemented.
-* **review_and_update** (`6`, `note`, required/optional): This field is a note field for review and update of the fire safety plan.
-* **submission_review** (`7`, `select_multiple`, required/optional): This field is where you can select all the submissions that apply for review.
-* **submit_and_review** (`8`, `select_one`, required/optional): This field is where you can select whether to submit and review the fire safety plan.
-* **submit_and_review_date** (`9`, `date`, required/optional): This field is where you can input the date for submit and review.
-* **submit_and_review_time** (`10`, `time`, required/optional): This field is where you can input the time for submit and review.
+* **Site or Building Name** (`site_name`, text, required): Facility and address the plan covers.
+* **Validated By** (`validator_name`, text, required): Reviewer’s full name.
+* **Role or Title** (`validator_role`, text, optional): Reviewer’s function.
+* **Validation Date** (`validation_date`, date, required): When the check was performed.
+* **Fire Safety Plan Version Reviewed** (`fire_safety_plan_version`, text, required): Title or version identifier.
+* **Emergency Contacts Verified** (`emergency_contacts_verified`, select_one, required): Whether contacts are current or need update.
+* **Emergency Contact Details** (`emergency_contact_details`, text, optional): Key contacts and coordinators.
+* **Evacuation Routes and Exits Reviewed** (`evacuation_routes_reviewed`, select_one, required): Result of the route check.
+* **Fire Equipment Checked** (`fire_equipment_checked`, select_multiple, optional): Items verified — extinguishers, alarms, sprinklers, lighting, signage.
+* **Findings and Required Actions** (`findings`, text, required): Deficiencies or "None."
+* **Validation Outcome** (`validation_outcome`, select_one, required): Approved, approved with corrections, or not approved.
+* **Next Review Date** (`next_review_date`, date, optional): Scheduled re-review.
+
+## Before publishing
+This form is an internal review record — it does not certify compliance with fire codes, OSHA rules, or local fire marshal requirements, and completing it does not make a plan legally sufficient. Validation must be performed by someone qualified under your jurisdiction, and any deficiencies should be routed to a licensed professional or authority for remediation. Tailor the site, equipment, and outcome options to your facility type, and store records according to your retention policy. Do not add language that implies regulatory approval.
 
 ## Tips
-* Please ensure that all the required fields are filled in accurately.
-* Please review the form carefully before submission.
-* If you have any doubts or concerns, please contact the relevant authorities for guidance.
+* Attach or link the full fire safety plan document separately — this form summarizes the review, it does not replace the plan itself.
+* If the outcome is "Not Approved," create a follow-up task with the next review date before closing the record.

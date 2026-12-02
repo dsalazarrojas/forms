@@ -16,64 +16,88 @@ inputSchema:
     pages:
     - id: 1
       name: patient_name
-      label: Patient Name
-      hint: null
+      label: Patient name
+      hint: Name of the pet being discharged
       type: text
       options: []
       required: true
     - id: 2
+      name: patient_species
+      label: Species
+      hint: Species of the patient
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Other
+      required: true
+    - id: 3
       name: owner_name
-      label: Owner Name
-      hint: null
+      label: Owner name
+      hint: Full name of the pet owner
       type: text
       options: []
       required: true
-    - id: 3
-      name: owner_phone
-      label: Owner Phone
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 4
-      name: discharge_date
-      label: Discharge Date
-      hint: null
-      type: date
+      name: owner_phone
+      label: Owner phone number
+      hint: Best number to reach the owner with aftercare questions
+      type: text
       options: []
       required: true
     - id: 5
+      name: discharge_date
+      label: Discharge date
+      hint: Date the pet is being released
+      type: date
+      options: []
+      required: true
+    - id: 6
       name: veterinary_name
-      label: Veterinary Name
-      hint: null
+      label: Veterinarian in charge
+      hint: Name of the veterinarian authorising the discharge
       type: text
       options: []
-      required: false
-    - id: 6
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: discharge_comments
-      label: Discharge Comments
-      hint: null
+      name: discharge_reason
+      label: Reason for discharge
+      hint: Whether treatment is complete or the pet is being transferred to another facility
       type: text
       options: []
       required: false
     - id: 8
-      name: veterinary_signature
-      label: Veterinary Signature
-      hint: null
+      name: aftercare_instructions
+      label: Aftercare instructions
+      hint: Medication, feeding, activity limits, and follow-up instructions from the veterinarian
       type: text
       options: []
       required: true
     - id: 9
+      name: follow_up_date
+      label: Follow-up appointment
+      hint: Date of the next appointment, if one is scheduled
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: discharge_comments
+      label: Additional discharge notes
+      hint: Any other instructions for the owner
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: veterinary_signature
+      label: Veterinarian signature
+      hint: Name or signature of the veterinarian confirming the discharge
+      type: text
+      options: []
+      required: true
+    - id: 12
       name: owner_signature
-      label: Owner Signature
-      hint: null
+      label: Owner signature
+      hint: Signature acknowledging the pet has been released and the instructions received
       type: text
       options: []
       required: true

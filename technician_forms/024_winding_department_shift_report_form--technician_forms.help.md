@@ -1,42 +1,24 @@
-# Winding Department Shift Report Form - Help Guide
-
 ## Purpose
-The Winding Department Shift Report Form is used to report the status of the winding department's machines and operations. This form helps technicians and shift leaders keep track of key information such as start and end times, machine status, and notable notes.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This shift report records the status and output of machines in the winding department at the end of a technician's shift. Winding department technicians and shift leaders use it to hand off accurate information to the next shift, including machine status, reasons for downtime, production notes, and any issues or safety concerns. It collects the technician's details, the shift times, the machine covered, and the technician's confirmation of the report.
 
-1. Fill out the form in its entirety, including all required fields.
-2. Ensure that you are authorized to fill out this form.
-3. Enter your technician ID and name in the respective fields.
-4. Select the correct winding department and shift leader from the options.
-5. Choose the correct machine status for each machine.
-6. Enter any notable notes or comments in the notes fields.
-7. Sign and date the form, if applicable.
+## How to fill out this form
 
-## Field-by-Field Explanation
+- **Technician Name** — Enter your name as the technician completing this report.
+- **Technician ID** — Enter your employee ID as it appears on your badge.
+- **Report Date** — Enter the date of the shift being reported.
+- **Shift Start Time / Shift End Time** — Enter the times your shift started and ended.
+- **Machine Name** — Enter the name or number of the machine covered by this report.
+- **Machine Identifier** — Optional. Enter the machine serial number or asset ID.
+- **Machine Status** — Select the status of the machine during your shift.
+- **Reason for Status** — Optional. If the machine was offline or under maintenance, explain why.
+- **Production Notes** — Optional. Note output, batches, or quality observations for this shift.
+- **Issues Reported** — Optional. List any problems, faults, or follow-up items you noticed.
+- **Safety Incidents or Concerns** — Optional. Note any safety incidents or hazards observed during the shift.
+- **Shift Leader Name** — Optional. Enter the name of the shift leader on duty.
+- **Technician Signature** — Type your full name to confirm the information in this report is accurate.
+- **Shift Leader Review** — Optional. Type your name if you reviewed and accepted this report.
 
-* **Start Time**: Enter the start time of your shift. This field is required.
-* **End Time**: Enter the end time of your shift. This field is required.
-* **Shift Start Time**: Enter the start time of the shift. This field is required.
-* **Shift End Time**: Enter the end time of the shift. This field is required.
-* **Break Start Time**: Enter the start time of your break. This field is not required.
-* **Break End Time**: Enter the end time of your break. This field is not required.
-* **Machine Name**: Enter the name of the machine. This field is not required.
-* **Machine Identifier**: Enter an identifier for the machine, such as its serial number. This field is not required.
-* **Technician Name**: Enter your name as a technician. This field is required.
-* **Technician ID**: Enter your employee ID as a technician. This field is required.
-* **Winding Department**: Select the correct winding department from the options. This field is required.
-* **Shift Leader Name**: Enter the name of the shift leader. This field is not required.
-* **Shift Leader ID**: Enter the ID of the shift leader. This field is not required.
-* **Shift Leader**: Enter any additional notes for the shift leader. This field is not required.
-* **Machine Status**: Select the current status of each machine from the options. This field is required.
-* **Machine Status**: Enter any additional notes for the machine status. This field is not required.
-* **Reason**: Enter any reason for the machine status. This field is not required.
-* **Notes**: Enter any additional comments or notes. This field is not required.
-* **Technician Signature**: Sign and date the form, if applicable.
-* **Technician Notes**: Enter any additional comments for the technician. This field is not required.
-* **Shift Leader Signature**: Sign and date the form, if applicable.
-* **Shift Leader Notes**: Enter any additional comments for the shift leader. This field is not required.
-* **Date**: Enter the date of the shift. This field is required.
-* **Time**: Enter the time of the shift. This field is required.
+## Before publishing
+
+This report is an internal shift record, not a substitute for your facility's formal incident or safety reporting process — tell technicians that any safety incident must still be reported through the official channel. Before publishing, confirm with supervisors which machine names and statuses are used on the floor, and how long shift reports should be retained. Reconcile the reports regularly with the department's production records.

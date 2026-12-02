@@ -4,222 +4,125 @@ inputSchema:
     title: Social Justice Metrics Survey
     pages:
     - id: 1
-      name: awareness_of_equity
-      label: Awareness of Equity
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: experiences_of_equity
-      label: Experiences of Equity
-      hint: null
+      name: respondent_role
+      label: Respondent Role
+      hint: Select the role that best describes you
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: perceptions_of_equity
-      label: Perceptions of Equity
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
+      - Employee
+      - Manager or supervisor
+      - Student
+      - Community member
+      - Other
+      required: true
+    - id: 2
+      name: respondent_email
+      label: Contact Email
+      hint: Optional email if you would like to be contacted about the results
       type: email
       options: []
       required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+    - id: 3
+      name: response_date
+      label: Response Date
+      hint: Date you are completing this survey
+      type: date
       options: []
-      required: false
-    - id: 9
-      name: awareness_of_inclusion
+      required: true
+    - id: 4
+      name: awareness_equity
+      label: Awareness of Equity
+      hint: How aware are you of the equity issues in your organization or community?
+      type: select_one
+      options:
+      - Not aware
+      - Slightly aware
+      - Somewhat aware
+      - Very aware
+      required: true
+    - id: 5
+      name: experiences_equity
+      label: Experiences of Equity
+      hint: Overall, how fairly do you feel people are treated here?
+      type: select_one
+      options:
+      - Very unfairly
+      - Somewhat unfairly
+      - Neither fairly nor unfairly
+      - Somewhat fairly
+      - Very fairly
+      required: true
+    - id: 6
+      name: perceptions_equity
+      label: Perceptions of Equity
+      hint: Do you believe opportunities are distributed equitably here?
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
+    - id: 7
+      name: awareness_inclusion
       label: Awareness of Inclusion
-      hint: null
+      hint: How aware are you of the inclusion issues in your organization or community?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: experiences_of_inclusion
+      - Not aware
+      - Slightly aware
+      - Somewhat aware
+      - Very aware
+      required: true
+    - id: 8
+      name: experiences_inclusion
       label: Experiences of Inclusion
-      hint: null
+      hint: How included do you feel as part of your team or community?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: perceptions_of_inclusion
+      - Very excluded
+      - Somewhat excluded
+      - Neutral
+      - Somewhat included
+      - Very included
+      required: true
+    - id: 9
+      name: perceptions_inclusion
       label: Perceptions of Inclusion
-      hint: null
+      hint: Do you feel that different voices are listened to here?
+      type: select_one
+      options:
+      - Strongly disagree
+      - Disagree
+      - Neutral
+      - Agree
+      - Strongly agree
+      required: true
+    - id: 10
+      name: observed_barriers
+      label: Observed Barriers
+      hint: What barriers to equity or inclusion have you observed? Select all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Unequal access to opportunities
+      - Biased decision-making
+      - Lack of representation
+      - Harassment or exclusion
+      - Few or no barriers
+      - None of these
+      required: true
+    - id: 11
+      name: improvement_suggestions
+      label: Improvement Suggestions
+      hint: What actions would most improve equity and inclusion here?
+      type: text
+      options: []
       required: false
     - id: 12
-      name: metric_awareness
-      label: Metric Awareness
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other feedback you want to share
       type: text
       options: []
-      required: false
-    - id: 13
-      name: metric_experiences
-      label: Metric Experiences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: metric_inclusion
-      label: Metric Inclusion
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: metric_equity
-      label: Metric Equity
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
-      name: metric_inclusion_impact
-      label: Metric Inclusion Impact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: metric_equity_impact
-      label: Metric Equity Impact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: metric_inclusion_actions
-      label: Metric Inclusion Actions
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: metric_equity_actions
-      label: Metric Equity Actions
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: metric_inclusion_strategies
-      label: Metric Inclusion Strategies
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: metric_equity_strategies
-      label: Metric Equity Strategies
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: metric_actions
-      label: Metric Actions
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: metric_equity_impact
-      label: Metric Equity Impact
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: metric_inclusion_impact
-      label: Metric Inclusion Impact
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: metric_inclusion_level
-      label: Metric Inclusion Level
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

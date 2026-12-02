@@ -1,180 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: hub_city_showcase
+    title: Hub City Showcase Registration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: The participant's given name as it should appear on rosters.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: The participant's family name as it should appear on rosters.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send your confirmation, schedule, and check-in details.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A mobile number we can reach on showcase day if plans change.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: role
+      label: Attending As
+      hint: Choose the role that best describes you at the showcase.
+      type: select_one
+      options:
+      - Player
+      - Coach
+      - Team manager or staff
+      - Free agent (no team yet)
+      required: true
     - id: 6
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: team_name
+      label: Team Name
+      hint: Leave blank if you are attending as a free agent without a team.
+      type: text
       options: []
       required: false
     - id: 7
-      name: note
-      label: Notes
-      hint: null
-      type: note
+      name: age
+      label: Age
+      hint: Age as of the showcase date; brackets are grouped by this.
+      type: number
       options: []
-      required: false
-    - id: 8
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - Chat Jimmy
-      - Chat John
-      - Chat Jane
       required: true
-    - id: 9
-      name: team_name
-      label: Team Name
-      hint: null
+    - id: 8
+      name: position
+      label: Primary Position
+      hint: Your main position, e.g. point guard, striker, or pitcher.
       type: text
       options: []
       required: false
+    - id: 9
+      name: showcase_date
+      label: Showcase Date
+      hint: Which day of the event you are registering for.
+      type: date
+      options: []
+      required: true
     - id: 10
-      name: player_name
-      label: Player Name
-      hint: null
-      type: text
+      name: arrival_time
+      label: Expected Arrival Time
+      hint: Approximate check-in time so we can stagger registration lines.
+      type: time
       options: []
       required: false
     - id: 11
-      name: age
-      label: Age
-      hint: null
-      type: number
+      name: address
+      label: Street Address
+      hint: Mailing address for follow-up materials; optional.
+      type: text
       options: []
       required: false
     - id: 12
-      name: address
-      label: Address
-      hint: null
+      name: city
+      label: City
+      hint: City of the address above.
       type: text
       options: []
       required: false
     - id: 13
-      name: city
-      label: City
-      hint: null
+      name: state
+      label: State or Province
+      hint: State, province, or region of the address above.
       type: text
       options: []
       required: false
     - id: 14
-      name: state
-      label: State
-      hint: null
+      name: zip
+      label: Postal Code
+      hint: ZIP or postal code of the address above.
       type: text
       options: []
       required: false
     - id: 15
-      name: zip
-      label: Zip
-      hint: null
-      type: number
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone we can call immediately if the participant is injured.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: role
-      label: Role
-      hint: null
-      type: select_multiple
-      options:
-      - Coach
-      - Player
-      - Staff
-      - Manager
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A number answered during showcase hours.
+      type: text
+      options: []
       required: true
     - id: 17
-      name: position
-      label: Position
-      hint: null
+      name: emergency_contact_relation
+      label: Relationship to Participant
+      hint: e.g. parent, spouse, guardian, or friend.
       type: text
       options: []
       required: false
     - id: 18
-      name: team_position
-      label: Team Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: player_position
-      label: Player Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_contact_relation
-      label: Emergency Contact Relation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: emergency_contact_email
       label: Emergency Contact Email
-      hint: null
+      hint: Optional second way to reach your emergency contact.
       type: email
       options: []
       required: false
+    - id: 19
+      name: notes
+      label: Health and Accommodation Notes
+      hint: Injuries, allergies, or accommodations event staff should know about. Leave blank if none.
+      type: note
+      options: []
+      required: false
+    - id: 20
+      name: waiver_acknowledgment
+      label: Waiver Acknowledgment
+      hint: Confirm how you are handling the event waiver and media policy.
+      type: select_one
+      options:
+      - I agree to the participant waiver and photo/video policy
+      - I will sign a paper waiver at check-in
+      required: true

@@ -1,93 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: operations_workflow_review_request_form
+    title: Operations Workflow Review Request Form
     pages:
     - id: 1
-      name: workflow_id
-      label: Workflow ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 3
-      name: reasons
-      label: Reasons
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: requester_email
+      label: Requester Email
+      hint: We will send status updates to this address.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department or Business Unit
+      hint: e.g., Fulfillment, Finance, Customer Support.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: priority_level
-      label: Priority level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: false
+      name: workflow_name
+      label: Workflow Name
+      hint: Name of the workflow you want reviewed, e.g., Order-to-Cash.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: attachments
-      label: Attachments
-      hint: null
-      type: note
+      name: workflow_id
+      label: Workflow ID or Reference Number
+      hint: Enter the ID from your process documentation, if known.
+      type: text
       options: []
       required: false
     - id: 6
-      name: attachment_description
-      label: Attachment description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: review_type
+      label: Type of Review Requested
+      hint: Choose the focus of this review.
+      type: select_one
+      options:
+      - Process Efficiency and Bottlenecks
+      - Compliance and Controls
+      - Cost and Resource Optimization
+      - Quality and Error Reduction
+      - Systems and Automation Opportunity
+      - Other
+      required: true
     - id: 7
-      name: file
-      label: File
-      hint: null
+      name: current_status
+      label: Current Workflow Status
+      hint: Select the current state of the workflow.
+      type: select_one
+      options:
+      - Active and In Use
+      - Pilot or Partial Rollout
+      - Paused
+      - Under Revision
+      - Retired / To Be Replaced
+      required: true
+    - id: 8
+      name: priority_level
+      label: Priority Level
+      hint: Choose the urgency for this review.
+      type: select_one
+      options:
+      - Low — Next Planning Cycle
+      - Medium — Within 30 Days
+      - High — Within 1 Week
+      - Urgent — Immediate Review Needed
+      required: true
+    - id: 9
+      name: review_reasons
+      label: Reasons for Review
+      hint: Briefly describe the problems, risks, or opportunities prompting this request.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: desired_outcomes
+      label: Desired Outcomes
+      hint: What would a successful review deliver, e.g., faster handoff, fewer errors?
+      type: text
       options: []
       required: false
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: affected_systems
+      label: Systems and Tools Involved
+      hint: List key systems, e.g., ERP, WMS, CRM, spreadsheets.
       type: text
       options: []
       required: false
     - id: 12
-      name: comments
-      label: Comments
-      hint: null
+      name: supporting_documents
+      label: Supporting Documents Link
+      hint: Paste a link to process maps, SOPs, or data (Drive, SharePoint, etc.).
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: requested_completion_date
+      label: Requested Completion Date
+      hint: When would you like the review completed?
+      type: date
+      options: []
+      required: false
+    - id: 14
+      name: stakeholders
+      label: Key Stakeholders to Include
+      hint: List names or roles who should be consulted during the review.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional phone number for follow-up questions.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other context the reviewers should know.
       type: text
       options: []
       required: false

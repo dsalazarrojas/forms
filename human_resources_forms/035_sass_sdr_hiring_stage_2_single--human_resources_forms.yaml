@@ -1,186 +1,167 @@
 inputSchema:
   type: object
   properties:
-    title: sass_sdr_hiring_stage_2_single
+    title: SaaS SDR Hiring Stage 2 Screening Form
     pages:
     - id: 1
-      name: employee_info
-      label: Employee Info
-      hint: null
+      name: candidate_name
+      label: Candidate name
+      hint: Full name of the candidate moving into the stage 2 screening.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: question_id
-      label: Question ID
-      hint: null
-      type: number
+      name: candidate_email
+      label: Candidate email
+      hint: Best email address to reach the candidate about next steps.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: question_name
-      label: Question Name
-      hint: null
+      name: reviewer_name
+      label: Reviewer name
+      hint: Name of the hiring manager or SDR lead completing this screening.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: question_type
-      label: Question Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: screening_date
+      label: Screening date
+      hint: Date this stage 2 screening is completed.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: question_type_id
-      label: Question Type ID
-      hint: null
+      name: sdr_experience_months
+      label: SDR experience (months)
+      hint: Total months of full-time SDR or BDR experience the candidate reports.
       type: number
       options: []
       required: false
     - id: 6
-      name: question_text
-      label: Question Text
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: product_familiarity
+      label: SaaS product familiarity
+      hint: How comfortable is the candidate discussing software products and demos?
+      type: select_one
+      options:
+      - No experience
+      - Basic awareness
+      - Comfortable with demos
+      - Deep product expertise
+      required: true
     - id: 7
-      name: question_audio_url
-      label: Question Audio URL
-      hint: null
+      name: outbound_email_sample
+      label: Outbound email sample
+      hint: Paste the cold outreach email the candidate submitted with this stage.
       type: text
       options: []
       required: false
     - id: 8
-      name: question_audio_transcript
-      label: Question Audio Transcript
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: outbound_email_quality
+      label: Outbound writing quality
+      hint: How strong is the candidate's written outreach based on the sample?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Needs work
+      required: true
     - id: 9
-      name: question_video_url
-      label: Question Video URL
-      hint: null
+      name: discovery_call_notes
+      label: Discovery call notes
+      hint: Summary of the candidate's performance in the discovery role-play.
       type: text
       options: []
       required: false
     - id: 10
-      name: question_video_transcript
-      label: Question Video Transcript
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: objection_handling
+      label: Objection handling
+      hint: How well did the candidate respond to pricing and competitor objections?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Needs work
+      required: true
     - id: 11
-      name: question_audio_file
-      label: Question Audio File
-      hint: null
+      name: prospecting_approach
+      label: Prospecting approach
+      hint: Describe how the candidate plans to build target account lists and find leads.
       type: text
       options: []
       required: false
     - id: 12
-      name: question_video_file
-      label: Question Video File
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: crm_familiarity
+      label: CRM familiarity
+      hint: Level of experience with customer relationship management tools.
+      type: select_one
+      options:
+      - None
+      - Basic
+      - Intermediate
+      - Advanced
+      required: true
     - id: 13
-      name: question_audio_transcript_file
-      label: Question Audio Transcript File
-      hint: null
-      type: text
-      options: []
+      name: tool_experience
+      label: Tools used
+      hint: Select every sales tool the candidate has worked with in a previous role.
+      type: select_multiple
+      options:
+      - Salesforce
+      - HubSpot
+      - Outreach
+      - SalesLoft
+      - LinkedIn Sales Navigator
+      - ZoomInfo
+      - Gong
+      - Other
       required: false
     - id: 14
-      name: question_video_transcript_file
-      label: Question Video Transcript File
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: communication_skills
+      label: Communication skills
+      hint: Overall written and verbal communication during this screening.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Needs work
+      required: true
     - id: 15
-      name: question_audio_url
-      label: Question Audio URL
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: motivation_fit
+      label: Motivation and culture fit
+      hint: Does the candidate show genuine interest in the role and the team?
+      type: select_one
+      options:
+      - Strong fit
+      - Good fit
+      - Uncertain
+      - Poor fit
+      required: true
     - id: 16
-      name: question_video_url
-      label: Question Video URL
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_recommendation
+      label: Overall recommendation
+      hint: Final call on whether the candidate moves to the next hiring stage.
+      type: select_one
+      options:
+      - Recommend to advance
+      - Recommend with training
+      - Re-evaluate later
+      - Do not advance
+      required: true
     - id: 17
-      name: question_audio_file_url
-      label: Question Audio File URL
-      hint: null
+      name: follow_up_action
+      label: Follow-up action
+      hint: Next step assigned to this candidate, such as scheduling a final interview.
       type: text
       options: []
       required: false
     - id: 18
-      name: question_video_file_url
-      label: Question Video File URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: question_audio_transcript_url
-      label: Question Audio Transcript URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: question_video_transcript_url
-      label: Question Video Transcript URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: question_audio
-      label: Question Audio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: question_video
-      label: Question Video
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: question_audio_file_type
-      label: Question Audio File Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: question_video_file_type
-      label: Question Video File Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: question_transcript
-      label: Question Transcript
-      hint: null
+      name: additional_notes
+      label: Additional notes
+      hint: Anything else the hiring team should know before making a decision.
       type: text
       options: []
       required: false

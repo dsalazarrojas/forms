@@ -1,26 +1,23 @@
-# virtual_learning_platform_student_feedback_survey - Help Guide
+# Student Course Feedback Survey - Help Guide
+
 ## Purpose
-This form is designed to collect feedback from students who have used the virtual learning platform.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+This survey collects feedback from students who complete courses on the virtual learning platform so the teaching team can improve course content and the platform experience. It asks for the course and instructor, your overall recommendation, and ratings of content quality and platform usability, plus how much time you spent on the course each week. Responses are used internally to guide course updates and are not tied to your grade.
 
-1. Fill out the course name field with the name of the course you are providing feedback on.
-2. If you have a email address associated with your account, fill out the email field. If not, you can leave it blank.
-3. If you have a phone number, fill out the phone field. If not, you can leave it blank.
-4. Fill out the date of birth field with your actual date of birth.
-5. For the "How likely are you to recommend this course?" field, select the option that best describes your sentiment.
-6. If you have any additional comments or suggestions, fill out the "Any additional comments" field.
-7. Review your answers before submitting the form to ensure they are accurate and complete.
+## Field guide
 
-## Field-by-Field Explanation
-* **What is the name of the course**: This field is used to gather information on the course you are providing feedback on. Please fill out the name of the course accurately.
-* **Email**: This field is used to gather your email address. If you have an email associated with your account, please fill it out. If not, you can leave it blank.
-* **Phone**: This field is used to gather your phone number. If you have a phone number, please fill it out. If not, you can leave it blank.
-* **Date of Birth**: This field is used to gather your date of birth.
-* **How likely are you to recommend this course?**: This field is used to gauge your sentiment towards the course. Please select the option that best describes your feelings.
-* **Select all that apply**: This field allows you to select multiple options from the list.
-* **Time**: This field is used to gather information on the time you spent on the course. Please fill out the time accurately.
-* **Any additional comments**: This field is used to gather any additional comments or suggestions you have.
+* **Course name** (text, required): Enter the exact name of the course you completed.
+* **Instructor name** (text, optional): Enter the instructor's name if you remember it; leave blank if you do not.
+* **How likely are you to recommend this course to another student?** (select one, required): Choose the option that best matches your overall opinion of the course.
+* **How would you rate the quality of the course content?** (select one, required): Rate the lessons, materials, and exercises provided.
+* **How easy was the learning platform to navigate?** (select one, required): Rate how straightforward it was to access lessons and submit your work.
+* **How much time did you spend on this course per week?** (select one, required): Choose the range that best fits the time you put into the course.
+* **Email address** (email, optional): Provide your email only if you would like the teaching team to contact you about your feedback.
+* **Additional comments** (text, optional): Share any other comments or suggestions for improving this course or the platform.
 
-Note: The fields are marked as optional unless they are marked as required. Please be aware that your feedback is valuable to us and your input will help us improve the platform.
+## Before publishing
+
+* Keep the survey anonymous by default: do not require email, phone, or other identifying details unless the teaching team genuinely needs to follow up. Students answer more honestly when feedback is not tied to their identity.
+* Decide before publishing how the ratings will be analyzed (per course, per instructor, or per platform) and who may view the raw responses, then make sure only authorized staff have access.
+* If you publish results, do not present small class sizes or individual responses in a way that could identify a student.
+* If responses do not affect grades at your institution, add a line telling students that so they feel safe answering honestly.

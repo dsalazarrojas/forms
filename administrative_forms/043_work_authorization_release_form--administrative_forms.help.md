@@ -1,35 +1,38 @@
-# work_authorization_release_form - Help Guide
+# Work Authorization Release Form - Help Guide
+
 ## Purpose
-The purpose of this form is to obtain work authorization for employees or contractors to work on specific projects or tasks. It's a critical document that ensures the necessary permissions and approvals are in place before commencing work.
+
+This form collects a manager-approved authorization for an employee or contractor to perform specific work at a defined location and time window. It is used by operations, facilities, or client-site teams to document who is authorized, what work is covered, and when that permission starts and ends. It records an internal operational approval, not an immigration or employment-eligibility determination.
 
 ## How To Complete This Form
 
-1. Ensure you have all necessary information and approvals before submitting this form.
-2. Review each field carefully and enter accurate information.
-3. Fill in the fields as instructed below.
+1. Enter the employee's name, email, job title, and department so the approval can be matched to the correct person.
+2. Describe the location and the work to be done, select the authorization type, and add the start and optional end dates.
+3. Add the reviewing supervisor's name and email, then check the acknowledgment, sign with your full name, and date the submission.
 
 ## Field-by-Field Explanation
 
-* **Employment Details**: Enter your current employment status, job title, supervisor's name, and any other relevant details about your employment.
-* **Current Employment Status**: Select your current employment status from the provided options (Option 1, Option 2, Option 3).
-* **Job Title**: Enter your current job title.
-* **Supervisor Name**: Enter the name of your supervisor or manager.
-* **Employment Start Date**: Enter the date you started working with your current employer.
-* **Employment End Date**: Enter the date you ended your employment with your current employer (if applicable).
-* **Work Location**: Enter the location where you work or performed tasks for your employer.
-* **Work Status**: Select your current work status from the provided options (Option 1, Option 2).
-* **Supervisor Supplied Signature**: This field is reserved for the supervisor's signature (not required).
-* **Supervisor Date**: Enter the date the supervisor signed the form (if applicable).
-* **Supervisor**: Enter the name of the supervisor who signed the form (if applicable).
-* **Employer**: Enter the name of your current employer.
-* **Employee**: Enter your name (as the employee or contractor).
-* **Contractor**: Check this option if you are a contractor, not an employee.
-* **Client**: Enter the name of the client (if applicable).
-* **Authorized to Work**: Select whether you are authorized to work (Option 1, Option 2).
-* **Work Authorization**: Enter any additional comments or details about your work authorization.
-* **Authorization Ending Date**: Enter the date when your work authorization will end (if applicable).
-* **Authorization Ending Time**: Enter the time when your work authorization will end (if applicable).
-* **Work Status Ending**: Select your current work status when the authorization ends from the provided options (Option 1, Option 2).
-* **Reason for Termination**: Select the reason for the termination of your work authorization from the provided options (Option 1, Option 2, Option 3).
+* **Employee Name** (`employee_name`, text, required): Person whose work is being authorized.
+* **Employee Email** (`employee_email`, email, required): Work email for confirmation and follow-up.
+* **Job Title** (`job_title`, text, required): Role as shown on the assignment or staffing record.
+* **Department** (`department`, text, required): Team responsible for the work.
+* **Work Location** (`work_location`, text, required): Physical site, building, or client address where the work occurs.
+* **Assignment Description** (`assignment_description`, text, required): Short scope of the tasks covered by this authorization.
+* **Authorization Type** (`authorization_type`, select_one, required): Choose the category that best describes the work pattern.
+* **Authorization Start Date** (`start_date`, date, required): When coverage begins.
+* **Authorization End Date** (`end_date`, date, optional): When coverage ends. Leave blank only if the assignment is open-ended and will be revoked in writing.
+* **Supervisor Name** (`supervisor_name`, text, required): Manager who will approve or deny the request.
+* **Supervisor Email** (`supervisor_email`, email, required): Supervisor's work email for routing and audit trail.
+* **Acknowledgment** (`acknowledgment`, select_one, required): Confirms you have read and will follow site and safety rules.
+* **Employee Signature** (`employee_signature`, text, required): Typed full name as an electronic signature for this request.
+* **Signature Date** (`signature_date`, date, required): Date of signing.
 
-Remember to submit the form accurately and thoroughly, ensuring all necessary information is included.
+## Before Publishing
+
+This form is an internal work-permission record. It does not verify immigration status, work eligibility, or employment authorization under any country's laws and must not be described as satisfying I-9, E-Verify, or visa requirements. Do not collect passport numbers, visa copies, or Social Security numbers in this form; use your dedicated HR compliance system for those. A typed name is a workflow acknowledgment, not a legally qualified electronic signature unless your policy and local law make it so. Store submissions with access limited to HR and operations, retain per your records schedule, and ensure a supervisor approval step actually occurs before anyone relies on the form to admit workers to a site.
+
+## Tips
+
+* Be specific in Assignment Description — "weekend server-room cabling on floor 3" is more auditable than "general work."
+* Set an end date for every temporary authorization and require a new form to extend it.
+* Route the completed form to both the supervisor and the location's site contact so coverage is not assumed before approval.

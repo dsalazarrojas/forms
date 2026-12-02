@@ -1,74 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: pet supplies new range pre order form
+    title: Pet Supplies New Range Pre-Order Form
     pages:
     - id: 1
       name: pet_supplies_range
       label: Pet Supplies Range
-      hint: null
+      hint: The name of the new product or range you would like to pre-order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: delivery_preferences
-      label: delivery_preferences
-      hint: null
+      name: pet_type
+      label: Pet Type
+      hint: Select the kind of pet the products are for.
       type: select_one
       options:
-      - Pet Supplies Range 1
-      - Pet Supplies Range 2
-      - Pet Supplies Range 3
+      - Dog
+      - Cat
+      - Bird
+      - Fish
+      - Small Animal
+      - Other
       required: false
     - id: 3
-      name: early_demand
-      label: early_demand
-      hint: null
-      type: date
+      name: pet_name
+      label: Pet's Name
+      hint: Your pet's name, if you would like it added to your order notes.
+      type: text
       options: []
       required: false
     - id: 4
       name: delivery_preferences
-      label: delivery_preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: fast_data_collection
-      label: fast_data_collection
-      hint: null
-      type: select_multiple
+      label: Delivery Preference
+      hint: Choose how you would like to receive your pre-order.
+      type: select_one
       options:
-      - Fast
-      - Faster
-      - Fastest
+      - Home Delivery
+      - Pick Up in Store
+      - Delivery to a Parcel Locker
+      required: true
+    - id: 5
+      name: desired_delivery_date
+      label: Desired Delivery Date
+      hint: If you need delivery by a specific date, enter it here.
+      type: date
+      options: []
       required: false
     - id: 6
-      name: pet_supplies_new_range_pre_order_form_pet_name
-      label: pet_name
-      hint: null
+      name: contact_number
+      label: Contact Number
+      hint: Phone number for delivery and order updates.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: pet_supplies_new_range_pre_order_form_contact_number
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: pet_supplies_new_range_pre_order_form_email
-      label: email
-      hint: null
+      name: email
+      label: Email
+      hint: Email address for the pre-order confirmation and product launch updates.
       type: email
+      options: []
+      required: true
+    - id: 8
+      name: delivery_address
+      label: Delivery Address
+      hint: Full delivery address, needed if you chose home delivery or a parcel locker.
+      type: text
       options: []
       required: false
     - id: 9
-      name: pet_supplies_new_range_pre_order_form_delivery_address
-      label: delivery_address
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Anything else about your pre-order we should know.
       type: text
       options: []
       required: false

@@ -1,86 +1,37 @@
-# cyber_security_survey - Help Guide
+# Company Cyber Security Posture Survey - Help Guide
+
 ## Purpose
-This guide will help you complete the cyber security survey form with ease, ensuring you provide accurate and comprehensive information about your company's cyber security posture.
+Use this survey to capture a snapshot of your company's current cyber security posture. It is filled out by a staff member who knows the company's setup, such as an IT manager or office manager, and it collects who is answering, the size and makeup of the workforce, and the authentication, training, and incident response practices already in place. The answers help your team spot gaps and plan security improvements.
 
 ## How To Complete This Form
-1. Fill out all the required fields carefully, as each one is crucial in providing a detailed picture of your company's security posture.
-2. Use the provided labels and options as a guide to ensure accurate completion.
-3. If you are unsure about any field, refer to the field-by-field explanation below.
+1. Start with your own contact details so the results can be traced back to a person if anything needs clarification.
+2. Describe the company as a whole rather than just your own department.
+3. For each multi-choice question, select every option that applies to your company.
+4. Answer the free-text questions in plain language; there is no minimum length.
 
 ## Field-by-Field Explanation
-### what_is_a_cyber_security_survey
-* **what_is_a_cyber_security_survey** (`text`, required/optional): This field is a free-text input where you can briefly describe the purpose and scope of the cyber security survey.
+* **Full Name** (`respondent_name`, text, required): Your name as the person completing the survey.
+* **Work Email** (`email`, email, required): A company email so results can be followed up.
+* **Company Name** (`company`, text, required): The company the answers describe.
+* **Job Title** (`job_title`, text, required): Your role, such as IT Manager or Office Manager.
+* **Department** (`department`, text, optional): The department you work in.
+* **Company Size** (`company_size`, select_one, required): Total headcount; choose the range that fits.
+* **Primary Departments** (`employee_type`, select_multiple, optional): The departments that make up most of the workforce.
+* **Staff Experience Levels** (`employee_level`, select_multiple, optional): The seniority levels most common at the company.
+* **Authentication Methods** (`current_security_mechanism`, select_multiple, required): How staff log in, from passwords only to SSO.
+* **Incident Response Capabilities** (`security_incident_response`, select_multiple, required): What exists for handling a security incident, or none.
+* **Security Training Topics** (`security_training_program`, select_multiple, required): Training staff receive today, or none.
+* **Top Security Concerns** (`security_concerns`, text, required): The risks your company is most worried about.
+* **Current Security Measures** (`current_security_measures`, text, optional): Security controls already in place.
+* **Planned Security Improvements** (`future_security_plans`, text, optional): Upgrades planned in the next 12 months.
+* **Additional Comments** (`additional_comments`, text, optional): Anything else worth recording.
 
-### company_size
-* **company_size** (`select_one`, required): Select the size of your company from the provided options: small, medium, large.
+## Tips
+* If you do not know the answer to a question, choose "Not sure" rather than guessing.
+* Answer from the whole company's perspective, not just your own team's.
+* Keep free-text answers specific; concrete examples are more useful than general statements.
 
-### how_many_employees
-* **how_many_employees** (`number`, required): Enter the total number of employees in your company.
-
-### what_type_of_employees
-* **what_type_of_employees** (`select_multiple`, required): Select all that apply from the provided options: sales, marketing, engineering, support.
-
-### employee_level
-* **employee_level** (`select_multiple`, required): Select all that apply from the provided options: junior, senior, manager, director.
-
-### security_concerns
-* **security_concerns** (`text`, required): Enter any security concerns or concerns you have about your company's cyber security posture.
-
-### current_security_mechanism
-* **current_security_mechanism** (`select_multiple`, required): Select all that apply from the provided options: password, two factor, smartcard, other.
-
-### current_security_measures
-* **current_security_measures** (`text`, required): Enter any current security measures your company is taking.
-
-### future_security_plans
-* **future_security_plans** (`text`, required): Describe any future security plans or measures your company plans to take.
-
-### employee_security_concerns
-* **employee_security_concerns** (`text`, required): Enter any concerns your employees have about cyber security.
-
-### company_security_policy
-* **company_security_policy** (`note`, required): This is a note field where you can enter any additional information or comments about your company's security policy.
-
-### security_training_program
-* **security_training_program** (`select_multiple`, required): Select all that apply from the provided options: phishing, password, security basics, none.
-
-### security_incident_response
-* **security_incident_response** (`select_multiple`, required): Select all that apply from the provided options: incident response, incident respond, none.
-
-### company_security_measures
-* **company_security_measures** (`text`, required): Enter any current or future security measures your company is taking.
-
-### security_concerns
-* **security_concerns** (`text`, required): Enter any additional security concerns or concerns you have.
-
-### additional_comments
-* **additional_comments** (`text`, optional): Enter any additional comments or information about your company's security posture.
-
-### email
-* **email** (`email`, required): Enter your company's email address.
-
-### phone
-* **phone** (`text`, required): Enter your company's phone number.
-
-### company
-* **company** (`text`, required): Enter your company's name.
-
-### job_title
-* **job_title** (`text`, required): Enter your job title.
-
-### department
-* **department** (`text`, required): Enter the department you belong to.
-
-### country
-* **country** (`text`, required): Enter your country or region.
-
-### time_zone
-* **time_zone** (`time`, required): Enter your time zone.
-
-### date
-* **date** (`date`, required): Enter the current date.
-
-### submit
-* **submit** (`select_multiple`, required): Select how you want to submit the form: submit, Other.
-
-Please fill out this form carefully, and if you have any questions or concerns, feel free to ask.
+## Before publishing
+* This survey gathers a self-reported snapshot only; it does not perform a security assessment or audit, so results must not be presented as proof of compliance with any standard such as ISO 27001 or SOC 2.
+* Decide who can see individual responses and add a short confidentiality note so staff answer honestly without fear of being identified.
+* Let respondents know how the results will be used (for example, to plan training or improvements) and whether a summary will be shared company-wide.

@@ -1,47 +1,44 @@
-# upspring_resource_collaborative_order_form - Help Guide
+# Upspring Resource Collaborative Order Form - Help Guide
 ## Purpose
-The upspring_resource_collaborative_order_form is designed to collect information from customers for collaborative orders.
+
+This form lets partner organizations place orders for resources through the Upspring resource collaborative. It collects the order contact, the item and quantity requested, the shipping address and method, and how the order will be paid. The fulfillment team reviews each order, confirms availability and pricing, and then arranges payment and delivery.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Answer the required fields on each page, marked with *.
-2. Fill out the form section by section, starting from the Family Information Form.
-3. Review and ensure that all required fields are complete.
+To complete this form, follow these steps:
+
+1. Read the introduction to confirm what the form is used for.
+2. Enter the name, email, and optional phone of the person placing the order.
+3. Enter the order date and describe the item requested with the quantity needed.
+4. Provide the shipping address and choose a shipping method if you have a preference.
+5. Add delivery instructions if needed.
+6. Select a payment method and note any agreed payment terms. Do not type card or account numbers into the form.
+7. Review and submit.
 
 ## Field-by-Field Explanation
 
-* **Family Information Form** (`family_info_form`, text, *): This form gathers family information, such as family members' names and ages.
-* **Contact Information Form** (`contact_info_form`, text, *): Provide your contact information, including your name, email address, and phone number.
-* **Order Form** (`order_form`, text, *): Enter the order details, such as order date, time, and items ordered.
-* **Delivery Information Form** (`delivery_info_form`, text, *): Provide delivery details, such as delivery address and date.
-* **Payment Method Form** (`payment_method_form`, text, *): Select your payment method, such as credit card or bank transfer.
-* **Item Details Form** (`item_details_form`, text, *): Enter item details, such as item name and quantity.
-* **Item List Form** (`item_list_form`, text, *): List the items you are ordering, along with their respective quantities.
-* **Submit Form** (`submit_form`, text, *): Confirm your submission by clicking the submit button.
-* **Confirm Form** (`confirm_form`, text, *): Review and confirm your order details.
-* **Review Form** (`review_form`, text, *): Enter any additional comments or reviews about your order (optional).
-* **Shipping Form** (`shipping_form`, text, *): Provide shipping details, such as shipping method and address (optional).
-* **Order Review Form** (`order_review_form`, text, *): Review your order status (optional).
-* **Payment Information Form** (`payment_info_form`, text, *): Provide payment information, such as payment method and amount.
-* **Order Status Form** (`order_status_form`, text, *): Check the status of your order.
-* **Shipping Status Form** (`shipping_status_form`, text, *): Check the status of your shipping.
-* **Refund Status Form** (`refund_status_form`, text, *): Check the status of your refund (optional).
-* **Cancel Order Form** (`cancel_order_form`, text, *): Cancel your order if necessary.
-* **Return Order Form** (`return_order_form`, text, *): Return your order if necessary.
-* **Payment Method Form** (`payment_method_form`, text, *): Select your payment method (optional).
-* **Item Price Form** (`item_price_form`, text, *): Enter the item price (optional).
-* **Order Date Form** (`order_date_form`, text, *): Enter the order date (optional).
-* **Order Time Form** (`order_time_form`, text, *): Enter the order time (optional).
-* **Shipping Method Form** (`shipping_method_form`, text, *): Select your shipping method (optional).
-* **Shipping Address Form** (`shipping_address_form`, text, *): Enter your shipping address (optional).
-* **Payment Terms Form** (`payment_terms_form`, text, *): Review the payment terms and conditions (optional).
+* **Contact Name**: The person placing the order, who the fulfillment team will contact.
+* **Contact Email**: Where order confirmation and updates are sent.
+* **Contact Phone**: Optional number for quick follow-up.
+* **Order Date**: The date the order is placed, used for tracking and prioritization.
+* **Item Requested**: A description of the resource being ordered, such as "Diapers, Size 3" or "Infant formula, 30 oz can."
+* **Quantity**: How many of the item you want. The fulfillment team confirms the available quantity with you.
+* **Shipping Address**: The full street address for delivery.
+* **Shipping Method**: Your preference for standard shipping, expedited shipping, or local pickup.
+* **Delivery Instructions**: Optional notes such as a receiving contact or loading dock details.
+* **Payment Method**: How the order will be paid — credit card, bank transfer, purchase order, or invoice.
+* **Payment Terms**: Optional agreed terms, such as Net 30, if your organization has them.
+* **Notes**: Optional space for anything else the fulfillment team should know.
 
-## Tips
+Tips:
 
-* Please ensure that all required fields are completed.
-* Double-check your information before submission.
-* For any optional fields, feel free to provide additional information if needed.
-* If you have any questions or concerns, contact us at form@gic.mx.
+* Order by specific item name and size so the fulfillment team can confirm availability quickly.
+* Confirm your email address — that is where confirmation and any pricing changes arrive.
+* Submit one form per order so each order is tracked and fulfilled separately.
 
-Note: I have followed the provided structure and tried to make the explanation concrete, concise, and practical. I have also made an effort to explain each field's purpose based on the provided YAML fields, even when the label was weak or unclear.
+## Before publishing
+
+- Do not ask for or accept full card numbers or bank account numbers on this form; it is not a payment processor. Collect only the payment method preference and process payments through your existing secure payment or invoicing system.
+- Make clear that items are subject to availability and that prices are confirmed with the customer before the order is finalized — this form is a request, not a confirmed sale.
+- State realistic delivery expectations in the confirmation, and note that expedited shipping may carry an extra cost that is confirmed before fulfillment.
+- Let customers know how long order confirmations take and who to contact if they do not receive one.

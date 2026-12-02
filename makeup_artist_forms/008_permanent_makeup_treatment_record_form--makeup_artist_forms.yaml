@@ -5,182 +5,121 @@ inputSchema:
     pages:
     - id: 1
       name: client_name
-      label: client name
-      hint: null
+      label: Client name
+      hint: Full name of the client receiving the treatment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: treatment_date
-      label: treatment date
-      hint: null
+      label: Treatment date
+      hint: The date the permanent makeup procedure was performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: technician_name
-      label: technician name
-      hint: null
+      label: Technician name
+      hint: Name of the artist or technician who performed the treatment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: location
-      label: location
-      hint: null
+      name: studio_location
+      label: Studio or location
+      hint: Where the treatment was performed, if you work from multiple locations.
       type: text
       options: []
       required: false
     - id: 5
-      name: product_used
-      label: product used
-      hint: null
+      name: treatment_type
+      label: Treatment type
+      hint: Select the area or procedure performed.
       type: select_one
       options:
-      - Pencils
-      - Tattoo
-      - Makeup
-      - Laser
-      required: false
+      - Microblading
+      - Powder brows
+      - Lip blush
+      - Eyeliner
+      - Beauty mark
+      - Other
+      required: true
     - id: 6
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: product_used
+      label: Pigment and products used
+      hint: List the pigment brand, color, and any numbing or care products used.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+      name: needle_configuration
+      label: Needle or tool configuration
+      hint: Note the needle size or tool used for the procedure.
       type: text
       options: []
       required: false
     - id: 8
-      name: category
-      label: category
-      hint: null
+      name: patch_test
+      label: Was a patch test completed before treatment?
+      hint: Answer Yes if a patch test was done to check for reactions.
       type: select_one
       options:
-      - Makeup Artist Forms
-      - Other
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
     - id: 9
-      name: submitted_by
-      label: submitted by
-      hint: null
+      name: health_conditions
+      label: Relevant health conditions or medications
+      hint: Note anything from the intake form that affects the treatment, such as allergies, skin conditions, or blood thinners.
       type: text
       options: []
       required: false
     - id: 10
-      name: created_at
-      label: created at
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: consent_signed
+      label: Was a consent form signed?
+      hint: Confirm that the client signed consent before the procedure.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: updated_at
-      label: updated at
-      hint: null
-      type: time
-      options: []
+      name: photos_taken
+      label: Were before and after photos taken?
+      hint: Confirm whether photos were taken for the treatment record.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
-      name: deleted_at
-      label: deleted at
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: aftercare_instructions
+      label: Were aftercare instructions provided?
+      hint: Confirm that you gave the client written or verbal aftercare guidance.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: archived_at
-      label: archived at
-      hint: null
-      type: time
+      name: follow_up_date
+      label: Scheduled follow-up or touch-up date
+      hint: The date of the next appointment, if booked.
+      type: date
       options: []
       required: false
     - id: 14
-      name: created_by
-      label: created by
-      hint: null
+      name: notes
+      label: Treatment notes
+      hint: Record any observations, client reactions, or details worth noting.
       type: text
       options: []
       required: false
     - id: 15
-      name: updated_by
-      label: updated by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: deleted_by
-      label: deleted by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: archived_by
-      label: archived by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: created_at_date
-      label: created at date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: updated_at_date
-      label: updated at date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: deleted_at_date
-      label: deleted at date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: archived_at_date
-      label: archived at date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: submitted_at
-      label: submitted at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: permanent_makeup_treatment_record_form_id
-      label: permanent makeup treatment record form id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: forms_id
-      label: forms id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+      name: signed_by
+      label: Record completed by
+      hint: Name of the person completing this record.
       type: text
       options: []
       required: false

@@ -1,27 +1,26 @@
-# library_book_check_out_form - Help Guide
+# Library Book Check-Out Form - Help Guide
+
 ## Purpose
-The library_book_check_out_form is used to check out books from the library's collection. This form is for library members only and should not be used to check out books for non-library members. It is also not intended to be used for books that are not available for check-out.
+This form records a request to borrow a book from the library. It is used by patrons and circulation staff to link a specific title to a borrower's account, set the check-out date, and trigger due-date notices. One submission covers one title; submit a separate form for each additional book.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Enter the `form_id` - This is a unique ID for the form, please enter the number assigned to you by the library staff.
-2. Enter your `user_name` - Please enter your name as it appears on your library membership card.
-3. Enter your `user_email` - Please enter your email address as it appears on your library membership card.
-4. Enter the `book_title` - Please enter the title of the book you wish to check out.
-5. Enter the `book_author` - Please enter the author of the book you wish to check out.
-6. Enter the `borrowing_date` - Please select the date you wish to borrow the book. This date should be in the format of MM/DD/YYYY.
+Enter your name, library card number, and email exactly as they appear in your library account. Provide the book's title, author, and call number or ISBN from the catalog so staff can pull the correct copy. Confirm the check-out date and choose a loan period if your library offers options.
 
 ## Field-by-Field Explanation
-* **form_id** (`form_id`, Number, Optional): This is a unique ID for the form. Enter the number assigned to you by the library staff.
-* **form_title** (`form_title`, Text, Optional): Please enter the title of the book you wish to check out.
-* **user_name** (`user_name`, Text, Required): This is your name as it appears on your library membership card.
-* **user_email** (`user_email`, Email, Required): This is your email address as it appears on your library membership card.
-* **book_title** (`book_title`, Text, Required): This is the title of the book you wish to check out.
-* **book_author** (`book_author`, Text, Optional): This is the author of the book you wish to check out.
-* **borrowing_date** (`borrowing_date`, Date, Required): Please select the date you wish to borrow the book. This date should be in the format of MM/DD/YYYY.
+* **Patron Name** (`patron_name`, text, required): Name on library account.
+* **Library Card Number** (`library_card_number`, text, required): Card number for account lookup.
+* **Email Address** (`patron_email`, email, required): For receipts and reminders.
+* **Phone Number** (`patron_phone`, text, optional): Backup contact for notices.
+* **Book Title** (`book_title`, text, required): Exact title from catalog.
+* **Book Author** (`book_author`, text, optional): Helps identify edition.
+* **Call Number or ISBN** (`book_identifier`, text, optional): Catalog locator.
+* **Check-Out Date** (`checkout_date`, date, required): Date of borrowing.
+* **Requested Loan Period** (`due_date_preference`, select_one, optional): Standard 3 weeks, short loan, or extended if eligible.
+* **Pickup or Check-Out Location** (`pickup_location`, text, optional): Branch or desk.
+
+## Before publishing
+This form is a circulation request — confirm due dates, renewal rules, hold limits, and overdue policies at your branch before publishing, as they vary by library system. Do not use this form to collect fines or payments; handle those through your library's official payment system. Protect patron data and retain check-out records only as long as your privacy policy requires. Test that email receipts are working so borrowers actually receive due-date notices.
 
 ## Tips
-* Make sure to enter accurate information, especially your name and email address.
-* Ensure you are not trying to check out a book that is already checked out or not available.
-* If you need help with the form, please ask library staff for assistance.
+* Copy the title and call number directly from the catalog to avoid the wrong edition being pulled.
+* If the book is on hold or reference-only, staff will notify you — submission does not guarantee availability.

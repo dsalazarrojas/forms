@@ -1,23 +1,31 @@
-# reading_assessment_form - Help Guide
+# Reading Assessment Form - Help Guide
+
 ## Purpose
-The "Reading Assessment Form" is used to gather information about your reading habits and preferences. Please fill out this form to help us better understand your reading experiences.
+
+This form records a structured reading assessment for a student, conducted by a teacher or literacy specialist. It captures the student's current reading level, observed comprehension and fluency, and preferences and support needs so instruction can be targeted. The form is used during scheduled assessment periods or as part of ongoing progress monitoring.
 
 ## How To Complete This Form
-1. Ensure you have been asked to fill this form. This form is not meant for general access.
-2. Answer each question carefully and accurately.
-3. Fill out all required fields (marked as `true`).
-4. Use the provided options in the `select` and `select_multiple` fields.
+
+1. Enter the student name, assessment date, grade or age level, and the assessor's name.
+2. Record the current reading level and summarize comprehension observations, then select the fluency rating.
+3. Note the student's reading preferences, how often they read outside class, and their preferred format.
+4. Select any skill areas needing additional support and add comments on strengths, goals, or next steps.
 
 ## Field-by-Field Explanation
 
-* **demographic_info** (`demographic_info`, `text`, required): This field is for providing demographic information about yourself, such as name, age, or contact details.
-* **reading_comprehension** (`reading_comprehension`, `text`, required): Describe your reading comprehension, or how well you understand and interpret written text.
-* **reading_preferences** (`reading_preferences`, `select_multiple`, optional): Indicate your preferences for reading, such as reading in groups or alone, or during different time of the day.
-* **reading_frequency** (`reading_frequency`, `select_multiple`, optional): Answer whether you read regularly or occasionally.
-* **reading_format** (`reading_format`, `select_one`, optional): Choose whether you prefer reading physical books, digital books, or other formats.
-* **reading_difficulty** (`reading_difficulty`, `number`, optional): Rate the difficulty level of your reading experience, with 1 being the most challenging and 10 being the least challenging.
-* **reading_speed** (`reading_speed`, `number`, optional): Rate your reading speed, with 1 being the slowest and 10 being the fastest.
-* **reading_time** (`reading_time`, `time`, optional): Provide the total time you spend on reading each day or week.
-* **reading_date** (`reading_date`, `date`, optional): Record the date of your last reading experience or the last time you read.
-* **reading_time_of_day** (`reading_time_of_day`, `time`, optional): Choose the time of day when you usually read.
-* **additional_comments** (`additional_comments`, `text`, optional): Add any further information or comments about your reading experience.
+* **Student Name** (text, required): Full name of the student being assessed.
+* **Assessment Date** (date, required): Date the reading assessment is conducted.
+* **Grade or Age Level** (text, required): Current grade or age of the student.
+* **Assessor Name** (text, required): Teacher or specialist conducting the assessment.
+* **Current Reading Level** (text, required): Benchmark such as Lexile or guided-reading level.
+* **Reading Comprehension Observations** (text, required): Summary of what the student understood from the passage.
+* **Reading Fluency Rating** (select_one, required): Fluent through Beginning.
+* **Reading Preferences** (select_multiple, optional): Fiction, Nonfiction, Poetry/Plays, Graphic Novels, Digital Articles.
+* **How Often Does the Student Read Outside Class?** (select_one, optional): Daily through Rarely.
+* **Preferred Reading Format** (select_one, optional): Print Books, E-Books, Audiobooks, or No Preference.
+* **Areas Needing Support** (select_multiple, optional): Decoding, Vocabulary, Fluency, Comprehension, Stamina.
+* **Additional Comments** (text, optional): Strengths, goals, or recommended next steps.
+
+## Before publishing
+
+This is an instructional assessment record, not a standardized diagnostic or eligibility determination for special services — make clear what decisions it will and will not drive. Store student data in accordance with applicable education-privacy requirements and limit access to the instructional team. Adapt the reading-level field to the leveling system your school actually uses so assessors are not forced to translate between systems at the point of entry. If results are shared with families, pair them with plain-language context about what the level means and what comes next.

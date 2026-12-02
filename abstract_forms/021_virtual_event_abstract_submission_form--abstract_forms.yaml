@@ -1,97 +1,104 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: virtual-event-abstract-submission-form
+    title: Virtual Event Abstract Submission Form
     pages:
     - id: 1
-      name: event_name
-      label: Event Name
-      hint: null
+      name: presenter_name
+      label: Presenter Full Name
+      hint: Name as it should appear in the program
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: event_category
-      label: Event Category
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      required: false
+      name: presenter_email
+      label: Presenter Email
+      hint: For review updates and scheduling
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      name: co_authors
+      label: Co-Authors (If Any)
+      hint: Names and affiliations, one per line
+      type: text
+      options: []
       required: false
     - id: 4
-      name: event_start_date
-      label: Event Start Date
-      hint: null
-      type: date
+      name: affiliation
+      label: Affiliation or Organization
+      hint: University, company, or independent
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: event_end_date
-      label: Event End Date
-      hint: null
-      type: date
+      name: abstract_title
+      label: Abstract Title
+      hint: Clear, descriptive title under 25 words
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: event_location
-      label: Event Location
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: track
+      label: Conference Track or Theme
+      hint: Choose the best fit for your abstract
+      type: select_one
+      options:
+      - Education and learning innovation
+      - Health and well-being
+      - Technology and digital transformation
+      - Business and entrepreneurship
+      - Environment and sustainability
+      - Arts, culture, and society
+      - Other
+      required: true
     - id: 7
-      name: event_description
-      label: Event Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: presentation_format
+      label: Preferred Presentation Format
+      hint: Final format is assigned by the program committee
+      type: select_one
+      options:
+      - Oral presentation (live virtual)
+      - Poster or visual display (virtual gallery)
+      - Pre-recorded video presentation
+      - No preference — committee decides
+      required: true
     - id: 8
-      name: submitter_name
-      label: Submitter Name
-      hint: null
+      name: abstract_text
+      label: Abstract Text
+      hint: 150 - 300 words summarizing purpose, methods, results, and significance
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: submitter_email
-      label: Submitter Email
-      hint: null
-      type: email
+      name: keywords
+      label: Keywords
+      hint: 3 to 5 keywords separated by commas
+      type: text
       options: []
       required: false
     - id: 10
-      name: submitter_organization
-      label: Submitter Organization
-      hint: null
+      name: previous_presentation
+      label: Has This Work Been Presented or Published Before?
+      hint: Helps the committee assess originality
+      type: select_one
+      options:
+      - No, this is original unpublished work
+      - Presented at another event but not published
+      - Published or under review elsewhere
+      required: false
+    - id: 11
+      name: av_requirements
+      label: Technical or Accessibility Requirements
+      hint: E.g., screen reader compatible slides, live captioning
       type: text
       options: []
       required: false
+    - id: 12
+      name: agreement
+      label: Submission Agreement
+      hint: Required to submit
+      type: select_one
+      options:
+      - I confirm this is my own work, I have permission from co-authors, and I agree to the review and publication terms
+      required: true

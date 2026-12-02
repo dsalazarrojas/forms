@@ -1,37 +1,111 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Facial Steaming Treatment Consent Form
     pages:
     - id: 1
-      name: client_information
-      label: Client Information
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Full name of the client receiving the treatment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: treatment_details
-      label: Treatment Details
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: Phone number where the salon can contact the client.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: client_declaration
-      label: Client Declaration
-      hint: null
+      name: client_email
+      label: Client Email
+      hint: Email address, if the salon uses email for confirmations or records.
+      type: email
+      options: []
+      required: false
+    - id: 4
+      name: date_of_birth
+      label: Date of Birth
+      hint: The client's date of birth, used to confirm identity and assess suitability.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: skin_concerns
+      label: Skin Conditions or Concerns
+      hint: List any skin conditions, allergies, or sensitivities the therapist should know about.
       type: text
       options: []
       required: false
+    - id: 6
+      name: previous_reactions
+      label: Previous Reaction to Steaming?
+      hint: Have you had any negative reaction to facial steaming or similar treatments before?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: contraindications
+      label: Conditions to Inform the Therapist About
+      hint: Select any that apply, so the therapist can adjust or decline the treatment safely.
+      type: select_multiple
+      options:
+      - Pregnancy
+      - High Blood Pressure
+      - Rosacea
+      - Active Acne
+      - Open Wounds or Broken Skin
+      - Eczema or Dermatitis
+      - Asthma or Respiratory Conditions
+      - Heat Sensitivity
+      - None of the Above
+      required: true
+    - id: 8
+      name: treatment_date
+      label: Treatment Date
+      hint: The date the facial steaming treatment will take place.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: risks_acknowledged
+      label: Risks and Side Effects Acknowledged
+      hint: Confirm that the therapist has explained the possible risks and side effects of facial steaming.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: consent_decision
+      label: Consent Decision
+      hint: The client chooses one option after the treatment has been explained.
+      type: select_one
+      options:
+      - I consent to the facial steaming treatment
+      - I do not consent to the treatment
+      required: true
+    - id: 11
+      name: therapist_name
+      label: Therapist Name
+      hint: Name of the therapist performing or supervising the treatment.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: client_signature
+      label: Client Signature
+      hint: The client signs to confirm the details above are correct and the consent decision is their own.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: therapist_signature
+      label: Therapist Signature
+      hint: The therapist signs to confirm the treatment was explained and the record is complete.
+      type: text
+      options: []
+      required: true

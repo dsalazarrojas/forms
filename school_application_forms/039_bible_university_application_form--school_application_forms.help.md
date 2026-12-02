@@ -1,43 +1,49 @@
 # Bible University Application Form - Help Guide
 ## Purpose
-The Bible University Application Form is a comprehensive application form designed for prospective students to apply to the Bible University. It collects essential information about personal details, contact information, educational background, spiritual background, and program selection. Each section is designed to help the admissions team get to know you better and assess your eligibility for the programs offered at the Bible University.
+The Bible University Application Form is how prospective students apply for admission to Bible University's theology, divinity, and certificate programs. It's filled out by applicants who want to study biblical studies, pastoral ministry, missions, or related fields. The form collects personal and contact details, educational background, spiritual background and testimony, the program and field of study you're applying for, and a statement of purpose so the admissions team can review your fit for the program and respond to your application.
 
 ## How To Complete This Form
-1. Start by filling out the personal details section, which includes fields for First Name, Last Name, Middle Name, Date of Birth, and Citizenship.
-2. In the Contact Information section, provide your Email Address, Phone Number, Mailing Address, City, State or Province, Postal Code, and Country.
-3. The Educational Background section includes questions about your high school or secondary school, graduation year, and college experience. If you have attended college, choose "Yes, completed degree" or "Yes, some college" from the options.
-4. In the Spiritual Background section, describe your faith journey, current church or faith community affiliation, and brief testimony or conversion story.
-5. The Program Selection section lets you choose the program or degree you are interested in, select a field of study, and choose your desired start semester.
-6. Finally, write a statement of purpose in the essay section to explain why you want to attend the Bible University and provide additional information if needed.
+Start with your personal details — name, date of birth, and citizenship — then provide your contact and mailing information. In the Educational Background section, list your high school, graduation year, and any college experience. The Spiritual Background section asks you to describe your faith journey, current church or faith community, and a brief testimony or conversion story, plus your interest in ministry. Then choose the program or degree, preferred field of study, and desired start semester. Finish by writing your statement of purpose and adding any additional information before submitting. Required fields are marked in the form; optional fields like middle name and GPA can be left blank if they don't apply.
 
 ## Field-by-Field Explanation
 
-* **First Name** (ID: 2): Please enter your full first name.
-* **Last Name** (ID: 3): Please enter your full last name.
-* **Middle Name** (ID: 4): This field is optional, but please enter your middle name if applicable.
-* **Date of Birth** (ID: 5): Enter your date of birth in the format "Month - Day - Year".
-* **Citizenship** (ID: 6): Enter your country of citizenship.
-* **Email Address** (ID: 8): Please provide your primary email address for contact purposes.
-* **Phone Number** (ID: 9): Enter your contact phone number.
-* **Mailing Address** (ID: 10): Enter your full street address for mailing purposes.
-* **City** (ID: 11): Enter the city of your mailing address.
-* **State or Province** (ID: 12): Enter the state or province of your mailing address.
-* **Postal Code** (ID: 13): Enter the postal code of your mailing address.
-* **Country** (ID: 14): Enter the country of your mailing address.
-* **High School or Secondary School** (ID: 16): Enter the name of the institution where you completed your high school or secondary school education.
-* **Graduation Year** (ID: 17): Enter the year you graduated from high school or secondary school.
-* **High School GPA** (ID: 18): If applicable, enter your high school grade point average.
-* **Prior College or University Experience** (ID: 19): Select one of the options to indicate your college experience.
-* **Previous Institution Name** (ID: 20): If applicable, enter the name of the previous institution you attended.
-* **Previous GPA** (ID: 21): If applicable, enter your college GPA.
-* **Religious or Faith Background** (ID: 23): Describe your faith journey in this field.
-* **Church or Faith Community Affiliation** (ID: 24): Enter your current church or faith community affiliation.
-* **Brief Testimony or Conversion Story** (ID: 25): Write a brief testimony or conversion story about your faith experience.
-* **Interest in Ministry or Religious Vocation** (ID: 26): Select the option that best describes your interest in ministry or religious vocation.
-* **Program or Degree Interested In** (ID: 28): Select the program or degree you are interested in.
-* **Preferred Field of Study** (ID: 29): Select the field of study you prefer.
-* **Desired Start Semester** (ID: 30): Select the desired start semester for your program.
-* **Statement of Purpose** (ID: 32): Write a statement explaining why you want to attend the Bible University.
-* **Additional Information** (ID: 33): Provide any additional information that you believe is relevant to your application.
+* **First Name**: Your first name. (required)
+* **Last Name**: Your last name. (required)
+* **Middle Name**: Your middle name, if you have one. (optional)
+* **Date of Birth**: Your date of birth. (required)
+* **Citizenship**: Your country of citizenship. (required)
+* **Email Address**: The primary email where we'll send application updates. (required)
+* **Phone Number**: A contact phone number for the admissions team. (required)
+* **Mailing Address**: Your full street address for mailed correspondence. (required)
+* **City**: The city of your mailing address. (required)
+* **State or Province**: The state or province of your mailing address. (required)
+* **Postal Code**: The postal code of your mailing address. (required)
+* **Country**: The country of your mailing address. (required)
+* **High School or Secondary School**: The name of the institution where you completed secondary school. (required)
+* **Graduation Year**: The year you graduated from high school. (required)
+* **High School GPA**: Your grade point average, if you know it. (optional)
+* **Prior College or University Experience**: Select whether you've completed a degree, attended some college, are currently enrolled, or have no prior college. (required)
+* **Previous Institution Name**: The name of any college or university you previously attended. (optional)
+* **College GPA**: Your college GPA, if applicable. (optional)
+* **Religious or Faith Background**: Describe your faith journey in your own words. (required)
+* **Church or Faith Community Affiliation**: Your current church or faith community, if you belong to one. (required)
+* **Brief Testimony or Conversion Story**: Write a brief testimony or conversion story about your faith experience. (required)
+* **Interest in Ministry or Religious Vocation**: Select what draws you to theological study, such as pastoral ministry, missions, or biblical scholarship. (required)
+* **Program or Degree Interested In**: Choose the program you're applying for, such as Bachelor of Theology or Master of Divinity. (required)
+* **Preferred Field of Study**: Select your major or concentration, such as Biblical Studies, Pastoral Studies, or Counseling. (required)
+* **Desired Start Semester**: Choose when you'd like to begin — fall, spring, summer, or flexible. (required)
+* **Statement of Purpose**: Write a statement explaining why you want to attend this university. (required)
+* **Additional Information**: Add anything else you believe is relevant to your application. (optional)
 
-By following this guide, you will be able to fill out the form accurately and provide the necessary information to the Bible University admissions team.
+## Before publishing
+* Applications contain personal, educational, and religious data that is sensitive in most jurisdictions — store submissions securely, limit access to the admissions team, and follow your institution's records and retention policies for applicants.
+* Do not imply that admission to the university or completion of a program confers ordination, licensure, or ministry certification unless you've confirmed those requirements with the relevant body — the form is an application, not a credential.
+* Spiritual background and testimony are personal beliefs; treat them with confidentiality and don't use them beyond admission decisions without the applicant's consent.
+* If your admissions process is subject to a privacy law (such as FERPA in the U.S.), make sure you publish your privacy notice and provide applicants a way to access or correct their information.
+* State your application deadline and any application fee clearly so applicants know what to expect after submitting.
+
+## Tips
+* Keep your mailing address current — we may use it for official correspondence.
+* Write a genuine, specific statement of purpose; it's one of the most important parts of your application.
+* Be honest in the spiritual background section; it helps the admissions team understand your goals.
+* Complete the form in one sitting if possible so none of your answers are lost.

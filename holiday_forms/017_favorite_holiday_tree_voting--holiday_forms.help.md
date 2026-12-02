@@ -1,28 +1,53 @@
-# favorite_holiday_tree_voting - Help Guide
-
+# Favorite Holiday Tree Voting Form - Help Guide
 ## Purpose
-The "favorite_holiday_tree_voting" form is used to collect users' favorite holiday traditions or activities in a fun and engaging way. It allows users to submit their preferences through a simple and easy-to-use interface.
+This form collects votes for a holiday tree contest or poll. It is completed by contest participants who vote for their favorite tree, and the results are tallied by the event organizer. It collects the voter's name, their tree choice, an optional favorite decoration, an eligibility confirmation, and any comments.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Fill out your name in the "name" field.
-2. Enter your email address in the "email" field.
-3. Confirm your eligibility to vote by selecting "Yes" or "No" in the "eligibility_confirmation" field.
-4. Add any comments or notes about your favorite holiday tradition in the "comments" field.
-5. Complete the captcha field to verify your identity (this is for security purposes).
-6. Optionally, you can enter a GA ID and/or UTM ID in the "ga_id" and "utm_id" fields for additional tracking purposes.
-7. Click the "submit" button to submit your preferences.
-8. If you change your mind, you can click the "cancel" button to start over.
+1. Enter your **Voter Name** and, optionally, your **Email Address**.
+2. Select the **Which Holiday Tree Do You Vote For?** option.
+3. Optionally select your **Favorite Tree Decoration**.
+4. Confirm your **Eligibility to Vote** by selecting Yes.
+5. Optionally add **Comments**, then submit the form.
 
 ## Field-by-Field Explanation
-* **name** (text): Enter your name to identify yourself in the form.
-* **email** (email): Enter your email address to contact you if needed.
-* **eligibility_confirmation** (select_one): Confirm your eligibility to vote by selecting "Yes" or "No".
-* **comments** (text): Add any comments or notes about your favorite holiday tradition.
-* **captcha** (text): Complete the captcha field to verify your identity (security purposes).
-* **captcha** (text): This is a duplicate of the captcha field, likely a mistake in the form design. Please ignore this field.
-* **_ga_id** (text): Enter your Google Analytics ID for tracking purposes (optional).
-* **_utm_id** (text): Enter your UTM ID for tracking purposes (optional).
-* **submit** (text): Click this button to submit your preferences.
-* **cancel** (text): Click this button to start over if you need to make changes.
+- **Voter Name**: Enter your name.
+  * Required: true
+  * Type: text
+  * Explanation: Identifies the vote in the contest record.
+- **Email Address**: Optional. Enter your email address if you would like to receive the voting results.
+  * Required: false
+  * Type: email
+  * Explanation: Used only to send results to voters who want them.
+- **Which Holiday Tree Do You Vote For?**: Select the holiday tree you like the most.
+  * Required: true
+  * Type: select_one
+  * Options: Pines, Firs, Spruces, Cedars, Artificial Trees
+  * Explanation: The vote that counts in the contest tally.
+- **What Is Your Favorite Tree Decoration?**: Select the decoration you enjoy most on a holiday tree.
+  * Required: false
+  * Type: select_one
+  * Options: Ornaments, Lights, Tinsel, Tree Topper, Garlands
+  * Explanation: Optional fun detail about the voter's tree preferences.
+- **Confirm Eligibility to Vote**: Select Yes to confirm you are eligible to vote in this holiday tree contest.
+  * Required: true
+  * Type: select_one
+  * Options: Yes, No
+  * Explanation: Confirms the voter meets the contest's participation rules.
+- **Comments**: Optional. Share why you chose your favorite holiday tree.
+  * Required: false
+  * Type: text
+  * Explanation: Optional feedback for the organizer.
+
+## Before Publishing
+- Publish the contest rules, including who is eligible to vote and any limit on votes per person, so the eligibility question has a clear meaning.
+- State the voting deadline and when results will be announced.
+- Tell voters whether their email will be used for anything other than sending results.
+- If each person is allowed one vote, describe how duplicate votes are detected and removed.
+- Do not imply that this form is the official ballot for a prize or drawing unless the contest rules actually use it that way.
+
+## Tips
+- Vote before the announced deadline so your vote is counted.
+- Double-check your tree selection before submitting.
+- Add a comment if you want the organizer to know why you voted the way you did.

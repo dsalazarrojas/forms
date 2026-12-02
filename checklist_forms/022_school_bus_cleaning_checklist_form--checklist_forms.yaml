@@ -12,189 +12,160 @@
 inputSchema:
   type: object
   properties:
-    title: school_bus_cleaning_checklist_form
+    title: School Bus Cleaning Checklist
     pages:
     - id: 1
-      name: bus_condition
-      label: bus_condition
-      hint: null
+      name: bus_fleet_number
+      label: Bus fleet number
+      hint: "The number painted on the bus or shown on the dashboard card."
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: interior_cleaning
-      label: interior_cleaning
-      hint: null
-      type: text
+      name: cleaning_date
+      label: Date of cleaning
+      hint: "The day the work was done."
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: exterior_cleaning
-      label: exterior_cleaning
-      hint: null
+      name: cleaned_by
+      label: Cleaned by
+      hint: "Your name, so follow-up questions go to the right person."
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: cleaning_supplies
-      label: cleaning_supplies
-      hint: null
-      type: select_multiple
-      options:
-      - Cleaning
-      - Supplies
-      - Tools
-      required: false
-    - id: 5
-      name: trash_removal
-      label: trash_removal
-      hint: null
+      name: cleaning_shift
+      label: When was the bus cleaned?
+      hint: "Pick the shift slot that matches when you did the work."
       type: select_one
       options:
-      - Trash
-      - 'True'
-      - 'False'
-      required: false
-    - id: 6
-      name: interior_seat_cleaning
-      label: interior_seat_cleaning
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: exterior_seat_cleaning
-      label: exterior_seat_cleaning
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: wheel_wells
-      label: wheel_wells
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: floor_mats
-      label: floor_mats
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: seatbelts
-      label: seatbelts
-      hint: null
-      type: select_multiple
+      - After morning routes
+      - Midday
+      - After afternoon routes
+      - Overnight deep clean
+      required: true
+    - id: 5
+      name: seats_upholstery
+      label: Seats and upholstery
+      hint: "Wiped down with no spills or sticky surfaces left behind."
+      type: select_one
       options:
-      - Seatbelts
-      - 'True'
-      - 'False'
+      - Clean
+      - Needs attention
+      - Not applicable
+      required: true
+    - id: 6
+      name: floor_swept_mopped
+      label: Floor swept and mopped
+      hint: "Aisle clear, debris picked up, mats shaken out."
+      type: select_one
+      options:
+      - Clean
+      - Needs attention
+      - Not applicable
+      required: true
+    - id: 7
+      name: interior_windows_mirrors
+      label: Interior windows and mirrors
+      hint: "Glass wiped so the driver has full visibility."
+      type: select_one
+      options:
+      - Clean
+      - Needs attention
+      - Not applicable
+      required: true
+    - id: 8
+      name: dashboard_driver_area
+      label: Dashboard and driver area
+      hint: "Controls, console, and driver seat dusted and wiped."
+      type: select_one
+      options:
+      - Clean
+      - Needs attention
+      - Not applicable
+      required: true
+    - id: 9
+      name: trash_removed
+      label: Trash removed
+      hint: "Bins emptied and litter cleared from the aisle and footwells."
+      type: select_one
+      options:
+      - Fully removed
+      - Partially removed
+      - Not done
+      required: true
+    - id: 10
+      name: exterior_wash
+      label: Exterior wash
+      hint: "Whether the body of the bus was washed today."
+      type: select_one
+      options:
+      - Washed today
+      - Scheduled at wash bay
+      - Skipped today
       required: false
     - id: 11
-      name: exterior_wheels
-      label: exterior_wheels
-      hint: null
-      type: text
-      options: []
+      name: lights_mirrors_wiped
+      label: Exterior lights and mirrors wiped
+      hint: "Headlights, brake lights, and mirrors clearly visible."
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
-      name: interior_wheels
-      label: interior_wheels
-      hint: null
-      type: text
-      options: []
+      name: supplies_used
+      label: Supplies used or depleted
+      hint: "Tick every product you used so the stock room can replace it."
+      type: select_multiple
+      options:
+      - Disinfectant spray
+      - Glass cleaner
+      - Floor cleaner
+      - Trash liners
+      - Disposable gloves
+      - Hand sanitizer
       required: false
     - id: 13
-      name: dashboard_condition
-      label: dashboard_condition
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: supplies_restocked
+      label: Supplies restocked on the bus
+      hint: "Confirms the onboard cleaning kit is complete before you finish."
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: floor_condition
-      label: floor_condition
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: damage_found
+      label: Damage or defects found while cleaning
+      hint: "Anything broken, torn, leaking, or not working that you noticed."
+      type: select_one
+      options:
+      - No damage found
+      - Damage found and reported below
+      required: true
     - id: 15
-      name: exterior_condition
-      label: exterior_condition
-      hint: null
+      name: damage_description
+      label: Description of damage or defects
+      hint: "What you found, where it is on the bus, and how severe it looks."
       type: text
       options: []
       required: false
     - id: 16
-      name: interior_condition
-      label: interior_condition
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: bus_service_status
+      label: Is the bus ready for its next route?
+      hint: "Hold it for maintenance review if cleaning or defects make it unfit for students."
+      type: select_one
+      options:
+      - Ready for next route
+      - Held for maintenance review
+      required: true
     - id: 17
-      name: engine_condition
-      label: engine_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: tire_condition
-      label: tire_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: brake_condition
-      label: brake_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: parking_brake_condition
-      label: parking_brake_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: parking_brakes_condition
-      label: parking_brakes_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: suspension_condition
-      label: suspension_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: transmission_condition
-      label: transmission_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: steering_condition
-      label: steering_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: other_condition
-      label: other_condition
-      hint: null
+      name: supervisor_notes
+      label: Supervisor review notes
+      hint: "For the fleet supervisor who verifies the work."
       type: text
       options: []
       required: false

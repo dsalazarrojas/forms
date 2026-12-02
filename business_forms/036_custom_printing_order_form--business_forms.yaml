@@ -12,33 +12,153 @@
 inputSchema:
   type: object
   properties:
-    title: custom_printing_order_form
+    title: Custom Printing Order Form
     pages:
     - id: 1
-      name: customer_details
-      label: Customer Details
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Enter your full name so we can contact you about this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: printing_order
-      label: Printing Order
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter your company or organization name, if this order is for a business.
       type: text
       options: []
       required: false
     - id: 3
-      name: order_summary
-      label: Order Summary
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the email where we should send the order confirmation and proof.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: form_footer
-      label: Form Footer
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you about this order.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: product_type
+      label: Product Type
+      hint: Select the type of print job you are ordering.
+      type: select_one
+      options:
+      - Business Cards
+      - Flyers
+      - Brochures
+      - Banners
+      - Posters
+      - Stickers
+      - Other
+      required: true
+    - id: 6
+      name: quantity
+      label: Quantity
+      hint: Enter how many copies or pieces you need printed.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: dimensions
+      label: Size / Dimensions
+      hint: Enter the finished size of the print, for example 8.5 x 11 inches or A5.
       type: text
       options: []
       required: false
+    - id: 8
+      name: paper_stock
+      label: Paper or Material
+      hint: Note the paper stock or material, for example matte 100 lb cardstock or vinyl.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: color_options
+      label: Color Finish
+      hint: Select the color treatment for your print job.
+      type: select_one
+      options:
+      - Full Color
+      - Black & White
+      - Spot Color
+      required: false
+    - id: 10
+      name: print_sides
+      label: Print Sides
+      hint: Select whether you need printing on one side or both sides.
+      type: select_one
+      options:
+      - Single Sided
+      - Double Sided
+      required: false
+    - id: 11
+      name: artwork_file
+      label: Artwork File Name
+      hint: Enter the filename and format of your artwork (for example, banner_final.pdf) so we can locate it on file.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: turnaround
+      label: Needed By Date
+      hint: Enter the date this print job needs to be ready.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: delivery_method
+      label: Delivery Method
+      hint: Select how you want to receive the finished print job.
+      type: select_one
+      options:
+      - Pickup
+      - Delivery
+      - Ship
+      required: false
+    - id: 14
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the address for delivery or shipping, if you selected delivery or ship.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: special_instructions
+      label: Special Instructions
+      hint: Add any special requests, such as folding, cutting, binding, or finishing details.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: proof_approval
+      label: Proof Approval
+      hint: Confirm whether the digital proof has been reviewed and approved before production.
+      type: select_one
+      options:
+      - Approved
+      - Needs Revisions
+      required: true
+    - id: 17
+      name: payment_method
+      label: Payment Method
+      hint: Select how you plan to pay for this order.
+      type: select_one
+      options:
+      - Cash
+      - Card
+      - Invoice
+      - Bank Transfer
+      - Other
+      required: false
+    - id: 18
+      name: order_date
+      label: Order Date
+      hint: Enter the date this order was placed.
+      type: date
+      options: []
+      required: true

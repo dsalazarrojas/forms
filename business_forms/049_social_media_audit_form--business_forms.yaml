@@ -1,67 +1,155 @@
 inputSchema:
   type: object
   properties:
-    title: social_media_audit_form
+    title: Social Media Presence Audit
     pages:
     - id: 1
-      name: page_1
-      label: page_1_label
-      hint: null
+      name: business_name
+      label: Business or Brand Name
+      hint: Name of the business or brand whose social media presence is being audited.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: engagement_metrics
-      label: engagement_metrics_label
-      hint: null
-      type: select_multiple
-      options:
-      - likes
-      - shares
-      - comments
-      required: false
-    - id: 3
-      name: audience_demographics
-      label: audience_demographics_label
-      hint: null
-      type: select_one
-      options:
-      - male
-      - female
-      - unknown
-      required: false
-    - id: 4
-      name: email_address
-      label: email_address_label
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Email address where the finished audit report should be sent.
       type: email
       options: []
-      required: false
-    - id: 5
-      name: phone_number
-      label: phone_number_label
-      hint: null
+      required: true
+    - id: 3
+      name: platform
+      label: Platform Audited
+      hint: The social platform this audit covers. Submit one form per account.
+      type: select_one
+      options:
+      - Facebook
+      - Instagram
+      - X (Twitter)
+      - LinkedIn
+      - TikTok
+      - YouTube
+      - Pinterest
+      - Other
+      required: true
+    - id: 4
+      name: account_handle
+      label: Account Handle or URL
+      hint: Exact @handle or profile URL so the auditor reviews the right account.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: date_of_birth
-      label: date_of_birth_label
-      hint: null
+      required: true
+    - id: 5
+      name: period_start
+      label: Audit Period Start
+      hint: First day of the reporting window the audit should cover.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: period_end
+      label: Audit Period End
+      hint: Last day of the reporting window the audit should cover.
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: time_zone
-      label: time_zone_label
-      hint: null
-      type: time
+      name: follower_count
+      label: Current Follower Count
+      hint: Total followers at the start of the audit period, from platform analytics.
+      type: number
       options: []
       required: false
     - id: 8
+      name: engagement_metrics
+      label: Engagement Metrics To Analyze
+      hint: Select every metric you want included in the audit report.
+      type: select_multiple
+      options:
+      - Likes and reactions
+      - Comments
+      - Shares and reposts
+      - Saves
+      - Link clicks
+      - Video views
+      - Reach and impressions
+      - Follower growth
+      required: false
+    - id: 9
+      name: audience_age
+      label: Largest Audience Age Group
+      hint: Age bracket with the biggest share of your audience, per platform insights.
+      type: select_one
+      options:
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65 and over
+      - Mixed or unknown
+      required: false
+    - id: 10
+      name: posting_frequency
+      label: Posting Frequency
+      hint: How often content was published during the audit period.
+      type: select_one
+      options:
+      - Less than once a week
+      - About once a week
+      - Several times a week
+      - About once a day
+      - Multiple times a day
+      required: false
+    - id: 11
+      name: content_types
+      label: Content Types Used
+      hint: Formats you published during the audit period.
+      type: select_multiple
+      options:
+      - Photos and graphics
+      - Short vertical video
+      - Stories
+      - Long-form video
+      - Text posts
+      - Links and articles
+      - Polls and interactive posts
+      - Live streams
+      - User-generated content
+      required: false
+    - id: 12
+      name: goals
+      label: Social Media Goals
+      hint: What this account is meant to achieve. This shapes the audit recommendations.
+      type: select_multiple
+      options:
+      - Brand awareness
+      - Community engagement
+      - Website traffic
+      - Lead generation
+      - Online sales
+      - Customer support
+      - Recruiting
+      required: false
+    - id: 13
+      name: challenges
+      label: Current Challenges
+      hint: Problems you want the audit to focus on.
+      type: select_multiple
+      options:
+      - Low engagement
+      - Declining reach
+      - Inconsistent posting
+      - Negative or spam comments
+      - Unclear branding
+      - Hard to measure results
+      - Not sure yet
+      required: false
+    - id: 14
       name: notes
-      label: notes_label
-      hint: null
+      label: Additional Notes
+      hint: Anything else the auditor should know, such as planned campaigns or past audits.
       type: note
       options: []
       required: false

@@ -1,195 +1,152 @@
 inputSchema:
   type: object
   properties:
-    title: structural_steel_work_inspection_form
+    title: Structural Steel Work Inspection Checklist
     pages:
     - id: 1
-      name: general_information
-      label: General Information
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: The project or building where the steel work was inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: structural_steel_work_performed
-      label: Structural Steel Work Performed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: location_or_level
+      label: Area Or Level Inspected
+      hint: The zone covered by this inspection, e.g. Level 3 grid lines A-D.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: structural_steel_details
-      label: Structural Steel Details
-      hint: null
-      type: select_one
-      options:
-      - Steel Type
-      - Steel Size
-      - Other
-      required: false
+      name: inspector_name
+      label: Inspector Name
+      hint: Who performed the inspection.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: structural_steel_installed
-      label: Structural Steel Installed
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: When the inspection took place.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: work_type
+      label: Steel Work Inspected
+      hint: Check every category of work covered by this inspection.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: modification_type
-      label: Modification Type
-      hint: null
-      type: select_one
-      options:
-      - Welding
-      - Drilling
-      - Cutting
-      - Other
+      - New column erection
+      - Beam installation
+      - Bracing and connections
+      - Modification of existing steel
+      - Removal of steel
+      - Fireproofing
+      - Coating and painting
       required: false
     - id: 6
-      name: modification_method
-      label: Modification Method
-      hint: null
+      name: member_types
+      label: Member Types Checked
+      hint: The steel elements examined during the walk.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Columns
+      - Beams and girders
+      - Bracing
+      - Connections and bolts
+      - Base plates
+      - Deck support members
       required: false
     - id: 7
-      name: structural_steel_removed
-      label: Structural Steel Removed
-      hint: null
+      name: alignment_status
+      label: Alignment And Plumb Status
+      hint: How measured alignment compares to the project tolerance.
+      type: select_one
+      options:
+      - Within tolerance
+      - Minor deviations noted
+      - Out of tolerance, corrective action required
+      required: false
+    - id: 8
+      name: connection_check
+      label: Connections Verified
+      hint: Progress of bolted and welded connection verification.
+      type: select_one
+      options:
+      - All connections verified
+      - Some pending verification
+      - Deficiencies found
+      required: false
+    - id: 9
+      name: welding_quality
+      label: Welding Quality Observed
+      hint: Visual assessment of welds in scope.
+      type: select_one
+      options:
+      - Acceptable
+      - Rework needed
+      - No welding in scope
+      required: false
+    - id: 10
+      name: surface_condition
+      label: Surface And Coating Condition
+      hint: State of protective coatings and steel surfaces.
+      type: select_one
+      options:
+      - Intact
+      - Minor damage
+      - Damaged, repair required
+      required: false
+    - id: 11
+      name: deviations_found
+      label: Deviations Or Defects Found
+      hint: Check everything observed that departs from the specification.
       type: select_multiple
+      options:
+      - None found
+      - Misaligned members
+      - Missing or loose bolts
+      - Weld defects
+      - Damaged coating
+      - Visible corrosion
+      - Other
+      required: false
+    - id: 12
+      name: corrective_action_required
+      label: Corrective Action Required
+      hint: Whether fixes are needed before the work can proceed.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Pending engineering review
       required: false
-    - id: 8
-      name: inspection_comments
-      label: Inspection Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: date_of_inspection
-      label: Date.reported
-      hint: null
+    - id: 13
+      name: correction_deadline
+      label: Correction Deadline
+      hint: Date by which corrections must be complete.
       type: date
       options: []
       required: false
-    - id: 10
-      name: time_of_inspection
-      label: Time.reported
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: inspector_name
-      label: Inspector Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: inspector_signature
-      label: Inspector Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: structural_steel_work_ins_reported
-      label: Structural Steel Work Ins.reported
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 14
-      name: structural_steel_work_completed
-      label: Structural Steel Work Completed
-      hint: null
+      name: drawings_reference
+      label: Drawing Or Specification Reference
+      hint: Which drawings or specs the inspection was checked against.
       type: text
       options: []
       required: false
     - id: 15
-      name: structural_steel_work_inspep
-      label: Structural Steel Work Inspep
-      hint: null
+      name: inspector_signoff
+      label: Inspector Sign-Off Name
+      hint: Name of the inspector accepting this record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: structural_steel_work_insep
-      label: Structural Steel Work Insep
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: structural_steel_work_inspet
-      label: Structural Steel Work Inspet
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: structuralistency_steel_work_inspeted
-      label: Structural Insensity Steel Work Inspeted
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: structural_steel_work_inspetedt
-      label: Structural Insensity Steel Work Inspetedt
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: structural_steel_work_inspeteded
-      label: Structural Insensity Steel Work Inspeteded
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: structural_steel_work_inspetedede
-      label: Structural Insensity Steel Work Inspetedede
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: structural_steel_work_inspetededt
-      label: Structural Insensity Steel Work Inspetededt
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: structural_steel_work_inspetededdt
-      label: Structural Insensity Steel Work Inspetededdt
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: structural_steel_work_inspetededded
-      label: Structural Insensity Steel Work Inspetededded
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: structural_steel_work_inspetededdedt
-      label: Structural Insensity Steel Work Inspetededdedt
-      hint: null
+      name: comments
+      label: Comments
+      hint: Details on any finding, including exact locations and measurements.
       type: text
       options: []
       required: false

@@ -1,19 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: lash_extension_intake_form
+    title: Lash Extension Intake Form
     pages:
     - id: 1
-      name: client_information
-      label: Client Information
-      hint: null
+      name: client_name
+      label: Client Full Name
+      hint: Enter your full name.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: client_email
+      label: Client Email
+      hint: We'll send your appointment confirmation and reminders here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: client_phone
+      label: Client Phone Number
+      hint: A number in case we need to reach you about your appointment.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
       name: lash_extension_type
-      label: Lash extension type
-      hint: null
+      label: Lash Extension Type
+      hint: Select the type of lash service you would like.
       type: select_one
       options:
       - Lash Lift
@@ -22,174 +36,87 @@ inputSchema:
       - Mega Volume Lash
       - Hybrid Lash
       - Mega Hybrid Lash
-      - Mega Volume Hybrid Lash
-      required: false
-    - id: 3
-      name: lash_length
-      label: Lash length
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 5
+      name: desired_lash_length
+      label: Desired Lash Length
+      hint: Select the length you prefer for your lash set.
+      type: select_one
       options:
       - 10mm
       - 12mm
       - 15mm
       - 18mm
       - 20mm
-      required: false
-    - id: 4
-      name: num_lashes
-      label: Number of Lashes
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: technician_name
-      label: Technician Name
-      hint: Please enter your name as it appears on your license
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: appointment_date
-      label: Appointment Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: current_lash_state
+      label: Do You Currently Have Lash Extensions
+      hint: Let us know if you already have extensions, as this affects removal and application time.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: allergies_or_sensitivities
+      label: Allergies Or Eye Sensitivities
+      hint: Select Yes if you have any known allergies or eye sensitivities to adhesives or products.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      required: true
     - id: 8
-      name: lash_certificate
-      label: Lash certificate
-      hint: null
+      name: eye_condition
+      label: Eye Condition Or Recent Treatment
+      hint: Optional - note any eye condition, injury, or recent treatment (such as eye surgery) the technician should know about.
       type: text
       options: []
       required: false
     - id: 9
+      name: appointment_date
+      label: Appointment Date
+      hint: Select the date of your lash appointment.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: appointment_time
+      label: Appointment Time
+      hint: Select the time of your lash appointment.
+      type: time
+      options: []
+      required: true
+    - id: 11
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Choose how you plan to pay for the service.
       type: select_one
       options:
       - Credit Card
       - Cash
-      - Check
-      required: false
-    - id: 10
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Other
+      required: true
     - id: 12
-      name: payment_time
-      label: Payment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
       name: client_signature
       label: Client Signature
-      hint: null
+      hint: Type your full name to confirm the service details and consent.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: technician_signature
-      label: Technician Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: date
-      label: Date
-      hint: null
+      required: true
+    - id: 13
+      name: signature_date
+      label: Signature Date
+      hint: The date you are agreeing to this intake form.
       type: date
       options: []
-      required: false
-    - id: 16
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: client_name
-      label: Client Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: Notes
-      hint: null
+      required: true
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details the technician should know about your appointment.
       type: note
       options: []
       required: false

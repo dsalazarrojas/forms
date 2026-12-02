@@ -1,38 +1,39 @@
-# wildfire_risk_assessment_form - Help Guide
+# Wildfire Risk Assessment - Help Guide
+
 ## Purpose
-This form is used for reporting a wildfire risk assessment. It is essential to fill out this form accurately and completely to ensure that the information is useful for wildfire risk management and mitigation.
+This form records a structured on-site wildfire risk assessment for a specific property, building, or land area. Property owners, land managers, fire wardens, and safety officers use it to capture the conditions that influence fire behavior, such as vegetation, topography, wind exposure, water availability, and current mitigation measures. The completed form gives local officials a shared record they can use to prioritize clearing, defensible-space work, and evacuation planning.
 
 ## How To Complete This Form
-1. Read the form carefully before starting to fill it out.
-2. Answer all required fields, marked with an asterisk (*).
-3. Select all relevant options for each field.
-4. Enter any additional comments or notes in the "notes" field.
-5. Review your form before submitting it.
+1. Walk the site before filling the form out, and record current conditions rather than planned or seasonal ones.
+2. Answer every required field, marked with an asterisk (*).
+3. On multi-select questions, choose all options that apply to the site.
+4. If you are not certain about a detail, choose "Not Sure" or note the uncertainty rather than guessing.
+5. Review the assessment with the site owner before submitting.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (`1`, `text`, optional): A brief introduction to the wildfire risk assessment.
-* **land_use** (`2`, `select_multiple`, required): Select all land use categories that apply to the area being assessed. (e.g., urban, rural, industrial, etc.)
-* **vegetation** (`3`, `select_one`, optional): Select the type of vegetation that is present in the area being assessed. (e.g., trees, grass, brush, etc.)
-* **topography** (`4`, `select_multiple`, optional): Select all topography types that apply to the area being assessed. (e.g., flat, sloping, etc.)
-* **wind** (`5`, `select_one`, optional): Select the wind speed category that applies to the area being assessed. (e.g., low, moderate, etc.)
-* **weather** (`6`, `select_multiple`, optional): Select all weather types that apply to the area being assessed. (e.g., dry, wet, etc.)
-* **water_source** (`7`, `select_one`, optional): Select the water source category that applies to the area being assessed. (e.g., river, lake, etc.)
-* **previous_wildfires** (`8`, `select_multiple`, optional): Select all previous wildfire occurrences in the area being assessed. (e.g., yes, no, etc.)
-* **fire_protocols** (`9`, `text`, required): Provide any fire protocols or procedures that apply to the area being assessed.
-* **mitigation_strategies** (`10`, `select_multiple`, optional): Select all mitigation strategies that apply to the area being assessed. (e.g., Good, Fair, etc.)
-* **contact_info** (`11`, `text`, required): Enter your contact information, including your name and phone number.
-* **submit** (`12`, `text`, optional): Enter any additional comments or notes about the form submission.
-* **notes** (`13`, `note`, optional): Enter any additional comments or notes about the area being assessed.
-* **email** (`14`, `email`, required): Enter your email address.
-* **phone** (`15`, `text`, required): Enter your phone number.
-* **submit_button** (`16`, `text`, optional): This field is not used for form submission.
-* **fire_department** (`17`, `select_one`, required): Select if a local fire department is involved.
-* **fire_department_contact** (`18`, `text`, required): Enter the contact information of the local fire department.
-* **fire_department_phone** (`19`, `text`, optional): Enter the phone number of the local fire department.
-* **fire_department_email** (`20`, `text`, optional): Enter the email address of the local fire department.
-* **submit_form** (`21`, `text`, optional): This field is not used for form submission.
-* **fire_department_address** (`22`, `text`, required): Enter the address of the local fire department.
-* **submit_button** (`23`, `text`, optional): This field is not used for form submission.
-* **emergency_contact** (`24`, `text`, optional): Enter the emergency contact information.
-* **emergency_contact_phone** (`25`, `text`, optional): Enter the phone number of the emergency contact.
+* **Property or Area Address** (`1`, text, required): Enter the street address or a clear location description so officials can find the site.
+* **Assessment Date** (`2`, date, required): Use the date the inspection was actually completed.
+* **Assessor Name** (`3`, text, required): Your name, or the name of the person who performed the assessment, so follow-up questions can be routed correctly.
+* **Land Use** (`4`, multi-select, required): Select every way the land is currently used. Mixed use is common, so choose more than one if needed.
+* **Dominant Vegetation** (`5`, single-select, required): Choose the vegetation type that covers most of the area. This is a key driver of fire intensity and spread.
+* **Topography** (`6`, single-select, required): Select the terrain category that best fits the area. Fires spread faster uphill, so steep or ridgeline sites carry higher risk.
+* **Wind Exposure** (`7`, single-select, required): Estimate how open the site is to strong, dry winds, which can push a fire rapidly.
+* **Recent Weather Conditions** (`8`, multi-select, required): Select all conditions that describe the weeks before the assessment.
+* **On-Site Water Source** (`9`, single-select, required): Choose the closest water source that could support firefighting, or "None on Site" if there is no reliable source.
+* **Previous Wildfires in the Area** (`10`, single-select, required): Note whether the area burned within the past 10 years.
+* **Previous Wildfire Details** (`11`, text, optional): If a previous fire occurred, note the approximate year, size, or locations.
+* **Defensible Space Around Structures** (`12`, single-select, required): Measure the cleared space between vegetation and any structures. This is one of the most effective risk-reduction actions.
+* **Fire-Resistant Roof** (`13`, single-select, optional): Answer only if structures exist on the site.
+* **Evacuation Access** (`14`, single-select, required): Rate how easily people and vehicles can leave the area in an emergency.
+* **Mitigation Strategies in Place** (`15`, multi-select, required): Select all measures already implemented on the site, or "None in Place".
+* **Local Fire Department Involved** (`16`, single-select, required): Say whether a fire department or district already oversees this property.
+* **Fire Department Name** (`17`, text, optional): Provide the name so officials can be contacted directly.
+* **Fire Department Email** (`18`, email, optional): Email address for the fire department contact, if one is on file.
+* **Emergency Contact Name** (`19`, text, required): Name of a person who can be reached about fire safety at the site.
+* **Emergency Contact Phone** (`20`, text, required): Phone number for the emergency contact.
+* **Your Email** (`21`, email, required): Address where the completed assessment should be sent.
+* **Additional Notes** (`22`, text, optional): Add anything else about site conditions, access, or fire history that officials should know.
+
+## Before publishing
+Before you publish this form, confirm the assessment questions align with the fire-hazard and building-code rules that actually apply in your jurisdiction, and have a local fire official review the response fields. This form records site conditions and observations; it is not an official fire-safety clearance, insurance finding, or regulatory determination, so the help text and any confirmation message must not claim one. If the form is public, decide who should receive the property addresses, emergency contact names, and phone numbers it collects, and apply access controls or consent wording accordingly.

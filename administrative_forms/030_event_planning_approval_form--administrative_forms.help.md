@@ -1,59 +1,35 @@
-# event_planning_approval_form - Help Guide
+# Event Planning Approval Form - Help Guide
 ## Purpose
-The event planning approval form is a necessary tool for event planning within the organization. It serves to gather essential event details and obtain approval from authorized approvers.
+The Event Planning Approval Form is used by staff or organizers to request formal approval to plan and host an organizational event. It is completed by the event requester and collects the event name and description, date and location, expected attendance, budget estimate and breakdown, funding source, and the approving manager. Leadership uses it to assess feasibility, alignment, and resources before authorizing the event.
 
 ## How To Complete This Form
-### Step 1: Enter Event Details
-- **Event Date**: Enter the date of the event.
-- **Event Time**: Enter the time of the event (optional).
-- **Event Location**: Enter the location of the event.
-- **Event Details**: Provide a brief description of the event.
-- **Budget**: Enter the budget for the event.
-### Step 2: Enter Approver Information
-- **Submitter's Email**: Enter your email address.
-- **Submitter's Phone**: Enter your phone number.
-- **Submitter's Name**: Enter your name.
-- **Approver's Name**: Enter the name of the authorized approver (optional).
-- **Approver's Email**: Enter the email address of the authorized approver (optional).
-- **Approver's Phone**: Enter the phone number of the authorized approver (optional).
-- **Approver's Signature**: Obtain the signature of the authorized approver.
-### Step 3: Complete and Approve
-- **Event Budget Breakdown**: Provide a breakdown of the event budget (optional).
-- **Event Budget Notes**: Enter any additional notes regarding the event budget (optional).
-- **Approver Comments**: Enter comments from the authorized approver (optional).
-- **Approver Notes**: Enter any notes from the authorized approver (optional).
-- **Approver Name2**: Enter the name of the secondary authorized approver (optional).
-- **Approver Phone2**: Enter the phone number of the secondary authorized approver (optional).
-- **Approver Email2**: Enter the email address of the secondary authorized approver (optional).
-- **Approver Signature2**: Obtain the signature of the secondary authorized approver (optional).
+1. Enter your name, email, and phone so approvers can reach you with questions.
+2. Provide the event title, a concise description, date, time, location, and expected headcount.
+3. Enter the estimated total budget, list the breakdown, and select the funding source.
+4. Name the approving manager, add their email if known, note any risks or special requirements, add comments, and submit.
 
 ## Field-by-Field Explanation
-* **Event Date** (`event_date`, `date`, required): Enter the date of the event.
-* **Event Time** (`event_time`, `time`, optional): Enter the time of the event.
-* **Event Location** (`event_location`, `text`, required): Enter the location of the event.
-* **Event Details** (`event_details`, `text`, optional): Provide a brief description of the event.
-* **Budget** (`budget`, `number`, required): Enter the budget for the event.
-* **Event Budget Breakdown** (`event_budget_breakdown`, `text`, optional): Provide a breakdown of the event budget.
-* **Event Budget Notes** (`event_budget_notes`, `note`, optional): Enter any additional notes regarding the event budget.
-* **Submitter's Email** (`submitter_email`, `email`, required): Enter your email address.
-* **Submitter's Phone** (`submitter_phone`, `text`, required): Enter your phone number.
-* **Submitter's Name** (`submitter_name`, `text`, required): Enter your name.
-* **Approver Name** (`approver_name`, `text`, optional): Enter the name of the authorized approver (if necessary).
-* **Approver's Email** (`approver_email`, `email`, optional): Enter the email address of the authorized approver (if necessary).
-* **Approver's Phone** (`approver_phone`, `text`, optional): Enter the phone number of the authorized approver (if necessary).
-* **Approver's Signature** (`approver_signature`, `text`, required): Obtain the signature of the authorized approver.
-* **Date** (`approver_date`, `date`, required): Enter the date of the approval.
-* **Time** (`approver_time`, `time`, optional): Enter the time of the approval.
-* **Location** (`approver_location`, `text`, optional): Enter the location of the approval.
-* **Comments** (`comments`, `text`, optional): Enter comments from the authorized approver (if necessary).
-* **Approver Comments** (`approver_comments`, `text`, optional): Enter any comments from the authorized approver (if necessary).
-* **Approver Notes** (`approver_notes`, `note`, optional): Enter any notes from the authorized approver (if necessary).
-* **Approver Name2** (`approver_name2`, `text`, optional): Enter the name of the secondary authorized approver (if necessary).
-* **Approver Phone2** (`approver_phone2`, `text`, optional): Enter the phone number of the secondary authorized approver (if necessary).
-* **Approver Email2** (`approver_email2`, `text`, optional): Enter the email address of the secondary authorized approver (if necessary).
-* **Approver Signature2** (`approver_signature2`, `text`, optional): Obtain the signature of the secondary authorized approver (if necessary).
+* **Requester Name** (`requester_name`, text, required): Person submitting the request.
+* **Requester Email** (`requester_email`, email, required): For approval notifications.
+* **Requester Phone** (`requester_phone`, text, optional): Best contact for follow-up.
+* **Event Title** (`event_title`, text, required): Short descriptive name.
+* **Event Description** (`event_description`, text, required): Purpose, audience, and main activities.
+* **Event Date** (`event_date`, date, required): Primary event date.
+* **Event Time** (`event_time`, time, optional): Start time.
+* **Event Location** (`event_location`, text, required): Venue name or address.
+* **Expected Attendees** (`expected_attendees`, number, optional): Estimated headcount.
+* **Estimated Budget** (`estimated_budget`, number, required): Total cost estimate (numbers only).
+* **Budget Breakdown** (`budget_breakdown`, text, optional): Itemized costs — venue, catering, AV, etc.
+* **Funding Source** (`funding_source`, select_one, optional): Department Budget, Sponsorship, Ticket Sales, Grant, Combination, or Other.
+* **Approving Manager** (`approver_name`, text, required): Authorized approver.
+* **Approver Email** (`approver_email`, email, optional): For routing.
+* **Risks and Special Requirements** (`risks_and_requirements`, text, optional): Permits, safety, accessibility, catering.
+* **Additional Comments** (`additional_comments`, text, optional): Other context for the approver.
 
 ## Tips
-- Make sure to fill out all required fields to ensure proper approval of the event.
-- Use a clear and concise writing style when filling out the event details and approver comments.
-- Be thorough in entering all relevant event details to avoid delays in the approval process.
+* Be specific about purpose and audience — approvers decide based on alignment with organizational goals.
+* Keep the budget breakdown itemized; a single total without detail often delays approval.
+* Submit well before the event date to allow time for venue booking and permit applications.
+
+## Before publishing
+This form initiates an internal approval workflow; it does not book venues, confirm vendors, or authorize spending until the approver formally grants approval. Route submissions to the named approver and finance reviewer, and make clear whether this approval also covers procurement or only concept approval. Limit budget visibility to authorized reviewers, retain submissions per your records policy, and ensure approvers verify permits, safety coverage, insurance, and accessibility before final sign-off. Customize attendee and budget ranges to match the event types you actually run.

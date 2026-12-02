@@ -1,201 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: Recurring Payment Form
+    title: Recurring Payment Authorization Form
     pages:
     - id: 1
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on the payment method
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Enter the email where payment receipts should be sent
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about this payment
       type: text
       options: []
       required: false
-    - id: 2
-      name: payment_frequency
-      label: Payment Frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: true
-    - id: 3
-      name: payment_amount
-      label: Payment Amount
-      hint: null
-      type: number
+    - id: 4
+      name: billing_address
+      label: Billing Address
+      hint: Enter your full billing address (street, city, state, ZIP)
+      type: text
       options: []
       required: true
-    - id: 4
-      name: payment_cycle
-      label: Payment Cycle
-      hint: null
-      type: select_one
-      options:
-      - Monthly
-      - One-time
-      required: true
     - id: 5
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: payment_for
+      label: Payment For
+      hint: Briefly describe what this recurring payment covers (e.g. membership, subscription, service)
+      type: text
       options: []
       required: true
     - id: 6
-      name: billing_email
-      label: Billing Email
-      hint: null
-      type: email
+      name: payment_amount
+      label: Payment Amount
+      hint: Enter the amount to be charged each billing cycle (numbers only, e.g. 49.99)
+      type: number
       options: []
       required: true
     - id: 7
-      name: billing_phone
-      label: Billing Phone
-      hint: null
-      type: text
-      options: []
+      name: payment_frequency
+      label: Payment Frequency
+      hint: Select how often the payment will be charged
+      type: select_one
+      options:
+      - Weekly
+      - Every Two Weeks
+      - Monthly
+      - Quarterly
+      - Annually
       required: true
     - id: 8
-      name: billing_address
-      label: Billing Address
-      hint: null
-      type: note
+      name: start_date
+      label: First Payment Date
+      hint: Select the date of the first charge
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Preferred Payment Method
+      hint: Select how you would like to pay
+      type: select_one
+      options:
+      - Bank Transfer (ACH)
+      - Credit Card
+      - Debit Card
+      required: true
     - id: 10
-      name: payment_frequency_3
-      label: Payment Frequency 3
-      hint: null
+      name: authorization
+      label: Authorization to Charge
+      hint: Confirm that you authorize recurring charges as described above
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
+      - I authorize recurring charges as described above
+      - I do not authorize at this time
+      required: true
     - id: 11
-      name: payment_frequency_4
-      label: Payment Frequency 4
-      hint: null
+      name: cancellation_ack
+      label: Cancellation Policy Acknowledgment
+      hint: Confirm you understand how to cancel (see instructions in the help guide)
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
+      - I understand how to cancel this recurring payment
+      - I need more information about cancellation
+      required: true
     - id: 12
-      name: payment_frequency_5
-      label: Payment Frequency 5
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 13
-      name: payment_amount_2
-      label: Payment Amount 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: payment_cycle_2
-      label: Payment Cycle 2
-      hint: null
-      type: select_one
-      options:
-      - Monthly
-      - One-time
-      required: false
-    - id: 15
-      name: start_date_2
-      label: Start Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: billing_email_2
-      label: Billing Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 17
-      name: billing_phone_2
-      label: Billing Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: billing_address_2
-      label: Billing Address 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: payment_terms_2
-      label: Payment Terms 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: payment_frequency_6
-      label: Payment Frequency 6
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 21
-      name: payment_amount_3
-      label: Payment Amount 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: payment_cycle_3
-      label: Payment Cycle 3
-      hint: null
-      type: select_one
-      options:
-      - Monthly
-      - One-time
-      required: false
-    - id: 23
-      name: start_date_3
-      label: Start Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: billing_email_3
-      label: Billing Email 3
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: billing_phone_3
-      label: Billing Phone 3
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any special instructions or questions (optional)
       type: text
       options: []
       required: false

@@ -12,68 +12,87 @@
 inputSchema:
   type: object
   properties:
-    title: weekly_department_inspection_form
+    title: Weekly Department Inspection Form
     pages:
     - id: 1
       name: department_name
-      label: department_name
-      hint: null
+      label: Department Name
+      hint: Enter the name of the department or area being inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: supervisor_name
-      label: supervisor_name
-      hint: null
+      label: Supervisor or Inspector Name
+      hint: Enter the name of the supervisor or inspector performing the inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: inspection_date
-      label: inspection_date
-      hint: null
+      label: Inspection Date
+      hint: Select the date the inspection was performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: inspection_time
-      label: inspection_time
-      hint: null
+      label: Inspection Time
+      hint: Optional. Select the time the inspection was performed if it was scheduled.
       type: time
       options: []
       required: false
     - id: 5
       name: areas_of_interest
-      label: areas_of_interest
-      hint: null
+      label: Areas of Interest
+      hint: Optional. List the areas checked, such as equipment, cleanliness, or safety.
       type: text
       options: []
       required: false
     - id: 6
       name: observations
-      label: observations
-      hint: null
+      label: Observations
+      hint: Optional. Document any notable findings from the inspection.
       type: text
       options: []
       required: false
     - id: 7
       name: corrective_actions
-      label: corrective_actions
-      hint: null
+      label: Corrective Actions
+      hint: Optional. Describe any actions taken or planned to address issues found.
       type: text
       options: []
       required: false
     - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: overall_result
+      label: Overall Result
+      hint: Select the overall result of the inspection.
+      type: select_one
+      options:
+      - Passed
+      - Passed with Notes
+      - Failed
+      required: true
     - id: 9
-      name: signature
-      label: signature
-      hint: null
+      name: follow_up_needed
+      label: Follow-Up Needed
+      hint: Select Yes if a follow-up inspection is required.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 10
+      name: notes
+      label: Notes
+      hint: Optional. Add any additional comments, such as photo references or supporting information.
       type: text
       options: []
       required: false
+    - id: 11
+      name: signature
+      label: Inspector Signature
+      hint: Enter your name to confirm you completed and reviewed the inspection.
+      type: text
+      options: []
+      required: true

@@ -1,26 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: post_war_era_analysis_survey
+    title: Post-War Era Analysis Survey
     pages:
     - id: 1
-      name: demographics
-      label: demographic_details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: opinions
-      label: in_depth_opinions
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: demographics
-      label: age_group
-      hint: null
-      type: number
+      name: intro_header
+      label: -- About You --
+      hint: Section heading. No action needed.
+      type: note
       options: []
       required: false
+    - id: 2
+      name: age_group
+      label: Age Group
+      hint: Select the age range that applies to you.
+      type: select_one
+      options:
+      - Under 18
+      - 18-25
+      - 26-35
+      - 36-45
+      - 46-55
+      - 56-65
+      - Over 65
+      required: true
+    - id: 3
+      name: residence_region
+      label: Country or Region
+      hint: Where you currently live.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: era_connection
+      label: Connection to the Post-War Era
+      hint: How you are connected to the post-war era.
+      type: select_one
+      options:
+      - I or my family lived through it
+      - I have learned about it from family or community
+      - I have studied it
+      - No direct connection
+      required: true
+    - id: 5
+      name: opinions_header
+      label: -- Your Views --
+      hint: Section heading. No action needed.
+      type: note
+      options: []
+      required: false
+    - id: 6
+      name: economic_change
+      label: Views on Economic Change
+      hint: How do you view the economic changes of the post-war era?
+      type: select_one
+      options:
+      - Very positive
+      - Somewhat positive
+      - Neutral
+      - Somewhat negative
+      - Very negative
+      required: false
+    - id: 7
+      name: social_change
+      label: Views on Social Change
+      hint: How do you view the social changes of the post-war era?
+      type: select_one
+      options:
+      - Very positive
+      - Somewhat positive
+      - Neutral
+      - Somewhat negative
+      - Very negative
+      required: false
+    - id: 8
+      name: lessons_for_today
+      label: Lessons for Today
+      hint: What lessons from the post-war era do you think still matter today?
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: in_depth_opinions
+      label: In-Depth Opinions
+      hint: Share your thoughts and opinions about the post-war era in detail.
+      type: text
+      options: []
+      required: true

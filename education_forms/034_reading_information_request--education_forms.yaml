@@ -1,54 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: reading_information_request
+    title: Student Reading Interest Survey
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Optional. Only needed if you want personalized book recommendations.
       type: text
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: grade_level
+      label: Grade Level
+      hint: Keeps suggestions age-appropriate.
+      type: select_one
+      options:
+      - Elementary (K-5)
+      - Middle School (6-8)
+      - High School (9-12)
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Optional. Where recommendations are sent if you request them below.
       type: email
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reading_frequency
+      label: How Often Do You Read for Fun?
+      hint: Outside assigned school reading, in a typical week.
+      type: select_one
+      options:
+      - Every day
+      - A few times a week
+      - About once a week
+      - Rarely
+      - Only when it is assigned
+      required: true
     - id: 5
-      name: reading_preferences
-      label: Reading preferences
-      hint: What kind of books do you prefer?
-      type: text
-      options: []
-      required: false
+      name: favorite_genres
+      label: Favorite Genres
+      hint: Select all that apply. There are no wrong answers.
+      type: select_multiple
+      options:
+      - Adventure
+      - Fantasy
+      - Science fiction
+      - Mystery or thriller
+      - Graphic novels
+      - History and biography
+      - Realistic fiction
+      - Nonfiction and how-to
+      - Poetry
+      required: true
     - id: 6
-      name: background
-      label: Background
-      hint: null
-      type: text
-      options: []
+      name: preferred_formats
+      label: Formats You Enjoy
+      hint: Select all that apply. All of these count as reading.
+      type: select_multiple
+      options:
+      - Print books
+      - E-books
+      - Audiobooks
+      - Magazines or comics
+      - Long-form articles online
       required: false
     - id: 7
-      name: other
-      label: Other
-      hint: null
+      name: book_you_loved
+      label: A Book You Loved
+      hint: Optional. One title tells us more than a dozen checkboxes.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: reading_barriers
+      label: What Makes Reading Hard Sometimes?
+      hint: Select all that apply. Honest answers help us help you.
+      type: select_multiple
+      options:
+      - Finding time to read
+      - Finding books that interest me
+      - Long texts feel tiring
+      - Trouble concentrating
+      - English is not my first language
+      - Nothing, I enjoy reading
+      required: true
+    - id: 9
+      name: reading_goal
+      label: Your Reading Goal This Term
+      hint: What would you like to change about your reading?
+      type: select_one
+      options:
+      - Read more often
+      - Try new genres
+      - Finish longer books
+      - Understand what I read better
+      - No goal right now
+      required: false
+    - id: 10
+      name: outside_interests
+      label: Hobbies and Interests Outside School
+      hint: Optional. We can often connect what you love to something great to read.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: reading_language
+      label: Preferred Reading Language
+      hint: The language you read most comfortably in.
+      type: select_one
+      options:
+      - English
+      - Spanish
+      - Both English and Spanish
+      - Another language
+      required: false
+    - id: 12
+      name: wants_recommendations
+      label: Want Personalized Recommendations?
+      hint: If yes, include your name and email above so we can send suggestions.
+      type: select_one
+      options:
+      - "Yes"
+      - "No"
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Anything Else We Should Know
+      hint: Optional. Anything about your reading life the questions missed.
       type: text
       options: []
       required: false

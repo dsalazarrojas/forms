@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: rural_development_awareness_survey
+    title: Rural Development Awareness Survey
     pages:
     - id: 1
       name: introduction
       label: Introduction
-      hint: null
+      hint: Read this information about introduction before continuing.
       type: note
       options: []
       required: false
     - id: 2
       name: name
-      label: name
-      hint: null
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
       required: true
     - id: 3
       name: department
-      label: department
-      hint: null
+      label: Department or Organization
+      hint: Select the department you currently work in.
       type: text
       options: []
       required: true
     - id: 4
       name: designation
-      label: designation
-      hint: null
+      label: Designation or Job Title
+      hint: Enter your designation or job title.
       type: text
       options: []
       required: true
     - id: 5
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address for email address.
       type: email
       options: []
       required: true
     - id: 6
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter your phone number.
       type: text
       options: []
       required: true
     - id: 7
       name: awareness
-      label: awareness
-      hint: null
+      label: Awareness of Rural Development Programs
+      hint: Select the option that best describes awareness of rural development programs.
       type: select_one
       options:
       - rural development program
@@ -57,43 +57,43 @@ inputSchema:
       required: true
     - id: 8
       name: knowledge
-      label: knowledge
-      hint: null
+      label: Knowledge of Rural Development
+      hint: Enter your knowledge of rural development.
       type: text
       options: []
       required: true
     - id: 9
       name: suggestion
-      label: suggestion
-      hint: null
+      label: Suggestions for Rural Development
+      hint: Enter your suggestions for rural development.
       type: text
       options: []
       required: true
     - id: 10
       name: submission
-      label: submission
-      hint: null
+      label: Submission Date
+      hint: Select the date for submission date.
       type: date
       options: []
       required: true
     - id: 11
       name: follow_up
-      label: follow_up
-      hint: null
+      label: Preferred Follow-Up Time
+      hint: Select the time for preferred follow-up time.
       type: time
       options: []
       required: true
     - id: 12
       name: comments
-      label: comments
-      hint: null
+      label: Additional Comments
+      hint: Enter your additional comments.
       type: text
       options: []
       required: false
     - id: 13
       name: assigned_tool
-      label: assigned_tool
-      hint: null
+      label: Assigned Tool
+      hint: Select the option that best describes assigned tool.
       type: select_one
       options:
       - jotform
@@ -101,29 +101,29 @@ inputSchema:
       required: false
     - id: 14
       name: output_file
-      label: output_file
-      hint: null
+      label: Output File Name
+      hint: Enter your output file name.
       type: text
       options: []
       required: false
     - id: 15
       name: form_ids
-      label: form_ids
-      hint: null
+      label: Form Reference ID
+      hint: Enter a number for form reference id.
       type: number
       options: []
       required: true
     - id: 16
       name: assigned_user
-      label: assigned_user
-      hint: null
+      label: Assigned User
+      hint: Enter your assigned user.
       type: text
       options: []
       required: false
     - id: 17
       name: description
-      label: description
-      hint: null
+      label: Additional Description
+      hint: Enter your additional description.
       type: text
       options: []
       required: false

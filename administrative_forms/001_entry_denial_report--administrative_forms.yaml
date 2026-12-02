@@ -12,54 +12,68 @@
 inputSchema:
   type: object
   properties:
-    title: entry_denial_report
+    title: Entry Denial Incident Report
     pages:
     - id: 1
-      name: incident_details
-      label: incident_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: reason_for_denial
-      label: reason_for_denial
-      hint: null
-      type: text
+      name: report_date
+      label: Date of Denial
+      hint: Date when entry was denied, in your local time zone.
+      type: date
       options: []
       required: true
+    - id: 2
+      name: report_time
+      label: Time of Denial
+      hint: Approximate time entry was denied.
+      type: time
+      options: []
+      required: false
     - id: 3
-      name: evidence_uploader
-      label: evidence_uploader
-      hint: null
+      name: location
+      label: Facility and Entry Point
+      hint: Building name, gate, door, or checkpoint where access was denied.
       type: text
       options: []
       required: true
     - id: 4
-      name: upload_date
-      label: upload_date
-      hint: null
-      type: date
+      name: person_denied
+      label: Person Denied Entry
+      hint: Full name of the individual denied, or "unknown/declined to identify" if not provided.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: upload_time
-      label: upload_time
-      hint: null
-      type: time
+      name: reason_for_denial
+      label: Reason for Denial
+      hint: Specific policy or safety basis, for example expired credentials, no appointment, or prohibited item.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: upload_file
-      label: upload_file
-      hint: null
+      name: incident_details
+      label: Incident Description
+      hint: What happened before, during, and after the denial. Include staff present and any statements made.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: evidence_files
+      label: Supporting Evidence
+      hint: List file names or IDs of photos, video, or scanned documents attached separately.
       type: text
       options: []
       required: false
-    - id: 7
-      name: submitter
-      label: submitters_name
-      hint: null
+    - id: 8
+      name: staff_name
+      label: Reporting Staff Name
+      hint: Name of the staff member completing this report.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: supervisor_notified
+      label: Supervisor Notified
+      hint: Name and time the supervisor was informed, or "not yet notified" if pending.
       type: text
       options: []
       required: false

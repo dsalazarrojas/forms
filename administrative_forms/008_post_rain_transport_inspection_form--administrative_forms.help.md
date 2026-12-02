@@ -1,35 +1,26 @@
-# post_rain_transport_inspection_form - Help Guide
+# Post-Rain Vehicle Safety Inspection - Help Guide
+
 ## Purpose
-The post-rain transport inspection form is used to inspect vehicles after a rainfall event to ensure they are roadworthy and safe for use.
+This inspection records the condition of transport vehicles after exposure to rain to confirm they are safe to return to service. It is used by fleet supervisors, drivers, and safety inspectors to document water-related checks before a vehicle is dispatched. The form captures the vehicle identity, checkpoints inspected, and a clear pass/fail decision for the maintenance log.
 
 ## How To Complete This Form
-1. Fill out the form with the required information, including user name, vehicle type, vehicle number, vehicle year, and vehicle make.
-2. Provide details about the vehicle condition, odometer reading, safety checkpoints, and vehicle mileage.
-3. Select the inspection result and add any additional comments if necessary.
-4. Enter your email address and phone number for contact purposes.
-5. Complete the form carefully and accurately to ensure that the vehicle is properly inspected and cleared for use.
+Start with your name, the date and time, and the vehicle's license plate and description. Enter the odometer and how long the vehicle was exposed, then check every safety checkpoint you actually inspected. Record the overall condition and final result, add contact details for follow-up, and note any defects in the comments.
 
 ## Field-by-Field Explanation
-* **User Name**: <name>, Enter your name as the person conducting the inspection.
-* **Vehicle Type**: <select_one>, Choose the type of vehicle being inspected (e.g., car, truck, bike, etc.).
-* **Vehicle Number**: <text>, Enter the vehicle registration number.
-* **Vehicle Year**: <number>, Enter the year of manufacture of the vehicle.
-* **Vehicle Make**: <text>, Enter the make of the vehicle (e.g., Toyota, Honda, etc.).
-* **Vehicle Model**: <text>, Enter the model of the vehicle (e.g., Corolla, Civic, etc.).
-* **Vehicle Color**: <text>, Enter the color of the vehicle.
-* **Vehicle Condition**: <select_multiple>, Select the condition of the vehicle (e.g., good, fair, poor).
-* **Odometer Reading**: <number>, Enter the current odometer reading.
-* **Safety Checkpoints**: <select_multiple>, Select the safety checkpoints that have been checked (e.g., brakes, steering, etc.).
-* **Vehicle Mileage**: <number>, Enter the current vehicle mileage.
-* **Inspection Date**: <date>, Enter the date of the inspection.
-* **Time of Inspection**: <time>, Enter the time of the inspection.
-* **Inspection Result**: <select_one>, Select the result of the inspection (e.g., pass, fail, etc.).
-* **Additional Comments**: <note>, Enter any additional comments or notes about the inspection.
-* **Email**: <email>, Enter your email address for contact purposes.
-* **Phone Number**: <text>, Enter your phone number.
-* **Vehicle Year 2**: <number>, Enter the year of manufacture of the vehicle (if different from the original vehicle).
-* **Vehicle Type 2**: <select_one>, Choose the type of vehicle being inspected (if different from the original vehicle).
-* **Vehicle Make 2**: <text>, Enter the make of the vehicle (if different from the original vehicle).
-* **Vehicle Model 2**: <text>, Enter the model of the vehicle (if different from the original vehicle).
-* **Vehicle Condition 2**: <select_multiple>, Select the condition of the vehicle (if different from the original vehicle).
-* **Vehicle Number 2**: <text>, Enter the vehicle registration number (if different from the original vehicle).
+* **Inspector Name** (`inspector_name`, text, required): Person performing the inspection.
+* **Inspection Date** (`inspection_date`, date, required): Day you inspected the vehicle.
+* **Inspection Time** (`inspection_time`, time, optional): When the inspection started.
+* **Vehicle Number / License Plate** (`vehicle_identifier`, text, required): Fleet number or plate as shown on the vehicle.
+* **Vehicle Make and Model** (`vehicle_details`, text, optional): Helpful for fleets with similar plates.
+* **Assigned Driver** (`driver_name`, text, optional): Driver who will operate the vehicle next.
+* **Odometer Reading (km)** (`odometer_reading`, number, required): Numeric reading without commas.
+* **Rain Exposure Duration** (`rain_exposure`, select_one, optional): Light/Brief through Continuous Heavy Rain.
+* **Post-Rain Safety Checkpoints** (`safety_checkpoints`, select_multiple, required): Brakes, tires, lights, wipers, undercarriage, engine bay, and cargo seals — check each item you examined.
+* **Overall Vehicle Condition** (`vehicle_condition`, select_one, required): Roadworthy, Minor Issues, or Major Issues — Do Not Operate.
+* **Inspection Result** (`inspection_result`, select_one, required): Pass — Cleared, Conditional Pass, or Fail — Grounded.
+* **Inspector Email** (`inspector_email`, email, optional): For the maintenance team to reach you.
+* **Inspector Phone** (`inspector_phone`, text, optional): Mobile contact.
+* **Additional Comments or Defects Noted** (`additional_comments`, text, optional): Free text for defects, water ingress locations, or photos referenced.
+
+## Before Publishing
+This checklist supports operational safety but does not replace a certified mechanical inspection or manufacturer service requirements. Tailor the checkpoint list to your vehicle types and local regulations (e.g., heavy-vehicle inspection rules), and require that any "Fail — Grounded" result routes directly to maintenance before dispatch. Store completed forms with the vehicle's service history and ensure only authorized fleet managers can mark a vehicle cleared for service.

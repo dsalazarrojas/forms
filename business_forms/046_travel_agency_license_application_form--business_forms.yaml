@@ -1,68 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: travel_agency_license_application_form
+    title: Travel Agency License Application
     pages:
     - id: 1
       name: agency_details
-      label: Agency Details
-      hint: null
+      label: Agency Legal Name
+      hint: Enter the registered legal name of the travel agency
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_details
-      label: Contact Details
-      hint: null
+      label: Primary Contact Person
+      hint: Enter the full name of the primary contact for this application
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: license_info
-      label: License Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: License Type Requested
+      hint: Select the license category you are applying for
+      type: select_one
+      options:
+      - New License
+      - Renewal
+      - Branch License
+      - Amendment to Existing License
+      required: true
     - id: 4
       name: agency_address
-      label: Agency Address
-      hint: null
+      label: Agency Business Address
+      hint: Enter the full street address, city, region, and postal code of the agency
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: business_name
-      label: Business Name
-      hint: null
+      label: Business Trading Name
+      hint: Enter the trading or DBA name if different from the legal name
       type: text
       options: []
       required: false
     - id: 6
       name: owner_name
-      label: Owner Name
-      hint: null
+      label: Owner or Director Name
+      hint: Enter the full legal name of the owner or managing director
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: owner_address
-      label: Owner Address
-      hint: null
+      label: Owner Residential Address
+      hint: Enter the residential address of the owner or director
       type: text
       options: []
       required: false
     - id: 8
       name: agency_phone
       label: Agency Phone
-      hint: null
+      hint: Enter the main business phone number
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: agency_email
       label: Agency Email
-      hint: null
+      hint: Enter the official business email for licensing correspondence
       type: email
       options: []
-      required: false
+      required: true

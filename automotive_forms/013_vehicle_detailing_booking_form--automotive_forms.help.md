@@ -1,38 +1,31 @@
-# vehicle detailing booking form - Help Guide
+# Vehicle Detailing Booking Form
+
 ## Purpose
-This form is for customers to book a vehicle detailing service for their vehicles. Please fill out the form with the required and optional information to ensure that we can provide the best service for your vehicle.
 
-## How To Complete This Form
-To complete this form, simply follow the instructions below:
+This form collects booking requests from customers who want a vehicle detailing service. It is used by customers to provide their contact details, vehicle information, desired service type, and preferred appointment timing, and by detailing shops to confirm availability, prepare service bay and materials, and contact the customer to finalize the appointment.
 
-1. Fill out the Customer Name field with your name as it appears on your identification.
-2. Enter the Make of your vehicle in the Vehicle Make field.
-3. Enter the Model of your vehicle in the Vehicle Model field.
-4. Enter the Year of your vehicle in the Vehicle Year field.
-5. Choose the type of service you require in the Service Type field. Our service types include:
-	* Vehicle Inspection
-	* Detailing
-	* Polishing
-	* Other (please specify in the Notes field)
-6. Select the date and time for the service in the Service Date and Service Time fields respectively.
-7. Enter your phone number in the Customer Phone field.
-8. Enter your email address in the Customer Email field.
-9. Add any additional notes about your vehicle or the service in the Notes field.
-10. Select the assigned user who will be performing the service from the Assigned User field.
+## How to Complete This Form
+
+1. Enter your name, phone, email, and service address or drop-off location.
+2. Enter your vehicle make, model, and year, then select the service type you want.
+3. Choose your preferred service date and time, add any notes about the vehicle or special requests, and submit. The shop will confirm the final appointment time.
 
 ## Field-by-Field Explanation
 
-* **Customer Name** (`customer_name`, text, optional): Enter your name as it appears on your identification.
-* **Vehicle Make** (`vehicle_make`, text, optional): Enter the make of your vehicle, e.g. Toyota, Honda, etc.
-* **Vehicle Model** (`vehicle_model`, text, optional): Enter the model of your vehicle, e.g. Corolla, Civic, etc.
-* **Vehicle Year** (`vehicle_year`, number, optional): Enter the year of your vehicle.
-* **Service Type** (`service_type`, select_one, optional): Choose the type of service you require.
-* **Service Date** (`service_date`, date, optional): Select the date you would like to receive the service.
-* **Service Time** (`service_time`, time, optional): Select the time you would like to receive the service.
-* **Customer Phone** (`customer_phone`, text, optional): Enter your phone number.
-* **Customer Email** (`customer_email`, email, optional): Enter your email address.
-* **Notes** (`notes`, note, optional): Add any additional notes about your vehicle or the service.
-* **Assigned User** (`assigned_user`, select_multiple, optional): Select the assigned user who will be performing the service.
-* **Customer Address** (`customer_address`, text, optional): Enter your address.
+- **Customer Full Name** (text, required): Name as it should appear on the booking.
+- **Customer Phone** (text, required): Best phone number for appointment updates.
+- **Customer Email** (email, required): Email for booking confirmation.
+- **Service Address or Drop-Off Location** (text, optional): Where service will take place or where you will drop off the vehicle.
+- **Vehicle Make** (text, required): Make of the vehicle.
+- **Vehicle Model** (text, required): Model of the vehicle.
+- **Vehicle Year** (number, required): Model year.
+- **Service Type** (select_one, required): Exterior wash and wax, interior deep clean, full package, paint polishing, or other.
+- **Preferred Service Date** (date, required): Preferred date for the service.
+- **Preferred Service Time** (time, optional): Preferred time; final time confirmed by the shop.
+- **Additional Notes** (text, optional): Vehicle condition, special requests, or access instructions.
 
-Note: All fields are optional unless specified as required.
+## Before publishing
+
+- **Confirm scope and pricing outside the form:** Match service type options to the packages you actually offer and clarify that submitting a request does not guarantee the preferred time slot. Publish your price ranges, service durations, and cancellation policy in the form description so customers have accurate expectations before booking.
+- **Operations check:** Decide how bookings are confirmed (phone or email), how you handle overlapping requests, and where customer contact data is stored. Ensure you can fulfill requests for the locations you accept (in-shop vs. mobile detailing) and for the vehicle types you service.
+- **Data handling:** You are collecting contact and vehicle information. State who will see the booking, how long it is retained, and that preferred date and time are requests subject to confirmation. Avoid collecting payment information in this booking form — collect payment at service time through your point-of-sale system.

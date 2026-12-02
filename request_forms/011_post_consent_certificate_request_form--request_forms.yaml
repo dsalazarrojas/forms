@@ -5,86 +5,94 @@ inputSchema:
     pages:
     - id: 1
       name: participant_name
-      label: participant name
-      hint: null
+      label: Participant Name
+      hint: Enter the full legal name of the person who completed the program.
       type: text
       options: []
       required: false
     - id: 2
       name: program_name
-      label: program name
-      hint: null
+      label: Program Name
+      hint: Enter the official name of the program or course you completed.
       type: text
       options: []
       required: true
     - id: 3
       name: consent_date
-      label: consent date
-      hint: null
+      label: Consent Date
+      hint: Select the date the consent form was signed for this program.
       type: date
       options: []
       required: true
     - id: 4
       name: participant_email
-      label: participant email
-      hint: null
+      label: Participant Email
+      hint: Provide the email address where your certificate should be delivered.
       type: email
       options: []
       required: true
     - id: 5
       name: program_id
-      label: program id
-      hint: null
+      label: Program ID
+      hint: If you have a registration or program number, enter it here to speed up verification.
       type: number
       options: []
       required: false
     - id: 6
       name: program_type
-      label: program type
-      hint: null
+      label: Program Type
+      hint: Select the format of the program you completed.
       type: select_one
       options:
-      - type 1
-      - type 2
+      - Online course
+      - In-person training
+      - Hybrid program
+      - Workshop
       required: false
     - id: 7
       name: training_level
-      label: training level
-      hint: null
+      label: Training Level
+      hint: Select the level of training you completed, if applicable.
       type: select_multiple
       options:
-      - option 1
-      - option 2
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Not applicable
       required: false
     - id: 8
       name: location
-      label: location
-      hint: null
+      label: Location
+      hint: Select where the program took place.
       type: select_one
       options:
-      - option 1
-      - option 2
+      - Onsite
+      - Remote
+      - Client site
+      - Head office
       required: true
     - id: 9
       name: certificate_type
-      label: certificate type
-      hint: null
+      label: Certificate Type
+      hint: Select the type of certificate you are requesting.
       type: select_multiple
       options:
-      - option 1
-      - option 2
+      - Completion certificate
+      - Attendance certificate
+      - Accredited certificate
+      - Letter of participation
       required: false
     - id: 10
       name: request_reason
-      label: request reason
-      hint: null
+      label: Request Reason
+      hint: Briefly explain why you need this certificate, such as for employment, licensing, or continuing education.
       type: text
       options: []
       required: false
     - id: 11
       name: signature
-      label: signature
-      hint: null
+      label: Signature
+      hint: By submitting this form you confirm the details above are accurate and you consent to certificate verification.
       type: note
       options: []
       required: false

@@ -1,59 +1,32 @@
-# home_assessment_form - Help Guide
+# Residential Property Condition Assessment - Help Guide
+
 ## Purpose
-The "home_assessment_form" is a comprehensive form designed to gather information about a property's condition and status. It is used to collect data from the seller and inspector, including their contact details, assessment comments, and other relevant information. This form helps in maintaining a record of the assessment process and its progress.
+
+This form is used by property inspectors, real estate professionals, or housing program staff to document the condition of a residential property at a point in time. It records the property details, who was present, and the inspector's observations, so owners and other stakeholders have a clear written summary of the visit. It is not a substitute for a licensed home inspection report or an appraisal where those are required.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
 
-1.  Fill in the required fields, which are marked as "required" in the form schema.
-2.  For fields with a select-one type, choose the relevant option from the provided list.
-3.  For fields with a text type, enter the required information in the specified format.
-4.  For fields with a date type, select the appropriate date from the calendar.
-5.  For fields with a time type, select the appropriate time from the clock.
-6.  For fields with a note type, enter any additional comments or information.
-7.  Review and submit the form once all necessary fields are filled.
+Fill in the property address and type, then enter the assessment date and time. Provide contact details for the owner and the inspector, summarize the overall condition, and select the assessment status. Use the findings field to record specific observations and recommendations, then have each party type their name and date to acknowledge the record.
 
 ## Field-by-Field Explanation
-### Residence Address (Page 1)
-* **Residence Address** (`residence_address`, `text`, required/optional): Enter the seller's current residence address.
 
-### Property Type (Page 1)
-* **Property Type** (`property_type`, `select_one`, required/optional): Select the type of property being assessed, such as Single Family Home, Condo, Townhouse, or Other.
+- **Property Address** (text, required): Enter the complete street address being assessed.
+- **Property Type** (select one, required): Choose the category that best describes the property.
+- **Assessment Date** (date, required): Select the date of the inspection.
+- **Assessment Time** (time, optional): Select when the inspection began.
+- **Property Owner Name** (text, required): Enter the owner's full name.
+- **Owner Phone Number** (text, optional): Enter the best phone number to reach the owner.
+- **Owner Email Address** (email, optional): Enter the email where the completed assessment should be sent.
+- **Inspector Name** (text, required): Enter the inspector's full name.
+- **Inspector Phone Number** (text, optional): Enter the inspector's phone number.
+- **Overall Condition Summary** (text, required): Summarize the general condition of the property in a sentence or two.
+- **Assessment Status** (select one, required): Indicate whether the assessment is scheduled, in progress, completed, needs follow-up, or was cancelled.
+- **Assessment Findings and Comments** (text, optional): Record detailed findings, defects observed, and any recommendations.
+- **Owner Acknowledgment (Typed Name)** (text, optional): The owner types their name to acknowledge the visit occurred.
+- **Inspector Acknowledgment (Typed Name)** (text, optional): The inspector types their name to confirm the record is accurate.
+- **Signature Date** (date, optional): Select the date the acknowledgments were entered.
+- **Additional Notes** (note, optional): Add any remaining context not covered above.
 
-### Current Condition (Page 1)
-* **Current Status** (`current_condition`, `text`, required/optional): Describe the current condition of the property.
+## Before publishing
 
-### Current Status (Page 1)
-* **Current Status** (`current_status`, `text`, required/optional): Describe the status of the property.
-
-### Seller Information (Page 2)
-* **Seller Name** (`seller_name`, `text`, required/optional): Enter the name of the seller.
-* **Seller Phone** (`seller_phone`, `text`, required/optional): Enter the seller's phone number.
-* **Seller Email** (`seller_email`, `email`, required/optional): Enter the seller's email address.
-* **Seller Date** (`seller_date`, `date`, required/optional): Select the date from the calendar.
-* **Seller Time** (`seller_time`, `time`, required/optional): Select the time from the clock.
-* **Seller Digital Signature** (`seller_digital_signature`, `text`, required/optional): Enter the seller's digital signature.
-* **Seller IP** (`seller_ip`, `text`, required/optional): Enter the seller's IP address.
-
-### Inspector Information (Page 3)
-* **Inspector Name** (`inspector_name`, `text`, required/optional): Enter the inspector's name.
-* **Inspector Phone** (`inspector_phone`, `text`, required/optional): Enter the inspector's phone number.
-* **Inspector Email** (`inspector_email`, `text`, required/optional): Enter the inspector's email address.
-* **Inspector Date** (`inspector_date`, `date`, required/optional): Select the date from the calendar.
-* **Inspector Time** (`inspector_time`, `time`, required/optional): Select the time from the clock.
-* **Inspector Digital Signature** (`inspector_digital_signature`, `text`, required/optional): Enter the inspector's digital signature.
-* **Inspector IP** (`inspector_ip`, `text`, required/optional): Enter the inspector's IP address.
-
-### Assessment Information (Page 4)
-* **Assessment Date** (`assessment_date`, `date`, required/optional): Select the date from the calendar when the assessment was completed.
-* **Time of Assessment** (`time_of_assessment`, `time`, required/optional): Select the time from the clock when the assessment was completed.
-* **Assessment Status** (`assessment_status`, `select_one`, required/optional): Select the status of the assessment, such as Completed, Not Completed, In Progress, Cancelled, or Scheduled.
-* **Assessment Comments** (`assessment_comments`, `text`, required/optional): Enter any comments or feedback from the inspector.
-* **Seller Signature** (`seller_signature`, `text`, required/optional): Enter the seller's signature.
-* **Inspector Signature** (`inspector_signature`, `text`, required/optional): Enter the inspector's signature.
-
-### Additional Information (Page 5)
-* **Notes** (`notes`, `note`, required/optional): Enter any additional information or comments.
-* **Submitted By** (`submitted_by`, `text`, required/optional): Enter the person who submitted the form.
-
-Note: This help guide is based on the provided form schema, and the explanations are provided in a way that best matches the field labels and types. However, if any field label is unclear or does not match the intended purpose, please provide further guidance or clarification to ensure the help guide accurately reflects the form's intention.
+Remove any fields that capture IP addresses, device identifiers, or other system metadata — this assessment should not collect technical data beyond what the owner and inspector knowingly provide. Typed names in this template are acknowledgments, not legally binding electronic signatures; if you need enforceable e-signatures, use a compliant signing service and add a disclosure. Clarify in your published description that this form creates an internal condition record, not a licensed inspection, code-compliance certification, or valuation, and direct users to qualified professionals where those determinations are needed. Limit access to completed forms, since addresses and contact details are sensitive personal information, and set a retention schedule consistent with your housing or transaction records policy.

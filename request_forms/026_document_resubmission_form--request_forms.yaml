@@ -1,110 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: document_resubmission_form
+    title: Document Resubmission Form
     pages:
     - id: 1
       name: name
       label: Full Name
-      hint: null
+      hint: Enter your name exactly as it appears on the document you are resubmitting.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: department
-      label: department
-      hint: null
-      type: select_multiple
-      options:
-      - HR
-      - Admin
       required: true
-    - id: 3
+    - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Use the address the review office should use to reply about your resubmission.
       type: email
       options: []
       required: true
-    - id: 4
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Only needed if the office may need to reach you by phone.
       type: text
       options: []
       required: false
+    - id: 4
+      name: department
+      label: Department
+      hint: Select the department that requested this document from you.
+      type: select_one
+      options:
+      - HR
+      - Admin
+      - IT
+      - Marketing
+      - Other
+      required: true
     - id: 5
-      name: uploaded_file
-      label: Upload File
-      hint: null
+      name: document_name
+      label: Document Name
+      hint: Write the name of the document being resubmitted, for example Proof of Enrollment.
       type: text
       options: []
       required: true
     - id: 6
-      name: file_description
-      label: File Description
-      hint: null
+      name: uploaded_file
+      label: Upload Resubmitted File
+      hint: Attach the corrected or updated version of the document.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: additional_file
+      label: Additional Supporting File
+      hint: Optional. Attach extra pages or supporting materials, such as a signed cover letter.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 8
       name: resubmission_date
-      label: Resubmission Date
-      hint: null
+      label: Date of Resubmission
+      hint: Enter the date you are sending the corrected document (YYYY-MM-DD).
       type: date
       options: []
       required: true
-    - id: 8
-      name: resubmission_details
-      label: Resubmission Details
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 9
-      name: resubmission_comments
-      label: Resubmission Comments
-      hint: null
+      name: resubmission_reason
+      label: Reason for Resubmission
+      hint: Optional. Briefly note what changed, such as Added signature or Updated enrollment dates.
       type: text
       options: []
       required: false
     - id: 10
-      name: uploaded_file_2
-      label: Upload Additional File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: submitted_by
-      label: Submitted By
-      hint: null
+      label: I Am Submitting As
+      hint: Select whether you are staff, a student, or a guest.
       type: select_one
       options:
       - Staff
       - Student
       - Guest
       required: true
-    - id: 12
-      name: department_2
-      label: Department
-      hint: null
-      type: select_multiple
-      options:
-      - IT
-      - Marketing
-      required: true
-    - id: 13
-      name: phone_2
-      label: Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: uploaded_file_3
-      label: Upload Additional File 2
-      hint: null
-      type: text
-      options: []
-      required: false

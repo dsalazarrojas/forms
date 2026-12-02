@@ -1,34 +1,24 @@
-# financial_data_review_meeting_registration - Help Guide
+# Financial Data Review Meeting Registration - Help Guide
+
 ## Purpose
-The "financial_data_review_meeting_registration" form is a tool used to register and collect data for financial review meetings. It is designed to provide accurate and detailed information about the meeting, including session topic, meeting date, start time, location, attendees, session duration, and other essential details.
+
+This form registers attendees for a scheduled financial data review meeting. Staff use it to sign up for a specific session topic, date, and attendance mode so organizers can manage room capacity, send the right materials, and track who has registered.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Select the correct session topic for the meeting from the list of options.
-2.  Enter the meeting date in the format `YYYY-MM-DD` (e.g., `2022-01-01`).
-3.  Choose the meeting start time using the 24-hour format `HH:MM` (e.g., `13:30`).
-4.  Select the correct meeting location from the available options.
-5.  Enter a list of attendees with their names and emails separated by commas.
-6.  Enter the session duration in minutes.
-7.  Select the meeting start time from the options provided.
-8.  Enter the end time of the meeting in the format `HH:MM`.
+Choose the session topic and date that matches the invitation you received, enter your name and work email for the calendar invite, and select how you will attend. Add your department and any accessibility or materials requests so the organizer can prepare. You will receive a confirmation email with the final time and location.
 
 ## Field-by-Field Explanation
 
-* **Session Topic** (`Session Topic`, `select_one`, required): Select the topic of the session.
-* **Meeting Date** (`Meeting Date`, `date`, required): Enter the date of the meeting in the format `YYYY-MM-DD`.
-* **Meeting Start Time** (`Meeting Start Time`, `time`, required): Choose the start time of the meeting using the 24-hour format `HH:MM`.
-* **Meeting Location** (`Meeting Location`, `select_multiple`, required): Select the location of the meeting from the options provided.
-* **Attendees** (`Attendees`, `text`, required): Enter a list of attendees with their names and emails separated by commas.
-* **Session Duration** (`Session Duration`, `number`, required): Enter the duration of the session in minutes.
-* **Meeting Start Time** (`Meeting Start Time`, `select_one`, required): Select the start time of the meeting from the provided options.
-* **Meeting End** (`Meeting End`, `time`, required): Enter the end time of the meeting in the format `HH:MM`.
+* **Your Full Name** (`attendee_name`, text, required): Name for the attendee list and badge.
+* **Work Email** (`attendee_email`, email, required): Where your confirmation and pre-read materials will be sent.
+* **Session Topic** (`session_topic`, select_one, required): Quarterly Results, Budget Planning, Forecast and Variance, or Audit Preparation.
+* **Meeting Date** (`meeting_date`, date, required): Date of the session you wish to attend.
+* **Preferred Start Time** (`start_time`, time, required): Your preferred time; organizers confirm the final slot.
+* **Attendance Mode** (`meeting_location`, select_one, required): In Person, Virtual, or Hybrid.
+* **Department or Team** (`department`, text, optional): Helps organizers group attendees and tailor examples.
+* **Accessibility or Materials Request** (`special_requirements`, text, optional): Dietary, accessibility, or advance-material needs.
 
-## Tips
+## Before Publishing
 
-*   Ensure all fields are filled accurately to prevent errors.
-*   Use commas to separate multiple attendees' names and emails.
-*   Enter the session duration in minutes.
-*   Use the 24-hour format for start and end times.
-*   Review the form carefully before submitting to avoid any mistakes.
+This form collects registrations only — it does not grant access to financial systems or distribute confidential figures by itself. Send sensitive financial materials through your approved secure channel, limit registration data to organizers, and state your retention period. If sessions have capacity limits or approval steps, describe them on the form page so registrants know a submission is not an automatic confirmation. Verify dates, rooms, and virtual links are current before publishing.

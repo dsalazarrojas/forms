@@ -12,180 +12,92 @@
 inputSchema:
   type: object
   properties:
-    title: daily_activity_log_form
+    title: Daily Work Activity Log Form
     pages:
     - id: 1
-      name: daily_activity_log_form_first_page
-      label: First Page
-      hint: null
-      type: text
+      name: entry_date
+      label: Activity Date
+      hint: Enter the date the activity took place.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: daily_activity_log_form_second_page
-      label: Second Page
-      hint: null
+      name: person_name
+      label: Name
+      hint: Enter the name of the person logging the activity, if more than one person uses this log.
       type: text
       options: []
       required: false
     - id: 3
-      name: daily_activity_log_form_third_page
-      label: Third Page
-      hint: null
-      type: text
+      name: start_time
+      label: Start Time
+      hint: Enter the time the activity began.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 4
-      name: daily_activity_log_form_third_page
-      label: Additional Information
-      hint: null
-      type: text
+      name: end_time
+      label: End Time
+      hint: Enter the time the activity ended.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 5
-      name: daily_activity_log_form_fourth_page
-      label: Fourth Page
-      hint: null
+      name: activity_description
+      label: Activity Description
+      hint: Describe what you worked on or did during this block of time.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: daily_activity_log_form_fifth_page
-      label: Fifth Page
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: activity_type
+      label: Activity Type
+      hint: Select the category that best fits this activity.
+      type: select_one
+      options:
+      - Work Task
+      - Meeting
+      - Training
+      - Travel
+      - Admin
+      - Break
+      - Other
+      required: true
     - id: 7
-      name: daily_activity_log_form_sixth_page
-      label: Sixth Page
-      hint: null
+      name: project_or_client
+      label: Project or Client
+      hint: Enter the project or client this activity belongs to, if applicable.
       type: text
       options: []
       required: false
     - id: 8
-      name: daily_activity_log_form_seventh_page
-      label: Seventh Page
-      hint: null
+      name: location
+      label: Location
+      hint: Enter where the activity took place, such as the office, a client site, or remote.
       type: text
       options: []
       required: false
     - id: 9
-      name: daily_activity_log_form_eighth_page
-      label: Eighth Page
-      hint: null
-      type: text
-      options: []
+      name: productivity_rating
+      label: Productivity Rating
+      hint: Optional. Rate how productive this block of time felt to you.
+      type: select_one
+      options:
+      - High
+      - Medium
+      - Low
       required: false
     - id: 10
-      name: daily_activity_log_form_ninth_page
-      label: Ninth Page
-      hint: null
+      name: notes
+      label: Notes
+      hint: Add any context that will help you or a colleague understand this entry later.
       type: text
       options: []
       required: false
     - id: 11
-      name: daily_activity_log_form_tenth_page
-      label: Tenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: daily_activity_log_form_eleventh_page
-      label: Eleventh Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: daily_activity_log_form_twelth_page
-      label: Twelvth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: daily_activity_log_form_thirteenth_page
-      label: Thirteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: daily_activity_log_form_fourteenth_page
-      label: Fourteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: daily_activity_log_form_fifteenth_page
-      label: Fifteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: daily_activity_log_form_sixteenth_page
-      label: Sixteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: daily_activity_log_form_seventeenth_page
-      label: Seventeenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: daily_activity_log_form_eighteenth_page
-      label: Eighteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: daily_activity_log_form_nineteenth_page
-      label: Nineteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: daily_activity_log_form_twentieth_page
-      label: Twentieth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: daily_activity_log_form_twentyfirst_page
-      label: Twenty-First Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: daily_activity_log_form_twentysecond_page
-      label: Twenty-Second Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: daily_activity_log_form_twentythird_page
-      label: Twenty-Third Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: daily_activity_log_form_tenth_page
-      label: Tenth Page
-      hint: null
+      name: follow_up
+      label: Follow-Up Needed
+      hint: Note anything that still needs action, such as a reply to send or a task to schedule.
       type: text
       options: []
       required: false

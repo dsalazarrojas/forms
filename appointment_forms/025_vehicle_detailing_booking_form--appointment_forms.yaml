@@ -1,81 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_detailing_booking_form
+    title: Vehicle Detailing Booking Form
     pages:
     - id: 1
-      name: vehicle_detailing_booking_form_page_1
-      label: Vehicle Detailing
-      hint: null
+      name: detailing_package
+      label: Detailing Package
+      hint: Choose the main package you want to book.
       type: select_one
       options:
-      - Vehicle Detailing
-      - Interior Detailing
-      - Exterior Detailing
-      required: false
+      - Full Detailing (Interior + Exterior)
+      - Interior Detailing Only
+      - Exterior Detailing Only
+      - Maintenance Wash
+      required: true
     - id: 2
-      name: customer_name
-      label: Customer Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name for the booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter an email for your booking confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: vehicle_registration_num
-      label: Vehicle Registration Num
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where we can confirm the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: vehicle_year_made
-      label: Year Made
-      hint: null
+      name: vehicle_make_model
+      label: Vehicle Make and Model
+      hint: Enter the make and model (e.g., Toyota Camry, Ford F-150).
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the model year (e.g., 2019).
       type: number
       options: []
       required: false
-    - id: 6
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 7
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: license_plate
+      label: License Plate or Registration Number
+      hint: Enter the license plate or registration number for vehicle identification.
       type: text
       options: []
       required: false
     - id: 8
       name: appointment_date
-      label: Appointment Date
-      hint: null
+      label: Preferred Appointment Date
+      hint: Choose your preferred date for the detailing.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: appointment_time
-      label: Appointment Time
-      hint: null
+      label: Preferred Appointment Time
+      hint: Select your preferred time window.
       type: time
       options: []
       required: false
     - id: 10
-      name: service_description
-      label: Service Description
-      hint: null
+      name: additional_services
+      label: Additional Services
+      hint: Select any add-ons you would like included.
       type: select_multiple
       options:
-      - Full detailing
-      - Interior detailing
-      - Exterior detailing
+      - Wax and paint protection
+      - Ceramic coating
+      - Engine bay cleaning
+      - Headlight restoration
+      - Pet hair removal
+      required: false
+    - id: 11
+      name: special_requests
+      label: Special Requests or Notes
+      hint: Note any stains, damage, or specific areas you want us to focus on.
+      type: text
+      options: []
       required: false

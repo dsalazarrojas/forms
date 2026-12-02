@@ -1,207 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: graham_cracker_structure_ranking
+    title: Graham Cracker Structure Ranking Survey
     pages:
     - id: 1
-      name: graham_cracker_structure_ranking_page_1
-      label: introduction
-      hint: null
+      name: rater_name
+      label: Your Name
+      hint: Enter your full name so the judges can credit your rating.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: team_name
+      label: Team Name
+      hint: Enter the name of the team that built the structure you are rating.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: structure_name
+      label: Structure Name
+      hint: Enter the name your team gave the structure, if it has one.
       type: text
       options: []
       required: false
-    - id: 2
-      name: graham_cracker_challenge_rating
-      label: challenge_rating
-      hint: null
-      type: number
+    - id: 4
+      name: structure_photo_link
+      label: Photo of the Structure
+      hint: Paste a link to a photo of the finished structure so judges can inspect it after the event.
+      type: text
       options: []
       required: false
-    - id: 3
-      name: graham_cracker_photo
-      label: photo_upload
-      hint: null
-      type: select_multiple
-      options:
-      - graham cracker photo 1
-      - graham cracker photo 2
-      - graham cracker photo 3
-      required: false
-    - id: 4
-      name: graham_cracker_rating
-      label: rating
-      hint: null
+    - id: 5
+      name: structure_rating
+      label: Structure Rating
+      hint: Rate the overall structure from 1 (collapsed or very wobbly) to 5 (stood tall and stable).
       type: number
       options: []
       required: true
-    - id: 5
-      name: graham_cracker_feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 6
-      name: graham_cracker_rating_1
-      label: score_1
-      hint: null
+      name: challenge_difficulty
+      label: Challenge Difficulty
+      hint: Rate how hard this challenge was from 1 (easy) to 5 (very difficult).
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: graham_cracker_rating_2
-      label: score_2
-      hint: null
-      type: number
-      options: []
+      name: team_skill
+      label: Skill Level
+      hint: Select how experienced your team was before this challenge so judges can compare builds fairly.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
     - id: 8
-      name: graham_cracker_rating_3
-      label: score_3
-      hint: null
-      type: number
+      name: what_worked
+      label: What Worked Well
+      hint: Describe what your team did well, such as a clever base design or good teamwork.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: graham_cracker_rating_4
-      label: score_4
-      hint: null
-      type: number
+      name: what_to_improve
+      label: What Would You Improve
+      hint: Describe anything you would change about your build or your team's approach.
+      type: text
       options: []
       required: false
     - id: 10
-      name: graham_cracker_rating_5
-      label: score_5
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: graham_cracker_organizer
-      label: organizer
-      hint: null
+      name: organizer
+      label: Challenge Organizer
+      hint: Select who ran the challenge for your group.
       type: select_one
       options:
-      - graham cracker jimmy
-      - graham cracker tom
-      - graham cracker susan
+      - Teacher
+      - Student Leader
+      - Parent Volunteer
+      - Other
       required: true
-    - id: 12
-      name: graham_cracker_organizer_1
-      label: co_organizer
-      hint: null
-      type: select_multiple
-      options:
-      - graham cracker alice
-      - graham cracker bob
-      - graham cracker john
-      required: true
-    - id: 13
-      name: graham_cracker_photo_organize
-      label: photo_organization
-      hint: null
-      type: select_multiple
-      options:
-      - graham cracker photo organize 1
-      - graham cracker photo organize 2
-      - graham cracker photo organize 3
-      required: false
-    - id: 14
-      name: graham_cracker_upload_photo
-      label: upload_photo
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: graham_cracker_upload_photo_1
-      label: upload_photo_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: graham_cracker_upload_photo_2
-      label: upload_photo_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: graham_cracker_upload_photo_3
-      label: upload_photo_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: graham_cracker_upload_photo_4
-      label: upload_photo_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: graham_cracker_upload_photo_5
-      label: upload_photo_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: graham_cracker_submit
-      label: submit
-      hint: null
-      type: select_one
-      options:
-      - graham cracker submit yes
-      - graham cracker submit no
-      required: true
-    - id: 21
-      name: graham_cracker_organizer_1
-      label: organizer_organize
-      hint: null
-      type: select_multiple
-      options:
-      - graham cracker organizer jimmy
-      - graham cracker organizer tom
-      - graham cracker organizer susan
-      required: true
-    - id: 22
-      name: graham_cracker_organizer_2
-      label: co_organizer
-      hint: null
-      type: select_multiple
-      options:
-      - graham cracker alice
-      - graham cracker bob
-      - graham cracker john
-      required: true
-    - id: 23
-      name: graham_cracker_organizer_3
-      label: organize
-      hint: null
-      type: select_multiple
-      options:
-      - graham cracker jimmy
-      - graham cracker tom
-      - graham cracker susan
-      required: true
-    - id: 24
-      name: graham_cracker_upload_photo
-      label: upload_photo
-      hint: null
-      type: select_multiple
-      options:
-      - graham cracker upload photo
-      - graham cracker upload photo 1
-      - graham cracker upload photo 2
-      - graham cracker upload photo 3
-      required: true
-    - id: 25
-      name: graham_cracker_upload
-      label: upload
-      hint: null
-      type: text
-      options: []
-      required: false

@@ -1,38 +1,66 @@
-# sports_fan_experience_at_venue_survey - Help Guide
+# Sports Fan Venue Experience Survey - Help Guide
+
 ## Purpose
-The sports_fan_experience_at_venue_survey form is designed to collect feedback from sports fans on their experience at a venue after an event. This feedback will help event organizers and management to identify areas for improvement and make informed decisions to enhance the overall experience for fans.
+
+This survey captures the fan's point of view right after attending a game at a stadium or
+arena, covering everything from ticketing and entry to seats, concessions, staff, and the
+ride home. Fans rate their overall experience, seat comfort, food quality, staff
+helpfulness, and ticket value, then say how they traveled and whether they plan to come
+back. Stadium operations teams and club marketing departments use the answers to fix
+game-day pain points, prioritize renovations, and decide which improvements fans actually
+notice.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the Event Date of the event you attended.
-2. Select the type of event (e.g., Football, Basketball, Baseball).
-3. Choose the venue where the event took place (e.g., Madison Square Garden, Yankee Stadium, Fenway Park).
-4. Rate the Event Score (1-10).
-5. Rate your Event Satisfaction (1-10).
-6. Rate your Fan Satisfaction (1-10).
-7. Choose the climate of the event (e.g., Air-conditioned, Not air-conditioned, Not applicable).
-8. Select the venue's facilities (e.g., Cleanliness of the venue, Availability of food and beverages, Availability of restrooms).
-9. Rate the helpfulness of the staff (1-10).
-10. Select the helpfulness of the event staff (e.g., Friendly, Not friendly, Not applicable).
-11. Choose the type of parking available (e.g., On-site parking, Off-site parking).
-12. Rate the ticket price (1-10).
-13. Select how strong your interest is in attending the event again (e.g., Strong, Somewhat, Not at all).
-14. Rate how often you plan to attend the event in the future (1-10).
+1. Enter the date of the event and pick the sport you attended.
+2. Name the venue so your feedback lands with the right operations team.
+3. Give a 1-10 rating for your overall experience, then optionally rate seats, food,
+   staff, and ticket value.
+4. Tell us how you got to the venue, how often you attend live events, and whether you
+   would return.
 
 ## Field-by-Field Explanation
 
-* **Event Date** (`event_date`, Date): Enter the date of the event you attended.
-* **Event Type** (`event_type`, Select One): Choose the type of event (e.g., Football, Basketball, Baseball).
-* **Venue** (`venue`, Select Multiple): Select the venue where the event took place (e.g., Madison Square Garden, Yankee Stadium, Fenway Park).
-* **Event Score** (`event_score`, Number): Rate the Event Score from 1 to 10.
-* **Event Satisfaction** (`event_satisfaction`, Number): Rate your Event Satisfaction from 1 to 10.
-* **Fan Satisfaction** (`fan_satisfaction`, Number): Rate your Fan Satisfaction from 1 to 10.
-* **Event Climate** (`event_climate`, Select Multiple): Choose the climate of the event (e.g., Air-conditioned, Not air-conditioned, Not applicable).
-* **Venue Facilities** (`venue_facilities`, Select Multiple): Select the venue's facilities (e.g., Cleanliness of the venue, Availability of food and beverages, Availability of restrooms).
-* **Staff Helpfulness** (`staff_helpfulness`, Number): Rate the helpfulness of the staff from 1 to 10.
-* **Event Staff** (`event_staff`, Select Multiple): Select the helpfulness of the event staff (e.g., Friendly, Not friendly, Not applicable).
-* **Parking** (`parking`, Select One): Choose the type of parking available (e.g., On-site parking, Off-site parking).
-* **Ticket Price** (`ticket_price`, Number): Rate the ticket price from 1 to 10.
-* **Fan Interest** (`fan_interest`, Select Multiple): Select how strong your interest is in attending the event again (e.g., Strong, Somewhat, Not at all).
-* **Event Frequency** (`event_frequency`, Number): Rate how often you plan to attend the event in the future from 1 to 10.
+* **Event Date** (`date`, required): The date of the game or event you attended.
+* **Sport You Attended** (`select_one`, required): Football, Basketball, Baseball, Ice
+  Hockey, Soccer, or Other.
+* **Venue Name** (`text`, required): The stadium or arena you visited - type it in if it
+  is not a common name.
+* **Overall Experience Rating** (`number`, required): Your whole-visit score from 1
+  (terrible) to 10 (perfect).
+* **Seat Comfort And View Rating** (`number`, optional): Rates legroom, sightlines, and
+  weather shelter from 1 to 10.
+* **Food And Beverage Rating** (`number`, optional): Rates concession quality, variety,
+  and speed from 1 to 10; skip it if you bought nothing.
+* **Temperature Comfort** (`select_one`, optional): How comfortable the venue temperature
+  was, from Very Comfortable to Very Uncomfortable.
+* **Facilities You Used** (`select_multiple`, optional): Every facility you visited -
+  concessions, restrooms, team store, family area, accessible facilities, or none.
+* **Staff Helpfulness Rating** (`number`, optional): Gate staff, ushers, and vendors on a
+  scale of 1 (unhelpful) to 10 (outstanding).
+* **Staff Who Stood Out** (`select_multiple`, optional): Which staff groups you interacted
+  with, positively or negatively - details go in the comments field.
+* **How Did You Get To The Venue** (`select_one`, optional): Driving with on-site or
+  off-site parking, public transit, rideshare, or walking/biking.
+* **Ticket Value Rating** (`number`, optional): Whether the ticket felt worth the price,
+  from 1 (poor value) to 10 (excellent value).
+* **Likelihood Of Attending Again** (`select_one`, optional): From Extremely Likely to Not
+  At All Likely.
+* **Events Attended Per Year** (`number`, optional): Rough count of live events you attend
+  annually, which helps segment casual fans from season-ticket holders.
+* **Anything Else To Tell Us** (`text`, optional): Open comments for anything the survey
+  did not cover.
+
+## Before Publishing
+
+- Send this within about 48 hours of the event while memories are fresh; response rates
+  and accuracy drop sharply after that.
+- Responses are anonymous, so do not promise individual replies or refunds through this
+  survey - route service recovery through your ticket-office complaint channel instead.
+- Break results down by venue, sport, and attendance frequency before sharing them with
+  operations staff; averages across all events hide real problems.
+- If you offer a giveaway or discount for completing the survey, state the odds, eligibility
+  rules, and expiry date in the invitation message, since the form itself collects no
+  contact information.
+- The open comments field will eventually contain named criticism of staff or vendors;
+  decide internally who reads it and how allegations are verified before you launch.

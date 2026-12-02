@@ -1,117 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: driver_expense_tracking_form
+    title: Driver Expense Tracking Form
     pages:
     - id: 1
-      name: form_1
-      label: Trip Details
-      hint: null
+      name: trip_purpose
+      label: Trip Purpose
+      hint: Briefly describe the reason for this trip, such as a delivery run or a customer visit.
       type: text
       options: []
       required: true
     - id: 2
       name: trip_start_date
-      label: start_date
-      hint: null
+      label: Trip Start Date
+      hint: Enter the first day of the trip.
       type: date
       options: []
       required: true
     - id: 3
       name: trip_end_date
-      label: end_date
-      hint: null
+      label: Trip End Date
+      hint: Enter the last day of the trip. Use the same date as the start date for a single-day trip.
       type: date
       options: []
       required: true
     - id: 4
       name: trip_start_location
-      label: start_location
-      hint: null
+      label: Starting Location
+      hint: Enter the city and state where you started this trip.
       type: text
       options: []
       required: false
     - id: 5
       name: trip_end_location
-      label: end_location
-      hint: null
+      label: Ending Location
+      hint: Enter the city and state where the trip ended.
       type: text
       options: []
       required: false
     - id: 6
       name: mileage
-      label: mileage
-      hint: null
+      label: Miles Driven
+      hint: Enter the total number of miles driven for this trip, which will be used to calculate mileage reimbursement.
       type: number
       options: []
       required: true
     - id: 7
       name: fuel_cost
-      label: fuel_cost
-      hint: null
+      label: Fuel Cost
+      hint: Enter the total amount spent on fuel, if applicable.
       type: number
       options: []
       required: false
     - id: 8
       name: toll_cost
-      label: toll_cost
-      hint: null
+      label: Toll Cost
+      hint: Enter the total amount spent on tolls, if applicable.
       type: number
       options: []
       required: false
     - id: 9
       name: meal_cost
-      label: meal_cost
-      hint: null
+      label: Meal Cost
+      hint: Enter the total amount spent on meals during this trip, if applicable.
       type: number
       options: []
       required: false
     - id: 10
       name: lodging_cost
-      label: lodging_cost
-      hint: null
+      label: Lodging Cost
+      hint: Enter the total amount spent on lodging, if the trip required overnight stays.
       type: number
       options: []
       required: false
     - id: 11
       name: rental_cost
-      label: rental_cost
-      hint: null
+      label: Vehicle Rental Cost
+      hint: Enter the total amount spent on renting a vehicle, if you did not drive a company vehicle.
       type: number
       options: []
       required: false
     - id: 12
       name: other_cost
-      label: other_cost
-      hint: null
-      type: text
+      label: Other Costs
+      hint: Enter any other trip expenses, such as parking or laundry, if applicable.
+      type: number
       options: []
       required: false
     - id: 13
       name: submitted_by
-      label: submitted_by
-      hint: null
+      label: Submitted By
+      hint: Enter your name as the driver who is submitting this expense report.
       type: text
       options: []
       required: false
     - id: 14
       name: submitted_date
-      label: submitted_date
-      hint: null
+      label: Submission Date
+      hint: Enter the date this expense report is being submitted.
       type: date
       options: []
-      required: true
+      required: false
     - id: 15
       name: submitted_time
-      label: submitted_time
-      hint: null
+      label: Submission Time
+      hint: Enter the time this expense report is being submitted.
       type: time
       options: []
-      required: true
+      required: false
     - id: 16
       name: form_comments
-      label: comments
-      hint: null
+      label: Comments
+      hint: Add any notes that will help your manager or the accounting team understand this report.
       type: text
       options: []
       required: false

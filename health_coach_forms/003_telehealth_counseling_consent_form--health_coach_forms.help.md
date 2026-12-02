@@ -1,63 +1,47 @@
-# telehealth_counseling_consent_form - Help Guide
+# Telehealth Counseling Consent Form
 
 ## Purpose
-This form is designed to collect client information, contact details, and consent for telehealth services in a secure and efficient manner.
 
-## How To Complete This Form
+This form collects the client's consent to receive counseling sessions delivered through telehealth rather than in-person visits. Health coaches use it to capture the client's contact preferences, an emergency contact, and signed acknowledgment of their privacy rights before sessions begin. It records the client's and coach's names, the consent statements the client has reviewed, and the dates the client signed.
 
-1. Please fill out the form accurately and thoroughly to ensure that your information is up-to-date and correct.
-2. Review each section carefully to understand the purpose and requirements of the form.
-3. If you have any questions or concerns, please don't hesitate to reach out to your health coach or support team.
+## How to Complete This Form
+
+Work through each section in order. Read every consent statement carefully before signing. If a statement does not apply to you, or you do not agree with it, do not sign the form and speak with your coach before continuing.
 
 ## Field-by-Field Explanation
 
-* **Client Information**: Please provide your basic contact information to ensure that we can reach you efficiently.
-	+ Enter your name and other relevant details.
-* **Contact Information**: This is where you can choose how you'd like to be contacted (phone, email, text, or chat).
-	+ Select the methods you are comfortable with for communication.
-* **Emergency Contact**: Please provide details about an emergency contact person in case we need to reach out to someone in case of an urgent matter.
-	+ Enter their name, phone number, and email address.
-* **Emergency Contact Name**: This is the name of the person you have designated as your emergency contact.
-	+ Enter their name as it appears on their ID.
-* **Emergency Contact Relationship**: Describe your relationship with the emergency contact person.
-	+ Explain how you are related to them (e.g., spouse, parent, friend).
-* **Client Signature**: This is where you'll sign to confirm that you've read and understood the consent form.
-	+ Sign your name to confirm your agreement.
-* **Date**: The date you sign the form to confirm your agreement.
-	+ Enter the current date.
-* **Additional Comments**: If you have any additional comments or concerns, please include them here.
-	+ Share any relevant information that may be helpful for your health coach.
-* **Health Coach Information**: If you have a preferred health coach, please provide their name and contact information.
-	+ Enter their name, phone number, and email address.
-* **Health Coach Name**: This is the name of your preferred health coach.
-	+ Enter their name as they may appear on their ID.
-* **HIPAA Consent**: This section is about understanding your rights and the nature of telehealth services.
-	+ Read and understand the consent statement carefully.
-*   I understand that I have the right to inspect and review any information or records pertaining to me.
-	+ This is an acknowledgment of your right to access your medical records.
-*   I understand that I am not required to sign this form in order to receive treatment or services.
-	+ This is to inform you that your signature is optional, but still required for consent.
-*   I understand that my signature below is required to confirm that I have read and understand this consent form.
-	+ Sign to confirm your understanding and agreement.
-*   I understand that I am providing consent for telehealth services.
-	+ This confirms your understanding of the services you're receiving.
-*   I have read, understand, and agree to the terms of this consent form.
-	+ Sign to confirm your agreement.
-*   I have read and understood the terms of this consent form.
-	+ Sign to confirm your understanding.
-*   I have read and understand that my signature is required for telehealth services.
-	+ Sign to confirm your agreement.
-*   I have read and understand the terms of this consent form.
-	+ Sign to confirm your agreement.
-* **Telehealth Signature**: This is where you'll sign to confirm that you've read and understood the consent form.
-	+ Sign your name to confirm your agreement.
-*   This confirms that you've read and understand the consent form.
-	+ Sign to confirm your agreement.
-*   I confirm that I have read and understand the terms of this consent form.
-	+ Sign to confirm your agreement.
-*   I confirm that I have read and understand the consent form.
-	+ Sign to confirm your agreement.
-* **Additional Comments**: If you have any additional comments or concerns, please include them here.
-	+ Share any relevant information that may be helpful for your health coach.
-*   I confirm that I have read and understand the terms of this consent form.
-	+ Sign to confirm your agreement.
+* **Client Information**: This section identifies the client signing the form.
+* **Contact Information**: This section covers how the coach may reach you.
+* **Contact Method**: Select every way you are comfortable being contacted, such as phone, email, text, or chat.
+* **Contact Preferences**: Enter any specific times or preferences for how the coach should reach you.
+* **Emergency Contact**: This section collects a person to contact if the coach cannot reach you.
+* **Emergency Contact Name**: The full name of the person you have designated as your emergency contact.
+* **Emergency Contact Relationship**: Your relationship to this person, for example spouse, parent, or friend.
+* **Emergency Contact Phone**: A phone number where this person can be reached, including the area code.
+* **Emergency Contact Email**: An email address for this person if they have one.
+* **Client Signature**: Type your full name to sign the consent form.
+* **Signature Date**: The date you signed the consent form.
+* **Additional Comments**: Any other comments or concerns you want your coach to know about.
+* **Health Coach Information**: This section identifies the coach providing your sessions.
+* **Health Coach Name**: The name of the health coach who will provide your sessions.
+* **Health Coach Phone**: The coach's phone number.
+* **Health Coach Email**: The coach's email address.
+* **HIPAA Consent**: This section contains the privacy statements you are asked to acknowledge.
+* **I understand that I have the right to inspect and review any information or records pertaining to me.**: This statement confirms you are aware you can review your own records.
+* **I understand that I am not required to sign this form in order to receive treatment or services.**: This statement confirms that your care does not depend on signing.
+* **I understand that my signature below is required to confirm that I have read and understand this consent form.**: Select True only if you have read and understood the statements on this form.
+* **Telehealth Signature**: Type your full name to confirm you agree to receive counseling through telehealth.
+* **Telehealth Signature Date**: The date you agreed to telehealth services.
+* **Telehealth Comments**: Any comments about telehealth you want placed on record.
+* **I have read, understand, and agree to the terms of this consent form.**: Select True to confirm your agreement to the consent terms.
+
+## Before Publishing
+
+This template does not make a practice HIPAA-compliant or legally sufficient on its own. A qualified health-care attorney should review the consent statements, the emergency-contact wording, and the telehealth terms before you use this form with real clients, and should confirm that telehealth delivery is permitted in your state or region. Verify that the record of each signed consent (name, statement acknowledgments, and dates) is stored in a secure, access-controlled system with a clear retention policy. Consider adding a crisis or emergency notice that tells clients to call emergency services for urgent situations, since telehealth sessions are not a substitute for in-person emergency care.
+
+## Tips
+
+- Read every consent statement before selecting True.
+- Do not sign on behalf of the client; the client must sign their own name.
+- Record the signature date and telehealth date accurately, as both are part of the consent record.
+- Confirm the emergency contact is someone the client actually wants contacted.

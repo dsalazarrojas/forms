@@ -1,108 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: work_hours_tracking_verification_form
+    title: Work Hours Tracking Verification Form
     pages:
     - id: 1
-      name: user_input
-      label: user_input
-      hint: null
+      name: employee_name
+      label: Employee Full Name
+      hint: Enter your full name as it appears on payroll.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_email
+      label: Employee Email
+      hint: For verification confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: pay_period_start
+      label: Pay Period Start Date
+      hint: First day of the period you are verifying.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: pay_period_end
+      label: Pay Period End Date
+      hint: Last day of the period you are verifying.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: total_hours
+      label: Total Hours Worked
+      hint: Enter the total hours for this pay period, for example 80.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: overtime_hours
+      label: Overtime Hours
+      hint: Enter 0 if no overtime was worked.
       type: number
       options: []
       required: false
-    - id: 2
-      name: manager_confirmation
-      label: manager_confirmation
-      hint: null
-      type: select_multiple
-      options:
-      - Employee 1
-      - Employee 2
-      - Employee 3
-      required: false
-    - id: 3
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 7
-      name: phone
-      label: phone
-      hint: null
+      name: work_location
+      label: Work Location or Department
+      hint: Office, site, or team where hours were worked.
       type: text
       options: []
       required: false
     - id: 8
-      name: manager_signature
-      label: manager_signature
-      hint: null
-      type: number
+      name: manager_name
+      label: Manager Name
+      hint: Supervisor who can verify these hours.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: employee_signature
-      label: employee_signature
-      hint: null
-      type: number
+      name: manager_email
+      label: Manager Email
+      hint: Verification request will be sent here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 10
-      name: date_signature
-      label: date_signature
-      hint: null
-      type: date
+      name: employee_comments
+      label: Employee Comments
+      hint: Any notes about leave, holidays, or corrections.
+      type: text
       options: []
       required: false
     - id: 11
-      name: time_signature
-      label: time_signature
-      hint: null
-      type: time
+      name: verification_date
+      label: Submission Date
+      hint: Date you are submitting this verification.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: manager_note
-      label: manager_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: employee_note
-      label: employee_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: submit
-      label: submit
-      hint: null
+      name: employee_attestation
+      label: Employee Attestation
+      hint: Confirm that the hours above are accurate and complete.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I confirm the hours listed are accurate
+      - I need to make a correction — see comments
+      required: true

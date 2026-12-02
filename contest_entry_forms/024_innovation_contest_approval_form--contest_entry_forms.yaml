@@ -1,91 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: innovation_contest_approval_form
+    title: Innovation Contest Approval Form
     pages:
     - id: 1
-      name: submission_form
-      label: Submission Form
-      hint: null
+      name: innovation_title
+      label: Innovation Title
+      hint: The name of the entry exactly as it was submitted to the contest.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: prophets
-      label: Prophets
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: lead_submitter_name
+      label: Lead Submitter Name
+      hint: The person who submitted the entry and should receive the decision.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: date_and_time
-      label: Date and Time
-      hint: null
+      name: submission_date
+      label: Submission Date
+      hint: The date the entry was received by the contest.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: innovation_description
-      label: Innovation Description
-      hint: null
+      name: innovation_summary
+      label: Innovation Summary
+      hint: Two or three sentences covering what the innovation does, the problem it solves, and its intended users.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: team_members
       label: Team Members
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      hint: Optional. Other contributors and their roles, one per line.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: submission_details
-      label: Submission Details
-      hint: null
+      name: supporting_materials_link
+      label: Supporting Materials Link
+      hint: Optional. Links to decks, demos, videos, or prototypes the panel should review.
       type: text
       options: []
       required: false
     - id: 7
-      name: innovation_status
-      label: Innovation Status
-      hint: null
+      name: development_stage
+      label: Development Stage
+      hint: How far the innovation has progressed at the time of review.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Concept Only
+      - Prototype Built
+      - Working Product
+      - Piloted With Users
+      required: true
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
+      name: reviewer_name
+      label: Reviewer Name
+      hint: The panel member completing this evaluation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: approval_details
-      label: Approval Details
-      hint: null
+      name: review_date
+      label: Review Date
+      hint: The date this evaluation is being recorded.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: theme_alignment
+      label: Alignment With Contest Theme
+      hint: How well the entry fits this year's contest theme and rules.
+      type: select_one
+      options:
+      - Strong Fit
+      - Moderate Fit
+      - Weak Fit
+      required: true
+    - id: 11
+      name: reviewer_notes
+      label: Reviewer Notes
+      hint: The reasoning behind your decision, including strengths, concerns, and any conditions. This summary may be shared with the submitter.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: innovation_contest_approve
-      label: Innovation Contest Approve
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: innovation_contest_reject
-      label: Innovation Contest Reject
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
+    - id: 12
+      name: approval_decision
+      label: Approval Decision
+      hint: The panel's final decision for this round.
+      type: select_one
+      options:
+      - Approved
+      - Approved With Conditions
+      - Revise and Resubmit
+      - Rejected
+      required: true

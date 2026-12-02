@@ -1,37 +1,29 @@
-# digital_forensics_tool_requisition_form - Help Guide
+# Digital Forensics Tool Requisition Form — Help
+
 ## Purpose
-This form is used to request a digital forensic tool for a specific case.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form requests a digital forensics tool for a specific case or investigation. The requester identifies the case, explains what category of tool is needed and why, and states how long it will be used. The tool team or an approver then reviews the request, records the decision, and notes any assignment, licensing, or handover details in the official-use fields at the end.
 
-1. Select the type of tool you need for the case by choosing one of the available options in the "tool_type" field.
-2. Enter the name or username of the person requesting the tool in the "tool_requestor" field.
-3. Fill out the "phone_number" field with the requestor's contact number.
-4. Enter the case details in the "case_number", "case_date" fields.
-5. Select the tool(s) that will be assigned to the case in the "assigned_tool" field.
-6. Choose the user assigned to the case in the "assigned_user" field (optional).
-7. Fill out the "submitted_by" field with the username of the person submitting the form.
-8. Select the submission date and time in the "submitted_date" field.
+## Field-by-field guide
 
-## Field-by-Field Explanation
-* **Tool Type (tool_type)**: Select the type of tool needed for the case.
-* **Tool Requestor (tool_requestor)**: Enter the name or username of the person requesting the tool.
-* **Phone Number (phone_number)**: Enter the contact number of the person requesting the tool.
-* **Email (email)**: Enter the email address of the person requesting the tool (not required).
-* **Notes (notes)**: Add any additional comments or notes about the case.
-* **Assigned Tool (assigned_tool)**: Select the tool(s) that will be assigned to the case.
-* **Case Number (case_number)**: Enter the case number or unique identifier.
-* **Case Date (case_date)**: Enter the date the case was opened.
-* **Assigned User (assigned_user)**: Select the user assigned to work on the case (optional).
-* **Submitted By (submitted_by)**: Enter the username of the person submitting the form.
-* **Submitted Date (submitted_date)**: Select the date and time the form was submitted.
-* **Updated Date (updated_date)**: Select the date and time the form was last updated (not required).
-* **Tool Status (tool_status)**: Select the current status of the tool assignment (optional).
-* **Notes (notes)**: Add any additional comments or notes about the case.
-* **Tool Status (tool_status)**: Select the current status of the tool (optional).
+- **Requester Name** (required): Your full name. The tool team needs to know who to hold accountable for the tool.
+- **Job Title or Role**: Helps the approver understand your use case.
+- **Work Email** (required): Where the decision and setup instructions are sent. Use your work address, not a personal one.
+- **Phone Number**: Optional, for urgent coordination.
+- **Case Number** (required): The case this tool is for. Case numbers often contain letters, so type the full reference rather than abbreviating it.
+- **Case Open Date** (required): When the case was opened — context for the approver.
+- **Tool Category** (required): Pick the category that best fits the job, for example acquisition versus memory forensics. Choose Other only if none apply, and name the product in the next field.
+- **Preferred Tool**: The specific product you want, if you have one. Leave blank if the team should recommend one.
+- **Justification** (required): The most important field. Say what you will examine, why this tool is necessary, and what the examination is expected to produce.
+- **Usage Period**: How long you need the tool — this affects whether a short-term license or a purchase is the right route.
+- **Purchase or Budget Required**: Flag any licensing or purchase need here, including whether budget has been approved, so procurement can be started early.
+- **Urgency** (required): Emergency is only for active, time-sensitive investigations. Overusing it devalues it.
+- **Approval Status, Approver Name, Approval Date, Admin Notes**: Official-use fields for the tool team or approver. As the requester, leave them blank.
 
-## Tips
-* Please make sure to fill out the form accurately and honestly.
-* If you're unsure about any of the fields, contact the tool team for guidance.
-* Double-check the form for completeness and accuracy before submitting.
+## Before publishing
+
+- **A requisition, not an authorization**: Submitting this form requests the tool; using a forensic tool must still follow your organization's forensic policy, chain-of-custody, and evidence-handling procedures. Do not present approval here as compliance with any standard.
+- **Define the approval authority**: Decide who can approve (a supervisor, the tool custodian, or IT security) and state it in your internal documentation so requests route correctly.
+- **Sensitive content**: Case numbers and justifications can reveal investigations. Restrict access to the responses and share them only with the approvers who need them.
+- **Emergency path**: Publish an escalation path (who to call) for Emergency requests, or the field will be used for things that are not emergencies.
+- **Procurement lead time**: If purchases are possible, tell requesters in your materials how long procurement takes, or set expectations by adding it to the field hints.

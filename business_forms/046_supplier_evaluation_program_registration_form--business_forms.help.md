@@ -1,28 +1,27 @@
-# supplier_evaluation_program_registration_form - Help Guide
+# Supplier Evaluation Program Registration
+
 ## Purpose
-This form is designed to capture and organize essential information about suppliers for evaluation purposes.
+This form enrolls a supplier in a structured evaluation program. It is used by procurement staff, vendor managers, and quality teams to register new or existing suppliers for periodic review. It collects the supplier's identity and category, the business relationship, evaluation timing and criteria, consent status, and the accountable vendor manager.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-
-* Read each field carefully and fill in the required information.
-* Ensure you only fill out this form once for each supplier.
-* Double-check your input for accuracy and consistency.
-* Submit the form once you have completed it.
+## How to Complete This Form
+1. Enter the supplier's legal name, category, and primary location, plus your name and the program owner's name.
+2. Summarize the business relationship and add a link to supporting documents such as certifications or supplier profiles.
+3. Select the evaluation period start date, the cycle frequency, and the focus areas you will assess, then confirm consent status and provide the vendor manager's name and email before submitting.
 
 ## Field-by-Field Explanation
+- **Supplier Legal Name** (text, required): Official business name from registration documents.
+- **Supplier Category** (select one, required): Raw materials, components, finished goods, services, logistics, technology, or other.
+- **Supplier Location** (text, required): City and country of primary operation.
+- **Submitted By** (text, required): Your full name and job title.
+- **Program Owner** (text, optional): Evaluation program or procurement lead.
+- **Business Relationship Summary** (text, required): What the supplier provides and how you use it.
+- **Supporting Documents** (text, optional): Link to profiles or certifications, or leave blank.
+- **Evaluation Period** (date, required): Start of the window being evaluated.
+- **Evaluation Cycle** (select one, required): Monthly, quarterly, semi-annual, or annual.
+- **Evaluation Focus Areas** (select multiple, optional): Criteria such as quality, delivery, cost, communication, sustainability, and risk.
+- **Consent to Participate** (select one, required): Whether the supplier has been informed and consents.
+- **Vendor Manager Name** (text, required): Manager accountable for the relationship.
+- **Vendor Manager Email** (email, required): Work email for that manager.
 
-* **Supplier Name**: Enter the name of the supplier you are evaluating.
-* **Contact Reported To**: Enter the name of the person or department you are reporting the supplier contact to.
-* **Contact Reported By**: Enter your name and title or position in the company.
-* **Supplier Type**: Select the type of supplier (e.g., material supplier, service provider, etc.).
-* **Supplier Location**: Enter the supplier's location or address.
-* **Business Details**: Briefly describe the business details of the supplier.
-* **Documentation**: Upload any relevant documents or links to documents related to the supplier.
-* **Supplier Status**: Indicate the current status of the supplier (e.g., active, inactive, pending).
-* **Evaluation Status**: Indicate the current evaluation status of the supplier (e.g., pending, ongoing, completed).
-* **Evaluation Period**: Specify the evaluation period for the supplier.
-* **Evaluation Cycle**: Specify the evaluation cycle for the supplier.
-* **Consent to Participate**: Confirm that you are willing to participate in the evaluation process.
-* **Vendor Manager Name**: Enter the name of the vendor manager.
-* **Vendor Manager Email**: Enter the email address of the vendor manager (must be a valid email address).
+## Before Publishing
+Align the cycle and focus-area options with your actual procurement policy — do not list criteria you do not measure or intend to score. Decide in advance how supplier data will be shared, who can see evaluation results, and how consent is documented, especially where suppliers operate across jurisdictions with different privacy expectations. Keep this registration as an enrollment record, not a scored assessment, and confirm that the published process describes how and when suppliers receive feedback.

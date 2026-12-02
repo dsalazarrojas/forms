@@ -1,85 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: customer_retention_strategy_evaluation_form
+    title: Customer Retention Strategy Evaluation
     pages:
     - id: 1
       name: company_name
       label: Company Name
-      hint: null
+      hint: The business whose retention results are being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: job_function
-      label: job_function
-      hint: null
+      label: Your Role
+      hint: Your position, e.g. CX Manager, Account Lead, Owner.
       type: text
       options: []
       required: false
     - id: 3
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Completed By
+      hint: Full name of the person submitting this evaluation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: department
-      label: department
-      hint: null
+      label: Department or Team
+      hint: The team closest to the customers covered by this evaluation, e.g. Customer Success.
       type: text
       options: []
       required: false
     - id: 5
       name: retention_period
-      label: retention_period
-      hint: null
+      label: Evaluation Period (Months)
+      hint: How many months of data this evaluation covers, e.g. 3 for a quarter.
       type: number
       options: []
       required: false
     - id: 6
       name: satisfaction
-      label: satisfaction
-      hint: null
+      label: Average Customer Satisfaction Score (1-10)
+      hint: From your own surveys over the evaluation period. Enter your best available figure.
       type: number
       options: []
       required: false
     - id: 7
       name: strategy_effectiveness
-      label: strategy_effectiveness
-      hint: null
+      label: Strategy Effectiveness Rating (1-10)
+      hint: Your team's honest judgment of how well current retention efforts are working.
       type: number
       options: []
       required: false
     - id: 8
       name: retention_rate
-      label: retention_rate
-      hint: null
+      label: Customer Retention Rate (%)
+      hint: Percentage of customers retained over the period, e.g. 85. Leave blank if not tracked.
       type: number
       options: []
       required: false
     - id: 9
       name: feedback_frequency
-      label: feedback_frequency
-      hint: null
-      type: number
-      options: []
+      label: How Often You Collect Customer Feedback
+      hint: Pick the cadence that matches your actual practice.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Annually
+      - Rarely or Never
       required: false
     - id: 10
       name: customer_satisfaction
-      label: customer_satisfaction
-      hint: null
-      type: number
-      options: []
+      label: Satisfaction Trend Over the Period
+      hint: Based on your scores, which way are customers moving?
+      type: select_one
+      options:
+      - Improving
+      - Stable
+      - Declining
+      - Not Measured
       required: false
     - id: 11
       name: customer_retention_strategy
-      label: customer_retention_strategy
-      hint: null
+      label: Retention Strategies Currently in Use
+      hint: Select every program that was actively running during the evaluation period.
       type: select_multiple
       options:
-      - Strategy 1
-      - Strategy 2
-      - Strategy 3
+      - Loyalty or Rewards Program
+      - Personalized Email Campaigns
+      - Win-Back Offers
+      - Proactive Support Outreach
+      - Subscription or Auto-Replenishment
+      - Customer Feedback Program
+      - Improved Onboarding
       required: false

@@ -1,65 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: event_dietary_and_transport_survey
+    title: "Attendee Dietary And Transportation Survey"
     pages:
     - id: 1
-      name: intro
-      label: Introduction
-      hint: null
+      name: attendee_name
+      label: Full Name
+      hint: Appears on place cards and the caterer's seating list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: email
+      label: Email Address
+      hint: Used for your confirmation and any menu or schedule changes.
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: meal_preferences
-      label: Meal_Preferences
-      hint: null
+      label: Meal Preference
+      hint: One main-plate choice per guest; the caterer orders against these counts.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 3
+      - Meat
+      - Pescatarian
+      - Vegetarian
+      - Vegan
+      - No Preference
+      required: true
+    - id: 4
       name: dietary_needs
-      label: Dietary_Needs
-      hint: null
+      label: Dietary Restrictions And Allergies
+      hint: Select everything that applies so safe alternatives can be prepared. Choose "No Restrictions" if none do.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 4
+      - No Restrictions
+      - Gluten Free
+      - Dairy Free
+      - Nut Allergy
+      - Shellfish Allergy
+      - Halal
+      - Kosher
+      - Diabetic-Friendly
+      required: true
+    - id: 5
       name: transport_details
-      label: Transport_Details
-      hint: null
+      label: Transportation Needs
+      hint: A sentence on how you're getting there and whether you'd like a seat on our shuttle.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: additional_info
-      label: Additional_Info
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: additional_info
+      label: Additional Details
+      hint: Optional - allergy severity, pickup address, mobility needs, or anything else we should know.
+      type: text
       options: []
       required: false
     - id: 7
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional, but the fastest way to reach you on event day.
       type: text
       options: []
       required: false
     - id: 8
       name: transport_time
-      label: Transport_Time
-      hint: null
+      label: Preferred Shuttle Time
+      hint: Only needed if you requested a shuttle seat - your preferred departure time.
       type: time
       options: []
       required: false

@@ -1,39 +1,51 @@
-# public_event_visitor_injury_incident_report_form - Help Guide
+# Public Event Visitor Injury Incident Report - Help Guide
 
 ## Purpose
-The Public Event Visitor Injury Incident Report Form is designed to collect information from visitors to report injuries or incidents that have occurred during an event. This form helps event organizers and management teams to quickly gather relevant details about the incident, allowing them to provide timely and effective support to the affected individuals.
+
+This report is filled out by event staff (security, first aid, or coordinators) when a visitor is injured or involved in an incident at a public event. It captures the location, time, and details of what happened, who was injured, and what action was taken, so the event team can respond, follow up with the visitor, and keep an accurate record for insurance or review. The form works for outdoor concerts, festivals, markets, and similar public gatherings.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Review each field carefully and provide accurate information.
-2. Ensure that you answer all the questions truthfully and in their entirety.
-3. Select the relevant options from the dropdown menus, if applicable.
-4. Enter your contact information to ensure that we can get in touch with you for further clarification or follow-up.
-5. Submit the form once you have completed all the required fields.
+1. Complete the report as soon as practical after the incident, while the details are fresh.
+2. Fill in the required fields first (location, date, time, description, and severity); these drive follow-up and record-keeping.
+3. Select all options that apply in the multi-select questions rather than guessing a single one.
+4. Only provide the injured visitor's contact details with their permission, and keep the form on the event team's secured systems.
+5. Attach any photos of the scene separately and note in the form that they were taken.
 
 ## Field-by-Field Explanation
 
-* **public_event_visitor_injury_incident_report_form_first_field_label (public_event_visitor_injury_incident_report_form_first_field_label, text, optional)**: This field is for providing a brief description of the incident or injury.
-* **public_event_visitor_injury_incident_report_form_second_field_label (public_event_visitor_injury_incident_report_form_second_field_label, date, optional)**: Please enter the date of the incident.
-* **public_event_visitor_injury_incident_report_form_third_field_label (public_event_visitor_injury_incident_report_form_third_field_label, number, optional)**: Enter the number of people involved in the incident.
-* **public_event_visitor_injury_incident_report_form_fourth_field_label (public_event_visitor_injury_incident_report_form_fourth_field_label, select_multiple, optional)**: Select all the options that apply from the dropdown menu to describe the incident.
-* **public_event_visitor_injury_incident_report_form_fifth_field_label (public_event_visitor_injury_incident_report_form_fifth_field_label, number, optional)**: Enter the number of people treated or injured in the incident.
-* **public_event_visitor_injury_incident_report_form_sixth_field_label (public_event_visitor_injury_incident_report_form_sixth_field_label, text, optional)**: Provide a detailed description of the incident or injury.
-* **public_event_visitor_injury_incident_report_form_seventh_field_label (public_event_visitor_injury_incident_report_form_seventh_field_label, time, optional)**: Enter the time of the incident.
-* **public_event_visitor_injury_incident_report_form_eighth_field_label (public_event_visitor_injury_incident_report_form_eighth_field_label, email, optional)**: Enter your email address so we can contact you if needed.
-* **public_event_visitor_injury_incident_report_form_ninth_field_label (public_event_visitor_injury_incident_report_form_ninth_field_label, text, optional)**: Provide any additional information or comments about the incident.
-* **public_event_visitor_injury_incident_report_form_tenth_field_label (public_event_visitor_injury_incident_report_form_tenth_field_label, date, optional)**: Enter the date of the incident (if different from the one entered in the second field).
-* **public_event_visitor_injury_incident_report_form_twelfth_field_label (public_event_visitor_injury_incident_report_form_twelfth_field_label, time, optional)**: Enter the time of the incident (if different from the one entered in the seventh field).
-* **public_event_visitor_injury_incident_report_form_thirteenth_field_label (public_event_visitor_injury_incident_report_form_thirteenth_field_label, text, optional)**: Provide any additional information or comments about the incident.
-* **public_event_visitor_injury_incident_report_form_fourteenth_field_label (public_event_visitor_injury_incident_report_form_fourteenth_field_label, select_one, optional)**: Select an option from the dropdown menu to describe the incident.
-* **public_event_visitor_injury_incident_report_form_fifteenth_field_label (public_event_visitor_injury_incident_report_form_fifteenth_field_label, select_multiple, optional)**: Select all the options that apply from the dropdown menu to describe the incident.
-* **public_event_visitor_injury_incident_report_form_sixteenth_field_label (public_event_visitor_injury_incident_report_form_sixteenth_field_label, text, optional)**: Provide any additional information or comments about the incident.
-* **public_event_visitor_injury_incident_report_form_seventeenth_field_label (public_event_visitor_injury_incident_report_form_seventeenth_field_label, number, optional)**: Enter the number of people injured in the incident.
-* **public_event_visitor_injury_incident_report_form_ninteenth_field_label (public_event_visitor_injury_incident_report_form_ninteenth_field_label, select_one, optional)**: Select an option from the dropdown menu to describe the incident.
-* **public_event_visitor_injury_incident_report_form_t twentieth_field_label (public_event_visitor_injury_incident_report_form_t twentieth_field_label, select_multiple, optional)**: Select all the options that apply from the dropdown menu to describe the incident.
-* **public_event_visitor_injury_incident_report_form_21st_field_label (public_event_visitor_injury_incident_report_form_21st_field_label, text, optional)**: Provide any additional information or comments about the incident.
-* **public_event_visitor_injury_incident_report_form_22nd_field_label (public_event_visitor_injury_incident_report_form_22nd_field_label, number, optional)**: Enter the number of people involved in the incident.
-* **public_event_visitor_injury_incident_report_form_23rd_field_label (public_event_visitor_injury_incident_report_form_23rd_field_label, select_one, optional)**: Select an option from the dropdown menu to describe the incident.
-* **public_event_visitor_injury_incident_report_form_24th_field_label (public_event_visitor_injury_incident_report_form_24th_field_label, select_multiple, optional)**: Select all the options that apply from the dropdown menu to describe the incident.
-* **public_event_visitor_injury_incident_report_form_25th_field_label (public_event_visitor_injury_incident_report_form_25th_field_label, text, optional)**: Provide any additional information or comments about the incident.
+* **Where did the incident happen?** (text, required): Name the specific area of the venue, such as the main stage, food court, or parking lot.
+* **Date of the incident** (date, required): Select the day the incident occurred.
+* **Time of the incident** (time, required): Enter the time the incident happened, using the event's 24-hour schedule if available.
+* **What happened?** (text, required): Describe the incident in your own words, including what the visitor was doing when it happened.
+* **What type of injury occurred?** (select_multiple, required): Select all that apply, such as a fall, cut, burn, or medical episode.
+* **How severe was the injury?** (select_one, required): Match the injury to a severity level; when in doubt, treat as serious and call emergency services.
+* **How many people were involved?** (number, required): Total number of people directly involved.
+* **How many people were injured?** (number, required): Number of people who sustained an injury, even a minor one.
+* **Was first aid provided on site?** (select_one, required): What your first aid or medical team did on scene.
+* **Were emergency services called?** (select_one, required): Whether an ambulance, police, or other emergency service attended or was contacted.
+* **Name of a witness** (text, optional): Someone who saw the incident, if known.
+* **Witness contact details** (text, optional): Phone or email so the team can follow up with the witness.
+* **Incident report number** (text, optional): The number assigned by your team, if you use numbered reports.
+* **Weather conditions at the time** (text, optional): Conditions such as rain, wind, or heat that may have contributed.
+* **What may have contributed to the incident?** (select_multiple, optional): Contributing factors such as crowding, wet flooring, or equipment failure.
+* **What action was taken immediately?** (text, optional): What staff did right after, such as closing an area or alerting security.
+* **Was the area secured or closed off?** (select_one, optional): Whether the incident area was cordoned off.
+* **Visitor contact details** (email, optional): The injured visitor's phone or email, collected with their permission.
+* **Event name** (text, required): The name of the event where the incident occurred.
+* **Event date** (date, optional): Use if the event date differs from the incident date.
+* **Your name** (text, required): The staff member completing the report.
+* **Your role** (text, required): Your role, such as security, first aid, or event coordinator.
+* **I confirm this report is accurate to the best of my knowledge** (select_one, required): Confirm the details recorded are accurate.
+* **Additional comments** (text, optional): Anything else that may help the team or insurers understand the incident.
+* **Were photos taken of the scene?** (select_one, optional): Whether photos of the scene were captured for the record.
+
+## Before Publishing
+
+Keep this report in the event team's secured systems: it contains personal details of the injured visitor and witnesses, so treat it as confidential and share it only with those who need it for the response, insurance, or legal follow-up. Do not publish this form publicly in a way that invites speculative submissions; it is an internal incident record, not a substitute for the venue's liability or emergency procedures. If your event involves insurance or a legal claim, note that this form documents facts as reported and does not determine liability or replace official accident investigation.
+
+## Tips
+
+* Complete the form immediately after the incident and before talking to others, so your account is independent and accurate.
+* Keep a printed or digital copy of the report in the event's incident log for the full event day.
+* If emergency services were called, record their unit and arrival time in the additional comments.

@@ -1,85 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: supplier_check_in_form
+    title: Supplier Check-In Form
     pages:
     - id: 1
-      name: supplier_check_in_form_page
-      label: Supplier Check In Form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: supplier_name
-      label: supplier name
-      hint: null
+      label: Supplier or Company Name
+      hint: Enter the legal or trading name of the supplier checking in.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: representative_name
+      label: Representative Name
+      hint: Enter the full name of the person checking in on behalf of the supplier.
       type: text
       options: []
       required: true
     - id: 3
       name: contact_email
-      label: contact email
-      hint: null
+      label: Contact Email
+      hint: Enter an email where delivery or receiving staff can reach you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_phone
-      label: contact phone
-      hint: null
+      label: Contact Phone
+      hint: Enter a phone number for day-of coordination.
       type: text
       options: []
       required: false
     - id: 5
-      name: delivery_date
-      label: delivery date
-      hint: null
+      name: arrival_date
+      label: Arrival Date
+      hint: Select the date of arrival or delivery.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: delivery_time
-      label: delivery time
-      hint: null
+      name: arrival_time
+      label: Arrival Time
+      hint: Enter the actual or expected arrival time.
       type: time
       options: []
-      required: false
-    - id: 7
-      name: product_details
-      label: product details
-      hint: null
-      type: text
-      options: []
       required: true
-    - id: 8
-      name: assigned_tool
-      label: assigned tool
-      hint: null
+    - id: 7
+      name: delivery_type
+      label: Type of Visit
+      hint: Select the reason for this check-in.
       type: select_one
       options:
-      - Tool 1
-      - Tool 2
-      - Tool 3
+      - Scheduled delivery
+      - Ad hoc delivery or pickup
+      - Service or maintenance visit
+      - Meeting with staff
+      - Other
       required: true
-    - id: 9
-      name: notes
-      label: notes
-      hint: null
+    - id: 8
+      name: product_details
+      label: Goods or Service Details
+      hint: Briefly describe the goods being delivered or the service being provided.
       type: text
       options: []
       required: true
-    - id: 10
-      name: supplier_address
-      label: supplier address
-      hint: null
+    - id: 9
+      name: purchase_order
+      label: Purchase Order or Reference Number
+      hint: Enter the PO or reference number if available. Leave blank if not applicable.
       type: text
       options: []
       required: false
-    - id: 11
-      name: notes_2
-      label: notes 2
-      hint: null
+    - id: 10
+      name: check_in_notes
+      label: Notes for Receiving Staff
+      hint: Add any instructions, dock or gate details, or items needing attention on arrival.
       type: text
       options: []
       required: false

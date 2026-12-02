@@ -1,202 +1,158 @@
 inputSchema:
   type: object
   properties:
-    title: vendor_management_effectiveness_survey
+    title: Vendor Management Effectiveness Survey
     pages:
     - id: 1
-      name: vendor_rating
-      label: Vendor Rating
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
+      name: survey_intro
+      label: About This Survey
+      hint: Your feedback helps us improve how we manage vendor relationships. Responses are used for internal improvement only.
+      type: note
+      options: []
       required: false
     - id: 2
       name: vendor_name
       label: Vendor Name
-      hint: null
+      hint: Which vendor are you rating in this survey
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: vendor_address
-      label: Vendor Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: purchase_order_date
-      label: Purchase Order Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: purchase_order_time
-      label: Purchase Order Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: purchase_order_note
-      label: Purchase Order Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: total_value
-      label: Total Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: communication_frequency
-      label: Communication Frequency
-      hint: null
+      name: vendor_category
+      label: Vendor Category
+      hint: What type of goods or services does this vendor provide
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Raw Materials
+      - Professional Services
+      - IT and Software
+      - Facilities and Maintenance
+      - Logistics and Transport
+      - Other
+      required: true
+    - id: 4
+      name: respondent_role
+      label: Your Role
+      hint: Your relationship to this vendor
+      type: select_one
+      options:
+      - Direct Manager of Vendor
+      - Frequent Collaborator
+      - Occasional User
+      - Procurement or Finance
+      required: true
+    - id: 5
+      name: relationship_duration
+      label: Length of Vendor Relationship
+      hint: How long has your organization worked with this vendor
+      type: select_one
+      options:
+      - Less than 6 months
+      - 6 to 12 months
+      - 1 to 3 years
+      - More than 3 years
       required: false
+    - id: 6
+      name: communication_rating
+      label: Communication Effectiveness
+      hint: How well does the vendor communicate and respond
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Poor
+      - Very Poor
+      required: true
+    - id: 7
+      name: delivery_rating
+      label: Delivery and Timeliness
+      hint: Does the vendor deliver on time and as promised
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Poor
+      - Very Poor
+      required: true
+    - id: 8
+      name: quality_rating
+      label: Quality of Goods or Services
+      hint: How would you rate the quality of what the vendor provides
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Poor
+      - Very Poor
+      required: true
+    - id: 9
+      name: value_rating
+      label: Value for Money
+      hint: How would you rate the vendor's pricing relative to quality
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Poor
+      - Very Poor
+      required: true
+    - id: 10
+      name: compliance_rating
+      label: Contract and Compliance Adherence
+      hint: Does the vendor follow contract terms, safety, and policy requirements
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Adequate
+      - Poor
+      - Very Poor
+      required: false
+    - id: 11
+      name: overall_rating
+      label: Overall Vendor Management Effectiveness
+      hint: Your overall rating of how effectively this vendor is managed
+      type: select_one
+      options:
+      - Very Effective
+      - Effective
+      - Somewhat Effective
+      - Ineffective
+      - Very Ineffective
+      required: true
     - id: 12
-      name: performance_metrics
-      label: Performance Metrics
-      hint: null
+      name: improvement_areas
+      label: Areas Needing Improvement
+      hint: Select all areas where vendor management could improve
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Communication
+      - On-Time Delivery
+      - Quality Control
+      - Pricing and Value
+      - Contract Compliance
+      - Issue Resolution
+      - None — No Improvement Needed
       required: false
     - id: 13
-      name: vendor_performance_rating
-      label: Vendor Performance Rating
-      hint: null
-      type: number
+      name: comments
+      label: Additional Comments
+      hint: Share any examples or suggestions that would help us improve this relationship
+      type: text
       options: []
       required: false
     - id: 14
-      name: vendor_comment
-      label: Vendor Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: rating_scale
-      label: Rating Scale
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 16
-      name: overall_rating
-      label: Overall Rating
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 17
-      name: rating_comment
-      label: Rating Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: purchase_order_status
-      label: Purchase Order Status
-      hint: null
+      name: recommend_vendor
+      label: Would You Recommend Continuing With This Vendor
+      hint: Your overall recommendation
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 19
-      name: vendor_status
-      label: Vendor Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: rating_scale_reported
-      label: Rating Scale Reported
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 21
-      name: vendor_rating_reported
-      label: Vendor Rating Reported
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 22
-      name: purchase_order_date_reported
-      label: Purchase Order Date Reported
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: purchase_order_time_reported
-      label: Purchase Order Time Reported
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: overall_rating_reported
-      label: Overall Rating Reported
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Fair
-      required: false
-    - id: 25
-      name: rating_comment_reported
-      label: Rating Comment Reported
-      hint: null
-      type: text
-      options: []
+      - Yes — Continue Without Changes
+      - Yes — Continue With Improvements
+      - No — Consider Alternatives
+      - Unsure
       required: false

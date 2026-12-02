@@ -4,181 +4,100 @@ inputSchema:
     title: Public Utility Planning Leave Time Off Form
     pages:
     - id: 1
-      name: form_title
-      label: form_title
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Your full name as it appears on your employee record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: employee
-      label: employee
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Your employee ID number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: job_title
-      label: job_title
-      hint: null
+      label: Job Title
+      hint: Your current job title.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: leave_start_date
-      label: leave_start_date
-      hint: null
-      type: date
+      name: department
+      label: Department
+      hint: Your department or work unit.
+      type: text
       options: []
       required: false
     - id: 5
-      name: leave_end_date
-      label: leave_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: reason
-      label: reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: comment
-      label: comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: select_one
-      label: select_one
-      hint: null
+      name: leave_type
+      label: Leave Type
+      hint: The type of leave you are requesting.
       type: select_one
       options:
-      - choice 1
-      - choice 2
+      - Annual Leave
+      - Sick Leave
+      - Personal Leave
+      - Family Care Leave
+      - Comp Time
+      - Unpaid Leave
+      - Other
+      required: true
+    - id: 6
+      name: leave_start_date
+      label: Leave Start Date
+      hint: The first day of your leave.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: leave_end_date
+      label: Leave End Date
+      hint: The last day of your leave and the day you expect to return.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: reason
+      label: Reason for Leave
+      hint: Brief reason for your leave request.
+      type: text
+      options: []
       required: true
     - id: 9
-      name: select_multiple
-      label: select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
+      name: approval_manager
+      label: Approving Manager
+      hint: Name of the supervisor or manager who will approve this request.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Number where you can be reached during your leave if needed.
+      type: text
       options: []
       required: false
     - id: 11
-      name: phone
-      label: phone
-      hint: null
+      name: work_handoff_notes
+      label: Work Handoff Notes
+      hint: Notes about who is covering your duties while you are away.
       type: text
       options: []
       required: false
     - id: 12
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: file
-      label: file
-      hint: null
+      name: signature
+      label: Electronic Signature
+      hint: Type your full name as your electronic signature.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: integer
-      label: integer
-      hint: null
-      type: number
+      required: true
+    - id: 13
+      name: request_date
+      label: Request Date
+      hint: Today's date.
+      type: date
       options: []
-      required: false
-    - id: 17
-      name: decimal
-      label: decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true

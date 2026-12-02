@@ -1,191 +1,115 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: environmentalConservationProjectImpactAssessment
+    title: Environmental Conservation Project Impact Assessment
     pages:
     - id: 1
-      name: conservationproject
-      label: conservation project
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Enter the name of the conservation project being assessed.
       type: text
       options: []
       required: true
     - id: 2
-      name: conservationobjective
-      label: conservation objective
-      hint: null
+      name: organization_name
+      label: Organization
+      hint: Enter the organization running or funding the project.
       type: text
       options: []
       required: true
     - id: 3
-      name: conservationlocation
-      label: conservation location
-      hint: null
+      name: project_location
+      label: Project Location
+      hint: Enter the region, protected area, or site where the project operates.
       type: text
       options: []
       required: true
     - id: 4
-      name: conservationprojectlocation
-      label: conservation project location
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this impact assessment is completed.
+      type: date
       options: []
       required: true
     - id: 5
-      name: conservationmethod
-      label: conservation method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: conservationmethodology
-      label: conservation methodology
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: conservationobjectivedescription
-      label: conservation objective description
-      hint: null
+      name: project_objective
+      label: Project Objective
+      hint: State the main goal the project set out to achieve.
       type: text
       options: []
       required: true
-    - id: 8
-      name: conservationobjectivedescription
-      label: conservation objective description
-      hint: null
+    - id: 6
+      name: activities_implemented
+      label: Conservation Activities Implemented
+      hint: Describe the main activities or methods carried out, such as habitat restoration, patrolling, or community outreach.
       type: text
       options: []
+      required: true
+    - id: 7
+      name: species_or_habitat_targeted
+      label: Species or Habitat Targeted
+      hint: Name the species, habitat, or ecosystem the project focuses on, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: observed_impact
+      label: What impact has the project had so far?
+      hint: Select the option that best describes the observed effect of the project.
+      type: select_one
+      options:
+      - Significant improvement
+      - Moderate improvement
+      - No measurable change yet
+      - Negative change
+      - Too early to tell
       required: true
     - id: 9
-      name: conservationobjectivedescription2
-      label: conservation objective description 2
-      hint: null
+      name: impact_description
+      label: Describe the Impact
+      hint: Explain what changed on the ground and how it was observed or measured.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: conservationobjectivedescription3
-      label: conservation objective description 3
-      hint: null
-      type: text
-      options: []
+      name: stakeholder_involvement
+      label: Level of Local Stakeholder Involvement
+      hint: Rate how involved local communities and stakeholders have been in the project.
+      type: select_one
+      options:
+      - High
+      - Moderate
+      - Low
+      - None
       required: false
     - id: 11
-      name: conservationobjectivedescription4
-      label: conservation objective description 4
-      hint: null
-      type: text
-      options: []
+      name: monitoring_in_place
+      label: Is Monitoring in Place?
+      hint: Select how the project currently tracks its results.
+      type: select_one
+      options:
+      - Yes, formal monitoring
+      - Informal observations only
+      - No monitoring yet
       required: false
     - id: 12
-      name: conservationobjectivedescription5
-      label: conservation objective description 5
-      hint: null
+      name: key_challenges
+      label: Key Challenges
+      hint: Describe the main challenges or barriers the project has faced.
       type: text
       options: []
       required: false
     - id: 13
-      name: conservationobjectivedescription6
-      label: conservation objective description 6
-      hint: null
+      name: next_steps
+      label: Recommended Next Steps
+      hint: List the actions recommended to sustain or improve the project's impact.
       type: text
       options: []
       required: false
     - id: 14
-      name: conservationobjectivedescription7
-      label: conservation objective description 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: conservationobjectivedescription8
-      label: conservation objective description 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: conservationobjectivedescription9
-      label: conservation objective description 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: conservationobjectivedescription10
-      label: conservation objective description 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: conservationobjectivedescription11
-      label: conservation objective description 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: conservationobjectivedescription12
-      label: conservation objective description 12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: conservationobjectivedescription13
-      label: conservation objective description 13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: conservationobjectivedescription14
-      label: conservation objective description 14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: conservationobjectivedescription15
-      label: conservation objective description 15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: conservationobjectivedescription16
-      label: conservation objective description 16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: conservationobjectivedescription17
-      label: conservation objective description 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: conservationobjectivedescription18
-      label: conservation objective description 18
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person completing this assessment.
       type: text
       options: []
       required: false

@@ -1,68 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: rfid_hotel_connection_form
+    title: RFID Key Card Connection Form
     pages:
     - id: 1
-      name: hotel_connect_rfid_card_number
-      label: Hotel Connect RFID Card
-      hint: Please enter your RFID card number
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: checkin_date
-      label: Checkin Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
       name: guest_name
       label: Guest Name
-      hint: null
+      hint: Enter the guest name exactly as it appears on the reservation.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: stay_start_date
-      label: Stay Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: stay_end_date
-      label: Stay End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 2
       name: room_number
       label: Room Number
-      hint: null
+      hint: Enter the assigned room number.
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: rfid_card_number
+      label: RFID Card Number
+      hint: Enter or scan the number printed on the RFID key card.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: check_in_date
+      label: Check-In Date
+      hint: Select the guest's check-in date.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select the guest's expected check-out date.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: key_cards_issued
+      label: Number of Key Cards Issued
+      hint: Enter how many RFID cards were issued for this stay.
+      type: number
       options: []
       required: false
     - id: 7
-      name: keycard_id
-      label: Key Card ID
-      hint: null
+      name: guest_contact_phone
+      label: Guest Contact Phone
+      hint: Enter a phone number where the guest can be reached during the stay.
       type: text
       options: []
       required: false
     - id: 8
-      name: guest_contact_phone
-      label: Guest Contact Phone
-      hint: null
-      type: text
+      name: guest_contact_email
+      label: Guest Contact Email
+      hint: Enter the guest's email for stay confirmations if they consent to share it.
+      type: email
       options: []
       required: false
     - id: 9
-      name: guest_contact_email
-      label: Guest Contact Email
-      hint: null
-      type: email
+      name: issued_by
+      label: Issued By
+      hint: Enter the name or initials of the staff member who encoded the card.
+      type: text
       options: []
       required: false

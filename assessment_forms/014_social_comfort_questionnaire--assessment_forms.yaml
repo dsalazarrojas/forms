@@ -1,180 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: social-comfort-questionnaire
+    title: Social Comfort Questionnaire
     pages:
     - id: 1
       name: introduction
-      label: social-comfort-questionnaire
-      hint: null
+      label: About This Questionnaire
+      hint: Read how this self-assessment works before you begin
       type: note
       options: []
       required: false
     - id: 2
-      name: social_comfort
-      label: how-well-do-you-feel
-      hint: null
-      type: number
+      name: respondent_name
+      label: Your Name
+      hint: Enter your name, or write Anonymous if you prefer not to share it
+      type: text
       options: []
       required: false
     - id: 3
-      name: social_comfort_1
-      label: social-comfort-1
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: comfort_meeting_new_people
+      label: How comfortable are you meeting people for the first time?
+      hint: Choose one rating from 1 (Not at all comfortable) to 5 (Very comfortable)
+      type: select_one
+      options:
+      - 1 - Not at all comfortable
+      - 2 - Slightly comfortable
+      - 3 - Moderately comfortable
+      - 4 - Comfortable
+      - 5 - Very comfortable
+      required: true
     - id: 4
-      name: social_comfort_2
-      label: social-comfort-2
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: comfort_speaking_in_group
+      label: How comfortable are you speaking up in a small group?
+      hint: Choose one rating from 1 to 5
+      type: select_one
+      options:
+      - 1 - Not at all comfortable
+      - 2 - Slightly comfortable
+      - 3 - Moderately comfortable
+      - 4 - Comfortable
+      - 5 - Very comfortable
+      required: true
     - id: 5
-      name: social_comfort_3
-      label: social-comfort-3
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: comfort_social_gatherings
+      label: How comfortable are you at social gatherings or parties?
+      hint: Choose one rating from 1 to 5
+      type: select_one
+      options:
+      - 1 - Not at all comfortable
+      - 2 - Slightly comfortable
+      - 3 - Moderately comfortable
+      - 4 - Comfortable
+      - 5 - Very comfortable
+      required: true
     - id: 6
-      name: social_comfort_4
-      label: social-comfort-4
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: comfort_working_with_others
+      label: How comfortable are you collaborating with coworkers or classmates?
+      hint: Choose one rating from 1 to 5
+      type: select_one
+      options:
+      - 1 - Not at all comfortable
+      - 2 - Slightly comfortable
+      - 3 - Moderately comfortable
+      - 4 - Comfortable
+      - 5 - Very comfortable
+      required: true
     - id: 7
-      name: social_comfort_5
-      label: social-comfort-5
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: comfort_expressing_opinion
+      label: How comfortable are you sharing your opinion when others may disagree?
+      hint: Choose one rating from 1 to 5
+      type: select_one
+      options:
+      - 1 - Not at all comfortable
+      - 2 - Slightly comfortable
+      - 3 - Moderately comfortable
+      - 4 - Comfortable
+      - 5 - Very comfortable
+      required: true
     - id: 8
-      name: social_comfort_6
-      label: social-comfort-6
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: comfort_asking_for_help
+      label: How comfortable are you asking for help or support?
+      hint: Choose one rating from 1 to 5
+      type: select_one
+      options:
+      - 1 - Not at all comfortable
+      - 2 - Slightly comfortable
+      - 3 - Moderately comfortable
+      - 4 - Comfortable
+      - 5 - Very comfortable
+      required: true
     - id: 9
-      name: social_comfort_7
-      label: social-comfort-7
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: comfort_handling_conflict
+      label: How comfortable are you handling minor disagreements calmly?
+      hint: Choose one rating from 1 to 5
+      type: select_one
+      options:
+      - 1 - Not at all comfortable
+      - 2 - Slightly comfortable
+      - 3 - Moderately comfortable
+      - 4 - Comfortable
+      - 5 - Very comfortable
+      required: true
     - id: 10
-      name: social_comfort_8
-      label: social-comfort-8
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: comfort_new_environments
+      label: How comfortable are you entering an unfamiliar social setting?
+      hint: Choose one rating from 1 to 5
+      type: select_one
+      options:
+      - 1 - Not at all comfortable
+      - 2 - Slightly comfortable
+      - 3 - Moderately comfortable
+      - 4 - Comfortable
+      - 5 - Very comfortable
+      required: true
     - id: 11
-      name: social_comfort_9
-      label: social-comfort-9
-      hint: null
-      type: number
-      options: []
+      name: situations_most_challenging
+      label: Which social situations feel most challenging for you?
+      hint: Select all that apply, or leave blank if none stand out
+      type: select_multiple
+      options:
+      - Meeting new people
+      - Speaking in groups
+      - Large gatherings
+      - One-on-one conversations
+      - Asking for help
+      - Handling disagreements
+      - Other
       required: false
     - id: 12
-      name: social_comfort_10
-      label: social-comfort-10
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: social_comfort_11
-      label: social-comfort-11
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: social_comfort_12
-      label: social-comfort-12
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: social_comfort_13
-      label: social-comfort-13
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: social_comfort_14
-      label: social-comfort-14
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: social_comfort_15
-      label: social-comfort-15
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: social_comfort_16
-      label: social-comfort-16
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: social_comfort_17
-      label: social-comfort-17
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: social_comfort_18
-      label: social-comfort-18
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: social_comfort_19
-      label: social-comfort-19
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: social_comfort_20
-      label: social-comfort-20
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: social_comfort_21
-      label: social-comfort-21
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: social_comfort_22
-      label: social-comfort-22
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: introduction_2
-      label: how-to-use-this-form
-      hint: null
-      type: note
+      name: what_would_help
+      label: What would help you feel more comfortable socially?
+      hint: Share any strategies, support, or changes that would help (optional)
+      type: text
       options: []
       required: false

@@ -1,70 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: Family Tution Policy Acknowledgement
+    title: Family Tuition Policy Acknowledgement Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: parent_first_name
+      label: Parent or Guardian First Name
+      hint: Enter the first name of the parent or guardian completing this acknowledgement.
       type: text
       options: []
       required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: parent_last_name
+      label: Parent or Guardian Last Name
+      hint: Enter the last name of the parent or guardian completing this acknowledgement.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where the school should send billing and policy updates.
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Enter a phone number the school can use for billing questions.
       type: text
       options: []
       required: true
     - id: 5
-      name: tuition_terms
-      label: Tuition Terms
-      hint: null
-      type: note
+      name: student_name
+      label: Student Name
+      hint: Enter the full name of the student this acknowledgement applies to.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: confirm_tuition
-      label: Confirm Tuition Terms
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: student_date_of_birth
+      label: Student Date of Birth
+      hint: Enter the student's date of birth so the record is linked to the correct enrollment.
+      type: date
+      options: []
       required: true
     - id: 7
       name: school_name
       label: School Name
-      hint: null
+      hint: Enter the name of the school the student attends. Optional.
       type: text
       options: []
       required: false
     - id: 8
-      name: program_name
-      label: Program Name
-      hint: null
+      name: grade_or_program
+      label: Grade or Program
+      hint: Enter the student's grade or program, if it affects the tuition rate. Optional.
       type: text
       options: []
       required: false
     - id: 9
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: tuition_policy_summary
+      label: Tuition Policy Summary
+      hint: Review the current tuition policy, payment schedule, and fee details before continuing.
+      type: note
+      options: []
+      required: false
+    - id: 10
+      name: confirm_tuition_terms
+      label: I Confirm the Tuition Terms
+      hint: Confirm that you have read and accept the tuition and payment policy shown above.
+      type: select_one
+      options:
+      - Yes, I confirm
+      - No, I do not accept
+      required: true
+    - id: 11
+      name: confirm_billing_schedule
+      label: I Understand the Billing Schedule
+      hint: Confirm that you understand the payment schedule, due dates, and any applicable late fees.
+      type: select_one
+      options:
+      - Yes, I understand
+      - No, I have questions
+      required: true
+    - id: 12
+      name: electronic_signature
+      label: Electronic Signature
+      hint: Enter your full name as your electronic signature, confirming this acknowledgement.
+      type: text
       options: []
       required: true

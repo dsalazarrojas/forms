@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: it_employee_onboarding_form
+    title: IT Employee Onboarding Tracker
     pages:
     - id: 1
       name: employee_email
-      label: IT Employee Email
-      hint: null
+      label: Work email
+      hint: The company address provisioned for this employee.
       type: email
       options: []
-      required: false
+      required: true
     - id: 2
       name: onboarding_status
-      label: it_employee_onboarding_status
-      hint: null
+      label: Onboarding status
+      hint: Where this onboarding stands right now.
       type: select_one
       options:
       - Completed
@@ -22,59 +22,63 @@ inputSchema:
       required: true
     - id: 3
       name: completed_tasks
-      label: onboarding_tasks
-      hint: null
+      label: Setup tasks completed
+      hint: Tick every task you have finished for this employee.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Laptop and accessories issued
+      - Accounts created (email, single sign-on)
+      - VPN access configured
+      - Software licenses assigned
+      - Security training scheduled
+      - Desk phone or mobile activated
       required: false
     - id: 4
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Provisioning notes
+      hint: Details worth remembering about accounts or equipment issued, such as asset tags.
+      type: text
       options: []
       required: false
     - id: 5
       name: phone_number
-      label: it_employee_phone
-      hint: null
+      label: Work phone
+      hint: Company mobile or extension once assigned.
       type: text
       options: []
       required: false
     - id: 6
       name: date_of_onboarding
-      label: it_employee_onboarding_date
-      hint: null
+      label: Onboarding date
+      hint: The calendar day technical setup began.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: time_of_onboarding
-      label: it_employee_onboarding_time
-      hint: null
+      label: Session start time
+      hint: Approximate clock time setup work began.
       type: time
       options: []
       required: false
     - id: 8
       name: time_of_completion
-      label: it_employee_completion_time
-      hint: null
+      label: Completion time
+      hint: Clock time the last task wrapped up. Leave blank until finished.
       type: time
       options: []
       required: false
     - id: 9
       name: it_employee_comments
-      label: it_employee_comments
-      hint: null
+      label: Blockers or questions
+      hint: Anything waiting on another team, including who now owns it.
       type: text
       options: []
       required: false
     - id: 10
       name: it_employee_onboarding_tasks_completed
-      label: it_employee_onboarding_tasks_completed
-      hint: null
+      label: Total days to complete
+      hint: Whole days between the start date and completion. Fill in when done.
       type: number
       options: []
       required: false

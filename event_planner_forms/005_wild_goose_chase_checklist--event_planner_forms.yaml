@@ -15,44 +15,111 @@ inputSchema:
     title: Wild Goose Chase Checklist
     pages:
     - id: 1
-      name: event_planner_form
-      label: Event Planner Form
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Give your wild goose chase a name so teams and staff can refer to it easily.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: scavenger_hunt_form
-      label: Scavenger Hunt Form
-      hint: null
-      type: text
+      name: event_date
+      label: Event Date
+      hint: Pick the date the chase will run.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: challenge_form
-      label: Challenge Form
-      hint: null
-      type: text
+      name: expected_participants
+      label: Expected Participants
+      hint: Estimate how many people will take part so you can plan staff and clue packets.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: feedback_form
-      label: Feedback Form
-      hint: null
-      type: text
+      name: challenge_count
+      label: Number of Challenges
+      hint: Enter how many clues or challenge stations the chase will include.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: participant_submission
-      label: Participant Submission
-      hint: null
+      name: challenge_locations
+      label: Challenge Locations
+      hint: List the locations where the challenges or clue stations will be set up.
       type: text
       options: []
       required: false
     - id: 6
-      name: participant_submission_form
-      label: Participant Submission Form
-      hint: null
+      name: prize
+      label: Prize or Reward
+      hint: Describe the prize for the winning team, if there is one.
       type: text
+      options: []
+      required: false
+    - id: 7
+      name: clue_packets
+      label: Clue Packets Prepared
+      hint: Confirm that all clue packets or clue cards are printed and ready.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Yet
+      required: false
+    - id: 8
+      name: teams_registered
+      label: Teams Registered
+      hint: Confirm that all teams have registered and have their starting instructions.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Yet
+      required: false
+    - id: 9
+      name: staff_assigned
+      label: Staff or Volunteers Assigned
+      hint: Confirm that every challenge station has a staff member or volunteer on duty.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Yet
+      required: false
+    - id: 10
+      name: rules_briefing
+      label: Rules Briefing Planned
+      hint: Confirm that participants will be briefed on the rules before the chase starts.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Yet
+      required: false
+    - id: 11
+      name: safety_plan
+      label: Safety Plan Confirmed
+      hint: Confirm that the route is safe and an emergency contact is available during the event.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Yet
+      required: false
+    - id: 12
+      name: weather_backup
+      label: Weather Backup Plan Ready
+      hint: Confirm you have a plan in case of rain or extreme heat on event day.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Yet
+      required: false
+    - id: 13
+      name: notes
+      label: Notes
+      hint: Add any remaining reminders, contacts, or last-minute details for the team.
+      type: note
       options: []
       required: false

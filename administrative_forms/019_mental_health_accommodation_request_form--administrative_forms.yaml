@@ -1,77 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_accommodation_request_form
+    title: Mental Health Accommodation Request Form
     pages:
     - id: 1
-      name: user_info
-      label: user_info
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as you would like it recorded
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: accommodation_type
-      label: accommodation_type
-      hint: null
-      type: select_one
-      options:
-      - Accommodation for a family member
-      - Accommodation for a friend
-      - Other
-      required: false
+      name: requester_email
+      label: Requester Email
+      hint: Enter your work or school email where we can reach you confidentially
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: accommodation_details
-      label: accommodation_details
-      hint: null
+      name: requester_phone
+      label: Requester Phone
+      hint: Enter a phone number for confidential follow-up (optional)
       type: text
       options: []
       required: false
     - id: 4
-      name: preferred_contact_method
-      label: preferred_contact_method
-      hint: null
-      type: select_multiple
+      name: accommodation_type
+      label: Type of Accommodation Requested
+      hint: Select the category that best describes what you need
+      type: select_one
       options:
-      - email
-      - phone
-      - in person
-      required: false
+      - Flexible schedule or hours
+      - Modified workspace or quiet location
+      - Remote or hybrid work
+      - Extended deadlines or breaks
+      - Leave or time off
+      - Other
+      required: true
     - id: 5
+      name: accommodation_details
+      label: Accommodation Details
+      hint: Describe the specific change, when it is needed, and how it would help you perform your role
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: effective_date
+      label: Requested Start Date
+      hint: Select the date you would like the accommodation to begin
+      type: date
+      options: []
+      required: false
+    - id: 7
+      name: supporting_information
+      label: Supporting Information
+      hint: Note whether you can provide supporting documentation if requested; do not include detailed medical records here
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Choose how the reviewer should contact you
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - In Person
+      required: false
+    - id: 9
       name: preferred_language
-      label: preferred_language
-      hint: null
+      label: Preferred Language
+      hint: Select your preferred language for follow-up communication
       type: select_one
       options:
       - English
       - Spanish
       - Other
-      required: false
-    - id: 6
-      name: accommodation_request
-      label: accommodation_request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: accommodation_request_details
-      label: accommodation_request_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: contact_name
-      label: contact_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: contact_email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
       required: false

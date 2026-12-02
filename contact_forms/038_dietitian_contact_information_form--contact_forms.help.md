@@ -1,29 +1,28 @@
-# dietitian_contact_information_form - Help Guide
+# Dietitian Client Contact and Follow-Up Form - Help Guide
+
 ## Purpose
-The dietitian contact information form is designed to collect and store contact information for clients, facilitating better communication and record-keeping for dietician services.
+This form keeps a dietitian practice's client records current and makes scheduling simple. New and returning clients use it to share their contact details, say briefly what they would like help with, and request a preferred follow-up appointment slot. The practice uses your answers to confirm the booking and prepare for your visit. Submitting the form does not create a dietitian-client relationship and is not a substitute for personalized medical advice.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Provide your first name in the "First name" field.
-2. Enter your last name in the "Last name" field.
-3. Enter your email address in the "Email address" field.
-4. Enter your phone number in the "Phone number" field.
-5. Add any relevant client notes in the "Client notes" field.
-6. Add any relevant dietician notes in the "Dietician notes" field.
-7. Schedule a follow-up date and time in the "Follow up date" and "Follow up time" fields, respectively.
+Fill in your name, email, and optionally your phone number so we can reach you about scheduling. Add a short note about your goals if you would like the dietitian prepared before you arrive, then pick a preferred date and time for your follow-up. Only name and email are required; most people finish in two minutes.
 
 ## Field-by-Field Explanation
-
-* **First name** (`text`, required: false): Enter your first name.
-* **Last name** (`text`, required: false): Enter your last name.
-* **Email address** (`email`, required: false): Enter a valid email address.
-* **Phone number** (`text`, required: false): Enter your phone number.
-* **Client notes** (`text`, required: false): Enter any relevant notes about the client.
-* **Dietician notes** (`text`, required: false): Enter any relevant notes about the client's care.
-* **Follow up date** (`date`, required: false): Schedule a follow-up appointment date.
-* **Follow up time** (`time`, required: false): Schedule a follow-up appointment time.
+* **First Name** (text, required): So we know who to ask for when you arrive or call.
+* **Last Name** (text, required): Helps us find your file if you have visited before.
+* **Email Address** (email, required): We confirm your follow-up appointment and send preparation tips here.
+* **Phone Number** (text, optional): For quick rescheduling if a slot changes.
+* **Your Goals and Concerns** (text, optional): A sentence or two on what you would like help with - meal planning, energy, sports performance, digestion, or anything else.
+* **Office Use Only - Dietitian Notes** (text, staff section): Used by the practice during review. Leave this blank when submitting.
+* **Preferred Follow-Up Date** (date, optional): A day that works for your next appointment.
+* **Preferred Follow-Up Time** (time, optional): Morning, lunchtime, or evening - pick the window that suits your schedule.
 
 ## Tips
-- Please ensure that the information provided is accurate and up-to-date.
-- Use the form for the intended purpose only, for better record-keeping and client relationship management.
+* We will confirm your exact slot by email within one business day; your preferred date is a request, not a guarantee.
+* Keep clinical details - diagnoses, medication names, test results - out of this form; bring them to your appointment instead.
+* If your availability changes before we confirm, submit the form again with your updated preference.
+
+## Before Publishing
+* If you operate under a health-privacy law such as HIPAA (US) or comparable local rules, verify that your form platform, storage, and staff access meet those requirements *before* enabling the goals-and-concerns field. This template does not certify compliance by itself.
+* Display a short disclaimer beside the submit button stating that submission does not establish a dietitian-client relationship and that the form is not for emergencies or medical crises.
+* Confirm the receiving inbox is monitored by staff who handle scheduling, and decide how long submissions are retained in line with your record-keeping policy.
+* If your practice takes new clients only by referral, say so near the top of the form so people are not surprised by the next step.

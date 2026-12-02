@@ -1,24 +1,35 @@
-# head_spa_intake_form - Help Guide
+# Head Spa Intake Form - Help Guide
+
 ## Purpose
-The head_spa_intake_form is designed to gather information from clients regarding their appointment details and preferences.
+
+This form collects the information a head spa needs to prepare for a new client's appointment. It is used by clients booking a scalp and hair treatment — the therapist and front-desk team use the responses to schedule the visit, check for allergies or sensitivities, and tailor the treatment to the client's concerns and preferences. Fields cover contact and scheduling details, scalp and hair concerns, prior spa experience, and personal preferences.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-- Please fill in your details as prompted on page one.
-- Specify your appointment preferences on page two.
-- Enter your email address on page three.
-- Enter your phone number on page four.
-- Enter the date of your appointment on page five.
-- Enter the time of your appointment on page six.
-- Add any additional comments or notes on page seven.
+
+1. Enter your full name and contact details so the spa can confirm your booking.
+2. Choose your preferred date and time for the treatment.
+3. Select any scalp or hair concerns you want the session to focus on, and list allergies or sensitivities to products or fragrances.
+4. Note your previous head spa experience, any treatment preferences, and additional notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **Client Details**: (`client_details`, `text`, required/optional): Enter your name and any other relevant details about your visit.
-* **Appointment Preferences**: (`appointment_preferences`, `text`, required/optional): Specify your preferences for your appointment, e.g., preferred time or date.
-* **Spa Preferences**: (`head_spas_preferences`, `text`, required/optional): Let us know about any special requests or preferences you have regarding your visit to our spa.
-* **Email**: (`email`, `email`, required/optional): Enter your email address so we can contact you.
-* **Phone**: (`phone`, `text`, required/optional): Enter your phone number so we can contact you.
-* **Date**: (`date`, `date`, required/optional): Choose the date for your appointment.
-* **Time**: (`time`, `time`, required/optional): Choose the time for your appointment.
-* **Note**: (`note`, `text`, required/optional): Add any additional comments or information regarding your visit.
+* **Full Name** (`full_name`, text, required): Your full name for the booking.
+* **Email Address** (`email_address`, email, required): Used for confirmation and any follow-up about the appointment.
+* **Phone Number** (`phone_number`, text, optional): An alternate way to reach you if the schedule changes.
+* **Preferred Date** (`preferred_date`, date, required): The date you would like for the treatment.
+* **Preferred Time** (`preferred_time`, time, optional): The time you prefer; the final slot is confirmed by the spa.
+* **Scalp or Hair Concerns** (`scalp_concerns`, select_multiple, optional): Check any concerns the therapist should be aware of, or No specific concern.
+* **Allergies or Sensitivities** (`allergies_or_sensitivities`, text, optional): Any reactions to fragrances, oils, or hair products — write None if not applicable.
+* **Have You Had a Head Spa Treatment Before?** (`previous_head_spa_experience`, select_one, optional): Helps the therapist gauge how much orientation to provide.
+* **Treatment Preferences** (`treatment_preferences`, text, optional): Preferences for pressure, scent, or focus areas during the treatment.
+* **Additional Notes** (`additional_notes`, text, optional): Anything else you want the therapist to know before your visit.
+
+## Before Publishing
+
+Match the form to your actual service menu and intake workflow — remove concern or treatment options you do not offer so clients are not misled. This intake form supports appointment planning and personalized service; it does not provide medical advice or diagnose scalp or hair conditions, and staff should refer clients to a healthcare professional for medical concerns. Keep allergy and health-related notes confidential, restrict access to staff who need them for the appointment, and do not use this form to request payment or medical data beyond what your service requires.
+
+## Tips
+
+* Be honest about allergies and sensitivities — the therapist will choose products accordingly.
+* If you have recently had chemical treatments or scalp irritation, mention it in Additional Notes.
+* Arrive with clean, product-free hair if your spa recommends it, or ask when your booking is confirmed.

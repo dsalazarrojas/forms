@@ -1,38 +1,56 @@
-# rotary_district_6710_speech_contest_student_entry_form_grayson_county - Help Guide
-## Purpose
-The form is designed to collect information from students in the Rotary District 6710 speech contest from Grayson County.
+# Rotary Speech Contest Student Entry Form - Help Guide
 
-## How To Complete This Form
+## Purpose
+
+This form registers a student for the Rotary speech contest in Grayson County (District 6710). Students, parents, or club advisors use it to provide the student's school information, contact details for a parent or guardian, and the speech topic. Contest organizers use the entries to schedule rounds, confirm eligibility, and share contest updates.
+
+## How to Complete This Form
+
 To complete this form, follow these steps:
 
-1. Enter your name.
-2. Provide your school's name.
-3. Enter your email address (formatted as `username@example.com`).
-4. Enter your phone number.
-5. Enter your school's name (this field should match the school's name you provided in step 2).
-6. Enter your school's address.
-7. Select your grade level.
-8. Enter your club's name.
-9. Enter the name of your school district.
-10. Select whether your club has a club type (if applicable).
-11. Select whether your club is interested in specific speech topics (if applicable).
+1.  Enter the student's name and current grade level.
+2.  Provide the school name, district, and full address.
+3.  Add the parent or guardian's contact details so organizers can confirm the entry.
+4.  Enter the speech topic and optional title, note any accommodations, and submit.
 
 ## Field-by-Field Explanation
-* **Student**: Enter your full name as it appears on your official documents (e.g., ID, passport).
-* **school_name**: Enter your school's name as it is officially known.
-* **name**: Enter your full name (same as above).
-* **email**: Enter your email address in the format `username@example.com`.
-* **phone**: Enter your phone number in the format `123-456-7890`.
-* **school_district**: Enter your school's district name as it is officially known.
-* **school_address**: Enter your school's complete address.
-* **grade_level**: Select your grade level (e.g., 6th, 7th, 8th, etc.).
-* **club_name**: Enter your club's name as it is officially known.
-* **district_name**: Enter your school district's name as it is officially known.
-* **school_district**: Enter your school district's name as it is officially known.
-* **club_type**: Select the type of club you are affiliated with (if applicable).
-* **speech_topic**: Select the speech topics your club is interested in (if applicable).
+
+*   **Student's First Name** (text, required)
+    *   Enter the student's legal first name.
+*   **Student's Last Name** (text, required)
+    *   Enter the student's legal last name.
+*   **Grade Level** (select one, required)
+    *   Select the student's current grade at the time of the contest. Confirm the eligible grades match the official contest rules.
+*   **School Name** (text, required)
+    *   Enter the name of the school the student attends.
+*   **School District** (text, required)
+    *   Enter the school district name, for example Grayson County.
+*   **School Address** (text, required)
+    *   Enter the full school address, including city and ZIP code.
+*   **Parent or Guardian Name** (text, required)
+    *   Name of the parent or guardian who can confirm this entry.
+*   **Parent or Guardian Email** (email, required)
+    *   Contest updates and confirmation will be sent to this address.
+*   **Parent or Guardian Phone** (text, required)
+    *   Best number to reach the parent or guardian.
+*   **Sponsoring Rotary Club (Optional)** (text, optional)
+    *   Name of the Rotary club supporting the entry, if one is sponsoring the student.
+*   **Speech Topic** (text, required)
+    *   Enter the topic the student will speak on.
+*   **Speech Title (Optional)** (text, optional)
+    *   The title of the speech, if the student has chosen one.
+*   **Special Accommodations (Optional)** (text, optional)
+    *   Note any accessibility or scheduling needs the organizers should know about.
 
 ## Tips
-* Be accurate and thorough when filling out the form to ensure your entry is processed correctly.
-* Double-check your entries for errors before submission.
-* If you have any questions or concerns, contact your club advisor or contest organizers.
+
+*   Check the official contest rules for the eligible grade levels and the deadline before submitting.
+*   Make sure the parent or guardian's email is correct — that's where confirmation is sent.
+*   Review the speech topic to confirm it fits any theme the contest requires.
+
+## Before publishing
+
+*   This contest involves students under 18, so confirm the parental consent and minors' data-protection rules, and add any required media or photo release forms before collecting entries.
+*   Verify that the grade levels and residency requirements match the official contest rules, and update the grade options if they differ.
+*   Confirm whether the student, the parent, or a club advisor should submit the form, and collect the appropriate contact details.
+*   If speeches will be recorded or published, make sure parents have signed the appropriate release.

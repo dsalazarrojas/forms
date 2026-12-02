@@ -12,180 +12,91 @@
 inputSchema:
   type: object
   properties:
-    title: intern_gathering_attendance_form
+    title: Intern Gathering Attendance Form
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: intern_name
+      label: Intern Full Name
+      hint: Enter your full name as it appears on your internship records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: attendance_info
-      label: Attendance Info
-      hint: null
-      type: text
+      name: intern_email
+      label: Work Email
+      hint: Use the email address associated with your internship.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: event_attendance
-      label: Event Attendance
-      hint: null
+      name: department
+      label: Department or Team
+      hint: Tell us which team or department you belong to.
       type: text
       options: []
       required: false
     - id: 4
-      name: event_outcome
-      label: Event Outcome
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the gathering you are registering to attend.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: intern_details
-      label: Intern Details
-      hint: null
-      type: text
+      name: event_date
+      label: Event Date
+      hint: Pick the date the gathering takes place.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: manager_details
-      label: Manager Details
-      hint: null
+      name: event_location
+      label: Event Location
+      hint: Provide the building, room, or virtual meeting link where the gathering happens.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attendance_status
+      label: Will You Attend?
+      hint: Let the organizers know whether you plan to attend the gathering.
+      type: select_one
+      options:
+      - Yes, I will attend
+      - No, I cannot attend
+      required: true
     - id: 8
-      name: form_submit
-      label: Form Submit
-      hint: null
+      name: absence_reason
+      label: Reason for Absence
+      hint: If you cannot attend, briefly explain why so the organizers can adjust the plan.
       type: text
       options: []
       required: false
     - id: 9
-      name: event_location
-      label: Event Location
-      hint: null
+      name: dietary_restrictions
+      label: Dietary Restrictions or Allergies
+      hint: Mention any allergies or dietary needs so catering can accommodate you.
       type: text
       options: []
       required: false
     - id: 10
-      name: event_date
-      label: Event Date
-      hint: null
-      type: text
+      name: guest_count
+      label: Number of Guests
+      hint: How many guests, if any, will you bring? Enter 0 if none.
+      type: integer
       options: []
       required: false
     - id: 11
-      name: event_time
-      label: Event Time
-      hint: null
+      name: coordinator_name
+      label: Coordinator Name
+      hint: Name of the organizer tracking attendance for this event.
       type: text
       options: []
       required: false
     - id: 12
-      name: manager_name
-      label: Manager Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: manager_email
-      label: Manager Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: intern_name
-      label: Intern Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: intern_email
-      label: Intern Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: company_email
-      label: Company Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: company_address
-      label: Company Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: company_phone
-      label: Company Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: manager_phone
-      label: Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: attendance_date
-      label: Attendance Date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_submit
-      label: Form Submit
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the organizers should know about your attendance.
       type: text
       options: []
       required: false

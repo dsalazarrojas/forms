@@ -1,205 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: cybersecurity_incident_check_out_form
+    title: Cybersecurity Incident Report Form
     pages:
     - id: 1
-      name: incident_details
-      label: Incident Details
-      hint: null
+      name: reporter_name
+      label: Your Name
+      hint: Full name of the person reporting this incident.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: impact_level
-      label: Impact Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      - Critical
-      required: false
+      name: reporter_email
+      label: Your Email Address
+      hint: Where the security team can reach you for follow-up.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: affected_assets
-      label: Affected Assets
-      hint: null
-      type: select_multiple
-      options:
-      - Server
-      - Database
-      - Network
-      required: false
+      name: incident_date
+      label: Date Incident Was Observed
+      hint: When you first noticed the incident or suspicious activity.
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: incident_type
-      label: Incident Type
-      hint: null
-      type: select_one
-      options:
-      - Phishing
-      - Ransomware
-      - Malware
-      - Data Breach
+      name: incident_time
+      label: Time Incident Was Observed
+      hint: Approximate time the incident was first noticed.
+      type: time
+      options: []
       required: false
     - id: 5
-      name: incident_classification
-      label: Incident Classification
-      hint: null
+      name: incident_location
+      label: Location or System Where Incident Occurred
+      hint: Device, application, building, or network where you saw the issue.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: incident_type
+      label: Incident Type
+      hint: Select the category that best matches what you observed.
+      type: select_one
+      options:
+      - Phishing Email or Message
+      - Malware or Virus Alert
+      - Ransomware
+      - Unauthorized Access
+      - Data Loss or Exposure
+      - Denial of Service
+      - Other
+      required: true
+    - id: 7
+      name: incident_description
+      label: Description of What Happened
+      hint: What did you see, what were you doing, and what looked unusual?
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: affected_assets
+      label: Systems or Data Affected
+      hint: Select all that may have been impacted.
       type: select_multiple
       options:
-      - Malware
-      - Phishing
-      - Ransomware
-      - Data Breach
-      - Insider
-      - Outside
-      - Unspecified
-      required: false
-    - id: 6
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: incident_time
-      label: Incident Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: incident_date
-      label: Incident Date
-      hint: null
-      type: date
-      options: []
+      - Workstation / Laptop
+      - Mobile Device
+      - Email Account
+      - File Server or Database
+      - Network or Wi-Fi
+      - Customer or Employee Data
+      - None Known Yet
       required: false
     - id: 9
-      name: incident_location
-      label: Incident Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: incident_severity
-      label: Incident Severity
-      hint: null
+      name: severity_estimate
+      label: Estimated Severity
+      hint: Your best judgment of how serious this appears.
       type: select_one
       options:
-      - Low
-      - Medium
-      - High
-      - Critical
+      - Low — Minor or isolated
+      - Medium — Needs prompt attention
+      - High — Significant impact
+      - Critical — Immediate response needed
+      - Unsure
+      required: true
+    - id: 10
+      name: actions_taken
+      label: Actions You Have Already Taken
+      hint: e.g., disconnected from network, did not click the link, notified manager.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: incident_status
-      label: Incident Status
-      hint: null
-      type: select_one
-      options:
-      - Resolved
-      - In Progress
-      - New
-      required: false
-    - id: 12
-      name: incident_notes
-      label: Incident Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: incident_date_reported
-      label: Date Reported
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: incident_time_reported
-      label: Time Reported
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: incident_last_updated
-      label: Last Updated
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: incident_reported_by
-      label: Reported By
-      hint: null
+      name: additional_notes
+      label: Additional Notes or Attachments Reference
+      hint: Anything else the security team should know, or reference to a screenshot you will send separately.
       type: text
-      options: []
-      required: false
-    - id: 17
-      name: incident_affected_users
-      label: Affected Users
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: incident_affected_users_count
-      label: Affected Users Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: incident_affected_groups
-      label: Affected Groups
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: incident_affected_groups_count
-      label: Affected Groups Count
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: incident_reporter_notes
-      label: Reporter Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: incident_reviewer_notes
-      label: Reviewer Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: incident_reviewer
-      label: Reviewer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: incident_reviewer_time
-      label: Reviewer Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: incident_closed_time
-      label: Closed Time
-      hint: null
-      type: time
       options: []
       required: false

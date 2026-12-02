@@ -1,198 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: damaged_goods_claim_form
+    title: Damaged Goods Claim Form
     pages:
     - id: 1
-      name: order_id
-      label: Order ID
-      hint: Your Order ID
-      type: number
+      name: introduction
+      label: About This Claim
+      hint: Use this form to report an item that arrived damaged and to request a replacement or refund. Please submit your claim within the time window stated on your order or our returns policy page. Keep your order confirmation and any photos of the damage handy.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: product_id
-      label: Product ID
-      hint: Product ID
-      type: number
-      options: []
-      required: true
-    - id: 3
-      name: description
-      label: Describe the issue
-      hint: null
+      name: order_number
+      label: Order Number
+      hint: Enter the order number from your confirmation email or receipt.
       type: text
       options: []
       required: true
+    - id: 3
+      name: order_date
+      label: Order Date
+      hint: Select the date you placed the order.
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: image_ids
-      label: Image IDs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: delivery_date
+      label: Delivery Date
+      hint: Select the date the package was delivered.
+      type: date
+      options: []
       required: true
     - id: 5
-      name: claimant_name
-      label: Claimant Name
-      hint: null
+      name: product_name
+      label: Product Name
+      hint: Enter the name of the item that arrived damaged.
       type: text
       options: []
       required: true
     - id: 6
-      name: claimant_email
-      label: Email Address
-      hint: null
-      type: email
+      name: product_id
+      label: Product Number or SKU
+      hint: Optional. Enter the product number or SKU shown next to the item in your order confirmation.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 7
-      name: claimant_phone
-      label: Phone
-      hint: null
+      name: issue_description
+      label: Describe the Damage
+      hint: Describe what was damaged and how it looked when you opened the package.
       type: text
       options: []
       required: true
     - id: 8
-      name: claimant_message
-      label: Message
-      hint: null
+      name: damage_type
+      label: Type of Damage
+      hint: Select the option that best matches the damage to the item.
+      type: select_one
+      options:
+      - Arrived broken or shattered
+      - Cracked, dented, or scratched
+      - Water or moisture damage
+      - Missing parts or accessories
+      - Packaging damaged but item seems fine
+      - Other
+      required: false
+    - id: 9
+      name: resolution_preference
+      label: How Would You Like Us to Resolve This?
+      hint: Choose what you would prefer we do for the damaged item.
+      type: select_one
+      options:
+      - Replacement
+      - Refund
+      - Store credit
+      - Not sure yet
+      required: true
+    - id: 10
+      name: amount_paid
+      label: Amount Paid for This Item
+      hint: Optional. Enter the amount you paid for this item so we can verify the claim. Use your local currency.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: shipping_carrier
+      label: Shipping Carrier
+      hint: Optional. Enter the name of the carrier shown on the delivery notice, if known.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: claimant_name
+      label: Your Name
+      hint: Enter the name of the person who placed the order or is submitting the claim.
       type: text
       options: []
       required: true
-    - id: 9
-      name: claimant_message_attachment
-      label: Message Attachment
-      hint: null
+    - id: 13
+      name: claimant_email
+      label: Email Address
+      hint: Enter the email where we should send updates about your claim.
+      type: email
+      options: []
+      required: true
+    - id: 14
+      name: claimant_phone
+      label: Phone Number
+      hint: Optional. Provide a phone number if you are happy for us to call you about the claim.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: photo_note
+      label: Supporting Photos
+      hint: We may ask you to send photos of the damaged item and packaging after you submit this form. Please keep the packaging until your claim is resolved.
       type: note
       options: []
       required: false
-    - id: 10
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
-      name: damaged_product_condition
-      label: Product Condition
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: shipping_carrier
-      label: Shipping Carrier
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: shipping_method
-      label: Shipping Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: product_id
-      label: Product ID
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 16
-      name: product_status
-      label: Product Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 17
-      name: reason_for_refund
-      label: Reason for Refund
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: amount_refund
-      label: Refund Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: amount_paid
-      label: Amount Paid
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: order_item_ids
-      label: Order Item IDs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 21
-      name: product_description
-      label: Product Description
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else that will help us review your claim.
       type: text
       options: []
       required: false
-    - id: 22
-      name: customer_message
-      label: Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true

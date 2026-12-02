@@ -1,65 +1,32 @@
 # Order Form For Equal Exchange - Help Guide
+
 ## Purpose
-The Order Form For Equal Exchange is a form intended to collect information from customers for an equal exchange, likely for an online marketplace or store.
+This form lets a customer place an order for fair-trade products, such as coffee, tea, and chocolate. A customer fills it out with their contact and shipping details, selects the products they want, lists the specific items and quantities, and chooses a shipping method so the order can be fulfilled and delivered.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+To fill out this form, follow these steps:
 
-- Start by filling out the Customer Details page with your name, email address, and phone number.
-- Proceed to the Select Products page to choose the products you wish to purchase or exchange.
-- On the Payment Information page, provide your payment details.
-- On the Order Total page, you will find the total cost of your order.
-- On the Shipping Address page, enter your shipping address.
-- On the Payment Method page, select your preferred payment method.
-- On the Shipping Method page, choose your preferred shipping method.
-- On the Order Comments page, leave any additional comments or notes for the order.
-- On the Customer Notes page, leave any additional comments or notes for the customer.
-- On the Order Status page, select the status of your order.
-- On the Email Address page, enter your email address.
-- On the Phone Number page, enter your phone number.
-- On the Shipping Cost page, enter the shipping cost.
-- On the Order Comments page, leave any additional comments or notes for the order.
+1. Enter your full name, email address, and optionally a phone number.
+2. Provide the shipping address, including city, state or province, ZIP or postal code, and country.
+3. Select the products you want from the "Products" list in "Select Products".
+4. In "Product Details", list the specific items and quantities for each product you selected.
+5. Choose a "Shipping Method".
+6. Add any order comments or special instructions, then submit.
 
 ## Field-by-Field Explanation
 
-* **Customer Details (Customer Details)**:
-  * This field is for collecting your basic customer information, including name, email address, and phone number.
+* **Full Name** (`customer_name`, `text`, required): The name of the person placing the order.
+* **Email Address** (`email_address`, `email`, required): An email address for order confirmation and tracking.
+* **Phone Number** (`phone_number`, `text`, optional): An optional phone number so we can reach you about delivery.
+* **Shipping Address** (`shipping_address`, `text`, required): The street address where your order should be delivered.
+* **City** (`city`, `text`, required): The city for the shipping address.
+* **State Or Province** (`state_province`, `text`, required): The state or province for the shipping address.
+* **ZIP Or Postal Code** (`zip_postal`, `text`, required): The postal code for the shipping address.
+* **Country** (`country`, `text`, optional): The country for the shipping address.
+* **Products** (`products`, `select_multiple`, required): Select the products you would like to order.
+* **Product Details** (`product_details`, `text`, required): List the specific items and quantities you want for each product selected.
+* **Shipping Method** (`shipping_method`, `select_one`, required): Choose how quickly you would like your order shipped.
+* **Order Comments** (`order_comments`, `text`, optional): Add any special instructions or notes about your order.
 
-* **Select Products (Select Products)**:
-  * This field allows you to select multiple products from a list of options.
-
-* **Payment Information (Payment Information)**:
-  * This field is for collecting your payment details.
-
-* **Order Total (Order Total)**:
-  * This field displays the total cost of your order.
-
-* **Shipping Address (Shipping Address)**:
-  * This field is for collecting your shipping address information.
-
-* **Payment Method (Payment Method)**:
-  * This field is for selecting your preferred payment method.
-
-* **Shipping Method (Shipping Method)**:
-  * This field is for selecting your preferred shipping method.
-
-* **Order Comments (Order Comments)**:
-  * This field is for leaving any additional comments or notes for the order.
-
-* **Customer Notes (Customer Notes)**:
-  * This field is for leaving any additional comments or notes for the customer.
-
-* **Order Status (Order Status)**:
-  * This field is for selecting the status of your order.
-
-* **Email Address (Email Address)**:
-  * This field is for entering your email address.
-
-* **Phone Number (Phone Number)**:
-  * This field is for entering your phone number.
-
-* **Shipping Cost (Shipping Cost)**:
-  * This field is for entering the shipping cost.
-
-* **Order Comments (Order Comments)**:
-  * This field is for leaving any additional comments or notes for the order.
+## Before Publishing
+Before going live, confirm the product list in "Select Products" matches the items you actually carry and their available options, and check that the "Shipping Method" choices match your real delivery services and rates. Add a privacy note explaining how you use and store customer contact and address data. Ensure the order process clearly shows the total and any shipping cost before the customer submits so the form meets your organization's ordering and payment policies.

@@ -15,65 +15,94 @@ inputSchema:
     title: Employee Attendance Form
     pages:
     - id: 1
-      name: employee_form
-      label: employee_form
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the employee.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee's company ID or badge number.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: department
+      label: Department
+      hint: Enter the employee's department or team.
+      type: text
       options: []
       required: false
     - id: 4
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: employee_attendance_form_comments
-      label: employee_attendance_form_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: date
-      label: date
-      hint: null
+      name: attendance_date
+      label: Attendance Date
+      hint: Select the date this attendance record applies to.
       type: date
+      options: []
+      required: true
+    - id: 5
+      name: time_in
+      label: Time In
+      hint: Enter the time the employee started work.
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: time_out
+      label: Time Out
+      hint: Enter the time the employee finished work.
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: attendance_status
+      label: Attendance Status
+      hint: Choose the status that best matches the employee's attendance that day.
+      type: select_one
+      options:
+      - Present
+      - Late
+      - Absent
+      - Half-day
+      - On leave
+      required: true
+    - id: 8
+      name: work_location
+      label: Work Location
+      hint: Note the work location if it differs from the usual site (for example, a client site or remote).
+      type: text
       options: []
       required: false
     - id: 9
-      name: employee_form
-      label: employee_form
-      hint: null
+      name: reason
+      label: Reason for Late, Absence, or Leave
+      hint: Briefly explain the reason if the status is not Present.
       type: text
       options: []
       required: false
+    - id: 10
+      name: comments
+      label: Additional Comments
+      hint: Add any other details relevant to this attendance record.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: employee_signature
+      label: Employee Signature
+      hint: Type the employee's full name to confirm the attendance details are accurate.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: supervisor_approval
+      label: Supervisor Approval
+      hint: Select the supervisor's decision on this attendance record.
+      type: select_one
+      options:
+      - Approved
+      - Needs review
+      - Not approved
+      required: true

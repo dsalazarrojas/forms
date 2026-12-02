@@ -1,46 +1,31 @@
-# plagiarism_free_declaration_form - Help Guide
+# Plagiarism-Free Work Declaration Form - Help Guide
 ## Purpose
-This form is used to collect information about a submitter's declaration, including their ID, name, email, and agreement to terms and conditions. It is used to ensure that submitters are aware of and agree to the terms and conditions, and to record their declaration in a timestamped format.
+This form records a submitter's formal declaration that a piece of work - an essay, paper, article, or report - is their own and contains no plagiarized content. Students, researchers, and contributors sign it before submitting work for review, grading, or publication. It collects the submitter's contact details, the title and type of the work, and their confirmation that the work is original and all sources are properly credited.
 
 ## How To Complete This Form
-1. Fill in your Submitter ID.
-2. Enter your name.
-3. Enter your email address.
-4. Enter your phone number (optional).
-5. Select the original work you are submitting (optional).
-6. Declare that the submitted work is original (required).
-7. Declare that you are the owner of the original work (required).
-8. Write your plagiarism declaration (required).
-9. Write your declaration (required).
-10. Select your agreement to terms and conditions (required).
-11. Enter your declaration date.
-12. Enter your declaration time (optional).
-13. Add any additional notes (optional).
+To complete this form, follow these steps:
+
+1.  **Full Name**: Enter your full name as it appears on the submitted work.
+2.  **Email Address**: Enter the email address where your submission and declaration can be confirmed.
+3.  **Phone Number**: (Optional) Add a phone number only if your institution needs a backup contact.
+4.  **Title of Submitted Work**: Enter the exact title of the work this declaration covers.
+5.  **Type of Work**: Select the category that best describes the work.
+6.  **Authorship**: Select the statement that describes how the work was produced.
+7.  **Originality Confirmation**: Select every statement that applies to the work.
+8.  **Declaration Date**: Select the date you are signing this declaration.
 
 ## Field-by-Field Explanation
+*   **Full Name**: Use the same name that appears on the work itself so the declaration can be matched to the submission.
+*   **Email Address**: Use the email address your institution has on file for you.
+*   **Phone Number**: Leave blank unless you want to be reached by phone.
+*   **Title of Submitted Work**: Copy the exact title from the submission so there is no ambiguity about which work is covered.
+*   **Type of Work**: If the work does not fit a category, choose "Other" and describe it in your submission.
+*   **Authorship**: Pick the option that accurately reflects who wrote the work. If you are submitting on behalf of the author, confirm you have the author's permission before signing.
+*   **Originality Confirmation**: Select all three statements only if they are true for the work. "All sources and quotes are properly credited" means every quotation, paraphrase, and idea drawn from another source is cited.
+*   **Declaration Date**: Use today's date - the date the declaration takes effect.
 
-* **Submitter id** (1, number, required): Enter your unique identifier as a number.
-* **Submitter name** (2, text, required): Enter your name as it appears on your ID.
-* **Submitter email** (3, email, required): Enter your email address.
-* **Submitter phone** (4, text, optional): Enter your phone number if you have one.
-* **Original work** (5, text, optional): Select the original work you are submitting (e.g., essay, paper, article).
-* **Original authorship** (6, text, required): Declare that the submitted work is original.
-* **Plagiarism declaration** (7, text, required): Write your plagiarism declaration, stating that the submitted work is original.
-* **Submitter declaration** (8, text, required): Write your declaration, stating that you are the owner of the original work.
-* **Submitter agreement** (9, select_multiple, optional): Select your agreement to terms and conditions (I have read, understand, and agree or I have not read, do not understand, and do not agree).
-* **Submitter declaration date** (10, date, required): Enter the date of your declaration.
-* **Submitter declaration time** (11, time, optional): Enter the time of your declaration (if applicable).
-* **Submitter declaration note** (12, note, optional): Add any additional notes about your declaration.
-* **Submitter declaration email** (13, email, required): Enter your email address for declaration purposes.
-* **Submitter declaration phone** (14, text, optional): Enter your phone number for declaration purposes.
-* **Submitter declaration date** (15, date, optional): Enter the date of your declaration (if not already entered).
-* **Submitter agreement date** (16, date, required): Enter the date of your agreement.
-* **Submitter declaration agreement** (17, select_one, optional): Select your agreement to terms and conditions (I agree or I do not agree).
-* **Submitter declaration note** (18, note, optional): Add any additional notes about your agreement.
-* **Submitter declaration additional note** (19, note, optional): Add any additional notes about your declaration.
-* **Submitter declaration agreement note** (20, note, optional): Add any additional notes about your agreement.
-* **Submitter declaration agreement additional agreement note** (21, note, optional): Add any additional notes about your agreement.
-* **Submitter declaration agreement additional agreement date** (22, date, optional): Enter the date of your agreement (if not already entered).
-* **Submitter declaration agreement additional agreement** (23, select_one, optional): Select any additional agreements (optional).
-
-Note: This help guide is written based on the provided YAML fields and is subject to change as the form's purpose and fields are further clarified.
+## Before publishing
+*   Pair this form with your institution's academic-integrity or plagiarism policy: this form records a submitter's statement, but it does not by itself detect or prevent plagiarism. If your institution uses similarity-checking software, state that in the instructions so submitters know what will happen to their work.
+*   Confirm the exact declaration wording with whoever owns your academic-integrity policy before publishing, and make the full policy easy for submitters to read alongside this form.
+*   Decide how long submitted declarations are retained and who can access them; keep the records in line with your institution's document-retention rules.
+*   This form is a record of a submitter's declaration, not a guarantee of originality or a substitute for an institutional plagiarism policy.

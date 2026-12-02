@@ -1,31 +1,41 @@
-# helipad_helicopter_reservation_form - Help Guide
+# Helipad Helicopter Reservation Form - Help Guide
 ## Purpose
-The helipad_helicopter_reservation_form is a tool for collecting information about helicopter reservations.
+This form books a landing slot for a helicopter at a helipad or heliport. It is filled out by pilots, flight crews, or operators before arriving. The form collects the aircraft registration and model, arrival and departure times, the purpose of the flight, passenger count, refueling needs, and any facilities the helicopter crew requires so the helipad can prepare space, staff, and services in advance.
 
 ## How To Complete This Form
-1. Fill out the form completely, providing all required and optional information.
-2. Review the form for any mistakes or inconsistencies.
-3. Submit the form for further processing.
+To complete this form, follow these steps:
+
+1. Enter the requester's name, organization, email, and phone number.
+2. Provide the helicopter's registration number and model.
+3. Enter the arrival date and time, and the departure date and time if known.
+4. Describe the purpose of the flight and how many passengers are onboard.
+5. Say whether refueling is required and select any facilities you need.
+6. Add special requests, then submit the reservation.
 
 ## Field-by-Field Explanation
 
-* **General Info (1)** (`general_info`, text, optional): Enter any additional information you'd like to include with your reservation.
-* **Booking Info (2)** (`booking_info`, text, optional): Enter details about your reservation, such as dates and times.
-* **Arrival Details (3)** (`arrival_details`, text, optional): Enter information about your arrival, including any relevant details.
-* **Departure Details (4)** (`departure_details`, text, optional): Enter information about your departure, including any relevant details.
-* **Facilities (5)** (`facilities`, text, optional): Enter any facilities or equipment you'll need during your reservation.
-* **Venue (6)** (`venue`, text, optional): Enter the location or venue of your reservation.
-* **Team Info (7)** (`team_info`, text, optional): Enter any information about your team or group you're reserving for.
-* **Email (8)** (`email`, email, optional): Enter your email address for contact purposes.
-* **Phone (9)** (`phone`, text, optional): Enter your phone number for contact purposes.
-* **Reserve Facilities (10)** (`facilities`, select_multiple, optional): Select any facilities or equipment you'll need during your reservation.
-* **Reserve Venue (11)** (`venue`, select_multiple, optional): Select whether you'll need to reserve a venue for your helicopter.
-* **Reserve Team (12)** (`team`, select_multiple, optional): Select whether you'll be working with a team for your reservation.
-* **Date (13)** (`date`, date, optional): Enter the date of your reservation.
-* **Time (14)** (`time`, time, optional): Enter the time of your reservation.
-* **Note (15)** (`note`, note, optional): Enter any additional notes or comments about your reservation.
+* **Requester name**: The person or crew member making the reservation.
+* **Company or organization**: The operator the flight belongs to.
+* **Email address**: The address for confirmation and updates.
+* **Phone number**: A contact number for the day of the flight.
+* **Helicopter registration number**: The tail or registration number of the aircraft.
+* **Aircraft model**: The type of helicopter, such as R44 or Bell 407.
+* **Arrival date / time**: When the helicopter will land at the helipad.
+* **Departure date / time**: When the helicopter will leave, if known.
+* **Purpose of the flight**: Why the helicopter is coming, such as passenger transfer or medical flight.
+* **Number of passengers**: How many passengers, excluding crew.
+* **Is refueling required?**: Whether the helicopter needs fuel at the helipad.
+* **Which facilities or services do you need?**: Services such as hangar space, ground crew, or parking.
+* **Special requests or notes**: Anything else the helipad team should know.
+
+## Before Publishing
+- Confirm who reviews reservations and how pilots receive confirmation - a helipad slot is time-sensitive and should not rely on a form that is checked late.
+- Include your helipad's operating hours and any advance-notice requirement in the instructions so reservations are requested early enough.
+- This form collects flight information; decide who can access it and keep aircraft and passenger details restricted to the operations team.
+- If your helipad has safety rules, weather limits, or fuel restrictions, state them on the reservation page so crews know the conditions in advance.
 
 ## Tips
-- Make sure to fill out all required fields.
-- Be as specific as possible when providing information.
-- If you're unsure about any field, please feel free to ask for clarification.
+* Reserve as early as possible; helipad slots can fill up.
+* Double-check the registration number and times before submitting.
+* Mention any changes to your arrival time in the special requests field.
+* If the flight is urgent, call the helipad operations desk in addition to submitting the form.

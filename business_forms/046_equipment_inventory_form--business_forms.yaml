@@ -1,65 +1,68 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_inventory_form
+    title: Equipment Inventory Record Form
     pages:
     - id: 1
       name: form_header
-      label: form_header
-      hint: null
+      label: Inventory Record Information
+      hint: This section records a single equipment item for your inventory log
       type: note
       options: []
       required: false
     - id: 2
       name: item_name
-      label: item_name
-      hint: null
+      label: Equipment Name
+      hint: Name of the equipment, for example Dell Latitude 5540 or Forklift FG-12
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: item_description
-      label: item_description
-      hint: null
+      label: Equipment Description
+      hint: Brief description including model, specs, or identifying details
       type: text
       options: []
       required: false
     - id: 4
       name: item_price
-      label: item_price
-      hint: null
+      label: Unit Cost
+      hint: Cost per unit in your local currency, numbers only
       type: number
       options: []
       required: false
     - id: 5
       name: item_quantity
-      label: item_quantity
-      hint: null
+      label: Quantity on Hand
+      hint: Number of units currently in inventory
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: distributor_item_list
-      label: distributor_item_list
-      hint: null
-      type: select_multiple
+      label: Sourced from Approved Distributor?
+      hint: Is this item purchased through an approved distributor?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Pending verification
       required: false
     - id: 7
       name: distributor_name
-      label: distributor_name
-      hint: null
+      label: Distributor Name
+      hint: Name of the supplier or distributor for this item
       type: text
       options: []
       required: false
     - id: 8
       name: item_status
-      label: item_status
-      hint: null
+      label: Inventory Status
+      hint: Current status of this equipment in your records
       type: select_one
       options:
       - Active
       - Inactive
-      required: false
+      - In maintenance
+      - Retired
+      required: true

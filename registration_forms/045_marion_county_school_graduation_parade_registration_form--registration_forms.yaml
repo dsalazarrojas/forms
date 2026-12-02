@@ -12,68 +12,86 @@
 inputSchema:
   type: object
   properties:
-    title: marion_county_school_graduation_parade_registration_form
+    title: Marion County School Graduation Parade Registration
     pages:
     - id: 1
-      name: participant_name
-      label: participant name
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Full name of the graduating student who will take part in the parade.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: school_name
-      label: school_name
-      hint: null
+      label: School Name
+      hint: Name of the school the student is graduating from.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: graduation_date
-      label: graduation date
-      hint: null
-      type: date
+      name: contact_email
+      label: Contact Email
+      hint: Email address to send parade instructions and confirmation to.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: graduation_time
-      label: graduation time
-      hint: null
-      type: time
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number to reach on parade day if needed.
+      type: text
       options: []
       required: false
     - id: 5
-      name: event_location
-      label: event location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: event_date
-      label: event date
-      hint: null
+      name: graduation_date
+      label: Graduation Date
+      hint: The student's graduation date.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: start_time
-      label: start time
-      hint: null
+      required: true
+    - id: 6
+      name: graduation_time
+      label: Graduation Time
+      hint: Graduation ceremony time, if known.
       type: time
       options: []
       required: false
+    - id: 7
+      name: parade_date
+      label: Parade Date
+      hint: The date of the graduation parade.
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: participant_name
-      label: participant name
-      hint: null
-      type: text
+      name: parade_start_time
+      label: Parade Start Time
+      hint: The scheduled start time of the parade.
+      type: time
       options: []
       required: false
     - id: 9
-      name: school_name
-      label: school name
-      hint: null
+      name: parade_location
+      label: Parade Location
+      hint: Where participants should gather or where the parade runs.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: participation_mode
+      label: How Will You Participate?
+      hint: How the participant plans to take part in the parade.
+      type: select_one
+      options:
+      - Walking
+      - Riding in a Vehicle
+      - Riding on a Float
+      - Not Sure Yet
+      required: false
+    - id: 11
+      name: special_requests
+      label: Special Requests
+      hint: Anything the organizers should know, such as accessibility needs.
       type: text
       options: []
       required: false

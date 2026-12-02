@@ -1,46 +1,36 @@
 # Legislation Control Checklist - Help Guide
+
 ## Purpose
-The Legislation Control Checklist is a tool used to track and document the control and review process of legislation within an organization. It helps monitor the progress of departmental reviews, record findings, and follow-up actions to ensure compliance with regulatory requirements.
+
+This form helps an organization track and document the periodic review of legislation that affects its operations. Compliance leads and departmental reviewers use it to log which piece of legislation was reviewed, who performed the review, what was found, and what follow-up action is owed and by when. It collects the legislation reference, responsible department, review status and date, reviewer name, key findings, and the follow-up action, deadline, status, and notes.
 
 ## How To Complete This Form
 
-1. Begin by selecting the relevant department for the legislation review from the "Departmental Reviews" section.
-2. Enter any record findings or notes for the department review in the "Record Findings" field.
-3. Specify the review status as "Completed", "In Progress", or "Not Started" in the "Review Status" field.
-4. Enter the review date in the "Review Date" field.
-5. Identify the person who reviewed the legislation in the "Reviewed By" field.
-6. Select the department that was reviewed in the "Department Reviewed" field.
-7. Enter the name of the person who reviewed the department in the "Department Reviewer" field.
-8. Specify the follow-up due date for the legislation review in the "Follow-up Due Date" field.
-9. Enter the follow-up status as "Completed", "In Progress", or "Not Started" in the "Follow-up Status" field.
-10. Record any follow-up notes or actions taken in the "Follow-up Notes" field.
-11. Identify the person who reviewed the follow-up in the "Follow-up Reviewed By" field.
-12. Select the department that was reviewed in the "Department Reviewer" field.
-13. Enter the name of the person who reviewed the follow-up in the "Follow-up Reviewer" field.
-14. Specify the follow-up follow-up status as "Completed", "In Progress", or "Not Started" in the "Follow-up Follow-up Status" field.
-15. Enter the follow-up follow-up date in the "Follow-up Follow-up Date" field.
-16. Enter the follow-up follow-up review status in the "Follow-up Follow-up Review Status" field.
+1. Start by entering the exact title or identifier of the legislation under review in **Legislation Reference**, so the record is traceable later.
+2. Name the department that owns the review in **Department Reviewed**.
+3. Set **Review Status** to "Not Started", "In Progress", or "Completed" to reflect where the review currently stands.
+4. Enter the date the review was carried out in **Review Date**, and the reviewer's name in **Reviewed By**.
+5. If the review surfaced gaps or non-compliance, summarize them in **Key Findings**. Leave this blank only if the review found nothing to record.
+6. Describe what needs to happen next in **Follow-up Action** (for example, "update internal policy X" or "obtain legal opinion").
+7. Optionally set a **Follow-up Due Date** and track the action's **Follow-up Status**.
+8. Add progress or completion notes in **Follow-up Notes** when the action advances or closes.
 
 ## Field-by-Field Explanation
 
-* **Departmental Reviews**: Select the department responsible for the legislation review.
-* **Record Findings**: Enter any notes or findings from the department review.
-* **Review Status**: Specify the status of the legislation review as "Completed", "In Progress", or "Not Started".
-* **Review Date**: Enter the date of the legislation review.
-* **Reviewed By**: Enter the name of the person who reviewed the legislation.
-* **Department Reviewed**: Enter the department that was reviewed.
-* **Department Reviewer**: Enter the name of the person who reviewed the department.
-* **Follow-up Due Date**: Enter the due date for follow-up actions on the legislation review.
-* **Follow-up Status**: Specify the status of the follow-up actions as "Completed", "In Progress", or "Not Started".
-* **Follow-up Notes**: Enter any notes or actions taken for the follow-up.
-* **Follow-up Reviewed By**: Enter the name of the person who reviewed the follow-up.
-* **Follow-up Reviewer**: Enter the name of the person who reviewed the follow-up.
-* **Follow-up Follow-up Status**: Specify the status of the follow-up follow-up actions as "Completed", "In Progress", or "Not Started".
-* **Follow-up Follow-up Date**: Enter the date of the follow-up follow-up actions.
-* **Follow-up Follow-up Review Status**: Specify the status of the follow-up follow-up review as "Completed", "In Progress", or "Not Started".
+* **Legislation Reference**: The official title or identifier of the legislation being reviewed (e.g. "General Data Protection Regulation (EU) 2016/679").
+* **Department Reviewed**: The department accountable for this review.
+* **Review Status**: Current state of the review — "Not Started", "In Progress", or "Completed".
+* **Review Date**: The date the review was actually performed.
+* **Reviewed By**: The person who performed the review.
+* **Key Findings**: What the review found — including any gaps, non-compliance, or required changes.
+* **Follow-up Action**: The action needed to resolve the findings.
+* **Follow-up Due Date**: The deadline for that action.
+* **Follow-up Status**: Current state of the follow-up — "Not Started", "In Progress", or "Completed".
+* **Follow-up Notes**: Progress notes or evidence of completion for the follow-up.
 
-## Tips
-- Please ensure that you're using the form in a relevant context and not duplicating efforts.
-- Review the form carefully to ensure that you're providing accurate and complete information.
-- Use the form consistently to track and monitor the progress of legislation reviews.
-- If you're unsure about any field or its purpose, consult with a supervisor or colleague for guidance.
+## Before Publishing
+
+- Review your organization's own compliance policy before adopting this form, and confirm the fields match the internal controls you actually track.
+- Completing this checklist records that a review happened; it does not by itself demonstrate legal compliance. If the findings may affect regulatory obligations, have the record reviewed by your legal or compliance function.
+- Decide how long review records must be retained, and who is authorized to see them, to align with your organization's data governance and any applicable retention rules.
+- If you customize the status options, keep them consistent with the rest of your compliance workflow so reports stay comparable.

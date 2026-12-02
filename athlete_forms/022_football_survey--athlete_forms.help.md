@@ -1,42 +1,24 @@
-# football_survey - Help Guide
+# Football Game Day Fan Experience Survey
+
 ## Purpose
-This form is designed to gather feedback from football game attendees about their overall experience at the event. It will help us understand what they thought of the game, the food and drink quality, the staff's attentiveness, and their overall opinion of the stadium.
+This survey collects structured feedback from fans who attended a football game, whether as spectators, family members, or affiliated athletes. It is used by organizers, athletic departments, and venue managers to understand overall satisfaction, team performance impressions, and the quality of food, staff, and stadium facilities. Responses help prioritize improvements for future game days and follow up with fans who opt in.
 
-## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1.  Review the questions on each page of the form.
-2.  Answer each question honestly and to the best of your ability.
-3.  Use the provided options for select fields or type your answers directly into the text fields.
-4.  Make sure to enter your email address if you'd like to be contacted for follow-up questions or to receive updates about future events.
+## How to Complete This Form
+Answer each question in the order it appears, focusing on this single game day only. Use the free-text fields for specifics and the choice fields for ratings — select all that apply where multiple answers are allowed. Leave optional contact fields blank if you prefer to stay anonymous, and review your rating before submitting.
 
 ## Field-by-Field Explanation
-### 1. Introduction (football_survey_page_1)
-* **Introduction** (note, no input required): This page provides a brief overview of the form and its purpose.
 
-### 2. What was your experience at the football game?
-* **What was your experience at the football game?** (text, optional): Share your honest thoughts about the overall experience you had at the game.
+* **Welcome — About This Survey** (`football_survey_page_1`, note): Introductory text only. No input needed — confirms you are in the right survey.
+* **How Would You Describe Your Overall Game Day Experience?** (`football_game_experience`, text, optional): Share 1–3 sentences about what made the day memorable or what fell short.
+* **How Would You Rate the Home Team's Performance?** (`team_performance`, select one, optional): Pick one rating from Excellent to Did Not Watch Closely.
+* **How Would You Rate the Away Team's Performance?** (`player_performance`, select one, optional): Same scale as above, for the visiting team.
+* **How Would You Rate the Food and Drink Options?** (`food_and_drink`, select multiple, optional): Check every statement that fits your concession experience, including positives and pain points.
+* **How Helpful and Attentive Was the Event Staff?** (`staff`, select multiple, optional): Check every statement that reflects your interaction with staff; include both praise and issues.
+* **What Did You Think of the Stadium Facilities?** (`stadium`, text, optional): Comment on seats, cleanliness, restrooms, wayfinding, or accessibility so facilities can be addressed.
+* **Overall Game Day Rating (1–10)** (`score`, number, optional): Enter a whole number 1–10 summarizing your entire day.
+* **Email Address for Follow-Up** (`email`, email, optional): Add your email only if you want results or future event notices.
+* **Phone Number (Optional)** (`phone`, text, optional): Add a phone number only if you prefer to be contacted that way.
 
-### 3. How did the home team perform?
-* **How did the home team perform?** (select one, optional): Select "Yes" if you thought the home team did well, or "No" if they didn't. 
+## Before Publishing
 
-### 4. How did the away team perform?
-* **How did the away team perform?** (select one, optional): Select "Yes" if you thought the away team did well, or "No" if they didn't. 
-
-### 5. What was the quality of the food and drinks?
-* **What was the quality of the food and drinks?** (select multiple, optional): Select all the options that apply to your experience. Options include "Good" and "Poor".
-
-### 6. How well was the staff attending to your needs?
-* **How well was the staff attending to your needs?** (select multiple, optional): Select all the options that apply to your experience. Options include "Yes" and "No".
-
-### 7. What was your experience of the stadium?
-* **What was your experience of the stadium?** (text, optional): Share your thoughts about the stadium's facilities, amenities, or overall atmosphere.
-
-### 8. What do you think of the game?
-* **What do you think of the game?** (number, optional): Rate the game on a scale from 1 to 10, where 1 is the lowest and 10 is the highest.
-
-### 9. Email
-* **Email** (email, optional): If you'd like to be contacted for follow-up questions or to receive updates about future events, enter your email address here.
-
-### 10. Phone
-* **Phone** (text, optional): This field is currently not used in this form, but if you'd like to provide your phone number for any reason, you can do so here.
+Tailor team names, concession examples, and rating scales to your specific league and venue — do not leave the generic placeholders. Keep contact fields optional and add your organization's privacy notice explaining how emails and phone numbers will be used and when they will be deleted. This is a feedback tool, not a formal incident report: if you need to capture safety concerns, medical issues, or misconduct, link to your separate reporting channel and make that clear on the confirmation page.

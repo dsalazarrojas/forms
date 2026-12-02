@@ -1,118 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: data_migration_form
+    title: Data Migration Request Form
     pages:
     - id: 1
-      name: migrate_data
-      label: Migrate Data
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person requesting the migration
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: select_data_source
-      label: Select Data Source
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: requester_email
+      label: Requester Email
+      hint: Work email for migration updates and approvals
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: select_data_destination
-      label: Select Data Destination
-      hint: null
+      name: project_name
+      label: Project or Migration Name
+      hint: Short name for this migration effort
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: data_source
+      label: Data Source System
+      hint: Where the data lives today, e.g., legacy CRM, on-prem SQL Server
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: data_destination
+      label: Data Destination System
+      hint: Where the data should be moved to, e.g., cloud data warehouse
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: data_types
+      label: Data Types Involved
+      hint: Select all categories of data being migrated
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 4
-      name: data_migration_process
-      label: Data Migration Process
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: confirm_data_migration
-      label: Confirm Data Migration
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: select_approver
-      label: Select Approver
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Customer Records
+      - Financial Records
+      - Product or Inventory
+      - Employee Records
+      - Documents or Files
+      - Other
+      required: true
     - id: 7
-      name: migration_approver_email
-      label: Migration Approver Email
-      hint: Enter the approver's email
-      type: email
+      name: data_volume
+      label: Estimated Data Volume
+      hint: Approximate size or row count, e.g., 50 GB or 2M records
+      type: text
       options: []
       required: false
     - id: 8
-      name: migration_approver_phone
-      label: Migration Approver Phone
-      hint: Enter the approver's phone number
-      type: text
+      name: desired_date
+      label: Desired Migration Date
+      hint: Preferred date for the migration window
+      type: date
       options: []
       required: false
     - id: 9
-      name: migration_comment
-      label: Migration Comment
-      hint: Optional comments
-      type: text
+      name: deadline
+      label: Hard Deadline if Any
+      hint: Latest acceptable date if there is a contractual or reporting deadline
+      type: date
       options: []
       required: false
     - id: 10
-      name: confirm_migrate_data
-      label: Confirm
-      hint: null
+      name: transfer_method
+      label: Preferred Transfer Method
+      hint: How you expect data to be moved, if you have a preference
       type: select_one
       options:
-      - Confirm
-      - Cancel
+      - Secure File Transfer (SFTP)
+      - Database Replication or Dump
+      - API or ETL Pipeline
+      - Physical Media
+      - To Be Determined by IT
       required: false
     - id: 11
-      name: select_data_format
-      label: Select Data Format
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 12
-      name: data_transfer_protocol
-      label: Data Transfer Protocol
-      hint: null
+      name: approver_name
+      label: Approving Manager
+      hint: Manager who authorizes this migration and its downtime window
       type: text
       options: []
-      required: false
-    - id: 13
-      name: migration_deadline
-      label: Migration Deadline
-      hint: null
-      type: time
+      required: true
+    - id: 12
+      name: approver_email
+      label: Approver Email
+      hint: Work email of the approving manager
+      type: email
       options: []
-      required: false
-    - id: 14
-      name: migration_date
-      label: Migration Date
-      hint: null
-      type: date
+      required: true
+    - id: 13
+      name: migration_notes
+      label: Additional Notes
+      hint: Dependencies, downtime constraints, or validation requirements
+      type: text
       options: []
       required: false

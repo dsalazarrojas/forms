@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: golf_performance_training_agreement
+    title: Golf Performance Training Agreement
     pages:
     - id: 1
       name: client_info
-      label: Client Information
-      hint: null
+      label: Client Full Name
+      hint: The golfer entering the training program. For a junior, use the player's name here.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: client_info_address
-      label: client address
-      hint: null
+      label: Client Address
+      hint: Mailing address for invoices and program correspondence.
       type: text
       options: []
       required: false
     - id: 3
       name: contact_person
-      label: contact person
-      hint: null
+      label: Contact Person
+      hint: Who to contact about scheduling and payments, if different from the client (for example, a parent or guardian).
       type: text
       options: []
       required: false
     - id: 4
       name: contact_email
-      label: contact email
-      hint: null
+      label: Contact Email
+      hint: Session confirmations, schedule changes, and invoices go here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_phone
-      label: contact phone
-      hint: null
+      label: Contact Phone
+      hint: A daytime number for urgent rescheduling, such as weather cancellations.
       type: text
       options: []
       required: false
     - id: 6
       name: coach_info
-      label: coach information
-      hint: null
+      label: Coach Full Name
+      hint: The instructor delivering this program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: coach_license
-      label: coach license
-      hint: null
+      label: Coach Certification Current
+      hint: Select Yes if the coach holds a current teaching certification (for example PGA, LPGA, or equivalent).
       type: select_one
       options:
       - 'Yes'
@@ -56,100 +56,102 @@ inputSchema:
       required: false
     - id: 8
       name: coaching_services
-      label: coaching services
-      hint: null
+      label: Additional Coaching Services
+      hint: Describe any custom services not covered by the checklist below, such as on-course playing lessons.
       type: text
       options: []
       required: false
     - id: 9
       name: services_offered
-      label: services offered
-      hint: null
+      label: Services Included in This Program
+      hint: Check every service included in the agreed fee.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Full swing analysis
+      - Short game instruction (chipping and pitching)
+      - Putting technique
+      - Course strategy and management
+      - Fitness and mobility screening
+      required: true
     - id: 10
       name: program_start_date
-      label: program start date
-      hint: null
+      label: Program Start Date
+      hint: First day of the agreed training period.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
       name: program_end_date
-      label: program end date
-      hint: null
+      label: Program End Date
+      hint: Last day of the agreed training period.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: program_duration
-      label: program duration
-      hint: null
+      label: Program Duration in Weeks
+      hint: Total length of the program in weeks, for scheduling purposes.
       type: number
       options: []
       required: false
     - id: 13
       name: program_fees
-      label: program fees
-      hint: null
+      label: Program Fee (USD)
+      hint: Total agreed fee for the full program, before any payment-plan adjustments.
       type: number
       options: []
-      required: false
+      required: true
     - id: 14
       name: payment_plan
-      label: payment plan
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Payment Plan
+      hint: How the program fee will be paid.
+      type: select_one
+      options:
+      - Paid in full at signing
+      - Monthly installments
+      - Pay per session
+      required: true
     - id: 15
       name: payment_details
-      label: payment details
-      hint: null
+      label: Payment Notes
+      hint: Any agreed specifics, such as installment amounts, due dates, or late-payment terms.
       type: text
       options: []
       required: false
     - id: 16
       name: terms_of_service
-      label: terms of service
-      hint: null
+      label: Terms of Service Summary
+      hint: Read before signing. Covers cancellation policy, refund eligibility, weather makeup sessions, and liability assumptions.
       type: note
       options: []
       required: false
     - id: 17
       name: agreements_signed
-      label: agreements signed
-      hint: null
+      label: Terms Acceptance
+      hint: Confirm you have read and accept the terms summarized above.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I accept the terms
+      - I do not accept
+      required: true
     - id: 18
       name: client_signature
-      label: client signature
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Client Signature
+      hint: Type your full legal name to sign electronically.
+      type: text
+      options: []
+      required: true
     - id: 19
       name: coach_signature
-      label: coach signature
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      label: Coach Countersignature
+      hint: Completed by the coach when countersigning the agreement.
+      type: text
+      options: []
       required: false
     - id: 20
       name: date_of_signing
-      label: date of signing
-      hint: null
+      label: Date of Signing
+      hint: The date the client signed this agreement.
       type: date
       options: []
-      required: false
+      required: true

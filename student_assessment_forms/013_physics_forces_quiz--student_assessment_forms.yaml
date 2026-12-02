@@ -1,30 +1,19 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: physics_forces_quiz
+    title: Physics Forces Quiz
     pages:
     - id: 1
       name: student_name
       label: Student Name
-      hint: null
+      hint: Enter your full name so your quiz can be graded.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: student_grade_level
       label: Student Grade Level
-      hint: null
+      hint: Select your current grade level.
       type: select_one
       options:
       - 6th
@@ -32,53 +21,39 @@ inputSchema:
       - 8th
       - 9th
       - 10th
-      required: false
+      required: true
     - id: 3
-      name: quiz_title
-      label: Quiz Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: forces_question_one
-      label: Forces Question One
-      hint: null
+      label: What is the unit used to measure force?
+      hint: Recall the standard SI unit for force.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: forces_question_two
-      label: Forces Question Two
-      hint: null
+      label: What happens when two equal and opposite forces act on an object at rest?
+      hint: Think about what happens when forces are balanced.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: forces_question_three
-      label: Forces Question Three
-      hint: null
+      label: What force opposes the motion of an object sliding across a surface?
+      hint: Think about the force that pushes back when two surfaces rub together.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 6
       name: forces_question_four
-      label: Forces Question Four
-      hint: null
+      label: According to Newton's first law, what happens to an object when no net force acts on it?
+      hint: Consider what an object at rest or in motion does when no unbalanced force acts on it.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: quiz_title
-      label: Quiz Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 7
       name: forces_question_five
-      label: Forces Question Five
-      hint: null
+      label: What two factors determine the strength of the gravitational force between two objects?
+      hint: Think about the properties of the objects that affect how strongly they pull on each other.
       type: text
       options: []
-      required: false
+      required: true

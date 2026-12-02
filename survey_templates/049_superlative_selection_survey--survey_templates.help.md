@@ -1,63 +1,23 @@
-# Superlative Selection Survey - Help Guide
+# School Superlative Selection Survey - Help Guide
+
 ## Purpose
-The "Superlative Selection Survey" form is used to collect information about awards and nominations. This form is part of an evaluation process for recognizing and appreciating outstanding individuals within an organization or school.
+This survey collects nominations for school superlatives such as Most Creative or Best Leader. It is used by students, teachers, and staff to nominate peers for yearbook or awards recognition by identifying the nominee, category, and reasons for the selection. The form gathers school information, nominator details, nominee details, and a brief justification.
 
 ## How To Complete This Form
-1. Review the form carefully before starting to ensure you have all the necessary information.
-2. For each field, read the explanations provided below to understand what information is required.
-3. Enter the relevant details for each field, paying attention to any required fields.
-4. Fill out the form completely and accurately.
+1. Enter your school name, your full name, email, and role.
+2. Enter the nominee's full name and select the superlative category.
+3. Add the nominee's grade or class and write a brief reason why they deserve this recognition, adding any extra comments.
 
 ## Field-by-Field Explanation
-* **School name** (text): Enter the name of the school or institution nominating the award.
-	+ Example: "Anytown High School"
-* **School email** (email): Enter the email address associated with the school or institution.
-	+ Example: "school@email.com"
-* **Name nominated** (text): Enter the name of the person being nominated for the award.
-	+ Example: "John Doe"
-* **Award Category** (text): Enter a brief description of the award category.
-	+ Example: "Outstanding Teacher"
-* **Name of nominator** (text): Enter the name of the person nominating the award.
-	+ Example: "Jane Doe"
-* **School address** (text): Enter the address of the school or institution.
-	+ Example: "123 Anytown Road, Anytown, USA 12345"
-* **Nominator email** (email): Enter the email address of the nominator.
-	+ Example: "nominator@email.com"
-* **Nominator phone** (text): Enter the phone number of the nominator.
-	+ Example: "123-456-7890"
-* **Nominator note** (text): Enter any additional information about the nominator.
-	+ Example: "Chair of the Science Department"
-* **Award Nominator title** (text): Enter the title of the award nominator.
-	+ Example: "Chair of the Science Department"
-* **Award Nominator position** (text): Enter the position of the award nominator.
-	+ Example: "Science Department Chair"
-* **Award Nominator organisation** (text): Enter the organization or department of the award nominator.
-	+ Example: "Anytown High School, Science Department"
-* **Award Nominator phone** (text): Enter the phone number of the award nominator.
-	+ Example: "123-456-7890"
-* **Award Nominator email** (email): Enter the email address of the award nominator.
-	+ Example: "awardnominator@email.com"
-* **Award Nominator note** (text): Enter any additional information about the award nominator.
-	+ Example: "Dedicated teacher with over 10 years of service"
-* **Award Nominated name** (text): Enter the name of the person being awarded.
-	+ Example: "John Smith"
-* **Award Nominated position** (text): Enter the position of the person being awarded.
-	+ Example: "Teacher of the Year"
-* **Award Nominated organisation** (text): Enter the organization or department of the person being awarded.
-	+ Example: "Anytown High School, Science Department"
-* **Award Nominated email** (email): Enter the email address of the person being awarded.
-	+ Example: "john.smith@email.com"
-* **Award Nominated phone** (text): Enter the phone number of the person being awarded.
-	+ Example: "123-456-1234"
-* **Award Nominated note** (text): Enter any additional information about the person being awarded.
-	+ Example: "Dedicated teacher with over 10 years of service"
-* **Nominator nominator name** (text): Enter the name of the person nominating the award.
-	+ Example: "Jane Doe"
-* **Nominator nominator email** (email): Enter the email address of the person nominating the award.
-	+ Example: "nominatornominator@email.com"
+* **School Name** (`school_name`, text, required): The school running the superlatives program.
+* **Your Full Name** (`nominator_name`, text, required): The person submitting the nomination.
+* **Your Email Address** (`nominator_email`, email, required): For confirmation if needed.
+* **Your Role** (`nominator_role`, select_one, required): Whether you are a student, teacher, staff, parent or guardian, or other.
+* **Nominee Name** (`nominee_name`, text, required): Who you are nominating.
+* **Superlative Category** (`award_category`, select_one, required): The superlative you are nominating them for.
+* **Nominee Grade or Class** (`grade_level`, text, optional): Their grade or group.
+* **Reason for Nomination** (`reason_for_nomination`, text, required): A brief justification for your choice.
+* **Additional Comments** (`additional_comments`, text, optional): Extra context.
 
-## Tips
-* Make sure to fill out all required fields accurately and completely.
-* Double-check your entries for spelling and formatting errors.
-* If you are unsure about any field, refer to this guide for clarification.
-* Contact your supervisor or the survey administrator if you need further assistance.
+## Before publishing
+Update the superlative category list to match the categories your yearbook or awards committee has actually approved, and confirm the nomination window and voting rules are posted alongside the form. This form collects nominations only; it does not decide winners, and results should be reviewed by a designated committee before publication. Ensure the justification field encourages respectful language and that nominator information is handled according to your school's privacy guidelines. Retain responses only as long as needed for this year's selection cycle.

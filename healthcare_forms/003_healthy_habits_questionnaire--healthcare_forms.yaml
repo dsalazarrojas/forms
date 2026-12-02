@@ -1,92 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: healthy_habits_questionnaire
+    title: Healthy Habits Questionnaire
     pages:
     - id: 1
-      name: physical_activity
-      label: Physical activity
-      hint: null
-      type: select_multiple
-      options:
-      - Exercise regularly
-      - Exercise occasionally
-      - Rarely exercise
+      name: form_intro
+      label: Healthy Habits Questionnaire
+      hint: This short questionnaire asks about your daily habits — exercise, sleep, eating, and lifestyle. Answer honestly; there are no right or wrong answers.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: water_intake
-      label: Water intake
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: physical_activity_days
+      label: Days of exercise per week
+      hint: How many days in a typical week do you do any physical activity lasting 30 minutes or more?
+      type: select_one
+      options:
+      - Never
+      - 1 to 2 days
+      - 3 to 4 days
+      - 5 or more days
+      required: true
     - id: 3
-      name: sleep_duration
-      label: Sleep duration
-      hint: null
-      type: time
-      options: []
+      name: exercise_types
+      label: Types of activity
+      hint: Select all the activities you regularly do, if any.
+      type: select_multiple
+      options:
+      - Walking or hiking
+      - Running or jogging
+      - Cycling
+      - Strength training
+      - Team sports
+      - Yoga or stretching
+      - Other
       required: false
     - id: 4
-      name: healthy_eating
-      label: Healthy eating
-      hint: null
+      name: water_intake
+      label: Water intake per day
+      hint: How many glasses of water do you usually drink each day?
       type: select_one
       options:
-      - Fruits and vegetables
-      - Processed foods
-      - Unhealthy snacks
-      - No preference
-      required: false
+      - Fewer than 2 glasses
+      - 2 to 4 glasses
+      - 5 to 7 glasses
+      - 8 or more glasses
+      required: true
     - id: 5
+      name: sleep_hours
+      label: Average sleep per night
+      hint: On average, how many hours of sleep do you get each night, for example 7?
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: fruit_vegetable_servings
+      label: Fruits and vegetables per day
+      hint: How many servings of fruits and vegetables do you usually eat each day?
+      type: select_one
+      options:
+      - Rarely or never
+      - 1 to 2 servings
+      - 3 to 4 servings
+      - 5 or more servings
+      required: true
+    - id: 7
       name: smoking_status
       label: Smoking status
-      hint: null
+      hint: Select the option that best describes your smoking history.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Do not know
-      required: false
-    - id: 6
+      - Never smoked
+      - Current smoker
+      - Former smoker
+      required: true
+    - id: 8
       name: alcohol_consumption
       label: Alcohol consumption
-      hint: null
+      hint: How often do you usually drink alcohol?
       type: select_one
       options:
+      - Never
       - Less than once a week
-      - 2-3 times a week
-      - Once a week
-      - Every 2-3 days
-      - Every 1-2 days
-      - Every day
-      required: false
-    - id: 7
-      name: exercise_frequency
-      label: Exercise frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 1-2 times per week
-      - 3-4 times per week
-      - 5-6 times per week
-      - 7 or more times per week
-      required: false
-    - id: 8
-      name: daily_stress
-      label: Daily stress
-      hint: null
-      type: select_multiple
-      options:
-      - Not at all
-      - 1-2 days per week
-      - 3-4 days per week
-      - Almost every day
+      - 1 to 2 days a week
+      - 3 to 5 days a week
+      - Daily
       required: false
     - id: 9
+      name: daily_stress
+      label: Stress level
+      hint: How often do you feel stressed in a typical week?
+      type: select_one
+      options:
+      - Almost never
+      - Occasionally
+      - Several days a week
+      - Most days
+      required: false
+    - id: 10
       name: overall_health
       label: Overall health
-      hint: null
+      hint: How would you rate your overall health right now?
       type: select_one
       options:
       - Excellent
@@ -94,16 +108,23 @@ inputSchema:
       - Good
       - Fair
       - Poor
-      required: false
-    - id: 10
-      name: mental_health
-      label: Mental health
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 11
+      name: mental_health_rating
+      label: Mental well-being
+      hint: How would you rate your mental well-being right now?
+      type: select_one
       options:
       - Excellent
       - Very good
       - Good
       - Fair
       - Poor
+      required: true
+    - id: 12
+      name: additional_comments
+      label: Additional comments
+      hint: Anything else you would like to share about your habits or well-being.
+      type: text
+      options: []
       required: false

@@ -1,112 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: tax_filing_appointment_form
+    title: Tax Filing Appointment Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
+      name: intro_note
+      label: Appointment Information
+      hint: Use this form to request an appointment with a tax preparer. Staff will confirm the time and location.
       type: note
       options: []
       required: false
     - id: 2
-      name: tax_filing_session_date
-      label: tax_filing_session_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: tax_filing_session_time
-      label: tax_filing_session_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: tax_filing_session_start
-      label: tax_filing_session_start
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
       name: client_name
-      label: Client Name
-      hint: null
+      label: Full Name
+      hint: Enter your full legal name as it should appear on tax documents
       type: text
       options: []
-      required: false
-    - id: 6
-      name: client_contact_number
-      label: Client Contact Number
-      hint: null
+      required: true
+    - id: 3
+      name: client_email
+      label: Email Address
+      hint: Enter the email where you want to receive appointment confirmation
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: client_phone
+      label: Phone Number
+      hint: Enter the best phone number to reach you about this appointment
       type: text
       options: []
-      required: false
-    - id: 7
-      name: tax_preparer
-      label: Tax Preparer
-      hint: null
+      required: true
+    - id: 5
+      name: filing_type
+      label: Filing Type
+      hint: Select the type of return you need help with
       type: select_one
       options:
-      - Tax Professional
-      - Tax Consultant
-      - Tax Agent
-      required: false
-    - id: 8
-      name: appointment_location
-      label: Appointment Location
-      hint: null
-      type: select_multiple
-      options:
-      - Location 1
-      - Location 2
-      - Location 3
-      required: false
-    - id: 9
-      name: appointment_note
-      label: Appointment Note
-      hint: null
+      - Individual Return
+      - Joint Return
+      - Small Business Return
+      - Other
+      required: true
+    - id: 6
+      name: tax_year
+      label: Tax Year
+      hint: Enter the tax year for this filing, for example 2024
       type: text
       options: []
+      required: true
+    - id: 7
+      name: tax_preparer
+      label: Preferred Tax Preparer
+      hint: Choose a preparer or select no preference and staff will assign one
+      type: select_one
+      options:
+      - No Preference
+      - Assigned Tax Professional
+      - Assigned Tax Consultant
+      - Assigned Tax Agent
       required: false
-    - id: 10
-      name: form_footer
-      label: Form Footer
-      hint: null
-      type: note
+    - id: 8
+      name: appointment_date
+      label: Preferred Date
+      hint: Select your first-choice date for the appointment
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: appointment_time
+      label: Preferred Time
+      hint: Select your preferred time slot
+      type: time
+      options: []
+      required: true
+    - id: 10
+      name: appointment_location
+      label: Preferred Location
+      hint: Select how you would like to meet
+      type: select_one
+      options:
+      - In Office
+      - Video Call
+      - Phone Call
+      required: true
     - id: 11
-      name: client_email
-      label: Client Email
-      hint: null
-      type: email
+      name: location_details
+      label: Location Details
+      hint: If in office, enter the office you prefer; if virtual, note any special needs
+      type: text
       options: []
       required: false
     - id: 12
-      name: tax_preparer_note
-      label: Tax Preparer Note
-      hint: null
+      name: session_notes
+      label: Additional Notes
+      hint: Add any details about your return, documents you will bring, or questions for the preparer
       type: text
       options: []
-      required: false
-    - id: 13
-      name: tax_filing_session_length
-      label: tax_filing_session_length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: appointment_status
-      label: Appointment Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Cancelled
       required: false

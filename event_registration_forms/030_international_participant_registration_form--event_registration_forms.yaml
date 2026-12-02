@@ -1,191 +1,153 @@
 inputSchema:
   type: object
   properties:
-    title: international_participant_registration_form
+    title: International Participant Registration Form
     pages:
     - id: 1
-      name: event_name
-      label: Event Name
-      hint: null
+      name: intro_note
+      label: About This Registration
+      hint: Use this form to register as an international participant. Fields
+        marked optional help us plan catering, accommodation, and support -
+        skip anything that does not apply to you.
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: full_name
+      label: Full Name
+      hint: Exactly as written in your passport, so your badge and any
+        invitation letter match your documents.
       type: text
       options: []
       required: true
-    - id: 2
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send your confirmation, joining instructions, and any invitation
+        letter here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number (with country code)
+      hint: For example +44 7700 900123. Used during the event week only.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: address
-      label: Address
-      hint: null
+      name: country_of_residence
+      label: Country of Residence
+      hint: Where you are travelling from, which may differ from your
+        nationality.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: participant_type
+      label: Participation Role
+      hint: Pick the role that best describes why you are attending.
+      type: select_one
+      options:
+      - Delegate / attendee
+      - Speaker or panelist
+      - Exhibitor
+      - Sponsor representative
+      - Press
+      required: true
     - id: 7
-      name: country
-      label: Country
-      hint: null
+      name: organization
+      label: Organization or Institution
+      hint: Shown on your badge exactly as entered.
       type: text
       options: []
       required: false
     - id: 8
-      name: zip_code
-      label: Zip Code
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Optional; helps with networking introductions.
       type: text
       options: []
       required: false
     - id: 9
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - Event
-      - Conference
-      - Workshop
-      - Seminar
-      - Exhibition
-      - Trade Show
-      required: false
-    - id: 10
-      name: participant_type
-      label: Participant Type
-      hint: null
-      type: select_multiple
-      options:
-      - Speaker
-      - Exhibitor
-      - Sponsor
-      - Attendee
-      - Vendor
-      required: true
-    - id: 11
       name: arrival_date
       label: Arrival Date
-      hint: null
+      hint: The day you expect to reach the host city, if known.
       type: date
       options: []
       required: false
-    - id: 12
+    - id: 10
       name: departure_date
       label: Departure Date
-      hint: null
+      hint: The day you plan to leave, if known.
       type: date
       options: []
       required: false
+    - id: 11
+      name: visa_letter_request
+      label: Invitation Letter for Visa Purposes
+      hint: We issue a standard invitation letter stating your participation;
+        it does not guarantee a visa.
+      type: select_one
+      options:
+      - Yes, please send me an invitation letter
+      - No, I do not need one
+      required: true
+    - id: 12
+      name: accommodation_help
+      label: Accommodation Assistance
+      hint: We hold a block of rooms at partner hotels near the venue.
+      type: select_one
+      options:
+      - Yes, send me the partner-hotel booking details
+      - No thanks, I have arranged my own stay
+      required: true
     - id: 13
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: All lunches and the gala dinner cater to standard diets; tell us
+        about allergies or religious requirements. Write "none" if not
+        applicable.
+      type: text
       options: []
       required: false
     - id: 14
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Step-free access, sign interpretation, captioning, or anything else
+        we should arrange.
       type: text
       options: []
-      required: true
+      required: false
     - id: 15
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: title
-      label: Title
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone not travelling with you whom we can call if needed during
+        the event.
       type: text
       options: []
       required: true
-    - id: 19
-      name: event_dates
-      label: Event Dates
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: country_of_origin
-      label: Country of Origin
-      hint: null
+    - id: 16
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A direct number for the person named above, including country code.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: category_id
-      label: Category ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: event_id
-      label: Event ID
-      hint: null
+      required: true
+    - id: 17
+      name: conduct_agreement
+      label: Code of Conduct Agreement
+      hint: You can read the full code of conduct on the event website before
+        agreeing.
+      type: select_one
+      options:
+      - I agree to follow the event code of conduct
+      - I have questions before agreeing
+      required: true
+    - id: 18
+      name: note
+      label: Questions or Special Requests
+      hint: Anything else the organizers should know about your visit.
       type: text
       options: []
       required: false

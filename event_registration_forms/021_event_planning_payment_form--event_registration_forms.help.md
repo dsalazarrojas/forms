@@ -1,45 +1,35 @@
-# event_planning_payment_form - Help Guide
+# Event Planning Payment Form - Help Guide
+
 ## Purpose
-The event_planning_payment_form is used to collect payment and attendee information for events.
+
+Use this form to submit a payment toward professional event planning services — a booking deposit, a scheduled installment, your final balance, or payment in full. It is completed by clients working with an event planner for weddings, corporate events, parties, and similar occasions. You record who is paying, which event and invoice the money belongs to, how much you are paying and by what method, giving both sides a clear paper trail.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in the event details in the "Event Details" field.
-2. Select "Yes" or "No" in the "Attendee Details" field to indicate whether the attendee is attending the event.
-3. Enter the event date in the "Event Date" field.
-4. Select "Yes" or "No" in the "Payment Details" field to indicate if the payment has been made.
-5. Select "Yes" or "No" in the "Payment Method" field to choose the payment method.
-6. Enter the payment amount in the "Payment Amount" field.
-7. Enter the attendee's name in the "Attendee Name" field.
-8. Enter the attendee's email in the "Attendee Email" field.
-9. Enter the attendee's phone number in the "Attendee Phone" field.
-10. Select the payment status in the "Payment Status" field.
-11. Enter the total amount to be paid in the "Total Amount" field.
-12. Enter a description of the event in the "Event Description" field (optional).
-13. Enter the organizer's information in the "Organizer Information" field (optional).
-14. Enter the event location in the "Event Location" field (optional).
-15. Select the event start and end time in the "Event Date Time", "Event Start Time", "Event End Time" and "Attendee Start Time" and "Attendee End Time" fields (optional).
+
+1. Enter the payer's name, email, and phone.
+2. Name the event and give its date (and venue or city, if you know it).
+3. Choose what this payment covers — deposit, installment, final balance, or full payment.
+4. Enter the amount you are paying now, plus the invoice total if it's handy.
+5. Select your payment method and add a billing address if you want a mailed receipt.
+6. Include the invoice or quote number from your planner's paperwork.
+7. Read the confirmation note, then submit — your planner will confirm receipt by email.
 
 ## Field-by-Field Explanation
 
-* **Event Details** (`Event Details`, text, required): Enter the event details, such as event name, description, etc.
-* **Attendee Details** (`Attendee Details`, select_multiple, required): Select "Yes" to indicate that the attendee is attending the event.
-* **Event Date** (`Event Date`, date, required): Enter the date of the event.
-* **Payment Details** (`Payment Details`, select_one, required): Select "Yes" to indicate if the payment has been made.
-* **Payment Method** (`Payment Method`, select_one, required): Select "Yes" to choose the payment method.
-* **Payment Amount** (`Payment Amount`, number, required): Enter the payment amount.
-* **Attendee Name** (`Attendee Name`, text, required): Enter the attendee's name.
-* **Attendee Email** (`Attendee Email`, email, required): Enter the attendee's email address.
-* **Attendee Phone** (`Attendee Phone`, text, required): Enter the attendee's phone number.
-* **Payment Status** (`Payment Status`, note, required): Select the payment status.
-* **Total Amount** (`Total Amount`, number, required): Enter the total amount to be paid.
-* **Event Description** (`Event Description`, text, optional): Enter a description of the event.
-* **Organizer Information** (`Organizer Information`, text, optional): Enter the organizer's information.
-* **Event Location** (`Event Location`, text, optional): Enter the event location.
-* **Event Date Time** (`Event Date Time`, time, optional): Select the event date and time.
-* **Event Start Time** (`Event Start Time`, time, optional): Select the event start time.
-* **Event End Time** (`Event End Time`, time, optional): Select the event end time.
-* **Attendee Start Time** (`Attendee Start Time`, time, optional): Select the attendee start time.
-* **Attendee End Time** (`Attendee End Time`, time, optional): Select the attendee end time.
+* **Payer Full Name**: Identifies whose account or card the payment comes from.
+* **Email**: Where the confirmation and receipt are sent.
+* **Phone (optional)**: For questions about this specific payment.
+* **Event Name**: Matches your payment to the right booking in the planner's system.
+* **Event Date**: The event's own date — another way to match records correctly.
+* **Event Venue or City (optional)**: Extra context if the planner manages several similar events.
+* **What This Payment Covers**: Ties your money to the correct stage of your agreement.
+* **Amount Being Paid**: What you are paying now, in your local currency.
+* **Invoice Total (optional)**: The overall contract amount, useful for reconciliation.
+* **Payment Method**: Tells the planner how funds are coming; card payments happen through their secure link, not this form.
+* **Billing Address (optional)**: Only needed for mailed receipts or card verification.
+* **Invoice or Quote Number (optional)**: Speeds up matching when several invoices exist.
+* **How Payments Are Confirmed**: A reminder that this form never collects card numbers and that confirmation arrives by email after funds clear.
 
-Note: Fields marked as "required" must be filled in. Fields marked as "optional" are not required but may be useful for providing additional information.
+## Before Publishing
+
+Before publishing, wire the actual money movement through your payment processor or bank instructions — this form must never collect card numbers or bank credentials directly, and saying so plainly builds trust. Publish your deposit amount, refund window, cancellation terms, and final-payment deadline alongside the form so clients can't later claim surprise, and state clearly which currency you bill in and whether fees (card processing, transfers) are passed through. Describe exactly when receipts are issued and who on your team can see submissions. Avoid any wording implying this form is a secure payment gateway itself; it is a payment-intake and record-keeping tool, with the transaction handled by your chosen provider.

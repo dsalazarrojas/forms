@@ -1,58 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: warehouse_inventory_checklist_form
+    title: Warehouse Inventory Checklist
     pages:
     - id: 1
+      name: inventory_date
+      label: Inventory Date
+      hint: Enter the date this inventory check was performed.
+      type: date
+      options: []
+      required: true
+    - id: 2
+      name: checked_by
+      label: Checked By
+      hint: Enter your full name as the person performing the count.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: warehouse_location
+      label: Warehouse or Zone
+      hint: Enter the warehouse name or zone you are checking, for example Zone A - Raw Materials.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: item_description
-      label: item description
-      hint: null
+      label: Item Description
+      hint: Enter the item name, SKU, or product code as listed in your system.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: item_quantity
+      label: Quantity Counted
+      hint: Enter the physical count you verified on the shelf or pallet.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: unit_of_measure
+      label: Unit of Measure
+      hint: Select the unit that applies to this item.
+      type: select_one
+      options:
+      - Each
+      - Box or Carton
+      - Pallet
+      - Kilograms
+      - Liters
+      - Other
+      required: true
+    - id: 7
+      name: item_condition
+      label: Item Condition
+      hint: Select the condition of the items you inspected.
+      type: select_one
+      options:
+      - Good - No Issues
+      - Damaged - Unusable
+      - Expired or Near Expiry
+      - Needs Repackaging
+      required: true
+    - id: 8
+      name: storage_location
+      label: Storage Location
+      hint: Enter the bin, rack, or aisle location where the item is stored.
       type: text
       options: []
       required: false
-    - id: 2
-      name: item_quantity
-      label: item quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: item_value
-      label: item value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: item_status
-      label: item status
-      hint: null
+    - id: 9
+      name: reorder_needed
+      label: Reorder Needed
+      hint: Indicate whether this item needs to be reordered based on current stock levels.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 5
-      name: item_location
-      label: item location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: item_reorder
-      label: item reorder
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
+      - Yes - Below Reorder Point
+      - No - Stock Adequate
+      - Monitor - Low but Not Yet Critical
+      required: true
+    - id: 10
       name: item_notes
-      label: item notes
-      hint: null
-      type: note
+      label: Notes
+      hint: Add any observations such as discrepancies, damage details, or follow-up needed.
+      type: text
       options: []
       required: false

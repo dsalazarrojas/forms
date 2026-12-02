@@ -1,46 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: Home Service Theme Selection
+    title: Home Cleaning Package Selection
     pages:
     - id: 1
-      name: service_selection
-      label: Home Service Theme Selection
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: about_you_note
+      label: About you
+      hint: Tell us who you are and where the cleaning happens.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: client_preferences
-      label: Client Preferences
-      hint: null
+      name: client_name
+      label: Your name
+      hint: Name for the booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: service_preferences
-      label: Service Preferences
-      hint: null
+      name: contact_email
+      label: Email address
+      hint: Where your confirmation and arrival window are sent.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: service_address
+      label: Service address
+      hint: Where the crew should come, including unit number if applicable.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: package_note
+      label: Choose your package
+      hint: Pick the visit type and tell us about your home so we send the right team.
+      type: note
+      options: []
       required: false
-    - id: 4
-      name: preferred_service
-      label: Preferred Service
-      hint: null
+    - id: 6
+      name: selected_service_theme
+      label: Cleaning package
+      hint: The theme of this visit; see our price list for what each package includes.
+      type: select_one
+      options:
+      - Standard clean
+      - Deep clean
+      - Move-in or move-out
+      - Seasonal refresh
+      - Pre-event tidy
+      - Post-renovation clean
+      required: true
+    - id: 7
+      name: home_size
+      label: Home size
+      hint: Determines team size and how long the visit takes.
+      type: select_one
+      options:
+      - Apartment or condo (1-2 bedrooms)
+      - Small house (3 bedrooms)
+      - Large house (4+ bedrooms)
+      required: true
+    - id: 8
+      name: priority_areas
+      label: Priority areas
+      hint: Select all the zones you want the crew to focus on.
+      type: select_multiple
+      options:
+      - Kitchen
+      - Bathrooms
+      - Bedrooms
+      - Living areas
+      - Windows
+      - Inside appliances
+      required: false
+    - id: 9
+      name: products_preference
+      label: Product preference
+      hint: What the crew should use in your home.
+      type: select_one
+      options:
+      - Company standard
+      - Eco-friendly only
+      - Fragrance-free
+      - I supply my own
+      required: false
+    - id: 10
+      name: pets_in_home
+      label: Any pets in the home?
+      hint: Helps us plan door management and look out for anxious animals.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 5
-      name: home_style
-      label: Home Style
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 11
+      name: preferred_date
+      label: Preferred date
+      hint: The day you would like the cleaning done.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: preferred_time_window
+      label: Preferred time window
+      hint: When someone can let the crew in.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Morning (8-11 am)
+      - Midday (11 am-2 pm)
+      - Afternoon (2-5 pm)
+      - Flexible
+      required: true
+    - id: 13
+      name: special_instructions
+      label: Special instructions
+      hint: Entry codes, parking notes, fragile items, or rooms to skip.
+      type: textarea
+      options: []
       required: false

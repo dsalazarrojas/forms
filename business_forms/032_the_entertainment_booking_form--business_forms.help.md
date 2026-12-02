@@ -1,44 +1,34 @@
-# The Entertainment Booking Form - Help Guide
+# The Entertainment Booking Form — Help Guide
+
 ## Purpose
-The Entertainment Booking Form is designed to collect information necessary for managing entertainment bookings, whether it's for events, shows, or other recreational activities.
+Event organizers, hosts, and event planners use this form to request a quote and reserve entertainment, such as a live band, DJ, magician, or host, for an upcoming event. It collects the organizer's contact details, event date, time and location, the type of entertainment needed, performance duration, and any special requirements. Submitting this form is a booking request, not a confirmed booking — the entertainment provider will follow up to confirm availability and agree on final terms.
 
 ## How To Complete This Form
-1.  To complete the form, please follow these steps:
-   * Fill in the `date` field with the date of the entertainment event or activity.
-   * Select the time slot for the event in the `time` field.
-   * Enter your email address in the `email` field.
-   * Provide your phone number in the `phone` field.
-   * Select your preferences from the dropdown menus for `select_one`, `select_multiple`, `select_one_2`, `select_multiple_2`, `select_one_3`, and `select_multiple_3` fields.
-   * If any of the fields are not relevant to your needs, you can skip them or leave them blank.
+Fill in every required field so the provider can check availability for your date and respond with an accurate quote. For the multiple-choice questions, pick the single option that best matches your event. Use the Special Requirements field to describe anything non-standard, such as stage size, power needs, or accessibility, since those details affect how the provider plans the booking.
 
 ## Field-by-Field Explanation
-* **entertainment_agreement_form**: This field is not required and does not affect the form's functionality. It appears to be a placeholder or a note field.
-* **date**: Enter the date of the entertainment event or activity.
-* **time**: Select the time slot for the event.
-* **email**: Enter your email address to be contacted about the booking.
-* **phone**: Enter your phone number to be contacted about the booking.
-* **select_one**: Select one of the options to express your preference.
-* **select_multiple**: Select multiple options to express your preferences.
-* **decimal**: Enter a decimal number value. This field is not clearly defined, so please provide a value between 0 and 100.
-* **integer**: Enter an integer value.
-* **text**: Enter any text value to provide more information about your booking.
-* **text_2**: Enter any text value to provide more information about your booking.
-* **select_one_2**: Select one of the options to express your preference.
-* **select_multiple_2**: Select multiple options to express your preferences.
-* **decimal_2**: Enter a decimal number value. This field is not clearly defined, so please provide a value between 0 and 100.
-* **integer_2**: Enter an integer value.
-* **text_3**: Enter any text value to provide more information about your booking.
-* **text_4**: Enter any text value to provide more information about your booking.
-* **date_2**: Enter the date of the entertainment event or activity.
-* **time_2**: Select the time slot for the event.
-* **email_2**: Enter your email address to be contacted about the booking.
-* **phone_2**: Enter your phone number to be contacted about the booking.
-* **select_one_3**: Select one of the options to express your preference.
-* **select_multiple_3**: Select multiple options to express your preferences.
-* **decimal_3**: Enter a decimal number value. This field is not clearly defined, so please provide a value between 0 and 100.
-* **integer_3**: Enter an integer value.
 
-## Tips
-* Make sure to fill in all the required fields accurately.
-* Double-check your entries before submitting the form.
-* If you have any questions or concerns, please contact the event organizer or administration.
+* **Event Organizer Name (1)**: Your full name or the name of the organization booking the entertainment.
+* **Contact Email (2)**: The email address where the booking confirmation and details should be sent.
+* **Contact Phone (3)**: A phone number in case the provider needs to reach you about the booking.
+* **Event Name (4)**: The name of the event, if it has one, such as a company gala or birthday party.
+* **Event Type (5)**: The kind of event you are booking entertainment for.
+* **Type Of Entertainment (6)**: The style of entertainment you would like to book, such as a live band or DJ.
+* **Event Date (7)**: The date of the event.
+* **Event Start Time (8)**: The time the event is scheduled to start.
+* **Event End Time (9)**: The time the event is expected to end, if known.
+* **Event Location (10)**: The venue name and address where the entertainment will perform.
+* **Expected Number Of Attendees (11)**: How many people are expected to attend, to help the provider plan equipment and setup.
+* **Performance Duration (12)**: How long the entertainment should perform.
+* **Booking Budget (13)**: Your budget in dollars, so the provider can recommend options that fit.
+* **Special Requirements (14)**: Non-standard needs such as sound or lighting, setup time, stage space, or accessibility accommodations.
+* **Additional Notes (15)**: Anything else the provider should know about your event.
+
+## Before Publishing
+Before you share this form, review the following:
+
+- **Make clear this is a request, not a confirmed booking.** The form text should state that the provider will follow up to confirm availability and agree on terms, so organizers are not surprised when the booking is not immediately confirmed.
+- **Confirm availability before committing.** Assign someone to respond to submissions promptly and confirm the date against the performer's calendar before treating the booking as firm.
+- **Agree on pricing and cancellation terms separately.** The budget field is a starting point; document the final fee, deposit, and cancellation policy in a written agreement rather than relying on this form alone.
+- **Set expectations on riders and logistics.** If the entertainment has technical requirements (power, staging, load-in time, parking), make sure those are covered in the Special Requirements field and revisited during confirmation.
+- **Protect personal data.** The form collects email and phone numbers; store responses securely and use them only for booking-related follow-up.

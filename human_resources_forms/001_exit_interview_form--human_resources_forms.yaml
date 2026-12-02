@@ -12,84 +12,99 @@
 inputSchema:
   type: object
   properties:
-    title: exit_interview_form
+    title: Employee Exit Interview Form
     pages:
     - id: 1
-      name: introduction
-      label: Welcome to our Exit Interview Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: employee_name
       label: Employee Name
-      hint: null
+      hint: Your full name, so the HR team can match this to your personnel record.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: position_title
+      label: Position Title
+      hint: The title of the position you are leaving.
       type: text
       options: []
       required: true
     - id: 3
-      name: position_title
-      label: Position Title
-      hint: Please enter your current position title
+      name: department_name
+      label: Department
+      hint: The department you worked in.
       type: text
       options: []
       required: true
     - id: 4
-      name: department_name
-      label: Department Name
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: The name of your manager during your time here.
       type: text
       options: []
       required: true
     - id: 5
-      name: manager_name
-      label: Manager Name
-      hint: null
-      type: text
+      name: last_day_worked
+      label: Last Day Worked
+      hint: Your final day of employment.
+      type: date
       options: []
       required: true
     - id: 6
       name: reason_for_departure
-      label: Reason for Departure
-      hint: null
-      type: text
-      options: []
+      label: Main Reason for Leaving
+      hint: Tell us why you are leaving, for example a new opportunity, relocation, or other circumstances.
+      type: select_one
+      options:
+      - New job opportunity
+      - Relocation
+      - Compensation
+      - Career development
+      - Work-life balance
+      - Personal or family reasons
+      - Other
       required: true
     - id: 7
-      name: last_day_worked
-      label: Last Day Worked
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: comments
-      label: Comments
-      hint: null
+      name: reason_details
+      label: More About Your Reason
+      hint: Optional. Add detail to help us understand your situation better.
       type: text
       options: []
       required: false
+    - id: 8
+      name: job_satisfaction
+      label: Overall Job Satisfaction
+      hint: Rate how satisfied you were in your role, from 0 (not satisfied) to 5 (very satisfied).
+      type: number
+      options: []
+      required: true
     - id: 9
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: what_went_well
+      label: What Did the Company Do Well?
+      hint: Share what you valued most about working here.
       type: text
       options: []
       required: false
     - id: 10
-      name: next_steps
-      label: Next Steps
-      hint: null
+      name: what_to_improve
+      label: What Could the Company Improve?
+      hint: Suggest changes that would make this a better place to work.
       type: text
       options: []
       required: false
     - id: 11
-      name: exit_interview_form
-      label: Submit
-      hint: null
+      name: return_consideration
+      label: Would You Consider Returning?
+      hint: Let us know if you would consider returning to the company in the future.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
+      - Maybe
+      required: false
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like to share, in as much detail as you feel comfortable.
+      type: note
+      options: []
+      required: false

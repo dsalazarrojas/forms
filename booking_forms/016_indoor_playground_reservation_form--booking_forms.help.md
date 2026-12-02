@@ -1,34 +1,33 @@
-# indoor_playground_reservation_form - Help Guide
+# Indoor Playground Reservation Form
+
 ## Purpose
-This form is for booking a time slot for your child(ren) to play at our indoor playground.
 
-## How To Complete This Form
+This form reserves a timed session at an indoor playground — which date and hours you need, how many children are coming, and what area or package you are booking. It is used by parents and group organizers to request a play slot and by the facility team to manage capacity, staffing, and setup. Each submission represents one reservation request.
 
-To complete this form, please follow these steps:
+## How to Complete This Form
 
-1. Fill in the required information:
-   - **User**: Enter your name and contact details.
-   - **Start Date**: Select the date you'd like to book.
-   - **End Date**: Select the date you'd like the booking to end.
-   - **Start Time**: (Optional) Select the start time for the booking. If left blank, the system will default to the standard start time for the selected date.
-   - **End Time**: Select the end time for the booking.
-   - **Number of Children**: Choose the number of children you'd like to book.
-   - **Age Range**: Select the age range of the children you'd like to book.
-   - **Reservation Date**: This is the date we will use to confirm the booking.
-   - **Email**: Enter your email address.
-   - **Phone**: Enter your phone number.
-   - **Submit**: Select "Save" to complete the booking.
+1. Enter your name, email address, and phone number so the facility can confirm the booking.
+2. Select the reservation date, start time, and end time.
+3. Enter the number of children and select the age range that best fits your group.
+4. Choose the area or package you would like to reserve, if applicable, and add any special requests.
+5. Submit the form. The facility will confirm availability and any fees before the reservation is finalized.
 
-## Field-by-Field Explanation
+## Field-by-Field Guide
 
-*   **User** (`text`, required/optional): Enter your name and contact details.
-*   **Start Date** (`date`, required): Select the date you'd like to book.
-*   **End Date** (`date`, required): Select the date you'd like the booking to end.
-*   **Start Time** (`time`, optional): Select the start time for the booking.
-*   **End Time** (`time`, required): Select the end time for the booking.
-*   **Number of Children** (`number`, required): Choose the number of children you'd like to book.
-*   **Age Range** (`select_one`, required): Select the age range of the children you'd like to book.
-*   **Reservation Date** (`date`, required): This is the date we will use to confirm the booking.
-*   **Email** (`email`, required): Enter your email address.
-*   **Phone** (`text`, required): Enter your phone number.
-*   **Submit** (`select_multiple`, required): Select "Save" to complete the booking.
+- **Your Name** — Full name for the reservation. Required.
+- **Email Address** — For confirmation and updates. Required.
+- **Phone Number** — Best number to reach you on the day of the booking. Required.
+- **Reservation Date** — Date you would like to reserve the playground. Required.
+- **Start Time** — Time your session should begin. Required.
+- **End Time** — Time your session should end. Required.
+- **Number of Children** — Total number of children attending. Required for capacity planning.
+- **Age Range of Children** — 1 to 2 Years, 3 to 5 Years, or 6 to 12 Years. Required.
+- **Area or Package Requested** — Open play, private rental, birthday party package, or group visit. Optional.
+- **Special Requests** — Supervision needs, decorations, or other requests. Optional.
+
+## Before Publishing
+
+- **Treat submissions as requests, not confirmed bookings.** Confirm availability, publish your capacity and pricing, and explain your cancellation, supervision, and refund policy so customers know when a request becomes a guaranteed reservation.
+- **Align age ranges and capacity to your actual facility.** Replace the generic age brackets and package names with the areas, time slots, and party packages you actually offer, including maximum occupancy and adult-to-child supervision requirements.
+- **Clarify safety and liability rules.** Indoor playgrounds have choking hazards, supervision expectations, and cleaning protocols. Publish your facility rules and, if you use a liability waiver, collect it through a separate, properly reviewed acknowledgment — not as a checkbox on this scheduling form.
+- **Handle children's data minimally.** This form collects a headcount and age range, not individual children's names or identifying details. Keep it that way, and store contact data only as long as needed to fulfill the booking.

@@ -1,85 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: hospitality_knowledge_assessment
+    title: Hospitality Service Knowledge Assessment
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: respondent_name
+      label: Your Full Name
+      hint: Enter your name as it appears on your staff roster
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: staff_skills
-      label: Staff Skills
-      hint: null
+      name: role
+      label: Your Current Role
+      hint: Select the role that best describes your position
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Front Desk / Reception
+      - Housekeeping
+      - Food and Beverage Service
+      - Concierge / Guest Services
+      - Management / Supervision
+      - Other
+      required: true
     - id: 3
-      name: procedures
-      label: Procedures
-      hint: null
+      name: guest_welcome
+      label: Guest Welcome and Check-In Procedure
+      hint: Select the step that is required first when a guest arrives at the front desk
+      type: select_one
+      options:
+      - Greet warmly, confirm reservation details, and verify identity
+      - Direct the guest to their room without interaction
+      - Ask the guest to complete paperwork before any greeting
+      - Wait for the guest to initiate all conversation
+      required: true
+    - id: 4
+      name: complaint_handling
+      label: Handling a Guest Complaint
+      hint: Select the best first response when a guest reports a problem with their room
+      type: select_one
+      options:
+      - Listen empathetically, apologize, and offer a clear next step
+      - Explain why the problem is not the hotel's responsibility
+      - Ask the guest to return later when a manager is available
+      - Offer no response until the complaint is submitted in writing
+      required: true
+    - id: 5
+      name: hygiene_safety
+      label: Hygiene and Safety Standards
+      hint: Select all practices required in your property
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: training_needs
-      label: Training Needs
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: overall_experience
-      label: Overall Experience
-      hint: null
-      type: note
-      options: []
-      required: false
+      - Hand hygiene before and after guest contact and food handling
+      - Safe handling and storage of cleaning chemicals
+      - Reporting maintenance and safety hazards immediately
+      - Sharing guest personal information with other guests for convenience
+      required: true
     - id: 6
-      name: staff_procedures
-      label: Staff Procedures
-      hint: null
+      name: communication_standards
+      label: Communication Standards
+      hint: Select all behaviors that reflect professional guest communication
+      type: select_multiple
+      options:
+      - Use the guest's name and maintain courteous language
+      - Provide clear information about services and wait times
+      - Escalate issues you cannot resolve to a supervisor
+      - Ignore guest requests until they are repeated
+      required: true
+    - id: 7
+      name: upselling_knowledge
+      label: Knowledge of Services and Upselling
+      hint: Select the most appropriate way to inform guests about additional services
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Mention relevant services based on the guest's stated needs
+      - Promote every available service regardless of relevance
+      - Avoid mentioning any services to prevent bothering the guest
+      - Only discuss services after the guest complains
+      required: true
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      name: training_needs
+      label: Areas Where You Would Like More Training
+      hint: Select all areas where additional training would help you
+      type: select_multiple
+      options:
+      - Guest communication and complaint resolution
+      - Property systems (reservations, POS, housekeeping app)
+      - Food safety and alcohol service
+      - Cultural awareness and accessibility
+      - No additional training needed at this time
       required: false
     - id: 9
-      name: submission_date
-      label: Submission Date
-      hint: null
+      name: scenario_response
+      label: 'Scenario: A Guest Requests an Early Check-In When No Room Is Ready'
+      hint: Select the best response
+      type: select_one
+      options:
+      - Explain the situation, offer luggage storage, and provide a realistic time estimate
+      - Tell the guest nothing can be done
+      - Promise a room in five minutes regardless of availability
+      - Ask the guest to wait outside without updates
+      required: true
+    - id: 10
+      name: feedback_comments
+      label: Additional Feedback or Comments
+      hint: Share any feedback about the assessment or topics you found challenging
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date you completed this assessment
       type: date
       options: []
-      required: false
-    - id: 10
-      name: submission_time
-      label: Submission Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true

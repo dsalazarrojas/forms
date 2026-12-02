@@ -1,82 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: first-data-event-photography-contract
+    title: First Data Event Photography Contract
     pages:
     - id: 1
       name: event_details
       label: Event Details
-      hint: null
+      hint: Describe the event being photographed and what the shoot is expected to cover.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: photographer_info
-      label: Photographer Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: date_event
-      label: Date Event
-      hint: null
+      name: event_date
+      label: Event Date
+      hint: Enter the date of the event or shoot.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: time_event
-      label: Time Event
-      hint: null
+      required: true
+    - id: 3
+      name: event_time
+      label: Event Time
+      hint: Enter the start time of the event or shoot.
       type: time
       options: []
-      required: false
-    - id: 5
-      name: client_info
-      label: Client Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 4
       name: event_location
       label: Event Location
-      hint: null
+      hint: Enter the venue or address where the photography will take place.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: photographer_info
+      label: Photographer Info
+      hint: Enter the photographer's name and contact details so the client knows who is providing the service.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: client_name
+      label: Client Name
+      hint: Enter the full name of the client booking the photography services.
+      type: text
+      options: []
+      required: true
     - id: 7
       name: client_contact
       label: Client Contact
-      hint: null
+      hint: Enter a phone number or other contact details for the client.
       type: text
       options: []
       required: false
     - id: 8
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: client_email
       label: Client Email
-      hint: null
+      hint: Enter the client's email address for sending photos and the final invoice.
       type: email
       options: []
       required: false
-    - id: 10
-      name: event_notes
-      label: Event Notes
-      hint: null
-      type: note
+    - id: 9
+      name: package_fee
+      label: Package and Fee
+      hint: Describe the agreed package, hours of coverage, deliverables, and the total fee the client has agreed to pay.
+      type: text
       options: []
+      required: true
+    - id: 10
+      name: usage_rights
+      label: Usage Rights
+      hint: Select every way the photos may be used that the client and photographer have agreed to.
+      type: select_multiple
+      options:
+      - Client may use photos for personal or business use
+      - Photographer may use photos in portfolio
+      - Photographer may promote photos on social media
+      - No third-party licensing without consent
+      - Print and album reproduction included
       required: false
     - id: 11
-      name: signature
-      label: Signature
-      hint: null
+      name: event_notes
+      label: Event Notes
+      hint: Add any special instructions, shot lists, or scheduling notes for the photographer.
       type: note
       options: []
       required: false
+    - id: 12
+      name: signature
+      label: Client Signature
+      hint: Enter the client's full name to confirm they have read and agree to this contract, and keep the signed copy on file.
+      type: note
+      options: []
+      required: true

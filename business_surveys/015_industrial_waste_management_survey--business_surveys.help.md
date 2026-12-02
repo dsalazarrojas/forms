@@ -1,21 +1,33 @@
-# industrial_waste_management_survey - Help Guide
+# Industrial Waste Management Survey - Help Guide
+
 ## Purpose
-This form is for collecting data about an organization's industrial waste management practices and policies.
+This survey captures how an industrial facility currently manages its waste: which waste streams it generates, whether a written policy exists, what challenges staff face, and who owns the process operationally. It is completed by an operations manager, facilities lead, or EHS coordinator — one response per site. Results give management a baseline for prioritizing disposal contracts, training, and policy work.
 
 ## How To Complete This Form
 
-1. **Introduction**: This page is a note field and will not have any input fields to fill out. It is meant to be read and acknowledged by the user.
-2. **Company Information**: This is a text field where you should enter your company's name and other relevant details.
-3. **Waste Management Policies**: This is a select-one field with three options: "Yes", "No", or "N/A". Please select "Yes" if your company has a formal waste management policy, "No" if you do not have a policy, and "N/A" if your company does not have a policy or procedure in place.
-4. **Management Challenges**: This is a select-multiple field with three options: "Waste management is a top priority", "Waste management is a low priority", or "N/A". Please select all priorities that apply.
-5. **Satisfaction Score**: This is a numeric field where you should enter a score between 1 and 10, with 1 being the lowest satisfaction score and 10 being the highest. This represents how satisfied you are with your current waste management policies.
-6. **Operations Manager**: This is an email field where you should enter the name and email address of the operations manager responsible for your company's waste management practices.
-7. **Facilities Manager**: This is a select-one field with three options: "Yes", "No", or "N/A". Please select "Yes" if your facilities manager is responsible for waste management, "No" if they are not, and "N/A" if you do not have a facilities manager.
-8. **EHS Manager**: This is a select-one field with three options: "Yes", "No", or "N/A". Please select "Yes" if your EHS manager is responsible for waste management, "No" if they are not, and "N/A" if you do not have an EHS manager.
-9. **Other Contacts**: This is a text field where you can enter any other contacts that may be relevant to your company's waste management practices.
-10. **Comments**: This is a text field for any additional comments or information you may want to provide about your company's waste management practices.
+1. Enter your company name and select every waste stream your facility actually handles.
+2. State whether you have a formal written waste policy, informal practices only, or nothing documented.
+3. Select the challenges that apply — choose as many as needed, or leave blank if none do.
+4. Score your satisfaction with current waste handling from 1 (very dissatisfied) to 10 (very satisfied).
+5. Provide the operations manager's email and indicate whether facilities or EHS managers oversee disposal and compliance.
+6. List any other people involved in waste decisions and add comments, then submit.
 
-## Tips
-* Please fill out this form accurately and honestly.
-* If you are unsure about any of the questions or fields, please select "N/A".
-* This form is for your organization's information only and will not be shared publicly.
+## Field-by-Field Explanation
+
+* **Company Name**: Identifies the responding organization.
+* **Waste Streams Handled**: Required multi-select of everything from general solid waste to hazardous chemicals — be honest here, since the rest of the analysis depends on it.
+* **Written Waste Policy Status**: Whether waste rules exist as a formal document or just as habits.
+* **Biggest Waste Management Challenges**: Optional multi-select covering cost, handling, contamination, paperwork, vendors, and training pain points.
+* **Satisfaction Score (1-10)**: A single number rating of how well the current program works.
+* **Operations Manager Email**: Contact for the person accountable for waste operations; used for follow-up questions only.
+* **Facilities Manager Oversees Waste Disposal?**: Clarifies whether the facilities role exists and owns disposal.
+* **EHS Manager Oversees Waste Compliance?**: Clarifies whether compliance sits with a dedicated EHS role.
+* **Other Relevant Contacts**: Anyone else with decision-making power over waste.
+* **Comments**: Free-text space for context the checkboxes cannot capture.
+
+## Before publishing
+
+- This survey records self-reported practices only; completing it does not demonstrate compliance with any environmental regulation or permit condition.
+- For hazardous or regulated waste streams, decisions must still go through licensed carriers and applicable local, state, and federal requirements.
+- If a site reports hazardous chemicals among its streams, prioritize a follow-up review rather than treating the survey as an assessment.
+- Keep completed surveys with your environmental records so year-over-year changes in streams, challenges, and ownership can be tracked.

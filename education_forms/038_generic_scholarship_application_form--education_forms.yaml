@@ -1,97 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: generic_scholarship_application_form
+    title: High School Scholarship Application
     pages:
     - id: 1
       name: student_name
-      label: student_name
-      hint: null
+      label: Student Full Name
+      hint: The applying student's name as it appears on school records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Student Email Address
+      hint: We send application updates and decisions to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: student_address
-      label: student_address
-      hint: null
+      label: Home Address
+      hint: The student's permanent home address, including city and postal code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Used to confirm eligibility for age-limited awards.
       type: date
       options: []
       required: false
     - id: 5
       name: student_phone
-      label: student_phone
-      hint: null
+      label: Student Phone Number
+      hint: Optional. Include the area code.
       type: text
       options: []
       required: false
     - id: 6
       name: student_gender
-      label: student_gender
-      hint: null
+      label: Gender
+      hint: Optional. Some donor-funded awards use this for reporting only.
       type: select_one
       options:
-      - Male
       - Female
+      - Male
+      - Non-binary
+      - Prefer not to say
       required: false
     - id: 7
       name: guardian_name
-      label: guardian_name
-      hint: null
+      label: Parent or Guardian Full Name
+      hint: The primary parent or guardian we should contact about this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: guardian_phone
-      label: guardian_phone
-      hint: null
+      label: Parent or Guardian Phone
+      hint: Daytime phone number for the primary parent or guardian.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: scholarship_type
-      label: scholarship_type
-      hint: null
+      label: Scholarship Type
+      hint: Merit awards recognise academic achievement; need-based awards consider family financial circumstances.
       type: select_one
       options:
       - Merit
-      - Need
-      required: false
+      - Need-based
+      - Merit and need-based
+      required: true
     - id: 10
       name: school_attended
-      label: school_attended
-      hint: null
+      label: Current School
+      hint: The high school you are enrolled in now, including city.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: grade_level
-      label: grade_level
-      hint: null
+      label: Grade Level
+      hint: Your grade for the current academic year.
       type: select_one
       options:
       - 9th
       - 10th
       - 11th
       - 12th
-      required: false
+      required: true
     - id: 12
       name: student_status
-      label: student_status
-      hint: null
+      label: Enrollment Status
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Full-time
@@ -100,50 +103,70 @@ inputSchema:
       required: false
     - id: 13
       name: scholarship_amount
-      label: scholarship_amount
-      hint: null
+      label: Amount Requested
+      hint: Optional. The dollar amount you are requesting, if the award lets you specify one.
       type: number
       options: []
       required: false
     - id: 14
       name: student_gpa
-      label: student_gpa
-      hint: null
+      label: Current GPA
+      hint: On a 4.0 scale. Leave blank if your school does not use a GPA.
       type: number
       options: []
       required: false
     - id: 15
       name: parent_name
-      label: parent_name
-      hint: null
+      label: Second Parent or Guardian Name
+      hint: Optional, if another parent or guardian should also be listed.
       type: text
       options: []
       required: false
     - id: 16
       name: parent_phone
-      label: parent_phone
-      hint: null
+      label: Second Parent or Guardian Phone
+      hint: Optional.
       type: text
       options: []
       required: false
     - id: 17
       name: parent_email
-      label: parent_email
-      hint: null
+      label: Parent or Guardian Email
+      hint: For the primary parent or guardian named above.
       type: email
       options: []
       required: false
     - id: 18
       name: parent_relation
-      label: parent_relation
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Relationship to Student
+      hint: How the primary parent or guardian is related to you.
+      type: select_one
+      options:
+      - Mother
+      - Father
+      - Stepparent
+      - Grandparent
+      - Legal guardian
+      - Other
+      required: true
     - id: 19
-      name: student_address2
-      label: student_address2
-      hint: null
+      name: referral_source
+      label: How Did You Hear About This Scholarship?
+      hint: Optional. For example, school counsellor, website, or a teacher.
       type: text
       options: []
       required: false
+    - id: 20
+      name: personal_statement
+      label: Personal Statement
+      hint: In roughly 250 words, describe your goals, achievements, and why you need this scholarship.
+      type: text
+      options: []
+      required: true
+    - id: 21
+      name: applicant_signature
+      label: Applicant Typed Signature
+      hint: Typing your full name here certifies that everything in this application is accurate to the best of your knowledge.
+      type: text
+      options: []
+      required: true

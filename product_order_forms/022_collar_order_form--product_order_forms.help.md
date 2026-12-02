@@ -1,71 +1,53 @@
 # Collar Order Form - Help Guide
+
 ## Purpose
-This form is designed to help customers order custom-made collars with various options such as collar type, fabric, and shipping information.
+
+The Collar Order Form lets customers order custom-made dress-shirt collars and complete dress shirts with their choice of collar style, size, fabric, pattern, and finishing details. It is used by individual customers buying directly from the tailor or shop, and by whoever manages the order on the customer's behalf. The form collects shipping and contact details, collar and shirt specifications, optional monogram and gift-wrapping choices, a required delivery date, and the payment method so the order can be confirmed and produced.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Enter your **Customer Full Name** in the **Customer Full Name** field.
-2. Enter your **Email Address** in the **Email Address** field. This is your contact email.
-3. Enter your **Phone Number** in the **Phone Number** field.
-4. Enter your **Shipping Address** in the **Shipping Address** field.
-5. Enter your **City** in the **City** field.
-6. Enter your **State or Province** in the **State or Province** field.
-7. Enter your **ZIP or Postal Code** in the **ZIP or Postal Code** field.
-8. Select your **Country** from the dropdown menu.
-9. Select your **Collar Type** from the dropdown menu.
-10. Enter your **Collar Size** in inches or cm in the **Collar Size** field.
-11. Select your **Shirt Size** from the dropdown menu.
-12. Select your **Sleeve Length** from the dropdown menu.
-13. Select your **Fabric Type** from the dropdown menu.
-14. Select your **Fabric Pattern** from the dropdown menu.
-15. Enter your **Color** preference in the **Color** field.
-16. Enter the **Quantity** of collars you would like to order.
-17. If you have a **Monogram or Embroidery**, enter it in the **Monogram or Embroidery** field.
-18. If you have any **Special Instructions**, enter them in the **Special Instructions** field.
-19. Select **Yes Please Wrap** if you would like the order to be gift wrapped.
-20. If you would like to include a **Gift Message**, enter it in the **Gift Message** field.
-21. Enter your **Required Delivery Date** in the format DD/MM/YYYY.
-22. Select your **Shipping Method** from the dropdown menu.
-23. Select your **Payment Method** from the dropdown menu.
-24. If you have a **Promo Code**, enter it in the **Promo Code** field.
-25. Select **Yes I Accept** to agree to the **Terms and Conditions**.
+1. Enter your contact and shipping details (name, email, phone, and delivery address).
+2. Choose your collar type and size, then the shirt size, sleeve length, fabric, pattern, and color.
+3. Enter the quantity you are ordering.
+4. Add optional details: monogram or embroidery, special instructions, and gift wrapping or a gift message.
+5. Set your required delivery date and choose a shipping method.
+6. Choose a payment method, enter any promo code, and accept the terms and conditions.
 
 ## Field-by-Field Explanation
 
-* **Customer Full Name**: Enter your first and last name.
-* **Email Address**: Enter your contact email.
-* **Phone Number**: Enter your contact phone number.
-* **Shipping Address**: Enter your complete street address.
-* **City**: Enter your city name.
-* **State or Province**: Enter your state or province name.
-* **ZIP or Postal Code**: Enter your postal code.
-* **Country**: Select your country of residence.
-* **Collar Type**: Select the style of collar you would like to order.
-* **Collar Size**: Enter your neck size in inches or cm.
-* **Shirt Size**: Select your overall shirt size.
-* **Sleeve Length**: Select your desired sleeve length.
-* **Fabric Type**: Select your preferred material for the collar.
-* **Fabric Pattern**: Select your preferred pattern for the fabric.
-* **Color**: Enter your preferred color.
-* **Quantity**: Enter the number of collars you would like to order.
-* **Monogram or Embroidery**: If desired, enter your monogram or embroidery details.
-* **Special Instructions**: If you have any custom requests, enter them here.
-* **Gift Wrapping**: Select if you would like the order to be gift wrapped.
-* **Gift Message**: If you would like to include a message, enter it here.
-* **Required Delivery Date**: Enter the date you need the order to be delivered.
-* **Shipping Method**: Select your desired shipping speed.
-* **Payment Method**: Select how you would like to pay for the order.
-* **Promo Code**: If you have a promo code, enter it here.
-* **Terms and Conditions**: Select **Yes I Accept** to agree to the terms.
-* **Card Number**, **Card Expiry**, **Card CVV**, **Cardholder Name**, **Thread Color for Monogram**: These fields are only required if you select **Credit Card** as your payment method.
-* **Special Instructions**: Enter any custom requests or details for your order.
-* **Monogram Position**: Select where you would like the monogram to be placed.
-* **Thread Color for Monogram**: Select your desired thread color for the monogram.
-* **Shipping Method**: Select your desired shipping speed.
-* **Promo Code**: Enter any promo code you have.
-* **Cardholder Name**: Enter the name to be displayed on the card.
-* **Terms Accepted**: Select **Yes I Accept** to agree to the terms.
-* **Gift Message**: Enter the message to be included with the gift.
-* **Required Delivery Date**: Enter the date you need the order delivered.
-* **Delivery Method**: Select your desired shipping speed.
+* **Customer Full Name** (required): Enter your first and last name.
+* **Email Address** (required): Enter your contact email for order confirmations and updates.
+* **Phone Number** (required): Enter your contact phone number.
+* **Shipping Address** (required): Enter the complete street address for delivery.
+* **City** (required): Enter your city.
+* **State or Province** (required): Enter your state or province.
+* **ZIP or Postal Code** (required): Enter your postal code.
+* **Country** (required): Select your country of residence.
+* **Collar Type** (required): Select the style of collar you want (for example, Point, Spread, or Button-Down).
+* **Collar Size** (required): Enter your neck size in inches or centimeters.
+* **Shirt Size** (required): Select your overall shirt size.
+* **Sleeve Length** (required): Select your desired sleeve length.
+* **Fabric Type** (required): Select your preferred material.
+* **Fabric Pattern** (required): Select your preferred pattern.
+* **Color** (required): Enter the primary color you want.
+* **Quantity** (required): Enter the number of collars you are ordering.
+* **Monogram or Embroidery** (optional): If you want custom stitching, enter the text here.
+* **Monogram Position** (optional): Select where the monogram should be placed, or No Monogram.
+* **Thread Color for Monogram** (optional): Enter the embroidery thread color, if applicable.
+* **Special Instructions** (optional): Add any custom requests or notes for your order.
+* **Gift Wrapping** (required): Select whether this order is a gift.
+* **Gift Message** (optional): Enter a message to include with the gift.
+* **Required Delivery Date** (required): Enter the date you need the order delivered.
+* **Shipping Method** (required): Select your desired delivery speed.
+* **Payment Method** (required): Select how you will pay.
+* **Card Number, Expiry Date, CVV, Cardholder Name** (optional): Only relevant if you are paying by credit or debit card. These fields stay optional on this form.
+* **Promo Code** (optional): Enter any promo code you have.
+* **Terms and Conditions** (required): Select Yes, I Accept to agree to the terms.
+
+## Before Publishing
+
+- The card detail fields (number, expiry, CVV) are plain text fields on this form. Collecting card data this way is not PCI-compliant by itself — route payments through a PCI-compliant processor or hosted checkout and remove these fields rather than storing card numbers.
+- This form has no conditional logic, so the card fields are always optional even when Payment Method is a card. Decide whether that works for your workflow or move card collection to your payment processor.
+- Confirm the collar style, shirt size, fabric, pattern, and shipping option lists match the products and carriers you actually offer; remove anything you don't sell or ship.
+- Custom and embroidered orders rarely ship overnight — consider validating the Required Delivery Date against your production lead time.
+- Review your terms and privacy policy so it covers the monogram text, contact details, and delivery address collected here.

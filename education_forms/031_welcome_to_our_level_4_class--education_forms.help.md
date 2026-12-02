@@ -1,33 +1,31 @@
-# welcome_to_our_level_4_class - Help Guide
+# Welcome to Our Level 4 Class Information Form - Help Guide
 ## Purpose
-This form is designed to gather information about the students in your Level 4 class, which will be used to better understand their abilities, needs, and circumstances. Completing this form accurately and thoroughly will help us tailor our support and resources to meet their requirements.
+This form helps the school gather general information about a Level 4 class so staff can tailor support and resources. The classroom teacher uses it to report on class size and composition, community feel, student activities, and technology access. The form collects the teacher's name, class details, observations about community and activities, an overview of student device access and comfort, and whether any students need learning accommodations.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
+Please fill out the form following these steps:
 
-1. Answer each question with the best information you can provide about your students.
-2. For multiple-choice questions, select the answer that best reflects your knowledge or circumstances.
-3. For text fields, provide a concise and clear response.
-4. Make sure to check the "required" fields as they are essential for our records.
+1. Enter your name in the "Teacher Name" field.
+2. (Optional) Share basic class details such as size and student mix in the "Class Details" field.
+3. (Optional) Describe the sense of community in the "Sense of Community" field.
+4. (Optional) Select the activities your students take part in the "Student Activities" field.
+5. Estimate device access in the "Device Access" field.
+6. Rate overall comfort with technology in the "Student Comfort With Technology" field.
+7. Indicate whether any students need support in the "Students With Support Needs" field.
+8. (Optional) Describe any accommodations needed in the "Support Needs Details" field. Do not include medical diagnoses.
+9. (Optional) Add anything else in the "Additional Notes" field, then submit.
 
 ## Field-by-Field Explanation
 
-* **class_info (1)** (text, optional): This field is for additional information about your class, such as its size, demographics, or unique characteristics.
-* **students_using_canva (2)** (select one, optional): Please select "True" if you use Canva to manage student accounts. Select "False" otherwise.
-* **ctc_link_logins (3)** (text, optional): Provide any login information you might have for the CTC (Computer Terminal Cluster).
-* **sense_of_community (4)** (text, optional): Share any observations about the sense of community within your class.
-* **student_activity (5)** (select multiple, optional): If applicable, check the activities your students are involved in, such as sports, clubs, or volunteer work.
-* **student_phone_computer_skills (6)** (select multiple, optional): If applicable, check the computer and phone skills your students possess, such as proficiency in a programming language or operating systems.
-* **other_info (7)** (select multiple, optional): If applicable, check any other special information about your students.
-* **students_with_covid (8)** (select multiple, optional): If applicable, check which students might have COVID-19 or be at risk.
-* **students_with_other_needs (9)** (select multiple, optional): If applicable, check any students who need special accommodations or support, such as English language learners or students with disabilities.
-* **ctc_link_login_info (10)** (text, optional): Provide any additional information about CTC link logins.
-* **students_other_needs_info (11)** (text, optional): Share any additional information about students' needs.
-* **other (12)** (text, optional): For any other information that doesn't fit in the above categories.
-* **other_info_2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13** (text, optional): These fields are for any additional information about your class or students that doesn't fit in the previous categories.
+* **Teacher Name** (`teacher_name`, text, required): The teacher completing the form.
+* **Class Details** (`class_details`, note, optional): Class size and composition.
+* **Sense of Community** (`sense_of_community`, note, optional): How connected the students feel.
+* **Student Activities** (`student_activities`, select_multiple, optional): Sports, clubs, volunteer work, and more.
+* **Device Access** (`student_technology_access`, select_one, required): How many students have regular device access.
+* **Student Comfort With Technology** (`student_technology_comfort`, select_one, required): Overall technology comfort level.
+* **Students With Support Needs** (`students_with_support_needs`, select_one, required): Whether any students need accommodations.
+* **Support Needs Details** (`support_needs_details`, note, optional): How the school can help, without medical diagnoses.
+* **Additional Notes** (`additional_notes`, note, optional): Anything else the school should know.
 
-## Tips
-- Be as specific as possible when answering each question.
-- Avoid leaving unnecessary fields blank.
-- If you're unsure about the answer to a question, please use the "Maybe" or "False" option.
-- For text fields, use clear and concise language.
+## Before Publishing
+Before you share this form, keep it focused on general class and technology information rather than private student health details; do not collect which specific students have health conditions, and phrase support questions in terms of learning accommodations instead of medical diagnoses. Do not ask teachers to share or submit student or staff login credentials through the form, and point them to your secure credential process instead. Review how accommodations and any identified needs are stored and shared, since this touches student support data.

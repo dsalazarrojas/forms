@@ -1,142 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: customer_onboarding_checklist_form
+    title: Customer Onboarding Checklist
     pages:
     - id: 1
-      name: new_client_info
-      label: New Client Info
-      hint: null
+      name: client_name
+      label: Client Full Name
+      hint: Primary contact full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: account_details
-      label: account_details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Legal business name if applicable
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: tax_info
-      label: tax_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: financial_info
-      label: financial_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contact_preferences
-      label: contact_preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: payment_info
-      label: payment_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: tax_id_number
-      label: tax_id_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: email
-      hint: null
+      name: client_email
+      label: Client Email
+      hint: Primary email for onboarding communication
       type: email
       options: []
-      required: false
-    - id: 11
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
+      required: true
+    - id: 4
+      name: client_phone
+      label: Client Phone
+      hint: Best phone number for onboarding calls
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: account_type
+      label: Account Type
+      hint: Select the type of account being created
+      type: select_one
+      options:
+      - Individual
+      - Small Business
+      - Enterprise
+      - Nonprofit
+      required: true
+    - id: 6
+      name: services_selected
+      label: Services Selected
+      hint: Check all services the client is enrolling in
+      type: select_multiple
+      options:
+      - Consulting
+      - Account Setup
+      - Training and Enablement
+      - Ongoing Support
+      - Custom Integration
+      required: true
+    - id: 7
+      name: onboarding_manager
+      label: Onboarding Manager
+      hint: Staff member assigned to this client
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: kickoff_date
+      label: Kickoff Date
+      hint: Scheduled date of the onboarding kickoff meeting
       type: date
       options: []
       required: false
+    - id: 9
+      name: checklist_items
+      label: Onboarding Checklist
+      hint: Check each item as it is completed
+      type: select_multiple
+      options:
+      - Welcome packet sent
+      - Account created in system
+      - Credentials shared securely
+      - Kickoff meeting held
+      - Training scheduled
+      - First invoice sent
+      required: false
+    - id: 10
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How the client prefers to be contacted
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Video Call
+      required: true
+    - id: 11
+      name: billing_address
+      label: Billing Address
+      hint: Address for invoices if different from service address
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: additional_notes
+      label: Additional Notes
+      hint: Any special requirements or context for onboarding
+      type: text
       options: []
       required: false
     - id: 13
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: select_one_tax_id_number
-      label: select_one_tax_id_number
-      hint: null
+      name: onboarding_status
+      label: Onboarding Status
+      hint: Current stage of the onboarding
       type: select_one
       options:
-      - tax id number
-      - address
-      - phone number
-      - email
-      - date of birth
-      - time
-      required: false
-    - id: 15
-      name: select_multiple_tax_id_number
-      label: select_multiple_tax_id_number
-      hint: null
-      type: select_multiple
-      options:
-      - tax id number
-      - address
-      - phone number
-      - email
-      - date of birth
-      - time
-      required: false
-    - id: 16
-      name: select_one_contact_preferences
-      label: select_one_contact_preferences
-      hint: null
-      type: select_one
-      options:
-      - phone number
-      - email
-      - address
-      required: false
-    - id: 17
-      name: select_multiple_contact_preferences
-      label: select_multiple_contact_preferences
-      hint: null
-      type: select_multiple
-      options:
-      - phone number
-      - email
-      - address
-      required: false
+      - Not Started
+      - In Progress
+      - Awaiting Client
+      - Completed
+      required: true

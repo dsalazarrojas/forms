@@ -1,110 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: postPresentationSurvey
+    title: Post Presentation Feedback Survey
     pages:
     - id: 1
-      name: title
-      label: post_presentation_survey
-      hint: null
+      name: presentation_title
+      label: Presentation Title
+      hint: Enter the title of the presentation you attended.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: title
-      label: presentation_feedback
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: title
-      label: presenter_name
-      hint: null
+      name: presenter_name
+      label: Presenter Name
+      hint: Enter the name of the person who gave the presentation.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: title
-      label: presentation_date
-      hint: null
+      required: true
+    - id: 3
+      name: presentation_date
+      label: Presentation Date
+      hint: Select the date the presentation was given.
       type: date
+      options: []
+      required: true
+    - id: 4
+      name: attendee_name
+      label: Your Name (Optional)
+      hint: Enter your name if you are comfortable being identified. You can leave this blank to submit anonymously.
+      type: text
       options: []
       required: false
     - id: 5
-      name: title
-      label: presentation_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: title
-      label: rating
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 7
-      name: title
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: title
-      label: email
-      hint: null
+      name: attendee_email
+      label: Your Email Address
+      hint: Provide your email if you would like to receive a follow-up about the presentation. Leave blank to stay anonymous.
       type: email
       options: []
       required: false
+    - id: 6
+      name: overall_rating
+      label: Overall Rating
+      hint: Choose the rating that best reflects your overall impression of the presentation.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 7
+      name: content_quality_rating
+      label: Content Quality
+      hint: Rate how useful and accurate the information presented was.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 8
+      name: delivery_rating
+      label: Presentation Delivery
+      hint: Rate the presenter's delivery, including clarity, pacing, and engagement.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 9
-      name: title
-      label: phone
-      hint: null
+      name: material_clarity
+      label: Clear and Easy to Follow
+      hint: Select Yes if the presentation was clear and easy to follow, or No if it was confusing or hard to understand.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: most_useful_aspect
+      label: What Was Most Useful?
+      hint: Share the part of the presentation you found most useful or valuable.
       type: text
       options: []
       required: false
-    - id: 10
-      name: title
-      label: rating
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
     - id: 11
-      name: title
-      label: comments
-      hint: null
-      type: note
+      name: improvement_suggestion
+      label: What Could Be Improved?
+      hint: Suggest anything that would have made the presentation better.
+      type: text
       options: []
       required: false
     - id: 12
-      name: title
-      label: rating
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other feedback you would like the presenter or organizers to know.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: title
-      label: comments
-      hint: null
-      type: note
-      options: []
+      name: recommend_likelihood
+      label: Would You Attend Again?
+      hint: Tell us whether you would attend another presentation like this one.
+      type: select_one
+      options:
+      - Definitely yes
+      - Probably yes
+      - Maybe
+      - 'No'
       required: false

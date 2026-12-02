@@ -1,69 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: esports_caster_practice_booking_form
+    title: Esports Caster Practice Booking Form
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: caster_name
+      label: Your Name
+      hint: Enter your full name or caster handle as you want it on the booking.
       type: text
       options: []
       required: true
     - id: 2
-      name: game_preferences
-      label: Game Preferences
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We will send session details and call link here.
+      type: email
       options: []
       required: true
     - id: 3
-      name: experience_level
-      label: Experience Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
+      name: discord_handle
+      label: Discord or Voice Chat Handle
+      hint: e.g., your Discord username — used for session comms.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: practice_time
-      label: Practice Time
-      hint: null
+      name: game_title
+      label: Game Title
+      hint: Select the game you want to practice casting.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - League of Legends
+      - Valorant
+      - Dota 2
+      - Counter-Strike 2
+      - Overwatch 2
+      - Rocket League
+      - Other
+      required: true
     - id: 5
-      name: preferred_time
-      label: Preferred Time
-      hint: null
+      name: caster_role
+      label: Caster Role Focus
+      hint: Which role do you want to practice?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Play-by-Play
+      - Color / Analyst
+      - Both / Duo Casting
+      - Observer Coordination
+      required: true
     - id: 6
-      name: game_type
-      label: Game Type
-      hint: null
-      type: select_multiple
+      name: experience_level
+      label: Experience Level
+      hint: Honest self-assessment helps us match the right coach.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Beginner (under 6 months)
+      - Intermediate (6-24 months)
+      - Advanced (2+ years)
+      - Professional
+      required: true
     - id: 7
-      name: practice_sessions
-      label: Sessions
-      hint: null
-      type: number
+      name: preferred_date
+      label: Preferred Date
+      hint: First-choice date for your practice session.
+      type: date
       options: []
       required: true
     - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: preferred_time
+      label: Preferred Time
+      hint: Start time in your local time zone.
+      type: time
+      options: []
+      required: true
+    - id: 9
+      name: time_zone
+      label: Time Zone
+      hint: Select your time zone so we can confirm accurately.
+      type: select_one
+      options:
+      - UTC
+      - US Eastern
+      - US Central
+      - US Pacific
+      - Europe / London
+      - Europe / Central
+      - Asia / Pacific
+      required: true
+    - id: 10
+      name: session_type
+      label: Session Type
+      hint: How do you want to practice?
+      type: select_one
+      options:
+      - Live Game Review (VOD)
+      - Live Scrim Cast
+      - Solo Drill with Feedback
+      - Duo Cast with Partner
+      required: true
+    - id: 11
+      name: number_of_sessions
+      label: Number of Sessions Requested
+      hint: How many sessions are you booking now?
+      type: number
+      options: []
+      required: false
+    - id: 12
+      name: goals
+      label: Goals for This Practice
+      hint: e.g., pacing, vocabulary, hype control, game knowledge.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the coach should know (language, accessibility needs).
+      type: text
       options: []
       required: false

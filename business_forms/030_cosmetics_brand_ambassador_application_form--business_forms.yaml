@@ -1,84 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: cosmetics_brand_ambassador_application_form
+    title: Cosmetics Brand Ambassador Application Form
     pages:
     - id: 1
-      name: contact_details
+      name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email where we can contact you about your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
-      type: text
+      label: Phone Number
+      hint: Enter your phone number.
+      type: phone
       options: []
       required: false
     - id: 5
-      name: address
-      label: Address
-      hint: null
+      name: city
+      label: City and State
+      hint: Enter the city and state where you are based.
       type: text
       options: []
       required: false
     - id: 6
-      name: experience
-      label: Work Experience
-      hint: null
+      name: age_group
+      label: Age Range
+      hint: Select your age range.
       type: select_one
       options:
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45 and over
+      required: false
+    - id: 7
+      name: social_platforms
+      label: Social Media Platforms You Use
+      hint: Select all platforms where you actively post content.
+      type: select_multiple
+      options:
+      - Instagram
+      - TikTok
+      - YouTube
+      - Facebook
+      - Twitter / X
+      - Pinterest
+      required: false
+    - id: 8
+      name: social_handle
+      label: Main Social Media Handle
+      hint: Enter the username you use for beauty content (for example, @yourname).
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: follower_count
+      label: Approximate Follower Count
+      hint: Enter the total number of followers across your main platforms.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: content_focus
+      label: What Kind of Beauty Content Do You Create?
+      hint: Describe the type of content you make, such as tutorials, reviews, or skincare routines.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: experience
+      label: Experience with Brand Partnerships
+      hint: Select how much experience you have working with brands.
+      type: select_one
+      options:
+      - None yet
       - 0-2 years
       - 3-5 years
       - More than 5 years
       required: false
-    - id: 7
-      name: brand
-      label: Brands Represented
-      hint: null
-      type: select_multiple
-      options:
-      - Brand 1
-      - Brand 2
-      - Brand 3
-      required: false
-    - id: 8
-      name: bio
-      label: Bio
-      hint: null
-      type: note
+    - id: 12
+      name: brands_represented
+      label: Brands You Have Represented
+      hint: List any beauty or lifestyle brands you have worked with, or enter "None".
+      type: text
       options: []
       required: false
-    - id: 9
-      name: photo
-      label: Photo
-      hint: null
-      type: time
+    - id: 13
+      name: why_you
+      label: Why Do You Want to Represent Our Brand?
+      hint: Tell us why you are a good fit for this brand and what you would bring to it.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: portfolio_link
+      label: Portfolio or Content Link
+      hint: Paste a link to your portfolio, profile, or a reel of your content.
+      type: text
       options: []
       required: false
-    - id: 10
-      name: uploaded_files
-      label: Uploaded Files
-      hint: null
-      type: select_multiple
+    - id: 15
+      name: agree_terms
+      label: I Confirm My Application Details Are Accurate
+      hint: Confirm that the information and links you provided are accurate.
+      type: select_one
       options:
-      - File 1
-      - File 2
-      - File 3
-      required: false
+      - 'Yes, I confirm'
+      - 'No'
+      required: true

@@ -1,190 +1,146 @@
 inputSchema:
   type: object
   properties:
-    title: press_release_writing_checklist
+    title: Press Release Writing Checklist
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: headline
-      label: Headline
-      hint: null
+      name: submitter_name
+      label: Submitter Name
+      hint: Full name of the person submitting this press release request
       type: text
       options: []
       required: true
+    - id: 2
+      name: submitter_email
+      label: Submitter Email
+      hint: Email where editorial follow-up will be sent
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: summary
-      label: Summary
-      hint: null
+      name: submitter_phone
+      label: Contact Phone
+      hint: Phone number for urgent editorial questions
       type: text
       options: []
       required: false
     - id: 4
-      name: dateline
-      label: Date
-      hint: null
-      type: date
+      name: press_contact_name
+      label: Media Contact Name
+      hint: Name to list as the public media contact on the release
+      type: text
       options: []
       required: true
     - id: 5
-      name: author_info
-      label: Author Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: image_info
-      label: Image Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: image
-      label: Image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: press_contacts
-      label: Press Contacts
-      hint: null
+      name: press_contact_role
+      label: Media Contact Role
+      hint: Select the role of the listed media contact
       type: select_one
       options:
       - Public Relations Department
       - Marketing Manager
       - Press Officer
+      - External Communications Agency
+      - Other — Specify in Notes
       required: true
-    - id: 10
-      name: email_address
-      label: Email Address
-      hint: null
+    - id: 6
+      name: press_contact_email
+      label: Media Contact Email
+      hint: Public email to include in the press release distribution
       type: email
       options: []
       required: true
+    - id: 7
+      name: headline
+      label: Press Release Headline
+      hint: Concise, factual headline for the release — avoid marketing superlatives
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: summary
+      label: Summary or Deck
+      hint: One to two sentences summarizing the news for editors and readers
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: release_type
+      label: Press Release Type
+      hint: Category that best describes this announcement
+      type: select_one
+      options:
+      - Company News
+      - Product Launch
+      - Event Announcement
+      - Financial Update
+      - Partnership or Acquisition
+      required: true
+    - id: 10
+      name: target_category
+      label: Target Distribution Category
+      hint: Editorial section or audience for this release
+      type: select_one
+      options:
+      - Business
+      - Industry News
+      - Community
+      - Technology
+      - Sports or Lifestyle
+      required: true
     - id: 11
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: location
+      label: Dateline Location
+      hint: City and state or country for the dateline of the release
       type: text
       options: []
       required: true
     - id: 12
-      name: file_upload
-      label: File Upload
-      hint: null
+      name: body_text
+      label: Press Release Body
+      hint: Full text of the release in standard press release format
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: file_name
-      label: File Name
-      hint: null
+      name: keywords
+      label: Keywords
+      hint: Relevant keywords for search and distribution, separated by commas
       type: text
       options: []
       required: false
     - id: 14
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Business
-      - News
-      - Sports
-      required: true
-    - id: 15
-      name: keywords
-      label: Keywords
-      hint: null
+      name: supporting_files
+      label: Supporting Files or Image Description
+      hint: Brief description of any images or documents to accompany the release
       type: text
       options: []
       required: false
+    - id: 15
+      name: desired_publish_date
+      label: Desired Publish Date
+      hint: Date you would like the release to go out
+      type: date
+      options: []
+      required: true
     - id: 16
-      name: press_release
-      label: Press Release
-      hint: null
+      name: embargo_details
+      label: Embargo or Timing Notes
+      hint: Embargo instructions or timing constraints, including time zone — leave blank if none
       type: text
       options: []
       required: false
     - id: 17
-      name: description
-      label: Description
-      hint: null
+      name: approver_name
+      label: Approved By
+      hint: Name of the person who has approved this release for distribution
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: deadline
-      label: Deadline
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 19
-      name: published_date
-      label: Published Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: published_time
-      label: Published Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 21
-      name: press_release_type
-      label: Press Release Type
-      hint: null
-      type: select_one
-      options:
-      - Company Press Release
-      - Product Release
-      - Event Release
-      - Financial Release
-      required: true
-    - id: 22
-      name: published_by
-      label: Published By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: published_to
-      label: Published To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: published_at
-      label: Published At
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: additional_info
-      label: Additional Info
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other instructions for the editorial or PR team
       type: text
       options: []
       required: false

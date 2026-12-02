@@ -1,36 +1,57 @@
-</thinking>
-
-# cultural_folk_dance_tournament_entry_form - Help Guide
+# Cultural Folk Dance Tournament Entry Form - Help Guide
 
 ## Purpose
-The cultural_folk_dance_tournament_entry_form is a form used to collect information and multimedia content related to a dance team's entry for a cultural folk dance tournament. This form is used to gather essential data about the team, including their entry details, and to upload supporting media files such as dance videos and images.
 
-## How To Complete This Form
+This form is for dance teams registering to compete in a cultural folk dance tournament. Teams use it to submit their group's information, describe the routine they'll perform, and provide the video and media the organizers and judges need to review. The form collects contact details, the dance category and tradition, routine logistics, and links to supporting video, photo, or audio files.
+
+## How to Complete This Form
 
 To complete this form, follow these steps:
 
-1. Ensure you have all necessary information and multimedia content required for the team's entry.
-2. Fill in the "Team Data" section with the required information about the team.
-3. In the "Entry Data" section, provide a brief description of the team's dance routine.
-4. Upload a dance file, if required, to support the team's entry.
-5. If applicable, upload a dance video to showcase the team's performance.
-6. Add an entry image, if required, to accompany the team's dance routine.
-7. If applicable, add an entry audio file to support the team's entry.
-8. In the "Entry Other Media" section, choose the types of media you have uploaded (video, image, or audio) and confirm.
+1.  Have your team details and a link to your performance video ready before you start.
+2.  Enter the team name, the captain's contact information, and the number of dancers.
+3.  Select the age category that applies and describe the routine, including its tradition and length.
+4.  Provide a link to your performance video and note any other media you're submitting.
+5.  Review your entry and submit.
 
 ## Field-by-Field Explanation
 
-- **Team Data** (`form_data`, text, required: false): Fill in this field with the team's name, members' names, and any other relevant details about the team.
-- **Entry Data** (`entry_data`, text, required: false): Briefly describe the dance routine that the team will be performing.
-- **Upload Dance File** (`upload_dance_file`, text, required: false): Upload a file that provides additional information about the team's dance routine, such as a score sheet or other relevant documents.
-- **Upload Dance Video** (`upload_dance_video`, text, required: false): Upload a video that showcases the team's dance performance, if available.
-- **Entry Image** (`entry_image`, text, required: false): Add an image that accompanies the team's dance routine, if required.
-- **Entry Audio** (`entry_audio`, text, required: false): Upload an audio file that supports the team's entry, if applicable.
-- **Entry Other Media** (`entry_other_media`, select_multiple, required: false): Choose the type of media you have uploaded (video, image, or audio).
-- **Entry Other Media** (`entry_other_media`, text, required: false): Confirm the type of media you have uploaded, as chosen in the previous field.
+*   **Team Name** (text, required)
+    *   Enter the name of the dance team exactly as it should appear in the tournament program.
+*   **Team Captain's Name** (text, required)
+    *   Provide the name of the main contact who will receive updates about the entry.
+*   **Contact Email** (email, required)
+    *   We'll send entry confirmation and schedule details to this address.
+*   **Contact Phone (Optional)** (text, optional)
+    *   Add a phone number only if organizers may need to reach you on the day of the event.
+*   **Number of Dancers** (number, required)
+    *   Enter how many dancers will perform in this routine.
+*   **Age Category** (select one, required)
+    *   Choose the category that fits your team. Confirm the age ranges match the official tournament rules.
+*   **Dance Tradition or Style** (text, optional)
+    *   Tell us which folk or cultural tradition the routine is based on, such as a specific regional dance.
+*   **Routine Description** (text, required)
+    *   Briefly describe the routine, including the music and any special props or costumes.
+*   **Performance Length (Minutes)** (number, required)
+    *   Enter how long the routine lasts so organizers can build the schedule.
+*   **Performance Video Link** (text, required)
+    *   Paste a link to a video of the routine, such as on YouTube or Google Drive, so judges can review it.
+*   **Costume and Prop Notes** (text, optional)
+    *   Describe costumes, props, or staging needs so organizers can plan the stage and schedule.
+*   **Media You're Submitting** (select multiple, optional)
+    *   Select which types of media are included with this entry, such as a video link, photo, or audio track.
+*   **Additional Notes** (text, optional)
+    *   Add anything else organizers should know about your entry.
 
 ## Tips
 
-* Ensure that you have uploaded the correct types of media for the team's entry.
-* Review the form carefully before submitting to ensure all required fields are filled in accurately.
-* If you are unsure about any field, refer to the tournament's rules and regulations or seek guidance from the organizers.
+*   Check the tournament rules for your category's age ranges and time limits before filling in the matching fields.
+*   Make sure your video link is public or shared with the organizers before submitting, or judges won't be able to view it.
+*   Double-check the captain's email address, since entry confirmation is sent there.
+
+## Before publishing
+
+*   Confirm the age categories, performance time limits, and media requirements match the official tournament rules before going live, and update the options and hints if they differ.
+*   Decide whether a video link is mandatory for judging or whether live auditions are used, and mark the field required or optional accordingly.
+*   If teams are expected to submit large files, confirm the video-link approach (YouTube, Google Drive, or similar) is acceptable to organizers and say so in the hint.
+*   If the tournament involves performers under 18, check your rules for collecting minors' personal details and team contact information.

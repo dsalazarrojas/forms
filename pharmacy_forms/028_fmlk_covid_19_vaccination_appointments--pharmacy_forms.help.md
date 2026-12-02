@@ -1,44 +1,28 @@
-# fmlk_covid_19_vaccination_appointments_pharmacy_forms - Help Guide
+# COVID-19 Vaccination Appointment Form - Help Guide
 ## Purpose
-This form is used to record and schedule COVID-19 vaccination appointments in a pharmacy setting.
+This form lets people book a COVID-19 vaccination appointment at the pharmacy. It collects the person's name, contact details, date of birth (to confirm eligibility), and preferred appointment date and time, along with optional details such as vaccine preference, dose number, health card information, and any allergies or health notes they want the pharmacy to know. The pharmacy uses the answers to schedule the appointment and to prepare for the on-site visit.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Ensure you have reviewed the form's purpose and understand its relevance to your role.
-2. Fill in the patient's first name, last name, email, and phone number in the corresponding fields.
-3. Provide the appointment date and time for the patient's scheduled vaccination.
-4. Select the type of vaccine to be administered from the options provided.
-5. Indicate the appointment status, which can be scheduled, confirmed, completed, or in progress.
-6. Add any relevant patient notes, such as medical history or allergies.
-7. Provide the provider's first name, last name, email, and phone number.
-8. Add any appointment notes, such as vaccination site or administration instructions.
+1. Enter your first name, last name, email, and phone number so the pharmacy can identify you and confirm the appointment.
+2. Enter your date of birth and choose your preferred appointment date and time.
+3. Optionally state a vaccine preference, which dose you are booking, and any health card or insurance information.
+4. Optional: note any allergies or health conditions, choose whether you want appointment reminders, and add any other notes, then submit.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, text, optional): Enter the patient's first name.
-* **Last Name** (`last_name`, text, optional): Enter the patient's last name.
-* **Email** (`email`, email, optional): Enter the patient's email address.
-* **Phone Number** (`phone_number`, text, optional): Enter the patient's phone number.
-* **Appointment Date** (`appointment_date`, date, optional): Enter the date of the scheduled vaccination appointment.
-* **Appointment Time** (`appointment_time`, time, optional): Enter the time of the scheduled vaccination appointment.
-* **Vaccine Type** (`vaccine_type`, select_one, optional): Select the type of vaccine to be administered (e.g., Pfizer, Moderna, AstraZeneca).
-* **Appointment Status** (`appointment_status`, select_multiple, optional): Select the status of the appointment (e.g., scheduled, confirmed, completed, in progress).
-* **Patient Notes** (`patient_notes`, note, optional): Add any relevant notes about the patient's medical history or allergies.
-* **Provider First Name** (`provider_first_name`, text, optional): Enter the provider's first name.
-* **Provider Last Name** (`provider_last_name`, text, optional): Enter the provider's last name.
-* **Provider Email** (`provider_email`, email, optional): Enter the provider's email address.
-* **Provider Phone Number** (`provider_phone_number`, text, optional): Enter the provider's phone number.
-* **Patient First Name** (`patient_first_name`, text, optional): Enter the patient's first name.
-* **Last Name** (`patient_last_name`, text, optional): Enter the patient's last name.
-* **Address 1** (`patient_address1`, text, optional): Enter the patient's address.
-* **Address 2** (`patient_address2`, text, optional): Enter the patient's address 2 (e.g., apartment number).
-* **City** (`city`, text, optional): Enter the patient's city.
-* **State** (`state`, text, optional): Enter the patient's state.
-* **Zip** (`zip`, text, optional): Enter the patient's zip code.
-* **Patient Date** (`patient_date`, date, optional): Enter the date of the patient's birth or any other relevant medical date.
-* **Patient Phone** (`patient_phone`, text, optional): Enter the patient's phone number.
-* **Patient Notes** (`patient_notes`, note, optional): Add any notes about the patient's medical history or allergies.
-* **Appointment Notes** (`appointment_notes`, note, optional): Add any appointment-specific notes.
-* **Next Appointment Status** (`next_appointment_status`, select_multiple, optional): Select the status of the next appointment (e.g., scheduled, confirmed, completed, in progress).
+* **First Name**: \* (required) — Enter your legal first name as shown on your ID.
+* **Last Name**: \* (required) — Enter your legal last name as shown on your ID.
+* **Email**: \* (required) — Enter an email where appointment details and reminders can be sent.
+* **Phone Number**: \* (required) — Enter a phone number where the pharmacy can reach you about the appointment.
+* **Date of Birth**: \* (required) — Enter your date of birth so the pharmacy can confirm vaccine eligibility.
+* **Appointment Date**: \* (required) — Choose the date you would like for your vaccination appointment.
+* **Appointment Time**: \* (required) — Choose the time that works best for you.
+* **Vaccine Preference**: (optional) — Choose a preference if you have one; the pharmacy will confirm availability.
+* **Which Dose Is This?**: (optional) — Choose the dose you are booking, or "Not sure".
+* **Health Card or Insurance Info**: (optional) — Provide health card or insurance details if the pharmacy needs them for booking.
+* **Allergies or Health Notes**: (optional) — Tell the pharmacy about any allergies or health conditions they should be aware of. This is not a substitute for the on-site screening.
+* **May We Send You Appointment Reminders?**: (optional) — Choose whether the pharmacy may contact you by text or email with reminders.
+* **Additional Notes**: (optional) — Add anything else the pharmacy should know about your appointment.
+
+## Before Publishing
+Before publishing this form, confirm the appointment workflow: who receives submissions, how patients are confirmed, and what happens if a requested time is unavailable. Vaccination involves medical screening, eligibility rules, and record-keeping that change over time — this form schedules an appointment but does **not** confirm eligibility, provide medical advice, or satisfy any reporting or consent requirements; the actual eligibility screening, clinical assessment, and documentation must happen at the pharmacy. Protect the personal and health information collected here (including date of birth, health card details, and health notes) with appropriate access controls and a clear retention policy. Make sure the vaccine and dose options match what the pharmacy actually offers, and keep this form's claims consistent with current guidance rather than stating guarantees about vaccine availability or effectiveness.

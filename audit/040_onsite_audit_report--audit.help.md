@@ -1,36 +1,35 @@
-</thinking>
-
-# onsite_audit_report - Help Guide
+# Onsite Audit Report Form
 
 ## Purpose
-The onsite_audit_report form is a document used to capture information about on-site audits conducted by auditors. This form helps ensure that all necessary details are recorded accurately and consistently, making it easier to track and review the audit process.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form documents the results of an in-person audit at a client site. It is used by auditors to record when and where the audit occurred, who was audited, the scope and objectives, overall status, key findings, required corrective actions, and sign-off. Clients and internal quality teams use the submitted report to track follow-up and verify that findings are addressed.
 
-1. Fill in the required fields with the relevant information.
-2. Provide details about the on-site audit, including the date and status of the audit.
-3. Add any additional notes or comments about the audit.
-4. Enter the auditor's contact information, including their email and phone number.
-5. If applicable, add the client's contact information and the auditor's comments.
+## How to Complete This Form
+
+1. Enter the audit title, date, location, client organization, and lead auditor details.
+2. Describe the scope and objectives, select the overall audit status, and summarize key findings and any corrective actions.
+3. Add auditor comments, enter the client representative present, provide an electronic acknowledgment if required, and set the report date before submitting.
 
 ## Field-by-Field Explanation
 
-* **onsite_audit**: <code>onsite_audit</code> (text, required): Enter the details about the on-site audit, such as the location and purpose of the audit.
-* **audit_date**: <code>audit_date</code> (date, required): Select the date when the on-site audit took place.
-* **audit_status**: <code>audit_status</code> (text, optional): Provide an update on the status of the audit, if available.
-* **audit_notes**: <code>audit_notes</code> (text, optional): Add any additional notes or comments about the audit.
-* **onsite_auditor**: <code>onsite_auditor</code> (text, optional): Enter the contact information of the onsite auditor, including their name, email, and phone number.
-* **client**: <code>client</code> (text, optional): Enter the contact information of the client, including their name and phone number.
-* **audit_location**: <code>audit_location</code> (text, optional): Enter the location where the on-site audit took place.
-* **auditor_comments**: <code>auditor_comments</code> (text, optional): Provide a summary of the auditor's comments and findings about the audit.
-* **client_signature**: <code>client_signature</code> (note, optional): If the client needs to sign the report, this field can be used to record their signature.
-* **auditor_email**: <code>auditor_email</code> (email, optional): Enter the email address of the onsite auditor.
-* **auditor_phone**: <code>auditor_phone</code> (text, optional): Enter the phone number of the onsite auditor.
-* **auditor_address**: <code>auditor_address</code> (text, optional): Enter the address of the onsite auditor.
-* **onsite_auditor_comments**: <code>onsite_auditor_comments</code> (text, optional): Enter the comments and findings of the onsite auditor.
-* **onsite_auditor_email**: <code>onsite_auditor_email</code> (email, optional): Enter the email address of the onsite auditor.
-* **onsite_auditor_phone**: <code>onsite_auditor_phone</code> (text, optional): Enter the phone number of the onsite auditor.
+- **Audit Title** (text, required): Short title identifying the audit.
+- **Audit Date** (date, required): Date the onsite audit was conducted.
+- **Audit Location** (text, required): Facility name or address.
+- **Client or Audited Organization** (text, required): Organization being audited.
+- **Lead Auditor Name** (text, required): Full name of the lead auditor.
+- **Auditor Email** (email, optional): Work email for follow-up.
+- **Auditor Phone** (text, optional): Phone number for follow-up.
+- **Audit Scope and Objectives** (text, required): What was audited and why.
+- **Overall Audit Status** (select_one, required): Compliant, compliant with minor findings, non-compliant, or follow-up required.
+- **Key Findings Summary** (text, required): Main observations.
+- **Corrective Actions Required** (text, optional): Required actions and owners, or "None."
+- **Auditor Comments and Recommendations** (text, optional): Additional recommendations or next steps.
+- **Client Representative Name** (text, required): Client contact present during the audit.
+- **Client Representative Signature** (text, optional): Typed full name as electronic acknowledgment.
+- **Report Date** (date, required): Date the report was finalized.
 
-## Tips
-Make sure to fill in all required fields accurately and thoroughly, and use the optional fields to provide additional context and details about the on-site audit.
+## Before publishing
+
+- **Not a certification:** This form records observations from a single site visit; it does not imply ISO, regulatory, or accreditation certification. Do not add language suggesting compliance is certified by submitting the form. If your program issues formal certificates, handle that in a separate controlled workflow.
+- **Evidence and access:** Tailor the scope and status options to your audit program, require photo or document evidence outside the form if needed, and confirm that findings and corrective actions are stored with appropriate access controls.
+- **Legal and retention review:** Have your quality or compliance lead confirm that retention periods, client notification obligations, and any required disclaimers for your industry are met in the published description. Your published copy should clarify who reviews the report and the timeline for follow-up.

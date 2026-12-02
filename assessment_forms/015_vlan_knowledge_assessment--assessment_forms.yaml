@@ -1,132 +1,110 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: vlan_knowledge_assessment
+    title: VLAN Knowledge Assessment
     pages:
     - id: 1
-      name: configuration_questions
-      label: Configuration questions
-      hint: null
-      type: select_one
-      options:
-      - What is the main purpose of VLAN configuration?
-      - What is the difference between a VLAN and a LAN?
-      - What are the benefits of using VLANs?
+      name: participant_name
+      label: Participant Name
+      hint: Enter the name of the person completing the assessment.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: network_topology
-      label: Network topology
-      hint: null
-      type: text
+      name: participant_email
+      label: Participant Email
+      hint: Used to send results and match this attempt to your account.
+      type: email
       options: []
       required: true
     - id: 3
-      name: vlan_setup
-      label: VLAN setup
-      hint: null
+      name: vlan_purpose
+      label: What is the primary purpose of a VLAN?
+      hint: Choose the single best answer about why VLANs are used in a network.
       type: select_one
       options:
-      - How do you set up a new VLAN in your network?
-      - What are the common VLAN setup mistakes to avoid?
-      - How do you configure VLAN trunking?
+      - Segment a network into isolated broadcast domains
+      - Connect two separate physical sites
+      - Provide power over Ethernet to devices
+      - Encrypt traffic between switches
       required: true
     - id: 4
-      name: assessment_results
-      label: Assessment results
-      hint: null
-      type: select_multiple
-      options:
-      - Pass
-      - Fail
-      required: true
-    - id: 5
-      name: network_issues
-      label: Network issues
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: additional_comments
-      label: Additional comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: readiness
-      label: Readiness
-      hint: null
+      name: vlan_lan_difference
+      label: How is a VLAN different from a LAN?
+      hint: Pick the statement that correctly contrasts the two terms.
       type: select_one
       options:
-      - Very ready
-      - Somewhat ready
-      - Not ready
+      - A VLAN groups devices logically regardless of physical location
+      - A LAN can only exist across multiple sites
+      - A VLAN cannot carry tagged traffic
+      - A LAN requires routing to work at all
+      required: true
+    - id: 5
+      name: vlan_benefits
+      label: Which of these is a benefit of using VLANs?
+      hint: Select the correct single answer about VLAN advantages.
+      type: select_one
+      options:
+      - Reduces broadcast domains and improves traffic isolation
+      - Increases the maximum cable length of a link
+      - Eliminates the need for a switch
+      - Removes the need for IP addressing
+      required: true
+    - id: 6
+      name: vlan_trunking
+      label: What is the purpose of VLAN trunking?
+      hint: Identify the correct definition of trunking.
+      type: select_one
+      options:
+      - Carrying traffic for multiple VLANs over a single link
+      - Assigning one VLAN to a single port
+      - Blocking all broadcast traffic on a segment
+      - Connecting a VLAN to the internet
+      required: true
+    - id: 7
+      name: vlan_tagging
+      label: Which protocol is used to tag frames as belonging to a VLAN?
+      hint: Choose the protocol name used for 802.1Q tagging.
+      type: select_one
+      options:
+      - IEEE 802.1Q
+      - IEEE 802.11g
+      - RFC 1918
+      - DHCP BOOTP
       required: true
     - id: 8
-      name: network_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: vlan_default_management
+      label: Which VLAN is normally the default management VLAN on many switches?
+      hint: Select the most common default management network.
+      type: select_one
+      options:
+      - VLAN 1
+      - VLAN 100
+      - VLAN 4096
+      - VLAN 50
+      required: true
     - id: 9
-      name: vlan_knowledge_comments
-      label: VLAN comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: config_confidence
+      label: How comfortable are you configuring VLANs end to end?
+      hint: Rate your hands-on confidence with switch and trunk configuration.
+      type: select_one
+      options:
+      - Very comfortable
+      - Somewhat comfortable
+      - Need guidance
+      - Not started
+      required: true
     - id: 10
-      name: config_comments
-      label: Config Comments
-      hint: null
+      name: assessment_notes
+      label: Assessment Notes
+      hint: Optional - share context about your networking experience or where you got stuck.
       type: text
       options: []
       required: false
     - id: 11
-      name: vlan_setup_comments
-      label: VLAN setup comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: network_topo_comments
-      label: Network topology comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: additional_comments_2
-      label: Additional comments 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: readiness_comments
-      label: Readiness comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: knowledge_questions
-      label: Knowledge questions
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional - anything else you want the trainer to know.
       type: text
       options: []
       required: false

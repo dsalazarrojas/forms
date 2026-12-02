@@ -1,39 +1,27 @@
-# seminar_rsvp - Help Guide
+# Seminar RSVP Form - Help Guide
+
 ## Purpose
-The seminar RSVP form is used to collect information from attendees about their seminar attendance status, contact details, and any comments or additional information they may want to provide.
+This form collects RSVPs for an upcoming seminar so organizers can confirm attendance, plan seating and catering, and send event updates. Invitees use it to indicate whether they will attend, how many guests they will bring, and any dietary or accessibility needs.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-* Select the seminar details from the first field. If you cannot find your seminar, please contact the event organizer.
-* In the "Attendance Status" field, select one of the provided options (Option 1, Option 2, Option 3).
-* In the "Number of Attendance" field, enter the number of people attending the seminar.
-* In the "Contact Info" field, enter your name, address, and any other relevant contact information.
-* In the "Comments" field, enter any comments or questions you may have.
-* In the "Email" field, enter your email address.
-* In the "Phone" field, enter your phone number.
-* In the "Comments (Email)" field, enter any additional comments or questions you may have that you'd like to receive an email response to.
+1. Select the seminar you are responding to and indicate whether you will attend.
+2. Enter the total number of guests including yourself and provide your name and email.
+3. Add your phone number if you want last-minute notifications, and share any dietary, accessibility, or other comments.
 
 ## Field-by-Field Explanation
+* **Seminar Name** (`seminar_name`, select_one, required): Which seminar the RSVP is for.
+* **Will You Attend?** (`attendance_status`, select_one, required): Yes, I Will Attend / No, I Cannot Attend / Maybe / Tentative.
+* **Number of Guests** (`guest_count`, number, required): Total attendees including yourself; 0 if not attending.
+* **Your Name** (`attendee_name`, text, required): Name for the RSVP list.
+* **Email Address** (`email`, email, required): For confirmation and updates.
+* **Phone Number** (`phone`, text, optional): For last-minute notifications.
+* **Dietary or Accessibility Needs** (`dietary_or_accessibility`, text, optional): Needs the organizer should prepare for.
+* **Additional Comments** (`comments`, text, optional): Questions or topics you hope are covered.
 
-* **Seminar Details**:
-	+ Enter the name of the seminar you are attending.
-* **Attendance Status**:
-	+ Select one of the provided options (Option 1, Option 2, Option 3) to indicate your attendance status.
-* **Number of Attendance**:
-	+ Enter the number of people attending the seminar with you.
-* **Contact Info**:
-	+ Enter your name, address, and any other relevant contact information.
-* **Comments**:
-	+ Enter any comments or questions you may have.
-* **Email**:
-	+ Enter your email address.
-* **Phone**:
-	+ Enter your phone number.
-* **Comments (Email)**:
-	+ Enter any additional comments or questions you may have that you'd like to receive an email response to.
- 
 ## Tips
+* Submit one RSVP per person or household and update it if your plans change so the organizer has an accurate headcount.
+* Check your email for the confirmation message and any venue or schedule updates.
 
-* Make sure to enter your email address correctly to receive any follow-up communication from the event organizer.
-* If you have any issues with completing the form, please contact the event organizer for assistance.
+## Before Publishing
+* **Confirm event details before distributing the form.** Ensure the seminar name, date, time, venue, and capacity limits listed alongside the form are current so respondents are not confirming for an outdated event.
+* **State the RSVP deadline and what happens after it.** Explain whether late RSVPs are accepted, whether attendance is first-come first-served, and how you will use phone and email (event updates only, not marketing) with a link to your privacy notice.

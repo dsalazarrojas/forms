@@ -15,111 +15,120 @@ inputSchema:
     title: Molecules And Compounds Survey
     pages:
     - id: 1
-      name: education_surveys_page
-      label: molecules_and_compounds_survey
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: student_level
+      label: What is your current level of chemistry study?
+      hint: Choose the option that best matches where you are in your chemistry education.
+      type: select_one
+      options:
+      - Middle school
+      - High school
+      - Undergraduate
+      - Graduate
+      - Self-taught / other
+      required: true
     - id: 2
       name: understanding_molecules
-      label: understanding_of_molecules
-      hint: null
+      label: How confident are you in your understanding of molecules?
+      hint: Rate your confidence from very confident to not confident.
       type: select_one
       options:
-      - molecules
-      - compounds
-      required: false
+      - Very confident
+      - Confident
+      - Somewhat confident
+      - Not confident
+      required: true
     - id: 3
       name: understanding_compounds
-      label: understanding_of_compounds
-      hint: null
+      label: How confident are you in your understanding of compounds?
+      hint: Rate your confidence in distinguishing compounds from elements and mixtures.
       type: select_one
       options:
-      - molecules
-      - compounds
-      required: false
+      - Very confident
+      - Confident
+      - Somewhat confident
+      - Not confident
+      required: true
     - id: 4
-      name: molecules_and_compounds_survey
-      label: survey_question_1
-      hint: null
+      name: molecule_definition
+      label: In your own words, what is a molecule?
+      hint: Write a definition in one or two sentences, using an example if it helps.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: molecules_and_compounds_survey
-      label: survey_question_2
-      hint: null
+      name: molecule_vs_compound
+      label: What is the difference between a molecule and a compound?
+      hint: Explain the distinction, for example whether a molecule must contain different elements.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: molecules_and_compounds_survey
-      label: survey_question_3
-      hint: null
+      name: compound_properties
+      label: What properties make a substance a good example of a compound?
+      hint: Think about characteristics such as fixed composition and unique chemical formula.
       type: text
       options: []
       required: false
     - id: 7
-      name: molecules_and_compounds_survey
-      label: survey_question_4
-      hint: null
+      name: dual_nature_example
+      label: Give an example of a substance that can be described as both a molecule and a compound.
+      hint: Choose a substance such as water (H2O) and explain why it fits both labels.
       type: text
       options: []
       required: false
     - id: 8
-      name: molecules_and_compounds_survey
-      label: survey_question_5
-      hint: null
+      name: formula_and_properties
+      label: How is a compound's molecular formula related to its properties?
+      hint: Consider how the kinds and numbers of atoms influence behavior.
       type: text
       options: []
       required: false
     - id: 9
-      name: molecules_and_compounds_survey
-      label: survey_question_6
-      hint: null
+      name: atoms_and_properties
+      label: How does the number of atoms in a molecule affect its properties?
+      hint: Think about examples such as small molecules versus large polymers.
       type: text
       options: []
       required: false
     - id: 10
-      name: molecules_and_compounds_survey
-      label: survey_question_7
-      hint: null
+      name: relevant_compounds
+      label: Which types of compounds do you think matter most in everyday chemistry?
+      hint: Mention classes such as salts, acids, water, or organic compounds.
       type: text
       options: []
       required: false
     - id: 11
-      name: molecules_and_compounds_survey
-      label: survey_question_8
-      hint: null
+      name: reactivity_factors
+      label: Which properties of a molecule most affect how reactive it is?
+      hint: Consider factors such as bond type, size, and stability.
       type: text
       options: []
       required: false
     - id: 12
-      name: molecules_and_compounds_survey
-      label: survey_question_9
-      hint: null
+      name: environment_effect
+      label: How do you think a molecule's environment affects its properties?
+      hint: Think about temperature, pressure, or the presence of other substances.
       type: text
       options: []
       required: false
     - id: 13
-      name: molecules_and_compounds_survey
-      label: survey_question_10
-      hint: null
+      name: real_world_scenario
+      label: Describe a real situation where the molecule-versus-compound difference matters.
+      hint: Give an example from medicine, materials, or daily products.
       type: text
       options: []
       required: false
     - id: 14
-      name: molecules_and_compounds_survey
-      label: survey_question_11
-      hint: null
+      name: extra_questions
+      label: What additional question about molecules or compounds should this survey ask?
+      hint: Suggest a question you feel is missing from this survey.
       type: text
       options: []
       required: false
     - id: 15
-      name: molecules_and_compounds_survey
-      label: survey_question_12
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Add any other thoughts or feedback about the survey.
       type: text
       options: []
       required: false

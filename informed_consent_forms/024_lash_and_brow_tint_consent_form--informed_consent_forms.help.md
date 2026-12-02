@@ -1,35 +1,40 @@
-# lash_and_brow_tint_consent_form - Help Guide
+# Lash and Brow Tint Consent Form - Help Guide
 ## Purpose
-This form is used to obtain informed consent for lash and brow tints. It is designed to be completed by medical professionals to ensure that patients understand the potential risks and benefits of the procedure.
+This form records a client's informed consent before a lash or brow tinting appointment. The client completes it so the salon knows about any conditions, allergies, or medications that could affect the procedure, and to confirm they understand the risks and agree to the tint. It collects the client's contact details, the procedure requested, relevant health information, and a typed signature confirming consent.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+To complete this form, follow these steps:
 
-* Review the form carefully to ensure you understand the questions and what is being asked.
-* Answer each question truthfully and to the best of your ability.
-* Sign and date the form to confirm that you have read and understood the information provided.
-* Attach a copy of the signed form to the patient's file.
+1. Enter your full name in the "Client Name" field.
+2. Enter your date of birth (optional) and your contact details.
+3. Choose the tinting service you are booking in the "Procedure Requested" dropdown menu.
+4. List any eye or skin conditions, allergies, or medications in the relevant fields (optional).
+5. Choose the option that applies to you in the "Pregnancy Status" field (optional).
+6. Confirm in the "Patch Test Completed" dropdown whether a patch test was done at least 24 hours before this appointment.
+7. Choose your decision in the "Consent Confirmation" dropdown menu.
+8. Type your full name in the "Full Name as Signature" field to confirm your consent.
+9. Add the technician name, appointment date, and any notes, then submit the form.
 
 ## Field-by-Field Explanation
-- **Goals** (`Goals`, `text`, required): Please select the primary reason for your visit to the clinic.
-- **Medical Conditions** (`Medical Conditions`, `text`, required): List any medical conditions you have that may affect your visit.
-- **Allergies** (`Allergies`, `select multiple`, required): Check any allergies you have.
-- **Medications** (`Medications`, `text`, required): List any medications you are currently taking.
-- **Consent 1** (`Consent 1`, `select one`, required): Check "Yes" if you understand the risks and benefits of the procedure.
-- **Consent 2** (`Consent 2`, `select one`, required): Check "Yes" if you are willing to proceed with the procedure.
-- **Consent 3** (`Consent 3`, `select one`, required): Check "Yes" if you understand the potential risks and complications of the procedure.
-- **Consent 4** (`Consent 4`, `select one`, required): Check "Yes" if you are willing to take on the risks of the procedure.
-- **Consent 5** (`Consent 5`, `select one`, required): Check "Yes" if you understand the potential effects on your eyes.
-- **Consent 6** (`Consent 6`, `select one`, required): Check "Yes" if you are willing to have your eyes treated.
-- **Consent 7** (`Consent 7`, `select one`, required): Check "Yes" if you understand the potential impact on your eyesight.
-- **Consent 8** (`Consent 8`, `select one`, required): Check "Yes" if you are willing to have your eyesight affected.
-- **Consent 9** (`Consent 9`, `select one`, required): Check "Yes" if you understand the potential risks and complications of the procedure.
-- **Consent 10** (`Consent 10`, `select one`, required): Check "Yes" if you are willing to proceed with the procedure.
-- **Consent 11** (`Consent 11`, `select one`, required): Check "Yes" if you understand the potential effects on your face.
-- **Consent 12** (`Consent 12`, `select one`, required): Check "Yes" if you are willing to have your face treated.
-- **Consent 13** (`Consent 13`, `select one`, required): Check "Yes" if you understand the potential impact on your skin.
-- **Consent 14** (`Consent 14`, `select one`, required): Check "Yes" if you are willing to have your skin affected.
-- **Consent 15** (`Consent 15`, `select one`, required): Check "Yes" if you understand the potential risks and complications of the procedure.
-- **Goals** (`Goals`, `text`, required): Please select the primary reason for your visit to the clinic.
 
-Note: The "Goals" field appears twice in the form, but this is likely a duplicate field.
+* **Client Name** (text, required): Enter your full name.
+* **Date of Birth** (date, optional): Enter your date of birth so the salon can match you to your records.
+* **Email** (email, optional): Enter the email address where your salon can send appointment details.
+* **Phone Number** (text, required): Enter a phone number where the salon can reach you.
+* **Procedure Requested** (select_one, required): Choose the tinting service you are booking.
+* **Eye or Skin Conditions** (note, optional): List any eye conditions, skin conditions, or recent surgery near your eyes that the technician should know about.
+* **Allergies** (note, optional): List any known allergies, especially to dyes, latex, or cosmetics.
+* **Medications** (note, optional): List any medications that could affect your skin's sensitivity.
+* **Pregnancy Status** (select_one, optional): Choose the option that applies to you, if you wish to share it.
+* **Patch Test Completed** (select_one, required): Confirm whether a patch test was completed at least 24 hours before this appointment.
+* **Consent Confirmation** (select_one, required): Confirm that you have read the tint information, understand the risks, and consent to the procedure.
+* **Full Name as Signature** (text, required): Type your full name to confirm that you are giving this consent.
+* **Technician Name** (text, optional): Enter the name of the technician performing the tint, if known.
+* **Appointment Date** (date, optional): Enter the date of your tinting appointment.
+* **Additional Notes** (note, optional): Add anything else you would like the technician to know.
+
+## Before Publishing
+* This form records consent for a cosmetic procedure and must not be presented as medical advice or as a guarantee that the tint is safe for any particular client. Tinting involves dye applied near the eyes, so follow your salon's own safety procedures and local licensing requirements.
+* Keep the "Patch Test Completed" question required and perform patch tests at least 24 hours before the appointment; this template does not remove your responsibility to follow allergy-testing practices.
+* Review the form with your salon owner or legal contact to confirm it matches your liability and consent practices before publishing; it is not a substitute for professional legal advice.
+* Remind clients that they should raise any concerns with the technician in person, and store completed forms in the client file for the period your salon's policy requires.

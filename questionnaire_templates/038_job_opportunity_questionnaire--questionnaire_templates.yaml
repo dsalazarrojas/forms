@@ -4,166 +4,96 @@ inputSchema:
     title: Job Opportunity Questionnaire
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: job_title
-      label: job_title
-      hint: null
+      name: candidate_name
+      label: Full Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: candidate_email
+      label: Email Address
+      hint: Where the hiring team can reach you about this opportunity.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: job_description
-      label: job_description
-      hint: null
+      name: candidate_phone
+      label: Phone Number
+      hint: A phone number where you can be reached, if you are happy to be called.
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_info
-      label: contact_info
-      hint: null
+      name: resume_link
+      label: Resume or LinkedIn URL
+      hint: A link to your resume, portfolio, or LinkedIn profile.
       type: text
       options: []
       required: false
     - id: 5
-      name: resume
-      label: resume
-      hint: null
+      name: role_interest
+      label: Role You Are Interested In
+      hint: The title or type of role you are applying or expressing interest in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: role_preferences
-      label: role_preferences
-      hint: null
-      type: select_multiple
+      name: job_type_preference
+      label: Employment Type Preference
+      hint: The employment arrangement you are looking for.
+      type: select_one
       options:
-      - role1
-      - role2
-      - role3
-      - role4
-      - role5
-      required: false
+      - full-time
+      - part-time
+      - contract or freelance
+      - internship
+      - open to several
+      required: true
     - id: 7
-      name: other_role
-      label: other_role
-      hint: null
+      name: location_preference
+      label: Location or Remote Preference
+      hint: Whether you want onsite, remote, or hybrid work, and where you are based.
       type: text
       options: []
       required: false
     - id: 8
-      name: role1
-      label: role1
-      hint: null
+      name: experience_level
+      label: Years of Relevant Experience
+      hint: Your level of experience in the field of this role.
       type: select_one
       options:
-      - role1
-      - role2
-      - role3
-      required: false
+      - under 1 year
+      - 1-3 years
+      - 3-5 years
+      - 5-10 years
+      - more than 10 years
+      required: true
     - id: 9
-      name: other_preference
-      label: other_preference
-      hint: null
-      type: text
+      name: available_from
+      label: Earliest Start Date
+      hint: The earliest date you could start, if you know it.
+      type: date
       options: []
       required: false
     - id: 10
-      name: resume_upload
-      label: resume_upload
-      hint: null
-      type: text
+      name: relevant_skills
+      label: Relevant Skills
+      hint: Key skills and tools relevant to the role you are interested in.
+      type: textarea
       options: []
       required: false
     - id: 11
-      name: resume_link
-      label: resume_link
-      hint: null
-      type: text
+      name: interest_statement
+      label: Why Are You Interested?
+      hint: Briefly tell us what draws you to this opportunity.
+      type: textarea
       options: []
       required: false
     - id: 12
-      name: role1
-      label: role1
-      hint: null
-      type: select_multiple
-      options:
-      - role1
-      - role2
-      - role3
-      - role4
-      - role5
-      required: false
-    - id: 13
-      name: job_description
-      label: job_description
-      hint: null
-      type: date
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like the hiring team to know.
+      type: textarea
       options: []
-      required: false
-    - id: 14
-      name: job_time
-      label: job_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: job_date
-      label: job_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: other_info
-      label: other_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: job_salary
-      label: job_salary
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: job_location
-      label: job_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: job_type
-      label: job_type
-      hint: null
-      type: select_one
-      options:
-      - role1
-      - role2
-      required: false
-    - id: 20
-      name: other_info2
-      label: other_info2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: job_status
-      label: job_status
-      hint: null
-      type: select_one
-      options:
-      - role1
-      - role2
       required: false

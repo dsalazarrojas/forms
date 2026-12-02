@@ -1,38 +1,30 @@
 # Play Comprehension Assessment - Help Guide
+
 ## Purpose
-This form is designed to collect feedback from students after they have watched or experienced a play. It will help educators or producers gain insights into how their play was received, including the title and type of play, the audience's reaction, and suggestions for improvement.
+This assessment checks how well students understood a play they watched or performed, covering plot, characters, theme, and personal response. It is used by classroom teachers after a theater visit, in-class reading, or school production to gauge comprehension and engagement. Students answer open-ended questions about what happened and why, plus a few quick ratings on understanding and enjoyment.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1.  Fill in the required fields with your honest and thoughtful feedback.
-2.  Be as detailed as possible in your answers.
-3.  Make sure to select the correct options for each field as per the labels.
+1. Enter your name, class, teacher name, the play's title, and the date you watched or performed it.
+2. Answer each comprehension question in your own words — a few complete sentences per question is enough.
+3. Select one option for each rating question (understanding, enjoyment, recommendation) and add any final suggestions before submitting.
 
 ## Field-by-Field Explanation
+* **Student Name** (`student_name`, text, required): Your full name.
+* **Student ID** (`student_id`, text, optional): Your school ID, if your teacher asks for it.
+* **Class or Grade** (`class_name`, text, optional): Your class or grade (e.g. Grade 6B).
+* **Teacher Name** (`teacher_name`, text, required): The teacher who assigned this assessment.
+* **Play Title** (`play_title`, text, required): Title of the play.
+* **Playwright** (`play_author`, text, optional): Author of the play, or "Unknown" if you are not sure.
+* **Viewing Date** (`viewing_date`, date, required): Date you saw or performed the play.
+* **Who were the main characters?** (`main_characters`, text, required): List and briefly describe the main characters.
+* **What happened in the play?** (`plot_summary`, text, required): A short summary of the main events.
+* **What was the central theme or message?** (`central_theme`, text, required): Your understanding of the play's theme or message.
+* **What was your favorite scene and why?** (`favorite_scene`, text, optional): One memorable scene and why it stood out.
+* **Why did the main character make their key decision?** (`character_motivation`, text, required): The motivation behind the main character's central choice.
+* **How well did you understand the play?** (`comprehension_rating`, select one, required): Self-rating of your understanding.
+* **How much did you enjoy the play?** (`enjoyment_rating`, select one, required): Overall enjoyment rating.
+* **Would you recommend this play to a classmate?** (`would_recommend`, select one, required): Yes, No, or Not sure.
+* **Suggestions or Additional Comments** (`suggestions`, text, optional): Ideas for improvement or other thoughts.
 
-* **Play Title** (`play_title`, text, required): Enter the title of the play you have watched or experienced.
-* **Play Type** (`play_type`, text, required): Identify the genre, category, or type of the play (e.g. drama, comedy, etc.).
-* **Audience Reaction** (`audience_reaction`, text, required): Describe how you reacted to the play. Be as detailed as possible.
-* **How did the play help you use your imagination?** (`play_imagination`, text, required): Share how the play helped you use your imagination.
-* **How did the play make you feel?** (`play_emotion`, text, optional): Describe how the play made you feel.
-* **How much did you like the play?** (`play_liking`, number, required): Rate your liking for the play on a scale.
-* **Would you recommend this play?** (`play_recommend`, select one, required): Indicate if you would recommend this play to others.
-* **How much did the play help you use your imagination?** (`play_imagination_liking`, select multiple, required): Choose from options how much the play helped you use your imagination.
-* **How much did the play make you feel?** (`play_emotion_liking`, select multiple, required): Choose from options how much the play made you feel.
-* **What suggestions do you have for the play?** (`play_suggestion`, text, optional): Share any suggestions you have for the play.
-* **Comments** (`play_comments`, text, optional): Add any additional comments about the play.
-* **Student ID** (`student_id`, number, required): Enter your student ID number.
-* **Teacher Name** (`teacher_name`, text, optional): Enter your teacher's name.
-* **Teacher Email** (`teacher_email`, email, required): Enter your teacher's email address.
-* **Teacher Phone** (`teacher_phone`, text, optional): Enter your teacher's phone number.
-* **Teacher Notes** (`teacher_notes`, note, optional): Add any notes you have for your teacher.
-* **Submission Date** (`submission_date`, date, required): Enter the date of submission.
-* **Submission Time** (`submission_time`, time, optional): Enter the time of submission.
-* **Submission Method** (`submission_method`, select one, optional): Choose how the play was submitted to you (e.g. in-person, video, online).
-* **Submission Location** (`submission_location`, select multiple, optional): Choose where the play was submitted to you (e.g. theater, school, home).
-* **Submission Device** (`submission_device`, select multiple, optional): Choose what device was used to submit the play (e.g. desktop, tablet, mobile).
-* **Submission Browser** (`submission_browser`, select multiple, optional): Choose what browser was used to submit the play (e.g. Chrome, Safari, Firefox).
-
-The fields marked as "required" must be filled out before submission. The form is designed to be filled out in a way that makes it easy to understand and provide clear and concise feedback.
+## Before Publishing
+Review the play title, author, and date fields to make sure they match the specific production your class will assess — pre-fill them when possible so students are rating the same work. Decide whether student names or IDs are needed; if the assessment is meant to be anonymous or low-stakes, make those fields optional or remove them. This form measures comprehension for classroom feedback, not a diagnostic or placement decision — avoid describing results as a clinical reading assessment or using them as the sole basis for grades or advancement. If you add or remove questions, update the help guide above so labels and hints stay in sync.

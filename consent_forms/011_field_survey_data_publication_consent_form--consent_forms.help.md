@@ -1,60 +1,38 @@
 # Field Survey Data Publication Consent Form - Help Guide
 ## Purpose
-This form is used to collect participant consent for the publication of field survey data. It is a legal requirement for many field surveys, ensuring that participants understand and agree to the terms of data publication.
+This form records a field survey participant's consent for their data to be collected, used, and possibly published, so researchers and organizations can show they obtained permission before handling the data. It is completed by the participant after they have been told what data was collected and how it may be used. The form captures the participant's name, the survey title, a summary of the data collected, the specific uses they agree to, their consent choice, and a signature and date.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-To complete this form, please follow these steps:
-
-1.  Ensure you are authorized to complete this form. Only personnel authorized by your organization should be using this form.
-2.  Review each section of the form carefully to understand what information is required.
-3.  Fill in the participant information (Section 1) with the participant's details as per the organization's records.
-4.  Choose one of the options in "Field Survey Data Use" (Section 2) that best describes your intentions for publishing the data.
-5.  Select "Yes" or "No" in "Consent Given" (Section 3) to indicate participant consent.
-6.  Fill in the remaining sections with the relevant information, such as data collection details, publication details, participant contact information, and comments (Sections 4-9).
-7.  Date and sign the form in "Field Survey Data Publication Consent Form Dated" (Section 13) and "Field Survey Data Publication Consent Form Signed By" (Section 12).
+1. Confirm the participant has been told what data was collected and what will happen to it.
+2. Enter the participant's full name and the title of the survey they took part in.
+3. Summarize the data that was collected.
+4. Select every use the participant agrees to, including any publishing of their responses.
+5. Record the participant's explicit consent choice.
+6. Have the participant enter their full name as a signature and select the date signed.
+7. Leave the Reviewed By and Issued By fields to the organization's staff.
 
 ## Field-by-Field Explanation
 
-*   **Participant Information** (`participant_info`, text, optional):
-    This section is for filling in the participant's information as per the organization's records.
-*   **Field Survey Data Use** (`field_survey_data_use`, select_multiple, optional):
-    This section is for choosing one of the options that best describes your intentions for publishing the data. Please select one of the following options:
-    +   'Yes'
-    +   'No'
-*   **Consent Given** (`consent_given`, select_one, optional):
-    This is to select "Yes" or "No" to indicate participant consent.
-*   **Data Collection** (`data_collection`, text, optional):
-    This section is for filling in data collection details.
-*   **Data Publication** (`data_publication`, text, optional):
-    This section is for filling in data publication details.
-*   **Participant Contact** (`participant_contact`, text, optional):
-    This section is for filling in participant contact information.
-*   **Participant Contact Email** (`participant_contact_email`, email, optional):
-    This section is for filling in participant contact email.
-*   **Participant Survey Response** (`participant_survey_response`, text, optional):
-    This section is for filling in participant survey response.
-*   **Participant Comments** (`participant_comments`, text, optional):
-    This section is for filling in participant comments.
-*   **Participant Signature** (`participant_signature`, note, optional):
-    This section is for participant signature.
-*   **Field Survey Data Publication Consent Form Reviewed By** (`field_survey_data_publication_consent_form_reviewed_by`, date, optional):
-    This section is for the date when the form was reviewed.
-*   **Field Survey Data Publication Consent Form Signed By** (`field_survey_data_publication_consent_form_signed_by`, date, optional):
-    This section is for the date when the form was signed.
-*   **Field Survey Data Publication Consent Form Dated** (`field_survey_data_publication_consent_form_dated`, date, optional):
-    This section is for the date when the form was created or issued.
-*   **Field Survey Data Publication Consent Form Issued By** (`field_survey_data_publication_consent_form_issued_by`, text, optional):
-    This section is for the person who issued the form.
-*   **Field Survey Data Publication Consent Form Reviewd By** (`field_survey_data_publication_consent_form_reviewed_by`, text, optional):
-    This section is for the person who reviewed the form.
-*   **Field Survey Data Publication Consent Form Signed By** (`field_survey_data_publication_consent_form_signed_by`, text, optional):
-    This section is for the person who signed the form.
+* **Participant Name** (`participant_name`, text, required): The full name of the survey participant.
+* **Survey Title** (`survey_title`, text, required): The title of the field survey the participant took part in.
+* **What Data Was Collected?** (`data_collection_summary`, text, required): A summary of the data gathered from the participant.
+* **How May The Data Be Used?** (`data_use`, multiple choice, required): Every use the participant agrees to, from anonymous aggregate publication to not publishing at all.
+* **Consent Given** (`consent_given`, single choice, required): The participant's explicit yes or no.
+* **Publication Details** (`publication_notes`, text, optional): Where and how the data may be published, such as a report or journal.
+* **Participant Contact** (`participant_contact`, text, optional): A phone number or address for follow-up, only if agreed.
+* **Participant Email** (`participant_email`, email, optional): An email for follow-up, only if agreed.
+* **Participant Signature** (`participant_signature`, text, required): The participant's full name typed as their signature.
+* **Date Signed** (`consent_date`, date, required): The day the participant signed the consent.
+* **Reviewed By** (`reviewed_by`, text, optional): The staff member who reviewed the completed form.
+* **Issued By** (`issued_by`, text, optional): The researcher or staff member who issued the form.
+
+## Before publishing
+A consent form is only meaningful if consent is given freely and specifically, so let the participant read exactly what will happen to their data before they sign — do not ask for blanket consent or pre-check the data-use options. Keep signed records stored securely and in a way that links each response to its consent. This form records permission, but it does not by itself make your data processing compliant with a privacy law, and it does not guarantee that your publication plan meets the requirements that apply to your research or jurisdiction — check those requirements with someone qualified before relying on it. If a participant is under the age of consent in your jurisdiction, a parent or guardian's consent may be required in addition to the participant's own.
 
 ## Tips
-
-*   Please ensure that you have reviewed the form carefully before completing it.
-*   Only fill in the necessary sections.
-*   Ensure that the form is signed and dated correctly.
-*   Review the form before submitting it to the data management team.
-*   If you have any questions or concerns, please contact your supervisor or the data management team.
+* Give the participant a copy of their signed consent for their own records.
+* Be honest in the data-use selections: publish only in the ways the participant agreed to.
+* Keep the survey title consistent with the one shown to the participant so the consent can be matched to the correct data.
+* Allow participants to ask questions before signing and to withdraw their consent later.

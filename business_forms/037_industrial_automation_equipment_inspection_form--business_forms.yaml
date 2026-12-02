@@ -1,213 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_automation_equipment_inspection_form
+    title: Industrial Automation Equipment Inspection Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the inspection was performed.
+      type: date
+      options: []
+      required: true
+    - id: 2
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person who performed the inspection.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: equipment_id
-      label: Equipment ID
-      hint: null
-      type: number
-      options: []
-      required: false
+      required: true
     - id: 3
       name: equipment_name
       label: Equipment Name
-      hint: null
+      hint: Common name of the equipment (e.g., Robotic Arm Cell 3).
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
+      name: equipment_id
+      label: Equipment ID
+      hint: Asset tag or system ID for this equipment.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: location
       label: Location
-      hint: null
+      hint: Building, line, or cell where the equipment is installed.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 6
       name: serial_number
       label: Serial Number
-      hint: null
+      hint: Manufacturer serial number if visible.
       type: text
       options: []
       required: false
-    - id: 6
-      name: condition
-      label: Condition
-      hint: null
-      type: select_one
-      options:
-      - New
-      - Good
-      - Fair
-      - Poor
-      required: false
     - id: 7
-      name: maintenance_date
-      label: Maintenance Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      name: overall_condition
+      label: Overall Condition
+      hint: Inspector's assessment of the equipment's current condition.
       type: select_one
       options:
-      - John
-      - Jane
-      - Jim
-      required: false
+      - Good — No Issues Found
+      - Acceptable — Minor Issues Noted
+      - Poor — Repair Required
+      - Unsafe — Do Not Operate
+      required: true
+    - id: 8
+      name: safety_guards
+      label: Safety Guards and Interlocks
+      hint: Are guards, light curtains, and interlocks in place and functional?
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
+    - id: 9
+      name: emergency_stop
+      label: Emergency Stop Function
+      hint: Was the e-stop tested and did it function correctly?
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not Tested
+      required: true
     - id: 10
-      name: assigned_date
-      label: Assigned Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: calibration_status
+      label: Calibration Status
+      hint: Calibration state of sensors and controllers.
+      type: select_one
+      options:
+      - Within Calibration
+      - Due Soon
+      - Overdue
+      - Not Applicable
+      required: true
     - id: 11
-      name: due_date
-      label: Due Date
-      hint: null
+      name: maintenance_due_date
+      label: Next Maintenance Due Date
+      hint: Date the next scheduled maintenance is due.
       type: date
       options: []
       required: false
     - id: 12
-      name: priority
-      label: Priority
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
+      name: defects_found
+      label: Defects or Observations
+      hint: Describe any defects, wear, or observations; write None if no issues.
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Open
-      - In Progress
-      - Closed
+      name: corrective_action
+      label: Corrective Action Required
+      hint: Action needed, owner, and timeframe; write None if no action needed.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: form_submitted
-      label: Form Submitted
-      hint: null
+      name: priority
+      label: Priority
+      hint: Urgency of any corrective action.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Low
+      - Medium
+      - High
+      - Urgent — Immediate Attention
       required: false
     - id: 15
-      name: form_submitted_by
-      label: Form Submitted By
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Jim
-      required: false
-    - id: 16
-      name: form_submitted_date
-      label: Form Submitted Date
-      hint: null
-      type: date
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Type your full name to confirm this inspection record.
+      type: text
       options: []
-      required: false
-    - id: 17
-      name: form_completed
-      label: Form Completed
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: form_completed_by
-      label: Form Completed By
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Jim
-      required: false
-    - id: 19
-      name: form_completed_date
-      label: Form Completed Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: form_revised
-      label: Form Revised
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 21
-      name: form_revised_by
-      label: Form Revised By
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Jim
-      required: false
-    - id: 22
-      name: form_revised_date
-      label: Form Revised Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: form_issued
-      label: Form Issued
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: form_issued_by
-      label: Form Issued By
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Jim
-      required: false
-    - id: 25
-      name: form_issued_date
-      label: Form Issued Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

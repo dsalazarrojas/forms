@@ -1,186 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: guest_communication_system_pilot_registration_form
+    title: Guest Communication System Pilot Registration
     pages:
     - id: 1
-      name: property_info
-      label: Property Information
-      hint: null
-      type: text
+      name: intro_note
+      label: About This Pilot
+      hint: Register your property to pilot the guest communication system. We will use this information to set up your account and contact you about next steps.
+      type: note
       options: []
       required: false
     - id: 2
-      name: guest_name
-      label: Guest Name
-      hint: null
+      name: property_name
+      label: Property Name
+      hint: Enter the property or hotel name joining the pilot.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: property_location
+      label: Property Location
+      hint: Enter the city and state or region for the property.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: contact_name
+      label: Primary Contact Name
+      hint: Enter the name of the person managing this pilot at your property.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: guest_communication_channel
-      label: Guest Communication Channel
-      hint: null
-      type: select_one
-      options:
-      - Email
-      - SMS
-      - Phone
+      name: contact_role
+      label: Contact Role
+      hint: Enter the role or title of the primary contact, e.g., General Manager, Front Office Manager.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: channel_type
-      label: Channel Type
-      hint: null
-      type: select_multiple
-      options:
-      - SMS
-      - Email
-      required: false
+      name: email
+      label: Email
+      hint: Enter the best email for pilot updates and setup instructions.
+      type: email
+      options: []
+      required: true
     - id: 7
-      name: channel_number
-      label: Channel Number
-      hint: null
+      name: contact_number
+      label: Contact Phone Number
+      hint: Enter a phone number where we can reach you about the pilot.
       type: text
       options: []
       required: false
     - id: 8
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: channel_message
-      label: Channel Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: team_id
-      label: Team Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: channel_id
-      label: Channel ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: channel_status
-      label: Channel Status
-      hint: null
+      name: property_size
+      label: Property Size
+      hint: Select the size range for your property.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Under 50 rooms
+      - 50 to 150 rooms
+      - 151 to 300 rooms
+      - Over 300 rooms
       required: false
-    - id: 13
-      name: channel_type2
-      label: Channel Type 2
-      hint: null
+    - id: 9
+      name: current_communication_method
+      label: Current Guest Communication Method
+      hint: Select how you currently communicate with guests most often.
       type: select_one
+      options:
+      - Email
+      - SMS or Text Message
+      - Phone
+      - Messaging App
+      - In-Person Only
+      - Other
+      required: false
+    - id: 10
+      name: pilot_channels
+      label: Channels You Would Like to Pilot
+      hint: Select all channels you want to test during the pilot.
+      type: select_multiple
       options:
       - SMS
       - Email
+      - In-App Messaging
+      - Voice or Phone
       required: false
-    - id: 14
-      name: channel_status2
-      label: Channel Status 2
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+    - id: 11
+      name: expected_guest_volume
+      label: Expected Monthly Guest Volume
+      hint: Enter the approximate number of guest stays per month.
+      type: number
+      options: []
       required: false
-    - id: 15
-      name: channel_status3
-      label: Channel Status 3
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+    - id: 12
+      name: pilot_start_preference
+      label: Preferred Pilot Start Date
+      hint: Select when you would like to begin the pilot, if known.
+      type: date
+      options: []
       required: false
-    - id: 16
-      name: channel_status4
-      label: Channel Status 4
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 17
-      name: channel_status5
-      label: Channel Status 5
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 18
-      name: channel_status6
-      label: Channel Status 6
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 19
-      name: channel_status7
-      label: Channel Status 7
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 20
-      name: guest_status
-      label: Guest Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - New
-      required: false
-    - id: 21
-      name: user_id
-      label: User Id
-      hint: null
+    - id: 13
+      name: integration_needs
+      label: System Integration Needs
+      hint: Briefly describe any PMS or other systems you would like to connect, or enter None.
       type: text
       options: []
       required: false
-    - id: 22
-      name: user_status
-      label: User Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - New
+    - id: 14
+      name: goals
+      label: Goals for the Pilot
+      hint: What would a successful pilot look like for your property? e.g., faster response times, higher satisfaction scores.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: consent
+      label: Pilot Participation Notice
+      hint: By submitting, you confirm interest in the pilot and agree to be contacted about setup and evaluation. Participation is subject to program capacity.
+      type: note
+      options: []
       required: false

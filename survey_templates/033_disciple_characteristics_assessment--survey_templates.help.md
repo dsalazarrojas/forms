@@ -1,42 +1,39 @@
-# Disciple Characteristics Assessment - Help Guide
+# Disciple Characteristics Self-Assessment - Help Guide
+
 ## Purpose
-The Disciple Characteristics Assessment is a survey designed to evaluate a disciple's characteristics and behaviors related to their spiritual growth, relationships, and practices.
+
+This self-assessment helps an individual reflect on spiritual practices and relational habits associated with Christian discipleship — such as prayer, Scripture engagement, worship, community, service, and generosity. It is for personal reflection, small-group conversation, or mentoring and collects self-perceived patterns, not an evaluation by others. Use one response per person.
 
 ## How To Complete This Form
-1. Review the assessment sections, which cover different aspects of a disciple's character.
-2. Answer each section based on your understanding and experiences as a disciple.
-3. Select the options that best describe your characteristics and behaviors.
+
+1. Decide whether to include your name or submit anonymously.
+2. Answer each question honestly for your current season — there are no right or wrong answers.
+3. Check all options that apply for the multi-select questions and give a short answer for open-text fields.
+4. Review your responses and discuss growth areas with a mentor or group leader if you wish.
 
 ## Field-by-Field Explanation
 
-* **Disciple Characteristics Assessment 1** (`disciple_characteristics_assessment_1`, `text`, required: false): This section is an introduction to the assessment, which is not required but recommended to be completed for a better understanding of the other sections.
-* **Reflection of God** (`reflection_of_god`, `note`, required: false): This section asks about your reflection of God, which is not required but recommended for spiritual growth.
-* **Relationship with Jesus** (`relationship_with_jesus`, `select_one`, required: false): Choose how much you relate to Jesus. You can select 'Yes' if you often pray, read, or serve together with Him, or 'No' if you don't.
-* **Prayer** (`prayer`, `select_one`, required: false): This section is about how often you pray, with 'Yes' meaning you often pray and 'No' meaning you don't.
-* **Reading** (`reading`, `select_multiple`, required: false): Select how much you read the Bible, with 'Yes' meaning you read regularly and 'No' meaning you don't.
-* **Worship** (`worship`, `select_one`, required: false): Choose how much you worship, with 'Yes' meaning you worship regularly and 'No' meaning you don't.
-* **Community Involvement** (`community_involvement`, `select_multiple`, required: false): Select how much you're involved in the community, with 'Yes' meaning you often participate and 'No' meaning you don't.
-* **Service to Others** (`service_to_others`, `select_one`, required: false): This section is about how much you service to others, with 'Yes' meaning you often serve and 'No' meaning you don't.
-* **Giving** (`giving`, `select_one`, required: false): Choose how much you give, with 'Yes' meaning you often give and 'No' meaning you don't.
-* **Spiritual Growth** (`spiritual_growth`, `select_multiple`, required: false): Select how much you focus on spiritual growth, with 'Yes' meaning you often focus and 'No' meaning you don't.
-* **Emotional Maturity** (`emotional_maturity`, `select_one`, required: false): This section is about your emotional maturity, with 'Yes' meaning you often exhibit and 'No' meaning you don't.
-* **Leadership Abilities** (`leadership_abilities`, `select_multiple`, required: false): Select how much you have leadership abilities, with 'Yes' meaning you often lead and 'No' meaning you don't.
-* **Personal Growth** (`personal_growth`, `select_one`, required: false): Choose how much you focus on personal growth, with 'Yes' meaning you often focus and 'No' meaning you don't.
-* **Discipleship Growth** (`discipleship_growth`, `select_multiple`, required: false): Select how much you grow as a disciple, with 'Yes' meaning you often grow and 'No' meaning you don't.
-* **Discipleship Praxis** (`discipleship_praxis`, `select_multiple`, required: false): This section is about your application of discipleship principles in daily life, with 'Yes' meaning you often apply and 'No' meaning you don't.
-* **Discipleship Theory** (`discipleship_theory`, `select_one`, required: false): Choose how much you apply discipleship theories, with 'Yes' meaning you often apply and 'No' meaning you don't.
-* **Spiritual Praxis** (`spiritual_praxis`, `select_multiple`, required: false): Select how much you practice your spiritual life, with 'Yes' meaning you often practice and 'No' meaning you don't.
-* **Personal Intimacy with Christ** (`personal_intimacy_with_christ`, `select_one`, required: false): This section is about how intimate you are with Christ, with 'Yes' meaning you are close and 'No' meaning you're not.
-* **Discipleship Theory** (`discipleship_theory`, `select_one`, required: false): Choose how much you understand discipleship, with 'Yes' meaning you do and 'No' meaning you don't.
-* **Discipleship Praxis** (`discipleship_praxis`, `select_multiple`, required: false): This section is about your application of discipleship principles in daily life, with 'Yes' meaning you often apply and 'No' meaning you don't.
-* **Personal Intimacy with Others** (`personal_intimacy_with_others`, `select_one`, required: false): Choose how intimate you are with others, with 'Yes' meaning you are close and 'No' meaning you're not.
-* **Relationship with Christ-like People** (`relationship_with_christians`, `select_multiple`, required: false): Select how much you relate to Christ-like people, with 'Yes' meaning you often interact and 'No' meaning you don't.
-* **Relationship with Non-beliebers** (`relationship_with_non_beliebers`, `select_one`, required: false): This section is about how much you interact with non-beliebers, with 'Yes' meaning you often interact and 'No' meaning you don't.
-* **Spiritual Discipline** (`spiritual_discipline`, `select_multiple`, required: false): Select how much you maintain spiritual discipline, with 'Yes' meaning you often practice and 'No' meaning you don't.
-* **Prayer and Worship** (`prayer_and_worship`, `note`, required: false): This section is a note about your prayer and worship practices, with no specific options.
+* **Your Name (Optional)** (`participant_name`, text, optional): For follow-up only; leave blank to remain anonymous.
+* **Life Stage** (`life_stage`, select_one, optional): Context that helps leaders interpret patterns without identifying you.
+* **How often do you practice personal prayer?** (`prayer_frequency`, select_one, required): Frequency of personal prayer.
+* **How often do you read or study Scripture?** (`scripture_engagement`, select_one, required): Includes reading, study, and listening.
+* **How regularly do you participate in corporate worship?** (`worship_practice`, select_one, required): Gatherings with a faith community.
+* **How would you describe your involvement in a faith community?** (`community_involvement`, select_one, required): Depth of small-group or serving involvement.
+* **How often do you serve others outside your immediate circle?** (`service_to_others`, select_one, required): Service beyond family and close friends.
+* **How do you practice generosity?** (`generosity`, select_multiple, optional): Current ways you give time, money, or hospitality.
+* **How strong is your desire to grow spiritually right now?** (`spiritual_growth_desire`, select_one, required): Your present hunger for growth.
+* **Which spiritual disciplines do you currently practice?** (`spiritual_disciplines`, select_multiple, optional): Regular practices, not aspirational ones.
+* **How would you describe your relationships with fellow believers?** (`relationships_believers`, select_one, required): Quality of encouraging friendships.
+* **How do you engage with people who do not share your faith?** (`relationships_non_believers`, select_one, optional): Everyday posture toward neighbors and coworkers.
+* **Where would you most like to grow next?** (`growth_area`, select_one, optional): The area that feels most timely for you.
+* **What support would help you grow?** (`support_needed`, text, optional): Concrete help you would like from your community.
 
 ## Tips
 
-* Answer each section based on your personal experiences and reflections.
-* Be honest and accurate in your assessment.
-* This assessment is not a test, but rather a self-evaluation tool to help you grow as a disciple.
+* Answer for today, not for an idealized past or future — the value is in honest reflection.
+* If a question does not fit your tradition, choose the closest option and use the support field to clarify.
+* Consider completing this assessment seasonally to notice patterns over time.
+
+## Before Publishing
+
+Clarify who will see responses and how anonymity is handled — store identifiable responses only where approved leaders can access them and keep anonymous summaries separate. Make clear this is a self-reflection tool, not a test of spiritual maturity, ordination readiness, or counseling assessment, and do not use results to rank or gate participation. Allow people to skip any question and to opt out entirely. If you serve minors, obtain appropriate permission and handle their data with extra care; avoid collecting sensitive pastoral or counseling details in this form. Review any language tied to a specific denomination so it matches your community's vocabulary, and keep response data only as long as needed for pastoral follow-up.

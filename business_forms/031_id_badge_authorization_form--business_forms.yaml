@@ -1,120 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: id_badge_authorization_form
+    title: ID Badge Authorization Form
     pages:
     - id: 1
       name: employee_name
-      label: Employee Name
-      hint: null
+      label: Employee Full Name
+      hint: Full legal name as it should appear on the badge.
       type: text
       options: []
       required: true
     - id: 2
-      name: department
-      label: Department
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: job_title
-      label: Job Title
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Your company employee ID number.
       type: text
       options: []
       required: true
-    - id: 4
-      name: badge_type
-      label: Badge Type
-      hint: null
-      type: select_multiple
+    - id: 3
+      name: department
+      label: Department
+      hint: Select the employee's department.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Operations
+      - Sales
+      - Administration
+      - IT
+      - Facilities
+      - Other
+      required: true
+    - id: 4
+      name: job_title
+      label: Job Title
+      hint: Current job title for the badge.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: expiration_date
-      label: Expiration Date
-      hint: null
+      name: badge_type
+      label: Badge Type
+      hint: Choose the type of access this badge should grant.
+      type: select_one
+      options:
+      - Standard Employee
+      - Temporary / Visitor
+      - Contractor
+      - Management / All-Access
+      required: true
+    - id: 6
+      name: badge_color
+      label: Badge Color or Access Level Indicator
+      hint: Select the color band that matches the badge type if your site uses color coding.
+      type: select_one
+      options:
+      - Blue — Standard
+      - Red — Restricted Area
+      - Green — Visitor
+      - Yellow — Contractor
+      - No color coding
+      required: false
+    - id: 7
+      name: issue_date
+      label: Issue Date
+      hint: Date the badge will be issued or activated.
       type: date
       options: []
       required: true
-    - id: 6
-      name: employee_photo
-      label: Employee Photo
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 7
-      name: authorized_by
-      label: Authorized By
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 8
-      name: signature
-      label: Signature
-      hint: null
-      type: note
+      name: expiration_date
+      label: Expiration Date
+      hint: When this badge should expire. Leave appropriate duration per policy.
+      type: date
       options: []
       required: true
     - id: 9
       name: badge_number
       label: Badge Number
-      hint: null
-      type: number
+      hint: Unique badge number if pre-assigned; leave blank if system will assign.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: badge_color
-      label: Badge Color
-      hint: null
-      type: select_multiple
+      name: employee_photo
+      label: Photo for Badge
+      hint: Confirm a recent photo is on file or will be taken at pickup.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Photo on file
+      - Photo to be taken at issuance
+      - No photo required
       required: true
     - id: 11
-      name: issue_date
-      label: Issue Date
-      hint: null
-      type: date
+      name: authorized_by_name
+      label: Authorized By Name
+      hint: Printed name of the manager or security officer authorizing the badge.
+      type: text
       options: []
       required: true
     - id: 12
-      name: authorized_by_name
-      label: Authorized By Name
-      hint: null
+      name: authorized_by_signature
+      label: Authorizer Signature
+      hint: Typed name acts as acknowledgment; wet signature may be collected at pickup.
       type: text
       options: []
       required: true
     - id: 13
-      name: expiration_time
-      label: Expiration Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: id_badge_type
-      label: ID Badge Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: employee_id
-      label: Employee ID
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any special access, building, or time restrictions for this badge.
       type: text
       options: []
-      required: true
+      required: false

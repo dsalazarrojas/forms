@@ -1,50 +1,53 @@
-# school_admission_form - Help Guide
+# School Admission Application Form - Help Guide
+
 ## Purpose
-The school admission form is a crucial document used for student registration and admission to a school. It is used to gather essential information about the student, such as their personal details, contact information, and demographic data. This form is typically filled out by students or their parents/guardians and is a necessary step in the admission process.
+
+This form is for parents or guardians applying to enroll a student at our school. It collects the student's personal details, the grade being applied for, the home address and language spoken at home, and the parent or guardian's contact information so the admission office can process the application and get in touch. It also gathers an emergency contact and a signed confirmation that the information provided is accurate.
 
 ## How To Complete This Form
 
-To complete the school admission form successfully, please follow these steps:
+To complete this form, follow these steps:
 
-1. Fill out the form in the following order: New School, Student Name, Email, Phone, Date Of Birth, Parent Name, Student Address, Guardian Name, Guardian Phone, Student School Name, Student Class, Student Level, Student Gender, Parent Signature, Student Signature, Parent Email, Student Date Of Admission, Student Start Date, Student Grade, Student Language, Student Nationality, Student Height, Student Weight, Student Height Unit, Student Document ID, Guardian Document ID, Student Parent Guardian Name, Student Parent Guardian Phone, Student Parent Guardian Email, and Student Remarks.
-2. Enter the correct information in each field as per your knowledge and availability.
-3. Review your form carefully before submitting it to ensure that all required fields are filled out correctly.
+1. Enter the student's full legal name and date of birth.
+2. Add the student's gender and nationality only if you wish to share them.
+3. Select the primary language spoken at home and enter the home address.
+4. Choose the grade the student is applying for and name the current or most recent school.
+5. Enter the parent or guardian's name, email, and phone.
+6. Add the student's email if they should receive copies, plus emergency contact details.
+7. Add any additional information you want the committee to consider.
+8. Type your full name in the signature field to confirm the application, then submit.
 
 ## Field-by-Field Explanation
 
-* **New School** (`text`, required: false): Enter the name of the new school the student is applying to.
-* **Student Name** (`text`, required: true): Enter the student's full name as it appears on their official documents.
-* **Email** (`email`, required: false): Enter the student's email address, if applicable.
-* **Phone** (`text`, required: false): Enter the student's phone number, if applicable.
-* **Date Of Birth** (`date`, required: true): Enter the student's date of birth in the format dd/mm/yyyy.
-* **Parent Name** (`text`, required: false): Enter the name of the student's parent/guardian.
-* **Student Address** (`text`, required: false): Enter the student's home address.
-* **Guardian Name** (`text`, required: false): Enter the name of the student's parent/guardian.
-* **Guardian Phone** (`text`, required: false): Enter the phone number of the student's parent/guardian.
-* **Student School Name** (`text`, required: false): Enter the name of the school the student is currently attending or has attended.
-* **Student Class** (`select_one`, required: true): Select the student's class (e.g., Class 1, Class 2).
-* **Student Level** (`select_one`, required: true): Select the student's level (e.g., 5, 6).
-* **Student Gender** (`select_one`, required: true): Select the student's gender (e.g., Male, Female).
-* **Parent Signature** (`note`, required: true): Sign with the parent's/guardian's signature to confirm their consent.
-* **Student Signature** (`note`, required: true): Sign with the student's signature to confirm their consent.
-* **Parent Email** (`email`, required: false): Enter the parent's/guardian's email address, if applicable.
-* **Student Date Of Admission** (`date`, required: true): Enter the date the student will start attending the school in the format dd/mm/yyyy.
-* **Student Start Date** (`date`, required: true): Enter the date the student will start attending the school in the format dd/mm/yyyy.
-* **Student Grade** (`select_one`, required: true): Select the student's grade (e.g., Grade 1, Grade 2, Grade 3).
-* **Student Language** (`select_one`, required: true): Select the student's native language (e.g., English, Spanish, French).
-* **Student Nationality** (`select_one`, required: true): Select the student's nationality (e.g., American, Chinese, Indian).
-* **Student Height** (`number`, required: true): Enter the student's height in centimeters (e.g., 150, 160).
-* **Student Weight** (`number`, required: true): Enter the student's weight in kilograms (e.g., 40, 50).
-* **Student Height Unit** (`select_one`, required: true): Select the unit of measurement for the student's height (e.g., feet, inches).
-* **Student Document ID** (`text`, required: true): Enter the student's ID number or any other identification number assigned by the school or government.
-* **Guardian Document ID** (`text`, required: true): Enter the guardian's ID number or any other identification number assigned by the school or government.
-* **Student Parent Guardian Name** (`text`, required: true): Enter the name of the student's parent/guardian.
-* **Student Parent Guardian Phone** (`text`, required: true): Enter the phone number of the student's parent/guardian.
-* **Student Parent Guardian Email** (`email`, required: true): Enter the email address of the student's parent/guardian.
-* **Student Remarks** (`text`, required: true): Enter any additional remarks or comments about the student.
-* **Student Parent Signature** (`note`, required: true): Sign with the parent's/guardian's signature to confirm their consent.
-* **Student Signature** (`note`, required: false): Sign with the student's signature, if required by the school.
-* **Student DOB** (`date`, required: true): Enter the student's date of birth in the format dd/mm/yyyy.
-* **Student Start Date** (`date`, required: true): Enter the date the student will start attending the school in the format dd/mm/yyyy.
+* **Student full name**: The student's full legal name as it appears on official documents.
+* **Date of birth**: The student's date of birth.
+* **Gender (optional)**: The student's gender, collected for school records only.
+* **Nationality (optional)**: The student's nationality, if applicable.
+* **Primary language spoken at home**: The language the student uses most at home, so we can plan the right support.
+* **Home address**: The street address, city, state, and ZIP where the student lives.
+* **Grade applying for**: The grade level the student is applying to enter.
+* **Current or most recent school**: The school the student attends now or last attended.
+* **Parent or guardian full name**: The adult submitting the application.
+* **Parent or guardian email**: Where all admission correspondence is sent.
+* **Parent or guardian phone**: The number where we can reach the parent or guardian.
+* **Student email (optional)**: The student's email if they should receive copies.
+* **Emergency contact name**: A person to contact in an emergency if the parent or guardian cannot be reached.
+* **Emergency contact phone**: The emergency contact's phone number.
+* **Additional information (optional)**: Anything else the admission committee should consider.
+* **Parent or guardian signature**: Your typed full name confirming the information is accurate.
 
-Note: Please ensure that all fields are filled out correctly and accurately before submitting the form.
+## Before Publishing
+
+Before this form goes live, review these points:
+
+* Confirm which fields are genuinely required for admission in your district or school policy - collecting required emergency contacts, for example, is fine, but avoid requiring unnecessary personal data such as nationality or gender.
+* Review how the student's and family's personal information is stored and who can access it, and link your privacy notice. Applications contain minors' data and need appropriate protection.
+* Confirm the "Grade applying for" list matches the grades your school actually admits, and update it each year.
+* Decide how the typed signature will be handled - it should be treated as an acknowledgment, not a legally binding signature, unless your process says otherwise.
+* Make sure someone on the admission team receives the submissions and responds, and that the "Parent or guardian email" is the address used for all follow-up.
+
+Tips:
+
+* Use the student's full legal name to match what is on their documents.
+* Enter a parent or guardian email you check regularly - all admission correspondence goes there.
+* List an emergency contact who can reliably be reached during school hours.

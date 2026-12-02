@@ -1,182 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_data_cloud_program_registration_form
+    title: Industrial Data Cloud Program Registration
     pages:
     - id: 1
-      name: participant
-      label: Participant
-      hint: null
+      name: participant_type
+      label: Participant Type
+      hint: Select whether a company or an individual employee is registering for the program.
       type: select_one
       options:
       - Company
       - Employee
-      required: false
+      required: true
     - id: 2
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the legal name of the company, which is used on the data-sharing record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: location
-      label: Location
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person responsible for managing this registration.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: project
-      label: Project
-      hint: null
+      name: contact_title
+      label: Contact Job Title
+      hint: Optional, e.g. IT Manager, Data Engineer, or Production Lead.
       type: text
       options: []
       required: false
     - id: 5
-      name: manager
-      label: Manager
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: The address we will use for all onboarding and program communication.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: project_manager
-      label: Project Manager
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional, a phone number in case we need to reach you urgently.
       type: text
       options: []
       required: false
     - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
+      name: location
+      label: Facility or Plant Location
+      hint: Enter the city and country of the facility that will provide the data.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: data_categories
+      label: Data Categories to Share
+      hint: Select all categories of industrial data your facility will contribute.
+      type: select_multiple
+      options:
+      - Machine Sensor Telemetry
+      - Production and Quality Records
+      - Energy Consumption Logs
+      - Maintenance Records
+      - Supply Chain Data
+      required: true
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: expected_connections
+      label: Number of Connected Assets
+      hint: Optional, how many machines or sensors you expect to connect in the first phase.
+      type: number
       options: []
       required: false
     - id: 10
-      name: manager_email
-      label: Manager Email
-      hint: null
-      type: email
+      name: target_timeline
+      label: Proposed Go-Live Month
+      hint: Optional, the month your data connection should go live.
+      type: text
       options: []
       required: false
     - id: 11
-      name: manager_phone
-      label: Manager Phone
-      hint: null
+      name: approving_manager
+      label: Approving Manager Name
+      hint: Enter the name of the manager who approves this registration for your organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: manager_notes
-      label: Manager Notes
-      hint: null
-      type: note
+      name: approving_email
+      label: Approving Manager Email
+      hint: The work email where the approving manager will receive the registration confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 13
-      name: company
-      label: Company Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: data_terms_consent
+      label: I Confirm Review of the Data Terms
+      hint: Confirm that you have checked the program's data terms and that your organization agrees to them.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: employee
-      label: Employee
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional, anything else the onboarding team should know.
       type: text
       options: []
       required: false
     - id: 15
-      name: project_location
-      label: Project Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: manager
-      label: Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: manager_project_location
-      label: Project Manager Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: company_email
-      label: Company Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: company_phone
-      label: Company Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: manager_project
-      label: Manager Project
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: company_notes
-      label: Company Notes
-      hint: null
+      name: submission_confirmation
+      label: What Happens Next
+      hint: After you submit, the program team reviews your registration and emails you the onboarding steps.
       type: note
-      options: []
-      required: false
-    - id: 22
-      name: project_manager_location
-      label: Project Manager Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: project_project_manager
-      label: Project Project Manager
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: project_project
-      label: Project Project
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: participant_project
-      label: Participant Project
-      hint: null
-      type: text
       options: []
       required: false

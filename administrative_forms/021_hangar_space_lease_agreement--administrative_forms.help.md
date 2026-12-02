@@ -1,29 +1,26 @@
-# hangar_space_lease_agreement - Help Guide
+# Hangar Space Lease Agreement
+
 ## Purpose
-The hangar space lease agreement form is used to document the terms and conditions of hangar space usage by a lessee.
+
+This form captures the key terms for leasing hangar or ramp space at an airport or airfield. It is completed jointly by the prospective lessee and the lessor (airport authority, FBO, or private owner) to document who is leasing what space, for how long, at what rent, and under what permitted use and insurance requirements. It serves as a term sheet for the full lease package, not the recorded agreement itself.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
 
-1. Enter the lessee's information in the "lessee_info" field.
-2. Select the type of space being leased from the "space_type" field (e.g., Hangar, T-hangar, Parking, Ramp, or Office).
-3. Fill in the "space_details" field with a description of the space being leased.
-4. Enter the rental terms and conditions in the "rental_terms" field.
-5. Specify the rental fees in the "rental_fees" field.
-6. Sign and date the lease agreement by entering your signature in the "lessee_signature" and "landlord_signature" fields.
-7. Enter the date the lease was signed in the "date_signed" field.
+Enter the legal names and contact for both lessee and lessor, then identify the space type and its exact identifier (e.g., Hangar B-12). List the aircraft to be housed or note non-aviation storage, then add lease dates, monthly rent, and deposit. Describe the permitted use in plain language and acknowledge the insurance requirement. The lessee signs to request the space; the lessor countersigns to accept, and both note the date signed.
 
 ## Field-by-Field Explanation
-* **lessee_info**: Enter the name and contact information of the lessee (user or company) who will be using the space.
-* **space_details**: Provide a description of the specific hangar space being leased, including its location and size.
-* **rental_terms**: Outline the terms and conditions of the rental, including any restrictions or requirements.
-* **rental_fees**: Enter the rental fees per unit of time (e.g., per month or per hour).
-* **lessee_signature**: Sign and date this field to confirm the lessee's agreement to the terms and conditions of the lease.
-* **landlord_signature**: Sign and date this field to confirm the landlord's agreement to the terms and conditions of the lease.
-* **date_signed**: Enter the date the lease agreement was signed.
-* **space_type**: Select from the options provided to specify the type of space being leased (e.g., Hangar, T-hangar, Parking, Ramp, or Office).
 
-## Tips
-* Make sure to fill out the form completely and accurately to avoid any confusion or issues with the lease agreement.
-* Review and sign the lease agreement carefully before submitting it.
-* If you have any questions or concerns, contact the administrator for assistance.
+* **Lessee Full Name or Company / Contact Information** — Legal tenant name and best phone/email.
+* **Lessor or Airport Authority** — Owner or controlling entity offering the space.
+* **Space Type** — Enclosed Hangar, T-Hangar, Tie-Down/Ramp, Shared Bay, or Office Included.
+* **Hangar or Space Identifier** — Precise label from the airport map.
+* **Aircraft Information** — Make/model and N-number; write "None" if storing equipment only.
+* **Lease Start Date / Lease End Date** — Inclusive term; leave end date blank for month-to-month and note that in Permitted Use if needed.
+* **Monthly Rent Amount / Security Deposit** — USD amounts; deposits may be zero.
+* **Permitted Use** — What is allowed in the space (storage, light maintenance, no commercial operations, etc.).
+* **Insurance Requirement Acknowledgment** — Confirm coverage will be provided, is already on file, or needs clarification.
+* **Lessee Signature / Lessor Signature / Date Signed** — Typed full names as electronic acknowledgment and the signing date.
+
+## Before publishing
+
+Have an aviation or real-estate attorney in your state review the underlying lease before you rely on this form; this template records business terms and does not by itself create an enforceable lease, convey lien rights, or satisfy FAA, airport minimum-standards, or local fire-code requirements. Verify permitted use, subleasing, fueling, and maintenance restrictions against the airport rules and your insurance certificate requirements, and attach the full rules and fee schedule rather than pasting them into the form. Do not collect payment credentials here — handle rent and deposits through your accounting system. Limit access to the executed set and retain it per your records policy, as hangar leases are often subject to audit.

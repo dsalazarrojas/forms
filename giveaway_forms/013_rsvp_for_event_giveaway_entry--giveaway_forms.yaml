@@ -1,42 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: rsvp_for_event_giveaway_entry
+    title: Event RSVP and Giveaway Entry
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Which event are you RSVPing to? Include the date if helpful.
       type: text
       options: []
       required: true
     - id: 2
-      name: attendee_details
-      label: Attendee Details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: first_name
+      label: First Name
+      hint: Your first name.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: event_details
-      label: Event Details
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your last name.
       type: text
       options: []
       required: true
     - id: 4
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: email
+      label: Email Address
+      hint: We'll send your RSVP confirmation and giveaway notification here.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone_number
+      label: Phone Number
+      hint: Optional; used only for event logistics on the day.
       type: text
       options: []
       required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+    - id: 6
+      name: will_attend
+      label: Will You Attend?
+      hint: Select yes or no so organizers can plan.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: number_of_guests
+      label: Number of Additional Guests
+      hint: How many guests are you bringing, if any? Enter 0 if none.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: confirm_eligibility
+      label: Confirm Giveaway Eligibility
+      hint: Confirm you're at least 18 and otherwise eligible per the giveaway rules.
+      type: select_one
+      options:
+      - 'Yes, I confirm I am eligible'
+      - 'No'
+      required: true
+    - id: 9
+      name: dietary_notes
+      label: Dietary and Access Needs
+      hint: Any dietary requirements or accessibility needs for the event.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: comments
+      label: Additional Comments
+      hint: Anything else the organizers should know.
+      type: text
       options: []
       required: false

@@ -1,183 +1,131 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: post_office_claim_form
+    title: Post Office Claim Form
     pages:
     - id: 1
-      name: claimant_details
-      label: claimant details
-      hint: null
-      type: text
+      name: claimant_section
+      label: Claimant Information
+      hint: Tell us who is filing the claim and how to contact them.
+      type: note
       options: []
       required: false
     - id: 2
+      name: claimant_name
+      label: Claimant Name
+      hint: Enter the full name of the person filing the claim.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_number
+      label: Contact Number
+      hint: Enter a phone number where we can reach you about the claim.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: email
+      label: Email
+      hint: Optional. Enter an email address to receive updates on the claim.
+      type: email
+      options: []
+      required: false
+    - id: 5
+      name: claim_details_section
+      label: Claim Details
+      hint: Describe the parcel and what happened to it.
+      type: note
+      options: []
+      required: false
+    - id: 6
       name: claim_type
-      label: claim type
-      hint: null
+      label: Claim Type
+      hint: Select the reason for your claim.
       type: select_one
       options:
       - Lost Parcel
       - Damaged Parcel
       - Other
-      required: false
-    - id: 3
-      name: post_office
-      label: post office
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: delivery_service
-      label: delivery service
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contact_number
-      label: contact number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: claim_details
-      label: claim details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: supporting_documents
-      label: supporting documents
-      hint: null
+      name: tracking_number
+      label: Tracking Number
+      hint: Enter the parcel's tracking number if you have it.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: signature_date
-      label: signature date
-      hint: null
+      required: true
+    - id: 8
+      name: incident_date
+      label: Date the Parcel Was Lost or Damaged
+      hint: Select the date you noticed the parcel was lost or received it damaged.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: claim_description
+      label: Description of the Claim
+      hint: Describe what happened to the parcel and any damage or loss you are reporting.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: signature_time
-      label: signature time
-      hint: null
-      type: time
+      name: claim_amount
+      label: Claim Amount
+      hint: Optional. Enter the value you are claiming, in your local currency.
+      type: number
       options: []
       required: false
     - id: 11
-      name: signature
-      label: signature
-      hint: null
+      name: supporting_documents
+      label: Supporting Documents
+      hint: Optional. List any documents you have, such as the receipt, proof of postage, or tracking record.
       type: text
       options: []
       required: false
     - id: 12
-      name: reviewer_signature
-      label: reviewer signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: post_office_staff
-      label: post office staff
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: staff_position
-      label: staff position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: staff_name
-      label: staff name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: staff_contact_number
-      label: staff contact number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: staff_email
-      label: staff email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: staff_signature
-      label: staff signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: reviewer_note
-      label: reviewer note
-      hint: null
+      name: acknowledgement_section
+      label: Post Office and Signatures
+      hint: Complete this section to finalize the claim.
       type: note
       options: []
       required: false
-    - id: 20
-      name: reviewer_name
-      label: reviewer name
-      hint: null
+    - id: 13
+      name: post_office
+      label: Post Office
+      hint: Enter the name of the post office handling the claim.
       type: text
       options: []
-      required: false
-    - id: 21
-      name: reviewer_position
-      label: reviewer position
-      hint: null
+      required: true
+    - id: 14
+      name: claimant_signature
+      label: Claimant Signature
+      hint: Type your full name as your signature. A typed name is not a legally binding signature in all cases.
       type: text
       options: []
-      required: false
-    - id: 22
-      name: reviewer_contact_number
-      label: reviewer contact number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: reviewer_email
-      label: reviewer email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: reviewer_signature
-      label: reviewer signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted_on
-      label: submitted on
-      hint: null
+      required: true
+    - id: 15
+      name: signature_date
+      label: Signature Date
+      hint: Select the date you are signing the claim.
       type: date
+      options: []
+      required: true
+    - id: 16
+      name: staff_signature
+      label: Post Office Staff Signature
+      hint: Optional. For post office staff to acknowledge receipt of the claim.
+      type: text
       options: []
       required: false

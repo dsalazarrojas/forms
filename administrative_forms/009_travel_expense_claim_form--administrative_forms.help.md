@@ -1,38 +1,40 @@
-# travel_expense_claim_form - Help Guide
+# Business Travel Expense Claim Form — Help Guide
+
 ## Purpose
 
-The travel expense claim form is used to document and manage employee travel expenses, capturing essential details about business trips to facilitate the expense claim process.
+This form collects the information finance needs to verify and reimburse business travel spending. It is used by employees after a work trip to claim airfare, lodging, ground transport, meals, and related costs. It captures who traveled, where and why, the dates, a breakdown of expense categories, the total claimed, and approver details.
 
-## How To Complete This Form
+## How to Complete This Form
 
-1. Enter the relevant information for each section as prompted.
-2. Ensure all required fields are filled out before submitting the form.
-3. Double-check the entered information for accuracy to avoid errors.
+1. Enter your name, employee ID, department, destination, purpose, and the start and end dates of the trip.
+2. Select all expense categories you are claiming and enter the total amount with its currency.
+3. Choose a preferred reimbursement method and list receipt references so finance can match them.
+4. Add your manager's name and email if approval routing is not automatic, plus any notes for finance.
 
 ## Field-by-Field Explanation
 
-* **Travel Expense Claim** (`travel_expense_claim_form`, text, required/optional): This section serves as the form's title and identifier.
-* **Travel Date** (`travel_expense_date`, date, required/optional): Enter the date of travel.
-* **Travel Start Date** (`travel_expense_start_date`, date, required/optional): Enter the start date of travel.
-* **Travel End Date** (`travel_expense_end_date`, date, required/optional): Enter the end date of travel.
-* **Travel Start Time** (`travel_expense_start_time`, time, required/optional): Enter the start time of travel.
-* **Travel End Time** (`travel_expense_end_time`, time, required/optional): Enter the end time of travel.
-* **Travel Destination** (`travel_expense_destination`, text, required/optional): Enter the destination of travel.
-* **Travel Reason** (`travel_expense_reason`, text, required/optional): Enter the reason for travel.
-* **Travel Expense Claimed By** (`travel_expense_claimed_by`, text, required/optional): Enter the person claiming the expense.
-* **Travel Expense Approved By** (`travel_expense_approved_by`, text, required/optional): Enter the person who approved the expense.
-* **Travel Expense Approved Status** (`travel_expense_approved_status`, select, required/optional): Select the status of approval from Approved, Rejected, or Pending.
-* **Travel Expense Category** (`travel_expense_category`, select_multiple, required/optional): Select all relevant categories of expense from Airfare, Car Rental, Accommodation, Food, or Other.
-* **Travel Expense Currency** (`travel_expense_currency`, select_one, required/optional): Select the currency used for expense from USD, EUR, or JPY.
-* **Travel Expense Currency Rate** (`travel_expense_currency_rate`, number, required/optional): Enter the currency rate if applicable.
-* **Travel Expense Amount** (`travel_expense_amount`, number, required/optional): Enter the expense amount.
-* **Travel Expense Reimbursed By** (`travel_expense_reimbursed_by`, select_one, required/optional): Select who reimbursed the expense from Employee, Company, or Other.
-* **Travel Expense Reimbursment Method** (`travel_expense_reimbursment_method`, select_one, required/optional): Select the reimbursement method from Cash, Bank Transfer, or Other.
-* **Travel Expense Additional Notes** (`travel_expense_additional_notes`, note, required/optional): Enter any additional notes about the expense.
-* **Travel Expense Attachment** (`travel_expense_attachment`, text, required/optional): Enter any attachments related to the expense.
-* **Travel Expense Submitter** (`travel_expense_submitter`, text, required/optional): Enter the person who submitted the expense.
-* **Travel Expense Approved By Date** (`travel_expense_approved_by_date`, date, required/optional): Enter the date of approval.
-* **Travel Expense Approved By Time** (`travel_expense_approved_by_time`, time, required/optional): Enter the time of approval.
-* **Travel Expense Reimbursed By Date** (`travel_expense_reimbursed_by_date`, date, required/optional): Enter the date of reimbursement.
-* **Travel Expense Reimbursed By Time** (`travel_expense_reimbursed_by_time`, time, required/optional): Enter the time of reimbursement.
-* **Travel Expense Submitted By** (`travel_expense_submitted_by`, text, required/optional): Enter the person who submitted the expense.
+* **Employee Name** (`claimant_name`, text, required): Your name as in payroll.
+* **Employee ID** (`employee_id`, text, required): Staff ID for matching to HR records.
+* **Department** (`department`, text, required): Cost center charged for the trip.
+* **Destination** (`travel_destination`, text, required): City and country visited.
+* **Purpose of Travel** (`travel_purpose`, text, required): Business reason for the trip.
+* **Travel Start Date** (`travel_start_date`, date, required): First day of travel.
+* **Travel End Date** (`travel_end_date`, date, required): Last day of travel.
+* **Expense Categories** (`expense_category`, select_multiple, required): All categories included in this claim.
+* **Total Amount Claimed** (`total_amount`, number, required): Sum of all receipts in this submission.
+* **Currency** (`currency`, select_one, required): Currency of the total.
+* **Preferred Reimbursement Method** (`reimbursement_method`, select_one, optional): How you prefer to receive the reimbursement.
+* **Receipt Details** (`receipt_notes`, text, optional): Receipt numbers or instructions; upload actual receipts through your expense system.
+* **Manager or Approver Name** (`approver_name`, text, optional): Person who can authorize the claim.
+* **Approver Email** (`approver_email`, email, optional): Approver contact for routing.
+* **Additional Notes** (`additional_notes`, text, optional): Context for finance.
+
+## Tips
+
+* Submit one claim per trip — combining multiple trips into one form slows verification.
+* Keep itemized receipts; credit card statements alone are not sufficient proof of business purpose.
+* Convert foreign amounts using the rate on the transaction date and note the source if finance requires it.
+
+## Before Publishing
+
+This form initiates a reimbursement request; approval and payment still require manager authorization and finance verification against receipts and your travel policy. Do not collect bank account numbers, card numbers, or photos of government IDs through this form — handle sensitive banking details in your payroll or expense system with restricted access. Configure the approver field to route to the correct manager and enforce your per diem, receipt-threshold, and filing-deadline rules outside the form. Retain approved claims according to your financial record-keeping and tax requirements, and limit access to completed forms to finance and authorized managers.

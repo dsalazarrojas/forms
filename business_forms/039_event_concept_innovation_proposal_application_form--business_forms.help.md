@@ -1,34 +1,42 @@
-# event_concept_innovation_proposal_application_form - Help Guide
+# Event Concept Innovation Proposal Application - Help Guide
+
 ## Purpose
-This form is used to collect information about an event concept innovation proposal. It's intended for event organisers or proposers to submit their proposals for events that aim to innovate.
+
+This form collects innovative event concept proposals for review by a programming or events committee. It is used by entrepreneurs, organizers, community members, or staff who want to pitch a new event idea. The form captures the proposer's contact information, a clear description of the concept, what makes it innovative, and practical details such as timing, venue, and budget.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields with accurate and relevant information about your event concept.
-2. Review the form carefully before submission.
+1. Enter your contact details so reviewers can follow up on your proposal.
+2. Provide a concise title and a short summary of your event concept.
+3. Expand with a detailed description, target audience, and a specific statement about what makes the concept innovative.
+4. Add practical details such as preferred date, time, location, and budget estimate if known.
+5. Review all fields for clarity and completeness before submitting.
 
 ## Field-by-Field Explanation
-- **Event Concept Innovation Proposal Application** (`1`, `text`, required/optional): The main title of this form is the application for an event concept innovation proposal.
-  - This is the title of your proposal.
-- **Event Organiser Name** (`2`, `text`, required/optional): The name of the event organiser or proposer.
-  - Please fill in your name as it appears on your business cards or contact information.
-- **Event Concept** (`3`, `text`, required/optional): A brief description of your event concept.
-  - This is a place to describe your event, including any relevant details that might help review your proposal.
-- **Event Description** (`4`, `text`, required/optional): A more detailed description of your event.
-  - This is an optional field for providing additional information about your event. This can include details such as event schedule, speaker information, or any other relevant details.
-- **Event Date** (`5`, `date`, required/optional): The date of the event.
-  - Please use the format mm/dd/yyyy for this field.
-- **Event Time** (`6`, `time`, required/optional): The time of the event.
-  - Enter the time in 24-hour format (e.g., 14:00 for 2:00 PM).
-- **Event Location** (`7`, `text`, required/optional): The location of the event.
-  - Enter the physical address of the event.
-- **Event Organiser Email** (`8`, `email`, required/optional): The email of the event organiser or proposer.
-  - This is your contact information for follow-up questions.
-- **Event Organiser Phone** (`9`, `text`, required/optional): The phone number of the event organiser or proposer.
-  - This is your contact number for follow-up questions or emergencies.
+
+* **Proposer Full Name** (`proposer_full_name`, text, required): Your full name as the primary contact for this proposal.
+* **Organization or Company** (`proposer_organization`, text, optional): Your affiliation, if the event is tied to an organization.
+* **Contact Email** (`proposer_email`, email, required): The best email for questions or status updates.
+* **Contact Phone** (`proposer_phone`, text, optional): A backup phone number for urgent follow-up.
+* **Proposal Title** (`proposal_title`, text, required): A short, memorable name for your event.
+* **Event Concept Summary** (`event_concept_summary`, text, required): A 2-3 sentence elevator pitch for your idea.
+* **Detailed Event Description** (`event_description_detail`, text, required): The full narrative — format, agenda, audience experience, and outcomes.
+* **Target Audience** (`target_audience`, text, optional): The primary group this event serves.
+* **Proposed Event Date** (`proposed_event_date`, date, optional): Your preferred or earliest feasible date.
+* **Proposed Event Time** (`proposed_event_time`, time, optional): Preferred start time.
+* **Proposed Location or Venue** (`proposed_location`, text, optional): Physical venue, city, or virtual platform.
+* **What Makes This Concept Innovative?** (`innovation_statement`, text, required): Explain the novel angle, method, or audience need your concept addresses.
+* **Estimated Budget** (`budget_estimate`, text, optional): A rough budget or funding need, if you have one.
 
 ## Tips
-- Make sure to fill in all required fields accurately and truthfully.
-- Review your submission carefully before submitting to ensure that all information is correct.
-- If you have any questions or concerns, contact the event organiser or proposer listed on this form.
+
+* Be specific: a focused concept with a clear audience and outcome stands out more than a broad theme.
+* Emphasize innovation concretely — new format, underserved audience, novel partnership, or creative use of space.
+* Keep the summary tight and put detail in the longer description fields.
+
+## Before publishing
+
+* Confirm who reviews these proposals and the expected response time; set that expectation in the submission confirmation.
+* This form collects a proposal, not a booking — a submitted concept does not guarantee scheduling, funding, or venue availability. State the review and approval steps.
+* If you will collect personal data, describe how it is stored, who sees it, and how long you retain unsuccessful proposals.
+* Keep venue and date options current: remove past dates and list only venues you can actually offer.

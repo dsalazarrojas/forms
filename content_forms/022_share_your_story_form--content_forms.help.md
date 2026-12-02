@@ -1,29 +1,22 @@
-<thinking>
-The purpose of the "share_your_story_form" is to allow users to share their personal stories, experiences, and thoughts in a structured format. This form is designed to collect valuable insights and feedback from users, helping them to express themselves in a more personal and interactive way. It's essential to ensure that users provide relevant and original content to avoid duplication of stories.
+# Share Your Story Form — Help Guide
 
-To complete this form, follow these steps:
+## Purpose
+This form collects personal stories from customers, patients, students, or community members for the organization to review and, with permission, share publicly. It is filled out by the person telling their story, and it collects how they want to be credited, an email for follow-up, the story itself, and their permission for how it may be used. Responses give the team content for testimonials, case studies, and campaigns.
 
-1.  Fill out the **User Input** field (page 1) with your personal details. If you need help, you can refer to the <https://example.com> link for more information.
-2.  Provide your **Testimonial** (page 2) about your experience with our company. Be honest and authentic in your feedback.
-3.  Rate your overall satisfaction with our company using the **Rating** slider (page 3). This will help us to better understand your perception.
-4.  Enter a valid email address in the **Email** field (page 4). This is required for us to contact you if needed.
-5.  If you want to add any additional comments or contact information, feel free to add them in the **Contact** field (page 5).
-6.  Add your story or review in the **Review** field (page 7). This is your opportunity to tell us about your experience.
-7.  Once you've filled out all the required fields, click the **Submit** button (page 8) to send your story.
+## How To Complete This Form
+1. Enter the name or pseudonym you want to be credited with, and an email address so we can reach you.
+2. Give your story a short title, pick the category that fits, and write your story in the main field.
+3. Tell us whether we may share your story and how, confirm it is your own original work, and add any context for our team before submitting.
 
 ## Field-by-Field Explanation
-* **User Input** (`user_input`, text, optional): Enter your name, username, or pseudonym to help us identify you in our system.
-* **Testimonial** (`testimonial`, text, optional): Share your honest experience with our company. This could be a positive or negative review.
-* **Rating** (`rating`, number, optional): Rate your satisfaction with our company, using a scale of 1-5.
-* **Email** (`email`, email, required): Enter a valid email address so we can contact you if needed.
-* **Contact** (`contact`, text, optional): If you want to add any additional contact information, such as a phone number or social media handle.
-* **Share** (`share`, note, optional): This is not a required field, but feel free to add any additional comments or ideas you have.
-* **Review** (`review`, text, optional): This is your chance to share your story or review with our company. Be as detailed as you'd like!
-* **Submit** (`submit`, text, optional): Once you've completed the form, click this button to send your story to us.
+* **Your Name or Pseudonym** (text, optional): How you want to be credited; use a pseudonym if you prefer.
+* **Email Address** (email, required): Used only to contact you about your submission.
+* **Story Title** (text, optional): A short, descriptive title for your story.
+* **What Kind of Story Is This?** (select one, optional): Customer Experience, Milestone or Recovery, Thank You, Advice or Tips, or Other.
+* **Your Story** (text, required): The story itself — as detailed as you like.
+* **May We Share Your Story Publicly?** (select one, required): With your name, anonymously, or not at all.
+* **Originality Confirmation** (select one, required): Confirms the story is your own original work.
+* **Anything Else We Should Know?** (text, optional): Context for the review team.
 
-## Tips
-- Please ensure that your story is original and not copied from elsewhere.
-- Keep your story respectful and family-friendly.
-- If you have any issues or concerns, feel free to contact us for support.
-
-I hope this guide helps you to complete the "share_your_story_form" successfully!
+## Before publishing
+Set up a review and approval workflow before the form goes live: every submission should be read by a person before anything is published, and nothing should appear publicly without the exact permission chosen in the permission field. If you expect stories from minors, confirm with your legal team how parental consent is handled. Make sure the email address and contact process actually works, and that you have a stated policy for how personal details in stories are edited or removed if the author asks later. Let submitters know what you will do with their story so the permission they choose is meaningful.

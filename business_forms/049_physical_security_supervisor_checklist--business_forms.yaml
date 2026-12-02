@@ -1,175 +1,149 @@
 inputSchema:
   type: object
   properties:
-    title: physical_security_supervisor_checklist
+    title: Physical Security Supervisor Checklist Form
     pages:
     - id: 1
-      name: page_1
-      label: main_content
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Name of the person conducting the physical security inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: inspection_date
-      label: inspection_date
-      hint: YYYY-mm-dd
-      type: date
+      name: inspector_position
+      label: Inspector Position
+      hint: Job title or role of the inspector.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: supervisor_signature
-      label: supervisor_signature
-      hint: null
+      name: facility_location
+      label: Facility or Location
+      hint: Building, site, or area that was inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: employee_name
-      label: employee_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: employee_position
-      label: employee_position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: date_of_inspection
-      label: date_of_inspection
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: The date the inspection took place.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: time_of_inspection
-      label: time_of_inspection
-      hint: null
+      required: true
+    - id: 5
+      name: inspection_time
+      label: Inspection Time
+      hint: The time of day the inspection was conducted.
       type: time
       options: []
-      required: false
-    - id: 9
-      name: type_of_inspection
-      label: type_of_inspection
-      hint: null
+      required: true
+    - id: 6
+      name: inspection_type
+      label: Type of Inspection
+      hint: Choose the kind of inspection this record covers.
       type: select_one
       options:
-      - General
-      - Specific
+      - Routine
+      - Scheduled Audit
+      - Post-Incident
       - Other
-      required: false
+      required: true
+    - id: 7
+      name: areas_inspected
+      label: Areas Inspected
+      hint: Select every area of the facility that was checked.
+      type: select_multiple
+      options:
+      - Perimeter and Fencing
+      - Entry Points
+      - Parking and Loading Areas
+      - Interior Spaces
+      - Storage Areas
+      - Utilities and Equipment
+      - Other
+      required: true
+    - id: 8
+      name: items_checked
+      label: Security Items Checked
+      hint: Select every security item that was verified during the inspection.
+      type: select_multiple
+      options:
+      - Doors and Locks
+      - Windows
+      - Lighting
+      - Access Control
+      - Surveillance Cameras
+      - Alarms
+      - Other
+      required: true
+    - id: 9
+      name: findings
+      label: Findings
+      hint: Describe any security issues, damage, or vulnerabilities you found.
+      type: note
+      options: []
+      required: true
     - id: 10
-      name: inspection_area
-      label: inspection_area
-      hint: null
-      type: select_multiple
-      options:
-      - General
-      - Specific
-      - Other
-      required: false
+      name: actions_taken
+      label: Actions Taken
+      hint: Describe the corrective actions taken immediately or scheduled to be completed.
+      type: note
+      options: []
+      required: true
     - id: 11
-      name: inspection_items
-      label: inspection_items
-      hint: null
-      type: select_multiple
-      options:
-      - Door
-      - Window
-      - Other
+      name: incidents
+      label: Incidents or Near Misses
+      hint: Optional. Note any incidents, break-ins, or near misses observed during the inspection.
+      type: note
+      options: []
       required: false
     - id: 12
-      name: findings
-      label: findings
-      hint: null
-      type: text
+      name: recommendations
+      label: Recommendations
+      hint: Optional. Suggest improvements for the facility's physical security.
+      type: note
       options: []
       required: false
     - id: 13
-      name: actions_taken
-      label: actions_taken
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else worth recording about the inspection.
+      type: note
       options: []
       required: false
     - id: 14
-      name: incidents
-      label: incidents
-      hint: null
+      name: supervisor_signature
+      label: Supervisor Signature
+      hint: Type your full name to confirm the inspection record is complete and accurate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: recommendations
-      label: recommendations
-      hint: null
+      name: reviewer_name
+      label: Reviewing Manager
+      hint: Name of the manager responsible for reviewing this inspection record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: comments
-      label: comments
-      hint: null
-      type: text
+      name: review_date
+      label: Review Date
+      hint: The date the inspection record was reviewed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 17
-      name: supervisor_signature_2
-      label: supervisor_signature_2
-      hint: null
-      type: text
+      name: review_comments
+      label: Review Comments
+      hint: Optional. Notes from the reviewing manager on the findings and actions.
+      type: note
       options: []
       required: false
     - id: 18
-      name: date_of_review
-      label: date_of_review
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: time_of_review
-      label: time_of_review
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: reviewer
-      label: reviewer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: reviewer_position
-      label: reviewer_position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: reviewer_signature
-      label: reviewer_signature
-      hint: null
+      label: Reviewing Manager Signature
+      hint: Type your full name to confirm the review is complete.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

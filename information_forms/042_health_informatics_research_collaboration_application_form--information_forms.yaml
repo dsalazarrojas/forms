@@ -1,192 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: health_informatics_research_collaboration_application_form
+    title: Health Informatics Research Collaboration Application Form
     pages:
     - id: 1
-      name: research_institution
-      label: Research Institution
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Enter your full name.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: contact_email
-      label: Contact Email
-      hint: null
+      name: applicant_email
+      label: Email Address
+      hint: Enter a valid email address where we can reach you about your application.
       type: email
       options: []
       required: true
+    - id: 3
+      name: applicant_role
+      label: Your Role
+      hint: Enter your role, such as principal investigator, co-investigator, researcher, data analyst, or clinician.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: role
-      label: Role
-      hint: null
+      name: institution
+      label: Institution
+      hint: Enter the institution or organization you are affiliated with.
       type: text
       options: []
       required: true
     - id: 5
       name: department
       label: Department
-      hint: null
+      hint: Enter the department you work in, if applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
       name: project_title
       label: Project Title
-      hint: null
+      hint: Enter a short title for the health informatics research project.
       type: text
       options: []
       required: true
     - id: 7
-      name: research_collaboration
-      label: Research Collaboration
-      hint: null
+      name: project_description
+      label: Project Description
+      hint: Summarize the project, including the research questions, methods, and goals.
       type: text
       options: []
       required: true
     - id: 8
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: collaboration_goals
+      label: What Do You Want From the Collaboration?
+      hint: Describe the collaboration you are seeking, such as data access, expertise, software, or an institutional partnership.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
+      name: data_required
+      label: Data or Resources Needed
+      hint: Describe the data, datasets, or resources you would need access to for this project.
+      type: text
       options: []
       required: false
     - id: 10
-      name: collaboration_start_date
-      label: Collaboration Start Date
-      hint: null
-      type: date
+      name: technical_requirements
+      label: Technical Requirements
+      hint: List any software, hardware, or computing infrastructure the project requires.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: collaboration_end_date
-      label: Collaboration End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 12
       name: funding_source
       label: Funding Source
-      hint: null
+      hint: Select the source of funding for this project.
       type: select_one
       options:
       - Government
       - Industry
+      - Nonprofit
+      - Self-funded or internal
       - Other
       required: true
-    - id: 13
-      name: collaboration_funding
-      label: Collaboration Funding
-      hint: null
+    - id: 12
+      name: personnel_roles
+      label: Personnel Roles
+      hint: Select the roles that will be involved in the project. Choose all that apply.
       type: select_multiple
       options:
-      - Government
-      - Industry
-      - Other
+      - Principal investigator
+      - Co-investigator
+      - Researcher
+      - Data analyst
+      - Clinician
+      - Student
+      required: false
+    - id: 13
+      name: planned_start_date
+      label: Planned Start Date
+      hint: Enter when the collaboration is expected to begin, if known.
+      type: date
+      options: []
       required: false
     - id: 14
-      name: project_description
-      label: Project Description
-      hint: null
-      type: text
+      name: expected_end_date
+      label: Expected End Date
+      hint: Enter when the collaboration is expected to end, if known.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 15
-      name: collaboration_description
-      label: Collaboration Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: technical_requirements
-      label: Technical Requirements
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: collaboration_technical_requirements
-      label: Collaboration Technical Requirements
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: personnel
-      label: Personnel
-      hint: null
-      type: select_multiple
-      options:
-      - PI
-      - Co-PI
-      - Researcher
-      - Other
-      required: true
-    - id: 19
-      name: collaborators
-      label: Collaborators
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: contact_role
-      label: Contact Role
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 24
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Add any other information that would help us review your application.
       type: text
       options: []
       required: false

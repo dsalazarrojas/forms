@@ -1,195 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: legal_service_complaint_form
+    title: Legal Service Complaint Form
     pages:
     - id: 1
-      name: complaint_details
-      label: Complaint details
-      hint: null
+      name: complainant_name
+      label: Your Full Name
+      hint: As you would like it to appear in the response. You may write Anonymous if your policy allows it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: description
-      label: Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: complaint_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Legal Issues
-      - Business Matters
-      - Other (please specify)
-      required: false
-    - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: complainant_email
+      label: Email Address
+      hint: For acknowledgment and follow-up. Leave blank only if filing anonymously.
       type: email
       options: []
       required: false
-    - id: 5
-      name: phone
-      label: Phone
-      hint: null
+    - id: 3
+      name: complainant_phone
+      label: Phone Number
+      hint: Optional number for clarifying questions about your complaint.
       type: text
       options: []
       required: false
-    - id: 6
+    - id: 4
+      name: complaint_category
+      label: Complaint Category
+      hint: Choose the area that best fits your concern.
+      type: select_one
+      options:
+      - Communication and Responsiveness
+      - Fees and Billing
+      - Quality of Advice or Representation
+      - Professional Conduct
+      - Delay and Case Management
+      - Other
+      required: true
+    - id: 5
       name: date_of_occurrence
-      label: Date of occurrence
-      hint: null
+      label: Date of Occurrence
+      hint: When the issue occurred or when you first became aware of it.
       type: date
       options: []
       required: false
-    - id: 7
-      name: time_of_occurrence
-      label: Time of occurrence
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: address
-      label: Address
-      hint: null
+    - id: 6
+      name: matter_reference
+      label: Matter or Case Reference
+      hint: File number, matter name, or lawyer name if known.
       type: text
       options: []
+      required: false
+    - id: 7
+      name: complaint_details
+      label: Complaint Details
+      hint: Describe what happened in your own words. Include relevant dates and what outcome you seek.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: desired_outcome
+      label: Desired Outcome
+      hint: What would resolve this for you, e.g. explanation, apology, fee review, or corrective action.
+      type: select_one
+      options:
+      - Explanation of what happened
+      - Apology
+      - Fee Adjustment or Refund Review
+      - Corrective Action on My Matter
+      - No Specific Outcome — Information Only
       required: false
     - id: 9
-      name: assigned_to
-      label: Assigned to
-      hint: null
-      type: select_one
-      options:
-      - Lawyer 1
-      - Lawyer 2
-      - Lawyer 3
+      name: supporting_documents
+      label: Supporting Documents
+      hint: List any documents you will provide separately, such as correspondence or invoices. Do not upload sensitive originals here.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: complaint_status
-      label: Complaint status
-      hint: null
+      name: consent_to_contact
+      label: Consent to Be Contacted
+      hint: Confirm how the complaints team may contact you about this matter.
       type: select_one
       options:
-      - Open
-      - Closed
-      - On-going
-      required: false
-    - id: 11
-      name: priority
-      label: Priority
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 12
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: attachments
-      label: Attachments
-      hint: null
-      type: select_multiple
-      options:
-      - Documents
-      - Images
-      - Audio Files
-      required: false
-    - id: 14
-      name: attachment_1
-      label: Attachment 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: attachment_2
-      label: Attachment 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: attachment_3
-      label: Attachment 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: attachment_4
-      label: Attachment 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: attachment_5
-      label: Attachment 5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: attachment_6
-      label: Attachment 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: attachment_7
-      label: Attachment 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: attachment_8
-      label: Attachment 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: attachment_9
-      label: Attachment 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: attachment_10
-      label: Attachment 10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: attachment_11
-      label: Attachment 11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: attachment_12
-      label: Attachment 12
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Yes — Contact me by email or phone
+      - Email only
+      - Do not contact me — record my concern only
+      required: true

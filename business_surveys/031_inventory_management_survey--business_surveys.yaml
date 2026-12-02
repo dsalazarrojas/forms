@@ -1,68 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: inventory_management_survey
+    title: Inventory Item Details Survey
     pages:
     - id: 1
       name: inventory_item_name
-      label: item_name
-      hint: null
+      label: Item Name
+      hint: The name the item is known by in your catalog or purchase orders, exactly as staff would search for it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: item_price
-      label: item_price
-      hint: null
+      label: Unit Price
+      hint: Current selling price per unit in your local currency. Enter 0 if the item is internal-use only.
       type: number
       options: []
       required: false
     - id: 3
       name: item_description
-      label: item_description
-      hint: null
+      label: Item Description
+      hint: One or two sentences covering what the item is, its size or model, and anything that distinguishes it from similar items.
       type: text
       options: []
       required: false
     - id: 4
       name: item_type
-      label: item_type
-      hint: null
-      type: text
-      options: []
+      label: Item Type
+      hint: Pick the category that best fits how the item is used in the business.
+      type: select_one
+      options:
+      - Raw Material
+      - Finished Product
+      - Component or Part
+      - Consumable Supply
+      - Service
+      - Other
       required: false
     - id: 5
       name: item_stock_status
-      label: stock_status
-      hint: null
+      label: Stock Status
+      hint: The item's availability right now. Use Backordered when stock is on order but promised to customers.
       type: select_one
       options:
-      - available
-      - out of stock
-      - backordered
-      - discontinued
-      required: false
+      - Available
+      - Out of Stock
+      - Backordered
+      - Discontinued
+      required: true
     - id: 6
       name: item_location
-      label: item_location
-      hint: null
+      label: Storage Location
+      hint: Where the item is physically kept, using your site's standard aisle, shelf, or bin code if one exists.
       type: text
       options: []
       required: false
     - id: 7
       name: business_owner
-      label: owner
-      hint: null
+      label: Owning Team
+      hint: Select every team responsible for ordering or maintaining this item.
       type: select_multiple
       options:
-      - owner 1
-      - owner 2
-      - owner 3
+      - Purchasing / Procurement
+      - Warehouse Operations
+      - Sales Team
+      - Store or Branch Manager
+      - E-commerce Team
+      - External Supplier
       required: false
     - id: 8
       name: stock_count
-      label: count
-      hint: null
+      label: Quantity On Hand
+      hint: The counted units physically in stock at the time you complete this survey, not the quantity showing in any system.
       type: number
       options: []
       required: false

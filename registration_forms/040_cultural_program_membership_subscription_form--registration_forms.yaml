@@ -1,188 +1,178 @@
 inputSchema:
   type: object
   properties:
-    title: cultural_program_membership_subscription_form
+    title: Cultural Program Membership Subscription
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We'll send your membership confirmation and renewal notices to this address.
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Enter a phone number where we can reach you about your membership.
       type: text
       options: []
       required: true
     - id: 5
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter your birth date (MM/DD/YYYY). Some member rates are age-based.
       type: date
       options: []
       required: true
     - id: 6
       name: membership_type
       label: Membership Type
-      hint: null
+      hint: Choose the membership category that fits you.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Individual
+      - Family
+      - Student
+      - Senior
       required: true
     - id: 7
       name: program_name
-      label: Program Name
-      hint: null
+      label: Cultural Program
+      hint: Enter the name of the cultural program you are joining.
       type: text
       options: []
       required: true
     - id: 8
       name: organization
       label: Organization
-      hint: null
+      hint: Optional. If applying on behalf of an organization, enter its name.
       type: text
       options: []
-      required: true
+      required: false
     - id: 9
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Optional. If applying for an organization, enter the person we should contact.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
       name: membership_term
       label: Membership Term
-      hint: null
-      type: select_multiple
+      hint: Select the term length for your subscription.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - 3 Months
+      - 6 Months
+      - 1 Year
+      - 2 Years
+      required: true
     - id: 11
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how you will pay your membership fee.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Credit Card
+      - Bank Transfer
+      - Cash
+      - Check
       required: true
     - id: 12
       name: payment_date
       label: Payment Date
-      hint: null
+      hint: Enter the date your payment was made or is scheduled.
       type: date
       options: []
       required: true
     - id: 13
       name: membership_fee
       label: Membership Fee
-      hint: null
+      hint: Enter the published fee for the membership type and term you selected.
       type: number
       options: []
       required: true
     - id: 14
       name: payment_amount
       label: Payment Amount
-      hint: null
+      hint: Enter the amount you are actually paying. It should match the membership fee.
       type: number
       options: []
       required: true
     - id: 15
       name: tax_id
       label: Tax ID
-      hint: null
+      hint: Optional. Enter the organization's tax ID only if you are applying on behalf of an organization and need an invoice or receipt.
       type: text
       options: []
       required: false
     - id: 16
-      name: tax_id_type
-      label: Tax ID Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: tax_id_number
-      label: Tax ID Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: address
-      label: Address
-      hint: null
+      label: Street Address
+      hint: Enter your street address for membership mailings.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: city
+      label: City
+      hint: Enter your city.
+      type: text
+      options: []
+      required: true
+    - id: 18
+      name: state
+      label: State / Province
+      hint: Enter your state or province.
       type: text
       options: []
       required: true
     - id: 19
-      name: city
-      label: City
-      hint: null
+      name: zip
+      label: ZIP / Postal Code
+      hint: Enter your ZIP or postal code.
       type: text
       options: []
       required: true
     - id: 20
-      name: state
-      label: State
-      hint: null
+      name: country
+      label: Country
+      hint: Enter your country.
       type: text
       options: []
       required: true
     - id: 21
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: country
-      label: Country
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: email
-      label: Email
-      hint: null
+      name: alternate_email
+      label: Alternate Email
+      hint: Optional. A second email in case your primary address changes.
       type: email
       options: []
       required: false
-    - id: 24
+    - id: 22
       name: phone
-      label: Phone
-      hint: null
+      label: Alternate Phone
+      hint: Optional. A backup phone number.
       type: text
       options: []
       required: false
-    - id: 25
+    - id: 23
       name: message
-      label: Message
-      hint: null
-      type: note
+      label: Additional Comments
+      hint: Optional. Add any questions or notes about your membership.
+      type: text
       options: []
       required: false

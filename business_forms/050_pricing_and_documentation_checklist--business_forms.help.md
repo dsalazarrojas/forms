@@ -1,45 +1,35 @@
-# pricing_and_documentation_checklist - Help Guide
+# Pricing And Documentation Checklist - Help Guide
+
 ## Purpose
-The purpose of this form is to gather project information for pricing and documentation purposes. This includes details about the project, its status, pricing, and project manager information.
+This checklist confirms that a quote package is complete, consistent, and internally approved before it goes to a customer. Sales engineers, estimators, and project managers run through it when preparing a priced proposal, marking each element from line-item costs to payment terms as done or outstanding. The finished record shows a reviewer exactly what was checked, what is attached, and who still needs to sign off.
 
 ## How To Complete This Form
-To complete this form, please follow the instructions below:
-
-1. Start by reviewing the project details page and enter your project's title, status, and any additional comments.
-2. Move on to the project status page, where you will select the current status of your project and enter any relevant comments or notes.
-3. Enter pricing details, such as any costs or expenses associated with the project.
-4. Provide documentation information, such as any relevant files or notes.
-5. Enter project manager information, including their name, status, and contact details.
-6. Review and verify project status information, including status, verification date and time, and any comments or notes.
+1. Identify the project, client, and the quote version being reviewed so the checklist maps to one specific package.
+2. Work down the checklist items (cost items, discounts, taxes and fees, payment terms, scope document) and set each to its real status.
+3. Tick every supporting document actually attached to the package.
+4. Record where internal approval stands and explain any conditions or open items in the notes.
 
 ## Field-by-Field Explanation
-### Project Details
-* **project_details**: Enter a brief description of the project.
-### Project Status
-* **project_status**: Select the current status of your project (Active or Inactive).
-* **project_status_comment**: Enter any comments or notes related to the project status.
-### Pricing Details
-* **pricing_details**: Enter any pricing information related to the project.
-### Documentation
-* **documentation**: Enter any documentation information related to the project.
-### Project Manager Information
-* **project_manager_name**: Select whether the project manager is available (Yes or No).
-* **project_manager_email**: Enter the project manager's email address.
-* **project_manager_phone**: Enter the project manager's phone number.
-### Project Status
-* **project_status_date**: Enter the date when the project status was last updated.
-* **project_status_time**: Enter the time when the project status was last updated.
-* **project_status_note**: Enter any notes or comments related to the project status.
-* **project_status_comment**: Enter any comments or notes related to the project status.
-* **project_status_description**: Enter a description of the project status.
-### Project Manager Status
-* **project_manager_status**: Select the current status of the project manager (Active or Inactive).
-* **project_manager_comment**: Enter any comments or notes related to the project manager's status.
-### Verification
-* **project_status_readiness**: Select the readiness of the project status (Active or Inactive).
-* **project_status_review**: Select the review status of the project (Active or Inactive).
-* **project_status_verification**: Select the verification status of the project (Active or Inactive).
-* **project_status_verification_date**: Enter the date when the project verification was done.
-* **project_status_verification_time**: Enter the time when the project verification was done.
-* **project_status_verification_note**: Enter any notes or comments related to the project verification.
-* **project_status_verification_comment**: Enter any comments or notes related to the project verification.
+* **Project Or Deal Name** (text, required): Ties the checklist to one opportunity.
+* **Client Name** (text, required): Who will receive the package.
+* **Prepared By** (text, required): The person responsible for assembling it.
+* **Contact Email** (email, required): Where reviewers send questions.
+* **Quote Date** (date, optional): Issue date of the current version.
+* **Quote Version** (text, optional): Revision label preventing reviews of stale drafts.
+* **Cost Items Documented** (select one, optional): Whether every line has description, quantity, and unit price.
+* **Discounts Approved** (select one, optional): Confirms nonstandard discounts have the required sign-off.
+* **Taxes And Fees Checked** (select one, optional): Whether taxes, shipping, and fees were calculated for the delivery location.
+* **Payment Terms Included** (select one, optional): Whether payment schedule and due dates are stated.
+* **Scope Document Ready** (select one, optional): Whether the scope summary matches what was quoted.
+* **Supporting Documents Attached** (select multiple, optional): The attachments currently in the package.
+* **Internal Approval Status** (select one, optional): Progress through your own sign-off chain.
+* **Review Notes** (note, optional): Conditions, open items, or approver comments.
+
+## Tips
+* Complete the checklist against the exact PDF or file the customer will receive, not an earlier draft.
+* If any item is pending, note who owns it and the expected date so the package does not stall silently.
+
+## Before publishing
+* This checklist is an internal quality gate only. Completing it does not approve pricing, authorize discounts, or create a binding offer; quotes become binding solely through your formal approval and signature process.
+* Have finance confirm how taxes and fees should be handled for each jurisdiction you sell in before publishing, since this form records status but performs no calculations.
+* Keep customer-specific figures out of any shared copy of this template; the system of record for final pricing should be your CPQ or ERP, not this form.

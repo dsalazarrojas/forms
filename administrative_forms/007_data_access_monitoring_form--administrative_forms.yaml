@@ -1,96 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: data_access_monitoring_form
+    title: Data Access Monitoring Log
     pages:
     - id: 1
       name: user_request
-      label: User Request
-      hint: null
+      label: Requested By
+      hint: Full name or username of the person requesting access
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: access_level
-      label: Access Level
-      hint: null
+      label: Access Level Requested
+      hint: Select the permission level being requested for this access
       type: select_one
       options:
-      - High
-      - Low
-      required: false
+      - View Only
+      - Standard
+      - Elevated
+      - Administrator
+      required: true
     - id: 3
       name: access_date
       label: Access Date
-      hint: null
+      hint: Date when access occurred or is requested (MM/DD/YYYY)
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: access_time
       label: Access Time
-      hint: null
+      hint: Time of access in local time (e.g., 09:30 AM)
       type: time
       options: []
       required: false
     - id: 5
       name: data_classification
       label: Data Classification
-      hint: null
+      hint: Select all classifications that apply to the data being accessed
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Public
+      - Internal
+      - Confidential
+      - Restricted
+      required: true
     - id: 6
       name: access_method
       label: Access Method
-      hint: null
+      hint: How was or will access be performed
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - On-Site Terminal
+      - VPN / Remote
+      - API / System Account
+      - Cloud Console
+      required: true
     - id: 7
       name: access_location
       label: Access Location
-      hint: null
+      hint: Physical or system location where access took place
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Headquarters
+      - Remote Office
+      - Data Center
+      - Cloud Environment
       required: false
     - id: 8
       name: access_justification
-      label: Access Justification
-      hint: null
+      label: Business Justification
+      hint: Briefly explain why this access is needed and what task it supports
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: access_reviewed_by
+      label: Reviewed By
+      hint: Name of the supervisor or data owner who reviewed the request
       type: text
       options: []
       required: false
-    - id: 9
-      name: access_reviewed_by
-      label: Access Reviewed By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 10
       name: access_approved_by
-      label: Access Approved By
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: Approved By
+      hint: Name of the authorizing manager who approved the access
+      type: text
+      options: []
       required: false
     - id: 11
-      name: access_denied_by
-      label: Access Denied By
-      hint: null
+      name: access_decision
+      label: Access Decision
+      hint: Final outcome of the access request review
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Approved
+      - Approved with Conditions
+      - Denied
+      - Pending Review
+      required: true

@@ -1,82 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: wire_mesh_material_inquiry_form
+    title: Wire Mesh Material Inquiry Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so our team can respond to you directly
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Enter your email address for a written response
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number if you would like a callback
       type: text
       options: []
       required: false
-    - id: 2
-      name: material_type
-      label: Material Type
-      hint: null
-      type: select_one
-      options:
-      - Wire Mesh
-      - Aluminum
-      - Copper
-      required: false
-    - id: 3
-      name: specifications
-      label: Specifications
-      hint: null
-      type: select_multiple
-      options:
-      - Wire Thickness
-      - Mesh Opening
-      required: false
     - id: 4
-      name: price_range
-      label: Price Range
-      hint: null
-      type: number
+      name: company_name
+      label: Company or Organization
+      hint: Enter your company name, or leave blank if ordering as an individual
+      type: text
       options: []
       required: false
     - id: 5
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: inquiry_type
-      label: Inquiry Type
-      hint: null
+      name: material_type
+      label: Material Type
+      hint: Select the wire mesh material you are inquiring about
       type: select_one
       options:
-      - Material Inquiry
-      - Price Inquiry
+      - Stainless Steel Wire Mesh
+      - Galvanized Steel Wire Mesh
+      - Aluminum Wire Mesh
+      - Copper / Brass Wire Mesh
+      - Other — describe below
+      required: true
+    - id: 6
+      name: specifications
+      label: Specifications Needed
+      hint: Select the specifications you need details on
+      type: select_multiple
+      options:
+      - Wire Diameter / Thickness
+      - Mesh Opening / Aperture
+      - Weave Type
+      - Roll or Panel Size
+      - Coating or Finish
+      - Other
       required: false
     - id: 7
-      name: available_at
-      label: Available At
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: inquiry_type
+      label: What Do You Need?
+      hint: Select the kind of information you are looking for
+      type: select_one
+      options:
+      - Product availability and lead time
+      - Pricing and quote
+      - Technical specifications or datasheet
+      - Custom fabrication inquiry
+      - Other
+      required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: quantity_and_deadline
+      label: Quantity and Deadline
+      hint: Describe the quantity you need and when you need it (e.g., 50 sq m by June 30)
+      type: text
       options: []
       required: false
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      name: inquiry_details
+      label: Details of Your Inquiry
+      hint: Provide the full details of what you need — application, dimensions, standards, or budget
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Select how you would like us to reply
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either is fine
       required: false

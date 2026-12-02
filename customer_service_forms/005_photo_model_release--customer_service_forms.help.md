@@ -1,53 +1,40 @@
-# photo model release - Help Guide
+# Photo and Model Usage Release - Help Guide
+
 ## Purpose
-The Photo Model Release form is used to obtain consent from customers or models for the usage of their images in various photo shoots, events, or situations where images are captured.
+
+This release records a person's permission to use photographs in which they appear, defining how far that permission extends before any image is published. It is completed by the photographed person — or their parent or guardian if the subject is a minor — at the time of the shoot or event. The signed record protects both sides: the organization knows exactly what it may publish, and the signer keeps proof of what they agreed to.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the customer's name.
-2. Provide the date of the photo shoot or event.
-3. Enter the customer's email address.
-4. Provide their phone number.
-5. Describe the photo release terms.
-6. Sign and date the photo release.
-7. Sign as a witness (if required).
-8. Review the form for accuracy and completeness before submission.
+1. Enter the full legal name of the person photographed (or the parent/guardian for minors).
+2. Add the date of the session and, optionally, an email so we can send you a copy.
+3. Select the usage rights being granted — read each option carefully.
+4. Describe the shoot or event so this release can be matched to specific photos later.
+5. Read the "What You Are Agreeing To" summary, then type your full name as your signature (required).
+6. A staff witness signs only when policy requires it.
 
 ## Field-by-Field Explanation
-### **Customer Name** (`customer_name`, text, optional)
-Enter the name of the customer or model whose image is being captured.
 
-### **Date** (`date`, date, optional)
-Provide the date of the photo shoot or event.
-
-### **Email** (`email`, email, optional)
-Enter the customer's email address.
-
-### **Phone** (`phone`, text, optional)
-Provide the customer's phone number.
-
-### **Photo Release** (`photo_release`, text, optional)
-Describe the terms of the photo release, including the intended use of the images and any specific conditions or restrictions.
-
-### **Release Date** (`photo_release_date`, date, optional)
-Enter the date of the photo release.
-
-### **Model Details** (`model_details`, text, optional)
-Provide any additional details about the model, such as their contact information or any specific requirements.
-
-### **Agreement** (`agreement`, note, optional)
-This field is reserved for any additional comments, terms, or agreements between the model and the photographer or event organizer.
-
-### **Customer Signature** (`customer_signature`, text, optional)
-Sign the form to indicate consent to the photo release terms.
-
-### **Witness Signature** (`witness_signature`, text, optional)
-If required, sign as a witness to the photo release terms.
+* **Model Name (or Parent/Guardian)** (text, required): The person whose image is covered by this release.
+* **Date of Photo Session** (date, required): When the photographs were taken.
+* **Email Address** (email): Optional; used to deliver a copy of the signed release.
+* **Phone Number** (text): Optional contact number.
+* **Usage Rights Granted** (select_one, required): From internal-only use through all uses without time limit.
+* **Date Signed** (date, required): The date consent was given.
+* **Shoot or Event Description** (text): Session name and location for matching photos to this release.
+* **What You Are Agreeing To** (note): Plain-language summary of the consent — read before signing.
+* **Signature (Type Your Full Name)** (text, required): Typed signature confirming consent.
+* **Witness Signature (If Required)** (text): Staff witness when needed.
 
 ## Tips
-* Review the form carefully before submission to ensure accurate and complete information.
-* Ensure that all fields are filled in accurately and truthfully.
-* Understand the implications of the photo release terms before signing.
-* Obtain the necessary signatures to validate the photo release.
-* Keep a copy of the completed form for your records.
+
+* Choose the narrowest usage category you are comfortable with — you can always grant more rights later, but withdrawing published images is much harder.
+* Minors cannot sign for themselves: a parent or legal guardian must complete and sign the form.
+* Ask for the emailed copy and file it with your records; it is your evidence of what was agreed.
+
+## Before publishing
+
+- Have counsel review the release language for your jurisdiction — this form records consent but is not a substitute for a lawyer-drafted model release, and typed signatures may need to meet local e-signature rules to be enforceable.
+- For commercial advertising use, check publicity-rights and data-protection requirements (which vary by state and country) before relying on this record alone.
+- Never publish images of minors without a guardian-signed release on file, regardless of verbal consent on the day.
+- Store signed releases with the photo files they cover, and honor withdrawal requests by removing future uses even where past publication cannot be undone.

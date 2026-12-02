@@ -181,42 +181,42 @@ inputSchema:
       name: examination_fee
       label: Examination Fee
       hint: Cost in dollars
-      type: text
+      type: number
       options: []
       required: false
     - id: 25
       name: treatment_cost
       label: Treatment Cost
       hint: Cost in dollars
-      type: text
+      type: number
       options: []
       required: false
     - id: 26
       name: medication_cost
       label: Medication Cost
       hint: Cost in dollars
-      type: text
+      type: number
       options: []
       required: false
     - id: 27
       name: testing_cost
       label: Diagnostic Testing Cost
       hint: Cost in dollars
-      type: text
+      type: number
       options: []
       required: false
     - id: 28
       name: other_costs
       label: Other Costs
       hint: Additional expenses
-      type: text
+      type: number
       options: []
       required: false
     - id: 29
       name: total_claim_amount
       label: Total Claim Amount
       hint: Sum of all costs
-      type: text
+      type: number
       options: []
       required: true
     - id: 30
@@ -235,8 +235,8 @@ inputSchema:
       hint: Pre-existing status
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - No - not pre-existing
+      - Yes - pre-existing condition
       - Unsure
       required: true
     - id: 32
@@ -284,7 +284,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I declare
-      - 'False'
+      - No - I cannot declare
       required: true
     - id: 37
       name: policyholder_signature

@@ -1,106 +1,91 @@
-# wholesale_chocolate_order - Help Guide
-## Purpose
-## How To Complete This Form
-## Field-by-Field Explanation
-## Tips
+# Wholesale Chocolate Order Form - Help Guide
 
-* **Order Details** (1): 
+## Purpose
+
+This form is used by wholesale buyers — retail shops, cafés, and gift resellers — to place bulk chocolate orders with a manufacturer or distributor. The person placing the order provides their contact details, the delivery address, and the products and quantities they want. It also collects payment method, payment terms, and shipping preference so the order can be invoiced and fulfilled correctly.
+
+## How To Complete This Form
+
+Start by listing the chocolate products and quantities you want in **Products Ordered**, then fill in the delivery address and your contact details. Choose your payment method, payment terms, and shipping method from the dropdowns. Review the order and submit; you will receive confirmation at the contact email you provide.
+
+## Field-by-Field Explanation
+
+* **Products Ordered** (1):
   * Type: text
   * Required: true
-  * Purpose: Enter a brief description of your order, including product details and quantities.
-* **Shipping Address** (2): 
+  * Purpose: List each chocolate product and the quantity you want, one item per line.
+* **Shipping Address** (2):
   * Type: text
   * Required: true
-  * Purpose: Enter the shipping address for your order.
-* **Shipping City** (3): 
+  * Purpose: Enter the street address where the order should be delivered.
+* **Shipping City** (3):
   * Type: text
   * Required: true
-  * Purpose: Enter the city for your shipping address.
-* **Shipping State** (4): 
+  * Purpose: Enter the city for the delivery address.
+* **Shipping State** (4):
   * Type: text
   * Required: true
-  * Purpose: Enter the state for your shipping address.
-* **Shipping Zip** (5): 
-  * Type: number
+  * Purpose: Enter the state or province for the delivery address.
+* **Shipping Zip Code** (5):
+  * Type: text
   * Required: true
-  * Purpose: Enter the zip code for your shipping address.
-* **Shipping Country** (6): 
+  * Purpose: Enter the postal code for the delivery address.
+* **Shipping Country** (6):
   * Type: select_one
   * Required: true
-  * Purpose: Select the country for your shipping address.
-* **Order Comments** (7): 
-  * Type: note
-  * Required: false
-  * Purpose: Enter any additional comments or notes about your order.
-* **Contact Person** (8): 
-  * Type: select_one
+  * Purpose: Select the country where the order will be delivered.
+* **Contact Name** (7):
+  * Type: text
   * Required: true
-  * Purpose: Select the person responsible for the order.
-* **Contact E-mail** (9): 
+  * Purpose: Enter the full name of the person placing the order.
+* **Contact Email** (8):
   * Type: email
   * Required: true
-  * Purpose: Enter the email address for the contact person.
-* **Contact Phone** (10): 
+  * Purpose: Enter the email address for order confirmation and invoices.
+* **Contact Phone** (9):
   * Type: text
   * Required: false
-  * Purpose: Enter the phone number for the contact person.
-* **Order Items** (11): 
+  * Purpose: Enter a phone number in case we need to reach you about the order.
+* **Estimated Total Units** (10):
   * Type: number
   * Required: false
-  * Purpose: Enter the number of items being ordered.
-* **Order Total** (12): 
-  * Type: number
-  * Required: true
-  * Purpose: Enter the total value of the order.
-* **Order Date** (13): 
+  * Purpose: Enter the approximate number of units in the order, if you already know it.
+* **Order Date** (11):
   * Type: date
   * Required: true
-  * Purpose: Enter the date the order was placed.
-* **Order Time** (14): 
+  * Purpose: Enter the date the order is placed; defaults to today.
+* **Preferred Delivery Time** (12):
   * Type: time
-  * Required: true
-  * Purpose: Enter the time the order was placed.
-* **Order Notes** (15): 
-  * Type: note
   * Required: false
-  * Purpose: Enter any additional notes about the order.
-* **Payment Method** (16): 
+  * Purpose: Enter a preferred time window for delivery, if you have one.
+* **Payment Method** (13):
   * Type: select_one
   * Required: true
-  * Purpose: Select the payment method for your order.
-* **Payment Terms** (17): 
-  * Type: select_multiple
-  * Required: false
-  * Purpose: Select the payment terms for your order (e.g., COD, Prepay, Postpay).
-* **Shipping Method** (18): 
+  * Purpose: Select how you plan to pay for this order.
+* **Payment Terms** (14):
   * Type: select_one
   * Required: true
-  * Purpose: Select the shipping method for your order.
-* **Order Status** (19): 
+  * Purpose: Select the agreed payment terms for this wholesale order.
+* **Shipping Method** (15):
   * Type: select_one
   * Required: true
-  * Purpose: Select the status of your order (e.g., In Progress, Shipped, Delivered).
-* **Order Notes 2** (20): 
-  * Type: note
-  * Required: false
-  * Purpose: Enter any additional notes about the order.
-* **Order Date 2** (21): 
-  * Type: date
-  * Required: false
-  * Purpose: Enter the date the order was placed (if different from the original order date).
-* **Order Notes 2** (22): 
-  * Type: note
-  * Required: false
-  * Purpose: Enter any additional notes about the order.
-* **Order Total 2** (23): 
+  * Purpose: Select how the order should be shipped; chocolate is temperature sensitive.
+* **Order Total** (16):
   * Type: number
   * Required: false
-  * Purpose: Enter the total value of the order (if different from the original order total).
-* **Payment Terms 2** (24): 
-  * Type: select_multiple
+  * Purpose: Enter the order total here if you already have a quote.
+* **Order Notes** (17):
+  * Type: text
   * Required: false
-  * Purpose: Select the payment terms for the order (if different from the original payment terms).
-* **Shipping Method 2** (25): 
-  * Type: select_one
-  * Required: false
-  * Purpose: Select the shipping method for your order (if different from the original shipping method).
+  * Purpose: Enter anything else we should know about this order.
+
+## Tips
+
+* Have your wholesale account or resale number ready if your business has one.
+* If you are ordering multiple products, list each one with its quantity on its own line to avoid backorders.
+* For very large orders, contact the sales team directly to confirm pricing, minimums, and lead time before submitting.
+* Chocolate can melt in warm weather; consider Refrigerated or Express shipping during hot months.
+
+## Before publishing
+
+Confirm your minimum order quantities and case/unit pack sizes and state them on your storefront or ordering page before going live, so buyers know the order threshold. Because chocolate is temperature sensitive, explain which shipping methods are available and whether refrigerated or expedited shipping is required for warm regions. Keep current allergen and ingredient statements available so wholesale buyers can verify the products suit their customers — do not claim certifications (such as organic or Kosher) you do not actually hold. Review your payment terms (Prepay, Net 30, Net 60, COD) with your finance team before publishing; submitting this form does not by itself create a binding contract.

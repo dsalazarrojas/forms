@@ -1,96 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: toasting-2020
+    title: Toastmasters District 81 Division Director Report July 2020
     pages:
     - id: 1
-      name: district_id
-      label: district-id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 2
-      name: division_name
-      label: division-name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: year
-      label: year
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: reporting_period_start
-      label: reporting-period-start
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Date this report is being submitted
       type: date
       options: []
       required: true
+    - id: 2
+      name: division_director_name
+      label: Division Director Name
+      hint: Full name of the Division Director submitting this report
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: division_name
+      label: Division Name
+      hint: Select or enter your division (for example, Division A)
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: district_number
+      label: District Number
+      hint: Enter 81 for District 81
+      type: number
+      options: []
+      required: true
     - id: 5
-      name: reporting_period_end
-      label: reporting-period-end
-      hint: null
+      name: reporting_period_start
+      label: Reporting Period Start
+      hint: First day covered by this report
       type: date
       options: []
       required: true
     - id: 6
-      name: district_division
-      label: district-division
-      hint: null
-      type: text
+      name: reporting_period_end
+      label: Reporting Period End
+      hint: Last day covered by this report
+      type: date
       options: []
       required: true
     - id: 7
-      name: report_by
-      label: report-by
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: club_id
-      label: club-id
-      hint: null
+      name: clubs_in_division
+      label: Number of Clubs in Division
+      hint: Total clubs currently active in your division
       type: number
       options: []
-      required: true
+      required: false
+    - id: 8
+      name: club_highlights
+      label: Club Highlights
+      hint: Briefly note achievements, new clubs, or notable events this period
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: club_name
-      label: club-name
-      hint: null
+      name: challenges_and_needs
+      label: Challenges and Support Needs
+      hint: Describe challenges faced and support needed from the district
       type: text
       options: []
       required: false
     - id: 10
-      name: member_name
-      label: member-name
-      hint: null
+      name: goals_next_period
+      label: Goals for Next Period
+      hint: Key goals or plans for the upcoming reporting period
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: club_name_2
-      label: club-name
-      hint: null
+      name: submitted_by
+      label: Submitted By
+      hint: Name of the person submitting if different from the director
       type: text
       options: []
       required: false
-    - id: 12
-      name: reporting_period
-      label: reporting-period
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: division_director
-      label: division-director
-      hint: null
-      type: text
-      options: []
-      required: true

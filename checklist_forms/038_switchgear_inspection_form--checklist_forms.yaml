@@ -1,71 +1,160 @@
 inputSchema:
   type: object
   properties:
-    title: switchgear_inspection_form
+    title: Switchgear Inspection Checklist
     pages:
     - id: 1
-      name: switchgear_inspection
-      label: switchgear_inspection
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: For use by qualified electrical personnel only. Document the condition of
+        one switchgear assembly during a scheduled inspection.
+      type: note
       options: []
       required: false
     - id: 2
-      name: switchgear_item
-      label: switchgear_item
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Qualified person performing this inspection.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: facility_or_site
+      label: Facility or Site
+      hint: Building or substation where the switchgear is installed.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: switchgear_id
+      label: Switchgear ID
+      hint: Asset tag or panel designation (e.g., SWGR-A3, MCC-2).
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: switchgear_type
+      label: Voltage Class
+      hint: Class of the assembly being inspected.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 3
-      name: switch_report
-      label: switchreport
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: switchgear_inspection_result
-      label: switchgear_inspection_result
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: switchgear_comments
-      label: switchgear_comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      - Low voltage (below 1000 V)
+      - Medium voltage (1 kV to 38 kV)
+      - High voltage (above 38 kV)
+      - Other
+      required: true
     - id: 6
-      name: switchgear_inspection_notes
-      label: switchgear_inspection_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: switchgear_inspection_date
-      label: switchgear_inspection_date
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the inspection was performed.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: switchgear_inspection_time
-      label: switchgear_inspection_time
-      hint: null
+      required: true
+    - id: 7
+      name: inspection_time
+      label: Inspection Time
+      hint: Start time of the inspection.
       type: time
       options: []
       required: false
+    - id: 8
+      name: lockout_tagout_applied
+      label: Lockout/Tagout Status
+      hint: Whether energy isolation was applied for this inspection.
+      type: select_one
+      options:
+      - Yes - equipment de-energized and locked out
+      - No - energized inspection per written procedure
+      - Not applicable
+      required: true
     - id: 9
-      name: switchgear_inspection_user
-      label: switchgear_inspection_user
-      hint: null
+      name: visual_condition
+      label: Visual Checks Completed
+      hint: Select every item you examined.
+      type: select_multiple
+      options:
+      - Enclosure, doors, and seals
+      - Corrosion or rust
+      - Warning labels and arc-flash signage
+      - Busbar insulation
+      - Cable terminations and connections
+      - Grounding connections
+      required: true
+    - id: 10
+      name: thermal_scan_result
+      label: Thermal Scan Result
+      hint: Outcome of any infrared scan performed.
+      type: select_one
+      options:
+      - Performed - no anomalies
+      - Performed - hot spots found
+      - Not performed this visit
+      required: true
+    - id: 11
+      name: protective_devices_status
+      label: Protective Devices Tested
+      hint: Were breakers, relays, or fuses exercised or tested?
+      type: select_one
+      options:
+      - Yes - all tested
+      - Partially
+      - 'No'
+      required: true
+    - id: 12
+      name: relay_or_breaker_issues
+      label: Relay or Breaker Issues
+      hint: Describe tripping problems, worn mechanisms, or failed test results.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: moisture_or_contamination
+      label: Moisture or Contamination
+      hint: Condition inside the enclosure.
+      type: select_one
+      options:
+      - None observed
+      - Minor - monitor
+      - Significant - action needed
+      required: true
+    - id: 14
+      name: access_clearance
+      label: Working Clearance
+      hint: Is the required working space in front of the gear clear?
+      type: select_one
+      options:
+      - Clear - required clearance maintained
+      - Obstructed - describe in findings
+      required: true
+    - id: 15
+      name: findings_summary
+      label: Findings Summary
+      hint: Concise record of what you found, including locations of any defects.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: corrective_action_required
+      label: Corrective Action Required
+      hint: What happens next based on today's findings.
+      type: select_one
+      options:
+      - None
+      - Monitor at next inspection
+      - Schedule maintenance
+      - Immediate attention required
+      required: true
+    - id: 17
+      name: next_inspection_due
+      label: Next Inspection Due
+      hint: Date the next scheduled inspection should occur.
+      type: date
+      options: []
+      required: false
+    - id: 18
+      name: supervisor_sign_off
+      label: Supervisor Sign-Off
+      hint: Name of the supervisor reviewing these results, if required by your procedure.
       type: text
       options: []
       required: false

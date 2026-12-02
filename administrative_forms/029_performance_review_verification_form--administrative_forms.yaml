@@ -1,51 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: performance_review_verification_form
+    title: Performance Review Verification Form
     pages:
     - id: 1
-      name: performance_review
-      label: performance_review
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Employee Name
+      hint: Enter the full name of the employee whose review is being verified.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee's ID or staff number.
       type: text
       options: []
       required: false
     - id: 3
+      name: review_period
+      label: Review Period
+      hint: Enter the period covered by this review, e.g., Q1 2026 or Jan-Jun 2026.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: review_date
-      label: review_date
-      hint: null
+      label: Review Date
+      hint: Select the date the performance review was conducted.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: rating
-      label: rating
-      hint: null
+      required: true
+    - id: 5
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter the name of the manager or reviewer who conducted the review.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: overall_rating
+      label: Overall Rating
+      hint: Select the overall performance rating.
       type: select_one
       options:
-      - Good
-      - Fair
-      required: false
-    - id: 5
-      name: feedback
-      label: feedback
-      hint: null
-      type: note
+      - Exceptional
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: true
+    - id: 7
+      name: verification_status
+      label: Verification Status
+      hint: Confirm whether the review details have been verified against supporting records.
+      type: select_one
+      options:
+      - Verified - Accurate
+      - Verified with Corrections Noted
+      - Unable to Verify
+      required: true
+    - id: 8
+      name: feedback_summary
+      label: Feedback Summary
+      hint: Summarize key strengths, improvement areas, and goals from the review.
+      type: text
       options: []
       required: false
-    - id: 6
-      name: evaluation_form
-      label: evaluation_form
-      hint: null
+    - id: 9
+      name: verification_notes
+      label: Verification Notes
+      hint: Note any corrections, missing documentation, or follow-up actions required.
       type: text
       options: []
       required: false

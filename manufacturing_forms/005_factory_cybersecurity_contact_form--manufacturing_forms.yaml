@@ -1,192 +1,103 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: factory_cybersecurity_contact_form
+    title: Factory Cybersecurity Incident Report
     pages:
     - id: 1
-      name: security_issues
-      label: security_issues
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter your full name so the security team knows who to contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: issue_description
-      label: issue_description
-      hint: null
-      type: text
+      name: reporter_email
+      label: Work Email
+      hint: Enter your work email address so the security team can follow up with you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: supporting_files
-      label: supporting_files
-      hint: null
-      type: text
+      name: incident_date
+      label: Date of Incident
+      hint: Enter the date the issue first happened or was noticed.
+      type: date
       options: []
       required: false
     - id: 4
-      name: submit
-      label: submit
-      hint: null
+      name: issue_type
+      label: Issue Type
+      hint: Select the category that best describes the security issue.
+      type: select_one
+      options:
+      - Suspicious Email or Phishing
+      - Unauthorized Access
+      - Malware or Virus
+      - Ransomware
+      - Data Breach
+      - Compromised Account
+      - Lost or Stolen Device
+      - Other
+      required: true
+    - id: 5
+      name: issue_description
+      label: Issue Description
+      hint: Describe what happened in as much detail as you can, including any error messages or unusual behavior.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: submit_to
-      label: submit_to
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      required: true
     - id: 6
-      name: submit_to
-      label: submit_to
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: affected_systems
+      label: Affected Systems
+      hint: List the machines, servers, or networks affected, for example the production line PC or the warehouse Wi-Fi.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: incident_id
-      label: incident_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
       name: issue_priority
-      label: issue_priority
-      hint: null
+      label: Issue Priority
+      hint: Select how urgent you believe the issue is. Choose Critical only for issues actively halting production or exposing data.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
+    - id: 8
+      name: incident_id
+      label: Incident ID
+      hint: Enter an existing incident ticket number if this issue was already reported elsewhere.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: issue_category
-      label: issue_category
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: supporting_files
+      label: Supporting Files
+      hint: List any files or screenshots you can attach to help the investigation. Do not include passwords or other secrets in file contents.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: issue_description_2
-      label: issue_description_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: issue_description_3
-      label: issue_description_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: issue_description_4
-      label: issue_description_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: issue_description_5
-      label: issue_description_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: issue_description_6
-      label: issue_description_6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: issue_description_7
-      label: issue_description_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: issue_description_8
-      label: issue_description_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: issue_description_9
-      label: issue_description_9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: issue_description_10
-      label: issue_description_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: issue_description_11
-      label: issue_description_11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: issue_description_12
-      label: issue_description_12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: issue_description_13
-      label: issue_description_13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: issue_description_14
-      label: issue_description_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: issue_description_15
-      label: issue_description_15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: issue_description_16
-      label: issue_description_16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
+      name: notify_teams
+      label: Teams to Notify
+      hint: Select the teams you believe should be aware of this incident. Leave blank if you are unsure.
+      type: select_multiple
+      options:
+      - IT Security
+      - Network Operations
+      - Facilities Management
+      - Plant Manager
+      - Other
       required: false

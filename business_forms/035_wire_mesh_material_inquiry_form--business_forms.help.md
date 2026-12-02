@@ -1,27 +1,23 @@
-# wire_mesh_material_inquiry_form - Help Guide
+# Wire Mesh Material Inquiry Form - Help Guide
 ## Purpose
-The purpose of this form is to gather information about wire mesh materials from users. This form will help our team provide accurate and relevant information to the user's inquiry.
+This form lets buyers and specifiers request product, pricing, and technical information about wire mesh materials. It is used by contractors, fabricators, and procurement staff who need to match a mesh to an application before ordering. The form collects who is inquiring, which material and specifications are needed, what kind of answer is wanted, and the full details of the use case, quantity, and timing.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the User Input field with a brief description of your inquiry.
-2. Select the Material Type that you are inquiring about (Wire Mesh, Aluminum, or Copper).
-3. Choose the specifications of the wire mesh material you are inquiring about (Wire Thickness, Mesh Opening, or both).
-4. Enter your desired price range for the wire mesh material.
-5. Provide your contact information, including your Email and Phone number.
-6. Select the type of inquiry you are making (Material Inquiry or Price Inquiry).
-7. Choose a date and time when the wire mesh material will be available at your desired price range.
+1. Enter your name, email, and company so the sales or engineering team can respond accurately.
+2. Select the material type, the specifications you need help with, and the kind of inquiry you are making.
+3. Describe your quantity, deadline, and application details, then choose your preferred contact method and submit.
 
 ## Field-by-Field Explanation
+* **Full Name** (`full_name`, text, required): Your name as the contact for this inquiry.
+* **Email Address** (`email`, email, required): Where to send the quote or datasheet.
+* **Phone Number** (`phone`, text, optional): A callback number if you prefer a phone response.
+* **Company or Organization** (`company_name`, text, optional): Your business name for trade or bulk context.
+* **Material Type** (`material_type`, select_one, required): The base material of interest. Choose "Other" and clarify in the details if not listed.
+* **Specifications Needed** (`specifications`, select_multiple, optional): The technical attributes you need help sizing — select all that apply.
+* **What Do You Need?** (`inquiry_type`, select_one, required): Whether you need availability, pricing, technical data, or custom fabrication information.
+* **Quantity and Deadline** (`quantity_and_deadline`, text, optional): How much you need (area, weight, or pieces) and when you need it by.
+* **Details of Your Inquiry** (`inquiry_details`, text, required): The application, required dimensions, standards or tolerances, and any other constraints.
+* **Preferred Contact Method** (`preferred_contact_method`, select_one, optional): How you want the team to follow up.
 
-* **User Input** (`user_input`, text, required: false): Please fill in a brief description of your inquiry.
-* **Material Type** (`material_type`, select_one, required: false): Select the type of wire mesh material you are inquiring about. Options: Wire Mesh, Aluminum, or Copper.
-* **Specifications** (`specifications`, select_multiple, required: false): Choose the specifications of the wire mesh material you are inquiring about. Options: Wire Thickness, Mesh Opening, or both.
-* **Price Range** (`price_range`, number, required: false): Enter your desired price range for the wire mesh material.
-* **Contact Information** (`contact_info`, text, required: false): Please provide your Email and Phone number so we can get in touch with you.
-* **Inquiry Type** (`inquiry_type`, select_one, required: false): Select the type of inquiry you are making. Options: Material Inquiry or Price Inquiry.
-* **Available At** (`available_at`, time, required: false): Choose a date and time when the wire mesh material will be available at your desired price range.
-* **Email** (`email`, email, required: false): Enter your Email address so we can get in touch with you.
-* **Phone** (`phone`, text, required: false): Enter your Phone number so we can get in touch with you.
-* **Comments** (`comments`, note, required: false): If you have any additional comments or questions, please enter them here.
+## Before publishing
+Tailor the material and specification options to the alloys, weaves, and finishes you actually stock, and link to published datasheets so inquirers can self-qualify before submitting. Make clear that pricing, lead times, and availability quoted in response are estimates subject to stock and carrier conditions, not binding offers. Keep pricing and technical responses access-restricted where you handle trade-sensitive information, and note that custom-fabrication questions may require a follow-up drawing or sample before a firm quote.

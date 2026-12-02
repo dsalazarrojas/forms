@@ -1,7 +1,7 @@
 # Chipper Performance Assessment - Help Guide
 ## Purpose
 
-The Chipper Performance Assessment is a form designed to help users evaluate the performance of their chipper. It assesses the chipper's performance in various areas, including its ability to process materials, efficiency, and reliability.
+The Chipper Performance Assessment is used by operators, supervisors, maintenance technicians, and safety officers to evaluate the condition and performance of a wood chipper. It collects ratings on processing capacity, engine performance, reliability, safety, and efficiency, along with the assessor's overall recommendation. The results help teams decide whether to maintain, repair, or replace the equipment. This form is an observational field assessment and does not replace manufacturer inspections or official safety certification.
 
 ## How To Complete This Form
 
@@ -101,3 +101,9 @@ The Chipper Performance Assessment is a form designed to help users evaluate the
 * If a field is not relevant to your assessment, please enter "Not applicable" or similar.
 * If you have any additional comments or observations, please use the "Assessor Comments" field.
 * If you need to recommend a replacement or maintenance schedule, please use the "Recommended Replacement Timeline" field.
+
+## Before publishing
+- This assessment is an observational tool, not a safety inspection or certification; follow up any poor or unsafe ratings with qualified maintenance or safety personnel before the equipment continues in service.
+- Confirm that the Equipment ID and model fields match your asset naming convention so results can be matched to the correct machine.
+- If assessments feed purchasing or compliance decisions, agree on who reviews the ratings and how borderline results (such as "Unsafe to operate") are escalated.
+- Note that the Assessor Signature field records a typed name and does not constitute a legal signature; verify this meets your organization's documentation requirements.

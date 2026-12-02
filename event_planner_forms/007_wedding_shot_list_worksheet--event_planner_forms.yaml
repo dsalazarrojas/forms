@@ -5,71 +5,71 @@ inputSchema:
     pages:
     - id: 1
       name: wedding_shot_list_worksheet
-      label: Wedding Shot List Worksheet
-      hint: null
+      label: Use this worksheet to plan the shots to capture at the wedding, coordinate with the photographer, and record the couple's photo preferences.
+      hint: This is an informational overview. No response is needed here.
       type: note
       options: []
       required: false
     - id: 2
       name: event_planner_id
       label: Event Planner ID
-      hint: null
+      hint: Your internal reference number for this event, if your studio uses one.
       type: number
       options: []
       required: false
     - id: 3
       name: event_location
       label: Event Location
-      hint: Where will the wedding be held?
+      hint: The city or general area where the wedding takes place.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: photographer_name
       label: Photographer Name
-      hint: null
+      hint: Full name of the photographer assigned to the wedding.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: photographer_phone
       label: Photographer Phone
-      hint: null
+      hint: A phone number where the photographer can be reached on the day.
       type: text
       options: []
       required: false
     - id: 6
       name: photographer_email
       label: Photographer Email
-      hint: null
+      hint: Email address for sending the confirmed shot list.
       type: email
       options: []
       required: false
     - id: 7
       name: couple_name
       label: Couple Name
-      hint: null
+      hint: Names of the couple being photographed, as they would like them written.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: wedding_date
       label: Wedding Date
-      hint: null
+      hint: The date of the wedding.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: wedding_time
       label: Wedding Time
-      hint: null
+      hint: The time the wedding or photography coverage begins.
       type: time
       options: []
-      required: false
+      required: true
     - id: 10
       name: photographer_experience
       label: Photographer Experience
-      hint: null
+      hint: The photographer's general experience level for this assignment.
       type: select_one
       options:
       - Junior
@@ -78,16 +78,17 @@ inputSchema:
     - id: 11
       name: photographer_style
       label: Photographer Style
-      hint: null
+      hint: Select the shooting styles that apply to this wedding.
       type: select_multiple
       options:
       - Traditional
-      - Modern:Reportage
+      - Modern
+      - Photojournalistic
       required: false
     - id: 12
       name: photographer_equipment
       label: Photographer Equipment
-      hint: null
+      hint: The level of equipment coverage the photographer will bring.
       type: select_one
       options:
       - Basic
@@ -96,14 +97,14 @@ inputSchema:
     - id: 13
       name: photographer_experience_years
       label: Photographer Experience Years
-      hint: null
+      hint: How many years the photographer has worked on weddings.
       type: number
       options: []
       required: false
     - id: 14
       name: photographer_rating
       label: Photographer Rating
-      hint: null
+      hint: How the planner rates this photographer's past wedding work.
       type: select_one
       options:
       - Beginner
@@ -113,77 +114,93 @@ inputSchema:
     - id: 15
       name: couple_wedding_venue
       label: Couple Wedding Venue
-      hint: null
+      hint: The venue where the wedding is held.
       type: text
       options: []
       required: false
     - id: 16
       name: couple_wedding_ceremony
-      label: Couple Wedding Ceremony
-      hint: null
+      label: Ceremony Shots
+      hint: Key moments to capture at the ceremony, such as the entrance, vows, and ring exchange.
       type: text
       options: []
       required: false
     - id: 17
       name: couple_wedding_reception
-      label: Couple Wedding Reception
-      hint: null
+      label: Reception Shots
+      hint: Key moments to capture at the reception, such as toasts and the first dance.
       type: text
       options: []
       required: false
     - id: 18
       name: couple_wedding_dinner
-      label: Couple Wedding Dinner
-      hint: null
+      label: Dinner Shots
+      hint: Key moments to capture during dinner, such as the head table and guest interactions.
       type: text
       options: []
       required: false
     - id: 19
       name: couple_wedding_favors
-      label: Couple Wedding Favors
-      hint: null
+      label: Wedding Favors and Details
+      hint: Details to capture of the favors and table decor.
       type: text
       options: []
       required: false
     - id: 20
       name: couple_wedding_favors_description
-      label: Couple Wedding Favors Description
-      hint: null
+      label: Favors Description
+      hint: A short description of the favors so the photographer knows what to look for.
       type: text
       options: []
       required: false
     - id: 21
       name: couple_special_requirements
       label: Couple Special Requirements
-      hint: null
+      hint: Any special requests from the couple, such as specific family groupings or cultural moments.
       type: text
       options: []
       required: false
     - id: 22
       name: couple_wedding_color_scheme
       label: Couple Wedding Color Scheme
-      hint: null
+      hint: The color scheme to keep in mind for framing and consistent edits.
       type: text
       options: []
       required: false
     - id: 23
       name: couple_wedding_music
       label: Couple Wedding Music
-      hint: null
+      hint: Special songs or music cues the photographer should know about.
       type: text
       options: []
       required: false
     - id: 24
       name: photographer_special_requirements
       label: Photographer Special Requirements
-      hint: null
+      hint: Any notes for the photographer, such as lighting or mobility considerations.
       type: text
       options: []
       required: false
     - id: 25
       name: photographer_signature
       label: Photographer Signature
-      hint: null
+      hint: The photographer signs here once the shot list is confirmed.
       type: text
       options: []
       required: true
+    - id: 26
+      name: key_shot_list
+      label: Key Shots to Capture
+      hint: Select the key moments you want photographed so the list reflects the couple's priorities.
+      type: select_multiple
+      options:
+      - Getting Ready
+      - First Look
+      - Ceremony
+      - Family Portraits
+      - Bridal Party
+      - First Dance
+      - Toasts
+      - Cake Cutting
+      - Dance Floor
+      required: false

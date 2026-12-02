@@ -1,237 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: vertical_band_saw_skills_assessment
+    title: Vertical Band Saw Skills Assessment
     pages:
     - id: 1
-      name: vertical_bandsaw_experience
-      label: Vertical Bandsaw Experience
-      hint: null
-      type: select_multiple
-      options:
-      - Basic
-      - Moderate
-      - Advanced
-      required: false
+      name: participant_name
+      label: Participant Name
+      hint: Enter the full name of the person being assessed.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: safety_knowledge
-      label: safety_knowledge
-      hint: null
-      type: number
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date this assessment is being completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: saw_sharpening
-      label: saw_sharpening
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Not Sure
-      required: false
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the instructor or supervisor conducting the assessment.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: personal_protection_equipment
-      label: personal_protection_equipment
-      hint: null
-      type: select_multiple
+      name: experience_level
+      label: Overall Experience With Vertical Band Saw
+      hint: Choose the level that best describes the participant's hands-on experience.
+      type: select_one
       options:
-      - Face Shield
-      - Safety Glasses
-      - Steel Toe Boots
-      required: false
+      - No prior experience
+      - Basic — supervised use only
+      - Intermediate — independent with guidance available
+      - Advanced — fully independent and can mentor others
+      required: true
     - id: 5
-      name: band_saw_alignment
-      label: band_saw_alignment
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: safety_knowledge
+      label: Safety Knowledge
+      hint: Rate the participant's understanding of band saw safety rules and emergency stop procedures.
+      type: select_one
+      options:
+      - Needs instruction
+      - Developing — knows some rules, needs reminders
+      - Proficient — consistently follows safety rules
+      - Exemplary — models safe practice for others
+      required: true
     - id: 6
-      name: blade_angle_setting
-      label: blade_angle_setting
-      hint: null
-      type: select_one
+      name: ppe_use
+      label: Personal Protective Equipment Use
+      hint: Select all PPE the participant correctly identifies and uses for band saw operation.
+      type: select_multiple
       options:
-      - 0°
-      - 30°
-      - 45°
-      - 60°
-      required: false
+      - Safety glasses
+      - Face shield (when required)
+      - Hearing protection
+      - Closed-toe shoes
+      - No loose clothing or jewelry
+      required: true
     - id: 7
-      name: workpiece_location
-      label: workpiece_location
-      hint: null
+      name: pre_operation_checks
+      label: Pre-Operation Checks
+      hint: Rate how consistently the participant performs pre-use checks such as blade tension, guard position, and table condition.
       type: select_one
       options:
-      - Front
-      - Rear
-      - Left
-      - Right
-      required: false
+      - Rarely or never without prompting
+      - Sometimes — needs reminders
+      - Consistently with occasional guidance
+      - Independently and thoroughly every time
+      required: true
     - id: 8
-      name: blade_setting_method
-      label: blade_setting_method
-      hint: null
+      name: blade_selection_and_installation
+      label: Blade Selection and Installation
+      hint: Rate the participant's ability to choose the correct blade for the material and install it properly.
       type: select_one
       options:
-      - Hand-held
-      - Automatic
-      required: false
+      - Needs direct instruction
+      - Developing
+      - Proficient
+      - Exemplary
+      required: true
     - id: 9
-      name: saw_stop_method
-      label: saw_stop_method
-      hint: null
-      type: select_multiple
+      name: workpiece_setup
+      label: Workpiece Setup and Support
+      hint: Rate how well the participant secures and supports the workpiece and sets the fence or guide.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Needs direct instruction
+      - Developing
+      - Proficient
+      - Exemplary
+      required: true
     - id: 10
-      name: cutting_speed
-      label: cutting_speed
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: cutting_technique
+      label: Cutting Technique and Feed Rate
+      hint: Rate the participant's control of feed rate, curve handling, and following the cut line.
+      type: select_one
+      options:
+      - Needs direct instruction
+      - Developing
+      - Proficient
+      - Exemplary
+      required: true
     - id: 11
-      name: cut_length
-      label: cut_length
-      hint: null
+      name: shutdown_and_housekeeping
+      label: Shutdown and Housekeeping
+      hint: Rate how well the participant powers down, cleans the machine and area, and reports issues.
       type: select_one
       options:
-      - Short
-      - Long
-      required: false
+      - Needs reminders
+      - Developing
+      - Proficient
+      - Exemplary
+      required: true
     - id: 12
-      name: cut_orientation
-      label: cut_orientation
-      hint: null
+      name: overall_result
+      label: Overall Assessment Result
+      hint: Select the overall outcome for this assessment.
       type: select_one
       options:
-      - Straight
-      - Angle
-      required: false
+      - Not yet competent — further training required
+      - Competent with supervision
+      - Competent — may operate independently
+      required: true
     - id: 13
-      name: saw_alignment_method
-      label: saw_alignment_method
-      hint: null
-      type: select_multiple
-      options:
-      - By Hand
-      - By Eye
-      required: false
-    - id: 14
-      name: saw_stopping_method
-      label: saw_stopping_method
-      hint: null
-      type: select_one
-      options:
-      - Automatic
-      - By Hand
-      required: false
-    - id: 15
-      name: cut_direction
-      label: cut_direction
-      hint: null
-      type: select_multiple
-      options:
-      - With the grain
-      - Against the grain
-      required: false
-    - id: 16
-      name: cut_depth
-      label: cut_depth
-      hint: null
-      type: number
+      name: assessor_comments
+      label: Assessor Comments and Next Steps
+      hint: Describe specific strengths, areas to improve, and any required follow-up training.
+      type: text
       options: []
-      required: false
-    - id: 17
-      name: blade_alignment_check
-      label: blade_alignment_check
-      hint: null
-      type: select_one
-      options:
-      - Always
-      - Never
-      - Occasionally
-      required: false
-    - id: 18
-      name: cutting_dust
-      label: cutting_dust
-      hint: null
-      type: select_one
-      options:
-      - Always
-      - Occasionally
-      - Never
-      required: false
-    - id: 19
-      name: blade_setting_check
-      label: blade_setting_check
-      hint: null
-      type: select_one
-      options:
-      - Always
-      - Occasionally
-      - Never
-      required: false
-    - id: 20
-      name: saw_support
-      label: saw_support
-      hint: null
-      type: select_multiple
-      options:
-      - Always
-      - Occasionally
-      - Never
-      required: false
-    - id: 21
-      name: safety_guards
-      label: safety_guards
-      hint: null
-      type: select_multiple
-      options:
-      - Always
-      - Never
-      required: false
-    - id: 22
-      name: cut_location
-      label: cut_location
-      hint: null
-      type: select_one
-      options:
-      - On top
-      - On the back
-      - Below the band
-      required: false
-    - id: 23
-      name: blade_angle_check
-      label: blade_angle_check
-      hint: null
-      type: select_one
-      options:
-      - Always
-      - Occasionally
-      - Never
-      required: false
-    - id: 24
-      name: saw_alignment_check
-      label: saw_alignment_check
-      hint: null
-      type: select_one
-      options:
-      - Always
-      - Occasionally
-      - Never
-      required: false
-    - id: 25
-      name: saw_stop_check
-      label: saw_stop_check
-      hint: null
-      type: select_one
-      options:
-      - Always
-      - Occasionally
-      - Never
       required: false

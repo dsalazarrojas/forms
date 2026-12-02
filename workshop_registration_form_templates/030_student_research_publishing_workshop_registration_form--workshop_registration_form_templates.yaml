@@ -6,144 +6,127 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We will send the workshop link, materials, and confirmation to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — only for last-minute changes to the workshop.
       type: text
       options: []
       required: false
     - id: 5
-      name: select_one
-      label: What kind of student are you?
-      hint: null
+      name: student_type
+      label: What Kind of Student Are You
+      hint: Your current student status.
       type: select_one
       options:
       - Undergraduate
       - Graduate
-      - PhD
-      required: false
+      - PhD student
+      - Other
+      required: true
     - id: 6
-      name: select_multiple
-      label: What topics do you want to learn about?
-      hint: null
-      type: select_multiple
-      options:
-      - Research Methodology
-      - Data Analysis
-      - Research Writing
-      required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: note
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: select_one
-      label: How did you find this workshop?
-      hint: null
-      type: select_one
-      options:
-      - Useful
-      - Somewhat useful
-      - Not useful at all
-      required: false
-    - id: 11
-      name: select_one
-      label: Would you recommend this workshop to others?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Unsure
-      required: false
-    - id: 12
-      name: select_multiple
-      label: Which of the following would you like to learn more about?
-      hint: null
-      type: select_multiple
-      options:
-      - Workshop Organization
-      - Research Ethics
-      - Time Management
-      required: false
-    - id: 13
-      name: date
-      label: Next Workshop Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: time
-      label: Next Workshop Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: note
-      label: Additional Notes 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: select_one
-      label: Would you like to be contacted for future workshops?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Maybe
-      required: false
-    - id: 17
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: phone
-      label: Phone
-      hint: null
+      name: institution
+      label: University or Institution
+      hint: Optional — the school you are enrolled at.
       type: text
       options: []
       required: false
+    - id: 7
+      name: field_of_study
+      label: Field of Study
+      hint: Optional — the subject area of your research.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: preferred_topics
+      label: Topics You Want to Learn About
+      hint: Select the workshop topics that interest you most.
+      type: select_multiple
+      options:
+      - Research methodology
+      - Data analysis
+      - Research writing
+      - Manuscript preparation
+      - Journal submission
+      - Poster presentations
+      required: true
+    - id: 9
+      name: session_preference
+      label: Session Preference
+      hint: Do you prefer to attend in person or online?
+      type: select_one
+      options:
+      - In-person
+      - Online
+      - No preference
+      required: false
+    - id: 10
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Optional — only if food will be served and you have dietary needs.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Optional — tell us if you need an accommodation to participate fully.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: how_found
+      label: How Did You Hear About This Workshop
+      hint: Help us understand which announcements reach students.
+      type: select_one
+      options:
+      - Email announcement
+      - Faculty or advisor
+      - Social media
+      - Word of mouth
+      - Other
+      required: true
+    - id: 13
+      name: questions
+      label: Questions for the Organizers
+      hint: Optional — ask anything about the workshop before it starts.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: future_contact
+      label: Contact About Future Workshops
+      hint: May we contact you about upcoming workshops on this topic?
+      type: select_one
+      options:
+      - 'Yes, please contact me'
+      - 'No, thank you'
+      required: true
+    - id: 15
+      name: registration_acknowledgment
+      label: Registration Acknowledgment
+      hint: Confirm that your registration details are accurate.
+      type: select_one
+      options:
+      - 'Yes, my details are accurate'
+      - 'No, I need to correct them'
+      required: true

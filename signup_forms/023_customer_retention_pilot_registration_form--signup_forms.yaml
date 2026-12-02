@@ -15,186 +15,174 @@ inputSchema:
     title: Customer Retention Pilot Registration Form
     pages:
     - id: 1
-      name: pilot_participant_info
-      label: participant_info
-      hint: null
-      type: text
+      name: pilot_intro
+      label: Pilot Registration
+      hint: Use this form to register for the customer retention pilot program. We will confirm your spot and the next steps by email after you submit.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 2
       name: participant_name
-      label: participant_name
-      hint: null
+      label: Full Name
+      hint: Enter the name of the person registering on behalf of the organization.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_email
-      label: participant_email
-      hint: null
-      type: text
+      name: participant_email
+      label: Email Address
+      hint: Enter the email where we should send pilot confirmation and updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: company_name
-      label: participant_company
-      hint: null
+      name: participant_phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about the pilot, including your country code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: job_title
-      label: participant_job_title
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the name of the company or organization you represent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_phone
-      label: participant_phone
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your job title within the company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: company
-      label: participant_company
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department you work in, if applicable.
       type: text
       options: []
       required: false
     - id: 8
       name: team_name
-      label: participant_team
-      hint: null
+      label: Team Name
+      hint: Enter the name of your team, if applicable.
       type: text
       options: []
       required: false
     - id: 9
-      name: role
-      label: participant_role
-      hint: null
+      name: location
+      label: Location
+      hint: Enter your city and region so we can schedule sessions in a compatible time zone.
       type: text
       options: []
       required: false
     - id: 10
-      name: job_function
-      label: participant_job_function
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: Select how you would prefer the pilot team to reach you.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either
+      required: true
     - id: 11
-      name: department
-      label: participant_department
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: pilot_track
+      label: Pilot Track
+      hint: Select the part of the pilot you would like to join. If you are unsure, choose Other and describe your interest.
+      type: select_one
+      options:
+      - Early access program
+      - Beta testing
+      - Focus group
+      - Customer interviews
+      - Other
+      required: true
     - id: 12
-      name: location
-      label: participant_location
-      hint: null
-      type: text
+      name: start_date
+      label: Preferred Start Date
+      hint: Select the earliest date you could begin participating in the pilot.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: job_title_other
-      label: participant_job_title_other
-      hint: null
-      type: text
+      name: users_represented
+      label: Number of Users You Represent
+      hint: Enter how many users or accounts your participation represents, if known.
+      type: number
       options: []
       required: false
     - id: 14
-      name: contact_title
-      label: contact_title
-      hint: null
+      name: retention_challenges
+      label: Current Retention Challenges
+      hint: Briefly describe the customer retention challenges you hope the pilot addresses.
       type: text
       options: []
       required: false
     - id: 15
-      name: contact_email
-      label: contact_email
-      hint: null
+      name: pilot_goals
+      label: Goals for the Pilot
+      hint: Describe what you would like to learn or achieve by participating.
       type: text
       options: []
       required: false
     - id: 16
-      name: contact_phone
-      label: contact_phone
-      hint: null
+      name: current_tools
+      label: Tools or Platforms You Currently Use
+      hint: List any retention or analytics tools you currently use, separated by commas.
       type: text
       options: []
       required: false
     - id: 17
-      name: contact
-      label: contact
-      hint: null
-      type: text
-      options: []
+      name: company_size
+      label: Company Size
+      hint: Select the range that best matches your organization's total headcount.
+      type: select_one
+      options:
+      - 1-10 employees
+      - 11-50 employees
+      - 51-200 employees
+      - 201-1000 employees
+      - More than 1000 employees
       required: false
     - id: 18
-      name: team
-      label: team
-      hint: null
+      name: industry
+      label: Industry
+      hint: Enter the industry your company operates in.
       type: text
       options: []
       required: false
     - id: 19
-      name: role
-      label: role
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: feedback_commitment
+      label: Availability for Feedback
+      hint: Select the option that best describes your availability for pilot sessions and feedback.
+      type: select_one
+      options:
+      - Yes, I can join all scheduled sessions
+      - Mostly, with some flexibility needed
+      - Limited availability
+      required: true
     - id: 20
-      name: job_function
-      label: job_function
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Add any other information you want the pilot team to know.
       type: text
       options: []
       required: false
     - id: 21
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: date
-      label: date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: time
-      label: time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 26
-      name: confirm
-      label: confirm
-      hint: null
-      type: select_multiple
+      name: confirm_participation
+      label: Confirm Participation
+      hint: Select Yes to confirm your interest in joining the customer retention pilot.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 22
+      name: thank_you
+      label: Thank You
+      hint: Thank you for registering. The pilot team will review your submission and contact you with the next steps.
+      type: note
+      options: []
       required: false

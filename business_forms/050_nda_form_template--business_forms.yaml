@@ -1,223 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: Nda Form Template
+    title: NDA Acknowledgement Form
     pages:
     - id: 1
-      name: nda_form_template
-      label: Section 1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: business_forms
-      label: Section 2
-      hint: null
+      name: nda_title
+      label: NDA Title
+      hint: Enter the title or reference number of the non-disclosure agreement being acknowledged.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: disclosing_party
+      label: Disclosing Party
+      hint: Enter the name of the company or person sharing the confidential information.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: nda_form_business_form
-      label: NDA Form Template
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: receiving_party_name
+      label: Receiving Party Name
+      hint: Enter the full legal name of the person signing the agreement.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: nda_form_business_form_business_form
-      label: Section 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: receiving_party_company
+      label: Receiving Party Company
+      hint: Enter the company or organization the receiving party represents, if applicable.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: nda_form_business_form_business_form_business_form
-      label: Section 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: receiving_party_email
+      label: Receiving Party Email
+      hint: Enter the email address where agreement records should be sent.
+      type: email
+      options: []
+      required: true
     - id: 6
-      name: nda_form_business_form_business_form_business_form_business_form
-      label: Section 5
-      hint: null
+      name: agreement_date
+      label: Agreement Date
+      hint: Select the date the NDA was issued.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: purpose_description
+      label: Purpose of Disclosure
+      hint: Briefly describe the business purpose for which confidential information will be shared.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: nda_form_business_form_business_form_business_form_business_form
-      label: Section 6
-      hint: null
+      required: true
+    - id: 8
+      name: confidentiality_duration
+      label: Confidentiality Duration
+      hint: Select how long the confidentiality obligations are intended to last.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: nda_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 7
-      hint: null
+      - 1 year
+      - 2 years
+      - 3 years
+      - Until mutually terminated
+      - Not specified
+      required: true
+    - id: 9
+      name: information_received
+      label: Information You Will Receive
+      hint: Select the types of information you expect to be covered by the agreement.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 8
-      hint: null
-      type: text
-      options: []
+      - Technical documentation
+      - Financial information
+      - Client or customer data
+      - Product plans and roadmaps
+      - Trade secrets
+      - Other
       required: false
     - id: 10
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 9
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_terms
+      label: Additional Terms
+      hint: Optional. Note any specific restrictions, exceptions, or return-of-information terms.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 10
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: signature
+      label: Signature
+      hint: Type your full name to acknowledge that you have read and agree to the NDA.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 11
-      hint: null
-      type: text
+      name: signature_date
+      label: Signature Date
+      hint: Select today's date as your signature date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 12
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 13
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 14
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add any questions or comments for the disclosing party.
+      type: note
       options: []
-      required: false
-    - id: 16
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 15
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 16
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 18
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 19
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 20
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 21
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 22
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 23
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 24
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 26
-      name: nda_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form_business_form
-      label: Section 25
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

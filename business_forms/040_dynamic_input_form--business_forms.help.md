@@ -1,28 +1,32 @@
-# dynamic_input_form - Help Guide
+# Dynamic Business Input Form
+
 ## Purpose
-The dynamic_input_form is a customizable form used to collect various types of user input data. This form can be used for surveys, feedback, or other business purposes.
 
-## How To Complete This Form
-To complete the form, follow these steps:
+This form provides a flexible intake channel for staff to submit suggestions, issue reports, data corrections, and requests to the business operations team. It collects who is submitting, what department and category the input belongs to, and the details needed to prioritize and act on it.
 
-1. Select a page from the options below (if available).
-2. Fill out each field as prompted.
+## How to Complete
 
-## Field-by-Field Explanation
+1. Enter your name and work email, then select the **Department** and **Input Category** that best fits your submission.
+2. Add a **Subject Title** and **Detailed Description** explaining the input clearly, set the **Priority** if known, and add a **Related Date** if the issue or suggestion is tied to a specific day.
+3. Provide a phone number if you want a callback, then confirm accuracy before submitting.
 
-* **entry_1** (text, required/optional): This field is used to capture a text-based input from the user. If marked as required, you must fill out this field.
-* **entry_2** (text, required/optional): This field is used to capture an additional text-based input from the user. If marked as required, you must fill out this field.
-* **consent** (text, required/optional): This field is used to capture the user's consent. If marked as required, you must fill out this field.
-* **entries_list** (select_one, required/optional): This field is used to select one option from a list. If marked as required, you must select one option.
-* **entries_list_2** (select_multiple, required/optional): This field is used to select multiple options from a list.
-* **date_label** (date, required/optional): This field is used to capture a date input from the user. If marked as required, you must fill out this field.
-* **time_label** (time, required/optional): This field is used to capture a time input from the user. If marked as required, you must fill out this field.
-* **file_label** (text, required/optional): This field is used to capture a file upload from the user. If marked as required, you must upload a file.
-* **email_label** (email, required/optional): This field is used to capture an email input from the user. If marked as required, you must fill out this field.
-* **phone** (text, required/optional): This field is used to capture a phone number input from the user. If marked as required, you must fill out this field.
-* **note** (note, required/optional): This field is used to capture a note input from the user. If marked as required, you must fill out this field.
+## Field Guide
+
+- **Your Name / Work Email** — Required contact details for follow-up and acknowledgment.
+- **Department** — The area affected; determines which team reviews the submission.
+- **Input Category** — Select the closest type; "Other" is available for anything that does not fit the main four.
+- **Priority** — Your assessment of urgency; the reviewing team will re-prioritize if needed.
+- **Subject Title** — Short, specific summary that appears in review queues.
+- **Detailed Description** — Full context, steps, or rationale. Be concrete so reviewers can act without chasing extra detail.
+- **Related Date** — Date tied to the event or data in question; leave blank if not applicable.
+- **Contact Phone** — Optional number for clarifications.
+- **Information Accuracy Confirmation** — Required attestation before the form can be submitted.
+
+## Before Publishing
+
+Map each **Input Category** to a specific owner or queue so submissions do not sit unreviewed, and define what each **Priority** level means for your response time. This form is a general intake tool — do not use it to collect sensitive personal, financial, or health information; route those to dedicated secure channels. Review the **Department** list to match your actual org chart and remove any that do not exist. Set a service-level expectation for acknowledgment and resolution that the team can meet, and publish it alongside the form rather than implying instant action.
 
 ## Tips
-* Make sure to fill out all required fields to ensure proper form submission.
-* If a field is marked as required, ensure you have a valid value before submitting the form.
-* For select_multiple and select_one fields, select at least one option for proper form submission.
+
+- Use one submission per topic so each item can be tracked and closed independently.
+- In **Detailed Description**, include what you expected, what happened (for issues), and what outcome you are requesting.

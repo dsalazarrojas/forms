@@ -1,75 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: ufea_welcome_form
+    title: UFEA Welcome Form
     pages:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Enter the patient's full name as it appears on their identification.
       type: text
       options: []
       required: true
     - id: 2
       name: email
       label: Email
-      hint: null
+      hint: Provide an email address if the patient wants to receive appointments or results electronically.
       type: email
       options: []
       required: false
     - id: 3
       name: contact_number
       label: Contact Number
-      hint: null
-      type: number
+      hint: Enter a phone number where the patient can be reached, including the area code.
+      type: text
       options: []
       required: false
     - id: 4
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Select the patient's date of birth.
       type: date
       options: []
       required: false
     - id: 5
       name: sign_in_time
       label: Sign In Time
-      hint: null
+      hint: Record the time the patient arrived for their visit.
       type: time
       options: []
       required: false
     - id: 6
       name: note
       label: Note
-      hint: null
+      hint: Add any relevant details about this visit that the care team should know.
       type: note
       options: []
       required: false
     - id: 7
       name: patient_address
       label: Patient Address
-      hint: null
+      hint: Enter the patient's current mailing address.
       type: text
       options: []
       required: false
     - id: 8
       name: contact_person
       label: Contact Person
-      hint: null
+      hint: Enter the name of a family member or friend to contact if the patient cannot be reached.
       type: text
       options: []
       required: false
     - id: 9
       name: department
       label: Department
-      hint: null
+      hint: Enter the department or clinic the patient is visiting.
       type: text
       options: []
       required: false
     - id: 10
       name: assigned_to
       label: Assigned To
-      hint: null
+      hint: Choose the team member or service responsible for coordinating the patient's care.
       type: select_one
       options:
       - UFEA
@@ -79,17 +79,10 @@ inputSchema:
     - id: 11
       name: patient_category
       label: Patient Category
-      hint: null
-      type: select_multiple
+      hint: Select whether this patient is seen by UFEA, another service, or both.
+      type: select_one
       options:
       - UFEA
       - Non-UFEA
       - Both
-      required: false
-    - id: 12
-      name: sign_in_time
-      label: Sign In Time
-      hint: null
-      type: time
-      options: []
       required: false

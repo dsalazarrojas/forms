@@ -1,90 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: jrs_auto_loans_approval
+    title: JRS Auto Loan Pre-Approval Request
     pages:
     - id: 1
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
+      name: applicant_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your ID.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
+      name: applicant_email
+      label: Email Address
+      hint: Enter the best email to reach you about this application.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: applicant_phone
+      label: Phone Number
+      hint: Enter a phone number where the loan team can reach you.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: vehicle_type
+      label: Vehicle You Are Shopping For
+      hint: Select the type of vehicle you plan to finance.
       type: select_one
       options:
-      - Approval Forms
-      - Other
-      required: false
-    - id: 3
-      name: description
-      label: description
-      hint: null
+      - New vehicle
+      - Used vehicle
+      - Certified pre-owned
+      - Refinancing an existing loan
+      required: true
+    - id: 5
+      name: vehicle_year_make_model
+      label: Year, Make, and Model (if known)
+      hint: For example, 2021 Toyota Camry. Leave blank if you are still shopping.
       type: text
       options: []
       required: false
-    - id: 4
-      name: pre_qualify_time
-      label: get_prequalified_in_minutes
-      hint: null
-      type: select_one
-      options:
-      - In 1 minute
-      - In 2 minutes
-      - In 3 minutes
-      required: false
-    - id: 5
-      name: great_rates
-      label: great_rates
-      hint: null
-      type: select_multiple
-      options:
-      - No Obligation
-      - Great Rates
-      required: false
     - id: 6
-      name: save_time_and_hassle
-      label: saves_time_hassle
-      hint: null
-      type: select_multiple
-      options:
-      - Time and hassle free
-      - Saves Time & Hassle
+      name: estimated_price
+      label: Estimated Vehicle Price
+      hint: Enter the approximate price or budget range you are considering.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: better_way_to_buy
-      label: a_better_way_to_buy_a_car
-      hint: null
-      type: select_multiple
-      options:
-      - A better way to buy a car
-      - Buy Certified Preowned
+      name: down_payment
+      label: Estimated Down Payment
+      hint: Enter the amount you plan to put down, or 0 if none.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: bad_credit_no_problem
-      label: bad_credit_no_problem
-      hint: null
+      name: credit_range
+      label: Estimated Credit Range
+      hint: Choose the range that best describes your credit. This helps match you with appropriate lenders.
       type: select_one
       options:
-      - Bad credit? No Problem.
-      - Other
+      - Excellent (750+)
+      - Good (700-749)
+      - Fair (650-699)
+      - Building or limited credit (below 650)
+      - Prefer not to answer
       required: false
     - id: 9
-      name: connect_with_dealers
-      label: connect_with_local_dealers
-      hint: null
+      name: employment_status
+      label: Employment Status
+      hint: Select the option that best describes your current employment.
       type: select_one
       options:
-      - Reputable car dealers
+      - Employed full-time
+      - Employed part-time
+      - Self-employed
+      - Retired
       - Other
-      required: false
+      required: true
     - id: 10
-      name: dealership_experience
-      label: dealership_experience
-      hint: null
-      type: note
+      name: monthly_income
+      label: Approximate Monthly Income
+      hint: Enter your gross monthly income before taxes.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: dealer_preference
+      label: Dealer or Location Preference
+      hint: Enter a preferred dealership, city, or area. Leave blank if you have no preference.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: consent_to_contact
+      label: Consent to Be Contacted About This Request
+      hint: Confirm you agree to be contacted about this pre-approval request at the details you provided.
+      type: select_one
+      options:
+      - Yes, I agree to be contacted
+      - 'No'
+      required: true
+    - id: 13
+      name: additional_notes
+      label: Anything Else You Would Like Us to Know
+      hint: Add any details that may help, such as a trade-in, co-applicant, or timing.
+      type: text
       options: []
       required: false

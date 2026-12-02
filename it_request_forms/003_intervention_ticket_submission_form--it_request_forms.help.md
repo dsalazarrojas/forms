@@ -1,39 +1,30 @@
 # Intervention Ticket Submission Form - Help Guide
-## Purpose
 
-This form is used to submit a ticket for assistance or support from the technical team for a specific problem.
+## Purpose
+This form is used by employees to submit a support ticket for an IT intervention, whether the problem can be fixed remotely or requires a technician to visit. It is filled out by anyone in the organization who needs help from the technical team with a hardware or software issue. It collects a description of the problem, the category of issue, your preferred visit date and time, and your contact details.
 
 ## How To Complete This Form
-
-1.  Enter the relevant information for the problem you are experiencing.
-2.  Fill out the form as completely and accurately as possible.
-3.  If you are unsure about any of the fields, feel free to ask for clarification.
+1. Write a one-line summary of the problem you are experiencing.
+2. Choose the ticket type that best matches the issue.
+3. Describe the problem in as much detail as you can, including any error messages and when it started.
+4. If you need on-site help, select your preferred visit date and time.
+5. Enter your contact details so the technical team can follow up on the ticket.
 
 ## Field-by-Field Explanation
+* **Brief Summary** (`issue_subject`): A one-line summary of the problem you are experiencing.
+* **Ticket Type** (`ticket_type`): Choose the category that best describes the issue, such as Hardware or Software.
+* **Problem Description** (`problem_description`): Describe the problem in detail, including any error messages and when it started.
+* **Location** (`location`): Your work location (building, floor, or office) so the technical team can find you.
+* **Preferred Date of Visit** (`date_of_visit`): The date you would like a technician to visit, if on-site help is needed.
+* **Preferred Time of Visit** (`time_of_visit`): The time of day that works best for the visit.
+* **Your Name** (`submitter_name`): Your full name so the technical team knows who to contact.
+* **Your Email** (`submitter_email`): Your work email address for updates on this ticket.
+* **Your Phone** (`submitter_phone`): A phone number where the technical team can reach you, if different from your usual contact.
+* **Your Department** (`submitter_department`): The department you work in, such as Sales or Operations.
+* **Additional Comments** (`submitter_comments`): Anything else the technical team should know before they start.
 
-*   **User Input** (`user_input`, `text`, required: `false`): Enter a brief description of the problem you are experiencing.
-*   **Ticket Type** (`ticket_type`, `select_one`, required: `false`): Select the type of ticket you are submitting. The options are: Hardware, Software, and Other.
-*   **Problem Description** (`problem_description`, `text`, required: `false`): Describe the problem in more detail, providing any relevant information or context.
-*   **Location** (`location`, `select_multiple`, required: `false`): Select one or more locations where the problem exists (e.g. Location 1, Location 2, Location 3).
-*   **Submitter** (`submitter`, `text`, required: `false`): Enter your name.
-*   **Date of Visit** (`date_of_visit`, `date`, required: `false`): Enter the date you plan to visit the technical team (if applicable).
-*   **Time of Visit** (`time_of_visit`, `time`, required: `false`): Enter the time you plan to visit the technical team (if applicable).
-*   **Contact Info** (`contact_info`, `text`, required: `false`): Enter any relevant contact information for follow-up.
-*   **Email** (`email`, `email`, required: `false`): Enter your email address.
-*   **Submitter Notes** (`submitter_notes`, `text`, required: `false`): Enter any additional comments or notes about the submission.
-*   **Submitter Comments** (`submitter_comments`, `text`, required: `false`): Enter any comments or feedback for the technical team.
-*   **Submitter Name** (`submitter_name`, `text`, required: `false`): Enter your name.
-*   **Submitter Phone** (`submitter_phone`, `text`, required: `false`): Enter your phone number.
-*   **Submitter Email** (`submitter_email`, `text`, required: `false`): Enter your email address again (to confirm).
-*   **Submitter Company** (`submitter_company`, `text`, required: `false`): Enter your company name.
-*   **Submitter Job Title** (`submitter_job_title`, `text`, required: `false`): Enter your job title.
-*   **Submitter Department** (`submitter_department`, `text`, required: `false`): Enter your department name.
-*   **Submitter Location** (`submitter_location`, `text`, required: `false`): Enter your location.
-*   **Submitter Notes** (`submitter_notes`, `text`, required: `false`): Enter any additional comments or notes about yourself.
-*   **Submitter Request** (`submitter_request`, `text`, required: `false`): Enter a specific request for the technical team.
-*   **Submitter Category** (`submitter_category`, `text`, required: `false`): Enter any relevant category for the submission.
-*   **Submitter Comments** (`submitter_comments`, `text`, required: `false`): Enter any additional comments for the technical team.
-*   **Submitter Employees** (`submitter_employees`, `text`, required: `false`): Enter the number of employees affected by the problem.
-*   **Submitter Date of Visit** (`submitter_date_of_visit`, `date`, required: `false`): Enter the date you plan to visit the technical team (if applicable).
-
-Note: This form is not intended to be used for any other purpose than submitting a ticket for assistance or support from the technical team.
+## Before Publishing
+- **Routing and categories**: Review the Ticket Type options (Hardware, Software, Network, Other) and add or rename categories to match how your IT team organizes its work.
+- **Response expectations**: If your team offers service-level agreements, publish the expected response times in your help documentation so requesters know what to expect — do not promise response times your team cannot guarantee.
+- **On-site visit consent**: If a technician will visit the requester's location, make sure the requester agrees to the preferred date and time, and note any access requirements.
+- **Contact data**: This form collects personal data (name, email, phone). Store it in line with your organization's data retention and privacy policies.

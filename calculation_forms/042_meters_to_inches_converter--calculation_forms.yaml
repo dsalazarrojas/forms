@@ -4,211 +4,67 @@ inputSchema:
     title: Meters To Inches Converter
     pages:
     - id: 1
-      name: meters_to_inches
-      label: convert_meters_to_inches
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: meters_to_inches_input
-      label: meters_to_inches_input
-      hint: null
-      type: number
+      name: user_name
+      label: Your Name (Optional)
+      hint: Enter your name if you want the conversion saved with your details. Leave blank to skip.
+      type: text
       options: []
       required: false
+    - id: 2
+      name: conversion_direction
+      label: Conversion Direction
+      hint: Choose which direction you want to convert.
+      type: select_one
+      options:
+      - Meters to inches
+      - Inches to meters
+      - Feet to meters
+      - Meters to feet
+      required: true
     - id: 3
-      name: result
-      label: result
-      hint: null
+      name: value_to_convert
+      label: Value to Convert
+      hint: Enter the number you want to convert.
+      type: number
+      options: []
+      required: true
+    - id: 4
+      name: conversion_result
+      label: Conversion Result
+      hint: The converted value is calculated after you enter the number above.
       type: note
       options: []
       required: false
-    - id: 4
-      name: inches_to_meters_input
-      label: convert_inches_to_meters
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 5
-      name: inches_to_meters
-      label: inches_to_meters
-      hint: null
-      type: select_multiple
+      name: decimal_places
+      label: Decimal Places in Result
+      hint: Choose how many decimal places you want in the converted result.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 0 (whole number)
+      - 1
+      - 2
+      - 3
+      - 4
       required: false
     - id: 6
-      name: result2
-      label: result2
-      hint: null
+      name: conversion_notes
+      label: How the Conversion Works
+      hint: One meter equals 39.3701 inches; one foot equals 0.3048 meters.
       type: note
       options: []
       required: false
     - id: 7
-      name: meters_to_inches
-      label: meters_to_inches
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: use_case
+      label: What Is This For?
+      hint: Tell us what you are converting for, such as a DIY project or an order. Optional.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: result3
-      label: result3
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information or comments.
+      type: text
       options: []
-      required: false
-    - id: 9
-      name: meters_to_inches_input
-      label: meters_to_inches_input
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: meters
-      label: meters
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: inches
-      label: inches
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: one
-      label: one
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: unit
-      label: unit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: two
-      label: two
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: three
-      label: three
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: four
-      label: four
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: five
-      label: five
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: six
-      label: six
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: seven
-      label: seven
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: eight
-      label: eight
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: nine
-      label: nine
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: ten
-      label: ten
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: eleven
-      label: eleven
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: twelve
-      label: twelve
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: thirteen
-      label: thirteen
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

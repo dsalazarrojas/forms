@@ -4,70 +4,125 @@ inputSchema:
     title: Special Education Teacher Feedback Form
     pages:
     - id: 1
-      name: teacher_name
-      label: teacherName
-      hint: null
+      name: evaluator_name
+      label: Your Name
+      hint: Enter your full name so the school knows who provided this feedback.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: evaluation_date
-      label: evaluationDate
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: feedback_1
-      label: feedback1
-      hint: null
+      name: evaluator_role
+      label: Your Role
+      hint: Select your relationship to the teacher being evaluated.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - School Administrator
+      - General Education Teacher
+      - Special Education Teacher
+      - Paraprofessional
+      - Self-Assessment
+      - Other
+      required: true
+    - id: 3
+      name: teacher_name
+      label: Teacher Being Evaluated
+      hint: Enter the full name of the special education teacher this feedback is about.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: feedback_2
-      label: feedback2
-      hint: null
+      name: school_name
+      label: School Name
+      hint: Enter the name of the school where the teacher works.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: feedback_3
-      label: feedback3
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: school_name
-      label: schoolName
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: school_name
-      label: schoolName
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: evaluation_date
-      label: evaluationDate
-      hint: null
+      label: Date of Feedback
+      hint: Enter the date this feedback was completed.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: curriculum_instruction
+      label: Curriculum and Instruction
+      hint: Rate how effective the teacher's delivery of curriculum and instruction is.
+      type: select_one
+      options:
+      - Excellent
+      - Very Good
+      - Adequate
+      - Needs Improvement
+      required: true
+    - id: 7
+      name: student_engagement
+      label: Student Engagement
+      hint: Rate how well the teacher engages students and motivates their learning.
+      type: select_one
+      options:
+      - Excellent
+      - Very Good
+      - Adequate
+      - Needs Improvement
+      required: true
+    - id: 8
+      name: accommodation_implementation
+      label: Implementation of Student Accommodations
+      hint: Rate how consistently the teacher follows students' documented accommodations and individual plans.
+      type: select_one
+      options:
+      - Excellent
+      - Very Good
+      - Adequate
+      - Needs Improvement
+      required: true
     - id: 9
-      name: comments
-      label: comments
-      hint: null
+      name: family_communication
+      label: Communication With Families
+      hint: Rate how effectively the teacher communicates with students' families.
+      type: select_one
+      options:
+      - Excellent
+      - Very Good
+      - Adequate
+      - Needs Improvement
+      required: true
+    - id: 10
+      name: curriculum_comments
+      label: Comments on Instruction
+      hint: Optional. Add specific examples that support your ratings above.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: strengths
+      label: Key Strengths
+      hint: Optional. Note the teacher's main strengths you observed.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: areas_for_growth
+      label: Areas for Growth
+      hint: Optional. Note areas where the teacher could improve, with constructive suggestions.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: overall_recommendation
+      label: Overall Recommendation
+      hint: Optional. Select the follow-up that best fits this feedback.
+      type: select_one
+      options:
+      - Continue With Current Practice
+      - Provide Additional Support
+      - Require More Formal Review
+      required: false
+    - id: 14
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add any other feedback for the school administration.
       type: text
       options: []
       required: false

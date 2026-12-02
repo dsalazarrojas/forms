@@ -1,90 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: policy_rollout_checklist
+    title: Policy Rollout Checklist
     pages:
     - id: 1
-      name: new_policy
-      label: New Policy
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: policy_title
       label: Policy Title
-      hint: null
+      hint: Official title of the policy being rolled out.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: policy_description
-      label: Policy Description
-      hint: null
+      label: Policy Summary
+      hint: Briefly describe the purpose and scope of this policy.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: policy_type
-      label: Policy Type
-      hint: null
+      label: Policy Category
+      hint: Choose the category that fits this policy.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
+      - HR and Workplace
+      - Compliance and Legal
+      - IT and Security
+      - Operations
+      - Other
+      required: true
+    - id: 4
       name: policy_owner
       label: Policy Owner
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: Person or team accountable for this rollout.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: effective_date
+      label: Effective Date
+      hint: When the policy takes effect.
+      type: date
+      options: []
+      required: true
     - id: 6
       name: policy_status
-      label: Policy Status
-      hint: null
-      type: select_multiple
+      label: Rollout Status
+      hint: Current stage of the rollout.
+      type: select_one
       options:
       - Draft
-      - In Development
+      - Under Review
+      - Approved
       - Published
-      - Expired
-      required: false
+      - Archived
+      required: true
     - id: 7
       name: tasks_due_date
       label: Tasks Due Date
-      hint: YYYY-MM-YY
+      hint: Deadline for completing rollout tasks.
       type: date
       options: []
       required: false
     - id: 8
-      name: tasks_completed_date
-      label: Tasks Completed Date
-      hint: YYYY-MM-YY
-      type: date
-      options: []
-      required: false
-    - id: 9
       name: communication_plan
       label: Communication Plan
-      hint: 'null'
+      hint: How will staff be informed? For example, email, training, intranet post.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 9
       name: communication_date
       label: Communication Date
-      hint: YYYY-MM-YY
+      hint: When staff were or will be notified.
       type: date
       options: []
       required: false
-    - id: 11
+    - id: 10
       name: review_cycle
       label: Review Cycle
-      hint: 'null'
+      hint: How often will this policy be reviewed? For example, annually.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Annually
+      - Every Two Years
+      - As Needed
+      required: false
+    - id: 11
+      name: checklist_notes
+      label: Checklist Notes
+      hint: Outstanding tasks, risks, or next steps.
       type: text
       options: []
       required: false

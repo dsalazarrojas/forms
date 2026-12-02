@@ -1,109 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: splendid_life_cake_bar_weeklyorder_form
+    title: Splendid Life Cake Bar Weekly Order Form
     pages:
     - id: 1
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: Name
-      hint: null
+      name: customer_name
+      label: Your Name
+      hint: Enter your full name for this order
       type: text
       options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      required: true
+    - id: 2
+      name: customer_email
+      label: Email Address
+      hint: Where we should send your order confirmation
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Phone Number
+      hint: Best number to reach you about this order
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: cake_type
-      label: Cake Type
-      hint: null
-      type: select_one
-      options:
-      - Cheesecake
-      - Tiramisu
-      - Sorbet
-      - Ice Cream
-      required: true
-    - id: 7
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
       name: bakery_store
-      label: Bakery Store
-      hint: null
-      type: select_multiple
+      label: Bakery Store Location
+      hint: Select the store for pickup or delivery
+      type: select_one
       options:
       - Houston
       - The Woodlands
       - Spring Branch
       required: true
-    - id: 9
-      name: special_instructions
-      label: Special Instructions
-      hint: null
-      type: note
+    - id: 5
+      name: order_date
+      label: Desired Pickup or Delivery Date
+      hint: Select the date you would like to receive your order
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: order_time
+      label: Preferred Pickup or Delivery Time
+      hint: Select your preferred time window
+      type: time
       options: []
       required: false
-    - id: 10
-      name: order_notes
-      label: Order Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: cake_size
-      label: Cake Size
-      hint: null
+    - id: 7
+      name: cake_type
+      label: Cake Type
+      hint: Choose the type of cake you would like to order
       type: select_one
       options:
-      - Small
-      - Medium
-      - Large
+      - Cheesecake
+      - Tiramisu
+      - Sorbet Cake
+      - Ice Cream Cake
       required: true
-    - id: 12
+    - id: 8
+      name: cake_size
+      label: Cake Size
+      hint: Select the size for your cake
+      type: select_one
+      options:
+      - Small (serves 4-6)
+      - Medium (serves 8-10)
+      - Large (serves 12-16)
+      required: true
+    - id: 9
+      name: quantity
+      label: Quantity
+      hint: How many cakes would you like to order?
+      type: number
+      options: []
+      required: true
+    - id: 10
       name: delivery_address
       label: Delivery Address
-      hint: null
-      type: select_multiple
-      options:
-      - 123 Main St
-      - 456 Elm St
-      - 789 Oak St
+      hint: Enter the full delivery address, or write Pickup if collecting in store
+      type: text
+      options: []
       required: true
-    - id: 13
-      name: order_details
-      label: Order Details
-      hint: null
+    - id: 11
+      name: special_instructions
+      label: Special Instructions
+      hint: Allergies, writing on cake, or other requests
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: order_notes
+      label: Additional Order Notes
+      hint: Anything else the bakery should know
       type: text
       options: []
       required: false

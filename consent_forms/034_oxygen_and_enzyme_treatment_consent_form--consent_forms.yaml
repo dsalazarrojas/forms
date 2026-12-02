@@ -1,65 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: oxygen_and_enzyme_treatment_consent_form
+    title: Oxygen and Enzyme Treatment Consent Form
     pages:
     - id: 1
-      name: oxygen_and_enzyme_treatment
-      label: oxygen_and_enzyme_treatment
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter the full name of the patient receiving treatment.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: patient_date_of_birth
+      label: Patient Date of Birth
+      hint: Enter the patient's date of birth to confirm identity.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: patient_email
+      label: Patient Email
+      hint: Enter an email address where treatment documents can be sent, if you wish.
+      type: email
+      options: []
+      required: false
+    - id: 4
+      name: treatment_acknowledgment
+      label: Treatment Acknowledgment
+      hint: Informational note. Your clinician will describe oxygen and enzyme treatment, its purpose, and what the sessions involve before you sign.
       type: note
       options: []
       required: false
-    - id: 2
-      name: oxygen_and_enzyme_treatment
-      label: oxygen_and_enzyme_treatment
-      hint: null
-      type: select_one
-      options:
-      - Oxygen and Enzyme Treatment
-      - Other
-      required: false
-    - id: 3
-      name: consent_form
-      label: consent_form
-      hint: null
+    - id: 5
+      name: benefits_reviewed
+      label: I Have Been Informed About Potential Benefits
+      hint: Select Yes only if your clinician has explained the possible benefits of this treatment to you.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 4
-      name: potential_benefits
-      label: potential_benefits
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: aftercare_instruct
-      label: aftercare_instruct
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: potential_risks
-      label: potential_risks
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: risks_reviewed
+      label: I Have Been Informed About Potential Risks
+      hint: Select Yes only if your clinician has explained the possible risks and side effects to you.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
-      name: oxygen_and_enzyme_treatment_consent_form
-      label: oxygen_and_enzyme_treatment_consent_form
-      hint: null
+      name: aftercare_understood
+      label: I Understand the Aftercare Instructions
+      hint: Select Yes if you have been told what to do after each treatment session.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: consent_decision
+      label: Consent Decision
+      hint: Select I Consent to proceed with treatment, or I Do Not Consent to decline.
+      type: select_one
+      options:
+      - I Consent
+      - I Do Not Consent
+      required: true
+    - id: 9
+      name: signatory_name
+      label: Signatory Name
+      hint: Enter the name of the patient or legal guardian giving consent.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: oxygen_and_enzyme_treatment_consent_form
-      label: oxygen_and_enzyme_treatment_consent_form
-      hint: null
+      required: true
+    - id: 10
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date the consent form is signed.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any questions or notes for your clinician. Do not include sensitive health information you would not want stored here.
       type: text
       options: []
       required: false

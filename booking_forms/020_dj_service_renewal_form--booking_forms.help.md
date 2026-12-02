@@ -1,25 +1,26 @@
-# dj_service_renewal_form - Help Guide
+# DJ Service Renewal Form - Help Guide
 ## Purpose
-This form is used to renew a service contract or agreement. It captures relevant information to update the existing contract and ensures that the renewal process is completed accurately and efficiently.
+This form lets existing clients request a renewal of DJ services for a new event date or an extended term such as a monthly residency. It is used by clients and the DJ team to capture contact details, original and renewal dates, venue, package selection, and any updated requests so a revised agreement can be prepared. Each submission covers one renewal request tied to your current contract.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Answer all questions truthfully and accurately.
-2. Select the correct options for each field as instructed.
-3. Make sure to fill out all required fields marked as "required".
+Enter your name, email, and phone, then provide the original contract or event date and the new date you are requesting. Add the venue, choose a service package and renewal term, describe any special requests, and confirm the agreement acknowledgment before submitting.
 
 ## Field-by-Field Explanation
-- **Contact Info** (select_multiple, required: false): This field is used to select whether the contact information for the service should be updated or not. You can choose 'Yes' if you need to update the contact information or 'No' if it remains the same.
-- **Client Info** (text, required: true): In this field, please provide the updated client information. This could include changes to the client's name, address, or any other relevant details.
-- **Services Offered** (select_one, required: true): This field allows you to select whether services will be offered or not. Please choose 'Yes' if services will be provided and 'No' if they will not.
-- **Contract Info** (note, required: false): If there are any changes to the contract terms or conditions, please include them in this field for reference.
-- **Additional Comments** (text, required: false): You can add any additional comments or notes about the service renewal here. This could include any specific details or instructions related to the renewal process.
-- **Payment Terms** (number, required: true): This field is used to capture the payment terms of the service renewal, including any updates or changes.
-- **Cancellation Policies** (text, required: true): Please provide any cancellation policies or procedures that apply to the service renewal.
-- **Contract Start Date** (date, required: true): Enter the date when the service contract will start again.
-- **Contract End Date** (date, required: true): Enter the date when the service contract will end.
-- **Assigned Tool** (select_one, required: true): In this field, select the tool assigned to the service. You can choose between 'chatjim' and 'chatbot'.
-- **Form ID** (number, required: false): This field is used for internal purposes and can be filled out for reference only.
+- **Client Full Name** (required): As it appears on the current contract.
+- **Client Email** (required): For the updated agreement and confirmation.
+- **Client Phone** (required): For scheduling and timeline review.
+- **Original Event or Contract Date** (required): Helps staff locate your prior agreement.
+- **Renewal Event Date** (required): New date or start date for the renewal.
+- **Venue or Location** (required): Event location — determines logistics, load-in, and travel.
+- **Service Package** (required): Tier of service; choose Custom and describe details in Special Requests if your needs fall between packages.
+- **Renewal Term** (required): Coverage period for this renewal — single event vs. ongoing.
+- **Special Requests or Updates** (optional): Music, MC, lighting, or timeline changes from the prior event.
+- **Agreement Acknowledgment** (required): Confirms you have reviewed current terms and pricing and are requesting renewal on that basis.
 
-Note: Make sure to review the form carefully and complete all required fields for a smooth and accurate service renewal process.
+## Tips
+- Renew early for peak dates — renewal requests are held by availability and confirmed in writing.
+- Attach or reference your original contract number in Special Requests if you have it.
+- If your venue changed from the original booking, include load-in time and power access notes.
+
+## Before publishing
+This form collects a renewal request, not a confirmed booking or binding amended contract — the renewed service is confirmed only when the provider issues an updated written agreement and, where applicable, receives a deposit. Replace the sample packages and terms reference with your actual current menu, pricing, travel fees, and cancellation terms, and link the current agreement language before publishing. Do not collect payment details on this form — handle deposits through a secure invoice or checkout. Store client renewal data securely and limit access to booking staff.

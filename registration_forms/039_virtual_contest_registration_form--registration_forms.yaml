@@ -1,186 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: virtual-contest-registration-form
+    title: Virtual Contest Registration Form
     pages:
     - id: 1
-      name: user_name
-      label: first name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: The entrant's first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last name
-      hint: null
+      label: Last Name
+      hint: The entrant's last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where contest updates and results should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional — a number in case the organizers need to reach you quickly.
       type: text
       options: []
       required: false
     - id: 5
       name: category
-      label: category
-      hint: null
+      label: Entry Category
+      hint: Choose the category you are entering.
       type: select_one
       options:
-      - art
-      - literature
-      - music
-      required: false
+      - Art
+      - Literature
+      - Music
+      required: true
     - id: 6
-      name: prize_amount
-      label: prize amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
       name: entry_title
-      label: entry title
-      hint: null
+      label: Entry Title
+      hint: The title of your entry as it should be shown in the contest.
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 7
       name: entry_description
-      label: entry description
-      hint: null
+      label: Entry Description
+      hint: A short description of the entry that explains what it is.
       type: text
       options: []
+      required: true
+    - id: 8
+      name: entry_media_type
+      label: Entry Media Type
+      hint: What kind of file are you submitting?
+      type: select_one
+      options:
+      - Image
+      - Video
+      - Audio
+      - Written or text
       required: false
     - id: 9
-      name: submit_date
-      label: submit date
-      hint: null
-      type: date
+      name: entry_file_url
+      label: Entry File Link
+      hint: Paste a link where the image, video, or audio file can be viewed or downloaded.
+      type: text
       options: []
       required: false
     - id: 10
-      name: submit_time
-      label: submit time
-      hint: null
-      type: time
+      name: artist_statement
+      label: Artist Statement or Bio
+      hint: A short statement about the work or a bio, shown with your entry if it is selected.
+      type: text
       options: []
       required: false
     - id: 11
-      name: entry_image
-      label: entry image
-      hint: null
+      name: social_media_handle
+      label: Social Media Handle
+      hint: Optional — so the organizers can tag you if your entry is highlighted.
       type: text
       options: []
       required: false
     - id: 12
-      name: entry_video
-      label: entry video
-      hint: null
+      name: website
+      label: Website
+      hint: Optional — a portfolio or personal site.
       type: text
       options: []
       required: false
     - id: 13
-      name: entry_audio
-      label: entry audio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: submitter_name
-      label: submitter name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: submitter_email
-      label: submitter email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: submitter_website
-      label: submitter website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitter_phone
-      label: submitter phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submitter_category
-      label: submitter category
-      hint: null
-      type: select_one
-      options:
-      - art
-      - literature
-      - music
-      required: false
-    - id: 19
-      name: submitter_social_media_handle
-      label: submitter social media handle
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submitter_bio
-      label: submitter bio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitter_image
-      label: submitter image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: submitter_video
-      label: submitter video
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: submitter_audio
-      label: submitter audio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submitter_website
-      label: submitter website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitter_social_media_handle_alt
-      label: submitter social media handle alt
-      hint: null
+      name: notes
+      label: Anything Else
+      hint: Rules questions or additional notes for the organizers.
       type: text
       options: []
       required: false

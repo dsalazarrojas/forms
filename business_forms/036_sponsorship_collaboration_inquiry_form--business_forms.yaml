@@ -1,80 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: sponsorship_collaboration_inquiry_form
+    title: Sponsorship and Collaboration Inquiry Form
     pages:
     - id: 1
-      name: partnership_leads
-      label: Partnership Leads
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like to be contacted.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Enter the best email address for follow-up.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: name
-      label: Name
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Include country code if outside the local area.
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: company_organization
+      label: Company or Organization
+      hint: Enter the company or organization you represent.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: message
-      label: Message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: collaboration_inquiry
-      label: Collaboration Inquiry
-      hint: null
+      name: inquiry_type
+      label: Inquiry Type
+      hint: Choose the type that best describes your inquiry.
       type: select_one
       options:
-      - Collaboration and Partnership
       - Sponsorship Inquiry
-      required: false
-    - id: 9
+      - Collaboration and Partnership
+      - Media or Content Collaboration
+      - Other
+      required: true
+    - id: 6
+      name: message
+      label: Tell Us About Your Proposal
+      hint: Briefly describe the sponsorship or collaboration you have in mind, including goals and scope.
+      type: note
+      options: []
+      required: true
+    - id: 7
       name: preferred_contact_method
       label: Preferred Contact Method
-      hint: null
-      type: select_multiple
+      hint: How should we contact you to follow up?
+      type: select_one
       options:
       - Email
       - Phone
-      - Mail
+      - Either is fine
       required: false
-    - id: 10
-      name: expected_response_time
-      label: Expected Response Time
-      hint: null
-      type: time
-      options: []
+    - id: 8
+      name: expected_timeline
+      label: Expected Response Timeline
+      hint: When would you ideally like to hear back from us?
+      type: select_one
+      options:
+      - Within a few days
+      - Within one week
+      - Within two weeks
+      - No rush
       required: false

@@ -1,29 +1,53 @@
-# writing_tournament_entry_form - Help Guide
+# Writing Tournament Entry Registration - Help Guide
+
 ## Purpose
-This form is designed to collect entries for a writing tournament. It will be used to gather information about each participant, including their user name, contact information, entry title, entry category, story length, and a brief description of their story or manuscript.
+
+Writers entering the tournament use this registration to submit their piece for judging. The form records who is entering, which division and category they compete in, the title and word count of the piece, and a link to the manuscript itself. Organizers use these registrations to build the judging packets and to send schedule and results announcements by email.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the **User Name** field with your name as you would like it to appear on the writing tournament entry list.
-2. Enter your **Email** address to ensure we can contact you with updates and notifications.
-3. Enter your **Phone Number** if you would like to be contacted by phone.
-4. Enter a brief **Entry Title** that describes your story or manuscript.
-5. Select your **Entry Category** from the options provided. This will help us categorize your entry.
-6. Enter the approximate **Story Length** of your story or manuscript.
-7. Provide a brief description of your **Manuscript** in the provided text field.
-8. If you have a manuscript to upload, click on the **Upload Manuscript** button and select your file. Note that this field is optional.
+1. Enter your **Author Name** (pen names are welcome) and **Email Address**.
+2. Add a **Phone Number** only if you want day-of logistics calls.
+3. Choose your **Division** based on your age on the entry deadline.
+4. Pick the **Entry Category** that fits your piece.
+5. Enter the **Entry Title** exactly as it appears on the manuscript.
+6. Report the total **Word Count**, rounded to the nearest ten.
+7. Optionally add a spoiler-free **Story Summary** for the program.
+8. Paste a judge-accessible link to your manuscript in **Manuscript Link**.
+9. Answer the **Original Work Confirmation** honestly, then submit.
 
 ## Field-by-Field Explanation
-* **User Name**: A field to input your name as you would like it to appear on the writing tournament entry list. This will be used to display your name on the entry list.
-* **Email**: A field to input your email address, which we will use to contact you with updates and notifications.
-* **Phone Number**: A field to input your phone number, which we will use to contact you if needed.
-* **Entry Title**: A field to input a brief description of your story or manuscript.
-* **Entry Category**: A field to select your entry's category from the provided options.
-* **Story Length**: A field to input the approximate length of your story or manuscript.
-* **Manuscript**: A field to input a brief description of your manuscript.
-* **Upload Manuscript**: A field to upload your manuscript file, which is optional.
-* **Story**: This field is currently not used and can be ignored.
-* **phone_number**: This field is not used for phone number validation, it seems like a typo. Please ignore it.
-* **entry_title**: This field has the same purpose as the **Entry Title** field, it seems like a duplicate. Please ignore it.
-* **entry_category**: This field is currently not used and can be ignored.
+
+### Author Name
+*   Text. Your name or pen name for the program and results. Required.
+
+### Email Address
+*   Email. Entry confirmation and tournament announcements go here. Required.
+
+### Phone Number
+*   Text. Optional; used only for event-day logistics.
+
+### Division
+*   Select one. Adult (18+), Young Adult Writer (13-17), or Youth Writer (Under 13). Required.
+
+### Entry Category
+*   Select one. Flash Fiction, Short Story, Poetry, Personal Essay, or Novel Excerpt. Required.
+
+### Entry Title
+*   Text. Title of the piece as printed on the manuscript. Required.
+
+### Word Count
+*   Number. Total words of the piece, rounded to the nearest ten. Required.
+
+### Story Summary
+*   Text. Two or three spoiler-free sentences describing the piece, used in the program.
+
+### Manuscript Link
+*   Text. URL to a PDF or document of your piece that judges can open. Required.
+
+### Original Work Confirmation
+*   Select one. Confirms the piece is your own unpublished work and follows tournament rules. Required.
+
+## Before Publishing
+
+Check that the word-count limits in your rules match what this form allows — the form records the count but does not enforce a cap, so state the limit for each category on the registration page. Decide how you verify eligibility for each age division and whether documentation is required before prizes are paid. Confirm your AI-generated-content policy is written into the rules the Original Work Confirmation points to, since entrants will interpret "own work" differently without it. Set a deadline for link changes after submission, verify judges can open shared-link permissions, and remove manuscripts from shared drives once results are announced per your stated retention period.

@@ -1,55 +1,41 @@
-# remote_work_consent_form - Help Guide
+# Remote Work Arrangement Consent and Agreement Form — Help Guide
+
 ## Purpose
-The remote work consent form is used to document an employee's remote work arrangement, including the start and end dates, hours worked, location, and other relevant details.
+Employees and their managers use this form to put a remote work arrangement on record: what pattern of remote work is agreed, where the employee will work, the expected hours and availability window, and which company equipment is issued. It also captures the employee's explicit agreement to the company's security practices, a workspace safety confirmation, and the overall terms. HR keeps it as the reference document if questions arise about expectations, equipment, or ending the arrangement.
 
 ## How To Complete This Form
-1. Select the type of remote work arrangement you will be undertaking (full-time, part-time, or flexible hours).
-2. Choose the location where you will be working (home, office, co-working space, or other).
-3. Select your manager's role (manager, assistant manager, or team lead).
-4. Choose a start date for your remote work arrangement.
-5. Choose an end date for your remote work arrangement (if applicable).
-6. Enter the number of hours you will be working per week.
-7. Provide a location for your remote work (if not already selected).
-8. Enter any specific duties or responsibilities you will be undertaking while working remotely.
-9. Select equipment you will need to perform your duties (personal computer, internet connection, headset, or other).
-10. Choose how you will commute to work (e.g., car, public transportation, etc.).
-11. Enter your pay rate for remote work.
-12. Add any comments or notes about your remote work arrangement.
-13. Sign and date the form to confirm your agreement.
-14. Select whether you agree or disagree with the terms of your remote work arrangement.
-15. If you disagree, provide a reason for your disagreement.
-16. Select whether you agree or disagree with the terms of your remote work arrangement.
-17. If you disagree, provide a reason for your disagreement.
-18. Select whether you agree or disagree with the terms of your remote work arrangement.
+1. Enter your **Full Name**, **Employee ID** (if you have one), and the **Approving Manager Name**.
+2. Select the **Arrangement Type** that matches what was agreed with your manager.
+3. Provide your **Primary Remote Work Location** — payroll and insurance need at least the city and state.
+4. Enter the **Start Date**, any **Review or End Date**, your **Scheduled Hours Per Week**, and your **Core Availability Window**.
+5. Check all **Company Equipment** being issued and add any **Equipment Notes**.
+6. Read the **Security Practices Summary** and answer the **Security Practices Agreement**.
+7. Complete the **Workspace Safety Confirmation** and the overall **Terms of Arrangement** question.
+8. Add optional **Comments**, then sign with your legal name and enter the **Date Signed**.
 
 ## Field-by-Field Explanation
-* **Remote Work Type** (`remote_work_type`, select_one, required): Select the type of remote work arrangement you will be undertaking. This can be full-time, part-time, or flexible hours.
-* **Work Location** (`work_location`, select_multiple, required): Choose the location where you will be working. This can be home, office, co-working space, or other.
-* **Manager** (`manager`, select_one, required): Select your manager's role. This can be manager, assistant manager, or team lead.
-* **Remote Work Start Date** (`remote_work_start_date`, date, required): Choose a start date for your remote work arrangement.
-* **Remote Work End Date** (`remote_work_end_date`, date, required): Choose an end date for your remote work arrangement (if applicable).
-* **Remote Work Hours** (`remote_work_hours`, number, required): Enter the number of hours you will be working per week.
-* **Remote Work Location** (`remote_work_location`, text, optional): Provide a location for your remote work (if not already selected).
-* **Remote Work Duties** (`remote_work_duties`, note, optional): Enter any specific duties or responsibilities you will be undertaking while working remotely.
-* **Remote Work Equipment** (`remote_work_equipment`, select_multiple, optional): Select equipment you will need to perform your duties (personal computer, internet connection, headset, or other).
-* **Remote Work Commute** (`remote_work_commute`, time, required): Choose how you will commute to work (e.g., car, public transportation, etc.).
-* **Remote Work Pay Rate** (`remote_work_pay_rate`, number, required): Enter your pay rate for remote work.
-* **Remote Work Comments** (`remote_work_comments`, text, optional): Add any comments or notes about your remote work arrangement.
-* **Remote Work Signature Date** (`remote_work_signature_date`, date, required): Sign and date the form to confirm your agreement.
-* **Agree/Disagree with Terms** (`remote_work_agree`, select_one, required): Select whether you agree or disagree with the terms of your remote work arrangement.
-* **Reason for Disagreement** (`remote_work_disagree_reason`, text, optional): If you disagree, provide a reason for your disagreement.
-* **Agree/Disagree with Terms 2** (`remote_work_agree_terms`, select_multiple, required): Select whether you agree or disagree with the terms of your remote work arrangement.
-* **Reason for Disagreement 2** (`remote_work_disagree_reason_2`, text, optional): If you disagree, provide a reason for your disagreement.
-* **Agree/Disagree with Terms 3** (`remote_work_termination`, select_one, required): Select whether you agree or disagree with the terms of your remote work arrangement.
-* **Remote Work Conduct** (`remote_work_conduct`, text, optional): Enter any comments or notes about your remote work arrangement.
-* **Agree/Disagree with Conduct** (`remote_work_conduct_2`, text, optional): Enter any comments or notes about your remote work arrangement.
-* **Agree/Disagree with Conduct 2** (`remote_work_conduct_3`, text, optional): Enter any comments or notes about your remote work arrangement.
-* **Agree/Disagree with Conduct 3** (`remote_work_conduct_4`, text, optional): Enter any comments or notes about your remote work arrangement.
-* **Agree/Disagree with Conduct 4** (`remote_work_conduct_5`, text, optional): Enter any comments or notes about your remote work arrangement.
-* **Agree/Disagree with Conduct 5** (`remote_work_conduct_6`, text, optional): Enter any comments or notes about your remote work arrangement.
+- **Employee Full Name (required)**: Identifies whose arrangement this documents.
+- **Employee ID (optional)**: Helps HR match the form to your record.
+- **Approving Manager Name (required)**: The supervisor accountable for approving this arrangement.
+- **Arrangement Type (required)**: Fully remote, hybrid on a regular split, or occasional ad hoc remote days.
+- **Primary Remote Work Location (required)**: Where you will usually work; drives tax, workers' compensation, and insurance records.
+- **Arrangement Start Date (required)**: When the arrangement begins.
+- **Review or End Date (optional)**: A scheduled check-in date or fixed end date, if one applies.
+- **Scheduled Hours Per Week (required)**: The weekly hours this arrangement covers.
+- **Core Availability Window (required)**: When colleagues can expect you online and reachable.
+- **Company Equipment Issued (required, choose all that apply)**: What the company provides; select "None" if you bring your own equipment under policy.
+- **Equipment Notes (optional)**: Extra setup needs.
+- **Security Practices Summary (informational)**: The key security rules for working outside the office; full policies live with HR/IT.
+- **Security Practices Agreement (required)**: Your explicit commitment to those practices.
+- **Workspace Safety Confirmation (required)**: Confirms your workspace meets basic safety expectations or flags a needed conversation.
+- **Terms of Arrangement (required)**: Your acceptance of the arrangement, including that it can be modified or ended with reasonable notice.
+- **Employee Comments (optional)**: Scheduling needs, accommodations already discussed, or questions.
+- **Employee Signature / Date Signed (required)**: Typing your legal name signs the agreement.
 
 ## Tips
-* Make sure to review and understand the terms of your remote work arrangement before completing this form.
-* If you are unsure about any part of the form, ask your manager or HR representative for clarification.
-* Complete the form accurately and honestly, as it will be used to document your remote work arrangement.
-* Sign and date the form to confirm your agreement.
+* Agree on the details with your manager before submitting — this form records the deal, it doesn't negotiate it.
+* If your remote location changes permanently (for example, a move to another state), submit an updated form so payroll and insurance stay accurate.
+* Keep a copy of the signed form with your onboarding or policy paperwork.
+
+## Before Publishing
+Have HR and counsel review this template against your jurisdiction's employment rules before rolling it out: wage-and-hour tracking, expense reimbursement, and workers' compensation obligations for remote employees vary by state and country, and some locations require specific language or notices. Confirm the security summary matches your actual acceptable-use policy rather than replacing it, and make sure the process handles accessibility accommodation requests separately where law requires interactive dialogue. This form documents a mutual arrangement — it does not change compensation, alter at-will employment status where applicable, or authorize work from countries where the company is not registered to employ staff.

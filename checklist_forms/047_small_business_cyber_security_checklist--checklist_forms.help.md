@@ -1,29 +1,37 @@
 # Small Business Cyber Security Checklist - Help Guide
+
 ## Purpose
-This form is designed to guide small business owners in assessing their cybersecurity posture and identifying areas for improvement.
+This checklist helps a small business owner or IT person assess their current cybersecurity practices and see where improvements are needed. It is filled out by the person responsible for the business's systems, based on what the business actually does today. The form collects a status rating for each key security practice, including policy, employee training, access control, backups, patching, network security, incident response, and testing.
 
 ## How To Complete This Form
 
-To complete this form, simply go through each page and select the relevant information for your business.
+1.  Work through the checklist one item at a time.
+2.  For each practice, choose the option that best matches what your business currently does — not what you plan to do.
+3.  If an option does not fit, choose the closest answer, such as "Not backed up" or "None".
+4.  In the last question, select the types of data your business handles.
+5.  Review your answers and submit the form.
 
 ## Field-by-Field Explanation
 
-* **Data Backup and Recovery (Network Security, id: 7)**: Please enter the number of times you back up your data per month.
-* **Incident Reporting (Incident Reporting, id: 8)**: Indicate whether you have an incident reporting process in place (True/False) or if it's only partially implemented (Partially).
-* **Security Policy (Security Policy, id: 9)**: Select whether your security policy is documented (Documented), incomplete (Incomplete), or not documented at all (Not documented).
-* **Monitoring and Review (Monitoring and Review, id: 10)**: Indicate how often you review your security measures (Daily, Weekly, or Monthly).
-* **Security Testing (Security Testing, id: 11)**: Choose the frequency of your security testing (Manual, Automated, or Quarterly).
-* **Patch Management (Patch Management, id: 12)**: Indicate whether you have a patch management process in place (True/False) or if it's not applicable (Not applicable).
-* **Security Incident (Security Incident, id: 13)**: Select whether security incidents are reported (Reported) or not reported (Not reported).
-* **Security Audit (Security Audit, id: 14)**: Choose the frequency of your security audits (Annual, Quarterly, or Semi-annually).
-* **Security Training (Security Training, id: 15)**: Indicate whether you've completed your security training (Completed), are still in progress (In Progress), or haven't started it (Not Started).
-* **Security Compliance (Security Compliance, id: 16)**: Select which compliance standards your business adheres to (PCI, HIPAA, or Other).
-* **Incident Response (Incident Response, id: 17)**: Enter any information about your incident response process.
-* **Vulnerability Management (Vulnerability Management, id: 18)**: Enter any information about your vulnerability management process.
-* **Change Control (Change Control, id: 19)**: Indicate whether you have a process for managing security changes (True/False) or if it's not applicable (Not applicable).
-* **Compliance Audit (Compliance Audit, id: 20)**: Choose the frequency of your compliance audits (Annual, Quarterly, or Semi-annually).
-* **Incident Response Plan Status (Incident Response Plan Status, id: 21)**: Select the status of your incident response plan (In Progress, Completed, or Not Implemented).
-* **Incident Response Plan Review (Incident Response Plan Review, id: 22)**: Indicate how often you review your incident response plan (Daily, Weekly, or Monthly).
-* **Incident Response Plan Update (Incident Response Plan Update, id: 23)**: Select whether your incident response plan is up-to-date (In Progress, Completed, or Not updated).
-* **Incident Response Plan Review Frequency (Incident Response Plan Review Frequency, id: 24)**: Choose the frequency of your incident response plan review (Daily, Weekly, or Monthly).
-* **Security Compliance (Security Compliance, id: 25)**: Enter any other compliance standards your business adheres to.
+*   **Security Policy**: Whether you have a written security policy that is documented, incomplete, or not documented.
+*   **Employee Security Training**: Whether staff training is completed, in progress, or not started.
+*   **Access Control**: Whether employees have the least access needed, default access, or broad access.
+*   **Data Backup and Recovery**: How often data is backed up — daily, weekly, monthly, or not at all.
+*   **Patch Management**: Whether software and devices are kept up to date with security updates.
+*   **Network Security**: Whether the network is protected, such as by a firewall and secure Wi-Fi.
+*   **Vulnerability Management**: Whether systems are regularly checked for known weaknesses.
+*   **Monitoring and Review**: How often you review logs and security activity.
+*   **Incident Reporting**: Whether staff know how to report a suspected incident.
+*   **Recent Security Incidents**: Whether any incidents have occurred recently and whether they were reported.
+*   **Incident Response Plan**: Whether you have a plan for responding to a security incident.
+*   **Security Testing**: How regularly security controls are tested.
+*   **Security Audits**: How often security practices are formally reviewed.
+*   **Change Control**: Whether system changes are reviewed before being made.
+*   **Data Regulations That Apply**: The types of data your business handles, which helps you understand which regulations may apply.
+
+## Before Publishing
+
+*   This checklist is an educational self-assessment tool. It is not a substitute for a professional security review, and completing it does not certify that your business complies with PCI DSS, HIPAA, GDPR, or any other standard.
+*   Be careful with the "Data Regulations That Apply" options — selecting a regulation means your business may need to meet its requirements, so do not let the form imply that checking an option is the same as being compliant.
+*   Keep submissions confidential, since they describe real weaknesses in the business's defenses.
+*   Recommend that the checklist be reviewed and repeated at least annually, and whenever the business makes significant changes to its systems.

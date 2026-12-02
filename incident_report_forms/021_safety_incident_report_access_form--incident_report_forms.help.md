@@ -1,46 +1,40 @@
-# safety_incident_report_access_form - Help Guide
+# Workplace Safety Incident Report Request - Help Guide
 
 ## Purpose
-The safety incident report access form is used to collect and track information about workplace safety incidents. It is essential to complete this form accurately and truthfully to aid in incident investigation and resolution.
+This form lets employees report a workplace safety incident so their organization's safety team can review it, assign an investigation, and follow up. It collects the reporter's contact and department details, the date, time, and location of the incident, a description of what happened, and any witnesses or damage. The optional investigation fields at the end help safety staff track each case from assignment through closure.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Ensure you are authorized to access and report safety incidents.
-2. Provide your Employee name, email, and phone number.
-3. Specify the location and description of the incident.
-4. Choose whether the incident involved a "Yes" or "No" response to the type of incident.
-5. Enter the date and time of the incident.
-6. Provide details about the incident.
-7. Specify the employee's department and position.
-8. Choose whether the incident was investigated by "Yes" or "No".
-9. Choose the status of the investigation (Active or Inactive).
-10. Enter the investigation date and details.
-11. If applicable, select the date and person who closed the investigation.
-12. Select the status of the incident (Active or Inactive).
-13. Provide the name and title of the investigator and reporter.
-14. Enter the name and title of the person who closed the investigation.
+1. Enter your name, company email, and phone number so the safety team can follow up.
+2. Add your department and job title.
+3. Enter the date and time of the incident and describe where it happened.
+4. Choose the category that best fits the incident type.
+5. Describe what happened, including the order of events, the people and equipment involved, and any hazards you noticed.
+6. Optionally list any witnesses and note any injuries or property damage.
+7. If you are the investigator or the person closing the case, complete the investigation fields at the end.
 
 ## Field-by-Field Explanation
-* **Employee name** (`employee_name`, `text`, required): Enter your name as an employee.
-* **Employee Email** (`employee_email`, `email`, required): Enter your work email address.
-* **Employee Phone** (`employee_phone`, `text`, required): Enter your work phone number.
-* **Location** (`incident_location`, `text`, required): Describe the location where the incident occurred.
-* **Incident Description** (`incident_description`, `note`, required): Provide a detailed description of the incident.
-* **Incident Type** (`incident_type`, `select_one`, required): Choose whether the incident involved a "Yes" or "No" response.
-* **Incident Date** (`incident_date`, `date`, required): Enter the date of the incident.
-* **Incident Time** (`incident_time`, `time`, optional): Enter the time of the incident.
-* **Incident Details** (`incident_details`, `text`, required): Provide additional details about the incident.
-* **Employee Department** (`employee_department`, `text`, required): Enter your department name.
-* **Employee Position** (`employee_position`, `text`, required): Enter your job title or position.
-* **Investigated by** (`incident_investigated_by`, `select_one`, required): Choose whether the incident was investigated by "Yes" or "No".
-* **Investigation Status** (`incident_investigation_status`, `select_one`, required): Select the status of the investigation (Active or Inactive).
-* **Investigation Date** (`incident_investigation_date`, `date`, optional): Enter the date the investigation was completed.
-* **Investigation Details** (`incident_investigation_details`, `text`, required): Provide details about the investigation.
-* **Investigation Closed** (`incident_investigation_closed`, `date`, optional): If the investigation was closed, enter the date.
-* **Investigation Closed by** (`incident_investigation_closed_by`, `text`, optional): Enter the name of the person who closed the investigation.
-* **Status** (`incident_status`, `select_one`, required): Select the status of the incident (Active or Inactive).
-* **Investigator** (`incident_investigator`, `text`, optional): Enter the name and title of the investigator.
-* **Reporter** (`incident_reporter`, `text`, optional): Enter the name and title of the person who reported the incident.
-* **Submitter** (`incident_submitter`, `text`, optional): Enter the name and title of the person who submitted the report.
-* **Prophets** (`prophets`, `text`, optional): Note: This field is not used in the provided form structure, but it seems to be a mistake in the YAML.
+* **Employee Name** (`employee_name`, `text`, required): Your full name as it appears on your employee record.
+* **Employee Email** (`employee_email`, `email`, required): Your company email address so the safety team can follow up.
+* **Employee Phone** (`employee_phone`, `text`, required): The best phone number to reach you during work hours.
+* **Department** (`employee_department`, `text`, required): The department or team you belong to.
+* **Job Title** (`employee_position`, `text`, required): Your current job title or position.
+* **Incident Date** (`incident_date`, `date`, required): The date the incident took place.
+* **Incident Time** (`incident_time`, `time`, optional): The time of day the incident occurred, if you know it.
+* **Incident Location** (`incident_location`, `text`, required): Where the incident happened, such as a building, floor, area, or piece of equipment.
+* **Incident Type** (`incident_type`, `select_one`, required): The category that best fits the incident.
+* **What Happened** (`incident_description`, `text`, required): A description of the sequence of events, the people and equipment involved, and any hazards you noticed.
+* **Witnesses** (`incident_witnesses`, `text`, optional): Names of coworkers who saw the incident, separated by commas.
+* **Injuries or Damage** (`incident_injuries`, `text`, optional): Any injuries or property damage that resulted from the incident.
+* **Investigator** (`incident_investigator`, `text`, optional): Name of the person assigned to investigate.
+* **Investigation Status** (`investigation_status`, `select_one`, optional): Current stage of the investigation.
+* **Investigation Date** (`investigation_date`, `date`, optional): The date the investigation began or was completed.
+* **Investigation Findings** (`investigation_notes`, `text`, optional): What the investigation found and any corrective actions recommended.
+* **Investigation Closed By** (`investigation_closed_by`, `text`, optional): Name of the person who closed the investigation.
+* **Investigation Closed Date** (`investigation_closed_date`, `date`, optional): The date the investigation was closed.
+
+## Before publishing
+- This form is a voluntary internal reporting tool, not a promise that any particular investigation outcome or corrective action will follow. Route submissions promptly to whoever owns safety investigations in your organization.
+- Do not promise confidentiality you cannot provide. If reports may be shared with supervisors, insurers, or regulators, say so clearly before employees submit.
+- Filing this form does not satisfy any regulatory reporting duty your organization may have (for example, to workplace safety authorities), and it must never delay emergency response or medical care. Have someone with EHS or legal expertise confirm which external reports are required.
+- Consider adding an anonymous submission option if employees are reluctant to report incidents, and make the reporter fields optional if your workflow allows.
+- Before going live, check the incident type dropdown and date format, and make sure the submission inbox is monitored by the right team.

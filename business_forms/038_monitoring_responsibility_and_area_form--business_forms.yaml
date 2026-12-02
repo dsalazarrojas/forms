@@ -1,108 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: monitoring_responsibility_and_area_form
+    title: Monitoring Responsibility and Area Assignment
     pages:
     - id: 1
-      name: monitoring_zone_id
-      label: Monitoring Zone Id
-      hint: null
-      type: number
+      name: assignment_title
+      label: Assignment Title
+      hint: Enter a short title for this monitoring assignment.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: monitoring_responsibility
-      label: Monitoring Responsibility
-      hint: null
+      name: monitoring_area
+      label: Monitoring Area
+      hint: Enter the area, zone, or location being monitored.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: responsibility_type
+      label: Responsibility Type
+      hint: Select the type of responsibility this assignment covers.
+      type: select_one
+      options:
+      - Zone Monitoring
+      - Regional Oversight
+      - Departmental Monitoring
+      - Compliance Monitoring
+      - Other
+      required: true
     - id: 4
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: monitoring_responsibility_name
-      label: Monitoring Responsibility Name
-      hint: null
+      name: assigned_person
+      label: Assigned Person
+      hint: Enter the name of the person responsible for this monitoring area.
       type: text
+      options: []
+      required: true
+    - id: 5
+      name: assigned_email
+      label: Assigned Person Email
+      hint: Enter the email address of the assigned person.
+      type: email
       options: []
       required: false
     - id: 6
-      name: monitoring_responsibility_area
-      label: Monitoring Responsibility Area
-      hint: null
+      name: assigned_phone
+      label: Assigned Person Phone
+      hint: Enter the phone number of the assigned person.
       type: text
       options: []
       required: false
     - id: 7
-      name: monitoring_responsibility_type
-      label: Monitoring Responsibility Type
-      hint: null
-      type: select_one
-      options:
-      - Zone
-      - Region
-      - Department
-      required: false
+      name: start_date
+      label: Start Date
+      hint: Select the date this responsibility begins.
+      type: date
+      options: []
+      required: true
     - id: 8
+      name: end_date
+      label: End Date
+      hint: Select the date this responsibility ends, or leave blank if ongoing.
+      type: date
+      options: []
+      required: false
+    - id: 9
       name: monitoring_frequency
       label: Monitoring Frequency
-      hint: null
-      type: select_multiple
+      hint: Select how often this area should be monitored.
+      type: select_one
       options:
       - Daily
       - Weekly
+      - Biweekly
       - Monthly
-      required: false
-    - id: 9
+      - As Needed
+      required: true
+    - id: 10
       name: monitoring_status
       label: Monitoring Status
-      hint: null
+      hint: Select the current status of this assignment.
       type: select_one
       options:
-      - In Progress
-      - Complete
       - Not Started
-      required: false
-    - id: 10
-      name: monitoring_responsibility_notes
-      label: Monitoring Responsibility Notes
-      hint: null
-      type: note
-      options: []
+      - In Progress
+      - Completed
+      - On Hold
       required: false
     - id: 11
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_multiple
-      options:
-      - User1
-      - User2
-      - User3
-      required: false
-    - id: 12
-      name: assigned_user_email
-      label: Assigned User Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: assigned_user_phone
-      label: Assigned User Phone
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any details about scope, handover, or reporting expectations for this assignment.
+      type: note
       options: []
       required: false

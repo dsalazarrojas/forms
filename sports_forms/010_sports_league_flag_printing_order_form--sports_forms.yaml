@@ -4,209 +4,140 @@ inputSchema:
     title: Sports League Flag Printing Order Form
     pages:
     - id: 1
-      name: sports_league_flag_printing_order_form
-      label: sports-league-flag-printing-order-form
-      hint: null
+      name: contact_name
+      label: Your name
+      hint: Enter the name of the person placing this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: order
-      label: Order
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: league_name
+      label: League name
+      hint: Enter the name of the league the flags are for.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: flag_orders
-      label: flag-orders
-      hint: null
+      name: team_name
+      label: Team or club name
+      hint: Enter the team, club, or group name to appear on the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: team
-      label: team
-      hint: null
-      type: text
+      name: contact_email
+      label: Email address
+      hint: Use the email where we can send the order confirmation and proof.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: flag_design
-      label: flag-design
-      hint: null
+      name: phone
+      label: Phone number
+      hint: Optional. A number we can call if there is an issue with your order.
       type: text
       options: []
       required: false
     - id: 6
-      name: artwork
-      label: artwork
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: flag_type
+      label: What type of flag are you ordering?
+      hint: Select the flag style that matches how you will use it.
+      type: select_one
+      options:
+      - Game-day pennant
+      - Corner flag
+      - Sideline flag
+      - Banner or wall flag
+      - Custom flag
+      required: true
     - id: 7
-      name: payments
-      label: payments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: flag_size
+      label: What size should the flags be?
+      hint: Select the size, or choose custom size and give the dimensions in the design notes.
+      type: select_one
+      options:
+      - 12 x 18 in
+      - 24 x 36 in
+      - 3 x 5 ft
+      - 4 x 6 ft
+      - Custom size
+      required: true
     - id: 8
-      name: custom_flag_orders
-      label: custom-flag-orders
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: flag_material
+      label: What material should the flags use?
+      hint: Select the fabric. If you are unsure, knit polyester works well for outdoor use.
+      type: select_one
+      options:
+      - Knit polyester
+      - Nylon
+      - Heavy-duty polyester
+      - Vinyl
+      required: true
     - id: 9
-      name: artwork_details
-      label: artwork-details
-      hint: null
-      type: text
+      name: quantity
+      label: How many flags do you need?
+      hint: Enter the total number of flags for this order.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: flag_color
-      label: flag-color
-      hint: null
+      name: flag_colors
+      label: Which colors should the flags use?
+      hint: Select all main colors. Note exact shades in the design notes.
       type: select_multiple
       options:
-      - Color 1
-      - Color 2
-      - Color 3
-      required: true
+      - Red
+      - Blue
+      - Green
+      - Yellow
+      - Orange
+      - Purple
+      - Black
+      - White
+      required: false
     - id: 11
-      name: flag_size
-      label: flag-size
-      hint: null
-      type: select_one
-      options:
-      - Size 1
-      - Size 2
-      - Size 3
+      name: flag_design
+      label: Describe the design
+      hint: Describe the text, logo, and layout you want printed on the flag.
+      type: text
+      options: []
       required: true
     - id: 12
-      name: flag_material
-      label: flag-material
-      hint: null
-      type: select_one
-      options:
-      - Material 1
-      - Material 2
-      - Material 3
-      required: true
+      name: artwork
+      label: How will you send the artwork?
+      hint: Optional. Tell us how we will receive your logo or artwork file, or describe it here.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
+      name: deadline
+      label: When do you need the flags by?
+      hint: Enter the date you need the order in hand. We will confirm whether the production time allows it.
+      type: date
       options: []
       required: true
     - id: 14
-      name: artwork_size
-      label: artwork-size
-      hint: null
+      name: shipping_address
+      label: Where should the flags be shipped?
+      hint: Enter the full shipping address, including city and postal code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: quantity
-      label: quantity-2
-      hint: null
-      type: number
-      options: []
+      name: payment_method
+      label: How will you pay for the order?
+      hint: Select how you intend to pay. An invoice will follow after the order is confirmed.
+      type: select_one
+      options:
+      - Credit card
+      - Bank transfer
+      - Invoice to league
+      - Check
       required: true
     - id: 16
-      name: flag_color2
-      label: flag-color2
-      hint: null
-      type: select_multiple
-      options:
-      - Color 1
-      - Color 2
-      required: false
-    - id: 17
-      name: team_color
-      label: team-color
-      hint: null
-      type: select_multiple
-      options:
-      - Color 1
-      - Color 2
-      - Color 3
-      required: false
-    - id: 18
-      name: team_flag_color
-      label: team-flag-color
-      hint: null
-      type: select_multiple
-      options:
-      - Color 1
-      - Color 2
-      - Color 3
-      required: true
-    - id: 19
-      name: flag_size2
-      label: flag-size2
-      hint: null
-      type: select_one
-      options:
-      - Size 1
-      - Size 2
-      required: false
-    - id: 20
-      name: artwork_flag_type
-      label: artwork-flag-type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      required: true
-    - id: 21
-      name: team
-      label: team-name
-      hint: null
-      type: select_one
-      options:
-      - Team 1
-      - Team 2
-      required: true
-    - id: 22
-      name: artwork_type
-      label: artwork-type
-      hint: null
-      type: select_one
-      options:
-      - Artwork 1
-      - Artwork 2
-      required: false
-    - id: 23
-      name: artwork_color
-      label: artwork-color
-      hint: null
-      type: select_one
-      options:
-      - Color 1
-      - Color 2
-      required: false
-    - id: 24
-      name: flag_type
-      label: flag-type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      required: true
-    - id: 25
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Additional notes
+      hint: Optional. Add any other details, such as custom dimensions or special instructions.
+      type: text
       options: []
       required: false

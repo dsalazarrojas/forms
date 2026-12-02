@@ -6,150 +6,163 @@ inputSchema:
     - id: 1
       name: general_info
       label: General Info
-      hint: null
+      hint: Enter your name, job title, and department so the form can be filed correctly.
       type: text
       options: []
       required: false
     - id: 2
       name: self_rating
       label: Self Rating
-      hint: null
-      type: select_multiple
+      hint: Choose the rating that best reflects your overall performance this period.
+      type: select_one
       options:
+      - Excellent
+      - Very Good
       - Good
       - Fair
-      required: false
+      - Needs Improvement
+      required: true
     - id: 3
       name: performance_rating
       label: Performance Rating
-      hint: null
+      hint: Choose the rating that best describes your job performance for this review period.
       type: select_one
       options:
+      - Excellent
+      - Very Good
       - Good
       - Fair
-      required: false
+      - Needs Improvement
+      required: true
     - id: 4
       name: job_performance_comments
       label: Job Performance Comments
-      hint: null
+      hint: Summarize your key accomplishments, challenges, and any factors that affected your performance.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: development_goals
       label: Development Goals
-      hint: null
+      hint: Select the types of goals you are working toward for the next period. You can choose more than one.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Skill Development
+      - Leadership
+      - Communication
+      - Technical Expertise
+      - Career Advancement
       required: false
     - id: 6
       name: job_performance_level
       label: Job Performance Level
-      hint: null
+      hint: Choose the level that best describes where your current performance sits.
       type: select_one
       options:
       - High
+      - Medium
       - Low
-      required: false
+      required: true
     - id: 7
-      name: job_performance_comments
-      label: Job Performance Comments
-      hint: null
+      name: additional_performance_comments
+      label: Additional Performance Comments
+      hint: Use this space for anything else about your performance that was not covered above.
       type: text
       options: []
       required: false
     - id: 8
       name: overall_comments
       label: Overall Comments
-      hint: null
+      hint: Add any general reflections on your performance and your work in this period.
       type: text
       options: []
       required: false
     - id: 9
       name: manager_signature
       label: Manager Signature
-      hint: null
+      hint: Completed by your manager after the appraisal review to confirm they have read your self-assessment.
       type: text
       options: []
       required: false
     - id: 10
       name: employee_signature
       label: Employee Signature
-      hint: null
+      hint: Type your name to confirm that you completed this self-appraisal accurately.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: date_submitted
       label: Date Submitted
-      hint: null
+      hint: Enter the date you submitted this form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: date_revised
       label: Date Revised
-      hint: null
+      hint: Enter the date the form was last revised, if it changed after submission.
       type: date
       options: []
       required: false
     - id: 13
       name: reviewer_notes
       label: Reviewer Notes
-      hint: null
+      hint: Reserved for your manager to record notes about the review discussion.
       type: text
       options: []
       required: false
     - id: 14
       name: job_performance_rubric
       label: Job Performance Rubric
-      hint: null
+      hint: Reference for the criteria used to evaluate job performance; your manager can confirm the relevant expectations.
       type: text
       options: []
       required: false
     - id: 15
       name: self_rating_rubric
       label: Self Rating Rubric
-      hint: null
+      hint: Reference for the rating scale used in the self-rating question, showing what each level means.
       type: text
       options: []
       required: false
     - id: 16
       name: performance_raters
       label: Performance Raters
-      hint: null
+      hint: Select who provided input on your performance, such as yourself, your manager, or peers.
       type: select_multiple
       options:
-      - Good
-      - Fair
+      - Self
+      - Manager
+      - Peer
+      - Subordinate
+      - Customer
       required: false
     - id: 17
       name: job_performance_level_rubric
       label: Job Performance Level Rubric
-      hint: null
+      hint: Reference for what High, Medium, and Low mean in the performance level question.
       type: text
       options: []
       required: false
     - id: 18
       name: self_rating_rubric_justification
       label: Self Rating Justification
-      hint: null
+      hint: Explain why you chose your self-rating, giving concrete examples from this period.
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
       name: reviewer_comments
       label: Reviewer Comments
-      hint: null
+      hint: Reserved for your manager's feedback and recommendations following the review.
       type: text
       options: []
       required: false
     - id: 20
-      name: overall_comments
-      label: Overall Comments
-      hint: null
+      name: reviewer_overall_comments
+      label: Reviewer Overall Comments
+      hint: Reserved for your manager's closing summary of the overall appraisal outcome.
       type: text
       options: []
       required: false

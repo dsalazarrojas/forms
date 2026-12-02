@@ -1,110 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: group_class_planning_survey
+    title: Group Class Planning Survey
     pages:
     - id: 1
       name: group_class_preferences
-      label: Group Class Preferences
-      hint: null
-      type: note
+      label: What Type of Class Would You Like to Suggest?
+      hint: Describe the group class you are interested in, for example a lunchtime yoga flow or an evening strength class.
+      type: text
       options: []
       required: false
     - id: 2
       name: class_type
       label: Class Type
-      hint: null
+      hint: Select the type of group class you would most like to see offered.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Yoga
+      - Pilates
+      - Strength Training
+      - HIIT
+      - Dance
+      - Spin
+      - Meditation
+      - Other
+      required: true
     - id: 3
       name: class_location
-      label: Class Location
-      hint: null
+      label: Preferred Location
+      hint: Select where you would prefer the class to be held.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Studio A
+      - Studio B
+      - Outdoor Space
+      - Online / Virtual
+      - Other
       required: false
     - id: 4
-      name: class_time
-      label: Class Time
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: class_duration
-      label: Class Duration
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: class_frequency
-      label: Class Frequency
-      hint: null
+      name: preferred_days
+      label: Preferred Days
+      hint: Select the days of the week you would be most likely to attend.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: class_start_time
-      label: Class Start Time
-      hint: null
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+      required: true
+    - id: 5
+      name: class_time
+      label: Preferred Time of Day
+      hint: Select the part of the day that works best for you.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Early Morning
+      - Midday
+      - Afternoon
+      - Evening
+      - Weekend
+      required: true
+    - id: 6
+      name: class_duration
+      label: Class Duration
+      hint: Select how long you would like the class to run.
+      type: select_one
+      options:
+      - 30 Minutes
+      - 45 Minutes
+      - 60 Minutes
+      - 90 Minutes
+      required: false
+    - id: 7
+      name: class_frequency
+      label: Class Frequency
+      hint: Select how often you would attend this class per week.
+      type: select_one
+      options:
+      - Once a Week
+      - Twice a Week
+      - Three Times a Week
+      - Four or More Times a Week
       required: false
     - id: 8
-      name: instructor_name
-      label: Instructor Name
-      hint: null
-      type: text
+      name: class_start_time
+      label: Preferred Start Time
+      hint: Enter the specific start time that works best, if you have one in mind.
+      type: time
       options: []
       required: false
     - id: 9
-      name: instructor_email
-      label: Instructor Email
-      hint: null
-      type: email
+      name: class_end_time
+      label: Preferred End Time
+      hint: Enter the end time you would prefer, if you have one in mind.
+      type: time
       options: []
       required: false
     - id: 10
-      name: instructor_phone
-      label: Instructor Phone
-      hint: null
+      name: instructor_name
+      label: Instructor Name
+      hint: Enter the name of an instructor you would like to see teach the class, if any.
       type: text
       options: []
       required: false
     - id: 11
-      name: class_start_date
-      label: Class Start Date
-      hint: null
-      type: date
+      name: instructor_email
+      label: Instructor Email
+      hint: Enter the instructor's email address if you are recommending them and they agreed to be contacted.
+      type: email
       options: []
       required: false
     - id: 12
-      name: class_start_time
-      label: Class End Time
-      hint: null
-      type: time
+      name: instructor_phone
+      label: Instructor Phone
+      hint: Enter the instructor's phone number if they agreed to be contacted.
+      type: text
       options: []
       required: false
     - id: 13
-      name: class_location
-      label: Class Location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: class_start_date
+      label: Proposed Start Date
+      hint: Enter the date you would like the class to begin.
+      type: date
+      options: []
+      required: false
+    - id: 14
+      name: notes
+      label: Additional Comments
+      hint: Add any other details that would help us plan this class.
+      type: note
+      options: []
       required: false

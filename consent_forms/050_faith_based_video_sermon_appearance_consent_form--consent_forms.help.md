@@ -1,50 +1,32 @@
-# faith_based_video_sermon_appearance_consent_form - Help Guide
+# Faith-Based Video Sermon Appearance Consent Form
+
 ## Purpose
-The purpose of this form is to collect contact information and recording type preferences for faith-based video sermons. This form is used to ensure that the speaker, host, or content creator has given their consent for the recording and sharing of their video sermons.
+This form records consent from anyone who appears in a recorded or live-streamed sermon — preachers, worship leaders, readers, and on-camera congregants. It documents which recording format they take part in, where the media team may distribute the footage, and how their name and likeness may be used. The signed result gives the church a clear record of permission before anything is published.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select the correct contact type for the speaker, host, or content creator.
-	* Choose "Video" if you are a video producer or creator.
-	* Choose "Live" if you are a live presenter or performer.
-	* Choose "Both" if you are both a video and live presenter.
-2. Enter the email address of the speaker, host, or content creator.
-3. Enter the phone number of the speaker, host, or content creator.
-4. Enter the address of the speaker, host, or content creator.
-5. Select the recording type for the video sermon.
-	* Choose "Video" if you want to record a video of the sermon.
-	* Choose "Live" if you want to record a live presentation.
-	* Choose "Both" if you want to record both a video and live presentation.
-6. Select the additional recording types for the video sermon.
-	* Choose "Video" if you want to record a video of the sermon.
-	* Choose "Live" if you want to record a live presentation.
-	* Choose "Both" if you want to record both a video and live presentation.
+1. Select the **Recording Format** you are appearing in.
+2. Enter your name, email, and phone so the media team can send publication links and schedule questions.
+3. Under **Distribution Channels Approved**, tick every place your recording may appear; leave the section blank to decline all distribution.
+4. Under **Name and Likeness Uses Approved**, tick how your name, photo, or excerpts may be used.
+5. Choose whether you want to review edits before publication.
+6. Type your full name as your signature and add the date.
 
 ## Field-by-Field Explanation
-* **Contact Details (`contact_details`)**: Select the correct contact type for the speaker, host, or content creator.
-	+ Required
-	+ Type: select_one
-	+ Options: Video, Live, Both
-* **Email (`contact_details2`)**: Enter the email address of the speaker, host, or content creator.
-	+ Required
-	+ Type: email
-* **Phone (`contact_details3`)**: Enter the phone number of the speaker, host, or content creator.
-	+ Required
-	+ Type: text
-* **Address (`contact_details4`)**: Enter the address of the speaker, host, or content creator.
-	+ Required
-	+ Type: text
-* **Recording Type (`contact_details5`)**: Select the recording type for the video sermon.
-	+ Required
-	+ Type: select_one
-	+ Options: Video, Live, Both
-* **Recording Type 2 (`contact_details6`)**: Select the additional recording type for the video sermon.
-	+ Optional
-	+ Type: select_multiple
-	+ Options: Video, Live, Both
-* **Recording Type 3 (`contact_details7`)**: Select the additional recording type for the video sermon.
-	+ Optional
-	+ Type: select_multiple
-	+ Options: Video, Live, Both
-* ...
+
+* **Recording Format** (select one, required): Whether you are consenting for a pre-recorded sermon, a live stream, or both.
+* **Full Name** (text, required): Identifies whose appearance and consent this release covers.
+* **Email Address** (email, required): Where publication links and follow-up questions go.
+* **Phone Number** (text, optional): Faster channel for scheduling or retake requests.
+* **Mailing Address** (text, optional): Only used if you ask for a printed copy of this release.
+* **Distribution Channels Approved** (select multiple, optional): Website, YouTube, podcast, or social media placements you permit.
+* **Name and Likeness Uses Approved** (select multiple, optional): On-screen names, thumbnail photos, excerpt clips, and archive retention you permit.
+* **Editing Approval** (select one, optional): Your choice between reviewing edits first or trusting the media team's standard editing.
+* **Signature (Type Your Full Name)** (text, required): Confirms the choices above were made knowingly.
+* **Signature Date** (date, optional): When consent was given.
+
+## Before Publishing
+- Announce filming during the service as well — some congregants prefer not to appear on camera at all, and a seat outside the frame should remain easy to choose.
+- Say whether consent can be withdrawn after upload and be upfront that material already shared or downloaded by others cannot be fully recalled.
+- Participants under 18 need a parent or guardian to complete this form on their behalf.
+- State how long recordings stay in the media archive and who to contact about takedown requests before you begin collecting signatures.
+- Keep listed channels accurate to what the media team actually operates; do not add channels you have no intention of using.

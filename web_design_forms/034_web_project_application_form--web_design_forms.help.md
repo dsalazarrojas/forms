@@ -1,53 +1,64 @@
-# web_project_application_form - Help Guide
-## Purpose
-This form is used to collect information about a web project, including its name, description, contact information, project deadline, budget, and status.
-## How To Complete This Form
-To complete this form, follow these steps:
+# Web Design Project Application Form - Help Guide
 
-1. Enter the project name in the "Project Name" field.
-2. Provide a brief description of the project in the "Project Description" field.
-3. Enter the client's name, email, and phone number in the "Client Name", "Client Email", and "Client Phone" fields, respectively.
-4. Enter the project deadline in the "Project Deadline" field.
-5. Enter the project budget in the "Project Budget" field.
-6. Select the project status from the "Project Status" dropdown menu.
-7. Choose the assigned tool(s) from the "Assigned Tool" dropdown menu.
-8. Select the assigned user from the "Assigned User" dropdown menu.
-9. Choose the project category from the "Project Category" dropdown menu.
-10. Enter any project notes in the "Project Notes" field.
-11. If necessary, update the project status in the "Project Status Updated" field.
-12. Enter the project creation date and time in the "Project Created" field.
-13. Enter the last project update date and time in the "Project Updated" field.
-14. Enter the project manager's name, email, and phone number in the "Project Manager", "Project Manager Email", and "Project Manager Phone" fields, respectively.
-15. Enter any additional notes in the "Project Manager" field.
+## Purpose
+
+This form is how a client or business owner applies for a web design project with a design agency or freelancer. It is filled out at the start of a project, before any quote is issued, and it collects the project name and description, the services needed, the client's contact details, and practical information like budget range and target launch date. The answers give the design team enough to evaluate the project and prepare an informed proposal.
+
+## How To Complete This Form
+
+1. Describe the project in plain language — what the site is for, who uses it, and what it should do. The clearer the description, the more accurate the proposal.
+2. Select every service you need in the "Services Needed" field, since this is a multiple-answer question and each one affects the quote.
+3. Enter your best available budget range. This is not a contract — it just tells the team which projects to pitch.
+4. Submit one application per project, and use "Design References" to point to sites whose style or features you like.
 
 ## Field-by-Field Explanation
 
-* **Project Name** (`1`, text, required): Enter the name of the project.
-* **Project Description** (`2`, text, required): Briefly describe the project.
-* **Client Name** (`3`, text, required): Enter the client's name.
-* **Client Email** (`4`, email, required): Enter the client's email.
-* **Client Phone** (`5`, text, required): Enter the client's phone number.
-* **Project URL** (`6`, text, optional): Enter the project URL.
-* **Project Deadline** (`7`, date, optional): Enter the project deadline.
-* **Project Budget** (`8`, number, optional): Enter the project budget.
-* **Project Status** (`9`, select_one, optional): Select the project status: In Progress, Pending, or Completed.
-* **Assigned Tool** (`10`, select_multiple, optional): Choose one or more assigned tools.
-* **Assigned User** (`11`, text, optional): Select the assigned user.
-* **Project Category** (`12`, select_one, optional): Choose the project category.
-* **Project Tags** (`13`, text, optional): Enter any project tags.
-* **Project Notes** (`14`, text, optional): Enter any project notes.
-* **Project Status Updated** (`15`, time, optional): Update the project status if necessary.
-* **Project Created** (`16`, time, optional): Enter the project creation date and time.
-* **Project Updated** (`17`, time, optional): Enter the last project update date and time.
-* **Project Manager** (`18`, text, optional): Enter the project manager's name.
-* **Project Manager Email** (`19`, email, optional): Enter the project manager's email.
-* **Project Manager Phone** (`20`, text, optional): Enter the project manager's phone number.
-* **Project Deadline** (`21`, date, optional): Enter the project deadline.
-* **Project Notes** (`22`, text, optional): Enter any additional project notes.
+**Project Name** (text, required)
+Enter a name for the project, for example "Company Website Redesign."
 
-**Tips**
+**Project Description** (text, required)
+Describe the website you need, what it should do, and who it is for.
 
-* Ensure that all required fields are completed before submitting the form.
-* If a field is not required, you can leave it blank.
-* Review the form carefully before submitting to ensure accuracy and completeness.
-* If you're unsure about any field, refer to the relevant project manager or administrator.
+**Services Needed** (select_multiple, required)
+Select all the services this project requires, from Website Design and E-Commerce to SEO and Maintenance.
+
+**Your Name** (text, required)
+Enter the name of the person submitting this application.
+
+**Your Email** (email, required)
+Enter the email address where we should send the project quote and next steps.
+
+**Your Phone** (text, optional)
+Enter a phone number if you would like us to be able to call you about the project.
+
+**Company or Organization** (text, optional)
+Enter the company, organization, or brand this website belongs to.
+
+**Existing Website URL** (text, optional)
+Enter the URL of your current website, if you have one.
+
+**Target Launch Date** (date, optional)
+Enter when you would like the website to go live, if you have a date in mind.
+
+**Budget Range** (select_one, required)
+Select the range that best fits the budget for this project.
+
+**Design References** (text, optional)
+Share URLs or examples of websites whose style or features you like.
+
+**Additional Notes** (text, optional)
+Add anything else the design team should know before the first call.
+
+## Before Publishing
+
+- The budget question is sensitive for some clients. If you want, mark it optional or add a "Not sure yet" option so it does not block applications from people who are still deciding.
+- Do not let this form imply that submitting it starts the project. Add a note or confirmation text stating that the application leads to a quote and discovery call, and that no work begins until a proposal is accepted.
+- Keep contact information out of any public results view. The email and phone fields are personal data, so make sure submissions are stored privately and your privacy policy mentions this form.
+- Review the services list once in a while — if you no longer offer, say, SEO, remove it from the options so you do not receive applications you cannot take.
+- If you quote projects of any size, consider adding a required confirmation that the client is authorized to submit this application on behalf of their organization, to avoid surprise approvals on either side.
+
+## Tips
+
+- Paste links to 1–3 reference sites rather than describing a style in words — examples communicate faster than adjectives.
+- Be realistic about the target launch date; an ambitious deadline usually means a rushed site or a different budget.
+- Keep your budget honest. A realistic range leads to a quote that matches the project instead of a back-and-forth later.

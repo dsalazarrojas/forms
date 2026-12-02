@@ -1,31 +1,28 @@
-# uniform_style_guide_submission - Help Guide
+# Uniform Style Guide Submission - Help Guide
+
 ## Purpose
-This form is used to submit uniform style guides for business purposes. It is intended for employees who need to submit their uniform style guides for review and approval.
+This form collects a single uniform proposal for review and approval — its purpose, style direction, colors, branding, and sizing — so brand, HR, or operations can approve a consistent look. It is used by managers or uniform coordinators submitting a new or revised style guide. It gathers the visual and logistical details reviewers need before bulk ordering.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the required fields with your information.
-2. Select the relevant options for the fields that require selection (e.g., Style, Colors, Assigned To).
-3. Add any additional notes or comments if needed.
+1. Describe the uniform's purpose and select its style direction and primary colors, then detail branding and sizing.
+2. Enter the company (and school or department if relevant), team size, and a link to a reference image or mockup.
+3. Add any fabric or care notes, your contact email and phone, and choose the reviewer who should assess the guide.
 
 ## Field-by-Field Explanation
-* **Uniform Purpose**: A brief description of the purpose of the uniform style guide.
-* **Style**: Select the relevant style for the uniform from the available options.
-* **Colors**: Select multiple colors that will be used for the uniform (up to 3).
-* **Branding**: A text field for any branding information related to the uniform.
-* **Team Size**: The number of team members who will be wearing the uniform.
-* **School Name**: The name of the school associated with the uniform.
-* **Company Name**: The name of the company associated with the uniform.
-* **Department Name**: The name of the department associated with the uniform.
-* **Sizing Guidelines**: Any special sizing information for the uniform.
-* **Uniform Image**: A text field for uploading or referencing a uniform image.
-* **Notes**: Any additional comments or notes about the uniform.
-* **Email**: The email address of the person submitting the uniform style guide.
-* **Phone**: A text field for the person's phone number.
-* **Assigned To**: Select the person responsible for the uniform style guide from the available options.
+* **Uniform Purpose** (`uniform_purpose`, text, required): One sentence on who wears it and where, e.g., "Front-of-house uniform for cafe staff."
+* **Uniform Style** (`style`, select_one, required): Classic/Formal, Modern/Minimal, Casual/Sporty, High-Vis/Safety, or Heritage/Traditional.
+* **Primary Colors** (`colors`, select_multiple, required): Check every primary color in the proposed palette.
+* **Branding Details** (`branding`, text, optional): Logo placement, embroidery vs. screen print, and brand-manual references.
+* **Team Size** (`team_size`, number, optional): Headcount estimate to scope ordering.
+* **School or Organization Name** (`school_name`, text, optional): Only if the guide is for a school; otherwise leave blank.
+* **Company Name** (`company_name`, text, required): Trading or legal name for the header of the guide.
+* **Department Name** (`department_name`, text, optional): Specific department or team.
+* **Sizing Guidelines** (`sizing_guidelines`, text, optional): Size range (e.g., XS–3XL), unisex/tall/cut notes, and fit guidance.
+* **Uniform Reference Image Link** (`uniform_image`, text, optional): Shareable link to the mockup or photo — ensure the link is viewable by reviewers.
+* **Additional Notes** (`notes`, text, optional): Fabric, care, seasonal layers, or supplier constraints.
+* **Contact Email** (`email`, email, required): Where approval or revision requests should be sent.
+* **Contact Phone** (`phone`, text, optional): With area code, for quick clarification.
+* **Assigned Reviewer** (`assigned_to`, select_one, optional): Brand/Marketing, Operations, HR/Uniforms, or External Supplier.
 
-## Tips
-* Please ensure all fields are filled out correctly before submitting.
-* If you're unsure about any field, please reach out to your supervisor or the relevant department for guidance.
-* This form is for submitting uniform style guides only; please do not use it for other purposes.
+## Before Publishing
+Decide who has approval authority and whether the guide must align with existing brand or dress-code policies — link or reference those policies on the published page. Ensure reference images do not show employees without consent, and confirm inclusive sizing is addressed before ordering. This is a style proposal form, not a purchase order; route approved guides to procurement separately and do not collect payment details here.

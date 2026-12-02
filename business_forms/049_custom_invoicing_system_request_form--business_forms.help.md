@@ -1,43 +1,42 @@
 # Custom Invoicing System Request Form - Help Guide
+
 ## Purpose
-The Custom Invoicing System Request Form is designed to gather information from businesses that require a custom invoicing system. This form will help us understand your specific needs and requirements for a custom solution.
+
+This form collects the requirements a business has for a custom invoicing system, so a provider can scope the project and quote accurately. It captures the type of system, invoice volume, complexity, number of users, and the specific features, integrations, and security needs your business has. The answers turn into the specification the development or consulting team works from.
 
 ## How To Complete This Form
-To fill out this form, please follow these steps:
 
-1. Select the type of system you need: Choose between Accounting Software, Manual Processing, or Automated Invoicing System.
-2. Specify the frequency of invoicing: Select one or more options (Daily, Weekly, Monthly) that best fit your business needs.
-3. Provide system size details: Enter the size of the system you need, even if it's not a specific number.
-4. Describe system complexity: Choose between Simple or Complex to indicate the level of customization needed.
-5. Enter the number of users: Provide the number of users who will be accessing the system.
-6. (Optional) Describe user experience: If you have any specific requirements or expectations for the user experience, please provide details.
-7. Outline business needs: Describe the key business requirements and needs for the custom invoicing system.
-8. Specify system customization: Enter any specific features or functions you need your custom invoicing system to have.
-9. Describe integration requirements: List any systems or applications you need to integrate with your custom invoicing system.
-10. Specify system security: Describe the security features and requirements for the custom invoicing system.
-11. Specify support requirements: Describe the support and maintenance needs for the custom invoicing system.
-12. Describe custom development: If you have any custom development requirements or requests, please provide details.
-13. Testing and Quality Assurance: Outline any specific testing and quality assurance requirements.
-14. Training and Documentation: Specify any training or documentation needs for the custom invoicing system.
-15. Enter any additional comments: Provide any additional information or requests you have for the custom invoicing system.
+1. Start with the required fields: system type, invoicing frequency, volume, complexity, user count, and key business needs.
+2. Be specific in the text fields; concrete details (features, systems to integrate with, security needs) produce a better quote than general statements.
+3. If you are unsure about an answer, describe what you have now rather than leaving it blank.
+4. Review the timeline field so the provider knows your delivery constraints.
+5. Submit once the requirements reflect what your business actually needs.
 
 ## Field-by-Field Explanation
 
-* **System Type** (`custom_invoicing_system_request_form_page1_system_type`): Select the type of system you need (Accounting Software, Manual Processing, or Automated Invoicing System).
-* **Invoicing Frequency** (`custom_invoicing_system_request_form_page1_invoicing_frequency`): Select one or more options (Daily, Weekly, Monthly) that best fit your business needs.
-* **System Size** (`custom_invoicing_system_request_form_page1_system_size`): Enter the size of the system you need, even if it's not a specific number.
-* **System Complexity** (`custom_invoicing_system_request_form_page1_system_complexity`): Choose between Simple or Complex to indicate the level of customization needed.
-* **Number of Users** (`custom_invoicing_system_request_form_page1_number_of_users`): Provide the number of users who will be accessing the system.
-* **User Experience** (`custom_invoicing_system_request_form_page1_user_experience`): (Optional) Describe any specific requirements or expectations for the user experience.
-* **Business Needs** (`custom_invoicing_system_request_form_page1_business_needs`): Describe the key business requirements and needs for the custom invoicing system.
-* **System Customization** (`custom_invoicing_system_request_form_page1_system_customization`): Enter any specific features or functions you need your custom invoicing system to have.
-* **Integration Requirements** (`custom_invoicing_system_request_form_page1_integration_requirements`): List any systems or applications you need to integrate with your custom invoicing system.
-* **System Security** (`custom_invoicing_system_request_form_page1_system_security`): Describe the security features and requirements for the custom invoicing system.
-* **Support Requirements** (`custom_invoicing_system_request_form_page1_support_requirements`): Describe the support and maintenance needs for the custom invoicing system.
-* **Custom Development** (`custom_invoicing_system_request_form_page1_custom_development`): If you have any custom development requirements or requests, provide details.
-* **Testing and Quality Assurance** (`custom_invoicing_system_request_form_page1_testing_and_quality_assurance`): Outline any specific testing and quality assurance requirements.
-* **Training and Documentation** (`custom_invoicing_system_request_form_page1_training_and_documentation`): Specify any training or documentation needs for the custom invoicing system.
-* **Custom Invoicing System Request** (`custom_invoicing_system_request_form_page1_custom_invoicing_system_request`): Enter any additional information or requests you have for the custom invoicing system.
-* **Additional Comments** (`custom_invoicing_system_request_form_page1_additional_comments`): Provide any additional comments or requests you have for the custom invoicing system.
+* **What kind of invoicing approach does your business need?** (select_one, required): Ready-made accounting software, manual processing, or a custom automated system.
+* **How often does your business issue invoices?** (select_multiple, required): Frequency, such as daily, weekly, monthly, or per project.
+* **How many invoices will the system handle?** (text, required): Expected volume, such as "50 per month" or "up to 5,000 invoices a year".
+* **How complex should the system be?** (select_one, required): Simple for a basic invoice generator, or Complex for multi-currency, approvals, and automation.
+* **How many people will use the system?** (number, required): Number of staff who need access.
+* **User experience expectations** (note, optional): How easy the system must be to learn and use.
+* **Key business needs** (text, required): Main requirements such as automatic numbering, payment tracking, or reports.
+* **Custom features you need** (text, optional): Specific features such as invoice layouts, tax handling, or approval workflows.
+* **Systems to integrate with** (text, optional): Tools to connect to, such as your accounting, CRM, or payment provider.
+* **Security requirements** (text, optional): Access controls or data protection needs such as role-based access or encryption.
+* **Support and maintenance expectations** (text, optional): How issues should be handled, such as ongoing support or a service contract.
+* **Custom development requirements** (text, optional): Bespoke development work such as a special module or report.
+* **Testing and quality assurance needs** (text, optional): How thoroughly the system should be tested, such as user acceptance testing.
+* **Training and documentation needs** (text, optional): Who needs training and what documentation is required.
+* **Expected timeline** (text, optional): When you need the system ready, such as a target launch month.
+* **Additional comments** (text, optional): Any other details about your business or the system you have in mind.
 
-Note: This guide is based on the provided YAML fields, and the explanation is provided in a way that is concrete, concise, and practical. If a field label is weak or unclear, an effort has been made to explain its intent in a reasonable way.
+## Before Publishing
+
+Before sending this form to prospective vendors, decide how much about your internal processes and volumes you are comfortable sharing, since the answers reveal sensitive business details such as invoice volume and systems in use. If you collect this form from customers on your own website, state how the requirements will be handled and kept confidential. Confirm whether your business requires tax-compliant invoicing in your jurisdiction; the form collects requirements but does not certify that the resulting system meets any legal or tax standards, so have the provider confirm compliance separately.
+
+## Tips
+
+* Involve the staff who will actually issue invoices when answering, so the requirements match real work.
+* List integrations you have now even if they are not certain, so the vendor can flag costs.
+* Give an honest timeline; it directly affects whether the project is feasible.

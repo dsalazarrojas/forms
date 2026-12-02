@@ -1,21 +1,43 @@
 # Heavy Equipment Safety Knowledge Check - Help Guide
 ## Purpose
-The Heavy Equipment Safety Knowledge Check is a series of questions designed to assess your familiarity with procedures and policies related to the use of heavy equipment. This form is intended to ensure that users are aware of and follow proper safety protocols.
+This knowledge check asks equipment operators how familiar they are with safe heavy equipment practices, including PPE use, pre-shift inspections, emergency shutdown, and site safety policies. Supervisors use the results to spot gaps in safety knowledge and arrange additional training. It collects the operator's name and the equipment they operate, self-reported familiarity with procedures, and confirmation that they will follow posted safety policies.
 
 ## How To Complete This Form
-To complete this form, simply answer each question with either "Yes" or "No" based on your level of familiarity.
+To complete this form, follow these steps:
+
+1. Fill in the required fields with accurate and complete information.
+2. Answer each question honestly based on your own experience — there are no right or wrong answers for scoring, only an accurate picture of your knowledge.
+3. If you are unsure about a question, choose the option that best describes your situation rather than guessing.
 
 ## Field-by-Field Explanation
-* **Heavy Equipment Safety Knowledge Check** (`general_questions`, text, not required): This is the title of the form and serves as a brief introduction to the assessment.
-* **Do you use PPE (Personal Protective Equipment)?** (`ppe_use`, select_multiple, required: false): Answer "Yes" if you use PPE when operating heavy equipment, and "No" if you do not use PPE.
-* **Are you familiar with safety procedures for heavy equipment?** (`procedure_familiarity`, select_one, required: true): Answer "Yes" if you are familiar with safety procedures for heavy equipment, and "No" if you are not.
-* **Have you ever used a backhoe?** (`procedure_familiarity_question_1`, select_one, required: true): Answer "Yes" if you have used a backhoe, and "No" if you have not.
-* **Do you use PPE for backhoe operation?** (`ppe_used`, select_multiple, required: false): Answer "Yes" if you use PPE for backhoe operation, and "No" if you do not.
-* **Are you familiar with safety policies for backhoe operation?** (`policy_familiarity_question_1`, select_one, required: true): Answer "Yes" if you are familiar with safety policies for backhoe operation, and "No" if you are not.
-* **Have you used other heavy equipment?** (`heavy_equipment_used`, select_multiple, required: false): Answer "Yes" if you have used other heavy equipment, and "No" if you have not.
-* **Are you familiar with safety procedures for other heavy equipment?** (`procedure_familiarity_question_2`, select_one, required: true): Answer "Yes" if you are familiar with safety procedures for other heavy equipment, and "No" if you are not.
-* **Do you use PPE for other heavy equipment operations?** (`ppe_used`, select_multiple, required: false): Answer "Yes" if you use PPE for other heavy equipment operations, and "No" if you do not.
-* **Are you familiar with safety policies for other heavy equipment operations?** (`policy_familiarity_question_2`, select_one, required: true): Answer "Yes" if you are familiar with safety policies for other heavy equipment operations, and "No" if you are not.
-* **Is there a specific policy that you are familiar with?** (`policy_familiarity_question_3`, select_one, required: true): Answer "Yes" if you are familiar with a specific policy, and "No" if you are not.
 
-Note: The answers to these questions will help assess your safety knowledge and identify areas where you may need additional training or guidance.
+* **Introduction** (1, note, optional):
+	+ A short note explaining what the check is for.
+* **Operator Name** (2, text, required):
+	+ Enter your name so your supervisor can review your results if needed.
+* **Date** (3, date, required):
+	+ Enter today's date when you complete the check.
+* **Which types of heavy equipment have you operated?** (4, select_multiple, required):
+	+ Select all types you have operated. Choose Other if your equipment is not listed.
+* **Do you always wear the required PPE when operating equipment?** (5, select_one, required):
+	+ Answer honestly based on your usual practice on site.
+* **Do you perform a pre-shift inspection before using equipment?** (6, select_one, required):
+	+ Choose Sometimes if you inspect only when the equipment looks damaged.
+* **Are you familiar with your site's safe operating procedures for the equipment you use?** (7, select_one, required):
+	+ Rate your familiarity with the written procedures for your equipment.
+* **Do you know the emergency shutdown and hazard-reporting procedures for the equipment you operate?** (8, select_one, required):
+	+ For example, how to shut down in an emergency and who to report a hazard to.
+* **Are you trained in lockout/tagout procedures?** (9, select_one, optional):
+	+ Optional. Choose Not Applicable if you never service or maintain the equipment.
+* **I confirm I will follow all posted safety policies and report hazards to my supervisor.** (10, select_one, required):
+	+ Read the statement carefully before answering.
+* **Supervisor Name** (11, text, optional):
+	+ Optional. The supervisor who should receive a copy of this check.
+* **Additional Comments** (12, text, optional):
+	+ Optional. Note any equipment or procedure you would like more training on.
+
+## Before publishing
+- This is a self-assessment, not a certification. Do not present passing it as authorization to operate equipment or as proof of regulatory compliance — operators must still complete the operator training, licensing, and site orientation required by law and your insurer.
+- Self-reported answers are not verifiable, so use the results to trigger follow-up training or a practical skills assessment rather than as a pass/fail gate.
+- Check that the safety topics you ask about (PPE, pre-shift inspection, emergency shutdown, lockout/tagout) match the policies actually in force on your site, and add site-specific items before sharing.
+- Keep responses private and share them only with the operator's supervisor or safety team.

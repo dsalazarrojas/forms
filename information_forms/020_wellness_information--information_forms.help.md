@@ -1,35 +1,25 @@
-</thinking>
 # Wellness Information - Help Guide
+
 ## Purpose
-The "Wellness Information" form is designed to collect information related to employee wellness, including categories, descriptions, and assigned tools. This form is intended to be used for tracking and organizing employee wellness data.
+This form is used to document and organize wellness information for employees, such as programs, resources, and initiatives the company offers. It is filled out by HR staff, wellness coordinators, or employees who want to share a wellness topic with their team. It collects the topic, category, description, and optional contact details so wellness resources can be tracked and promoted consistently.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Select a category for the wellness information from the "Category" dropdown menu.
-2. Enter a brief description of the wellness information in the "Description" field.
-3. If desired, provide an expanded description in the "Expanded Description" field.
-4. Choose the assigned tool from the "Assigned Tool" dropdown menu.
-5. If applicable, select multiple form IDs from the "Form IDs" dropdown menu.
-6. Enter the output file name in the "Output File" field.
+1. Enter a short, clear title for the wellness topic or resource.
+2. Choose the category that best fits, such as Nutrition or Fitness.
+3. Describe what the information covers and who it is for.
+4. Add expanded details if there is more to share, like schedules or how employees can participate.
+5. Optionally add your name and a contact email so people can ask questions.
 
 ## Field-by-Field Explanation
-* **Wellness Information** (`wellnesstitle`, text, required/optional: optional): Enter a brief title for the wellness information.
-* **Category** (`category`, select_one, required/optional: optional): Select a category for the wellness information from the dropdown menu.
-* **Description** (`description`, text, required/optional: optional): Enter a brief description of the wellness information.
-* **Expanded Description** (`wellnessexpandedescription`, text, required/optional: optional): Provide an expanded description of the wellness information if desired.
-* **Assigned Tool** (`assigned_tool`, select_one, required/optional: optional): Select the assigned tool from the dropdown menu.
-* **Output File** (`output_file`, text, required/optional: optional): Enter the output file name.
-* **Form ID** (`form_id`, text, required/optional: optional): Enter the form ID number.
-* **Assigned Tool** (`assigned_tool`, select_one, required/optional: optional): Select the assigned tool from the dropdown menu.
-* **Form IDs** (`form_ids`, select_multiple, required/optional: optional): Select multiple form IDs from the dropdown menu.
-* **Output File** (`output_file`, text, required/optional: optional): Enter the output file name.
+* **Wellness Topic** (`wellness_title`): A short, clear title for the wellness topic or resource, such as Monthly Yoga Sessions.
+* **Category** (`category`): Choose the area of wellness this information covers, such as Nutrition, Fitness, Mental Health, or Stress Management.
+* **Description** (`description`): Summarize what the wellness information covers and who it is for.
+* **Expanded Details** (`expanded_description`): Add any additional detail, such as schedules, resources, or how employees can participate.
+* **Submitted By** (`submitted_by`): Your name, if you are the person sharing this information.
+* **Contact Email** (`contact_email`): An email address where employees can ask questions about this topic.
 
-## Tips
-* Make sure to fill in all required fields to ensure accurate and complete wellness information.
-* Use the "Expanded Description" field for detailed and additional information about the wellness topic.
-* If multiple form IDs are assigned, ensure that all relevant data is correctly linked to the corresponding ID.
-* Be concise in the "Description" and "Expanded Description" fields to keep the form easy to read.
-* The "Assigned Tool" field will be linked to the corresponding tool's ID and output file.
-
-This help guide will assist employees in navigating and effectively completing the "Wellness Information" form. The form is designed to collect information related to employee wellness, and this guide will walk users through the process of filling out each field and provide helpful tips for completing the form accurately and effectively.
+## Before Publishing
+- **Medical boundaries**: Wellness information is not medical advice. If the content discusses health topics, add a note that it is general wellness information and does not replace advice from a qualified health care provider.
+- **Review before sharing**: Have someone from HR or a qualified reviewer confirm the descriptions are accurate before publishing, especially anything about preventive care or mental health.
+- **Contact expectations**: If a contact email is listed, make sure someone is assigned to respond to employee questions.
+- **Category consistency**: Adjust the category options (Nutrition, Fitness, Mental Health, and so on) to match the wellness programs your organization actually offers.

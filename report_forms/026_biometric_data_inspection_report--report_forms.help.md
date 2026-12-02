@@ -1,6 +1,6 @@
 # Biometric Data Inspection Report - Help Guide
 ## Purpose
-The Biometric Data Inspection Report is used to document the inspection of biometric systems. This report helps inspectors gather essential information on the system's details, performance, and compliance status.
+Authorized inspectors use this form to record a periodic inspection of a biometric access or identification system, including fingerprint, facial, iris, or other biometric readers. The report captures the system's identification details, data-storage and encryption status, performance and hardware condition, and the inspector's assessment of security controls and compliance. It also records any issues found, recommendations, follow-up requirements, and the next scheduled inspection. The form produces an internal inspection record, not a certification of regulatory compliance.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -65,6 +65,7 @@ To complete this form, follow these steps:
 *   *System Uptime (22)*: Enter the system's operational uptime percentage in this field.
 *   *Hardware Condition (23)*: Report on the physical condition of the system's hardware in this field.
 *   *Software Version (24)*: Enter the current software version of the system in this field.
+*   *Security Compliance (25)*: Record the overall security and compliance status of the system.
 *   *GDPR Compliance (26)*: Report on the system's compliance status with the GDPR in this field.
 *   *Data Retention Policy (27)*: Check if there is a retention policy in place for the system's data in this field.
 *   *Access Controls (28)*: Report on the adequacy of the system's access controls in this field.
@@ -81,3 +82,10 @@ To complete this form, follow these steps:
 * If unsure about any field, please contact the system administrator.
 * Review and verify the information before submitting the report.
 * Ensure that the report is up-to-date and accurate.
+
+## Before publishing
+- This form is an internal inspection record, not a certification of regulatory or legal compliance. The GDPR Compliance, Security Compliance, and access-control fields are the inspector's on-site assessment, not a legal determination of compliance — have significant compliance findings verified by qualified reviewers before acting on them.
+- Biometric data is highly sensitive and may be governed by privacy and data-protection laws beyond the EU's GDPR (for example, state biometric-privacy laws in the US, or other local regulations). Confirm which rules apply to the systems you inspect and keep the form's compliance language aligned with them.
+- Restrict who can view submissions: inspection records contain system security details, serial numbers, vendor information, and vulnerability findings that should not be publicly accessible.
+- The Inspector Signature options are typed attestations; confirm your organization's policy for approving inspection reports and whether a supervisor signature or review is required to close out an inspection.
+- Keep inspection data retention consistent with your organization's policy, and schedule the Next Inspection Date at an interval your maintenance plan actually follows.

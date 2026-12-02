@@ -1,122 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: performance_metrics_release_form
+    title: Performance Metrics Release Authorization
     pages:
     - id: 1
-      name: project_outcome
-      label: Project Outcome
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: project_name
+      label: Project Name
+      hint: Enter the official name of the project whose metrics will be released.
+      type: text
+      options: []
+      required: true
     - id: 2
       name: project_description
       label: Project Description
-      hint: null
+      hint: Briefly describe the project scope and what was delivered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: employee_name
-      label: Employee Name
-      hint: null
+      name: requesting_employee
+      label: Requesting Employee Name
+      hint: Enter the full name of the person authorizing the release.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: feedback_rating
-      label: Feedback Rating
-      hint: null
-      type: number
+      name: department
+      label: Department
+      hint: Enter the department responsible for this project.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: release_date
       label: Release Date
-      hint: null
+      hint: Select the date the metrics are approved for release.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: performance_rating
-      label: Performance Rating
-      hint: null
-      type: number
+      name: review_period
+      label: Review Period
+      hint: Select the start date of the period covered by these metrics.
+      type: date
       options: []
       required: false
     - id: 7
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: review_end_date
+      label: Review Period End Date
+      hint: Select the end date of the period covered by these metrics.
+      type: date
+      options: []
       required: false
     - id: 8
-      name: team_member
-      label: Team Member
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: project_manager
-      label: Project Manager
-      hint: null
+      name: project_status
+      label: Project Status
+      hint: Select the current status of the project.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: department
-      label: Department
-      hint: null
+      - Active
+      - Completed
+      - On Hold
+      - Cancelled
+      required: true
+    - id: 9
+      name: metrics_summary
+      label: Metrics Summary
+      hint: Summarize the key performance indicators being released, such as delivery rate or quality scores.
       type: text
       options: []
+      required: true
+    - id: 10
+      name: performance_rating
+      label: Overall Performance Rating
+      hint: Select the overall rating assigned during the last review.
+      type: select_one
+      options:
+      - Exceptional
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
       required: false
     - id: 11
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: release_audience
+      label: Approved Release Audience
+      hint: Select who is authorized to receive these metrics.
+      type: select_multiple
+      options:
+      - Internal Leadership
+      - Project Team
+      - Client or Customer
+      - Public or External Publication
+      required: true
     - id: 12
-      name: review_period
-      label: Review Period
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: data_sensitivity
+      label: Data Sensitivity Level
+      hint: Select the sensitivity classification for this release.
+      type: select_one
+      options:
+      - Public
+      - Internal Only
+      - Confidential
+      - Restricted
+      required: true
     - id: 13
+      name: approval_manager
+      label: Approving Manager
+      hint: Enter the full name of the manager approving this release.
+      type: text
+      options: []
+      required: true
+    - id: 14
       name: feedback_comments
-      label: Feedback Comments
-      hint: null
+      label: Reviewer Comments
+      hint: Add context, caveats, or interpretation guidance for the audience.
       type: text
       options: []
       required: false
-    - id: 14
-      name: project_status_update
-      label: Project Status Update
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
     - id: 15
-      name: release_status
-      label: Release Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: contact_email
+      label: Contact Email for Questions
+      hint: Enter the email where questions about this release should be directed.
+      type: email
+      options: []
       required: false

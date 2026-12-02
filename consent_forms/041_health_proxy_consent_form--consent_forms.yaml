@@ -1,184 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: health_proxy_consent_form
+    title: Health Care Proxy Designation and Consent Form
     pages:
     - id: 1
-      name: first_name
-      label: first_name
-      hint: null
+      name: patient_full_name
+      label: Patient Full Legal Name
+      hint: The person completing this form and designating a health care agent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: last_name
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Patient Date of Birth
+      hint: Used to verify identity on file with your providers.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: address_line_1
-      label: address_line_1
-      hint: null
+      name: patient_address
+      label: Patient Address
+      hint: Street address, city, state, and ZIP code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: address_line_2
-      label: address_line_2
-      hint: null
+      name: patient_phone
+      label: Patient Phone Number
+      hint: A number where you can be reached about this designation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: city
-      label: city
-      hint: null
+      name: proxy_full_name
+      label: Health Care Agent Full Legal Name
+      hint: The person you are designating to make health care decisions on your behalf if you cannot make them yourself.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: state
-      label: state
-      hint: null
+      name: proxy_relationship
+      label: Agent's Relationship to You
+      hint: How you know your designated agent.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Spouse or domestic partner
+      - Adult child
+      - Parent
+      - Sibling
+      - Close friend
+      - Other relationship described in notes
+      required: true
     - id: 7
-      name: zip_code
-      label: zip_code
-      hint: null
+      name: proxy_phone
+      label: Agent Phone Number
+      hint: The number your providers will use to reach your agent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: email_address
-      label: email_address
-      hint: null
+      name: proxy_email
+      label: Agent Email Address
+      hint: Optional additional contact channel for your agent.
       type: email
       options: []
       required: false
-    - id: 10
-      name: medical_history
-      label: medical_history
-      hint: null
+    - id: 9
+      name: alternate_proxy_name
+      label: Alternate Agent Name
+      hint: Optional backup agent who steps in if your first choice is unable or unwilling to serve.
       type: text
       options: []
       required: false
+    - id: 10
+      name: authority_scope
+      label: Scope of Your Agent's Authority
+      hint: If you are ever determined to lack the ability to make your own medical decisions, your agent may receive your health information and make treatment choices for you, subject to any limits you write below and to your state's law. Your agent is required to follow your known wishes. This designation does not transfer financial or legal decision-making authority.
+      type: note
+      options: []
+      required: false
     - id: 11
-      name: healthcare_facility
-      label: healthcare_facility
-      hint: null
+      name: scope_limitations
+      label: Limitations on Authority
+      hint: Optional - list any treatments or decisions you want to withhold from your agent's authority, such as specific end-of-life interventions.
       type: text
       options: []
       required: false
     - id: 12
-      name: name_of_healthcare_facility
-      label: name_of_healthcare_facility
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: effective_timing
+      label: When This Designation Takes Effect
+      hint: Choose when your agent's authority begins.
+      type: select_one
+      options:
+      - Only when I am determined to lack decision-making capacity
+      - Effective immediately upon signing
+      required: true
     - id: 13
-      name: contact_person
-      label: contact_person
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: information_sharing_consent
+      label: Consent to Share Health Information With Agent
+      hint: Authorizes your doctors and care facilities to discuss your condition and records with the agent named above.
+      type: select_one
+      options:
+      - I consent to sharing my health information with my designated agent
+      - I do not consent at this time
+      required: true
     - id: 14
-      name: contact_phone_number
-      label: contact_phone_number
-      hint: null
+      name: additional_notes
+      label: Additional Notes or Wishes
+      hint: Optional - anything else your agent and providers should know about your preferences.
       type: text
       options: []
       required: false
     - id: 15
-      name: contact_email_address
-      label: contact_email_address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: name_of_healthcare_provider
-      label: name_of_healthcare_provider
-      hint: null
+      name: signature
+      label: Patient Signature
+      hint: Type your full legal name to sign this designation.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 16
+      name: signed_date
+      label: Date Signed
+      hint: The date you completed this form.
+      type: date
+      options: []
+      required: true
     - id: 17
-      name: name_of_healthcare_provider_title
-      label: name_of_healthcare_provider_title
-      hint: null
+      name: witness_1_name
+      label: Witness 1 Name
+      hint: Some states require one or two adult witnesses who are not your agent. Include them if yours does.
       type: text
       options: []
       required: false
     - id: 18
-      name: healthcare_provider_npi
-      label: healthcare_provider_npi
-      hint: null
+      name: witness_2_name
+      label: Witness 2 Name
+      hint: Second witness, if your state requires two.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: healthcare_provider_license_number
-      label: healthcare_provider_license_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: healthcare_provider_facility
-      label: healthcare_provider_facility
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: healthcare_provider_name
-      label: healthcare_provider_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: healthcare_provider_title
-      label: healthcare_provider_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: healthcare_provider_address_line_1
-      label: healthcare_provider_address_line_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: healthcare_provider_city
-      label: healthcare_provider_city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: healthcare_provider_state
-      label: healthcare_provider_state
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

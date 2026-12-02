@@ -4,168 +4,118 @@ inputSchema:
     title: Girl Scout Cookie Order Form
     pages:
     - id: 1
-      name: customer
-      label: Customer
-      hint: null
+      name: customer_name
+      label: Customer Full Name
+      hint: Enter the name for the order
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: order_type
-      label: Order Type
-      hint: null
-      type: select_one
-      options:
-      - Order Online
-      - Order Offline
-      required: false
-    - id: 3
-      name: cookie_type
-      label: Cookie Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: date_ordered
-      label: Date Ordered
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: time_ordered
-      label: Time Ordered
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: cookie_description
-      label: Cookie Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: contact
-      label: Contact
-      hint: null
+      name: customer_email
+      label: Email Address
+      hint: Enter the email for order confirmation
       type: email
       options: []
       required: false
+    - id: 3
+      name: customer_phone
+      label: Phone Number
+      hint: Enter a phone number for order updates
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: troop_or_scout
+      label: Troop Number or Scout Name
+      hint: Enter the troop number or scout who took the order if known
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: delivery_method
+      label: Delivery or Pickup Preference
+      hint: Select how you would like to receive the cookies
+      type: select_one
+      options:
+      - Pickup
+      - Delivery
+      - Ship
+      required: true
+    - id: 6
+      name: cookie_varieties
+      label: Cookie Varieties
+      hint: Select all cookie varieties you would like to order
+      type: select_multiple
+      options:
+      - Thin Mints
+      - Samoas / Caramel deLites
+      - Tagalongs / Peanut Butter Patties
+      - Do-si-dos / Peanut Butter Sandwich
+      - Trefoils / Shortbread
+      - Lemonades
+      - Toffee-tastic
+      - Girl Scout S'mores
+      required: true
+    - id: 7
+      name: quantities
+      label: Quantities by Variety
+      hint: List each variety and the number of boxes (e.g., Thin Mints x2, Samoas x1)
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: total_boxes
+      label: Total Number of Boxes
+      hint: Enter the total count of boxes ordered
+      type: number
+      options: []
+      required: true
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
+      name: price_per_box
+      label: Price per Box
+      hint: Enter the current price per box as listed by the troop
       type: text
       options: []
       required: false
     - id: 10
-      name: order_comments
-      label: Comments
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Pickup or Delivery Date
+      hint: Select your preferred date if applicable
+      type: date
       options: []
       required: false
     - id: 11
-      name: customer_comments
-      label: Customer Comments
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Add delivery notes, allergy concerns, or other details
       type: text
       options: []
       required: false
     - id: 12
-      name: cookie_size
-      label: Cookie Size
-      hint: null
-      type: select_one
-      options:
-      - Regular
-      - King-Size
-      - Single
-      required: false
-    - id: 13
-      name: cookie_type
-      label: Cookie Type
-      hint: null
-      type: select_multiple
-      options:
-      - Chocolate Chip
-      - Peanut Butter
-      - Oatmeal Raisin
-      required: false
-    - id: 14
-      name: cookie_price
-      label: Cookie Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: total_price
-      label: Total Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: order_date
-      label: Order Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: order_time
-      label: Order Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: order_comments
-      label: Order Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how you will pay for the order
       type: select_one
       options:
       - Cash
-      - Credit
-      - Debit
-      required: false
-    - id: 20
+      - Check
+      - Digital payment (as offered by troop)
+      required: true
+    - id: 13
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Select the current payment status
       type: select_one
       options:
-      - Paid
-      - Unpaid
+      - Paid in full
+      - Pay on pickup or delivery
       - Pending
       required: false
-    - id: 21
-      name: order_status
-      label: Order Status
-      hint: null
+    - id: 14
+      name: order_acknowledgment
+      label: Order Acknowledgment
+      hint: Confirm that quantities and total are correct and you understand troop availability may vary
       type: select_one
       options:
-      - In Progress
-      - Completed
-      - Cancelled
-      required: false
+      - I confirm this order is correct
+      required: true

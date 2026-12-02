@@ -1,68 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: order_fulfillment_process_questionnaire
+    title: Order Fulfillment Process Feedback Questionnaire
     pages:
     - id: 1
-      name: order_fulfillment_process
-      label: Order Fulfillment Process
-      hint: null
+      name: respondent_name
+      label: Your Name
+      hint: Full name for follow-up if we need clarification
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_info
-      label: customer_info
-      hint: null
-      type: select_multiple
-      options:
-      - Existing Customer
-      - New Customer
-      required: false
+      name: respondent_email
+      label: Email Address
+      hint: Where we can reach you about this feedback, e.g. name@example.com
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: order_details
-      label: order_details
-      hint: null
+      name: customer_type
+      label: Customer Relationship
+      hint: How would you describe your relationship with us?
       type: select_one
       options:
-      - Online Order
-      - In-Person Order
-      - Phone Order
-      required: false
+      - New Customer
+      - Returning Customer
+      - Wholesale or Business Account
+      required: true
     - id: 4
-      name: fulfillment_method
-      label: fulfillment_method
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: order_channel
+      label: How Did You Place This Order?
+      hint: Channel used for the most recent order you are giving feedback on
+      type: select_one
+      options:
+      - Online Store
+      - In-Store
+      - Phone Order
+      - Marketplace
+      required: true
     - id: 5
-      name: shipping_address
-      label: shipping_address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: fulfillment_experience
+      label: How Would You Rate the Fulfillment Experience?
+      hint: Overall speed and accuracy from order to delivery or pickup
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 6
-      name: delivery_timeframe
-      label: delivery_timeframe
-      hint: null
-      type: time
-      options: []
+      name: shipping_accuracy
+      label: Was Your Order Accurate and Complete?
+      hint: Were items, quantities, and condition as expected?
+      type: select_one
+      options:
+      - Yes — Everything Correct
+      - Minor Issue
+      - Missing or Wrong Items
+      - Damaged in Transit
       required: false
     - id: 7
-      name: contact_method
-      label: contact_method
-      hint: null
+      name: delivery_timeliness
+      label: Was Delivery or Pickup On Time?
+      hint: Compared to the promised or estimated timeframe
       type: select_one
       options:
-      - Phone
-      - Email
-      required: true
+      - Earlier Than Expected
+      - On Time
+      - Slightly Late
+      - Significantly Late
+      required: false
     - id: 8
-      name: customer_signature
-      label: customer_signature
-      hint: null
-      type: note
+      name: improvement_feedback
+      label: What Could We Improve About Fulfillment?
+      hint: Suggestions on packaging, communication, tracking, or handoff
+      type: text
       options: []
+      required: false
+    - id: 9
+      name: contact_preference
+      label: Preferred Follow-Up Method
+      hint: How should we contact you if we have questions about your feedback?
+      type: select_one
+      options:
+      - Email
+      - Phone
       required: false

@@ -4,185 +4,106 @@ inputSchema:
     title: Safety Engineered Needle Information Tracking Form
     pages:
     - id: 1
-      name: needle_details
-      label: Needle Details
-      hint: null
+      name: needle_type
+      label: What type of safety engineered needle is being tracked?
+      hint: e.g. retractable syringe, blunt-tip needle, or safety IV catheter.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: patient_info
-      label: Patient Info
-      hint: null
+      name: lot_number
+      label: What is the lot or serial number on the packaging?
+      hint: Used to trace the device back to its batch if a problem is reported.
       type: text
       options: []
       required: false
     - id: 3
-      name: user_info
-      label: User Info
-      hint: null
+      name: manufacturer
+      label: Who manufactured the device?
+      hint: Optional, but useful for reporting device issues back to the supplier.
       type: text
       options: []
       required: false
     - id: 4
-      name: tracking_info
-      label: Tracking Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: medical_staff
-      label: Medical Staff
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: medical_department
-      label: Medical Department
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
       name: facility
-      label: Facility
-      hint: null
+      label: Which facility is this entry for?
+      hint: The name of the clinic, hospital, or unit where the needle is used.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: department
+      label: Which department is tracking the device?
+      hint: e.g. ER, ICU, phlebotomy, or dialysis.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: use_date
+      label: When was the needle used or logged?
+      hint: Enter the date of use or the date the record was created.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: encounter_id
+      label: What is the associated record or encounter number?
+      hint: Do not enter patient names. Use a chart or encounter number, or leave blank.
       type: text
       options: []
       required: false
     - id: 8
-      name: needle_status
-      label: Needle Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 9
-      name: disposal_method
-      label: Disposal Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: staff_user
+      label: Who used or logged the needle?
+      hint: The name of the staff member who handled the device.
+      type: text
       options: []
+      required: true
+    - id: 9
+      name: needle_status
+      label: What is the current status of the needle?
+      hint: Choose the option that best describes where the device is now.
+      type: select_one
+      options:
+      - In use
+      - Used - awaiting disposal
+      - Disposed
+      - Quarantined
+      - Returned to manufacturer
+      required: true
+    - id: 10
+      name: disposal_method
+      label: How was the needle disposed of, if it has been disposed?
+      hint: If not yet disposed, choose Not yet disposed.
+      type: select_one
+      options:
+      - Sharps container
+      - Returned to manufacturer
+      - On-site incineration
+      - Not yet disposed
       required: false
     - id: 11
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: device_issue
+      label: Was there a device malfunction or sharps injury?
+      hint: Report any safety concern so it can be reviewed.
+      type: select_one
+      options:
+      - No issue reported
+      - Device malfunction
+      - Sharps injury
+      - Near miss
+      required: true
     - id: 12
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: incident_details
+      label: Describe the issue, if any
+      hint: Optional. Include what happened without sharing information you are not authorized to include.
+      type: text
       options: []
       required: false
     - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: assigned
-      label: Assigned
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: facility_name
-      label: Facility Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: tracking_info
-      label: Tracking Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_staff_name
-      label: Medical Staff Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: tracking_status
-      label: Tracking Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 22
-      name: facility_contact
-      label: Facility Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_contact
-      label: Medical Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      label: Additional notes
+      hint: Any other information relevant to this device record.
       type: text
       options: []
       required: false

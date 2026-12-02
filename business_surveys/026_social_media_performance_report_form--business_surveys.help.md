@@ -1,45 +1,38 @@
-# social-media-performance-report-form - Help Guide
+# Social Media Performance Report
+
 ## Purpose
-The purpose of this form is to collect performance metrics related to social media engagement and advertising campaigns. It is designed to gather data on social media engagement, campaign performance, content distribution channels, and target audience characteristics.
+
+This form collects the key performance figures for your social media accounts over a given reporting period, usually one month. Marketing coordinators, social media managers, or their team members fill it out to summarize reach, engagement, and paid campaign results for leadership or client review. The data gathered supports monthly reporting, goal tracking, and decisions about what to publish next.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
 
-1. Review each field carefully to understand what information is being requested.
-2. Fill in the fields with the relevant data for your social media campaigns.
-3. Select the correct options from the dropdown menus as required.
-4. Ensure that all required fields are filled in.
-5. Submit the form when complete.
+1. Select the **Reporting Date** that marks the end of the period you are reporting on.
+2. In **Social Media Platforms**, select every account included in this report.
+3. In **Content Types**, select the kinds of content you published during the period.
+4. Choose the **Primary Engagement Metric** that matters most to this report.
+5. Enter **Total Reach** and **Total Engagement** as the raw numbers from your analytics dashboard, not estimates.
+6. Rate the **Engagement Score** based on how the numbers compare with your goals.
+7. In **Top Performing Content**, name the post or campaign that performed best.
+8. Answer **Ran Paid Campaigns** with "Yes" if you spent money on ads during the period.
+9. If you ran paid campaigns, enter the **Ad Campaign Budget** and rate their **Ad Campaign Performance**.
+10. Use **Target Audience** to note who the content was aimed at, and add anything else in **Notes**.
 
-## Field-by-Field Explanation
+### Field-by-Field Explanation
 
-* **1. Social Media Engagement** (`number`, `optional`): Enter the level of engagement you have observed on social media platforms.
-* **2. Social Media Performance Metrics** (`number`, `optional`): Enter the performance metrics of your social media campaigns, such as likes, shares, comments, etc.
-* **3. Social Media Campaigns** (`select_multiple`, `optional`): Select the social media campaigns you are reporting on, either "Yes" or "No".
-* **4. Target Audience** (`text`, `optional`): Enter a brief description of your target audience, including demographics and characteristics.
-* **5. Content Type** (`select_one`, `optional`): Select the type of content you are using for your social media campaigns, such as images, videos, etc.
-* **6. Engagement Type** (`select_one`, `optional`): Select the type of engagement you are measuring, such as likes, comments, shares, etc.
-* **7. Engagement Score** (`number`, `optional`): Enter a score reflecting the level of engagement you have observed.
-* **8. Content Performance Score** (`number`, `optional`): Enter a score reflecting the performance of your content.
-* **9. Engagement Duration** (`time`, `optional`): Enter the duration of engagement you have observed.
-* **10. Content Distribution Channel** (`select_one`, `optional`): Select the channel through which you are distributing your content, such as Facebook, Twitter, etc.
-* **11. Social Media Platforms** (`select_multiple`, `optional`): Select the social media platforms you are using for your campaigns, such as Instagram, YouTube, etc.
-* **12. Engagement Metric** (`select_one`, `optional`): Select the engagement metric you are using, such as likes, views, etc.
-* **13. Content Creation Date** (`date`, `optional`): Enter the date your content was created.
-* **14. Social Media Ad Campaigns** (`select_multiple`, `optional`): Select the ad campaigns you are running, either "Yes" or "No".
-* **15. Ad Campaign Budget** (`number`, `optional`): Enter the budget for your ad campaign.
-* **16. Ad Campaign Distribution Channel** (`select_one`, `optional`): Select the channel through which you are distributing your ad campaign.
-* **17. Ad Campaign Duration** (`time`, `optional`): Enter the duration of your ad campaign.
-* **18. Engagement Lead Time** (`time`, `optional`): Enter the lead time for engagement you have observed.
-* **19. Engagement Frequency** (`select_one`, `optional`): Select the frequency of engagement you are measuring, such as daily, weekly, etc.
-* **20. Content Performance Metric** (`select_one`, `optional`): Select the metric you are using to measure content performance, such as engagement, clicks, etc.
-* **21. Content Performance Ratio** (`number`, `optional`): Enter a ratio reflecting the performance of your content.
-* **22. Content Performance Score** (`number`, `optional`): Enter a score reflecting the performance of your content.
-* **23. Ad Campaign Lead Time** (`time`, `optional`): Enter the lead time for your ad campaign.
-* **24. Ad Campaign Frequency** (`select_one`, `optional`): Select the frequency of your ad campaign, such as daily, weekly, etc.
-* **25. Target Audience Description** (`text`, `optional`): Enter a brief description of your target audience, including demographics and characteristics.
+* **Reporting Date** (required): The last day of the period the report covers.
+* **Social Media Platforms** (required): The accounts included in this report.
+* **Content Types** (optional): The formats you published, such as images or video.
+* **Primary Engagement Metric** (optional): The single metric that defines success this period.
+* **Total Reach** (required): How many people saw your content.
+* **Total Engagement** (required): How many actions people took on your content.
+* **Engagement Score** (required): Your assessment of whether engagement met your goals.
+* **Top Performing Content** (optional): The post or campaign with the best results.
+* **Ran Paid Campaigns** (required): Whether you ran ads during the period.
+* **Ad Campaign Budget** (optional): Total ad spend for the period, if you ran ads.
+* **Ad Campaign Performance** (optional): How the ads performed against their goals.
+* **Target Audience** (optional): The audience your content was aimed at.
+* **Notes** (optional): Additional context for readers of the report.
 
-## Tips
-- Please ensure that all required fields are filled in.
-- Review each field carefully to ensure you are selecting the correct options.
-- If you are unsure about any field, please contact your administrator for clarification.
+## Before publishing
+
+Decide who will complete this form and what platform data they have access to before you share it, so the reach and engagement numbers are reported consistently. If figures are pulled from multiple platforms, agree on a single date range and a definition for terms like reach and engagement so totals are comparable across periods. Keep the report as an internal management tool: it describes performance, so do not add language implying any guaranteed return on advertising spend. Update the platform list in the **Social Media Platforms** field if your business uses channels not listed here.

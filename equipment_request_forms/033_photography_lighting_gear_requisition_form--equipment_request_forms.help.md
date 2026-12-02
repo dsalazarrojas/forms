@@ -1,28 +1,28 @@
-# photography_lighting_gear_requisition_form - Help Guide
+# Photography Lighting Gear Requisition - Help Guide
+
 ## Purpose
-The "photography_lighting_gear_requisition_form" is a form used to request photography lighting equipment from a rental service. This form is for photographers who require specialized lighting equipment for a photo shoot and need to rent it for a short-term or long-term period.
+Photographers, videographers, and crew use this requisition to request lighting equipment for a specific shoot from an equipment room or rental service. It captures which categories of lighting gear you need, exact quantities and specifications, when the gear must be delivered, and how it comes back — either collected after the shoot or returned by you. The equipment team uses these details to pull and reserve items, schedule delivery, and check everything back in. A submitted form is a request; it becomes a confirmed booking only when the equipment team approves it.
 
 ## How To Complete This Form
-1. Fill out the request form with accurate and complete information.
-2. Provide a valid contact person's name, phone number, and email address.
-3. Answer the questions about the equipment you need, including the type and quantity of equipment, and any specific details or requirements.
-4. Provide a desired delivery and pickup date and time.
-5. Confirm the return date and time.
+1. Enter your name as the person responsible for the requisition.
+2. Select every category of lighting gear the shoot needs, then spell out exact quantities, models, and must-have specs in Equipment Details.
+3. Give the date (and ideally time) you need delivery, plus either a collection window after the shoot or your self-return date and time.
+4. Name an on-site contact if someone other than you will receive or hand off the gear.
 
 ## Field-by-Field Explanation
-* **Requester Information (1)**: Enter your name, phone number, and email address as the contact person for the request.
-* **Equipment (2)**: Select 'Yes' to indicate that you are requesting equipment, and choose the specific type(s) of equipment needed from the options provided.
-* **Equipment Details (3)**: Enter any additional information or details about the equipment requested, such as specifications or special requirements.
-* **Desired Delivery Date (4)**: Enter the date you would like to receive the equipment.
-* **Desired Time (5)**: Enter the time you would like to receive the equipment.
-* **Pickup Date (6)**: Enter the date you would like to return the equipment.
-* **Pickup Time (7)**: Enter the time you would like to return the equipment.
-* **Return Date (8)**: Enter the date you would like to return the equipment.
-* **Return Time (9)**: Enter the time you would like to return the equipment.
-* **Return Notes (10)**: Enter any additional comments or notes about the return process.
-* **Contact Person (11)**: Enter the name, phone number, and email address of the contact person for the request.
+- **Requester Name** (text, required): The person accountable for this requisition and the gear.
+- **Lighting Gear Needed** (select multiple, required): Categories such as Strobes and Flash Heads, Continuous LED Panels, Softboxes and Modifiers, Light Stands and C-Stands, Wireless Triggers, Battery Packs, Background Support Systems.
+- **Equipment Details** (text, optional): Item-by-item list with quantities and specs, e.g. "2x 1200W strobes, 1x 5ft octabox".
+- **Desired Delivery Date / Time** (date/time, required/optional): When the gear needs to be in your hands for testing or setup.
+- **Collection Date / Time After the Shoot** (optional): For location pickup by the equipment team once you're done.
+- **Self-Return Date / Time** (optional): If you're bringing everything back to the counter yourself.
+- **Return Instructions or Notes** (text, optional): Packing preferences, damaged accessories to report, extension requests.
+- **On-Site Contact Person** (text, optional): Who receives or hands off gear on shoot day if that isn't you.
 
 ## Tips
-* Make sure to enter accurate and complete information to ensure that the equipment is delivered correctly and on time.
-* Confirm the return date and time to avoid any penalties or late fees.
-* Be prepared to provide additional information or clarification if needed.
+- Request gear at least a few business days ahead — last-minute requests depend entirely on what's on the shelf.
+- Choose one return path: either collection after the shoot or self-return. Filling in both creates scheduling conflicts.
+- Test triggers and bulbs as soon as the gear arrives so faults are reported while the shoot can still be re-timed.
+
+## Before publishing
+Align the Lighting Gear Needed list with what your inventory actually holds before launch, and note any lead-time cutoffs next to the form. Make your liability terms explicit outside this form — who is responsible for loss or damage, deposit requirements, and insurance proof — since a web submission cannot capture those agreements. Confirm delivery windows against your real staffing hours; the time fields make no promise of after-hours drop-off. Decide whether approval emails go out automatically or manually, and say in the confirmation message that the request is not booked until approved.

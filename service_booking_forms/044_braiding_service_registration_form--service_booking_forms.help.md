@@ -19,15 +19,15 @@ The Braiding Service Registration Form is a comprehensive form designed to gathe
 13. **Hair Type**: Select your natural hair texture.
 14. **Hair Condition**: Assess your current hair condition.
 15. **Scalp Sensitivity**: Indicate your scalp sensitivity level.
-16. **Allergies**: If you have any allergies to hair products, provide details.
+16. **Allergies**: List any allergies to hair products, or type None if you have no allergies.
 17. **Previous Braiding Experience**: Indicate your braiding experience.
 18. **Last Braiding Date**: If you have had braids before, provide the date of your last braiding experience.
 19. **Add-on Services**: Select any additional services you may want.
 20. **Hair Extensions**: Indicate if you will need extensions, bring your own, or need no extensions.
 21. **Extension Color**: If you need extensions, enter the preferred color.
 22. **Style Reference**: Choose how you will provide your style reference.
-23. **Estimated Duration**: Confirm your understanding of the time commitment for your appointment.
-24. **Price Estimate**: Confirm your understanding of the estimated cost for your appointment.
+23. **Time Commitment Confirmation**: Confirm you understand how long your braiding appointment will take.
+24. **Price Confirmation**: Confirm you understand the estimated cost of your service.
 25. **Deposit Paid**: Indicate if you have paid the deposit.
 26. **Cancellation Policy**: Confirm your understanding of the cancellation policy.
 27. **Aftercare Instructions**: Confirm your agreement to follow aftercare instructions.
@@ -113,8 +113,8 @@ The Braiding Service Registration Form is a comprehensive form designed to gathe
   * Type: select_one
   * Required: true
 
-- **Allergies**: If you have any allergies to hair products, provide details.
-  * Hint: Any allergies to hair products.
+- **Allergies**: List any allergies to hair products, or type None if you have none.
+  * Hint: List any allergies to hair products, or type None.
   * Type: text
   * Required: true
 
@@ -148,13 +148,13 @@ The Braiding Service Registration Form is a comprehensive form designed to gathe
   * Type: select_one
   * Required: true
 
-- **Estimated Duration**: Confirm your understanding of the time commitment for your appointment.
-  * Hint: Do you understand the time commitment.
+- **Time Commitment Confirmation**: Confirm you understand how long your braiding appointment will take.
+  * Hint: Confirm you understand how long your braiding appointment will take.
   * Type: select_one
   * Required: true
 
-- **Price Estimate**: Confirm your understanding of the estimated cost for your appointment.
-  * Hint: Do you understand the estimated cost.
+- **Price Confirmation**: Confirm you understand the estimated cost of your service.
+  * Hint: Confirm you understand the estimated cost of your service.
   * Type: select_one
   * Required: true
 
@@ -192,6 +192,15 @@ The Braiding Service Registration Form is a comprehensive form designed to gathe
   * Hint: Date of registration.
   * Type: date
   * Required: true
+
+## Before publishing
+
+- Make sure your deposit, cancellation, and rescheduling policies match what the form asks clients to acknowledge. The form records the client's deposit status and their confirmation of the cancellation policy, so keep those sections in sync with the policy you actually enforce.
+- This form collects personal and health-related details (date of birth, home address, scalp sensitivity, and allergies). Ask clients only for what you need to deliver the service, store these records securely, and add a short privacy note explaining how the information is used and how long it is kept.
+- Do not present the scalp and allergy questions as medical advice. They exist so you can choose safe products and techniques for the appointment. If a client reports a medical condition, recommend that they consult a health professional before booking.
+- State clearly that the price you confirm is an estimate. The final price can change based on the hair length, thickness, and extension choices finalized during the consultation.
+- If you accept style reference photos, decide in advance whether they are shared digitally or in person, and how long you keep them.
+- The signature and date at the end capture the client's consent to the terms on this form, so make sure those terms are visible and readable before the client signs.
 
 ## Tips
 

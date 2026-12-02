@@ -1,46 +1,36 @@
-# Emergency Services Medical Course Leave Of Absence Form - Help Guide
+# Emergency Services Medical Course Leave of Absence Request - Help Guide
+
 ## Purpose
-This form is designed to request a leave of absence for a medical course or other emergencies. It is intended for students or staff to provide essential information to facilitate the approval or processing of their leave request.
+
+This form lets students in an emergency services or medical course request a temporary leave of absence. It is used by the student (or program staff submitting on their behalf) to record who is requesting leave, which course and term are affected, the dates of absence, and the reason for the request so the program can review eligibility and plan for missed coursework or clinical hours.
 
 ## How To Complete This Form
-1.  Please enter your student name.
-2.  Select the start date of your leave.
-3.  Enter the end date of your leave.
-4.  Choose the type of leave you are requesting (medical or other emergencies).
-5.  Provide a reason for your leave (optional).
-6.  Enter your contact email and phone number for communication purposes.
-7.  Select the instructor approval date.
-8.  Provide an optional comment for the instructor's reference.
-9.  Indicate who submitted the request (student or staff).
-10. Enter the course name, section, and course status.
-11.  Enter your student ID, grade, section, and program name.
-12.  Select the semester and year of your enrollment.
-13.  Finally, enter the date you submitted the request.
+
+Enter your full name, student ID, and contact information exactly as they appear on your enrollment record. Identify your program, course, and semester, then select your leave start and expected return dates. Choose the reason category that best fits and add a brief explanation, noting whether supporting documentation is available. Select who is submitting the form and confirm the acknowledgment before submitting.
 
 ## Field-by-Field Explanation
-*   **Student Name** (`student_name`, `text`, required): Enter your full student name.
-*   **Start Date** (`leave_start_date`, `date`, required): Select the date you wish to start your leave.
-*   **End Date** (`leave_end_date`, `date`, required): Enter the date you expect your leave to end.
-*   **Leave Type** (`leave_type`, `select_one`, required): Choose between medical or other emergencies as the reason for your leave.
-*   **Reason For Leave** (`reason_for_leave`, `text`, optional): Provide a brief explanation for your leave request.
-*   **Contact Email** (`contact_email`, `email`, optional): Enter a contact email for communication purposes.
-*   **Contact Phone** (`contact_phone`, `text`, optional): Enter a contact phone number for communication purposes.
-*   **Instructor Approval Date** (`instructor_approval_date`, `date`, required): This field is used to track the date the instructor approves or denies your leave request.
-*   **Instructor Comment** (`instructor_comment`, `note`, optional): Provide an optional comment for the instructor's reference.
-*   **Submitted By** (`submitted_by`, `select_multiple`, required): Indicate whether you are a student or staff submitting the request.
-*   **Course Name** (`course_name`, `text`, optional): Enter the name of the course you are taking.
-*   **Section** (`course_section`, `text`, optional): Enter the section of the course you are taking.
-*   **Course Status** (`course_status`, `select_one`, required): Select the status of the course you are enrolled in (active, completed, inactive, or pending).
-*   **Leave Start Date** (`leave_start_date`, `date`, optional): Enter the date you wish to start your leave (if not already selected in the start date field).
-*   **Leave End Date** (`leave_end_date`, `date`, optional): Enter the date you expect your leave to end (if not already selected in the end date field).
-*   **Student ID** (`student_id`, `text`, required): Enter your student ID number.
-*   **Student Grade** (`student_grade`, `text`, optional): Enter your student grade level.
-*   **Section** (`student_section`, `text`, optional): Enter your student section.
-*   **Program** (`program`, `select_one`, required): Select your program name.
-*   **Program Name** (`student_program`, `text`, required): Enter the name of your program.
-*   **Student Course** (`student_course`, `text`, required): Enter the name of your course.
-*   **Semester** (`student_semester`, `text`, required): Enter the semester of your enrollment.
-*   **Year** (`student_year`, `text`, optional): Enter the year of your enrollment.
-*   **Submitted At** (`submitted_at`, `date`, optional): Enter the date you submitted the request.
 
-Note: This help guide is based on the provided YAML fields. Some fields might have been renamed for clarity or to match the original labels.
+* **Student Full Name** (`student_name`, `text`, required): Your legal name as listed with the program.
+* **Student ID Number** (`student_id`, `text`, required): Your enrollment or badge ID so staff can match the request to your record.
+* **Student Email Address** (`student_email`, `email`, required): The email where you want to receive updates on this request.
+* **Contact Phone Number** (`contact_phone`, `text`, optional): A daytime number for urgent follow-up about scheduling.
+* **Program Name** (`program_name`, `text`, required): The emergency services or medical program you are enrolled in, such as Paramedic or EMT.
+* **Course Name** (`course_name`, `text`, required): The specific course you will be absent from.
+* **Course Section** (`course_section`, `text`, optional): Section or cohort identifier if your course has multiple sections.
+* **Semester or Term** (`semester`, `text`, required): The academic term in which the leave occurs.
+* **Leave Start Date** (`leave_start_date`, `date`, required): The first day you expect to be absent.
+* **Expected Return Date** (`leave_end_date`, `date`, required): The date you plan to resume coursework. If uncertain, enter your best estimate and clarify in Details of Request.
+* **Reason Category** (`leave_type`, `select_one`, required): Select Medical, Family emergency, Personal, Clinical or field placement conflict, or Other.
+* **Details of Request** (`reason_details`, `text`, required): Briefly explain the circumstances. Keep it factual and include any relevant dates or impacts on clinical hours.
+* **Supporting Documentation Available** (`supporting_documentation`, `select_one`, optional): Indicate whether you can provide a medical note or other documentation. You can note that it will follow after submission.
+* **Form Submitted By** (`submitted_by`, `select_one`, required): Choose whether you or program staff are submitting.
+* **Acknowledgment** (`acknowledgment`, `select_one`, required): Confirm that your information is accurate and that makeup work, clinical make-up hours, and return-to-course requirements are governed by program policy.
+
+## Tips
+
+* Submit the request as soon as you know you will be absent; late requests may limit makeup options for lab or clinical time.
+* Do not include highly sensitive medical details in the text field — a brief description and an offer to provide documentation is enough.
+
+## Before Publishing
+
+This form collects a leave request, not an approval. Do not add language suggesting that submission guarantees leave, excuses absences, or satisfies clinical-hour or certification requirements. Leave decisions, medical documentation handling, and return-to-duty or return-to-course clearance must follow your institution's published program and academic policies and any applicable privacy rules for student health information. Review the required fields, approval workflow, and retention period with your program coordinator and registrar before publishing. Do not request protected health information beyond what is reasonably needed to evaluate the request.

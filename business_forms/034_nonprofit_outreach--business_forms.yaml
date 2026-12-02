@@ -1,81 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: nonprofit_outreach
+    title: Nonprofit Outreach Partnership Inquiry
     pages:
     - id: 1
-      name: form_title
-      label: Nonprofit Outreach
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter the nonprofit organization you represent
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: Category
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: Your full name as the outreach contact
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: form_description
-      label: Description
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Best email for follow-up, e.g. name@example.com
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional — include country code if outside the US
       type: text
       options: []
-      required: false
-    - id: 4
-      name: form_category_select
-      label: Select Category
-      hint: Select a category
-      type: select_one
-      options:
-      - Category1
-      - Category2
-      - Category3
       required: false
     - id: 5
-      name: form_description_short
-      label: Short description
-      hint: null
-      type: select_multiple
+      name: outreach_type
+      label: Type of Outreach
+      hint: Choose the kind of collaboration you have in mind
+      type: select_one
       options:
-      - Category1
-      - Category2
-      - Category3
-      required: false
+      - Volunteer Partnership
+      - Donation or Sponsorship
+      - Event Collaboration
+      - Program Referral
+      - Other
+      required: true
     - id: 6
-      name: form_date
-      label: Date
-      hint: null
-      type: date
+      name: outreach_description
+      label: Tell Us About Your Outreach Idea
+      hint: 2–4 sentences describing the opportunity and what you hope to achieve
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: form_time
-      label: Time
-      hint: null
-      type: time
+      name: target_audience
+      label: Target Audience or Community Served
+      hint: Who will this outreach reach? e.g. youth, seniors, a neighborhood
+      type: text
       options: []
       required: false
     - id: 8
-      name: form_phone
-      label: Phone
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Date or Timeframe
+      hint: When would you like this outreach to happen?
+      type: date
       options: []
       required: false
     - id: 9
-      name: form_email
-      label: Email
-      hint: null
-      type: email
+      name: nonprofit_website
+      label: Organization Website
+      hint: Optional — link to your nonprofit's site or program page
+      type: text
       options: []
       required: false
     - id: 10
-      name: form_note
-      label: Note
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else we should know before we review your request?
+      type: text
       options: []
       required: false

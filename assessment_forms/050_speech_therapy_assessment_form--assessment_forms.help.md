@@ -1,41 +1,31 @@
-The form "speechTherapyAssessmentForm" is used to gather information for assessment and evaluation purposes in a speech therapy setting. The form is designed to collect data on patient demographics, medical history, and other relevant details.
+# Speech Therapy Initial Assessment Form - Help Guide
 
-<markdown>
-# speechTherapyAssessmentForm - Help Guide
 ## Purpose
-The speechTherapyAssessmentForm is used to gather information for assessment and evaluation purposes in a speech therapy setting.
+
+This form is used by speech-language clinicians to collect intake information before or during an initial assessment of speech, language, voice, fluency, or swallowing concerns. It gathers patient identification, the reason for referral, areas of difficulty, relevant history, and contact details so the clinician can plan further evaluation and care. It is an intake and screening tool, not a diagnosis or treatment plan on its own.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the patient's name in the "Patient Name" field.
-2. Enter the patient's age in the "Age" field.
-3. Select the patient's gender from the "Gender" dropdown menu.
-4. Enter the date of the assessment or evaluation in the "Date" field.
-5. Enter the time of the assessment or evaluation in the "Time" field.
-6. Enter any relevant notes or comments about the patient in the "Note" field.
-7. Enter the patient's email address in the "Email" field.
-8. Enter the patient's phone number in the "Phone" field.
-9. Select the category of the assessment or evaluation from the "Category" dropdown menu.
-10. Enter a brief description of the assessment or evaluation in the "Description" field.
-10. If applicable, enter the tool assigned to the patient in the "Assigned Tool" field.
+A parent, guardian, or adult patient should complete the identification and history sections honestly and completely, selecting all communication concerns that apply. The clinician completes the assessment notes, clinician name, and next steps during or immediately after the session. Review the consent statement before submitting.
 
 ## Field-by-Field Explanation
-* **Patient Name** (`patientname`, text, required): Enter the patient's full name.
-* **Age** (`age`, number, required): Enter the patient's age.
-* **Gender** (`gender`, select_one, required): Select the patient's gender.
-* **Date** (`date`, date, required): Enter the date of the assessment or evaluation.
-* **Time** (`time`, time, required): Enter the time of the assessment or evaluation.
-* **Note** (`note`, note, required): Enter any relevant notes or comments about the patient.
-* **Email** (`email`, email, required): Enter the patient's email address.
-* **Phone** (`phone`, text, required): Enter the patient's phone number.
-* **Category** (`category`, select_one, required): Select the category of the assessment or evaluation.
-* **Description** (`description`, text, required): Enter a brief description of the assessment or evaluation.
-* **Assigned Tool** (`assignedtool`, text, optional): If applicable, enter the tool assigned to the patient.
 
-## Tips
+- **Patient Full Name** (text, required): Enter the patient's full legal name.
+- **Date of Birth** (date, required): Select the patient's date of birth for identification.
+- **Gender** (select one, optional): Select the option that best describes the patient's gender identity, or prefer not to say.
+- **Assessment Date** (date, required): Select the date the assessment is taking place.
+- **Reason for Referral** (text, required): Briefly describe the concern that prompted the referral.
+- **Areas of Communication Concern** (select multiple, required): Check every area where difficulty has been observed.
+- **Relevant Medical and Developmental History** (text, optional): Summarize hearing, developmental, or medical history relevant to communication.
+- **Current Medications** (text, optional): List medications that may affect speech or swallowing, or write None.
+- **Parent or Guardian Name** (text, optional): Enter the guardian's name for minors or patients who need a supporting contact.
+- **Contact Email** (email, optional): Provide an email for follow-up instructions.
+- **Contact Phone Number** (text, optional): Provide the best phone number for scheduling.
+- **Clinician Assessment Notes** (text, optional): The clinician records screening observations and results here.
+- **Clinician Name** (text, required): Enter the assessing clinician's name.
+- **Recommended Next Steps** (text, optional): Note referrals, further testing, or therapy plans discussed.
+- **Consent and Privacy Acknowledgment** (select one, required): Confirm consent for the assessment and for secure storage of the information.
 
-* Make sure to enter accurate and complete information for each field.
-* If you are unsure about any field, please ask your supervisor or administrator for clarification.
-* Please note that this form is for assessment and evaluation purposes only, and any sensitive or private information should not be entered into this form.
-</markdown>
+## Before publishing
+
+This form collects sensitive health information and must be handled accordingly: transmit and store submissions through a secure, access-controlled system, limit who can view responses, and set a clear retention and deletion schedule. Do not present the form as providing a diagnosis, guaranteeing treatment outcomes, or satisfying any regulatory, insurance, or HIPAA compliance claim on its own — include your practice's actual privacy notice and consent language and have it reviewed by your clinical and legal team. Replace the generic consent statement with the wording your jurisdiction and organization require, and tell families whether a typed name counts as a legal signature in your setting. Keep the published description focused on intake and planning, not on promised results.

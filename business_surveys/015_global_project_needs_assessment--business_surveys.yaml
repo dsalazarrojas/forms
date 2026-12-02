@@ -1,47 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: global_project_needs_assessment
+    title: Global Project Needs Assessment
     pages:
     - id: 1
       name: project_objectives
       label: Project Objectives
-      hint: null
+      hint: Describe in two or three sentences what this project will achieve and why it matters to the business.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: project_challenges
       label: Project Challenges
-      hint: null
+      hint: List the main obstacles or constraints you expect, such as budget limits, tight timelines, or missing skills.
       type: text
       options: []
       required: false
     - id: 3
       name: resource_needs
       label: Resource Needs
-      hint: null
+      hint: Describe the people, equipment, budget, or materials needed, with rough quantities if known.
       type: text
       options: []
       required: false
     - id: 4
       name: project_scope
-      label: Project Scope
-      hint: null
+      label: Project Scope Summary
+      hint: Summarize what is included in the project and what is explicitly out of bounds.
       type: text
       options: []
       required: false
     - id: 5
       name: project_scope_details
-      label: Project Scope Details
-      hint: null
+      label: Scope Details - Deliverables And Dependencies
+      hint: List key deliverables, milestones, and anything the project depends on from other teams or vendors.
       type: text
       options: []
       required: false
     - id: 6
       name: business_impact
-      label: Business Impact
-      hint: null
+      label: Estimated Annual Business Impact
+      hint: Your best estimate of yearly financial impact in your local currency — enter a positive number for revenue gained or cost saved, negative for expected loss.
       type: number
       options: []
       required: false

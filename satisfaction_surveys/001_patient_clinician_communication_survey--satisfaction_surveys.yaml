@@ -4,41 +4,45 @@ inputSchema:
     title: Patient Clinician Communication Survey
     pages:
     - id: 1
-      name: patient_categorization
-      label: Patient Categorization
-      hint: null
+      name: respondent_role
+      label: I Am Responding As A
+      hint: Select the role that best describes you for this experience
       type: select_one
       options:
       - Patient
+      - Family Member or Caregiver
       - Clinician
       - Other
-      required: false
+      required: true
     - id: 2
       name: provider_type
-      label: Provider Type
-      hint: null
+      label: Type Of Clinician You Saw Or Are
+      hint: Choose the clinician type most relevant to this survey
       type: select_one
       options:
-      - General Practitioner
+      - Primary Care Provider
       - Specialist
-      - Other
-      required: false
+      - Nurse or Nurse Practitioner
+      - Mental Health Provider
+      - Other Clinical Staff
+      required: true
     - id: 3
       name: communication_channels
-      label: Communication Channels
-      hint: null
+      label: How Did You Communicate
+      hint: Select all channels used for this care episode
       type: select_multiple
       options:
-      - Face-to-face
-      - Telephone
-      - Email
-      - SMS
-      required: false
+      - In-Person Visit
+      - Phone Call
+      - Patient Portal or Email
+      - Text Message
+      - Video Visit
+      required: true
     - id: 4
       name: frequency
-      label: Frequency
-      hint: null
-      type: select_multiple
+      label: How Often Do You Communicate With This Clinician
+      hint: Estimate how often you have contact outside scheduled visits
+      type: select_one
       options:
       - Rarely
       - Sometimes
@@ -47,91 +51,59 @@ inputSchema:
       required: false
     - id: 5
       name: satisfaction
-      label: Satisfaction
-      hint: null
-      type: select_multiple
+      label: Overall Satisfaction With Communication
+      hint: Rate your overall experience communicating with this clinician
+      type: select_one
       options:
       - Very Dissatisfied
       - Dissatisfied
       - Neutral
       - Satisfied
       - Very Satisfied
-      required: false
+      required: true
     - id: 6
       name: improvement_areas
-      label: Improvement Areas
-      hint: null
+      label: What Could Be Improved
+      hint: Select all areas where communication could be better
       type: select_multiple
       options:
-      - Understanding
-      - Responsiveness
-      - Communication
+      - Listening and Understanding
+      - Responsiveness to Questions
+      - Clarity of Explanations
+      - Respect and Empathy
+      - Wait Time for Replies
       - Other
       required: false
     - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: text
+      name: visit_date
+      label: Date Of Most Recent Visit Or Contact
+      hint: Enter the approximate date of the interaction you are rating
+      type: date
       options: []
       required: false
     - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: would_recommend
+      label: Would You Recommend This Clinician To Others
+      hint: Based on communication alone
       type: select_one
       options:
-      - chatjimmy
-      - Other
+      - 'Yes'
+      - 'No'
+      - Not Sure
       required: false
     - id: 9
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: form_ids
-      label: Form Ids
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: category
-      label: Category
-      hint: null
+      name: follow_up_consent
+      label: May We Contact You To Follow Up On Your Responses
+      hint: Choose Yes if you are willing to be contacted about your feedback
       type: select_one
       options:
-      - Satisfaction Surveys
-      - Feedback Forms
+      - 'Yes'
+      - 'No'
       required: false
-    - id: 12
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: output_file
-      label: Output File
-      hint: null
+    - id: 10
+      name: comments
+      label: Additional Comments
+      hint: Share any details that would help us understand your experience
       type: text
       options: []
       required: false

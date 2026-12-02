@@ -1,40 +1,39 @@
-# home_health_assessment_form - Help Guide
+# Home Health Assessment Form
+
 ## Purpose
 
-The "home_health_assessment_form" is a comprehensive assessment form designed to collect patient medical history, healthcare provider information, and other relevant details. This form is used to gather information about the patient's medical condition, healthcare provider's credentials, and other essential data for medical evaluation and treatment.
+This form collects the information a home health agency needs to assess a new patient before care begins. A clinician, intake coordinator, or office staff member completes it with the patient, capturing their medical history, current medications, allergies, and primary care provider details. The information gathered supports the initial assessment, care planning, and coordination with the patient's existing providers.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
+1. Enter the **Patient Name**, **Date of Birth**, **Patient Address**, and the best **Patient Phone** number. Add **Patient Email** only if the patient is comfortable with electronic messages.
+2. Summarize the patient's **Medical History** and list any **Current Medical Conditions**.
+3. List the patient's **Current Medications** with dosages, and describe any **Medication Side Effects** they are experiencing.
+4. Record all **Allergies**, including reactions to medications, foods, or latex.
+5. Enter the **Primary Care Provider Name**, **Provider Title**, **Provider Phone**, and **Medical Specialty**.
+6. Enter the **Medical Facility Name** and **Medical Facility Address** for the patient's practice.
+7. Use **Assessment Notes** for anything else that affects the patient's care.
 
-1. Ensure you have access to the required information for each field.
-2. Review each field carefully and provide accurate and complete information.
-3. Enter your information in the corresponding fields, and make sure to fill out all required fields.
+### Field-by-Field Explanation
 
-## Field-by-Field Explanation
+* **Patient Name** (required): The patient's full legal name.
+* **Date of Birth** (required): The patient's date of birth.
+* **Patient Address** (required): Where the patient lives and where care will be provided.
+* **Patient Phone** (required): The best number to reach the patient.
+* **Patient Email** (optional): An email address for the patient, if they consent.
+* **Medical History** (required): A summary of the patient's past medical history.
+* **Current Medical Conditions** (optional): Conditions the patient is currently managing.
+* **Current Medications** (optional): Medications the patient is taking, with doses.
+* **Medication Side Effects** (optional): Side effects the patient is experiencing.
+* **Allergies** (required): All allergies and sensitivities.
+* **Primary Care Provider Name** (required): The patient's main healthcare provider.
+* **Provider Title** (optional): The provider's credentials, such as MD or NP.
+* **Provider Phone** (required): A phone number for the provider.
+* **Medical Specialty** (required): The specialty of the provider coordinating care.
+* **Medical Facility Name** (required): The practice or facility providing care.
+* **Medical Facility Address** (required): The practice's address.
+* **Assessment Notes** (optional): Additional notes affecting the patient's care.
 
-* **Patient Name**: Enter the patient's full name. This field is required.
-* **Medical History**: Provide a brief summary of the patient's medical history. This field is required.
-* **Medication**: If the patient is taking any medication, enter the name and dosage of the medication. This field is not required but may be beneficial for medical evaluation.
-* **Allergies**: List any allergies or sensitivities the patient has. This field is required.
-* **Medical Notes**: Enter any additional notes or comments about the patient's medical condition. This field is not required but may be useful for further evaluation.
-* **Medication Side Effects**: If the patient is experiencing any side effects from medication, enter a description of the effects. This field is not required.
-* **Medical Conditions**: List any medical conditions the patient has. This field is not required.
-* **Patient Address**: Enter the patient's address. This field is required for billing and contact purposes.
-* **Healthcare Provider Name**: Enter the healthcare provider's name. This field is required.
-* **Healthcare Provider Title**: Enter the healthcare provider's title or position (e.g., MD, RN, etc.). This field is not required.
-* **Medical License**: Select the healthcare provider's license status. This field is not required.
-* **Healthcare Provider Phone**: Enter the healthcare provider's phone number. This field is required.
-* **Medical Facility Name**: Enter the medical facility's name. This field is required for billing and contact purposes.
-* **Medical Facility Address**: Enter the medical facility's address. This field is required for billing and contact purposes.
-* **Medical Specialty**: Select the healthcare provider's medical specialty. This field is required.
-* **Medical Certification**: Select the healthcare provider's certification type. This field is required.
-* **Healthcare Provider License**: Select the healthcare provider's license status. This field is required.
-* **Patient Relationship**: Select the relationship between the healthcare provider and the patient (e.g., Mother, Father, Brother, etc.). This field is required.
-* **Medical Note**: Enter any additional notes or comments about the patient's medical condition. This field is required.
-* **Medical Certification**: Select the certification type for the healthcare provider. This field is required.
-* **Medical License Number**: Enter the healthcare provider's medical license number. This field is required.
-* **Patient Phone**: Enter the patient's phone number. This field is not required.
-* **Patient Email**: Enter the patient's email address. This field is not required.
-* **Patient DOB**: Enter the patient's date of birth. This field is required.
-* **Medical Provider DOB**: Enter the healthcare provider's date of birth. This field is not required.
+## Before publishing
+
+This form collects protected health information, so confirm that your form provider and data storage meet the privacy and security requirements that apply to your agency, such as HIPAA where applicable. This template is not itself a compliance guarantee — review your business associate agreements, data retention, and secure transmission practices before collecting patient data. Provide clear notice to patients about how their information will be used. This form supports, but does not replace, a clinician's professional assessment and any required evaluation under your agency's policies.

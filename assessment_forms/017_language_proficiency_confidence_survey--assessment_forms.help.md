@@ -1,24 +1,29 @@
 # Language Proficiency Confidence Survey - Help Guide
-## Purpose
-This form aims to gauge your self-assessment of your language proficiency levels, skills, and areas that need improvement.
-## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Read each question carefully and answer accordingly.
-2. Select your responses using the provided options.
-3. Ensure all required questions are completed before submitting the form.
-4. Be honest and accurate in your assessments.
+## Purpose
+
+This survey captures how confident you feel using a language across listening, speaking, reading, and writing. It is completed by language learners for self-reflection or by teachers to identify where learners need more practice and support. The form measures perceived confidence, not tested proficiency, and helps plan next steps for learning.
+
+## How To Complete This Form
+
+1. Read the introductory note and enter the language you want to evaluate.
+2. Rate your overall confidence and your confidence in each skill (speaking, listening, reading, writing) on a five-point scale from Not at all confident to Very confident.
+3. Choose the skill you feel strongest in, select skills you want to improve, mark situations that feel difficult, and describe what help would be most useful. Then submit.
 
 ## Field-by-Field Explanation
-* **Introduction** (`intro`, `text`, optional): A brief introduction that explains the purpose and importance of this assessment.
-* **What are your language abilities?** (`lang_abilities`, `text`, optional): Describe your overall language abilities, including reading, writing, speaking, and listening skills.
-* **How well do you feel about your language skills?** (`lang_skills_report`, `text`, optional): Evaluate your current language skills in a specific area, such as grammar, vocabulary, or pronunciation.
-* **What do you feel confident about your language level?** (`confidence_levels`, `text`, optional): Specify the aspects of language proficiency where you feel confident, such as reading comprehension or writing skills.
-* **Which skills do you feel confident in?** (`lang_skills_assessment`, `select_multiple`, required): Select the areas where you feel confident in your language skills, using the provided options.
-* **Which skills do you feel need improvement?** (`lang_skills_improvement`, `select_multiple`, required): Identify the areas where you feel you need improvement in language skills.
-* **What skills do you feel are difficult for you?** (`lang_skills_difficult`, `select_multiple`, optional): Specify the areas of language skills that you find challenging.
-* **What areas do you feel need improvement?** (`lang_skills_improvement_areas`, `select_multiple`, optional): Describe the specific areas of language skills that you feel need improvement.
-## Tips
-* Answer honestly and accurately, as this assessment will help identify areas of improvement.
-* Ensure you select all required questions before submitting the form.
-* Review your responses before submitting to ensure accuracy.
+
+* **About This Survey** (note): Explains that this is a self-perception survey, not a formal language test.
+* **Which language are you evaluating?** (text, required): The language you are reflecting on, such as English, French, or Japanese.
+* **Overall confidence in this language** (select one, required): Your general confidence using the language day to day.
+* **Confidence speaking** (select one, required): Confidence when speaking.
+* **Confidence listening and understanding** (select one, required): Confidence understanding spoken language.
+* **Confidence reading** (select one, required): Confidence reading texts.
+* **Confidence writing** (select one, required): Confidence writing messages, essays, or reports.
+* **Which skill do you feel most confident in?** (select one, optional): The single area where you feel strongest.
+* **Which skills would you most like to improve?** (select multiple, optional): Skills you want to prioritize.
+* **Which situations feel most difficult?** (select multiple, optional): Real-world contexts that feel challenging.
+* **What kind of support would help you most?** (text, optional): Resources or teaching approaches that would help.
+
+## Before publishing
+
+Confidence ratings are subjective and do not equal tested proficiency, CEFR level, or exam readiness — do not use summed scores to certify ability, place learners in levels, or make high-stakes decisions without a separate validated assessment. Explain to respondents who will see their answers, how long data is kept, and whether aggregated results will be shared. If used with students under 18, follow your institution's consent and data-privacy rules. Tailor the language and skill options to the course or context where the survey will be given, and make clear that participation is voluntary.

@@ -1,67 +1,70 @@
 inputSchema:
   type: object
   properties:
-    title: short_story_contest_voting
+    title: Short Story Contest Voting Ballot
     pages:
     - id: 1
-      name: vote_for_story
-      label: Vote For Story
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: rating
-      label: Vote Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: feedback
-      label: Feedback
-      hint: null
+      name: voter_name
+      label: Your Name
+      hint: Name used to verify your ballot against the eligible voter list.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 2
       name: email_address
       label: Email Address
-      hint: null
+      hint: Used to confirm one ballot per reader and to send contest results if requested.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: vote_for_story
+      label: Story Entry Number
+      hint: The two-digit entry number shown beside the story on the official reading list.
+      type: number
+      options: []
+      required: true
+    - id: 4
+      name: story_title_voted
+      label: Story Title
+      hint: Title of the story you are voting for, so organizers can double-check the entry number.
+      type: text
       options: []
       required: false
     - id: 5
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: rating
+      label: Overall Rating
+      hint: Your overall impression of the story on a five-point scale.
+      type: select_one
+      options:
+      - 5 - Outstanding
+      - 4 - Very Good
+      - 3 - Good
+      - 2 - Fair
+      - 1 - Poor
+      required: true
+    - id: 6
+      name: feedback
+      label: Feedback For The Author
+      hint: Optional short comment about what worked in the story; judges may share these anonymously.
       type: text
       options: []
       required: false
-    - id: 6
-      name: reader_comments
-      label: Reader Comments
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 7
-      name: reader_voted
-      label: Has Reader Voted
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 8
-      name: submit_vote
-      label: Submit Vote
-      hint: null
+      name: updates_opt_in
+      label: Results And Updates Opt-In
+      hint: Choose whether you want winners and future contest announcements by email.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
       required: false
+    - id: 8
+      name: ballot_acknowledgment
+      label: Ballot Confirmation
+      hint: Confirm you read the full story and that this is your only ballot this round.
+      type: select_one
+      options:
+      - 'Yes, I confirm'
+      - 'No'
+      required: true

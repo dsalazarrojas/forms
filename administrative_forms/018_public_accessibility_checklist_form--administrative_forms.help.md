@@ -1,61 +1,32 @@
-# public_accessibility_checklist_form - Help Guide
+# Public Accessibility Checklist Form — Help Guide
+
 ## Purpose
-This form is designed to assess an individual's knowledge and compliance with public accessibility standards within an organization. It is used for internal purposes, such as training and compliance tracking.
+
+This form helps staff or volunteers assess how accessible a public venue, building, or event space is for visitors with disabilities. It is used by the person conducting a walk-through review to document whether entrances, pathways, restrooms, parking, and signage meet practical accessibility needs, and to record barriers and recommended improvements.
 
 ## How To Complete This Form
-To complete this form, please follow the instructions below:
 
-1. Fill in your personal details, including your first name, last name, organization, contact phone number, and email address.
-2. Provide your date of birth.
-3. Enter your address.
-4. Specify the accessibility standards you are familiar with.
-5. Indicate your contact email and the accessibility standards you require.
-6. Describe the access requirements for your role or position.
-7. List the access policies that apply to your work.
-8. Indicate your level of adherence to accessibility standards.
-9. Provide proof of access policies documents.
-10. Specify the frequency of accessibility standards training.
-11. Enter the date of your last accessibility standards training.
-12. List the people who attended accessibility standards training with you.
-13. Specify who reviewed accessibility standards with you.
-14. Indicate whether accessibility standards have been reviewed by you.
-15. Specify the frequency of accessibility standards reviews.
-16. Enter the document that outlines accessibility standards.
-17. List the people who reviewed accessibility standards with you.
-18. Indicate the date of the last accessibility standards review.
+1. Enter your name, the organization or venue being assessed, the assessment date, and the specific location or area reviewed.
+2. Work through the checklist items — entrances, pathways, restrooms, parking, signage, and staff assistance — marking each as Yes, No, Partially, or Not Applicable.
+3. Describe any barriers you found and suggest practical actions to address them.
+4. Provide a contact email for follow-up, review your answers, and submit.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, text, required): Enter your first name.
-* **Last Name** (`last_name`, text, required): Enter your last name.
-* **Organization** (`organization`, text, required): Enter the name of your organization.
-* **Contact Phone** (`contact_phone`, text, required): Enter your contact phone number.
-* **Email** (`email`, email, required): Enter your email address.
-* **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth in the format MM/DD/YYYY.
-* **Address** (`address`, text, required): Enter your address.
-* **Accessibility Standards** (`accessibility_standards`, text, required): Specify the accessibility standards you are familiar with.
-* **Contact Email** (`contact_email`, email, required): Enter your contact email address.
-* **Access Requirements** (`access_requirements`, text, required): Describe the access requirements for your role or position.
-* **Access Policies** (`access_policies`, text, required): List the access policies that apply to your work.
-* **Accessibility Standards Adherence** (`accessibility_standards_adherence`, number, required): Indicate your level of adherence to accessibility standards (e.g., 1-5).
-* **Access Policies Document Proofs** (`access_policies_document_proofs`, text, required): Provide proof of access policies documents.
-* **Accessibility Standards Training** (`accessibility_standards_training`, text, required): Specify the frequency of accessibility standards training (e.g., Daily, Weekly, Monthly).
-* **Public Accessibility Checklist Form Submitted** (`public_accessibility_checklist_form_submitted`, select one, required): Mark whether you have submitted the form or not.
-* **Accessibility Standards Training Frequency** (`accessibility_standards_training_frequency`, select multiple, required): Specify the frequency of accessibility standards training (e.g., Daily, Weekly, Monthly, Quarterly, Yearly).
-* **Accessibility Standards Compliance** (`accessibility_standards_compliance`, date, required): Enter the date of your last accessibility standards compliance.
-* **Accessibility Standards Training Location** (`accessibility_standards_training_location`, text, required): Enter the location where you received accessibility standards training.
-* **Accessibility Standards Review Frequency** (`accessibility_standards_review_frequency`, select multiple, required): Specify the frequency of accessibility standards reviews (e.g., Daily, Weekly, Monthly, Quarterly, Yearly).
-* **Accessibility Standards Document** (`accessibility_standards_document`, text, required): Enter the document that outlines accessibility standards.
-* **Accessibility Standards Reviewers** (`accessibility_standards_reviewers`, select multiple, required): List the people who reviewed accessibility standards with you.
-* **Accessibility Standards Review Date** (`accessibility_standards_review_date`, date, required): Enter the date of the last accessibility standards review.
-* **Accessibility Standards Training Attendees** (`accessibility_standards_training_attendees`, select multiple, required): List the people who attended accessibility standards training with you.
-* **Accessibility Standards Reviewed By** (`accessibility_standards_reviewed_by`, select one, required): Specify who reviewed accessibility standards with you.
-* **Accessibility Standards Reviewed** (`accessibility_standards_reviewed`, select one, required): Indicate whether accessibility standards have been reviewed by you.
+- **Assessor Full Name** (Text, Required): Who performed the accessibility walk-through.
+- **Organization or Venue** (Text, Required): Facility, site, or event space under review.
+- **Assessment Date** (Date, Required): When the checklist was completed on site.
+- **Location Details** (Text, Optional): Specific building, floor, or zone, e.g., "Ground floor — main entrance and Lobby A."
+- **Accessible Entrances** (Select One, Optional): Whether primary entrances are step-free and operable without assistance.
+- **Interior Pathways and Corridors** (Select One, Optional): Whether routes are wide enough and free of obstacles for wheelchairs and other mobility devices.
+- **Accessible Restrooms** (Select One, Optional): Whether accessible stalls, clear signage, and reach ranges are provided.
+- **Accessible Parking** (Select One, Optional): Whether designated spaces are available, correctly marked, and located near accessible entrances.
+- **Signage and Wayfinding** (Select One, Optional): Whether signs are visible, legible, and placed where visitors need them.
+- **Staff Assistance Available** (Select One, Optional): Whether staff are present and prepared to assist visitors who request help.
+- **Barriers or Issues Found** (Text, Optional): Concrete obstacles observed. Write "None" if the space met expectations for the items checked.
+- **Recommended Actions** (Text, Optional): Practical steps to address the barriers noted, with priority if possible.
+- **Contact Email** (Email, Optional): For the accessibility coordinator or manager to follow up.
 
-## Tips
+## Before Publishing
 
-* Make sure to fill out all required fields.
-* Be honest and accurate when answering the questions.
-* If you are unsure about any question, please consult with your supervisor or training officer.
-* This form is intended for internal use within the organization, so please do not share it outside the organization.
-* If you have any questions or concerns about the form, please contact your HR department.
+Adapt the checklist items to the venue you are actually assessing — remove categories that do not apply (e.g., parking for a fully virtual event) and add venue-specific ones like elevators, ramps, hearing loops, or website accessibility if relevant. This checklist is a practical internal review tool; it does not certify compliance with the ADA, WCAG, Section 508, or any other accessibility statute or standard, and results should not be presented as a legal determination. Define who is qualified to assess, how findings are prioritized and tracked, and how long records are kept. Ensure you do not collect sensitive personal data (such as health details or dates of birth) through this checklist — it is about the venue, not the assessor's personal characteristics.

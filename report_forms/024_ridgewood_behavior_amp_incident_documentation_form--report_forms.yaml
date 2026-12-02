@@ -1,91 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: ridgewood_behavior_amp_incident_documentation_form
+    title: Ridgewood Behavior Incident Documentation Form
     pages:
     - id: 1
-      name: incident_location
-      label: Incident Location
-      hint: null
-      type: text
+      name: incident_date
+      label: Incident Date
+      hint: Date the incident occurred.
+      type: date
       options: []
       required: true
     - id: 2
       name: incident_time
       label: Incident Time
-      hint: null
-      type: date
+      hint: Time the incident occurred.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 3
-      name: reporter
-      label: Reporter
-      hint: null
+      name: incident_location
+      label: Incident Location
+      hint: Where the incident took place, such as a classroom, cafeteria, or playground.
       type: text
       options: []
       required: true
     - id: 4
-      name: description
-      label: Description
-      hint: null
+      name: student_name
+      label: Student Involved
+      hint: Full name of the student involved in the incident.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: behavior
-      label: Behavior
-      hint: null
+      name: reporter
+      label: Reported By
+      hint: Your name and role at Ridgewood.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: actions_taken
-      label: Actions Taken
-      hint: null
+      name: description
+      label: Incident Description
+      hint: Describe what happened in chronological order, using objective language.
       type: text
       options: []
       required: true
     - id: 7
-      name: parent_communication
-      label: Parent Communication
-      hint: null
+      name: behavior
+      label: Behavior Exhibited
+      hint: Describe the specific behavior or behaviors that prompted this report.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: actions_taken
+      label: Actions Taken
+      hint: What staff did in response, including any immediate safety measures.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: parent_notified
+      label: Parent or Guardian Notified
+      hint: Was a parent or guardian informed about the incident?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not yet
+      - Not applicable
+      required: true
+    - id: 10
+      name: parent_signature
+      label: Parent Signature
+      hint: If a parent or guardian is present, type their name to confirm they were informed. Leave blank if they are not present.
       type: text
       options: []
       required: false
-    - id: 8
-      name: parent_signature
-      label: Parent Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: coordinator_signature
-      label: Coordinator Signature
-      hint: null
+    - id: 11
+      name: coordinator_review
+      label: Coordinator Review
+      hint: Has the program coordinator reviewed and approved this incident documentation?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 10
-      name: incident_date
-      label: Incident Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: incident_time
-      label: Incident Time
-      hint: null
-      type: time
-      options: []
-      required: false
     - id: 12
-      name: location
-      label: Location
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Any additional context or follow-up actions needed.
       type: text
       options: []
       required: false

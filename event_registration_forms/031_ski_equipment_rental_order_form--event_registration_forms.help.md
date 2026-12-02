@@ -1,38 +1,36 @@
-# ski_equipment_rental_order_form - Help Guide
+# Ski Equipment Rental Order Form - Help Guide
+
 ## Purpose
-This form is designed to be a simple order form for ski equipment rental. The form allows customers to provide information about their rental needs, such as the duration of the rental, the equipment they wish to rent, and their contact information.
+This form lets guests reserve ski or snowboard equipment before they arrive, so gear is tuned, sized, and waiting instead of queued for on the morning of a ski day. Customers enter their contact details, the equipment they need, their height and skill level for sizing, and their rental dates; the shop confirms the reservation with a quoted total. Nothing is charged through this form - payment happens at pickup.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. On "Ski Equipment Rental Form" page, fill in the required fields:
-   - **Customer Name** (Customer Name): Enter your name as it appears on your identification.
-   - **Customer Email** (Customer Email): Enter your email address for communication purposes.
-   - **Rental Duration** (Rental Duration): Select the duration of your rental.
-   - **Total Price** (Total Price): Enter the total price for your rental.
-   - **Payment Method** (Payment Method): Select your preferred payment method.
-   - **Rental Items** (Rental Items): Select the equipment you wish to rent.
-
-2. On "Ski Shops" page, select the ski shop(s) you wish to rent from:
-   - **Ski Shops** (Ski Shops): Select one or multiple ski shops from the list.
-
-3. If you need to provide any additional comments, please use the field "Additional Comments" (Rental Comments):
-   - **Rental Comments** (Rental Comments): Enter any additional comments or information about your rental request.
+1. Enter your name, email, and mobile phone - our fitter may call if your sizes look unusual.
+2. Select every item you want to reserve: skis with poles, snowboard, boots, helmet, or the jacket-and-pants package.
+3. Tell us your skiing or riding level and your height; add your weight too if you are renting skis, because binding release settings are set from it.
+4. Choose your rental start and end dates.
+5. Pick a pickup location (Main Street shop, base lodge counter, or delivery to local lodging) and roughly when you would like to collect.
+6. Decide whether to add the damage waiver and how you will pay at pickup, then add any notes such as boot sizes or kids' gear.
 
 ## Field-by-Field Explanation
+* **Rental Reservation**: An organizer note explaining pre-tuning and pay-at-pickup; nothing to fill in.
+* **Full Name**: The reservation name, matching your ID at pickup.
+* **Email Address**: Confirmation, total quote, and pickup instructions are sent here.
+* **Mobile Phone**: For fitter questions about sizes.
+* **Equipment Needed**: Skis with poles, snowboard, boots, helmet, clothing package - select all you need.
+* **Skiing or Riding Level**: Never skied, beginner, intermediate, or advanced; drives ski length and boot flex.
+* **Height**: Sizes skis, boards, and clothing.
+* **Weight**: Sets ski binding release settings; our technician confirms it at pickup. Optional if only reserving clothing.
+* **Rental Start Date / Rental End Date**: First day on snow through last day; returns due by 6 pm unless arranged.
+* **Pickup Location**: Main Street shop, base lodge counter, or evening delivery to local lodging.
+* **Preferred Pickup Time**: Early morning, midday, or late afternoon the day before; allow 20 minutes for fitting.
+* **Damage Waiver**: Optional; covers accidental damage but not loss or theft.
+* **How Would You Like to Pay?**: Card, cash, or resort account charge - settled at pickup, never through this form.
+* **Notes or Special Requests**: Boot sizes, kids' gear, multi-person bookings, anything else.
 
-* **Ski Equipment Rental Form** (Ski Equipment Rental Form, text, required): This is the main page of the form where customers can input their information.
-* **Ski Shops** (Ski Shops, select multiple, required): Select one or multiple ski shops from the list.
-* **Rental Duration** (Rental Duration, select one, required): Select the duration of your rental. Please note that this field is required.
-* **Start Date** (Start Date, date, required): Enter the date from which you wish to rent the equipment.
-* **End Date** (End Date, date, required): Enter the date until which you wish to rent the equipment.
-* **Start Time** (Start Time, time, required): Enter the time from which you wish to rent the equipment.
-* **End Time** (End Time, time, required): Enter the time until which you wish to rent the equipment.
-* **Customer Name** (Customer Name, text, required): Enter your name as it appears on your identification.
-* **Customer Email** (Customer Email, email, required): Enter your email address for communication purposes.
-* **Customer Phone** (Customer Phone, text, required): Enter your phone number for contact purposes.
-* **Rental Items** (Rental Items, select multiple, required): Select the equipment you wish to rent.
-* **Total Price** (Total Price, number, required): Enter the total price for your rental.
-* **Payment Method** (Payment Method, select one, required): Select your preferred payment method.
-* **Payment Details** (Payment Details, text, required): Enter any additional payment details.
-* **Additional Comments** (Additional Comments, text, optional): Enter any additional comments or information about your rental request.
+## Before Publishing
+- Confirm current season rates before launch and have whoever sends the confirmation quote use the same price list; this form deliberately does not show prices so it cannot go stale silently.
+- Link or print the full damage-waiver terms at the counter and in the confirmation email - "full terms at the counter" must actually exist.
+- Never collect card numbers through this form's comment fields; payment stays at pickup by design.
+- Binding setup is done by your certified technician at pickup using the height and weight supplied; the form data is a starting point, not a completed service - keep that framing on the confirmation page.
+- Check helmet and clothing-package stock against expected peak-week demand; hide any option line you cannot reliably supply.
+- Verify delivery coverage addresses before enabling the lodging-delivery option, and state the booking cutoff for next-evening delivery.

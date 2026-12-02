@@ -1,66 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: cricket_knowledge_quiz
+    title: Cricket Knowledge Quiz
     pages:
     - id: 1
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: participant_name
+      label: Full Name
+      hint: Enter your full name so your quiz result can be credited to you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: quiz_questions
-      label: Quiz Questions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: participant_score
-      label: Participant Score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: participant_score_hint
-      label: What is the current season of the 2021-2022 ICL?
-      hint: null
-      type: select_one
-      options:
-      - 2021-2022
-      - 2020-2021
-      - 2019-2020
-      required: false
-    - id: 5
-      name: participant_score_hint
-      label: Score
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: participant_email
       label: Email
-      hint: null
+      hint: Optional - provide an email address if you would like to receive your score by email.
       type: email
       options: []
       required: false
+    - id: 3
+      name: q_team_size
+      label: How many players are on a cricket team?
+      hint: Select the number of players each team fields on the pitch.
+      type: select_one
+      options:
+      - 11 players
+      - 10 players
+      - 12 players
+      required: true
+    - id: 4
+      name: q_century
+      label: What is a century in cricket?
+      hint: Choose the definition that matches how the term is used in cricket.
+      type: select_one
+      options:
+      - A batter scoring 100 runs in a single innings
+      - A bowler taking 100 wickets in a single match
+      - A team fielding 100 overs in a day
+      required: true
+    - id: 5
+      name: q_t20_overs
+      label: How many overs are in a standard Twenty20 (T20) innings?
+      hint: Count the overs allowed for each batting side in a T20 match.
+      type: select_one
+      options:
+      - 20 overs
+      - 50 overs
+      - 15 overs
+      required: true
+    - id: 6
+      name: q_lbw
+      label: What does LBW stand for?
+      hint: Select the correct full term for this dismissal rule.
+      type: select_one
+      options:
+      - Leg Before Wicket
+      - Long Ball Wide
+      - Left Batting Wicket
+      required: true
     - id: 7
-      name: participant_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_not_format
+      label: Which of these is not a recognized cricket format?
+      hint: Pick the option that is not a format of the game.
+      type: select_one
+      options:
+      - Test
+      - Powerplay
+      - Twenty20 (T20)
+      required: true
     - id: 8
+      name: participant_score
+      label: Your Score
+      hint: Enter the number of questions you answered correctly, from 0 to 5.
+      type: number
+      options: []
+      required: true
+    - id: 9
       name: participant_note
-      label: Note
-      hint: null
+      label: Additional Notes
+      hint: Optional - add any comments about the quiz or your answers.
       type: note
       options: []
       required: false

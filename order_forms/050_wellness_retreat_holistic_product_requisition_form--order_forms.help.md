@@ -1,103 +1,40 @@
-# Wellness Retreat Holistic Product Requisition Form - Help Guide
+# Wellness Retreat Holistic Product Requisition Form — Help Guide
 ## Purpose
-The Wellness Retreat Holistic Product Requisition Form is designed for customers to place orders for holistic wellness products. This form gathers essential information about the customer and their order, ensuring timely and accurate delivery.
+This form lets guests and customers order holistic wellness products from the retreat shop, such as herbal teas, essential oils, supplements, and bath and body care. The retreat's fulfillment team uses it to gather the customer's details, the products wanted, and delivery or pickup preferences so orders are prepared and shipped on time. It collects the customer's name and contact information, product categories and description, quantity, delivery method, and any special instructions.
 
 ## How To Complete This Form
+
 To complete this form, follow these steps:
 
-1.  Fill in your **Customer Name** in the "Customer Name" field.
-2.  Enter your **Email** address in the "Customer Email" field.
-3.  Select the type(s) of **Products** you're ordering in the "Product Type" field.
-4.  Provide a brief **Product Description** in the "Product Description" field (optional).
-5.  Enter the **Quantity** of the product you're ordering.
-6.  Select a **Date of Receipt** for your order.
-7.  Choose a **Delivery Date** for your order.
-8.  Choose a **Delivery Time** for your order.
-9.  Enter your **Delivery Address** where you'd like the product delivered.
-10.  Enter your **Contact Number** for communication.
-11.  Add any **Note** about your order (optional).
-12.  Enter the email address to which you'd like us to **Send a confirmation email**.
-13.  Select whether someone has been **Assigned to** handle your order.
-14.  Select a **Date** when the order was **Assigned** (if applicable).
-15.  Choose a **Time** when the order was **Assigned** (if applicable).
-16.  Enter the name of the person who **Submitted** your order (if applicable).
-17.  Select a **Date** when the order was **Submitted** (if applicable).
-18.  Choose a **Time** when the order was **Submitted** (if applicable).
-19.  Select whether the order was **Submitted** by someone (if applicable).
-20.  Select whether the order was **Submited** at this time (if applicable).
-21.  Select whether the order was **Submitted At** this time (if applicable).
+1. Enter your **full name**, **email address**, and **phone number** so we can confirm the order.
+2. Select every **product category** that applies, then describe the **specific products** you want, including size or variant.
+3. Enter the **quantity** you are ordering and, if relevant, the **order purpose** such as personal use or a gift.
+4. Choose **delivery or pickup**. If you choose home delivery, provide your **delivery address**.
+5. Set a **preferred delivery date** and **time** if you need your order at a particular moment.
+6. Add any **special instructions**, then confirm your order details before submitting.
 
 ## Field-by-Field Explanation
 
-*   **Customer Name (customer_name)**: Enter your name to identify you as the customer.
-    *   **Type:** text
-    *   **Required:** yes
-*   **Customer Email (customer_email)**: Enter your email address so we can communicate with you.
-    *   **Type:** email
-    *   **Required:** yes
-*   **Product Type (product_type)**: Select the type(s) of product you're ordering.
-    *   **Type:** select_multiple
-    *   **Required:** yes
-*   **Product Description (product_description)**: Add a brief description of the product you're ordering (optional).
-    *   **Type:** text
-    *   **Required:** no
-*   **Quantity (quantity)**: Enter the quantity of the product you're ordering.
-    *   **Type:** number
-    *   **Required:** yes
-*   **Date of Receipt (date_of_receipt)**: Enter the date when you'd like to receive the product.
-    *   **Type:** date
-    *   **Required:** yes
-*   **Delivery Date (delivery_date)**: Choose a date for delivery of the product.
-    *   **Type:** date
-    *   **Required:** yes
-*   **Delivery Time (delivery_time)**: Select a time for delivery of the product.
-    *   **Type:** time
-    *   **Required:** yes
-*   **Delivery Address (delivery_address)**: Enter the address where you'd like the product delivered.
-    *   **Type:** text
-    *   **Required:** yes
-*   **Contact Number (contact_number)**: Enter your contact number for communication.
-    *   **Type:** text
-    *   **Required:** yes
-*   **Note (note)**: Add any notes about your order (optional).
-    *   **Type:** text
-    *   **Required:** no
-*   **Email Sent to (email_sent_to)**: Enter the email address to which you'd like us to send a confirmation email.
-    *   **Type:** email
-    *   **Required:** yes
-*   **Assigned to (assigned_to)**: Select whether someone has been assigned to handle your order.
-    *   **Type:** select_one
-    *   **Required:** no
-*   **Assigned Date (assigned_date)**: Select a date when the order was assigned (if applicable).
-    *   **Type:** date
-    *   **Required:** no
-*   **Assigned Time (assigned_time)**: Select a time when the order was assigned (if applicable).
-    *   **Type:** time
-    *   **Required:** no
-*   **Submitted By (submitted_by)**: Enter the name of the person who submitted your order (if applicable).
-    *   **Type:** text
-    *   **Required:** no
-*   **Submitted Date (submitted_date)**: Select a date when the order was submitted (if applicable).
-    *   **Type:** date
-    *   **Required:** no
-*   **Submitted Time (submitted_time)**: Select a time when the order was submitted (if applicable).
-    *   **Type:** time
-    *   **Required:** no
-*   **Submitted By (submitted_by)**: Select whether the order was submitted by someone (if applicable).
-    *   **Type:** select_one
-    *   **Required:** no
-*   **Submitted At (submitted_at)**: Select whether the order was submitted at this time (if applicable).
-    *   **Type:** select_one
-    *   **Required:** no
-*   **Submitted At Time (submitted_at_time)**: Select whether the order was submitted at this time (if applicable).
-    *   **Type:** select_one
-    *   **Required:** no
+* **Full name**: The name on the order.
+* **Email address**: Where the confirmation and delivery updates are sent.
+* **Phone number**: A contact number for delivery or pickup coordination.
+* **Product categories**: The types of products your order includes.
+* **Product details**: The specific items, sizes, or variants you want.
+* **Quantity**: Total number of items ordered.
+* **Order purpose**: Whether the order is personal use, a gift, or retreat stock.
+* **Delivery or pickup**: How you want to receive the order.
+* **Delivery address**: Street address for home delivery.
+* **Preferred delivery date**: When you want to receive or pick up the order.
+* **Preferred delivery time**: A preferred time slot, if relevant.
+* **Special instructions**: Notes on gift wrapping, allergies, or other handling.
+* **Order confirmation**: Your confirmation that the details are correct before submission.
 
 ## Tips
 
-*   Double-check that all required fields are filled out before submitting the form.
-*   Make sure to enter accurate information to avoid delays in order processing.
-*   If you're unsure about any field, refer back to this guide for clarification.
-*   If you have any questions or concerns, contact us directly.
+* List the exact product names so the fulfillment team does not have to guess.
+* Double-check your delivery address before submitting to avoid delays.
+* Mention allergies or sensitivities in the special instructions so the team can flag the order.
 
-This help guide aims to provide a clear and concise explanation of the form's purpose, how to complete it, and what each field means. By following these steps and understanding the fields' explanations, users should be able to fill out the form accurately and submit their orders successfully.
+## Before publishing
+
+Before you publish this form, review your product labels and confirm the shop does not imply that any product diagnoses, treats, or cures a medical condition — this form collects retail orders, and the surrounding copy should reflect that rather than making health claims. If supplements are sold, keep the form free of requests for medical or prescription details and direct anyone with health questions to a qualified professional. Confirm who receives the order submissions and how long contact data is kept, in line with your privacy practices. This form routes orders to your fulfillment team; it is not a health questionnaire and does not replace professional medical advice.

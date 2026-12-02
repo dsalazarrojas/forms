@@ -1,97 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: return_to_work_notification_form
+    title: Return to Work Notification
     pages:
     - id: 1
-      name: employee_returning
-      label: Employee Returning
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the employee returning to work.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: return_date
-      label: Return Date
-      hint: null
-      type: date
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID or staff number if assigned.
+      type: text
       options: []
       required: false
     - id: 3
-      name: manager_comments
-      label: Manager Comments
-      hint: null
+      name: department
+      label: Department or Team
+      hint: Enter the department or team you are returning to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: employee_comments
-      label: Employee Comments
-      hint: null
+      name: manager_name
+      label: Manager or Supervisor Name
+      hint: Enter the name of the manager who should receive this notification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: manager_signature
-      label: Manager Signature
-      hint: null
-      type: note
+      name: return_date
+      label: Planned Return Date
+      hint: Select the date you plan to return to work.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: employee_signature
-      label: Employee Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: return_reason
-      label: Return Reason
-      hint: null
-      type: select_multiple
+      name: return_type
+      label: Type of Return
+      hint: Choose the situation that best describes this return.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Return from leave
+      - Return from sick leave
+      - Return from remote work
+      - Return from travel or secondment
+      - Other
+      required: true
+    - id: 7
+      name: leave_dates
+      label: Leave Period
+      hint: Enter the start and end dates of the leave you are returning from, for example, Mar 3 to Mar 14 2026.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: leave_start_date
-      label: Leave Start Date
-      hint: null
-      type: date
+      name: work_arrangements
+      label: Work Arrangements on Return
+      hint: Describe any arrangements for your return, such as phased hours or modified duties. Leave blank if returning to normal duties.
+      type: text
       options: []
       required: false
     - id: 9
-      name: leave_end_date
-      label: Leave End Date
-      hint: null
-      type: date
-      options: []
+      name: supporting_docs
+      label: Supporting Documentation Available
+      hint: Indicate whether supporting documentation is available if required by your organization's policy.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
       required: false
     - id: 10
-      name: manager_approval
-      label: Manager Approval
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: return_date_confirmation
-      label: Return Date Confirmation
-      hint: null
-      type: date
+      name: employee_email
+      label: Contact Email
+      hint: Enter the email where confirmation about your return should be sent.
+      type: email
       options: []
-      required: false
-    - id: 12
-      name: form_submitted
-      label: Form Submitted
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      required: true
+    - id: 11
+      name: confirmation_note
+      label: Notification Acknowledgement
+      hint: Submitting this form notifies your manager of your planned return. Final scheduling is confirmed by your manager after review.
+      type: note
+      options: []
       required: false

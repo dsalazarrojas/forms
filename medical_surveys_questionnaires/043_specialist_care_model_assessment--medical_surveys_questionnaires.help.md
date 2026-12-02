@@ -1,39 +1,33 @@
 # Specialist Care Model Assessment - Help Guide
-## Purpose
 
-The Specialist Care Model Assessment is a form designed to collect feedback on the quality of specialist care in an organization. It helps to evaluate the current state of specialist care, identify areas for improvement, and make informed decisions for its development.
+## Purpose
+This form collects staff feedback on the quality and progress of the specialist care model used in an organization. It is filled out by clinicians and care team members and reviewed by care managers and leadership. The form gathers opinions on the current quality of specialist care, the progress made, the composition of the care team, overall satisfaction, and recommended next steps for improvement.
 
 ## How To Complete This Form
-
-1. Answer each question honestly and to the best of your ability.
-2. Select the options that best match your perception of the specialist care model.
-3. If you select "Other" in any of the questions, please provide details in the text field below.
-4. Fill in the dates and times in the format specified in the hint.
+Answer each question honestly, based on your own experience of specialist care in the organization. Where you select Other, use the follow-up text fields to describe the detail. Only fill in evaluation dates if your organization has already set them.
 
 ## Field-by-Field Explanation
 
-* **What do you think about the quality of specialist care in our organization?** (`staff_feedback`): Please share your thoughts on the overall quality of specialist care in our organization. Be honest and provide your feedback.
-* **How does this compare to where we are now?** (`implementation_progress`): Compare the current state of specialist care to where it was in the past. Select the option that best reflects your perception.
-* **What progress have we made so far?** (`progress_evaluation`): Select all the options that describe the progress made in specialist care. Be specific and provide examples if possible.
-* **How can we improve our specialist care model?** (`evaluation_efforts`): Choose the option that best describes how we can improve specialist care. If you select "Other," please provide details in the text field below.
-* **Other (please specify)** (`evaluation_efforts_other`): If you selected "Other" in the previous question, please provide details here.
-* **Date of last evaluation?** (`date_of_last_evaluation`): Enter the date of the last evaluation in the format specified.
-* **Next evaluation date?** (`next_evaluation_date`): Enter the next evaluation date in the format specified.
-* **Next evaluation time?** (`next_evaluation_time`): Enter the next evaluation time in the 24-hour format (e.g., 09:00, 13:30, etc.).
-* **Who is on our specialist care team?** (`specialist_care_team`): Select all the members of the specialist care team. Be specific and accurate.
-* **Other members of specialist care team?** (`specialist_care_team_others`): If there are other members not listed, please provide details in the text field below.
-* **Some details about the other members** (`specialist_care_team_others_details`): If you provided other members in the previous question, please provide some details about them.
-* **Specialist Care Model** (`specialist_care_model`): Enter the name of the specialist care model if not already provided.
-* **Some more details about the specialist care model** (`specialist_care_model_details`): If you have additional details about the specialist care model, please provide them here.
-* **Overall satisfaction with specialist care** (`overall_satisfaction`): Select the option that best reflects your overall satisfaction with specialist care.
-* **Next steps for improving specialist care** (`next_steps`): If you have any suggestions or ideas for improving specialist care, please enter them here.
-* **Specialist Care Model Impact** (`specialist_care_model_impact`): Choose the option that best describes the impact of the specialist care model.
-* **Some details about the specialist care model impact** (`specialist_care_model_impact_details`): If you selected "Other" in the previous question, please provide details about the impact of the specialist care model.
-* **Evaluation time** (`evaluation_time`): Enter the duration of the evaluation in the format specified.
-* **Evaluation frequency** (`evaluation_frequency`): Select the frequency of the evaluations.
-* **Last evaluation date** (`last_evaluation_date`): Enter the date of the last evaluation in the format specified.
-* **Next evaluation date** (`next_evaluation_date`): Enter the next evaluation date in the format specified.
-* **Last evaluation time** (`last_evaluation_time`): Enter the last evaluation time in the 24-hour format (e.g., 09:00, 13:30, etc.).
-* **Next evaluation time** (`next_evaluation_time`): Enter the next evaluation time in the 24-hour format (e.g., 09:00, 13:30, etc.).
-* **Overall satisfaction 2** (`overall_satisfaction_2`): Select the option that best reflects your overall satisfaction with specialist care.
-* **Some details about the specialist care model impact 2** (`specialist_care_model_impact_details_2`): If you selected "Other" in the previous question, please provide details about the impact of the specialist care model.
+* **What do you think about the quality of specialist care in our organization? (Page 1)**: Share your honest thoughts on the overall quality of specialist care.
+* **How does this compare to where we are now? (Page 1)**: Select the option that best reflects your perception of the current state of specialist care.
+* **What progress have we made so far? (Page 1)**: Select the options that best describe the progress made in specialist care. You can choose more than one.
+* **How can we improve our specialist care model? (Page 2)**: Choose the improvement that would help the most.
+* **Other (please specify) (Page 2)**: Describe any improvement not listed above.
+* **Who is on our specialist care team? (Page 2)**: Select all roles represented on the specialist care team. You can choose more than one.
+* **Please provide some details about the other members (Page 2)**: Describe the roles of any team members not listed above.
+* **Specialist Care Model (Page 3)**: Enter the name or description of the specialist care model in use.
+* **Overall satisfaction with specialist care (Page 3)**: Select the option that best reflects your overall satisfaction with specialist care.
+* **Specialist Care Model Impact (Page 3)**: Select the option that best describes the impact of the specialist care model.
+* **Some details about the specialist care model impact (Page 3)**: Describe the impact of the specialist care model in your own words.
+* **Next steps for improving specialist care (Page 4)**: List the next steps you would recommend for improving specialist care.
+* **Evaluation frequency (Page 4)**: Select how often specialist care should be evaluated.
+* **Last evaluation date (Page 4)**: Enter the date of the last specialist care evaluation.
+* **Next evaluation date (Page 4)**: Enter the planned date of the next specialist care evaluation.
+
+## Before publishing
+This form collects opinions from care staff, so responses should be kept confidential and reported in aggregate where possible. This is an internal feedback and quality-assessment tool; it does not evaluate individual clinicians or patients and should not be used as a clinical or diagnostic instrument. Before publishing, confirm how the results will be reviewed and who is responsible for acting on them, and follow your organization's processes for quality improvement and data protection.
+
+## Tips
+* Give specific examples in the feedback field so leadership can act on your comments.
+* Fill in the team and model details only if you know them.
+* Set realistic evaluation dates so the team can plan its review schedule.

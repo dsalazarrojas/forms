@@ -1,38 +1,36 @@
 # Young Engineers Cape Town South Enrolment Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect demographic information from young engineers interested in enrolling in a program in Cape Town, South Africa.
+
+This form enrols a child in the Young Engineers after-school STEM programme in Cape Town's southern suburbs, where children build motorised LEGO-style models while learning basic engineering and coding concepts. It is completed by a parent or guardian before the start of a term. It collects the guardian's contact details, the child's age and grade, preferred class day and time slot, any allergies or support needs, and photo consent. The instructors use these answers to place each child in the right kit level and to run classes safely.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have the necessary information and documentation required to fill out the form accurately.
-2. Complete each page of the form thoroughly and accurately.
-3. Review and verify the information before submitting.
+1. Fill in your name and contact details first — all communication about the term goes to you.
+2. Enter your child's name, age, grade, and school so we can group them with suitable classmates.
+3. Choose one class day and one time slot; we confirm the final schedule once numbers per session are known.
+4. Add any allergies or support needs under the medical notes field.
+5. Answer the photo consent question and check every answer before submitting.
 
 ## Field-by-Field Explanation
 
-* **Contact Details** (`Contact Details`, `text`, required: false): This is the first page of the form where you need to provide your contact information, including your name, email address, and phone number.
-* **Name** (`Name`, `text`, required: false): Please provide your full name as it appears on your official documents.
-* **Age** (`Age`, `number`, required: false): Enter your age to ensure you meet the eligibility criteria for the program.
-* **Email** (`Email`, `email`, required: false): Enter your valid email address where you can be reached for further communication.
-* **Phone** (`Phone`, `text`, required: false): Provide your phone number where you can be contacted for further communication.
-* **Education Background** (`Education Background`, `text`, required: false): Describe your academic background, including your highest level of education completed.
-* **Education Level** (`Education Level`, `select_one`, required: false): Choose the highest level of education you have completed, which can be High School Diploma, Bachelor's Degree, or Master's Degree.
-* **Work Experience** (`Work Experience`, `text`, required: false): Describe your work experience, including any relevant jobs or projects you have completed.
-* **Availability** (`Availability`, `date`, required: false): Enter the dates you are available to participate in the program.
-* **Time Available** (`Time Available`, `time`, required: false): Enter the time you are available to participate in the program.
-* **Note** (`Note`, `note`, required: false): Provide any additional information or comments you would like to share about yourself.
-* **Confirm Name** (`Confirm Name`, `select_one`, required: false): Confirm your name as it appears on your official documents.
-* **Confirm Email** (`Confirm Email`, `select_multiple`, required: false): Confirm your email address by selecting it from the options provided.
-* **Confirm Phone** (`Confirm Phone`, `select_multiple`, required: false): Confirm your phone number by selecting it from the options provided.
-* **Confirm Availability** (`Confirm Availability`, `select_multiple`, required: false): Confirm your availability by selecting it from the options provided.
-* **Confirm Education Background** (`Confirm Education Background`, `select_multiple`, required: false): Confirm your education background by selecting it from the options provided.
-* **Confirm Education Level** (`Confirm Education Level`, `select_multiple`, required: false): Confirm your education level by selecting it from the options provided.
-* **Confirm Work Experience** (`Confirm Work Experience`, `select_multiple`, required: false): Confirm your work experience by selecting it from the options provided.
-* **Confirm Note** (`Confirm Note`, `select_multiple`, required: false): Confirm your note by selecting it from the options provided.
-* **Confirm Time Available** (`Confirm Time Available`, `select_multiple`, required: false): Confirm your time available by selecting it from the options provided.
-* **Confirm Education Background 2** (`Confirm Education Background 2`, `select_multiple`, required: false): Confirm your education background by selecting it from the options provided.
-* **Confirm Education Level 2** (`Confirm Education Level 2`, `select_multiple`, required: false): Confirm your education level by selecting it from the options provided.
-* **Confirm Note 2** (`Confirm Note 2`, `select_multiple`, required: false): Confirm your note by selecting it from the options provided.
-* **Confirm Name 2** (`Confirm Name 2`, `select_multiple`, required: false): Confirm your name by selecting it from the options provided.
-* **Confirm Phone 2** (`Confirm Phone 2`, `select_multiple`, required: false): Confirm your phone number by selecting it from the options provided.
+* **Parent or Guardian Full Name**: Required. The adult responsible for this enrolment and payment.
+* **Child's Full Name**: Required. The child attending the classes.
+* **Child's Age**: Required. Classes are designed for ages 5 to 14.
+* **Email Address**: Required. Used for enrolment confirmation and term updates.
+* **Mobile Number**: Required. Used for urgent messages such as venue changes.
+* **Child's School**: Optional. Helps us place children from the same school together.
+* **Child's Current Grade**: Required. Determines which building-kit level your child starts with.
+* **Previous STEM or Robotics Experience**: Optional context for the instructor.
+* **Preferred Class Day** and **Preferred Time Slot**: Required. Your preferences are confirmed once class numbers are final.
+* **Allergies or Support Needs**: Optional but strongly recommended so instructors can prepare.
+* **Photo and Video Consent**: Required yes/no choice about use of your child's image in newsletters and social media.
+* **Adults Authorised to Collect Your Child**: Optional. Anyone not listed here will only be allowed to take your child if you confirm by phone.
+* **How Did You Hear About Us?**: Optional marketing feedback.
+
+## Before publishing
+
+* Confirm the current term's venues, fees, and exact class schedule before publishing — the form promises only that preferences "will be confirmed," so make sure that matches how you actually allocate places.
+* Photo consent answers are personal information under South Africa's POPIA; publish this form together with the programme's privacy notice explaining how images are stored and used.
+* Allergy and support notes are self-declared by parents. Instructors must still follow the programme's own health and safety protocols rather than relying on this field alone.
+* Submitting the form does not reserve a paid seat; places are only confirmed once fees are received.

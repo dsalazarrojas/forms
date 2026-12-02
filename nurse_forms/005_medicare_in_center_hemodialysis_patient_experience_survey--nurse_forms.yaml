@@ -1,219 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: medicare_in_center_hemodialysis_patient_experience_survey
+    title: In-Center Hemodialysis Patient Experience Survey
     pages:
     - id: 1
-      name: patient_demographics
-      label: Patient Demographics
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Optional. Only needed if you would like the care team to follow up with you. Leave blank to stay anonymous.
       type: text
       options: []
       required: false
     - id: 2
-      name: hemodialysis_experience
-      label: Hemodialysis Experience
-      hint: null
-      type: text
-      options: []
+      name: treatment_frequency
+      label: Treatment Frequency
+      hint: How often do you typically receive hemodialysis treatment at this center?
+      type: select_one
+      options:
+      - 3 times per week
+      - 2 times per week
+      - Once per week or less
+      - Other schedule
       required: false
     - id: 3
-      name: satisfaction
-      label: Satisfaction
-      hint: null
-      type: text
-      options: []
+      name: session_duration
+      label: Typical Session Length
+      hint: About how long is each of your treatment sessions?
+      type: select_one
+      options:
+      - 4 hours or more
+      - About 3 hours
+      - Less than 3 hours
       required: false
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
+      name: scheduling_rating
+      label: Scheduling Satisfaction
+      hint: How satisfied are you with how your treatment times are scheduled?
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
       required: false
     - id: 5
-      name: hemodialysis_treatment_frequency
-      label: Hemodialysis Treatment Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: technician_rating
+      label: Dialysis Technician Rating
+      hint: How would you rate the care you received from the dialysis technicians?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 6
-      name: hemodialysis_treatment_duration
-      label: Hemodialysis Treatment Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: hemodialysis_treatment_dose
-      label: Hemodialysis Treatment Dose
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: hemodialysis_treatment_frequency_scale
-      label: Hemodialysis Treatment Frequency Scale
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: true
-    - id: 9
-      name: hemodialysis_treatment_duration_scale
-      label: Hemodialysis Treatment Duration Scale
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: true
-    - id: 10
-      name: hemodialysis_treatment_dose_scale
-      label: Hemodialysis Treatment Dose Scale
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 11
-      name: dialysis_tech_rating
-      label: Dialysis Tech Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
       name: nurse_rating
       label: Nurse Rating
-      hint: null
-      type: number
-      options: []
+      hint: How would you rate the care and attention you received from the nurses?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 7
+      name: communication_rating
+      label: Staff Communication
+      hint: Did staff clearly explain your treatment and any changes to it?
+      type: select_one
+      options:
+      - Always
+      - Most of the time
+      - Sometimes
+      - Rarely
+      - Never
       required: false
-    - id: 13
-      name: patient_service_rated
-      label: Patient Service Rated
-      hint: null
-      type: number
-      options: []
+    - id: 8
+      name: comfort_rating
+      label: Comfort of Treatment Area
+      hint: How comfortable was the treatment area during your sessions?
+      type: select_one
+      options:
+      - Very Comfortable
+      - Comfortable
+      - Uncomfortable
+      - Very Uncomfortable
       required: false
-    - id: 14
+    - id: 9
       name: overall_rating
-      label: Overall Rating
-      hint: null
-      type: number
-      options: []
+      label: Overall Experience Rating
+      hint: Overall, how would you rate your experience at this dialysis center?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 10
+      name: recommend_center
+      label: Would You Recommend This Center
+      hint: Would you recommend this center to another patient in need of dialysis care?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: false
-    - id: 15
-      name: comments
-      label: Comments
-      hint: null
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Share anything else you would like the care team to know about your experience.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: hemodialysis_treatment_frequencies
-      label: Hemodialysis Treatment Frequencies
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Alternate
-      - As Needed
-      required: false
-    - id: 17
-      name: hemodialysis_treatment_durations
-      label: Hemodialysis Treatment Durations
-      hint: null
-      type: select_multiple
-      options:
-      - 2 to 3 times per week
-      - 4-5 times per week
-      - 1-2 times per month
-      required: false
-    - id: 18
-      name: hemodialysis_dialyser_rating
-      label: Hemodialyzer Rating
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: true
-    - id: 19
-      name: patient_dialysis_machine_rating
-      label: Patient Dialysis Machine Rating
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: true
-    - id: 20
-      name: patient_dialysis_tech_rating
-      label: Patient Dialysis Tech Rating
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: true
-    - id: 21
-      name: patient_service_rating
-      label: Patient Service Rating
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: true
-    - id: 22
-      name: overall_service_rating
-      label: Overall Service Rating
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: true
-    - id: 23
-      name: hemodialysis_tech_rating_scale
-      label: Hemodialysis Tech Rating Scale
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 24
-      name: patient_dialysis_machine_rating_scale
-      label: Patient Dialysis Machine Rating Scale
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 25
-      name: overall_dialysis_experience_rating
-      label: Overall Dialysis Experience Rating
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
       required: false

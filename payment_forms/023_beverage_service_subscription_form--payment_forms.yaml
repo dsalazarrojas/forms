@@ -6,21 +6,21 @@ inputSchema:
     - id: 1
       name: section_header_account
       label: -- Account Details --
-      hint: null
+      hint: Your contact details for the subscription.
       type: note
       options: []
       required: false
     - id: 2
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name
       type: text
       options: []
       required: true
     - id: 3
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name
       type: text
       options: []
       required: true
@@ -41,56 +41,56 @@ inputSchema:
     - id: 6
       name: phone
       label: Phone Number
-      hint: null
+      hint: Best number to reach you about deliveries
       type: text
       options: []
       required: true
     - id: 7
       name: section_header_delivery
       label: -- Delivery Address --
-      hint: null
+      hint: Where we'll deliver your beverages.
       type: note
       options: []
       required: false
     - id: 8
       name: street_address
       label: Street Address
-      hint: null
+      hint: Street name and number for delivery
       type: text
       options: []
       required: true
     - id: 9
       name: city
       label: City
-      hint: null
+      hint: City for the delivery address
       type: text
       options: []
       required: true
     - id: 10
       name: state
       label: State or Province
-      hint: null
+      hint: State or province for the delivery address
       type: text
       options: []
       required: true
     - id: 11
       name: postal_code
       label: Postal Code
-      hint: null
+      hint: ZIP or postal code for the delivery address
       type: text
       options: []
       required: true
     - id: 12
       name: country
       label: Country
-      hint: null
+      hint: Country for the delivery address
       type: text
       options: []
       required: true
     - id: 13
       name: section_header_subscription
       label: -- Subscription Plan --
-      hint: null
+      hint: How often and when you'd like deliveries.
       type: note
       options: []
       required: false
@@ -123,7 +123,7 @@ inputSchema:
     - id: 16
       name: delivery_time
       label: Preferred Delivery Time
-      hint: null
+      hint: Time window that works best for you
       type: select_one
       options:
       - Morning (8am-12pm)
@@ -134,7 +134,7 @@ inputSchema:
     - id: 17
       name: section_header_beverages
       label: -- Beverage Selection --
-      hint: null
+      hint: Tell us what you'd like delivered.
       type: note
       options: []
       required: false
@@ -185,14 +185,14 @@ inputSchema:
     - id: 22
       name: section_header_customization
       label: -- Custom Options --
-      hint: null
+      hint: Adjust your product mix and order size.
       type: note
       options: []
       required: false
     - id: 23
       name: custom_mix
       label: Do You Want a Custom Product Mix
-      hint: null
+      hint: Whether you'd like a personalized selection
       type: select_one
       options:
       - Yes, create custom selection
@@ -209,7 +209,7 @@ inputSchema:
     - id: 25
       name: section_header_payment
       label: -- Payment Information --
-      hint: null
+      hint: How you'll pay and how billing works.
       type: note
       options: []
       required: false
@@ -227,12 +227,12 @@ inputSchema:
       required: true
     - id: 27
       name: billing_address_same
-      label: Billing Address Same as Delivery Address
-      hint: null
+      label: Is the Billing Address the Same as the Delivery Address?
+      hint: Yes if the address for invoices matches the delivery address
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 28
       name: billing_address
@@ -244,7 +244,7 @@ inputSchema:
     - id: 29
       name: auto_renewal
       label: Auto-Renewal Preference
-      hint: null
+      hint: How you'd like renewals handled
       type: select_one
       options:
       - Yes, auto-renew monthly
@@ -261,7 +261,7 @@ inputSchema:
     - id: 31
       name: terms_acceptance
       label: I Accept the Subscription Terms and Conditions
-      hint: null
+      hint: Confirm you accept the subscription terms
       type: select_one
       options:
       - I accept

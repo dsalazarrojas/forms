@@ -1,27 +1,22 @@
-# game-launch-interview-booking-form - Help Guide
+# Game Launch Interview Booking Form - Help Guide
+
 ## Purpose
-This form is used to request a game launch interview with a game developer or a gaming company. Fill out this form to schedule an in-person or virtual meeting with a representative to discuss your game's launch.
+This form lets journalists, content creators, and media outlets request an interview around a game launch. It is used by press and creators to propose a topic, provide contact details, and propose dates and format for a conversation with the development team or publisher. The booking team uses it to schedule and confirm interview slots.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the required fields, which are marked with an asterisk (\*).
-2. Make sure to provide your contact information, including your name and email address.
-3. Choose the type of interview you would like to have (in-person or virtual).
-4. Schedule the start and end dates of the interview.
-5. If desired, provide the duration of the interview.
+Describe your interview topic and media outlet, then enter your contact information so the team can confirm. Choose your preferred format (in-person, video, or phone) and provide a first-choice date plus an alternative. Select a duration and add any planned questions or technical needs.
 
 ## Field-by-Field Explanation
-* **Game Launch Interview Request** (`interview_request`, text, required\*): This field is used to briefly describe the purpose or topic of the interview.
-* **Name** (`name`, text, required\*): Please enter your full name.
-* **Email** (`email`, email, required\*): Enter your company or professional email address.
-* **Phone** (`phone`, text, required\*): Enter your phone number where you can be reached.
-* **Interview Type** (`interview_type`, select_one, required\*): Choose whether you would like to have the interview in-person or virtually.
-* **Start Date** (`start_date`, date, required\*): Schedule the start date of the interview.
-* **End Date** (`end_date`, date, required\*): Schedule the end date of the interview.
-* **Interview Duration** (`interview_duration`, time, optional): If desired, provide the expected duration of the interview.
+* **Interview Topic**: Short description of the game and angle you want to cover. Required.
+* **Full Name**: Your name for the interview schedule. Required.
+* **Email Address**: Where confirmation and calendar invites will be sent. Required.
+* **Phone Number**: Optional, for day-of coordination.
+* **Media Outlet or Publication**: Outlet, site, or channel you represent. Required.
+* **Interview Format**: In-Person, Virtual (Video Call), or Phone. Required.
+* **Preferred Date**: First-choice interview date. Required.
+* **Alternative Date**: Second choice if the first is unavailable.
+* **Requested Duration**: 15, 30, or 60 minutes.
+* **Additional Notes**: Planned questions, embargo questions, or accessibility needs.
 
-## Tips
-* Make sure to provide accurate and up-to-date information.
-* If you have any special requests or requirements, please mention them in the "Game Launch Interview Request" field.
-* If you have any questions or need to cancel or reschedule the interview, please contact the company's customer service team.
+## Before publishing
+An interview request submitted here is not a confirmed slot — confirm availability and any embargo or NDA terms before publishing. Clearly state response times, which outlets or formats you prioritize, and whether interviews are limited around launch day capacity. Handle contact details under your privacy policy and do not promise coverage or placement. If in-person, include location, travel, and health or security requirements.

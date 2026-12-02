@@ -1,77 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: passport_processing_appointment_form
+    title: Passport Processing Appointment Form
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter the best phone number to reach you about the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: email_address
+      label: Email Address
+      hint: Enter your email address for confirmation and follow-up.
+      type: email
+      options: []
+      required: false
+    - id: 4
+      name: appointment_type
+      label: Appointment Type
+      hint: Select the type of passport service you need.
+      type: select_one
+      options:
+      - New passport
+      - Renewal
+      - Replacement for lost or damaged passport
+      - Child passport
+      required: true
+    - id: 5
       name: preferred_language
       label: Preferred Language
-      hint: null
+      hint: Choose the language you would prefer for communication during the appointment.
       type: select_one
       options:
       - English
       - French
       - Spanish
       required: false
-    - id: 4
-      name: schedule_time
-      label: Schedule Time
-      hint: null
+    - id: 6
+      name: preferred_date
+      label: Preferred Date
+      hint: Select the date you would prefer for your appointment.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred time for the appointment.
       type: time
       options: []
       required: false
-    - id: 5
-      name: schedule_date
-      label: Schedule Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: passport_number
-      label: Passport Number
-      hint: null
+    - id: 8
+      name: existing_passport_number
+      label: Existing Passport Number
+      hint: If you have a current or expired passport, enter its number. Leave blank for a first-time application.
       type: text
       options: []
       required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chatbot
-      - human agent
-      required: false
     - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Appointment Forms
-      - Application Forms
-      - User Forms
+      name: additional_notes
+      label: Additional Notes
+      hint: Share any details the processing staff should know, such as urgent travel dates or accessibility needs.
+      type: text
+      options: []
       required: false

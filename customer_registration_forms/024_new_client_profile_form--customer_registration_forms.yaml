@@ -1,47 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: new_client_profile_form
+    title: New Client Profile Registration
     pages:
     - id: 1
       name: client_name
-      label: client_name
-      hint: null
+      label: Full Name
+      hint: Your full name as it should appear on your client profile.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We use this to send your registration confirmation and any follow-up questions.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: The best number to reach you during business hours, e.g. (555) 123-4567.
       type: text
       options: []
       required: false
     - id: 4
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Optional. Used only to verify your identity if you contact us about your profile.
       type: date
       options: []
       required: false
     - id: 5
       name: occupation
-      label: occupation
-      hint: null
+      label: Occupation
+      hint: Optional. What you do for work, in a few words, so we can better understand your needs.
       type: text
       options: []
       required: false
     - id: 6
       name: address
-      label: address
-      hint: null
+      label: Mailing Address
+      hint: Street, city, state, and ZIP code, used for correspondence and record keeping.
       type: text
       options: []
       required: false

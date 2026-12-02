@@ -4,192 +4,141 @@ inputSchema:
     title: Folder Organization Checklist
     pages:
     - id: 1
-      name: file_organizing
-      label: Organizing Files
-      hint: null
+      name: responsible_person
+      label: Responsible Person
+      hint: Enter the name of the person completing this checklist.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: file_naming
-      label: Naming Files
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: file_categorization
-      label: Categorizing Files
-      hint: null
-      type: select_one
-      options:
-      - Label1
-      - Label2
-      - Label3
-      required: false
-    - id: 4
-      name: file_tagging
-      label: Tagging Files
-      hint: null
-      type: select_multiple
-      options:
-      - Tag1
-      - Tag2
-      - Tag3
-      required: false
-    - id: 5
-      name: file_backups
-      label: File Backups
-      hint: null
+      name: completion_date
+      label: Completion Date
+      hint: Enter the date the checklist is completed.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: file_archiving
-      label: Archiving Files
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: file_security
-      label: Security Measures
-      hint: null
+      required: true
+    - id: 3
+      name: folder_path
+      label: Folder Location
+      hint: Enter the path or location of the folder being organized.
       type: text
       options: []
       required: false
-    - id: 8
-      name: file_retention
-      label: Data Retention
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: file_shredding
-      label: Shredding Files
-      hint: null
+    - id: 4
+      name: naming_convention_applied
+      label: Naming Convention Applied
+      hint: Confirm that files were renamed to follow the agreed naming convention.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Done
+      - Not done
+      required: true
+    - id: 5
+      name: files_categorized
+      label: Files Categorized
+      hint: Confirm that files were moved into the correct category folders.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      required: true
+    - id: 6
+      name: files_tagged
+      label: Files Tagged
+      hint: Confirm that files were tagged or labeled so they can be found by search.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      required: true
+    - id: 7
+      name: backups_verified
+      label: Backups Verified
+      hint: Confirm that the folder was backed up and the backup was verified.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      required: true
+    - id: 8
+      name: archives_reviewed
+      label: Archive Reviewed
+      hint: Confirm that old files were reviewed and moved to the archive as needed.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      required: true
+    - id: 9
+      name: security_reviewed
+      label: Access Permissions Reviewed
+      hint: Confirm that folder access was reviewed and restricted to the people who
+        need it.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      required: true
     - id: 10
-      name: file_versioning
-      label: Versioning Files
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: retention_policy_applied
+      label: Retention Rules Applied
+      hint: Confirm that the organization's retention rules were applied to the files.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      required: true
     - id: 11
-      name: file_checklist
-      label: Checklist Items
-      hint: null
-      type: text
-      options: []
+      name: sensitive_files_shredded
+      label: Sensitive Files Securely Disposed
+      hint: Confirm that outdated sensitive files were securely shredded or deleted.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
       required: false
     - id: 12
-      name: file_review
-      label: File Review
-      hint: null
-      type: text
-      options: []
+      name: versioning_enabled
+      label: Version History Enabled
+      hint: Confirm that version history is turned on where the system supports it.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
       required: false
     - id: 13
-      name: file_classification
-      label: Classification
-      hint: null
-      type: select_multiple
+      name: search_verified
+      label: Search Verified
+      hint: Confirm that searching for sample files in the folder returns the right
+        results.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Done
+      - Not done
+      required: true
     - id: 14
-      name: file_search
-      label: File Search
-      hint: null
-      type: text
-      options: []
+      name: audit_completed
+      label: Final Spot-Check Completed
+      hint: Confirm that the folder was spot-checked against this checklist before finishing.
+      type: select_one
+      options:
+      - Done
+      - Not done
+      - Not applicable
       required: false
     - id: 15
-      name: file_disposal
-      label: Disposal
-      hint: null
+      name: issues_found
+      label: Issues Found
+      hint: Note any files or problems that still need attention after this pass.
       type: text
       options: []
       required: false
     - id: 16
-      name: file_retirement
-      label: Retirement
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: file_disposal_cert
-      label: Disposal Certificate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: file_audit
-      label: File Audit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: file_audit_cert
-      label: Audit Certificate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: file_review_cert
-      label: Review Certificate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: file_classification_cert
-      label: Classification Certificate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: file_search_cert
-      label: Search Certificate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: file_retirement_cert
-      label: Retirement Certificate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: file_disposal_cert
-      label: Disposal Certificate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: file_audit_cert
-      label: Audit Certificate
-      hint: null
+      name: follow_up_notes
+      label: Follow-Up Notes
+      hint: Record any follow-up actions, owners, or deadlines for items not yet done.
       type: text
       options: []
       required: false

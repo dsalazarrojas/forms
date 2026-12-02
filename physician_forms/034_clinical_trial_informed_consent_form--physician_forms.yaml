@@ -14,56 +14,56 @@ inputSchema:
     - id: 2
       name: study_title
       label: Study Title
-      hint: null
+      hint: Enter the official title of the clinical trial as it appears on the protocol.
       type: text
       options: []
       required: true
     - id: 3
       name: study_id
       label: Study ID or Protocol Number
-      hint: null
+      hint: Enter the protocol number or study identifier assigned to this trial.
       type: text
       options: []
       required: true
     - id: 4
       name: principal_investigator
       label: Principal Investigator
-      hint: null
+      hint: Enter the name of the principal investigator leading the trial.
       type: text
       options: []
       required: true
     - id: 5
       name: institution
       label: Institution or Facility
-      hint: null
+      hint: Enter the name of the hospital, clinic, or research facility conducting the trial.
       type: text
       options: []
       required: true
     - id: 6
       name: participant_name
       label: Participant Full Name
-      hint: null
+      hint: Enter the participant's full legal name.
       type: text
       options: []
       required: true
     - id: 7
       name: participant_id
       label: Participant ID or MRN
-      hint: null
+      hint: Enter the participant's study ID or medical record number, if one has been assigned.
       type: text
       options: []
       required: false
     - id: 8
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter the participant's date of birth.
       type: date
       options: []
       required: true
     - id: 9
       name: study_purpose
       label: I Understand the Purpose of This Study
-      hint: null
+      hint: Confirm that the purpose of the study has been explained to you.
       type: select_one
       options:
       - Yes I Understand
@@ -72,7 +72,7 @@ inputSchema:
     - id: 10
       name: study_procedures
       label: I Understand the Procedures Involved
-      hint: null
+      hint: Confirm that the procedures you will undergo have been explained.
       type: select_one
       options:
       - Yes I Understand
@@ -81,7 +81,7 @@ inputSchema:
     - id: 11
       name: study_duration
       label: I Understand the Expected Duration of Participation
-      hint: null
+      hint: Confirm you understand how long participation is expected to last.
       type: select_one
       options:
       - Yes I Understand
@@ -90,7 +90,7 @@ inputSchema:
     - id: 12
       name: risks_understood
       label: I Understand the Potential Risks
-      hint: null
+      hint: Confirm you understand the potential risks and side effects described to you.
       type: select_one
       options:
       - Yes I Understand
@@ -99,7 +99,7 @@ inputSchema:
     - id: 13
       name: benefits_understood
       label: I Understand the Potential Benefits
-      hint: null
+      hint: Confirm you understand the potential benefits, if any.
       type: select_one
       options:
       - Yes I Understand
@@ -108,7 +108,7 @@ inputSchema:
     - id: 14
       name: no_guarantee_of_benefit
       label: I Understand There Is No Guarantee of Personal Benefit
-      hint: null
+      hint: Confirm you understand that participation does not guarantee a personal benefit.
       type: select_one
       options:
       - Yes I Understand
@@ -117,7 +117,7 @@ inputSchema:
     - id: 15
       name: alternatives_explained
       label: Alternative Treatments Have Been Explained
-      hint: null
+      hint: Confirm that alternative treatments or options have been explained to you.
       type: select_one
       options:
       - Yes I Understand
@@ -126,7 +126,7 @@ inputSchema:
     - id: 16
       name: confidentiality
       label: I Understand How My Information Will Be Protected
-      hint: null
+      hint: Confirm you understand how your personal information will be protected.
       type: select_one
       options:
       - Yes I Understand
@@ -135,7 +135,7 @@ inputSchema:
     - id: 17
       name: compensation_for_injury
       label: I Understand Compensation for Injury Policies
-      hint: null
+      hint: Confirm you understand the compensation-for-injury policies for this trial.
       type: select_one
       options:
       - Yes I Understand
@@ -144,7 +144,7 @@ inputSchema:
     - id: 18
       name: voluntary_participation
       label: I Understand Participation Is Voluntary
-      hint: null
+      hint: Confirm you understand that participation is voluntary.
       type: select_one
       options:
       - Yes I Understand
@@ -153,7 +153,7 @@ inputSchema:
     - id: 19
       name: right_to_withdraw
       label: I Understand I Can Withdraw at Any Time
-      hint: null
+      hint: Confirm you understand you can withdraw at any time without penalty.
       type: select_one
       options:
       - Yes I Understand
@@ -162,7 +162,7 @@ inputSchema:
     - id: 20
       name: costs_and_payments
       label: I Understand Any Costs or Payments
-      hint: null
+      hint: Confirm you understand any costs you may face or payments you may receive.
       type: select_one
       options:
       - Yes I Understand
@@ -171,7 +171,7 @@ inputSchema:
     - id: 21
       name: contact_information
       label: I Have Contact Information for Questions
-      hint: null
+      hint: Confirm you have contact information for the study team.
       type: select_one
       options:
       - Yes I Have It
@@ -180,7 +180,7 @@ inputSchema:
     - id: 22
       name: questions_answered
       label: Have All Your Questions Been Answered
-      hint: null
+      hint: Indicate whether all of your questions have been answered.
       type: select_one
       options:
       - Yes All Questions Answered
@@ -197,20 +197,20 @@ inputSchema:
     - id: 24
       name: copy_of_form
       label: Have You Received a Copy of This Form
-      hint: null
+      hint: Confirm you received a copy of this consent form for your records.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Will Receive Later
       required: true
     - id: 25
       name: language_understanding
       label: Is This Form in a Language You Understand
-      hint: null
+      hint: Confirm that the form is in a language you understand.
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No - Interpreter Used
       - No - Need Translation
       required: true
@@ -224,7 +224,7 @@ inputSchema:
     - id: 27
       name: participant_decision
       label: Your Decision to Participate
-      hint: null
+      hint: Indicate your decision about participating in the study.
       type: select_one
       options:
       - I Agree to Participate
@@ -241,7 +241,7 @@ inputSchema:
     - id: 29
       name: participant_signature_date
       label: Date of Signature
-      hint: null
+      hint: Enter the date you sign the form.
       type: date
       options: []
       required: true
@@ -261,15 +261,15 @@ inputSchema:
       required: false
     - id: 32
       name: lar_signature_date
-      label: Date
-      hint: null
+      label: Date of LAR Signature
+      hint: Enter the date the legally authorized representative signs.
       type: date
       options: []
       required: false
     - id: 33
       name: investigator_name
       label: Investigator Name
-      hint: null
+      hint: Enter the name of the investigator who conducted the consent discussion.
       type: text
       options: []
       required: true
@@ -282,8 +282,8 @@ inputSchema:
       required: true
     - id: 35
       name: investigator_signature_date
-      label: Date
-      hint: null
+      label: Date of Investigator Signature
+      hint: Enter the date the investigator signs the form.
       type: date
       options: []
       required: true

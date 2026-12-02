@@ -1,54 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: open_source_curriculum_testing_registration
+    title: Open Source Curriculum Testing Registration
     pages:
     - id: 1
       name: pilot_name
-      label: Pilot Name
-      hint: null
+      label: Pilot Programme Name
+      hint: A short name for your classroom pilot, e.g. "Spring Grade 8 Science Pilot".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: test_version
-      label: Test Version
-      hint: null
+      label: Curriculum Version
+      hint: The release of the open-source curriculum you will use, e.g. v2.3 or the commit tag.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: user_id
-      label: User ID
-      hint: null
+      label: Portal User ID
+      hint: The numeric ID shown on your account profile in the curriculum portal.
       type: number
       options: []
       required: false
     - id: 4
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: We send onboarding materials and feedback reminders to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Optional. Only used if we need to reach you quickly about a materials issue.
       type: text
       options: []
       required: false
     - id: 6
       name: start_date
-      label: Start Date
-      hint: null
+      label: Pilot Start Date
+      hint: The day you plan to begin teaching with the curriculum.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: end_date
-      label: End Date
-      hint: null
+      label: Pilot End Date
+      hint: The day you expect to finish the tested units.
       type: date
+      options: []
+      required: true
+    - id: 8
+      name: organization_name
+      label: School or Organisation Name
+      hint: Where you will run the pilot, including city.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: participant_role
+      label: Your Role
+      hint: Your position at the school or organisation.
+      type: select_one
+      options:
+      - Classroom teacher
+      - Curriculum coordinator
+      - School administrator
+      - Homeschool educator
+      - Volunteer tutor
+      - Other
+      required: true
+    - id: 10
+      name: grade_bands
+      label: Grade Bands in the Pilot
+      hint: Select every band your pilot students fall into.
+      type: select_multiple
+      options:
+      - Kindergarten to Grade 5
+      - Grades 6 to 8
+      - Grades 9 to 12
+      - Higher education
+      - Adult education
+      required: true
+    - id: 11
+      name: subject_area
+      label: Subject Area
+      hint: The subject you will teach with the curriculum, e.g. algebra, biology, or world history.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: estimated_students
+      label: Estimated Number of Students
+      hint: A rough headcount is fine.
+      type: number
+      options: []
+      required: false
+    - id: 13
+      name: feedback_commitment
+      label: Feedback Commitment
+      hint: How often you agree to share feedback during the pilot.
+      type: select_one
+      options:
+      - Weekly written feedback
+      - Fortnightly survey responses
+      - End-of-pilot report only
+      - Not sure yet
+      required: true
+    - id: 14
+      name: pilot_notes
+      label: Anything Else We Should Know
+      hint: Optional. Constraints, accessibility needs, or questions about the materials.
+      type: text
       options: []
       required: false

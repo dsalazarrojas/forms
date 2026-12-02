@@ -1,37 +1,40 @@
-# graphic_tee_order_form - Help Guide
+# Graphic T-Shirt Order Form - Help Guide
+
 ## Purpose
-This form is used to process orders for graphic t-shirts. Fill out the form with customer information, order details, and payment options to create a new order.
+This form lets customers order custom printed graphic t-shirts from our shop. Order coordinators use the submitted details to pull the correct style, color, size, and print placement, and to ship the finished shirts. It collects the customer's contact and shipping information, the exact shirt and design specifications, and the preferred shipping and payment method.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the customer's information, including their email and phone number.
-2. Choose the payment method and date of payment.
-3. Enter order details, such as the graphic t-shirt design.
-4. Track the order's status and payment status.
+1. Enter the customer's name, email, phone number, and shipping address.
+2. Choose the shirt style, color, size, quantity, and where the design should be printed.
+3. Describe the graphic design so it can be reproduced accurately.
+4. Pick a shipping method, an optional delivery deadline, and a payment method.
+5. Add any special instructions, then submit the order.
 
 ## Field-by-Field Explanation
-### Customer Info
-* **Customer Email** (`customer_email`, email, required): Enter the customer's email address.
-* **Customer Phone** (`customer_phone`, text, required): Enter the customer's phone number.
-* **Customer Address** (`customer_address`, text, required): Enter the customer's address.
-### Order Info
-* **Order Number** (`order_number`, text, required): Enter the unique order number.
-* **Order Details** (`order_details`, text, optional): Enter a brief description of the order.
-* **Special Instructions** (`special_instructions`, text, optional): Leave any special instructions for the order.
-* **Order Confirmation** (`order_confirmation`, text, optional): Enter order confirmation details.
-* **Order Status** (`order_status`, select_one, required): Select the order status (Active or Inactive).
-* **Assigned To** (`assigned_to`, text, optional): Enter the person assigned to handle the order.
-### Payment Info
-* **Payment Method** (`payment_method`, select_multiple, optional): Choose the payment method (Yes or No).
-* **Payment Date** (`payment_date`, date, optional): Enter the date of payment.
-* **Payment Status** (`payment_status`, select_one, required): Select the payment status (Active or Inactive).
-### Shipping Info
-* **Order Total** (`order_total`, text, optional): Enter the total order value.
-* **Sales Tax** (`sales_tax`, text, optional): Leave any sales tax information.
-* **Subtotal** (`subtotal`, text, optional): Enter the subtotal of the order.
-* **Shipping Rate** (`shipping_rate`, text, optional): Leave any shipping rate information.
-* **Shipping Cost** (`shipping_cost`, text, optional): Enter any shipping cost.
-* **Total** (`total`, text, optional): Leave the total order value.
-* **Order Notes** (`order_notes`, text, optional): Add any notes about the order.
-* **Customer Notes** (`customer_notes`, text, optional): Add any customer notes.
+
+### Customer Information
+* **Full Name** (`customer_name`, text, required): Enter the name of the person placing the order.
+* **Email Address** (`customer_email`, email, required): We will send your order confirmation and tracking updates to this email.
+* **Phone Number** (`customer_phone`, text, required): A phone number where we can reach you about your order.
+* **Shipping Address** (`shipping_address`, text, required): Full street address for delivery, including city, state, and ZIP code.
+
+### Shirt Details
+* **Shirt Style** (`shirt_style`, select_one, required): Pick the garment style to print on.
+* **Shirt Color** (`shirt_color`, select_one, required): Choose the shirt color for your print.
+* **Shirt Size** (`shirt_size`, select_one, required): Select a size; these shirts fit true to size.
+* **Quantity** (`quantity`, number, required): How many shirts are you ordering?
+* **Print Placement** (`print_placement`, select_one, required): Where on the shirt should the design be printed?
+* **Design Description** (`design_description`, textarea, required): Describe the graphic, any text, and color details so we can reproduce it accurately.
+
+### Shipping & Payment
+* **Shipping Method** (`shipping_method`, select_one, required): Choose a delivery speed for your order.
+* **Desired Delivery Date** (`desired_delivery_date`, date, optional): If you need the shirts by a specific date, enter it here.
+* **Payment Method** (`payment_method`, select_one, required): Select how you will pay for your order.
+* **Special Instructions** (`special_instructions`, textarea, optional): Anything else we should know, such as design tweaks, bulk-order pricing, or questions.
+
+## Before publishing
+- Confirm that the shirt style, color, and size options match what your printer actually carries; a wrong option list creates orders you cannot fill.
+- Decide how you will collect payment securely before going live. Do not accept card numbers typed into free-text fields; use a PCI-compliant processor and keep payment details out of email.
+- State shipping timeframes and delivery-date expectations clearly, and have the fulfillment team check the desired delivery date before promising a rush order.
+- Review how the contact information and design descriptions are stored and who can see them; keep them only as long as needed to fulfill and support the order.
+- Test the required fields end to end, including the design description, so no order reaches you without the details you need to print it.

@@ -1,36 +1,29 @@
 # Production Batch Update Request Form - Help Guide
 ## Purpose
-This form is used to request updates to existing production batches.
+This form lets production staff and managers formally request a status change to an existing production batch, such as moving a batch from In Progress to Complete, or marking it Cancelled. It captures the requester's contact details, the product and batch being changed, the current and requested status, a reason for the request, and any supporting documentation link. The production team uses the submissions to review changes before they are applied in the system, keeping the batch history auditable.
 
 ## How To Complete This Form
-To complete this form, simply fill in the required fields with the necessary information. Make sure to provide clear and concise answers to help the production team process your request efficiently.
+To complete this form, follow these steps:
+
+1. Enter your name and email address so the production team can respond to your request.
+2. Identify the product and the specific batch that needs the update.
+3. Select the current production status of the batch, then the status you are requesting.
+4. Provide a clear reason for the request, and add a documentation link or comments if needed.
+5. Review your entries and submit the form.
 
 ## Field-by-Field Explanation
-* **Production Batch Update Request**: This field is where you provide a brief description of the update request.
-* **Product ID**: Enter the ID of the product you are requesting an update for. 
-* **Product Name**: Enter the name of the product you are requesting an update for. 
-* **Batch ID**: Enter the ID of the batch you are requesting an update for. 
-* **Batch Name**: Enter the name of the batch you are requesting an update for. 
-* **Reason for Request**: Provide a clear and concise reason for the update request. 
-* **Update Date/Time**: Enter the date and time of the update request. 
-* **Production Status**: Select the current production status of the batch. 
-* **Documentation Link**: Provide a link to any supporting documentation. 
-* **Comments**: Add any additional comments or information about the update request. 
-* **Assigned To**: Enter the name of the employee or team member assigned to handle the update request. 
-* **Email**: Enter the contact email address for the employee or team member. 
-* **Phone**: Enter the contact phone number for the employee or team member. 
-* **Created By**: The name of the user who created the update request. 
-* **Created Date/Time**: The date and time the update request was created. 
-* **Updated By**: The name of the user who last updated the request. 
-* **Updated Date/Time**: The date and time the update request was last updated. 
-* **Comments**: Additional comments or information about the update request. 
-* **Production Notes**: Add any production notes about the update request. 
-* **Product ID 2**: Enter the ID of the second product. 
-* **Batch Notes**: Add any batch notes about the update request. 
-* **Production Status 2**: Select the current production status of the second batch. 
-* **Production Notes 2**: Add any production notes about the second batch. 
-* **Comments**: Additional comments or information about the second batch update request. 
 
-This form is designed to guide you through the process of requesting updates to existing production batches. By filling out this form, you will be able to efficiently communicate your needs and requirements to the production team, ensuring that your request is processed quickly and effectively. 
+* **Your Name** (`requester_name`): The person submitting the request.
+* **Your Email Address** (`requester_email`): Where the production team sends status updates about the request.
+* **Product Name** (`product_name`): The product the batch belongs to.
+* **Product ID** (`product_id`): Optional. The product identifier from your inventory system, useful for finding the right record.
+* **Batch ID** (`batch_id`): The specific batch being updated. Double-check this against your batch records.
+* **Current Production Status** (`current_status`): The status the batch has right now.
+* **Requested Production Status** (`requested_status`): The status you want the batch moved to.
+* **Requested Update Date** (`update_date`): Optional. When the change should take effect.
+* **Reason for Request** (`request_reason`): A clear explanation of why the update is needed, such as a quality issue, a canceled order, or completed work.
+* **Documentation Link** (`documentation_link`): Optional. A link to supporting documents like inspection or approval reports.
+* **Additional Comments** (`additional_comments`): Optional. Anything else the production team should know.
 
-Please review the form carefully and ensure that you have provided all necessary information before submitting it. If you have any questions or concerns, please don't hesitate to reach out to the production team.
+## Before Publishing
+Before you use this form in production, confirm who should be able to submit requests and whether the requester contact fields are needed for your process, since some teams route approvals by product line instead. Make sure the status options match the actual states your production system supports; adding or renaming an option here can create mismatches with the system of record. Decide whether the documentation link should be required for certain status changes, such as moving a batch to Cancelled, and state that rule in the form description. The form captures requests for change only, so do not present it as an approval mechanism unless your team has decided that submitting it grants approval.

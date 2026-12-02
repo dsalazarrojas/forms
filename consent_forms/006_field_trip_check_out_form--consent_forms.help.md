@@ -1,92 +1,36 @@
-# field_trip_check_out_form - Help Guide
+# Field Trip Permission and Checkout Form - Help Guide
+
 ## Purpose
-The field_trip_check_out_form is a tool for collecting and verifying information related to field trips. This form aims to ensure that all necessary data is gathered for the success and safety of the field trip.
+This form lets a parent or guardian authorize a student's participation in an off-campus field trip and captures the logistics the school needs to run it safely. It records who is going, when and where the trip departs and returns, how the group travels, and how to reach the guardian during trip hours. The trip coordinator uses the same submission to confirm the itinerary, note allergies or medical needs for chaperones, and record the office's approval status.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1.  Review the form carefully and ensure you understand the purpose and required fields.
-2.  Fill out the form with accurate and complete information.
-3.  Verify the information you've entered is correct before submitting.
+1. Fill in the student's name, date of birth, and (optionally) student ID so the office can match the form to the right record.
+2. Enter guardian contact details and review the trip dates, times, destination, and transportation mode listed by the school; correct anything that looks wrong before submitting.
+3. Note any allergies or medical needs chaperones should be aware of, then submit — your submission acts as the electronic authorization.
 
 ## Field-by-Field Explanation
-### User Input
-* **User Input** (`<text>`, optional): This field allows you to enter any additional information relevant to the field trip. Be concise and clear in your entry.
-
-### Date Of Birth
-* **Date Of Birth** (`<date>`, optional): Enter the student's date of birth. This will help in verifying the student's age and eligibility for the field trip.
-
-### Student ID
-* **Student ID** (`<text>`, optional): Enter the student's ID number. This helps identify the student and ensures they are accounted for during the trip.
-
-### Guardian Name
-* **Guardian Name** (`<text>`, optional): Enter the name of the student's guardian or parent. This ensures that the guardian is aware of the student's whereabouts during the trip.
-
-### Guardian Phone
-* **Guardian Phone** (`<text>`, optional): Enter the phone number of the student's guardian or parent. This allows for easy contact in case of emergencies.
-
-### Guardian Email
-* **Guardian Email** (`<email>`, optional): Enter the email of the student's guardian or parent. This allows for secure and efficient communication.
-
-### School Admin Name
-* **School Admin Name** (`<text>`, optional): Enter the name of the school administrator responsible for the field trip. This ensures that the school's staff is aware of the trip's organization and logistics.
-
-### School Admin Phone
-* **School Admin Phone** (`<text>`, optional): Enter the phone number of the school administrator. This allows for easy contact with the school staff during the trip.
-
-### School Admin Email
-* **School Admin Email** (`<email>`, optional): Enter the email of the school administrator. This allows for secure and efficient communication with the school staff.
-
-### Date Of Departure
-* **Date Of Departure** (`<date>`, optional): Enter the date the field trip will depart. This helps in planning and organizing the trip.
-
-### Date Of Return
-* **Date Of Return** (`<date>`, optional): Enter the date the field trip will return. This helps in scheduling the return transport and reintegration of students.
-
-### Time Of Departure
-* **Time Of Departure** (`<time>`, optional): Enter the time the field trip will depart. This helps in scheduling the departure and ensuring punctuality.
-
-### Time Of Return
-* **Time Of Return** (`<time>`, optional): Enter the time the field trip will return. This helps in scheduling the return transport and reintegration of students.
-
-### Mode Of Transportation
-* **Mode Of Transportation** (`<select_one>`, optional): Choose one of the following options: Car, Bus, Train, Airplane, or Other. This determines how students will travel to and from the field trip destination.
-
-### Other
-* **Other** (`<text>`, optional): If the mode of transportation is not listed above, enter the specific mode of transportation used.
-
-### School Address
-* **School Address** (`<text>`, optional): Enter the school's address. This helps in mapping the trip's location and ensures the school's presence is accounted for.
-
-### Guardian Signature
-* **Guardian Signature** (`<note>`, optional): This field is not applicable for signature purposes as it's currently set to "note" instead of "signature". However, it's likely intended for the guardian's confirmation or acknowledgment of the field trip details.
-
-### School Signature
-* **School Signature** (`<note>`, optional): This field is not applicable for signature purposes as it's currently set to "note" instead of "signature". However, it's likely intended for the school's confirmation or acknowledgment of the field trip details.
-
-### School Signature Confirmation
-* **School Signature Confirmation** (`<select_one>`, optional): Choose whether the school has signed the field trip agreement. This ensures the school's commitment to the trip's terms and conditions.
-
-### School Admin Confirmation
-* **School Admin Confirmation** (`<select_one>`, optional): Choose whether the school administrator has confirmed the field trip details. This ensures the school's staff is aware of the trip's organization and logistics.
-
-### School Admin Confirmation Text
-* **School Admin Confirmation Text** (`<text>`, optional): Enter additional text related to the school administrator's confirmation. This provides further insight into the school's stance on the field trip.
-
-### Student Signature
-* **Student Signature** (`<note>`, optional): This field is not applicable for signature purposes as it's currently set to "note" instead of "signature". However, it's likely intended for the student's confirmation or acknowledgment of the field trip details.
-
-### Student Signature Confirmation
-* **Student Signature Confirmation** (`<select_one>`, optional): Choose whether the student has confirmed the field trip details. This ensures the student's understanding and commitment to the trip.
-
-### Student Signature Confirmation Text
-* **Student Signature Confirmation Text** (`<text>`, optional): Enter additional text related to the student's confirmation. This provides further insight into the student's understanding of the field trip.
-
-### Date Of Submission
-* **Date Of Submission** (`<date>`, optional): Enter the date the form is submitted. This helps in tracking the trip's organization and progress.
+* **Student Full Name** (`text`, required): The student attending the trip, as it appears on school records.
+* **Student Date of Birth** (`date`, required): Confirms identity and age-appropriate activity assignments.
+* **Student ID Number** (`text`, optional): Helps the office match this form to the right student record.
+* **Parent or Guardian Name** (`text`, required): The adult completing this authorization.
+* **Guardian Daytime Phone** (`text`, required): The number staff call first if plans change or in an emergency.
+* **Guardian Email** (`email`, required): Where the itinerary and a copy of your authorization are sent.
+* **Trip Coordinator Name / Phone / Email** (`text`/`text`/`email`, optional): The staff member responsible for the trip; the office completes this if left blank.
+* **Departure Date** (`date`, required) and **Return Date** (`date`, required): When the class leaves and comes back; they match for same-day trips.
+* **Departure Time** (`time`, optional) and **Expected Return Time** (`time`, optional): Gathering time for boarding and the estimated pickup window.
+* **Mode of Transportation** (`select_one`, required): School bus, chartered bus, public transit, parent-driven private vehicles, walking, or Other.
+* **Other Transportation Details** (`text`, optional): Required only if you selected Other.
+* **Trip Destination(s)** (`text`, required): Where the class is going, including stops.
+* **Guardian Authorization** (`note`): Explains that submitting the form serves as your electronic signature authorizing participation.
+* **School Use Only** (`note`) with **School Approval Status** (`select_one`), **Trip Logistics Verified** (`select_one`), and **Coordinator Notes** (`text`): Office-only fields recording approval and itinerary checks; guardians leave these blank.
+* **Student Agreement** (`note`) and **Student Agreement Reviewed** (`select_one`): Behavior expectations shown to the student, plus confirmation that an adult reviewed them together.
+* **Allergies or Medical Needs** (`text`, optional): Brief notes chaperones should know; leave blank if none.
+* **Date Submitted** (`date`, optional): Today's date at submission.
 
 ## Tips
-* Double-check all fields for accuracy and completeness before submitting the form.
-* If a field is not applicable, leave it blank or indicate as such.
-* Review the form carefully before submitting to avoid errors or omissions.
-* If you're unsure about any field or requirement, contact your school's field trip coordinator or administrator.
+* Double-check phone numbers — emergency contact accuracy matters more than any other field here.
+* If plans change after you submit, contact the trip coordinator rather than submitting a second authorization.
+* Keep medical details brief in this form and discuss sensitive conditions directly with the nurse or coordinator.
+
+## Before publishing
+This form records a guardian's permission for a specific trip; it is not a legal release or a substitute for your district's official off-campus activity, transportation, and emergency-care paperwork, so route signed copies through whatever approval process your school or district requires. Confirm who receives submissions and who is responsible for updating School Approval Status, since guardians should never see their own request marked approved without a staff review. If students will drive or ride in private vehicles, verify your insurance and district-transport policies before offering that option. Medical notes are sensitive student information: restrict access to trip chaperones and the health office, follow your student-records retention rules, and do not use this form to collect diagnoses. Finally, publish the real departure/return times and destination before sending this out, and state whether late submissions can still be accepted.

@@ -1,64 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: order_confirmation_email_issue_report_form
+    title: Order Confirmation Email Issue Report
     pages:
     - id: 1
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
+      name: order_number
+      label: Order Number
+      hint: The order number from the customer's receipt or account page, exactly as shown.
+      type: text
       options: []
       required: true
     - id: 2
       name: order_details
-      label: order_details
-      hint: null
+      label: What Did the Customer Order?
+      hint: Items, quantities, and total - enough to identify the order if the number is unclear.
       type: text
       options: []
       required: false
     - id: 3
       name: email_address
-      label: email_address
-      hint: null
+      label: Customer's Email Address
+      hint: The address that should have received the confirmation email.
       type: email
       options: []
       required: true
     - id: 4
       name: email_issue_description
-      label: email_issue_description
-      hint: null
+      label: Issue Description
+      hint: What went wrong - no email arrived, arrived late, wrong details, bounced, or landed in spam.
       type: text
       options: []
       required: true
     - id: 5
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Customer Name
+      hint: The customer this report is filed on behalf of.
       type: text
       options: []
       required: true
     - id: 6
       name: order_status
-      label: order_status
-      hint: null
+      label: Current Case Status
+      hint: Where this issue stands right now.
       type: select_one
       options:
       - Open
-      - Closed
       - Pending
+      - Waiting on Customer
+      - Escalated
+      - Closed
       required: true
     - id: 7
       name: support_email
-      label: support_email
-      hint: null
+      label: Handling Agent's Email
+      hint: Address of the support team member responsible for following up.
       type: email
       options: []
       required: true
     - id: 8
       name: follow_up_action
-      label: follow_up_action
-      hint: null
+      label: Planned Follow-Up Actions
+      hint: Select every action the team will take next.
       type: select_multiple
       options:
       - Send a follow-up email
@@ -68,22 +70,22 @@ inputSchema:
       required: true
     - id: 9
       name: follow_up_details
-      label: follow_up_details
-      hint: null
+      label: Follow-Up Notes
+      hint: Timing, commitments made to the customer, or what should trigger the next step.
       type: text
       options: []
       required: false
     - id: 10
       name: notes
-      label: notes
-      hint: null
+      label: Before You Submit
+      hint: Search for a duplicate case on this order first, and include any bounce-back message or screenshot details in the issue description above.
       type: note
       options: []
-      required: true
+      required: false
     - id: 11
       name: submitted_by
-      label: submitted_by
-      hint: null
+      label: Reported By
+      hint: Name of the person logging this report.
       type: text
       options: []
       required: true

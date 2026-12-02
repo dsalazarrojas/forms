@@ -1,196 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: vin_verification_form
+    title: VIN Verification Form
     pages:
     - id: 1
-      name: vehicle_info
-      label: vehicle_info
-      hint: null
+      name: officer_name
+      label: Officer Name and Badge Number
+      hint: Enter your full name and badge number, for example "Officer John Doe, Badge 123".
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: vin
-      label: vin
-      hint: null
+      label: Vehicle Identification Number (VIN)
+      hint: Enter the 17-character Vehicle Identification Number exactly as it appears on the vehicle.
       type: text
       options: []
       required: true
     - id: 3
-      name: make
-      label: make
-      hint: null
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Enter the make of the vehicle, for example Toyota, Ford, or Honda.
       type: text
       options: []
       required: true
     - id: 4
-      name: year
-      label: year
-      hint: null
-      type: number
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Enter the model of the vehicle, for example Camry, F-150, or Civic.
+      type: text
       options: []
       required: true
     - id: 5
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the year the vehicle was manufactured.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: vehicle_color
+      label: Vehicle Color
+      hint: Enter the color of the vehicle as it appears on its registration.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: license_plate
+      label: License Plate Number
+      hint: Enter the license plate number exactly as it appears on the vehicle.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: vin_check
-      label: check_vin
-      hint: null
+      label: Does the VIN Match the Vehicle?
+      hint: Select "yes" if the VIN on the vehicle matches the VIN on the registration or records.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 6
-      name: vin_check_result
-      label: vin_check_result
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 9
-      name: phone
-      label: contact_phone
-      hint: null
+      name: vin_check_result
+      label: Verification Result Details
+      hint: Enter the outcome of the VIN verification, including any discrepancies found.
       type: text
       options: []
       required: false
     - id: 10
-      name: contact_notes
-      label: contact_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: vehicle_status
+      label: Vehicle Record Status
+      hint: Select whether the vehicle's record is active or inactive.
+      type: select_one
+      options:
+      - Active
+      - Inactive
+      required: true
     - id: 11
-      name: officer_name
-      label: officer_name
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Add any other observations or notes about the vehicle or the verification.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: officer_notes
-      label: officer_notes
-      hint: null
-      type: note
+      name: email
+      label: Contact Email
+      hint: Enter an email address for the person responsible for this verification, if needed.
+      type: email
       options: []
       required: false
     - id: 13
-      name: vehicle_status
-      label: vehicle_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 14
-      name: vehicle_type
-      label: vehicle_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: vehicle_make
-      label: vehicle_make
-      hint: null
+      name: phone
+      label: Contact Phone
+      hint: Enter a phone number for the person responsible for this verification, if needed.
       type: text
-      options: []
-      required: true
-    - id: 16
-      name: vehicle_year
-      label: vehicle_year
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: vehicle_color
-      label: vehicle_color
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: vehicle_model
-      label: vehicle_model
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: license_plate
-      label: license_plate
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: vin_status
-      label: vin_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 21
-      name: vehicle_owner
-      label: vehicle_owner
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 22
-      name: vehicle_driver
-      label: vehicle_driver
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 23
-      name: vehicle_passenger
-      label: vehicle_passenger
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: vehicle_year_manufactured
-      label: year_manufactured
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: notes
-      label: notes
-      hint: null
-      type: note
       options: []
       required: false

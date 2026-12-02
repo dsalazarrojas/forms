@@ -1,66 +1,42 @@
-# new_tenant_leaserealtor - Help Guide
+# New Tenant Lease Agreement Details - Help Guide
+
 ## Purpose
-This form is used to create and manage new tenant lease agreements for rental properties.
+
+This form collects the information needed to prepare a new tenant lease agreement for a rental property. It captures the tenant's identity and contact details, the property being leased, the lease term and dates, and the financial terms such as monthly rent and security deposit. Landlords and property managers use it to gather the details before drafting the lease for signature.
 
 ## How To Complete This Form
 
-1. Click on the "Start Date" field to select the start date of the lease period.
-2. Click on the "End Date" field to select the end date of the lease period.
-3. Select the "Lease Start Date" to set the date when the lease is scheduled to begin.
-4. Enter the "Rent" amount for the lease period.
-5. Choose the "Lease Term" from the options provided (30, 60, or 90 days).
-6. Enter the "Move In Date" when the tenant is scheduled to move in.
-7. Enter the "Move Out Date" when the tenant is scheduled to move out.
-8. Select the "Unit Type" to indicate the type of unit being leased (1, 2, or 3 bedrooms).
-9. Select the "Unit Size" to indicate the size of the unit being leased (1-2, 3-4, or 5-6 rooms).
-10. Choose the "Rent Frequency" to indicate how frequently the rent is paid (weekly, monthly, or bi-weekly).
-11. Select the "Move In Condition" to indicate the state of the unit when the tenant moves in (vacant, furnished, or partially furnished).
-12. Enter the "Lease Amount" for the entire lease period.
-13. Enter the "Deposit" amount for the lease.
-14. Select "Yes" or "No" for "Rent Frequency (frequency)" to indicate if rent frequency is relevant for this lease.
-15. Enter the interval at which the rent is paid for "Rent Frequency (interval)" if "Rent Frequency (frequency)" is "Yes".
-16. Enter the "Tenant ID" of the tenant leasing the unit.
-17. Enter the "Property ID" of the property being leased.
-18. Enter the "Lease ID" for the lease agreement.
-19. Enter the "Landlord ID" of the landlord or property manager.
-20. Select the "Rent Frequency Type" to indicate how the rent is paid (weekly, monthly, or bi-weekly).
-21. Select the "Unit Type" to indicate the type of unit being leased (1, 2, or 3 bedrooms).
-22. Select the "Unit Size" to indicate the size of the unit being leased (1-2, 3-4, or 5-6 rooms).
-23. Enter the "Tenant Address" of the tenant leasing the unit.
-24. Enter the "Property Address" of the property being leased.
-25. Enter any additional "Notes" about the lease.
+1. Enter the tenant's full legal name, email, and phone number.
+2. Enter the tenant's current address only if it differs from the rental property.
+3. Enter the full address of the property being leased and select the unit type.
+4. Set the lease start date and, if the term is fixed, the lease end date.
+5. Select the lease term, then enter the move-in date.
+6. Enter the agreed monthly rent and the day of the month rent is due.
+7. Enter the security deposit amount.
+8. Select the unit's condition at move-in, which utilities are included, and whether pets or parking are part of the arrangement.
+9. Add any additional notes, then submit the details.
 
 ## Field-by-Field Explanation
 
-* **Start Date** (`start_date`, date, required): Enter the start date of the lease period.
-* **End Date** (`end_date`, date, required): Enter the end date of the lease period.
-* **Lease Start Date** (`lease_start_date`, date, required): Enter the date when the lease is scheduled to begin.
-* **Rent** (`rent`, number, required): Enter the rent amount for the lease period.
-* **Lease Term** (`lease_term`, select_one, required): Select the duration of the lease from 30, 60, or 90 days.
-* **Move In Date** (`move_in_date`, date, required): Enter the date when the tenant is scheduled to move in.
-* **Move Out Date** (`move_out_date`, date, required): Enter the date when the tenant is scheduled to move out.
-* **Unit Type** (`unit_type`, select_multiple, required): Select the type of unit being leased (1, 2, or 3 bedrooms).
-* **Unit Size** (`unit_size`, select_multiple, required): Select the size of the unit being leased (1-2, 3-4, or 5-6 rooms).
-* **Rent Frequency** (`rent_frequency`, select_one, required): Choose how frequently the rent is paid (weekly, monthly, or bi-weekly).
-* **Move In Condition** (`move_in_condition`, select_multiple, required): Select the state of the unit when the tenant moves in (vacant, furnished, or partially furnished).
-* **Lease Amount** (`lease_amount`, number, required): Enter the lease amount for the entire lease period.
-* **Deposit** (`deposit`, number, required): Enter the deposit amount for the lease.
-* **Rent Frequency (frequency)** (`rent_frequency_frequency`, select_one, required): Select "Yes" or "No" to indicate if rent frequency is relevant for this lease.
-* **Rent Frequency (interval)** (`rent_frequency_interval`, number, required): Enter the interval at which the rent is paid for "Rent Frequency (frequency)" is "Yes".
-* **Tenant ID** (`tenant_id`, number, required): Enter the ID of the tenant leasing the unit.
-* **Property ID** (`property_id`, number, required): Enter the ID of the property being leased.
-* **Lease ID** (`lease_id`, number, required): Enter the ID of the lease agreement.
-* **Landlord ID** (`landlord_id`, number, required): Enter the ID of the landlord or property manager.
-* **Rent Frequency Type** (`rent_frequency_type`, select_one, required): Select how the rent is paid (weekly, monthly, or bi-weekly).
-* **Unit Type** (`unit_type`, select_multiple, required): Select the type of unit being leased (1, 2, or 3 bedrooms).
-* **Unit Size** (`unit_size`, select_multiple, required): Select the size of the unit being leased (1-2, 3-4, or 5-6 rooms).
-* **Tenant Address** (`tenant_address`, text, required): Enter the address of the tenant leasing the unit.
-* **Property Address** (`property_address`, text, required): Enter the address of the property being leased.
-* **Notes** (`notes`, text, required): Enter any additional notes about the lease.
+* **Tenant Full Name** (required): The full legal name of the person who will be on the lease.
+* **Tenant Email** (required): Email address for lease documents and notices.
+* **Tenant Phone** (required): A phone number where the tenant can be reached.
+* **Current Address**: The tenant's current address if it differs from the property.
+* **Rental Property Address** (required): The full address of the property being leased.
+* **Unit Type** (required): Studio, 1 Bedroom, 2 Bedroom, 3 Bedroom, or larger.
+* **Lease Start Date** (required): When the lease term begins.
+* **Lease End Date**: When the lease term ends. Leave blank for month-to-month.
+* **Lease Term** (required): The length of the lease, from month-to-month to 24 months.
+* **Move-In Date** (required): The date the tenant plans to move in.
+* **Monthly Rent** (required): The agreed monthly rent amount.
+* **Rent Due Day**: The day of the month rent is due.
+* **Security Deposit** (required): The deposit agreed for the lease.
+* **Condition on Move-In**: Whether the unit is furnished, partially furnished, or unfurnished.
+* **Utilities Included in Rent**: Which utilities, if any, are covered by the rent.
+* **Pets Allowed**: Whether pets are allowed, with or without an additional deposit.
+* **Parking Included**: Whether parking is included or costs extra.
+* **Additional Notes**: Any other lease details worth recording.
 
-## Tips
+## Before Publishing
 
-* Make sure to enter accurate and complete information in all fields.
-* Review the form carefully before submitting it.
-* If you are unsure about any field, consult the relevant authorities or seek guidance from a real estate professional.
-* Double-check the lease details to ensure accuracy and compliance with the lease terms and conditions.
+A lease is a legally significant document, so have the final agreement reviewed by a qualified attorney or property manager before it is used. Confirm with your landlord or management team that the rent, deposit, lease term, and included utilities on this form match the terms you actually offer, and that any tenant data collected is stored and retained per your local data-protection rules. Do not use this form to collect sensitive personal data such as bank account or social security numbers. This template is a data-collection aid only and is not a legal document or a substitute for legal advice.

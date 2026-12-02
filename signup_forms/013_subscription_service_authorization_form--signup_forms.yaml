@@ -1,185 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: subscription_service_authorization_form
+    title: Subscription Service Authorization Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: first_name
+      label: First Name
+      hint: The name of the person requesting the subscription.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: service_selection
-      label: service_selection
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
+      name: last_name
+      label: Last Name
+      hint: The last name of the person requesting the subscription.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: subscription_terms
-      label: subscription_terms
-      hint: null
-      type: note
+      name: email
+      label: Email Address
+      hint: A working email for account setup, invoices, and renewal notices.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number in case we need to reach you about the subscription.
       type: text
       options: []
       required: false
     - id: 5
-      name: payment_type
-      label: Payment Type
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      required: true
-    - id: 6
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 8
-      name: timezone
-      label: Timezone
-      hint: null
+      name: organization
+      label: Company or Organization
+      hint: The organization this subscription will be billed to, if applicable.
       type: text
       options: []
+      required: false
+    - id: 6
+      name: service_selection
+      label: Service Plan
+      hint: Select the plan you are authorizing.
+      type: select_one
+      options:
+      - Basic
+      - Standard
+      - Premium
+      - Enterprise
       required: true
-    - id: 9
-      name: timezone_offset
-      label: Timezone Offset
-      hint: null
-      type: number
+    - id: 7
+      name: payment_method
+      label: Payment Method
+      hint: Select how you plan to pay for this subscription.
+      type: select_one
+      options:
+      - Credit or Debit Card
+      - Bank Transfer
+      - PayPal
+      - Other
+      required: true
+    - id: 8
+      name: billing_email
+      label: Billing Email
+      hint: An email where invoices and receipts should be sent, if different from your account email.
+      type: email
       options: []
-      required: true
+      required: false
+    - id: 9
+      name: billing_address
+      label: Billing Address
+      hint: The street address associated with your payment method.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: timezone_offset_hh
-      label: Timezone Offset HH
-      hint: null
-      type: number
+      name: start_date
+      label: Subscription Start Date
+      hint: The date this subscription should begin (MM/DD/YYYY).
+      type: date
       options: []
       required: true
     - id: 11
-      name: timezone_offset_mm
-      label: Timezone Offset MM
-      hint: null
-      type: number
+      name: end_date
+      label: Subscription End Date
+      hint: The date this subscription should end (MM/DD/YYYY).
+      type: date
       options: []
       required: true
     - id: 12
-      name: timezone_offset_ss
-      label: Timezone Offset SS
-      hint: null
-      type: number
-      options: []
+      name: timezone
+      label: Timezone
+      hint: Your timezone so renewal and billing dates are correct for you.
+      type: select_one
+      options:
+      - Eastern Time
+      - Central Time
+      - Mountain Time
+      - Pacific Time
+      - Greenwich Mean Time
+      - Other
       required: true
     - id: 13
-      name: timezone_offset_ss
-      label: Timezone Offset SS
-      hint: null
-      type: number
-      options: []
+      name: accept_terms
+      label: I Accept the Subscription Terms and Conditions
+      hint: Read the subscription terms before accepting.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 14
-      name: timezone_offset_s
-      label: Timezone Offset S
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 15
-      name: timezone_offset_m
-      label: Timezone Offset M
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 16
-      name: timezone_offset_d
-      label: Timezone Offset D
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: timezone_offset_h
-      label: Timezone Offset H
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: timezone_offset_t
-      label: Timezone Offset T
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: timezone_offset_b
-      label: Timezone Offset B
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: timezone_offset_c
-      label: Timezone Offset C
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: timezone_offset_o
-      label: Timezone Offset O
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: timezone_offset_a
-      label: Timezone Offset A
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: timezone_offset_z
-      label: Timezone Offset Z
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: timezone_offset_w
-      label: Timezone Offset W
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: user_notes
-      label: User Notes
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else we should know about this subscription request.
+      type: text
       options: []
       required: false

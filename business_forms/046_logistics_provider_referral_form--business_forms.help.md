@@ -1,23 +1,22 @@
-# logistics_provider_referral_form - Help Guide
+# Logistics Provider Referral - Help Guide
+
 ## Purpose
-The logistics provider referral form is used to gather information about logistics providers for business use. This includes details such as contact person, email, phone number, services offered, experience, and more.
+This form lets existing contacts refer a logistics provider — such as a freight, warehousing, or last-mile partner — to your procurement team. It is used by employees, clients, or partners who have seen a provider perform well and want to recommend them. The form captures company identity, services, and the referrer's assessment so the team can vet the provider.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-*   Start by selecting the logistcs providers that you would like to refer to.
-*   Enter the contact person's name and email address.
-*   Provide the phone number and any additional services that the provider offers.
-*   Indicate the provider's experience level.
-*   Add any relevant notes about the provider.
-*   Finally, confirm whether the submission is made by you or someone else.
+1. Enter the logistics company's full name and its primary contact's name, email, and phone.
+2. Describe the services the provider offers and how long you have worked with them.
+3. Explain why you recommend them and enter your own name so procurement can follow up if needed.
 
 ## Field-by-Field Explanation
-*   **Logistcs Providers**: This field is a select multiple field that allows you to choose one or more logistcs providers. Choose the providers you would like to refer to from the available options.
-*   **Contact Person**: Enter the name of the contact person associated with the logistcs provider. This field is a text field.
-*   **Email**: Enter the email address of the contact person. This field is an email field that requires a valid email address format.
-*   **Phone Number**: Enter the phone number of the contact person. This field is a text field.
-*   **Services**: List any additional services offered by the logistcs provider. This field is a text field.
-*   **Experience**: Choose the experience level of the logistcs provider. This field is a select one field with options "Yes" and "No".
-*   **Note**: Add any additional notes or comments about the logistcs provider. This field is a note field.
-*   **Submitted By**: Confirm whether you or someone else submitted the referral form. This field is a select one field with options "Yes" and "No".
+* **Logistics Company Name** (`provider_company_name`, text, required): Who you are referring.
+* **Contact Person** (`contact_person`, text, required): Main contact at the provider.
+* **Contact Email** (`email`, email, required): Best email for outreach.
+* **Contact Phone** (`phone_number`, text, optional): Direct or dispatch number.
+* **Services Offered** (`services`, text, required): For example warehousing, cold-chain, or last-mile delivery.
+* **How Long Have You Worked With Them?** (`experience`, select_one, required): Relationship duration including referral-only option.
+* **Why Are You Recommending This Provider?** (`referral_reason`, text, required): Observed strengths.
+* **Your Name (Referrer)** (`submitted_by`, text, required): Person making the referral.
+
+## Before Publishing
+A referral is not a vetting decision — route submissions to procurement for due diligence on insurance, compliance, and capacity before any contract is offered. Confirm that contact details are shared only with authorized staff and that the recommended provider will be contacted with consent. Replace generic examples in hints with the service categories your operation actually sources.

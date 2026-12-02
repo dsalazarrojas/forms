@@ -1,41 +1,38 @@
-# post_trip_report_form - Help Guide
+# Post-Trip Report Form - Help Guide
 
 ## Purpose
-This form is used to gather information about a trip, including trip details, customer feedback, and agent notes. It's a crucial tool for travel agents to record and review trip experiences, allowing them to improve their services and customer satisfaction.
+
+This form lets a travel agent record what happened on a trip shortly after it ends, so the agency can review and improve future tours. The agent uses it to capture trip details, the customer's feedback and rating, and the agent's own observations. The form collects the booking reference, destination and dates, trip type and status, customer contact information, satisfaction answers, and notes on incidents or follow-up items.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Enter the trip details, including the start and end dates.
-* Provide feedback and comments as a customer, including their name, contact information, and rating of the trip.
-* Rate your level of satisfaction with the trip and provide comments.
-* Enter the trip status, which can be Completed, In Progress, or Not Started.
-* Add any additional notes or comments as the travel agent, customer, or both.
+1. Enter the booking or trip reference if you have one, then your own name as the agent completing the report.
+2. Record the customer's name and contact details.
+3. Add the destination, start and end dates, trip type, and current trip status.
+4. Note the tour supervisor and any feedback for them, plus any incidents or issues that still need follow-up.
+5. Capture the customer's satisfaction level, rating, and comments.
+6. Add your own notes and an overall assessment, then submit.
 
 ## Field-by-Field Explanation
-* **trip_details**: Enter the basic information about the trip, including the start and end dates.
-* **tour_supervisor_comments**: Enter any comments or feedback about the tour supervisor.
-* **customer_name**: Enter the customer's name.
-* **customer_contact**: Enter the customer's contact information.
-* **travel_agent**: Enter the name of the travel agent handling the trip.
-* **trip_start_date**: Select the start date of the trip.
-* **trip_end_date**: Select the end date of the trip.
-* **trip_type**: Select the type of trip (e.g. Day Tour, Overnight Tour, Multi Day Tour, Cruise, or Other).
-* **notes**: Enter any additional notes about the trip.
-* **travel_agent_notes**: Enter any notes or comments from the travel agent.
-* **customer_comments**: Enter any additional comments or feedback from the customer.
-* **customer_satisfaction**: Rate your level of satisfaction with the trip (Very Satisfied, Somewhat Satisfied, Neutral, Somewhat Dissatisfied, or Very Dissatisfied).
-* **customer_comments_2**: Enter any additional comments or feedback from the customer.
-* **travel_agent_comments_2**: Enter any additional notes or comments from the travel agent.
-* **travel_agent_satisfaction**: Rate the travel agent's level of satisfaction with the trip (Very Satisfied, Somewhat Satisfied, Neutral, Somewhat Dissatisfied, or Very Dissatisfied).
-* **customer_rating**: Enter a numerical rating of the trip (e.g. 1-5).
-* **travel_agent_rating**: Enter a numerical rating of the travel agent (e.g. 1-5).
-* **trip_status**: Select the current status of the trip (Completed, In Progress, or Not Started).
-* **trip_status_2**: Select the current status of the trip (Completed, In Progress, or Not Started).
-* **customer_comments_2**: Enter any additional comments or feedback from the customer.
-* **travel_agent_comments_2**: Enter any additional notes or comments from the travel agent.
-* **notes_3**: Enter any additional notes or comments.
-* **travel_agent_comments_2**: Enter any additional notes or comments from the travel agent.
-* **notes_4**: Enter any additional notes or comments.
 
-Note to self: This form is designed to be a template for travel agents to report and review trip experiences. It helps them gather valuable insights and feedback from customers, which can be used to improve their services and customer satisfaction.
+* **Booking or Trip Reference**: Optional; the reference that ties this report to the booking record.
+* **Travel Agent Name**: The agent who filled out and is responsible for this report.
+* **Customer Name**: The customer who took the trip.
+* **Customer Contact**: Optional; an email or phone number for follow-up.
+* **Trip Destination**: Where the trip went.
+* **Trip Start Date**: The day the trip began.
+* **Trip End Date**: The day the trip ended.
+* **Trip Type**: The kind of trip booked (day, overnight, multi-day, cruise, or other).
+* **Trip Status**: Whether the trip was completed, is in progress, or was cancelled.
+* **Tour Supervisor**: The person who led the trip, if applicable.
+* **Tour Supervisor Comments**: Feedback for or about the supervisor.
+* **Incidents or Issues**: Delays, complaints, or anything that needs follow-up.
+* **Customer Satisfaction**: The customer's overall satisfaction with the trip.
+* **Customer Comments**: Comments the customer shared about the experience.
+* **Customer Rating (1-5)**: A 1 to 5 rating if the customer gave one.
+* **Travel Agent Notes**: The agent's own observations on how the trip was run.
+* **Overall Assessment**: A short summary of what went well and what to improve next time.
+
+## Before Publishing
+
+This form is a working record for internal review, so it should not be shared with customers as an official assessment of their trip. Satisfaction answers and ratings are the customer's subjective opinions, not a guarantee of future service quality, so avoid using them as the only measure of a tour's success. If the report includes customer contact details, keep it internal and follow your agency's data-protection and retention policies. Before distributing the report to management, decide who is responsible for following up on any incidents or issues listed.

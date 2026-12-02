@@ -1,135 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: shopping_mall_experience_feedback_form
+    title: Shopping Mall Experience Feedback Form
     pages:
     - id: 1
-      name: page_1
-      label: shopping_mall_visit
-      hint: null
-      type: number
+      name: visit_date
+      label: Date of Visit
+      hint: The date you last visited the shopping mall.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: store_staff_helpfulness
-      label: were_store_staff_helpful
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: store_staff_helpful
+      label: Were Store Staff Helpful
+      hint: Whether you received helpful assistance during your visit.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Somewhat
+      required: true
     - id: 3
-      name: store_staff_helpfulness_level
-      label: how_helpful_were_store_staff
-      hint: null
+      name: staff_helpfulness_rating
+      label: How Helpful Were the Store Staff
+      hint: Rate the helpfulness of the staff you interacted with.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Very helpful
+      - Helpful
+      - Neutral
+      - Not helpful
+      required: true
     - id: 4
-      name: store_clarity
-      label: how_clearly_was_store_clarity
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: product_info
-      label: product_info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: overall_satisfaction
-      label: overall_satisfaction
-      hint: null
+      name: store_information_clarity
+      label: Clarity of Store Information
+      hint: How clearly the signs, pricing, and store information were presented.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Very clear
+      - Clear
+      - Somewhat clear
+      - Unclear
+      required: true
+    - id: 5
+      name: mall_cleanliness
+      label: Cleanliness of the Mall
+      hint: How clean you found the common areas, restrooms, and stores.
+      type: select_one
+      options:
+      - Very clean
+      - Clean
+      - Somewhat clean
+      - Not clean
+      required: true
+    - id: 6
+      name: wayfinding
+      label: Ease of Finding Your Way
+      hint: How easy it was to navigate to the stores and facilities you needed.
+      type: select_one
+      options:
+      - Easy
+      - Somewhat easy
+      - Difficult
+      required: true
     - id: 7
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Your overall satisfaction with this visit to the mall.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      required: true
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: comments
+      label: Comments
+      hint: Any additional feedback about your experience.
+      type: text
       options: []
       required: false
     - id: 9
-      name: phone
-      label: phone
-      hint: null
+      name: name
+      label: Your Name
+      hint: Optional — your name, if you would like to be identified.
       type: text
       options: []
       required: false
     - id: 10
-      name: name
-      label: name
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Optional — an email address if you would like us to follow up.
+      type: email
       options: []
       required: false
     - id: 11
-      name: submit
-      label: submit
-      hint: null
+      name: phone
+      label: Phone
+      hint: Optional — a phone number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 12
-      name: page_2
-      label: additional_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: customer_info
-      label: customer_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: page_3
-      label: contact_us
-      hint: null
+      name: follow_up
+      label: Would You Like a Follow-Up
+      hint: Whether you want the mall team to contact you about your feedback.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: page_3
-      label: contact_us
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
-      name: page_4
-      label: follow_up
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
       required: false

@@ -1,191 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: taylor_attili_photography
+    title: Wedding Photography Booking Contract
     pages:
     - id: 1
-      name: photographer_name
-      label: Photography Wedding Contract
-      hint: null
+      name: client_name
+      label: Client Full Name
+      hint: Enter the primary client name for the contract
       type: text
       options: []
       required: true
     - id: 2
-      name: client_name
-      label: Client Name
-      hint: null
+      name: partner_name
+      label: Partner Full Name
+      hint: Enter the second client name if applicable
       type: text
       options: []
       required: false
     - id: 3
+      name: email
+      label: Email Address
+      hint: Enter the email where we should send the contract and confirmations
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_number
+      label: Phone Number
+      hint: Enter a phone number for day-of coordination
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: wedding_date
       label: Wedding Date
-      hint: null
+      hint: Select the date of the wedding
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 6
       name: ceremony_time
-      label: Ceremony Time
-      hint: null
+      label: Ceremony Start Time
+      hint: Enter the scheduled start time of the ceremony
       type: time
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 7
       name: ceremony_location
       label: Ceremony Location
-      hint: null
+      hint: Enter the venue name and city for the ceremony
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 8
       name: reception_location
       label: Reception Location
-      hint: null
+      hint: Enter the venue name and city for the reception if different from the ceremony
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 9
       name: package_selected
       label: Package Selected
-      hint: null
+      hint: Choose the photography package you are booking
       type: select_one
       options:
       - Basic
       - Deluxe
       - Platinum
-      required: false
-    - id: 8
+      required: true
+    - id: 10
       name: services_selected
-      label: Services Selected
-      hint: null
+      label: Additional Services
+      hint: Check any add-on services you would like included
       type: select_multiple
       options:
-      - Portrait
-      - Engagement
-      - Wedding
-      required: false
-    - id: 9
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      - Engagement Session
+      - Bridal Portrait Session
+      - Second Photographer
+      - Album and Prints
       required: false
     - id: 11
-      name: signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
+      name: payment_method
+      label: Preferred Payment Method
+      hint: Choose how you would like to handle the deposit and balance
+      type: select_one
+      options:
+      - Bank Transfer
+      - Credit Card
+      - Check
       required: false
     - id: 12
-      name: review
-      label: Review
-      hint: null
+      name: special_requests
+      label: Special Requests and Notes
+      hint: Share must-have shots, timeline notes, or anything else we should know
       type: text
       options: []
       required: false
     - id: 13
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: contract_agreement
+      label: Contract Agreement
+      hint: Confirm that you have read and agree to the booking terms described in the guide above
+      type: select_one
+      options:
+      - I Agree to the Booking Terms
+      - I Do Not Agree - Please Contact Me
+      required: true
     - id: 14
-      name: review_signature
-      label: Reviewer's Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: payment_terms_date
-      label: Payment Terms Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: payment_terms_amount
-      label: Payment Terms Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: payment_terms_method
-      label: Payment Terms Method
-      hint: null
-      type: select_one
-      options:
-      - Check
-      - Credit Card
-      - Bank Transfer
-      required: false
-    - id: 19
-      name: payment_terms_terms
-      label: Payment Terms Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
       name: client_signature
-      label: Client's Signature
-      hint: null
+      label: Client Signature
+      hint: Type your full legal name as your electronic signature
       type: text
       options: []
-      required: false
-    - id: 21
-      name: photographer_signature
-      label: Photographer's Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: date
-      label: Date
-      hint: null
+      required: true
+    - id: 15
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date you are signing this booking
       type: date
       options: []
-      required: false
-    - id: 23
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: contract_review
-      label: Review and Sign
-      hint: null
-      type: select_one
-      options:
-      - Accept
-      - Decline
-      required: false
-    - id: 25
-      name: contract_review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

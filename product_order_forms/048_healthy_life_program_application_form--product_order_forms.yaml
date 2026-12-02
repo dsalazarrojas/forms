@@ -1,183 +1,114 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: healthy_life_program_application_form
+    title: Healthy Life Program Application Form
     pages:
     - id: 1
-      name: contact_details
-      label: contact_details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: previous_experience
-      label: previous_experience
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Enter your email address so we can send you program updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: main_motivation
-      label: main_motivation
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number where we can reach you, if needed.
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_details_hint
-      label: contact_details_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: previous_experience_hint
-      label: previous_experience_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: main_motivation_hint
-      label: main_motivation_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: product_details
-      label: product_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: product_details_hint
-      label: product_details_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: contact_information
-      label: contact_information
-      hint: null
+      name: age
+      label: Age
+      hint: Enter your age in years.
       type: number
       options: []
-      required: false
-    - id: 10
-      name: previous_experience_with_product
-      label: previous_experience_with_product
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: main_motivation_hint
-      label: main_motivation_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: product_description
-      label: product_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: contact_details_label
-      label: contact_details_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: previous_experience_label
-      label: previous_experience_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: main_motivation_label
-      label: main_motivation_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_information_label
-      label: contact_information_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: product_details_label
-      label: product_details_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: product_order_form_label
-      label: product_order_form_label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: product_order_form_hint
-      label: product_order_form_hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: product_id
-      label: product_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: product_name
-      label: product_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: product_description
-      label: product_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: product_price
-      label: product_price
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: contact_information_type
-      label: contact_information_type
-      hint: null
+      required: true
+    - id: 5
+      name: contact_type
+      label: Contact Type
+      hint: Select whether this is your home or business contact information.
       type: select_one
       options:
       - Home
       - Business
       - Other
       required: true
-    - id: 25
-      name: contact_information_type_hint
-      label: contact_information_type_hint
-      hint: null
+    - id: 6
+      name: previous_experience
+      label: Previous Experience
+      hint: Describe any previous experience you have with this program or similar wellness programs.
       type: text
       options: []
       required: false
+    - id: 7
+      name: main_motivation
+      label: Main Motivation
+      hint: Explain your primary reason for applying to this program.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: health_goals
+      label: Health Goals
+      hint: Describe what you hope to achieve by completing the program.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: health_considerations
+      label: Health Considerations
+      hint: Note any injuries, conditions, or limitations we should be aware of. This helps us adjust your plan.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: program_length
+      label: Preferred Program Length
+      hint: Select how long you would like your program to last.
+      type: select_one
+      options:
+      - 4 Weeks
+      - 8 Weeks
+      - 12 Weeks
+      - Undecided
+      required: true
+    - id: 11
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Select how you learned about the program.
+      type: select_one
+      options:
+      - Internet Search
+      - Social Media
+      - Friend or Family
+      - Advertisement
+      - Other
+      required: false
+    - id: 12
+      name: terms_consent
+      label: Program Terms Consent
+      hint: Confirm that you have read and agree to the program terms and conditions.
+      type: select_one
+      options:
+      - I agree to the program terms and conditions
+      - I need to review the terms first
+      required: true

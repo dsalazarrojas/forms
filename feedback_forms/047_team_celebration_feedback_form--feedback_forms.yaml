@@ -4,55 +4,50 @@ inputSchema:
     title: Team Celebration Feedback Form
     pages:
     - id: 1
-      name: team_celebration_feedback_form
-      label: celebration
-      hint: null
+      name: favorite_moments
+      label: What were your favorite moments of the celebration?
+      hint: Describe the highlights that stood out to you most.
       type: text
       options: []
       required: false
     - id: 2
-      name: feedback_questions
-      label: What were your favorite moments?
-      hint: Tell us about your favorite moments
-      type: text
-      options: []
+      name: enjoyed_activities
+      label: Which activities did you enjoy the most?
+      hint: Select all the parts of the celebration you liked best.
+      type: select_multiple
+      options:
+      - Games and icebreakers
+      - Food and drinks
+      - Awards and recognition
+      - Music and dancing
+      - Team photos
+      - Other
       required: false
     - id: 3
-      name: team_celebration_feedback_form
-      label: How could we improve the celebration?
-      hint: null
+      name: takeaways
+      label: What did you take away from the celebration?
+      hint: Mention anything new you learned or appreciated about your teammates.
       type: text
       options: []
       required: false
     - id: 4
-      name: feedback_questions
-      label: What did you learn from the celebration?
-      hint: Think about what new skills or insights you gained
+      name: overall_rating
+      label: How would you rate the celebration overall?
+      hint: Use a scale of 1 to 5, where 1 is not enjoyable and 5 is outstanding.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: improvements
+      label: How could we improve future celebrations?
+      hint: Share suggestions for activities, food, timing, or location.
       type: text
       options: []
       required: false
-    - id: 5
-      name: favorite_participants
-      label: favorite_participants
-      hint: Who were your favorite participants?
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 6
-      name: favorite_participants
-      label: favorite_participants_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: team_celebration_feedback_form
-      label: How would you rate the celebration overall?
-      hint: Scale of 1-5
-      type: number
+      name: additional_comments
+      label: Anything else you would like to share?
+      hint: Optional; add any extra thoughts for the organizing team.
+      type: text
       options: []
       required: false

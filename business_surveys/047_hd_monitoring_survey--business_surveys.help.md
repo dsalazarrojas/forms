@@ -1,36 +1,45 @@
-# hd_monitoring_survey - Help Guide
+# HD Monitoring Service Customer Survey — Help Guide
+
 ## Purpose
-This form is a survey for customers to provide feedback and information about their experience with the service offered by the business. It aims to monitor and improve the service by understanding customer usage and satisfaction.
+This survey collects candid feedback from customers of the HD monitoring service about camera reliability, alert quality, and agent response. It is sent to current subscribers after at least six months of service, when they have enough history to rate fairly. Responses show the operations team which plans, camera setups, and alert settings are working and which generate repeat complaints. If you ask for one, it also gets you a free service review call.
 
 ## How To Complete This Form
-To complete this form, simply follow these steps:
-
-1. Select the type of service you use from the "Service Type" dropdown menu.
-2. Enter your name in the "Name" field.
-3. If you have a contact email address, enter it in the "Email" field.
-4. If you have a phone number, enter it in the "Phone Number" field.
-5. Choose how you perceive the quality of service you receive from the "Quality of Service" dropdown menu.
-6. Describe how often you use the service in the "Service Type Frequency" dropdown menu.
-7. Select how often you send emails to the business in the "Email Frequency" dropdown menu.
-8. If you would like to request a service, select "True" in the "Would you like to request a service?" question.
-9. If you have any additional comments or feedback, you can type them in the "Additional Comments" field.
+1. Pick the plan that matches your monthly statement — if you are unsure, choose the closest match.
+2. Rate overall service quality based on the last six months, not just a recent bad night.
+3. Answer the usage questions honestly; "rarely check my cameras" is exactly the kind of answer that triggers useful outreach.
+4. Leave contact details only if you want a callback or have an issue worth following up.
 
 ## Field-by-Field Explanation
+### Which Service Do You Have?
+Your plan type: full monitoring with live agent response, self-monitored cameras, alarm-only, or video doorbell. This lets operations read results per product line.
 
-* **Service Type** (`service_type`, select_one): This field allows you to choose the type of service you use.
-* **Name** (`name`, text): Enter your name to help us know who you are.
-* **Email** (`email`, email): If you have a contact email address, enter it here.
-* **Phone Number** (`phone_number`, text): If you have a phone number, enter it here.
-* **Quality of Service** (`service_quality`, select_one): Choose how you perceive the quality of service you receive.
-* **Additional Comments** (`comment`, note): Use this field to provide any additional comments or feedback.
-* **How often do you use HD Monitoring Service?** (`service_type_frequency`, select_one): Describe how often you use the service.
-* **How often do you send emails?** (`email_frequency`, select_one): Select how often you send emails to the business.
-* **Would you like to request a service?** (`service_request`, select_one): If you would like to request a service, select "True".
-* **Phone Number** (`phone_number`, text): Enter your phone number if you have one.
-* **Service Type Frequency** (`service_type_frequency`, select_one): This field is not clearly labeled, but likely asks for the frequency of using the service. It is recommended to choose how often you use the service.
+### Your Name
+Optional. Only needed alongside a callback request.
 
-**Tips**
+### Email Address
+Optional. Used solely to follow up on a specific issue you describe.
 
-* Please answer each question honestly and to the best of your ability.
-* If you have any questions or concerns, feel free to contact us.
-* Your feedback is highly appreciated and will help us improve our service.
+### Phone Number
+Optional. Only used for the service review call you request in the last question.
+
+### Overall Service Quality
+The headline rating, covering camera uptime, alert accuracy, and agent response over the past six months. Required because it anchors everything else in the analysis.
+
+### About This Survey
+A static note on length and what happens to your answers: monthly review by operations, recurring issues escalated to the monitoring station. Nothing is recorded here.
+
+### How Often You Check Your Camera Feeds
+How often you actually view live or recorded footage. Low usage often signals placement or usability problems rather than apathy — tell us either way.
+
+### Are Our Alert Emails Useful?
+Whether alert emails describe events you needed to know about. High "rarely useful" responses trigger threshold retuning; "I don't receive them" flags a delivery problem.
+
+### Would You Like a Service Review Call?
+A 20-minute call with a technician or account specialist covering camera placement, alert settings, and whether your plan still fits your property. Choose "Yes" only if you include contact details.
+
+## Before publishing
+- Send this only to subscribers with enough tenure to answer fairly — the six-month minimum is built into the questions, so new signups will misread them.
+- Keep contact fields optional wherever this is distributed; requiring them suppresses the critical feedback most useful to operations.
+- Satisfaction results describe customer sentiment only. Do not use them in marketing as evidence of security effectiveness or break-in prevention — there is no data linkage behind such a claim.
+- If you share aggregated results with the third-party monitoring station, make sure your privacy notice to customers says so before publishing this form.
+- Consider adding a net-promoter question in a future cycle rather than squeezing it into this form's fixed structure.

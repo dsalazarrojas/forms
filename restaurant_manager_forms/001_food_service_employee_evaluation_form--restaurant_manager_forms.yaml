@@ -1,184 +1,149 @@
 inputSchema:
   type: object
   properties:
-    title: <string>
+    title: Food Service Employee Performance Evaluation
     pages:
     - id: 1
-      name: employee_id
-      label: Employee Id
-      hint: null
-      type: number
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the employee being evaluated
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: evaluation_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: supervisor_name
-      label: Supervisor Name
-      hint: null
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee ID or payroll number if known
       type: text
       options: []
       required: false
-    - id: 4
-      name: supervisor_email
-      label: Supervisor Email
-      hint: null
-      type: email
+    - id: 3
+      name: job_title
+      label: Job Title
+      hint: For example, Line Cook, Server, Dishwasher, Shift Lead
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Date the evaluation meeting took place
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: employee_name
-      label: Employee Name
-      hint: null
+      name: evaluation_period
+      label: Evaluation Period
+      hint: Enter the period covered, for example March to May 2025
       type: text
       options: []
       required: false
     - id: 6
-      name: feedback
-      label: Feedback
-      hint: null
+      name: supervisor_name
+      label: Evaluator Name
+      hint: Name of the manager or supervisor completing this evaluation
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: rating
-      label: Rating
-      hint: Please rate from 1 to 10
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: employee_comment
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: Email
-      hint: null
+      name: supervisor_email
+      label: Evaluator Email
+      hint: Work email where the completed evaluation summary can be sent
       type: email
       options: []
       required: false
+    - id: 8
+      name: overall_rating
+      label: Overall Performance Rating
+      hint: Select the rating that best reflects overall performance this period
+      type: select_one
+      options:
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: true
+    - id: 9
+      name: attendance_reliability
+      label: Attendance and Reliability
+      hint: How consistently the employee arrives on time and covers shifts as scheduled
+      type: select_one
+      options:
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: false
+    - id: 10
+      name: customer_service
+      label: Customer Service and Teamwork
+      hint: Friendliness, communication, and cooperation with guests and coworkers
+      type: select_one
+      options:
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: false
+    - id: 11
+      name: food_safety_compliance
+      label: Food Safety and Cleanliness
+      hint: Adherence to hygiene, food handling, and station-cleanliness standards
+      type: select_one
+      options:
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: false
     - id: 12
-      name: phone
-      label: Phone
-      hint: null
+      name: strengths
+      label: Key Strengths
+      hint: List two or three specific strengths demonstrated during this period
       type: text
       options: []
       required: false
     - id: 13
-      name: goals
-      label: Goals
-      hint: null
+      name: development_areas
+      label: Areas For Development
+      hint: Describe skills or behaviors to improve before the next review
       type: text
       options: []
       required: false
     - id: 14
-      name: strengths
-      label: Strengths
-      hint: null
+      name: goals
+      label: Goals For Next Period
+      hint: Enter agreed goals, for example obtain food handler recertification by June
       type: text
       options: []
       required: false
     - id: 15
-      name: challenges
-      label: Challenges
-      hint: null
+      name: action_plan
+      label: Action Plan and Support
+      hint: Training, coaching, or schedule changes the manager will provide
       type: text
       options: []
       required: false
     - id: 16
-      name: suggestions
-      label: Suggestions
-      hint: null
+      name: employee_comments
+      label: Employee Comments
+      hint: Space for the employee to add a response or comment on the evaluation
       type: text
       options: []
       required: false
     - id: 17
-      name: prophets
-      label: Prophets
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: performance
-      label: Performance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: development_areas
-      label: Development Areas
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: action_plan
-      label: Action Plan
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: follow_up
-      label: Follow-up
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: evaluation_date
-      label: Evaluation Date
-      hint: null
+      name: follow_up_date
+      label: Follow Up Date
+      hint: When you will meet again to review progress on goals
       type: date
       options: []
       required: false
-    - id: 23
-      name: evaluation_status
-      label: Evaluation Status
-      hint: null
+    - id: 18
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Both parties confirm they reviewed this evaluation together
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
-      name: evaluation_completed
-      label: Completed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Employee and Manager Have Reviewed This Evaluation
+      - Manager Review Only — Employee Not Yet Available
+      required: true

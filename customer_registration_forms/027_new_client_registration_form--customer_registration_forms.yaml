@@ -1,61 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: new_client_registration_form
+    title: New Client Registration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your given name as you would like our team to use it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your family name so we can keep your client record accurate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email address where confirmations and account updates should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Add a number we can use for quick questions or time-sensitive confirmations.
       type: text
       options: []
       required: false
     - id: 5
       name: life_status
-      label: Life Status
-      hint: null
-      type: text
-      options: []
+      label: How Did You Hear About Us?
+      hint: Optional. Pick the option that best describes how you found us.
+      type: select_one
+      options:
+      - Google or another search engine
+      - Social media
+      - Referral from a friend or family member
+      - Advertisement
+      - Walked or drove past our location
+      - Other
       required: false
     - id: 6
       name: expectations
-      label: Expectations
-      hint: null
+      label: What Are You Looking For?
+      hint: Describe the product or service you are interested in so we can prepare for your first contact.
       type: text
       options: []
       required: false
     - id: 7
       name: agreement_terms
-      label: Agreement Terms
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Terms of Service Agreement
+      hint: Review our terms of service, then confirm your acceptance to complete registration.
+      type: select_one
+      options:
+      - I Agree
+      - I Do Not Agree
+      required: true
     - id: 8
       name: consent
-      label: Consent
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Marketing Consent
+      hint: Choose whether we may send you news and promotional emails. Service messages are sent either way.
+      type: select_one
+      options:
+      - 'Yes, send me news and offers'
+      - 'No, service messages only'
+      required: true

@@ -1,49 +1,37 @@
-# Electrical Safety Checklist Form - Help Guide
+# Electrical Safety Checklist — Help Guide
+
 ## Purpose
 
-This form is designed to help you assess and document the safety of electrical systems in your area of responsibility. It's intended for regular audits or inspections to ensure compliance with safety standards and regulations.
+This checklist is used by facility managers, safety coordinators, and maintenance staff to document the condition of electrical panels, wiring, lighting, and related systems at a specific location. It records which systems were inspected, the hazard level observed, when the equipment was last checked, and whether corrective action is needed. Completed checklists become part of your preventive maintenance history and help surface repeat problems before they cause outages or injuries.
 
 ## How To Complete This Form
 
-1. Review the "Electrical systems" section to identify the relevant electrical systems to be evaluated.
-2. Provide details about the equipment location where the electrical systems are installed or used.
-3. Conduct a risk assessment for the electrical systems, indicating any potential risks or hazards.
-4. Select the frequency of inspections for the electrical systems, such as daily, weekly, or monthly.
-5. Record the number of days, months, or years since the last inspection.
-6. Provide the date and time of the last inspection, including any comments or additional information.
-7. Indicate the status of the last inspection, such as passed, failed, or pending.
+1. Enter the facility or site name and the exact equipment location you inspected.
+2. Fill in your name and the inspection date.
+3. Select every electrical system you actually examined on this visit.
+4. Choose the risk rating that best matches what you observed.
+5. Record how often this equipment is scheduled for inspection and, if known, the date it was last inspected.
+6. Describe your findings, select the corrective action required, and add details for any repair.
+7. Mark the overall status as Passed, Failed, or Pending re-inspection.
 
 ## Field-by-Field Explanation
 
-* **Introduction**:
-	+ A brief note to introduce the purpose and context of the form.
-* **Electrical systems**:
-	+ Select all the relevant electrical systems to be evaluated (e.g., electrical panel, electrical wiring, lighting).
-* **Equipment Location**:
-	+ Enter the exact location where the electrical systems are installed or used.
-* **Electrical systems Risk Assessment**:
-	+ Evaluate the potential risks or hazards associated with the electrical systems (number value).
-* **Electrical systems inspection frequency**:
-	+ Select the frequency of inspections for the electrical systems (e.g., daily, weekly, monthly).
-* **Electrical systems inspection frequency how many days**:
-	+ Record the exact number of days since the last inspection.
-* **Electrical systems inspection frequency how many months**:
-	+ Record the exact number of months since the last inspection.
-* **Electrical systems inspection frequency how many years**:
-	+ Record the exact number of years since the last inspection.
-* **Electrical systems inspection frequency how many times**:
-	+ Record the total number of times the inspection was performed.
-* **Electrical systems inspection frequency last time**:
-	+ Record the date of the last inspection.
-* **Electrical systems inspection frequency last time time**:
-	+ Record the time of the last inspection.
-* **Electrical systems inspection frequency last time date**:
-	+ Record the date of the last inspection.
-* **Electrical systems inspection frequency last time date time**:
-	+ Record the date and time of the last inspection.
-* **Electrical systems inspection frequency last time date time comment**:
-	+ Add any additional comments or information about the last inspection.
-* **Electrical systems inspection frequency last time date time additional info**:
-	+ Enter any additional information about the last inspection.
-* **Electrical systems inspection frequency last time date time last inspection status**:
-	+ Indicate the status of the last inspection (e.g., passed, failed, pending).
+* **Facility or Site Name**: Building or site where the inspection took place.
+* **Equipment Location**: Room, floor, panel board, or machine inspected — be specific enough that someone else could find it.
+* **Inspector Name**: Person completing the checklist.
+* **Inspection Date**: When the walkthrough was done.
+* **Systems Inspected**: Panels, wiring, lighting, grounding, outlets, or backup power covered this time.
+* **Risk Assessment Rating**: Low, Medium, High, or Critical hazard level based on what you saw.
+* **Required Inspection Frequency**: The cadence your maintenance program calls for, from daily to annually.
+* **Date of Last Inspection**: Previous inspection date if recorded; leave blank if unknown.
+* **Findings and Observations**: Conditions such as scorch marks, exposed wiring, tripped breakers, or damaged fixtures.
+* **Corrective Action Required**: Ranges from "no action needed" to "licensed electrician evaluation needed."
+* **Corrective Action Details**: Repair description, responsible person, and target completion date.
+* **Overall Inspection Status**: Final result of this pass.
+
+## Before Publishing
+
+- This checklist supports your internal safety program; it does not replace an inspection by a licensed electrician and does not by itself demonstrate compliance with OSHA, NFPA 70, or local electrical codes.
+- Any finding rated High or Critical should trigger your lockout/tagout and escalation procedure immediately — do not wait for paperwork to clear.
+- Confirm the frequency options match your actual maintenance schedule before rolling this out to teams.
+- Retain completed checklists according to your company's record-retention policy so trends and repeat findings stay visible over time.

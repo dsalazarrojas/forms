@@ -4,196 +4,103 @@ inputSchema:
     title: Museum Knowledge Assessment
     pages:
     - id: 1
-      name: first_page
-      label: First Page
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Your name, or "Anonymous" if you prefer not to give it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: second_page
-      label: Second Page
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: third_page
-      label: Third Page
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: fourth_page
-      label: Fourth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: fifth_page
-      label: Fifth Page
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: sixth_page
-      label: Sixth Page
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: seventh_page
-      label: Seventh Page
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: eighth_page
-      label: Eighth Page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: ninth_page
-      label: Ninth Page
-      hint: null
+      name: participant_email
+      label: Participant Email
+      hint: Your email address in case you want a copy of your results.
       type: email
       options: []
+      required: true
+    - id: 3
+      name: assessment_date
+      label: Assessment Date
+      hint: The date you are completing the assessment.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: visit_experience
+      label: How familiar are you with this museum?
+      hint: Choose the option that best describes your connection to the museum.
+      type: select_one
+      options:
+      - First-time visitor
+      - Occasional visitor
+      - Regular visitor
+      - Staff or volunteer
+      required: true
+    - id: 5
+      name: gallery_knowledge
+      label: How confident are you identifying the museum's main gallery themes?
+      hint: Answer based on your own confidence.
+      type: select_one
+      options:
+      - Very confident
+      - Somewhat confident
+      - Not confident
+      required: true
+    - id: 6
+      name: interest_areas
+      label: Which museum topic areas interest you most?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Local history
+      - World cultures
+      - Natural science
+      - Art collections
+      - Interactive exhibits
       required: false
+    - id: 7
+      name: preservation_knowledge
+      label: Do you know how museums care for and preserve objects on display?
+      hint: Choose the option that matches your current knowledge.
+      type: select_one
+      options:
+      - Yes, in detail
+      - Somewhat
+      - Not really
+      required: true
+    - id: 8
+      name: collection_focus
+      label: Which best describes what this museum is best known for?
+      hint: Choose the main focus of the museum's collections.
+      type: select_one
+      options:
+      - Art
+      - Natural history
+      - History and culture
+      - Science and technology
+      - Not sure
+      required: true
+    - id: 9
+      name: exhibit_clarity
+      label: How clear did you find the exhibit descriptions during your visit?
+      hint: If you have not visited yet, choose the last option.
+      type: select_one
+      options:
+      - Very clear
+      - Somewhat clear
+      - Unclear
+      - I have not visited yet
+      required: true
     - id: 10
-      name: tenth_page
-      label: Tenth Page
-      hint: null
+      name: learning_suggestion
+      label: What would help you learn more about the museum's collections?
+      hint: Optional. Suggest tours, labels, guides, or programs that would help.
       type: text
       options: []
       required: false
     - id: 11
-      name: eleventh_page
-      label: Eleventh Page
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Optional. Anything else you want to share about the assessment.
       type: text
       options: []
       required: false
-    - id: 12
-      name: twelfth_page
-      label: Twelfth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: thirteenth_page
-      label: Thirteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: fourteenth_page
-      label: Fourteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: fifteenth_page
-      label: Fifteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: sixteenth_page
-      label: Sixteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: seventeenth_page
-      label: Seventeenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: eighteenth_page
-      label: Eighteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: nineteenth_page
-      label: Nineteenth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: twentieth_page
-      label: Twentieth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: twentyfirst_page
-      label: Twentyfirst Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: twentysecond_page
-      label: Twentysecond Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: twentythird_page
-      label: Twentythird Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: twentyfourth_page
-      label: Twentyfourth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: twentyfifth_page
-      label: Twentyfifth Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 26
-      name: sixth_page
-      label: Sixth Page
-      hint: This is a hint
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: second_page
-      label: Second
-      hint: null
-      type: number
-      options: []
-      required: true

@@ -5,53 +5,60 @@ inputSchema:
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Checklist
+      hint: Use this checklist to record each preventive maintenance task performed on an asset and to confirm who handled it.
       type: note
       options: []
       required: false
     - id: 2
       name: equipment_description
       label: Equipment Description
-      hint: null
+      hint: Enter the machine or asset being serviced, including its model or serial number if available.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: maintenance_frequency
       label: Maintenance Frequency
-      hint: null
-      type: number
-      options: []
+      hint: Select how often this asset is scheduled for preventive maintenance.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Annually
       required: false
     - id: 4
       name: maintenance_schedule
       label: Maintenance Schedule
-      hint: null
+      hint: Select the date this maintenance task is scheduled for.
       type: date
       options: []
       required: false
     - id: 5
       name: maintenance_plan
       label: Maintenance Plan
-      hint: null
+      hint: Describe the steps included in this maintenance plan, such as lubrication, inspection, or calibration.
       type: text
       options: []
       required: false
     - id: 6
       name: maintenance_responsibilities
-      label: Maintenance Responsabilities
-      hint: null
+      label: Maintenance Responsibilities
+      hint: Select who is responsible for carrying out this maintenance work.
       type: select_multiple
       options:
-      - Responsibility 1
-      - Responsibility 2
-      - Responsibility 3
+      - Internal technician
+      - Equipment operator
+      - External contractor
+      - Facilities team
+      - Safety officer
       required: false
     - id: 7
       name: maintenance_status
       label: Maintenance Status
-      hint: null
+      hint: Select whether this maintenance task is currently active or inactive.
       type: select_one
       options:
       - Active
@@ -60,21 +67,21 @@ inputSchema:
     - id: 8
       name: contact_information
       label: Contact Information
-      hint: null
+      hint: Enter the email of the person to contact about this asset's maintenance.
       type: email
       options: []
       required: false
     - id: 9
       name: comments
       label: Comments
-      hint: null
+      hint: Note any observations, worn parts, or follow-up work identified during the check.
       type: text
       options: []
       required: false
     - id: 10
       name: attachments
       label: Attachments
-      hint: null
+      hint: Paste the filename or reference of any photos, reports, or inspection sheets tied to this task.
       type: text
       options: []
       required: false

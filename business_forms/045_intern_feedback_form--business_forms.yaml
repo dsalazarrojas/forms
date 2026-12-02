@@ -1,165 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: intern_feedback_form
+    title: Intern Performance Feedback
     pages:
     - id: 1
       name: supervisor_name
-      label: supervisor name
-      hint: null
+      label: Supervisor Name
+      hint: Full name of the supervisor completing this evaluation.
       type: text
       options: []
       required: true
     - id: 2
       name: supervisor_email
-      label: email
-      hint: null
+      label: Supervisor Email
+      hint: Work email where a copy of this feedback can be sent.
       type: email
       options: []
       required: true
     - id: 3
       name: intern_name
-      label: name
-      hint: null
+      label: Intern Name
+      hint: Full name of the intern being evaluated.
       type: text
       options: []
       required: true
     - id: 4
       name: feedback
-      label: feedback
-      hint: null
+      label: Overall Performance Summary
+      hint: Summarize the intern's key contributions and areas for growth this period.
       type: text
       options: []
       required: true
     - id: 5
       name: quality_rating
-      label: rating
-      hint: null
+      label: Overall Quality Rating (1-10)
+      hint: Enter a number from 1 (needs significant improvement) to 10 (outstanding).
       type: number
       options: []
       required: true
     - id: 6
       name: improvement_suggestions
-      label: suggestions
-      hint: null
+      label: Suggestions for Improvement
+      hint: Specific, actionable steps the intern can take next.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
       name: submission_date
-      label: submission date
-      hint: null
+      label: Evaluation Date
+      hint: The date this feedback was written.
       type: date
       options: []
       required: true
     - id: 8
-      name: submission_time
-      label: submission time
-      hint: null
-      type: time
-      options: []
+      name: intern_performance
+      label: Overall Performance Level
+      hint: Your holistic assessment of the intern this period.
+      type: select_one
+      options:
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
       required: true
     - id: 9
-      name: intern_feedback_form_10
-      label: intern performance
-      hint: null
+      name: communication_skills
+      label: Communication Skills
+      hint: How clearly and professionally the intern communicates.
       type: select_one
       options:
-      - performing well
-      - performing average
-      - performing poorly
+      - Excellent
+      - Average
+      - Below Average
       required: true
     - id: 10
-      name: intern_feedback_form_11
-      label: communication skills
-      hint: null
-      type: select_multiple
+      name: work_ethic
+      label: Work Ethic
+      hint: Reliability, initiative, and follow-through.
+      type: select_one
       options:
-      - excellent
-      - average
-      - below average
+      - Excellent
+      - Average
+      - Below Average
       required: true
     - id: 11
-      name: intern_feedback_form_12
-      label: work ethic
-      hint: null
-      type: select_multiple
+      name: teamwork
+      label: Teamwork
+      hint: Collaboration and contribution to team goals.
+      type: select_one
       options:
-      - excellent
-      - average
-      - below average
+      - Excellent
+      - Average
+      - Below Average
       required: true
     - id: 12
-      name: intern_feedback_form_13
-      label: teamwork
-      hint: null
-      type: select_multiple
-      options:
-      - excellent
-      - average
-      - below average
-      required: true
-    - id: 13
       name: supervisor_feedback
-      label: supervisor feedback
-      hint: null
+      label: Additional Supervisor Comments
+      hint: Any context not captured above, including recognition or concerns.
       type: text
       options: []
-      required: true
-    - id: 14
+      required: false
+    - id: 13
       name: has_additional_feedback
-      label: additional feedback
-      hint: null
+      label: Is There Additional Feedback to Discuss In Person?
+      hint: Choose Yes if you would like to schedule a follow-up conversation.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 14
+      name: submitted_by
+      label: Submitted By
+      hint: Who is completing this form?
+      type: select_one
+      options:
+      - Supervisor
+      - Intern (Self-Reflection)
       required: true
     - id: 15
-      name: submission_comments
-      label: submission comments
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: submitted_by
-      label: submitted by
-      hint: null
-      type: select_one
-      options:
-      - intern
-      - supervisor
-      required: true
-    - id: 17
       name: has_internship_agreement
-      label: has internship agreement
-      hint: null
+      label: Internship Agreement on File?
+      hint: Confirms whether a signed internship agreement exists for this intern.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 18
+      - 'Yes'
+      - 'No'
+      - Unsure
+      required: false
+    - id: 16
       name: submission_status
-      label: submission status
-      hint: null
-      type: select_multiple
+      label: Submission Status
+      hint: Save as Draft to continue editing, or Submitted when final.
+      type: select_one
       options:
-      - draft
-      - submitted
+      - Draft
+      - Submitted
       required: true
-    - id: 19
-      name: submission_date_2
-      label: Submission Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: submission_time_2
-      label: Submission Time 2
-      hint: null
-      type: time
-      options: []
-      required: false

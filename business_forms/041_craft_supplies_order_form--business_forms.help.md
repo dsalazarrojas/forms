@@ -1,32 +1,33 @@
-# craft_supplies_order_form - Help Guide
+# Craft Supplies Order Form
+
 ## Purpose
-The craft supplies order form is a document used to gather information from customers for their orders.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Go to the form and start by filling out the "Customer Info" page.
-2. On the next page, fill out the "Shipping Address" and "Order Products" pages, which will help us understand your order requirements.
-3. Then, you can add any "Customer Notes" on the following page.
-4. Finally, fill out the "Payment Info" page to complete the form.
+This form lets customers order craft materials from a small retail or online craft store. It collects contact and shipping details, the category and list of items wanted, delivery and payment preferences, and any special notes so the shop can pick, pack, and ship the order accurately.
 
-## Field-by-Field Explanation
-* **Customer Info (id: 1)** (`title`, `text`, required: false): Enter your name, company name, and any other relevant information about yourself or your company.
-* **Shipping Address (id: 2)** (`shipping_address`, `text`, required: false): Please enter your shipping address to ensure timely delivery of your order.
-* **Order Products (id: 3)** (`order_products`, `text`, required: false): Describe the products you would like to order.
-* **Payment Info (id: 4)** (`payment_info`, `text`, required: false): Enter your payment information or any special instructions for payment.
-* **Customer Notes (id: 5)** (`customer_notes`, `text`, required: false): Add any additional comments or notes about your order.
-* **Product Type (id: 11)** (`select_one_product_type`, `select_one`, required: false): Please select the type of product you would like to order.
-* **Select Multiple Products (id: 12)** (`select_multiple_products`, `select_multiple`, required: false): Select the products you would like to order.
-* **Decimal Price (id: 13)** (`decimal_price`, `number`, required: false): Enter the decimal price for the product(s) you are ordering.
-* **Integer Price (id: 14)** (`integer_price`, `number`, required: false): Enter the integer price for the product(s) you are ordering.
-* **Payment Method (id: 15)** (`select_one_payment_method`, `select_one`, required: false): Select the payment method you would like to use.
-* **Select Multiple Payment Method (id: 16)** (`select_multiple_payment_method`, `select_multiple`, required: false): Select multiple payment methods you would like to use.
-* **Note (id: 17)** (`note`, `note`, required: false): Add any additional comments or notes about your order.
-* **Email (id: 18)** (`email_2`, `email`, required: false): Enter your email address.
-* **Phone (id: 19)** (`phone_2`, `text`, required: false): Enter your phone number.
-* **Date (id: 20)** (`date_2`, `date`, required: false): Enter the date for your order.
-* **Time (id: 21)** (`time_2`, `time`, required: false): Enter the time for your order.
-* **Select One Product Type (id: 22)** (`select_one_product_type_2`, `select_one`, required: false): Please select the type of product you would like to order.
-* **Decimal Price 2 (id: 23)** (`decimal_price_2`, `number`, required: false): Enter the decimal price for the product(s) you are ordering.
-* **Integer Price 2 (id: 24)** (`integer_price_2`, `number`, required: false): Enter the integer price for the product(s) you are ordering.
-* **Select One Payment Method 2 (id: 25)** (`select_one_payment_method_2`, `select_one`, required: false): Select the payment method you would like to use.
+## How to Complete
+
+1. Enter your name, email, phone (optional), and full shipping address.
+2. Select the **Craft Category** that best fits your order and list the specific items and quantities in **Items and Quantities**.
+3. Choose your **Delivery Option** and **Payment Method**, indicate whether you want **Gift Wrapping**, and add any color or handling notes before submitting.
+
+## Field Guide
+
+- **Your Name / Email Address / Phone Number** — Contact information for order confirmation and delivery questions. Name and email are required.
+- **Shipping Address** — Complete address for delivery; for Store Pickup, enter "Pickup" or the store name if you have no delivery address.
+- **Craft Category** — Broad material type; helps the shop route the order to the correct inventory area.
+- **Items and Quantities** — Free text list; be as specific as possible (product name, color, size, and quantity).
+- **Total Quantity** — Optional numeric total for a quick check against the item list.
+- **Preferred Brand** — Brand request or "Any Brand" if you are flexible.
+- **Delivery Option** — Shipping speed or in-store pickup.
+- **Payment Method** — How you intend to pay; actual payment is collected at checkout or on pickup, not in this form.
+- **Gift Wrapping** — Whether the order should be gift-wrapped.
+- **Order Notes** — Special instructions such as color substitutions, handling, or budget limits.
+
+## Before Publishing
+
+Replace the sample **Craft Category** list with the categories you actually stock, and link this form to your live inventory or catalog so customers can verify availability before ordering. Do not collect full payment details (card numbers, CVV) in this form — use a secure checkout or payment link for any charge. Confirm pricing, shipping costs, and pickup hours on the page that hosts the form so customers understand totals and timing before they submit. Store addresses only for fulfillment and shipping, with access limited to order-processing staff.
+
+## Tips
+
+- Check your item list against the shop's online catalog before submitting to reduce back-and-forth on out-of-stock items.
+- If ordering for a class or event, include the date you need the supplies by in **Order Notes** so the shop can prioritize accordingly.

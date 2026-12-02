@@ -4,62 +4,66 @@ inputSchema:
     title: Pulmonary Treatment Intake Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name as it appears on their health record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: symptom_history
-      label: Symptom History
-      hint: null
+      label: Current Symptoms
+      hint: Select every symptom the patient is currently experiencing.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Shortness of breath
+      - Persistent cough
+      - Wheezing
+      - Chest tightness
+      - Fatigue
+      - Sputum or mucus
+      required: true
     - id: 3
       name: consent
-      label: Consent
-      hint: null
+      label: Consent to Start Care
+      hint: Select Yes to consent to the initial telehealth intake for pulmonary treatment.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 4
-      name: patient_notes
-      label: Patient Notes
-      hint: null
+      name: patient_description
+      label: Patient Description
+      hint: Describe the patient's condition or concerns in their own words.
       type: note
       options: []
       required: false
     - id: 5
       name: provider_notes
       label: Provider Notes
-      hint: null
+      hint: Leave the space for the clinician's observations after the visit.
       type: note
       options: []
       required: false
     - id: 6
       name: appointment_details
       label: Appointment Details
-      hint: null
+      hint: Preferred date, time, and purpose of the visit or prior session detail.
       type: text
       options: []
       required: false
     - id: 7
       name: patient_phone
       label: Patient Phone
-      hint: null
+      hint: A phone number for the telehealth session and appointment reminders.
       type: text
       options: []
       required: false
     - id: 8
       name: patient_email
       label: Patient Email
-      hint: null
+      hint: An email to receive the visit link and follow-up instructions.
       type: email
       options: []
       required: false

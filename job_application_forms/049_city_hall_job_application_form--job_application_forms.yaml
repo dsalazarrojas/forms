@@ -6,21 +6,21 @@ inputSchema:
     - id: 1
       name: section_header_job_info
       label: -- Position Information --
-      hint: null
+      hint: "Tell us which position you are applying for and the department you prefer."
       type: note
       options: []
       required: false
     - id: 2
       name: position_title
       label: Position Title You Are Applying For
-      hint: null
+      hint: "Enter the exact job title as posted, for example, Administrative Assistant II."
       type: text
       options: []
       required: true
     - id: 3
       name: department
       label: Department
-      hint: null
+      hint: "Select the department you would like to work in. Choose Other only if no listed department fits."
       type: select_one
       options:
       - Administrative Services
@@ -37,77 +37,77 @@ inputSchema:
     - id: 4
       name: section_header_personal_info
       label: -- Personal Information --
-      hint: null
+      hint: "Provide your contact details so we can reach you about your application."
       type: note
       options: []
       required: false
     - id: 5
       name: first_name
       label: First Name
-      hint: null
+      hint: "Enter your legal first name as it appears on your identification."
       type: text
       options: []
       required: true
     - id: 6
       name: last_name
       label: Last Name
-      hint: null
+      hint: "Enter your legal last name as it appears on your identification."
       type: text
       options: []
       required: true
     - id: 7
       name: email
       label: Email Address
-      hint: null
+      hint: "Use an address you check regularly; this is how we will contact you about your application."
       type: email
       options: []
       required: true
     - id: 8
       name: phone
       label: Phone Number
-      hint: null
+      hint: "Include your area code. A mobile number is fine."
       type: text
       options: []
       required: true
     - id: 9
       name: mailing_address
       label: Mailing Address
-      hint: null
+      hint: "Enter the street address where you receive mail."
       type: text
       options: []
       required: true
     - id: 10
       name: city
       label: City
-      hint: null
+      hint: "Enter the city of your mailing address."
       type: text
       options: []
       required: true
     - id: 11
       name: state
       label: State or Province
-      hint: null
+      hint: "Enter the state or province of your mailing address."
       type: text
       options: []
       required: true
     - id: 12
       name: zip_code
       label: ZIP or Postal Code
-      hint: null
+      hint: "Enter the ZIP or postal code of your mailing address."
       type: text
       options: []
       required: true
     - id: 13
       name: section_header_education
       label: -- Education --
-      hint: null
+      hint: "List the highest level of education you have completed and any relevant field of study."
       type: note
       options: []
       required: false
     - id: 14
       name: highest_education
       label: Highest Level of Education Completed
-      hint: null
+      hint: "Select the highest level of education you have completed."
       type: select_one
       options:
       - High school diploma or equivalent
@@ -122,28 +122,28 @@ inputSchema:
     - id: 15
       name: education_field
       label: Field of Study
-      hint: null
+      hint: "Optional. Enter your major or area of study, for example, Public Administration."
       type: text
       options: []
       required: false
     - id: 16
       name: university_name
       label: Name of Last School or University
-      hint: null
+      hint: "Optional. Enter the name of the school or university you last attended."
       type: text
       options: []
       required: false
     - id: 17
       name: section_header_experience
       label: -- Professional Experience --
-      hint: null
+      hint: "Describe your professional background as it relates to this position."
       type: note
       options: []
       required: false
     - id: 18
       name: years_experience
       label: Years of Professional Experience
-      hint: null
+      hint: "Enter the total number of years of professional work experience you have."
       type: number
       options: []
       required: true
@@ -157,7 +157,7 @@ inputSchema:
     - id: 20
       name: current_employment
       label: Currently Employed
-      hint: null
+      hint: "Select Yes if you are currently working."
       type: select_one
       options:
       - 'Yes'
@@ -166,56 +166,56 @@ inputSchema:
     - id: 21
       name: current_employer
       label: Current or Most Recent Employer
-      hint: null
+      hint: "Optional. Enter the name of your current or most recent employer."
       type: text
       options: []
       required: false
     - id: 22
       name: current_title
       label: Current or Most Recent Job Title
-      hint: null
+      hint: "Optional. Enter your current or most recent job title."
       type: text
       options: []
       required: false
     - id: 23
       name: employment_duration
       label: Years in Current or Most Recent Position
-      hint: null
+      hint: "Optional. Enter the number of years you have held your current or most recent position."
       type: number
       options: []
       required: false
     - id: 24
       name: section_header_skills
       label: -- Skills and Competencies --
-      hint: null
+      hint: "Summarize the skills and certifications that qualify you for this position."
       type: note
       options: []
       required: false
     - id: 25
       name: key_skills
       label: Key Skills and Competencies
-      hint: null
+      hint: "List the skills and competencies most relevant to the position, separated by commas."
       type: text
       options: []
       required: true
     - id: 26
       name: technical_skills
       label: Technical or Software Skills
-      hint: null
+      hint: "Optional. List any software, systems, or technical tools you can use."
       type: text
       options: []
       required: false
     - id: 27
       name: certifications
       label: Professional Certifications or Licenses
-      hint: null
+      hint: "Optional. List any professional certifications or licenses you hold and the issuing body."
       type: text
       options: []
       required: false
     - id: 28
       name: section_header_references
       label: -- References --
-      hint: null
+      hint: "Provide contact details for a reference who can speak to your work."
       type: note
       options: []
       required: false
@@ -229,35 +229,35 @@ inputSchema:
     - id: 30
       name: reference_1_phone
       label: Reference 1 Phone
-      hint: null
+      hint: "Enter the reference phone number, including the area code."
       type: text
       options: []
       required: true
     - id: 31
       name: reference_1_email
       label: Reference 1 Email
-      hint: null
+      hint: "Optional. Enter the reference email address if available."
       type: email
       options: []
       required: false
     - id: 32
       name: reference_1_relationship
       label: Reference 1 Relationship
-      hint: null
+      hint: "Optional. Describe how you know this person, for example, Former manager."
       type: text
       options: []
       required: false
     - id: 33
       name: section_header_legal
       label: -- Legal and Acknowledgments --
-      hint: null
+      hint: "Review and acknowledge the legal statements below before submitting."
       type: note
       options: []
       required: false
     - id: 34
       name: background_check_consent
       label: Consent to Background Check
-      hint: null
+      hint: "Select whether you consent to a background check as part of the hiring process."
       type: select_one
       options:
       - I consent
@@ -266,7 +266,7 @@ inputSchema:
     - id: 35
       name: legal_eligibility
       label: I Am Legally Eligible to Work in This Country
-      hint: null
+      hint: "Select Yes only if you are legally authorized to work in this country."
       type: select_one
       options:
       - 'Yes'
@@ -275,7 +275,7 @@ inputSchema:
     - id: 36
       name: truthfulness_agreement
       label: All Information Provided is True and Accurate
-      hint: null
+      hint: "Select I agree to confirm the information you provided is true and accurate."
       type: select_one
       options:
       - I agree

@@ -1,193 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: diet_journal_form
+    title: Daily Diet Journal Form
     pages:
     - id: 1
-      name: intake_form
-      label: daily_intake_form
-      hint: null
-      type: text
+      name: journal_date
+      label: Journal Date
+      hint: The date this entry records.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: breakfast
-      label: breakfast
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Your name, so the dietitian can match this entry to your record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: mid_morning_snack
-      label: morning_snack
-      hint: null
-      type: text
+      name: client_email
+      label: Client Email
+      hint: Used if the dietitian needs to follow up on this entry.
+      type: email
       options: []
       required: false
     - id: 4
-      name: lunch
-      label: lunch
-      hint: null
+      name: breakfast
+      label: Breakfast
+      hint: What you ate at breakfast, including approximate portions.
       type: text
       options: []
       required: false
     - id: 5
-      name: mid_afternoon_snack
-      label: afternoon_snack
-      hint: null
+      name: morning_snack
+      label: Morning Snack
+      hint: What you ate mid-morning, if anything.
       type: text
       options: []
       required: false
     - id: 6
-      name: dinner
-      label: dinner
-      hint: null
+      name: lunch
+      label: Lunch
+      hint: What you ate at lunch, including approximate portions.
       type: text
       options: []
       required: false
     - id: 7
-      name: bed_time_munchies
-      label: bed_time_munchies
-      hint: null
+      name: afternoon_snack
+      label: Afternoon Snack
+      hint: What you ate mid-afternoon, if anything.
       type: text
       options: []
       required: false
     - id: 8
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: dinner
+      label: Dinner
+      hint: What you ate at dinner, including approximate portions.
+      type: text
       options: []
       required: false
     - id: 9
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: evening_snack
+      label: Evening Snack
+      hint: What you ate in the evening after dinner, if anything.
+      type: text
       options: []
       required: false
     - id: 10
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: water_intake
+      label: Water Intake
+      hint: Approximate amount of water or fluids consumed during the day.
+      type: text
       options: []
       required: false
     - id: 11
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: hunger_level
+      label: Hunger Level
+      hint: How hungry you felt before eating during the day.
+      type: select_one
+      options:
+      - Not Hungry
+      - Slightly Hungry
+      - Moderately Hungry
+      - Very Hungry
+      - Extremely Hungry
       required: false
     - id: 12
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: energy_level
+      label: Energy Level
+      hint: Your overall energy level during the day.
+      type: select_one
+      options:
+      - Low
+      - Moderate
+      - High
       required: false
     - id: 13
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - None
+      name: physical_activity
+      label: Physical Activity
+      hint: Any exercise or physical activity done during the day.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: form_id
-      label: form_id
-      hint: null
-      type: select_multiple
-      options:
-      - '91562'
-      - '12345'
-      - None
-      required: false
-    - id: 15
-      name: category
-      label: category
-      hint: null
-      type: select_one
-      options:
-      - dietitian forms
-      - None
-      required: false
-    - id: 16
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: title
-      label: title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: output_file
-      label: output_file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: form_type
-      label: form_type
-      hint: null
-      type: select_one
-      options:
-      - diet journal
-      - other
-      - None
-      required: false
-    - id: 20
-      name: form_version
-      label: form_version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: form_status
-      label: form_status
-      hint: null
-      type: select_one
-      options:
-      - active
-      - inactive
-      - None
-      required: false
-    - id: 22
-      name: form_created_at
-      label: form_created_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: form_updated_at
-      label: form_updated_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: form_id
-      label: form_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_creator
-      label: form_creator
-      hint: null
+      name: notes
+      label: Notes
+      hint: Any symptoms, cravings, stress, or other factors the dietitian should know.
       type: text
       options: []
       required: false

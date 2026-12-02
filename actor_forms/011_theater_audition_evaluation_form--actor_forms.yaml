@@ -1,70 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: theater_audition_evaluation_form
+    title: Theater Audition Evaluation Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
+      name: evaluation_header
+      label: Audition Evaluation
+      hint: For evaluator use — complete one form per actor
       type: note
       options: []
       required: false
     - id: 2
-      name: actor
-      label: Actor
-      hint: null
+      name: actor_name
+      label: Actor Name
+      hint: Full name of the actor being evaluated
       type: text
       options: []
       required: true
     - id: 3
       name: audition_date
       label: Audition Date
-      hint: null
+      hint: Date the audition was held
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: time
-      label: Time
-      hint: null
+      name: audition_time
+      label: Audition Time
+      hint: Scheduled time slot for this audition
       type: time
       options: []
-      required: true
+      required: false
     - id: 5
-      name: role
-      label: Role
-      hint: null
+      name: role_auditioned
+      label: Role Auditioned For
+      hint: Role or character the actor read for
       type: text
       options: []
       required: true
     - id: 6
-      name: scene
-      label: Scene
-      hint: null
+      name: scene_performed
+      label: Scene or Monologue Performed
+      hint: Title or description of the piece performed
       type: text
       options: []
       required: true
     - id: 7
-      name: performance
-      label: Performance
-      hint: null
+      name: performance_rating
+      label: Overall Performance Rating
+      hint: Your overall assessment of this audition
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Outstanding — strong callback candidate
+      - Good — worth a second look
+      - Adequate — possible ensemble or understudy
+      - Not advancing — not the right fit for this production
       required: true
     - id: 8
-      name: director
-      label: Director
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Name of the director or panelist completing this evaluation
       type: text
       options: []
       required: true
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: vocal_notes
+      label: Vocal Performance Notes
+      hint: Projection, diction, and musicality if applicable
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: movement_notes
+      label: Movement and Stage Presence Notes
+      hint: Physical choices, blocking responsiveness, and presence
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Strengths, concerns, or callback suggestions
+      type: text
       options: []
       required: false

@@ -1,38 +1,39 @@
-# midwifery_client_intake_medical_history_form - Help Guide
+# Midwifery Client Intake Medical History Form - Help Guide
+
 ## Purpose
-This form is intended to collect medical history information from clients, which can help midwifery practitioners provide personalized care.
+
+Midwifery practices give this form to new clients at or before the first prenatal visit. It collects who you are, how to reach you and your emergency contact, your pregnancy and birth history, current medications and allergies, ongoing health conditions, and what you want for your birth. Your midwife uses these answers to plan safe care, order the right labs, and flag early anything that needs a physician's involvement alongside midwifery care. Answering openly now saves time at the first appointment and keeps your chart accurate from day one.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Ensure you have filled out this form only for the midwifery client in question, and any subsequent updates or revisions should be made on a separate form.
-2. Answer each question thoroughly and accurately.
+1. Fill in your name, date of birth, estimated due date, phone number, and emergency contact.
+2. Tell us how many pregnancies you have had and describe any previous births.
+3. List every medication, supplement, and allergy — writing "None" counts as an answer.
+4. Check every ongoing condition that applies to you.
+5. Share your tobacco, alcohol, or other substance use confidentially.
+6. Check any birth preferences you would like to discuss, then complete the consent question and submit.
 
 ## Field-by-Field Explanation
 
-* **Client Info** (`client_info`, text, optional): This is a text field for you to enter any relevant information about the client, such as their name, contact details, or medical background.
-* **Medical History** (`medical_history`, text, optional): This is another text field for you to record any medical history or health conditions that the client may have.
-* **Birth Preferences** (`birth_preferences`, select_multiple, optional):
-	+ **option 1**: Choose one of the available options.
-	+ **option 2**: Choose another option.
-	+ **option 3**: Choose the third available option.
-* **Medical History 2** (`medical_history_2`, text, optional): Another text field for recording additional medical history.
-* **Medical History 3** (`medical_history_3`, number, optional): Enter any numerical medical history information.
-* **Medical History 4** (`medical_history_4`, text, optional): Another text field for recording further medical history.
-* **Medical History 5** (`medical_history_5`, select_one, optional):
-	+ **option 1**: Choose the available option.
-	+ **option 2**: Choose the second available option.
-* **Medical History 6** (`medical_history_6`, date, optional): Enter the date of any relevant medical history events.
-* **Medical History 7** (`medical_history_7`, time, optional): Enter the time of day for any relevant medical history events.
-* **Medical History 8** (`medical_history_8`, text, optional): Another text field for recording further medical history.
-* **Medical History 9** (`medical_history_9`, select_multiple, optional):
-	+ **option 1**: Choose one of the available options.
-	+ **option 2**: Choose another option.
-* **Medical History 10** (`medical_history_10`, select_multiple, optional):
-	+ **option 1**: Choose one of the available options.
-	+ **option 2**: Choose the second available option.
+* **Full Name** (required): How your chart, labs, and prescriptions will be labeled.
+* **Date of Birth** (required): Confirms we are filing information under the right person.
+* **Estimated Due Date** (required): Anchors your visit schedule and screening windows.
+* **Phone Number** (required): For appointment reminders and urgent calls from your care team.
+* **Emergency Contact** (required): The person we call in an emergency, with their relationship and number.
+* **Previous Pregnancies** (required): Guides how closely we monitor this pregnancy; all pregnancy outcomes count.
+* **Previous Birth Experiences** (optional): Details of earlier births help us support or avoid repeating what did and did not work for you.
+* **Current Medications and Supplements** (required): Some supplements interact with labor or prenatal testing, so include everything, even herbal products.
+* **Allergies** (required): Prevents exposure to medications or materials that could cause a reaction.
+* **Ongoing Health Conditions** (required): Conditions like high blood pressure or diabetes change how your care is planned and may add a physician to your team.
+* **Prior Surgeries** (optional): A previous cesarean or uterine surgery especially shapes which birth options are safe to discuss.
+* **Tobacco, Alcohol, or Other Substances** (required): Honest answers let your midwife support you without judgment; disclosure does not disqualify you from care.
+* **Birth Preferences** (optional): A starting list for your birth-plan conversation — nothing here is a promise, and preferences can change as pregnancy progresses.
+* **Consent to Midwifery Care** (required): Confirms you agree to be cared for by this practice, or that you want questions answered first.
 
-## Tips
-- Make sure to double-check your answers for accuracy.
-- If you have any questions or concerns, please reach out to the midwifery practitioner for guidance.
-- If you need to update this form, please fill out a new form for any subsequent changes.
+## Before publishing
+
+- This form gathers history; it is not a medical evaluation and does not replace the clinical assessment, labs, or risk review your midwife performs in person.
+- Confirm with counsel how the completed forms must be stored and transmitted under the health-privacy rules that apply to your practice (for example HIPAA in the United States) — do not claim compliance in the form itself.
+- Tell clients in plain language how long records are kept and how to request corrections, since neither is handled by this form.
+- Offer a translated version or interpreter support if your community needs it, and a guardian-consent path for clients under the age of majority.
+- Have a licensed midwife review the condition list and consent wording against your scope-of-practice rules before publishing.

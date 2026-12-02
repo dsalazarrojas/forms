@@ -1,143 +1,75 @@
-# medicare_in_center_hemodialysis_patient_experience_survey - Help Guide
+# In-Center Hemodialysis Patient Experience Survey - Help Guide
 
 ## Purpose
-This form is designed to gather feedback from patients who have undergone hemodialysis treatment in a medical center. The form aims to evaluate the patient's experience, satisfaction, and rating of the treatment and services provided.
+This survey asks patients who receive in-center hemodialysis to rate their experience with the care team, scheduling, and the treatment environment at this center. It is filled out by patients (or their caregivers) after a treatment session, and the care team reviews the collected feedback to improve service. It collects your impressions and satisfaction only; it does not collect or interpret clinical results.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Review each page and answer all the questions carefully.
-2. For numerical questions, such as "Hemodialysis Treatment Frequency", please choose the frequency that best describes your experience.
-3. For categorical questions, such as "Hemodialysis Tech Rating", please select the rating that best reflects your experience.
-4. For open-ended questions, such as "Comments", please provide your feedback in the space provided.
+1. Enter your name only if you want the care team to follow up with you. Leave it blank to remain anonymous.
+2. Answer the questions about your typical treatment schedule and session length.
+3. Rate the technicians, nurses, and your overall experience.
+4. Add any additional comments you want the care team to hear.
+5. Review your answers and submit the survey.
 
 ## Field-by-Field Explanation
 
-### Patient Demographics
-* **Patient Demographics** (`1`, `text`, required: `false`): This is the first page of the form, where you will be asked to provide some basic information about yourself, such as your name and contact information.
-
-### Hemodialysis Experience
-* **Hemodialysis Experience** (`2`, `text`, required: `false`): In this section, please describe your experience with hemodialysis treatment.
-
-### Satisfaction
-* **Satisfaction** (`3`, `text`, required: `false`): How satisfied are you with your hemodialysis treatment experience?
-
-### Comments
-* **Comments** (`4`, `text`, required: `false`): If you have any comments or suggestions, please provide them here.
-
-### Hemodialysis Treatment Frequency
-* **Hemodialysis Treatment Frequency** (`5`, `number`, required: `false`): How often do you receive hemodialysis treatment? Please select one of the following options:
-	+ Daily
-	+ Alternate
-	+ As Needed
-
-### Hemodialysis Treatment Duration
-* **Hemodialysis Treatment Duration** (`6`, `number`, required: `false`): How long do you receive hemodialysis treatment? Please select one of the following options:
-	+ 2-3 times per week
-	+ 4-5 times per week
-	+ 1-2 times per month
-
-### Hemodialysis Treatment Dose
-* **Hemodialysis Treatment Dose** (`7`, `number`, required: `false`): Please rate your hemodialysis treatment dose:
-
-### Hemodialysis Treatment Frequency Scale
-* **Hemodialysis Treatment Frequency Scale** (`8`, `select_one`, required: `true`): How would you rate the frequency of your hemodialysis treatment?
-	+ High
-	+ Medium
-	+ Low
-
-### Hemodialysis Treatment Duration Scale
-* **Hemodialysis Treatment Duration Scale** (`9`, `select_one`, required: `true`): How would you rate the duration of your hemodialysis treatment?
-	+ High
-	+ Medium
-	+ Low
-
-### Hemodialysis Treatment Dose Scale
-* **Hemodialysis Treatment Dose Scale** (`10`, `select_multiple`, required: `false`): Please select all the hemodialysis treatment doses that apply to you:
-	+ High
-	+ Medium
-	+ Low
-
-### Dialysis Tech Rating
-* **Dialysis Tech Rating** (`11`, `number`, required: `false`): Please rate the quality of the dialysis machine and equipment used during your treatment.
-
-### Nurse Rating
-* **Nurse Rating** (`12`, `number`, required: `false`): Please rate the care and assistance provided by the nurses during your treatment.
-
-### Patient Service Rated
-* **Patient Service Rated** (`13`, `number`, required: `false`): How would you rate the service provided by the healthcare team?
-
-### Overall Rating
-* **Overall Rating** (`14`, `number`, required: `false`): Please rate your overall experience with the hemodialysis treatment and service.
-
-### Comments
-* **Comments** (`15`, `text`, required: `false`): If you have any additional comments or suggestions, please provide them here.
-
-### Hemodialysis Treatment Frequencies
-* **Hemodialysis Treatment Frequencies** (`16`, `select_multiple`, required: `false`): Please select all the frequencies that apply to your hemodialysis treatment:
-	+ Daily
-	+ Alternate
-	+ As Needed
-
-### Hemodialysis Treatment Durations
-* **Hemodialysis Treatment Durations** (`17`, `select_multiple`, required: `false`): Please select all the durations that apply to your hemodialysis treatment:
-	+ 2-3 times per week
-	+ 4-5 times per week
-	+ 1-2 times per month
-
-### Hemodialyzer Rating
-* **Hemodialyzer Rating** (`18`, `select_one`, required: `true`): How would you rate the dialyzer machine?
-	+ High
-	+ Medium
-	+ Low
-
-### Patient Dialysis Machine Rating
-* **Patient Dialysis Machine Rating** (`19`, `select_one`, required: `true`): How would you rate the dialysis machine used during your treatment?
-	+ High
-	+ Medium
-	+ Low
-
-### Patient Dialysis Tech Rating
-* **Patient Dialysis Tech Rating** (`20`, `select_one`, required: `true`): How would you rate the quality of the dialysis equipment and technology?
-	+ High
-	+ Medium
-	+ Low
-
-### Patient Service Rating
-* **Patient Service Rating** (`21`, `select_one`, required: `true`): How would you rate the service provided by the healthcare team?
-	+ High
-	+ Medium
-	+ Low
-
-### Overall Service Rating
-* **Overall Service Rating** (`22`, `select_one`, required: `true`): How would you rate the overall service provided?
-	+ High
-	+ Medium
-	+ Low
-
-### Hemodialysis Tech Rating Scale
-* **Hemodialysis Tech Rating Scale** (`23`, `select_multiple`, required: `false`): Please select all the ratings that apply to the hemodialysis technology:
-	+ High
-	+ Medium
-	+ Low
-
-### Patient Dialysis Machine Rating Scale
-* **Patient Dialysis Machine Rating Scale** (`24`, `select_multiple`, required: `false`): Please select all the ratings that apply to the dialysis machine:
-	+ High
-	+ Medium
-	+ Low
-
-### Overall Dialysis Experience Rating
-* **Overall Dialysis Experience Rating** (`25`, `select_multiple`, required: `false`): Please select all the ratings that apply to your overall dialysis experience:
-	+ High
-	+ Medium
-	+ Low
+* **Patient Name** (`patient_name`, `text`, optional): Your name, used only if the care team should follow up with you. Leave blank to stay anonymous.
+* **Treatment Frequency** (`treatment_frequency`, `select_one`, optional): How often you receive hemodialysis at this center. Choose one:
+	+ 3 times per week
+	+ 2 times per week
+	+ Once per week or less
+	+ Other schedule
+* **Typical Session Length** (`session_duration`, `select_one`, optional): About how long each session lasts. Choose one:
+	+ 4 hours or more
+	+ About 3 hours
+	+ Less than 3 hours
+* **Scheduling Satisfaction** (`scheduling_rating`, `select_one`, optional): How satisfied you are with how your treatment times are scheduled. Choose one:
+	+ Very Satisfied
+	+ Satisfied
+	+ Neutral
+	+ Dissatisfied
+	+ Very Dissatisfied
+* **Dialysis Technician Rating** (`technician_rating`, `select_one`, required): Your rating of the care received from the dialysis technicians. Choose one:
+	+ Excellent
+	+ Good
+	+ Fair
+	+ Poor
+* **Nurse Rating** (`nurse_rating`, `select_one`, required): Your rating of the care and attention from the nurses. Choose one:
+	+ Excellent
+	+ Good
+	+ Fair
+	+ Poor
+* **Staff Communication** (`communication_rating`, `select_one`, optional): How clearly staff explained your treatment and any changes. Choose one:
+	+ Always
+	+ Most of the time
+	+ Sometimes
+	+ Rarely
+	+ Never
+* **Comfort of Treatment Area** (`comfort_rating`, `select_one`, optional): How comfortable the treatment area was. Choose one:
+	+ Very Comfortable
+	+ Comfortable
+	+ Uncomfortable
+	+ Very Uncomfortable
+* **Overall Experience Rating** (`overall_rating`, `select_one`, required): Your overall rating of the center. Choose one:
+	+ Excellent
+	+ Good
+	+ Fair
+	+ Poor
+* **Would You Recommend This Center** (`recommend_center`, `select_one`, optional): Whether you would recommend this center to another patient. Choose one:
+	+ Yes
+	+ No
+	+ Not sure
+* **Additional Comments** (`additional_comments`, `text`, optional): Anything else you want the care team to know.
 
 ## Tips
 
-* Please answer all questions carefully and honestly.
-* For numerical questions, choose the option that best describes your experience.
-* For categorical questions, select the rating that best reflects your experience.
-* For open-ended questions, provide your feedback and suggestions.
-* If you have any comments or suggestions, please provide them in the "Comments" section.
+* Answer honestly — the results are used to improve the center, not to evaluate you.
+* You are never required to identify yourself; skip the name field to remain anonymous.
+* If any question makes you uncomfortable, you can leave it blank and still submit the rest of the survey.
+
+## Before publishing
+
+- This is a patient experience survey, not a clinical assessment. Its results are not medical advice and should not be described as a measure of treatment quality or clinical outcomes.
+- Do not present this form as affiliated with, endorsed by, or part of CMS or any Medicare program. It is an independent feedback tool.
+- Patient responses may contain health information; follow your organization's privacy procedures (including HIPAA considerations) before collecting or storing submissions, and decide whether to keep responses anonymous by default.
+- Do not require the name field — patients must be able to submit without identifying themselves.

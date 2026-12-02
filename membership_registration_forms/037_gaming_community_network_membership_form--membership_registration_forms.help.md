@@ -1,36 +1,45 @@
 # Gaming Community Network Membership Form - Help Guide
+
 ## Purpose
-This form is designed to collect information from individuals interested in joining the Gaming Community Network. It is used to gather details about the applicant's personal and gaming-related information, which will be used to evaluate their suitability for membership and facilitate communication within the community.
+
+This form is for people who want to join the Gaming Community Network, a gaming community that organizes events, clans, and multiplayer sessions. It is filled out by prospective members to provide their contact details, gaming background, and the role or community they are interested in. The information collected is used to review the application, set up a community account, and invite the applicant to relevant groups and events.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields, such as name, email, phone number, username, password, membership status, gaming experience, favorite game genre, and join date.
-2. Answer the optional fields as accurately and comprehensively as possible, such as favorite game, role in the community, and favorite game genre.
-3. Review all fields for accuracy before submitting the form.
+1. Fill in your contact details — name, email, phone (optional), and the username you want to use.
+2. Select your membership type and gaming experience.
+3. Tell us about the games and genres you enjoy.
+4. Optionally, tell us which role or specific community interests you.
+5. Read the community rules and confirm you agree before submitting.
 
 ## Field-by-Field Explanation
-### Page 1: Membership Form
-* **Welcome to the Gaming Community** (Text Field): This is a welcome message and the first page of the form.
-* **Name** (Text Field, required): Enter your full name as it appears on your identification documents.
-* **Email** (Email Field, required): Enter a valid email address that you regularly check.
-* **Phone** (Text Field, required): Enter a valid phone number that we can use to contact you.
-* **Username** (Text Field, required): Choose a username that identifies you within the gaming community.
-* **Password** (Note Field, not required): If you want to provide a password, enter it here.
-* **Membership Status** (Select One, required): Choose your current membership status (Member, Not Member, Member in Progress).
-* **Gaming Experience** (Select One, required): Choose your level of gaming experience (1-2 years, 3-5 years, More than 5 years, Not a gamer).
-* **Favorite Game** (Select One, not required): Choose your favorite game (Yes, No).
-* **Gaming Experience** (Note Field, not required): If you want to provide additional information about your gaming experience, type it here.
-* **Favorite Game** (Note Field, not required): If you want to provide more details about your favorite game, type it here.
-* **Favorite Game Genre** (Select One, not required): Choose your favorite game genre (RPG, FPS, RTS, Strategy, Sports).
-* **Role in the Gaming Community** (Select One, not required): Choose your role in the gaming community (Leader, Moderator, Member, Other).
-* **Role in the Gaming Community** (Note Field, not required): If you want to provide more details about your role, type it here.
-* **Gaming Community** (Select One, not required): Choose your gaming community (Community1, Community2, Community3).
-* **Gaming Community** (Note Field, not required): If you want to provide more details about your gaming community, type it here.
-* **Join Date** (Date Field, required): Enter the date you are interested in joining the community.
-* **Join Date** (Time Field, not required): Choose a time that best suits you for the community's activities.
+
+* **Welcome to the Gaming Community** (note): A short introduction. No action needed.
+* **Full Name** (text, required): Your real name, used for the membership record.
+* **Email Address** (email, required): The address we will use for membership updates and event invites.
+* **Phone Number** (phone, optional): Only needed if the community contacts members by phone.
+* **Desired Username** (text, required): The name you will be known by in the community.
+* **Membership Type** (select one, required): Which membership you are applying for — standard, premium, or a leadership track.
+* **Gaming Experience** (select one, required): How long you have been gaming, so organizers can place you in appropriate groups.
+* **Favorite Game** (text, optional): The game you play most right now.
+* **Favorite Game Genre** (select one, optional): The category of games you usually play.
+* **Role You're Interested In** (select one, optional): Whether you want to play as a regular member or help organize events.
+* **Community You Want to Join** (text, optional): The name of a specific community or clan within the network, if any.
+* **Preferred Start Date** (date, optional): When you want your membership to begin.
+* **How Did You Hear About Us?** (text, optional): Helps the network understand where members come from.
+* **I Agree to the Community Rules and Code of Conduct** (select one, required): You must confirm you agree before the application can be processed.
 
 ## Tips
-* Make sure to fill in all the required fields accurately.
-* Be honest about your membership status, gaming experience, favorite game, and gaming community.
-* If you have any questions or concerns, contact us at your preferred contact method.
+
+* Use a username you will be comfortable using publicly in the community.
+* Be honest about your experience level so you get placed with the right players.
+* If you are unsure about membership type or role, pick "Not sure yet" or "Just here to play" — you can change it later.
+* Check your email after submitting; next steps are usually sent there.
+
+## Before publishing
+
+* **Don't collect passwords:** This form asks for account preferences but should never collect passwords or login credentials. Account setup should happen through a secure, separate process after the application is approved.
+* **Data handling:** The form collects contact and personal details. Store submissions securely, limit access to community admins, and make sure applicants know how their data will be used.
+* **Keep it appropriate for minors:** Gaming communities often include underage members. If your community accepts minors, add a consent or guardian section and follow the relevant child online safety requirements in your jurisdiction.
+* **Enforce the code of conduct:** Since you collect agreement to the rules, make sure the moderation team actually applies them — the form is only a promise, not a substitute for moderation.
+* **Options match your reality:** Update the membership types, genres, and community names so they reflect what the network actually offers.

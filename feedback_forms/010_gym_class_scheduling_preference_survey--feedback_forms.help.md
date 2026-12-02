@@ -1,54 +1,34 @@
-# Gym Class Scheduling Preference Survey - Help Guide
+# Gym Class Scheduling Preference Survey — Help Guide
+
 ## Purpose
-This form is designed to collect information about your preferences for gym classes to help us schedule classes that cater to your needs.
+
+The Gym Class Scheduling Preference Survey asks current members what class times, lengths, and formats actually fit their weekly routine. Members select the days, times of day, class types, and frequency they prefer, and can add their email if they want the new schedule sent to them. The gym uses the responses to build a class timetable that matches member availability instead of guessing.
 
 ## How To Complete This Form
-1. Select your preferred days of the week for classes.
-2. Choose your preferred class types (e.g., yoga, spinning, etc.).
-3. Select your preferred time slots (e.g., morning, afternoon, etc.).
-4. Choose your preferred class duration (e.g., 30-45 minutes, etc.).
-5. Select your preferred coaches.
-6. Choose your preferred equipment (e.g., dumbbells, barbells, etc.).
-7. Select your preferred class size (e.g., small, medium, large, etc.).
-8. Choose how often you would like to attend classes (e.g., daily, 2-3 times a week, etc.).
-9. Select your available time slots for classes.
-10. Choose your preferred class duration in minutes.
-11. Select your preferred coaches' specialty.
-12. Select your available days for classes.
-13. Select your preferred time slots for classes.
-14. Choose your preferred class type.
-15. Select how often you would like to attend classes.
-16. Select your preferred class size.
-17. Select your preferred class duration.
-18. Select your preferred coaches.
-19. Select your preferred equipment.
-20. Provide any additional comments about your preferences or requirements.
+
+Select every day of the week you would realistically attend a class, then all times of day that work for you. Choose the class types you would actually take and your preferred class length. If you have equipment or class-size preferences, select those too — they are optional, so you can leave them blank if you have no preference. Tell us how many classes a week you would attend, then add your email only if you want the finished schedule emailed to you. Use the Comments field for anything that did not fit the questions, such as a regular conflict like childcare or a fixed work shift.
 
 ## Field-by-Field Explanation
 
-* **preferred_days** (optional): Select your preferred days of the week for classes.
-* **preferred_classes** (optional): Choose your preferred class types (e.g., yoga, spinning, etc.).
-* **preferred_time** (optional): Select your preferred time slots (e.g., morning, afternoon, etc.).
-* **class_duration** (optional): Choose your preferred class duration (e.g., 30-45 minutes, etc.).
-* **preferred_coaches** (optional): Select your preferred coaches.
-* **preferred_equipment** (optional): Choose your preferred equipment (e.g., dumbbells, barbells, etc.).
-* **class_size** (optional): Select your preferred class size (e.g., small, medium, etc.).
-* **how_often** (optional): Choose how often you would like to attend classes (e.g., daily, 2-3 times a week, etc.).
-* **available_time** (optional): Select your available time slots for classes.
-* **preferred_days_of_week** (optional): Select your preferred days of the week for classes.
-* **preferred_time_of_day** (optional): Select your preferred time of day for classes.
-* **class_duration_in_minutes** (optional): Choose your preferred class duration in minutes.
-* **preferred_coaches_specialty** (optional): Select your preferred coaches' specialty.
-* **available_days** (optional): Select your available days for classes.
-* **available_time_slots** (optional): Select your preferred time slots for classes.
-* **available_time_slots_duration** (optional): Select your preferred class duration in minutes.
-* **class_type** (optional): Choose your preferred class type.
-* **frequency** (optional): Select how often you would like to attend classes.
-* **class_size** (optional): Select your preferred class size.
-* **class_duration** (optional): Choose your preferred class duration.
-* **coaches** (optional): Select your preferred coaches.
-* **equipment** (optional): Choose your preferred equipment.
-* **comments** (required): Provide any additional comments about your preferences or requirements.
-* **email** (required): Enter your email address for communication.
+- **Help Us Build the Class Schedule (1)**: An introduction; no answer needed.
+- **Preferred Days of the Week (2)**: Every day you would realistically attend a class.
+- **Preferred Time of Day (3)**: All times of day that work for you — morning, afternoon, evening.
+- **Classes You Would Attend (4)**: Every class type you are interested in, such as Yoga or Strength Training.
+- **Preferred Class Length (5)**: Whether classes should run 30-45, 45-60, or 60-90 minutes.
+- **Equipment You Like to Use (6)**: Optional. The equipment you prefer, if you have a preference.
+- **Preferred Class Size (7)**: Optional. Small, medium, or large class.
+- **How Often Would You Attend (8)**: Daily, 2-3 times a week, once a week, or occasionally.
+- **Email Address (9)**: Optional. Where the new schedule should be sent.
+- **Comments (10)**: Anything else about your schedule or preferences.
 
-Note: The fields marked "required" are mandatory and must be filled out.
+## Tips
+
+- Select only the options you would genuinely use — a schedule built on over-selected preferences will not fit anyone well.
+- If your week is irregular, pick the days and times you attend most often and explain the rest in the Comments field.
+- Add your email only if you actually want the schedule emailed; otherwise leave it blank to skip the messages.
+
+## Before Publishing
+
+- This survey collects preferences, not binding sign-ups — make clear in the announcement that submitting it does not reserve a spot or guarantee a specific class time will be offered.
+- If you email the schedule to members who leave an email, tell them what they are signing up for and make it easy for them to opt out afterward.
+- Only list class types, equipment, and coaches that the gym actually offers, so the schedule you publish does not promise availability you cannot deliver.

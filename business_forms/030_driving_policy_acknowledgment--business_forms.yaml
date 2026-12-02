@@ -1,33 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: driving_policy_acknowledgment
+    title: Driving Policy Acknowledgment Form
     pages:
     - id: 1
       name: employee_details
-      label: employee_details
-      hint: null
+      label: Employee Details
+      hint: Enter the full name and employee ID of the person completing this form.
       type: text
       options: []
       required: false
     - id: 2
       name: driver_details
-      label: driver_details
-      hint: null
+      label: Driver Details
+      hint: Enter the driver's name and role if different from the employee completing this form.
       type: text
       options: []
       required: false
     - id: 3
       name: vehicle_details
-      label: vehicle_details
-      hint: null
+      label: Vehicle Details
+      hint: Enter the vehicle's make, model, and license plate here, or use the specific fields below.
       type: text
       options: []
       required: false
     - id: 4
       name: policy_acknowledgment
-      label: policy_acknowledgment
-      hint: null
+      label: Policy Acknowledgment
+      hint: Select the statement that reflects your current understanding of the company's driving policy.
       type: select_one
       options:
       - I have read the driving policy and I understand its requirements.
@@ -35,25 +35,25 @@ inputSchema:
       required: true
     - id: 5
       name: consent
-      label: consent
-      hint: null
+      label: Relationship to Vehicle
+      hint: Select the statement that describes your role with this vehicle. Choose all that apply.
       type: select_multiple
       options:
       - I am the owner or operator of the vehicle.
-      - I am the passenger of the vehicle.
       - I am a passenger of the vehicle.
+      - I am an authorized driver of the vehicle.
       required: true
     - id: 6
       name: signature
-      label: signature
-      hint: null
+      label: Signature
+      hint: Your signature confirms that you have read and agree to the driving policy.
       type: note
       options: []
       required: true
     - id: 7
       name: contact_details
-      label: contact_details
-      hint: null
+      label: Contact Details
+      hint: Select which contact details apply to this record (primary, secondary, or emergency). Choose all that apply.
       type: select_multiple
       options:
       - Primary contact method
@@ -62,8 +62,8 @@ inputSchema:
       required: true
     - id: 8
       name: vehicle_make
-      label: vehicle_make
-      hint: null
+      label: Vehicle Make
+      hint: Select the make of the vehicle.
       type: select_one
       options:
       - Toyota
@@ -72,8 +72,8 @@ inputSchema:
       required: true
     - id: 9
       name: vehicle_model
-      label: vehicle_model
-      hint: null
+      label: Vehicle Model
+      hint: Select the model of the vehicle.
       type: select_one
       options:
       - Corolla
@@ -82,8 +82,8 @@ inputSchema:
       required: true
     - id: 10
       name: driver_license_state
-      label: driver_license_state
-      hint: null
+      label: Driver License State
+      hint: Select the state that issued the driver's license.
       type: select_one
       options:
       - CA
@@ -92,15 +92,15 @@ inputSchema:
       required: true
     - id: 11
       name: driver_license_expiration
-      label: driver_license_expiration
-      hint: null
+      label: Driver License Expiration
+      hint: Enter the expiration date shown on the driver's license.
       type: date
       options: []
       required: true
     - id: 12
       name: vehicle_registration_expiration
-      label: vehicle_registration_expiration
-      hint: null
+      label: Vehicle Registration Status
+      hint: Select Specified if the vehicle registration is current and on file, or Not Specified if the details are not available.
       type: select_one
       options:
       - Not Specified
@@ -108,22 +108,22 @@ inputSchema:
       required: true
     - id: 13
       name: vehicle_year
-      label: vehicle_year
-      hint: null
+      label: Vehicle Year
+      hint: Enter the vehicle's model year, for example 2021.
       type: number
       options: []
       required: true
     - id: 14
-      name: vehicle_make_year
-      label: vehicle_make_year
-      hint: null
-      type: number
+      name: vehicle_plate_number
+      label: License Plate Number
+      hint: Enter the vehicle's license plate number.
+      type: text
       options: []
       required: true
     - id: 15
       name: vehicle_color
-      label: vehicle_color
-      hint: null
+      label: Vehicle Color
+      hint: Select the vehicle's primary color. Choose all that apply.
       type: select_multiple
       options:
       - Red
@@ -132,8 +132,8 @@ inputSchema:
       required: true
     - id: 16
       name: emergency_contact_method
-      label: emergency_contact_method
-      hint: null
+      label: Emergency Contact Method
+      hint: Select how the emergency contact can be reached. Choose all that apply.
       type: select_multiple
       options:
       - Phone
@@ -142,8 +142,8 @@ inputSchema:
       required: true
     - id: 17
       name: emergency_contact_person
-      label: emergency_contact_person
-      hint: null
+      label: Emergency Contact Person
+      hint: Select the priority of the emergency contact on file (primary, secondary, or tertiary).
       type: select_one
       options:
       - Primary contact person
@@ -152,8 +152,8 @@ inputSchema:
       required: true
     - id: 18
       name: contact_method
-      label: contact_method
-      hint: null
+      label: Preferred Contact Method
+      hint: Select how you prefer to be contacted. Choose all that apply.
       type: select_multiple
       options:
       - Phone
@@ -162,8 +162,8 @@ inputSchema:
       required: true
     - id: 19
       name: vehicle_status
-      label: vehicle_status
-      hint: null
+      label: Vehicle Status
+      hint: Select the current status of the vehicle.
       type: select_multiple
       options:
       - Active
@@ -171,37 +171,37 @@ inputSchema:
       - Pending
       required: true
     - id: 20
-      name: vehicle_make_year
-      label: vehicle_make_year
-      hint: null
+      name: vehicle_registration_year
+      label: Vehicle Registration Year
+      hint: Enter the year the vehicle registration expires.
       type: number
       options: []
       required: true
     - id: 21
       name: vehicle_model_year
-      label: vehicle_model_year
-      hint: null
+      label: Vehicle Model Year
+      hint: Enter the model year printed on the vehicle registration.
       type: number
       options: []
       required: true
     - id: 22
       name: driver_license_number
-      label: driver_license_number
-      hint: null
+      label: Driver License Number
+      hint: Enter the number printed on the driver's license.
       type: text
       options: []
       required: true
     - id: 23
-      name: vehicle_color
-      label: vehicle_color
-      hint: null
+      name: vehicle_color_other
+      label: Vehicle Color (Other)
+      hint: If the vehicle's color is not listed above, describe it here.
       type: text
       options: []
-      required: true
+      required: false
     - id: 24
       name: vehicle_type
-      label: vehicle_type
-      hint: null
+      label: Vehicle Type
+      hint: Select the type of vehicle.
       type: select_multiple
       options:
       - Car
@@ -210,8 +210,8 @@ inputSchema:
       required: true
     - id: 25
       name: signature2
-      label: signature2
-      hint: null
+      label: Supervisor Signature
+      hint: The supervisor or administrator signs to confirm the employee's acknowledgment is on file.
       type: note
       options: []
       required: true

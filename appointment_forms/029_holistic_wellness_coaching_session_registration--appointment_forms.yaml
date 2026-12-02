@@ -1,194 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: holistic_wellness_coaching_session_registration
+    title: Holistic Wellness Coaching Session Registration Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter an email for confirmation and session materials.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: session_details
-      label: Session Details
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter the best number to reach you.
       type: text
       options: []
       required: false
     - id: 4
-      name: payment_info
-      label: Payment Info
-      hint: null
+      name: address
+      label: Address
+      hint: Enter your mailing address, if session materials will be shipped.
       type: text
       options: []
       required: false
     - id: 5
       name: appointment_date
-      label: Appointment Date
-      hint: null
-      type: number
+      label: Preferred Session Date
+      hint: Choose your first-choice date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: number
+      label: Preferred Session Time
+      hint: Choose your first-choice time.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: coaching_goals
-      label: Coaching Goals
-      hint: null
+      name: session_duration
+      label: Preferred Session Length
+      hint: Select how long you would like the session to be.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 30 Minutes
+      - 60 Minutes
+      - 90 Minutes
+      required: true
     - id: 8
-      name: session_duration
-      label: Session Duration
-      hint: null
-      type: number
-      options: []
+      name: coaching_goals
+      label: Primary Wellness Goals
+      hint: Select the main focus areas for your coaching.
+      type: select_multiple
+      options:
+      - Stress Management
+      - Nutrition Guidance
+      - Sleep Improvement
+      - Mindfulness and Meditation
+      - Fitness and Movement
+      - Work-Life Balance
+      - Other
       required: false
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: coaching_services
+      label: Interested Services
+      hint: Which services interest you most?
+      type: select_multiple
+      options:
+      - One-on-One Coaching
+      - Group Workshop
+      - Online Program
+      - Retreat or Intensive
       required: false
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
+      name: payment_method
+      label: Preferred Payment Method
+      hint: How would you like to pay?
+      type: select_one
+      options:
+      - Credit or Debit Card
+      - Bank Transfer
+      - PayPal
+      - Other
       required: false
     - id: 11
-      name: address
-      label: Address
-      hint: null
+      name: session_notes
+      label: Additional Information
+      hint: Share any goals, health notes, or questions for your coach.
       type: text
       options: []
       required: false
     - id: 12
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: payment_status
-      label: Payment Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 15
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: coaching_services
-      label: Coaching Services
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: follow_up_session
-      label: Follow-up Session
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: follow_up_phone
-      label: Follow-up Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
       name: follow_up_email
-      label: Follow-up Email
-      hint: null
+      label: Follow-Up Contact Email
+      hint: Where should we send follow-up resources, if different from above?
       type: email
       options: []
       required: false
-    - id: 20
-      name: follow_up_notes
-      label: Follow-up Notes
-      hint: null
-      type: note
+    - id: 13
+      name: follow_up_phone
+      label: Follow-Up Phone
+      hint: Alternate phone for follow-up, if needed.
+      type: text
       options: []
       required: false
-    - id: 21
-      name: follow_up_status
-      label: Follow-up Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 22
-      name: session_status
-      label: Session Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 23
-      name: client_status
-      label: Client Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
+    - id: 14
       name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: payment_terms_details
-      label: Payment Terms Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Terms Acknowledgment
+      hint: Confirm you have read the cancellation and payment terms.
+      type: select_one
+      options:
+      - I have read and agree to the payment and cancellation terms
+      - I need more information before agreeing
+      required: true

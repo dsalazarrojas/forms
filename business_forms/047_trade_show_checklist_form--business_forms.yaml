@@ -1,71 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: trade_show_checklist_form
+    title: Trade Show Preparation Checklist
     pages:
     - id: 1
-      name: general_preparations
-      label: General Preparations
-      hint: null
-      type: note
+      name: event_name
+      label: Event Name
+      hint: Enter the full name of the trade show or exhibition you are preparing for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: booth_materials
-      label: Booth Materials
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 3
-      name: travel_details
-      label: Travel Details
-      hint: null
+      name: event_start_date
+      label: Event Start Date
+      hint: Select the first day the show opens so your prep timeline stays on schedule.
       type: date
+      options: []
+      required: true
+    - id: 3
+      name: event_location
+      label: Event Location
+      hint: Enter the city or venue where the show will be held.
+      type: text
       options: []
       required: false
     - id: 4
-      name: staff_details
-      label: Staff Details
-      hint: null
-      type: select_multiple
-      options:
-      - CEO
-      - Sales Team
-      - Support Team
-      required: false
-    - id: 5
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: select_multiple
-      options:
-      - Email
-      - Phone
-      required: false
-    - id: 6
-      name: schedule
-      label: Schedule
-      hint: null
-      type: time
+      name: booth_number
+      label: Booth Number
+      hint: Enter the booth number assigned to your company, if you have one yet.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: tasks
-      label: Tasks
-      hint: null
-      type: select_multiple
+    - id: 5
+      name: booth_layout_confirmed
+      label: Booth Layout Confirmed
+      hint: Mark Yes once the venue has approved your booth layout and floor plan.
+      type: select_one
       options:
-      - Confirm Booth Layout
-      - Confirm Booth Materials
-      - Confirm Catering
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 6
+      name: booth_materials_ready
+      label: Booth Materials Ready
+      hint: Confirm that your banner, table linens, displays, and giveaways are packed and labeled.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 7
+      name: marketing_collateral_printed
+      label: Marketing Collateral Printed
+      hint: Check that brochures, flyers, and business cards are printed and ready to ship.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 8
-      name: review
-      label: Review
-      hint: null
-      type: date
+      name: product_samples_packed
+      label: Product Samples Packed
+      hint: Verify that all demo products or samples are packed and logged for shipping.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 9
+      name: staff_schedule_finalized
+      label: Staff Schedule Finalized
+      hint: Confirm the booth staffing roster and shift times are locked in with your team.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 10
+      name: travel_booked
+      label: Travel and Lodging Booked
+      hint: Check that flights, hotels, and ground transport are booked for all staff attending.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 11
+      name: catering_arranged
+      label: Catering Arranged
+      hint: Mark Yes if you have booked any on-site catering or client refreshments for the booth.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 12
+      name: lead_contact_name
+      label: Lead Contact Name
+      hint: Enter the name of the person responsible for coordinating this show.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: lead_contact_email
+      label: Lead Contact Email
+      hint: Enter an email address where last-minute show updates should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 14
+      name: lead_contact_phone
+      label: Lead Contact Phone
+      hint: Enter a phone number where the coordinator can be reached during the show.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: open_questions
+      label: Open Questions
+      hint: Add any prep items that are still pending or questions for the show organizer.
+      type: text
       options: []
       required: false

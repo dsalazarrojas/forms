@@ -1,75 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: laundry_machine_inspection_request_form
+    title: Laundry Machine Inspection Request Form
     pages:
     - id: 1
       name: name
-      label: Name
-      hint: null
+      label: Your Name
+      hint: Who should we contact about this inspection request?
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We'll send scheduling confirmation and inspection findings to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional second way to reach you on the day of the visit.
       type: text
       options: []
       required: false
     - id: 4
       name: machine_model
       label: Machine Model
-      hint: null
+      hint: Brand and model from the machine's rating plate (e.g., "Speed Queen SC30").
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: machine_serial_number
       label: Machine Serial Number
-      hint: null
+      hint: On the same plate as the model number; helps us pull the machine's service history.
       type: text
       options: []
       required: false
     - id: 6
       name: issues
-      label: Issues
-      hint: null
+      label: Description of the Problem
+      hint: What is the machine doing or failing to do? Include when it started and any error codes shown.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: photos
-      label: Photos
-      hint: null
+      label: Photo Links
+      hint: Optional links to photos of the issue (shared drive or image URLs) to help the technician prepare.
       type: text
       options: []
       required: false
     - id: 8
       name: preferred_dates
-      label: Preferred Dates
-      hint: null
+      label: Preferred Inspection Date (First Choice)
+      hint: When can a technician access the machine?
       type: date
       options: []
       required: false
     - id: 9
       name: preferred_dates_2
-      label: Preferred Dates 2
-      hint: null
+      label: Preferred Inspection Date (Second Choice)
+      hint: Backup date in case your first choice is unavailable.
       type: date
       options: []
       required: false
     - id: 10
       name: preferred_dates_3
-      label: Preferred Dates 3
-      hint: null
+      label: Preferred Inspection Date (Third Choice)
+      hint: Third option, useful around holidays or busy service periods.
       type: date
       options: []
       required: false

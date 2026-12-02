@@ -6,233 +6,121 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as it should appear on the attendance list
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as it should appear on the attendance list
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: E-mail
-      hint: null
+      label: Email Address
+      hint: We will send the access link and workshop materials here
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional, in case we need to reach you on the day of the workshop
       type: text
       options: []
       required: false
     - id: 5
       name: workshop_name
       label: Workshop Name
-      hint: null
+      hint: Name or title of the virtual workshop you are registering for
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: date
       label: Date
-      hint: null
+      hint: Date of the workshop session you plan to attend
       type: date
       options: []
       required: false
     - id: 7
       name: time
       label: Time
-      hint: null
+      hint: Time of the workshop session you plan to attend
       type: time
       options: []
       required: false
     - id: 8
-      name: workshop_url
-      label: Workshop URL
-      hint: null
+      name: organization
+      label: Company or Organization
+      hint: Optional, if you are attending on behalf of an organization
       type: text
       options: []
       required: false
     - id: 9
-      name: workshop_details
-      label: Workshop Details
-      hint: null
+      name: country
+      label: Country
+      hint: Optional, helps us understand your time zone and language needs
       type: text
       options: []
       required: false
     - id: 10
-      name: participant_type
-      label: Participant Type
-      hint: null
-      type: select_one
-      options:
-      - Participant
-      - Organizer
-      required: false
-    - id: 11
-      name: participant_type_option1
-      label: Participant Type Option1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: participant_type_option2
-      label: Participant Type Option2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: participant_type_option3
-      label: Participant Type Option3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: participant_email
-      label: Participant E-mail
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: participant_country
-      label: Participant Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: participant_company
-      label: Participant Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
       name: workshop_language
-      label: Workshop Language
-      hint: null
-      type: select_multiple
+      label: Preferred Workshop Language
+      hint: Select the language you would prefer to attend the workshop in
+      type: select_one
       options:
       - English
       - French
       - Spanish
       - Chinese
-      required: false
-    - id: 20
-      name: workshop_language_option1
-      label: Workshop Language Option1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: workshop_language_option2
-      label: Workshop Language Option2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: workshop_language_option3
-      label: Workshop Language Option3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_gender
-      label: Participant Gender
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
       - Other
       required: false
-    - id: 24
-      name: participant_gender_option1
-      label: Participant Gender Option1
-      hint: null
+    - id: 11
+      name: how_heard
+      label: How Did You Hear About This Workshop?
+      hint: Optional, helps us understand which channels reach participants
+      type: select_one
+      options:
+      - Social Media
+      - Email Invitation
+      - Colleague or Friend
+      - Website
+      - Search Engine
+      - Other
+      required: false
+    - id: 12
+      name: accommodations
+      label: Accessibility or Technical Accommodations
+      hint: Tell us about any accommodations or technical needs you have
       type: text
       options: []
       required: false
-    - id: 25
-      name: participant_gender_option2
-      label: Participant Gender Option2
-      hint: null
+    - id: 13
+      name: questions
+      label: Questions or Comments
+      hint: Anything you want the facilitator to know or prepare before the workshop
       type: text
       options: []
       required: false
-    - id: 26
-      name: participant_gender_option3
-      label: Participant Gender Option3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: participant_language
-      label: Participant Language
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: participant_occupation
-      label: Participant Occupation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: participant_position
-      label: Participant Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: participant_institution
-      label: Participant Institution
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: participant_address
-      label: Participant Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: participant_zip
-      label: Participant Zip
-      hint: null
-      type: text
-      options: []
-      required: false
+    - id: 14
+      name: recording_consent
+      label: Consent to Session Recording
+      hint: The workshop may be recorded for distribution to registered participants
+      type: select_one
+      options:
+      - 'Yes, I consent'
+      - 'No, I do not consent'
+      required: true
+    - id: 15
+      name: terms_agreement
+      label: Communications Agreement
+      hint: I agree to receive registration confirmation, access links, and follow-up
+        materials by email
+      type: select_one
+      options:
+      - 'Yes, I agree'
+      - 'No, I do not agree'
+      required: true

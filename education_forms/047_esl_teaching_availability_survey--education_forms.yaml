@@ -4,72 +4,66 @@ inputSchema:
     title: ESL Teaching Availability Survey
     pages:
     - id: 1
-      name: form_title
-      label: Form Title
-      hint: null
+      name: teacher_name
+      label: Teacher Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Education Forms
-      - Other
+      name: email_address
+      label: Email Address
+      hint: We will use this address to confirm your teaching schedule.
+      type: email
+      options: []
       required: true
     - id: 3
-      name: description
-      label: Description
-      hint: A short description of the form
+      name: timezone
+      label: Time Zone
+      hint: Enter your time zone so sessions can be scheduled correctly, for example "Eastern Standard Time".
       type: text
       options: []
       required: false
     - id: 4
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
+      name: teaching_levels
+      label: Levels You Can Teach
+      hint: Select all ESL levels you are comfortable teaching.
+      type: select_multiple
+      options:
+      - Beginner
+      - Elementary
+      - Intermediate
+      - Upper Intermediate
+      - Advanced
       required: true
     - id: 5
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: true
-    - id: 6
       name: schedule_start
-      label: Schedule Start
-      hint: Start date of the schedule
+      label: Availability Start Date
+      hint: The first date you are available to teach.
       type: date
       options: []
-      required: true
-    - id: 7
+      required: false
+    - id: 6
       name: schedule_end
-      label: Schedule End
-      hint: End date of the schedule
+      label: Availability End Date
+      hint: The last date you are available to teach.
       type: date
       options: []
-      required: true
-    - id: 8
+      required: false
+    - id: 7
       name: schedule_frequency
-      label: Schedule Frequency
-      hint: How often would you like to schedule?
+      label: Preferred Frequency
+      hint: How often you are available to teach.
       type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
-      required: true
-    - id: 9
+      required: false
+    - id: 8
       name: schedule_days
-      label: Schedule Days
-      hint: Which days of the week to schedule?
+      label: Available Days
+      hint: Select the days of the week you can teach.
       type: select_multiple
       options:
       - Monday
@@ -80,126 +74,45 @@ inputSchema:
       - Saturday
       - Sunday
       required: true
-    - id: 10
+    - id: 9
       name: schedule_time
-      label: Schedule Time
-      hint: What time of day would you like to schedule?
-      type: time
-      options: []
+      label: Preferred Time Slots
+      hint: Select the times of day that work best for your teaching.
+      type: select_multiple
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Night
       required: true
-    - id: 11
-      name: availability
-      label: Availability
-      hint: Your schedule availability
+    - id: 10
+      name: availability_notes
+      label: Availability Details
+      hint: Describe any scheduling constraints, such as current commitments or preferred session length.
       type: text
       options: []
-      required: true
-    - id: 12
+      required: false
+    - id: 11
       name: contact_method
-      label: Contact Method
-      hint: How do you want to be contacted?
+      label: Preferred Contact Method
+      hint: How the coordinator should reach you to finalize your schedule.
       type: select_one
       options:
-      - Phone
       - Email
-      - Chat/Message
-      required: true
+      - Phone
+      - Video Call
+      required: false
+    - id: 12
+      name: phone_number
+      label: Phone Number
+      hint: Your phone number, if you prefer to be contacted by phone.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: contact_phone_number
-      label: Contact Phone Number
-      hint: If selected as contact method, please enter your phone number
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: email_address
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: contact_chat_message
-      label: Contact Chat Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
       name: comments
       label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_one
-      options:
-      - user1
-      - user2
-      - user3
-      required: true
-    - id: 18
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: confirmation
-      label: Confirmation
-      hint: Are you sure about your schedule?
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true
-    - id: 20
-      name: contact_method
-      label: Contact Method
-      hint: null
-      type: select_one
-      options:
-      - Phone
-      - Email
-      - Chat/Message
-      required: false
-    - id: 21
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: form_id_duplicate
-      label: Form ID Duplicate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_id_1_duplicate
-      label: Form ID 1 Duplicate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_id_2_duplicate
-      label: Form ID 2 Duplicate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_id_3_duplicate
-      label: Form ID 3 Duplicate
-      hint: null
+      hint: Anything else the coordinator should know about your availability.
       type: text
       options: []
       required: false

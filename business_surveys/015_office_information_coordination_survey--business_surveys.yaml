@@ -1,73 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: office_information_coordination_survey
+    title: Office Communication and Coordination Survey
     pages:
     - id: 1
       name: office_name
-      label: office_name
-      hint: null
+      label: Office or Team Name
+      hint: The office location or team name this feedback describes
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: communication_challenges
-      label: communication_challenges
-      hint: null
+      label: Communication Challenges
+      hint: Select every challenge your team runs into regularly
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Information scattered across too many tools
+      - Unclear priorities or ownership
+      - Too many meetings
+      - Slow responses from other teams
+      - Duplicated or conflicting work
+      - Time zone or language barriers
+      - Other
+      required: true
     - id: 3
       name: communication_tools
-      label: communication_tools
-      hint: null
+      label: Primary Communication Tool
+      hint: The tool your team relies on most for day-to-day coordination
       type: select_one
       options:
       - Email
       - Slack
-      - Teams
-      required: false
+      - Microsoft Teams
+      - Google Chat
+      - WhatsApp or similar messaging
+      - Phone calls
+      - In-person meetings
+      - Other
+      required: true
     - id: 4
       name: improvement_ideas
-      label: improvement_ideas
-      hint: null
-      type: note
+      label: Improvement Ideas
+      hint: What one change would most improve how information flows in your team?
+      type: text
       options: []
       required: false
     - id: 5
       name: department
-      label: department
-      hint: null
+      label: Department
+      hint: The department or function you work in
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: manager
-      label: manager
-      hint: null
+      label: Manager or Supervisor
+      hint: Optional - only if you are comfortable naming them
       type: text
       options: []
       required: false
     - id: 7
       name: team_member_count
-      label: team_member_count
-      hint: null
+      label: Team Size
+      hint: Approximate number of people on your immediate team
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: team_member_names
-      label: team_member_names
-      hint: null
+      label: Key Coordination Contacts
+      hint: Optional - first names of the people you coordinate with most across teams
       type: text
       options: []
       required: false
     - id: 9
       name: team_member_emails
-      label: team_member_emails
-      hint: null
-      type: text
+      label: Your Work Email
+      hint: Only if you would like someone to follow up on your feedback
+      type: email
       options: []
       required: false

@@ -1,36 +1,38 @@
-# holiday_gift_sign_up_form - Help Guide
+# Holiday Gift Exchange Sign-Up Form - Help Guide
+
 ## Purpose
-The holiday gift sign-up form is used to collect information from users to help manage holiday gift-giving processes.
+This form signs up participants for an organized holiday gift exchange, such as a workplace Secret Santa or a community grab-bag. Party hosts and event planners use it to build the participant list and learn what each person would actually like to receive. It collects contact details, gift preferences, delivery preference, spending expectations, and any allergies or items to avoid. Organizers use the responses to assign givers, set budgets, and make sure every participant receives a gift that suits them.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
 1. Enter your first name in the "First Name" field.
 2. Enter your last name in the "Last Name" field.
-3. Provide your email address in the "Email" field.
-4. Enter your phone number in the "Phone" field.
-5. Select a gift choice from the options provided in the "Gift Choice" field.
-6. Type or write a message in the "Message" field, if desired.
-7. Enter the value of the gift in the "Gift Value" field.
-8. Choose the date of the event from the calendar in the "Event Date" field.
-9. Select the type of gift you would like to receive from the options provided in the "Gift Type" field.
-10. If applicable, choose the tools that will be assigned to you from the options provided in the "Assigned Tool" field.
-11. Select the categories that you would like to be associated with from the options provided in the "Category" fields.
-12. Type any additional information or description about yourself in the "Description" field, if desired.
+3. Provide the email address where you want to receive your assignment in the "Email Address" field.
+4. Add a phone number in the "Phone Number" field if you would like a backup contact method.
+5. Choose the kind of gift you would most enjoy in the "Gift Preference" dropdown.
+6. Share sizes, colors, favorite authors, snacks, or other ideas in "Gift Ideas or Notes."
+7. Enter the maximum amount someone should spend on you in "Spending Limit (USD)."
+8. Pick the celebration you are signing up for in "Exchange Date," if several are planned.
+9. Tell us how you want to give or receive your gift under "Delivery Preference."
+10. List anything your giver should avoid — foods, scents, or gift types — in "Allergies or Items to Avoid."
+11. Select any interest themes that apply to you in "Interest Categories."
+12. Use "Anything Else We Should Know" for anything else that helps us match you well.
 
 ## Field-by-Field Explanation
-* **First Name** (text): Enter your first name to help us get to know you better.
-* **Last Name** (text): Enter your last name to help us get to know you better.
-* **Email** (email): Enter your email address so we can contact you.
-* **Phone** (text): Enter your phone number so we can reach you.
-* **Gift Choice** (select_one): Choose a gift you would like to receive, such as a Gift Card.
-* **Message** (note): Type any personal message or notes you'd like to include.
-* **Gift Value** (number): Enter the value of the gift you would like to receive.
-* **Event Date** (date): Choose the date of the event associated with this gift.
-* **Gift Type** (select_one): Choose the type of gift you would like to receive, such as a Gift Card or Cash.
-* **Assigned Tool** (text): If you have a specific tool assigned to you, enter its name here.
-* **Category** (select_multiple): Select categories you would like to be associated with.
-* **Category 2** (select_multiple): Select categories you would like to be associated with (note: this field is similar to "Category" and allows for additional selection).
-* **Description** (note): Enter any additional information or description about yourself.
 
-Note: This form is designed to be completed by individual users, and the fields are self-explanatory and easy to understand. If you have any questions or concerns, please don't hesitate to contact us.
+* **First Name** (text, required): Your given name as it should appear on your gift tag.
+* **Last Name** (text, required): Your family name so organizers can tell participants with similar names apart.
+* **Email Address** (email, required): Where we send your assigned gift recipient and event reminders.
+* **Phone Number** (text): Optional backup contact if email replies bounce.
+* **Gift Preference** (select one, required): The general kind of gift you would most enjoy receiving.
+* **Gift Ideas or Notes** (free text): Specific wishes — sizes, colors, books, snacks — to guide your giver.
+* **Spending Limit (USD)** (number): Keeps everyone within an agreed budget; leave blank if the group has no cap.
+* **Exchange Date** (date): Which planned exchange you are joining when multiple are scheduled.
+* **Delivery Preference** (select one): Whether you will exchange in person, drop off early, or need the gift mailed.
+* **Allergies or Items to Avoid** (text): Foods, scents, or gift types your giver should steer clear of.
+* **Interest Categories** (multiple choice): Themes such as Food & Drink or Books & Movies that hint at what you love.
+* **Anything Else We Should Know** (free text): Extra context organizers should have when matching participants.
+
+## Before Publishing
+
+Before you send this form out, confirm the spending limit guidance matches what the group actually agreed on — update the "Spending Limit" label or hints if your exchange uses a fixed cap like $20 or $25 so participants enter a number rather than guessing. Set or remove the "Exchange Date" field depending on whether you are running one exchange or several. If you keep the "Send by Mail" delivery option, plan to collect mailing addresses separately before the deadline, because this form does not capture street addresses. Finally, review each response's allergy notes yourself if food gifts are involved; this form records restrictions but does not verify that gifts comply with them.

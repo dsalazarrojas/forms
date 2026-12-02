@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: witness_information_section
       label: Witness Information
-      hint: null
+      hint: Your identification and contact details as the person making this statement
       type: note
       options: []
       required: false
@@ -55,7 +55,7 @@ inputSchema:
     - id: 8
       name: case_information_section
       label: Case Information
-      hint: null
+      hint: Details that link this statement to the case, if you know them
       type: note
       options: []
       required: false
@@ -90,7 +90,7 @@ inputSchema:
     - id: 13
       name: incident_details_section
       label: Incident Details
-      hint: null
+      hint: When, where, and who was involved in the event you witnessed
       type: note
       options: []
       required: false
@@ -125,7 +125,7 @@ inputSchema:
     - id: 18
       name: witness_statement_section
       label: Witness Statement
-      hint: null
+      hint: Your written account of what you saw, in your own words
       type: note
       options: []
       required: false
@@ -160,7 +160,7 @@ inputSchema:
     - id: 23
       name: statement_accuracy_section
       label: Statement Accuracy
-      hint: null
+      hint: Confirm that your statement is truthful and based on your own knowledge
       type: note
       options: []
       required: false
@@ -171,8 +171,8 @@ inputSchema:
         are true and correct
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: personal_knowledge_declaration
@@ -181,8 +181,8 @@ inputSchema:
         knowledge
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 26
       name: ability_to_observe
@@ -191,8 +191,8 @@ inputSchema:
         that my senses were unimpaired
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 27
       name: no_interest_declaration
@@ -201,13 +201,13 @@ inputSchema:
         influence my testimony
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 28
       name: additional_information_section
       label: Additional Information
-      hint: null
+      hint: Anything else that may support or clarify your statement
       type: note
       options: []
       required: false
@@ -228,7 +228,7 @@ inputSchema:
     - id: 31
       name: oath_administration_section
       label: Oath Administration
-      hint: null
+      hint: Completed by the notary public when the statement is sworn
       type: note
       options: []
       required: false
@@ -252,8 +252,8 @@ inputSchema:
       hint: Notary seal applied
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 35
       name: notarization_date

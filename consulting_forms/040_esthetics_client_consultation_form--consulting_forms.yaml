@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -6,42 +17,42 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: "Enter your first name."
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: "Enter your last name."
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: "Enter the email address where you want appointment confirmations sent."
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: "Enter the phone number where you can be reached, if you wish to share it."
       type: text
       options: []
       required: false
     - id: 5
       name: medical_history
       label: Medical History
-      hint: List any medical history or allergies.
-      type: note
+      hint: "Briefly describe any medical history, allergies, or conditions the esthetician should know about before your treatment."
+      type: text
       options: []
       required: false
     - id: 6
       name: skin_type
       label: Skin Type
-      hint: null
+      hint: "Select the option that best describes your skin."
       type: select_one
       options:
       - Normal
@@ -53,8 +64,8 @@ inputSchema:
     - id: 7
       name: hair_type
       label: Hair Type
-      hint: null
-      type: select_multiple
+      hint: "Select the option that best describes your hair."
+      type: select_one
       options:
       - Straight
       - Wavy
@@ -63,7 +74,7 @@ inputSchema:
     - id: 8
       name: preferred_service
       label: Preferred Service
-      hint: null
+      hint: "Select the services you are interested in."
       type: select_multiple
       options:
       - Facial
@@ -76,7 +87,7 @@ inputSchema:
     - id: 9
       name: medical_concerns
       label: Medical Concerns
-      hint: null
+      hint: "Select any skin concerns you want the esthetician to focus on."
       type: select_multiple
       options:
       - Acne
@@ -89,52 +100,52 @@ inputSchema:
     - id: 10
       name: medication
       label: Medication
-      hint: List any medications you are currently taking.
-      type: select_multiple
+      hint: "Select Yes if you are currently taking any medication, including prescriptions, over-the-counter drugs, or supplements."
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 11
       name: medical_conditions
       label: Medical Conditions
-      hint: null
-      type: select_multiple
+      hint: "Select Yes if you have any medical condition the esthetician should be aware of."
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
       name: medical_allergies
       label: Medical Allergies
-      hint: null
-      type: select_multiple
+      hint: "Select Yes if you have any allergies, especially to skincare products or ingredients."
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 13
       name: medical_procedure
       label: Medical Procedures
-      hint: List any medical procedures you've had in the past.
-      type: select_multiple
+      hint: "Select Yes if you have had any medical procedures or treatments relevant to your skin or hair."
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 14
       name: medical_hypoallergenic
-      label: Medical Hypoallergenic
-      hint: null
-      type: select_multiple
+      label: Require Hypoallergenic Products
+      hint: "Select Yes if you need hypoallergenic or fragrance-free products."
+      type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 15
       name: skin_concerns
       label: Skin Concerns
-      hint: null
+      hint: "Select any skin concerns you want to discuss."
       type: select_multiple
       options:
       - Acne
@@ -147,7 +158,7 @@ inputSchema:
     - id: 16
       name: hair_concerns
       label: Hair Concerns
-      hint: null
+      hint: "Select any hair concerns you want to discuss."
       type: select_multiple
       options:
       - Acne
@@ -160,7 +171,7 @@ inputSchema:
     - id: 17
       name: skin_tone
       label: Skin Tone
-      hint: null
+      hint: "Select the option that best describes your skin tone."
       type: select_one
       options:
       - Fair
@@ -172,7 +183,7 @@ inputSchema:
     - id: 18
       name: hair_tone
       label: Hair Tone
-      hint: null
+      hint: "Select the option that best describes your natural hair color."
       type: select_one
       options:
       - Dark
@@ -184,7 +195,7 @@ inputSchema:
     - id: 19
       name: face_shaping
       label: Face Shaping
-      hint: null
+      hint: "Select any face-shaping services you are interested in."
       type: select_multiple
       options:
       - Facials
@@ -197,7 +208,7 @@ inputSchema:
     - id: 20
       name: chemical_peel
       label: Chemical Peel
-      hint: null
+      hint: "Select the peel strength you are interested in, if applicable."
       type: select_multiple
       options:
       - Light
@@ -207,7 +218,7 @@ inputSchema:
     - id: 21
       name: exfoliation_method
       label: Exfoliation Method
-      hint: null
+      hint: "Select the exfoliation method you prefer."
       type: select_one
       options:
       - Chemical
@@ -217,7 +228,7 @@ inputSchema:
     - id: 22
       name: sun_exposure
       label: Sun Exposure
-      hint: null
+      hint: "Select your typical level of sun exposure."
       type: select_multiple
       options:
       - Low
@@ -227,8 +238,8 @@ inputSchema:
     - id: 23
       name: smoke_frequency
       label: Smoke Frequency
-      hint: null
-      type: select_multiple
+      hint: "Select how often you smoke, if at all."
+      type: select_one
       options:
       - Never
       - Daily
@@ -239,8 +250,8 @@ inputSchema:
     - id: 24
       name: tan_frequency
       label: Tan Frequency
-      hint: null
-      type: select_multiple
+      hint: "Select how often you tan, including sunbathing or tanning beds."
+      type: select_one
       options:
       - Never
       - Daily
@@ -251,8 +262,8 @@ inputSchema:
     - id: 25
       name: chemical_use
       label: Chemical Use
-      hint: null
-      type: select_multiple
+      hint: "Select how often you use chemical skincare products, such as acids or chemical exfoliants."
+      type: select_one
       options:
       - Never
       - Daily
@@ -263,7 +274,7 @@ inputSchema:
     - id: 26
       name: exfoliation_frequency
       label: Exfoliation Frequency
-      hint: null
+      hint: "Select how often you exfoliate your skin."
       type: select_one
       options:
       - Never
@@ -275,7 +286,7 @@ inputSchema:
     - id: 27
       name: chemical_exposure
       label: Chemical Exposure
-      hint: null
+      hint: "Select how often your skin is exposed to chemicals (such as work or home products)."
       type: select_one
       options:
       - Never
@@ -286,7 +297,7 @@ inputSchema:
     - id: 28
       name: tan_exposure
       label: Tan Exposure
-      hint: null
+      hint: "Select how often you expose your skin to tanning."
       type: select_one
       options:
       - Never
@@ -297,7 +308,7 @@ inputSchema:
     - id: 29
       name: sun_damaged_skin
       label: Sun Damaged Skin
-      hint: null
+      hint: "Select how often you notice signs of sun damage on your skin."
       type: select_one
       options:
       - Never
@@ -308,7 +319,7 @@ inputSchema:
     - id: 30
       name: chemical_damaged_skin
       label: Chemical Damaged Skin
-      hint: null
+      hint: "Select how often you notice skin sensitivity or damage after using chemical products."
       type: select_one
       options:
       - Never
@@ -319,17 +330,17 @@ inputSchema:
     - id: 31
       name: skin_cancer_concerns
       label: Skin Cancer Concerns
-      hint: null
-      type: select_multiple
+      hint: "Select Concerned if you have questions or worries about skin cancer risk so the esthetician can take extra care. This form is not a medical assessment."
+      type: select_one
       options:
       - Concerned
       - Not Concerned
       required: false
     - id: 32
       name: chemical_cancer_concerns
-      label: Chemical Cancer Concerns
-      hint: null
-      type: select_multiple
+      label: Concerns About Chemical Exposure
+      hint: "Select Concerned if you have questions about chemicals in skincare products. This form is not a medical assessment."
+      type: select_one
       options:
       - Concerned
       - Not Concerned
@@ -337,7 +348,7 @@ inputSchema:
     - id: 33
       name: face_shape
       label: Face Shape
-      hint: null
+      hint: "Select the option that best describes your face shape."
       type: select_one
       options:
       - Heart
@@ -347,7 +358,7 @@ inputSchema:
     - id: 34
       name: body_shape
       label: Body Shape
-      hint: null
+      hint: "Select the option that best describes your body shape."
       type: select_one
       options:
       - Hourglass
@@ -360,7 +371,7 @@ inputSchema:
     - id: 35
       name: face_size
       label: Face Size
-      hint: null
+      hint: "Select the option that best describes your face size."
       type: select_one
       options:
       - Small
@@ -370,7 +381,7 @@ inputSchema:
     - id: 36
       name: hair_length
       label: Hair Length
-      hint: null
+      hint: "Select the option that best describes your hair length."
       type: select_one
       options:
       - Short

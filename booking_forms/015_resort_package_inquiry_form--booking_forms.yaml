@@ -1,72 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: resort_package_inquiry_form
+    title: Resort Package Inquiry Form
     pages:
     - id: 1
-      name: inquiry_details
-      label: Inquiry Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Email where we can send package details
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: checkin_date
-      label: Checkin Date
-      hint: null
-      type: date
+      name: phone
+      label: Phone Number
+      hint: Optional phone for faster follow-up
+      type: text
       options: []
       required: false
     - id: 4
-      name: checkout_date
-      label: Checkout Date
-      hint: null
+      name: checkin_date
+      label: Preferred Check-In Date
+      hint: When would you like to arrive?
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: room_type
-      label: Room Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: checkout_date
+      label: Preferred Check-Out Date
+      hint: When would you like to depart?
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: room_type_options
-      label: Room Types
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
       name: num_guests
-      label: number-of-guests
-      hint: null
+      label: Number of Guests
+      hint: Total guests including children
       type: number
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: room_preference
+      label: Room Preference
+      hint: Select the room type you are most interested in
+      type: select_one
+      options:
+      - Standard Room
+      - Deluxe Room
+      - Suite
+      - Family Room
+      - Villa
+      required: true
     - id: 8
-      name: message
-      label: message
-      hint: null
-      type: note
-      options: []
+      name: package_interest
+      label: Package Interest
+      hint: Which packages would you like to learn about?
+      type: select_multiple
+      options:
+      - All-Inclusive
+      - Spa and Wellness
+      - Adventure and Excursions
+      - Family Fun
+      - Romantic Getaway
       required: false
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: budget_range
+      label: Budget Range per Night
+      hint: Help us recommend options in your range
+      type: select_one
+      options:
+      - Under $200
+      - $200 - $400
+      - $400 - $700
+      - Over $700
+      - Flexible
+      required: false
+    - id: 10
+      name: message
+      label: Message or Special Requests
+      hint: Add any questions, celebrations, or accessibility needs
+      type: text
       options: []
       required: false

@@ -1,238 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: partnership_application_form
+    title: Business Partnership Application Form
     pages:
     - id: 1
-      name: partner_name
-      label: Enter Partner Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: business_name
-      label: Enter Business Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Enter Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone_number
-      label: Enter Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: application_reason
-      label: Application Reason
-      hint: null
+      name: introduction
+      label: Partnership Application Overview
+      hint: Complete this form to apply for a partnership with our organization. All information is reviewed confidentially.
       type: note
       options: []
       required: false
-    - id: 6
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
+    - id: 2
+      name: applicant_name
+      label: Applicant Full Name
+      hint: Enter the full legal name of the individual applying.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: business_name
+      label: Business or Organization Name
+      hint: Legal name of the business you represent.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: business_type
+      label: Business Type
+      hint: Select the category that best describes your business.
+      type: select_one
+      options:
+      - Sole Proprietorship
+      - Partnership
+      - Limited Liability Company (LLC)
+      - Corporation
+      - Nonprofit Organization
+      - Other
+      required: true
+    - id: 5
+      name: business_address
+      label: Business Address
+      hint: Street address, city, state, and ZIP for your principal office.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: contact_email
+      label: Contact Email
+      hint: Primary email for partnership correspondence. Use a valid format.
+      type: email
+      options: []
+      required: true
     - id: 7
-      name: approval_time
-      label: Approval Time
-      hint: null
-      type: time
+      name: contact_phone
+      label: Contact Phone
+      hint: Best phone to reach you. Example 555-123-4567
+      type: text
       options: []
       required: false
     - id: 8
-      name: application_date
-      label: Application Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: status
-      label: Status
-      hint: null
+      name: partnership_type
+      label: Type of Partnership Sought
+      hint: Select the partnership model you are applying for.
       type: select_one
       options:
-      - Active
-      - Pending
-      - Denied
-      required: false
+      - Reseller or Distribution Partner
+      - Referral Partner
+      - Technology Integration Partner
+      - Marketing or Co-Branding Partner
+      - Strategic Alliance
+      - Other
+      required: true
+    - id: 9
+      name: business_description
+      label: Brief Business Description
+      hint: In 2 to 3 sentences, describe what your business does and who it serves.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: partner_address
-      label: Partner Address
-      hint: null
+      name: partnership_goals
+      label: Partnership Goals and Expected Benefits
+      hint: Explain why you want this partnership and what you hope to achieve.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: business_address
-      label: Business Address
-      hint: null
-      type: text
-      options: []
+      name: years_in_operation
+      label: Years in Operation
+      hint: How long has your business been operating?
+      type: select_one
+      options:
+      - Less Than 1 Year
+      - 1 to 3 Years
+      - 4 to 10 Years
+      - More Than 10 Years
       required: false
     - id: 12
-      name: business_type
-      label: Business Type
-      hint: null
-      type: text
+      name: application_date
+      label: Application Date
+      hint: Date you are submitting this application.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: partner_since
-      label: Partner Since
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: partner_since_unit
-      label: Unit
-      hint: null
+      name: signature
+      label: Applicant Signature
+      hint: Type your full legal name to sign this application.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: partner_since_year
-      label: Year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: partner_since_month
-      label: Month
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: partner_since_day
-      label: Day
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: partner_since_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: partner_since_am_pm
-      label: Am/PM
-      hint: null
-      type: select_one
-      options:
-      - AM
-      - PM
-      - Both
-      required: false
-    - id: 20
-      name: partner_since_period
-      label: Period
-      hint: null
-      type: select_one
-      options:
-      - Year
-      - Month
-      - Day
-      required: false
-    - id: 21
-      name: partner_since_frequency
-      label: Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: partner_since_start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: partner_since_start_date
-      label: Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: partner_since_start_period
-      label: Start Period
-      hint: null
-      type: select_one
-      options:
-      - AM
-      - PM
-      - Both
-      required: false
-    - id: 25
-      name: partner_since_start_frequency
-      label: Start Frequency
-      hint: null
-      type: select_one
-      options:
-      - Week
-      - Day
-      - Month
-      - Year
-      required: false
-    - id: 26
-      name: partner_since_end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 27
-      name: partner_since_end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 28
-      name: partner_since_end_period
-      label: End Period
-      hint: null
-      type: select_one
-      options:
-      - AM
-      - PM
-      - Both
-      required: false
-    - id: 29
-      name: partner_since_end_frequency
-      label: End Frequency
-      hint: null
-      type: select_one
-      options:
-      - Week
-      - Day
-      - Month
-      - Year
-      required: false
-    - id: 30
-      name: partner_since_note
-      label: Note
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

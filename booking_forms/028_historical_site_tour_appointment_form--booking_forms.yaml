@@ -4,65 +4,51 @@ inputSchema:
     title: Historical Site Tour Appointment Form
     pages:
     - id: 1
-      name: tour_operator
-      label: tour-operator
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
       name: visitor_first_name
-      label: visitor-first-name
-      hint: null
+      label: Visitor First Name
+      hint: Enter your first name as it appears on your ID or booking confirmation.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: visitor_last_name
-      label: visitor-last-name
-      hint: null
+      label: Visitor Last Name
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: visitor_email
-      label: visitor-email
-      hint: null
+      label: Visitor Email
+      hint: Enter the email where we can send your tour confirmation and any updates.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: visitor_phone
+      label: Visitor Phone
+      hint: Enter a phone number where we can reach you on the day of the tour if needed.
+      type: text
       options: []
       required: false
     - id: 5
-      name: visitor_phone
-      label: visitor-phone
-      hint: null
+      name: tour_operator
+      label: Tour Operator
+      hint: Enter the name of the tour guide or operator if the tour is already assigned; otherwise leave this blank.
       type: text
       options: []
       required: false
     - id: 6
       name: tour_date
-      label: tour-date
-      hint: null
+      label: Tour Date
+      hint: Select the date you would like to take the tour.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: tour_time
-      label: tour-time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
       name: availability
-      label: availability
-      hint: null
+      label: Preferred Start Time
+      hint: Choose the tour start time you prefer from the available slots.
       type: select_one
       options:
       - 9:00 AM
@@ -73,10 +59,27 @@ inputSchema:
       - 2:00 PM
       - 3:00 PM
       required: true
+    - id: 8
+      name: tour_type
+      label: Tour Type
+      hint: Choose the type of tour you are booking.
+      type: select_one
+      options:
+      - Walking Tour
+      - Group Tour
+      - Private Tour
+      required: true
+    - id: 9
+      name: number_of_visitors
+      label: Number of Visitors
+      hint: Enter the total number of people in your party, including yourself.
+      type: number
+      options: []
+      required: true
     - id: 10
       name: tour_language
-      label: tour-language
-      hint: null
+      label: Tour Language
+      hint: Select the languages you would like the tour to cover. You can choose more than one.
       type: select_multiple
       options:
       - English
@@ -86,117 +89,32 @@ inputSchema:
       - Italian
       required: true
     - id: 11
-      name: notes
-      label: notes-2
-      hint: null
-      type: note
+      name: special_request
+      label: Special Request
+      hint: Tell us about any accessibility needs or special requests, such as wheelchair access or large group seating.
+      type: text
       options: []
       required: false
     - id: 12
-      name: additional_notes
-      label: additional-notes
-      hint: null
-      type: note
+      name: notes
+      label: Notes
+      hint: Add any additional information about your booking that the tour team should know.
+      type: text
       options: []
       required: false
     - id: 13
-      name: special_request
-      label: special-request
-      hint: null
+      name: tour_operator_notes
+      label: Tour Operator Notes
+      hint: Reserved for the tour operator to add notes about the booking once it is confirmed.
       type: text
       options: []
       required: false
     - id: 14
-      name: tour_type
-      label: tour-type
-      hint: null
-      type: select_one
-      options:
-      - Walking Tour
-      - Group Tour
-      - Private Tour
-      required: true
-    - id: 15
-      name: number_of_visitors
-      label: number-of-visitors
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: additional_notes
-      label: additional-notes-2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: tour_operator_notes
-      label: tour-operator-notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
       name: booking_confirmation
-      label: booking-confirmation
-      hint: null
+      label: Booking Confirmation
+      hint: Mark as true once the tour office has confirmed your booking. Visitors can leave this as False until they hear from us.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: tour_date2
-      label: tour-date-2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: tour_time2
-      label: tour-time-2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: additional_notes2
-      label: additional-notes-2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: visitor_language
-      label: visitor-language
-      hint: null
-      type: select_multiple
-      options:
-      - English
-      - French
-      - German
-      - Spanish
-      - Italian
-      required: true
-    - id: 23
-      name: visitor_phone2
-      label: visitor-phone-2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: visitor_email2
-      label: visitor-email-2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: visitor_first_name2
-      label: visitor-first-name-2
-      hint: null
-      type: text
-      options: []
+      - 'Yes'
+      - 'No'
       required: false

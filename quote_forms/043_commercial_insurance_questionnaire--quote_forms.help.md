@@ -1,11 +1,6 @@
-<Thinking>...
-To create a user-facing help guide for the "Commercial Insurance Questionnaire" form, we need to ensure that the guide is clear, concise, and practical for end-users to understand. The form is a critical component of the commercial insurance process, and it's essential to present it in a way that guides users through the submission process seamlessly. The form's purpose is to collect relevant business information for commercial insurance coverage purposes, such as business name, address, contact details, and other essential data related to the business operations, property, liability, employees, claims history, and coverage preferences. We will review each field to understand what information is being sought and provide clear explanations for end-users.
-
-</Thinking>
-
 # Commercial Insurance Questionnaire - Help Guide
 ## Purpose
-This form is designed to collect essential business information for commercial insurance coverage purposes. It helps us understand your business operations, risks, and coverage needs to provide you with the best possible insurance solutions.
+The Commercial Insurance Questionnaire collects the information an insurance broker or agent needs to prepare a quote for a business insurance policy. Business owners complete it with details about their operations, property, liability exposure, vehicles, employees, and claims history. It gathers the data required to assess risk, identify the coverages to recommend, and provide accurate pricing for the business's insurance needs.
 
 ## How To Complete This Form
 1. Please answer all questions thoroughly and accurately.
@@ -43,3 +38,9 @@ This form is designed to collect essential business information for commercial i
 * **Desired Coverages** (`desired_coverages`, select_multiple, required): Choose the coverages you need (e.g., Building Coverage, Business Personal Property, Business Income, General Liability, Professional Liability, Workers Compensation, Commercial Auto, Cyber Liability, Equipment Breakdown, Flood, Earthquake).
 * **Deductible Preference** (`deductible_preference`, select_one, required): Choose your preferred deductible amount (e.g., $500, $1,000, $2,500, $5,000, $10,000).
 * **Additional Comments** (`additional_comments`, text, optional): Enter any additional information that may be relevant to your commercial insurance coverage needs.
+
+## Before publishing
+- This form collects sensitive business information (financial data, payroll, claims history). Confirm submissions are stored securely, shared only with the licensed agents or carriers handling the quote, and retained in line with your data privacy policy.
+- Submitting this questionnaire does not bind or extend any insurance coverage; make that clear near the submission button so business owners do not assume they are insured until a policy is issued.
+- Responses feed a quote, not a binding application — an agent should verify figures such as payroll and building replacement cost with the business owner before submitting anything to a carrier.
+- If your business handles customers' personal data or professional advice (professional_advice), confirm with your carrier partner how errors-and-omissions or cyber liability questions should be worded for your market.

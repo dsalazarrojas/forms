@@ -1,67 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: oem_production_scaling_feedback
+    title: OEM Production Scaling Feedback
     pages:
     - id: 1
-      name: oem_partner
-      label: oem_partner
-      hint: null
+      name: oem_partner_name
+      label: OEM Partner Name
+      hint: Enter the legal name of the OEM partner providing this feedback.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: production_capacity
-      label: production_capacity
-      hint: null
+      name: current_production_capacity
+      label: Current Production Capacity
+      hint: Enter your current monthly output (e.g., units per month or lines running) as a number.
       type: number
       options: []
       required: false
     - id: 3
       name: scaling_challenges
-      label: scaling_challenges
-      hint: null
+      label: Scaling Challenges Experienced
+      hint: Select all challenges you have encountered while scaling production.
       type: select_multiple
       options:
-      - Scaling Capacity
-      - Quality Issues
+      - Limited Line Capacity
+      - Component or Material Shortages
+      - Quality Issues at Higher Volume
       - Production Delays
+      - Workforce Constraints
+      - Logistics and Shipping Bottlenecks
+      - Cost Pressures
       required: false
     - id: 4
-      name: support_needs
-      label: support_needs
-      hint: null
+      name: support_needed
+      label: Type of Support Needed
+      hint: Choose the primary area where you need support to scale effectively.
       type: select_one
       options:
-      - Manufacturing
-      - Scheduling
-      - Quality
+      - Technical and Engineering Support
+      - Capacity Planning and Scheduling
+      - Quality Assurance
+      - Supply Chain Management
+      - Workforce Training
+      - Other
       required: true
     - id: 5
-      name: comments
-      label: comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any extra context, root causes, or suggestions not covered above.
       type: note
       options: []
       required: false
     - id: 6
-      name: oem_contact_info
-      label: oem_contact_info
-      hint: null
+      name: oem_contact
+      label: OEM Contact Information
+      hint: Enter the primary contact name, email, and phone for follow-up on this feedback.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: partner_feedback
-      label: partner_feedback
-      hint: null
+      label: Detailed Partner Feedback
+      hint: Describe what is working well, what needs improvement, and the impact on your delivery commitments.
       type: text
       options: []
       required: false
     - id: 8
-      name: vendor_contact_info
-      label: vendor_contact_info
-      hint: null
+      name: vendor_contact
+      label: Vendor or Secondary Contact
+      hint: If a vendor or secondary contact should be looped in, enter their name and contact information.
       type: text
       options: []
       required: false

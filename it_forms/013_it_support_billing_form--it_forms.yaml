@@ -1,133 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: it_support_billing_form
+    title: IT Support Billing Form
     pages:
     - id: 1
-      name: payment_details
-      label: Payment Details
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: The company that will be billed for the IT support services.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: billing_address
-      label: billingaddress
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: The person responsible for the account and for approving the bill.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: billing_city
-      label: billingcity
-      hint: null
+      name: billing_address
+      label: Billing Address
+      hint: The street address where the invoice should be sent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: billing_state
-      label: billingstate
-      hint: null
+      name: billing_city
+      label: City
+      hint: The city of the billing address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: billing_postal_code
-      label: billingpostalcode
-      hint: null
+      name: billing_state
+      label: State or Province
+      hint: The state or province of the billing address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_number
-      label: contactnumber
-      hint: null
+      name: billing_postal_code
+      label: Postal Code
+      hint: The postal code of the billing address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: contact_number
+      label: Contact Number
+      hint: A phone number the billing team can use if they need to confirm the invoice.
+      type: text
       options: []
       required: false
     - id: 8
-      name: billing_terms
-      label: billingtermsandconditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email
+      label: Invoice Email
+      hint: The email address the invoice and payment receipts should be sent to.
+      type: email
+      options: []
+      required: true
     - id: 9
-      name: billing_terms_acknowledgement
-      label: billingtermsacknowledgement
-      hint: null
-      type: select_multiple
+      name: payment_method
+      label: Preferred Payment Method
+      hint: How you would prefer to pay. Payment details are arranged separately and securely.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Credit Card
+      - Bank Transfer
+      - Check
+      - Other
       required: false
     - id: 10
-      name: payment_terms
-      label: paymentterms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
       name: billing_terms_acceptance
-      label: billingtermsacceptance
-      hint: null
-      type: select_multiple
+      label: Accept Billing and Payment Terms
+      hint: Select Yes to confirm that you have read and agree to the billing and payment terms.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 12
-      name: payment_terms_acceptance
-      label: paymenttermsacceptance
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: payment_terms_agreed
-      label: paymenttermsagreed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: billing_terms_agreed
-      label: billingtermsagreed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: payment_terms_agreed
-      label: paymenttermsagreed
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
+      required: true
+    - id: 11
       name: signature
-      label: signature
-      hint: null
+      label: Signature
+      hint: Type your full name to confirm that the billing information above is accurate. Check with your provider if this counts as your signature for their records.
       type: text
       options: []
       required: false

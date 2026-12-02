@@ -1,72 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: work_platform_control_checklist
+    title: Work Platform Control Checklist
     pages:
     - id: 1
       name: platform_type
       label: Platform Type
-      hint: null
+      hint: Select the type of elevated platform being inspected
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Scissor Lift
+      - Boom Lift
+      - Scaffolding
+      - Mast Climber
+      - Suspended Platform
+      - Other
+      required: true
     - id: 2
-      name: work_location
-      label: work_location
-      hint: null
+      name: platform_id
+      label: Platform ID or Asset Number
+      hint: Enter the equipment ID, serial number, or asset tag
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: personnel_on_board
-      label: personnel_on_board
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: control_measures
-      label: control_measures
-      hint: null
-      type: note
+      name: work_location
+      label: Work Location
+      hint: Building, floor, or work area where the platform is deployed
+      type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: inspection_date
-      label: inspection_date
-      hint: null
+      label: Inspection Date
+      hint: Date of this inspection
       type: date
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person completing this checklist
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: inspection_time
-      label: inspection_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: guardrails_condition
+      label: Guardrails and Toe Boards Secure
+      hint: Check that guardrails, mid-rails, and toe boards are in place and undamaged
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
     - id: 7
-      name: observations
-      label: observations
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: controls_condition
+      label: Controls and Emergency Stop Functioning
+      hint: Test upper and lower controls, emergency stop, and descent device
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
     - id: 8
-      name: safety_measures
-      label: safety_measures
-      hint: null
+      name: harness_anchor_points
+      label: Harness Anchor Points Available and Sound
+      hint: Verify anchor points are rated, clearly marked, and free of damage
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
+    - id: 9
+      name: ground_conditions
+      label: Ground and Stability Conditions Acceptable
+      hint: Surface level, firm, no holes, outriggers or stabilizers deployed as required
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
+    - id: 10
+      name: load_rating_compliance
+      label: Load Rating and Capacity Placard Legible
+      hint: Confirm rated capacity is posted and current load is within limits
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
+    - id: 11
+      name: overall_result
+      label: Overall Inspection Result
+      hint: Overall outcome — do not use platform if marked Out of Service
+      type: select_one
+      options:
+      - Pass — Approved for Use
+      - Pass with Observations
+      - Out of Service — Do Not Use
+      required: true
+    - id: 12
+      name: observations
+      label: Observations and Deficiencies
+      hint: Describe any defects, hazards, or observations in detail
       type: text
       options: []
       required: false
-    - id: 9
-      name: follow_up_actions
-      label: follow_up_actions
-      hint: null
+    - id: 13
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: What needs to be fixed, by whom, and by when
       type: text
+      options: []
+      required: false
+    - id: 14
+      name: follow_up_date
+      label: Follow-up Date
+      hint: When corrective actions will be re-checked, if applicable
+      type: date
       options: []
       required: false

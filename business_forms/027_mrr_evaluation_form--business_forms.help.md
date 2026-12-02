@@ -1,28 +1,26 @@
-# mrr_evaluation_form - Help Guide
+# Monthly Recurring Revenue Evaluation Form - Help Guide
 
 ## Purpose
-The mrr_evaluation_form is a critical tool for evaluating the financial performance of a business or organization. It helps in understanding the revenue streams, growth rate, and other key metrics that contribute to the overall MRR.
+
+This form captures a monthly review of subscription revenue. Finance and product teams use it to record total MRR, new and churned MRR, churn and growth rates, and the drivers behind the numbers for a specific month. The evaluation supports planning next steps and sharing a consistent view across stakeholders.
 
 ## How To Complete This Form
 
-1. Please select the relevant period for the evaluation, specifying the month and year for which you want to evaluate the MRR.
-2. Indicate whether the organization has revenue streams during the specified period.
-3. Enter the total revenue for the specified period.
-4. Calculate the churn rate, which is the percentage of lost customers over the specified period.
-5. Evaluate the MRR growth, which is the rate at which the revenue has increased or decreased over the specified period.
-6. Provide next steps that will be taken for improving the MRR, based on the insights gained from the evaluation.
-7. Identify growth drivers, such as marketing initiatives, product development, or pricing strategies, that contribute to the MRR growth.
-8. If required, enter relevant action items, such as specific actions or tasks that need to be performed to improve the MRR.
+Pull the final MRR figures for the closed month from your billing or revenue system before filling out the form. Enter total MRR first, then the breakdown for new and churned MRR, and calculate churn and growth rates using your team's standard formulas. Choose the growth drivers that actually moved the needle this month and write concrete next steps.
 
 ## Field-by-Field Explanation
 
-* **Period** (1): Enter the relevant period for which you want to evaluate the MRR. This will help in calculating the churn rate and MRR growth.
-* **Month** (2): Select the month for which you want to evaluate the MRR. This will help in understanding the revenue streams and growth rate for that specific month.
-* **Year** (3): Enter the year for which you want to evaluate the MRR. This will help in understanding the revenue streams and growth rate for that specific year.
-* **Revenue Streams** (4): Indicate whether the organization has revenue streams during the specified period. Select 'Yes' or 'No' accordingly.
-* **Total Revenue** (5): Enter the total revenue for the specified period. This will help in calculating the churn rate and MRR growth.
-* **Churn Rate** (6): Calculate the percentage of lost customers over the specified period. This will help in understanding the revenue loss and areas for improvement.
-* **MRR Growth** (7): Evaluate the rate at which the revenue has increased or decreased over the specified period. This will help in understanding the growth trend and areas for improvement.
-* **Next Steps** (8): Provide next steps that will be taken for improving the MRR, based on the insights gained from the evaluation.
-* **Growth Drivers** (9): Identify growth drivers that contribute to the MRR growth. Select 'Yes' or 'No' accordingly.
-* **Action Items** (10): Enter relevant action items, such as specific actions or tasks that need to be performed to improve the MRR (this field is optional).
+* **Evaluation Month** (`evaluation_month`, select_one, required): Month being evaluated.
+* **Evaluation Year** (`evaluation_year`, number, required): Year for the evaluation.
+* **Total MRR** (`total_mrr`, number, required): Subscription revenue expected to recur next month.
+* **New MRR** (`new_mrr`, number, optional): From newly acquired customers.
+* **Churned MRR** (`churned_mrr`, number, optional): Lost to cancellations or contraction.
+* **Churn Rate** (`churn_rate`, number, optional): Percentage of customers or revenue churned.
+* **MRR Growth Rate** (`mrr_growth`, number, optional): Month-over-month percentage change.
+* **Primary Growth Drivers** (`growth_drivers`, select_multiple, optional): Acquisition, upsell, pricing, retention, campaigns, or Other.
+* **Next Steps** (`next_steps`, text, optional): Specific actions based on findings.
+* **Prepared By** (`prepared_by`, text, required): Name of the submitter.
+
+## Before Publishing
+
+This form records management's view of revenue for internal planning; it is not an audited financial statement and should not be presented as one. Define the MRR calculation, currency, and whether figures are before or after discounts so entries are comparable. Restrict access to revenue data to authorized finance staff and note where the data will be stored and for how long. Remind users to source numbers from the billing system rather than estimating.

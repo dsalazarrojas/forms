@@ -1,201 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: image_to_pdf_converter_form
+    title: Image to PDF Conversion Request Form
     pages:
     - id: 1
-      name: uploaded_image
-      label: Upload Image
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: Name for the conversion request and delivery notification.
       type: text
       options: []
       required: true
     - id: 2
-      name: select_pdf_type
-      label: Select PDF Type
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: true
-    - id: 3
-      name: orientation
-      label: Orientation
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: true
-    - id: 4
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: description
-      label: Description
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
       name: email_address
       label: Email Address
-      hint: null
+      hint: Where we will send the converted PDF or download link.
       type: email
       options: []
-      required: false
-    - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: image_size
-      label: Image Size
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: image_type
-      label: Image Type
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 10
-      name: output_format
-      label: Output Format
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 11
-      name: upload_folder
-      label: Upload Folder
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: save_to_drive
-      label: Save to Drive
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: image_resolution
-      label: Image Resolution
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 14
-      name: save_to_drive_path
-      label: Save to Drive Path
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: image_to_pdf
-      label: Image to PDF
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
       required: true
-    - id: 16
-      name: pdf_quality
-      label: PDF Quality
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      required: true
-    - id: 17
-      name: pdf_orientation
-      label: PDF Orientation
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 18
-      name: upload_to
-      label: Upload to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: overwrite
-      label: Overwrite
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      required: true
-    - id: 20
-      name: overwrite_confirmation
-      label: Overwrite Confirmation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: pdf_name
-      label: PDF Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
+    - id: 3
       name: pdf_title
       label: PDF Title
-      hint: null
+      hint: Title to embed in the PDF properties.
       type: text
       options: []
       required: false
-    - id: 23
+    - id: 4
       name: pdf_author
       label: PDF Author
-      hint: null
+      hint: Author name to embed in the PDF metadata if desired.
       type: text
       options: []
       required: false
-    - id: 24
-      name: pdf_subject
-      label: PDF Subject
-      hint: null
+    - id: 5
+      name: image_count
+      label: Number of Images to Convert
+      hint: Approximate number of images in this conversion.
+      type: select_one
+      options:
+      - 1 image
+      - 2-5 images
+      - 6-20 images
+      - More than 20 images
+      required: true
+    - id: 6
+      name: output_format
+      label: Output Format
+      hint: How you would like the images combined.
+      type: select_one
+      options:
+      - One PDF with all images
+      - Separate PDF per image
+      required: true
+    - id: 7
+      name: page_orientation
+      label: Page Orientation
+      hint: Choose the page layout for the PDF.
+      type: select_one
+      options:
+      - Portrait
+      - Landscape
+      - Auto — match image orientation
+      required: true
+    - id: 8
+      name: page_size
+      label: Page Size
+      hint: Paper size for the PDF pages.
+      type: select_one
+      options:
+      - A4
+      - Letter
+      - Original image size
+      required: false
+    - id: 9
+      name: pdf_quality
+      label: PDF Quality
+      hint: Balance between file size and image fidelity.
+      type: select_one
+      options:
+      - Standard — smaller file
+      - High — print quality
+      required: true
+    - id: 10
+      name: file_name
+      label: Desired File Name
+      hint: Preferred file name without extension, e.g., project-photos-2026.
       type: text
       options: []
       required: false
-    - id: 25
-      name: pdf_description
-      label: PDF Description
-      hint: null
+    - id: 11
+      name: delivery_method
+      label: Delivery Method
+      hint: How you would like to receive the converted file.
+      type: select_one
+      options:
+      - Email link
+      - Download from portal
+      required: false
+    - id: 12
+      name: additional_notes
+      label: Additional Instructions
+      hint: Any special ordering, captions, or handling notes for your images.
       type: text
       options: []
       required: false

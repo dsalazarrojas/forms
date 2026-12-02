@@ -12,61 +12,108 @@
 inputSchema:
   type: object
   properties:
-    title: crawfish_preorder_form
+    title: Crawfish Preorder Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Name for the order ticket so we can match your pickup or delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: order_details
-      label: Order Details
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Where we'll send your order confirmation and pickup details.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: shipping_info
-      label: Shipping Information
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: We'll call or text here about sizing, availability, or a schedule change.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_info
-      label: Payment Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: fulfillment_method
+      label: Pickup or Delivery
+      hint: Choose how you'd like to receive your order.
+      type: select_one
+      options:
+      - Pickup at the stand
+      - Local delivery
+      required: true
     - id: 5
-      name: customer_info_2
-      label: Customer Information 2
-      hint: null
-      type: text
+      name: order_date
+      label: Requested Pickup or Delivery Date
+      hint: Crawfish are boiled fresh on the day of handoff, so pick the date you'll eat them.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: order_details_2
-      label: Order Details 2
-      hint: null
-      type: text
-      options: []
+      name: time_window
+      label: Preferred Time Window
+      hint: We'll do our best to honor this window when we confirm your order.
+      type: select_one
+      options:
+      - 11:00 AM - 1:00 PM
+      - 1:00 PM - 3:00 PM
+      - 4:00 PM - 6:00 PM
+      - Flexible, whatever works
       required: false
     - id: 7
-      name: shipping_info_2
-      label: Shipping Information 2
-      hint: null
+      name: sack_size
+      label: Sack Size
+      hint: Live crawfish are sold by the sack; weights vary with each catch.
+      type: select_one
+      options:
+      - Half sack (approx. 15 lb)
+      - Full sack (approx. 30 lb)
+      - Multiple full sacks
+      required: true
+    - id: 8
+      name: number_of_sacks
+      label: Number of Sacks
+      hint: Enter 1 for a single half or full sack.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: spice_level
+      label: Spice Level
+      hint: How hot should we season the boil?
+      type: select_one
+      options:
+      - Mild
+      - Medium
+      - Hot
+      - Extra hot
+      required: true
+    - id: 10
+      name: boil_add_ons
+      label: Boil Add-Ons
+      hint: Choose any extras you'd like added to the pot.
+      type: select_multiple
+      options:
+      - Corn on the cob
+      - Red potatoes
+      - Sausage
+      - Mushrooms
+      - Garlic cloves
+      - Extra lemon
+      required: false
+    - id: 11
+      name: delivery_address
+      label: Delivery Address
+      hint: Street address with city and zip - required only for local delivery orders.
       type: text
       options: []
       required: false
-    - id: 8
-      name: payment_info_2
-      label: Payment Information 2
-      hint: null
+    - id: 12
+      name: order_notes
+      label: Order Notes
+      hint: Anything else we should know, such as allergies we should flag on your ticket.
       type: text
       options: []
       required: false

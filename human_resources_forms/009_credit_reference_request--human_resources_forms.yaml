@@ -1,185 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: credit_reference_request
+    title: Credit Reference Request Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: applicant_first_name
+      label: Your First Name
+      hint: Your first name as it appears on your identification documents.
       type: text
       options: []
       required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: applicant_last_name
+      label: Your Last Name
+      hint: Your last name as it appears on your identification documents.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: applicant_email
+      label: Your Email Address
+      hint: Where we can contact you about this reference request.
       type: email
       options: []
       required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: applicant_phone
+      label: Your Phone Number
+      hint: A phone number where you can be reached.
       type: text
       options: []
       required: true
     - id: 5
-      name: reference_name
-      label: Reference Name
-      hint: null
+      name: position_applied
+      label: Position or Program
+      hint: The role, rental application, or program this reference supports.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: reference_organization
-      label: Reference Organization
-      hint: null
+      name: reference_name
+      label: Reference Name
+      hint: The full name of the person providing the reference.
       type: text
       options: []
       required: true
     - id: 7
-      name: reference_relationship
-      label: Reference Relationship
-      hint: null
+      name: reference_organization
+      label: Reference Organization
+      hint: The organization or company the reference works for or has worked for.
       type: text
       options: []
       required: true
     - id: 8
-      name: years_known
-      label: Years Known
-      hint: null
-      type: number
+      name: reference_relationship
+      label: Relationship to Reference
+      hint: How you know the reference, for example former manager or coworker.
+      type: text
       options: []
       required: true
     - id: 9
-      name: reference_phone
-      label: Reference Phone
-      hint: null
-      type: text
+      name: years_known
+      label: Years Known
+      hint: How many years you have known the reference.
+      type: number
       options: []
       required: true
     - id: 10
-      name: reference_email
-      label: Reference Email
-      hint: null
-      type: email
+      name: reference_phone
+      label: Reference Phone
+      hint: The reference's phone number.
+      type: text
       options: []
       required: true
     - id: 11
-      name: reason
-      label: Reason
-      hint: null
-      type: text
+      name: reference_email
+      label: Reference Email
+      hint: The reference's email address.
+      type: email
       options: []
       required: true
     - id: 12
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: category
-      label: Category
-      hint: null
+      name: consent_contact
+      label: Consent to Contact Reference
+      hint: Your permission for us to contact the reference you provided.
       type: select_one
       options:
-      - Human Resources Forms
+      - 'Yes, I authorize'
+      - 'No, I do not authorize'
+      required: true
+    - id: 13
+      name: reference_purpose
+      label: Purpose of Reference
+      hint: What this reference will be used for.
+      type: select_one
+      options:
+      - Employment
+      - Rental application
+      - Credit application
+      - Certification
       - Other
       required: true
-    - id: 16
-      name: category2
-      label: Category 2
-      hint: null
-      type: select_multiple
-      options:
-      - Human Resources Forms
-      - Other
-      - Something Else
-      required: false
-    - id: 17
-      name: description
-      label: Description
-      hint: null
+    - id: 14
+      name: reason
+      label: Reason for Reference
+      hint: Briefly explain why you are requesting this reference.
       type: text
       options: []
-      required: false
-    - id: 18
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: description
-      label: Description 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: description
-      label: Description 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: description
-      label: Description 4
-      hint: null
+      required: true
+    - id: 15
+      name: comments
+      label: Additional Comments
+      hint: Anything else you want to share about the reference.
       type: text
       options: []
       required: false

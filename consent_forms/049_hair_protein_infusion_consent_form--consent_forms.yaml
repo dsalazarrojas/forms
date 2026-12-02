@@ -15,37 +15,99 @@ inputSchema:
     title: Hair Protein Infusion Consent Form
     pages:
     - id: 1
-      name: client_details
-      label: Client Details
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Full name of the person receiving the treatment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_info
-      label: Medical Information
-      hint: null
-      type: text
+      name: client_email
+      label: Email (Optional)
+      hint: Your email, if you want a copy of this consent record.
+      type: email
       options: []
       required: false
     - id: 3
-      name: treatment_consent
-      label: Treatment Consent
-      hint: null
+      name: client_phone
+      label: Phone Number (Optional)
+      hint: A contact number in case the salon needs to reach you about this treatment.
       type: text
       options: []
       required: false
     - id: 4
-      name: additional_info
-      label: Additional Information
-      hint: null
-      type: text
+      name: treatment_date
+      label: Treatment Date
+      hint: Date the protein infusion treatment will be performed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: hair_type
+      label: Hair Type
+      hint: Select your hair type so the stylist can adjust the treatment.
+      type: select_one
+      options:
+      - Straight
+      - Wavy
+      - Curly
+      - Coily
+      - Chemically Treated
+      required: false
+    - id: 6
+      name: hair_condition
+      label: Hair Condition
+      hint: How would you describe the current condition of your hair?
+      type: select_one
+      options:
+      - Healthy
+      - Dry
+      - Damaged
+      - Color Treated
+      - Not Sure
+      required: false
+    - id: 7
+      name: allergies_sensitivities
+      label: Allergies or Sensitivities
+      hint: List any known allergies or scalp sensitivities, especially to hair products. Say "None" if you have none.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: recent_treatments
+      label: Recent Hair Treatments
+      hint: Note any recent chemical treatments, relaxers, or color work done in the past few months.
       type: text
       options: []
       required: false
+    - id: 9
+      name: treatment_understanding
+      label: Treatment Understanding
+      hint: Confirm that the treatment and its purpose have been explained to you.
+      type: select_one
+      options:
+      - I understand the protein infusion treatment and its purpose
+      - I have questions before agreeing
+      required: true
+    - id: 10
+      name: acknowledge_results
+      label: Results Acknowledgment
+      hint: Confirm you understand that this is a cosmetic hair treatment and results vary from person to person.
+      type: select_one
+      options:
+      - Yes, I understand results may vary
+      required: true
+    - id: 11
+      name: client_signature
+      label: Client Signature
+      hint: Type your full name as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: consent_date
+      label: Signature Date
+      hint: Date this consent is signed.
+      type: date
+      options: []
+      required: true

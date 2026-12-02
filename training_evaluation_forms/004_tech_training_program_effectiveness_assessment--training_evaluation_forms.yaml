@@ -4,79 +4,79 @@ inputSchema:
     title: Tech Training Program Effectiveness Assessment
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: program_name
       label: Program Name
-      hint: null
+      hint: The name of the technology training program or course you attended.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: session_date
       label: Session Date
-      hint: null
+      hint: The date the training session took place.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: session_time
       label: Session Time
-      hint: null
+      hint: The time the session started, if you remember it.
       type: time
       options: []
       required: false
+    - id: 4
+      name: trainer_name
+      label: Trainer Name
+      hint: The name of the instructor who led the session.
+      type: text
+      options: []
+      required: true
     - id: 5
       name: training_goals
       label: Training Goals
-      hint: null
+      hint: What did you hope to learn or achieve by attending this training?
       type: text
       options: []
       required: false
     - id: 6
       name: training_goals_achieved
-      label: Goals Achieved
-      hint: null
+      label: Training Goals Met
+      hint: How fully did the training meet the goals you expected? Rate from 1 (not at all) to 5 (completely).
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: learning_outcome
-      label: Learning Outcome
-      hint: null
-      type: text
+      name: content_relevance
+      label: Content Relevance
+      hint: How relevant was the content to your day-to-day work? Rate from 1 (not relevant) to 5 (very relevant).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
       name: overall_satisfaction
       label: Overall Satisfaction
-      hint: null
+      hint: Rate your overall satisfaction with the training from 1 (very dissatisfied) to 5 (very satisfied).
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: recommendations_improvement
-      label: Recommendations for Improvement
-      hint: null
+      name: learning_outcome
+      label: Learning Outcome
+      hint: Describe the most useful skill, tool, or knowledge you gained from the session.
       type: text
       options: []
       required: false
     - id: 10
-      name: trainer_name
-      label: Trainer Name
-      hint: null
+      name: recommendations_improvement
+      label: Recommendations for Improvement
+      hint: What could be improved in future sessions?
       type: text
       options: []
       required: false
     - id: 11
       name: feedback
-      label: Feedback
-      hint: null
+      label: Additional Feedback
+      hint: Any other comments for the trainer or the program team.
       type: text
       options: []
       required: false

@@ -1,59 +1,30 @@
-# tian_fu_form - Help Guide
+# Air Freight Shipment Booking Form - Help Guide
 
 ## Purpose
-
-This form is used for booking forms.
+This form is for shippers and recipients to book air freight and related shipping services. It is used by individuals or businesses arranging cargo transport by air to provide shipper and recipient contact details, flight preferences, delivery address, and payment information. The booking team uses it to create an airway bill and schedule pickup and transit.
 
 ## How To Complete This Form
-
-To complete this form, please follow the instructions below:
-
-1. Fill out the required fields, indicated by an asterisk (*) after the field label.
-2. Enter your information in the corresponding fields:
-	* "Shipping Info": Enter a brief description of the shipping details.
-	* "Shipper": Enter the name of the shipper.
-	* "Shipper Phone": Enter the phone number of the shipper.
-	* "Shipper Email": Enter the email of the shipper.
-	* "Shipping Method": Select "Yes" or "No" to indicate whether shipping is enabled.
-	* "Shipping Date": Enter the date of the shipment.
-	* "Airline Name": Enter the name of the airline.
-	* "Flight Number": Enter the flight number.
-	* "Flight Time": Enter the flight time.
-	* "Customer Name": Enter the name of the customer.
-	* "Customer Phone": Enter the phone number of the customer.
-	* "Customer Email": Enter the email of the customer.
-	* "Order Number": Enter the number of the order.
-	* "Order Status": Select multiple options from "Active", "Inactive".
-	* "Payment Method": Select "Yes" or "No" to indicate whether payment is method.
-	* "Order Date": Enter the date of the order.
-	* "Remarks": Enter any additional remarks.
-	* "Order Type": Select "Yes" or "No" to indicate the type of order.
-	* "Shipping Status": Select multiple options from "Active", "Inactive".
-	* "Remarks 2": Enter any additional remarks.
-	* "Order Details": Enter any additional order details.
+Enter the shipper's name and contact details first, then choose the shipping method and requested departure date. Add any airline or flight preferences if you have them, then provide the recipient's information and full delivery address. Select your payment method and add shipment details such as contents and weight.
 
 ## Field-by-Field Explanation
+* **Shipper Full Name**: Person or company sending the goods. Required.
+* **Shipper Phone**: Contact number including country code. Required.
+* **Shipper Email**: Where confirmations and documents will be sent. Required.
+* **Shipping Method**: Air Freight, Express Air, Sea Freight, or Ground Transport. Required.
+* **Requested Shipping Date**: When you need the shipment to leave. Required.
+* **Preferred Airline**: Airline you prefer, if any; otherwise blank.
+* **Flight Number**: Known flight number, otherwise blank.
+* **Preferred Flight Time**: Approximate time if you have a preference.
+* **Recipient Full Name**: Person receiving the shipment. Required.
+* **Recipient Phone**: Delivery contact number. Required.
+* **Recipient Email**: For delivery notifications, if available.
+* **Order or Reference Number**: Your internal order ID.
+* **Delivery Address**: Full destination address with city and postal code. Required.
+* **Payment Method**: Bank Transfer, Credit Card, PayPal, or Cash on Delivery. Required.
+* **Order Date**: When the order was originally placed.
+* **Current Shipping Status**: Ready for Pickup, In Transit, Customs Hold, or Delivered.
+* **Shipment Details**: Describe contents, weight, dimensions, and handling needs.
+* **Additional Remarks**: Any other carrier instructions.
 
-* **Shipping Info** (1, text, required/optional): Enter a brief description of the shipping details.
-* **Shipper** (2, text, required/optional): Enter the name of the shipper.
-* **Shipper Phone** (3, number, required/optional): Enter the phone number of the shipper.
-* **Shipper Email** (4, email, required/optional): Enter the email of the shipper.
-* **Shipping Method** (5, select_one, required/optional): Select "Yes" or "No" to indicate whether shipping is enabled.
-* **Shipping Date** (6, date, required/optional): Enter the date of the shipment.
-* **Airline Name** (7, text, required/optional): Enter the name of the airline.
-* **Flight Number** (8, text, required/optional): Enter the flight number.
-* **Flight Time** (9, time, required/optional): Enter the flight time.
-* **Customer Name** (10, text, required/optional): Enter the name of the customer.
-* **Customer Phone** (11, text, required/optional): Enter the phone number of the customer.
-* **Customer Email** (12, text, required/optional): Enter the email of the customer.
-* **Order Number** (13, text, required/optional): Enter the number of the order.
-* **Order Status** (14, select_multiple, required/optional): Select multiple options from "Active", "Inactive".
-* **Payment Method** (15, select_one, required/optional): Select "Yes" or "No" to indicate whether payment is method.
-* **Order Date** (16, date, required/optional): Enter the date of the order.
-* **Remarks** (17, text, required/optional): Enter any additional remarks.
-* **Order Type** (18, select_one, required/optional): Select "Yes" or "No" to indicate the type of order.
-* **Shipping Status** (19, select_multiple, required/optional): Select multiple options from "Active", "Inactive".
-* **Remarks 2** (20, text, required/optional): Enter any additional remarks.
-* **Order Details** (21, note, required/optional): Enter any additional order details.
-
-Note: This help guide is for informational purposes only and may be subject to change based on the actual requirements and specifications of the form.
+## Before publishing
+Confirm airline names, schedules, and pricing are current before taking bookings — do not list carriers you are not authorized to book. Shipment details and costs are estimates until an airway bill is issued; transit times and customs clearance are not guaranteed by this form. Handle shipper and recipient contact details under your privacy policy and any applicable data-protection rules, and do not collect payment card numbers directly in form responses — use a PCI-compliant payment step. Clearly state whether the price quoted includes duties, taxes, and fees.

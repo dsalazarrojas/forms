@@ -4,183 +4,103 @@ inputSchema:
     title: Parking Fee Refund Form
     pages:
     - id: 1
-      name: parking_fee_refund_form
-      label: Parking Fee Refund Form
-      hint: null
-      type: number
+      name: customer_name
+      label: Customer Name
+      hint: Enter the full name of the person who paid the parking fee.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: parking_fee_refund_reason
-      label: Parking Fee Refund Reason
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: customer_email
+      label: Customer Email
+      hint: Provide the email where the refund confirmation should be sent.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: name
-      label: Name
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number in case our team needs to verify the payment details.
       type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: parking_location
+      label: Parking Location
+      hint: Enter the name or address of the parking facility where the fee was paid.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: date
-      label: Date
-      hint: null
+      name: parking_date
+      label: Parking Date
+      hint: Select the date you parked and paid.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
+      required: true
+    - id: 6
+      name: parking_time
+      label: Parking Time
+      hint: Enter the time you paid for parking on that date.
       type: time
       options: []
       required: false
+    - id: 7
+      name: receipt_number
+      label: Receipt or Order Number
+      hint: Enter the receipt, ticket, or order number printed on your parking payment confirmation.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: order_details
-      label: Order Details
-      hint: null
-      type: select_one
-      options:
-      - Order ID
-      - Order Description
-      required: false
+      name: amount_paid
+      label: Amount Paid
+      hint: Enter the amount you paid for parking, in your local currency.
+      type: number
+      options: []
+      required: true
     - id: 9
-      name: amount
-      label: Amount
-      hint: null
+      name: refund_amount
+      label: Amount Requested for Refund
+      hint: Enter the amount you are asking to have refunded.
       type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: amount_refund
-      label: Amount Refund
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
       name: payment_method
-      label: Payment Method
-      hint: null
+      label: Payment Method Used
+      hint: Choose how you paid for parking.
       type: select_one
       options:
-      - Card
+      - Credit or Debit Card
       - Cash
-      required: false
+      - Mobile Payment App
+      - Other
+      required: true
+    - id: 11
+      name: refund_reason
+      label: Reason for Refund
+      hint: Choose the reason that best describes why you are requesting a refund.
+      type: select_one
+      options:
+      - Overcharged for the Time Used
+      - Machine Would Not Accept Payment
+      - Did Not Use the Full Paid Time
+      - Duplicate Charge
+      - Parking Facility Unavailable
+      - Other Reason
+      required: true
     - id: 12
-      name: business_details
-      label: Business Details
-      hint: null
+      name: refund_reason_details
+      label: Reason Details
+      hint: Explain what happened in a few sentences so the refund can be reviewed accurately.
       type: note
       options: []
       required: false
     - id: 13
-      name: business_name
-      label: Business Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: business_phone
-      label: Business Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: business_email
-      label: Business Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 16
-      name: business_address
-      label: Business Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: business_city
-      label: Business City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: business_state
-      label: Business State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: business_zip
-      label: Business Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: business_country
-      label: Business Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: order_id
-      label: Order ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: business_details
-      label: Business Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: parking_fee_refund_reason
-      label: Parking Fee Refund Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: amount_refund_reason
-      label: Amount Refund Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: amount
-      label: Amount Refund
-      hint: null
-      type: number
+      name: comments
+      label: Additional Comments
+      hint: Add any other information that may help us process your refund.
+      type: note
       options: []
       required: false

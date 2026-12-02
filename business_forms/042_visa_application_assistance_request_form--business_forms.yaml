@@ -1,58 +1,95 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: visa-application-assistance-request-form
+    title: Visa Application Assistance Request Form
     pages:
     - id: 1
-      name: visa_application_assistance_request_form_page1
-      label: Personal Information
-      hint: null
+      name: full_legal_name
+      label: Full Legal Name
+      hint: Enter your full name exactly as it appears on your passport, including middle names.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: visa_application_assistance_request_form_page2
-      label: Contact Information
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth as shown on your passport.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: visa_application_assistance_request_form_page3
-      label: Travel Information
-      hint: null
+      name: nationality
+      label: Nationality or Citizenship
+      hint: Enter your current nationality as listed on your passport, e.g., Mexican, Indian, Brazilian.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: visa_application_assistance_request_form_page4
-      label: Visa Information
-      hint: null
+      name: passport_number
+      label: Passport Number
+      hint: Enter your passport number without spaces. It will be kept confidential and used only for assistance.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: visa_application_assistance_request_form_page5
-      label: Passport Information
-      hint: null
+      name: passport_expiry_date
+      label: Passport Expiration Date
+      hint: Select the expiration date printed on your passport.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: visa_type_requested
+      label: Visa Type Requested
+      hint: Select the visa category you need help with.
+      type: select_one
+      options:
+      - Tourist or Visitor
+      - Student
+      - Work
+      - Business
+      - Transit
+      - Other
+      required: true
+    - id: 7
+      name: destination_country
+      label: Destination Country
+      hint: Enter the country where you intend to use the visa, e.g., United States, Canada, Germany.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: intended_travel_date
+      label: Intended Travel Date
+      hint: Select your planned departure date. If flexible, choose the earliest date you might travel.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: purpose_of_travel
+      label: Purpose of Travel
+      hint: Briefly describe why you are traveling, e.g., tourism for 2 weeks, attending a conference, university enrollment.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: email
+      label: Email Address
+      hint: Enter the email where we should send updates about your assistance request.
+      type: email
+      options: []
+      required: true
+    - id: 11
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number with country code where you can be reached, e.g., +52 55 1234 5678. Optional but helpful.
       type: text
       options: []
       required: false
-    - id: 6
-      name: visa_application_assistance_request_form_page6
-      label: Contact Information
-      hint: null
+    - id: 12
+      name: additional_details
+      label: Additional Details or Questions
+      hint: Share any prior visa history, deadlines, or specific help you need. Leave blank if nothing to add.
       type: text
       options: []
       required: false

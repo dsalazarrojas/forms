@@ -1,200 +1,181 @@
 inputSchema:
   type: object
   properties:
-    title: van_inspection_form
+    title: Van Inspection Form
     pages:
     - id: 1
-      name: vehicle_year
-      label: vehicle_year
-      hint: null
-      type: number
+      name: introduction
+      label: About This Inspection
+      hint: Complete this form for every van inspected before or during service. Rate each area as Good, Fair, Poor, or Not Applicable, and record any defects you find. This inspection supports your organization's maintenance process and does not replace a certified roadworthiness inspection where one is required by law.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: vehicle_make
-      label: vehicle_make
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter your name.
       type: text
       options: []
       required: true
     - id: 3
-      name: vehicle_model
-      label: vehicle_model
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: vehicle_license_plate
-      label: vehicle_license_plate
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: safety_checklist
-      label: safety_checklist
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
       name: inspection_date
-      label: inspection_date
-      hint: null
+      label: Inspection Date
+      hint: Select the date the inspection was performed.
       type: date
       options: []
       required: true
+    - id: 4
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the model year shown on the vehicle.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Enter the manufacturer, such as Ford or Mercedes-Benz.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Enter the model name shown on the vehicle.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: inspection_location
-      label: inspection_location
-      hint: null
-      type: select_one
-      options:
-      - Exterior
-      - Interior
-      - Under the Hood
-      - Engine Compartment
-      - Under the Floor
-      - Other
+      name: vin_number
+      label: VIN Number
+      hint: Enter the 17-character vehicle identification number, usually found on the dash or door frame.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: inspector_name
-      label: inspector_name
-      hint: null
+      name: vehicle_license_plate
+      label: License Plate Number
+      hint: Enter the plate number, including the state or province code if used in your records.
       type: text
       options: []
       required: true
     - id: 9
-      name: inspection_notes
-      label: inspection_notes
-      hint: null
-      type: note
+      name: vehicle_mileage
+      label: Mileage
+      hint: Enter the current odometer reading in miles or kilometers.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: vehicle_condition
-      label: vehicle_condition
-      hint: null
-      type: select_multiple
+      name: exterior_condition
+      label: Exterior Condition
+      hint: Check the body panels, bumpers, mirrors, and glass for damage or rust.
+      type: select_one
       options:
-      - Excellent
+      - Good
       - Fair
       - Poor
-      - Good
-      - Average
+      - Not Applicable
       required: true
     - id: 11
-      name: inspection_completed
-      label: inspection_completed
-      hint: null
+      name: interior_condition
+      label: Interior Condition
+      hint: Check the seats, seat belts, dashboard, and cabin for damage or safety issues.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Good
+      - Fair
+      - Poor
+      - Not Applicable
+      required: true
     - id: 12
-      name: completed_by
-      label: completed_by
-      hint: null
-      type: text
-      options: []
+      name: tires_and_wheels
+      label: Tires and Wheels
+      hint: Check tire tread depth, pressure, and condition of all wheels, including the spare.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not Applicable
       required: true
     - id: 13
-      name: vehicle_recommended
-      label: vehicle_recommended
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: vehicle_status
-      label: vehicle_status
-      hint: null
+      name: brakes
+      label: Brakes
+      hint: Check brake pads, rotors, and brake fluid; note any pulling, noise, or reduced performance.
       type: select_one
       options:
-      - In Service
-      - Out of Service
-      - In prophets
-      - In transit
-      - In storage
-      required: false
+      - Good
+      - Fair
+      - Poor
+      - Not Applicable
+      required: true
+    - id: 14
+      name: lights_and_signals
+      label: Lights and Signals
+      hint: Verify headlights, brake lights, turn signals, and hazard lights all work.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not Applicable
+      required: true
+    - id: 15
+      name: fluids_and_engine
+      label: Fluids and Engine
+      hint: Check oil, coolant, and other fluid levels, and look for leaks or warning lights.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not Applicable
+      required: true
     - id: 16
-      name: vin_number
-      label: vin_number
-      hint: null
-      type: text
-      options: []
+      name: underbody
+      label: Underbody
+      hint: Check the frame, exhaust, and suspension underneath the van for damage or corrosion.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      - Not Applicable
       required: true
     - id: 17
-      name: vehicle_mileage
-      label: vehicle_mileage
-      hint: null
+      name: defects_notes
+      label: Defects Found
+      hint: List any defects or damage you found during the inspection, with their locations.
       type: text
       options: []
-      required: true
+      required: false
     - id: 18
-      name: vehicle_make_model_year
-      label: vehicle_make_model_year
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: vin_verification
-      label: vin_verification
-      hint: null
+      name: overall_condition
+      label: Overall Condition
+      hint: Give your overall assessment of the van based on the checklist above.
       type: select_one
       options:
-      - Verified
-      - Not Verified
-      required: false
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 19
+      name: corrective_action
+      label: Corrective Action Needed
+      hint: Select the follow-up this van requires.
+      type: select_one
+      options:
+      - None
+      - Routine maintenance
+      - Repair required
+      - Out of service until repaired
+      required: true
     - id: 20
-      name: vin_verification_status
-      label: vin_verification_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: vin_verification_method
-      label: vin_verification_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: vin_verification_date
-      label: vin_verification_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: vin_verification_location
-      label: vin_verification_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: vin_verification_notes
-      label: vin_verification_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: vin_verification_status
-      label: vin_verification_status
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add any other notes that should go in the inspection record.
       type: text
       options: []
       required: false

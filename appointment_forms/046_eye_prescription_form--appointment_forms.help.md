@@ -1,32 +1,37 @@
-# eye_prescription_form - Help Guide
+# Eye Prescription Appointment Form - Help Guide
 
 ## Purpose
 
-The eye_prescription_form is designed to gather essential information from patients for eye-related medical consultations. This form is intended for healthcare providers to collect accurate and comprehensive data from patients, helping them to understand their medical history, prescriptions, and any relevant patient-specific details. By filling out this form, you'll be providing valuable insights to healthcare professionals, enhancing the efficiency and quality of care you receive.
+This form lets patients request an eye exam or prescription visit with an optometrist or ophthalmologist. It is used to schedule a new exam, renewal, contact lens fitting, or follow-up and to share basic information the provider needs to prepare. It collects contact details, preferred timing, reason for visit, current vision correction, and relevant health context.
 
 ## How To Complete This Form
 
-To complete the eye_prescription_form, follow these steps:
-
-1.  Start by filling out the patient_info section, which includes details about your personal and contact information.
-2.  Move on to the medical_history section, where you'll provide information about your previous medical experiences and conditions.
-3.  Continue with the prescription_info section, which will ask about your current prescriptions and medication details.
-4.  The medical_history_2 section is similar to the previous one, where you'll provide additional medical information.
-5.  The prophets section, which we assume is a typo and is likely meant to be "procedures" or another relevant field, will require you to provide details about any medical procedures you've undergone.
-6.  In the prescription_info_2 section, you'll provide further information about your prescriptions and medication details.
-7.  The patient_info_2 section will ask for additional patient-specific information.
-8.  The medical_history_3 section will require you to provide more medical history information.
-9.  Finally, in the patient_question section, please provide any additional information or questions you have about your medical condition.
+1. Enter your full name, date of birth, phone number, and email so the office can confirm the appointment and match your record.
+2. Choose your preferred date and time window and select the main reason for your visit.
+3. Indicate whether you wear glasses or contacts, list current medications and allergies, and describe any vision concerns or questions.
+4. Add vision insurance information if you want benefits checked before the visit, then submit; staff will confirm the final time.
 
 ## Field-by-Field Explanation
 
-*   **Patient Info** (`patient_info`, text, required): This section requires your personal and contact information, such as your name, address, and phone number.
-*   **Medical History** (`medical_history`, text, required): Please provide a detailed account of your previous medical experiences, including any illnesses, injuries, or conditions you've had.
-*   **Prescription Info** (`prescription_info`, text, required): This section is for you to list your current prescriptions, including the name of the medication, dosage, and frequency.
-*   **Medication Info** (`medication_info`, text, required): Similar to the previous section, this is for you to provide additional details about your medications.
-*   **Medical History 2** (`medical_history_2`, text, required): Similar to the first medical history section, please provide more details about your medical experiences.
-*   **Prophets** (`prophets`, text, required): We assume this is a typo and is likely meant to be "procedures" or another relevant field. Please provide details about any medical procedures you've undergone.
-*   **Prescription Info 2** (`prescription_info_2`, text, required): This section is similar to the first prescription info section, but with further details about your current prescriptions.
-*   **Patient Info 2** (`patient_info_2`, text, required): This section is for you to provide additional patient-specific information.
-*   **Medical History 3** (`medical_history_3`, text, required): Similar to the previous medical history sections, please provide more details about your medical experiences.
-*   **Patient Question** (`question`, text, required): Finally, if you have any additional questions or concerns about your condition, please provide them here.
+- **Patient Full Name** (`patient_name`, text, required): Your name as it appears on your patient record.
+- **Date of Birth** (`date_of_birth`, date, required): Helps the office identify your record and verify age-related screening.
+- **Phone Number** (`phone`, text, required): Used for confirmation and day-of updates.
+- **Email Address** (`email`, email, required): Where confirmation and preparation instructions will be sent.
+- **Preferred Appointment Date** (`preferred_date`, date, required): Your first choice for the exam.
+- **Preferred Time** (`preferred_time`, select_one, required): Morning, afternoon, or evening window.
+- **Reason for Visit** (`visit_reason`, select_one, required): Whether this is a new exam, renewal, contact lens fitting, or follow-up.
+- **Do you currently wear glasses or contact lenses?** (`current_glasses_or_contacts`, select_one, optional): Helps the provider plan the exam scope.
+- **Current Medications** (`current_medications`, text, optional): Including eye drops; write None if you take none.
+- **Allergies** (`allergies`, text, optional): Medication or eye-related allergies, or None.
+- **Vision Concerns or Symptoms** (`vision_concerns`, text, optional): Changes in vision, discomfort, or specific questions for the provider.
+- **Vision Insurance (Optional)** (`insurance_info`, text, optional): Plan name or member ID for advance benefit verification.
+
+## Before publishing
+
+This form schedules an appointment; it does not provide a diagnosis, prescription, or medical advice, and a submitted request is not a confirmed appointment until staff responds. Do not use it to collect full insurance card images, government IDs, or detailed medical history — gather sensitive health information through a secure, compliant process. Retain vision and health-related data only as long as your clinical and privacy policies require, and limit access to authorized staff. Have licensed eye-care professionals handle clinical decisions, and clearly state in the confirmation what the visit includes, what to bring, and how cancellations are handled. Do not imply that the form itself verifies insurance coverage or prescriptions.
+
+## Tips
+
+- Bring your current glasses or contacts and any previous prescription to the appointment.
+- Avoid wearing contacts for the period your provider recommends before a fitting if you are scheduled for one.
+- If you experience sudden vision loss, severe pain, or injury, contact the provider directly rather than waiting for a form-based appointment.

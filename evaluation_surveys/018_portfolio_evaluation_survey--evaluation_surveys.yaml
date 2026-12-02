@@ -1,189 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: portfolio_evaluation_survey
+    title: Portfolio Evaluation Survey
     pages:
     - id: 1
-      name: job_title
-      label: Job Title
-      hint: null
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Enter your full name.
       type: text
       options: []
       required: true
     - id: 2
-      name: job_duration
-      label: Job Duration
-      hint: null
-      type: number
+      name: evaluator_email
+      label: Evaluator Email
+      hint: Enter your email address so we can follow up on the evaluation.
+      type: email
       options: []
       required: true
     - id: 3
-      name: job_performance
-      label: Job Performance
-      hint: null
-      type: number
+      name: candidate_name
+      label: Candidate Name
+      hint: Enter the name of the candidate whose portfolio you are evaluating.
+      type: text
       options: []
       required: true
     - id: 4
-      name: job_comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: job_recommendation
-      label: Job Recommendation
-      hint: null
-      type: select_one
-      options:
-      - Highly Recommended
-      - Somewhat Recommended
-      - Not Recommended
-      required: true
-    - id: 6
-      name: employer_comments
-      label: Employer Comments
-      hint: null
+      name: portfolio_title
+      label: Portfolio Title
+      hint: Enter the title or topic of the portfolio being evaluated.
       type: text
       options: []
       required: false
+    - id: 5
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Enter the date of this evaluation.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: portfolio_overall_rating
+      label: Overall Portfolio Rating
+      hint: Rate the overall quality of the portfolio from 1 (poor) to 5 (excellent).
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: rating
-      label: Rating
-      hint: null
+      name: job_performance_rating
+      label: Job Performance Rating
+      hint: Rate the candidate's demonstrated job performance from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: true
     - id: 8
-      name: employer_feedback
-      label: Employer Feedback
-      hint: null
-      type: select_multiple
-      options:
-      - Highly
-      - Somewhat
-      - Not
-      required: true
-    - id: 9
-      name: employer_name
-      label: Employer Name
-      hint: null
-      type: text
+      name: skill_relevance_rating
+      label: Skill Relevance Rating
+      hint: Rate how relevant the portfolio is to the role being considered, from 1 (not relevant) to 5 (highly relevant).
+      type: number
       options: []
       required: false
+    - id: 9
+      name: recommendation
+      label: Recommendation
+      hint: Choose how strongly you recommend the candidate.
+      type: select_one
+      options:
+      - Highly recommended
+      - Somewhat recommended
+      - Not recommended
+      required: true
     - id: 10
-      name: job_applicant_name
-      label: Job Applicant Name
-      hint: null
+      name: strengths
+      label: Strengths
+      hint: List the candidate's main strengths shown in the portfolio.
       type: text
       options: []
       required: true
     - id: 11
-      name: employer_email
-      label: Employer Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 12
-      name: job_applicant_email
-      label: Job Applicant Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 13
-      name: job_application_date
-      label: Job Application Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 14
-      name: job_start_date
-      label: Job Start Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 15
-      name: job_end_date
-      label: Job End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 16
-      name: job_references
-      label: Job References
-      hint: null
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Note any areas where the candidate could improve.
       type: text
       options: []
       required: false
-    - id: 17
-      name: job
-      label: Job Recomm.
-      hint: null
+    - id: 12
+      name: would_hire
+      label: Would You Hire This Candidate?
+      hint: Choose whether you would hire the candidate based on this portfolio.
       type: select_one
       options:
-      - Highly Recommended
-      - Somewhat Recommended
-      - Not Recommended
-      required: false
-    - id: 18
-      name: job_comments
-      label: Job Comments
-      hint: null
-      type: note
-      options: []
+      - 'Yes'
+      - 'No'
+      - 'Not sure'
       required: true
-    - id: 19
-      name: employer_comments
-      label: Employer Comments
-      hint: null
+    - id: 13
+      name: comments
+      label: Comments
+      hint: Add any additional comments about the portfolio or the candidate.
       type: text
-      options: []
-      required: false
-    - id: 20
-      name: rating2
-      label: Rating 2_goals
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: rating3
-      label: Rating 3_goals
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: rating4
-      label: Rating 4_goals
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: employer_feedback_goals
-      label: Employer Feedback_goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: job_application_date_goals
-      label: Job Application Date_goals
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: job_start_date_goals
-      label: Job Start Date_goals
-      hint: null
-      type: date
       options: []
       required: false

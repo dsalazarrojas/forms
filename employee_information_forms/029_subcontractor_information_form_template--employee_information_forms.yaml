@@ -1,187 +1,193 @@
 inputSchema:
   type: object
   properties:
-    title: subcontractor_information_form_template
+    title: Subcontractor Information and Contract Details
     pages:
     - id: 1
       name: subcontractor_name
-      label: Subcontractor Name
-      hint: null
+      label: Contact name
+      hint: The main person we deal with at the subcontracting business.
       type: text
       options: []
       required: true
     - id: 2
       name: company_name
-      label: Company Name
-      hint: null
+      label: Company name
+      hint: Registered trading name of the subcontracting business.
       type: text
       options: []
       required: false
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email address
+      hint: Primary email for purchase orders, schedules, and invoices.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Primary contact number
+      hint: Mobile or direct line for day-to-day coordination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: company_website
-      label: Company Website
-      hint: null
+      label: Company website
+      hint: Full URL including https://, if the business has one.
       type: text
       options: []
       required: false
     - id: 6
       name: job_title
-      label: Job Title
-      hint: null
+      label: Trade or specialty
+      hint: What they do, such as drywall, HVAC, electrical, or landscaping.
       type: text
       options: []
       required: false
     - id: 7
       name: subcontractor_address
-      label: Subcontractor Address
-      hint: null
+      label: Business street address
+      hint: Street address of their registered place of business.
       type: text
       options: []
       required: false
     - id: 8
       name: subcontractor_city
-      label: Subcontractor City
-      hint: null
+      label: City
+      hint: City part of the business address.
       type: text
       options: []
       required: false
     - id: 9
       name: subcontractor_state
-      label: Subcontractor State
-      hint: null
+      label: State or province
+      hint: State or province part of the business address.
       type: text
       options: []
       required: false
     - id: 10
       name: subcontractor_zip
-      label: Subcontractor Zip
-      hint: null
+      label: ZIP or postal code
+      hint: Postal code part of the business address.
       type: text
       options: []
       required: false
     - id: 11
       name: subcontractor_date
-      label: Subcontractor Date
-      hint: null
+      label: Date work begins on site
+      hint: First scheduled day of physical work for this subcontractor.
       type: date
       options: []
       required: false
     - id: 12
       name: subcontractor_time
-      label: Subcontractor Time
-      hint: null
+      label: Best time to reach
+      hint: Time of day they are easiest to reach by phone.
       type: time
       options: []
       required: false
     - id: 13
       name: subcontractor_note
-      label: Subcontractor Note
-      hint: null
-      type: note
+      label: Internal notes
+      hint: Anything worth remembering about this subcontractor, kept factual.
+      type: text
       options: []
       required: false
     - id: 14
       name: subcontractor_phone
-      label: Subcontractor Phone
-      hint: null
+      label: Alternate phone
+      hint: Second number, such as an office line or after-hours contact.
       type: text
       options: []
       required: false
     - id: 15
       name: subcontractor_fax
-      label: Subcontractor Fax
-      hint: null
+      label: Subcontractor fax
+      hint: Fax number if the business still uses one.
       type: text
       options: []
       required: false
     - id: 16
       name: company_fax
-      label: Company Fax
-      hint: null
+      label: Our fax reference
+      hint: Our own fax line to print on correspondence, if used.
       type: text
       options: []
       required: false
     - id: 17
       name: contract_date
-      label: Contract Date
-      hint: null
+      label: Contract effective date
+      hint: The date the signed agreement takes effect.
       type: date
       options: []
       required: false
     - id: 18
       name: contract_end_date
-      label: Contract End Date
-      hint: null
+      label: Contract end date
+      hint: Last day covered by the current agreement, if fixed-term.
       type: date
       options: []
       required: false
     - id: 19
       name: contract_start_time
-      label: Contract Start Time
-      hint: null
+      label: Usual daily start
+      hint: Typical clock time their crew starts on site.
       type: time
       options: []
       required: false
     - id: 20
       name: contract_end_time
-      label: Contract End Time
-      hint: null
+      label: Usual daily end
+      hint: Typical clock time their crew finishes for the day.
       type: time
       options: []
       required: false
     - id: 21
       name: subcontractor_rate
-      label: Subcontractor Rate
-      hint: null
+      label: Agreed rate
+      hint: Hourly or project rate in dollars, matching the signed agreement.
       type: number
       options: []
       required: false
     - id: 22
       name: subcontractor_agreement
-      label: Subcontractor Agreement
-      hint: null
+      label: Agreement status
+      hint: Where things stand with the paperwork today.
       type: select_one
       options:
-      - Agreement 1
-      - Agreement 2
+      - Master agreement in place
+      - Project-specific agreement signed
+      - Agreement out for signature
+      - No agreement yet
       required: false
     - id: 23
       name: subcontractor_payment_terms
-      label: Subcontractor Payment Terms
-      hint: null
+      label: Payment terms
+      hint: Select every term that applies to this engagement.
       type: select_multiple
       options:
-      - Term 1
-      - Term 2
-      - Term 3
+      - Net 15
+      - Net 30
+      - Net 60
+      - Deposit up front
+      - Milestone billing
+      - On final completion
       required: false
     - id: 24
       name: subcontractor_terms_and_conditions
-      label: Subcontractor Terms and Conditions
-      hint: null
+      label: Special terms and conditions
+      hint: Summarize any special clauses agreed outside the standard template.
       type: text
       options: []
       required: false
     - id: 25
       name: subcontractor_reference
-      label: Subcontractor Reference
-      hint: null
+      label: Reference status
+      hint: How far references for this subcontractor have been checked.
       type: select_one
       options:
-      - Reference 1
-      - Reference 2
+      - References checked and approved
+      - References provided, not yet contacted
+      - No references provided
       required: false

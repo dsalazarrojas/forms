@@ -1,6 +1,6 @@
-# Case Management Form - Help Guide
+# Court Case Management Form - Help Guide
 ## Purpose
-The Case Management Form is designed to collect and store comprehensive case information for court proceedings. This form helps court personnel track and manage cases efficiently, ensuring accurate and complete data.
+The Court Case Management Form is used by law firms, court staff, and paralegals to track the details of a court matter from filing through resolution. It collects case identification, court and party information, key deadlines, documents filed, settlement posture, and internal case notes so the responsible team can keep a single accurate record of the case.
 
 ## How To Complete This Form
 1. **Start by reviewing the form's pages**, each page is a separate section of the form that requires specific information.
@@ -28,6 +28,25 @@ The Case Management Form is designed to collect and store comprehensive case inf
 * **Statute of Limitations Deadline**: Enter the filing deadline (optional). This is the date by which the case must be filed.
 * **Case Strategy Notes**: Enter any strategic considerations for the case (optional). This can include risk assessments and other relevant information.
 * **Risks Assessment**: Enter any potential issues in the case (optional). This can include risks and challenges.
+* **Brief Case Description**: Enter a concise summary of the matter (required). This gives anyone opening the record a quick understanding of what the case is about.
+* **Damages or Relief Sought**: Enter the amount claimed or the remedy requested (optional). Useful for tracking the value and goal of the case.
+* **Current Case Status**: Select where the case stands (required). Pick the phase that best matches the matter's progress.
+* **Plaintiff Law Firm**: Enter the name of the plaintiff's firm (optional). Include this if the plaintiff is represented.
+* **Defendant Law Firm**: Enter the name of the defendant's firm (optional). Include this if the defendant is represented.
+* **Assigned Paralegal**: Enter the support staff member responsible for the case (optional). Helps route questions and updates.
+* **Billing Status**: Select the fee arrangement (optional). Choose the option that reflects how the matter is billed.
+* **Retainer Amount**: Enter the retainer amount if one was collected (optional). Leave blank if no retainer applies.
+* **Known Witnesses**: Enter the list of known witnesses (optional). Capture names and, if helpful, their role in the matter.
+* **Key Exhibits**: Enter the evidence items on file (optional). Keep track of exhibits you may need at trial or on motion.
+* **Have Settlement Discussions Occurred**: Select the negotiation status (optional). Indicates whether settlement talks have begun, concluded, or are not appropriate.
+* **Settlement Amount Offered**: Enter any settlement amount discussed (optional). Only record numbers you are authorized to store in the case record.
 * **Additional Case Notes**: Enter any other relevant information about the case (optional). This can include additional details not covered in other fields.
 * **Last Updated Date**: Enter the most recent update date (required). This is the date the form was last updated.
 * **Updated By**: Enter the person who made the last update (required). This is the person who updated the form.
+
+## Before publishing
+
+*   Case records contain confidential client and party information, including strategy notes, risk assessments, and settlement amounts. Before you make this form available, restrict access to the people who genuinely work the case and make sure the record is handled as privileged and confidential where attorney-client privilege or work product applies.
+*   This form is an internal case-tracking tool, not a legal document. It does not prepare, file, or serve anything with the court, and filling it out is not a substitute for meeting the court rules, filing deadlines, or procedural requirements that govern the actual matter.
+*   Do not use this form to capture or solicit attorney-client privileged communications unless you have confirmed it lives in a system that protects them. Settlement figures and strategy notes should not be visible to opposing parties or the public.
+*   Confirm with your firm or office how case records are retained, who can correct an entry, and whether sensitive fields (damages, settlement offers, statute-of-limitations dates) need access restrictions or audit logging before you roll the form out.

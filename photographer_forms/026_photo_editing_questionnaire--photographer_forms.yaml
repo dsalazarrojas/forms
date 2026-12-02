@@ -1,86 +1,85 @@
 inputSchema:
   type: object
   properties:
-    title: photo_editing_questionnaire
+    title: Photo Editing Questionnaire
     pages:
     - id: 1
       name: photo_editing_questionnaire
       label: Photo Editing Questionnaire
-      hint: null
-      type: text
+      hint: Tell us how you would like your photos edited so we can match your preferences.
+      type: note
       options: []
       required: false
     - id: 2
       name: photographer_name
       label: Photographer Name
-      hint: null
+      hint: Your name so we know whose photos these are. Required.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
+      name: email
+      label: Email
+      hint: The email address where we can send the edited files. Required.
+      type: email
+      options: []
+      required: true
+    - id: 4
       name: photo_type
       label: Photo Type
-      hint: null
+      hint: What kind of photos will you be editing? Required.
       type: select_one
       options:
       - Portrait
       - Landscape
       - Event
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: image_editing_software
-      label: Image Editing Software
-      hint: null
+      label: Editing Software
+      hint: Which editing software do you use or want us to use?
       type: select_multiple
       options:
       - Adobe Photoshop
       - GIMP
       - Other
       required: false
-    - id: 5
+    - id: 6
       name: editing_level
       label: Editing Level
-      hint: null
+      hint: How much editing do you want, from light cleanup to full retouching?
       type: select_one
       options:
       - Basic
       - Intermediate
       - Advanced
       required: false
-    - id: 6
+    - id: 7
       name: editing_techniques
       label: Editing Techniques
-      hint: null
+      hint: Select the techniques you want applied. Choose all that apply.
       type: select_multiple
       options:
       - Crop
       - Resize
       - Contrast
+      - Retouching
+      - Background removal
       required: false
-    - id: 7
+    - id: 8
       name: color_adjustment
       label: Color Adjustment
-      hint: null
+      hint: Which color adjustments should be made to your photos?
       type: select_one
       options:
       - Color Balance
       - White Balance
       - Hue Adjustment
       required: false
-    - id: 8
-      name: save_as
-      label: Save As
-      hint: null
-      type: select_multiple
-      options:
-      - JPEG
-      - PNG
-      - TIFF
-      required: false
     - id: 9
       name: preferred_format
       label: Preferred Format
-      hint: null
+      hint: The file format you would like to receive for the finished photos.
       type: select_one
       options:
       - JPEG
@@ -88,141 +87,70 @@ inputSchema:
       - TIFF
       required: false
     - id: 10
-      name: photo_location
-      label: Photo Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: photo_orientation
       label: Photo Orientation
-      hint: null
+      hint: The orientation you would like for the final images.
       type: select_one
       options:
       - Portrait
       - Landscape
       - Square
       required: false
-    - id: 12
+    - id: 11
       name: photo_size
       label: Photo Size
-      hint: null
+      hint: The final size you need, for example 8x10 inches or 1920px wide.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: photo_resolution
+      label: Photo Resolution
+      hint: Desired resolution, for example 300 DPI for print or 72 DPI for web.
       type: text
       options: []
       required: false
     - id: 13
-      name: photo_resolution
-      label: Photo Resolution
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: color_profiles
       label: Color Profiles
-      hint: null
+      hint: The color profile you want the finished files to use.
       type: select_multiple
       options:
       - sRGB
       - Adobe RGB
       - DCI-P3
       required: false
-    - id: 15
-      name: color_space
-      label: Color Space
-      hint: null
-      type: select_multiple
-      options:
-      - RGB
-      - CMYK
-      - LAB
-      required: false
-    - id: 16
-      name: color_mode
-      label: Color Mode
-      hint: null
-      type: select_one
-      options:
-      - RGB
-      - CMYK
-      - Lab
-      required: false
-    - id: 17
+    - id: 14
       name: bit_depth
       label: Bit Depth
-      hint: null
+      hint: The bit depth for the output files, if your printer or target requires a specific one.
       type: select_one
       options:
       - 8-bit
       - 16-bit
       - 32-bit
       required: false
-    - id: 18
+    - id: 15
       name: file_size
       label: File Size
-      hint: null
+      hint: A maximum approximate size per file if you have one, for example 10 MB.
       type: text
       options: []
       required: false
-    - id: 19
-      name: image_orientation
-      label: Image Orientation
-      hint: null
-      type: select_one
-      options:
-      - Horizontal
-      - Vertical
-      - Square
-      required: false
-    - id: 20
-      name: save_file
-      label: Save File
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Ask Later
-      required: false
-    - id: 21
+    - id: 16
       name: file_encoding
       label: File Encoding
-      hint: null
+      hint: Whether the finished files should use lossless or lossy compression.
       type: select_one
       options:
       - Lossless
       - Lossy
       - None
       required: false
-    - id: 22
-      name: save_copy
-      label: Save Copy
-      hint: null
-      type: select_multiple
-      options:
-      - sRGB
-      - Adobe RGB
-      - None
-      required: false
-    - id: 23
+    - id: 17
       name: goals
-      label: Goals
-      hint: null
+      label: Editing Goals
+      hint: Describe what you want to achieve with these edits. Required.
       type: text
       options: []
-      required: false
-    - id: 24
-      name: goals
-      label: Goals
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: goals
-      label: Goals
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

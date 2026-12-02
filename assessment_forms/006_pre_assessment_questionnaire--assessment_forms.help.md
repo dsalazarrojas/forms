@@ -1,42 +1,32 @@
-# pre_assessment_questionnaire - Help Guide
+# Pre-Assessment Questionnaire - Help Guide
+
 ## Purpose
-The pre-assessment questionnaire is designed to gauge your skills and proficiencies in various areas including English language, math, reasoning, attention, memory, problem-solving, and other cognitive abilities.
+
+This questionnaire establishes a participant's starting point before a course, training program, or workshop begins. It is used by program coordinators and instructors to gauge prior experience, language and numeracy comfort, and learning goals so content and support can be tailored. The form collects self-reported background and readiness information, not a graded test.
 
 ## How To Complete This Form
 
-1. Answer each question with the highest level that best represents your current skills and proficiencies.
-2. Use the provided options to select your answer.
-3. Ensure your answers are based on your current skills and abilities.
+1. Enter your name, the date, and the program or course this assessment relates to.
+2. Select your prior experience and rate your English reading, writing, and speaking proficiency.
+3. Rate your numeracy comfort and confidence in reasoning and problem solving.
+4. Write your primary learning goals, note any supports or accommodations you need, and select the weekly study time you can commit.
 
 ## Field-by-Field Explanation
 
-* **What is your highest level of English proficiency?** (`test_english_level`): Please describe your highest level of English proficiency.
-* **What is your reading level?** (`test_reading_level`): Select the level that best represents your reading ability.
-* **What is your writing level?** (`test_writing_level`): Choose the level that best represents your writing ability.
-* **What is your listening level?** (`test_listening_level`): Select the level that best represents your listening ability.
-* **What is your speaking level?** (`test_speaking_level`): Choose the level that best represents your speaking ability.
-* **English language** (`test_english_language`): Describe your English language proficiency.
-* **What is your reasoning ability?** (`test_reasoning_ability`): Select the level that best represents your reasoning ability.
-* **What is your mathematical reasoning?** (`test_mathematical_reasoning`): Choose the level that best represents your math reasoning ability.
-* **What is your spatial ability?** (`test_spatial_ability`): Select the level that best represents your spatial ability.
-* **What is your memory?** (`test_memory`): Describe your memory ability.
-* **What is your attention?** (`test_attention`): Select the level that best represents your attention ability.
-* **What is your problem-solving ability?** (`test_problem_solving`): Choose the level that best represents your problem-solving ability.
-* **English language tests** (`test_english_language_tests`): Describe any English language proficiency tests you have taken.
-* **What is your cognitive ability?** (`test_cognitive_ability`): Select the level that best represents your cognitive ability.
-* **What is your English proficiency?** (`test_english_proficiency`): Describe your English proficiency.
-* **What are your language skills?** (`test_language_skills`): Choose the skills you have in your native language.
-* **How fast can you read?** (`test_reading_speed`): Select the speed that best represents your reading speed.
-* **How fast can you write?** (`test_writing_speed`): Choose the speed that best represents your writing speed.
-* **How fast can you speak?** (`test_speaking_speed`): Select the speed that best represents your speaking speed.
-* **How fast can you math?** (`test_mathematical_speed`): Choose the speed that best represents your math ability.
-* **English language proficiency tests** (`test_english_language_proficiency_tests`): Describe English language proficiency tests you have taken.
-* **What is your math aptitude?** (`test_math_aptitude`): Select the level that best represents your math aptitude.
-* **What is your English readability?** (`test_english_readability`): Describe your English readability.
-* **What is your reading level 2?** (`test_reading_level_2`): Select the level that best represents your reading ability.
-* **What is your speaking level 2?** (`test_speaking_level_2`): Choose the level that best represents your speaking ability.
+* **Full Name** (text, required): Your name as it should appear on the pre-assessment record.
+* **Assessment Date** (date, required): Date you are completing the questionnaire.
+* **Program or Course Name** (text, required): Program or training this assessment relates to.
+* **Prior Experience in This Subject** (select_one, required): No Prior Experience through Professional Experience.
+* **English Reading Proficiency** (select_one, required): Beginner through Native or Fully Proficient.
+* **English Writing Proficiency** (select_one, required): Beginner through Native or Fully Proficient.
+* **English Speaking Proficiency** (select_one, required): Beginner through Native or Fully Proficient.
+* **Numeracy and Math Comfort** (select_one, required): Not Comfortable through Very Comfortable.
+* **Confidence in Reasoning and Problem Solving** (select_one, required): Low, Moderate, or High.
+* **Primary Learning Goals** (text, required): What you most want to achieve in the program.
+* **Support or Accommodations Needed** (text, optional): Learning supports or accessibility needs.
+* **Weekly Time Available for Study** (select_one, required): Fewer Than 5 Hours through More Than 20 Hours.
+* **Additional Comments** (text, optional): Anything else that helps the instructor understand your starting point.
 
-## Tips
-- Please answer each question truthfully to ensure accurate results.
-- If unsure about a question, choose the level that best represents your current skills and proficiencies.
-- Double-check your answers to ensure they are accurate before submitting the form.
+## Before publishing
+
+Self-reported pre-assessments are useful for placement and planning but are not validated aptitude tests or placement instruments. Make clear to participants how results will be used and whether they affect enrollment or grouping. If you collect accommodation requests, ensure a clear follow-up process that respects privacy and routes requests to the appropriate support office. Review the language-level options to match the actual demands of your program — generic "Beginner to Advanced" scales should be replaced with program-specific benchmarks if placement decisions depend on them.

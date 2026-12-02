@@ -1,18 +1,26 @@
-# project_management_checklist_form - Help Guide
+# Project Management Checklist Form - Help Guide
+
 ## Purpose
-The project management checklist form is a tool for project managers or team leaders to quickly assess and track the status of multiple projects. It helps you to evaluate projects with multiple deadlines and milestones.
+
+This checklist helps project managers and team leads track a single project's health at a glance and prepare for status meetings. It is used weekly or at milestones to record status, verify core management practices, and surface deadlines, risks, and next steps. It captures a point-in-time snapshot, not a full project plan.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the current status of each project: Choose "Yes" for projects that are active, "No" for projects that are completed or cancelled, and "On hold" for projects with temporary suspensions.
-2. Choose the relevant status for each project: Select the correct status for each project among "Active", "Inactive", and "On hold".
-3. Enter the deadlines for each project: Fill in the dates for each deadline in the respective fields, if applicable.
+Identify the project and its manager, set the current status and target completion date, then check off the management items that are verified complete. Add the next two or three critical deadlines with brief descriptions, flag any risks or blockers, and list the immediate next steps. Keep entries concise — this form is meant to be scanned quickly.
 
 ## Field-by-Field Explanation
-### Project Management Checklist
-* **project_management_checklist** (Select multiple): This question asks you to confirm if a project is active (Yes) or not (No), or if it's on hold (On hold). This helps you quickly identify active or inactive projects.
-### Project Status
-* **project_status** (Select one): This question asks you to confirm the current status of a project. Select "Active" if the project is ongoing, "Inactive" if it's completed or cancelled, or "On hold" if it's temporarily suspended.
-### Project Deadlines
-* **deadline_1** to **deadline_28** (Dates): Fill in the dates for each deadline if applicable. Deadlines are likely for specific milestones or target completion dates for each project.
+
+* **Project Name** (`project_name`, text, required): Official name or code from your project register.
+* **Project Manager** (`project_manager`, text, required): Owner accountable for delivery.
+* **Current Project Status** (`project_status`, select_one, required): Active — On track, Active — At risk, On hold, Completed, or Cancelled.
+* **Start Date** (`start_date`, date, optional): Actual or planned kickoff date.
+* **Target Completion Date** (`target_completion_date`, date, required): Current planned finish or next major milestone.
+* **Project Checklist** (`checklist_items`, select_multiple, optional): Scope, budget, timeline, risks/issues, stakeholder alignment, and deliverable acceptance — check what is verified.
+* **Key Deadline 1–3** (`key_deadline_1`–`key_deadline_3`, text, optional): Next critical deadlines with a short description of what is due.
+* **Risks or Blockers** (`risks_blockers`, text, optional): Issues that could delay the project or need escalation.
+* **Next Steps** (`next_steps`, text, optional): 2–3 actions the team will take before the next check-in.
+* **Additional Notes** (`additional_notes`, text, optional): Links, dependencies, or other context.
+
+## Before Publishing
+
+This form captures one project's status at a time — if you need to track many projects, create a separate submission per project or adapt the form to your portfolio tool rather than adding dozens of deadline fields. Align the status labels with whatever your organization already uses so reporting stays consistent. Checklists are self-reported; confirm critical items (budget, risk log, stakeholder sign-off) in your system of record before relying on this snapshot for decisions. Set who can view and edit project data and how long status history is retained.

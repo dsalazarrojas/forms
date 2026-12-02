@@ -1,214 +1,108 @@
 inputSchema:
   type: object
   properties:
-    title: seasonal_marina_reservation_application
+    title: Seasonal Marina Berth Reservation Application
     pages:
     - id: 1
-      name: seasonal_marina_reservation_application_form
-      label: seasonal_marina_reservation_application_form
-      hint: null
+      name: applicant_name
+      label: Applicant Name
+      hint: Full name of the vessel owner or authorized representative.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: seasonal_marina_reservation_form
-      label: seasonal_marina_reservation_form
-      hint: null
-      type: text
+      name: applicant_email
+      label: Email
+      hint: Confirmation and berth assignment will be sent here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: vessel_details
-      label: vessel_details
-      hint: null
-      type: text
+      name: applicant_phone
+      label: Phone
+      hint: Best number for marina office contact.
+      type: phone
       options: []
-      required: false
+      required: true
     - id: 4
-      name: preferred_dates
-      label: preferred_dates
-      hint: null
-      type: date
+      name: vessel_name
+      label: Vessel Name
+      hint: Registered name of the vessel.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: berth_request
-      label: berth_request
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: vessel_type
+      label: Vessel Type
+      hint: Choose the category that best describes your vessel.
+      type: select_one
+      options:
+      - Sailboat
+      - Motorboat
+      - Yacht
+      - Catamaran
+      - Other
+      required: true
     - id: 6
-      name: contact_person
-      label: contact_person
-      hint: null
-      type: text
+      name: vessel_length
+      label: Vessel Length Overall
+      hint: Length in feet, including bowsprit if applicable.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
+      name: vessel_beam
+      label: Vessel Beam
+      hint: Width at widest point, in feet.
+      type: number
       options: []
       required: false
     - id: 8
-      name: marina_details
-      label: marina_details
-      hint: null
-      type: text
+      name: vessel_draft
+      label: Vessel Draft
+      hint: Draft in feet at full load.
+      type: number
       options: []
       required: false
     - id: 9
-      name: vessel_type
-      label: vessel_type
-      hint: null
+      name: season_requested
+      label: Season Requested
+      hint: Season and year you are applying for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Spring
+      - Summer
+      - Fall
+      - Winter
+      - Full Year
+      required: true
     - id: 10
-      name: vessel_size
-      label: vessel_size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: Earliest date you would like the berth.
+      type: date
+      options: []
+      required: true
     - id: 11
-      name: vessel_length
-      label: vessel_length
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: berth_preference
+      label: Berth Preference
+      hint: Preferred berth size or location, if any. Leave blank for any available.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: vessel_width
-      label: vessel_width
-      hint: null
+      name: insurance_confirmation
+      label: Insurance Confirmation
+      hint: Confirm your vessel carries liability insurance as required by the marina.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Yes — insured
+      - Will obtain before occupancy
+      required: true
     - id: 13
-      name: vessel_draft
-      label: vessel_draft
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: vessel_material
-      label: vessel_material
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: season
-      label: season
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: berth_request_type
-      label: berth_request_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: slip_length
-      label: slip_length
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: slip_width
-      label: slip_width
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: slip_type
-      label: slip_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: slip_size
-      label: slip_size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: vessel_use
-      label: vessel_use
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: vessel_type_of_vessel
-      label: vessel_type_of_vessel
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: vessel_hull_material
-      label: vessel_hull_material
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: vessel_deck_material
-      label: vessel_deck_material
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: vessel_superstructure_material
-      label: vessel_superstructure_material
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: additional_notes
+      label: Additional Notes
+      hint: Liveaboard needs, power requirements, or other details.
+      type: text
+      options: []
       required: false

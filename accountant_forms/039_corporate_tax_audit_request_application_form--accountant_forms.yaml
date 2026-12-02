@@ -1,86 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_tax_audit_request_application_form
+    title: Corporate Tax Audit Request Form
     pages:
     - id: 1
-      name: title
-      label: Corporate Tax Audit Request Application Form
-      hint: null
+      name: company_name
+      label: Company Legal Name
+      hint: Enter the registered legal name of the company requesting the audit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Accountant Forms
-      - Other
-      - Tax Audit Request Form
+      name: tax_id
+      label: Tax Identification Number
+      hint: Enter the company's tax ID or equivalent registration number.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: description
-      label: Description
-      hint: Please describe the audit request
+      name: audit_period_start
+      label: Audit Period Start Date
+      hint: Select the first date of the period to be audited.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: audit_period_end
+      label: Audit Period End Date
+      hint: Select the last date of the period to be audited.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: audit_scope
+      label: Audit Scope
+      hint: Briefly describe what the audit should cover, e.g., income tax, VAT, or specific entities.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 6
       name: supporting_documents
-      label: Supporting Documents
-      hint: null
+      label: Supporting Documents Available
+      hint: Select all documents you can provide with this request.
       type: select_multiple
       options:
       - Financial Statements
       - Tax Returns
+      - General Ledger
       - Bank Statements
-      required: false
-    - id: 5
-      name: defined_audit_periods
-      label: Defined Audit Period
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: authorized_contact
-      label: Authorized Contact
-      hint: Contact Person
-      type: email
-      options: []
+      - Invoices and Receipts
+      - Prior Audit Reports
       required: false
     - id: 7
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: authorized_contact_name
+      label: Authorized Contact Name
+      hint: Enter the name of the person authorized to discuss this audit.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: authorized_contact_email
+      label: Authorized Contact Email
+      hint: Enter the email address of the authorized contact.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: authorized_contact_phone
+      label: Authorized Contact Phone
+      hint: Enter the phone number of the authorized contact.
       type: text
       options: []
       required: false
-    - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: The tool assigned to the audit request
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 10
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - Finance Team
-      - Auditor
-      - Accounting Firm
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any relevant context, deadlines, or special instructions for the audit team.
+      type: text
+      options: []
       required: false

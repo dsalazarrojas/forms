@@ -1,211 +1,208 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: postpartum_health_evaluation_form
+    title: Postpartum Health Evaluation Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: patient_first_name
+      label: Patient First Name
+      hint: Enter the patient's first name.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: maternal_postpartum_checkup
-      label: Maternal Postpartum Checkup
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: patient_last_name
+      label: Patient Last Name
+      hint: Enter the patient's last name.
+      type: text
+      options: []
       required: true
     - id: 3
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select the patient's date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Select the date this evaluation was completed.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: evaluated_by
+      label: Evaluated By
+      hint: Enter the name and role of the healthcare provider completing this evaluation.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: postpartum_checkup
+      label: Postpartum Checkup Status
+      hint: Select the status of the patient's postpartum checkup.
+      type: select_one
+      options:
+      - Completed
+      - Scheduled
+      - Not Yet Scheduled
+      required: true
+    - id: 7
       name: recovery_trend
       label: Recovery Trend
-      hint: null
-      type: select_multiple
+      hint: Select the overall trend of the patient's recovery.
+      type: select_one
       options:
       - Improving
       - Stable
       - Deteriorating
       required: true
-    - id: 4
-      name: follow_up_care
-      label: Follow-Up Care
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: medication_allergies
-      label: Medication Allergies
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Allergies
-      required: false
-    - id: 7
-      name: medication_side_effects
-      label: Medication Side Effects
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 8
-      name: breastfeeding_support
-      label: Breastfeeding Support
-      hint: null
+      name: postpartum_bleeding
+      label: Postpartum Bleeding Level
+      hint: Select the current level of postpartum bleeding.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - None
+      - Light
+      - Moderate
+      - Heavy
       required: true
     - id: 9
-      name: postpartum_depression
-      label: Postpartum Depression
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 10
-      name: postpartum_anxiety
-      label: Postpartum Anxiety
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 11
-      name: postpartum_uti
-      label: Postpartum Uti
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 12
-      name: postpartum_bleeding
-      label: Postpartum Bleeding
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 13
-      name: postpartum_bleeding_frequency
-      label: Postpartum Bleeding Frequency
-      hint: null
-      type: select_multiple
+      name: bleeding_frequency
+      label: Bleeding Frequency
+      hint: Select how often the patient is experiencing bleeding.
+      type: select_one
       options:
       - Daily
-      - Less than 4 times in a week
-      - Less than 2 times in a week
-      - Less than 1 time in a week
+      - Less Than 4 Times a Week
+      - Less Than 2 Times a Week
+      - Less Than 1 Time a Week
       - None
       required: false
-    - id: 14
-      name: postpartum_bleeding_duration
-      label: Postpartum Bleeding Duration
-      hint: null
-      type: select_multiple
+    - id: 10
+      name: bleeding_duration
+      label: Bleeding Duration
+      hint: Select how long the bleeding has lasted.
+      type: select_one
       options:
-      - Less than 2 weeks
-      - 2-4 weeks
-      - More than 4 weeks
+      - Less Than 2 Weeks
+      - 2 to 4 Weeks
+      - More Than 4 Weeks
       required: false
-    - id: 15
-      name: postpartum_bleeding_amount
-      label: Postpartum Bleeding Amount
-      hint: null
-      type: select_multiple
+    - id: 11
+      name: depression_signs
+      label: Signs of Postpartum Depression
+      hint: Indicate whether signs of postpartum depression are present.
+      type: select_one
       options:
-      - 2-8 mL
-      - More than 8 mL
+      - 'Yes'
+      - 'No'
+      - Uncertain
+      required: true
+    - id: 12
+      name: anxiety_signs
+      label: Signs of Postpartum Anxiety
+      hint: Indicate whether signs of postpartum anxiety are present.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Uncertain
+      required: true
+    - id: 13
+      name: uti_concern
+      label: Urinary Tract Concern
+      hint: Indicate whether there is a concern about a urinary tract infection.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Uncertain
+      required: true
+    - id: 14
+      name: breastfeeding_support_needed
+      label: Breastfeeding Support Needed
+      hint: Select whether the patient needs breastfeeding support.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
+      name: breastfeeding_care_notes
+      label: Breastfeeding Care Notes
+      hint: Describe any breastfeeding concerns or care provided.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: postpartum_complications
-      label: Postpartum Complications
-      hint: null
+      name: medication_allergies
+      label: Medication Allergies
+      hint: List any known medication allergies.
       type: text
       options: []
       required: false
     - id: 17
-      name: breastfeeding_care
-      label: Breastfeeding Care
-      hint: null
+      name: medication_side_effects
+      label: Medication Side Effects
+      hint: Describe any side effects from current medications.
       type: text
       options: []
       required: false
     - id: 18
-      name: lactation_support
-      label: Lactation Support
-      hint: null
+      name: medical_history
+      label: Medical History
+      hint: Note relevant medical history that could affect postpartum recovery.
       type: text
       options: []
       required: false
     - id: 19
-      name: postpartum_support
-      label: Postpartum Support
-      hint: null
+      name: current_conditions
+      label: Current Medical Conditions
+      hint: List any current medical conditions.
       type: text
       options: []
       required: false
     - id: 20
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: postpartum_complications
+      label: Postpartum Complications
+      hint: Describe any complications observed during the postpartum period.
       type: text
       options: []
       required: false
     - id: 21
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_multiple
+      name: follow_up_care_needed
+      label: Follow-Up Care Needed
+      hint: Select whether follow-up care is required.
+      type: select_one
       options:
-      - None
-      - Allergies
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 22
-      name: medical_condition
-      label: Medical Condition
-      hint: null
+      name: follow_up_care_details
+      label: Follow-Up Care Details
+      hint: Describe the follow-up care that is needed.
       type: text
       options: []
       required: false
     - id: 23
-      name: medical_condition_support
-      label: Medical Condition Support
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other observations relevant to the patient's recovery.
       type: text
       options: []
       required: false
-    - id: 24
-      name: postpartum_checkup
-      label: Postpartum Checkup
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: follow_up_care
-      label: Follow-Up Care
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: true

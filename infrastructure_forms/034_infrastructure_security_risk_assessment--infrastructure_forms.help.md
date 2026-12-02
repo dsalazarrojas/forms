@@ -1,65 +1,37 @@
-# infrastructure_security_risk_assessment - Help Guide
+# Infrastructure Security Risk Assessment Form - Help Guide
+
 ## Purpose
-The "infrastructure_security_risk_assessment" form is used to evaluate and document the security risk associated with a specific site or infrastructure.
+
+This form is used by security assessors to document a security risk assessment of a physical or IT site, such as a building, facility, or network location. The person conducting the assessment records each risk they find, how likely and impactful it is, which controls are already in place, and what should be done about it. Completed forms give leadership and facility owners a structured picture of a site's security posture so they can prioritize remediation.
 
 ## How To Complete This Form
-1. Select "Yes" or "No" for the "Site Evaluation" field to indicate if the site has been evaluated.
-2. Enter the "Evaluation Date" of when the evaluation was conducted.
-3. Enter the name of the site being evaluated.
-4. Enter a numerical value for the "Risk Rating" to indicate the level of risk associated with the site.
-5. Enter a description of the risk associated with the site.
-6. Select "Yes" or "No" for "Risk Impact" to indicate if the risk has a significant impact.
-7. Select "Yes" or "No" for "Risk Likelihood" to indicate if the risk is likely to occur.
-8. Select "Yes" or "No" for "Site Security Controls" to indicate if the site has adequate security controls.
-9. Select the "Remediation Status" to indicate the status of the remediation efforts.
-10. Enter the "Location" of the site being evaluated.
-11. Enter a numerical value for the "Security Rating" to indicate the level of security.
-12. Enter any additional notes about the site.
-13. Select "Yes" or "No" for "Site Visit" to indicate if a site visit has been conducted.
-14. Select "Active" or "Inactive" for "Evaluation Status" to indicate the status of the evaluation.
-15. Select "Good", "Fair", "Poor" for "Security Rating Scale" to indicate the level of security.
-16. Enter any comments about the security rating.
-17. Enter the "Site Elevation" of the site (optional).
-18. Enter any comments about the site.
-19. Enter a numerical value for "Security Controls Rating" to indicate the level of security controls.
-20. Enter the "Remediation Plan" to indicate the plan for remediation efforts.
-21. Select "Active" or "Inactive" for "Remediation Status" to indicate the status of remediation efforts.
-22. Enter the "Risk Assessment Date" of when the risk assessment was conducted.
-23. Enter the "Site Visit Date" of when the site visit was conducted (optional).
-24. Enter any actions planned for remediation.
-25. Enter any notes about the site visit.
+
+1. Identify the site being assessed and enter its name, location, and the date of the assessment, along with your name as the assessor.
+2. For each risk you identify, fill out one assessment: choose a category, rate the potential impact and likelihood, and describe the risk in concrete terms.
+3. Select the controls already in place, and assign an overall risk rating based on the impact and likelihood you recorded.
+4. Describe the remediation plan and, if one has been agreed, the target date for completing it.
+5. Add any additional notes that would help a reviewer understand the site, then submit.
 
 ## Field-by-Field Explanation
-* **Site Evaluation** (Yes/No): This field indicates if the site has been evaluated for security risk.
-* **Evaluation Date** (Date): This field is for the date when the evaluation was conducted.
-* **Site Name** (Text): This field is for the name of the site being evaluated.
-* **Risk Rating** (Number): This field is for the numerical value of the risk associated with the site.
-* **Risk Description** (Text): This field is for a description of the risk associated with the site.
-* **Risk Impact** (Yes/No): This field indicates if the risk has a significant impact.
-* **Risk Likelihood** (Yes/No): This field indicates if the risk is likely to occur.
-* **Site Security Controls** (Yes/No): This field indicates if the site has adequate security controls.
-* **Remediation Status** (Active/Inactive): This field indicates the status of remediation efforts.
-* **Location** (Text): This field is for the location of the site being evaluated.
-* **Security Rating** (Number): This field is for the numerical value of security.
-* **Notes** (Text): This field is for any additional notes about the site.
-* **Site Visit** (Yes/No): This field indicates if a site visit has been conducted.
-* **Evaluation Status** (Active/Inactive): This field indicates the status of the evaluation.
-* **Security Rating Scale** (Good/Fair/Poor): This field indicates the level of security.
-* **Security Rating Comments** (Text): This field is for any comments about the security rating.
-* **Site Elevation** (Number): This field is for the site elevation (optional).
-* **Site Comments** (Text): This field is for any comments about the site.
-* **Security Controls Rating** (Number): This field is for the numerical value of security controls.
-* **Remediation Plan** (Text): This field is for the plan for remediation efforts.
-* **Remediation Status** (Active/Inactive): This field indicates the status of remediation efforts.
-* **Risk Assessment Date** (Date): This field is for the date when the risk assessment was conducted.
-* **Site Visit Date** (Date): This field is for the date when the site visit was conducted (optional).
-* **Remediation Actions** (Text): This field is for any actions planned for remediation.
-* **Site Visit Notes** (Text): This field is for any notes about the site visit.
-* **Evaluation Status** (Active/Inactive): This field indicates the status of the evaluation.
-* **Security Rating Scale** (Good/Fair/Poor): This field indicates the level of security.
-* **Security Rating Comments** (Text): This field is for any comments about the security rating.
-* **Remediation Plan** (Text): This field is for the plan for remediation efforts.
-* **Remediation Status** (Active/Inactive): This field indicates the status of remediation efforts.
-* **Risk Assessment Date** (Date): This field is for the date when the risk assessment was conducted.
-* **Site Visit Date** (Date): This field is for the date when the site visit was conducted (optional).
-* **Remediation Actions** (Text): This field is for any actions planned for remediation.
+
+- **Site Name** (text, required): The facility, building, or site being assessed.
+- **Site Location** (text, required): Address or other identifying details for the site.
+- **Assessment Date** (date, required): When the assessment was conducted.
+- **Assessor Name** (text, required): The person conducting the assessment.
+- **Risk Category** (select_one, required): The type of risk — physical access, network and data security, personnel and procedures, environmental hazards, or other.
+- **Potential Impact** (select_one, required): How severe the consequences would be if the risk occurred.
+- **Likelihood of Occurrence** (select_one, required): How likely the risk is to happen.
+- **Risk Description** (text, required): What the risk is, how it could affect the site, and who or what could be impacted.
+- **Existing Controls** (select_multiple, required): Controls already in place that reduce this risk. Select all that apply, or "None identified" if there are none.
+- **Overall Risk Rating** (select_one, required): A combined rating derived from impact and likelihood, following your organization's scoring guidance where one exists.
+- **Remediation Plan** (text, required): Recommended steps to reduce or eliminate the risk and who should carry them out.
+- **Target Remediation Date** (date, optional): The agreed date for completing remediation, if one is set.
+- **Additional Notes** (text, optional): Extra observations or context for reviewers.
+
+## Before Publishing
+
+- This form documents a risk assessment as a planning and tracking tool. Completing it does not certify that a site is secure or that it complies with any particular regulation, standard, or audit requirement — use it as input to your organization's formal compliance process.
+- Ratings reflect the assessor's professional judgment using the organization's guidance and are not automated or guaranteed measurements of risk.
+- Do not enter passwords, access keys, or other sensitive credentials in the free-text fields. Keep remediation details at a level appropriate for whoever will read the finished form.
+- This form is for documenting identified risks — it is not an incident reporting channel. Direct active or suspected security incidents to your organization's escalation process.
+- Before publishing, confirm who will be able to view completed assessments and how long records will be retained.

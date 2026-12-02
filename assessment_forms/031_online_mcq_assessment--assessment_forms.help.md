@@ -1,38 +1,41 @@
-# online_mcq_assessment - Help Guide
+# Online MCQ Assessment Form - Help Guide
+
 ## Purpose
-The online_mcq_assessment form is designed to help users understand the concept of online MCQ assessments and their benefits. 
+
+This form administers a timed-free, multiple-choice knowledge assessment to participants, typically as part of training, onboarding, or certification intake. It collects the participant's name and email so results can be recorded and returned, then presents a set of single-best-answer questions with a scorable result. Use it when you need a lightweight, self-administered knowledge check that runs without a proctor.
 
 ## How To Complete This Form
-To complete this form, simply go through each question page and answer each question according to your preference.
+
+1. Enter your full name and a working email address — your result and any certificate are sent there.
+2. Enter today's date as the assessment date.
+3. Read each multiple-choice question and select the single best answer. There is no time limit, so take your time.
+4. Answer every required question; unanswered questions will block submission.
+5. Optionally leave feedback before submitting if something about the assessment confused you.
+6. Review your answers once before clicking submit — answers cannot be changed afterward.
 
 ## Field-by-Field Explanation
 
-* **Welcome to Online MCQ Assessment** (`introduction`, `note`, not required): This page is an introduction to the online MCQ assessment. Read this page carefully to understand the purpose and benefits of this assessment.
-* **Which of the options best describes the benefits of Online MCQ Assessment?** (`multiple_choice_question`, `select_multiple`, not required): Select all the options that you think best describe the benefits of online MCQ assessment. 
-* **What is your preferred date for the assessment?** (`date_picker`, `date`, not required): Enter your preferred date for the assessment in the date format MM/DD/YYYY.
-* **What time of day do you usually start your assessment?** (`time_picker`, `time`, not required): Enter the time you usually start your assessment in the 24-hour format (HH:MM).
-* **What is your favorite color?** (`select_one_question`, `select_one`, not required): Select the color you like best.
-* **What is your email address?** (`email_question`, `email`, not required): Enter your email address.
-* **What is your phone number?** (`phone_question`, `text`, not required): Enter your phone number.
-* **What is your favorite food?** (`text_question`, `text`, not required): Enter your favorite food.
-* **How many apples do you have?** (`decimal_question`, `number`, not required): Enter the number of apples you have.
-* **How tall are you?** (`integer_question`, `number`, not required): Enter your height in feet.
-* **How many hours do you have to live for?** (`decimal_with_decimal_step`, `number`, not required): Enter the number of hours you have to live for, with a precision of one decimal place.
-* **How old are you?** (`integer_with_decimal_step`, `number`, not required): Enter your age, with a precision of one decimal place.
-* **What is your height in feet?** (`decimal_with_whole_number_stepper`, `number`, not required): Enter your height in feet, with precision to the nearest whole number.
-* **How old do you feel?** (`integer_with_whole_number_stepper`, `number`, not required): Enter your age, rounded to the nearest whole number.
-* **When is your birthday?** (`date_range`, `date`, not required): Enter your birthday in the format MM/DD/YYYY.
-* **What time did you wake up this morning?** (`time_range`, `time`, not required): Enter the time you woke up this morning in the 24-hour format (HH:MM).
-* **How many cups of coffee do you drink in a day?** (`select_one_question`, `select_one`, not required): Select the number of cups of coffee you usually drink in a day.
-* **What is your email address?** (`email_question`, `email`, not required): Enter your email address. (This is a duplicate question, likely a mistake in the form definition. Consider removing it to avoid user confusion.)
-* **What is your phone number?** (`phone_question`, `text`, not required): Enter your phone number. (This is a duplicate question, likely a mistake in the form definition. Consider removing it to avoid user confusion.)
+* **Full Name** (`participant_name`, `text`, required): Your name as you want it to appear on the result record.
+* **Email Address** (`participant_email`, `email`, required): Where your assessment result is sent.
+* **Assessment Date** (`assessment_date`, `date`, required): Today's date.
+* **Which is the largest planet in our solar system?** (`question_planets`, `select_one`, required): Choose the single best answer (Jupiter, Saturn, Mars, or Earth).
+* **What is the capital city of France?** (`question_capital`, `select_one`, required): Choose Paris, Rome, Berlin, or Madrid.
+* **Which of the following was a World War I alliance?** (`question_wwi`, `select_one`, required): Choose the Triple Entente, Axis Powers, Warsaw Pact, or European Union.
+* **Which chemical formula represents water?** (`question_h2o`, `select_one`, required): Choose H2O, CO2, O2, or NaCl.
+* **Which continent contains the Amazon rainforest?** (`question_continents`, `select_one`, required): Choose South America, Africa, Asia, or Australia.
+* **Which is the longest river in the world?** (`question_river`, `select_one`, required): Choose the Nile, Amazon, Yangtze, or Mississippi.
+* **Comments or Feedback** (`feedback`, `text`, optional): Optional notes about the assessment experience.
 
 ## Tips
 
-* Please answer all questions as accurately as possible.
-* If you are unsure of any question, choose the option that best fits your answer.
-* This form is not intended to be completed under time pressure. Take your time to answer each question carefully. 
+* Read the hint under each question before answering — it is designed to help, not give the answer away.
+* Treat this as an untimed check; accuracy matters more than speed.
+* If you are unsure, pick your best guess and move on rather than leaving a question blank.
 
-Note: The duplicate questions in the form definition should be reviewed and removed to avoid user confusion. 
+## Before publishing
 
-This is not a real help guide but rather an outline to be filled with actual content based on your specific needs. Please, add or remove fields and tips as necessary to make it accurate and relevant.
+* Replace the sample questions here with questions relevant to your own subject matter before going live — the current set is a demonstration quiz, not your real assessment.
+* Decide on a passing score and tell participants what it is so they know how results are judged.
+* Configure how results are delivered (email, a results page, or an LMS import) and where the data is stored, and check your data-protection rules for handling participant names and email addresses.
+* State clearly in your instructions whether retakes are allowed and whether the assessment is timed, since this form is untimed by default.
+* If the assessment is used for certification or accreditation, confirm the questions and grading satisfy your program's requirements rather than relying on this template.

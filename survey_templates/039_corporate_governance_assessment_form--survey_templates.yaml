@@ -1,259 +1,141 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_governance_assessment_form
+    title: Corporate Governance Assessment Form
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Assessment
+      hint: This survey helps your board and management review current governance practices and identify where they could be strengthened. Answer each question for your organization as it is today.
       type: note
       options: []
       required: false
     - id: 2
-      name: executive_board
-      label: executive_board
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 3
       name: board_size
-      label: board_size
-      hint: null
+      label: Board Size
+      hint: How many members are on your board of directors?
       type: number
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: independent_directors
+      label: Independent Directors
+      hint: How many board members are independent, non-executive directors?
+      type: select_one
+      options:
+      - None
+      - Fewer than half
+      - About half
+      - More than half
+      - All or nearly all
+      required: true
     - id: 4
-      name: board_composition
-      label: board_composition
-      hint: null
-      type: select_one
-      options:
-      - Executive
-      - Non-Executive
-      required: false
-    - id: 5
-      name: board_meetings
-      label: board_meetings
-      hint: null
+      name: board_meetings_per_year
+      label: Board Meetings per Year
+      hint: How many full board meetings were held in the last 12 months?
       type: number
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: meeting_papers
+      label: Agendas and Papers Distributed in Advance
+      hint: Are agendas and supporting papers distributed to members before each board meeting?
+      type: select_one
+      options:
+      - Yes, always
+      - Usually
+      - Rarely or never
+      required: true
     - id: 6
-      name: decision_making_process
-      label: decision_making_process
-      hint: null
-      type: select_multiple
+      name: board_self_evaluation
+      label: Board Self-Evaluation
+      hint: Does the board carry out a regular review of its own performance?
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
+      - Yes, at least annually
+      - Occasionally
+      - 'No'
+      required: true
     - id: 7
-      name: communication
-      label: communication
-      hint: null
-      type: select_one
+      name: standing_committees
+      label: Standing Committees
+      hint: Which standing committees does the board currently have? Select all that apply.
+      type: select_multiple
       options:
-      - Strong
-      - Moderate
-      - Weak
-      required: false
+      - Audit
+      - Remuneration
+      - Nomination and Governance
+      - Risk
+      - None
+      - Other
+      required: true
     - id: 8
-      name: decision_making_process
-      label: decision_making_process_2
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 9
-      name: conflict_resolution
-      label: conflict_resolution
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: risk_management
-      label: risk_management
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 11
-      name: reporting
-      label: reporting
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: reporting_frequency
-      label: reporting_frequency
-      hint: null
-      type: select_one
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Semiannually
-      - Annually
-      required: false
-    - id: 13
-      name: reporting_content
-      label: reporting_content
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 14
-      name: audit
-      label: audit
-      hint: null
-      type: select_one
-      options:
-      - Internal
-      - External
-      required: false
-    - id: 15
-      name: audit_frequency
-      label: audit_frequency
-      hint: null
-      type: select_one
-      options:
-      - Quarterly
-      - Bi-Annually
-      - Annually
-      required: false
-    - id: 16
-      name: audit_content
-      label: audit_content
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 17
-      name: corporate_governance
-      label: corporate_governance
-      hint: null
+      name: risk_oversight
+      label: Board Oversight of Risk
+      hint: How would you rate the board's oversight of the organization's key risks?
       type: select_one
       options:
       - Strong
       - Moderate
       - Weak
-      required: false
-    - id: 18
-      name: board_committee
-      label: board_committee
-      hint: null
+      required: true
+    - id: 9
+      name: audit_arrangements
+      label: Audit Arrangements
+      hint: What audit arrangements are currently in place?
+      type: select_one
+      options:
+      - Internal audit only
+      - External audit only
+      - Both internal and external
+      - None
+      required: true
+    - id: 10
+      name: conflict_of_interest_policy
+      label: Conflict of Interest Policy
+      hint: Does the organization have a written conflict-of-interest policy that applies to board members?
       type: select_one
       options:
       - 'Yes'
+      - Under development
       - 'No'
-      required: false
-    - id: 19
-      name: board_committee_meetings
-      label: board_committee_meetings
-      hint: null
+      required: true
+    - id: 11
+      name: management_reporting
+      label: Management Reporting to the Board
+      hint: How often does management report to the board on performance and risk?
       type: select_one
       options:
-      - Daily
-      - Weekly
       - Monthly
-      required: false
-    - id: 20
-      name: committee_structure
-      label: committee_structure
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 21
-      name: committee_powers
-      label: committee_powers
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 22
-      name: committee_composition
-      label: committee_composition
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 23
-      name: committee_meetings
-      label: committee_meetings
-      hint: null
+      - Quarterly
+      - Semi-annually
+      - Annually
+      required: true
+    - id: 12
+      name: board_management_communication
+      label: Board and Management Communication
+      hint: How would you rate communication between management and the board?
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 24
-      name: executive_board_meetings
-      label: executive_board_meetings
-      hint: null
+      - Strong
+      - Moderate
+      - Weak
+      required: true
+    - id: 13
+      name: overall_governance_rating
+      label: Overall Governance Rating
+      hint: Overall, how would you rate your organization's current governance practices?
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
-    - id: 25
+      - Strong
+      - Adequate
+      - Needs improvement
+      - Weak
+      required: true
+    - id: 14
       name: final_comments
-      label: final_comments
-      hint: null
+      label: Additional Comments
+      hint: Add any comments about governance practices or improvements the organization is considering.
       type: text
       options: []
       required: false

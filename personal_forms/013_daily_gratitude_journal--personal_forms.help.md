@@ -1,18 +1,28 @@
-**Form Purpose:**
-The daily gratitude journal is designed to help users reflect on their daily experiences and feelings, allowing them to focus on the positive aspects of their lives. By completing this form, users will be able to identify the things they are grateful for and how they make them feel, helping them cultivate a more positive and mindful approach to life.
+# Daily Gratitude Journal - Help Guide
 
-**How To Complete This Form:**
+## Purpose
+The Daily Gratitude Journal is a personal reflection tool that helps you notice and record positive moments in your day. It is used by individuals who want to build a consistent gratitude practice, improve mindfulness, and track mood over time. Each entry captures what you are grateful for, why it matters, and how it makes you feel.
 
-1.  **Select a Date:** Choose the date for which you want to reflect on your experiences and feelings.
-2.  **Enter the Time:** Select the time of day when you are reflecting on your gratitude.
-3.  **Gratitude Expressions:** Write down the things you are grateful for, such as people, experiences, or events that have positively impacted you.
-4.  **Feelings:** Write down how you feel when thinking about these things, in as much detail as possible.
-5.  **What Works:** Select one or more options to indicate what works for you, or choose "Other" and describe what else works for you.
+## How To Complete This Form
+1. Select today's date so entries stay organized chronologically.
+2. Write one to three specific gratitudes — focus on concrete people, moments, or small wins.
+3. Reflect on why those things matter and how they make you feel, using your own words.
+4. Optionally rate your overall mood and set a small intention for tomorrow, then save or submit your entry.
 
-**Field-by-Field Explanation:**
+## Field-by-Field Explanation
+* **Journal Date** (`journal_date`, date, required): Date of this gratitude entry.
+* **I am grateful for** (`grateful_for_one`, text, required): Your first and most important gratitude for the day.
+* **Another thing I am grateful for** (`grateful_for_two`, text, optional): Second gratitude, if you have one.
+* **One more gratitude** (`grateful_for_three`, text, optional): Third gratitude, if you wish to add it.
+* **Why do these things matter to you?** (`why_it_matters`, text, optional): A brief reflection on the meaning behind your gratitudes.
+* **How do you feel when you think about these things?** (`how_i_feel`, text, optional): Your feelings or physical sensations tied to the gratitudes.
+* **Overall mood today** (`mood_rating`, select_one, optional): Very positive to Very low — track patterns over time.
+* **Small intention for tomorrow** (`tomorrow_intention`, text, optional): One achievable, kind action for the next day.
 
-* **Gratitude Date (gratitude_date)**: Enter the date for which you want to reflect on your gratitude.
-* **Gratitude Time (gratitude_time)**: Select the time of day when you are reflecting on your gratitude.
-* **What I Am Grateful For (gratitude_expressions)**: Write down the things you are grateful for, such as people, experiences, or events that have positively impacted you.
-* **How I Feel When I Think About These Things (gratitude_feelings)**: Write down how you feel when thinking about the things you are grateful for, in as much detail as possible.
-* **What Works (gratitude_what_works)**: Select one or more options to indicate what works for you, or choose "Other" and describe what else works for you.
+## Tips
+* Be specific — "my neighbor brought soup when I was sick" is more powerful than "people are nice."
+* Write for yourself; there are no right answers and you can keep entries as short as you like.
+* Review past entries weekly to notice recurring themes and mood patterns.
+
+## Before publishing
+This is a personal wellness journal, not therapy, medical advice, or a validated mental-health assessment. Do not present it as treatment for any condition. Tell users where entries are stored, who can see them, and how long they are retained. If you make entries shareable (e.g., to a coach or app), keep sharing optional and private by default. Use gentle, non-prescriptive language — gratitude practices are supportive habits, not prescriptions.

@@ -1,57 +1,55 @@
 inputSchema:
   type: object
   properties:
-    title: medical_device_safety_test_checklist
+    title: Medical Device Safety Test Checklist
     pages:
     - id: 1
       name: medical_device_info
-      label: medical_device_info
-      hint: null
+      label: Device Name or Asset ID
+      hint: Enter the device's common name plus your facility's asset tag if one is assigned, so this record can be matched to the physical unit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: serial_number
-      label: medical_device_serial_number
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Serial Number
+      hint: Copy the serial number exactly as printed on the device's data plate or label.
+      type: text
+      options: []
+      required: true
     - id: 3
       name: last_inspection_date
-      label: last_inspection_date
-      hint: null
+      label: Last Inspection Date
+      hint: The date this safety test was performed — today's date if you are testing the device right now.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: next_due_date
-      label: next_due_date
-      hint: null
+      label: Next Safety Test Due Date
+      hint: When the device must be safety-tested again under your preventive maintenance schedule.
       type: date
       options: []
       required: false
     - id: 5
       name: next_calibration_date
-      label: next_calibration_date
-      hint: null
+      label: Next Calibration Due Date
+      hint: When the device is next due for calibration, per the manufacturer's interval or your program's policy.
       type: date
       options: []
       required: false
     - id: 6
       name: calibration_frequency
-      label: calibration_frequency
-      hint: null
+      label: Calibration Interval in Months
+      hint: How many months pass between calibrations, e.g. enter 6 for twice-yearly calibration.
       type: number
       options: []
       required: false
     - id: 7
       name: calibration_status
-      label: calibration_status
-      hint: null
-      type: select_multiple
+      label: Calibration Status
+      hint: Where the device stands against its calibration schedule as of today.
+      type: select_one
       options:
       - On Schedule
       - Past Due
@@ -59,131 +57,131 @@ inputSchema:
       required: false
     - id: 8
       name: inspection_result
-      label: inspection_result
-      hint: null
-      type: select_multiple
+      label: Overall Inspection Result
+      hint: Choose one outcome for this test. If Failed, describe the problems in Test Findings and take the device out of service per your procedure.
+      type: select_one
       options:
       - Passed
       - Failed
       - Deferred
       - Pending
-      required: false
+      required: true
     - id: 9
       name: comments
-      label: comments
-      hint: null
-      type: note
+      label: Test Findings and Comments
+      hint: What was checked, measured values, any defects found, and corrective actions taken or recommended.
+      type: text
       options: []
       required: false
     - id: 10
       name: photos
-      label: photos
-      hint: null
+      label: Photo References
+      hint: File names or links for photos of the device, its data plate, and any damage found.
       type: text
       options: []
       required: false
     - id: 11
       name: signature
-      label: signature
-      hint: null
+      label: Performed By (Typed Signature)
+      hint: Full name of the person who performed the safety test. A typed name records accountability but is not a legally binding signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: email
-      label: email
-      hint: null
+      label: Tester Email
+      hint: Email address of the person who ran the test, in case reviewers need to follow up about this record.
       type: email
       options: []
       required: false
     - id: 13
       name: phone
-      label: phone
-      hint: null
+      label: Tester Phone
+      hint: Phone number of the person who performed the test.
       type: text
       options: []
       required: false
     - id: 14
       name: contact_person
-      label: contact_person
-      hint: null
+      label: Facility Contact Person
+      hint: The person at the device's location to contact about this unit — for example the unit manager or charge nurse.
       type: text
       options: []
       required: false
     - id: 15
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Facility Contact Email
+      hint: Email address for the facility contact named above.
       type: email
       options: []
       required: false
     - id: 16
       name: contact_phone
-      label: contact_phone
-      hint: null
+      label: Facility Contact Phone
+      hint: Phone number for the facility contact named above.
       type: text
       options: []
       required: false
     - id: 17
       name: department
-      label: department
-      hint: null
+      label: Department or Unit
+      hint: The clinical or operational department where the device is used, e.g. Cardiology, ICU, Physical Therapy.
       type: text
       options: []
       required: false
     - id: 18
       name: facility
-      label: facility
-      hint: null
+      label: Facility or Building
+      hint: The hospital, clinic, or building where the device is stationed.
       type: text
       options: []
       required: false
     - id: 19
       name: location
-      label: location
-      hint: null
+      label: Room or Exact Location
+      hint: Room number, suite, or other specific spot where the device can be found.
       type: text
       options: []
       required: false
     - id: 20
       name: medical_device_safety_manager
-      label: medical_device_safety_manager
-      hint: null
+      label: Reviewing Safety Manager
+      hint: Name of the biomedical or clinical engineering manager who reviewed this record, if your program requires second-person review.
       type: text
       options: []
       required: false
     - id: 21
       name: medical_device_safety_technician
-      label: medical_device_safety_technician
-      hint: null
+      label: Biomedical Technician Assisting
+      hint: Name of the in-house technician who assisted with the testing, if different from the person listed under Performed By.
       type: text
       options: []
       required: false
     - id: 22
       name: service_technician
-      label: service_technician
-      hint: null
+      label: External Service Technician
+      hint: Name of the manufacturer or vendor technician, if outside service support took part in this test or repair.
       type: text
       options: []
       required: false
     - id: 23
       name: medical_device_description
-      label: medical_device_description
-      hint: null
+      label: Device Description
+      hint: What the device is and what it does, in a sentence or two — enough for someone unfamiliar with the model to recognize it.
       type: text
       options: []
       required: false
     - id: 24
       name: medical_device_model
-      label: medical_device_model
-      hint: null
+      label: Model Number
+      hint: The manufacturer's model designation exactly as shown on the data plate.
       type: text
       options: []
       required: false
     - id: 25
       name: medical_device_manufacturer
-      label: medical_device_manufacturer
-      hint: null
+      label: Manufacturer
+      hint: The company that makes the device.
       type: text
       options: []
       required: false

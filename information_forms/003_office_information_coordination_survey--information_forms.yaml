@@ -4,26 +4,48 @@ inputSchema:
     title: Office Information Coordination Survey
     pages:
     - id: 1
-      name: office_information_coordination_survey_form
-      label: office_information_coordination_survey
-      hint: null
+      name: office_information_survey
+      label: Office Information Survey
+      hint: Share how your office coordinates information and where communication could improve.
+      type: text
+      options: []
+      required: false
+    - id: 2
+      name: office_name
+      label: Office Name
+      hint: The name of your office or team.
       type: text
       options: []
       required: true
-    - id: 2
-      name: office_department
-      label: office_department
-      hint: null
+    - id: 3
+      name: department
+      label: Department
+      hint: The department you belong to.
       type: select_one
       options:
       - Office of Operations
       - Office of Finance
       - Office of Human Resources
+      - Other
       required: true
-    - id: 3
+    - id: 4
+      name: your_name
+      label: Your Name
+      hint: Your full name, if you are comfortable sharing it.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: your_email
+      label: Your Email
+      hint: Your work email address, in case the team needs to follow up.
+      type: email
+      options: []
+      required: false
+    - id: 6
       name: communication_tools
-      label: communication_tools
-      hint: null
+      label: Communication Tools You Use
+      hint: Select every tool you use to coordinate with your office.
       type: select_multiple
       options:
       - Email
@@ -31,154 +53,77 @@ inputSchema:
       - Chat
       - Intranet
       required: true
-    - id: 4
-      name: challenges
-      label: challenges
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: improvement_ideas
-      label: improvement_ideas
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 7
-      name: feedback_to_manager
-      label: feedback_to_manager
-      hint: null
-      type: time
-      options: []
+      name: assigned_tool
+      label: Primary Coordination Tool
+      hint: The main tool your office uses for official communication.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Chat
+      - Intranet
       required: true
     - id: 8
-      name: feedback_to_assistant
-      label: feedback_to_assistant
-      hint: null
-      type: email
+      name: coordination_challenges
+      label: Coordination Challenges
+      hint: Describe the biggest challenges you face getting or sharing information, with examples.
+      type: text
       options: []
       required: true
     - id: 9
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: select_one
-      options:
-      - Chat
-      - Phone
-      - Email
-      - Intranet
-      required: true
+      name: improvement_ideas
+      label: Improvement Ideas
+      hint: Optional ideas for making information flow more smoothly in your office.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: submitted_by
-      label: submitted_by
-      hint: null
+      name: manager_name
+      label: Manager's Name
+      hint: Your manager's full name.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: submitted_to
-      label: submitted_to
-      hint: null
+      name: manager_title
+      label: Manager's Title
+      hint: Your manager's job title.
       type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: date_submitted
-      label: date_submitted
-      hint: null
-      type: date
+      name: manager_department
+      label: Manager's Department
+      hint: The department your manager works in.
+      type: text
       options: []
       required: false
     - id: 13
-      name: office_name
-      label: office_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: email
-      label: email
-      hint: null
+      name: manager_email
+      label: Manager's Email
+      hint: Your manager's work email address.
       type: email
       options: []
       required: false
+    - id: 14
+      name: manager_phone
+      label: Manager's Phone
+      hint: Your manager's work phone number.
+      type: text
+      options: []
+      required: false
     - id: 15
-      name: phone
-      label: phone
-      hint: null
+      name: manager_address
+      label: Manager's Office Address
+      hint: Your manager's office or mailing address, if needed for coordination.
       type: text
       options: []
       required: false
     - id: 16
-      name: department
-      label: department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: manager_name
-      label: manager_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: manager_phone
-      label: manager_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: manager_email
-      label: manager_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: manager_title
-      label: manager_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: manager_department
-      label: manager_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: manager_phone
-      label: manager_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: manager_email
-      label: manager_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: manager_address
-      label: manager_address
-      hint: null
-      type: text
+      name: comments
+      label: Additional Comments
+      hint: Anything else you would like to share about information coordination in your office.
+      type: note
       options: []
       required: false

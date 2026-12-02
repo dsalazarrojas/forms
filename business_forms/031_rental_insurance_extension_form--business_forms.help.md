@@ -1,46 +1,32 @@
-# rental_insurance_extension_form - Help Guide
+# Rental Insurance Extension Request Form
+
 ## Purpose
-The rental_insurance_extension_form is a comprehensive form used for property-related purposes, such as verifying or updating existing rental information. This form collects various details to ensure accurate and up-to-date rental insurance information.
+
+This form requests an extension of existing rental insurance coverage rather than a new policy. It is used by tenants, landlords, or property managers who need coverage to continue past the current expiry date, for example when a lease renews. It captures the property, the current policy details, the requested extension period, and the coverage amount so the insurer or administrator can review and process the extension.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Begin by filling out the form details, including any required information.
-2. Move on to the "Property Info" page and provide details about the property, such as address, type, and use.
-3. Continue to the "Insurance Coverage" page and select the relevant insurance options.
-4. Proceed to the "Tenant Info" page and provide contact information for the tenant.
-5. On the "Rental Agreement" page, enter the rental agreement details, including the start and end dates.
-6. On the "Property Documents" page, upload any relevant property documents.
-7. Finally, review your responses and ensure all fields are accurate and complete before submitting the form.
+Enter your name, email, and role, then provide the full property address and type. Add the current policy number if available and both the current expiry date and the new end date you are requesting. Choose the coverage type and the insured value, indicate occupancy, and explain the reason for the extension before submitting.
 
 ## Field-by-Field Explanation
-- **Form Details** (`form_details`): Enter a brief description of the rental property (required).
-- **Property Info** (`property_info`): Enter the property's address, type, and use (required).
-- **Property Address** (`property_address`): Enter the property's address (required).
-- **Tenant Info** (`tenant_info`): Enter the tenant's contact information (required).
-- **Tenant Contact** (`tenant_contact`): Enter the tenant's contact information (required).
-- **Insurance Coverage** (`insurance_coverage`): Select the relevant insurance options (optional).
-- **Rental Agreement** (`rental_agreement`): Enter the rental agreement details, including the start and end dates (required).
-- **Rental Start Date** (`rental_start_date`): Enter the rental start date (required).
-- **Rental End Date** (`rental_end_date`): Enter the rental end date (required).
-- **Property Type** (`property_type`): Select the property type from the provided options (optional).
-- **Property Use** (`property_use`): Select the property use from the provided options (optional).
-- **Tenant Occupancy** (`tenant_occupancy`): Select the tenant occupancy from the provided options (optional).
-- **Property Condition** (`property_condition`): Select the property condition from the provided options (optional).
-- **Tenant Liability** (`tenant_liability`): Select the tenant liability from the provided options (optional).
-- **Rental Insurance Type** (`rental_insurance_type`): Select the rental insurance type from the provided options (optional).
-- **Property Insurance Value** (`property_insurance_value`): Enter the property insurance value (optional).
-- **Landlord Contact** (`landlord_contact`): Enter the landlord's contact information (optional).
-- **Landlord Agreement** (`landlord_agreement`): Enter any additional landlord agreement details (optional).
-- **Rental Notes** (`rental_notes`): Enter any additional rental notes or comments (optional).
-- **Tenant Comments** (`tenant_comments`): Enter any additional tenant comments or notes (optional).
-- **Property Documents** (`property_documents`): Upload any relevant property documents (optional).
-- **Tenant Document** (`tenant_document`): Upload any relevant tenant documents (optional).
-- **Rental Agreement Attachment** (`rental_agreement_attachment`): Upload any rental agreement attachments (optional).
-- **Property Image 1** (`property_image1`): Upload a property image (optional).
-- **Property Image 2** (`property_image2`): Upload another property image (optional).
+
+* **Requester Name / Email / Your Role**: Who is submitting the request and how to reach them; role clarifies whether you are the insured tenant, the landlord, or a manager acting on behalf.
+* **Property Address / Property Type**: The rental unit the coverage applies to.
+* **Current Policy Number**: Optional but speeds up lookup; copy it from the existing policy.
+* **Current Policy Expiry Date**: When current coverage ends.
+* **Requested Extension End Date**: The new date you want coverage to run through.
+* **Coverage Type Requested**: Renters contents, landlord building, loss of use, or combined — pick what matches the current policy you want extended.
+* **Requested Coverage Amount**: Total insured value for the extended term.
+* **Occupancy Status**: Whether the unit will be occupied during the extension — underwriting may treat vacancy differently.
+* **Additional Insured or Interested Party**: Anyone who must be added to the certificate, such as a landlord or lender.
+* **Landlord or Manager Contact**: A contact who can verify the tenancy.
+* **Reason for Extension**: Short explanation, such as lease renewal or delayed move-out.
+* **Supporting Notes**: Any extra context, like recent improvements or prior claims, that helps the reviewer assess risk.
+
+## Before publishing
+
+This form collects a request only — it does not bind, extend, or change coverage until an insurer or administrator approves it and issues an endorsement or new declarations page. Do not promise guaranteed extension, unchanged premiums, or immediate coverage in the form text; actual premiums and eligibility depend on underwriting review, occupancy, and claims history. Make clear what happens between submission and approval, and that the requester should not assume they are covered beyond the current expiry until they receive written confirmation. Handle policy numbers, addresses, and contact details as sensitive information and limit who can view submissions. Advise users to keep the current policy in force until the extension is confirmed.
 
 ## Tips
-- Please ensure all fields are accurate and complete before submitting the form.
-- If you're unsure about any field, refer to the provided options or contact the relevant authorities for guidance.
-- This form is designed to be user-friendly, but if you need assistance, don't hesitate to reach out to our support team.
+
+* Ask requesters to attach the current declarations page separately through your secure channel if your process requires proof of existing coverage.

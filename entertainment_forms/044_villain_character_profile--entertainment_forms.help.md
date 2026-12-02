@@ -1,34 +1,32 @@
 # Villain Character Profile - Help Guide
 ## Purpose
-This form is designed to collect information about a villain character. It is used to gather data about their name, age, occupation, superpowers, weaknesses, motivations, lair, and goals.
+This form captures a profile for a fictional villain character, used by writers, game designers, and storytellers when developing an antagonist. It collects the basics of who the character is, along with their powers, weaknesses, motivations, lair, and ultimate goal. Filling one out makes a character easier to write consistently across scenes, chapters, or sessions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the character's first name in the `first_name` field.
-2. Enter the character's last name in the `last_name` field.
-3. Enter the character's age in the `age` field.
-4. Select the character's occupation from the available options in the `occupation` field.
-5. Enter the character's height in the `height` field.
-6. Enter the character's weight in the `weight` field.
-7. Enter the character's evil laugh in the `evil_laugh` field.
-8. Select the character's superpowers from the available options in the `superpowers` field.
-9. Select the character's weaknesses from the available options in the `weaknesses` field.
-10. Select the character's motivations from the available options in the `motivations` field.
-11. Select the character's lair location from the available options in the `lair` field.
-12. Select the character's ultimate goal from the available options in the `goal` field.
+1. Enter the character's name and, if they have one, their alias or title.
+2. Add their age, role, and physical details as needed for your story.
+3. Select their powers, weaknesses, and motivations from the option lists.
+4. Choose where they operate from and what they ultimately want to achieve.
+5. Use the backstory field to sketch how they became a villain, then submit.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`first_name`, text, optional): Enter the character's first name.
-* **Last Name** (`last_name`, text, optional): Enter the character's last name.
-* **Age** (`age`, number, optional): Enter the character's age.
-* **Occupation** (`occupation`, select_one, optional): Select the character's occupation from the available options (actor, actress, musician).
-* **Height** (`height`, number, optional): Enter the character's height.
-* **Weight** (`weight`, number, optional): Enter the character's weight.
-* **Evil Laugh** (`evil_laugh`, text, optional): Enter a description of the character's evil laugh.
-* **Superpowers** (`superpowers`, select_multiple, optional): Select the character's superpowers from the available options (telepathy, telekinesis, mind control).
-* **Weaknesses** (`weaknesses`, select_multiple, optional): Select the character's weaknesses from the available options (weakness1, weakness2, weakness3).
-* **Motivations** (`motivations`, select_multiple, optional): Select the character's motivations from the available options (power, revenge, chaos).
-* **Lair** (`lair`, select_one, optional): Select the character's lair location from the available options (underground, fortress).
-* **Goal** (`goal`, select_one, optional): Select the character's ultimate goal from the available options (world Domination, wealth, destruction).
+* **First Name**: The character's first name or given name.
+* **Last Name**: The character's family name, if they have one.
+* **Alias or Title**: A villain moniker, codename, or title.
+* **Age**: The character's age or approximate range.
+* **Occupation or Role**: What the villain does in the story.
+* **Height** and **Weight**: Physical details, if relevant.
+* **Evil Laugh**: A description of the character's laugh or vocal trait.
+* **Superpowers or Abilities**: The powers or abilities the character can use.
+* **Weaknesses**: Exploitable traits or vulnerabilities.
+* **Motivations**: What drives the character to act against others.
+* **Lair or Base**: Where the villain operates from.
+* **Ultimate Goal**: What the character hopes to achieve.
+* **Backstory**: A short origin story explaining the character's turn to villainy.
+
+## Before Publishing
+- Keep the character fully fictional: if the design draws on a real person, change names and distinguishing details, and avoid presenting the character as based on a real individual.
+- Use the option lists as a starting point rather than a limit; let the optional text fields carry the details that make the character original.
+- If a story will be published commercially, confirm the character design does not reproduce an existing copyrighted villain or franchise element too closely.
+- Consider the audience when developing themes like revenge or destruction, especially if the material will be shared with younger readers.

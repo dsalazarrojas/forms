@@ -1,47 +1,27 @@
-# ui_designer_application_form - Help Guide
+# UI Designer Job Application - Help Guide
 
 ## Purpose
 
-This form is designed to collect application information from applicants for various positions within the organization. It is intended for internal use and will be reviewed by relevant departments to assess the applicant's qualifications.
+This form collects applications from candidates for a UI designer position. It is used by hiring managers and recruiting teams to screen portfolios, assess experience with design tools, and route qualified applicants to interviews. The form captures contact information, portfolio evidence, skills, and employment preferences.
 
 ## How To Complete This Form
 
-To complete this form, please follow these steps:
-
-1. Fill out the "application_form" field with a brief description of your application.
-2. Provide your "applicant_information" in the designated field.
-3. Describe your "portfolio" in the "portfolio" field.
-4. List your relevant "experience" in the "experience" field.
-5. Indicate whether you are able to "upload_files" by selecting "Yes" or "No" from the dropdown menu.
-6. If you are able to "upload_file", please provide the file in the "upload_file" field.
-7. If you are able to "upload_portfolio", please provide the portfolio in the "upload_portfolio" field.
-8. If you are able to "upload_resume", please provide the resume in the "upload_resume" field.
-9. If you are able to "upload_cover_letter", please provide the cover letter in the "upload_cover_letter" field.
+1. Enter your full name, email, phone, and portfolio URL so reviewers can evaluate your work.
+2. Select your years of experience, primary design tools, and the employment type you are seeking.
+3. Add a brief cover letter and a link to your resume before submitting your application.
 
 ## Field-by-Field Explanation
 
-* **application_form (Text)**: A brief description of your application.
-	+ Please provide a concise and clear statement of your interest in the position.
-* **applicant_information (Text)**: Your personal information.
-	+ Please provide your full name, email address, and phone number.
-* **portfolio (Note)**: A brief description of your portfolio.
-	+ Please describe any relevant projects or work that you have completed.
-* **experience (Text)**: A list of your relevant experience.
-	+ Please list any relevant job experience, training, or education.
-* **upload_files (Select Multiple)**: Indicate if you are able to upload files.
-	+ Please select "Yes" if you have files to upload, "No" otherwise.
-* **upload_file (Text)**: A field for uploading files if selected in "upload_files".
-	+ Please provide any relevant files you need to upload.
-* **upload_portfolio (Text)**: A field for uploading portfolio if selected in "upload_files".
-	+ Please provide your portfolio.
-* **upload_resume (Text)**: A field for uploading resume if selected in "upload_files".
-	+ Please provide your resume.
-* **upload_cover_letter (Text)**: A field for uploading cover letter if selected in "upload_files".
-	+ Please provide your cover letter.
+* **Full Name** (`full_name`, text, required): Your legal name as it should appear in hiring records.
+* **Email Address** (`email`, email, required): Email for status updates and interview invitations.
+* **Phone Number** (`phone`, text, optional): Phone for interview coordination.
+* **Portfolio URL** (`portfolio_url`, text, required): A direct link to your portfolio or design profile.
+* **Years of UI Design Experience** (`years_experience`, select_one, required): Total professional experience in UI design.
+* **Primary Design Tools** (`primary_tools`, select_multiple, optional): Tools you use most often in your workflow.
+* **Employment Type Sought** (`employment_type`, select_one, required): Work arrangement you prefer.
+* **Cover Letter or Introduction** (`cover_letter`, note, optional): Short introduction and fit for the role.
+* **Resume Link or Attachment Note** (`resume_link`, text, optional): Link to your resume or a note about how it will be provided.
 
-## Tips
+## Before Publishing
 
-* Please ensure that all fields are filled out accurately and completely.
-* If you are unsure about any of the fields, please ask for clarification.
-* Please do not upload any confidential or sensitive information.
-* Please do not upload any files that are not relevant to your application.
+Map this form to your actual hiring workflow — if you accept file uploads elsewhere, update the resume instruction to point to the correct upload method, and connect form submissions to your applicant tracking system. Do not request sensitive data such as government IDs, salary history where prohibited, or demographic information subject to local hiring law without legal review. Include your equal opportunity statement, data retention policy, and expected response timeline on the confirmation page.

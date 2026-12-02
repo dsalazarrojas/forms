@@ -1,35 +1,89 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Mandarin Speech And Drama Registration
     pages:
     - id: 1
-      name: enrollment_form
-      label: Enroll A Student
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter the student's full name as it should appear on the program
+        roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: parent_contact
-      label: Parent Contact Information
-      hint: null
-      type: email
+      name: student_age
+      label: Student Age
+      hint: Enter the student's age so we can place them in the right class group.
+      type: number
       options: []
       required: false
     - id: 3
-      name: schedule_preferences
-      label: Schedule
-      hint: null
+      name: student_email
+      label: Student Email
+      hint: Enter the student's email address if they have one. Leave blank if
+        not applicable.
+      type: email
+      options: []
+      required: false
+    - id: 4
+      name: student_phone
+      label: Student Phone
+      hint: Enter a phone number for the student if they have one. Leave blank
+        if not applicable.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: parent_name
+      label: Parent Or Guardian Name
+      hint: Enter the full name of the parent or guardian who is registering
+        the student.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: parent_email
+      label: Parent Or Guardian Email
+      hint: Enter the email address where class updates and confirmations should
+        be sent.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: parent_phone
+      label: Parent Or Guardian Phone
+      hint: Enter the phone number to reach the parent or guardian during the
+        program.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: schedule_type
+      label: Preferred Schedule
+      hint: Choose whether the student will attend during the school day or on
+        a weekday outside school hours.
       type: select_one
       options:
       - School
       - Weekday
-      required: false
-    - id: 4
-      name: schedule_preferences
+      required: true
+    - id: 9
+      name: preferred_school
       label: Select School
-      hint: null
+      hint: If the program runs at specific schools, choose the school the student
+        attends.
       type: select_one
       options:
       - School A
@@ -37,10 +91,10 @@ inputSchema:
       - School C
       - School D
       required: false
-    - id: 5
-      name: schedule_preferences
+    - id: 10
+      name: preferred_weekday
       label: Select Weekday
-      hint: null
+      hint: Choose the weekday the student is available to attend.
       type: select_one
       options:
       - Monday
@@ -51,145 +105,35 @@ inputSchema:
       - Saturday
       - Sunday
       required: false
-    - id: 6
-      name: student_schedule
-      label: Student Schedule
-      hint: null
+    - id: 11
+      name: session_start_date
+      label: Preferred Session Start Date
+      hint: Enter the date you would like the student's sessions to begin.
       type: date
       options: []
       required: false
-    - id: 7
-      name: parent_schedule
-      label: Parent Schedule
-      hint: null
+    - id: 12
+      name: preferred_time
+      label: Preferred Class Time
+      hint: Enter a preferred time of day for the class, if you have one.
       type: time
       options: []
       required: false
-    - id: 8
-      name: notes
-      label: Notes
-      hint: Optional field for any additional notes
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: student_name
-      label: Student Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: student_email
-      label: Student Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: student_phone
-      label: Student Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: parent_name
-      label: Parent Name
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 13
-      name: parent_email
-      label: Parent Email
-      hint: null
-      type: email
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any notes about the student, accessibility needs, or scheduling
+        that staff should know. Leave blank if none.
+      type: note
       options: []
       required: false
     - id: 14
-      name: parent_phone
-      label: Parent Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: enrollment_complete
-      label: Enrollment Complete
-      hint: null
-      type: select_multiple
+      name: terms_agreement
+      label: Program Terms Agreement
+      hint: Confirm that the information provided is accurate and that you agree
+        to the program's terms and policies.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      - I agree to the program terms
+      - I do not agree
+      required: true

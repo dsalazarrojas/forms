@@ -4,62 +4,74 @@ inputSchema:
     title: Media Content Feedback Survey
     pages:
     - id: 1
-      name: page_1
-      label: survey_title
-      hint: null
+      name: content_title
+      label: Content Title
+      hint: Enter the title of the article, video, or post you are reviewing.
       type: text
       options: []
       required: true
     - id: 2
-      name: page_1
-      label: media
-      hint: null
-      type: select_multiple
+      name: content_type
+      label: Content Type
+      hint: Select what kind of content this is.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Article
+      - Video
+      - Podcast
+      - Social media post
+      - Newsletter
+      - Other
       required: true
     - id: 3
-      name: page_1
-      label: title
-      hint: null
+      name: topic
+      label: Topic
+      hint: Briefly describe what the content is about.
       type: text
       options: []
       required: true
     - id: 4
-      name: page_1
-      label: content
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: page_1
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: page_1
-      label: rating
-      hint: null
+      name: relevance_rating
+      label: How Relevant Is This Content to You?
+      hint: Choose the option that best matches how useful the topic is to you.
       type: select_one
       options:
+      - Very relevant
+      - Somewhat relevant
+      - Not relevant
+      required: true
+    - id: 5
+      name: quality_rating
+      label: How Would You Rate the Overall Quality?
+      hint: Rate the content from excellent to poor.
+      type: select_one
+      options:
+      - Excellent
       - Good
       - Fair
+      - Poor
       required: true
-    - id: 7
-      name: page_1
-      label: email
-      hint: null
-      type: email
+    - id: 6
+      name: feedback
+      label: What Would You Improve?
+      hint: Optional. Share specific suggestions about accuracy, length, tone, or topics you would like covered.
+      type: text
       options: []
+      required: false
+    - id: 7
+      name: recommend
+      label: Would You Recommend This Content to Others?
+      hint: Select how likely you are to share or recommend it.
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
       required: true
     - id: 8
-      name: page_1
-      label: phone
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Optional. Add your email only if you are open to a follow-up about your feedback.
+      type: email
       options: []
       required: false

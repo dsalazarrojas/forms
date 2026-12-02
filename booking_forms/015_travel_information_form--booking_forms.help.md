@@ -1,36 +1,28 @@
-# travel-information-form - Help Guide
+# Travel Information Form - Help Guide
 ## Purpose
-This form is used for collecting travel information for trips.
+This form collects the key details for a planned trip so a travel coordinator, manager, or agency can arrange bookings and approvals. Travelers use it to report who is going, where and when, how they will travel, and any budget or support needs. The information streamlines itinerary planning and expense preparation.
 
 ## How To Complete This Form
-1. Fill in all required fields marked as "required".
-2. Select relevant information for non-required fields as per their labels.
-3. Make sure to review your submission for consistency and accuracy.
+Enter your full name and contact details, describe the purpose of travel, and provide the destination and departure date. Add a return date if applicable, select your method of travel, and indicate whether you need accommodation help. Optionally enter the estimated cost, currency, agency, and any additional trip details before submitting.
 
 ## Field-by-Field Explanation
+* **Traveler Full Name** (`traveler_name`, text, required): Person traveling. Must match the name on travel documents if international.
+* **Traveler Email** (`traveler_email`, email, required): For confirmations and itinerary updates.
+* **Traveler Phone** (`traveler_phone`, text, optional): For day-of coordination.
+* **Purpose of Travel** (`trip_purpose`, text, required): Reason for the trip.
+* **Destination** (`destination`, text, required): City or location traveling to.
+* **Departure Date** (`departure_date`, date, required): When travel begins.
+* **Return Date** (`return_date`, date, optional): When travel ends; leave blank for one-way trips.
+* **Method of Travel** (`travel_method`, select_one, required): How you will travel — air, rail, car, bus, or other.
+* **Travel Agency or Booker** (`travel_agency`, text, optional): Who is handling reservations, if anyone.
+* **Accommodation Needed** (`accommodation_needed`, select_one, optional): Whether lodging should be arranged for you.
+* **Estimated Travel Cost** (`estimated_cost`, number, optional): Budget estimate for the trip.
+* **Currency** (`currency`, select_one, optional): Currency for the estimated cost.
+* **Additional Trip Details** (`trip_notes`, text, optional): Passport, visa, accessibility, or itinerary notes.
 
-* **Trip Details**: A general description of the trip.
-* **Trip Date** (`trip_date`, `date`): The date of the trip.
-* **Duration** (`trip_duration`, `select_one`): The duration of the trip.
-* **Destination** (`destination`, `text`): The destination of the trip.
-* **Travel Purpose** (`travel_purpose`, `text`): The purpose of the trip.
-* **Travel Agency** (`travel_agency`, `text`): The travel agency used for the trip.
-* **Travel Method** (`travel_method`, `select_one`): The method of travel (e.g., car, plane, etc.).
-* **Traveler Contact Info** (`traveler_contact_info`, `text`): Contact information of the traveler.
-* **Travel Documents** (`travel_documents`, `text`): Documents required for the trip.
-* **Trip Leader** (`trip_leader`, `text`): The leader of the trip.
-* **Trip Status** (`trip_status`, `select_one`): The status of the trip.
-* **Trip Category** (`trip_category`, `text`): The category of the trip.
-* **Travel Cost** (`travel_cost`, `number`): The cost of the trip.
-* **Travel Currency** (`travel_currency`, `select_one`): The currency of the trip cost.
-* **Travel Destination** (`travel_destination`, `text`): The destination of the trip (same as Destination).
-* **Duration 2** (`trip_duration_2`, `date`): The duration of the trip.
-* **Duration 3** (`trip_duration_3`, `date`): The duration of the trip.
-* **Duration 4** (`trip_duration_4`, `text`): The duration of the trip (not recommended to be filled in).
-* **Duration 5** (`trip_duration_5`, `text`): The duration of the trip (not recommended to be filled in).
-* **Trip Date 1** (`trip_date_1`, `date`): The date of the trip.
-* **Trip Date 2** (`trip_date_2`, `date`): The date of the trip.
-* **Trip Duration 2** (`trip_duration_2`, `date`): The duration of the trip.
-* **Trip Duration 3** (`trip_duration_3`, `date`): The duration of the trip.
-* **Trip Status 2** (`trip_status_2`, `select_one`): The status of the trip.
-* **Trip Status 3** (`trip_status_3`, `select_one`): The status of the trip.
+## Tips
+* Double-check that the destination and dates match any approval or booking you already have before submitting.
+* List visa or passport needs early — processing times can affect whether a trip can be booked as planned.
+
+## Before publishing
+Tailor the travel method, currency, and accommodation options to what your organization actually supports, and display your approval workflow, reimbursement policy, and booking deadlines alongside this form. Do not solicit passport numbers, government IDs, or payment card details through this form — collect sensitive identifiers only through a secure, access-controlled system. Include a privacy notice for traveler contact information and clarify how long trip records are retained. Do not imply that submitting the form guarantees approval or booked travel.

@@ -1,66 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: uniform_drawing_submission_form
+    title: Uniform Design Drawing Submission Form
     pages:
     - id: 1
-      name: artist_info
-      label: Artist Info
-      hint: null
+      name: intro_note
+      label: About the Contest
+      hint: Design our team's look for next season! Submit your uniform
+        drawing by the deadline - the winning design is unveiled at the
+        season-opening event and worn on the field.
       type: note
       options: []
       required: false
     - id: 2
-      name: drawing_info
-      label: Drawing Info
-      hint: null
-      type: note
+      name: artist_name
+      label: Your Name
+      hint: The name to credit if your design wins or is displayed.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: upload
-      label: Upload
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: We confirm your entry and contact winners here.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone_number
+      label: Phone Number (optional)
+      hint: Only used to notify winners quickly.
       type: text
       options: []
       required: false
-    - id: 4
-      name: event_info
-      label: Event Info
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 5
-      name: review
-      label: Review
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: competition
-      label: Competition
-      hint: null
+      name: age_group
+      label: Age Group
+      hint: Entries are judged within their own age group.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 7
-      name: drawing_id
-      label: Drawing ID
-      hint: null
-      type: number
+      - 12 and under
+      - 13-17 years
+      - 18 and older
+      required: true
+    - id: 6
+      name: design_title
+      label: Design Title
+      hint: A short name for your design, for example "Storm Stripes".
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: drawing_info
+      label: Design Concept
+      hint: Two or three sentences on your idea - colors, patterns, and what
+        inspired it. This helps judges understand the intent behind the
+        drawing.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
+      name: upload
+      label: Link to Your Drawing File
+      hint: Paste a shareable link (JPEG, PNG, or PDF) from Drive, Dropbox,
+        iCloud, or similar. Make sure anyone with the link can view it.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: competition
+      label: What Are You Designing?
+      hint: Pick the part of the uniform your drawing shows.
+      type: select_one
+      options:
+      - Home jersey
+      - Away jersey
+      - Goalkeeper kit
+      - Complete uniform set
+      required: true
+    - id: 10
+      name: originality_confirmation
+      label: Original Work Confirmation
+      hint: Designs must be entirely your own creation.
+      type: select_one
+      options:
+      - I confirm this is my own original artwork
+      required: true
+    - id: 11
+      name: review
+      label: Display Permission
+      hint: Finalist designs are shown at the season-opening event and may be
+        shared online with credit.
+      type: select_one
+      options:
+      - Yes, display at the event and online with credit
+      - Event display only
+      required: true
+    - id: 12
+      name: notes
+      label: Anything Else?
+      hint: Questions, accessibility needs, or details judges should know.
+      type: text
       options: []
       required: false

@@ -1,98 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: self_assessment_questionnaire
+    title: Personal Growth Self Assessment Questionnaire
     pages:
     - id: 1
       name: introduction
-      label: Welcome to the self-assessment questionnaire
-      hint: null
-      type: text
+      label: Welcome and Overview
+      hint: Read this brief overview before you begin - it explains how your responses will be used
+      type: note
       options: []
       required: false
     - id: 2
       name: motivation
-      label: What motivates you
-      hint: null
+      label: What Motivates You to Complete This Assessment?
+      hint: In one or two sentences, share what prompted you to reflect right now
       type: text
       options: []
       required: false
     - id: 3
       name: self_assessment
-      label: What do you want to self-assess
-      hint: null
+      label: Which Areas Would You Like to Reflect On?
+      hint: Select all areas you want to assess at this time
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Personal strengths and accomplishments
+      - Skills and learning needs
+      - Work or study satisfaction
+      - Health and wellbeing
+      - Relationships and support network
+      - Goals and future direction
+      required: true
     - id: 4
       name: goals
-      label: goals
-      hint: null
+      label: What Are Your Main Goals Right Now?
+      hint: List one to three goals you are working toward in the coming months
       type: text
       options: []
       required: false
     - id: 5
       name: current_situation
-      label: Current Situation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: needs
-      label: Needs
-      hint: null
+      label: How Would You Describe Your Current Situation?
+      hint: In a few sentences, describe where things stand today - what is going well and what feels challenging
       type: text
       options: []
+      required: true
+    - id: 6
+      name: needs
+      label: What Support or Resources Would Help You Most?
+      hint: Select all types of support that would be useful, or describe in your own words
+      type: select_multiple
+      options:
+      - Guidance or mentoring from a coach or peer
+      - Training, courses, or learning materials
+      - Time and space to practice or reflect
+      - Feedback on progress
+      - Connections to people or opportunities
+      - No additional support needed right now
       required: false
     - id: 7
       name: next_steps
-      label: Next steps
-      hint: null
+      label: What Next Steps Will You Take?
+      hint: List one or two concrete actions you plan to take in the next two weeks
       type: text
       options: []
       required: false
     - id: 8
       name: additional_comments
-      label: Additional comments
-      hint: null
-      type: note
+      label: Additional Comments or Reflections
+      hint: Optional - share anything else you want to note about this self-assessment
+      type: text
       options: []
       required: false
     - id: 9
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter your email if you want a private copy of your responses
       type: email
       options: []
-      required: true
+      required: false
     - id: 10
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional - enter a phone where you can be reached if you requested follow-up
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: date
-      label: date
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date you completed this reflection
       type: date
       options: []
       required: false
-    - id: 12
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: true

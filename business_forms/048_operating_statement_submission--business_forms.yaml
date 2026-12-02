@@ -1,90 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: operating_statement_submission
+    title: Operating Statement Submission
     pages:
     - id: 1
-      name: upload_statement
-      label: upload_statement
-      hint: null
+      name: entity_name
+      label: Entity or Property Name
+      hint: Name of the entity, property, or business unit this statement covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: reporting_period
-      label: reporting_period
-      hint: null
+      label: Reporting Period
+      hint: Select the quarter or period this statement covers.
       type: select_one
       options:
-      - Q1
-      - Q2
-      - Q3
-      - Q4
-      required: false
+      - Q1 — January to March
+      - Q2 — April to June
+      - Q3 — July to September
+      - Q4 — October to December
+      - Custom Period
+      required: true
     - id: 3
       name: reporting_start_date
-      label: reporting_start_date
-      hint: null
+      label: Reporting Start Date
+      hint: First day of the reporting period.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: reporting_end_date
-      label: reporting_end_date
-      hint: null
+      label: Reporting End Date
+      hint: Last day of the reporting period.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: upload_documents
-      label: upload_documents
-      hint: null
+      name: statement_link
+      label: Operating Statement File Link
+      hint: Paste a shareable link to the statement file (PDF or spreadsheet) — ensure reviewers have access.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: submit
-      label: submit
-      hint: null
-      type: note
+      name: supporting_docs_link
+      label: Supporting Documents Link
+      hint: Link to any supporting schedules or backup, if applicable.
+      type: text
       options: []
       required: false
     - id: 7
       name: email
-      label: email
-      hint: null
+      label: Contact Email
+      hint: Email where we can reach you about this submission.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: phone
-      label: phone
-      hint: null
+      label: Contact Phone
+      hint: Phone number with area code for urgent follow-up.
       type: text
       options: []
       required: false
     - id: 9
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: statement_type
+      label: Statement Type
+      hint: What kind of statement are you submitting?
       type: select_one
       options:
-      - chatjimmy
-      - Other
-      required: false
+      - Actual Results
+      - Budget vs. Actual
+      - Year-to-Date Summary
+      - Pro Forma or Forecast
+      required: true
     - id: 10
       name: description
-      label: description
-      hint: null
+      label: Summary or Notes
+      hint: Brief summary of key figures, variances, or items reviewers should notice.
       type: text
       options: []
       required: false
     - id: 11
-      name: category
-      label: category
-      hint: null
+      name: acknowledgment
+      label: Accuracy Acknowledgment
+      hint: Confirm that the figures submitted are accurate to the best of your knowledge.
       type: select_one
       options:
-      - Business Forms
-      - Other
-      required: false
+      - I Confirm the Figures Are Accurate and Complete
+      - Figures Are Preliminary and Subject to Revision
+      required: true

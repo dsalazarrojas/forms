@@ -1,75 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: ndis-service-agreement
+    title: NDIS Service Agreement Form
     pages:
     - id: 1
       name: service_agreement_title
       label: Service Agreement Title
-      hint: null
+      hint: Enter a short title for this agreement, e.g. the support type or plan period it covers
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: participant_name
-      label: participant name
-      hint: null
+      label: Participant Name
+      hint: Full legal name of the NDIS participant
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: service_provider_name
-      label: service provider name
-      hint: null
+      label: Service Provider Name
+      hint: Full name of the individual provider or contact person
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: service_provider_organisation
-      label: service provider organisation
-      hint: null
+      label: Service Provider Organisation
+      hint: Registered organisation or business name, if applicable
       type: text
       options: []
       required: false
     - id: 5
       name: service_description
       label: Service Description
-      hint: null
+      hint: Briefly describe the supports or services to be delivered
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: funding_start_date
       label: Funding Start Date
-      hint: null
+      hint: First date this agreement covers (DD/MM/YYYY)
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: funding_end_date
       label: Funding End Date
-      hint: null
+      hint: Last date this agreement covers (DD/MM/YYYY)
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: participant_concerns
       label: Participant Concerns
-      hint: null
+      hint: Any concerns or issues you would like the provider to be aware of
       type: text
       options: []
       required: false
     - id: 9
       name: participant_goals
       label: Participant Goals
-      hint: null
+      hint: Your goals for this period of support, in your own words
       type: text
       options: []
       required: false
     - id: 10
       name: participant_communication_preference
       label: Participant Communication Preference
-      hint: null
+      hint: How you prefer the provider to contact you
       type: select_one
       options:
       - Email
@@ -80,7 +80,7 @@ inputSchema:
     - id: 11
       name: service_provider_communication_preference
       label: Service Provider Communication Preference
-      hint: null
+      hint: How the provider prefers to be contacted
       type: select_one
       options:
       - Email
@@ -91,115 +91,108 @@ inputSchema:
     - id: 12
       name: participant_communication_frequency
       label: Participant Communication Frequency
-      hint: null
-      type: select_multiple
+      hint: How often you would like updates from the provider
+      type: select_one
       options:
       - Weekly
-      - Bi-weekly
       - Fortnightly
       - Monthly
       - Quarterly
-      - Six monthly
-      - Less frequently than monthly
-      - Rarely
+      - As needed
       required: false
     - id: 13
       name: service_provider_communication_frequency
       label: Service Provider Communication Frequency
-      hint: null
-      type: select_multiple
+      hint: How often the provider will send updates
+      type: select_one
       options:
-      - Daily
       - Weekly
-      - Bi-weekly
       - Fortnightly
       - Monthly
       - Quarterly
-      - Six monthly
-      - Less frequently than monthly
-      - Rarely
+      - As needed
       required: false
     - id: 14
       name: participant_support_plan
       label: Participant Support Plan
-      hint: null
+      hint: Summary of agreed supports, schedules, or plan reference
       type: text
       options: []
       required: false
     - id: 15
       name: service_provider_address
       label: Service Provider Address
-      hint: null
+      hint: Street address of the provider's office or service location
       type: text
       options: []
       required: false
     - id: 16
       name: participant_phone
       label: Participant Phone
-      hint: null
+      hint: Best phone number to reach the participant
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
       name: participant_email
       label: Participant Email
-      hint: null
+      hint: Email address for correspondence about this agreement
       type: email
       options: []
-      required: false
+      required: true
     - id: 18
       name: service_provider_phone
       label: Service Provider Phone
-      hint: null
+      hint: Best phone number to reach the provider
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
       name: service_provider_email
       label: Service Provider Email
-      hint: null
+      hint: Email address for provider correspondence
       type: email
       options: []
-      required: false
+      required: true
     - id: 20
       name: participant_notes
       label: Participant Notes
-      hint: null
+      hint: Any additional notes the participant wants recorded
       type: text
       options: []
       required: false
     - id: 21
       name: service_provider_notes
       label: Service Provider Notes
-      hint: null
+      hint: Any additional notes from the provider
       type: text
       options: []
       required: false
     - id: 22
       name: participant_signature
       label: Participant Signature
-      hint: null
-      type: note
+      hint: Type your full name to sign this agreement
+      type: text
       options: []
-      required: false
+      required: true
     - id: 23
       name: service_provider_signature
       label: Service Provider Signature
-      hint: null
-      type: note
+      hint: Type your full name to sign on behalf of the provider
+      type: text
       options: []
-      required: false
+      required: true
     - id: 24
       name: ndis_service_provider_registration_number
       label: NDIS Service Provider Registration Number
-      hint: null
+      hint: NDIS registration number, if the provider is registered
       type: text
       options: []
       required: false
     - id: 25
       name: ndis_funding_amount
       label: NDIS Funding Amount
-      hint: null
+      hint: Total funding amount for this agreement in AUD
       type: number
       options: []
       required: false

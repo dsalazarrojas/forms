@@ -1,49 +1,26 @@
-# Data Stream Job Interview Questions - Help Guide
 ## Purpose
-The Data Stream Job Interview Questions form is designed to collect information about a candidate's job interview, including their contact details, social media links, and answers to specific questions. This form is used to gather relevant data for internal purposes.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form records structured interview answers from a candidate applying for a data-streaming or data engineering role. Interviewers and hiring managers use it to capture the candidate's responses to the same set of questions in one place, so different candidates can be compared fairly. It collects the candidate's and interviewer's details, answers to technical questions about pipelines and streaming systems, and a final hiring recommendation.
 
-1. Enter the candidate's contact details, including their name, job title, company, contact number, and email.
-2. Provide links to the candidate's social media profiles (LinkedIn, Twitter, GitHub, and Stack Overflow).
-3. Answer the questions posed by the form, choosing from the provided options or typing in your response.
-4. Review your answers carefully before submitting the form.
+## How to fill out this form
 
-## Field-by-Field Explanation
+- **Candidate Name** — Enter the full name of the candidate being interviewed.
+- **Position Interviewing For** — Enter the job title the candidate is applying for.
+- **Interviewer Name** — Enter the name of the person conducting the interview.
+- **Interview Date** — Enter the date the interview takes place.
+- **Interview Round** — Select which round of the hiring process this interview is.
+- **Candidate Email** — Optional. The candidate's email address for follow-up.
+- **LinkedIn Profile** — Optional. A link to the candidate's LinkedIn profile.
+- **Resume or Portfolio Link** — Optional. A link to the candidate's resume, portfolio, or GitHub.
+- **Data Pipeline Experience** — Ask the candidate to describe a data pipeline they have built, then record their answer.
+- **Streaming Concepts** — Ask how the candidate has worked with streaming platforms such as Kafka or Kinesis, then record the answer.
+- **Problem-Solving Approach** — Ask the candidate to walk through designing a system that ingests real-time events, then record the answer.
+- **Data Quality Handling** — Optional. Ask how the candidate handles missing or out-of-order data.
+- **Teamwork and Communication** — Optional. Ask about a time the candidate worked with engineers or analysts on a shared project.
+- **Candidate Questions** — Optional. Note any questions the candidate asked about the role or the team.
+- **Overall Assessment Notes** — Record an overall impression and any next steps.
+- **Recommendation** — Select the hiring recommendation based on this interview.
 
-* **Candidate Name** (`candidate_name`, text, required: false): Enter the candidate's name.
-* **Job Title** (`job_title`, text, required: false): Enter the job title of the candidate.
-* **Company** (`company`, text, required: false): Enter the name of the company the candidate works for or has worked for.
-* **Contact Number** (`contact_number`, text, required: false): Enter the candidate's contact number.
-* **Email** (`email`, email, required: false): Enter the candidate's email address.
-* **LinkedIn** (`linkedin`, text, required: false): Enter the URL of the candidate's LinkedIn profile.
-* **Twitter** (`twitter`, text, required: false): Enter the URL of the candidate's Twitter profile.
-* **GitHub** (`github`, text, required: false): Enter the URL of the candidate's GitHub profile.
-* **Stack Overflow** (`stack_overflow`, text, required: false): Enter the URL of the candidate's Stack Overflow profile.
-* **Personal Website** (`personal_website`, text, required: false): Enter the URL of the candidate's personal website.
-* **LinkedIn URL** (`linkedin_url`, text, required: false): Enter the URL of the candidate's LinkedIn profile (this can be the same as the previous field).
-* **Resume** (`resume`, text, required: false): Upload or enter the URL of the candidate's resume.
-* **Question 1** (`question_1`, note, required: false): This is a free-text question for the candidate. Type in your response.
-* **Answer 1** (`answer_1`, text, required: false): Type in your response to Question 1.
-* **Question 2** (`question_2`, note, required: false): This is a free-text question for the candidate. Type in your response.
-* **Answer 2** (`answer_2`, text, required: false): Type in your response to Question 2.
-* **Question 3** (`question_3`, select_one, required: false): Choose one of the provided options for this question.
-* **Answer 3** (`answer_3`, text, required: false): Type in your response to Question 3.
-* **Question 3 Options** (`question_3`, select_one, required: false): Choose one of the provided options for this question.
-* **Question 4** (`question_4`, note, required: false): This is a free-text question for the candidate. Type in your response.
-* **Answer 4** (`answer_4`, text, required: false): Type in your response to Question 4.
-* **Question 5** (`question_5`, select_multiple, required: false): Choose multiple options from the provided list for this question.
-* **Answer 5** (`answer_5`, select_multiple, required: false): Type in your response to Question 5.
-* **Question 5 Options** (`question_5`, select_multiple, required: false): Choose multiple options from the provided list for this question.
-* **Question 6** (`question_6`, text, required: false): This is a free-text question for the candidate. Type in your response.
-* **Answer 6** (`answer_6`, text, required: false): Type in your response to Question 6.
-* **Question 6** (`question_6`, text, required: false): This is a free-text question for the candidate. Type in your response.
-* **Answer 7** (`answer_7`, text, required: false): Type in your response to Question 7.
-* **Question 7** (`question_7`, text, required: false): This is a free-text question for the candidate. Type in your response.
-* **Answer 7** (`answer_7`, text, required: false): Type in your response to Question 7.
+## Before publishing
 
-## Tips
-* Make sure to complete the form carefully and accurately.
-* Review your answers before submitting the form.
-* If you're unsure about any question or field, contact the relevant person for clarification.
+Interview notes are confidential candidate data, so before publishing this form decide who can view the responses and how long they will be kept. Ask only role-related questions — do not collect protected characteristics such as age, race, or marital status, and apply your organization's equal-opportunity hiring policies when using the answers to decide. Share the form only with interviewers involved in this role, and delete or archive responses according to your records policy.

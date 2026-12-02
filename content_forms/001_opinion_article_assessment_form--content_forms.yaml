@@ -1,80 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: opinion-article-assessment-form
+    title: Opinion Article Assessment Form
     pages:
     - id: 1
-      name: article_url
-      label: Article URL
-      hint: null
-      type: text
+      name: note
+      label: Reviewer Note
+      hint: Use this form to record your assessment of an opinion article submitted for publication.
+      type: note
       options: []
       required: false
     - id: 2
-      name: author
-      label: Author
-      hint: null
+      name: article_url
+      label: Article URL
+      hint: Paste the link to the draft or published piece, if it is available online.
       type: text
       options: []
       required: false
     - id: 3
-      name: article_title
-      label: Article Title
-      hint: null
+      name: author
+      label: Author
+      hint: The name of the writer who submitted the article.
       type: text
       options: []
       required: false
     - id: 4
+      name: article_title
+      label: Article Title
+      hint: The title exactly as submitted.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: article_date
-      label: Article Date
-      hint: null
+      label: Submission Date
+      hint: The date the article was submitted to you.
       type: date
       options: []
       required: false
-    - id: 5
+    - id: 6
       name: rating
-      label: Rating
-      hint: On a scale of 1-5
+      label: Overall Rating
+      hint: Rate the piece from 1 (weak) to 5 (excellent) on argument strength, clarity, and relevance.
       type: number
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 7
       name: recommendation
-      label: Recommendation
-      hint: null
+      label: Your Recommendation
+      hint: What should happen with this piece next?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Publish As Is
+      - Publish With Minor Edits
+      - Revise and Resubmit
+      - Reject
+      - Pass to Another Reviewer
+      required: true
     - id: 8
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: comments
+      label: Reviewer Comments
+      hint: Explain your rating and recommendation — what works, what needs work, and any factual claims to verify.
+      type: text
       options: []
       required: false
     - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Your email, in case an editor needs to discuss your assessment.
+      type: email
       options: []
       required: false
     - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: phone
+      label: Phone Number
+      hint: Optional. Only if you are open to a call about your review.
+      type: text
       options: []
       required: false

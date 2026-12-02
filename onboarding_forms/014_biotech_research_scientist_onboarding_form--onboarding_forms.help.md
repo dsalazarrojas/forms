@@ -1,6 +1,6 @@
 # Biotech Research Scientist Onboarding Form - Help Guide
 ## Purpose
-The Biotech Research Scientist Onboarding Form is a mandatory document that ensures new employees understand their role, responsibilities, and commitments to company policies and safety protocols. It helps to ensure a smooth and successful onboarding process.
+The Biotech Research Scientist Onboarding Form records the personal, access, training, and safety details a new lab scientist needs on their first day. HR and the hiring manager complete it together with the new employee so lab access, equipment, and software are provisioned before work begins. It captures contact and emergency information, required biosafety and hazard training, equipment and software needs, and the safety and policy acknowledgments that must be on file before the employee starts lab work.
 
 ## How To Complete This Form
 1. Read each section carefully and complete the form in one session.
@@ -41,3 +41,10 @@ The Biotech Research Scientist Onboarding Form is a mandatory document that ensu
 	+ **Date of Onboarding**: Please enter the date this form is being completed.
 	+ **Supervisor Name**: Please enter your supervisor's name.
 	+ **Acknowledgment**: Please select that you have received all required onboarding materials and training.
+
+## Before publishing
+- Have your Environmental Health & Safety (EHS) office confirm the listed biosafety levels (BSL-1, BSL-2, BSL-3), the biohazard training requirement, and the acknowledgment wording match your lab's actual safety program before this form goes live.
+- Review the acknowledgment statements (safety manual, chemical hygiene plan, PPE, hazard communication) with HR and legal so they reflect the current versions of your policies, not a prior edition.
+- This form records onboarding acknowledgments but does not replace formal training records or regulated compliance sign-offs; keep it alongside your EHS training database, not instead of it.
+- Employee IDs, contact details, and emergency information are sensitive personal data — confirm your privacy policy covers who may view this form's responses and how long they are retained.
+- Decide in advance who reviews responses (HR, the lab manager, or both) so lab access and equipment requests are approved and provisioned promptly rather than queued.

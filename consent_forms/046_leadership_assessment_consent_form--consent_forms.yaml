@@ -1,61 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: leadership_assessment_consent_form
+    title: Leadership Assessment Participation Consent Form
     pages:
     - id: 1
       name: participant_name
-      label: Participant Name
-      hint: null
+      label: Participant Full Name
+      hint: Your full name as it should appear on the assessment report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: organization_name
       label: Organization Name
-      hint: null
+      hint: The company, nonprofit, or team sponsoring your leadership assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_name
-      label: Contact Name
-      hint: null
+      label: Assessment Coordinator Name
+      hint: The person managing your assessment session; ask them if anything on this form is unclear.
       type: text
       options: []
       required: false
     - id: 4
       name: contact_email
-      label: Contact Email
-      hint: null
+      label: Assessment Coordinator Email
+      hint: Email address for questions about scheduling, results, or withdrawing consent.
       type: email
       options: []
       required: false
     - id: 5
       name: contact_phone
-      label: Contact Phone
-      hint: null
+      label: Assessment Coordinator Phone
+      hint: Optional phone number for urgent questions on assessment day.
       type: text
       options: []
       required: false
     - id: 6
       name: participant_title
-      label: Participant Title
-      hint: null
+      label: Current Job Title
+      hint: Your official title, for example Operations Manager or Team Lead.
       type: text
       options: []
       required: false
     - id: 7
       name: participant_role
-      label: Participant Role
-      hint: null
+      label: Role and Responsibilities
+      hint: A short description of what you do day to day, so the assessment can be interpreted in context.
       type: text
       options: []
       required: false
     - id: 8
       name: participant_agreement
-      label: Participant Agreement
-      hint: null
+      label: What You Are Agreeing To
+      hint: By consenting, you agree to take part in the leadership assessment, understand that your individual results will be shared only with you and the coordinator (or summarized for the sponsoring organization), and know that participation is voluntary and you may withdraw at any time before results are finalized.
       type: note
       options: []
       required: false
+    - id: 9
+      name: consent_confirmation
+      label: Consent Confirmation
+      hint: Select I Consent only after reading the agreement above. You can withdraw later by contacting the coordinator.
+      type: select_one
+      options:
+      - I Consent
+      - I Do Not Consent
+      required: true
+    - id: 10
+      name: consent_date
+      label: Date of Consent
+      hint: Today's date, recording when you gave consent.
+      type: date
+      options: []
+      required: true

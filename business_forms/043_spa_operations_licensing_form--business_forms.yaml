@@ -1,138 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: spa_operations_licensing_form
+    title: Spa Operations Licensing Form
     pages:
     - id: 1
       name: owner_info
       label: Owner Information
-      hint: null
+      hint: Enter the owner's full name and contact details, or use the specific fields below.
       type: text
       options: []
       required: false
     - id: 2
       name: business_info
       label: Business Information
-      hint: null
+      hint: Enter the business name, address, and contact details, or use the specific fields below.
       type: text
       options: []
       required: false
     - id: 3
       name: location_info
       label: Location Information
-      hint: null
+      hint: Describe where the spa operates, including street, city, state, and ZIP code.
       type: text
       options: []
       required: false
     - id: 4
       name: license_info
       label: License Information
-      hint: null
+      hint: Enter the license type and number, or use the specific fields below.
       type: text
       options: []
       required: false
     - id: 5
       name: license_type
       label: License Type
-      hint: Select a License Type
+      hint: Select the type of license the business holds or is applying for.
       type: select_one
       options:
       - General Business License
       - Special Business License
       - Other
-      required: false
+      required: true
     - id: 6
       name: license_number
       label: License Number
-      hint: Enter a valid License Number
-      type: number
+      hint: Enter the license number exactly as it appears on the license document.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: license_date
-      label: License Date
-      hint: null
+      label: License Issue Date
+      hint: Enter the date the license was issued.
       type: date
       options: []
       required: false
     - id: 8
       name: business_hours
       label: Business Hours
-      hint: Enter a 24-hour clock format
+      hint: Select the hours the spa is open for service. Choose all that apply.
       type: select_multiple
       options:
-      - 06:00
-      - 07:00
-      - 08:00
-      - 09:00
-      - '600'
-      - '660'
-      - '720'
-      - '780'
-      - '840'
-      - '900'
-      - '960'
-      - '1020'
-      - '1080'
-      - '1140'
-      - '1200'
-      - '1260'
-      - '1320'
-      - '1380'
+      - '06:00'
+      - '07:00'
+      - '08:00'
+      - '09:00'
+      - '10:00'
+      - '11:00'
+      - '12:00'
+      - '13:00'
+      - '14:00'
+      - '15:00'
+      - '16:00'
+      - '17:00'
+      - '18:00'
+      - '19:00'
+      - '20:00'
+      - '21:00'
+      - '22:00'
+      - '23:00'
       required: false
     - id: 9
       name: owner_phone
       label: Owner Phone
-      hint: null
+      hint: Enter the owner's primary phone number, including area code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: business_phone
       label: Business Phone
-      hint: null
+      hint: Enter the spa's main phone number, including area code.
       type: text
       options: []
       required: false
     - id: 11
       name: owner_email
       label: Owner Email
-      hint: Enter a valid email address
+      hint: Enter the owner's email address for licensing correspondence.
       type: email
       options: []
-      required: false
+      required: true
     - id: 12
       name: business_email
       label: Business Email
-      hint: Enter a valid email address
+      hint: Enter the spa's general email address.
       type: email
       options: []
       required: false
     - id: 13
       name: business_address
       label: Business Address
-      hint: Enter a full address, including street, city, state, and zip.
+      hint: Enter the full street address of the spa, including city, state, and ZIP code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: business_location
       label: Business Location
-      hint: null
+      hint: Describe the location of the spa, such as a shopping center or standalone building.
       type: text
       options: []
       required: false
     - id: 15
       name: business_location_description
-      label: Business Location Description
-      hint: null
+      label: Location Description
+      hint: Add details about the premises, such as square footage or number of treatment rooms.
       type: text
       options: []
       required: false
     - id: 16
       name: business_services
       label: Services Offered
-      hint: Select all applicable services
+      hint: Select the services the business offers. Choose all that apply.
       type: select_multiple
       options:
       - Massage Therapy
@@ -143,14 +143,14 @@ inputSchema:
     - id: 17
       name: business_name
       label: Business Name
-      hint: Enter your Business Name
+      hint: Enter the legal name of the spa as registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
       name: business_type
       label: Business Type
-      hint: Select a Business Type
+      hint: Select whether the business is service-based, product-based, or mixed.
       type: select_one
       options:
       - Service-Based
@@ -160,14 +160,14 @@ inputSchema:
     - id: 19
       name: business_description
       label: Business Description
-      hint: null
+      hint: Briefly describe what the spa does and its target customers.
       type: text
       options: []
       required: false
     - id: 20
       name: spa_services
       label: Spa Services
-      hint: Select all applicable spa services
+      hint: Select the specific spa services offered. Choose all that apply.
       type: select_multiple
       options:
       - Massage
@@ -178,35 +178,35 @@ inputSchema:
     - id: 21
       name: owner_name
       label: Owner Name
-      hint: Enter your Name
+      hint: Enter the full legal name of the business owner.
       type: text
       options: []
-      required: false
+      required: true
     - id: 22
       name: owner_address
       label: Owner Address
-      hint: Enter a full address, including street, city, state, and zip.
+      hint: Enter the owner's full address, including street, city, state, and ZIP code.
       type: text
       options: []
       required: false
     - id: 23
-      name: owner_phone
-      label: Owner Phone
-      hint: null
+      name: owner_phone_alt
+      label: Owner Phone (Alternate)
+      hint: Enter a second phone number where the owner can be reached.
       type: text
       options: []
       required: false
     - id: 24
-      name: owner_email
-      label: Owner Email
-      hint: Enter a valid email address
+      name: owner_email_alt
+      label: Owner Email (Alternate)
+      hint: Enter an alternate email address for the owner.
       type: email
       options: []
       required: false
     - id: 25
       name: signature
       label: Digital Signature
-      hint: null
+      hint: Sign to confirm the information on this form is accurate and complete.
       type: note
       options: []
-      required: false
+      required: true

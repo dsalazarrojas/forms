@@ -1,54 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: street_law_legal_diversity_pipeline_program_student_reflection_form
+    title: Street Law Legal Diversity Pipeline Program Student Reflection
     pages:
     - id: 1
-      name: student_reflection
-      label: Student Reflection
-      hint: null
+      name: student_name
+      label: Your Name
+      hint: Optional. Leave blank to submit anonymously.
       type: text
       options: []
       required: false
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Optional. Only needed if you want a reply or want to stay involved.
       type: email
       options: []
       required: false
+    - id: 3
+      name: cohort_or_session
+      label: Cohort or Session
+      hint: Which program cohort or session you took part in.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_rating
+      label: Overall Experience Rating
+      hint: Your bottom-line assessment of the program.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 5
-      name: street_law_reflection
-      label: street_law_reflection
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: most_valuable_activities
+      label: Most Valuable Activities
+      hint: Select all that applied to you. This decides what stays in next year's schedule.
+      type: select_multiple
+      options:
+      - Mock trials or simulations
+      - Guest legal professionals
+      - Mentoring relationships
+      - Legal content workshops
+      - College and career guidance
+      - Peer discussions
+      required: true
     - id: 6
-      name: diversity_pipeline_program
-      label: diversity_pipeline_program
-      hint: null
-      type: text
-      options: []
+      name: skills_gained
+      label: Skills You Feel You Gained
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Understanding legal concepts
+      - Public speaking
+      - Critical thinking
+      - Writing
+      - Networking with professionals
+      - Confidence pursuing a legal career
       required: false
     - id: 7
-      name: why_is_this_important
-      label: why_is_this_important
-      hint: null
+      name: what_worked_well
+      label: What Worked Well
+      hint: Describe specific moments, people, or sessions that made a difference for you.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: what_could_improve
+      label: What Could Be Better
+      hint: Concrete suggestions help more than general criticism.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: career_interest_impact
+      label: Effect on Your Career Interest
+      hint: Did the program change how you see legal careers?
+      type: select_one
+      options:
+      - Strongly increased my interest
+      - Somewhat increased my interest
+      - No change
+      - Decreased my interest
+      required: true
+    - id: 10
+      name: would_recommend
+      label: Would You Recommend It?
+      hint: Would you tell other students to apply?
+      type: select_one
+      options:
+      - "Yes"
+      - Maybe
+      - "No"
+      required: false
+    - id: 11
+      name: staying_involved
+      label: Staying Involved
+      hint: Optional. How we can include you after the program ends.
+      type: select_one
+      options:
+      - Yes, mentorship opportunities
+      - Yes, alumni events and updates
+      - Not right now
+      required: false
+    - id: 12
+      name: quote_permission
+      label: Permission to Quote You
+      hint: Controls whether your words appear in program reports.
+      type: select_one
+      options:
+      - Yes, with my name attached
+      - Yes, but keep me anonymous
+      - No, do not quote me
+      required: true
+    - id: 13
+      name: additional_comments
+      label: Anything Else
+      hint: Optional. Anything about your experience the questions did not cover.
       type: text
       options: []
       required: false

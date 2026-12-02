@@ -1,57 +1,37 @@
 # Runway And Taxiways Inspection Survey - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information about inspections of runways and taxiways. This includes collecting data on the airport name, runways, and taxiways inspected, as well as any issues identified during the inspection. The form is used to ensure that all aspects of the airport's infrastructure are well-maintained and safe for aircraft operations.
+This form is used by airport operations and maintenance staff to record runway and taxiway inspections. It captures which surfaces were inspected, their overall condition, and any issues found with their location, type, severity, and required action. The results support the airport's maintenance and safety records for aircraft operations.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the **Airport Name**, which should be the name of the airport that was inspected.
-2. Select the **Runways** that were inspected, from the dropdown menu. This could include Runway A, B, or C.
-3. Select the **Taxiways** that were inspected, from the dropdown menu. This could include Taxiway A, B, or C.
-4. Enter any **Issue Comments** about the inspection, if applicable.
-5. Upload **Photos** of any issues or defects observed during the inspection, if applicable.
-6. Enter the **Date** and **Time** of the inspection, if applicable.
-7. Select the **AM/PM** for the time of the inspection.
-8. Indicate whether the inspection was **Completed** or not.
-9. Enter any **Comments** about the inspection.
-10. Select the **Assigned To** person or team that completed the inspection.
-11. Enter the **Completed By** person or team that completed the inspection.
-12. Select the **Issue Priority** level, from High, Medium, or Low.
-13. Select the **Issue Status**, from Active, Closed, or Resolved.
-14. Choose the **Category** of the issue, from Runway, Taxiway, or Other.
-15. Choose the **Location** of the issue, from Runway, Taxiway, or Other.
-16. Select the **Type** of issue, from Crack, Debris, or Other.
-17. Select the **Severity** of the issue, from Not Observed, Observed, or Critical.
-18. Enter a brief **Description** of the issue.
-19. Upload a **Photo** of the issue, if applicable.
-20. Enter any additional **Comments** about the issue.
-21. Enter any **Status Comments** about the issue.
-22. Enter any **Remark** about the issue.
-23. Enter the **Issue Date**, which should be the date the issue was discovered.
+1. Enter the airport name or code and the inspector's name.
+2. Select the date (and time, if recorded) the inspection was performed.
+3. Select all runways and taxiways that were inspected.
+4. Choose the overall condition of the runways and taxiways.
+5. If an issue was found, select its location and type, rate its severity, and describe it in detail.
+6. Add the photo file name or path if one was taken, and note the action required and the issue's current status.
+7. Add any comments and submit.
 
 ## Field-by-Field Explanation
 
-* **Airport Name**: Enter the name of the airport that was inspected.
-* **Runways**: Select the runways that were inspected during the survey.
-* **Taxiways**: Select the taxiways that were inspected during the survey.
-* **Issue Comments**: Enter any additional comments about the issues or defects observed during the inspection.
-* **Photos**: Upload photos of any issues or defects observed during the inspection.
-* **Date**: Enter the date of the inspection, in the format of DD/MM/YYYY.
-* **Time**: Enter the time of the inspection, in the 24-hour format.
-* **AM/PM**: Select the AM/PM for the time of the inspection.
-* **Inspection Completed**: Indicate whether the inspection was completed or not.
-* **Comments**: Enter any additional comments about the inspection.
-* **Assigned To**: Enter the person or team that completed the inspection.
-* **Completed By**: Enter the person or team that completed the inspection.
-* **Issue Priority**: Select the priority level of the issue, from High, Medium, or Low.
-* **Issue Status**: Select the status of the issue, from Active, Closed, or Resolved.
-* **Category**: Choose the category of the issue, from Runway, Taxiway, or Other.
-* **Location**: Choose the location of the issue, from Runway, Taxiway, or Other.
-* **Type**: Select the type of issue, from Crack, Debris, or Other.
-* **Severity**: Select the severity of the issue, from Not Observed, Observed, or Critical.
-* **Description**: Enter a brief description of the issue.
-* **Photo**: Upload a photo of the issue, if applicable.
-* **Comments**: Enter any additional comments about the issue.
-* **Status Comments**: Enter any additional comments about the issue status.
-* **Remark**: Enter any additional remarks about the issue.
-* **Issue Date**: Enter the date the issue was discovered, in the format of DD/MM/YYYY.
+* **Runway And Taxiways Inspection Survey** (`inspection_intro`, note, optional): Instructions shown at the top of the form.
+* **Airport Name** (`airport_name`, text, required): The name or code of the airport inspected.
+* **Inspector Name** (`inspector_name`, text, required): The person who performed the inspection.
+* **Inspection Date** (`inspection_date`, date, required): The date the inspection was performed.
+* **Inspection Time** (`inspection_time`, time, optional): The time of the inspection.
+* **Runways Inspected** (`runways_inspected`, select_multiple, required): All runways checked during the inspection.
+* **Taxiways Inspected** (`taxiways_inspected`, select_multiple, required): All taxiways checked during the inspection.
+* **Runway Condition** (`runway_condition`, select_one, required): Overall runway surface condition — Good, Minor Defects, Major Defects, or Not Inspected.
+* **Taxiway Condition** (`taxiway_condition`, select_one, required): Overall taxiway surface condition — Good, Minor Defects, Major Defects, or Not Inspected.
+* **Issue Location** (`issue_location`, select_one, optional): Where the issue was found — Runway, Taxiway, or Not Applicable if no issues were found.
+* **Issue Type** (`issue_type`, select_one, optional): The kind of issue — Crack, Debris, FOD, Lighting, Signage, Pavement, or Other.
+* **Issue Severity** (`issue_severity`, select_one, optional): Severity from Low to Critical.
+* **Issue Description** (`issue_description`, text, optional): A detailed description of the issue and its exact location.
+* **Issue Photo** (`issue_photo`, text, optional): The file name or path of a photo documenting the issue.
+* **Action Required** (`action_required`, text, optional): The action needed to address the issue and the timeline.
+* **Issue Status** (`issue_status`, select_one, optional): Current status — Open, In Progress, or Resolved.
+* **Comments** (`comments`, text, optional): Additional notes about the inspection or issues.
+
+## Before Publishing
+This form records inspection data and does not replace official aviation safety reporting. Issues that could affect aircraft safety must still be reported through your airport's and aviation authority's required channels, regardless of what this form captures. Confirm that the runway and taxiway identifiers match the ones actually used at your airport before publishing, and adapt the lists if your airport has more than three of either. This form should not be presented as a substitute for regulatory inspection requirements or compliance certification. Store inspection records securely and keep them for the retention period required by your operating authority.

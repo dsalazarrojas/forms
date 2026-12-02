@@ -1,47 +1,41 @@
-# Fire Alarm Inspection Checklist Form - Help Guide
+# Fire Alarm Inspection Checklist Form — Help Guide
+
 ## Purpose
-This form is used to inspect fire alarms and gather crucial information about their components, performance, and other relevant details.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+Create a traceable fire-alarm inspection record for system identity, power, initiating devices, notification, monitoring, records, deficiencies, and disposition.
 
-1. Review each section carefully and provide clear and concise answers.
-2. Answer all required fields, indicated by a red asterisk (*).
-3. If a field is not applicable or not known, please enter "Not Applicable" or "Not Known".
-4. Use the "Back", "Save", and "Submit" buttons to navigate and submit your responses.
+## What it collects
 
-## Field-by-Field Explanation
-### page_1 (Fire Alarm Inspection)
-* **Fire Alarm Inspection** (`id: 1`, `type: text`, `required: false`): This is the first page of the form. Write a brief description of the inspection and its purpose.
-* **General Information** (`section_2`, `type: text`, `required: false`): Provide a general overview of the fire alarm system, including its location and the area it serves.
-* **Fire Alarm System Information** (`section_3`, `type: text`, `required: false`): Describe the type of fire alarm system installed, including its type and model.
-* **Fire Alarm Components** (`section_4`, `type: text`, `required: false`): List and describe all fire alarm components, including detectors, pull stations, and panels.
-* **Panel 1** (`panel_1`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 2** (`panel_2`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Fire Alarm System Performance** (`section_5`, `type: text`, `required: false`): Evaluate the overall performance of the fire alarm system.
-* **Panel 3** (`panel_3`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 4** (`panel_4`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 5** (`panel_5`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 6** (`panel_6`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 7** (`panel_7`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 8** (`panel_8`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 9** (`panel_9`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 10** (`panel_10`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 11** (`panel_11`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 12** (`panel_12`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 13** (`panel_13`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 14** (`panel_14`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 15** (`panel_15`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 16** (`panel_16`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 17** (`panel_17`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 18** (`panel_18`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 19** (`panel_19`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Panel 20** (`panel_20`, `type: text`, `required: false`): Record the results of the inspection for this panel.
-* **Submit** (`submit`, `type: text`, `required: false`): This is the final button to submit your responses.
-* **Back** (`back`, `type: text`, `required: false`): This button will return you to the previous page.
-* **Cancel** (`cancel`, `type: text`, `required: false`): This button will cancel your responses and reset the form.
+The template contains 17 focused fields. Required questions cover the facts needed to act on a submission; optional questions provide context without blocking someone who does not have every detail yet. Labels, hints, and choice lists are written for the respondent rather than as internal placeholders.
 
-## Tips
-* If you are unsure about any field, ask for help or consult the relevant documentation.
-* Make sure to review your responses carefully before submitting.
-* Use clear and concise language to provide accurate answers.
+## When to use it
+
+Use only by qualified personnel as part of the inspection procedure required for the installed system and jurisdiction.
+
+## Field guide
+
+- **Inspector name** (`inspector_name`): Enter the qualified person who performed the inspection. Type: `text`; required.
+- **Inspection date** (`inspection_date`): Choose the date testing was performed. Type: `date`; required.
+- **Site name** (`site_name`): Enter the building, customer, or facility name. Type: `text`; required.
+- **Site address** (`site_address`): Enter the complete location of the inspected system. Type: `text`; required.
+- **System or panel ID** (`system_id`): Enter the panel designation, account number, or equipment reference. Type: `text`; required.
+- **Control panel status** (`panel_status`): Check normal state, indicators, display, trouble history, and enclosure. Type: `select_one`; required. Choices: Pass, Deficiency, Not tested.
+- **Primary power** (`primary_power`): Verify supply, disconnect labeling, and fault indication. Type: `select_one`; required. Choices: Pass, Deficiency, Not tested.
+- **Secondary power and batteries** (`battery_power`): Check condition, date, connections, charger, and required test result. Type: `select_one`; required. Choices: Pass, Deficiency, Not tested.
+- **Automatic initiating devices** (`initiating_devices`): Record the approved sample or test reference for smoke, heat, duct, or other devices. Type: `select_one`; required. Choices: Pass, Deficiency, Not applicable.
+- **Manual stations** (`manual_stations`): Test accessibility, operation, reset, labeling, and resulting signal. Type: `select_one`; required. Choices: Pass, Deficiency, Not applicable.
+- **Notification appliances** (`notification_appliances`): Check audible, visual, voice, synchronization, and circuit supervision as applicable. Type: `select_one`; required. Choices: Pass, Deficiency, Not applicable.
+- **Supervising station signal** (`monitoring_signal`): Confirm alarm, supervisory, and trouble transmissions where monitored. Type: `select_one`; required. Choices: Pass, Deficiency, Not applicable.
+- **Records and labels** (`records_updated`): Check inspection tags, device records, zone maps, and documentation updates. Type: `select_one`; required. Choices: Complete, Update needed, Not applicable.
+- **Deficiencies** (`deficiencies`): List each failed item with device or location identifiers and priority. Type: `text`; optional.
+- **Immediate corrective action** (`corrective_action`): Record repairs, impairment procedure, notifications, and work-order references. Type: `text`; optional.
+- **Inspection result** (`overall_result`): Choose the documented system disposition. Type: `select_one`; required. Choices: Pass, Pass with deficiencies, Fail or impaired.
+- **Follow-up due date** (`followup_date`): Set a date for unresolved deficiencies when applicable. Type: `date`; optional.
+
+## Before publishing
+
+- Align device sampling, test methods, and pass criteria with applicable codes and contracts.
+- A failed life-safety condition requires immediate escalation outside this form.
+- Retain inspection records, signatures, and corrective evidence for the required period.
+
+Test the complete submission path, confirmation message, notification destination, export, and any payment redirect with non-production data before sharing the public URL.

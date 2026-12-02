@@ -1,33 +1,30 @@
-# online-doctor-appointment-form - Help Guide
+# Online Doctor Appointment Request - Help Guide
+
 ## Purpose
-The Online Doctor Appointment Form is designed for patients to schedule appointments with healthcare providers at a practice. It is used to collect necessary information for assigning an available doctor to the patient based on their preference for a specific date and time.
+This form lets patients request a doctor appointment online, whether in person, by video, or by phone. It is used by patients, front-desk staff, and clinicians to gather contact information, preferred date and time, visit type, and the reason for the visit so the clinic can confirm scheduling.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill in your First Name, Last Name, and Email address in the respective fields. These are required fields and must be completed before proceeding.
-2. Select a date for your appointment. Please note that the date should be in the format of YYYY-MM-DD.
-3. Select a time for your appointment. Please note that the time should be in 24-hour format (e.g., 14:00 for 2:00 PM).
-4. Enter the name of your preferred practice.
-5. Specify the purpose of your appointment.
-6. Select whether you have been assigned a practice or doctor.
-7. If you have been assigned a practice, select whether you have access to the assigned practice's available doctors.
-8. Select your preferred doctor from the list of available doctors.
-9. If you have selected a doctor, confirm the date and time of your appointment.
+1. Enter your first and last name, email, and optional phone number.
+2. Select your preferred date and time for the appointment.
+3. Choose an in-person, video, or phone visit type.
+4. Briefly describe the reason for your visit so staff can triage.
+5. Add a preferred clinician and insurance information if applicable, then submit and await confirmation.
 
 ## Field-by-Field Explanation
+* **First Name** (`first_name`, text, required): Legal first name.
+* **Last Name** (`last_name`, text, required): Legal last name.
+* **Email Address** (`email`, email, required): For confirmation and reminders.
+* **Phone Number** (`phone`, text, optional): Day-of contact number.
+* **Preferred Appointment Date** (`preferred_date`, date, required): Your first-choice date.
+* **Preferred Appointment Time** (`preferred_time`, time, required): First-choice time; include morning or afternoon preference in comments if the exact slot is taken.
+* **Visit Type** (`visit_type`, select_one, required): How you want to be seen.
+* **Reason for Visit** (`reason_for_visit`, text, required): Short description of symptoms or purpose.
+* **Preferred Doctor or Clinician** (`preferred_doctor`, text, optional): Name or No Preference.
+* **Insurance Information** (`insurance_info`, text, optional): Plan name or self-pay.
 
-* **First Name** (First Name, text, required): Enter your first name.
-* **Last Name** (Last Name, text, required): Enter your last name.
-* **Email** (Email, email, required): Enter your email address to be contacted for your appointment.
-* **Date** (Date, date, required): Select the date for your appointment in YYYY-MM-DD format.
-* **Time** (Time, time, required): Select the time for your appointment in 24-hour format.
-* **Practice Name** (Practice Name, text, optional): Enter the name of your preferred practice (if you have been assigned a practice).
-* **Purpose of Appointment** (Purpose of Appointment, text, required): Specify the reason for your appointment.
-* **Assigned Practice** (Assigned Practice, select_one, required): Select whether you have been assigned a practice or not.
-* **Assigned Doctor** (Assigned Doctor, select_one, required): Select whether you have been assigned a doctor or not.
-* **Available Doctors** (Available Doctors, select_multiple, optional): Select whether you have access to the assigned practice's available doctors.
-* **Select Doctor** (Select Doctor, select_one, optional): Select your preferred doctor from the list of available doctors.
-* **Selected Date** (Selected Date, date, optional): Confirm the date of your appointment.
-* **Selected Time** (Selected Time, time, optional): Confirm the time of your appointment.
+## Before publishing
+This form requests an appointment and does not guarantee a slot, diagnosis, or medical advice — staff must confirm availability and triage urgency per clinic protocol. Ensure HIPAA or applicable privacy handling, define who receives submissions, and do not use the form for emergencies; direct patients to urgent care or emergency services where needed. Verify date and time handling matches your time zone.
+
+## Tips
+* Include relevant history or medications in the reason field to speed triage.
+* If your need is urgent, call the clinic directly instead of relying on the form queue.

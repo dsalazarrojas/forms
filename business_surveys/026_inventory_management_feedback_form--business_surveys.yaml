@@ -1,114 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: inventory_management_feedback_form
+    title: Inventory Management Feedback Survey
     pages:
     - id: 1
+      name: respondent_role
+      label: Your Role
+      hint: The role that best matches your day-to-day involvement with stock.
+      type: select_one
+      options:
+      - Warehouse or Stockroom Staff
+      - Purchasing or Procurement
+      - Sales or Customer-Facing Team
+      - Store or Operations Manager
+      - Other
+      required: true
+    - id: 2
       name: inventory_management_systems
-      label: inventory_management_systems
-      hint: null
+      label: Systems You Work In
+      hint: Inventory tools, ERPs, or spreadsheets you use to track stock.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: rating
-      label: rating
-      hint: null
+      required: true
+    - id: 3
+      name: stock_accuracy_rating
+      label: Stock Record Accuracy (1-5)
+      hint: How closely system records match physical stock, where 1 is rarely accurate and 5 is always accurate.
       type: number
       options: []
-      required: false
-    - id: 3
-      name: customer_service
-      label: customer_service
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 4
       name: overall_experience
-      label: overall_experience
-      hint: null
+      label: Overall Process Experience (1-5)
+      hint: Your end-to-end experience of the inventory process, where 1 is frustrating and 5 is seamless.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      name: replenishment_timeliness
+      label: Replenishment Timeliness
+      hint: Whether restocking typically arrives before items run out.
+      type: select_one
+      options:
+      - Always On Time
+      - Usually On Time
+      - Often Late
+      - Constantly Late
       required: false
     - id: 6
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      name: biggest_challenges
+      label: Biggest Challenges
+      hint: Select every problem you hit regularly in your work with inventory.
+      type: select_multiple
+      options:
+      - Stockouts of Popular Items
+      - Overstock and Dead Stock
+      - Data Entry Errors
+      - Unclear Ownership of Counts
+      - Slow Supplier Lead Times
+      - Poor System Integration
       required: false
     - id: 7
-      name: phone_number
-      label: phone_number
-      hint: null
+      name: business_process_improvement
+      label: Process Improvement Ideas
+      hint: Concrete changes that would fix the problems you selected above.
       type: text
       options: []
       required: false
     - id: 8
-      name: suggestions
-      label: suggestions
-      hint: null
+      name: support_experience
+      label: Support From the Inventory Team
+      hint: How responsive the team was when you escalated a stock issue.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - No Support Needed
+      required: false
+    - id: 9
+      name: comments
+      label: Comments
+      hint: Anything else about the inventory process worth telling leadership.
       type: text
       options: []
       required: false
-    - id: 9
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: select_one
-      options:
-      - submitted by admin
-      - submitted by user
-      required: false
     - id: 10
-      name: submitted_on
-      label: submitted_on
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: Optional, only if you are open to discussing your feedback further.
+      type: email
       options: []
       required: false
     - id: 11
-      name: submitted_at
-      label: submitted_at
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: form_category
-      label: form_category
-      hint: null
-      type: select_multiple
-      options:
-      - business surveys
-      - feedback forms
-      required: false
-    - id: 13
-      name: business_process_improvement
-      label: business_process_improvement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: customer_service_improvement
-      label: customer_service_improvement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: form_description
-      label: form_description
-      hint: null
-      type: text
+      name: submission_date
+      label: Submission Date
+      hint: When you completed this survey; useful for comparing survey rounds.
+      type: date
       options: []
       required: false

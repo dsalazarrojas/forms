@@ -1,65 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: easter_treats_order_form
+    title: Easter Treats Order Form
     pages:
     - id: 1
-      name: easter_treats_order_form
-      label: easter_treats_order_form
-      hint: null
+      name: customer_name
+      label: Your Name
+      hint: Full name for the order and pickup.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: customer_email
+      label: Email Address
+      hint: We will send your order confirmation here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Phone Number
+      hint: In case we need to reach you about your order.
       type: text
       options: []
       required: false
-    - id: 2
-      name: easter_treats_order_form_page_2
-      label: easter_treats_order_form_page_2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: easter_treats_order_form_field_3
-      label: easter_treats_order_form_field_3
-      hint: null
+    - id: 4
+      name: treat_selection
+      label: Easter Treats You Would Like to Order
+      hint: Select all treats you want to include.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: easter_treats_order_form_field_4
-      label: easter_treats_order_form_field_4
-      hint: null
+      - Chocolate Easter Eggs
+      - Hot Cross Buns
+      - Easter Sugar Cookies
+      - Bunny Cupcakes
+      - Candy Gift Baskets
+      - Other (describe below)
+      required: true
+    - id: 5
+      name: quantity
+      label: Quantity
+      hint: Total number of items or packs, e.g., 2 dozen cookies.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: pickup_delivery
+      label: Pickup or Delivery
+      hint: Choose how you would like to receive your order.
+      type: select_one
+      options:
+      - Store Pickup
+      - Local Delivery
+      required: true
+    - id: 7
+      name: pickup_date
+      label: Preferred Pickup or Delivery Date
+      hint: Choose a date before Easter Sunday; we will confirm availability.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: easter_treats_order_form_field_5
-      label: easter_treats_order_form_field_5
-      hint: null
+      required: true
+    - id: 8
+      name: pickup_time
+      label: Preferred Time
+      hint: Approximate time window for pickup or delivery.
       type: time
       options: []
       required: false
-    - id: 6
-      name: easter_treats_order_form_field_6
-      label: easter_treats_order_form_field_6
-      hint: null
-      type: note
+    - id: 9
+      name: dietary_notes
+      label: Dietary Restrictions or Allergies
+      hint: Let us know about allergies such as nuts, gluten, or dairy.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: easter_treats_order_form_field_7
-      label: easter_treats_order_form_field_7
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: easter_treats_order_form_field_8
-      label: easter_treats_order_form_field_8
-      hint: null
+    - id: 10
+      name: special_instructions
+      label: Special Instructions
+      hint: Gift messages, packaging requests, or anything else we should know.
       type: text
       options: []
       required: false

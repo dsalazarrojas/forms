@@ -1,112 +1,115 @@
 inputSchema:
   type: object
   properties:
-    title: electronic_signature_authorization_form
+    title: Electronic Signature Authorization and Consent
     pages:
     - id: 1
       name: form_title
-      label: Electronic Signature Authorization Form
-      hint: null
+      label: Document or Agreement Title
+      hint: Name of the document you are agreeing to sign electronically
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
-      label: Category
-      hint: null
+      label: Document Category
+      hint: Choose the type of record this consent applies to
       type: select_one
       options:
-      - Authorization Forms
-      - Other
-      - Forms
+      - Employment or HR Form
+      - Client Service Agreement
+      - Consent or Authorization Form
+      - Other Business Record
       required: false
     - id: 3
       name: description
-      label: Description
-      hint: null
+      label: Purpose of This Consent
+      hint: Briefly state why you are authorizing an electronic signature
       type: text
       options: []
       required: false
     - id: 4
       name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_multiple
+      label: Your Role
+      hint: Select whether you are signing as the individual, parent or representative
+      type: select_one
       options:
-      - chatjimmy
-      - user1
-      - user2
-      required: false
+      - Individual Signing for Self
+      - Parent or Legal Guardian
+      - Authorized Representative
+      required: true
     - id: 5
       name: form_file
-      label: Form File
-      hint: null
+      label: Document Reference Number
+      hint: Identifier from the document header if available, or leave blank
       type: text
       options: []
       required: false
     - id: 6
       name: submitted_at
-      label: Submitted At
-      hint: null
+      label: Consent Date
+      hint: Date you are granting this authorization
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: submitted_by
-      label: Submitted By
-      hint: null
+      label: Consent Time
+      hint: Time you reviewed and approved the electronic signature terms
       type: time
       options: []
       required: false
     - id: 8
       name: signature_type
-      label: Signature Type
-      hint: null
+      label: Signature Method You Accept
+      hint: How you agree to sign this document
       type: select_one
       options:
-      - Electronic Signature
-      - Paper Signature
-      - Both
-      required: false
+      - Electronic Signature Only
+      - Paper Signature Only
+      - Electronic or Paper at My Choice
+      required: true
     - id: 9
       name: signature_file
-      label: Signature File
-      hint: null
+      label: Typed Legal Signature
+      hint: Type your full legal name exactly as you would sign it
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: note
-      label: Note
-      hint: null
+      label: Electronic Signature Disclosure
+      hint: Please read — by typing your name you agree to the statement above
       type: note
       options: []
       required: false
     - id: 11
       name: email
-      label: Email
-      hint: null
+      label: Email Address for Confirmation
+      hint: A copy of the signed consent will be sent here
       type: email
       options: []
-      required: false
+      required: true
     - id: 12
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional number to reach you if signature verification is needed
       type: text
       options: []
       required: false
     - id: 13
       name: required_pages
-      label: Required Pages
-      hint: null
-      type: number
-      options: []
-      required: false
+      label: Acknowledgment
+      hint: Select Yes to confirm you intend your typed name to act as your signature
+      type: select_one
+      options:
+      - 'Yes, I intend my electronic signature to be legally binding'
+      - 'No, I will provide a handwritten signature instead'
+      required: true
     - id: 14
       name: submit_button
-      label: Submit
-      hint: null
+      label: Additional Notes
+      hint: Optional context about the signing, such as device or location
       type: text
       options: []
       required: false

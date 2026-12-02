@@ -1,201 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: exam_date_voting_form
+    title: Exam Date Voting Form
     pages:
     - id: 1
-      name: exam_form_info
-      label: exam_form_info
-      hint: null
-      type: note
+      name: full_name
+      label: Full Name
+      hint: Enter your name so the exam coordinator can record your vote.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: exam_date
-      label: select_examination_date
-      hint: null
-      type: date
+      name: email_address
+      label: Email Address
+      hint: Enter your email in case the coordinator needs to confirm your choice.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: exam_time
-      label: select_examination_time
-      hint: null
-      type: time
+      name: course_name
+      label: Course Or Subject
+      hint: Enter the course this exam is for, so your vote is counted against the right exam.
+      type: text
       options: []
       required: false
     - id: 4
-      name: exam_location
-      label: select_examination_location
-      hint: null
+      name: preferred_date
+      label: Preferred Exam Date
+      hint: Choose the date that works best for you from the available exam dates.
+      type: select_one
+      options:
+      - Monday, June 15
+      - Wednesday, June 17
+      - Friday, June 19
+      - Tuesday, June 23
+      - Thursday, June 25
+      required: true
+    - id: 5
+      name: alternate_date
+      label: Alternate Exam Date
+      hint: Optional. Choose a second date that also works, in case the top choice is not selected.
+      type: select_one
+      options:
+      - Monday, June 15
+      - Wednesday, June 17
+      - Friday, June 19
+      - Tuesday, June 23
+      - Thursday, June 25
+      - No Preference
+      required: false
+    - id: 6
+      name: preferred_time
+      label: Preferred Exam Time
+      hint: Choose the time of day that works best for you.
       type: select_one
       options:
       - 8:00 am
       - 10:00 am
       - 1:00 pm
       - 3:00 pm
-      required: false
-    - id: 5
-      name: exam_duration
-      label: select_examination_duration
-      hint: null
-      type: select_one
-      options:
-      - 1 hour
-      - 2 hours
-      - 3 hours
-      - 4 hours
-      required: false
-    - id: 6
-      name: exam_note
-      label: note
-      hint: null
-      type: note
-      options: []
+      - No Preference
       required: false
     - id: 7
-      name: exam_form_submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
+      name: exam_location
+      label: Preferred Exam Location
+      hint: Choose where you would prefer to take the exam, if the choice is available.
+      type: select_one
+      options:
+      - Main Lecture Hall
+      - Building B Room 204
+      - Library Study Room
+      - Online
+      - No Preference
       required: false
     - id: 8
-      name: submit_date
-      label: select_submitted_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: submit_time
-      label: select_submitted_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: exam_status
-      label: select_exam_status
-      hint: null
-      type: select_one
-      options:
-      - Not Started
-      - In Progress
-      - Completed
-      required: false
-    - id: 11
-      name: exam_start_date
-      label: select_exam_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: submitter
-      label: select_submitter
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: submitter_email
-      label: select_submitter_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: submitter_phone
-      label: select_submitter_phone
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add any scheduling conflicts or notes the coordinator should consider.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: submitter_note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: submitter_form_submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submitter_form_submitted_at
-      label: select_submitted_at
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: submitter_form_submitted_by
-      label: select_submitter_submitted_by
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: submitter_form_submitted_at
-      label: select_submitter_submitted_at
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: submitter_form_submitted_date
-      label: select_submitter_submitted_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: exam_form_submitted_date
-      label: select_exam_submitted_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: submitter_form_submitted_time
-      label: select_submitter_submitted_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: exam_form_submitted_by
-      label: select_exam_submitted_by
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: exam_form_submitted_at
-      label: select_exam_submitted_at
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: exam_form_submitted_by_user
-      label: select_exam_submitted_by_user
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

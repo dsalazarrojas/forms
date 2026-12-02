@@ -1,40 +1,36 @@
-The purpose of this form is to verify the compliance of a policy amendment with the required approvers for a specific organization. This form ensures that all relevant approvers have reviewed and approved the policy amendment, ensuring that it aligns with the organization's policies and procedures. This form is used to validate that the necessary steps have been taken for the approval process, providing a clear audit trail of who has reviewed and approved the policy amendment.
-
-# policy_amendment_compliance_verification_form - Help Guide
+# Policy Amendment Compliance Verification Form - Help Guide
 
 ## Purpose
 
-The policy amendment compliance verification form is used to confirm that all required approvers have reviewed and approved a policy amendment for an organization. This form ensures that the amendment complies with the organization's policies and procedures.
+This form records a request to amend an existing policy and captures the compliance check that accompanies it. It is used by the department proposing a change and the reviewer or approver who must confirm the amendment aligns with applicable regulations and internal standards. The form collects the amendment details, the compliance context, and the review decision so there is a clear record of who proposed, reviewed, and approved the change.
 
 ## How To Complete This Form
 
-1. Enter the **Form Title** field with a brief description of the policy amendment.
-2. Enter the **Organization** field with the name of the organization related to the policy amendment.
-3. Enter the **Policy Version** field with the version number of the policy amendment.
-4. Enter the **Effective Date** field with the date when the policy amendment takes effect.
-5. Enter the **Review Date** field with the date when the policy was last reviewed.
-6. In the **Comments** field, provide any additional comments or notes about the policy amendment.
-7. For the approver fields, select the approvers who have reviewed and approved the policy amendment. Some approver fields are single-select, while others are multi-select.
+1. Enter the amendment title, parent policy name, proposed version number, and requesting department.
+2. Select the proposed effective date and write a concise summary of what is changing and why.
+3. Choose the compliance area and cite any specific regulation or internal clause referenced.
+4. Indicate the risk level if the policy is not amended, and whether legal or compliance has already reviewed the draft.
+5. If reviewed, enter the reviewer name and review date. Enter the designated approver name and role, then leave the approval decision for the approver to complete.
 
 ## Field-by-Field Explanation
 
-* **Form Title** (text, optional): Provide a brief description of the policy amendment.
-* **Organization** (text, optional): Enter the name of the organization related to the policy amendment.
-* **Policy Version** (number, optional): Enter the version number of the policy amendment.
-* **Effective Date** (date, optional): Enter the date when the policy amendment takes effect.
-* **Review Date** (date, optional): Enter the date when the policy was last reviewed.
-* **Comments** (note, optional): Provide any additional comments or notes about the policy amendment.
-* **Approver 1** (select_one, optional): Select the approver who has reviewed and approved the policy amendment.
-* **Approver 2** (select_one, optional): Select the approver who has reviewed and approved the policy amendment.
-* **Approver 3** (select_one, optional): Select the approver who has reviewed and approved the policy amendment.
-* **Approver 5 - Yes/No** (select_one, optional): Select whether the policy amendment has been approved or not.
-* **Approver 4 - Approver1, Approver2, or Approver3** (select_multiple, optional): Select the approvers who have reviewed and approved the policy amendment.
-* **Approver 6 - Yes/No** (select_one, optional): Select whether the policy amendment has been approved or not.
-* **Approver 7 - Approver1 or Approver2** (select_multiple, optional): Select the approvers who have reviewed and approved the policy amendment.
-* **Approver 8 - Approver1, Approver2, or Approver3** (select_multiple, optional): Select the approvers who have reviewed and approved the policy amendment.
-* **Approver 9 - Approver1 or Approver3** (select_multiple, optional): Select the approvers who have reviewed and approved the policy amendment.
-* **Approver 10 - Approver1 or Approver2** (select_multiple, optional): Select the approvers who have reviewed and approved the policy amendment.
-* **Approver 11 - Approver1 or Approver2 or Approver3** (select_multiple, optional): Select the approvers who have reviewed and approved the policy amendment.
-* **Approver 12 - Approver1 or Approver3** (select_multiple, optional): Select the approvers who have reviewed and approved the policy amendment.
+* **Amendment Title** (text, required): Short title of the amendment as it appears in the policy document.
+* **Parent Policy Name** (text, required): Full name of the policy being amended.
+* **Proposed Version Number** (text, required): New version identifier, e.g. 2.1.
+* **Requesting Department** (text, required): Department or unit submitting the amendment.
+* **Proposed Effective Date** (date, required): Date the change should take effect if approved.
+* **Summary of Changes** (text, required): Plain-language description of what is changing and the reason.
+* **Compliance Area** (select_one, required): Regulatory / Legal, Data Protection / Privacy, Financial / Audit, Health and Safety, HR / Employment, or Other.
+* **Regulation or Standard Referenced** (text, optional): Specific external regulation or internal clause, if any.
+* **Risk Level if Not Amended** (select_one, required): Low, Medium, High, or Critical.
+* **Has Legal or Compliance Reviewed the Draft?** (select_one, required): Whether review is complete and its outcome.
+* **Compliance Reviewer Name** (text, optional): Name of the reviewer, if already reviewed.
+* **Compliance Review Date** (date, optional): Date the review was completed.
+* **Designated Approver Name** (text, required): Person with authority to approve the amendment.
+* **Approver Role or Title** (text, required): Role such as Compliance Officer or General Counsel.
+* **Approval Decision** (select_one, optional): Approved, Approved with Conditions, Not Approved, or Deferred for Further Review — completed by the approver.
+* **Additional Notes** (text, optional): Conditions, follow-up actions, or supporting details.
 
-Note: Fields with "optional" status do not require completion for the form to be considered complete.
+## Before publishing
+
+This form creates an internal record that a compliance check occurred; it does not by itself certify legal compliance or satisfy any regulatory filing obligation. Have counsel or your compliance function confirm that the approver role and review steps configured here match your actual delegation of authority and that retention of these records meets your document-retention policy. Do not present a completed submission as proof of compliance to a regulator or auditor without that independent review. Remove or relabel the regulation-reference field if your organization tracks that mapping in a separate system.

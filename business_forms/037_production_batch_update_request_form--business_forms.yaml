@@ -4,183 +4,85 @@ inputSchema:
     title: Production Batch Update Request Form
     pages:
     - id: 1
-      name: production_batch_update_request_form
-      label: Production Batch Update Request
-      hint: null
+      name: requester_name
+      label: Your Name
+      hint: Enter the name of the person submitting this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_id
-      label: Product ID
-      hint: Enter a product ID
-      type: number
+      name: requester_email
+      label: Your Email Address
+      hint: We will send updates about your request to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: product_name
       label: Product Name
-      hint: Enter product name
+      hint: Enter the name of the product whose batch needs updating.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: batch_id
-      label: Batch ID
-      hint: Enter batch ID
+      name: product_id
+      label: Product ID
+      hint: Enter the product identifier from your inventory system.
       type: number
       options: []
       required: false
     - id: 5
-      name: batch_name
-      label: Batch Name
-      hint: null
-      type: text
+      name: batch_id
+      label: Batch ID
+      hint: Enter the batch identifier that needs the update.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: request_reason
-      label: Reason for Request
-      hint: Provide a clear reason for the request
-      type: text
-      options: []
-      required: false
+      name: current_status
+      label: Current Production Status
+      hint: Select the current status of this batch.
+      type: select_one
+      options:
+      - In Progress
+      - Complete
+      - Cancelled
+      required: true
     - id: 7
-      name: update_date_time
-      label: Update Date/Time
-      hint: "MM/DD/YYYY HH:MM AM/PM"
+      name: requested_status
+      label: Requested Production Status
+      hint: Select the status you are requesting for this batch.
+      type: select_one
+      options:
+      - In Progress
+      - Complete
+      - Cancelled
+      required: true
+    - id: 8
+      name: update_date
+      label: Requested Update Date
+      hint: Select the date the status change should take effect.
       type: date
       options: []
       required: false
-    - id: 8
-      name: production_status
-      label: Production Status
-      hint: 'Production Status: In Progress, Complete, or Cancelled'
-      type: select_one
-      options:
-      - In Progress
-      - Complete
-      - Cancelled
-      required: false
     - id: 9
-      name: documentation_link
-      label: Documentation Link
-      hint: Link to supporting documentation
+      name: request_reason
+      label: Reason for Request
+      hint: Provide a clear reason for the update, such as a defect found or an order change.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: documentation_link
+      label: Documentation Link
+      hint: Optional. Paste a link to supporting documents, such as an inspection report.
+      type: text
       options: []
       required: false
     - id: 11
-      name: assigned_to
-      label: Assigned To
-      hint: Name of employee or team member assigned
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add any other details the production team should know.
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: Email
-      hint: Contact email address
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone
-      label: Phone
-      hint: Contact phone number
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: created_by
-      label: Created By
-      hint: Name of user who created request
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: created_date_time
-      label: Created Date/Time
-      hint: "MM/DD/YYYY HH:MM AM/PM"
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: updated_by
-      label: Updated By
-      hint: Name of user who updated request
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: updated_date_time
-      label: Updated Date/Time
-      hint: "MM/DD/YYYY HH:MM AM/PM"
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: production_notes
-      label: Production Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: product_id_2
-      label: Product ID 2
-      hint: Enter product ID 2
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: batch_notes
-      label: Batch Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: production_status_2
-      label: Production Status 2
-      hint: 'Production Status: In Progress, Complete, or Cancelled'
-      type: select_one
-      options:
-      - In Progress
-      - Complete
-      - Cancelled
-      required: false
-    - id: 24
-      name: production_notes_2
-      label: Production Notes 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: comments
-      label: Comments
-      hint: null
-      type: note
       options: []
       required: false

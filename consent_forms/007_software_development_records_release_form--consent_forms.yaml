@@ -1,75 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: software_development_records_release_form
+    title: Software Development Records Release Consent Form
     pages:
     - id: 1
       name: release_date
-      label: Release Date
-      hint: null
+      label: Records Release Date
+      hint: Date the development records will be handed over or made available.
       type: date
       options: []
       required: false
     - id: 2
       name: developer_name
-      label: developer_name
-      hint: null
+      label: Developer or Team Name
+      hint: Person or team who produced the records being released.
       type: text
       options: []
       required: false
     - id: 3
       name: sensitive_records
-      label: sensitive_records
-      hint: null
+      label: Sensitive Records Included
+      hint: List any confidential, proprietary, or personal content in the release. Remove credentials and keys before sharing.
       type: text
       options: []
       required: false
     - id: 4
       name: release_details
-      label: release_details
-      hint: null
+      label: Release Details
+      hint: What is being released, to whom, and how (e.g., repository export sent to the partner via secure link).
       type: text
       options: []
       required: false
     - id: 5
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Release Owner Email
+      hint: Email of the person responsible for handing over the records.
       type: email
       options: []
       required: false
     - id: 6
       name: release_contact_name
-      label: release_contact_name
-      hint: null
+      label: Primary Contact Name
+      hint: Main point of contact for questions about this release.
       type: text
       options: []
       required: false
     - id: 7
       name: release_contact_phone
-      label: release_contact_phone
-      hint: null
+      label: Primary Contact Phone
+      hint: Phone number for the primary contact.
       type: text
       options: []
       required: false
     - id: 8
       name: release_contact_phone_alt
-      label: release_contact_phone
-      hint: null
+      label: Alternate Contact Phone
+      hint: Backup phone number if the primary contact is unavailable.
       type: text
       options: []
       required: false
     - id: 9
       name: release_contact_email_alt
-      label: release_contact_email
-      hint: null
+      label: Alternate Contact Email
+      hint: Backup email address if the primary contact is unavailable.
       type: email
       options: []
       required: false
     - id: 10
       name: consents_given
-      label: consents_given
-      hint: null
+      label: Consent Obtained?
+      hint: Has the records owner given permission for this release?
       type: select_one
       options:
       - 'Yes'
@@ -77,8 +77,8 @@ inputSchema:
       required: false
     - id: 11
       name: consents_signed
-      label: consents_signed
-      hint: null
+      label: Signed Consent on File?
+      hint: Is a signed copy of the release authorization stored in your records?
       type: select_one
       options:
       - 'Yes'

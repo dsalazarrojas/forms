@@ -1,188 +1,152 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: veterinary_student_career_goal_survey
+    title: Veterinary Student Career Goal Survey
     pages:
     - id: 1
-      name: introduction
-      label: veterinary_student_career_goal_survey_form
-      hint: null
+      name: intro
+      label: About This Survey
+      hint: This short survey helps us understand the career goals of veterinary students so the program can better support your training and job placement. It takes about five minutes to complete.
       type: note
       options: []
       required: false
     - id: 2
-      name: interest_in_veterinary
-      label: career_interests
-      hint: null
+      name: program_year
+      label: Program and Year of Study
+      hint: Tell us which veterinary program you are enrolled in and your current year of study.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: work_style
-      label: work_style
-      hint: null
+      name: interest_areas
+      label: Areas of Veterinary Interest
+      hint: Which specialties or animal-care areas interest you most, for example small animal, large animal, exotic, or wildlife medicine?
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: ideal_climate
-      label: ideal_climate
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: career_goals
+      label: Career Goals
+      hint: Select all the career paths you are considering after graduation.
+      type: select_multiple
+      options:
+      - Clinical Practice
+      - Academic Research
+      - Teaching and Education
+      - Government and Public Health
+      - Industry and Pharmaceuticals
+      - Shelter and Welfare Work
+      - Consulting
+      required: true
     - id: 5
-      name: salary_range
-      label: salary_range
-      hint: null
-      type: number
+      name: dream_role
+      label: Dream Job Title
+      hint: What specific role would you like to hold one day, for example small animal surgeon, shelter veterinarian, or zoo vet?
+      type: text
       options: []
       required: false
     - id: 6
-      name: salary_range_2
-      label: salary_range_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: work_settings
+      label: Preferred Work Setting
+      hint: Select the settings where you would most like to work.
+      type: select_multiple
+      options:
+      - Private Clinic or Hospital
+      - University Teaching Hospital
+      - Laboratory or Research Facility
+      - Government Agency
+      - Nonprofit or Shelter
+      - Field or Mobile Practice
+      required: true
     - id: 7
-      name: job_title
-      label: job_title
-      hint: null
+      name: location_preference
+      label: Preferred Location
+      hint: Describe where you would like to work, such as a region, urban versus rural, or whether you are willing to relocate.
       type: text
       options: []
       required: false
     - id: 8
-      name: location
-      label: location
-      hint: null
+      name: ideal_climate
+      label: Ideal Team Climate
+      hint: What kind of workplace culture matters most to you, for example mentorship-heavy, fast-paced, collaborative, or independent?
       type: text
       options: []
       required: false
     - id: 9
-      name: work_experience
-      label: work_experience
-      hint: null
-      type: text
+      name: expected_salary
+      label: Expected Starting Salary
+      hint: Enter the starting salary you expect after graduation in whole dollars.
+      type: number
       options: []
       required: false
     - id: 10
-      name: work_preference
-      label: work_preference
-      hint: null
+      name: work_life_balance
+      label: Work-Life Balance Priorities
+      hint: Describe the schedule or balance you hope to have, such as standard hours, on-call duties, or part-time options.
       type: text
       options: []
       required: false
     - id: 11
-      name: work_environment
-      label: work_environment
-      hint: null
+      name: continuing_education
+      label: Continuing Education Interest
+      hint: Tell us if you plan to pursue further training such as a residency, internship, or certification after graduation.
       type: text
       options: []
       required: false
     - id: 12
-      name: work_settings
-      label: work_settings
-      hint: null
+      name: relevant_experience
+      label: Relevant Experience
+      hint: Summarize any clinical rotations, internships, volunteer work, or research experience you have completed so far.
       type: text
       options: []
       required: false
     - id: 13
-      name: education
-      label: education
-      hint: null
+      name: post_graduation_plans
+      label: Plans After Graduation
+      hint: Describe what you plan to do in the first year after you graduate.
       type: text
       options: []
       required: false
     - id: 14
-      name: post_graduation_plans
-      label: post_graduation_plans
-      hint: null
+      name: job_search_timeline
+      label: Job Search Timeline
+      hint: When do you expect to start looking for a position?
+      type: select_one
+      options:
+      - Final year of program
+      - Six months before graduation
+      - The summer before my final year
+      - I am already looking
+      required: false
+    - id: 15
+      name: biggest_challenge
+      label: Biggest Career Challenge
+      hint: What is the main challenge you face in reaching your career goal?
       type: text
       options: []
       required: false
-    - id: 15
-      name: career_goals
-      label: career_goals
-      hint: null
-      type: select_multiple
-      options:
-      - Academic Research
-      - Clinical Practice
-      - Consulting
-      - Education and Training
-      - Government
-      - Industry
-      required: false
     - id: 16
-      name: job_title_1
-      label: job.reporter
-      hint: null
+      name: support_needed
+      label: Support Needed
+      hint: What kind of support from the program would help you reach your goal, for example mentorship, job fairs, or interview practice?
       type: text
       options: []
       required: false
     - id: 17
-      name: location_1
-      label: location_1
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Share anything else about your career goals or how the program can help you reach them.
       type: text
       options: []
-      required: false
-    - id: 18
-      name: salary_range_3
-      label: salary_range_3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: work_environment_1
-      label: work_environment_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: education_1
-      label: education_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: post_graduation_plans_1
-      label: post_graduation_plans_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: job_title_2
-      label: job_title_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: location_2
-      label: location_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: work_settings_1
-      label: work_settings_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: career_goals_1
-      label: career_goals_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

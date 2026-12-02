@@ -6,84 +6,90 @@ inputSchema:
     - id: 1
       name: organization_details
       label: Organization Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: emission_type
-      label: Emission Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: site_address
-      label: Site Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: site_email
-      label: Site Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: site_phone
-      label: Site Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: site_note
-      label: Site Note
-      hint: null
+      hint: Tell us about the organization registering its emissions source.
       type: note
       options: []
       required: false
-    - id: 8
-      name: site_note_hint
-      label: Site Note
-      hint: Please add any additional notes
+    - id: 2
+      name: organization_name
+      label: Organization Name
+      hint: The legal name of the organization or facility registering.
       type: text
+      options: []
+      required: true
+    - id: 3
+      name: registration_number
+      label: Existing Registration or Permit Number
+      hint: If you already hold a permit or registration, enter its number.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: contact_information
+      label: Contact Information
+      hint: Who should the program team contact about this registration?
+      type: note
+      options: []
+      required: false
+    - id: 5
+      name: contact_name
+      label: Contact Name
+      hint: Full name of the person responsible for this registration.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: site_email
+      label: Site Email
+      hint: Email address where registration updates should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: site_phone
+      label: Site Phone
+      hint: A phone number where the contact can be reached.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: emission_details
+      label: Emission Details
+      hint: Describe the emissions source you are registering.
+      type: note
       options: []
       required: false
     - id: 9
-      name: no_code
-      label: Drag and Drop
-      hint: null
+      name: emission_type
+      label: Primary Emission Type
+      hint: Select the main type of emission from this source.
       type: select_one
       options:
-      - no code
-      - drag and drop
-      required: false
+      - Carbon dioxide
+      - Methane
+      - Nitrous oxide
+      - Particulate matter
+      - Volatile organic compounds
+      - Other
+      required: true
     - id: 10
-      name: organized_data
-      label: Organized Data
-      hint: null
-      type: select_one
-      options:
-      - organized
-      - unorganized
-      required: false
+      name: site_address
+      label: Site Address
+      hint: Physical address where the emissions source is located.
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: no_code_hint
-      label: Organized Data
-      hint: Is the data organized in a table format
+      name: site_note
+      label: Site Notes
+      hint: Additional details about the source, its operation, or reporting.
       type: text
       options: []
       required: false
+    - id: 12
+      name: submit
+      label: Submit
+      hint: Send your registration once all details are complete.
+      type: text
+      options: []
+      required: true

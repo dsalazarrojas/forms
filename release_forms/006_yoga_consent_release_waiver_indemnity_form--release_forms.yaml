@@ -1,199 +1,145 @@
 inputSchema:
   type: object
   properties:
-    title: yoga_consent_release_waiver_indemnity_form
+    title: Yoga Consent Release Waiver and Indemnity Form
     pages:
     - id: 1
-      name: student_information
-      label: Student Information
-      hint: null
+      name: full_name
+      label: Full Legal Name
+      hint: Enter the name as it appears on your government ID
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: first_name
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Your date of birth, used to confirm your identity and age
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: last_name
-      label: last_name
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We'll use this for class communications and confirmation
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: A number where we can reach you about your class
       type: text
       options: []
       required: false
     - id: 5
-      name: contact_info
-      label: contact_information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: medical_conditions
+      label: Do you have any medical conditions or injuries that could affect your yoga practice?
+      hint: We ask so the instructor can keep you safe during class
+      type: select_one
+      options:
+      - "No"
+      - "Yes"
+      required: true
     - id: 6
-      name: date_of_birth
-      label: date_of_birth
-      hint: null
-      type: date
+      name: medical_history
+      label: If yes, please describe any relevant conditions or injuries
+      hint: For example, recent surgery, back problems, high blood pressure, or pregnancy
+      type: text
       options: []
       required: false
     - id: 7
-      name: age
-      label: age
-      hint: null
-      type: number
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone we can reach in case of an emergency during class
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: medical_history
-      label: medical_history
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone Number
+      hint: Include the area code
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: How is this person related to you?
+      type: select_one
+      options:
+      - Spouse or Partner
+      - Parent
+      - Child
+      - Sibling
+      - Friend
+      - Other
+      required: true
+    - id: 10
+      name: has_insurance
+      label: Do you have health insurance?
+      hint: Optional — used only in case of an emergency during class
+      type: select_one
+      options:
+      - "No"
+      - "Yes"
+      required: false
+    - id: 11
+      name: insurance_provider
+      label: Insurance Provider
+      hint: The name of your insurance company, if you have one
       type: text
       options: []
       required: false
-    - id: 9
-      name: medical_condition
-      label: medical_condition
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      required: false
-    - id: 10
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 11
-      name: medical_insurance
-      label: medical_insurance
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 12
-      name: insurance_provider
-      label: insurance_provider
-      hint: null
+      name: insurance_id_number
+      label: Insurance ID or Policy Number
+      hint: As shown on your insurance card
       type: text
       options: []
       required: false
     - id: 13
-      name: insurance_id_number
-      label: insurance_id_number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: acknowledge_risk
+      label: I understand that yoga involves physical activity and acknowledge the risks involved
+      hint: Select "I agree" to confirm you understand the risks
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
+      required: true
     - id: 14
-      name: insurance_provider_info
-      label: insurance_provider_info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: release_liability
+      label: I release the studio and its instructors from liability to the extent permitted by law
+      hint: Select "I agree" to confirm you accept the release terms
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
+      required: true
     - id: 15
-      name: emergency_contact_name
-      label: emergency_contact_name
-      hint: null
+      name: class_name
+      label: Class or Session
+      hint: The name of the yoga class you are attending (for example, Vinyasa Basics)
       type: text
       options: []
       required: false
     - id: 16
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
+      name: instructor_name
+      label: Instructor Name
+      hint: The name of the instructor leading your class
       type: text
       options: []
       required: false
     - id: 17
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
+      name: signature
+      label: Signature (type your full name as your signature)
+      hint: Typing your full name legally binds you to this form
+      type: text
+      options: []
+      required: true
     - id: 18
-      name: emergency_contact_address
-      label: emergency_contact_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: student_signature
-      label: student_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: instructor_signature
-      label: instructor_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: date
-      label: date
-      hint: null
+      name: signature_date
+      label: Date of Signature
+      hint: Today's date
       type: date
       options: []
-      required: false
-    - id: 22
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: location
-      label: location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: class
-      label: class
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: instructor
-      label: instructor
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

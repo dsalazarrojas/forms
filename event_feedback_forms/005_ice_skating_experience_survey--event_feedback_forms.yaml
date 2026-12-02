@@ -4,126 +4,38 @@ inputSchema:
     title: Ice Skating Experience Survey
     pages:
     - id: 1
-      name: event_feedback_forms
-      label: Ice Skating Feedback
-      hint: null
+      name: enjoyed_event
+      label: Did You Enjoy the Event?
+      hint: Whether your overall ice skating event experience was positive.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 2
       name: ice_skating_experience
-      label: How was your ice skating experience?
-      hint: null
+      label: How Would You Describe Your Experience?
+      hint: Select the description that best matches your time on the ice.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Fun
+      - Relaxing
+      - Challenging
+      - Well organized
+      - Too crowded
+      - Other
+      required: true
     - id: 3
       name: rating
-      label: Rate your experience
-      hint: Please rate your experience
+      label: Rate Your Experience
+      hint: Rate your overall experience from 1 (poor) to 5 (excellent).
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: comment
-      label: Additional Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone_number
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: event_location
-      label: Event Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: event_date
-      label: Event Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: event_start_time
-      label: Event Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: event_end_time
-      label: Event End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: event_duration
-      label: Event Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: number_of_attendees
-      label: Number of Attendees
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: number_of_people_you_attended_with
-      label: Number of People You Attended With
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
       name: skater_level
       label: Skater Level
-      hint: null
+      hint: Your experience level on the ice, so we can interpret your feedback.
       type: select_one
       options:
       - Beginner
@@ -131,76 +43,51 @@ inputSchema:
       - Advanced
       - Expert
       required: false
-    - id: 18
+    - id: 5
       name: equipment_used
       label: Equipment Used
-      hint: null
+      hint: Optional - select the equipment you used during the event.
       type: select_multiple
       options:
-      - Skates
-      - Helmets
-      - Elbow Pads
-      - Knee Pads
+      - Rental skates
+      - My own skates
+      - Helmet
+      - Elbow pads
+      - Knee pads
       - Gloves
       required: false
-    - id: 19
-      name: feedback
-      label: Feedback
-      hint: null
+    - id: 6
+      name: event_name
+      label: Event Name
+      hint: The name of the ice skating event you attended.
       type: text
       options: []
       required: false
-    - id: 20
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - Public
-      - Private
-      - Virtual
+    - id: 7
+      name: event_date
+      label: Event Date
+      hint: The date you attended the event, if you remember it.
+      type: date
+      options: []
       required: false
-    - id: 21
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - Public
-      - Private
-      - Virtual
-      required: false
-    - id: 22
-      name: event_status
-      label: Event Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Archived
-      - Completed
-      required: false
-    - id: 23
-      name: event_status
-      label: Event Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Archived
-      - Completed
-      required: false
-    - id: 24
-      name: event_organizer
-      label: Event Organizer
-      hint: null
+    - id: 8
+      name: event_location
+      label: Event Location
+      hint: Optional - the rink or venue where the event took place.
       type: text
       options: []
       required: false
-    - id: 25
-      name: event_url
-      label: Event URL
-      hint: null
+    - id: 9
+      name: comment
+      label: Additional Comments
+      hint: Optional - tell us what you liked, what could be improved, or anything else.
       type: text
+      options: []
+      required: false
+    - id: 10
+      name: email
+      label: Email
+      hint: Optional - leave your email only if you're open to being contacted about your feedback.
+      type: email
       options: []
       required: false

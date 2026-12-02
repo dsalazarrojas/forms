@@ -4,39 +4,78 @@ inputSchema:
     title: Puppetry Workshop Booking Form
     pages:
     - id: 1
-      name: workshop_registration_form
-      label: Workshop Registration Form
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Enter the full name of the person attending the workshop.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_details
-      label: Participant Details
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Enter your email so we can send the booking confirmation and workshop details.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. Provide a phone number in case we need to reach you about your booking.
       type: text
       options: []
       required: false
     - id: 4
+      name: age_group
+      label: Age Group
+      hint: Choose the age group of the participant so we can match them to the right workshop.
+      type: select_one
+      options:
+      - Under 12
+      - 12 to 17
+      - 18 and older
+      required: true
+    - id: 5
+      name: experience_level
+      label: Experience Level
+      hint: Optional. Choose the option that best describes the participant's experience with puppetry.
+      type: select_one
+      options:
+      - Beginner
+      - Some experience
+      - Experienced
+      required: false
+    - id: 6
+      name: workshop_date
+      label: Preferred Workshop Date
+      hint: Select the date you would like to attend.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: workshop_time
+      label: Preferred Workshop Time
+      hint: Optional. Select a start time that works best for you.
+      type: time
+      options: []
+      required: false
+    - id: 8
+      name: number_of_participants
+      label: Number of Participants
+      hint: Optional. Enter how many people you are booking for, if more than one.
+      type: number
+      options: []
+      required: false
+    - id: 9
       name: participant_preferences
       label: Participant Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: participant_details_2
-      label: Participant Details 2
-      hint: null
+      hint: Optional. Tell us about any accessibility needs or special requests for the workshop.
       type: text
+      options: []
+      required: false
+    - id: 10
+      name: notes
+      label: Additional Notes
+      hint: Optional. Add anything else the workshop organizers should know.
+      type: note
       options: []
       required: false

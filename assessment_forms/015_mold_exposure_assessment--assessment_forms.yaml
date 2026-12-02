@@ -4,78 +4,76 @@ inputSchema:
     title: Mold Exposure Assessment
     pages:
     - id: 1
-      name: property_details
-      label: Property Details
-      hint: null
+      name: property_description
+      label: Property Description
+      hint: Briefly describe the property and the area affected, such as the number of rooms or the specific rooms where mold is visible.
       type: text
       options: []
       required: false
     - id: 2
-      name: property_details
+      name: property_location
       label: Property Location
-      hint: null
+      hint: Enter the full address or general location of the property.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: occupant_concerns
       label: Occupant Concerns
-      hint: null
+      hint: Describe any concerns reported by occupants, such as visible mold, musty odors, or complaints. This form is not a medical assessment, so do not include diagnoses.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: property_details
+      name: property_type
       label: Property Type
-      hint: null
+      hint: Select the type of property being assessed.
       type: select_one
       options:
       - Apartment
       - House
       - Office
-      required: false
+      - Other
+      required: true
     - id: 5
       name: occupant_details
       label: Occupant Details
-      hint: null
+      hint: Enter the number of occupants and how long they have lived or worked in the property, if known.
       type: text
       options: []
       required: false
     - id: 6
-      name: occupant_details
-      label: Last Name
-      hint: null
+      name: occupant_last_name
+      label: Occupant Last Name
+      hint: Enter the last name of the primary occupant or contact person.
       type: text
       options: []
       required: false
     - id: 7
-      name: occupant_details
-      label: First Name
-      hint: null
+      name: occupant_first_name
+      label: Occupant First Name
+      hint: Enter the first name of the primary occupant or contact person.
       type: text
       options: []
       required: false
     - id: 8
-      name: occupant_details
-      label: Email
-      hint: null
+      name: occupant_email
+      label: Occupant Email
+      hint: Enter the email address where the occupant or contact can receive the assessment outcome.
       type: email
       options: []
       required: false
     - id: 9
-      name: property_details
-      label: Property Type
-      hint: null
-      type: select_one
-      options:
-      - Apartment
-      - House
-      - Office
+      name: visible_mold_description
+      label: Visible Mold Description
+      hint: Describe where mold is visible, its appearance, and the approximate affected area.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: property_details
+      name: property_age
       label: Property Age
-      hint: null
+      hint: Enter the approximate age of the property in years, if known.
       type: number
       options: []
       required: false

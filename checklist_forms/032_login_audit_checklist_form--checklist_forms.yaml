@@ -1,186 +1,171 @@
 inputSchema:
   type: object
   properties:
-    title: login_audit_checklist_form
+    title: Login Audit Checklist Form
     pages:
     - id: 1
-      name: login_audit_form_data
-      label: login audit form data
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: review_login_controls
-      label: review login controls
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: find_and_document
-      label: find and document
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: find_and_track
-      label: find and track
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: login_controls_reviewed
-      label: login controls reviewed
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: find_follow_up_actions
-      label: follow up actions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: date_last_login_controls_reviewed
-      label: date last login controls reviewed
-      hint: null
+      name: audit_date
+      label: Audit Date
+      hint: The date the login controls audit was performed.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: time_last_login_controls_reviewed
-      label: time last login controls reviewed
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
-      name: reviewed_by
-      label: reviewed by
-      hint: null
+      required: true
+    - id: 2
+      name: system_name
+      label: System Name
+      hint: The application or system whose login controls are being audited.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: login_controls_reviewed_by
-      label: login controls reviewed by
-      hint: null
+      required: true
+    - id: 3
+      name: auditor_name
+      label: Auditor Name
+      hint: Your name as the person completing the audit.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: unique_accounts
+      label: Unique Accounts Are Enforced
+      hint: Each user has unique credentials and shared accounts are not in use.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 11
-      name: find_follow_up_actions_by
-      label: find follow up actions by
-      hint: null
-      type: select_multiple
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 5
+      name: password_policy
+      label: Password Policy Is Adequate
+      hint: The policy requires adequate length and complexity and regular rotation.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 6
+      name: mfa_enabled
+      label: Multi-Factor Authentication Is Enabled
+      hint: MFA is required for privileged and remote logins.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 7
+      name: account_lockout
+      label: Account Lockout Is Configured
+      hint: Repeated failed login attempts lock the account or trigger a delay.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 8
+      name: session_timeout
+      label: Idle Sessions Time Out
+      hint: Inactive sessions end after a defined period.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 9
+      name: password_storage
+      label: Passwords Are Stored Securely
+      hint: Credentials are stored using strong, salted hashing and never in plaintext.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 10
+      name: audit_logging
+      label: Logins Are Logged and Retained
+      hint: Successful and failed logins are recorded and kept for the required period.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
+    - id: 11
+      name: audit_log_review
+      label: Login Logs Are Reviewed
+      hint: Logs are reviewed on a defined schedule by an assigned person.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
     - id: 12
-      name: login_controls_reviewed_date
-      label: login controls reviewed date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: account_lifecycle
+      label: Account Lifecycle Is Managed
+      hint: Accounts are created and removed promptly on role changes or departure.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
     - id: 13
-      name: time_controls_reviewed
-      label: time controls reviewed
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: failed_login_alerts
+      label: Failed Login Alerts Exist
+      hint: Repeated failed attempts trigger an alert to the security team.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - N/A
+      required: true
     - id: 14
-      name: reviewed_by_time
-      label: reviewed by time
-      hint: null
-      type: time
+      name: findings_summary
+      label: Findings Summary
+      hint: Describe any item not marked Yes, including the system area and details.
+      type: text
       options: []
       required: false
     - id: 15
-      name: login_controls_reviewed
-      label: login controls reviewed
-      hint: null
+      name: follow_up_actions
+      label: Follow-up Actions
+      hint: The corrective actions required to address each finding.
       type: text
       options: []
       required: false
     - id: 16
-      name: login_controls_find_and_track
-      label: login controls find and track
-      hint: null
+      name: follow_up_owner
+      label: Follow-up Owner
+      hint: The person responsible for completing the follow-up actions.
       type: text
       options: []
       required: false
     - id: 17
-      name: login_controls_follow_up_actions
-      label: login controls follow up actions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: find_find_follow_up_actions
-      label: find find follow up actions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: login_controls_reviewed_time
-      label: login controls reviewed time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: login_controls_last_reviewed_date
-      label: login controls last reviewed date
-      hint: null
+      name: follow_up_due_date
+      label: Follow-up Due Date
+      hint: The date by which follow-up actions should be completed.
       type: date
       options: []
       required: false
-    - id: 21
-      name: find_find_follow_up_actions_time
-      label: find find follow up actions time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: login_controls_last_reviewed_time
-      label: login controls last reviewed time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: login_controls_reviewed_by_time
-      label: login controls reviewed by time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: login_controls_last_reviewed_by
-      label: login controls last reviewed by
-      hint: null
+    - id: 18
+      name: overall_result
+      label: Overall Result
+      hint: The overall outcome of the login controls audit.
+      type: select_one
+      options:
+      - Pass
+      - Pass with Conditions
+      - Fail
+      required: true
+    - id: 19
+      name: auditor_signature
+      label: Auditor Signature
+      hint: Type your full name to confirm the audit was completed and is accurate.
       type: text
       options: []
-      required: false
-    - id: 25
-      name: login_controls_last_find_and_track
-      label: login controls last find and track
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

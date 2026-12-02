@@ -1,23 +1,47 @@
-> 
-> # skin_toner_application_consent_form - Help Guide
+# Skin Toner Application Consent Form - Help Guide
+
 ## Purpose
-The skin toner application consent form is used to record the client's consent for a skin toner application treatment.
+
+This form records a client's informed consent before a skin toner application at a spa or skincare clinic. The client uses it to describe the treatment they are agreeing to, disclose allergies or relevant skin conditions, and sign off on the specific product being used. The esthetician countersigns to confirm the treatment details are accurate, giving both parties a dated record of what was agreed.
+
 ## How To Complete This Form
-To complete this form, please follow the steps below:
-1. Fill in the required information as prompted.
-2. Provide your consent to receive the skin toner application treatment.
-3. Fill out the date and time of the treatment.
+
+1. Review the treatment description and toner product listed, and ask questions before signing if anything is unclear.
+2. Declare any allergies, skin reactions, or medications that could interact with the treatment.
+3. Select your consent choice, then sign and date the form on the day of the treatment.
+
 ## Field-by-Field Explanation
-* **Skin Toner Application** (`skin_toner_application`, `text`, required): Enter the type of skin toner application treatment that you are receiving.
-* **Esthetician Name** (`esthetician_name`, `text`, required): Enter the name of the esthetician providing the treatment.
-* **Client Name** (`client_name`, `text`, required): Enter your name as the client receiving the treatment.
-* **Skin Toner Product** (`skin_toner_product`, `text`, required): Enter the product being used for the skin toner application treatment.
-* **Allergy Declaration** (`allergy_declaration`, `text`, required): Declare any allergies you have that may be relevant to the treatment.
-* **Medical Condition** (`medical_condition`, `text`, optional): If you have any medical conditions that may be relevant to the treatment, please specify.
-* **Consent** (`consent`, `text`, required): Provide your consent to receive the skin toner application treatment.
-* **Date** (`date`, `date`, required): Fill in the date of the treatment.
-* **Time** (`time`, `time`, required): Fill in the time of the treatment.
-* **Esthetician Signature** (`esthetician_signature`, `note`, required): Sign below to confirm the treatment has been provided.
-* **Client Signature** (`client_signature`, `note`, required): Sign below to confirm that you, the client, have received the treatment.
-* **Esthetician Notes** (`esthetician_notes`, `text`, optional): The esthetician providing the treatment may have additional comments.
-* **Client Notes** (`client_notes`, `text`, optional): You, the client, may have additional comments or questions.
+
+* **Skin Toner Application** (skin_toner_application, Text, required):
+	+ Describe the toner treatment you are agreeing to receive, including which areas of skin will be treated.
+* **Esthetician Name** (esthetician_name, Text, required):
+	+ Enter the full name of the esthetician who will perform the treatment.
+* **Client Name** (client_name, Text, required):
+	+ Enter your full name as the client receiving the treatment.
+* **Toner Product Used** (skin_toner_product, Text, required):
+	+ Enter the brand and product name of the toner that will be applied.
+* **Allergy Declaration** (allergy_declaration, Text, required):
+	+ List any allergies or previous skin reactions relevant to this treatment. Write None if you have none.
+* **Relevant Medical Conditions** (medical_condition, Text, optional):
+	+ Mention skin conditions or medications, such as retinoids or acne treatments, that could affect the procedure. Leave blank if none apply.
+* **Treatment Consent** (consent, Select One, required):
+	+ Select "I consent to this treatment" to confirm you understand what is described above and agree to receive it.
+* **Date Of Treatment** (date, Date, required):
+	+ Enter the date the toner application will be performed.
+* **Time Of Treatment** (time, Time, required):
+	+ Enter the scheduled time of the treatment.
+* **Esthetician Signature** (esthetician_signature, Text, required):
+	+ The esthetician types their full name to confirm the details recorded above are accurate.
+* **Client Signature** (client_signature, Text, required):
+	+ Type your full name to sign this consent form.
+* **Esthetician Notes** (esthetician_notes, Text, optional):
+	+ Space for the esthetician's observations, such as skin condition noted before treatment.
+* **Client Notes** (client_notes, Text, optional):
+	+ Add any questions or requests you have about the treatment.
+
+## Before Publishing
+
+- Require a patch test at least 24 hours before the first use of any new toner product. This form records consent but does not replace a patch test or a consultation.
+- This form is not medical advice, and a completed allergy declaration does not guarantee the treatment is safe for every client. Clients with concerns should consult a dermatologist first.
+- Check your local council or state rules on record retention and client consent for beauty services, and keep signed copies according to your salon policy.
+- If you attach an ingredient list for the toner product, mention that attachment in the treatment description so clients know where to find it.

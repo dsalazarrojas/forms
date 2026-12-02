@@ -1,97 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: office_software_proficiency_assessment
+    title: Office Software Proficiency Assessment
     pages:
     - id: 1
-      name: user_id
-      label: User ID
-      hint: null
-      type: number
+      name: participant_name
+      label: Participant Name
+      hint: Enter your full name as it should appear on the assessment record.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: office_software_proficiency_assessment
-      label: Office Software Proficiency Assessment
-      hint: null
+      name: participant_email
+      label: Participant Email
+      hint: Enter your work or school email so results can be returned to you.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department_or_role
+      label: Department or Role
+      hint: Enter your department, team, or job title for context.
       type: text
       options: []
       required: false
-    - id: 3
-      name: software_proficiency_assessment
-      label: Software Proficiency Assessment
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 4
-      name: office_software_proficiency
-      label: Office Software Proficiency
-      hint: null
-      type: select_one
-      options:
-      - Software
-      - Office
-      - Application
-      - Proficiency
-      required: false
-    - id: 5
-      name: office_software_skills
-      label: Office Software Skills
-      hint: null
-      type: select_one
-      options:
-      - Software
-      - Office
-      - Application
-      - Skills
-      - Microsoft
-      - Word
-      - Excel
-      - Outlook
-      - Access
-      required: false
-    - id: 6
       name: assessment_date
       label: Assessment Date
-      hint: null
+      hint: Select the date you are completing this assessment.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: word_proficiency
+      label: Microsoft Word Proficiency
+      hint: Choose the level that best describes your Word skills.
+      type: select_one
+      options:
+      - No Experience
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Expert
+      required: true
+    - id: 6
+      name: excel_proficiency
+      label: Microsoft Excel Proficiency
+      hint: Choose the level that best describes your Excel skills, including formulas and charts.
+      type: select_one
+      options:
+      - No Experience
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Expert
+      required: true
     - id: 7
-      name: software_skills_assessment
-      label: Software Skills Assessment
-      hint: null
+      name: powerpoint_proficiency
+      label: Microsoft PowerPoint Proficiency
+      hint: Choose the level that best describes your PowerPoint skills.
       type: select_one
       options:
-      - Office
-      - Software
-      - Application
-      - Skills
-      - Proficiency
-      required: false
+      - No Experience
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Expert
+      required: true
     - id: 8
-      name: office_software_proficiency_2
-      label: Office Software Proficiency 2
-      hint: null
+      name: outlook_proficiency
+      label: Microsoft Outlook Proficiency
+      hint: Choose the level that best describes your Outlook skills for email and calendar.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - No Experience
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Expert
+      required: true
     - id: 9
-      name: office_software_proficiency_3
-      label: Office Software Proficiency 3
-      hint: null
-      type: select_multiple
+      name: overall_comfort
+      label: Overall Office Software Comfort
+      hint: Overall, how comfortable are you completing everyday tasks across office software?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Very Uncomfortable
+      - Somewhat Uncomfortable
+      - Neutral
+      - Comfortable
+      - Very Comfortable
+      required: true
     - id: 10
-      name: office_software_proficiency_4
-      label: Office Software Proficiency 4
-      hint: null
+      name: years_using_office_software
+      label: Years Using Office Software
+      hint: Enter the approximate number of years you have used office software regularly.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: training_goals
+      label: Training Goals
+      hint: Briefly describe what you would like to improve or learn next.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any context about your experience that is not captured above.
       type: text
       options: []
       required: false

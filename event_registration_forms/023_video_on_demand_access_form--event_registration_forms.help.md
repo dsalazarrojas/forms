@@ -1,50 +1,34 @@
-**video_on_demand_access_form - Help Guide**
+# Video On Demand Access Request - Help Guide
 
 ## Purpose
-
-This form is designed to collect information for requesting access to video content on demand. It is meant for event registrants to provide necessary details to access the video recording of an event. The form is split into two parts:
-
-1. Event details (fields 1-3: event_title, start_date, end_date)
-2. Registrant details (fields 4-10: request_reason, contact_email, contact_phone, event_location, select_option_1, select_option_2, note)
-3. Technical preferences (fields 11-13: time_zone, note_2, note_3)
+This form lets event registrants and attendees request access to the on-demand recording of an event they missed or want to rewatch. It is filled out by the person who needs the video and collects their contact details, the event or session they are asking about, and why they need access. The event or media team reviews each request and sends the access link to the email provided.
 
 ## How To Complete This Form
+To complete this form, follow the steps below:
 
-1. **Event Details**: Fill out the **Event Title**, **Start Date**, and **End Date** fields with the requested information.
-2. **Registrant Details**: Provide a **Reason for Requesting Access**, your **Contact Email**, **Contact Phone**, the **Event Location**, and select the relevant options for **Select Option 1**, **Select Option 2**, and **Select Option 3**.
-3. **Technical Preferences**: Add any additional notes or comments in the **Note** fields if required.
+1. Enter your full name and the email address where you want the access link sent.
+2. Enter the title of the event whose recording you are requesting.
+3. Select the event date if you know it, and name the exact session if the event had more than one recording.
+4. Choose the reason that best describes why you need access.
+5. Add a phone number if you prefer to be contacted by phone, and select how long you expect to need access.
+6. Add any notes and submit the form.
 
 ## Field-by-Field Explanation
 
-* **Event Title** (`event_title`, `text`, required): Enter the title of the event you are requesting access to.
-* **Start Date** (`start_date`, `date`, optional): Enter the start date of the event.
-* **End Date** (`end_date`, `date`, optional): Enter the end date of the event.
-* **Video Title** (`video_title`, `text`, optional): Enter any additional information related to the video title.
-* **Request Reason** (`request_reason`, `text`, optional): Provide a brief explanation for requesting access to the event.
-* **Contact Email** (`contact_email`, `email`, optional): Enter your email address for communication purposes.
-* **Contact Phone** (`contact_phone`, `text`, optional): Enter your phone number for communication purposes.
-* **Event Location** (`event_location`, `text`, optional): Enter the location where the event took place.
-* **Select Option 1** (`select_option_1`, `select_one`, optional): Choose one option for your selection.
-* **Select Option 2** (`select_option_2`, `select_multiple`, optional): Choose multiple options for your selection.
-* **Note** (`note`, `note`, optional): Add any additional notes or comments for the event.
-* **Time Zone** (`time_zone`, `time`, optional): Enter your time zone.
-* **Note 2** (`note_2`, `note`, optional): Add any additional notes or comments.
-* **Time** (`time`, `time`, optional): Enter a specific time for your event.
-* **Note 3** (`note_3`, `note`, optional): Add any additional notes or comments.
-* **Video Format** (`video_format`, `text`, optional): Enter any information related to the video format.
-* **Select Option 3** (`select_option_3`, `select_multiple`, optional): Choose multiple options for your selection.
-* **Video Language** (`video_language`, `text`, optional): Enter the language of the video.
-* **Select Option 4** (`select_option_4`, `select_multiple`, optional): Choose multiple options for your selection.
-* **Note 4** (`note_4`, `note`, optional): Add any additional notes or comments.
-* **Time 2** (`time_2`, `time`, optional): Enter a specific time for your event.
-* **Select Option 5** (`select_option_5`, `select_one`, optional): Choose one option for your selection.
-* **Note 5** (`note_5`, `note`, optional): Add any additional notes or comments.
-* **Date** (`date`, `date`, optional): Enter a specific date for your event.
-* **Note** (`note`, `note`, optional): Add any additional notes or comments.
+* **Full Name** (`full_name`, `text`, required: true): Enter the name of the person requesting video access.
+* **Email Address** (`email_address`, `email`, required: true): Enter the email address where we will send the access link.
+* **Event Title** (`event_title`, `text`, required: true): Enter the name of the event whose recording you want to watch.
+* **Event Date** (`event_date`, `date`, required: false): Select the date the event took place, if you know it.
+* **Specific Video Title** (`video_title`, `text`, required: false): If the event has more than one recording, name the exact session you need.
+* **Reason For Requesting Access** (`reason_for_access`, `select_one`, required: true): Select the reason that best matches why you need the recording.
+	+ Options: I attended the event, I registered but could not attend, I want to review the content, I need it for work or school, Other
+* **Phone Number** (`phone_number`, `text`, required: false): Enter a phone number only if you want to be reached by phone about your request.
+* **Preferred Access Duration** (`access_duration`, `select_one`, required: false): Select how long you expect to need access to the recording.
+	+ Options: One week, One month, Until the event archive closes, Indefinite
+* **Additional Notes** (`additional_notes`, `text`, required: false): Add anything else we should know when reviewing your request.
+
+## Before Publishing
+Before publishing this form, decide who reviews the requests and how quickly access links will be issued, then state that expectation on the page. If the event content is licensed, copyrighted, or otherwise not for general distribution, make sure you are authorized to share the recording and consider limiting access duration so links do not stay open forever. Ask reviewers to verify that applicants were registered attendees before granting access. Protect the personal information collected (name, email, phone) and only share access links with the requester. Confirm that the email confirmation actually reaches the inbox by testing the form before launch.
 
 ## Tips
-
-* Make sure to fill out all required fields correctly.
-* Double-check your input for accuracy before submission.
-* You can always add additional notes or comments if necessary.
-* If you have any questions or concerns, please contact us.
+Use the same email address you used to register for the event so your registration can be verified quickly. Double-check the event title and spelling, since the team uses it to locate the correct recording.

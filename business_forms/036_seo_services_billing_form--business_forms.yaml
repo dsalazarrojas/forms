@@ -1,129 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: seo_services_billing_form
+    title: SEO Services Billing Form
     pages:
     - id: 1
       name: service_type
       label: Service Type
-      hint: null
+      hint: Select the service category for this invoice.
       type: select_one
       options:
-      - SEO Services
+      - SEO Audit and Strategy
+      - On-Page Optimization
       - Content Creation
+      - Link Building
+      - Local SEO
+      - Technical SEO
       - Social Media Marketing
-      required: false
+      - Other
+      required: true
     - id: 2
       name: client_name
       label: Client Name
-      hint: null
+      hint: Enter the full name of the client or company being billed.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: client_email
+      label: Client Email
+      hint: Enter the billing contact email for delivery of the invoice.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: client_phone
+      label: Client Phone
+      hint: Enter the billing contact phone number.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 5
       name: service_details
       label: Service Details
-      hint: null
+      hint: Briefly describe the work performed this billing period.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 6
+      name: billing_cycle
+      label: Billing Cycle
+      hint: Select how often this service is billed.
+      type: select_one
+      options:
+      - Monthly
+      - Quarterly
+      - Yearly
+      - One-Time
+      required: true
+    - id: 7
+      name: invoice_date
+      label: Invoice Date
+      hint: Select the date the invoice was issued.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: payment_due_date
+      label: Payment Due Date
+      hint: Select the date payment is due.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: invoice_value
+      label: Invoice Amount
+      hint: Enter the total amount due, numbers only.
+      type: number
+      options: []
+      required: true
+    - id: 10
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how the client will pay this invoice.
       type: select_one
       options:
       - Credit Card
       - PayPal
       - Bank Transfer
+      - Check
+      - Other
       required: false
-    - id: 5
-      name: invoice_date
-      label: Invoice Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: payment_due_date
-      label: Payment Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: invoice_value
-      label: Invoice Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: billing_cycle
-      label: Billing Cycle
-      hint: null
-      type: select_multiple
-      options:
-      - Monthly
-      - Quarterly
-      - Yearly
-      required: false
-    - id: 9
+    - id: 11
       name: service_status
       label: Service Status
-      hint: null
+      hint: Select the current status of the service.
       type: select_one
       options:
       - Pending
       - In Progress
-      - Complete
-      required: false
-    - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      - Completed
+      - On Hold
       required: false
     - id: 12
-      name: phone
-      label: Phone
-      hint: null
+      name: billing_address
+      label: Billing Address
+      hint: Enter the street address for the invoice.
       type: text
       options: []
       required: false
     - id: 13
-      name: billing_address
-      label: Billing Address
-      hint: null
+      name: billing_city
+      label: Billing City
+      hint: Enter the city for the billing address.
       type: text
       options: []
       required: false
     - id: 14
-      name: billing_city
-      label: Billing City
-      hint: null
+      name: billing_state
+      label: Billing State or Province
+      hint: Enter the state or province for the billing address.
       type: text
       options: []
       required: false
     - id: 15
-      name: billing_state
-      label: Billing State
-      hint: null
+      name: billing_zip
+      label: Billing ZIP or Postal Code
+      hint: Enter the ZIP or postal code for the billing address.
       type: text
       options: []
       required: false
     - id: 16
-      name: billing_zip
-      label: Billing Zip
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any notes such as PO number, discount, or payment instructions.
+      type: note
       options: []
       required: false

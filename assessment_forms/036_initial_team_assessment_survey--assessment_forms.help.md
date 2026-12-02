@@ -1,34 +1,36 @@
-# initial_team_assessment_survey - Help Guide
+# Initial Team Assessment Survey - Help Guide
+
 ## Purpose
-This form is designed to collect feedback on team performance from team members, managers, or other relevant stakeholders. The assessment covers various aspects, including team dynamics, leadership, communication, and work processes.
+
+This survey captures an early baseline of how a newly formed or newly reorganized team is functioning. It is used by team leads, managers, or internal coaches during the first weeks of a team's work to record team composition, perceived performance, collaboration, communication, leadership, and work processes. Results highlight strengths and where support is needed before patterns harden.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in the required and optional fields as instructed. Required fields are denoted by a asterisk symbol (\*).
-2. Be honest and accurate in your feedback to provide valuable insights for team improvement.
+Complete the survey privately and candidly based on what you have observed so far, not on how you hope the team will perform. Start with the factual fields (team name, date, size), then work through the rating scales by choosing the single best fit. Use the short free-text fields to give one concrete example for strengths, challenges, and needed support.
 
 ## Field-by-Field Explanation
 
-* **Team Members**: Enter the names and roles of team members.
-* **Manager Name**: Enter the name of the team manager.
-* **Team Performance**: Select one of the following options to indicate the team's overall performance: **Excellent**, **Good**, or **Fair**.
-* **Team Collaboration**: Select one or more of the following options to indicate the team's collaboration level: **High**, **Medium**, or **Low**.
-* **Communication Effectiveness**: Enter a numerical value representing the team's communication effectiveness (e.g., 8/10).
-* **Overall Perception**: Enter your overall perception of the team (e.g., "The team is performing well and is highly engaged.").
-* **Time Management**: Enter a numerical value representing the team's time management (e.g., 9/10).
-* **Task Orientation**: Select a date for the task orientation (e.g., "2022-02-15").
-* **Team Leadership**: Select one of the following options to indicate the team leadership level: **Strong**, **Average**, or **Weak**.
-* **Team Dynamics**: Select one or more of the following options to indicate the team's dynamics: **High**, **Medium**, or **Low**.
-* **Work Process**: Enter a description of the team's work process (e.g., "Well-structured and efficient").
-* **Communication Channels**: Enter the channels used for team communication (e.g., email, phone, or in-person meetings).
-* **Feedback and Correction**: Select one of the following options to indicate the team's feedback and correction process: **Strong**, **Average**, or **Weak**.
-* **Team Development**: Select one or more of the following options to indicate the team's development level: **High**, **Medium**, or **Low**.
-* **Decision Making**: Enter a description of the team's decision-making process (e.g., "Collaborative and participatory").
-* **Performance Evaluation**: Enter a description of the team's performance evaluation process (e.g., "Regular and constructive").
-* **Team Satisfaction**: Select one or more of the following options to indicate the team's satisfaction level: **High**, **Medium**, or **Low**.
-* **Conflict Resolution**: Select one of the following options to indicate the team's conflict resolution level: **Strong**, **Average**, or **Weak**.
-* **Communication Quality**: Select one or more of the following options to indicate the team's communication quality: **High**, **Medium**, or **Low**.
-* **Adaptability**: Select one or more of the following options to indicate the team's adaptability level: **High**, **Medium**, or **Low**.
+* **Team Name** (`team_name`, text, required): Official team name as it appears in your organization.
+* **Manager Name** (`manager_name`, text, optional): Direct manager or accountable lead for this team.
+* **Assessment Date** (`assessment_date`, date, required): Date you are completing the survey.
+* **Team Size** (`team_size`, number, optional): Count of active members currently assigned.
+* **Overall Team Performance** (`team_performance`, select_one, required): Single best rating of early performance.
+* **Team Collaboration** (`team_collaboration`, select_one, required): How well members work together.
+* **Communication Effectiveness** (`communication_effectiveness`, select_one, required): Overall clarity, timeliness, and openness of communication.
+* **Overall Perception of Team Health** (`overall_perception`, text, optional): One or two sentences summarizing how the team feels right now.
+* **Team Leadership** (`team_leadership`, select_one, optional): Quality of direction and support the team receives.
+* **Team Dynamics** (`team_dynamics`, select_one, optional): Interpersonal climate and cohesion.
+* **Work Process Clarity** (`work_process_clarity`, text, optional): Whether goals, roles, and workflows are understood.
+* **Primary Communication Channels** (`communication_channels`, text, optional): Tools and meetings the team relies on most.
+* **Feedback and Correction Culture** (`feedback_culture`, select_one, optional): How openly feedback is given and received.
+* **Decision Making Approach** (`decision_making`, text, optional): How choices are made, for example collaboratively, by lead, or ad hoc.
+* **Team Satisfaction** (`team_satisfaction`, select_one, optional): Current morale and engagement level.
+* **Conflict Resolution** (`conflict_resolution`, select_one, optional): How disagreements are handled.
+* **Adaptability to Change** (`adaptability`, select_one, optional): Resilience when priorities shift.
+* **Biggest Strength Right Now** (`biggest_strength`, text, optional): One concrete strength with a brief example.
+* **Biggest Challenge Right Now** (`biggest_challenge`, text, optional): One pressing challenge with a brief example.
+* **Support Needed** (`support_needed`, text, optional): Specific resources, training, or changes that would help.
 
-Note: Please be as detailed and accurate as possible when providing feedback. Your input will help the team improve its performance and dynamics.
+## Before publishing
+
+Decide whether responses should be anonymous or attributed and configure your collection method to match; mixed anonymity undermines trust. Share with participants how results will be used, who will see them, and how long they will be kept, and avoid collecting sensitive personal information beyond the team context. This is a perception survey, not a formal performance evaluation, so do not use a single response to make promotion, compensation, or disciplinary decisions. Customize the rating scales and free-text prompts to your organization's language before rollout.

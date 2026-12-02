@@ -1,6 +1,6 @@
 # Care Plan Meeting Template - Help Guide
 ## Purpose
-This form is used to document and track care plan meetings between healthcare professionals and patients. It captures essential information about the patient's condition, goals, and treatment plans, ensuring a comprehensive and coordinated care approach.
+The Care Plan Meeting Template documents the care plan discussions held between a patient's care team and the patient or their family. Care coordinators, physicians, and nursing staff use it to record attendees, review the patient's diagnosis, goals, medications, therapy needs, and follow-up appointments during the meeting. It collects the meeting details, patient status and goals, treatment and service decisions, and the action items each team member owns afterward.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -133,3 +133,9 @@ Document who completed this care plan meeting template.
 * Document any changes or modifications to the patient's treatment plan.
 * Review and update the care plan regularly to ensure the patient's goals and needs are met.
 * Communicate with the patient and their care team to ensure a coordinated approach to care.
+
+## Before publishing
+- This template records meeting notes and decisions; it is not a substitute for the patient's official medical record, nor does it by itself satisfy your organization's clinical documentation or billing requirements. Confirm with your compliance or health-information-management team how meeting notes should be filed and retained.
+- The consent question captures a yes/no record of consent to the care plan discussed at the meeting; it does not replace a formal informed-consent process, which must follow your facility's policies and applicable law.
+- Responses contain protected health information (names, date of birth, medical record number, diagnoses). Confirm that submissions are stored securely, access is limited to the care team, and retention matches your organization's policy and any applicable privacy or medical-records laws.
+- Have a physician or clinical leader review the meeting-type options and clinical terminology so they match the vocabulary your care teams actually use, avoiding jargon that does not translate to billing or the medical record.

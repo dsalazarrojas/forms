@@ -1,108 +1,101 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: dentin_characteristics_quiz
+    title: Dentin Characteristics Quiz
     pages:
     - id: 1
-      name: dentin_properties
-      label: What is dentin
-      hint: null
-      type: text
+      name: quiz_intro
+      label: About This Quiz
+      hint: Read this overview before you start - it explains the purpose and time needed
+      type: note
       options: []
       required: false
     - id: 2
-      name: dentin_functions
-      label: Dentin Functions
-      hint: null
-      type: select_multiple
+      name: dentin_definition
+      label: Which Best Describes Dentin?
+      hint: Select the most accurate definition
+      type: select_one
       options:
-      - Microcrystalline
-      - Ground
-      - Dentine
-      - Tubles
-      - Others
-      required: false
+      - Mineralized tissue beneath enamel and cementum that surrounds the pulp
+      - Soft tissue that forms the gum surface
+      - The hard outer coating of the crown only
+      - A type of dental adhesive used for fillings
+      required: true
     - id: 3
-      name: dentin_location
-      label: Location of dentin
-      hint: null
-      type: select_one
+      name: dentin_functions
+      label: What Are Key Functions of Dentin?
+      hint: Select all that apply
+      type: select_multiple
       options:
-      - Pulp
-      - Enamel
-      - Cervical
-      - Others
-      required: false
+      - Supports enamel and helps absorb chewing forces
+      - Protects the dental pulp
+      - Transmits sensory stimuli such as temperature
+      - Produces saliva
+      required: true
     - id: 4
-      name: dentin_color
-      label: Dentin color
-      hint: null
+      name: dentin_location
+      label: Where Is Dentin Located in the Tooth?
+      hint: Select one answer
       type: select_one
       options:
-      - Blue
-      - White
-      - Grey
-      - Others
-      required: false
+      - Between enamel/cementum and the pulp chamber
+      - Only at the tip of the root
+      - On the outer surface of the gums
+      - Inside the periodontal ligament only
+      required: true
     - id: 5
-      name: dentin_structure
-      label: Dentin structure
-      hint: null
+      name: dentin_color
+      label: What Is the Typical Color of Dentin?
+      hint: Choose the closest description
       type: select_one
       options:
-      - Scleral
-      - Tubular
-      - Compact
-      - Others
-      required: false
+      - Pale yellow to light yellow-brown
+      - Bright blue-white
+      - Deep red
+      - Transparent
+      required: true
     - id: 6
-      name: dentin_removal
-      label: Dentin removal
-      hint: null
-      type: select_multiple
+      name: dentin_structure
+      label: Which Structural Feature Is Characteristic of Dentin?
+      hint: Select one
+      type: select_one
       options:
-      - Using a high-speed bur
-      - Using a drill
-      - Using an airway
-      - Others
-      required: false
+      - Dentinal tubules containing odontoblast processes
+      - Completely solid and non-porous structure
+      - Honeycomb of large air spaces
+      - Layers of keratinized cells
+      required: true
     - id: 7
-      name: dentin_removal_risks
-      label: Risks during dentin removal
-      hint: null
+      name: dentin_sensitivity
+      label: Why Can Exposed Dentin Cause Sensitivity?
+      hint: Select all that apply
       type: select_multiple
       options:
-      - Fracture
-      - Root resorption
-      - Infection
-      - Others
+      - Fluid movement within dentinal tubules stimulates nerves
+      - Enamel loss or gum recession exposes tubule openings
+      - Dentin is harder than enamel so it cracks easily
+      - Dentin contains taste buds that react to temperature
       required: false
     - id: 8
-      name: dentin_characteristics_quiz_results
-      label: Quiz results
-      hint: null
-      type: text
-      options: []
+      name: dentin_clinical_note
+      label: 'Clinical Relevance: When Might Dentin Knowledge Matter?'
+      hint: Select all relevant contexts
+      type: select_multiple
+      options:
+      - Planning restorative treatments and bonding
+      - Assessing tooth sensitivity and caries depth
+      - Explaining post-operative sensitivity to patients
+      - Choosing the color of orthodontic brackets only
       required: false
     - id: 9
-      name: quiz_questions
-      label: How did you find this quiz?
-      hint: null
+      name: quiz_feedback
+      label: How Helpful Was This Quiz for Your Learning?
+      hint: Your feedback helps improve future quizzes
       type: select_one
       options:
-      - Helpful
-      - Not helpful
       - Very helpful
-      - Others
+      - Somewhat helpful
+      - Not helpful
+      - Too difficult
+      - Too easy
       required: false

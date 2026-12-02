@@ -1,36 +1,34 @@
-# judgment_review_request_form - Help Guide
+# Judgment Review Request Form - Help Guide
+
 ## Purpose
-This form is used to request a review of a judgment, which is a critical process in the legal system. It helps to ensure that the judgment is accurate and fair.
+
+This form is used to request a review of a judgment that has been issued in your case. It is for a party to the case, or someone acting on their behalf, to ask the relevant court or body to look again at a decision they believe was made in error. The form collects the case details, the reason for the review, and the outcome you are seeking so the request can be assessed in an organized way.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the case number of the judgment you wish to review.
-2. Provide the name of the reviewer who will review the judgment.
-3. Select the review date for the judgment.
-4. Specify the type of review you are requesting (optional).
-5. Provide a reason for the review (optional).
-6. Select the status of the review (optional).
-7. Add any comments about the review.
-8. Enter the name of the person submitting the request.
-9. Enter the name of the person or organization the request is submitted to.
-10. Enter the ID for the review request.
-11. Select the date the request was submitted.
-12. Optionally, select the status of the review.
-13. Optionally, select whether the review request has been updated.
+1. Enter your name and a valid contact email so the reviewing body can reach you about the request.
+2. Provide the case or docket number and the name of the court or authority that issued the judgment, along with the judgment date.
+3. Choose the type of review you are requesting, then explain in detail why you are asking for it, including the specific points you believe were in error.
+4. Optionally describe the outcome you are seeking and paste a link to any supporting documents.
+5. Confirm the date of your request, then submit the form.
 
 ## Field-by-Field Explanation
-- **Case Number** (`case_number`, required): This field is used to identify the specific case being reviewed. Please enter the correct case number.
-- **Reviewer Name** (`reviewer_name`, required): This field is used to select the person reviewing the judgment. Please enter the correct name of the reviewer.
-- **Review Date** (`review_date`, required): This field is used to select the date of the review. Please enter the date in the correct format (DD/MM/YYYY).
-- **Request Type** (`request_type`, optional): This field determines the type of review requested. Select "Yes" if you are requesting a review, and "No" if you are not requesting a review.
-- **Reason for Review** (`reason_for_review`, optional): This field provides a clear explanation for the review. If a reason is not provided, it will be left blank.
-- **Review Status** (`review_status`, optional): This field determines the status of the review. Select "Active" if the review is active, and "Inactive" if it is not active.
-- **Comments** (`comments`, required): This field is used to add any comments or feedback about the review.
-- **Submitted By** (`submitted_by`, required): This field is used to enter the name of the person submitting the request.
-- **Submitted To** (`submitted_to`, required): This field is used to enter the name of the person or organization the request is submitted to.
-- **Review Request ID** (`review_request_id`, required): This field is used to enter the ID for the review request.
-- **Submitted On** (`submitted_on`, required): This field is used to select the date the request was submitted.
-- **Review Date** (`review_date`, optional): This field is used to select an additional review date (if necessary).
-- **Review Status Updated** (`review_status_updated`, optional): This field determines whether the review status has been updated. Select "Active" if the status has been updated, and "Inactive" if it has not.
-- **Review Request Updated** (`review_request_updated`, optional): This field determines whether the review request has been updated. Select "Yes" if it has been updated, and "No" if it has not.
+
+- **Requester Name** (text, required): Your full legal name as it appears in the case.
+- **Contact Email** (email, required): Where the reviewing body can send updates about your request.
+- **Case Number** (text, required): The case or docket number assigned to the judgment.
+- **Court or Body That Issued the Judgment** (text, required): Which court or authority handed down the decision.
+- **Judgment Date** (date, required): The date the judgment was issued.
+- **Type of Review Request** (select_one, required): Whether you are asking for a full review, a reconsideration, a clarification, or something else.
+- **Reason for Review** (text, required): The specific grounds for your request — what you believe was wrong and why.
+- **Desired Outcome** (text, optional): What result you are asking the review to produce, if known.
+- **Supporting Document Link** (text, optional): A link to relevant supporting material. Provide only material that is directly relevant and that you are permitted to share.
+- **Date of Request** (date, required): The date you submit the request.
+
+## Before Publishing
+
+- Submitting this form records an internal request for review. It does not, by itself, modify, overturn, or pause the enforcement of any judgment, and it does not replace filing a formal motion, appeal, or other legal step if one is required by the applicable court rules or laws.
+- Review and appeal windows are often strict and are usually measured from the judgment date. Confirm the applicable deadlines with the court or a qualified legal professional before relying on this form to protect your rights.
+- Do not include other people's personal data, privileged material, or confidential information in the reason field. If you must provide such material, follow the appropriate secure process instead.
+- Check how completed requests are accepted and how the response will be delivered, since this form may not be an officially recognized method of filing in every jurisdiction.
+- Nothing in this form is legal advice.

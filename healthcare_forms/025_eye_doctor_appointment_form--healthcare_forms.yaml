@@ -1,113 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: eye_doctor_appointment_form
+    title: Eye Doctor Appointment Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the first name of the patient.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the last name of the patient.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Enter an email address where we can send appointment reminders and confirmations.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: doctor_name
-      label: Doctor Name
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where the clinic can reach you about your appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: appointment_time
-      label: Appointment Time
-      hint: null
+      name: appointment_type
+      label: Appointment Type
+      hint: Choose the type of appointment you need.
+      type: select_one
+      options:
+      - Comprehensive eye exam
+      - Contact lens fitting
+      - Follow-up visit
+      - Glasses prescription check
+      - Emergency visit
+      required: true
+    - id: 6
+      name: preferred_date
+      label: Preferred Appointment Date
+      hint: Pick the date that works best for you from the calendar.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: preferred_time
+      label: Preferred Appointment Time
+      hint: Choose the time slot that works best for you. The clinic will confirm availability.
       type: select_one
       options:
       - 9:00 AM
+      - 10:00 AM
+      - 11:00 AM
       - 1:00 PM
+      - 2:00 PM
       - 3:00 PM
-      required: false
-    - id: 6
-      name: appointment_date
-      label: Appointment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: appointment_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      - 4:00 PM
+      required: true
     - id: 8
-      name: doctor_department
-      label: Doctor Department
-      hint: null
+      name: doctor_preference
+      label: Preferred Doctor
+      hint: If you have a specific eye doctor you would like to see, enter their name here.
       type: text
       options: []
       required: false
     - id: 9
-      name: appointment_duration
-      label: Appointment Duration
-      hint: null
-      type: number
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Enter the name of your vision or health insurance provider, if applicable.
+      type: text
       options: []
       required: false
     - id: 10
-      name: patient_phone
-      label: Patient Phone
-      hint: null
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Briefly describe your eye concerns or what you would like to address during the visit.
       type: text
       options: []
       required: false
     - id: 11
-      name: doctor_specialty
-      label: Doctor Specialty
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Add anything else the clinic should know, such as a preferred language or accessibility needs.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: doctor_availability
-      label: Doctor Availability
-      hint: null
-      type: select_multiple
-      options:
-      - Available
-      - Not Available
-      required: false
-    - id: 13
-      name: appointment_status
-      label: Appointment Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Confirmed
-      - Completed
-      required: false
-    - id: 14
-      name: appointment_type
-      label: Appointment Type
-      hint: null
-      type: select_multiple
-      options:
-      - New
-      - Follow-up
       required: false

@@ -1,157 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: tenant_records_release_form
+    title: Tenant Records Release Authorization
     pages:
     - id: 1
-      name: tenant_records_release_form_input_1_1
-      label: tenant_records_release_form_input_1_1
-      hint: null
+      name: tenant_name
+      label: Full Name of Tenant
+      hint: Your name as it appears on the lease, whether you are a current or former tenant.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: tenant_records_release_form_input_1_2
-      label: tenant_records_release_form_input_1_2
-      hint: null
-      type: number
+      name: property_address
+      label: Property Address
+      hint: The rental unit whose records this authorization covers.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: tenant_records_release_form_input_1_3
-      label: tenant_records_release_form_input_1_3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: tenant_records_release_form_input_1_4
-      label: tenant_records_release_form_input_1_4
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: tenant_records_release_form_input_1_5
-      label: tenant_records_release_form_input_1_5
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: tenant_records_release_form_input_1_6
-      label: tenant_records_release_form_input_1_6
-      hint: null
+      name: lease_start
+      label: Lease Start Date
+      hint: An approximate date is fine if you do not remember exactly.
       type: date
       options: []
       required: false
+    - id: 4
+      name: lease_end
+      label: Lease End Date
+      hint: Leave blank if you are still renting the unit.
+      type: date
+      options: []
+      required: false
+    - id: 5
+      name: recipient_name
+      label: Release To (Person or Organization)
+      hint: The specific party authorized to receive your records, for example a landlord, attorney, or agency.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: recipient_purpose
+      label: Purpose of Release
+      hint: Why the records are being requested. We release records only for the purpose stated here.
+      type: select_one
+      options:
+      - Rental application or housing assistance
+      - Legal proceeding or attorney request
+      - Government or housing agency request
+      - Employment or income verification
+      - Insurance claim
+      - Other
+      required: true
     - id: 7
-      name: tenant_records_release_form_input_1_7
-      label: tenant_records_release_form_input_1_7
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: records_scope
+      label: Records You Authorize Us to Release
+      hint: Tick only what you agree to share. Anything unticked stays confidential.
+      type: select_multiple
+      options:
+      - Lease agreements and amendments
+      - Rent payment history
+      - Security deposit accounting
+      - Maintenance and repair requests for my unit
+      - Move-in and move-out inspection reports
+      - Complaints or incident reports involving me
+      - My complete tenant file
+      required: true
     - id: 8
-      name: tenant_records_release_form_input_1_8
-      label: tenant_records_release_form_input_1_8
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: delivery_method
+      label: How Should Records Be Delivered?
+      hint: Choose one delivery method for the released documents.
+      type: select_one
+      options:
+      - Email to the address given below
+      - Postal mail to the recipient's address
+      - In-person pickup by the recipient with photo ID
+      - Secure download link sent to me
+      required: true
     - id: 9
-      name: tenant_records_release_form_input_1_9
-      label: tenant_records_release_form_input_1_9
-      hint: null
+      name: recipient_email
+      label: Recipient Email Address
+      hint: Required only if you chose email delivery above.
       type: email
       options: []
       required: false
     - id: 10
-      name: tenant_records_release_form_input_1_10
-      label: tenant_records_release_form_input_1_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: tenant_records_release_form_input_2_1
-      label: tenant_records_release_form_input_2_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: tenant_records_release_form_input_2_2
-      label: tenant_records_release_form_input_2_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: tenant_records_release_form_input_2_3
-      label: tenant_records_release_form_input_2_3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: tenant_records_release_form_input_2_4
-      label: tenant_records_release_form_input_2_4
-      hint: null
+      name: expiration
+      label: Authorization Expires
+      hint: How long this authorization stays valid.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: tenant_records_release_form_input_2_5
-      label: tenant_records_release_form_input_2_5
-      hint: null
-      type: select_multiple
+      - 30 days from the date signed
+      - 60 days from the date signed
+      - 90 days from the date signed
+      - Until I revoke it in writing
+      required: true
+    - id: 11
+      name: revocation_acknowledgement
+      label: Revocation Acknowledgement
+      hint: Your right to cancel this authorization before the records are released.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
-      name: tenant_records_release_form_input_2_6
-      label: tenant_records_release_form_input_2_6
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: tenant_records_release_form_input_2_7
-      label: tenant_records_release_form_input_2_7
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: tenant_records_release_form_input_2_8
-      label: tenant_records_release_form_input_2_8
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: tenant_records_release_form_input_2_9
-      label: tenant_records_release_form_input_2_9
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: tenant_records_release_form_input_2_10
-      label: tenant_records_release_form_input_2_10
-      hint: null
+      - I understand I may revoke this authorization in writing at any time before release
+      - Please contact me to explain how revocation works
+      required: true
+    - id: 12
+      name: tenant_signature
+      label: Typed Signature
+      hint: Typing your full legal name acts as your electronic signature on this authorization.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 13
+      name: signature_date
+      label: Date Signed
+      hint: The date you signed this authorization.
+      type: date
+      options: []
+      required: true

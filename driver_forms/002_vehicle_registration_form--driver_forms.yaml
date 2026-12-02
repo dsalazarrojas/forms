@@ -4,146 +4,117 @@ inputSchema:
     title: Vehicle Registration Form
     pages:
     - id: 1
-      name: vehicle_registration_form_first_page
-      label: first_page
-      hint: null
-      type: note
+      name: owner_name
+      label: Owner Name
+      hint: Enter the full name of the vehicle owner.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_registration_form_vehicles_owned
-      label: vehicle_owners
-      hint: null
-      type: select_one
-      options:
-      - Vehicle 1
-      - Vehicle 2
-      - Vehicle 3
-      required: false
+      name: owner_license_number
+      label: Driver's License Number
+      hint: Enter the number that appears on your driver's license.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: vehicle_registration_form_license_number
-      label: license_number
-      hint: Enter your driver's license number
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: vehicle_registration_form_vehicle_type
-      label: vehicle_type
-      hint: Select a vehicle type
+      name: vehicle_type
+      label: Vehicle Type
+      hint: Select the type of vehicle you are registering.
       type: select_one
       options:
       - Car
       - Motorcycle
       - Truck
-      required: false
+      required: true
+    - id: 4
+      name: vehicle_make
+      label: Vehicle Make
+      hint: Enter the make of the vehicle, such as Toyota or Ford.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: vehicle_registration_form_vehicle_model
-      label: vehicle_model
-      hint: null
+      name: vehicle_model
+      label: Vehicle Model
+      hint: Enter the model of the vehicle, such as Camry or F-150.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: vehicle_registration_form_vehicle_year
-      label: vehicle_year
-      hint: null
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Enter the year the vehicle was manufactured.
       type: number
       options: []
-      required: false
+      required: true
     - id: 7
-      name: vehicle_registration_form_vehicle_make
-      label: vehicle_make
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: vehicle_registration_form_vehicle_year
-      label: vehicle_year
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: vehicle_registration_form_vehicle_color
-      label: vehicle_color
-      hint: null
+      name: vehicle_color
+      label: Vehicle Color
+      hint: Select the primary color of the vehicle.
       type: select_one
       options:
       - Red
       - Blue
       - Green
+      - Black
+      - White
+      - Silver
+      - Other
       required: false
-    - id: 10
-      name: vehicle_registration_form_vehicle_condition
-      label: vehicle_condition
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Fair
-      - Good
-      required: false
-    - id: 11
-      name: vehicle_registration_form_vehicle_registration_number
-      label: vehicle_registration_number
-      hint: null
+    - id: 8
+      name: vehicle_vin
+      label: Vehicle Identification Number (VIN)
+      hint: Enter the 17-character VIN found on the vehicle or registration documents.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: vehicle_plate
+      label: License Plate Number
+      hint: Enter the license plate number of the vehicle.
       type: text
       options: []
       required: false
+    - id: 10
+      name: vehicle_condition
+      label: Vehicle Condition
+      hint: Select the overall condition of the vehicle.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: false
+    - id: 11
+      name: purchase_date
+      label: Purchase Date
+      hint: Enter the date the vehicle was purchased.
+      type: date
+      options: []
+      required: false
     - id: 12
-      name: vehicle_registration_form_vehiclevin
-      label: vehicle_VIN
-      hint: null
+      name: registration_number
+      label: Registration Number
+      hint: Enter the current registration number if the vehicle is already registered.
       type: text
       options: []
       required: false
     - id: 13
-      name: vehicle_registration_form_vehicle_plate
-      label: vehicle_plate
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: vehicle_registration_form_vehicle_year_purchased
-      label: vehicle_year_purchased
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: vehicle_registration_form_vehicle_purchase_date
-      label: vehicle_purchase_date
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: vehicle_registration_form_vehicle_license_expiration_date
-      label: vehicle_license_expiration_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: vehicle_registration_form_vehicle_registration_status
-      label: vehicle_registration_status
-      hint: null
+      name: registration_status
+      label: Registration Status
+      hint: Select the current registration status of the vehicle.
       type: select_one
       options:
       - Registered
       - Unregistered
       - Pending
-      required: false
-    - id: 18
-      name: vehicle_registration_form_vehicle_registration_number
-      label: vehicle_registration_number
-      hint: null
-      type: text
+      required: true
+    - id: 14
+      name: registration_expiration_date
+      label: Registration Expiration Date
+      hint: Enter the date the current registration expires.
+      type: date
       options: []
       required: false

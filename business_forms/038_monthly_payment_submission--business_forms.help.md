@@ -1,31 +1,19 @@
-The monthly payment submission form is used to collect information for payments made by customers on a monthly basis. This form can be used to track and record payments received from customers for accounting and financial purposes. When filling out the form, please ensure that you are submitting the correct information for the relevant month.
-
-The form is divided into several sections, each corresponding to a specific field.
-
-## monthly_payment_submission - Help Guide
-
+# Monthly Payment Submission Form - Help Guide
 ## Purpose
-The monthly payment submission form is used to collect and record payments from customers.
+This form records a monthly payment made by a customer so accounting and support teams can reconcile the amount to the correct account and period. It is used by customers and staff to document who paid, how much, when, and by what method. The form captures customer identity, payment details, and the billing period the payment applies to.
 
 ## How To Complete This Form
-1. Select the submission date for the payment from the calendar picker.
-2. Enter the payment amount.
-3. Select the payment method used for the transaction.
-4. Enter the customer ID.
-5. Enter the customer name.
+Enter the customer name and account ID exactly as they appear on the statement, then add the payment amount, date, and method. Enter the payment period this submission covers and the reference or confirmation number if you have one. Add any additional notes before submitting and keep a copy of your confirmation.
 
 ## Field-by-Field Explanation
+* **Customer Name** (`customer_name`, text, required): Full name or account holder name.
+* **Customer or Account ID** (`customer_id`, text, required): Account number or customer ID from the statement.
+* **Payment Amount** (`payment_amount`, number, required): Amount submitted, numbers only.
+* **Payment Date** (`payment_date`, date, required): Date the payment was made.
+* **Payment Method** (`payment_method`, select_one, required): Bank Draft, Check, Credit Card, or Online Transfer.
+* **Payment Period** (`payment_period`, text, required): Month and year covered, for example April 2026.
+* **Reference or Confirmation Number** (`reference_number`, text, optional): Transaction, check, or confirmation number if available.
+* **Additional Notes** (`additional_notes`, note, optional): Extra details or questions about the payment.
 
-* **Submission Date** (`submission_date`, Date, Required: false): Enter the date the payment was submitted.
-* **Payment Amount** (`payment_amount`, Number, Required: false): Enter the amount of the payment.
-* **Payment Method** (`payment_method`, Select One, Required: false): Select the method used for the payment (Bank Draft, Check, or Credit Card).
-* **Customer ID** (`customer_id`, Number, Required: false): Enter the customer's ID number.
-* **Customer Name** (`customer_name`, Text, Required: false): Enter the customer's name.
-
-**Tips**
-
-* Double-check that the submission date is correct to ensure that the payment is recorded in the correct month.
-* Be accurate when entering the customer ID and name to ensure that the payment is linked to the correct customer.
-* If a payment method is not selected, the payment will not be recorded correctly.
-
-Note: The form requires minimal information for simplicity and ease of use.
+## Before Publishing
+This form is a payment notification record; it does not move funds or confirm receipt — actual processing happens in your payment or banking system. Do not collect full card numbers, bank account numbers, or CVV codes through this form; use a PCI-compliant payment channel for the transaction itself and use this form only to record it. Ensure the payment period and method options match your billing cycle and that reference numbers are validated against your accounting records before marking a payment as received.

@@ -4,183 +4,120 @@ inputSchema:
     title: Trade School Student Discharge Form
     pages:
     - id: 1
-      name: student_information
-      label: student_information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: student_name
-      label: student_name
-      hint: null
+      label: Student Full Name
+      hint: The legal name of the student being discharged.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: student_id
-      label: student_id
-      hint: null
+      label: Student ID Number
+      hint: The student's official ID or enrollment number.
       type: number
+      options: []
+      required: true
+    - id: 3
+      name: email_address
+      label: Email Address
+      hint: The student's email for official discharge correspondence.
+      type: email
       options: []
       required: false
     - id: 4
-      name: program_start_date
-      label: program_start_date
-      hint: null
-      type: date
+      name: phone_number
+      label: Phone Number
+      hint: A contact number where the student can be reached.
+      type: text
       options: []
       required: false
     - id: 5
-      name: program_end_date
-      label: program_end_date
-      hint: null
-      type: date
+      name: program_name
+      label: Program Name
+      hint: The trade or technical program the student was enrolled in.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: reason_for_exit
-      label: reason_for_exit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: student_status
-      label: student_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: student_status_2
-      label: student_status_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: program_completion_status
-      label: program_completion_status
-      hint: null
-      type: select_one
-      options:
-      - Completed
-      - In Progress
-      - Not Started
-      required: false
-    - id: 10
       name: program_type
-      label: program_type
-      hint: null
+      label: Program Type
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Career and Technical
       - Technical
       - Other
+      required: true
+    - id: 7
+      name: program_start_date
+      label: Program Start Date
+      hint: The date the student began the program.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: program_end_date
+      label: Program End Date
+      hint: The original scheduled end date of the program.
+      type: date
+      options: []
       required: false
+    - id: 9
+      name: program_completion_status
+      label: Completion Status
+      hint: Whether the student completed the program.
+      type: select_one
+      options:
+      - Completed
+      - In Progress
+      - Not Started
+      required: true
+    - id: 10
+      name: exit_date
+      label: Discharge Date
+      hint: The date the student's enrollment ends.
+      type: date
+      options: []
+      required: true
     - id: 11
-      name: student_signature
-      label: student_signature
-      hint: null
+      name: student_status
+      label: Student Status
+      hint: The student's status at the time of discharge, such as withdrew or disenrolled.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: school_signature
-      label: school_signature
-      hint: null
+      name: reason_for_exit
+      label: Reason for Exit
+      hint: The reason the student is leaving the program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: student_signature
+      label: Student Signature
+      hint: The student's signature confirming the discharge details.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: time
-      label: time
-      hint: null
-      type: time
+      name: school_signature
+      label: School Representative Signature
+      hint: Signature of the school official processing the discharge.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: email_address
-      label: email_address
-      hint: null
-      type: email
+      name: date
+      label: Date Signed
+      hint: The date the discharge form was signed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 16
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: note
-      label: note
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Any final notes about the discharge.
       type: note
-      options: []
-      required: false
-    - id: 19
-      name: file
-      label: file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: file_2
-      label: file_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: student_name_2
-      label: student_name_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: student_id_2
-      label: student_id_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: program_start_date_2
-      label: program_start_date_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: program_end_date_2
-      label: program_end_date_2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: reason_for_exit_2
-      label: reason_for_exit_2
-      hint: null
-      type: text
       options: []
       required: false

@@ -1,157 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: hbcdjs_packages_enquiry
+    title: Event Package Enquiry Form
     pages:
     - id: 1
       name: event_type
       label: Event Type
-      hint: null
+      hint: Select the type of event you are planning.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Wedding
+      - Corporate Event
+      - Birthday
+      - Private Party
+      - Festival
+      - Other
+      required: true
     - id: 2
       name: event_name
-      label: event_name
-      hint: null
+      label: Event Name
+      hint: Enter a name for the event, such as the couple's names or the occasion.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: package_type
       label: Package Type
-      hint: null
+      hint: Select the package or packages you are interested in. You can choose more than one.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Standard Package
+      - Premium Package
+      - Deluxe Package
+      - Custom Package
+      required: true
     - id: 4
       name: number_of_guests
       label: Number of Guests
-      hint: null
+      hint: Enter the expected number of guests at the event.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
       name: date_of_event
       label: Date of Event
-      hint: null
+      hint: Enter the date of the event.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: time_of_event
       label: Time of Event
-      hint: null
+      hint: Enter the start time of the event.
       type: time
       options: []
-      required: false
+      required: true
     - id: 7
+      name: event_location
+      label: Event Location
+      hint: Enter the venue or location where the event will be held.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: event_description
       label: Event Description
-      hint: null
+      hint: Briefly describe the event and anything specific you need for it.
       type: text
       options: []
       required: false
-    - id: 8
+    - id: 9
       name: quote_request
-      label: Quote Request
-      hint: null
+      label: Would you like to request a quote?
+      hint: Select Yes if you want us to send you a quote for your event.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 9
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
+      name: quote_format
+      label: Preferred Quote Format
+      hint: Choose how you would prefer to receive your quote.
+      type: select_one
+      options:
+      - Email
+      - Phone Call
+      - Text Message
+      - PDF Document
       required: false
     - id: 11
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: quote_details
+      label: Quote Details
+      hint: Add any details you want included in or considered for your quote.
       type: text
       options: []
       required: false
     - id: 12
-      name: event_location
-      label: Event Location
-      hint: null
+      name: package_details
+      label: Package Details
+      hint: Describe any specific package elements or add-ons you are interested in.
       type: text
       options: []
       required: false
     - id: 13
-      name: quote_delivery
-      label: Quote Delivery
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_name
+      label: Contact Name
+      hint: Enter your full name so we know who to contact.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: quote_format
-      label: Quote Format
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_email
+      label: Contact Email
+      hint: Enter your email address for correspondence about your enquiry.
+      type: email
+      options: []
+      required: true
     - id: 15
-      name: quote_details
-      label: Quote Details
-      hint: null
+      name: contact_number
+      label: Contact Number
+      hint: Enter your phone number in case we need to reach you directly.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: quote_request_delivery
-      label: Quote Requested
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: package_type
-      label: Package
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: package_number
-      label: Package Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: package_status
-      label: Package Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: package_details
-      label: Package Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

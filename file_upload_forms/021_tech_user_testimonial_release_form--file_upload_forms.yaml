@@ -4,189 +4,92 @@ inputSchema:
     title: Tech User Testimonial Release Form
     pages:
     - id: 1
-      name: form_title
-      label: form title
-      hint: null
+      name: testimonial_title
+      label: Testimonial Title
+      hint: Give your testimonial a short heading, if you like.
       type: text
       options: []
       required: false
     - id: 2
-      name: file_upload
-      label: file upload
-      hint: null
+      name: author_name
+      label: Author Name
+      hint: Your full name, so we can credit you as the author of the testimonial.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: testimonial
-      label: testimonial
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Where we can confirm publication details and send you a copy of the release.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone_number
+      label: Phone Number
+      hint: An optional phone number if you prefer to be contacted that way.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: consent
-      label: consent
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
       required: false
     - id: 5
-      name: publish_testimonial
-      label: publish testimonial
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: testimonial
+      label: Testimonial
+      hint: Write your testimonial about the product or service and what it helped you accomplish.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: publish_testimonial_on
-      label: publish testimonial on
-      hint: null
-      type: date
+      name: testimonial_image_url
+      label: Testimonial Image URL
+      hint: Link to an image you would like to include with your testimonial, if any.
+      type: text
       options: []
       required: false
     - id: 7
-      name: testimonial_release
-      label: testimonial release
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: testimonial_image_alt_text
+      label: Testimonial Image Alt Text
+      hint: A text description of the image for accessibility and search engines.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: testimonial_image_upload
-      label: testimonial image upload
-      hint: null
+      name: testimonial_image_caption
+      label: Testimonial Image Caption
+      hint: An optional caption to display beneath the image.
       type: text
       options: []
       required: false
     - id: 9
-      name: release_image
-      label: release image
-      hint: null
+      name: consent
+      label: Consent
+      hint: Select Yes to give us permission to publish your testimonial.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: publish_image_on
-      label: publish image on
-      hint: null
+      name: publish_testimonial_on
+      label: Publish Testimonial On
+      hint: Your preferred publication date, if you have one.
       type: date
       options: []
       required: false
     - id: 11
-      name: testimonial_description
-      label: testimonial description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: terms_and_conditions
-      label: terms and conditions
-      hint: null
-      type: select_multiple
+      name: release_image
+      label: Release Image
+      hint: Select Yes to allow us to use the image with your testimonial across our channels.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 13
-      name: email_address
-      label: email address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone_number
-      label: phone number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: testimonial_image_url
-      label: testimonial image url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: testimonial_image_alt_text
-      label: testimonial image alt text
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: testimonial_image_caption
-      label: testimonial image caption
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: publish_testimonial
-      label: publish testimonial
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 12
+      name: terms_and_conditions
+      label: Terms and Conditions
+      hint: Select Yes to confirm you agree to the release terms. This is required before we can publish.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: publish_testimonial_url
-      label: publish testimonial url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: testimonial_image_url
-      label: testimonial image url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: testimonial_image_alt_text_url
-      label: testimonial image alt text url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: testimonial_image_caption_url
-      label: testimonial image caption url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: testimonial_image_tag_url
-      label: testimonial image tag url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: testimonial_image_credit_url
-      label: testimonial image credit url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: testimonial_image_source_url
-      label: testimonial image source url
-      hint: null
-      type: text
-      options: []
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true

@@ -1,235 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: promotional_email_authorization_form
+    title: Promotional Email Authorization Form
     pages:
     - id: 1
-      name: business_details
-      label: Business Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it to appear in communications.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: email_preferences
-      label: Email Preferences
-      hint: null
-      type: select_one
-      options:
-      - receive automated emails
-      - receive newsletter
-      - receive both
-      - no emails
-      - do not share
+      name: email_address
+      label: Email Address
+      hint: Enter the email address where you want to receive promotional messages.
+      type: email
+      options: []
       required: true
     - id: 3
       name: confirm_email
-      label: Confirm Email
-      hint: null
+      label: Confirm Email Address
+      hint: Re-enter the same email address to confirm it is correct.
       type: email
       options: []
       required: true
     - id: 4
-      name: confirm_email_repeat
-      label: Confirm Email (Repeat)
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 5
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Enter your phone number if you also want SMS updates (optional).
       type: text
       options: []
       required: false
+    - id: 5
+      name: subscription_preferences
+      label: What Would You Like to Receive?
+      hint: Select all types of updates you would like to receive.
+      type: select_multiple
+      options:
+      - Newsletter
+      - Product Updates
+      - Special Offers and Discounts
+      - Event Invitations
+      required: true
     - id: 6
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
+      name: email_frequency
+      label: Preferred Email Frequency
+      hint: Select how often you would like to hear from us.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Only for major updates
       required: false
     - id: 7
-      name: time_zone
-      label: Time Zone
-      hint: null
+      name: consent_acknowledgment
+      label: Consent Acknowledgment
+      hint: Confirm that you agree to receive promotional emails at the address provided.
       type: select_one
       options:
-      - est
-      - pst
-      - cdt
-      - edt
-      - cet
-      - gmt
-      required: false
+      - I agree to receive promotional emails and understand I can unsubscribe at any time
+      required: true
     - id: 8
-      name: marketing_outreach
-      label: Marketing Outreach
-      hint: null
-      type: select_multiple
+      name: data_sharing_preference
+      label: Data Sharing Preference
+      hint: Tell us whether your contact information may be shared with trusted partners.
+      type: select_one
       options:
-      - receive newsletter
-      - receive automated emails
-      - do not share
-      required: false
+      - Do not share my information outside your organization
+      - I agree my information may be shared with trusted partners as described in the privacy notice
+      required: true
     - id: 9
-      name: do_not_share
-      label: Do Not Share
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 10
-      name: marketing_preferences
-      label: Marketing Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - receive newsletter
-      - receive automated emails
-      required: false
-    - id: 11
-      name: do_not_contact
-      label: Do Not Contact
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 12
-      name: do_not_share_outside
-      label: Do Not Share Outside
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 13
-      name: do_share_outside
-      label: Do Share Outside
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 14
-      name: marketing_outreach_2
-      label: Marketing Outreach 2
-      hint: null
-      type: select_multiple
-      options:
-      - receive newsletter
-      - receive automated emails
-      - do not share
-      required: false
-    - id: 15
-      name: do_not_share_outside_2
-      label: Do Not Share Outside 2
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 16
-      name: marketing_outreach_repeat
-      label: Marketing Outreach (Repeat)
-      hint: null
-      type: select_multiple
-      options:
-      - receive newsletter
-      - receive automated emails
-      - do not share
-      required: false
-    - id: 17
-      name: do_not_share_outside_repeat
-      label: Do Not Share Outside (Repeat)
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: time_of_year
-      label: Time of Year
-      hint: null
-      type: time
+      name: signature_date
+      label: Date
+      hint: Select today's date to record when you gave this authorization.
+      type: date
       options: []
-      required: false
-    - id: 19
-      name: timezone
-      label: Timezone
-      hint: null
-      type: select_one
-      options:
-      - est
-      - pst
-      - cdt
-      - edt
-      - cet
-      - gmt
-      required: false
-    - id: 20
-      name: marketing_preferences_repeat
-      label: Marketing Preferences (Repeat)
-      hint: null
-      type: select_multiple
-      options:
-      - receive newsletter
-      - receive automated emails
-      required: false
-    - id: 21
-      name: do_not_share_outside_repeat_repeat
-      label: Do Not Share Outside Repeat Repeat
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: time_of_year_repeat
-      label: Time of Year (Repeat)
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: timezone_repeat
-      label: Time Zone (Repeat)
-      hint: null
-      type: select_one
-      options:
-      - est
-      - pst
-      - cdt
-      - edt
-      - cet
-      - gmt
-      required: false
-    - id: 24
-      name: marketing_outreach_repeat_repeat
-      label: Marketing Outreach Repeat Repeat
-      hint: null
-      type: select_multiple
-      options:
-      - receive newsletter
-      - receive automated emails
-      - do not share
-      required: false
-    - id: 25
-      name: do_share_outside_repeat_repeat
-      label: Do Share Outside (Repeat)
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      required: true

@@ -6,21 +6,21 @@ inputSchema:
     - id: 1
       name: patient_name
       label: Patient Name
-      hint: null
+      hint: Enter the full name of the patient completing the questionnaire.
       type: text
       options: []
       required: true
     - id: 2
-      name: age
-      label: Age
-      hint: null
-      type: number
+      name: patient_date_of_birth
+      label: Patient Date of Birth
+      hint: Select the patient's date of birth to help identify their record.
+      type: date
       options: []
       required: true
     - id: 3
       name: sex
       label: Sex
-      hint: null
+      hint: Select the patient's sex as recorded on their chart.
       type: select_one
       options:
       - Male
@@ -28,197 +28,171 @@ inputSchema:
       - Other
       required: true
     - id: 4
-      name: symptoms_duration
-      label: Symptoms Duration
-      hint: null
-      type: time
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date the questionnaire is completed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: eye_opening_pain
-      label: Eye Opening Pain
-      hint: null
-      type: number
+      name: clinician_name
+      label: Clinician Name
+      hint: Enter the name of the clinician or staff member overseeing the questionnaire.
+      type: text
       options: []
       required: false
     - id: 6
-      name: redness
-      label: Redness
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: symptom_light_sensitivity
+      label: Eyes That Are Sensitive to Light
+      hint: In the past week, how often have your eyes been sensitive to light?
+      type: select_one
+      options:
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      required: true
     - id: 7
-      name: stringiness
-      label: Stringiness
-      hint: null
-      type: select_multiple
+      name: symptom_gritty
+      label: Gritty or Sandy Feeling in the Eyes
+      hint: In the past week, how often have your eyes felt gritty or sandy?
+      type: select_one
       options:
-      - None
-      - Some
-      - A lot
-      required: false
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      required: true
     - id: 8
-      name: tear_distribution
-      label: Tear Distribution
-      hint: null
-      type: select_multiple
+      name: symptom_painful
+      label: Painful or Sore Eyes
+      hint: In the past week, how often have your eyes been painful or sore?
+      type: select_one
       options:
-      - Central
-      - Peripheral
-      - Both
-      required: false
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      required: true
     - id: 9
-      name: tearing
-      label: Tearing
-      hint: null
+      name: symptom_blurred
+      label: Blurred Vision
+      hint: In the past week, how often have you had blurred vision?
       type: select_one
       options:
-      - Constant
-      - Variable
-      - None
-      required: false
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      required: true
     - id: 10
-      name: fluctuation
-      label: Fluctuation
-      hint: null
-      type: select_multiple
+      name: symptom_poor_vision
+      label: Poor Vision
+      hint: In the past week, how often has your vision been poor?
+      type: select_one
       options:
-      - None
-      - Less
-      - A little
-      - A moderate amount
-      required: false
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      required: true
     - id: 11
-      name: foreign_body
-      label: Foreign Body
-      hint: null
-      type: select_multiple
+      name: function_reading
+      label: Reading Limited by Eye Problems
+      hint: In the past week, have eye problems limited you in reading?
+      type: select_one
       options:
-      - None
-      - Some
-      - A lot
-      required: false
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      - Not Applicable
+      required: true
     - id: 12
-      name: photophobia
-      label: Photophobia
-      hint: null
-      type: select_multiple
+      name: function_driving
+      label: Driving at Night Limited by Eye Problems
+      hint: In the past week, have eye problems limited you in driving at night?
+      type: select_one
       options:
-      - None
-      - Some
-      - A lot
-      required: false
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      - Not Applicable
+      required: true
     - id: 13
-      name: photophobia_description
-      label: Photophobia Description
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: function_computer
+      label: Working on a Computer Limited by Eye Problems
+      hint: In the past week, have eye problems limited you in working on a computer or a bank machine?
+      type: select_one
+      options:
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      - Not Applicable
+      required: true
     - id: 14
-      name: pain_with_puffing
-      label: Pain with Puffing
-      hint: null
+      name: function_tv
+      label: Watching TV Limited by Eye Problems
+      hint: In the past week, have eye problems limited you in watching television?
       type: select_one
       options:
-      - None
-      - Some
-      - A lot
-      required: false
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      - Not Applicable
+      required: true
     - id: 15
-      name: tearing_puffing
-      label: Tearing with Puffing
-      hint: null
+      name: environment_wind
+      label: Eye Discomfort in Windy Conditions
+      hint: In the past week, have your eyes felt uncomfortable in windy conditions?
       type: select_one
       options:
-      - None
-      - Some
-      - A lot
-      required: false
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      required: true
     - id: 16
-      name: tearing_puffing_duration
-      label: Tearing with Puffing Duration
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: environment_low_humidity
+      label: Eye Discomfort in Places With Low Humidity
+      hint: In the past week, have your eyes felt uncomfortable in places with low humidity?
+      type: select_one
+      options:
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      required: true
     - id: 17
-      name: photobobia
-      label: Photobobia
-      hint: null
-      type: select_multiple
+      name: environment_air_conditioning
+      label: Eye Discomfort in Air-Conditioned Rooms
+      hint: In the past week, have your eyes felt uncomfortable in air-conditioned rooms?
+      type: select_one
       options:
-      - None
-      - Some
-      - A lot
-      required: false
+      - All of the Time
+      - Most of the Time
+      - Half of the Time
+      - Some of the Time
+      - None of the Time
+      required: true
     - id: 18
-      name: tearing
-      label: Tearing
-      hint: null
-      type: select_one
-      options:
-      - Constant
-      - Variable
-      - None
-      required: false
-    - id: 19
-      name: fluctuation_with_puffing
-      label: Fluctuation with Puffing
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Some
-      - A little
-      - A moderate amount
-      required: false
-    - id: 20
-      name: fluctuation_with_puffing_duration
-      label: Fluctuation with Puffing Duration
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: redness
-      label: Redness
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: tearing_with_fluctuation
-      label: Tearing with Fluctuation
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Some
-      - A lot
-      required: false
-    - id: 23
-      name: pain_with_photophobia
-      label: Pain with Photophobia
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Some
-      - A lot
-      required: false
-    - id: 24
-      name: photophobia_duration
-      label: Photophobia Duration
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: photophobia_description
-      label: Photophobia Description
-      hint: null
+      name: clinician_notes
+      label: Clinician Notes
+      hint: Add scoring notes or any other observations the clinician wants to record with this questionnaire.
       type: note
       options: []
       required: false

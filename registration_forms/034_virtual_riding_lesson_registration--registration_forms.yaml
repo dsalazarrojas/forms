@@ -4,88 +4,62 @@ inputSchema:
     title: Virtual Riding Lesson Registration
     pages:
     - id: 1
-      name: lesson_signup_form
-      label: Riding Lesson Sign Up
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: rider_details
-      label: Name
-      hint: null
+      name: rider_name
+      label: Rider Name
+      hint: Enter the full name of the rider taking the lesson.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: rider_details
+      required: true
+    - id: 2
+      name: email
       label: Email
-      hint: null
+      hint: Enter a working email address where we can send the lesson link and confirmation.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone
+      hint: Enter a phone number in case we need to reach you about your booking. Optional.
+      type: text
       options: []
       required: false
     - id: 4
-      name: rider_details
-      label: Phone
-      hint: null
-      type: text
-      options: []
+      name: riding_level
+      label: Riding Level
+      hint: Select your riding level so the instructor can plan the lesson.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Prefer Not to Say
       required: false
     - id: 5
       name: preferred_date
       label: Preferred Date
-      hint: null
+      hint: Select the date you would like the lesson to take place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: preferred_time
       label: Preferred Time
-      hint: null
+      hint: Select the time you would like the lesson to begin.
       type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: note
+      name: preferred_instructor
+      label: Preferred Instructor
+      hint: Enter the name of a specific instructor you would like to book with, if you have one. Optional.
+      type: text
       options: []
       required: false
     - id: 8
-      name: instructor_details
-      label: Instructor Details
-      hint: null
+      name: session_notes
+      label: Session Notes
+      hint: Tell the instructor about your goals, equipment, or anything specific you want to work on. Optional.
       type: text
-      options: []
-      required: false
-    - id: 9
-      name: instructor_details
-      label: Trainer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: instructor_details
-      label: School
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: signup_date
-      label: Signup Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: signup_time
-      label: Signup Time
-      hint: null
-      type: time
       options: []
       required: false

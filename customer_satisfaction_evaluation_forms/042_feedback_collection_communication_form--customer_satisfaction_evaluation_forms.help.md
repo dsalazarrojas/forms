@@ -1,29 +1,34 @@
-# feedback_collection_communication_form - Help Guide
+# Customer Feedback and Response Request - Help Guide
+
 ## Purpose
-The purpose of this form is to collect feedback from customers about their experiences with our company.
+
+Customers and clients use this form to send us feedback, suggestions, or complaints about any part of their experience with us. Alongside your comments you tell us which topic your feedback falls under and how you would prefer we respond. Every submission is acknowledged within two business days and routed to the team that can act on it.
+
 ## How To Complete This Form
-1. Fill out the form with your contact information, which includes your Company Name, Participant Name, Email Address, Phone Number, Date of Visit, Time of Visit, and any other relevant details.
-2. Choose the preferred method of communication to respond to your feedback.
-3. Select the channel through which feedback will be collected, which could be via web, mailchimp, or other.
-4. Optionally, you can provide your Participant ID and Employee ID for identification purposes.
-5. Finally, type your feedback in the text box provided.
+
+1. Tell us who you are and, if applicable, the company or account the feedback concerns.
+2. Pick the category that best fits your feedback so it reaches the right team.
+3. Write your feedback with as much detail as you can, including dates and locations if relevant.
+4. Choose how you would like us to get back to you, then submit.
 
 ## Field-by-Field Explanation
-* **Company Name** (`company_name`, Text, Required): Enter the name of the company you are contacting.
-* **Participant Name** (`participant_name`, Text, Required): Enter your name or the name of the participant providing feedback.
-* **Feedback** (`feedback`, Note, Required): This is a text box where you can type your feedback, suggestions, or complaints.
-* **Email** (`email`, Email, Required): Enter your email address where we can contact you to discuss your feedback.
-* **Phone** (`phone`, Text, Required): Enter your phone number where we can contact you to discuss your feedback.
-* **Date of Visit** (`date_of_visit`, Date, Required): Enter the date of your visit to our office or location.
-* **Time of Visit** (`time_of_visit`, Time, Required): Enter the time of your visit to our office or location.
-* **Communication Method** (`communication_method`, Select One, Required): Choose how you would like to receive a response to your feedback, which can be phone, email, or in person.
-* **Feedback Collection Channel** (`feedback_collection_channel`, Select One, Required): Choose the channel through which feedback will be collected, which can be web, mailchimp, or other.
-* **Participant ID** (`participant_id`, Text, Optional): This is an optional field for identification purposes.
-* **Employee ID** (`employee_id`, Text, Optional): This is an optional field for identification purposes.
 
-## Tips
-* Make sure to provide accurate contact information so we can respond to your feedback efficiently.
-* Be specific when providing feedback, as it will help us to understand your concerns better.
-* If you have any additional information or attachments that support your feedback, please attach them to the email or provide them in person.
+* **Company Name**: Optional. Your employer or the business account this feedback relates to, if one applies.
+* **Your Name**: Who is sending this feedback.
+* **Your Feedback**: The main event: write your comments, suggestions, or complaint with specifics.
+* **Email Address**: Where our response will be sent.
+* **Phone Number**: Optional. Include this if you would like a call instead of, or in addition to, email.
+* **Date of Visit**: Optional. When you visited or interacted with us, if your feedback is about a specific occasion.
+* **Time of Visit**: Optional. Roughly what time that interaction happened.
+* **Preferred Response Method**: How you would like us to reply: phone, email, or in person.
+* **Feedback Category**: The topic that best fits, such as product quality, staff experience, billing, or a suggestion.
+* **Account or Case Number**: Optional. Your customer, member, or case number so we can pull up relevant records.
+* **Staff Member Involved**: Optional. The name of any employee your feedback praises or raises concerns about.
 
-Note: The provided YAML contains a mix of fields for contact information, feedback collection method, and other optional fields. The form is designed to be user-friendly and straightforward, with each field having a clear label and description.
+## Before Publishing
+
+- Set up routing before launch: each Feedback Category should have a named owner who receives submissions, or the categories are just decoration.
+- Staff-related feedback can affect real people's jobs; decide who sees those submissions and follow a fair, documented review process.
+- Publish your acknowledgment and resolution timeframes next to the form, and actually meet them; silence after a complaint erodes more trust than the original problem.
+- State in your privacy notice how long feedback and contact details are kept and who can access them.
+- If you want file attachments (photos of damaged products, receipts), confirm your form platform supports uploads; this template collects text only.

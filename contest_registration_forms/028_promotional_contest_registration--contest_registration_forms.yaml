@@ -1,191 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: promotional_contest_registration
+    title: Promotional Contest Registration Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Matches the identification you would present to claim a prize.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Prize claims are verified against your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Receives your entry confirmation and any winner notice.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: birthday
-      label: Birthday
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: The fastest way to reach you about a win; unclaimed-prize timelines start from first contact attempt.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: date_of_birth
+      label: Date of Birth
+      hint: Confirms you meet the minimum age in the official rules. Used only for eligibility verification.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: company
-      label: Company
-      hint: null
+      name: street_address
+      label: Street Address
+      hint: Your residential address, used for eligibility checks and shipping physical prizes.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: city
       label: City
-      hint: null
+      hint: Part of your residential address.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: state_or_province
+      label: State or Province
+      hint: Some promotions cannot be offered in every jurisdiction; this is checked against the rules.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: state
-      label: State
-      hint: null
+      name: postal_code
+      label: ZIP or Postal Code
+      hint: Completes your address for eligibility checks and delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: zip
-      label: Zip
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: promotion_selected
+      label: Promotion You Are Entering
+      hint: The specific giveaway this entry counts toward. Submit a separate form for each additional promotion.
+      type: select_one
+      options:
+      - Win a Year of Freebies
+      - Free Business Services Giveaway
+      - Free Products Giveaway
+      - Win a Car
+      - Win a Trip
+      required: true
     - id: 11
-      name: message
-      label: Message
-      hint: null
-      type: text
-      options: []
+      name: referral_source
+      label: How Did You Hear About This Contest
+      hint: Optional. Helps the sponsor understand which channels reach entrants.
+      type: select_one
+      options:
+      - In Store
+      - Social Media
+      - Email
+      - Friend or Family
+      - Other
       required: false
     - id: 12
-      name: promotion
-      label: Promotion
-      hint: null
+      name: message_or_question
+      label: Message or Question
+      hint: Optional. Anything unusual about your entry that the sponsor should know.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: marketing_consent
+      label: Marketing Emails
+      hint: Optional. Declining does not affect your entry in any way.
       type: select_one
       options:
-      - win a year of freebies
-      - free biz services
-      - free products
-      - win a car
-      - win a trip
-      required: true
-    - id: 13
-      name: entry_date
-      label: Entry Date
-      hint: null
-      type: date
-      options: []
+      - Yes, send me offers and news
+      - No, contact me only about this contest
       required: false
     - id: 14
-      name: contest_type
-      label: Contest Type
-      hint: null
-      type: select_multiple
-      options:
-      - single entry
-      - multiple entries
-      - both
-      required: true
-    - id: 15
-      name: prize_type
-      label: Prize Type
-      hint: null
+      name: rules_acceptance
+      label: Official Rules Acceptance
+      hint: Confirm before submitting.
       type: select_one
       options:
-      - gift card
-      - gift card bundle
-      - free services
+      - I have read and accept the official rules, including eligibility limits and the winner notification process
       required: true
-    - id: 16
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: entry_limit
-      label: Entry Limit
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: winner_limit
-      label: Winner Limit
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: draw_date
-      label: Draw Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: prize_description
-      label: Prize Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: rules
-      label: Rules
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: terms_of_service
-      label: Terms Of Service
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: legal_disclaimers
-      label: Legal Disclaimers
-      hint: null
-      type: text
-      options: []
-      required: false

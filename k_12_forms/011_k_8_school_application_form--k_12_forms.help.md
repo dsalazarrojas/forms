@@ -1,38 +1,35 @@
-# reported_k8_school_application_form - Help Guide
+# K-8 Student Enrollment Application Form - Help Guide
 ## Purpose
-This form is used to collect information for K-8 school enrollment applications.
+
+This form is for parents or guardians to apply for a student's enrollment at a K-8 school. It collects the student's name, date of birth, requested grade level, and application type (new, existing, or transfer), plus the family's home address and the parent or guardian's contact information. The school uses this information to review the application, confirm eligibility for the requested grade, and communicate next steps with the family.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-1. Fill in all required fields marked with * (e.g., Student Name, Grade Level, Student Status).
-2. If you are the parent, please fill in your name, address, and employment status.
-3. If you are the student, please fill in your name, address, email, phone number, and birthdate.
-4. Select the relevant school and its type from the options provided.
-5. Provide any additional information in the Student Notes and Parent Notes fields if necessary.
+
+1. Enter the student's full legal name and date of birth.
+2. Select the grade level the student is applying to enter and the application type.
+3. If the student is transferring, enter their current or previous school name.
+4. Provide the student's email and phone if they have them, and the family's home address.
+5. Enter the parent or guardian's full name, email, and phone number.
+6. Optionally indicate the parent or guardian's employment status and add any notes about the student or the application.
+7. Review the information and submit.
 
 ## Field-by-Field Explanation
-* **Student Name** (`student_name`, required): Enter the name of the student.
-* **Parent Name** (`parent_name`, required): Enter the name of the parent.
-* **Student Address** (`student_address`, optional): Enter the address of the student, if applicable.
-* **Parent Address** (`parent_address`, optional): Enter the address of the parent, if applicable.
-* **Birthdate** (`birthdate`, optional): Enter the birthdate of the student.
-* **Student Schools** (`student_schools`, required, select_one): Select the school where the student is currently enrolled or applying to.
-* **Parent Employed** (`parent_employed`, required, select_one): Select the employment status of the parent.
-* **Student Email** (`student_email`, optional, email): Enter the email address of the student.
-* **Student Phone** (`student_phone`, optional): Enter the phone number of the student.
-* **Grade Level** (`grade_level`, required, select_one): Select the grade level of the student (e.g., 1st, 2nd, 3rd).
-* **Student Notes** (`student_notes`, optional): Add any additional notes about the student.
-* **Parent Notes** (`parent_notes`, optional): Add any additional notes about the parent.
-* **Student Education** (`student_education`, optional): Enter any relevant educational background or qualifications.
-* **Parent Education** (`parent_education`, optional): Enter any relevant educational background or qualifications of the parent.
-* **School Name** (`school_name`, optional): Enter the name of the school.
-* **School Email** (`school_email`, optional, email): Enter the email address of the school.
-* **School Phone** (`school_phone`, optional): Enter the phone number of the school.
-* **Grade Level 2** (`grade_level2`, optional, select_one): Select the grade level of the school (e.g., High, Low).
-* **Student Status** (`student_status`, required, select_multiple): Select the status of the student (e.g., New Student, Existing Student, Transfer Student).
-* **School Status** (`school_status`, optional, select_multiple): Select the status of the school (e.g., Active, Inactive).
-* **School Type** (`school_type`, required, select_one): Select the type of school (e.g., Primary, Secondary).
-* **School Level** (`school_level`, required, select_one): Select the level of the school (e.g., K-1, K-2, etc.).
-* **School Start Date** (`school_start_date`, optional): Enter the date the student started at school.
-* **School End Date** (`school_end_date`, optional): Enter the date the student ended at school.
-* **School Status 2** (`school_status`, optional, select_multiple): Select the status of the school (e.g., Active, Inactive).
+
+* **Student Full Name**: Enter the student's full legal name as it appears on official records.
+* **Date of Birth**: Select the student's date of birth.
+* **Grade Level Applying For**: Select the grade the student is applying to enter.
+* **Application Type**: Select whether the student is new to the school, currently enrolled, or transferring from another school.
+* **Current or Previous School**: If the student is transferring or has attended another school, enter that school's name.
+* **Student Email**: Enter the student's email address, if they have one.
+* **Student Phone**: Enter the student's phone number, if applicable, including the area code.
+* **Home Address**: Enter the family's home address, including street, city, state, and ZIP code.
+* **Parent or Guardian Full Name**: Enter the full name of the parent or guardian submitting this application.
+* **Parent or Guardian Email**: Enter the email address where we should send enrollment updates.
+* **Parent or Guardian Phone**: Enter the best phone number to reach the parent or guardian, including the area code.
+* **Parent or Guardian Employment Status**: Select the parent or guardian's employment status.
+* **Additional Information About the Student**: Share anything you want the school to know about the student, such as interests or special circumstances.
+* **Additional Information From the Parent or Guardian**: Add any other information you want to include with the application.
+
+## Before Publishing
+
+This form collects personal information about a minor, so review your school's privacy policy and make sure families know how this data is stored, who can access it, and how long it is kept. Confirm what supporting documents families must provide (proof of residence, birth certificate, immunization records, or prior school transcripts) and tell them what is required before enrollment is finalized - this form only collects basic contact and enrollment information. Check whether your district has specific enrollment timelines or grade-placement requirements and state them in your confirmation message so families know what happens next. Decide who reviews each application and how families will be notified of the enrollment decision, and make sure the contact email and phone are monitored.

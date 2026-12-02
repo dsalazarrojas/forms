@@ -6,188 +6,111 @@ inputSchema:
     - id: 1
       name: page_one
       label: Fan Coil Unit Inspection Checklist
-      hint: null
-      type: text
+      hint: Record the condition of each fan coil unit during your inspection. Complete the required fields for every unit you inspect.
+      type: note
       options: []
       required: false
     - id: 2
       name: fan_coil_unit_id
       label: Fan Coil Unit ID
-      hint: null
+      hint: Enter the unit's unique ID or tag number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: building_location
       label: Building Location
-      hint: null
+      hint: Enter the building name or address where the unit is installed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: room_number
       label: Room Number
-      hint: null
+      hint: Enter the room or zone number served by this unit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: air_handler_type
       label: Air Handler Type
-      hint: null
+      hint: Select the configuration of the unit.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Horizontal
+      - Vertical
+      - Ceiling Cassette
+      - Other
       required: false
     - id: 6
       name: fan_coil_unit_capacity
-      label: Fan Coil Unit Capacity
-      hint: null
+      label: Unit Capacity (kW)
+      hint: Enter the rated cooling or heating capacity in kilowatts, if known.
       type: number
       options: []
       required: false
     - id: 7
       name: inspection_date
       label: Inspection Date
-      hint: null
+      hint: Select the date this inspection was performed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: next_inspection
-      label: Next Inspection
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: condition_status
+      label: Overall Unit Condition
+      hint: Rate the overall condition of the unit at the time of inspection.
+      type: select_one
+      options:
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: issues_found
+      label: Issues Found
+      hint: Describe any faults, leaks, noise, or performance issues you observed.
+      type: text
       options: []
       required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: true
-    - id: 13
-      name: reason_for_status_change
-      label: Reason for Status Change
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: last_inspection_by
-      label: Last Inspection By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: equipment_last_inspection_date
-      label: Equipment Last Inspection Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: maintenance_due_date
-      label: Maintenance Due Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: maintenance_performed
-      label: Maintenance Performed
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
       name: maintenance_status
       label: Maintenance Status
-      hint: null
+      hint: Select the maintenance status for this unit.
       type: select_one
       options:
       - Not Started
       - In Progress
       - Completed
       required: true
-    - id: 19
-      name: last_maintenance_by
-      label: Last Maintenance By
-      hint: null
+    - id: 11
+      name: maintenance_due_date
+      label: Maintenance Due Date
+      hint: Select the date maintenance is due or was completed.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: assigned_to
+      label: Assigned To
+      hint: Enter the name of the technician or team responsible for follow-up work.
       type: text
       options: []
       required: false
-    - id: 20
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: assigned_to_maintenance_team
-      label: Assigned To Maintenance Team
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
+    - id: 13
       name: priority
       label: Priority
-      hint: null
+      hint: Set the priority for any required follow-up work.
       type: select_one
       options:
       - High
       - Medium
       - Low
       required: false
-    - id: 24
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: sub_category
-      label: Sub Category
-      hint: null
+    - id: 14
+      name: notes
+      label: Inspection Notes
+      hint: Add any additional observations or recommendations.
       type: text
       options: []
       required: false

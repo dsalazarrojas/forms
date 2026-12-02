@@ -1,30 +1,32 @@
-This form is designed to collect information from users for self-service purposes, allowing them to provide their feedback, acknowledge their identity, and potentially provide additional information such as email and phone numbers. The form is likely used to gather data for internal use, possibly for analysis or reporting. 
+# Self-Checkout Instructions Acknowledgment Form - Help Guide
 
-</thinking>
-
-# self_checkout_instructions_form - Help Guide
 ## Purpose
-The "self_checkout_instructions_form" is a form designed to collect feedback and information from users for self-service purposes.
+
+This form records that a shopper has read the self-checkout instructions posted at the kiosk and accepts responsibility for scanning and paying for items correctly. Retail staff use it at stores piloting or rolling out self-service lanes, both to capture acknowledgments and to gather honest feedback about which steps confuse people. Shoppers can also leave contact details if they would like a reply from the store team.
 
 ## How To Complete This Form
-1. The form has multiple pages, but only one is currently available (page 1).
-2. Click on the page title or any field to navigate to the next page.
-3. Complete each field as prompted:
-   - **Self-Checkout Form** (`self_checkout_form`, text, optional): Provide a brief description of your self-checkout experience.
-   - **Feedback** (`feedback`, text, optional): Share any feedback or comments about your experience.
-   - **Acknowledgment** (`acknowledgment`, text, optional): Verify that you are aware of the data collection process.
-   - **Email** (`email`, email, optional): Enter your email address (if you want to be contacted).
-   - **Phone** (`phone`, text, optional): Enter your phone number (if you want to be contacted).
-   - **Self-Checkout Guided Instructions** (`self_checkout_guidance`, text, optional): Provide additional details about your self-checkout experience.
-   - **Self-Checkout Confusion** (`self_checkout_confusion`, text, optional): Explain any confusion you had during the self-checkout process.
-   - **Data Collection** (`data_collection`, text, optional): Describe how you feel about data collection during the self-checkout process.
+
+1. Enter the **Store or Kiosk Location** you used.
+2. Read the on-screen or posted self-checkout instructions first, then write your **Acknowledgment Statement** confirming you understood them.
+3. Share your **Overall Experience Feedback** — good or bad, both help.
+4. List any **Steps You Found Confusing** and your **Suggestions for Improving Instructions**.
+5. Add your **Email Address** or **Phone Number** only if you want a reply.
+6. Complete the **Data Use Consent** line so the store knows it may store and act on your response.
 
 ## Field-by-Field Explanation
-* **Self-Checkout Form** (`self_checkout_form`, text, optional): This field is a text entry for you to describe your self-checkout experience. Please be as brief or detailed as you need to be.
-* **Feedback** (`feedback`, text, optional): Share any comments or thoughts you have about your experience with the self-checkout process. This can be positive, negative, or neutral feedback.
-* **Acknowledgment** (`acknowledgment`, text, optional): Verify that you understand that data is collected during the self-checkout process. Please acknowledge that you are aware of this.
-* **Email** (`email`, email, optional): Enter a valid email address if you want to be contacted for further information or clarification. Please note that email addresses are case-sensitive and should follow the standard email format.
-* **Phone** (`phone`, text, optional): Enter a valid phone number if you want to be contacted for further information or clarification. Please note that phone numbers should follow the standard E.164 format.
-* **Self-Checkout Guided Instructions** (`self_checkout_guidance`, text, optional): Provide additional details or guidance on how you completed the self-checkout process. This can be helpful for future improvements.
-* **Self-Checkout Confusion** (`self_checkout_confusion`, text, optional): Describe any confusion or difficulties you experienced during the self-checkout process. This helps us understand areas for improvement.
-* **Data Collection** (`data_collection`, text, optional): Express your concerns or feelings about data collection during the self-checkout process. Please be honest and open.
+
+* **Store or Kiosk Location** (`self_checkout_form`): Branch name or kiosk number, so feedback reaches the right store team.
+* **Data Use Consent** (`data_collection`): Type your full name to confirm the store may store this response and contact you about it. Without this line, staff cannot follow up even if you left contact details.
+* **Acknowledgment Statement** (`acknowledgment`): Your confirmation that you read the instructions, scanned every item, and accept responsibility for an accurate checkout.
+* **Email Address** (`email`): Optional. Only used to respond to your feedback.
+* **Phone Number** (`phone`): Optional. Only used to respond to your feedback.
+* **Suggestions for Improving Instructions** (`self_checkout_guidance`): What you would change about the wording, screen flow, or signage.
+* **Steps You Found Confusing** (`self_checkout_confusion`): The exact step where you got stuck — scanning produce, bagging areas, payment errors, receipts.
+* **Overall Experience Feedback** (`feedback`): Anything else about the visit worth telling the store.
+
+## Before Publishing
+
+* Post the form's QR code or link directly on each kiosk and confirm the linked instructions match what the acknowledgment references — shoppers should never acknowledge instructions they cannot see.
+* Make clear this form is not a support channel: payment failures or stuck transactions still need a staff member immediately.
+* Say how long responses and contact details are kept, and honor the Data Use Consent line by deleting entries left blank rather than treating them as permission.
+* Review the confusion reports monthly and update the kiosk instructions when several shoppers flag the same step.

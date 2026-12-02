@@ -1,60 +1,39 @@
-# vending_contract_agreement - Help Guide
+# Vending Machine Contract Agreement Form - Help Guide
+
 ## Purpose
-The vending contract agreement form is used to collect and manage data for vending contracts within a business or organization.
+This form records the terms of a vending machine agreement between a business or property owner and a vending operator. It captures the machine and its location, the contract dates, the agreed commission or fee and how often it is paid, and what each party is responsible for. An authorized signer completes and dates it so both sides have a written record of the deal.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+Follow these steps to record the agreement:
 
-1. Select the machine ID from the provided list.
-2. Enter the contract start date.
-3. Enter the contract end date.
-4. Specify the payment terms.
-5. Specify the responsibilities of both parties.
-6. Select the vending operator.
-7. Specify the location of the vending machine.
-8. Enter the contract duration.
-9. Select the payment method.
-10. Specify the payment frequencies.
-11. Enter the payment terms frequency.
-12. Enter the payment amount.
-13. Specify the payment schedule.
-14. Select the contract type.
-15. Specify the contract version.
-16. Specify any notes about payment terms.
-17. Specify any notes about payment frequencies.
-18. Specify any notes about payment schedule.
-19. Specify any notes about the contract.
-20. Select the contract signers.
-21. Enter the contract sign date.
-22. Specify any notes about the contract end date.
-23. Specify any notes about the contract start date.
-24. Specify any notes about the contract duration.
-25. Specify any notes about payment terms.
+1. Enter the Business or Property Name and the specific Machine Location.
+2. Enter the Vending Operator and the Machine Serial or ID for the machine covered.
+3. Set the Contract Start Date and Contract End Date.
+4. Optionally, enter the agreed Commission or Fee as a number, and choose the Payment Frequency.
+5. Describe the Operator Responsibilities and the Property Owner Responsibilities so both sides know their obligations.
+6. Optionally, add any Additional Terms or Notes.
+7. Enter the Authorized Signer and Signature Date, then click Submit.
 
 ## Field-by-Field Explanation
 
-* **Machine ID (1)**: Select the unique ID for the vending machine from the provided list.
-* **Contract Start Date (2)**: Enter the date the contract is scheduled to start.
-* **Contract End Date (3)**: Enter the date the contract is scheduled to end.
-* **Payment Terms (4)**: Specify the payment terms, such as frequency and amount.
-* **Responsibilities (5)**: Specify the responsibilities of both parties involved.
-* **Vending Operator (6)**: Select the individual or entity managing the vending machine.
-* **Location (7)**: Specify the location of the vending machine.
-* **Contract Duration (8)**: Enter the length of the contract.
-* **Payment Method (9)**: Select the method of payment for the contract.
-* **Payment Frequencies (10)**: Specify the payment frequencies, such as weekly or monthly.
-* **Payment Terms Frequency (11)**: Specify the frequency of payment terms.
-* **Payment Amount (12)**: Enter the payment amount.
-* **Payment Schedule (13)**: Specify the payment schedule, such as bi-weekly.
-* **Contract Type (14)**: Select the type of contract.
-* **Contract Version (15)**: Enter the contract version number.
-* **Payment Terms Notes (16)**: Specify any additional notes about payment terms.
-* **Payment Frequencies Notes (17)**: Specify any additional notes about payment frequencies.
-* **Payment Schedule Notes (18)**: Specify any additional notes about payment schedule.
-* **Contract Notes (19)**: Specify any additional notes about the contract.
-* **Contract Signers (20)**: Select the individuals or entities signing the contract.
-* **Contract Sign Date (21)**: Enter the date the contract is signed.
-* **Contract End Notes (22)**: Specify any additional notes about the contract end date.
-* **Contract Start Notes (23)**: Specify any additional notes about the contract start date.
-* **Contract Duration Notes (24)**: Specify any additional notes about the contract duration.
-* **Payment Terms Notes (25)**: Specify any additional notes about payment terms.
+* **Business or Property Name**: The location where the machine will operate.
+* **Machine Location**: The exact placement within the property, so both parties agree on where it sits.
+* **Vending Operator**: The company or person responsible for running the machine.
+* **Machine Serial or ID**: Identifies which machine the agreement covers.
+* **Contract Start Date / Contract End Date**: When the agreement begins and when it ends or renews.
+* **Commission or Fee**: Optional. The percentage or fixed amount paid to the property for the machine.
+* **Payment Frequency**: How often the commission or fee is paid, such as weekly or monthly.
+* **Operator Responsibilities**: What the operator does, such as stocking, cleaning, maintenance, and repairs.
+* **Property Owner Responsibilities**: What the property provides, such as power, access, and space.
+* **Additional Terms or Notes**: Optional. Extra agreements such as notice periods or exclusivity.
+* **Authorized Signer / Signature Date**: Who is signing and when, confirming both sides accept the terms.
+
+## Before publishing
+This form records agreed terms but is not a substitute for a legally reviewed contract, so do not describe it as such and have your legal team review the final agreement before both parties rely on it. Make sure the Payment Frequency options match how payments are actually made and that the binding commission or fee is confirmed in writing, since the field is optional. Decide where signed agreements are stored and how both parties receive a copy. Confirm that the person completing the form is authorized to sign on behalf of their company, and note any utilities or access arrangements in the responsibilities fields before publishing.
+
+## Tips
+* Fill out the responsibilities fields specifically, since vague obligations are hard to enforce.
+* Confirm the machine serial and location with the actual machine before submitting.
+* Have both parties review the completed form before signing.
+* Keep a copy of the signed agreement with your other contract records.
+* If you have questions about the terms, consult a legal professional rather than guessing.

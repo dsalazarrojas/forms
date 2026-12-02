@@ -1,90 +1,61 @@
-# return_to_training_waiver - Help Guide
+# Return To Training Consent And Safety Waiver - Help Guide
+
 ## Purpose
+
+Participants use this form when resuming physical or technical training after a break, an injury, or a long absence. It collects a short health declaration — conditions, medications, limitations, allergies, and environment sensitivities — plus the dates of your last session and planned return. Coaches use these answers to scale your first sessions safely, and your signature confirms you accept the program's terms and safety guidelines.
 
 ## How To Complete This Form
 
-To complete this form, follow the steps below:
-
-1. **What is your name?**
-	* Enter your name as it appears on your official identification.
-2. **Contact Information**
-	* Provide your contact information, including your address and phone number.
-3. **How did you become aware of this form?**
-	* Briefly describe how you came across this form.
-4. **Date of Last Training Session**
-	* Enter the date of your last training session.
-5. **Date to Return to Training**
-	* Enter the date you are scheduled to return to training.
-6. **Terms and Conditions**
-	* Read and acknowledge that you understand the terms and conditions of your training.
-7. **Safety Guidelines**
-	* Read and acknowledge that you understand the safety guidelines of your training.
-8. **First Time Returning to Training**
-	* Select whether this is your first time returning to training or if you have previously returned.
-9. **Previous Training Experience**
-	* Briefly describe any previous training experiences.
-10. **Medical Conditions**
-	* List any medical conditions that may impact your ability to participate in the training.
-11. **Medications**
-	* List any medications you are currently taking.
-12. **Physical Limitations**
-	* Describe any physical limitations you have that may impact your ability to participate in the training.
-13. **Support or Assistance**
-	* Describe any support or assistance you may need during the training.
-14. **Loud Noises or Vibrations**
-	* Indicate whether you are sensitive to loud noises or vibrations.
-15. **Physical Activity**
-	* Describe any physical activity you are able to perform.
-16. **Allergies or Sensitivities**
-	* List any allergies or sensitivities you have.
-17. **Mask Wearing**
-	* Indicate whether you are able to wear a mask during the training.
-18. **Physical Limitations with Mask**
-	* Describe any physical limitations you have while wearing a mask.
+1. Enter your name, contact details, and the dates of your last session and planned return.
+2. Complete the health declaration honestly, including anything that could affect safe participation.
+3. Read the terms and safety guidelines summarized on the form, confirm your agreement choice, and sign with a date.
 
 ## Field-by-Field Explanation
 
-* **What is your name?** (page_1)
-	+ A text field where you can enter your name as it appears on your official identification.
-* **Contact Information** (page_2)
-	+ A text field where you can provide your contact information, including your address and phone number.
-* **How did you become aware of this form?** (page_3)
-	+ A text field where you can describe how you came across this form.
-* **Date of Last Training Session** (page_4)
-	+ A date field where you can enter the date of your last training session.
-* **Date to Return to Training** (page_5)
-	+ A date field where you can enter the date you are scheduled to return to training.
-* **Terms and Conditions** (page_6)
-	+ A text field where you can read and acknowledge that you understand the terms and conditions of your training.
-* **Safety Guidelines** (page_7)
-	+ A text field where you can read and acknowledge that you understand the safety guidelines of your training.
-* **First Time Returning to Training** (page_8)
-	+ A select_one field where you can select whether this is your first time returning to training or if you have previously returned.
-* **Previous Training Experience** (page_9)
-	+ A text field where you can briefly describe any previous training experiences.
-* **Medical Conditions** (page_10)
-	+ A text field where you can list any medical conditions that may impact your ability to participate in the training.
-* **Medications** (page_11)
-	+ A text field where you can list any medications you are currently taking.
-* **Physical Limitations** (page_12)
-	+ A text field where you can describe any physical limitations you have that may impact your ability to participate in the training.
-* **Support or Assistance** (page_13)
-	+ A text field where you can describe any support or assistance you may need during the training.
-* **Loud Noises or Vibrations** (page_14)
-	+ A select_multiple field where you can indicate whether you are sensitive to loud noises or vibrations.
-* **Physical Activity** (page_15)
-	+ A text field where you can describe any physical activity you are able to perform.
-* **Allergies or Sensitivities** (page_16)
-	+ A text field where you can list any allergies or sensitivities you have.
-* **Mask Wearing** (page_17)
-	+ A checkbox field where you can indicate whether you are able to wear a mask during the training.
-* **Physical Limitations with Mask** (page_18)
-	+ A text field where you can describe any physical limitations you have while wearing a mask.
+* **Full Name** (full_name, Text, required):
+	+ Enter your name as it appears on your official identification.
+* **Contact Information** (contact_information, Text, required):
+	+ Provide a phone number or email where the training team can reach you before sessions.
+* **Emergency Contact** (emergency_contact, Text, required):
+	+ Give the name and phone number of someone to call if you are injured during training.
+* **Date Of Last Training Session** (page_4, Date, required):
+	+ Enter the date of your most recent session so coaches can judge how long you have been away.
+* **Planned Return Date** (page_5, Date, required):
+	+ Enter the date you expect to resume training.
+* **Terms And Conditions** (page_6, Note, optional):
+	+ Read the program terms summarized here, covering attendance, fees, and code of conduct.
+* **Safety Guidelines** (page_7, Note, optional):
+	+ Read the safety rules summarized here, including warm-up requirements and reporting injuries to staff.
+* **Returned To Training Before** (page_8, Select One, required):
+	+ Choose Yes if you have come back from a previous break, or No if this is your first return.
+* **Previous Training Experience** (page_9, Text, optional):
+	+ Briefly describe any earlier training with this or another program.
+* **Medical Conditions** (page_10, Text, required):
+	+ List conditions that could affect safe participation, such as asthma, epilepsy, or a recent surgery. Write None if none apply.
+* **Medications** (page_11, Text, optional):
+	+ Only include medications that could affect participation, such as an inhaler or insulin.
+* **Physical Limitations** (page_12, Text, required):
+	+ Describe limits on lifting, standing, or repetitive movement that coaches should plan around. Write None if none apply.
+* **Support Or Assistance Needed** (page_13, Text, optional):
+	+ Describe any help you need during sessions, such as modified equipment or extra breaks.
+* **Environment Sensitivities** (page_14, Select Multiple, required):
+	+ Select everything that applies: loud noises, vibrations, confined spaces, or none of these.
+* **Current Activity Level** (page_15, Text, optional):
+	+ Briefly describe the exercise you currently do each week so coaches can set your starting intensity.
+* **Allergies Or Sensitivities** (page_16, Text, required):
+	+ List food, insect, or material allergies staff should know about. Write None if none apply.
+* **Able To Wear A Mask** (page_17, Select One, required):
+	+ Choose Yes or No depending on whether you can comfortably wear a mask during indoor drills.
+* **Limitations While Wearing A Mask** (page_18, Text, optional):
+	+ If masks affect your breathing or comfort, describe what staff should watch for.
+* **Waiver Acknowledgment** (waiver_acknowledgment, Select One, required):
+	+ Select "I agree" to accept the terms and safety guidelines and confirm the information above is accurate.
+* **Signature Date** (signature_date, Date, required):
+	+ Enter the date you sign this waiver.
 
-## Tips
+## Before Publishing
 
-* Be honest and accurate when filling out this form.
-* If you are unsure about any of the questions, please ask for clarification.
-* If you have any medical conditions or physical limitations, please provide detailed descriptions.
-* If you have any questions or concerns, please contact the training administrators.
-* This form is designed to help ensure your safety and effectiveness during the training.
+- This form is a safety declaration, not a medical clearance. Ask participants with significant health risks to provide a doctor's note before their first session back.
+- Completed forms contain health information. Store them privately and share them only with coaches who need the details.
+- Have a lawyer review the waiver language. Signing this form does not by itself release the program from all liability in every situation.
+- Keep mask and PPE expectations aligned with your facility's current policy, and update this form whenever that policy changes.

@@ -12,180 +12,189 @@
 inputSchema:
   type: object
   properties:
-    title: dermal_filler_treatment_record_form
+    title: Dermal Filler Treatment Record Form
     pages:
     - id: 1
-      name: page_1
-      label: Page 1
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: Enter the patient's legal full name as it appears on their photo ID.
       type: text
       options: []
       required: true
     - id: 2
-      name: page_2
-      label: Page 2
-      hint: null
-      type: text
+      name: patient_date_of_birth
+      label: Patient Date of Birth
+      hint: Select the patient's date of birth using the calendar picker.
+      type: date
       options: []
       required: true
     - id: 3
-      name: page_3
-      label: Page 3
-      hint: null
+      name: patient_contact_phone
+      label: Patient Contact Phone
+      hint: Enter a phone number where the patient can be reached for follow-up.
       type: text
       options: []
       required: true
     - id: 4
-      name: page_4
-      label: Page 4
-      hint: null
-      type: text
+      name: patient_email
+      label: Patient Email
+      hint: Provide an email address if you will send appointment reminders.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 5
-      name: page_5
-      label: Page 5
-      hint: null
-      type: text
+      name: treatment_date
+      label: Treatment Date
+      hint: Select the date the dermal filler treatment was performed.
+      type: date
       options: []
       required: true
     - id: 6
-      name: page_6
-      label: Page 6
-      hint: null
+      name: practitioner_name
+      label: Practitioner Name
+      hint: Enter the name of the clinician who performed the treatment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: page_7
-      label: Page 7
-      hint: null
+      name: clinic_name
+      label: Clinic or Facility Name
+      hint: Enter the clinic, salon, or facility where the treatment took place.
       type: text
       options: []
       required: false
     - id: 8
-      name: page_8
-      label: Page 8
-      hint: null
+      name: filler_product
+      label: Filler Product Name
+      hint: Enter the brand and product name of the filler used, for example Restylane or Juvederm.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: page_9
-      label: Page 9
-      hint: null
+      name: filler_lot_number
+      label: Filler Lot Number
+      hint: Enter the lot or batch number printed on the filler vial so the product can be traced.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: page_10
-      label: Page 10
-      hint: null
+      name: filler_amount_ml
+      label: Amount Injected (mL)
+      hint: Enter the total volume injected in milliliters, for example 1.0.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: page_11
-      label: Page 11
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: treatment_area
+      label: Treatment Area
+      hint: Select every area treated with filler.
+      type: select_multiple
+      options:
+      - Lips
+      - Cheeks
+      - Nasolabial folds
+      - Chin
+      - Jawline
+      - Tear troughs
+      - Forehead
+      - Hands
+      - Other
+      required: true
     - id: 12
-      name: page_12
-      label: Page 12
-      hint: null
-      type: text
-      options: []
+      name: injection_technique
+      label: Injection Technique
+      hint: Select whether the filler was delivered with a needle, a cannula, or both.
+      type: select_one
+      options:
+      - Needle
+      - Cannula
+      - Both
       required: false
     - id: 13
-      name: page_13
-      label: Page 13
-      hint: null
+      name: anesthetic_used
+      label: Anesthetic or Numbing Used
+      hint: Note any topical or injected anesthetic used, if applicable.
       type: text
       options: []
       required: false
     - id: 14
-      name: page_14
-      label: Page 14
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: contraindications_checked
+      label: Contraindications and Precautions
+      hint: Select any contraindications identified before treatment. This list supports your screening notes and is not a substitute for a clinical assessment.
+      type: select_multiple
+      options:
+      - Pregnancy or breastfeeding
+      - Known allergy to filler components
+      - Active infection at the treatment site
+      - Bleeding disorder or blood-thinning medication
+      - Autoimmune condition
+      - None identified
+      required: true
     - id: 15
-      name: page_15
-      label: Page 15
-      hint: null
+      name: known_allergies
+      label: Known Allergies
+      hint: List any allergies relevant to the treatment, or enter None.
       type: text
       options: []
       required: false
     - id: 16
-      name: page_16
-      label: Page 16
-      hint: null
+      name: medical_history_notes
+      label: Medical History Notes
+      hint: Add any relevant medical history or current medications that could affect the treatment.
       type: text
       options: []
       required: false
     - id: 17
-      name: page_17
-      label: Page 17
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: informed_consent_obtained
+      label: Informed Consent Obtained
+      hint: Confirm the patient was told about benefits, risks, and aftercare and agreed to the procedure.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not documented
+      required: true
     - id: 18
-      name: page_18
-      label: Page 18
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: adverse_reactions_observed
+      label: Adverse Reactions Observed
+      hint: Select any reaction noticed during or immediately after the procedure.
+      type: select_one
+      options:
+      - None
+      - Bruising
+      - Swelling
+      - Redness
+      - Lumps or nodules
+      - Suspected vascular occlusion
+      - Other
+      required: true
     - id: 19
-      name: page_19
-      label: Page 19
-      hint: null
+      name: post_treatment_instructions
+      label: Post-Treatment Instructions Given
+      hint: Summarize the aftercare instructions provided to the patient, for example avoid heat and heavy exercise for 24 hours.
       type: text
       options: []
-      required: false
+      required: true
     - id: 20
-      name: page_20
-      label: Page 20
-      hint: null
-      type: text
-      options: []
+      name: follow_up_scheduled
+      label: Follow-Up Appointment Scheduled
+      hint: Indicate whether a review appointment was booked.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 21
-      name: page_21
-      label: Page 21
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other observations or remarks not captured above.
       type: text
       options: []
       required: false
     - id: 22
-      name: page_22
-      label: Page 22
-      hint: null
+      name: practitioner_signature
+      label: Practitioner Signature
+      hint: Type the name of the clinician to acknowledge that this record is accurate. Typing a signature does not replace a wet-ink or regulated electronic signature where one is required.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: page_23
-      label: Page 23
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: page_24
-      label: Page 24
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: page_25
-      label: Page 25
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

@@ -1,40 +1,31 @@
 # Employee Branding Workshop Registration Form - Help Guide
+
 ## Purpose
-This form is used to register participants for the Employee Branding Workshop. It gathers essential information about each participant, including name, email, job title, department, and other relevant details. The information collected will be used for workshop planning and execution.
+This form registers employees for an internal employer branding workshop. It collects attendee contact and role information, preferred session and date, experience level, and any dietary or accessibility needs so the organizers can manage enrollment, tailor content, and arrange logistics.
 
 ## How To Complete This Form
-1. Fill out the form completely and accurately.
-2. Make sure to enter your correct email address, as it will be used for communication related to the workshop.
-3. If you need help with any field, refer to the field-by-field explanation below.
+Enter your name, work email, job title, and department, then choose your preferred session and date. Add your experience level and learning goals, note any catering or accessibility requirements, and confirm your agreement to the workshop terms before submitting.
 
 ## Field-by-Field Explanation
-- **First Name** (`first_name`, `text`, required): Enter your first name as it appears on your official documents.
-- **Last Name** (`last_name`, `text`, required): Enter your last name as it appears on your official documents.
-- **Email** (`email`, `email`, required): Enter a valid email address that can be used for communication.
-- **Job Title** (`job_title`, `text`, required): Enter your official job title.
-- **Department** (`department`, `text`, required): Enter your department name.
-- **Date Of Birth** (`date_of_birth`, `date`, required): Enter your date of birth in the correct format (DD/MM/YY).
-- **Workshop Date** (`workshop_date`, `date`, required): Enter the date of the workshop you are registering for.
-- **Time** (`time`, `time`, required): Enter the workshop time (HH:MM AM/PM).
-- **Workshop Time** (`workshop_time`, `time`, required): Enter the duration of the workshop you are registering for.
-- **Phone** (`phone`, `text`, required): Enter your contact phone number.
-- **Select One** (`select_one`, `select_one`, required): Choose one of the options provided.
-- **Select Multiple** (`select_multiple`, `select_multiple`, required): Choose multiple options from the list.
-- **Note** (`note`, `note`, required): Add any relevant comments or notes about your registration.
-- **Date** (`date`, `date`, required): Enter your date of birth in the correct format (DD/MM/YY).
-- **Time** (`time`, `time`, required): Enter the time for your availability.
-- **Decimal** (`decimal`, `number`, required): Enter a decimal value.
-- **Integer** (`integer`, `number`, required): Enter an integer value.
-- **Email** (`email`, `email`, required): Enter a valid email address that can be used for communication.
-- **Address** (`address`, `text`, required): Enter your contact address.
-- **City** (`city`, `text`, required): Enter your city name.
-- **State** (`state`, `text`, required): Enter your state name.
-- **Zip** (`zip`, `number`, required): Enter your zip or postal code.
-- **Country** (`country`, `text`, required): Enter your country name.
-- **Comments** (`comments`, `text`, required): Add any comments about your registration.
-- **Terms and Conditions** (`terms_and_conditions`, `note`, required): Confirm that you have read and agreed to the terms and conditions of the workshop.
+* **First Name** — Your first name. Required.
+* **Last Name** — Your last name. Required.
+* **Work Email** — For confirmation and pre-workshop materials. Required.
+* **Phone Number** — For day-of-event contact.
+* **Job Title** — Your current role. Required.
+* **Department** — Your team or department. Required.
+* **Preferred Workshop Session** — Morning (Brand Foundations), Afternoon (Practical Application), or Full Day. Required.
+* **Preferred Workshop Date** — Choose from the published schedule. Required.
+* **Experience with Employer Branding** — Beginner, intermediate, or advanced.
+* **What Do You Hope to Learn?** — Your key learning goals for the workshop.
+* **Dietary Requirements** — Allergies or needs for catering.
+* **Accessibility Needs** — Accommodation requests.
+* **Manager Name** — For approval tracking if your organization requires it.
+* **I Confirm My Attendance and Agree to the Workshop Terms** — Confirmation and agreement. Required.
+
+## Before Publishing
+Replace placeholder session names and dates with your actual workshop schedule, capacity, and cancellation policy before sharing. If manager approval is required, wire the submission into that approval step rather than relying on a typed name alone. State clearly whether attendance is mandatory or voluntary, what happens if capacity is exceeded (waitlist or additional session), and how personal data will be used — limit access to organizers and HR, and do not use registration data for performance evaluation. Keep the workshop framed as professional development, not as a certification or compliance requirement, unless it truly is one.
 
 ## Tips
-- Verify the accuracy of all fields before submitting the form.
-- Use a valid email address for communication purposes.
-- Ensure that your contact details are up to date and correct.
+* Register early — sessions have limited capacity and are filled in order of submission.
+* If your plans change, notify the organizer promptly so your seat can be released.
+* Bring your confirmation email on the workshop day for quick check-in.

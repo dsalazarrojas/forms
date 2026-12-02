@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: applicant_information_section
       label: Applicant Information
-      hint: null
+      hint: Where do you live and how can we reach you?
       type: note
       options: []
       required: false
@@ -74,7 +74,7 @@ inputSchema:
     - id: 10
       name: household_income_section
       label: Household Income Information
-      hint: null
+      hint: These fields help us check eligibility.
       type: note
       options: []
       required: false
@@ -129,7 +129,7 @@ inputSchema:
     - id: 17
       name: housing_preferences_section
       label: Housing Preferences
-      hint: null
+      hint: Tell us what you are looking for.
       type: note
       options: []
       required: false
@@ -170,8 +170,8 @@ inputSchema:
       hint: Do you have any accessibility requirements?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: accessibility_details
@@ -183,7 +183,7 @@ inputSchema:
     - id: 23
       name: financial_information_section
       label: Financial Information
-      hint: null
+      hint: Help us understand your budget and down payment.
       type: note
       options: []
       required: false
@@ -224,7 +224,7 @@ inputSchema:
     - id: 28
       name: homeownership_goals_section
       label: Homeownership Goals
-      hint: null
+      hint: Share why homeownership matters to you.
       type: note
       options: []
       required: false
@@ -252,14 +252,14 @@ inputSchema:
       hint: Have you completed a homebuyer education course?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - In progress
       required: true
     - id: 32
       name: special_programs_eligibility
       label: Special Programs Eligibility
-      hint: null
+      hint: These questions are optional.
       type: note
       options: []
       required: false
@@ -269,8 +269,8 @@ inputSchema:
       hint: Are you a first-time homebuyer? (Never owned a home)
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 34
       name: veteran_status
@@ -278,8 +278,8 @@ inputSchema:
       hint: Are you a veteran or active military personnel?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 35
       name: disability_status
@@ -287,8 +287,8 @@ inputSchema:
       hint: Do you have a qualifying disability?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 36
       name: income_limit_compliance
@@ -296,13 +296,13 @@ inputSchema:
       hint: I certify that my household income meets the program's income limits
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 37
       name: application_certifications
       label: Application Certifications
-      hint: null
+      hint: Confirm the details you provided are accurate.
       type: note
       options: []
       required: false
@@ -312,8 +312,8 @@ inputSchema:
       hint: I certify that all information provided is true and accurate
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 39
       name: authorization_signature

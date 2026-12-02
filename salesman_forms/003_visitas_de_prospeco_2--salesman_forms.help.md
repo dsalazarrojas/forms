@@ -1,29 +1,46 @@
-# visitas_de_prospeco_2 - Help Guide
+# Formulário de Visitas de Prospecção - Help Guide
+
 ## Purpose
-This form is used to collect information about sales visits, including services provided and overall evaluation of each visit.
+Este formulário registra as visitas de prospecção realizadas pelos vendedores a clientes e lojas. É usado pelo vendedor após cada visita para anotar o cliente visitado, a data, os serviços oferecidos e uma avaliação do resultado. Também coleta informações sobre prospecção, relatórios e parceiros envolvidos, para que a equipe comercial acompanhe o desempenho das visitas.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+## Como Preencher Este Formulário
 
-1. Fill in the "visitas_a_lojas" field with a description of the sales visit.
-2. Evaluate the services provided during the visit in the "servicos" field.
-3. Provide an overall evaluation of the visit in the "avaliacoes_de_parcializacoes" field.
-4. Answer questions related to reports and partners in the remaining fields.
+Para preencher este formulário, siga os passos abaixo:
 
-## Field-by-Field Explanation
+1. Informe o nome do cliente ou da loja visitada.
+2. Selecione a data em que a visita foi realizada.
+3. Liste os serviços apresentados ou demonstrados durante a visita (opcional).
+4. Avalie o resultado geral da visita.
+5. Informe se foram realizadas atividades de prospecção.
+6. Descreva relatórios e parceiros envolvidos (opcional) e adicione observações, se necessário.
 
-* **visitas_a_lojas** (Text, Required): Provide a description of the sales visit.
-* **avaliacoes_de_parcializacoes** (Text, Required): Evaluate the overall performance of the visit (e.g., good, bad, excellent).
-* **servicos** (Text, Optional): List the services provided during the visit.
-* **relatorios** (Text, Optional): Describe any reports generated or discussed during the visit.
-* **parceios** (Text, Optional): Identify any partners or collaborators involved in the visit.
-* **servicos_e_prospeco** (Select Multiple, Optional): Select "Yes" if you provided services related to prospecting, "No" otherwise.
-* **avaliacoes** (Number, Required): Use numbers to evaluate the quality of the services provided (e.g., 1-5).
-* **visitas_e_servicos** (Select One, Required): Select "Yes" if you visited the customer to discuss or demonstrate a service, "No" otherwise.
-* **visita_1**, **visita_2**, **visita_3**, **visitas** (Text, Optional): Describe any specific visit events or details.
-* **servico**, **parceio**, **servicos**, **relatorio** (Text, Optional): These fields are identical and seem to be duplicates, please use with caution.
-* **visitas_de_prospeco_1**, **visitas_de_prospeco_2** (Text, Optional): These fields seem to be unused and can be ignored.
-* **visita_e_servico** (Text, Optional): Describe any visits related to services.
-* **parceio_1, **parceio_2, **parceio_3, **parceio_4, **parceio_5, **parceio_6** (Text, Optional): These fields seem to be redundant and can be ignored.
+## Explicação Campo a Campo
 
-Note: The fields with optional labels are not required and can be filled if relevant.
+* **Nome do Cliente** (`nome_cliente`, `text`, obrigatório): Informe o nome do cliente ou da loja visitada.
+* **Data da Visita** (`data_visita`, `date`, obrigatório): Selecione a data em que a visita foi realizada.
+* **Serviços Oferecidos** (`servicos_oferecidos`, `text`, opcional): Liste os serviços apresentados ou demonstrados durante a visita.
+* **Avaliação da Visita** (`avaliacao_visita`, `select_one`, obrigatório): Avalie o resultado geral da visita:
+	+ Excelente
+	+ Boa
+	+ Regular
+	+ Ruim
+* **Prospecção Realizada?** (`prospeccao_realizada`, `select_one`, obrigatório): Informe se foram realizadas atividades de prospecção durante a visita:
+	+ Sim
+	+ Não
+* **Relatórios** (`relatorios`, `text`, opcional): Descreva relatórios gerados ou discutidos durante a visita.
+* **Parceiros Envolvidos** (`parceiros`, `text`, opcional): Identifique parceiros ou colaboradores envolvidos na visita.
+* **Observações** (`observacoes`, `note`, opcional): Adicione outras informações relevantes sobre a visita.
+
+## Dicas
+- Preencha o formulário logo após cada visita, enquanto os detalhes ainda estão frescos.
+- Seja específico em **Serviços Oferecidos** para facilitar o acompanhamento comercial.
+- Use **Observações** para registrar o próximo passo combinado com o cliente.
+
+## Before publishing
+
+Antes de publicar este formulário, revise o seguinte:
+
+* **Privacidade dos dados**: O formulário coleta nomes de clientes e detalhes comerciais. Confirme que essas informações ficam acessíveis apenas à equipe de vendas e que o armazenamento segue a política de proteção de dados da sua organização.
+* **Escale de avaliação**: A avaliação usa uma escala de Excelente a Ruim. Verifique se essa escala é a mesma usada nos relatórios da equipe, para que as respostas possam ser comparadas entre vendedores.
+* **Prospecção**: O campo **Prospecção Realizada?** serve para separar visitas de prospecção das visitas de acompanhamento. Defina esse critério com a equipe antes de publicar, para que o campo seja preenchido de forma consistente.
+* **Idioma e terminologia**: Os rótulos usam termos comerciais em português. Confirme com a equipe que os nomes dos campos (ex.: prospecção, parceiros) correspondem ao vocabulário usado internamente.

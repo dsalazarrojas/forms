@@ -12,114 +12,100 @@
 inputSchema:
   type: object
   properties:
-    title: urban_tree_planting_awareness_survey
+    title: Urban Tree Planting Awareness Survey
     pages:
     - id: 1
       name: main_page
-      label: Survey
-      hint: null
+      label: Urban Tree Planting Awareness Survey
+      hint: ""
       type: text
       options: []
       required: false
     - id: 2
       name: awareness
-      label: awareness_level
-      hint: null
-      type: text
-      options: []
+      label: How aware are you of tree-planting efforts in your neighborhood?
+      hint: Select the option that best describes your current level of awareness.
+      type: select_one
+      options:
+      - Not aware at all
+      - Slightly aware
+      - Moderately aware
+      - Very aware
       required: false
     - id: 3
-      name: barriers
-      label: barriers to tree planting
-      hint: What are the biggest barriers to tree planting in our city?
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: interest
-      label: Interest in tree planting
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: tree_planting_interest
-      label: How often do you think tree planting occurs in your neighborhood?
-      hint: null
+      name: tree_planting_frequency
+      label: In your opinion, how often does tree planting occur in your neighborhood?
+      hint: Pick the frequency you believe is closest to reality.
       type: select_one
       options:
       - Rarely
       - Occasionally
       - Often
-      - Almost Always
+      - Almost always
+      required: false
+    - id: 4
+      name: barriers
+      label: What do you think are the biggest barriers to tree planting in your city?
+      hint: For example, lack of space, funding, maintenance, or information.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: community_benefits
+      label: What benefits do you think tree planting brings to a community?
+      hint: List as many as you can think of, such as shade, cleaner air, or wildlife habitat.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: community_engagement
-      label: Do you support tree planting in your neighborhood?
-      hint: null
-      type: select_multiple
+      name: support_level
+      label: To what extent do you support tree planting in your neighborhood?
+      hint: Choose the option that matches how you feel about new planting efforts.
+      type: select_one
       options:
-      - Strongly Support
-      - Somewhat Support
-      - Not Really Support
-      - Not at All
+      - Strongly support
+      - Somewhat support
+      - Neutral
+      - Somewhat against
+      - Strongly against
       required: false
     - id: 7
-      name: community_engagement_frequency
-      label: How often do you engage in tree planting in your neighborhood?
-      hint: null
-      type: select_multiple
+      name: personal_engagement
+      label: How often do you personally take part in tree planting or care activities?
+      hint: Include planting events, watering, or maintenance you have joined.
+      type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Yearly
+      - Never
+      - Rarely
+      - Once a year
+      - Several times a year
+      - Monthly or more
       required: false
     - id: 8
-      name: awareness_benefits
-      label: What are the benefits you think tree planting has on a community?
-      hint: null
-      type: text
-      options: []
+      name: planting_interest
+      label: How interested would you be in helping plant a tree in your neighborhood?
+      hint: Your answer helps organizers plan future planting events.
+      type: select_one
+      options:
+      - Not interested
+      - A little interested
+      - Very interested
       required: false
     - id: 9
-      name: awareness_benefits
-      label: awareness_benefits
-      hint: null
-      type: text
-      options: []
+      name: community_impact
+      label: How much positive impact do you think tree planting has on your community?
+      hint: Base this on what you have seen or heard about in your area.
+      type: select_one
+      options:
+      - No impact
+      - A little impact
+      - A moderate impact
+      - A large impact
       required: false
     - id: 10
-      name: main_page
-      label: Tree Planting Awareness
-      hint: null
-      type: text
+      name: contact_email
+      label: If you would like to be contacted about future tree-planting events, please enter your email.
+      hint: Optional. We will only use this to send event information.
+      type: email
       options: []
-      required: false
-    - id: 11
-      name: awareness_benefits
-      label: awareness_benefits
-      hint: What are the benefits.reported
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: main_page
-      label: Tree Planting Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: community_engagement_benefits
-      label: How often do you think tree planting has a positive impact on your community?
-      hint: null
-      type: select_multiple
-      options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Yearly
       required: false

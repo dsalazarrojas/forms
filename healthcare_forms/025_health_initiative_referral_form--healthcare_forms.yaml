@@ -1,115 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: health_initiative_referral_form
+    title: Health Initiative Patient Referral Form
     pages:
     - id: 1
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Patient Name
+      hint: Full legal name of the patient being referred, as it appears on their health record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: medical_conditions
-      label: medical_conditions
-      hint: null
+      label: Current Medical Conditions
+      hint: List any active diagnoses or conditions relevant to this referral, separated by commas.
       type: text
       options: []
       required: false
     - id: 3
       name: medical_history
-      label: medical_history
-      hint: null
+      label: Relevant Medical History
+      hint: Summarize any past treatments, procedures, or history that may affect the patient's participation in the initiative.
       type: text
       options: []
       required: false
     - id: 4
       name: referral_reason
-      label: referral_reason
-      hint: null
+      label: Referral Reason
+      hint: Select the main reason the patient is being referred to a health initiative.
       type: select_one
       options:
-      - Health Initiative
+      - Preventive Care Program
+      - Chronic Condition Management
       - Other
-      required: false
+      required: true
     - id: 5
       name: healthcare_provider
-      label: healthcare_provider
-      hint: null
+      label: Referring Healthcare Provider
+      hint: Full name of the provider or clinic submitting this referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: patient_contact_info
-      label: patient_contact_info
-      hint: null
+      label: Patient Contact Information
+      hint: Best phone number or email to reach the patient for scheduling and follow-up.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: referral_date
-      label: referral_date
-      hint: null
+      label: Referral Date
+      hint: Date this referral is being submitted.
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: follow_up_info
-      label: follow_up_info
-      hint: null
+      label: Follow-Up Information
+      hint: Any instructions the receiving initiative should know about coordinating follow-up with the patient.
       type: text
       options: []
       required: false
     - id: 9
       name: next_steps
-      label: next_steps
-      hint: null
+      label: Next Steps
+      hint: Summary of expected steps after the referral is received, such as an intake call within two business days.
       type: note
       options: []
       required: false
     - id: 10
       name: referral_comments
-      label: referral_comments
-      hint: null
+      label: Referral Comments
+      hint: Additional notes about this referral that the receiving team should review.
       type: note
       options: []
       required: false
     - id: 11
       name: healthcare_initiatives
-      label: healthcare_initiatives
-      hint: null
+      label: Health Initiative Programs
+      hint: Select all programs the patient should be referred to.
       type: select_multiple
       options:
-      - Health Initiative 1
-      - Health Initiative 2
-      - Health Initiative 3
-      required: false
+      - Diabetes Prevention Program
+      - Smoking Cessation Support
+      - Nutrition Counseling
+      - Cardiovascular Screening
+      required: true
     - id: 12
       name: healthcare_initiatives_details
-      label: healthcare_initiatives_details
-      hint: null
+      label: Initiative Selection Details
+      hint: Explain why these specific programs were selected and note any eligibility considerations.
       type: text
       options: []
       required: false
     - id: 13
       name: follow_up_contact
-      label: follow_up_contact
-      hint: null
+      label: Follow-Up Contact
+      hint: Name or department the patient should contact to arrange their first appointment.
       type: text
       options: []
       required: false
     - id: 14
       name: referral_source
-      label: referral_source
-      hint: null
+      label: Referral Source
+      hint: How the provider learned about the initiative, such as an outreach event, a colleague, or an internal referral.
       type: text
       options: []
       required: false
     - id: 15
       name: follow_up_method
-      label: follow_up_method
-      hint: null
+      label: Preferred Follow-Up Method
+      hint: How the initiative should reach the patient, such as by phone, email, or mail.
       type: select_one
       options:
       - Phone
@@ -118,77 +120,46 @@ inputSchema:
       required: false
     - id: 16
       name: follow_up_frequency
-      label: follow_up_frequency
-      hint: null
+      label: Follow-Up Frequency
+      hint: How often the patient would like to be contacted about the initiative.
       type: select_one
       options:
-      - Daily
       - Weekly
       - Monthly
+      - As Needed
       required: false
     - id: 17
       name: follow_up_location
-      label: follow_up_location
-      hint: null
+      label: Preferred Follow-Up Location
+      hint: Where the patient prefers to attend appointments, such as a specific clinic or community center.
       type: text
       options: []
       required: false
     - id: 18
       name: follow_up_method_details
-      label: follow_up_method_details
-      hint: null
+      label: Follow-Up Method Details
+      hint: Any specifics about the preferred method, such as the best time of day to call or the email address to use.
       type: text
       options: []
       required: false
     - id: 19
       name: follow_up_frequency_details
-      label: follow_up_frequency_details
-      hint: null
+      label: Follow-Up Frequency Details
+      hint: Notes on how often and when the patient is available for check-ins.
       type: text
       options: []
       required: false
     - id: 20
-      name: follow_up_contact_method
-      label: follow_up_contact_method
-      hint: null
-      type: select_one
-      options:
-      - Phone
-      - Email
-      - Mail
-      required: false
-    - id: 21
-      name: follow_up_contact_location
-      label: follow_up_contact_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: follow_up_comments
-      label: follow_up_comments
-      hint: null
+      label: Follow-Up Comments
+      hint: Notes about how follow-up should be coordinated with the patient.
       type: note
       options: []
       required: false
-    - id: 23
+    - id: 21
       name: follow_up_date
-      label: follow_up_date
-      hint: null
+      label: Next Follow-Up Date
+      hint: Suggested date for the first follow-up contact with the patient.
       type: date
-      options: []
-      required: false
-    - id: 24
-      name: follow_up_method_details
-      label: follow_up_method_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: follow_up_location
-      label: follow_up_location
-      hint: null
-      type: text
       options: []
       required: false

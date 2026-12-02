@@ -12,180 +12,121 @@
 inputSchema:
   type: object
   properties:
-    title: potential_candidate_information_form
+    title: Potential Candidate Information Form
     pages:
     - id: 1
-      name: candidate_info_form
-      label: potential_candidate_information_form
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your legal first name, as you want it on record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: job_details_form
-      label: job_details
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your legal last name (surname).
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_info_form
-      label: contact_info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Use the email address you check regularly; this is how we will contact you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: work_experience_form
-      label: work_experience
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A phone number where we can reach you, including area code.
       type: text
       options: []
       required: false
     - id: 5
-      name: education_info_form
-      label: education_info
-      hint: null
+      name: address
+      label: Mailing Address
+      hint: Your street address, city, state, and ZIP so we can send you materials.
       type: text
       options: []
       required: false
     - id: 6
-      name: job_preferences_form
-      label: job_preferences
-      hint: null
+      name: position_applied_for
+      label: Desired Position
+      hint: The role you are applying for, e.g. Customer Service Associate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: upload_resume_form
-      label: upload_resume
-      hint: null
-      type: text
-      options: []
+      name: preferred_shift
+      label: Preferred Schedule
+      hint: The shift schedule you would like, e.g. evenings or weekends.
+      type: select_one
+      options:
+      - Weekdays
+      - Evenings
+      - Weekends
+      - Flexible / Open
       required: false
     - id: 8
-      name: uploaded_files_form
-      label: uploaded_files
-      hint: null
-      type: text
+      name: start_availability
+      label: Earliest Start Date
+      hint: The date you would be available to begin working.
+      type: date
       options: []
       required: false
     - id: 9
-      name: submit_form
-      label: submit
-      hint: null
-      type: text
+      name: work_experience_years
+      label: Years of Relevant Experience
+      hint: Total years of experience related to the position, e.g. 3.
+      type: number
       options: []
       required: false
     - id: 10
-      name: confirm_form
-      label: confirm
-      hint: null
-      type: text
-      options: []
+      name: highest_education
+      label: Highest Education Level
+      hint: Select the highest level of education you have completed.
+      type: select_one
+      options:
+      - High School Diploma
+      - Some College
+      - Associate Degree
+      - Bachelor's Degree
+      - Master's Degree or Higher
       required: false
     - id: 11
-      name: upload_signature_form
-      label: upload_signature
-      hint: null
+      name: certifications
+      label: Professional Certification
+      hint: List any licenses or professional certifications you hold, if any.
       type: text
       options: []
       required: false
     - id: 12
-      name: notes_form
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: employer_authorization
+      label: Authorized to Work
+      hint: Confirm you are legally authorized to work in the country where this job is located.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: uploaded_certifications
-      label: uploaded_certifications
-      hint: null
+      name: gap_explanation
+      label: Why This Role
+      hint: In one or two sentences, tell us why you are interested in this position.
       type: text
       options: []
       required: false
     - id: 14
-      name: uploaded_documents
-      label: uploaded_documents
-      hint: null
+      name: resume
+      label: Upload Resume
+      hint: Attach your resume as a PDF or Word document.
       type: text
       options: []
       required: false
     - id: 15
-      name: uploaded_other
-      label: uploaded_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: uploaded_files
-      label: uploaded_files
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: upload_other
-      label: upload_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: uploaded_image
-      label: uploaded_image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: uploaded_video
-      label: uploaded_video
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: uploaded_audio
-      label: uploaded_audio
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: uploaded_other_files
-      label: uploaded_other_files
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: uploaded_signature
-      label: uploaded_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: uploaded_other_upload
-      label: uploaded_other_upload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: uploaded_other_files
-      label: uploaded_other_files
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: uploaded_certificates
-      label: uploaded_certificates
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else you would like the hiring team to know.
       type: text
       options: []
       required: false

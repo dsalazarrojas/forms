@@ -1,198 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: craft_supplies_order_form
+    title: Craft Supplies Order Form
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Info
-      hint: null
+      name: customer_name
+      label: Your Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: shipping_address
-      label: Shipping Address
-      hint: null
-      type: text
+      name: customer_email
+      label: Email Address
+      hint: Enter your email for order confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: order_products
-      label: Order Products
-      hint: null
+      name: customer_phone
+      label: Phone Number
+      hint: Enter your phone for delivery questions.
       type: text
       options: []
       required: false
     - id: 4
-      name: payment_info
-      label: Payment Info
-      hint: null
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the full street address, city, and postal code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: customer_notes
-      label: Customer Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: craft_category
+      label: Craft Category
+      hint: Select the primary type of supplies you need.
+      type: select_one
+      options:
+      - Paper and Cardstock
+      - Yarn and Fabric
+      - Paint and Brushes
+      - Beads and Jewelry
+      - Scrapbooking
+      - General Mixed Supplies
+      required: true
     - id: 6
-      name: customer_notes_other
-      label: Other Notes
-      hint: null
+      name: items_ordered
+      label: Items and Quantities
+      hint: List each item with quantity, e.g. Acrylic paint set x2.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: quantity_total
+      label: Total Quantity
+      hint: Enter total number of items ordered.
+      type: number
       options: []
       required: false
     - id: 8
-      name: phone
-      label: Phone
-      hint: null
+      name: preferred_brand
+      label: Preferred Brand
+      hint: Enter brand preference or write Any Brand.
       type: text
       options: []
       required: false
     - id: 9
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: select_one_product_type
-      label: Product Type
-      hint: null
+      name: delivery_option
+      label: Delivery Option
+      hint: Choose your preferred shipping speed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
+      - Standard Shipping
+      - Express Shipping
+      - Store Pickup
+      required: true
+    - id: 10
+      name: payment_method
+      label: Payment Method
+      hint: Select how you will pay for the order.
+      type: select_one
+      options:
+      - Credit Card
+      - PayPal
+      - Bank Transfer
+      - Pay on Pickup
+      required: true
+    - id: 11
+      name: gift_wrapping
+      label: Gift Wrapping
+      hint: Select if you need gift wrapping.
+      type: select_one
+      options:
+      - Yes, Please Wrap
+      - No, Thank You
       required: false
     - id: 12
-      name: select_multiple_products
-      label: Select Multiple Products
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 13
-      name: decimal_price
-      label: Decimal Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: integer_price
-      label: Integer Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: select_one_payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 16
-      name: select_multiple_payment_method
-      label: Select Multiple Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 17
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: phone_2
-      label: Phone 2
-      hint: null
+      name: order_notes
+      label: Order Notes
+      hint: Add color preferences or special instructions.
       type: text
       options: []
-      required: false
-    - id: 20
-      name: date_2
-      label: Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: time_2
-      label: Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: select_one_product_type_2
-      label: Select One Product Type 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 23
-      name: decimal_price_2
-      label: Decimal Price 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: integer_price_2
-      label: Integer Price 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: select_one_payment_method_2
-      label: Select One Payment Method 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
       required: false

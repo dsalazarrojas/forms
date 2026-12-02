@@ -1,73 +1,24 @@
-# HIPAA Compliance Audit Form - Help Guide
+# HIPAA Compliance Audit Checklist
 
 ## Purpose
 
-The HIPAA Compliance Audit Form is used to verify a patient's personal and medical data handling under the Health Insurance Portability and Accountability Act (HIPAA) regulations. This form aims to document the patient's consent, auditor's comments, and other relevant details that demonstrate HIPAA compliance.
+This checklist supports an internal administrative review of HIPAA-related safeguards within a specific scope and time period. It is used by a privacy officer, security officer, or designated auditor to document the areas reviewed, the evidence examined, gaps found, and planned corrective actions. The completed form is an internal working record to drive remediation and schedule follow-up; it is not a certification of compliance.
 
 ## How To Complete This Form
 
-1. Please select the "Compliance Audit" page.
-2. Fill in the following fields:
-   - **Compliance Audit**: This field is for a brief description of the compliance audit.
-   - **Organization Name**: Enter the name of your organization.
-   - **Audit Date**: Enter the date of the compliance audit.
-   - **Auditor's Name**: Enter your name as the auditor.
-   - **Contact Number**: Enter your contact number.
-   - **Email**: Enter your email.
-   - **Address**: Enter your address.
-3. Move to the next page.
-4. Fill in the following fields:
-   - **Auditor's Signature**: Provide your signature as the auditor.
-   - **Auditor's Date**: Enter the date of your signature.
-   - **Patient's Signature**: Provide the patient's signature as proof of consent.
-   - **Patient's Date**: Enter the date of the patient's signature.
-5. If necessary, fill in the following fields:
-   - **Auditor's Comments**: Enter any additional comments or notes from the auditor.
-   - **Patient Comments**: Enter any additional comments or notes from the patient.
-   - **Compliance Officer**: Enter the name of the compliance officer.
-   - **Compliance Officer Title**: Enter the title of the compliance officer.
-   - **Compliance Officer Contact**: Enter the contact information of the compliance officer.
-   - **Compliance Officer Email**: Enter the email of the compliance officer.
-   - **Compliance Officer Phone**: Enter the phone number of the compliance officer.
-   - **Auditor's Notes**: Enter any additional notes from the auditor.
-   - **Patient Consent**: Check if the patient has given consent to handle their medical data.
-   - **Is Signed**: Check if the patient and auditor have signed the form.
-   - **Signature Block**: This is a field for any additional comments or notes, usually a large text box.
-   - **Patient Comments**: Enter any additional comments or notes from the patient.
-6. Review and submit the form.
+Enter the organization and facility, audit date, auditor name and title, and the scope checked for this cycle. For each safeguard area record a finding of In Place, Partially In Place, Not In Place, or Not Reviewed. Summarize gaps, planned corrective actions with owners and dates, and the evidence you reviewed. Select the overall assessment, sign, and set the next review date.
 
 ## Field-by-Field Explanation
 
-* **Compliance Audit**: This field is for a brief description of the compliance audit.
-* **Organization Name**: Enter the name of your organization.
-* **Audit Date**: Enter the date of the compliance audit.
-* **Auditor's Name**: Enter your name as the auditor.
-* **Contact Number**: Enter your contact number.
-* **Email**: Enter your email.
-*   **Address**: Enter your address.
-* **Patient's Signature**: This field is for the patient to provide their signature as proof of consent.
-*   **Patient's Date**: Enter the date of the patient's signature.
-*   **Is HIPAA Compliant**: This field is for the auditor to indicate if the patient's data is HIPAA compliant.
-*   **Patient Consent**: This field is for the patient to confirm that they have given consent to handle their medical data.
-*   **Comments**: Enter any additional comments or notes from the auditor and patient.
-*   **Auditor's Comments**: Enter any additional comments or notes from the auditor.
-*   **Compliance Officer**: Enter the name of the compliance officer.
-*   **Compliance Officer Title**: Enter the title of the compliance officer.
-*   **Compliance Officer Contact**: Enter the contact information of the compliance officer.
-*   **Compliance Officer Email**: Enter the email of the compliance officer.
-*   **Compliance Officer Phone**: Enter the phone number of the compliance officer.
-*   **Auditor's Signature**: Provide your signature as the auditor.
-*   **Auditor's Date**: Enter the date of your signature.
-*   **Auditor's Notes**: Enter any additional notes from the auditor.
-*   **Is Signed**: Check if the patient and auditor have signed the form.
-*   **Signature Block**: This is a field for any additional comments or notes, usually a large text box.
-*   **Patient Comments**: Enter any additional comments or notes from the patient.
-*   **Patient Date**: This field is for the patient to provide their date.
-*   **Auditor's Date**: Enter the date of the auditor's signature.
+* **Organization Name / Facility or Department / Audit Date / Auditor Name / Auditor Title** — Identify who was audited, where, when, and by whom.
+* **Audit Scope** — Administrative Safeguards, Physical Safeguards, Technical Safeguards, Privacy Practices, Breach Notification Process; check all in scope this cycle.
+* **Administrative / Physical / Technical Controls Findings** — Each is In Place, Partially In Place, Not In Place, or Not Reviewed This Cycle.
+* **Gaps or Risks Identified** — Concise summary of deficiencies in the reviewed scope; write "None" if none in scope.
+* **Corrective Actions Planned** — What will be done, by whom, and by when.
+* **Evidence Reviewed** — Policies, risk analyses, training logs, access logs, or BAAs examined.
+* **Overall Assessment** — No Immediate Action Needed, Corrective Action Recommended, or Urgent Remediation Required for the scope reviewed.
+* **Auditor Signature / Next Review Date** — Electronic acknowledgment and scheduled follow-up.
 
-## Tips
+## Before publishing
 
-*   Make sure to review and understand the HIPAA regulations before completing this form.
-*   Ensure that all required fields are filled in before submitting the form.
-*   Use this form only for HIPAA compliance purposes.
-*   Review and understand the purpose of each field to ensure accurate completion.
+Have your privacy and security officers and legal counsel review this template before use; adapt scope and finding scales to the controls that actually apply in your environment and remove any standard you do not assess. This form is an internal administrative tool — it does not determine HIPAA compliance, does not substitute for a formal risk analysis, and must never be presented to patients, customers, or regulators as proof of compliance. Do not collect protected health information (PHI) or patient identifiers in this form; reference systems or record counts rather than pasting PHI, and limit access to the audit team under your information-security policy. Treat submissions as confidential, track remediation to completion, and retain records per your compliance-retention schedule.

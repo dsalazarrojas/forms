@@ -1,45 +1,24 @@
 # Public Works Service Request Form - Help Guide
 ## Purpose
-
-The Public Works Service Request Form is designed to collect information from users for public works service requests. This form helps to streamline the process of submitting service requests, ensuring that all relevant details are captured accurately and efficiently.
+This form lets residents and businesses report non-emergency issues that fall under the public works department, such as potholes, streetlight outages, missed trash pickup, and drainage problems. It collects the requester's contact information, the type and location of the issue, a description, and the level of urgency so the appropriate crew can be assigned. Submissions become a record the department can track until the issue is resolved.
 
 ## How To Complete This Form
-
-To complete this form, please follow these steps:
-
-1. Enter your name and any other relevant contact information in the "Contact Information" field.
-2. Select the type of service you are requesting in the "Service Type" dropdown menu.
-3. Provide detailed information about your service request in the "Service Request Details" field.
-4. Enter your email address in the "Email" field.
-5. Enter your phone number in the "Phone" field.
-6. If the requested service is to be performed on a specific date, enter the date in the "Date" field.
-7. If the requested service is to be performed at a specific time, enter the time in the "Time" field.
-8. Provide any additional information or notes about your request in the "Notes" field.
-9. Repeat the above steps for subsequent service requests if needed.
+Enter your contact details, choose the category that best fits the issue, and provide the exact location using a street address or nearest cross streets. Describe the problem clearly, including how long it has been present, and rate its urgency. Enter the date and time of submission, add any helpful notes, and submit the form.
 
 ## Field-by-Field Explanation
+* **Your Name** (Required, text): Your name so the department can follow up.
+* **Email** (Required, email): An email for status updates on your request.
+* **Phone** (Optional, text): A phone number if you prefer to be contacted by phone.
+* **Type of Request** (Required, select one): Choose the category that best describes the issue.
+* **Location of Issue** (Required, text): The street address or nearest cross streets.
+* **Description of Issue** (Required, text): Details of the problem and how long it has been present.
+* **Urgency** (Required, select one): Low, Medium, High, or Emergency, so requests can be prioritized.
+* **Date Reported** (Required, date): The date you submit the request.
+* **Time Reported** (Required, time): The time you submit the request.
+* **Additional Notes** (Optional, text): Other information that may help the responding crew.
 
-* **Contact Information** (Required/Optional)
-	+ Enter your name, email, and phone number for contact purposes.
-* **Service Type** (Required/Optional)
-	+ Select the type of service you are requesting.
-* **Service Request Details** (Required/Optional)
-	+ Provide detailed information about your service request.
-* **Email** (Required/Optional)
-	+ Enter your email address for contact purposes.
-* **Phone** (Required/Optional)
-	+ Enter your phone number for contact purposes.
-* **Date** (Required/Optional)
-	+ Enter the date on which the service is to be performed.
-* **Time** (Required/Optional)
-	+ Enter the time at which the service is to be performed.
-* **Notes** (Required/Optional)
-	+ Provide any additional information or notes about your request.
-* **Submit** (Required/Optional)
-	+ Click "Submit" to submit your service request.
-
-## Tips
-
-* Ensure that all required fields are filled out accurately and completely.
-* If you have any follow-up questions or concerns, please contact the public works department.
-* If you need to cancel or update your service request, please notify the public works department in a timely manner.
+## Before Publishing
+- Make clear that this form is for non-emergency issues only. Direct people experiencing emergencies (downed power lines, gas leaks, active water main breaks, or flooding that threatens safety) to call the appropriate emergency or utility dispatch number instead of submitting this form.
+- Explain that marking an issue "Emergency" does not guarantee a specific response time and that emergency classification should follow the department's defined criteria.
+- Confirm how quickly you can reasonably respond and set that expectation accurately for residents, and show how request status will be communicated so people know their request was received.
+- Review how the location and personal data from requests are stored and used, especially since submissions are public records in many municipalities.

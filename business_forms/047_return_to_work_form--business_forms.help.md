@@ -1,38 +1,30 @@
-# return_to_work_form - Help Guide
+# Return to Work Request - Help Guide
+
 ## Purpose
-This form is designed to help employees return to work safely and efficiently after an absence due to illness, injury, or other reasons.
+This form lets an employee formally request to return to work after a leave of absence and gives HR and the supervisor the key details needed to plan the return. It records who is returning, when, on what schedule, and whether any workplace adjustments are needed. It is not a medical evaluation itself — it simply initiates the return-to-work coordination.
 
 ## How To Complete This Form
-To complete this form, please follow the following steps:
-
-1.  Review the form questions carefully and answer them truthfully.
-2.  Enter your name and other relevant details as requested.
-3.  Provide clear and concise answers for all questions.
-4.  Make sure to complete all fields before submitting the form.
+1. Enter your name, department, supervisor, and the dates and reason for your absence in general terms.
+2. Provide your proposed return date and the work schedule you are requesting, and note any accommodations that would support your return.
+3. Indicate the status of any fitness-for-duty documentation and add final notes, then submit to your supervisor and HR for review and approval.
 
 ## Field-by-Field Explanation
-
-*   **return_to_work_form_1_label** (return_to_work_form_1, text, required): This field is for you to enter your name.
-*   **return_to_work_form_2_label** (return_to_work_form_2, text, required): This field is for you to enter your employee ID.
-*   **return_to_work_form_3_label** (return_to_work_form_3, text, required): This field is for you to enter your job title.
-*   **return_to_work_form_4_label** (return_to_work_form_4, text, required): This field is for you to enter your department.
-*   **return_to_work_form_5_label** (return_to_work_form_5, text, required): This field is for you to enter your supervisor's name.
-*   **return_to_work_form_6_label** (return_to_work_form_6, text, required): This field is for you to enter your supervisor's ID.
-*   **return_to_work_form_7_label** (return_to_work_form_7, text, required): This field is for you to enter your reason for absence.
-*   **return_to_work_form_8_label** (return_to_work_form_8, text, required): This field is for you to enter your expected start date.
-*   **return_to_work_form_9_label** (return_to_work_form_9, text, required): This field is for you to enter your expected end date.
-*   **return_to_work_form_10_label** (return_to_work_form_10, text, required): This field is for you to enter your expected hours worked per week.
-*   **return_to_work_form_11_label** (return_to_work_form_11, text, required): This field is for you to enter your current medical status.
-*   **return_to_work_form_12_label** (return_to_work_form_12, text, required): This field is for you to enter your accommodations or modifications needed at work.
-*   **return_to_work_form_13_label** (return_to_work_form_13, text, required): This field is for you to enter any additional comments or concerns.
-*   **return_to_work_form_14_label** (return_to_work_form_14, text, required): This field is for you to enter any supporting documentation or medical notes.
-*   **return_to_work_form_15_label** (return_to_work_form_15, text, required): This field is for you to enter your availability for work.
-*   **return_to_work_form_16_label** (return_to_work_form_16, text, required): This field is for you to enter your expected work schedule.
-*   **return_to_work_form_17_label** (return_to_work_form_17, text, required): This field is for you to enter any necessary equipment or resource needs.
-*   **return_to_work_form_18_label** (return_to_work_form_18, text, required): This field is for you to enter any other relevant information.
+* **Employee Name** (`employee_name`, text, required): Your name as listed in HR records.
+* **Employee ID** (`employee_id`, text, optional): Helps HR match the request to your file quickly.
+* **Department** (`department`, text, required): Where you are assigned.
+* **Supervisor Name** (`supervisor_name`, text, required): The manager who will coordinate your return.
+* **Reason for Absence** (`reason_for_absence`, select_one, required): General category only — do not include diagnosis or detailed medical information.
+* **Absence Period** (`absence_period`, text, required): When you were away.
+* **Proposed Return Date** (`proposed_return_date`, date, required): Intended first day back.
+* **Requested Work Schedule** (`work_schedule_request`, select_one, required): The schedule or arrangement you are requesting.
+* **Workplace Accommodations Needed** (`accommodations_needed`, text, optional): Adjustments such as modified duties, equipment, or hours, discussed with HR as needed.
+* **Fitness for Duty Documentation** (`fitness_documentation`, select_one, optional): Whether clearance has been provided or will follow through the proper channel.
+* **Additional Notes** (`additional_notes`, text, optional): Other context for the coordinator.
+* **Acknowledgment** (`acknowledgment`, select_one, required): Confirmation that the information is accurate.
 
 ## Tips
+* Keep the Reason for Absence at the category level; share detailed health information only through your organization's designated confidential medical channel, not in this form's free-text fields.
+* Submit the request before your intended return date so staffing and accommodations can be arranged.
 
-*   Make sure to review the form carefully before submitting it.
-*   If you have any questions or concerns, please reach out to your HR representative.
-*   This form is confidential and will only be accessed by authorized personnel.
+## Before publishing
+This form is an administrative coordination tool, not a medical clearance, fitness-for-duty determination, or legal compliance process. Do not use it to request diagnoses, collect detailed medical records, or make employment decisions without HR and, where applicable, occupational health review. Limit access to completed forms to HR and the direct supervisor, retain them per your personnel-records policy, and route accommodation requests through your interactive process. Customize the Reason and Schedule options and the acknowledgment language to match your organization's leave policies.

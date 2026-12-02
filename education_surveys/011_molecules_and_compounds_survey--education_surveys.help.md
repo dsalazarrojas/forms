@@ -1,33 +1,41 @@
 # Molecules And Compounds Survey - Help Guide
+
 ## Purpose
-This form is designed to gauge users' understanding of molecules and compounds in an educational setting.
+
+This survey gauges a student's understanding of molecules and compounds in a chemistry educational setting. It collects their confidence level, definitions, and their own explanations of the relationship between molecules and compounds. Teachers use the answers to see which concepts students understand well and which areas need more review.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the available questions to understand what you will be answering.
-2. Select your answer for each question.
-3. Provide detailed answers to each question.
+1. Start with the confidence questions so your teacher knows your starting point.
+2. Answer the definition questions in your own words; there are no wrong answers, only your current understanding.
+3. Write full sentences for the short-answer questions so your thinking is clear.
+4. Skip the optional questions if you are not sure, but try to attempt each one.
+5. Submit when you have answered the questions you can.
 
 ## Field-by-Field Explanation
-* **Molecules and Compounds Survey** (`education_surveys_page`, text, required: false): Please provide a brief overview of this form and your expectations.
-* **Understanding of Molecules** (`understanding_molecules`, select_one, required: false): Select your level of understanding of molecules:
-	+ molecules
-	+ compounds
-* **Understanding of Compounds** (`understanding_compounds`, select_one, required: false): Select your level of understanding of compounds:
-	+ molecules
-	+ compounds
-* **Survey Question 1** (`survey_question_1`, text, required: false): Answer question 1: What is your definition of a molecule?
-* **Survey Question 2** (`survey_question_2`, text, required: false): Answer question 2: What is the difference between a molecule and a compound?
-* **Survey Question 3** (`survey_question_3`, text, required: false): Answer question 3: Describe the properties of a molecule that make it a good candidate for being a compound?
-* **Survey Question 4** (`survey_question_4`, text, required: false): Answer question 4: Provide an example of a molecule that can be both a molecule and a compound. 
-* **Survey Question 5** (`survey_question_5`, text, required: false): Answer question 5: How do you think the molecular formula of a compound is related to its properties?
-* **Survey Question 6** (`survey_question_6`, text, required: false): Answer question 6: What is the relationship between the number of atoms in a molecule and its properties?
-* **Survey Question 7** (`survey_question_7`, text, required: false): Answer question 7: Describe the types of compounds that you think are the most relevant in this field.
-* **Survey Question 8** (`survey_question_8`, text, required: false): Answer question 8: Can you think of any other questions related to molecules and compounds that should be answered in this survey?
-* **Survey Question 9** (`survey_question_9`, text, required: false): Answer question 9: What are the most important properties of a molecule that you think should be considered when determining its reactivity?
-* **Survey Question 10** (`survey_question_10`, text, required: false): Answer question 10: Describe a situation in which the difference between a molecule and a compound becomes relevant.
-* **Survey Question 11** (`survey_question_11`, text, required: false): Answer question 11: How do you think the properties of a molecule are affected by its environment?
-* **Survey Question 12** (`survey_question_12`, text, required: false): Answer question 12: Can you think of any other questions related to molecules and compounds that should be included in this survey?
 
-Please answer the questions to the best of your knowledge and abilities, and remember that it's okay if you're not sure or don't know the answer.
+* **What is your current level of chemistry study?** (select_one, required): Your current stage in chemistry education.
+* **How confident are you in your understanding of molecules?** (select_one, required): Your confidence from very confident to not confident.
+* **How confident are you in your understanding of compounds?** (select_one, required): Your confidence in distinguishing compounds from elements and mixtures.
+* **In your own words, what is a molecule?** (text, required): A one or two sentence definition, ideally with an example.
+* **What is the difference between a molecule and a compound?** (text, required): The distinction between the two concepts.
+* **What properties make a substance a good example of a compound?** (text, optional): Characteristics such as fixed composition and a unique chemical formula.
+* **Give an example of a substance that can be described as both a molecule and a compound.** (text, optional): A substance such as water (H2O) and why it fits both labels.
+* **How is a compound's molecular formula related to its properties?** (text, optional): How the kinds and numbers of atoms influence behavior.
+* **How does the number of atoms in a molecule affect its properties?** (text, optional): Examples such as small molecules versus large polymers.
+* **Which types of compounds do you think matter most in everyday chemistry?** (text, optional): Classes such as salts, acids, water, or organic compounds.
+* **Which properties of a molecule most affect how reactive it is?** (text, optional): Factors such as bond type, size, and stability.
+* **How do you think a molecule's environment affects its properties?** (text, optional): Temperature, pressure, or the presence of other substances.
+* **Describe a real situation where the molecule-versus-compound difference matters.** (text, optional): An example from medicine, materials, or daily products.
+* **What additional question about molecules or compounds should this survey ask?** (text, optional): A question you feel is missing.
+* **Additional comments** (text, optional): Any other thoughts or feedback about the survey.
+
+## Before Publishing
+
+Before distributing this survey to a class, confirm the questions match the level of the students you are teaching; the language assumes basic familiarity with chemistry terms such as "formula" and "compound". If you plan to compare responses across classes or years, keep the questions identical each time so the results stay comparable. This is an assessment of student understanding, not a graded exam, so communicate that to students to encourage honest answers.
+
+## Tips
+
+* Write answers in your own words rather than copying definitions from a textbook.
+* It is fine to be unsure; partial understanding is useful feedback for your teacher.
+* If an example comes to mind, include it; examples show real understanding.

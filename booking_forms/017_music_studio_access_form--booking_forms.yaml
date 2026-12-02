@@ -1,89 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: music_studio_access_form
+    title: Music Studio Access Request
     pages:
     - id: 1
-      name: musician_name
-      label: Musicians Name
-      hint: null
+      name: applicant_full_name
+      label: Full Name
+      hint: As it should appear on the access list
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_email
+      label: Email Address
+      hint: For booking confirmation and access instructions
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Phone Number
+      hint: For same-day questions about your session
       type: text
       options: []
       required: false
-    - id: 2
-      name: instrument
-      label: Instrument
-      hint: null
+    - id: 4
+      name: affiliation
+      label: Affiliation
+      hint: How you are connected to the studio
+      type: select_one
+      options:
+      - Current student
+      - Faculty or staff
+      - Alumni
+      - Community member
+      - External renter
+      required: true
+    - id: 5
+      name: instrument_or_use
+      label: Instrument or Primary Use
+      hint: What you will use the studio for
       type: select_one
       options:
       - Piano
-      - Violin
-      - Cello
-      required: false
-    - id: 3
-      name: student_status
-      label: Student Status
-      hint: null
-      type: select_one
-      options:
-      - Student
-      - Non-Student
-      required: false
-    - id: 4
-      name: contact_email
-      label: Contact E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Strings (violin, viola, cello, bass)
+      - Guitar or bass guitar
+      - Drums or percussion
+      - Voice / vocal practice
+      - Recording or production
+      - Rehearsal with ensemble
+      - Other (describe in notes)
+      required: true
     - id: 6
-      name: date
-      label: Date
-      hint: YYYY-MM-DD
+      name: requested_date
+      label: Requested Date
+      hint: When you want studio access
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: time
-      label: Time
-      hint: "HH:MM AM/PM"
+      name: requested_time
+      label: Requested Time
+      hint: Start time for your session
       type: time
       options: []
-      required: false
+      required: true
     - id: 8
-      name: note
-      label: Note
-      hint: Enter notes about this booking
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: studio_access
-      label: Studio Access
-      hint: Do you have access to the studio
+      name: duration_hours
+      label: Session Duration
+      hint: How long you need the room
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 1 hour
+      - 2 hours
+      - 3 hours
+      - Half day (4 hours)
+      - Full day
+      required: true
+    - id: 9
+      name: studio_preference
+      label: Studio Preference
+      hint: Choose a room if you have a preference
+      type: select_one
+      options:
+      - No preference — assign any available studio
+      - Studio A (grand piano)
+      - Studio B (recording booth)
+      - Studio C (ensemble / drums)
       required: false
     - id: 10
-      name: musician_notes
-      label: Musicians Notes
-      hint: Enter notes about this musician
+      name: access_type
+      label: Access Type Needed
+      hint: Whether you already have building access
+      type: select_one
+      options:
+      - I have a key or access card
+      - I need temporary access for this session
+      - I need supervised access (staff present)
+      required: true
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Ensemble members, equipment you will bring, or accessibility needs
       type: text
       options: []
       required: false
-    - id: 11
-      name: studio_notes
-      label: Studio Notes
-      hint: null
-      type: text
+    - id: 12
+      name: policy_acknowledgment
+      label: Studio Policies
+      hint: Confirm you have read the studio rules, including noise, food, and equipment care
+      type: select_one
+      options:
+      - I have read and agree to follow the studio policies
+      - I need a copy of the policies before confirming
+      required: true
+    - id: 13
+      name: booking_notes
+      label: Staff Notes
+      hint: Approval, room assignment, and access code or key issued
+      type: note
       options: []
       required: false

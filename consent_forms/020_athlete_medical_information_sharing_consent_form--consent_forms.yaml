@@ -5,22 +5,22 @@ inputSchema:
     pages:
     - id: 1
       name: patient_provider_header
-      label: -- Patient and Provider Details --
-      hint: null
+      label: Patient and Provider Details
+      hint: Enter the athlete's and provider's details below.
       type: note
       options: []
       required: false
     - id: 2
       name: athlete_name
       label: Athlete Full Name
-      hint: null
+      hint: Enter the athlete's full legal name.
       type: text
       options: []
       required: true
     - id: 3
       name: athlete_dob
       label: Date of Birth
-      hint: null
+      hint: Enter the athlete's date of birth.
       type: date
       options: []
       required: true
@@ -33,8 +33,8 @@ inputSchema:
       required: true
     - id: 5
       name: authorized_parties_header
-      label: -- Authorized Receiving Parties --
-      hint: null
+      label: Authorized Receiving Parties
+      hint: Identify who may receive the information.
       type: note
       options: []
       required: false
@@ -54,8 +54,8 @@ inputSchema:
       required: true
     - id: 8
       name: scope_header
-      label: -- Scope of Information to be Shared --
-      hint: null
+      label: Scope of Information to Be Shared
+      hint: Choose exactly what may be released.
       type: note
       options: []
       required: false
@@ -75,7 +75,7 @@ inputSchema:
     - id: 10
       name: disclosure_purpose
       label: Purpose of Information Disclosure
-      hint: null
+      hint: Select the main reason this information is being released.
       type: select_one
       options:
       - Coordination of Medical Treatment
@@ -87,21 +87,21 @@ inputSchema:
     - id: 11
       name: other_purpose_description
       label: If Other - Please Describe Purpose
-      hint: null
+      hint: If you chose "Other," describe the purpose here.
       type: text
       options: []
       required: false
     - id: 12
       name: consent_duration_header
-      label: -- Consent and Duration --
-      hint: null
+      label: Consent and Duration
+      hint: Set how long this consent stays valid.
       type: note
       options: []
       required: false
     - id: 13
       name: primary_consent
       label: I consent to the disclosure of my medical information as specified above
-      hint: null
+      hint: Select "Yes, I consent" to authorize the release of your medical information as described.
       type: select_one
       options:
       - Yes, I consent
@@ -110,7 +110,7 @@ inputSchema:
     - id: 14
       name: expiration_choice
       label: When should this consent expire?
-      hint: null
+      hint: Choose when this consent will no longer be valid.
       type: select_one
       options:
       - End of the current athletic season
@@ -126,29 +126,28 @@ inputSchema:
       required: false
     - id: 16
       name: rights_signature_header
-      label: -- Rights and Signature --
-      hint: null
+      label: Rights and Signature
+      hint: Acknowledge your rights and sign below.
       type: note
       options: []
       required: false
     - id: 17
       name: revocation_acknowledgment
       label: I understand my right to revoke this consent in writing at any time
-      hint: null
+      hint: Select to confirm you understand you can revoke consent later.
       type: select_one
       options:
       - I acknowledge
-      - Other
+      - I decline
       required: true
     - id: 18
       name: redisclosure_acknowledgment
-      label: I acknowledge the potential for re-disclosure of this information by
-        the recipient
-      hint: null
+      label: I acknowledge that information disclosed may be re-disclosed by the recipient
+      hint: Select to confirm you understand the recipient may share this information further.
       type: select_one
       options:
       - I acknowledge
-      - Other
+      - I decline
       required: true
     - id: 19
       name: athlete_signature
@@ -174,7 +173,7 @@ inputSchema:
     - id: 22
       name: signature_date
       label: Date of Signature
-      hint: null
+      hint: Enter the date this form was signed.
       type: date
       options: []
       required: true

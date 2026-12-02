@@ -1,71 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: sustainability_audit_registration_form
+    title: Sustainability Audit Registration
     pages:
     - id: 1
-      name: organization_details
-      label: Organization Details
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Legal name of the organization to be audited
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: audit_request
-      label: Audit Request
-      hint: null
+      name: organization_address
+      label: Organization Address
+      hint: Site or headquarters address for the audit
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: primary_contact_name
+      label: Primary Contact Name
+      hint: Person coordinating the audit on site
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: primary_contact_email
+      label: Primary Contact Email
+      hint: Where audit confirmation and preparation materials will be sent
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: primary_contact_phone
+      label: Primary Contact Phone
+      hint: Optional number for scheduling questions
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 6
+      name: audit_type
+      label: Audit Type Requested
+      hint: Select the focus of the audit
+      type: select_one
+      options:
+      - Environmental and Energy
+      - Waste and Circularity
+      - Social Responsibility and Labor Practices
+      - Supply Chain Sustainability
+      - Full ESG Assessment
+      required: true
+    - id: 7
+      name: audit_scope
+      label: Audit Scope and Sites
+      hint: Describe facilities, operations, or product lines in scope
+      type: note
+      options: []
+      required: true
+    - id: 8
       name: preferred_date
-      label: Preferred Date
-      hint: null
+      label: Preferred Audit Date
+      hint: First choice for on-site or virtual audit
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: alternative_date
+      label: Alternative Date
+      hint: Second choice if the preferred date is unavailable
       type: date
       options: []
       required: false
-    - id: 4
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: assigned_to
-      label: Assigned To
-      hint: null
+    - id: 10
+      name: previous_audit
+      label: Previous Sustainability Audit
+      hint: Has this location been audited before?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Never audited
+      - Audited within the last year
+      - Audited 1–3 years ago
+      - Audited more than 3 years ago
+      required: true
+    - id: 11
+      name: standards_needed
+      label: Standards or Frameworks Required
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Internal sustainability policy
+      - ISO 14001
+      - GRI
+      - B Corp / Benefit Assessment
+      - Customer or retailer code
+      - Regulatory requirement — specify in notes
       required: false
-    - id: 6
-      name: contact_email
-      label: Contact E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: contact_notes
-      label: Contact Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: notes
-      label: Notes
-      hint: null
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Access requirements, language needs, or other context for the audit team
       type: note
       options: []
       required: false

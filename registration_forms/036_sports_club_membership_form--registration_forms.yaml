@@ -1,188 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: sports_club_membership_form
+    title: Sports Club Membership Form
     pages:
     - id: 1
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it appears on identification.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Email address for club communications and your membership confirmation.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: membership_type
-      label: membership_type
-      hint: null
-      type: select_one
-      options:
-      - Member
-      - New Member
-      - Rejoining Member
-      required: false
+      name: phone
+      label: Phone Number
+      hint: Phone number for club communications.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Your date of birth; members under 18 need a parent or guardian to sign.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: address
-      label: address
-      hint: null
+      label: Home Address
+      hint: Your current home address.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: emergency_contact_details
-      label: emergency_contact_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: emergency_contact_email
-      label: emergency_contact_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: emergency_contact_phone
-      label: emergency_contact_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: membership_status
-      label: membership_status
-      hint: null
+      required: true
+    - id: 6
+      name: membership_type
+      label: Membership Type
+      hint: Select whether this is your first membership or a renewal.
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Cancelled
-      required: false
-    - id: 12
-      name: membership_start_date
-      label: membership_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: membership_end_date
-      label: membership_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: membership_status_reason
-      label: membership_status_reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: membership_type_description
-      label: membership_type_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: emergency_contact_relationship_description
-      label: emergency_contact_relationship_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: membership_start_date_note
-      label: membership_start_date_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: membership_end_date_note
-      label: membership_end_date_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: membership_status_note
-      label: membership_status_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_contact_details_note
-      label: emergency_contact_details_note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: membership_type
-      label: membership_type
-      hint: null
-      type: select_multiple
-      options:
-      - Member
       - New Member
+      - Renewing Member
       - Rejoining Member
-      required: false
-    - id: 22
+      required: true
+    - id: 7
       name: membership_category
-      label: membership_category
-      hint: null
+      label: Membership Category
+      hint: Select the membership category you are applying for.
       type: select_one
       options:
       - Full
       - Social
       - Trial
-      required: false
-    - id: 23
-      name: membership_fee_paid
-      label: membership_fee_paid
-      hint: null
-      type: select_one
-      options:
-      - Paid
-      - Not Paid
-      - Partially Paid
-      required: false
-    - id: 24
-      name: membership_fee
-      label: membership_fee
-      hint: null
+      required: true
+    - id: 8
+      name: medical_conditions
+      label: Medical Conditions We Should Know About
+      hint: Optional, kept confidential; helps our staff keep you safe during activities.
       type: text
       options: []
       required: false
+    - id: 9
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Name of the person to contact in an emergency.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Their relationship to you.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number where the emergency contact can be reached.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Optional email address for the emergency contact.
+      type: email
+      options: []
+      required: false
+    - id: 13
+      name: how_did_you_hear
+      label: How Did You Hear About the Club?
+      hint: Optional; helps us understand how members find the club.
+      type: select_one
+      options:
+      - Friend or Family
+      - Online Search
+      - Social Media
+      - Local Event
+      - Other
+      required: false
+    - id: 14
+      name: agreement
+      label: I Agree to the Club Rules and Code of Conduct
+      hint: Confirm you have read and agree to the club rules and code of conduct.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
+      name: signature
+      label: Signature
+      hint: Type your full name as your signature; a parent or guardian must sign for members under 18.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: application_date
+      label: Application Date
+      hint: Date you are submitting this application.
+      type: date
+      options: []
+      required: true

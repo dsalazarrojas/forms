@@ -4,201 +4,107 @@ inputSchema:
     title: QA Event Registration Form
     pages:
     - id: 1
-      name: registration_form_details
-      label: event_registration_details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like it on your attendee badge
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: session_preferences
-      label: session_preferences
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter the email where event confirmations and updates should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: attendee_needs
-      label: attendee_needs
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Enter a phone number where organizers can reach you about the event (optional)
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_information
-      label: contact_information
-      hint: null
+      name: company
+      label: Company or Organization
+      hint: Enter your employer or affiliation, or write Independent if not applicable
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: job_title
+      label: Job Title
+      hint: Enter your current role (e.g. QA Engineer, Test Manager)
+      type: text
       options: []
       required: false
     - id: 6
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: experience_level
+      label: QA Experience Level
+      hint: Select the option that best describes your experience
+      type: select_one
+      options:
+      - Beginner (0-2 years)
+      - Intermediate (3-5 years)
+      - Advanced (6+ years)
+      - Student or Career Switcher
+      required: true
     - id: 7
-      name: attendee_name
-      label: attendee_name
-      hint: null
-      type: text
-      options: []
+      name: session_preferences
+      label: Session Preferences
+      hint: Select the sessions you are most interested in attending (choose all that apply)
+      type: select_multiple
+      options:
+      - Test Automation
+      - Manual and Exploratory Testing
+      - Performance and Load Testing
+      - Security Testing
+      - QA Leadership and Process
+      - Networking and Career Development
       required: false
     - id: 8
-      name: attendee_email
-      label: attendee_email
-      hint: null
-      type: email
+      name: dietary_needs
+      label: Dietary or Accessibility Needs
+      hint: Describe any dietary restrictions or accessibility needs we should know about (optional)
+      type: text
       options: []
       required: false
     - id: 9
-      name: registration_date
-      label: registration_date
-      hint: null
-      type: date
-      options: []
+      name: how_heard
+      label: How Did You Hear About This Event?
+      hint: Select how you learned about this QA event
+      type: select_one
+      options:
+      - Colleague or Friend
+      - Company Email
+      - Social Media
+      - Professional Community or Forum
+      - Search Engine
+      - Other
       required: false
     - id: 10
-      name: registration_time
-      label: registration_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: attendance_type
+      label: Attendance Type
+      hint: Select whether you plan to attend in person or virtually, if both options are offered
+      type: select_one
+      options:
+      - In Person
+      - Virtual
+      - Not Sure Yet
+      required: true
     - id: 11
-      name: registration_status
-      label: registration_status
-      hint: null
+      name: agree_to_terms
+      label: Terms Acknowledgment
+      hint: Confirm that you have read the event terms and agree to be contacted about this event
       type: select_one
       options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
+      - I agree
+      - I do not agree
+      required: true
     - id: 12
-      name: session_preferences
-      label: session_preferences
-      hint: null
-      type: select_multiple
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
-    - id: 13
-      name: attendee_needs
-      label: attendee_needs
-      hint: null
-      type: select_one
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
-    - id: 14
-      name: session_preferences_2
-      label: session_preferences_2
-      hint: null
-      type: select_one
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
-    - id: 15
-      name: session_preferences_3
-      label: session_preferences_3
-      hint: null
-      type: select_one
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
-    - id: 16
-      name: registration_notes
-      label: registration_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: attendee_notes
-      label: attendee_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: event_notes
-      label: event_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: session_notes
-      label: session_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: attendee_preferences
-      label: attendee_preferences
-      hint: null
-      type: select_one
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
-    - id: 21
-      name: session_preferences_4
-      label: session_preferences_4
-      hint: null
-      type: select_multiple
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
-    - id: 22
-      name: event_preferences
-      label: event_preferences
-      hint: null
-      type: select_multiple
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
-    - id: 23
-      name: qa_notes
-      label: qa_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any questions or comments for the organizers (optional)
       type: text
       options: []
       required: false

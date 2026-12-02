@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: intro_header
       label: -- Capital Campaign Participation Survey --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -14,14 +14,14 @@ inputSchema:
       name: intro_text
       label: We are launching a capital campaign and would like to understand your
         interest in supporting this initiative.
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 3
       name: respondent_info_header
       label: -- Respondent Information --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -63,7 +63,7 @@ inputSchema:
     - id: 9
       name: campaign_info_header
       label: -- Campaign Information --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -92,7 +92,7 @@ inputSchema:
     - id: 12
       name: campaign_interest_header
       label: -- Campaign Interest --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -138,7 +138,7 @@ inputSchema:
     - id: 16
       name: support_methods_header
       label: -- Preferred Support Methods --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -160,7 +160,7 @@ inputSchema:
     - id: 18
       name: pledge_range_header
       label: -- Contribution Consideration --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -170,12 +170,12 @@ inputSchema:
       hint: Select one
       type: select_one
       options:
-      - Under 1000
-      - 1000-5000
-      - 5000-10000
-      - 10000-25000
-      - 25000-50000
-      - 50000 plus
+      - $1,000 or less
+      - $1,001 - $5,000
+      - $5,001 - $10,000
+      - $10,001 - $25,000
+      - $25,001 - $50,000
+      - $50,001 and up
       - Unsure
       - Would not pledge
       required: true
@@ -209,7 +209,7 @@ inputSchema:
     - id: 22
       name: in_kind_header
       label: -- In-Kind Contribution Interest --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -242,7 +242,7 @@ inputSchema:
     - id: 25
       name: volunteer_interest_header
       label: -- Volunteer Participation --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -272,7 +272,7 @@ inputSchema:
     - id: 28
       name: engagement_header
       label: -- Campaign Engagement --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false

@@ -4,92 +4,93 @@ inputSchema:
     title: Learner Suspension Notification
     pages:
     - id: 1
-      name: suspension_periods
-      label: Suspension Periods
-      hint: null
+      name: learner_name
+      label: Learner Full Name
+      hint: Enter the student's full legal name so the notification is matched to the correct learner record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: school_name
+      label: School Name
+      hint: Enter the name of the school issuing the suspension.
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: suspension_start_date
       label: Suspension Start Date
-      hint: null
+      hint: Select the first day of the suspension period.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: suspension_end_date
       label: Suspension End Date
-      hint: null
+      hint: Select the last day of the suspension period. It should be on or after the start date.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: reason_for_suspension
       label: Reason for Suspension
-      hint: null
+      hint: Summarize the incident or behavior that led to the suspension in a clear, factual way.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: notification_to_parents
-      label: Notification to Parents
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 6
-      name: follow_up_steps
-      label: Follow-up Steps
-      hint: null
+      name: notification_to_parents
+      label: Parents or Guardians Notified
+      hint: Select whether the student's parents or guardians were informed about the suspension.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 7
-      name: follow_up_steps_follow_up_method
-      label: Follow-up Method
-      hint: null
+      name: notification_method
+      label: Notification Method
+      hint: Select how the parents or guardians were notified, such as by phone, email, or in person.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Phone Call
+      - Email
+      - Written Letter
+      - In-Person Meeting
+      - Other
       required: false
     - id: 8
-      name: follow_up_steps_follow_up_date
-      label: Follow-up Date
-      hint: null
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Select the date for the scheduled follow-up to review the student's progress and next steps.
       type: date
       options: []
       required: false
     - id: 9
-      name: suspension_resolution
-      label: Suspension Resolution
-      hint: null
+      name: follow_up_notes
+      label: Follow-Up Notes
+      hint: Optional. Record what was discussed in the follow-up and any agreements made with the learner or family.
       type: text
       options: []
       required: false
     - id: 10
-      name: school_name
-      label: School Name
-      hint: null
+      name: suspension_resolution
+      label: Suspension Resolution
+      hint: Optional. Describe the outcome once the suspension is complete, such as a return-to-school plan or additional support.
       type: text
       options: []
       required: false
     - id: 11
       name: school_phone
-      label: School Phone
-      hint: null
+      label: School Contact Phone
+      hint: Enter the phone number parents can call with questions about the suspension.
       type: text
       options: []
       required: false
     - id: 12
       name: school_email
-      label: School Email
-      hint: null
+      label: School Contact Email
+      hint: Enter the email address parents can write to for more information.
       type: email
       options: []
       required: false

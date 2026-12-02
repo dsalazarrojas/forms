@@ -1,109 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: educational_program_volunteer_registration_form
+    title: Educational Program Volunteer Registration Form
     pages:
     - id: 1
       name: program_details
-      label: Program Details
-      hint: null
+      label: Full Name
+      hint: Your name as it should appear on your volunteer schedule.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: volunteer_info
-      label: Volunteer Information
-      hint: null
-      type: text
+      label: Relevant Experience or Skills
+      hint: Tutoring, coaching, classroom help, subject strengths, or youth work experience.
+      type: note
       options: []
       required: false
     - id: 3
       name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Which Program Session Interests You?
+      hint: Pick the program you would most like to support.
+      type: select_one
+      options:
+      - After-School Tutoring (Mon/Wed)
+      - Saturday STEM Workshops
+      - Reading Circle (Tue/Thu)
+      - Exam Prep Weekends
+      required: true
     - id: 4
       name: availability
-      label: Availability
-      hint: null
-      type: text
+      label: Your Weekly Availability
+      hint: Describe the days and hours you can reliably commit each week.
+      type: note
       options: []
       required: false
     - id: 5
       name: volunteer_shifts
-      label: Volunteer Shifts
-      hint: null
+      label: Shifts You Can Cover
+      hint: Select every slot that regularly works for you.
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Weekday Afternoons (3-5 PM)
+      - Weekday Evenings (5-7 PM)
+      - Saturday Mornings
+      - Sunday Afternoons
+      - One-Off Events Only
       required: false
     - id: 6
       name: event_details
-      label: Event Details
-      hint: null
+      label: Emergency Contact (Name & Phone)
+      hint: Someone we can call during your volunteer hours if needed.
       type: text
       options: []
       required: false
     - id: 7
       name: educational_institution
-      label: Educational Institution
-      hint: null
+      label: School or Employer Affiliation
+      hint: If you are volunteering through a school, workplace, or service club.
       type: text
       options: []
       required: false
     - id: 8
       name: volunteer_role
-      label: Volunteer Role
-      hint: null
+      label: Preferred Volunteer Role
+      hint: The job you would like on a typical program day.
       type: select_one
       options:
-      - role 1
-      - role 2
-      - role 3
+      - Tutoring Helper
+      - Workshop Assistant
+      - Reading Mentor
+      - Materials & Setup Crew
+      - Admin & Attendance Support
       required: true
     - id: 9
       name: volunteer_position
-      label: Volunteer Position
-      hint: null
-      type: text
-      options: []
+      label: Background Check Status
+      hint: Many roles work directly with minors, so we track screening status.
+      type: select_one
+      options:
+      - Current Check on File With Your Organization
+      - Completed Within the Past 3 Years Elsewhere
+      - Never Completed
+      - Not Sure
       required: false
     - id: 10
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send your orientation details and weekly schedule.
       type: email
       options: []
       required: true
     - id: 11
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: For last-minute schedule changes and session-day coordination.
       type: text
       options: []
       required: true
     - id: 12
       name: date
-      label: Date
-      hint: null
+      label: Earliest Date You Can Start
+      hint: When you could begin volunteering with us.
       type: date
       options: []
       required: true
     - id: 13
       name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: true
+      label: Age Group You Prefer to Work With
+      hint: We will match your assignment to this preference where possible.
+      type: select_one
+      options:
+      - Elementary (Ages 5-10)
+      - Middle School (Ages 11-13)
+      - High School (Ages 14-18)
+      - No Preference
+      required: false
     - id: 14
       name: note
-      label: Note
-      hint: null
+      label: Anything Else We Should Know
+      hint: Questions, constraints, or accessibility needs worth mentioning.
       type: note
       options: []
       required: false

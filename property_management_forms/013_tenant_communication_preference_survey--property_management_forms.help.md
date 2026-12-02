@@ -1,43 +1,39 @@
-# tenant_communication_preference_survey - Help Guide
+# Tenant Communication Preference Survey — Help Guide
+
 ## Purpose
-The tenant communication preference survey is a form used to gather information from tenants about their preferred contact methods, language, and timing.
+
+This survey collects your preferred ways to stay in touch with your property management team. Tenants use it to choose the contact methods that work best for them — email, phone, or text message — along with their preferred language and the time of day they are easiest to reach. The results help property managers reach tenants effectively and avoid missed messages or language barriers.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the survey details page for any additional information or instructions.
-2. On the "Contact Methods" page, select one or more of the following options:
-	* Email
-	* Phone
-	* Message
-3. On the "Preferred Language" page, select your preferred language:
-	* English
-	* Spanish
-	* French
-4. If you have a preferred email address, enter it in the "Email" field.
-5. If you have a phone number, enter it in the "Phone" field.
-6. If you have a message or comment, enter it in the "Message" field.
-7. On the "Preferred Timing" page, select your preferred time for communication.
+1. Review the survey details for any extra instructions.
+2. In **Contact Methods**, select one or more ways you prefer to be contacted: Email, Phone, or Message.
+3. In **Preferred Language**, select the language you prefer for communication.
+4. If you chose email, enter your preferred email address in the **Email** field.
+5. If you chose phone, enter your phone number in the **Phone** field.
+6. Use the **Message** field to share any note or question with your property manager.
+7. In **Preferred Timing**, select the time of day you are easiest to reach, if you have one.
+8. Review your answers before submitting.
 
 ## Field-by-Field Explanation
 
-* **Survey Details**: This page provides additional information about the survey, if any.
-* **Contact Methods**: Select one or more contact methods that you prefer:
-	+ Email: Select this option if you prefer to communicate via email.
-	+ Phone: Select this option if you prefer to communicate via phone.
-	+ Message: Select this option if you prefer to communicate via message.
-* **Preferred Language**: Select your preferred language:
-	+ English: Select this option if you prefer to communicate in English.
-	+ Spanish: Select this option if you prefer to communicate in Spanish.
-	+ French: Select this option if you prefer to communicate in French.
-* **Email**: Enter your preferred email address.
-* **Phone**: Enter your phone number.
-* **Message**: Enter any additional comments or messages you have.
-* **Preferred Timing**: Select your preferred time for communication.
+* **Survey Details** (survey_details) - Instructions for this survey.
+* **Contact Methods** (contact_methods) - Required. Choose how you prefer to be contacted:
+  + Email: Prefer written messages sent by email.
+  + Phone: Prefer calls to your phone.
+  + Message: Prefer text messages or in-app messages.
+* **Preferred Language** (preferred_language) - Required. The language you prefer for communication.
+  + English
+  + Spanish
+  + French
+* **Email** (email) - The email address where you want to receive messages.
+* **Phone** (phone) - The phone number where you want to be reached.
+* **Message** (message) - Any message or note for your property manager.
+* **Preferred Timing** (preferred_timing) - The time of day you are easiest to reach.
 
-## Tips
+## Before publishing
 
-* Ensure you have selected the correct contact methods and preferred language for effective communication.
-* Enter a valid email address and phone number if applicable.
-* If you have a preferred language, select it for accurate communication.
-* Review your answers before submitting the form to ensure they are accurate.
+- This survey collects personal contact details. Store responses securely, limit access to staff who communicate with tenants, and follow your organization's data-handling policies.
+- The preferences recorded here reflect tenant choice. Make sure your team honors the selected methods — for example, don't call tenants who only selected email — so the survey keeps its value.
+- Review the language list before publishing and add or remove languages to match the communities you serve.
+- If "Message" means SMS/text messaging in your organization, say so in the **Contact Methods** hint so tenants aren't confused about the delivery channel.

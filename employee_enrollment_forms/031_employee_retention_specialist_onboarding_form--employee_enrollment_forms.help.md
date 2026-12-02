@@ -1,94 +1,49 @@
-The purpose of this form is to gather employee information for onboarding purposes. This form is typically used by HR or management teams to collect essential data from new employees. The information collected will be used to create employee profiles and facilitate a smooth onboarding process.
+# Employee Retention Specialist Onboarding - Help Guide
 
-Before starting, please ensure that you have all the necessary information and authorization to complete this form.
+## Purpose
+HR coordinators use this form to set up the record of a newly hired employee retention specialist, covering identity, personal contact details, and their primary role. It also captures any additional concurrent roles or assignments the specialist holds in other departments, each with its own status and start date. Completed forms feed directly into profile creation, account provisioning, and the new hire's first-day checklist.
 
-### employee_retention_specialist_onboarding_form - Help Guide
+## How To Complete This Form
+1. Enter the employee ID if one has been issued, then the legal first and last name exactly as they appear in hiring paperwork.
+2. Add personal email and phone - these are used before company accounts exist.
+3. Complete the primary role section: title, department, employment status, start date, and company contact points if already issued.
+4. Only fill in the second, third, or fourth role sections when the specialist genuinely holds those concurrent assignments; skip them otherwise.
 
-### Purpose
+## Field-by-Field Explanation
 
-The employee_retention_specialist_onboarding_form is a crucial tool for HR and management teams to streamline the onboarding process. It collects vital information from new employees, enabling them to quickly get up to speed on their job roles and responsibilities.
+*   **Employee ID** (text, optional) - HR-assigned identifier, or PENDING if not yet generated.
+*   **First name** (text, required) - Legal first name for the HR system.
+*   **Last name** (text, required) - Legal last name for the HR system.
+*   **Personal email** (email, required) - Used for pre-start communication.
+*   **Personal phone** (text, required) - Reachable number during notice period and week one.
+*   **Primary job title** (text, required) - Should match the offer letter.
+*   **Primary department** (text, required) - The team the specialist reports into.
+*   **Employment status** (select one, required) - Active, Inactive, or Onboarding.
+*   **Start date** (date, required) - Agreed first day of employment.
+*   **Work email** (email, optional) - Company address once IT issues it.
+*   **Work phone** (text, optional) - Company extension or mobile once assigned.
+*   **Second role or assignment title** (text, optional) - Second concurrent role, if held.
+*   **Second department** (text, optional) - Team owning that role.
+*   **Second role status** (select one, optional) - Active, Inactive, or Onboarding for that role alone.
+*   **Second role start date** (date, optional) - First day of that assignment.
+*   **Second role work email** (email, optional) - Alias for the second role, if any.
+*   **Second role work phone** (text, optional) - Line tied to the second role, if any.
+*   **Third role or assignment title** (text, optional) - Third concurrent role, if held.
+*   **Third department** (text, optional) - Team owning the third role.
+*   **Third role status** (select one, optional) - Status of that assignment alone.
+*   **Third role start date** (date, optional) - First day of that assignment.
+*   **Third role work email** (email, optional) - Alias for the third role, if any.
+*   **Third role work phone** (text, optional) - Line tied to the third role, if any.
+*   **Fourth role or assignment title** (text, optional) - Rare; check with HR before adding.
+*   **Fourth department** (text, optional) - Team owning the fourth role, if approved.
 
-### How To Complete This Form
+## Tips
+*   Match names and dates to the signed offer letter rather than memory.
+*   Leave company contact fields blank instead of inventing placeholders - IT fills them after provisioning.
+*   Each extra role needs its full set of fields filled in consistently, or reviewers will query the record.
 
-To complete this form successfully, follow these steps:
-
-1. **Fill out all required fields**: Make sure to fill out all the required fields as marked.
-2. **Enter accurate information**: Enter accurate and up-to-date information for each field.
-3. **Submit the form**: Once you have completed all the fields, submit the form to ensure that your information is saved.
-
-### Field-by-Field Explanation
-
-#### 1. Employee Retention Specialist Details
-* **Employee Retention Specialist Details**: This field is used to collect general information about the employee. (Required)
-
-#### 2. First Name
-* **First Name**: Enter the employee's first name. (Required)
-
-#### 3. Last Name
-* **Last Name**: Enter the employee's last name. (Required)
-
-#### 4. Email
-* **Email**: Enter the employee's email address. This should be a valid email format. (Required)
-
-#### 5. Phone
-* **Phone**: Enter the employee's phone number. This should be a valid phone number format. (Required)
-
-#### 6. Job Title
-* **Job Title**: Enter the employee's job title. (Required)
-
-#### 7. Department
-* **Department**: Enter the employee's department. (Required)
-
-#### 8. Job Status
-* **Job Status**: Select the employee's job status from the dropdown options. (Required)
-
-#### 9. Hire Date
-* **Hire Date**: Enter the date the employee was hired. (Required)
-
-#### 10. Work Email
-* **Work Email**: Enter the employee's work email address. This should be a valid email format. (Required)
-
-#### 11. Work Phone
-* **Work Phone**: Enter the employee's work phone number. This should be a valid phone number format. (Required)
-
-#### 12. Job Title 2
-* **Job Title 2**: Enter the employee's second job title. (Not required)
-
-#### 13. Department 2
-* **Department 2**: Enter the employee's second department. (Not required)
-
-#### 14. Job Status 2
-* **Job Status 2**: Select the employee's second job status from the dropdown options. (Not required)
-
-#### 15. Hire Date 2
-* **Hire Date 2**: Enter the date the employee was hired for their second job title. (Not required)
-
-#### 16. Work Email 2
-* **Work Email 2**: Enter the employee's second work email address. This should be a valid email format. (Not required)
-
-#### 17. Work Phone 2
-* **Work Phone 2**: Enter the employee's second work phone number. This should be a valid phone number format. (Not required)
-
-#### 18. Job Title 3
-* **Job Title 3**: Enter the employee's third job title. (Not required)
-
-#### 19. Department 3
-* **Department 3**: Enter the employee's third department. (Not required)
-
-#### 20. Job Status 3
-* **Job Status 3**: Select the employee's third job status from the dropdown options. (Not required)
-
-#### 21. Hire Date 3
-* **Hire Date 3**: Enter the date the employee was hired for their third job title. (Not required)
-
-#### 22. Work Email 3
-* **Work Email 3**: Enter the employee's third work email address. This should be a valid email format. (Not required)
-
-#### 23. Work Phone 3
-* **Work Phone 3**: Enter the employee's third work phone number. This should be a valid phone number format. (Not required)
-
-### Tips
-
-* Make sure to double-check your information for accuracy before submitting the form.
-* If you have any questions or need assistance, please don't hesitate to reach out to your HR or management team.
-* This form is designed to be user-friendly and efficient. Take your time to fill it out carefully to avoid any mistakes.
+## Before publishing
+- This form feeds official personnel records. Do not use it to collect bank details, tax IDs, or government identification numbers - those belong in your secure payroll system, never in this form.
+- Access to submissions should stay limited to HR staff; confirm your storage and notification settings respect employee privacy expectations before rollout.
+- Check names and dates against the signed offer letter before approving, since payroll and benefits depend on them being right.
+- If your organization uses fixed department lists or role codes, replace the free-text department fields' guidance with those codes so records stay consistent.

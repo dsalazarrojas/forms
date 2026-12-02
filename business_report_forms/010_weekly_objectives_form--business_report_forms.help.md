@@ -1,31 +1,25 @@
-# weekly_objectives_form - Help Guide
+# Weekly Objectives Tracker - Help Guide
+
 ## Purpose
-The weekly objectives form is designed to collect information on the objectives set by employees for the week. This form helps employees to set clear goals and track their progress.
+
+This form captures an employee's goals for a single work week for planning and progress review. It is used by individual contributors and their managers to align on priorities. The form collects the employee, week dates, specific objectives, overall status, and any notes or blockers so work can be tracked and supported week to week.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in the **Employee** field with your name or identifier.
-2. Enter the **Week Starting Date** and **Week End Date** to specify the period for which you are setting objectives.
-3. Select one or more **Objectives** from the available options that you intend to achieve during the week.
-4. Choose the status of your **Objective Status** from the available options to track your progress.
-5. Add any additional **Notes** you have for your objectives in the **Notes** field.
+1. Enter your name and the start and end dates for the target week.
+2. List your 3 to 5 concrete objectives for the week — each should be a specific deliverable or outcome, not a generic duty.
+3. Select the overall status, note any blockers or support needed, and add the reviewing manager's name before submitting.
 
 ## Field-by-Field Explanation
 
-* **Employee** (`employee`, text, required/optional): Enter your name or identifier as an employee.
-* **Week Starting Date** (`week_starting_date`, date, required/optional): Enter the date when the week starts.
-* **Week End Date** (`week_end_date`, text, required/optional): Enter the date when the week ends.
-* **Objectives** (`objectives`, select_multiple, required/optional): Select one or more objectives that you intend to achieve during the week.
-	+ Options: Objective 1, Objective 2, Objective 3, Objective 4, Objective 5
-* **Objective Status** (`objective_status`, select_one, required/optional): Choose the status of your objectives from the available options.
-	+ Options: Not Started, In Progress, On Track, Complete, At Risk
-* **Notes** (`notes`, note, required/optional): Add any additional notes you have for your objectives.
+- **Employee Name** (text, required): Full name as listed in the directory so the week can be attributed correctly.
+- **Week Starting Date** (date, required): First day of the work week, typically Monday.
+- **Week Ending Date** (date, required): Last day of the work week, typically Friday.
+- **Weekly Objectives** (text, required): List 3-5 specific, measurable goals for the week, one per line (e.g., Draft Q2 forecast - complete by Thursday). Avoid vague entries like Do admin work.
+- **Overall Status** (select one, required): Not Started, In Progress, On Track, At Risk, or Complete. Choose the status that reflects the week as a whole at the time of submission.
+- **Notes and Blockers** (note, optional): Obstacles, dependencies, or help needed. Leave blank if no blockers.
+- **Manager or Reviewer Name** (text, optional): Manager who will review or approve this week's plan.
 
-## Tips
+## Before Publishing
 
-* Make sure to select one or more objectives that are relevant to your work during the week.
-* Choose the correct status for each objective to accurately track your progress.
-* Use the **Notes** field to provide any additional context or details for your objectives.
-* Remember to review and update your objectives regularly to ensure you are on track to achieve them.
+Decide the cadence and visibility — whether objectives are submitted at the start of the week and updated at close, who can view them, and how they link to performance reviews without implying a formal evaluation. Encourage specific, measurable objectives rather than generic tasks, and clarify that status fields are for coaching and support, not automated ratings. Set a retention period for weekly entries and ensure notes do not solicit sensitive personal information.

@@ -1,222 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: it_system_backup_checklist_form
+    title: IT System Backup Checklist Form
     pages:
     - id: 1
-      name: backup_status
-      label: backup_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: system_name
+      label: System or Server Name
+      hint: Name of the system, server, or dataset this checklist covers, e.g., ERP-PROD-01.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: backup_frequency
-      label: backup_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: backup_date
+      label: Backup Date
+      hint: Date this backup was performed.
+      type: date
+      options: []
       required: true
     - id: 3
-      name: backup_location
-      label: backup_location
-      hint: null
+      name: backup_type
+      label: Backup Type
+      hint: Type of backup run for this entry.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Full Backup
+      - Incremental Backup
+      - Differential Backup
       required: true
     - id: 4
-      name: backup_media
-      label: backup_media
-      hint: null
-      type: select_multiple
+      name: backup_status
+      label: Backup Status
+      hint: Outcome of the backup job as reported by your backup software.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Completed Successfully
+      - Completed with Warnings
+      - Failed
       required: true
     - id: 5
-      name: last_backup_date
-      label: last_backup_date
-      hint: null
-      type: date
-      options: []
+      name: backup_scope
+      label: What Was Backed Up
+      hint: Check each data area included in this backup.
+      type: select_multiple
+      options:
+      - Databases
+      - File Servers
+      - Email and Collaboration Data
+      - Application Data
+      - Virtual Machines
       required: true
     - id: 6
-      name: next_backup_date
-      label: next_backup_date
-      hint: null
-      type: date
-      options: []
+      name: backup_location
+      label: Backup Storage Location
+      hint: Where the backup copy is stored.
+      type: select_one
+      options:
+      - On-Premises Backup Server
+      - Cloud Storage
+      - Offsite Vault or Tape Library
+      - Hybrid (On-Premises + Cloud)
       required: true
     - id: 7
-      name: backup_status_last
-      label: backup_status_last
-      hint: null
+      name: backup_media
+      label: Backup Media
+      hint: Physical or virtual media used for this backup.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Disk
+      - Tape
+      - Cloud Object Storage
+      - Network-Attached Storage (NAS)
       required: true
     - id: 8
-      name: backup_location_last
-      label: backup_location_last
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: storage_identifier
+      label: Job ID or Storage Path
+      hint: Backup job ID, vault name, or storage path for tracing. Leave blank if not used.
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: backup_media_last
-      label: backup_media_last
-      hint: null
+      name: verification_checks
+      label: Verification Checks Performed
+      hint: Tick each verification you completed for this backup.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Integrity or checksum verified
+      - Test restore completed
+      - Backup logs reviewed
+      - Retention label applied
       required: true
     - id: 10
-      name: last_backup_date_last
-      label: last_backup_date_last
-      hint: null
+      name: next_backup_date
+      label: Next Scheduled Backup Date
+      hint: Date the next backup for this system is due.
       type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: next_backup_date_last
-      label: next_backup_date_last
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: retention_period
+      label: Retention Period
+      hint: How long this backup must be retained per your backup policy.
+      type: select_one
+      options:
+      - 7 Days
+      - 30 Days
+      - 90 Days
+      - 1 Year
+      - Per Company Retention Policy
+      required: true
     - id: 12
-      name: next_backup_frequency
-      label: next_backup_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: responsible_person
+      label: Person Responsible
+      hint: Name of the person who ran or verified this backup.
+      type: text
+      options: []
+      required: true
     - id: 13
-      name: last_backup_frequency
-      label: last_backup_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: contact_email
+      label: Contact Email
+      hint: Email of the responsible person for follow-up questions.
+      type: email
+      options: []
       required: false
     - id: 14
-      name: backup_status_frequency
-      label: backup_status_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
+      name: issues_found
+      label: Issues or Warnings Noted
+      hint: Describe any warnings, errors, or follow-up actions. Write None if none.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: next_backup_status
-      label: next_backup_status
-      hint: null
+      name: confirmation
+      label: Confirmation
+      hint: Confirm that the information above matches the backup system records.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 16
-      name: backup_status_last_frequency
-      label: backup_status_last_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 17
-      name: backup_location_frequency
-      label: backup_location_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: next_backup_media
-      label: next_backup_media
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: last_backup_media_last
-      label: last_backup_media_last
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: backup_media_frequency
-      label: backup_media_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: last_backup_date_frequency
-      label: last_backup_date_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: next_backup_date_frequency
-      label: next_backup_date_frequency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: backup_status_last_last
-      label: backup_status_last_last
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
-      name: backup_media_last_last
-      label: backup_media_last_last
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: backup_frequency_last_last
-      label: backup_frequency_last_last
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I confirm the details above are accurate
+      required: true

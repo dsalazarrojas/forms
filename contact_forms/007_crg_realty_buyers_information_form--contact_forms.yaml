@@ -1,47 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: CRG_Realty Buyers Information Form
+    title: CRG Realty Home Buyer Profile and Preferences
     pages:
     - id: 1
       name: section_buyer_profile
       label: -- Buyer Basic Profile --
-      hint: null
+      hint: Section header. No response needed here.
       type: note
       options: []
       required: false
     - id: 2
       name: full_name
       label: Full Legal Name
-      hint: null
+      hint: Your name exactly as it appears on government-issued ID; we use it on offer and closing paperwork.
       type: text
       options: []
       required: true
     - id: 3
       name: current_address
       label: Current Residential Address
-      hint: null
+      hint: Where you live now, so your agent understands your starting point and commute needs.
       type: text
       options: []
       required: true
     - id: 4
       name: phone_number
       label: Primary Phone Number
-      hint: null
+      hint: The best number for quick calls when a matching home hits the market.
       type: text
       options: []
       required: true
     - id: 5
       name: email_address
       label: Primary Email Address
-      hint: null
+      hint: Listing alerts and showing appointments are sent to this inbox.
       type: email
       options: []
       required: true
     - id: 6
       name: buyer_type
       label: Buyer Status
-      hint: null
+      hint: Pick the option that best describes your situation so your agent can tailor recommendations.
       type: select_one
       options:
       - First Time Buyer
@@ -53,21 +53,21 @@ inputSchema:
     - id: 7
       name: section_preferences
       label: -- Property Preferences --
-      hint: null
+      hint: Section header. No response needed here.
       type: note
       options: []
       required: false
     - id: 8
       name: desired_location
       label: Preferred City or Neighborhood
-      hint: null
+      hint: City, neighborhood, or school district where you want to buy. List several areas if you are flexible.
       type: text
       options: []
       required: true
     - id: 9
       name: property_type
       label: Property Type Interest
-      hint: null
+      hint: Select every property style you would seriously consider.
       type: select_multiple
       options:
       - Single Family Home
@@ -80,42 +80,42 @@ inputSchema:
     - id: 10
       name: min_bedrooms
       label: Minimum Number of Bedrooms
-      hint: null
+      hint: The fewest bedrooms you can live with. Enter 0 if a studio layout works for you.
       type: number
       options: []
       required: true
     - id: 11
       name: min_bathrooms
       label: Minimum Number of Bathrooms
-      hint: null
+      hint: The fewest bathrooms you can live with.
       type: number
       options: []
       required: true
     - id: 12
       name: price_range_min
       label: Price Range - Minimum
-      hint: null
+      hint: Optional. Skip this if you only want to set an upper limit.
       type: number
       options: []
       required: false
     - id: 13
       name: price_range_max
       label: Price Range - Maximum
-      hint: null
+      hint: The highest purchase price you are comfortable with, before taxes and closing costs.
       type: number
       options: []
       required: true
     - id: 14
       name: section_financials
       label: -- Financial Qualification --
-      hint: null
+      hint: Section header. No response needed here.
       type: note
       options: []
       required: false
     - id: 15
       name: pre_approved
       label: Are you pre-approved for a mortgage
-      hint: null
+      hint: Pre-approval means a lender has confirmed in writing how much it will lend you. Choose the closest fit.
       type: select_one
       options:
       - Yes - Letter available
@@ -125,14 +125,14 @@ inputSchema:
     - id: 16
       name: down_payment_percent
       label: Estimated Down Payment Percentage
-      hint: null
+      hint: Optional. A rough percentage is fine; it helps your agent gauge which price ranges fit.
       type: number
       options: []
       required: false
     - id: 17
       name: timeframe
       label: Desired Closing Timeframe
-      hint: null
+      hint: When you hope to complete a purchase. Choose Just Browsing if you are not ready to commit to dates.
       type: select_one
       options:
       - Within 30 Days

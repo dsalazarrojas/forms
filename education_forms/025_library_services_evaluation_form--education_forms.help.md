@@ -1,43 +1,33 @@
 # Library Services Evaluation Form - Help Guide
 
 ## Purpose
-This form is designed to gather feedback and evaluations from library patrons regarding their experience with library services. The information collected will help us understand the effectiveness and quality of our library services, identify areas for improvement, and make data-driven decisions to enhance the user experience.
+This form collects feedback from library patrons about their experience with library services - including materials, staff, facilities, and technology. Patrons use it to rate their satisfaction and suggest improvements, and library administration uses it to spot service gaps and plan changes. It asks about your visit, your overall satisfaction, and optional improvement notes, plus your contact details only if staff may follow up.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Enter a brief title for the library services evaluation form.
-2. Select the category related to your evaluation (e.g., book, program, etc.).
-3. Provide a detailed description of your experience with the library services.
-4. Indicate whether you have used the library services (yes/no).
-5. Answer whether you are satisfied with the services (yes/no).
-6. Answer whether you feel the library services align with your values and interests (yes/no).
-7. Answer whether you would likely visit the library again (yes/no).
-8. Indicate whether you would recommend the library services to others (yes/no).
-9. Add any additional comments or feedback about your experience.
-10. Enter your name and email address so we can follow up with you.
-11. Enter the name and email address of the instructor or librarian providing the service.
-12. Enter any additional comments or feedback about the instructor or librarian.
+1. Select the "Library" branch you used and enter the date of your visit.
+2. Tell us how often you visit and what you come in for.
+3. Rate your overall satisfaction, staff helpfulness, and, if you used them, the collection, facilities, and technology.
+4. Indicate whether you will visit again and whether you would recommend the library.
+5. Add details on what worked well and what could improve.
+6. Optionally, enter your name and email only if staff may contact you about your feedback.
 
 ## Field-by-Field Explanation
+* **Library Branch** (text): Enter the name of the library building you evaluated.
+* **Date of Visit** (date): The most recent service visit.
+* **Visit Frequency** (select_one): How often you use the library - from first visit to daily.
+* **Visit Purpose** (select_multiple): Everything you came for, from borrowing to events.
+* **Overall Satisfaction** (select_one): Your overall rating, from very satisfied to very dissatisfied.
+* **Staff helpfulness** (select_one): How helpful the staff were.
+* **Material Quality** (select_one): Rating of the books, media, and other resources.
+* **Facilities and Cleanliness** (select_one): Rating of the physical building.
+* **Computers and Technology** (select_one): Rating of the technology resources.
+* **Will You Visit Again?** (select_one): Your likelihood of returning.
+* **Would You Recommend the Library?** (select_one): Your likelihood of recommending it.
+* **What Worked Well** (text): Positive aspects of your visit.
+* **What Could Improve** (text): Suggested improvements.
+* **Additional Comments** (text): Anything else you want to share.
+* **Your Name** (text, optional): Only needed if you want a reply.
+* **Your Email Address** (email, optional): Only needed for follow-up.
 
-* **Library Services Evaluation Form Title** (`form_title`, text, required): A brief title for the evaluation form.
-* **Category** (`form_category`, text, optional): Select the category related to your evaluation (e.g., book, program, etc.).
-* **Description** (`form_description`, note, required): Provide a detailed description of your experience with the library services.
-* **Used Library Services** (`form_questions`, select_multiple, required): Indicate whether you have used the library services (yes/no).
-* **Answer** (`form_answer`, select_one, required): Answer whether you are satisfied with the services (yes/no).
-* **Level of Education** (`form_education_level`, select_one, required): Select the level of education you have (high/low).
-* **Frequency Used** (`form_frequency_used`, select_one, required): Answer whether you have used the services frequently (yes/no).
-* **Satisfaction** (`form_satisfaction`, select_one, required): Answer whether you are satisfied with the services (yes/no).
-* **Like Mindedness** (`form_likemindedness`, select_one, required): Answer whether you feel the library services align with your values and interests (yes/no).
-* **Will Likely Visit** (`form_likely_visit`, select_one, required): Answer whether you would likely visit the library again (yes/no).
-* **Would Recommend** (`form_recommend`, select_one, required): Indicate whether you would recommend the library services to others (yes/no).
-* **Additional Comments** (`form_comments`, note, optional): Add any additional comments or feedback about your experience.
-* **Name** (`form_name`, text, required): Enter your name for follow-up purposes.
-* **Email Address** (`form_email`, email, required): Enter your email address for follow-up purposes.
-* **Instructor Name** (`form_instructor`, text, optional): Enter the name of the instructor or librarian providing the service.
-* **Instructor Website** (`form_instructor_website`, text, optional): Enter the website of the instructor or librarian.
-* **Instructor Social Media** (`form_instructor_social`, text, optional): Enter the social media handle of the instructor or librarian.
-* **Attendee Name** (`form_attended`, text, required): Enter the name of the attendee.
-* **Attendee Email** (`form_attended_name`, email, required): Enter the email address of the attendee.
+## Before Publishing
+Double-check what you do with the responses before going live. Keep the optional name and email fields genuinely optional, and tell patrons up front that contact details are only used to follow up on feedback - otherwise collecting them may raise privacy concerns under student data protection rules if this runs on a school library network. If you quote a patron's comment on a public display or newsletter, strip their name and any identifying details first. The form is collecting opinion feedback, so phrase each question so it measures what you intend (e.g., staff and collection rated separately), and decide who reviews submissions and how quickly, so feedback doesn't sit unanswered.

@@ -1,213 +1,135 @@
 inputSchema:
   type: object
   properties:
-    title: remote_work_policy_audit_form
+    title: Remote Work Policy Audit Form
     pages:
     - id: 1
-      name: remote_work_policy_audit_form_questions
-      label: remote_work_policy_audit_form_questions
-      hint: null
+      name: auditor_name
+      label: Auditor Name
+      hint: Full name of the person conducting this audit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: remote_work_policies
-      label: remote_work_policies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: work_hours
-      label: work_hours
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: work_locations
-      label: work_locations
-      hint: null
-      type: select_one
-      options:
-      - New York
-      - Los Angeles
-      - Chicago
-      required: false
-    - id: 5
-      name: work_frequency
-      label: work_frequency
-      hint: null
-      type: select_one
-      options:
-      - Full-time
-      - Part-time
-      - Remote
-      required: false
-    - id: 6
-      name: remote_worker_info
-      label: remote_worker_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: remote_work_policies_conformance
-      label: remote_work_policies_conformance
-      hint: null
+      name: audit_date
+      label: Audit Date
+      hint: Date this audit is being performed.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: feedback
-      label: feedback
-      hint: null
+      required: true
+    - id: 3
+      name: department
+      label: Department or Team Audited
+      hint: Which group or department this audit covers.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: policy_version
+      label: Policy Version Reviewed
+      hint: Version number or effective date of the remote work policy you audited.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: eligibility_documented
+      label: Eligibility Criteria Clearly Documented
+      hint: Is it clear who qualifies for remote or hybrid work?
       type: select_one
       options:
-      - Very Good
-      - Good
-      - Fair
-      - Poor
-      required: false
+      - Yes — Clearly Documented
+      - Partially Documented
+      - No — Missing or Unclear
+      required: true
+    - id: 6
+      name: work_hours_expectations
+      label: Work Hours and Availability Expectations Defined
+      hint: Core hours, response expectations, and schedule flexibility.
+      type: select_one
+      options:
+      - Yes — Clearly Defined
+      - Partially Defined
+      - No — Not Defined
+      required: true
+    - id: 7
+      name: equipment_support
+      label: Equipment and Expense Support Adequate
+      hint: Laptops, stipends, internet, and ergonomic support.
+      type: select_one
+      options:
+      - Adequate
+      - Partially Adequate
+      - Inadequate
+      required: true
+    - id: 8
+      name: security_compliance
+      label: Security and Data Protection Requirements Met
+      hint: VPN, device management, and data handling rules for remote work.
+      type: select_one
+      options:
+      - Fully Compliant
+      - Mostly Compliant
+      - Non-Compliant
+      required: true
     - id: 9
-      name: remote_work_policies_comments
-      label: remote_work_policies_comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: communication_effectiveness
+      label: Communication Practices Effective
+      hint: How well remote communication tools and norms are working.
+      type: select_one
+      options:
+      - Very Effective
+      - Somewhat Effective
+      - Not Effective
+      required: true
     - id: 10
-      name: remote_work_policies_suggestions
-      label: remote_work_policies_suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: remote_work_policies_compliance
-      label: remote_work_policies_compliance
-      hint: null
+      name: overall_compliance
+      label: Overall Policy Compliance
+      hint: Overall assessment of whether practice matches the written policy.
       type: select_one
       options:
       - Fully Compliant
       - Mostly Compliant
       - Partially Compliant
-      required: false
-    - id: 12
-      name: remote_work_policies_risk
-      label: remote_work_policies_risk
-      hint: null
+      - Non-Compliant
+      required: true
+    - id: 11
+      name: risk_level
+      label: Risk Level Identified
+      hint: Highest risk found related to remote work operations.
       type: select_one
       options:
       - Low
       - Medium
       - High
+      required: true
+    - id: 12
+      name: findings_summary
+      label: Key Findings
+      hint: Summarize the most important observations from this audit.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: remote_work_policies_confidence
-      label: remote_work_policies_confidence
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
+      name: recommendations
+      label: Recommendations
+      hint: Specific changes or follow-up actions you recommend.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: remote_work_policies_adequacy
-      label: remote_work_policies_adequacy
-      hint: null
-      type: select_one
-      options:
-      - Adequate
-      - Inadequate
-      required: false
-    - id: 15
-      name: remote_work_policies_compliance_status
-      label: remote_work_policies_compliance_status
-      hint: null
-      type: select_one
-      options:
-      - Fully Compliant
-      - Partially Compliant
-      - Non-Compliant
-      required: false
-    - id: 16
-      name: remote_work_policies_review_date
-      label: remote_work_policies_review_date
-      hint: null
+      name: review_date
+      label: Next Review Date
+      hint: When this policy should next be audited.
       type: date
       options: []
       required: false
-    - id: 17
-      name: remote_work_policies_review_time
-      label: remote_work_policies_review_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: remote_work_policies_reviewer
-      label: remote_work_policies_reviewer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: remote_work_policies_review_comments
-      label: remote_work_policies_review_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: remote_work_policies_reviewed_by
-      label: remote_work_policies_reviewed_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: remote_work_policies_approval_status
-      label: remote_work_policies_approval_status
-      hint: null
+    - id: 15
+      name: approval_status
+      label: Audit Approval Status
+      hint: Status after management review of this audit.
       type: select_one
       options:
       - Approved
-      - Denied
-      - Pending
-      required: false
-    - id: 22
-      name: remote_work_policies_reviewed
-      label: remote_work_policies_reviewed
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 23
-      name: remote_work_policies_status
-      label: remote_work_policies_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
-      name: remote_work_policies_version
-      label: remote_work_policies_version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: remote_work_policies_notes
-      label: remote_work_policies_notes
-      hint: null
-      type: text
-      options: []
+      - Revisions Requested
+      - Pending Review
       required: false

@@ -1,45 +1,28 @@
-# disaster_evacuation_plan_evaluation_form - Help Guide
+# Disaster Evacuation Plan Evaluation Form - Help Guide
+
 ## Purpose
-The disaster_evacuation_plan_evaluation_form is designed to collect information related to disaster evacuation plans. This form helps gather details about emergency contact information, incident details, participant information, and other relevant facts related to evacuation procedures.
+
+This form evaluates how well a disaster evacuation plan works in practice. It is completed by safety officers, facility managers, or drill observers after a drill or a tabletop review. The form captures the site, scenario type, timing, communications, and observed problems so leaders can decide what to fix before a real emergency.
 
 ## How To Complete This Form
 
-1.  To complete this form, please follow these steps:
-    1.  Click on the "Emergency Contact Info" section, and provide your emergency contact information.
-    2.  Move on to the "Contact Info" section and select the appropriate contact methods (Phone or Email) for the participant(s).
-    3.  Fill in the "Incident Info" section with details about the incident.
-    4.  Provide information about the participant(s) in the "Participant Info" and "Participant Names" sections.
-    5.  Indicate whether the participant(s) has/have a participant phone number(s) (Phone or Other) in the "Participant Phone Numbers" section.
-    6.  Provide details about the evacuation information in the "Evacuation Info" section.
-    7.  Enter the drill information in the "Drill Info" section.
-    8.  Specify the participant location in the "Participant Location" section.
-    9.  Enter the location in the "Location" section.
+1. Enter your name, the evaluation date, the facility evaluated, and the type of drill or review.
+2. Record the total evacuation time and rate whether exit routes were clear and how well communications worked.
+3. Describe any issues you observed, add improvement recommendations, and give the plan an overall rating.
 
 ## Field-by-Field Explanation
 
-*   **Emergency Contact Info**:
-    *   (id: 1, text, required: false): This section is used to enter emergency contact information.
-*   **Contact Info**:
-    *   (id: 2, select_multiple, required: false): Select the appropriate contact methods (Phone or Email) for the participant(s).
-*   **Incident Info**:
-    *   (id: 3, text, required: false): Enter details about the incident.
-*   **Participant Info**:
-    *   (id: 4, text, required: false): Provide information about the participant(s).
-*   **Participant Names**:
-    *   (id: 5, text, required: false): Enter the name(s) of the participant(s).
-*   **Participant Phone Numbers**:
-    *   (id: 6, select_one, required: false): Indicate whether the participant(s) has/have a participant phone number(s) (Phone or Other).
-*   **Evacuation Info**:
-    *   (id: 7, text, required: false): Enter details about the evacuation information.
-*   **Drill Info**:
-    *   (id: 8, number, required: false): Enter drill information.
-*   **Participant Location**:
-    *   (id: 9, text, required: false): Specify the participant location.
-*   **Location**:
-    *   (id: 10, text, required: false): Enter the location.
+* **Evaluator Name** (`evaluator_name`, text, required): Person conducting the evaluation.
+* **Evaluation Date** (`evaluation_date`, date, required): When the evaluation took place.
+* **Facility or Site Evaluated** (`facility_name`, text, required): Building or campus reviewed.
+* **Drill or Plan Type** (`drill_type`, select_one, required): Fire, earthquake, flood, active threat, full-scale, or tabletop.
+* **Total Evacuation Time** (`evacuation_time`, text, optional): Elapsed time from alarm to completion.
+* **Were Exit Routes Clear and Marked?** (`exit_routes_clear`, select_one, required): All clear, mostly clear, or blocked/unclear.
+* **Communication Effectiveness** (`communication_effectiveness`, select_one, required): Excellent, Good, Fair, or Poor.
+* **Issues Observed** (`issues_observed`, text, optional): Bottlenecks, confusion, accessibility or equipment problems.
+* **Recommendations for Improvement** (`recommendations`, text, optional): Concrete fixes for the plan, training, or building.
+* **Overall Plan Rating** (`overall_rating`, select_one, required): Highly Effective to Ineffective.
 
-## Tips
+## Before publishing
 
-*   Please ensure you have the necessary permissions to access the participant information.
-*   Be as detailed as possible when filling out this form.
-*   If you are unsure about any field, please consult with the relevant authorities or experts.
+This evaluation documents one observer's judgment at one point in time — it does not certify that a facility is safe or compliant with fire, building, or occupational-safety codes. Ensure qualified safety professionals review findings before you publish or act on them, and do not use a routine drill rating as proof of readiness for all hazards. Keep evaluations that name individuals or describe vulnerabilities restricted to authorized safety staff, and route accountability issues through your organization's formal safety or emergency-management process. Update the underlying evacuation plan separately; completing this form alone does not fix the deficiencies it identifies.

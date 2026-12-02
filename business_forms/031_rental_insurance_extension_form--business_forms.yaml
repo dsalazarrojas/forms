@@ -1,201 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: rental_insurance_extension_form
+    title: Rental Insurance Extension Request Form
     pages:
     - id: 1
-      name: form_details
-      label: Form Details
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name as the person submitting this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: property_info
-      label: Property Info
-      hint: null
-      type: text
+      name: requester_email
+      label: Requester Email
+      hint: Enter the email where confirmation and policy updates should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: tenant_info
-      label: Tenant Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: insurance_coverage
-      label: Insurance Coverage
-      hint: null
-      type: select_multiple
+      name: requester_role
+      label: Your Role
+      hint: Choose whether you are the tenant, landlord, property manager, or agent for this rental.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
+      - Tenant
+      - Landlord
+      - Property Manager
+      - Agent
+      required: true
+    - id: 4
       name: property_address
       label: Property Address
-      hint: null
+      hint: Enter the full street address, city, state, and postal code of the rental property.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: property_type
+      label: Property Type
+      hint: Select the type of dwelling covered by this rental.
+      type: select_one
+      options:
+      - Apartment
+      - Single-Family Home
+      - Townhouse
+      - Condo
+      - Commercial Unit
+      required: true
     - id: 6
-      name: tenant_contact
-      label: Tenant Contact
-      hint: null
+      name: current_policy_number
+      label: Current Policy Number
+      hint: Enter the existing renters or rental insurance policy number exactly as shown on the declarations page.
       type: text
       options: []
       required: false
     - id: 7
-      name: landlord_contact
-      label: Landlord Contact
-      hint: null
-      type: text
+      name: current_expiry_date
+      label: Current Policy Expiry Date
+      hint: Select the date the current coverage expires.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: rental_agreement
-      label: Rental Agreement
-      hint: null
+      name: requested_extension_end_date
+      label: Requested Extension End Date
+      hint: Choose the new end date you are requesting for the extended coverage.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: rental_start_date
-      label: Rental Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: coverage_type
+      label: Coverage Type Requested
+      hint: Choose the coverage that should be extended.
+      type: select_one
+      options:
+      - Renters Contents and Liability
+      - Landlord Building and Liability
+      - Loss of Use
+      - Combined Renters and Landlord
+      required: true
     - id: 10
-      name: rental_end_date
-      label: Rental End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: property_type
-      label: Property Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 12
-      name: property_use
-      label: Property Use
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 13
-      name: tenant_occupancy
-      label: Tenant Occupancy
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: property_condition
-      label: Property Condition
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: tenant_liability
-      label: Tenant Liability
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
-      name: rental_insurance_type
-      label: Rental Insurance Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: property_insurance_value
-      label: Property Insurance Value
-      hint: null
+      name: coverage_amount
+      label: Requested Coverage Amount
+      hint: Enter the total insured value you are requesting for this extension.
       type: number
       options: []
-      required: false
-    - id: 18
-      name: landlord_agreement
-      label: Landlord Agreement
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: rental_notes
-      label: Rental Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: tenant_comments
-      label: Tenant Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: property_documents
-      label: Property Documents
-      hint: null
+      required: true
+    - id: 11
+      name: occupancy_status
+      label: Occupancy Status
+      hint: Indicate whether the unit is currently occupied, vacant, or seasonally occupied during the extension.
+      type: select_one
+      options:
+      - Occupied
+      - Vacant
+      - Seasonally Occupied
+      required: true
+    - id: 12
+      name: additional_insured
+      label: Additional Insured or Interested Party
+      hint: Enter any landlord, property manager, or lender that should be listed as additional insured or interested party, or leave blank.
       type: text
       options: []
       required: false
-    - id: 22
-      name: tenant_document
-      label: Tenant Document
-      hint: null
+    - id: 13
+      name: landlord_contact
+      label: Landlord or Manager Contact
+      hint: Enter the name, email, or phone number of the landlord or manager who can confirm tenancy.
       type: text
       options: []
       required: false
-    - id: 23
-      name: rental_agreement_attachment
-      label: Rental Agreement Attachment
-      hint: null
+    - id: 14
+      name: reason_for_extension
+      label: Reason for Extension
+      hint: Briefly explain why you need the extension, such as lease renewal or gap coverage.
       type: text
       options: []
-      required: false
-    - id: 24
-      name: property_image1
-      label: Property Image 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: property_image2
-      label: Property Image 2
-      hint: null
+      required: true
+    - id: 15
+      name: supporting_notes
+      label: Supporting Notes
+      hint: Add any details that help underwriting, such as recent claims or changes to the property. Leave blank if none.
       type: text
       options: []
       required: false

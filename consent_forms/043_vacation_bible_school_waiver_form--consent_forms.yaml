@@ -4,211 +4,141 @@ inputSchema:
     title: Vacation Bible School Waiver Form
     pages:
     - id: 1
-      name: parent_information
-      label: Parent Information
-      hint: null
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the full name of the parent or guardian completing this form.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: Enter your email address so the VBS team can contact you about the program.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: parent_phone
+      label: Parent or Guardian Phone
+      hint: Enter your phone number for day-of-program contact.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 4
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: student_name
+      label: Student Name
+      hint: Enter the full name of the child attending Vacation Bible School.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: student_date_of_birth
+      label: Student Date of Birth
+      hint: Enter the child's date of birth.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: emergency_contact_phone_2
-      label: Emergency Contact Phone 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: student_address
+      label: Home Address
+      hint: Enter your home address for emergency and record-keeping purposes.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: emergency_contact_relationship_2
-      label: Emergency Contact Relationship 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: student_phone
+      label: Student Phone
+      hint: Enter the child's phone number, if they have one.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: emergency_contact_phone_2
-      label: Emergency Contact Phone 2
-      hint: null
-      type: select_multiple
+      name: student_attendance
+      label: Will Your Child Attend?
+      hint: Confirm whether your child will be participating in the program.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 9
-      name: emergency_contact_email_2
-      label: Emergency Contact Email 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of an adult we can reach if you are unavailable.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: student_information
-      label: Student Information
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Enter the relationship of the emergency contact to the child (for example, grandparent, aunt, family friend).
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: name
-      label: Name
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the emergency contact's phone number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
-      type: date
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Enter the emergency contact's email, if you have it.
+      type: email
       options: []
       required: false
     - id: 13
-      name: address
-      label: Address
-      hint: null
+      name: medical_conditions
+      label: Medical Conditions
+      hint: List any medical conditions or medications staff should know about, or enter "None."
       type: text
       options: []
       required: false
     - id: 14
-      name: phone
-      label: Phone
-      hint: null
+      name: allergies
+      label: Allergies
+      hint: List any allergies, especially food allergies, or enter "None."
       type: text
       options: []
       required: false
     - id: 15
-      name: student_attendance
-      label: Student Attendance
-      hint: null
-      type: select_multiple
+      name: medical_consent
+      label: Consent for Emergency Medical Treatment
+      hint: Do you authorize staff to obtain emergency medical treatment for your child if you cannot be reached?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 16
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
+      name: photo_consent
+      label: Permission to Photograph
+      hint: Do you allow your child to be photographed for church communications and social media?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 17
+      name: authorized_pickup
+      label: Authorized Pickup Persons
+      hint: List anyone besides you who is allowed to pick up your child, or enter "None."
       type: text
       options: []
       required: false
-    - id: 17
-      name: emergency_contact_relationship_3
-      label: Emergency Contact Relationship 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 18
-      name: emergency_contact_phone_3
-      label: Emergency Contact Phone 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: parent_signature
+      label: Parent or Guardian Signature
+      hint: Enter your full name to sign this waiver.
+      type: text
+      options: []
+      required: true
     - id: 19
-      name: emergency_contact_email_3
-      label: Emergency Contact Email 3
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: emergency_contact_phone_4
-      label: Emergency Contact Phone 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: emergency_contact_relationship_4
-      label: Emergency Contact Relationship 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: emergency_contact_email_4
-      label: Emergency Contact Email 4
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: emergency_contact_phone_5
-      label: Emergency Contact Phone 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: emergency_contact_relationship_5
-      label: Emergency Contact Relationship 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: emergency_contact_phone_5
-      label: Emergency Contact Phone 5
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: signature_date
+      label: Signature Date
+      hint: Enter today's date.
+      type: date
+      options: []
+      required: true

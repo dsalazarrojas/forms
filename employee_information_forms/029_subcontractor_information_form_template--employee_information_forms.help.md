@@ -1,65 +1,49 @@
-# subcontractor_information_form_template - Help Guide
+# Subcontractor Information and Contract Details - Help Guide
+
 ## Purpose
-This form is used to collect information about subcontractors working with the organization, including their contact details, employment history, and contract terms.
+Operations teams and general contractors use this form to open a record for each subcontractor they engage. It gathers the business contact details, trade, on-site schedule, contract window, agreed rate, payment terms, and how far the paperwork and reference checks have progressed. Having one complete record per subcontractor keeps scheduling, invoicing, and compliance follow-ups in order.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the subcontractor's name in the **Subcontractor Name** field.
-2. Enter the subcontractor's company name in the **Company Name** field (optional).
-3. Enter the subcontractor's email address in the **Email** field (optional).
-4. Enter the subcontractor's phone number in the **Phone** field (optional).
-5. Enter the subcontractor's company website in the **Company Website** field (optional).
-6. Enter the subcontractor's job title in the **Job Title** field (optional).
-7. Enter the subcontractor's address in the **Subcontractor Address** field (optional).
-8. Enter the subcontractor's city in the **Subcontractor City** field (optional).
-9. Enter the subcontractor's state in the **Subcontractor State** field (optional).
-10. Enter the subcontractor's zip code in the **Subcontractor Zip** field (optional).
-11. Enter the subcontractor's start date of work in the **Subcontractor Date** field (optional).
-12. Enter the subcontractor's work hours in the **Subcontractor Time** field (optional).
-13. Enter any notes about the subcontractor in the **Subcontractor Note** field (optional).
-14. Enter the subcontractor's phone number in the **Subcontractor Phone** field (optional).
-15. Enter the subcontractor's fax number in the **Subcontractor Fax** field (optional).
-16. Enter the company's fax number in the **Company Fax** field (optional).
-17. Enter the contract start date in the **Contract Date** field (optional).
-18. Enter the contract end date in the **Contract End Date** field (optional).
-19. Enter the contract start time in the **Contract Start Time** field (optional).
-20. Enter the contract end time in the **Contract End Time** field (optional).
-21. Enter the subcontractor's rate of pay in the **Subcontractor Rate** field (optional).
-22. Select the subcontractor's agreement type from the **Subcontractor Agreement** field (optional).
-23. Select the subcontractor's payment terms from the **Subcontractor Payment Terms** field (optional).
-24. Enter any terms and conditions for the subcontractor in the **Subcontractor Terms and Conditions** field (optional).
-25. Select a reference for the subcontractor from the **Subcontractor Reference** field (optional).
+1. Start with the contact name, company name, email, and primary phone - these four are required.
+2. Fill in the business address block and trade or specialty so records can be filtered by location and craft.
+3. Add the working details: first day on site, usual daily hours, contract effective and end dates, and the agreed rate.
+4. Set the agreement status, tick all payment terms that apply, note any special clauses, and record where reference checks stand.
 
 ## Field-by-Field Explanation
 
-* **Subcontractor Name** (`id: 1`, `type: text`, required): Enter the subcontractor's name to ensure accurate identification and communication.
-* **Company Name** (`id: 2`, `type: text`, optional): Enter the subcontractor's company name for business purposes.
-* **Email** (`id: 3`, `type: email`, optional): Enter the subcontractor's email address for communication purposes.
-* **Phone** (`id: 4`, `type: text`, optional): Enter the subcontractor's phone number for communication purposes.
-* **Company Website** (`id: 5`, `type: text`, optional): Enter the subcontractor's company website (if applicable).
-* **Job Title** (`id: 6`, `type: text`, optional): Enter the subcontractor's job title for identification purposes.
-* **Subcontractor Address** (`id: 7`, `type: text`, optional): Enter the subcontractor's address for logistical purposes.
-* **Subcontractor City** (`id: 8`, `type: text`, optional): Enter the subcontractor's city (if applicable).
-* **Subcontractor State** (`id: 9`, `type: text`, optional): Enter the subcontractor's state (if applicable).
-* **Subcontractor Zip** (`id: 10`, `type: text`, optional): Enter the subcontractor's zip code (if applicable).
-* **Subcontractor Date** (`id: 11`, `type: date`, optional): Enter the subcontractor's start date of work (if applicable).
-* **Subcontractor Time** (`id: 12`, `type: time`, optional): Enter the subcontractor's work hours (if applicable).
-* **Subcontractor Note** (`id: 13`, `type: note`, optional): Enter any notes about the subcontractor (if applicable).
-* **Subcontractor Phone** (`id: 14`, `type: text`, optional): Enter the subcontractor's phone number (if applicable).
-* **Subcontractor Fax** (`id: 15`, `type: text`, optional): Enter the subcontractor's fax number (if applicable).
-* **Company Fax** (`id: 16`, `type: text`, optional): Enter the company's fax number (if applicable).
-* **Contract Date** (`id: 17`, `type: date`, optional): Enter the contract start date (if applicable).
-* **Contract End Date** (`id: 18`, `type: date`, optional): Enter the contract end date (if applicable).
-* **Contract Start Time** (`id: 19`, `type: time`, optional): Enter the contract start time (if applicable).
-* **Contract End Time** (`id: 20`, `type: time`, optional): Enter the contract end time (if applicable).
-* **Subcontractor Rate** (`id: 21`, `type: number`, optional): Enter the subcontractor's rate of pay (if applicable).
-* **Subcontractor Agreement** (`id: 22`, `type: select_one`, optional): Select the subcontractor's agreement type (if applicable).
-* **Subcontractor Payment Terms** (`id: 23`, `type: select_multiple`, optional): Select the subcontractor's payment terms (if applicable).
-* **Subcontractor Terms and Conditions** (`id: 24`, `type: text`, optional): Enter any terms and conditions for the subcontractor (if applicable).
-* **Subcontractor Reference** (`id: 25`, `type: select_one`, optional): Select a reference for the subcontractor (if applicable).
+*   **Contact name** (text, required) - Main person at the subcontracting business.
+*   **Company name** (text, optional) - Registered trading name.
+*   **Email address** (email, required) - For POs, schedules, and invoices.
+*   **Primary contact number** (text, required) - Day-to-day mobile or direct line.
+*   **Company website** (text, optional) - Full URL if one exists.
+*   **Trade or specialty** (text, optional) - The craft they provide.
+*   **Business street address** (text, optional) - Registered place of business.
+*   **City** (text, optional) - Address city.
+*   **State or province** (text, optional) - Address state or province.
+*   **ZIP or postal code** (text, optional) - Address postal code.
+*   **Date work begins on site** (date, optional) - First scheduled workday.
+*   **Best time to reach** (time, optional) - When a phone call gets an answer.
+*   **Internal notes** (text, optional) - Factual notes for the team.
+*   **Alternate phone** (text, optional) - Office line or after-hours number.
+*   **Subcontractor fax** (text, optional) - If still in use.
+*   **Our fax reference** (text, optional) - Our line printed on correspondence.
+*   **Contract effective date** (date, optional) - When the signed agreement starts.
+*   **Contract end date** (date, optional) - Last day of a fixed term.
+*   **Usual daily start** (time, optional) - Typical crew start time.
+*   **Usual daily end** (time, optional) - Typical crew finish time.
+*   **Agreed rate** (number, optional) - Hourly or project rate matching the agreement.
+*   **Agreement status** (select one, optional) - Signed, out for signature, or none yet.
+*   **Payment terms** (select multiple, optional) - Net terms, deposits, milestone billing.
+*   **Special terms and conditions** (text, optional) - Clauses agreed outside the standard template.
+*   **Reference status** (select one, optional) - Whether references are checked, pending, or missing.
 
 ## Tips
-* Be thorough when filling out the form to ensure accurate and up-to-date information.
-* Review the form carefully before submission to avoid any errors.
-* Make sure to include all necessary information to avoid any potential issues or complications.
+*   Match the rate, dates, and payment terms to the signed agreement exactly; if they differ, flag it in Internal notes rather than averaging the difference away.
+*   Update the record when the agreement status changes instead of opening a duplicate.
+*   Leave fax fields blank if unused - do not enter placeholders.
+
+## Before publishing
+- This form records information about an engagement; submitting it does not create or amend a legally binding contract. Executed agreements live in your contract system, and anything contractual should go through legal review.
+- Do not collect tax identification numbers, insurance certificates, or banking details through this form unless your process provides secure handling and storage for them.
+- If your trade requires license or insurance verification, track expiry dates in your compliance system and reference them here only by status.
+- Adjust the payment-term options to match the terms your finance team actually offers before rollout.

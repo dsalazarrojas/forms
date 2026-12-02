@@ -1,198 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: transportation_efficiency_metrics_report_form
+    title: Transportation Efficiency Metrics Report Form
     pages:
     - id: 1
-      name: transportation_efficiency_metrics
-      label: Transportation Efficiency Metrics
-      hint: null
-      type: text
+      name: report_date
+      label: Report Date
+      hint: Date this report is being submitted (MM/DD/YYYY).
+      type: date
       options: []
       required: true
     - id: 2
-      name: vehicle_usage
-      label: Vehicle Usage
-      hint: null
-      type: number
+      name: reporting_period_start
+      label: Reporting Period Start
+      hint: First day covered by this report (MM/DD/YYYY).
+      type: date
       options: []
       required: true
     - id: 3
-      name: fuel_consumption
-      label: Fuel Consumption
-      hint: null
-      type: number
+      name: reporting_period_end
+      label: Reporting Period End
+      hint: Last day covered by this report. Must be on or after the start date.
+      type: date
       options: []
       required: true
     - id: 4
-      name: route_efficiency
-      label: Route Efficiency
-      hint: null
+      name: submitted_by
+      label: Submitted By
+      hint: Full name of the person or team submitting this report.
       type: text
       options: []
       required: true
     - id: 5
-      name: travel_distance
-      label: Travel Distance
-      hint: null
-      type: number
+      name: submitter_email
+      label: Submitter Email
+      hint: Business email for follow-up questions about this report.
+      type: email
       options: []
       required: true
     - id: 6
+      name: vehicle_type
+      label: Vehicle Type
+      hint: Category of vehicles covered in this reporting period.
+      type: select_one
+      options:
+      - Light-Duty Truck or Van
+      - Heavy-Duty Truck
+      - Passenger Bus or Shuttle
+      - Rail
+      - Mixed Fleet
+      required: true
+    - id: 7
       name: fuel_type
-      label: Fuel Type
-      hint: null
+      label: Primary Fuel Type
+      hint: Dominant fuel or energy source for this group of vehicles.
       type: select_one
       options:
       - Gasoline
       - Diesel
-      - Electric
-      required: true
-    - id: 7
-      name: vehicle_capacity
-      label: Vehicle Capacity
-      hint: null
-      type: select_multiple
-      options:
-      - Small
-      - Medium
-      - Large
+      - Electric or Battery
+      - Hybrid
+      - Natural Gas (CNG/LNG)
+      - Other — Describe in Notes
       required: true
     - id: 8
-      name: start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: total_distance
+      label: Total Distance Traveled
+      hint: Combined distance for all covered vehicles in miles or kilometers. State your unit in Notes.
+      type: number
       options: []
       required: true
     - id: 9
-      name: end_date
-      label: End Date
-      hint: null
-      type: date
+      name: fuel_consumed
+      label: Total Fuel or Energy Consumed
+      hint: Combined fuel in gallons/liters or energy in kWh. State your unit in Notes.
+      type: number
       options: []
       required: true
     - id: 10
-      name: travel_time
-      label: Travel Time
-      hint: null
-      type: time
+      name: average_fuel_efficiency
+      label: Average Fuel Efficiency
+      hint: e.g., 8.2 MPG, 28 L/100km, or 1.8 kWh/mi. Provide the figure and its unit together.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: fuel_level
-      label: Fuel Level
-      hint: null
+      name: on_time_rate
+      label: On-Time Performance
+      hint: Share of trips arriving on schedule, as a percentage from 0 to 100.
       type: number
       options: []
-      required: true
+      required: false
     - id: 12
-      name: vehicle_status
-      label: Vehicle Status
-      hint: null
-      type: select_one
-      options:
-      - Available
-      - Maintenance
-      - Broken
-      required: true
+      name: route_efficiency_notes
+      label: Route Efficiency Notes
+      hint: What helped or hurt efficiency this period — detours, traffic patterns, load factors, or routing changes.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: comments
-      label: Comments
-      hint: null
+      name: maintenance_issues
+      label: Maintenance or Downtime Notes
+      hint: Breakdowns, scheduled maintenance, or vehicles out of service that affected performance.
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 15
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Methodology, units, data sources, or other context a reviewer needs to interpret this report.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: vehicle_id
-      label: Vehicle ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: route_id
-      label: Route ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: vehicle_type
-      label: Vehicle Type
-      hint: null
-      type: select_multiple
-      options:
-      - Truck
-      - Bus
-      - Train
-      required: false
-    - id: 21
-      name: location
-      label: Location
-      hint: null
-      type: select_one
-      options:
-      - City
-      - Town
-      - Suburbs
-      required: false
-    - id: 22
-      name: department_id
-      label: Department ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: employee_id
-      label: Employee ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: vehicle_driver
-      label: Vehicle Driver
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
-      type: select_multiple
-      options:
-      - Toyota
-      - Ford
-      - Chevrolet
       required: false

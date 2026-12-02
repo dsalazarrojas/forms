@@ -1,49 +1,31 @@
-# Nda Form Template - Help Guide
+# NDA Acknowledgement Form - Help Guide
 
 ## Purpose
-This form is for creating and managing NDA (Non-Disclosure Agreement) forms for businesses. 
+This form records a receiving party's acknowledgement that they have read, understood, and agreed to a non-disclosure agreement before confidential information is shared. It is filled out by the person who will receive confidential information and is used by the disclosing party to document the agreement and keep a record of who signed and when. The responses identify the parties, the agreement being acknowledged, the purpose of disclosure, and the signature details.
 
 ## How To Complete This Form
-
-1. The form is structured into multiple sections.
-2. Please select the corresponding section to answer the questions in that section.
-3. Each section is designed to collect specific information about the NDA form you want to create.
-4. Select the options for each question carefully and accurately to ensure you get the best results.
+1. Enter the NDA title and the names of both parties so the record matches the actual agreement document.
+2. Describe the purpose of the disclosure and select the confidentiality duration and information types so the record is specific.
+3. Type your full name in the signature field and select today's date to acknowledge the agreement.
+4. Review your answers before submitting. Submitting this form is an acknowledgement of the NDA only — it does not replace reviewing the full agreement document.
 
 ## Field-by-Field Explanation
+- **NDA Title** (`nda_title`, text, required): Enter the title or reference number of the NDA being acknowledged.
+- **Disclosing Party** (`disclosing_party`, text, required): Enter the name of the company or person sharing the confidential information.
+- **Receiving Party Name** (`receiving_party_name`, text, required): Enter the full legal name of the person signing.
+- **Receiving Party Company** (`receiving_party_company`, text, optional): Enter the organization the receiving party represents, if applicable.
+- **Receiving Party Email** (`receiving_party_email`, email, required): Enter the email where agreement records should be sent.
+- **Agreement Date** (`agreement_date`, date, required): Select the date the NDA was issued.
+- **Purpose of Disclosure** (`purpose_description`, text, required): Briefly describe the business purpose for sharing confidential information.
+- **Confidentiality Duration** (`confidentiality_duration`, select_one, required): Select how long the confidentiality obligations are intended to last.
+- **Information You Will Receive** (`information_received`, select_multiple, optional): Select the types of information the agreement will cover.
+- **Additional Terms** (`additional_terms`, text, optional): Note any specific restrictions, exceptions, or return-of-information terms.
+- **Signature** (`signature`, text, required): Type your full name to acknowledge you have read and agree to the NDA.
+- **Signature Date** (`signature_date`, date, required): Select today's date as your signature date.
+- **Additional Comments** (`additional_comments`, note, optional): Add any questions or comments for the disclosing party.
 
-* **Section 1: Nda Form Template** (`select_one`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 2: Business Forms** (`text`, optional): This field is for entering a brief description of the business forms you want to create.
-* **Section 3: NDA Form Template** (`select_multiple`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 4: Section 3** (`select_one`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 5: Section 4** (`select_multiple`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 6: Section 5** (`text`, optional): This field is for entering a brief description of the business forms you want to create.
-* **Section 7: Section 6** (`select_one`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 8: Section 7** (`select_multiple`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 9: Section 8** (`text`, optional): This field is for entering a brief description of the business forms you want to create.
-* **Section 10: Section 9** (`select_one`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 11: Section 10** (`select_multiple`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 12: Section 11** (`text`, optional): This field is for entering a brief description of the business forms you want to create.
-* **Section 13: Section 12** (`select_one`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 14: Section 13** (`select_multiple`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 15: Section 14** (`text`, optional): This field is for entering a brief description of the business forms you want to create.
-* **Section 16: Section 15** (`select_one`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 17: Section 16** (`select_multiple`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 18: Section 17** (`text`, optional): This field is for entering a brief description of the business forms you want to create.
-* **Section 19: Section 18** (`select_one`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 20: Section 19** (`select_multiple`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 21: Section 20** (`text`, optional): This field is for entering a brief description of the business forms you want to create.
-* **Section 22: Section 21** (`select_one`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 23: Section 22** (`select_multiple`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 24: Section 23** (`text`, optional): This field is for entering a brief description of the business forms you want to create.
-* **Section 25: Section 24** (`select_one`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 25: Section 25** (`select_multiple`, optional): Select "Yes" to confirm that you are creating a new NDA form template.
-* **Section 26: Section 25** (`text`, optional): This field is for entering a brief description of the business forms you want to create. 
-
-Note: Due to the excessive repetition in the original YAML file, I have only included fields up to 25. The explanation for each field is based on the provided YAML and follows the same structure and format as the others. 
-
-**Tips:**
-* Be accurate and careful when filling out this form.
-* Make sure to review each section carefully before proceeding to the next. 
-* Double-check your answers to ensure accuracy and completeness. 
-* If you need help with this form, contact your administrator.
+## Before Publishing
+- This is a template, not legal advice, and it is not a complete NDA. The full agreement containing the actual confidentiality terms, exceptions, and remedies must be drafted and reviewed by a qualified attorney, then linked or attached so the signer can read it before acknowledging.
+- A typed name and date in this form may not be a legally valid signature in every jurisdiction or for every transaction. If you need a binding electronic signature, use a compliant e-signature service and confirm its legal effect in your jurisdiction.
+- Decide whether the confidentiality duration and information-type options match the actual agreement before publishing; mismatched options create ambiguous records.
+- Store the submitted acknowledgements securely and keep them for the duration your organization requires, since they may need to be produced if the NDA is enforced.

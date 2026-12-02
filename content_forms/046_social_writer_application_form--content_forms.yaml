@@ -1,194 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: social_writer_application_form
+    title: Social Media Writer Application Form
     pages:
     - id: 1
-      name: contact
-      label: Contact Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as it should appear on your application.
       type: text
       options: []
       required: true
     - id: 2
-      name: experience
-      label: Writing Experience
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      required: true
-    - id: 3
-      name: portfolio
-      label: Portfolio
-      hint: null
-      type: select_multiple
-      options:
-      - option a
-      - option b
-      - option c
-      - option d
-      required: true
-    - id: 4
-      name: education
-      label: Education
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 5
-      name: skills
-      label: Skills
-      hint: null
-      type: select_multiple
-      options:
-      - option e
-      - option f
-      - option g
-      required: true
-    - id: 6
-      name: social_media
-      label: Social Media
-      hint: null
-      type: select_multiple
-      options:
-      - option h
-      - option i
-      - option j
-      required: true
-    - id: 7
-      name: resume
-      label: Resume
-      hint: null
-      type: note
+      name: email_address
+      label: Email Address
+      hint: The address our editorial team will use to contact you about your application.
+      type: email
       options: []
       required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Include only if you are comfortable being called about interview times.
+      type: text
+      options: []
+      required: false
+    - id: 4
+      name: location_or_time_zone
+      label: Location or Time Zone
+      hint: Where you will be working from, so we can plan collaboration hours (for example, Toronto, EST).
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: writing_experience_level
+      label: Writing Experience Level
+      hint: How long you have been writing professionally or for publication.
+      type: select_one
+      options:
+      - New to paid writing
+      - 1 to 3 years
+      - 3 to 5 years
+      - More than 5 years
+      required: true
+    - id: 6
+      name: content_types
+      label: Content Types You Write
+      hint: Select every format you can deliver confidently.
+      type: select_multiple
+      options:
+      - Social Media Captions
+      - Blog Posts
+      - Long-form Articles
+      - Newsletters
+      - Video Scripts
+      - Product or Promotional Copy
+      required: true
+    - id: 7
+      name: platforms_written_for
+      label: Brands or Publications You Have Written For
+      hint: List the outlets, brands, or clients your work has been published under, one per line. Self-published work counts.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: background_check
-      label: Background Check
-      hint: null
+      name: portfolio_links
+      label: Portfolio Links
+      hint: Paste links to 2 or 3 writing samples that best show your voice, one per line.
       type: text
       options: []
       required: true
     - id: 9
-      name: work_experience
-      label: Work Experience
-      hint: null
-      type: select_multiple
-      options:
-      - option k
-      - option l
-      - option m
-      required: true
+      name: social_media_handles
+      label: Social Media Handles
+      hint: Optional. Your public accounts that show your writing, one per line (for example, @yourhandle on Instagram).
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: referees
-      label: Referees
-      hint: null
+      name: relevant_skills
+      label: Relevant Skills
+      hint: Select any supporting skills you bring beyond writing itself.
       type: select_multiple
       options:
-      - referee a
-      - referee b
-      - referee c
-      - referee d
-      required: true
+      - SEO Writing
+      - Copyediting
+      - Community Management
+      - Basic Graphic Design
+      - Analytics Reporting
+      - Photography
+      required: false
     - id: 11
-      name: references
-      label: References
-      hint: null
-      type: select_multiple
+      name: weekly_availability
+      label: Weekly Availability
+      hint: Roughly how much time you can commit each week.
+      type: select_one
       options:
-      - ref 1
-      - ref 2
-      - ref 3
+      - Under 5 hours per week
+      - 5 to 10 hours per week
+      - 10 to 20 hours per week
+      - More than 20 hours per week
       required: true
     - id: 12
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: select_multiple
-      options:
-      - emergency 1
-      - emergency 2
-      - emergency 3
-      required: true
+      name: start_availability
+      label: Earliest Start Date
+      hint: When you could begin taking assignments if accepted.
+      type: date
+      options: []
+      required: false
     - id: 13
-      name: availability
-      label: Availability
-      hint: null
-      type: select_multiple
-      options:
-      - option n
-      - option o
-      - option p
-      required: true
+      name: references
+      label: References
+      hint: Optional. One or two people who can speak to your work, with their name, role, and contact detail, one per line. We ask before contacting anyone.
+      type: text
+      options: []
+      required: false
     - id: 14
-      name: language
-      label: Language
-      hint: null
+      name: referral_source
+      label: How Did You Hear About Us
+      hint: Helps us know where applicants find this opportunity.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
+      - Friend or Colleague
+      - Social Media
+      - Job Board
+      - Our Website
+      - Other
+      required: false
     - id: 15
-      name: nationality
-      label: Nationality
-      hint: null
+      name: accuracy_confirmation
+      label: Accuracy Confirmation
+      hint: Confirm before submitting.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 16
-      name: gender
-      label: Gender
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: true
-    - id: 17
-      name: age
-      label: Age
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 19
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: password
-      label: Password
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: confirm_password
-      label: Confirm Password
-      hint: null
-      type: text
-      options: []
+      - I confirm the information and samples in this application are accurate and my own work
       required: true

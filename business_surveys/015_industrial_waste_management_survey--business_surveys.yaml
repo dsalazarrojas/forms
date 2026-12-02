@@ -1,87 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_waste_management_survey
+    title: Industrial Waste Management Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: company_info
-      label: Company Information
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Legal name of the organization whose waste practices are being reported.
       type: text
       options: []
       required: true
+    - id: 2
+      name: waste_streams
+      label: Waste Streams Handled
+      hint: Select every category of waste your facility generates and manages.
+      type: select_multiple
+      options:
+      - General Solid Waste
+      - Recyclables
+      - Hazardous Chemicals
+      - Organic Waste
+      - Construction Debris
+      - Electronic Waste
+      required: true
     - id: 3
       name: waste_management_policies
-      label: Waste Management Policies
-      hint: null
+      label: Written Waste Policy Status
+      hint: Does your organization have a formal written waste management policy?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - N/A
+      - Formal Written Policy in Place
+      - Informal Practices Only
+      - No Current Policy
       required: true
     - id: 4
       name: management_challenges
-      label: Management Challenges
-      hint: null
+      label: Biggest Waste Management Challenges
+      hint: Select every challenge that currently applies to your facility.
       type: select_multiple
       options:
-      - Waste management is a top priority
-      - Waste management is a low priority
-      - N/A
-      required: true
+      - High Disposal Costs
+      - Hazardous Material Handling
+      - Recycling Contamination
+      - Regulatory Paperwork Burden
+      - Limited Local Vendors
+      - Staff Awareness and Training
+      required: false
     - id: 5
       name: satisfaction_score
-      label: Satisfaction Score
-      hint: null
+      label: Satisfaction Score (1-10)
+      hint: How satisfied you are with current waste handling, where 1 is very dissatisfied and 10 is very satisfied.
       type: number
       options: []
       required: true
     - id: 6
       name: operations_manager
-      label: Operations Manager
-      hint: null
+      label: Operations Manager Email
+      hint: Email of the operations manager responsible for waste practices at this site.
       type: email
       options: []
       required: true
     - id: 7
       name: facilities_manager
-      label: Facilities Manager
-      hint: null
+      label: Facilities Manager Oversees Waste Disposal?
+      hint: Select No Facilities Manager if the role does not exist at your site.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      - N/A
-      required: true
+      - No Facilities Manager
+      required: false
     - id: 8
       name: ehs_manager
-      label: EHS Manager
-      hint: null
+      label: EHS Manager Oversees Waste Compliance?
+      hint: Select No EHS Manager if environment, health and safety is not a separate role at your site.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      - N/A
-      required: true
+      - No EHS Manager
+      required: false
     - id: 9
       name: other_contacts
-      label: Other Contacts
-      hint: null
+      label: Other Relevant Contacts
+      hint: Names and emails of anyone else involved in waste decisions, such as a sustainability lead.
       type: text
       options: []
       required: false
     - id: 10
       name: comments
       label: Comments
-      hint: null
+      hint: Anything else about your waste program worth recording, including goals for the coming year.
       type: text
       options: []
       required: false

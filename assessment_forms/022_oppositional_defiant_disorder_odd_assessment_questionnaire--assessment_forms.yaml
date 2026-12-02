@@ -1,230 +1,190 @@
 inputSchema:
   type: object
   properties:
-    title: oppositional_defiant_disorder_odd_assessment_questionnaire
+    title: Oppositional Defiant Disorder Assessment Questionnaire
     pages:
     - id: 1
-      name: oppositional_defiant_disorder_odd_assessment_questionnaire_page_1
-      label: oppositional_defiant_disorder_odd_assessment_questionnaire
-      hint: null
+      name: child_name
+      label: Individual's Name
+      hint: Enter the name of the child or individual this questionnaire is about.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: behavior_screenshots_page_1
-      label: oppositional_defiant_disorder_behavior_screenshots
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select the individual's date of birth.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: oppositional_defiant_disorder_odd_assessment_questionnaire_page_2
-      label: oppositional_defiant_disorder_odd_assessment_questionnaire_page_2
-      hint: null
+      name: informant_name
+      label: Completed By
+      hint: Enter the name of the person completing this questionnaire.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: oppositional_defiant_disorder_odd_early_childhood
-      label: oppositional_defiant_disorder_odd_early_childhood
-      hint: null
+      name: informant_relationship
+      label: Relationship to the Individual
+      hint: Choose how the person completing the questionnaire knows the individual.
       type: select_one
       options:
-      - Oppositional defiant disorder (ODD) has been present since
-      - Oppositional defiant disorder (ODD) has not been present
-      - Oppositional defiant disorder (ODD) has been present, but it has been present
-        for a long time
+      - Parent or Guardian
+      - Teacher or School Staff
+      - Clinician
+      - Self
+      - Other
       required: true
     - id: 5
-      name: oppositional_defiant_disorder_odd_later_childhood
-      label: oppositional_defiant_disorder_odd_later_childhood
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: date_completed
+      label: Date Completed
+      hint: Select today's date.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: oppositional_defiant_disorder_odd_adolescence
-      label: oppositional_defiant_disorder_odd_adolescence
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: oppositional_defiant_disorder_odd_adult
-      label: oppositional_defiant_disorder_odd_adult
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: oppositional_defiant_disorder_odd_family_history
-      label: oppositional_defiant_disorder_odd_family_history
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: oppositional_defiant_disorder_odd_family_history_parental_involvement
-      label: oppositional_defiant_disorder_odd_parental_involvement
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: oppositional_defiant_disorder_odd_family_history_parental_mental_health
-      label: oppositional_defiant_disorder_odd_parental_mental_health
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: oppositional_defiant_disorder_odd_family_history_parental_socioeconomic_status
-      label: oppositional_defiant_disorder_odd_parental_socioeconomic_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 12
-      name: oppositional_defiant_disorder_odd_family_history_parental_substance_use
-      label: oppositional_defiant_disorder_odd_parental_substance_use
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: oppositional_defiant_disorder_odd_family_history_family_environment
-      label: oppositional_defiant_disorder_odd_family_environment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: oppositional_defiant_disorder_odd_family_history_other
-      label: oppositional_defiant_disorder_odd_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: oppositional_defiant_disorder_odd_family_history_other_specify
-      label: oppositional_defiant_disorder_odd_other_specify
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: oppositional_defiant_disorder_odd_family_history_siblings
-      label: oppositional_defiant_disorder_odd_family_siblings
-      hint: null
+      name: loses_temper
+      label: Loses Temper
+      hint: How often does the individual lose their temper or have outbursts?
       type: select_one
       options:
-      - Oppositional defiant disorder (ODD) is more common among siblings
-      - Oppositional defiant disorder (ODD) is less common among siblings
-      - Oppositional defiant disorder (ODD) has no effect on siblings
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
       required: true
+    - id: 7
+      name: easily_annoyed
+      label: Easily Annoyed or Touchy
+      hint: How often is the individual easily annoyed or touchy?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 8
+      name: angry_resentful
+      label: Angry and Resentful
+      hint: How often does the individual appear angry or resentful?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 9
+      name: argues_with_authority
+      label: Argues With People in Authority
+      hint: How often does the individual argue with adults or other people in authority?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 10
+      name: defies_rules
+      label: Defies or Refuses Requests
+      hint: How often does the individual actively refuse to follow rules or reasonable requests?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 11
+      name: annoys_deliberately
+      label: Deliberately Annoys Others
+      hint: How often does the individual deliberately annoy other people?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 12
+      name: blames_others
+      label: Blames Others for Mistakes
+      hint: How often does the individual blame other people for their own mistakes or misbehavior?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 13
+      name: spiteful_vindictive
+      label: Spiteful or Vindictive
+      hint: How often does the individual act spiteful, vindictive, or try to get back at others?
+      type: select_one
+      options:
+      - Never
+      - Rarely
+      - Sometimes
+      - Often
+      - Very Often
+      required: true
+    - id: 14
+      name: symptom_duration
+      label: How Long Have These Behaviors Been Present?
+      hint: Choose the option that best matches how long the behaviors above have been going on.
+      type: select_one
+      options:
+      - Less than 6 months
+      - 6 months or longer
+      - Not sure
+      required: true
+    - id: 15
+      name: impact_settings
+      label: Where Do These Behaviors Cause Problems?
+      hint: Select every setting where the behaviors cause difficulty.
+      type: select_multiple
+      options:
+      - At Home
+      - At School
+      - With Peers
+      - In the Community
+      - Other Settings
+      required: true
+    - id: 16
+      name: family_history
+      label: Family History of Related Conditions
+      hint: Is there a family history of ODD, ADHD, or related behavioral conditions?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Sure
+      - Prefer Not to Say
+      required: false
     - id: 17
-      name: oppositional_defiant_disorder_odd_family_history_other_parent
-      label: oppositional_defiant_disorder_odd_other_parent
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: oppositional_defiant_disorder_odd_family_history_parent_with_od
-      label: oppositional_defiant_disorder_odd_parent_with_od
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: oppositional_defiant_disorder_odd_family_history_parent_without_od
-      label: oppositional_defiant_disorder_odd_parent_without_od
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: oppositional_defiant_disorder_odd_family_history_family_culture
-      label: oppositional_defiant_disorder_odd_family_culture
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: oppositional_defiant_disorder_odd_family_history_family_structure
-      label: oppositional_defiant_disorder_odd_family_structure
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: oppositional_defiant_disorder_odd_family_history_family_dynamics
-      label: oppositional_defiant_disorder_odd_family_dynamics
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: oppositional_defiant_disorder_odd_family_history_family_socioeconomic_status
-      label: oppositional_defiant_disorder_odd_family_socioeconomic_status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
-      name: oppositional_defiant_disorder_odd_family_history_family_environment_score
-      label: oppositional_defiant_disorder_odd_family_environment_score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: oppositional_defiant_disorder_odd_family_history_family_environment
-      label: oppositional_defiant_disorder_odd_family_environment
-      hint: null
+      name: family_environment_notes
+      label: Additional Family or Environment Notes
+      hint: Optional. Add anything about family or environment that might be relevant context.
       type: text
       options: []
       required: false
-    - id: 26
-      name: oppositional_defiant_disorder_odd_consequences
-      label: oppositional_defiant_disorder_odd_consequences
-      hint: null
-      type: select_multiple
+    - id: 18
+      name: response_confirm
+      label: Confirmation
+      hint: Confirm that the answers above are accurate and complete to the best of your knowledge.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 'Yes, This Is Accurate'
+      - 'No, I Need to Review First'
+      required: true

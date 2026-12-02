@@ -12,61 +12,116 @@
 inputSchema:
   type: object
   properties:
-    title: health_ai_transparency_research_consent_form
+    title: Health AI Transparency Research Consent Form
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: participant_name
+      label: Full Name
+      hint: Your legal name, as the person giving consent to take part in the study.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_info
-      label: Participant Information
-      hint: null
-      type: text
+      name: participant_email
+      label: Email Address
+      hint: Used for study communications and to send you a copy of your signed consent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: ai_study_info
-      label: AI Study Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: study_role
+      label: Which Best Describes You?
+      hint: Pick the role that fits how you will take part in the study.
+      type: select_one
+      options:
+      - Patient or patient advocate
+      - Clinician, nurse, or other health professional
+      - Researcher or student
+      - Caregiver or family member
+      - Member of the public
+      - Other
+      required: true
     - id: 4
-      name: consent_info
-      label: Consent Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: understanding_confirmed
+      label: Study Information Review
+      hint: Confirm that you have read the study information sheet before deciding.
+      type: select_one
+      options:
+      - Yes - I have read the study information sheet and had my questions answered
+      - Not yet - I still have questions
+      - No - I have not received the study information sheet
+      required: true
     - id: 5
-      name: data_capture
-      label: Data Capture
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: data_permissions
+      label: Data You Agree to Share
+      hint: Tick every kind of material you permit the research team to use. If you are unsure about one, ask the team before ticking it.
+      type: select_multiple
+      options:
+      - My survey and questionnaire responses
+      - Interview audio or video recordings
+      - Written transcripts of my interviews
+      - Experiences I choose to share about my own health care
+      - Basic demographic details (age range, general location)
+      - None beyond my responses on this form
+      required: true
     - id: 6
-      name: ai_study_participants
-      label: AI Study Participants
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: recording_consent
+      label: Session Recording Consent
+      hint: If the study includes interviews or focus groups, say whether you agree to being recorded.
+      type: select_one
+      options:
+      - Yes - audio and video recording is fine
+      - Audio only, please
+      - No - do not record my sessions
+      required: true
     - id: 7
-      name: participant_privacy
-      label: Participant Privacy
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attribution_preference
+      label: How May We Identify You in Study Materials?
+      hint: Choose how your contributions may appear in reports, papers, or presentations.
+      type: select_one
+      options:
+      - Use my full name
+      - Use my first name only
+      - Use a pseudonym I choose
+      - Keep me anonymous (for example, Participant 4)
+      required: true
     - id: 8
-      name: form_submission
-      label: Form Submission
-      hint: null
+      name: withdrawal_acknowledgement
+      label: Withdrawal Acknowledgement
+      hint: Your right to leave the study at any time, without giving a reason.
+      type: select_one
+      options:
+      - I understand I may withdraw at any time without penalty
+      - I would like more information before deciding
+      required: true
+    - id: 9
+      name: questions_for_researchers
+      label: Questions for the Research Team
+      hint: Optional - anything you want answered before or after you sign.
       type: text
       options: []
       required: false
+    - id: 10
+      name: consent_decision
+      label: Consent Decision
+      hint: Your decision about taking part. Nothing is final until you submit this form.
+      type: select_one
+      options:
+      - I consent to take part in this study
+      - I do not consent at this time
+      - Undecided - please contact me
+      required: true
+    - id: 11
+      name: signature
+      label: Typed Signature
+      hint: Typing your full legal name below acts as your electronic signature on this consent.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: consent_date
+      label: Date of Consent
+      hint: The date you signed. It will be stored with your consent record.
+      type: date
+      options: []
+      required: true

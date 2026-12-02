@@ -1,6 +1,6 @@
 # Cleaning Sanitizing Disinfecting Log - Help Guide
 ## Purpose
-The "Cleaning Sanitizing Disinfecting Log" form is designed to document cleaning, sanitizing, and disinfecting activities in facilities. It helps track the process details, such as facility information, log date and times, cleaning staff, and areas sanitized.
+The Cleaning Sanitizing Disinfecting Log documents the cleaning, sanitizing, and disinfecting work performed at a facility so there is a written record of when, where, and how it was done. Janitorial staff and supervisors use it to track which areas and surfaces were treated, which products and concentrations were used, and how the work was verified. It collects facility and staff details, the date and time of the work, the disinfectants and PPE used, the areas and specific surfaces sanitized, and any quality-check results or issues encountered.
 
 ## How To Complete This Form
 
@@ -56,3 +56,9 @@ The "Cleaning Sanitizing Disinfecting Log" form is designed to document cleaning
 * **Verification Results**: Enter the results of the quality control process.
 * **Issues or Concerns During Sanitizing**: Enter any encountered problems.
 * **Additional Comments or Notes**: Enter any other relevant information.
+
+## Before publishing
+- Confirm the disinfectant and sanitizer options match the products your crew actually uses, and that the concentration and contact-time fields reflect the label instructions for those products — the log records what was done, it does not verify that a product meets any regulatory efficacy standard.
+- Decide who is accountable for reviewing these logs (supervisor or quality lead) and how long they must be kept; if your organization is subject to an industry health or sanitation standard, check with compliance that this record type satisfies your record-keeping requirements before relying on it.
+- The verification-method question covers options like ATP testing and surface swabs; only present those if your team actually performs them, otherwise keep the list to the methods you use.
+- The areas list is generic (bathrooms, offices, hallways); if your facility has distinct spaces worth tracking separately, add them so the log is genuinely useful rather than a one-size-fits-all template.

@@ -12,54 +12,109 @@
 inputSchema:
   type: object
   properties:
-    title: oral_surgery_consent_form
+    title: Oral Surgery Consent Form
     pages:
     - id: 1
       name: general_information
-      label: General Information
-      hint: null
+      label: About This Form
+      hint: This form records your health screening and your consent for the planned oral surgery. Completing it supplements — it does not replace — the in-person discussion with your oral surgeon.
       type: note
       options: []
       required: false
     - id: 2
-      name: patient_information
-      label: Patient Information
-      hint: null
+      name: patient_full_name
+      label: Patient Full Name
+      hint: The patient's legal name as it appears on insurance and identification documents.
       type: text
       options: []
       required: true
     - id: 3
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to confirm the patient's identity and record.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: allergies
-      label: Allergies
-      hint: null
+      name: procedure_name
+      label: Planned Procedure
+      hint: The oral surgery being consented to, as stated by your care team (e.g., 'extraction of impacted lower third molar').
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: medications
-      label: Medications
-      hint: null
+      name: surgeon_name
+      label: Surgeon or Provider Name
+      hint: The clinician who will perform or supervise the procedure, if known.
       type: text
       options: []
       required: false
     - id: 6
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: text
+      name: procedure_date
+      label: Scheduled Procedure Date
+      hint: The date the surgery is currently booked for.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: medications_list
-      label: Medications List
-      hint: null
+      name: medical_history
+      label: Relevant Medical History
+      hint: Conditions that can affect surgery or sedation — heart conditions, diabetes, bleeding disorders, pregnancy, prior reactions to anesthesia, or 'none'.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: allergies
+      label: Allergies
+      hint: Allergies to medications, latex, or other materials, or 'none'.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: medications
+      label: Current Medications and Supplements
+      hint: Everything currently taken, including blood thinners, pain relievers, and herbal supplements, or 'none'.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: consent_risks
+      label: Risk Discussion Acknowledgment
+      hint: Confirm you have received and understood information about the risks, benefits, and alternatives to the procedure, including having no treatment.
+      type: select_one
+      options:
+      - The risks, benefits, and alternatives have been explained to me and I understand them
+      - They have not been fully explained yet
+      required: true
+    - id: 11
+      name: questions_answered
+      label: Questions Answered
+      hint: Whether your questions about the procedure have been answered to your satisfaction.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No — I still have unanswered questions'
+      required: true
+    - id: 12
+      name: consent_confirmation
+      label: Consent Decision
+      hint: Your decision about the planned procedure.
+      type: select_one
+      options:
+      - I consent to the planned procedure
+      - I do not consent
+      required: true
+    - id: 13
+      name: signatory_name
+      label: Signature of Patient or Legal Guardian
+      hint: Type the full name of the patient, or of the legal guardian consenting on their behalf.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signature_date
+      label: Date Signed
+      hint: The date this consent is given.
+      type: date
+      options: []
+      required: true

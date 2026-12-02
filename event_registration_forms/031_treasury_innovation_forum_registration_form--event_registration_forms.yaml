@@ -1,133 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: treasury_innovation_forum_registration_form
+    title: Treasury Innovation Forum Registration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your legal first name as it should appear on your badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your legal last name as it should appear on your badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: organization
-      label: organization
-      hint: null
+      label: Organization
+      hint: Enter the organization you represent, such as your company, bank, or agency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: position
-      label: position
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your current title, such as Treasurer, CFO, or Finance Manager.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
+      name: work_email
+      label: Work Email
+      hint: Use a work email address. Confirmations and session materials are sent here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Optional. A number where the organizing team can reach you during the forum.
       type: text
       options: []
       required: false
     - id: 7
       name: registration_type
-      label: registration_type
-      hint: null
+      label: Registration Type
+      hint: Choose how you will take part in the forum.
       type: select_one
       options:
       - Attendee
       - Speaker
       - Exhibitor
-      required: false
+      - Sponsor
+      required: true
     - id: 8
-      name: payment_type
-      label: payment_type
-      hint: null
+      name: sessions_of_interest
+      label: Sessions of Interest
+      hint: Optional. Select up to three sessions you plan to attend so the team can size the rooms.
       type: select_multiple
       options:
-      - Online Payment
-      - Offline Payment
-      - No Payment
+      - Treasury Technology Trends
+      - Cash Management Best Practices
+      - Risk and Compliance Update
+      - Fraud Prevention Roundtable
       required: false
     - id: 9
-      name: event_date
-      label: event_date
-      hint: null
-      type: date
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Optional. Note any food allergies or dietary restrictions.
+      type: text
       options: []
       required: false
     - id: 10
-      name: event_time
-      label: event_time
-      hint: null
-      type: time
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Optional. Describe any accommodations you need to participate fully.
+      type: text
       options: []
       required: false
     - id: 11
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: event_category
-      label: event_category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: event_type
-      label: event_type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: payment_method
-      label: payment_method
-      hint: null
+      name: how_did_you_hear
+      label: How Did You Hear About This Forum
+      hint: Optional. Helps the team evaluate which outreach channels work.
       type: select_one
       options:
-      - Visa
-      - Mastercard
-      - Amex
+      - Email Invitation
+      - Colleague
+      - Social Media
+      - Professional Association
+      - Other
       required: false
-    - id: 15
-      name: payment_amount
-      label: payment_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: payment_method_note
-      label: payment_method_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: first_name
-      label: first_name
-      hint: null
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Ask a question or add a note for the organizing team.
       type: text
       options: []
       required: false

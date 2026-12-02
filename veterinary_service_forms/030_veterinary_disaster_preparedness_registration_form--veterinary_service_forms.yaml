@@ -1,295 +1,205 @@
 inputSchema:
   type: object
   properties:
-    title: veterinary-disaster-preparedness-registration-form
+    title: Veterinary Disaster Preparedness Registration Form
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
+      name: owner_first_name
+      label: Owner First Name
+      hint: Enter your first name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: animal_details
-      label: animal-details
-      hint: null
+      name: owner_last_name
+      label: Owner Last Name
+      hint: Enter your last name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: owner_info
-      label: owner-info
-      hint: null
+      name: owner_phone
+      label: Owner Phone Number
+      hint: A number where emergency responders can reach you during a disaster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_info
-      label: contact-info
-      hint: null
-      type: text
+      name: owner_email
+      label: Owner Email Address
+      hint: Used for registration confirmation and emergency updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
+      name: owner_address
+      label: Owner Home Address
+      hint: The address where the animal normally lives.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: veterinary_info
-      label: Veterinary Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: animal_type
+      label: Animal Type
+      hint: Select the type of animal you are registering.
+      type: select_one
+      options:
+      - Cat
+      - Dog
+      - Horse
+      - Bird
+      - Small Mammal
+      - Reptile or Amphibian
+      - Other
+      required: true
     - id: 7
-      name: animal_status
-      label: animal-status
-      hint: null
+      name: animal_name
+      label: Animal Name
+      hint: Enter your animal's name so responders can identify them.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: additional_info
-      label: Additional Info
-      hint: null
+      name: animal_breed
+      label: Breed or Description
+      hint: Enter the breed, or describe the animal if the breed is unknown.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: owner_info_2
-      label: Owner Info 2
-      hint: null
-      type: text
+      name: animal_age
+      label: Animal Age (Years)
+      hint: Enter the animal's approximate age in years.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: signature
-      label: Signature
-      hint: null
-      type: text
+      name: animal_weight
+      label: Animal Weight (Lbs)
+      hint: Approximate weight in pounds. Estimate if you are unsure.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 11
-      name: date
-      label: Date
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: animal_sex
+      label: Animal Sex
+      hint: Select the animal's sex.
+      type: select_one
+      options:
+      - Male
+      - Female
+      - Spayed or Neutered
+      - Unknown
+      required: true
     - id: 12
-      name: veterinary_info_2
-      label: Veterinary Info 2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: animal_microchip
+      label: Does the Animal Have a Microchip?
+      hint: A microchip helps reunite you with your pet after a disaster.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 13
-      name: veterinary_licence_2
-      label: Veterinary Licence 2
-      hint: null
+      name: microchip_number
+      label: Microchip Number
+      hint: Optional. Enter the microchip number if you have one.
       type: text
       options: []
       required: false
     - id: 14
-      name: veterinary_info_3
-      label: Veterinary Info 3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: vaccination_status
+      label: Is the Animal Up to Date on Vaccinations?
+      hint: Check with your veterinarian if you are unsure.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 15
-      name: veterinary_certifications
-      label: Veterinary Certifications
-      hint: null
+      name: current_medications
+      label: Current Medications or Medical Conditions
+      hint: List any medications or conditions responders should know about. Write "none" if none.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: veterinary_licence
-      label: Veterinary Licence
-      hint: null
+      name: special_needs
+      label: Special Care Needs
+      hint: Optional. Note anything like dietary restrictions, anxiety, or mobility issues.
       type: text
       options: []
       required: false
     - id: 17
-      name: animal_type
-      label: Animal Type
-      hint: Select one option
-      type: select_one
-      options:
-      - cat
-      - dog
-      - horse
-      - other
+      name: veterinary_name
+      label: Veterinarian or Clinic Name
+      hint: The clinic that normally provides care for your animal.
+      type: text
+      options: []
       required: true
     - id: 18
-      name: animal_breed
-      label: animal-breed
-      hint: null
-      type: select_multiple
-      options:
-      - cat
-      - dog
-      - horse
-      - other
+      name: veterinary_phone
+      label: Veterinarian Phone Number
+      hint: A phone number for the clinic listed above.
+      type: text
+      options: []
       required: true
     - id: 19
-      name: animal_weight
-      label: animal-weight
-      hint: null
-      type: number
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone other than you who can act for the animal if you are unreachable.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 20
-      name: animal_age
-      label: animal-age
-      hint: null
-      type: number
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A working phone number for the emergency contact.
+      type: text
       options: []
       required: true
     - id: 21
-      name: animal_height
-      label: animal-height
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: animal_sex
-      label: animal-sex
-      hint: null
+      name: emergency_contact_relation
+      label: Emergency Contact Relationship
+      hint: How the emergency contact is related to you or the animal.
       type: select_one
       options:
-      - male
-      - female
+      - Family Member
+      - Friend or Neighbor
+      - Co-worker
+      - Veterinarian
+      - Other
+      required: true
+    - id: 22
+      name: evacuation_plan
+      label: Do You Have an Evacuation Plan for Your Animal?
+      hint: A plan helps responders know what to expect.
+      type: select_one
+      options:
+      - 'Yes, a written plan'
+      - 'Yes, a general idea'
+      - 'No'
       required: true
     - id: 23
-      name: owner_name
-      label: owner-name
-      hint: null
+      name: boarding_ability
+      label: If Evacuated, Where Could the Animal Stay?
+      hint: Optional. Examples include a relative's home, kennel, or shelter.
       type: text
       options: []
       required: false
     - id: 24
-      name: owner_phone
-      label: owner-phone
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Anything else emergency responders should know.
       type: text
       options: []
-      required: true
+      required: false
     - id: 25
-      name: owner_email
-      label: owner-email
-      hint: null
-      type: email
+      name: registration_date
+      label: Registration Date
+      hint: The date this registration was completed.
+      type: date
       options: []
       required: true
-    - id: 26
-      name: veterinary_name
-      label: veterinary-name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: veterinary_address
-      label: veterinary-address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: veterinary_phone
-      label: veterinary-phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: veterinary_fax
-      label: veterinary-fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: veterinary_licence
-      label: veterinary-licence
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: veterinary_certifications
-      label: veterinary-certifications
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: veterinary_specialty
-      label: veterinary-specialty
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: veterinary_owner_name
-      label: veterinary-owner-name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: veterinary_owner_title
-      label: veterinary-owner-title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: veterinary_owner_phone
-      label: veterinary-owner-phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: veterinary_owner_email
-      label: veterinary-owner-email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 37
-      name: veterinary_owner_specialty
-      label: veterinary-owner-specialty
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 38
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 39
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 40
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
-      type: text
-      options: []
-      required: false

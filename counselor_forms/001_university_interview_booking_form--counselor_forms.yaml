@@ -15,49 +15,37 @@ inputSchema:
     title: University Interview Booking Form
     pages:
     - id: 1
-      name: university_interview_booking_form
-      label: Book Your Interview
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: student_name
-      label: Student Name
-      hint: null
+      label: Student Full Name
+      hint: Enter your full name as you would like it to appear on your interview booking.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: student_email
       label: Student Email
-      hint: null
+      hint: Use the email address where you want to receive your interview confirmation and reminders.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Optional. A number where the counselor can reach you on the day of the interview.
+      type: text
       options: []
       required: false
     - id: 4
-      name: preferred_interview_time
-      label: Preferred Interview Time
-      hint: Select a time
-      type: select_multiple
-      options:
-      - 10:00 am
-      - 11:00 am
-      - 12:00 pm
-      - 2:00 pm
-      - 3:00 pm
-      required: false
-    - id: 5
-      name: interview_date
-      label: Interview Date
-      hint: null
+      name: preferred_interview_date
+      label: Preferred Interview Date
+      hint: Choose the date you would like your interview to take place.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: selected_time
-      label: Selected Interview Time
-      hint: null
+      required: true
+    - id: 5
+      name: preferred_interview_time
+      label: Preferred Interview Time
+      hint: Choose the time slot that works best for you.
       type: select_one
       options:
       - 10:00 am
@@ -65,94 +53,27 @@ inputSchema:
       - 12:00 pm
       - 2:00 pm
       - 3:00 pm
-      required: false
-    - id: 7
-      name: selected_date
-      label: Selected Interview Date
-      hint: Select a date
-      type: select_multiple
-      options:
-      - 01/01/2024
-      - 02/01/2024
-      - 03/01/2024
-      required: false
-    - id: 8
+      required: true
+    - id: 6
       name: counselor_name
       label: Counselor Name
-      hint: null
+      hint: Optional. If you already know the counselor who will conduct your interview, enter their name.
       type: text
       options: []
       required: false
-    - id: 9
-      name: selected_time
-      label: Selected Time
-      hint: null
-      type: select_one
-      options:
-      - 10:00 am
-      - 11:00 am
-      - 12:00 pm
-      - 2:00 pm
-      - 3:00 pm
-      required: false
-    - id: 10
-      name: selected_date
-      label: Selected Date
-      hint: Select a date
-      type: select_multiple
-      options:
-      - 01/01/2024
-      - 02/01/2024
-      - 03/01/2024
-      required: false
-    - id: 11
-      name: submit_and_book
-      label: Submit and Book
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: notes
-      label: Notes
-      hint: Enter additional information here
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
+    - id: 7
       name: additional_notes
       label: Additional Notes
-      hint: null
-      type: note
+      hint: Optional. Share anything that will help us prepare, such as questions about programs or the application process.
+      type: text
       options: []
       required: false
-    - id: 17
-      name: confirm_interview
-      label: Confirm Interview
-      hint: null
+    - id: 8
+      name: confirm_booking
+      label: Confirm Booking
+      hint: Confirm that the date and time above work for you before submitting.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Yes, book my interview
+      - No, let me review my choices
+      required: true

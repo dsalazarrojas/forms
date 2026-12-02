@@ -13,7 +13,7 @@ inputSchema:
     - id: 2
       name: verification_date
       label: Date of Verification
-      hint: null
+      hint: The date the chimney inspection was performed.
       type: date
       options: []
       required: true
@@ -27,14 +27,14 @@ inputSchema:
     - id: 4
       name: verifier_company
       label: Company Name
-      hint: null
+      hint: Name of the company or organization employing the inspector.
       type: text
       options: []
       required: true
     - id: 5
       name: verifier_license
       label: License or Certification Number
-      hint: null
+      hint: Your professional chimney inspection license or certification number.
       type: text
       options: []
       required: true
@@ -48,7 +48,7 @@ inputSchema:
     - id: 7
       name: homeowner_name
       label: Homeowner Name
-      hint: null
+      hint: Full name of the property owner.
       type: text
       options: []
       required: true
@@ -62,14 +62,14 @@ inputSchema:
     - id: 9
       name: homeowner_phone
       label: Homeowner Phone
-      hint: null
+      hint: Best phone number to reach the homeowner.
       type: text
       options: []
       required: true
     - id: 10
       name: homeowner_email
       label: Homeowner Email
-      hint: null
+      hint: Email address for sending the verification report.
       type: email
       options: []
       required: false
@@ -83,7 +83,7 @@ inputSchema:
     - id: 12
       name: chimney_type
       label: Chimney Type
-      hint: null
+      hint: Select the type of chimney construction.
       type: select_one
       options:
       - Masonry
@@ -95,14 +95,14 @@ inputSchema:
     - id: 13
       name: number_of_flues
       label: Number of Flues
-      hint: null
+      hint: How many flues the chimney system has.
       type: number
       options: []
       required: true
     - id: 14
       name: fuel_type
       label: Primary Fuel Type
-      hint: null
+      hint: Select the main fuel the chimney is used for.
       type: select_one
       options:
       - Wood
@@ -139,7 +139,7 @@ inputSchema:
     - id: 18
       name: cap_verified
       label: Chimney Cap Present and Secure
-      hint: null
+      hint: Confirm whether the chimney cap is in place and properly attached.
       type: select_one
       options:
       - Yes, verified
@@ -149,7 +149,7 @@ inputSchema:
     - id: 19
       name: flashing_verified
       label: Flashing Intact and Sealed
-      hint: null
+      hint: Confirm whether the flashing around the chimney is intact and sealed.
       type: select_one
       options:
       - Yes, verified
@@ -189,7 +189,7 @@ inputSchema:
     - id: 23
       name: draft_verified
       label: Proper Draft Confirmed
-      hint: null
+      hint: Confirm the chimney drafts properly when tested.
       type: select_one
       options:
       - Yes, verified
@@ -199,7 +199,7 @@ inputSchema:
     - id: 24
       name: carbon_monoxide_check
       label: Carbon Monoxide Test Passed
-      hint: null
+      hint: Record the result of any carbon monoxide test performed.
       type: select_one
       options:
       - Yes, passed
@@ -216,7 +216,7 @@ inputSchema:
     - id: 26
       name: system_status
       label: Chimney System Status
-      hint: null
+      hint: Select the overall status of the chimney system.
       type: select_one
       options:
       - Safe and efficient
@@ -227,7 +227,7 @@ inputSchema:
     - id: 27
       name: safe_for_use
       label: Is the chimney safe for immediate use
-      hint: null
+      hint: Your determination on whether the chimney can be used right away.
       type: select_one
       options:
       - Yes, safe for use
@@ -268,7 +268,7 @@ inputSchema:
     - id: 31
       name: next_inspection_date
       label: Recommended Next Inspection
-      hint: null
+      hint: Suggested date for the next chimney inspection.
       type: date
       options: []
       required: false

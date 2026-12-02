@@ -1,69 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: hope_community_church_vacation_bible_school_registration_form_2019
+    title: Hope Community Church Vacation Bible School Registration Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
-      type: text
+      name: form_intro
+      label: About This Registration
+      hint: Use this form to register your child for Vacation Bible School at Hope Community Church. Complete one form per child. Fields marked optional may be skipped.
+      type: note
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: child_first_name
+      label: Child First Name
+      hint: The child who will attend Vacation Bible School
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: phone
-      label: Phone Number
-      hint: null
+      name: child_last_name
+      label: Child Last Name
+      hint: The child who will attend Vacation Bible School
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: grade_level
       label: Grade Level
-      hint: Select a grade level
+      hint: The grade your child will enter this fall, or their current grade if they have not started school yet
       type: select_one
       options:
-      - High
-      - Low
-      required: false
-    - id: 6
-      name: grade_level_options
-      label: Grade Level Options
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: grade_level_options
-      label: 5th - 7th Grade
-      hint: null
-      type: select_multiple
-      options:
+      - Pre-K
+      - Kindergarten
+      - 1st Grade
+      - 2nd Grade
+      - 3rd Grade
+      - 4th Grade
       - 5th Grade
       - 6th Grade
       - 7th Grade
-      required: false
+      required: true
+    - id: 5
+      name: date_of_birth
+      label: Date of Birth
+      hint: Confirms your child's age and helps with group placement
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: The adult responsible for the child during the program
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: email
+      label: Email
+      hint: The best email to receive program updates and important information
+      type: email
+      options: []
+      required: true
     - id: 8
-      name: grade_level_options
-      label: K-4th Grade
-      hint: null
-      type: select_multiple
+      name: phone
+      label: Phone Number
+      hint: The best phone number to reach you during VBS week
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: A second adult the church can reach during VBS hours
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: allergies
+      label: Allergies or Medical Needs
+      hint: Anything VBS staff should know about your child. Write none if there is nothing.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: pickup_authorization
+      label: Authorized Pickup People
+      hint: Optional. Names of other adults allowed to pick up your child
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: t_shirt_size
+      label: T-Shirt Size
+      hint: Optional. Select a size if you would like to order a VBS t-shirt
+      type: select_one
       options:
-      - K-1st Grade
-      - 2nd Grade
-      - 3rd Grade
+      - Youth Small
+      - Youth Medium
+      - Youth Large
+      - Adult Small
+      - Adult Medium
+      - Adult Large
+      required: false
+    - id: 14
+      name: photo_permission
+      label: Photo Permission
+      hint: May the church include your child in VBS photos and videos shared on our website and social media?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
+      name: comments
+      label: Comments
+      hint: Optional. Anything else the VBS team should know
+      type: text
+      options: []
       required: false

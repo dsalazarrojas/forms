@@ -15,61 +15,114 @@ inputSchema:
     title: Event Inventory Request Form
     pages:
     - id: 1
-      name: event_inventory_request_form
-      label: Event Information
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name, so the inventory team knows who to contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: event_start_date
-      label: Event Start Date
-      hint: null
-      type: date
+      name: requester_department
+      label: Department or Team
+      hint: The team or department the items are being requested for.
+      type: text
       options: []
       required: false
     - id: 3
-      name: event_start_time
-      label: Event Start Time
-      hint: null
-      type: time
+      name: requester_email
+      label: Work Email
+      hint: Used for confirmation and follow-up questions about your request.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: event_end_date
-      label: Event End Date
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: The name of the event the inventory is needed for.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: event_start_date
+      label: Event Start Date
+      hint: The date the event begins.
       type: date
       options: []
-      required: false
-    - id: 5
-      name: event_end_time
-      label: Event End Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: event_status
-      label: Event Status
-      hint: null
-      type: select_one
-      options:
-      - Event Planning
-      - Event In Progress
-      - Event Complete
-      required: false
+      name: event_end_date
+      label: Event End Date
+      hint: The date the event ends.
+      type: date
+      options: []
+      required: true
     - id: 7
       name: event_location
       label: Event Location
-      hint: null
+      hint: The venue or address where the items should be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: requested_items
+      label: Items Requested
+      hint: List each inventory item you need and the quantity, for example '20 chairs, 3 tables, 2 projectors'.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: item_category
+      label: Item Category
+      hint: Select the categories your request covers, so the inventory team can check availability.
+      type: select_multiple
+      options:
+      - Furniture
+      - Tables and Chairs
+      - Audio and Visual Equipment
+      - Power and Cabling
+      - Decorations
+      - Kitchen Equipment
+      - Other
+      required: true
+    - id: 10
+      name: estimated_quantity
+      label: Estimated Total Quantity
+      hint: The approximate total number of items, if you know it.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: delivery_date
+      label: Preferred Delivery Date
+      hint: When you need the items delivered to the event location.
+      type: date
+      options: []
+      required: true
+    - id: 12
+      name: delivery_time
+      label: Preferred Delivery Time
+      hint: When you need the items delivered, if it matters for setup.
+      type: time
+      options: []
+      required: false
+    - id: 13
+      name: return_date
+      label: Expected Return Date
+      hint: When the items will be returned or picked up after the event.
+      type: date
+      options: []
+      required: false
+    - id: 14
+      name: special_handling
+      label: Special Handling Notes
+      hint: Fragile, heavy, or high-value items, access restrictions, or loading dock needs.
       type: text
       options: []
       required: false
-    - id: 8
-      name: event_notes
-      label: Event Notes
-      hint: null
+    - id: 15
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the inventory team should know about your request.
       type: text
       options: []
       required: false

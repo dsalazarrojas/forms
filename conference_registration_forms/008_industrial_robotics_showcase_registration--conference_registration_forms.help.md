@@ -1,25 +1,45 @@
-# industrial_robotics_showcase_registration - Help Guide
+# Industrial Robotics Showcase Registration — Help Guide
+
 ## Purpose
-This form collects information from exhibitors for the Industrial Robotics Showcase, including contact and registration details, participation type, and interests.
+
+This form registers participants for the Industrial Robotics Showcase, a trade event covering industrial automation, mobile robots, machine vision, and related technologies. Attendees, exhibitors, speakers, sponsors, and press all use it; your answers determine your badge type, the demos and talks we point you toward, and any special arrangements. Registration is confirmed by email after submission.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the exhibitor's information in the **Exhibitor Info** field. This is a general text field for any information the exhibitor would like to provide.
-2. Fill in the **Contact Info** field with the exhibitor's contact details. This is a text field for any additional contact information.
-3. In the **Registration Info** field, enter any relevant registration information for the exhibitor.
-4. Select the exhibitor's **Participation Type** from the list provided. This will help us understand their interests and preferences.
-5. Choose the exhibitor's **Interests** by selecting multiple options from the list. This will help us tailor our event to their needs and preferences.
-6. Enter the exhibitor's **Email** address. This is an essential piece of information for communication and registration purposes.
-7. Enter the exhibitor's **Phone** number. This is an optional field for additional contact information.
-8. If applicable, enter the exhibitor's **Company** name.
+1. Enter your name (as it should appear on your badge), job title, and organization.
+2. Provide your email for confirmation and updates, plus an optional phone for event-day notices.
+3. Select how you are participating and whether you are attending the whole showcase or one day.
+4. Pick your areas of interest so we can recommend relevant exhibits and sessions.
+5. Add exhibitor requirements, dietary or accessibility needs, and any questions.
+6. Submit — your confirmation arrives by email.
 
 ## Field-by-Field Explanation
-* **Exhibitor Info** (Text): A general text field for any information the exhibitor would like to provide.
-* **Contact Info** (Text): A text field for any additional contact information.
-* **Registration Info** (Text): A text field for any relevant registration information.
-* **Participation Type** (Select Multiple): Select the exhibitor's participation type from the list provided.
-* **Interests** (Select Multiple): Choose the exhibitor's interests by selecting multiple options from the list.
-* **Email** (Email): Enter the exhibitor's email address.
-* **Phone** (Text): Enter the exhibitor's phone number. (Optional)
-* **Company** (Text): If applicable, enter the exhibitor's company name.
+
+* **Full Name**: Printed on your badge exactly as entered.
+* **Job Title / Company Or Organization**: Shown on your badge for networking.
+* **Email Address**: Confirmation, updates, and entry QR code go here.
+* **Phone Number**: Optional; urgent event-day notices only.
+* **Participation Type**: Attendee, exhibitor, speaker, sponsor representative, or press.
+* **Attendance Plan / Which Day**: Full showcase or a single day, and which date.
+* **Areas Of Interest**: From robot arms and AMRs to vision, safety, integration, and workforce training.
+* **First Time Attending**: Newcomers can be matched with an orientation session.
+* **Exhibitor Or Sponsor Requirements**: Space, power, or network needs for exhibitors and sponsors.
+* **Dietary Requirements**: For catering counts.
+* **Accessibility Needs**: Arrangements we can make at the venue.
+* **How Did You Hear About The Showcase**: Optional outreach feedback.
+* **Email Updates Consent**: Whether future-event emails are welcome.
+* **Questions Or Special Requests**: Anything else the organizers should know.
+
+## Tips
+
+- Register early: exhibitor space and some capped sessions fill before the general deadline.
+- If you are an exhibitor, be specific in the requirements field (power load, floor space, network needs) so booth allocation does not stall.
+- Request accessibility accommodations as far ahead as possible — some arrangements need lead time with the venue.
+
+## Before publishing
+
+- Replace the free-text "Which Day" field with real dates once the schedule is fixed, and state the registration deadline and any fees on the page. This form collects no payment; if attendance is paid, connect a payment provider rather than asking for card details here.
+- Add a photo/video consent notice explaining that attendees may appear in event photography and recordings, consistent with your privacy notice.
+- State how attendee contact data may be shared with exhibitors and sponsors (or commit that it will not be), and honor the marketing-consent answer strictly.
+- Confirm venue accessibility details before promising accommodations, and give a cutoff date for requests.
+- Exhibitor logistics (booth contracts, insurance certificates, load-in schedules) usually need more than this form provides — link to the exhibitor kit where appropriate.

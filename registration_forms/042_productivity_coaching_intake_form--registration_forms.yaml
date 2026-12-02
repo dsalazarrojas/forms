@@ -1,71 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: productivity_coaching_intake_form
+    title: Productivity Coaching Intake Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so your coach can address you correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: work_hours
-      label: work_hours
-      hint: null
-      type: number
+      name: email
+      label: Email Address
+      hint: We will use this email to send session confirmations and follow-ups.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: goals
-      label: Goals
-      hint: What are your goals for our coaching sessions?
+      name: phone
+      label: Phone Number
+      hint: Optional. Enter a phone number in case your coach needs to reach you directly.
       type: text
       options: []
       required: false
     - id: 4
-      name: available_days
-      label: available_days
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Select how you would prefer your coach to contact you for session reminders and updates.
+      type: select_multiple
+      options:
+      - Email
+      - Phone
+      - Video call
+      required: true
     - id: 5
-      name: work_days
-      label: work_days
-      hint: null
-      type: time
+      name: goals
+      label: Coaching Goals
+      hint: Describe what you want to achieve in coaching, such as managing distractions, improving focus, or clearing a backlog.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
+      name: work_hours_per_day
+      label: Average Work Hours Per Day
+      hint: Enter your typical number of working hours per day so sessions can fit your workload.
+      type: number
+      options: []
+      required: true
+    - id: 7
       name: work_schedule
-      label: work_schedule
-      hint: null
+      label: Preferred Session Time
+      hint: Select the part of day that works best for your coaching sessions.
       type: select_one
       options:
       - Morning
       - Afternoon
       - Evening
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: available_times
-      label: available_times
-      hint: null
+      name: available_days
+      label: Available Days
+      hint: Select every day of the week you are available for coaching sessions.
       type: select_multiple
       options:
       - Monday
@@ -75,56 +71,23 @@ inputSchema:
       - Friday
       - Saturday
       - Sunday
-      required: false
-    - id: 10
-      name: preferred_contact_method
-      label: preferred_contact_method
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 9
+      name: timezone
+      label: Time Zone
+      hint: Select the time zone where you will be attending sessions so scheduling is accurate.
+      type: select_one
       options:
-      - Email
-      - Phone
-      - Video call
-      required: false
-    - id: 11
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: email
-      label: coach_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: client_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: email
-      label: coach_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: email
-      label: client_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: email
-      label: preferred_language
-      hint: null
+      - Eastern (EST)
+      - Central (CST)
+      - Mountain (MST)
+      - Pacific (PST)
+      - Other
+      required: true
+    - id: 10
+      name: preferred_language
+      label: Preferred Language
+      hint: Optional. Select the language you prefer for coaching sessions.
       type: select_one
       options:
       - English
@@ -132,72 +95,10 @@ inputSchema:
       - French
       - German
       required: false
-    - id: 17
-      name: email
-      label: client_timezone
-      hint: null
-      type: select_one
-      options:
-      - EST
-      - CST
-      - MST
-      required: false
-    - id: 18
-      name: client_timezone_offset
-      label: client_timezone_offset
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: email
-      label: preferred_timezone
-      hint: null
-      type: select_one
-      options:
-      - EST
-      - CST
-      - MST
-      required: false
-    - id: 20
-      name: preferred_timezone_offset
-      label: preferred_timezone_offset
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: note
-      label: note
-      hint: null
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Share anything else your coach should know, such as current challenges or previous coaching experience.
       type: note
       options: []
       required: false

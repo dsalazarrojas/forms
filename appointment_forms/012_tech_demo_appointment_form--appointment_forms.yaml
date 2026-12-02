@@ -1,64 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: tech_demo_appointment_form
+    title: Tech Demo Appointment Form
     pages:
     - id: 1
-      name: demo_details
-      label: Demo Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name for the appointment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Email where demo confirmation will be sent.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Phone number for appointment reminders or changes.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone_number
-      label: phone
-      hint: null
+      name: company
+      label: Company or Organization
+      hint: Organization you represent, if applicable.
       type: text
       options: []
       required: false
     - id: 5
-      name: demo_date
-      label: demo_date
-      hint: null
+      name: demo_interest
+      label: Product or Demo Interest
+      hint: Briefly describe which product or feature you want to see.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: preferred_date
+      label: Preferred Date
+      hint: Date you would like to schedule the demo.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: demo_time
-      label: demo_time
-      hint: null
+      required: true
+    - id: 7
+      name: preferred_time
+      label: Preferred Time
+      hint: Time you would like the demo to start.
       type: time
       options: []
-      required: false
-    - id: 7
-      name: demo_time_slot
-      label: time_slot
-      hint: null
+      required: true
+    - id: 8
+      name: time_slot
+      label: Time Slot Preference
+      hint: Select the time of day that works best for you.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Morning
+      - Afternoon
+      - Evening
+      - Flexible
       required: false
-    - id: 8
+    - id: 9
       name: demo_location
-      label: demo_location
-      hint: null
+      label: Demo Location
+      hint: Where the demo will take place, such as On-site, Video Call, or Phone.
+      type: select_one
+      options:
+      - Video Call
+      - On-site
+      - Phone
+      required: true
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Any specific goals, questions, or accessibility needs for the demo.
       type: text
       options: []
       required: false

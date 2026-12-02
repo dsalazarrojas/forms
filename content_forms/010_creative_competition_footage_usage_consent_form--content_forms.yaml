@@ -1,209 +1,205 @@
 inputSchema:
   type: object
   properties:
-    title: creative_competition_footage_usage_consent_form
+    title: Creative Competition Footage Usage Consent Form
     pages:
     - id: 1
       name: user_input
-      label: User Input
-      hint: null
+      label: Additional Notes
+      hint: Optional details about your submission the organizer should know, such as credits, cast, or how the footage was created.
       type: text
       options: []
       required: false
     - id: 2
       name: submission_title
       label: Submission Title
-      hint: null
+      hint: The title of the creative work you are submitting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: submission_file
       label: Submission File
-      hint: null
+      hint: Attach the file for your submission (video, image, or document).
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: usage_purpose
       label: Usage Purpose
-      hint: null
+      hint: Select where you allow your footage to be shown or used.
       type: select_multiple
       options:
-      - contests
-      - festivals
-      - campaigns
-      required: false
+      - Contests
+      - Festivals
+      - Campaigns
+      required: true
     - id: 5
       name: email
       label: Email
-      hint: null
+      hint: We will use this address to confirm your submission and send you the usage agreement.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
       label: Phone Number
-      hint: null
+      hint: Optional contact number in case the organizer needs to reach you about your submission.
       type: text
       options: []
       required: false
     - id: 7
       name: usage_rights
       label: Usage Rights
-      hint: null
+      hint: Choose the scope of rights you are granting to the organizer.
       type: select_one
       options:
-      - all
-      - exclusive
-      - non exclusive
-      required: false
+      - All rights granted
+      - Exclusive rights to the organizer
+      - Non-exclusive rights to the organizer
+      required: true
     - id: 8
       name: usage_duration
       label: Usage Duration
-      hint: null
+      hint: Choose how long the organizer may use your footage.
       type: select_multiple
       options:
-      - forever
-      - until terminated
-      - until cancellation
+      - In perpetuity (forever)
+      - Until you terminate the agreement
+      - Until either party cancels
       required: false
     - id: 9
       name: cancellation
       label: Cancellation
-      hint: null
+      hint: You may withdraw your consent in writing at any time by contacting the organizer. Withdrawal stops new uses of your footage but does not require removal of materials that have already been published or are in production.
       type: note
       options: []
       required: false
     - id: 10
       name: submission_agreement
       label: Submission Agreement
-      hint: null
+      hint: By submitting, you confirm that the footage is your own work or that you have the rights to it, and that it does not infringe the rights of any third party.
       type: note
       options: []
       required: false
     - id: 11
       name: creative_commons_license
       label: Creative Commons License
-      hint: null
+      hint: If your work will be released under a Creative Commons license, choose the one that applies. Leave this blank if no Creative Commons license applies.
       type: select_one
       options:
-      - any
-      - some
-      - none
+      - Attribution (CC BY)
+      - Attribution-ShareAlike (CC BY-SA)
+      - Attribution-NoDerivs (CC BY-ND)
+      - Attribution-NonCommercial (CC BY-NC)
+      - No Creative Commons license
       required: false
     - id: 12
       name: usage_agreement
       label: Usage Agreement
-      hint: null
+      hint: The usage agreement defines how, where, and for how long the organizer may use your footage. Review the agreement text provided by the organizer before accepting.
       type: note
       options: []
       required: false
     - id: 13
       name: organizer_info
-      label: Organizer Information
-      hint: null
+      label: Organizer Contact Notes
+      hint: Any additional contact details or instructions for reaching the organizer.
       type: text
       options: []
       required: false
     - id: 14
       name: organizer_name
       label: Organizer Name
-      hint: null
+      hint: Name of the organization or individual running the competition.
       type: text
       options: []
       required: false
     - id: 15
       name: organizer_email
       label: Organizer Email
-      hint: null
+      hint: Email address to contact the organizer about your consent.
       type: email
       options: []
       required: false
     - id: 16
       name: organizer_phone
       label: Organizer Phone
-      hint: null
+      hint: Phone number to contact the organizer.
       type: text
       options: []
       required: false
     - id: 17
       name: organizer_website
       label: Organizer Website
-      hint: null
+      hint: Website where the competition and its rules are published.
       type: text
       options: []
       required: false
     - id: 18
       name: submission_date
       label: Submission Date
-      hint: null
+      hint: The date this form is submitted.
       type: date
       options: []
       required: false
     - id: 19
       name: submission_time
       label: Submission Time
-      hint: null
+      hint: The time this form is submitted.
       type: time
       options: []
       required: false
     - id: 20
       name: submission_time_zone
       label: Submission Time Zone
-      hint: null
+      hint: The time zone your submission time refers to.
       type: select_one
       options:
       - EST
-      - MST
       - CST
+      - MST
       - PST
+      - Other
       required: false
     - id: 21
       name: submission_location
       label: Submission Location
-      hint: null
+      hint: City and country where the footage was created or submitted.
       type: text
       options: []
       required: false
     - id: 22
-      name: submission_file
-      label: Submission File
-      hint: null
+      name: creative_commons_license_notes
+      label: Creative Commons License Notes
+      hint: If you selected a specific Creative Commons license, describe it here, including any attribution requirements.
       type: text
       options: []
       required: false
     - id: 23
-      name: creative_commons_license_notes
-      label: Creative Commons License Notes
-      hint: null
+      name: usage_agreement_notes
+      label: Usage Agreement Notes
+      hint: Add any conditions or exceptions you want included in the usage agreement.
       type: text
       options: []
       required: false
     - id: 24
-      name: usage_agreement_notes
-      label: Usage Agreement Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: usage_agreement_acceptance
       label: Usage Agreement Acceptance
-      hint: null
+      hint: Do you accept the usage agreement as described for your submission?
       type: select_one
       options:
-      - accepted
-      - declined
-      required: false
-    - id: 26
+      - Accepted
+      - Declined
+      required: true
+    - id: 25
       name: user_confirmation
       label: User Confirmation
-      hint: null
+      hint: Confirm each statement before submitting your consent.
       type: select_multiple
       options:
-      - confirmation 1
-      - confirmation 2
-      - confirmation 3
-      - confirmation 4
-      required: false
+      - I confirm my submission is my own original work.
+      - I confirm I have the right to grant the usage rights selected above.
+      - I understand my footage may be used for the purposes and duration I selected.
+      - I understand I can withdraw consent by contacting the organizer.
+      required: true

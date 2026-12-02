@@ -1,109 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: my_favorite_things_questionnaire
+    title: My Favorite Things Questionnaire
     pages:
     - id: 1
-      name: favorite_color_page
-      label: favorite_color
-      hint: null
+      name: student_name
+      label: Your Name
+      hint: Enter your first and last name so your teacher knows who answered the questionnaire.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: favorite_food_page
-      label: favorite_food
-      hint: null
+      name: favorite_color
+      label: Favorite Color
+      hint: Tell us your favorite color. You can name more than one if you like.
       type: text
       options: []
       required: false
     - id: 3
-      name: favorite_food_page
-      label: favorite_food_part_2
-      hint: null
+      name: favorite_food
+      label: Favorite Food
+      hint: Share your favorite meal, snack, or treat.
       type: text
       options: []
       required: false
     - id: 4
-      name: favorite_animal_page
-      label: favorite_animal
-      hint: null
+      name: favorite_animal
+      label: Favorite Animal
+      hint: Choose the animal you like the most.
       type: select_one
       options:
-      - cat
-      - dog
-      - bird
+      - Cat
+      - Dog
+      - Bird
+      - Fish
+      - Other
       required: false
     - id: 5
-      name: favorite_color_page
-      label: favorite_color
-      hint: null
-      type: text
-      options: []
+      name: favorite_hobbies
+      label: Favorite Hobbies
+      hint: Select all the hobbies you enjoy.
+      type: select_multiple
+      options:
+      - Reading
+      - Drawing
+      - Playing music
+      - Sports
+      - Video games
       required: false
     - id: 6
-      name: favorite_food_page
-      label: favorite_food_part_3
-      hint: null
+      name: favorite_subject
+      label: Favorite School Subject
+      hint: Tell us which class you enjoy most, such as math, science, or art.
       type: text
       options: []
       required: false
     - id: 7
-      name: favorite_hobby_page
-      label: favorite_hobby
-      hint: null
-      type: select_multiple
-      options:
-      - reading
-      - drawing
-      - playing music
+      name: favorite_book
+      label: Favorite Book
+      hint: Share the title of a book you love to read.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: favorite_food_page
-      label: favorite_food_part_4
-      hint: null
+      name: favorite_movie_or_show
+      label: Favorite Movie or Show
+      hint: Tell us the movie or TV show you like best.
       type: text
       options: []
       required: false
     - id: 9
-      name: favorite_food_page
-      label: favorite_food_part_5
-      hint: null
+      name: favorite_place
+      label: Favorite Place
+      hint: Describe a place you love, like a park, beach, or your favorite room at home.
       type: text
       options: []
       required: false
     - id: 10
-      name: favorite_food_page
-      label: favorite_food_part_6
-      hint: null
+      name: favorite_activity
+      label: Favorite Activity
+      hint: Share an activity you love to do in your free time.
       type: text
       options: []
       required: false
     - id: 11
-      name: favorite_food_page
-      label: favorite_food_part_7
-      hint: null
+      name: favorite_snack
+      label: Favorite Snack
+      hint: Tell us your go-to snack when you are hungry.
       type: text
       options: []
       required: false
     - id: 12
-      name: favorite_food_page
-      label: favorite_food_part_8
-      hint: null
+      name: favorite_holiday
+      label: Favorite Holiday
+      hint: Name the holiday you look forward to the most.
       type: text
       options: []
       required: false
     - id: 13
-      name: favorite_food_page
-      label: favorite_food_part_9
-      hint: null
+      name: fun_fact
+      label: Something Fun About You
+      hint: Share one fun or interesting fact about yourself.
       type: text
       options: []
       required: false
     - id: 14
-      name: favorite_food_page
-      label: favorite_food_part_10
-      hint: null
+      name: extra_comments
+      label: Anything Else You Want to Share
+      hint: Add anything else you would like your teacher and classmates to know.
       type: text
       options: []
       required: false

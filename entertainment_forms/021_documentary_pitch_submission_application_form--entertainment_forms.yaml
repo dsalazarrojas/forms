@@ -12,180 +12,109 @@
 inputSchema:
   type: object
   properties:
-    title: documentary_pitch_submission_application_form
+    title: Documentary Pitch Submission Application
     pages:
     - id: 1
-      name: documentary_pitch_submission_application_form_1
-      label: documentary_pitch_submission_form
-      hint: null
+      name: project_title
+      label: Project Title
+      hint: The working title of your documentary. It does not need to be final.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: documentary_pitch_submission_application_form_2
-      label: filmmaker_details
-      hint: null
+      name: filmmaker_name
+      label: Filmmaker Name
+      hint: Your full name as the lead filmmaker or producer submitting this pitch.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: documentary_pitch_submission_application_form_3
-      label: supporting_materials
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: We reply to every submission at this address, so double-check it.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: documentary_pitch_submission_application_form_4
-      label: contact_information
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Only used if we want to schedule a pitch call.
       type: text
       options: []
       required: false
     - id: 5
-      name: documentary_pitch_submission_application_form_5
-      label: contact_information_2
-      hint: null
+      name: production_company
+      label: Production Company or Affiliation
+      hint: The company, collective, or university attached to the project, if any. Leave blank if independent.
       type: text
       options: []
       required: false
     - id: 6
-      name: documentary_pitch_submission_application_form_6
-      label: agreement_form
-      hint: null
+      name: documentary_pitch
+      label: Documentary Pitch
+      hint: In 150 words or less, give a logline and short synopsis — the subject, why now, and what audiences will take away.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: documentary_pitch_submission_application_form_7
-      label: supporting_materials_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: genre
+      label: Genre
+      hint: Pick the closest fit for your documentary's subject matter.
+      type: select_one
+      options:
+      - Social Issues
+      - True Crime
+      - Nature & Science
+      - History
+      - Sports
+      - Music & Arts
+      - Biography
+      - Technology
+      - Travel & Culture
+      - Other
+      required: true
     - id: 8
-      name: documentary_pitch_submission_application_form_8
-      label: supporting_materials_3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: target_runtime
+      label: Target Runtime
+      hint: The finished length you are aiming for.
+      type: select_one
+      options:
+      - Under 20 minutes (short)
+      - 20 to 40 minutes
+      - 40 to 70 minutes
+      - Over 70 minutes (feature length)
+      required: true
     - id: 9
-      name: documentary_pitch_submission_application_form_9
-      label: supporting_materials_4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: project_status
+      label: Project Status
+      hint: Where the project stands today.
+      type: select_one
+      options:
+      - Concept or idea stage
+      - In development
+      - In production
+      - Picture locked, seeking distribution
+      required: true
     - id: 10
-      name: documentary_pitch_submission_application_form_10
-      label: supporting_materials_5
-      hint: null
+      name: pitch_deck_link
+      label: Pitch Deck or Trailer Link
+      hint: A public web link to your deck, sizzle reel, or trailer. This form cannot accept file uploads.
       type: text
       options: []
       required: false
     - id: 11
-      name: documentary_pitch_submission_application_form_11
-      label: supporting_materials_6
-      hint: null
+      name: additional_materials_link
+      label: Additional Materials Link
+      hint: Optional public link to a script sample, treatment, or budget summary hosted online.
       type: text
       options: []
       required: false
     - id: 12
-      name: documentary_pitch_submission_application_form_12
-      label: supporting_materials_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: documentary_pitch_submission_application_form_13
-      label: supporting_materials_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: documentary_pitch_submission_application_form_14
-      label: supporting_materials_9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: documentary_pitch_submission_application_form_15
-      label: agreement_form_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: supporting_materials_10
-      label: supporting_materials_11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: supporting_materials_12
-      label: supporting_materials_12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: supporting_materials_13
-      label: supporting_materials_13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: supporting_materials_14
-      label: supporting_materials_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: supporting_materials_15
-      label: supporting_materials_15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: supporting_materials_16
-      label: supporting_materials_16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: supporting_materials_17
-      label: supporting_materials_17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: supporting_materials_18
-      label: supporting_materials_18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: supporting_materials_19
-      label: supporting_materials_19
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: supporting_materials_20
-      label: supporting_materials_20
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agreement_form
+      label: Submission Terms Agreement
+      hint: Confirm you have read the platform's submission terms before sending your pitch.
+      type: select_one
+      options:
+      - I have read and accept the submission terms
+      - I do not accept
+      required: true

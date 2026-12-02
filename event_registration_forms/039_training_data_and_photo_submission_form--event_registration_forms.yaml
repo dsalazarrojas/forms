@@ -1,186 +1,148 @@
 inputSchema:
   type: object
   properties:
-    title: training_data_and_photo_submission_form
+    title: Training Session Photo and Video Submission Form
     pages:
     - id: 1
-      name: training_data
-      label: Training Data
-      hint: null
+      name: program_name
+      label: Training Program Name
+      hint: The program this session belongs to, exactly as it appears on your program schedule.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: photo_url
-      label: Photo URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: photo_description
-      label: Photo Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: training_program
-      label: Training Program
-      hint: null
-      type: select_one
-      options:
-      - Training Program 1
-      - Training Program 2
-      - Training Program 3
-      required: false
-    - id: 5
-      name: training_date
-      label: Training Date
-      hint: null
+      name: session_date
+      label: Session Date
+      hint: The date the training session took place.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: training_time
-      label: Training Time
-      hint: null
+      required: true
+    - id: 3
+      name: session_time
+      label: Session Start Time
+      hint: The time the session began, in your local time zone.
       type: time
       options: []
       required: false
+    - id: 4
+      name: duration_minutes
+      label: Session Duration (minutes)
+      hint: Total length of the session in minutes, excluding breaks longer than 15 minutes.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: delivery_format
+      label: Delivery Format
+      hint: How this session was delivered to participants.
+      type: select_one
+      options:
+      - In-person classroom
+      - Live online
+      - Self-paced online
+      - Blended
+      required: true
+    - id: 6
+      name: venue
+      label: Venue or Platform
+      hint: Building and room name for in-person sessions, or the platform used (Zoom, Teams, etc.) for online sessions.
+      type: text
+      options: []
+      required: false
     - id: 7
-      name: training_duration
-      label: Training Duration
-      hint: null
+      name: trainer_name
+      label: Trainer or Facilitator Name
+      hint: The person who led the session.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: submitter_email
+      label: Submitter Email
+      hint: Your email address, in case the documentation team has questions about this submission.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: attendee_count
+      label: Number of Attendees
+      hint: How many participants attended the session.
       type: number
       options: []
       required: false
-    - id: 8
-      name: training_status
-      label: Training Status
-      hint: null
+    - id: 10
+      name: session_status
+      label: Session Status
+      hint: Whether the session ran as planned.
       type: select_one
       options:
-      - Complete
-      - In Progress
-      - Pending
-      required: false
-    - id: 9
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      - Completed as scheduled
+      - Completed with changes (explain in notes)
+      - Canceled
+      required: true
     - id: 11
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
+      name: audience_level
+      label: Participant Experience Level
+      hint: The general skill level of the group attending this session.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Mixed levels
       required: false
     - id: 12
-      name: participant_notes
-      label: Participant Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: media_type
+      label: Media Being Submitted
+      hint: What kind of documentation you are attaching to this submission.
+      type: select_one
+      options:
+      - Photos only
+      - Video only
+      - Both photos and video
+      required: true
     - id: 13
-      name: training_location
-      label: Training Location
-      hint: null
+      name: photo_url
+      label: Photo Link(s)
+      hint: Paste one shared link to the photo folder or album. Make sure sharing is enabled so organizers can open it.
       type: text
       options: []
       required: false
     - id: 14
-      name: training_venue
-      label: Training Venue
-      hint: null
+      name: photo_description
+      label: Photo Description
+      hint: Briefly describe what the photos show, such as the activity, room, or equipment visible.
       type: text
       options: []
       required: false
     - id: 15
-      name: training_type
-      label: Training Type
-      hint: null
+      name: video_url
+      label: Video Link(s)
+      hint: Paste one shared link to the video file or playlist. Make sure sharing is enabled so organizers can open it.
       type: text
       options: []
       required: false
     - id: 16
-      name: training_level
-      label: Training Level
-      hint: null
-      type: number
+      name: video_description
+      label: Video Description
+      hint: Briefly describe what the video captures and its approximate length.
+      type: text
       options: []
       required: false
     - id: 17
-      name: training_status_date
-      label: Training Status Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: media_release_confirmed
+      label: Media Release Status
+      hint: Confirm whether everyone identifiable in your photos or video has signed a photo/media release.
+      type: select_one
+      options:
+      - Yes - signed releases are on file
+      - Some attendees - details in notes
+      - No - withhold media from any public use
+      required: true
     - id: 18
-      name: training_status_time
-      label: Training Status Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: photo_tags
-      label: Photo Tags
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: training_program_notes
-      label: Training Program Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: participant_photo_notes
-      label: Participant Photo Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: participant_photo_tags
-      label: Participant Photo Tags
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: participant_photo_description
-      label: Participant Photo Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: participant_video_url
-      label: Participant Video URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: participant_video_description
-      label: Participant Video Description
-      hint: null
+      name: submission_notes
+      label: Submission Notes
+      hint: Anything the documentation team should know, including which attendees lack a signed release.
       type: text
       options: []
       required: false

@@ -1,65 +1,69 @@
 inputSchema:
   type: object
   properties:
-    title: yoga_session_attendance_form
+    title: Yoga Session Attendance Sign-In Form
     pages:
     - id: 1
       name: user_input
-      label: user_input
-      hint: null
+      label: Full Name
+      hint: Your name as it appears on your membership or class pass.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: date
-      label: select_date
-      hint: null
+      label: Session Date
+      hint: Today's date, filled in automatically by the date picker.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: time
-      label: select_time
-      hint: null
+      label: Class Start Time
+      hint: Start time of the class you're attending, for example 9:00 AM.
       type: time
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: select_email
-      hint: null
+      label: Email Address
+      hint: Optional. Only used for schedule updates you've asked to receive.
       type: email
       options: []
       required: false
     - id: 5
       name: phone
-      label: select_phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Used only if a class time changes at short notice.
       type: text
       options: []
       required: false
     - id: 6
       name: note
-      label: select_note
-      hint: null
-      type: note
+      label: Anything the Instructor Should Know?
+      hint: Optional. New to yoga, working around an injury, or prefer modifications.
+      type: text
       options: []
       required: false
     - id: 7
       name: select_one_class
-      label: select_one_class
-      hint: null
+      label: Which Class Are You Attending?
+      hint: Pick the class on today's schedule you signed in for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Morning Flow
+      - Lunchtime Express
+      - Evening Restore
+      - Beginner Basics
+      required: true
     - id: 8
       name: select_multiple_classes
-      label: select_multiple_classes
-      hint: null
+      label: What Did You Use Today?
+      hint: Select everything that applies, so front desk usage stays accurate.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Mat Rental
+      - Towel Rental
+      - Locker Room
+      - Blocks and Straps
       required: false

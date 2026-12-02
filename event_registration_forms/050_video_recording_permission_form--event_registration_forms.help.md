@@ -1,59 +1,33 @@
 # Video Recording Permission Form - Help Guide
-## Purpose
 
-This form is designed to gather information from individuals involved in video recordings for events. It ensures that they grant permission for their video footage to be captured, used, and disseminated by the event organizers or sponsors.
+## Purpose
+This form records an individual's permission to be recorded — on video, in photos, or on audio — at an event such as a conference or ceremony. It captures the event details, which recording types are covered, how the footage may be used, and the individual's decision plus their signature and date. The completed form lets organizers keep an auditable record of who consented and who did not.
 
 ## How To Complete This Form
-
-*   First, make sure to review the event details and event ID to ensure you are providing accurate information for the correct event.
-*   Fill out the form with the individual's information, including name, address, phone number, and email address.
-*   Select the correct options for the individual's consent, event date, event time, recording duration, video type, and event signature.
-*   Fill in the individual's signature and date for confirmation of consent.
-*   Provide any additional notes or comments about the individual or event.
+1. Enter the event name or ID and the event date so the consent is tied to the right occasion.
+2. Provide your full name, plus a phone or email in case the organizers need to clarify your consent.
+3. Select the recording types you are permitting and how the footage may be used.
+4. Choose your consent decision. If you select "I Do Not Consent", you will not be included in recordings.
+5. Type your full name as your signature, add today's date, and submit.
 
 ## Field-by-Field Explanation
 
-*   **Event Id**: This is the unique identifier for the event. Please enter the correct event ID to reference the correct event.
-    *   Enter the event ID as provided by the event organizers.
-*   **Individual Name**: This is the name of the individual involved in the event.
-    *   Enter the name of the individual, e.g., John Doe.
-*   **Individual Address**: This is the address of the individual involved in the event.
-    *   Enter the individual's street address, city, state, and zip code.
-*   **Individual Phone**: This is the phone number of the individual involved in the event.
-    *   Enter the individual's phone number.
-*   **Individual Email**: This is the email address of the individual involved in the event.
-    *   Enter the individual's email address.
-*   **Individual Consent**: This is the individual's consent for their video footage to be captured, used, and disseminated.
-    *   Select 'Yes' to indicate consent.
-*   **Event Date**: This is the date of the event.
-    *   Enter the date of the event in the format mm/dd/yyyy.
-*   **Event Time**: This is the time of the event.
-    *   Enter the time of the event in the format hh:mm.
-*   **Recording Duration**: This is the duration of the video recording.
-    *   Enter the duration of the video recording in minutes.
-*   **Individual Agreement**: This is the individual's agreement to the terms and conditions of the video recording.
-    *   Select 'Yes' to indicate agreement.
-*   **Video Type**: This is the type of video recording.
-    *   Select the type of video recording, e.g., interview or presentation.
-*   **Event Signature**: This is the event signature.
-    *   Select 'Yes' to indicate event signature.
-*   **Individual Signature**: This is the individual's signature.
-    *   Select 'Yes' to indicate signature.
-*   **Individual Date**: This is the date of the individual's signature.
-    *   Enter the date of the individual's signature in the format mm/dd/yyyy.
-*   **Individual Time**: This is the time of the individual's signature.
-    *   Enter the time of the individual's signature in the format hh:mm.
-*   **Reporting Date**: This is the date for reporting.
-    *   Enter the date for reporting in the format mm/dd/yyyy.
-*   **Reporting Time**: This is the time for reporting.
-    *   Enter the time for reporting in the format hh:mm.
-*   **Reporting Note**: This is an optional field for any additional comments or notes about the event.
-    *   Enter any additional comments or notes about the event.
+* **Event Name or ID** (`event_id`, `text`, required): The name or ID of the event being recorded.
+* **Event Date** (`event_date`, `date`, required): The date the event takes place.
+* **Your Full Name** (`individual_name`, `text`, required): The name of the person granting permission.
+* **Phone Number** (`individual_phone`, `text`, optional): A number for follow-up about the consent.
+* **Email Address** (`individual_email`, `email`, optional): An email address for correspondence about the recording.
+* **Recording Types** (`recording_types`, `select_multiple`, required): Video, Photography, or Audio — which forms of recording you permit.
+* **How Footage May Be Used** (`footage_use`, `select_multiple`, required): The uses you agree to, such as promotional materials, social media, or news coverage.
+* **Consent Decision** (`individual_consent`, `select_one`, required): Your choice to consent or not. This is the core of the form.
+* **Signature** (`individual_signature`, `text`, required): Your typed full name, which acts as your electronic signature.
+* **Signature Date** (`individual_date`, `date`, required): The date you signed the form.
+* **Additional Notes** (`additional_notes`, `text`, optional): Any conditions or comments about the recording.
 
-## Tips
-
-*   Please review the event details and event ID before filling out this form.
-*   Ensure that you provide accurate and up-to-date information.
-*   Select the correct options for the individual's consent, event date, event time, recording duration, video type, and event signature.
-*   Fill out this form carefully and accurately to avoid any issues.
-*   If you have any questions or concerns, please reach out to the event organizers for clarification.
+## Before Publishing
+- This form records a person's permission; it is not legal advice and does not by itself guarantee compliance with the privacy, publicity, or consent rules in your jurisdiction. Have the form and your recording practices reviewed by a lawyer if you will rely on them.
+- State how long the footage will be kept and how it will be retired, and publish that alongside the form so the consent is informed.
+- If minors will be recorded, collect consent from a parent or guardian — the person filling out the form must have legal authority to grant it.
+- Make declining easy and valid: a "do not consent" answer is a legitimate submission, and the person should still be able to attend the event.
+- Tell participants where footage will appear (website, social media, press) so they can make an informed choice.
+- Store completed forms with the event date and keep them as long as the footage is used, so each recording can be matched to a consent record.

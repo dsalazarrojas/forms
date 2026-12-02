@@ -12,26 +12,71 @@
 inputSchema:
   type: object
   properties:
-    title: internet_governance_knowledge_quiz
+    title: Internet Governance Knowledge Quiz
     pages:
     - id: 1
-      name: dns_question
-      label: What is DNS
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: dns_meaning
+      label: What does DNS stand for?
+      hint: DNS is the system that lets you use names instead of numbers to reach websites.
+      type: select_one
+      options:
+      - Domain Name System
+      - Digital Network Service
+      - Domain Number Server
+      - Data Name Source
+      required: true
     - id: 2
-      name: net_neutrality_question
-      label: What is Net Neutrality
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: dns_function
+      label: What is the main function of the DNS?
+      hint: Think about what happens when you type a website address into a browser.
+      type: select_one
+      options:
+      - Translating domain names into IP addresses
+      - Delivering email messages
+      - Encrypting web traffic
+      - Ranking search results
+      required: true
     - id: 3
-      name: governance_principles_question
-      label: "What are key\u0E1B\u0E23\u0E30\u0E01inciples of Governance"
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: net_neutrality
+      label: What is net neutrality?
+      hint: Net neutrality is a principle about how internet service providers handle traffic.
+      type: select_one
+      options:
+      - The principle that internet service providers should treat all online data equally
+      - A tax applied to internet subscriptions
+      - A law requiring websites to register with a government
+      - A type of fiber-optic cable
+      required: true
+    - id: 4
+      name: dns_oversight
+      label: Which organization coordinates the global domain name system?
+      hint: This organization oversees domain names and IP address allocation worldwide.
+      type: select_one
+      options:
+      - ICANN
+      - W3C
+      - IEEE
+      - ITU
+      required: true
+    - id: 5
+      name: governance_principle
+      label: Which of the following is a core principle of internet governance?
+      hint: Internet governance is widely built on including many different types of participants.
+      type: select_one
+      options:
+      - Multi-stakeholder participation
+      - Control by a single government
+      - Oversight by private companies only
+      - Closed, invitation-only participation
+      required: true
+    - id: 6
+      name: web_standards
+      label: Which organization publishes open standards for the World Wide Web, such as HTML?
+      hint: This group develops the technical standards that make websites work.
+      type: select_one
+      options:
+      - W3C
+      - ICANN
+      - IANA
+      - RIPE NCC
+      required: true

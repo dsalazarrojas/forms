@@ -1,31 +1,31 @@
-# customized_skincare_routine - Help Guide
+# Customized Skincare Routine Builder - Help Guide
+
 ## Purpose
-The "Customized Skincare Routine" form is designed to help users create a personalized skincare routine based on their skin type and concerns. This form will guide users through a series of questions to gather information and provide tailored product recommendations.
+
+This quiz builds a morning-and-evening skincare routine matched to your skin. Answer questions about your skin type, concerns, goals, and what you already use, and we'll email you a step-by-step routine with product-category suggestions. It's designed for anyone who wants a straightforward regimen without wading through conflicting advice online. Takes about three minutes, and your first name plus email are all that's required.
 
 ## How To Complete This Form
-1. Fill out the "User Name" field with your name as it should be displayed in your routine.
-2. Enter your email address in the "Email" field to receive updates on your routine.
-3. Enter your phone number in the "Phone" field if you prefer to receive calls or messages about your routine.
-4. Select your birthdate in the "Birthdate" field for accurate recommendations.
-5. Choose your skin type from the "Skin Type" field (Normal, Dry, Combination, Sensitive).
-6. Select your skin concerns from the "Skin Concerns" field (Acne, Hyper-pigmentation, Fine lines & wrinkles, Dullness, Pores).
-7. Choose your routine goals from the "Routine Goals" field (Moisturizing, Brightening, Hydrating, Protecting).
-8. Select the products you currently use from the "Products Used" field (Cleansers, Exfoliants, Serums, Moisturizers, Masks).
-9. Choose the products you are looking for recommendations from the "Product Recommendations" field (Cleanser, Exfoliant, Serum, Moisturizer, Mask, Sunscreen).
-10. Add any additional notes or comments about your skin or preferences in the "Notes" field.
-11. Select the tool assigned to your routine from the "Assigned Tool" field (ChatJim, ChatJane, ChatBob).
-12. Finally, choose where you would like the output to be saved to in the "Output File" field (019 Customized Skincare Routine—Content Forms.yaml, or Other).
+
+Be honest rather than aspirational — the routine works better when it reflects what your skin is actually doing today. Check every concern and goal that applies; multiple selections give us more to work with. If you're not sure of your skin type, pick "Not sure" and describe how your skin feels a few hours after washing your face in the notes field.
 
 ## Field-by-Field Explanation
-* **User Name**: Enter your name as it should be displayed in your customized routine.
-* **Email**: Enter your email address to receive updates on your routine.
-* **Phone**: Enter your phone number to receive calls or messages about your routine.
-* **Birthdate**: Select your birthdate for accurate recommendations.
-* **Skin Type**: Choose your skin type from the options (Normal, Dry, Combination, Sensitive).
-* **Skin Concerns**: Select your skin concerns from the options (Acne, Hyper-pigmentation, Fine lines & wrinkles, Dullness, Pores).
-* **Routine Goals**: Choose your routine goals from the options (Moisturizing, Brightening, Hydrating, Protecting).
-* **Products Used**: Select the products you currently use from the options (Cleansers, Exfoliants, Serums, Moisturizers, Masks).
-* **Product Recommendations**: Choose the products you are looking for recommendations from the options (Cleanser, Exfoliant, Serum, Moisturizer, Mask, Sunscreen).
-* **Notes**: Add any additional comments or notes about your skin or preferences.
-* **Assigned Tool**: Select the tool assigned to your routine from the options (ChatJim, ChatJane, ChatBob).
-* **Output File**: Choose where you would like the output to be saved to (019 Customized Skincare Routine—Content Forms.yaml, or Other).
+
+* **First Name** — So your routine doesn't open with "Dear customer."
+* **Email** — Where your personalized routine arrives.
+* **Age Range** — Broad brackets only; helps calibrate suggestions like retinol use.
+* **Skin Type** — Normal, dry, oily, combination, sensitive — or "not sure."
+* **Skin Concerns** — Everything you'd like to improve, from breakouts to dullness.
+* **Routine Goals** — What you want out of the routine overall.
+* **Products You Already Use** — Prevents recommending a routine that ignores your shelf.
+* **Categories You Want Recommendations For** — We'll suggest options only for these.
+* **Known Allergies or Sensitivities** — Ingredients to avoid, e.g. fragrance or salicylic acid. Leave blank if none.
+* **Time You'll Actually Spend** — A ten-step routine you abandon in week one helps nobody.
+* **Notes** — Anything else relevant: current medications topically applied, climate, past reactions.
+
+## Before publishing
+
+* Add a clear disclaimer to the delivered routine and the form page: these are cosmetic suggestions, not medical advice, and persistent acne, rashes, or suspected skin conditions warrant a dermatologist visit. Do not imply diagnostic capability anywhere near this form.
+* Recommend patch-testing new products in the routine itself — include it as standard text, not an afterthought.
+* If product suggestions link to items you sell or earn commission on, disclose that relationship in the emailed routine.
+* State plainly that the email address is used only to deliver the routine (and any follow-up you actually plan to send).
+* Keep the concern and goal options aligned with what you can genuinely advise on; delete anything you can't back with a reasonable rationale.

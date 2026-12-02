@@ -1,199 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: eftpos_information_form
+    title: EFTPOS Terminal Information Update
     pages:
     - id: 1
       name: terminal_id
       label: Terminal ID
-      hint: null
+      hint: The unique ID printed on the terminal or in your merchant portal.
       type: text
       options: []
       required: true
     - id: 2
-      name: bank_name
-      label: Bank Name
-      hint: null
+      name: merchant_name
+      label: Merchant or Business Name
+      hint: Registered business name the terminal is assigned to.
       type: text
       options: []
       required: true
     - id: 3
       name: contact_name
       label: Contact Name
-      hint: null
+      hint: Person responsible for this terminal at your location.
       type: text
       options: []
       required: true
     - id: 4
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Email for settlement and support notifications.
       type: email
       options: []
       required: true
     - id: 5
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Direct phone for terminal support callbacks.
       type: text
       options: []
       required: true
     - id: 6
-      name: branch_code
-      label: Branch Code
-      hint: null
+      name: branch_name
+      label: Store or Branch Name
+      hint: Location where the terminal is physically installed.
       type: text
       options: []
       required: true
     - id: 7
-      name: branch_name
-      label: Branch Name
-      hint: null
+      name: branch_code
+      label: Branch or Store Code
+      hint: Internal code for the location, if applicable.
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
       name: account_number
-      label: Account Number
-      hint: null
+      label: Settlement Account Number
+      hint: Account where card payments are settled.
       type: text
       options: []
       required: true
     - id: 9
       name: account_type
-      label: Account Type
-      hint: null
+      label: Settlement Account Type
+      hint: Which type of account receives settlements.
       type: select_one
       options:
-      - Account Management
-      - Account Opening
-      - Savings
-      - Loan
+      - Business Checking
+      - Business Savings
       - Other
       required: true
     - id: 10
-      name: notes
-      label: Notes
-      hint: Additional information
-      type: note
-      options: []
-      required: false
-    - id: 11
       name: terminal_type
       label: Terminal Type
-      hint: null
+      hint: Hardware model or category in use.
       type: select_one
       options:
-      - EFTPOS
+      - Countertop EFTPOS
+      - Portable or Mobile EFTPOS
+      - Integrated POS
       - Other
       required: true
-    - id: 12
+    - id: 11
       name: terminal_status
       label: Terminal Status
-      hint: null
+      hint: Current operating state of the terminal.
       type: select_one
       options:
       - Active
       - Inactive
-      - Offline
-      - Online
+      - Faulty or Offline
+      - Pending Installation
       required: true
+    - id: 12
+      name: payment_provider
+      label: Payment Provider
+      hint: Acquirer or processor name, for example Tyro, Square, or your bank.
+      type: text
+      options: []
+      required: false
     - id: 13
-      name: terminal_description
-      label: Terminal Description
-      hint: Terminal description
+      name: support_team
+      label: Assigned Support Team
+      hint: Internal or external team handling this terminal, if known.
       type: text
       options: []
       required: false
     - id: 14
-      name: terminal_notes
-      label: Terminal Notes
-      hint: Additional information
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: bank_details
-      label: Bank Details
-      hint: Select multiple bank details
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: payment_provider
-      label: Payment Provider
-      hint: Payment provider
+      name: notes
+      label: Additional Notes
+      hint: Any context about recent faults, moves, or onboarding needs.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: finance_details
-      label: Finance Details
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: support_team
-      label: Support Team
-      hint: Support team
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: onboarding_date
-      label: Onboarding Date
-      hint: Onboarding date
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: onboarding_time
-      label: Onboarding Time
-      hint: Onboarding time
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: onboarding_status
-      label: Onboarding Status
-      hint: null
-      type: select_one
-      options:
-      - Onboarding
-      - Not Onboarding
-      required: false
-    - id: 22
-      name: onboarding_comments
-      label: Onboarding Comments
-      hint: Onboarding comments
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: update_date
-      label: Update Date
-      hint: Update date
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: update_time
-      label: Update Time
-      hint: Update time
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: update_status
-      label: Update Status
-      hint: null
-      type: select_one
-      options:
-      - Update
-      - Not Update
       required: false

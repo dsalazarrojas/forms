@@ -1,66 +1,32 @@
 # Student Well Being Survey - Help Guide
+
 ## Purpose
-This form is designed to collect feedback from students about their well-being and support systems in school, home, and other social settings.
+This survey collects students' own views of their well-being at school and at home, including how supported and in control they feel. It is filled out by students and reviewed by teachers, counselors, and school leaders. The form gathers feelings about school, class, home, and relationships with family and friends so the school can spot students who may need extra support and improve the school environment.
 
 ## How To Complete This Form
-1. Please answer all the questions honestly and to the best of your ability.
-2. Select all the options that apply to you for each question.
-3. Rate your experiences using the provided scoring system.
+Answer each question honestly based on how you have been feeling recently. Select the words or options that fit best, use the 1 to 10 scales where asked, and add a comment at the end if there is anything else you want to say. There are no right or wrong answers.
 
 ## Field-by-Field Explanation
 
-* **How do you feel when at school?** (`student_school_experience`, `select_multiple`, required: false)
-	+ This question asks about your emotional state when you are at school. Please select all the options that apply to you.
-* **How would you rate your school experience?** (`student_school_experience_score`, `number`, required: false)
-	+ Rate your school experience using the number scale provided.
-* **How do you feel when at home?** (`student_home_experience`, `select_multiple`, required: false)
-	+ This question asks about your emotional state when you are at home. Please select all the options that apply to you.
-* **How would you rate your home experience?** (`student_home_experience_score`, `number`, required: false)
-	+ Rate your home experience using the number scale provided.
-* **How much family support do you have?** (`student_family_support`, `select_multiple`, required: false)
-	+ This question asks about the level of support you receive from your family. Please select all the options that apply to you.
-* **How much family support do you have?** (`student_family_support_score`, `number`, required: false)
-	+ Rate the level of support you receive from your family using the number scale provided.
-* **How much friend support do you have?** (`student_friends_support`, `select_multiple`, required: false)
-	+ This question asks about the level of support you receive from your friends. Please select all the options that apply to you.
-* **How much friend support do you have?** (`student_friends_support_score`, `number`, required: false)
-	+ Rate the level of support you receive from your friends using the number scale provided.
-* **How do you feel when in class?** (`student_class_experience`, `select_multiple`, required: false)
-	+ This question asks about your emotional state when you are in class. Please select all the options that apply to you.
-* **Do you have class support?** (`student_class_support`, `select_one`, required: false)
-	+ This question asks if you receive support from your classmates. Please select the option that applies to you.
-* **How would you rate your class experience?** (`student_class_experience_score`, `number`, required: false)
-	+ Rate your class experience using the number scale provided.
-* **How do you feel when the teacher talks?** (`student_teaching_style_prophets`, `select_multiple`, required: false)
-	+ This question asks about your emotional state when the teacher is talking. Please select all the options that apply to you.
-* **How would you rate your teaching style?** (`student_teaching_style_prophets_score`, `number`, required: false)
-	+ Rate the teacher's teaching style using the number scale provided.
-* **How often do you get help from teachers?** (`student_teaching_style_prophets`, `select_multiple`, required: false)
-	+ This question asks about how often you receive help from teachers. Please select all the options that apply to you.
-* **How often would you rate getting help from teachers?** (`student_teaching_style_prophets_score`, `number`, required: false)
-	+ Rate how often you receive help from teachers using the number scale provided.
-* **How do you learn best?** (`student_learning_style_prophets`, `select_multiple`, required: false)
-	+ This question asks about your learning style. Please select all the options that apply to you.
-* **How would you rate how often you learn best?** (`student_learning_style_prophets_score`, `number`, required: false)
-	+ Rate your learning style using the number scale provided.
-* **How would you rate how often you get help from teachers?** (`student_teaching_style_prophets_score_2`, `number`, required: false)
-	+ Rate how often you receive help from teachers using the number scale provided.
-* **How would you rate how often do you learn best?** (`student_learning_style_prophets_score_2`, `number`, required: false)
-	+ Rate your learning style using the number scale provided.
-* **How do you regulate your emotions?** (`student_self_regulation`, `select_multiple`, required: false)
-	+ This question asks about how you regulate your emotions. Please select all the options that apply to you.
-* **How often do you regulate your emotions?** (`student_self_regulation_score`, `number`, required: false)
-	+ Rate how often you regulate your emotions using the number scale provided.
-* **Do you feel in control?** (`student_self_mastery`, `select_multiple`, required: false)
-	+ This question asks about your self-control. Please select all the options that apply to you.
-* **How often do you feel in control?** (`student_self_mastery_score`, `number`, required: false)
-	+ Rate how often you feel in control using the number scale provided.
-* **How do you accept yourself?** (`student_self_acceptance`, `select_multiple`, required: false)
-	+ This question asks about your self-acceptance. Please select all the options that apply to you.
-* **How often do you accept yourself?** (`student_self_acceptance_score`, `number`, required: false)
-	+ Rate how often you accept yourself using the number scale provided.
+* **How do you feel when at school? (Page 1)**: Select the words that best describe how you usually feel at school. You can choose more than one.
+* **How would you rate your overall school experience? (Page 1)**: Rate it from 1 (very poor) to 10 (excellent).
+* **How do you feel when at home? (Page 1)**: Select the words that best describe how you usually feel at home. You can choose more than one.
+* **How would you rate your overall home experience? (Page 1)**: Rate it from 1 (very poor) to 10 (excellent).
+* **How much support do you get from your family? (Page 2)**: Select the option that best describes the support you receive at home.
+* **How much support do you get from your friends? (Page 2)**: Select the option that best describes the support you receive from friends.
+* **How do you feel when in class? (Page 2)**: Select the words that best describe how you usually feel during class. You can choose more than one.
+* **How would you rate your class experience? (Page 2)**: Rate it from 1 (very poor) to 10 (excellent).
+* **How often do you get help from teachers when you need it? (Page 3)**: Select the option that best describes how often you receive help.
+* **How well do you feel you learn in your classes? (Page 3)**: Rate it from 1 (very poorly) to 10 (very well).
+* **How would you describe the way you manage your emotions? (Page 3)**: Select the option that best describes your experience.
+* **How often do you feel in control of your life? (Page 3)**: Select the option that best describes how often you feel in control.
+* **How would you describe the way you accept yourself? (Page 3)**: Select the option that best describes your experience.
+* **Anything else you would like to share? (Page 4)**: Add any other thoughts about your well-being at school or home.
+
+## Before publishing
+This survey asks students about sensitive topics such as anxiety and self-acceptance. Before publishing, decide whether the survey will be anonymous and tell students clearly, since honest answers depend on it. This form is a feedback tool, not a mental health assessment or diagnostic instrument, and should not be used to label or evaluate individual students. Agree in advance on who will follow up on concerning responses and make sure students and parents know what support is available if a student needs help.
 
 ## Tips
-* Please answer the questions honestly and to the best of your ability.
-* Select all the options that apply to you for each question.
-* Rate your experiences using the provided scoring system.
+* Answer honestly - the school uses these answers to improve support for students.
+* Choose the option that is closest to how you feel; there is no perfect answer.
+* Use the final comment box to explain anything your other answers did not cover.

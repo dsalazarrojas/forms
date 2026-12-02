@@ -1,206 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: win_your_dream_week_contest_entry
+    title: Win Your Dream Week Contest Entry Form
     pages:
     - id: 1
-      name: main_page
-      label: main_page
-      hint: null
+      name: legal_name
+      label: Full Legal Name
+      hint: Your legal name as it appears on government ID — required to verify and pay out the prize if you win.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: country
-      label: country
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: state
-      label: state
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: zip
-      label: zip
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: message
-      label: message
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: confirm_email
-      label: confirm_email
-      hint: null
+      name: email
+      label: Email Address
+      hint: Primary contact for entry confirmation and winner notification. Double-check for typos.
       type: email
       options: []
-      required: false
-    - id: 9
-      name: confirm_phone
-      label: confirm_phone
-      hint: null
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional backup contact if email bounces during winner notification.
       type: text
       options: []
       required: false
+    - id: 4
+      name: street_address
+      label: Street Address
+      hint: Residential street address, including apartment or unit number.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: city
+      label: City
+      hint: City or town of residence.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: state_province
+      label: State or Province
+      hint: State, province, or region of residence — used to check eligibility exclusions in the official rules.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: zip_postal
+      label: ZIP or Postal Code
+      hint: Your postal code.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: country
+      label: Country of Residence
+      hint: Country where you currently reside.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used only to verify you meet the age requirement in the official rules.
+      type: date
+      options: []
+      required: true
     - id: 10
-      name: consent
-      label: consent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: entry_statement
+      label: Your Entry Statement
+      hint: In 200 words or fewer, tell us what your dream week looks like and why it matters to you.
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: confirm_consent
-      label: confirm_consent
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: entry_media_link
+      label: Entry Photo or Video Link
+      hint: Optional link to a photo or video supporting your entry. Must follow the format rules in the official rules.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: upload_file
-      label: upload_file
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: rules_acceptance
+      label: Official Rules Acceptance
+      hint: You must accept the official rules for your entry to be valid.
+      type: select_one
+      options:
+      - I Have Read and Accept the Official Rules
+      - I Do Not Accept
+      required: true
     - id: 13
-      name: uploaded_file
-      label: uploaded_file
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: file_name
-      label: file_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: file_size
-      label: file_size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: file_type
-      label: file_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: confirm_upload
-      label: confirm_upload
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: confirm_file_size
-      label: confirm_file_size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: confirm_file_type
-      label: confirm_file_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: confirm_uploaded_file
-      label: confirm_uploaded_file
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: confirm_file
-      label: confirm_file
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: confirm_upload_file
-      label: confirm_upload_file
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: confirm_uploaded
-      label: confirm_uploaded
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: confirm_uploaded_file_name
-      label: confirm_uploaded_file_name
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: confirm_uploaded_file_type
-      label: confirm_uploaded_file_type
-      hint: null
+      name: marketing_consent
+      label: Marketing Emails
+      hint: Optional. Would you like occasional news and offers from us? Declining does not affect your entry.
       type: select_one
       options:
       - 'Yes'

@@ -1,90 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_drill_report_form
+    title: Emergency Drill Report Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter the full name of the person completing this report
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: last_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: emergency_drill
-      label: Emergency Drill
-      hint: null
+      name: drill_type
+      label: Drill Type
+      hint: Select the type of emergency drill conducted
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
+      - Fire Evacuation
+      - Earthquake
+      - Lockdown
+      - Medical Emergency
+      - Severe Weather
+      - Other
+      required: true
+    - id: 3
       name: location
-      label: location
-      hint: null
+      label: Drill Location
+      hint: Enter the building, floor, or site where the drill took place
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: drill_date
+      label: Drill Date
+      hint: Select the date the drill was conducted
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: drill_time
+      label: Drill Start Time
+      hint: Enter the time the drill began
+      type: time
       options: []
       required: false
     - id: 6
-      name: observations
-      label: Observations
-      hint: null
+      name: participants
+      label: Participants or Group Involved
+      hint: Describe the group that participated (e.g., 2nd floor staff, Building A residents)
       type: text
       options: []
       required: false
     - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: drill_outcome
+      label: Drill Outcome
+      hint: Select the overall result of the drill
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Completed Successfully
+      - Completed with Issues
+      - Incomplete or Interrupted
+      required: true
+    - id: 8
+      name: observations
+      label: Observations
+      hint: Describe what went well, delays, or problems observed during the drill
+      type: text
+      options: []
       required: false
     - id: 9
-      name: category
-      label: Category
-      hint: null
+      name: follow_up_actions
+      label: Corrective or Follow-Up Actions
+      hint: List any retraining, repairs, or procedure changes needed
       type: text
       options: []
       required: false
     - id: 10
-      name: assigned_team
-      label: Assigned Team
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: evaluator_name
+      label: Evaluator or Supervisor Name
+      hint: Enter the evaluator who observed the drill (optional)
+      type: text
+      options: []
       required: false
     - id: 11
-      name: status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: report_date
+      label: Report Date
+      hint: Select the date this report is being submitted
+      type: date
+      options: []
       required: false

@@ -1,34 +1,26 @@
-# photography_portrait_session_booking_form - Help Guide
+# Portrait Photography Session Booking Form - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from clients who are interested in booking a photography portrait session.
+This form collects booking requests for portrait photography sessions such as individual, family, engagement, maternity, and corporate headshot shoots. It is used by prospective clients to propose a date, time, location, and package preference. The studio uses the details to confirm availability, quote the final fee, and prepare the shoot.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the Session Details section with the relevant information about the session.
-2. Select the preferred Payment Method and Session Type.
-3. Enter your Client Name, Email, and Phone Number.
-4. Choose the services you require for the session.
-5. Add any Notes about the session if necessary.
-6. Select the Payment Status of the session.
-7. Enter the Total Cost of the session.
-8. Enter the Client ID if applicable.
+Provide accurate contact details so the studio can confirm your slot. Choose your preferred session type, date, time, and location, and indicate your party size and package interest. Use the special-requests field for wardrobe, prop, or inspiration notes. Submit once; the studio will reply to confirm or propose an alternative.
 
 ## Field-by-Field Explanation
+- **Your Full Name** (`client_name`, text, required): The name the booking and gallery delivery will be held under.
+- **Email Address** (`email`, email, required): Where confirmation and your private gallery link will be sent. Double-check spelling.
+- **Phone Number** (`phone`, text, required): A mobile number for day-of coordination. Include country code if international.
+- **Session Type** (`session_type`, select_one, required): The kind of portrait session you want. Pick the closest fit; you can clarify in special requests.
+- **Preferred Session Date** (`preferred_date`, date, required): Your first-choice date. Bookings are tentative until the studio confirms in writing.
+- **Alternative Date** (`alternative_date`, date, optional): A fallback date that helps the studio confirm you faster.
+- **Preferred Start Time** (`start_time`, time, required): Your desired start time. Final time depends on daylight and studio availability.
+- **Number of People in Session** (`party_size`, number, required): Total subjects to be photographed; affects time and backdrop planning.
+- **Location Preference** (`location_preference`, select_one, required): Where you'd like to shoot. If the location requires a permit, the studio will advise.
+- **Location Details** (`location_details`, text, optional): Address, venue name, or landmarks for outdoor/home/other selections.
+- **Package Selection** (`package_selection`, select_one, required): The session length and included edited images you are interested in. Final pricing is confirmed before you pay.
+- **Add-On Interests** (`add_ons`, select_multiple, optional): Extras you'd like a quote for. Selecting an add-on does not bill you; it requests pricing.
+- **Special Requests or Inspiration** (`special_requests`, text, optional): Wardrobe plans, must-have poses, accessibility needs, or links to inspiration boards.
+- **How Did You Hear About Us?** (`referral_source`, select_one, optional): Marketing source. Choose the closest match.
 
-- **Session Details** (`session_details`, text, required: false): Enter the details of the session such as date, time, and location.
-- **Payment Method** (`payment_method`, select_one, required: false): Select the method of payment you would like to use, such as PayPal or Stripe.
-- **Session Type** (`session_type`, select_one, required: false): Choose the type of session you want, such as a Portrait or Event session.
-- **Client Name** (`client_name`, text, required: false): Enter your name as the client.
-- **Email** (`email`, email, required: false): Enter your email address.
-- **Phone** (`phone`, text, required: false): Enter your phone number.
-- **Start Time** (`start_time`, time, required: false): Enter the start time of the session.
-- **End Time** (`end_time`, time, required: false): Enter the end time of the session.
-- **Location** (`location`, text, required: false): Enter the location of the session.
-- **Services** (`services`, select_multiple, required: false): Choose the services you require for the session, such as Standard, Premium, or Basic.
-- **Notes** (`notes`, note, required: false): Add any notes about the session if necessary.
-- **Payment Status** (`payment_status`, select_one, required: false): Select the status of the payment, such as Paid, Pending, or Failed.
-- **Total Cost** (`total_cost`, number, required: false): Enter the total cost of the session.
-- **Client Id** (`client_id`, number, required: false): Enter the client ID if applicable.
-
-Note: All fields are not required, unless specified as required: true.
+## Before publishing
+This is a booking request, not a confirmed reservation — publish the studio's confirmation, deposit, and cancellation terms next to the form and do not promise availability on submission. Collect the minimum personal data needed and send gallery links privately; set a retention period for inquiries and delete expired ones. Do not embed full prices that change seasonally on the form itself — link to the current price sheet instead. If you require location permits or charge travel fees, disclose them before the location field. Any deposit should be taken through a PCI-compliant checkout after confirmation, never as a card number typed into the form.

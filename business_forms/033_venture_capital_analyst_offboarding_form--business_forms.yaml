@@ -1,83 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: venture-capital-analyst-offboarding-form
+    title: Venture Capital Analyst Offboarding Form
     pages:
     - id: 1
-      name: analyst_offboarding_form_page
-      label: Analyst Offboarding Form
-      hint: null
+      name: analyst_name
+      label: Analyst Name
+      hint: Enter the full name of the analyst who is offboarding.
       type: text
       options: []
       required: true
     - id: 2
+      name: analyst_email
+      label: Analyst Email
+      hint: Enter the work email associated with the analyst.
+      type: email
+      options: []
+      required: true
+    - id: 3
       name: exit_date
-      label: Exit Date
-      hint: null
+      label: Last Working Day
+      hint: Choose the analyst's final working day.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: feedback
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
+      name: reporting_manager
+      label: Reporting Manager
+      hint: Enter the name of the manager responsible for the offboarding.
       type: text
       options: []
       required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: category
-      label: Category
-      hint: null
+      name: investment_focus
+      label: Investment Focus
+      hint: Choose the area the analyst primarily covered.
       type: select_one
       options:
       - Venture Capital
       - Private Equity
       - Real Estate
+      - Growth Equity
       - Other
-      required: false
-    - id: 8
-      name: category_other
-      label: Other
-      hint: null
+      required: true
+    - id: 6
+      name: focus_details
+      label: Focus Details
+      hint: If you chose Other above, briefly describe the focus. Otherwise leave blank.
       type: text
       options: []
       required: false
-    - id: 9
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: knowledge_transfer_status
+      label: Knowledge Transfer Status
+      hint: Indicate the current state of handover for deals, models, and portfolio notes.
+      type: select_one
       options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_multiple
-      options:
-      - chatjimmy
-      - Other
+      - Not Started
+      - In Progress
+      - Completed
+      - Not Applicable
       required: true
+    - id: 8
+      name: handover_notes
+      label: Handover Notes
+      hint: Summarize what has been transferred, such as active deals, models, or watch lists, and where files are stored.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: access_revocation_needed
+      label: Access to Be Revoked
+      hint: List systems requiring access removal, such as CRM, data rooms, and research subscriptions. Select all that apply.
+      type: select_multiple
+      options:
+      - CRM and Deal Flow System
+      - Data Room Access
+      - Research Subscriptions
+      - Email and Chat
+      - Financial Models Drive
+      required: true
+    - id: 10
+      name: personal_email
+      label: Personal Email for Follow-Up
+      hint: Enter a personal email where the former analyst can be reached after departure, if they consent. Leave blank if not provided.
+      type: email
+      options: []
+      required: false
+    - id: 11
+      name: personal_phone
+      label: Personal Phone for Follow-Up
+      hint: Enter a phone number for post-departure follow-up, if consented. Leave blank if not provided.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: feedback
+      label: Feedback on Experience
+      hint: Share any feedback about the analyst's contributions or the offboarding itself that the manager wants recorded. Leave blank if none.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: comments
+      label: Additional Comments
+      hint: Add any remaining context, such as return of equipment or final compensation notes. Leave blank if none.
+      type: text
+      options: []
+      required: false

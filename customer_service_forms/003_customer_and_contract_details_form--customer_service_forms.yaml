@@ -1,336 +1,115 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: Customer And Contract Details Form
+    title: Customer and Contract Details Form
     pages:
     - id: 1
-      name: customer_and_contract_details_form
-      label: customer_and_contract_details_form
-      hint: null
+      name: customer_name
+      label: Customer or company name
+      hint: Use the legal or billing name used in the contract.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_first_name
-      label: customer_first_name
-      hint: null
+      name: primary_contact
+      label: Primary contact name
+      hint: Enter the person responsible for day-to-day coordination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: customer_last_name
-      label: customer_last_name
-      hint: null
-      type: text
+      name: contact_email
+      label: Primary contact email
+      hint: Use a business address when available.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: customer_title
-      label: customer_title
-      hint: null
+      name: contact_phone
+      label: Primary contact phone
+      hint: Include country and area code.
       type: text
       options: []
       required: false
     - id: 5
-      name: customer_company
-      label: customer_company
-      hint: null
+      name: contract_reference
+      label: Contract reference
+      hint: Enter the contract number, CRM deal ID, or shared document link.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: customer_department
-      label: customer_department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: customer_job_title
-      label: customer_job_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: customer_address_line_1
-      label: customer_address_line_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: customer_address_line_2
-      label: customer_address_line_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: customer_city
-      label: customer_city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: customer_state
-      label: customer_state
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: customer_postal_code
-      label: customer_postal_code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: customer_country
-      label: customer_country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: contract_number
-      label: contract_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contract_date
-      label: contract_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: contract_start_date
-      label: contract_start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: contract_end_date
-      label: contract_end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: contract_type
-      label: contract_type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: employee
-      label: employee
-      hint: null
+      name: service_category
+      label: Service category
+      hint: Select the main service covered by this contract.
       type: select_one
       options:
-      - Employee 1
-      - Employee 2
-      - Employee 3
-      - Employee 4
-      - Employee 5
-      required: false
-    - id: 20
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: customer_phone
-      label: customer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: customer_fax
-      label: customer_fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_cellphone
-      label: customer_cellphone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: customer_language
-      label: customer_language
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: customer_language_preference
-      label: customer_language_preference
-      hint: null
-      type: select_one
-      options:
-      - English
-      - French
-      - Spanish
-      - Chinese
+      - Professional services
+      - Managed service
+      - Software subscription
+      - Support
       - Other
-      required: false
-    - id: 26
-      name: customer_note
-      label: customer_note
-      hint: null
-      type: note
+      required: true
+    - id: 7
+      name: contract_start
+      label: Contract start date
+      hint: Enter the effective start date.
+      type: date
       options: []
-      required: false
-    - id: 27
-      name: customer_contract_note
-      label: customer_contract_note
-      hint: null
-      type: note
+      required: true
+    - id: 8
+      name: contract_end
+      label: Contract end or renewal date
+      hint: Enter the next date requiring action.
+      type: date
       options: []
-      required: false
-    - id: 28
-      name: customer_service
-      label: customer_service
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 9
+      name: account_owner
+      label: Internal account owner
+      hint: Enter the person accountable for this relationship.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: support_tier
+      label: Support tier
+      hint: Choose the response and service level in the agreement.
+      type: select_one
       options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 29
-      name: customer_service_2
-      label: customer_service_2
-      hint: null
-      type: select_multiple
+      - Standard
+      - Priority
+      - Premium
+      - Not specified
+      required: true
+    - id: 11
+      name: renewal_status
+      label: Renewal status
+      hint: Choose the current commercial status.
+      type: select_one
       options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 30
-      name: customer_service_3
-      label: customer_service_3
-      hint: null
-      type: select_multiple
+      - New contract
+      - Active
+      - Renewal due
+      - Under negotiation
+      - Ending
+      required: true
+    - id: 12
+      name: primary_request
+      label: Current request or handoff summary
+      hint: State what the receiving team needs to do next and by when.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: preferred_contact
+      label: Preferred contact channel
+      hint: Choose the customer's documented preference.
+      type: select_one
       options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 31
-      name: customer_service_4
-      label: customer_service_4
-      hint: null
-      type: select_multiple
-      options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 32
-      name: customer_service_5
-      label: customer_service_5
-      hint: null
-      type: select_multiple
-      options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 33
-      name: customer_service_6
-      label: customer_service_6
-      hint: null
-      type: select_multiple
-      options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 34
-      name: customer_service_7
-      label: customer_service_7
-      hint: null
-      type: select_multiple
-      options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 35
-      name: customer_service_8
-      label: customer_service_8
-      hint: null
-      type: select_multiple
-      options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 36
-      name: customer_service_9
-      label: customer_service_9
-      hint: null
-      type: select_multiple
-      options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 37
-      name: customer_service_10
-      label: customer_service_10
-      hint: null
-      type: select_multiple
-      options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
-    - id: 38
-      name: customer_service_11
-      label: customer_service_11
-      hint: null
-      type: select_multiple
-      options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
+      - Email
+      - Phone
+      - Video meeting
+      - Customer portal
       required: false

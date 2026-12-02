@@ -1,46 +1,39 @@
-# Marketing Agents Registration Form - Help Guide
+# Marketing Agent Registration Form - Help Guide
+
 ## Purpose
-This form is used for marketing agents to register with their information, which will then be used to create a profile in our system.
+
+This form is used by marketing agencies to register their agents and create a profile for each one in the company system. It collects contact information, the agency the agent works for, their role, location, and marketing specialties. The profile is used for coordination, assigning campaigns, and keeping the agency roster up to date.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your First Name in the "First Name" field.
-2. Enter your Last Name in the "Last Name" field.
-3. Enter your Email address in the "Email" field.
-4. Enter your Phone number in the "Phone" field.
-5. Enter your Agency Name in the "Agency Name" field.
-6. Enter your Address in the "Address" field.
-7. Enter your City in the "City" field.
-8. Select your State from the "State" dropdown menu.
-9. Select your Country from the "Country" dropdown menu.
-10. Optionally, enter any notes or additional details in the "Notes" field.
+1. Fill in all required fields, which are marked as "required".
+2. Provide a working email address so we can confirm your registration.
+3. Select all marketing specialties that apply; leave the field empty if none describe your work.
+4. Once you have completed the form, submit it and your profile will be created.
 
 ## Field-by-Field Explanation
-* **First Name**: Enter your first name as it appears on your official documents.
-* **Last Name**: Enter your last name as it appears on your official documents.
-* **Email**: Enter your email address for contact purposes.
-* **Phone**: Enter your phone number for contact purposes.
-* **Agency Name**: Enter the name of your marketing agency.
-* **Address**: Enter your work address.
-* **City**: Enter the name of the city where you work.
-* **State**: Select your state of residence.
-* **Country**: Select your country of residence.
-* **Notes**: Enter any additional notes or details about your registration.
-* **Agent Status**: Select your current status as a marketing agent ("active" or "inactive").
-* **Assigned Tool**: Select the tool you are currently using (if applicable).
-* **Assigned Agent**: Select if you have been assigned an agent.
-* **Created**: This field is automatically populated and cannot be edited.
-* **Updated**: This field is automatically populated and cannot be edited.
-* **Created By**: Enter the name of the user who created this profile.
-* **Updated By**: Enter the name of the user who updated this profile.
-* **Created At**: This field is automatically populated and cannot be edited.
-* **Updated At**: This field is automatically populated and cannot be edited.
-* **Status**: Select the current status of your profile ("active" or "inactive").
-* **Active Status**: Select your active status ("active" or "inactive").
-* **Inactive Status**: Select your inactive status ("inactive" or "active").
-* **Active Status 0**: Select your active status ("active" or "inactive").
-* **Inactive Status 0**: Select your inactive status ("inactive" or "active").
-* **Created At Time**: This field is automatically populated and cannot be edited.
 
-Note: The "Status" and "Active Status" fields are used to track the current status of your profile, while the "Inactive Status" and "Active Status 0" fields are used for historical tracking purposes. The "Created At Time" field is populated with the time the profile was created.
+* **First Name** (`first_name`, `text`, required): Your first name as it appears on official documents.
+* **Last Name** (`last_name`, `text`, required): Your last name as it appears on official documents.
+* **Email Address** (`email`, `email`, required): A working email address we can use to reach you.
+* **Phone Number** (`phone`, `text`, optional): The best phone number to reach you, if needed.
+* **Agency Name** (`agency_name`, `text`, required): The name of the marketing agency you work for.
+* **Position At The Agency** (`position`, `text`, optional): Your role at the agency, for example account manager or creative lead.
+* **Work Address** (`address`, `text`, optional): Your agency's work address, if you want it on your profile.
+* **City** (`city`, `text`, optional): The city where you work.
+* **State Or Province** (`state`, `text`, optional): The state or province where you work.
+* **Country** (`country`, `select_one`, required): The country where you are based.
+* **Years Of Marketing Experience** (`years_of_experience`, `select_one`, optional): How long you have worked in marketing.
+* **Marketing Specialties** (`specialties`, `select_multiple`, optional): All areas of marketing you specialize in.
+* **Additional Notes** (`additional_notes`, `text`, optional): Anything else we should know about your registration.
+
+## Tips
+
+* Use the same name and email across submissions so duplicates can be spotted easily.
+* Double-check your email address before submitting, since confirmation is sent to it.
+* Only provide an address if you are comfortable having it stored on your profile.
+* Review your specialties before submitting so your profile accurately reflects your work.
+
+## Before Publishing
+
+Before you make this form live, decide who can register and how profiles are verified. If agents register themselves, state clearly that registration creates a profile and does not by itself approve the agent as a representative of your company. Store contact details and addresses securely, and only use them for coordination unless the agent opts in to marketing communications. Follow your organization's data-protection rules when handling personal information collected through this form.

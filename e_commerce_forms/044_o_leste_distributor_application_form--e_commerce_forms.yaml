@@ -1,61 +1,74 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Form, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: O.leste_Distributor_Application_Form
+    title: O.Leste Distributor Application Form
     pages:
     - id: 1
       name: o_leste_distributor_form
-      label: Application Form
-      hint: null
+      label: Application Summary
+      hint: Add a short summary of your application and why you want to become an O.Leste distributor.
       type: text
       options: []
       required: false
     - id: 2
       name: o_leste_address
-      label: Address
-      hint: null
+      label: Business Address
+      hint: Enter the address where you run or plan to run your business so O.Leste can reach you.
       type: text
       options: []
       required: false
     - id: 3
       name: o_leste_email
-      label: Email
-      hint: null
-      type: text
+      label: Email Address
+      hint: Enter an email address O.Leste can use to contact you about your application.
+      type: email
       options: []
       required: false
     - id: 4
       name: o_leste_phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number where O.Leste can reach you during business hours.
       type: text
       options: []
       required: false
     - id: 5
       name: o_leste_note
       label: Note
-      hint: null
+      hint: Use this space for any additional notes or comments about your application.
       type: text
       options: []
       required: false
     - id: 6
       name: o_leste_distributor_info
-      label: Distributor Info
-      hint: null
+      label: Distributor Information
+      hint: Describe your experience and qualifications as a distributor, retailer, or seller.
       type: text
       options: []
       required: false
     - id: 7
       name: o_leste_english
-      label: English
-      hint: null
-      type: text
-      options: []
+      label: Proficient in English?
+      hint: Select Yes if you can speak and write English well enough for business correspondence.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 8
-      name: o_leste_other_languages
-      label: Other Languages
-      hint: null
+      name: o_leste_other_language_proficiency
+      label: Proficient in Other Languages?
+      hint: Select Yes if you speak a language other than English.
       type: select_one
       options:
       - 'Yes'
@@ -63,57 +76,57 @@ inputSchema:
       required: false
     - id: 9
       name: o_leste_experience
-      label: Experience
-      hint: null
+      label: Years of Distributor Experience
+      hint: Enter how many years of experience you have in distribution or sales.
       type: number
       options: []
       required: false
     - id: 10
       name: o_leste_english_experience
-      label: English Experience
-      hint: null
+      label: Years Using English
+      hint: Enter how many years you have used English in a work or business setting.
       type: number
       options: []
       required: false
     - id: 11
       name: o_leste_other_experience
-      label: Other Experience
-      hint: null
+      label: Years Using Other Languages
+      hint: Enter how many years you have used a language other than English in business.
       type: number
       options: []
       required: false
     - id: 12
       name: o_leste_education
-      label: Education
-      hint: null
-      type: select_multiple
+      label: Distribution Education
+      hint: Select Yes if you have formal education or training in distribution, retail, or sales.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 13
       name: o_leste_english_education
-      label: English Education
-      hint: null
-      type: select_multiple
+      label: Education in English
+      hint: Select Yes if any of your formal education was completed in English.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 14
       name: o_leste_other_education
-      label: Other Education
-      hint: null
-      type: select_multiple
+      label: Education in Other Languages
+      hint: Select Yes if any of your education was completed in a language other than English.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 15
       name: o_leste_certifications
-      label: Certifications
-      hint: null
-      type: select_multiple
+      label: Distribution Certifications
+      hint: Select Yes if you hold certifications related to distribution or sales.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
@@ -121,44 +134,44 @@ inputSchema:
     - id: 16
       name: o_leste_english_certifications
       label: English Certifications
-      hint: null
-      type: select_multiple
+      hint: Select Yes if you hold certifications issued or taken in English.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 17
       name: o_leste_other_certifications
-      label: Other Certifications
-      hint: null
-      type: select_multiple
+      label: Other-Language Certifications
+      hint: Select Yes if you hold certifications issued in a language other than English.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 18
       name: o_leste_languages
-      label: Languages
-      hint: null
-      type: select_multiple
+      label: Languages Spoken
+      hint: Select Yes if you speak more than one language.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 19
       name: o_leste_english_languages
-      label: English Languages
-      hint: null
-      type: select_multiple
+      label: English Language Usage
+      hint: Select Yes if you use English regularly in your business communication.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 20
       name: o_leste_other_languages
-      label: Other Languages
-      hint: null
-      type: select_multiple
+      label: Other Languages Spoken
+      hint: Select Yes if you use a language other than English in your daily business.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
@@ -166,35 +179,35 @@ inputSchema:
     - id: 21
       name: o_leste_references
       label: References
-      hint: null
-      type: note
+      hint: Enter the name, relationship, and contact details of a reference who can vouch for your work.
+      type: text
       options: []
       required: false
     - id: 22
       name: o_leste_english_references
       label: English References
-      hint: null
-      type: note
+      hint: Enter a reference who can vouch for your English-language business skills.
+      type: text
       options: []
       required: false
     - id: 23
       name: o_leste_other_references
       label: Other References
-      hint: null
-      type: note
+      hint: Enter a reference who can vouch for your work in a language other than English.
+      type: text
       options: []
       required: false
     - id: 24
       name: o_leste_date
-      label: Date
-      hint: null
+      label: Application Date
+      hint: Select the date you are submitting this application.
       type: date
       options: []
       required: false
     - id: 25
       name: o_leste_time
-      label: Time
-      hint: null
+      label: Application Time
+      hint: Select the time you are submitting this application.
       type: time
       options: []
       required: false

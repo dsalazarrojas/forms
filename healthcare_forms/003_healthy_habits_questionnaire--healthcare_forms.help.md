@@ -1,57 +1,24 @@
-<thinking>
-**Form Purpose:** This form is designed to gather information about an individual's healthy habits, including their physical activity, water intake, sleep duration, eating habits, smoking status, alcohol consumption, exercise frequency, daily stress, overall health, and mental health. This data will be used to provide personalized insights and recommendations for maintaining a healthy lifestyle.
+# Healthy Habits Questionnaire — Help Guide
 
-**How To Complete This Form:**
+## Purpose
+This questionnaire is used by a wellness program, health educator, or clinic intake to get a general picture of someone's everyday habits — how often they exercise, how much they sleep and drink, what they eat, and their smoking, alcohol, and stress levels. It collects self-reported lifestyle information to support wellness discussions and programming. It is a lifestyle survey, not a medical assessment, and does not diagnose or treat any condition.
 
-1. Review each page of the form carefully.
-2. For each field, select the option that best describes your current habits.
-3. Be honest when answering questions about your health and habits.
+## How To Complete This Form
+Answer each question for a typical week and be honest — there are no right or wrong answers. If a question does not apply to you, choose the closest option or leave optional fields blank. All answers are self-reported and will not affect any medical care you receive.
 
-**Field-by-Field Explanation:**
+## Field-by-Field Explanation
 
-* **Physical activity**: Select one or more options that describe your level of physical activity. This includes exercise, sports, or other physical activities that you engage in regularly or occasionally.
-	+ Exercise regularly: You engage in physical activity at least 3 times a week.
-	+ Exercise occasionally: You engage in physical activity less than 3 times a week.
-	+ Rarely exercise: You hardly ever engage in physical activity.
-* **Water intake**: Enter the amount of water you drink per day. This is a measure of your daily water consumption.
-* **Sleep duration**: Enter the duration of your average sleep time per night. This is a measure of your sleep quality and duration.
-* **Healthy eating**: Select one option that best describes your eating habits. This includes your preference for fruits and vegetables, processed foods, or unhealthy snacks.
-	+ Fruits and vegetables: You eat a balanced diet with plenty of fruits and vegetables.
-	+ Processed foods: You eat a diet with a lot of processed foods.
-	+ Unhealthy snacks: You eat a lot of unhealthy snacks.
-	+ No preference: You don't have a specific preference for a certain type of food.
-* **Smoking status**: Select one option that best describes your smoking status.
-	+ True: You are a smoker.
-	+ False: You are a non-smoker.
-	+ Do not know: You are unsure about your smoking status.
-* **Alcohol consumption**: Select one option that best describes your alcohol consumption frequency.
-	+ Less than once a week: You drink alcohol less than once a week.
-	+ 2-3 times a week: You drink alcohol 2-3 times a week.
-	+ Once a week: You drink alcohol once a week.
-	+ Every 2-3 days: You drink alcohol every 2-3 days.
-	+ Every 1-2 days: You drink alcohol every 1-2 days.
-	+ Every day: You drink alcohol daily.
-* **Exercise frequency**: Select one or more options that describe how often you exercise.
-	+ 1-2 times per week: You exercise 1-2 times per week.
-	+ 3-4 times per week: You exercise 3-4 times per week.
-	+ 5-6 times per week: You exercise 5-6 times per week.
-	+ 7 or more times per week: You exercise very frequently.
-* **Daily stress**: Select one or more options that describe your level of daily stress.
-	+ Not at all: You experience little to no stress.
-	+ 1-2 days per week: You experience stress 1-2 days per week.
-	+ 3-4 days per week: You experience stress 3-4 days per week.
-	+ Almost every day: You experience stress almost daily.
-* **Overall health**: Select one option that best describes your overall health.
-	+ Excellent: You are in excellent health.
-	+ Very good: You are in very good health.
-	+ Good: You are in good health.
-	+ Fair: You are in fair health.
-	+ Poor: You are in poor health.
-* **Mental health**: Select one or more options that describe your mental health.
-	+ Excellent: You are in excellent mental health.
-	+ Very good: You are in very good mental health.
-	+ Good: You are in good mental health.
-	+ Fair: You are in fair mental health.
-	+ Poor: You are in poor mental health.
+* **Days of exercise per week** (required): Any physical activity lasting 30 minutes or more, counted over a typical week.
+* **Types of activity** (optional, select all that apply): The activities you regularly do; skip if you do not exercise.
+* **Water intake per day** (required): Usual glasses of water each day.
+* **Average sleep per night** (required): Hours of sleep per night as a number, for example 7.
+* **Fruits and vegetables per day** (required): Usual daily servings.
+* **Smoking status** (required): Your smoking history — never, current, or former smoker.
+* **Alcohol consumption** (optional): How often you usually drink.
+* **Stress level** (optional): How often you feel stressed in a typical week.
+* **Overall health** (required): Your own rating of your overall health.
+* **Mental well-being** (required): Your own rating of your mental well-being.
+* **Additional comments** (optional): Anything else you want to share.
 
-**Tips:** Be honest when answering questions about your health and habits. This form is designed to provide you with personalized insights and recommendations for maintaining a healthy lifestyle.
+## Before publishing
+This form collects personal health information, so confirm who can see completed responses and how they are stored and retained before going live, and add a privacy notice describing that. It must be clearly presented as a general lifestyle questionnaire — it is not a medical or mental-health assessment, does not screen for or diagnose conditions, and should never be used to make treatment decisions or imply medical validity. If responses are reviewed by staff, make clear what happens with the answers (for example, used in a wellness session or summarized anonymously), and do not share individual responses beyond that purpose.

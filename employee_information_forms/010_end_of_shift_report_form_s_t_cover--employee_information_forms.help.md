@@ -1,36 +1,49 @@
 # End Of Shift Report Form S&T Cover - Help Guide
+
 ## Purpose
-The End Of Shift Report Form S&T Cover is used to report the details of an employee's shift, including work summary, hours worked, overtime status, and other relevant information. This form is typically completed by the employee at the end of their shift and is used to ensure accurate record-keeping and reporting of work hours and activities.
+
+This form is the cover sheet employees submit at the end of a shift to record the details of the S&T cover shift they worked. It captures who worked the shift, when it started and ended, the hours worked, whether any of it was overtime, and a summary of the work done. Supervisors review and sign the report so the time and work record is confirmed before it goes to the payroll or scheduling team.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide your employee ID and name in the "Employee ID" and "Employee Name" fields.
-2. Select the shift type (Regular, Overtime, Double Overtime, or Call In) and provide the shift start and end dates and times.
-3. Enter the hours worked and overtime status.
-4. Add any additional comments or notes if necessary.
-5. Sign and date the form with your supervisor's signature and name.
+1. Enter your employee details, including your name, employee ID, employee type, and employment status.
+2. Enter the shift ID and select the shift type.
+3. Enter the shift start and end dates and times, and the total hours worked.
+4. If you took a break, enter the break hours and time.
+5. Select whether any part of the shift was overtime.
+6. Summarize the work completed during the shift.
+7. Add any notes, then sign and date the report. Your supervisor adds their name and signature to approve it.
 
 ## Field-by-Field Explanation
-* **Shift ID** (`shift_id`, Number, required): Enter your shift ID number.
-* **Employee ID** (`employee_id`, Number, required): Enter your employee ID number.
-* **Hours Worked** (`hours_worked`, Number, required): Enter the total hours worked during the shift.
-* **Shift Start Time** (`shift_start_time`, Time, required): Enter the start time of your shift.
-* **Shift End Time** (`shift_end_time`, Time, required): Enter the end time of your shift.
-* **Overtime Status** (`overtime_status`, Select One, required): Select whether you worked overtime or not.
-* **Notes** (`notes`, Note, optional): Add any additional comments or notes about your shift.
-* **Signature Date** (`signature_date`, Date, required): Date of signature.
-* **Time** (`signature_time`, Time, required): Time of signature.
-* **Supervisor Signature** (`supervisor_signature`, Select One, required): Select your supervisor from the list.
-* **Supervisor Name** (`supervisor_name`, Text, required): Enter your supervisor's name.
-* **Employee Name** (`employee_name`, Text, required): Enter your name.
-* **Shift Type** (`shift_type`, Select One, required): Select the type of shift (Regular, Overtime, Double Overtime, or Call In).
-* **Shift Start Date** (`shift_start_date`, Date, required): Enter the start date of your shift.
-* **Shift Start Time** (`shift_start_time`, Time, required): Enter the start time of your shift.
-* **Shift End Date** (`shift_end_date`, Date, required): Enter the end date of your shift.
-* **Shift End Time** (`shift_end_time`, Time, required): Enter the end time of your shift.
-* **Break Hours** (`hours_break`, Number, optional): Enter the total break hours taken during the shift.
-* **Break Time** (`break_time`, Time, optional): Enter the break time.
-* **Employee Type** (`employee_type`, Select One, required): Select your employee type (Manager, Employee, Temp).
-* **Employee Status** (`employee_status`, Select One, required): Select your employee status (Active, Inactive).
-* **Notes** (`notes`, Note, optional): Add any additional comments or notes about your shift.
+
+* **Employee Details**: Opens the section with your employee information.
+* **Employee Name**: Your full name as it appears in the payroll system.
+* **Employee ID**: Your employee identification number.
+* **Employee Type**: Whether you are a manager, regular employee, or temporary staff.
+* **Employee Status**: Your current employment status, such as active or inactive.
+* **Shift ID**: The identifier for the shift from the schedule.
+* **Shift Type**: The type of shift, such as regular, overtime, or call in.
+* **Shift Start Date**: The date the shift began.
+* **Shift Start Time**: The time the shift began.
+* **Shift End Date**: The date the shift ended.
+* **Shift End Time**: The time the shift ended.
+* **Hours Worked**: The total number of hours worked during the shift.
+* **Break Hours**: The total break time taken, in hours.
+* **Break Time**: The time of the break taken during the shift.
+* **Overtime Status**: Whether any part of the shift was overtime.
+* **Work Summary**: A summary of the work you completed during the shift.
+* **Notes**: Any additional details, such as incidents, equipment issues, or handover notes.
+* **Signature Date**: The date the report was signed.
+* **Signature Time**: The time the report was signed.
+* **Supervisor Name**: The name of the supervisor reviewing the report.
+* **Supervisor Signature**: The supervisor's typed name, confirming their approval of the report.
+
+## Tips
+
+* Enter your shift start and end times accurately, since the hours worked are used to confirm the shift record.
+* Include break hours if you took a break, so the record matches your actual time.
+* Complete the work summary before signing, so the record is finished and ready for your supervisor's review.
+
+## Before publishing
+
+Confirm who is responsible for reviewing these reports and how the supervisor approval is verified, since the signature fields are typed names rather than formal signatures. This form records the hours and overtime an employee reports, and it is not itself a determination of whether those hours comply with wage and hour or payroll rules; keep any time-tracking records your organization relies on for compliance. Decide how long shift reports are retained and who can view them, since they contain employee information.

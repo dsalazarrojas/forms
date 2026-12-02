@@ -1,81 +1,105 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
-    title: health_insurance_billing_form
+    title: Health Insurance Billing Form
     pages:
     - id: 1
       name: patient_name
-      label: Patient Name
-      hint: null
+      label: Patient full name
+      hint: Enter the full name of the patient as shown on the insurance policy.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: insurance_provider
-      label: Insurance Provider
-      hint: null
+      name: patient_account
+      label: Patient or account number
+      hint: Enter the patient or account number used by your practice, if available.
       type: text
       options: []
       required: false
     - id: 3
-      name: date_of_service
-      label: Date of Service
-      hint: null
-      type: date
+      name: insurance_provider
+      label: Insurance provider
+      hint: Enter the name of the insurance company or plan.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: procedure_name
-      label: Procedure Name
-      hint: null
+      name: member_id
+      label: Policy or member ID
+      hint: Enter the policy or member ID from the insurance card, if available.
       type: text
       options: []
       required: false
     - id: 5
+      name: date_of_service
+      label: Date of service
+      hint: Choose the date the service was provided.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: procedure_description
+      label: Service or procedure
+      hint: Describe the service or procedure being billed.
+      type: text
+      options: []
+      required: true
+    - id: 7
       name: charge_amount
-      label: Charge Amount
-      hint: null
+      label: Charge amount
+      hint: Enter the amount charged for the service before insurance adjustments.
       type: number
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 8
       name: insurance_coverage
-      label: Insurance Coverage
-      hint: null
+      label: Coverage level
+      hint: Choose whether this is the primary, secondary, or tertiary coverage for the service.
       type: select_one
       options:
       - Primary
       - Secondary
       - Tertiary
-      required: false
-    - id: 7
-      name: claim_status
-      label: Claim Status
-      hint: null
-      type: select_one
-      options:
-      - Paid
-      - Unpaid
-      - Pending
-      required: false
-    - id: 8
+      required: true
+    - id: 9
+      name: billing_provider
+      label: Billing provider
+      hint: Enter the provider, facility, or practice responsible for billing.
+      type: text
+      options: []
+      required: true
+    - id: 10
       name: submission_date
-      label: Submission Date
-      hint: null
+      label: Claim submission date
+      hint: Enter the date the claim was submitted to the insurer, if it has been submitted.
       type: date
       options: []
       required: false
-    - id: 9
-      name: billing_provider
-      label: Billing Provider
-      hint: null
+    - id: 11
+      name: claim_id
+      label: Claim ID
+      hint: Enter the insurer's claim or reference number, if available.
       type: text
       options: []
       required: false
-    - id: 10
-      name: claim_id
-      label: Claim ID
-      hint: null
+    - id: 12
+      name: claim_status
+      label: Claim status
+      hint: Choose the current status of the claim.
+      type: select_one
+      options:
+      - Pending
+      - Submitted
+      - Paid
+      - Denied
+      - In appeal
+      required: true
+    - id: 13
+      name: billing_notes
+      label: Billing notes
+      hint: Add any notes relevant to the claim or its resolution.
       type: text
       options: []
       required: false

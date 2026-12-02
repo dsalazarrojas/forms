@@ -1,147 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: customer_account_application_form
+    title: Business Customer Account Application
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name, as it should appear on the account.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name, as it should appear on the account.
       type: text
       options: []
       required: true
     - id: 3
       name: company
       label: Company Name
-      hint: null
+      hint: The legal or trading name of the company the account is for.
       type: text
       options: []
       required: true
     - id: 4
-      name: contact_email
-      label: Email
-      hint: null
-      type: email
+      name: job_title
+      label: Your Job Title
+      hint: Your role at the company, so we can confirm you are authorized to request the account.
+      type: text
       options: []
       required: true
     - id: 5
-      name: address
-      label: Address
-      hint: null
+      name: department
+      label: Department
+      hint: The team or department you work in, if your company uses them.
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: contact_email
+      label: Work Email Address
+      hint: Account confirmation and sign-in details will be sent here.
+      type: email
       options: []
       required: true
     - id: 7
-      name: job_title
-      label: Job Title
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A direct line we can call if we need to verify anything on the application.
       type: text
       options: []
       required: true
     - id: 8
-      name: department
-      label: Department
-      hint: null
+      name: address
+      label: Billing Address
+      hint: Street, city, state or province, and postal code, exactly as invoices should show it.
       type: text
       options: []
       required: true
     - id: 9
-      name: supervisor_email
-      label: Supervisor Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 10
-      name: manager
-      label: Manager
-      hint: null
+      name: account_use
+      label: Primary Use Of This Account
+      hint: Pick the main thing you will use the account for. Choose Other if none of these fit.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Placing Purchase Orders
+      - Requesting Quotes
+      - Tracking Orders And Invoices
+      - Downloading Statements And Documents
+      - Other
+      required: true
+    - id: 10
+      name: order_volume
+      label: Expected Monthly Order Volume
+      hint: A rough estimate only. It helps us set the right service level for your account.
+      type: select_one
+      options:
+      - 1-5 Orders
+      - 6-20 Orders
+      - 21-50 Orders
+      - More Than 50 Orders
       required: false
     - id: 11
-      name: job_title_supervisor
-      label: Supervisor Job Title
-      hint: null
+      name: existing_customer_number
+      label: Existing Customer Number
+      hint: If your company has ordered from us before, enter the customer number so we can link records.
       type: text
       options: []
       required: false
     - id: 12
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: manager_name
+      label: Approving Manager Name
+      hint: The manager at your company who approved this account request, if one is needed.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 13
-      name: date_of_hiring
-      label: Date of Hiring
-      hint: null
-      type: date
+      name: supervisor_email
+      label: Approving Manager Email
+      hint: We will email a copy of the application to this address for their records.
+      type: email
       options: []
       required: false
     - id: 14
-      name: date_prophets
-      label: Date Prophets
-      hint: null
-      type: date
-      options: []
+      name: marketing_consent
+      label: Product News And Updates
+      hint: Occasional emails about products, pricing, and service changes. You can unsubscribe at any time.
+      type: select_one
+      options:
+      - 'Yes, Send Me Updates'
+      - No Thanks
       required: false
     - id: 15
-      name: date_of_hiring_prophets
-      label: Date of Hiring Prophets
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: terms_acceptance
+      label: Terms Of Service Acceptance
+      hint: We cannot open the account unless the current terms are accepted.
+      type: select_one
+      options:
+      - I Agree To The Terms Of Service And Privacy Policy
+      - I Do Not Agree (Application Cannot Be Processed)
+      required: true
     - id: 16
-      name: job_title_prophet
-      label: Prophet Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: date_of_hiring_manager
-      label: Date of Hiring Manager
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: date_of_hire_manager
-      label: Date of Hire Manager
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: job_title_manager
-      label: Manager Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: job_title_assistant
-      label: Assistant Job Title
-      hint: null
+      name: additional_notes
+      label: Anything Else We Should Know
+      hint: Optional. For example, expected first-order timing, special invoicing needs, or a question for our team.
       type: text
       options: []
       required: false

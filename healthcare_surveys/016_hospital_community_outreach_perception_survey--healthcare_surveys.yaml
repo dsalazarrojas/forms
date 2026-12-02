@@ -4,106 +4,125 @@ inputSchema:
     title: Hospital Community Outreach Perception Survey
     pages:
     - id: 1
-      name: community_outreach_page
-      label: community_outreach
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: services_page
-      label: services_used
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 3
-      name: service_satisfaction_page
-      label: service_satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: service_satisfaction_page
-      label: question4
-      hint: null
+      name: respondent_relationship
+      label: Your Relationship to the Hospital
+      hint: Choose the option that best describes how you relate to the hospital.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Patient or family member
+      - Local resident
+      - Community organization
+      - Hospital staff or volunteer
+      required: true
+    - id: 2
+      name: program_awareness
+      label: Are You Aware of the Hospital's Community Outreach Programs?
+      hint: Select Yes if you know about any of the hospital's community health programs.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 3
+      name: how_did_you_hear
+      label: How Did You Hear About Our Outreach Programs?
+      hint: Select all the ways you learned about the hospital's outreach programs.
+      type: select_multiple
+      options:
+      - Social media
+      - Local news or media
+      - Word of mouth
+      - Hospital website
+      - Community event
+      - Other
+      required: false
+    - id: 4
+      name: services_used
+      label: Which Outreach Services Have You Used?
+      hint: Select all services you have attended or used.
+      type: select_multiple
+      options:
+      - Health screenings
+      - Free clinics or checkups
+      - Health education workshops
+      - Nutrition programs
+      - Community health fairs
+      - Other
       required: false
     - id: 5
-      name: feedback_page
-      label: feedback
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: relevance_rating
+      label: How Relevant Are These Programs to Your Community's Needs?
+      hint: Rate how well the outreach programs address local needs.
+      type: select_one
+      options:
+      - Very relevant
+      - Somewhat relevant
+      - Neutral
+      - Not very relevant
+      - Not at all relevant
+      required: true
     - id: 6
-      name: contact_page
-      label: contact
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: satisfaction_rating
+      label: How Satisfied Are You With the Outreach Services?
+      hint: Rate your overall satisfaction with the services you have used.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
     - id: 7
-      name: contact_page
-      label: contact_number
-      hint: null
+      name: future_participation
+      label: How Likely Are You to Participate in Future Outreach Programs?
+      hint: Tell us how likely you are to join future programs.
+      type: select_one
+      options:
+      - Very likely
+      - Likely
+      - Not sure
+      - Unlikely
+      - Very unlikely
+      required: true
+    - id: 8
+      name: improvements
+      label: What Could the Hospital Improve in Its Outreach Programs?
+      hint: Share any suggestions for improving outreach programs.
       type: text
       options: []
       required: false
-    - id: 8
-      name: survey_page
-      label: how_did_you_hear
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
     - id: 9
-      name: how_did_you_hear_page
-      label: question9
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 10
-      name: demographic_page
-      label: demographic
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 11
-      name: demographic_page
-      label: question11
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 12
-      name: demographic_page
-      label: question12
-      hint: null
-      type: note
+      name: feedback
+      label: Additional Feedback or Comments
+      hint: Use this space for any other feedback about the hospital's community outreach.
+      type: text
       options: []
       required: false
-    - id: 13
-      name: demographic_page
-      label: question13
-      hint: null
+    - id: 10
+      name: age_range
+      label: Age Range
+      hint: Optional. Select your age range.
+      type: select_one
+      options:
+      - Under 18
+      - 18-34
+      - 35-54
+      - 55-64
+      - 65 or older
+      - Prefer not to say
+      required: false
+    - id: 11
+      name: email
+      label: Email Address
+      hint: Optional. Enter your email if you are willing to be contacted about follow-up discussions.
+      type: email
+      options: []
+      required: false
+    - id: 12
+      name: contact_number
+      label: Phone Number
+      hint: Optional. Enter a phone number if you prefer to be contacted by phone.
       type: text
       options: []
       required: false

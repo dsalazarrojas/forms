@@ -1,78 +1,39 @@
 # Girl Scout Interest Form - Help Guide
+
 ## Purpose
-This form is used to collect information from Girl Scouts for various purposes, such as tracking their interest in activities, teams, or squads. The form is part of a larger system that allows Girl Scout leaders to manage and organize their troops and teams.
+
+This form lets families express interest in joining a Girl Scout troop and share the details troop leaders need to follow up. It collects the scout's name and grade, contact information for the parent or guardian, the troop the family is interested in, and the activities the scout would like to try. Troop leaders use the responses to contact interested families, place scouts in the right troop, and plan meetings around the activities and times families prefer.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your first name in the "First name" field.
-2. Fill in your last name in the "Last name" field.
-3. Enter your email address in the "Email address" field.
-4. Enter your contact phone number in the "Phone" field.
-5. Select your grade level from the "Grade level" field.
-6. Select the name of the troop you are interested in joining.
-7. If applicable, select your grade level within the troop.
-8. If applicable, select your grade level within the squad.
-9. If applicable, select your grade level on the team.
-10. If applicable, select your grade level within the squad tight.
-11. If applicable, select your grade level within the troop tight.
-12. If applicable, select your grade level within the ohana.
-13. If applicable, select your grade level within the koa.
-14. If applicable, select your grade level within the aloha.
-15. If applicable, select your grade level within the mahina.
-16. If applicable, select your grade level within the mahina tight.
-17. If applicable, select your grade level within the tight aloha.
-18. If applicable, select your grade level within the aloha tight.
-19. If applicable, select your grade level within the squad aloha.
-20. If applicable, select your grade level within the aloha 2.
-21. If applicable, select your grade level within the tight 2.
-22. If applicable, select your grade level within the aloha tight 2.
-23. If applicable, select your grade level within the koa tight.
-24. If applicable, select your grade level within the ohana tight.
-25. Select your grade level from the "Grade" field.
-26. Enter your troop ID if applicable.
-27. Enter your grade ID if applicable.
-28. Enter your squad ID if applicable.
-29. Enter your team ID if applicable.
-30. Enter your grade level ID if applicable.
-31. Enter your grade level ID 2 if applicable.
-32. Review your answers for accuracy and completeness.
-32. Submit the form once you're finished.
+1. Fill out the form with accurate information for each field.
+2. Review your answers before submitting the form.
+3. Ensure all required fields are filled.
+4. Submit the completed form.
 
 ## Field-by-Field Explanation
 
-* **First name** (`First name`, `text`, required/optional): Enter your first name.
-* **Last name** (`Last name`, `text`, required/optional): Enter your last name.
-* **Email address** (`Email address`, `email`, required/optional): Enter your email address.
-* **Phone** (`Phone`, `text`, required/optional): Enter your contact phone number.
-* **Grade level** (`Grade level`, `number`, required/optional): Select your grade level.
-* **Troop name** (`Troop name`, `text`, required/optional): Select the name of the troop you are interested in joining.
-* **Grade level in troop** (`Grade level in troop`, `number`, required/optional): If applicable, select your grade level within the troop.
-* **Grade level in squad** (`Grade level in squad`, `number`, required/optional): If applicable, select your grade level within the squad.
-* **Grade level on team** (`Grade level on team`, `number`, required/optional): If applicable, select your grade level on the team.
-* **Grade level in squad tight** (`Grade level in squad tight`, `number`, required/optional): If applicable, select your grade level within the squad tight.
-* **Grade level in troop tight** (`Grade level in troop tight`, `number`, required/optional): If applicable, select your grade level within the troop tight.
-* **Grade level in ohana** (`Grade level in ohana`, `number`, required/optional): If applicable, select your grade level within the ohana.
-* **Grade level in koa** (`Grade level in koa`, `number`, required/optional): If applicable, select your grade level within the koa.
-* **Grade level in aloha** (`Grade level in aloha`, `number`, required/optional): If applicable, select your grade level within the aloha.
-* **Grade level in mahina** (`Grade level in mahina`, `number`, required/optional): If applicable, select your grade level within the mahina.
-* **Grade level in mahina tight** (`Grade level in mahina tight`, `number`, required/optional): If applicable, select your grade level within the mahina tight.
-* **Grade level in tight aloha** (`Grade level in tight aloha`, `number`, required/optional): If applicable, select your grade level within the tight aloha.
-* **Grade level in aloha tight** (`Grade level in aloha tight`, `number`, required/optional): If applicable, select your grade level within the aloha tight.
-* **Grade level in squad aloha** (`Grade level in squad aloha`, `number`, required/optional): If applicable, select your grade level within the squad aloha.
-* **Grade Level Aloha 2** (`Grade Level Aloha 2`, `number`, required/optional): If applicable, select your grade level within the aloha 2.
-* **Grade Level Tight 2** (`Grade Level Tight 2`, `number`, required/optional): If applicable, select your grade level within the tight 2.
-* **Grade Level Aloha Tight 2** (`Grade Level Aloha Tight 2`, `number`, required/optional): If applicable, select your grade level within the aloha tight 2.
-* **Grade level in koa tight** (`Grade level in koa tight`, `number`, required/optional): If applicable, select your grade level within the koa tight.
-* **Grade level in ohana tight** (`Grade level in ohana tight`, `number`, required/optional): If applicable, select your grade level within the ohana tight.
-* **Grade** (`Grade`, `number`, required/optional): Select your grade level.
-* **Troop id** (`Troop id`, `number`, required/optional): Enter your troop ID if applicable.
-* **Grade id** (`Grade id`, `number`, required/optional): Enter your grade ID if applicable.
-* **Squad id** (`Squad id`, `number`, required/optional): Enter your squad ID if applicable.
-* **Team id** (`Team id`, `number`, required/optional): Enter your team ID if applicable.
-* **Grade level id** (`Grade level id`, `number`, required/optional): Enter your grade level ID if applicable.
-* **Grade level id 2** (`Grade level id 2`, `number`, required/optional): Enter your grade level ID 2 if applicable.
-* **Review** (no label, no type, no required/optional): Review your answers for accuracy and completeness.
-* **Submit** (no label, no type, no required/optional): Submit the form once you're finished.
+- **Scout's First Name** (`first_name`, text, required): Enter the scout's legal first name.
+- **Scout's Last Name** (`last_name`, text, required): Enter the scout's legal last name.
+- **Current Grade** (`grade_level`, number, required): Enter the grade the scout will be in for the upcoming school year. If the scout is a younger sibling not yet in school, enter 0.
+- **Troop Name** (`troop_name`, text, optional): Enter the name of the troop you are interested in joining, if you know it. Leave blank if you don't know the troop yet.
+- **Parent or Guardian Email** (`email_address`, email, required): Enter the email where the family can be reached. Troop leaders will use this address for the first follow-up.
+- **Parent or Guardian Phone** (`contact_phone`, text, required): Enter a phone number where the family can be reached.
+- **Activities of Interest** (`interest_activities`, select_multiple, optional): Select all activities the scout would like to try. This helps leaders match the scout to a troop that offers those activities.
+- **Previous Girl Scout Experience** (`previous_experience`, text, optional): Tell us about any past Girl Scout or scouting experience, or write None if the scout is new.
+- **Preferred Meeting Time** (`meeting_preference`, select_one, optional): Select the time that works best for the family so the leader can suggest a troop that meets then.
+- **How Did You Hear About Us** (`how_did_you_hear`, select_one, optional): Select how the family heard about Girl Scouts. This helps the council understand which outreach efforts work.
+- **Questions or Comments** (`additional_comments`, text, optional): Share any questions, comments, or details the troop leader should know.
+- **Permission to Contact** (`contact_consent`, select_one, required): Confirm that a troop leader may contact the family about joining. If you select No, the form will not be processed for outreach.
+- **Date of Inquiry** (`signup_date`, date, required): Enter today's date.
 
-Note: This help guide provides a detailed explanation of each field, assuming that all fields are applicable. If a field is not applicable, please disregard its corresponding explanation.
+## Before publishing
+
+- **Confirm who fills out this form**: Interest forms for minors are normally completed by a parent or guardian. Label the form and the contact fields accordingly, and confirm the required fields match your council's family-follow-up workflow.
+- **Collect only what you need**: This form asks for name, grade, and family contact information — keep it that way and don't add sensitive details (such as health or income data) unless your council's privacy rules require it. Restrict who can view submissions.
+- **Honor the consent choice**: Make the "No, do not contact us" option block submission or route it to a do-not-contact list, so families who decline contact are not contacted.
+- **Keep activity and meeting options current**: The activity list and meeting-time options are examples. Update them to reflect what your local council actually offers before publishing.
+- **Add an age-appropriate statement**: Consider noting that Girl Scout membership is open to all girls and that this is an expression of interest, not a membership registration.
+- **This is a template, not a council form**: Review it with your local Girl Scout council to confirm it aligns with their enrollment, privacy, and safety policies before you use it.
+
+Note: This help guide is based on the provided YAML fields, and explanations are provided for every field to make the user understand the purpose and usage of each field.

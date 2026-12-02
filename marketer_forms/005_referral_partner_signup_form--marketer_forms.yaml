@@ -1,186 +1,106 @@
 inputSchema:
   type: object
   properties:
-    title: referral_partner_signup_form
+    title: Referral Partner Signup Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name.
       type: text
       options: []
       required: true
     - id: 3
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: email
       label: Email
-      hint: null
+      hint: We will send your partner agreement and updates to this address.
       type: email
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: phone
       label: Phone
-      hint: null
+      hint: Enter your phone number including the area code.
       type: text
       options: []
       required: true
+    - id: 5
+      name: company
+      label: Company
+      hint: Optional. Enter your company name if you are signing up on behalf of one.
+      type: text
+      options: []
+      required: false
     - id: 6
       name: job_title
       label: Job Title
-      hint: null
+      hint: Optional. Enter your job title.
       type: text
       options: []
       required: false
     - id: 7
-      name: job_description
-      label: Job Description
-      hint: null
+      name: company_type
+      label: Company Type
+      hint: Optional. Describe your company (e.g., agency, consultancy, reseller).
       type: text
       options: []
       required: false
     - id: 8
-      name: job_title_role
-      label: Job Title Role
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: company_type
-      label: Company Type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: partner_type
       label: Partner Type
-      hint: null
-      type: select_multiple
+      hint: Select how you would like to partner with us.
+      type: select_one
       options:
       - Reseller
       - Affiliate
       - Other
       required: true
-    - id: 11
+    - id: 9
       name: location
       label: Location
-      hint: null
+      hint: Enter your city and state or country.
       type: text
       options: []
       required: true
-    - id: 12
+    - id: 10
       name: website
       label: Website
-      hint: null
+      hint: Optional. Enter your website URL.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: linkedin
+      label: LinkedIn Profile
+      hint: Optional. Enter your LinkedIn profile URL.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: twitter
+      label: Twitter Profile
+      hint: Optional. Enter your Twitter profile URL.
       type: text
       options: []
       required: false
     - id: 13
-      name: linkedin
-      label: LinkedIn
-      hint: null
+      name: referral_url
+      label: Referral URL
+      hint: Optional. Enter the URL you plan to use for referrals.
       type: text
       options: []
       required: false
     - id: 14
-      name: twitter
-      label: Twitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: referral_url
-      label: Referral URL
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: partner_status
-      label: Partner Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: true
-    - id: 17
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: created_at_time
-      label: Created At Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: updated_at_time
-      label: Updated At Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
       name: notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Optional. Tell us anything else we should know about your referral activity.
       type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: date
       options: []
       required: false

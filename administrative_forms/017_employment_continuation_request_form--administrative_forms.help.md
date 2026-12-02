@@ -1,37 +1,34 @@
-# employment_continuation_request_form - Help Guide
+# Employment Continuation Request Form - Help Guide
 
 ## Purpose
-The "employment_continuation_request_form" is used to request employment continuation, which is a process that involves ongoing employment status. This form is likely used by employees to provide essential information for their employment continuation, such as employment details, dates, and reasons for leaving or requesting termination.
+This form lets an employee request to continue their employment when their current employment or contract is scheduled to end — for example, a contract renewal, a return from leave, or continuation after a reorganization. It collects the employee's details, current and requested dates, the reason for the request, and the employee's signature, and provides an approval section for the manager. It is filled out by an employee, then reviewed and signed by their manager.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your personal details, including your employment start date and department.
-2. Select the reason for leaving, which may be due to relocation, career change, retirement, or other reasons.
-3. Provide your contact information and manager's contact information.
-4. Select the reason for requesting termination, which may be due to unemployment, redundancy, or other reasons.
-5. Sign and date the form, both as the employee and the manager.
+1. Enter your name, employee ID (optional), department, job title, and work location (optional).
+2. Enter your employment start date (optional) and the date your current employment or contract is scheduled to end.
+3. Enter the date you are requesting employment to continue from, and select the reason for the request.
+4. Add any request details and attach supporting documents if needed (both optional).
+5. Sign and date the form, then submit it to your manager. The manager completes the approval section.
 
 ## Field-by-Field Explanation
 
-* **Employee Details** (`employee_details`): Enter your personal details, such as your name and employment start date.
-* **Department** (`department`): Select the department where you work, such as HR, Sales, Marketing, or IT. This field is required.
-* **Location** (`location`): Enter your working location, which is not required but can provide useful context.
-* **Job Title** (`job_title`): Enter your current job title, which is not required but can provide essential information.
-* **Reason for Leaving** (`reason_for_leaving`): Select the reason for leaving, which may be due to relocation, career change, retirement, or other reasons. This field is required.
-* **Reason for Requesting Termination** (`reason_for_requesting_termination`): Select the reason for requesting termination, which may be due to unemployment, redundancy, or other reasons. This field is required.
-* **Supporting Documents** (`supporting_documents`): Provide any supporting documents that may be necessary for your employment continuation, such as references or certificates.
-* **Employee Signature** (`employee_signature`): Sign and date the form as the employee.
-* **Manager Details**:
-	+ **Manager Name** (`manager_name`): Enter your manager's name.
-	+ **Manager Contact Number** (`manager_contact_number`): Enter your manager's contact number.
-	+ **Manager Email** (`manager_email`): Enter your manager's email address.
-	+ **Manager Department** (`manager_department`): Select your manager's department.
-	+ **Manager Job Title** (`manager_job_title`): Enter your manager's job title.
-* **Date of Last Evaluation** (`date_of_last_evaluation`): Enter the date of your last evaluation, which is not required but can provide useful context.
-* **Supporting Documents for Manager** (`supporting_documents`): Provide any supporting documents that may be necessary for your manager's verification, such as references or certificates.
+* **Employee Name** - Your full legal name.
+* **Employee ID** - Optional. Your employee or payroll ID.
+* **Department** - The department you work in.
+* **Job Title** - Your current job title.
+* **Work Location** - Optional. Your primary work location.
+* **Employment Start Date** - Optional. When your current employment began.
+* **Current Employment End Date** - When your current employment or contract is scheduled to end.
+* **Requested Continuation Start Date** - The date you want employment to continue from.
+* **Reason for Request** - The reason for the request: contract renewal, return from leave, reorganization continuation, or other.
+* **Request Details** - Optional. The circumstances behind your request.
+* **Supporting Documents** - Optional. Contract, leave paperwork, or other references.
+* **Employee Signature** - Your typed full name, confirming the information is accurate.
+* **Employee Signature Date** - Today's date.
+* **Manager Name** - Optional. The manager or approver.
+* **Manager Email** - Optional. The manager's email for approval routing.
+* **Manager Signature** - The manager's typed full name, for approval use.
+* **Manager Signature Date** - The date of approval.
 
-## Tips
-* Make sure to fill in all required fields accurately and completely.
-* Review the form carefully before submitting it to avoid any errors or inconsistencies.
-* If you have any questions or concerns, please contact your HR department or manager for assistance.
+## Before Publishing
+This form captures employment and personal information, so keep it in a private, access-controlled system and do not publish submissions. Submitting this form is a request, not a decision: it does not guarantee continued employment, renewed benefits, or a new contract, and it does not create a legal obligation for the employer — make that clear to employees. A typed name is an acknowledgment, not a legally binding electronic signature; if your jurisdiction or policy requires a formal signature or witness, use your organization's approved signing process instead. Do not present this form as satisfying any specific employment-law requirement (such as notice, redundancy, or leave statutes); consult your HR or legal team before routing it into formal processes. Only the employee section is required for submission — the manager section is for the approval workflow.

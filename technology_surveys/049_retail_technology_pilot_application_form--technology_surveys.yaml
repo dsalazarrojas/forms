@@ -1,186 +1,157 @@
 inputSchema:
   type: object
   properties:
-    title: retail-technology-pilot-application-form
+    title: Retail Technology Pilot Application Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: retailer
-      label: retailer
-      hint: null
+      label: Retailer Name
+      hint: Enter the legal or trading name of your retail business.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: objective
-      label: objective
-      hint: null
+      label: Pilot Objective
+      hint: Describe what you hope to achieve by participating in this pilot.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: supporting_documents
+      label: Supporting Document Links
+      hint: Optional. Paste links to any supporting documents such as floor plans or product listings.
       type: text
       options: []
       required: false
     - id: 4
-      name: supporting_documents
-      label: supporting documents
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: solution_details
-      label: solution details
-      hint: null
+      label: Solution Details
+      hint: Describe the technology solution you want to pilot, including how it would work in your store.
       type: text
       options: []
       required: true
-    - id: 6
+    - id: 5
       name: solution_image
-      label: solution image
-      hint: null
+      label: Solution Image Link
+      hint: Optional. Paste a link to an image of the solution.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: solution_url
+      label: Solution Website Link
+      hint: Optional. Paste a link to the solution's product page.
       type: text
       options: []
       required: false
     - id: 7
-      name: solution_url
-      label: solution url
-      hint: null
+      name: retailer_notes
+      label: Retailer Notes
+      hint: Optional. Add any notes about your business or store that support the application.
       type: text
       options: []
       required: false
     - id: 8
-      name: retailer_notes
-      label: retailer notes
-      hint: null
+      name: objective_notes
+      label: Objective Notes
+      hint: Optional. Add further detail about the problem or goal behind this pilot.
       type: text
       options: []
       required: false
     - id: 9
-      name: objective_notes
-      label: objective notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
       name: solution_benefits
-      label: solution benefits
-      hint: null
+      label: Expected Benefits
+      hint: Describe the benefits you expect, such as faster checkout or lower losses.
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 10
       name: solution_costs
-      label: solution costs
-      hint: null
+      label: Expected Costs
+      hint: Describe the expected costs, including hardware, software, and staff training.
       type: text
       options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 11
       name: solution_deployment_time
-      label: solution deployment time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: vendor_info
-      label: vendor information
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: vendor_contact
-      label: vendor contact
-      hint: null
+      label: Expected Deployment Timeframe
+      hint: Estimate how long it would take to deploy the solution in your store.
       type: select_one
       options:
-      - Option A
-      - Option B
-      - Option C
+      - Under 1 Month
+      - 1 to 3 Months
+      - 3 to 6 Months
+      - More Than 6 Months
+      required: true
+    - id: 12
+      name: vendor_contact
+      label: Vendor Contact
+      hint: Select the best way to reach the vendor about this pilot.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Website
+      - In Person
       required: false
-    - id: 15
+    - id: 13
       name: vendor_email
-      label: vendor email
-      hint: null
+      label: Vendor Email
+      hint: Optional. Enter the vendor's email address.
       type: email
       options: []
       required: false
-    - id: 16
+    - id: 14
       name: vendor_phone
-      label: vendor phone
-      hint: null
+      label: Vendor Phone
+      hint: Optional. Enter the vendor's phone number.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: vendor_address
+      label: Vendor Address
+      hint: Optional. Enter the vendor's street address.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: vendor_url
+      label: Vendor Website Link
+      hint: Optional. Paste a link to the vendor's website.
       type: text
       options: []
       required: false
     - id: 17
-      name: vendor_address
-      label: vendor address
-      hint: null
+      name: vendor_notes
+      label: Vendor Notes
+      hint: Optional. Add any notes about the vendor or their solution.
       type: text
       options: []
       required: false
     - id: 18
-      name: vendor_url
-      label: vendor url
-      hint: null
+      name: vendor_image
+      label: Vendor Image Link
+      hint: Optional. Paste a link to an image of the vendor or their product.
       type: text
       options: []
       required: false
     - id: 19
-      name: vendor_notes
-      label: vendor notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: vendor_image
-      label: vendor image
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: vendor_url_2
-      label: vendor url 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: retailer_agreement
-      label: retailer agreement
-      hint: null
+      label: Pilot Agreements
+      hint: Select each pilot condition you agree to before submitting your application.
       type: select_multiple
       options:
-      - Option A
-      - Option B
-      - Option C
-      required: false
-    - id: 23
-      name: retailer_notes
-      label: retailer notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: form_footer
-      label: Form Footer
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
+      - I agree to participate in the pilot
+      - I agree to provide feedback during the pilot
+      - I agree to the data-sharing terms
+      - I agree to the evaluation period
+      required: true
+    - id: 20
       name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Optional. Add anything else the review team should know.
       type: text
       options: []
       required: false

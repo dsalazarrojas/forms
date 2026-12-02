@@ -1,37 +1,40 @@
-# invisible_bead_extension_consultation_form - Help Guide
+# Invisible Bead Extension Consultation - Help Guide
+
 ## Purpose
-The invisible bead extension consultation form is a form designed to collect information from customers about their hair and personal preferences to provide them with accurate and personalized hair extension services.
+
+This form books your consultation for invisible bead hair extensions at our studio. It tells your stylist your current hair type, length, color, and treatment history so they can recommend the right method and shade match before any installation happens. Your contact details let us confirm the appointment and send preparation tips.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Enter your first name in the "First Name" field.
-2. Enter your last name in the "Last Name" field.
-3. Enter your email address in the "Email" field. Please ensure that it is a valid email address.
-4. Enter your phone number in the "Phone" field.
-5. Enter any relevant user notes in the "User Notes" field (optional).
-6. Select your hair type from the options.
-7. Enter your hair length in the text field.
-8. Enter your hair color in the text field.
-9. Select your hair style from the options.
-10. Enter your hair history in the text field.
-11. Enter any preferences you have for your hair extension in the text field.
-12. If you have any allergies, please enter them in the "Allergies" field. (optional)
-13. If you have any medications, please enter them in the "Medications" field. (optional)
+1. Enter your **First Name**, **Last Name**, **Email Address**, and **Phone Number**.
+2. Read the **About Your Consultation** note so you know how to arrive prepared.
+3. Select your natural **Hair Type**.
+4. Describe your **Current Hair Length** and **Hair Color**, including any highlights or dye.
+5. Tell us **How You Usually Wear Your Hair** and your **Hair History** for the past year.
+6. Explain **What Do You Want From Your Extensions?** — your length, volume, and style goals.
+7. Add any **Allergies** or **Medications or Hair Concerns** we should know about.
 
 ## Field-by-Field Explanation
 
-* **First Name** (required): Enter your first name as it is spelled.
-* **Last Name** (required): Enter your last name as it is spelled.
-* **Email** (required): Enter a valid email address that we can use to contact you.
-* **Phone** (required): Enter your phone number that we can use to contact you.
-* **User Notes** (optional): Enter any additional information that you would like to share with us.
-* **Hair Type** (required): Select the type of hair that you have.
-* **Hair Length** (required): Enter the length of your hair.
-* **Hair Color** (required): Enter the color of your hair.
-* **Hair Style** (required): Select the style of your hair.
-* **Hair History** (required): Enter any relevant hair history information.
-* **Preferences** (required): Enter any preferences you have for your hair extension.
-* **Allergies** (optional): Enter any allergies that you have. If you have no allergies, please enter "none".
-* **Medications** (optional): Enter any medications that you are currently taking. If you have no medications, please enter "none".
+* **First Name / Last Name** (Text, Required): The name for your appointment record.
+* **Email Address** (Email, Required): Where we send your confirmed consultation time and prep instructions.
+* **Phone Number** (Text, Required): Used for reminders and fast questions on the day.
+* **About Your Consultation** (Note): Reminds you to arrive with dry, product-free hair so we can assess your natural color and parting.
+* **Hair Type** (Select One, Required): Straight, wavy, curly, or coily — whichever matches your natural texture.
+* **Current Hair Length** (Text, Required): A rough description such as chin, shoulder, or mid-back.
+* **Hair Color** (Text, Required): Your natural shade plus any color work, so we can match bead and strand shades.
+* **How You Usually Wear Your Hair** (Text, Required): Your everyday styling, which affects where beads can sit comfortably.
+* **Hair History** (Text, Required): Color, keratin, or chemical treatments from the past year that could affect installation.
+* **What Do You Want From Your Extensions?** (Text, Required): Your goals for length, volume, and overall look.
+* **Allergies** (Text, Optional): Especially reactions to metals, so your stylist can discuss suitable attachment options.
+* **Medications or Hair Concerns** (Text, Optional): Anything affecting your hair, such as thinning or shedding, that the stylist should factor in.
+
+## Tips
+
+- Be honest in the Hair History field — recent treatments change what methods will hold safely.
+- Bring reference photos of the length and color you want to your consultation.
+- If you are unsure of your hair type, pick the closest option and your stylist will confirm in person.
+
+## Before Publishing
+
+State your consultation fee policy (free, or credited toward the install) on the page where this form is embedded — this form does not collect payment or reserve exact time slots. Allergy and medication answers help your stylist prepare, but final suitability decisions should always be made by your stylist in person, so avoid publishing any guarantee that every client is a candidate for invisible bead extensions.

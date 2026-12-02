@@ -1,57 +1,69 @@
 inputSchema:
   type: object
   properties:
-    title: enquiry_form_template
+    title: Enquiry Form
     pages:
     - id: 1
-      name: contact_type
-      label: Contact Type
-      hint: null
-      type: select_multiple
-      options:
-      - Question
-      - Feedback
-      - Other
-      required: false
-    - id: 2
-      name: what_regards
-      label: What Regards
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name so we know who is writing.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: email
+      label: Email
+      hint: Your email address so we can reply to your enquiry.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: questions
-      label: Questions
-      hint: null
-      type: note
+      name: phone
+      label: Phone (Optional)
+      hint: A phone number only if you are happy for us to call you.
+      type: text
       options: []
       required: false
     - id: 4
-      name: questions
-      label: Questions
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: enquiry_type
+      label: Enquiry Type
+      hint: What kind of enquiry are you sending?
+      type: select_one
+      options:
+      - Question
+      - Feedback
+      - Request
+      - Complaint
+      - Other
+      required: true
     - id: 5
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: email
+      name: organization
+      label: Organization (Optional)
+      hint: Company or organization you represent, if this is a business enquiry.
+      type: text
       options: []
       required: false
     - id: 6
-      name: submitter_info
-      label: Submitter Info
-      hint: null
+      name: subject
+      label: Subject
+      hint: A short summary of your enquiry.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: submitter_info_2
-      label: Submitter Info 2
-      hint: null
+      name: message
+      label: Message
+      hint: Write your enquiry here, with as much detail as you need.
       type: text
       options: []
+      required: true
+    - id: 8
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: How would you prefer that we get back to you?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - No preference
       required: false

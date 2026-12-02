@@ -1,43 +1,36 @@
-# Retail Survey - Help Guide
+# Retail Store Visit Feedback Survey - Help Guide
+
 ## Purpose
-The purpose of this form is to collect information from customers about their visit to your retail store. This information will help us understand how to better serve our customers and improve our products.
+
+This survey collects feedback from customers about a recent visit to a retail store. It is used by shoppers to rate product availability, staff helpfulness, store presentation, and checkout experience so store management can identify what is working and where to improve service and merchandising.
 
 ## How To Complete This Form
 
-1. **Please fill out this form completely and honestly to provide us with valuable feedback.**
-2. **Use the options provided for each question to select your answers.**
-3. **Double-check your responses before submitting the form.**
+Select the date and location of your visit and answer the questions that apply to your experience. Leave your name blank if you prefer to stay anonymous, and add optional comments at the end. If you would like a follow-up, enter your email and give permission to be contacted.
 
 ## Field-by-Field Explanation
 
-* **Customer Name** (`customer_name`, text, required: false): Please enter your name as you would like it to be displayed on our records.
-* **Prophets Count** (`prophets_number`, number, required: false): This question is intended to measure how many prophets you have encountered during your visit.
-* **Price Range** (`price_range`, number, required: false): Please select the price range that best reflects your purchasing experience.
-* **Product Name** (`product_id`, select_multiple, required: false):
-	+ Choose all products that apply to your visit:
-		- Yes
-		- No
-* **Store Location** (`store_address`, select_one, required: false):
-	+ Choose where you shopped:
-		- Yes
-		- No
-* **Visit Date** (`visit_date`, date, required: false): Please enter the date of your visit in the format YYYY-MM-DD.
-* **Visit Time** (`visit_time`, time, required: false): Please enter the time of your visit in the format HH:MM AM/PM.
-* **Email** (`email`, email, required: false): If you'd like to be contacted, please enter your email address.
-* **Phone** (`phone`, text, required: false): If you'd like to be contacted, please enter your phone number.
-* **Store Manager Name** (`store_manager_name`, text, required: false): If you spoke with a store manager, please enter their name.
-* **Store Manager Email** (`store_manager_email`, email, required: false): If you'd like to be contacted by a store manager, please enter their email address.
-* **Store Manager Phone** (`store_manager_phone`, text, required: false): If you'd like to be contacted by a store manager, please enter their phone number.
-* **Store Location** (`store_location`, text, required: false): If you can remember the store's location, please enter it.
-* **Store City** (`store_city`, text, required: false): If you can remember the city where the store is located, please enter it.
-* **Store State** (`store_state`, text, required: false): If you can remember the state where the store is located, please enter it.
-* **Store Zip** (`store_zip`, text, required: false): If you can remember the zip code where the store is located, please enter it.
-* **Product Type** (`product_type`, text, required: false): Please select the type of product(s) you were looking for.
-* **Price** (`price_range`, number, required: false): If you can remember the price range of the product(s) you purchased, please enter it.
-* **Rating** (`rating`, text, required: false): Please rate your overall experience (e.g., 1-5 stars).
-* **Note** (`note`, note, required: false): If you have any additional feedback or comments, please enter them here.
+* **Your Name** (`customer_name`, `text`, optional): Enter your name or leave blank for an anonymous response.
+* **Date of Visit** (`visit_date`, `date`, required): The date your visit took place.
+* **Time of Visit** (`visit_time`, `time`, optional): Approximate time you were in the store.
+* **Store Location Visited** (`store_location`, `text`, required): The specific store name or address so feedback can be routed correctly.
+* **Purpose of Your Visit** (`visit_purpose`, `select_one`, optional): Choose browsing, purchase, return or exchange, inquiry, or other.
+* **Product Category** (`product_category`, `select_one`, optional): The type of product you were shopping for.
+* **Did You Find What You Were Looking For?** (`product_availability`, `select_one`, required): Indicate whether the item was fully available, partially available, or not found.
+* **How Helpful Was the Staff?** (`staff_helpfulness`, `select_one`, optional): Rate staff assistance, including "Did not interact with staff" if applicable.
+* **How Would You Rate Store Cleanliness and Organization?** (`store_cleanliness`, `select_one`, optional): Rate the appearance and organization of the sales floor.
+* **How Was Your Checkout Experience?** (`checkout_experience`, `select_one`, optional): Rate speed and friendliness at the register.
+* **Overall Experience Rating** (`overall_rating`, `select_one`, required): Your overall rating from 5 (Excellent) to 1 (Poor).
+* **How Likely Are You to Return?** (`likelihood_to_return`, `select_one`, optional): Indicate your likelihood of shopping at this location again.
+* **Additional Comments or Suggestions** (`additional_comments`, `text`, optional): Any specific praise, problems, or ideas for improvement.
+* **Email Address for Follow-Up** (`email`, `email`, optional): Provide an email only if you want a response.
+* **May We Contact You About Your Feedback?** (`contact_consent`, `select_one`, optional): Give explicit permission before the store contacts you.
 
 ## Tips
-* Please keep your responses concise and honest.
-* If you're unsure about any question, please answer "Not Applicable" or "Not Sure".
-* If you have any further questions or need help, please don't hesitate to contact us.
+
+* Be specific in comments — mentioning the department, product, or time of day makes feedback more actionable than a general rating alone.
+* If you had no interaction with staff or did not go through checkout, use the "Did not interact" or skip those items rather than guessing.
+
+## Before Publishing
+
+This is a customer feedback survey, not a purchase record or complaint resolution system. Review the store list and product categories so they match the locations you actually operate, and keep the response anonymous by default — only contact respondents who opt in via the consent question. Do not promise discounts, refunds, or follow-up actions in the form itself unless you have a process to deliver them. Retain feedback according to your data retention policy and avoid collecting payment or loyalty-card numbers here.

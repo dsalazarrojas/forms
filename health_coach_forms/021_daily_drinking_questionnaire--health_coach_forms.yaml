@@ -4,51 +4,53 @@ inputSchema:
     title: Daily Drinking Questionnaire
     pages:
     - id: 1
-      name: '1'
+      name: daily_drinking
       label: Daily Drinking
-      hint: null
+      hint: A section for recording your alcohol intake so your health coach can review your patterns.
       type: text
       options: []
       required: false
     - id: 2
-      name: alcohol_consumption
-      label: How many drinks have you had today?
-      hint: null
-      type: text
+      name: tracking_date
+      label: Date
+      hint: The date you are recording your drinking for.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: alcohol_consumption_units
-      label: How many units of alcohol did you have?
-      hint: null
-      type: text
+      name: alcohol_consumption
+      label: Drinks Today
+      hint: Enter the number of standard drinks you had today.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: drinking_days_per_week
-      label: How many days per week do you drink alcohol?
-      hint: null
-      type: text
+      name: alcohol_consumption_units
+      label: Units of Alcohol
+      hint: If you prefer to track in alcohol units, enter the total units for today.
+      type: number
       options: []
       required: false
     - id: 5
-      name: drink_alcohol_to_prophets
-      label: Do you drink more than 7 drinks in one sitting?
-      hint: null
-      type: text
+      name: drinking_days_per_week
+      label: Days Per Week You Drink
+      hint: On average, how many days per week do you have at least one drink?
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: drink_alcohol_to_prophets_hint
-      label: None
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: large_amount_in_one_sitting
+      label: Large Amount in One Sitting
+      hint: In the past month, have you ever had a large amount of alcohol in a single sitting, such as more than 5 drinks?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
-      name: drink_alcohol_with_prophet
-      label: Do you drink with someone else?
-      hint: null
+      name: drinking_context
+      label: Who Do You Usually Drink With?
+      hint: Choose the option that best describes your usual drinking company.
       type: select_one
       options:
       - Alone
@@ -58,77 +60,45 @@ inputSchema:
       - With others
       required: false
     - id: 8
-      name: have_alcohol_with_food
-      label: Do you drink with food?
-      hint: null
+      name: drink_with_food
+      label: Do You Usually Drink With Food?
+      hint: Whether your drinking tends to happen with meals.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 9
-      name: drink_alcohol_to_get_drunk
-      label: Do you drink to get drunk?
-      hint: null
+      name: drink_to_get_drunk
+      label: Do You Sometimes Drink to Get Drunk?
+      hint: Whether intoxication is sometimes the goal when you drink.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 10
-      name: have_problem_drinking
-      label: Do you have any problems with your drinking?
-      hint: null
+      name: concerns_about_drinking
+      label: Do You Have Concerns About Your Drinking?
+      hint: Whether you have any worries about how much or how often you drink.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: drink_to_self_care
-      label: Do you drink for self-care?
-      hint: null
+      name: drink_to_cope
+      label: Do You Drink to Cope or Relax?
+      hint: Whether you find yourself drinking to manage stress, anxiety, or difficult feelings.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
-      name: drink_to_socialize
-      label: Do you drink to socialize?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 13
-      name: drink_alone
-      label: Do you drink alone?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 14
-      name: alcohol_consumption
-      label: How many drinks do you have?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: alcohol_consumption_units
-      label: How many units of alcohol do you have?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: drinking_days_per_week_hint
-      label: None
-      hint: null
-      type: text
+      name: notes
+      label: Additional Notes
+      hint: Anything about your drinking since the last check-in that you want your health coach to know.
+      type: note
       options: []
       required: false

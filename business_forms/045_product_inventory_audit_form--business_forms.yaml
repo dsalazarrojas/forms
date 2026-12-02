@@ -1,53 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: product_inventory_audit_form
+    title: Product Inventory Audit Form
     pages:
     - id: 1
-      name: product_inventory
-      label: Product_Inventory
-      hint: null
+      name: product_name
+      label: Product Name
+      hint: Enter the product name or SKU as listed in your inventory system.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: inventory_level
-      label: Inventory_Level
-      hint: null
+      name: inventory_location
+      label: Storage Location
+      hint: Enter the warehouse, shelf, or bin where this product is stored.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: counted_quantity
+      label: Counted Quantity
+      hint: Enter the physical count you observed during this audit, numbers only.
       type: number
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
+      name: system_quantity
+      label: System Quantity on Record
+      hint: Enter the quantity shown in your inventory system before the count.
+      type: number
+      options: []
+      required: true
+    - id: 5
       name: last_audit_date
-      label: Last_Audit_Date
-      hint: null
+      label: Last Audit Date
+      hint: Select the date the last audit was completed for this product.
       type: date
       options: []
       required: false
-    - id: 4
+    - id: 6
       name: audit_frequency
-      label: Audit_Frequency
-      hint: null
+      label: Audit Frequency
+      hint: Select how often this product is scheduled for audit.
       type: select_one
       options:
       - Daily
       - Weekly
       - Monthly
+      - Quarterly
+      - On Demand
       required: false
-    - id: 5
+    - id: 7
       name: audit_method
-      label: Audit_Method
-      hint: null
+      label: Audit Method
+      hint: Select all methods used for this audit.
       type: select_multiple
       options:
       - Physical Count
       - Cycle Count
-      - Periodic Count
+      - Spot Check
+      - Barcode Scan Verification
+      required: true
+    - id: 8
+      name: discrepancy_reason
+      label: Reason for Discrepancy
+      hint: If counts differ, briefly explain the likely cause or leave blank if they match.
+      type: text
+      options: []
       required: false
-    - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+    - id: 9
+      name: auditor_name
+      label: Auditor Name
+      hint: Enter the full name of the person who performed this count.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: audit_date
+      label: Audit Date
+      hint: Select the date this audit was performed.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: follow_up_action
+      label: Follow-Up Action Required
+      hint: Describe any recount, adjustment, or investigation needed, or write None.
+      type: text
       options: []
       required: false

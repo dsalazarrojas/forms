@@ -1,172 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: ferry_ticket_reservation_form
+    title: Ferry Ticket Reservation Form
     pages:
     - id: 1
-      name: form_id
-      label: form id
-      hint: null
+      name: departure_city
+      label: Departure City
+      hint: Enter the city where the ferry departs.
       type: text
       options: []
       required: true
     - id: 2
-      name: departure_city
-      label: departure city
-      hint: null
+      name: destination_city
+      label: Destination City
+      hint: Enter the city the ferry sails to.
       type: text
       options: []
       required: true
     - id: 3
-      name: departure_time
-      label: departure time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 4
-      name: destination_city
-      label: destination city
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: passenger_name
-      label: passenger name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: passenger_phone
-      label: passenger phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: passenger_email
-      label: passenger email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 8
-      name: ferry_type
-      label: ferry type
-      hint: null
-      type: select_one
-      options:
-      - ferry
-      - bus
-      - train
-      required: true
-    - id: 9
-      name: passenger_count
-      label: passenger count
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 10
       name: departure_date
-      label: departure date
-      hint: null
+      label: Departure Date
+      hint: Enter the date of the ferry departure.
       type: date
       options: []
       required: true
-    - id: 11
-      name: arrival_time
-      label: arrival time
-      hint: null
+    - id: 4
+      name: departure_time
+      label: Departure Time
+      hint: Select the scheduled departure time.
       type: time
       options: []
       required: true
-    - id: 12
-      name: ferry_schedule
-      label: ferry schedule
-      hint: null
-      type: note
+    - id: 5
+      name: arrival_time
+      label: Arrival Time
+      hint: Select the scheduled arrival time.
+      type: time
       options: []
       required: true
-    - id: 13
+    - id: 6
+      name: ferry_type
+      label: Ferry Type
+      hint: Select the type of ferry service for this reservation.
+      type: select_one
+      options:
+      - Standard Ferry
+      - Fast Ferry
+      - Vehicle Ferry
+      required: true
+    - id: 7
+      name: passenger_count
+      label: Number of Passengers
+      hint: Enter how many passengers this reservation covers.
+      type: number
+      options: []
+      required: true
+    - id: 8
       name: passenger_type
-      label: passenger type
-      hint: null
+      label: Passenger Type(s)
+      hint: Select the passenger categories included in this booking, for example adult and child.
       type: select_multiple
       options:
-      - adult
-      - child
-      - senior
+      - Adult
+      - Child
+      - Senior
       required: true
-    - id: 14
-      name: form_id
-      label: form id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: travel_agent_name
-      label: travel agent name
-      hint: null
+    - id: 9
+      name: passenger_name
+      label: Passenger Name
+      hint: Enter the full name of the primary passenger, or the names of all passengers.
       type: text
       options: []
       required: true
-    - id: 17
-      name: travel_agent_email
-      label: travel agent email
-      hint: null
+    - id: 10
+      name: passenger_phone
+      label: Passenger Phone
+      hint: Enter a contact phone number for the passenger.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: passenger_email
+      label: Passenger Email
+      hint: Enter the passenger's email so the booking confirmation can be sent.
       type: email
       options: []
       required: true
-    - id: 18
-      name: travel_agent_phone
-      label: travel agent phone
-      hint: null
+    - id: 12
+      name: travel_agent_name
+      label: Travel Agent Name
+      hint: Enter your name as the booking agent.
       type: text
       options: []
       required: true
-    - id: 19
+    - id: 13
+      name: travel_agent_email
+      label: Travel Agent Email
+      hint: Enter the email used for agent correspondence about this booking.
+      type: email
+      options: []
+      required: true
+    - id: 14
+      name: travel_agent_phone
+      label: Travel Agent Phone
+      hint: Enter the phone number where the agent can be reached.
+      type: text
+      options: []
+      required: true
+    - id: 15
       name: travel_agent_id
-      label: travel agent id
-      hint: null
+      label: Travel Agent ID
+      hint: Optional. Enter your agency or agent identification number.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: customer_name
+      label: Customer Name
+      hint: Optional. If the booking is made for a customer, enter their name.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: customer_phone
+      label: Customer Phone
+      hint: Optional. Enter the customer's phone number.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: customer_email
+      label: Customer Email
+      hint: Optional. Enter the customer's email if it differs from the passenger's.
+      type: email
+      options: []
+      required: false
+    - id: 19
+      name: customer_id
+      label: Customer ID
+      hint: Optional. Enter the customer's account or loyalty number.
       type: text
       options: []
       required: false
     - id: 20
-      name: customer_name
-      label: customer name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: customer_phone
-      label: customer phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: customer_email
-      label: customer email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 23
-      name: customer_id
-      label: customer id
-      hint: null
+      name: notes
+      label: Notes
+      hint: Optional. Add any special requests or booking notes.
       type: text
       options: []
       required: false

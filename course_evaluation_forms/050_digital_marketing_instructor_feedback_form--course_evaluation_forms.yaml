@@ -1,93 +1,104 @@
 inputSchema:
   type: object
   properties:
-    title: digital_marketing_instructor_feedback_form
+    title: Digital Marketing Instructor Feedback
     pages:
     - id: 1
       name: course_evaluation_form
-      label: Course Evaluation Form
-      hint: null
+      label: Topics Covered in Your Course
+      hint: Select everything your class covered - this helps us compare feedback across course versions.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - SEO
+      - Paid advertising
+      - Social media marketing
+      - Email marketing
+      - Analytics and reporting
+      - Content strategy
+      required: true
     - id: 2
       name: instructor_name
-      label: instructor_name
-      hint: null
+      label: Instructor's Name
+      hint: Who taught your sessions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: course_name
-      label: course_name
-      hint: null
+      label: Course Name or Cohort
+      hint: The course title and cohort or dates, e.g. Digital Marketing Basics, March evening cohort.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: feedback
-      label: feedback
-      hint: null
+      label: What Did Your Instructor Do Well?
+      hint: Teaching methods, examples, responsiveness, pacing - be specific so good work gets recognized.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: rating
-      label: rating
-      hint: null
+      label: Overall Instructor Rating (1-10)
+      hint: 1 means poor, 10 means exceptional. Rate the teaching, not the course content.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Optional - only used if you ask to be contacted about your feedback.
       type: email
       options: []
       required: false
     - id: 7
       name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      label: Would You Recommend This Instructor?
+      hint: Your likelihood of recommending them to a friend or colleague.
+      type: select_one
+      options:
+      - Definitely
+      - Probably
+      - Not sure
+      - Probably not
+      - Definitely not
       required: false
     - id: 8
       name: comments
-      label: comments
-      hint: null
+      label: What Could the Instructor Improve?
+      hint: Constructive suggestions are welcome - pacing, clarity, examples, availability.
       type: text
       options: []
       required: false
     - id: 9
       name: additional_comments
-      label: additional_comments
-      hint: null
+      label: Anything Else About the Course or Program
+      hint: Comments about materials, platform, or logistics rather than the instructor.
       type: text
       options: []
       required: false
     - id: 10
       name: submitted_by
-      label: submitted_by
-      hint: null
+      label: Your Role in the Course
+      hint: Helps us weigh feedback appropriately.
       type: select_one
       options:
-      - submitted by
-      - submitted to
+      - Enrolled student
+      - Auditing learner
+      - Employer-sponsored trainee
+      - Other
       required: false
     - id: 11
       name: submitted_to
-      label: submitted_to
-      hint: null
+      label: Campus or Location
+      hint: Optional - which campus or online program you attended.
       type: text
       options: []
       required: false
     - id: 12
       name: submitted_date
-      label: submitted_date
-      hint: null
+      label: Date of Last Class Attended
+      hint: Roughly when the course ended, so feedback is matched to the right term.
       type: date
       options: []
       required: false

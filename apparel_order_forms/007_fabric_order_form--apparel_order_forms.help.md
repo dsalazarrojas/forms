@@ -1,32 +1,30 @@
-# fabric_order_form - Help Guide
+# Fabric Order Form - Help Guide
+
 ## Purpose
-The fabric_order_form is used to gather information from customers when they place an order for fabric or materials. This form helps to streamline the ordering process by collecting essential details about the order, product, and customer's shipping address.
+
+This form lets customers order fabric by the yard for sewing, upholstery, or production use. It is used by individual buyers and small businesses to specify the fabric type, quantity, color, and delivery address, and by the shop to process and ship the order accurately. The form captures everything needed to fulfill an order without back-and-forth.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your order details in the **Order Details** field. This is the main section of the form where you can provide a brief description of your order.
-2. Provide product details in the **Product Details** field. This is an optional field where you can specify the product you are ordering, if applicable.
-3. Enter your shipping address in the **Shipping Address** field. This is necessary to ensure that your order is delivered to the correct location.
-4. If you have any additional comments or notes, you can enter them in the **Comments** field. This is an optional field where you can provide any extra information about your order.
-5. Enter your customer phone number in the **Customer Phone** field. This is an optional field, but it can be helpful for our customer service team to contact you in case of any issues.
-6. If you have any specific instructions or comments about your order, you can enter them in the **Order Comments** field. This is an optional field where you can provide any extra information about your order.
+1. Enter your full name and email so we can confirm your order.
+2. Select the fabric type and enter the quantity and color or pattern you need.
+3. Provide your shipping address and phone number for delivery coordination.
+4. Add any cutting or finishing notes, then submit — you will receive a confirmation with pricing and shipping details.
 
 ## Field-by-Field Explanation
-### Order Details (Order Details)
- * **Order Details** (`text`, required): Enter a brief description of your order.
 
-### Product Details (Product Details)
- * **Product Details** (`text`, optional): If applicable, specify the product you are ordering.
+* **Customer Name** (`customer_name`, text, required): Full name for the order.
+* **Customer Email** (`customer_email`, email, required): For confirmation and shipping updates.
+* **Fabric Type** (`fabric_type`, select_one, required): Cotton, linen, silk, wool, polyester, or other.
+* **Quantity** (`quantity`, number, required): Yards or meters needed.
+* **Color or Pattern** (`color`, text, optional): Specific color, pattern, or dye lot.
+* **Shipping Address** (`shipping_address`, text, required): Full delivery address.
+* **Customer Phone** (`customer_phone`, text, optional): For delivery or order questions.
+* **Order Notes** (`order_notes`, text, optional): Cutting, finishing, or delivery instructions.
 
-### Shipping Address (Shipping Address)
- * **Shipping Address** (`text`, required): Enter your shipping address to ensure correct delivery.
+## Before publishing
 
-### Comments (Comments)
- * **Comments** (`note`, optional): Enter any extra information about your order.
-
-### Customer Phone (Customer Phone)
- * **Customer Phone** (`text`, optional): Enter your customer phone number for our customer service team to contact you.
-
-### Order Comments (Order Comments)
- * **Order Comments** (`note`, optional): Enter any specific instructions or comments about your order.
+* **Show pricing and availability before checkout.** This form collects the order request — confirm on the page that prices, minimum cuts, dye-lot variation, and stock status are displayed before the customer submits, and that a confirmation step follows.
+* **Clarify cutting and returns.** Custom-cut fabric is typically non-returnable; state your cut-length policy, return window, and who pays return shipping for errors versus change-of-mind.
+* **State shipping costs and timing.** List carriers, estimated delivery windows, and whether international or oversized orders incur extra fees so customers are not surprised after submitting.
+* **Protect contact data.** Phone and address are used only to fulfill and deliver the order — note retention and that you do not sell customer data.

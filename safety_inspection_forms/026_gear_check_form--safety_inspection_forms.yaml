@@ -1,213 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: Gear Check Form
+    title: Gear Safety Inspection Form
     pages:
     - id: 1
-      name: user_input_page
-      label: First Page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: equipment_list
-      label: Equipment List
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: equipment_description
-      label: Equipment Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: issue_report
-      label: Issue Report
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 5
-      name: follow_up_action
-      label: Follow-Up Action
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: issue_date
-      label: Issue Date
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: Date this gear check was performed
       type: date
       options: []
-      required: false
-    - id: 7
-      name: issue_time
-      label: Issue Time
-      hint: null
-      type: time
+      required: true
+    - id: 2
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person conducting the inspection
+      type: text
       options: []
-      required: false
-    - id: 8
-      name: issue_status
-      label: Issue Status
-      hint: null
+      required: true
+    - id: 3
+      name: equipment_id
+      label: Equipment ID or Asset Tag
+      hint: ID stamped on the gear or listed in the equipment register
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: equipment_type
+      label: Equipment Type
+      hint: Select the category of gear being inspected
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Harness / Fall Protection
+      - Helmet
+      - Rope / Lanyard
+      - Carabiner / Connector
+      - Tool / Power Tool
+      - Protective Clothing
+      - Other
+      required: true
+    - id: 5
+      name: equipment_description
+      label: Equipment Description
+      hint: Brief description including brand, model, or serial number
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: equipment_condition
+      label: Overall Equipment Condition
+      hint: Your assessment of the gear's current condition
+      type: select_one
+      options:
+      - Pass - Safe for Use
+      - Pass with Observations
+      - Fail - Remove from Service
+      - Not Applicable
+      required: true
+    - id: 7
+      name: defects_found
+      label: Defects or Issues Found
+      hint: Select any defects observed during inspection
+      type: select_multiple
+      options:
+      - No Defects
+      - Wear or Fraying
+      - Cracks or Deformation
+      - Corrosion or Rust
+      - Missing Parts or Labels
+      - Expired Certification or Service Date
+      - Other Defect (describe below)
+      required: false
+    - id: 8
+      name: issue_details
+      label: Issue Details
+      hint: Describe defects, their location, and severity
+      type: text
+      options: []
       required: false
     - id: 9
-      name: assigned_to
-      label: Assigned To
-      hint: null
+      name: issue_photo
+      label: Photo Reference
+      hint: File name or link to photos of the defect, if taken
       type: text
       options: []
       required: false
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: action_taken
+      label: Immediate Action Taken
+      hint: What was done with the gear right now
+      type: select_one
+      options:
+      - Returned to Service
+      - Tagged for Repair
+      - Quarantined / Removed from Service
+      - Disposed / Destroyed
+      - Referred for Specialist Inspection
+      required: true
     - id: 11
-      name: follow_up_date
-      label: Follow-Up Date
-      hint: null
-      type: date
+      name: assigned_to
+      label: Assigned To for Follow-Up
+      hint: Person or team responsible for repair or follow-up
+      type: text
       options: []
       required: false
     - id: 12
-      name: follow_up_time
-      label: Follow-Up Time
-      hint: null
-      type: time
+      name: follow_up_date
+      label: Follow-Up Due Date
+      hint: When the repair or re-inspection is due
+      type: date
       options: []
       required: false
     - id: 13
-      name: follow_up_status
-      label: Follow-Up Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: follow_up_action
-      label: Follow-Up Action
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: follow_up_comments
-      label: Follow-Up Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: issue_resolution
-      label: Issue Resolution
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: issue_resolution_status
-      label: Issue Resolution Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: equipment_id
-      label: Equipment ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: issue_id
-      label: Issue ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: follow_up_id
-      label: Follow-Up ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: equipment_status
-      label: Equipment Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: follow_up_status
-      label: Follow-Up Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: issue_status_2
-      label: Issue Status 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: follow_up_status_2
-      label: Follow-Up Status 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: follow_up_notes
+      label: Follow-Up Notes
+      hint: Outcome of repair, re-inspection result, or comments
       type: text
       options: []
       required: false

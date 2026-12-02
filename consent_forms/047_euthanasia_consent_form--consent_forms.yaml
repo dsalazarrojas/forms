@@ -1,198 +1,149 @@
 inputSchema:
   type: object
   properties:
-    title: euthanasia_consent_form
+    title: Veterinary Euthanasia Consent Form
     pages:
     - id: 1
-      name: patient_information
-      label: Patient Information
-      hint: null
+      name: pet_name
+      label: Pet Name
+      hint: The animal's name exactly as it appears on your clinic record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: consent
-      label: Do you consent
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: procedure_details
-      label: Euthanasia Procedure
-      hint: null
+      name: pet_description
+      label: Pet Description
+      hint: Species, breed, and approximate age, for example a 14-year-old orange tabby cat.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: owner_name
+      label: Owner Full Name
+      hint: The legal owner or authorized agent signing this consent.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: owner_signature
-      label: Owner Signature
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: owner_phone
+      label: Owner Phone
+      hint: A number staff can reach before and on the appointment day.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: veterinarian_signature
-      label: Veterinarian Signature
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: owner_email
+      label: Owner Email
+      hint: Optional. Used for appointment confirmation and aftercare documentation.
+      type: email
+      options: []
       required: false
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: veterinarian_comments
-      label: Veterinarian Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: owner_comments
-      label: Owner Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: euthanasia_date
-      label: Euthanasia Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: form_submitted_by
-      label: Form Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: clinic_information
-      label: Clinic Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: procedure_type
-      label: Euthanasia Procedure
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: euthanasia_method
-      label: Euthanasia Method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: euthanasia_location
-      label: Euthanasia Location
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
       name: reason_for_euthanasia
       label: Reason for Euthanasia
-      hint: null
+      hint: Briefly describe the illness, injury, or decline in quality of life, and when a veterinarian last examined your pet.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: euthanasia_location
+      label: Appointment Location
+      hint: Where the procedure will take place.
+      type: select_one
+      options:
+      - At the clinic
+      - At home through an in-home service
+      required: true
+    - id: 8
+      name: sedation_consent
+      label: Sedation Preference
+      hint: A sedative first helps anxious pets relax. The veterinarian will confirm what is safe for your pet's condition.
+      type: select_one
+      options:
+      - Yes, give a sedative first
+      - No sedation
+      - Let the veterinarian decide
+      required: true
+    - id: 9
+      name: aftercare_choice
+      label: Aftercare Choice
+      hint: How your pet's remains will be cared for. Fees differ by option, so ask staff for current pricing before deciding.
+      type: select_one
+      options:
+      - Communal cremation, ashes not returned
+      - Private cremation, ashes returned
+      - Home burial where permitted
+      - Other arrangement discussed with staff
+      required: true
+    - id: 10
+      name: date
+      label: Appointment Date
+      hint: The scheduled date for the procedure.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: time
+      label: Appointment Time
+      hint: The scheduled arrival time.
+      type: time
+      options: []
+      required: true
+    - id: 12
+      name: consent
+      label: Euthanasia Consent
+      hint: Only the owner or an authorized agent may give this consent. Selecting it authorizes the veterinarian to perform the procedure described above.
+      type: select_one
+      options:
+      - I consent to the euthanasia procedure described above
+      - I do not consent
+      required: true
+    - id: 13
+      name: owner_signature
+      label: Owner Signature
+      hint: Type your full legal name exactly as entered above. Typing your name acts as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: owner_comments
+      label: Owner Requests or Notes
+      hint: For example, who will be present, keepsake requests such as a paw print, or concerns you want staff to know.
       type: text
       options: []
       required: false
+    - id: 15
+      name: veterinarian_name
+      label: Veterinarian Name
+      hint: Staff use. The veterinarian performing or directing the procedure.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: veterinarian_signature
+      label: Veterinarian Signature
+      hint: Staff use. Type your full name to countersign that consent was obtained and reviewed.
+      type: text
+      options: []
+      required: true
     - id: 17
-      name: owner_name
-      label: Owner Name
-      hint: null
+      name: veterinarian_comments
+      label: Veterinarian Comments
+      hint: Staff use. Medical notes supporting the decision, including examination findings.
       type: text
       options: []
       required: false
     - id: 18
-      name: owner_phone
-      label: Owner Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: owner_email
-      label: Owner Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: veterinarian_name
-      label: Veterinarian Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: veterinarian_phone
-      label: Veterinarian Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: veterinarian_email
-      label: Veterinarian Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
       name: clinic_name
       label: Clinic Name
-      hint: null
+      hint: The practice responsible for the procedure.
       type: text
       options: []
-      required: false
-    - id: 24
-      name: clinic_address
-      label: Clinic Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
+      required: true
+    - id: 19
       name: clinic_phone
       label: Clinic Phone
-      hint: null
+      hint: The number owners should call with questions before or after the appointment.
       type: text
       options: []
-      required: false
+      required: true

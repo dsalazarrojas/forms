@@ -1,70 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: third-party-release-form
+    title: Third Party Authorization and Release Form
     pages:
     - id: 1
       name: third_party_release_form
-      label: Third Party Release Form
-      hint: null
-      type: text
+      label: About This Release
+      hint: This form authorizes the involvement of a named third party in a project, activity, or account, and records the date both parties accepted the release terms shown below.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
       name: third_party_name
-      label: Third Party Name
-      hint: null
+      label: Third Party Full Name
+      hint: Enter the full legal name of the person or business being authorized.
       type: text
       options: []
       required: true
     - id: 3
       name: third_party_address
       label: Third Party Address
-      hint: null
+      hint: Street address, city, state or province, and postal code of the third party.
       type: text
       options: []
       required: true
     - id: 4
       name: third_party_phone
-      label: Third Party Phone
-      hint: null
+      label: Third Party Phone Number
+      hint: Primary contact number including area or country code, for example +1 555 018 2245.
       type: text
       options: []
       required: true
     - id: 5
       name: third_party_email
-      label: Third Party Email
-      hint: null
+      label: Third Party Email Address
+      hint: An email address the third party checks regularly; a copy of the completed release should be sent here.
       type: email
       options: []
       required: true
     - id: 6
       name: third_party_relationship
-      label: Third Party Relationship
-      hint: null
+      label: Relationship to You or Your Project
+      hint: Choose the option that best describes how this third party is connected to you or the work they will take part in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Family Member or Spouse
+      - Legal Guardian or Power of Attorney
+      - Authorized Representative or Agent
+      - Contractor or Vendor
+      - Business Partner or Collaborator
+      - Other
       required: true
     - id: 7
       name: third_party_signature_date
       label: Third Party Signature Date
-      hint: null
+      hint: The date the third party signed this release. Leave blank if their signature is being collected separately on a printed copy.
       type: date
       options: []
       required: false
     - id: 8
       name: third_party_agreement
-      label: Third Party Agreement
-      hint: null
+      label: Release Terms
+      hint: By dating this form, both parties acknowledge that the authorization covers only the activities and period listed, that either party may revoke it with written notice, and that it does not transfer obligations or liability beyond the scope stated here.
       type: note
+      options: []
+      required: false
+    - id: 10
+      name: assignee_name
+      label: Assignee Full Name
+      hint: The name of the person or organization on whose behalf this release is being accepted.
+      type: text
       options: []
       required: true
     - id: 9
       name: assignee_signature_date
       label: Assignee Signature Date
-      hint: null
+      hint: The date the assignee accepted the release terms. This date records when acceptance took effect.
       type: date
       options: []
       required: true

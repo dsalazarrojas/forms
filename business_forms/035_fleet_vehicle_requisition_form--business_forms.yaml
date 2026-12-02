@@ -1,195 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: fleet_vehicle_requisition_form
+    title: Fleet Vehicle Requisition Form
     pages:
     - id: 1
-      name: company_name
-      label: Company Name
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter the full name of the person submitting this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_first_name
-      label: Contact First Name
-      hint: null
-      type: text
+      name: requester_email
+      label: Requester Email
+      hint: Enter the email where approval updates should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_last_name
-      label: Contact Last Name
-      hint: null
+      name: requester_phone
+      label: Requester Phone
+      hint: Enter a phone number where you can be reached about this request.
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department that will use the vehicle.
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: vehicle_type
-      label: Vehicle Type
-      hint: null
-      type: select_multiple
+      label: Vehicle Type Requested
+      hint: Select the type of vehicle you need.
+      type: select_one
       options:
       - Sedan
       - SUV
-      - Truck
+      - Pickup Truck
+      - Van
+      - Other
+      required: true
+    - id: 6
+      name: vehicle_make_model
+      label: Preferred Make and Model
+      hint: Enter the preferred make and model, or write "No preference".
+      type: text
+      options: []
       required: false
     - id: 7
-      name: vehicle_year
-      label: Vehicle Year
-      hint: null
+      name: purpose_of_request
+      label: Purpose and Business Justification
+      hint: Explain why the vehicle is needed and how it will be used.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: needed_date
+      label: Date Needed
+      hint: Select the date by which the vehicle is needed.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: duration_needed
+      label: Duration Needed
+      hint: Select how long the vehicle is needed.
       type: select_one
       options:
-      - '2018'
-      - '2019'
-      - '2020'
-      - '2021'
-      - '2022'
-      required: false
-    - id: 8
-      name: vehicle_make
-      label: Vehicle Make
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: vehicle_model
-      label: Vehicle Model
-      hint: null
-      type: text
-      options: []
-      required: false
+      - One-time use (specific dates)
+      - Short-term (up to 3 months)
+      - Long-term assignment
+      - Permanent addition to fleet
+      required: true
     - id: 10
-      name: vehicle_color
-      label: Vehicle Color
-      hint: null
+      name: duration_details
+      label: Duration Details
+      hint: If one-time or short-term, enter the return date or date range.
       type: text
       options: []
       required: false
     - id: 11
-      name: purpose_of_request
-      label: Purpose of Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: team_leader
-      label: Team Leader
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
       name: manager_name
-      label: Manager Name
-      hint: null
+      label: Approving Manager Name
+      hint: Enter the name of the manager who must approve this request.
       type: text
       options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 12
       name: manager_email
-      label: Manager Email
-      hint: null
+      label: Approving Manager Email
+      hint: Enter the manager's email for the approval notification.
       type: email
       options: []
-      required: false
-    - id: 16
-      name: manager_phone
-      label: Manager Phone
-      hint: null
+      required: true
+    - id: 13
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other details, such as accessibility needs or equipment to be carried.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: department_budget
-      label: Department Budget
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: approved_by
-      label: Approved By
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Rejected
-      - Pending
-      required: false
-    - id: 19
-      name: remarks
-      label: Remarks
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: date
-      label: prophets
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: time
-      label: prophets
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: date_range
-      label: prophets
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: select_one
-      options:
-      - submitted
-      - not submitted
-      required: false
-    - id: 25
-      name: submitted_on
-      label: submitted_on
-      hint: null
-      type: select_one
-      options:
-      - submitted
-      - not prophets
       required: false

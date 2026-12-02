@@ -1,67 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: veterinary_employee_evaluation_form
+    title: Veterinary Employee Performance Evaluation Form
     pages:
     - id: 1
-      name: employee_evaluation_form
-      label: Performance Evaluation
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Full name of the veterinary employee being evaluated
       type: text
       options: []
       required: true
     - id: 2
-      name: feedback_to_senior_vet
-      label: Feedback To Senior Vet
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Employee's current role, such as veterinary technician or receptionist
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: action_items_completed
-      label: Action Items Completed
-      hint: null
-      type: number
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Name of the supervisor or manager completing this evaluation
+      type: text
       options: []
       required: true
     - id: 4
-      name: veterinary_employee_evaluation_form_date
+      name: evaluation_date
       label: Evaluation Date
-      hint: null
+      hint: Date this evaluation is being completed
       type: date
       options: []
       required: true
     - id: 5
-      name: overall_rating
-      label: Overall Rating
-      hint: null
+      name: review_period
+      label: Review Period
+      hint: Time period covered by this evaluation
       type: select_one
       options:
-      - Very Good
-      - Good
-      - Fair
-      - Poor
+      - Probationary Review (First 90 Days)
+      - Quarterly Review
+      - Annual Review
+      - Project or Assignment Review
       required: true
     - id: 6
-      name: feedback_to_colleagues
-      label: Feedback to Colleagues
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: feedback_to_director
-      label: Feedback to Director
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: evaluation_form_completed
-      label: Evaluation Form Completed
-      hint: null
+      name: overall_rating
+      label: Overall Performance Rating
+      hint: Overall assessment of the employee's performance during this period
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - Outstanding
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: true
+    - id: 7
+      name: clinical_skills
+      label: Clinical and Technical Skills
+      hint: Quality of clinical care, technical procedures, and adherence to protocols
+      type: select_one
+      options:
+      - Outstanding
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: true
+    - id: 8
+      name: client_communication
+      label: Client Communication and Service
+      hint: How effectively the employee communicates with clients and supports their needs
+      type: select_one
+      options:
+      - Outstanding
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: true
+    - id: 9
+      name: teamwork
+      label: Teamwork and Collaboration
+      hint: Cooperation with veterinarians, technicians, and support staff
+      type: select_one
+      options:
+      - Outstanding
+      - Exceeds Expectations
+      - Meets Expectations
+      - Needs Improvement
+      - Unsatisfactory
+      required: true
+    - id: 10
+      name: strengths
+      label: Key Strengths
+      hint: Specific examples of what this employee does well
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Specific skills or behaviors where improvement is needed, with examples
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: goals_next_period
+      label: Goals for Next Review Period
+      hint: Measurable goals agreed upon for the upcoming period
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: employee_comments
+      label: Employee Comments
+      hint: Space for the employee to add their own reflections or response to this evaluation
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm that this evaluation was discussed with the employee
+      type: select_one
+      options:
+      - Discussed with employee — signatures to follow
+      - Employee declined to acknowledge
+      - To be discussed at scheduled meeting
       required: true

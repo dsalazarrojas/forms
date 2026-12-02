@@ -1,36 +1,44 @@
-# itw_inventory_form - Help Guide
+# ITW Inventory Request Form
+
 ## Purpose
-The **itw_inventory_form** is a multi-page form designed to collect detailed information from users. It is used to create and manage an inventory, tracking items and their corresponding details.
+
+The ITW Inventory Request Form lets warehouse and shop-floor staff request new stock, restock, or replacement parts whenever an item at hand is low or missing. Team leads and requisition clerks use it to tell the purchasing team exactly which items are needed, in what quantity, by what delivery date, and how the order should be billed. It collects requester and approver contact details, item specifications, delivery timing, and billing preferences so the request can be sourced and fulfilled without back-and-forth email.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Start by filling in the required fields on the first page.
-2. Proceed to the second page and select multiple items from the list. You must select at least one item.
-3. On the third page, select one item from the list.
-4. Move on to the fourth page, where you can input a time if necessary.
-5. The fifth page is for inputting a date if required.
-6. On the sixth page, enter your email address.
-7. The seventh page is optional and can be skipped.
-8. Enter a numerical value on the eighth page, if required.
-9. Proceed to the ninth page, where you must enter text.
-10. On the tenth page, input another numerical value.
-11. The eleventh page is a notes field, where you can input any relevant information.
-12. On the twelfth page, select one item from the list.
-13. Fill in a text field on the thirteenth page.
-14. Enter your email address on the last page.
-15. Select one of the two options on the last page, 'Yes' or 'No'.
+1. The first page (Requisition Overview) is an introduction only — no entry is needed there.
+2. In **Item Types Needed**, select every category that applies to your request.
+3. Under **Request Type**, choose whether this is new stock, a restock, or a repair or replacement.
+4. If the delivery window matters, set a **Preferred Delivery Time** and **Requested Delivery Date**.
+5. Enter your **Requester Email Address** so confirmations reach the right person.
+6. Add a **Department or Cost Center** and an **Estimated Unit Cost** if you know them; both are optional.
+7. Describe the item in **Item Name and Purpose** (including a part or model number if you have one), then enter the **Quantity Requested**.
+8. On the **Approval and Billing** page, choose a **Billing Method**, name a **Preferred Supplier**, and provide the **Approver Email Address**.
+9. Finally, choose your **Confirmation Methods** so you know how you will be updated when the request is processed.
 
 ## Field-by-Field Explanation
 
-* **first page (group_1)** (note, required): This is the introductory page where you will input your details to begin the inventory creation process.
-* **Select multiple items (group_2)** (select_multiple, required): Choose at least one item from the list to proceed with the inventory creation process.
-* **Select one item (group_3)** (select_one, required): On this page, select one item from the list to continue with the inventory creation process.
-* **Time (group_4)** (time, required): If necessary, input the time on this page.
-* **Date (group_5)** (date, required): If required, input the date on this page.
-* **Email (group_6)** (text, required): Enter your email address.
-* **Notes (group_11)** (note, required): Input any relevant information you'd like to include with your inventory.
-* **Select one item (group_12)** (select_one, required): On this page, select one item from the list.
-* **Text input (group_13)** (text, required): Fill in the text field with the required information.
-* **Email (group_14)** (email, required): Enter your email address.
-* **Select an option (group_15)** (select_multiple, required): Select either 'Yes' or 'No' from the list.
+* **Requisition Overview** (note): An informational page explaining what this form collects.
+* **Item Types Needed** (select multiple, required): Choose every category your items fall into, such as spare parts, consumables, tooling, fasteners, safety equipment, raw materials, or packaging supplies.
+* **Request Type** (select one, required): Indicate whether you need new stock, a restock of an existing item, or a repair or replacement.
+* **Preferred Delivery Time** (time, optional): The time of day you would like delivery, if a specific window matters.
+* **Requested Delivery Date** (date, optional): The date the item needs to be available by.
+* **Requester Email Address** (email, required): The email where confirmations and follow-up questions should be sent.
+* **Department or Cost Center** (text, optional): The team or budget code the request will be charged to.
+* **Estimated Unit Cost** (number, optional): The approximate cost per unit in dollars, if you know it, to help with budget approval.
+* **Item Name and Purpose** (text, required): A clear description of the item, including the part or model number if you have it.
+* **Quantity Requested** (number, required): How many units you need in this order.
+* **Approval and Billing** (note): A section header indicating the details below are for routing and approval.
+* **Billing Method** (select one, required): Choose the billing route — a cost center, purchase order, or internal invoice.
+* **Preferred Supplier** (text, required): The vendor you would prefer to source the item from, if you have one.
+* **Approver Email Address** (email, required): The manager or department who must approve this request, so the form can be routed to them.
+* **Confirmation Methods** (select multiple, optional): How you would like to be notified that the request has been processed, such as email, text message, or in person.
+
+## Before Publishing
+
+Review the following before you share this form with your team:
+
+- **Approval routing**: Confirm that approver email addresses and billing methods match your internal purchasing workflow. Add every manager or department your org actually routes approvals to, and remove any option that does not exist.
+- **Compliance and safety items**: If the form can request safety equipment, PPE, or regulated parts, keep any operational compliance check required for those items — this form does not generate an approval or release on its own. When you publish it, you may not imply that submitting this form provides any legal or regulatory clearance; a human reviewer still decides.
+- **Warranty and availability**: Do not promise a delivery time or stock availability on the form unless your replenishment team can actually commit to it. Delivery-related fields are requests, not guarantees.
+- **Contact data**: The requester and approver emails are personal data — let people know how long you keep the data and store submissions securely. If you collect more than you need, trim it.

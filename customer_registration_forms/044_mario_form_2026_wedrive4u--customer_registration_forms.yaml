@@ -1,100 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: mario_form_2026_wedrive4u
+    title: WeDrive4U 2026 Customer Registration
     pages:
     - id: 1
       name: first_name
-      label: first name
-      hint: null
+      label: First Name
+      hint: Your first name, as it should appear on your customer profile.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
-      label: last name
-      hint: null
+      label: Last Name
+      hint: Your last name, as it should appear on your customer profile.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Booking confirmations and receipts are sent here.
       type: email
       options: []
       required: true
     - id: 4
       name: phone_number
-      label: phone number
-      hint: null
+      label: Mobile Phone Number
+      hint: Your driver will call or text this number on pickup day.
       type: text
       options: []
       required: true
     - id: 5
       name: date_of_birth
-      label: date of birth
-      hint: null
+      label: Date Of Birth
+      hint: Optional. Used only where age verification applies to a booked service.
       type: date
       options: []
       required: false
     - id: 6
-      name: address
-      label: address
-      hint: null
+      name: street_address
+      label: Street Address
+      hint: Your usual pickup address, if you would like it saved to your profile.
       type: text
       options: []
       required: false
     - id: 7
-      name: country
-      label: country
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 8
       name: city
-      label: city
-      hint: null
+      label: City
+      hint: City for your saved pickup address.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: state
+      label: State Or Province
+      hint: State or province for your saved pickup address.
       type: text
       options: []
       required: false
     - id: 9
-      name: state
-      label: state
-      hint: null
+      name: zip
+      label: Zip Or Postal Code
+      hint: Zip or postal code for your saved pickup address.
       type: text
       options: []
       required: false
     - id: 10
-      name: zip
-      label: zip
-      hint: null
-      type: number
-      options: []
+      name: country
+      label: Country
+      hint: Where you will mostly be riding with us.
+      type: select_one
+      options:
+      - United States
+      - Canada
+      - Mexico
+      - United Kingdom
+      - Other
       required: true
     - id: 11
-      name: notes
-      label: notes
-      hint: null
+      name: service_interests
+      label: Rides You Are Interested In
+      hint: Choose everything you might book, so we can plan coverage and vehicles.
+      type: select_multiple
+      options:
+      - Airport Transfers
+      - Commutes To Work
+      - Medical Appointments
+      - Events And Nights Out
+      - Errands And Shopping
+      required: false
+    - id: 12
+      name: how_heard
+      label: How Did You Hear About Us
+      hint: Optional. It helps us know which of our outreach is working.
+      type: select_one
+      options:
+      - Referral From A Friend Or Family
+      - Social Media
+      - Online Search
+      - Saw A Vehicle Or Advertisement
+      - Other
+      required: false
+    - id: 13
+      name: accessibility_needs
+      label: Accessibility Needs Or Special Requests
+      hint: For example, wheelchair access, a child seat, or assistance getting in and out. We will confirm what we can provide.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: privacy_note
+      label: How We Use Your Information
+      hint: Your details are used to create your customer profile, schedule rides, and send booking updates. We do not sell your information, and you can ask us to delete your profile at any time.
       type: note
       options: []
       required: false
-    - id: 12
-      name: form_id
-      label: form id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool
-      label: assigned tool
-      hint: null
-      type: select_multiple
+    - id: 15
+      name: terms_acceptance
+      label: Service Terms Acceptance
+      hint: We cannot complete your registration unless you accept the current service terms.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - I Agree To The Service Terms And Privacy Policy
+      - I Do Not Agree (Registration Cannot Be Completed)
+      required: true

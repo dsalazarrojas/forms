@@ -1,23 +1,27 @@
-# medical_consent_withdrawal_amendment_form - Help Guide
+# Medical Consent Withdrawal and Amendment Form - Help Guide
+
 ## Purpose
-This form is used to collect information related to a patient's medical consent withdrawal.
+This form lets a patient formally withdraw consent for a specific medical treatment, or ask their provider to correct or amend information in their medical record. It is completed by the patient or their personal representative and reviewed by clinic staff and the treating provider. It collects the patient's identifying details, the reason for the request, any relevant medical context, and dated signatures from both the patient and the reviewing provider.
 
 ## How To Complete This Form
-1. Carefully review the form to ensure you have all necessary information.
-2. Fill in the required fields.
-3. Leave optional fields blank unless required for specific reasons.
+1. Enter your full legal name so staff can locate your chart.
+2. Explain clearly why you are withdrawing consent or what record change you are asking for, including the treatment or entry involved.
+3. Add medical history, conditions, or medications only if they help staff understand this specific request.
+4. Type your full name as your electronic signature and date the request.
 
 ## Field-by-Field Explanation
 
-* **Patient Info** (`id: 1`): This section is for the patient's basic details such as name, date of birth, and any other identifying information.
-* **Contact Preference** (`id: 2`): Choose how you would like to be contacted for further information.
-* **Medical History** (`id: 3`): List any significant medical history relevant to your condition or treatment.
-* **Medical Conditions** (`id: 4`): List any medical conditions that may be relevant to your treatment or condition.
-* **Medication List** (`id: 5`): List any medications currently being taken, including dosage and frequency.
-* **Withdrawal Reason** (`id: 6`): Explain the reason you are withdrawing your consent for medical treatment.
-* **Patient Statement** (`id: 7`): Add any additional comments or information you feel is relevant to your case.
-* **Healthcare Provider Comments** (`id: 8`): Comments from the healthcare provider about your case.
-* **Patient Signature** (`id: 9`): Check the box to confirm that you have read and understood this form.
-* **Healthcare Provider Signature** (`id: 10`): Check the box to confirm that you have reviewed and agree to the patient's information.
+* **Patient Full Name** (`user_info`, text, required): Your full legal name as it appears in your medical records, so staff can find the right chart.
+* **Preferred Contact Method** (`contact_preference`, select_multiple, not required): How the practice may reach you about this request. Choose all that apply.
+* **Relevant Medical History** (`medical_history`, text, not required): Past procedures or history connected to the consent you are withdrawing or the record you want amended.
+* **Current Medical Conditions** (`medical_conditions`, text, not required): Conditions your provider should weigh when reviewing the request.
+* **Current Medications** (`medication_list`, text, not required): Medications and dosages relevant to the treatment covered by this consent.
+* **Reason for Withdrawal or Amendment** (`withdrawal_reason`, text, required): Why you are withdrawing consent, or the specific correction you are requesting.
+* **Additional Patient Comments** (`patient_statement`, text, not required): Extra details such as dates of visits or prior conversations about this issue.
+* **Healthcare Provider Comments** (`healthcare_provider_comments`, text, not required): Staff-only space to record how the request was reviewed and what action followed.
+* **Patient Signature (Type Full Name)** (`patient_signature`, text, required): Typing your full legal name serves as your electronic signature.
+* **Provider Signature (Type Full Name)** (`healthcare_provider_signature`, text, not required): Staff-only confirmation that a provider reviewed the request.
+* **Date of Request** (`date_of_request`, date, required): The date you submit this form; it starts the review window.
 
-Note: Please ensure you have the necessary permissions and information before filling out this form.
+## Before Publishing
+This form documents a patient's request; it does not by itself end treatment, alter the provider-patient relationship, or guarantee any outcome. Have your privacy or compliance officer confirm how withdrawal requests are handled in your state, since rules on timing and effective dates vary. Verify the patient's identity before acting on a submission, and route minors' requests to a parent or guardian. Do not use this form for urgent clinical decisions — direct patients with immediate concerns to contact the office directly. Customize the provider comments field to match your records or EHR workflow before deployment.

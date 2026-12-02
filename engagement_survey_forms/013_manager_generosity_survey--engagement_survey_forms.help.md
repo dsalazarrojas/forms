@@ -1,42 +1,42 @@
 # Manager Generosity Survey - Help Guide
+
 ## Purpose
-This survey aims to assess the level of support, recognition, and opportunities provided by a manager to their team members. It consists of 25 questions, divided into several sections, each focusing on a specific aspect of a manager's behavior.
+This survey collects feedback from team members about how their manager supports, recognizes, and includes them at work. HR teams and leaders use the responses to understand what is going well and where coaching or training is needed. It gathers ratings on behaviors like communication, recognition, conflict resolution, and work-life balance, plus a few optional examples you can choose to share.
 
 ## How To Complete This Form
-1. Please answer each question honestly, considering your experiences with your current or previous manager.
-2. For multiple-choice questions, select the answer that best reflects your frequency of experience (Frequently, Sometimes, Rarely).
-3. For open-ended questions (feedback comments), provide specific examples or descriptions.
-4. Make sure to answer all required questions, marked as (required: true).
-5. For optional questions, feel free to provide any relevant comments or feedback.
+1. Answer each rating question by choosing the option that best matches your experience: Frequently, Sometimes, or Rarely.
+2. The open-ended example questions are optional. If you answer them, a brief, concrete example is more useful than a general statement.
+3. All rating questions are required; the example questions are not.
+4. Please do not include other people's names, client details, or private information in your examples.
 
 ## Field-by-Field Explanation
-* **Introduction**: This section serves as an introduction to the survey and is not a required question.
-* **How often does your manager show genuine interest in your work and well-being?** (`feedback_questions`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager shows interest in your work and well-being.
-* **Please provide a specific example of a time when your manager demonstrated genuine interest.** (`feedback_comments`, `note`, required: true): Give a specific example of a time when your manager demonstrated interest in your work and well-being.
-* **How often does your manager recognize your accomplishments or contributions?** (`recognition`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager recognizes your accomplishments or contributions.
-* **Please provide specific examples of times when your manager asked for your input or feedback.** (`feedback_comments`, `note`, required: true): Provide specific examples of times when your manager asked for your input or feedback.
-* **How often does your manager communicate clearly and effectively?** (`communication`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager communicates clearly and effectively.
-* **How often does your manager support your growth and development?** (`manager_support`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager supports your growth and development.
-* **How often does your manager ask for your input on decisions?** (`feedback_questions`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager asks for your input on decisions.
-* **Please provide specific examples of times when your manager asked for your input on decisions.** (`feedback_comments`, `note`, required: true): Provide specific examples of times when your manager asked for your input on decisions.
-* **How often does your manager promote a work-life balance?** (`worklife_balance`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager promotes a work-life balance.
-* **How often does your manager provide emotional support?** (`manager_support`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager provides emotional support.
-* **How often does your manager help resolve work conflicts or issues?** (`feedback_questions`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager helps resolve work conflicts or issues.
-* **Please provide specific examples of times when your manager helped resolve work conflicts or issues.** (`feedback_comments`, `note`, required: true): Provide specific examples of times when your manager helped resolve work conflicts or issues.
-* **How often does your manager support your professional development?** (`manager_development`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager supports your professional development.
-* **How often does your manager encourage you to share ideas or suggestions?** (`feedback_questions`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager encourages you to share ideas or suggestions.
-* **Please provide specific examples of times when your manager encouraged you to share ideas or suggestions.** (`feedback_comments`, `note`, required: true): Provide specific examples of times when your manager encouraged you to share ideas or suggestions.
-* **How often does your manager provide opportunities for growth and advancement?** (`manager_support`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager provides opportunities for growth and advancement.
-* **How often does your manager show appreciation for your work?** (`feedback_questions`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager shows appreciation for your work.
-* **Please provide specific examples of times when your manager showed appreciation for your work.** (`feedback_comments`, `note`, required: true): Provide specific examples of times when your manager showed appreciation for your work.
-* **How often does your manager demonstrate a sense of humor and fun?** (`manager_support`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager demonstrates a sense of humor and fun.
-* **How often does your manager involve you in important decisions?** (`feedback_questions`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager involves you in important decisions.
-* **Please provide specific examples of times when your manager involved you in important decisions.** (`feedback_comments`, `note`, required: true): Provide specific examples of times when your manager involved you in important decisions.
-* **How often does your manager provide opportunities for professional development and growth?** (`manager_development`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager provides opportunities for professional development and growth.
-* **How often does your manager recognize the importance of work-life balance?** (`manager_support`, `select_one`, required: true): Answer this question by selecting the frequency with which your manager recognizes the importance of work-life balance.
+- **Introduction**: A short welcome message. Nothing to enter here.
+- **Genuine interest**: Rate how often your manager shows genuine interest in your work and well-being, then optionally describe one specific situation.
+- **Recognition**: Rate how often your accomplishments or contributions are acknowledged.
+- **Asking for your input**: Rate how often your manager asks for your input or feedback, then optionally give an example.
+- **Clear communication**: Rate how clearly your manager communicates expectations, updates, and decisions.
+- **Growth and development**: Rate how often your manager supports your learning and improvement.
+- **Input on decisions**: Rate how often your manager asks for your input on decisions, then optionally give an example.
+- **Work-life balance**: Rate how often your manager promotes a healthy balance between work and personal time.
+- **Emotional support**: Rate how often your manager provides emotional support when work is stressful.
+- **Conflict resolution**: Rate how often your manager helps resolve conflicts or issues, then optionally describe how a situation was handled.
+- **Professional development**: Rate how often your manager supports your career growth.
+- **Sharing ideas**: Rate how often your manager encourages you to share ideas or suggestions, then optionally give an example.
+- **Growth and advancement**: Rate how often your manager provides opportunities for growth and advancement.
+- **Appreciation**: Rate how often your manager shows appreciation for your work, then optionally give an example.
+- **Sense of humor and fun**: Rate how often your manager helps create a positive, approachable atmosphere.
+- **Involvement in decisions**: Rate how often your manager involves you in important decisions, then optionally describe a decision you were part of.
+- **Professional growth opportunities**: Rate how often your manager provides training, mentoring, or growth opportunities.
+- **Work-life balance recognition**: Rate how often your manager recognizes the value of time off and a balanced schedule.
+
+## Before Publishing
+Before sharing this survey with your team:
+- **Decide how you will report results.** If the team is small, individual responses can be identifiable even without names. Consider reporting at department level, using ranges, or suppressing results for groups with very few respondents.
+- **Tell employees how their data is handled.** State clearly whether responses are anonymous or confidential, who can see them, and what the results will be used for. This is what makes honest answers possible.
+- **Agree on a follow-up plan with leadership.** Results are most useful when managers and HR agree in advance how feedback will be used, so the survey leads to change rather than sitting unused.
+- **Confirm the survey fits your policies.** Check with HR that collecting employee feedback in this format complies with your organization's employee data and feedback policies before you send it.
 
 ## Tips
-* Be honest and specific in your answers to provide valuable insights.
-* Take your time to provide detailed feedback in the open-ended questions.
-* If you're unsure about any question, refer to your experiences and answer based on your best judgment.
-* This survey is designed to help your manager understand your experiences and perceptions.
+- Be honest: responses are most useful when they reflect your actual experience.
+- Use the example questions to illustrate patterns, not to name or criticize individuals.
+- If you are unsure which option fits, choose the one closest to your typical experience.

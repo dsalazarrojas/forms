@@ -1,47 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: tax_deduction_certificate_application_form
+    title: Tax Deduction Certificate Application Form
     pages:
     - id: 1
-      name: tax_deduction_certificate_request
-      label: Tax deduction certificate request
-      hint: null
+      name: applicant_name
+      label: Applicant Full Name
+      hint: As shown on your tax identification document.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: requestee_details
-      label: Requestee details
-      hint: null
-      type: note
+      name: applicant_email
+      label: Applicant Email
+      hint: For status updates and delivery of the certificate.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: supporting_documents
-      label: Supporting documents
-      hint: null
+      name: tax_id
+      label: Tax Identification Number
+      hint: Enter your registered tax ID. This is used only to process your request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: date_of_request
-      label: Date of request
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: certificate_type
+      label: Certificate Type Requested
+      hint: Choose the certificate that matches your tax situation.
+      type: select_one
+      options:
+      - Withholding Tax Deduction Certificate
+      - Investment or Donation Deduction Certificate
+      - Self-Employment Deduction Certificate
+      - Other (specify in reason)
+      required: true
     - id: 5
-      name: amount_of_deduction
-      label: Amount of deduction
-      hint: null
-      type: number
+      name: tax_year
+      label: Tax Year or Period
+      hint: e.g. 2025 or 2025-2026. Leave blank if the request is not year-specific.
+      type: text
       options: []
       required: false
     - id: 6
-      name: reason_for_deduction
-      label: Reason for deduction
-      hint: null
+      name: reason_for_request
+      label: Reason for Request
+      hint: Briefly explain why you need the certificate, e.g. employer filing or deduction claim.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: supporting_documents_note
+      label: Supporting Documents
+      hint: List documents you will provide separately, such as proof of eligibility or receipts. Do not paste sensitive IDs into this field.
       type: text
       options: []
       required: false
+    - id: 8
+      name: date_of_request
+      label: Date of Request
+      hint: Today's date or the date you need the certificate by.
+      type: date
+      options: []
+      required: true

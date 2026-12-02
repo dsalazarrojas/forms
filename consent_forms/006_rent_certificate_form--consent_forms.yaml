@@ -1,89 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: rent_certificate_form
+    title: Landlord Rent Certificate Form
     pages:
     - id: 1
       name: tenant_name
       label: Tenant Name
-      hint: null
+      hint: Full legal name of the tenant who paid the rent.
       type: text
       options: []
       required: true
     - id: 2
       name: landlord_name
       label: Landlord Name
-      hint: null
+      hint: Full legal name of the landlord or property manager who received the rent.
       type: text
       options: []
       required: true
     - id: 3
       name: address
-      label: Address
-      hint: null
+      label: Rental Property Address
+      hint: Street address of the rental unit this payment covers.
       type: text
       options: []
       required: true
     - id: 4
       name: period_of_time
-      label: Period of Time
-      hint: null
+      label: Number of Months Covered
+      hint: How many months of rent this certificate covers (for example, 12 for a full year).
       type: number
       options: []
       required: true
     - id: 5
       name: received_rent
-      label: Received Rent
-      hint: null
+      label: Total Rent Received
+      hint: Total amount of rent received for the period above, in dollars (numbers only).
       type: number
       options: []
       required: true
     - id: 6
       name: date_signed
-      label: Date Signed
-      hint: null
+      label: Certificate Issue Date
+      hint: Date this certificate is being issued.
       type: date
       options: []
       required: true
     - id: 7
       name: date_received
-      label: Date Received
-      hint: null
+      label: Date Payment Received
+      hint: Date the tenant actually made the rent payment.
       type: date
       options: []
       required: true
     - id: 8
       name: signature_of_lawyer
-      label: Signature of Lawer
-      hint: null
+      label: Lawyer Signature
+      hint: Signature of the lawyer who prepared or witnessed this certificate.
       type: note
       options: []
       required: true
     - id: 9
       name: signature_of_tenant
-      label: Signature of Tenant
-      hint: null
+      label: Tenant Signature
+      hint: Signature of the tenant confirming the payment details above are correct.
       type: note
       options: []
       required: true
     - id: 10
-      name: date_signed_lawer
-      label: Date Signed by Lawer
-      hint: null
+      name: date_signed_lawyer
+      label: Date Signed by Lawyer
+      hint: Date the lawyer signed this certificate.
       type: date
       options: []
       required: true
     - id: 11
       name: date_signed_tenant
       label: Date Signed by Tenant
-      hint: null
+      hint: Date the tenant signed this certificate.
       type: date
       options: []
       required: true
     - id: 12
       name: certificate_number
       label: Certificate Number
-      hint: null
+      hint: Unique reference number for this certificate, if your office has assigned one. Leave blank if it will be numbered later.
       type: text
       options: []
-      required: true
+      required: false

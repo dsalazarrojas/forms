@@ -1,47 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: mary_kay_beauty_profile_by_julie_potts
+    title: Mary Kay Beauty Profile By Julie Potts
     pages:
     - id: 1
-      name: mary_kay_beauty_profile
-      label: mary_kay_beauty_profile
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: customer_name
-      label: customer_name
-      hint: null
+      label: Full Name
+      hint: Your name as you would like it to appear on your profile and order records.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
-      label: customer_email
-      hint: null
+      label: Email Address
+      hint: Personalized product tips and order updates are sent here.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Optional - for appointment reminders and quick questions.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: customer_phone
-      hint: null
-      type: text
-      options: []
+      name: experience
+      label: Experience With Mary Kay
+      hint: This helps me pitch my recommendations at the right level.
+      type: select_one
+      options:
+      - New to Mary Kay
+      - I use a few products
+      - Regular customer
+      - Longtime user
       required: false
     - id: 5
-      name: experience
-      label: customer_experience
-      hint: null
+      name: skin_type
+      label: Skin Type
+      hint: Pick what best describes your skin most days.
+      type: select_one
+      options:
+      - Dry
+      - Oily
+      - Combination
+      - Sensitive
+      - Not sure
+      required: false
+    - id: 6
+      name: skin_concerns
+      label: Skin Concerns
+      hint: Select everything you would like to improve.
+      type: select_multiple
+      options:
+      - Fine lines and wrinkles
+      - Acne or breakouts
+      - Dark spots
+      - Dryness
+      - Redness
+      - Large pores
+      - None right now
+      required: false
+    - id: 7
+      name: beauty_goals
+      label: Beauty Goals
+      hint: What would you like to achieve - an easy everyday routine, a special-event look, a skincare reset?
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: favorite_products
+      label: Current Favorite Products
+      hint: Mary Kay products you already use and love, so we build on your routine instead of replacing it.
       type: text
       options: []
       required: false
-    - id: 6
-      name: consultant_name
-      label: consultant_name
-      hint: null
+    - id: 9
+      name: birthday_month
+      label: Birthday Month
+      hint: So I can send your birthday gift and monthly specials at the right time.
+      type: select_one
+      options:
+      - January
+      - February
+      - March
+      - April
+      - May
+      - June
+      - July
+      - August
+      - September
+      - October
+      - November
+      - December
+      required: false
+    - id: 10
+      name: notes
+      label: Allergies Or Notes
+      hint: Ingredient allergies, sensitivities, or anything else I should know before recommending products.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: referred_by
+      label: How Did You Find Me
+      hint: A friend, social media, an event - it helps me know what is working.
       type: text
       options: []
       required: false

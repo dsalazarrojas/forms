@@ -1,210 +1,234 @@
 inputSchema:
   type: object
   properties:
-    title: video_storyboard_template
+    title: Video Production Storyboard Planning Template
     pages:
     - id: 1
       name: video_storyboard_template_page_1
-      label: video_storyboard_template_page_1
-      hint: null
+      label: Project or Video Title
+      hint: Working title of the video these storyboard panels belong to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: video_storyboard_template_page_2
-      label: video_storyboard_template_page_2
-      hint: null
+      label: Target Shoot Date
+      hint: First scheduled day of principal photography for this video.
       type: date
       options: []
       required: true
     - id: 3
       name: video_storyboard_template_page_3
-      label: video_storyboard_template_page_3
-      hint: null
+      label: Crew Call Time
+      hint: What time the crew arrives on the first shoot day.
       type: time
       options: []
       required: false
     - id: 4
       name: video_storyboard_template_page_4
-      label: video_storyboard_template_page_4
-      hint: null
+      label: Production Type
+      hint: What kind of video is being boarded?
       type: select_one
       options:
-      - Video 1
-      - Video 2
+      - Commercial / Brand Ad
+      - Music Video
+      - Short Film
+      - Corporate or Explainer Video
+      - Social Media Content
       required: false
     - id: 5
       name: video_storyboard_template_page_5
-      label: video_storyboard_template_page_5
-      hint: null
+      label: Director Name
+      hint: Person responsible for approving every panel in this board.
       type: text
       options: []
       required: true
     - id: 6
       name: video_storyboard_template_page_6
-      label: video_storyboard_template_page_6
-      hint: null
+      label: Shot Types Used Across the Board
+      hint: Select every framing you plan to draw panels for.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Wide / Establishing Shot
+      - Medium Shot
+      - Close-Up
+      - Over-the-Shoulder
+      - Aerial / Drone Shot
       required: false
     - id: 7
       name: video_storyboard_template_page_7
-      label: video_storyboard_template_page_7
-      hint: null
+      label: Number of Panels in This Board
+      hint: How many frames are drawn so far. One panel equals one shot setup.
       type: number
       options: []
       required: true
     - id: 8
       name: video_storyboard_template_page_8
-      label: video_storyboard_template_page_8
-      hint: null
+      label: Target Final Runtime (Seconds)
+      hint: Rough cut length you are aiming for, in seconds.
       type: number
       options: []
       required: false
     - id: 9
       name: video_storyboard_template_page_9
-      label: video_storyboard_template_page_9
-      hint: null
+      label: How to Fill In This Board
+      hint: Complete the project section first, then one block per panel. Reference panels by their frame numbers so department heads can find them quickly.
       type: note
       options: []
-      required: true
+      required: false
     - id: 10
       name: video_storyboard_template_page_10
-      label: video_storyboard_template_page_10
-      hint: null
+      label: Producer Email
+      hint: Email of the producer who circulates the board and collects approvals.
       type: email
       options: []
-      required: false
+      required: true
     - id: 11
       name: video_storyboard_template_page_11
-      label: video_storyboard_template_page_11
-      hint: null
+      label: Scene and Location Summary
+      hint: Short description of where this sequence takes place (e.g. "Scene 4 - diner interior, morning").
       type: text
       options: []
       required: true
     - id: 12
       name: video_storyboard_template_page_12
-      label: video_storyboard_template_page_12
-      hint: null
+      label: Camera Movement in Key Shots
+      hint: Dominant camera move planned for the panels in this sequence.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Static / Locked Off
+      - Pan or Tilt
+      - Dolly or Slider
+      - Handheld
+      - Crane or Jib
       required: false
     - id: 13
       name: video_storyboard_template_page_13
-      label: video_storyboard_template_page_13
-      hint: null
+      label: Delivery Aspect Ratio
+      hint: Frame shape the final video will be delivered in.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 16:9 Landscape
+      - 9:16 Vertical (Reels / Shorts / TikTok)
+      - 1:1 Square
+      - 2.39:1 Cinematic Widescreen
       required: false
     - id: 14
       name: video_storyboard_template_page_14
-      label: video_storyboard_template_page_14
-      hint: null
+      label: Board Status
+      hint: Where this storyboard stands in the approval process right now.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Pending Review
+      - Needs Revision
+      - Approved for Shooting
       required: true
     - id: 15
       name: video_storyboard_template_page_15
-      label: video_storyboard_template_page_15
-      hint: null
+      label: On-Camera Talent Featured
+      hint: Who appears in the panels of this sequence?
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Lead Performer(s)
+      - Supporting Cast
+      - Background Extras
+      - Voiceover Only
       required: false
     - id: 16
       name: video_storyboard_template_page_16
-      label: video_storyboard_template_page_16
-      hint: null
+      label: Props Featured in Frame
+      hint: Physical items the art department must source or place for these panels.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Hand Props
+      - Set Dressing
+      - Vehicles
+      - Food or Beverages
+      - Animals
       required: false
     - id: 17
       name: video_storyboard_template_page_17
-      label: video_storyboard_template_page_17
-      hint: null
+      label: Audio Elements Planned
+      hint: Select every sound element these shots depend on.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
+      - Dialogue On Camera
+      - Voiceover Narration
+      - Music Bed
+      - Sound Effects
+      - Ambient Room Sound
       required: true
     - id: 18
       name: video_storyboard_template_page_18
-      label: video_storyboard_template_page_18
-      hint: null
+      label: Key Line of Dialogue or Voiceover
+      hint: The single line that must land in this sequence, if any.
       type: text
       options: []
       required: false
     - id: 19
       name: video_storyboard_template_page_19
-      label: video_storyboard_template_page_19
-      hint: null
+      label: Talent Arrival Time
+      hint: When principal talent should arrive on the first shoot day, usually later than crew call.
       type: time
       options: []
       required: true
     - id: 20
       name: video_storyboard_template_page_20
-      label: video_storyboard_template_page_20
-      hint: null
+      label: Location Type
+      hint: Kind of space the panels are set in.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Studio Stage
+      - Interior Location
+      - Exterior Location
+      - Virtual Production / LED Volume
       required: false
     - id: 21
       name: video_storyboard_template_page_21
-      label: video_storyboard_template_page_21
-      hint: null
+      label: Departments That Must Review This Board
+      hint: Which heads need to sign off before the board locks.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
+      - Art Department
+      - Wardrobe
+      - Lighting and Grip
+      - VFX
+      - Stunts
       required: true
     - id: 22
       name: video_storyboard_template_page_22
-      label: video_storyboard_template_page_22
-      hint: null
+      label: Special Equipment or Rig
+      hint: Anything beyond the standard kit these panels require (e.g. gimbal, slider, rain rig).
       type: text
       options: []
       required: false
     - id: 23
       name: video_storyboard_template_page_23
-      label: video_storyboard_template_page_23
-      hint: null
+      label: Action Description for Main Sequence
+      hint: In one or two sentences, what happens on screen in the key panels.
       type: text
       options: []
       required: true
     - id: 24
       name: video_storyboard_template_page_24
-      label: video_storyboard_template_page_24
-      hint: null
+      label: Transition Out of the Sequence
+      hint: How the last panel of this sequence hands off to the next one.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Straight Cut
+      - Dissolve
+      - Fade to Black
+      - Whip Pan
       required: false
     - id: 25
       name: video_storyboard_template_page_25
-      label: video_storyboard_template_page_25
-      hint: null
+      label: Safety Flags for This Shoot
+      hint: Anything on set that triggers an extra safety review.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
+      - None
+      - Stunt Work
+      - Weapon or Replica Firearm Prop
+      - Minors On Set
+      - Fire, Smoke, or Pyrotechnics
       required: true

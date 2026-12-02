@@ -1,88 +1,125 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: daily_production_startup_checklist
+    title: Daily Production Startup Checklist
     pages:
     - id: 1
-      name: startup_checklist
-      label: startup_checklist
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: startup_time
-      label: startup_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
-      name: startup_date
-      label: startup_date
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the startup checklist is being completed. Use today's date.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: equipment_verification
-      label: equipment_verification
-      hint: null
-      type: select_multiple
-      options:
-      - Machinery
-      - Tools
-      - Other
-      required: false
-    - id: 5
-      name: safety_verification
-      label: safety_verification
-      hint: null
-      type: select_multiple
-      options:
-      - Wear Personal Protective Equipment
-      - Use Lockout/Tagout Procedures
-      - Regularly Inspect Equipment
-      required: false
-    - id: 6
-      name: startup_protocol
-      label: startup_protocol
-      hint: null
+      required: true
+    - id: 2
+      name: shift
+      label: Shift
+      hint: Select the shift this startup covers — for example, Day, Evening, or Night.
       type: select_one
       options:
-      - Standard 1
-      - Standard 2
-      - Standard 3
-      required: false
-    - id: 7
-      name: production_team
-      label: production_team
-      hint: null
+      - Day Shift
+      - Evening Shift
+      - Night Shift
+      required: true
+    - id: 3
+      name: production_line
+      label: Production Line or Area
+      hint: Name or number of the line, cell, or area being started up.
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 4
+      name: startup_time
+      label: Startup Time
+      hint: Time the startup checks began.
+      type: time
+      options: []
+      required: true
+    - id: 5
       name: supervisor_name
-      label: supervisor_name
-      hint: null
+      label: Supervisor Name
+      hint: Name of the supervisor responsible for authorizing today's startup.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: operator_name
+      label: Operator or Lead Name
+      hint: Person performing the checks and starting the line.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: equipment_verification
+      label: Equipment Verification
+      hint: Check each item you have verified is ready and in good working order.
+      type: select_multiple
+      options:
+      - Machinery powered on and calibrated
+      - Tools and fixtures staged
+      - Conveyors and feeds clear
+      - Sensors and controls responding
+      - No visible damage or leaks
+      required: true
+    - id: 8
+      name: safety_verification
+      label: Safety Verification
+      hint: Confirm each safety step is complete before any equipment runs.
+      type: select_multiple
+      options:
+      - Guards and interlocks in place
+      - Lockout/tagout cleared
+      - Personal protective equipment worn
+      - Emergency stops tested
+      - Work area clean and clear of hazards
+      required: true
+    - id: 9
+      name: materials_ready
+      label: Materials and Supplies Ready
+      hint: Check the material conditions required for this run.
+      type: select_multiple
+      options:
+      - Raw materials available and labeled
+      - Packaging and consumables staged
+      - First-article or quality sample approved
+      - Waste bins and handling ready
+      required: true
+    - id: 10
+      name: startup_protocol
+      label: Startup Protocol Followed
+      hint: Which documented startup procedure was used today.
+      type: select_one
+      options:
+      - Standard Daily Startup
+      - Cold Start After Downtime
+      - Restart After Unplanned Stoppage
+      required: true
+    - id: 11
+      name: issues_found
+      label: Issues Found During Checks
+      hint: Describe any defects, missing items, or concerns found. Write None if none.
       type: text
       options: []
       required: false
-    - id: 9
+    - id: 12
+      name: production_ready
+      label: Production Ready to Start?
+      hint: Final decision after all checks — only select Ready if every required check above is satisfied.
+      type: select_one
+      options:
+      - Ready to Start
+      - Not Ready — Hold for Correction
+      required: true
+    - id: 13
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: If you selected Not Ready, describe what was done or who was notified.
+      type: text
+      options: []
+      required: false
+    - id: 14
       name: comments
-      label: comments
-      hint: null
+      label: Additional Comments
+      hint: Any other notes about the startup, handover, or follow-up needed.
       type: text
       options: []
       required: false

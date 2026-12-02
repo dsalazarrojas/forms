@@ -1,68 +1,34 @@
-# corporate_governance_assessment_form - Help Guide
+# Corporate Governance Assessment Form
+
 ## Purpose
-The corporate governance assessment form is designed to evaluate and assess the effectiveness of an organization's corporate governance practices.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This assessment helps boards and leadership teams evaluate how well their corporate governance practices are working — board composition, meeting records, management reporting, risk and compliance oversight, transparency, and accountability. It is completed by directors, executives, managers, and others close to the organization's governance. The collected ratings and comments are meant to start a conversation about improvement, not to certify the organization's governance.
 
-1. Review each field and provide answers based on your knowledge of the organization's practices.
-2. For select fields, choose the most accurate option from the provided list.
-3. Be as detailed as possible when responding to text fields.
+## Field guide
 
-## Field-by-Field Explanation
+- **Organization Name** (optional): The organization being assessed, if it isn't obvious from context.
+- **Your Role** (required): Your relationship to the organization, so responses can be viewed by perspective.
+- **Board Composition** (required): Rate the board's size, mix of skills, and independence (1–5).
+- **Board Meeting Frequency** (optional): How often the full board meets.
+- **Meeting Minutes And Records** (required): Rate how complete and accurate meeting records are.
+- **Management Reporting** (required): Rate the quality and timeliness of what management provides the board.
+- **Reporting Frequency** (optional): How often management formally reports.
+- **Risk Management** (required): Rate how well risks are identified and managed.
+- **Compliance Oversight** (required): Rate board oversight of legal and regulatory compliance.
+- **Audit Trails** (required): Rate the completeness and reviewability of audit records.
+- **Transparency** (required): Rate the openness of decision-making and information.
+- **Accountability** (required): Rate how clearly responsibilities are assigned and enforced.
+- **Decision-Making Culture** (optional): How major decisions are typically made.
+- **Board Committees In Place** (optional): All committees that currently exist.
+- **Who Develops Policies** (optional): Groups involved in policy development.
+- **Governance Communication** (optional): Who is informed of governance decisions.
+- **Governance Strengths** (optional): What the organization does well.
+- **Areas For Improvement** (optional): What would most improve governance.
 
-* **Corporate Governance Practices**: 
-    * corporate_governance_practices (text): Briefly describe the organization's corporate governance practices.
-* **Board Composition**:
-    * board_composition (select_one): Select the type of governance that best describes the board's composition: Governance, Risk, or Compliance.
-* **Meeting Minutes**:
-    * meeting_minutes (text): Provide an example or description of meeting minutes, if applicable.
-* **Reporting**:
-    * reporting (select_multiple): Select the frequency of reporting: Quarterly, Monthly, or Annual.
-* **Decision Making**:
-    * decision_making (text): Explain the decision-making process in the organization.
-* **Policy Development**:
-    * policy_development (select_multiple): Select the type of policy development that occurs in the organization: Board, Management, or Employees.
-* **Risk Management**:
-    * risk_management (select_multiple): Select the type of risk management: Internal, External, or Both.
-* **Compliance**:
-    * compliance (select_multiple): Select the type of compliance: Internal, External, or Both.
-* **Audit Trails**:
-    * audit_trails (text): Provide an example or description of audit trails, if applicable.
-* **Transparency**:
-    * transparency (select_one): Select the level of transparency: High, Medium, or Low.
-* **Accountability**:
-    * accountability (select_multiple): Select the type of accountability: Internal, External, or Both.
-* **Communication**:
-    * communication (select_multiple): Select the types of communication: Board, Management, or Employees.
-* **Decision Making Process**:
-    * decision_making_process (text): Describe the decision-making process in the organization.
-* **Meeting Frequency**:
-    * meeting_frequency (text): Report how often board meetings take place.
-* **Reporting Frequency**:
-    * reporting_frequency (text): Report the frequency of reporting in the organization.
-* **Transparency Level**:
-    * transparency_level (text): Describe the level of transparency in the organization.
-* **Accountability Level**:
-    * accountability_level (text): Describe the level of accountability in the organization.
-* **Decision Making Culture**:
-    * decision_making_culture (select_multiple): Select the type of decision-making culture: Consensus, Other.
-* **Decision Making Process**:
-    * decision_making_process (text): Describe the decision-making process in the organization.
-* **Board Committees**:
-    * board_committees (text): List any existing board committees.
-* **Board Committees Meeting Frequency**:
-    * board_committees_meeting_frequency (text): Report how often board committee meetings take place.
-* **Board Committees Reporting**:
-    * board_committees_reporting (text): Report the frequency of reporting from board committees.
-* **Board Committees Reporting Frequency**:
-    * board_committees_reporting_frequency (text): Report the frequency of reporting from board committees.
-* **Board Committees Reporting Transparency**:
-    * board_committees_reporting_transparency (select_multiple): Select the level of transparency from board committees: High, Medium, or Low.
-* **Board Committees Decision Making Culture**:
-    * board_committees_decision_making_culture (text): Describe the decision-making culture of board committees.
+## Before publishing
 
-## Tips
-- Please be as detailed as possible when responding to text fields.
-- Select the most accurate option from the select fields.
-- Review the form carefully before submitting to ensure accuracy.
+- Assessments like this are diagnostics, not audits or certifications — do not present the results as an independent or legally valid evaluation of governance.
+- Decide whether responses should be anonymous; named assessments are more useful for follow-up but can make respondents less candid.
+- Have the board agree on who sees the aggregated results and how they will be used before circulating the form.
+- If the results could feed formal compliance reporting, have legal counsel review the questions and the wording of the report so nothing is mischaracterized.
+- Consider repeating the assessment on a regular cadence (for example, annually) so changes can be measured over time.

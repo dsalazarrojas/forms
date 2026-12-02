@@ -4,23 +4,9 @@ inputSchema:
     title: Remote Work Experience Survey Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: what_was_the_reason
-      label: what was the reason
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
       name: job_title
-      label: job title
-      hint: null
+      label: Job Title
+      hint: The title that best describes the role you held while working remotely.
       type: select_one
       options:
       - Software Engineer
@@ -30,60 +16,65 @@ inputSchema:
       - Sales Manager
       - Operations Manager
       - Finance Manager
+      - Human Resources
       - Other
       required: true
-    - id: 4
-      name: how_long_did_you_work
-      label: how long did you work
-      hint: null
+    - id: 2
+      name: company_name
+      label: Company Name
+      hint: Optional — leave blank if you prefer not to name your employer.
+      type: text
+      options: []
+      required: false
+    - id: 3
+      name: months_worked_remotely
+      label: How Long Did You Work Remotely? (Months)
+      hint: Enter the total number of months you worked remotely, in whole numbers.
       type: number
       options: []
       required: true
-    - id: 5
-      name: what_was_the_company_name
-      label: what was the company
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: what_was_the_work_arrangement
-      label: what was the work arrangement
-      hint: null
-      type: select_multiple
+    - id: 4
+      name: work_arrangement
+      label: Work Arrangement
+      hint: Choose the arrangement that best describes your remote role.
+      type: select_one
       options:
       - Full-time
       - Part-time
-      - Freelance
-      - Remote
-      - On-site
-      - Flexible
+      - Freelance / Contract
+      - Fully remote
+      - Hybrid (mix of remote and on-site)
       required: true
-    - id: 7
-      name: rate_your_experience
-      label: rate your experience
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 8
-      name: why_did_you_choose
-      label: why did you choose
-      hint: null
-      type: select_one
+    - id: 5
+      name: reason_for_remote
+      label: Why Did You Work Remotely?
+      hint: Select all the reasons that apply to you.
+      type: select_multiple
       options:
       - Flexibility
       - Better work-life balance
       - Reduced commuting time
       - Increased productivity
-      - Improved relationships
+      - Employer required it
       - Other
       required: true
-    - id: 9
-      name: how_did_you_feel
-      label: how did you feel
-      hint: null
+    - id: 6
+      name: overall_rating
+      label: Overall Experience Rating
+      hint: Rate your overall experience working remotely on a scale from 1 (very negative) to 5 (very positive).
       type: select_one
+      options:
+      - '1 – Very negative'
+      - '2'
+      - '3'
+      - '4'
+      - '5 – Very positive'
+      required: true
+    - id: 7
+      name: how_did_you_feel
+      label: How Did You Feel Most of the Time?
+      hint: Select all the emotions that describe your typical state while working remotely.
+      type: select_multiple
       options:
       - Focused
       - Energized
@@ -91,142 +82,99 @@ inputSchema:
       - Calm
       - Bored
       - Stressed
+      - Lonely
+      - Overwhelmed
       - Other
+      required: true
+    - id: 8
+      name: job_satisfaction
+      label: Job Satisfaction Rating
+      hint: Rate how satisfied you were with your remote job on a scale from 1 (very unsatisfied) to 5 (very satisfied).
+      type: select_one
+      options:
+      - '1 – Very unsatisfied'
+      - '2'
+      - '3'
+      - '4'
+      - '5 – Very satisfied'
+      required: true
+    - id: 9
+      name: work_life_balance_impact
+      label: How Did Remote Work Affect Your Work-Life Balance?
+      hint: Choose the answer that best describes the change you noticed.
+      type: select_one
+      options:
+      - Improved it
+      - Made it worse
+      - No change
       required: true
     - id: 10
       name: would_you_recommend
-      label: would you recommend
-      hint: null
+      label: Would You Recommend Remote Work to Others?
+      hint: Based on your own experience, how likely would you be to recommend remote work?
       type: select_one
       options:
-      - Strongly agree
-      - Somewhat agree
-      - Neutral
-      - Somewhat disagree
-      - Strongly disagree
+      - Definitely yes
+      - Probably yes
+      - Not sure
+      - Probably not
+      - Definitely not
       required: true
     - id: 11
-      name: additional_comments
-      label: additional comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: job_satisfaction
-      label: job satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: would_you_like_to_continue
-      label: would you like to continue
-      hint: null
+      name: continue_remote
+      label: Would You Continue Working Remotely in the Future?
+      hint: Whether you would choose a remote or hybrid arrangement again given the choice.
       type: select_one
       options:
-      - Strongly agree
-      - Somewhat agree
-      - Neutral
-      - Somewhat disagree
-      - Strongly disagree
-      required: false
-    - id: 14
-      name: why_didnt_you
-      label: why didnt you
-      hint: null
-      type: select_one
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 12
+      name: why_not_continue
+      label: If No, Why Would You Not Continue?
+      hint: Only answer if you chose "No" above. Select all that apply.
+      type: select_multiple
       options:
       - Lack of job security
       - No opportunities for advancement
       - Limited career growth
+      - Isolation or loneliness
+      - Blurred work-life boundaries
       - Other
       required: false
+    - id: 13
+      name: weekly_hours
+      label: Average Weekly Hours Worked
+      hint: Optional — your typical hours per week while working remotely.
+      type: number
+      options: []
+      required: false
+    - id: 14
+      name: commute_time_saved
+      label: Commute Time Saved (Minutes per Day)
+      hint: Optional — roughly how much daily commuting time you saved while remote.
+      type: number
+      options: []
+      required: false
     - id: 15
-      name: how_did_it_affect
-      label: how did it affect
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: what_worked_well
+      label: What Worked Well?
+      hint: Optional — the best parts of your remote work experience.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: how_many_hours
-      label: how many hours
-      hint: null
+      name: what_didnt_work
+      label: What Didn't Work Well?
+      hint: Optional — the challenges or downsides you experienced while remote.
       type: text
       options: []
       required: false
     - id: 17
-      name: how_long_did_you_commute
-      label: how long did you commute
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: what_didnt_work
-      label: what didnt work
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: would_you
-      label: would you
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - No opinion
-      required: false
-    - id: 20
-      name: prophets_22
-      label: None
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: what_was_your_experience
-      label: what was your experience
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
       name: additional_comments
-      label: additional comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: job_satisfaction
-      label: job satisfaction
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: would_you_like_to_continue
-      label: would you like to continue
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: additional_comments_2
-      label: additional comments 2
-      hint: null
-      type: note
+      label: Additional Comments
+      hint: Optional — anything else about your remote work experience you'd like to share.
+      type: text
       options: []
       required: false

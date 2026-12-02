@@ -1,184 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: K 2D Feedback Survey
+    title: K-2 Grade Feedback Survey
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: respondent_name
+      label: Parent or Guardian Name
+      hint: Your name, if you would like to include it
       type: text
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
-      name: teacher_name
-      label: Teacher Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: student_id
-      label: Student ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: rating
-      label: Rating
-      hint: null
+      name: student_grade
+      label: Student Grade Level
+      hint: Select the grade your child is in
       type: select_one
       options:
-      - Excellent
-      - Good
+      - Kindergarten
+      - 1st Grade
+      - 2nd Grade
+      required: true
+    - id: 3
+      name: teacher_name
+      label: Teacher Name
+      hint: Name of the teacher whose class you are reviewing
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: subject_area
+      label: Subject or Activity
+      hint: Select the subject or activity you are giving feedback on
+      type: select_one
+      options:
+      - Reading
+      - Math
+      - Science
+      - Art
+      - Music
+      - Physical Education
+      - General Classroom
+      required: true
+    - id: 5
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: How satisfied are you with this class overall?
+      type: select_one
+      options:
+      - Very dissatisfied
+      - Somewhat dissatisfied
+      - Neutral
+      - Somewhat satisfied
+      - Very satisfied
+      required: true
+    - id: 6
+      name: communication_quality
+      label: Communication Quality
+      hint: How well did the teacher keep you informed about your child's progress?
+      type: select_one
+      options:
+      - Poor
       - Fair
-      - Needs Improvement
-      required: false
+      - Good
+      - Very good
+      - Excellent
+      required: true
+    - id: 7
+      name: child_enjoyment
+      label: Child Enjoyment
+      hint: How much does your child seem to enjoy this class?
+      type: select_one
+      options:
+      - Not at all
+      - A little
+      - Somewhat
+      - A lot
+      - Enjoys it very much
+      required: true
+    - id: 8
+      name: homework_difficulty
+      label: Homework Difficulty
+      hint: How does the homework level feel to you and your child?
+      type: select_one
+      options:
+      - Too hard
+      - About right
+      - Too easy
+      required: true
+    - id: 9
+      name: learning_progress
+      label: Learning Progress
+      hint: How well do you feel your child is progressing in this subject?
+      type: select_one
+      options:
+      - Poor
+      - Fair
+      - Good
+      - Very good
+      - Excellent
+      required: true
+    - id: 10
+      name: recommend
+      label: Would You Recommend?
+      hint: Would you recommend this class to other families?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 11
-      name: submit
-      label: Submit
-      hint: null
+      name: strengths
+      label: Strengths
+      hint: What is working well in this class?
       type: text
       options: []
       required: false
     - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: improvements
+      label: Suggested Improvements
+      hint: What could the school or teacher do differently?
+      type: text
       options: []
       required: false
     - id: 13
-      name: phone
-      label: Phone
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Anything else you would like to share
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: department_id
-      label: Department ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: teacher
-      label: Teacher
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: parent_name
-      label: Parent Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: parent_email
-      label: Parent Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: parent_phone
-      label: Parent Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: student_name
-      label: Student Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: student_email
-      label: Student Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: student_phone
-      label: Student Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: student_id
-      label: Student ID
-      hint: null
-      type: number
       options: []
       required: false

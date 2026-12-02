@@ -1,37 +1,35 @@
 # Diet Plan Update Communication Form - Help Guide
+
 ## Purpose
-The Diet Plan Update Communication Form is designed to collect information about a user's health and medical conditions to update their diet plan.
+
+This form is used by clients to communicate changes between their nutrition professional and themselves, so an existing diet plan can be reviewed and updated. It collects the requested change, the reason behind it, and any new allergies, medications, or medical changes that could affect the plan. Use it whenever something relevant changes or when the current plan no longer feels like the right fit.
 
 ## How To Complete This Form
-1. To complete this form, please fill in all the required fields.
-2. Select 'Yes' or 'No' for the fields where applicable.
-3. Provide detailed answers for the text fields.
+
+* Describe the change you want as concretely as you can, for example "remove gluten" or "increase protein at breakfast".
+* Only share medical information you are comfortable with and that is relevant to your nutrition plan.
+* If you are unsure whether a medication interacts with your diet, ask your nutrition professional or a qualified clinician; this form is not a substitute for medical advice.
+* Provide a contact method so the updated plan can reach you.
 
 ## Field-by-Field Explanation
-* **User Input** (1, text, optional): Provide any additional information about yourself that is not covered in the other fields.
-* **Dietary Plan** (2, text, optional): Describe your current dietary plan, including any changes you would like to make.
-* **Medical Issues** (3, text, optional): List any medical issues you are currently experiencing.
-* **Allergies** (4, select_multiple, optional): Select any allergies you have.
-* **Medications** (5, select_multiple, optional): Select any medications you are currently taking.
-* **Medical History** (6, select_multiple, optional): Select any medical history you have.
-* **Contact Info** (7, text, optional): Provide your contact information, including your name, phone number, and email address.
-* **Medical Procedure** (8, text, optional): Describe any medical procedures you have undergone.
-* **Medical Condition** (9, text, optional): Describe your current medical condition.
-* **Medical History 2** (10, text, optional): Provide any additional medical history information.
-* **Medical Issues 2** (11, text, optional): List any additional medical issues you are currently experiencing.
-* **Medical Procedure 2** (12, text, optional): Describe any additional medical procedures you have undergone.
-* **Medical Condition 2** (13, text, optional): Describe any additional medical conditions you are currently experiencing.
-* **Medical Test** (14, text, optional): Describe any medical tests you have undergone.
-* **Medical Test Result** (15, text, optional): Describe the results of your medical tests.
-* **Medical Specialist** (16, text, optional): Describe any medical specialists you have seen.
-* **Medication** (17, text, optional): List any medications you are currently taking.
-* **Medical Diagnosis** (18, text, optional): Describe your medical diagnosis.
-* **Medical Test Request** (19, text, optional): Describe any medical test requests you have.
-* **Client Response** (20, text, optional): Provide any comments or responses you have about your treatment.
-* **Medical Test Result 2** (21, text, optional): Describe the results of any additional medical tests.
-* **Medical Diagnosis 2** (22, text, optional): Describe your additional medical diagnosis.
-* **Medical Condition** (23, text, optional): Describe any additional medical conditions you are currently experiencing.
-* **Medical Procedure** (24, text, optional): Describe any additional medical procedures you have undergone.
-* **User Comments** (25, text, optional): Provide any additional comments or feedback you have about your treatment.
 
-Note: Some fields are marked as optional, but please complete all fields that apply to you. If you have any questions or concerns, please contact us.
+* **Full Name (1)** (`text`): Enter your full name so your nutrition professional can match this update to your file.
+* **Email Address (2)** (`email`): Enter the email address associated with your nutrition plan.
+* **Date of Update (3)** (`date`): Enter the date you are submitting this update.
+* **Current Diet Plan (4)** (`text`): Briefly describe the diet plan you are currently following so the changes can be compared against it.
+* **Change Requested (5)** (`text`): Describe the change you would like to your diet plan, for example a new goal, a removed food group, or adjusted portion sizes.
+* **Reason for Change (6)** (`select_one`): Select the main reason you are requesting this update.
+* **New Allergies or Intolerances (7)** (`select_multiple`): Select any new allergies or food intolerances since your last plan update.
+* **Medications or Supplements Added (8)** (`text`): List any new medications, supplements, or dosage changes that could affect your diet plan.
+* **Recent Medical Changes (9)** (`text`): Note any recent medical changes relevant to nutrition, such as a new diagnosis or procedure.
+* **Weight Change (10)** (`select_one`): Select how your weight has trended since the last update, if known.
+* **Energy and Digestion Feedback (11)** (`text`): Describe how you have been feeling on the current plan, for example energy levels or digestive comfort.
+* **Questions for Your Nutrition Professional (12)** (`text`): Write any questions or requests you want addressed in the updated plan.
+* **Preferred Contact Method (13)** (`select_one`): Select how you would like to receive the updated plan and any follow-up questions.
+
+## Before publishing
+
+* This form is for communication about a nutrition plan and is not medical advice or a substitute for a consultation. Make that clear to users so nobody relies on it for diagnosis or treatment decisions.
+* The form collects health-related personal information (allergies, medications, medical changes). Confirm how these responses are stored, who can view them, and that your handling complies with the privacy regulations that apply to you (for example, GDPR or HIPAA where relevant).
+* Adjust the allergy options so they reflect the food categories your practice actually asks about, and remove any you do not use.
+* Tell users that an updated plan takes time to review; set expectations for a reply time so they do not follow unapproved changes in the meantime.

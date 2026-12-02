@@ -1,68 +1,111 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: launch_registration
+    title: Product Launch Event Registration Form
     pages:
     - id: 1
-      name: launch_registration_form
-      label: launch_registration_form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you want it on the event guest list.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Enter your email so we can send your registration confirmation and event updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name
-      label: name
-      hint: null
+      name: phone
+      label: Phone
+      hint: Optional. Provide a number in case of same-day changes to the event.
       type: text
       options: []
       required: false
     - id: 4
-      name: date
-      label: start_date
-      hint: null
-      type: date
+      name: organization
+      label: Organization
+      hint: Enter your company or organization, if you are registering on its behalf.
+      type: text
       options: []
       required: false
     - id: 5
-      name: time
-      label: start_time
-      hint: null
-      type: time
-      options: []
+      name: attendee_role
+      label: Attendee Role
+      hint: Select the role that best describes why you are attending.
+      type: select_one
+      options:
+      - Attendee
+      - Media or press
+      - Partner
+      - Speaker
+      - Student
+      - Other
       required: false
     - id: 6
-      name: location
-      label: location
-      hint: null
-      type: text
+      name: event_date
+      label: Event Date
+      hint: Select the launch event date you are registering for.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: event_time
+      label: Event Start Time
+      hint: Select the event start time.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: event_location
+      label: Event Location
+      hint: Enter the venue address or online join link for the event.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: guest_count
+      label: Number of Guests
+      hint: Optional. Enter how many people you are registering for.
+      type: number
       options: []
       required: false
-    - id: 8
-      name: phone
-      label: phone
-      hint: null
+    - id: 10
+      name: dietary_requirements
+      label: Dietary or Accessibility Requirements
+      hint: Tell us about any dietary needs or accessibility requirements for the event.
       type: text
       options: []
       required: false
-    - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
+    - id: 11
+      name: how_heard
+      label: How Did You Hear About This Event?
+      hint: Optional. Helps us understand which channels reach attendees.
+      type: select_one
+      options:
+      - Social media
+      - Email invite
+      - Colleague or partner
+      - Website
+      - Other
+      required: false
+    - id: 12
+      name: comments
+      label: Additional Comments
+      hint: Add anything else the organizers should know about your registration.
+      type: text
       options: []
       required: false

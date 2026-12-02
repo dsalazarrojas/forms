@@ -1,186 +1,172 @@
 inputSchema:
   type: object
   properties:
-    title: online-therapy-consent-form
+    title: Online Therapy Consent Form
     pages:
     - id: 1
-      name: patient_consent
-      label: Patient Consent
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Full name of the person receiving therapy.
       type: text
       options: []
       required: true
     - id: 2
-      name: online_therapy_consent
-      label: Online Therapy Consent
-      hint: null
-      type: text
+      name: patient_date_of_birth
+      label: Patient Date of Birth
+      hint: Used to confirm the patient's identity and age.
+      type: date
       options: []
       required: true
     - id: 3
-      name: patient_consent_status
-      label: Patient Consent Status
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: patient_email
+      label: Patient Email
+      hint: Email address where session links and consent records are sent.
+      type: email
+      options: []
       required: true
     - id: 4
-      name: next_of_kin_consent
-      label: Next of Kin Consent
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: patient_phone
+      label: Patient Phone
+      hint: Phone number for scheduling and emergency contact.
+      type: text
+      options: []
       required: true
     - id: 5
-      name: healthcare_provider
-      label: Healthcare Provider
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: patient_address
+      label: Patient Address
+      hint: Current address where the patient receives therapy.
+      type: text
+      options: []
       required: true
     - id: 6
-      name: patient_name
-      label: Patient Name
-      hint: null
+      name: healthcare_provider_name
+      label: Healthcare Provider Name
+      hint: Name of the therapist, counselor, or provider delivering the online sessions.
       type: text
       options: []
       required: true
     - id: 7
-      name: patient_date_of_birth
-      label: Patient Date of Birth
-      hint: null
-      type: date
+      name: healthcare_provider_phone
+      label: Healthcare Provider Phone
+      hint: Phone number for the healthcare provider.
+      type: text
       options: []
       required: true
     - id: 8
-      name: online_therapy_start_date
-      label: Online Therapy Start Date
-      hint: null
-      type: date
+      name: healthcare_provider_email
+      label: Healthcare Provider Email
+      hint: Email address for the healthcare provider.
+      type: email
       options: []
       required: true
     - id: 9
-      name: online_therapy_end_date
-      label: Online Therapy End Date
-      hint: null
+      name: therapy_start_date
+      label: Therapy Start Date
+      hint: Expected date the online therapy sessions begin.
       type: date
       options: []
       required: true
     - id: 10
-      name: online_therapy_frequency
-      label: Online Therapy Frequency
-      hint: null
-      type: text
+      name: therapy_end_date
+      label: Therapy End Date
+      hint: Optional. Expected end date, if known at the time of consent.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 11
-      name: healthcare_provider_contact_info
-      label: Healthcare Provider Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: therapy_frequency
+      label: Session Frequency
+      hint: How often online therapy sessions are expected to take place.
+      type: select_one
+      options:
+      - Weekly
+      - Twice a Week
+      - Biweekly
+      - Monthly
+      - As Needed
+      required: true
     - id: 12
-      name: patient_notes
-      label: Patient Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: patient_consent
+      label: I consent to online therapy with the provider named above.
+      hint: Confirm you agree to receive therapy through online sessions.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: next_of_kin_contact_info
-      label: Next of Kin Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: video_sessions_consent
+      label: I consent to therapy sessions conducted over video call.
+      hint: Confirm you agree to sessions that use video conferencing software.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: healthcare_provider_notes
-      label: Healthcare Provider Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: withdrawal_acknowledged
+      label: I understand I can withdraw consent at any time.
+      hint: Confirm you know you can stop or change consent during treatment.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 15
-      name: patient_email
-      label: Patient Email
-      hint: null
-      type: email
-      options: []
+      name: privacy_acknowledged
+      label: I acknowledge how my health information will be stored and handled.
+      hint: Confirm you reviewed the privacy and data-handling practices explained to you.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
-      name: next_of_kin_email
-      label: Next of Kin Email
-      hint: null
-      type: email
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Person to contact if an emergency arises during a session.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: healthcare_provider_email
-      label: Healthcare Provider Email
-      hint: null
-      type: email
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact.
+      type: text
       options: []
       required: true
     - id: 18
-      name: patient_address
-      label: Patient Address
-      hint: null
+      name: next_of_kin_name
+      label: Next of Kin Name
+      hint: Optional. Name of the patient's next of kin, if they want it on record.
       type: text
       options: []
-      required: true
+      required: false
     - id: 19
-      name: next_of_kin_address
-      label: Next of Kin Address
-      hint: null
-      type: text
+      name: next_of_kin_email
+      label: Next of Kin Email
+      hint: Optional. Email for the next of kin, if provided.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 20
-      name: healthcare_provider_address
-      label: Healthcare Provider Address
-      hint: null
+      name: patient_notes
+      label: Patient Notes
+      hint: Optional. Anything about your situation, preferences, or conditions the provider should know.
       type: text
       options: []
-      required: true
+      required: false
     - id: 21
-      name: patient_phone
-      label: Patient Phone
-      hint: null
+      name: signature
+      label: Patient Signature
+      hint: Sign your name to confirm you understand and agree to the consent terms.
       type: text
       options: []
       required: true
     - id: 22
-      name: next_of_kin_phone
-      label: Next of Kin Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: healthcare_provider_phone
-      label: Healthcare Provider Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: signature
-      label: Signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: date
-      label: Date
-      hint: null
+      name: signature_date
+      label: Signature Date
+      hint: Date the consent form was signed.
       type: date
       options: []
-      required: false
+      required: true

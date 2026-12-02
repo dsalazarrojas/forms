@@ -1,77 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: official_document_header_form
+    title: Official Document Header Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
+      name: document_title
+      label: Document Title
+      hint: Enter the official title as it should appear in the header.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: document_id
-      label: Document Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: document_name
-      label: Document Name
-      hint: null
+      name: document_number
+      label: Document Number
+      hint: Enter the controlled document number (e.g., POL-2026-014).
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: document_type
       label: Document Type
-      hint: null
+      hint: Select the category this document belongs to.
       type: select_one
       options:
-      - Document 1
-      - Document 2
-      required: false
+      - Policy
+      - Procedure
+      - Form or Template
+      - Report
+      - Contract or Agreement
+      - Correspondence
+      - Other
+      required: true
+    - id: 4
+      name: version
+      label: Version
+      hint: Enter the version identifier (e.g., 1.0, 2.1, Draft).
+      type: text
+      options: []
+      required: true
     - id: 5
       name: issue_date
       label: Issue Date
-      hint: null
+      hint: Select the date the document was issued or last revised.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: created_by
-      label: Created By
-      hint: null
+      label: Prepared By
+      hint: Enter the full name of the person who prepared the document.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: created_by_title
-      label: Title
-      hint: null
+      name: department
+      label: Owning Department
+      hint: Enter the department responsible for maintaining this document.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
-      options: []
+      name: confidentiality
+      label: Confidentiality Level
+      hint: Choose the handling level for this document.
+      type: select_one
+      options:
+      - Public
+      - Internal Only
+      - Confidential
+      - Strictly Confidential
       required: false
     - id: 9
-      name: document_number
-      label: Document Number
-      hint: null
+      name: document_description
+      label: Brief Description
+      hint: In one sentence, describe the purpose of the document (optional).
       type: text
       options: []
       required: false
     - id: 10
-      name: document_number_2
-      label: Document Number 2
-      hint: null
+      name: approved_by
+      label: Approved By
+      hint: Enter the name and title of the person who approved the document (optional).
       type: text
       options: []
       required: false

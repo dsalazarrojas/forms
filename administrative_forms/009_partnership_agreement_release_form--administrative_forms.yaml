@@ -1,49 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: partnership_agreement_release_form
+    title: Partnership Agreement Release Form
     pages:
     - id: 1
-      name: partnership_agreement
-      label: partnership_agreement
-      hint: null
+      name: form_intro
+      label: About This Form
+      hint: Use this form to record the termination or release of a partnership agreement, including the reason for ending it, any notice period given, termination fees, and the signatures of the partners involved.
       type: note
       options: []
       required: false
     - id: 2
       name: partner_names
-      label: partner_names
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: termination_date
-      label: termination_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: termination_reason
-      label: termination_reason
-      hint: null
+      label: Partner Names
+      hint: Enter the full legal name of each partner who is a party to the agreement being terminated. Separate multiple names with commas.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: termination_date
+      label: Termination Date
+      hint: The date on which the partnership agreement takes effect as ended.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: termination_reason
+      label: Termination Reason
+      hint: Briefly explain why the partnership is being terminated, for example a mutual decision, business closure, or a dispute between partners.
+      type: text
+      options: []
+      required: true
     - id: 5
       name: notice_period
-      label: notice_period
-      hint: null
+      label: Notice Period Length
+      hint: How much notice was given before the termination, if any. Leave blank when no notice period applied.
       type: number
       options: []
       required: false
     - id: 6
       name: notice_period_units
-      label: notice_period_units
-      hint: null
+      label: Notice Period Units
+      hint: The unit of time for the notice period you entered above (weeks, months, or years).
       type: select_one
       options:
       - week
@@ -52,147 +50,102 @@ inputSchema:
       required: false
     - id: 7
       name: agreement_details
-      label: agreement_details
-      hint: null
+      label: Agreement Details
+      hint: Reference details of the original agreement, such as its date, agreement number, or a short description.
       type: text
       options: []
       required: false
     - id: 8
-      name: sign_date
-      label: sign_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: sign_time
-      label: sign_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: signature_date
-      label: signature_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: signature_time
-      label: signature_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
       name: agreement_status
-      label: agreement_status
-      hint: null
+      label: Agreement Status
+      hint: The current status of the agreement at the time this form is completed, for example cancelled after termination.
       type: select_one
       options:
       - active
       - inactive
       - cancelled
-      required: true
-    - id: 13
+      required: false
+    - id: 9
       name: agreement_type
-      label: agreement_type
-      hint: null
+      label: Agreement Type
+      hint: Whether the agreement being released is a partnership agreement or a non-partnership agreement.
       type: select_one
       options:
       - partnership
-      - non partnership
+      - non-partnership
       required: false
-    - id: 14
+    - id: 10
       name: termination_type
-      label: termination_type
-      hint: null
+      label: Termination Type
+      hint: Choose mutual if all partners agreed to the termination, or unilateral if one party ended the agreement.
       type: select_one
       options:
       - mutual
       - unilateral
       required: false
-    - id: 15
-      name: notice_period_days
-      label: notice_period_days
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: notice_period_units
-      label: notice_period_units
-      hint: null
-      type: select_one
-      options:
-      - week
-      - month
-      - year
-      required: false
-    - id: 17
-      name: notice_period_custom
-      label: notice_period_custom
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
+    - id: 11
       name: exit_proceedings
-      label: exit_proceedings
-      hint: null
+      label: Exit Proceedings
+      hint: Use this section to record how the partners' exit was handled, for example the return of assets or the settlement of accounts.
       type: note
       options: []
       required: false
-    - id: 19
+    - id: 12
       name: exit_proceedings_date
-      label: exit_proceedings_date
-      hint: null
+      label: Exit Proceedings Date
+      hint: The date on which the exit proceedings were completed, if they have taken place.
       type: date
       options: []
       required: false
-    - id: 20
+    - id: 13
       name: exit_proceedings_time
-      label: exit_proceedings_time
-      hint: null
+      label: Exit Proceedings Time
+      hint: The time at which the exit proceedings were completed, if relevant.
       type: time
       options: []
       required: false
-    - id: 21
+    - id: 14
       name: termination_fees
-      label: termination_fees
-      hint: null
+      label: Termination Fees
+      hint: The total amount of any fees owed as a result of the termination, if applicable.
       type: number
       options: []
       required: false
-    - id: 22
+    - id: 15
       name: termination_fees_currency
-      label: termination_fees_currency
-      hint: null
+      label: Termination Fees Currency
+      hint: The currency of the termination fee amount, for example USD, EUR, or GBP.
       type: select_one
       options:
-      - usd
-      - eur
-      - gbp
+      - USD
+      - EUR
+      - GBP
       required: false
-    - id: 23
-      name: termination_fees_amount
-      label: termination_fees_amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
+    - id: 16
       name: termination_fees_description
-      label: termination_fees_description
-      hint: null
+      label: Termination Fees Description
+      hint: Briefly describe what the termination fees cover, for example an early-termination charge or a settlement payment.
       type: text
       options: []
       required: false
-    - id: 25
+    - id: 17
+      name: signature_date
+      label: Signature Date
+      hint: The date on which the parties sign the release.
+      type: date
+      options: []
+      required: false
+    - id: 18
+      name: signature_time
+      label: Signature Time
+      hint: The time of day the release is signed, if needed for your records.
+      type: time
+      options: []
+      required: false
+    - id: 19
       name: terms_and_conditions
-      label: terms_and_conditions
-      hint: null
+      label: Additional Terms and Conditions
+      hint: Note any additional terms, conditions, or agreed exceptions that apply to the release and are not covered elsewhere on this form.
       type: text
       options: []
       required: false

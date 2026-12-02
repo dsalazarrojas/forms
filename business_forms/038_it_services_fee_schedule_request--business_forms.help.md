@@ -1,99 +1,40 @@
-# it_services_fee_schedule_request - Help Guide
+# IT Services Fee Schedule Request - Help Guide
+
 ## Purpose
-The "it_services_fee_schedule_request" form is used to collect information about a service request, enabling the efficient management and processing of service requests.
+This form lets a business request a detailed price quote for IT services before signing a contract. Company buyers use it to describe the service they need, the number of users or units, the commitment period, and any special requirements, so the provider can return an accurate fee schedule. The form collects company and contact details, service type and description, quantities, contract and billing preferences, budget range, and any deadlines.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Select the provider of the service.
-2. Provide pricing information (if applicable).
-3. Enter contact and billing details.
-4. Schedule the service (if required).
-5. Select additional service options (if applicable).
-6. Enter service notes and status.
-7. Set the service priority and type.
-8. Assign a tool (if necessary).
+1. Enter your company name and the contact details of the person handling the request.
+2. Choose the service type and describe the exact services or deliverables you need priced.
+3. Enter the number of users or units the service will cover, if known.
+4. Choose the contract length, billing cycle, and budget range that match your needs.
+5. Enter your preferred start date and any quote deadline you are working to.
+6. Add details about your current provider and any compliance or integration requirements.
+7. Review your answers and submit the request.
 
 ## Field-by-Field Explanation
-Here's a detailed explanation of each field:
 
-* **Select Provider (id: 1)**: 
-  - Type: Select One
-  - Description: Choose the provider of the service.
-* **Pricing Info (id: 2)**:
-  - Type: Text
-  - Description: Enter pricing information (if applicable).
-* **Contact Details (id: 3)**:
-  - Type: Note
-  - Description: Enter contact details, such as name, email, and phone number.
-* **Schedule Service (id: 4)**:
-  - Type: Select Multiple
-  - Description: Select the schedule for the service.
-* **Service Options (id: 5)**:
-  - Type: Select Multiple
-  - Description: Select additional service options (if applicable).
-* **Special Requests (id: 6)**:
-  - Type: Text
-  - Description: Enter any special requests or instructions for the service.
-* **Service Type (id: 7)**:
-  - Type: Select One
-  - Description: Choose the type of service.
-* **Service Hours (id: 8)**:
-  - Type: Time
-  - Description: Enter the service hours (if applicable).
-* **Service Days (id: 9)**:
-  - Type: Select One
-  - Description: Choose the days of the week for the service.
-* **Service Time (id: 10)**:
-  - Type: Time
-  - Description: Enter the service time (if applicable).
-* **Service Duration (id: 11)**:
-  - Type: Number
-  - Description: Enter the duration of the service.
-* **Billing Address (id: 12)**:
-  - Type: Text
-  - Description: Enter the billing address.
-* **Contact Address (id: 13)**:
-  - Type: Text
-  - Description: Enter the contact address.
-* **Billing Email (id: 14)**:
-  - Type: Email
-  - Description: Enter the billing email.
-* **Contact Email (id: 15)**:
-  - Type: Email
-  - Description: Enter the contact email.
-* **Billing Phone (id: 16)**:
-  - Type: Text
-  - Description: Enter the billing phone number.
-* **Contact Phone (id: 17)**:
-  - Type: Text
-  - Description: Enter the contact phone number.
-* **Service Date (id: 18)**:
-  - Type: Date
-  - Description: Choose the service date.
-* **Service Time (id: 19)**:
-  - Type: Time
-  - Description: Enter the service time.
-* **Billing Amount (id: 20)**:
-  - Type: Number
-  - Description: Enter the billing amount.
-* **Service Notes (id: 21)**:
-  - Type: Text
-  - Description: Enter any additional service notes.
-* **Service Status (id: 22)**:
-  - Type: Select One
-  - Description: Choose the service status.
-* **Service Priority (id: 23)**:
-  - Type: Select One
-  - Description: Choose the service priority.
-* **Service Type (id: 24)**:
-  - Type: Select One
-  - Description: Choose the service type.
-* **Assigned Tool (id: 25)**:
-  - Type: Text
-  - Description: Assign a tool for the service.
+* **Company Name** (`1`, `text`, required): Enter the name of the company requesting the fee schedule.
+* **Contact Name** (`2`, `text`, required): Enter the full name of the person handling this request.
+* **Contact Email** (`3`, `email`, required): Enter the email address where the fee schedule should be sent.
+* **Contact Phone** (`4`, `text`, optional): Enter a phone number in case we need to clarify details.
+* **Service Type** (`5`, `select_one`, required): Choose the IT service you need priced, such as managed IT support, cloud services, networking, licensing, hardware, or cybersecurity.
+* **Service Description** (`6`, `text`, required): Describe the services or deliverables you need priced, including scope and volumes where possible.
+* **Number of Users** (`7`, `number`, optional): Enter how many users or seats the service will cover.
+* **Quantity or Units** (`8`, `number`, optional): Enter the number of licenses, devices, or units included in the request.
+* **Contract Length** (`9`, `select_one`, required): Choose the commitment period you would like priced.
+* **Billing Cycle** (`10`, `select_one`, optional): Choose how often you would prefer to be billed.
+* **Budget Range** (`11`, `select_one`, optional): Choose the monthly budget range you are working with, or select Undisclosed.
+* **Preferred Start Date** (`12`, `date`, optional): Enter the date you would like the service to begin.
+* **Quote Deadline** (`13`, `date`, optional): Enter the date by which you need the fee schedule.
+* **Current Provider** (`14`, `text`, optional): If you are moving from another provider, enter their name.
+* **Special Requirements** (`15`, `text`, optional): Add any compliance, security, or integration requirements we should price for.
+* **Additional Notes** (`16`, `text`, optional): Add any other context that should be considered in the quote.
 
-## Tips
-- Ensure that all fields are completed accurately and thoroughly.
-- Review and revise as necessary before submitting the form.
-- If a field is not relevant, mark it as "No" to avoid confusion.
+## Before publishing
+
+- Review the Service Type options to confirm they match the services your company actually prices, and update them if your offering differs.
+- Decide whether Company Name, Contact Email, Service Type, Service Description, and Contract Length should stay required. Making quantities optional lets buyers request a quote before they know exact numbers.
+- The fee schedule provided in response is an estimate for planning purposes and is not a binding contract. Confirm in your quote process that final pricing is subject to a signed agreement.

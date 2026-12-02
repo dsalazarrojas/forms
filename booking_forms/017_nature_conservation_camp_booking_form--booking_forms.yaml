@@ -4,77 +4,103 @@ inputSchema:
     title: Nature Conservation Camp Booking Form
     pages:
     - id: 1
-      name: nature_conservation_camp_booking_form
-      label: booking_form
-      hint: null
-      type: text
+      name: introduction
+      label: Introduction
+      hint: Book a place at our nature conservation camp. Please have your preferred dates and contact details ready before you start.
+      type: note
       options: []
       required: false
     - id: 2
-      name: participant_details
-      label: participant_details
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: The name of the person attending the camp, or the primary attendee if booking for a group.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: participant_details
-      label: date
-      hint: null
-      type: date
+      name: participant_email
+      label: Email
+      hint: Where we send your booking confirmation and camp information.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: date
-      label: end_date
-      hint: null
-      type: date
+      name: participant_phone
+      label: Phone Number
+      hint: Optional. Used if we need to reach you about changes to the camp program.
+      type: text
       options: []
       required: false
     - id: 5
-      name: booking_status
-      label: booking_status
-      hint: null
-      type: select_multiple
-      options:
-      - pending
-      - confirmed
-      - rejected
-      required: false
+      name: arrival_date
+      label: Arrival Date
+      hint: The day you plan to arrive at the camp.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: participant_status
-      label: participant_status
-      hint: null
+      name: departure_date
+      label: Departure Date
+      hint: The day you plan to leave. This must be on or after your arrival date.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: group_size
+      label: Number of Participants
+      hint: How many people are included in this booking, including yourself.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: accommodation_preference
+      label: Accommodation Preference
+      hint: Optional. Let us know your preferred type of stay so we can check availability.
       type: select_one
       options:
-      - confirmed
-      - pending
-      required: false
-    - id: 7
-      name: participant_name
-      label: participant_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
+      - Shared Cabin
+      - Private Cabin
+      - Tent Site
+      - Camper Van Site
+      - No Accommodation Needed
       required: false
     - id: 9
-      name: participant_details
-      label: participant_details
-      hint: null
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Optional. Any food allergies or dietary needs our kitchen should plan for.
       type: text
       options: []
       required: false
     - id: 10
-      name: participant_details
-      label: participant_details
-      hint: Enter a list of participant details
-      type: note
+      name: accessibility_needs
+      label: Accessibility or Medical Needs
+      hint: Optional. Tell us about mobility, health, or other needs so we can support you at the camp. This is kept confidential.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Optional. A name and phone number for someone we can contact in an emergency while you are at camp.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: program_interest
+      label: Which Activities Interest You?
+      hint: Select all that apply. This helps us plan group sizes and schedules.
+      type: select_multiple
+      options:
+      - Guided Hiking
+      - Bird Watching
+      - Conservation Volunteering
+      - Evening Talks
+      - Wildlife Photography
+      required: false
+    - id: 13
+      name: comments
+      label: Additional Comments
+      hint: Optional. Anything else our camp team should know about your booking.
+      type: text
       options: []
       required: false

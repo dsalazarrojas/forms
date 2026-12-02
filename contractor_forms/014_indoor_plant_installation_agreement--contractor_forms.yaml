@@ -12,61 +12,111 @@
 inputSchema:
   type: object
   properties:
-    title: indoor_plant_installation_agreement
+    title: Indoor Plant Installation Agreement
     pages:
     - id: 1
-      name: client_details
-      label: Client Details
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Full name of the person or business engaging the installation service.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_scope
-      label: Project Scope
-      hint: null
-      type: text
+      name: client_email
+      label: Email Address
+      hint: Receives the signed agreement copy and scheduling updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: schedule
-      label: Schedule
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: Daytime number for installation-day coordination.
       type: text
       options: []
       required: false
     - id: 4
-      name: consent
-      label: Consent
-      hint: null
+      name: installation_address
+      label: Installation Address
+      hint: Street address and suite or floor where plants will be installed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: signature
-      label: Signature
-      hint: null
+      name: project_scope
+      label: Project Scope
+      hint: Plant species, planter types, quantities, and locations agreed for this project.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: start_date
+      label: Start Date
+      hint: Date the installation crew will begin work on site.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: completion_date
+      label: Expected Completion Date
+      hint: Date the full installation is expected to be finished.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: total_price
+      label: Quoted Total
+      hint: Agreed price in dollars, matching the written quote.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: payment_terms
+      label: Payment Terms
+      hint: How and when payment is due under this agreement.
+      type: select_one
+      options:
+      - Full Payment On Completion
+      - 50% Deposit / 50% On Completion
+      - Net 30 Invoice
+      - Other Per Written Quote
+      required: false
+    - id: 10
+      name: access_arrangements
+      label: Site Access Arrangements
+      hint: Building entry, elevator, loading dock, or parking details the crew needs.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 11
+      name: care_acknowledgment
+      label: Care Responsibilities Acknowledgment
+      hint: Client confirms they understand the watering and light conditions plants need after installation.
+      type: select_one
+      options:
+      - 'Yes, I understand'
+      - 'No'
+      required: true
+    - id: 12
+      name: client_confirmation
+      label: Client Agreement Confirmation
+      hint: Client confirms they agree to the scope, schedule, and terms recorded here.
+      type: select_one
+      options:
+      - 'Yes, I agree'
+      - 'No'
+      required: true
+    - id: 13
+      name: contractor_signer
+      label: Contractor Representative
+      hint: Name of the contractor representative issuing this agreement.
+      type: text
+      options: []
+      required: true
+    - id: 14
       name: client_signature
       label: Client Signature
-      hint: null
+      hint: Type your full legal name to sign this agreement record.
       type: text
       options: []
-      required: false
-    - id: 8
-      name: contractor_signature
-      label: Contractor Signature
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

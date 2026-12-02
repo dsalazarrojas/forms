@@ -1,30 +1,32 @@
-# real_success_coaching - Help Guide
+# Real Success Coaching Intake Form - Help Guide
+
 ## Purpose
-The "real_success_coaching" form is used to create and manage coaching forms for real success initiatives.
+This form is the first step for new clients who want one-on-one coaching through Real Success Coaching. It is filled out by the person requesting coaching, not by staff, and it tells us who you are, the goal you want to work toward, and how you prefer to meet with your coach. We use the answers to match you with a suitable coach and to prepare for your first session.
 
 ## How To Complete This Form
-1.  Begin by filling out the form title in the "form_title" field. This field is used to label the form and make it easily identifiable.
-2.  Select the correct category for the form from the options provided in the "form_category" field. This will help in organizing and grouping related forms together.
-3.  In the "form_description" field, provide a brief description of the form and its purpose. This will help in understanding the context of the form.
-4.  Choose the assigned tool for the form from the options provided in the "form_assigned_tool" field. This will help in tracking which tool is being used for the form.
-5.  Enter the output file name in the "form_output_file" field. This will be the name of the file generated after completing the form.
-6.  Enter a unique ID for the form in the "form_id" field. This is a unique identifier for the form.
-7.  Enter any additional IDs related to the form in the "form_ids" field. This is an optional field for entering additional IDs if necessary.
-8.  Enter any additional description for the form in the "form_description" field. This is an optional field for providing more information about the form.
+1. Start with your full name and email address so we can contact you about your intake.
+2. Pick the main goal you want coaching for. This guides how we match you with a coach.
+3. In "What Do You Hope to Achieve?", write the specific outcome or change you want in the next 90 days. The more specific you are, the better your coach can prepare.
+4. Choose how you want to meet (video, phone, or in person) and the times that usually work for you.
+5. Confirm that your coach may use the information you share here. If you select "No", we will not be able to proceed with matching you.
+6. Submit the form. Your assigned coach will contact you within two business days to schedule the first session.
 
 ## Field-by-Field Explanation
-- **form_title** (`form_title`, text, required): The form title is a label for the form and should be descriptive and concise.
-- **form_category** (`form_category`, select_one, required): Select the correct category for the form to help in organizing and grouping related forms together.
-- **form_description** (`form_description`, text, required): Provide a brief description of the form and its purpose.
-- **form_assigned_tool** (`form_assigned_tool`, select_one, required): Choose the assigned tool for the form to track which tool is being used.
-- **form_output_file** (`form_output_file`, text, required): Enter the name of the output file generated after completing the form.
-- **form_file_name** (`form_file_name`, text, required): Enter a unique name for the output file.
-- **form_id** (`form_id`, text, required): Enter a unique identifier for the form.
-- **form_ids** (`form_ids`, text, required): Enter any additional IDs related to the form.
-- **form_description** (`form_description`, text, required): Enter any additional description for the form.
-- **form_id** (`form_id`, text, required): Enter another unique identifier for the form.
-- **form_ids** (`form_ids`, text, required): Enter another additional ID related to the form.
+- **Full Name** (text, required): Your first and last name as you would like your coach to address you.
+- **Email Address** (email, required): Where we send confirmations and session materials.
+- **Phone Number** (text, optional): A number we can use only if we need to reach you quickly.
+- **Primary Coaching Goal** (select, required): The main outcome you want from coaching; this drives coach matching.
+- **Current Role or Company** (text, optional): Context that helps your coach tailor examples to your situation.
+- **Previous Coaching Experience** (select, required): Whether this is your first time working with a coach.
+- **What Do You Hope to Achieve?** (text, required): The specific goal or change you want in the next 90 days.
+- **Preferred Session Format** (select, required): Video call, phone call, or in person.
+- **Preferred Session Times** (multi-select, optional): Times that usually work for you, so scheduling is smoother.
+- **Consent to Share Information** (select, required): Your agreement that the coach assigned to you may review what you submit.
+- **How Did You Hear About Us?** (select, optional): Helps us understand which channels work.
+- **Anything Else We Should Know?** (text, optional): Extra context for your first session.
 
-## Tips
-- Ensure that the form is filled out correctly and accurately to avoid any confusion or errors in the coaching process.
-- Do not fill out the form more than once for the same purpose to avoid creating duplicate records.
+## Before publishing
+- Review the "Privacy Policy" you link to so it matches this form's wording: the consent question asks clients to allow their assigned coach to view what they submit, so make sure your published policy describes that use.
+- Coaching is not therapy, and it is not a substitute for professional medical, legal, or financial advice. Do not add wording that implies a specific result is guaranteed.
+- The email field is used for appointment and material delivery, so confirm your team monitors that inbox before launch.
+- Test the form once before sharing it to confirm required fields behave as expected and the confirmation lands in your inbox.

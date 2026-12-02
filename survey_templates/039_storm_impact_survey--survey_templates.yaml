@@ -1,71 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: storm_impact_survey
+    title: Storm Impact Survey
     pages:
     - id: 1
-      name: storm_impact
-      label: storm_impact
-      hint: null
+      name: storm_impact_header
+      label: Storm Impact Survey
+      hint: ""
       type: note
       options: []
       required: false
     - id: 2
       name: infrastructure_damage
-      label: infrastructure_damage
-      hint: null
-      type: select_multiple
+      label: Did the storm damage public infrastructure in your area?
+      hint: This includes roads, power lines, water systems, and streetlights near you.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 3
       name: home_damage
-      label: home_damage
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: storm_description
-      label: storm_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: environment_damage
-      label: environment_damage
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: storm_impact
-      label: storm_impact
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: infrastructure_damage
-      label: infrastructure_damage
-      hint: null
+      label: Did the storm damage your home or property?
+      hint: Report damage to your home, roof, yard, or vehicle.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 8
-      name: home_damage
-      label: home_damage
-      hint: null
-      type: select_multiple
+    - id: 4
+      name: environment_damage
+      label: Did the storm damage trees, parks, or natural areas in your neighborhood?
+      hint: Include fallen trees, flooded green spaces, or damaged wildlife habitats.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: false
+    - id: 5
+      name: utilities_outage
+      label: Which utility services are currently affected in your area?
+      hint: Select the services that are out or unreliable right now.
+      type: select_multiple
+      options:
+      - None
+      - Electricity
+      - Running water
+      - Internet or phone
+      - Multiple services
+      required: false
+    - id: 6
+      name: injuries
+      label: Were you or anyone in your household injured during the storm?
+      hint: Please answer Yes or No; do not share medical details in this survey.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 7
+      name: storm_description
+      label: Please describe what you experienced during the storm and any damage you observed.
+      hint: Share the location, timing, and type of damage you saw or experienced.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: response_satisfaction
+      label: How satisfied are you with the local response to the storm so far?
+      hint: Rate the support and communication you have received from local services.
+      type: select_one
+      options:
+      - Very satisfied
+      - Somewhat satisfied
+      - Neither satisfied nor dissatisfied
+      - Somewhat dissatisfied
+      - Very dissatisfied
       required: false

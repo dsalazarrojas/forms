@@ -1,210 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: organizational_structure_survey
+    title: Organizational Structure Survey
     pages:
     - id: 1
-      name: intro
-      label: introduction
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: This survey helps map how your organization is structured. It should take about five minutes to complete.
       type: note
       options: []
       required: false
     - id: 2
       name: department
-      label: prophets
-      hint: None
+      label: Which department or team do you work in?
+      hint: Select the department that best matches your role, or choose Other.
       type: select_one
       options:
       - Marketing
       - Sales
+      - Operations
+      - Finance
+      - Human Resources
+      - Engineering or IT
+      - Other
       required: true
     - id: 3
       name: role
-      label: prophets-role
-      hint: null
+      label: Which best describes your role?
+      hint: Select the option that best matches your position.
       type: select_one
       options:
+      - Executive
       - Manager
-      - Option 2
+      - Supervisor
+      - Individual Contributor
+      - Other
       required: true
     - id: 4
-      name: job_title
-      label: jobtitle
-      hint: null
-      type: select_multiple
+      name: team_size
+      label: How many people are on your immediate team?
+      hint: Count the people you work with most closely, including your manager.
+      type: select_one
       options:
-      - Executive
-      - Sales
-      - Marketing
-      required: false
-    - id: 5
-      name: department_headcount
-      label: department_headcount
-      hint: null
-      type: number
-      options: []
+      - 1 to 5
+      - 6 to 10
+      - 11 to 25
+      - 26 to 50
+      - More than 50
       required: true
+    - id: 5
+      name: dept_headcount
+      label: Approximately how many people are in your department?
+      hint: Optional - give your best estimate if you are not sure.
+      type: select_one
+      options:
+      - 1 to 10
+      - 11 to 25
+      - 26 to 50
+      - 51 to 100
+      - More than 100
+      required: false
     - id: 6
-      name: department_headcount_percentage
-      label: department_headcount_percentage
-      hint: null
-      type: number
-      options: []
+      name: reporting_manager
+      label: Do you have a direct manager?
+      hint: Select the option that best describes who you report to.
+      type: select_one
+      options:
+      - Yes, one direct manager
+      - No, I report to a team lead or coordinator
+      - I do not have a direct manager
       required: true
     - id: 7
-      name: department_headcount_range
-      label: department_headcount_range
-      hint: null
-      type: text
-      options: []
+      name: reporting_level
+      label: How many levels are there between you and the head of the organization?
+      hint: Count the number of reporting levels, excluding yourself.
+      type: select_one
+      options:
+      - 1 level
+      - 2 levels
+      - 3 levels
+      - 4 or more levels
+      - Not sure
       required: false
     - id: 8
       name: team_structure
-      label: teamstructure
-      hint: null
-      type: select_multiple
+      label: How would you describe your team's structure?
+      hint: Optional - choose the structure that best fits how decisions flow in your team.
+      type: select_one
       options:
       - Flat
-      - Hierarchy
+      - Hierarchical
+      - Matrix
       required: false
     - id: 9
-      name: team_size
-      label: teamsize
-      hint: null
-      type: number
-      options: []
+      name: org_chart_available
+      label: Does your organization maintain a formal organization chart?
+      hint: Select whether an official org chart exists and is kept current.
+      type: select_one
+      options:
+      - Yes, and it is kept up to date
+      - Yes, but it is outdated
+      - 'No'
+      - Not sure
       required: true
     - id: 10
-      name: team_size_range
-      label: teamsizerange
-      hint: null
+      name: org_chart_location
+      label: Where can people find the organization chart?
+      hint: Optional - add a link, folder path, or location where the chart is stored.
       type: text
       options: []
       required: false
     - id: 11
-      name: reporting_manager
-      label: reporting_manager
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Self
-      - Manager
-      required: true
-    - id: 12
-      name: reporting_level
-      label: reporting_level
-      hint: null
-      type: select_one
-      options:
-      - Team
-      - Department
-      - Company
-      required: true
-    - id: 13
-      name: reporting_path
-      label: reportingpath
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 14
-      name: org_chart
-      label: orgchart
-      hint: null
+      name: feedback
+      label: Any additional notes about the organizational structure?
+      hint: Optional - share anything else that would help map the structure.
       type: text
-      options: []
-      required: false
-    - id: 15
-      name: org_chart_type
-      label: orgcharttype
-      hint: null
-      type: select_one
-      options:
-      - Simple
-      - Complex
-      required: false
-    - id: 16
-      name: org_chart_size
-      label: orgcharts_size
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: org_chart_level
-      label: orgchartlevel
-      hint: null
-      type: select_one
-      options:
-      - Flat
-      - Hierarchy
-      required: false
-    - id: 18
-      name: org_chart_scale
-      label: orgcharts_scale
-      hint: null
-      type: select_one
-      options:
-      - Small
-      - Large
-      required: false
-    - id: 19
-      name: org_chart_type
-      label: orgchartyype
-      hint: null
-      type: select_one
-      options:
-      - Line
-      - Matrix
-      required: false
-    - id: 20
-      name: org_chart_color
-      label: orgchartcolor
-      hint: null
-      type: select_one
-      options:
-      - Blue
-      - Red
-      required: false
-    - id: 21
-      name: org_chart_image
-      label: orgchartimage
-      hint: null
-      type: select_one
-      options:
-      - Simple
-      - Complex
-      required: false
-    - id: 22
-      name: org_chart_image_url
-      label: orgchartimageurl
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: org_chart_image_width
-      label: orgchartimage_width
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: org_chart_image_height
-      label: orgchartimageheight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: org_chart_image_size
-      label: orgchartimagesize
-      hint: null
-      type: number
       options: []
       required: false

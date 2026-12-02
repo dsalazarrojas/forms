@@ -1,74 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: trauma_informed_care_assessment
+    title: Trauma-Informed Care Program Assessment
     pages:
     - id: 1
-      name: trauma_informed_care_assessment_page_1
-      label: trauma_informed_care
-      hint: null
+      name: organization_name
+      label: Organization or Program Name
+      hint: Enter the name of the organization, unit, or program being assessed
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: training_priorities
-      label: training_priorities
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person completing this assessment
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: resource_planning
-      label: resource_planning
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this assessment was completed
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: trauma_informed_practices
+      label: Trauma-Informed Practices Currently in Place
+      hint: Select all practices your organization currently implements
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 4
-      name: ongoing_improvement
-      label: ongoing_improvement
-      hint: null
-      type: text
-      options: []
+      - Staff training on trauma and its effects
+      - Screening for trauma history with consent
+      - Choice and voice for service recipients
+      - Physical and emotional safety protocols
+      - Peer support and mutual self-help
+      - Cultural and identity-affirming practices
       required: false
     - id: 5
-      name: trauma_informed_practices
-      label: trauma_informed_practices
-      hint: null
-      type: time
-      options: []
+      name: training_priorities
+      label: Priority Training Needs
+      hint: Select the training topics most needed in the next 12 months
+      type: select_multiple
+      options:
+      - Foundations of trauma-informed care
+      - De-escalation and crisis response
+      - Secondary and vicarious trauma for staff
+      - Culturally responsive and anti-bias practice
+      - Supervision and reflective practice
       required: false
     - id: 6
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: note
-      options: []
+      name: resource_needs
+      label: Resources Needed to Strengthen Practice
+      hint: Select all resources that would help you deliver trauma-informed care more consistently
+      type: select_multiple
+      options:
+      - Dedicated training time and funding
+      - Clinical supervision or consultation
+      - Private and welcoming physical space
+      - Updated policies and procedures
+      - Community referral partnerships
       required: false
     - id: 7
-      name: email_to_staff
-      label: email_to_staff
-      hint: null
-      type: email
+      name: ongoing_improvement
+      label: Current Improvement Efforts
+      hint: Briefly describe one or two initiatives underway to improve trauma-informed care
+      type: text
       options: []
       required: false
     - id: 8
-      name: phone_to_staff
-      label: phone_to_staff
-      hint: null
+      name: barriers
+      label: Barriers or Challenges
+      hint: Note any barriers that make trauma-informed practice difficult to sustain
       type: text
       options: []
       required: false
     - id: 9
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: contact_email
+      label: Contact Email for Follow-Up
+      hint: Enter an email where the assessment team can reach you with questions
+      type: email
+      options: []
+      required: false
+    - id: 10
+      name: contact_phone
+      label: Contact Phone for Follow-Up
+      hint: Enter a phone number for follow-up, if you prefer contact by phone
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any observations or context not covered above
+      type: note
       options: []
       required: false

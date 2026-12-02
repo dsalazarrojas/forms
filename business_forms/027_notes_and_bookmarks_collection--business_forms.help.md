@@ -1,49 +1,32 @@
-# notes_and_bookmarks_collection - Help Guide
+# Notes and Bookmarks Collection - Help Guide
 ## Purpose
-This form is used to collect and organize notes and bookmarks for business purposes. It captures essential information such as title, category, description, links, and tags to help in effective note-taking and bookmark management.
+This form is used by anyone in a team or business who wants to contribute a note, idea, or saved link to a shared collection. It captures the title, content, URL, and category of each entry, plus its priority, status, deadline, and assignee, so the collection stays organized and easy to search.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-* Fill in the Form Title to provide a brief description of the note or bookmark.
-* Select the Category to classify the note or bookmark into a specific business category.
-* Add a Description to provide a detailed explanation of the note or bookmark.
-* Provide Links to relevant external sources related to the note or bookmark.
-* Enter any relevant Notes for further clarification.
-* Add Tags to categorize the note or bookmark with relevant keywords.
-* Set the Priority level for the note or bookmark, with options for Low and High.
-* Choose Tag Priority to determine the importance level of each tag.
-* Set the Due Date for any deadline or completion date.
-* Select the Status to indicate whether the note or bookmark is Open or Closed.
-* Add the Assigned tool or person responsible for handling the note or bookmark.
-* Enter the Created and Updated dates for tracking purposes.
-* Select multiple Tags to categorize the note or bookmark with relevant keywords.
-* Select multiple Owners to assign responsible individuals for the note or bookmark.
-* Enter Comments for any additional information or feedback.
-* Set the Priority levels (1-9) to determine the importance of the note or bookmark.
+1.  Decide what you are saving: is it a written note, or a link you found online?
+2.  Give the item a clear title and, for links, paste the full web address into the URL field.
+3.  Choose a category and set a priority so the item appears in the right place and the right order for whoever uses the collection.
+4.  Add a deadline or assignee only when one applies, then include your name and email if you want credit or follow-up on the entry.
 
 ## Field-by-Field Explanation
-* **Form Title**: Enter a brief description of the note or bookmark.
-* **Category**: Select a business category for the note or bookmark.
-* **Description**: Provide a detailed explanation of the note or bookmark.
-* **Links**: Add relevant external links related to the note or bookmark.
-* **Notes**: Enter any additional information for further clarification.
-* **Tags**: Select multiple keywords to categorize the note or bookmark.
-* **Tag Priority**: Set the importance level of each tag, with options for Low and High.
-* **Priority**: Set the overall priority level of the note or bookmark, with options for Low and High.
-* **Due Date**: Set the completion or deadline date for the note or bookmark.
-* **Status**: Select whether the note or bookmark is Open or Closed.
-* **Assigned**: Assign a tool or person responsible for handling the note or bookmark.
-* **Created**: Enter the date the note or bookmark was created.
-* **Updated**: Enter the date the note or bookmark was last updated.
-* **Tags**: Select multiple keywords to categorize the note or bookmark.
-* **Owners**: Select multiple individuals responsible for the note or bookmark.
-* **Comments**: Enter any additional information or feedback for the note or bookmark.
-* **Priority 1-9**: Set the priority levels for the note or bookmark.
+- **Note or Bookmark Title** (`note_title`, text, required): Enter a short title that makes this note or bookmark easy to find later.
+- **Entry Type** (`entry_type`, `select_one`, required): Choose whether you are saving a written note or a bookmark link.
+- **Description or Content** (`content`, `text`, required): Write the note text, or a short description of the link you are saving, so reading it later you remember why it matters.
+- **Link or URL** (`link_url`, `text`, optional): If it is a bookmark, paste the full web address here, for example https://example.com/article.
+- **Category** (`category`, `select_one`, required): Choose the area the item belongs to (Research, Client, Marketing, etc.) so it is easy to sort and retrieve.
+- **Tags** (`tags`, `select_multiple`, optional): Select one or more keywords, such as Follow-Up or Reference, to make the item searchable and groupable.
+- **Priority** (`priority`, `select_one`, required): Set the importance of this item compared to the rest of the collection.
+- **Status** (`status`, `select_one`, optional): Indicate whether the entry is still open, in progress, or already done.
+- **Due Date** (`due_date`, `date`, optional): Add a date by which this should be actioned, if it has a deadline.
+- **Assigned To** (`assigned_to`, `text`, optional): Enter the name of the person who should handle or review this item, if anyone.
+- **Comments** (`comments`, `text`, optional): Add any follow-up notes, context, or feedback about the entry.
+- **Your Name** (`submitter_name`, `text`, optional): Enter your name so others can see who saved the item.
+- **Your Email** (`submitter_email`, `email`, optional): Enter your email if you want to be contacted about this entry or included in the collection.
 
-## Tips
-* Make sure to fill in all required fields to ensure accurate and complete information.
-* Use the correct category and tags to effectively organize and search for notes and bookmarks.
-* Set the priority levels according to your needs and importance.
-* Use the comments field for any additional feedback or information.
-* Update the due date and status regularly to reflect changes.
+## Before Publishing
+- Decide who can add entries and who can edit them: this collection is only as trustworthy as its sources, so clarify in your team whether entries are moderated or anyone can post directly.
+- Agree on the categories and tags before launch, so two people do not tag the same kind of item differently and make search harder.
+- Link storage comes without long-term guarantees (pages change or go offline), so mention that links are saved as references and may need periodic review.
+- This form collects personal details (name, email) only optionally, so state how those details will be used and how the data will be retained to align with your privacy and retention policies.

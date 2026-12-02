@@ -4,82 +4,96 @@ inputSchema:
     title: New Hardware Request
     pages:
     - id: 1
-      name: user_details
-      label: User Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the name of the person requesting the hardware.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: user_details
-      label: User Details
-      hint: null
+      name: email
+      label: Work Email Address
+      hint: Enter your work email so we can confirm the request and follow up.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department or Team
+      hint: Enter the department or team you belong to.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: damaged_parts
-      label: Damaged Parts
-      hint: null
-      type: select_one
-      options:
-      - damaged part 1
-      - damaged part 2
-      - damaged part 3
-      required: false
+      required: true
     - id: 4
-      name: new_parts
-      label: New Parts
-      hint: null
+      name: hardware_type
+      label: Hardware Being Requested
+      hint: Select the type of hardware you need.
       type: select_one
       options:
-      - new part 1
-      - new part 2
-      - new part 3
-      required: false
+      - Laptop
+      - Desktop
+      - Monitor
+      - Keyboard and mouse
+      - Headset
+      - Docking station
+      - Phone
+      - Other
+      required: true
     - id: 5
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: hardware_model_preference
+      label: Preferred Model (Optional)
+      hint: List a preferred make or model if your organization allows you to choose.
+      type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: request_reason
+      label: Reason for Request
+      hint: Select the main reason you need this hardware.
+      type: select_one
+      options:
+      - New hire setup
+      - Replacement of faulty equipment
+      - Upgrade
+      - Additional equipment
+      - Temporary loan
+      - Other
+      required: true
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: asset_tag
+      label: Asset Tag or Serial Number
+      hint: If this replaces existing equipment, enter its asset tag or serial number if you know it.
       type: text
       options: []
       required: false
     - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chat jimmy 123
-      required: false
-    - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chat jimmy 123
-      required: false
-    - id: 10
-      name: submit
-      label: Submit
-      hint: null
+      name: delivery_location
+      label: Delivery Location
+      hint: Where should the hardware be delivered, such as an office, desk, or building address?
       type: text
       options: []
       required: true
+    - id: 9
+      name: cost_center
+      label: Cost Center or Budget Code
+      hint: Enter the cost center to charge if your process requires one.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: urgency
+      label: How Urgent Is This Request?
+      hint: Select how quickly you need the hardware.
+      type: select_one
+      options:
+      - Standard
+      - Urgent
+      - Critical
+      required: false
+    - id: 11
+      name: notes
+      label: Additional Notes
+      hint: Add any details that will help us fulfill the request, such as setup requirements or timing constraints.
+      type: note
+      options: []
+      required: false

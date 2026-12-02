@@ -1,198 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: online-interview-questionnaire-form
+    title: Online Interview Questionnaire Form
     pages:
     - id: 1
-      name: introduction
-      label: this is a test form
-      hint: null
+      name: candidate_name
+      label: Candidate name
+      hint: Full name of the candidate being interviewed.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
-      type: text
+      name: candidate_email
+      label: Candidate email
+      hint: Email address to use for interview feedback and next steps.
+      type: email
       options: []
       required: true
     - id: 3
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: candidate_phone
+      label: Candidate phone
+      hint: Optional phone number for follow-up calls.
+      type: text
       options: []
       required: false
     - id: 4
-      name: time
-      label: time
-      hint: null
+      name: interviewer_name
+      label: Interviewer name
+      hint: Your name as the person conducting the interview.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: interview_date
+      label: Interview date
+      hint: The date the interview takes place.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: interview_time
+      label: Interview time
+      hint: The time the interview started.
       type: time
       options: []
       required: false
-    - id: 5
-      name: select_one
-      label: select one
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 6
-      name: select_multiple
-      label: select multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
     - id: 7
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: role_applied_for
+      label: Role applied for
+      hint: The position the candidate applied to.
+      type: text
       options: []
       required: false
     - id: 8
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: interview_stage
+      label: Interview stage
+      hint: Which stage of the hiring process this interview covers.
+      type: select_one
+      options:
+      - Phone screening
+      - Video interview
+      - Technical interview
+      - Final interview
+      required: true
     - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: communication_quality
+      label: Communication
+      hint: How clearly the candidate communicated during the interview.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Needs work
+      required: true
     - id: 10
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: experience_relevance
+      label: Relevant experience
+      hint: How closely the candidate's background matches the role.
+      type: select_one
+      options:
+      - Strong match
+      - Good match
+      - Partial match
+      - Limited match
+      required: true
     - id: 11
-      name: score
-      label: score
-      hint: null
-      type: number
+      name: questions_covered
+      label: Questions covered
+      hint: List the key questions asked during this interview.
+      type: text
       options: []
       required: false
     - id: 12
-      name: select_one_other
-      label: select one other
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: technical_skill_notes
+      label: Technical skill notes
+      hint: Notes on the candidate's answers to role-specific or technical questions.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: select_multiple_other
-      label: select multiple other
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: behavioral_example
+      label: Behavioral example
+      hint: Summarize an example the candidate shared about teamwork or problem-solving.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: file
-      label: file
-      hint: null
+      name: candidate_questions
+      label: Candidate questions
+      hint: Questions the candidate asked about the role, team, or company.
       type: text
       options: []
       required: false
     - id: 15
-      name: url
-      label: url
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_assessment
+      label: Overall assessment
+      hint: Your overall read on the candidate after this interview.
+      type: select_one
+      options:
+      - Strong hire
+      - Hire
+      - Mixed
+      - Weak
+      - No hire
+      required: true
     - id: 16
-      name: date_time
-      label: date time
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: recommendation
+      label: Recommendation
+      hint: The hiring decision you recommend after this interview.
+      type: select_one
+      options:
+      - Advance to next stage
+      - Place on hold
+      - Do not advance
+      required: true
     - id: 17
-      name: date_range
-      label: date range
-      hint: null
+      name: next_steps
+      label: Next steps
+      hint: What happens next, such as a technical task, reference check, or final round.
       type: text
       options: []
       required: false
     - id: 18
-      name: time_range
-      label: time range
-      hint: null
+      name: interviewer_comments
+      label: Interviewer comments
+      hint: Any other notes before the decision is finalized.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: decimal
-      label: decimal
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: number
-      label: number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: text_area
-      label: text area
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: select_one_other_large
-      label: select one other large
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: select_multiple_other_large
-      label: select multiple other large
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false

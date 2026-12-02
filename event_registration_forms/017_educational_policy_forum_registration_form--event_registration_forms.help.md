@@ -1,59 +1,41 @@
-# educational_policy_forum_registration_form - Help Guide
+# Educational Policy Forum Registration Form - Help Guide
+
 ## Purpose
-This form is designed to collect registration information from participants, presenters, and organizers for educational events related to educational policies.
+This form registers attendees for a public educational policy forum - a half-day of panel discussions, topic breakouts, and a moderated public-comment block. Educators, families, researchers, students, and policymakers use it to reserve a seat (in person or online) and choose which breakout sessions to join; organizers use the responses to assign rooms, brief moderators with submitted questions, and prepare the speaker list for comments. Registration is free and confirmation arrives by email.
 
 ## How To Complete This Form
-
-1. Fill in your first name in the "First Name" field.
-2. Fill in your last name in the "Last Name" field.
-3. Enter a valid email address in the "Email" field.
-4. If applicable, fill in your phone number in the "Phone" field.
-5. Select your department from the "Department" field.
-6. Choose your role in the event from the "Role" field.
-7. Enter your date of birth in the "Date of Birth" field.
-8. Enter the time of registration in the "Time of Registration" field.
-9. If necessary, add additional comments or notes in the "Note" field.
-10. Select your educational institution from the "Educational Institution" field.
-11. Fill in the event title in the "Event Title" field.
-12. Select the date of the event from the "Event Date" field.
-13. Choose the time of the event from the "Event Time" field.
-14. Select the event location from the "Event Location" field.
-15. If applicable, add a description of the event in the "Event Description" field.
-16. Add any additional information about the participant in the "Participant Info" field.
-17. Add any additional information about the presenter in the "Presenter Info" field.
-18. Add any additional information about attendees in the "Attendee Info" field.
-19. Enter the presenter's email address in the "Presenter Email" field.
-20. If applicable, fill in the presenter's phone number in the "Presenter Phone" field.
-21. Enter the participant's email address in the "Participant Email" field.
-22. If applicable, fill in the participant's phone number in the "Participant Phone" field.
-23. Enter the participant's title in the "Participant Title" field.
-24. Select the participant's department from the "Participant Department" field.
-25. Choose the participant's role in the event from the "Participant Role" field.
+1. Read the forum overview at the top for the date, venue, and agenda.
+2. Enter your name, email, and (optionally) phone number.
+3. Pick the description closest to you and add your school or organization if you want it on your badge.
+4. Choose in-person or livestream attendance.
+5. Select every breakout session you may join - rooms are sized by demand.
+6. Decide whether you want one of the two-minute public-comment slots, optionally submit a panel question, note accessibility needs, and submit.
 
 ## Field-by-Field Explanation
 
-* **First Name** (Text, Required): Fill in your first name.
-* **Last Name** (Text, Required): Fill in your last name.
-* **Email** (Email, Required): Enter a valid email address.
-* **Phone** (Text, Optional): If you want to be reached by phone, fill in your phone number.
-* **Department** (Select One, Required): Select your department.
-* **Role** (Select Multiple, Required): Choose your role in the event.
-* **Date of Birth** (Date, Required): Enter your date of birth.
-* **Time of Registration** (Time, Required): Enter the time you registered.
-* **Note** (Note, Optional): If necessary, add additional comments or notes.
-* **Educational Institution** (Select One, Required): Select your educational institution.
-* **Event Title** (Text, Required): Fill in the title of the event.
-* **Event Date** (Date, Required): Select the date of the event.
-* **Event Time** (Time, Required): Choose the time of the event.
-* **Event Location** (Select One, Required): Select the event location.
-* **Event Description** (Note, Optional): Add a description of the event.
-* **Participant Info** (Note, Optional): Add additional information about the participant.
-* **Presenter Info** (Note, Optional): Add additional information about the presenter.
-* **Attendee Info** (Note, Optional): Add additional information about attendees.
-* **Presenter Email** (Email, Required): Enter the presenter's email address.
-* **Presenter Phone** (Text, Optional): If applicable, fill in the presenter's phone number.
-* **Participant Email** (Email, Required): Enter the participant's email address.
-* **Participant Phone** (Text, Optional): If applicable, fill in the participant's phone number.
-* **Participant Title** (Text, Required): Fill in the participant's title.
-* **Participant Department** (Select One, Required): Select the participant's department.
-* **Participant Role** (Select Multiple, Required): Choose the participant's role in the event.
+* **About This Forum** (note): Date, venue or stream link, and agenda. Nothing to fill in here.
+* **First Name / Last Name** (text, required): For badges and the check-in list.
+* **Email** (email, required): Where your confirmation and agenda are sent.
+* **Phone Number (optional)** (text): Forum-day contact only.
+* **Which Best Describes You?** (select_one, required): Your vantage point - used only to balance breakout discussions.
+* **School, District, or Organization (optional)** (text): Shown on your badge if provided.
+* **How You Will Attend** (select_one, required): In person or via livestream.
+* **Breakout Sessions You Want to Join** (select_multiple, required): The policy topics you plan to discuss in small groups.
+* **Public Comment Interest** (select_one): Whether you want a two-minute speaking slot in the comment block.
+* **Question for the Panel (optional)** (text): Guides the moderated Q&A; submission does not guarantee it is read aloud.
+* **Accessibility Needs** (text): Captions, interpretation, seating, or materials accommodations.
+* **How Did You Hear About This Forum?** (select_one): Helps organizers see which outreach channels worked.
+* **Anything Else We Should Know?** (text): Dietary needs, arrival constraints, or other questions.
+
+**Tips:**
+
+* In-person seats go quickly - choose livestream as a fallback if your first preference fills.
+* Public-comment slots are limited and assigned in order of registration; submitting this form early helps.
+* Breakout choices can be changed at check-in if rooms have space.
+
+## Before publishing
+* Confirm the public-comment rules before publishing: how many slots exist, time limits, and whether remarks are timed or cut off - this form promises two-minute slots, so that must match the actual procedure.
+* State clearly in promotion that views expressed at the forum belong to the speakers, not the organizers, district, or hosting institution - hosting a forum is not an endorsement of any position discussed there.
+* Post a recording notice: say whether sessions are recorded, whether audience questions or comments appear in recordings, and how recordings will be shared.
+* Verify live captioning and interpretation capacity before sharing the form - the accessibility field collects requests, but the service must actually be booked.
+* Assign breakout rooms after responses arrive rather than guessing; the select-multiple answers exist precisely because demand is uneven across topics.

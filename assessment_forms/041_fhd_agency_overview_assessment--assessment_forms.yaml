@@ -1,192 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: fhd_agency_overview_assessment
+    title: FHD Agency Overview Assessment
     pages:
     - id: 1
-      name: agency_info
-      label: Agency Info
-      hint: null
+      name: agency_name
+      label: Agency Name
+      hint: Enter the full legal name of the agency being assessed
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: recruiter_info
-      label: Recruiter Info
-      hint: null
+      name: agency_address
+      label: Agency Address
+      hint: Enter the primary street address of the agency
       type: text
       options: []
       required: false
     - id: 3
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: contact_person
+      label: Primary Contact Person
+      hint: Enter the full name of the main contact for this assessment
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: assessment_info
-      label: Assessment Info
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address for assessment correspondence
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: agency_services
-      label: Agency Services
-      hint: null
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Enter the best phone number to reach the primary contact
       type: text
       options: []
       required: false
     - id: 6
-      name: assessment_questions
-      label: Assessment Questions
-      hint: null
-      type: text
-      options: []
+      name: agency_services
+      label: Core Services Provided
+      hint: Select all services the agency currently provides
+      type: select_multiple
+      options:
+      - Foster care placement and support
+      - Adoption services
+      - Family preservation and reunification
+      - Case management
+      - Counseling and behavioral health
+      - Training and licensing for caregivers
       required: false
     - id: 7
-      name: agency_services_provided
-      label: Agency Services Provided
-      hint: null
-      type: text
-      options: []
+      name: populations_served
+      label: Populations Served
+      hint: Select all populations the agency serves
+      type: select_multiple
+      options:
+      - Children and youth
+      - Families and caregivers
+      - Young adults transitioning from care
+      - Kinship families
+      - Families with complex needs
       required: false
     - id: 8
-      name: assessment_questions_2
-      label: Assessment Questions 2
-      hint: null
+      name: assessment_focus
+      label: Focus of This Assessment
+      hint: Briefly describe what this assessment is meant to evaluate (e.g., annual review, readiness, quality improvement)
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      name: key_strengths
+      label: Key Strengths
+      hint: List 2-3 strengths observed in agency operations or service delivery
       type: text
       options: []
       required: false
     - id: 10
-      name: assessment_completed
-      label: Assessment Completed
-      hint: null
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: List 2-3 areas where the agency could strengthen its practice
       type: text
       options: []
       required: false
     - id: 11
-      name: review_and_next_steps
-      label: Review and Next Steps
-      hint: null
+      name: agency_status
+      label: Agency Operating Status
+      hint: Select the current operating status of the agency
+      type: select_one
+      options:
+      - Active and fully operational
+      - Active with limited capacity
+      - Inactive or on hold
+      - Undergoing review or transition
+      required: true
+    - id: 12
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this assessment was completed
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the name of the person who completed this assessment
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter the name of the person who will review this assessment, if different from the assessor
       type: text
       options: []
       required: false
-    - id: 12
-      name: completed_date
-      label: Completed Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: completed_time
-      label: Completed Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: reviewer
-      label: Reviewer
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
     - id: 15
-      name: reviewer_note
-      label: Reviewer Note
-      hint: null
+      name: next_steps
+      label: Recommended Next Steps
+      hint: Describe the agreed follow-up actions and approximate timeline
       type: text
       options: []
       required: false
     - id: 16
-      name: agency_name
-      label: Agency Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: assessment_status
-      label: Assessment Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      - Completed
-      required: false
-    - id: 18
-      name: completed_by
-      label: Completed By
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: agency_status
-      label: Agency Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      - Completed
-      required: false
-    - id: 20
-      name: completed_date_2
-      label: Completed Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: completed_time_2
-      label: Completed Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: contact_number
-      label: Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: completed_by_2
-      label: Completed By 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: agency_address
-      label: Agency Address
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other observations not covered above
+      type: note
       options: []
       required: false

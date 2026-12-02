@@ -1,65 +1,66 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: local business review request form
+    title: Local Business Review Request
     pages:
     - id: 1
       name: business_name
       label: Business Name
-      hint: null
+      hint: Name of the local business you visited.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: address
-      label: Address
-      hint: Enter business address
+      label: Business Address
+      hint: Street address of the business location you are reviewing.
       type: text
       options: []
       required: false
     - id: 3
       name: city
       label: City
-      hint: null
+      hint: City where the business is located.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP Code
+      hint: Postal code of the business location.
       type: text
       options: []
       required: false
     - id: 5
-      name: phone
-      label: Phone
-      hint: Enter business phone number
-      type: text
+      name: visit_date
+      label: Visit Date
+      hint: Date you visited or used the business.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Your Email (Optional)
+      hint: Only if you want a follow-up — we will not publish it.
       type: email
       options: []
       required: false
     - id: 7
       name: review_rating
-      label: Rating
-      hint: null
+      label: Overall Rating
+      hint: Rate your overall experience with this business.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      - Terrible
+      required: true
+    - id: 8
+      name: service_rating
+      label: Service Rating
+      hint: How would you rate the customer service you received?
       type: select_one
       options:
       - Excellent
@@ -68,43 +69,43 @@ inputSchema:
       - Poor
       - Terrible
       required: false
-    - id: 8
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 9
-      name: review_time
-      label: Review Time
-      hint: null
-      type: time
-      options: []
+      name: aspects_liked
+      label: What Did You Like Most?
+      hint: Select all that apply from your visit.
+      type: select_multiple
+      options:
+      - Friendly Staff
+      - Clean and Welcoming Space
+      - Good Value for Money
+      - Fast Service
+      - Quality Products or Services
       required: false
     - id: 10
       name: review_comments
-      label: Comments
-      hint: null
+      label: Your Review
+      hint: Share details about your experience — what stood out, what could improve?
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: review_rating2
-      label: Rating 2
-      hint: null
-      type: select_multiple
+      name: would_recommend
+      label: Would You Recommend This Business?
+      hint: Would you recommend this business to friends or family?
+      type: select_one
       options:
-      - Excellent
-      - Good
-      - Average
-      - Poor
-      - Terrible
+      - Definitely
+      - Probably
+      - Not Sure
+      - Probably Not
+      - Definitely Not
       required: false
     - id: 12
-      name: review_comments2
-      label: Comments 2
-      hint: null
-      type: text
-      options: []
+      name: consent_to_publish
+      label: Consent to Publish
+      hint: May we share your review (without your email) on our site or social channels?
+      type: select_one
+      options:
+      - Yes — You May Share My Review
+      - No — Internal Feedback Only
       required: false

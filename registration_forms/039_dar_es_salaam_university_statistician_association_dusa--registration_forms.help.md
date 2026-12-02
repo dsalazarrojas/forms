@@ -1,28 +1,13 @@
-# dar_es_salaam_university_statistician_association_dusa_registration_forms - Help Guide
+# DUSA Membership Registration Form
+
 ## Purpose
-The Dar es Salaam University Statistician Association (DUSA) registration form is used to collect information from users who wish to register with the association.
 
-## How To Complete This Form
-1. Fill out the form with the required information, which is marked as "true" in the required field.
-2. Make sure to provide accurate and complete information for each field.
-3. Review the form carefully before submitting it to ensure all required fields are filled out.
+This form registers new members with the Dar es Salaam University Statistician Association (DUSA). It collects the applicant's contact details, their current status, program of study, and statistics background, plus the areas of statistics they are interested in. The association's committee uses the responses to maintain its member directory, plan events, and tailor activities to members' interests.
 
-## Field-by-Field Explanation
-* **Name (name)** (`text`, required): Enter your full name.
-* **Email (email)** (`email`, required): Enter your email address.
-* **Phone (phone)** (`text`, required): Enter your phone number.
-* **Statistics (statistics)** (`number`, required): Enter statistical data, for example, 1, 2, 3, etc.
-* **Date (date)** (`date`, required): Enter the date in the format dd/mm/yyyy.
-* **Time (time)** (`time`, optional): Enter the time in the format 12:00 or 13:30.
-* **Note (note)** (`note`, optional): Enter any additional information about yourself.
-* **Select one option (select_one_field)** (`select_one`, required): Select only one option from the dropdown list.
-* **Select multiple options (select_multiple_field)** (`select_multiple`, required): Select multiple options from the dropdown list.
-* **Decimal (decimal)** (`number`, optional): Enter a decimal number.
-* **Time 2 (time2)** (`time`, optional): Enter the time in the format 12:00 or 13:30.
-* **Date 2 (date2)** (`date`, optional): Enter the date in the format dd/mm/yyyy.
-* **Note 2 (note2)** (`note`, optional): Enter any additional information about yourself.
+## How to fill it out
 
-## Tips
-* Make sure to fill out all required fields to avoid errors.
-* Use the format dd/mm/yyyy for date and 12:00 or 13:30 for time.
-* Review the form carefully before submitting it to ensure accuracy.
+Enter your full name, an active email address, and a phone number so the association can contact you about events and updates. Select your current status — student, alumni, or faculty or staff — so the committee knows which membership category applies. Add your program of study and years of statistics experience if relevant, then select the areas of statistics you are interested in. The note field is optional but useful: it helps the committee plan activities that match what members want. Enter today's date to complete the registration.
+
+## Before publishing
+
+Confirm the status and interest options match how DUSA actually categorizes members and events, and update them as programs change. Let applicants know how their contact details will be used and who has access to the member directory, in line with the association's data handling practices. Assign a committee member to review new registrations and confirm membership, rather than letting submissions sit unattended. If the association charges dues, make the fee and payment process clear at the point of registration.

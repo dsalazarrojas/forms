@@ -1,42 +1,30 @@
-# which_raptor_suits_you - Help Guide
+# Which Raptor Suits You Quiz - Help Guide
+
 ## Purpose
-The form is a survey meant to help us learn more about what type of raptor you're interested in, based on your preferences and characteristics.
+
+The Which Raptor Suits You Quiz is a fun personality quiz that matches participants with the raptor that best fits their personality and habits. It is meant for anyone who enjoys birds of prey and wants a lighthearted result to share. The quiz collects answers to a few personality questions about activity style, approach to challenges, social tendencies, and favorite settings, plus an optional name so results can be personalized.
+
 ## How To Complete This Form
-To complete the form, follow the steps below.
 
-1. Enter your name in the "What is your name" field. This is a required field for identification purposes.
-2. Select the raptor that suits you the most from the "Which raptor" dropdown. We have Raptor Alpha, Raptor Beta, Raptor Gamma, and Raptor Delta options.
-3. Choose the colors you like from the "Which color" multiple-select field. This is a required field.
-4. Type in your thoughts on the "What do you think?" field. This is an optional field for further explanation.
-5. Select your favorite animal from the "What is your favorite animal" dropdown. This is an optional field.
-6. Enter a number in the "What number" field. This is an optional field.
-7. Enter a decimal number in the "What decimal" field. This is an optional field.
-8. Enter a date in the "Date" field. This is an optional field.
-9. Enter a time in the "Time" field. This is an optional field.
-10. Enter your email address in the "Email" field. This is an optional field.
-11. Enter your phone number in the "Phone" field. This is an optional field.
+1. Optionally enter your name if you want your result personalized.
+2. Answer each personality question honestly - pick the option that sounds most like you.
+3. Choose just one answer for each question.
+4. Optionally select the raptor you hope to get and share any feedback.
+5. Submit the form to see your match.
 
-## Field-by-Field Explanation
+## Field Guide
 
-* **What is your name** (`title`, `text`, required): Enter your full name for identification purposes.
-* **Which raptor** (`title`, `select_one`, required): Choose the raptor that suits your personality or interests. Options are Raptor Alpha, Raptor Beta, Raptor Gamma, and Raptor Delta.
-* **Which color** (`title`, `select_multiple`, required): Select one or more colors that you like. Options are Red, Green, Yellow, and Blue.
-* **What do you think?** (`title`, `text`, optional): Share your thoughts or comments about the raptors or the survey.
-* **What is your favorite animal** (`title`, `select_one`, optional): Choose your favorite animal. Options are Dog, Cat, and Bird.
-* **What number** (`title`, `number`, optional): Enter a number that represents your favorite number or a significant number in your life.
-* **What decimal** (`title`, `number`, optional): Enter a decimal number that represents a significant number or a calculation in your life.
-* **Date** (`title`, `date`, optional): Enter a date that is significant to you, such as your birthday or a special occasion.
-* **Time** (`title`, `time`, optional): Enter a time that is significant to you, such as your favorite time of day or a regular schedule.
-* **Email** (`title`, `email`, optional): Enter your email address for further communication.
-* **Phone** (`title`, `text`, optional): Enter your phone number for further communication.
+- **What is your name?**: Optional - used to personalize your result.
+- **How do you prefer to spend your free time?**: Pick the activity that feels most like you.
+- **When faced with a challenge**: Choose the approach that best describes you.
+- **In social situations**: Pick the social style that fits you best.
+- **What kind of setting appeals to you most?**: Choose the landscape that feels like home.
+- **Which do you value more?**: Pick the trait you admire most.
+- **Which raptor do you hope the quiz matches you with?**: For fun only, does not change the result.
+- **Any thoughts on this quiz?**: Optional feedback.
 
-## Tips
-* Be honest and accurate when answering the questions.
-* You can select multiple colors for "Which color".
-* You can only select one raptor for "Which raptor".
-* You can enter a single number or a range for "What number".
-* You can enter a single decimal number or a range for "What decimal".
-* You can enter a specific date or a date range for "Date".
-* You can enter a specific time or a time range for "Time".
-* You can enter your email address with the format `example@example.com`.
-* You can enter your phone number with the format `(123) 456-7890`.
+## Before publishing
+
+- This is an entertainment quiz, not a scientific assessment, so keep result descriptions playful and avoid any claims that they measure aptitude or personality traits clinically.
+- If you collect names or emails, add a note explaining whether responses are anonymous and how you will use them.
+- Consider using real raptor species (falcon, owl, eagle, hawk) in your results so the quiz stays consistent with the answer options.

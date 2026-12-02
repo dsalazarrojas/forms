@@ -12,136 +12,106 @@
 inputSchema:
   type: object
   properties:
-    title: local_anesthesia_feedback_survey
+    title: Local Anesthesia Feedback Survey
     pages:
     - id: 1
-      name: form_start
-      label: Local Anesthesia Feedback Survey
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: question_1
+      name: comfort_rating
       label: How would you rate your overall comfort with the local anesthesia?
-      hint: null
+      hint: Select the option that best describes your comfort during the procedure.
       type: select_one
       options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
+      - Very Comfortable
+      - Somewhat Comfortable
+      - Neutral
+      - Uncomfortable
+      required: true
+    - id: 2
+      name: side_effects
+      label: What side effects did you experience during or after the procedure?
+      hint: Select all that apply. If you had no side effects, select None.
+      type: select_multiple
+      options:
+      - Numbness
+      - Tingling
+      - Pain
+      - Swelling
+      - Bruising
+      - None
       required: false
     - id: 3
-      name: question_2
-      label: What side effects did you experience during or after the procedure?
-      hint: null
-      type: note
-      options: []
+      name: severe_side_effects
+      label: Were any of the side effects severe?
+      hint: Select Yes if any side effect was severe or lasted longer than expected.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 4
-      name: question_3
-      label: Were any of the side effects severe?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 5
-      name: question_4
+      name: pain_discomfort_rating
       label: How would you rate the pain or discomfort during the procedure?
-      hint: null
+      hint: Select the option that best describes your level of pain or discomfort.
       type: select_one
       options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 6
-      name: question_5
+      - No Pain
+      - Mild
+      - Moderate
+      - Severe
+      required: true
+    - id: 5
+      name: numbness_tingling
       label: Did you experience any numbness or tingling in your tongue or lips?
-      hint: null
+      hint: Select all that apply, or Neither if you did not.
       type: select_multiple
       options:
       - Numbness
       - Tingling
       - Neither
       required: false
-    - id: 7
-      name: question_6
+    - id: 6
+      name: relax_time
       label: Were you given sufficient time to relax before the procedure?
-      hint: null
+      hint: Select Yes if you were given enough time, No if you were not.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
-    - id: 8
-      name: question_7
+    - id: 7
+      name: expectations_info
       label: Were you given information about what to expect during or after the procedure?
-      hint: null
+      hint: Select Yes if you received information, No if you did not.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
-    - id: 9
-      name: question_8
-      label: Were there any other comments or suggestions you would like to share
-        with us?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
-      name: question_9
+    - id: 8
+      name: overall_experience
       label: What was your experience overall?
-      hint: null
+      hint: Select the option that best describes your overall experience.
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
       - Poor
-      required: false
-    - id: 11
-      name: question_10
-      label: How likely are you to recommend this clinic or practice to a friend or
-        family member?
-      hint: null
+      required: true
+    - id: 9
+      name: recommend_clinic
+      label: How likely are you to recommend this clinic or practice to a friend or family member?
+      hint: Select the option that best reflects your likelihood to recommend.
       type: select_one
       options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 12
-      name: question_11
-      label: How likely are you to recommend this clinic or practice to a friend or
-        family member?
-      hint: null
-      type: select_one
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: false
-    - id: 13
-      name: question_12
-      label: Do you have any other comments or suggestions about your experience at
-        this clinic or practice?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: form_end
-      label: End of Survey
-      hint: null
+      - Very Likely
+      - Likely
+      - Neutral
+      - Unlikely
+      required: true
+    - id: 10
+      name: comments
+      label: Do you have any other comments or suggestions?
+      hint: Optional. Share any additional feedback about your experience.
       type: text
       options: []
       required: false

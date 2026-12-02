@@ -1,72 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: travel_insurance_verification_form
+    title: Travel Insurance Verification Form
     pages:
     - id: 1
-      name: policy_details
-      label: Policy Details
-      hint: null
-      type: note
+      name: policy_number
+      label: Policy Number
+      hint: Enter the travel insurance policy number exactly as it appears on the document.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: insured_name
+      label: Insured Traveler Name
+      hint: Enter the full name of the traveler as listed on the policy.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: insured_email
+      label: Insured Email
+      hint: Enter the email address associated with the policy.
+      type: email
       options: []
       required: false
-    - id: 2
-      name: policy_type
-      label: Policy Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: policy_status
-      label: Policy Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
     - id: 4
-      name: customer_info
-      label: Customer Information
-      hint: null
+      name: insured_phone
+      label: Insured Phone
+      hint: Enter the phone number where the traveler can be reached (optional).
       type: text
       options: []
       required: false
     - id: 5
+      name: policy_type
+      label: Policy Type
+      hint: Select the type of travel insurance policy.
+      type: select_one
+      options:
+      - Single Trip
+      - Annual Multi-Trip
+      - Group or Family
+      - Student or Work Abroad
+      - Other
+      required: true
+    - id: 6
       name: coverage_start_date
       label: Coverage Start Date
-      hint: null
+      hint: Select the first day the policy is in effect.
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 7
       name: coverage_end_date
       label: Coverage End Date
-      hint: null
+      hint: Select the last day the policy is in effect.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: customer_name
-      label: Customer Name
-      hint: null
+      required: true
+    - id: 8
+      name: destination
+      label: Destination
+      hint: Enter the primary destination or countries covered by the trip.
       type: text
       options: []
       required: false
-    - id: 8
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 9
-      name: customer_phone
-      label: Customer Phone
-      hint: null
+      name: coverage_level
+      label: Coverage Level
+      hint: Select the coverage tier or plan name if known.
+      type: select_one
+      options:
+      - Basic
+      - Standard
+      - Comprehensive
+      - Not Sure
+      required: false
+    - id: 10
+      name: verification_status
+      label: Verification Outcome
+      hint: For staff use — select the result of the verification check.
+      type: select_one
+      options:
+      - Verified - Active and Matching Dates
+      - Verified - Active but Dates Do Not Match Trip
+      - Unable to Verify - Information Incomplete
+      - Unable to Verify - Policy Not Found
+      required: false
+    - id: 11
+      name: verification_notes
+      label: Verification Notes
+      hint: Add any notes about documents checked or follow-up needed (optional).
       type: text
       options: []
       required: false

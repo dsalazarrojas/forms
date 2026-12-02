@@ -1,48 +1,43 @@
 inputSchema:
   type: object
   properties:
-    title: how_well_do_you_know_your_partner_quiz
+    title: How Well Do You Know Your Partner Quiz
     pages:
     - id: 1
-      name: partner_favourite_food
-      label: What's your partner's favorite food?
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: Answer each question based on what you know about your partner. Then have your partner take the quiz and compare your answers to see how well you really know each other.
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: partner_favorite_food
+      label: What is your partner's favorite food?
+      hint: Choose the closest option.
       type: select_one
       options:
-      - Apple
       - Pizza
       - Sushi
       - Burgers
+      - Tacos
       - Salad
-      required: false
-    - id: 2
-      name: partner_hobbies
-      label: Does your partner have a favorite hobby?
-      hint: null
-      type: select_multiple
-      options:
-      - Hiking
-      - Reading
-      - Sports
-      - Traveling
-      - Music
-      required: false
+      required: true
     - id: 3
-      name: partner_employment_status
-      label: How well do you know your partner's employment status?
-      hint: null
+      name: partner_favorite_color
+      label: What is your partner's favorite color?
+      hint: Choose the closest option.
       type: select_one
       options:
-      - Employed
-      - Unemployed
-      - Student
-      - Retired
-      - Disabled
-      required: false
+      - Blue
+      - Red
+      - Green
+      - Yellow
+      - Purple
+      required: true
     - id: 4
-      name: partner_favorite_music
-      label: What's your partner's favorite music genre?
-      hint: null
+      name: partner_favorite_music_genre
+      label: What is your partner's favorite music genre?
+      hint: Choose the closest option.
       type: select_one
       options:
       - Pop
@@ -50,77 +45,90 @@ inputSchema:
       - Classical
       - Jazz
       - Electronic
-      required: false
+      required: true
     - id: 5
-      name: partner_favorite_holiday_destination
-      label: What's your partner's favorite holiday destination?
-      hint: null
+      name: partner_hobbies
+      label: Which hobbies does your partner enjoy?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Hiking
+      - Reading
+      - Sports
+      - Traveling
+      - Music
+      - Gaming
+      required: true
+    - id: 6
+      name: partner_favorite_destination
+      label: What type of destination does your partner prefer?
+      hint: Choose the closest option.
       type: select_one
       options:
       - Beach
-      - Mountain
+      - Mountains
       - City
-      - Park
       - Lake
-      required: false
-    - id: 6
-      name: partner_favorite_movie
-      label: Does your partner enjoy watching movies?
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      - Other
+      required: true
     - id: 7
-      name: partner_favorite_book
-      label: What's your partner's favorite book?
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: partner_favorite_movie_genre
+      label: What is your partner's favorite movie genre?
+      hint: Choose the closest option.
+      type: select_one
+      options:
+      - Action
+      - Comedy
+      - Drama
+      - Horror
+      - Documentary
+      required: true
     - id: 8
-      name: partner_favorite_color
-      label: Does your partner have a favorite color?
-      hint: null
-      type: select_multiple
+      name: partner_favorite_drink
+      label: What is your partner's go-to drink?
+      hint: Choose the closest option.
+      type: select_one
       options:
-      - Blue
-      - Red
-      - Green
-      - Yellow
-      - Purple
-      required: false
+      - Coffee
+      - Tea
+      - Juice
+      - Soda
+      - Other
+      required: true
     - id: 9
-      name: partner_favorite_sport
-      label: Does your partner enjoy playing sports?
-      hint: null
-      type: select_multiple
+      name: partner_favorite_season
+      label: What is your partner's favorite season?
+      hint: Choose the closest option.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Spring
+      - Summer
+      - Autumn
+      - Winter
+      required: true
     - id: 10
-      name: partner_favorite_instrument
-      label: What's your partner's favorite music instrument?
-      hint: null
+      name: partner_favorite_book
+      label: What is your partner's favorite book?
+      hint: Optional. Type the title if you know it, or leave blank if you are not sure.
       type: text
       options: []
       required: false
     - id: 11
-      name: partner_favorite_destination
-      label: Has your partner traveled to their favorite destination?
-      hint: null
+      name: partner_favorite_sport
+      label: What is your partner's favorite sport?
+      hint: Choose the closest option.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Sometime
-      required: false
+      - Soccer
+      - Basketball
+      - Tennis
+      - Swimming
+      - None
+      required: true
     - id: 12
-      name: partner_favorite_travel_destination
-      label: What's your partner's favorite travel destination?
-      hint: null
-      type: text
+      name: scoring_note
+      label: Scoring
+      hint: Compare your answers with your partner's quiz to see how many you matched. This quiz is for fun only, so do not take a low score too seriously.
+      type: note
       options: []
       required: false

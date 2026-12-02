@@ -1,210 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: risk_assessment_and_income_calculator
+    title: Personal Financial Risk and Income Self Assessment
     pages:
     - id: 1
-      name: basic_info
-      label: Basic Info
-      hint: null
-      type: text
+      name: intro_note
+      label: About This Self Assessment
+      hint: This is an educational self-check to organize your financial picture - it does not approve credit or predict income
+      type: note
       options: []
       required: false
     - id: 2
-      name: risk_factors
-      label: What Are Your Risk Factors
-      hint: null
-      type: text
-      options: []
+      name: age_range
+      label: Age Range
+      hint: Select your age range - this helps contextualize your assessment
+      type: select_one
+      options:
+      - Under 25
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55 and over
+      - Prefer not to say
       required: false
     - id: 3
-      name: income_info
-      label: Income Info
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: employment_status
+      label: Employment Status
+      hint: Choose the option that best describes your current situation
+      type: select_one
+      options:
+      - Employed full-time
+      - Employed part-time
+      - Self-employed
+      - Not currently employed
+      - Retired
+      required: true
     - id: 4
-      name: risk_score
-      label: Risk Score
-      hint: null
+      name: monthly_income
+      label: Approximate Monthly Income After Tax
+      hint: Enter your take-home income as a number, estimate if needed
       type: number
       options: []
       required: true
     - id: 5
-      name: risk_level
-      label: Risk Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Low
-      required: false
+      name: monthly_expenses
+      label: Approximate Monthly Essential Expenses
+      hint: Include housing, utilities, food, transport, and minimum debt payments
+      type: number
+      options: []
+      required: true
     - id: 6
-      name: risk_level_label
-      label: Select A Risk Level
-      hint: null
-      type: select_one
+      name: existing_obligations
+      label: Existing Financial Obligations
+      hint: Select all that currently apply to you
+      type: select_multiple
       options:
-      - Low
-      - Medium
-      - High
+      - No major outstanding obligations
+      - Mortgage or rent payment
+      - Student loans
+      - Credit card balance carried month to month
+      - Personal or auto loan
+      - Outstanding tax or legal obligations
       required: false
     - id: 7
-      name: income_level
-      label: Income Level
-      hint: null
+      name: credit_history
+      label: Credit History Awareness
+      hint: Select the statement closest to your situation
       type: select_one
       options:
-      - Low
-      - Medium
-      - High
+      - I have an established credit history I monitor regularly
+      - I have some credit history but do not monitor it closely
+      - I have limited or no credit history
+      - Prefer not to say
       required: false
     - id: 8
-      name: risk_factors_1
-      label: What Is Your Age
-      hint: null
-      type: number
-      options: []
+      name: past_financial_events
+      label: Past Financial Events Affecting Your Situation
+      hint: Select any you have experienced - this helps you reflect, not to judge eligibility
+      type: select_multiple
+      options:
+      - None of these apply
+      - Past foreclosure
+      - Past bankruptcy filing
+      - Past account in collections or judgment
+      - Prefer not to answer
       required: false
     - id: 9
-      name: risk_factors_2
-      label: Do You Have Any Credit History
-      hint: null
+      name: risk_comfort
+      label: How Comfortable Are You With Financial Risk?
+      hint: Choose the level that fits your current comfort
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Prefer very low risk even if returns are modest
+      - Comfortable with moderate risk for moderate growth
+      - Comfortable with higher risk for potential higher return
+      - Not sure yet
+      required: true
     - id: 10
-      name: risk_factors_3
-      label: Have You Had Any Foreclosure
-      hint: null
+      name: financial_goal
+      label: Primary Financial Goal for the Next 12 Months
+      hint: Select your most important goal right now
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Build an emergency fund
+      - Reduce or consolidate debt
+      - Save for a major purchase or investment
+      - Improve credit health
+      - Plan for retirement
       required: false
     - id: 11
-      name: risk_factors_4
-      label: Have You Had Any Bankruptcy
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: savings_assets
+      label: Approximate Savings and Assets Available
+      hint: Optional - enter total savings, investments, and other assets as a number
+      type: number
+      options: []
       required: false
     - id: 12
-      name: risk_factors_5
-      label: Do You Have Any Outstanding Tax Debts
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: risk_factors_6
-      label: Do You Have Any Outstanding Tax Debts
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: risk_factors_7
-      label: Do You Have Any Outstanding Collections
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: risk_factors_8
-      label: Do You Have Any Outstanding Judgments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: risk_score_value
-      label: Risk Score
-      hint: null
-      type: number
+      name: email
+      label: Email for Your Summary
+      hint: Enter your email if you want a copy of your self-assessment summary
+      type: email
       options: []
-      required: true
-    - id: 17
-      name: income_score_value
-      label: Income Score
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: risk_factors_9
-      label: Do You Have Any Other Outstanding Debt
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false
-    - id: 19
-      name: risk_factors_10
-      label: Have You Had Any Other Outstanding Debt
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: risk_factors_11
-      label: Do You Have Any Other Financial Obligations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: risk_factors_12
-      label: Do You Have Any Other Financial Obligation
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: income
-      label: Income
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: assets
-      label: Assets
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: credit_score
-      label: Credit Score
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: loan_amount
-      label: Loan Amount
-      hint: null
-      type: number
-      options: []
-      required: true

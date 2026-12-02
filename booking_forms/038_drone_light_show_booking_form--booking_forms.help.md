@@ -1,38 +1,33 @@
-# drone-light-show-booking-form - Help Guide
+# Drone Light Show Booking Form — Help Guide
+
 ## Purpose
-The drone light show booking form is used to book a drone light show for a specific date and time. It gathers essential information from the customer, such as show details and contact information, to ensure a smooth and efficient booking process.
+
+This form requests a drone light show for an event such as a festival, brand activation, or celebration. It is used by event organizers who want a quote and availability check, and by the drone-show provider who needs the event name, date, venue, show length, and contact details to assess feasibility and prepare a proposal.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
 
-1. Provide a title for the booking, which will appear in the booking summary.
-2. Enter the desired show date using the date picker.
-3. Select the start and end times of the show using the time picker.
-4. Enter your booking date for reference.
-5. Enter your name and email address so we can contact you with booking updates.
-6. Enter your phone number so we can contact you for any last-minute details or changes.
-7. Enter the ID of the drone you would like to book.
-8. Enter any comments or requests you may have for the booking.
+1. Enter your event name, show date, start time, and desired show duration.
+2. Add the venue location and expected audience size so we can plan airspace and safety.
+3. Enter the contact name, email, and phone for logistics and the quote.
+4. Indicate how many drones you want or let us recommend, add any creative or permit notes, and submit.
 
 ## Field-by-Field Explanation
 
-* **Drone Light Show Booking** (`drone_light_show_booking_form`, text, optional)
-	+ Enter a title for the booking that will appear in the booking summary.
-* **Show Date** (`show_date`, date, optional)
-	+ Select the date you would like to book the drone light show.
-* **Start Time** (`start_time`, time, optional)
-	+ Choose the start time of the drone light show.
-* **End Time** (`end_time`, time, optional)
-	+ Choose the end time of the drone light show.
-* **Booking Date** (`booking_date`, date, optional)
-	+ Enter the date you are booking the drone light show for reference.
-* **Customer Name** (`customer_name`, text, optional)
-	+ Enter your name so we can contact you with booking updates.
-* **Customer Email** (`customer_email`, email, optional)
-	+ Enter your email address so we can contact you with booking updates.
-* **Customer Phone** (`customer_phone`, text, optional)
-	+ Enter your phone number so we can contact you with last-minute details or changes.
-* **Drone ID** (`drone_id`, number, optional)
-	+ Enter the ID of the drone you would like to book.
-* **Booking Comment** (`booking_comment`, note, optional)
-	+ Enter any comments or requests you may have for the booking.
+* **Event Name** (`event_name`, text, required): Name of the event the show supports.
+* **Show Date** (`show_date`, date, required): Planned performance date.
+* **Start Time** (`start_time`, time, required): Intended launch time of the show.
+* **Show Duration** (`duration_minutes`, select_one, required): 5, 10, 15, 20 minutes, or custom described in notes.
+* **Venue Location** (`venue_location`, text, required): Address or site description — needed for airspace checks.
+* **Expected Audience Size** (`expected_audience`, select_one, optional): Helps plan the safety perimeter and viewing area.
+* **Contact Name** (`customer_name`, text, required): Primary logistics contact.
+* **Email Address** (`customer_email`, email, required): For your quote and confirmation.
+* **Phone Number** (`customer_phone`, text, required): For day-of coordination.
+* **Number of Drones Requested** (`drone_count`, select_one, optional): Range you have in mind — leave as No Preference for a recommendation.
+* **Additional Notes** (`additional_notes`, text, optional): Theme, music synchronization, permits already obtained, or other requests.
+
+## Before Publishing
+
+* **This is a quote request, not a confirmed airshow.** Make clear that submission does not reserve aircraft, airspace, or crew. Every show requires a feasibility check, site survey, and regulatory approval — confirm these steps and your typical lead time before accepting bookings.
+* **Regulatory and safety review required.** Drone light shows are subject to aviation authority rules, local permits, airspace restrictions, weather, and NOTAMs. Do not promise a specific date, drone count, or choreography until you have completed approvals. Include your safety perimeter, insurance, weather-backup, and cancellation policy.
+* **Customize options and remove placeholders.** Confirm the duration and drone-count ranges match what you actually fly, and ensure the venue field reminds organizers to disclose nearby airports, heliports, or restricted airspace. Venue accuracy is critical to quoting correctly.
+* **Handle contact data appropriately.** You collect names, email, and phone for quoting and operations only. Explain retention, who has access to the operational plan, and that you will not use event details for marketing without permission.

@@ -4,67 +4,62 @@ inputSchema:
     title: Stripe Donation Form
     pages:
     - id: 1
-      name: donation_form
-      label: donation_form
-      hint: null
+      name: donor_name
+      label: Full Name
+      hint: Enter the name you want to appear on your donation receipt.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: amount
-      label: amount
-      hint: null
+      name: donor_email
+      label: Email
+      hint: Enter the email address where your donation receipt should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: donation_amount
+      label: Donation Amount
+      hint: Enter the amount you wish to donate in your chosen currency.
       type: number
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: currency
-      label: currency
-      hint: null
+      label: Currency
+      hint: Select the currency your donation is in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: currency_options
-      label: currency_options
-      hint: null
-      type: text
-      options: []
-      required: false
+      - USD
+      - EUR
+      - GBP
+      - MXN
+      - CAD
+      - Other
+      required: true
     - id: 5
-      name: currency_options
-      label: currency_options
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: donation_frequency
+      label: Donation Frequency
+      hint: Select whether this is a one-time gift or a recurring contribution.
+      type: select_one
+      options:
+      - One-time
+      - Monthly
+      - Annual
+      required: true
     - id: 6
-      name: stripe_token
-      label: stripe_token
-      hint: null
-      type: text
-      options: []
+      name: anonymous
+      label: Donate Anonymously
+      hint: Select whether you want your name shared publicly as a donor.
+      type: select_one
+      options:
+      - 'No, I am happy to be recognized'
+      - 'Yes, keep my donation anonymous'
       required: false
     - id: 7
-      name: stripe_publishable_secret
-      label: stripe_publishable_secret
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: currency_options_2
-      label: currency_options_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: currency_options_2
-      label: currency_options_2
-      hint: null
+      name: donation_notes
+      label: Message or Notes
+      hint: Optional. Leave a message or let us know how you would like your gift used.
       type: text
       options: []
       required: false

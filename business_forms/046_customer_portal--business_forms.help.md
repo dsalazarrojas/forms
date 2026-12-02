@@ -1,27 +1,26 @@
-# customer_portal - Help Guide
+# Customer Portal Access Request - Help Guide
+
 ## Purpose
-The customer portal form is designed to collect information from customers through a secure and user-friendly interface. It is intended for general use and does not require specific business logic or complex conditional fields.
+
+This form collects requests from customers who need access to a self-service business portal. It is used by account and support teams to provision logins with the correct permissions. The form captures the requester's identity, desired account type, services needed, and preferred start date.
 
 ## How To Complete This Form
-To complete this form, simply follow the instructions below:
 
-1. Fill in the required fields and select the relevant options for each field.
-2. Review the form carefully to ensure all required fields are filled out before submission.
-3. Submit the form once you have completed all required fields.
+1. Enter your full name, company, email, and phone number so the portal team can create and verify your account.
+2. Select the account type you need and check all services you expect to use inside the portal.
+3. Add your preferred start date and any additional notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **customer_portal_form_1** (customer_portal_form_1_label, text, not required): This is a text field where you can enter any information related to your customer interaction.
-* **customer_portal_form_2** (customer_portal_form_2_label, number, not required): This is a numerical field where you can enter a number related to your customer interaction.
-* **customer_portal_form_3** (customer_portal_form_3_label, number, not required): This is another numerical field where you can enter a number related to your customer interaction.
-* **customer_portal_form_4** (customer_portal_form_4_label, select_one, not required): This is a select-one field where you can choose between two options: 'Yes' or 'No'.
-* **customer_portal_form_5** (customer_portal_form_5_label, select_multiple, not required): This is a select-multiple field where you can choose between two options: 'Yes' or 'No'.
-* **customer_portal_form_6** (customer_portal_form_6_label, date, not required): This is a date field where you can enter a date related to your customer interaction.
-* **customer_portal_form_7** (customer_portal_form_7_label, time, not required): This is a time field where you can enter a time related to your customer interaction.
-* **customer_portal_form_8** (customer_portal_form_8_label, note, not required): This is a free-form text field where you can enter any additional information related to your customer interaction.
+* **Full Name** (`full_name`, text, required): Your name as it should appear on the portal account.
+* **Company Name** (`company_name`, text, optional): The organization linked to this portal account.
+* **Email Address** (`email`, email, required): The email that will serve as your login and receive activation instructions.
+* **Phone Number** (`phone_number`, text, optional): Contact number for verification or support follow-up.
+* **Account Type** (`account_type`, select_one, required): The permission level you are requesting.
+* **Services Needed** (`services_needed`, select_multiple, optional): Which portal features you need access to.
+* **Preferred Start Date** (`preferred_start_date`, date, optional): When you would like access enabled.
+* **Additional Notes** (`additional_notes`, note, optional): Any other details for the administrator handling your request.
 
-## Tips
+## Before Publishing
 
-* Make sure to fill out all required fields before submitting the form.
-* If you're unsure about a particular field, contact the relevant personnel for clarification.
-* The form is not encrypted, so please do not enter sensitive or confidential information.
+Map each account type and service option to real roles in your portal — remove or rename tiers your system does not enforce, and link the confirmation page to actual activation steps and expected wait time. Do not collect passwords or payment credentials through this form; share the portal's privacy notice and access terms explicitly before publishing, and restrict who can review submitted requests to authorized staff.

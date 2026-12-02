@@ -1,6 +1,6 @@
 # Catering Supplies Requisition Form - Help Guide
 ## Purpose
-The Catering Supplies Requisition Form is used to request catering supplies and equipment for events, meetings, or other occasions within the organization.
+Kitchen, front-of-house, bar, and events staff use this form to request catering supplies and equipment for an upcoming event or for day-to-day operations. It collects who is requesting the items, when they are needed and where to deliver them, and up to five line items with quantity and unit, along with an estimated cost and budget code. Once submitted, the request is reviewed for approval and passed to the purchasing team to fulfill.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -55,3 +55,10 @@ To complete this form, follow these steps:
 * **Manager Approval** (`manager_approval`, select_one, optional): Select the approval status of the manager for the request.
 * **Manager Name** (`manager_name`, text, optional): Enter the name of the manager who approved or will approve the request.
 * **Additional Comments** (`additional_comments`, text, optional): Enter any additional comments or information related to the request.
+
+## Before publishing
+- The Manager Approval field should be set by the approving manager, not by the person requesting supplies. Decide whether that field stays visible to requesters or is filled at a later stage of your workflow, so staff cannot mark their own requests as approved.
+- Set and communicate a lead-time rule between Request Date and Needed By Date (for example, orders need a minimum number of business days). This form does not enforce that, so the purchasing team should check the two dates before committing to an event.
+- Make sure Budget Code and Estimated Cost map to real cost centers, and that the purchasing team verifies budget availability before ordering. If your organization does not use budget codes, remove or relabel those fields.
+- Food-related requests: remind staff to put allergen, dietary, and food-safety handling requirements in Special Instructions, since the form has no dedicated allergen field.
+- Item name and description fields are free text. If you carry a fixed product catalog, consider standardizing item names so purchasing does not have to interpret free-text entries.

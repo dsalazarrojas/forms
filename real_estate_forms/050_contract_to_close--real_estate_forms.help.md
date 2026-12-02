@@ -54,3 +54,6 @@ The Contract To Close form is used to collect essential details about a real est
 * **Attorney Name** (`attorney_name`, text, optional): Enter the name of the closing attorney.
 * **Additional Terms** (`additional_terms`, text, optional): Enter any special conditions or terms (if applicable).
 * **Contingencies List** (`contingencies_list`, text, optional): Enter any contingencies (if applicable).
+
+## Before publishing
+This form is a tracking worksheet for real estate professionals, not a legally binding contract — do not present it to clients as a substitute for the executed purchase agreement, which must be prepared and reviewed by the licensed broker and attorneys involved. Before using it on a live transaction, have a licensed agent verify that the purchase price, earnest money deposit, contingency selections, and all dates exactly match the signed contract; never let the form introduce terms the parties haven't agreed to. Earnest money is held per the contract's escrow provisions, and any repairs, repair credits, or possession arrangements entered here must already be in the written agreement. Because the form captures financial details such as loan amount and closing costs, restrict who can view it and share it only with the parties and professionals working the closing.

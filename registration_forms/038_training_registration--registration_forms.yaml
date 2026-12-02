@@ -1,372 +1,112 @@
 inputSchema:
   type: object
   properties:
-    title: Training Registration
+    title: Training Course Registration Form
     pages:
     - id: 1
-      name: training_registration_form
-      label: Training Registration Form
-      hint: null
+      name: attendee_name
+      label: Attendee Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: provider
-      label: Provider
-      hint: null
-      type: select_one
-      options:
-      - Training Provider
-      - Nonprofit
-      - Corporate HR
-      - Event Management Team
-      required: false
+      name: attendee_email
+      label: Attendee Email
+      hint: We will send your confirmation and course materials to this email.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: name
-      label: Name
-      hint: null
+      name: phone
+      label: Phone
+      hint: Best phone number to reach you about the training.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: training_start_date
-      label: Training Start Date
-      hint: null
-      type: date
+      name: company_or_organization
+      label: Company or Organization
+      hint: Your company or organization, if you are registering on its behalf.
+      type: text
       options: []
       required: false
     - id: 5
-      name: training_end_date
-      label: Training End Date
-      hint: null
-      type: date
+      name: training_title
+      label: Training Course
+      hint: The training course or session you are registering for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: training_type
-      label: Type
-      hint: null
+      label: Training Type
+      hint: The format of the training.
       type: select_one
       options:
       - Training
       - Workshop
       - Seminar
-      required: false
-    - id: 9
-      name: capacity
-      label: Capacity
-      hint: null
-      type: number
+      - Webinar
+      required: true
+    - id: 7
+      name: training_start_date
+      label: Training Start Date
+      hint: The first day of the training.
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: training_end_date
+      label: Training End Date
+      hint: The last day of the training.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: location
+      label: Location
+      hint: The training location, or enter Online for a virtual session.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: max_participants
-      label: Max Participants
-      hint: null
-      type: number
+      name: job_role
+      label: Job Role
+      hint: Your job role or title, if the training is work-related.
+      type: text
       options: []
       required: false
     - id: 11
-      name: min_participants
-      label: Min Participants
-      hint: null
-      type: number
-      options: []
+      name: how_heard
+      label: How Did You Hear About This Training
+      hint: Let us know how you learned about this training.
+      type: select_one
+      options:
+      - Employer Referral
+      - Email Invitation
+      - Website or Social Media
+      - Professional Association
+      - Other
       required: false
     - id: 12
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: dietary_or_access_needs
+      label: Dietary or Access Needs
+      hint: Any dietary or accessibility needs for in-person sessions.
       type: text
       options: []
       required: false
     - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: special_requests
+      label: Special Requests
+      hint: Any other questions or requests for the organizers.
+      type: text
       options: []
       required: false
     - id: 14
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: form_submitted_by
-      label: Form Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_submitted_on
-      label: Form Submitted On
-      hint: null
+      name: registration_date
+      label: Registration Date
+      hint: Today's date.
       type: date
       options: []
-      required: false
-    - id: 19
-      name: form_updated_by
-      label: Form Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: form_updated_on
-      label: Form Updated On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: training_status
-      label: Training Status
-      hint: null
-      type: select_one
-      options:
-      - Scheduled
-      - Confirmed
-      - Cancelled
-      - Finished
-      required: false
-    - id: 22
-      name: training_status_date
-      label: Training Status Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: training_last_updated_by
-      label: Training Last Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: training_last_updated_on
-      label: Training Last Updated On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: provider_status
-      label: Provider Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Blocked
-      required: false
-    - id: 26
-      name: provider_status_reason
-      label: Provider Status Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: training_status_reason
-      label: Training Status Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: form_status
-      label: Form Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Blocked
-      required: false
-    - id: 29
-      name: form_status_reason
-      label: Form Status Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: provider_name
-      label: Provider Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
-      name: provider_email
-      label: Provider Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 32
-      name: provider_phone
-      label: Provider Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: provider_address
-      label: Provider Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: updated_by
-      label: Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 36
-      name: created_on
-      label: Created On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 37
-      name: updated_on
-      label: Updated On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 38
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 39
-      name: version
-      label: Version
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 40
-      name: user_id
-      label: User ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 41
-      name: deleted_at
-      label: Deleted At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 42
-      name: deleted_by
-      label: Deleted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 43
-      name: deleted_on
-      label: Deleted On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 44
-      name: form_updated_at
-      label: Form Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 45
-      name: form_updated_by
-      label: Form Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 46
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 47
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 48
-      name: deleted
-      label: Deleted
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 49
-      name: form_deleted_at
-      label: Form Deleted At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 50
-      name: form_updated_by
-      label: Form Updated By
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

@@ -5,45 +5,48 @@ inputSchema:
     pages:
     - id: 1
       name: submitter_name
-      label: submitter_name
-      hint: null
+      label: Your Name
+      hint: Enter your full name as it will appear on the order confirmation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: business_name
-      label: business_name
-      hint: null
+      label: Business Or Brand Name
+      hint: Enter the name of your business or brand if this submission is on behalf of one.
       type: text
       options: []
       required: false
     - id: 3
       name: product_name
-      label: product_name
-      hint: null
+      label: Product Name
+      hint: Enter the name of the featured print-on-demand product (for example, "Retro Tee" or "Rainbow Mug").
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: product_type
-      label: product_type
-      hint: null
+      label: Product Type
+      hint: Select the product category you are submitting.
       type: select_one
       options:
       - T-shirt
       - Mug
-      required: false
+      - Tote Bag
+      - Phone Case
+      - Other
+      required: true
     - id: 5
       name: quantity
-      label: quantity
-      hint: null
+      label: Quantity
+      hint: Enter how many units you would like to print.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: product_size
-      label: product_size
-      hint: null
+      label: Preferred Size
+      hint: Select the size(s) you need. Size options vary by product; leave unchecked if the product has no size.
       type: select_multiple
       options:
       - S
@@ -53,52 +56,52 @@ inputSchema:
       required: false
     - id: 7
       name: file
-      label: file
-      hint: null
-      type: note
+      label: Design File Upload
+      hint: Attach your print-ready artwork (PDF, PNG, or SVG). If you provide a download link instead, paste it in the Design File Link field below.
+      type: text
       options: []
       required: false
     - id: 8
       name: usage
-      label: usage
-      hint: null
+      label: Date Design Is Needed
+      hint: Tell us the date you need the printed product in hand, if you have a deadline.
       type: date
       options: []
       required: false
     - id: 9
       name: usage_time
-      label: usage_time
-      hint: null
+      label: Preferred Contact Time
+      hint: Choose a time of day when you'd like our team to contact you about the order.
       type: time
       options: []
       required: false
     - id: 10
       name: confirm_usage
-      label: confirm_usage
-      hint: null
+      label: Confirm Design Ready
+      hint: Select Yes if the design file you are submitting is the final version and ready to print.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
       name: quantity_printed
-      label: quantity_printed
-      hint: null
+      label: Quantity To Print
+      hint: Enter the exact number of prints you want produced for this batch.
       type: number
       options: []
-      required: false
+      required: true
     - id: 12
       name: design_file
-      label: design_file
-      hint: null
+      label: Design File Link
+      hint: If your artwork is stored online (Google Drive, Dropbox, S3), paste the shareable link here.
       type: text
       options: []
       required: false
     - id: 13
       name: product_image
-      label: product_image
-      hint: null
+      label: Product Image Link
+      hint: Paste a link to a mockup or photo of the finished product if you have one.
       type: text
       options: []
       required: false

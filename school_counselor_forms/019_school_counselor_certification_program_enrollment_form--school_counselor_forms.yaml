@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -5,223 +16,120 @@ inputSchema:
     pages:
     - id: 1
       name: applicant_name
-      label: Applicant Name
-      hint: null
+      label: Full Name
+      hint: Your full legal name as it will appear on enrollment records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where the program coordinator will send enrollment updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_number
       label: Contact Number
-      hint: null
+      hint: A phone number in case the coordinator needs to reach you.
       type: text
       options: []
       required: false
     - id: 4
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to verify your identity on enrollment records.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: program_name
-      label: Program Name
-      hint: null
+      name: current_school
+      label: Current School or Employer
+      hint: The school or district you currently work for, if any.
       type: text
       options: []
       required: false
     - id: 6
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: educational_background
       label: Educational Background
-      hint: null
+      hint: Your highest degree and the field it is in, for example a B.A. in Psychology.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: years_experience
+      label: Years of Counseling Experience
+      hint: Select the range that matches your total counseling experience.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-3 years
+      - 4-6 years
+      - 7-10 years
+      - More than 10 years
+      required: true
     - id: 8
-      name: experience
-      label: Experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: certification_status
-      label: Certification Status
-      hint: null
+      name: current_certification
+      label: Current Certification Status
+      hint: Your certification status when you enroll.
       type: select_one
       options:
       - Certified
+      - Certification In Progress
       - Not Certified
-      required: false
-    - id: 10
+      required: true
+    - id: 9
       name: certification_date
       label: Certification Date
-      hint: null
+      hint: If you are already certified, the date your current certificate was issued.
       type: date
       options: []
       required: false
+    - id: 10
+      name: program_name
+      label: Program Name
+      hint: The specific certification program or course you are enrolling in.
+      type: text
+      options: []
+      required: true
     - id: 11
       name: program_start_date
       label: Program Start Date
-      hint: null
+      hint: The date you plan to begin the program.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: program_end_date
       label: Program End Date
-      hint: null
+      hint: The expected completion date, if you know it.
       type: date
       options: []
       required: false
     - id: 13
-      name: school_counselor_code
-      label: School Counselor Code
-      hint: null
+      name: areas_of_interest
+      label: Certification Areas of Interest
+      hint: Select all areas you want to focus on during the program.
       type: select_multiple
       options:
-      - Code 1
-      - Code 2
-      - Code 3
-      - Code 4
-      - Code 5
-      required: false
+      - Academic Counseling
+      - Career and College Readiness
+      - Crisis Intervention and Safety
+      - Social-Emotional Learning
+      - Special Education Support
+      - Family and Community Engagement
+      required: true
     - id: 14
-      name: school_counselor_code_2
-      label: School Counselor Code 2
-      hint: null
-      type: select_multiple
-      options:
-      - Code 1
-      - Code 2
-      - Code 3
-      - Code 4
-      - Code 5
+      name: prior_credits
+      label: Prior Credits or Transcripts
+      hint: Note any transferable coursework, certifications, or transcripts you plan to submit.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: school_counselor_code_3
-      label: School Counselor Code 3
-      hint: null
-      type: select_multiple
-      options:
-      - Code 1
-      - Code 2
-      - Code 3
-      - Code 4
-      - Code 5
-      required: false
-    - id: 16
-      name: school_counselor_code_4
-      label: School Counselor Code 4
-      hint: null
-      type: select_multiple
-      options:
-      - Code 1
-      - Code 2
-      - Code 3
-      - Code 4
-      - Code 5
-      required: false
-    - id: 17
-      name: school_counselor_code_5
-      label: School Counselor Code 5
-      hint: null
-      type: select_multiple
-      options:
-      - Code 1
-      - Code 2
-      - Code 3
-      - Code 4
-      - Code 5
-      required: false
-    - id: 18
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Anything else the admissions or program coordinator should know.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: submitted_date
-      label: Submitted Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: reviewer
-      label: Reviewer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: school_counselor_code_6
-      label: School Counselor Code 6
-      hint: null
-      type: select_multiple
-      options:
-      - Code 1
-      - Code 2
-      - Code 3
-      - Code 4
-      - Code 5
-      required: false
-    - id: 23
-      name: school_counselor_code_7
-      label: School Counselor Code 7
-      hint: null
-      type: select_multiple
-      options:
-      - Code 1
-      - Code 2
-      - Code 3
-      - Code 4
-      - Code 5
-      required: false
-    - id: 24
-      name: school_counselor_code_8
-      label: School Counselor Code 8
-      hint: null
-      type: select_multiple
-      options:
-      - Code 1
-      - Code 2
-      - Code 3
-      - Code 4
-      - Code 5
-      required: false
-    - id: 25
-      name: school_counselor_code_9
-      label: School Counselor Code 9
-      hint: null
-      type: select_multiple
-      options:
-      - Code 1
-      - Code 2
-      - Code 3
-      - Code 4
-      - Code 5
       required: false

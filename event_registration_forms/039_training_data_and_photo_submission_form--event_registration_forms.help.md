@@ -1,43 +1,39 @@
--thinking>
-To confirm, this form is for collecting metadata and photos from participants in various training programs. This form will be used to record and track training data, such as participant information, training status, photo and video metadata, and program details. This form should not be used for actual training registration or scheduling.
+# Training Session Photo and Video Submission Form
 
-Please ensure you are not submitting multiple instances of this form for the same training session or participant. Duplicate submissions will cause confusion and potential errors in tracking.
-
-</thinking>
-
-# Training Data and Photo Submission Form - Help Guide
 ## Purpose
-The Training Data and Photo Submission Form is designed to collect metadata and photos from participants in various training programs. This form is used to record and track training data, such as participant information, training status, photo and video metadata, and program details.
+Trainers, facilitators, and program coordinators use this form to submit photos and videos from a completed training session to the documentation team. It captures the session's program name, date, duration, delivery format, and attendance alongside links to the media files. The documentation team uses these submissions to build the training archive, illustrate program recaps, and track which sessions have usable media. This form records sessions after they happen — it is not a registration or scheduling request.
 
 ## How To Complete This Form
-1. Fill in the required fields with the corresponding information.
-2. Upload photos and videos (if applicable) and fill in the associated metadata.
-3. For fields with options, select the relevant option from the dropdown menu.
-4. Double-check your entries before submitting the form.
+1. Enter the **Training Program Name** exactly as it appears on your program schedule.
+2. Record the **Session Date**, start time if known, and total **Session Duration** in minutes.
+3. Choose the **Delivery Format** and name the **Venue or Platform** where it took place.
+4. Identify the **Trainer or Facilitator** and give your own **Submitter Email** for follow-up questions.
+5. Add the **Number of Attendees** and the group's general experience level.
+6. Select the **Session Status** so canceled or changed sessions are recorded accurately.
+7. Choose what you are submitting under **Media Being Submitted**.
+8. Paste your **Photo Link(s)** and/or **Video Link(s)** with sharing enabled, and describe what each shows.
+9. Answer the **Media Release Status** question honestly based on the signed releases you hold.
+10. Add any caveats in **Submission Notes** and submit.
 
 ## Field-by-Field Explanation
-* **Training Data** (ID: 1, Text, Optional): Enter a brief description of the training data.
-* **Photo URL** (ID: 2, Text, Optional): Enter the URL of the photo.
-* **Photo Description** (ID: 3, Text, Optional): Enter a description of the photo.
-* **Training Program** (ID: 4, Select One, Optional): Select the relevant training program.
-* **Training Date** (ID: 5, Date, Optional): Enter the date of the training session.
-* **Training Time** (ID: 6, Time, Optional): Enter the time of the training session.
-* **Training Duration** (ID: 7, Number, Optional): Enter the duration of the training session in minutes.
-* **Training Status** (ID: 8, Select One, Optional): Select the current status of the training (Complete, In Progress, or Pending).
-* **Participant Name** (ID: 9, Text, Optional): Enter the participant's name.
-* **Participant Email** (ID: 10, Email, Optional): Enter the participant's email address.
-* **Participant Phone** (ID: 11, Text, Optional): Enter the participant's phone number.
-* **Participant Notes** (ID: 12, Text, Optional): Enter any additional notes about the participant.
-* **Training Location** (ID: 13, Text, Optional): Enter the location of the training session.
-* **Training Venue** (ID: 14, Text, Optional): Enter the venue of the training session.
-* **Training Type** (ID: 15, Text, Optional): Enter the type of training (e.g., classroom, online).
-* **Training Level** (ID: 16, Number, Optional): Enter the level of the training (e.g., beginner, advanced).
-* **Training Status Date** (ID: 17, Date, Optional): Enter the date of the training status update.
-* **Training Status Time** (ID: 18, Time, Optional): Enter the time of the training status update.
-* **Photo Tags** (ID: 19, Text, Optional): Enter tags for the photo.
-* **Training Program Notes** (ID: 20, Text, Optional): Enter notes about the training program.
-* **Participant Photo Notes** (ID: 21, Text, Optional): Enter notes about the participant's photo.
-* **Participant Photo Tags** (ID: 22, Text, Optional): Enter tags for the participant's photo.
-* **Participant Photo Description** (ID: 23, Text, Optional): Enter a description of the participant's photo.
-* **Participant Video URL** (ID: 24, Text, Optional): Enter the URL of the participant's video.
-* **Participant Video Description** (ID: 25, Text, Optional): Enter a description of the participant's video.
+- **Training Program Name** (`text`, required): Program this session belongs to, matching your schedule.
+- **Session Date** (`date`, required): Date the session took place.
+- **Session Start Time** (`time`, optional): Local start time of the session.
+- **Session Duration (minutes)** (`number`, required): Total length excluding breaks longer than 15 minutes.
+- **Delivery Format** (`select_one`, required): In-person classroom, live online, self-paced online, or blended.
+- **Venue or Platform** (`text`, optional): Room name for in-person sessions; platform (Zoom, Teams, etc.) for online ones.
+- **Trainer or Facilitator Name** (`text`, required): Person who led the session.
+- **Submitter Email** (`email`, required): Your address for questions about this submission.
+- **Number of Attendees** (`number`, optional): Participant head count.
+- **Session Status** (`select_one`, required): Completed as scheduled, completed with changes, or canceled.
+- **Participant Experience Level** (`select_one`, optional): Beginner, intermediate, advanced, or mixed levels.
+- **Media Being Submitted** (`select_one`, required): Photos only, video only, or both.
+- **Photo Link(s)** (`text`, optional): One shared link to the photo folder or album with open access for organizers.
+- **Photo Description** (`text`, optional): What the photos show — activity, room, or equipment.
+- **Video Link(s)** (`text`, optional): One shared link to the video file or playlist with open access.
+- **Video Description** (`text`, optional): What the video captures and roughly how long it runs.
+- **Media Release Status** (`select_one`, required): Whether everyone identifiable has a signed release on file; choose "withhold" if not.
+- **Submission Notes** (`text`, optional): Caveats for the documentation team, including missing releases.
+
+## Before Publishing
+Before opening this form to submitters, confirm your organization's photo and media release template is actually distributed at every session — the Media Release Status question is only meaningful if attendees sign releases on site. Decide who can view submitted links: shared drive folders should be restricted to the documentation team, since photos of identifiable participants are personal information and should be stored only as long as your retention policy allows. If your programs involve minors, state explicitly that releases must be signed by a parent or guardian before any media may be submitted as cleared for public use. Finally, verify the Delivery Format options match how your programs are actually run, and adjust the Venue or Platform examples (Zoom, Teams) to the tools your organization uses.

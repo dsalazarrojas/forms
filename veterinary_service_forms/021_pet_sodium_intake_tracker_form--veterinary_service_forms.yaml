@@ -1,196 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: Pet Sodium Intake Tracker Form
+    title: Pet Sodium Intake Tracker
     pages:
     - id: 1
-      name: pet_sodium_intake_tracker_form
-      label: pet_sodium_intake_tracker_form
-      hint: null
+      name: owner_name
+      label: Owner Name
+      hint: Full name of the pet's owner or primary caregiver.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pet_sodium_intake_date
-      label: pet_sodium_intake_date
-      hint: null
-      type: date
+      name: owner_email
+      label: Owner Email
+      hint: Email where tracking summaries can be sent.
+      type: email
       options: []
       required: false
     - id: 3
-      name: pet_sodium_intake_time
-      label: pet_sodium_intake_time
-      hint: null
-      type: time
+      name: owner_phone
+      label: Owner Phone
+      hint: Phone number for follow-up from your veterinary clinic.
+      type: text
       options: []
       required: false
     - id: 4
-      name: pet_sodium_intake_notes
-      label: pet_sodium_intake_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: pet_sodium_intake_owner_name
-      label: pet_sodium_intake_owner_name
-      hint: null
+      name: pet_name
+      label: Pet Name
+      hint: Name of the pet being tracked.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: pet_species
+      label: Pet Species
+      hint: Select the type of pet.
+      type: select_one
+      options:
+      - Dog
+      - Cat
+      - Other
+      required: true
     - id: 6
-      name: pet_sodium_intake_dose
-      label: pet_sodium_intake_dose
-      hint: null
-      type: number
+      name: pet_breed
+      label: Pet Breed
+      hint: Breed or mixed-breed description, if known.
+      type: text
       options: []
       required: false
     - id: 7
-      name: pet_sodium_intake_frequency
-      label: pet_sodium_intake_frequency
-      hint: null
-      type: number
+      name: pet_weight
+      label: Pet Weight
+      hint: Current weight, e.g. 12 kg or 26 lbs. Include the unit.
+      type: text
       options: []
       required: false
     - id: 8
-      name: pet_sodium_intake_dose_unit
-      label: pet_sodium_intake_dose_unit
-      hint: null
-      type: text
+      name: tracking_date
+      label: Tracking Date
+      hint: Date of this intake record.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: pet_sodium_intake_provider_name
-      label: pet_sodium_intake_provider_name
-      hint: null
+      name: food_or_treat
+      label: Food or Treat Given
+      hint: Name and brand of the food, treat, or supplement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: pet_sodium_intake_dose_amount
-      label: pet_sodium_intake_dose_amount
-      hint: null
-      type: number
+      name: portion_size
+      label: Portion Size
+      hint: Amount served, e.g. 1 cup, 50 g, or 2 treats.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: pet_sodium_intake_dose_unit_amount
-      label: pet_sodium_intake_dose_unit_amount
-      hint: null
+      name: sodium_per_serving
+      label: Sodium per Serving
+      hint: Sodium amount from the label, e.g. 120 mg per serving.
       type: text
       options: []
       required: false
     - id: 12
-      name: pet_sodium_intake_dose_unit_amount_frequency
-      label: pet_sodium_intake_dose_unit_amount_frequency
-      hint: null
-      type: text
-      options: []
+      name: meals_per_day
+      label: Meals per Day
+      hint: How many meals or servings does your pet have per day?
+      type: select_one
+      options:
+      - 1
+      - 2
+      - 3
+      - 4 or more
+      - Varies
       required: false
     - id: 13
-      name: pet_sodium_intake_dose_notes
-      label: pet_sodium_intake_dose_notes
-      hint: null
-      type: note
+      name: water_intake
+      label: Water Intake Notes
+      hint: Any observations about water consumption today.
+      type: text
       options: []
       required: false
     - id: 14
-      name: pet_sodium_intake_dose_frequented
-      label: pet_sodium_intake_dose_frequented
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: veterinarian_name
+      label: Veterinarian Name
+      hint: Name of your pet's veterinarian or clinic.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: pet_sodium_intake_dose_frequency_1
-      label: daily
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: pet_sodium_intake_dose_frequency_2
-      label: weekly
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: pet_sodium_intake_dose_frequency_3
-      label: monthly
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: pet_sodium_intake_dose_frequency_4
-      label: biweekly
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: pet_sodium_intake_dose_frequency_5
-      label: yearly
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: pet_sodium_intake_dose_frequency_6
-      label: never
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: pet_sodium_intake_dose_frequency_7
-      label: daily
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: pet_sodium_intake_provider_name
-      label: pet_sodium_intake_provider_name
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other observations, symptoms, or diet changes to note.
       type: text
-      options: []
-      required: false
-    - id: 23
-      name: pet_sodium_intake_provider_phone
-      label: pet_sodium_intake_provider_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: pet_sodium_intake_provider_email
-      label: pet_sodium_intake_provider_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
-      name: pet_sodium_intake_notes
-      label: pet_sodium_intake_notes
-      hint: null
-      type: note
       options: []
       required: false

@@ -1,57 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: hypnotherapy_informed_consent_form
+    title: Hypnotherapy Informed Consent Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
+      name: patient_name
+      label: Full name
+      hint: Your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: treatment_info
-      label: Treatment Information
-      hint: null
+      name: date_of_birth
+      label: Date of birth
+      hint: Your date of birth.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: contact_phone
+      label: Phone number
+      hint: The best number to reach you about appointments.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: consent
-      label: Consent
-      hint: null
-      type: select_multiple
-      options:
-      - Consent to undergo hypnotherapy
-      - Consent to share medical records
-      - Consent to share personal details
       required: true
     - id: 4
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
+      name: contact_email
+      label: Email address
+      hint: Where we can send appointment reminders and follow-up messages.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: medical_info
-      label: Medical Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
+      name: treatment_reason
+      label: Reason for seeking hypnotherapy
+      hint: Describe what you would like help with during the sessions.
       type: text
       options: []
       required: true
+    - id: 6
+      name: treatment_goals
+      label: Treatment goals
+      hint: What you hope to gain from the sessions, if you have specific goals.
+      type: text
+      options: []
+      required: false
     - id: 7
       name: medical_facility
-      label: Medical Facility
-      hint: null
+      label: Treatment location
+      hint: Where the hypnotherapy sessions will take place.
       type: select_one
       options:
       - Private Practice
@@ -59,131 +56,85 @@ inputSchema:
       - Clinic
       required: true
     - id: 8
-      name: emergency_medical_facility
-      label: Emergency Medical Facility
-      hint: null
-      type: select_one
-      options:
-      - Hospital
-      - Clinic
-      - Emergency Room
+      name: medical_history
+      label: Medical and mental health history
+      hint: Any conditions you feel your therapist should know about before we begin.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: emergency_contact_message
-      label: Emergency Contact Message
-      hint: null
+      name: medication
+      label: Current medications
+      hint: List any medications you are currently taking.
       type: text
       options: []
       required: false
     - id: 10
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_to_treatment
+      label: Consent to treatment
+      hint: Do you consent to undergoing hypnotherapy sessions with your therapist?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 11
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_to_confidentiality
+      label: Consent to confidentiality
+      hint: I understand that session content is confidential, with the legal and safety exceptions my therapist has explained to me.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_to_contact
+      label: Consent to be contacted
+      hint: I agree to be contacted by phone or email about appointments and follow-up.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: medication
-      label: Medication
-      hint: null
+      name: emergency_contact_name
+      label: Emergency contact name
+      hint: The name of someone we can contact in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
+      label: Emergency contact phone
+      hint: The phone number of your emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: emergency_contact_relationship_phone
-      label: Emergency Contact Relationship Phone
-      hint: null
+      name: emergency_contact_relationship
+      label: Emergency contact relationship
+      hint: How you are related to this person, for example spouse, parent, or friend.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
-      name: emergency_contact_message_phone
-      label: Emergency Contact Message Phone
-      hint: null
+      name: signature
+      label: Signature
+      hint: Type your full name as your electronic signature.
       type: text
       options: []
-      required: false
+      required: true
     - id: 17
-      name: emergency_contact_relationship_message
-      label: Emergency Contact Relationship Message
-      hint: null
-      type: text
+      name: consent_date
+      label: Consent date
+      hint: Today's date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 18
-      name: emergency_contact_message
-      label: Emergency Contact Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medical_facility_message
-      label: Medical Facility Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: emergency_medical_facility_message
-      label: Emergency Medical Facility Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_contact_relationship_message
-      label: Medical Contact Relationship Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_conditions_message
-      label: Medical Conditions Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: medication_message
-      label: Medication Message
-      hint: null
+      name: additional_notes
+      label: Additional notes
+      hint: Anything else you want your therapist to know before the first session.
       type: text
       options: []
       required: false

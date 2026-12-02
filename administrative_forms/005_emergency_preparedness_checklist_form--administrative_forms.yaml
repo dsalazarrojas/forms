@@ -1,72 +1,89 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: emergency_preparedness_checklist_form
+    title: Emergency Preparedness Checklist Form
     pages:
     - id: 1
-      name: page_1
-      label: What is your name?
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as the person completing this preparedness record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: page_2
-      label: Contact Information
-      hint: null
-      type: text
+      name: household_size
+      label: Household Size
+      hint: Enter the number of people in your household covered by this plan.
+      type: number
       options: []
       required: false
     - id: 3
-      name: page_3
-      label: Medical Contact
-      hint: null
+      name: primary_phone
+      label: Primary Phone
+      hint: Enter a mobile number where you can be reached in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: page_4
-      label: Emergency Contact
-      hint: null
-      type: text
+      name: primary_email
+      label: Primary Email
+      hint: Enter an email for emergency follow-up if phone contact fails.
+      type: email
       options: []
       required: false
     - id: 5
-      name: page_5
-      label: Emergency Preparedness Plan
-      hint: null
+      name: emergency_contact
+      label: Out-of-Area Emergency Contact
+      hint: Enter a name and phone number for a contact outside your immediate area.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: page_6
-      label: Additional Information
-      hint: null
+      name: meeting_location
+      label: Family Meeting Location
+      hint: Enter where household members should gather if separated.
       type: text
       options: []
       required: false
     - id: 7
-      name: page_7
-      label: Medical Information
-      hint: null
+      name: medical_needs
+      label: Medical Needs and Medications
+      hint: Briefly note any critical medical needs or daily medications responders should know.
       type: text
       options: []
       required: false
     - id: 8
-      name: page_8
-      label: Additional Comments
-      hint: null
+      name: preparedness_items
+      label: Preparedness Items on Hand
+      hint: Select the emergency supplies you currently have ready.
+      type: select_multiple
+      options:
+      - Water (3-day supply)
+      - Non-perishable food (3-day supply)
+      - Flashlight and batteries
+      - First aid kit
+      - Medications and copies of prescriptions
+      - Important documents secured
+      - None yet
+      required: false
+    - id: 9
+      name: evacuation_plan
+      label: Evacuation Plan
+      hint: Briefly describe your evacuation route or shelter plan.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: review_date
+      label: Plan Review Date
+      hint: Select the date you last reviewed or updated this checklist.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other details that would help in an emergency.
       type: text
       options: []
       required: false

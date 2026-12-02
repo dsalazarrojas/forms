@@ -1,75 +1,47 @@
 inputSchema:
   type: object
   properties:
-    title: pathway_student_admission_information
+    title: Pathway Student Admission Information Form
     pages:
     - id: 1
       name: student_name
-      label: Student Name
-      hint: null
+      label: Student Full Name
+      hint: Enter the student's full legal name as it appears on their documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 4
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Enter the student's date of birth.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: email
+      label: Email Address
+      hint: Enter the email where the student or family should receive updates.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_number
+      label: Contact Number
+      hint: Provide a phone number where we can reach the student or a guardian.
+      type: text
+      options: []
+      required: true
     - id: 5
       name: student_address
       label: Student Address
-      hint: null
+      hint: Enter the student's home address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: parent_name
-      label: Parent Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: parent_contact_number
-      label: Parent Contact Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: student_id_number
-      label: Student ID Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: student_start_date
-      label: Student Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: student_grade_level
-      label: Student Grade Level
-      hint: null
+      name: grade_level
+      label: Grade Level
+      hint: Select the grade the student is entering.
       type: select_one
       options:
       - Grade 1
@@ -84,129 +56,51 @@ inputSchema:
       - Grade 10
       - Grade 11
       - Grade 12
+      required: true
+    - id: 7
+      name: program
+      label: Desired Pathway Program
+      hint: Choose the pathway program the student wants to join.
+      type: select_one
+      options:
+      - College Preparatory
+      - STEM Pathway
+      - Arts and Humanities
+      - Vocational and Technical
+      - General Studies
+      required: true
+    - id: 8
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the name of the parent or guardian responsible for the student.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: parent_contact
+      label: Parent or Guardian Contact
+      hint: Provide a phone number or email for the parent or guardian.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and number to reach if the parent or guardian cannot be reached.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: student_program
-      label: Student Program
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: start_date
+      label: Expected Start Date
+      hint: When the student expects to begin the program, if known.
+      type: date
+      options: []
       required: false
     - id: 12
-      name: student_language
-      label: Student Language
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: student_country
-      label: Student Country
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 14
-      name: student_gender
-      label: Student Gender
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
-      required: false
-    - id: 15
-      name: student_dob
-      label: Date of Birth
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: student_start_time
-      label: Student Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: student_end_time
-      label: Student End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: student_status
-      label: Student Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Pending
-      required: false
-    - id: 19
-      name: parent_language
-      label: Parent Language
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: student_country
-      label: Student Country
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: student_programs
-      label: Student Programs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: student_programs_2
-      label: Student Programs 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: student_programs_3
-      label: Student Programs 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: student_programs_4
-      label: Student Programs 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: student_programs_5
-      label: Student Programs 5
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any accommodations, questions, or details for the admissions team.
+      type: note
       options: []
       required: false

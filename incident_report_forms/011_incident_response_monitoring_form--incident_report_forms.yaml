@@ -1,204 +1,194 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Incident Response Monitoring Form
     pages:
     - id: 1
-      name: incident_response_monitoring_form
-      label: Incident Monitoring
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Enter the name of the person reporting the incident.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: location
-      label: Location
-      hint: null
-      type: select_one
-      options:
-      - North America
-      - South America
-      - Europe
-      required: false
+      name: reporter_email
+      label: Reporter Email
+      hint: Provide a valid email so the response team can follow up with you.
+      type: email
+      options: []
+      required: true
     - id: 3
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Select the date the incident was detected or occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Select the time the incident was detected.
       type: time
       options: []
-      required: false
+      required: true
     - id: 5
+      name: incident_location
+      label: Incident Location
+      hint: Enter the office, site, or system area where the incident occurred.
+      type: text
+      options: []
+      required: false
+    - id: 6
       name: incident_type
       label: Incident Type
-      hint: null
+      hint: Choose the category that best describes the incident.
       type: select_one
       options:
       - Network
       - Server
+      - Application
+      - Security
       - System
-      required: false
-    - id: 6
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Other
+      required: true
     - id: 7
+      name: severity_level
+      label: Severity Level
+      hint: Choose how severe the impact on operations is.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Critical
+      required: true
+    - id: 8
       name: incident_status
       label: Incident Status
-      hint: null
+      hint: Select the current state of the incident.
       type: select_one
       options:
       - Open
-      - Closed
       - In Progress
-      required: false
-    - id: 8
-      name: incident_resolution_time
-      label: Resolution Time
-      hint: null
-      type: number
-      options: []
-      required: false
+      - Resolved
+      - Closed
+      required: true
     - id: 9
-      name: incident_responders
-      label: Responders
-      hint: null
-      type: select_multiple
-      options:
-      - John
-      - Jane
-      - Bob
-      required: false
+      name: incident_description
+      label: Incident Description
+      hint: Describe what happened, what was affected, and any error messages or symptoms you saw.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: incident_notes
-      label: Incident Notes
-      hint: null
+      name: detection_method
+      label: How was the incident detected?
+      hint: Choose how the incident first came to your attention.
+      type: select_one
+      options:
+      - Automated alert
+      - User report
+      - Manual monitoring
+      - Other
+      required: true
+    - id: 11
+      name: affected_assets
+      label: Affected Assets
+      hint: List the systems, servers, devices, or accounts affected, separated by commas.
       type: text
       options: []
       required: false
-    - id: 11
-      name: incident_outcome
-      label: Incident Outcome
-      hint: null
-      type: select_one
-      options:
-      - Success
-      - Failure
-      - Unknown
-      required: false
     - id: 12
-      name: incident_uploads
-      label: Incident Uploads
-      hint: null
-      type: note
+      name: immediate_actions_taken
+      label: Immediate Actions Taken
+      hint: Describe any containment steps already taken, such as isolating a system or disabling an account.
+      type: text
       options: []
       required: false
     - id: 13
-      name: incident_uploads
-      label: Incident Reports
-      hint: null
-      type: select_multiple
-      options:
-      - Report 1
-      - Report 2
-      - Report 3
+      name: responders
+      label: Responders
+      hint: Enter the names of the people involved in responding, separated by commas.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: incident_uploads
-      label: Email Attachments
-      hint: null
+      name: resolution_steps
+      label: Resolution Steps
+      hint: Summarize the steps taken or planned to resolve the incident.
       type: text
       options: []
       required: false
     - id: 15
-      name: incident_uploads
-      label: Image Uploads
-      hint: null
-      type: text
+      name: resolution_time_minutes
+      label: Resolution Time (minutes)
+      hint: Enter how long it took to resolve the incident, in minutes, if known.
+      type: number
       options: []
       required: false
     - id: 16
-      name: incident_uploads
-      label: Audio Uploads
-      hint: null
+      name: root_cause
+      label: Root Cause (if known)
+      hint: Note the underlying cause of the incident, if it has been identified.
       type: text
       options: []
       required: false
     - id: 17
-      name: incident_uploads
-      label: Video Uploads
-      hint: null
-      type: text
-      options: []
+      name: incident_outcome
+      label: Incident Outcome
+      hint: Select the final result of the response effort.
+      type: select_one
+      options:
+      - Contained
+      - Resolved
+      - Escalated
+      - Unknown
       required: false
     - id: 18
-      name: incident_uploads
-      label: Other Attachments
-      hint: null
+      name: supporting_files
+      label: Supporting File Names
+      hint: List any screenshots, logs, or reports you attached as evidence.
       type: text
       options: []
       required: false
     - id: 19
-      name: incident_uploads
-      label: Other Media
-      hint: null
+      name: assigned_to
+      label: Assigned To
+      hint: Enter the person or team responsible for follow-up.
       type: text
       options: []
       required: false
     - id: 20
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: follow_up_required
+      label: Is Follow-Up Required?
+      hint: Choose whether any further work is needed after this response.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 21
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: Set a target date for completing the follow-up work.
+      type: date
       options: []
       required: false
     - id: 22
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Category 1
-      - Category 2
-      - Category 3
-      required: false
-    - id: 23
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chatjimmy1
-      - chatjimmy2
-      required: false
-    - id: 24
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: incident_comments
-      label: Comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other information the response team should know.
       type: text
       options: []
       required: false

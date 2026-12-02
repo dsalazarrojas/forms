@@ -1,27 +1,31 @@
-# retail_tech_integration_partner_registration - Help Guide
+# Retail Technology Integration Partner Registration - Help Guide
+
 ## Purpose
-This form is designed to collect information from retail technology integration partners. The collected data will help us understand their integration capabilities, interests, and preferences.
+
+This form enrolls technology providers who want to integrate with a retail platform as listed partners. It is used by business development or product leads at software companies seeking a co-marketing or technical partnership. The form captures company identity, contacts, supported platforms, integration capabilities, and consent so the retail team can evaluate fit and start onboarding.
 
 ## How To Complete This Form
-To complete this form, simply fill out the fields with the requested information. Most fields are optional, so feel free to fill out the ones you're comfortable sharing.
+
+1. Enter your company's legal name, display name, website, and headquarters location.
+2. Provide the primary contact's name, email, and phone, and describe your company in one or two sentences.
+3. Select your supported platforms and integration capabilities, choose your delivery approach, and confirm consent with the date before submitting.
 
 ## Field-by-Field Explanation
-* **Integration Partner** (Text): Please enter the name of your integration partner.
-* **Integration Interests** (Select Multiple): Please select the integration platforms you're interested in integrating with. For example, you can choose "Partner API".
-* **Consent Given** (Select One): Indicate whether you've given consent to be listed as a integration partner. You can select "Yes" to indicate that you've given consent, "No" to decline, or "Decline" to indicate that you're not sure.
-* **Partner Details** (Note): This is a text area where you can provide more details about your integration partner.
-* **Email Address** (Email): Please enter your company's email address.
-* **Phone Number** (Text): Enter your company's phone number.
-* **Onboarding Process** (Time): Indicate the time it takes for onboarding with your partner.
-* **Integration Platforms** (Select Multiple): Select the integration platforms you've integrated with or planning to integrate with. For example, Magento, Shopify, WooCommerce, or BigCommerce.
-* **Consent Date** (Date): If you've given consent, select the date when you gave it.
-* **Consent Time** (Time): If you've given consent, select the time when you gave it.
-* **Integration Process** (Select One): Describe how you typically integrate with our platform - manually, automatically, or hybrid.
-* **Partner Name** (Text): Enter your company's name.
-* **Company Name** (Text): Enter your company's name.
-* **Website** (Text): Enter your company's website.
-* **Location** (Text): Enter your company's location.
-* **Contact Person** (Text): Enter the contact person's name.
-* **Contact Email** (Email): Enter the contact person's email address.
-* **Contact Phone** (Text): Enter the contact person's phone number.
-* **Company Description** (Text): Enter a brief description of your company.
+
+- **Company Legal Name** (text, required): Full legal entity name. Must match business registration.
+- **Partner Program Display Name** (text, required): Name to show in the partner directory if approved. Can match or shorten the legal name for branding.
+- **Company Website** (text, required): Homepage URL with https:// so reviewers can verify your product.
+- **Primary Contact Full Name** (text, required): Person authorized to discuss integration scope and timelines.
+- **Primary Contact Email** (email, required): Work email for onboarding and technical follow-up.
+- **Primary Contact Phone** (text, optional): Phone with area code for urgent integration questions.
+- **Company Headquarters Location** (text, optional): City, state, and country. Helps assess regional coverage.
+- **Integration Platforms** (select multiple, required): Magento, Shopify, WooCommerce, BigCommerce, Salesforce Commerce Cloud, or Other. Select all you actively support with a live connector.
+- **Integration Capabilities** (select multiple, required): Partner API, POS Integration, Inventory Sync, Payments Integration, Analytics and Reporting, or Other. Choose capabilities you can demo today.
+- **Integration Approach** (select one, required): Manual Implementation for services-led setup, Automated Connector for self-serve installs, or Hybrid Implementation for both.
+- **Company Description** (text, required): One or two sentences on your solution and ideal merchant size or vertical.
+- **Listing and Privacy Consent** (select one, required): Yes, I Consent to proceed with evaluation and data processing, or No, Do Not List Yet if you are only inquiring.
+- **Consent Date** (date, required): Date consent is given. Use today's date.
+
+## Before Publishing
+
+Define your partner qualification criteria and review process — who evaluates technical readiness, what security or data-handling review is required, and that submission does not guarantee listing or a commercial agreement. Link to your privacy notice and partner terms so consent is informed, and confirm that applicants understand data will be used only for evaluation and onboarding. Keep integration claims verifiable by requiring a demo or documentation link before publishing any partner to a public directory.

@@ -12,114 +12,148 @@
 inputSchema:
   type: object
   properties:
-    title: oppositional_defiant_disorder_odd_assessment_questionnaire
+    title: Oppositional Defiant Disorder Intake Questionnaire
     pages:
     - id: 1
-      name: introduction
-      label: What is the Oppositonal Defiant Disorder
-      hint: null
+      name: patient_name
+      label: Patient or Client Name
+      hint: Full name of the child or adolescent being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: introduction
-      label: What is the Oppositonal Defiant Disorder (ODD)
-      hint: null
-      type: text
+      name: patient_age
+      label: Patient or Client Age
+      hint: Age of the person being assessed, in years.
+      type: number
       options: []
       required: true
     - id: 3
-      name: oodd_symptoms
-      label: odd_symptoms
-      hint: null
-      type: select_multiple
-      options:
-      - ODD symptoms 1
-      - ODD symptoms 2
-      - ODD symptoms 3
-      required: false
-    - id: 4
-      name: behavior_patterns
-      label: behavior_patterns
-      hint: null
-      type: select_multiple
-      options:
-      - Behavior pattern 1
-      - Behavior pattern 2
-      - Behavior pattern 3
-      - Behavior pattern 4
-      - Behavior pattern 5
-      - Behavior pattern 6
-      - Behavior pattern 7
-      - Behavior pattern 8
-      required: false
-    - id: 5
-      name: social_interactions
-      label: social_interactions
-      hint: null
+      name: respondent_relationship
+      label: Respondent Relationship to Patient
+      hint: Who is completing this questionnaire?
       type: select_one
       options:
-      - Social interaction 1
-      - Social interaction 2
-      - Social interaction 3
+      - Self
+      - Parent or Guardian
+      - Teacher or School Staff
+      - Clinician
+      - Other
       required: true
-    - id: 6
-      name: emotional_response
-      label: emotional_response
-      hint: null
+    - id: 4
+      name: assessment_date
+      label: Assessment Date
+      hint: Date the questionnaire is completed.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: anger_irritable
+      label: Angry or Irritable Mood - Select All That Apply
+      hint: Which of the following have you observed in the past six months?
       type: select_multiple
       options:
-      - Emotional response 1
-      - Emotional response 2
-      - Emotional response 3
-      - Emotional response 4
-      - Emotional response 5
-      - Emotional response 6
-      - Emotional response 7
-      - Emotional response 8
+      - Loses temper easily
+      - Is easily annoyed or touchy
+      - Is often angry or resentful
+      - Gets angry over small frustrations
+      required: true
+    - id: 6
+      name: argumentative_defiant
+      label: Argumentative or Defiant Behavior - Select All That Apply
+      hint: Which of the following behaviors have you observed in the past six months?
+      type: select_multiple
+      options:
+      - Argues with authority figures
+      - Actively defies or refuses requests and rules
+      - Deliberately annoys or provokes others
+      - Blames others for own mistakes or misbehavior
       required: true
     - id: 7
+      name: vindictiveness
+      label: Vindictiveness - Select All That Apply
+      hint: Which of the following have you observed in the past six months?
+      type: select_multiple
+      options:
+      - Has been spiteful or vindictive at least twice in the past six months
+      - Holds grudges for a long time
+      - Seeks revenge when upset
+      required: true
+    - id: 8
+      name: symptom_duration
+      label: How Long Have These Behaviors Been Present?
+      hint: Estimate how long the behaviors above have been occurring.
+      type: select_one
+      options:
+      - Less than 6 months
+      - 6 months or more
+      - Not sure
+      required: true
+    - id: 9
+      name: symptom_onset_age
+      label: Approximate Age When Behaviors First Started
+      hint: Optional - approximate age when the behaviors first appeared.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: behavior_context
+      label: Where Do the Behaviors Appear? - Select All That Apply
+      hint: Choose every setting where the behaviors have been observed.
+      type: select_multiple
+      options:
+      - At home
+      - At school
+      - In the community
+      - With peers
+      - Across all settings
+      required: true
+    - id: 11
       name: family_history
-      label: family_history
-      hint: null
+      label: Family History Notes
+      hint: Optional - any relevant family history of behavioral or mental health conditions.
       type: text
       options: []
       required: false
-    - id: 8
-      name: treatment_plan
-      label: treatment_plan
-      hint: null
-      type: select_multiple
+    - id: 12
+      name: prior_assessment
+      label: Has the Patient Had a Prior Assessment for These Behaviors?
+      hint: Has the person been formally assessed or diagnosed before?
+      type: select_one
       options:
-      - Treatment plan 1
-      - Treatment plan 2
-      - Treatment plan 3
-      - Treatment plan 4
-      - Treatment plan 5
-      - Treatment plan 6
-      - Treatment plan 7
-      - Treatment plan 8
+      - 'Yes'
+      - 'No'
+      - Not sure
       required: true
-    - id: 9
-      name: follow_up
-      label: follow_up
-      hint: null
+    - id: 13
+      name: treatment_plan
+      label: Interventions Being Considered - Select All That Apply
+      hint: Which supports are being discussed or considered at this stage?
       type: select_multiple
       options:
-      - Follow-up plan 1
-      - Follow-up plan 2
-      - Follow-up plan 3
-      - Follow-up plan 4
-      - Follow-up plan 5
-      - Follow-up plan 6
-      - Follow-up plan 7
-      - Follow-up plan 8
-      - Follow-up plan 9
-      required: false
-    - id: 10
-      name: review
-      label: review
-      hint: null
+      - Parent or caregiver training
+      - Individual or family therapy
+      - Classroom or school supports
+      - Behavioral management plan
+      - Medication review with a prescriber
+      - Not discussed yet
+      required: true
+    - id: 14
+      name: follow_up
+      label: Follow-Up Plans - Select All That Apply
+      hint: Choose every follow-up step agreed on after this questionnaire.
+      type: select_multiple
+      options:
+      - Schedule a follow-up appointment
+      - Refer to a specialist
+      - Contact parent or guardian
+      - Discuss findings with the school
+      - No follow-up needed
+      required: true
+    - id: 15
+      name: clinician_notes
+      label: Clinician Notes
+      hint: Optional - observations and notes for the clinical record.
       type: text
       options: []
       required: false

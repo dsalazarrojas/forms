@@ -1,64 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: professional_award_recipients_voting_form
+    title: Professional Award Recipients Voting Form
     pages:
     - id: 1
-      name: award_category
-      label: Award Category
-      hint: null
-      type: select_one
-      options:
-      - Award Category 1
-      - Award Category 2
-      - Award Category 3
-      required: false
-    - id: 2
-      name: recipient_name
-      label: recipient_name
-      hint: null
+      name: voter_name
+      label: Your Name
+      hint: Enter your full name as it appears on the awards program list.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: voter_email
+      label: Your Email Address
+      hint: Enter your work email so we can confirm your vote was counted.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: rating_1
-      label: Rating 1
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: award_category
+      label: Award Category
+      hint: Select the professional award category you are voting in.
+      type: select_one
+      options:
+      - Leadership Excellence
+      - Innovation and Creativity
+      - Outstanding Service
+      - Rising Professional
+      - Lifetime Achievement
+      required: true
     - id: 4
-      name: rating_2
-      label: Rating 2
-      hint: null
-      type: number
+      name: nominee_name
+      label: Nominee Name
+      hint: Enter the full name of the person you are voting for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: rating_3
-      label: Rating 3
-      hint: null
-      type: number
+      name: nominee_organization
+      label: Nominee Organization
+      hint: Enter the nominee's organization or department, if known.
+      type: text
       options: []
       required: false
     - id: 6
-      name: submit
-      label: Submit
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
+      name: vote_reason
+      label: Reason for Your Vote
+      hint: Briefly describe why this nominee deserves the award.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: rating_overall
+      label: Overall Rating for This Nominee
+      hint: Rate the nominee's overall contribution on a scale of 1 to 5.
+      type: select_one
+      options:
+      - '1 - Limited Contribution'
+      - '2 - Some Contribution'
+      - '3 - Solid Contribution'
+      - '4 - Strong Contribution'
+      - '5 - Exceptional Contribution'
+      required: true
+    - id: 8
+      name: voting_declaration
+      label: Voting Declaration
+      hint: Confirm that this vote reflects your own judgment and you have not been asked to vote a certain way.
+      type: select_one
+      options:
+      - I confirm this is my own vote
+      - I do not wish to submit at this time
+      required: true

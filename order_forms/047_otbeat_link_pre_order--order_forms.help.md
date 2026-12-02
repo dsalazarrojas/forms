@@ -1,29 +1,24 @@
-# OTBeat Link Pre Order - Help Guide
+# OTBeat Link Pre-Order Form
+
 ## Purpose
-This form is used to collect information for "OTBeat Link Pre Order" from customers.
 
-## How To Complete This Form
-To complete this form, simply fill in the required fields with the relevant information:
+This form is for customers who want to reserve an OTBeat Link before it is back in stock. It collects the name and contact details needed to hold the order, plus any preferred date and time the customer has in mind. When the device is available, the shop uses the details here to confirm the pre-order and arrange payment and delivery.
 
-1. Enter your first name in the "First Name" field.
-2. Provide your email address in the "Email" field.
-3. Enter your phone number in the "Phone" field.
-4. Select a date in the "Date" field.
-5. Choose a time in the "Time" field.
-6. Add any additional order notes in the "Order Notes" field.
-7. Enter your link information in the "Link" field.
-8. Confirm your link information in the "Confirm Link" field by selecting "Yes" or "No".
-9. Finally, enter your confirmation for "Confirm Link Confirmation" field.
+## How to fill it out
 
-## Field-by-Field Explanation
-* **First Name**: A text field for the customer's first name.
-* **Email**: A field for the customer's email address.
-* **Phone**: A text field for the customer's phone number.
-* **Date**: A date field for the customer's preferred date.
-* **Time**: A time field for the customer's preferred time.
-* **Order Notes**: A note field for the customer to add any additional order notes.
-* **Link**: A text field for the customer's link information.
-* **Confirm Link**: A selection field to confirm the customer's link information by selecting "Yes" or "No".
-* **Confirm Link Confirmation**: A field for the customer to enter a confirmation message for "Confirm Link".
-* **Confirm Link (2)**: Another selection field to confirm the customer's link information by selecting "Yes" or "No" (this field seems to be a redundant field that duplicates field 8 "Confirm Link", and we recommend ignoring or removing it).
-* **Order Notes (2)**: A redundant field that seems to be a duplicate of "Order Notes", and we recommend ignoring or removing it.
+Every field below appears on the form. Required fields are marked; the rest can be left blank if they do not apply.
+
+- **First Name:** The customer's name, so the store knows whose pre-order this is. Required.
+- **Email:** The email address that receives the confirmation once the order is placed and again when the device arrives. Required — check it for typos.
+- **Phone:** An optional number the store can call if there is a question about the order.
+- **Preferred Date:** The date you expect the device to arrive or be collected, if a specific date matters to you.
+- **Preferred Time:** A preferred time of day for delivery, pickup, or the confirmation call. Optional.
+- **Link:** The OTBeat Link reference or code this pre-order is associated with. If you do not have a code, leave it blank or enter your order number from the store.
+- **Confirm Link:** Confirm that the link reference above is correct before you submit. Choose No if it is not, and add a note when you submit.
+
+## Before publishing
+
+- Be clear that this is a pre-order, not a purchase: tell customers that payment is taken only once the device is available, and state whether any deposit is refundable if they cancel.
+- Do not promise a specific ship or restock date, since supply is out of your control; the Preferred Date field is for the customer's own schedule, not a delivery guarantee.
+- Set up an automatic confirmation email using the Email field so customers have a written record of their reservation.
+- Test the form once before going live so the date and time fields behave correctly on mobile devices.

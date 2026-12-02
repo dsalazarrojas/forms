@@ -1,32 +1,32 @@
-# in_kind_contribution_report - Help Guide
+# In-Kind Contribution Report
+
 ## Purpose
-The "in_kind_contribution_report" form is used to report non-cash contributions received by an organization in the context of specific events.
+This form logs non-cash contributions — goods, services, or professional time — that our organisation receives around an event. Staff, volunteers, and committee members file it whenever a business or individual donates something instead of money: printed banners, catering, venue hours, auction items. Each report records the event it relates to, who gave what, roughly how many items or hours, and an estimated value. The development team uses these reports for thank-you letters, annual reporting, and planning next year's sponsor asks.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the **Event Date** of the event for which you are reporting the in-kind contribution.
-2. Fill in the **Event Name** with the name of the event.
-3. Provide a brief **In-Kind Contribution Description** of the contribution (e.g., goods, services, or time provided).
-4. Enter the **Non-Cash Donations** amount (if applicable).
-5. Enter the **Non-Cash Value** of the in-kind contribution (e.g., the monetary value of the goods or services provided).
-6. Select the **Event Type** that best categorizes the event (e.g., fundraising event, awareness event, etc.).
-7. Select all **Event Status** that apply to the event (e.g., completed, cancelled, or ongoing).
+1. Enter the date the contribution was made or received in "Event Date".
+2. Name the event it belongs to, such as the spring gala or the awareness week.
+3. Categorise the occasion under "Event Type" and say where it stands under "Event Status".
+4. Identify the giver in "Contributor Name"; add their email if you have it so we can send thanks.
+5. Describe exactly what was given in "What Was Given" — specifics make acknowledgements and audits easy.
+6. Add a count of items or hours if known.
+7. Enter your honest estimate of the contribution's value in US dollars.
 
 ## Field-by-Field Explanation
-
-* **Event Date** (ID 1): Enter the date of the event for which you are reporting the in-kind contribution.
-* **Event Name** (ID 2): Enter the name of the event.
-* **In-Kind Contribution Description** (ID 3): Provide a brief description of the in-kind contribution (e.g., goods, services, or time provided).
-* **Non-Cash Donations** (ID 4): Enter the amount of in-kind donations received (if applicable).
-* **Non-Cash Value** (ID 5): Enter the monetary value of the in-kind contribution.
-* **Event Type** (ID 6): Select the event type that best categorizes the event (e.g., fundraising event, awareness event, etc.).
-* **Event Status** (ID 7): Select all status that apply to the event (e.g., completed, cancelled, or ongoing).
+* **Event Date** (`event_date`, `date`, required): When the contribution happened.
+* **Event Name** (`event_name`, `text`, required): Which event or drive the gift is tied to.
+* **Event Type** (`event_type`, `select_one`, required): Gala, auction, campaign, community event, sponsor drive, or not tied to one event.
+* **Event Status** (`event_status`, `select_one`, required): Planned, completed, or cancelled at the time of reporting.
+* **Contributor Name** (`contributor_name`, `text`, required): Who donated the goods or services.
+* **Contributor Email** (`contributor_email`, `email`, optional): For thank-you notes and acknowledgement letters.
+* **What Was Given** (`in_kind_contribution_description`, `text`, required): A specific description of the contribution.
+* **Number Of Items Or Hours** (`non_cash_donations`, `number`, optional): Item count, or hours contributed for services.
+* **Estimated Value (USD)** (`non_cash_value`, `number`, required): Best estimate of normal purchase cost; estimates are acceptable.
 
 ## Tips
-- Ensure that the event information aligns with the event type and status.
-- If the form is being used to report a single event, ensure that the event date is correct.
-- If the form is being used to report multiple events, ensure that each event's information is accurately reflected.
-- Review the form carefully before submitting to ensure that all required fields are completed and that the information is accurate. 
+* File one report per contributor per event rather than lumping several donors into a single entry.
+* Ask the donor how they valued the gift while they're standing in front of you — their figure beats guessing later.
+* Services count too: a photographer's four hours is a real contribution and belongs here.
 
-Note: The required fields are marked with an asterisk (*) symbol in the help guide for easier identification.
+## Before Publishing
+Be careful with tax language: this form's value field is the filer's own estimate, not an appraisal, and saying or implying that any report qualifies a donor for a deduction is a claim your organisation may not be entitled to make — check applicable tax rules and have receipts reviewed before issuing anything that mentions deductibility. Confirm internally who receives these submissions and who is responsible for sending acknowledgements within your stated timeframe, since unacknowledged donors rarely give twice. If your accounting rules require supporting documents (invoices, letters of donation) for non-cash entries, note on the page where those should be sent, because this form does not accept file uploads. Finally, decide whether cancelled events should still log their pledged contributions, and adjust the Event Status guidance if your answer differs from what's written here.

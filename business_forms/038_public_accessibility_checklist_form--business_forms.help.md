@@ -1,34 +1,33 @@
-# public_accessibility_checklist_form - Help Guide
+# Public Accessibility Checklist Form
+
 ## Purpose
-The public_accessibility_checklist_form is designed to help businesses and organizations assess their facilities' accessibility features for individuals with disabilities.
+This checklist is for facility managers, venue operators, or accessibility coordinators who need to assess how accessible a public building or outdoor venue is for people with disabilities. It provides a structured review of entrances, circulation, restrooms, parking, signage, and emergency egress so gaps can be identified and improvement plans prioritized.
 
 ## How To Complete This Form
-To complete this form, simply go through each page and answer the questions regarding the accessibility features of your facility. For each question, please indicate whether the feature is available or not. 
+Walk the facility and answer each checklist item based on what you observe — choose Yes, No, Partial, or Not Applicable, and use Partial when a feature is present but incomplete or inconsistent across the site. Summarize key findings and recommended improvements in the observations field at the end, and sign the form so the assessment has a clear owner and date.
 
 ## Field-by-Field Explanation
 
-* **Facility Accessibility** (id: 1): This section checks for basic accessibility features such as wheelchair ramps, automatic doors, and accessible entrances.
-* **Entrance and Pathway Accessibility** (id: 2): This section assesses the accessibility of entrance and pathway areas, including clear floor space, accessible doors, and smooth paths for wheelchairs and mobility scooters.
-* **Seating and Dining Areas Accessibility** (id: 3): This section evaluates the accessibility of seating and dining areas, including accessible tables, seating, and accessible restrooms.
-* **Accessible Toilets and Showers** (id: 4): This section checks for accessible toilets and showers, including grab bars, emergency alarms, and non-slip flooring.
-* **Accessible Doors and Halls** (id: 5): This section assesses the accessibility of doors and halls, including automatic door openers, clear door widths, and door thresholds.
-* **Accessible Restrooms** (id: 6): This section evaluates the accessibility of restrooms, including grab bars, emergency alarms, and non-slip flooring.
-* **Elevator Accessibility** (id: 7): This section checks for accessible elevators, including wheelchair-accessible elevators, button height and width, and door opening and closing speeds.
-* **Accessible Parking** (id: 8): This section assesses the accessibility of parking areas, including accessible parking spaces, accessible parking signs, and accessible pathways to entrance.
-* **Public Accessibility Statement** (id: 9): This section requires a statement regarding your facility's accessibility policy and procedures.
-* **Emergency Evacuation** (id: 10): This section checks for accessible emergency evacuation procedures and accessible evacuation routes.
-* **Accessible Services** (id: 11): This section evaluates the accessibility of services such as accessible customer service counters, ATMs, and ticket machines.
-* **Accessible Building Features** (id: 12): This section assesses the accessibility of building features such as accessible building entrance, accessible corridors, and accessible building amenities.
-* **Accessible Electrical Outlets** (id: 13): This section checks for accessible electrical outlets, including outlet height and width, and cord protection.
-* **Fire Safety Features** (id: 14): This section evaluates the fire safety features, including fire alarms, fire extinguishers, and fire evacuation procedures.
-* **Emergency Services** (id: 15): This section assesses the emergency services available, including accessible fire alarm call boxes and emergency phone numbers.
-* **Accessible Lifts and Elevators** (id: 16): This section checks for accessible lifts and elevators, including wheelchair-accessible elevators and button height and width.
-* **Accessible Telephones** (id: 17): This section evaluates the accessibility of telephones, including accessible telephone height and volume control.
-* **Fire Extinguishers** (id: 18): This section assesses the availability of fire extinguishers, including their location and accessibility.
-* **Wheelchair Accessible Paths** (id: 19): This section checks for wheelchair-accessible paths, including clear floor space, smooth paths, and avoidances of obstacles.
-* **Accessible Stairways** (id: 20): This section evaluates the accessibility of stairways, including accessible stair railings and clear floor space.
-* **Accessible Doors** (id: 21): This section assesses the accessibility of doors, including automatic door openers, clear door widths, and door thresholds.
-* **Emergency Call Boxes** (id: 22): This section checks for emergency call boxes, including their location and accessibility.
-* **Accessible Lights and Signs** (id: 23): This section evaluates the accessibility of lights and signs, including high-contrast colors and accessible sign height and spacing.
+- **Facility Name**: Building or venue being assessed.
+- **Assessment Date**: Date the walkthrough was conducted.
+- **Assessor Name**: Person completing the checklist.
+- **Entrance and Pathway Accessibility**: Ramps, level entries, and clear pathways suitable for wheelchairs and mobility devices.
+- **Doors and Hallways**: Door widths, thresholds, hallway clearances, and freedom from obstacles.
+- **Seating and Dining Areas**: Accessible tables, counters, and seating arrangements.
+- **Accessible Restrooms**: Grab bars, clearance, and fixtures at accessible heights.
+- **Elevator and Lift Access**: Availability and usability of elevators or lifts where there are level changes.
+- **Accessible Parking**: Designated spaces, dimensions, and signage near the accessible entrance.
+- **Signage and Wayfinding**: Contrast, height, Braille/tactile where provided, and clarity of directions.
+- **Emergency Evacuation Access**: Routes, alarms, and procedures usable by people with mobility, vision, or hearing disabilities.
+- **Accessible Customer Services**: Counters, payment points, and availability of assistance.
+- **Overall Observations**: Summary of findings, barriers, and recommended next steps.
+- **Assessor Signature**: Typed full name confirming the assessment.
 
-Note: This is a basic checklist. If you have any doubt or uncertainty, please consult your local accessibility regulations or contact your local accessibility expert.
+## Before publishing
+
+This checklist supports internal review and planning — it does not certify compliance with the ADA, local building codes, or other accessibility standards, and a completed form should not be presented as proof of compliance. Have results reviewed by a qualified accessibility specialist or code professional before making public claims or capital decisions. Tailor the items to the facility type (e.g., remove kitchen or dining items if not applicable) and define how findings feed into a remediation plan, including ownership and timelines. If photos are collected alongside the form, handle them under your privacy policy.
+
+## Tips
+
+- Complete the checklist on site rather than from memory, and note the specific location of each barrier ("north entrance ramp, missing handrail on east side").
+- Use "Partial" to flag inconsistent conditions so they are not lost as simple Yes/No results.

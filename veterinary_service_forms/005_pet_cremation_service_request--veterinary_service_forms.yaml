@@ -16,198 +16,119 @@ inputSchema:
     pages:
     - id: 1
       name: pet_cremation_service_request_form
-      label: Pet Cremation Service Request
-      hint: null
+      label: Pet's Name
+      hint: Enter your pet's name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pet_name
-      label: pet_name
-      hint: null
+      name: pet_breed
+      label: Breed
+      hint: Enter your pet's breed, if known.
       type: text
       options: []
       required: false
     - id: 3
-      name: pet_breed
-      label: pet_breed
-      hint: null
+      name: pet_age
+      label: Pet's Age
+      hint: Enter your pet's age in years, if known.
       type: text
       options: []
       required: false
     - id: 4
-      name: pet_age
-      label: pet_age
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: cremation_date
-      label: cremation_date
-      hint: null
+      label: Preferred Date
+      hint: Select the preferred date for the service.
       type: date
+      options: []
+      required: true
+    - id: 5
+      name: cremation_service_time
+      label: Preferred Time
+      hint: Select a preferred time, if the service offers time slots.
+      type: time
       options: []
       required: false
     - id: 6
-      name: burial_location
-      label: burial_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: authorization_confirmation
-      label: authorization_confirmation
-      hint: null
-      type: select_multiple
+      name: cremation_preferences
+      label: Disposition Preference
+      hint: Select the disposition option you prefer for your pet's remains.
+      type: select_one
       options:
-      - Authorization Granted
-      - Authorization Not Granted
+      - Private Cremation
+      - Semi-Private Cremation
+      - Communal Cremation
+      - Witnessed Cremation
+      - Burial
+      - Undecided
+      required: true
+    - id: 7
+      name: cremation_service
+      label: Service Package
+      hint: Select a service package if you have one in mind.
+      type: select_one
+      options:
+      - Essential Cremation
+      - Memorial Service
+      - Keepsake Urn Package
+      - Witnessed Cremation
+      - Help Me Choose
       required: false
     - id: 8
-      name: cremation_preferences
-      label: cremation_preferences
-      hint: null
-      type: select_one
-      options:
-      - Cremation
-      - Burial
-      - Resomation
+      name: cremation_service_provider
+      label: Crematorium
+      hint: Enter the name of the facility handling the cremation, if you have a preference.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: cremation_service_provider
-      label: cremation_service_provider
-      hint: null
-      type: select_one
-      options:
-      - Pet Cremation Service Provider 1
-      - Pet Cremation Service Provider 2
-      - Pet Cremation Service Provider 3
-      - Pet Cremation Service Provider 4
-      - Pet Cremation Service Provider 5
-      - Pet Cremation Service Provider 6
-      - Pet Cremation Service Provider 7
-      - Pet Cremation Service Provider 8
-      - Pet Cremation Service Provider 9
-      - Pet Cremation Service Provider 10
+      name: burial_location
+      label: Memorial or Scattering Location
+      hint: Tell us where you plan to scatter ashes or place a memorial, if you know yet.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: cremation_preferences_other
-      label: cremation_preferences_other
-      hint: null
+      name: pet_owner_contact_name
+      label: Your Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: cremation_preferences_other_comments
-      label: cremation_preferences_other_comments
-      hint: null
+      name: pet_owner_contact_email
+      label: Email Address
+      hint: Enter the best email for confirmation and follow-up.
+      type: email
+      options: []
+      required: true
+    - id: 12
+      name: pet_owner_phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
-      required: false
-    - id: 12
-      name: cremation_service
-      label: cremation_service
-      hint: null
-      type: select_one
-      options:
-      - Service 1
-      - Service 2
-      - Service 3
-      - Service 4
-      - Service 5
-      required: false
+      required: true
     - id: 13
-      name: cremation_service_other
-      label: cremation_service_other
-      hint: null
+      name: pet_owner_relationship
+      label: Your Relationship to the Pet
+      hint: For example, pet owner, or a relative arranging the service.
       type: text
       options: []
       required: false
     - id: 14
-      name: cremation_service_other_comments
-      label: cremation_service_other_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: pet_owner_contact_name
-      label: pet_owner_contact_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: pet_owner_contact_email
-      label: pet_owner_contact_email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: pet_owner_phone
-      label: pet_owner_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: pet_owner_relationship
-      label: pet_owner_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: cremation_service_confirmation
-      label: cremation_service_confirmation
-      hint: null
-      type: select_one
+      name: authorization_confirmation
+      label: Authorization
+      hint: Select the statements you confirm to proceed with the request.
+      type: select_multiple
       options:
-      - Confirmed
-      - Not Confirmed
-      required: false
-    - id: 20
-      name: cremation_service_confirmation_comments
-      label: cremation_service_confirmation_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: cremation_service_date
-      label: cremation_service_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: cremation_service_time
-      label: cremation_service_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: cremation_service_other
-      label: cremation_service_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: cremation_service_other_comments
-      label: cremation_service_other_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: cremation_service_other_other_comments
-      label: cremation_service_other_other_comments
-      hint: null
+      - I confirm I am the pet's owner or have the authority to make this request.
+      - I understand the service details and fees will be confirmed before it proceeds.
+      required: true
+    - id: 15
+      name: special_requests
+      label: Special Requests
+      hint: Note anything we should know, such as keeping a hair sample or arranging a specific urn.
       type: text
       options: []
       required: false

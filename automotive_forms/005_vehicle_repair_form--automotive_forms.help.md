@@ -1,68 +1,34 @@
-# vehicle_repair_form - Help Guide
+# Vehicle Repair Request Form
+
 ## Purpose
-The vehicle repair form is a comprehensive tool designed to collect and document vehicle repair information. It is intended for use by mechanics, service managers, and other automotive professionals to ensure accurate and complete repair reporting.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form collects a service request from a vehicle owner seeking diagnosis or repair at an automotive shop. It is used by customers to provide their contact information, vehicle details, the type of service needed, and a description of the problem, and by service advisors and technicians to create a work order, prepare an estimate, and schedule the appointment. It documents the request for service and authorization to diagnose — not the final repair record.
 
-1. Review each page carefully to understand the purpose of the corresponding section.
-2. Fill out the fields as instructed, and don't hesitate to ask if you are unsure about any field.
-3. Make sure to review your entries before submitting the form.
+## How to Complete This Form
+
+1. Enter your name, phone, and email, then the vehicle make, model, year, VIN or plate, and current mileage.
+2. Select the service type requested and describe the problem in detail including symptoms, when it occurs, and any warning lights.
+3. Choose your preferred drop-off date, select your diagnostic authorization, enter any budget or limit, add notes, and submit. The shop will contact you with an estimate before performing additional work.
 
 ## Field-by-Field Explanation
-- **Page 1: Vehicle Details** (`vehicle_repair_form_page_1`, text, required):
-	* This page is for capturing the basic vehicle information, such as make, model, and year.
-- **Page 2: Problem Description** (`vehicle_repair_form_page_2`, text, required):
-	* Describe the problem with the vehicle, including symptoms and any error messages.
-- **Page 3: Repair Work Done** (`vehicle_repair_form_page_3`, text, required):
-	* Document the work done to repair the vehicle, including parts replaced and labor hours spent.
-- **Page 4: Labor Hours** (`vehicle_repair_form_page_4`, text, required):
-	* Record the total labor hours spent on the repair.
-- **Page 5: Parts Installed** (`vehicle_repair_form_page_5`, text, required):
-	* List and describe the parts installed or replaced during the repair.
-- **Page 6: Additional Information** (`vehicle_repair_form_page_6`, text, optional):
-	* Add any additional information relevant to the repair, such as notes or observations.
-- **Page 7: Repair Summary** (`vehicle_repair_form_page_7`, text, required):
-	* Summarize the repair work done, including the problem addressed and the outcome.
-- **Page 8: Vehicle Status** (`vehicle_repair_form_page_8`, text, required):
-	* Document the vehicle's current status, such as passing or failing a diagnostic test.
-- **Page 9: Technician Information** (`vehicle_repair_form_page_9`, text, required):
-	* Record the technician's name, ID number, and any other relevant information.
-- **Page 10: Review Comments** (`vehicle_repair_form_page_10`, text, required):
-	* Add any comments or feedback from the review process.
-- **Page 11: Repair History** (`vehicle_repair_form_page_11`, text, required):
-	* Document the vehicle's repair history, including past issues and repairs.
-- **Page 12: Additional Comments** (`vehicle_repair_form_page_12`, text, optional):
-	* Add any additional comments or observations.
-- **Page 13: Warranty Information** (`vehicle_repair_form_page_13`, text, required):
-	* Record any warranty information, such as expiration dates or coverage.
-- **Page 14: Customer Communication** (`vehicle_repair_form_page_14`, text, required):
-	* Document any communication with the customer, including notes or agreements.
-- **Page 15: Follow-up Actions** (`vehicle_repair_form_page_15`, text, required):
-	* List any follow-up actions or recommendations for future maintenance.
-- **Page 16: Inspection Results** (`vehicle_repair_form_page_16`, text, required):
-	* Document any inspection results, including test data or readings.
-- **Page 17: Repair Recommendations** (`vehicle_repair_form_page_17`, text, required):
-	* Record any repair recommendations or suggested actions.
-- **Page 18: Vehicle Inspection Checklist** (`vehicle_repair_form_page_18`, text, required):
-	* Complete a pre-determined checklist of vehicle inspection points.
-- **Page 19: Vehicle Condition Assessment** (`vehicle_repair_form_page_19`, text, required):
-	* Evaluate the vehicle's condition based on the inspection results.
-- **Page 20: Maintenance Schedule** (`vehicle_repair_form_page_20`, text, optional):
-	* Record the vehicle's maintenance schedule, including recommended services.
-- **Page 21: Vehicle Photos** (`vehicle_repair_form_page_21`, text, optional):
-	* Add any photos or images of the vehicle's condition or repair work.
-- **Page 22: Vehicle Status Update** (`vehicle_repair_form_page_22`, text, required):
-	* Document any updates to the vehicle's status.
-- **Page 23: Technician's Notes** (`vehicle_repair_form_page_23`, text, required):
-	* Record the technician's notes or observations.
-- **Page 24: Review Summary** (`vehicle_repair_form_page_24`, text, required):
-	* Summarize the review process and outcome.
-- **Page 25: Conclusion** (`vehicle_repair_form_page_25`, text, optional):
-	* Add any final comments or conclusions.
 
-## Tips
-- Review each page carefully before submitting the form.
-- Use clear and concise language when filling out the fields.
-- Be thorough in your reporting to ensure accurate and complete repair information.
-- Use this form as a template to standardize repair reporting and improve efficiency.
+- **Customer Full Name** (text, required): Vehicle owner or authorized contact.
+- **Customer Phone** (text, required): Best phone number for repair updates.
+- **Customer Email** (email, optional): Email for estimates and status updates.
+- **Vehicle Make** (text, required): Make of the vehicle.
+- **Vehicle Model** (text, required): Model of the vehicle.
+- **Vehicle Year** (number, required): Model year.
+- **VIN or License Plate** (text, optional): VIN or plate to identify the vehicle.
+- **Current Mileage** (number, optional): Odometer reading.
+- **Service Type Requested** (select_one, required): Diagnostic, mechanical, electrical, body/collision, maintenance, or other.
+- **Problem Description** (text, required): Issue details and symptoms.
+- **Preferred Drop-Off Date** (date, optional): Preferred date to bring the vehicle in.
+- **Repair Authorization** (select_one, required): Whether you authorize diagnosis only with estimate, or pre-approve up to a stated limit.
+- **Estimated Budget or Limit** (text, optional): Budget or pre-approval amount if applicable.
+- **Additional Notes** (text, optional): Prior repairs, urgency, loaner need, or other context.
+
+## Before publishing
+
+- **Estimate before work:** Make clear that this form authorizes diagnosis and an estimate, not open-ended repair work. Confirm your published copy states how estimates are communicated, how customer approval is obtained for additional labor or parts, and your warranty or comeback policy. Do not imply that submitting the form guarantees a completion date or price.
+- **Customize for your shop:** Verify the service type options match the services you actually perform, add your shop's phone, address, and hours to the published description, and ensure the VIN/plate field is explained if you need it for parts lookup or service history.
+- **Data handling:** You are collecting contact and vehicle identifiers. State how the information will be used to create a work order, who can see it, and how long it is retained. Do not ask for payment information in this request form — collect payment separately through your point-of-sale system.

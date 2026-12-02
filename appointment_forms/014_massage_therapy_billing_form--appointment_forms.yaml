@@ -1,92 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: massage_therapy_billing_form
+    title: Massage Therapy Billing Form
     pages:
     - id: 1
       name: patient_name
-      label: patient_name
-      hint: null
+      label: Client Name
+      hint: Enter your full legal name as it appears on your ID
       type: text
       options: []
       required: true
     - id: 2
       name: patient_dob
-      label: patient_dob
-      hint: null
+      label: Date of Birth
+      hint: Select your date of birth for identity verification
       type: date
       options: []
       required: true
     - id: 3
       name: patient_email
-      label: patient_email
-      hint: null
+      label: Email Address
+      hint: Enter the email where you want to receive invoices and receipts
       type: email
       options: []
       required: true
     - id: 4
       name: patient_phone
-      label: patient_phone
-      hint: null
+      label: Phone Number
+      hint: Enter the best phone number to reach you about billing questions
       type: text
       options: []
       required: false
     - id: 5
       name: patient_address
-      label: patient_address
-      hint: null
+      label: Mailing Address
+      hint: Enter your street address, city, state, and ZIP code for billing records
       type: text
       options: []
       required: true
     - id: 6
       name: treatment_type
-      label: treatment_type
-      hint: null
+      label: Treatment Type
+      hint: Select the service you received
       type: select_one
       options:
-      - Massage
+      - Massage Therapy
       - Physical Therapy
-      - Other
+      - Other Therapeutic Service
       required: false
     - id: 7
       name: num_sessions
-      label: num_sessions
-      hint: null
+      label: Number of Sessions
+      hint: Enter the total number of sessions being billed
       type: number
       options: []
       required: true
     - id: 8
       name: session_duration
-      label: session_duration
-      hint: null
+      label: Session Duration
+      hint: Enter how long each session lasted, for example 60 minutes
       type: text
       options: []
       required: false
     - id: 9
       name: session_frequency
-      label: session_frequency
-      hint: null
+      label: Session Frequency
+      hint: Enter how often sessions occurred, for example weekly or twice monthly
       type: text
       options: []
       required: false
     - id: 10
       name: treatment_start
-      label: treatment_start
-      hint: null
+      label: Treatment Start Date
+      hint: Select the date of the first session in this billing period
       type: date
       options: []
       required: true
     - id: 11
       name: treatment_notes
-      label: treatment_notes
-      hint: null
+      label: Treatment Notes
+      hint: Add any relevant notes about the treatments for the biller to review
       type: note
       options: []
       required: false
     - id: 12
       name: payment_type
-      label: payment_type
-      hint: null
+      label: Payment Type
+      hint: Select how you are paying for this invoice
       type: select_one
       options:
       - Cash
@@ -95,24 +95,24 @@ inputSchema:
       required: true
     - id: 13
       name: payment_amount
-      label: payment_amount
-      hint: null
+      label: Payment Amount
+      hint: Enter the total amount due or paid in dollars
       type: number
       options: []
       required: true
     - id: 14
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Payment Location
+      hint: Select where the payment was or will be made
       type: select_multiple
       options:
       - Online
-      - In-Office
+      - In Office
       required: true
     - id: 15
       name: payment_notes
-      label: payment_notes
-      hint: null
+      label: Additional Payment Notes
+      hint: Add any reference numbers, insurance claim details, or payment instructions
       type: text
       options: []
       required: false

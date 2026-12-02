@@ -4,198 +4,195 @@ inputSchema:
     title: Study Abroad Admission Form
     pages:
     - id: 1
-      name: study_abroad_country
-      label: country
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: applicant_name
+      label: Applicant name
+      hint: Enter your full legal name as it appears on your passport.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: study_abroad_program
-      label: study_abroad_program
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: applicant_email
+      label: Email address
+      hint: The email where we should send application updates.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: study_abroad_language
-      label: language
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: study_abroad_country
+      label: Preferred host country
+      hint: Select the country where you would like to study.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: study_abroad_level
-      label: level
-      hint: null
+      name: study_abroad_program
+      label: Program of interest
+      hint: Name the degree or exchange program you are applying to.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: study_abroad_institution
+      label: Host institution
+      hint: Enter the university or institution you plan to attend.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: study_abroad_education
+      label: Current education level
+      hint: Select your current level of study.
       type: select_one
       options:
-      - High
-      - Low
-      required: false
-    - id: 5
+      - High school
+      - Undergraduate
+      - Postgraduate
+      - Doctoral
+      - Other
+      required: true
+    - id: 7
       name: study_abroad_duration
-      label: duration
-      hint: null
+      label: Planned duration of study
+      hint: Enter the number of months or terms you plan to study abroad.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: study_abroad_start_date
-      label: start Emacs Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: study_abroad_start_time
-      label: start time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: study_abroad_end_date
-      label: end date
-      hint: null
+      name: study_abroad_start_date
+      label: Planned start date
+      hint: The date you expect to begin your program.
       type: date
       options: []
       required: false
     - id: 9
-      name: study_abroad_end_time
-      label: end time
-      hint: null
-      type: time
+      name: study_abroad_end_date
+      label: Planned end date
+      hint: The date you expect to finish your program.
+      type: date
       options: []
       required: false
     - id: 10
-      name: study_abroad_institution
-      label: institution
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: study_abroad_language
+      label: Primary language of instruction
+      hint: The main language your program will be taught in.
+      type: text
+      options: []
+      required: true
     - id: 11
-      name: study_abroad_programme
-      label: program
-      hint: null
+      name: study_abroad_language_proficiency
+      label: Language proficiency level
+      hint: Select the level that best describes your ability in the language of instruction.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Beginner
+      - Intermediate
+      - Advanced
+      - Fluent
+      - Native speaker
+      required: true
     - id: 12
-      name: study_abroad_education
-      label: education
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
       name: study_abroad_language_test
-      label: language test
-      hint: null
+      label: Have you taken a recognized language test?
+      hint: For example IELTS, TOEFL, or a host-country language test.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 13
+      name: study_abroad_language_exam
+      label: Language test and score
+      hint: Name the test and list your score or band.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: study_abroad_interview
-      label: interview
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: study_abroad_other_languages
+      label: Other languages you speak
+      hint: List any additional languages and your approximate level.
+      type: text
+      options: []
       required: false
     - id: 15
       name: study_abroad_essay
-      label: essay
-      hint: null
+      label: Personal statement or essay
+      hint: Explain why you want to study abroad and why you chose this program.
       type: text
       options: []
-      required: false
+      required: true
     - id: 16
       name: study_abroad_recommender
-      label: recommender
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: study_abroad_additional_info
-      label: additional info
-      hint: null
+      label: Recommender name and contact
+      hint: Provide the name and email or phone of your academic or professional referee.
       type: text
       options: []
+      required: true
+    - id: 17
+      name: study_abroad_references
+      label: Number of references you will submit
+      hint: Select how many reference letters you can provide.
+      type: select_one
+      options:
+      - One
+      - Two
+      - Three or more
       required: false
     - id: 18
-      name: study_abroad_essay
-      label: essay
-      hint: null
+      name: study_abroad_funding
+      label: How do you plan to fund your studies abroad?
+      hint: For example, scholarship, personal funds, family support, or a loan.
       type: text
       options: []
       required: false
     - id: 19
-      name: study_abroad_references
-      label: references
-      hint: null
-      type: select_multiple
+      name: study_abroad_visa_status
+      label: Do you currently hold a visa for the host country?
+      hint: Answer Yes if you already have a valid student or visitor visa.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 20
-      name: study_abroad_english_exam
-      label: english exam
-      hint: null
+      name: study_abroad_health
+      label: Do you have health or travel insurance for the host country?
+      hint: Many programs require proof of insurance before you arrive.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 21
-      name: study_abroad_language_exam
-      label: language exam
-      hint: null
+      name: study_abroad_accommodation
+      label: Preferred accommodation type
+      hint: Select the kind of housing you would prefer, if known.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - University dormitory
+      - Shared apartment
+      - Private apartment
+      - Homestay
+      - Not sure yet
       required: false
     - id: 22
-      name: study_abroad_other_languages
-      label: other languages
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: study_abroad_language_proficiency
-      label: language proficiency
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: study_abroad_other_info
-      label: other info
-      hint: null
+      name: study_abroad_dietary_requirements
+      label: Dietary or accessibility requirements
+      hint: Share anything the program should know about your needs.
       type: text
       options: []
       required: false
+    - id: 23
+      name: study_abroad_additional_info
+      label: Additional information
+      hint: Add anything else the admissions team should consider.
+      type: text
+      options: []
+      required: false
+    - id: 24
+      name: study_abroad_consent
+      label: I confirm that the information I have provided is accurate.
+      hint: Checking this box is required to submit your application.
+      type: select_one
+      options:
+      - 'Yes, I confirm'
+      required: true

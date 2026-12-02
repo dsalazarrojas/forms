@@ -15,100 +15,108 @@ inputSchema:
     title: Theology And History Survey
     pages:
     - id: 1
-      name: first_page
-      label: introduction
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: This survey gathers diverse perspectives on faith and theology from people with backgrounds in theology, history, or related fields. All questions are optional — share as much or as little as you feel comfortable with.
       type: note
       options: []
       required: false
     - id: 2
-      name: first_question
-      label: what_are_your_background_and_expertise
-      hint: null
+      name: background_and_expertise
+      label: Background and Expertise
+      hint: Share your educational and professional background in theology, history, or related fields.
       type: text
       options: []
       required: false
     - id: 3
-      name: second_question
-      label: what_are_your_interests
-      hint: null
+      name: areas_of_interest
+      label: Areas of Interest
+      hint: List the topics in theology and history you are most interested in.
       type: text
       options: []
       required: false
     - id: 4
-      name: third_question
-      label: what_do_you_think_is_missing_from_your_curriculum
-      hint: null
+      name: curriculum_gaps
+      label: Gaps in Curriculum or Study
+      hint: Describe any topics you feel are missing from typical theology or history curricula, or from your own studies.
       type: text
       options: []
       required: false
     - id: 5
-      name: fourth_page
-      label: next_steps
-      hint: null
-      type: time
-      options: []
+      name: faith_tradition
+      label: Faith Tradition or Worldview
+      hint: Select the tradition or worldview that best describes the perspective you are sharing. This is optional.
+      type: select_one
+      options:
+      - Christian
+      - Jewish
+      - Muslim
+      - Hindu
+      - Buddhist
+      - Other religious tradition
+      - Non-religious or secular
+      - Prefer not to say
       required: false
     - id: 6
-      name: first_question
-      label: what_is_the_meaning_of_faith
-      hint: null
+      name: meaning_of_faith
+      label: Meaning of Faith
+      hint: Share your understanding of the meaning of faith in your own words.
       type: text
       options: []
       required: false
     - id: 7
-      name: second_question
-      label: what_is_the_basis_of_faith
-      hint: null
+      name: basis_of_faith
+      label: Basis of Faith
+      hint: Explain the principles, values, or sources that faith is based on in your view.
       type: text
       options: []
       required: false
     - id: 8
-      name: third_question
-      label: what_is_the_relationship_between_faith
-      hint: null
+      name: faith_and_history
+      label: Faith and History
+      hint: Describe how you see faith relating to historical study or events.
       type: text
       options: []
       required: false
     - id: 9
-      name: fourth_question
-      label: what_is_the_role_of_faith
-      hint: null
+      name: role_of_faith
+      label: Role of Faith
+      hint: Describe the role faith plays in your life, community, or worldview.
       type: text
       options: []
       required: false
     - id: 10
-      name: first_question
-      label: what_is_faith
-      hint: null
+      name: faith_and_reason
+      label: Faith and Reason
+      hint: Share your perspective on how faith relates to reason, evidence, or intellectual inquiry.
       type: text
       options: []
       required: false
     - id: 11
-      name: second_question
-      label: why_faith
-      hint: null
+      name: faith_and_practice
+      label: Faith and Practice
+      hint: Describe how faith shows up in daily practice or community life.
       type: text
       options: []
       required: false
     - id: 12
-      name: third_question
-      label: how_faith
-      hint: null
+      name: key_faith_questions
+      label: Key Questions About Faith
+      hint: List any questions about faith or theology you wish were explored more.
       type: text
       options: []
       required: false
     - id: 13
-      name: fourth_question
-      label: what_is_faith
-      hint: null
+      name: closing_thoughts
+      label: Closing Thoughts
+      hint: Use this space for any final thoughts on theology, faith, or history.
       type: text
       options: []
       required: false
     - id: 14
-      name: first_page
-      label: final_page
-      hint: null
+      name: thank_you
+      label: Thank You
+      hint: Thank you for sharing your perspective. Your responses will help broaden understanding of these subjects.
       type: note
       options: []
       required: false

@@ -4,93 +4,118 @@ inputSchema:
     title: Supplier Ethics Workshop Registration
     pages:
     - id: 1
-      name: participant_name
-      label: Name
-      hint: null
-      type: text
+      name: section_contact
+      label: -- Your Details --
+      hint: Who is registering and how we can reach you
+      type: note
       options: []
       required: false
     - id: 2
+      name: participant_name
+      label: Full Name
+      hint: Your full name as it should appear on the registration
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: job_title
       label: Job Title
-      hint: null
+      hint: Your role at the company
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: We send the workshop invitation and materials to this address
       type: email
       options: []
-      required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: department
-      label: Department
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: A contact number in case of schedule changes
       type: text
       options: []
       required: false
     - id: 6
-      name: participant_company
-      label: Company
-      hint: null
+      name: department
+      label: Department
+      hint: Your team or department, e.g. Procurement or Compliance
       type: text
       options: []
       required: false
     - id: 7
-      name: company_address
-      label: Company Address
-      hint: null
-      type: text
+      name: section_company
+      label: -- Company Information --
+      hint: Details for your company or organization
+      type: note
       options: []
       required: false
     - id: 8
-      name: company_phone
-      label: Company Phone
-      hint: null
+      name: company
+      label: Company Name
+      hint: The company you represent
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: company_address
+      label: Company Address
+      hint: Company mailing address
       type: text
       options: []
       required: false
-    - id: 9
-      name: company_email
-      label: Company Email
-      hint: null
-      type: email
-      options: []
-      required: false
     - id: 10
-      name: company_department
-      label: Company Department
-      hint: null
+      name: company_phone
+      label: Company Phone
+      hint: Main company phone number
       type: text
       options: []
       required: false
     - id: 11
-      name: company_website
-      label: Company Website
-      hint: null
-      type: text
+      name: company_email
+      label: Company Email
+      hint: General company email, if different from yours
+      type: email
       options: []
       required: false
     - id: 12
-      name: participant_notes
-      label: Notes
-      hint: null
-      type: note
+      name: company_website
+      label: Company Website
+      hint: Company website URL, if you want to share it
+      type: text
       options: []
       required: false
     - id: 13
-      name: event_details
-      label: Event Details
-      hint: null
+      name: section_workshop
+      label: -- Workshop Details --
+      hint: Tell us which session you plan to attend and anything we should know
+      type: note
+      options: []
+      required: false
+    - id: 14
+      name: preferred_session
+      label: Preferred Workshop Session
+      hint: Which offering you would like to attend
+      type: select_one
+      options:
+      - In-Person Morning Session
+      - In-Person Afternoon Session
+      - Virtual Live Session
+      - On-Demand Recording
+      required: true
+    - id: 15
+      name: dietary_accommodation
+      label: Dietary or Access Requirements
+      hint: Any dietary, accessibility, or accommodation needs
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Questions or anything else we should know
       type: text
       options: []
       required: false

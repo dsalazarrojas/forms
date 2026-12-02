@@ -1,84 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: digital product prototype assessment form
+    title: Digital Product Prototype Assessment
     pages:
     - id: 1
-      name: feedback
-      label: feedback
-      hint: null
+      name: tester_name
+      label: What is your name?
+      hint: Optional — leave blank if you prefer to stay anonymous.
       type: text
       options: []
       required: false
     - id: 2
-      name: rating
-      label: rating
-      hint: null
-      type: number
-      options: []
+      name: tester_role
+      label: Which best describes your role?
+      hint: Helps us weigh feedback from different perspectives.
+      type: select_one
+      options:
+      - Designer
+      - Developer
+      - Product manager
+      - Target customer
+      - Other
       required: false
     - id: 3
-      name: comments
-      label: comments
-      hint: null
+      name: prototype_version
+      label: Which version or build of the prototype did you assess?
+      hint: The identifier shown on the prototype's start screen.
       type: text
       options: []
       required: false
     - id: 4
-      name: feedback_on_design
-      label: feedback on design
-      hint: null
-      type: text
-      options: []
+      name: device_used
+      label: What did you use to try the prototype?
+      hint: Pick the device you spent most of your time on.
+      type: select_one
+      options:
+      - Desktop browser
+      - Mobile browser
+      - Tablet
+      - Native mobile app
       required: false
     - id: 5
-      name: feedback_on_usability
-      label: feedback on usability
-      hint: null
-      type: text
-      options: []
+      name: design_rating
+      label: How would you rate the visual design?
+      hint: Layout, hierarchy, colors, and readability.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
       required: false
     - id: 6
-      name: feedback_on_functionality
-      label: feedback on functionality
-      hint: null
-      type: text
-      options: []
+      name: ease_of_use_rating
+      label: How easy was the prototype to navigate?
+      hint: Could you find things without instructions?
+      type: select_one
+      options:
+      - Very easy
+      - Easy
+      - Neither easy nor difficult
+      - Difficult
+      - Very difficult
       required: false
     - id: 7
-      name: suggestions
-      label: suggestions
-      hint: null
-      type: text
-      options: []
+      name: functionality_rating
+      label: How well did the features work as you expected?
+      hint: Judge the interactions and flows, not final polish.
+      type: select_one
+      options:
+      - Better than expected
+      - About as expected
+      - Some issues
+      - Many issues
       required: false
     - id: 8
-      name: feedback_on_ease_of_use
-      label: feedback on ease of use
-      hint: null
+      name: confusing_moment
+      label: Describe any screen or flow that confused you.
+      hint: Where you were, what you expected, and what happened instead.
       type: text
       options: []
       required: false
     - id: 9
-      name: feedback_on_overall_impressions
-      label: feedback on overall impressions
-      hint: null
+      name: worked_well
+      label: What worked particularly well?
+      hint: Specific moments worth keeping are as valuable as complaints.
       type: text
       options: []
       required: false
     - id: 10
-      name: assigned_tool
-      label: assigned tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: false
-    - id: 11
-      name: form_id
-      label: form id
-      hint: null
-      type: number
+      name: top_improvement
+      label: If the team could change only one thing, what should it be?
+      hint: Your single highest-impact suggestion.
+      type: text
       options: []
       required: false
+    - id: 11
+      name: likelihood_to_use
+      label: If this shipped today, how likely would you be to use it?
+      hint: Honest answer — low scores are useful too.
+      type: select_one
+      options:
+      - Definitely
+      - Probably
+      - Not sure
+      - Probably not
+      - Definitely not
+      required: false
+    - id: 12
+      name: overall_rating
+      label: Overall rating of the prototype
+      hint: Enter a number from 1 (very poor) to 5 (excellent).
+      type: number
+      options: []
+      required: true

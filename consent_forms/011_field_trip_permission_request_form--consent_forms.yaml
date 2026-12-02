@@ -1,77 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: field_trip_permission_request_form
+    title: Field Trip Permission Slip
     pages:
     - id: 1
-      name: parent_name
-      label: Parent Name
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: The student who will attend the trip.
       type: text
       options: []
       required: true
     - id: 2
-      name: trip_date
-      label: Trip Date
-      hint: null
-      type: date
+      name: class_room
+      label: Class Or Homeroom
+      hint: Teacher or homeroom name so the slip reaches the right roster.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 3
-      name: trip_description
-      label: Trip Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: student_name
-      label: Student Name
-      hint: null
+      name: guardian_name
+      label: Parent Or Guardian Name
+      hint: The adult completing this permission slip.
       type: text
       options: []
       required: true
-    - id: 5
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: email
-      label: Email
-      hint: null
+    - id: 4
+      name: guardian_email
+      label: Guardian Email
+      hint: Email used for trip updates and day-of contact.
       type: email
       options: []
       required: true
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
+    - id: 5
+      name: guardian_phone
+      label: Daytime Phone
+      hint: Best number to reach you during trip hours.
       type: text
+      options: []
+      required: true
+    - id: 6
+      name: trip_name
+      label: Trip Name And Destination
+      hint: As listed on the trip announcement, e.g. Natural History Museum.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: trip_date
+      label: Trip Date
+      hint: Date the trip takes place.
+      type: date
       options: []
       required: true
     - id: 8
-      name: permission_given
-      label: Permission Given
-      hint: null
-      type: select_multiple
+      name: transportation_mode
+      label: Transportation Mode
+      hint: How students will travel, per the school's announcement.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
+      - School bus
+      - Chartered bus
+      - Public transit
+      - Walking
+      - Parent-provided carpool
       required: true
     - id: 9
-      name: signature
-      label: Signature
-      hint: null
-      type: note
-      options: []
+      name: permission_decision
+      label: Permission Decision
+      hint: Your decision about your student's participation.
+      type: select_one
+      options:
+      - I give permission for my student to attend
+      - I do not give permission
       required: true
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: emergency_contact_name
+      label: Alternate Emergency Contact
+      hint: An adult other than the guardian who can be reached during the trip.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the alternate contact above.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: health_notes
+      label: Health Notes For Staff
+      hint: Brief allergy, medication, or mobility notes chaperones should carry. Do not attach full medical records.
       type: text
       options: []
       required: false
+    - id: 13
+      name: photo_permission
+      label: Trip Photo Permission
+      hint: Whether your student may appear in photos the school shares from the trip.
+      type: select_one
+      options:
+      - Yes, school-use photos are okay
+      - No photos of my student
+      required: false
+    - id: 14
+      name: parent_signature
+      label: Electronic Signature
+      hint: Type your full legal name to sign this slip.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: signature_date
+      label: Signature Date
+      hint: Date you completed this form.
+      type: date
+      options: []
+      required: true

@@ -6,56 +6,56 @@ inputSchema:
     - id: 1
       name: vehicle_number
       label: Vehicle Number
-      hint: null
+      hint: Enter the unique fleet identifier assigned to this vehicle, such as a fleet tag or unit number.
       type: number
       options: []
       required: true
     - id: 2
       name: vehicle_make
-      label: vehicle_make
-      hint: null
+      label: Vehicle Make
+      hint: Enter the manufacturer, for example Toyota, Ford, or Freightliner.
       type: text
       options: []
       required: true
     - id: 3
       name: vehicle_year
-      label: vehicle_year
-      hint: null
+      label: Vehicle Year
+      hint: Enter the model year of the vehicle, for example 2021.
       type: number
       options: []
       required: true
     - id: 4
       name: vehicle_model
-      label: vehicle_model
-      hint: null
+      label: Vehicle Model
+      hint: Enter the model name, for example Corolla, F-150, or Transit.
       type: text
       options: []
       required: true
     - id: 5
       name: vehicle_registration_plate
-      label: vehicle_registration_plate
-      hint: null
+      label: Registration Plate
+      hint: Enter the license plate number exactly as it appears on the registration.
       type: text
       options: []
       required: true
     - id: 6
       name: vehicle_color
-      label: vehicle_color
-      hint: null
+      label: Vehicle Color
+      hint: Enter the vehicle's primary exterior color.
       type: text
       options: []
       required: true
     - id: 7
       name: vehicle_year_purchased
-      label: vehicle_year_purchased
-      hint: null
+      label: Year Purchased
+      hint: Enter the year the vehicle was added to the fleet, if known.
       type: number
       options: []
       required: true
     - id: 8
       name: vehicle_type
-      label: vehicle_type
-      hint: null
+      label: Vehicle Type
+      hint: Select the vehicle category. Choose Other if the category is not listed.
       type: select_one
       options:
       - Car
@@ -64,9 +64,9 @@ inputSchema:
       required: false
     - id: 9
       name: vehicle_status
-      label: vehicle_status
-      hint: null
-      type: select_multiple
+      label: Vehicle Status
+      hint: Select the current status of this vehicle.
+      type: select_one
       options:
       - Active
       - Inactive
@@ -74,113 +74,113 @@ inputSchema:
       required: true
     - id: 10
       name: vehicle_notes
-      label: vehicle_notes
-      hint: null
+      label: Vehicle Notes
+      hint: Add any general notes about this vehicle, such as condition or maintenance history.
       type: note
       options: []
       required: false
     - id: 11
       name: vehicle_image
-      label: vehicle_image
-      hint: null
+      label: Vehicle Image
+      hint: Paste a link to a photo of the vehicle if one is available.
       type: text
       options: []
       required: false
     - id: 12
       name: vehicle_driver
-      label: vehicle_driver
-      hint: null
+      label: Assigned Driver
+      hint: Enter the name of the employee currently assigned to drive this vehicle.
       type: text
       options: []
       required: true
     - id: 13
       name: vehicle_owner
-      label: vehicle_owner
-      hint: null
+      label: Vehicle Owner
+      hint: Enter the department or person responsible for this vehicle.
       type: text
       options: []
       required: true
     - id: 14
       name: vehicle_inspected
-      label: vehicle_inspected
-      hint: null
+      label: Date Inspected
+      hint: Enter the date this vehicle was last physically inspected.
       type: date
       options: []
       required: false
     - id: 15
       name: vehicle_last_inspection
-      label: vehicle_last_inspection
-      hint: null
+      label: Last Inspection Date
+      hint: Enter the date of the most recent scheduled inspection on record.
       type: date
       options: []
       required: false
     - id: 16
       name: vehicle_next_inspection
-      label: vehicle_next_inspection
-      hint: null
+      label: Next Inspection Date
+      hint: Enter the date the next inspection is due.
       type: date
       options: []
       required: false
     - id: 17
       name: vehicle_last_mileage
-      label: vehicle_last_mileage
-      hint: null
+      label: Last Mileage Reading
+      hint: Enter the most recent odometer reading, in miles.
       type: number
       options: []
       required: false
     - id: 18
-      name: vehicle_notes
-      label: vehicle_notes
-      hint: null
+      name: vehicle_inspection_notes
+      label: Inspection Notes
+      hint: Record findings, repairs, or action items from the latest inspection.
       type: note
       options: []
       required: false
     - id: 19
       name: vehicle_status_note
-      label: vehicle_status_note
-      hint: null
+      label: Status Note
+      hint: Explain why the vehicle status changed, for example the reason it was set to Inactive.
       type: note
       options: []
       required: false
     - id: 20
       name: vehicle_requisitioned
-      label: vehicle_requisitioned
-      hint: null
+      label: Requisitioned By
+      hint: Enter who requisitioned the vehicle, such as a department or person, if applicable.
       type: text
       options: []
       required: false
     - id: 21
       name: vehicle_requisitioned_reason
-      label: vehicle_requisitioned_reason
-      hint: null
+      label: Requisition Reason
+      hint: Enter the reason the vehicle was requisitioned, if applicable.
       type: text
       options: []
       required: false
     - id: 22
       name: vehicle_returned
-      label: vehicle_returned
-      hint: null
+      label: Returned To
+      hint: Enter who the vehicle was returned to, such as a department or person, if applicable.
       type: text
       options: []
       required: false
     - id: 23
       name: vehicle_returned_reason
-      label: vehicle_returned_reason
-      hint: null
+      label: Return Reason
+      hint: Enter the reason the vehicle was returned, if applicable.
       type: text
       options: []
       required: false
     - id: 24
       name: vehicle_status_date
-      label: vehicle_status_date
-      hint: null
+      label: Status Date
+      hint: Enter the date the current status took effect.
       type: date
       options: []
       required: false
     - id: 25
-      name: vehicle_status_note
-      label: vehicle_status_note
-      hint: null
+      name: vehicle_return_note
+      label: Return Note
+      hint: Add any follow-up notes about the return, such as condition on return or pending work.
       type: note
       options: []
       required: false

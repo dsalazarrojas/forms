@@ -6,60 +6,64 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on your identification.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter the email you want the network to use for newsletters, event invitations, and membership updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Enter a phone number if you are comfortable being reached by phone about network events.
       type: text
       options: []
       required: false
     - id: 5
+      name: school_name
+      label: School or Organization Name
+      hint: Enter the name of the school or organization where you teach or work, so we can group members by region.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: teaching_area
+      label: Primary Teaching Area
+      hint: Select the creative subject you primarily teach. Choose "Other" if your subject is not listed.
+      type: select_one
+      options:
+      - Visual Arts
+      - Music
+      - Drama and Theater
+      - Creative Writing
+      - Media and Design
+      - Other
+      required: true
+    - id: 7
       name: agree_to_terms
-      label: Agree to Terms and Conditions
-      hint: null
+      label: Agree to Membership Terms
+      hint: You must agree to the membership terms and conditions to join the network. If you do not agree, please do not submit this form.
       type: select_one
       options:
       - I have read and agree to the terms
       - I do not agree to the terms
-      required: false
-    - id: 6
-      name: agree_to_policy
-      label: Agree to Policy
-      hint: null
-      type: select_one
-      options:
-      - I have read and agree to the policy
-      - I do not agree to the policy
-      required: false
-    - id: 7
-      name: school_id
-      label: School ID
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Tell us anything else about your work or what you hope to get from the network.
+      type: note
       options: []
       required: false

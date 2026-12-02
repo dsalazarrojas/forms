@@ -1,117 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: drug_delivery_research_update_signup
+    title: Drug Delivery Research Updates Signup
     pages:
     - id: 1
-      name: user_input
-      label: User Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name so we can address our updates to you personally.
       type: text
       options: []
       required: false
     - id: 2
-      name: preferred_labs
-      label: preferred_labs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: email_address
+      label: Email Address
+      hint: The email address where you want to receive the research updates.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: preferred_research_teams
-      label: preferred_research_teams
-      hint: null
+      name: research_interests
+      label: Research Topics of Interest
+      hint: Select every area of drug delivery research you want updates about.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Nanoparticle drug delivery
+      - Oral and transdermal systems
+      - Targeted drug delivery
+      - Gene and cell-based delivery
+      - Inhalable and injectable systems
+      - Regulatory and clinical research
+      - Other
+      required: true
     - id: 4
-      name: preferred_organizations
-      label: preferred_organizations
-      hint: null
-      type: select_multiple
+      name: update_frequency
+      label: How Often Would You Like Updates?
+      hint: How frequently you want to hear from us.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Weekly
+      - Monthly
+      - Only when major developments occur
+      required: true
     - id: 5
-      name: update_preferences
-      label: update_preferences
-      hint: null
-      type: select_multiple
+      name: update_format
+      label: Preferred Format
+      hint: The format you prefer for receiving updates.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Email newsletter
+      - Plain-text email
+      - Link to a summary page
       required: false
     - id: 6
-      name: update_preferences_labs
-      label: update_preferences_labs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: affiliation
+      label: Organization or Affiliation
+      hint: Your university, laboratory, company, or similar, if you want to share it.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: update_preferences_teams
-      label: update_preferences_teams
-      hint: null
-      type: select_multiple
+      name: role
+      label: Role
+      hint: Your role in the field, to help us tailor the updates.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Student
+      - Researcher
+      - Clinician
+      - Industry professional
+      - Other
       required: false
     - id: 8
-      name: update_preferences_organizations
-      label: update_preferences_organizations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: timezone
+      label: Time Zone
+      hint: Your time zone, if you would like update emails scheduled for a convenient time for you.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: update_preferences_other
-      label: update_preferences_other
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else you would like us to know about your interests or preferences.
       type: text
       options: []
       required: false
     - id: 10
-      name: email
-      label: email
-      hint: Please enter your email address
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: time
-      label: time
-      hint: Please enter the time
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: contact_consent
+      label: Consent to Contact
+      hint: Confirm that we may email you about drug delivery research updates.
+      type: select_one
+      options:
+      - 'Yes, I give permission'
+      - 'No'
+      required: true

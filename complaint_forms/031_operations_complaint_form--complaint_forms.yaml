@@ -1,128 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: operations_complaint_form
+    title: Operations Complaint Form
     pages:
     - id: 1
-      name: user_name
-      label: User Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name, so the operations team can follow up personally.
       type: text
       options: []
       required: true
     - id: 2
-      name: user_email
-      label: User Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: We send case updates and the final outcome here.
       type: email
       options: []
       required: true
     - id: 3
-      name: complaint_date
-      label: Complaint Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 4
-      name: complaint_description
-      label: Complaint Description
-      hint: Please provide a detailed description of the issue.
+      name: phone_number
+      label: Phone Number
+      hint: Optional, if you prefer to discuss by phone.
       type: text
       options: []
-      required: true
-    - id: 5
-      name: assigned_operator
-      label: Assigned Operator
-      hint: null
+      required: false
+    - id: 4
+      name: complaint_category
+      label: What kind of operational issue are you reporting?
+      hint: Choose the closest match. Use Other if none fit.
       type: select_one
       options:
-      - John
-      - Jim
-      - Jane
+      - Service Delay or Missed Appointment
+      - Facility Cleanliness or Maintenance
+      - Equipment Failure
+      - Staff Conduct
+      - Billing or Invoice Error
+      - Safety Concern
+      - Other
+      required: true
+    - id: 5
+      name: incident_date
+      label: When did the issue happen?
+      hint: The date of the most recent occurrence.
+      type: date
+      options: []
       required: true
     - id: 6
-      name: operation_type
-      label: Operation Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      name: incident_time
+      label: Roughly what time?
+      hint: Your best estimate is fine.
+      type: time
+      options: []
+      required: false
     - id: 7
-      name: operation_date
-      label: Operation Date
-      hint: null
-      type: date
+      name: location_or_service
+      label: Which location, department, or service was involved?
+      hint: For example, Downtown Branch, Delivery Service, or Front Desk.
+      type: text
       options: []
       required: true
     - id: 8
-      name: operation_time
-      label: Operation Time
-      hint: null
-      type: time
+      name: complaint_description
+      label: Describe what went wrong
+      hint: Tell us what happened in order, who was involved, and what you expected instead.
+      type: text
       options: []
       required: true
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 10
-      name: submitted_via
-      label: Submitted Via
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 11
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - other
-      required: true
-    - id: 12
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - Category 1
-      - Category 2
-      - Category 3
-      required: false
-    - id: 13
-      name: tags
-      label: Tags
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: comments
-      label: Comments
-      hint: null
+      name: impact
+      label: How did this affect you?
+      hint: Lost time, extra cost, inconvenience, or anything else we should weigh.
       type: text
       options: []
       required: false
-    - id: 15
-      name: submitted_by
-      label: Submitted By
-      hint: null
+    - id: 10
+      name: desired_resolution
+      label: What outcome would you consider fair?
+      hint: Pick the closest match, or describe your own in the comments.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
+      - Apology and Explanation
+      - Refund or Account Credit
+      - Service Redone Correctly
+      - Process or Policy Review
+      - Other
+      required: false
+    - id: 11
+      name: prior_contact
+      label: Have you already reported this to anyone here?
+      hint: Who did you speak to, when, and what happened as a result?
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: supporting_details
+      label: Witnesses, receipts, photos, or reference numbers
+      hint: List anything that helps us verify what happened.
+      type: text
+      options: []
+      required: false

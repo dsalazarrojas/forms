@@ -1,90 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: tlu_petty_cash_request
+    title: TLU Petty Cash Request Form
     pages:
     - id: 1
-      name: user
-      label: User
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Person requesting the petty cash disbursement
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: department
+      label: Department or Unit
+      hint: Your department, program, or office
+      type: text
       options: []
       required: true
     - id: 3
-      name: amount
-      label: Amount
-      hint: null
-      type: number
+      name: request_date
+      label: Request Date
+      hint: Date you are submitting this request
+      type: date
       options: []
       required: true
     - id: 4
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: amount_requested
+      label: Amount Requested
+      hint: Enter amount in local currency, numbers only, e.g., 1500.00
+      type: number
       options: []
       required: true
+    - id: 5
+      name: currency
+      label: Currency
+      hint: Select the currency for this request
+      type: select_one
+      options:
+      - MXN
+      - USD
+      required: true
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: purpose
+      label: Purpose of Request
+      hint: Briefly describe what the funds will be used for
       type: text
       options: []
       required: true
     - id: 7
-      name: assigned_to
-      label: Assigned to
-      hint: null
+      name: expense_category
+      label: Expense Category
+      hint: Choose the category that best fits this expense
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Office Supplies
+      - Travel / Transportation
+      - Event / Meeting Costs
+      - Maintenance / Repairs
+      - Hospitality / Refreshments
+      - Other
       required: true
     - id: 8
-      name: status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
+      name: needed_by_date
+      label: Funds Needed By
+      hint: Date the cash is needed
+      type: date
+      options: []
       required: true
     - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
+      name: payment_method
+      label: Preferred Disbursement Method
+      hint: How you would like to receive the funds
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Cash Pickup
+      - Bank Transfer
+      - Reimbursement After Purchase
+      required: true
     - id: 10
-      name: comments
-      label: Comments
-      hint: null
+      name: receipts_plan
+      label: Receipt and Reconciliation Plan
+      hint: How receipts will be submitted and by when
+      type: select_one
+      options:
+      - Receipts will be submitted within 3 business days
+      - Receipts already attached to a separate system
+      - Advance with reconciliation within 5 business days
+      required: true
+    - id: 11
+      name: email
+      label: Contact Email Address
+      hint: For approval updates and finance follow-up
+      type: email
+      options: []
+      required: true
+    - id: 12
+      name: phone
+      label: Contact Phone Number
+      hint: Optional but helpful for urgent approvals
       type: text
       options: []
       required: false
-    - id: 11
-      name: submit
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 13
+      name: approver_name
+      label: Supervisor or Budget Approver Name
+      hint: Person authorized to approve this amount in your department
+      type: text
+      options: []
       required: true
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Any context finance should know, or write None
+      type: text
+      options: []
+      required: false

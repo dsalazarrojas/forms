@@ -1,104 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: process_improvement_certification_application
+    title: Process Improvement Certification Application
     pages:
     - id: 1
-      name: applicant_info
-      label: Applicant Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it should appear on the certificate
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: company_info
-      label: company_info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Work email where certification updates will be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: work_history
-      label: work_history
-      hint: null
-      type: note
+      name: phone
+      label: Phone Number
+      hint: Phone number for application follow-up
+      type: text
       options: []
       required: false
     - id: 4
-      name: education_history
-      label: education_history
-      hint: null
+      name: company_name
+      label: Company or Organization
+      hint: Your current employer or sponsoring organization
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: job_title
+      label: Current Job Title
+      hint: Enter your current role, e.g., Operations Analyst or Quality Manager
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: certification_level
+      label: Certification Level Sought
+      hint: Select the certification tier you are applying for
+      type: select_one
+      options:
+      - Lean Six Sigma Yellow Belt
+      - Lean Six Sigma Green Belt
+      - Lean Six Sigma Black Belt
+      - Kaizen Practitioner
+      - Other Continuous Improvement Credential
+      required: true
+    - id: 7
+      name: years_experience
+      label: Years of Relevant Experience
+      hint: Select your years of process improvement or operations experience
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1-2 years
+      - 3-5 years
+      - 6-10 years
+      - 10+ years
+      required: true
+    - id: 8
+      name: prior_certifications
+      label: Prior Certifications
+      hint: List any prior relevant certifications, or write None
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: work_history_summary
+      label: Work History Summary
+      hint: Briefly summarize roles and projects relevant to process improvement
+      type: note
+      options: []
+      required: true
+    - id: 10
+      name: education_summary
+      label: Education Summary
+      hint: Summarize degrees, training, or coursework relevant to process improvement
       type: note
       options: []
       required: false
-    - id: 5
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: work_experience
-      label: work_experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: job_title
-      label: job_title
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: certification
-      label: certification
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: work_history_2
-      label: work_history_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: education_history_2
-      label: education_history_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 11
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
+      name: motivation_statement
+      label: Why Are You Seeking This Certification
+      hint: In a few sentences, explain your goals for earning this certification
+      type: note
       options: []
-      required: false
+      required: true
     - id: 12
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: preferred_exam_date
+      label: Preferred Exam or Review Date
+      hint: Select your preferred date for the certification review, if applicable
+      type: date
       options: []
       required: false

@@ -1,50 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: ielts_prediction_test_form
+    title: IELTS Practice Test Score And Band Prediction Form
     pages:
     - id: 1
       name: student_name
-      label: student_name
-      hint: null
+      label: Student Full Name
+      hint: Enter the student's first and last name exactly as they appear on your class roster.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: student_id
-      label: student_id
-      hint: null
+      label: Student ID
+      hint: Enter the student's enrollment number if one has been assigned. Leave blank for walk-in students.
       type: number
       options: []
       required: false
     - id: 3
       name: test_date
-      label: test_date
-      hint: null
+      label: Practice Test Date
+      hint: Enter the date this practice test was taken.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: score
-      label: score
-      hint: null
+      label: Overall Band Score On This Practice Test
+      hint: Enter the overall band from 0 to 9, using half bands (for example 6.5) as scored on this attempt.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: ielts_test_section
+      label: Sections Completed In This Session
+      hint: Select every section the student completed during this practice session.
+      type: select_multiple
+      options:
+      - Listening
+      - Reading
+      - Writing
+      - Speaking
+      required: true
+    - id: 6
+      name: test_taker
+      label: Test Taker Background
+      hint: Note the student's current course level and any previous IELTS attempts, since this context helps calibrate the band prediction.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: listening_band_score
+      label: Listening Band Score
+      hint: Enter the band awarded for the Listening section, from 0 to 9 in half bands. Leave blank if this section was not taken.
       type: number
       options: []
       required: false
-    - id: 5
-      name: ielts_test_section
-      label: ielts_test_section
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+    - id: 8
+      name: reading_band_score
+      label: Reading Band Score
+      hint: Enter the band awarded for the Reading section, from 0 to 9 in half bands. Leave blank if this section was not taken.
+      type: number
+      options: []
       required: false
-    - id: 6
-      name: test_taker
-      label: test_taker
-      hint: null
+    - id: 9
+      name: writing_band_score
+      label: Writing Band Score
+      hint: Enter the band awarded for the Writing section, from 0 to 9 in half bands. Leave blank if this section was not taken.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: speaking_band_score
+      label: Speaking Band Score
+      hint: Enter the band awarded for the Speaking section, from 0 to 9 in half bands. Leave blank if this section was not taken.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: predicted_official_band
+      label: Predicted Band On The Official Exam
+      hint: Enter the overall band you expect this student to achieve on the real IELTS exam under normal conditions, from 0 to 9 in half bands.
+      type: number
+      options: []
+      required: false
+    - id: 12
+      name: examiner_notes
+      label: Teacher Notes And Recommendations
+      hint: Record strengths, weaknesses, and study priorities, such as timing issues in Reading or hesitation in Speaking.
       type: text
       options: []
       required: false

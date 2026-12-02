@@ -1,58 +1,109 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: vectors_knowledge_quiz
+    title: Vectors Knowledge Quiz
     pages:
     - id: 1
-      name: title
-      label: title
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: description
-      label: description
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Enter your email for quiz results
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: category
-      label: category
-      hint: null
+      name: course_or_group
+      label: Course or Group
+      hint: Enter your class, section, or cohort name
       type: text
       options: []
       required: false
     - id: 4
-      name: description_long
-      label: description_long
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q1_vector_definition
+      label: 'Question 1: What defines a vector quantity?'
+      hint: Select the best answer
+      type: select_one
+      options:
+      - A quantity with only magnitude
+      - A quantity with both magnitude and direction
+      - A quantity with only direction
+      - A scalar multiplied by time
+      required: true
     - id: 5
-      name: form_id
-      label: form_id
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q2_vector_addition
+      label: 'Question 2: Which rule is used to add two vectors geometrically?'
+      hint: Select the best answer
+      type: select_one
+      options:
+      - Pythagorean theorem only
+      - Head-to-tail (triangle) or parallelogram rule
+      - Scalar addition
+      - Cross product rule
+      required: true
     - id: 6
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
+      name: q3_magnitude
+      label: 'Question 3: What is the magnitude of vector <3, 4>?'
+      hint: Select the correct magnitude
+      type: select_one
+      options:
+      - '5 units'
+      - '7 units'
+      - '12 units'
+      - '25 units'
+      required: true
+    - id: 7
+      name: q4_dot_product
+      label: 'Question 4: What does a dot product of zero indicate about two non-zero vectors?'
+      hint: Select the best answer
+      type: select_one
+      options:
+      - They are parallel
+      - They are perpendicular (orthogonal)
+      - They are equal
+      - They are opposite in direction
+      required: true
+    - id: 8
+      name: q5_unit_vector
+      label: 'Question 5: What is a unit vector?'
+      hint: Select the best answer
+      type: select_one
+      options:
+      - A vector with magnitude 1 in a given direction
+      - A vector with magnitude 0
+      - Any vector with integer components
+      - The longest vector in a set
+      required: true
+    - id: 9
+      name: q6_scaling
+      label: 'Question 6: Multiplying a vector by 2 does what?'
+      hint: Select the best answer
+      type: select_one
+      options:
+      - Doubles its magnitude without changing direction (if positive)
+      - Rotates it 90 degrees
+      - Halves its magnitude
+      - Changes it to a scalar
+      required: true
+    - id: 10
+      name: confidence_level
+      label: How confident are you in your answers?
+      hint: Select your overall confidence level
+      type: select_one
+      options:
+      - Very Confident
+      - Somewhat Confident
+      - Not Confident
+      required: false
+    - id: 11
+      name: feedback
+      label: Questions or Feedback (optional)
+      hint: Add any questions about vectors you would like reviewed
       type: text
       options: []
       required: false

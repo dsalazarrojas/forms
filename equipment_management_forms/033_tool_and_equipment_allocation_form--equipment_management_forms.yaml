@@ -1,46 +1,77 @@
 inputSchema:
   type: object
   properties:
-    title: tool_and_equipment_allocation_form
+    title: Tool and Equipment Allocation Form
     pages:
     - id: 1
-      name: tool_and_equipment
-      label: Tool And Equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter the name of the person requesting the equipment.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: department
+      label: Department
+      hint: Enter the department or team this request is for.
+      type: text
+      options: []
+      required: true
     - id: 3
       name: project
       label: Project
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: Enter the project this equipment will be used for.
+      type: text
+      options: []
+      required: true
     - id: 4
+      name: tools_needed
+      label: Tools and Equipment Needed
+      hint: Select the categories of tools and equipment you need.
+      type: select_multiple
+      options:
+      - Hand Tools
+      - Power Tools
+      - Safety Equipment
+      - Diagnostic Equipment
+      - Cleaning Supplies
+      - Other
+      required: true
+    - id: 5
+      name: assigned_tool
+      label: Assigned Tool or Equipment
+      hint: Enter the specific item assigned to you, such as its name or serial number.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: quantity
+      label: Quantity
+      hint: Enter how many of the item you need.
+      type: number
+      options: []
+      required: false
+    - id: 7
       name: due_back
-      label: Due Back
-      hint: null
+      label: Due Back Date
+      hint: Enter the date the equipment must be returned.
       type: date
       options: []
       required: false
-    - id: 5
-      name: tool_and_equipment
-      label: Tool And Equipment
-      hint: null
-      type: select_multiple
+    - id: 8
+      name: return_condition
+      label: Expected Return Condition
+      hint: Select the expected condition of the equipment when it is returned.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Good
+      - Minor Wear
+      - Damaged
+      required: false
+    - id: 9
+      name: notes
+      label: Notes
+      hint: Add any notes about how the equipment will be used or handled.
+      type: text
+      options: []
       required: false

@@ -1,23 +1,32 @@
-# coronavirus_screening_form - Help Guide
+# Coronavirus Screening Form - Help Guide
+
 ## Purpose
-This form collects patient information and screening data for the coronavirus to ensure proper assessment and treatment.
+
+This form collects self-reported screening information related to coronavirus exposure and symptoms. It is used by visitors, patients, employees, or event attendees to report recent symptoms, travel, contact history, and test status before entry or care, and by staff to decide on next steps such as additional screening or rescheduling. The form captures only what the person chooses to report.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter patient information on the **Patient Information** page, which includes fields to provide details such as name, contact information, and any other relevant patient data.
-2. In the **Symptoms** page, describe the patient's symptoms related to the coronavirus, if any.
-3. On the **Health Status** page, select whether the patient is currently **Active** or **Inactive** in terms of their health status.
-4. In the **Travel History** page, provide details about any recent travel history that may be relevant to the patient's condition.
-5. In the **Contact History** page, provide details about any known contacts with potentially infected individuals.
-6. On the **Test Date** page, enter the date of the patient's test for the coronavirus.
-7. Finally, on the **Test Result** page, select whether the patient tested positive or negative for the coronavirus.
+1. Enter the name of the person being screened and a phone number and email for follow-up.
+2. Describe any current symptoms or write "No symptoms" if you have none.
+3. Provide recent travel history and indicate whether you have had close contact with a confirmed case, adding details if applicable.
+4. Enter your last test date and result if you have been tested, confirm the information is accurate, and submit.
 
 ## Field-by-Field Explanation
-* **Patient Information**: Enter the patient's name, contact information, and any other relevant details.
-* **Symptoms**: Describe any symptoms the patient is experiencing, such as fever, cough, or shortness of breath.
-* **Health Status**: Select whether the patient is currently **Active** or **Inactive** in terms of their health status. Active means the patient is experiencing symptoms or is suspected to be infected, while Inactive means the patient is not experiencing symptoms and is not suspected to be infected.
-* **Travel History**: Provide details about any recent travel history that may be relevant to the patient's condition.
-* **Contact History**: Provide details about any known contacts with potentially infected individuals.
-* **Test Date**: Enter the date of the patient's test for the coronavirus.
-* **Test Result**: Select whether the patient tested positive or negative for the coronavirus.
+
+* **Patient Name** (`patient_name`, text, required): Person being screened.
+* **Contact Phone** (`contact_phone`, text, required): Phone for follow-up about the screening.
+* **Contact Email** (`contact_email`, email, optional): Email for additional communication.
+* **Current Symptoms** (`symptoms`, text, required): Fever, cough, shortness of breath, or "No symptoms."
+* **Recent Travel History** (`recent_travel`, text, required): Travel in the past 14 days or "No recent travel."
+* **Contact with Confirmed Cases** (`contact_history`, select_one, required): Yes, No, or Unsure.
+* **Contact Details** (`contact_details`, text, optional): When and where the contact occurred.
+* **Last Test Date** (`test_date`, date, optional): Date of the most recent test, if any.
+* **Last Test Result** (`test_result`, select_one, optional): Positive, Negative, Pending, or Not Tested.
+* **Information Accuracy Confirmation** (`consent`, select_one, required): Confirms the information is accurate to your knowledge.
+
+## Before publishing
+
+* **This is a self-report screening, not a medical diagnosis.** Make clear that the form does not test, diagnose, or clear anyone — staff will determine next steps based on current public-health guidance, which changes over time.
+* **Align questions with current guidance.** Review symptom lists, exposure windows, and travel questions against your local health authority's latest recommendations before publishing, and plan to update them as guidance changes.
+* **Protect health data.** Screening responses are sensitive personal information — limit access to staff who need it, encrypt or restrict stored data, and define a retention and deletion period.
+* **Provide a next-step path.** Tell submitters what happens after they submit (who reviews, how quickly they will be contacted, and what to do if symptoms worsen or an urgent need arises).

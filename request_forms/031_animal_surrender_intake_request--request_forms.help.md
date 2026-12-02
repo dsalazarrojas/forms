@@ -1,6 +1,6 @@
 # Animal Surrender/Intake Request - Help Guide
 ## Purpose
-This form is used to collect information about an animal being surrendered or intaken by an animal shelter or rescue organization. It is essential to provide accurate information to ensure the best possible outcome for the animal.
+A shelter or rescue intake team uses this form when an owner wants to surrender an animal to their care. It collects the owner's contact details, the animal's identifying information (species, breed, age, weight, markings), and the owner's honest account of the animal's behavior, house training, vaccinations, and medical history. The answers let intake staff decide whether the shelter can take the animal, how to handle it safely, and what care it will need once in the shelter.
 
 ## How To Complete This Form
 Before filling out the form, please review the information below carefully. If you have any questions or need assistance, do not hesitate to contact the shelter staff.
@@ -69,3 +69,10 @@ Before filling out the form, please review the information below carefully. If y
 *   Provide as much detail as possible to ensure the shelter can provide the best care for the animal.
 *   If you are unsure about any of the questions, please do not hesitate to contact the shelter for assistance.
 *   Ensure that you provide the required information to avoid any delays in the surrender or intake process.
+
+## Before publishing
+- This form is an intake request, not a legal transfer of ownership. Use it together with a formal surrender agreement so ownership of the animal is actually transferred to the shelter or rescue before intake, and require the person surrendering to confirm they are the legal owner.
+- The medical and vaccination answers are self-reported by the owner. Do not treat them as a veterinary assessment — every animal should still receive a veterinary examination at intake, and vaccination status should be verified from records or updated at the shelter.
+- Behavioral and known-issue disclosures help staff handle the animal safely and place it appropriately. Review these answers for aggression or bite-history red flags before an animal is handled by staff or volunteers, and note that a "good with children" answer is the owner's report, not a guarantee.
+- Owner contact details are collected for the surrender process. Keep them under your confidentiality policy and only use them for intake follow-up, not marketing.
+- If your shelter has breed, species, or capacity limits, state your intake criteria in your surrender policy so owners understand the form is a request, not a guaranteed acceptance.

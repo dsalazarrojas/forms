@@ -1,190 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: The Social Space Pop Up Vendor Contract
+    title: Pop Up Vendor Contract for The Social Space
     pages:
     - id: 1
-      name: popup_vendor_contract
-      label: Vendor Contact
-      hint: null
+      name: vendor_name
+      label: Vendor Business Name
+      hint: Legal name of the vendor or brand as it should appear on the contract.
       type: text
       options: []
       required: true
     - id: 2
-      name: social_space_name
-      label: Social Space Name
-      hint: null
+      name: vendor_contact_person
+      label: Vendor Contact Person
+      hint: Primary contact's full name for day-of coordination.
       type: text
       options: []
       required: true
     - id: 3
-      name: popup_vendor_email
-      label: Email
-      hint: null
+      name: vendor_email
+      label: Vendor Email
+      hint: Email where contract and event logistics will be sent.
       type: email
       options: []
       required: true
     - id: 4
-      name: popup_vendor_phone
-      label: Phone
-      hint: null
+      name: vendor_phone
+      label: Vendor Phone
+      hint: Mobile number for urgent coordination during the event.
       type: text
       options: []
       required: true
     - id: 5
-      name: popup_vendor_notes
-      label: Notes
-      hint: null
-      type: note
+      name: social_space_name
+      label: Social Space Location
+      hint: Which The Social Space venue or booth area is being booked.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: popup_vendor_date
-      label: Date
-      hint: null
+      name: contract_start
+      label: Contract Start Date
+      hint: First day the vendor is authorized to set up and trade.
       type: date
       options: []
       required: true
     - id: 7
-      name: popup_vendor_time
-      label: Time
-      hint: null
-      type: time
+      name: contract_end
+      label: Contract End Date
+      hint: Last day of the pop-up, inclusive of teardown.
+      type: date
       options: []
       required: true
     - id: 8
-      name: popup_vendor_contract_terms
-      label: Contract Terms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: booth_fee
+      label: Booth Fee (USD)
+      hint: Total fee due for the contracted period, before any deposit.
+      type: number
+      options: []
       required: true
     - id: 9
-      name: popup_vendor_contract_notes
-      label: Contract Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: contract_type
+      label: Contract Type
+      hint: Which kind of agreement this is.
+      type: select_one
+      options:
+      - Standard Pop-Up (Goods)
+      - Food and Beverage Pop-Up
+      - Service or Workshop Pop-Up
+      required: true
     - id: 10
-      name: popup_vendor_contract_expires
-      label: Contract Expires
-      hint: null
-      type: date
-      options: []
+      name: contract_status
+      label: Contract Status
+      hint: Current state of the agreement as managed by The Social Space team.
+      type: select_one
+      options:
+      - Draft
+      - Pending Signature
+      - Active
+      - Expired
+      - Cancelled
       required: true
     - id: 11
-      name: popup_vendor_contract_start
-      label: Contract Start
-      hint: null
-      type: date
-      options: []
+      name: terms_accepted
+      label: Vendor Accepts Terms and Conditions
+      hint: Vendor must confirm they have read and accept the pop-up terms.
+      type: select_one
+      options:
+      - 'Yes, I Accept'
+      - 'No, I Need More Information'
       required: true
     - id: 12
-      name: popup_vendor_contract_end
-      label: Contract End
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: popup_vendor_status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 14
-      name: popup_vendor_contract_terms_accepted
-      label: Terms Accepted
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: popup_vendor_contract_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: popup_vendor_contract_signed_by
-      label: Signed By
-      hint: null
+      name: vendor_notes
+      label: Vendor Notes and Requirements
+      hint: Power needs, setup requirements, or products being sold.
       type: text
       options: []
-      required: true
-    - id: 17
-      name: popup_vendor_contract_signed_date
+      required: false
+    - id: 13
+      name: signed_by
+      label: Signed By
+      hint: Full name of the person signing on behalf of the vendor.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: signed_date
       label: Signed Date
-      hint: null
+      hint: Date the contract was signed.
       type: date
-      options: []
-      required: true
-    - id: 18
-      name: popup_vendor_contract_signed_time
-      label: Signed Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 19
-      name: popup_vendor_contract_signed_at
-      label: Signed At
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: popup_vendor_contract_contract_type
-      label: Contract Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 21
-      name: popup_vendor_contract_status
-      label: Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 22
-      name: popup_vendor_contract_expires_at
-      label: Expires At
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 23
-      name: popup_vendor_contract_start_at
-      label: Start At
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 24
-      name: popup_vendor_contract_end_at
-      label: End At
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 25
-      name: popup_vendor_contract_notes
-      label: Notes
-      hint: null
-      type: note
       options: []
       required: false

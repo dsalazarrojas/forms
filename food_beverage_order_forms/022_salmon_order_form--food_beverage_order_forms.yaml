@@ -1,174 +1,174 @@
 inputSchema:
   type: object
   properties:
-    title: salmon_order_form
+    title: Salmon Order Form
     pages:
     - id: 1
-      name: salmon_order_form
-      label: Salmon Order Form
-      hint: null
+      name: order_reference
+      label: Order Reference
+      hint: Enter a reference code or name for this order, if you have one.
       type: text
       options: []
       required: false
     - id: 2
-      name: order_details
-      label: Order Details
-      hint: Please provide order details.
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: order_date
       label: Order Date
-      hint: Select a date for the order.
+      hint: Select the date the order was placed.
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: order_time
       label: Order Time
-      hint: Select a time for the order.
+      hint: Select the time the order was placed.
       type: time
       options: []
       required: false
+    - id: 4
+      name: product_type
+      label: Salmon Product Type
+      hint: Select the type of salmon product being ordered.
+      type: select_one
+      options:
+      - Fresh whole
+      - Fillet
+      - Smoked
+      - Frozen
+      - Other
+      required: true
     - id: 5
-      name: supplier_name
-      label: Supplier Name
-      hint: Please enter supplier name.
-      type: text
+      name: quantity_kg
+      label: Quantity (kg)
+      hint: Enter the total quantity being ordered in kilograms.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 6
-      name: supplier_email
-      label: Supplier Email
-      hint: null
-      type: email
-      options: []
+      name: packaging
+      label: Packaging
+      hint: Select the packaging required for this order.
+      type: select_one
+      options:
+      - Standard
+      - Ice pack
+      - Vacuum sealed
+      - Custom
       required: false
     - id: 7
-      name: supplier_phone
-      label: Supplier Phone
-      hint: null
-      type: text
+      name: delivery_date
+      label: Delivery Date
+      hint: Select the requested delivery date.
+      type: date
       options: []
       required: false
     - id: 8
-      name: order_notes
-      label: Order Notes
-      hint: Please enter order notes.
-      type: note
+      name: delivery_time
+      label: Delivery Time
+      hint: Select the requested delivery time.
+      type: time
       options: []
       required: false
     - id: 9
       name: delivery_address
       label: Delivery Address
-      hint: Please enter delivery address.
+      hint: Enter the full delivery address, including any loading or gate instructions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: order_total
-      label: Order Total
-      hint: Please enter order total.
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: order_status
-      label: Order Status
-      hint: Please select order status.
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 12
-      name: supplier_status
-      label: Supplier Status
-      hint: Please select supplier status.
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 13
-      name: delivery_date
-      label: Delivery Date
-      hint: Select a delivery date.
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: delivery_time
-      label: Delivery Time
-      hint: Select a delivery time.
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: payment_method
-      label: Payment Method
-      hint: Please select payment method.
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: payment_terms
-      label: Payment Terms
-      hint: Please select payment terms.
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
       name: customer_name
       label: Customer Name
-      hint: Please enter customer name.
+      hint: Enter the full name of the customer placing the order.
       type: text
       options: []
-      required: false
-    - id: 18
+      required: true
+    - id: 11
       name: customer_phone
       label: Customer Phone
-      hint: Please enter customer phone.
+      hint: Enter a phone number where the customer can be reached.
       type: text
       options: []
       required: false
-    - id: 19
+    - id: 12
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: Enter the customer's email address for order confirmation.
       type: email
       options: []
       required: false
+    - id: 13
+      name: supplier_name
+      label: Supplier Name
+      hint: Enter the name of the salmon supplier fulfilling this order.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: supplier_phone
+      label: Supplier Phone
+      hint: Enter a phone number for the supplier.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: supplier_email
+      label: Supplier Email
+      hint: Enter the supplier's email address for order communication.
+      type: email
+      options: []
+      required: false
+    - id: 16
+      name: order_total
+      label: Order Total
+      hint: Enter the total value of the order in your local currency.
+      type: number
+      options: []
+      required: false
+    - id: 17
+      name: payment_method
+      label: Payment Method
+      hint: Select how this order will be paid.
+      type: select_one
+      options:
+      - Invoice
+      - Credit card
+      - Bank transfer
+      - Cash
+      required: false
+    - id: 18
+      name: payment_terms
+      label: Payment Terms
+      hint: Select the payment terms agreed for this order.
+      type: select_one
+      options:
+      - Due on receipt
+      - Net 7
+      - Net 15
+      - Net 30
+      required: false
+    - id: 19
+      name: order_status
+      label: Order Status
+      hint: Select the current status of this order.
+      type: select_one
+      options:
+      - Pending
+      - Confirmed
+      - Shipped
+      - Delivered
+      - Cancelled
+      required: true
     - id: 20
-      name: customer_address
-      label: Customer Address
-      hint: Please enter customer address.
+      name: order_notes
+      label: Order Notes
+      hint: Add any notes about the order, such as special cuts or customer instructions.
       type: text
       options: []
       required: false
     - id: 21
-      name: order_date
-      label: Order Date
-      hint: Select a date for the order.
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: order_note
-      label: Order Note
-      hint: Please enter order note.
-      type: note
-      options: []
-      required: false
-    - id: 23
       name: customer_note
       label: Customer Note
-      hint: null
-      type: note
+      hint: Add any additional note provided by the customer.
+      type: text
       options: []
       required: false

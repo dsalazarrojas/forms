@@ -1,36 +1,29 @@
-# water_recycling_system_quotation_form - Help Guide
+# Water Recycling System Quotation Request - Help Guide
+
 ## Purpose
-The water recycling system quotation form is used to request a quotation for a water recycling system installation project. This form helps us understand your requirements and provides us with the necessary information to create an accurate quotation for your project.
+This form lets businesses and property owners request a tailored quotation for a water recycling system. The sales and engineering team use the details — system type, daily volume, location, and intended use — to assess feasibility, recommend a system, and prepare a priced proposal.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your quotation request, providing a brief description of your requirements.
-2. Provide your customer information, including your name and contact details.
-3. Enter the contact person's name and phone number for further communication.
-4. Enter your email address for us to contact you.
-5. Select the type of system you are interested in (System A, B, or C).
-6. Specify the system capacity.
-7. Enter the location where the system will be installed.
-8. Choose a quotation deadline.
-9. Enter the expected quotation price.
-10. Select the current quotation status (Pending, Approved, or Rejected).
-11. Add any additional comments you may have.
+1. Enter your name, company, email, and phone so the team can send the quotation and arrange a site check if needed.
+2. Select the system type, enter the estimated daily water volume, installation location, and intended use of the recycled water.
+3. Add a desired delivery date, budget range, and any site details, then submit — the team will respond with next steps and any additional information needed.
 
 ## Field-by-Field Explanation
-* **Quotation request** (`quotation_request`, **note**, optional): A brief description of your project requirements.
-* **Customer information** (`customer_info`, **text**, optional): Enter your name, company name, and any other relevant customer information.
-* **Contact person** (`contact_person`, **text**, optional): Enter the name and phone number of the person we should contact for further communication.
-* **Phone number** (`phone_number`, **text**, optional): Enter the phone number of the contact person.
-* **Email address** (`email_address`, **text**, optional): Enter the email address of the contact person.
-* **System type** (`system_type`, **select_one**, optional): Select the type of system you are interested in (System A, B, or C).
-* **System capacity** (`system_capacity`, **number**, optional): Enter the capacity of the system you need.
-* **System location** (`system_location`, **text**, optional): Enter the location where the system will be installed.
-* **Quotation deadline** (`quotation_deadline`, **date**, optional): Choose a deadline for the quotation.
-* **Quotation price** (`quotation_price`, **number**, optional): Enter the expected quotation price.
-* **Quotation status** (`quotation_status`, **select_one**, optional): Select the current status of the quotation (Pending, Approved, or Rejected).
-* **Additional comments** (`additional_comments`, **text**, optional): Add any additional comments or information about your project.
+- **Your Full Name** (`requester_name`, text, required): Person requesting the quotation.
+- **Company or Organization Name** (`company_name`, text, required): Business or property needing the system.
+- **Email Address** (`email_address`, email, required): Email where the quotation will be delivered.
+- **Phone Number** (`phone_number`, text, required): Phone for technical follow-up.
+- **System Type Needed** (`system_type`, select_one, required): Greywater Recycling, Rainwater Harvesting and Recycling, Industrial Process Water Recycling, Combined Greywater and Rainwater, or Not Sure - Need Recommendation.
+- **Estimated Daily Water Volume** (`daily_capacity`, number, required): Approximate litres per day to be treated and reused.
+- **Installation Location** (`installation_location`, text, required): City, address, or facility name.
+- **Intended Use of Recycled Water** (`intended_use`, select_multiple, required): Irrigation, Toilet Flushing, Industrial Process, Cooling, Cleaning and Washdown, or Other.
+- **Desired Installation or Delivery Date** (`desired_delivery_date`, date, optional): Target date for delivery or commissioning.
+- **Budget Range** (`budget_range`, select_one, optional): Under $10,000; $10,000 - $25,000; $25,000 - $75,000; $75,000 - $150,000; Over $150,000; or Not sure yet.
+- **Additional Details** (`additional_details`, text, optional): Site constraints, existing plumbing, water quality notes, or other context.
 
 ## Tips
-* Please fill in all required fields to ensure we have enough information to create an accurate quotation.
-* If you have any doubts or questions, please don't hesitate to contact us.
+- Give the best volume estimate you can — even a rough litres-per-day figure lets the engineers size the system correctly.
+- If you are not sure which system type fits, select "Not Sure" and describe the water source and intended use in Additional Details.
+
+## Before Publishing
+A quotation request is not a confirmed order, price guarantee, or promise that a system is suitable for the site — final pricing and feasibility depend on a site assessment and must be confirmed in writing. Ensure the System Type and Intended Use options match systems you actually supply and the water-quality standards that apply in the customer's location, and clarify who conducts the site survey and what it costs. Publish a privacy notice for business contact data, avoid collecting payment information on this form, and advise customers to check local water-reuse regulations before committing.

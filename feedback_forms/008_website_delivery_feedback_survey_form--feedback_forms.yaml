@@ -1,66 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: website_delivery_feedback_survey_form
+    title: Website Order Delivery Experience Survey
     pages:
     - id: 1
+      name: order_number
+      label: What is your order number?
+      hint: From your confirmation email or the Orders page of your account.
+      type: text
+      options: []
+      required: true
+    - id: 2
       name: customer_name
-      label: Customer Name
-      hint: null
+      label: What is your name?
+      hint: Optional — helps us match feedback to your account.
       type: text
       options: []
       required: false
-    - id: 2
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
     - id: 3
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
+      name: email
+      label: What is your email address?
+      hint: Only if you would like a reply to your feedback.
+      type: email
       options: []
       required: false
     - id: 4
-      name: delivery_time
-      label: Delivery Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: rating
-      label: Rating
-      hint: null
+      name: ordering_ease
+      label: How easy was it to place your order on the website?
+      hint: Think about finding products, the cart, and checkout.
       type: select_one
       options:
-      - Good
-      - Fair
-      required: true
-    - id: 7
-      name: rating_options
-      label: How did we do?
-      hint: null
-      type: select_multiple
+      - Very easy
+      - Easy
+      - Neither easy nor difficult
+      - Difficult
+      - Very difficult
+      required: false
+    - id: 5
+      name: tracking_usefulness
+      label: How useful was the order-tracking page?
+      hint: Accuracy of status updates between checkout and arrival.
+      type: select_one
       options:
-      - Very Good
-      - Good
-      - Poor
+      - Very useful
+      - Somewhat useful
+      - Not useful
+      - Did not use it
+      required: false
+    - id: 6
+      name: delivery_date
+      label: On what date did your order arrive?
+      hint: Leave blank if it has not arrived yet.
+      type: date
+      options: []
+      required: false
+    - id: 7
+      name: punctuality
+      label: Did the order arrive within the estimated delivery window?
+      hint: The window shown at checkout.
+      type: select_one
+      options:
+      - Yes, within or before the window
+      - No, slightly late
+      - No, much later than promised
+      - Still waiting
       required: false
     - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: package_condition
+      label: What condition did the order arrive in?
+      hint: Packaging and contents together.
+      type: select_one
+      options:
+      - Everything intact
+      - Outer packaging damaged, contents fine
+      - Contents damaged
+      - Items missing
+      required: false
+    - id: 9
+      name: overall_satisfaction
+      label: Overall, how satisfied are you with your ordering and delivery experience?
+      hint: Enter a number from 1 (very dissatisfied) to 5 (very satisfied).
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: comments
+      label: Anything else you would like us to know?
+      hint: Details about the website, checkout, or delivery all help.
       type: text
       options: []
       required: false

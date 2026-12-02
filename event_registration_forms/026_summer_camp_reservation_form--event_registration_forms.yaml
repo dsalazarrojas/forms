@@ -4,95 +4,89 @@ inputSchema:
     title: Summer Camp Reservation Form
     pages:
     - id: 1
-      name: summer_camp_reservation_form
-      label: Summer Camp Reservation
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the full name of the parent or guardian making the reservation.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: name_of_child
-      label: Name of Child
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: age_of_child
-      label: Age of Child
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: parent_email
-      label: Parent Email
-      hint: null
+      label: Parent or Guardian Email
+      hint: Enter an email address for reservation confirmations and camp updates.
       type: email
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 3
       name: parent_phone
-      label: Parent Phone
-      hint: null
+      label: Parent or Guardian Phone
+      hint: Enter a phone number in case the camp needs to reach you.
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 4
+      name: child_name
+      label: Child's Full Name
+      hint: Enter the full name of the child attending camp.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: child_age
+      label: Child's Age
+      hint: Enter the child's age as of the first day of camp.
+      type: number
+      options: []
+      required: true
+    - id: 6
       name: preferred_diet
-      label: Preferred Diet
-      hint: Please select one of the following
+      label: Dietary Preference
+      hint: Choose the meal option that fits the child's needs.
       type: select_one
       options:
       - Standard
       - Gluten Free
       - Vegetarian
-      required: false
+      - Other
+      required: true
+    - id: 7
+      name: preferred_weeks
+      label: Preferred Camp Weeks
+      hint: Select which weeks your child is available to attend.
+      type: select_multiple
+      options:
+      - Week 1
+      - Week 2
+      - Week 3
+      - Week 4
+      required: true
     - id: 8
-      name: preferred_schedule
-      label: Preferred Schedule
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: preferred_schedule_option
-      label: None
-      hint: Select one of the following options
-      type: select_multiple
-      options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      required: false
-    - id: 10
-      name: preferred_schedule_option
-      label: Select one of the following options
-      hint: null
-      type: select_multiple
-      options:
-      - AM
-      - PM
-      required: false
-    - id: 11
-      name: submit
-      label: Submit
-      hint: null
+      name: preferred_session
+      label: Preferred Session
+      hint: Choose whether your child prefers a morning or afternoon session.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Morning (AM)
+      - Afternoon (PM)
+      required: true
+    - id: 9
+      name: medical_conditions
+      label: Medical Conditions or Allergies
+      hint: List any allergies, medications, or medical conditions camp staff should know about.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: special_requirements
+      label: Special Requirements
+      hint: Describe any accommodations or special assistance the child may need.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else the camp coordinators should know about this reservation.
+      type: text
+      options: []
       required: false

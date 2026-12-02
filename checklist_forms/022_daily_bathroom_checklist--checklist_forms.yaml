@@ -16,109 +16,123 @@ inputSchema:
     pages:
     - id: 1
       name: check_towels
-      label: Is Towels
-      hint: null
-      type: select_multiple
+      label: Towels Available
+      hint: Are clean towels available in the bathroom?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
     - id: 2
       name: toilet_paper
-      label: Is Toilet Paper
-      hint: null
-      type: select_multiple
+      label: Toilet Paper Available
+      hint: Is there enough toilet paper on the roll and a spare on hand?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
     - id: 3
       name: toilet_seat
-      label: Is Toilet Seat
-      hint: null
-      type: select_multiple
+      label: Toilet Seat Clean and In Place
+      hint: Is the toilet seat clean, undamaged, and properly in place?
+      type: select_one
       options:
-      - Down
-      - Up
-      required: false
+      - 'No'
+      - 'Yes'
+      required: true
     - id: 4
       name: soap
-      label: Is Soap
-      hint: null
-      type: select_multiple
+      label: Soap Available
+      hint: Is hand soap available at the sink?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
     - id: 5
       name: toothpaste
-      label: Is Toothpaste
-      hint: null
-      type: select_multiple
+      label: Toothpaste Available
+      hint: Is toothpaste available where toiletries are stocked?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
     - id: 6
       name: toothbrush
-      label: Is Toothbrush
-      hint: null
-      type: select_multiple
+      label: Toothbrushes Available
+      hint: Are clean toothbrushes available where toiletries are stocked?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
     - id: 7
       name: toilet_seat_cover
-      label: Is Toilet Seat Cover
-      hint: null
-      type: select_multiple
+      label: Toilet Seat Cover Present
+      hint: Is a toilet seat cover present and stocked?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
     - id: 8
       name: bathroom_mirror
-      label: Is Bathroom Mirror
-      hint: null
-      type: select_multiple
+      label: Bathroom Mirror Clean
+      hint: Is the mirror clean and free of damage?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
     - id: 9
       name: bathroom_shower
-      label: Is Bathroom Shower
-      hint: null
-      type: select_multiple
+      label: Shower Clean and Working
+      hint: Is the shower clean and working properly?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
     - id: 10
       name: bathroom_counter
       label: Bathroom Counter
-      hint: null
+      hint: Is the counter clean and free of clutter?
       type: select_one
       options:
       - Clean
       - Dirty
-      required: false
+      required: true
     - id: 11
       name: toilet_fan
-      label: Is Toilet Fan
-      hint: null
-      type: select_multiple
+      label: Exhaust Fan Working
+      hint: Is the exhaust fan running and quiet?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
     - id: 12
       name: bathroom_window
-      label: Is Bathroom Window
-      hint: null
-      type: select_multiple
+      label: Window Closed and Secure
+      hint: Is the window closed and secure?
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      required: false
+      required: true
+    - id: 13
+      name: check_date
+      label: Check Date
+      hint: Enter the date this checklist was completed.
+      type: date
+      options: []
+      required: true
+    - id: 14
+      name: checked_by
+      label: Checked By
+      hint: Enter the name of the person who completed the checklist.
+      type: text
+      options: []
+      required: true

@@ -1,46 +1,37 @@
-# scholarship_announcement_communication_form - Help Guide
+# Scholarship Announcement Request Form - Help Guide
+
 ## Purpose
-The scholarship announcement communication form is used to share information about an upcoming scholarship opportunity with the university community.
+
+This internal form is how university scholarship office staff hand an award announcement to the communications team for publication on the website and in the student newsletter. The submitter records the scholarship's official name, what it covers, its value, eligibility rules, application dates, and the contact person students can question. The communications team uses those details to draft and schedule the public announcement, so accuracy here is what prevents wrong deadlines or award amounts from being published.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the title of the scholarship in the `scholarship_name` field.
-2. Select the type of scholarship (yes or no) in the `scholarship_type` field.
-3. Enter the eligibility criteria for the scholarship in the `scholarship_eligibility_criteria` field.
-4. Enter the description of the scholarship in the `scholarship_description` field.
-5. Enter the contact person's name in the `contact_person` field.
-6. Enter the contact person's email address in the `contact_email` field.
-7. Enter the contact person's phone number in the `contact_phone` field.
-8. Enter the announcement link for the scholarship in the `announcement_link` field.
-9. Upload any relevant files for the scholarship in the `upload_files` field (optional).
-10. Enter the start date of the scholarship in the `scholarship_start_date` field.
-11. Enter the end date of the scholarship in the `scholarship_end_date` field.
-12. Select the status of the scholarship (active or inactive) in the `scholarship_status` field.
-13. Enter the submitted date and time of the scholarship in the `submitted_date` and `submitted_time` fields, respectively.
-14. Enter the submitter's email address in the `submitter` field (optional).
+
+1. Fill in the official scholarship name, funding department, and type before anything else.
+2. Describe exactly what the award covers and state the amount per recipient.
+3. List every eligibility requirement — anything you leave out will not appear in the published announcement.
+4. Enter the opening date, deadline, and application steps, then add the contact person students should email.
+5. Add notes for the communications team (embargoes, donor wording rules), sign off with your own name and email, and submit for review.
 
 ## Field-by-Field Explanation
-* **Scholarship Name** (`scholarship_name`, text, required): Enter the name of the scholarship being announced.
-* **Scholarship Type** (`scholarship_type`, select_one, required): Select 'yes' or 'no' to indicate the type of scholarship.
-* **Scholarship Description** (`scholarship_description`, text, required): Enter a brief description of the scholarship.
-* **Applicant Information** (`applicant_information`, note, optional): Enter any relevant information about the applicant(s) for the scholarship.
-* **Scholarship Eligibility Criteria** (`scholarship_eligibility_criteria`, text, required): Enter the eligibility criteria for the scholarship.
-* **How to Apply** (`how_to_apply`, text, optional): Enter any instructions on how to apply for the scholarship.
-* **Contact Person** (`contact_person`, text, required): Enter the name of the contact person for the scholarship.
-* **Contact Email** (`contact_email`, email, required): Enter the contact person's email address.
-* **Contact Phone** (`contact_phone`, text, required): Enter the contact person's phone number.
-* **Contact Email Alternate** (`contact_email_alternate`, email, optional): Enter an alternate email address for the contact person (optional).
-* **Contact Phone Alternate** (`contact_phone_alternate`, text, optional): Enter an alternate phone number for the contact person (optional).
-* **Additional Comments** (`additional_comments`, text, optional): Enter any additional comments about the scholarship.
-* **Scholarship Announcement** (`scholarship_announcement`, text, required): Enter the announcement text for the scholarship.
-* **Scholarship Start Date** (`scholarship_start_date`, date, required): Enter the start date of the scholarship.
-* **Scholarship End Date** (`scholarship_end_date`, date, required): Enter the end date of the scholarship.
-* **Scholarship Status** (`scholarship_status`, select_one, required): Select 'active' or 'inactive' to indicate the status of the scholarship.
-* **Announcement Link** (`announcement_link`, text, required): Enter the link to the scholarship announcement.
-* **Upload Files** (`upload_files`, note, optional): Upload any relevant files for the scholarship (optional).
-* **Submitter** (`submitter`, text, optional): Enter the name of the person submitting the scholarship (optional).
-* **Submitted By** (`submitted_by`, text, optional): Enter the name of the person who submitted the scholarship (optional).
-* **Submitted Date** (`submitted_date`, date, required): Enter the date the scholarship was submitted.
-* **Submitted Time** (`submitted_time`, time, required): Enter the time the scholarship was submitted.
-* **Submitted IP** (`submitted_ip`, text, optional): Enter the IP address of the person who submitted the scholarship (optional).
-* **Submitted User** (`submitted_user`, text, optional): Enter the username of the person who submitted the scholarship (optional).
+
+* **Working Headline**: A suggested headline; editors may reword it to house style.
+* **Official Scholarship Name**: Required. Must match the name used in award paperwork.
+* **Awarding Department or Donor**: Required. Tells readers who funds the award.
+* **Scholarship Type**: Required. One of merit-based, need-based, athletic or talent, field-of-study specific, or international student.
+* **What the Award Covers**: Required. Tuition, stipend, books — say precisely what money pays for.
+* **Award Amount** and **Number of Awards Available**: Required figures that appear verbatim in the announcement.
+* **Eligibility Criteria**: Required. Every condition a student must meet.
+* **How to Apply**: Required. Steps, documents, and where the application form lives.
+* **Applications Open On** / **Application Deadline**: Required dates shown publicly; deadlines are published with the online system's time zone.
+* **Link to Full Details Page**: Optional until the page exists.
+* **Contact Person**, **Contact Email**, **Contact Phone**: Who students ask questions. Email is required; phone only if calls are taken.
+* **Notes for the Communications Team**: Optional reviewer instructions such as embargo dates or required wording.
+* **Requested Publication Date**: Optional target date; blank means next available slot.
+* **Submitted By** / **Submitter's Email**: Required so reviewers know who approved these details.
+
+## Before publishing
+
+* Confirm the award amount, number of awards, and deadline with the donor or finance office before release — these are the fields most often corrected after publication.
+* If funding is still awaiting final donor confirmation, say so explicitly in the description rather than publishing the amount as guaranteed.
+* Check the eligibility wording against your institution's equal-opportunity policy; criteria may not restrict applicants by protected characteristics.
+* Do not publish while the "Link to Full Details Page" still reads "not yet published", or students will land on a dead reference.

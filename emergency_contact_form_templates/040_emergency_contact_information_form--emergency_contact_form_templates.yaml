@@ -6,148 +6,150 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the first name of the person this form belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the last name of the person this form belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: Enter a phone number where the person can be reached directly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
       label: Email
-      hint: null
+      hint: Optional. Enter an email address where the person can be reached.
       type: email
       options: []
       required: false
     - id: 5
-      name: emergency_contact_relationship
-      label: Relationship
-      hint: null
-      type: select_multiple
-      options:
-      - Emergency Contact
-      - Family Member
-      - Spouse
-      - Other
-      required: false
-    - id: 6
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: phone_number_2
-      label: Alternate Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Optional. Enter the person's date of birth to help confirm their identity.
       type: date
       options: []
       required: false
-    - id: 9
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
+    - id: 6
+      name: primary_contact_name
+      label: Primary Emergency Contact Name
+      hint: Enter the full name of the person to contact first in an emergency.
       type: text
+      options: []
+      required: true
+    - id: 7
+      name: primary_contact_relationship
+      label: Primary Contact Relationship
+      hint: Select the relationship between the person and the primary contact.
+      type: select_one
+      options:
+      - Spouse
+      - Parent
+      - Family Member
+      - Friend
+      - Other
+      required: true
+    - id: 8
+      name: primary_contact_phone
+      label: Primary Contact Phone Number
+      hint: Enter the best phone number to reach the primary contact.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: primary_contact_email
+      label: Primary Contact Email
+      hint: Optional. Enter an email address for the primary contact.
+      type: email
       options: []
       required: false
     - id: 10
-      name: emergency_contact_city
-      label: Emergency Contact City
-      hint: null
+      name: primary_contact_address
+      label: Primary Contact Address
+      hint: Optional. Enter the street address of the primary contact.
       type: text
       options: []
       required: false
     - id: 11
-      name: emergency_contact_province
-      label: Emergency Contact Province
-      hint: null
+      name: primary_contact_city
+      label: Primary Contact City
+      hint: Optional. Enter the city where the primary contact lives.
       type: text
       options: []
       required: false
     - id: 12
-      name: emergency_contact_country
-      label: Emergency Contact Country
-      hint: null
+      name: primary_contact_province
+      label: Primary Contact Province or State
+      hint: Optional. Enter the province, state, or region where the primary contact lives.
       type: text
       options: []
       required: false
     - id: 13
-      name: emergency_contact_relationship
-      label: Relationship
-      hint: null
-      type: select_one
-      options:
-      - Emergency Contact
-      - Family Member
-      - Spouse
-      - Other
+      name: primary_contact_country
+      label: Primary Contact Country
+      hint: Optional. Enter the country where the primary contact lives.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: emergency_contact_phone_number
-      label: Contact Phone Number
-      hint: null
+      name: alternate_contact_name
+      label: Alternate Emergency Contact Name
+      hint: Optional. Enter the name of a second person to contact if the primary contact is unavailable.
       type: text
       options: []
       required: false
     - id: 15
-      name: emergency_contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
+      name: alternate_contact_relationship
+      label: Alternate Contact Relationship
+      hint: Optional. Select the relationship between the person and the alternate contact.
+      type: select_one
+      options:
+      - Spouse
+      - Parent
+      - Family Member
+      - Friend
+      - Other
       required: false
     - id: 16
-      name: emergency_contact_phone_number_2
+      name: alternate_contact_phone
       label: Alternate Contact Phone Number
-      hint: null
+      hint: Optional. Enter the best phone number to reach the alternate contact.
       type: text
       options: []
       required: false
     - id: 17
-      name: emergency_contact_address
-      label: Contact Address
-      hint: null
-      type: text
+      name: alternate_contact_email
+      label: Alternate Contact Email
+      hint: Optional. Enter an email address for the alternate contact.
+      type: email
       options: []
       required: false
     - id: 18
-      name: emergency_contact_city
-      label: Contact City
-      hint: null
+      name: alternate_contact_city
+      label: Alternate Contact City
+      hint: Optional. Enter the city where the alternate contact lives.
       type: text
       options: []
       required: false
     - id: 19
-      name: emergency_contact_province
-      label: Contact City Province
-      hint: null
+      name: alternate_contact_province
+      label: Alternate Contact Province or State
+      hint: Optional. Enter the province, state, or region where the alternate contact lives.
       type: text
       options: []
       required: false
     - id: 20
-      name: emergency_contact_country
-      label: Contact Country
-      hint: null
+      name: alternate_contact_country
+      label: Alternate Contact Country
+      hint: Optional. Enter the country where the alternate contact lives.
       type: text
       options: []
       required: false

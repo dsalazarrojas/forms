@@ -4,194 +4,141 @@ inputSchema:
     title: Learning Management System Handoff
     pages:
     - id: 1
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
+      name: handoff_header
+      label: -- Handoff Details --
+      hint: ""
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: owner_name
-      label: owner_name
-      hint: Enter the name of the owner
+      name: current_owner_name
+      label: Current Owner Name
+      hint: The person currently responsible for the learning management system
       type: text
       options: []
       required: true
     - id: 3
-      name: owner_email
-      label: owner_email
-      hint: null
+      name: current_owner_email
+      label: Current Owner Email
+      hint: The work email of the current owner
       type: email
       options: []
       required: true
     - id: 4
-      name: transition_date
-      label: transition_date
-      hint: null
-      type: date
+      name: new_owner_name
+      label: New Owner Name
+      hint: The person taking over responsibility for the system
+      type: text
       options: []
       required: true
     - id: 5
-      name: new_owner_name
-      label: new_owner_name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
       name: new_owner_email
-      label: new_owner_email
-      hint: null
+      label: New Owner Email
+      hint: The work email of the new owner
       type: email
       options: []
       required: true
-    - id: 7
-      name: transition_details
-      label: transition_details
-      hint: null
-      type: text
+    - id: 6
+      name: transition_date
+      label: Transition Date
+      hint: The date ownership officially changes over
+      type: date
       options: []
       required: true
-    - id: 8
+    - id: 7
       name: system_url
-      label: system_url
-      hint: null
+      label: LMS System URL
+      hint: Optional link to the learning management system or course page being handed off
       type: text
+      options: []
+      required: false
+    - id: 8
+      name: training_header
+      label: -- Training Details --
+      hint: ""
+      type: note
       options: []
       required: false
     - id: 9
       name: training_program
-      label: training_program
-      hint: null
+      label: Training Program
+      hint: Select the program the training covers
       type: select_one
       options:
-      - Training Program 1
-      - Training Program 2
-      - Training Program 3
+      - New Employee Onboarding
+      - LMS Administrator Training
+      - Course Authoring
+      - Data and Reports Training
+      - Other
       required: true
     - id: 10
       name: document_type
-      label: document_type
-      hint: null
+      label: Documents Being Transferred
+      hint: Select all materials handed over to the new owner
       type: select_multiple
       options:
-      - Document 1
-      - Document 2
-      - Document 3
+      - User guides
+      - Admin credentials
+      - Course content files
+      - Reports and analytics
+      - Other
       required: true
     - id: 11
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: form_submission_url
-      label: form_submission_url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: training_data
-      label: training_data
-      hint: null
+      name: training_date
+      label: Training Date
+      hint: The date the handoff training took place or is scheduled
       type: date
       options: []
       required: true
-    - id: 14
+    - id: 12
       name: training_time
-      label: training_time
-      hint: null
+      label: Training Time
+      hint: The time the handoff training took place or is scheduled
       type: time
       options: []
       required: true
-    - id: 15
+    - id: 13
       name: training_duration
-      label: training_duration
-      hint: null
+      label: Training Duration (Hours)
+      hint: Enter the total length of the training in hours
       type: number
       options: []
       required: true
-    - id: 16
+    - id: 14
       name: training_status
-      label: training_status
-      hint: null
+      label: Training Status
+      hint: Current state of the handoff training
       type: select_one
       options:
       - In Progress
       - Completed
       - Canceled
       required: true
-    - id: 17
+    - id: 15
       name: training_comments
-      label: training_comments
-      hint: null
+      label: Training Comments
+      hint: Notes about what the training covered or what was completed
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: notes_header
+      label: -- Handoff Notes --
+      hint: ""
+      type: note
+      options: []
+      required: false
+    - id: 17
+      name: transition_details
+      label: Transition Details
+      hint: Describe what is being handed over and anything the new owner must know
       type: text
       options: []
       required: true
     - id: 18
-      name: training_notes
-      label: training_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: form_submission_url
-      label: form_submission_url
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other information relevant to the handoff
       type: text
       options: []
       required: false
-    - id: 20
-      name: system_url
-      label: system_url
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: training_program_2
-      label: training_program_2
-      hint: null
-      type: select_one
-      options:
-      - Training Program 1
-      - Training Program 2
-      - Training Program 3
-      required: true
-    - id: 22
-      name: document_type_2
-      label: document_type_2
-      hint: null
-      type: select_multiple
-      options:
-      - Document 1
-      - Document 2
-      - Document 3
-      required: true
-    - id: 23
-      name: notes_2
-      label: notes_2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: form_submission_url_2
-      label: form_submission_url_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: true

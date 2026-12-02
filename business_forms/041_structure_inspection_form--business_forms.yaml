@@ -1,238 +1,227 @@
 inputSchema:
   type: object
   properties:
-    title: structure_inspection_form
+    title: Commercial Structure Safety Inspection
     pages:
     - id: 1
       name: structure_name
-      label: Structure name
-      hint: null
+      label: Structure Name
+      hint: Enter the building or facility name as shown on signage or plans
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: structure_address
-      label: structure_address
-      hint: null
+      label: Structure Address
+      hint: Enter the full street address including city, state, and ZIP code
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: structural_integrity
-      label: structural_integrity
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the on-site inspection was performed
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: structural_soundness
-      label: structural_soundness
-      hint: null
-      type: select_one
-      options:
-      - soundness
-      - unsoundness
-      required: false
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the full name of the person conducting the inspection
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: structural_fire_suppression_system
-      label: structural_fire_suppression_system
-      hint: null
-      type: select_multiple
+      name: overall_structural_condition
+      label: Overall Structural Condition
+      hint: Rate the overall structural condition observed during the walk-through
+      type: select_one
       options:
-      - installed
-      - not installed
-      - no response
-      required: false
+      - Pass
+      - Fail
+      - Needs Further Review
+      required: true
     - id: 6
-      name: structural_fire_drill_system
-      label: structural_fire_drill_system
-      hint: null
-      type: select_multiple
+      name: foundation_condition
+      label: Foundation Condition
+      hint: Assess visible foundation walls, footings, and slabs for cracking or movement
+      type: select_one
       options:
-      - installed
-      - not installed
-      - no response
-      required: false
+      - Adequate
+      - Inadequate
+      - Not Observed
+      required: true
     - id: 7
-      name: structural_stair_wells
-      label: structural_stair_wells
-      hint: null
+      name: fire_suppression_system
+      label: Fire Suppression System
+      hint: Check whether sprinklers, standpipes, or other suppression systems are present and appear operational
       type: select_one
       options:
-      - adequate
-      - inadequate
-      - no response
-      required: false
+      - Installed and Operational
+      - Installed - Needs Service
+      - Not Installed
+      - Not Applicable
+      required: true
     - id: 8
-      name: structural_ramps
-      label: structural_ramps
-      hint: null
+      name: emergency_egress
+      label: Emergency Egress - Stairwells and Exits
+      hint: Verify stairwells, exit doors, and paths are clear, lit, and properly marked
       type: select_one
       options:
-      - adequate
-      - inadequate
-      - no response
-      required: false
+      - Adequate
+      - Inadequate
+      - Not Observed
+      required: true
     - id: 9
-      name: structural_handrails
-      label: structural_handrails
-      hint: null
+      name: accessibility_ramps
+      label: Accessibility Ramps
+      hint: Check ramp slope, surface, and landing areas where ramps are present
       type: select_one
       options:
-      - adequate
-      - inadequate
-      - no response
+      - Adequate
+      - Inadequate
+      - Not Applicable
       required: false
     - id: 10
-      name: structural_handrail_clearance
-      label: structural_handrail_clearance
-      hint: null
+      name: handrails_present
+      label: Handrails Present
+      hint: Indicate whether handrails are provided along stairs and ramps
       type: select_one
       options:
-      - adequate
-      - inadequate
-      - no response
-      required: false
+      - Adequate
+      - Inadequate
+      - Not Applicable
+      required: true
     - id: 11
-      name: structural_handrail_height
-      label: structural_handrail_height
-      hint: null
-      type: select_multiple
+      name: handrail_height
+      label: Handrail Height
+      hint: Measure or estimate height and note if it appears consistent with code expectations
+      type: select_one
       options:
-      - installed
-      - not installed
-      - no response
+      - Compliant
+      - Non-Compliant
+      - Not Measured
       required: false
     - id: 12
-      name: structural_handrail_width
-      label: structural_handrail_width
-      hint: null
-      type: number
-      options: []
+      name: handrail_clearance
+      label: Handrail Clearance from Wall
+      hint: Check the gap between handrail and wall for hand clearance
+      type: select_one
+      options:
+      - Adequate
+      - Inadequate
+      - Not Applicable
       required: false
     - id: 13
-      name: structural_handrail_material
-      label: structural_handrail_material
-      hint: null
+      name: handrail_material_condition
+      label: Handrail Material and Condition
+      hint: Note the handrail material and any damage, corrosion, or looseness, e.g., steel, wood, aluminum
       type: text
       options: []
       required: false
     - id: 14
-      name: structural_handrail_height_required
-      label: structural_handrail_height_required
-      hint: null
+      name: stair_tread_condition
+      label: Stair Tread Condition
+      hint: Check tread surface, non-slip treatment, and visible wear or damage
       type: select_one
       options:
-      - required
-      - not required
-      - no response
-      required: false
+      - Adequate
+      - Inadequate
+      - Not Observed
+      required: true
     - id: 15
-      name: structural_handrail_clearance_required
-      label: structural_handrail_clearance_required
-      hint: null
+      name: stair_riser_condition
+      label: Stair Riser Height and Condition
+      hint: Check riser height uniformity and visible cracking or spalling
       type: select_one
       options:
-      - required
-      - not required
-      - no response
-      required: false
+      - Adequate
+      - Inadequate
+      - Not Observed
+      required: true
     - id: 16
-      name: structural_stair_tread
-      label: structural_stair_tread
-      hint: null
+      name: stair_landing_condition
+      label: Stair Landings and Wells
+      hint: Assess landing size, illumination, and obstructions at top, bottom, and intermediate levels
       type: select_one
       options:
-      - adequate
-      - inadequate
-      - no response
-      required: false
+      - Adequate
+      - Inadequate
+      - Not Observed
+      required: true
     - id: 17
-      name: structural_stair_riser
-      label: structural_stair_riser
-      hint: null
+      name: stair_railing_condition
+      label: Stair Railing and Guard Condition
+      hint: Check railing stability, baluster spacing, and overall security
       type: select_one
       options:
-      - adequate
-      - inadequate
-      - no response
-      required: false
+      - Adequate
+      - Inadequate
+      - Not Applicable
+      required: true
     - id: 18
-      name: structural_handrail_height_required_for_handrails
-      label: structural_handrail_height_required_for_handrails
-      hint: null
-      type: select_one
-      options:
-      - required
-      - not required
-      - no response
-      required: false
-    - id: 19
-      name: structural_stair_wells_and_landings
-      label: structural_stair_wells_and_landings
-      hint: null
-      type: select_one
-      options:
-      - adequate
-      - inadequate
-      - no response
-      required: false
-    - id: 20
-      name: structural_stair_wells_and_landings_clearance
-      label: structural_stair_wells_and_landings_clearance
-      hint: null
-      type: select_one
-      options:
-      - adequate
-      - inadequate
-      - no response
-      required: false
-    - id: 21
-      name: structural_stair_railing
-      label: structural_stair_railing
-      hint: null
-      type: select_one
-      options:
-      - adequate
-      - inadequate
-      - no response
-      required: false
-    - id: 22
-      name: structural_railing_height
-      label: structural_railing_height
-      hint: null
-      type: select_multiple
-      options:
-      - installed
-      - not installed
-      - no response
-      required: false
-    - id: 23
-      name: structural_railing_material
-      label: structural_railing_material
-      hint: null
+      name: railing_material_condition
+      label: Railing Material and Condition
+      hint: Note the railing material and any corrosion, rot, or damage, e.g., steel, glass, wood
       type: text
       options: []
       required: false
-    - id: 24
-      name: structural_railing_clearance
-      label: structural_railing_clearance
-      hint: null
+    - id: 19
+      name: hallway_railing_condition
+      label: Hallway and Corridor Railings
+      hint: Where corridor railings exist, check continuity and secure mounting
       type: select_one
       options:
-      - adequate
-      - inadequate
-      - no response
+      - Adequate
+      - Inadequate
+      - Not Applicable
       required: false
-    - id: 25
-      name: structural_hallway_railing
-      label: structural_hallway_railing
-      hint: null
-      type: select_multiple
+    - id: 20
+      name: deficiencies_summary
+      label: Summary of Deficiencies
+      hint: List any deficiencies noted above or enter None if no issues were found
+      type: text
+      options: []
+      required: true
+    - id: 21
+      name: photos_attached
+      label: Photos Attached
+      hint: Indicate whether supporting photos were attached to this report
+      type: select_one
       options:
-      - installed
-      - not installed
-      - no response
+      - Yes - Photos Attached
+      - No Photos Taken
+      - Photos to Follow
+      required: false
+    - id: 22
+      name: recommended_action
+      label: Recommended Action
+      hint: Select the follow-up recommended based on inspection findings
+      type: select_one
+      options:
+      - No Action Required
+      - Schedule Repairs
+      - Restrict Access Until Repaired
+      - Refer to Licensed Engineer
+      required: true
+    - id: 23
+      name: follow_up_date
+      label: Follow-Up Date
+      hint: If repairs or re-inspection are needed, enter the target date
+      type: date
+      options: []
+      required: false
+    - id: 24
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Type the inspector's full name as an electronic signature for this report
+      type: text
+      options: []
+      required: true
+    - id: 25
+      name: client_acknowledgment
+      label: Client or Owner Acknowledgment
+      hint: Type the client or owner representative's name to confirm receipt of this report
+      type: text
+      options: []
       required: false

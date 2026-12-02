@@ -5,141 +5,141 @@ inputSchema:
     pages:
     - id: 1
       name: roommates_name
-      label: roommates_name
-      hint: null
+      label: Roommate full names
+      hint: First and last names of every roommate covered by this agreement, separated by commas.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: move_in_date
-      label: move_in_date
-      hint: null
+      label: Move-in date
+      hint: Date the roommates move into the shared home.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: room_rent
-      label: room_rent
-      hint: null
+      label: Rent amount per roommate
+      hint: What each roommate pays toward rent each month, in dollars.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: utilities_cost
-      label: utilities_cost
-      hint: null
+      label: Estimated monthly utilities cost
+      hint: Approximate monthly cost of shared utilities so the split is clear to everyone.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
       name: cleaning_schedule
-      label: cleaning_schedule
-      hint: null
+      label: Cleaning schedule
+      hint: Select how cleaning duty will be handled.
       type: select_multiple
       options:
       - Clean up after yourself
-      - Clean up after each other
+      - Rotating cleaning schedule
       - Hire a cleaning service
       - Other (please specify)
       required: false
     - id: 6
       name: common_area_cleaning
-      label: common_area_cleaning
-      hint: null
+      label: Common area cleaning responsibility
+      hint: Who is responsible for keeping shared spaces like the living room and hallway tidy.
       type: select_one
       options:
       - You
-      - Roommates
-      - Neither
+      - Roommates share the task
+      - Neither, everyone cleans their own items
       required: false
     - id: 7
       name: shared_kitchen
-      label: shared_kitchen
-      hint: null
+      label: Shared kitchen items
+      hint: Number of kitchen utensils or appliances that are shared, such as 1 set of pots.
       type: number
       options: []
       required: false
     - id: 8
       name: shared_bathroom
-      label: shared_bathroom
-      hint: null
+      label: Shared bathrooms
+      hint: Number of bathroom facilities that are shared between roommates.
       type: number
       options: []
       required: false
     - id: 9
       name: utilities_billed_to
-      label: utilities_billed_to
-      hint: null
+      label: Utilities billed to
+      hint: Who is named on the utility accounts for the shared home.
       type: select_one
       options:
       - You
       - Roommates
-      - Neither
+      - Neither, in the landlord's name
       required: false
     - id: 10
       name: renter_type
-      label: renter_type
-      hint: null
+      label: Your renter type
+      hint: Your position with the home on the lease (tenant, owner, or both).
       type: select_multiple
       options:
       - Tenant
       - Owner
-      - Both
+      - Note on lease as occupant
       required: false
     - id: 11
       name: renter_status
-      label: renter_status
-      hint: null
+      label: Renter status
+      hint: Whether the account or lease line for this person is active.
       type: select_multiple
       options:
       - Active
       - Inactive
-      - Both
       required: false
     - id: 12
       name: notice_period
-      label: notice_period
-      hint: null
+      label: Move-out notice period (days)
+      hint: How many days notice a roommate must give before moving out.
       type: select_one
       options:
-      - '30'
-      - '60'
-      - '90'
-      - '120'
+      - 30 days
+      - 60 days
+      - 90 days
+      - 120 days
       required: false
     - id: 13
       name: lease_duration
-      label: lease_duration
-      hint: null
+      label: Lease duration (months)
+      hint: Length of the lease or living arrangement covered by this agreement.
       type: select_one
       options:
-      - '1'
-      - '6'
-      - '12'
-      - '18'
+      - 1 month
+      - 6 months
+      - 12 months
+      - 18 months
       required: false
     - id: 14
       name: roommates
-      label: roommates
-      hint: null
-      type: select_multiple
+      label: Other roommates included
+      hint: Select Yes if this agreement covers more than one roommate.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 15
       name: renter_type_2
-      label: renter_type_2
-      hint: null
+      label: Second roommate renter type
+      hint: The second roommate's standing on the lease (tenant, owner, or both).
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Tenant
+      - Owner
+      - Note as occupant
       required: false
     - id: 16
       name: renter_status_2
-      label: renter_status_2
-      hint: null
+      label: Second roommate renter status
+      hint: Whether the second roommate's line is active.
       type: select_multiple
       options:
       - Active
@@ -147,48 +147,49 @@ inputSchema:
       required: false
     - id: 17
       name: notice_period_2
-      label: notice_period_2
-      hint: null
+      label: Second roommate move-out notice (days)
+      hint: Notice period (in days) required of the second roommate.
       type: select_one
       options:
-      - '30'
-      - '60'
-      - '90'
-      - '120'
+      - 30 days
+      - 60 days
+      - 90 days
+      - 120 days
       required: false
     - id: 18
       name: lease_duration_2
-      label: lease_duration_2
-      hint: null
+      label: Second roommate lease duration (months)
+      hint: Lease length in months for the second roommate.
       type: select_one
       options:
-      - '1'
-      - '6'
-      - '12'
-      - '18'
+      - 1 month
+      - 6 months
+      - 12 months
+      - 18 months
       required: false
     - id: 19
       name: roommates_2
-      label: roommates_2
-      hint: null
-      type: select_multiple
+      label: Second roommate in agreement
+      hint: Select Yes if a second roommate is bound by this agreement.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 20
       name: renter_type_3
-      label: renter_type_3
-      hint: null
+      label: Third roommate renter type
+      hint: The third roommate's standing on the lease (tenant, owner, or both).
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Tenant
+      - Owner
+      - Note as occupant
       required: false
     - id: 21
       name: renter_status_3
-      label: renter_status_3
-      hint: null
+      label: Third roommate renter status
+      hint: Whether the third roommate's line is active.
       type: select_multiple
       options:
       - Active
@@ -196,46 +197,46 @@ inputSchema:
       required: false
     - id: 22
       name: notice_period_3
-      label: notice_period_3
-      hint: null
+      label: Third roommate move-out notice (days)
+      hint: Notice period in days required of the third roommate.
       type: select_one
       options:
-      - '30'
-      - '60'
-      - '90'
-      - '120'
+      - 30 days
+      - 60 days
+      - 90 days
+      - 120 days
       required: false
     - id: 23
       name: lease_duration_3
-      label: lease_duration_3
-      hint: null
+      label: Third roommate lease duration (months)
+      hint: Lease length in months for the third roommate.
       type: select_one
       options:
-      - '1'
-      - '6'
-      - '12'
-      - '18'
+      - 1 month
+      - 6 months
+      - 12 months
+      - 18 months
       required: false
     - id: 24
       name: roommates_3
-      label: roommates_3
-      hint: null
-      type: select_multiple
+      label: Third roommate in agreement
+      hint: Select Yes if a third roommate is covered by this agreement.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 25
       name: notes
-      label: additional_comments
-      hint: null
+      label: Additional comments
+      hint: Anything else the roommates agree to that is not covered above.
       type: note
       options: []
       required: false
     - id: 26
       name: utilities
-      label: utilities
-      hint: null
+      label: Utilities included in the share
+      hint: Select the utilities the roommates split between them.
       type: select_multiple
       options:
       - Water
@@ -247,17 +248,17 @@ inputSchema:
       required: false
     - id: 27
       name: renter_utilities
-      label: renter_utilities
-      hint: null
-      type: select_multiple
+      label: First roommate pays utilities
+      hint: Select Yes if this roommate is responsible for a utility bill.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 28
       name: utilities_billed_to_2
-      label: utilities_billed_to_2
-      hint: null
+      label: Second roommate utilities billed to
+      hint: Who is named on the accounts for the second roommate's utility share.
       type: select_one
       options:
       - You
@@ -266,17 +267,17 @@ inputSchema:
       required: false
     - id: 29
       name: renter_utilities_2
-      label: renter_utilities_2
-      hint: null
-      type: select_multiple
+      label: Second roommate pays utilities
+      hint: Select Yes if the second roommate is responsible for a utility bill.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 30
       name: utilities_billed_to_3
-      label: utilities_billed_to_3
-      hint: null
+      label: Third roommate utilities billed to
+      hint: Who is named on the accounts for the third roommate's utility share.
       type: select_one
       options:
       - You
@@ -285,9 +286,9 @@ inputSchema:
       required: false
     - id: 31
       name: renter_utilities_3
-      label: renter_utilities_3
-      hint: null
-      type: select_multiple
+      label: Third roommate pays utilities
+      hint: Select Yes if the third roommate is responsible for a utility bill.
+      type: select_one
       options:
       - 'Yes'
       - 'No'

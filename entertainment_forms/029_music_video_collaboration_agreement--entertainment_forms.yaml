@@ -1,63 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: music_video_collaboration_agreement
+    title: Music Video Collaboration Agreement
     pages:
     - id: 1
       name: project_details
-      label: Project Details
-      hint: null
+      label: Music Video or Project Title
+      hint: The working title of the song and video this collaboration covers.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: role
+      label: Your Role in the Project
+      hint: Check every capacity you are contributing in — many collaborators wear more than one hat.
+      type: select_multiple
+      options:
+      - Artist / Musical performer
+      - Director
+      - Producer
+      - Videographer / Camera operator
+      - Editor
+      - Writer / Lyricist
+      - Stylist / Wardrobe
+      - Choreographer
+      - Production assistant
+      - Other
+      required: true
+    - id: 9
+      name: collaborator_name
+      label: Your Full Name
+      hint: Your legal or professional name as it should appear in project credits.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: collaborator_email
+      label: Your Email Address
+      hint: Where the finalized terms and production updates will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 11
+      name: collaborator_phone
+      label: Your Phone Number
+      hint: Optional. Useful during shoots when plans change quickly.
       type: text
       options: []
       required: false
-    - id: 2
-      name: role
-      label: Role
-      hint: null
-      type: select_multiple
+    - id: 12
+      name: compensation_terms
+      label: How Is This Collaboration Compensated?
+      hint: Pick the arrangement as currently understood. Anything other than paid should still be spelled out in writing before the shoot.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Paid engagement
+      - Revenue share
+      - Credit and portfolio use only
+      - Barter or trade of services
+      - Still to be discussed
       required: true
     - id: 3
       name: start_date
-      label: Start Date
-      hint: null
+      label: Planned Start Date
+      hint: The first day of principal shooting or work. Leave blank if not yet scheduled.
       type: date
       options: []
       required: false
     - id: 4
       name: start_time
-      label: Start Time
-      hint: null
+      label: Typical Call Time
+      hint: The usual daily start time once production begins.
       type: time
       options: []
       required: false
     - id: 5
       name: end_date
-      label: End Date
-      hint: null
+      label: Target Completion Date
+      hint: When you expect final delivery of the finished video, including edits.
       type: date
-      options: []
-      required: false
-    - id: 6
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
       options: []
       required: false
     - id: 7
       name: location
-      label: Location
-      hint: null
+      label: Primary Shooting Location or Locations
+      hint: City, venue, or studio. List multiple if the shoot moves around.
       type: text
       options: []
       required: false
     - id: 8
       name: description
-      label: Description
-      hint: null
+      label: Scope of Work and Deliverables
+      hint: Describe what you will contribute, what you will receive, expected revision rounds, and any deadlines beyond the dates above.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: credit_expectations
+      label: Credit and Usage Expectations
+      hint: How you expect to be credited on screen and in descriptions, and whether you may show the work in your own portfolio.
       type: text
       options: []
       required: false
+    - id: 14
+      name: agreement_acknowledgment
+      label: Terms Acknowledgment
+      hint: Selecting I Acknowledge confirms the details above reflect your current understanding of the collaboration. It records intent and is not a legal signature.
+      type: select_one
+      options:
+      - I Acknowledge These Terms
+      - Terms Still Under Discussion
+      required: true

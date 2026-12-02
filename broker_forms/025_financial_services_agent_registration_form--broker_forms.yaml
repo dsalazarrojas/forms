@@ -1,192 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: financial_services_agent_registration_form
+    title: Financial Services Agent Registration
     pages:
     - id: 1
-      name: first_page
-      label: first_page
-      hint: null
+      name: full_name
+      label: Full Legal Name
+      hint: Enter your full legal name as it appears on licensing documents
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: agent_info
-      label: agent_info
-      hint: null
-      type: text
+      name: email
+      label: Business Email Address
+      hint: Enter the work email where registration updates should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: agent_name
-      label: agent_name
-      hint: null
+      name: phone
+      label: Business Phone Number
+      hint: Enter your primary work phone number
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: agent_phone
-      label: agent_phone
-      hint: null
+      name: business_name
+      label: Business or Agency Name
+      hint: Enter your registered business or agency name, or Individual Practitioner if none
       type: text
       options: []
       required: false
     - id: 5
-      name: agent_email
-      label: agent_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: agent_address
-      label: agent_address
-      hint: null
+      name: business_address
+      label: Business Address
+      hint: Enter the street address where you conduct business
       type: text
       options: []
-      required: false
-    - id: 7
-      name: agent_zip
-      label: agent_zip
-      hint: null
-      type: number
+      required: true
+    - id: 6
+      name: city
+      label: City
+      hint: Enter the city for your business address
+      type: text
       options: []
-      required: false
-    - id: 8
-      name: agent_country
-      label: agent_country
-      hint: null
-      type: select_one
-      options:
-      - United States
-      - Canada
-      - Mexico
-      required: false
-    - id: 9
-      name: agent_state
-      label: agent_state
-      hint: null
+      required: true
+    - id: 7
+      name: state
+      label: State or Province
+      hint: Select your state if in the United States
       type: select_one
       options:
       - Alabama
       - Alaska
       - Arizona
-      - '...'
-      - Wyoming
-      required: false
+      - California
+      - Florida
+      - New York
+      - Texas
+      - Other or Outside US
+      required: true
+    - id: 8
+      name: country
+      label: Country
+      hint: Select the country where you are registering
+      type: select_one
+      options:
+      - United States
+      - Canada
+      - Mexico
+      - Other
+      required: true
+    - id: 9
+      name: license_type
+      label: License Type Held
+      hint: Select the type of financial services license you hold
+      type: select_one
+      options:
+      - Insurance Agent
+      - Securities Representative
+      - Mortgage Loan Originator
+      - Other Financial License
+      - Currently Applying
+      required: true
     - id: 10
-      name: agent_city
-      label: agent_city
-      hint: null
+      name: license_number
+      label: License Number
+      hint: Enter your license number as it appears on your certificate, or Enter Applying if pending
       type: text
       options: []
       required: false
     - id: 11
-      name: agent_company
-      label: agent_company
-      hint: null
+      name: licensing_authority
+      label: Licensing Authority or Regulator
+      hint: Example State Department of Insurance, FINRA, NMLS
       type: text
       options: []
       required: false
     - id: 12
-      name: agent_position
-      label: agent_position
-      hint: null
-      type: text
-      options: []
+      name: years_experience
+      label: Years of Experience
+      hint: Select your years of experience in financial services
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1 to 3 years
+      - 4 to 10 years
+      - More than 10 years
       required: false
     - id: 13
-      name: agent_licensing_info
-      label: agent_licensing_info
-      hint: null
+      name: agency_affiliation
+      label: Agency or Broker-Dealer Affiliation
+      hint: Enter the name of your agency or broker-dealer, if applicable
       type: text
       options: []
       required: false
     - id: 14
-      name: agent_licensing_type
-      label: agent_licensing_type
-      hint: null
-      type: select_multiple
+      name: acknowledgment
+      label: Information Accuracy Acknowledgment
+      hint: Confirm that the information provided is true and complete to the best of your knowledge
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: agent_agency
-      label: agent_agency
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: agent_license_number
-      label: agent_license_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: agent_national_id
-      label: agent_national_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: agent_business_name
-      label: agent_business_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: agent_business_address
-      label: agent_business_address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: agent_business_phone
-      label: agent_business_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: agent_business_email
-      label: agent_business_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: agent_business_zip
-      label: agent_business_zip
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: agent_fax
-      label: agent_fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: date_registered
-      label: date_registered
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      - I confirm the information I have provided is accurate and complete
+      - I need to correct information before submitting
+      required: true

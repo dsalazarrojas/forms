@@ -6,38 +6,38 @@ inputSchema:
     - id: 1
       name: event_date
       label: Event Date
-      hint: null
+      hint: Select the date the team social event took place.
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: event_location
       label: Event Location
-      hint: null
+      hint: Type the venue or location where the event was held, such as "Downtown Grill" or "Conference Room B".
       type: text
       options: []
       required: false
     - id: 3
       name: attended_event
       label: Attended Event
-      hint: null
+      hint: Select Yes if you attended the event, No if you did not, or Maybe if you are unsure.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       - Maybe
-      required: false
+      required: true
     - id: 4
       name: attendees
       label: Number of attendees
-      hint: null
+      hint: Enter the approximate number of team members who attended; a rough estimate is fine.
       type: number
       options: []
       required: false
     - id: 5
       name: food_order
       label: Food order
-      hint: null
+      hint: Select all food options you ordered or received at the event — Snacks, Dinner, or None.
       type: select_multiple
       options:
       - None
@@ -47,7 +47,7 @@ inputSchema:
     - id: 6
       name: team_outing
       label: Team Outing
-      hint: null
+      hint: Select Yes if the event was an official team outing, or No if it was informal.
       type: select_one
       options:
       - 'Yes'
@@ -56,7 +56,7 @@ inputSchema:
     - id: 7
       name: team_attendance
       label: Team Attendance
-      hint: null
+      hint: Select Everyone if the whole team attended, Some if only part of the team came, or None.
       type: select_multiple
       options:
       - Everyone
@@ -66,7 +66,7 @@ inputSchema:
     - id: 8
       name: comments
       label: Comments
-      hint: null
+      hint: Share any additional feedback — what worked well, what could improve, or ideas for the next event.
       type: text
       options: []
       required: false

@@ -17,42 +17,42 @@ inputSchema:
     - id: 1
       name: section_client_info
       label: -- Client Information --
-      hint: null
+      hint: Start with a few details about you and your project.
       type: note
       options: []
       required: false
     - id: 2
       name: client_name
       label: Your Name
-      hint: Optional for follow-up
+      hint: Optional. Your name, in case we need to follow up about your feedback.
       type: text
       options: []
       required: false
     - id: 3
       name: project_name
       label: Project Name
-      hint: Name of the architectural project
+      hint: Name of the project this feedback is about, so we can match it to the right team.
       type: text
       options: []
       required: true
     - id: 4
       name: service_date_range
       label: Service Period
-      hint: Approximate dates of service
+      hint: Approximate start and end dates of our work together (for example, Mar 2024 - Jan 2025).
       type: text
       options: []
       required: false
     - id: 5
       name: section_overall_satisfaction
       label: -- Overall Satisfaction --
-      hint: null
+      hint: Tell us how you feel about the project as a whole.
       type: note
       options: []
       required: false
     - id: 6
       name: overall_satisfaction
       label: Overall satisfaction with our design services
-      hint: null
+      hint: How satisfied are you overall with the design services we provided?
       type: select_one
       options:
       - Very Dissatisfied
@@ -64,7 +64,7 @@ inputSchema:
     - id: 7
       name: likelihood_recommend
       label: How likely are you to recommend us?
-      hint: null
+      hint: How likely are you to recommend our studio to a colleague or another client?
       type: select_one
       options:
       - Very Unlikely
@@ -76,14 +76,14 @@ inputSchema:
     - id: 8
       name: section_design_quality
       label: -- Design Quality --
-      hint: null
+      hint: Rate the quality of the design work itself.
       type: note
       options: []
       required: false
     - id: 9
       name: design_quality
       label: Quality of the design
-      hint: null
+      hint: How would you rate the overall quality of the design deliverables?
       type: select_one
       options:
       - Poor
@@ -95,7 +95,7 @@ inputSchema:
     - id: 10
       name: design_meets_needs
       label: Design meets your project needs
-      hint: null
+      hint: Did the final design address the needs you described at the start of the project?
       type: select_one
       options:
       - Strongly Disagree
@@ -107,7 +107,7 @@ inputSchema:
     - id: 11
       name: creativity_innovation
       label: Creativity and innovation in design
-      hint: null
+      hint: How creative or innovative was the design solution?
       type: select_one
       options:
       - Poor
@@ -119,14 +119,14 @@ inputSchema:
     - id: 12
       name: section_communication
       label: -- Communication and Process --
-      hint: null
+      hint: Tell us how working with our team felt day to day.
       type: note
       options: []
       required: false
     - id: 13
       name: communication_clarity
       label: Clarity of communication
-      hint: null
+      hint: How clear were our updates, drawings, and explanations throughout the project?
       type: select_one
       options:
       - Poor
@@ -138,7 +138,7 @@ inputSchema:
     - id: 14
       name: responsiveness
       label: Responsiveness to your requests
-      hint: null
+      hint: How quickly and helpfully did we respond to your questions or change requests?
       type: select_one
       options:
       - Poor
@@ -150,7 +150,7 @@ inputSchema:
     - id: 15
       name: timeline_adherence
       label: Adherence to project timeline
-      hint: null
+      hint: Did we deliver on the schedule we agreed to?
       type: select_one
       options:
       - Poor
@@ -162,14 +162,14 @@ inputSchema:
     - id: 16
       name: section_budget
       label: -- Budget and Value --
-      hint: null
+      hint: Let us know how the budget felt from your side.
       type: note
       options: []
       required: false
     - id: 17
       name: value_for_cost
       label: Value for the cost
-      hint: null
+      hint: Did you feel the fees were fair for the work and outcomes delivered?
       type: select_one
       options:
       - Poor
@@ -181,7 +181,7 @@ inputSchema:
     - id: 18
       name: budget_transparency
       label: Transparency regarding costs
-      hint: null
+      hint: How transparent were we about quotes, costs, and any changes to fees?
       type: select_one
       options:
       - Poor
@@ -193,21 +193,21 @@ inputSchema:
     - id: 19
       name: section_feedback
       label: -- Additional Feedback --
-      hint: null
+      hint: Use this space to tell us what to keep doing and what to change.
       type: note
       options: []
       required: false
     - id: 20
       name: strengths
       label: What did we do well?
-      hint: null
+      hint: Share the things we did well on this project.
       type: text
       options: []
       required: false
     - id: 21
       name: improvements
       label: What could we improve?
-      hint: null
+      hint: Share what we could do better on a future project.
       type: text
       options: []
       required: false

@@ -193,11 +193,11 @@ inputSchema:
     - id: 24
       name: recent_illness
       label: Recent Illness or Surgery
-      hint: Within last 4 weeks
+      hint: Whether the patient has had an illness or surgery within the last 4 weeks.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: illness_details
@@ -219,11 +219,11 @@ inputSchema:
     - id: 27
       name: risks_understood
       label: Risks Understood
-      hint: Do you understand risks
+      hint: Whether the patient understands the risks of the test.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 28
       name: questions_answered
@@ -247,11 +247,11 @@ inputSchema:
     - id: 30
       name: data_usage_consent
       label: Data Usage Consent
-      hint: Consent for medical records use
+      hint: Whether the patient consents to their medical records being used for this testing appointment.
       type: select_one
       options:
       - Yes, I consent
-      - 'False'
+      - No, I do not consent
       required: true
     - id: 31
       name: results_sharing
@@ -266,11 +266,11 @@ inputSchema:
     - id: 32
       name: preparation_instructions
       label: Preparation Instructions Received
-      hint: Have you received prep instructions
+      hint: Whether the patient received preparation instructions for the test.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 33
       name: special_accommodations

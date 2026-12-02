@@ -1,96 +1,32 @@
 # Wrist Strap Compliance Survey - Help Guide
 
 ## Purpose
-The Wrist Strap Compliance Survey is used to collect information from users about their wrist strap testing frequency, location, and other relevant details. The survey helps to understand how users are complying with ESD (ElectroStatic Discharge) and Non-ESD testing protocols.
+
+This survey helps ESD coordinators and line supervisors spot-check whether operators are wearing and testing wrist straps correctly on the production floor. It records the location, strap type, tester result, and any corrective action so teams can track compliance trends and target retraining.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
 
-1. Select the Manufacturing Team involved in the testing process.
-2. Enter the last date the ESD Wrist Strap was used or last date the Non-ESD Wrist Strap was used.
-3. Choose the testing location (e.g., Location 1, Location 2, Location 3, or Other).
-4. Enter the name of the supervisor who oversaw the testing process.
-5. Enter any comments or notes about the testing process.
+Complete one entry per operator observation. Record the survey date and testing location, identify the wrist strap type and its test result, and note whether it was worn correctly. If a failure was found, log the corrective action and the tester used. Add the auditor's name and any follow-up comments before submitting.
 
 ## Field-by-Field Explanation
 
-* **Manufacturing Team** (id: 1): Select all the manufacturing teams involved in the testing process.
-	+ Options: ESD Wrist Strap, Non-ESD Wrist Strap, Glove Box, Test Box, Other
-	+ Required: No
-* **ESD Wrist Strap Use** (id: 2): Enter the last date the ESD Wrist Strap was used.
-	+ Type: Date
-	+ Required: No
-* **Testing Location** (id: 3): Choose the location where the testing took place.
-	+ Options: Location 1, Location 2, Location 3, Other
-	+ Required: No
-* **Testing Supervisor** (id: 4): Enter the name of the supervisor who oversaw the testing process.
-	+ Type: Text
-	+ Required: No
-* **Review Supervisor** (id: 5): Enter the name of the supervisor who reviewed the testing process.
-	+ Type: Text
-	+ Required: No
-* **ESD Testing Frequency** (id: 6): Enter the frequency of ESD testing.
-	+ Type: Number
-	+ Required: No
-* **Non-ESD Testing Frequency** (id: 7): Enter the frequency of Non-ESD testing.
-	+ Type: Number
-	+ Required: No
-* **Safety Check** (id: 8): Indicate whether the testing process was safe.
-	+ Options: True, False
-	+ Required: No
-* **ESD Wrist Strap Use Frequency** (id: 9): Enter the frequency of using ESD Wrist Strap.
-	+ Type: Number
-	+ Required: No
-* **Non-ESD Wrist Strap Use Frequency** (id: 10): Enter the frequency of using Non-ESD Wrist Strap.
-	+ Type: Number
-	+ Required: No
-* **Comments** (id: 11): Enter any comments about the testing process.
-	+ Type: Text
-	+ Required: No
-* **Notes** (id: 12): Enter any additional notes about the testing process.
-	+ Type: Text
-	+ Required: No
-* **ESD Testing Supervisor** (id: 13): Enter the name of the supervisor who conducted ESD testing.
-	+ Type: Text
-	+ Required: No
-* **ESD Wrist Strap Testing Supervisor** (id: 14): Enter the name of the supervisor who tested ESD Wrist Strap.
-	+ Type: Text
-	+ Required: No
-* **ESD Testing Review Supervisor** (id: 15): Enter the name of the supervisor who reviewed ESD testing.
-	+ Type: Text
-	+ Required: No
-* **ESD Testing Frequency** (id: 16): Enter the frequency of ESD testing.
-	+ Type: Number
-	+ Required: No
-* **ESD Testing Location** (id: 17): Choose the location where ESD testing took place.
-	+ Options: Location 1, Location 2, Location 3, Other
-	+ Required: No
-* **Non-ESD Testing Location** (id: 18): Choose the location where Non-ESD testing took place.
-	+ Options: Location 1, Location 2, Location 3, Other
-	+ Required: No
-* **Non-ESD Testing Review Supervisor** (id: 19): Enter the name of the supervisor who reviewed Non-ESD testing.
-	+ Type: Text
-	+ Required: No
-* **ESD Wrist Strap Testing Supervisor** (id: 20): Enter the name of the supervisor who tested ESD Wrist Strap.
-	+ Type: Text
-	+ Required: No
-* **ESD Testing Notes** (id: 21): Enter any notes about ESD testing.
-	+ Type: Text
-	+ Required: No
-* **Non-ESD Testing Notes** (id: 22): Enter any notes about Non-ESD testing.
-	+ Type: Text
-	+ Required: No
-* **ESD Wrist Strap Review Supervisor** (id: 23): Enter the name of the supervisor who reviewed ESD Wrist Strap testing.
-	+ Type: Text
-	+ Required: No
-* **Non-ESD Testing Supervisor** (id: 24): Enter the name of the supervisor who conducted Non-ESD testing.
-	+ Type: Text
-	+ Required: No
-* **ESD Testing Supervisor Review** (id: 25): Enter the name of the supervisor who reviewed ESD testing.
-	+ Type: Text
-	+ Required: No
+* **Survey Date** (`survey_date`, date, required): Date the spot-check was performed.
+* **Testing Location** (`testing_location`, select_one, required): Area or line where the observation occurred.
+* **Wrist Strap Type Observed** (`wrist_strap_type`, select_one, required): Type of strap the operator was wearing, or None if absent.
+* **Wrist Strap Test Result** (`test_result`, select_one, required): Tester reading — Pass, Fail, or Not Tested.
+* **Tester or Test Station Used** (`tester_used`, text, optional): ID of the tester or station for traceability.
+* **Is the Strap Worn Correctly?** (`operator_wearing_correctly`, select_one, required): Whether skin contact, fit, and cord connection were correct.
+* **Corrective Action Taken** (`corrective_action_taken`, select_one, optional): Action taken for any failure or misuse.
+* **Supervisor or Auditor Name** (`supervisor_name`, text, required): Person who performed the check.
+* **Supervisor Email** (`supervisor_email`, email, optional): Contact for follow-up on issues found.
+* **Additional Comments** (`comments`, text, optional): Free-text notes on equipment or repeat issues.
 
 ## Tips
-* Make sure to answer all required fields (if any).
-* Enter accurate and detailed information to help with the testing process.
-* If unsure about any field, please reach out to the supervisor for clarification.
+
+* Test the strap with the approved continuous monitor or daily tester — do not rely on visual inspection alone.
+* Perform checks at shift start and after breaks when non-compliance is most common.
+* If you select "Fail" or "No" for correct wear, always record a corrective action so the record is actionable.
+
+## Before Publishing
+
+Map the Testing Location options to your actual lines, rooms, and stations, and update the Tester list to match calibrated equipment IDs. Confirm the pass/fail thresholds align with your ESD control program (e.g., ANSI/ESD S20.20 or internal spec) and state that this survey is an internal compliance spot-check, not a certification of ESD program conformance. Decide retention for audit records and who may access operator-level results before distributing the link.

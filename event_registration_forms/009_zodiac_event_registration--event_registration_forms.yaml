@@ -1,132 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: zodiac_event_registration_form
+    title: Zodiac Themed Event Registration Form
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
-      type: text
+      name: about_this_event
+      label: About This Event
+      hint: A guided social evening built around the twelve zodiac signs - mini chart readings, sign-matched icebreakers, trivia, and open mingling. Fields marked Required must be filled in before you can submit.
+      type: note
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter the first name that should appear on your name tag.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: last_name
+      label: Last Name
+      hint: Enter your family name so hosts can find your reservation quickly at the door.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
       label: Email
-      hint: null
+      hint: We send your confirmation ticket and any schedule changes to this address.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A mobile number we can reach during event day if timing or venue details change.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: participant_type
-      label: Participant Type
-      hint: null
-      type: select_multiple
-      options:
-      - participant a
-      - participant b
-      - participant c
-      required: false
-    - id: 7
-      name: participant_a_details
-      label: Participant A Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: participant_b_details
-      label: Participant B Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: event_details
-      label: Event Details
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 10
       name: zodiac_sign
-      label: Zodiac Sign
-      hint: null
+      label: Your Zodiac Sign
+      hint: Pick your sun sign - it determines your team for the icebreakers. Not sure? Add your date of birth in the next field and we will work it out.
       type: select_one
       options:
-      - aries
-      - taurus
-      - cancer
-      - virgo
-      - libra
-      - scorpio
-      - sagittarius
-      - capricorn
-      - aquarius
-      - pisces
-      - gemini
-      - leo
-      required: false
-    - id: 11
-      name: registration_date
-      label: Registration Date
-      hint: null
+      - Aries
+      - Taurus
+      - Gemini
+      - Cancer
+      - Leo
+      - Virgo
+      - Libra
+      - Scorpio
+      - Sagittarius
+      - Capricorn
+      - Aquarius
+      - Pisces
+      required: true
+    - id: 7
+      name: date_of_birth
+      label: Date of Birth (optional)
+      hint: Only needed if you are unsure of your sign - we use it for nothing else.
       type: date
       options: []
       required: false
+    - id: 8
+      name: activities
+      label: Activities You Want to Join
+      hint: Choose everything you plan to take part in so we can size each station correctly.
+      type: select_multiple
+      options:
+      - Mini chart reading with a host
+      - Sign-mingle icebreaker games
+      - Zodiac trivia round
+      - Costume contest (dress as your sign)
+      - Open socializing only
+      required: true
+    - id: 9
+      name: guest_count
+      label: Total Group Size
+      hint: How many people are attending in your group, including yourself?
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: guest_names
+      label: Guest Names (optional)
+      hint: First names of anyone coming with you, so their name tags are printed and ready.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: dietary_restrictions
+      label: Dietary Restrictions or Allergies
+      hint: Tell the caterer what to avoid - leave blank if there are no restrictions.
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: registration_time
-      label: Registration Time
-      hint: null
-      type: time
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Seating, mobility, hearing, or other accommodations we should have ready for you.
+      type: text
       options: []
       required: false
     - id: 13
-      name: participant_count
-      label: Participant Count
-      hint: null
-      type: number
-      options: []
+      name: how_heard
+      label: How Did You Hear About This Event?
+      hint: Pick the closest answer - it helps us learn which announcements actually worked.
+      type: select_one
+      options:
+      - Friend or word of mouth
+      - Instagram or Facebook
+      - Flyer or poster
+      - Community calendar
+      - Other
       required: false
     - id: 14
-      name: participant_count_hint
-      label: Participant Count Hint
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: zodiac_event_registration_form_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: event_id
-      label: Event ID
-      hint: null
+      name: comments
+      label: Anything Else We Should Know?
+      hint: Arrival time constraints, questions, or anything the fields above did not cover.
       type: text
       options: []
       required: false

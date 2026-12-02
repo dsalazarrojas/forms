@@ -1,186 +1,193 @@
 inputSchema:
   type: object
   properties:
-    title: test_requirements_assessment_form
+    title: Test Requirements Assessment
     pages:
     - id: 1
       name: project_name
       label: Project Name
-      hint: null
+      hint: Name of the project or release under test, e.g. Checkout redesign v2.1
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: project_description
       label: Project Description
-      hint: null
+      hint: Brief summary of goals, scope, and key deliverables for this assessment
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: test_requirements
       label: Test Requirements
-      hint: null
+      hint: High-level requirements to be validated, e.g. payment flow must handle retries
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: testing_criteria
-      label: Testing Criteria
-      hint: null
+      label: Acceptance Criteria
+      hint: Measurable conditions that define pass or fail for each requirement
       type: text
       options: []
       required: false
     - id: 5
       name: test_plan
-      label: Test Plan
-      hint: null
+      label: Test Plan Reference
+      hint: Link or document ID for the detailed test plan, if maintained separately
       type: text
       options: []
       required: false
     - id: 6
       name: test_cases
-      label: Test Cases
-      hint: null
+      label: Test Cases Summary
+      hint: Count or brief list of cases covered, e.g. 24 cases — login, checkout, refund
       type: text
       options: []
       required: false
     - id: 7
       name: testing_frequency
       label: Testing Frequency
-      hint: null
-      type: text
-      options: []
+      hint: How often tests run, e.g. nightly regression, per-commit, or weekly
+      type: select_one
+      options:
+      - Per Commit
+      - Nightly
+      - Weekly
+      - Per Release
+      - One-Time
       required: false
     - id: 8
       name: responsible_person
-      label: Responsible Person
-      hint: null
+      label: Assessment Lead
+      hint: Person coordinating this assessment and consolidating results
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: date_of_creation
-      label: Date Of Creation
-      hint: null
+      label: Assessment Created Date
+      hint: Date this assessment was opened
       type: date
       options: []
       required: false
     - id: 10
       name: start_date
-      label: Start Date
-      hint: null
+      label: Testing Start Date
+      hint: Planned or actual start date for test execution
       type: date
       options: []
       required: false
     - id: 11
       name: end_date
-      label: End Date
-      hint: null
+      label: Testing End Date
+      hint: Planned or actual end date for test execution
       type: date
       options: []
       required: false
     - id: 12
       name: time_of_test
-      label: Time Of Test
-      hint: null
+      label: Daily Test Window Start
+      hint: Time of day testing begins, e.g. 09:00
       type: time
       options: []
       required: false
     - id: 13
       name: testing_period
-      label: Testing Period
-      hint: null
+      label: Daily Test Window End
+      hint: Time of day testing ends, e.g. 17:00
       type: time
       options: []
       required: false
     - id: 14
       name: test_duration
-      label: Test Duration
-      hint: null
+      label: Estimated Test Duration Per Run
+      hint: Expected minutes per full test run, e.g. 45
       type: number
       options: []
       required: false
     - id: 15
       name: estimated_time
-      label: Estimated Time
-      hint: null
+      label: Total Estimated Effort Hours
+      hint: Total person-hours estimated for the whole assessment
       type: number
       options: []
       required: false
     - id: 16
       name: responsible_team
       label: Responsible Team
-      hint: null
+      hint: Team owning execution, e.g. QA, Release Engineering, or Product
       type: text
       options: []
       required: false
     - id: 17
       name: test_result
-      label: Test Result
-      hint: null
+      label: Overall Test Result Summary
+      hint: Narrative summary of outcomes, defects found, and coverage gaps
       type: text
       options: []
       required: false
     - id: 18
       name: status
-      label: Status
-      hint: null
+      label: Assessment Status
+      hint: Current disposition of the assessment
       type: select_one
       options:
+      - Not Started
+      - In Progress
       - Passed
       - Failed
-      - Not Done
-      required: false
+      - Blocked
+      required: true
     - id: 19
       name: priority_level
       label: Priority Level
-      hint: null
-      type: select_multiple
+      hint: Business urgency of this test effort
+      type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
+      required: true
     - id: 20
       name: assigned_to
-      label: Assigned To
-      hint: null
+      label: Assigned Tester
+      hint: Person currently assigned to execute the next test cycle
       type: text
       options: []
       required: false
     - id: 21
       name: assigned_by
       label: Assigned By
-      hint: null
+      hint: Manager or lead who assigned this assessment
       type: text
       options: []
       required: false
     - id: 22
       name: created_by
       label: Created By
-      hint: null
+      hint: Person who opened this assessment record
       type: text
       options: []
       required: false
     - id: 23
       name: updated_by
-      label: Updated By
-      hint: null
+      label: Last Updated By
+      hint: Person who last modified this record
       type: text
       options: []
       required: false
     - id: 24
       name: notes
-      label: Notes
-      hint: null
+      label: Additional Notes
+      hint: Risks, dependencies, environment details, or links to defect tickets
       type: note
       options: []
       required: false
     - id: 25
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Email for questions about this assessment
       type: email
       options: []
       required: false

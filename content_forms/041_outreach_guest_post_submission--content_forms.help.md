@@ -1,25 +1,34 @@
-# outreach-guest-post-submission - Help Guide
+# Guest Post Pitch Submission Form - Help Guide
+
 ## Purpose
-This form is used to submit guest posts for publication on our platform. It collects information about the author, article, and categories of the guest post.
+
+Freelance writers, agency marketers, and subject-matter experts use this form to pitch guest posts for publication on our blog. You'll tell us what the article covers, where editors can read the full draft, which blog sections it fits, and who the byline belongs to. Complete submissions move straight into editorial review; incomplete ones stall until we chase you for details.
 
 ## How To Complete This Form
-1. Fill out the required fields with accurate and relevant information.
-2. Make sure to provide a brief description of the guest post.
-3. Upload any required files (if applicable).
-4. Select the relevant categories for the guest post.
-5. Review and submit the form.
+
+1. Write the **Article Summary** first — if the pitch isn't clear in three sentences, keep refining before submitting.
+2. Put the readable draft behind a shareable link in **Article Link** (open the link to logged-out visitors before submitting).
+3. Choose every applicable **Categories** option so your post lands in front of the right editor.
+4. Finish with your **Author Bio**, website, and headshot so the byline is ready to go.
 
 ## Field-by-Field Explanation
-* **title (Text)** (`guest-post-submission`, **Required**): Enter a title for the guest post that accurately represents its content.
-* **description (Text)** (`description`, **Required**): Provide a brief description of the guest post, summarizing its main points.
-* **author-bio (Text)** (`author-bio`, **Required**): Enter a brief bio of the author, including their name, title, and any relevant credentials.
-* **author-blog (Text)** (`author-blog`, **Optional**): If applicable, provide the URL of the author's blog or website.
-* **email (Email)** (`email`, **Required**): Enter the author's email address for contact purposes.
-* **phone (Text)** (`phone`, **Optional**): Provide the author's phone number, if applicable.
-* **article-link (Text)** (`article-link`, **Required**): Enter a link to the guest post article.
-* **categories (Select Multiple)** (`categories_selected`, **Required**): Choose the relevant categories for the guest post from the list provided.
-* **tags (Text)** (`tags`, **Optional**): Provide additional keywords or tags related to the guest post, separated by commas.
-* **file (Text)** (`file`, **Optional**): If applicable, upload any supporting files or resources for the guest post.
-* **draft (Text)** (`draft`, **Optional**): If you want to draft the article before final submission, enter a draft title and description.
-* **bio-image (Text)** (`bio-image`, **Optional**): Provide a URL or link to the author's profile image.
-* **bio-image** (Note: It seems there is a typo in the YAML, and I assume it should be `bio_image`, not `bio_image`.)
+
+* **Article Title** (`title`, text, required): The headline as you'd like it to appear — editors may tweak it for clarity and SEO.
+* **Article Summary** (`description`, text, required): Two or three sentences on the post's main points and why they fit our readers.
+* **Author Bio** (`author_bio`, text, required): Short bio with your name, role, and credentials, published beneath the post.
+* **Author Website or Portfolio** (`bio_link`, text, optional): Blog, portfolio, or company URL linked from your byline.
+* **Email Address** (`email`, email, required): Where editorial feedback and publication updates are sent.
+* **Phone Number** (`phone`, text, optional): Only if you prefer urgent editorial questions handled by phone.
+* **Article Link** (`article_link`, text, required): Shared Google Doc, Word file, or hosted page where editors can read the full piece.
+* **Categories** (`categories_selected`, select_multiple, required): Every section of our blog the post would fit.
+* **Tags** (`tags`, text, optional): Extra keywords for readers and search, comma-separated.
+* **Supporting Files** (`file`, text, optional): File names or links for images, charts, or screenshots to include.
+* **Draft Notes** (`draft`, text, optional): Status and timing — e.g. complete, in revision, or pitched on spec.
+* **Author Headshot URL** (`bio_image`, text, optional): Link to a professional headshot shown alongside your bio.
+
+## Before Publishing
+
+- Submissions must be original work not published elsewhere; duplicate or spun content is declined without a full review.
+- Editors may edit accepted posts for clarity, house style, and SEO, and may adjust or remove outgoing links — submission does not guarantee publication.
+- Only include images and data you have rights to use, and credit the source of any statistic or quote.
+- Check that your bio, website link, and headshot match exactly how you want your byline to appear; changes after layout are slow to make.

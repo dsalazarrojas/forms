@@ -1,199 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: fort_unit_job_application
+    title: Fort Unit Crew Job Application
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name, matching any ID you would show at a site check-in.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send interview invitations and updates on your application.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_number
-      label: Contact Number
-      hint: null
+      label: Phone Number
+      hint: Optional, but the fastest way to reach you about last-minute interview slots.
       type: text
       options: []
       required: false
     - id: 5
       name: job_title
-      label: Job Title
-      hint: null
+      label: Position Applying For
+      hint: The crew role you want, such as carpenter, scenic painter, or build lead.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: experience
-      label: Experience
-      hint: null
+      label: Relevant Experience Summary
+      hint: A short rundown of your construction, scenic, or live-event experience and roughly how many years.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: job_description
-      label: Job Description
-      hint: null
+      label: Most Recent Role
+      hint: Your latest job title, employer, and the responsibilities most relevant to fort and set building.
       type: text
       options: []
       required: false
     - id: 8
       name: skills
-      label: Skills
-      hint: null
+      label: Skills You Bring
+      hint: Select every area where you can work independently; describe anything unusual in your experience summary.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Carpentry and framing
+      - Set and prop painting
+      - Rigging or work at height
+      - Power tool operation
+      - Scenic fabrication and materials
+      - Event load-in and load-out
+      - Sewing and soft goods
       - Other
       required: false
     - id: 9
       name: work_hours
-      label: Work Hours
-      hint: null
-      type: time
-      options: []
+      label: Weekly Availability
+      hint: When you can realistically be on site during a build week.
+      type: select_one
+      options:
+      - Weekday daytimes
+      - Evenings and weekends
+      - Fully flexible
+      - On-call only
       required: false
     - id: 10
       name: job_type
-      label: Job Type
-      hint: null
-      type: text
-      options: []
+      label: Employment Type Sought
+      hint: The kind of arrangement you are looking for with the crew.
+      type: select_one
+      options:
+      - Full-time
+      - Part-time
+      - Seasonal or event-based
+      - Per-project contract
       required: false
     - id: 11
-      name: job_status
-      label: Job Status
-      hint: null
+      name: over_18
+      label: Are You 18 or Older?
+      hint: Build sites use power tools and rigging that carry a minimum age requirement.
       type: select_one
       options:
-      - active
-      - inactive
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: age
-      label: Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: gender
-      label: Gender
-      hint: null
-      type: select_multiple
-      options:
-      - male
-      - female
-      required: false
-    - id: 15
-      name: job_type_other
-      label: Job Type Other
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 16
-      name: job_status_other
-      label: Job Status Other
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 17
-      name: job_title_other
-      label: Job Title Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: job_type_other_details
-      label: Job Type Other Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: job_status_details
-      label: Job Status Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: job_title_details
-      label: Job Title Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: job_type_2
-      label: Job Type 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 22
-      name: job_status_2
-      label: Job Status 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 23
-      name: job_description_2
-      label: Job Description 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: first_name_2
-      label: First Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: last_name_2
-      label: Last Name 2
-      hint: null
+      name: portfolio_link
+      label: Portfolio or Work Samples Link
+      hint: Optional link to photos of builds you have worked on, an online portfolio, or a credit list.
       type: text
       options: []
       required: false

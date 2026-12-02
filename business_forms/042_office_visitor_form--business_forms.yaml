@@ -1,65 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: office-visitor-form
+    title: Office Visitor Registration Form
     pages:
     - id: 1
-      name: office_visitor_form
-      label: welcome-to-our-office
-      hint: null
+      name: visitor_full_name
+      label: Visitor Full Name
+      hint: Enter your full name as it appears on your photo ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: office_rules
-      label: office-rules
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: covid_19_precautions
-      label: covid-19-precautions
-      hint: null
+      name: visitor_company
+      label: Company or Organization
+      hint: Enter the company or organization you represent, if applicable.
       type: text
       options: []
       required: false
-    - id: 4
-      name: emergency_contact
-      label: emergency-contact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: email
-      label: email
-      hint: null
+    - id: 3
+      name: visitor_email
+      label: Email Address
+      hint: Enter the email where we can send your visitor confirmation.
       type: email
       options: []
       required: false
-    - id: 6
-      name: visitor_info
-      label: visitor-info
-      hint: null
+    - id: 4
+      name: visitor_phone
+      label: Phone Number
+      hint: Enter a mobile number where you can be reached during your visit.
       type: text
       options: []
       required: false
-    - id: 7
-      name: visitor_purpose
-      label: visitor-purpose
-      hint: null
+    - id: 5
+      name: host_name
+      label: Host or Person You Are Visiting
+      hint: Enter the name of the employee or team hosting your visit.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: visit_purpose
+      label: Purpose of Visit
+      hint: Select the primary reason for your visit.
       type: select_one
       options:
-      - Meeting with
-      - Tour
+      - Business Meeting
       - Interview
+      - Site Tour
+      - Delivery or Service Call
       - Other
       required: true
+    - id: 7
+      name: visit_date
+      label: Visit Date
+      hint: Select the date of your visit.
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: visitor_name
-      label: visitor-name
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone we can contact in case of an emergency.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number for your emergency contact.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: acknowledgment
+      label: Visitor Guidelines Acknowledgment
+      hint: Confirm you have read and will follow the office visitor guidelines, including any posted health and safety rules.
+      type: select_one
+      options:
+      - I have read and agree to follow the visitor guidelines
+      - I do not agree
+      required: true
+    - id: 11
+      name: visitor_signature
+      label: Visitor Signature (Type Full Name)
+      hint: Type your full name to confirm the information above is accurate.
       type: text
       options: []
       required: true

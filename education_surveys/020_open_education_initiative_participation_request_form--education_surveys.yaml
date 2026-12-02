@@ -1,107 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: open_education_initiative_participation_request_form
+    title: Open Education Initiative Participation Request
     pages:
     - id: 1
+      name: introduction
+      label: Introduction
+      hint: This form tells the Open Education Initiative team who wants to join, how they want to help, and where to reach them.
+      type: note
+      options: []
+      required: false
+    - id: 2
       name: user_name
-      label: username
-      hint: null
+      label: Full Name
+      hint: Your first and last name so we can address you properly.
       type: text
       options: []
       required: true
-    - id: 2
+    - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: We will email you with next steps about your participation.
       type: email
       options: []
       required: true
-    - id: 3
-      name: participation_method
-      label: participation_method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 4
-      name: participation_education_level
-      label: participation_education_level
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Low
-      required: true
+      name: phone
+      label: Phone Number
+      hint: An optional number we can call if email is not confirmed.
+      type: text
+      options: []
+      required: false
     - id: 5
-      name: participation_education_level_other
-      label: participation_education_level_other
-      hint: null
+      name: institution
+      label: School or Organization
+      hint: The school, university, or organization you belong to, if any.
       type: text
       options: []
       required: false
     - id: 6
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: participation_method
+      label: How Do You Want to Participate?
+      hint: Choose the role you would like to take in the initiative.
+      type: select_one
+      options:
+      - Contribute Course Content
+      - Review and Give Feedback
+      - Translate Materials
+      - Evaluate in My Class
+      required: true
     - id: 7
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
+      name: education_level
+      label: Education Level Covered
+      hint: Pick the level(s) your contribution is aimed at.
+      type: select_multiple
+      options:
+      - Elementary
+      - Middle School
+      - Secondary School
+      - Post-Secondary
+      - Adult Learners
       required: true
     - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 9
-      name: phone
-      label: phone
-      hint: null
+      name: education_level_other
+      label: Other Level
+      hint: Tell us an education level or audience not listed above.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 9
+      name: prior_experience
+      label: Prior Open Education Experience
+      hint: Briefly note any open licenses, remix projects, or open courseware you have worked with before.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: institution
-      label: institution
-      hint: null
+      name: motivation
+      label: Why Do You Want to Join?
+      hint: A short note on what you hope to share or learn through the initiative.
       type: text
       options: []
       required: false
     - id: 11
-      name: question_1
-      label: question_1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: availability
+      label: Availability
+      hint: Tell us roughly how often you can contribute.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - Special Events Only
+      - Flexible
+      required: true
     - id: 12
-      name: question_2
-      label: question_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: question_3
-      label: question_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: question_4
-      label: question_4
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Anything else you want the initiative team to know about your interest.
       type: text
       options: []
       required: false

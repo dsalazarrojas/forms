@@ -1,87 +1,92 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Corporate Expense Disclosure Consent Form
     pages:
     - id: 1
-      name: form_title
-      label: Corporate Expense Disclosure Consent Form
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it appears on company records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: Business Forms
-      hint: null
+      name: employee_title
+      label: Job Title
+      hint: Enter your current position, if applicable.
       type: text
       options: []
       required: false
     - id: 3
-      name: form_description
-      label: Corporate Expense Disclosure Consent Form
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department you work in, if applicable.
       type: text
       options: []
       required: false
     - id: 4
-      name: form_instructions
-      label: Use the Corporate Expense Disclosure Consent Form from Jotform to capture
-        employee consent for reviewing and sharing business expenses.
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Enter the name of the manager associated with this review, if any.
       type: text
       options: []
       required: false
     - id: 5
-      name: form_capture_expenses
-      label: Capture employee consent for reviewing and sharing business expenses.
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: disclosure_reason
+      label: Reason for This Review
+      hint: Choose why your expense records are being reviewed and shared.
+      type: select_one
+      options:
+      - Expense Reimbursement Review
+      - Internal Audit
+      - Compliance or Investigation
+      - Other
+      required: true
     - id: 6
-      name: form_1
-      label: Employee Name
-      hint: null
+      name: expense_period
+      label: Expense Period Covered
+      hint: Enter the date range covered, for example Jan 1 – Mar 31, 2026.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: form_1
-      label: Employee Title
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: information_shared
+      label: Information That May Be Shared
+      hint: Select the categories of information you understand may be reviewed and shared.
+      type: select_multiple
+      options:
+      - Receipts and itemized expense details
+      - Vendor and travel information
+      - Approvals and justifications
+      - Payment and card details
+      required: true
     - id: 8
-      name: form_1
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_decision
+      label: Consent Decision
+      hint: Confirm whether you agree to the disclosure described above.
+      type: select_one
+      options:
+      - 'Yes, I Consent to This Disclosure'
+      - 'No, I Do Not Consent'
+      required: true
     - id: 9
-      name: form_1
-      label: Manager Name
-      hint: null
+      name: signature
+      label: Employee Signature
+      hint: Type your full name to sign this consent. Only sign if you agree with the terms above.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: form_1
-      label: Manager Title
-      hint: null
+      name: date_signed
+      label: Date Signed
+      hint: Select the date you are signing this consent.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: notes
+      label: Additional Notes
+      hint: Add anything else the reviewer should know about this consent, if needed.
       type: text
       options: []
       required: false

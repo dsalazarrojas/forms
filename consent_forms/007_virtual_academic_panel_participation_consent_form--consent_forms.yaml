@@ -1,71 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: virtual_academic_panel_participation_consent_form
+    title: Virtual Academic Panel Participation Consent Form
     pages:
     - id: 1
       name: participant_information
-      label: Participant Information
-      hint: null
+      label: Full Name
+      hint: Your name as you want it to appear on the panel roster and attendee materials.
       type: text
       options: []
       required: true
     - id: 2
       name: purpose_of_event
-      label: Purpose of the Event
-      hint: null
+      label: Affiliation and Title
+      hint: University, department, or organization you represent, plus your role.
       type: text
       options: []
       required: true
     - id: 3
       name: format_of_event
-      label: Format of the Event
-      hint: null
+      label: Panel Format
+      hint: The session format you are agreeing to take part in.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Live video panel with audience Q&A
+      - Pre-recorded panel
+      - Hybrid (in person plus video)
+      required: true
     - id: 4
       name: expected_outcome
-      label: Expected Outcome
-      hint: null
-      type: number
-      options: []
+      label: What do you hope to gain from participating?
+      hint: Helps the moderator tailor questions and introductions.
+      type: select_one
+      options:
+      - Sharing my published research
+      - Networking with peers in my field
+      - Professional development or CV credit
+      - Recruiting participants for a study
       required: true
     - id: 5
       name: participant_consent
-      label: Participant Consent
-      hint: null
-      type: text
-      options: []
+      label: Do you agree to participate in this panel as described?
+      hint: Covers the topic, time commitment, and the event code of conduct.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
       name: contact_information
-      label: Contact Information
-      hint: null
+      label: Phone Number
+      hint: For day-of-event coordination only. Optional if email is enough.
       type: text
       options: []
-      required: true
+      required: false
     - id: 7
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: The session link, schedule, and any format changes are sent here.
       type: email
       options: []
       required: true
     - id: 8
       name: notes
-      label: Notes
-      hint: null
+      label: About Your Consent
+      hint: Submitting this form records your agreement to participate, to the recording terms below, and to the panel code of conduct. Contact the organizer with questions before submitting.
       type: note
       options: []
       required: false
     - id: 9
       name: additional_comments
-      label: Additional Comments
-      hint: null
+      label: Accessibility Needs or Comments
+      hint: Captions, sign language interpretation, timing conflicts, or anything else the organizers should know.
       type: text
       options: []
       required: false
+    - id: 10
+      name: recording_consent
+      label: May the panel be recorded and shared afterward?
+      hint: Recordings may be posted on the organizer's website and public channels.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: contact_publication_consent
+      label: May we publish your name and affiliation in event materials?
+      hint: For example the program page, posters, and post-event summaries.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: signature_date
+      label: Date of Signature
+      hint: The date you submit this consent. The submission timestamp is recorded as well.
+      type: date
+      options: []
+      required: true

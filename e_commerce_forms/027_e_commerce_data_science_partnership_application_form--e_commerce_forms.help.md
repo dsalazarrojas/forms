@@ -1,31 +1,34 @@
-# e_commerce_data_science_partnership_application_form - Help Guide
+# E-Commerce Data Science Partnership Application - Help Guide
+
 ## Purpose
-The e_commerce_data_science_partnership_application_form is a document used to collect information from partners interested in collaborating with your organization for e-commerce data science projects. This form helps to gather essential details about the partner, their product, and the partnership request.
+This form collects proposals from companies that want to collaborate with our e-commerce team on data science projects such as customer segmentation, demand forecasting, or pricing optimization. It is intended for business contacts — founders, analysts, product managers — who can speak for their organization. We gather your contact details, a description of your business, and the goals of the proposed collaboration so our partnerships team can evaluate the fit. Applications are reviewed by people, so concrete details help more than length.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Review the form carefully and ensure you have all the necessary information before submitting.
-2. Fill in the required fields with accurate and up-to-date information.
-3. Choose the correct options for each field according to your circumstances.
-4. Submit the form once you have completed all the necessary fields.
+1. Enter your name, email, and company details so we know who is applying.
+2. Choose the partnership type that best matches your proposal.
+3. Describe your product or service and what you want the partnership to achieve.
+4. Add an optional timeline and links to supporting material, then submit.
 
 ## Field-by-Field Explanation
-* **Contact Info** (`contact_info`, text, required: false): Please provide your name and contact information, including email and phone number.
-* **Partnership Details** (`partnership_details`, text, required: false): Describe your partnership proposal, including the project idea, goals, and expectations.
-* **Product Info** (`product_info`, text, required: false): Provide a brief description of your product or service.
-* **Data Science Partners** (`data_science_partners`, select_one, required: false): Choose one or more of our data science partner(s) you are interested in partnering with.
-* **Data Science Partnership Form Submission** (`data_science_partnership_form_submission`, note, required: false): This field is used for any additional comments or information about your partnership proposal.
-* **Email** (`email`, email, required: false): Please provide your email address for communication purposes.
-* **Phone** (`phone`, text, required: false): Provide your phone number for contact purposes.
-* **Date Submitted** (`date_submitted`, date, required: false): The date and time the form was submitted.
-* **Time Submitted** (`time_submitted`, time, required: false): The time the form was submitted.
-* **Submitted By** (`submitted_by`, select_multiple, required: false): Choose who submitted the form.
-* **Submitter** (`submitter`, text, required: false): Please provide your name and title.
-* **Form Comments** (`form_comments`, text, required: false): Additional comments or information about your submission.
-* **Form Attachment** (`form_attachment`, text, required: false): An optional attachment or document to support your partnership proposal.
-* **Submitter Email** (`submitter_email`, email, required: false): The submitter's email address.
-* **Submitter Phone** (`submitter_phone`, text, required: false): The submitter's phone number.
-* **Submitter Address** (`submitter_address`, text, required: false): The submitter's address.
 
-Please make sure to fill out all the necessary fields and provide accurate information to ensure a smooth and effective partnership process.
+* **Full Name** (Full_name, text, *): The person we should contact about this application.
+* **Email Address** (Email_address, email, *): We'll use this address for all communication about your proposal.
+* **Phone Number** (Phone_number, text, ): Optional — useful if we need to schedule a call quickly.
+* **Company or Organization Name** (Company_or_Organization_Name, text, *): The business applying for the partnership.
+* **Company Website** (Company_Website, text, ): Optional — a URL where we can learn about your business.
+* **Your Role** (Your_Role, select one, ): Pick the option closest to your position at the company.
+* **Partnership Type** (Partnership_Type, select one, *): Choose the collaboration model that best fits your proposal.
+* **Product or Service Description** (Product_or_Service_Description, text, *): Briefly describe what your company sells or does, including platforms and markets served.
+* **Partnership Goals** (Partnership_Goals, text, *): Describe your project idea, the goals you want to reach, and what you expect from us.
+* **Desired Timeline** (Desired_Timeline, select one, ): When would you want the collaboration to start?
+* **Supporting Materials Link** (Supporting_Materials_Link, text, ): Optional — share a link to a deck, case study, or documentation (do not upload confidential files).
+* **Additional Comments** (Additional_Comments, text, ): Anything else we should know about your proposal.
+
+Note: The fields marked with \* are required to be filled out. The fields without \* are optional.
+
+## Before Publishing
+- Publish your review process and typical response time somewhere visible — applicants will ask, and this form doesn't commit you to any timeline.
+- Tell applicants not to include confidential data, customer records, or trade secrets in this form; anything sensitive belongs under NDA after initial contact.
+- Decide how long unsuccessful applications are retained and whether they're reused for future opportunities, and say so in your privacy notice.
+- Make clear that submitting this form does not create a partnership, contract, or exclusive negotiation obligation on either side.
+- If you route applications by Partnership Type, confirm each category maps to a real internal owner before launch.

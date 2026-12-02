@@ -1,50 +1,32 @@
-<thinking>
-# Special Bundle Registration - Help Guide
+# Special Bundle Registration Form - Help Guide
 
 ## Purpose
-This form is for registering a special bundle, which is a collection of related items or events. The purpose of this form is to gather information about the bundle, including its details and participants.
+The Special Bundle Registration Form lets customers sign up for a discounted or themed bundle of products, services, or event sessions offered together for a limited time. It is used by participants to reserve their spot, specify the bundle they want, and provide contact and group details. Organizers use the information to confirm registrations, manage capacity, and communicate pickup or participation instructions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the required fields: First name, Last name, Email, Phone, Address, City, State, Zip, Date, Time, and Event info. These fields are marked as "required" and cannot be left blank.
-2. Select the relevant options for Promotion type.
-3. Add any additional information in the Additional info field.
-4. Select the relevant options for Participant group and Participant status.
-5. Enter the participant count.
-6. Select the relevant options for Participant size.
-7. Enter any participant notes, if necessary.
-8. Select the relevant options for Participant status 2 (if applicable).
-9. Enter the participant info.
-10. Enter the participant count 2 (if applicable).
-11. Select the relevant options for Event info (if applicable).
+1. Enter your name, email, and phone so confirmations can reach you.
+2. Select the bundle you want and your preferred participation date.
+3. Enter the number of participants and list any additional names.
+4. Add special requirements, a promo code if you have one, and how you heard about the bundle, then agree to the terms and submit.
 
 ## Field-by-Field Explanation
+* **First Name** (`first_name`, text, required): Your given name.
+* **Last Name** (`last_name`, text, required): Your family name.
+* **Email Address** (`email`, email, required): For confirmation and bundle details.
+* **Phone Number** (`phone`, text, required): For updates about the registration.
+* **Bundle You Are Registering For** (`bundle_selection`, select_one, required): Starter, Family, Premium, Event Plus, or Custom Bundle.
+* **Preferred Participation Date** (`participation_date`, date, required): Date you plan to use or collect the bundle.
+* **Number of Participants** (`participant_count`, number, required): Total people including yourself.
+* **Names of Additional Participants** (`participant_names`, text, optional): List others or write None.
+* **Special Requirements or Requests** (`special_requirements`, text, optional): Dietary, accessibility, or other needs.
+* **Promo or Discount Code** (`promo_code`, text, optional): Code if you have one.
+* **How did you hear about this bundle?** (`how_heard`, select_one, optional): Channel where you discovered the offer.
+* **Terms Agreement** (`terms_agreement`, select_one, required): Confirm you agree to the terms and conditions.
 
-* **First name** (`First name`, `text`, required): Enter your first name.
-* **Last name** (`Last name`, `text`, required): Enter your last name.
-* **Email** (`Email`, `email`, required): Enter your email address.
-* **Phone** (`Phone`, `text`, required): Enter your phone number.
-* **Address** (`Address`, `text`, required): Enter your address.
-* **City** (`City`, `text`, required): Enter the city.
-* **State** (`State`, `text`, required): Enter the state.
-* **Zip** (`Zip`, `text`, required): Enter the zip code.
-* **Date** (`Date`, `date`, required): Enter the date in the format MM/DD/YYYY.
-* **Time** (`Time`, `time`, required): Enter the time in the format HH:MM:SS.
-* **Additional info** (`Additional info`, `note`, optional): Enter any additional information about the bundle.
-* **Promotion type** (`Promotion type`, `select_multiple`, required): Select the promotion type (Option A, Option B, or Option C).
-* **Promo code** (`Promo code`, `text`, optional): Enter a promo code (if applicable).
-* **Event info** (`Event info`, `text`, optional): Enter information about the event.
-* **Participant info** (`Participant info`, `text`, required): Enter participant information.
-* **Participant count** (`Participant count`, `number`, required): Enter the participant count.
-* **Participant group** (`Participant group`, `select_one`, required): Select the participant group (Option 1, Option 2, or Option 3).
-* **Participant size** (`Participant size`, `select_multiple`, required): Select the participant size (Option X, Option Y, or Option Z).
-* **Participant status** (`Participant status`, `select_multiple`, required): Select the participant status (Option 1, Option 2, or Option 3).
-* **Participant notes** (`Participant notes`, `text`, optional): Enter any participant notes.
-* **Participant status 2** (`Participant status 2`, `select_multiple`, optional): Select the participant status 2 (Option A, Option B, or Option C).
-* **Participant info** (`Participant info`, `text`, required): Enter participant information.
-* **Participant count 2** (`Participant count 2`, `number`, optional): Enter the participant count 2.
-* **Event info** (`Event info`, `text`, optional): Enter information about the event.
-* **Participant status 3** (`Participant status 3`, `select_multiple`, optional): Select the participant status 3 (Option 1, Option 2, or Option 3).
+## Tips
+* Double-check the bundle name and date before submitting — popular bundles fill quickly and dates may be limited.
+* List all participant names exactly as they should appear on tickets or vouchers.
+* Enter a promo code before submitting; codes usually cannot be applied retroactively.
 
-Note: Some fields are marked as "optional" but are still required for a successful submission.
+## Before publishing
+Replace the example bundle names with your real offerings, prices, availability, and terms, and link to the full terms and conditions before publishing — registration does not guarantee availability until you confirm it. Keep promo-code validation outside this form and handle payment separately via a secure processor; do not collect card numbers through the form. Store contact and participant data access-controlled and retain it only as long as needed for the bundle fulfillment period defined in your policy.

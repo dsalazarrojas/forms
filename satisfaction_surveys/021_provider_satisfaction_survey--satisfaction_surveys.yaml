@@ -1,78 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: provider_satisfaction_survey
+    title: Service Provider Satisfaction Survey
     pages:
     - id: 1
-      name: provider_satisfaction_survey_page1
-      label: provider_satisfaction_survey_page1
-      hint: null
+      name: introduction
+      label: Thank you for taking a moment to rate your experience with our team. Your honest feedback helps us understand what we are doing well and where we should focus our improvement efforts.
+      hint: The survey takes about two minutes. Your ratings are anonymous unless you choose to share your contact details at the end.
       type: note
       options: []
-      required: false
+      required: true
     - id: 2
-      name: provider_satisfaction_survey_page2
-      label: what_do_you_like
-      hint: null
+      name: what_you_liked
+      label: What did you like most about your experience?
+      hint: Optional. Be specific where you can, for example the staff, the response time, or the quality of the work.
       type: text
       options: []
       required: false
     - id: 3
-      name: provider_satisfaction_survey_page2
-      label: what_do_you_dont_like
-      hint: null
+      name: what_you_disliked
+      label: What did you like least about your experience?
+      hint: Optional. Share anything that fell short so we can address it directly.
       type: text
       options: []
       required: false
     - id: 4
-      name: provider_satisfaction_survey_page3
-      label: what_improvement
-      hint: null
+      name: improvement_suggestion
+      label: What is one thing we could do better?
+      hint: Optional. A single concrete suggestion is more useful than a general statement.
       type: text
       options: []
       required: false
     - id: 5
-      name: provider_satisfaction_survey_page3
-      label: would_you_recommend
-      hint: null
+      name: recommend_provider
+      label: How likely are you to recommend our service to others?
+      hint: Choose the option that best matches how you would describe us to a friend or colleague.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
+      - Extremely likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Extremely unlikely
+      required: true
     - id: 6
-      name: provider_satisfaction_survey_page3
-      label: would_you_recommend
-      hint: null
-      type: select_multiple
+      name: service_rating
+      label: Overall, how would you rate the quality of the service you received?
+      hint: Pick the single rating that best reflects your experience.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
+      - Excellent
+      - Very Good
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 7
-      name: provider_satisfaction_survey_page4
-      label: additional_comments
-      hint: null
-      type: note
-      options: []
+      name: response_time_rating
+      label: How satisfied were you with how quickly we responded?
+      hint: Optional. Consider how soon you heard back when you first reached out.
+      type: select_one
+      options:
+      - Very satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Dissatisfied
       required: false
     - id: 8
-      name: provider_satisfaction_survey_page4
-      label: email
-      hint: null
-      type: email
+      name: additional_comments
+      label: Anything else you would like to share about your experience?
+      hint: Optional. Use this space for any feedback that did not fit the questions above.
+      type: text
       options: []
       required: false
     - id: 9
-      name: provider_satisfaction_survey_page4
-      label: phone
-      hint: null
-      type: text
+      name: contact_email
+      label: Email address if we may follow up with you
+      hint: Optional. Only provide this if you are happy for us to contact you about your feedback.
+      type: email
       options: []
       required: false

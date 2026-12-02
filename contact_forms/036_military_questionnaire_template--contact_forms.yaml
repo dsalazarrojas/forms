@@ -12,75 +12,83 @@
 inputSchema:
   type: object
   properties:
-    title: military_questionnaire_template
+    title: Military Service Member Questionnaire
     pages:
     - id: 1
       name: contact_info
-      label: Contact Info
-      hint: null
+      label: Full Name
+      hint: Your full legal name as it appears on your service records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: service_member_info
-      label: Service Member Info
-      hint: null
+      label: Branch of Service
+      hint: For example Army, Navy, Air Force, Marine Corps, Space Force, Coast Guard, or National Guard.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_info_2
-      label: Contact Info 2
-      hint: null
+      label: Rank or Pay Grade
+      hint: Your current or final rank, such as SGT or O-3.
       type: text
       options: []
       required: false
     - id: 4
       name: contact_info_3
-      label: Contact Info 3
-      hint: null
-      type: text
+      label: Years of Service
+      hint: Total years served, including active and reserve time.
+      type: number
       options: []
       required: false
     - id: 5
       name: contact_info_4
-      label: Contact Info 4
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Duty Status
+      hint: Which best describes your current status?
+      type: select_one
+      options:
+      - Active Duty
+      - Reserve
+      - National Guard
+      - Veteran
+      - Retired
+      required: true
     - id: 6
       name: contact_info_5
-      label: Contact Info 5
-      hint: null
-      type: text
+      label: Email Address
+      hint: We will send your confirmation and any follow-up questions here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 7
       name: contact_info_6
-      label: Contact Info 6
-      hint: null
+      label: Phone Number
+      hint: Include country code if outside the United States.
       type: text
       options: []
       required: false
     - id: 8
       name: contact_info_7
-      label: Contact Info 7
-      hint: null
-      type: text
-      options: []
+      label: Preferred Contact Method
+      hint: How would you like us to reach you?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Mail
       required: false
     - id: 9
       name: contact_info_8
-      label: Contact Info 8
-      hint: null
+      label: Mailing Address
+      hint: Only needed if you prefer mail or we ship materials to you.
       type: text
       options: []
       required: false
     - id: 10
       name: contact_info_9
-      label: Contact Info 9
-      hint: null
+      label: Additional Information
+      hint: Anything else you would like us to know, such as relevant experience or questions about our program.
       type: text
       options: []
       required: false

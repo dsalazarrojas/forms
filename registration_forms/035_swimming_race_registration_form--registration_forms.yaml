@@ -12,33 +12,127 @@
 inputSchema:
   type: object
   properties:
-    title: swimming_race_registration_form
+    title: Swimming Race Registration Form
     pages:
     - id: 1
-      name: registration_details
-      label: Registration Details
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Enter the swimmer's full legal name as it should appear on the start list
       type: text
       options: []
       required: true
     - id: 2
-      name: registration_details
-      label: Emergency Contact Information
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select the swimmer's date of birth for age-group placement
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: swimmer_details
-      label: Swimmer Details
-      hint: null
+      name: gender_category
+      label: Gender Category
+      hint: Select the competition category as listed in the event rules
+      type: select_one
+      options:
+      - Female
+      - Male
+      - Open
+      - Prefer not to say
+      required: true
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email for race confirmation and updates
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number for race-day contact
       type: text
       options: []
       required: true
-    - id: 4
-      name: registration_details
-      label: Payment Information
-      hint: null
+    - id: 6
+      name: race_event
+      label: Race Event
+      hint: Select the event you are entering
+      type: select_one
+      options:
+      - 50m Freestyle
+      - 100m Freestyle
+      - 200m Freestyle
+      - 50m Backstroke
+      - 100m Backstroke
+      - 50m Breaststroke
+      - 100m Butterfly
+      - Open Water 1km
+      required: true
+    - id: 7
+      name: age_group
+      label: Age Group
+      hint: Confirm your age group or select Not sure and we will assign it
+      type: select_one
+      options:
+      - Under 12
+      - 12-14
+      - 15-17
+      - 18-29
+      - 30-39
+      - 40-49
+      - 50 and over
+      - Not sure
+      required: true
+    - id: 8
+      name: club_or_team
+      label: Club or Team (if any)
+      hint: Enter your club name or leave blank if unaffiliated
       type: text
+      options: []
+      required: false
+    - id: 9
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone we can contact on race day
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter their phone number
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: medical_notes
+      label: Medical Conditions or Allergies
+      hint: List any conditions our safety team should know about, or write None
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: photo_consent
+      label: Photo and Video Consent
+      hint: Select whether you consent to event photos or video that may include you
+      type: select_one
+      options:
+      - Yes, I consent
+      - No, I do not consent
+      required: true
+    - id: 13
+      name: waiver_acknowledgment
+      label: Waiver Acknowledgment
+      hint: Confirm you have read the event waiver and agree to its terms
+      type: select_one
+      options:
+      - I have read and agree to the event waiver
+      - I do not agree
+      required: true
+    - id: 14
+      name: registration_date
+      label: Registration Date
+      hint: Select today's date
+      type: date
       options: []
       required: true

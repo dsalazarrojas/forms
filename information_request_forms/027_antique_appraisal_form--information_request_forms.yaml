@@ -213,7 +213,7 @@ inputSchema:
       options:
       - Yes, within 5 years
       - Yes, over 5 years ago
-      - 'False'
+      - 'No'
       - Unknown
       required: true
     - id: 24
@@ -233,7 +233,7 @@ inputSchema:
     - id: 26
       name: valuation_section
       label: -- Valuation --
-      hint: null
+      hint: The appraiser's estimated values and the basis for them.
       type: note
       options: []
       required: false
@@ -314,5 +314,5 @@ inputSchema:
       type: select_one
       options:
       - Yes, acknowledged
-      - Other
+      - No, not acknowledged
       required: true

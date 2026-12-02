@@ -1,107 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: information_systems_concepts_quiz
+    title: Information Systems Concepts Quiz
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: note
+      name: participant_name
+      label: Participant Name
+      hint: Enter your full name as you want it to appear on the quiz record
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: information_systems_concept
-      label: What is information systems?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: participant_email
+      label: Email Address
+      hint: Enter the email where your quiz results should be sent
+      type: email
+      options: []
       required: true
     - id: 3
-      name: systems_analysis_and_design
-      label: What is systems analysis and design?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: intro_note
+      label: Quiz Instructions
+      hint: Read each question carefully and select the best answer; all quiz questions require a response
+      type: note
+      options: []
+      required: false
     - id: 4
-      name: systems_development
-      label: What is systems development?
-      hint: null
+      name: what_is_is
+      label: What is an information system?
+      hint: Select the definition that best describes an information system
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - A combination of hardware, software, data, people, and processes that collects and distributes information
+      - Only the physical computer hardware
+      - A single software application such as a word processor
+      - A type of computer network cable
       required: true
     - id: 5
-      name: systems_thinking
-      label: What is systems thinking?
-      hint: null
+      name: systems_analysis_design
+      label: What is systems analysis and design?
+      hint: Choose the description that best fits systems analysis and design
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - The process of studying, designing, and building an information system to meet business needs
+      - Only writing code without any planning
+      - Only buying hardware for an office
+      - Deleting old files from a computer
       required: true
     - id: 6
-      name: systems_concepts
-      label: What are some key information systems concepts?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: key_characteristics
-      label: What are some key characteristics of information systems?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: systems_lifecycle
-      label: What is the systems lifecycle?
-      hint: null
+      name: systems_development
+      label: What is systems development?
+      hint: Select the best definition of systems development
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - The full lifecycle of creating and deploying a system, from planning through implementation
+      - Simply turning a computer on and off
+      - Only designing a logo for the system
+      - Backing up personal photos
+      required: true
+    - id: 7
+      name: systems_thinking
+      label: What is systems thinking?
+      hint: Choose the answer that best defines systems thinking
+      type: select_one
+      options:
+      - A holistic approach that considers how parts of a system interact and influence each other
+      - Thinking only about a single part in isolation
+      - Memorizing computer commands
+      - A method for repairing hardware
+      required: true
+    - id: 8
+      name: sdlc_phases
+      label: Which phases are part of the Systems Development Life Cycle (SDLC)?
+      hint: Select the most complete and accurate set of phases
+      type: select_one
+      options:
+      - Planning, Analysis, Design, Implementation, Maintenance
+      - Buying, Selling, Marketing only
+      - Typing, Printing, Filing only
+      - Input, Output only
       required: true
     - id: 9
       name: systems_architecture
-      label: What is the systems architecture?
-      hint: null
+      label: What does systems architecture describe?
+      hint: Select the best description of systems architecture
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - The overall structure, components, and relationships of a system
+      - The color scheme of a website
+      - The physical weight of a server
+      - The number of employees in a company
       required: true
     - id: 10
       name: systems_deployment
       label: What is systems deployment?
-      hint: null
+      hint: Choose the definition that best fits deployment
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - The process of installing, configuring, and making a system available for use
+      - Writing the first draft of a document
+      - Unplugging all computers
+      - Conducting a fire drill
       required: true
     - id: 11
       name: systems_maintenance
       label: What is systems maintenance?
-      hint: null
+      hint: Select the best description of systems maintenance
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Ongoing support, bug fixes, and enhancements after a system is in use
+      - Building a system for the first time only
+      - Shutting a system down permanently
+      - Replacing the office furniture
       required: true
     - id: 12
       name: systems_evaluation
       label: What is systems evaluation?
-      hint: null
+      hint: Choose the best description of systems evaluation
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Assessing a system's performance, usability, and value against its goals
+      - Counting how many computers are in a room
+      - Choosing a desktop wallpaper
+      - Measuring the length of a cable
       required: true
+    - id: 13
+      name: key_characteristics
+      label: Which are key characteristics of a good information system?
+      hint: Select all characteristics that apply to a well-designed information system
+      type: select_multiple
+      options:
+      - Accurate and reliable data
+      - Timely and accessible information
+      - Secure and maintainable
+      - Relevant to user needs
+      required: false
+    - id: 14
+      name: additional_comments
+      label: Additional Comments or Questions
+      hint: Optionally share any questions about the quiz topics you would like to discuss
+      type: text
+      options: []
+      required: false

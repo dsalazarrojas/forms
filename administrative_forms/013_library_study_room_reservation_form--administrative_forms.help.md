@@ -1,29 +1,34 @@
-# library_study_room_reservation_form - Help Guide
+# Library Study Room Reservation Form — Help Guide
+
 ## Purpose
-The library study room reservation form is designed for library staff to manage study room reservations. This form allows staff to collect and store information about users' study room reservations, ensuring accurate and efficient management of study room bookings.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
+This form lets library patrons request a study room for a specific date and time. It is used by students, researchers, and community members to reserve quiet or group study spaces and by library staff to manage capacity fairly. It collects the requester's contact information, room preference, date and time, group size, and any accessibility or equipment needs.
 
-1. Enter your name
-2. Select the start and end dates of your reservation
-3. Choose the start and end times of your reservation
-4. Select the study room(s) you wish to reserve
-5. Optional: Enter any additional details about your reservation (if needed)
+## How to Complete This Form
+
+1. Enter your full name, email, and optionally a phone number for day-of updates.
+2. Choose your preferred study room, the reservation date, and the start and end times.
+3. Enter how many people will use the room and, if relevant, the purpose of your visit and any additional requests for staff.
 
 ## Field-by-Field Explanation
-- **proctors** (text, optional): Please enter your name as it appears on your ID or library card.
-- **name** (text, optional): Enter your full name.
-- **start_date** (date, optional): Select the start date of your reservation.
-- **end_date** (date, optional): Select the end date of your reservation.
-- **study_room** (select multiple, optional): Choose the study room(s) you wish to reserve (Room 1, Room 2, Room 3).
-- **end_time** (time, optional): Select the end time of your reservation.
-- **start_time** (time, optional): Select the start time of your reservation.
-- **room_booking_duration** (number, optional): Enter the duration of your booking (in hours).
-- **notes** (note, optional): Enter any additional details about your reservation (if needed).
-- **email** (email, optional): Enter your email address for contact purposes (if needed).
+
+* **Full Name** (`full_name`, text, required): Name on your library card or ID for check-in.
+* **Email Address** (`email`, email, required): Where confirmation and updates are sent.
+* **Phone Number** (`phone`, text, optional): For day-of contact if room assignment changes.
+* **Preferred Study Room** (`study_room`, select_one, required): Room 1 (quiet, 1–2 people), Room 2 or 3 (group, 3–6), or any available room.
+* **Reservation Date** (`reservation_date`, date, required): Date you need the room.
+* **Start Time** (`start_time`, time, required): Reservation start time.
+* **End Time** (`end_time`, time, required): Reservation end time.
+* **Number of People** (`group_size`, number, required): Expected headcount — helps staff assign the right room.
+* **Purpose of Visit** (`purpose`, text, optional): e.g., individual study, group project, tutoring.
+* **Additional Requests** (`notes`, text, optional): Accessibility needs, equipment, or other notes.
 
 ## Tips
-- If you are unsure about any field, please do not hesitate to contact library staff for assistance.
-- If you need to cancel or modify your reservation, please contact library staff directly.
-- This form is intended for internal use, so please do not share it with external users.
+
+* Submit one form per visit; if you need recurring bookings, check whether the library limits how far in advance you can book.
+* Arrive on time — rooms may be released to waitlisted patrons after a short grace period.
+* Keep group size within the room's capacity so staff do not need to reassign you on arrival.
+
+## Before Publishing
+
+Update the room list, capacity, maximum booking length, and opening hours to match your actual library — do not publish placeholder rooms that patrons cannot find in the building. Make the confirmation workflow clear (automatic confirmation vs. staff approval) so patrons know whether submitting the form guarantees a room. Post your cancellation, no-show, and waitlist policies alongside the form, and store contact information only for reservation purposes in line with your privacy policy. Display accurate contact details for staff assistance if a patron needs to change or cancel.

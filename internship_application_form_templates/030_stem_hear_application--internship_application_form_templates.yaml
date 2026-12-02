@@ -1,175 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: stem_hear_application
+    title: STEM Internship Application
     pages:
     - id: 1
-      name: application_form
-      label: Application Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full legal name as it should appear on the application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: application_type
-      label: application_type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: email
-      label: Email
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Where the internship program will send application updates.
       type: email
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: phone_number
       label: Phone Number
-      hint: null
+      hint: A number where you can be reached about your application.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: application_type
+      label: Application Type
+      hint: Which type of internship you are applying for.
+      type: select_one
+      options:
+      - Summer Internship
+      - Semester Internship
+      - Research Internship
+      - Other
+      required: true
+    - id: 5
+      name: education
+      label: Education
+      hint: Your current or most recent school, degree, field of study, and expected graduation date.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: application_deadline
-      label: Application Deadline
-      hint: Date in YYYY-MM-DD format
-      type: date
+      name: work_experience
+      label: Work Experience
+      hint: Relevant jobs or roles you have held, with dates and what you did.
+      type: text
       options: []
       required: false
     - id: 7
-      name: application_status
-      label: Application Status
-      hint: null
-      type: select_one
-      options:
-      - Status 1
-      - Status 2
-      - Status 3
+      name: project_work
+      label: Project Work
+      hint: School or personal projects that show your technical skills.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: application_type
-      label: Application Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: skills
+      label: Relevant Skills
+      hint: Technical and professional skills that fit the internship you are applying for.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: submit
-      label: Submit
-      hint: null
+      name: language_proficiency
+      label: Language Proficiency
+      hint: Languages you speak and your level in each, if relevant to the role.
       type: text
       options: []
       required: false
     - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: personal_statement
+      label: Personal Statement
+      hint: Why you want this internship, what you hope to learn, and what you can contribute.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: resume
-      label: Resume
-      hint: null
+      name: references
+      label: References
+      hint: Names and contact details of one or two people who can speak to your work or studies.
       type: text
       options: []
       required: false
     - id: 12
-      name: references
-      label: References
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: work_experience
-      label: Work Experience
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: education
-      label: Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: skills
-      label: Skills
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: project_work
-      label: Project Work
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: personal_statement
-      label: Personal Statement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: language_proficiency
-      label: Language Proficiency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: motivation
-      label: Motivation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: resume_attachment
-      label: Resume Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: cover_letter_attachment
-      label: Cover Letter Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: transcript_attachment
-      label: Transcript Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: application_attachment
-      label: Application Attachment
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the selection team should know about your application.
       type: text
       options: []
       required: false

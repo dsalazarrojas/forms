@@ -1,94 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_maintenance_partner_contact_form
+    title: Equipment Maintenance Partner Contact Form
     pages:
     - id: 1
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Partner Company Name
+      hint: The legal or trading name of the maintenance partner business you are registering.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: partner_form
-      label: Partner Form
-      hint: null
+      label: Service Area
+      hint: Cities, regions, or sites this partner covers, for example "greater Austin area" or "plant 2 only".
       type: text
       options: []
       required: false
     - id: 3
       name: contact_person
       label: Contact Person
-      hint: Name of contact person.
+      hint: Full name of the main person to contact for scheduling and quotes.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Best daytime phone number for the contact person, including country or area code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Email address used for work orders and service confirmations.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: contact_address
       label: Contact Address
-      hint: null
+      hint: Street address of the partner's office or workshop.
       type: text
       options: []
       required: false
     - id: 7
       name: service_coverage
       label: Service Coverage
-      hint: Please select the services offered by this partner.
+      hint: Tick every kind of service this partner provides.
       type: select_multiple
       options:
-      - Maintenance
-      - Repair
-      - Both
+      - Preventive Maintenance
+      - Emergency Repair
+      - Scheduled Repair
+      - Equipment Installation
+      - Inspections And Audits
       required: false
     - id: 8
       name: availability
-      label: Availability
-      hint: null
+      label: Next Available Date
+      hint: The earliest date the partner said they could take on new work orders.
       type: date
       options: []
       required: false
     - id: 9
       name: availability_notes
       label: Availability Notes
-      hint: null
+      hint: Any scheduling constraints worth knowing, such as weekday-only visits or minimum notice periods.
       type: note
       options: []
       required: false
     - id: 10
       name: submission_status
       label: Submission Status
-      hint: null
+      hint: Where this registration stands in your vetting process right now.
       type: select_one
       options:
       - Pending
+      - Under Review
       - Approved
-      required: false
+      required: true
     - id: 11
       name: additional_notes
-      label: Additional Notes
-      hint: null
+      label: Specializations
+      hint: Equipment brands or machine classes this partner specializes in, if any.
       type: text
       options: []
       required: false
     - id: 12
       name: notes
-      label: Notes
-      hint: null
+      label: Internal Notes
+      hint: Anything your own team should remember when working with this partner, such as preferred payment terms.
       type: text
       options: []
       required: false

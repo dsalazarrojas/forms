@@ -1,59 +1,31 @@
-# reuse_and_refill_program_application_form - Help Guide
+# Reuse and Refill Program Application - Help Guide
+
 ## Purpose
-This form is used to gather information for the re-use and refill program application. It is intended for business owners or individuals who wish to participate in this program.
+
+This form lets business owners apply to join a reuse and refill program that reduces single-use packaging. It is used by applicants to provide business and contact details and explain their motivation, and by the program team to assess eligibility and onboard participants.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill out the required fields, which are marked with an asterisk (\*).
-2. For each field, please provide accurate and complete information as requested.
-3. Review your answers before submitting the form to ensure they are correct.
+1. Enter your name, email, and phone, then the business name and full address.
+2. Select your state, business type, and reasons for joining the program.
+3. Add any comments about existing reuse practices and confirm the program agreement before submitting.
 
 ## Field-by-Field Explanation
-### First Name (*) 
-* **First Name**: Enter your first name as it appears on your official documents (e.g., passport, driver's license).
 
-### Last Name (*) 
-* **Last Name**: Enter your last name as it appears on your official documents (e.g., passport, driver's license).
+* **First Name** (`first_name`, text, required): Your legal first name as the applicant.
+* **Last Name** (`last_name`, text, required): Your legal last name.
+* **Email** (`email`, email, required): Address for application updates and onboarding information.
+* **Phone** (`phone`, text, required): Best number for follow-up questions.
+* **Business Name** (`business_name`, text, required): Registered name of the business enrolling.
+* **Business Address** (`business_address`, text, required): Street address of the participating location.
+* **City** (`business_city`, text, required): City of the business location.
+* **State** (`business_state`, select one, required): State where the business is located (common states plus Other).
+* **ZIP Code** (`business_zip`, text, required): 5-digit ZIP for the business address.
+* **Business Type** (`business_type`, select one, required): Retail Store, Restaurant/Cafe, Grocery/Market, Manufacturer, or Other.
+* **Reason for Joining** (`reason_for_joining`, select multiple, required): Why you want to join — waste reduction, refill stations, sustainability goals, local incentives, or Other.
+* **Additional Comments** (`comments`, note, optional): Your current refill or reuse setup, if any.
+* **Program Agreement** (`agreement`, select one, required): Confirm accuracy and willingness to follow program guidelines if accepted.
 
-### Email (*) 
-* **Email**: Enter your valid email address. Please ensure it is correct for any communications related to your application.
+## Before Publishing
 
-### Phone 
-* **Phone**: Enter your phone number for contact purposes.
-
-### Business Name (*) 
-* **Business Name**: Enter the name of your business or organization.
-
-### Business Address (*) 
-* **Business Address**: Enter the address of your business or organization.
-
-### City (*) 
-* **City**: Enter the city where your business or organization is located.
-
-### Business State (*) 
-* **State**: Select the correct state where your business or organization is located from the provided options.
-
-### Zip (*) 
-* **Zip**: Enter the zip code of your business or organization.
-
-### Date of Birth (*) 
-* **Date of Birth**: Enter your date of birth in the MM/DD/YYYY format (e.g., 01/01/2000).
-
-### Reason for Refill (*) 
-* **Reason for Refill**: Select the reasons why you are applying for the re-use and refill program from the provided options.
-
-### Comments 
-* **Comments**: This field is optional. If you have any additional comments or information, you can enter them here.
-
-### Signature (*) 
-* **Signature**: Please provide your electronic signature to confirm your application.
-
-### Date Submitted (*) 
-* **Date Submitted**: This field is automatically populated with the current date upon form submission.
-
-Tips:
-
-- Ensure that all required fields are filled out correctly before submitting the form.
-- Double-check your answers for accuracy.
-- If you have any questions or need further assistance, contact the relevant authorities or support staff for guidance.
+Customize the State list and Business Type options to your program's actual coverage area and participant categories, and replace the example states with your real operating regions. Clarify eligibility, any fees or equipment requirements, and that submission is an application — not automatic enrollment — subject to review. Do not use this form to collect sensitive personal data such as date of birth; if you need signatures, use a proper e-signature flow rather than a typed name field alone. Explain how applicant data will be used, how long it is retained, and who to contact with questions.

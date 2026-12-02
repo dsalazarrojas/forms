@@ -1,74 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: initial_team_assessment_survey
+    title: Initial Team Assessment Survey
     pages:
     - id: 1
-      name: team_members
-      label: Team Members
-      hint: null
+      name: team_name
+      label: Team Name
+      hint: Enter the official name of the team being assessed
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: manager_name
       label: Manager Name
-      hint: null
+      hint: Enter the name of the team's manager or lead
       type: text
       options: []
       required: false
     - id: 3
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this survey is being completed
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: team_size
+      label: Team Size
+      hint: Enter the number of active members on the team
+      type: number
+      options: []
+      required: false
+    - id: 5
       name: team_performance
-      label: Team Performance
-      hint: null
+      label: Overall Team Performance
+      hint: Rate the team's overall performance at this early stage
       type: select_one
       options:
       - Excellent
       - Good
       - Fair
-      required: false
-    - id: 4
+      - Needs improvement
+      required: true
+    - id: 6
       name: team_collaboration
       label: Team Collaboration
-      hint: null
-      type: select_multiple
+      hint: Select the level that best describes how well the team collaborates
+      type: select_one
       options:
       - High
       - Medium
       - Low
-      required: false
-    - id: 5
+      required: true
+    - id: 7
       name: communication_effectiveness
       label: Communication Effectiveness
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: overall_perception
-      label: Overall Perception
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: time_management
-      label: Time Management
-      hint: null
-      type: number
-      options: []
-      required: false
+      hint: Select how effective communication has been within the team
+      type: select_one
+      options:
+      - Very effective
+      - Somewhat effective
+      - Not effective
+      required: true
     - id: 8
-      name: task_orientation
-      label: Task Orientation
-      hint: null
-      type: date
+      name: overall_perception
+      label: Overall Perception of Team Health
+      hint: In one or two sentences, describe your overall impression of the team right now
+      type: text
       options: []
       required: false
     - id: 9
       name: team_leadership
       label: Team Leadership
-      hint: null
+      hint: Rate the quality of leadership and direction the team receives
       type: select_one
       options:
       - Strong
@@ -78,31 +82,31 @@ inputSchema:
     - id: 10
       name: team_dynamics
       label: Team Dynamics
-      hint: null
-      type: select_multiple
+      hint: Select the description that best fits current team dynamics
+      type: select_one
       options:
-      - High
-      - Medium
-      - Low
+      - Cohesive and supportive
+      - Generally cooperative
+      - Strained or conflicted
       required: false
     - id: 11
-      name: work_process
-      label: Work Process
-      hint: null
+      name: work_process_clarity
+      label: Work Process Clarity
+      hint: Briefly describe whether roles, goals, and workflows are clear to the team
       type: text
       options: []
       required: false
     - id: 12
       name: communication_channels
-      label: Communication Channels
-      hint: null
+      label: Primary Communication Channels
+      hint: List the main channels the team uses (e.g., email, Slack, stand-ups)
       type: text
       options: []
       required: false
     - id: 13
-      name: feedback_and_correction
-      label: Feedback and Correction
-      hint: null
+      name: feedback_culture
+      label: Feedback and Correction Culture
+      hint: Select how well the team gives and receives feedback
       type: select_one
       options:
       - Strong
@@ -110,66 +114,60 @@ inputSchema:
       - Weak
       required: false
     - id: 14
-      name: team_development
-      label: Team Development
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
+      name: decision_making
+      label: Decision Making Approach
+      hint: Briefly describe how decisions are currently made on this team
+      type: text
+      options: []
       required: false
     - id: 15
-      name: decision_making
-      label: Decision Making
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: performance_evaluation
-      label: Performance Evaluation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: team_satisfaction
       label: Team Satisfaction
-      hint: null
-      type: select_multiple
+      hint: Select the current satisfaction level of the team
+      type: select_one
       options:
       - High
       - Medium
       - Low
       required: false
-    - id: 18
+    - id: 16
       name: conflict_resolution
       label: Conflict Resolution
-      hint: null
+      hint: Select how effectively the team resolves disagreements
       type: select_one
       options:
       - Strong
       - Average
       - Weak
       required: false
-    - id: 19
-      name: communication_quality
-      label: Communication Quality
-      hint: null
-      type: select_multiple
+    - id: 17
+      name: adaptability
+      label: Adaptability to Change
+      hint: Select how well the team adapts to new priorities or obstacles
+      type: select_one
       options:
       - High
       - Medium
       - Low
       required: false
+    - id: 18
+      name: biggest_strength
+      label: Biggest Strength Right Now
+      hint: Describe one thing the team is already doing well
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: biggest_challenge
+      label: Biggest Challenge Right Now
+      hint: Describe the most pressing challenge the team faces
+      type: text
+      options: []
+      required: false
     - id: 20
-      name: adaptability
-      label: Adaptability
-      hint: null
-      type: select_multiple
-      options:
-      - High
-      - Medium
-      - Low
+      name: support_needed
+      label: Support Needed
+      hint: List training, resources, or support that would help the team improve
+      type: text
+      options: []
       required: false

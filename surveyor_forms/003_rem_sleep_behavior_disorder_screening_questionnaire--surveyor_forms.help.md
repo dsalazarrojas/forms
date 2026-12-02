@@ -1,40 +1,32 @@
-# rem_sleep_behavior_disorder_screening_questionnaire - Help Guide
+# REM Sleep Behavior Disorder Screening Questionnaire - Help Guide
+
 ## Purpose
-The rem_sleep_behavior_disorder_screening_questionnaire is a form used to screen for sleep behavior disorder in patients.
+Use this questionnaire to screen for behaviors that may suggest REM sleep behavior disorder (RBD), in which a person acts out vivid dreams during REM sleep. It is completed by a patient or, when the patient cannot describe their own sleep, by a bed partner or caregiver, and it collects the dream themes, sounds, and movements seen during sleep along with their frequency and duration. A clinician uses the answers to decide whether a fuller evaluation or sleep study is warranted.
 
 ## How To Complete This Form
-1. Please read through the form carefully and answer each question truthfully.
-2. For questions with multiple options, select all that apply.
-3. Ensure that you answer all required questions, marked with a red asterisk (*).
+1. Answer about the patient's typical sleep over the past several months, not just one night.
+2. For multi-choice questions, select every option that applies.
+3. If a question does not apply at all, select "None of these" rather than leaving it blank.
+4. Use the notes field for context such as medications, shift work, or when the behaviors started.
 
 ## Field-by-Field Explanation
-* **Introduction** (1, text, required*): This is the introduction to the form, which provides context and information about the screening process.
-* **Rem sleep behavior disorder screening questions** (2, text, required*): Enter your answers to the screening questions, which help healthcare professionals assess your sleep habits and behaviors.
-* **Symptoms of rapid eye movements** (3, select_multiple, required*): Indicate if you have experienced symptoms of rapid eye movements, such as twitching, rolling, or jerking of your eyes.
-* **Duration of symptoms** (4, number, required*): Enter the length of time you have been experiencing symptoms, in days, weeks, months, etc.
-* **Frequency of symptoms** (5, select_one, required*): Indicate how often you experience symptoms, such as rarely, occasionally, frequently, or daily.
-* **Rem behavior disorder screening** (6, number, required*): Enter a value to assess your behavior.
-* **Rem sleep behavior screening** (7, number, required*): Enter a value to assess your sleep behaviors.
-* **Rem sleep behavior disorder screening questions** (8, select_multiple, required*): Indicate if you have experienced symptoms of rapid eye movements, such as twitching, rolling, or jerking of your eyes.
-* **Rem screening questionnaire 1** (9, select_multiple, required*): Select all that apply to the screening questions.
-* **Dream content** (10, select_multiple, required*): Indicate the content of your dreams, such as anxiety, fear, happiness, nightmares, or violence.
-* **Sleep Quality** (11, text, required*): Enter a value to assess your sleep quality.
-* **Rem behavior disorder screening questionnaire 2** (12, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 2** (13, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 3** (14, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 4** (15, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 5** (16, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 6** (17, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 7** (18, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 8** (19, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 9** (20, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 10** (21, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 11** (22, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 12** (23, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 13** (24, select_multiple, required*): Select all that apply to the screening questions.
-* **Rem screening questionnaire 14** (25, select_multiple, required*): Select all that apply to the screening questions.
+* **Patient Name** (`patient_name`, text, required): Who the questionnaire describes.
+* **Patient Age** (`patient_age`, number, required): Age, since RBD most often affects older adults.
+* **Common Dream Themes** (`dream_content`, select_multiple, required): Recurring themes such as being chased or attacked.
+* **Sounds During Sleep** (`vocalization_behavior`, select_multiple, required): Speaking, shouting, laughing, or moaning while asleep.
+* **Movements During Sleep** (`movement_behavior`, select_multiple, required): Kicking, flailing, or getting out of bed during sleep.
+* **How Often Behaviors Occur** (`frequency`, select_one, required): How frequently the behaviors happen.
+* **How Long Behaviors Have Occurred** (`duration`, select_one, required): How long the behaviors have been present.
+* **Injuries During Sleep** (`injuries`, select_one, required): Whether the patient or bed partner has been injured.
+* **Overall Sleep Quality** (`sleep_quality`, select_one, required): The patient's general sense of sleep quality.
+* **Additional Notes** (`notes`, text, optional): Anything else a clinician should know.
 
 ## Tips
-* Be honest and thorough when answering each question.
-* Ensure that you answer all required questions.
-* Consult with a healthcare professional if you are unsure about any question or symptom.
+* Answer truthfully even if a behavior seems minor; frequency and detail matter for screening.
+* If the patient and bed partner disagree on an answer, note both views in Additional Notes.
+* Be specific about timing in the notes, such as whether behaviors happen early or late in the night.
+
+## Before publishing
+* This is a screening questionnaire, not a diagnostic test. It cannot confirm or rule out REM sleep behavior disorder; diagnosis requires clinical evaluation and often an overnight sleep study, so results must not be presented as a diagnosis.
+* Have a qualified clinician review the questions before use to make sure they fit your clinic's intake workflow and any validated instruments you rely on.
+* Responses contain health information. Protect them according to your applicable privacy and health-record requirements, and confirm with your compliance team how the data is stored and who can access it.

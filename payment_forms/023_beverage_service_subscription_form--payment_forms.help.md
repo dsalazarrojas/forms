@@ -1,53 +1,42 @@
 # Beverage Service Subscription Form - Help Guide
 ## Purpose
-This form is used to collect information from potential customers who want to subscribe to a beverage service. It will help us provide you with a quote or initiate a subscription process.
+This form collects the details needed to set up a recurring beverage delivery service for a business or household — who you are, where to deliver, what you drink, and how you want to pay and be billed. It's filled out by a customer or account manager who wants to start a new subscription or request a custom quote. The form gathers contact information, delivery preferences, beverage categories and quantities, dietary needs, and payment terms so we can configure a plan that fits your consumption.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out your account details, including your first name, last name, business name, email address, and phone number.
-2. Enter your delivery address, including your street address, city, state or province, and postal code.
-3. Select your subscription frequency (weekly, bi-weekly, monthly, or custom schedule).
-4. Choose your preferred delivery day and time.
-5. Select your beverage categories (soft drinks, water, juices, etc.).
-6. Enter your estimated monthly consumption.
-7. If you have any brand or product preferences, enter them in the "specific brands or products preferred" field.
-8. List any dietary restrictions or preferences you may have.
-9. If you want to create a custom product mix, select "yes, create custom selection".
-10. Enter your minimum delivery quantity (if applicable).
-11. Choose your payment method (credit card, debit card, bank transfer, etc.).
-12. If your billing address is different from your delivery address, enter your billing address.
-13. Select your auto-renewal preference (auto-renew monthly, ask before each renewal, or one-time order only).
-14. If you have a promotional or discount code, enter it.
-15. Accept the subscription terms and conditions.
-16. Enter any special instructions or notes.
-17. Submit the form.
+Work through the sections in order. Start with your account and delivery address, then choose how often and when you'd like deliveries. Select all the beverage categories that apply, estimate your monthly consumption, and note any brand or dietary preferences. Under Payment Information, choose your payment method, confirm whether the billing address matches the delivery address, and set your auto-renewal preference. Read the subscription terms before accepting them, then review and submit. Required fields are marked in the form; optional fields like promo codes and special instructions can be left blank if you don't have them.
 
 ## Field-by-Field Explanation
 
-* **First Name**: Enter your first name as it appears on your official documents.
-* **Last Name**: Enter your last name as it appears on your official documents.
-* **Business Name**: Enter your company name, if applicable.
-* **Email Address**: Enter the email address we will use to send you subscription updates and confirmations.
-* **Phone Number**: Enter your phone number for further communication.
-* **Street Address**: Enter your delivery address, including the street name and number.
-* **City**: Enter the city where your delivery address is located.
-* **State or Province**: Enter the state or province where your delivery address is located.
-* **Postal Code**: Enter the postal code for your delivery address.
-* **Subscription Frequency**: Select how often you want to receive your beverage subscription (weekly, bi-weekly, monthly, or custom schedule).
-* **Preferred Delivery Day**: Select the day of the week you would like to receive your delivery (Monday to Sunday).
-* **Preferred Delivery Time**: Select the time of day you would like to receive your delivery (morning, afternoon, evening, or flexible).
-* **Beverage Categories**: Select all the beverage categories you are interested in (soft drinks, water, juices, etc.).
-* **Estimated Monthly Consumption**: Enter an approximate number of units you expect to consume per month.
-* **Specific Brands or Products Preferred**: If you have any brand or product preferences, enter them here.
-* **Dietary Restrictions or Preferences**: If you have any dietary restrictions or preferences (e.g. sugar-free, vegan), select them here.
-* **Do You Want a Custom Product Mix**: If you want to create a custom product mix, select "yes, create custom selection".
-* **Minimum Delivery Quantity**: If applicable, enter the smallest order quantity you want to receive.
-* **Payment Method**: Select the payment method you would like to use (credit card, debit card, bank transfer, etc.).
-* **Billing Address (if different)**: If your billing address is different from your delivery address, enter it here.
-* **Auto-Renewal Preference**: Select how you want to be renewed (auto-renew monthly, ask before each renewal, or one-time order only).
-* **Promotional or Discount Code**: If you have a promotional or discount code, enter it here.
-* **I Accept the Subscription Terms and Conditions**: Select "I accept" to agree to the subscription terms and conditions.
-* **Special Instructions or Notes**: Enter any special instructions or notes you may have.
+* **First Name**: Enter your first name as it appears on your account documents. (required)
+* **Last Name**: Enter your last name as it appears on your account documents. (required)
+* **Business Name**: Enter your company name if this subscription is for a business; leave blank for a personal account. (required)
+* **Email Address**: Enter the email where we'll send confirmations and subscription updates. (required)
+* **Phone Number**: Enter the best number to reach you about delivery or billing questions. (required)
+* **Street Address**: Enter the street name and number where you want deliveries made. (required)
+* **City**: Enter the city for the delivery address. (required)
+* **State or Province**: Enter the state or province for the delivery address. (required)
+* **Postal Code**: Enter the ZIP or postal code for the delivery address. (required)
+* **Country**: Enter the country for the delivery address. (required)
+* **Subscription Frequency**: Choose how often you want deliveries — weekly, bi-weekly, monthly, or a custom schedule. (required)
+* **Preferred Delivery Day**: Select the day of the week you'd like your delivery, or "Flexible" if any day works. (required)
+* **Preferred Delivery Time**: Select a morning, afternoon, or evening window, or "Flexible". (required)
+* **Beverage Categories**: Select every beverage type you want included, such as soft drinks, water, juices, or coffee. (required)
+* **Estimated Monthly Consumption**: Enter the approximate number of units you expect to use per month. (required)
+* **Specific Brands or Products Preferred**: List any brands you specifically want (or want to avoid). (optional)
+* **Dietary Restrictions or Preferences**: Select any that apply, such as low sugar, organic, or vegan; choose "None" if none apply. (optional)
+* **Do You Want a Custom Product Mix**: Choose whether you want a personalized selection, a suggested mix, or the standard package. (required)
+* **Minimum Delivery Quantity**: Enter the smallest order quantity you want delivered per shipment, if you have one. (optional)
+* **Payment Method**: Select how you'd like to pay — credit card, debit card, bank transfer, check, or invoice/net terms. (required)
+* **Is the Billing Address the Same as the Delivery Address?**: Answer "Yes" if invoices should go to the delivery address, "No" if not. (required)
+* **Billing Address (if different)**: Enter the billing address for invoices if it differs from the delivery address. (optional)
+* **Auto-Renewal Preference**: Choose whether the subscription renews automatically, asks you first, or is a one-time order. (required)
+* **Promotional or Discount Code**: Enter a promo or discount code if you have one. (optional)
+* **I Accept the Subscription Terms and Conditions**: Select "I accept" to confirm you agree to the subscription terms, including delivery and billing terms. (required)
+* **Special Instructions or Notes**: Add any delivery or service notes our team should know. (optional)
 
-Note: Please fill out all required fields accurately and thoroughly to ensure a smooth subscription process.
+## Before publishing
+* Confirm your subscription terms clearly state the billing cadence, delivery frequency, minimum quantities, and how auto-renewal can be cancelled or paused — this form sets expectations that feed those terms.
+* The form asks how customers will pay but should not collect full card numbers, expiry dates, or security codes; direct those details to a secure payment processor instead.
+* Address and contact data is personal information — store it securely, restrict access to the fulfillment and billing team, and tell subscribers how you'll use their data (for example, marketing emails only with separate consent).
+* If you offer a promo or discount code field, make sure your code redemption logic matches what the form implies, and state any expiry or exclusions.
+* Dietary restriction answers (sugar-free, vegan, etc.) should inform product selection, not be presented as medical or nutritional advice about specific products.

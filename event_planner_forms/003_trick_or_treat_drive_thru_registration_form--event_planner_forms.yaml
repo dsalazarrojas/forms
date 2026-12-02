@@ -1,68 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: trick_or_treat_drive_thru_registration_form
+    title: Trick Or Treat Drive-Thru Registration
     pages:
     - id: 1
       name: trick_or_treat_drive_thru_details
-      label: Trick Or Treat Drive Thru Details
-      hint: null
-      type: text
+      label: Number Of Children Participating
+      hint: How many kids will be trunk-or-treating from your car? This is how we size your candy bag.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 2
       name: name
-      label: name
-      hint: null
+      label: Parent Or Guardian Name
+      hint: The adult who will be driving through the event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send your entry-window confirmation and any weather updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A day-of number in case we need to reach you in the line.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: address
-      label: Address
-      hint: null
+      label: Home Street Address
+      hint: Your household street address. Some neighborhoods reserve spots for residents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: city
       label: City
-      hint: null
+      hint: City where your household lives.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP Code
+      hint: ZIP code where your household lives.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: date
-      label: Date
-      hint: null
+      label: Event Night
+      hint: Which drive-thru night are you registering for?
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: time
-      label: Time
-      hint: null
+      label: Entry Time Window
+      hint: Pick your arrival window, such as 5:30 PM. This spaces out traffic so every car moves slowly enough for safety.
       type: time
+      options: []
+      required: true
+    - id: 10
+      name: vehicle_description
+      label: Vehicle Description
+      hint: Optional. Car color and type, such as blue minivan, so volunteers can find you quickly at check-in.
+      type: text
       options: []
       required: false

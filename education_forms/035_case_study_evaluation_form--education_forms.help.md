@@ -1,56 +1,58 @@
 # Case Study Evaluation Form - Help Guide
 ## Purpose
-The Case Study Evaluation Form is designed to help evaluators assess and provide feedback on a presentation or case study. This form is intended for use by presenters, instructors, and other stakeholders who want to evaluate the quality and effectiveness of a presentation or case study.
+This form lets instructors, teaching assistants, peer reviewers, and external reviewers evaluate a case study presentation and give structured feedback. The evaluator records the date and setting, scores the presentation across time management, subject mastery, organization, visuals, and communication, and provides a final rating with specific strong points and improvement suggestions. The completed form gives the presenter clear, consistent feedback and gives the course or program a record of each presentation's quality.
 
 ## How To Complete This Form
-
-*   Start by filling out your contact information, including your name, role, and date of evaluation.
-*   Select the evaluation date to reflect when you evaluated the presentation or case study.
-*   Choose the presentation setting where you evaluated the presentation or case study.
-*   Evaluate the presentation's overall quality, including its organization, structure, and communication skills.
-*   Provide specific feedback on various aspects of the presentation, such as the use of time, accuracy, and clarity of information, and engagement with the audience.
-*   Identify the presenter's strong points and areas for improvement.
-*   Provide suggestions for improvement and additional comments.
-*   Finally, sign and date the form.
+1. Enter the date of the evaluation and your own information (name if you wish, and your role).
+2. Record who presented, the case study title, the date, and the setting.
+3. Work through each section and choose the rating that best matches what you observed.
+4. Use "Not applicable" options where offered (for example, if the presenter used no visual aids) instead of guessing.
+5. Give specific, actionable feedback in the strong points, weak points, and suggestions fields — that is the most useful part of the evaluation.
+6. Add any other comments, then date the form to complete it.
 
 ## Field-by-Field Explanation
 
-*   **Evaluation Date** (`evaluation_date`, date): This field is used to record the date when you evaluated the presentation or case study.
-*   **Evaluator Information** (`evaluator_info`, note): Please provide a brief description of who you are, as an evaluator.
-*   **Evaluator Name** (`evaluator_name`, text): Enter your full name.
-*   **Evaluator Role** (`evaluator_role`, select_one): Select your role from the following options: Instructor, Teaching assistant, Peer Evaluator, External reviewer, or Other.
-*   **Presenter Information** (`presenter_info`, note): Please provide a brief description of who presented.
-*   **Presenter Name** (`presenter_name`, text): Enter the presenter's full name.
-*   **Case Study Title** (`presentation_title`, text): Enter the title of the presentation.
-*   **Presentation Date** (`presentation_date`, date): Enter the date the presentation was given.
-*   **Presentation Setting** (`presentation_setting`, select_one): Select where the presentation was given from the following options: Classroom, Conference, Seminar, Workshop, Online webinar, or Other.
-*   **Time Management** (`time_management`, note): Describe how well the presenter used their allotted time.
-*   **Time Allocation** (`time_allocation`, select_one): Evaluate how well the time was used, from Excellent, Very Good, Good, Fair, or Poor.
-*   **Did Presenter Stay Within Time Limit** (`stayed_within_time`, select_one): Evaluate whether the presenter stayed within their time limit.
-*   **Subject Mastery** (`subject_mastery`, note): Provide feedback on the presenter's knowledge demonstration.
-*   **Depth of Knowledge** (`knowledge_depth`, select_one): Evaluate the level of knowledge demonstrated, from Excellent, Very Good, Good, Fair, or Poor.
-*   **Accuracy** (`accuracy`, select_one): Evaluate the accuracy of the information presented.
-*   **Handling of Questions** (`question_handling`, select_one): Evaluate the quality of the presenter's responses.
-*   **Organization** (`organization`, note): Provide feedback on the presentation's structure.
-*   **Presentation Structure** (`structure`, select_one): Evaluate the logical flow of the presentation.
-*   **Introduction Quality** (`introduction`, select_one): Evaluate the effectiveness of the introduction.
-*   **Conclusion Quality** (`conclusion`, select_one): Evaluate the effectiveness of the conclusion.
-*   **Transitions Between Sections** (`transitions`, select_one): Evaluate the quality of transitions between sections.
-*   **Visual Aids** (`visuals`, note): Describe any visual aids used during the presentation.
-*   **Visual Aid Quality** (`visual_quality`, select_one): Evaluate the quality of the visual aids.
-*   **Visual Clarity** (`visual_clarity`, select_one): Evaluate the readability of the visual aids.
-*   **Visual Relevance** (`visual_relevance`, select_one): Evaluate the relevance of the visual aids to the content.
-*   **Communication Skills** (`communication`, note): Provide feedback on the presenter's delivery quality.
-*   **Verbal Clarity** (`verbal_clarity`, select_one): Evaluate the clarity of the presenter's speech.
-*   **Volume and Pace** (`volume_pace`, select_one): Evaluate the presenter's volume and pace.
-*   **Body Language** (`body_language`, select_one): Evaluate the presenter's non-verbal communication.
-*   **Audience Engagement** (`audience_engagement`, select_one): Evaluate the quality of engagement with the audience.
-*   **Overall Impression** (`overall_impression`, note): Provide a general assessment of the presentation.
-*   **Overall Presentation Rating** (`overall_rating`, select_one): Provide an overall rating of the presentation.
-*   **Did Presentation Meet Objectives** (`met_objectives`, select_one): Evaluate whether the presentation met its objectives.
-*   **Would You Recommend This Presenter** (`would_recommend`, select_one): Indicate whether you would recommend the presenter.
-*   **Strong Points** (`strong_points`, text): Identify the presenter's strong points.
-*   **Weak Points** (`weak_points`, text): Identify areas for improvement.
-*   **Suggestions for Improvement** (`suggestions`, text): Provide suggestions for improvement.
-*   **Additional Comments** (`additional_comments`, text): Add any additional comments or feedback.
-*   **Evaluator Signature Date** (`evaluator_signature`, date): Sign and date the form.
+* **Evaluation Date**: The date you evaluated the presentation.
+* **Evaluator Name**: Your full name. You may leave this blank if evaluations are anonymous.
+* **Evaluator Role**: Select your role (Instructor, Teaching assistant, Peer evaluator, External reviewer, or Other).
+* **Presenter Name**: Enter the presenter's full name.
+* **Case Study Title**: Enter the title of the case study presentation.
+* **Presentation Date**: Enter the date the presentation was given.
+* **Presentation Setting**: Select where the presentation took place (Classroom, Conference, Seminar, Workshop, Online webinar, or Other).
+* **Time Allocation**: Rate how well the presenter used the allotted time.
+* **Did Presenter Stay Within Time Limit**: Select whether the presentation ran over time, and by how much.
+* **Depth of Knowledge**: Rate the level of understanding the presenter demonstrated.
+* **Accuracy of Information**: Rate the factual correctness of the information presented.
+* **Handling of Questions**: Rate how well the presenter responded to questions.
+* **Presentation Structure**: Rate the logical flow and organization of the presentation.
+* **Introduction Quality**: Rate how effective the opening was.
+* **Conclusion Quality**: Rate how effective the closing and summary were.
+* **Transitions Between Sections**: Rate how smoothly the presenter moved between sections.
+* **Visual Aid Quality**: Rate the overall quality of the slides or materials.
+* **Visual Clarity**: Rate how easy the visuals were to read.
+* **Visual Relevance**: Rate how well the visuals supported the content.
+* **Verbal Clarity**: Rate how clearly the presenter spoke.
+* **Volume and Pace**: Rate the presenter's speaking volume and speed.
+* **Body Language**: Rate the presenter's non-verbal communication.
+* **Audience Engagement**: Rate how well the presenter engaged the audience.
+* **Overall Presentation Rating**: Give the presentation an overall score.
+* **Did Presentation Meet Objectives**: Select whether the presentation met its stated objectives.
+* **Would You Recommend This Presenter**: Select whether you would recommend this presenter.
+* **Strong Points**: Describe what the presenter did well.
+* **Weak Points**: Describe the areas that need improvement.
+* **Suggestions for Improvement**: Offer specific recommendations the presenter can act on.
+* **Additional Comments**: Add any other feedback.
+* **Evaluator Signature Date**: The date you completed and signed the evaluation.
+
+## Tips
+
+* Evaluate what you actually observed, not what you expected to see.
+* Be specific in your written feedback — give examples rather than general statements.
+* Use the "Not applicable" options when a criterion does not apply rather than marking a low score.
+* Keep the presenter's name and title accurate so the evaluation can be matched to the right presentation.
+
+## Before Publishing
+- Completed evaluations are part of a student's educational record. Keep them accessible only to the presenter and the faculty who need them, and follow your school's policies on student record privacy before storing or sharing results.
+- If peer evaluations are part of the process, decide whether evaluator names stay confidential and communicate that clearly — this form lets the evaluator leave the name blank, so confirm that matches your anonymity policy.
+- These ratings are one reviewer's assessment, not a certified score. Do not present them as an official grade unless they are explicitly mapped to your course rubric, and make sure the rating options match how your program actually scores presentations.
+- Confirm whether the evaluator's signature (date) is required for your records, and make the field mandatory if accountability matters for your grading process.

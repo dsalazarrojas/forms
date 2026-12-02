@@ -1,65 +1,105 @@
 inputSchema:
   type: object
   properties:
-    title: invoice_reconciliation_summary_request_form
+    title: Invoice Reconciliation Request Form
     pages:
     - id: 1
-      name: title
-      label: Invoice Reconciliation Summary Request Form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Full name of the person submitting this request
       type: text
       options: []
       required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Administrative Forms
-      - Other
-      required: true
-    - id: 3
-      name: description
-      label: Description
-      hint: null
-      type: text
+      name: requester_email
+      label: Requester Email
+      hint: Work email where the reconciliation summary will be sent
+      type: email
       options: []
       required: true
-    - id: 4
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: true
-    - id: 5
-      name: output_file
-      label: Output File
-      hint: null
+    - id: 3
+      name: department
+      label: Department or Cost Center
+      hint: Department or cost center this reconciliation relates to
       type: text
       options: []
       required: false
+    - id: 4
+      name: invoice_number
+      label: Invoice Number
+      hint: Invoice number as shown on the vendor or system invoice
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: vendor_name
+      label: Vendor or Supplier Name
+      hint: Legal or trading name of the vendor who issued the invoice
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: form_ids
-      label: Form IDs
-      hint: null
+      name: invoice_amount
+      label: Invoice Amount
+      hint: Total invoiced amount including tax, e.g. 2450.00
       type: number
       options: []
       required: true
     - id: 7
-      name: created_date
-      label: Created Date
-      hint: null
+      name: invoice_date
+      label: Invoice Date
+      hint: Date shown on the invoice
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: updated_date
-      label: Updated Date
-      hint: null
-      type: date
+      name: reconciliation_period
+      label: Reconciliation Period
+      hint: Month or date range under review, e.g. June 2024
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: discrepancy_type
+      label: Type of Discrepancy
+      hint: Select the category that best describes the issue
+      type: select_one
+      options:
+      - Amount Mismatch
+      - Duplicate Invoice
+      - Missing Invoice
+      - Incorrect Vendor Details
+      - Tax or Currency Error
+      - Other
+      required: true
+    - id: 10
+      name: description
+      label: Description of Discrepancy
+      hint: Briefly describe what does not match and where you noticed it
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: expected_amount
+      label: Expected Amount if Different
+      hint: Correct amount per PO, contract, or ledger if known
+      type: number
+      options: []
+      required: false
+    - id: 12
+      name: urgency
+      label: Urgency
+      hint: How time-sensitive is this reconciliation
+      type: select_one
+      options:
+      - Routine
+      - Needs Attention This Week
+      - Urgent — Payment Blocked or At Risk
+      required: true
+    - id: 13
+      name: supporting_documents
+      label: Supporting Documents Reference
+      hint: PO number, receipt, or file reference where invoice copies are stored
+      type: text
       options: []
       required: false

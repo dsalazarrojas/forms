@@ -1,66 +1,71 @@
 # Animal Care Insurance Claim Request - Help Guide
+
 ## Purpose
-The "Animal Care Insurance Claim Request" form is a critical tool for policyholders to seek reimbursement for veterinary care, illnesses, or other issues related to their insured pets. This form collects essential information about the policyholder, pet, and treatment costs to process claims efficiently and accurately.
+Pet owners use this form to request reimbursement from their pet insurance policy for eligible veterinary care, including accidents, illness, emergency treatment, and routine wellness visits. It collects the policyholder's contact details and policy number, the insured pet's identifying information, a description of the incident and treatment, and an itemized breakdown of costs. The completed claim is routed to the insurer for review, so the form also asks which supporting documents you will provide and requires a signed declaration that the information is accurate.
 
 ## How To Complete This Form
 
-1.  Fill in your information: 
-   - **Policyholder Full Name**: Enter the name of the insured pet owner.
-   - **Email Address**: Provide your contact email for communication.
-   - **Phone Number**: Enter your contact phone number.
-   - **Address**: Enter your street address, city, state, and zip code.
+1. **Your details**: Enter the policyholder's full name, email, phone number, address, and policy number, plus today's date.
+2. **Pet information**: Enter the pet's name, species, breed, and date of birth or approximate age.
+3. **The incident or illness**: Enter the date it occurred, choose the claim type, and describe what happened in detail.
+4. **Treatment and costs**: Enter the veterinary clinic details, the diagnosis, the treatment provided, and an itemized breakdown of examination, treatment, medication, testing, and any other costs. Enter the total claim amount.
+5. **Supporting documents**: Select the types of documents you are attaching (veterinary invoice, medical records, prescription receipts, lab results, imaging reports, or referral letter).
+6. **Finalize**: Choose your reimbursement preference, add any comments, confirm the accuracy declaration, and sign with your full name and today's date.
 
-2.  Complete pet information: 
-   - **Pet's Name**: Enter the name of the pet.
-   - **Species**: Select the type of animal (e.g., Dog, Cat, Bird, Exotic, or Other).
-   - **Breed**: Enter the pet's breed or mix.
-   - **Pet Date of Birth**: Enter the date of birth or approximate age of the pet.
+## Field-by-Field Explanation
 
-3.  Describe the incident or illness: 
-   - **Incident Details**: Provide a short description of the incident or illness (optional).
-   - **Date of Incident or Illness Onset**: Enter the date when the incident or illness occurred.
-   - **Type of Claim**: Choose the type of claim category (e.g., Accident or injury, Illness or disease, Routine wellness, Emergency care, Surgery, Medication, Diagnostic testing, or Other).
-   - **Describe What Happened**: Provide a detailed description of the incident or symptoms.
+### Policyholder Details
+* **Policyholder Full Name**: The name of the insured pet owner.
+* **Email Address**: Your contact email for claim updates.
+* **Phone Number**: Your contact phone number.
+* **Address**: Your street address, city, state, and ZIP.
+* **Policy Number**: The policy number shown on your insurance documents.
+* **Claim Submission Date**: Today's date.
 
-4.  Treatment and costs: 
-   - **Veterinary Clinic Name**: Enter the name of the clinic where treatment was received.
-   - **Clinic Address**: Enter the clinic's street address, city, state, and zip code.
-   - **Veterinarian Name**: Enter the name of the treating veterinarian.
-   - **Veterinarian Phone**: Enter the clinic's phone number.
-   - **Diagnosis**: Enter the veterinary diagnosis.
-   - **Treatments Provided**: Describe the treatments received.
-   - **Examination Fee**: Enter the examination fee in dollars.
-   - **Treatment Cost**: Enter the total treatment cost in dollars.
-   - **Medication Cost**: Enter the medication cost in dollars.
-   - **Diagnostic Testing Cost**: Enter the diagnostic testing cost in dollars.
-   - **Other Costs**: Enter any additional expenses.
+### Pet Information
+* **Pet's Name**: The name of the insured pet.
+* **Species**: Whether the pet is a dog, cat, bird, exotic animal, or other.
+* **Breed**: The pet's breed or mix.
+* **Pet Date of Birth**: The pet's date of birth, or the approximate date if unknown.
 
-5.  Supporting documents: 
-   - **Attach Supporting Documents**: Upload supporting documents such as veterinary invoices, medical records, prescriptions, lab results, imaging reports, or referral letters.
-   - **Select Documents**: Choose the type of documents you are attaching (e.g., Veterinary invoice, Medical records, Prescription receipts, Lab results, Imaging reports, Referral letter, or Other).
+### Incident or Illness
+* **Date of Incident or Illness Onset**: The date the accident, injury, or illness started.
+* **Type of Claim**: The claim category, such as Accident or injury, Illness or disease, Routine wellness, Emergency care, Surgery, Medication, or Diagnostic testing.
+* **Describe What Happened**: A full description of the incident or symptoms, including what the vet observed if you have that information.
 
-6.  Claim details: 
-   - **Total Claim Amount**: Enter the sum of all costs.
-   - **Have You Filed Previous Claims for This Pet**: Choose whether you've filed claims for this pet before.
-   - **Is This Related to a Pre-existing Condition**: Indicate whether the claim is related to a pre-existing condition.
-   - **Pre-Existing Condition Status**: If unsure, choose 'Unsure'.
+### Treatment and Costs
+* **Veterinary Clinic Name**: The clinic where treatment was received.
+* **Clinic Address**: The clinic's street address, city, state, and ZIP.
+* **Veterinarian Name**: The treating veterinarian.
+* **Veterinarian Phone**: The clinic's phone number.
+* **Diagnosis**: The diagnosis recorded by the veterinarian.
+* **Treatment Provided**: The treatments or procedures received.
+* **Examination Fee**: The exam fee in dollars.
+* **Treatment Cost**: The treatment cost in dollars.
+* **Medication Cost**: The medication cost in dollars.
+* **Diagnostic Testing Cost**: The cost of lab work, imaging, or other testing in dollars.
+* **Other Costs**: Any additional expenses not covered above.
+* **Total Claim Amount**: The sum of all the costs you entered.
 
-7.  Finalize your claim: 
-   - **Payment Preference**: Choose how you'd like to receive reimbursement (e.g., Direct deposit, Check by mail, or Same as previous claims).
-   - **I Declare that the Information Provided is True and Accurate**: Confirm that the information is accurate.
-   - **Policyholder Signature**: Sign with your full name.
-   - **Date**: Enter today's date.
+### Supporting Documents and Claim Details
+* **Which Documents Are You Attaching**: Select all document types you will provide, such as veterinary invoice, medical records, prescription receipts, lab results, or imaging reports.
+* **Have You Filed Previous Claims for This Pet**: Whether this is your first claim or you have filed before.
+* **Is This Related to a Pre-existing Condition**: Choose "No - not pre-existing" if the condition first appeared after the policy was active, "Yes - pre-existing condition" if it existed before, or "Unsure" if you do not know. Pre-existing conditions may affect coverage, so be as accurate as you can.
+
+### Finalize Your Claim
+* **Payment Preference**: How you want to receive reimbursement: direct deposit, check by mail, or the same as previous claims.
+* **Additional Comments**: Anything else the insurer should know about the claim.
+* **I declare that the information provided is true and accurate**: Choose "Yes - I declare" to confirm the claim is accurate. If you cannot confirm, choose "No - I cannot declare"; the claim may not be accepted without the declaration.
+* **Policyholder Signature**: Type your full name as your signature.
+* **Date**: Today's date.
 
 ## Tips
+- Complete every required field and double-check the amounts before submitting; errors delay the claim.
+- Keep a copy of the supporting documents you listed, since you may need to send or upload them after submitting this form.
+- If you are unsure whether a treatment is covered, or whether a condition is considered pre-existing, contact your insurance provider before submitting.
 
-- Ensure all required fields are completed accurately and thoroughly.
-- Attach supporting documents as needed to process the claim efficiently.
-- Review your information carefully before submitting the form.
-- Double-check for any errors or inaccuracies.
-- If you're unsure about any information, contact your insurance provider for assistance.
-
-Note: This guide assumes the form's fields and options are correctly represented in the provided YAML. If there are any discrepancies, please adjust the guide accordingly. 
-
-Please let me know if you need further assistance. 
-
-This guide provides the steps and explanation for completing the "Animal Care Insurance Claim Request" form. It covers policyholder information, pet details, treatment costs, supporting documents, claim details, and the finalization of the claim. The guide is comprehensive and follows the structure suggested in the input YAML.
+## Before publishing
+- This form requests reimbursement but does not guarantee payment; coverage decisions rest with the insurer and depend on the policy terms, deductibles, and any pre-existing-condition exclusions.
+- The form asks policyholders to select which documents they are attaching but does not include an upload field, so make sure your claims workflow collects those documents (by email, upload portal, or mail) or add a document-upload question to the form.
+- Do not imply that "Yes - I declare" makes the claim automatically valid; the declaration is a confirmation of accuracy, not a promise of coverage.
+- Claim records contain personal data about the policyholder and the pet's medical history; store and retain them in line with your data-protection rules.

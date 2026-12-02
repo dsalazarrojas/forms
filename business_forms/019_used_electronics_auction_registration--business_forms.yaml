@@ -1,91 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: used_electronics_auction_registration
+    title: Used Electronics Auction Registration Form
     pages:
     - id: 1
-      name: bidder_details
-      label: Bidder Details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it appears on your ID
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_preferences
-      label: Contact Preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: terms_conditions
-      label: Terms Conditions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: contact_email
-      label: Email
-      hint: Enter a valid email address
+      name: email
+      label: Email Address
+      hint: For auction updates and winning-bid notifications
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Include country code if needed
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: bidder_id_or_username
+      label: Preferred Bidder Username
+      hint: Choose a display name for the auction platform
+      type: text
       options: []
       required: false
     - id: 5
       name: bid_interests
-      label: Bid Interests
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: bidder_terms
-      label: Bidder Terms
-      hint: null
+      label: Categories of Interest
+      hint: Select all electronics categories you plan to bid on
       type: select_multiple
       options:
-      - Bidder is responsible for payment
-      - Bidder is aware of terms and conditions
-      - Bidder understands that bidding is a binding agreement
+      - Smartphones and Tablets
+      - Laptops and Computers
+      - Audio and Headphones
+      - Cameras and Accessories
+      - Gaming Consoles
+      - Other
+      required: false
+    - id: 6
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: How should we reach you about your registration?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either
       required: false
     - id: 7
-      name: contact_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: agree_to_terms
+      label: I Have Read and Agree to the Auction Terms and Conditions
+      hint: Bidding is a binding agreement — you must agree to register
+      type: select_one
+      options:
+      - Yes, I agree
+      required: true
     - id: 8
-      name: confirm_terms
-      label: Confirm You Agree with Terms
-      hint: null
+      name: understand_binding
+      label: I Understand That Winning Bids Create a Binding Obligation to Pay
+      hint: You must confirm to complete registration
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Yes, I understand
+      required: true
     - id: 9
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 10
-      name: confirm_phone
-      label: Confirm Phone
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 11
-      name: bidder_terms_note
-      label: Note
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Any questions or accessibility needs for the auction, or write None
+      type: text
       options: []
       required: false

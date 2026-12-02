@@ -1,25 +1,32 @@
-# scholarship_application_permission_form - Help Guide
+# Scholarship Application Permission Form - Help Guide
 ## Purpose
-The scholarship application permission form is used to gather essential information from applicants to ensure that their data is shared correctly with relevant parties. This form helps applicants understand what their information will be shared with and gives them control over their data.
+
+This form collects consent from scholarship applicants about how their application information is used and shared, and captures parent or guardian permission when the applicant is under 18. Scholarship administrators use it to confirm that applicants agree to share their details with the selection committee and to be contacted about their application. It collects contact details, the application date, consent choices, parent or guardian permission when applicable, and optional notes.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the required fields marked as "Required" in the form.
-2. For optional fields, provide information if you feel it's necessary for the scholarship application process.
-3. Review your completed form carefully before submitting it.
+1. Enter your full name, an email address, and the date you submit the form.
+2. Answer the two consent questions about sharing your application information and being contacted about your application.
+3. Say whether you are under 18, then select whether a parent or guardian gives permission for the application.
+4. If a parent or guardian gives consent, enter their full name.
+5. Optionally, add any other information about this permission request.
 
 ## Field-by-Field Explanation
-* **Application Details** (`application_details`, `text`, Required): This field is used to enter a brief description of your scholarship application.
-* **Applicant Name** (`applicant_name`, `text`, Required): Please enter your full name as it appears on your government-issued ID or passport.
-* **Applicant Email** (`applicant_email`, `email`, Required): Enter your valid email address that we can use to contact you about your scholarship application.
-* **Applicant Phone** (`applicant_phone`, `text`, Required): Enter your phone number where we can reach you about your application.
-* **Application Date** (`application_date`, `date`, Required): Enter the date you submitted your application.
-* **Application Time** (`application_time`, `time`, Required): Enter the time you submitted your application.
-* **Notes** (`notes`, `note`, Optional): If you have any additional information or comments about your application, you can enter them here.
-* **Permissions** (`permissions`, `select_multiple`, Optional): Select which parties you are willing to share your information with:
-	+ Yes: You are willing to share your information with the selected parties.
-	+ No: You are not willing to share your information with the selected parties.
-* **Parent Permission** (`permission_1`, `select_one`, Optional): If you are under 18, select the name of your parent or guardian who has given you permission to apply for the scholarship.
-* **Guardian Permission** (`permission_2`, `select_one`, Optional): If you are under 18 and do not have a parent listed as your permission holder, select the name of your guardian who has given you permission to apply for the scholarship.
-* **Other Permission** (`other_permission`, `select_one`, Optional): If you have selected "Other" as your permission holder, please enter their name here.
+
+* **Full Name** (text, required): Enter your full name as it appears on official documents.
+* **Email Address** (email, required): Enter an email address where we can contact you about your application.
+* **Phone Number** (text, optional): Enter a phone number where we can reach you.
+* **Application Date** (date, required): Enter the date you submit this form.
+* **I give permission for my application information to be shared with the scholarship selection committee.** (select one, required): Select Yes if you agree to share your application information with the committee.
+* **I agree to be contacted about my application by email or phone.** (select one, required): Select Yes if you agree to be contacted about your application.
+* **Are you under 18 years old?** (select one, required): Select Yes if you are under 18 so we know parent or guardian permission applies.
+* **Parent or Guardian Consent** (select one, required): Select whether a parent or guardian gives permission for the application.
+* **Parent or Guardian Name** (text, optional): If a parent or guardian gives consent, enter their full name.
+* **Additional Notes** (note, optional): Add any other information about this permission request.
+
+## Before Publishing
+
+- This form records the applicant's consent choices and does not by itself make a scholarship offer valid or guarantee compliance with any specific data-protection law. Review the consent wording with your organization's privacy officer before using it.
+- Only collect the contact details you need to process the application and the permission request.
+- If the applicant is under 18, the parent or guardian permission must come from the actual parent or guardian, not from the minor applicant.
+- Keep a copy of each completed consent record so applicants can later change or withdraw their permission.

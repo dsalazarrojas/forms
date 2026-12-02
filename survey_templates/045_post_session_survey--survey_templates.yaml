@@ -1,175 +1,71 @@
 inputSchema:
   type: object
   properties:
-    title: Post Session Survey
+    title: Post-Seminar Feedback Survey
     pages:
     - id: 1
       name: seminar_name
       label: Seminar Name
-      hint: null
+      hint: Enter the name of the seminar you attended.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Enter your email if you are willing to be contacted with a follow-up. Optional.
       type: email
       options: []
       required: false
     - id: 3
-      name: feedback
-      label: What was your overall impression of the seminar?
-      hint: null
+      name: overall_impression
+      label: Overall Impression
+      hint: Describe your overall impression of the seminar, including what you found most valuable.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: rating
-      label: Rating
-      hint: null
-      type: number
-      options: []
-      required: false
+      label: Overall Rating
+      hint: Rate the seminar on a scale from 1 (poor) to 5 (excellent).
+      type: select_one
+      options:
+      - 1 - Poor
+      - 2 - Below Average
+      - 3 - Average
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 5
+      name: content_relevance
+      label: Content Relevance
+      hint: Select how relevant the seminar content was to your needs.
+      type: select_one
+      options:
+      - Not Relevant
+      - Somewhat Relevant
+      - Very Relevant
+      required: true
     - id: 6
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: recommend
+      label: Would You Recommend This Seminar?
+      hint: Select Yes if you would recommend this seminar to a colleague or friend.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 7
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: suggestions
+      label: Suggestions for Improvement
+      hint: Share any suggestions for improving future seminars.
+      type: text
       options: []
       required: false
     - id: 8
-      name: select_one
-      label: Select One
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 9
-      name: select_multiple
-      label: Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: note
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other comments about the seminar, the presenter, or the venue.
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: submit_date
-      label: Submit Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: submit_time
-      label: Submit Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: submitted_on
-      label: Submitted On
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: submit_time
-      label: Submit Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: submit_date
-      label: Submit Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: select_one_2
-      label: Select One 2
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
-    - id: 19
-      name: select_multiple_2
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: email_2
-      label: Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: note_2
-      label: Additional Notes 2
-      hint: null
-      type: note
       options: []
       required: false

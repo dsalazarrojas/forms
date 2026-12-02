@@ -1,46 +1,35 @@
-# toilet_training_checklist - Help Guide
+# Toilet Training Checklist - Help Guide
+
 ## Purpose
-The toilet training checklist is a form used to track a child's progress in toilet training. It captures essential information on the child's name, start and completed dates, frequency and number of accidents, successful flushes, pull-ups, and other observations and notes.
+This checklist tracks a child's toilet training progress at the daycare, one entry per day. Daycare staff fill it out at the end of each day to record how often the child used the toilet, how many accidents there were, how much help the child needed, and any readiness signs. It gives parents and staff a shared, consistent picture of progress so everyone uses the same approach.
 
 ## How To Complete This Form
-
-### General Guidelines
-
-- Ensure you have all the required information before starting to fill out the form.
-- For fields with dates, use the correct format (MM/DD/YYYY or MM/DD/YYYY).
-- For fields that require a number, enter a whole number (e.g., 5, 10, or 20).
-- For fields that require a text response, provide a clear and concise answer.
+1. Fill out one log entry per child per day, ideally at the end of the day so the counts are complete.
+2. Enter the numbers you actually observed: toilet visits, successful uses, and accidents.
+3. Choose the level of staff help and any readiness signs you saw.
+4. Note anything parents shared or anything you want to try tomorrow, then add your name.
 
 ## Field-by-Field Explanation
 
-* **Child Name (1)** (`child_name`, required): Enter the child's name as it appears on their file or identification.
-* **Start Date (2)** (`start_date`, required): Enter the date when the child started toilet training.
-* **Completed Date (3)** (`completed_date`, required): Enter the date when the child completed toilet training.
-* **Diaper Frequency (4)** (`diaper_frequency`, required): Record the frequency (number) of diaper changes per day.
-* **Accidents (5)** (`accidents`, required): Record the number of accidents (if any) per day.
-* **Successful Flushes (6)** (`successful_flushes`, required): Record the number of successful flushes per day.
-* **Pull-Ups (7)** (`pull-ups`, required): Record the number of pull-ups per day.
-* **Wipes (8)** (`wipes`, required): Record the number of wipes used per day.
-* **Training Stages (9)** (`training_stages`, required): Select all the training stages the child has completed (e.g., "Option 1," "Option 2," and so on).
-* **Observation Notes (10)** (`observation_notes`, optional): Record any important observations or notes about the child's progress.
-* **Parent Comments (11)** (`parent_comments`, optional): Provide any comments or feedback from the parent regarding the child's progress.
-* **Daycare Staff Notes (12)** (`daycare_staff_notes`, optional): Record any notes from the daycare staff regarding the child's progress.
-* **Completed (13)** (`completed`, required): Mark the form as completed.
-* **Reason for Not Completing (14)** (`reason_for_not_completing`, optional): If the form is not completed, enter the reason.
-* **Date Not Completed (15)** (`date_not_completed`, optional): Record the date when the form was not completed.
-* **Completed By (16)** (`completed_by`, required): Enter the name of the staff member who completed the form.
-* **Comments (17)** (`comments`, optional): Record any additional comments about the child's progress.
-* **Observations (18)** (`observations`, optional): Record any observations about the child's progress.
-* **Completed Date/Time (19)** (`completed_date_time`, optional): Record the date and time when the form was completed.
-* **Completed By User (20)** (`completed_by_user`, optional): Enter the name of the user who completed the form.
-* **Training Stages Notes (21)** (`training_stages_notes`, optional): Record any notes about the training stages.
-* **Completed By Time (22)** (`completed_by_time`, optional): Record the time when the form was completed.
-* **Completed Date/Time (23)** (`completed_date_time`, optional): Record the date and time when the form was completed.
-* **Completed By User (24)** (`completed_by_user`, optional): Enter the name of the user who completed the form.
-* **Training Status (25)** (`training_status`, required): Record the child's current training status.
+* **Daily Toilet Training Log** (`1`, `note`): Read this guidance before starting.
+* **Child Name** (`2`, `text`, required): The child's name as it appears on their file.
+* **Date of Log Entry** (`3`, `date`, required): The date this log entry covers.
+* **Training Status** (`4`, `select_one`, required): Just starting, Uses the toilet with regular reminders, Mostly independent, or Fully independent.
+* **Readiness Signs Observed** (`5`, `select_multiple`): Signs such as staying dry longer, showing interest in the toilet, communicating the need, or following instructions. Select None observed today if none appeared.
+* **Toilet Visits** (`6`, `number`, required): How many times the child used the toilet or potty today.
+* **Successful Uses** (`7`, `number`, required): How many of those visits were successful.
+* **Accidents** (`8`, `number`, required): How many accidents the child had today.
+* **When Accidents Happened** (`9`, `select_one`): Patterns such as during play, at nap time, or during transitions. Not required if there were no accidents.
+* **Level of Staff Help** (`10`, `select_one`, required): Full help, Moderate help, Verbal reminders only, or Independent.
+* **Pull-Ups Used** (`11`, `number`): How many pull-ups or diapers were used today.
+* **Hand Washing After Toilet** (`12`, `select_one`): Yes, No, or Not observed.
+* **Comments from Parents** (`13`, `text`): Anything the parent shared about training at home, so daycare and home stay aligned.
+* **Staff Observations** (`14`, `text`): Observations about progress, mood, or anything unusual.
+* **Plan for Tomorrow** (`15`, `text`): A small goal or approach to keep for tomorrow.
+* **Completed By** (`16`, `text`, required): The staff member who filled out the log.
 
-## Tips
-
-- Ensure all required fields are filled out completely and accurately.
-- Review the form for any necessary corrections or updates.
-- Store the form in a secure and organized location for easy access.
+## Before Publishing
+- **Keep the log private**: This form records a child's personal development. Store it securely and share it only with the child's parents or guardians and the staff who work with that child, in line with the data-protection rules that apply to childcare records.
+- **Agree on definitions as a team**: Decide once what counts as a successful use versus an accident, and how to record partial help. If every staff member uses the same definitions, the numbers are actually comparable over time.
+- **Coordinate with parents**: Toilet training works best when daycare and home use the same routine. Share progress summaries with parents and let them add comments, but avoid presenting the log as a judgment of readiness.
+- **Use it as a communication tool, not a gate**: The checklist is for spotting patterns and keeping routines consistent, not for holding back children or families. Adjust the fields if your center tracks different signals.

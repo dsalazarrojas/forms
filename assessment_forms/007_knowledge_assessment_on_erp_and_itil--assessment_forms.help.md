@@ -1,40 +1,25 @@
-# knowledge_assessment_on_erp_and_itil - Help Guide
+# ERP and ITIL Knowledge Assessment - Help Guide
+
 ## Purpose
-This form is designed to test a user's knowledge on Enterprise Resource Planning (ERP) and Information Technology Infrastructure Library (ITIL) concepts.
-It is intended to help identify areas where the user needs more training or education on these subjects.
+This assessment checks foundational knowledge of Enterprise Resource Planning (ERP) systems and the Information Technology Infrastructure Library (ITIL) framework. It is used with new hires, students, or team members before training to identify gaps. It collects role background, self-reported experience, and answers to short knowledge questions so trainers can tailor follow-up sessions.
 
 ## How To Complete This Form
-1. Carefully read each question or field in the form.
-2. Answer each question based on your actual knowledge of ERP and ITIL.
-3. For select-type questions, choose the option that best describes your answer.
-4. For text or date/time fields, type your answer in the correct format.
-5. Do not leave any fields blank without a valid answer.
-6. Review your answers before submitting the form.
+1. Read the overview note and select your current role and experience levels for ERP and ITIL honestly — there is no pass or fail.
+2. Answer the five knowledge questions by choosing the single best option for each. Use the scenario question to apply what you know.
+3. Optionally describe what you most want to learn next and enter your email if you want your results and study recommendations sent to you.
 
 ## Field-by-Field Explanation
-- **ERP and ITIL Background** (`erp_and_itil_background`): A text field to describe your background knowledge on ERP and ITIL.
-- **Question 1** (`question_1`): Do you have experience with ERP systems? *Select "Yes" if you have used ERP systems before.*
-- **Question 2** (`question_2`): Which of the following best describes your experience with ITIL? *Select "option 1" or "option 2".*
-- **Question 3** (`question_3`): How would you rate your knowledge of ERP? *This is a text field for you to provide your answer.*
-- **Question 4** (`question_4`): *Date* *Type in the date you started working with ERP.*
-- **Question 5** (`question_5`): *Time* *Type in the time you last used ERP.*
-- **Note 1** (`note_1`): *Note* *Write any additional information that may be helpful in assessing your knowledge.*
-- **Email 1** (`email_1`): *Email* *Type your email address.*
-- **Phone 1** (`phone_1`): *Phone* *Type your phone number.*
-- **Question 6** (`question_6`): Do you have experience with ITIL processes? *Select "Yes" if you have used ITIL processes before.*
-- **Question 7** (`question_7`): Which of the following best describes your experience with ITIL? *Select "option 1" or "option 2".*
-- **Question 8** (`question_8`): *Text* *Describe your experience with ITIL.*
-- **Question 9** (`question_9`): *Date* *Type in the date you last used ITIL.*
-- **Question 10** (`question_10`): *Time* *Type in the time you last used ITIL.*
-- **Note 2** (`note_2`): *Note* *Write any additional information that may be helpful in assessing your knowledge.*
-- **Email 2** (`email_2`): *Email* *Type your email address.*
-- **Phone 2** (`phone_2`): *Phone* *Type your phone number.*
-- **ERP and ITIL Background 2** (`erp_and_itil_background_2`): *Text* *Describe your background knowledge on ERP and ITIL.*
-- **Question 11** (`question_11`): Do you have experience with ITIL processes? *Select "Yes" if you have used ITIL processes before.*
-- **Question 12** (`question_12`): Which of the following best describes your experience with ITIL? *Select "option 1" or "option 2".*
-- **Question 13** (`question_13`): *Text* *Describe your knowledge of ITIL.*
-- **Question 14** (`question_14`): *Date* *Type in the date you last used ITIL.*
-- **Question 15** (`question_15`): *Time* *Type in the time you last used ITIL.*
-- **Note 3** (`note_3`): *Note* *Write any additional information that may be helpful in assessing your knowledge.*
-- **Email 3** (`email_3`): *Email* *Type your email address.*
-- **Phone 3** (`phone_3`): *Phone* *Type your phone number.*
+- **About This Assessment** (`assessment_intro`): Explains that this is a low-stakes learning check, not a certification exam. Results guide training only.
+- **Your Current Role** (`participant_role`): Helps interpret your answers in context. Choose "Other" if none fits.
+- **Experience With ERP Systems** (`erp_experience`): Self-report your hands-on exposure, from no exposure to implementation experience.
+- **Familiarity With ITIL Framework** (`itil_familiarity`): Indicate your ITIL background, from never heard of it to certified.
+- **What Is the Primary Purpose of an ERP System?** (`erp_purpose_question`): Tests understanding that ERP integrates core processes (finance, inventory, HR, purchasing) into one system.
+- **Which of the Following Is a Typical ERP Module?** (`erp_module_question`): Identifies a standard module (Financial Management) versus unrelated tools.
+- **What Does ITIL Primarily Provide Guidance On?** (`itil_purpose_question`): Checks that ITIL is about IT service management best practices, not hardware or coding standards.
+- **Which ITIL Stage Focuses on Designing New or Changed Services?** (`itil_lifecycle_question`): Service Design is the lifecycle stage for designing services — distinct from Strategy, Operation, and Improvement.
+- **A Company Wants to Align IT Services With Business Needs — Which Approach Fits Best?** (`scenario_question`): Application question; the combined ERP + ITIL approach is the most aligned.
+- **What Do You Most Want to Learn Next About ERP or ITIL?** (`learning_goals`): Open text for your personal learning priority. One or two sentences is enough.
+- **Email for Results** (`email`): Optional email to receive your summary. Leave blank if you prefer not to be contacted.
+
+## Before publishing
+This is a general knowledge check, not an official ERP vendor exam or ITIL certification — do not describe it as certified or compliant with any accrediting body. Review the answer keys before publishing to ensure they match the ERP and ITIL versions you teach, and update the scenario to reflect your organization's actual systems. If you collect emails, disclose who will see individual scores and how long they are retained. Keep the assessment low-stakes and allow retakes for learning purposes.

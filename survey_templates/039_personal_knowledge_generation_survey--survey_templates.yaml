@@ -4,27 +4,27 @@ inputSchema:
     title: Personal Knowledge Generation Survey
     pages:
     - id: 1
-      name: survey_start
+      name: age
       label: What is your age?
-      hint: null
+      hint: Enter your current age in years.
       type: number
       options: []
       required: false
     - id: 2
-      name: survey_question_answers
+      name: daily_start
       label: How do you usually start your day?
-      hint: null
+      hint: Choose the option that best describes your typical morning.
       type: select_one
       options:
       - Early riser
       - Late riser
-      - As soon as possible
+      - I don't have a fixed schedule
       required: false
     - id: 3
-      name: survey_question_answers
+      name: project_frequency
       label: How often do you work on your personal projects?
-      hint: null
-      type: select_multiple
+      hint: Select the option that matches how frequently you work on them.
+      type: select_one
       options:
       - Rarely
       - Occasionally
@@ -32,9 +32,9 @@ inputSchema:
       - Daily
       required: false
     - id: 4
-      name: survey_question_answers
+      name: content_motivation
       label: How would you describe your motivation for creating content?
-      hint: null
+      hint: Choose what most closely matches why you create.
       type: select_one
       options:
       - For enjoyment
@@ -43,23 +43,23 @@ inputSchema:
       - For a combination of the above
       required: false
     - id: 5
-      name: survey_question_answers
+      name: project_start_time
       label: What time of day do you usually start work on your projects?
-      hint: null
+      hint: Use the time picker to select your typical start time.
       type: time
       options: []
       required: false
     - id: 6
-      name: survey_question_answers
+      name: project_hours
       label: How many hours do you usually work on your projects?
-      hint: null
+      hint: Enter a whole number of hours per week, for example 5.
       type: number
       options: []
       required: false
     - id: 7
-      name: survey_question_answers
+      name: self_efficacy
       label: How would you rate your self-efficacy?
-      hint: null
+      hint: Self-efficacy is your belief in your ability to get things done. Choose the level that best describes you.
       type: select_one
       options:
       - Low
@@ -67,9 +67,9 @@ inputSchema:
       - High
       required: false
     - id: 8
-      name: survey_question_answers
+      name: learning_motivators
       label: What motivates you to learn?
-      hint: null
+      hint: Select all that apply.
       type: select_multiple
       options:
       - Curiosity
@@ -78,9 +78,9 @@ inputSchema:
       - Financial gain
       required: false
     - id: 9
-      name: survey_question_answers
+      name: knowledge_tools
       label: What tools do you use to organize your knowledge?
-      hint: null
+      hint: Select all the tools you actually use.
       type: select_multiple
       options:
       - Notebooks
@@ -89,9 +89,9 @@ inputSchema:
       - Physical storage
       required: false
     - id: 10
-      name: survey_question_answers
+      name: problem_approach
       label: What do you usually do when you encounter a problem?
-      hint: null
+      hint: Choose your most common first response.
       type: select_one
       options:
       - Ask for help
@@ -100,9 +100,9 @@ inputSchema:
       - Seek guidance
       required: false
     - id: 11
-      name: survey_question_answers
+      name: knowledge_improvement
       label: What do you usually do to improve your knowledge?
-      hint: null
+      hint: Select all the activities you use to grow your knowledge.
       type: select_multiple
       options:
       - Read books
@@ -111,9 +111,9 @@ inputSchema:
       - Discuss with others
       required: false
     - id: 12
-      name: survey_question_answers
+      name: content_relevance_evaluation
       label: How do you usually evaluate the relevance of content?
-      hint: null
+      hint: Choose the method you most often rely on.
       type: select_one
       options:
       - Subject matter expert
@@ -122,16 +122,20 @@ inputSchema:
       - Algorithm
       required: false
     - id: 13
-      name: survey_question_answers
-      label: When do you usually evaluate the relevance of content?
-      hint: null
-      type: date
-      options: []
+      name: evaluation_frequency
+      label: How often do you evaluate the relevance of content?
+      hint: Choose how frequently you review whether content is still relevant.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Rarely or never
       required: false
     - id: 14
-      name: survey_question_answers
+      name: knowledge_maintenance
       label: What do you usually do to maintain your knowledge?
-      hint: null
+      hint: Select all the methods you use to keep knowledge fresh.
       type: select_multiple
       options:
       - Set reminders

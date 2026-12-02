@@ -5,15 +5,15 @@ inputSchema:
     pages:
     - id: 1
       name: workshop_application
-      label: Workshop Application
-      hint: null
+      label: Tell Us About Your Experience
+      hint: Share a few lines about your pottery or ceramics experience so we can match you to the right workshop.
       type: text
       options: []
       required: false
     - id: 2
       name: workshop_preferences
-      label: workshop_preferences
-      hint: null
+      label: Workshops You're Interested In
+      hint: Pick every workshop you would like to attend as part of your membership.
       type: select_multiple
       options:
       - Pottery
@@ -22,36 +22,36 @@ inputSchema:
       required: false
     - id: 3
       name: workshop_preferences_other
-      label: workshop_preferences_other
-      hint: null
+      label: Other Workshop Details
+      hint: If you chose Other above, tell us which workshop you have in mind.
       type: text
       options: []
       required: false
     - id: 4
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Enter the name you want on your membership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: email
       label: Email
-      hint: null
+      hint: Enter the email address where we will send your membership confirmation and workshop schedule.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
       label: Phone
-      hint: null
+      hint: Enter a phone number so the studio can reach you about rescheduling or studio updates.
       type: text
       options: []
       required: false
     - id: 7
       name: membership_type
       label: Membership Type
-      hint: null
+      hint: Choose the membership plan that best fits how you plan to use the studio.
       type: select_one
       options:
       - Member
@@ -59,22 +59,15 @@ inputSchema:
       required: false
     - id: 8
       name: membership_type_other
-      label: membership_type_other
-      hint: null
+      label: Other Membership Details
+      hint: If your situation is not covered by the choices above, describe the membership you need.
       type: text
       options: []
       required: false
     - id: 9
       name: notes
       label: Notes
-      hint: null
+      hint: Anything else the studio should know about your membership or schedule.
       type: note
-      options: []
-      required: false
-    - id: 10
-      name: submit
-      label: Submit
-      hint: null
-      type: text
       options: []
       required: false

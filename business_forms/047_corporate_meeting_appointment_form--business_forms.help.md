@@ -1,60 +1,36 @@
-# corporate_meeting_appointment_form - Help Guide
+# Corporate Meeting Appointment — Help Guide
+
 ## Purpose
-The corporate_meeting_appointment_form is a tool used to schedule and organize corporate meetings by gathering essential information from attendees.
+
+This form schedules a corporate meeting by gathering topic, timing, location, and participant details in one place. It is used by organizers, executive assistants, or team leads to book internal, client, executive, or training sessions. The appointment captures when and where people will meet, who must attend, and what needs to be prepared so invitations and room bookings are accurate.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Provide a meeting topic in the "Meeting Topic" field.
-2. Indicate whether attendees will be present or not in the "Attendees" field.
-3. Enter the date of the meeting in the "Date" field.
-4. Enter the start and end times of the meeting in the "Start Time" and "End Time" fields.
-5. Specify the duration of the meeting in the "Duration" field.
-6. Enter the location of the meeting in the "Location" field.
-7. Add any notes or additional comments about the meeting in the "Notes" field.
-8. Specify any preferences for the meeting in the "Preferences" field.
-9. Select the assigned tool or resource for the meeting in the "Assigned Tool" field.
-10. Indicate the availability of attendees in the "Availability" field.
-11. Select the type of meeting in the "Meeting Type" field.
+1. Enter the meeting topic, required attendees by name, date, start and end times, and the room or video link.
+2. Add the agenda and any pre-reads in the notes field so attendees know how to prepare.
+3. Set preferences, the resource or equipment needed, confirm attendee availability, and choose the meeting type before submitting.
 
 ## Field-by-Field Explanation
-### Meeting Topic (1)
-• **Meeting Topic**: <input type="text" name="meeting_topic"> (Text, Optional) - Enter a brief description of the meeting topic.
 
-### Attendees (2)
-• **Attendees**: <input type="select_multiple" name="attendees"> (Select Multiple, Optional) - Check the boxes for each attendee who will be present at the meeting.
+* **Meeting Topic** (required): Working title shown on the calendar, e.g. "Q3 budget review."
+* **Attendees** (required): Names and titles of required participants, e.g. "A. Smith (Finance), B. Torres (Operations)."
+* **Meeting Date** (required): Calendar date for the meeting.
+* **Start Time** (required): Local start time.
+* **End Time** (required): Local end time; ensure it is after the start.
+* **Duration in Minutes** (optional): Length of the meeting; verify it matches the time range.
+* **Location or Meeting Link** (required): Physical room or video URL. Include building and floor for in-person.
+* **Agenda and Notes** (optional): Numbered agenda, decision needed, and links to pre-reads.
+* **Meeting Preferences** (optional): Check any that apply: Catering Needed, AV or Projector Required, Confidential — NDA Attendees Only, Recording Requested, or None.
+* **Resource or Equipment Needed** (optional): Choose Standard Meeting Room, Boardroom with Video Conferencing, Training Room, or No Additional Resource.
+* **Attendee Availability Confirmed?** (optional): All Confirmed, Awaiting Responses, or Conflict — Reschedule Needed.
+* **Meeting Type** (optional): Internal Team Meeting, Client or External Meeting, Executive Review, Training or Workshop, or One-on-One.
 
-### Date (3)
-• **Date**: <input type="date" name="date"> (Date, Optional) - Choose the date of the meeting.
+## Before Publishing
 
-### Start Time (4)
-• **Start Time**: <input type="time" name="start_time"> (Time, Optional) - Select the start time of the meeting.
-
-### End Time (5)
-• **End Time**: <input type="time" name="end_time"> (Time, Optional) - Select the end time of the meeting.
-
-### Duration (6)
-• **Duration**: <input type="number" name="duration"> (Number, Optional) - Enter the duration of the meeting in minutes.
-
-### Location (7)
-• **Location**: <input type="text" name="location"> (Text, Optional) - Enter the location of the meeting.
-
-### Notes (8)
-• **Notes**: <textarea name="notes"> (Note, Optional) - Add any additional comments or notes about the meeting.
-
-### Preferences (9)
-• **Preferences**: <input type="select_multiple" name="preferences"> (Select Multiple, Optional) - Check the boxes for any meeting preferences.
-
-### Assigned Tool (10)
-• **Assigned Tool**: <input type="select_one" name="assigned_tool"> (Select One, Optional) - Select the assigned tool or resource for the meeting.
-
-### Availability (11)
-• **Availability**: <input type="select_multiple" name="availability"> (Select Multiple, Optional) - Check the boxes for the availability of attendees.
-
-### Meeting Type (12)
-• **Meeting Type**: <input type="select_one" name="meeting_type"> (Select One, Optional) - Select the type of meeting.
+Connect this form to your calendar or room-booking logic so that approved appointments actually reserve space and send invites — the form alone does not hold a room. Replace the resource list with the rooms and equipment your offices actually offer and enforce naming conventions for locations. Make attendee lists explicit about consent: only include people who have agreed to be contacted for this purpose and respect opt-out requests. Do not use this appointment record as a contract or binding commitment beyond scheduling; keep legal or procurement approvals in their own workflow. Archive past appointments per your corporate retention policy.
 
 ## Tips
-- Double-check that all fields are filled in before submitting the form.
-- Review your answers for accuracy before saving the form.
-- Use the correct format for dates and times (e.g., MM/DD/YYYY and HH:MM AM/PM).
+
+* Put the decision or outcome in the meeting topic when possible: "Decide 2024 vendor — Marketing."
+* Attach the agenda at least 24 hours ahead so attendees can prepare rather than react.
+* Confirm availability before booking external participants to avoid last-minute rescheduling.

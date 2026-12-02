@@ -1,61 +1,26 @@
-# equal_opportunity_monitoring_form_template - Help Guide
+# Equal Opportunity Monitoring Form Template - Help Guide
+
 ## Purpose
-This form is used for equal opportunity monitoring, gathering information to identify potential biases or discriminatory practices.
+Use this template to monitor how applicants or employees of different backgrounds move through recruitment and employment processes, such as hiring, promotion, and training. It is for organizations that want to check whether their practices treat people fairly and to spot patterns worth reviewing. The form collects the date and purpose of the exercise along with optional, self-reported diversity information from the people involved.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
-
-1. Enter the employee ID of the person being monitored.
-2. Provide the name of the employee.
-3. Select the job title of the employee.
-4. Choose the department the employee belongs to.
-5. Enter the date and time of the monitoring.
-6. Enter the email address of the submitter.
-7. Enter the phone number of the submitter.
-8. Provide comments from the submitter.
-9. Enter the name of the submitter.
-10. Enter the email address of the submitter.
-11. Enter the phone number of the submitter.
-12. Enter the department of the submitter.
-13. Enter the name of the submitter's supervisor.
-14. Enter the job title of the submitter.
-15. Enter the diversity group of the submitter (e.g., women, men, etc.).
-16. Select the ethnicity of the submitter (e.g., Asian, White, etc.).
-17. Select the race of the submitter (e.g., Black, White, etc.).
-18. Select the disability of the submitter (e.g., hearing, sight, etc.).
-19. Enter comments from the submitter.
-20. Enter the name of the submitter.
+1. Select the recruitment or employment process this monitoring covers.
+2. Enter the date the monitoring exercise applies to.
+3. Optional: answer the diversity questions — each one is voluntary and includes a "Prefer not to say" option.
+4. Optional: enter the department or location this exercise covers.
+5. Optional: add any comments about the exercise.
+6. Submit the form to record the monitoring response.
 
 ## Field-by-Field Explanation
-* **Employee ID**: Enter the unique identifier of the employee being monitored.
-* **Employee Name**: Enter the name of the employee being monitored.
-* **Job Title**: Select the job title of the employee from the list of available options.
-* **Department**: Choose the department the employee belongs to from the list of available options.
-* **Date**: Enter the date of the monitoring.
-* **Time**: Enter the time of the monitoring.
-* **Email**: Enter the email address of the submitter.
-* **Phone Number**: Enter the phone number of the submitter.
-* **Comment**: Enter any comments from the submitter.
-* **Submitter Name**: Enter the name of the submitter.
-* **Submitter Email**: Enter the email address of the submitter.
-* **Submitter Phone Number**: Enter the phone number of the submitter.
-* **Submitter Department**: Enter the department of the submitter.
-* **Submitter Supervisor Name**: Enter the name of the submitter's supervisor.
-* **Submitter Job Title**: Enter the job title of the submitter.
-* **Submitter Diversity Group**: Enter the diversity group of the submitter (e.g., women, men, etc.).
-* **Submitter Ethnicity**: Select the ethnicity of the submitter from the list of available options.
-* **Submitter Race**: Select the race of the submitter from the list of available options.
-* **Submitter Disability**: Select the disability of the submitter from the list of available options.
-* **Submitter Comments**: Enter any comments from the submitter.
-* **Submitter Position**: Enter the position of the submitter.
-* **Submitter Comments**: Enter any additional comments from the submitter.
-* **Submitter Ethnicity**: Enter the ethnicity of the submitter.
-* **Submitter Race**: Enter the race of the submitter.
-* **Submitter Disability**: Enter the disability of the submitter.
-* **Submitter Ethnicity**: Select the ethnicity of the submitter.
+* **Purpose of Monitoring** (Select One, required: true): Which process this covers, such as recruitment, promotion, or training.
+* **Monitoring Date** (Date, required: true): The date the exercise covers.
+* **Age Range** (Select One, required: false): Voluntary age band, with a "Prefer not to say" option.
+* **Gender** (Select One, required: false): Voluntary gender identity.
+* **Ethnicity** (Select One, required: false): Voluntary ethnic group.
+* **Disability Status** (Select One, required: false): Voluntary disability status.
+* **Department or Location** (Text, required: false): Which department or location the exercise covers.
+* **Comments** (Text, required: false): Any notes about the exercise.
 
-## Tips
-* Be thorough and accurate when filling out this form.
-* Ensure you have the necessary permissions and information to complete this form.
-* If you are unsure about any of the fields, contact the relevant authorities for clarification.
-* This form is intended for monitoring purposes only, and the information provided will be used to identify trends and patterns, not to single out individual employees.
+## Before publishing
+This is a general template, not legal advice, and using it does not by itself make an organization compliant with any specific equal-opportunity or anti-discrimination law in its jurisdiction. Before going live, check the applicable rules where you operate (for example, EEOC guidance in the US or the Equality Act in the UK), since some laws restrict which diversity questions may be asked and how the data may be used. Keep responses anonymous and aggregate them: do not collect names, employee IDs, or other identifiers alongside the diversity fields, and make clear on the form that answering is voluntary and will not affect any decision about the person. Restrict access to the results to staff responsible for monitoring and delete or depersonalize the data once the analysis is complete.

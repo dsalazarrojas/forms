@@ -1,81 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: one_on_one_meeting_focus_sheet_form
+    title: One-On-One Meeting Focus Sheet
     pages:
     - id: 1
       name: meeting_focus_sheet
-      label: Meeting Focus Sheet
-      hint: null
+      label: Meeting Purpose
+      hint: One-line focus for this 1:1, e.g. Q3 goals check-in or onboarding week 2
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: meeting_participants
-      label: Meeting Participants
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      label: Participants
+      hint: Names and roles of everyone in the meeting, e.g. Maya Chen (report) and Jordan Lee (manager)
+      type: text
+      options: []
+      required: true
     - id: 3
       name: meeting_duration
-      label: Meeting Duration
-      hint: null
+      label: Duration in Minutes
+      hint: Planned length of the meeting, e.g. 30
       type: number
       options: []
       required: false
     - id: 4
       name: meeting_topic
-      label: Meeting Topic
-      hint: null
+      label: Main Topic
+      hint: Primary subject to discuss, e.g. career growth, project blockers, or feedback
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: meeting_outcome
+      label: Desired Outcome
+      hint: What success looks like for this meeting, e.g. aligned priorities and two clear next steps
       type: text
       options: []
       required: false
-    - id: 5
-      name: meeting_outcome
-      label: Meeting Outcome
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 6
       name: meeting_notes
-      label: Meeting Notes
-      hint: null
+      label: Discussion Notes
+      hint: Key points, decisions, and context shared during the conversation
       type: text
       options: []
       required: false
     - id: 7
       name: meeting_next_steps
-      label: Meeting Next Steps
-      hint: null
+      label: Next Steps Summary
+      hint: Brief list of action items agreed in the meeting
       type: text
       options: []
       required: false
     - id: 8
       name: meeting_next_steps_details
-      label: Meeting Next Steps Details
-      hint: null
+      label: Next Steps Details
+      hint: Expand each action with context, dependencies, or resources needed
       type: text
       options: []
       required: false
     - id: 9
       name: meeting_next_steps_action_due_date
-      label: Meeting Next Steps Action Due Date
-      hint: null
+      label: Next Steps Due Date
+      hint: Date by which the next steps should be completed
       type: date
       options: []
       required: false
     - id: 10
       name: meeting_next_steps_responsible
-      label: Meeting Next Steps Responsible
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: Responsible Owner
+      hint: Person accountable for driving the next steps to completion
+      type: text
+      options: []
       required: false

@@ -1,79 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: market_research_checklist_form
+    title: Market Research Project Checklist
     pages:
     - id: 1
       name: project_name
       label: Project Name
-      hint: null
+      hint: Enter your project name.
       type: text
       options: []
       required: false
     - id: 2
       name: research_location
       label: Research Location
-      hint: null
+      hint: Enter your research location.
       type: text
       options: []
       required: false
     - id: 3
       name: research_date
       label: Research Date
-      hint: null
+      hint: Select the date for research date.
       type: date
       options: []
       required: false
     - id: 4
       name: target_audience
       label: Target Audience
-      hint: null
+      hint: Select the option that best describes target audience.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Consumers
+      - Small Businesses
+      - Enterprise Clients
+      - Students
+      - General Public
+      - Other
       required: false
     - id: 5
       name: research_methodology
       label: Research Methodology
-      hint: null
+      hint: Enter your research methodology.
       type: text
       options: []
       required: false
     - id: 6
       name: research_objectives
       label: Research Objectives
-      hint: null
+      hint: Enter your research objectives.
       type: text
       options: []
       required: false
     - id: 7
       name: data_collection_method
       label: Data Collection Method
-      hint: null
+      hint: Select the option that best describes data collection method.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - Online Survey
+      - Phone Interview
+      - In-Person Interview
+      - Focus Group
+      - Online Analytics
+      - Field Observation
       required: false
     - id: 8
       name: research_scope
       label: Research Scope
-      hint: null
+      hint: Enter your research scope.
       type: text
       options: []
       required: false
     - id: 9
       name: research_limitations
       label: Research Limitations
-      hint: null
+      hint: Enter your research limitations.
       type: text
       options: []
       required: false
     - id: 10
       name: research_conclusion
       label: Research Conclusion
-      hint: null
+      hint: Enter your research conclusion.
       type: text
       options: []
       required: false

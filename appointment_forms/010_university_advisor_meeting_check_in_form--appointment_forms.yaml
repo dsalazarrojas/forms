@@ -1,102 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: university_advisor_meeting_check_in_form
+    title: University Advisor Meeting Check-In Form
     pages:
     - id: 1
-      name: meeting_details
-      label: Meeting Details
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Your full name as listed in university records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: meeting_time
-      label: meeting_time
-      hint: null
-      type: time
+      name: student_email
+      label: Student Email
+      hint: University email where follow-up will be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
+      name: advisor_name
+      label: Advisor Name
+      hint: Name of the advisor you are meeting with.
+      type: text
+      options: []
+      required: true
+    - id: 4
       name: meeting_date
-      label: meeting_date
-      hint: null
+      label: Meeting Date
+      hint: Date of the advising meeting.
       type: date
       options: []
-      required: false
-    - id: 4
-      name: advisor_name
-      label: advisor_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
-      name: meeting_topic
-      label: meeting_topic
-      hint: null
-      type: text
+      name: meeting_time
+      label: Meeting Time
+      hint: Scheduled start time for the meeting.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 6
-      name: student_notes
-      label: student_notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: meeting_topic
+      label: Meeting Topic
+      hint: Main reason for the meeting, such as course selection or degree planning.
+      type: select_one
+      options:
+      - Course Selection
+      - Degree Planning
+      - Career Guidance
+      - Academic Concern
+      - Other
+      required: true
     - id: 7
-      name: advisor_notes
-      label: advisor_notes
-      hint: null
-      type: text
+      name: meeting_duration
+      label: Meeting Duration
+      hint: How long the meeting lasted or is expected to last, in minutes.
+      type: number
       options: []
       required: false
     - id: 8
-      name: meeting_duration
-      label: meeting_duration
-      hint: null
-      type: number
+      name: student_notes
+      label: Student Notes
+      hint: Questions or topics you want to discuss with your advisor.
+      type: text
       options: []
       required: false
     - id: 9
       name: follow_up_action
-      label: follow_up_action
-      hint: null
+      label: Follow-Up Action
+      hint: Select any next steps discussed during the meeting.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Schedule Next Meeting
+      - Submit Documents
+      - Register for Courses
+      - Contact Support Services
+      - None
       required: false
     - id: 10
       name: follow_up_date
-      label: follow_up_date
-      hint: null
+      label: Follow-Up Date
+      hint: Date for the next meeting or deadline, if applicable.
       type: date
       options: []
       required: false
     - id: 11
-      name: follow_up_time
-      label: follow_up_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: follow_up_details
-      label: follow_up_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: next_meeting
-      label: next_meeting
-      hint: null
+      name: next_meeting_preference
+      label: Next Meeting Preference
+      hint: How you would like to meet next time.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - In Person
+      - Video Call
+      - Phone
+      - To Be Determined
       required: false

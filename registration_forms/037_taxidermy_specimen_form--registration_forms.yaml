@@ -1,68 +1,40 @@
 inputSchema:
   type: object
   properties:
-    title: taxidermy_specimen_form
+    title: Taxidermy Specimen Registration Form
     pages:
     - id: 1
-      name: registration_page
-      label: Registration Page
-      hint: null
-      type: text
+      name: registration_date
+      label: Registration date
+      hint: Date this specimen is being registered.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: taxidermy_information
-      label: Taxidermy Information
-      hint: null
+      name: collector_name
+      label: Collector name
+      hint: Who collected or supplied the specimen.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: museum_details
-      label: Museum Details
-      hint: null
+      name: collector_contact
+      label: Collector contact
+      hint: Phone or email where the collector can be reached.
       type: text
       options: []
       required: false
     - id: 4
-      name: specimen_info
-      label: Specimen Info
-      hint: null
+      name: species
+      label: Species
+      hint: Common or scientific name, e.g. whitetail deer or Odocoileus virginianus.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: collector_details
-      label: Collector Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: taxidermy_techniques
-      label: Taxidermy Techniques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: submission
-      label: Submission
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: specimen_type
-      label: Specimen Type
-      hint: null
+      label: Specimen type
+      hint: Broad category of the animal.
       type: select_one
       options:
       - Bird
@@ -71,52 +43,93 @@ inputSchema:
       - Fish
       - Insect
       required: true
-    - id: 10
+    - id: 6
       name: specimen_size
-      label: Specimen Size
-      hint: null
-      type: select_multiple
+      label: Specimen size
+      hint: Approximate size of the specimen.
+      type: select_one
       options:
       - Small
       - Medium
       - Large
       required: true
+    - id: 7
+      name: specimen_condition
+      label: Specimen condition
+      hint: Condition of the specimen when it arrived.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 8
+      name: specimen_weight
+      label: Specimen weight
+      hint: Approximate weight of the specimen, if known.
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: collection_date
+      label: Date collected
+      hint: When the animal was collected or harvested.
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: collection_location
+      label: Collection location
+      hint: Where the specimen was obtained.
+      type: text
+      options: []
+      required: false
     - id: 11
       name: taxidermy_level
-      label: Taxidermy Level
-      hint: null
-      type: select_multiple
+      label: Taxidermy experience level
+      hint: Your skill level for this project.
+      type: select_one
       options:
       - Beginner
       - Intermediate
       - Advanced
       required: true
     - id: 12
-      name: taxidermy_techniques_used
-      label: Taxidermy Techniques Used
-      hint: null
+      name: taxidermy_date
+      label: Taxidermy completion date
+      hint: When the taxidermy work was completed or is scheduled.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: techniques_used
+      label: Techniques used
+      hint: Select all techniques used on this specimen.
       type: select_multiple
       options:
       - Skinning
       - Mounting
-      - Proportional
+      - Form building
       - Re-stuffing
       required: true
-    - id: 13
-      name: taxidermy_materials_used
-      label: Taxidermy Materials Used
-      hint: null
+    - id: 14
+      name: materials_used
+      label: Materials used
+      hint: Select all materials used in the mount.
       type: select_multiple
       options:
-      - Wax
-      - Glass
-      - Hair
-      - Wood
+      - Glass eyes
+      - Cotton
+      - Wire
+      - Foam
+      - Clay
+      - Form
       required: true
-    - id: 14
-      name: taxidermy_coloring_method
-      label: Taxidermy Coloring Method
-      hint: null
+    - id: 15
+      name: coloring_method
+      label: Coloring method
+      hint: Select all methods used to color the finished mount.
       type: select_multiple
       options:
       - Paint
@@ -124,96 +137,47 @@ inputSchema:
       - Spray
       - None
       required: true
-    - id: 15
-      name: specimen_condition
-      label: Specimen Condition
-      hint: null
-      type: select_multiple
-      options:
-      - Excellent
-      - Good
-      - Fair
-      - Poor
-      required: true
     - id: 16
-      name: taxidermy_techniques
-      label: Taxidermy Techniques Used
-      hint: null
-      type: select_multiple
-      options:
-      - Skinning
-      - Mounting
-      - Proportional
-      - Re-stuffing
-      required: true
-    - id: 17
-      name: taxidermy_tools_used
-      label: Taxidermy Tools Used
-      hint: null
+      name: tools_used
+      label: Tools used
+      hint: Select all tools used in the project.
       type: select_multiple
       options:
       - Clamp
       - Rivet
       - Bonesaw
-      - Hammers
-      required: true
-    - id: 18
-      name: taxidermy_location
-      label: Taxidermy Location
-      hint: null
-      type: select_multiple
+      - Hammer
+      - Scalpel
+      required: false
+    - id: 17
+      name: work_location
+      label: Work location
+      hint: Where the work was done.
+      type: select_one
       options:
       - Studio
       - Workshop
       - Field
       - Museum
       required: true
-    - id: 19
-      name: taxidermy_date
-      label: Taxidermy Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
-      name: submission_date
-      label: Submission Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 21
-      name: specimen_weight
-      label: Specimen Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
+    - id: 18
       name: taxidermy_cost
-      label: Taxidermy Cost
-      hint: null
+      label: Total cost
+      hint: Total cost of materials and labor, if tracked.
       type: number
       options: []
       required: false
-    - id: 23
-      name: taxidermy_time
-      label: Taxidermy Time
-      hint: null
-      type: time
+    - id: 19
+      name: completion_hours
+      label: Hours to complete
+      hint: Approximate time spent on this project.
+      type: number
       options: []
       required: false
-    - id: 24
-      name: taxidermy_notes
-      label: Taxidermy Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submission_notes
-      label: Submission Notes
-      hint: null
-      type: text
+    - id: 20
+      name: notes
+      label: Notes
+      hint: Anything else worth recording about this specimen or project.
+      type: note
       options: []
       required: false

@@ -1,28 +1,34 @@
-# law_school_faculty_interview_form - Help Guide
+# Law School Faculty Interview Evaluation - Help Guide
+
 ## Purpose
-This form is designed to collect information and feedback from potential faculty members during the interview process. It aims to gather details about faculty information, contact details, evaluations, and feedback comments. The form is likely used for internal evaluation and improvement purposes.
+This form is completed by each interviewer after meeting a faculty candidate at the law school, so the hiring committee can compare notes across candidates and rounds. It is intended for committee members, clinical faculty, and staff involved in academic hiring — not for candidates themselves. It records the interview stage, job-related ratings for scholarship, teaching, and collegiality, plus a written recommendation. One form should be submitted per interviewer per candidate.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your faculty information in the first section.
-2. Share your contact details in the second section.
-3. In the third section, rate and evaluate your experience during the interview process.
-4. Add any additional comments or feedback in the last section.
+1. Enter the interview date, candidate name, position, your name, and the interview stage.
+2. Rate the candidate on scholarship, teaching effectiveness, and service/collegiality using the dropdowns.
+3. Summarize the candidate's key strengths with concrete examples, and note anything the committee should probe next.
+4. Select your overall recommendation and submit before the committee's debrief.
 
 ## Field-by-Field Explanation
-- **Faculty Information (faculty_info)**: Enter your name, department, and any other relevant details about your faculty position.
-- **Contact Information (contact_info)**: Provide your contact details, including your email and phone number, so that we can get in touch with you if needed.
-- **Faculty Evaluations (faculty_evaluations)**: Rate your evaluation of the interview process from 1-5, and add any specific feedback or comments.
-- **Interview Process (interview_process)**: Describe the interview process, including any notable events or discussions.
-- **Candidate Evaluation (candidate_evaluation)**: Evaluate the candidate you interviewed and provide any feedback or comments.
-- **Feedback Comments (feedback_comments)**: Add any additional comments or feedback about the interview experience.
-- **Faculty Experience (faculty_experience)**: Share your thoughts about your experience during the interview process.
-- **Additional Comments (additional_comments)**: Provide any other comments or suggestions that are not captured in the previous sections.
-- **Faculty Interviewer (faculty_interviewer)**: Identify the person who conducted the interview.
 
-## Tips
-- Be honest and provide detailed feedback in the evaluations and comments sections.
-- Use proper formatting and grammar in your written responses.
-- Make sure to complete all required sections, but also take the time to provide thorough feedback. 
-- If you're unsure about any section, please reach out to the contact person mentioned above.
+* **Interview Date** (Interview_Date, date, *): When the interview took place.
+* **Candidate Name** (Candidate_Name, text, *): The faculty candidate you interviewed.
+* **Position Applied For** (Position_Applied_For, text, *): For example, Assistant Professor of Contracts or Clinical Lecturer.
+* **Interviewer Name** (Interviewer_Name, text, *): You, or the panel member completing this evaluation.
+* **Interview Stage** (Interview_Stage, select one, *): Which round of the hiring process this interview was part of.
+* **Scholarship Rating** (Scholarship_Rating, select one, *): Judge research quality and trajectory against the expectations for this role.
+* **Teaching Effectiveness Rating** (Teaching_Effectiveness_Rating, select one, *): Base this on the demonstration class, teaching statement, and discussion.
+* **Service and Collegiality Rating** (Service_and_Collegiality_Rating, select one, *): Communication, collaboration potential, and fit with the program's needs.
+* **Key Strengths** (Key_Strengths, text, *): Two or three job-related strengths you observed, with examples.
+* **Concerns or Open Questions** (Concerns_or_Open_Questions, text, ): Anything the committee should probe in the next round, if there is one.
+* **Recommendation** (Recommendation, select one, *): Your overall recommendation to the hiring committee.
+* **Additional Comments** (Additional_Comments, text, ): Anything not captured above, including follow-up items you promised the candidate.
+
+Note: The fields marked with \* are required to be filled out. The fields without \* are optional.
+
+## Before Publishing
+- Restrict access to submitted evaluations to the hiring committee; they are confidential personnel records and should be retained per the school's HR policy, then destroyed on schedule.
+- Brief every interviewer to rate only job-related criteria and never to record protected characteristics (age, disability, family status, and similar) anywhere on this form.
+- Hiring decisions must follow the school's equal-opportunity and anti-discrimination procedures — this form is an input to that process, not a decision, contract, or offer.
+- Publish a short rubric defining what Outstanding through Below Expectations mean for each rating so scores are comparable across interviewers.
+- Set a deadline for submissions relative to each debrief so no evaluation arrives after the vote.

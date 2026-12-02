@@ -1,71 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: health_assessment_template
+    title: General Health Assessment Form
     pages:
     - id: 1
-      name: patient_info
-      label: Patient Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name
       type: text
       options: []
       required: true
-    - id: 3
-      name: medications
-      label: Medications
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+    - id: 2
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select the patient's date of birth
+      type: date
+      options: []
       required: false
+    - id: 3
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date of this assessment
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: medical_history
+      label: Medical History Summary
+      hint: Briefly describe relevant past illnesses, surgeries, or hospitalizations
+      type: text
+      options: []
       required: false
     - id: 5
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: current_medications
+      label: Current Medications
+      hint: List all prescription and over-the-counter medications and doses
+      type: text
+      options: []
       required: false
     - id: 6
-      name: medical_conditions_list
-      label: Medical Conditions List
-      hint: null
+      name: allergies
+      label: Allergies and Reactions
+      hint: List allergies to medications, foods, or latex and the reaction
       type: text
       options: []
       required: false
     - id: 7
-      name: health_assessment
-      label: Health Assessment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: assessment_results
-      label: Assessment Results
-      hint: null
+      name: chronic_conditions
+      label: Chronic Conditions
+      hint: Select any diagnosed chronic conditions that apply
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Hypertension
+      - Diabetes
+      - Asthma or COPD
+      - Heart Disease
+      - None of the Above
+      - Other (describe below)
+      required: false
+    - id: 8
+      name: other_conditions
+      label: Other Conditions or Details
+      hint: Describe any conditions not listed above
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: consent_to_assess
+      label: Consent to Health Assessment
+      hint: Confirm the patient consents to this assessment
+      type: select_one
+      options:
+      - Yes, consent given
+      - No, consent not given
+      required: true
+    - id: 10
+      name: assessment_notes
+      label: Assessment Notes
+      hint: Enter the clinician's observations and next steps
+      type: text
+      options: []
       required: false

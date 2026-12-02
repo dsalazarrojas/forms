@@ -1,65 +1,34 @@
-# inspection_maintenance_report_form - Help Guide
+# Inspection Maintenance Report - Help Guide
+
 ## Purpose
-The inspection_maintenance_report_form is used to document the condition and maintenance status of assets or equipment in a warehouse or similar setting. It helps track and record information about asset inspections, including type, location, condition, and any repairs or maintenance performed.
+This form documents the condition of assets such as equipment, vehicles, or building systems during a maintenance inspection, so the maintenance team can track findings and schedule repairs. Maintenance staff and inspectors use it to record what was found, the recommended action, and the estimated cost. The form collects the asset type, number, and location, the condition found, a description of any issue, the inspection date, and the name of the inspector.
 
 ## How To Complete This Form
-
-1. Select the asset type(s) that you are reporting on.
-2. Enter the asset number of the asset being inspected.
-3. Choose the location where the asset is situated.
-4. Describe the condition of the asset (e.g., Good, Needs Inspection, Requires Repair).
-5. Enter the date when the inspection was reported.
-6. Enter the name of the person who reported the inspection.
-7. Provide any additional notes or comments about the asset.
-8. If applicable, enter the department responsible for the asset.
-9. If applicable, enter any comments or notes about the asset.
-10. Enter the date when the asset was inspected.
-11. If applicable, enter the time when the asset was inspected.
-12. Enter the name of the inspector who performed the inspection.
-13. Enter the ID number of the inspector who performed the inspection.
-14. Describe the equipment condition (e.g., Good, Needs Maintenance, Requires Repair).
-15. If applicable, enter the cost of any repairs performed.
-16. If applicable, enter the maintenance plan for the asset.
-17. Choose the inspection result (e.g., Good, Needs Inspection, Requires Repair).
-18. If applicable, enter any comments or notes about the asset.
-19. If applicable, enter the date when a follow-up action is planned.
-20. If applicable, enter the name of the person who will perform the follow-up action.
-21. Choose the follow-up status (e.g., True, False).
-22. If applicable, enter the date when the next inspection is scheduled.
-23. If applicable, enter the name of the inspector who will perform the next inspection.
-24. Choose the next inspection status (e.g., Scheduled, Rescheduled, Missed).
-25. If applicable, enter any additional comments or remarks about the asset.
+1. Enter the asset type, number, and location for the asset you inspected.
+2. Record the condition you found and describe the issue in plain, specific terms.
+3. Enter the inspection date and your name as the inspector.
+4. Choose the recommended action, such as scheduling a repair or replacing the asset.
+5. Optionally add the estimated repair cost, a follow-up date, and any additional comments.
+6. Submit the report so the maintenance team can act on it.
 
 ## Field-by-Field Explanation
-
-* **Asset Type**: Select the type of asset being inspected (e.g., Yes, No).
-* **Asset Number**: Enter the unique number assigned to the asset.
-* **Location**: Choose the location where the asset is situated (e.g., Warehouse 1, Warehouse 2, Warehouse 3).
-* **Condition**: Describe the condition of the asset (e.g., Good, Needs Inspection, Requires Repair).
-* **Date Reported**: Enter the date when the inspection was reported.
-* **Reported By**: Enter the name of the person who reported the inspection.
-* **Department**: If applicable, enter the department responsible for the asset.
-* **Notes**: Provide any additional notes or comments about the asset.
-* **Comments**: Enter any additional comments or notes about the asset.
-* **Date Inspected**: Enter the date when the asset was inspected.
-* **Time Inspected**: If applicable, enter the time when the asset was inspected.
-* **Inspector Name**: Enter the name of the inspector who performed the inspection.
-* **Inspector ID**: Enter the ID number of the inspector who performed the inspection.
-* **Equipment Condition**: Describe the condition of the equipment (e.g., Good, Needs Maintenance, Requires Repair).
-* **Repair Cost**: If applicable, enter the cost of any repairs performed.
-* **Maintenance Plan**: If applicable, enter the maintenance plan for the asset.
-* **Inspection Result**: Choose the inspection result (e.g., Good, Needs Inspection, Requires Repair).
-* **Followup**: If applicable, enter the date when a follow-up action is planned.
-* **Followup By**: If applicable, enter the name of the person who will perform the follow-up action.
-* **Followup Status**: Choose the follow-up status (e.g., True, False).
-* **Next Inspection**: If applicable, enter the date when the next inspection is scheduled.
-* **Next Inspector**: If applicable, enter the name of the inspector who will perform the next inspection.
-* **Next Inspection Status**: Choose the next inspection status (e.g., Scheduled, Rescheduled, Missed).
-* **Remarks**: Enter any additional comments or remarks about the asset.
+* **Asset Type**: Choose the type of asset being inspected, such as Equipment, Vehicle, or Safety Equipment.
+* **Asset Number**: Enter the number or tag assigned to the asset.
+* **Location**: Choose where the asset is located.
+* **Condition Found**: Choose the condition you found, from Good to Unsafe to Use.
+* **Description of Issue**: Describe what you found, including any damage or defects, with enough detail for the repair team to plan.
+* **Inspection Date**: Enter the date the inspection was performed.
+* **Inspected By**: Enter the name of the person who performed the inspection.
+* **Department**: Optional. Enter the department responsible for the asset.
+* **Recommended Action**: Choose the follow-up action you recommend for this asset.
+* **Estimated Repair Cost**: Optional. Enter the estimated cost of any needed repairs, in US dollars.
+* **Follow-Up Date**: Optional. Enter the date the follow-up work should be completed by.
+* **Additional Comments**: Optional. Add any other notes about the asset or the inspection.
 
 ## Tips
+* Use the asset number exactly as it is tagged on the asset so the report is easy to match.
+* Describe the issue with specifics, such as where on the asset the damage is and what happens when it is used.
+* If you mark an asset Unsafe to Use, flag it to the maintenance supervisor immediately instead of waiting for the report to be read.
 
-* Ensure that you fill out all required fields.
-* Double-check your entries for accuracy.
-* Use clear and concise language when filling out fields.
-* If you're unsure about any field, contact the asset manager or supervisor for guidance.
+## Before Publishing
+Before you publish this form, confirm the list of asset types, locations, and the person who receives the reports so submissions go to the right team. Make clear that this form records findings for planning but does not by itself certify that equipment is safe, compliant, or fit for use — that determination belongs to the qualified maintenance supervisor or a licensed inspector. If safety-critical findings must be reported within a certain window, state that process separately, and note that tagging an asset Unsafe to Use should trigger an immediate escalation. Keep inspection records organized by asset number so the history of each asset is easy to retrieve.

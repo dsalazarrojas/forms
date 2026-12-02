@@ -1,70 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: flooring_cleaning_chemical_survey
+    title: Flooring Cleaning Chemical Survey
     pages:
     - id: 1
       name: flooring_type
-      label: Flooring Types
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: chemical_used
-      label: Chemical Used
-      hint: null
+      label: Flooring Type in This Area
+      hint: The dominant floor surface in the area you are surveying. Complete one submission per area.
       type: select_one
       options:
-      - Chemical 1
-      - Chemical 2
-      - Chemical 3
-      required: false
+      - Vinyl / LVT
+      - Tile
+      - Hardwood
+      - Concrete
+      - Laminate
+      - Stone
+      - Carpet
+      - Other
+      required: true
+    - id: 2
+      name: chemical_used
+      label: Cleaning Chemical Category Used
+      hint: The product family currently applied to this area. Pick the closest category if you use a branded product.
+      type: select_one
+      options:
+      - Neutral pH Cleaner
+      - Alkaline Degreaser
+      - Acidic Descaler
+      - Disinfectant
+      - Floor Stripper
+      - Finish or Sealer
+      - Enzymatic Cleaner
+      - Other
+      required: true
     - id: 3
       name: satisfaction
-      label: Satisfaction
-      hint: null
+      label: Satisfaction With Current Chemical (1-10)
+      hint: Rate how well the current chemical performs on this floor. 1 means failing, 10 means excellent.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: issues
-      label: Issues
-      hint: null
+      label: Issues Observed With the Current Chemical
+      hint: Select every problem you have personally observed on this area with the current product.
       type: select_multiple
       options:
-      - Issue 1
-      - Issue 2
-      - Issue 3
+      - Residue or Film Left Behind
+      - Streaking
+      - Damage to Floor Finish
+      - Slippery Surface After Cleaning
+      - Strong Odor
+      - Slow Drying Time
+      - Product Availability Problems
+      - None
       required: false
     - id: 5
       name: maintenance_decision
-      label: Maintenance
-      hint: null
+      label: Maintenance Decision or Next Step
+      hint: What is planned next for this area — continue as is, trial an alternative, deep clean, or refinish?
       type: text
       options: []
       required: false
     - id: 6
       name: flooring_condition
-      label: Flooring Condition
-      hint: null
+      label: Current Flooring Condition
+      hint: The visible state of the floor today, regardless of which chemical caused it.
       type: select_one
       options:
       - Good
-      - Poor
       - Average
+      - Poor
       required: false
     - id: 7
       name: facility_manager
       label: Facility Manager
-      hint: null
+      hint: The person accountable for this space, so follow-up questions reach the right contact.
       type: text
       options: []
       required: false
     - id: 8
       name: cleaning_team
-      label: Cleaning Team
-      hint: null
+      label: Cleaning Team or Contractor
+      hint: Who cleans this area — an in-house team or an external contractor? Application method affects results.
       type: text
       options: []
       required: false

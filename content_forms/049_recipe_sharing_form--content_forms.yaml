@@ -1,54 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: ประกipie_sharing_form
+    title: Recipe Sharing Submission
     pages:
     - id: 1
-      name: recipe_sharing
-      label: Sharing Form
-      hint: null
+      name: recipe_name
+      label: Recipe Name
+      hint: The name you call this dish, such as Weeknight Chicken Adobo.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: ingredients
-      label: Ingredients
-      hint: null
+      name: contributor_name
+      label: Your Name
+      hint: Name to credit alongside the recipe if it is published.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: instructions
-      label: Instructions
-      hint: null
-      type: text
+      name: contributor_email
+      label: Email Address
+      hint: Used only if the editors have questions about your recipe.
+      type: email
       options: []
       required: false
     - id: 4
-      name: recipe_name
-      label: Recipe Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: serving_size
-      label: Serving Size
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: cooking_time
-      label: Cooking Time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: category
       label: Category
-      hint: null
+      hint: Primary cooking style that best fits this recipe.
       type: select_one
       options:
       - Baking
@@ -57,42 +36,53 @@ inputSchema:
       - Boiling
       - Steaming
       - Other
+      required: true
+    - id: 5
+      name: ingredients
+      label: Ingredients
+      hint: List every ingredient with its quantity, one per line, such as 2 cups flour.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: instructions
+      label: Instructions
+      hint: Step-by-step method from prep through finishing, numbered one step per line.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: serving_size
+      label: Serving Size
+      hint: How many people this recipe serves or how much it makes, such as Serves 4.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: ingredients_list
-      label: Ingredients List
-      hint: null
-      type: text
+      name: cooking_time
+      label: Cooking Time In Minutes
+      hint: Total active plus passive time in minutes, such as 45.
+      type: number
       options: []
       required: false
     - id: 9
-      name: ingredients_description
-      label: Ingredients Description
-      hint: null
-      type: text
-      options: []
+      name: allergens
+      label: Allergen Notes
+      hint: Select any major allergens this recipe contains so readers can cook safely.
+      type: select_multiple
+      options:
+      - Contains Nuts
+      - Contains Dairy
+      - Contains Gluten
+      - Contains Eggs
+      - Contains Shellfish
+      - Contains Soy
+      - None Of These
       required: false
     - id: 10
-      name: cooking_method
-      label: Cooking Method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: serving_size_unit
-      label: Serving Size Unit
-      hint: null
-      type: select_one
-      options:
-      - cups
-      - tablespoons
-      - prophets
-      required: false
-    - id: 12
       name: recipe_image
-      label: Recipe Image
-      hint: null
+      label: Recipe Photo Link
+      hint: URL of a photo of the finished dish, hosted where editors can view it.
       type: text
       options: []
       required: false

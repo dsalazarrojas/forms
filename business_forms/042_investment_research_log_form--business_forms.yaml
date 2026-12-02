@@ -1,200 +1,129 @@
 inputSchema:
   type: object
   properties:
-    title: investment_research_log_form
+    title: Investment Research Project Log
     pages:
     - id: 1
       name: company_name
       label: Company Name
-      hint: null
+      hint: Enter the legal name of the company being researched
       type: text
       options: []
       required: true
     - id: 2
       name: project_name
-      label: Project Name
-      hint: null
+      label: Project or Deal Name
+      hint: Enter the internal project, deal, or ticker name for this research effort
       type: text
       options: []
       required: true
     - id: 3
       name: research_start_date
       label: Research Start Date
-      hint: null
+      hint: Select the date research began
       type: date
       options: []
       required: true
     - id: 4
       name: research_end_date
-      label: Research End Date
-      hint: null
+      label: Expected Completion Date
+      hint: Select the target date for completing this research phase
       type: date
       options: []
-      required: true
+      required: false
     - id: 5
       name: research_status
       label: Research Status
-      hint: null
+      hint: Choose the current status of this research item
       type: select_one
       options:
       - Active
-      - Inactive
+      - On Hold
+      - Completed
       - Cancelled
-      required: false
+      required: true
     - id: 6
       name: research_type
       label: Research Type
-      hint: null
+      hint: Select all asset classes or research types that apply
       type: select_multiple
       options:
       - Equity
       - Debt
-      - Other
       - Real Estate
+      - Alternative Assets
+      - Other
       required: false
     - id: 7
-      name: research_notes
-      label: Research Notes
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 8
-      name: contact_email
-      label: Contact E-mail
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 9
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: company_website
-      label: Company Website
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: project_website
-      label: Project Website
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: investment_amount
-      label: Investment Amount
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 13
-      name: investment_return
-      label: Investment Return
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 14
-      name: project_location
-      label: Project Location
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: research_category
-      label: Research Category
-      hint: null
-      type: select_multiple
-      options:
-      - Equity
-      - Debt
-      - Other
-      - Real Estate
-      required: false
-    - id: 16
       name: research_priority
       label: Research Priority
-      hint: null
+      hint: Set the priority level for this research relative to your pipeline
       type: select_one
       options:
       - High
       - Medium
       - Low
       required: false
-    - id: 17
+    - id: 8
+      name: investment_amount
+      label: Potential Investment Amount (USD)
+      hint: Enter the estimated amount under consideration, numbers only, without commas
+      type: number
+      options: []
+      required: false
+    - id: 9
+      name: investment_return
+      label: Expected Return
+      hint: Enter the expected annual return as a percentage, for example 8 for 8 percent
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: project_location
+      label: Project Location
+      hint: Enter city and country or region where the company or project operates
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: project_manager
-      label: Project Manager
-      hint: null
+      label: Research Owner
+      hint: Enter the name of the person accountable for this research item
       type: text
       options: []
       required: true
-    - id: 18
+    - id: 12
       name: research_team
-      label: Research Team
-      hint: null
+      label: Supporting Team Members
+      hint: List other team members contributing, or leave blank if solo
       type: text
       options: []
-      required: true
-    - id: 19
-      name: research_lead
-      label: Research Lead
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: research_members
-      label: Research Members
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: research_status_note
-      label: Research Status Note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 22
-      name: company_status
-      label: Company Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Cancelled
       required: false
-    - id: 23
-      name: company_notes
-      label: Company Notes
-      hint: null
-      type: note
+    - id: 13
+      name: research_notes
+      label: Research Summary and Notes
+      hint: Summarize key findings, sources reviewed, and open questions
+      type: text
       options: []
       required: true
-    - id: 24
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Cancelled
+    - id: 14
+      name: contact_email
+      label: Contact Email
+      hint: Enter the internal or external contact email for follow-up
+      type: email
+      options: []
       required: false
-    - id: 25
-      name: project_notes
-      label: Project Notes
-      hint: null
-      type: note
+    - id: 15
+      name: company_website
+      label: Company Website
+      hint: Enter the primary website URL for reference, starting with https://
+      type: text
       options: []
-      required: true
+      required: false
+    - id: 16
+      name: next_review_date
+      label: Next Review Date
+      hint: Select when this log entry should be reviewed or updated next
+      type: date
+      options: []
+      required: false

@@ -1,111 +1,134 @@
 inputSchema:
   type: object
   properties:
-    title: doggie_meet_amp_greet_info_form
+    title: Doggie Meet and Greet Information Form
     pages:
     - id: 1
-      name: pet_name
-      label: Pet Name
-      hint: null
+      name: owner_name
+      label: Owner Name
+      hint: Enter your full name as the dog's owner or primary caregiver.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: pet_birthday
-      label: Pet Birthday
-      hint: null
-      type: date
+      name: owner_phone
+      label: Owner Phone
+      hint: Enter the best number to reach you on the day of the meet and greet.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: pet_breed
-      label: Pet Breed
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: owner_email
+      label: Owner Email
+      hint: Enter your email for confirmation and updates.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: pet_type
-      label: Pet Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: pet_name
+      label: Dog's Name
+      hint: Enter your dog's name as you would like staff to use it.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: pet_weight
-      label: Pet Weight
-      hint: null
-      type: number
+      name: pet_birthday
+      label: Dog's Birthday or Age
+      hint: Enter the birth date if known, or an approximate age such as 3 years.
+      type: text
       options: []
       required: false
     - id: 6
-      name: pet_color
-      label: Pet Color
-      hint: null
+      name: pet_breed
+      label: Breed
+      hint: Enter your dog's breed or mix, for example Labrador Mix.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: pet_weight
+      label: Weight
+      hint: Enter your dog's weight in pounds or kilograms.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: pet_sex
+      label: Sex
+      hint: Select your dog's sex.
+      type: select_one
+      options:
+      - Male
+      - Female
+      required: false
+    - id: 9
+      name: pet_spayed_neutered
+      label: Spayed or Neutered
+      hint: Select whether your dog is spayed or neutered.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 7
-      name: pet_hair_length
-      label: Pet Hair Length
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: pet_notes
-      label: Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: pet_photo_url
-      label: Pet Photo Url
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 10
-      name: pet_photo_alt_url
-      label: Pet Photo Alt Url
-      hint: null
+      name: pet_color
+      label: Coat Color
+      hint: Briefly describe your dog's coat color.
       type: text
       options: []
       required: false
     - id: 11
-      name: pet_owner_name
-      label: Owner Name
-      hint: null
-      type: text
-      options: []
+      name: pet_hair_length
+      label: Coat Length
+      hint: Select your dog's coat length.
+      type: select_one
+      options:
+      - Short
+      - Medium
+      - Long
       required: false
     - id: 12
-      name: pet_owner_phone
-      label: Owner Phone
-      hint: null
+      name: vaccination_status
+      label: Vaccination Status
+      hint: Confirm that core vaccinations are current. You may be asked to bring proof on the day.
+      type: select_one
+      options:
+      - Vaccinations are current
+      - Vaccinations are not current
+      - Unsure — I will check with my veterinarian
+      required: true
+    - id: 13
+      name: pet_temperament
+      label: Temperament and Behavior Notes
+      hint: Describe how your dog behaves around people and other dogs, and any triggers staff should know.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: medical_notes
+      label: Medical Needs and Allergies
+      hint: List any medical conditions, medications, or allergies staff should be aware of.
       type: text
       options: []
       required: false
-    - id: 13
-      name: pet_owner_email
-      label: Owner Email
-      hint: null
-      type: email
+    - id: 15
+      name: preferred_date
+      label: Preferred Meet and Greet Date
+      hint: Select the date you would prefer for the meet and greet.
+      type: date
       options: []
       required: false
-    - id: 14
-      name: pet_address
-      label: Pet Address
-      hint: null
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else that will help staff prepare for your dog's visit.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: owner_address
+      label: Owner Address
+      hint: Enter your street address, city, state, and zip. Optional.
       type: text
       options: []
       required: false

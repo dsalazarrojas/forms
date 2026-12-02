@@ -1,60 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: tenant_agreement_discharge_form
+    title: Tenant Agreement Discharge Form
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
+      name: intro_note
+      label: About This Form
+      hint: This form records that both parties agree the tenancy has ended and on what terms — it is not legal advice
       type: note
       options: []
       required: false
     - id: 2
-      name: landlord_agreement
-      label: Landlord Agreement
-      hint: null
-      type: select_multiple
-      options:
-      - Landlord
-      - Tenant
-      required: false
+      name: property_address
+      label: Rental Property Address
+      hint: Full address of the unit being vacated
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: tenant_signature
-      label: Tenant Signature
-      hint: null
+      name: tenant_name
+      label: Tenant Full Name
+      hint: As it appears on the lease agreement
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: landlord_signature
-      label: Landlord Signature
-      hint: null
+      name: landlord_name
+      label: Landlord or Manager Name
+      hint: Person or company authorized to act for the owner
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: date_discharged
-      label: Date Discharged
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: reason_discharged
-      label: Reason Discharged
-      hint: null
+      name: discharge_type
+      label: Type of Discharge
+      hint: How the tenancy is being brought to an end
       type: select_one
       options:
-      - Default
-      - Nonpayment
-      - Nonrenewal
-      - Mutual agreement
-      required: false
+      - Mutual agreement — both parties agree to end the tenancy
+      - Lease expiration — fixed term ended and will not renew
+      - Early termination — tenant or landlord ends the tenancy before the term expires
+      - Non-renewal notice — one party declined to renew
+      required: true
+    - id: 6
+      name: date_discharged
+      label: Effective Discharge Date
+      hint: Last day of tenancy or the date both parties agree the agreement ends
+      type: date
+      options: []
+      required: true
     - id: 7
-      name: agreement_term
-      label: Term of Agreement
-      hint: null
-      type: number
+      name: reason_details
+      label: Reason and Additional Details
+      hint: Brief explanation and any agreed conditions such as final rent, deposit handling, or key return
+      type: text
       options: []
       required: false
+    - id: 8
+      name: tenant_signature
+      label: Tenant Signature (Type Full Name)
+      hint: Typing your name indicates you agree to the discharge as described
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: landlord_signature
+      label: Landlord Signature (Type Full Name)
+      hint: Typing your name indicates you agree to the discharge as described
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: signature_date
+      label: Date Signed
+      hint: Date both parties sign this record
+      type: date
+      options: []
+      required: true

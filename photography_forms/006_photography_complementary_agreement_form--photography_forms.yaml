@@ -12,61 +12,96 @@
 inputSchema:
   type: object
   properties:
-    title: photography_complementary_agreement_form
+    title: Photography Complementary Agreement Form
     pages:
     - id: 1
-      name: service_description
-      label: Service Description
-      hint: null
+      name: photographer_name
+      label: Photographer Name
+      hint: Full name of the photographer providing the complementary session
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: photographer_info
-      label: Photographer Information
-      hint: null
-      type: text
+      name: photographer_email
+      label: Photographer Email
+      hint: Contact email for the photographer
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: client_info
-      label: Client Information
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Full name of the client receiving the complementary session
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: service_details
-      label: Service Details
-      hint: null
+      name: client_email
+      label: Client Email
+      hint: Contact email for the client
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: session_type
+      label: Session Type
+      hint: What kind of shoot is this? For example, portrait, family, or brand session
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: session_date
+      label: Session Date
+      hint: The date the session is scheduled
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: session_location
+      label: Session Location
+      hint: Where the session will take place
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: complementary_fee
+      label: Complementary Fee
+      hint: This field is normally $0 — enter the amount, if any, charged for the session
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: usage_rights
+      label: Usage Rights
+      hint: What is the photographer allowed to do with the photos? For example, portfolio, social media, or limited print use
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: photo_delivery
+      label: Photo Delivery Timeline
+      hint: When will the client receive the edited photos?
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: additional_terms
+      label: Additional Terms and Conditions
+      hint: Any extra agreements, such as cancellation, reshoot, or model release requirements
       type: note
       options: []
       required: false
-    - id: 5
-      name: payment_details
-      label: Payment Details
-      hint: null
+    - id: 12
+      name: client_signature
+      label: Client Signature
+      hint: Type the client's full name to acknowledge and accept the terms
       type: text
       options: []
-      required: false
-    - id: 6
-      name: terms_conditions
-      label: Terms and Conditions
-      hint: null
-      type: text
+      required: true
+    - id: 13
+      name: signature_date
+      label: Signature Date
+      hint: Today's date
+      type: date
       options: []
-      required: false
-    - id: 7
-      name: photographer_info
-      label: Photographer
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: client_kontakt
-      label: Client Kontakt
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

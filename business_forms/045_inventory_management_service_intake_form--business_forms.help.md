@@ -1,36 +1,33 @@
-# inventory_management_service_intake_form - Help Guide
+# Inventory Management Service Intake Form - Help Guide
+
 ## Purpose
-The inventory management service intake form is designed to collect essential information about a new inventory management service request. This form is used to process requests efficiently and ensure that they are assigned to the right team member.
+This intake form collects the details needed to quote and schedule an inventory management engagement. It is used by businesses requesting help with counting, organizing, or tracking stock, and by the provider team triaging the request. The information lets the team estimate scope, assign the right staff, and confirm timing before committing resources.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the **Business Name** in the text field provided.
-2. Choose the correct **Business Type** from the dropdown list (Retail or Manufacturing).
-3. Enter the **Location** in the text field.
-4. Enter your **Email** address.
-5. Enter your **Phone Number**.
-6. Describe the **Inventory Description** in the text field.
-7. Select the **Inventory Level** from the dropdown list (Low, Medium, or High).
-8. Enter the desired **Delivery Window**.
-9. Select the **Date** for the request.
-10. Select the **Time** for the request.
-11. Add any additional **Note** regarding the request.
-12. Choose the team member to **Assign To** from the dropdown list (chatjimmy or Other).
+1. Enter your business name, type, and the address where the inventory work will take place.
+2. Provide an email and phone number for scheduling updates.
+3. Describe the inventory in scope and select the current stock level.
+4. Add your preferred start date, time, and service window, then include any access or system details and submit.
 
 ## Field-by-Field Explanation
-* **Business Name** (text): Enter the name of the business requesting the service.
-* **Business Type** (select_one): Choose the type of business (Retail or Manufacturing).
-* **Location** (text): Enter the physical location of the business.
-* **Email** (email): Enter a valid email address.
-* **Phone** (text): Enter a valid phone number.
-* **Inventory Description** (text): Describe the inventory management request.
-* **Inventory Level** (select_multiple): Select the urgency level of the request (Low, Medium, or High).
-* **Delivery Window** (number): Enter the time frame for delivery (in hours).
-* **Date** (date): Select the date for the request.
-* **Time** (time): Select the time for the request.
-* **Note** (note): Add any additional information regarding the request.
-* **Assign To** (select_one): Select the team member to assign the request to (chatjimmy or Other).
-* **Created By** (text): This field is not used as part of the form, so it can be ignored.
+* **Business Name** (`business_name`, text, required): Name of the business requesting the service.
+* **Business Type** (`business_type`, select_one, required): Category such as Retail, Manufacturing, or Wholesale. Choose Other if none fits and clarify in Additional Details.
+* **Service Location** (`location`, text, required): Physical site for the work. Include city and any unit or warehouse identifier.
+* **Contact Email** (`email`, email, required): Primary email for confirmations and follow-up questions.
+* **Contact Phone** (`phone`, text, optional): Alternate number for urgent scheduling changes.
+* **Inventory Description** (`inventory_description`, text, required): What needs to be managed, for example 1,200 retail SKUs across two storerooms or raw steel and components in Zone B.
+* **Current Stock Level** (`inventory_level`, select_one, required): Overall level today. Use Stockout Risk if you are close to running out of key items.
+* **Preferred Service Window** (`delivery_window`, text, optional): General availability, such as weekday mornings or after closing.
+* **Preferred Start Date** (`date`, date, optional): Earliest date you can accommodate the team on site or remotely.
+* **Preferred Start Time** (`time`, time, optional): Preferred start time on that date.
+* **Additional Details** (`note`, note, optional): Access codes, inventory system in use, or constraints like freezer storage.
+* **Assign To Team Member** (`assigned_to`, select_one, optional): Internal routing field. Requesters may leave it as Unassigned.
+* **Submitted By** (`created_by`, text, optional): Your name so the team knows who sent the request.
 
-Note: This form has been designed with the goal of streamlining the inventory management service intake process, ensuring that requests are processed efficiently and assigned to the right team member. By providing clear and concise information, you can help us better serve your business needs.
+## Before Publishing
+Inventory counts often involve sensitive operational data and physical-site access, so limit who can view submissions and how long they are retained. Do not present this intake as a guaranteed service level or quote; pricing, timing, and availability are confirmed after review. Replace the generic Assign To options with your actual team or role names before going live, and verify that any service-window promises match your real capacity. If you handle regulated goods such as food, pharmaceuticals, or hazardous materials, add your specific handling requirements outside the form.
+
+## Tips
+* The more precise the inventory description, the faster the estimate. Include approximate SKU counts, locations, and systems in use.
+* If you are unsure about current stock level, choose the closest option and explain in Additional Details.
+* Double-check the service location and email before submitting to avoid delays in scheduling.

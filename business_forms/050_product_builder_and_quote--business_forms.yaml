@@ -1,65 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: product_builder_and_quote
+    title: Custom Product Builder and Instant Quote Form
     pages:
     - id: 1
-      name: product
-      label: Choose Product
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: introduction
+      label: Build Your Product and Get a Quote
+      hint: Select your options below for an instant estimate. Final pricing is confirmed by sales.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: quantity
-      label: Choose Quantity
-      hint: null
+      name: product_category
+      label: Product Category
+      hint: Choose the category you are interested in.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Furniture
+      - Signage and Displays
+      - Packaging
+      - Apparel and Merch
+      - Custom Fabrication
+      - Other
+      required: true
     - id: 3
-      name: product_name
-      label: Product Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: product_model
+      label: Product Model or Style
+      hint: Select the model, or choose Custom if you need something bespoke.
+      type: select_one
+      options:
+      - Standard
+      - Premium
+      - Deluxe
+      - Custom Design
+      required: true
     - id: 4
-      name: product_price
-      label: Product Price
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: quantity
+      label: Quantity Needed
+      hint: Choose the number of units for this quote.
+      type: select_one
+      options:
+      - 1 to 10 Units
+      - 11 to 50 Units
+      - 51 to 100 Units
+      - 101 to 500 Units
+      - 500+ Units
+      required: true
     - id: 5
-      name: quote
-      label: Quote
-      hint: null
+      name: customization_details
+      label: Customization Details
+      hint: Describe colors, materials, dimensions, or artwork. Example 24x36 inches, matte black.
       type: text
       options: []
       required: false
     - id: 6
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
-      options: []
+      name: budget_range
+      label: Estimated Budget Range
+      hint: Helps us tailor options to your budget.
+      type: select_one
+      options:
+      - Under $500
+      - $500 to $1,500
+      - $1,500 to $5,000
+      - $5,000 to $15,000
+      - Over $15,000
       required: false
     - id: 7
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: customer_phone
-      label: Customer Phone
-      hint: null
+      name: customer_name
+      label: Your Full Name
+      hint: Enter your name so we can address your quote correctly.
       type: text
       options: []
+      required: true
+    - id: 8
+      name: customer_email
+      label: Email Address
+      hint: We will send your quote to this email. Use a valid format.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: customer_phone
+      label: Phone Number
+      hint: Optional, for faster follow-up about delivery or artwork.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: delivery_timeline
+      label: Desired Delivery Timeline
+      hint: When do you need the finished product?
+      type: select_one
+      options:
+      - As Soon As Possible
+      - Within 2 Weeks
+      - Within 1 Month
+      - Within 3 Months
+      - Flexible
       required: false

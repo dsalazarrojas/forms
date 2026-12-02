@@ -1,41 +1,30 @@
-# media_coverage_slot_booking_form - Help Guide
+# Media Coverage Slot Booking Form - Help Guide
+
 ## Purpose
-The media_coverage_slot_booking_form is used to book media slots for events and schedule media coverage.
+This form lets event organisers, PR teams, and journalists request a scheduled media coverage slot for an upcoming event. It is used by requesters to propose timing, coverage type, and delivery format, and by the event media team to approve slots, avoid overlaps, and coordinate with reporters and crew. The form collects event details, requested timing, and contact information.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Enter the Event Title in the "Event Title" field. This is the title of the event you are seeking media coverage for.
-2. Select the Event Date using the "Event Date" field. This is the date on which the event will take place.
-3. Enter the Event Time using the "Event Time" field. This is the time when the event will happen.
-4. Enter the Media Slot Name in the "Media Slot Name" field. This is the name of the media slot you are booking.
-5. Select the Slot Start Time using the "Slot Start Time" field. This is the start time of the media slot.
-6. Select the Slot End Time using the "Slot End Time" field. This is the end time of the media slot.
-7. Enter the Slot Duration using the "Slot Duration" field. This is the length of time you are booking for the media slot.
-8. Enter the Coverage Name in the "Coverage Name" field. This is the name of the person or organization requesting media coverage.
-9. Select the Media Type using the "Media Type" field. This is the type of media coverage you are booking (e.g., Option 1, Option 2, etc.).
-10. Select the Media Format using the "Media Format" field. This is the format of the media coverage (e.g., Option 1, Option 2, etc.).
-11. Enter the Reporter Name in the "Reporter Name" field. This is the name of the reporter covering the event.
-12. Enter the Reporter Contact in the "Reporter Contact" field. This is the contact information for the reporter.
-13. Select the Booking Date using the "Booking Date" field. This is the date on which you are booking the media slot.
-14. Select the Booking Time using the "Booking Time" field. This is the time when you are booking the media slot.
-15. Enter the Booking Duration using the "Booking Duration" field. This is the length of time you are booking the media slot for.
-16. Select the Booking Status using the "Booking Status" field. This is the status of the booking (e.g., Option 1, Option 2, etc.).
+Enter your name, email, and media outlet, then describe the event title, date, and location. Choose your requested start and end times, select the coverage type and delivery format, and add reporter contact details and any special requirements. Check your times before submitting — the media team will confirm or propose an alternative.
 
 ## Field-by-Field Explanation
 
-* **Event Title** (`event_title`, text, required): Enter a brief title for the event.
-* **Event Date** (`event_date`, date, required): Select the date of the event.
-* **Event Time** (`event_time`, time, required): Enter the time of the event.
-* **Media Slot Name** (`media_slot_name`, text, required): Enter the name of the media slot being booked.
-* **Slot Start Time** (`slot_start_time`, time, required): Select the start time of the media slot.
-* **Slot End Time** (`slot_end_time`, time, required): Select the end time of the media slot.
-* **Slot Duration** (`slot_duration`, number, required): Enter the length of time the media slot is being booked for.
-* **Coverage Name** (`coverage_name`, text, required): Enter the name of the person or organization requesting media coverage.
-* **Media Type** (`media_type`, select_one, required): Select the type of media coverage being booked (e.g., Option 1, Option 2, etc.).
-* **Media Format** (`media_format`, select_one, required): Select the format of the media coverage (e.g., Option 1, Option 2, etc.).
-* **Reporter Name** (`reporter_name`, text, required): Enter the name of the reporter covering the event.
-* **Reporter Contact** (`reporter_contact`, text, required): Enter the contact information for the reporter.
-* **Booking Date** (`booking_date`, date, required): Select the date on which you are booking the media slot.
-* **Booking Time** (`booking_time`, time, required): Select the time when you are booking the media slot.
-* **Booking Duration** (`booking_duration`, number, required): Enter the length of time you are booking the media slot for.
-* **Booking Status** (`booking_status`, select_multiple, required): Select the status of the booking (e.g., Option 1, Option 2, etc.).
+* **Your Full Name (text, required):** Person submitting the request.
+* **Email Address (email, required):** For slot confirmation and day-of coordination.
+* **Media Outlet or Organisation (text, required):** Publication, channel, or company you represent.
+* **Event Title (text, required):** Name of the event to be covered.
+* **Event Date (date, required):** Date of the event.
+* **Event Location (text, optional):** Venue or city; helps with crew planning.
+* **Requested Slot Start Time (time, required):** When you would like coverage to begin.
+* **Requested Slot End Time (time, required):** When coverage would end.
+* **Coverage Type (select_one, required):** Live broadcast, recorded video, photography, radio/podcast, or print/online article.
+* **Delivery Format (select_one, required):** Video file, photo set, audio file, written article, or live stream link.
+* **Reporter or Crew Contact Name (text, optional):** Day-of contact if different from the requester.
+* **Reporter Phone or Email (text, optional):** Best way to reach the crew during the event.
+* **Special Requirements or Notes (text, optional):** Power, staging, press access, or interview requests.
+
+## Before Publishing
+
+* **This is a request, not a confirmed slot.** State that submissions are reviewed for availability and editorial fit, include response times, and explain how approved slots are confirmed and how conflicts are resolved.
+* **Prevent overlaps and over-booking.** Limit slots per event, enforce that end time is after start time, and show remaining availability if you take multiple bookings. Keep the event date and slot times in the same time zone and label it.
+* **Clarify credentials and access.** Add a note about which coverage types require press accreditation, where to collect badges, and that coverage does not guarantee exclusive access.
+* **Customise per event.** Replace generic timing fields with your event's actual window (e.g., exhibition hours), add venue-specific access instructions, and link to your media policy or embargo terms.

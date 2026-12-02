@@ -1,200 +1,174 @@
 inputSchema:
   type: object
   properties:
-    title: home_health_caregiver_incident_report
+    title: Home Health Caregiver Incident Report
     pages:
     - id: 1
       name: incident_type
       label: Incident Type
-      hint: null
+      hint: Choose the category that best describes the incident.
       type: select_one
       options:
-      - Caregiver
-      - Agency
-      required: false
+      - Fall
+      - Medication error
+      - Injury
+      - Behavioral incident
+      - Infection or exposure
+      - Equipment issue
+      - Other
+      required: true
     - id: 2
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Enter the date the incident occurred.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: location
-      label: Location
-      hint: null
-      type: text
+      name: incident_time
+      label: Incident Time
+      hint: Enter the time the incident occurred, if known.
+      type: time
       options: []
       required: false
     - id: 4
-      name: description
-      label: Description
-      hint: null
-      type: note
+      name: client_name
+      label: Client Name
+      hint: Enter the name of the client involved, if it is appropriate to record it here.
+      type: text
       options: []
       required: false
     - id: 5
-      name: follow_up
-      label: Follow up
-      hint: null
-      type: select_multiple
-      options:
-      - First Contact
-      - Second Contact
-      - Third Contact
-      required: false
+      name: location
+      label: Location
+      hint: Enter where the incident took place, such as the client's home address or a specific room.
+      type: text
+      options: []
+      required: true
     - id: 6
+      name: description
+      label: Incident Description
+      hint: Describe what happened in as much detail as you can, including what led up to it.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: immediate_actions
+      label: Immediate Actions Taken
+      hint: List any steps taken right away, such as first aid, contacting a supervisor, or notifying family.
+      type: text
+      options: []
+      required: false
+    - id: 8
       name: reported_by
-      label: Reported by
-      hint: null
+      label: Reported By
+      hint: Choose who is filing this report.
       type: select_one
       options:
       - Caregiver
       - Agency
-      required: false
-    - id: 7
+      - Family member
+      - Other
+      required: true
+    - id: 9
       name: incident_status
       label: Incident Status
-      hint: null
+      hint: Choose the current status of this report.
       type: select_one
       options:
       - Open
+      - Under investigation
       - Closed
-      required: false
-    - id: 8
-      name: resolution
-      label: Resolution
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 10
       name: outcome
       label: Outcome
-      hint: null
+      hint: Choose the outcome of the incident, if known.
       type: select_one
       options:
-      - Good
-      - Poor
+      - Resolved
+      - No action needed
+      - Referred for further review
       - Unknown
       required: false
-    - id: 10
-      name: follow_up_date
-      label: Follow up Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 11
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: agency_name
+      label: Agency Name
+      hint: Enter the name of the home health agency involved.
+      type: text
       options: []
       required: false
     - id: 12
-      name: agency_name
-      label: Agency Name
-      hint: null
+      name: agency_phone
+      label: Agency Phone
+      hint: Enter a phone number for the agency, if needed for follow-up.
       type: text
       options: []
       required: false
     - id: 13
-      name: agency_phone
-      label: Agency Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: agency_fax
-      label: Agency Fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
       name: agency_email
       label: Agency Email
-      hint: null
+      hint: Enter an email address for the agency, if needed for follow-up.
       type: email
       options: []
       required: false
-    - id: 16
+    - id: 14
       name: caregiver_name
       label: Caregiver Name
-      hint: null
+      hint: Enter the name of the caregiver involved in the incident.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: caregiver_phone
+      label: Caregiver Phone
+      hint: Enter a phone number where the caregiver can be reached.
       type: text
       options: []
       required: false
+    - id: 16
+      name: caregiver_email
+      label: Caregiver Email
+      hint: Enter an email address for the caregiver, if needed for follow-up.
+      type: email
+      options: []
+      required: false
     - id: 17
-      name: caregiver_phone
-      label: Caregiver Phone
-      hint: null
+      name: follow_up_person
+      label: Follow-up Person
+      hint: Enter the name of the person responsible for following up on this incident.
       type: text
       options: []
       required: false
     - id: 18
-      name: caregiver_email
-      label: Caregiver Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: follow_up_contact
-      label: Follow up Contact
-      hint: null
-      type: select_one
-      options:
-      - First Contact
-      - Second Contact
-      - Third Contact
-      required: false
-    - id: 20
-      name: follow_up_person
-      label: Follow up Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: follow_up_date
-      label: Follow up Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: notes2
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: follow_up_notes
-      label: Follow up Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: follow_up_contacted_by
-      label: Follow up Contacted by
-      hint: null
-      type: select_one
-      options:
-      - Caregiver
-      - Agency
-      required: false
-    - id: 25
       name: follow_up_contact_method
-      label: Follow up Contact Method
-      hint: null
+      label: Follow-up Contact Method
+      hint: Choose how the follow-up will be made.
       type: select_one
       options:
       - Call
       - Email
       - Visit
+      - Not applicable
+      required: false
+    - id: 19
+      name: follow_up_date
+      label: Follow-up Date
+      hint: Enter the date the follow-up is scheduled or was completed.
+      type: date
+      options: []
+      required: false
+    - id: 20
+      name: follow_up_notes
+      label: Follow-up Notes
+      hint: Record the outcome of follow-up contacts and any next steps.
+      type: text
+      options: []
+      required: false
+    - id: 21
+      name: notes
+      label: Additional Notes
+      hint: Optional. Add any other information that should be part of the record.
+      type: text
+      options: []
       required: false

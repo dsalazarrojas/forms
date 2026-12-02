@@ -1,42 +1,77 @@
-# **Learning Science Roundtable Registration Form - Help Guide**
+# Learning Science Roundtable Registration Form - Help Guide
+## Purpose
+This form registers a learning science roundtable with the event organizers. It is completed by the person hosting or coordinating the roundtable and reviewed by the organizing team. It collects the roundtable's title, schedule, location, expected attendance, discussion topic, facilitator, and the contact details of the person submitting the registration.
 
-## **Purpose**
-This form is designed to collect information for the Learning Science Roundtable. The purpose of this form is to gather details about the roundtable event, including its title, date, time, location, number of attendees, topic, facilitator, and contact information.
-
-## **How To Complete This Form**
+## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Enter the **Roundtable Details** information, which includes the title of the roundtable.
-2. Enter the **Date Of Roundtable**, **Time Of Roundtable**, and **Location Of Roundtable** in the respective fields.
-3. Enter the **Number Of Attendees** expected to attend.
-4. Enter the **Roundtable Topic** of the discussion.
-5. Enter the **Roundtable Facilitator** who will lead the discussion.
-6. Enter your **Organization** (if applicable).
-7. Enter your **Email** address (required).
-8. Enter your **Phone** number (required).
-9. You may optionally enter any **Comments** about the roundtable.
-10. Review and agree to the **Terms And Conditions**.
-11. Click the **Submit Roundtable** button to submit the form.
-12. You may click on **Back To Roundtable** to return to the previous page if needed.
+1. Enter the **Roundtable Title** and describe the **Discussion Topic**.
+2. Choose the **Roundtable Date** and **Roundtable Time**, and enter the **Location** (venue or meeting link).
+3. Enter the **Expected Number of Attendees** and the **Facilitator Name**.
+4. Provide your **Organization** if you are registering on behalf of one.
+5. Enter your **Email Address** and, optionally, a **Phone Number**.
+6. Add any **Additional Comments**, then select **Yes** on the **Registration Acknowledgment** to confirm you understand the event terms.
+7. Submit the form. The organizing team will follow up with confirmation and scheduling details.
 
-## **Field-by-Field Explanation**
+## Field-by-Field Explanation
+- **Roundtable Title**: Enter the title of the roundtable session.
+  * Required: true
+  * Type: text
+  * Explanation: Names the session so attendees and organizers can identify it.
+- **Roundtable Date**: Select the date the roundtable will take place.
+  * Required: true
+  * Type: date
+  * Explanation: Sets the calendar date for the event; subject to confirmation with the organizers.
+- **Roundtable Time**: Select the start time for the roundtable.
+  * Required: true
+  * Type: time
+  * Explanation: Sets the planned start time; the organizing team may adjust it with you.
+- **Location**: Enter the venue or the video meeting link where the roundtable will be held.
+  * Required: true
+  * Type: text
+  * Explanation: Tells participants where or how to join the session.
+- **Expected Number of Attendees**: Enter the number of participants you expect at the roundtable.
+  * Required: true
+  * Type: number
+  * Explanation: Helps the organizers plan capacity, seating, and materials.
+- **Discussion Topic**: Briefly describe the topic the roundtable will discuss.
+  * Required: true
+  * Type: text
+  * Explanation: Gives the organizers and prospective attendees a clear sense of the session's focus.
+- **Facilitator Name**: Enter the name of the person who will facilitate the discussion.
+  * Required: true
+  * Type: text
+  * Explanation: Identifies who will lead and moderate the roundtable.
+- **Organization**: Optional. Enter the organization you represent, if any.
+  * Required: false
+  * Type: text
+  * Explanation: Lets the organizers know the group or institution the roundtable is associated with.
+- **Email Address**: Enter your email address so we can confirm your registration and send roundtable materials.
+  * Required: true
+  * Type: email
+  * Explanation: The primary channel for confirmation and coordination.
+- **Phone Number**: Optional. Enter a phone number if organizers may need to reach you before the event.
+  * Required: false
+  * Type: text
+  * Explanation: An optional line for time-sensitive updates.
+- **Additional Comments**: Optional. Add any questions, accessibility needs, or other details about the roundtable.
+  * Required: false
+  * Type: text
+  * Explanation: Space for requests or information not covered elsewhere.
+- **Registration Acknowledgment**: I understand that submitting this form registers my roundtable with the organizers and that I have reviewed the event terms.
+  * Required: true
+  * Type: select_one
+  * Options: Yes, No
+  * Explanation: Confirms you understand that registration is complete on submission and that scheduling is confirmed later.
 
-* **Roundtable Details**: Enter a brief description of the roundtable event.
-* **Date Of Roundtable**: Enter the date of the roundtable event in the format MM/DD/YYYY.
-* **Time Of Roundtable**: Enter the time of the roundtable event in the format HH:MM AM/PM.
-* **Location Of Roundtable**: Enter the location of the roundtable event.
-* **Number Of Attendees**: Enter the expected number of attendees for the roundtable.
-* **Roundtable Topic**: Enter the topic of the roundtable discussion.
-* **Roundtable Facilitator**: Enter the name of the facilitator leading the discussion.
-* **Organization**: Enter your organization (if applicable).
-* **Email**: Enter your email address (required).
-* **Phone**: Enter your phone number (required).
-* **Comments**: Enter any additional comments about the roundtable.
-* **Terms And Conditions**: Review and agree to the terms and conditions of the roundtable.
-* **Submit Roundtable**: Click this button to submit the form.
-* **Cancel Roundtable**: Click this button to cancel the form submission.
-* **Back To Roundtable**: Click this button to return to the previous page.
-* **Next Roundtable**: Click this button to proceed to the next page (if applicable).
-* **Previous Roundtable**: Click this button to return to the previous page (if applicable).
+## Before Publishing
+- Make clear that submitting this form registers the roundtable and that the exact date, time, and location are confirmed by the organizing team after review. Do not state that the roundtable is approved or on the published schedule until the team has confirmed it.
+- Set expectations about capacity: publish any maximum number of attendees or venue limits so the stated attendance number is realistic.
+- Provide the event terms (moderation expectations, cancellation policy, and recording or data-use notes) as text participants can review before they select the acknowledgment.
+- If sessions will be recorded or shared, say so before publishing so submitters can coordinate consent with their participants.
+- Do not claim academic credit, certification, or publication of the discussion unless that is actually true for this roundtable series.
 
-Note: The **Roundtable Page 2-10** fields are currently unused and do not require completion.
+## Tips
+- Confirm the date and time with your facilitator before submitting so the details you enter are final.
+- Double-check the meeting link or venue address in the **Location** field.
+- Include accessibility needs in **Additional Comments** so the organizers can prepare.

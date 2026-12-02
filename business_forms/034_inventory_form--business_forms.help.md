@@ -1,31 +1,25 @@
-# inventory_form - Help Guide
+# Product Inventory Tracking Form - Help Guide
 ## Purpose
-This form is intended to collect information about products in inventory, including products and their quantities at various locations. The form will help to manage and track inventory levels.
+This form records current stock levels by tracking the quantity of each product on hand and where it is stored. Warehouse staff and stock managers use it to keep a running record of inventory between full stock counts. It collects the product, the quantity counted, the storage location, the count date, and any notes about damaged or missing stock.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1.  **product list**: Enter a list of products. You can choose from a variety of options, including Apple, Banana, Cherry, Date, Fig, Orange, and Pear.
-2.  **quantity**: Enter the quantity of the selected product.
-3.  **location**: Enter the location where the product is currently stored.
-4.  **product**: Select a product from the list to add to the inventory.
-5.  **amount**: Enter the quantity of the selected product.
-6.  **product list 2**: Enter another list of products, which is not required.
-7.  **product**: Select multiple products to add to the inventory.
-8.  **quantity 2**: Enter the quantity of the selected products.
-9.  **location 2**: Enter the location where the selected products are stored.
+1.  **Product Name**: Select the product you are counting from the dropdown list.
+2.  **Quantity on Hand**: Enter the number of units you counted, as a whole number.
+3.  **Storage Location**: Type the aisle, shelf, or warehouse area where the product is stored.
+4.  **Count Date**: Select the date the count was taken.
+5.  **Additional Notes**: (Optional) Add details such as damaged stock or items on order.
 
 ## Field-by-Field Explanation
-* **product list**: This field is used to enter a list of products. Select up to one product from the options provided.
-* **quantity**: This field is used to enter the quantity of the selected product. Enter a numerical value.
-* **location**: This field is used to enter the location where the product is currently stored. Enter the location name.
-* **product**: This field is used to select a product to add to the inventory. Select up to one product from the options provided.
-* **amount**: This field is used to enter the quantity of the selected product. Enter a numerical value.
-* **product list 2**: This field is used to enter another list of products. It is not required, but can be useful for additional product information.
-* **product**: This field is used to select multiple products to add to the inventory. Select up to one product from the options provided.
-* **quantity 2**: This field is used to enter the quantity of the selected products. Enter a numerical value.
-* **location 2**: This field is used to enter the location where the selected products are stored. Enter the location name.
-* **quantity 2** is actually a redundant field, as it seems to be a duplicate of the quantity field.
-*   It is highly recommended to review the provided fields carefully and only enter the relevant information.
-*   If a field is not relevant to your task, please do not enter any information in it.
-*   If you are unsure about a field, please ask for assistance.
+*   **Product Name**: Choose one product from the list. Submit one form per product so each quantity is recorded against a single item.
+*   **Quantity on Hand**: Enter the exact number of units currently in stock. Do not include units that are reserved for a customer unless your team's process requires it.
+*   **Storage Location**: Use a consistent naming convention (for example, "Aisle 2, Shelf B") so the same area is not recorded under different names.
+*   **Count Date**: Use the date the count is actually taken, not the date the form is submitted.
+*   **Additional Notes**: Use this for anything that affects the count, such as damaged units, pending deliveries, or restock requests.
+
+## Before publishing
+*   Replace the sample product options (Apple, Banana, Cherry, and so on) in the Product Name dropdown with your actual product list before you share the form.
+*   Decide who is responsible for submitting counts and how often they should be entered. If these numbers feed financial reporting, have a second person spot-check the quantities periodically.
+*   Agree on a location naming convention and a policy for partially reserved stock so counts stay consistent between team members.
+*   If your team runs scheduled physical stock counts, keep the Count Date field in any follow-up reconciliation so records can be matched to a specific count.

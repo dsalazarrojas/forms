@@ -1,185 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: e-learning-course-order-form-template
+    title: E-Learning Course Order Form
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
-      type: text
+      name: order_heading
+      label: Course Order
+      hint: Use this form to order one or more online courses. Fill in your
+        contact details, choose your course, and confirm payment information.
+      type: note
       options: []
       required: false
     - id: 2
-      name: course_info
-      label: Course Information
-      hint: null
+      name: user_name
+      label: Full Name
+      hint: Name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: order_info
-      label: Order Information
-      hint: null
-      type: text
+      name: user_email
+      label: Email Address
+      hint: We will send your course access and receipt to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: payment_info
-      label: Payment Information
-      hint: null
+      name: user_phone
+      label: Phone Number
+      hint: Only used if we need to reach you about your order.
       type: text
       options: []
       required: false
     - id: 5
-      name: e_signature
-      label: E-Signature
-      hint: null
+      name: user_address
+      label: Billing Address
+      hint: Street address, city, state, and ZIP code for the invoice.
       type: text
       options: []
       required: false
     - id: 6
-      name: user_comments
-      label: User Comments
-      hint: null
+      name: course_title
+      label: Course Title
+      hint: Name of the e-learning course you want to purchase.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: order_review
-      label: Order Review
-      hint: null
-      type: text
-      options: []
+      name: course_level
+      label: Course Level
+      hint: Choose the level that matches the course you selected.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
     - id: 8
-      name: order_summary
-      label: Order Summary
-      hint: null
-      type: text
+      name: course_price
+      label: Price
+      hint: Total price per course, including any taxes.
+      type: number
       options: []
       required: false
     - id: 9
-      name: submit_button
-      label: Submit
-      hint: null
-      type: text
+      name: course_quantity
+      label: Quantity
+      hint: Number of course seats you are purchasing.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 10
-      name: order_status
-      label: Order Status
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: How you plan to pay for the order.
+      type: select_one
+      options:
+      - Credit or Debit Card
+      - PayPal
+      - Bank Transfer
+      - Other
+      required: true
     - id: 11
-      name: user_name
-      label: Name
-      hint: null
+      name: promo_code
+      label: Promo Code
+      hint: Enter a discount code if you have one.
       type: text
       options: []
       required: false
     - id: 12
-      name: user_email
-      label: Email
-      hint: null
-      type: email
+      name: order_date
+      label: Order Date
+      hint: Today's date.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 13
-      name: user_phone
-      label: Phone
-      hint: null
+      name: order_notes
+      label: Order Notes
+      hint: Anything we should know about this order.
       type: text
       options: []
       required: false
     - id: 14
-      name: course_title
-      label: Course Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: course_price
-      label: Price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: course_quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: agree_terms
+      label: Agree to Terms and Pricing
+      hint: Confirm you accept the course pricing and refund policy.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 18
-      name: order_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: order_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: order_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: payment_notes
-      label: Payment Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: user_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: user_address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: course_status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 15
       name: e_signature
       label: E-Signature
-      hint: null
+      hint: Type your full name to confirm this order.
       type: text
       options: []
-      required: false
+      required: true

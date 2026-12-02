@@ -1,28 +1,31 @@
-# phone_call_request_form - Help Guide
+# Customer Call-Back Request - Help Guide
+
 ## Purpose
-The phone call request form is designed to receive requests for phone calls from customers. The form helps customer service agents gather essential information to efficiently process the customer's request and schedule a call with them.
+
+Use this form to ask our support team to call you at a time that suits you. It captures your name, phone number, what the call is about, and when you would like to be reached, so the right person can prepare before dialing. We confirm every request by email or text before the scheduled time.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your contact information, including your name and email address.
-2. Provide a brief reason for the phone call in the `Reason for Phone Call` field.
-3. Describe the purpose of the phone call in the `Reason for Phone Call` field.
-4. Add any additional notes that the customer service agent may need to know.
-5. Choose a customer service agent from the `Customer Service Agent` dropdown list.
-6. Select the date you would like to schedule the call.
-7. Select the time you would like to schedule the call.
-8. Confirm the scheduled date of the call.
+1. Enter your full name and the phone number we should dial.
+2. Pick the reason for your call and add a short description so we can bring the right information.
+3. Choose how soon you need the call, then pick your preferred date and time.
+4. Add any notes that would help, such as an account or order number, and submit.
 
 ## Field-by-Field Explanation
 
-* **Contact Information** (`contact_info`, text, **required**): Enter your name and email address in this field.
-* **Reason for Phone Call** (`reason`, text, **required**): Provide a brief description of the reason for the phone call.
-* **Reason for Phone Call** (`customer_request`, text, **required**): This field is used to further describe the purpose of the phone call.
-* **Notes** (`notes`, text, **optional**): Add any additional information that the customer service agent may need to know.
-* **Email** (`contact_info_email`, email, **optional**): Enter your email address if you have one.
-* **Customer Service Agent** (`customer_service_agent`, select one, **required**): Choose a customer service agent from the list to schedule the call with.
-* **Customer Service Agent Phone** (`customer_service_agent_phone`, text, **optional**): This field is not used in the current form.
-* **Date** (`date`, date, **required**): Select the date you would like to schedule the call.
-* **Time** (`time`, time, **required**): Select the time you would like to schedule the call.
-* **Confirm Date** (`confirm_date`, date, **required**): Confirm the date of the scheduled call.
+* **Full Name**: Your name, so we know who to ask for when we call.
+* **Reason for Call**: The general topic, such as billing, technical support, or an order status.
+* **Describe Your Request**: A sentence or two of detail; the more you share here, the better prepared we will be.
+* **Additional Notes**: Optional. Account numbers, order numbers, or anything else worth knowing before the call.
+* **Email Address**: Optional. Where we send the confirmation and any follow-up in writing.
+* **How Soon Do You Need the Call?**: Whether this is urgent, can wait a few days, or is flexible.
+* **Your Phone Number**: The number we should dial, including country or area code.
+* **Preferred Call Date**: The date you would like to hear from us.
+* **Preferred Call Time**: The time you would like the call, in your local time zone.
+
+## Before Publishing
+
+- Publish the hours and days your team actually makes calls, and state the time zone; requests outside those windows need a fallback message.
+- Check that staffing matches the scheduling options offered, especially if you enable urgent call-backs.
+- Tell customers not to include payment card numbers or passwords in the request details; the description field is for context, not credentials.
+- Set and publish a confirmation service level, for example confirming all requests within four business hours, so customers know when to expect the schedule reply.

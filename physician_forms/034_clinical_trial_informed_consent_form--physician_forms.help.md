@@ -1,7 +1,7 @@
 # Clinical Trial Informed Consent Form - Help Guide
 
 ## Purpose
-This form is used to inform participants about a clinical trial and have them provide their consent to participate. It is an essential document that outlines the study's purpose, procedures, risks, benefits, and other important information that the participant should understand before deciding to participate.
+This form is used to inform participants about a clinical trial and document their consent before they take part. Study staff, investigators, and authorized legal representatives complete it together with the participant during the consent discussion. It records the participant's understanding of the study's purpose, procedures, risks, benefits, and rights, then captures signatures and dates from the participant, a legally authorized representative if applicable, and the investigator. It is a documentation aid only and does not, by itself, make a consent process legally or regulatorily valid.
 
 ## How To Complete This Form
 
@@ -43,9 +43,15 @@ This form is used to inform participants about a clinical trial and have them pr
 * **Date of Signature** (`participant_signature_date`, `date`, required): Date of your signature.
 * **Legally Authorized Representative Name** (`legally_authorized_representative`, `text`, not required): If you are a legally authorized representative, provide their name (if applicable).
 * **LAR Signature** (`lar_signature`, `text`, not required): If you are a LAR, provide their signature (if applicable).
-* **Date** (`lar_signature_date`, `date`, not required): Date of LAR's signature (if applicable).
+* **Date of LAR Signature** (`lar_signature_date`, `date`, not required): Date of LAR's signature (if applicable).
 * **Investigator Name** (`investigator_name`, `text`, required): The name of the investigator in charge of the study.
 * **Investigator Signature** (`investigator_signature`, `text`, required): The investigator's signature.
-* **Date** (`investigator_signature_date`, `text`, required): The date of the investigator's signature.
+* **Date of Investigator Signature** (`investigator_signature_date`, `text`, required): The date of the investigator's signature.
 
 Note: This guide is intended to assist users in filling out the Clinical Trial Informed Consent Form. If you have any questions or concerns, please do not hesitate to ask the investigator or the institution conducting the study.
+
+## Before publishing
+- This form is a documentation aid, not a substitute for an approved informed consent process. Have the final wording reviewed by the study's institutional review board or ethics committee and by institutional legal counsel before it is used with participants.
+- Do not imply that completing this form constitutes regulatory compliance, IRB approval, or legal consent by itself; it must be used as part of the institution's approved consent procedure.
+- Ensure no participant can sign after indicating they need more information or do not agree to participate; staff must review "No" and "I Still Have Questions" answers before accepting any signature.
+- Verify that signature fields are configured to meet your institution's documentation standards (typed names are not handwritten signatures), and that any data collected is stored and retained according to applicable privacy rules.

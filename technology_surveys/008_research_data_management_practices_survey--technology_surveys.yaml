@@ -1,192 +1,250 @@
 inputSchema:
   type: object
   properties:
-    title: research_data_management_practices_survey
+    title: Research Data Management Practices Survey
     pages:
     - id: 1
-      name: research_data_management_practices_survey_first_page
-      label: first_page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: data_storage
-      label: data_storage
-      hint: null
+      name: role
+      label: Your Role
+      hint: Select the role that best describes your position within the research organization.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Principal investigator or faculty
+      - Research staff
+      - Postdoc
+      - Graduate student
+      - Lab manager
+      - Data manager
+      - Other
+      required: true
+    - id: 2
+      name: research_area
+      label: Research Area
+      hint: Select the field your research belongs to.
+      type: select_one
+      options:
+      - Life sciences
+      - Physical sciences
+      - Social sciences
+      - Humanities
+      - Engineering
+      - Interdisciplinary
+      - Other
+      required: true
     - id: 3
-      name: data_sharing
-      label: data_sharing
-      hint: null
+      name: data_types
+      label: Types of Data You Work With
+      hint: Select all types of data you produce or use in your research.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Quantitative datasets
+      - Qualitative data such as interviews or transcripts
+      - Sensor or instrument data
+      - Images or imaging data
+      - Source code or software
+      - Survey data
+      - Administrative or clinical data
+      - Other
       required: true
     - id: 4
-      name: data_documentation
-      label: data_documentation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: storage_solution
+      label: Primary Data Storage
+      hint: Select where your research data is primarily stored.
+      type: select_one
+      options:
+      - Institutional or university storage
+      - Cloud storage such as a shared drive
+      - Local computer only
+      - External hard drive
+      - Laboratory server
+      - Other
+      required: true
     - id: 5
-      name: data_protection
-      label: data_protection
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: storage_backed_up
+      label: Data Backup Routine
+      hint: Select whether your data is regularly backed up.
+      type: select_one
+      options:
+      - 'Yes, regular automatic backups'
+      - 'Yes, manual backups'
+      - No regular backups
+      - Not sure
+      required: true
     - id: 6
-      name: data_disposal
-      label: data_disposal
-      hint: null
-      type: text
-      options: []
+      name: backup_frequency
+      label: Backup Frequency
+      hint: Select how often backups are performed.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Less often
+      - Not sure
       required: false
     - id: 7
-      name: data_archiving
-      label: data_archiving
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: data_backup
-      label: data_backup
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: data_security
-      label: data_security
-      hint: null
+      name: data_sharing
+      label: How You Share Data With Collaborators
+      hint: Select all the ways you share research data with collaborators.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Shared drives or cloud folders
+      - Version control repositories
+      - Email or file transfer
+      - Institutional platforms
+      - External repositories
+      - We do not share data externally
+      required: true
+    - id: 8
+      name: version_control
+      label: Version Control Practices
+      hint: Select the practices you use to track file versions.
+      type: select_multiple
+      options:
+      - Git or similar version control
+      - File naming conventions
+      - Date-stamped copies
+      - None
+      - Not sure
       required: false
-    - id: 10
-      name: data_awareness
-      label: data_awareness
-      hint: null
+    - id: 9
+      name: metadata_documented
+      label: Metadata or Documentation Practices
+      hint: Select how consistently your group documents data with metadata, README files, or codebooks.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - We document metadata consistently
+      - We document metadata some of the time
+      - We rarely document metadata
+      - Not sure
+      required: true
+    - id: 10
+      name: data_management_plan
+      label: Written Data Management Plan
+      hint: Indicate whether your project has a written data management plan.
+      type: select_one
+      options:
+      - 'Yes, we have a written DMP'
+      - 'No DMP'
+      - Not sure
       required: false
     - id: 11
-      name: training_and_support
-      label: training_and_support
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: collaboration_and_sharing
-      label: collaboration_and_sharing
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: data_lifecycle
-      label: data_lifecycle
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: data_roadmap
-      label: data_roadmap
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: data_governance
-      label: data_governance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: data_policies
-      label: data_policies
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: data_management
-      label: data_management
-      hint: null
+      name: sensitive_data
+      label: Sensitive or Personal Data
+      hint: Indicate whether any of your data is sensitive, personal, or subject to access restrictions.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not sure
+      required: true
+    - id: 12
+      name: access_controls
+      label: How Access to Sensitive Data Is Restricted
+      hint: Select the measures you use to protect sensitive data, if any.
+      type: select_multiple
+      options:
+      - Role-based access permissions
+      - Anonymization or de-identification
+      - Encrypted storage or transfer
+      - Restricted approval process
+      - Not applicable
+      required: false
+    - id: 13
+      name: security_measures
+      label: Security Measures in Place
+      hint: Select the security measures your group currently uses for research data.
+      type: select_multiple
+      options:
+      - Encryption
+      - Two-factor authentication
+      - Restricted physical access
+      - Institutional security policies
+      - None
+      - Not sure
+      required: true
+    - id: 14
+      name: archiving_long_term
+      label: Long-Term Archiving
+      hint: Select whether your data is archived for long-term preservation.
+      type: select_one
+      options:
+      - 'Yes, data is archived in a repository'
+      - Some projects only
+      - 'No, we do not archive'
+      - Not sure
+      required: true
+    - id: 15
+      name: archive_location
+      label: Where Data Is Archived
+      hint: Select where archived data is stored.
+      type: select_one
+      options:
+      - Institutional repository
+      - Discipline-specific repository
+      - Commercial cloud archive
+      - Local backup only
+      - Not sure
+      - Not applicable
+      required: false
+    - id: 16
+      name: retention_period
+      label: Data Retention Policy
+      hint: Indicate whether your organization defines how long data is kept.
+      type: select_one
+      options:
+      - We have a defined retention period
+      - No defined period
+      - Not sure
+      required: false
+    - id: 17
+      name: training_received
+      label: Research Data Management Training
+      hint: Indicate whether you have received training on research data management.
+      type: select_one
+      options:
+      - 'Yes, formal training'
+      - 'Yes, informal or self-taught'
+      - 'No training'
+      - Not sure
       required: false
     - id: 18
-      name: data_sustainability
-      label: data_sustainability
-      hint: null
-      type: text
-      options: []
+      name: training_topics
+      label: Training Topics Covered
+      hint: Select the topics your training covered.
+      type: select_multiple
+      options:
+      - Data organization
+      - Data security
+      - Metadata
+      - Sharing and publication
+      - Archiving and retention
+      - None
       required: false
     - id: 19
-      name: data_sustainability
-      label: data_sustainability
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: obstacles
+      label: Main Obstacles to Better Data Management
+      hint: Select the main obstacles your group faces in managing research data.
+      type: select_multiple
+      options:
+      - Lack of time
+      - Lack of funding or tools
+      - Lack of training
+      - No institutional guidance
+      - Concerns about privacy or sensitivity
+      - Not a priority
+      required: true
     - id: 20
-      name: data_sustainability_comment
-      label: data_sustainability_comment
-      hint: null
+      name: improvements
+      label: What Would Improve Your Data Practices
+      hint: Describe the tools, guidance, or training that would most improve how your group manages data.
       type: text
       options: []
       required: false
     - id: 21
-      name: data_disposal_method
-      label: data_disposal_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: data_disposal_frequency
-      label: data_disposal_frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: data_disposal_reason
-      label: data_disposal_reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: data_disposal_location
-      label: data_disposal_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: data_disposal_other
-      label: data_disposal_other
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add any other comments about your data management practices.
       type: text
       options: []
       required: false

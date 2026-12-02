@@ -1,50 +1,27 @@
-# dog_kennel_cleaning_checklist - Help Guide
+# Dog Kennel Cleaning Checklist
+
 ## Purpose
-This form is used to track and manage cleaning tasks for the dog kennel. It helps organize and keep track of various cleaning activities, including checks, cleaning, disinfection, and follow-up tasks.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This checklist records the daily cleaning of each kennel or run in a boarding or veterinary facility, and confirms every required task was completed. Kennel staff fill it in after each cleaning to prove that waste was scooped, surfaces were disinfected, and fresh food, water, and bedding were provided for the dog. Supervisors can then review the log, approve the work, or flag a kennel for re-cleaning.
 
-1. Check the status of the dog kennel.
-2. Determine if any runs need to be cleaned.
-3. Decide if all surfaces need to be disinfected.
-4. Schedule the next cleaning activity.
-5. List the cleaning products used.
-6. Add any notes about the task.
-7. Enter the dog's name.
-8. Provide contact information.
-9. Identify the person assigned to the task.
-10. Determine if the follow-up task is completed.
+## Field Guide
 
-## Field-by-Field Explanation
+- **Kennel or Run Number** — enter the number or name of the kennel cleaned. Required.
+- **Dog Name** — enter the dog housed in this kennel, so the log is traceable per animal. Required.
+- **Cleaning Date** — the date the cleaning took place. Required.
+- **Cleaned By** — the staff member who performed the cleaning. Required.
+- **Scooped Waste** — select **Yes** once all waste has been removed from the floor.
+- **Removed Old Bedding** — select **Yes** once old bedding has been disposed of.
+- **Scrubbed and Disinfected Surfaces** — select **Yes** once floors, walls, and surfaces have been scrubbed and disinfected.
+- **Refilled Food and Water Bowls** — select **Yes** once the dog has fresh food and clean water.
+- **Replaced with Fresh Bedding** — select **Yes** once clean bedding is back in the kennel.
+- **Disinfectant Used** — optional; name the product if it differs from the facility's standard disinfectant.
+- **Issues or Repairs Noted** — optional; note any damage, hazards, or signs of illness spotted while cleaning.
+- **Supervisor Review** — optional; record whether the cleaning was approved or needs to be redone.
 
-* **Check Dog Kennel** (`check_dog_kennel`, select_multiple, required): Check the dog kennel for cleanliness.
-* **Clean Runs** (`clean_runs`, select_one, required): Determine if any runs need to be cleaned.
-* **Disinfect All Surfaces** (`disinfect_all_surfaces`, select_multiple, required): Decide if all surfaces need to be disinfected.
-* **Kennel Cleaning Schedule** (`kennel_cleaning_schedule`, date, required): Schedule the next cleaning activity.
-* **Cleaning Products Used** (`cleaning_products`, select_multiple, required): List the cleaning products used during the task.
-* **Notes** (`notes`, note, required): Add any notes or comments about the task.
-* **Dog Name** (`dog_name`, select_one, required): Enter the name of the dog.
-* **Contact Info** (`contact_info`, text, required): Provide contact information for the task.
-* **Contact Person** (`contact_person`, text, required): Identify the person in charge of the task.
-* **Assigned To** (`assigned_to`, select_one, required): Identify the person assigned to the task.
-* **Completed By** (`completed_by`, select_one, required): Identify who completed the task.
-* **Completed Date** (`completed_date`, date, required): Record the date the task was completed.
-* **Status** (`status`, select_one, required): Identify the status of the task.
-* **Follow Up** (`follow_up`, select_one, required): Determine if follow-up is needed.
-* **Next Follow Up Date** (`next_follow_up_date`, date, required): Schedule the next follow-up date.
-* **Follow Up Notes** (`follow_up_notes`, note, required): Add any notes or comments about the follow-up task.
-* **Follow Up Status** (`follow_up_status`, select_one, required): Identify the status of the follow-up task.
-* **Next Action Item** (`next_action_item`, select_one, required): Identify the next action item.
-* **Assigned To** (`assigned_to`, select_one, required): Identify who is assigned to the task.
-* **Completed** (`completed`, select_one, required): Determine if the task is completed.
-* **Follow Up Completed By** (`follow_up_completed_by`, text, required): Identify who completed the follow-up task.
-* **Next Follow Up** (`next_follow_up`, select_one, required): Determine if the next follow-up is needed.
-* **Follow Up Date** (`follow_up_date`, date, required): Schedule the next follow-up date.
-* **Assigned To** (`assigned_to`, select_one, required): Identify who is assigned to the task.
-* **Completed Status** (`completed_status`, select_one, required): Identify the status of the task completion.
+## Before Publishing
 
-## Tips
-* Always check the dog kennel and schedule cleaning activities before proceeding.
-* Ensure that follow-up tasks are properly managed and completed.
-* Review and update this form regularly to maintain accurate records.
+- Decide which cleaning tasks are mandatory for your facility and mark those required; the checklist should match your written kennel sanitation policy.
+- If your facility uses a specific disinfectant that must be diluted or dwell for a set time, mention that in the Disinfectant Used hint or an instruction note.
+- Keep the log accessible to supervisors and state how long records must be kept for your local animal-care licensing requirements.
+- Add any tasks your facility requires beyond this list, such as laundry of towels or weekly deep-cleaning, before going live.

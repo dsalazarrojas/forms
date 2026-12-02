@@ -1,23 +1,37 @@
-# lead_generation_on_boarding_form - Help Guide
+# Lead Generation Onboarding - Help Guide
 ## Purpose
-This form is designed to collect information from customers or clients for lead generation purposes, likely in the hospitality industry. The form has multiple pages with text fields, which may be used to collect contact information, preferences, or other relevant details.
+This form captures the details of new potential customers interested in the
+hospitality services we offer, such as event venues, group dining, corporate
+meetings, and private parties. It is for event planners, group organizers,
+and other prospective clients who want our team to follow up with them. It
+collects contact information, the type of service they need, their preferred
+contact method, and permission to reach out.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form pages to understand what information is being collected.
-2. Fill in the text fields with the required information.
-3. Make sure to complete all the fields on each page before proceeding.
+1. Enter your name and an email address you check regularly, since that is how we will follow up.
+2. Choose the option that best describes what you are planning, and add an event date and guest count if you have them.
+3. Tell us how you would prefer to be contacted. This is required so we reach you the right way.
+4. Optionally, tell us how you heard about us and add a few details about your event.
+5. Read the Contact Permission question and select "Yes" only if you are happy for us to contact you about your inquiry and send occasional offers.
 
 ## Field-by-Field Explanation
+- **Full Name**: Your name so we know who to follow up with.
+- **Email Address**: The address we will use for all correspondence about your inquiry.
+- **Phone Number**: Optional number for quick follow-up about your event.
+- **Company or Organization**: Your business name, if this is a corporate event or booking.
+- **What Can We Help You With?**: The type of event or service you are planning.
+- **Preferred Event Date**: Your target date, if you already have one.
+- **Estimated Number of Guests**: How many people you expect, as a number.
+- **Preferred Contact Method**: Whether we should reach you by email, phone, or text.
+- **How Did You Hear About Us?**: Where you first learned about us.
+- **Tell Us More**: A short description of what you are planning.
+- **Contact Permission**: Your consent for us to contact you about the inquiry and send updates or offers.
 
-* **lead_generation_on_boarding_form_page_1** (Text): This field is the first page of the form and is likely used as an introduction or header.
-* **lead_generation_on_boarding_form_page_2** (Text): This field is the second page of the form and may be used to collect additional information.
-* **lead_generation_on_boarding_form_page_4** (Text): This field is the fourth page of the form and could be used to ask about specific details.
-* ...
-* **lead_generation_on_boarding_form_page_25** (Text): This is the last page of the form and likely contains any final questions or instructions.
-
-## Tips
-* Make sure to complete all the fields on each page before proceeding.
-* Review the form carefully to ensure you are providing accurate and relevant information.
-* If you have any issues or questions, contact the form administrator for assistance.
+## Before publishing
+This form collects personal contact details, so check your local privacy rules
+(such as GDPR, CCPA, or similar) before making it public. Add a privacy notice
+explaining what the details are used for, only use them to follow up on the
+inquiry and send offers the person agreed to, and make it easy for people to
+withdraw consent or ask for their data to be deleted. Keep the optional fields
+optional so you do not gather more personal information than you need, and do
+not pre-check the Contact Permission question.

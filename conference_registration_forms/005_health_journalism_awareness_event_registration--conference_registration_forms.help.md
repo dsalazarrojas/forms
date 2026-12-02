@@ -1,38 +1,37 @@
-# Health Journalism Awareness Event Registration - Help Guide
+This guide explains the Health Journalism Awareness Event Registration form and how to fill it out.
+
 ## Purpose
-This form is used to collect information from attendees for the Health Journalism Awareness Event. The form helps event organizers and administrators to manage the event attendees and their preferences.
+This form registers attendees for the Health Journalism Awareness Event, an event about the practice and impact of health journalism. It collects each attendee's contact details, their affiliation, their role at the event, and which sessions they plan to attend. Organizers use the answers to plan capacity, arrange catering, and prepare speaker and networking logistics.
 
 ## How To Complete This Form
-1. Fill out the **Event Registration** page by providing your details.
-2. On the **Attendee Details** page, provide your contact information and other personal details.
-3. On the **Roles** page, select the roles you have for the event.
-4. On the **Session Preferences** page, select the sessions you prefer.
-5. On the **Media Organization**, **School**, and **Ngo** pages, select if you belong to any of these organizations or not.
-6. On the **Name**, **Email**, **Phone**, and **Address** pages, provide your contact details.
-7. On the **Role**, **Session Preference**, **Role 2**, **Session Preference 2**, **Role 3**, **Session Preference 3**, and **Role 4** pages, select your roles and session preferences.
+1. Enter your full name in the "Full Name" field.
+2. Enter your email address in the "Email Address" field.
+3. Enter a phone number in the "Phone Number" field, if you want to be reachable about schedule changes.
+4. Select the type of organization you represent in the "Affiliation" field, if applicable.
+5. Select your role at the event in the "Role at the Event" field, if applicable.
+6. Select all the sessions you want to attend in the "Preferred Sessions" field.
+7. Note any dietary requirements in the "Dietary Preferences" field.
+8. Select "Yes" in the "Accommodation Needed" field if you need overnight accommodation arranged.
+9. Add any questions or special needs in the "Questions or Special Needs" field.
 
 ## Field-by-Field Explanation
+- **Full Name (text, required)**: Your name as it should appear on the attendee list.
+- **Email Address (email, required)**: Where to send event updates and confirmation.
+- **Phone Number (text)**: A number organizers can reach you at if plans change.
+- **Affiliation (select_one)**: The type of organization you represent: Media Organization, Academic Institution, NGO, Government Agency, or Other.
+- **Role at the Event (select_one)**: How you are taking part: Attendee, Speaker, Panelist, Press, Student, or Volunteer.
+- **Preferred Sessions (select_multiple)**: The sessions you want to attend.
+- **Dietary Preferences (text)**: Dietary requirements such as vegetarian, vegan, or allergies.
+- **Accommodation Needed (select_one)**: Whether overnight accommodation should be arranged.
+- **Questions or Special Needs (note)**: Questions, accessibility needs, or other requests.
 
-* **Event Registration**: This is the first page of the form where you can provide your basic details.
-	+ **Title**: This field is not present in the form, but it is likely used to enter the title of the event.
-* **Attendee Details**: This page collects your contact information and personal details.
-	+ **Name**: Enter your name.
-	+ **Email**: Enter your email address.
-	+ **Phone**: Enter your phone number.
-	+ **Address**: Enter your address.
-* **Roles**: Select the roles you have for the event.
-	+ **Role 1**: Select yes if you have this role.
-	+ **Role 2**: Select yes if you have this role.
-* **Session Preferences**: Select the session preferences you prefer.
-	+ **Session Preference 1**: Select yes if you prefer this session.
-	+ **Session Preference 2**: Select yes if you prefer this session.
-* **Media Organization**, **School**, and **Ngo**: Select if you belong to any of these organizations or not.
-* **Role 3**, **Session Preference 3**, **Role 4**, and **Session Preference 4**: Select your roles and session preferences.
-* **Role 5**, **Session Preference 5**, **Role 6**, and **Session Preference 6**: Select your roles and session preferences.
-* **Role 7** and **Session Preference 7**: Select your roles and session preferences.
+## Tips
+- Use the email address you check regularly so you do not miss schedule updates.
+- Register early so the organizers can plan session capacity and catering accurately.
+- Select only the sessions you actually plan to attend.
 
-**Tips**
-
-* Please fill out the form accurately and honestly.
-* Make sure to select the correct roles and session preferences for yourself.
-* If you have any issues or concerns, please contact the event organizers.
+## Before publishing
+- Confirm the session names in the "Preferred Sessions" list match the published event agenda before going live.
+- Do not claim continuing education (CME/CE) credits, medical accreditation, or professional certification for attendance unless the event has actually been accredited for them.
+- If you collect dietary or accessibility information, state how it will be stored and who will see it, and ask attendees' consent for sharing it with caterers.
+- Review your jurisdiction's data-protection rules before keeping attendee contact information on file.

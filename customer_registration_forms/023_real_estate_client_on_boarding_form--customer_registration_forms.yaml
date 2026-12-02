@@ -1,93 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_client_onboarding_form
+    title: Real Estate Client Onboarding Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
+      name: full_name
+      label: Client Full Name
+      hint: Enter your full legal name so we can open your client file correctly.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Enter the email you check most often; we will send your paperwork and updates here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: property_resources
-      label: Property Resources
-      hint: null
-      type: number
+      name: phone_number
+      label: Phone Number
+      hint: Enter the best number to reach you, with area code.
+      type: text
       options: []
       required: false
     - id: 4
-      name: property_address
-      label: Property Address
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: real_estate_agent
-      label: Real Estate Agent
-      hint: null
+      name: contact_method
+      label: Preferred Contact Method
+      hint: Choose how you would like your agent to reach you.
       type: select_one
       options:
-      - John Doe
-      - Jane Doe
+      - Email
+      - Phone
+      - Mail
+      required: true
+    - id: 5
+      name: client_goal
+      label: What Are You Looking To Do?
+      hint: Tell us your main goal so we can assign the right type of support.
+      type: select_one
+      options:
+      - Buy a Property
+      - Sell a Property
+      - Both Buy and Sell
+      - Rent a Property
+      - Just Exploring
       required: true
     - id: 6
-      name: contact_method
-      label: Contact Method
-      hint: null
+      name: property_type
+      label: Property Types Of Interest
+      hint: Select every type of property you are considering.
+      type: select_multiple
+      options:
+      - Single Family Home
+      - Condo
+      - Townhouse
+      - Multi-Unit Building
+      - Land or Lot
+      - Other
+      required: false
+    - id: 7
+      name: price_range
+      label: Target Price Range
+      hint: Enter the approximate price range you are working with, for example 300k - 450k.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: preferred_areas
+      label: Preferred Areas Or Neighborhoods
+      hint: List the neighborhoods or cities you are most interested in.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: timeline
+      label: Intended Timeline
+      hint: Choose how soon you hope to make a move so we can plan accordingly.
       type: select_one
       options:
-      - phone
-      - email
-      - mail
-      required: true
-    - id: 7
-      name: property_type
-      label: Property Type
-      hint: null
-      type: select_multiple
-      options:
-      - single family home
-      - multi family home
-      - condo
-      required: true
-    - id: 8
-      name: property_type
-      label: Property Type
-      hint: null
-      type: select_multiple
-      options:
-      - single family home
-      - multi family home
-      - condo
-      required: true
-    - id: 9
-      name: property_address
-      label: Property Address
-      hint: null
-      type: note
-      options: []
+      - Immediately
+      - 1 to 3 Months
+      - 3 to 6 Months
+      - More Than 6 Months
+      - Just Exploring
       required: false
     - id: 10
-      name: property_address
-      label: Property Address
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: property_address
-      label: Property Address
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else your agent should know about your situation or needs.
+      type: text
       options: []
       required: false

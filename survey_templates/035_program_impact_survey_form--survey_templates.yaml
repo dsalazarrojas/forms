@@ -1,212 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: program_impact_survey_form
+    title: Program Impact Survey Form
     pages:
     - id: 1
-      name: program_impact
-      label: Program Impact
-      hint: null
-      type: select_one
-      options:
-      - Highly
-      - Somewhat
-      - Neither
-      required: false
+      name: program_name
+      label: Program Name
+      hint: Enter the name of the program you participated in.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: program_effectiveness
-      label: Program Effectiveness
-      hint: null
-      type: select_multiple
-      options:
-      - Highly
-      - Somewhat
-      - Not At All
-      required: false
-    - id: 3
-      name: user_satisfaction
-      label: User Satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Very
-      - Somewhat
-      - Not at all
-      required: false
-    - id: 4
-      name: areas_for_improvement
-      label: Areas for Improvement
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: overall_participation
-      label: Overall Participation
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
       name: date_participated
       label: Date Participated
-      hint: null
+      hint: Enter the date you participated in the program.
       type: date
+      options: []
+      required: true
+    - id: 3
+      name: impact_rating
+      label: How Much Impact Did the Program Have on You?
+      hint: Select how much impact the program had on you.
+      type: select_one
+      options:
+      - High impact
+      - Some impact
+      - Little impact
+      - No impact
+      required: true
+    - id: 4
+      name: satisfaction_rating
+      label: Overall Satisfaction
+      hint: Rate your overall satisfaction with the program.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 5
+      name: effectiveness_rating
+      label: Program Effectiveness
+      hint: Rate how effective the program was at meeting its goals.
+      type: select_one
+      options:
+      - Very effective
+      - Effective
+      - Neither effective nor ineffective
+      - Ineffective
+      required: true
+    - id: 6
+      name: what_worked_well
+      label: What Worked Well
+      hint: Describe what worked well about the program.
+      type: note
       options: []
       required: false
     - id: 7
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
+      name: areas_for_improvement
+      label: Areas for Improvement
+      hint: Describe what could be improved for future programs.
+      type: note
       options: []
       required: false
     - id: 8
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: would_recommend
+      label: Would You Recommend This Program?
+      hint: Select whether you would recommend this program to others.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 9
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: Email
-      hint: null
+      name: follow_up_email
+      label: Follow-Up Email
+      hint: Optional. Provide an email if you are open to a follow-up about your feedback.
       type: email
-      options: []
-      required: false
-    - id: 11
-      name: program_name
-      label: Program Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: program_number
-      label: Program Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: program_length
-      label: Program Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: program_type
-      label: Program Type
-      hint: null
-      type: select_one
-      options:
-      - Online
-      - Offline
-      required: false
-    - id: 16
-      name: program_status
-      label: Program Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 17
-      name: program_notes
-      label: Program Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: overall_satisfaction
-      label: Overall Satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Very
-      - Somewhat
-      - Neither
-      required: false
-    - id: 19
-      name: overall_effectiveness
-      label: Overall Effectiveness
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: overall_participation
-      label: Overall Participation
-      hint: null
-      type: select_one
-      options:
-      - Highly
-      - Somewhat
-      - Not at all
-      required: false
-    - id: 21
-      name: program_impact_level
-      label: Program Impact Level
-      hint: null
-      type: select_one
-      options:
-      - High
-      - Medium
-      - Low
-      required: false
-    - id: 22
-      name: program_impact_level_note
-      label: Program Impact Level Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: program_status_note
-      label: Program Status Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: program_length_note
-      label: Program Length Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: overall_improvement
-      label: Overall Improvement
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      - Unsure
-      required: false
-    - id: 26
-      name: improvement_areas
-      label: Improvement Areas
-      hint: null
-      type: note
       options: []
       required: false

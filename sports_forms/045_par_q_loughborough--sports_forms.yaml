@@ -1,84 +1,117 @@
 inputSchema:
   type: object
   properties:
-    title: par-q-loughborough
+    title: PAR-Q Loughborough Exercise Readiness Screening
     pages:
     - id: 1
       name: first_name
-      label: first_name
-      hint: null
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter your email address so we can send you a copy of your screening.
       type: email
       options: []
       required: false
     - id: 4
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Enter a phone number we can reach you at if we have questions about your screening.
       type: text
       options: []
       required: false
     - id: 5
       name: date
-      label: date
-      hint: null
+      label: Date of Screening
+      hint: Enter the date you are completing this screening.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: time
-      label: time
-      hint: null
+      label: Time of Screening
+      hint: Enter the time you are completing this screening.
       type: time
       options: []
       required: false
     - id: 7
       name: note
-      label: note
-      hint: null
+      label: Additional Notes
+      hint: Add any extra information you want the screening team to know.
       type: note
       options: []
       required: false
     - id: 8
-      name: category
-      label: select_one
-      hint: null
+      name: question_heart_condition
+      label: Has your doctor ever said you have a heart condition and should only do physical activity recommended by a doctor?
+      hint: Answer honestly. This helps us keep you safe during activity.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: multiple_choice_1
-      label: select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 10
-      name: category
-      label: select_one
-      hint: null
+      name: question_chest_pain_activity
+      label: Do you feel pain in your chest when you do physical activity?
+      hint: Answer Yes or No.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: question_chest_pain_rest
+      label: In the past month, have you had chest pain when you were not doing physical activity?
+      hint: Answer Yes or No.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 11
+      name: question_dizziness
+      label: Do you lose your balance because of dizziness, or do you ever lose consciousness?
+      hint: Answer Yes or No.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 12
+      name: question_bone_joint
+      label: Do you have a bone or joint problem that could be made worse by a change in your physical activity?
+      hint: Answer Yes or No.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 13
+      name: question_blood_pressure
+      label: Is your doctor currently prescribing drugs for your blood pressure or a heart condition?
+      hint: Answer Yes or No.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: question_other_reason
+      label: Do you know of any other reason why you should not do physical activity?
+      hint: If you are unsure, answer honestly and follow up with your doctor.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

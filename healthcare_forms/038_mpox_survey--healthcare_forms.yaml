@@ -16,191 +16,107 @@ inputSchema:
     pages:
     - id: 1
       name: public_awareness
-      label: Public Awareness
-      hint: null
+      label: How would you describe your overall awareness of mpox (monkeypox)?
+      hint: Share what you already know about mpox and how confident you feel about that information.
       type: text
       options: []
       required: false
     - id: 2
       name: risk_factors
-      label: Risk Factors
-      hint: null
+      label: Which of the following do you believe are ways mpox can spread?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Risk factor 1
-      - Risk factor 2
-      - Risk factor 3
+      - Close skin-to-skin contact
+      - Contact with infected animals
+      - Contaminated bedding or clothing
+      - Travel to areas with outbreaks
+      - Not sure
       required: false
     - id: 3
       name: symptoms
-      label: Symptoms
-      hint: null
-      type: select_one
+      label: Have you experienced any of these symptoms in the last few weeks?
+      hint: Select all that apply. This is a public health survey, not a medical diagnosis.
+      type: select_multiple
       options:
-      - Symptom 1
-      - Symptom 2
-      - Symptom 3
+      - Fever
+      - Rash or skin lesions
+      - Swollen lymph nodes
+      - Headache or muscle aches
+      - Chills and fatigue
+      - None of these
       required: false
     - id: 4
       name: healthcare_access
-      label: Healthcare Access
-      hint: null
+      label: How easy was it to access healthcare, testing, or vaccination for mpox where you live?
+      hint: Describe your experience, or skip if you have not needed these services.
       type: text
       options: []
       required: false
     - id: 5
       name: prevention_measures
-      label: Prevention Measures
-      hint: null
+      label: Which prevention measures have you used or seen used in your community?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - Measure 1
-      - Measure 2
-      - Measure 3
+      - Frequent handwashing
+      - Avoiding close contact with symptomatic people
+      - Gloves and protective equipment
+      - Disinfecting surfaces
+      - Vaccination
+      - None
       required: false
     - id: 6
       name: control_measures
-      label: Control Measures
-      hint: null
+      label: In your view, what is the most important measure for controlling mpox outbreaks?
+      hint: Choose the single measure you think matters most.
       type: select_one
       options:
-      - Control measure 1
-      - Control measure 2
-      - Control measure 3
+      - Isolation of cases
+      - Contact tracing
+      - Vaccination
+      - Public awareness campaigns
+      - Not sure
       required: false
     - id: 7
       name: public_health_response
-      label: Public Health Response
-      hint: null
+      label: How would you rate the public health response to mpox in your area?
+      hint: Mention what went well and what could have been improved.
       type: text
       options: []
       required: false
     - id: 8
-      name: prevention_and_control_measures
-      label: Prevention and Control Measures
-      hint: null
-      type: select_multiple
-      options:
-      - Measure 1
-      - Measure 2
-      - Measure 3
+      name: public_awareness_education
+      label: Have you seen public awareness materials about mpox? What did you think of them?
+      hint: Comment on posters, social media posts, or announcements you have come across.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: public_awareness_education
-      label: Public Awareness Education
-      hint: null
+      name: symptoms_and_diagnosis
+      label: If you experienced symptoms, describe them and whether you sought testing or a diagnosis.
+      hint: Optional. Your answers help measure how accessible testing felt in your area.
       type: text
       options: []
       required: false
     - id: 10
-      name: symptoms_and_diagnosis
-      label: Symptoms and Diagnosis
-      hint: null
+      name: risk_factors_education
+      label: What more would you like to learn about how mpox spreads and who is at risk?
+      hint: Tell us what information is still missing for you.
       type: text
       options: []
       required: false
     - id: 11
-      name: risk_factors_education
-      label: Risk Factors Education
-      hint: null
+      name: prevention_and_control_measures_education
+      label: What additional prevention or control information would you like from public health authorities?
+      hint: Suggest content or channels that would help you and your community.
       type: text
       options: []
       required: false
     - id: 12
-      name: public_education
-      label: Public Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: healthcare_access_education
-      label: Healthcare Access Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: prevention_and_control_measures_education
-      label: Prevention and Control Measures Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: public_awareness_and_education
-      label: Public Awareness and Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: public_response_awareness
-      label: Public Response Awareness
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: public_response_education
-      label: Public Response Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: public_health_response
-      label: Public Health Response
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: healthcare_access_education
-      label: Healthcare Access Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: prevention_awareness_education
-      label: Prevention Awareness Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: public_awareness_measures
-      label: Public Awareness Measures
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: public_awareness_measures_education
-      label: Public Awareness Measures Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: public_response_measures
-      label: Public Response Measures
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: public_response_measures_education
-      label: Public Response Measures Education
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: public_response_measures_public_health
-      label: Public Response Measures Public Health
-      hint: null
+      label: How would you prefer public health authorities to communicate during a future outbreak?
+      hint: Mention channels such as local radio, social media, community meetings, or text alerts.
       type: text
       options: []
       required: false

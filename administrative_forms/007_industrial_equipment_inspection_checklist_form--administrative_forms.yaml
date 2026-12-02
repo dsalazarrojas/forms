@@ -1,81 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_equipment_inspection_checklist_form
+    title: Industrial Equipment Inspection Checklist
     pages:
     - id: 1
-      name: page1
-      label: page1
-      hint: null
+      name: equipment_name
+      label: Equipment Name
+      hint: Enter the common name of the equipment as listed on the asset tag.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: introduction
-      label: introduction
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 3
-      name: equipment_details
-      label: equipment_details
-      hint: null
+      name: equipment_id
+      label: Equipment ID / Serial Number
+      hint: Enter the asset ID or manufacturer serial number exactly as stamped on the plate.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: equipment_location
+      label: Equipment Location
+      hint: Building, floor, or work area where the equipment is installed.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: inspection_date
-      label: inspection_date
-      hint: null
+      label: Inspection Date
+      hint: Select the date you performed this inspection.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: equipment_inspected
-      label: equipment_inspected
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person conducting the inspection.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: condition
-      label: condition
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: inspector_email
+      label: Inspector Email
+      hint: Work email where follow-up findings can be sent.
+      type: email
+      options: []
       required: false
     - id: 7
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: safety_precautions
-      label: safety_precautions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: certification
-      label: certification
-      hint: null
+      name: equipment_type
+      label: Equipment Type
+      hint: Choose the category that best describes this machine.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Hydraulic Press
+      - Conveyor System
+      - Forklift / Powered Industrial Truck
+      - Compressor / Pneumatic System
+      - CNC Machine
+      - Generator / Power Unit
+      - Other
+      required: true
+    - id: 8
+      name: inspection_type
+      label: Inspection Type
+      hint: Select the reason for this inspection.
+      type: select_one
+      options:
+      - Routine Scheduled Inspection
+      - Pre-Operational Check
+      - Post-Repair Verification
+      - Annual Safety Inspection
+      required: true
+    - id: 9
+      name: safety_guards_condition
+      label: Safety Guards and Interlocks
+      hint: Check guards, barriers, and emergency stops for presence and function.
+      type: select_one
+      options:
+      - Pass
+      - Fail - Corrective Action Required
+      - N/A - Not Applicable
+      required: true
     - id: 10
-      name: next_steps
-      label: next_steps
-      hint: null
+      name: electrical_systems_condition
+      label: Electrical Systems and Wiring
+      hint: Inspect for exposed wiring, damaged cords, and proper grounding.
+      type: select_one
+      options:
+      - Pass
+      - Fail - Corrective Action Required
+      - N/A - Not Applicable
+      required: true
+    - id: 11
+      name: lubrication_and_fluids
+      label: Lubrication and Fluid Levels
+      hint: Check oil, coolant, hydraulic fluid, and note leaks.
+      type: select_one
+      options:
+      - Adequate
+      - Low - Refill Needed
+      - Leak Detected - Repair Needed
+      required: true
+    - id: 12
+      name: overall_condition
+      label: Overall Equipment Condition
+      hint: Your overall assessment after completing the checklist.
+      type: select_one
+      options:
+      - Excellent - Safe to Operate
+      - Good - Minor Attention Needed
+      - Fair - Repair Within 30 Days
+      - Poor - Do Not Operate
+      required: true
+    - id: 13
+      name: deficiencies_found
+      label: Deficiencies and Observations
+      hint: Describe any defects, wear, or hazards found. Leave blank if none.
       type: text
+      options: []
+      required: false
+    - id: 14
+      name: corrective_action
+      label: Corrective Action Required
+      hint: Select the next step based on your findings.
+      type: select_one
+      options:
+      - None - No Action Needed
+      - Minor Repair - Schedule With Maintenance
+      - Major Repair - Remove From Service
+      - Scheduled Preventive Maintenance
+      required: true
+    - id: 15
+      name: next_inspection_date
+      label: Next Inspection Due Date
+      hint: When should this equipment be inspected again?
+      type: date
       options: []
       required: false

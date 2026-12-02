@@ -1,25 +1,40 @@
-# fuels_and_emissions_assessment - Help Guide
+# Fuels and Emissions Assessment - Help Guide
+
 ## Purpose
-The "fuels_and_emissions_assessment" form is designed to collect detailed information about a vehicle's characteristics, including its fuel type, emissions level, and other relevant attributes. This form helps ensure that accurate and consistent data is collected, which is vital for informed business decisions.
+
+This form captures a structured assessment of a single vehicle's fuel use and emissions profile for internal planning and reporting. It is used by fleet managers, operations staff, or sustainability coordinators who need consistent data about vehicle type, fuel, consumption, and emissions standard. The form produces one record per vehicle so assessments can be compared across a fleet.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure that the vehicle you are assessing is within your company's scope of operations or business interests.
-2. Fill out the form accurately and consistently, as duplicated or inaccurate data can lead to incorrect business insights.
-3. Select the correct vehicle type and fuel type from the provided options.
-4. Specify the vehicle's emissions level, taking into account its fuel type and other relevant characteristics.
-5. Provide any additional comments or information that may be relevant to the assessment.
+1. Enter the company name, your name, the assessment date, and a unique vehicle identifier.
+2. Select the vehicle type and primary fuel type from the lists.
+3. Add the model year, fuel consumption figure with units, emissions standard, and current mileage if known.
+4. Use the notes field for condition observations or follow-up actions.
+5. Submit one form per vehicle; do not combine multiple vehicles in a single submission.
 
 ## Field-by-Field Explanation
-* **Introduction**: This field is a text box where you can provide a brief overview of the vehicle assessment. This section is optional.
-* **Company Name**: Enter the name of the company that owns or operates the vehicle.
-* **Vehicle Type**: Select the type of vehicle from the options provided (Car, Truck, or Other). This field is required.
-* **Vehicle Year**: Enter the year of the vehicle. This field is optional.
-* **Vehicle Fuel Type**: Select the fuel type of the vehicle from the options provided (Petrol, Diesel, or Other). This field is required.
-* **Vehicle Fuel Consumption**: Enter the fuel consumption of the vehicle. This field is optional.
-* **Fuel Type**: Select the fuel type of the fuel consumed by the vehicle from the options provided (Petrol, Diesel, or Other). This field is required.
-* **Fuel Consumption**: Enter the fuel consumption of the vehicle. This field is optional.
-* **Emissions**: Select the emissions level of the vehicle from the options provided (High, Low, or Unknown). This field is required.
-* **Comments**: Enter any additional comments or information that may be relevant to the assessment. This field is optional.
-* **Company Name 2**: This field is not currently used in the form and is left blank for potential future use.
+
+* **Company or Organization Name** (`company_name`, text, required): Owner or operator of the vehicle.
+* **Assessor Name** (`assessor_name`, text, required): Person performing the assessment.
+* **Assessment Date** (`assessment_date`, date, required): Date of this assessment.
+* **Vehicle Identifier** (`vehicle_identifier`, text, required): Plate, VIN suffix, or internal asset code.
+* **Vehicle Type** (`vehicle_type`, select_one, required): Category of vehicle.
+* **Vehicle Model Year** (`vehicle_year`, number, optional): Four-digit year.
+* **Primary Fuel Type** (`fuel_type`, select_one, required): Main fuel used.
+* **Average Fuel Consumption** (`fuel_consumption`, text, optional): Consumption figure with units, e.g., "8.5 L/100km".
+* **Emissions Rating or Standard** (`emissions_rating`, select_one, optional): Known standard, or Unknown.
+* **Current Mileage or Hours** (`mileage`, text, optional): Odometer or engine-hour reading with units.
+* **Assessment Notes** (`assessment_notes`, text, optional): Free-text observations or next steps.
+
+## Tips
+
+* Check the manufacturer's plate or registration document for year and fuel type rather than estimating.
+* Always include the unit for fuel consumption and mileage so records remain comparable.
+* Submit a separate assessment per vehicle to keep fleet data clean.
+
+## Before publishing
+
+* This is an internal data-collection tool, not a certified emissions test or regulatory filing. Do not present results as an official emissions certification or compliance declaration.
+* Pair self-reported assessments with instrumented testing or official inspection where your jurisdiction requires it.
+* Emissions standards vary by market; confirm the options match the standards relevant to your fleet's location.
+* Limit access to completed assessments — vehicle identifiers combined with company data should be handled as business-sensitive information.

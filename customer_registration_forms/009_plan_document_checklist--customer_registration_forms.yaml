@@ -1,191 +1,155 @@
 inputSchema:
   type: object
   properties:
-    title: plan_document_checklist
+    title: Plan Document Registration Checklist
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: customer_first_name
+      label: Customer First Name
+      hint: First name exactly as it appears on the customer's government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: customer_last_name
+      label: Customer Last Name
+      hint: Last name exactly as it appears on the customer's government-issued ID.
       type: text
       options: []
       required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Used to send the registration confirmation and any follow-up document requests.
       type: email
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Include the area or country code; used only if a document needs clarification.
       type: text
       options: []
       required: true
     - id: 5
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Helps confirm you have the right customer record when names are similar.
       type: date
       options: []
       required: false
     - id: 6
       name: address
-      label: Address
-      hint: null
+      label: Mailing Address
+      hint: Street, city, state or province, and postal code for document delivery.
       type: text
       options: []
       required: false
     - id: 7
       name: plan_id
-      label: Plan ID
-      hint: null
+      label: Plan or Policy Number
+      hint: The reference number shown on the plan application or quote document.
       type: number
       options: []
       required: true
     - id: 8
       name: plan_type
       label: Plan Type
-      hint: null
+      hint: Choose the kind of plan the customer is registering for.
       type: select_one
       options:
-      - -ประก -ประก -ประก
-      - Other
+      - Health Insurance
+      - Life Insurance
+      - Auto or Vehicle Insurance
+      - Membership or Subscription Plan
       required: true
     - id: 9
-      name: customer_name
-      label: Customer Name
-      hint: null
+      name: documents_received
+      label: Documents Received
+      hint: Check every item already collected from the customer; leave blank if none yet.
       type: select_multiple
       options:
-      - name1
-      - name2
-      - name3
+      - Signed application form
+      - Government-issued photo ID copy
+      - Proof of address
+      - Payment method or direct-debit authorization
+      - Beneficiary designation
+      - Cancellation notice from previous provider
       required: false
     - id: 10
       name: plan_start_date
-      label: Plan Start Date
-      hint: null
+      label: Requested Start Date
+      hint: The date coverage or membership should begin.
       type: date
       options: []
       required: false
     - id: 11
       name: plan_end_date
-      label: Plan End Date
-      hint: null
+      label: Requested End Date
+      hint: Leave blank for open-ended or auto-renewing plans.
       type: date
       options: []
       required: false
     - id: 12
       name: plan_duration
-      label: Plan Duration
-      hint: null
+      label: Initial Term Length
+      hint: How long the first term of the plan runs.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
+      - 6 months
+      - 1 year
+      - 2 years
+      - 3 years or more
       required: true
     - id: 13
-      name: plan_status
-      label: Plan Status
-      hint: null
-      type: select_multiple
+      name: registration_status
+      label: Registration Status
+      hint: Where this registration stands as of today.
+      type: select_one
       options:
-      - Status 1
-      - Status 2
-      - Status 3
+      - Awaiting documents
+      - Under review
+      - Approved
+      - On hold
       required: true
     - id: 14
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
+      name: outstanding_items
+      label: Outstanding Items
+      hint: Select everything still missing before registration can be completed.
+      type: select_multiple
+      options:
+      - Signed application form
+      - Photo ID copy
+      - Proof of address
+      - Payment authorization
+      - Beneficiary designation
+      - Nothing outstanding
       required: false
     - id: 15
-      name: created_by
-      label: Created By
-      hint: null
+      name: assigned_agent
+      label: Assigned Agent or Advisor
+      hint: Staff member responsible for completing this registration.
       type: text
       options: []
       required: false
     - id: 16
-      name: updated_by
-      label: Updated By
-      hint: null
+      name: notes
+      label: Notes
+      hint: Anything unusual about the documents, such as a name mismatch or expired ID.
       type: text
       options: []
       required: false
     - id: 17
-      name: updated_date
-      label: Updated Date
-      hint: null
-      type: date
+      name: reviewed_by
+      label: Reviewed By (Office Use)
+      hint: Staff member who verified the documents against this checklist.
+      type: text
       options: []
       required: false
     - id: 18
-      name: updated_time
-      label: Updated Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: deleted_at
-      label: Deleted At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: created_at
-      label: Created At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: updated_at
-      label: Updated At
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: created_by_2
-      label: Created By 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: updated_by_2
-      label: Updated By 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: updated_time_2
-      label: Updated Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: deleted_at_2
-      label: Deleted At 2
-      hint: null
+      name: review_date
+      label: Review Date (Office Use)
+      hint: Date the document review was completed.
       type: date
       options: []
       required: false

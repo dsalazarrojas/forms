@@ -1,64 +1,25 @@
-# flexible_work_schedule_request_form - Help Guide
+# Flexible Work Schedule Request Form
+
 ## Purpose
-The flexible_work_schedule_request_form is used to request changes to your work schedule. Please fill out the form with your details and schedule specifics, and the approval levels required for your request.
+
+This form lets an employee formally request a change to their work schedule and documents the manager's decision. It is used by the employee to propose a new arrangement (flextime, compressed week, hybrid, remote, or reduced hours) and by the manager and HR to evaluate coverage, approve or decline, and record conditions. One submission covers one requested arrangement.
 
 ## How To Complete This Form
-1. Fill out the following fields:
-    - **Schedule Request**: A brief description of your schedule request.
-    - **Job Title**: Your job title.
-    - **Department**: Your department.
-    - **Manager Review**: A note from your manager regarding your request.
-    - **Employee ID**: Your employee ID.
-    - **Date Start**: The date you wish to start your schedule change.
-    - **Date End**: The date you wish to end your schedule change.
-    - **Reason**: A brief explanation for your schedule request.
-    - **Status**: Select the status of your request (e.g., pending, approved, declined).
-    - **Approval Level**: Select the level of approval required (e.g., HR, team lead, department lead, director).
-    - **Manager Approvals**: Indicate whether your manager has approved or declined your request.
-    - **Team Lead Approvals**: Indicate whether your team lead has approved or declined your request.
-    - **Department Lead Approvals**: Indicate whether your department lead has approved or declined your request.
-    - **Director Approvals**: Indicate whether your director has approved or declined your request.
-    - **Employee Email**: Your email address (optional).
-    - **Employee Phone**: Your phone number (optional).
-    - **Manager Email**: Your manager's email address (optional).
-    - **Manager Phone**: Your manager's phone number (optional).
-    - **Time Start**: The time you wish to start your schedule change.
-    - **Time End**: The time you wish to end your schedule change.
-    - **Days Worked**: The number of days you will work during your schedule change.
-    - **Time Zone**: The time zone you will be working in.
-    - **Notes**: Any additional comments regarding your request.
+
+Enter your name, email, title, department, and manager, then describe your current schedule and the exact arrangement and days/hours you are requesting. Add the proposed start date (and end date if temporary), explain the reason and how work coverage will be maintained, and submit with the decision left as Pending. Your manager will update the decision and comments; do not mark your own request as Approved.
 
 ## Field-by-Field Explanation
 
-* **Schedule Request**: A brief description of your schedule request. Enter a short paragraph describing your reason for requesting a schedule change.
-* **Job Title**: Enter your job title as it appears on your employee profile.
-* **Department**: Enter the department you belong to as it appears on your employee profile.
-* **Manager Review**: Enter a note from your manager regarding your schedule request.
-* **Employee ID**: Enter your employee ID as it appears on your employee profile.
-* **Date Start**: Enter the date you wish to start your schedule change.
-* **Date End**: Enter the date you wish to end your schedule change.
-* **Reason**: Enter a brief explanation for your schedule request.
-* **Status**: Select the status of your request from the available options (e.g., pending, approved, declined).
-* **Approval Level**: Select the level of approval required for your request from the available options (e.g., HR, team lead, department lead, director).
-* **Manager Approvals**: Indicate whether your manager has approved or declined your request.
-* **Team Lead Approvals**: Indicate whether your team lead has approved or declined your request.
-* **Department Lead Approvals**: Indicate whether your department lead has approved or declined your request.
-* **Director Approvals**: Indicate whether your director has approved or declined your request.
-* **Employee Email**: Enter your email address (optional).
-* **Employee Phone**: Enter your phone number (optional).
-* **Manager Email**: Enter your manager's email address (optional).
-* **Manager Phone**: Enter your manager's phone number (optional).
-* **Time Start**: Enter the time you wish to start your schedule change (24-hour format, e.g., 09:00).
-* **Time End**: Enter the time you wish to end your schedule change (24-hour format, e.g., 17:00).
-* **Days Worked**: Enter the number of days you will work during your schedule change.
-* **Time Zone**: Select your time zone from the available options (e.g., Eastern Standard Time, Central Standard Time, Mountain Standard Time, Pacific Standard Time).
-* **Notes**: Enter any additional comments regarding your request.
-* **Notes**: Enter any additional comments regarding your request.
+* **Employee Name / Employee Email / Job Title / Department / Manager Name** — Identify who is requesting and who will review.
+* **Current Work Schedule** — Your present days, hours, and location.
+* **Requested Arrangement** — Compressed 4x10, Flextime, Remote Hybrid, Fully Remote, or Part-Time Reduced Hours.
+* **Requested Days and Hours** — The specific new days/hours, e.g., "Mon–Thu 7:00–5:30" or "Remote Mon/Fri, on-site Tue–Thu."
+* **Proposed Start Date / Proposed End Date** — When the change would begin and, if temporary, when it ends.
+* **Reason for Request** — Concise business and personal rationale.
+* **Coverage and Availability Plan** — How meetings, on-call duties, and customer service remain covered.
+* **Manager Decision** — Pending, Approved, Approved with Conditions, or Not Approved (manager/HR only).
+* **Manager Comments** — Conditions, trial-period length, or reason for denial.
 
-## Tips
+## Before publishing
 
-- Make sure to fill out all required fields before submitting the form.
-- Select the correct approval level and approval options for your request.
-- Enter your schedule change details accurately to avoid delays in processing your request.
-- Use the provided help guide as a reference when filling out the form.
-- Review your submission before clicking the "Submit" button to ensure you have filled out all required fields and selected the correct options.
+Adjust arrangement options to match your handbook — do not offer schedules your policy does not allow. This form is an internal workforce request; it does not change compensation, classification, or create a contractual right to a schedule, and approvals should be framed as subject to business needs and revocable with notice. Coordinate with HR before referencing ADA, caregiving, or other protected-status accommodations — do not require employees to disclose medical details in the Reason field. Limit access to the employee, manager, and HR, state the expected review timeline, and note whether approved schedules will generate an addendum to the personnel file.

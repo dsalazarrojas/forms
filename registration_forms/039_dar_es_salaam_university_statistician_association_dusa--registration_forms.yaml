@@ -1,110 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: dar_es_salaam_university_statistician_association_dusa_registration_forms
+    title: DUSA Membership Registration Form
     pages:
     - id: 1
-      name: name
-      label: name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as you would like it to appear on your membership.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Your active email address, used for association updates and event notifications.
       type: email
       options: []
       required: true
     - id: 3
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: A phone number where the association can reach you.
       type: text
       options: []
       required: true
     - id: 4
-      name: statistics
-      label: statistics
-      hint: null
-      type: number
-      options: []
+      name: student_status
+      label: Current Status
+      hint: Select the option that best describes your current status.
+      type: select_one
+      options:
+      - Undergraduate Student
+      - Postgraduate Student
+      - Alumni
+      - Faculty or Staff
+      - Other
       required: true
     - id: 5
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: program_of_study
+      label: Program of Study
+      hint: Your current degree program or department, such as Statistics, Mathematics, or Economics.
+      type: text
       options: []
       required: false
     - id: 6
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: select_one_field
-      label: select one
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
-    - id: 9
-      name: select_multiple_field
-      label: select multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      - Option 7
-      - Option 8
-      - Option 9
-      - Option 10
-      required: true
-    - id: 10
-      name: decimal
-      label: decimal
-      hint: null
+      name: statistics_experience
+      label: Years of Statistics Experience
+      hint: How many years of statistics coursework or professional experience you have.
       type: number
       options: []
       required: false
-    - id: 11
-      name: time
-      label: time2
-      hint: null
-      type: time
-      options: []
+    - id: 7
+      name: areas_of_interest
+      label: Areas of Interest
+      hint: Select all areas of statistics you are interested in.
+      type: select_multiple
+      options:
+      - Data Analysis
+      - Statistical Modeling
+      - Biostatistics
+      - Econometrics
+      - Machine Learning
+      - Survey Methods
       required: false
-    - id: 12
-      name: date
-      label: date2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: note
-      label: note2
-      hint: null
+    - id: 8
+      name: membership_goal
+      label: What Do You Hope to Gain From Membership?
+      hint: Share what you would like to get out of joining DUSA.
       type: note
       options: []
       required: false
+    - id: 9
+      name: registration_date
+      label: Registration Date
+      hint: The date you are submitting this registration.
+      type: date
+      options: []
+      required: true

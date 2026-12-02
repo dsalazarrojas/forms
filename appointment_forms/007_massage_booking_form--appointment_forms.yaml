@@ -1,200 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: massage_booking_form
+    title: Massage Booking Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: client_phone
+      label: Phone Number
+      hint: Best number to reach you about the appointment.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: client_email
+      label: Email Address
+      hint: Email where booking confirmation will be sent.
+      type: email
+      options: []
+      required: true
+    - id: 4
       name: massage_type
       label: Massage Type
-      hint: null
-      type: select_multiple
-      options:
-      - Massage Oil
-      - Aromatherapy
-      - Deep Tissue
-      - Swedish
-      required: false
-    - id: 3
-      name: massage_duration
-      label: Massage Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: booking_date
-      label: Booking Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: booking_time
-      label: Booking Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: therapist
-      label: Therapist
-      hint: null
+      hint: Select the type of massage you would like.
       type: select_one
       options:
+      - Swedish
+      - Deep Tissue
+      - Aromatherapy
+      - Hot Stone
+      - Sports
+      required: true
+    - id: 5
+      name: massage_duration
+      label: Session Duration
+      hint: Choose how long you want the session to last.
+      type: select_one
+      options:
+      - 30 minutes
+      - 60 minutes
+      - 90 minutes
+      - 120 minutes
+      required: true
+    - id: 6
+      name: preferred_therapist
+      label: Preferred Therapist
+      hint: Choose a therapist or select No Preference.
+      type: select_one
+      options:
+      - No Preference
       - John
       - Jane
       - Bob
       - Alice
       required: false
     - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: preferred_date
+      label: Preferred Date
+      hint: Date you would like to come in.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: phone
-      label: Phone Number
-      hint: null
-      type: text
+      name: preferred_time
+      label: Preferred Time
+      hint: Time you would like the session to start.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: appointment_time
-      label: Appointment Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
-      name: appointment_date
-      label: Appointment Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: massage_duration_2
-      label: Massage Duration 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: massage_type_2
-      label: Massage Type 2
-      hint: null
-      type: select_one
-      options:
-      - Massage Oil
-      - Aromatherapy
-      - Deep Tissue
-      - Swedish
-      required: false
-    - id: 14
-      name: booking_date_2
-      label: Booking Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: appointment_time_2
-      label: Appointment Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: massage_type_3
-      label: Massage Type 3
-      hint: null
-      type: select_one
-      options:
-      - Massage Oil
-      - Aromatherapy
-      - Deep Tissue
-      - Swedish
-      required: false
-    - id: 17
-      name: massage_duration_3
-      label: Massage Duration 3
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: booking_time_2
-      label: Booking Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: notes_2
-      label: Notes 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: appointment_date_2
-      label: Appointment Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: email_2
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: phone_2
-      label: Phone Number 2
-      hint: null
+      name: health_notes
+      label: Health Notes
+      hint: Any injuries, allergies, or conditions the therapist should know about.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: appointment_time_3
-      label: Appointment Time 3
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: appointment_date_3
-      label: Appointment Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: therapist_2
-      label: Therapist
-      hint: null
-      type: select_one
-      options:
-      - John
-      - Jane
-      - Bob
-      - Alice
       required: false

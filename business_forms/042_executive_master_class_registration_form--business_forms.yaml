@@ -1,105 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: executive_master_class_registration_form
+    title: Executive Master Class Registration Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name as it should appear on the attendee list and certificate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: registration_details
-      label: Registration Details
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: e.g., VP of Operations, Founder, Director of Finance.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: participant_requirements
-      label: Participant Requirements
-      hint: null
+      name: company_name
+      label: Company or Organization
+      hint: Enter your employer or organization name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: billing_details
-      label: Billing Details
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We will send confirmation and pre-class materials to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: payment_information
-      label: Payment Information
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Include country code if outside the US.
       type: text
       options: []
       required: false
     - id: 6
-      name: confirm_and_submit
-      label: Confirm and Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: confirm_and_submit_buttons
-      label: Confirm and Submit Buttons
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: participant_requirements_select
-      label: Participant Requirements Select
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: participant_requirements_select_one
-      label: Participant Requirements Select One
-      hint: null
+      name: master_class_topic
+      label: Master Class Topic
+      hint: Choose the session you are registering for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      - Other
-      required: false
-    - id: 10
-      name: participant_requirements_select_multiple
-      label: Participant Requirements Select Multiple
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 11
-      name: participant_requirements_select_multiple_2
-      label: Participant Requirements Select Multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: participant_info_date
-      label: Participant Information Date
-      hint: null
+      - Strategic Leadership and Decision Making
+      - Finance for Non-Finance Executives
+      - Digital Transformation and Innovation
+      - Negotiation and Influence
+      - Executive Communication
+      required: true
+    - id: 7
+      name: session_date
+      label: Preferred Session Date
+      hint: Select your first-choice date; we will confirm availability.
       type: date
       options: []
+      required: true
+    - id: 8
+      name: attendance_format
+      label: Attendance Format
+      hint: Choose how you will attend.
+      type: select_one
+      options:
+      - In Person
+      - Live Virtual
+      required: true
+    - id: 9
+      name: experience_level
+      label: Years in Leadership Role
+      hint: Select the range that best describes you.
+      type: select_one
+      options:
+      - Less than 2 years
+      - 2 – 5 years
+      - 6 – 10 years
+      - More than 10 years
       required: false
-    - id: 13
-      name: participant_info_time
-      label: Participant Information Time
-      hint: null
-      type: time
+    - id: 10
+      name: learning_goals
+      label: Learning Goals
+      hint: Briefly describe what you most want to gain from this master class.
+      type: text
       options: []
       required: false
+    - id: 11
+      name: dietary_accessibility
+      label: Dietary or Accessibility Needs
+      hint: List any dietary restrictions or accessibility accommodations, or write None.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: referral_source
+      label: How Did You Hear About This Master Class?
+      hint: Select the option that best applies.
+      type: select_one
+      options:
+      - Colleague or Referral
+      - Company Training Portal
+      - Email Invitation
+      - LinkedIn / Social Media
+      - Search / Website
+      - Other
+      required: false
+    - id: 13
+      name: payment_method
+      label: Payment Method
+      hint: Choose how you would like to pay; invoice instructions will follow if selected.
+      type: select_one
+      options:
+      - Credit Card
+      - Invoice My Company
+      - Wire Transfer
+      required: true
+    - id: 14
+      name: billing_contact
+      label: Billing Contact Email
+      hint: If invoicing, enter the email for accounts payable; otherwise write N/A.
+      type: email
+      options: []
+      required: false
+    - id: 15
+      name: terms_acknowledgement
+      label: Terms and Cancellation Acknowledgement
+      hint: I have read the cancellation, transfer, and refund policy for this master class.
+      type: select_one
+      options:
+      - I acknowledge and agree
+      - I need more information before agreeing
+      required: true

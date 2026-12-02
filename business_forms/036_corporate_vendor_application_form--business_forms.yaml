@@ -1,82 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_vendor_application_form
+    title: Corporate Vendor Application
     pages:
     - id: 1
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
+      name: application_intro
+      label: Vendor Application Overview
+      hint: Tell us about your company and the services you offer. We review applications on a rolling basis and will contact qualified vendors.
+      type: note
       options: []
       required: false
     - id: 2
-      name: company_address
-      label: Address
-      hint: null
+      name: company_name
+      label: Company Legal Name
+      hint: Registered name of your company as it appears on business documents
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: company_contact
-      label: Contact
-      hint: null
+      name: trading_name
+      label: Trading or Brand Name (if different)
+      hint: Name you use with customers, if different from the legal name
       type: text
       options: []
       required: false
     - id: 4
-      name: vendor_name
-      label: Vendor Name
-      hint: null
+      name: company_address
+      label: Company Address
+      hint: Principal business address
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: website
-      label: Website
-      hint: null
+      label: Company Website
+      hint: Primary website URL, for example https://example.com
       type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: contact_full_name
+      label: Primary Contact Full Name
+      hint: Person responsible for this application
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: contact_email
+      label: Contact Email
+      hint: Best email for vendor communications
+      type: email
+      options: []
+      required: true
     - id: 8
-      name: product_category
-      label: Product Category
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number including country and area code
       type: text
       options: []
       required: true
     - id: 9
+      name: product_category
+      label: Primary Product or Service Category
+      hint: What you primarily provide
+      type: select_one
+      options:
+      - Office Supplies and Equipment
+      - IT Hardware and Software
+      - Facilities and Maintenance
+      - Professional Services
+      - Logistics and Transport
+      - Marketing and Printing
+      - Other
+      required: true
+    - id: 10
       name: service_description
       label: Service Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: service_location
-      label: Service Location
-      hint: null
+      hint: Briefly describe your core offerings and any specializations
       type: text
       options: []
       required: true
     - id: 11
-      name: agreement
-      label: Agreement
-      hint: null
-      type: note
+      name: service_coverage
+      label: Service Coverage Area
+      hint: Cities, regions, or "Nationwide" / "Remote Only" — be specific
+      type: text
       options: []
+      required: true
+    - id: 12
+      name: years_in_business
+      label: Years in Business
+      hint: How long your company has been operating
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1 to 3 years
+      - 4 to 10 years
+      - More than 10 years
+      required: false
+    - id: 13
+      name: references
+      label: References or Past Clients (optional)
+      hint: One or two clients who can speak to your work, or leave blank
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: agreement_confirmation
+      label: Application Agreement
+      hint: I confirm the information is accurate and I agree to be contacted about vendor opportunities. This is not a purchase commitment.
+      type: select_one
+      options:
+      - I confirm and agree
+      - I do not yet agree
       required: true

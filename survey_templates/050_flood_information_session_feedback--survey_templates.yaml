@@ -4,137 +4,49 @@ inputSchema:
     title: Flood Information Session Feedback
     pages:
     - id: 1
-      name: session_feedback
-      label: Provide Feedback on Session
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attendance
+      label: Did You Attend the Session?
+      hint: Select how you took part so we can understand who is providing feedback.
+      type: select_one
+      options:
+      - Yes, in person
+      - Yes, online
+      - No, I did not attend
+      required: true
     - id: 2
-      name: rating
-      label: Rating (1-5)
-      hint: null
+      name: session_rating
+      label: Overall Session Rating
+      hint: Rate the session from 1 (poor) to 5 (excellent).
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: suggestion
-      label: Topic Suggestions
-      hint: null
+      name: content_feedback
+      label: Session Feedback
+      hint: Tell us what was helpful and what could be improved.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: rating_comment
-      label: Rating Comment
-      hint: null
-      type: text
-      options: []
+      name: information_actionable
+      label: Actionable Information
+      hint: Did you leave with information you can use to prepare for flooding?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 5
-      name: attended_previous_session
-      label: Attended Previous Session
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: attended_flood_information_session
-      label: Attended Flood Information Session
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: flood_informant
-      label: Flood Informant
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: attended_other_session
-      label: Attended Other Session
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: attended_other_session_type
-      label: Attended Other Session Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
       name: topic_suggestions
       label: Topic Suggestions
-      hint: null
+      hint: What flood-related topics would you like covered in a future session?
       type: text
       options: []
       required: false
-    - id: 11
-      name: rating_score
-      label: Rating Score
-      hint: null
-      type: number
+    - id: 6
+      name: contact_email
+      label: Email Address
+      hint: Optional — enter your email if you would like to hear about future sessions.
+      type: email
       options: []
-      required: false
-    - id: 12
-      name: attended_recent_session
-      label: Attended Recent Session
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: attended_session
-      label: Attended Session
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: session_rating
-      label: Session Rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: session_comment
-      label: Session Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: attended_flood_information_session_comment
-      label: Attended Flood Information Session Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: attended_other_session_type
-      label: Attended Other Session Type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

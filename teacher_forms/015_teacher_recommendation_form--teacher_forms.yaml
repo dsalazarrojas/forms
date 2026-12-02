@@ -4,194 +4,155 @@ inputSchema:
     title: Teacher Recommendation Form
     pages:
     - id: 1
-      name: student_name
-      label: student_name
-      hint: null
+      name: teacher_name
+      label: Your full name
+      hint: Enter your name as the teacher completing this recommendation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: student_email
-      label: student_email
-      hint: null
+      name: teacher_email
+      label: Your email address
+      hint: Enter the email where the admissions office can reach you if they have questions.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: teacher_name
-      label: teacher_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: teacher_title
+      label: Your title or role
+      hint: Select the option closest to your role at the school.
+      type: select_one
+      options:
+      - Teacher
+      - Head of department
+      - Principal
+      - Vice principal
+      - Guidance counselor
+      - Other
+      required: true
     - id: 4
       name: school_name
-      label: school_name
-      hint: null
+      label: Your school
+      hint: Enter the name of the school where you work.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: student_grade
-      label: student_grade
-      hint: null
-      type: number
+      name: teacher_department
+      label: Department or subject you teach
+      hint: Optional. For example, mathematics, English, or science.
+      type: text
       options: []
       required: false
     - id: 6
-      name: teacher_signature
-      label: teacher_signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: teacher_title
-      label: teacher_title
-      hint: null
+      name: teacher_years_teaching
+      label: Years of teaching experience
+      hint: Select the range that matches your total teaching experience.
       type: select_one
-      options:
-      - Head
-      - Assistant
-      - Other
-      required: false
-    - id: 8
-      name: teacher_years_of_service
-      label: teacher_years_of_service
-      hint: null
-      type: select_multiple
       options:
       - Less than 1 year
-      - 1-2 years
-      - 2-5 years
-      - 5-10 years
-      - More than 10 years
-      required: false
-    - id: 9
-      name: teacher_department
-      label: teacher_department
-      hint: null
-      type: select_one
-      options:
-      - A
-      - B
-      - C
+      - 1 to 5 years
+      - 6 to 10 years
+      - 11 to 20 years
+      - More than 20 years
       required: true
-    - id: 10
-      name: teacher_comment
-      label: teacher_comment
-      hint: null
+    - id: 7
+      name: student_name
+      label: Student's full name
+      hint: Enter the full name of the student you are recommending.
       type: text
       options: []
       required: true
+    - id: 8
+      name: student_email
+      label: Student's email address
+      hint: Enter the student's email, if you have it on record.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: student_grade
+      label: Student's current grade level
+      hint: Select the student's grade level for the current school year.
+      type: select_one
+      options:
+      - Grade 9
+      - Grade 10
+      - Grade 11
+      - Grade 12
+      - Other
+      required: true
+    - id: 10
+      name: relationship_to_student
+      label: How do you know this student?
+      hint: Select the option that best describes your relationship with the student.
+      type: select_one
+      options:
+      - I taught them in class
+      - I was their homeroom or advisory teacher
+      - I coached or supervised them
+      - I was their counselor
+      - Other
+      required: true
     - id: 11
+      name: years_known
+      label: How long have you known the student?
+      hint: Select the range that best matches how long you have worked with the student.
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1 to 2 years
+      - 3 or more years
+      required: true
+    - id: 12
+      name: academic_performance
+      label: How would you rate the student's academic performance?
+      hint: Consider grades, effort, and grasp of the subject you taught.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Below average
+      - Unable to judge
+      required: true
+    - id: 13
+      name: student_character
+      label: How would you rate the student's character and responsibility?
+      hint: Consider reliability, honesty, and how they treat peers and staff.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Below average
+      - Unable to judge
+      required: true
+    - id: 14
       name: student_grade_point
-      label: student_grade_point
-      hint: null
+      label: Student's GPA, if you know it
+      hint: Optional. Enter the GPA on the same scale your school uses.
       type: number
       options: []
       required: false
-    - id: 12
-      name: student_attendance
-      label: student_attendance
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: student_birth_date
-      label: student_birth_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: student_gender
-      label: student_gender
-      hint: null
-      type: select_one
-      options:
-      - Male
-      - Female
-      required: true
     - id: 15
-      name: student_address
-      label: student_address
-      hint: null
+      name: teacher_comment
+      label: Your recommendation
+      hint: Describe the student's strengths, accomplishments, and fit for the program. Be specific and truthful.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: student_phone
-      label: student_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: student_email
-      label: student_email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: teacher_recommendation
-      label: teacher_recommendation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: student_attendance
-      label: student_attendance
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: teacher_signature_date
-      label: teacher_signature_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: student_status
-      label: student_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
       required: true
-    - id: 22
-      name: student_previous_school
-      label: student_previous_school
-      hint: null
+    - id: 16
+      name: teacher_signature
+      label: Your signature
+      hint: Type your full name to sign and confirm this recommendation.
       type: text
       options: []
-      required: false
-    - id: 23
-      name: student_current_school
-      label: student_current_school
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: teacher_recommendation_date
-      label: teacher_recommendation_date
-      hint: null
+      required: true
+    - id: 17
+      name: signature_date
+      label: Date of signature
+      hint: Enter today's date as the date you are signing the recommendation.
       type: date
       options: []
-      required: false
-    - id: 25
-      name: teacher_recommendation_status
-      label: teacher_recommendation_status
-      hint: null
-      type: select_one
-      options:
-      - Complete
-      - Incomplete
       required: true

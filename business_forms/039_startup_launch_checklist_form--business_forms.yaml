@@ -1,184 +1,110 @@
 inputSchema:
   type: object
   properties:
-    title: startup_launch_checklist_form
+    title: Startup Launch Checklist Form
     pages:
     - id: 1
-      name: business_form_page
-      label: Business Form
-      hint: null
+      name: startup_name
+      label: Startup Name
+      hint: Enter the legal or brand name of the startup.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: business_launch_checklist_page
-      label: Business Launch Checklist
-      hint: null
+      name: founder_name
+      label: Founder or Lead Contact
+      hint: Enter the primary person responsible for the launch.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: business_launch_checklist_page_items
-      label: Business Launch Checklist Items
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email for launch coordination.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: business_launch_checklist_page_due_reported_date
-      label: Reported Date
-      hint: null
+      name: target_launch_date
+      label: Target Launch Date
+      hint: Select the planned public launch date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: business_launch_reported_date
-      label: Business Launch Reported Date
-      hint: null
-      type: date
-      options: []
+      name: business_structure
+      label: Business Structure
+      hint: Select the registered entity type.
+      type: select_one
+      options:
+      - Sole Proprietorship
+      - Partnership
+      - LLC
+      - Corporation
+      - Not Yet Registered
       required: false
     - id: 6
-      name: business_launch_launch_date
-      label: Launch Date
-      hint: null
-      type: date
-      options: []
+      name: checklist_legal
+      label: Legal and Registration
+      hint: Check all legal items that are complete.
+      type: select_multiple
+      options:
+      - Business Registration Filed
+      - Tax ID Obtained
+      - Licenses and Permits Secured
+      - Founders Agreement Signed
       required: false
     - id: 7
-      name: business_launch_checklist_page_items_description
-      label: Checklist Items
-      hint: null
-      type: text
-      options: []
+      name: checklist_product
+      label: Product Readiness
+      hint: Check all product items that are complete.
+      type: select_multiple
+      options:
+      - MVP Built
+      - QA Testing Complete
+      - Pricing Defined
+      - Support Process Ready
       required: false
     - id: 8
-      name: business_launch_checklist_page_due_dateistency
-      label: Due Date
-      hint: null
-      type: date
-      options: []
+      name: checklist_marketing
+      label: Marketing Readiness
+      hint: Check all marketing items that are complete.
+      type: select_multiple
+      options:
+      - Website Live
+      - Brand Assets Finalized
+      - Launch Announcement Drafted
+      - Social Channels Created
       required: false
     - id: 9
-      name: business_launch_checklist_page_launch_dateistency
-      label: Business Launch Checklist Page Launch Dateistency
-      hint: null
-      type: date
-      options: []
+      name: checklist_finance
+      label: Finance and Operations
+      hint: Check all finance and operations items that are complete.
+      type: select_multiple
+      options:
+      - Bank Account Opened
+      - Accounting System Set Up
+      - Payment Processing Enabled
+      - Insurance Secured
       required: false
     - id: 10
-      name: business_launch_checklist_page_items_launch_dateistency
-      label: Business Launch Checklist Page Items Launch Dateistency
-      hint: null
-      type: date
+      name: biggest_risk
+      label: Biggest Open Risk
+      hint: Describe the main blocker or risk before launch.
+      type: text
       options: []
       required: false
     - id: 11
-      name: business_launch_checklist_page_items_launch_date
-      label: Business Launch Checklist Page Items Launch Date
-      hint: null
-      type: date
+      name: launch_owner_signature
+      label: Launch Owner Confirmation
+      hint: Type your name to confirm this checklist is accurate.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: business_launch_checklist_page_items_launch
-      label: Launch
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: business_launch_checklist_page_launch_date
-      label: Business Launch Checklist Page Launch Date
-      hint: null
+      name: confirmation_date
+      label: Confirmation Date
+      hint: Select the date you completed this checklist.
       type: date
       options: []
-      required: false
-    - id: 14
-      name: business_launch_checklist_page_launch_date_time
-      label: Launch Date and Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 15
-      name: business_launch_checklist_page_launch_date_time_2
-      label: Business Launch Checklist Page Launch Date Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: business_launch_checklist_page_launch_date_2
-      label: Business Launch Checklist Page Launch Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: business_launch_checklist_page_launch
-      label: Business Launch Checklist Page Launch
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: business_launch_checklist_page_items_launch_date_2
-      label: Business Launch Checklist Page Items Launch Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: business_launch_checklist_page_items_2
-      label: Items
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: business_launch_checklist_page_items_launch_date_3
-      label: Business Launch Checklist Page Items Launch Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: business_launch_checklist_page_items_launch_date_4
-      label: Business Launch Checklist Page Items Launch Date 4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: business_launch_checklist_page_launch_date_3
-      label: Business Launch Checklist Page Launch Date 3
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: business_launch_reported_date_2
-      label: Business Launch Reported Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: business_launch_checklist_page_items_launch_2
-      label: Business Launch Checklist Page Items Launch 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: business_launch_checklist_reported_date
-      label: Business Launch Checklist Reported Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

@@ -1,59 +1,36 @@
-# festival_access_delivery_form - Help Guide
+# Festival Access Delivery Form - Help Guide
+
 ## Purpose
-The festival_access_delivery_form is used to collect information for festival access delivery, including attendee details, ticketing, payment, and delivery preferences.
+This form places an order for festival tickets to be delivered to the attendee. Festival-goers use it to order a ticket type and quantity, choose how they want to receive the tickets, and tell the organizers about the festival date and venue their order is for. The form collects contact details, ticket type and quantity, delivery preferences and address, and how the attendee plans to pay.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. **First Name**: Enter your first name as it appears on your official documents (e.g., passport, driver's license).
-2. **Last Name**: Enter your last name as it appears on your official documents.
-3. **Email**: Enter a valid email address where you can be contacted.
-4. **Phone Number**: Enter your phone number for contact purposes.
-5. **Date Of Birth**: Enter your date of birth in the MM/DD/YYYY format.
-6. **Festival Ticket Type**: Select the type of festival ticket you are purchasing (e.g., standard, premium, VIP).
-7. **Festival Ticket Quantity**: Enter the number of festival tickets you are purchasing.
-8. **Access Type**: Select the type of access you require (e.g., standard, premium, VIP).
-9. **Payment Method**: Choose how you want to pay for your festival tickets (e.g., cash, card).
-10. **Notes**: Enter any additional information or comments you'd like to share with us.
-11. **Confirm Access**: Confirm that you are accessing the festival (e.g., yes, no).
-12. **Delivery Method**: Choose how you want to receive your festival tickets (e.g., email, in-person).
-13. **Delivery Address**: Enter your delivery address where you'd like to receive your festival tickets.
-14. **Delivery City**: Enter the city where you'd like to receive your festival tickets.
-15. **Delivery State**: Enter the state where you'd like to receive your festival tickets.
-16. **Delivery Zip**: Enter your zip code for delivery purposes.
-17. **Delivery Country**: Enter your country of residence.
-18. **Delivery Instructions**: Enter any special delivery instructions or requests.
-19. **Festival Date**: Enter the date of the festival you are attending.
-20. **Festival Time**: Enter the time of the festival you are attending.
-21. **Festival Venue**: Enter the venue of the festival you are attending.
-22. **Festival Description**: Enter a brief description of the festival you are attending.
-23. **Payment Details**: Enter any payment details or references.
-24. **Confirm Festival**: Confirm the festival you are attending.
-25. **Confirm Access**: Confirm your access to the festival.
+1. Enter your name and email, plus a phone number if you want delivery updates by text.
+2. Select the ticket type, enter the quantity, and pick the festival date and venue your order is for.
+3. Choose a delivery method. If you select postal mail, complete the delivery address, city, and postal code fields.
+4. Select how you plan to pay (payment happens separately, not through this form), add any accessibility needs, and submit.
 
 ## Field-by-Field Explanation
-* **First Name** (1): Enter your first name as it appears on your official documents.
-* **Last Name** (2): Enter your last name as it appears on your official documents.
-* **Email** (3): Enter a valid email address where you can be contacted.
-* **Phone Number** (4): Enter your phone number for contact purposes.
-* **Date Of Birth** (5): Enter your date of birth in the MM/DD/YYYY format.
-* **Festival Ticket Type** (6): Select the type of festival ticket you are purchasing (e.g., standard, premium, VIP).
-* **Festival Ticket Quantity** (7): Enter the number of festival tickets you are purchasing.
-* **Access Type** (8): Select the type of access you require (e.g., standard, premium, VIP).
-* **Payment Method** (9): Choose how you want to pay for your festival tickets (e.g., cash, card).
-* **Notes** (10): Enter any additional information or comments you'd like to share with us.
-* **Confirm Access** (11): Confirm that you are accessing the festival (e.g., yes, no).
-* **Delivery Method** (12): Choose how you want to receive your festival tickets (e.g., email, in-person).
-* **Delivery Address** (13): Enter your delivery address where you'd like to receive your festival tickets.
-* **Delivery City** (14): Enter the city where you'd like to receive your festival tickets.
-* **Delivery State** (15): Enter the state where you'd like to receive your festival tickets.
-* **Delivery Zip** (16): Enter your zip code for delivery purposes.
-* **Delivery Country** (17): Enter your country of residence.
-* **Delivery Instructions** (18): Enter any special delivery instructions or requests.
-* **Festival Date** (19): Enter the date of the festival you are attending.
-* **Festival Time** (20): Enter the time of the festival you are attending.
-* **Festival Venue** (21): Enter the venue of the festival you are attending.
-* **Festival Description** (22): Enter a brief description of the festival you are attending.
-* **Payment Details** (23): Enter any payment details or references.
-* **Confirm Festival** (24): Confirm the festival you are attending.
-* **Confirm Access** (25): Confirm your access to the festival.
+* **First Name**: (`first_name`, text, required): The first name of the person placing the order.
+* **Last Name**: (`last_name`, text, required): The last name of the person placing the order.
+* **Email**: (`email`, email, required): The email that receives the order confirmation and delivery updates.
+* **Phone**: (`phone`, text, optional): A contact number for delivery updates, if you want them.
+* **Festival Ticket Type**: (`ticket_type`, single choice, required): Standard, Premium, VIP, or Other.
+* **Ticket Quantity**: (`ticket_quantity`, number, required): How many tickets you are ordering.
+* **Festival Date**: (`festival_date`, date, required): The festival date your order is for.
+* **Festival Venue**: (`festival_venue`, text, required): The name of the festival venue.
+* **Delivery Method**: (`delivery_method`, single choice, required): How you want to receive the tickets - by email, in-person pickup, postal mail, or another arrangement.
+* **Delivery Address**: (`delivery_address`, text, optional): The full street address, needed only if you chose postal mail.
+* **Delivery City**: (`delivery_city`, text, optional): The city for postal delivery.
+* **Zip or Postal Code**: (`delivery_zip`, text, optional): The postal code for delivery.
+* **Delivery Instructions**: (`delivery_instructions`, text, optional): Special instructions such as a gate code or a safe place to leave tickets.
+* **Payment Method**: (`payment_method`, single choice, optional): How you plan to pay. Payment is collected separately at pickup or by transfer, never through this form.
+* **Accessibility or Special Requirements**: (`special_requirements`, text, optional): Accessibility needs at the venue or anything else the organizers should know.
+* **Additional Comments**: (`comments`, text, optional): Anything else about your order.
+
+## Before Publishing
+- Never ask for or collect card numbers or full payment details on this form. Payment should be handled at pickup, at the venue, or through a secure payment provider so no financial data is captured in submitted responses.
+- Publish your terms alongside the form: ticket validity, refund and exchange policy, entry rules, and what happens if the festival is postponed or cancelled.
+- Delivery addresses are personal data. Store them securely, give them only to the staff who fulfill delivery, and delete them after the tickets are handed over.
+- Only add a date-of-birth or ID field if the event is genuinely age-restricted; otherwise leave it out to minimize the personal data collected.

@@ -5,200 +5,97 @@ inputSchema:
     pages:
     - id: 1
       name: customer_name
-      label: customer name
-      hint: null
+      label: Full Name
+      hint: Your name so the kitchen can confirm the order with you.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: customer_email
+      label: Email Address
+      hint: Used to send your order confirmation and any updates.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Phone Number
+      hint: Best number to reach you if the kitchen has questions about your order.
       type: text
       options: []
       required: false
-    - id: 2
+    - id: 4
       name: order_date
-      label: order date
-      hint: null
+      label: Order Date
+      hint: The day you want your meal ready.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 5
       name: order_time
-      label: order time
-      hint: null
+      label: Order Time
+      hint: The time you want to pick up or receive your order.
       type: time
       options: []
+      required: true
+    - id: 6
+      name: delivery_method
+      label: Pickup or Delivery
+      hint: Choose whether you will pick up the order or have it delivered.
+      type: select_one
+      options:
+      - pickup
+      - delivery
+      required: true
+    - id: 7
+      name: delivery_address
+      label: Delivery Address
+      hint: Full street address for delivery (only needed if you chose delivery).
+      type: text
+      options: []
       required: false
-    - id: 4
+    - id: 8
+      name: meal_category
+      label: Which Meal Are You Ordering?
+      hint: Select the meal this order is for, so we can suggest fitting dishes.
+      type: select_one
+      options:
+      - breakfast
+      - lunch
+      - dinner
+      - snack
+      required: true
+    - id: 9
+      name: meal_items
+      label: Meal Items
+      hint: List the dishes or items you would like to order (e.g., "veggie burrito, side salad").
+      type: textarea
+      options: []
+      required: true
+    - id: 10
       name: dietary_restrictions
-      label: dietary restrictions
-      hint: null
+      label: Dietary Restrictions
+      hint: Select all that apply so we can suggest meals that fit your needs.
       type: select_multiple
       options:
       - gluten-free
       - lactose-free
       - vegan
       - vegetarian
-      required: false
-    - id: 5
-      name: meal_suggestions
-      label: meal suggestions
-      hint: null
-      type: select_multiple
-      options:
-      - breakfast
-      - lunch
-      - dinner
-      - snack
-      required: false
-    - id: 6
-      name: customer_phone
-      label: customer phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: order_notes
-      label: order notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chatbobby
-      - chatron
-      - chatmike
-      required: false
-    - id: 9
-      name: customer_email
-      label: customer email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: customer_address
-      label: customer address
-      hint: null
-      type: text
-      options: []
+      - nut-free
+      - none
       required: false
     - id: 11
-      name: order_number
-      label: order number
-      hint: null
-      type: number
+      name: allergy_notes
+      label: Food Allergies
+      hint: Tell us about any food allergies or sensitivities, even if you didn't pick them above (e.g., shellfish, soy, egg).
+      type: text
       options: []
       required: false
     - id: 12
-      name: order_details
-      label: order details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: customer_phone_extension
-      label: customer phone extension
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: customer_notes
-      label: customer notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: assigned_by
-      label: Assigned By
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chatbobby
-      - chatron
-      - chatmike
-      required: false
-    - id: 16
-      name: assigned_to
-      label: Assigned To
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - chatbobby
-      - chatron
-      - chatmike
-      required: false
-    - id: 17
-      name: customer_phone_area_code
-      label: customer phone area code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_phone_country_code
-      label: customer phone country code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: customer_phone_exchange
-      label: customer phone exchange
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: order_status
-      label: order status
-      hint: null
-      type: select_one
-      options:
-      - pending
-      - completed
-      - cancelled
-      - on hold
-      required: false
-    - id: 21
-      name: total_cost
-      label: total cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: order_type
-      label: order type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_phone_number
-      label: customer phone number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: customer_address_city
-      label: customer address city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: customer_address_state
-      label: customer address state
-      hint: null
-      type: text
+      name: order_notes
+      label: Order Notes
+      hint: Anything else we should know about your order, such as preparation requests.
+      type: textarea
       options: []
       required: false

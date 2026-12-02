@@ -1,43 +1,29 @@
-# police_department_incident_form - Help Guide
+# Police Department Incident Report Form - Help Guide
+
 ## Purpose
-This form is used to collect information about incidents reported to the police department.
+This form captures a structured account of an incident reported to or observed by the police department. It is used by officers, staff, or community members to document when and where an incident occurred, what happened, and who was involved. The submission creates an internal intake record that can be routed for investigation or referred to the appropriate unit.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill out the General information page with the relevant details about the incident.
-2. Select the Location where the incident occurred.
-3. Choose the type(s) of incident from the list of options.
-4. Enter the Date of the incident.
-5. Provide a detailed description of the incident in the Incident details field.
-6. If there is a suspect involved, enter their information in the Suspect field.
-7. If an officer was involved, enter their information in the Officer involved field.
-8. Select the Witness information category to indicate the type of witness.
-9. Select the current Incident status.
-10. Choose the Incident report status from the list of options.
-11. Finally, enter any Officer comments about the incident.
+Enter the incident date, time, and location first so the event can be identified. Select the incident type that best fits, write a factual description in chronological order, and add the reporting party's information. Include any known officer, witness, and current status details, then note what follow-up is needed.
 
 ## Field-by-Field Explanation
+* **Report or Reference Number** (`report_number`, text, optional): Pre-assigned number or "Pending."
+* **Incident Date** (`incident_date`, date, required): When the incident occurred.
+* **Incident Time** (`incident_time`, time, optional): Approximate time.
+* **Location** (`location`, text, required): Address or intersection.
+* **Incident Type** (`incident_type`, select_multiple, required): Disturbance, theft/burglary, traffic, property damage, assault, or other.
+* **Incident Description** (`incident_details`, text, required): Factual account.
+* **Reporting Party Name** (`reporting_party`, text, required): Person filing the report.
+* **Reporting Party Contact** (`reporting_contact`, text, optional): Phone or email.
+* **Officer or Staff Involved** (`officer_involved`, text, optional): Badge, name, or unit.
+* **Witness Information** (`witness_info`, text, optional): Witness names and contacts or "None."
+* **Current Status** (`incident_status`, select_one, required): Reported, under investigation, referred, or closed.
+* **Follow-up Needed** (`follow_up_needed`, select_one, optional): No action, contact party, investigative follow-up, or supervisor review.
+* **Officer or Reviewer Comments** (`officer_comments`, text, optional): Factual internal notes.
 
-* **General information** (1, text, required: false): This page is the introduction to the form. It is meant to be left blank.
-* **Location** (2, text, required: false): Enter the location where the incident occurred.
-* **Incident type** (3, select_multiple, required: false): Choose the type of incident from the list: Police, Fire, Other.
-* **Date** (4, date, required: false): Enter the date of the incident.
-* **Incident details** (5, text, required: false): Provide a detailed description of the incident.
-* **Suspect** (6, text, required: false): Enter the suspect's information.
-* **Officer involved** (7, text, required: false): Enter the officer's information if they were involved in the incident.
-* **Witness information** (8, select_one, required: false): Select the type of witness: Officer, Witness, Public.
-* **Incident status** (9, select_one, required: false): Select the current status of the incident: Active, Closed, In Progress.
-* **Incident report** (10, select_one, required: true): Choose the status of the incident report: Received, Filed, Reviewing.
-* **Officer comments** (11, text, required: false): Enter any comments from the officer about the incident.
+## Before publishing
+This form is an information intake tool — it does not file a criminal report, guarantee investigation, or satisfy legal reporting requirements on its own. Advise submitters that emergencies should go to the local emergency number first, and route submissions to the correct records unit promptly. Protect personal data in these reports and restrict access to authorized personnel only. Do not promise outcomes, response times, or confidentiality beyond what your department's policy and law allow. Review incident-type categories to match your jurisdiction's classifications and confirm retention and redaction rules before publishing.
 
 ## Tips
-
-* Make sure to fill out the form as accurately and thoroughly as possible.
-* Use the correct incident type and status to ensure proper tracking and reporting.
-* If there is a suspect, ensure to enter their information correctly.
-* If there is an officer involved, ensure to enter their information correctly.
-* Select the correct witness type.
-* Choose the correct incident report status.
-* Enter any officer comments about the incident.
+* Stick to observable facts — avoid assumptions about intent or legal conclusions.
+* If you do not know a detail, write "Unknown" rather than guessing.

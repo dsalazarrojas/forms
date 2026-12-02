@@ -1,105 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: vacation-giveaway-entry-form
+    title: Vacation Giveaway Entry Form
     pages:
     - id: 1
-      name: entry_form
-      label: Entry Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your legal name as it appears on your government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: We will use this address to notify you if you are selected as a winner.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: entry_eligibility
-      label: Entry Eligibility
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Provide a phone number only if you would also like to be contacted by phone.
       type: text
       options: []
       required: false
     - id: 4
-      name: entry_terms_and_conditions
-      label: Entry Terms and Conditions
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Required to confirm you meet any minimum age requirement for this giveaway.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: submit_button
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: country_of_residence
+      label: Country of Residence
+      hint: This helps us confirm whether you are eligible to enter from your location.
+      type: select_one
+      options:
+      - United States
+      - Canada
+      - United Kingdom
+      - Mexico
+      - Other
+      required: true
     - id: 6
-      name: winner_notification
-      label: Winner Notification
-      hint: null
-      type: text
-      options: []
+      name: how_did_you_hear
+      label: How Did You Hear About This Giveaway?
+      hint: Help us understand which channels reach our audience.
+      type: select_one
+      options:
+      - Social Media
+      - Email Newsletter
+      - Friends or Family
+      - Blog Post
+      - Other
       required: false
     - id: 7
-      name: contact_methods
-      label: Contact Methods
-      hint: null
-      type: select_multiple
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Choose how you prefer to be reached if you are selected.
+      type: select_one
       options:
-      - email
-      - phone
-      - text-message
-      required: false
+      - Email
+      - Phone
+      - Text Message
+      required: true
     - id: 8
-      name: entry_methods
-      label: Entry Methods
-      hint: null
-      type: select_multiple
+      name: agree_to_terms
+      label: I Have Read and Agree to the Official Giveaway Rules
+      hint: You must agree to the official rules to be eligible to enter.
+      type: select_one
       options:
-      - online
-      - offline
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: additional_questions
-      label: Additional Questions
-      hint: null
-      type: select_multiple
-      options:
-      - question1
-      - question2
-      - question3
-      required: false
-    - id: 10
-      name: entry_methods
-      label: Entry Methods
-      hint: null
-      type: select_multiple
+      name: future_promotions_consent
+      label: May We Contact You About Future Promotions?
+      hint: Optional. Your answer will not affect your chances of winning this giveaway.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 11
-      name: winner_questions
-      label: Winner Questions
-      hint: null
-      type: select_multiple
-      options:
-      - question1
-      - question2
-      - question3
-      required: false
-    - id: 12
-      name: contact_info_questions
-      label: Contact Info Questions
-      hint: null
-      type: select_multiple
-      options:
-      - question1
-      - question2
-      - question3
+    - id: 10
+      name: entry_confirmation_note
+      label: Thank You for Entering
+      hint: Once you submit, your entry is recorded and you will be notified if you are selected as a winner.
+      type: note
+      options: []
       required: false

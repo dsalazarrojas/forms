@@ -1,125 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: issue_suggestion_form
+    title: Counseling Services Issue and Suggestion Form
     pages:
     - id: 1
       name: issue_title
       label: Issue Title
-      hint: null
+      hint: A short summary of your concern or suggestion in one line.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: issue_description
       label: Description
-      hint: null
+      hint: Explain what happened or what you are suggesting, including when and where it applies.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: category
-      label: Category
-      hint: null
+      label: Topic Area
+      hint: Pick the area your submission fits best.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Academic stress
+      - Anxiety or low mood
+      - Relationships or family
+      - Grief or loss
+      - Substance use
+      - Accessibility barrier
+      - Suggestion for counseling programs
+      - Other
+      required: true
     - id: 4
       name: sub_category
-      label: sub_category
-      hint: null
+      label: Type of Submission
+      hint: Select all that describe why you are writing.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: submitter
-      label: submittor
-      hint: null
-      type: text
-      options: []
+      - Concern about my own wellbeing
+      - Concern about another student or client
+      - Feedback on counseling services
+      - Request for a new program or workshop
+      - Scheduling difficulty
+      - Confidentiality question
+      - General question
       required: false
     - id: 6
       name: submitter_email
-      label: submitter_email
-      hint: null
+      label: Your Email Address
+      hint: Optional - leave blank only if you do not need a reply; anonymous submissions cannot receive follow-up.
       type: email
       options: []
       required: false
     - id: 7
       name: submitter_phone
-      label: submitter_phone
-      hint: null
+      label: Your Phone Number
+      hint: Optional alternative way for staff to reach you during business hours.
       type: text
       options: []
       required: false
     - id: 8
       name: date_reported
-      label: Date Reported
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: date_resolved
-      label: Date Resolved
-      hint: null
+      label: Date of Incident or Observation
+      hint: When the issue occurred, or today's date for general suggestions.
       type: date
       options: []
       required: false
     - id: 10
       name: submitter_name
-      label: submitter_name
-      hint: null
+      label: Your Name
+      hint: Optional - include it if you would like staff to follow up with you personally.
       type: text
       options: []
       required: false
     - id: 11
       name: submitter_organization
-      label: submitter_organization
-      hint: null
+      label: Class, Department, or Affiliation
+      hint: Optional - helps route your submission to the right counselor.
       type: text
       options: []
       required: false
     - id: 12
       name: issue_priority
-      label: Issue Priority
-      hint: null
+      label: Urgency
+      hint: How quickly does this need attention?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Low - whenever convenient
+      - Medium - within a week
+      - High - within a day or two
+      - Urgent - I need help today
       required: false
     - id: 13
       name: submitter_comments
-      label: submitter_comments
-      hint: null
+      label: Additional Comments
+      hint: Anything else staff should know, such as preferred contact times.
       type: text
       options: []
       required: false
     - id: 14
-      name: submitter_attachment
-      label: submitter_attachment
-      hint: null
+      name: submitter_attachment_links
+      label: Supporting Document Links
+      hint: Paste links to any relevant files or screenshots stored in shared drives.
       type: text
       options: []
       required: false
     - id: 15
       name: submitter_location
-      label: submitter_location
-      hint: null
+      label: Location Relevant to the Issue
+      hint: For example a specific building, room, or online platform where the issue arises.
       type: text
       options: []
       required: false
     - id: 16
       name: issue_status
-      label: Issue Status
-      hint: null
+      label: Office Use - Status
+      hint: For counseling office tracking only - leave this blank.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - New
+      - Under review
+      - In progress
+      - Resolved
       required: false

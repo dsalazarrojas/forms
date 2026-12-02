@@ -1,99 +1,50 @@
-# Trademark Ownership Declaration Form - Help Guide
+# Trademark Ownership Declaration — Help Guide
+
 ## Purpose
-The purpose of this form is to collect and verify information about trademark ownership. It's used to declare ownership of a trademark, providing details such as registration date, country, and status.
+
+This form records a sworn statement identifying who owns a specific trademark and the details of that ownership. It is used by business owners, brand managers, or their legal representatives to declare title for internal records, licensing discussions, or due-diligence files. The form collects declarant identity, owner entity, mark details, filing and registration dates, classification, and current status so the declaration can be verified against registry records.
 
 ## How To Complete This Form
-1. Fill out the form with the following information:
-	* Provide your legal name as the trademark owner or representative.
-	* Enter the address where you're currently living or doing business.
-	* Enter the name of the business where you're the owner or representative.
-	* Enter the address of the business.
-	* Choose the correct status of the trademark (active, inactive, pending).
-	* Select the type of the trademark (common, certification, service, trademark class).
-	* Provide a brief description of the trademark.
-	* Enter the date and country of trademark registration, if applicable.
-	* Select the country where the trademark is registered, if applicable.
-2. Check the options carefully and make sure you're providing accurate information to avoid any potential issues or discrepancies.
+
+1. Enter your own legal name and address as the declarant, plus the business entity that holds title if it is different from you.
+2. Provide the exact trademark name, a short description of the mark, its type, Nice class, and the goods or services it covers.
+3. Fill in filing, registration, and renewal dates, current status and renewal status, and answer the cancellation and termination questions.
+4. Add jurisdiction and registration country, the primary owner name and ownership type, and your contact email and phone so the statement can be verified. Review for accuracy before signing or submitting.
 
 ## Field-by-Field Explanation
 
-### Legal Name
-* **Legal Name** (Required: false): This is your legal name as per your identification documents.
+* **Declarant Legal Name** (required): Full legal name of the person making the declaration, as shown on government ID.
+* **Declarant Legal Address** (required): Your mailing address for correspondence about this filing.
+* **Trademark Name** (required): Exact mark as it appears at the registry, e.g. "Aurora & Co." — include stylization or word-mark text only.
+* **Owner Business Legal Name** (optional): Registered entity that owns the mark, if different from the declarant. Leave blank for sole proprietors.
+* **Owner Business Address** (optional): Registered address of the owning entity.
+* **Owner Contact Phone** (optional): Phone for ownership verification.
+* **Owner Email Address** (required): Email where follow-up verification can be sent.
+* **Operating Business Name** (optional): DBA or trading name where the mark is used in commerce, if different from the legal owner.
+* **Operating Business Address** (optional): Address where the mark is actively used.
+* **Current Trademark Status** (required): Choose Registered and Active, Pending Examination, or Inactive or Lapsed.
+* **Trademark Type** (optional): Select Word Mark, Service Mark, Certification Mark, or Collective Mark.
+* **Trademark Description** (optional): Short description of words, logo elements, and any colour claims.
+* **Filing Date** (optional): Original application filing date.
+* **Renewal Due Date** (optional): Next renewal deadline from the registry.
+* **Renewal Status** (optional): Current, Renewal Pending, or Overdue.
+* **Has Trademark Been Canceled?** (optional): Yes if the registry has canceled the mark, No otherwise.
+* **Termination Reason** (optional): Select Not Applicable, Voluntary Surrender, Non-Renewal, or Court or Registry Order.
+* **Is Trademark Currently Terminated?** (optional): Yes if presently terminated, No if still in force.
+* **Ownership Type** (optional): Single Owner, Joint Owners, or Assigned to New Owner.
+* **Primary Trademark Owner Name** (optional): Name of the primary record owner.
+* **Jurisdiction of Registration** (optional): Country or region of registration.
+* **Nice Classification Number** (optional): Number 1–45, e.g. 25 or 9.
+* **Classification Description** (optional): Goods or services covered by that class.
+* **Registration Date** (optional): Date registration was granted.
+* **Registration Country** (optional): Country where registration was granted.
 
-### Legal Address
-* **Legal Address** (Required: false): Enter the address where you're currently living or doing business.
+## Before Publishing
 
-### Trademark Name
-* **Trademark Name** (Required: false): Enter the name of the trademark you're declaring ownership for.
-
-### Owner Business Name
-* **Owner Business Name** (Required: false): Enter the name of the business where you're the owner or representative.
-
-### Owner Address
-* **Owner Address** (Required: false): Enter the address of the business where you're the owner or representative.
-
-### Owner Contact
-* **Owner Contact** (Required: false): Enter your contact information for further communication.
-
-### Owner Email
-* **Owner Email** (Required: false): Enter your email address for further communication.
-
-### Business Name
-* **Business Name** (Required: false): Enter the name of the business where you're the owner or representative.
-
-### Business Address
-* **Business Address** (Required: false): Enter the address of the business where you're the owner or representative.
-
-### Trademark Status
-* **Trademark Status** (Required: false): Choose the correct status of the trademark (active, inactive, pending).
-
-### Trademark Type
-* **Trademark Type** (Required: false): Select the type of trademark (common, certification, service, trademark class).
-
-### Trademark Description
-* **Trademark Description** (Required: false): Provide a brief description of the trademark.
-
-### Trademark Registered
-* **Trademark Registered** (Required: false): Enter the date and country of trademark registration, if applicable.
-
-### Trademark Renewal Date
-* **Trademark Renewal Date** (Required: false): Enter the date of trademark renewal, if applicable.
-
-### Trademark Renewal Status
-* **Trademark Renewal Status** (Required: false): Choose the status of trademark renewal (active, inactive, pending).
-
-### Trademark Canceled
-* **Trademark Canceled** (Required: false): Choose whether the trademark has been canceled or not.
-
-### Trademark Terminations
-* **Trademark Terminations** (Required: false): Select whether the trademark is terminated or not.
-
-### Trademark Terminated
-* **Trademark Terminated** (Required: false): Choose whether the trademark has been terminated or not.
-
-### Trademark Owners
-* **Trademark Owners** (Required: false): Select the owners of the trademark.
-
-### Trademark Owner
-* **Trademark Owner** (Required: false): Enter the owner of the trademark.
-
-### Trademark Country
-* **Trademark Country** (Required: false): Enter the country where the trademark is registered, if applicable.
-
-### Trademark Classified
-* **Trademark Classified** (Required: false): Enter the description of the trademark class.
-
-### Trademark Description Class
-* **Trademark Description Class** (Required: false): Enter the description of the trademark class.
-
-### Trademark Registration Date
-* **Trademark Registration Date** (Required: false): Enter the date of trademark registration.
-
-### Trademark Registration Country
-* **Trademark Registration Country** (Required: false): Enter the country where the trademark is registered, if applicable.
+Tailor the required fields to your workflow — most organizations make declarant identity, trademark name, status, and contact email required and leave cancellation history optional until due diligence requires it. This form collects a self-declaration only; it does not verify title against the USPTO, EUIPO, or other registry and does not create a legal presumption of ownership. If you need recordable evidence, require declarants to attach the registry certificate or a TSDR/EUIPO printout and have counsel review the statement before reliance. Do not add language promising trademark protection, registration guarantees, or enforceability. Store completed declarations with access controls because owner addresses and contact details are sensitive business information.
 
 ## Tips
-* Make sure to fill out the form accurately and truthfully.
-* Check the options carefully to avoid any potential issues or discrepancies.
-* If you're unsure about any field, ask for help or clarification.
-* This form should be filled out once a year, or as required.
+
+* Copy the trademark name and class exactly from the registry to avoid mismatches.
+* Use the filing date for the original application and the registration date for the grant — they are different events.
+* If ownership was assigned, note the assignment date in the description and update the primary owner name to the assignee.

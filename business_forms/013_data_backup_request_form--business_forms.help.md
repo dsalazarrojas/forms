@@ -1,53 +1,36 @@
-# data_backup_request_form - Help Guide
+# Data Backup Request Form - Help Guide
+
 ## Purpose
-The purpose of this form is to request data backup from the data management team. It helps the team determine the priority and scope of the backup request.
+
+This form lets staff request a backup or restore of business data from the data management team. It is used by project owners, system administrators, and business users who need data protected on a schedule or recovered for a task. The form collects requester contact, what and where the data is, request type, frequency, scheduling preferences, and urgency.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-* Select the correct answer for each field, and the form will guide you through the process.
-* Make sure to fill in all the required fields.
-* If a field is not required, you can skip it.
+1. Enter your name, email, and phone, confirm the request date, and select the request type.
+2. Describe where the data is stored and what specifically should be backed up, then choose frequency, backup window, retention need, and urgency.
+3. Add any project or ticket references in the additional details and submit. The backup team will confirm timing and delivery.
 
 ## Field-by-Field Explanation
 
-* **backup_frequency** (`backup_frequency`, select_one, required): Select the frequency of the backup. You can choose from daily, weekly, or yearly.
-* **data_needs** (`data_needs`, select_multiple, required): Select all the data types that need to be backed up (e.g., files, system configurations, etc.). You can choose multiple options.
-* **data_location** (`data_location`, text, required): Enter the location where the data is stored (e.g., local drive, cloud storage, etc.).
-* **request_type** (`request_type`, select_one, required): Select the type of data backup request (e.g., one-time, continuous, etc.).
-* **backup_schedule** (`backup_schedule`, select_multiple, required): Select the schedule for the backup (e.g., daily, weekly, etc.). You can choose multiple options.
-* **contact_name** (`contact_name`, text, required): Enter the name of the person making the request.
-* **phone_number** (`phone_number`, text, required): Enter the phone number of the person making the request.
-* **contact_email** (`contact_email`, email, required): Enter the email of the person making the request.
-* **request_date** (`request_date`, date, required): Enter the date of the request.
-* **backup_frequency_1** (`backup_frequency_1`, select_one, required): Select the frequency of the backup for the first backup type.
-* **data_needs_1** (`data_needs_1`, select_one, required): Select the data type that needs to be backed up for the first backup type.
-* **backup_type_1** (`backup_type_1`, select_one, required): Select the type of backup for the first backup type.
-* **backup_schedule_1** (`backup_schedule_1`, select_one, required): Select the schedule for the first backup type.
-* **contact_name_1** (`contact_name_1`, text, required): Enter the name of the person responsible for the first backup type.
-* **contact_email_1** (`contact_email_1`, email, required): Enter the email of the person responsible for the first backup type.
-* **contact_phone_1** (`contact_phone_1`, text, required): Enter the phone number of the person responsible for the first backup type.
-* **request_date_1** (`request_date_1`, date, required): Enter the date of the first backup type.
-* **backup_frequency_2** (`backup_frequency_2`, select_one, required): Select the frequency of the backup for the second backup type.
-* **data_needs_2** (`data_needs_2`, select_one, required): Select the data type that needs to be backed up for the second backup type.
-* **backup_type_2** (`backup_type_2`, select_one, required): Select the type of backup for the second backup type.
-* **backup_schedule_2** (`backup_schedule_2`, select_one, required): Select the schedule for the second backup type.
-* **contact_name_2** (`contact_name_2`, text, required): Enter the name of the person responsible for the second backup type.
-* **contact_email_2** (`contact_email_2`, email, required): Enter the email of the person responsible for the second backup type.
-* **contact_phone_2** (`contact_phone_2`, text, required): Enter the phone number of the person responsible for the second backup type.
-* **request_date_2** (`request_date_2`, date, required): Enter the date of the second backup type.
-* **backup_frequency_3** (`backup_frequency_3`, select_one, required): Select the frequency of the backup for the third backup type.
-* **data_needs_3** (`data_needs_3`, select_one, required): Select the data type that needs to be backed up for the third backup type.
-* **backup_type_3** (`backup_type_3`, select_one, required): Select the type of backup for the third backup type.
-* **backup_schedule_3** (`backup_schedule_3`, select_one, required): Select the schedule for the third backup type.
-* **contact_name_3** (`contact_name_3`, text, required): Enter the name of the person responsible for the third backup type.
-* **contact_email_3** (`contact_email_3`, email, required): Enter the email of the person responsible for the third backup type.
-* **contact_phone_3** (`contact_phone_3`, text, required): Enter the phone number of the person responsible for the third backup type.
-* **request_date_3** (`request_date_3`, date, required): Enter the date of the third backup type.
+* **Data Backup Request** (`intro_note`, `note`, optional): Guidance that requests are reviewed and scheduled by the data management team.
+* **Requester Name** (`requester_name`, `text`, required): Person submitting the request.
+* **Contact Email** (`contact_email`, `email`, required): Confirmation and delivery details will be sent here.
+* **Phone Number** (`phone_number`, `text`, optional): For follow-up if the team needs to clarify scope.
+* **Request Date** (`request_date`, `date`, required): Date of submission. Update if filing for a future date.
+* **Request Type** (`request_type`, `select_one`, required): One-time, recurring, restore, or verification check.
+* **Where Is the Data Stored?** (`data_location`, `text`, required): Current storage location such as server, share, database, or cloud service.
+* **What Data Needs to Be Backed Up?** (`data_needs`, `text`, required): Specific systems, folders, or datasets to include.
+* **Backup Frequency** (`backup_frequency`, `select_one`, required): How often a recurring backup should run. Choose Not Applicable for one-time.
+* **Preferred Backup Window** (`backup_schedule`, `select_one`, optional): Overnight, business hours, weekend, or no preference.
+* **Retention Requirement** (`retention_requirement`, `select_one`, optional): How long to keep the backup. Choose Standard Policy if unsure.
+* **Urgency** (`urgency`, `select_one`, required): Routine, high, or urgent priority.
+* **Additional Details** (`additional_notes`, `text`, optional): Project name, ticket reference, sensitivity, or handling instructions.
+
+## Before publishing
+
+Connect the form to your ticketing or backup-orchestration workflow so submissions create a trackable task and are not mistaken for instant execution; state expected turnaround times for each urgency level on the confirmation page. Tailor the frequency, window, and retention options to the schedules and policies your infrastructure actually supports, and restrict approval for high-sensitivity or regulated data to authorized owners. Do not imply guaranteed recovery time or zero data loss — describe outcomes in terms of your documented backup and recovery objectives. Do not collect credentials, encryption keys, or direct data access tokens through this form.
 
 ## Tips
 
-* Make sure to fill in all the required fields.
-* If you are unsure about any field, you can ask for help from the data management team.
-* The form will guide you through the process step by step.
+* For recurring backups, include the naming convention or ticket prefix in additional details so each run can be matched to the right job.
+* Flag data containing personal or regulated information in the notes so the backup team can apply the correct handling and access controls.

@@ -1,63 +1,38 @@
 # Entrepreneur City Summit Speaker Information Form - Help Guide
 ## Purpose
-The Entrepreneur City Summit Speaker Information Form is used to collect and store speaker information for the event.
+
+This form collects the details the summit organizers need from confirmed and prospective speakers to build the program and speaker pages. It is filled out by the speaker and reviewed by the event programming team. The form captures the speaker's name, role, organization, bio, headshot, and contact details, along with their presentation topic, type, language, preferred length, and any technical or scheduling needs.
 
 ## How To Complete This Form
 
-1. To complete this form, click on the "Start" button.
-2. Fill out each field with the required information.
-3. Make sure to review your information carefully before submitting the form.
-4. Once you've filled out all the required fields, click the "Submit" button to save your changes.
+1. Enter your details as you want them shown in the program - the name, job title, and organization fields are published as-is.
+2. Write the bio in the third person (for example, "Maria is the founder of...") so it can be used directly on the website.
+3. Give the presentation topic a clear, attendee-friendly title; avoid jargon only insiders will understand.
+4. List your presentation languages, since the program is organized by session format and language.
+5. Use Technical or A/V Needs to flag anything the room setup must include, and Availability Notes for any days or times you cannot present.
 
 ## Field-by-Field Explanation
 
-* **Speaker Details**: Enter your name, company, and contact information.
-	+ This field will display on the speaker's profile page.
-* **Speaker Bio**: Write a brief bio about yourself, including your professional experience and achievements.
-	+ This field will help attendees understand your background and expertise.
-* **Presentation Topic**: Enter a title and brief description of your presentation.
-	+ This field will help attendees understand what they can expect from your presentation.
-* **Social Links**: Enter any social media links you'd like to share with attendees.
-	+ This will help attendees connect with you before, during, and after the event.
-* **Bio Summary**: Enter a short summary of your bio.
-	+ This field will help attendees quickly understand your background and expertise.
-* **Presentation Duration**: Enter the expected length of your presentation.
-	+ This field will help the event organizers plan the schedule.
-* **Presentation Time**: Enter the time and date of your presentation.
-	+ This field will help attendees know when your presentation is happening.
-* **Presentation Schedule**: Enter the date and time of your presentation.
-	+ This field will help attendees know when your presentation is happening.
-* **Presentation Type**: Select the type of presentation (Panel Discussion, Workshop, or Keynote).
-	+ This field will help attendees understand the format of your presentation.
-* **Presentation Format**: Select the languages in which your presentation will be given (English, Spanish, French).
-	+ This field will help attendees know which languages they can expect from your presentation.
-* **Headshot Image URL**: Enter the URL of your headshot image.
-	+ This field will be used to display your headshot image.
-* **Headshot Image Title**: Enter a title for your headshot image.
-	+ This field will be displayed as a caption for your headshot image.
-* **Headshot Image Alt Text**: Enter alternative text for your headshot image.
-	+ This field is for accessibility purposes.
-* **Headshot Image Caption**: Enter a caption for your headshot image.
-	+ This field will be displayed under your headshot image.
-* **Headshot Image Description**: Enter a description of your headshot image.
-	+ This field will be displayed as a tooltip for your headshot image.
-* **Headshot Image Credit**: Enter the credit for your headshot image.
-	+ This field will be displayed under your headshot image.
-* **Speaker Photo**: Enter a URL for your speaker photo.
-	+ This field will be used to display your speaker photo.
-* **Presentation Handouts**: Enter any presentation handouts you'd like to share.
-	+ These will be available for attendees to download.
-* **Presentation Attachments**: Enter any presentation attachments you'd like to share.
-	+ These will be available for attendees to download.
-* **Headshot Image Width**: Enter the width of your headshot image.
-	+ This field is not currently used.
-* **Headshot Image Height**: Enter the height of your headshot image.
-	+ This field is not currently used.
-* **Headshot Image Size**: Enter the size of your headshot image.
-	+ This field is not currently used.
+* **Full Name** (Text, Required): Your name as it should appear in the program.
+* **Job Title** (Text, Required): Your current role.
+* **Company or Organization** (Text, Required): The organization you represent, if any.
+* **Email** (Email, Required): For speaker communications, scheduling, and confirmation.
+* **Phone** (Text, Optional): Only needed if the team must reach you on the day.
+* **Speaker Bio** (Text, Required): A short professional bio (about 150-200 words) for the program and website.
+* **Headshot Photo URL** (Text, Optional): A link to your professional headshot; square format recommended.
+* **Presentation Topic** (Text, Required): The title of your presentation as it will appear in the agenda.
+* **Presentation Description** (Text, Optional): A few sentences for attendees about what your talk covers.
+* **Presentation Type** (Select One, Required): Keynote, panel discussion, or workshop.
+* **Presentation Language(s)** (Select Multiple, Required): The language(s) of your presentation.
+* **Preferred Presentation Length** (Select One, Optional): Your preferred time slot.
+* **Technical or A/V Needs** (Text, Optional): Equipment, software, or setup your session requires.
+* **Handouts or Materials** (Text, Optional): Links to slides, handouts, or materials for attendees.
+* **Social Media Links** (Text, Optional): Profiles you would like listed in the program.
+* **Availability Notes** (Text, Optional): Scheduling constraints for the summit dates.
 
-## Tips
+## Before Publishing
 
-* Make sure to use a professional tone and formatting for your presentation title and abstract.
-* Use relevant keywords for your presentation topic and abstract.
-* Make sure to test your presentation attachments and handouts for compatibility with the event's presentation software.
+* Confirm the summit name and dates on the form match the current event so speakers do not submit against outdated details.
+* Speaker bios, headshots, and topics will typically be published on the event website; tell speakers this is public information before they submit.
+* Never publish speaker email or phone; keep contact details visible only to the programming team.
+* If speakers are selected through this form rather than invited, state the selection process and deadline so the form does not read as a guaranteed booking.

@@ -1,99 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: employee_report_of_tip_form
+    title: Employee Daily Tip Report
     pages:
     - id: 1
       name: employee_name
-      label: Employee Name
-      hint: null
+      label: Employee name
+      hint: Your full name exactly as payroll has it.
       type: text
       options: []
       required: true
     - id: 2
       name: employee_id
-      label: employee_id
-      hint: null
+      label: Employee ID
+      hint: The ID number assigned to you by your employer.
       type: number
       options: []
       required: true
     - id: 3
       name: date_of_service
-      label: date_of_service
-      hint: null
+      label: Date of service
+      hint: The calendar day of the shift being reported, not the day you file.
       type: date
       options: []
       required: true
     - id: 4
       name: shift_start_time
-      label: shift_start_time
-      hint: null
+      label: Shift start time
+      hint: Clock time you began work.
       type: time
       options: []
       required: true
     - id: 5
       name: shift_end_time
-      label: shift_end_time
-      hint: null
+      label: Shift end time
+      hint: Clock time you finished work.
       type: time
       options: []
       required: true
     - id: 6
       name: hours_worked
-      label: hours_worked
-      hint: null
+      label: Hours worked
+      hint: Use decimals for partial hours, for example 6.5 instead of 6:30.
       type: number
       options: []
       required: true
     - id: 7
       name: amount_received
-      label: amount_received
-      hint: null
+      label: Total receipts for the shift
+      hint: All customer payments you handled, card and cash combined, before tips are added.
       type: number
       options: []
       required: true
     - id: 8
       name: tip_received
-      label: tip_received
-      hint: null
+      label: Tips received
+      hint: Total tips across all payment methods. Enter 0 if there were none.
       type: number
       options: []
       required: true
     - id: 9
       name: payment_method
-      label: payment_method
-      hint: null
+      label: Payment methods used
+      hint: Tick every method that appeared in your takings during the shift.
       type: select_multiple
       options:
-      - credit
-      - cash
-      - check
+      - Credit card
+      - Cash
+      - Check
       required: true
     - id: 10
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Shift notes
+      hint: Anything unusual, such as large parties, voided checks, tip-outs, or discrepancies.
+      type: text
       options: []
       required: false
     - id: 11
       name: manager_signature
-      label: manager_signature
-      hint: null
+      label: Manager signature
+      hint: The manager on duty types their full name after verifying these numbers.
       type: text
       options: []
       required: true
     - id: 12
       name: manager_name
-      label: manager_name
-      hint: null
+      label: Manager name
+      hint: Printed name of the manager who reviewed this report.
       type: text
       options: []
       required: true
     - id: 13
       name: employee_signature
-      label: employee_signature
-      hint: null
+      label: Employee signature
+      hint: Type your full name to certify the amounts reported above.
       type: text
       options: []
       required: true

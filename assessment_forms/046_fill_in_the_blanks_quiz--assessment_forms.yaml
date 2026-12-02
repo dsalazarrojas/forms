@@ -1,207 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: fill_in_the_blanks_quiz
+    title: Fill-in-the-Blanks Vocabulary Quiz
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: Enter your full name exactly as it appears on the class roster
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: student_email
+      label: Student Email Address
+      hint: Enter your school email so results can be returned to you
       type: email
       options: []
       required: false
-    - id: 4
-      name: phone
-      label: Phone
-      hint: null
+    - id: 3
+      name: class_section
+      label: Class or Section
+      hint: Example Fall 2026 - English 101, Section B
       type: text
       options: []
-      required: false
-    - id: 5
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
+      required: true
+    - id: 4
+      name: quiz_date
+      label: Date Completed
+      hint: Select the date you are submitting this quiz
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time_of_birth
-      label: Time Of Birth
-      hint: null
-      type: time
+      required: true
+    - id: 5
+      name: question_1
+      label: 'Question 1: Complete the sentence with the correct term'
+      hint: Fill in the missing word - one word only, check spelling
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: question_2
+      label: 'Question 2: Complete the sentence with the correct term'
+      hint: Fill in the missing word - use the vocabulary from this unit
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: favorite_food
-      label: Favorite Food
-      hint: null
-      type: select_one
-      options:
-      - apple
-      - banana
-      - orange
-      required: false
+      name: question_3
+      label: 'Question 3: Complete the sentence with the correct term'
+      hint: Fill in the missing word - one answer per blank
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: favorite_color
-      label: Favorite Color
-      hint: null
-      type: select_multiple
-      options:
-      - red
-      - blue
-      - green
-      required: false
+      name: question_4
+      label: 'Question 4: Complete the sentence with the correct term'
+      hint: Fill in the missing word - capitalization does not matter
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: favorite_animal
-      label: Favorite Animal
-      hint: null
-      type: select_one
-      options:
-      - lion
-      - elephant
-      - giraffe
+      name: question_5
+      label: 'Question 5: Complete the sentence with the correct term'
+      hint: Fill in the missing word - if unsure, enter your best guess
+      type: text
+      options: []
       required: true
     - id: 10
-      name: favorite_hobby
-      label: Favorite Hobby
-      hint: null
+      name: question_6
+      label: 'Question 6: Complete the sentence with the correct term'
+      hint: Fill in the missing word - leave blank only if you want to skip
       type: text
       options: []
       required: false
     - id: 11
-      name: favorite_language
-      label: Favorite Language
-      hint: null
+      name: confidence_level
+      label: How Confident Are You in Your Answers?
+      hint: Select the option that best describes your confidence
       type: select_one
       options:
-      - English
-      - Spanish
-      - French
-      required: true
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      required: false
     - id: 12
-      name: favorite_food1
-      label: Favorite Food 1
-      hint: null
-      type: select_one
-      options:
-      - pizza
-      - sushi
-      - tacos
-      required: false
-    - id: 13
-      name: favorite_food2
-      label: Favorite Food 2
-      hint: null
-      type: select_multiple
-      options:
-      - ice cream
-      - cake
-      - donut
-      required: true
-    - id: 14
-      name: favorite_music
-      label: Favorite Music
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: favorite_book
-      label: Favorite Book
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: favorite_movie
-      label: Favorite Movie
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: favorite_game
-      label: Favorite Game
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: favorite_band
-      label: Favorite Band
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: favorite_band1
-      label: Favorite Band1
-      hint: null
-      type: select_one
-      options:
-      - Beatles
-      - Rolling Stones
-      - Queen
-      required: true
-    - id: 20
-      name: favorite_band2
-      label: Favorite Band2
-      hint: null
-      type: select_multiple
-      options:
-      - Metallica
-      - Led Zeppelin
-      - AC/DC
-      required: true
-    - id: 21
-      name: favorite_band3
-      label: Favorite Band3
-      hint: null
-      type: select_one
-      options:
-      - Pink
-      - Maroon 5
-      - Adele
-      required: false
-    - id: 22
-      name: favorite_song
-      label: Favorite Song
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: favorite_artist
-      label: Favorite Artist
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: favorite_band4
-      label: Favorite Band4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: favorite_band5
-      label: Favorite Band5
-      hint: null
+      name: additional_comments
+      label: Questions or Comments for the Instructor
+      hint: Optional - add any note about a question you found unclear
       type: text
       options: []
       required: false

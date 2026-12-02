@@ -1,112 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: production_automation_grant_application_form
+    title: Production Automation Grant Application Form
     pages:
     - id: 1
       name: company_name
-      label: company_name
-      hint: null
+      label: Company Name
+      hint: Enter the legal name of the company applying for the grant.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: company_address
-      label: company_address
-      hint: null
+      label: Company Address
+      hint: Enter the full business address of the applicant company.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: company_phone
-      label: company_phone
-      hint: null
+      name: contact_name
+      label: Contact Person Name
+      hint: Enter the name of the person responsible for this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_email
-      label: contact_email
-      hint: null
+      label: Contact Email
+      hint: Enter the email where grant correspondence should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where the contact person can be reached.
+      type: text
+      options: []
+      required: false
+    - id: 6
       name: production_type
-      label: production_type
-      hint: null
+      label: Automation Focus Area
+      hint: Select the type of production automation this project covers.
       type: select_one
       options:
       - Robotics
-      - Automation
-      - Machine Vision
-      required: false
-    - id: 6
-      name: grant_type
-      label: grant_type
-      hint: null
-      type: select_multiple
-      options:
-      - Grant 1
-      - Grant 2
-      - Grant 3
-      required: false
+      - Process Automation
+      - Machine Vision and Quality Control
+      - Material Handling and Logistics
+      - Other
+      required: true
     - id: 7
-      name: grant_amount
-      label: grant_amount
-      hint: null
+      name: project_title
+      label: Project Title
+      hint: Enter a short title for the automation project.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: project_description
+      label: Project Description
+      hint: Briefly describe the project goals, technology to be adopted, and expected outcomes.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: grant_amount_requested
+      label: Grant Amount Requested
+      hint: Enter the total funding amount you are requesting, in your local currency.
       type: number
       options: []
-      required: false
-    - id: 8
-      name: project_status
-      label: project_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - On Hold
-      required: false
-    - id: 9
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: end_date
-      label: end_date
-      hint: null
+      name: project_start_date
+      label: Proposed Start Date
+      hint: Select the expected start date for the project.
       type: date
       options: []
       required: false
     - id: 11
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: assigned_to
-      label: assigned_to
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: date_submitted
-      label: date_submitted
-      hint: null
+      name: project_end_date
+      label: Proposed End Date
+      hint: Select the expected completion date for the project.
       type: date
       options: []
       required: false
+    - id: 12
+      name: current_status
+      label: Current Project Status
+      hint: Select the current stage of the project.
+      type: select_one
+      options:
+      - Planning
+      - Pilot or prototype
+      - Active implementation
+      - On hold
+      required: false
+    - id: 13
+      name: supporting_documents
+      label: Supporting Documents Available
+      hint: Select which supporting documents you can provide if requested.
+      type: select_multiple
+      options:
+      - Business registration
+      - Project budget or cost estimate
+      - Technical proposal
+      - Letters of support
+      required: false
+    - id: 14
+      name: declaration
+      label: Declaration and Authorization
+      hint: Confirm that the information is accurate and you are authorized to apply on behalf of the company.
+      type: select_one
+      options:
+      - I confirm the information is accurate and I am authorized to submit this application
+      - I do not confirm
+      required: true

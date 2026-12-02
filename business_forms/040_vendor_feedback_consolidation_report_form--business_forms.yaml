@@ -4,16 +4,16 @@ inputSchema:
     title: Vendor Feedback Consolidation Report Form
     pages:
     - id: 1
-      name: vendor_rating
-      label: Vendor Rating
-      hint: null
-      type: number
+      name: vendor
+      label: Vendor Name
+      hint: The name of the vendor being rated.
+      type: text
       options: []
       required: true
     - id: 2
       name: overall_experience
       label: Overall Experience
-      hint: How would you rate your overall experience with the vendor?
+      hint: How would you rate your overall experience with this vendor?
       type: select_one
       options:
       - Excellent
@@ -21,11 +21,11 @@ inputSchema:
       - Satisfactory
       - Unsatisfactory
       - Poor
-      required: false
+      required: true
     - id: 3
       name: communication
       label: Communication
-      hint: How would you rate your experience with communication from the vendor?
+      hint: How would you rate the vendor's communication?
       type: select_one
       options:
       - Excellent
@@ -33,183 +33,120 @@ inputSchema:
       - Satisfactory
       - Unsatisfactory
       - Poor
-      required: false
+      required: true
     - id: 4
       name: responsiveness
       label: Responsiveness
-      hint: null
-      type: select_multiple
-      options:
-      - On time
-      - Late
-      - Never met expectations
-      required: false
-    - id: 5
-      name: quality
-      label: Quality
-      hint: null
-      type: select_multiple
+      hint: How would you rate how quickly the vendor responds?
+      type: select_one
       options:
       - Excellent
       - Good
       - Satisfactory
       - Unsatisfactory
       - Poor
-      required: false
+      required: true
+    - id: 5
+      name: quality
+      label: Quality
+      hint: How would you rate the quality of the vendor's products or services?
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Satisfactory
+      - Unsatisfactory
+      - Poor
+      required: true
     - id: 6
       name: value
-      label: Value
-      hint: null
-      type: select_multiple
+      label: Value for Money
+      hint: How would you rate the value you get from this vendor?
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Excellent
+      - Good
+      - Satisfactory
+      - Unsatisfactory
+      - Poor
+      required: true
     - id: 7
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Add anything else about your experience with this vendor.
       type: note
       options: []
-      required: true
+      required: false
     - id: 8
       name: email
-      label: Email
-      hint: null
+      label: Your Email
+      hint: Your email in case we need to clarify your feedback.
       type: email
       options: []
       required: true
     - id: 9
       name: phone
-      label: Phone
-      hint: null
+      label: Your Phone
+      hint: Your phone number in case we need to reach you.
       type: text
       options: []
-      required: true
+      required: false
     - id: 10
-      name: vendor
-      label: Vendor
-      hint: null
-      type: text
+      name: rating_date
+      label: Rating Date
+      hint: The date this feedback was collected.
+      type: date
       options: []
       required: true
     - id: 11
-      name: rating_comment
-      label: Rating Comment
-      hint: null
-      type: text
+      name: follow_up_date
+      label: Last Follow-up Date
+      hint: The date of the most recent follow-up with this vendor.
+      type: date
       options: []
       required: false
     - id: 12
-      name: rating_date
-      label: Rating Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 13
-      name: follow_up_date
-      label: Follow-up Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 14
-      name: follow_up_comment
-      label: Follow-up Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: follow_up_frequency
-      label: Follow-up Frequency
-      hint: null
-      type: select_multiple
+      name: follow_up_type
+      label: Follow-up Type
+      hint: How the follow-up was conducted.
+      type: select_one
       options:
-      - Daily
-      - Weekly
-      - Bi-weekly
-      - Monthly
-      - Quarterly
+      - Phone call
+      - Meeting
+      - Email
+      - Mail
       required: false
-    - id: 16
-      name: last_follow_up
-      label: Last Follow-up
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 17
-      name: follow_up_notes
-      label: Follow-up Notes
-      hint: null
-      type: text
-      options: []
+    - id: 13
+      name: follow_up_outcome
+      label: Follow-up Outcome
+      hint: The overall outcome of the follow-up.
+      type: select_one
+      options:
+      - Positive
+      - Negative
+      - Neutral
       required: false
-    - id: 18
+    - id: 14
       name: follow_up_status
       label: Follow-up Status
-      hint: null
+      hint: Where the follow-up stands right now.
       type: select_one
       options:
       - In progress
       - Complete
       - Closed
       required: true
-    - id: 19
-      name: follow_up_comment
-      label: Follow-up Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: follow_up_type
-      label: Follow-up Type
-      hint: null
-      type: select_multiple
-      options:
-      - Phone call
-      - Meeting
-      - Email
-      - Mail
-      required: true
-    - id: 21
-      name: follow_up_result
-      label: Follow-up Result
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: follow_up_outcome
-      label: Follow-up Outcome
-      hint: null
-      type: select_one
-      options:
-      - Positive
-      - Negative
-      - Neutral
-      required: true
-    - id: 23
+    - id: 15
       name: follow_up_notes
       label: Follow-up Notes
-      hint: null
-      type: text
+      hint: Notes about what was discussed or agreed during the follow-up.
+      type: note
       options: []
       required: false
-    - id: 24
+    - id: 16
       name: follow_up_next_steps
       label: Follow-up Next Steps
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: follow_up_last_comment
-      label: Follow-up Last Comment
-      hint: null
+      hint: What happens next on the vendor account.
       type: text
       options: []
       required: false

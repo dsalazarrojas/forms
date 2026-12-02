@@ -1,205 +1,198 @@
 inputSchema:
   type: object
   properties:
-    title: coronavirus_19_health_declaration_form
+    title: Coronavirus (COVID-19) Health Declaration Form
     pages:
     - id: 1
       name: patient_identifier
-      label: Patient Identifier
-      hint: null
+      label: Patient ID or Medical Record Number
+      hint: Enter the medical record number or ID assigned to you by your clinic or testing site.
       type: number
       options: []
       required: true
     - id: 2
       name: medical_organization
       label: Medical Organization
-      hint: null
+      hint: Name of the clinic, hospital, or testing site that issued this form.
       type: text
       options: []
       required: false
     - id: 3
       name: have_fever
-      label: Have you experienced a fever in the past 2 weeks?
-      hint: null
+      label: Have you had a fever in the past 2 weeks?
+      hint: Answer based on a measured temperature if possible, or how you have been feeling.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - 'No'
+      - 'Yes'
       required: true
     - id: 4
       name: have_cough
-      label: Have you experienced a cough in the past 2 weeks?
-      hint: null
+      label: Have you had a cough in the past 2 weeks?
+      hint: A new or worsening cough, even a mild one, counts.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - 'No'
+      - 'Yes'
       required: true
     - id: 5
-      name: travel_history
-      label: Travel history to affected area
-      hint: null
-      type: text
-      options: []
+      name: symptoms
+      label: Other symptoms in the past 2 weeks
+      hint: Select all that apply. Choose "None of these" if you have had no other symptoms.
+      type: select_multiple
+      options:
+      - Shortness of breath
+      - Fatigue
+      - Sore throat
+      - Runny or stuffy nose
+      - Loss of taste or smell
+      - Headache
+      - Nausea or diarrhea
+      - None of these
       required: false
     - id: 6
-      name: contact_history
-      label: Contact history with confirmed coronavirus-19 case
-      hint: null
-      type: text
-      options: []
+      name: medical_condition
+      label: Underlying Medical Conditions
+      hint: Select any conditions a doctor has told you that you have. Choose "None" if none apply.
+      type: select_multiple
+      options:
+      - 'None'
+      - Diabetes
+      - Heart disease
+      - Lung disease (e.g. asthma, COPD)
+      - High blood pressure
+      - Weakened immune system
+      - Pregnancy
+      - Other
       required: false
     - id: 7
-      name: exposure_history
-      label: Exposure history to confirmed coronavirus-19 case
-      hint: null
-      type: text
-      options: []
+      name: medication
+      label: Are you taking any regular medication?
+      hint: Select the option that best describes your medication, so staff can screen for interactions if needed.
+      type: select_one
+      options:
+      - 'No'
+      - Yes, over-the-counter medication only
+      - Yes, prescription medication
       required: false
     - id: 8
-      name: medical_condition
-      label: Do you have any underlying medical condition?
-      hint: null
-      type: select_multiple
+      name: previous_tests
+      label: Have you had a previous test for COVID-19?
+      hint: Include when you were tested and the result if you know it.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      - 'No'
+      - Yes, within the last 3 months
+      - Yes, more than 3 months ago
+      - Not sure
       required: false
     - id: 9
-      name: medication
-      label: Are you taking any medication?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 10
-      name: previous_tests
-      label: Have you had a previous test for coronavirus-19?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 11
-      name: symptoms
-      label: Symptoms experienced in past 2 weeks
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: reported_symptoms
-      label: Symptoms reported
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
       name: hospitalization
       label: Have you been hospitalized?
-      hint: null
+      hint: Tell staff immediately if you are currently in the hospital before completing this form.
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - 'No'
+      - Yes, currently hospitalized
+      - Yes, within the past 2 weeks
       required: false
-    - id: 14
+    - id: 10
       name: emergency_contact
-      label: Emergency contact
-      hint: null
+      label: Emergency Contact Name
+      hint: Full name of someone the clinic can reach if they are unable to reach you.
       type: text
       options: []
       required: true
+    - id: 11
+      name: comments
+      label: Additional Comments
+      hint: Anything else that staff should know about your health or situation.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: contact_history
+      label: Close Contact With a Confirmed Case
+      hint: Have you been within about 6 feet (2 meters) of someone with confirmed COVID-19 for a total of 15 minutes or more in the past 14 days?
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
+      - Not sure
+      required: true
+    - id: 13
+      name: exposure_history
+      label: Exposure Details
+      hint: If you were in close contact with a confirmed case, describe where and when this happened.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: travel_history
+      label: Traveled Outside Your Local Area in the Past 14 Days?
+      hint: Answer yes if you traveled by plane, train, bus, ship, or long car trip.
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
+      required: true
     - id: 15
-      name: patient_identifier_note
-      label: Any other comments
-      hint: null
-      type: note
+      name: travel_destination
+      label: Travel Destination
+      hint: Only fill this in if you answered "Yes" to travel. Give the city and region or country.
+      type: text
       options: []
       required: false
     - id: 16
-      name: exposure_risk_level
-      label: Exposure Risk Level
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      name: travel_date
+      label: Travel Departure Date
+      hint: Only fill this in if you traveled.
+      type: date
+      options: []
+      required: false
     - id: 17
-      name: travel_destination
-      label: Travel destination
-      hint: null
-      type: text
+      name: return_date
+      label: Return Date
+      hint: Only fill this in if you have already returned from travel.
+      type: date
       options: []
       required: false
     - id: 18
-      name: travel_date
-      label: Travel date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 19
-      name: return_date
-      label: Return date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 20
       name: travel_duration
-      label: Travel duration
-      hint: null
+      label: Travel Duration (Days)
+      hint: Only fill this in if you traveled. Count the total number of days away.
       type: number
       options: []
       required: false
-    - id: 21
+    - id: 19
       name: travel_country
-      label: Travel country
-      hint: null
+      label: Travel Country
+      hint: Only fill this in if you traveled outside your country.
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: travel_mode
+      label: Main Travel Mode
+      hint: Only fill this in if you traveled. Choose the main way you traveled.
+      type: select_one
+      options:
+      - Airplane
+      - Train or bus
+      - Car
+      - Ship or ferry
+      required: false
+    - id: 21
+      name: contact_number
+      label: Contact Number
+      hint: Phone number where staff can reach you.
       type: text
       options: []
       required: true
     - id: 22
-      name: travel_mode
-      label: Travel mode
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: true
-    - id: 23
-      name: contact_number
-      label: Contact number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
       name: contact_email
-      label: Contact email
-      hint: null
+      label: Contact Email
+      hint: Email address where staff can reach you.
       type: email
       options: []
       required: true
-    - id: 25
-      name: patient_identifier_note
-      label: Patient identifier note
-      hint: null
-      type: text
-      options: []
-      required: false

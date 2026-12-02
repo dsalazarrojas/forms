@@ -1,42 +1,31 @@
 # Digital Care Communication Experience Survey - Help Guide
 ## Purpose
-This form is designed to gather feedback on the effectiveness and usability of digital care communication channels and services. It asks you about your preferences, opinions, and experiences with digital care communication, including your rating of its satisfactoryness and how you would rate various aspects of digital care services.
+The Digital Care Communication Experience Survey collects feedback from patients and care recipients about how their care team communicates with them digitally. It gathers preferences for message channels and timing, plus ratings of message clarity, responsiveness, reminders, and overall satisfaction, so the care team can improve how they reach out. It is filled out by anyone who has received digital care communication, such as appointment reminders, test result messages, or video visit messages.
 
 ## How To Complete This Form
+To complete this form, please follow these steps:
 
-To complete this form, follow these steps:
-
-1. Answer the questions honestly, and try to provide specific examples or reasons for your opinions.
-2. Please answer all the required questions.
-3. For multiple-choice questions, select one or more of the options that best match your answer.
-4. For open-ended questions, provide detailed answers in the text boxes.
+1. Select which digital care services you have used, so your answers reflect your actual experience.
+2. Choose how you prefer to receive messages and when.
+3. Rate your experience using the five-point scales provided, choosing the option that best matches your view.
+4. Add optional comments if you would like to explain your answers or suggest improvements.
+5. Submit the form once you have answered the required questions.
 
 ## Field-by-Field Explanation
 
-* **What do you think about our digital care communication?** (`1`, `text`, required): This question asks for your general opinion about digital care communication. Please provide a brief answer about your thoughts and feelings.
-* **How do you prefer to receive care messages?** (`2`, `select_multiple`, required): This question asks you to choose one or more channels you prefer to receive care messages, such as Care Coordinator, Doctor, Nurse, Phone, Email, SMS, or In-app.
-* **Preferred message channels** (`3`, `select_multiple`, optional): Similar to the previous question, this one asks you to choose one or more channels you prefer to receive messages, but it's not required.
-* **What time do you prefer to receive messages?** (`4`, `select_one`, required): This question asks you to choose a specific time of day you prefer to receive messages, such as Morning, Afternoon, or Evening.
-* **How would you rate your experience with digital care communication?** (`5`, `number`, required): This question asks you to rate your experience on a scale, with higher numbers indicating a more positive experience.
-* **Digital care communication satisfactory?** (`6`, `number`, required): Similar to the previous question, this one asks you to rate the satisfactoryness of digital care communication on a scale.
-* **How would you rate digital care?** (`7`, `number`, required): This question asks you to rate the quality of digital care on a scale.
-* **How would you rate digital communication?** (`8`, `number`, required): Similar to the previous question, this one asks you to rate the quality of digital communication on a scale.
-* **How would you rate digital care team?** (`9`, `number`, required): This question asks you to rate the quality of the digital care team on a scale.
-* **How would you rate digital care services?** (`10`, `number`, required): Similar to the previous question, this one asks you to rate the quality of digital care services on a scale.
-* **Would you recommend digital care?** (`11`, `select_one`, required): This question asks you to decide if you would recommend digital care to others, with options "True" or "False".
-* **Why didn't you recommend digital care?** (`12`, `text`, optional): If you chose "False" for the previous question, this one asks you to explain why in a text box.
-* **Why didn't you recommend digital care to family member?** (`15`, `text`, optional): Similar to the previous question, this one asks you to explain why you didn't recommend digital care to a family member, if applicable.
-* **Would you use digital care services?** (`17`, `select_one`, required): This question asks you to decide if you would use digital care services, with options "True" or "False".
-* **How would you rate digital care services?** (`19`, `number`, required): This question asks you to rate the quality of digital care services on a scale.
-* **Would you prefer to receive reminders?** (`20`, `select_multiple`, required): This question asks you to choose one or more channels you prefer to receive reminders, such as Phone, Email, SMS, or In-app.
-* **How would you rate digital care services reminders?** (`21`, `number`, required): This question asks you to rate the quality of digital care services reminders on a scale.
-* **How would you rate digital care services reminder frequency?** (`22`, `number`, required): This question asks you to rate the frequency of digital care services reminders on a scale.
-* **Would you prefer reminder channels?** (`23`, `select_multiple`, required): This question asks you to choose one or more channels you prefer to receive reminders, similar to the previous question.
-* **How would you rate digital care services reminders?** (`24`, `number`, required): This question asks you to rate the quality of digital care services reminders on a scale.
-* **How would you rate digital care services reminder content?** (`25`, `number`, required): This question asks you to rate the quality of digital care services reminder content on a scale.
+* **Which Digital Care Services Have You Used?**: Optional. Select everything you have used, from appointment reminders to prescription notifications.
+* **How Do You Prefer to Receive Messages From Your Care Team?**: Required. Choose all the ways you like to be contacted, such as email, text, phone, or in-app message.
+* **When Do You Prefer to Receive Care-Related Messages?**: Optional. Pick the time of day that works best, or No Preference.
+* **How Clear Are the Messages You Receive From Your Care Team?**: Required. Rate how easy the messages are to understand.
+* **Overall, How Would You Rate Your Experience With Digital Care Communication?**: Required. Your overall rating of how the care team communicates digitally.
+* **How Responsive Is Your Care Team When You Reply to Their Messages?**: Required. Rate how quickly they respond when you write back.
+* **How Useful Are the Appointment and Care Reminders You Receive?**: Required. Rate how helpful the reminders are.
+* **How Do You Feel About How Often You Receive Reminders?**: Required. Tell us if the number of reminders feels too high, about right, or too low.
+* **Would You Recommend Our Digital Care Services to a Family Member or Friend?**: Required. Answer Yes, No, or Not Sure.
+* **If Not, What Would You Like to See Improved?**: Optional. Explain what could be better if you answered No.
+* **Would You Like to Continue Receiving Care Communication Digitally?**: Required. Let us know whether digital messages work for you.
+* **What Would Make Digital Care Communication Better for You?**: Optional. Any ideas for improving how we communicate.
+* **Additional Comments**: Optional. Anything else about your experience you want to share.
 
-## Tips
-
-* Please answer the questions honestly and to the best of your abilities.
-* If you have any difficulty in understanding a question, feel free to ask for help.
-* This form is designed to gather feedback and opinions, so your input is valuable and helps us improve digital care communication.
+## Before publishing
+Before you publish this survey, decide whether responses are anonymous or linked to a patient account, and say so on your page so respondents know what will happen with their answers. Ask respondents to avoid entering specific medical details in the open-text fields, since survey responses are not a secure way to share health information. If responses include any patient-identifying data, confirm with your privacy or compliance team that your data handling meets the requirements that apply to your organization before going live. This survey measures communication experience only, not clinical quality or outcomes, so keep the wording of the rating questions focused on communication and do not present the results as a clinical assessment.

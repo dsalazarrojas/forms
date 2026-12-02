@@ -4,90 +4,81 @@ inputSchema:
     title: Library Genre Highlight Poll
     pages:
     - id: 1
-      name: library_genre_highlight_poll_form
-      label: library_genre_highlight_poll_form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: library_genre_highlight_form_select_one
-      label: favorite_genre
-      hint: null
+      name: favorite_genre
+      label: Which Genre Should the Library Highlight Next?
+      hint: Vote for the genre you would most like to see featured in the next library display.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: library_genre_highlight_form_select_multiple
-      label: other_genre
-      hint: null
+      - Mystery
+      - Science Fiction
+      - Fantasy
+      - Romance
+      - Historical Fiction
+      - Non-Fiction
+      - Biography
+      - Poetry
+      - Graphic Novels
+      - Other
+      required: true
+    - id: 2
+      name: other_genres
+      label: Which Other Genres Do You Enjoy?
+      hint: Select all that apply so the library can round out its display.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Mystery
+      - Science Fiction
+      - Fantasy
+      - Romance
+      - Historical Fiction
+      - Non-Fiction
+      - Biography
+      - Poetry
+      - Graphic Novels
+      - Other
+      required: false
+    - id: 3
+      name: visit_frequency
+      label: How Often Do You Visit the Library?
+      hint: Choose the option that best matches your usual visits.
+      type: select_one
+      options:
+      - Weekly or more
+      - A few times a month
+      - Monthly
+      - A few times a year
+      - Rarely
       required: false
     - id: 4
-      name: library_genre_highlight_form_date
-      label: when_were_you_last_here
-      hint: null
-      type: date
-      options: []
+      name: visit_time
+      label: When Do You Usually Visit the Library?
+      hint: Choose the time that best matches when you are in the library.
+      type: select_one
+      options:
+      - Morning
+      - Afternoon
+      - Evening
+      - Weekend
+      - It varies
       required: false
     - id: 5
-      name: library_genre_highlight_form_time
-      label: what_time_were_you_here
-      hint: null
-      type: time
+      name: suggestions
+      label: Suggest a Genre or Title to Highlight
+      hint: Optional. Tell us a genre or a specific book you would love to see featured.
+      type: text
       options: []
       required: false
     - id: 6
-      name: library_genre_highlight_form_email
-      label: email
-      hint: null
+      name: email
+      label: Email Address
+      hint: Optional. Only fill this in if you want to be notified when the next genre highlight goes up.
       type: email
       options: []
       required: false
     - id: 7
-      name: library_genre_highlight_form_phone
-      label: phone
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Optional. Any other feedback for the library.
       type: text
-      options: []
-      required: false
-    - id: 8
-      name: library_genre_highlight_form_email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: library_genre_highlight_form_email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 10
-      name: library_genre_highlight_form_note
-      label: additional_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: library_genre_highlight_form_note
-      label: additional_comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: library_genre_highlight_form_note
-      label: additional_comments
-      hint: null
-      type: note
       options: []
       required: false

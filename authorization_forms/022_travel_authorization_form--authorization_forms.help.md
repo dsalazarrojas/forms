@@ -1,31 +1,27 @@
-# travel-authorization-form - Help Guide
+# Employee Travel Authorization Request
+
 ## Purpose
-The travel authorization form is used to request approval for employee travel. It is intended to gather necessary information for the approver to review and make an informed decision.
+This form is for employees requesting advance authorization for business travel. It is used by the traveler to document who is traveling, where and why, the dates and estimated cost, and by the approving manager to decide whether to authorize the trip. The form collects the information needed for an informed approval and for budget tracking; it is not itself a booking or expense reimbursement.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-* Enter your name and other employee details in the `employee_details` field.
-* Provide information about your travel, including the `travel_authorization`, `travel_purpose`, `travel_destination`, `travel_reason`, and `travel_start_date` fields.
-* Enter the expected duration of your trip in the `travel_duration` field.
-* Enter the estimated cost of your trip in the `travel_cost` field.
-* Specify the `approval_status` of your travel request (Approved, Pending, Denied).
-* Optionally, you can add comments about your travel request in the `comments` field.
-* Indicate whether you submitted the travel request in the `submitted_by` field.
+1. Enter your full name, employee ID or department, and the email address of the manager who will approve the request.
+2. Select the purpose of travel, enter the destination, and choose your departure and return dates.
+3. Enter the estimated total cost, the cost center or project code, and a brief itinerary with business justification.
+4. Optionally select the funding source and add any comments for the approver, then submit. Keep a copy for your records until approval is confirmed.
 
 ## Field-by-Field Explanation
+* **Employee Full Name** — Your name as it appears in HR records. Required.
+* **Employee ID or Department** — Helps finance route the approval. Required.
+* **Approving Manager Email** — Must be a valid email address of the person with budget authority. Required.
+* **Purpose of Travel** — Client Meeting, Conference or Training, Site Visit, or Other Business. Required.
+* **Destination** — City and state or country. Required; be specific enough for risk and cost review.
+* **Departure Date** — First day of travel. Required; use the date picker.
+* **Return Date** — Last day of travel. Required; must be on or after the departure date.
+* **Estimated Total Cost** — Numeric field for transport, lodging, meals, and fees combined. Required.
+* **Cost Center or Project Code** — Accounting string to charge. Optional if your department assigns it during approval.
+* **Itinerary and Business Justification** — Short description of meetings, conference name, or site work and the expected business outcome. Required.
+* **Funding Source** — Department Budget, Project Budget, External Sponsor, or Self-Funded. Optional but helps finance close the loop.
+* **Additional Comments** — Any notes on accommodations, visa needs, or schedule constraints. Optional.
 
-* **travel_authorization** (`travel_authorization`, `text`, required: false): Enter a brief description of your travel request.
-* **employee_details** (`employee_details`, `text`, required: false): Enter your name and any other employee details that are relevant to your travel request.
-* **travel_details** (`travel_details`, `text`, required: false): Enter information about your travel, such as destination and purpose.
-* **travel_purpose** (`travel_purpose`, `select_one`, required: false): Select the reason for your travel (Yes, No).
-* **travel_date** (`travel_date`, `date`, required: false): Enter the date of your trip.
-* **travel_start_date** (`travel_start_date`, `date`, required: false): Enter the start date of your trip.
-* **travel_end_date** (`travel_end_date`, `date`, required: false): Enter the end date of your trip.
-* **travel_duration** (`travel_duration`, `number`, required: false): Enter the expected duration of your trip.
-* **travel_destination** (`travel_destination`, `text`, required: false): Enter the destination of your trip.
-* **travel_reason** (`travel_reason`, `text`, required: false): Enter a brief explanation for your travel request.
-* **travel_cost** (`travel_cost`, `number`, required: false): Enter the estimated cost of your trip.
-* **approval_status** (`approval_status`, `select_multiple`, required: false): Select the approval status of your travel request (Approved, Pending, Denied).
-* **comments** (`comments`, `note`, required: false): Enter any additional comments about your travel request.
-* **submitted_by** (`submitted_by`, `select_one`, required: false): Indicate whether you submitted the travel request (Yes, No).
+## Before Publishing
+Tailor the purpose options, funding sources, and approval workflow to your organization's travel policy — link the policy or attach it where the submitter will see it before they request. This template does not include automated approval logic; ensure submissions are routed to a manager with actual budget authority and that finance reviews estimated costs against current per diem and booking rules. Do not use this form to collect sensitive personal data beyond what travel requires, and remind travelers to book only after written approval. If international travel is possible, add guidance on passports, visas, and duty-of-care registration that applies to your organization.

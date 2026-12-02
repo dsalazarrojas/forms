@@ -1,200 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: operational_resilience_consulting_project_application_form
+    title: Operational Resilience Consulting Project Application
     pages:
     - id: 1
-      name: project_details
-      label: Project Details
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter the legal name of the organization applying for consulting support.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: The primary contact for this application.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: project_description
-      label: Project Description
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: We will use this address for application updates and next steps.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: project_budget
-      label: Project Budget
-      hint: null
-      type: number
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional — a phone number where we can reach you.
+      type: text
       options: []
       required: false
     - id: 5
-      name: project_location
-      label: Project Location
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: consultant_name
-      label: Consultant Name
-      hint: null
+      name: project_title
+      label: Project Title
+      hint: A short title that describes the operational resilience project.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: project_description
+      label: Project Description
+      hint: In 3-5 sentences, describe the business problem, operations in scope, and desired outcome.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: consultant_company
-      label: Consultant Company
-      hint: null
+      name: project_objectives
+      label: Project Objectives
+      hint: List the top 2-3 objectives, such as recovery time improvement or risk reduction.
       type: text
       options: []
       required: false
     - id: 8
-      name: consultant_email
-      label: Consultant Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: industry_sector
+      label: Industry Sector
+      hint: Choose the sector that best describes your organization.
+      type: select_one
+      options:
+      - Financial services
+      - Healthcare
+      - Manufacturing
+      - Technology
+      - Energy and utilities
+      - Public sector
+      - Other
+      required: true
     - id: 9
-      name: consultant_phone
-      label: Consultant Phone
-      hint: null
-      type: text
-      options: []
+      name: estimated_budget
+      label: Estimated Budget Range
+      hint: Select the budget range you have allocated for this engagement.
+      type: select_one
+      options:
+      - Under $25,000
+      - $25,000 – $75,000
+      - $75,000 – $200,000
+      - Over $200,000
+      - To be determined
       required: false
     - id: 10
-      name: project_manager_name
-      label: Project Manager Name
-      hint: null
-      type: text
+      name: desired_start_date
+      label: Desired Start Date
+      hint: When would you like the engagement to begin?
+      type: date
       options: []
       required: false
     - id: 11
-      name: project_manager_company
-      label: Project Manager Company
-      hint: null
-      type: text
-      options: []
+      name: engagement_duration
+      label: Expected Duration
+      hint: How long do you expect the project to run?
+      type: select_one
+      options:
+      - Less than 3 months
+      - 3 – 6 months
+      - 6 – 12 months
+      - More than 12 months
       required: false
     - id: 12
-      name: project_manager_email
-      label: Project Manager Email
-      hint: null
-      type: email
+      name: key_risks
+      label: Key Risks or Disruptions of Concern
+      hint: Briefly describe the disruptions that concern you most, such as system outage, supply chain, or regulatory change.
+      type: text
       options: []
       required: false
     - id: 13
-      name: project_manager_phone
-      label: Project Manager Phone
-      hint: null
-      type: text
-      options: []
+      name: previous_resilience_work
+      label: Previous Resilience Work
+      hint: Has your organization previously conducted resilience assessments, business continuity planning, or similar work?
+      type: select_one
+      options:
+      - Yes — formal program in place
+      - Yes — limited or ad hoc work
+      - 'No'
+      - Not sure
       required: false
     - id: 14
-      name: project_start_date
-      label: Project Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: support_needed
+      label: Type of Support Needed
+      hint: Select all areas where you would like consulting help.
+      type: select_multiple
+      options:
+      - Risk assessment
+      - Business continuity planning
+      - Scenario testing and exercises
+      - Recovery planning
+      - Regulatory readiness
+      - Training and awareness
+      required: true
     - id: 15
-      name: project_end_date
-      label: Project End Date
-      hint: null
-      type: date
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else reviewers should know about your application.
+      type: text
       options: []
-      required: false
-    - id: 16
-      name: project_scope
-      label: Project Scope
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: project_status
-      label: Project Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 18
-      name: consultant_experience
-      label: Consultant Experience
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: consultant_services_offered
-      label: Consultant Services Offered
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: project_manager_experience
-      label: Project Manager Experience
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: project_manager_services_offered
-      label: Project Manager Services Offered
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: risk_assessment
-      label: Risk Assessment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: mitigation_plan
-      label: Mitigation Plan
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: consultant_skills
-      label: Consultant Skills
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: project_manager_skills
-      label: Project Manager Skills
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

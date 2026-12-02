@@ -4,85 +4,71 @@ inputSchema:
     title: Fine Dining Reservation Form
     pages:
     - id: 1
+      name: customer_name
+      label: Full Name
+      hint: The name the reservation is booked under.
+      type: text
+      options: []
+      required: true
+    - id: 2
       name: reservation_date
       label: Reservation Date
-      hint: null
+      hint: The date of your visit.
       type: date
       options: []
-      required: false
-    - id: 2
+      required: true
+    - id: 3
       name: reservation_time
-      label: Time
-      hint: null
+      label: Reservation Time
+      hint: Your preferred arrival time.
       type: time
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: reservation_time_end
       label: End Time
-      hint: null
+      hint: Optional — let us know when you plan to leave.
       type: time
-      options: []
-      required: false
-    - id: 4
-      name: reservation_party_size
-      label: Party size
-      hint: null
-      type: number
       options: []
       required: false
     - id: 5
+      name: reservation_party_size
+      label: Party Size
+      hint: Number of guests in your party, including yourself.
+      type: number
+      options: []
+      required: true
+    - id: 6
       name: reservation_dietary_restrictions
-      label: Dietary restrictions
-      hint: null
+      label: Dietary Restrictions
+      hint: Select any allergies or dietary needs we should share with the kitchen.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: reservation_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Nut allergy
+      - Other allergy
+      - None
       required: false
     - id: 7
-      name: reservation_email
-      label: Email
-      hint: null
-      type: email
+      name: reservation_notes
+      label: Special Requests
+      hint: Seating preferences, celebrations, or accessibility needs.
+      type: text
       options: []
       required: false
     - id: 8
+      name: reservation_email
+      label: Email
+      hint: We will send your confirmation here.
+      type: email
+      options: []
+      required: true
+    - id: 9
       name: reservation_phone
       label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: assigned_agent
-      label: Assigned Agent
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 10
-      name: customer_name
-      label: Customer Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: reservation_message
-      label: Reservation Message
-      hint: null
+      hint: Optional — in case we need to reach you about your reservation.
       type: text
       options: []
       required: false

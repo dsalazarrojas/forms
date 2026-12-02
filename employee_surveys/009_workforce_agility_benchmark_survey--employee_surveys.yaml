@@ -4,209 +4,147 @@ inputSchema:
     title: Workforce Agility Benchmark Survey
     pages:
     - id: 1
-      name: employee_survey_intro
-      label: Employee Survey
-      hint: null
+      name: department
+      label: Department
+      hint: Enter the department you work in. This is optional and used to group results.
       type: text
       options: []
       required: false
     - id: 2
-      name: adaptability_scale
-      label: Adaptability Scale
-      hint: null
-      type: number
-      options: []
+      name: role_level
+      label: Your Role
+      hint: Choose the option that best describes your role level. This is optional.
+      type: select_one
+      options:
+      - Individual Contributor
+      - Team Lead
+      - Manager
+      - Executive
+      - Prefer not to say
       required: false
     - id: 3
-      name: employee_survey_adapt
-      label: Adaptability Question
-      hint: What do you rate your self-awareness of your ability to adapt?
+      name: adaptability
+      label: I adapt quickly when my work changes.
+      hint: Choose how much you agree with this statement about your own adaptability.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 4
-      name: agile_leadership
-      label: Agile Leadership
-      hint: null
-      type: select_multiple
+      name: continuous_learning
+      label: I actively learn new skills to keep up with change.
+      hint: Choose how much you agree with this statement.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 5
-      name: team_dynamics
-      label: Team Dynamics
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: agile_leadership
+      label: My leaders model agile and flexible ways of working.
+      hint: Choose how much you agree with this statement about your leadership.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 6
-      name: communication_effectiveness
-      label: Communication Effectiveness
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: team_collaboration
+      label: My team collaborates effectively on new or changing work.
+      hint: Choose how much you agree with this statement about your team.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 7
-      name: feedback_frequency
-      label: Feedback Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: communication_effectiveness
+      label: Communication within my team is clear and timely.
+      hint: Choose how much you agree with this statement.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 8
-      name: employee_survey_reporting
-      label: Employee Survey Reporting
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: feedback_frequency
+      label: How often do you receive useful feedback on your work?
+      hint: Choose how often you receive helpful feedback from your team or manager.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - Quarterly
+      - Rarely
+      required: true
     - id: 9
       name: work_life_balance
-      label: Work-Life Balance
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: My current workload leaves me a reasonable work-life balance.
+      hint: Choose how much you agree with this statement.
+      type: select_one
+      options:
+      - Strongly Agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly Disagree
+      required: true
     - id: 10
-      name: employee_survey_challenges
-      label: Employee Survey Challenges
-      hint: null
+      name: adaptation_barriers
+      label: What most limits your ability to adapt to change?
+      hint: Select the barriers you most often face. Choose all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Unclear priorities
+      - Too little time
+      - Lack of training
+      - Rigid processes
+      - Other
       required: false
     - id: 11
-      name: employee_survey_developments
-      label: Employee Survey Developments
-      hint: null
+      name: flexibility_improvements
+      label: What would most help you work more flexibly?
+      hint: Select the improvements that would most help you. Choose all that apply.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - More training
+      - Clearer priorities
+      - Better tools
+      - More autonomy
+      - Other
       required: false
     - id: 12
-      name: employee_survey_reporting_frequency
-      label: Employee Survey Reporting Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: team_adaptability_rating
+      label: Overall, how would you rate your team's ability to adapt to change?
+      hint: Choose the rating that best reflects your team's overall adaptability.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 13
-      name: employee_survey_challenges_frequency
-      label: Employee Survey Challenges Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: employee_survey_developments_frequency
-      label: Employee Survey Developments Frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: employee_survey_adaptability
-      label: Employee Survey Adaptability
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 16
-      name: employee_survey_agility
-      label: Employee Survey Agility
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 17
-      name: employee_survey_adaptability_scale
-      label: Employee Survey Adaptability Scale
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 18
-      name: employee_survey_agility_scale
-      label: Employee Survey Agility Scale
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 19
-      name: employee_survey_challenges
-      label: Employee Survey Challenges
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 20
-      name: employee_survey_developments
-      label: Employee Survey Developments
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 21
-      name: employee_survey_reporting_frequency_scale
-      label: Employee Survey Reporting Frequency Scale
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 22
-      name: employee_survey_challenges_frequency_scale
-      label: Employee Survey Challenges Frequency Scale
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 23
-      name: employee_survey_developments_scale
-      label: Employee Survey Developments Scale
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 24
-      name: employee_survey_agility_reporting
-      label: Employee Survey Agility Reporting
-      hint: null
-      type: number
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other comments about agility or adaptability in your team or organization.
+      type: text
       options: []
       required: false

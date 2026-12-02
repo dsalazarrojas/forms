@@ -1,62 +1,33 @@
 # Swimming Competition Enrollment - Help Guide
 
 ## Purpose
-This form is for registering participants for a swimming competition. Please fill out the form with your information to sign up for the event.
+This form enrolls a swimmer in a swimming competition. A parent, guardian, or coach completes it with the swimmer's details, the events they are entering, and emergency contact information. The meet organizers use it to build heat sheets, send the schedule, and know who to reach during the event.
 
 ## How To Complete This Form
-1. Fill in your First Name in the first field.
-2. Enter your Last Name in the second field.
-3. Enter your School Name, if applicable.
-4. Provide your Contact Email in the third field.
-5. Enter your Contact Phone number in the fourth field.
-6. Enter the name of the swimming event you want to participate in.
-7. Choose a date for the event.
-8. Select the start time for the event.
-9. Enter the end time for the event.
-10. Enter the location of the event.
-11. Select the type of competition (e.g., Swimming Competition).
-12. Enter the number of participants in your group.
-13. Enter a brief description of the event.
-14. Enter any specific rules for the event.
-15. Enter the contact person's name.
-16. Enter the contact person's phone number.
-17. Enter the contact person's email.
-18. Enter the event website URL, if applicable.
-19. Enter the event's Facebook page URL, if applicable.
-20. Enter the event's Twitter handle, if applicable.
-21. Enter the event's Instagram handle, if applicable.
-22. Enter the event's LinkedIn page URL, if applicable.
-23. Enter the event's YouTube channel URL, if applicable.
-24. Enter any other relevant details for the event.
+1. Enter the swimmer's first and last name as they appear on their registration documents.
+2. Enter the swimmer's age on the day of the competition and the school or club they represent.
+3. Select every event the swimmer will enter.
+4. Provide an emergency contact name and phone number that will work during the meet.
+5. Confirm how the liability waiver will be handled before submitting.
 
 ## Field-by-Field Explanation
-* **First Name** (`First Name`, `text`, required): Enter your first name as it is written on your identification document.
-* **Last Name** (`Last Name`, `text`, required): Enter your last name as it is written on your identification document.
-* **School Name** (`School Name`, `text`, optional): If you are a student or team, enter your school's name.
-* **Contact Email** (`Contact Email`, `email`, required): Enter your email address for communication purposes.
-* **Contact Phone** (`Contact Phone`, `text`, required): Enter your phone number for emergency contact purposes.
-* **Event Name** (`Event Name`, `text`, required): Enter the name of the swimming competition you want to participate in.
-* **Date** (`Date`, `date`, required): Select the date of the event.
-* **Start Time** (`Start Time`, `time`, required): Select the start time of the event.
-* **End Time** (`End Time`, `time`, required): Select the end time of the event.
-* **Location** (`Location`, `text`, required): Enter the location of the event.
-* **Type of Competition** (`Type of Competition`, `text`, required): Select the type of competition (e.g., Swimming Competition).
-* **Number of Participants** (`Number of Participants`, `number`, required): Enter the number of participants in your group.
-* **Event Description** (`Event Description`, `text`, required): Provide a brief description of the event.
-* **Rules** (`Rules`, `text`, required): Enter any specific rules for the event.
-* **Contact Person** (`Contact Person`, `text`, required): Enter the name of the contact person.
-* **Contact Phone** (`Contact Phone`, `text`, required): Enter the contact person's phone number.
-* **Contact Email** (`Contact Email`, `email`, required): Enter the contact person's email address.
-* **Event Website** (`Event Website`, `text`, optional): Enter the URL of the event website, if applicable.
-* **Event Facebook** (`Event Facebook`, `text`, optional): Enter the URL of the event's Facebook page, if applicable.
-* **Event Twitter** (`Event Twitter`, `text`, optional): Enter the event's Twitter handle, if applicable.
-* **Event Instagram** (`Event Instagram`, `text`, optional): Enter the event's Instagram handle, if applicable.
-* **Event LinkedIn** (`Event LinkedIn`, `text`, optional): Enter the URL of the event's LinkedIn page, if applicable.
-* **Event YouTube** (`Event YouTube`, `text`, optional): Enter the URL of the event's YouTube channel, if applicable.
-* **Other** (`Other`, `text`, optional): Enter any other relevant details for the event.
-* **Submit** (`Select One`, `select_one`, required): Choose the type of participant you are (Swimming Competition or Other). 
+* **What is the swimmer's first name?**: The first name used on the registration documents.
+* **What is the swimmer's last name?**: The last name used on the registration documents.
+* **What is the swimmer's age?**: The age the swimmer will be on the day of the competition.
+* **What school or club does the swimmer represent?**: The name of the school, team, or club shown on the heat sheets.
+* **Which events is the swimmer entering?**: Select every event the swimmer will compete in. Pick "Relay" if the swimmer is part of a relay team.
+* **What is the swimmer's experience level?**: Optional. This helps officials place swimmers in appropriate heats.
+* **Who should we contact in an emergency?**: The person to reach during the meet, such as a parent or guardian.
+* **What is the emergency contact's phone number?**: A number that will be answered during the competition.
+* **What email should receive the confirmation and schedule?**: Where the meet confirmation, schedule, and updates are sent.
+* **Any medical conditions or allergies officials should know about?**: Optional. Share only what you are comfortable having meet officials know, such as asthma or an allergy. This field does not replace the official's own medical protocols.
+* **Has the liability waiver been reviewed and signed?**: Confirm how the waiver is being handled, either signed online or signed at check-in.
 
-## Tips
-* Please double-check your information before submitting the form.
-* If you have any questions or concerns, feel free to contact the event organizers.
-* You will receive a confirmation email once your registration is successful.
+## Before Publishing
+Before you share this form, review the following:
+
+* Confirm the event list matches the actual events being offered. Remove any distances or strokes the meet does not include, and add any that are missing.
+* The liability waiver is a legal document, not a form field. Point swimmers and families to the real waiver text and explain how signatures are collected; the checkbox on this form only records how that signature was handled.
+* Medical notes are informational only. Make clear that meet organizers are not medical providers and that a serious medical situation should be discussed directly with the meet director or a qualified professional in advance.
+* Decide how long emergency contact and medical information is kept after the meet and who can view it, then tell families. If the competition involves minors, confirm your consent and data handling rules before collecting details.
+* Set a registration deadline and communicate it, so heat sheets are not being edited right up to the start of the meet.

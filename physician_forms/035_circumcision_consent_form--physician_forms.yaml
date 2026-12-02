@@ -6,56 +6,56 @@ inputSchema:
     - id: 1
       name: section_header_patient_info
       label: -- Patient Information --
-      hint: null
+      hint: "Record the patient's identifying details and contact information."
       type: note
       options: []
       required: false
     - id: 2
       name: patient_name
       label: Patient Name or Guardian Name (if minor)
-      hint: null
+      hint: "Enter the patient's full name, or the guardian's name if the patient is a minor."
       type: text
       options: []
       required: true
     - id: 3
       name: date_of_birth
       label: Patient Date of Birth
-      hint: null
+      hint: "Enter the patient's date of birth to confirm identity and age."
       type: date
       options: []
       required: true
     - id: 4
       name: patient_id
       label: Patient ID or Medical Record Number
-      hint: null
+      hint: "Optional. Enter the medical record number or patient ID if available."
       type: text
       options: []
       required: false
     - id: 5
       name: contact_phone
       label: Contact Phone Number
-      hint: null
+      hint: "Enter a phone number where the clinic can reach you about this procedure."
       type: text
       options: []
       required: true
     - id: 6
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: "Enter an email address where the clinic can send pre- and post-procedure information."
       type: email
       options: []
       required: true
     - id: 7
       name: section_header_reason
       label: -- Reason for Procedure --
-      hint: null
+      hint: "Indicate why the procedure is being performed."
       type: note
       options: []
       required: false
     - id: 8
       name: procedure_reason
       label: Reason for Circumcision
-      hint: null
+      hint: "Select the reason for the circumcision. Choose Other only if no option fits."
       type: select_one
       options:
       - Parental or cultural choice
@@ -68,14 +68,14 @@ inputSchema:
     - id: 9
       name: medical_indication
       label: Medical Indication (if applicable)
-      hint: null
+      hint: "Optional. If a medical condition is the reason for the procedure, describe it here."
       type: text
       options: []
       required: false
     - id: 10
       name: section_header_health_info
       label: -- Health Information --
-      hint: null
+      hint: "Provide details that can affect surgical risk."
       type: note
       options: []
       required: false
@@ -89,7 +89,7 @@ inputSchema:
     - id: 12
       name: current_medications
       label: Current Medications
-      hint: null
+      hint: "List any prescription or over-the-counter medications, including blood thinners."
       type: text
       options: []
       required: false
@@ -103,7 +103,7 @@ inputSchema:
     - id: 14
       name: bleeding_disorders
       label: History of Bleeding Disorders or Excessive Bleeding
-      hint: null
+      hint: "Select Yes if the patient has a history of bleeding problems or excessive bleeding."
       type: select_one
       options:
       - 'No'
@@ -113,14 +113,14 @@ inputSchema:
     - id: 15
       name: previous_surgeries
       label: Previous Surgeries
-      hint: null
+      hint: "Optional. List any prior surgeries or procedures."
       type: text
       options: []
       required: false
     - id: 16
       name: section_header_procedure_understanding
       label: -- Understanding of Procedure --
-      hint: null
+      hint: "Confirm the patient or guardian understands the procedure and its risks."
       type: note
       options: []
       required: false
@@ -146,7 +146,7 @@ inputSchema:
     - id: 19
       name: alternatives_discussed
       label: Alternative Treatments or Options Have Been Discussed
-      hint: null
+      hint: "Select Yes if alternatives such as watchful waiting or non-surgical management were discussed."
       type: select_one
       options:
       - 'Yes'
@@ -156,7 +156,7 @@ inputSchema:
     - id: 20
       name: recovery_expectations
       label: Recovery and Care Instructions Understood
-      hint: null
+      hint: "Select Yes to confirm the recovery and after-care instructions are understood."
       type: select_one
       options:
       - 'Yes'
@@ -165,14 +165,14 @@ inputSchema:
     - id: 21
       name: section_header_risks
       label: -- Acknowledgment of Risks --
-      hint: null
+      hint: "Acknowledge each specific risk before consent is given."
       type: note
       options: []
       required: false
     - id: 22
       name: bleeding_risk
       label: Acknowledge Risk of Bleeding or Hemorrhage
-      hint: null
+      hint: "Select I acknowledge to confirm the risk of bleeding or hemorrhage is understood."
       type: select_one
       options:
       - I acknowledge
@@ -181,7 +181,7 @@ inputSchema:
     - id: 23
       name: infection_risk
       label: Acknowledge Risk of Infection
-      hint: null
+      hint: "Select I acknowledge to confirm the risk of infection is understood."
       type: select_one
       options:
       - I acknowledge
@@ -190,7 +190,7 @@ inputSchema:
     - id: 24
       name: anesthesia_risk
       label: Acknowledge Risks Associated with Anesthesia
-      hint: null
+      hint: "Select I acknowledge to confirm the risks associated with anesthesia are understood."
       type: select_one
       options:
       - I acknowledge
@@ -199,7 +199,7 @@ inputSchema:
     - id: 25
       name: permanent_change_risk
       label: Acknowledge This is a Permanent Cosmetic Change
-      hint: null
+      hint: "Select I acknowledge to confirm it is understood that this procedure is a permanent change."
       type: select_one
       options:
       - I acknowledge
@@ -208,14 +208,14 @@ inputSchema:
     - id: 26
       name: section_header_consent
       label: -- Consent and Authorization --
-      hint: null
+      hint: "Give explicit authorization for the procedure."
       type: note
       options: []
       required: false
     - id: 27
       name: voluntary_consent
       label: I Voluntarily Consent to This Procedure
-      hint: null
+      hint: "Select I consent to give voluntary consent to the procedure."
       type: select_one
       options:
       - I consent
@@ -224,7 +224,7 @@ inputSchema:
     - id: 28
       name: no_coercion
       label: I Confirm This Decision is Made Freely Without Coercion
-      hint: null
+      hint: "Select I confirm to state the decision is made freely, without pressure from others."
       type: select_one
       options:
       - I confirm
@@ -242,14 +242,14 @@ inputSchema:
     - id: 30
       name: section_header_signature
       label: -- Signature and Acknowledgment --
-      hint: null
+      hint: "Record the date the consent is given."
       type: note
       options: []
       required: false
     - id: 31
       name: signature_date
       label: Date of Consent
-      hint: null
+      hint: "Enter today's date, the date consent is being given."
       type: date
       options: []
       required: true

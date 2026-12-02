@@ -1,190 +1,140 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: festival_access_delivery_form
+    title: Festival Access Delivery Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter the first name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter the last name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
       label: Email
-      hint: null
+      hint: Enter your email so we can send your order confirmation and delivery updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: phone
+      label: Phone
+      hint: Optional. Provide a number in case we need to reach you about delivery.
       type: text
       options: []
       required: false
     - id: 5
-      name: date_of_birth
-      label: Date Of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: festival_ticket_type
+      name: ticket_type
       label: Festival Ticket Type
-      hint: null
+      hint: Select the ticket type you are ordering.
       type: select_one
       options:
-      - Ticket Ticket Ticket
+      - Standard
+      - Premium
+      - VIP
       - Other
-      required: false
-    - id: 7
-      name: festival_ticket_quantity
-      label: Festival Ticket Quantity
-      hint: null
+      required: true
+    - id: 6
+      name: ticket_quantity
+      label: Ticket Quantity
+      hint: Enter how many tickets you are ordering.
       type: number
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: festival_date
+      label: Festival Date
+      hint: Select the festival date your order is for.
+      type: date
+      options: []
+      required: true
     - id: 8
-      name: access_type
-      label: Access Type
-      hint: null
-      type: select_one
-      options:
-      - Standard Premium VIP
-      - Other
-      required: false
+      name: festival_venue
+      label: Festival Venue
+      hint: Enter the name of the festival venue.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: delivery_method
+      label: Delivery Method
+      hint: Select how you would like to receive your tickets.
       type: select_one
       options:
-      - Cash Card
+      - Email
+      - In-person pickup
+      - Postal mail
       - Other
-      required: false
+      required: true
     - id: 10
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: delivery_address
+      label: Delivery Address
+      hint: Optional unless you chose postal mail. Enter the full street address for delivery.
+      type: text
       options: []
       required: false
     - id: 11
-      name: confirm_access
-      label: Confirm Access
-      hint: null
-      type: select_multiple
-      options:
-      - Yes No
-      - Other
+      name: delivery_city
+      label: Delivery City
+      hint: Enter the city for postal delivery.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: delivery_method
-      label: Delivery Method
-      hint: null
-      type: select_one
-      options:
-      - Email In-person
-      - Other
+      name: delivery_zip
+      label: Zip or Postal Code
+      hint: Enter the postal code for delivery.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: delivery_address
-      label: Delivery Address
-      hint: null
+      name: delivery_instructions
+      label: Delivery Instructions
+      hint: Add any special delivery instructions, such as a gate code or safe place to leave tickets.
       type: text
       options: []
       required: false
     - id: 14
-      name: delivery_city
-      label: Delivery City
-      hint: null
-      type: text
-      options: []
+      name: payment_method
+      label: Payment Method
+      hint: Select how you plan to pay. Payment is collected separately and is not handled through this form.
+      type: select_one
+      options:
+      - Cash at pickup
+      - Card at pickup
+      - Bank transfer
+      - Other
       required: false
     - id: 15
-      name: delivery_state
-      label: Delivery State
-      hint: null
+      name: special_requirements
+      label: Accessibility or Special Requirements
+      hint: Tell us about any accessibility needs at the venue or anything else the organizers should know.
       type: text
       options: []
       required: false
     - id: 16
-      name: delivery_zip
-      label: Delivery Zip
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: delivery_country
-      label: Delivery Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: delivery_instructions
-      label: Delivery Instructions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: festival_date
-      label: Festival Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: festival_time
-      label: Festival Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: festival_venue
-      label: Festival Venue
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: festival_description
-      label: Festival Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: payment_details
-      label: Payment Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: confirm_festival
-      label: Confirm Festival
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: confirm_access
-      label: Confirm Access
-      hint: null
+      name: comments
+      label: Additional Comments
+      hint: Add anything else about your order.
       type: text
       options: []
       required: false

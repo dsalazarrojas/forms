@@ -4,76 +4,82 @@ inputSchema:
     title: Homemade Cake Order Form
     pages:
     - id: 1
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Enter your full name so we know who is placing the order.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: delivery_time
-      label: prophets
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 2
       name: phone
       label: Phone Number
-      hint: null
+      hint: We will call this number to confirm your order and arrange delivery.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the street address, city, and postal code where the cake should be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: delivery_date
+      label: Delivery Date
+      hint: Choose the date you need the cake delivered or picked up.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: delivery_time
+      label: Delivery Time
+      hint: Choose a time window for delivery or pickup.
+      type: time
+      options: []
+      required: true
     - id: 6
       name: cake_type
       label: Cake Type
-      hint: null
+      hint: Select the kind of cake you would like to order.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Chocolate
+      - Vanilla
+      - Red Velvet
+      - Carrot
+      - Lemon
+      - Other
+      required: true
     - id: 7
       name: cake_size
       label: Cake Size
-      hint: null
-      type: select_multiple
+      hint: Choose the size that best fits the number of people you are serving.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Small (serves 6-8)
+      - Medium (serves 10-12)
+      - Large (serves 16-20)
+      - Extra Large (serves 24+)
+      required: true
     - id: 8
       name: cake_flavor
       label: Cake Flavor
-      hint: null
+      hint: Describe the flavor, fillings, or frosting you would like. Leave blank to let us choose.
       type: text
       options: []
       required: false
     - id: 9
       name: cake_design
       label: Cake Design
-      hint: null
+      hint: Describe the design, colors, or any writing you want on the cake.
       type: text
       options: []
       required: false
     - id: 10
       name: cake_special_requests
       label: Special Requests
-      hint: null
+      hint: Tell us about allergies, dietary needs, or any other instructions for your cake.
       type: text
       options: []
       required: false

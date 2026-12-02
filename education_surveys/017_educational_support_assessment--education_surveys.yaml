@@ -4,131 +4,121 @@ inputSchema:
     title: Educational Support Assessment
     pages:
     - id: 1
-      name: first_name
-      label: first name
-      hint: null
+      name: teacher_name
+      label: Teacher or Referral Source Name
+      hint: Enter your name as the teacher or staff member completing this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: age
-      label: student age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: Enter student email
+      name: teacher_email
+      label: Contact Email
+      hint: Enter the email where the support team can reach you with follow-up.
       type: email
       options: []
       required: false
-    - id: 4
-      name: phone_number
-      label: phone number
-      hint: null
+    - id: 3
+      name: student_name
+      label: Student's Full Name
+      hint: Enter the full name of the student being assessed.
       type: text
+      options: []
+      required: true
+    - id: 4
+      name: student_age
+      label: Student's Age
+      hint: Enter the student's age in years.
+      type: number
       options: []
       required: false
     - id: 5
-      name: select_one
-      label: what_is_the_most_significant_challenge_facing_the_student
-      hint: Choose the most significant challenge
-      type: select_one
-      options:
-      - lack of interest in the subject
-      - difficulty keeping up with the pace
-      - personal issues
-      - lack of support from teachers or peers
-      - lack of access to resources
-      - other
+      name: student_email
+      label: Student Email
+      hint: Enter the student's school email, if available.
+      type: email
+      options: []
       required: false
     - id: 6
-      name: select_multiple
-      label: which_skills_do_students_need_support
-      hint: Select multiple skills
-      type: select_multiple
-      options:
-      - time management
-      - organization skills
-      - communication skills
-      - self-confidence
-      - other
-      required: false
-    - id: 7
-      name: note
-      label: any_other_information
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: select_one
-      label: what_is_the_primary_goal_of_the_educational_support
-      hint: Choose the primary goal
+      name: grade_level
+      label: Grade Level
+      hint: Select the level that best describes where the student is now.
       type: select_one
       options:
-      - improve grades
-      - improve engagement
-      - other
+      - Elementary
+      - Middle School
+      - High School
+      - Post-Secondary
+      - Other
+      required: true
+    - id: 7
+      name: first_language
+      label: Student's First Language
+      hint: Select the student's first language, if known.
+      type: select_one
+      options:
+      - English
+      - Chinese
+      - Spanish
+      - Arabic
+      - Vietnamese
+      - Other
       required: false
-    - id: 11
-      name: select_multiple
-      label: what_other_skills_do_students_need
-      hint: Select multiple skills
+    - id: 8
+      name: most_significant_challenge
+      label: Most Significant Challenge
+      hint: Choose the single biggest challenge the student is facing right now.
+      type: select_one
+      options:
+      - Lack of Interest in the Subject
+      - Difficulty Keeping Up With the Pace
+      - Personal or Family Issues
+      - Lack of Support From Teachers or Peers
+      - Lack of Access to Resources
+      - Other
+      required: true
+    - id: 9
+      name: skills_needing_support
+      label: Skills Needing Support
+      hint: Select every skill area where the student could use extra help.
       type: select_multiple
       options:
-      - time management
-      - organization skills
-      - communication skills
-      - self-confidence
-      - other
+      - Time Management
+      - Organization Skills
+      - Communication Skills
+      - Self-Confidence
+      - Study Skills
+      - Other
+      required: true
+    - id: 10
+      name: primary_goal
+      label: Primary Goal of Support
+      hint: Choose the main outcome this support should aim for.
+      type: select_one
+      options:
+      - Improve Grades
+      - Improve Engagement
+      - Improve Attendance
+      - Build Confidence
+      - Other
+      required: true
+    - id: 11
+      name: additional_details
+      label: Other Information
+      hint: Provide any other relevant information about the student's situation that was not covered above.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: first_language
-      label: first language
-      hint: null
-      type: select_multiple
-      options:
-      - english
-      - chinese
-      - spanish
-      - other
-      required: false
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date this assessment is completed.
+      type: date
+      options: []
+      required: true
     - id: 13
-      name: second_language
-      label: second language
-      hint: null
-      type: select_multiple
-      options:
-      - english
-      - chinese
-      - spanish
-      - other
-      required: false
-    - id: 14
-      name: third_language
-      label: third language
-      hint: null
-      type: select_multiple
-      options:
-      - english
-      - chinese
-      - spanish
-      - other
+      name: assessment_time
+      label: Assessment Time
+      hint: Enter the time of day this assessment is completed.
+      type: time
+      options: []
       required: false

@@ -1,118 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: data_privacy_violation_intake_form
+    title: Data Privacy Violation Intake Form
     pages:
     - id: 1
-      name: report_type
-      label: Report Type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      required: true
-    - id: 2
-      name: description
-      label: Description
-      hint: Please provide a detailed description of the violation
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: date_of_incident
-      label: Date of Incident
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Date you are submitting this report.
       type: date
       options: []
       required: true
-    - id: 4
-      name: time_of_incident
+    - id: 2
+      name: incident_date
+      label: Date of Incident
+      hint: When the suspected violation occurred or was first noticed.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: incident_time
       label: Time of Incident
-      hint: null
+      hint: Approximate time if known (optional).
       type: time
+      options: []
+      required: false
+    - id: 4
+      name: location_system
+      label: Location or System Involved
+      hint: Where it occurred (office, system, application, email, shared drive).
+      type: text
       options: []
       required: true
     - id: 5
-      name: location
-      label: Location
-      hint: Please provide the location where the violation occurred
-      type: text
-      options: []
-      required: false
+      name: violation_type
+      label: Type of Suspected Violation
+      hint: Choose the category that best fits.
+      type: select_one
+      options:
+      - Unauthorized access or viewing
+      - Unauthorized disclosure or sending
+      - Improper disposal of records
+      - Lost or stolen device or media
+      - System misconfiguration or breach
+      - Other
+      required: true
     - id: 6
-      name: contact_information
-      label: Contact Information
-      hint: Please provide your contact information
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: witness_information
-      label: Witness Information
-      hint: If applicable, please provide witness information
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: evidence
-      label: Evidence
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: incident_reporter
-      label: Incident Reporter
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: reporting_unit
-      label: Reporting Unit
-      hint: null
+      name: data_types_involved
+      label: Types of Data Involved
+      hint: Select all types that may have been exposed.
       type: select_multiple
       options:
-      - Unit 1
-      - Unit 2
+      - Names or contact details
+      - Financial information
+      - Health or medical information
+      - Government IDs (SSN, passport, etc.)
+      - Login credentials or access codes
+      - Other sensitive data
+      required: false
+    - id: 7
+      name: description
+      label: Detailed Description
+      hint: Describe what happened, who was involved, and how it was discovered. Do not paste full sensitive records.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: individuals_affected
+      label: Individuals Potentially Affected
+      hint: Approximate number or group (e.g., 12 customers, unknown).
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: evidence_reference
+      label: Evidence or Reference Link
+      hint: Link to ticket, screenshot location, or evidence index (do not upload raw sensitive data).
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: containment_actions
+      label: Immediate Containment Actions Taken
+      hint: What was done right after discovery (access revoked, email recalled, device secured, etc.).
+      type: text
+      options: []
       required: false
     - id: 11
-      name: report_date
-      label: Report Date
-      hint: null
-      type: date
+      name: reporter_name
+      label: Reporter Name
+      hint: Your full name. You may write Anonymous if your policy allows.
+      type: text
       options: []
       required: true
     - id: 12
-      name: report_time
-      label: Report Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 13
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - Tool 1
-      - Tool 2
-      required: false
-    - id: 14
-      name: report_notes
-      label: Report Notes
-      hint: null
+      name: reporter_contact
+      label: Reporter Contact Email or Phone
+      hint: How the privacy team can reach you for follow-up (optional if anonymous).
       type: text
       options: []
       required: false
-    - id: 15
-      name: report_status
-      label: Report Status
-      hint: null
+    - id: 13
+      name: witness_information
+      label: Witness Information
+      hint: Names and contact details of anyone who saw the incident (optional).
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: urgency_level
+      label: Urgency Level
+      hint: Select based on risk of ongoing exposure.
       type: select_one
       options:
-      - Status 1
-      - Status 2
+      - Low - contained, no ongoing exposure
+      - Medium - potential exposure, monitoring needed
+      - High - active or ongoing exposure
+      - Unknown
+      required: true
+    - id: 15
+      name: reporting_unit
+      label: Unit to Receive Report
+      hint: Select the team that should triage this report.
+      type: select_one
+      options:
+      - Privacy Office
+      - Information Security
+      - Human Resources
+      - Legal
+      - Other
       required: false

@@ -1,43 +1,49 @@
 # Employee COVID 19 Self Screening Questionnaire - Help Guide
 
 ## Purpose
-This form is designed for you to report your health status and any potential COVID-19 symptoms, travel history, and other relevant information. This helps your organization track and manage employee health risks.
+This form is a daily self-screening tool for employees to report whether they are experiencing COVID-19 symptoms, have tested positive, or have been in close contact with someone who tested positive in the last 10 days. It is completed each day by the employee before starting work, and the answers are reviewed by their manager or HR to decide where the person can work and what next steps to take. The form collects your name and contact details, your symptoms and exposure history, recent travel, and the status and next-step choices you and your employer agree on.
 
 ## How To Complete This Form
-
-1. Answer each question to the best of your ability, being as accurate as possible.
-2. Please answer all questions marked as "required".
-3. If you are unsure about any question, please consult with your supervisor or HR representative.
-4. Please submit your completed form to your supervisor or HR representative.
+1. Enter your full name, employee ID (if used), and department.
+2. Enter today's date, a phone number where you can be reached, and your work email.
+3. Under Current Symptoms, select every symptom you have today. If you have none, select "None of these".
+4. Answer Yes or No to the questions about a positive test or close contact in the last 10 days.
+5. (Optional) Add travel history from the last 14 days and any travel restrictions that apply to you.
+6. (Optional) Share any pre-existing health conditions you feel comfortable disclosing.
+7. Select your employee status and the next steps you propose for today.
+8. (Optional) Add any comments for your manager or HR, then submit the form.
 
 ## Field-by-Field Explanation
 
-* **Employee Covid 19 Details (1)**: A text field where you can enter any additional details you think relevant to your health status.
-* **Symptoms (2)**: A multiple-select field where you can select any COVID-19 symptoms you have experienced. Select all that apply.
-	+ Please be as specific as possible, for example, 'cough', 'fever', 'shortness of breath', etc.
-* **Travel History (3)**: A text field where you can enter any travel history related to your health status.
-* **Contact Details (4)**: A text field where you can enter any contact information relevant to your health status.
-* **Travel Restrictions (5)**: A text field where you can enter any travel restrictions that apply to you.
-* **Employee Status (7)**: A single-select field where you can select your current employee status.
-	+ Please select "On-leave" if you are currently not at work due to health reasons.
-* **Health Conditions (8)**: A text field where you can enter any pre-existing health conditions.
-* **Next Steps (9)**: A single-select field where you can select what next steps you will take.
-	+ Please select "Self-isolate", "Seek medical attention", etc.
-* **Travel Restrictions 2 (6)**: A text field where you can enter any travel restrictions that apply to you.
-* **Exposure Control (10)**: A text field where you can enter any exposure control measures you are taking.
-* **Travel History 2 (12)**: A text field where you can enter any travel history related to your health status.
-* **Next Steps 2 (13)**: A text field where you can enter any next steps you will take.
-* **Contact Details 2 (14)**: A text field where you can enter any contact information relevant to your health status.
-* **Health Conditions 2 (15)**: A text field where you can enter any pre-existing health conditions.
-* **Exposure Control 2 (16)**: A text field where you can enter any exposure control measures you are taking.
-* **Travel Restrictions 4 (17)**: A text field where you can enter any travel restrictions that apply to you.
-* **Health Conditions 3 (18)**: A text field where you can enter any pre-existing health conditions.
-* **Symptoms 2 (19)**: A text field where you can enter any additional symptoms you are experiencing.
-* **Travel History 3 (20)**: A text field where you can enter any travel history related to your health status.
-* **Travel Restrictions 5 (21)**: A text field where you can enter any travel restrictions that apply to you.
-* **Contact Details 3 (22)**: A text field where you can enter any contact information relevant to your health status.
-* **Travel Restrictions 6 (23)**: A text field where you can enter any travel restrictions that apply to you.
-* **Exposure Control 2 (24)**: A text field where you can enter any exposure control measures you are taking.
-* **Symptoms (25)**: A text field where you can enter any additional symptoms you are experiencing.
+* **Employee Name** (`employee_name`, required): Your full name.
+* **Employee ID** (`employee_id`, optional): Your employee or badge number, if your organization uses one.
+* **Department** (`department`, optional): Your team or department.
+* **Screening Date** (`screening_date`, required): Today's date.
+* **Contact Number** (`contact_phone`, required): A phone number where your manager or HR can reach you today.
+* **Contact Email** (`contact_email`, required): Your work email address.
+* **Current Symptoms** (`current_symptoms`, required): Select all symptoms you have today:
+	+ Fever or chills
+	+ Cough
+	+ Shortness of breath
+	+ Loss of taste or smell
+	+ Sore throat
+	+ Fatigue
+	+ Headache
+	+ Nausea or diarrhea
+	+ None of these
+* **Symptoms Details** (`symptoms_details`, optional): Details such as when symptoms started or how severe they are.
+* **Positive Test** (`positive_test`, required): Whether you have tested positive for COVID-19 in the last 10 days.
+* **Close Contact** (`close_contact`, required): Whether you have had close contact with someone who tested positive in the last 10 days.
+* **Travel History** (`travel_history`, optional): Any travel outside your local area in the last 14 days.
+* **Travel Restrictions** (`travel_restrictions`, optional): Any travel restrictions that apply to you, such as quarantine requirements.
+* **Pre-existing Health Conditions** (`health_conditions`, optional): Conditions that may carry higher risk. Share only what you are comfortable disclosing.
+* **Employee Status** (`employee_status`, required): Where you will be working today (on site, working from home, on leave, or self-isolating).
+* **Recommended Next Steps** (`next_steps`, required): Your proposed plan based on this screening, from continuing as normal to self-isolating or seeking medical advice.
+* **Additional Comments** (`comments`, optional): Anything else your manager or HR should know.
 
-Note: Please be honest and accurate when completing this form. If you are unsure about any question, please consult with your supervisor or HR representative.
+## Before Publishing
+- **Not medical advice or a diagnosis.** This questionnaire is a workplace risk-assessment tool, not a medical screening device. It does not diagnose COVID-19, does not replace a test, and should not substitute for advice from a healthcare professional. Anyone who is unwell should follow their local health authority's guidance and contact a clinician if needed.
+- **No compliance guarantee.** This form does not, by itself, make the organization compliant with any occupational health or safety regulation. Employers should confirm the screening process against the health and safety rules that apply in their jurisdiction before publishing.
+- **Sensitive health data.** The answers here are health-related personal data. Collect only what is needed, restrict access to HR and authorized staff, and retain and delete the responses in line with your organization's privacy policy and applicable law.
+- **Answer honestly.** The value of this screening depends on accurate self-reporting. Encourage employees to answer truthfully and to stay home if they are unwell, even if a screening question is answered "No".
+- **Define escalation.** Agree in advance how HR responds to a "Yes" answer on symptoms, positive test, or close contact, so that employees know who is notified and what happens next.

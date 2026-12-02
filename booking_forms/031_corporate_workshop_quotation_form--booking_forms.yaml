@@ -1,97 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_workshop_quotation_form
+    title: Corporate Workshop Quotation Form
     pages:
     - id: 1
       name: company_name
-      label: company name
-      hint: null
+      label: Company Name
+      hint: Legal name or team as it should appear on the quote
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: contact_name
+      label: Contact Person
+      hint: Who we should address the quote to
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: email_address
-      label: email address
-      hint: null
+      label: Email Address
+      hint: We will send the quotation to this address
       type: email
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 4
       name: phone_number
-      label: phone number
-      hint: null
+      label: Phone Number
+      hint: Best number for questions about the workshop scope
       type: text
       options: []
       required: false
-    - id: 4
-      name: service_option
-      label: service option
-      hint: null
+    - id: 5
+      name: workshop_topic
+      label: Workshop Topic or Service
+      hint: Choose the closest match or Other and describe below
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 5
+      - Leadership Development
+      - Team Building
+      - Communication Skills
+      - Diversity and Inclusion
+      - Technical or Skills Training
+      - Other
+      required: true
+    - id: 6
       name: date_of_event
-      label: date of event
-      hint: null
+      label: Preferred Date
+      hint: Your first-choice date for the workshop
       type: date
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 7
       name: time_of_event
-      label: time of event
-      hint: null
+      label: Preferred Start Time
+      hint: When you would like the session to begin
       type: time
       options: []
       required: false
-    - id: 7
+    - id: 8
       name: duration_of_event
-      label: duration of event
-      hint: null
+      label: Duration
+      hint: How long the workshop should run
+      type: select_one
+      options:
+      - Half Day (up to 4 hours)
+      - Full Day (4–8 hours)
+      - Multi-Day
+      - To Be Decided
+      required: true
+    - id: 9
+      name: number_of_participants
+      label: Number of Participants
+      hint: Approximate headcount — enter a number
       type: number
       options: []
-      required: false
-    - id: 8
-      name: pricing_option
-      label: pricing option
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      required: false
-    - id: 9
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: assigned_tool
-      label: assigned tool
-      hint: null
-      type: text
-      options: []
+      name: venue_or_delivery
+      label: Venue or Delivery Format
+      hint: Where and how the workshop will be delivered
+      type: select_one
+      options:
+      - At Your Office
+      - At Our Training Center
+      - Offsite Venue
+      - Online / Virtual
+      - Hybrid
       required: false
     - id: 11
-      name: output_file
-      label: output file
-      hint: null
+      name: additional_requirements
+      label: Additional Requirements
+      hint: Learning objectives, equipment needs, catering, or accessibility notes
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_ids
-      label: form ids
-      hint: null
-      type: number
       options: []
       required: false

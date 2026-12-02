@@ -1,75 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: cybersecurity_program_admission_form
+    title: Cybersecurity Program Admission Form
     pages:
     - id: 1
       name: first_name
-      label: First name
-      hint: null
+      label: First Name
+      hint: Enter your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: Last name
-      hint: null
+      label: Last Name
+      hint: Enter your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Use the email where admissions decisions and program updates should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: Phone number
-      hint: null
+      label: Phone Number
+      hint: Include your country code, for example +1 555 123 4567.
       type: text
       options: []
       required: false
     - id: 5
       name: date_of_birth
-      label: Date of birth
-      hint: null
+      label: Date of Birth
+      hint: Enter your date of birth if required for your application record.
       type: date
       options: []
       required: false
     - id: 6
-      name: date_of_graduation
-      label: Date of graduation
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: highest_education_level
+      label: Highest Education Level
+      hint: Select the highest level of education you have completed.
+      type: select_one
+      options:
+      - High School Diploma
+      - Associate Degree
+      - Bachelor's Degree
+      - Master's Degree
+      - Doctorate
+      - Other
+      required: true
     - id: 7
-      name: resume
-      label: Resume
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: transcript
-      label: Transcripts
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: gpa
       label: GPA
-      hint: null
+      hint: Enter your most recent GPA on a 4.0 scale, if applicable.
       type: number
       options: []
       required: false
-    - id: 10
+    - id: 8
+      name: expected_graduation_date
+      label: Expected Graduation Date
+      hint: Enter the date you expect to graduate from your current program, if you are still enrolled.
+      type: date
+      options: []
+      required: false
+    - id: 9
       name: programming_languages
-      label: Programming languages
-      hint: null
+      label: Programming Languages
+      hint: Select all programming languages you have used.
       type: select_multiple
       options:
       - Python
@@ -77,127 +76,91 @@ inputSchema:
       - C
       - C++
       - C#
+      - JavaScript
+      - Other
       required: false
-    - id: 11
+    - id: 10
       name: operating_systems
-      label: Operating systems
-      hint: null
+      label: Operating Systems
+      hint: Select the operating systems you are comfortable working with.
       type: select_multiple
       options:
       - Windows
       - Linux
-      - Mac
+      - macOS
+      - Other
       required: false
-    - id: 12
-      name: cybersecurity_background
-      label: Cybersecurity background
-      hint: null
+    - id: 11
+      name: cybersecurity_certifications
+      label: Cybersecurity Certifications
+      hint: Select any security certifications you currently hold.
       type: select_multiple
       options:
-      - CompTIA
+      - CompTIA Security+
       - CEH
       - CISSP
+      - Cisco CCNA
+      - None
+      - Other
+      required: false
+    - id: 12
+      name: current_job_title
+      label: Current Job Title
+      hint: Enter your current job title, if you are working.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: available_starting_date
-      label: Available starting date
-      hint: null
-      type: date
+      name: current_employer
+      label: Current Employer
+      hint: Enter the name of your current employer, if applicable.
+      type: text
       options: []
       required: false
     - id: 14
-      name: end_date
-      label: End date
-      hint: null
+      name: years_of_work_experience
+      label: Years of Work Experience
+      hint: Select how many years of professional work experience you have.
+      type: select_one
+      options:
+      - None
+      - Less than 1 Year
+      - 1 to 3 Years
+      - 3 to 5 Years
+      - More than 5 Years
+      required: false
+    - id: 15
+      name: current_location
+      label: Current Location
+      hint: Enter the city and country where you currently live.
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: available_starting_date
+      label: Available Starting Date
+      hint: Enter the earliest date you could begin the program.
       type: date
       options: []
       required: false
-    - id: 15
-      name: education_level
-      label: Education level
-      hint: null
-      type: select_one
-      options:
-      - Bachelor
-      - Associate
-      - Master
-      - Phd
-      required: false
-    - id: 16
-      name: work_experience
-      label: Work experience
-      hint: null
-      type: select_one
-      options:
-      - Intern
-      - Entry-level
-      - Mid-level
-      - Senior
-      - Lead
-      - Manager
-      - Director
-      - Executive
-      required: false
     - id: 17
-      name: job_title
-      label: Job title
-      hint: null
+      name: personal_statement
+      label: Personal Statement
+      hint: Tell us why you want to join the cybersecurity program and what you hope to achieve.
       type: text
       options: []
       required: false
     - id: 18
-      name: job_company
-      label: Job company
-      hint: null
-      type: text
+      name: required_documents
+      label: Required Documents
+      hint: Have your resume and most recent transcript ready. You will be asked to upload them as part of your application.
+      type: note
       options: []
       required: false
     - id: 19
-      name: job_function
-      label: Job function
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: current_location
-      label: Current location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: expected_location
-      label: Expected location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: education_background
-      label: Education background
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: personal_statement
-      label: Personal statement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: resume_attachment
-      label: Resume attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: transcript_attachment
-      label: Transcripts attachment
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Add anything else you want the admissions team to consider.
       type: text
       options: []
       required: false

@@ -1,36 +1,33 @@
-# orchestra_leader_recommendation_form - Help Guide
+# Orchestra Musician Recommendation — Help Guide
 
 ## Purpose
-This form is designed to collect information from an orchestra leader to recommend an event. Fill out this form to provide details about an upcoming event, including date and time, the musician involved, and other relevant details.
+This form is how orchestra leaders, music directors, and teachers recommend a musician for an honors concert, festival, or program. The selection panel uses it to identify who is being put forward, on what instrument, and why they are ready for the event. You provide your own details as the recommender, the musician's name and background, the event and date, and a short recommendation statement.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill out the following fields with the required information:
-	* `music_director` (if applicable)
-	* `event_name`
-	* `event_description`
-	* `event_date`
-	* `event_time`
-2. If you are not the actual orchestra leader, please contact the leader or do not proceed with the form.
-3. Double-check your answers for accuracy before submitting the form.
+1. Enter your own name, role, and contact details as the recommender.
+2. Provide the musician's full name, instrument or voice part, and current ensemble.
+3. Name the event or program you are nominating them for, with its date.
+4. Summarize their experience and write your recommendation statement.
+5. Submit before the published nomination deadline.
 
 ## Field-by-Field Explanation
+*   **Your Name** (`orchestra_leader_recommendation_form_1`, text, required): Identifies you as the recommender.
+*   **Your Role** (`music_director`, select one, required): Your relationship to the musician — the panel weighs context differently for a conductor, classroom teacher, or private instructor.
+*   **Your Orchestra or Ensemble** (`orchestra`, text, optional): The ensemble you lead, if applicable.
+*   **School or Organization** (`school`, text, optional): Your school or organization, if recommending in that capacity.
+*   **Email Address** (`email`, email, required): Where your receipt and any panel follow-up questions are sent.
+*   **Phone Number** (`phone`, text, optional): For urgent questions during selection week.
+*   **Musician's Full Name** (`musician`, text, required): The person you are putting forward.
+*   **Instrument or Voice Part** (`instrument`, text, required): Their primary instrument or voice part, matched against the event's instrumentation needs.
+*   **Current Ensemble or Music Department** (`music_department`, text, optional): Where they currently play, for context.
+*   **Event or Program** (`event_name`, text, required): The specific concert, festival, or program you are nominating them for.
+*   **Event Date** (`event_date`, date, required): The event's date from the published schedule, so availability can be checked.
+*   **Musician's Experience Summary** (`event_description`, text, optional): Years playing, ensembles, auditions passed, notable solos.
+*   **Recommendation Statement** (`recommendation`, text, required): The core of the nomination — preparation, musicianship, reliability, and readiness for this specific event.
 
-* **orchestra_leader** (`orchestra_leader_recommendation_form_1`, text, optional): Provide your name as the orchestra leader (if applicable).
-* **musician** (`musician`, text, optional): Enter the name of the musician involved in the event.
-* **event_date** (`event_date`, date, optional): Enter the date of the event (in MM/DD/YYYY format).
-* **event_time** (`event_time`, time, optional): Enter the time of the event (in HH:MM AM/PM format).
-* **email** (`email`, email, optional): Enter your email address (if you want to be contacted by the system).
-* **phone** (`phone`, text, optional): Enter your phone number (if you want to be contacted by the system).
-* **music_director** (`music_director`, text, optional): Enter the name of the music director (if applicable).
-* **teacher** (`teacher`, text, optional): Enter the name of the teacher (if applicable).
-* **school** (`school`, text, optional): Enter the name of the school (if applicable).
-* **event_name** (`event_name`, text, optional): Enter the name of the event.
-* **instrument** (`instrument`, text, optional): Enter the instrument involved in the event (if applicable).
-* **recommendation** (`recommendation`, text, optional): Provide any additional information or recommendation about the event.
-* **music_department** (`music_department`, text, optional): Enter the name of the music department (if applicable).
-* **event_description** (`event_description`, text, optional): Enter a brief description of the event.
-* **orchestra** (`orchestra`, text, optional): Enter the name of the orchestra (if applicable).
-
-Note: Please be aware that some fields are not required, but it's still essential to fill out all the relevant information to provide a complete picture of the event.
+## Before Publishing
+*   Name the actual event, deadline, and selection timeline in the confirmation email; submitting this form is a nomination, not acceptance into the event.
+*   Edit the "Your Role" options to match who is actually allowed to nominate for your program.
+*   If nominees are minors, handle parent/guardian consent through the event's own enrollment paperwork — this form collects only names and musical background, and should stay that way.
+*   Recommendation statements are shared with the selection panel only; state that in your privacy notice so teachers can write candidly.
+*   Late nominations: publish whether submissions after the deadline are held for the next cycle or discarded.

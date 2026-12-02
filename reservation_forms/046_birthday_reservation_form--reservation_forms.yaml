@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: section_intro
       label: -- Birthday Celebration Reservation --
-      hint: null
+      hint: Reserve your birthday celebration with us.
       type: note
       options: []
       required: false
@@ -20,7 +20,7 @@ inputSchema:
     - id: 3
       name: section_contact
       label: -- Contact Information --
-      hint: null
+      hint: Tell us who is booking the celebration and how to reach them.
       type: note
       options: []
       required: false
@@ -48,7 +48,7 @@ inputSchema:
     - id: 7
       name: section_birthday_info
       label: -- Birthday Information --
-      hint: null
+      hint: Tell us who is celebrating and how old they are turning.
       type: note
       options: []
       required: false
@@ -76,7 +76,7 @@ inputSchema:
     - id: 11
       name: section_reservation_details
       label: -- Reservation Details --
-      hint: null
+      hint: Choose the date, time, and guest numbers for your celebration.
       type: note
       options: []
       required: false
@@ -125,7 +125,8 @@ inputSchema:
     - id: 18
       name: section_preferences
       label: -- Celebration Preferences --
-      hint: null
+      hint: Tell us about the type of party, food, cake, and entertainment you would
+        like.
       type: note
       options: []
       required: false
@@ -207,7 +208,7 @@ inputSchema:
     - id: 26
       name: section_accommodations
       label: -- Special Accommodations --
-      hint: null
+      hint: Let us know about any accessibility needs or noise sensitivities.
       type: note
       options: []
       required: false
@@ -221,17 +222,17 @@ inputSchema:
     - id: 28
       name: noise_sensitive
       label: Noise Sensitivities
-      hint: Any sound-sensitive guests
+      hint: Select Yes if any guests are sound-sensitive and need a quieter area.
       type: select_one
       options:
-      - Yes, Need Quiet Areas
-      - 'False'
+      - 'Yes, Need Quiet Areas'
+      - 'No'
       - Not Sure
       required: false
     - id: 29
       name: section_payments
       label: -- Payment Information --
-      hint: null
+      hint: Review the expected costs and how you plan to pay.
       type: note
       options: []
       required: false
@@ -276,7 +277,7 @@ inputSchema:
     - id: 34
       name: section_agreement
       label: -- Agreement and Confirmation --
-      hint: null
+      hint: Review and acknowledge our policies before submitting your reservation.
       type: note
       options: []
       required: false

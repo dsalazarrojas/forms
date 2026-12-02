@@ -1,53 +1,30 @@
-# retail_employee_training_audit_form - Help Guide
+# Retail Employee Training Audit Form - Help Guide
+
 ## Purpose
 
-This form is used to record the training audit details of retail employees. The form captures the key information about the employee's training, including the name of the retail manager, the date of the training, the type of training, and the outcome. This form is used to track and evaluate the performance of retail employees after receiving training.
+This form records an audit of a single retail employee's training for a specific session and location. It is used by store managers, trainers, or quality auditors to document who was trained, when and where, what type of training was delivered, the observed outcome, and any follow-up needed. The record supports consistent coaching and verifies that required training was delivered to standard.
 
 ## How To Complete This Form
 
-1. To complete this form, first, select the "Retail Manager" field and enter the name of the retail manager who conducted the training.
-2. Enter the "Training Date" in the format MM/DD/YY.
-3. Select the type of training from the dropdown menu. The options are "Retail Management", "Product Knowledge", and "Technical Skills".
-4. Select the outcome of the training by choosing one or multiple options from the dropdown menu. The options are "Satisfactory", "Needs Improvement", and "Unsatisfactory".
-5. Enter the "Location" where the training was conducted.
-6. If applicable, enter the "Evaluation Date" in the format MM/DD/YY.
-7. Enter the "Evaluation Score" as a numerical value.
-8. If you have any additional comments, you can enter them in the "Note" field.
-9. Enter the employee's "Email" address.
-10. Enter the employee's "Phone" number.
-11. Enter the "Category" of the training.
-12. Select the "Assigned User" who is responsible for the training.
-13. Select the "Assigned Group" to which the training belongs.
-14. If you have any additional comments, you can enter them in the "Comments" field.
-15. Enter the "Form ID" (this field is not required and is usually auto-generated).
-16. Enter the date and time when the form was created ("Created Time" and "Created Date" fields).
-17. Enter the date and time when the form was last modified ("Modified Time" and "Modified Date" fields).
-18. Enter the date when the form was deleted ("Deleted Date" field).
+Complete the form shortly after observing the training, while details are fresh. Start with employee and store identifiers, then record training and evaluation dates, trainer and auditor names, and select the training type and outcome that best match what you observed. Add concise findings and any corrective actions, and include a follow-up date only when further coaching or retraining is required.
 
 ## Field-by-Field Explanation
 
-* **Retail Manager**: Enter the name of the retail manager who conducted the training.
-* **Training Date**: Enter the date when the training was conducted in MM/DD/YY format.
-* **Trainer Name**: Enter the name of the trainer who conducted the training.
-* **Training Type**: Select the type of training from the dropdown menu.
-* **Training Outcome**: Select the outcome of the training by choosing one or multiple options from the dropdown menu.
-* **Location**: Enter the location where the training was conducted.
-* **Evaluation Date**: Enter the date when the evaluation was conducted (if applicable).
-* **Evaluation Score**: Enter the numerical value for the evaluation (if applicable).
-* **Note**: Enter any additional comments or notes about the training (if applicable).
-* **Email**: Enter the employee's email address.
-* **Phone**: Enter the employee's phone number.
-* **Category**: Enter the category of the training.
-* **Assigned User**: Select the user responsible for the training.
-* **Assigned Group**: Select the group to which the training belongs.
-* **Comments**: Enter any additional comments or notes about the training (if applicable).
-* **Form ID**: Enter the unique ID of the form (not required, usually auto-generated).
-* **Created Time**: Enter the time when the form was created.
-* **Created Date**: Enter the date when the form was created.
-* **Modified Time**: Enter the time when the form was last modified.
-* **Modified Date**: Enter the date when the form was last modified.
-* **Deleted Date**: Enter the date when the form was deleted.
-* **Deleted Time**: Enter the time when the form was deleted.
-* **Created By**: Enter the name of the user who created the form.
-* **Updated By**: Enter the name of the user who last updated the form.
-* **Deleted By**: Enter the name of the user who deleted the form.
+* **Employee Name** (`employee_name`, text, required): Full name of the employee whose training is being audited.
+* **Employee ID** (`employee_id`, text, optional): Company ID or badge number; use N/A if your store does not assign one.
+* **Store Location** (`store_location`, text, required): Store name or address; be specific enough to distinguish between nearby locations.
+* **Training Date** (`training_date`, date, required): Date the training session occurred.
+* **Trainer Name** (`trainer_name`, text, required): Person who delivered the training.
+* **Training Type** (`training_type`, select_one, required): Single best category for the session content.
+* **Training Outcome** (`training_outcome`, select_one, required): Overall judgment; choose Satisfactory, Needs improvement, or Unsatisfactory and explain in findings.
+* **Evaluation Date** (`evaluation_date`, date, optional): Date you are recording this audit, if different from the training date.
+* **Evaluation Score** (`evaluation_score`, number, optional): Numeric score 0-100 when your program uses scoring; leave blank if you use outcome ratings only.
+* **Audit Findings** (`audit_findings`, text, optional): What you observed against the training checklist, noting strengths and specific gaps.
+* **Corrective Actions Required** (`corrective_actions`, text, optional): Concrete next steps, owner, and timeline, or None if no action is needed.
+* **Auditor Name** (`auditor_name`, text, required): Person accountable for this audit record.
+* **Auditor Email** (`auditor_email`, email, optional): Contact email for clarification about this audit.
+* **Follow-Up Date** (`follow_up_date`, date, optional): Scheduled date to verify corrective actions; leave blank if no follow-up is planned.
+
+## Before publishing
+
+This form creates an internal training record and does not certify regulatory compliance, employment eligibility, or qualification to perform any licensed or safety-critical task. Do not use audit outcomes alone to make disciplinary, promotion, or termination decisions without your HR review process. Limit personal data to what your audit needs, retain records per your HR and training-retention policy, and restrict access to managers and the training team. Customize the training-type options and score scale to match your actual curriculum, and ensure trainers and auditors are identified by role so the record is attributable.

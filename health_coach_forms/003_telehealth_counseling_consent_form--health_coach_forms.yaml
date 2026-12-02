@@ -12,26 +12,26 @@
 inputSchema:
   type: object
   properties:
-    title: telehealth_counseling_consent_form
+    title: Telehealth Counseling Consent Form
     pages:
     - id: 1
       name: client_information
       label: Client Information
-      hint: null
-      type: text
+      hint: Section for the client's basic details.
+      type: note
       options: []
       required: false
     - id: 2
       name: contact_information
       label: Contact Information
-      hint: null
-      type: text
+      hint: Section for how the coach may reach the client.
+      type: note
       options: []
       required: false
     - id: 3
       name: contact_method
       label: Contact Method
-      hint: null
+      hint: Select every way you are comfortable being contacted.
       type: select_multiple
       options:
       - phone
@@ -42,161 +42,154 @@ inputSchema:
     - id: 4
       name: contact_preferences
       label: Contact Preferences
-      hint: null
+      hint: Enter any specific times or preferences for how the coach should reach you.
       type: text
       options: []
       required: false
     - id: 5
       name: emergency_contact
       label: Emergency Contact
-      hint: null
-      type: text
+      hint: Section for a person to reach if the coach cannot contact you.
+      type: note
       options: []
       required: false
     - id: 6
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Enter the full name of your emergency contact.
       type: text
       options: []
       required: false
     - id: 7
       name: emergency_contact_relationship
       label: Emergency Contact Relationship
-      hint: null
+      hint: Enter your relationship to this person (for example, spouse, parent, or friend).
       type: text
       options: []
       required: false
     - id: 8
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter a phone number where this person can be reached, including the area code.
       type: text
       options: []
       required: false
     - id: 9
       name: emergency_contact_email
       label: Emergency Contact Email
-      hint: null
+      hint: Enter an email address for this person if they have one.
       type: email
       options: []
       required: false
     - id: 10
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
+      name: client_signature
+      label: Client Signature
+      hint: Type your full name to sign the consent form.
       type: text
       options: []
       required: false
     - id: 11
-      name: client_signature
-      label: Client Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: client_signature_date
-      label: Date
-      hint: null
+      label: Signature Date
+      hint: Select the date you signed this consent form.
       type: date
       options: []
       required: false
-    - id: 13
+    - id: 12
       name: client_signature_note
       label: Additional Comments
-      hint: null
+      hint: Add any other comments or concerns you want your coach to know about.
+      type: note
+      options: []
+      required: false
+    - id: 13
+      name: health_coach_information
+      label: Health Coach Information
+      hint: Section for the coach providing your sessions.
       type: note
       options: []
       required: false
     - id: 14
-      name: health_coach_information
-      label: Health Coach Information
-      hint: null
+      name: health_coach_name
+      label: Health Coach Name
+      hint: Enter the name of the health coach providing your sessions.
       type: text
       options: []
       required: false
     - id: 15
-      name: health_coach_name
-      label: Health Coach Name
-      hint: null
+      name: health_coach_phone
+      label: Health Coach Phone
+      hint: Enter the coach's phone number.
       type: text
       options: []
       required: false
     - id: 16
-      name: health_coach_phone
-      label: Health Coach Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: health_coach_email
       label: Health Coach Email
-      hint: null
+      hint: Enter the coach's email address.
       type: email
       options: []
       required: false
-    - id: 18
+    - id: 17
       name: hipaa_consent
       label: HIPAA Consent
-      hint: null
-      type: text
+      hint: Section for your acknowledgment of your privacy rights.
+      type: note
       options: []
       required: false
-    - id: 19
+    - id: 18
       name: hipaa_consent_1
       label: I understand that I have the right to inspect and review any information
         or records pertaining to me.
-      hint: null
+      hint: This statement confirms you are aware you can review your own records.
+      type: note
+      options: []
+      required: false
+    - id: 19
+      name: hipaa_consent_2
+      label: I understand that I am not required to sign this form in order to receive
+        treatment or services.
+      hint: This statement confirms your care does not depend on signing.
       type: note
       options: []
       required: false
     - id: 20
-      name: hipaa_consent_2
-      label: I understand that I am not required to sign this form in order to receive
-        treatment or services.
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
       name: hipaa_consent_3
       label: I understand that my signature below is required to confirm that I have
         read and understand this consent form.
-      hint: null
+      hint: Select True only if you have read and understood this consent form.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
-    - id: 22
+    - id: 21
       name: telehealth_signature
       label: Telehealth Signature
-      hint: null
+      hint: Type your full name to confirm you agree to receive counseling through telehealth.
       type: text
       options: []
       required: false
-    - id: 23
+    - id: 22
       name: telehealth_signature_date
-      label: Date
-      hint: null
+      label: Telehealth Signature Date
+      hint: Select the date you agreed to telehealth services.
       type: date
       options: []
       required: false
-    - id: 24
+    - id: 23
       name: telehealth_signature_note
-      label: Additional Comments
-      hint: null
+      label: Telehealth Comments
+      hint: Add any comments about telehealth that you want on record.
       type: note
       options: []
       required: false
-    - id: 25
+    - id: 24
       name: telehealth_agreed
       label: I have read, understand, and agree to the terms of this consent form.
-      hint: null
+      hint: Select True to confirm your agreement to the consent terms.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

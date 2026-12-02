@@ -12,47 +12,188 @@
 inputSchema:
   type: object
   properties:
-    title: projection_mapping_setup_booking_form
+    title: Projection Mapping Setup Booking Form
     pages:
     - id: 1
-      name: projection_mapping_project_details
-      label: Projection Mapping Project Details
-      hint: null
+      name: client_name
+      label: Client or Company Name
+      hint: The organization requesting the projection mapping setup.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: event_details
-      label: Event Details
-      hint: null
+      name: contact_name
+      label: Contact Person Name
+      hint: The person who will manage this booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: technical_requirements
-      label: Technical Requirements
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Where we should send the quote and booking confirmation.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: A number where we can reach you about this setup.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: booking_requests
-      label: Booking Requests
-      hint: null
+      name: event_name
+      label: Event or Project Name
+      hint: The name of the event or project, if it has one.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: event_type
+      label: Event Type
+      hint: What kind of event will the projection mapping be part of?
+      type: select_one
+      options:
+      - Concert or music festival
+      - Corporate event
+      - Art installation
+      - Theater or performance
+      - Product launch
+      - Private event
+      - Other
+      required: true
+    - id: 7
+      name: venue
+      label: Venue Name and Address
+      hint: Where the event and projection setup will take place.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: event_date
+      label: Event Date
+      hint: The date of the event itself.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: setup_start_date
+      label: Setup Start Date
+      hint: Optional — the earliest date our crew can begin setup.
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: venue_conditions
+      label: Venue Conditions
+      hint: Select everything that applies to the venue and setup site.
+      type: select_multiple
+      options:
+      - Indoor
+      - Outdoor
+      - Covered outdoor
+      - Power supply available
+      - Rigging or height access available
+      - Access limited to specific hours
+      required: false
+    - id: 11
+      name: projection_surface
+      label: Projection Surface
+      hint: What surface will the content be projected onto?
+      type: select_one
+      options:
+      - Building facade
+      - Stage backdrop
+      - Floor
+      - Interior wall
+      - Other
+      required: true
+    - id: 12
+      name: surface_details
+      label: Surface Details
+      hint: Approximate size, material, and color of the surface.
       type: text
       options: []
       required: false
-    - id: 6
-      name: projection_mapping_booking_form
-      label: Projection Mapping Booking Form
-      hint: null
+    - id: 13
+      name: content_type
+      label: Content to Project
+      hint: What kind of content will be shown?
+      type: select_multiple
+      options:
+      - Animated graphics
+      - Brand logos
+      - Video footage
+      - Live VJ mixing
+      - Still images
+      - Other
+      required: true
+    - id: 14
+      name: projector_count
+      label: Approximate Number of Projectors
+      hint: Your estimate, or choose "Not sure" and we will advise.
+      type: select_one
+      options:
+      - '1'
+      - '2'
+      - 3 to 5
+      - 6 or more
+      - Not sure
+      required: false
+    - id: 15
+      name: expected_audience
+      label: Expected Audience Size
+      hint: How many people do you expect to see the projection?
+      type: select_one
+      options:
+      - Under 100
+      - 100 to 500
+      - 500 to 2000
+      - Over 2000
+      required: false
+    - id: 16
+      name: budget_range
+      label: Budget Range
+      hint: Helps us tailor a realistic proposal.
+      type: select_one
+      options:
+      - Under $5,000
+      - $5,000 to $15,000
+      - $15,000 to $50,000
+      - Over $50,000
+      - Discuss with us
+      required: false
+    - id: 17
+      name: project_description
+      label: Project Description
+      hint: Describe what you want to project, where, and the overall goal.
+      type: text
+      options: []
+      required: true
+    - id: 18
+      name: technical_constraints
+      label: Technical Constraints or Notes
+      hint: Optional — power limits, sound restrictions, access times, or other constraints.
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: how_heard
+      label: How Did You Find Us
+      hint: Optional — helps us understand what works.
+      type: select_one
+      options:
+      - Web search
+      - Referral
+      - Social media
+      - Event seen in person
+      - Other
+      required: false
+    - id: 20
+      name: preferred_contact_time
+      label: Preferred Contact Time
+      hint: Optional — when is a good time to reach you?
       type: text
       options: []
       required: false

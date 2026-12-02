@@ -1,100 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: vendor_compliance_verification_form
+    title: Vendor Compliance Verification Form
     pages:
     - id: 1
       name: vendor_name
-      label: vendor_name
-      hint: null
+      label: Vendor Name
+      hint: The legal name of the vendor being verified.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: company_name
-      label: company_name
-      hint: null
+      label: Company Name
+      hint: The company or organization the vendor represents, if different from the vendor name.
       type: text
       options: []
       required: false
     - id: 3
       name: contact_name
-      label: contact_name
-      hint: null
+      label: Contact Name
+      hint: The name of the person responsible for this vendor account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Contact Email
+      hint: An email where the vendor contact can be reached.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: phone
-      hint: null
+      label: Contact Phone
+      hint: A phone number where the vendor contact can be reached.
       type: text
       options: []
       required: false
     - id: 6
       name: address
-      label: address
-      hint: null
+      label: Business Address
+      hint: The vendor's business address as shown on its registration documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: regulatory_standard
-      label: regulatory_standard
-      hint: null
-      type: select_one
-      options:
-      - Standard 1
-      - Standard 2
-      - Standard 3
-      - Standard 4
-      required: false
-    - id: 8
       name: vendor_type
-      label: vendor_type
-      hint: null
+      label: Vendor Type
+      hint: Select the type of vendor being verified.
       type: select_multiple
       options:
-      - type 1
-      - type 2
-      - type 3
-      - type 4
-      required: false
+      - Supplier
+      - Contractor
+      - Consultant
+      - Service Provider
+      - Distributor
+      required: true
+    - id: 8
+      name: regulatory_standard
+      label: Compliance Standard
+      hint: Choose the standard this verification covers.
+      type: select_one
+      options:
+      - ISO 9001
+      - SOC 2
+      - GDPR
+      - HIPAA
+      - Other
+      required: true
     - id: 9
       name: verification_date
       label: Verification Date
-      hint: null
+      hint: The date this compliance check was completed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: verification_status
       label: Verification Status
-      hint: null
+      hint: Choose the current status of this verification.
       type: select_one
       options:
       - Not Verified
       - Verified
       - Pending
-      required: false
+      - Failed
+      required: true
     - id: 11
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: verification_notes
+      label: Verification Notes
+      hint: Add any notes about the evidence reviewed or the results.
+      type: text
       options: []
       required: false
     - id: 12
       name: submitted_by
       label: Submitted By
-      hint: null
+      hint: The name of the person submitting this verification.
       type: text
       options: []
-      required: false
+      required: true

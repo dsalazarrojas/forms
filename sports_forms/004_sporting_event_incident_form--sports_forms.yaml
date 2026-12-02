@@ -4,185 +4,157 @@ inputSchema:
     title: Sporting Event Incident Form
     pages:
     - id: 1
-      name: incident_details
-      label: Incident Details
-      hint: null
+      name: reporter_name
+      label: Name of the person completing this report
+      hint: The name of the staff member, volunteer, or official filing the incident report.
       type: text
       options: []
       required: true
     - id: 2
-      name: incident_location
-      label: incident location
-      hint: null
-      type: text
-      options: []
+      name: reporter_role
+      label: Your role at the event
+      hint: Choose the role that best matches how you were involved in the event.
+      type: select_one
+      options:
+      - Event organizer
+      - Volunteer
+      - Referee or official
+      - Medical or first aid staff
+      - Security
+      - Spectator
+      - Other
       required: true
     - id: 3
-      name: incident_date
-      label: incident date
-      hint: null
-      type: date
-      options: []
+      name: event_type
+      label: What type of incident occurred?
+      hint: Select the category that best describes the event you are reporting.
+      type: select_one
+      options:
+      - Injury
+      - Medical incident
+      - Altercation or dispute
+      - Equipment or facility issue
+      - Theft or damage
+      - Weather-related
+      - Other
       required: true
     - id: 4
-      name: incident_time
-      label: incident time
-      hint: null
-      type: time
+      name: incident_location
+      label: Where did the incident happen?
+      hint: Name the field, court, stand, changing room, or specific venue area. Include a nearby landmark if possible.
+      type: text
       options: []
       required: true
     - id: 5
-      name: incident_description
-      label: incident description
-      hint: null
-      type: text
+      name: incident_date
+      label: Date of the incident
+      hint: The day the incident happened.
+      type: date
       options: []
       required: true
     - id: 6
-      name: incident_severity
-      label: incident severity
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: incident_time
+      label: Time of the incident
+      hint: The approximate time the incident happened.
+      type: time
+      options: []
       required: true
     - id: 7
-      name: incident_status
-      label: incident status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: incident_description
+      label: Describe what happened
+      hint: Write a factual account in chronological order, including what led up to the incident and what happened afterward.
+      type: text
+      options: []
       required: true
     - id: 8
-      name: incident_resolution
-      label: incident resolution
-      hint: null
-      type: text
-      options: []
+      name: incident_severity
+      label: How severe was the incident?
+      hint: Use your best judgment, and describe it as you saw it. Upgrade the severity if the situation changes.
+      type: select_one
+      options:
+      - Minor
+      - Moderate
+      - Severe
+      - Emergency
       required: true
     - id: 9
-      name: incident_reporter
-      label: incident reporter
-      hint: null
+      name: people_involved
+      label: Who was involved?
+      hint: Names of the players, participants, or spectators involved, if known.
       type: text
-      options: []
-      required: true
-    - id: 10
-      name: incident_notes
-      label: incident notes
-      hint: null
-      type: note
       options: []
       required: false
+    - id: 10
+      name: injuries_involved
+      label: Were any injuries involved?
+      hint: Choose No if no one was injured, or the option that matches what happened.
+      type: select_one
+      options:
+      - No injuries
+      - Minor injuries
+      - Serious injuries
+      - Uncertain
+      required: true
     - id: 11
-      name: incident_followup
-      label: follow-up information
-      hint: null
-      type: text
-      options: []
+      name: first_aid_provided
+      label: Was first aid or medical care provided?
+      hint: Record the level of care given so the follow-up team knows what happened.
+      type: select_one
+      options:
+      - No care needed
+      - First aid at the venue
+      - Event medical staff attended
+      - Taken to a hospital or emergency care
       required: false
     - id: 12
-      name: incident_safety_improvements
-      label: safety improvements
-      hint: null
+      name: witnesses
+      label: Names of witnesses
+      hint: Anyone who saw the incident and could be asked about it later, separated by commas.
       type: text
       options: []
       required: false
     - id: 13
-      name: incident_recommendations
-      label: incident recommendations
-      hint: null
+      name: property_damage
+      label: Damage to equipment or facilities
+      hint: Describe any damage to venue property, equipment, or personal belongings and estimate the cost if known.
       type: text
       options: []
       required: false
     - id: 14
-      name: incident_investigation_status
-      label: incident investigation status
-      hint: null
+      name: immediate_actions
+      label: Actions taken right away
+      hint: What you or others did at the scene, such as stopping play, evacuating an area, or calling medical staff.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: incident_status
+      label: What is the current status of this incident?
+      hint: Open while it is being handled, Under investigation if a review is needed, or Resolved when handled.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
-    - id: 15
-      name: incident_closed_date
-      label: incident closed date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Open
+      - Under investigation
+      - Resolved
+      required: true
     - id: 16
-      name: incident_closed_time
-      label: incident closed time
-      hint: null
-      type: time
+      name: follow_up_actions
+      label: Recommended follow-up actions
+      hint: Any repairs, paperwork, safety checks, or communication still outstanding.
+      type: text
       options: []
       required: false
     - id: 17
-      name: incident_followers
-      label: incident followers
-      hint: null
+      name: safety_improvements
+      label: Suggested safety improvements
+      hint: Changes to the venue, equipment, or procedures that could prevent a similar incident.
       type: text
       options: []
       required: false
     - id: 18
-      name: incident_investigators
-      label: incident investigators
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: incident_victims
-      label: incident victims
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: incident_injuries
-      label: incident injuries
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: incident_damages
-      label: incident damages
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: incident_investigation_notes
-      label: incident investigation notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: incident_investigation_status
-      label: incident investigation status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 24
-      name: incident_followers
-      label: incident followers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: incident_investigation_notes
-      label: incident investigation notes
-      hint: null
+      name: additional_notes
+      label: Additional notes
+      hint: Anything else that is relevant, including photos or file references if you have them.
       type: note
       options: []
       required: false

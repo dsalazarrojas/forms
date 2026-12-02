@@ -1,134 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: <string>
+    title: Finger Windows Reading Assessment
     pages:
     - id: 1
-      name: participant_name
-      label: Participant Name
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Full name of the student being assessed
       type: text
       options: []
       required: true
     - id: 2
-      name: evaluator_notes
-      label: Evaluator Notes
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: participant_performance
-      label: Participant Performance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: participant_performance_rating
-      label: Participant Performance Rating
-      hint: null
-      type: select_one
-      options:
-      - Good
-      - Fair
-      required: true
-    - id: 5
-      name: participant_comments
-      label: Participant Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: evaluator_comments
-      label: Evaluator Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: participant_date
-      label: Participant Date
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Date this finger windows assessment was conducted
       type: date
       options: []
       required: true
-    - id: 8
-      name: participant_time
-      label: Participant Time
-      hint: null
+    - id: 3
+      name: assessor_name
+      label: Assessor Name
+      hint: Name of the teacher or specialist administering the assessment
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: grade_level
+      label: Grade or Reading Level
+      hint: e.g., Grade 2, Early Reader, Grade 4
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: text_used
+      label: Text or Passage Used
+      hint: Title and level of the passage read with finger windows
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: accuracy_rating
+      label: Reading Accuracy
+      hint: How accurately the student tracked and read words through the windows
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Emerging - Frequent errors, needs modeling
+      - Developing - Some errors, self-corrects with prompting
+      - Proficient - Reads accurately with occasional self-correction
+      - Advanced - Reads accurately and fluently
+      required: true
+    - id: 7
+      name: fluency_rating
+      label: Reading Fluency
+      hint: Pace, phrasing, and smoothness while using the tool
+      type: select_one
+      options:
+      - Emerging - Word by word, frequent pauses
+      - Developing - Some phrasing, uneven pace
+      - Proficient - Mostly smooth with appropriate phrasing
+      - Advanced - Fluent and well-paced
+      required: true
+    - id: 8
+      name: comprehension_rating
+      label: Reading Comprehension
+      hint: Understanding demonstrated after reading the passage
+      type: select_one
+      options:
+      - Emerging - Little recall without support
+      - Developing - Recalls main ideas with prompting
+      - Proficient - Retells key details independently
+      - Advanced - Summarizes and makes connections
+      required: true
     - id: 9
-      name: participant_duration
-      label: Participant Duration
-      hint: null
-      type: number
-      options: []
+      name: use_of_tool
+      label: Use of Finger Windows Tool
+      hint: How independently and effectively the student used the finger windows
+      type: select_one
+      options:
+      - Needs Full Support - Requires hand-over-hand guidance
+      - Needs Some Support - Requires verbal prompts
+      - Independent - Uses tool correctly on own
+      - Self-Directed - Adjusts tool strategically for difficult words
       required: true
     - id: 10
-      name: participant_score
-      label: Participant Score
-      hint: null
+      name: words_correct_per_minute
+      label: Words Correct Per Minute (WCPM)
+      hint: Number of words read correctly in one minute, if measured
       type: number
       options: []
-      required: true
+      required: false
     - id: 11
-      name: participant_score_2
-      label: Participant Score 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: evaluator_agreement
-      label: Evaluator Agreement
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 13
-      name: evaluator_disagreement
-      label: Evaluator Disagreement
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 14
-      name: evaluator_comments
-      label: Evaluator Comments
-      hint: null
+      name: observed_strengths
+      label: Observed Strengths
+      hint: What the student did well during this assessment
       type: text
       options: []
       required: false
-    - id: 15
-      name: participant_rating_score
-      label: Participant Rating Score
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 16
-      name: participant_rating_score_2
-      label: Participant Rating Score 2
-      hint: null
-      type: number
+    - id: 12
+      name: areas_for_support
+      label: Areas for Additional Support
+      hint: Skills or strategies to practice next
+      type: text
       options: []
       required: false
-    - id: 17
-      name: prophets_score
-      label: Prophets Score
-      hint: null
-      type: number
+    - id: 13
+      name: next_steps
+      label: Next Steps and Recommendations
+      hint: Instructional next steps, e.g., continue with tool, increase text level
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: assessor_comments
+      label: Additional Assessor Comments
+      hint: Any other observations about engagement, confidence, or behavior
+      type: text
       options: []
       required: false

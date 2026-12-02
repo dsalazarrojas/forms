@@ -1,105 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_equipment_inspection_checklist_form
+    title: Industrial Equipment Inspection Checklist Form
     pages:
     - id: 1
-      name: general_info
-      label: General Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
       name: inspection_date
       label: Inspection Date
-      hint: null
+      hint: Date the inspection was performed.
       type: date
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: inspector_name
       label: Inspector Name
-      hint: null
+      hint: Full name of the person who performed the inspection.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: equipment_name
+      label: Equipment Name or ID
+      hint: Name, asset tag, or serial number of the equipment.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: location
-      label: Location
-      hint: null
+      name: equipment_location
+      label: Equipment Location
+      hint: Building, line, or area where the equipment is installed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: equipment_description
-      label: Equipment Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: inspection_type
       label: Inspection Type
-      hint: null
+      hint: Choose the type of inspection you are performing.
       type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      required: false
+      - Daily Check
+      - Weekly Check
+      - Monthly Check
+      - Quarterly Audit
+      - Annual Certification
+      required: true
+    - id: 6
+      name: overall_condition
+      label: Overall Equipment Condition
+      hint: Your overall assessment after completing the checklist.
+      type: select_one
+      options:
+      - Pass — Safe to Operate
+      - Pass with Minor Issues
+      - Fail — Do Not Operate
+      required: true
     - id: 7
-      name: inspection_frequency
-      label: Inspection Frequency
-      hint: null
-      type: select_multiple
+      name: safety_guards
+      label: Safety Guards and Shields in Place
+      hint: Check that all guards and shields are present and secure.
+      type: select_one
       options:
-      - Daily
-      - Weekly
-      - Monthly
-      - Quarterly
-      - Semi-Annually
-      - Annually
-      required: false
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
     - id: 8
-      name: safety_hazards
-      label: Safety Hazards
-      hint: null
-      type: select_multiple
+      name: emergency_stop
+      label: Emergency Stop Functions Correctly
+      hint: Test the e-stop and confirm it halts operation.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
     - id: 9
-      name: functionality
-      label: Functionality
-      hint: null
-      type: select_multiple
+      name: lubrication
+      label: Lubrication and Fluid Levels
+      hint: Oil, coolant, or hydraulic levels within marked range.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
     - id: 10
+      name: electrical_condition
+      label: Electrical Connections and Wiring
+      hint: No exposed wires, loose connections, or signs of overheating.
+      type: select_one
+      options:
+      - Pass
+      - Fail
+      - Not Applicable
+      required: true
+    - id: 11
       name: maintenance_status
       label: Maintenance Status
-      hint: null
-      type: select_multiple
+      hint: Current maintenance standing for this equipment.
+      type: select_one
       options:
-      - Up-to-Date
+      - Up to Date
       - Due for Maintenance
-      - Overdue
-      required: false
-    - id: 11
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Overdue — Schedule Immediately
+      required: true
     - id: 12
-      name: signatures
-      label: Signatures
-      hint: null
+      name: hazards_found
+      label: Hazards or Defects Found
+      hint: Describe any hazards, damage, or unusual readings observed.
       type: text
       options: []
       required: false
+    - id: 13
+      name: corrective_action
+      label: Corrective Action Required
+      hint: What needs to be done, by whom, and by when?
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: inspector_signature
+      label: Inspector Signature
+      hint: Type your full name to confirm this inspection was completed accurately.
+      type: text
+      options: []
+      required: true

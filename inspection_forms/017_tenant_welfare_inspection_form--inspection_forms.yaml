@@ -4,189 +4,116 @@ inputSchema:
     title: Tenant Welfare Inspection Form
     pages:
     - id: 1
-      name: tenant_welfare_inspection_form_page_1
-      label: rental_unit_conditions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: welfare_visits
-      label: tenant_welfare_visits
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: date_of_last_inspection
-      label: date_of_last_inspection
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: findings
-      label: findings
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the person completing the inspection.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: inspection_date
+      label: Inspection Date
+      hint: Select the date the inspection takes place.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: property_address
+      label: Property Address And Unit
+      hint: Enter the address and unit number of the property being inspected.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: tenant_name
+      label: Tenant Name
+      hint: Enter the name of the tenant who lives at the property.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: action_planned
-      label: action_planned
-      hint: null
+      name: property_condition
+      label: Property Condition
+      hint: Select the overall condition of the property at the time of inspection.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Good
+      - Fair
+      - Needs Repair
+      - Poor
+      required: true
     - id: 6
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
+      name: reported_issues
+      label: Reported Issues
+      hint: Select any maintenance or safety issues found during the inspection.
+      type: select_multiple
+      options:
+      - Plumbing
+      - Electrical
+      - Heating
+      - Mould Or Damp
+      - Security
+      - Appliances
+      - Other
       required: false
     - id: 7
-      name: next_inspection_date
-      label: next_inspection_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: welfare_concern_level
+      label: Welfare Concern Level
+      hint: Select the level of welfare concern observed for the tenant.
+      type: select_one
+      options:
+      - None
+      - Minor Concern
+      - Significant Concern
+      - Urgent Concern
+      required: true
     - id: 8
-      name: completed
-      label: completed
-      hint: null
+      name: welfare_concerns_description
+      label: Welfare Concerns Description
+      hint: Describe any welfare concerns observed, such as the tenant's health, safety, or wellbeing.
       type: text
       options: []
       required: false
     - id: 9
-      name: comments
-      label: comments2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: follow_up_actions
-      label: follow_up_actions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: follow_up_date
-      label: follow_up_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 12
-      name: follow_up_status
-      label: follow_up_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 13
-      name: next_follow_up_date
-      label: next_follow_up_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 14
-      name: next_follow_up_status
-      label: next_follow_up_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 15
-      name: follow_up_comments
-      label: follow_up_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: follow_up_completed
-      label: follow_up_completed
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: follow_up_comments
-      label: follow_up_comments2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: follow_up_status_comments
-      label: follow_up_status_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: tenant_id
-      label: tenant_id
-      hint: null
+      name: tenant_present
+      label: Tenant Present
+      hint: Select whether the tenant was present and spoke with the inspector.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 20
-      name: property_id
-      label: property_id
-      hint: null
+      - Not Available
+      required: true
+    - id: 10
+      name: action_required
+      label: Action Required
+      hint: Select the type of action needed following this inspection.
+      type: select_one
+      options:
+      - No Action
+      - Schedule Repair
+      - Schedule Follow-Up Visit
+      - Refer To Support Services
+      - Emergency Response
+      required: true
+    - id: 11
+      name: actions_planned
+      label: Actions Planned
+      hint: Describe the specific actions or repairs planned as a result of the inspection.
       type: text
       options: []
       required: false
-    - id: 21
-      name: completed_by
-      label: completed_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: date_completed
-      label: date_completed
-      hint: null
+    - id: 12
+      name: follow_up_date
+      label: Next Follow-Up Date
+      hint: Select the date for the next visit or repair check, if scheduled.
       type: date
       options: []
       required: false
-    - id: 23
+    - id: 13
       name: comments
-      label: comments3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: next_visit_status
-      label: next_visit_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 25
-      name: next_visit_comments
-      label: next_visit_comments
-      hint: null
+      label: Comments
+      hint: Add any additional observations or notes about the inspection.
       type: text
       options: []
       required: false

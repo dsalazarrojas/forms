@@ -1,92 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: lead-generation-agreement-form
+    title: Lead Generation Agreement Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
-      label: last_name
-      hint: null
+      label: Last Name
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: company
       label: Company
-      hint: null
+      hint: Your company or business name, if this is a business inquiry.
       type: text
       options: []
       required: false
     - id: 4
-      name: agreement_terms
-      label: Agreement Terms
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Email address for the sales team to reach you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: lead_generation_agreement_form_comments
-      label: Lead Generation Agreement Form Comments
-      hint: null
+      name: phone
+      label: Phone
+      hint: Phone number for the sales team to reach you.
       type: text
       options: []
       required: false
     - id: 6
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: agreement_terms
+      label: Agreement Terms
+      hint: Specific conditions or requirements your organization needs for a lead generation agreement.
+      type: text
       options: []
       required: false
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
+      name: comments
+      label: Comments
+      hint: Any additional information for the sales team.
       type: text
       options: []
       required: false
     - id: 8
       name: date
-      label: Date
-      hint: null
+      label: Available Date
+      hint: The date you are available to discuss the agreement.
       type: date
       options: []
       required: false
     - id: 9
       name: time
-      label: Time
-      hint: null
+      label: Available Time
+      hint: The time you are available to discuss the agreement.
       type: time
       options: []
       required: false
     - id: 10
-      name: lead_generation_agreement_form_terms
-      label: Lead Generation Agreement Form Terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: lead_generation_agreement_form_status
-      label: Lead Generation Agreement Form Status
-      hint: null
+      name: status
+      label: Agreement Status
+      hint: Current status of the lead, for internal tracking.
       type: select_one
       options:
-      - Lead Generation Agreement Form Status 1
-      - Lead Generation Agreement Form Status 2
-      - Lead Generation Agreement Form Status 3
-      required: false
-    - id: 12
-      name: lead_generation_agreement_form_comments
-      label: Lead Generation Agreement Form Comments
-      hint: null
-      type: text
-      options: []
+      - New
+      - In Discussion
+      - Agreed
+      - Declined
       required: false

@@ -1,61 +1,34 @@
-# seasonal_marina_reservation_application - Help Guide
+# Seasonal Marina Berth Reservation Application
+
 ## Purpose
-This form is designed for users to submit a seasonal marina reservation application. The form gathers information about the user's vessel, their preferred dates for reservation, and other details related to their request.
+
+This form is for boat owners applying for a seasonal berth at a marina. It is used by the applicant to request dockage for a defined season and by the marina office to assess vessel dimensions, season, and insurance readiness. The form collects applicant contact, vessel details, and preferred season and start date.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1. Fill in the required fields:
-	* `seasonal_marina_reservation_form`
-	* `vessel_details`
-	* `preferred_dates`
-	* `contact_person`
-	* `contact_info`
-	* `marina_details`
-2. Answer questions about your vessel:
-	* `vessel_type`
-	* `vessel_size`
-	* `vessel_length`
-	* `vessel_width`
-	* `vessel_draft`
-	* `vessel_material`
-	* `vessel_deck_material`
-	* `vessel_superstructure_material`
-3. Indicate your vessel usage and preferences:
-	* `vessel_use`
-	* `vessel_type_of_vessel`
-	* `vessel_hull_material`
-	* `season`
-	* `berth_request_type`
-	* `slip_length`
-	* `slip_width`
-	* `slip_type`
-	* `slip_size`
+Provide your name, email, and phone as the vessel owner or representative. Enter your vessel name, type, length overall, beam, and draft (beam and draft if known). Choose the season you are applying for, indicate your preferred start date and any berth preference, and confirm your insurance status before submitting.
 
 ## Field-by-Field Explanation
 
-* **seasonal_marina_reservation_form**: This is the main field for entering your seasonal marina reservation application.
-* **vessel_details**: Provide a brief description of your vessel, including its type, size, and other relevant details.
-* **preferred_dates**: Choose your preferred dates for the marina reservation.
-* **contact_person**: Enter your name and contact information.
-* **contact_info**: Provide additional contact information, such as phone number and email.
-* **marina_details**: Describe the marina facilities you need or prefer.
-* **vessel_type**: Choose the type of vessel you have.
-* **vessel_size**: Indicate the size of your vessel.
-* **vessel_length**: Choose the length of your vessel.
-* **vessel_width**: Choose the width of your vessel.
-* **vessel_draft**: Indicate if your vessel has a draft.
-* **vessel_material**: Choose the material of your vessel's hull.
-* **vessel_deck_material**: Choose the material of your vessel's deck.
-* **vessel_superstructure_material**: Choose the material of your vessel's superstructure.
-* **vessel_use**: Indicate the type of use for your vessel (e.g., recreational, commercial, etc.).
-* **vessel_type_of_vessel**: Choose the type of vessel you have (e.g., sailboat, powerboat, etc.).
-* **vessel_hull_material**: Choose the material of your vessel's hull.
-* **season**: Choose the season you prefer for your marina reservation.
-* **berth_request_type**: Choose the type of berth you require (e.g., fixed, floating, etc.).
-* **slip_length**: Choose the length of your vessel's slip.
-* **slip_width**: Choose the width of your vessel's slip.
-* **slip_type**: Choose the type of slip you require (e.g., fixed, floating, etc.).
-* **slip_size**: Choose the size of your vessel's slip.
-* **vessel_use**: Indicate the type of use for your vessel (e.g., recreational, commercial, etc.).
+* **Applicant Name** (text, required): Owner or authorized representative requesting the berth.
+* **Email** (email, required): For assignment, waitlist, and billing correspondence.
+* **Phone** (phone, required): For urgent marina contact on assignment or weather holds.
+* **Vessel Name** (text, required): Registered name of the vessel.
+* **Vessel Type** (select_one, required): Sailboat, Motorboat, Yacht, Catamaran, or Other.
+* **Vessel Length Overall** (number, required): Overall length in feet, including bowsprit or swim platform if they extend beyond the hull.
+* **Vessel Beam** (number, optional): Width at widest point in feet.
+* **Vessel Draft** (number, optional): Draft at full load in feet; important for shallow slips.
+* **Season Requested** (select_one, required): Spring, Summer, Fall, Winter, or Full Year.
+* **Preferred Start Date** (date, required): Earliest date you would like to occupy the berth.
+* **Berth Preference** (text, optional): Preferred berth size, dock, or location, if any.
+* **Insurance Confirmation** (select_one, required): Whether the vessel is currently insured for liability or will be before occupancy.
+* **Additional Notes** (text, optional): Liveaboard status, power needs (30A/50A), or other requirements.
+
+## Before Publishing
+
+Map season definitions, berth sizes, and fee tiers to your marina's actual tariff and contract terms, and link to your marina rules, insurance minimums, and waitlist policy near the form. State clearly that this is an application, not a guaranteed assignment — berth allocation depends on availability, vessel fit, and signed contract and payment. Vessel dimensions and insurance information are sensitive operational data; restrict access to marina staff and retain per your moorage records policy.
+
+## Tips
+
+* Measure length overall accurately; an undersized berth request can cause reassignment.
+* Apply early for peak summer; note alternate seasons you would accept in Additional Notes.

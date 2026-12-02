@@ -1,127 +1,153 @@
 inputSchema:
   type: object
   properties:
-    title: Screen For Child Anxiety Related Disorders 2
+    title: Child Anxiety Screening Questionnaire
     pages:
     - id: 1
-      name: child_anxiety_disorder_checklist
-      label: child_anxiety_disorder_checklist
-      hint: null
+      name: intro
+      label: About This Questionnaire
+      hint: This questionnaire lists common signs of anxiety in children and teens. Answer each item about the child's behavior over the past two weeks.
       type: note
       options: []
       required: false
     - id: 2
-      name: child_anxiety_disorder_checklist
-      label: has_child_anxiety
-      hint: null
+      name: child_name
+      label: Child's Name
+      hint: Enter the full name of the child being screened.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: reporter_name
+      label: Your Name
+      hint: Enter your name so the results can be matched to you as the parent, caregiver, or staff member completing this form.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: child_age
+      label: Child's Age
+      hint: Enter the child's age in years.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: general_signs
+      label: General Signs of Anxiety
+      hint: Have you noticed overall signs that the child may be anxious?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 6
+      name: difficulty_focusing
+      label: Trouble Focusing
+      hint: Does the child find it hard to concentrate or stay on task?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 3
-      name: child_anxiety_disorder_checklist_0
-      label: difficulty_focusing
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: child_anxiety_disorder_checklist_0
-      label: fear_of_social_situations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: child_anxiety_disorder_checklist_1
-      label: fear_of_unknowns
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: child_anxiety_disorder_checklist_2
-      label: fear_of_loss_or_panic
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 7
-      name: child_anxiety_disorder_checklist_3
-      label: difficulty_sleeping
-      hint: null
-      type: select_multiple
+      name: fear_of_social_situations
+      label: Fear of Social Situations
+      hint: Does the child feel anxious about or avoid social settings such as parties, school events, or talking to peers?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 8
-      name: child_anxiety_disorder_checklist_4
-      label: difficulty_feeling_safe
-      hint: null
-      type: select_multiple
+      name: fear_of_unknowns
+      label: Fear of the Unknown
+      hint: Does the child worry a lot about unexpected or uncertain situations?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 9
-      name: child_anxiety_disorder_checklist_5
-      label: difficulty_controlling_emotions
-      hint: null
-      type: select_multiple
+      name: fear_of_loss_or_panic
+      label: Fear of Loss or Panic
+      hint: Does the child show fear of losing control, or signs of panic such as a racing heart or shortness of breath?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 10
-      name: child_anxiety_disorder_checklist_6
-      label: difficulty_regulating_emotions
-      hint: null
-      type: select_multiple
+      name: difficulty_sleeping
+      label: Trouble Sleeping
+      hint: Does the child have difficulty falling asleep, staying asleep, or experience nightmares?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 11
-      name: child_anxiety_disorder_checklist_7
-      label: fear_of_mis
-      hint: null
-      type: select_multiple
+      name: difficulty_feeling_safe
+      label: Difficulty Feeling Safe
+      hint: Does the child worry about their physical or emotional safety?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 12
-      name: child_anxiety_disorder_checklist_8
-      label: fear_of_social_situations_0
-      hint: null
-      type: select_multiple
+      name: difficulty_controlling_emotions
+      label: Difficulty Controlling Emotions
+      hint: Does the child have frequent mood swings or trouble managing strong emotions?
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 13
-      name: child_anxiety_disorder_checklist_9
-      label: anxiety_disorder
-      hint: null
+      name: fear_of_mistakes
+      label: Fear of Making Mistakes
+      hint: Is the child overly worried about making mistakes or being criticized?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 14
-      name: screen_for_child_anxiety_related_disorders_2_notes
-      label: screen_for_child_anxiety_related_disorders_2_notes
-      hint: null
-      type: note
+      name: signs_frequency
+      label: How Often Signs Appear
+      hint: Roughly how often do the signs above occur?
+      type: select_one
+      options:
+      - Less Than Once a Week
+      - Several Times a Week
+      - Most Days
+      - Daily
+      required: false
+    - id: 15
+      name: signs_duration
+      label: How Long Signs Have Been Present
+      hint: How long have these signs been noticeable?
+      type: select_one
+      options:
+      - Under 1 Month
+      - 1 to 3 Months
+      - Over 3 Months
+      required: false
+    - id: 16
+      name: impact_on_daily_life
+      label: Impact on Daily Life
+      hint: How much do these signs affect school, home, or friendships?
+      type: select_one
+      options:
+      - No Impact
+      - Mild Impact
+      - Moderate Impact
+      - Severe Impact
+      required: false
+    - id: 17
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other observations about the child's behavior or symptoms that were not covered above.
+      type: text
       options: []
       required: false

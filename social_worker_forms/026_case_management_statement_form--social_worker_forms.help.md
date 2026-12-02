@@ -1,5 +1,3 @@
-# <thinking>...The form is designed to collect information about an individual's case management, including essential case information, status updates, and progress assessment. It aims to provide a comprehensive overview of the case's status, challenges, and next steps. This form should not be used for duplicate or unnecessary entries. Ensure to fill it out accurately and completely, especially considering sensitive client information.
-
 # Case Management Statement Form - Help Guide
 ## Purpose
 The Case Management Statement Form is designed to collect information about an individual's case management. This form provides a framework for caseworkers to report on the status of their cases, including client interactions, progress updates, and any challenges or issues encountered.
@@ -109,3 +107,9 @@ The Case Management Statement Form is designed to collect information about an i
 	+ Yes - pending review
 	+ Yes - completed
 	+ No - not required
+
+## Before Publishing
+* This form captures sensitive client information, including health, mental health, and substance-abuse needs. Confirm that completed forms are stored in your agency's secure case-management system, accessible only to staff with a need to know, and that retention follows your agency's records policy.
+* The Risk Status and Safety Concerns fields support case assessment but are not a clinical or forensic evaluation. If a case is rated "Critical risk - immediate danger," make sure your local procedure for emergency escalation is documented and shared with the caseworker before this form is used.
+* Verify that the Supervisor Review field matches your actual oversight workflow, and that responses trigger the review process you intend rather than just being recorded.
+* Do not share individual completed forms outside your agency's secure channels. The form itself does not satisfy any particular confidentiality, legal, or reporting requirement, so have a supervisor confirm what your jurisdiction requires before relying on it.

@@ -1,30 +1,30 @@
 # Employee Exit Communication Form - Help Guide
+
 ## Purpose
-The Employee Exit Communication Form is used to gather information about an employee's departure from the company, including the reason for their exit, feedback, and suggestions for improvement.
+This form lets a departing employee share the reason they are leaving and give feedback about their time with the company. The person resigning or leaving fills it out, and HR reviews the response to understand retention issues and improve the workplace. The form collects the employee's name, department, exit date, reason for leaving, and open-ended feedback about their experience.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter the employee's ID number in the "employee_id" field.
-2. In the "reason_for_departure" field, enter a brief description of why the employee is leaving the company.
-3. If you have any feedback about their time with the company, enter it in the "feedback" field.
-4. If you have any suggestions for improvements that the company could make, enter them in the "suggestions_for_improvement" field.
-5. If you have any open-ended questions or comments, enter them in the "open_ended_questions" field.
-6. In the "next_steps" field, describe what the employee plans to do next.
-7. Repeat the employee's ID number in the "employee_id" field for verification purposes.
-8. Finally, enter the date of their last day of work in the "exit_date" field.
+1. Enter your full name and the department and job title you worked in.
+2. Provide your last day of work and select the main reason you are leaving.
+3. Add any detail, feedback, or suggestions you are comfortable sharing.
+4. Confirm that HR may review your response, then submit.
 
 ## Field-by-Field Explanation
-* **employee_id** (`employee_id`, number, required): Enter the employee's ID number to identify them in our system.
-* **reason_for_departure** (`reason_for_departure`, text, optional): Explain why the employee is leaving the company.
-* **feedback** (`feedback`, text, optional): Share any feedback you have about their time with the company.
-* **suggestions_for_improvement** (`suggestions_for_improvement`, text, optional): Suggest any improvements that the company could make.
-* **open_ended_questions** (`open_ended_questions`, text, optional): Share any open-ended questions or comments.
-* **next_steps** (`next_steps`, text, optional): Describe the employee's plans for next steps.
-* **employee_id** (`employee_id`, text, optional): Repeat the employee's ID number for verification purposes.
-* **exit_date** (`exit_date`, date, optional): Enter the date of their last day of work.
+- **Full Name** (text, required): Your name, so HR can match the response to your record.
+- **Department** (select one, optional): The department you worked in.
+- **Job Title** (text, optional): Your most recent job title.
+- **Last Day of Work** (date, required): Your final scheduled workday.
+- **Reason for Leaving** (select one, required): The main reason for your departure.
+- **Reason Details** (text, optional): Any additional detail about why you are leaving.
+- **Feedback About Your Time Here** (text, optional): What went well during your time with the company.
+- **Suggestions for Improvement** (text, optional): Anything the company could do better for employees.
+- **Questions or Open Comments** (text, optional): Any other questions or comments.
+- **What Are Your Next Steps?** (text, optional): What you plan to do after leaving, if you wish to share.
+- **I Consent to HR Reviewing This Response** (select one, required): Grants HR permission to use your feedback.
 
-## Tips
-- Please ensure that you're filling out this form for the correct employee.
-- Review your answers carefully before submitting to ensure accuracy.
-- If you're unsure about any field, reach out to HR or management for guidance.
+## Before Publishing
+- Treat exit feedback as a confidential personnel record. Restrict access to HR and anyone managing the exit process, and follow your company's retention policy for employee data.
+- Make clear in any internal guidance that this form is a communication channel, not a legal release or waiver. It does not waive employment rights or release claims.
+- Let employees know whether the response is anonymous or attributed to their name; if anonymity is offered, do not collect identifying fields inconsistently.
+- Do not imply that feedback will change company policy by a certain date; frame results as input for review.
+- If you ask for health-related reasons, be aware that they may be sensitive personal data and handle them accordingly.

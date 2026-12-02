@@ -1,201 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: industrial_robust_showcase_registration
+    title: Industrial Robotics Showcase Registration Form
     pages:
     - id: 1
-      name: event_organizer_info
-      label: Event Organizer
-      hint: null
+      name: full_name
+      label: Full name
+      hint: Your full name as it should appear on your event badge.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: exhibitor_info
-      label: Exhibitor
-      hint: null
-      type: text
+      name: email
+      label: Email address
+      hint: Where we send your registration confirmation and event updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: attendee_info
-      label: Attendee
-      hint: null
+      name: phone
+      label: Phone number
+      hint: Optional number in case the event team needs to reach you.
       type: text
       options: []
       required: false
     - id: 4
+      name: organization
+      label: Organization or company
+      hint: The company or organization you represent.
+      type: text
+      options: []
+      required: true
+    - id: 5
       name: participation_type
-      label: Participation Type
-      hint: null
+      label: Participation type
+      hint: How you will take part in the showcase.
       type: select_one
       options:
+      - Attendee
       - Exhibitor
       - Sponsor
-      - Attendee
-      required: false
-    - id: 5
-      name: event_planning_info
-      label: Event Planning
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Speaker
+      required: true
     - id: 6
-      name: interests
-      label: Interests
-      hint: null
-      type: text
-      options: []
+      name: job_role
+      label: Job role
+      hint: Your role at the showcase, to help us tailor the experience.
+      type: select_one
+      options:
+      - Engineer
+      - Operations
+      - Sales
+      - Management
+      - Researcher
+      - Student
+      - Other
       required: false
     - id: 7
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: interest_areas
+      label: Areas of interest
+      hint: Select the robotics topics you most want to explore.
       type: select_multiple
       options:
-      - phone
-      - email
-      - website
-      required: false
+      - Industrial automation
+      - Collaborative robots
+      - Machine vision
+      - Mobile robots
+      - Additive manufacturing
+      - Controls and PLCs
+      - AI and machine learning
+      - Other
+      required: true
     - id: 8
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: note
+      name: showcase_days
+      label: Days attending
+      hint: Select the days you plan to attend.
+      type: select_multiple
+      options:
+      - Day 1
+      - Day 2
+      - Day 3
+      - Full event
+      required: true
+    - id: 9
+      name: company_website
+      label: Company website
+      hint: Website to list in the program if you are an exhibitor or sponsor.
+      type: text
       options: []
       required: false
-    - id: 9
-      name: confirm_participation_type
-      label: Confirm Participation Type
-      hint: null
-      type: select_one
-      options:
-      - Exhibitor
-      - Sponsor
-      - Attendee
-      required: false
     - id: 10
-      name: upload_file
-      label: Upload File
-      hint: null
+      name: products_on_display
+      label: Products or systems on display
+      hint: For exhibitors, describe the robotics products or systems you will showcase.
       type: text
       options: []
       required: false
     - id: 11
-      name: save_and_submit
-      label: Save and Submit
-      hint: null
-      type: select_multiple
-      options:
-      - Save and submit this form
-      - Cancel
+      name: special_requests
+      label: Special requests
+      hint: Accessibility needs, dietary requirements, or other accommodations.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: confirm_save_and_submit
-      label: Confirm Save and Submit
-      hint: null
+      name: event_updates_consent
+      label: Receive event updates
+      hint: Whether we may email you updates and practical details about the showcase.
       type: select_one
       options:
-      - Save and submit this form
-      - Cancel
-      required: false
+      - 'Yes, email me updates'
+      - 'No'
+      required: true
     - id: 13
-      name: confirm_participation_type
-      label: Confirm Participation Type
-      hint: null
-      type: select_one
-      options:
-      - Exhibitor
-      - Sponsor
-      - Attendee
-      required: false
-    - id: 14
-      name: contact_name
-      label: Contact Name
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Anything else the event organizers should know.
       type: text
       options: []
-      required: false
-    - id: 15
-      name: confirm_contact_name
-      label: Confirm Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: confirm_contact_info
-      label: Confirm Contact Info
-      hint: null
-      type: select_multiple
-      options:
-      - phone
-      - email
-      - website
-      required: false
-    - id: 17
-      name: contact_email
-      label: Contact E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: confirm_contact_email
-      label: Confirm Contact E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: confirm_contact_phone
-      label: Confirm Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_website
-      label: Contact Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: confirm_contact_website
-      label: Confirm Contact Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: confirm_additional_info
-      label: Confirm Additional Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: confirm_upload_file
-      label: Confirm Upload File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: confirm_save_and_submit
-      label: Confirm Save and Submit
-      hint: null
-      type: select_multiple
-      options:
-      - Save and submit this form
-      - Cancel
       required: false

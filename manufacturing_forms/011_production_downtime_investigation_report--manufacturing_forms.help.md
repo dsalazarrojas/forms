@@ -1,29 +1,41 @@
 # Production Downtime Investigation Report - Help Guide
-
 ## Purpose
-The Production Downtime Investigation Report is used to collect information about production downtime incidents, including the date and time of the incident, its duration, details, causes, and actions taken to address it. This report helps to identify potential root causes and facilitate corrective actions to prevent future incidents.
+This report records a production downtime incident in the facility so the team
+can understand what happened and prevent a repeat. It is completed by a shift
+lead, production supervisor, or maintenance engineer involved in or responding
+to the stoppage. It collects when and how long the line was down, what may
+have caused it, the production impact, and the corrective actions agreed on.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Fill out the **Incident Details** page with the relevant information about the incident.
-2. Move on to the **Incident Date** field and select or enter the date of the incident.
-3. Next, enter the **Duration** of the incident in the **Duration** field.
-4. Provide a brief description of what happened during the incident in the **Details** field.
-5. Answer the question of whether you believe the incident was caused by a **Possible Cause** in the **Possible Causes** field.
-6. Select the actual **Cause** of the incident from the list of options in the **Cause** field.
-7. Enter the actions you took to address the incident in the **Actions** field.
-8. Indicate whether you took any **Next Steps** in the **Next Steps** field.
-9. Provide a detailed explanation of the **Root Cause** of the incident in the **Root Cause** field.
+1. Enter your name and role, then the date, time, and duration of the downtime.
+2. Identify the affected department and the equipment or line involved, if known.
+3. Describe what happened in plain terms — what stopped and what was observed.
+4. Select every plausible cause in Possible Causes, and add the production impact if you have the figures.
+5. Record what was done to restart production, the corrective actions agreed on, and who owns them.
+6. Set the Investigation Status to reflect where the investigation stands today.
 
 ## Field-by-Field Explanation
+- **Reported By**: Who is filing the report and in what role.
+- **Incident Date / Incident Time**: When the downtime began.
+- **Duration of Downtime**: How long production was stopped.
+- **Department or Area Affected**: The part of the plant that was stopped.
+- **Equipment or Line Involved**: The machine, line, or system that stopped.
+- **Description of the Incident**: What happened and what was observed.
+- **Production Impact**: Units lost or delayed and any effect on customers.
+- **Possible Causes**: Every plausible cause at the time of reporting; select all that apply.
+- **Actual Cause**: The confirmed cause once the investigation identifies it.
+- **Immediate Actions Taken**: What was done to restart production.
+- **Corrective Actions Planned**: Measures agreed on to avoid a repeat.
+- **Follow-Up Owner**: Who is responsible for completing the corrective actions.
+- **Investigation Status**: Where the investigation stands, from In progress to Closed.
 
-* **Incident Details** (`incident_details`, text, optional): Enter a brief description of the incident.
-* **Incident Date** (`incident_date`, date, optional): Enter the date of the incident.
-* **Incident Time** (`incident_time`, time, optional): Enter the time of the incident.
-* **Duration** (`incident_duration`, text, optional): Enter the duration of the incident.
-* **Possible Causes** (`possible_causes`, select_multiple, optional): Answer whether you believe the incident was caused by one of the possible causes.
-* **Cause** (`actual_cause`, select_one, optional): Select the actual cause of the incident.
-* **Actions** (`actions_taken`, text, optional): Enter the actions you took to address the incident.
-* **Next Steps** (`next_steps`, select_multiple, optional): Indicate the next steps you plan to take.
-* **Root Cause** (`root_cause`, text, optional): Enter a detailed explanation of the root cause of the incident.
+## Before publishing
+Downtime reports can include details about safety incidents, proprietary
+processes, or operator performance. Before you publish this form, decide who
+should be allowed to see submissions — often plant management only — and
+avoid wording that assigns blame, since the goal is to find the root cause,
+not to single out individuals. Keep completed reports on file for the
+retention period your quality system requires; they are frequently reviewed
+during audits and continuous-improvement programs. If the downtime involved an
+injury or a serious safety hazard, follow your organization's official
+incident-reporting procedure rather than treating this form as the record.

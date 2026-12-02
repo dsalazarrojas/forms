@@ -1,31 +1,32 @@
-# join_the_wealth_building_group - Help Guide
+# Wealth Building Group Membership Application - Help Guide
+
 ## Purpose
-The "join_the_wealth_building_group" form is designed to collect information from potential members of the "Wealth Building Group" for membership purposes.
+This application is for entrepreneurs and professionals who want to join the Wealth Building Group, a peer community focused on saving habits, side businesses, debt payoff, and investing fundamentals. Applicants share their contact details, a short statement of what they want to achieve, and their agreement to the group's terms. The organizer reviews each application, matches new members to the right circle (online or local chapter), and emails meeting details on approval. The group runs on peer accountability — members share experience and encouragement, not licensed financial advice.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your member details, including your first name, last name, email, and phone number.
-2. Describe your goals for joining the group.
-3. Check the box to express your consent for membership.
-4. Optional: Provide your address, city, state, and zip code for further contact.
+1. Enter your first and last name for the member roster.
+2. Provide the email address where you want meeting links and agendas.
+3. Add a phone number if you are open to texts about schedule changes; it is optional.
+4. Include your address details only if you want mailed materials or local chapter matching.
+5. Describe your wealth-building goals for the next twelve months in a sentence or two.
+6. Read the membership terms, then select "I agree" to confirm the code of conduct and privacy consent, and submit.
 
 ## Field-by-Field Explanation
-* **Member Details** (<member_details>): This field is for your personal contact information.
-* **Goals** (<goals>): Describe your reasons for joining the Wealth Building Group.
-* **Consent** (<consent>): Check "I agree" to express your consent for membership.
-* **Member Details Email** (<member_details_email>): Enter your email address for further communication.
-* **Member Details Phone** (<member_details_phone>): Enter your phone number for further contact.
-* **Member Details First Name** (<member_details_first_name>): Enter your first name.
-* **Member Details Last Name** (<member_details_last_name>): Enter your last name.
-* **Member Details Address** (<member_details_address>): Enter your address (optional).
-* **Member Details City** (<member_details_city>): Enter your city (optional).
-* **Member Details State** (<member_details_state>): Enter your state (optional).
-* **Member Details Zip** (<member_details_zip>): Enter your zip code (optional).
-* **Goal** (<goals_goal>): Describe your goal for joining the group.
-* **Consent Consent** (<consent_consent>): Check "I agree" to express your consent for membership.
 
-## Tips
-* Make sure to fill out all required fields (indicated by "" icon).
-* Double-check your information before submitting the form.
-* If you have any issues or questions, contact [form@gic.mx](mailto:form@gic.mx).
+* **First Name** (Text): Your first name, used on the member roster and meeting introductions.
+* **Last Name** (Text): Your last name.
+* **Email Address** (Email): Where we send meeting links, agendas, and member updates.
+* **Phone Number** (Text): Optional; useful for last-minute schedule changes or small-group meetups.
+* **Street Address** (Text): Only needed if you want mailed materials or to join a local chapter meetup.
+* **City** (Text): Helps us point you toward in-person circles near you.
+* **State or Region** (Text): Your state, province, or region.
+* **ZIP or Postal Code** (Text): Used only for local chapter matching and mailed materials.
+* **Your Wealth-Building Goals** (Text): What you want to achieve in the next 12 months — saving a target amount, launching a side business, paying down debt, or investing basics.
+* **Membership Terms and Privacy Consent** (Select One): Agreement to the group code of conduct, member communications, and the understanding that discussions are peer support, not licensed financial advice.
+
+## Before Publishing
+- State plainly on the signup page that the group does not provide licensed financial, investment, tax, or legal advice, and that no specific returns or outcomes are promised — peer discussion is education and support only.
+- Publish your dues, meeting cadence, and refund policy before collecting applications so applicants know the commitment they are agreeing to.
+- Explain how member information and goal statements are shared: goals are often read aloud in small groups, so say whether submissions stay private to organizers or circulate to other members.
+- Keep the signed consent record with each membership file so you can show when and what each member agreed to.
+- If you charge for membership or promote investments in sessions, check what registration or disclosure rules apply to you before accepting payments.

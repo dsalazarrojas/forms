@@ -1,40 +1,28 @@
-The travel_itinerary_planning_form is a user-facing form designed to guide users through the process of planning a travel itinerary. It is intended for users to provide essential information about their travel plans, which can be helpful for travel agents or travel agencies in providing personalized travel suggestions or services.
-
-To complete the form, follow the instructions below:
-
-## travel_itinerary_planning_form - Help Guide
+# Travel Itinerary Planning Form - Help Guide
 
 ## Purpose
-
-The travel_itinerary_planning_form is a simple form that helps users provide information about their travel plans. It can be used by travel agents or travel agencies to get a better understanding of the user's preferences and offer tailored travel suggestions.
+This form collects the details a travel planner needs to draft a personalized itinerary. It is used by travelers requesting help and by agents or planners building the proposal. The form captures who is traveling, where and when, party size, lodging style, activity interests, and budget so the planner can propose dates, stays, and experiences that fit.
 
 ## How To Complete This Form
-
-1. Click on the form and select "Destination" to provide the location you plan to travel to.
-2. Enter your "Departure Date" to specify the date you plan to leave for your trip.
-3. Choose your accommodation type from the options provided (e.g., hotel, apartment, etc.).
-4. Enter the name of your chosen accommodation.
-5. Select the activities you want to participate in during your trip (multiple selections allowed).
-6. Enter the "Start Date" of your trip.
-7. Enter the "End Date" of your trip.
-8. Select the "Return Date" of your trip.
-9. Provide the name of the travel agency handling your trip.
-10. Enter the name of your travel agent (if applicable).
-11. Enter your contact information, including your name and email address.
-12. Add any additional notes about your trip.
+Start with your contact details, then describe your destination and travel dates. Add the number of travelers, your accommodation preference, and select any activity interests that apply. Use Budget Range and Special Requests to help the planner stay within your constraints and note accessibility or dietary needs before submitting.
 
 ## Field-by-Field Explanation
 
-* **Destination** (`destination`, text, required/optional): Enter the city, country, or region you plan to visit.
-* **Departure Date** (`departure_date`, date, required/optional): Enter the date you plan to leave for your trip.
-* **Accommodation Type** (`accommodation_type`, text, required/optional): Choose a type of accommodation that suits your needs, such as hotel, apartment, or resort.
-* **Accommodation Name** (`accommodation_name`, text, required/optional): Enter the name of your chosen accommodation.
-* **Activities** (`activities`, select_multiple, required/optional): Select the activities you want to participate in during your trip, such as sightseeing, hiking, or museum visits.
-* **Start Date** (`start_date`, date, required/optional): Enter the date you plan to begin your trip.
-* **End Date** (`end_date`, date, required/optional): Enter the date you plan to end your trip.
-* **Return Date** (`return_date`, date, required/optional): Enter the date you plan to return from your trip.
-* **Travel Agency** (`travel_agency`, text, required/optional): Provide the name of the travel agency handling your trip.
-* **Travel Agent** (`travel_agent`, text, required/optional): Enter the name of your travel agent (if applicable).
-* **Customer** (`customer`, text, required/optional): Enter your name.
-* **Email** (`email`, email, required/optional): Enter your email address.
-* **Notes** (`notes`, note, required/optional): Add any additional notes or comments about your trip.
+* **Full Name**: Lead traveler. Required.
+* **Email Address**: For the draft itinerary. Required.
+* **Phone Number**: Optional for quick clarifications.
+* **Destination**: Where you want to go. Be as specific as you can.
+* **Departure Date**: First day of travel. Required.
+* **Return Date**: Last day of travel. Must be after departure.
+* **Number of Travelers**: Total party size.
+* **Accommodation Preference**: Hotel, Resort, Vacation Rental, Boutique Inn, or No Preference.
+* **Activity Interests**: Choose all that apply from sightseeing, food, adventure, culture, wellness, and shopping.
+* **Budget Range**: Per-person range to guide recommendations.
+* **Special Requests**: Accessibility, dietary, celebration, or mobility notes.
+
+## Before publishing
+Tailor the accommodation and activity lists to what you actually book, and make clear whether this is a free planning inquiry or a paid service. Do not promise bookings, prices, or availability until you have checked with suppliers; draft itineraries should be labeled as proposals subject to change. Handle contact and travel data under your privacy policy and do not ask for passport numbers or payment details in this form — collect those separately through a secure process when needed.
+
+## Tips
+* Enter dates in the calendar picker to avoid formatting errors; double-check that return is after departure.
+* The more you share in Special Requests, the better the first draft will match your needs.

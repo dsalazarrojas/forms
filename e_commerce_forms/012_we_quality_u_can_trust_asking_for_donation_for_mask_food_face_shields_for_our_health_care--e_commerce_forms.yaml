@@ -1,56 +1,60 @@
 inputSchema:
   type: object
   properties:
-    title: we_quality_u_can_trust_asking_for_donation
+    title: Healthcare Supply Donation Request
     pages:
     - id: 1
-      name: form_title
-      label: we_quality_u_can_trust_asking_for_donation
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name so we can thank you and coordinate pickup or delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_category
-      label: e_commerce_forms
-      hint: null
-      type: select_multiple
-      options:
-      - E-commerce Forms
-      - Entertainment Forms
-      required: false
-    - id: 3
-      name: form_description
-      label: hello_we_are_accepting_we_quality_u_can_trust_asking_for_donation
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Provide an email where we can confirm your donation and send a receipt.
+      type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: donation_type
+      label: Donation Type
+      hint: Select whether you are donating money, physical supplies, or both.
+      type: select_one
+      options:
+      - Money Donation
+      - Supply Donation
+      - Money and Supplies
+      required: true
     - id: 4
-      name: form_form_ids
-      label: form_ids
-      hint: null
-      type: number
+      name: supplies_offered
+      label: Supplies You Can Donate
+      hint: List the items you want to give, such as face masks, food, or face shields, with approximate quantities.
+      type: text
       options: []
       required: false
     - id: 5
-      name: form_title
-      label: we_quality_u_can_trust_asking_for_donation
-      hint: null
-      type: text
+      name: donation_amount
+      label: Donation Amount
+      hint: Enter the dollar amount you would like to donate, if you are giving money.
+      type: number
       options: []
       required: false
     - id: 6
-      name: form_category
-      label: e_commerce_forms
-      hint: null
-      type: text
-      options: []
+      name: collection_method
+      label: Collection Method
+      hint: Choose how you would like to hand over your donation.
+      type: select_one
+      options:
+      - Drop Off
+      - Scheduled Pickup
+      - Ship By Mail
       required: false
     - id: 7
-      name: form_description
-      label: we_are_accepting_we_quality_u_can_trust_asking_for_donation
-      hint: null
+      name: notes
+      label: Additional Notes
+      hint: Share any other details, such as availability times or special requests, that will help us coordinate your donation.
       type: text
       options: []
       required: false

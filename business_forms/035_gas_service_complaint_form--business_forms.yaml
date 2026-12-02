@@ -5,33 +5,33 @@ inputSchema:
     pages:
     - id: 1
       name: customer_info
-      label: customer info
-      hint: null
+      label: Customer Info
+      hint: Your full name and the name on the gas account
       type: text
       options: []
       required: true
     - id: 2
       name: complaint_details
-      label: complaint details
-      hint: null
+      label: Complaint Details
+      hint: Describe the problem in your own words, including when it started
       type: text
       options: []
       required: true
     - id: 3
       name: complaint_type
-      label: complaint type
-      hint: null
+      label: Complaint Type
+      hint: Choose the option that best matches your issue
       type: select_one
       options:
       - Gas Service Interruption
       - No Gas Flow
-      - No Gas Scent
+      - Suspected Gas Leak (Gas Scent)
       - Other
       required: true
     - id: 4
       name: complaint_location
-      label: complaint location
-      hint: null
+      label: Complaint Location
+      hint: Where the issue is occurring (select all that apply)
       type: select_multiple
       options:
       - Home
@@ -40,163 +40,129 @@ inputSchema:
       required: true
     - id: 5
       name: gas_meter_serial_number
-      label: gas meter serial number
-      hint: null
+      label: Gas Meter Serial Number
+      hint: Serial number printed on the meter face, usually 10 to 12 digits
       type: number
       options: []
       required: true
     - id: 6
       name: gas_meter_meter_id
-      label: gas meter id
-      hint: null
+      label: Gas Meter ID
+      hint: Meter ID shown on your gas bill or next to the serial number
       type: number
       options: []
       required: true
     - id: 7
       name: contact_number
-      label: contact number
-      hint: null
+      label: Contact Number
+      hint: Best phone number to reach you about this complaint
       type: text
       options: []
       required: true
     - id: 8
       name: contact_email
-      label: contact email
-      hint: null
+      label: Contact Email
+      hint: Email address where you want status updates sent
       type: email
       options: []
       required: true
     - id: 9
       name: contact_address
-      label: contact address
-      hint: null
+      label: Contact Address
+      hint: Full postal address of the service location
       type: text
       options: []
       required: true
     - id: 10
       name: customer_service_request
-      label: customer service request
-      hint: null
+      label: Customer Service Request
+      hint: Tell us what you would like us to do, such as reschedule a visit or call you back
       type: text
       options: []
       required: true
     - id: 11
       name: customer_service_request_attachments
-      label: customer service request attachments
-      hint: null
+      label: Customer Service Request Attachments
+      hint: Photos, bills, or documents that support your request
       type: note
       options: []
       required: false
     - id: 12
       name: assigned_user
-      label: assigned user
-      hint: null
+      label: Assigned User
+      hint: Staff member handling this complaint (completed by the support team)
       type: select_one
       options:
       - Jimmy
       - Other
-      required: true
+      required: false
     - id: 13
       name: assigned_user_note
-      label: assigned user note
-      hint: null
+      label: Assigned User Note
+      hint: Internal notes for the team handling the complaint
       type: text
       options: []
       required: false
     - id: 14
       name: status
-      label: status
-      hint: null
+      label: Status
+      hint: Current handling status of this complaint (completed by the support team)
       type: select_one
       options:
       - Open
       - Resolved
       - Pending
-      required: true
+      required: false
     - id: 15
       name: updated_by
-      label: updated by
-      hint: null
+      label: Updated By
+      hint: Staff member who last updated this complaint
       type: select_one
       options:
       - Jimmy
       - Other
-      required: true
+      required: false
     - id: 16
       name: updated_on
-      label: updated on
-      hint: null
+      label: Updated On
+      hint: Date the complaint was last updated
       type: date
       options: []
       required: false
     - id: 17
       name: created_by
-      label: created by
-      hint: null
+      label: Created By
+      hint: Who submitted this complaint (for internal records)
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Jimmy
+      - Other
       required: false
     - id: 18
       name: created_on
-      label: created on
-      hint: null
+      label: Created On
+      hint: Date the complaint was submitted
       type: date
       options: []
       required: false
     - id: 19
       name: comments
-      label: comments
-      hint: null
+      label: Comments
+      hint: Any additional information you want the team to know
       type: text
       options: []
       required: false
     - id: 20
       name: updated_on_timestamp
-      label: updated on timestamp
-      hint: null
+      label: Updated On Time
+      hint: Time the complaint was last updated
       type: time
       options: []
       required: false
     - id: 21
       name: created_on_timestamp
-      label: created on timestamp
-      hint: null
+      label: Created On Time
+      hint: Time the complaint was submitted
       type: time
-      options: []
-      required: false
-    - id: 22
-      name: assigned_user
-      label: assigned user
-      hint: null
-      type: select_one
-      options:
-      - Jimmy
-      - Other
-      required: true
-    - id: 23
-      name: created_by_user
-      label: created by user
-      hint: null
-      type: select_one
-      options:
-      - Jimmy
-      - Other
-      required: true
-    - id: 24
-      name: updated_by_user
-      label: updated by user
-      hint: null
-      type: select_one
-      options:
-      - Jimmy
-      - Other
-      required: true
-    - id: 25
-      name: comments
-      label: comments
-      hint: null
-      type: text
       options: []
       required: false

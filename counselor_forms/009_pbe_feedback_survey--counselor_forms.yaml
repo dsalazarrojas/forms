@@ -1,84 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: pbe_feedback_survey
+    title: PBE Counseling Session Feedback Survey
     pages:
     - id: 1
-      name: introduction
-      label: Introduction
-      hint: null
-      type: text
+      name: survey_intro
+      label: PBE Counseling Session Feedback
+      hint: This short survey collects feedback on counseling sessions delivered through the performance-based evaluation (PBE) cycle. Your answers help supervisors improve future sessions and take about three minutes.
+      type: note
       options: []
       required: false
     - id: 2
-      name: teacher_performance
-      label: teacher performance
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: teacher_strengths
-      label: teacher strengths
-      hint: null
+      name: respondent_role
+      label: Which Best Describes You?
+      hint: Pick the role that fits how you took part in the sessions.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Student who attended a session
+      - Teacher or school staff member
+      - Parent or guardian
+      required: true
+    - id: 3
+      name: session_type
+      label: Type of Session You Attended
+      hint: Choose the format that best matches your experience.
+      type: select_one
+      options:
+      - Individual counseling
+      - Small group session
+      - Classroom lesson
+      - Crisis or urgent support
+      required: true
     - id: 4
-      name: student_feedback
-      label: Student Feedback
-      hint: null
-      type: text
+      name: session_date
+      label: Date of the Session
+      hint: Approximate date is fine if you are unsure.
+      type: date
       options: []
       required: false
     - id: 5
-      name: teacher_comments
-      label: Teacher Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: overall_rating
+      label: Overall, How Would You Rate the Session?
+      hint: One answer per survey; base it on your overall experience this cycle.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very poor
+      required: true
     - id: 6
-      name: student_comments
-      label: Student Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: needs_addressed
+      label: Did the Session Address What You Needed?
+      hint: Answer honestly - critical feedback is just as useful as praise.
+      type: select_one
+      options:
+      - 'Yes'
+      - Partly
+      - 'No'
+      required: true
     - id: 7
-      name: student_performance
-      label: student performance
-      hint: null
-      type: number
+      name: what_worked_well
+      label: What Worked Well?
+      hint: Describe anything helpful - explanations, activities, materials, or the counselor's approach.
+      type: text
       options: []
       required: false
     - id: 8
-      name: teacher_feedback
-      label: Teacher Feedback
-      hint: null
+      name: what_could_improve
+      label: What Could Be Improved?
+      hint: Specific suggestions are the most useful, for example pacing, scheduling, or follow-up.
       type: text
       options: []
       required: false
     - id: 9
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: note
-      options: []
+      name: would_recommend
+      label: Would You Recommend These Sessions to Others?
+      hint: Your overall verdict on the program this cycle.
+      type: select_one
+      options:
+      - 'Yes'
+      - Maybe
+      - 'No'
       required: false
     - id: 10
-      name: form_submission
-      label: Form Submission
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: time_spent
-      label: Time Spent
-      hint: null
-      type: time
+      name: additional_comments
+      label: Anything Else You Would Like to Share?
+      hint: Open comments for the program supervisor.
+      type: text
       options: []
       required: false

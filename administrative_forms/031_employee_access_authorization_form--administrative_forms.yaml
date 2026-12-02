@@ -1,66 +1,90 @@
 inputSchema:
   type: object
   properties:
-    title: employee_access_authorization_form
+    title: Employee Access Authorization Form
     pages:
     - id: 1
-      name: employee_access_form
-      label: employee_access_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Employee Full Name
+      hint: Enter the full legal name of the employee requesting access.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee's ID or badge number.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: employee_job_title
-      label: employee_job_title
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter the employee's current job title.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: job_function
-      label: job_function
-      hint: null
-      type: select_one
-      options:
-      - Manager
-      - Non-Manager
-      required: false
+      name: department
+      label: Department
+      hint: Enter the department the employee belongs to.
+      type: text
+      options: []
+      required: true
     - id: 5
+      name: manager_name
+      label: Manager Name
+      hint: Enter the name of the employee's direct manager or sponsor.
+      type: text
+      options: []
+      required: true
+    - id: 6
       name: access_type
-      label: access_type
-      hint: null
+      label: Access Type Requested
+      hint: Select all types of access being requested.
       type: select_multiple
       options:
-      - Level 1
-      - Level 2
-      - Level 3
-      required: false
-    - id: 6
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      - Building or Facility Access
+      - System or Application Access
+      - Network or VPN Access
+      - Database or Data Access
+      - Other
+      required: true
     - id: 7
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: access_level
+      label: Access Level
+      hint: Select the level of access required for the role.
+      type: select_one
+      options:
+      - Standard
+      - Elevated
+      - Administrator
+      required: true
     - id: 8
-      name: reason_for_access
-      label: reason_for_access
-      hint: null
+      name: systems_or_areas
+      label: Specific Systems or Areas
+      hint: List the exact doors, buildings, systems, or applications needed.
       type: text
       options: []
+      required: true
+    - id: 9
+      name: start_date
+      label: Access Start Date
+      hint: Select the date access should begin.
+      type: date
+      options: []
+      required: true
+    - id: 10
+      name: end_date
+      label: Access End Date
+      hint: Select when access should expire. Leave blank for ongoing access subject to periodic review.
+      type: date
+      options: []
       required: false
+    - id: 11
+      name: reason_for_access
+      label: Business Reason for Access
+      hint: Briefly explain why this access is needed for the employee's duties.
+      type: text
+      options: []
+      required: true

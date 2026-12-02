@@ -1,196 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: Festival Vendor Check Out Form
+    title: Festival Vendor Checkout Form
     pages:
     - id: 1
-      name: vendor_details
-      label: Vendor Details
-      hint: null
+      name: vendor_name
+      label: Vendor Name
+      hint: Enter the name of the vendor or business checking out.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: payment_info
-      label: Payment Info
-      hint: null
+      name: booth_number
+      label: Booth Number
+      hint: Enter the booth number assigned to this vendor.
       type: text
       options: []
       required: false
     - id: 3
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: vendor_email
+      label: Vendor Email
+      hint: Enter the email where the vendor can receive their checkout receipt.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: payment_date
-      label: Payment Date
-      hint: null
-      type: date
+      name: vendor_phone
+      label: Vendor Phone
+      hint: Enter a phone number for the vendor, if needed.
+      type: text
       options: []
       required: false
     - id: 5
-      name: payment_time
-      label: Payment Time
-      hint: null
+      name: festival_name
+      label: Festival Name
+      hint: Enter the name of the festival this checkout is for.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: checkout_date
+      label: Checkout Date
+      hint: Enter the date the vendor checks out.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: checkout_time
+      label: Checkout Time
+      hint: Enter the time the vendor checks out.
       type: time
       options: []
       required: false
-    - id: 6
+    - id: 8
+      name: payment_method
+      label: Payment Method
+      hint: Select how the vendor settled their account.
+      type: select_one
+      options:
+      - Credit Card
+      - Debit Card
+      - Cash
+      - Bank Transfer
+      - Check
+      - Other
+      required: true
+    - id: 9
       name: payment_amount
       label: Payment Amount
-      hint: null
+      hint: Enter the total amount the vendor paid to settle their account.
       type: number
       options: []
-      required: false
-    - id: 7
-      name: vendor_signature
-      label: Vendor Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Event Registration Forms
-      - Other
+      name: payment_reference
+      label: Payment Reference
+      hint: Enter the transaction reference or confirmation number, if available.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: festival_vendor_details
-      label: Festival Vendor Details
-      hint: null
-      type: select_multiple
-      options:
-      - Name
-      - Address
-      - Email
-      - Phone
-      required: false
-    - id: 12
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: title
-      label: Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_category
-      label: Form Category
-      hint: null
-      type: select_one
-      options:
-      - Event Registration Forms
-      - Other
-      required: false
-    - id: 19
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: notes_1
-      label: Notes 1
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: form_id_2
-      label: Form ID 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: festival_vendor_signature
-      label: Festival Vendor Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: payment_method_1
-      label: Payment Method 1
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: payment_method_2
-      label: Payment Method 2
-      hint: null
+      name: equipment_returned
+      label: Festival Equipment Returned
+      hint: Select whether the vendor returned all festival-owned equipment.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 12
+      name: outstanding_balance
+      label: Outstanding Balance
+      hint: Select whether any balance remains after this payment.
+      type: select_one
+      options:
+      - No Outstanding Balance
+      - Balance Remains
+      required: true
+    - id: 13
+      name: checkout_notes
+      label: Checkout Notes
+      hint: Add any notes about the checkout, such as damaged items or follow-up needed.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: vendor_signature
+      label: Vendor Name as Signature
+      hint: Type the vendor's full name to confirm the checkout details are correct.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: staff_name
+      label: Staff Member
+      hint: Enter the name of the festival staff member who processed the checkout.
+      type: text
+      options: []
       required: false

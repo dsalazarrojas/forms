@@ -4,80 +4,50 @@ inputSchema:
     title: Wellness Information
     pages:
     - id: 1
-      name: wellnesstitle
-      label: Wellness Information
-      hint: null
+      name: wellness_title
+      label: Wellness Topic
+      hint: A short, clear title for the wellness topic or resource, such as Monthly Yoga Sessions.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: category
       label: Category
-      hint: null
+      hint: Choose the area of wellness this information covers.
       type: select_one
       options:
-      - Information Forms
-      - Healthcare Forms
-      required: false
+      - Nutrition
+      - Fitness
+      - Mental Health
+      - Stress Management
+      - Preventive Care
+      - Other
+      required: true
     - id: 3
       name: description
       label: Description
-      hint: null
+      hint: Summarize what this wellness information covers and who it is for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: wellnessexpandedescription
-      label: Expanded Description
-      hint: null
+      name: expanded_description
+      label: Expanded Details
+      hint: Add any additional detail, such as schedules, resources, or how employees can participate.
       type: text
       options: []
       required: false
     - id: 5
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
+      name: submitted_by
+      label: Submitted By
+      hint: Your name, if you are the person sharing this information.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - chatjimmy
-      - Other
-      required: false
-    - id: 9
-      name: form_ids
-      label: Form IDs
-      hint: null
-      type: select_multiple
-      options:
-      - '58412'
-      - '79771'
-      required: false
-    - id: 10
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: An email address where employees can ask questions about this topic.
+      type: email
       options: []
       required: false

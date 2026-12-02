@@ -1,64 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: e_commerce_assistance_survey
+    title: E-Commerce Support Experience Survey
     pages:
     - id: 1
       name: user_input
-      label: User Input
-      hint: null
+      label: What Did You Need Help With?
+      hint: Briefly describe your question or problem, e.g. "track order #4521" or "start a return".
       type: text
       options: []
       required: true
     - id: 2
       name: email_input
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Used only to follow up on your feedback if action is needed.
       type: email
       options: []
       required: true
     - id: 3
       name: phone_input
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — only if you would like a call about your experience.
       type: text
       options: []
       required: false
     - id: 4
       name: rating_input
-      label: Rating
-      hint: null
+      label: How Would You Rate the Help You Received?
+      hint: Consider speed, clarity, and whether the answer solved your problem.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
       required: true
     - id: 5
       name: date_input
-      label: Date
-      hint: null
+      label: Date of Your Support Interaction
+      hint: When you contacted us — helps us match feedback to the right conversation.
       type: date
       options: []
       required: false
     - id: 6
       name: time_input
-      label: Time
-      hint: null
+      label: Approximate Time of Interaction
+      hint: Roughly what time you reached out. Skip if you don't remember.
       type: time
       options: []
       required: false
     - id: 7
       name: note_input
-      label: Note
-      hint: null
-      type: note
+      label: What Could We Have Done Better?
+      hint: Anything that slowed you down or frustrated you — this goes straight to the support team lead.
+      type: text
       options: []
       required: false
     - id: 8
       name: e_commerce_input
-      label: E-commerce
-      hint: null
+      label: Store Area Involved
+      hint: Which part of the store, e.g. checkout, order tracking, returns portal, product page, account settings.
       type: text
       options: []
       required: false

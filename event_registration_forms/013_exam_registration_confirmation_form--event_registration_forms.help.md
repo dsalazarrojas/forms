@@ -1,24 +1,34 @@
-# exam_registration_confirmation_form - Help Guide
+# Exam Registration Confirmation Form — Help Guide
+
 ## Purpose
-This form is for exam registration confirmation and management.
+This form is used by students to confirm their registration for a scheduled exam. It collects your name and contact details, the exam you are registered for, and the date, time, and location of the exam, and asks you to verify that these registration details are correct. The exam office uses the confirmation to finalize the exam roster, prepare materials, and handle any corrections before exam day.
 
 ## How To Complete This Form
-1. To begin, select the appropriate options for each field as they apply to your situation.
-2. Ensure you complete all required fields.
-3. Review your selections carefully before submitting the form.
+To complete this form, please follow the instructions below:
+
+1. Start by confirming that you intend to sit for the exam.
+2. Enter your name, email, and optional phone number so the exam office can reach you.
+3. Enter the exam name, scheduled date and time, and location. If you know the exam duration, include it.
+4. Review your registration details and confirm they are correct. If anything is wrong, describe the correction you need in the changes field.
+5. Add any notes, review everything, and submit.
 
 ## Field-by-Field Explanation
-* **Confirm Examination** (`confirm_examination`, select_multiple, not required): Choose whether or not the exam has been confirmed.
-* **Exam Date** (`exam_date`, date, not required): Enter the date of the exam.
-* **Student Information** (`student_info`, note, not required): Enter any additional information about the student, if necessary.
-* **Student Name** (`student_name`, text, not required): Enter the name of the student.
-* **Student Email** (`student_email`, email, not required): Enter the email address of the student.
-* **Exam Location** (`exam_location`, text, not required): Enter the location of the exam.
-* **Student Address** (`student_address`, text, not required): Enter the address of the student.
-* **Exam** (`examination`, text, not required): Enter the name of the exam.
-* **Exam Time** (`exam_time`, time, not required): Enter the time of the exam.
-* **Exam Duration** (`exam_duration`, number, not required): Enter the duration of the exam.
-* **Exam Date** (`exam_date`, date, not required): Enter the date of the exam (note: this field should not be confused with the same field above).
-* **Exam Status** (`exam_status`, select_one, not required): Choose whether the exam is active or inactive.
-* **Exam Result** (`exam_result`, select_one, not required): Choose whether the exam was passed or failed.
-* **Exam Note** (`exam_note`, select_multiple, not required): Choose whether certain notes apply to the exam.
+
+* **I Confirm My Exam Registration**: Your confirmation that you plan to sit for the exam on the scheduled date.
+* **Student Name**: Your full name as registered.
+* **Student Email**: Where we will send your confirmation and exam instructions.
+* **Student Phone**: Optional. A contact number for the exam office.
+* **Exam Name**: The exam you are registered for.
+* **Exam Date**: The date your exam is scheduled.
+* **Exam Time**: The start time of your exam.
+* **Exam Duration (Minutes)**: Optional. The length of the exam if you know it.
+* **Exam Location**: The room or building where the exam takes place.
+* **Registration Details Correct?**: Confirmation that your registration details are accurate.
+* **Changes or Corrections Needed**: Optional. Describe anything that is incorrect so the office can fix it.
+* **Additional Notes**: Optional. Anything else the exam office should know.
+
+## Before Publishing
+- Confirm the exam date, time, and location with your registrar before publishing so students never confirm against outdated schedule data.
+- Handle any changes or correction requests in this form promptly — confirm your process for updating a student's registration after they submit the form.
+- Do not use this form to store exam scores or grades; it is for registration confirmation only, and mixing the two may create data handling problems.
+- If the exam requires identification or eligibility checks, state those requirements in the confirmation instructions rather than collecting sensitive documents through this form.

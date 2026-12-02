@@ -14,21 +14,21 @@ inputSchema:
     - id: 2
       name: section_personal_info
       label: -- Personal Information --
-      hint: null
+      hint: Your contact details so we can reach you if you win.
       type: note
       options: []
       required: false
     - id: 3
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name.
       type: text
       options: []
       required: true
     - id: 4
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name.
       type: text
       options: []
       required: true
@@ -63,7 +63,7 @@ inputSchema:
     - id: 9
       name: street_address
       label: Street Address
-      hint: null
+      hint: Street address where a prize could be delivered.
       type: text
       options: []
       required: true
@@ -77,14 +77,14 @@ inputSchema:
     - id: 11
       name: city
       label: City
-      hint: null
+      hint: City of your mailing address.
       type: text
       options: []
       required: true
     - id: 12
       name: state
       label: State
-      hint: null
+      hint: Select your state or the District of Columbia.
       type: select_one
       options:
       - Alabama
@@ -142,28 +142,28 @@ inputSchema:
     - id: 13
       name: zip_code
       label: ZIP Code
-      hint: null
+      hint: Your five-digit ZIP code.
       type: text
       options: []
       required: true
     - id: 14
       name: section_entry_details
       label: -- Entry Details --
-      hint: null
+      hint: Tell us about the drawing you're entering.
       type: note
       options: []
       required: false
     - id: 15
       name: drawing_name
       label: Drawing/Contest Name
-      hint: null
+      hint: The name of the drawing or contest you're entering.
       type: text
       options: []
       required: true
     - id: 16
       name: entry_source
       label: How did you hear about this drawing
-      hint: null
+      hint: Select how you learned about this drawing.
       type: select_one
       options:
       - Email
@@ -177,7 +177,7 @@ inputSchema:
     - id: 17
       name: previous_entries
       label: Have you entered this drawing before
-      hint: null
+      hint: Select whether this is your first time entering.
       type: select_one
       options:
       - No - First time entry
@@ -187,7 +187,7 @@ inputSchema:
     - id: 18
       name: section_preferences
       label: -- Communication Preferences --
-      hint: null
+      hint: Choose how you'd like to hear from us.
       type: note
       options: []
       required: false
@@ -203,7 +203,7 @@ inputSchema:
     - id: 20
       name: promotional_emails
       label: Receive promotional emails from partners
-      hint: null
+      hint: Whether we may share promotional offers from partners.
       type: select_one
       options:
       - Yes - I agree
@@ -212,7 +212,7 @@ inputSchema:
     - id: 21
       name: text_notifications
       label: Receive text message notifications
-      hint: null
+      hint: Optional - whether you'd like text message notifications.
       type: select_one
       options:
       - Yes - I agree
@@ -221,14 +221,14 @@ inputSchema:
     - id: 22
       name: section_social_media
       label: -- Social Media --
-      hint: null
+      hint: Optional questions about your social media use.
       type: note
       options: []
       required: false
     - id: 23
       name: social_media_follow
       label: Do you follow us on social media
-      hint: null
+      hint: Optional - let us know if you follow us.
       type: select_one
       options:
       - Yes - All platforms
@@ -254,7 +254,7 @@ inputSchema:
     - id: 25
       name: section_agreements
       label: -- Terms and Agreements --
-      hint: null
+      hint: Please confirm the terms before submitting.
       type: note
       options: []
       required: false
@@ -265,7 +265,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I am 18 or older
-      - Other
+      - No - I am under 18
       required: true
     - id: 27
       name: terms_acceptance
@@ -274,7 +274,7 @@ inputSchema:
       type: select_one
       options:
       - I agree to the official rules and terms
-      - Other
+      - I do not agree to the official rules and terms
       required: true
     - id: 28
       name: privacy_policy
@@ -283,7 +283,7 @@ inputSchema:
       type: select_one
       options:
       - I have read and accept the privacy policy
-      - Other
+      - I have not read the privacy policy
       required: true
     - id: 29
       name: eligibility_confirmation
@@ -292,12 +292,12 @@ inputSchema:
       type: select_one
       options:
       - Yes - I am eligible to enter
-      - Other
+      - No - I am not eligible
       required: true
     - id: 30
       name: section_additional
       label: -- Additional Information --
-      hint: null
+      hint: Optional questions to help us understand our entrants.
       type: note
       options: []
       required: false
@@ -307,13 +307,13 @@ inputSchema:
       hint: Required to claim prize
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 32
       name: shopping_frequency
       label: How often do you shop on Amazon
-      hint: null
+      hint: Optional - how often you shop on Amazon.
       type: select_one
       options:
       - Daily
@@ -356,14 +356,14 @@ inputSchema:
     - id: 36
       name: entry_date
       label: Entry Date
-      hint: null
+      hint: The date this entry is submitted - usually filled in automatically.
       type: date
       options: []
-      required: true
+      required: false
     - id: 37
       name: entry_time
       label: Entry Time
-      hint: null
+      hint: Optional - the time of submission, if shown.
       type: time
       options: []
       required: false

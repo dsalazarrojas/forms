@@ -1,202 +1,161 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: mvp_review_checklist
+    title: MVP Review Checklist
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: What This Checklist Is For
+      hint: Rate the product on each section. Add the MVP owner's name and the product being reviewed before starting.
       type: note
       options: []
       required: false
     - id: 2
-      name: usability
-      label: usability
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Who is completing this review.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: product_fit
-      label: product fit
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: false
+      name: product_name
+      label: Product Name
+      hint: The name of the MVP being reviewed.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: decision_making_process
-      label: decision making process
-      hint: null
-      type: number
+      name: review_date
+      label: Review Date
+      hint: The date this review is completed.
+      type: date
       options: []
       required: false
     - id: 5
-      name: user_experience
-      label: user experience
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      name: mvp_scope
+      label: Scope of This MVP
+      hint: Briefly note which features were in scope for this MVP round.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: overall_usability_rating
-      label: overall usability rating
-      hint: null
-      type: number
-      options: []
+      name: core_features_status
+      label: Core Features That Work
+      hint: Select every core feature that functioned correctly in your test.
+      type: select_multiple
+      options:
+      - Onboarding
+      - Core task flow
+      - Notifications
+      - Search
+      - Reporting
+      - Payments
+      - Integrations
+      - None of the above
       required: false
     - id: 7
-      name: technical_features
-      label: technical features
-      hint: null
-      type: select_multiple
+      name: blocking_issues
+      label: Blocking Issues
+      hint: Select the severity of any issue that prevents the MVP from shipping.
+      type: select_one
       options:
-      - Option 1
-      - Option 2
+      - No blocking issues
+      - One or more blocking issues
       required: false
     - id: 8
-      name: non_technical_features
-      label: non-technical features
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 9
       name: usability_rating
-      label: usability rating
-      hint: null
+      label: Usability Rating
+      hint: Rate how easy the product was to use, from 1 (very difficult) to 5 (very easy).
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - 1 - Very difficult
+      - 2 - Difficult
+      - 3 - Acceptable
+      - 4 - Easy
+      - 5 - Very easy
+      required: true
+    - id: 9
+      name: reliability_rating
+      label: Reliability Rating
+      hint: Rate how stable the product felt, from 1 (frequently crashed) to 5 (no issues observed).
+      type: select_one
+      options:
+      - 1 - Frequently crashed
+      - 2 - Often unstable
+      - 3 - Occasionally unstable
+      - 4 - Mostly stable
+      - 5 - No issues observed
+      required: true
     - id: 10
-      name: product_usability_rating
-      label: product usability rating
-      hint: null
+      name: performance_rating
+      label: Performance Rating
+      hint: Rate load times and responsiveness, from 1 (very slow) to 5 (fast).
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - 1 - Very slow
+      - 2 - Slow
+      - 3 - Acceptable
+      - 4 - Fast
+      - 5 - Very fast
+      required: true
     - id: 11
-      name: overall_satisfaction
-      label: overall satisfaction
-      hint: null
+      name: data_accuracy_rating
+      label: Data Accuracy Rating
+      hint: Rate how accurate the data shown to users was, from 1 (often wrong) to 5 (always correct).
       type: select_one
       options:
-      - Option 1
-      - Option 2
+      - 1 - Often wrong
+      - 2 - Frequently wrong
+      - 3 - Occasionally wrong
+      - 4 - Mostly correct
+      - 5 - Always correct
       required: false
     - id: 12
-      name: technical_support
-      label: technical support
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      name: security_concerns
+      label: Security Concerns
+      hint: Describe any security issues you noticed, such as exposed data, broken authentication, or unsafe URLs.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: design_usability
-      label: design usability
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      name: launch_blockers
+      label: Launch Blockers
+      hint: List anything that must be fixed before this MVP can launch.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: navigation_usability
-      label: navigation usability
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
+      name: next_iteration_priorities
+      label: Priorities for the Next Iteration
+      hint: Note what should be built or improved in the next round.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: user_experience_rating
-      label: user experience rating
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: overall_recommendation
+      label: Overall Recommendation
+      hint: Select the overall recommendation for this MVP.
+      type: select_one
+      options:
+      - Ready to launch
+      - Launch after minor fixes
+      - Not ready - needs significant work
+      required: true
     - id: 16
-      name: overall_rating
-      label: overall rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: usability_score
-      label: usability score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: product_usability_score
-      label: product usability score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: overall_score
-      label: overall score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: comments
-      label: comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else the team should know about this review.
       type: text
-      options: []
-      required: false
-    - id: 21
-      name: suggestions
-      label: suggestions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: technical_features_rating
-      label: technical features rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: non_technical_features_rating
-      label: non-technical features rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: usability_rating
-      label: usability
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: overall_rating
-      label: overall
-      hint: null
-      type: number
       options: []
       required: false

@@ -6,18 +6,18 @@ inputSchema:
     - id: 1
       name: wait_time_satisfaction
       label: Patient Wait Time Satisfaction
-      hint: null
+      hint: Choose the option that best describes how satisfied you were with how long you waited to be seen.
       type: select_one
       options:
       - Very Satisfied
       - Somewhat Satisfied
       - Somewhat Dissatisfied
       - Very Dissatisfied
-      required: false
+      required: true
     - id: 2
       name: waiting_experience
       label: Waiting Experience
-      hint: null
+      hint: Select the option that best describes how your wait felt. If more than one applies to different stages of your visit, select all that apply.
       type: select_multiple
       options:
       - Very Short
@@ -29,63 +29,63 @@ inputSchema:
     - id: 3
       name: waiting_time
       label: Waiting Time
-      hint: null
+      hint: Enter approximately how many minutes you waited in total before being seen.
       type: number
       options: []
       required: false
     - id: 4
       name: department_wait_time
       label: Department Wait Time
-      hint: null
+      hint: Enter how long you waited in the reception or department waiting area, in minutes.
       type: number
       options: []
       required: false
     - id: 5
       name: doctor_wait_time
       label: Doctor Wait Time
-      hint: null
+      hint: Enter how long you waited to see the doctor, in minutes.
       type: number
       options: []
       required: false
     - id: 6
       name: nurse_wait_time
       label: Nurse Wait Time
-      hint: null
+      hint: Enter how long you waited for nursing care, in minutes.
       type: number
       options: []
       required: false
     - id: 7
       name: other_wait_time
-      label: Other
-      hint: null
+      label: Other Wait Time
+      hint: Enter any additional waiting time, such as in radiology or the lab, in minutes.
       type: number
       options: []
       required: false
     - id: 8
       name: total_wait_time
       label: Total Wait Time
-      hint: null
+      hint: Enter your total waiting time across the entire visit, in minutes.
       type: number
       options: []
       required: false
     - id: 9
       name: visit_date
       label: Visit Date
-      hint: null
+      hint: Select the date of your visit.
       type: date
       options: []
       required: false
     - id: 10
       name: visit_time
       label: Visit Time
-      hint: null
+      hint: Select the time your visit began or your appointment was scheduled.
       type: time
       options: []
       required: false
     - id: 11
       name: department_satisfaction
       label: Department Satisfaction
-      hint: null
+      hint: Rate your overall satisfaction with the department you visited.
       type: select_one
       options:
       - Very Satisfied
@@ -96,7 +96,7 @@ inputSchema:
     - id: 12
       name: doctor_satisfaction
       label: Doctor Satisfaction
-      hint: null
+      hint: Rate your satisfaction with the doctor who cared for you.
       type: select_one
       options:
       - Very Satisfied
@@ -107,7 +107,7 @@ inputSchema:
     - id: 13
       name: nurse_satisfaction
       label: Nurse Satisfaction
-      hint: null
+      hint: Rate your satisfaction with the nursing staff who cared for you.
       type: select_one
       options:
       - Very Satisfied
@@ -117,8 +117,8 @@ inputSchema:
       required: false
     - id: 14
       name: other_satisfaction
-      label: Other Satisfaction
-      hint: null
+      label: Other Staff Satisfaction
+      hint: Rate your satisfaction with any other staff you interacted with, such as schedulers or front desk.
       type: select_one
       options:
       - Very Satisfied
@@ -129,35 +129,35 @@ inputSchema:
     - id: 15
       name: department_satisfaction_score
       label: Department Satisfaction Score
-      hint: null
+      hint: Rate the department on a scale of 0 (very unhappy) to 10 (extremely satisfied). Enter a whole number.
       type: number
       options: []
       required: false
     - id: 16
       name: doctor_satisfaction_score
       label: Doctor Satisfaction Score
-      hint: null
+      hint: Rate the doctor on a scale of 0 (very unhappy) to 10 (extremely satisfied). Enter a whole number.
       type: number
       options: []
       required: false
     - id: 17
       name: nurse_satisfaction_score
       label: Nurse Satisfaction Score
-      hint: null
+      hint: Rate the nursing care on a scale of 0 (very unhappy) to 10 (extremely satisfied). Enter a whole number.
       type: number
       options: []
       required: false
     - id: 18
       name: other_satisfaction_score
-      label: Other Satisfaction Score
-      hint: null
+      label: Other Staff Satisfaction Score
+      hint: Rate the other staff on a scale of 0 (very unhappy) to 10 (extremely satisfied). Enter a whole number.
       type: number
       options: []
       required: false
     - id: 19
       name: department_rating
       label: Department Rating
-      hint: null
+      hint: "Rate the overall quality of the department: Excellent, Good, Average, or Bad."
       type: select_one
       options:
       - Excellent
@@ -168,7 +168,7 @@ inputSchema:
     - id: 20
       name: doctor_rating
       label: Doctor Rating
-      hint: null
+      hint: "Rate the overall quality of the doctor's care: Excellent, Good, Average, or Bad."
       type: select_one
       options:
       - Excellent
@@ -178,8 +178,8 @@ inputSchema:
       required: false
     - id: 21
       name: nurse_rating
-      label: Nurse
-      hint: null
+      label: Nurse Rating
+      hint: "Rate the overall quality of the nursing care: Excellent, Good, Average, or Bad."
       type: select_one
       options:
       - Excellent
@@ -189,8 +189,8 @@ inputSchema:
       required: false
     - id: 22
       name: other_rating
-      label: Other Rating
-      hint: null
+      label: Other Staff Rating
+      hint: "Rate the overall quality of the other staff: Excellent, Good, Average, or Bad."
       type: select_one
       options:
       - Excellent
@@ -200,19 +200,19 @@ inputSchema:
       required: false
     - id: 23
       name: overall_rating
-      label: Overall
-      hint: null
+      label: Overall Visit Rating
+      hint: "Rate your overall visit experience: Excellent, Good, Average, or Bad."
       type: select_one
       options:
       - Excellent
       - Good
       - Average
       - Bad
-      required: false
+      required: true
     - id: 24
       name: visit_date_satisfaction
       label: Visit Date Satisfaction
-      hint: null
+      hint: Rate your satisfaction with the date your visit was scheduled and how easily the time worked for you.
       type: select_one
       options:
       - Very Satisfied
@@ -223,14 +223,14 @@ inputSchema:
     - id: 25
       name: feedback
       label: Feedback
-      hint: null
+      hint: Tell us any additional feedback about your wait time or visit experience.
       type: text
       options: []
       required: false
     - id: 26
       name: comments
       label: Comments
-      hint: null
+      hint: Share any additional comments or suggestions for improving the patient flow or wait times.
       type: text
       options: []
       required: false

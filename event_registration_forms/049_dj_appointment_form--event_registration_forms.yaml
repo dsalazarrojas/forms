@@ -1,79 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: dj_appointment_form
+    title: DJ Appointment Form
     pages:
     - id: 1
-      name: event_details
-      label: Event Details
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Your full name so the DJ knows who to contact.
       type: text
       options: []
       required: true
     - id: 2
       name: client_email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where the booking confirmation and any questions should be sent.
       type: email
       options: []
       required: true
     - id: 3
-      name: event_location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
       name: client_phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A number the DJ can reach you at to discuss the booking.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: event_type
       label: Event Type
-      hint: null
-      type: select_multiple
+      hint: What kind of event are you booking the DJ for?
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Wedding
+      - Birthday Party
+      - Corporate Event
+      - Club Night
+      - Private Party
+      - Other
+      required: true
+    - id: 5
+      name: event_date
+      label: Event Date
+      hint: The date of the event.
+      type: date
+      options: []
       required: true
     - id: 6
+      name: event_start_time
+      label: Event Start Time
+      hint: The time the DJ should be ready to play from.
+      type: time
+      options: []
+      required: true
+    - id: 7
+      name: event_location
+      label: Event Location
+      hint: The venue name and address for the event.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: event_details
       label: Event Details
-      hint: null
-      type: note
+      hint: Describe the event, such as the occasion, guest count, and the general vibe you are going for.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: client_notes
-      label: Client Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: dj_availability
-      label: DJ Availability
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 9
-      name: scheduling_preferences
-      label: Scheduling Preferences
-      hint: null
+      name: music_preferences
+      label: Music Preferences
+      hint: Genres you want, songs that must be played, and anything the DJ should avoid.
       type: text
       options: []
       required: false
     - id: 10
+      name: scheduling_preferences
+      label: Scheduling Notes
+      hint: Anything about timing, such as set length, arrival time, or breaks during the event.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: additional_info
       label: Additional Info
-      hint: null
+      hint: Any other details the DJ should know that are not covered above.
       type: text
       options: []
       required: false

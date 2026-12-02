@@ -1,201 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: intercessors_event_registration
+    title: Intercessors Prayer Conference Registration
     pages:
     - id: 1
-      name: session_selection
-      label: Session Selection
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: volunteer_interest
-      label: Volunteer Interest
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
       name: attendee_name
-      label: Attendee Name
-      hint: null
+      label: Full Name
+      hint: Enter your full name as you would like it to appear on your name badge and prayer partner list.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: attendee_email
+      label: Email Address
+      hint: Your confirmation and the final conference schedule will be sent here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: attendee_phone
+      label: Phone Number
+      hint: Optional. Used only for urgent schedule changes on conference days.
       type: text
       options: []
       required: false
     - id: 4
-      name: attendee_email
-      label: Attendee Email
-      hint: null
-      type: email
+      name: attendee_address
+      label: Mailing Address
+      hint: Optional. Needed only if you want printed materials mailed to you before the event.
+      type: text
       options: []
       required: false
     - id: 5
-      name: attendee_phone
-      label: Attendee Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: attendance_mode
+      label: Attendance Format
+      hint: Choose how you plan to take part in the conference.
+      type: select_one
+      options:
+      - In Person
+      - Online via Livestream
+      - Hybrid (mix of both)
+      required: true
     - id: 6
-      name: attendee_address
-      label: Attendee Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: attendee_notes
-      label: Attendee Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: sessions_selected
-      label: Sessions Selected
-      hint: null
+      name: main_sessions
+      label: Main Sessions You Plan to Attend
+      hint: Select all the main sessions you expect to join so we can plan seating.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Friday Evening Worship and Intercession
+      - Saturday Morning Teaching Session
+      - Saturday Afternoon Prayer Workshop
+      - Saturday Evening Commissioning Service
+      required: false
+    - id: 7
+      name: breakout_session_1
+      label: Breakout Session First Choice
+      hint: Pick the workshop you would most like to attend.
+      type: select_one
+      options:
+      - Hearing God's Voice
+      - Prophetic Intercession Basics
+      - Praying for Healing
+      - Leading a Small Prayer Group
+      required: false
+    - id: 8
+      name: breakout_session_2
+      label: Breakout Session Second Choice
+      hint: Pick your second preference in case your first choice fills up.
+      type: select_one
+      options:
+      - Hearing God's Voice
+      - Prophetic Intercession Basics
+      - Praying for Healing
+      - Leading a Small Prayer Group
       required: false
     - id: 9
-      name: session_selection_1
-      label: Session 1
-      hint: null
+      name: breakout_session_3
+      label: Breakout Session Third Choice
+      hint: Pick your third preference in case your earlier choices fill up.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Hearing God's Voice
+      - Prophetic Intercession Basics
+      - Praying for Healing
+      - Leading a Small Prayer Group
       required: false
     - id: 10
-      name: session_selection_2
-      label: Session 2
-      hint: null
-      type: select_one
+      name: volunteer_interest
+      label: Volunteer Areas of Interest
+      hint: Select any teams you would be willing to help with during the conference.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Prayer Room Setup
+      - Registration Desk
+      - Hospitality and Refreshments
+      - Worship Team
+      - Audio-Visual Support
+      - Prayer Ministry Team
       required: false
     - id: 11
-      name: session_selection_3
-      label: Session 3
-      hint: null
+      name: volunteer_availability
+      label: Volunteer Availability
+      hint: Tell us when you could serve if you are volunteering.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Friday Only
+      - Saturday Only
+      - Both Days
+      - Unable to Volunteer
       required: false
     - id: 12
-      name: volunteer_interest_1
-      label: Interest 1
-      hint: null
+      name: prayer_team_experience
+      label: Previous Prayer Team Experience
+      hint: Have you served on a prayer team or ministry before?
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 13
-      name: volunteer_interest_2
-      label: Interest 2
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: accommodations
+      label: Dietary or Accessibility Needs
+      hint: Describe any allergies, mobility needs, or other accommodations so we can prepare for you.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: volunteer_interest_3
-      label: Interest 3
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: volunteer_interest_4
-      label: Interest 4
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: volunteer_interest_5
-      label: Interest 5
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: attendee_interest
-      label: Attendee Interest
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: attendee_attendance
-      label: Attendee Attendance
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: attendee_message
-      label: Attendee Message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: attendee_tos_agree
-      label: Attendee Tos Agreement
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: attendee_tos_agree_1
-      label: Tos Agree 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: attendee_tos_agree_2
-      label: Tos Agree 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: attendee_tos_agree_3
-      label: Tos Agree 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: event_notes
-      label: Event Notes
-      hint: null
+      name: attendee_notes
+      label: Additional Notes
+      hint: Anything else the organizing team should know about your participation.
       type: note
       options: []
       required: false
+    - id: 15
+      name: code_of_conduct_agreement
+      label: Code of Conduct Agreement
+      hint: Read the conference code of conduct, then confirm your agreement to attend under its terms.
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
+      required: true

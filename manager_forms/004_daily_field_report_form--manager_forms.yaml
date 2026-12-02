@@ -1,77 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: daily_field_report_form
+    title: Daily Field Report Form
     pages:
     - id: 1
-      name: date_of_work
-      label: Date of work
-      hint: null
+      name: employee_name
+      label: Your name
+      hint: Enter your first and last name as shown on your timesheet.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee ID number printed on your badge or timesheet.
+      type: number
+      options: []
+      required: true
+    - id: 3
+      name: report_date
+      label: Work date
+      hint: Select the date this report covers.
       type: date
       options: []
-      required: false
-    - id: 2
-      name: start_time
-      label: start_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
-      name: end_time
-      label: end_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: hours_worked
-      label: hours_worked
-      hint: null
-      type: number
+      name: crew_id
+      label: Crew or site number
+      hint: Enter the crew, site, or job number you were assigned to today, if you have one.
+      type: text
       options: []
       required: false
     - id: 5
-      name: notes
-      label: notes
-      hint: null
-      type: note
+      name: work_location
+      label: Work location
+      hint: List the address or site name where you worked today.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: supervisor_name
-      label: supervisor_name
-      hint: null
-      type: text
+      name: start_time
+      label: Start time
+      hint: Enter the time you started work today.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 7
-      name: employee_id
-      label: employee_id
-      hint: null
-      type: number
+      name: end_time
+      label: End time
+      hint: Enter the time you finished work today.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 8
-      name: crew_id
-      label: crew_id
-      hint: null
+      name: hours_worked
+      label: Hours worked
+      hint: Enter the total hours you worked today, including travel between sites if your team counts it that way.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: work_status
-      label: work_status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
+      name: work_summary
+      label: Work completed
+      hint: Briefly describe what you accomplished today and any tasks left unfinished.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: work_status_other
-      label: other
-      hint: null
+      name: issues
+      label: Issues or safety concerns
+      hint: Note anything that slowed the job, needs follow-up, or was a safety concern. Leave blank if none.
       type: text
       options: []
       required: false
+    - id: 11
+      name: supervisor_name
+      label: Supervisor name
+      hint: Enter the supervisor or lead who oversaw your work today.
+      type: text
+      options: []
+      required: true

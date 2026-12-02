@@ -1,81 +1,67 @@
 inputSchema:
   type: object
   properties:
-    title: distancing_and_barriers_checklist
+    title: Distancing and Barriers Checklist
     pages:
     - id: 1
-      name: form_1
-      label: Social Distancing Measures
-      hint: null
-      type: text
+      name: assessment_date
+      label: Assessment Date
+      hint: The date you walked the site and completed this checklist.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 2
-      name: barriers
-      label: Barriers
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Physical Barriers
-      - PPE
-      - Signage
-      - Signaling
-      - Other
+      name: assessment_time
+      label: Assessment Time
+      hint: The local time of your walkthrough, so results can be compared across busy and quiet periods.
+      type: time
+      options: []
       required: true
     - id: 3
-      name: form_3
-      label: Time of Day
-      hint: null
-      type: time
+      name: location
+      label: Location Assessed
+      hint: The specific area checked - for example "Building B lobby" or "second-floor break room".
+      type: text
       options: []
       required: true
     - id: 4
-      name: form_4
-      label: Date
-      hint: null
-      type: date
+      name: number_of_people
+      label: Number of People Present
+      hint: Your best estimate of how many people were in the area during the assessment.
+      type: number
       options: []
       required: true
     - id: 5
-      name: form_5
-      label: Location
-      hint: null
+      name: distance
+      label: Observed Spacing Distance
+      hint: The typical gap between people or workstations, in feet or meters - state which unit you used.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: barriers
+      label: Barriers and Controls in Place
+      hint: Select every control you actually saw during the walkthrough; choose None only if there were no controls.
+      type: select_multiple
+      options:
+      - Physical barriers (partitions, sneeze guards)
+      - PPE requirements posted or enforced
+      - Signage about distancing or masks
+      - Floor markings or queue guides
+      - Occupancy limits posted
+      - None
+      required: true
+    - id: 7
+      name: observed_measures
+      label: Observed Distancing Measures
+      hint: Describe what was in practice - staggered shifts, spaced seating, closed communal areas, one-way routes.
       type: text
       options: []
       required: false
-    - id: 6
-      name: form_6
-      label: Number of People
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 7
-      name: form_7
-      label: Distance
-      hint: null
-      type: number
-      options: []
-      required: true
     - id: 8
-      name: form_8
-      label: Time of Visit
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 9
-      name: form_9
-      label: Date of Visit
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 10
-      name: form_10
+      name: additional_comments
       label: Additional Comments
-      hint: null
+      hint: Note gaps, blocked exits, damaged barriers, or anything that needs follow-up.
       type: text
       options: []
       required: false

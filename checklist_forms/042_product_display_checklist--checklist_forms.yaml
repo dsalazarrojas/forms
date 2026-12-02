@@ -1,120 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: product_display_checklist
+    title: Retail Product Display Checklist
     pages:
     - id: 1
       name: store_name
-      label: store_name
-      hint: null
+      label: Store Name
+      hint: Which store location you are checking, e.g. branch name or store number.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: product_name
-      label: product_name
-      hint: null
+      label: Product Name
+      hint: The exact product whose display you are inspecting.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: product_type
-      label: product_type
-      hint: null
+      label: Display Type
+      hint: The kind of display the product sits in right now.
       type: select_one
       options:
-      - A
-      - B
-      - C
-      - D
-      - E
+      - Endcap
+      - Window Display
+      - Shelf Display
+      - Floor Stand
+      - Counter Display
       required: false
     - id: 4
       name: category
-      label: category
-      hint: null
+      label: Product Category
+      hint: Main category the product belongs to, e.g. beverages or personal care.
       type: text
       options: []
       required: false
     - id: 5
       name: subcategory
-      label: subcategory
-      hint: null
+      label: Product Subcategory
+      hint: Narrower grouping within the category, e.g. sparkling water under beverages.
       type: text
       options: []
       required: false
     - id: 6
       name: brand_name
-      label: brand_name
-      hint: null
+      label: Brand Name
+      hint: Brand whose display standards apply to this setup.
       type: text
       options: []
       required: false
     - id: 7
       name: condition
-      label: condition
-      hint: null
+      label: Display Condition
+      hint: Select everything that describes how the display looks today.
       type: select_multiple
       options:
-      - A
-      - B
-      - C
-      - D
-      - E
+      - Fully Stocked
+      - Needs Restock
+      - Clean and Tidy
+      - Damaged or Worn
+      - Pricing Sign Missing
       required: false
     - id: 8
       name: price
-      label: price
-      hint: null
+      label: Displayed Price
+      hint: Price shown on the shelf tag or sign, as a number without currency symbols.
       type: number
       options: []
       required: false
     - id: 9
       name: date
-      label: date
-      hint: null
+      label: Inspection Date
+      hint: Date you walked the display and filled in this checklist.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: time
-      label: time
-      hint: null
+      label: Inspection Time
+      hint: Approximate time of day you completed the walk-through.
       type: time
       options: []
       required: false
     - id: 11
       name: note
-      label: note
-      hint: null
+      label: Notes
+      hint: Anything worth flagging, e.g. low stock levels or a damaged shelf talker.
       type: note
       options: []
       required: false
     - id: 12
       name: email
-      label: email
-      hint: null
+      label: Completed By (Email)
+      hint: Email of the person who carried out this inspection.
       type: email
       options: []
       required: false
     - id: 13
       name: phone
-      label: phone
-      hint: null
+      label: Contact Phone Number
+      hint: Phone number to reach the inspector if questions come up.
       type: text
       options: []
       required: false
     - id: 14
       name: follow_up_date
-      label: follow_up_date
-      hint: null
+      label: Follow-Up Date
+      hint: When someone should re-check the display, if this one found problems.
       type: date
       options: []
       required: false
     - id: 15
       name: follow_up_time
-      label: follow_up_time
-      hint: null
+      label: Follow-Up Time
+      hint: Preferred time for the follow-up visit.
       type: time
       options: []
       required: false

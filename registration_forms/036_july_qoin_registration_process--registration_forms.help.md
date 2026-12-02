@@ -1,46 +1,37 @@
-# July_Qoin_Registration_Process - Help Guide
+# July Qoin Business Registration Process - Help Guide
+
 ## Purpose
-This form is designed to gather business registration information for categorization and record-keeping purposes.
+
+This form registers a business for the July Qoin program by collecting the details the program needs to onboard and contact new participants. Business owners fill it out to provide their legal name, address, email, and phone number, and to classify their business by category and tags so it can be grouped with similar listings. The form also records the registration date and time for record-keeping.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill out the required and optional fields with accurate information about your business.
-2. Select the relevant category for your business from the dropdown menu.
-3. Add any additional tags that apply to your business.
-4. Upload any relevant files (if applicable).
-5. Review and submit the form.
+1. Fill in your business name, address, email, and phone. These are required so the program can contact you and verify your details.
+2. Choose the category that best describes your primary line of business, or pick Other and describe it yourself.
+3. Select any tags that apply to your business. You can pick more than one, or describe a custom tag in the Other Tag field.
+4. Enter the registration date (and time, if you know it).
+5. Add any extra details or notes, then review and submit the form.
 
 ## Field-by-Field Explanation
 
-### 1. Registration Form
-* **Registration Form** (`registration_form`, text, not required): This is the main registration form where you can provide a brief description of your business.
-*   **Business Details** (`business_details`, text, not required): This field is for providing additional information about your business.
-*   **Contact Info** (`contact_info`, text, not required): Enter your business's contact information here.
-*   **Business Name** (`business_name`, text, not required): Enter your business's name.
-*   **Business Address** (`business_address`, text, not required): Enter your business's address.
-*   **Business Email** (`business_email`, email, not required): Enter your business's email address.
-*   **Business Phone** (`business_phone`, text, not required): Enter your business's phone number.
-*   **Registration Details** (`registration_details`, text, not required): Enter any additional registration details about your business.
-*   **Registration Date** (`registration_date`, date, not required): Enter the date of your business registration.
-*   **Registration Time** (`registration_time`, time, not required): Enter the time of your business registration.
-*   **Registration Note** (`registration_note`, note, not required): Enter any additional notes about your business registration.
+### 1. Business Details
+*   **Business Name** (`business_name`, text, required): Enter the legal name of your business as it appears on official documents.
+*   **Business Address** (`business_address`, text, required): Enter your full street address, including city and postal code.
+*   **Business Email** (`business_email`, email, required): Enter the email address where you want to receive confirmation and follow-up messages.
+*   **Business Phone** (`business_phone`, text, required): Enter the phone number the program team can use to reach you.
 
-### 2. Category Selection
-*   **Category** (`category`, select_one, not required): Choose the category that best describes your business from the list.
-*   **Other Category** (`category_other`, text, not required): If your business doesn't fit into any of the provided categories, enter a custom category name.
-*   **Category ID** (`category_id`, number, not required): This is a system-generated category ID (do not input anything).
+### 2. Business Classification
+*   **Business Category** (`category`, select_one, required): Choose the category that best fits your business: Food and Beverage, Retail, Services, or Other.
+*   **Other Category** (`category_other`, text, optional): If you selected Other, type a short description of your category here.
+*   **Business Tags** (`tags`, select_multiple, optional): Select every tag that describes your offerings, such as Fast Food, Food Cart, Bakery, Café, Retail Store, E-commerce, or Professional Service.
+*   **Other Tag** (`other_description`, text, optional): If no tag fits, describe your business in a few words.
 
-### 3. Tags Selection
-*   **Tags** (`tags`, select_multiple, not required): Select relevant tags for your business from the list.
-*   **Other Tag** (`other`, text, not required): If none of the provided tags fit, enter a custom tag.
+### 3. Registration Details
+*   **Registration Date** (`registration_date`, date, required): The date your registration applies to or was submitted.
+*   **Registration Time** (`registration_time`, time, optional): The submission time, if you know it.
+*   **Registration Details** (`registration_details`, text, optional): Any additional business details that did not fit in the fields above.
+*   **Registration Notes** (`registration_note`, note, optional): Notes you want the registration team to see during review.
 
-### 4. File Uploads
-*   **File Uploads** (`file_uploads`, note, not required): This field is reserved for uploading files, but it does not currently support file uploads.
+## Before Publishing
 
-### 5. Submission
-*   **Submit** (`submit`, text, not required): Click this button to submit the form and complete the registration process.
-
-## Tips
-*   Please ensure that all fields are filled out accurately and thoroughly to avoid errors or incomplete registrations.
-*   If you have any issues or concerns while filling out the form, please contact our support team for assistance.
+Before you activate this form, confirm which fields should be mandatory for your workflow — the required fields (Business Name, Business Address, Business Email, Business Phone, Business Category, Registration Date) make sense for a registration process, but decide whether Registration Time and the tag fields should stay optional. If a respondent chooses Other as their category, their entry will only be usable if they fill in the Other Category field, so consider making it required conditionally. Because this form collects business contact information, review how you store and retain the submitted data and, if you operate in a jurisdiction with privacy rules (for example, GDPR or CCPA), make sure your published privacy notice explains what the data is used for. Finally, decide whether to keep the broadened tag list or narrow it back to food-related tags if the program only serves food vendors.

@@ -1,303 +1,237 @@
 inputSchema:
   type: object
   properties:
-    title: Dance Studio COVID 19 Release Form
+    title: Dance Studio COVID-19 Release Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your first name as shown on your government-issued ID.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your last name as shown on your government-issued ID.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: birthdate
+      label: Birth Date
+      hint: Use MM/DD/YYYY format. Required so we can confirm whether parental consent is needed for a minor.
+      type: date
       options: []
       required: true
     - id: 4
-      name: birthdate
-      label: Birth Date
-      hint: null
-      type: date
+      name: email
+      label: Email
+      hint: We will email you a copy of the completed release form.
+      type: email
       options: []
       required: true
     - id: 5
       name: phone
       label: Phone
-      hint: null
+      hint: A phone number where the studio can reach you during class hours.
       type: text
       options: []
       required: true
     - id: 6
-      name: emergency_contact_first_name
-      label: First Name (Emergency Contact)
-      hint: null
-      type: text
-      options: []
+      name: affiliation
+      label: Role at the Studio
+      hint: Choose the option that best describes who you are at the studio.
+      type: select_one
+      options:
+      - Student
+      - Faculty
+      - Staff
+      - Visiting faculty
+      - Parent or guardian completing this for a minor
       required: true
     - id: 7
-      name: emergency_contact_last_name
-      label: Last Name (Emergency Contact)
-      hint: null
+      name: emergency_contact_first_name
+      label: Emergency Contact First Name
+      hint: First name of the person the studio should contact in an emergency.
       type: text
       options: []
       required: true
     - id: 8
-      name: emergency_contact_phone
-      label: Phone (Emergency Contact)
-      hint: null
+      name: emergency_contact_last_name
+      label: Emergency Contact Last Name
+      hint: Last name of the person the studio should contact in an emergency.
       type: text
       options: []
       required: true
     - id: 9
-      name: guardian_consent
-      label: Guardian Consent
-      hint: null
-      type: select_one
-      options:
-      - I am the parent or legal guardian of this minor
-      - I am not the parent or legal guardian of this minor
+      name: emergency_contact_relationship
+      label: Relationship to Participant
+      hint: How this person is related to you, for example parent, spouse, or sibling.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: adult_consent
-      label: Adult Consent
-      hint: null
-      type: select_one
-      options:
-      - I am the adult
-      - I am not the adult
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: A phone number where the emergency contact can be reached right away.
+      type: text
+      options: []
       required: true
     - id: 11
-      name: faculty_consent
-      label: Faculty Consent
-      hint: null
-      type: select_one
-      options:
-      - I am a faculty member
-      - I am not a faculty member
-      required: true
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Optional email for the emergency contact.
+      type: email
+      options: []
+      required: false
     - id: 12
-      name: visiting_faculty_consent
-      label: Visiting Faculty Consent
-      hint: null
-      type: select_one
-      options:
-      - I am a visiting faculty member
-      - I am not a visiting faculty member
-      required: true
+      name: emergency_contact_address
+      label: Emergency Contact Address
+      hint: Optional mailing address for the emergency contact.
+      type: text
+      options: []
+      required: false
     - id: 13
       name: covid_vaccination_status
       label: Vaccination Status
-      hint: null
+      hint: This helps the studio follow its own indoor-safety policies. You may choose not to say.
       type: select_one
       options:
-      - fully vaccinated
-      - partially vaccinated
-      - not vaccinated
+      - Fully vaccinated
+      - Partially vaccinated
+      - Not vaccinated
+      - Prefer not to say
       required: true
     - id: 14
       name: have_symptoms
-      label: Have you had any COVID-19 symptoms?
-      hint: null
-      type: select_multiple
+      label: Are You Currently Experiencing Any COVID-19 Symptoms?
+      hint: Answer based on how you feel today, before you enter the studio.
+      type: select_one
       options:
       - 'No'
       - 'Yes'
-      - Not Applicable
+      - Not applicable
       required: true
     - id: 15
-      name: have_tested_negative
-      label: Have you tested negative for COVID-19?
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      - Not Applicable
-      required: true
-    - id: 16
-      name: travel_history
-      label: Travel History (past 10 days)
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: travel_country
-      label: Country of Last Travel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: last_travel_date
-      label: Last Travel Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 19
-      name: exposure_history
-      label: Exposure History (past 14 days)
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: exposure_location
-      label: Location of Last Exposure
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: have_contact
-      label: Have you had close contact with anyone diagnosed with COVID-19?
-      hint: null
-      type: select_multiple
-      options:
-      - 'No'
-      - 'Yes'
-      - Not Applicable
-      required: true
-    - id: 22
       name: symptoms
-      label: Symptoms
-      hint: null
+      label: Symptoms You Are Experiencing
+      hint: Select all that apply. Leave blank if you have no symptoms.
       type: select_multiple
       options:
       - Fever
       - Cough
       - Shortness of breath
-      - Headache
       - Fatigue
-      - Sore Throat
-      - Runny Nose/Sinus Pressure
-      - Muscle or joint pain
-      - Diarrhea
-      - Nausea or vomiting
-      - Loss of appetite
-      - Abdominal pain
-      - Loss of taste or smell
-      - Runny Nose
-      - Sore or swollen eyes
+      - Headache
       - Sore throat
-      - Nose or facial pressure
-      - Other (Please describe)
+      - Runny nose or sinus pressure
+      - Muscle or joint pain
+      - Nausea or vomiting
+      - Diarrhea
+      - Loss of taste or smell
+      - Other (please describe)
+      required: false
+    - id: 16
+      name: have_tested_negative
+      label: Have You Recently Tested Negative for COVID-19?
+      hint: Indicate whether you have a recent negative test result you can share.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
       required: true
+    - id: 17
+      name: have_contact
+      label: Have You Had Close Contact With Anyone Diagnosed With COVID-19?
+      hint: Close contact means being within about 6 feet of someone for 15 minutes or more in the past 14 days.
+      type: select_one
+      options:
+      - 'No'
+      - 'Yes'
+      - Not applicable
+      required: true
+    - id: 18
+      name: exposure_history
+      label: Exposure History
+      hint: Describe any known exposure in the past 14 days, or write "None".
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: exposure_location
+      label: Location of Last Exposure
+      hint: Only if you reported an exposure; give the place and date.
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: travel_history
+      label: Travel History (Past 10 Days)
+      hint: List destinations you traveled to in the past 10 days, or write "None".
+      type: text
+      options: []
+      required: false
+    - id: 21
+      name: travel_country
+      label: Country of Last Travel
+      hint: Only if you traveled; give the country you visited most recently.
+      type: text
+      options: []
+      required: false
+    - id: 22
+      name: last_travel_date
+      label: Last Travel Date
+      hint: Only if you traveled; give the date you returned.
+      type: date
+      options: []
+      required: false
     - id: 23
       name: medication_allergy
-      label: Medication or Allergies
-      hint: null
+      label: Medications, Allergies, and Medical Conditions
+      hint: List anything staff should know so they can help you in an emergency. Leave blank if nothing applies.
       type: text
       options: []
       required: false
     - id: 24
-      name: emergency_services
-      label: Emergency Services
-      hint: null
-      type: text
-      options: []
+      name: emergency_medical_authorization
+      label: Emergency Medical Authorization
+      hint: Choose the first option to allow studio staff to call for emergency services and seek care for you if you cannot consent.
+      type: select_one
+      options:
+      - I authorize the studio to seek emergency medical treatment if needed
+      - I do not authorize emergency medical treatment
       required: true
     - id: 25
-      name: signature_date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: guardian_consent
+      label: Parent or Guardian Consent
+      hint: Complete this only if you are a parent or guardian of a minor participant.
+      type: select_one
+      options:
+      - I am the parent or legal guardian of the minor participant
+      - I am not the parent or legal guardian of the minor participant
       required: true
     - id: 26
       name: student_consent
-      label: Student Consent
-      hint: null
+      label: Acknowledgment and Release Consent
+      hint: By agreeing, you confirm you have read the studio's release terms and understand what you are signing.
       type: select_one
       options:
-      - I understand and agree to the terms
-      - I do not understand or do not agree
+      - I have read the release terms and agree to them
+      - I do not agree to the release terms
       required: true
     - id: 27
-      name: adult_consent_2
-      label: Adult Consent 2
-      hint: null
-      type: select_one
-      options:
-      - I am the adult
-      - I am not the adult
+      name: signature
+      label: Full Name (Typed Signature)
+      hint: Type your full legal name; this acts as your signature on the release.
+      type: text
+      options: []
       required: true
     - id: 28
-      name: emergency_contact_relationship
-      label: Relationship to Minor
-      hint: null
-      type: text
+      name: signature_date
+      label: Date Signed
+      hint: Today's date.
+      type: date
       options: []
       required: true
-    - id: 29
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: emergency_contact_phone
-      label: Phone (Emergency Contact)
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 31
-      name: emergency_contact_email
-      label: Email (Emergency Contact)
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 32
-      name: emergency_contact_relationship
-      label: Relationship to Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 33
-      name: guardian_consent_2
-      label: Guardian Consent 2
-      hint: null
-      type: select_one
-      options:
-      - I am the guardian
-      - I am not the guardian
-      required: true
-    - id: 34
-      name: emergency_contact_phone_2
-      label: Phone (Emergency Contact 2)
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: emergency_contact_email_2
-      label: Email (Emergency Contact 2)
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 36
-      name: adult_consent_3
-      label: Adult Consent 3
-      hint: null
-      type: select_one
-      options:
-      - I am the adult
-      - I am not the adult
-      required: false

@@ -1,72 +1,101 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: sports_facility_marketing_event_consent_form
+    title: Sports Facility Marketing Event Consent Form
     pages:
     - id: 1
-      name: participant_details
-      label: Participant Details
-      hint: null
+      name: participant_full_name
+      label: Participant Full Name
+      hint: Enter your full legal name as it should appear on the consent record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: emergency_contacts
-      label: Emergency Contacts
-      hint: null
-      type: text
+      name: participant_email
+      label: Email Address
+      hint: Enter the email where event and marketing communications can be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: marketing_permissions
-      label: Marketing Permissions
-      hint: null
+      name: participant_phone
+      label: Phone Number
+      hint: Enter a mobile number for day-of event contact, if needed.
       type: text
       options: []
       required: false
     - id: 4
-      name: event_details
-      label: Event Details
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth to confirm eligibility for the event.
+      type: date
       options: []
       required: false
     - id: 5
-      name: waiver
-      label: Waiver
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone we can contact in case of an emergency.
       type: text
       options: []
       required: true
     - id: 6
-      name: participant_agreement
-      label: Participant Agreement
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number for your emergency contact.
       type: text
       options: []
       required: true
     - id: 7
-      name: marketing_agreement
-      label: Marketing Agreement
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the sports facility marketing event you are attending.
       type: text
       options: []
       required: true
     - id: 8
-      name: participant_data
-      label: Participant Data
-      hint: null
+      name: event_date
+      label: Event Date
+      hint: Select the date of the event.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: photo_video_consent
+      label: Photo and Video Consent
+      hint: Choose whether you allow the facility to use photos or video of you for marketing.
+      type: select_one
+      options:
+      - Yes, I consent to being photographed and filmed for marketing
+      - No, I do not consent to being photographed or filmed
+      required: true
+    - id: 10
+      name: marketing_email_consent
+      label: Marketing Email Consent
+      hint: Choose whether you want to receive marketing emails about future events and offers.
+      type: select_one
+      options:
+      - Yes, I want to receive marketing emails
+      - No, I do not want to receive marketing emails
+      required: true
+    - id: 11
+      name: liability_acknowledgment
+      label: Liability and Participation Acknowledgment
+      hint: Confirm you have read the event risks and agree to participate under the stated terms.
+      type: select_one
+      options:
+      - I have read and agree to the participation terms and assume the risks described
+      required: true
+    - id: 12
+      name: parent_guardian_name
+      label: Parent or Guardian Name (If Under 18)
+      hint: If the participant is a minor, enter the parent or guardian full name.
       type: text
+      options: []
+      required: false
+    - id: 13
+      name: signature_date
+      label: Date Signed
+      hint: Select today's date as your signature date.
+      type: date
       options: []
       required: true

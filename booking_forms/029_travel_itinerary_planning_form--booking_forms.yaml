@@ -1,98 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: travel_itinerary_planning_form
+    title: Travel Itinerary Planning Form
     pages:
     - id: 1
-      name: destination
-      label: destination
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter the lead traveler's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: departure_date
-      label: departure_date
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: We will send your draft itinerary to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: accommodation_type
-      label: accommodation_type
-      hint: null
-      type: text
+      name: phone
+      label: Phone Number
+      hint: Optional phone for quick questions about your trip.
+      type: phone
       options: []
       required: false
     - id: 4
-      name: accommodation_name
-      label: accommodation_name
-      hint: null
+      name: destination
+      label: Destination
+      hint: City, region, or country you want to visit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: activities
-      label: activities
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: departure_date
+      label: Departure Date
+      hint: When do you plan to leave?
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: start_date
-      label: start_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
       name: return_date
-      label: return_date
-      hint: null
+      label: Return Date
+      hint: When do you plan to return? Must be after departure.
       type: date
       options: []
+      required: true
+    - id: 7
+      name: number_of_travelers
+      label: Number of Travelers
+      hint: Total people including yourself.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: accommodation_type
+      label: Accommodation Preference
+      hint: Choose the style you prefer.
+      type: select_one
+      options:
+      - Hotel
+      - Resort
+      - Vacation Rental
+      - Boutique Inn
+      - No Preference
       required: false
     - id: 9
-      name: travel_agency
-      label: travel_agency
-      hint: null
-      type: text
-      options: []
+      name: activity_interests
+      label: Activity Interests
+      hint: Select all that interest you.
+      type: select_multiple
+      options:
+      - Sightseeing
+      - Food and Dining
+      - Outdoor Adventure
+      - Culture and Museums
+      - Relaxation and Wellness
+      - Shopping
       required: false
     - id: 10
-      name: travel_agent
-      label: travel_agent
-      hint: null
-      type: text
-      options: []
+      name: budget_range
+      label: Budget Range
+      hint: Choose the per-person budget range for the trip excluding flights if you prefer.
+      type: select_one
+      options:
+      - Under $1,000
+      - $1,000 - $2,500
+      - $2,500 - $5,000
+      - Over $5,000
       required: false
     - id: 11
-      name: customer
-      label: customer
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Note accessibility needs, dietary restrictions, celebration, or other preferences.
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: email
-      hint: null
-      type: email
       options: []
       required: false

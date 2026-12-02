@@ -1,78 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: quarterly Facility Inspection Report
+    title: Quarterly Facility Inspection Report
     pages:
     - id: 1
       name: facility_name
       label: Facility Name
-      hint: null
+      hint: Official name of the building or site being inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: facility_address
       label: Facility Address
-      hint: null
+      hint: Full street address of the facility, including city and state.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date_last_inspected
-      label: Date Last Inspected
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: Date this quarterly inspection was performed (MM/DD/YYYY).
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: inspector_id
-      label: Inspector ID
-      hint: null
-      type: number
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person completing this report.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: facility_status
-      label: Facility Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: safety_comments
-      label: Safety Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: facility_type
-      label: Facility Type
-      hint: null
+      name: quarter
+      label: Quarter Covered
+      hint: Which quarter this report documents.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Q1 — January to March
+      - Q2 — April to June
+      - Q3 — July to September
+      - Q4 — October to December
+      required: true
+    - id: 6
+      name: facility_type
+      label: Facility Type
+      hint: Select the category that best matches the building being inspected.
+      type: select_one
+      options:
+      - Office Building
+      - Educational Facility
+      - Healthcare Facility
+      - Industrial or Warehouse
+      - Residential Complex
+      - Recreation or Community Center
+      required: true
+    - id: 7
+      name: overall_condition
+      label: Overall Facility Condition
+      hint: Summary rating for the facility at the time of inspection.
+      type: select_one
+      options:
+      - Good — No Issues Found
+      - Fair — Minor Issues Noted
+      - Poor — Significant Issues Require Attention
+      required: true
     - id: 8
-      name: facility_condition
-      label: Facility Condition
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: safety_systems
+      label: Safety Systems Review
+      hint: Fire alarms, emergency exits, lighting, and extinguishers. Note any deficiencies.
+      type: select_one
+      options:
+      - Compliant — No Deficiencies
+      - Minor Deficiencies Noted
+      - Major Deficiencies — Immediate Action Required
+      required: true
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
+      name: structural_exterior
+      label: Structural and Exterior Findings
+      hint: Roof, walls, windows, grounds, and parking. Describe any damage, wear, or hazards.
       type: text
       options: []
       required: false
     - id: 10
-      name: facility_status_comments
-      label: Facility Status Comments
-      hint: null
+      name: mechanical_systems
+      label: Mechanical Systems Findings
+      hint: HVAC, plumbing, electrical, and elevator systems. Note performance issues or maintenance needed.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: corrective_actions
+      label: Corrective Actions Required
+      hint: Specific repairs or follow-ups needed, responsible party, and target completion date.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: previous_issues_resolved
+      label: Previous Quarter Issues Resolved?
+      hint: Were outstanding items from the last quarterly report addressed?
+      type: select_one
+      options:
+      - Yes — All Prior Issues Resolved
+      - Partially Resolved — See Notes
+      - No — Prior Issues Remain Open
+      - No Prior Issues
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Any other observations, photos referenced, or attachments to include with this report.
       type: text
       options: []
       required: false

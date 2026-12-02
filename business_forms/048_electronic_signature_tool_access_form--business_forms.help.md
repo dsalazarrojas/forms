@@ -1,50 +1,29 @@
-# electronic-signature-tool-access-form - Help Guide
+# Electronic Signature Tool Access Request - Help Guide
+
 ## Purpose
-This form is used to request access to the Electronic Signature Tool within an organization. It gathers essential user information, selects the tool to be accessed, and tracks dates related to the access request process.
+This form requests authorized access to an electronic signature platform for sending, signing, or administering documents. It is used by employees who need to work with e-signatures and by IT or compliance teams who provision and audit that access. The form captures identity, business need, and manager approval so access can be granted at the right permission level.
 
 ## How To Complete This Form
-1. Fill out the required fields:
-	* User Name
-	* Role
-	* Email
-	* Assigned Tool (select "chatjimmy" or "other")
-	* Organization (select one or multiple organizations)
-	* Category (select "Business Forms")
-	* Due Date
-	* Assigned Date
-2. Optionally, provide additional information:
-	* Phone (if applicable)
-	* Description (if necessary)
-	* Form Title (if required by the organization)
-	* Form Description (if needed)
-	* Form Category (if necessary)
-	* Form ID (if required by the organization)
-	* Output File (if required)
-3. Review and submit the form for review and approval.
+1. Enter your name, work email, department, and job role so the access team can verify your identity.
+2. Select the signature tool you need and the minimum access level required for your duties.
+3. Describe the business justification, provide the requested start date if time-sensitive, and enter your approving manager's name and email. Confirm the policy acknowledgment and submit for review.
 
 ## Field-by-Field Explanation
-
-* **User Name** (Text, Required): Enter your name for reference purposes.
-* **Role** (Select One, Required): Choose your role within the organization (e.g., Administrator, Manager, User).
-* **Email** (Email, Required): Enter your work email address.
-* **Phone** (Text, Optional): Enter your work phone number (if applicable).
-* **Assigned Tool** (Select One, Required): Choose the tool you want to access (e.g., chatjimmy, other).
-* **Description** (Note, Optional): Provide a brief description of your request (if necessary).
-* **Organization** (Select Multiple, Required): Select one or multiple organizations you belong to.
-* **Category** (Select One, Required): Choose the category for your access request (e.g., Business Forms).
-* **Due Date** (Date, Required): Enter the due date for your access request.
-* **Assigned Date** (Date, Required): Enter the assigned date for your access request.
-* **Form Title** (Text, Optional): Enter a title for your access request (if required).
-* **Form Description** (Text, Optional): Enter a description for your access request (if needed).
-* **Form Category** (Select One, Required): Choose the category for your access request (e.g., Electronic Signature Tool Access Form).
-* **Form ID** (Text, Optional): Enter a unique ID for your access request (if required).
-* **Output File** (Text, Optional): Enter the output file required for your access request (if necessary).
-* **Tool Name** (Text, Optional): Enter a name for the tool you want to access (if necessary).
-* **Submitted Date** (Date, Optional): Enter the submitted date for your access request (if required).
+* **Requester Name** (`requester_name`, text, required): Employee requesting access.
+* **Work Email** (`email`, email, required): Where provisioning confirmation will be sent.
+* **Department** (`department`, text, required): Requesting business unit.
+* **Job Role** (`role`, select_one, required): Determines default permission mapping.
+* **Signature Tool Requested** (`tool_name`, select_one, required): Platform you need access to.
+* **Access Level Needed** (`access_level`, select_one, required): Least-privilege level that still lets you do your job.
+* **Business Justification** (`business_justification`, text, required): Why access is needed and what document types you will handle.
+* **Requested Start Date** (`requested_start_date`, date, optional): Target activation date.
+* **Approving Manager Name** (`manager_name`, text, required): Authorizing manager.
+* **Approving Manager Email** (`manager_email`, email, required): Used to route the approval.
+* **Policy Acknowledgment** (`acknowledgment`, select_one, required): Confirmation to follow e-signature and data handling rules.
 
 ## Tips
+* Request the lowest access level that covers your work — broader permissions require stronger justification and slower review.
+* If you select Other for the tool, name the specific product in the justification field.
 
-* Make sure to fill out all required fields accurately and completely.
-* Provide additional information when necessary to ensure your access request is processed correctly.
-* Review your form submission carefully before submitting it for review and approval.
-* If you encounter any issues or have questions, contact your organization's support team.
+## Before publishing
+Map each access level to your identity provider and audit log configuration before using this form in production, and ensure approvals are routed and recorded — do not auto-provision on submission. This form does not confer legal authority to sign on behalf of the organization; signing authority is governed by your delegation and authorization policies. Customize tool names to the platforms you actually support and handle the submitted data under your access-management and privacy policies.

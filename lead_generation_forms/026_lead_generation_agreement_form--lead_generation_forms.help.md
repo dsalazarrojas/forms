@@ -1,42 +1,39 @@
-# lead-generation-agreement-form - Help Guide
+# Lead Generation Agreement Form — Help Guide
+
 ## Purpose
-The "Lead Generation Agreement Form" is a tool used to collect essential information from users, which is then utilized by the sales team to initiate follow-up actions and provide relevant information about products or services.
+
+This form collects the details of businesses and individuals interested in lead generation services, so the sales team can follow up about a possible agreement. Respondents provide their name, company, and contact information, along with any specific terms or conditions their organization requires. This is an initial contact form — completing it starts a conversation but does not by itself create a binding agreement.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-1. Fill in your First Name and Last Name in the respective text fields.
-2. Enter your Company name in the "Company" field.
-3. If applicable, provide the Agreement Terms, which can include any specific conditions or details about your business.
-4. Optionally, add any additional comments in the "Lead Generation Agreement Form Comments" field.
-5. Enter your Email address in the "Email" field.
-6. If you have a Phone number, enter it in the "Phone" field.
-7. Provide the Date and Time of your availability in the "Date" and "Time" fields.
-8. If necessary, provide any additional terms or conditions related to the Lead Generation Agreement Form in the "Lead Generation Agreement Form Terms" field.
-9. Finally, select the status of the form from the dropdown menu in the "Lead Generation Agreement Form Status" field.
+1. Enter your **First Name** and **Last Name**.
+2. Add your **Company** name if this is a business inquiry.
+3. Provide your **Email** address and, if preferred, a **Phone** number.
+4. In **Agreement Terms**, describe any specific conditions or requirements your organization needs.
+5. Use **Comments** to share anything else with the sales team.
+6. If you have a preferred window to talk, enter the **Available Date** and **Available Time**.
 
 ## Field-by-Field Explanation
-- **First Name** (Text, Required): Your full First Name.
-  This field captures your first name to help the sales team identify you and personalize their communication.
-- **Last Name** (Text, Required): Your full Last Name.
-  Your last name is required for accurate record keeping and communication.
-- **Company** (Text, Required): Your Company name or name of your business.
-  This field helps the sales team understand your affiliation and industry.
-- **Agreement Terms** (Text, Optional): Any specific conditions or details about your business.
-  This field allows you to provide any necessary information about your business.
-- **Lead Generation Agreement Form Comments** (Text, Optional): Additional comments about this form.
-  This field is for any additional information you might want to share with the sales team.
-- **Email** (Email, Required): Your email address.
-  This field is used to communicate with you effectively.
-- **Phone** (Text, Optional): Your Phone number.
-  If you have a phone number, please enter it for easier communication.
-- **Date** (Date, Required): The Date of your availability.
-  This field is used to schedule meetings or follow-up actions.
-- **Time** (Time, Required): The Time of your availability.
-  This field helps the sales team schedule meetings accordingly.
-- **Lead Generation Agreement Form Terms** (Text, Optional): Additional terms or conditions related to the Lead Generation Agreement Form.
-  This field is for any further details or conditions about your business.
-- **Lead Generation Agreement Form Status** (Select One, Optional): The status of the form.
-  This field helps the sales team track the progress of your form submission.
-- **Lead Generation Agreement Form Comments** (Text, Optional): Any additional comments about this form.
-  This field is for any further information or clarification about your submission.
+
+* **First Name** (first_name) - Required. Your first name.
+* **Last Name** (last_name) - Required. Your last name.
+* **Company** (company) - Your company or business name, if this is a business inquiry.
+* **Email** (email) - Required. Email address for the sales team to reach you.
+* **Phone** (phone) - Phone number for the sales team to reach you.
+* **Agreement Terms** (agreement_terms) - Specific conditions or requirements your organization needs for a lead generation agreement.
+* **Comments** (comments) - Any additional information for the sales team.
+* **Available Date** (date) - The date you are available to discuss the agreement.
+* **Available Time** (time) - The time you are available to discuss the agreement.
+* **Agreement Status** (status) - Current status of the lead, for internal tracking:
+  + New
+  + In Discussion
+  + Agreed
+  + Declined
+
+## Before publishing
+
+- Completing this form is a request for contact, not a binding contract. Do not imply on the form or its landing page that submitting creates a legal agreement, or that the company guarantees a specific number of leads or results.
+- If the sales team will call or email respondents, follow the applicable consent and marketing rules in your jurisdiction (for example, opt-in requirements for telemarketing and email) and do not reuse the contact data for unrelated marketing.
+- Store the collected contact details securely, limit access to the sales team, and follow your organization's data-handling policy.
+- Keep the **Agreement Status** options internal; if the form is public, do not present status choices as something the respondent must choose.
+- If you intend this to be a real contract, have the agreement reviewed by legal counsel — a lead-capture form is not a substitute for a negotiated, signed contract.

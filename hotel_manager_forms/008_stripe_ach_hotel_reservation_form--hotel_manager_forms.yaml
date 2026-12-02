@@ -4,58 +4,58 @@ inputSchema:
     title: Stripe ACH Hotel Reservation Form
     pages:
     - id: 1
-      name: base_info
-      label: base_info
-      hint: null
-      type: text
+      name: reservation_intro
+      label: About This Reservation
+      hint: Use this form to reserve a hotel room and authorize payment by ACH (bank transfer) through Stripe. Have your bank routing and account numbers ready before you start.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 2
-      name: base_info
-      label: guest_info
-      hint: null
+      name: guest_name
+      label: Guest Full Name
+      hint: Enter the guest's full name as it appears on a government-issued ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: base_info
-      label: guest_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: base_info
-      label: guest_email
-      hint: null
+      name: guest_email
+      label: Guest Email
+      hint: Enter the email address where you want to receive the reservation confirmation.
       type: email
       options: []
-      required: false
-    - id: 5
-      name: base_info
-      label: guest_phone
-      hint: null
+      required: true
+    - id: 4
+      name: guest_phone
+      label: Guest Phone
+      hint: Enter a phone number where the hotel can reach you about your reservation.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: base_info
-      label: guest_date_of_arrival
-      hint: null
+      required: true
+    - id: 5
+      name: arrival_date
+      label: Arrival Date
+      hint: Select the date you plan to check in.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: base_info
-      label: guest_date_of_departure
-      hint: null
+      required: true
+    - id: 6
+      name: departure_date
+      label: Departure Date
+      hint: Select the date you plan to check out.
       type: date
+      options: []
+      required: true
+    - id: 7
+      name: guest_count
+      label: Number of Guests
+      hint: Enter how many people will stay in the room, including yourself.
+      type: number
       options: []
       required: false
     - id: 8
-      name: base_info
-      label: room_rate
-      hint: null
+      name: room_type
+      label: Room Type
+      hint: Select the type of room you would like to book.
       type: select_one
       options:
       - Single
@@ -63,68 +63,65 @@ inputSchema:
       - Suite
       required: true
     - id: 9
-      name: base_info
-      label: room_rate
-      hint: null
-      type: select_multiple
-      options:
-      - Single
-      - Double
-      - Suite
-      required: true
+      name: room_preferences
+      label: Room Preferences and Special Requests
+      hint: Note any requests such as a high floor, extra bedding, or accessibility needs.
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: base_info
-      label: room_info
-      hint: null
+      name: booking_reference
+      label: Booking Reference or Promo Code
+      hint: Enter any booking reference or promo code you were given; leave blank if you do not have one.
       type: text
       options: []
       required: false
     - id: 11
-      name: base_info
-      label: card_holder
-      hint: null
+      name: account_holder_name
+      label: Payment Account Holder Name
+      hint: Enter the name of the person or business that owns the bank account used for payment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: base_info
-      label: card_number
-      hint: null
+      name: bank_routing_number
+      label: Bank Routing Number
+      hint: Enter the 9-digit ABA routing number for the bank account that will pay for this reservation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: base_info
-      label: card_expiry
-      hint: null
+      name: bank_account_number
+      label: Bank Account Number
+      hint: Enter the bank account number to be debited for the stay. Confirm the digits carefully.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
-      name: base_info
-      label: base_info
-      hint: null
+      name: ach_authorization_note
+      label: ACH Payment Authorization
+      hint: By submitting this form you authorize the hotel to debit the bank account above through the ACH network for the total amount of your stay. ACH debits typically take 1-3 business days to clear.
       type: note
       options: []
       required: false
     - id: 15
-      name: base_info
-      label: base_info
-      hint: null
-      type: note
+      name: additional_comments
+      label: Additional Comments
+      hint: Use this space for any other information you want the hotel to know.
+      type: text
       options: []
       required: false
     - id: 16
-      name: base_info
-      label: base_info
-      hint: null
+      name: policy_note
+      label: Payment and Cancellation Policy
+      hint: Review the hotel's cancellation window and any applicable fees before submitting. Contact the front desk if you need to change or cancel your reservation.
       type: note
       options: []
       required: false
     - id: 17
-      name: base_info
-      label: base_info
-      hint: null
+      name: confirmation_note
+      label: Confirmation
+      hint: After you submit, the hotel will email a confirmation with your reservation details and total charge. Contact the front desk if you do not receive it within one business day.
       type: note
       options: []
       required: false

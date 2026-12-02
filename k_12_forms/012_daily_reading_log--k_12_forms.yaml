@@ -1,195 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: daily_reading_log
+    title: Daily Reading Log
     pages:
     - id: 1
-      name: reading_log
-      label: Reading Log
-      hint: null
+      name: reading_log_heading
+      label: Daily Reading Log
+      hint: Fill in one entry for each day your student reads. Be honest about
+        the time spent so the teacher can track progress.
       type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: reading_goal
-      label: Reading Goal
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Full name of the student.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: reflections
-      label: Reflections
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: grade_level
+      label: Grade Level
+      hint: Select the student's current grade.
+      type: select_one
+      options:
+      - Pre-K
+      - Kindergarten
+      - 1st Grade
+      - 2nd Grade
+      - 3rd Grade
+      - 4th Grade
+      - 5th Grade
+      - 6th Grade
+      - 7th Grade
+      - 8th Grade
+      - 9th Grade
+      - 10th Grade
+      - 11th Grade
+      - 12th Grade
+      required: true
     - id: 4
-      name: reading_frequency
-      label: Reading Frequency
-      hint: null
-      type: number
+      name: reading_date
+      label: Date
+      hint: The day this reading happened.
+      type: date
       options: []
       required: true
     - id: 5
-      name: reading_duration
-      label: Reading Duration
-      hint: null
-      type: time
+      name: book_title
+      label: Book Title
+      hint: Title of the book or text that was read.
+      type: text
       options: []
       required: true
     - id: 6
+      name: author
+      label: Author
+      hint: Who wrote the book, if you know.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: pages_read
+      label: Pages Read
+      hint: Number of pages or chapters read today.
+      type: number
+      options: []
+      required: false
+    - id: 8
       name: reading_start_time
       label: Start Time
-      hint: null
+      hint: What time reading began.
       type: time
-      options: []
-      required: true
-    - id: 7
-      name: reading_end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 8
-      name: reading_date
-      label: Date
-      hint: null
-      type: date
       options: []
       required: false
     - id: 9
+      name: reading_end_time
+      label: End Time
+      hint: What time reading ended.
+      type: time
+      options: []
+      required: false
+    - id: 10
+      name: reading_duration
+      label: Minutes Read
+      hint: Total minutes spent reading today.
+      type: number
+      options: []
+      required: true
+    - id: 11
       name: reading_status
-      label: Status
-      hint: null
+      label: Reading Status
+      hint: Is the book finished, in progress, or not started?
       type: select_one
       options:
       - Reading Complete
       - Reading In Progress
       - Not Started
-      - Not Yet Assigned
-      - Not Applicable
-      required: false
-    - id: 10
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: reading_notes
-      label: Reading Notes
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 12
-      name: reading_frequency_goal
-      label: Reading Frequency Goal
-      hint: null
-      type: text
-      options: []
+      name: completed_independently
+      label: Read Independently
+      hint: Did the student read on their own, or with help?
+      type: select_one
+      options:
+      - Independently
+      - With help from an adult
+      - Read aloud by an adult
       required: false
     - id: 13
-      name: reading_duration_goal
-      label: Reading Duration Goal
-      hint: null
+      name: new_words
+      label: New Words Learned
+      hint: List any new or tricky words the student met today.
       type: text
       options: []
       required: false
     - id: 14
-      name: reading_start_time_goal
-      label: Start Time Goal
-      hint: null
+      name: reflections
+      label: Reflections
+      hint: What happened in the story, or what was the student's favorite part?
       type: text
       options: []
       required: false
     - id: 15
-      name: reading_end_time_goal
-      label: End Time Goal
-      hint: null
+      name: comments
+      label: Parent or Student Comments
+      hint: Anything the teacher should know about today's reading.
       type: text
       options: []
       required: false
     - id: 16
-      name: reading_date_goal
-      label: Date Goal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: reading_status_goal
-      label: Status Goal
-      hint: null
-      type: select_one
-      options:
-      - Reading Complete
-      - Reading In Progress
-      - Not Started
-      - Not Yet Assigned
-      - Not Applicable
-      required: false
-    - id: 18
-      name: reading_notes_goal
-      label: Reading Notes Goal
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: assigned_to
-      label: Assigned to
-      hint: null
-      type: select_one
-      options:
-      - Self
-      - Teacher
-      - Parent
-      - Peer
-      - Other
-      required: false
-    - id: 20
-      name: reading_frequency_goal_value
-      label: Reading Frequency Goal Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: reading_duration_goal_value
-      label: Reading Duration Goal Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: reading_start_time_goal_value
-      label: Start Time Goal Value
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: reading_end_time_goal
-      label: End Time Goal
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: reading_date_goal_value
-      label: Date Goal Value
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: reading_status_goal
-      label: Status Goal
-      hint: null
+      name: parent_signature
+      label: Parent or Guardian Signature
+      hint: Type your name to confirm this entry is accurate.
       type: text
       options: []
       required: false

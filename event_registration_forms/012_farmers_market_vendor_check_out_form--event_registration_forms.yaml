@@ -1,54 +1,54 @@
 inputSchema:
   type: object
   properties:
-    title: farmers_market_vendor_check_out_form
+    title: Farmers Market Vendor Check-Out Form
     pages:
     - id: 1
       name: vendor_details
-      label: vendor_details
-      hint: null
+      label: Business Name or Stall Number
+      hint: Which stall is checking out, exactly as listed on your market agreement.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: payment
-      label: payment
-      hint: null
-      type: text
+      label: Total Sales Collected Today ($)
+      hint: Enter your gross sales for the day as a whole dollar amount, for example 250.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: date_time
-      label: date_time
-      hint: null
-      type: text
+      label: Check-Out Date
+      hint: The market day this report covers.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: note
-      label: note
-      hint: null
-      type: note
+      label: Notes About Today's Sales
+      hint: Optional. Sell-outs, stock shortages, weather effects, or anything unusual.
+      type: text
       options: []
       required: false
     - id: 5
       name: email
-      label: email
-      hint: null
+      label: Vendor Email
+      hint: We send your check-out confirmation and receipt for stall fees here.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Used if market staff need to reach you about today's report.
       type: text
       options: []
       required: false
     - id: 7
       name: vendor_email
-      label: vendor email
-      hint: null
+      label: Bookkeeper or Manager Email
+      hint: Optional. A copy of this check-out record goes here if someone else handles your books.
       type: email
       options: []
       required: false

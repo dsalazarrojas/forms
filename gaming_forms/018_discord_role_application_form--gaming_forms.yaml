@@ -4,213 +4,78 @@ inputSchema:
     title: Discord Role Application Form
     pages:
     - id: 1
-      name: role_application
-      label: How do you know me
-      hint: null
+      name: discord_username
+      label: What is your Discord username?
+      hint: Include your full username and tag (e.g., player#1234) so we can match your application to your account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: server_experience
-      label: What server is this for
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: target_server
+      label: Which server are you applying to?
+      hint: Type the name of the Discord server where you would like the role.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: role_interests
-      label: What roles are you interested in
-      hint: null
+      name: requested_roles
+      label: Which roles are you interested in?
+      hint: Select every role you would like to be considered for.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Moderator
+      - Event Host
+      - Streaming Partner
+      - Community Helper
+      - Content Creator
+      - Other
+      required: true
     - id: 4
-      name: contact_info
-      label: What is your email
-      hint: null
-      type: email
+      name: referral
+      label: How did you find out about this role?
+      hint: If a current member referred you, include their Discord username here.
+      type: text
       options: []
       required: false
     - id: 5
-      name: timezone
-      label: What timezone are you in
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: timezone_hours
-      label: What hours are you available
-      hint: null
-      type: time
+      name: relevant_experience
+      label: What relevant experience do you have?
+      hint: Mention any past moderation, event hosting, or community work that fits the role.
+      type: text
       options: []
       required: false
+    - id: 6
+      name: why_this_role
+      label: Why do you want this role?
+      hint: Briefly explain what you hope to contribute to the server community.
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: about_me
-      label: About me
-      hint: null
-      type: note
+      name: weekly_availability
+      label: How much time can you give each week?
+      hint: Give a rough idea, such as 5-10 hours, and note your usual times if you can.
+      type: text
       options: []
       required: false
     - id: 8
-      name: discord_tags
-      label: What Discord tags do you want
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: timezone
+      label: What timezone are you in?
+      hint: For example EST, PST, or UTC+1, so moderators can plan around your availability.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: why_jotform
-      label: Why Jotform
-      hint: null
-      type: text
+      name: contact_email
+      label: What email should we use to contact you?
+      hint: Optional, and only needed if we cannot reach you on Discord.
+      type: email
       options: []
       required: false
     - id: 10
-      name: role_description
-      label: Why this role
-      hint: null
+      name: about_me
+      label: Tell us a little about yourself
+      hint: A short introduction so the moderation team knows who you are.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: contact_method
-      label: Contact method
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: timezone_offset
-      label: Timezone offset
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: timezone_aware
-      label: Timezone aware
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: roles_qualified
-      label: Roles qualified
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: timezone_label
-      label: Timezone label
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: timezone_aware_label
-      label: Timezone aware label
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: roles_aware_label
-      label: Roles aware label
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: timezone
-      label: Timezone
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: timezone_aware
-      label: Timezone aware
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 20
-      name: roles_aware
-      label: Roles aware
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: roles_description
-      label: Roles description
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: timezone_aware_description
-      label: Timezone aware description
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: roles_aware_description
-      label: Roles aware description
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: timezone_aware_aware
-      label: Timezone aware aware
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: roles_aware_aware
-      label: Roles aware aware
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

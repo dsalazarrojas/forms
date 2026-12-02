@@ -1,91 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: interactive_demo_approval_form
+    title: Interactive Demo Approval Form
     pages:
     - id: 1
-      name: demo_request
-      label: Demo Request
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
+      name: requester_email
+      label: Requester Email
+      hint: Enter your work email so the demo team can follow up with you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: company
-      label: Company
-      hint: null
+      name: company_name
+      label: Company Name
+      hint: Enter the company or organization requesting the demo.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: title
-      label: Title
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Enter your role, for example Product Manager or Sales Director.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number where you can be reached, if you want a call follow-up.
+      type: text
       options: []
       required: false
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: demo_description
+      label: Demo Description
+      hint: Briefly describe the product or feature you want demonstrated and the audience who will attend.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: approval_status
-      label: Approval Status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Rejected
-      required: false
-    - id: 8
-      name: demo_date
-      label: Demo Date
-      hint: null
+      name: preferred_demo_date
+      label: Preferred Demo Date
+      hint: Select your preferred date for the demo.
       type: date
       options: []
       required: false
-    - id: 9
-      name: demo_time
-      label: Demo Time
-      hint: null
+    - id: 8
+      name: preferred_demo_time
+      label: Preferred Demo Time
+      hint: Select your preferred time for the demo.
       type: time
       options: []
       required: false
+    - id: 9
+      name: demo_location_or_format
+      label: Demo Location or Format
+      hint: Indicate whether you prefer an on-site, virtual, or hybrid demo.
+      type: select_one
+      options:
+      - On-site
+      - Virtual
+      - Hybrid
+      required: false
     - id: 10
-      name: demo_location
-      label: Demo Location
-      hint: null
-      type: text
+      name: expected_attendees
+      label: Expected Number of Attendees
+      hint: Enter the approximate number of people who will attend the demo.
+      type: number
       options: []
       required: false
     - id: 11
-      name: demo_duration
-      label: Demo Duration
-      hint: null
-      type: number
-      options: []
+      name: approval_status
+      label: Approval Status
+      hint: For reviewers only. Leave blank when submitting; approvers will set the status here.
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Rejected
+      - Needs more information
       required: false
     - id: 12
       name: additional_notes
       label: Additional Notes
-      hint: null
-      type: note
+      hint: Add any other context that will help the demo team prepare, such as tools you currently use.
+      type: text
       options: []
       required: false

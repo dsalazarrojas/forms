@@ -1,182 +1,133 @@
 inputSchema:
   type: object
   properties:
-    title: premier_designs_style_quiz
+    title: Premier Designs Jewelry Style Quiz
     pages:
     - id: 1
-      name: form_questions
-      label: form_questions
-      hint: null
+      name: full_name
+      label: Your Name
+      hint: So we can address your style profile to you.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: email
+      label: Email Address
+      hint: Your style profile and personalized picks are sent here.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: wear_frequency
+      label: How Often Do You Wear Jewelry?
+      hint: There's no wrong answer — it shapes what we recommend.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: question_one
-      label: first_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: question_two
-      label: second_ques
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Every single day
+      - Most days
+      - Special occasions only
+      - Rarely
+      required: true
     - id: 4
-      name: question_three
-      label: third_ques
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: style_vibe
+      label: Which Description Sounds Most Like You?
+      hint: Pick the one you'd want people to say about your look.
+      type: select_one
+      options:
+      - Classic and timeless
+      - Bold and glamorous
+      - Boho and relaxed
+      - Minimalist and modern
+      - Romantic and feminine
+      required: true
     - id: 5
-      name: question_four
-      label: fourth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: metal_preference
+      label: Favorite Metal Finish
+      hint: What you own the most of, or keep coming back to.
+      type: select_one
+      options:
+      - Yellow gold
+      - Silver or white gold
+      - Rose gold
+      - Mixed metals
+      - Not sure yet
+      required: true
     - id: 6
-      name: question_five
-      label: fifth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: statement_preference
+      label: Your Ideal Piece Is...
+      hint: How much attention do you want your jewelry to get?
+      type: select_one
+      options:
+      - A subtle everyday accent
+      - A conversation-starting statement piece
+      - Somewhere in between
+      required: true
     - id: 7
-      name: question_six
-      label: sixth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: main_occasion
+      label: Where Will You Wear It Most?
+      hint: Think about your typical week, not just special events.
+      type: select_one
+      options:
+      - Work and daytime
+      - Evenings out
+      - Weekends and casual plans
+      - Travel and vacations
+      - A mix of everything
+      required: true
     - id: 8
-      name: question_seven
-      label: seventh_ques
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: wardrobe_palette
+      label: What Dominates Your Wardrobe?
+      hint: Jewelry shows up differently against different colors.
+      type: select_one
+      options:
+      - Neutrals (black, white, gray, navy)
+      - Earth tones
+      - Bright colors
+      - Pastels
+      - Prints and patterns
+      required: true
     - id: 9
-      name: question_eight
-      label: eighth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: favorite_piece
+      label: Go-To Piece
+      hint: If you could only wear one type for a month, which would it be?
+      type: select_one
+      options:
+      - Earrings
+      - Necklace
+      - Bracelet
+      - Ring
+      - A little of everything
+      required: true
     - id: 10
-      name: question_nine
-      label: ninth_ques
-      hint: null
-      type: text
-      options: []
+      name: comfort_dealbreakers
+      label: Any Deal-Breakers?
+      hint: Select everything we should steer away from.
+      type: select_multiple
+      options:
+      - Heavy pieces
+      - Long dangle earrings
+      - Rings that catch on things
+      - Nickel sensitivity
+      - None of these
       required: false
     - id: 11
-      name: question_ten
-      label: tenth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: budget_range
+      label: Typical Spend Per Piece
+      hint: Helps us suggest pieces at the right price point.
+      type: select_one
+      options:
+      - Under $30
+      - $30 to $60
+      - $60 to $100
+      - Over $100
+      required: true
     - id: 12
-      name: question_eleven
-      label: eleventh_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: question_twelve
-      label: twelfth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: question_thirteen
-      label: thirteenth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: question_fifteen
-      label: fifteenth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: question_sixteen
-      label: sixteenth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: question_seventeen
-      label: seventeenth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: question_eeighteen
-      label: eighteenth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: question_nineteen
-      label: nineteenth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: question_twenty
-      label: twentieth_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: question_twenty_one
-      label: twentyone_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: question_twenty_two
-      label: twentytwo_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: question_twenty_three
-      label: twentythree_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: question_twenty_four
-      label: twentyfour_ques
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: question_twenty_five
-      label: twentyfive_ques
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: shopping_for
+      label: Who Are You Shopping For?
+      hint: Gift recommendations follow different rules than self-purchases.
+      type: select_one
+      options:
+      - Myself
+      - A gift
+      - Both
+      required: true

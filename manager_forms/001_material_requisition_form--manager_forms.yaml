@@ -4,126 +4,92 @@ inputSchema:
     title: Material Requisition Form
     pages:
     - id: 1
-      name: first_page
-      label: Order Form
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name, as the person requesting the material or equipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_section
-      label: Form Section
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: form_section_label
-      label: Section Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: form_section_description
-      label: Section Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: form_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: prophet
-      label: Prophet
-      hint: null
+      name: department
+      label: Department
+      hint: Select the department the request is being made for.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: form_date_end
-      label: Date End
-      hint: null
+      - Operations
+      - Maintenance
+      - Production
+      - Warehouse
+      - Office
+      - Other
+      required: true
+    - id: 3
+      name: request_date
+      label: Request Date
+      hint: The date you are submitting this requisition.
       type: date
       options: []
-      required: false
-    - id: 8
-      name: equipment_type
-      label: Equipment Type
-      hint: null
-      type: select_multiple
+      required: true
+    - id: 4
+      name: material_name
+      label: Material or Equipment Name
+      hint: The name of the material, part, or piece of equipment you need.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: quantity
+      label: Quantity
+      hint: How many units you need. Use a whole number.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: unit_of_measure
+      label: Unit of Measure
+      hint: The unit the quantity is counted in.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Each
+      - Box
+      - Case
+      - Pallet
+      - Roll
+      - Liter
+      - Meter
+      required: false
+    - id: 7
+      name: needed_by_date
+      label: Needed By Date
+      hint: The date the material must be available for the job.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: project_name
+      label: Project or Job Name
+      hint: The project, work order, or job this material supports.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: equipment_type
-      label: Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: delivery_location
+      label: Delivery Location
+      hint: Where the material should be delivered or stored.
+      type: text
+      options: []
       required: false
     - id: 10
-      name: equipment_id
-      label: Equipment Id
-      hint: null
-      type: number
+      name: purpose
+      label: Purpose
+      hint: A short explanation of why the material is needed.
+      type: text
       options: []
       required: false
     - id: 11
-      name: equipment_id
-      label: Equipment Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: location
-      label: Location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 13
-      name: equipment_description
-      label: Equipment Description
-      hint: null
+      name: comments
+      label: Comments
+      hint: Additional notes for the inventory or approval team.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: form_comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 15
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: assigned_user
-      label: Assigned User
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

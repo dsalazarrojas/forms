@@ -1,208 +1,232 @@
 inputSchema:
   type: object
   properties:
-    title: neurosomatic_breath_client_evaluation_form
+    title: Neurosomatic Breath Client Evaluation Form
     pages:
     - id: 1
       name: general_information
-      label: General Information
-      hint: null
+      label: Client Background
+      hint: Briefly cover your experience with breathwork or body-based practices and what brought you to the studio.
       type: text
       options: []
       required: false
     - id: 2
       name: medical_history
-      label: Medical History
-      hint: null
+      label: Health History Summary
+      hint: Voluntarily list conditions, injuries, medications, allergies, or past reactions to breathing exercises we should know about to keep sessions safe.
       type: text
       options: []
       required: false
     - id: 3
       name: symptoms
-      label: Symptoms
-      hint: null
+      label: Current Respiratory Symptoms
+      hint: Select the one option that best describes your breathing today.
       type: select_one
       options:
-      - Dry Cough
-      - Wet Cough
-      - Coughing up Blood
-      - No Symptoms
+      - No Respiratory Symptoms
+      - Occasional Cough
+      - Persistent Cough
+      - Shortness Of Breath At Rest
       required: true
     - id: 4
       name: breath_patterns
-      label: Breath Patterns
-      hint: null
+      label: Breathing Patterns Observed In Session
+      hint: Practitioner use - select every pattern you observed during today's session.
       type: select_multiple
       options:
-      - Normal
-      - Abnormal
+      - Nasal Breathing
+      - Mouth Breathing
+      - Shallow Upper-Chest Breathing
+      - Deep Diaphragmatic Breathing
       required: true
     - id: 5
       name: oxygen_saturation
-      label: Oxygen Saturation
-      hint: null
+      label: Oxygen Saturation Reading (%)
+      hint: Practitioner use - if a pulse oximeter is available, record the percentage shown (typically 95-100). Leave blank otherwise.
       type: number
       options: []
-      required: true
+      required: false
     - id: 6
       name: peak_flow_rates
-      label: Peak Flow Rates
-      hint: null
+      label: Peak Flow Reading (L/min)
+      hint: Practitioner use - record only if a peak flow meter was used today. Leave blank otherwise.
       type: number
       options: []
-      required: true
+      required: false
     - id: 7
       name: flow_volumes
-      label: Flow Volumes
-      hint: null
+      label: Measured Lung Volume (Liters)
+      hint: Practitioner use - record only if calibrated measuring equipment was used. Leave blank otherwise.
       type: number
       options: []
-      required: true
+      required: false
     - id: 8
       name: lung_function_tests
-      label: Lung Function Tests
-      hint: null
+      label: Recent Lung Function Test Result
+      hint: If the client has had a medically ordered lung function test, select its result. Choose Not Tested when unknown.
       type: select_one
       options:
       - Normal
       - Abnormal
+      - Not Tested
       required: false
     - id: 9
       name: breathing_patterns
-      label: Breathing Patterns
-      hint: null
+      label: Typical Daily Breathing Habits
+      hint: Select every habit the client reports noticing in daily life.
       type: select_multiple
       options:
-      - Normal
-      - Abnormal
+      - Mouth Breathing During Sleep
+      - Frequent Sighing
+      - Breath Holding Under Stress
+      - Waking Up Short Of Breath
+      - None Of These
       required: false
     - id: 10
       name: oxygen_flow_devices_used
-      label: Oxygen Flow Devices Used
-      hint: null
+      label: Respiratory Devices Used
+      hint: Select every device the client regularly uses. Choose None if applicable.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - None
+      - Inhaler
+      - CPAP Machine
+      - Oxygen Concentrator
+      - Pulse Oximeter At Home
       required: true
     - id: 11
       name: medication_history
-      label: Medication History
-      hint: null
-      type: select_multiple
+      label: Currently Taking Medications?
+      hint: Answer whether the client is currently taking any prescription or over-the-counter medications. Details go in the Health History Summary.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Prefer Not To Answer
       required: false
     - id: 12
       name: medication_allergies
-      label: Medication Allergies
-      hint: null
-      type: select_multiple
+      label: Known Medication Allergies?
+      hint: Select whether the client has known medication allergies. If yes, list them in the Health History Summary.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not Sure
       required: false
     - id: 13
       name: medication_sensitivities
-      label: Medication Sensitivities
-      hint: null
-      type: select_multiple
+      label: Medication Sensitivities?
+      hint: Select whether the client reports sensitivities or adverse reactions to medications. Details go in the Health History Summary.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Not Sure
       required: false
     - id: 14
       name: medication_interactions
-      label: Medication Interactions
-      hint: null
-      type: select_multiple
+      label: Past Reactions To Breathing Exercises?
+      hint: Select any strong reactions the client has experienced during breathwork, such as dizziness, tingling, or panic. Ask before assuming.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - No Reactions
+      - Dizziness Or Tingling
+      - Anxiety Or Panic
+      - Multiple Reactions
+      - Never Tried Breathwork Before
       required: false
     - id: 15
       name: other_medical_conditions
-      label: Other Medical Conditions
-      hint: null
-      type: select_multiple
+      label: Other Medical Conditions Disclosed?
+      hint: Select whether the client disclosed conditions beyond those in their summary, such as cardiovascular issues or pregnancy. Describe them in the Health History Summary.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
+      - Prefer Not To Answer
       required: false
     - id: 16
       name: patient_outcomes
-      label: Patient Outcomes
-      hint: null
+      label: Outcomes Reported After Session
+      hint: Practitioner use - select every outcome the client reported experiencing.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Reduced Stress
+      - Easier Breathing
+      - Improved Sleep That Night
+      - Emotional Release
+      - No Noticeable Change
       required: false
     - id: 17
       name: follow_up_schedules
-      label: Follow-up Schedules
-      hint: null
-      type: select_multiple
+      label: Preferred Follow-Up Frequency
+      hint: Select the session cadence the client wants going forward.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Weekly
+      - Every Two Weeks
+      - Monthly
+      - As Needed
+      - No Further Sessions
       required: false
     - id: 18
       name: treatment_plans
-      label: Treatment Plans
-      hint: null
+      label: Recommended Next Steps
+      hint: Practitioner use - select every recommendation made to the client today.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Continue Current Program
+      - Add Daily Breathing Homework
+      - Try A Different Session Format
+      - Consult A Physician Before Continuing
       required: false
     - id: 19
       name: client_comments
-      label: Client Comments
-      hint: null
+      label: Confidentiality Notice
+      hint: What you share here helps us keep sessions safe and effective. Your answers are stored securely, seen only by your practitioner and studio management, and never shared without your written permission except where the law requires it.
       type: note
       options: []
       required: false
     - id: 20
       name: client_signature
-      label: Client Signature
-      hint: null
+      label: Client Acknowledgment
+      hint: Type your full legal name to confirm the information above is accurate to the best of your knowledge.
       type: text
       options: []
       required: true
     - id: 21
       name: staff_signature
-      label: Staff Signature
-      hint: null
+      label: Practitioner Signature
+      hint: Practitioner use - type your name to confirm you reviewed this evaluation with the client.
       type: text
       options: []
       required: true
     - id: 22
       name: date
-      label: Date
-      hint: null
+      label: Evaluation Date
+      hint: Enter the date this evaluation took place.
       type: date
       options: []
       required: true
     - id: 23
       name: time
-      label: Time
-      hint: null
+      label: Evaluation Time
+      hint: Enter the approximate start time of the session.
       type: time
       options: []
       required: true
     - id: 24
       name: staff_name
-      label: Staff Name
-      hint: null
+      label: Practitioner Name
+      hint: Enter the full name of the practitioner conducting this evaluation.
       type: text
       options: []
       required: true
     - id: 25
       name: staff_title
-      label: Staff Title
-      hint: null
+      label: Practitioner Title Or Certification
+      hint: Enter your role or certification level, for example Certified Breathwork Facilitator.
       type: text
       options: []
       required: true

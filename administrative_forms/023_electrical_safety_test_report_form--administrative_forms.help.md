@@ -1,67 +1,33 @@
-# electrical_safety_test_report_form - Help Guide
+# Electrical Safety Test Report Form - Help Guide
+
 ## Purpose
-This form is used to report the safety test results of electrical systems in an organization.
+This form documents the results of an electrical safety test on a specific asset or system. It is used by qualified electricians, technicians, or safety officers to record where and how testing was done, what was found, and whether follow-up work is needed. The report supports internal tracking and handoff to maintenance, not a regulatory filing by itself.
 
 ## How To Complete This Form
-To fill in this form, follow these steps:
-
-1. Enter the safety test results in the **Safety Test Results** field (Page 1).
-2. Choose the **Electrical Systems Safety Status** for each system (Page 1).
-3. Describe the **Electrical Systems Description** (Page 1).
-4. Enter the **Test Location** where the safety test was conducted (Page 1).
-5. List the **Electrical Systems Equipment** used during the test (Page 1).
-6. Enter the date and time of the safety test in the **Safety Test Date** and **Safety Test Time** fields (Page 1).
-7. Identify the person who conducted the test in the **Test Conducted By** field (Page 1).
-8. Enter any comments or notes about the test in the **Comments** field (Page 1).
-9. Choose the **Electrical Systems Risk Assessment** level (Page 1).
-10. List any **Electrical Systems Hazards** identified during the test (Page 1).
-11. Enter the title of the person who conducted the test in the **Test Conducted By Title** field (Page 1).
-12. Attach any **Electrical Systems Evidence** collected during the test (Page 1).
-13. Provide any references or sources used for the test in the **Electrical Systems References** field (Page 1).
-14. Enter any other comments about the test in the **Other Comments** field (Page 1).
-15. Choose whether certification is required for the electrical system (Page 1).
-16. Choose the test frequency (Page 1).
-17. Choose the test method used (Page 1).
-18. Choose the test status (Page 1).
-19. Enter any notes about the test in the **Electrical Systems Notes** field (Page 1).
-20. Enter the date of the test report (Page 2).
-21. Identify the person who reported the test in the **Test Reported By** field (Page 2).
-22. Identify the person who tested the electrical system in the **Electrical Systems Tester** field (Page 2).
-23. Enter the title of the person who tested the electrical system in the **Electrical Systems Tester Title** field (Page 2).
-24. Identify the person who reviewed the test in the **Electrical Systems Reviewed By** field (Page 2).
+Start with the location and equipment description so the asset can be identified later. Record the test date, the name and qualification of the person who performed the test, and the methods you applied. Summarize results, choose an overall status, note any hazards and their risk level, and list corrective actions. Complete the report date and reviewer fields before submitting.
 
 ## Field-by-Field Explanation
+* **Test Location** (`test_location`, text, required): Building, floor, or asset location.
+* **Equipment or System Tested** (`equipment_description`, text, required): Specific system or device tested.
+* **Test Date** (`safety_test_date`, date, required): When testing occurred.
+* **Tested By** (`test_conducted_by`, text, required): Qualified performer’s name.
+* **Tester Qualification or Title** (`test_conducted_by_title`, text, optional): License or role.
+* **Test Method Used** (`test_method`, select_multiple, required): Visual, insulation resistance, earth continuity, polarity, functional.
+* **Test Frequency** (`test_frequency`, select_one, optional): Scheduled interval.
+* **Test Results Summary** (`test_results_summary`, text, required): Key measurements and observations.
+* **Overall Test Status** (`test_status`, select_one, required): Pass, fail, conditional pass, or not tested.
+* **Hazards or Defects Identified** (`hazards_identified`, text, optional): Defects or "None."
+* **Risk Level** (`risk_level`, select_one, optional): Low through critical.
+* **Corrective Actions Required** (`corrective_actions`, text, optional): Repairs or retests.
+* **Certification or Re-test Required** (`certification_required`, select_one, optional): Whether formal follow-up is needed.
+* **Report Date** (`test_report_date`, date, required): When the report was written.
+* **Reported By** (`reported_by`, text, optional): Author if different from tester.
+* **Reviewed By** (`reviewed_by`, text, optional): Supervisor or safety officer.
+* **Additional Notes** (`additional_notes`, text, optional): Instrument IDs, references, evidence locations.
 
-* **Safety Test Results**: Enter the results of the safety test, including any defects or issues found. (Required)
-* **Electrical Systems Safety Status**: Choose the status of the electrical system after the test. (Required)
-* **Electrical Systems Description**: Describe the electrical system being tested. (Required)
-* **Test Location**: Enter the location where the safety test was conducted. (Required)
-* **Electrical Systems Equipment**: List the equipment used during the test. (Required)
-* **Safety Test Date**: Enter the date of the safety test. (Required)
-* **Safety Test Time**: Enter the time of the safety test. (Required)
-* **Test Conducted By**: Identify the person who conducted the test. (Required)
-* **Comments**: Enter any comments or notes about the test. (Optional)
-* **Electrical Systems Risk Assessment**: Choose the risk assessment level. (Optional)
-* **Electrical Systems Hazards**: List any hazards identified during the test. (Optional)
-* **Test Conducted By Title**: Enter the title of the person who conducted the test. (Optional)
-* **Electrical Systems Evidence**: Attach any evidence collected during the test. (Optional)
-* **Electrical Systems References**: Provide any references or sources used for the test. (Optional)
-* **Other Comments**: Enter any other comments about the test. (Optional)
-* **Electrical Systems Certication Required**: Choose whether certification is required for the electrical system. (Optional)
-* **Electrical Systems Test Frequency**: Choose the test frequency. (Optional)
-* **Electrical Systems Test Method**: Choose the test method used. (Optional)
-* **Electrical Systems Test Status**: Choose the test status. (Optional)
-* **Electrical Systems Notes**: Enter any notes about the test. (Optional)
-* **Test Report Date**: Enter the date of the test report. (Optional)
-* **Test Reported By**: Identify the person who reported the test. (Optional)
-* **Electrical Systems Tester**: Identify the person who tested the electrical system. (Optional)
-* **Electrical Systems Tester Title**: Enter the title of the person who tested the electrical system. (Optional)
-* **Electrical Systems Reviewed By**: Identify the person who reviewed the test. (Optional)
+## Before publishing
+This report is an internal record and does not by itself certify compliance with electrical codes, OSHA, or insurer requirements. Testing must be performed by a qualified person using calibrated equipment, with lockout/tagout where applicable. Do not imply that a "Pass" in this form equals code compliance or that it authorizes continued use of faulty equipment — route failures through your formal work-order and de-energization process. Customize test methods and frequency options to match your assets, and retain reports per your safety-record retention schedule. Keep evidence photos and calibration records linked outside the form.
 
 ## Tips
-
-* Make sure to fill in all the required fields accurately.
-* Enter any relevant information to ensure a complete and accurate test report.
-* Use the options available for the test status, risk assessment, test method, and test frequency.
-* Attach any evidence or references collected during the test.
-* Review the test report before submitting it.
+* Be specific in the equipment field — include asset tags or panel numbers.
+* If status is Fail or Conditional Pass, file a separate maintenance request and reference this report number.

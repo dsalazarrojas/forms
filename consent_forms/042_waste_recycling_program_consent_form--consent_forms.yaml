@@ -1,92 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: waste_recycling_program_consent_form
+    title: Waste Recycling Program Enrollment Consent Form
     pages:
     - id: 1
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: organization_name
-      label: Organization
-      hint: null
+      name: participant_full_name
+      label: Participant Full Name
+      hint: The person enrolling in the recycling program and signing this consent.
       type: text
       options: []
       required: true
+    - id: 2
+      name: organization_name
+      label: Organization or Business Name
+      hint: Leave blank if you are enrolling a household rather than an organization.
+      type: text
+      options: []
+      required: false
     - id: 3
-      name: address
-      label: Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: participant_type
+      label: Participant Type
+      hint: What kind of location is being enrolled.
+      type: select_one
+      options:
+      - Household
+      - Business
+      - School or nonprofit
+      - Multi-unit property managed on tenants' behalf
+      required: true
     - id: 4
-      name: phone_number
-      label: Contact Number
-      hint: null
+      name: service_address
+      label: Collection Address
+      hint: The street address where recycling will be collected. Include unit or suite numbers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email_address
-      label: Contact Email
-      hint: required field
-      type: email
+      name: phone_number
+      label: Contact Phone Number
+      hint: Used for collection-day questions and service alerts.
+      type: text
       options: []
       required: true
     - id: 6
-      name: consent_date
-      label: Consent Date
-      hint: null
-      type: date
+      name: email_address
+      label: Contact Email Address
+      hint: Where you will receive your collection calendar, reminders, and program updates.
+      type: email
       options: []
       required: true
     - id: 7
-      name: participant_consent
-      label: Participant Consent
-      hint: null
+      name: waste_streams
+      label: Materials You Will Recycle
+      hint: Select every stream you plan to set out so we can deliver the right containers.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Paper and cardboard
+      - Plastic containers and bottles
+      - Glass bottles and jars
+      - Metal cans
+      - Food and yard organics
+      - Electronics at scheduled drop-off events only
       required: true
     - id: 8
-      name: comments
-      label: Comments
-      hint: null
+      name: preferred_collection_day
+      label: Preferred Collection Day
+      hint: Choose the weekday that works best; final routes are confirmed in your welcome packet.
+      type: select_one
+      options:
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      required: true
+    - id: 9
+      name: program_rules_summary
+      label: Program Rules Summary
+      hint: Participants agree to set out only accepted materials rinsed and free of food residue, to keep recyclables out of plastic bags unless the program provides approved bags, to never place hazardous waste such as batteries, paint, chemicals, or medical sharps in program containers, and to store provided bins responsibly. Bins remain the property of the program. Missed collections must be reported within 48 hours to be rescheduled.
       type: note
       options: []
       required: false
-    - id: 9
-      name: signature
-      label: Signature
-      hint: null
-      type: text
-      options: []
-      required: true
     - id: 10
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
-      options: []
+      name: rules_consent
+      label: Program Rules Consent
+      hint: Your agreement to follow the rules summarized above and in the full program guide.
+      type: select_one
+      options:
+      - I have read and agree to the program rules
+      - I do not agree - please contact me with questions
       required: true
     - id: 11
-      name: assigned_user
-      label: Assigned User
-      hint: null
+      name: communications_consent
+      label: Communications Consent
+      hint: Agreeing lets the program email or text you about schedule changes, contamination notices, and annual recycling reports.
+      type: select_one
+      options:
+      - Yes - send me program updates by email and text
+      - Email only
+      - No - contact me only when necessary about my account
+      required: true
+    - id: 12
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional - gate codes, bin placement instructions, or questions for the program team.
       type: text
       options: []
       required: false
-    - id: 12
-      name: submitted_date
-      label: Date Submitted
-      hint: null
+    - id: 13
+      name: signature
+      label: Signature
+      hint: Type your full legal name to sign this enrollment consent.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: signed_date
+      label: Date Signed
+      hint: The date you completed this form.
       type: date
       options: []
-      required: false
+      required: true

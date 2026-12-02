@@ -12,75 +12,68 @@
 inputSchema:
   type: object
   properties:
-    title: off_site_equipment_condition_monitoring_request
+    title: Off-Site Equipment Condition Monitoring Request
     pages:
     - id: 1
       name: off_site_equipment_details
-      label: off_site_equipment_details
-      hint: null
+      label: Equipment Details
+      hint: Briefly describe the equipment that needs monitoring or maintenance.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: equipment_id
-      label: equipment_id
-      hint: null
+      label: Equipment ID
+      hint: The unique identifier or asset number for the equipment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: equipment_type
-      label: equipment_type
-      hint: null
+      label: Equipment Type
+      hint: The type of equipment, for example a generator, pump, or HVAC unit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: site_access_notes
-      label: site_access_notes
-      hint: null
+      label: Site Access Notes
+      hint: How to reach the equipment, including security, parking, or on-site contact instructions.
       type: text
       options: []
       required: false
     - id: 5
       name: scheduling_details
-      label: scheduling_details
-      hint: null
+      label: Scheduling Details
+      hint: Describe when and how the maintenance should be scheduled, including any timing constraints.
       type: text
       options: []
       required: false
     - id: 6
       name: maintenance_schedule_date
-      label: maintenance_schedule_date
-      hint: null
+      label: Preferred Maintenance Date
+      hint: The date you would like the maintenance to take place.
       type: date
       options: []
       required: false
     - id: 7
       name: maintenance_schedule_time
-      label: maintenance_schedule_time
-      hint: null
+      label: Preferred Maintenance Time
+      hint: The time of day you would prefer for the maintenance visit.
       type: time
       options: []
       required: false
     - id: 8
       name: maintenance_team
-      label: maintenance_team
-      hint: null
+      label: Maintenance Team
+      hint: The team you would like to perform the maintenance. Leave blank if the coordinator should assign one.
       type: text
       options: []
       required: false
     - id: 9
       name: next_steps
-      label: next_steps
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: assigned_to
-      label: assigned_to
-      hint: null
+      label: Next Steps
+      hint: List any follow-up actions needed after maintenance is complete, such as a re-inspection or a written report.
       type: text
       options: []
       required: false

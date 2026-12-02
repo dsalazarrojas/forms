@@ -1,38 +1,34 @@
-# digital_marketing_instructor_feedback_form - Help Guide
+# Digital Marketing Instructor Feedback - Help Guide
+
 ## Purpose
-The purpose of this form is to collect feedback from instructors on the effectiveness of a digital marketing course. Instructors will be asked to evaluate the course's quality and provide their opinions on its usefulness.
+Students complete this survey at the end of a digital marketing course to evaluate how well their instructor taught it. It captures which topics your cohort covered, an overall rating, what the instructor did well, and where they could improve. The program coordinator uses results to coach instructors, recognize strong teaching, and fix course logistics - it has no effect on your grades or standing.
 
 ## How To Complete This Form
-To complete this form, please follow the steps below:
 
-1. Read the form carefully and answer each question truthfully.
-2. Select "Yes" or "No" for the "Course Evaluation Form" question.
-3. Enter your name in the "instructor_name" field.
-4. Enter the name of the course you are evaluating in the "course_name" field.
-5. Provide feedback on the course in the "feedback" field.
-6. Enter a rating for the course on a scale from 1-10 in the "rating" field.
-7. Enter your email address in the "email" field.
-8. Enter your phone number in the "phone" field.
-9. Provide any additional comments you have about the course in the "comments" field.
-10. Check the "submitted_by" field to indicate who completed the form and check the "submitted_to" field to indicate who the form is being submitted to.
-10. Enter the date the form was submitted in the "submitted_date" field.
+1. Select the topics your course covered and name your instructor and course cohort.
+2. Rate your instructor from 1 to 10 on their teaching.
+3. Describe specifically what they did well and anything they could improve.
+4. Tell us whether you would recommend them and add notes about materials or logistics if relevant.
+5. Optionally add your email for follow-up, then submit before the feedback window closes.
 
 ## Field-by-Field Explanation
 
-* **Course Evaluation Form (Yes/No)**: This question asks if you, as an instructor, believe the course has been effective. Please select "Yes" if you think the course was effective and "No" otherwise.
-* **instructor_name**: This field allows you to enter your name as the instructor who evaluated the course.
-* **course_name**: This field is where you enter the name of the course that you are providing feedback on.
-* **feedback**: This field allows you to provide any comments or thoughts you have about the course.
-* **rating**: This field asks you to rate the course on a scale from 1-10, with 1 being the lowest and 10 being the highest rating.
-* **email**: This field is where you enter your email address so that we can contact you with any further questions or concerns.
-* **phone**: This field is where you enter your phone number so that we can contact you with any further questions or concerns.
-* **comments**: This field allows you to provide any additional comments you have about the course.
-* **additional_comments**: This field allows you to provide any additional comments you have about the course.
-* **submitted_by**: This field allows you to indicate who completed the form, you or someone else.
-* **submitted_to**: This field allows you to indicate who the form is being submitted to.
-* **submitted_date**: This field is where you enter the date the form was submitted.
+* **Topics Covered in Your Course** (`select_multiple`, required): Lets us compare feedback across course versions.
+* **Instructor's Name** (`text`, required): Who taught your sessions.
+* **Course Name or Cohort** (`text`, required): Course title plus cohort or dates.
+* **What Did Your Instructor Do Well?** (`text`, required): Specific strengths worth recognizing.
+* **Overall Instructor Rating (1-10)** (`number`, required): Rates the teaching, not the course content.
+* **Email Address** (`email`, optional): Only used if you ask to be contacted.
+* **Would You Recommend This Instructor?** (`select_one`, optional): From Definitely to Definitely not.
+* **What Could the Instructor Improve?** (`text`, optional): Constructive suggestions about teaching.
+* **Anything Else About the Course or Program** (`text`, optional): Materials, platform, or logistics comments.
+* **Your Role in the Course** (`select_one`, optional): Student, auditor, sponsored trainee, or other.
+* **Campus or Location** (`text`, optional): Which campus or online program you attended.
+* **Date of Last Class Attended** (`date`, optional): Matches your feedback to the right term.
 
-## Tips
-* Please be honest and truthful in your answers.
-* Please provide as much information as you can about the course.
-* If you are unsure about any question, please ask for clarification before submitting the form.
+## Before Publishing
+
+- State your anonymity policy plainly: email is optional here, but tell students whether responses are shared with the instructor anonymously, in summary form only, or with names.
+- Commit to not sharing identifiable feedback with the instructor until final grades or certificates are issued, if your program grades students.
+- Say how long you keep responses and who on the program team can read them.
+- If you promise follow-up on serious complaints (for example fairness or harassment concerns), name the contact channel on the hosting page rather than relying on this form alone.

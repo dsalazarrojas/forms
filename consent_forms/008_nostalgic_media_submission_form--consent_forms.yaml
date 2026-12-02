@@ -1,182 +1,194 @@
 inputSchema:
   type: object
   properties:
-    title: nostalgic_media_submission_form
+    title: Nostalgic Media Submission and Consent Form
     pages:
     - id: 1
       name: form_header
-      label: form_header
-      hint: null
+      label: Share a Piece of the Past
+      hint: Submit a photo, video, recording, or keepsake to the nostalgia archive and tell us its story. Fields marked required help us catalog and credit your item correctly.
       type: note
       options: []
       required: false
     - id: 2
       name: creator
-      label: creator
-      hint: Name of the creator(s) for this submission form
+      label: Creator or Photographer Name
+      hint: Who originally made or captured this item, if known. Enter Unknown if you are not sure.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact
-      label: contact
-      hint: Creator contact information or other relevant details
+      label: Submitted By (Your Name)
+      hint: Your name if you are submitting on behalf of the creator, for example a family collection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: organization
-      label: organization
-      hint: null
+      label: Organization or Collection
+      hint: Optional; the school, club, business, or family collection the item belongs to.
       type: text
       options: []
       required: false
     - id: 5
       name: location
-      label: location
-      hint: null
+      label: Where the Media Originated
+      hint: City, town, or region connected to the item, such as where the photo was taken.
       type: text
       options: []
       required: false
     - id: 6
       name: date
-      label: date
-      hint: null
+      label: Approximate Date of the Media
+      hint: Your best guess is fine; archivists can refine dates later.
       type: date
       options: []
       required: false
     - id: 7
       name: time
-      label: time
-      hint: null
-      type: time
+      label: Era or Decade
+      hint: If you do not know an exact date, give the era instead, for example mid-1970s.
+      type: text
       options: []
       required: false
     - id: 8
       name: file
-      label: file
-      hint: Please upload the file(s) to be submitted
+      label: Link to Your File
+      hint: Paste a shareable link to your scanned photo, video, or audio file from Drive, Dropbox, or similar.
       type: text
       options: []
       required: false
     - id: 9
-      name: file_url
-      label: file_url
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: media_type
+      label: Media Type
+      hint: What kind of item are you sharing?
+      type: select_one
+      options:
+      - Photograph
+      - Home movie or video
+      - Audio recording
+      - Printed clipping or program
+      - Scanned memorabilia
+      - Other
+      required: true
     - id: 10
-      name: file_name
-      label: file_name
-      hint: null
+      name: title_of_item
+      label: Title or Caption
+      hint: A short name for the item, for example Graduation Day, Lincoln Park 1968.
       type: text
       options: []
       required: false
     - id: 11
-      name: file_type
-      label: file_type
-      hint: null
+      name: people_in_media
+      label: People or Event Shown
+      hint: Names of people visible or the event captured, left to right if possible.
       type: text
       options: []
       required: false
     - id: 12
-      name: file_size
-      label: file_size
-      hint: null
-      type: text
-      options: []
+      name: condition_of_original
+      label: Condition of the Original
+      hint: Helps archivists plan restoration or careful handling.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Worn or faded
+      - Damaged
+      - Not applicable (born-digital)
       required: false
     - id: 13
       name: file_description
-      label: file_description
-      hint: null
+      label: Describe the Item
+      hint: One or two paragraphs covering what the item shows and any background you know about it.
       type: text
       options: []
-      required: false
+      required: true
     - id: 14
       name: submission
-      label: submission
-      hint: Please describe your submission in 1-2 paragraphs
+      label: The Story Behind It
+      hint: Memories, anecdotes, or why this piece matters to you or your community.
       type: text
       options: []
       required: false
     - id: 15
       name: permission
-      label: permission
-      hint: Grant permission for Jotform to share or use the submitted material.
+      label: Usage Permission
+      hint: Choose how the archive may use your item. You can change your choice later by contacting us.
       type: select_one
       options:
-      - Yes, I grant permission for Jotform to share or use the submitted material.
-      - No, do not grant permission for Jotform to share or use the submitted material.
-      required: false
+      - Yes - the archive may display and share this item publicly
+      - Yes - display by the archive only, do not redistribute
+      - No - private preservation only, do not publish
+      required: true
     - id: 16
       name: email
-      label: email
-      hint: Email address for contact and sharing
+      label: Email Address
+      hint: Used for your confirmation and any questions about the item; never published.
       type: email
       options: []
-      required: false
+      required: true
     - id: 17
       name: phone
-      label: phone
-      hint: Phone number for contact and sharing
+      label: Phone Number
+      hint: Optional; only used if we need to reach you quickly about your submission.
       type: text
       options: []
       required: false
     - id: 18
       name: address
-      label: address
-      hint: Address for contact and sharing
+      label: Mailing Address
+      hint: Only needed if you ask us to return a physical item after digitizing.
       type: text
       options: []
       required: false
     - id: 19
       name: social_media
-      label: social_media
-      hint: Social media handle(s) for creators
+      label: Social Media Handle for Credit
+      hint: If you would like a tag when the item is featured online.
       type: text
       options: []
       required: false
     - id: 20
       name: website
-      label: website
-      hint: Website link(s) for creators
+      label: Website for Credit
+      hint: A personal site or portfolio to link alongside your credit line.
       type: text
       options: []
       required: false
     - id: 21
       name: notes
-      label: notes
-      hint: null
+      label: Rights Reminder
+      hint: Please only submit material you created, own, or have permission to share on the creator's behalf.
       type: note
       options: []
       required: false
     - id: 22
       name: submission_date
-      label: submission_date
-      hint: Date of submission
+      label: Date Submitted
+      hint: Today's date when you send this form.
       type: date
       options: []
       required: false
     - id: 23
       name: submission_time
-      label: submission_time
-      hint: null
+      label: Time Submitted
+      hint: Helps us order submissions received the same day.
       type: time
       options: []
       required: false
     - id: 24
       name: form_footer
-      label: form_footer
-      hint: null
+      label: What Happens Next
+      hint: Our volunteers review submissions, confirm your permission choice by email, and let you know when your item appears in the archive.
       type: note
       options: []
       required: false
     - id: 25
       name: creator_info
-      label: creator_info
-      hint: null
+      label: About the Creator
+      hint: Optional one-paragraph background used for the credit line, for example local photographer, 1952-1989.
       type: text
       options: []
       required: false

@@ -43,13 +43,13 @@ To complete this form, follow these steps:
 * **FAFSA Completion Status**: The status of your FAFSA form (e.g., Completed, In Progress, Not Started, Not Applicable, Need Help).
 	+ This is a required field, so please select one of the options provided.
 * **Scholarship Applications**: The number of scholarships you have applied for (if any).
-	+ This field is optional, so you may answer if you have applied for scholarships.
+	+ This is a required field, so please select one of the options provided.
 * **How Concerned Are You About College Costs**: How concerned you are about college costs (e.g., Very Concerned, Concerned, Somewhat Concerned, Not Very Concerned, Not Concerned).
 	+ This is a required field, so please select one of the options provided.
 * **How Many Colleges Have You Visited**: The number of colleges you have visited (if any).
 	+ This field is optional, so you may answer if you have visited colleges.
 * **Meetings with College Counselor**: The number of meetings you have had with your college counselor (if any).
-	+ This field is optional, so you may answer if you have met with your college counselor.
+	+ This is a required field, so please select one of the options provided.
 * **AP or Dual Enrollment Courses Taken**: The number of AP or dual enrollment courses you have taken (if any).
 	+ This field is optional, so you may answer if you have taken AP or dual enrollment courses.
 * **Current GPA**: Your current GPA (unweighted).
@@ -76,8 +76,8 @@ To complete this form, follow these steps:
 	+ This field is optional, so you may answer if you have held leadership roles.
 * **What Support Do You Need Most**: Select all the support services you need (e.g., College Application Help, Essay Writing Help, Financial Aid Guidance, etc.).
 	+ This is a required field, so please select all the support services you need.
-* **What Is Your Biggest Concern**: Describe your biggest concern about after graduation (if any).
-	+ This field is optional, so you may answer if you have a concern.
+* **What Is Your Biggest Concern**: Describe your biggest concern about after graduation.
+	+ This is a required field, so please describe your biggest concern.
 * **Overall Confidence in Readiness**: How confident you feel about your college and career readiness (e.g., Very Confident, Confident, Somewhat Confident, Not Very Confident, Not Confident At All).
 	+ This is a required field, so please select one of the options provided.
 * **Additional Comments**: Any additional comments or thoughts you would like to share.
@@ -89,3 +89,11 @@ To complete this form, follow these steps:
 * Review each question carefully to ensure you understand what is being asked.
 * Use the options provided to select your answer.
 * If you have any questions or concerns, please don't hesitate to reach out to your guidance counselor or academic advisor.
+
+## Before Publishing
+
+* Confirm your school or district's data-protection rules before sending out the survey. If students are under 18, follow your local policy on parental consent and FERPA requirements before sharing the link.
+* Keep individual responses confidential. Share readiness data only in aggregate or with the counselor team responsible for follow-up support.
+* Preview the survey on a student device to confirm the grade-level, GPA, SAT, and ACT fields accept the values your students will enter.
+* Plan a follow-up path for students who select "Need Help" on FAFSA status or who check off support services, so the results lead to a counselor conversation instead of sitting in a spreadsheet.
+* Because responses are self-reported, describe the results as a readiness snapshot, not a formal academic assessment, when discussing them with families or staff.

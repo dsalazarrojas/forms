@@ -1,78 +1,55 @@
 inputSchema:
   type: object
   properties:
-    title: ประก Event Information Unsubscription Form
+    title: Event Information Unsubscription Form
     pages:
     - id: 1
-      name: event_unsubscription_form
-      label: unsubscribe_from_event
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter the email address that receives the event information you want to stop.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the event whose information you are unsubscribing from.
+      type: text
+      options: []
+      required: true
     - id: 3
-      name: event_id
-      label: event_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: reason_prophets
-      label: reason
-      hint: null
+      name: unsubscribe_reason
+      label: Reason for Unsubscribing
+      hint: Optional. Select any reasons that apply so we can improve future event communication.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - No longer interested
+      - Schedule conflict
+      - Event dates or times changed
+      - Event was cancelled
+      - Receiving too many emails
+      - Other
+      required: false
+    - id: 4
+      name: first_name
+      label: First Name
+      hint: Optional. Enter your first name to help us locate your subscription.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: first_name
-      label: first_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Optional. Enter your last name to help us locate your subscription.
       type: text
       options: []
       required: false
     - id: 6
-      name: last_name
-      label: last_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: confirm
-      label: confirm
-      hint: null
+      name: confirm_unsubscribe
+      label: Confirm Unsubscription
+      hint: Select Yes to confirm that you want to stop receiving information about this event.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 8
-      name: confirm_reason
-      label: confirm_reason
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: confirm
-      label: confirm
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true

@@ -1,59 +1,37 @@
-</thinking>
+# Online Therapy Informed Consent — Help Guide
 
-# online_therapy_consent_template - Help Guide
 ## Purpose
-This form is designed to obtain online therapy consent from individuals, typically clients or patients, before starting online therapy sessions. It helps ensure that all parties involved have a clear understanding of the terms and conditions of the online therapy service.
+This form records a client's informed consent to receive therapy through video or phone instead of in person. Before the first session, the therapist reviews how teletherapy works, what its limits are, and what happens in an emergency; this form documents that you understood and agreed. It also captures which platform carries your sessions, your usual physical location, and who may be contacted in a crisis. Practices keep it in your file alongside their full disclosure statement.
 
 ## How To Complete This Form
-1. Please read the "Terms and Conditions" field carefully.
-2. Check the box next to "I agree to the terms and conditions" if you understand and agree to the terms.
-3. Provide a brief description of your online therapy service in the "Description" field.
-4. In the "Agreement" field, type "I agree" if you have read and understand the terms and conditions.
-5. Optionally, you can provide any changes or updates in the "Changes" field.
-6. If your online therapy service is provided by a third party (e.g., a therapist), list their name(s) in the "Providers" field.
-7. Type "I agree" in the "Provider Agreement" field to confirm you have read and understand the terms and conditions provided by your online therapy service provider.
-8. Select "I agree to the terms and conditions" from the dropdown menu in the "Consent Form Completion" field.
-9. Enter the date of completion in the "Date of Completion" field (if required by your online therapy service).
-10. Fill in the "Date of Signature" field with the date you sign this form.
-11. Sign your name in the "Signature" field.
-12. Enter your printed name in the "Printed Name" field.
-13. Enter your printed title (e.g., Dr., Mr., Ms., etc.) in the "Printed Title" field.
-14. Enter your printed address in the "Printed Address" field.
-15. Enter your phone number in the "Phone Number" field.
-16. Enter your email address in the "Email Address" field.
-17. If you have any contact information for an emergency contact, enter it in the "Contact Information" field (not required).
-18. Enter the name of the emergency contact in the "Emergency Contact" field.
-19. Select the relationship between you and the emergency contact in the "Relationship" field.
-20. Enter the emergency contact's phone number in the "Emergency Contact Phone" field.
-21. Enter the emergency contact's email address in the "Emergency Contact Email" field.
-22. Optionally, you can add any emergency contact note in the "Emergency Contact Note" field (not required).
-23. Type "I agree" in the "Emergency Contact Agreement" field to confirm you have read and understand the terms and conditions provided by your emergency contact.
-24. Check the box next to "Terms and Conditions Read" to confirm you have read and understand the terms and conditions.
+1. Enter your name, date of birth, and the therapist or practice providing care.
+2. Note the state where you will usually be located during sessions.
+3. Confirm the session platform and format your therapist uses.
+4. Read each acknowledgment carefully — check "I need this explained first" rather than agreeing to anything unclear.
+5. Choose your recording preference, provide an emergency contact, then sign and date.
 
 ## Field-by-Field Explanation
+* **Client Full Name** (`client_name`, text, required): Who is consenting to treatment.
+* **Client Date Of Birth** (`client_dob`, date, required): Identity verification at session start.
+* **Therapist Or Practice Name** (`provider_name`, text, required): Who delivers the services.
+* **License Number And State** (`provider_license`, text, optional): The therapist's credential details.
+* **State Where You Attend Sessions** (`client_location_state`, text, required): Determines which license covers your care.
+* **Session Platform** (`platform_used`, select_one, required): The service carrying your sessions.
+* **Session Format** (`session_format`, select_one, required): Video, phone, or video with phone backup.
+* **Teletherapy Limits Acknowledgment** (`teletherapy_risks_acknowledgment`, select_one, required): Confirms you accept technology and suitability limits.
+* **Emergency Protocol Acknowledgment** (`emergency_protocol_acknowledgment`, select_one, required): Confirms you know when emergency services may be contacted.
+* **Privacy Responsibilities Acknowledgment** (`privacy_acknowledgment`, select_one, required): Confirms your role in keeping sessions private.
+* **Session Recording** (`recording_permission`, select_one, required): Sets your recording boundary up front.
+* **Emergency Contact Name** (`emergency_contact_name`, text, required): Who may be called in an urgent safety concern.
+* **Emergency Contact Phone** (`emergency_contact_phone`, text, required): That person's number.
+* **Relationship To You** (`emergency_contact_relationship`, text, optional): Context for the contact above.
+* **Local Crisis Line To Keep On Hand** (`local_crisis_line`, text, optional): A number for you, not for the file.
+* **Consent Decision** (`consent_decision`, select_one, required): Your clear yes or no.
+* **Electronic Signature** (`signer_name`, text, required): Typed legal name acting as signature.
+* **Signature Date** (`signature_date`, date, required): When consent was signed.
 
-* **Terms and Conditions** (required): This is a text field where you can provide the terms and conditions of your online therapy service.
-* **Online Therapy Service** (required): This is a text field where you can provide a brief description of your online therapy service.
-* **Description** (optional): This is a text field where you can provide any additional details about your online therapy service.
-* **Agreement** (required): Type "I agree" to confirm you have read and understand the terms and conditions.
-* **Changes** (optional): This is a text field where you can provide any changes or updates to the terms and conditions.
-* **Providers** (optional): This is a text field where you can list the names of your online therapy service providers.
-* **Provider Agreement** (required): Type "I agree" to confirm you have read and understand the terms and conditions provided by your online therapy service providers.
-* **Consent Form Completion** (required): Select "I agree to the terms and conditions" to confirm you have read and understand the terms and conditions.
-* **Date of Completion** (optional): Enter the date of completion if required by your online therapy service.
-* **Date of Signature** (required): Enter the date you sign this form.
-* **Signature** (required): Sign your name here.
-* **Printed Name** (required): Enter your printed name.
-* **Printed Title** (required): Enter your printed title (e.g., Dr., Mr., Ms., etc.).
-* **Printed Address** (required): Enter your printed address.
-* **Phone Number** (required): Enter your phone number.
-* **Email Address** (required): Enter your email address.
-* **Contact Information** (optional): If you have any contact information for an emergency contact, enter it here.
-* **Emergency Contact** (required): Enter the name of the emergency contact.
-* **Relationship** (required): Select the relationship between you and the emergency contact.
-* **Emergency Contact Phone** (required): Enter the emergency contact's phone number.
-* **Emergency Contact Email** (required): Enter the emergency contact's email address.
-* **Emergency Contact Address** (optional): This is a text field where you can add any additional details about the emergency contact.
-* **Emergency Contact Note** (optional): This is a text field where you can add any emergency contact note.
-* **Emergency Contact Agreement** (required): Type "I agree" to confirm you have read and understand the terms and conditions provided by your emergency contact.
-* **Terms and Conditions Read** (required): Check the box to confirm you have read and understand the terms and conditions.
+## Tips
+If any acknowledgment does not make sense, stop and ask your therapist before signing — consent you don't understand isn't informed. Save your therapist's crisis resources somewhere you can find them outside of sessions.
+
+## Before publishing
+This record supports but does not replace a practice's full informed-disclosure document, fee agreement, and privacy notice — have it reviewed by counsel familiar with your state's telehealth and licensing rules before use. Teletherapy is not appropriate for emergencies: publish clear instructions that anyone in immediate danger should call local emergency services or a crisis line such as 988 (US). Rules on minors, cross-state sessions, and recording differ by jurisdiction, so gate registration on location eligibility.

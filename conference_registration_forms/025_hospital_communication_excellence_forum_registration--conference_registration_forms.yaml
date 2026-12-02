@@ -1,62 +1,126 @@
 inputSchema:
   type: object
   properties:
-    title: hospital_communication_excellence_forum_registration
+    title: Hospital Communication Excellence Forum Registration
     pages:
     - id: 1
-      name: registration_form
-      label: Registration Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as it should appear on your badge or attendee list.
       type: text
       options: []
       required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current role, shown alongside your name on the attendee list.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: organization
+      label: Hospital Or Organization
+      hint: The institution you are attending on behalf of.
       type: text
       options: []
       required: true
-    - id: 5
-      name: attendance_preferred
-      label: preferred_attendance
-      hint: null
+    - id: 4
+      name: professional_role
+      label: Professional Role
+      hint: Helps us tailor sessions and networking to your field.
       type: select_one
       options:
-      - In Person
-      - Virtual
+      - Physician or medical staff
+      - Nursing
+      - Allied health
+      - Hospital administration
+      - Patient experience or communications
+      - IT or health informatics
+      - Student or researcher
+      - Other
+      required: true
+    - id: 5
+      name: email
+      label: Email Address
+      hint: Where your confirmation, joining links, and forum updates are sent.
+      type: email
+      options: []
       required: true
     - id: 6
+      name: phone
+      label: Phone Number
+      hint: Optional - used for last-minute schedule changes only.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: attendance_preferred
+      label: Attendance Mode
+      hint: In-person seats are limited; virtual attendance includes streamed sessions.
+      type: select_one
+      options:
+      - In person
+      - Virtual
+      required: true
+    - id: 8
+      name: session_tracks
+      label: Session Tracks Of Interest
+      hint: Choose all that apply so we can plan room sizes and send you relevant recordings.
+      type: select_multiple
+      options:
+      - Patient-clinician communication
+      - Handoffs and care transitions
+      - Difficult conversations and crisis communication
+      - Health literacy and plain language
+      - Interdisciplinary teamwork
+      - Telehealth and digital communication
+      - Measuring and improving communication outcomes
+      required: false
+    - id: 9
+      name: first_time_attending
+      label: First Time Attending
+      hint: First-time attendees are welcome to join the newcomer briefing.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 10
       name: dietary_needs
-      label: dietary_needs
-      hint: null
+      label: Dietary Requirements
+      hint: Applies to in-person catering only.
       type: select_multiple
       options:
       - Vegetarian
       - Vegan
-      - Gluten Free
+      - Gluten free
+      - Halal
+      - Kosher
+      - Other (specify below)
       required: false
-    - id: 7
+    - id: 11
       name: accessibility_needs
-      label: accessibility_needs
-      hint: null
+      label: Accessibility Requirements
+      hint: Select anything that helps us make the forum work for you, including captioning for virtual attendance.
       type: select_multiple
       options:
-      - Wheelchair Accessible
-      - Audio Descriptive Support
-      - Visual Alternative Support
+      - Wheelchair access
+      - Hearing support
+      - Visual support
+      - Live captioning
+      - Other (specify below)
+      required: false
+    - id: 12
+      name: additional_requirements
+      label: Requirement Details
+      hint: Details for any selection above, such as specifics of a dietary or accessibility need.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: questions_for_organizers
+      label: Questions For The Organizers
+      hint: Anything you would like answered before the forum.
+      type: text
+      options: []
       required: false

@@ -1,103 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: inventory_management_service_intake_form
+    title: Inventory Management Service Intake Form
     pages:
     - id: 1
       name: business_name
       label: Business Name
-      hint: null
+      hint: Legal or trading name of the business requesting inventory services
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: business_type
-      label: business_type
-      hint: null
+      label: Business Type
+      hint: Select the category that best describes your business
       type: select_one
       options:
       - Retail
       - Manufacturing
+      - Wholesale
+      - Distribution
+      - Hospitality
+      - Other
       required: true
     - id: 3
       name: location
-      label: location
-      hint: null
+      label: Service Location
+      hint: Address or site where inventory work will be performed
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Contact Email
+      hint: Email address for service updates and scheduling
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: phone
-      hint: null
+      label: Contact Phone
+      hint: Phone number where we can reach you about this request
       type: text
       options: []
       required: false
     - id: 6
       name: inventory_description
-      label: inventory_description
-      hint: null
+      label: Inventory Description
+      hint: Describe what you need counted or managed, for example SKUs, raw materials, or warehouse zones
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: inventory_level
-      label: inventory_level
-      hint: null
-      type: select_multiple
+      label: Current Stock Level
+      hint: Overall level that best describes your current inventory situation
+      type: select_one
       options:
       - Low
       - Medium
       - High
+      - Overstocked
+      - Stockout Risk
       required: true
     - id: 8
       name: delivery_window
-      label: delivery_window
-      hint: null
-      type: number
+      label: Preferred Service Window
+      hint: When you would like the work done, for example mornings next week or after hours only
+      type: text
       options: []
       required: false
     - id: 9
       name: date
-      label: date
-      hint: null
+      label: Preferred Start Date
+      hint: Earliest date you are available for the inventory service
       type: date
       options: []
       required: false
     - id: 10
       name: time
-      label: time
-      hint: null
+      label: Preferred Start Time
+      hint: Preferred time of day for the service to begin
       type: time
       options: []
       required: false
     - id: 11
       name: note
-      label: note
-      hint: null
+      label: Additional Details
+      hint: Anything else that affects the job, such as access instructions or system used
       type: note
       options: []
       required: false
     - id: 12
       name: assigned_to
-      label: assigned_to
-      hint: null
+      label: Assign To Team Member
+      hint: Choose who should handle this intake, or select Unassigned for triage
       type: select_one
       options:
-      - chatjimmy
+      - Unassigned
+      - Operations Manager
+      - Field Team Lead
       - Other
-      required: true
+      required: false
     - id: 13
       name: created_by
-      label: created_by
-      hint: null
+      label: Submitted By
+      hint: Your name so we know who to contact with questions
       type: text
       options: []
       required: false

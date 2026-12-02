@@ -1,197 +1,159 @@
 inputSchema:
   type: object
   properties:
-    title: photovoltaic_system_evaluation
+    title: Photovoltaic System Evaluation
     pages:
     - id: 1
-      name: site_info
-      label: Site Information
-      hint: null
+      name: site_address
+      label: Site Address
+      hint: Address of the property where the PV system is installed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: roof_info
-      label: Roof Information
-      hint: null
+      name: usage_info
+      label: Installation Type and Use
+      hint: Is this a residential or commercial installation, and how is the energy used?
       type: text
       options: []
       required: false
     - id: 3
-      name: usage_info
-      label: Usage Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: solar_panel_info
-      label: Solar Panel Information
-      hint: null
-      type: select_one
-      options:
-      - Panel A
-      - Panel B
-      - Panel C
-      required: true
-    - id: 5
-      name: system_size
-      label: System Size
-      hint: System size in kW
+      name: system_size_kw
+      label: System Size (kW)
+      hint: Total system size in kilowatts.
       type: number
       options: []
       required: true
-    - id: 6
-      name: inverter_info
-      label: Inverter Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: mounting_info
-      label: Mounting Information
-      hint: null
+    - id: 4
+      name: system_type
+      label: System Type
+      hint: How is the system connected to the utility grid?
       type: select_one
       options:
-      - Balloon
-      - Balloon with Ground Mount
-      - Ground Mount
+      - Grid-tied
+      - Off-grid
+      - Hybrid
+      required: true
+    - id: 5
+      name: panel_type
+      label: Panel Type
+      hint: What type of PV panels are installed?
+      type: select_one
+      options:
+      - Monocrystalline
+      - Polycrystalline
+      - Thin film
+      required: true
+    - id: 6
+      name: panel_quantity
+      label: Number of Panels
+      hint: How many panels are installed?
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: panel_wattage
+      label: Panel Wattage
+      hint: Wattage rating of each panel in watts.
+      type: number
+      options: []
       required: true
     - id: 8
-      name: panel_orientation
-      label: Panel Orientation
-      hint: null
+      name: inverter_type
+      label: Inverter Type
+      hint: What type of inverter is installed?
       type: select_one
       options:
-      - Horizontal
-      - Vertical
+      - String inverter
+      - Microinverters
+      - Power optimizers
+      - Other
       required: true
     - id: 9
-      name: tilt_angle
-      label: Tilt Angle
-      hint: null
+      name: inverter_rating
+      label: Inverter Rating
+      hint: Inverter capacity in kilowatts, if known.
       type: number
       options: []
       required: false
     - id: 10
-      name: panel_type
-      label: Panel Type
-      hint: null
+      name: mounting_type
+      label: Mounting Type
+      hint: How are the panels mounted?
       type: select_one
       options:
-      - Conventional
-      - Thin Film
+      - Roof-mounted
+      - Ground-mounted
+      - Ballasted
       required: true
     - id: 11
-      name: panel_wattage
-      label: Panel Wattage
-      hint: null
-      type: number
-      options: []
+      name: panel_orientation
+      label: Panel Orientation
+      hint: Which direction do the panels face?
+      type: select_one
+      options:
+      - South
+      - Southeast
+      - Southwest
+      - East
+      - West
+      - Other
       required: true
     - id: 12
-      name: system_rating
-      label: System Rating
-      hint: System rating in kW
+      name: tilt_angle
+      label: Tilt Angle
+      hint: Tilt angle of the panels in degrees, if measurable.
       type: number
       options: []
-      required: true
+      required: false
     - id: 13
-      name: inverter_rating
-      label: Inverter Rating
-      hint: null
-      type: number
+      name: roof_info
+      label: Roof Information
+      hint: Roof type and condition relevant to the installation.
+      type: text
       options: []
       required: false
     - id: 14
-      name: mounting_type
-      label: Mounting Type
-      hint: null
-      type: select_one
-      options:
-      - Balloon
-      - Balloon with Ground Mount
-      - Ground Mount
-      required: true
-    - id: 15
-      name: tilt_angle
-      label: Tilt Angle
-      hint: null
-      type: number
+      name: evaluation_summary
+      label: Evaluation Summary
+      hint: Summary of the system evaluation and any concerns found.
+      type: text
       options: []
-      required: true
+      required: false
+    - id: 15
+      name: comments
+      label: Additional Comments
+      hint: Any other notes from the inspection.
+      type: text
+      options: []
+      required: false
     - id: 16
-      name: system_type
-      label: System Type
-      hint: null
-      type: select_one
-      options:
-      - Grid Tie
-      - Off Grid
+      name: inspector_name
+      label: Inspector Name
+      hint: Name of the person completing the evaluation.
+      type: text
+      options: []
       required: true
     - id: 17
-      name: installation_details
-      label: Installation Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: agreement_info
-      label: Agreement and Liability Waivers
-      hint: null
-      type: select_one
-      options:
-      - I Agree
-      - I Do Not Agree
-      required: true
-    - id: 20
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: signature
-      label: Signatures
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: date
-      label: Date
-      hint: null
+      name: inspection_date
+      label: Inspection Date
+      hint: Date the evaluation was performed.
       type: date
       options: []
       required: true
-    - id: 23
-      name: time
-      label: Time
-      hint: null
-      type: time
+    - id: 18
+      name: accuracy_acknowledgment
+      label: Accuracy Acknowledgment
+      hint: Confirm the information recorded is accurate to the best of your knowledge.
+      type: select_one
+      options:
+      - I confirm the information is accurate
+      - No, I have corrections to make
+      required: true
+    - id: 19
+      name: signature
+      label: Signature
+      hint: Type your full name to sign this evaluation.
+      type: text
       options: []
       required: true
-    - id: 24
-      name: photovoltaic_system_evaluation
-      label: Photovoltaic System Evaluation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: photovoltaic_system_notes
-      label: Photovoltaic System Notes
-      hint: null
-      type: text
-      options: []
-      required: false

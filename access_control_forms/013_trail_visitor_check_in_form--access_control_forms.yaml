@@ -1,82 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: trail_visitor_check_in_form
+    title: Trail Visitor Check-In Form
     pages:
     - id: 1
-      name: trailhead_name
-      label: Trailhead Name
-      hint: null
+      name: visitor_name
+      label: Visitor Name
+      hint: Enter your full name as it should appear on the trail register.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Enter an email where rangers can reach you about trail conditions or lost items.
       type: email
       options: []
       required: false
     - id: 3
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter a mobile number where you can be reached during your visit.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: trailhead_group
-      label: Trailhead Group
-      hint: null
-      type: select_one
-      options:
-      - Park Rangers
-      - Park Management
-      - Trail Maintenance
-      required: false
+      name: party_size
+      label: Party Size
+      hint: Enter the total number of people in your group, including yourself.
+      type: number
+      options: []
+      required: true
     - id: 5
-      name: visit_start_time
-      label: Visit Start Time
-      hint: null
+      name: visit_date
+      label: Visit Date
+      hint: Select the date you are checking in at the trailhead.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: entry_time
+      label: Entry Time
+      hint: Enter the time you are starting your hike.
       type: time
       options: []
-      required: false
-    - id: 6
-      name: visit_duration
-      label: Visit Duration
-      hint: null
+      required: true
+    - id: 7
+      name: estimated_duration
+      label: Estimated Duration (hours)
+      hint: Enter how many hours you expect to be on the trail.
       type: number
       options: []
       required: false
-    - id: 7
-      name: visit_date
-      label: Visit Date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 8
-      name: trail_type
-      label: Trail Type
-      hint: null
-      type: select_multiple
+      name: trail_name
+      label: Trail Name
+      hint: Enter the name of the trail or trailhead you are visiting.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: activity_type
+      label: Activity Type
+      hint: Select the activity you plan to do on this visit.
+      type: select_one
       options:
       - Hiking
       - Biking
-      - Horseback riding
+      - Horseback Riding
+      - Trail Running
       - Other
-      required: false
-    - id: 9
-      name: trailhead_comments
-      label: Trailhead Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: visitor_comments
-      label: Visitor Comments
-      hint: null
+      name: vehicle_description
+      label: Vehicle Description
+      hint: Enter the color, make, and license plate of the vehicle left at the trailhead, if any.
       type: text
       options: []
       required: false
+    - id: 11
+      name: emergency_contact
+      label: Emergency Contact Name and Phone
+      hint: Enter a name and phone number for someone not on the trail who can be contacted in an emergency.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: acknowledgement
+      label: Trail Rules Acknowledgement
+      hint: Confirm you have read and will follow posted trail rules and Leave No Trace principles.
+      type: select_one
+      options:
+      - I acknowledge and agree
+      required: true

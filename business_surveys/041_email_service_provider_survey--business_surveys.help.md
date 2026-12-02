@@ -1,35 +1,28 @@
-# Email Service Provider Survey - Help Guide
+# Email Service Provider Survey
+
 ## Purpose
-The purpose of this survey is to gather feedback and information about your email service provider experience. Your input will help us improve our services and better understand your needs.
 
-## How To Complete This Form
-1. Select your current email service provider from the dropdown menu.
-2. Rate your service provider's performance on a scale from 1 to 10.
-3. Choose how often you use email.
-4. Select the features you currently use for email marketing automation, email list management, customer service, and email analytics.
-5. Rate your service provider's open rate, bounce rate, complaint rate, and spam rate.
-6. Provide any additional comments or feedback you may have.
-7. Enter any other comments or suggestions you may have about your email service provider experience.
+This survey collects feedback from businesses about the email service they currently use, so a provider or research team can understand what is working and what is missing. It is filled out by anyone who manages or uses an organization's email sending, from marketers to customer-service leads. It collects the provider name, an overall rating, sending frequency, the features used, and optional performance numbers like open, bounce, and spam rates.
 
-## Field-by-Field Explanation
+## Field guide
 
-* **current_service** (Select One): Select the email service provider you are currently using.
-* **service_rating** (Number): Rate your email service provider's performance on a scale from 1 to 10.
-* **email_frequency** (Number): Choose how often you use email.
-* **email_frequency_what** (Select One): Select how often you use email.
-* **email_preferences** (Select Multiple): Choose the features you currently use for email marketing automation, email list management, customer service, and email analytics.
-* **open_rate** (Number): Rate your email service provider's open rate.
-* **bounce_rate** (Number): Rate your email service provider's bounce rate.
-* **complaint_rate** (Number): Rate your email service provider's complaint rate.
-* **spam_rate** (Number): Rate your email service provider's spam rate.
-* **feedback** (Text): Provide any additional comments or feedback you may have.
-* **comments** (Text): Enter any other comments or feedback you may have about your email service provider experience.
-* **suggestions** (Text): Enter any other comments or suggestions you may have about your email service provider experience.
-* **email_service_id** (Text): Enter the email service provider ID.
-* **email_service_id_hint** (Text): Enter a brief description of the email service ID.
-* **service_providers** (Select One): Select the email service provider you are currently using.
-* **comments_hint** (Text): Enter any additional comments or feedback you may have about the email service provider experience.
-* **suggestions_hint** (Text): Enter any other comments or suggestions you may have about the email service provider experience.
-* **form_submission_id** (Text): Enter the form submission ID.
+- **Current Email Service** — Required — select the email service or provider you currently use.
+- **Service Rating** — Required — rate your current email service from 1 (very poor) to 10 (excellent).
+- **Email Frequency** — Required — how often you send or use email with this service.
+- **Features You Use** — Optional — select the features you currently use (marketing automation, list management, customer service, analytics); you can choose more than one.
+- **Average Open Rate** — Optional — your typical open rate as a percentage if you know it, such as 25.
+- **Average Bounce Rate** — Optional — your typical bounce rate as a percentage if you track it.
+- **Complaint Rate** — Optional — your typical complaint or spam-report rate as a percentage if you track it.
+- **Spam Rate** — Optional — the percentage of your emails that end up in spam folders if you track it.
+- **Overall Feedback** — Optional — your overall feedback about the service and how it has performed.
+- **Comments** — Optional — any other comments about your experience.
+- **Suggestions** — Optional — what improvements or features you would like to see from your email service provider.
 
-Note: The fields marked as "Hint" are for additional comments or feedback, and are optional.
+The three required questions capture the basics of your current setup; everything else is optional so respondents only share performance numbers and opinions they actually have. The rate questions are self-reported — pull them from your provider's dashboard if you want to be precise, or leave them blank.
+
+## Before publishing
+
+- The open, bounce, complaint, and spam rate fields are self-reported numbers, not measurements this form collects. Do not present aggregated results as independently verified deliverability benchmarks; report them as what respondents told you.
+- State how responses will be used and whether they are anonymous, especially if respondents might be identifying their employer or a specific provider in their answers.
+- If this survey is meant to compare providers, note in the introduction whether the audience should rate their overall experience or a specific service they are evaluating, since respondents may use more than one.
+- Decide whether you will follow up with respondents. This form does not collect contact details, so if you need permission to quote or contact anyone, add a separate consent or contact field.

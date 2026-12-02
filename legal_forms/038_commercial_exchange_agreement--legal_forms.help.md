@@ -62,4 +62,11 @@ To complete this form, follow these steps:
 * **Witness Name**: (Optional) The name of the witness.
 * **Witness Signature**: (Optional) The signature of the witness.
 
-Note: This guide is based on the provided YAML fields and explains the purpose, how to complete the form, and each field's meaning.
+## Before publishing
+
+- **This template is not legal advice.** It records an exchange but does not, on its own, create an enforceable contract. Have an attorney review the wording, the governing-law clause, and the signature fields before relying on this form for a real transaction.
+- **True/False answers**: If you use this form in a country or region where "True"/"False" wording is not natural for payment or warranty questions, update the option labels (for example, to "Yes"/"No") in the form builder so the collected answers are unambiguous.
+- **Governing law**: The governing-law field asks for a state, but the correct jurisdiction depends on where each party operates and the nature of the exchange. Confirm the choice with legal counsel rather than letting parties pick at random.
+- **Signatures and witnesses**: Confirm whether your jurisdiction requires notarized signatures or witnesses for this type of agreement. A typed name in a form field may not satisfy a signature requirement.
+- **Value and taxes**: The "value" fields are estimates. If goods or services are exchanged, be aware that tax authorities may treat the transaction as taxable value even without a cash payment.
+- **Records**: Store the completed agreement securely and give each party a copy. Decide how long the records are retained.

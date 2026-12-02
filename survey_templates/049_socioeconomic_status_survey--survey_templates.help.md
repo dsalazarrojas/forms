@@ -1,51 +1,32 @@
-# socioeconomc_status_survey - Help Guide
+# Socioeconomic Status Survey - Help Guide
+
 ## Purpose
-This form is designed to collect information about the household's socioeconomic status, which is essential for analysis and research purposes. The data collected will help us understand the demographics and characteristics of our target population.
+
+This survey collects information about household income, education, employment, and living situation so a research team or community organization can understand the demographics of its population. It is filled out by one adult per household on behalf of everyone living there. The form gathers only the categories needed for analysis and never asks for names or direct identifiers.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Ensure you have read and understood the purpose of this form and the instructions provided.
-2. Answer all the questions honestly and accurately.
-3. Fill in the required fields (marked as required).
-4. You can select multiple options for select_multiple fields.
+1. Answer each question about your household as a whole, using the adult who earns the primary income as the reference where noted.
+2. Choose the option that best matches your situation even if it is not exact; ranges are used on purpose.
+3. Use "Prefer not to say" whenever you are not comfortable answering a question.
+4. Fill in the required fields (marked as required) before submitting.
 
 ## Field-by-Field Explanation
-* **Household Income** (household_income, number, required): Enter your household's monthly income.
-* **Education Level** (education_level, select_one, required): Select the highest education level achieved by the household head or a member of the household.
-	+ Less than High School
-	+ High School Diploma
-	+ Postgraduate Degree
-	+ Other (please specify)
-* **Household Type** (household_type, select_multiple, required): Select the types of household members.
-	+ Single Parent
-	+ Single Couple
-	+ Multi-parent
-	+ Couple
-	+ Other (please specify)
-* **Family Size** (family_size, number, optional): Enter the number of household members.
-* **Employment Status** (employment_status, select_one, required): Select the employment status of the household head or a member of the household.
-	+ Employed
-	+ Unemployed
-	+ Student
-	+ Retired
-	+ Other (please specify)
-* **Household Language** (household_language, select_one, required): Select the language spoken by the household.
-	+ English
-	+ Spanish
-	+ Mandarin
-	+ Arabic
-	+ Other (please specify)
-* **Household Age** (household_age, number, required): Enter the age of the household head or a member of the household.
-* **Household Occupation** (household_occupation, select_multiple, required): Select the occupations of the household members.
-	+ Blue Collar
-	+ White Collar
-	+ Student
-	+ Retired
-	+ Other (please specify)
-* **Household Location** (household_location, select_one, required): Select the location of the household.
-	+ City
-	+ Suburbs
-	+ Rural
-	+ Other (please specify)
-* **Household Income** (household_income, number, required): Enter your household's monthly income again for verification purposes.
+
+- **Household Income** (`household_income`, select, required): Total annual income for your household before taxes, reported as a range.
+- **Education Level** (`education_level`, select, required): The highest level of education completed by any adult in the household.
+- **Household Type** (`household_type`, select, required): The structure of your household, such as single parent or multi-generational.
+- **Family Size** (`family_size`, number, optional): How many people live in your household, including yourself.
+- **Employment Status** (`employment_status`, select, required): The work status of the household's primary earner.
+- **Primary Language Spoken at Home** (`household_language`, select, required): The main language your household speaks.
+- **Age Range** (`household_age`, select, required): The age range of the household's primary earner.
+- **Occupation Type** (`household_occupation`, select, required): The occupation types that apply to the adults in the household; choose all that apply.
+- **Household Location** (`household_location`, select, required): Whether your home is in a city, suburbs, or rural area.
+
+## Before Publishing
+
+- This survey collects sensitive personal information about income and employment. Include a clear privacy note stating that responses are voluntary, stored securely, and never shared with individual identifiers attached.
+- Report only aggregated results (for example, percentages per income band) so no single household can be identified.
+- Do not use this form or its results to make any financial, credit, or benefits decision about an individual; the data is for population-level research only.
+- Give respondents a way to skip any question ("Prefer not to say") and state how long their data will be kept.
+- If the results will be published or used for research, confirm whether ethics or institutional review board approval is required before distributing the survey.

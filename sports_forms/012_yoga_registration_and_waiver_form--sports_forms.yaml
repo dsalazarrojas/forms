@@ -4,94 +4,90 @@ inputSchema:
     title: Yoga Registration And Waiver Form
     pages:
     - id: 1
-      name: first_page
-      label: first_page_label
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
-      required: false
+      name: participant_name
+      label: Participant Name
+      hint: Enter your full name as it appears on your identification.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: medical_concerns
-      label: medical_concerns_label
-      hint: null
+      name: participant_email
+      label: Email Address
+      hint: Provide the email where class confirmations and schedules should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: participant_phone
+      label: Phone Number
+      hint: Provide a phone number in case the studio needs to reach you about a class.
       type: text
       options: []
       required: false
-    - id: 3
-      name: waiver_agreement
-      label: waiver_agreement_label
-      hint: null
+    - id: 4
+      name: class_level
+      label: Preferred Class Level
+      hint: Select the level that best matches your experience.
       type: select_one
       options:
-      - option 0
-      - option 1
-      required: true
-    - id: 4
-      name: emergency_contact
-      label: emergency_contact_label
-      hint: null
-      type: text
-      options: []
+      - Beginner
+      - Intermediate
+      - Advanced
+      - All levels
       required: false
     - id: 5
-      name: emergency_phone
-      label: emergency_phone_label
-      hint: null
-      type: email
+      name: medical_concerns
+      label: Medical Concerns
+      hint: List any injuries, conditions, or limitations the instructor should know about before class.
+      type: text
       options: []
       required: false
     - id: 6
-      name: emergency_name
-      label: emergency_name_label
-      hint: null
-      type: note
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of the person to contact in case of an emergency.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: emergency_address
-      label: emergency_address_label
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
-      required: false
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of your emergency contact.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: student_information
-      label: student_information_label
-      hint: null
-      type: select_multiple
+      name: emergency_contact_relationship
+      label: Emergency Contact Relationship
+      hint: Select how this person is related to you.
+      type: select_one
       options:
-      - None
+      - Spouse or partner
+      - Parent
+      - Sibling
+      - Friend
       - Other
       required: false
     - id: 9
-      name: instructor_information
-      label: instructor_information_label
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
-      required: false
-    - id: 10
-      name: emergency_information
-      label: emergency_information_label
-      hint: null
-      type: select_multiple
-      options:
-      - None
-      - Other
-      required: false
-    - id: 11
-      name: medical_history
-      label: medical_history_label
-      hint: null
+      name: waiver_agreement
+      label: Waiver Agreement
+      hint: Select Yes to confirm you have read and agree to the studio's liability waiver.
       type: select_one
       options:
-      - option 0
-      - option 1
-      - option 2
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 10
+      name: consent_date
+      label: Waiver Signed On
+      hint: Select today's date as the date you agree to the waiver.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: medical_disclaimer
+      label: Health Disclaimer
+      hint: By submitting this form you confirm that you are participating voluntarily and will inform the instructor of any health changes before class.
+      type: note
+      options: []
       required: false

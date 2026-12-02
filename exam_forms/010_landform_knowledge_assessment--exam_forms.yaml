@@ -1,111 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: landform_knowledge_assessment
+    title: Landform Knowledge Assessment
     pages:
     - id: 1
-      name: landform_question
-      label: landform_question
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: landform_answer
-      label: landform_answer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: landform_score_1
-      label: landform_score_1
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: landform_score_2
-      label: landform_score_2
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      required: true
-    - id: 5
-      name: landform_score_3
-      label: landform_score_3
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      required: false
-    - id: 6
-      name: landform_score_4
-      label: landform_score_4
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: landform_answer_2
-      label: landform_answer_2
-      hint: null
+      name: instructions
+      label: Before You Begin
+      hint: Answer all six questions on your own. Open-ended answers are graded by your teacher.
       type: note
       options: []
       required: false
-    - id: 8
-      name: landform_answer_3
-      label: landform_answer_3
-      hint: null
+    - id: 2
+      name: student_name
+      label: Student Full Name
+      hint: Your name as it appears on the class roster.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: student_email
+      label: Student Email
+      hint: Where your graded results and feedback will be sent.
       type: email
       options: []
+      required: true
+    - id: 4
+      name: class_section
+      label: Class or Section
+      hint: Optional - e.g. Geography Period 3, so your results reach the right teacher.
+      type: text
+      options: []
       required: false
+    - id: 5
+      name: assessment_date
+      label: Assessment Date
+      hint: The date you are taking this assessment.
+      type: date
+      options: []
+      required: false
+    - id: 6
+      name: q1_deep_valley
+      label: Question 1 - A deep valley with steep sides carved by a river is called a...
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Canyon
+      - Plain
+      - Delta
+      - Dune
+      required: true
+    - id: 7
+      name: q2_elevated_flatland
+      label: Question 2 - A large, flat area of elevated land with steep sides is a...
+      hint: Choose the single best answer.
+      type: select_one
+      options:
+      - Plateau
+      - Valley
+      - Peninsula
+      - Basin
+      required: true
+    - id: 8
+      name: q3_deposition_features
+      label: Question 3 - Select every landform created mainly by deposition rather than erosion.
+      hint: Choose all that apply.
+      type: select_multiple
+      options:
+      - River delta
+      - Sand dune
+      - Moraine
+      - Sea cliff
+      required: true
     - id: 9
-      name: landform_answer_4
-      label: landform_answer_4
-      hint: null
+      name: q4_short_answer
+      label: 'Question 4 - Name the landform: a piece of land completely surrounded by water.'
+      hint: One word is enough.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: landform_question_2
-      label: landform_question_2
-      hint: null
-      type: text
+      name: q5_elevation_gain
+      label: Question 5 - A mountain base sits at 250 m above sea level and its summit at 1,750 m. What is the elevation gain in meters?
+      hint: Enter a number only.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 11
-      name: landform_question_3
-      label: landform_question_3
-      hint: null
+      name: q6_compare_landforms
+      label: Question 6 - Describe two differences between a mountain and a plateau.
+      hint: Two to three sentences.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: landform_question_4
-      label: landform_question_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: landform_question_5
-      label: landform_question_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: landform_question_6
-      label: landform_question_6
-      hint: null
+      name: comments_for_teacher
+      label: Comments for Your Teacher
+      hint: Optional - anything unclear in a question or anything you want to explain further.
       type: text
       options: []
       required: false

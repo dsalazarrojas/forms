@@ -1,51 +1,54 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: scan_and_win_contest_entry_form
+    title: Scan And Win Contest Entry Form
     pages:
     - id: 1
-      name: entry_form
-      label: entry_form
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_form
-      label: participant_form
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: submit_form
-      label: submit_form
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: So we can contact you if you win.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: confirmation_form
-      label: confirmation_form
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional, in case we need to reach you as a backup.
       type: text
       options: []
       required: false
     - id: 5
-      name: participant_form
-      label: participant_form
-      hint: null
+      name: contest_code
+      label: Contest Code
+      hint: The code printed on the poster, receipt, or product you scanned.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: store_location
+      label: Store Or Location
+      hint: Which store or event did you scan at?
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: comments
+      label: Comments
+      hint: Anything you would like to add with your entry.
       type: text
       options: []
       required: false

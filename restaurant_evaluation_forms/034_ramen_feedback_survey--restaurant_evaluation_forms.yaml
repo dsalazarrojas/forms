@@ -5,85 +5,81 @@ inputSchema:
     pages:
     - id: 1
       name: restaurant_name
-      label: restaurant name
-      hint: null
+      label: Restaurant Name
+      hint: The restaurant location you visited.
       type: text
       options: []
       required: false
     - id: 2
-      name: order_time
-      label: order time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
       name: order_date
-      label: order date
-      hint: null
+      label: Order Date
+      hint: The date of your visit.
       type: date
       options: []
       required: false
-    - id: 4
-      name: service_score
-      label: service score
-      hint: From 1 to 5
-      type: number
+    - id: 3
+      name: order_time
+      label: Order Time
+      hint: The time of your visit.
+      type: time
       options: []
       required: false
-    - id: 5
-      name: service_quality
-      label: service quality
-      hint: null
+    - id: 4
+      name: dish_tried
+      label: Ramen Dish Ordered
+      hint: Which ramen dish did you order?
       type: text
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 5
       name: food_score
-      label: food score
-      hint: From 1 to 5
+      label: Food Rating
+      hint: How would you rate the taste of your ramen? Rate from 1 (poor) to 5 (excellent).
       type: number
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: service_score
+      label: Service Rating
+      hint: How was the service? Rate from 1 (poor) to 5 (excellent).
+      type: number
+      options: []
+      required: true
     - id: 7
       name: ambiance_score
-      label: ambiance score
-      hint: From 1 to 5
+      label: Ambiance Rating
+      hint: How was the atmosphere and seating? Rate from 1 (poor) to 5 (excellent).
       type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: food_quality_score
-      label: food quality score
-      hint: From 1 to 5
-      type: number
-      options: []
-      required: false
-    - id: 9
       name: recommendation
-      label: recommendation
-      hint: null
+      label: Would You Recommend Us?
+      hint: Tell us whether you would recommend this restaurant to a friend.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - 'Maybe'
+      required: true
+    - id: 9
+      name: additional_feedback
+      label: Additional Feedback
+      hint: Anything else you would like to tell us about your visit?
       type: text
       options: []
       required: false
     - id: 10
-      name: additional_feedback
-      label: additional feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Optional. Add your email if you would like a reply or a follow-up coupon.
       type: email
       options: []
       required: false
-    - id: 12
+    - id: 11
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Optional. Add your phone number only if you would like us to follow up by text.
       type: text
       options: []
       required: false

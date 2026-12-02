@@ -4,100 +4,130 @@ inputSchema:
     title: Video Content Marketing Strategy Form
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: completed_by
+      label: Completed By
+      hint: Name of the person or team completing this strategy worksheet.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: video_reporter
-      label: video
-      hint: null
+      name: primary_goal
+      label: Primary Business Goal
+      hint: What should the video program achieve, such as brand awareness, leads, or product education?
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: video_channel
-      label: video
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: video_channel
-      label: channel
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: video_content
-      label: content
-      hint: null
+      name: target_audience
+      label: Target Audience
+      hint: Describe who the videos should reach, including roles, interests, and platforms they use.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: video_distribution_channel
-      label: distribution
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: video_distribution_channel
-      label: distribution_channel
-      hint: null
+      required: true
+    - id: 4
+      name: content_themes
+      label: Content Themes
+      hint: What topics or messages should the videos cover?
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: video_formats
+      label: Video Formats
+      hint: Select the formats you plan to produce this period.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: video_reporter2
-      label: select_video2
-      hint: null
+      - Explainer video
+      - Tutorial or how-to
+      - Product demo
+      - Customer testimonial
+      - Behind-the-scenes
+      - Live stream
+      - Interview
+      - Other
+      required: true
+    - id: 6
+      name: production_setup
+      label: Production Setup
+      hint: Who will create the videos?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - In-house team
+      - Freelancers
+      - Agency
+      - Mixed
+      - Not yet decided
+      required: true
+    - id: 7
+      name: distribution_channels
+      label: Distribution Channels
+      hint: Select where the videos will be published or promoted.
+      type: select_multiple
+      options:
+      - YouTube
+      - Instagram Reels
+      - TikTok
+      - LinkedIn
+      - Facebook
+      - Website or blog
+      - Email newsletter
+      - Paid advertising
+      - Other
+      required: true
+    - id: 8
+      name: video_length
+      label: Preferred Video Length
+      hint: Choose the approximate length of most videos.
+      type: select_one
+      options:
+      - Short (under 60 seconds)
+      - Medium (1 to 3 minutes)
+      - Long (over 3 minutes)
+      - Mixed
       required: false
     - id: 9
-      name: video_title
-      label: title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: video_description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: video_duration
-      label: duration
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 12
-      name: video_reporter
-      label: select_video
-      hint: null
+      name: publishing_cadence
+      label: Publishing Cadence
+      hint: How often do you plan to publish new videos?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Daily
+      - Weekly
+      - Bi-weekly
+      - Monthly
+      - Quarterly
+      - One-off campaign
+      required: true
+    - id: 10
+      name: monthly_budget
+      label: Estimated Monthly Budget
+      hint: Optional. Approximate production budget per month.
+      type: select_one
+      options:
+      - No budget yet
+      - Under $500
+      - $500 to $2,000
+      - $2,000 to $10,000
+      - Over $10,000
+      required: false
+    - id: 11
+      name: success_metrics
+      label: Success Metrics
+      hint: How will you measure success, such as views, engagement, or leads generated?
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: strategy_review_date
+      label: Strategy Review Date
+      hint: Optional. When should this strategy be reviewed and updated?
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Anything else the marketing team should consider.
+      type: text
+      options: []
       required: false

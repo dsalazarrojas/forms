@@ -1,115 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: international_dance_competition_registration_form
+    title: International Dance Competition Registration Form
     pages:
     - id: 1
-      name: participant_info
-      label: Participant Information
-      hint: null
+      name: participant_first_name
+      label: First Name
+      hint: Enter the participant's first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
+      name: participant_last_name
+      label: Last Name
+      hint: Enter the participant's last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emergency_contact
-      label: Emergency Contact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: age_group
+      label: Age Group
+      hint: Select the participant's age group as defined in the competition rules.
+      type: select_one
+      options:
+      - Junior (under 13)
+      - Teen (13-17)
+      - Adult (18 and over)
+      - Senior
+      required: true
     - id: 4
-      name: emergency_relationship
-      label: Relationship to Participant
-      hint: null
-      type: text
+      name: participant_dob
+      label: Date of Birth
+      hint: Used to verify the participant's age group eligibility.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: participant_details
-      label: Participant Details
-      hint: null
-      type: text
+      name: participant_email
+      label: Email
+      hint: We will send registration confirmation and schedules to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: competition_info
-      label: Competition Information
-      hint: null
+      name: participant_phone
+      label: Phone
+      hint: A number we can reach on the day of the event.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: studio_info
-      label: Studio Information
-      hint: null
+      name: studio_name
+      label: Studio or School
+      hint: The studio or school the participant represents, if any.
       type: text
       options: []
       required: false
     - id: 8
-      name: participant_image
-      label: Participant Image
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: participant_dance
-      label: Participant Dance
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: participant_style
-      label: Participant Style
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: participant_level
-      label: Participant Level
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: competition_category
-      label: Competition Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: age_group
-      label: Age Group
-      hint: null
-      type: select_one
-      options:
-      - Adult
-      - Junior
-      - Senior
-      required: false
-    - id: 14
-      name: competition_level
-      label: Competition Level
-      hint: null
+      name: entry_type
+      label: Entry Type
+      hint: Select whether this entry is a solo, duo, or group performance.
       type: select_one
       options:
       - Solo
+      - Duo
       - Group
-      required: false
-    - id: 15
-      name: competition_category
-      label: Competition Category
-      hint: null
+      required: true
+    - id: 9
+      name: dance_style
+      label: Dance Style
+      hint: Select the style of dance that will be performed.
       type: select_one
       options:
       - Freestyle
@@ -121,76 +81,72 @@ inputSchema:
       - Hip-Hop
       - Modern
       - Other
-      required: false
-    - id: 16
-      name: competition_style
-      label: Competition Style
-      hint: null
+      required: true
+    - id: 10
+      name: skill_level
+      label: Skill Level
+      hint: Select the participant's experience level.
       type: select_one
       options:
-      - Solo
-      - Group
-      required: false
-    - id: 17
-      name: participant_age
-      label: Participant Age
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: participant_dob
-      label: Participant Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: participant_height
-      label: Participant Height
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: participant_weight
-      label: Participant Weight
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: participant_phone
-      label: Participant Phone
-      hint: null
+      - Beginner
+      - Intermediate
+      - Advanced
+      required: true
+    - id: 11
+      name: group_name
+      label: Group Name
+      hint: For group entries, enter the name the group performs under.
       type: text
       options: []
       required: false
-    - id: 23
-      name: participant_notes
-      label: Participant Notes
-      hint: null
-      type: text
+    - id: 12
+      name: group_size
+      label: Group Size
+      hint: For group entries, enter how many dancers are in the group.
+      type: number
       options: []
       required: false
-    - id: 24
+    - id: 13
       name: emergency_contact_name
       label: Emergency Contact Name
-      hint: null
+      hint: Enter the name of a person to contact in case of an emergency.
       type: text
       options: []
-      required: false
-    - id: 25
+      required: true
+    - id: 14
       name: emergency_contact_phone
       label: Emergency Contact Phone
-      hint: null
+      hint: Enter the phone number of the emergency contact.
       type: text
+      options: []
+      required: true
+    - id: 15
+      name: emergency_relationship
+      label: Emergency Contact Relationship
+      hint: Enter the emergency contact's relationship to the participant (for example, parent or guardian).
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: medical_notes
+      label: Medical Notes
+      hint: "Optional: allergies, medical conditions, or medications the event staff should know about."
+      type: note
+      options: []
+      required: false
+    - id: 17
+      name: media_consent
+      label: Photo and Media Consent
+      hint: Permission to photograph or film the performance for promotional purposes.
+      type: select_one
+      options:
+      - I consent
+      - I do not consent
+      required: true
+    - id: 18
+      name: comments
+      label: Comments
+      hint: Any additional notes for the organizers.
+      type: note
       options: []
       required: false

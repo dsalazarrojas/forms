@@ -1,99 +1,41 @@
-# hazard_assessment_inspection_form - Help Guide
+# Hazard Assessment Inspection Form - Help Guide
 ## Purpose
-The purpose of this form is to collect and document information about potential hazards and risks in a workplace environment.
-## How To Complete This Form
-To complete this form, follow these steps:
+This form documents hazards and risks found in a workplace so they can be tracked and controlled. An assessor uses it to record the type and location of each hazard, its severity, and the prevention and follow-up measures in place or planned. The completed record supports routine safety reviews and helps teams decide which corrective actions to prioritize.
 
-1. Review the form carefully and make sure to complete all required fields.
-2. Select the correct assessment type (Hazard, Risk, or Other).
-3. Enter the assessment date.
-4. Complete the Assessor Name, Assessor Phone, and Assessor Email fields with your contact information.
-5. Select the workplace locations where the hazard was assessed.
-6. Choose the risk category (Electrical, Falling, Fire, Heat/Flame, or Other).
-7. Select the risk level (Low, Medium, High).
-8. Provide a description of the hazard and risk.
-9. Describe any prevention and control measures taken or recommended.
-10. Describe any corrective action plans and measures completed.
+## How To Complete This Form
+1. Enter the assessment type and the date the inspection was carried out.
+2. Provide your name, title, and contact details, plus the organization you represent.
+3. Select the workplace areas and risk categories that apply, and set an overall risk level.
+4. Describe the hazard and what could go wrong, then note the control measures in place or recommended.
+5. Add the workplace address and location so the record can be traced to the right site.
+6. If follow-up is needed, set a follow-up date and outline the action plan.
+7. Review the details, type your name as the assessor signature, and add the signature date.
 
 ## Field-by-Field Explanation
-- **Introduction**: A brief summary of the assessment.
-  * This field is required.
-  * Please enter a brief introduction to the assessment.
-- **Assessment Type**: Select the type of assessment (Hazard, Risk, or Other).
-  * This field is not required.
-  * Choose the type of assessment that best describes the hazard or risk.
-- **Assessment Date**: The date of the assessment.
-  * This field is not required.
-  * Enter the date the assessment was conducted.
-- **Assessor Name**: The name of the assessor.
-  * This field is not required.
-  * Enter your name.
-- **Assessor Phone**: The phone number of the assessor.
-  * This field is not required.
-  * Enter your phone number.
-- **Assessor Email**: The email of the assessor.
-  * This field is not required.
-  * Enter your email address.
-- **Assessor Title**: The title of the assessor.
-  * This field is not required.
-  * Enter your title or position.
-- **Workplace**: Select the workplace locations where the hazard was assessed.
-  * This field is not required.
-  * Choose the locations where the hazard was evaluated.
-  * Options: General Office, Cafeteria, Warehouse, Laboratory, Other.
-- **Risk Category**: Select the risk category (Electrical, Falling, Fire, Heat/Flame, Other).
-  * This field is not required.
-  * Choose the category of risk that best describes the hazard.
-- **Risk Level**: Select the risk level (Low, Medium, High).
-  * This field is not required.
-  * Choose the level of risk that best describes the hazard.
-- **Risk Description**: A description of the risk or hazard.
-  * This field is not required.
-  * Please provide a detailed description of the risk or hazard.
-- **Prevention and Control Measures**: Describe any prevention and control measures taken or recommended.
-  * This field is not required.
-  * Please describe any measures taken or recommended to mitigate or eliminate the hazard.
-- **Corrective Action Plan**: Describe any corrective action plans and measures completed.
-  * This field is not required.
-  * Please describe any actions taken to address the hazard or risk.
-- **Prevention and Control Measures Completed**: Describe any prevention and control measures completed.
-  * This field is not required.
-  * Please describe any measures completed to mitigate or eliminate the hazard.
-- **Follow Up Date**: The date of the follow-up assessment.
-  * This field is not required.
-  * Enter the date of the follow-up assessment.
-- **Follow-up Action Plan**: Describe any follow-up actions planned.
-  * This field is not required.
-  * Please describe any actions planned to follow-up on the hazard or risk.
-- **Follow Up**: Add any follow-up comments.
-  * This field is not required.
-  * Please add any additional comments.
-- **Assessor Comments**: Add any assessor comments.
-  * This field is not required.
-  * Please add any additional comments or concerns.
-- **Workplace Address**: The address of the workplace.
-  * This field is not required.
-  * Enter the address of the workplace where the assessment was conducted.
-- **Workplace Location**: The location of the workplace.
-  * This field is not required.
-  * Enter the location of the workplace where the assessment was conducted.
-- **Workplace Notes**: Add any additional notes about the workplace.
-  * This field is not required.
-  * Please add any additional notes.
-- **Assessor Signature**: The signature of the assessor.
-  * This field is not required.
-  * Please sign to indicate completion of the assessment.
-- **Assessor Date**: The date of the assessor signature.
-  * This field is not required.
-  * Enter the date of the assessor signature.
-- **Risk Description 2**: Add any additional comments or descriptions.
-  * This field is not required.
-  * Please add any additional information.
 
-## Tips
-- Make sure to review the form carefully before completing it.
-- Enter all required information accurately and thoroughly.
-- Use the fields provided to provide detailed descriptions and explanations.
-- If unsure about any field, please ask for assistance.
-- This form is a tool to help you document and manage hazards and risks in your workplace.
-- Please use it as a guide and adapt it to your specific needs and requirements.
+* **Assessment Type**: The kind of assessment you are recording (Hazard, Risk, or Other).
+* **Assessment Date**: The date the inspection was carried out.
+* **Assessor Name**: Your full name.
+* **Assessor Phone**: Optional. Phone number where you can be reached.
+* **Assessor Title**: Optional. Your job title or position.
+* **Assessor Email**: Optional. Email address for follow-up questions.
+* **Assessor Organisation**: Optional. The company or organization you represent.
+* **Workplace**: The workplace areas where the hazard was observed. Select all that apply.
+* **Risk Category**: Categories that best describe the hazard. Select all that apply.
+* **Risk Level**: Overall severity of the hazard (Low, Medium, High).
+* **Risk Description**: What the hazard is, where it is, and how someone could be harmed.
+* **Prevention and Control Measures**: Existing or recommended measures to reduce the hazard.
+* **Corrective Action Plan**: Optional. Actions planned or taken to fix the hazard.
+* **Prevention and Control Measures Completed**: Optional. Control measures already completed.
+* **Follow-up Date**: Optional. When the hazard will be re-checked.
+* **Follow-up Action Plan**: Optional. Planned follow-up actions.
+* **Follow-up Notes**: Optional. Notes from the follow-up visit.
+* **Assessor Comments**: Optional. Any further comments or concerns.
+* **Workplace Address**: Street address of the workplace being inspected.
+* **Workplace Location**: Optional. Room, floor, or area within the workplace.
+* **Workplace Notes**: Optional. Any additional notes about the workplace.
+* **Assessor Signature**: Type your full name to confirm the information is accurate.
+* **Assessor Date**: The date you sign the assessment.
+
+## Before publishing
+This form records hazard information but does not by itself make a workplace compliant with occupational health and safety regulations, and the Low/Medium/High rating is a field judgment rather than a certified assessment. Before publishing, check that the risk categories and workplace areas match the sites and hazards your organization actually inspects, and review the form with your safety lead so the record meets any local reporting requirements. Decide who will receive the completed assessments and how the records will be stored securely.

@@ -1,6 +1,6 @@
 # Camper Personal Information Request Form - Help Guide
 ## Purpose
-The Camper Personal Information Request Form is a form designed to gather essential details about your child's personal information, medical history, and contact information. This form is required to be completed by parents or guardians to ensure their child's safety and well-being during their stay at the summer camp.
+The Camper Personal Information Request Form gathers what a summer camp needs to register a camper: the camper's basic details, school information, parent or guardian contacts, and the camper's interests. Parents or guardians complete it on behalf of their child before the camp season starts. The information is used for enrollment, parent communication, and to help staff group campers by age and interest.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
@@ -80,3 +80,11 @@ To complete this form, please follow these steps:
 
 ## Tips
 Please ensure that all fields are filled out accurately and thoroughly. If you are unsure about any of the fields, please reach out to our camp staff for assistance.
+
+## Before publishing
+
+- The signature at the end is a parent or guardian's consent record, so make sure the person submitting the form is authorized to enroll the camper. Confirm your camper age and grade eligibility match what the form collects before finalizing enrollment.
+- This form collects personal information about a child (name, date of birth, address, and guardian contacts). Treat it as sensitive: store it securely, restrict access to staff who need it for enrollment and camper safety, add a short privacy note, and follow the data-protection rules that apply where the camp operates.
+- This form does not collect medical, dietary, or emergency contact information. If your camp needs those details for camper safety, add a separate health and emergency information form before publishing.
+- If you plan to take photos or video of campers, add a photo and media release separately and ask for it at registration.
+- The parent or guardian occupation field is optional; only keep it if your camp actually uses it, and say why it is asked.

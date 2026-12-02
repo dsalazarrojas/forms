@@ -155,3 +155,9 @@ This form is used to collect demographic information and ensure participants und
 - **Promoter Signature**: Confirm the event promoter's signature.
   **Type: text**
   **Required: true**
+
+## Before Publishing
+- **Have an attorney review the waiver language**: Liability releases and assumption-of-risk clauses are jurisdiction-specific and don't hold up in every situation — courts routinely refuse to enforce waivers that are overly broad or that try to shield organizers from gross negligence. Have a lawyer who handles combat-sports or event liability review this form for your state before you rely on it.
+- **A self-attested "fit to compete" is not a medical exam**: The Medical Examination field asks participants to confirm they've been examined, but the form doesn't collect proof. Require a physician-signed clearance form or record on file, and keep the Medical Clearance Date and Physician Name fields complete — don't let the signature alone stand in for a real physical.
+- **Parent or guardian signature for minors**: Boxing promotions and gyms that take competitors under 18 need a parent or guardian to sign the waiver and medical-treatment authorization. If any participant is a minor, add a parent or guardian signature field and confirm the wording is enforceable for minors in your state.
+- **Back up the safety claims with real checks**: The Equipment Confirmation and Sobriety fields are self-reported. Arrange for gloves, headgear, and ring gear to be inspected by an official, and verify sobriety with your event's actual policy — don't treat the form checkboxes as the safety inspection itself.

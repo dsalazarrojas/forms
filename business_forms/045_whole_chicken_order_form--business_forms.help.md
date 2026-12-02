@@ -1,39 +1,27 @@
-# Whole Chicken Order Form - Help Guide
+# Whole Chicken Order Form
+
 ## Purpose
-The Whole Chicken Order Form is used to collect information from customers for their whole chicken orders.
+This form collects orders for whole chickens from retail customers, restaurants, and bulk buyers. It is used by a poultry shop, farm store, or market stall to coordinate fresh and frozen inventory for pickup or local delivery. It gathers customer contact details, chicken type and quantity, size preference, fulfillment method, timing, and payment choice.
 
-## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Enter your customer details, including name, email, and phone number.
-2. Select the type of chicken you would like to order (yes or no).
-3. Specify the number of chickens you would like to order.
-4. Choose your preferred delivery time (yes or no).
-5. Enter your address where the chicken will be delivered.
-6. Provide your email address and phone number for communication.
-7. Add any notes about your order (optional).
-8. Select the payment method for your order (yes or no).
+## How to Complete This Form
+1. Enter your full name, email, and phone number so we can confirm the order.
+2. Select the chicken type and enter the quantity, then choose a weight preference if you have one.
+3. Choose pickup or delivery and select your preferred date and time window; enter the delivery address or write Pickup.
+4. Add any preparation notes such as cleaned or with giblets, select a payment method, and submit.
 
 ## Field-by-Field Explanation
-* **Customer Details** (Customer Details, text, optional):
-	+ Please enter your name, email, and phone number so we can contact you.
-* **Chicken Type** (Chicken Type, select_one, optional):
-	+ Select 'Yes' if you would like to order whole chickens.
-* **Chicken Count** (Chicken Count, number, optional):
-	+ Enter the number of chickens you would like to order.
-* **Delivery Time** (Delivery Time, select_multiple, optional):
-	+ Choose 'Yes' if you prefer to receive your chickens on time.
-* **Address** (Address, text, optional):
-	+ Enter the address where your chickens will be delivered.
-* **Email** (Email, email, optional):
-	+ Enter a valid email address for communication purposes.
-* **Phone Number** (Phone Number, text, optional):
-	+ Enter your phone number for communication purposes.
-* **Note** (Note, note, optional):
-	+ Add any notes or comments about your order.
-* **Payment Method** (Payment Method, select_one, optional):
-	+ Select 'Yes' if you would like to pay for your order.
+- **Customer Full Name** (text, required): Name for the order.
+- **Chicken Type** (select one, required): Fresh, frozen, free-range, or organic whole chicken.
+- **Quantity** (number, required): Number of whole chickens, numbers only.
+- **Weight Preference** (select one, optional): Approximate size per bird.
+- **Fulfillment Method** (select one, required): Pickup or local delivery.
+- **Preferred Date** (date, required): Date you want the order.
+- **Preferred Time Window** (select one, optional): Morning, midday, afternoon, or evening.
+- **Delivery Address** (text, required): Street address for delivery, or write Pickup.
+- **Email Address** (email, required): Confirmation goes here.
+- **Phone Number** (text, required): Mobile for questions about the order.
+- **Preparation Notes** (text, optional): Cleaning or cutting requests.
+- **Payment Method** (select one, required): How you will pay.
 
-## Tips
-- Make sure to enter accurate and up-to-date information to ensure smooth order processing.
-- If you have any questions or concerns, feel free to contact us using the email or phone number provided.
+## Before Publishing
+Adjust the chicken-type and weight choices to match what you actually stock and can source by the promised date, and set a clear cutoff time for next-day orders. For food safety, include your holding temperature and pickup-window policy on the listing page and confirm that delivery distances and packaging keep the product at a safe temperature. Do not use this order form to store card numbers — handle payment through your point-of-sale system or a secure payment link — and state your cancellation and refund policy for perishable goods before customers submit.

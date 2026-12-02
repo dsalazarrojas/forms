@@ -1,87 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_software_analytics_consent_form
+    title: Real Estate Analytics Consent Form
     pages:
     - id: 1
-      name: real_estate_software_analytics_consent_form_page_1
-      label: real_estate_software_analytics_consent_form_page_1_label
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full legal name as it should appear on the consent record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: real_estate_software_analytics_consent_form_page_2
-      label: real_estate_software_analytics_consent_form_page_2_label
-      hint: null
+      name: consent_decision
+      label: Analytics Consent Decision
+      hint: Choose whether you consent to anonymized analytics collection
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
+      - I consent to analytics collection
+      - I do not consent
+      - I want more information before deciding
+      required: true
     - id: 3
-      name: real_estate_software_analytics_consent_form_page_3
-      label: real_estate_software_analytics_consent_form_page_3_label
-      hint: null
+      name: data_types_consented
+      label: Data Types You Consent To
+      hint: Select all categories you agree to share for analytics purposes
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      - option 3
+      - Property search and browsing activity
+      - Saved searches and favorites
+      - Approximate location (city or ZIP)
+      - Device and browser information
+      - None of the above
       required: false
     - id: 4
-      name: real_estate_software_analytics_consent_form_page_4
-      label: real_estate_software_analytics_consent_form_page_4_label
-      hint: null
+      name: sharing_preferences
+      label: Sharing Preferences
+      hint: How your anonymized data may be used
       type: select_multiple
       options:
-      - option 1
-      - option 2
+      - Internal product improvement only
+      - Aggregated reporting with brokerage partners
+      - Market trend research
       required: false
     - id: 5
-      name: real_estate_software_analytics_consent_form_page_5
-      label: real_estate_software_analytics_consent_form_page_5_label
-      hint: null
+      name: consent_date
+      label: Consent Date
+      hint: Date you are providing this consent decision
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: real_estate_software_analytics_consent_form_page_6
-      label: real_estate_software_analytics_consent_form_page_6_label
-      hint: null
+      name: consent_time
+      label: Consent Time
+      hint: Time you are providing this consent decision
       type: time
       options: []
       required: false
     - id: 7
-      name: real_estate_software_analytics_consent_form_page_7
-      label: real_estate_software_analytics_consent_form_page_7_label
-      hint: null
+      name: consent_duration
+      label: Consent Duration
+      hint: How long this consent should remain in effect
       type: select_one
       options:
-      - option 1
-      - option 2
+      - Until I withdraw it
+      - 12 months
+      - For this session only
       required: false
     - id: 8
-      name: real_estate_software_analytics_consent_form_page_8
-      label: real_estate_software_analytics_consent_form_page_8_label
-      hint: null
-      type: number
+      name: contact_email
+      label: Contact Email
+      hint: Email for withdrawal instructions or questions about data use
+      type: email
       options: []
       required: false
     - id: 9
-      name: real_estate_software_analytics_consent_form_page_9
-      label: real_estate_software_analytics_consent_form_page_9_label
-      hint: null
+      name: additional_notes
+      label: Questions or Conditions
+      hint: Any questions, conditions, or limitations you want noted with your consent
       type: text
       options: []
       required: false
     - id: 10
-      name: real_estate_software_analytics_consent_form_page_10
-      label: real_estate_software_analytics_consent_form_page_10_label
-      hint: null
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm you have read the analytics notice and understand you can withdraw consent
       type: select_one
       options:
-      - option 1
-      - option 2
-      required: false
+      - I have read and understand the analytics notice
+      - I need the notice sent to my email
+      required: true

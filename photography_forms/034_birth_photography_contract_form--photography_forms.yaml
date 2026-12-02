@@ -5,8 +5,8 @@ inputSchema:
     pages:
     - id: 1
       name: section_intro
-      label: -- Birth Photography Contract --
-      hint: null
+      label: Birth Photography Contract
+      hint: Review the full contract before entering your details.
       type: note
       options: []
       required: false
@@ -19,8 +19,8 @@ inputSchema:
       required: false
     - id: 3
       name: section_photographer
-      label: -- Photographer Information --
-      hint: null
+      label: Photographer Information
+      hint: Who is providing the birth photography service.
       type: note
       options: []
       required: false
@@ -54,8 +54,8 @@ inputSchema:
       required: true
     - id: 8
       name: section_client
-      label: -- Client Information --
-      hint: null
+      label: Client Information
+      hint: Who the birth photography services are for.
       type: note
       options: []
       required: false
@@ -89,8 +89,8 @@ inputSchema:
       required: true
     - id: 13
       name: section_service_details
-      label: -- Service Details --
-      hint: null
+      label: Service Details
+      hint: Where and when the birth photography will take place.
       type: note
       options: []
       required: false
@@ -131,8 +131,8 @@ inputSchema:
       required: false
     - id: 19
       name: section_deliverables
-      label: -- Deliverables --
-      hint: null
+      label: Deliverables
+      hint: What photos you will receive and when.
       type: note
       options: []
       required: false
@@ -172,8 +172,8 @@ inputSchema:
       required: true
     - id: 24
       name: section_fees
-      label: -- Fees and Payment --
-      hint: null
+      label: Fees and Payment
+      hint: All amounts owed and when they are due.
       type: note
       options: []
       required: false
@@ -235,8 +235,8 @@ inputSchema:
       required: true
     - id: 33
       name: section_rights
-      label: -- Photo Rights and Usage --
-      hint: null
+      label: Photo Rights and Usage
+      hint: Who may use the photos and how.
       type: note
       options: []
       required: false
@@ -269,13 +269,13 @@ inputSchema:
       type: select_one
       options:
       - Yes, I Agree
-      - 'False'
+      - 'No'
       - With Conditions
       required: true
     - id: 37
       name: section_terms
-      label: -- Additional Terms --
-      hint: null
+      label: Additional Terms
+      hint: Final conditions and signatures.
       type: note
       options: []
       required: false
@@ -285,8 +285,8 @@ inputSchema:
       hint: In case of emergency
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - Yes, Provided
+      - 'No'
       - Upon Request
       required: true
     - id: 39

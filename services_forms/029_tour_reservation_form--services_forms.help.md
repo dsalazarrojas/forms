@@ -1,26 +1,28 @@
-# tour_reservation_form - Help Guide
+# Tour Reservation Form - Help Guide
 ## Purpose
-The tour reservation form is designed to collect information from customers about their tour preferences and details. This form will be used to create a record of their tour reservation.
+This form lets guests reserve a spot on one of your guided tours in advance. It collects the lead guest's name, email, and phone number, plus the tour package they want, the size of their party, and their preferred date and time. The tour company uses this information to confirm availability, prepare for the right group size, and send the booking confirmation back to the guest.
 
 ## How To Complete This Form
-To complete this form correctly, follow these steps:
-1. Fill in the required information (if any).
-2. Select your tour package options from the dropdown menu.
-3. Enter your tour date and time, if applicable.
-4. Add any notes or feedback about your reservation.
-5. Review and submit the form.
+To complete this form, follow these steps:
+
+1. Enter your first and last name, along with an email address where you want the confirmation sent.
+2. Provide a phone number so the tour team can reach you on the day of the tour.
+3. Choose the tour package you want and enter how many people are in your party.
+4. Pick your preferred tour date and, if you have a preference, a start time.
+5. Add any special requests or questions before you submit.
 
 ## Field-by-Field Explanation
-* **First name** (`first_name`, `text`, required/optional): Enter your first name here.
-* **Last name** (`last_name`, `text`, required/optional): Enter your last name here.
-* **Email** (`email`, `email`, required/optional): Enter your email address here. This will help us keep in touch with you regarding your tour reservation.
-* **Select Package** (`select_package`, `select_one`, required/optional): Choose one package option from the list to proceed with your reservation.
-* **Selected Package** (`selected_package`, `select_multiple`, required/optional): Choose multiple package options from the list, if applicable. Note that this field is not explicitly labeled as "optional" but it seems to be a multiple selection field.
-* **Date** (`date`, `date`, required/optional): If you have a specific tour date in mind, enter it here. If not, you can leave this field blank.
-* **Time** (`time`, `time`, required/optional): If you have a specific tour time, enter it here. If not, you can leave this field blank.
-* **Note** (`note`, `note`, required/optional): Write any notes or special requests regarding your tour reservation here.
-* **Feedback** (`feedback`, `text`, required/optional): Share any feedback or comments about your tour experience here.
-* **Questions** (`questions`, `text`, required/optional): If you have any questions about your tour, write them here.
-* **Comments** (`comments`, `text`, required/optional): Leave any additional comments or information about your tour here.
-* **Phone** (`phone`, `text`, required/optional): Enter your phone number here. This will help us contact you about your tour reservation.
-* **Comments** (`comments`, `text`, required/optional): This field seems to be a duplicate of the "Comments" field above. If you have any additional comments, consider using the previous field instead.
+
+* **First Name** (`first_name`): The first name of the lead guest making the booking.
+* **Last Name** (`last_name`): The last name of the lead guest making the booking.
+* **Email Address** (`email`): Where the booking confirmation and any updates will be sent.
+* **Phone Number** (`phone`): Optional. Used to reach the guest about last-minute changes.
+* **Tour Package** (`tour_package`): Select the package being reserved, such as Half-day tour or Private group tour.
+* **Number of Participants** (`group_size`): Total number of people in the party, used to plan capacity and guide assignments.
+* **Preferred Tour Date** (`tour_date`): The date you would like to take the tour. Check the calendar before booking in case some dates are already full.
+* **Preferred Tour Time** (`tour_time`): Optional. A requested start time; the team will confirm exact timing.
+* **Special Requests** (`special_requests`): Optional. Note dietary needs, accessibility requirements, or other accommodation requests.
+* **Questions** (`questions`): Optional. Ask anything about the tour before you confirm your reservation.
+
+## Before Publishing
+Before you go live, double-check that the tour package names in the form match the options you actually sell, and update them whenever prices or itineraries change. Confirm your booking process for handling date conflicts, because guests expect a fast response when a preferred date is unavailable. Add a short privacy note telling guests how their contact details will be used, since this form collects names, emails, and phone numbers. Test the form end to end, including the confirmation email, before sharing the link.

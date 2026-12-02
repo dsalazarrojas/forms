@@ -1,34 +1,32 @@
-# toasting-2020 - Help Guide
+# Toastmasters District 81 Division Director Report July 2020 - Help Guide
+
 ## Purpose
 
-This form, "Toasting-2020," is a tool for capturing and reporting information about districts, divisions, and club activities. It's used to collect data for analysis and administration purposes within the organization.
+This form collects the July 2020 progress report from a Division Director in Toastmasters District 81. It is used by Division Directors to summarize their division's status for the district leadership team — covering which clubs are active, what went well during the reporting period, what challenges remain, and what is planned next. District officers use these reports to track health across divisions and decide where to offer support.
 
 ## How To Complete This Form
 
-To fill out the form, please follow these steps:
-
-*   Select the relevant information for each field.
-*   Ensure you enter the correct data for each required field (marked as required).
-*   Review your inputs for accuracy before submitting the form.
+1. Enter the report date, your name as Division Director, your division name, and District 81 as the district number.
+2. Set the reporting period start and end dates so readers know exactly what timeframe this report covers.
+3. Add the number of clubs in your division and summarize highlights, challenges, and goals for the next period in the open-text fields.
 
 ## Field-by-Field Explanation
 
-*   **District-Id** (`district_id`, Number, required): Enter a unique number identifying the district.
-*   **Division-Name** (`division_name`, Text, not required): Type the name of the division within the district.
-*   **Year** (`year`, Number, required): Specify the year related to the report or record.
-*   **Reporting-Period-Start** (`reporting_period_start`, Date, required): Enter the start date of the reporting period.
-*   **Reporting-Period-End** (`reporting_period_end`, Date, required): Enter the end date of the reporting period.
-*   **District-Division** (`district_division`, Text, required): Possibly enter another identifier for the district or division.
-*   **Report-By** (`report_by`, Text, required): Identify the person responsible for preparing this report or record.
-*   **Club-Id** (`club_id`, Number, required): Enter a unique number identifying the club.
-*   **Club-Name** (`club_name`, Text, not required): Enter the name of the club.
-*   **Member-Name** (`member_name`, Text, required): Enter the name of the club member.
-*   **Club-Name** (`club_name_2`, Text, not required): Possibly enter another name for the club.
-*   **Reporting-Period** (`reporting_period`, Text, not required): Enter the time frame of the report, possibly for historical context.
-*   **Division-Director** (`division_director`, Text, required): Enter the name of the person in charge of the division.
+* **Report Date** (`report_date`, date, required): When you are submitting this report.
+* **Division Director Name** (`division_director_name`, text, required): Your full name.
+* **Division Name** (`division_name`, text, required): Your division identifier (for example, Division A).
+* **District Number** (`district_number`, number, required): District 81.
+* **Reporting Period Start** (`reporting_period_start`, date, required): First day of the period this report covers.
+* **Reporting Period End** (`reporting_period_end`, date, required): Last day of the period.
+* **Number of Clubs in Division** (`clubs_in_division`, number, optional): Active club count.
+* **Club Highlights** (`club_highlights`, text, optional): Achievements, new clubs, or notable events.
+* **Challenges and Support Needs** (`challenges_and_needs`, text, optional): Issues and help needed from the district.
+* **Goals for Next Period** (`goals_next_period`, text, optional): Plans and targets for the next reporting window.
+* **Submitted By** (`submitted_by`, text, optional): Preparer name if someone other than the director is entering the report.
 
-## Tips
+## Before Publishing
 
-*   Double-check your inputs for accuracy before submitting the form.
-*   If you are unsure about any field, consult with the relevant authority or support team.
-*   Use the form for its intended purpose to ensure accurate and consistent data collection.
+* This is a historical reporting template for District 81's July 2020 cycle. If you reuse it for a different district, division, or time period, update the title, district number, and period fields so submitters are not filing under the wrong heading.
+* Keep personal contact details out of the free-text fields unless your district's privacy practice allows it — summarize club and member information rather than pasting rosters or email lists.
+* This form records a director's summary of activity. It is not an official Toastmasters International membership or finance record — keep formal reporting in the systems your district actually uses for those purposes.
+* Set who should receive completed reports and how long they will be retained before asking directors to submit, and confirm the July 2020 date range still matches what you want to collect.

@@ -1,44 +1,42 @@
-To confirm, this form is used to request pedagogical storytelling resources for a specific grade level and subject in K-12 education.
-
-Before filling out this form, please note that:
-
-*   This form is intended for requesting resources for K-12 education.
-*   You can request resources for any grade level (1-8) and any subject.
-*   If the resource type is "Other", please provide a detailed description of the resource.
-
-Please fill out the form below to request a pedagogical storytelling resource:
-
-# pedagogical_storytelling_resource_request_form - Help Guide
+# Pedagogical Storytelling Resource Request Form - Help Guide
 ## Purpose
-This form is used to request pedagogical storytelling resources for a specific grade level and subject in K-12 education.
+
+This form is for K-12 teachers to request storytelling resources for a specific grade level and subject. Teachers describe the resource they need, how they plan to use it in a lesson, and provide their contact details so the library or curriculum team can follow up. The responses are reviewed for availability and fit before a resource is shared with the requesting teacher.
+
 ## How To Complete This Form
-1.  **User Input** (`user_input`, text, optional): Enter your name or the name of the person requesting the resource.
-2.  **Resource Name** (`resource_name`, text, optional): Provide the name of the resource you are requesting.
-3.  **Grade Level** (`grade_level`, select_one, optional): Select the grade level of the resource you are requesting (1-8).
-4.  **Subject** (`subject`, text, optional): Enter the subject of the resource you are requesting.
-5.  **Resource URL** (`resource_url`, text, optional): If you have a URL for the resource, enter it here.
-6.  **Resource Description** (`resource_description`, text, optional): Provide a brief description of the resource you are requesting.
-7.  **Requested By** (`requested_by`, text, optional): Enter the name of the person requesting the resource.
-8.  **Email** (`email`, email, optional): Enter the email of the person requesting the resource.
-9.  **Phone** (`phone`, text, optional): Enter the phone number of the person requesting the resource.
-10. **Comments** (`comments`, text, optional): Provide any additional comments about the resource request.
-11.  **Resource Type** (`resource_type`, select_one, optional): Select the type of resource you are requesting (Book, Video, Image, Website, or Other).
-12. **Other Resource Type** (`resource_type_other`, text, optional): If you selected "Other", enter the type of resource you are requesting.
-13. **Resource Tag** (`resource_tag`, text, optional): Enter a tag for the resource.
-14. **Category** (`category`, text, optional): Enter the category for the resource.
-15. **Tags** (`tags`, text, optional): Enter any additional tags for the resource.
-16. **Submit** (`submit`, text, optional): Click this button to submit your resource request.
 
-## Tips
+To complete this form, follow these steps:
 
-*   Please make sure to fill out all required fields (if any) and provide as much information as possible.
-*   If you have any additional questions or need clarification, please don't hesitate to contact us.
-*   We will review and process your resource request as soon as possible.
+1. Read the introduction to confirm what the request form is for.
+2. Enter your name and school email so we can contact you about the request.
+3. Select the grade level and enter the subject or topic the resource will support.
+4. Choose the resource type, and describe the type if you selected Other.
+5. Provide the resource title and link if you already know them; otherwise leave them blank and we will suggest options.
+6. Explain how you plan to use the resource in your lesson.
+7. Add any scheduling or quantity notes, then review and submit.
 
-Please note that this form is for requesting pedagogical storytelling resources for K-12 education. If you have any questions or need further clarification, please contact us.
+## Field-by-Field Explanation
 
-This help guide is for reference only. The fields and labels are based on the provided YAML fields and are subject to change as needed. 
+* **Requested By**: Your full name, so staff can find you if they have follow-up questions.
+* **Email**: Your school email address, where request updates are sent.
+* **Grade Level**: The grade the resource is intended for. This helps staff match the reading level and content.
+* **Subject or Topic**: The subject or lesson the resource supports, such as Language Arts or Science.
+* **Resource Type**: Whether you need a book, video, image, website, or something else.
+* **Other Resource Type**: A description of the resource type if it is not one of the listed options.
+* **Resource Title**: The title of a specific resource if you have one. Leave blank to get suggestions.
+* **Resource Link**: An optional link if the resource is online.
+* **How You Plan to Use It**: A short description of the lesson use and what students should get from the resource. This is the main information staff use to judge fit.
+* **Additional Comments**: Optional notes about scheduling, quantity, or access needs.
 
-Please fill out the form with the required and optional fields according to your specific use case.
+Tips:
 
-You can submit any additional questions, concerns, or feedback about this help guide to support@yourdomain.com.
+* Be specific about the grade level and subject so the resource matches your lesson.
+* Describe the learning goal in the "How You Plan to Use It" field — the more context you give, the better the suggestions.
+* Submit one request per resource so each one can be reviewed and tracked separately.
+
+## Before publishing
+
+- Do not ask for or include any student personal data on this form; it collects teacher contact details only. Remind requesters not to type student names or identifying information into the free-text fields.
+- Make sure the request instructions state that resources are provided subject to availability and review, so teachers do not expect a guaranteed delivery date or specific title.
+- If staff share online resources or videos, confirm the school has the rights or licenses to use them in the classroom before fulfilling requests; this form does not clear copyright.
+- Keep teacher names and email addresses limited to the staff fulfilling requests, and let requesters know how their contact information will be used.

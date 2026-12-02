@@ -4,106 +4,107 @@ inputSchema:
     title: Nervous System Knowledge Assessment
     pages:
     - id: 1
-      name: nervous_system_knowledge_assessment
-      label: nervous_system_knowledge_assessment
-      hint: null
+      name: student_name
+      label: Student Name
+      hint: Enter your full name.
       type: text
       options: []
       required: true
     - id: 2
-      name: nervous_system_functions
-      label: nervous_system_functions
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: nervous_system_functions
-      label: what_are_the_functions_of_the_nervous_system
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: nervous_system_divisions
-      label: nervous_system_divisions
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: nervous_system_components
-      label: nervous_system_components
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: nervous_system_organ
-      label: nervous_system_organ
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: nervous_system_dysfunctions
-      label: nervous_system_dysfunctions
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: feedback
-      label: feedback
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 9
-      name: nervous_system_knowledge_assessment
-      label: nervous_system_knowledge_assessment
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 10
-      name: date_completed
-      label: date_completed
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 11
-      name: time_completed
-      label: time_completed
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 12
-      name: submitted_by
-      label: submitted_by
-      hint: null
+      name: student_email
+      label: Student Email
+      hint: Your results can be sent to this address.
       type: email
       options: []
       required: true
-    - id: 13
-      name: phone
-      label: phone
-      hint: null
+    - id: 3
+      name: nervous_system_function
+      label: What is the main function of the nervous system?
+      hint: Describe the role the nervous system plays in the body in one or two sentences.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: nervous_system_divisions
+      label: Which of the following are divisions of the nervous system?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Central nervous system
+      - Peripheral nervous system
+      - Somatic nervous system
+      - Autonomic nervous system
+      - Digestive system
+      required: true
+    - id: 5
+      name: neuron_components
+      label: Which structures are part of a neuron?
+      hint: Select all structures found in a neuron.
+      type: select_multiple
+      options:
+      - Cell body
+      - Dendrites
+      - Axon
+      - Myelin sheath
+      - Red blood cell
+      required: true
+    - id: 6
+      name: signal_carrier
+      label: Which type of cell carries signals through the nervous system?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Neuron
+      - Red blood cell
+      - Muscle cell
+      - Skin cell
+      required: true
+    - id: 7
+      name: brain_role
+      label: What is the main role of the brain within the nervous system?
+      hint: Choose the best answer.
+      type: select_one
+      options:
+      - Controls and coordinates body activity
+      - Pumps blood through the body
+      - Digests food
+      - Stores oxygen
+      required: true
+    - id: 8
+      name: synapse_function
+      label: What happens at the synapse between two neurons?
+      hint: Describe how a signal moves from one neuron to the next.
       type: text
       options: []
       required: false
-    - id: 14
-      name: nervous_system_knowledge_assessment_2
-      label: nervous_system_knowledge_assessment_2
-      hint: null
-      type: note
+    - id: 9
+      name: nervous_system_disorder
+      label: Describe how damage to the nervous system can affect the body.
+      hint: Give an example of a symptom of nervous system damage.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: confidence_level
+      label: How confident do you feel about your answers?
+      hint: This helps us see which topics to review in class.
+      type: select_one
+      options:
+      - Very confident
+      - Somewhat confident
+      - Not confident
+      required: true
+    - id: 11
+      name: date_completed
+      label: Date Completed
+      hint: The date you took this assessment.
+      type: date
       options: []
       required: true
+    - id: 12
+      name: teacher_email
+      label: Teacher Email
+      hint: Optional. Enter your teacher's email to send them a copy of your results.
+      type: email
+      options: []
+      required: false

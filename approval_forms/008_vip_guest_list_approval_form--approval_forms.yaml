@@ -1,72 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: vip_guest_list_approval_form
+    title: VIP Guest List Approval Form
     pages:
     - id: 1
-      name: form_information
-      label: form_information
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: full_name
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Enter the full name of the person submitting this request.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      required: true
+    - id: 2
+      name: requester_email
+      label: Requester Email Address
+      hint: Enter the email where the approval decision should be sent.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: guest_name
+      label: VIP Guest Full Name
+      hint: Enter the full name of the VIP guest as it should appear on the list.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: contact_number
-      label: contact_number
-      hint: null
+      name: guest_affiliation
+      label: Guest Affiliation or Organization
+      hint: Enter the guest's company, title, or affiliation, if applicable.
       type: text
       options: []
       required: false
     - id: 5
-      name: event_details
-      label: event_details
-      hint: null
-      type: note
+      name: guest_email
+      label: Guest Email Address
+      hint: Enter the guest's email for contact or verification, if available.
+      type: email
       options: []
       required: false
     - id: 6
-      name: approval_status
-      label: approval_status
-      hint: null
+      name: guest_phone
+      label: Guest Phone Number
+      hint: Enter the guest's phone number, if available.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the event for which approval is requested.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: event_date
+      label: Event Date
+      hint: Select the date of the event.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: justification
+      label: Justification for VIP Inclusion
+      hint: Briefly explain why this guest should be added to the VIP list.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: special_requests
+      label: Special Requests or Accommodations
+      hint: Note any seating, access, dietary, or security needs for this guest.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: approval_decision
+      label: Approval Decision
+      hint: For reviewer use only — select the outcome of this request.
       type: select_one
       options:
       - Approved
       - Denied
-      - In Progress
-      - Rejected
+      - Pending Review
       required: false
-    - id: 7
-      name: special_requests
-      label: special_requests
-      hint: null
+    - id: 12
+      name: reviewer_comments
+      label: Reviewer Comments
+      hint: For reviewer use only — add any conditions or reasons for the decision.
       type: text
       options: []
       required: false
-    - id: 8
-      name: comments
-      label: comments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: form_submitted_by
-      label: form_submitted_by
-      hint: null
+    - id: 13
+      name: reviewed_by
+      label: Reviewed By
+      hint: For reviewer use only — enter the name of the person making the decision.
       type: text
       options: []
       required: false

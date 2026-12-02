@@ -1,129 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: iv_access_assessment_form
+    title: IV Access Assessment Form
     pages:
     - id: 1
-      name: iv_access_form_fields
-      label: iv_access_form_fields
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: site_location
-      label: site_location
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name as shown on the wristband or record
       type: text
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: assessment_date
+      label: Assessment Date
+      hint: Enter the date the IV access is being assessed
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: medical_history
-      label: medical_history
-      hint: null
-      type: select_one
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
-    - id: 4
-      name: pain_rating
-      label: pain_rating
-      hint: null
-      type: number
+      name: assessment_time
+      label: Assessment Time
+      hint: Enter the time the assessment is performed
+      type: time
       options: []
       required: false
+    - id: 4
+      name: site_location
+      label: IV Site Location
+      hint: Select the anatomical location of the current IV site
+      type: select_one
+      options:
+      - Left hand
+      - Right hand
+      - Left forearm
+      - Right forearm
+      - Left antecubital fossa
+      - Right antecubital fossa
+      - Other (describe in notes)
+      required: true
     - id: 5
-      name: pain_location
-      label: pain_location
-      hint: null
+      name: catheter_gauge
+      label: Catheter Gauge and Type
+      hint: Enter the catheter gauge (e.g., 20G) and type (e.g., peripheral, midline)
       type: text
       options: []
       required: false
     - id: 6
-      name: time_pain_began
-      label: time_pain_began
-      hint: null
-      type: time
+      name: insertion_date
+      label: Insertion Date
+      hint: Enter the date the current IV was inserted
+      type: date
       options: []
       required: false
     - id: 7
-      name: treatment
-      label: treatment
-      hint: null
-      type: select_multiple
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      - choice 4
-      required: false
-    - id: 8
-      name: medication_administered
-      label: medication_administered
-      hint: null
+      name: indication
+      label: Indication for IV Access
+      hint: Briefly state why IV access is needed (e.g., antibiotics, fluids, blood draw)
       type: text
       options: []
       required: false
+    - id: 8
+      name: site_condition
+      label: Site Condition
+      hint: Select all observations that apply to the insertion site
+      type: select_multiple
+      options:
+      - Clean, dry, and intact
+      - Redness
+      - Swelling
+      - Pain or tenderness
+      - Leakage or drainage
+      - Palpable venous cord
+      required: true
     - id: 9
-      name: medication_effectiveness
-      label: medication_effectiveness
-      hint: null
+      name: pain_rating
+      label: Pain at Site (0-10)
+      hint: Enter pain score from 0 (no pain) to 10 (worst pain) or N/A if nonverbal
       type: number
       options: []
       required: false
     - id: 10
-      name: vital_signs
-      label: vital_signs
-      hint: null
-      type: select_multiple
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      - choice 4
-      required: false
-    - id: 11
-      name: patient_outcome
-      label: patient_outcome
-      hint: null
+      name: patency
+      label: Patency and Function
+      hint: Select the current patency status of the IV
       type: select_one
       options:
-      - choice 1
-      - choice 2
-      - choice 3
+      - Flushes easily, good blood return
+      - Flushes with resistance, no blood return
+      - Occluded or unable to flush
+      - Recently removed
+      required: true
+    - id: 11
+      name: dressing_condition
+      label: Dressing Condition
+      hint: Select the condition of the dressing and securement
+      type: select_one
+      options:
+      - Clean, dry, and secure
+      - Loose or lifting
+      - Soiled or damp
+      - No dressing in place
       required: false
     - id: 12
-      name: medication_administered_1
-      label: medication_administered_1
-      hint: null
+      name: action_taken
+      label: Action Taken
+      hint: Select all actions taken during this assessment
+      type: select_multiple
+      options:
+      - No action needed, continue to monitor
+      - Dressing changed or reinforced
+      - IV flushed
+      - IV removed
+      - New IV inserted at different site
+      - Provider notified
+      required: false
+    - id: 13
+      name: assessor_notes
+      label: Assessor Notes
+      hint: Add any additional observations, patient education provided, or follow-up needed
       type: text
       options: []
       required: false
-    - id: 13
-      name: medication_effectiveness_1
-      label: medication_effectiveness_1
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 14
-      name: vital_signs_1
-      label: vital_signs_1
-      hint: null
-      type: select_multiple
-      options:
-      - choice 1
-      - choice 2
-      - choice 3
-      required: false
-    - id: 15
-      name: patient_outcome_1
-      label: patient_outcome_1
-      hint: null
-      type: select_one
-      options:
-      - choice 1
-      - choice 2
-      required: false
+      name: assessor_name
+      label: Assessor Name and Credentials
+      hint: Enter the name and credentials of the clinician completing this assessment
+      type: text
+      options: []
+      required: true

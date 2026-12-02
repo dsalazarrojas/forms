@@ -1,106 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: free_client_consultation
+    title: Free Client Consultation Booking Form
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your given name
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your family name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Best email for confirmation and follow-up
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Mobile or best contact number
       type: text
       options: []
       required: false
     - id: 5
       name: appointment_date
-      label: Appointment Date
-      hint: null
+      label: Preferred Date
+      hint: Choose your preferred consultation date
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: appointment_time
-      label: Appointment Time
-      hint: null
+      label: Preferred Time
+      hint: Preferred start time for the consultation
       type: time
       options: []
-      required: false
+      required: true
     - id: 7
       name: appointment_duration
-      label: Appointment Duration
-      hint: null
-      type: number
-      options: []
+      label: Preferred Duration
+      hint: How long would you like the consultation to last?
+      type: select_one
+      options:
+      - 15 minutes
+      - 30 minutes
+      - 45 minutes
+      - 60 minutes
       required: false
     - id: 8
       name: preferred_language
       label: Preferred Language
-      hint: null
+      hint: Language you would like the consultation conducted in
       type: select_one
       options:
       - English
       - French
       - Spanish
       - Mandarin
+      - Other
       required: false
     - id: 9
       name: business_type
       label: Business Type
-      hint: null
-      type: select_multiple
-      options:
-      - Small Business
-      - Large Business
-      - Corporation
-      required: false
-    - id: 10
-      name: business_hours
-      label: Business Hours
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: consultant
-      label: Consultant
-      hint: null
+      hint: Select the category that best describes your business
       type: select_one
       options:
-      - John
-      - Jane
-      - Jack
+      - Sole trader or freelancer
+      - Small business
+      - Medium business
+      - Large enterprise
+      - Non-profit
+      - Not applicable — individual client
+      required: false
+    - id: 10
+      name: consultation_topic
+      label: Consultation Topic
+      hint: Briefly describe what you would like to discuss
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: preferred_consultant
+      label: Preferred Consultant
+      hint: If you have a preference, select a consultant; otherwise choose No Preference
+      type: select_one
+      options:
+      - No preference
+      - Consultant A
+      - Consultant B
+      - Consultant C
       required: false
     - id: 12
       name: appointment_notes
-      label: Appointment Notes
-      hint: null
-      type: note
+      label: Additional Notes
+      hint: Any extra details or questions for the consultant
+      type: text
       options: []
       required: false
     - id: 13
-      name: client_comments
-      label: Client Comments
-      hint: null
-      type: note
-      options: []
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Optional — helps us understand how clients find us
+      type: select_one
+      options:
+      - Search engine
+      - Social media
+      - Referral
+      - Advertisement
+      - Other
       required: false

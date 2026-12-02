@@ -1,25 +1,22 @@
-# piercing_service_waitlist - Help Guide
+# Piercing Service Waitlist Form - Help Guide
+
 ## Purpose
-This form is used to capture client information for a piercing service waitlist. It helps to ensure accurate and efficient management of client requests and preferred services. The form is designed for clients to provide their details and preferences for piercing services.
+This form lets clients join the waitlist for a piercing service. It is used by individuals who want a piercing and by studio staff who manage openings and outreach. It collects contact details, the desired service, and availability so staff can fill cancellations fairly.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the client's details in the "Client Details" section.
-2. Specify your preferred services and any additional notes in the "Preferred Services" and "Additional Notes" sections.
-3. Choose your preferred appointment time in the "Appointment Time" section.
-4. Indicate your artist preferences in the "Artist Preferred" section.
+1. Enter your full name and the best phone or email to notify you.
+2. Select the piercing service you want and note a preferred artist if you have one.
+3. Choose your earliest available date and preferred time of day.
+4. Add any allergies or questions and submit — staff will contact you when a slot opens.
 
 ## Field-by-Field Explanation
-* **Client Details**: This section is for providing your basic information as the client, such as your name and contact details. Please ensure you fill in this section accurately.
-* **Preferred Services**: This section is for specifying which piercing services you would like to be performed during your appointment. You can list as many services as applicable.
-* **Artist Preferred**: This section is for indicating your preferred artist(s) to perform your piercing services. If you have a specific artist in mind, please specify their name or initials.
-* **Services Offered**: This section is for listing the specific services that the artist(s) you prefer is/are offering. Please ensure this aligns with your preferred services.
-* **Appointment Time**: This section is for choosing your preferred appointment time for your piercing services. Please note that this is your preferred time, not a fixed appointment schedule.
-* **Preferred Time**: This section is for indicating your available time slots for the appointment. Please ensure you are realistic with your time availability.
-* **Additional Notes**: This section is for adding any additional comments or information that may be helpful for the piercing services.
+* **Full Name**: Your name for the waitlist record.
+* **Phone or Email**: Best way to reach you quickly when a spot opens.
+* **Desired Piercing Service**: Ear lobe, helix/cartilage, nose, lip, eyebrow, navel, or other.
+* **Preferred Artist**: Name if you have a preference, or No Preference.
+* **First Available Date**: Earliest date you could attend (optional).
+* **Preferred Time of Day**: Morning, afternoon, evening, or anytime.
+* **Additional Notes**: Allergies, aftercare questions, or accessibility needs.
 
-## Tips
-- Please ensure you fill in all required fields accurately to avoid delays in the piercing service process.
-- If you have any special requests or concerns, please include them in the "Additional Notes" section.
-- If you have any changes or updates to your preferred services or appointment time, please contact the piercing studio directly.
+## Before publishing
+This is a waitlist request, not a confirmed appointment — state that staff will contact waitlisted clients in order and that a spot is only held once confirmed. Show age requirements and ID or guardian-consent rules for piercings, plus aftercare and health-risk information, alongside the form. Keep contact data access-limited and explain how long waitlist entries are retained. Do not collect health details beyond what is needed for safe service.

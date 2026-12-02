@@ -4,113 +4,85 @@ inputSchema:
     title: Support Children Initiative Participation Form
     pages:
     - id: 1
-      name: user_info
-      label: User Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name as you would like it to appear in the program
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: name
-      label: Email
-      hint: null
+      name: email
+      label: Email Address
+      hint: For program updates and coordination
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Best number to reach you (optional)
+      type: text
       options: []
       required: false
     - id: 4
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: organisation_type
+      label: Organisation Type
+      hint: The type of organisation you represent, if any
+      type: select_one
+      options:
+      - Nonprofit
+      - School or University
+      - Community Group
+      - Business
+      - Individual (No Organisation)
       required: false
     - id: 5
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: organisation_name
+      label: Organisation Name
+      hint: Name of your organisation, if applicable
+      type: text
       options: []
       required: false
     - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: select_organisation
-      label: Organisation
-      hint: Select your organisation
-      type: select_one
-      options:
-      - Nonprofit
-      - School
-      - Community
-      - Other
-      required: false
-    - id: 8
-      name: select_multiple_organisations
-      label: Multiple Organisations
-      hint: null
-      type: select_multiple
-      options:
-      - Nonprofit
-      - School
-      - Community
-      - Other
-      required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: supporter_type
-      label: Supporter Type
-      hint: null
+      name: participation_role
+      label: How Would You Like to Participate?
+      hint: Select your primary role
       type: select_one
       options:
       - Volunteer
-      - Donor
-      - Supporter
-      required: false
-    - id: 12
-      name: supporter_level
-      label: Supporter Level
-      hint: null
-      type: select_one
-      options:
-      - Individual
-      - Organisation
-      required: false
-    - id: 13
-      name: submit
-      label: Submit
-      hint: null
+      - Donor or Sponsor
+      - Mentor or Tutor
+      - Event Organizer
+      - General Supporter
+      required: true
+    - id: 7
+      name: availability
+      label: Availability
+      hint: Days or times you are generally available (e.g., weekends, weekday afternoons)
       type: text
       options: []
       required: false
-    - id: 14
-      name: notes
+    - id: 8
+      name: relevant_experience
+      label: Relevant Experience or Skills
+      hint: Experience working with children, languages spoken, or other helpful skills
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: background_check_consent
+      label: Background Check Consent
+      hint: Willing to complete a background check if required for work with children
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Need More Information
+      required: true
+    - id: 10
+      name: additional_notes
       label: Additional Notes
-      hint: null
-      type: note
+      hint: Anything else you would like the organizers to know
+      type: text
       options: []
       required: false

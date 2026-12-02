@@ -1,53 +1,83 @@
 inputSchema:
   type: object
   properties:
-    title: short_story_contest_voting
+    title: Short Story Contest Vote Submission
     pages:
     - id: 1
-      name: user_details
-      label: User Details
-      hint: null
+      name: voter_name
+      label: Your Name
+      hint: Name used to verify your ballot against registered readers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: story_choice
-      label: Choose A Story
-      hint: null
-      type: select_multiple
-      options:
-      - The Great Gatsby
-      - The Catcher in the Rye
-      - The Great Expectations
-      - The Old Man and the Sea
+      name: email_address
+      label: Email Address
+      hint: Confirms one ballot per reader and delivers results if you opt in below.
+      type: email
+      options: []
       required: true
     - id: 3
-      name: vote_type
-      label: Vote Type
-      hint: null
-      type: select_one
-      options:
-      - For the win
-      - Against the win
-      required: true
-    - id: 4
-      name: rating
-      label: Rate the Story
-      hint: null
+      name: story_entry_number
+      label: Story Entry Number
+      hint: Entry number printed beside your chosen story on the current round's list.
       type: number
       options: []
       required: true
-    - id: 5
-      name: comment
-      label: Comment
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: submit_button
-      label: Submit
-      hint: null
+    - id: 4
+      name: story_title
+      label: Story Title
+      hint: Title of the story you are voting for, matching the entry number above.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: rating
+      label: Overall Rating
+      hint: Rate the whole story on a five-point scale.
+      type: select_one
+      options:
+      - 5 - Outstanding
+      - 4 - Very Good
+      - 3 - Good
+      - 2 - Fair
+      - 1 - Poor
+      required: true
+    - id: 6
+      name: favorite_aspects
+      label: What Stood Out
+      hint: Select every element that worked for you in this story.
+      type: select_multiple
+      options:
+      - Plot
+      - Characters
+      - Voice And Style
+      - Ending
+      - World-Building
+      - Emotional Impact
+      required: false
+    - id: 7
+      name: comment
+      label: Comment For The Judges
+      hint: Optional sentence or two explaining your rating.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: results_opt_in
+      label: Results Opt-In
+      hint: Choose whether to receive winner announcements by email.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: false
+    - id: 9
+      name: eligibility_acknowledgment
+      label: Eligibility Confirmation
+      hint: Confirm you are not a judge, entrant, or immediate family of either this round.
+      type: select_one
+      options:
+      - 'Yes, I confirm'
+      - 'No'
       required: true

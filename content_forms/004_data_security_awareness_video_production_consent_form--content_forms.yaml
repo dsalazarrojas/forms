@@ -1,69 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: data_security_awareness_video_production_consent_form
+    title: Data Security Awareness Video Appearance Consent
     pages:
     - id: 1
-      name: staff_member
-      label: staff_member
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: participant_name
+      label: Full Name
+      hint: Your legal name, matching what HR has on file.
+      type: text
+      options: []
       required: true
     - id: 2
-      name: production_title
-      label: production_title
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current role at the company.
       type: text
       options: []
       required: false
     - id: 3
-      name: role
-      label: role
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: department
+      label: Department
+      hint: Which team you work on.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: location
-      label: location
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: production_title
+      label: Production Title
+      hint: Which video this covers, e.g. "Phishing Awareness 2026." One form per production.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: date_of_video_shoot
-      label: date_of_video_shoot
-      hint: null
+      name: role_in_production
+      label: Your Role in the Production
+      hint: Background participants still need to sign.
+      type: select_one
+      options:
+      - On-camera presenter
+      - Interviewee
+      - Background (non-speaking)
+      - Voice-over only
+      - Crew (behind camera)
+      required: true
+    - id: 6
+      name: shoot_date
+      label: Shoot Date
+      hint: The day of filming covered by this release.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time_of_video_shoot
-      label: time_of_video_shoot
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: video_shoot_notes
-      label: video_shoot_notes
-      hint: null
+      name: recording_location
+      label: Recording Location
+      hint: Where filming happens; remote webcam sessions count.
+      type: select_one
+      options:
+      - Main office
+      - Meeting room
+      - Remote (webcam recording)
+      - Off-site location
+      - Other
+      required: true
+    - id: 8
+      name: usage_scope
+      label: Approved Uses of the Footage
+      hint: Check every channel you permit. "Internal training only" is the narrowest option; anything unchecked is off-limits.
+      type: select_multiple
+      options:
+      - Internal training only
+      - Company website or intranet
+      - Company social media channels
+      - Industry conferences and events
+      - Recruitment and onboarding materials
+      required: true
+    - id: 9
+      name: consent_acknowledgment
+      label: Consent Acknowledgment
+      hint: By signing below you confirm you have read this form, understand how the footage may be used, and volunteer to participate. You will not receive extra payment beyond your normal compensation.
       type: note
       options: []
       required: false
-    - id: 8
-      name: consent_provided
-      label: consent_provided
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+    - id: 10
+      name: signature
+      label: Signature — Type Your Full Legal Name
+      hint: Typing your full legal name here acts as your electronic signature.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: signature_date
+      label: Date Signed
+      hint: The date you signed this release.
+      type: date
+      options: []
+      required: true

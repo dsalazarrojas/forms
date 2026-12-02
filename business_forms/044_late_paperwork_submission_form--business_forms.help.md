@@ -1,47 +1,33 @@
-<thinking>
+# Late Paperwork Submission Form - Help Guide
 
-**Late Paperwork Submission Form - Help Guide**
+## Purpose
+This form is for employees who need to submit paperwork that was due earlier than today, such as a timesheet, expense report, or compliance form. The employee fills it out so the review team can see what was missed, why it was delayed, and what needs to happen to close it out. It collects the document type, its original due date, the reason for the delay, and contact details for follow-up.
 
-**Purpose:**
-This form is for submitting late paperwork and reporting overdue documents. It's used by employees to provide information about missed deadlines and submit documentation for review.
+## How To Complete This Form
+1. Fill in your name, employee ID, and a work email so the review team can reach you.
+2. Select the document type and enter the document's title.
+3. Enter the original due date honestly so the record is accurate.
+4. Choose the reason for the delay and add a short explanation.
+5. Enter today's date as the submission date and submit.
 
-Before filling out this form, please note that all fields marked as "required" are mandatory and must be filled out. You can check the form's purpose and the fields' labels to ensure you have all the necessary information.
+## Field-by-Field Explanation
 
-**How To Complete This Form:**
-1. Fill out all required fields carefully and accurately.
-2. Enter your employee name, employee ID, and contact information in their respective fields.
-3. Indicate if the document is late by selecting "Yes" in the "overdue_document_type" field.
-4. Provide a clear and concise description of the late document in the "document_description" field.
-5. Enter the date the document was due in the "due_date" field.
-6. Confirm the submission by selecting "Yes" in the "submitter" field.
-7. Review and fill out the "late_paperwork_submission_form_notes" field for any additional information or comments.
+* **About This Form** (`1`, `note`): Read this guidance before starting. Submitting the paperwork late is better than leaving it outstanding.
+* **Employee Name** (`2`, `text`, required): Your full name as it appears on your employee badge or ID.
+* **Employee ID** (`3`, `text`, required): Your employee ID number for reference.
+* **Department or Team** (`4`, `text`): The department or team you work in, which helps route the submission.
+* **Work Email** (`5`, `email`, required): The email address you use for work.
+* **Contact Number** (`6`, `text`): A phone number in case the review team needs to follow up.
+* **Document Type** (`7`, `select_one`, required): Timesheet, Expense report, Reimbursement request, Compliance or HR form, Leave or time-off form, Training certification, or Other.
+* **Document Title** (`8`, `text`, required): The name of the document, such as the form title or the reference on the original request.
+* **Original Due Date** (`9`, `date`, required): The date the paperwork was originally due.
+* **Reason for Delay** (`10`, `select_one`, required): Missed the deadline, Waiting on information from another person, System or technical issue, Personal or medical circumstances, Unaware of the requirement, or Other.
+* **Explanation** (`11`, `text`, required): A short explanation of the situation. Do not include private medical details.
+* **Additional Notes** (`12`, `text`): Anything else that helps the review team process the submission.
+* **Submission Date** (`13`, `date`, required): Today's date, when you are submitting the form.
 
-**Field-by-Field Explanation:**
-
-* **overdue_documents**: Enter a brief description of the late document, such as the document name or type.
-* **employee_name**: Enter your full name as it appears on your employee ID or badge.
-* **employee_id**: Enter your employee ID number for reference.
-* **overdue_document_type**: Select "Yes" to indicate that the document is late.
-* **document_description**: Provide a clear and detailed description of the late document.
-* **due_date**: Enter the date the document was originally due.
-* **submitter**: Select "Yes" to confirm that you are submitting this late document.
-* **contact_number**: Enter your contact phone number for follow-up purposes.
-* **email**: Enter your work email for communication.
-* **late_paperwork_submission_form_notes**: Add any additional comments or information about the submission.
-* **submission_form_id**: Enter any reference ID for the submission form.
-* **document_id**: Enter any relevant document ID.
-* **submission_date**: Enter the date you are submitting this document.
-* **submitter_id**: Enter any additional submitter ID information.
-* **late_paperwork_submission_form_comments**: Add any comments or feedback about the submission.
-* **late_paperwork_submission_form_attachments**: Attach any relevant documents or files to this submission.
-* **submission_status**: Select the status of the submission for tracking purposes.
-* **submission_status_description**: Add any description of the submission status.
-* **late_paperwork_submission_form_submitter**: Enter the submitter's name or title.
-* **late_paperwork_submission_form_date**: Enter the date of the submission.
-* **late_paperwork_submission_form_time**: Enter the time of the submission.
-* **late_paperwork_submission_form_location**: Enter the location of the submission.
-* **late_paperwork_submission_form_comments**: Add any additional comments or feedback about the submission.
-* **late_paperwork_submission_form_submission_form**: Enter any reference to the submission form.
-* **late_paperwork_submission_form_form_version**: Enter any version number of the submission form.
-
-Note: All fields not marked as "required" are optional and can be filled out if necessary. Please ensure you have all the necessary information before submitting this form.
+## Before Publishing
+- **Respect employee privacy**: If an employee selects a personal or medical reason, do not require them to explain further on this form. Any follow-up should happen privately with the employee and their manager or HR.
+- **Keep submissions confidential**: Late-paperwork records can touch HR, compliance, or payroll matters. Restrict access to the team that reviews and resolves them, and store responses according to your company's document-retention policy.
+- **Match document types to your workflow**: The document list is a common starting set. Edit it so it reflects the paperwork your company actually collects before going live.
+- **Set a review expectation**: Let employees know how quickly late submissions will be reviewed so the form doesn't become a place where overdue documents sit unanswered.

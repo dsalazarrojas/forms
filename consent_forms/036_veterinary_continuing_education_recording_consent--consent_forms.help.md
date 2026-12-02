@@ -1,33 +1,34 @@
-# veterinary_continuing_education_recording_consent - Help Guide
+# Veterinary Continuing Education Recording Consent Form - Help Guide
+
 ## Purpose
-This form is designed to obtain consent for recording veterinary continuing education events.
+
+Veterinary associations and CE providers record lectures, labs, and panel discussions so members who missed the live event can still earn continuing education credit. This form lets speakers, panelists, and attendees grant or decline permission for each type of recording and each way the footage is later used. It collects your name, contact details, role at the event, the captures and uses you allow, and your signature. Organizers use the completed form to know exactly what can be filmed and published without chasing down individual permissions afterward.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your general information.
-2. Provide your contact information.
-3. Check the boxes next to your preferred options for "Recording Permissions".
-4. Enter any special requests or comments in the "Additional Comments" section.
-5. Sign your name in the "Signature" field.
-6. Finally, confirm your consent by typing your name in the "Confirm" field.
+1. Enter your full name and email address.
+2. Select your role at the event; presenters and panelists should also fill in the session title.
+3. Under "What May Be Recorded," check every capture type you agree to and leave the rest unchecked.
+4. Under "How Recordings May Be Used," check every use you allow.
+5. Say whether editing is allowed and describe any special requests in your own words.
+6. Type your name to sign, enter today's date, and submit.
 
 ## Field-by-Field Explanation
 
-* **General Information** (`general_information`, `text`, required: false): Enter your name and any other relevant details.
-* **Contact Information** (`contact_information`, `text`, required: false): Provide your contact information, such as your phone number and email address.
-* **Do You Consent** (`consent`, `select_multiple`, required: false): Check the boxes next to the options that apply to you. This field is not required, but it's essential to check the boxes if you consent to the recording of your veterinary continuing education events.
-	+ Label 1: [Insert description of Label 1]
-	+ Label 2: [Insert description of Label 2]
-	+ Label 3: [Insert description of Label 3]
-* **Recording Permissions** (`recording_permissions`, `select_one`, required: true): Choose one option for recording permissions.
-	+ Option A: [Insert description of Option A]
-	+ Option B: [Insert description of Option B]
-	+ Option C: [Insert description of Option C]
-* **Special Requests** (`special_requests`, `text`, required: false): Enter any special requests or comments you have.
-* **Additional Comments** (`additional_comments`, `note`, required: false): Enter any additional comments or information you'd like to share.
-* **Signature** (`signature`, `text`, required: true): Sign your name to confirm your consent.
-* **Confirm** (`confirm`, `text`, required: true): Type your name to confirm your consent.
+* **Full Name** (required): The name of the person being recorded, as it should appear on the consent record.
+* **Email Address** (required): Where the organization can send you a replay link or follow-up questions about this consent.
+* **Your Role at the Event** (required): Tells organizers which consent rules apply to you — a presenter's talk and an attendee's question are captured differently.
+* **Session Title** (optional): For presenters and panelists, the specific lecture, lab, or panel covered by this consent.
+* **What May Be Recorded** (required): Pick the capture types you accept, from your own presented session down to photographs taken between talks.
+* **How Recordings May Be Used** (required): Pick the distribution uses you accept. Anything you leave unchecked cannot be done with footage of you.
+* **Editing Permission** (required): Lets organizers trim dead air or crop shots; choosing "unedited only" means the recording runs as-is or not at all.
+* **Special Requests or Restrictions** (optional): Free-text space for conditions such as audio-only capture, no close-ups, or leaving your clinic name out of captions.
+* **Electronic Signature** (required): Typing your full name signs the form and makes the selections above binding.
+* **Date of Consent** (required): The date you signed, so organizers know which event and recording cycle this covers.
 
-## Tips
-Make sure to carefully review your selections and information before submitting the form. If you have any questions or concerns, please contact us at form@gic.mx.
+## Before publishing
+
+- Recording-consent law differs by jurisdiction: some places require everyone present to agree before recording starts. Confirm the rule where the event is held, and announce on-site that recording is happening so attendees who did not consent can watch from outside the camera frame.
+- This form covers only the person signing it. If recorded slides or Q&A answers will include identifiable client or patient case details, obtain the animal owner's permission separately.
+- Decide and publish how long recordings are retained and how a signer can withdraw consent later, since neither is handled by this form itself.
+- Have your association's counsel review the wording against local requirements before relying on it — this template is a starting point, not legal advice.

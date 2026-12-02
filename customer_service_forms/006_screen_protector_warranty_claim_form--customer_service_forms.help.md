@@ -1,52 +1,38 @@
-# screen_protector_warranty_claim_form - Help Guide
+# Screen Protector Warranty Claim - Help Guide
+
 ## Purpose
-The purpose of this form is to submit a warranty claim for a screen protector product. This form is used to report any issue or defect with your screen protector and to obtain a replacement or repair.
+
+This form files a warranty claim for a defective screen protector so we can review it and send a replacement where the warranty applies. It is filled out by the customer who bought the product, usually after a defect such as bubbling, peeling, or cracking under normal use. Claims are processed in order of submission; complete claims with photos move fastest.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Gather all necessary information and documents before starting to fill out the form.
-2. Fill out the form accurately and thoroughly.
-3. Review your submission before submitting it.
+1. Enter your contact details and the exact product model.
+2. Add your purchase date from the receipt - coverage is counted from that day.
+3. Describe what went wrong and when you first noticed it.
+4. Submit, then email your receipt and defect photos as described at the end of the form.
 
 ## Field-by-Field Explanation
-### 1. **Customer Details** (text)
-• Customer Details: This field is used to capture your contact information. Please enter your name and any other relevant details as prompted.
 
-### 2. **Customer Name** (text)
-• Customer Name: Enter your full name as it appears on your identification documents.
-
-### 3. **Customer Email** (email)
-• Customer Email: Enter your email address where you can be reached for updates and follow-up.
-
-### 4. **Customer Phone** (text)
-• Customer Phone: Enter your phone number where you can be reached for further communication.
-
-### 5. **Product Details** (text)
-• Product Details: Describe the product you're submitting the claim for, including any relevant model numbers or serial numbers.
-
-### 6. **Product Name** (text)
-• Product Name: Enter the name of the product you're submitting the claim for.
-
-### 7. **Purchase Date** (date)
-• Purchase Date: Enter the date of purchase for the product. This is the date the product was purchased.
-
-### 8. **Serial Number** (text)
-• Serial Number: Enter the serial number of the product, if available.
-
-### 9. **Issue Description** (text)
-• Issue Description: Describe the issue or defect you're experiencing with the product. Be as specific as possible.
-
-### 10. **Supporting Documents** (note)
-• Supporting Documents: Attach any relevant documents or images that support your claim, such as receipts, photos, or videos.
-
-### 11. **Retailer Signature** (note)
-• Retailer Signature: This field is not required for customers. It's for retailers to confirm they've reviewed the claim.
-
-### 12. **Customer Signature** (note)
-• Customer Signature: Please sign and date this field to confirm that you're submitting this claim in good faith.
+* **Your Full Name** (`customer_name`, text, required): The name on the original order or receipt.
+* **Email Address** (`customer_email`, email, required): Where claim updates and replacement tracking numbers are sent.
+* **Phone Number** (`customer_phone`, text, optional): For urgent questions from the claims team.
+* **Product Name And Model** (`product_name`, text, required): The exact model you bought; check the packaging if unsure.
+* **Device It Was Installed On** (`device_model`, text, optional): The phone or tablet model, which helps us verify fit-related issues.
+* **Purchase Date** (`purchase_date`, date, required): From your receipt. Warranty length runs from this date.
+* **Batch Or Serial Number** (`serial_number`, text, optional): On the packaging or backing film, if present.
+* **What Went Wrong** (`issue_description`, text, required): The specific defect and when you noticed it - "edge started peeling two weeks in" beats "it broke".
+* **Photos And Receipt** (`supporting_documents`, note, optional): Instructions for emailing your receipt and defect photos after submitting.
+* **Accuracy Confirmation** (`warranty_acknowledgement`, select_one, required): Your confirmation that the claim details are accurate and the product was used as intended.
 
 ## Tips
-- Please ensure that your submission is accurate and complete to avoid delays in processing your claim.
-- If you have any questions or need assistance, you can contact our customer service team for help.
-- We'll review and respond to your submission as soon as possible.
+
+* Photograph the defect in daylight with the whole protector visible, plus one close-up.
+* Keep the packaging until your claim is closed - batch numbers live there.
+* One claim per protector; if you bought a multipack, file each failed protector separately or list them all in one description.
+
+## Before publishing
+
+* State the actual warranty length and what it covers (replacement versus refund, shipping costs, who pays postage) before this form goes live, and link the full warranty terms - the form records claims but does not define coverage.
+* Decide photo requirements and say them on the page (for example "one full view, one close-up"); missing photos are the top cause of claim delays.
+* Do not promise turnaround times ("replacements shipped in 48 hours") unless fulfillment actually meets them; publish the real average instead.
+* After editing fields, regenerate the Excel export from this yaml so the spreadsheet matches the live form.

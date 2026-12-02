@@ -1,56 +1,35 @@
 # Recurring Task Management Form - Help Guide
+
 ## Purpose
-The purpose of this form is to provide an overview of all recurring tasks, including their due dates, assigned users, and other relevant details.
+This form lets a team member or manager set up or update a recurring task. It records the task's name, description, assignee, status, priority, and repeating schedule, plus the next due date and reminder preference. The responses keep the team's recurring-work list current and give the assignee a clear, agreed schedule.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form fields and ensure you have the necessary access rights and permissions to view or edit recurring tasks.
-2. Select the "assignee" field to indicate whether the task is assigned to a specific user or not.
-3. Enter the due date of the task using the date field.
-4. Choose the priority level of the task using the "priority" field.
-5. Select the status of the task using the "task_status" field.
-6. Indicate whether the task is recurring using the "recurrence" field.
-7. Choose how often the task is recurring using the "task_frequency" field.
-8. Select the tools assigned to the task using the "assigned_tool" field.
-9. Choose the status of the form using the "form_completion_status" field.
-10. Select the tasks that are completed using the "completed_tasks" field.
-11. Choose the time of the due date using the "due_date_time" field.
-12. Select the form fields that are visible on the form using the "form_fields" field.
-13. Indicate whether the task recurrence is daily, weekly, or monthly using the "recurrence_type" field.
-14. Enter the start date of the task using the "start_date" field.
-15. Choose how often the task is recurring using the "recurrence_frequency" field.
-16. Select the reminder time using the "reminder_time" field.
-17. Choose the status of the form submission using the "form_submission_status" field.
-18. Select the status of the form completion using the "form_completion_status" field.
-19. Select the assigned user using the "assigned_user" field.
-20. Select the role of the assigned user using the "assigned_user_role" field.
-21. Select the tools assigned to the task using the "assigned_tool" field.
-22. Enter the recurrence date using the "recurrence_date" field.
-23. Select the users assigned to the task using the "assigned_users" field.
+1. Give the task a clear name and describe what it involves.
+2. Name the person responsible for the task.
+3. Set the task status and priority.
+4. Choose how often the task repeats and, if needed, which day it falls on.
+5. Enter the start date and the next due date (and due time if it has a fixed one).
+6. Choose a reminder preference and add any notes before submitting.
 
 ## Field-by-Field Explanation
 
-* **Recurring Task Management Form**: This is the main title of the form.
-* **Assignee**: Select "Yes" if the task is assigned to a specific user, "No" otherwise.
-* **Due Date**: Enter the date by which the task needs to be completed.
-* **Priority**: Choose the priority level of the task (e.g., High, Medium, Low).
-* **Task Status**: Select the status of the task (e.g., Active, Inactive).
-* **Recurrence**: Indicate whether the task is recurring or not.
-* **Task Frequency**: Choose how often the task is recurring (e.g., daily, weekly, monthly).
-* **Assigned Tool**: Select the tools assigned to the task.
-* **Form Completion Status**: Choose the status of the form (e.g., Active, Inactive).
-* **Completed Tasks**: Select the tasks that are completed.
-* **Due Date Time**: Enter the time by which the task needs to be completed.
-* **Form Fields**: Select the fields that are visible on the form.
-* **Recurrence Type**: Indicate whether the task recurrence is daily, weekly, or monthly.
-* **Start Date**: Enter the start date of the task.
-* **Recurrence Frequency**: Choose how often the task is recurring.
-* **Reminder Time**: Select the reminder time.
-* **Form Submission Status**: Choose the status of the form submission.
-* **Form Completion Status**: Choose the status of the form completion.
-* **Assigned User**: Select the user assigned to the task.
-* **Assigned User Role**: Select the role of the assigned user.
-* **Assigned Tool**: Select the tools assigned to the task.
-* **Recurrence Date**: Enter the recurrence date.
-* **Assigned Users**: Select the users assigned to the task.
+* **Task Name** (`task_name`, `text`, required): A short, clear name for the recurring task.
+* **Task Description** (`task_description`, `text`, optional): What the task involves and what counts as complete.
+* **Assignee** (`assignee`, `text`, required): The person responsible for completing the task each cycle.
+* **Task Status** (`task_status`, `select_one`, required): Active, Paused, Completed, or Cancelled.
+* **Priority** (`priority`, `select_one`, required): High, Medium, or Low, depending on how urgent the task is.
+* **Recurrence** (`recurrence_type`, `select_one`, required): How often the task repeats — Daily, Weekly, Monthly, Quarterly, or Does Not Repeat.
+* **Recurrence Day** (`recurrence_day`, `text`, optional): The specific day or days the task falls on, such as "Every Monday".
+* **Start Date** (`start_date`, `date`, optional): When the recurring task first starts.
+* **Next Due Date** (`due_date`, `date`, required): The next date the task must be completed by.
+* **Due Time** (`due_time`, `time`, optional): The time of day the task should be completed, if it has a fixed time.
+* **Reminder** (`reminder_time`, `select_one`, optional): How long before the due date the assignee should be reminded, or None.
+* **Completion Notes** (`completion_notes`, `text`, optional): What was completed or blocked during the current cycle.
+* **Additional Comments** (`comments`, `text`, optional): Anything else the team should know.
+
+## Before Publishing
+- Decide whether this form creates new tasks or edits existing ones, and who is allowed to submit. A form open to everyone can let anyone reassign tasks, so restrict access if that matters.
+- Assign tasks only to named people who have agreed to take them on, and say so in the form copy so submissions are realistic.
+- Make clear how completion is verified and who schedules the next cycle — this form records the schedule, it does not enforce it.
+- Reminders only work if they are wired to the tools your team actually uses (email, calendar, or chat), so configure that where the form's responses are stored.
+- This is a planning form, not a formal work-order or service-level agreement, so do not present it as guaranteeing deadlines or service commitments.

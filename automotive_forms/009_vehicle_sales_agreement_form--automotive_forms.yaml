@@ -1,78 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle-sales-agreement-form
+    title: Vehicle Sales Agreement Form
     pages:
     - id: 1
-      name: buyer_information
-      label: Buyer Information
-      hint: null
+      name: buyer_name
+      label: Buyer Full Name
+      hint: Enter the buyer's full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: vehicle_identification
-      label: Vehicle Identification
-      hint: null
-      type: number
+      name: buyer_contact
+      label: Buyer Contact Information
+      hint: Enter the buyer's phone number and address.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: vehicle_make_model_year
-      label: Vehicle Make and Model
-      hint: null
+      name: seller_name
+      label: Seller Full Name
+      hint: Enter the seller's full legal name (dealer or private seller).
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: seller_information
-      label: Seller Information
-      hint: null
+      name: seller_contact
+      label: Seller Contact Information
+      hint: Enter the seller's phone number and address.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: buyer_agreement
-      label: Buyer Agreement
-      hint: null
+      name: vehicle_description
+      label: Vehicle Year, Make, and Model
+      hint: Enter the year, make, model, and trim (e.g., 2021 Toyota Camry LE).
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: vin
+      label: Vehicle Identification Number (VIN)
+      hint: Enter the 17-character VIN as it appears on the vehicle and title.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: odometer
+      label: Odometer Reading
+      hint: Enter the current odometer reading at the time of sale.
       type: number
       options: []
-      required: false
-    - id: 6
+      required: true
+    - id: 8
+      name: sale_price
+      label: Agreed Sale Price
+      hint: Enter the agreed sale price in your local currency (numbers only, e.g., 18500).
+      type: number
+      options: []
+      required: true
+    - id: 9
       name: payment_terms
       label: Payment Terms
-      hint: null
+      hint: Select the agreed payment method for this sale.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: vehicle_price
-      label: Vehicle Price
-      hint: null
-      type: number
+      - Cash or certified check
+      - Bank financing
+      - Dealer financing
+      - Other (describe in agreement notes)
+      required: true
+    - id: 10
+      name: sale_date
+      label: Sale Date
+      hint: Select the date of the sale or transfer.
+      type: date
       options: []
-      required: false
-    - id: 8
-      name: vehicle_features
-      label: Vehicle Features
-      hint: null
+      required: true
+    - id: 11
+      name: vehicle_condition
+      label: Vehicle Condition Disclosure
+      hint: Describe the known condition, including any damage, title status, or as-is terms.
       type: text
       options: []
       required: false
-    - id: 9
+    - id: 12
+      name: agreement_notes
+      label: Additional Agreement Terms
+      hint: Add any additional terms such as included equipment, warranty, or delivery arrangements.
+      type: text
+      options: []
+      required: false
+    - id: 13
       name: buyer_signature
-      label: Buyer Signature
-      hint: null
-      type: time
+      label: Buyer Signature (Type Full Name)
+      hint: Type your full legal name as your electronic acknowledgment.
+      type: text
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 14
       name: seller_signature
-      label: Seller Signature
-      hint: null
-      type: time
+      label: Seller Signature (Type Full Name)
+      hint: Type your full legal name as your electronic acknowledgment.
+      type: text
       options: []
-      required: false
+      required: true

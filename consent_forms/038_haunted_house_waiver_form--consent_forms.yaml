@@ -1,82 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: haunted_house_waiver_form
+    title: Haunted House Liability Waiver and Consent Form
     pages:
     - id: 1
-      name: haunted_house_waiver_form
-      label: form_label
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 2
-      name: name
-      label: full_name
-      hint: null
+      name: participant_full_name
+      label: Participant Full Legal Name
+      hint: Enter the name of the person attending the haunted house attraction, exactly as it appears on ID.
       type: text
       options: []
       required: true
-    - id: 3
-      name: date
-      label: visit_date
-      hint: null
+    - id: 2
+      name: visit_date
+      label: Visit Date
+      hint: The date printed on your ticket or reservation.
       type: date
       options: []
       required: true
-    - id: 4
-      name: time
-      label: visit_time
-      hint: null
+    - id: 3
+      name: visit_time
+      label: Entry Time
+      hint: Your scheduled entry time, if your ticket has one. Otherwise enter your expected arrival time.
       type: time
       options: []
       required: true
-    - id: 5
+    - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Used to send you a copy of this signed waiver and ticket updates.
       type: email
       options: []
       required: true
+    - id: 5
+      name: phone_number
+      label: Mobile Phone Number
+      hint: A number we can reach during your visit in case of delays or emergencies.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: phone
-      label: phone_number
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Someone who is not attending with you and can be reached if there is an incident.
       type: text
       options: []
       required: true
     - id: 7
-      name: address
-      label: address
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone Number
+      hint: The best daytime or evening number for your emergency contact.
       type: text
       options: []
       required: true
     - id: 8
-      name: emergency_contact
-      label: emergency_contact_name
-      hint: null
+      name: medical_conditions
+      label: Relevant Medical Conditions
+      hint: List conditions our staff should know about in an emergency, such as heart conditions, asthma, epilepsy, or pregnancy. Write "None" if none apply.
       type: text
       options: []
       required: true
     - id: 9
-      name: emergency_phone
-      label: emergency_phone_number
-      hint: null
-      type: text
-      options: []
+      name: age_confirmation
+      label: Participant Age
+      hint: Guests under 18 must have a parent or legal guardian complete the guardian section of this waiver.
+      type: select_one
+      options:
+      - I am 18 years or older
+      - I am under 18 - a parent or guardian will sign below
       required: true
     - id: 10
-      name: medical_condition
-      label: medical_condition
-      hint: null
+      name: waiver_terms
+      label: Waiver Terms Summary
+      hint: By continuing, you acknowledge that the haunted house contains loud sounds, strobe and flashing lights, fog effects, sudden scares, confined dark spaces, and uneven floors; that participation is physically and emotionally intense and voluntary; that you agree to follow all staff instructions and posted rules; and that the operator's liability is limited to the extent described in the full waiver posted at the box office.
+      type: note
+      options: []
+      required: false
+    - id: 11
+      name: waiver_agreement
+      label: Waiver Acceptance
+      hint: Select only after reading the full waiver at the box office or ticketing page.
+      type: select_one
+      options:
+      - I have read and accept the waiver terms
+      - I do not accept
+      required: true
+    - id: 12
+      name: participant_signature
+      label: Participant Signature
+      hint: Type your full legal name to sign this waiver electronically.
       type: text
       options: []
       required: true
-    - id: 11
-      name: waiver_text
-      label: waiver
-      hint: null
-      type: note
+    - id: 13
+      name: guardian_signature
+      label: Parent or Guardian Signature
+      hint: Required only if the participant is under 18. Type your full legal name; you are confirming you are the participant's parent or legal guardian and accept the waiver on their behalf.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: date_signed
+      label: Date Signed
+      hint: The date this waiver was completed.
+      type: date
       options: []
       required: true

@@ -1,137 +1,151 @@
 inputSchema:
   type: object
   properties:
-    title: employee_training_budget_approval_form
+    title: Employee Training Budget Approval Request
     pages:
     - id: 1
-      name: employee_training_budget_approval_form
-      label: Training Request Form
-      hint: null
+      name: request_title
+      label: Request Title
+      hint: Give this request a short descriptive title, e.g. "Advanced Excel Training - Q3"
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: training_requester_name
-      label: Training Requester
-      hint: null
+      label: Requester Full Name
+      hint: Enter the full name of the employee requesting training
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: training_requester_department
-      label: Department
-      hint: null
+      label: Requester Department
+      hint: Select the department of the employee requesting training
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Human Resources
+      - Finance
+      - Marketing
+      - Operations
+      - Information Technology
+      - Sales
+      - Customer Support
+      - Other
+      required: true
     - id: 4
       name: training_requester_position
-      label: Position
-      hint: null
+      label: Requester Job Title
+      hint: Enter the requester's current job title or role
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: training_course_name
-      label: Course
-      hint: null
+      label: Training Course or Program Name
+      hint: Enter the full name of the course, certification, or program
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: training_course_start_date
-      label: Start Date
-      hint: null
+      label: Course Start Date
+      hint: Select the scheduled start date for the training
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: training_course_end_date
-      label: End Date
-      hint: null
+      label: Course End Date
+      hint: Select the scheduled end date for the training
       type: date
       options: []
-      required: false
+      required: true
     - id: 8
       name: training_course_duration
-      label: Duration
-      hint: null
+      label: Duration in Hours
+      hint: Enter total training hours, e.g. 16
       type: number
       options: []
       required: false
     - id: 9
       name: training_course_venue
-      label: Location
-      hint: null
+      label: Training Provider and Location
+      hint: Enter provider name and location, or "Online" if virtual
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: training_course_cost
-      label: Cost
-      hint: null
+      label: Total Cost (Including Fees and Materials)
+      hint: Enter the total cost in your local currency, numbers only
       type: number
       options: []
-      required: false
+      required: true
     - id: 11
       name: training_request_reason
-      label: Reason
-      hint: null
+      label: Business Justification for Training
+      hint: Briefly explain how this training supports your role and team goals
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
       name: training_request_approver_name
-      label: Approver
-      hint: null
+      label: Approving Manager Name
+      hint: Enter the name of the manager who will review this request
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
       name: training_request_approver_department
       label: Approver Department
-      hint: null
+      hint: Select the department of the approving manager
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Human Resources
+      - Finance
+      - Marketing
+      - Operations
+      - Information Technology
+      - Sales
+      - Customer Support
+      - Other
       required: false
     - id: 14
       name: training_request_approver_position
-      label: Approver Position
-      hint: null
+      label: Approver Job Title
+      hint: Enter the approver's job title
       type: text
       options: []
       required: false
     - id: 15
       name: training_approval_status
-      label: Approval Status
-      hint: null
+      label: Approval Decision
+      hint: To be completed by the approver after review
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Pending Review
+      - Approved
+      - Conditionally Approved
+      - Not Approved
       required: false
     - id: 16
       name: notes
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Add any supporting details, links to course brochures, or budget codes
       type: note
       options: []
       required: false
     - id: 17
       name: email
-      label: Email
-      hint: null
+      label: Requester Email
+      hint: Enter your work email for follow-up on this request
       type: email
       options: []
-      required: false
+      required: true
     - id: 18
       name: phone
-      label: Phone
-      hint: null
+      label: Requester Phone
+      hint: Enter a phone number where you can be reached if clarification is needed
       type: text
       options: []
       required: false

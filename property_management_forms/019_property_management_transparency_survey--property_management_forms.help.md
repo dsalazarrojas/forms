@@ -1,42 +1,36 @@
-The Property Management Transparency Survey is designed to gather feedback from property managers, residents, and stakeholders on the level of communication, transparency, and issue resolution in the property management process. This survey aims to identify areas of improvement and provide insights for property managers to enhance their services.
+# Property Management Transparency and Service Survey - Help Guide
 
-</thinking>
-
-# Property Management Transparency Survey - Help Guide
 ## Purpose
-This survey is designed to collect feedback on the property management process, focusing on communication, transparency, and issue resolution.
+
+This survey gathers feedback from tenants, owners, and other stakeholders about transparency, communication, and issue resolution in property management. It is used by respondents to rate day-to-day service and by the management team to identify where policies, fees, or response processes need to be clearer or faster.
 
 ## How To Complete This Form
-1. Fill out the survey at your own pace, answering questions on your experience with property management.
-2. Choose the options that best describe your experiences and preferences.
-3. Provide any additional comments or suggestions you may have.
+
+Rate your experience with communication, transparency, and issue resolution, then provide details about typical response times and the kinds of issues you have encountered. Share what is working well and where improvements are needed, and indicate whether you would like a follow-up on your feedback.
 
 ## Field-by-Field Explanation
 
-* **How Would You Rate Communication?** (`communication`, `number`, required): Rate your experience with communication from property management on a scale from 1-3.
-* **How Transparent Do You Find Our Company?** (`transparency`, `text`, required): Describe your perception of the level of transparency in our company.
-* **How Would You Rate Issue Resolution?** (`issue_resolution`, `number`, required): Rate your experience with issue resolution from property management on a scale from 1-3.
-* **What Is Your Experience Of Working With Us?** (`tenant_experience`, `select_one`, required): Choose the option that best describes your experience with working with us.
-* **Do You Have Any Comments?** (`comments`, `note`, required): Share any comments or suggestions you may have.
-* **Email Address** (`email`, `email`, required): Enter your email address for any communication from us.
-* **Phone Number** (`phone`, `text`, required): Enter your phone number for any urgent matters.
-* **How Do You Prefer To Receive Communication From Us?** (`communication_method`, `select_multiple`, required): Choose the options that best suit your preferences for communication from us.
-* **How Do You Want To Receive Issue Resolution?** (`issue_resolution_method`, `select_multiple`, required): Choose the options that best suit your preferences for issue resolution from us.
-* **How Frequent Do You Receive Communication From Us?** (`frequency_of_communication`, `select_one`, required): Choose the option that best describes the frequency of communication from us.
-* **What Style Of Communication Do You Prefer?** (`communication_style`, `select_multiple`, required): Choose the options that best suit your preferences for communication style from us.
-* **How Frequent Are Issues Raised With Us?** (`issue_frequency`, `select_one`, required): Choose the option that best describes the frequency of issues raised with us.
-* **What Type Of Issues Do You Experience?** (`issue_type`, `select_one`, required): Choose the option that best describes the type of issues you experience.
-* **How Long Does It Takes To Resolve An Issue?** (`response_time`, `select_one`, required): Choose the option that best describes the time it takes to resolve an issue.
-* **Is There A Particular Person You Like To Contact?** (`contact_person`, `select_one`, required): Choose the option that best describes the person you like to contact.
-* **How Do You Prefer To Contact Us?** (`contact_method`, `select_multiple`, required): Choose the options that best suit your preferences for contacting us.
-* **Describe An Issue You Recently Experienced** (`issue_description`, `text`, required): Provide a description of a recent issue you experienced.
-* **How Long Does It Take To Get A Response From Us?** (`response_time_range`, `select_one`, required): Choose the option that best describes the time it takes to get a response from us.
-* **Do You Have Any Other Comments Or Suggestions?** (`feedback`, `text`, required): Share any other comments or suggestions you may have.
-* **Do You Want To Receive Email Updates?** (`email_notification`, `select_one`, required): Choose the option that best describes your preference for email updates.
-* **Do You Want To Receive Email Notifications When Issues Are Raised?** (`contact_email_notification`, `select_one`, required): Choose the option that best describes your preference for email notifications when issues are raised.
-* **Do You Want To Receive Phone Notifications When Issues Are Raised?** (`phone_notification`, `select_one`, required): Choose the option that best describes your preference for phone notifications when issues are raised.
-* **Would You Like To Receive A Follow-Up On Your Issue?** (`follow_up`, `select_one`, required): Choose the option that best describes your preference for a follow-up on your issue.
-* **Email Address** (`email`, `email`, optional): Enter your email address for any communication from us.
-* **How Frequent Are Issues Raised With Property Management?** (`issue_frequency`, `number`, optional): Enter the frequency of issues raised with property management.
+* **Your Relationship to the Property** (`resident_type`, `select_one`, optional): Whether you are a current resident, prospective tenant, owner, or other stakeholder.
+* **Property Name or Address** (`property_name`, `text`, optional): The property your feedback refers to, so comments can be routed correctly.
+* **How Would You Rate Communication From Management?** (`communication_rating`, `select_one`, required): Your overall rating of clarity and timeliness.
+* **How Transparent Do You Find Management About Fees and Policies?** (`transparency_rating`, `select_one`, required): How openly fees, rules, and decisions are explained.
+* **How Would You Rate Issue Resolution?** (`issue_resolution_rating`, `select_one`, required): How effectively maintenance and other issues are resolved.
+* **How Long Does It Typically Take to Get a Response?** (`response_time`, `select_one`, optional): Time from your first contact to an initial reply.
+* **How Long Does It Take to Resolve an Issue After You Report It?** (`resolution_time`, `select_one`, optional): Time to full resolution.
+* **How Do You Prefer to Contact Management?** (`preferred_contact_method`, `select_multiple`, optional): Methods you prefer to use when you reach out.
+* **How Do You Prefer to Receive Updates From Management?** (`preferred_communication_method`, `select_multiple`, optional): How you would like to receive notices and updates.
+* **What Types of Issues Have You Experienced?** (`issue_types`, `select_multiple`, optional): Categories of issues, or "No issues experienced."
+* **Describe a Recent Issue You Experienced** (`recent_issue_description`, `text`, optional): A brief factual account of a recent experience and how it was handled.
+* **What Is Working Well?** (`what_is_working`, `text`, optional): Positive feedback on what should continue.
+* **Suggestions for Improvement** (`suggestions`, `text`, optional): Concrete ideas for improving clarity or responsiveness.
+* **Would You Like a Follow-Up on Your Feedback?** (`follow_up_preference`, `select_one`, optional): Whether you want the management team to contact you.
+* **Email Address for Follow-Up** (`contact_email`, `email`, optional): Provide an email only if you requested follow-up.
 
-Note: Some fields are optional and are used for additional feedback or comments only.
+## Tips
+
+* Focus on specific, observable examples — naming the type of issue and approximate time frame is more useful than a general frustration.
+* If you have not experienced a particular situation, leave the detail fields blank rather than selecting a random option.
+
+## Before Publishing
+
+This is a service-feedback survey, not a maintenance request system and not a formal complaint or legal process. Make clear that urgent repair or safety issues should be reported through the property's designated maintenance channel, not solely via this survey. Keep responses confidential, restrict access to the management team that will act on results, and honor the follow-up preference — only contact respondents who opt in. Review the response scale, retention period, and how aggregated results will be shared with residents before publishing.

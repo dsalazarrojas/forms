@@ -1,130 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: physics_formula_calculator
+    title: Physics Formula Calculator
     pages:
     - id: 1
-      name: calculate_force
-      label: calculate force
-      hint: null
-      type: select_one
-      options:
-      - mass
-      - acceleration
-      - gravity
+      name: introduction
+      label: About This Calculator
+      hint: Enter the values you have for the physics calculation you want to run. Use SI units (meters, seconds, kilograms, newtons) so the calculated result is correct. Only fill in the values you have for your chosen calculation.
+      type: note
+      options: []
       required: false
     - id: 2
-      name: calculate_speed
-      label: calculate speed
-      hint: null
-      type: select_multiple
+      name: calculation_type
+      label: Quantity to Calculate
+      hint: Choose the quantity you want to calculate so the result is produced for the right formula.
+      type: select_one
       options:
-      - distance
-      - time
-      required: false
+      - Force
+      - Speed
+      - Acceleration
+      - Work
+      - Power
+      - Kinetic energy
+      - Potential energy
+      - Momentum
+      required: true
     - id: 3
-      name: calculate_energy
-      label: calculate energy
-      hint: null
+      name: mass_kg
+      label: Mass
+      hint: Enter the mass in kilograms (kg). Used by F = m x a, momentum, and energy formulas.
       type: number
       options: []
       required: true
     - id: 4
-      name: calculate_potential_energy
-      label: calculate potential energy
-      hint: null
+      name: acceleration_ms2
+      label: Acceleration
+      hint: Enter acceleration in meters per second squared (m/s^2). Used by F = m x a and the speed formulas.
       type: number
       options: []
-      required: true
+      required: false
     - id: 5
-      name: calculate_momentum
-      label: calculate momentum
-      hint: null
+      name: distance_m
+      label: Distance
+      hint: Enter the distance in meters (m). Used by the speed, work, and potential energy formulas.
       type: number
       options: []
-      required: true
+      required: false
     - id: 6
-      name: calculate_kinetic_energy
-      label: calculate kinetic energy
-      hint: null
+      name: time_s
+      label: Time
+      hint: Enter the time in seconds (s). Used by the speed, acceleration, and power formulas.
       type: number
       options: []
       required: true
     - id: 7
-      name: calculate_impulse
-      label: calculate impulse
-      hint: null
+      name: initial_velocity_ms
+      label: Initial Velocity
+      hint: Enter the starting velocity in meters per second (m/s). Used when speed changes over time.
       type: number
       options: []
-      required: true
+      required: false
     - id: 8
-      name: calculate_work
-      label: calculate work
-      hint: null
+      name: final_velocity_ms
+      label: Final Velocity
+      hint: Enter the final velocity in meters per second (m/s). Used with time to find acceleration.
       type: number
       options: []
-      required: true
+      required: false
     - id: 9
-      name: calculate_power
-      label: calculate power
-      hint: null
+      name: force_newtons
+      label: Force
+      hint: Enter the force in newtons (N). Used by W = F x d and the power formulas.
       type: number
       options: []
-      required: true
+      required: false
     - id: 10
-      name: calculate_force_constant
-      label: calculate force constant
-      hint: null
-      type: select_multiple
-      options:
-      - mass constant
-      - acceleration constant
+      name: height_m
+      label: Height
+      hint: Enter the height above the reference point in meters (m). Used by the gravitational potential energy formula.
+      type: number
+      options: []
       required: false
     - id: 11
-      name: calculate_force
-      label: calculate force
-      hint: null
+      name: gravity_ms2
+      label: Gravitational Acceleration
+      hint: Enter gravitational acceleration; use 9.8 m/s^2 for problems on Earth.
       type: number
       options: []
-      required: true
+      required: false
     - id: 12
-      name: calculate_momentum_constant
-      label: calculate momentum constant
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
+      name: spring_constant_nm
+      label: Spring Constant
+      hint: Enter the spring constant in newtons per meter (N/m). Used by the spring force and elastic energy formulas.
+      type: number
+      options: []
       required: false
     - id: 13
-      name: calculate_speed_constant
-      label: calculate speed constant
-      hint: null
-      type: select_one
-      options:
-      - constant speed
-      - constant acceleration
-      required: false
-    - id: 14
-      name: calculate_energy_constant
-      label: calculate energy constant
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      required: false
-    - id: 15
-      name: calculate_potential_energy
-      label: calculate potential energy
-      hint: null
+      name: spring_displacement_m
+      label: Spring Displacement
+      hint: Enter how far the spring is stretched or compressed in meters (m).
       type: number
       options: []
-      required: true
-    - id: 16
-      name: calculate_angular_momentum
-      label: calculate angular momentum
-      hint: null
-      type: number
+      required: false
+    - id: 14
+      name: notes
+      label: Calculation Notes
+      hint: Optional. Add any context, such as the problem statement or where the values came from.
+      type: text
       options: []
       required: false

@@ -1,188 +1,116 @@
 inputSchema:
   type: object
   properties:
-    title: creative_brainstorming_session_booking_form
+    title: Creative Brainstorming Session Booking
     pages:
     - id: 1
-      name: form_data
-      label: Form Data
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: Enter the name of the person requesting the session
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: participant_info
-      label: Participants
-      hint: null
-      type: text
+      name: requester_email
+      label: Email Address
+      hint: Enter the email where confirmation and calendar invite should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: session_details
-      label: Session
-      hint: null
+      name: requester_phone
+      label: Phone Number
+      hint: Optional mobile number for day-of coordination
       type: text
       options: []
       required: false
     - id: 4
-      name: preferred_dates
-      label: Preferred Dates
-      hint: null
-      type: date
+      name: organization
+      label: Team or Organization
+      hint: Enter your team, department, or company name
+      type: text
       options: []
       required: false
     - id: 5
-      name: time_slots
-      label: Time Slot
-      hint: null
-      type: select_multiple
+      name: session_topic
+      label: Session Topic or Challenge
+      hint: Briefly state the question or challenge you want to brainstorm
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: session_goals
+      label: Desired Outcomes
+      hint: Example generate 10 campaign ideas, prioritize features, align on messaging
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: participant_count
+      label: Number of Participants
+      hint: Enter the expected number of attendees including yourself
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: preferred_date
+      label: Preferred Date
+      hint: Select your first-choice date for the session
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: alternate_date
+      label: Alternate Date
+      hint: Select a backup date if your first choice is unavailable
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: preferred_time_slot
+      label: Preferred Time Slot
+      hint: Select the time of day that works best for your group
+      type: select_one
       options:
       - Morning
       - Afternoon
       - Evening
-      required: false
-    - id: 6
+      required: true
+    - id: 11
       name: session_duration
       label: Session Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: session_topic
-      label: Session Topic
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: session_description
-      label: Session Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: participant_details
-      label: Participant Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: participant_name
-      label: Participant Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: participant_email
-      label: Participant Email
-      hint: null
-      type: email
-      options: []
-      required: false
+      hint: Select how long you would like the session to run
+      type: select_one
+      options:
+      - 60 minutes
+      - 90 minutes
+      - 2 hours
+      - Half day
+      required: true
     - id: 12
-      name: participant_phone
-      label: Participant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: session_format
+      label: Session Format
+      hint: Select how you would like to meet
+      type: select_one
+      options:
+      - In Person
+      - Video Call
+      - Hybrid
+      required: true
     - id: 13
-      name: participant_preferences
-      label: Participant Preferences
-      hint: null
-      type: text
-      options: []
+      name: facilitation_needs
+      label: Facilitation Needs
+      hint: Select any support you would like the facilitator to provide
+      type: select_multiple
+      options:
+      - Structured facilitation
+      - Visual capture or whiteboarding
+      - Post-session summary notes
       required: false
     - id: 14
-      name: participant_agenda
-      label: Participant Agenda
-      hint: null
-      type: select_one
-      options:
-      - Morning
-      - Afternoon
-      required: false
-    - id: 15
-      name: admin_details
-      label: Admin Details
-      hint: null
+      name: additional_notes
+      label: Additional Context or Requests
+      hint: Share background materials, must-invite attendees, or accessibility needs
       type: text
-      options: []
-      required: false
-    - id: 16
-      name: admin_name
-      label: Admin Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: admin_email
-      label: Admin Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: admin_phone
-      label: Admin Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: admin_notes
-      label: Admin Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: session_notes
-      label: Session Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: booking_date
-      label: Booking Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: booking_time
-      label: Booking Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: booking_status
-      label: Booking Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Cancelled
-      required: false
-    - id: 24
-      name: session_start_time
-      label: Session Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: session_end_time
-      label: Session End Time
-      hint: null
-      type: time
       options: []
       required: false

@@ -1,26 +1,24 @@
-# job_progress_tracker - Help Guide
+# Job Progress Tracker - Help Guide
+
 ## Purpose
-The "job_progress_tracker" form is a tool for project managers to track the progress of a job, including general information, project tasks, deadlines, and other relevant details.
+
+This form captures a quick, consistent status update for a single job. Team leads use it to record the current phase, overall progress percentage, upcoming deadline, and any milestones or blockers. Managers use it to follow work across jobs without needing a separate meeting.
 
 ## How To Complete This Form
 
-1. To complete this form, start by reviewing the fields listed below and fill them out accordingly.
-2. For each field, follow the specific instructions and explanations provided in the "Field-by-Field Explanation" section.
+Fill out one submission per job per reporting period, using the same job name each time so updates are easy to group. Choose the current phase, enter an honest progress percentage, and note the next deadline. Use the milestones and blockers fields to make clear what was achieved and what needs a decision.
 
 ## Field-by-Field Explanation
 
-* **General Info** (`General Info`, text, optional): This field is for entering any general information related to the job. You can type any relevant details about the project here.
-* **Project Tasks** (`Project Tasks`, select_multiple, optional): Check the boxes for the tasks that are currently being worked on. The options are 'Yes' and 'No'. Select 'Yes' for tasks that are active and 'No' for tasks that are not.
-* **Deadlines** (`Deadlines`, date, optional): Enter the deadline for the project or any relevant dates that need to be tracked.
-* **Milestone Info** (`Milestone Info`, select_one, optional): Check the box to confirm whether a milestone has been achieved or not. The options are 'Yes' and 'No'.
-* **Team Members** (`Team Members`, select_multiple, optional): Check the boxes for team members who are actively working on the project. The options are 'Yes' and 'No'. Select 'Yes' for team members who are working and 'No' for those who are not.
-* **Task Progress** (`Task Progress`, number, optional): Enter the progress of the tasks being worked on, represented as a percentage (e.g., 50% for 50% completion).
-* **Deadline** (`Deadline`, date, optional): Enter the deadline for the project or any specific dates that need to be tracked.
-* **Assigned Team Lead** (`Assigned Team Lead`, text, optional): Enter the name of the team lead or project manager assigned to the job.
-* **Progress Notes** (no field label, implied): This field is not explicitly listed, but it's implied as a text box for users to enter any progress notes or comments.
+* **Job or Project Name** (`job_name`, text, required): Consistent name for the job.
+* **Report Date** (`report_date`, date, required): Date of this update.
+* **Assigned Lead** (`assigned_lead`, text, required): Owner for this job.
+* **Current Phase** (`current_phase`, select_one, required): Not started, In progress, Review, Blocked, or Completed.
+* **Progress** (`progress_percent`, number, required): 0–100% completion.
+* **Next Deadline** (`upcoming_deadline`, date, optional): Next due date.
+* **Key Milestones** (`milestones`, text, optional): Done and upcoming milestones.
+* **Blockers and Notes** (`blockers_notes`, text, optional): Risks, dependencies, or help needed.
 
-## Tips
+## Before Publishing
 
-* Make sure to fill out each field accurately and according to your project's needs.
-* Review and update the form regularly to reflect any changes in project progress.
-* Use the form to track and discuss progress with your team and stakeholders.
+This tracker is for operational visibility, not a contractual status report or payroll record — make clear where official reporting happens and who is responsible for reviewing submissions. Keep progress percentages tied to agreed milestones so they remain comparable across reporters. Limit visibility of submissions to the relevant team and set a retention period, especially if notes may reference clients or internal issues.

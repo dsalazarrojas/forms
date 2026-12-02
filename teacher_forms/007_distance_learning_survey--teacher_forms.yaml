@@ -1,54 +1,102 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: Distance Learning Survey
+    title: Distance Learning Experience Survey
     pages:
     - id: 1
-      name: form_title
-      label: Distance Learning Survey
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: form_category
-      label: Category
-      hint: null
+      name: respondent_role
+      label: Your Role
+      hint: Select the role that best describes you
       type: select_one
       options:
-      - Category1
-      - Category2
-      - Category3
+      - Teacher
+      - Student
+      - Parent or Guardian
+      - Administrator
+      - Support Staff
+      required: true
+    - id: 2
+      name: grade_or_subject
+      label: Grade Level or Subject Area
+      hint: e.g., Grade 5, High School Mathematics, Elementary General
+      type: text
+      options: []
       required: false
     - id: 3
-      name: form_description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: learning_platform
+      label: Primary Learning Platform Used
+      hint: Main tool for distance learning this term
+      type: select_one
+      options:
+      - Google Classroom
+      - Canvas
+      - Microsoft Teams
+      - Zoom
+      - Moodle
+      - Schoology
+      - Other
+      required: true
     - id: 4
-      name: form_assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: overall_satisfaction
+      label: Overall Satisfaction with Distance Learning
+      hint: How satisfied are you overall
+      type: select_one
+      options:
+      - Very Satisfatisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
+    - id: 5
+      name: engagement_level
+      label: Student Engagement Level
+      hint: How engaged students have been during distance learning
+      type: select_one
+      options:
+      - Highly Engaged
+      - Moderately Engaged
+      - Somewhat Engaged
+      - Rarely Engaged
+      - Not Engaged
+      required: true
+    - id: 6
+      name: biggest_challenge
+      label: Biggest Challenge Faced
+      hint: Select the most significant challenge
+      type: select_one
+      options:
+      - Technology or Internet Access
+      - Student Participation and Motivation
+      - Communication with Families
+      - Workload and Time Management
+      - Assessment and Feedback
+      - Other
+      required: false
+    - id: 7
+      name: support_needed
+      label: What Support Would Help Most?
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Additional Technology or Devices
+      - Professional Development and Training
+      - Technical Support
+      - Curriculum Resources Adapted for Online
+      - Smaller Class Sizes or Co-Teaching Help
+      - More Planning Time
+      required: false
+    - id: 8
+      name: open_feedback
+      label: Additional Comments
+      hint: Share any other feedback about distance learning
       type: text
       options: []
       required: false
-    - id: 5
-      name: form_feedback
-      label: Feedback
-      hint: Provide some feedback
-      type: text
+    - id: 9
+      name: contact_email
+      label: Contact Email (Optional)
+      hint: Leave blank to remain anonymous; only if you want follow-up
+      type: email
       options: []
       required: false

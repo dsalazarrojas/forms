@@ -1,24 +1,32 @@
 # Staff Book Suggestions Survey - Help Guide
+
 ## Purpose
-This form is designed to collect book suggestions from staff members. It's meant to gather relevant information about books that staff might find interesting or useful for work or personal development. This form will help us identify popular book titles, authors, and publishers that staff would like to read or explore.
+This survey collects book recommendations from staff so the company can decide which titles to buy for the team library or learning budget. Anyone in the organization can use it to suggest a book, say why it would be useful, and point to where it can be ordered. It captures who suggested the book, the book's identifying details (title, author, publisher, publication year, category, and a purchase link), and what benefit the reader expects from it.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
 
-1. Click on the "Start" button to begin the form.
-2. Answer each question on the page by typing in the provided input fields.
-3. Click on the "Submit" button to send your responses to us.
-4. Fill out all the fields on each page as thoroughly as possible.
+1. Enter your **Your Name** and, optionally, your **Department or Team**.
+2. Add the **Book Title** and **Book Author** — these are the only details we strictly need to identify the book.
+3. Fill in the **Book Publisher** and **Year of Publication** if you know them; they help us order the correct edition.
+4. Pick the **Book Category** that best fits, and paste a **Book Link** if you have one for ordering or borrowing.
+5. Write a short **Book Description** explaining what the book covers and why staff would find it useful.
+6. Choose the **How This Book Helps** option so the person reviewing suggestions can see the expected benefit at a glance.
 
 ## Field-by-Field Explanation
-* **Page 1**: This page is for general information about your book suggestions. 
-* **Book Title** (`page_2`, `text`, required/optional): Enter a title of a book you suggest that you think staff might find interesting.
-* **Book Author** (`page_2`, `text`, required/optional): Enter the author of the book you suggest that you think staff might find interesting.
-* **Book Publisher** (`page_2`, `text`, required/optional): Enter the publisher of the book you suggest that you think staff might find interesting.
-* **Year of Publication** (`page_2`, `text`, required/optional): Enter the year the book was published that you think staff might find interesting.
-* **Book Description** (`page_2`, `text`, required/optional): Enter a brief description of the book you suggest, including why you think staff might find it interesting.
+* **Your Name** (`your_name`, `text`, required: true): Your name, so we can follow up if we have questions about your suggestion.
+* **Department or Team** (`your_department`, `text`, required: false): Which department or team you work in, to see which areas suggestions come from.
+* **Book Title** (`book_title`, `text`, required: true): The full title of the book you are suggesting.
+* **Book Author** (`book_author`, `text`, required: true): The author of the book, so we order the right edition.
+* **Book Publisher** (`book_publisher`, `text`, required: false): The publisher, if known, to track down the correct version.
+* **Year of Publication** (`year_of_publication`, `text`, required: false): When the book was published, for example 2023.
+* **Book Category** (`book_category`, `select_one`, required: false): The category that best fits the book, such as Management and Leadership or Software and Engineering.
+* **Book Link** (`book_link`, `text`, required: false): A link to where the book can be bought or borrowed, if you have one.
+* **Book Description** (`book_description`, `text`, required: true): A short description of the book and why you think staff would find it useful or interesting.
+* **How This Book Helps** (`how_it_helps`, `select_one`, required: true): The benefit you expect, whether it is directly useful for your work, for the team or company, for professional growth, or general interest.
 
-## Tips
-* Be as detailed and thorough as possible when providing information about the book you suggest.
-* If you have any personal connections or biases towards the book (e.g., you've read it, you own it, etc.), try not to let that influence your suggestions.
-* We encourage you to suggest books that are relevant to our work or interests, but also feel free to suggest books that are just generally interesting.
+## Before Publishing
+- Decide and state how suggestions will be handled before the survey goes live: who reviews submissions, how often, and whether staff will be notified when a suggested book is ordered. Without that, the survey can raise expectations that are not met.
+- Review suggestions for sensitive or divisive titles before buying, since the form can collect material someone might consider political, religious, or otherwise sensitive. Filtering happens in review, not in the form itself.
+- Make **Your Name**, **Book Title**, **Book Author**, **Book Description**, and **How This Book Helps** required fields in your publishing settings; everything else stays optional so a suggestion is never blocked for missing a publisher or link.
+- Do not treat a submission as a purchase order. It is a recommendation only; any buying decision should go through your normal purchasing process.

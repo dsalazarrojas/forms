@@ -1,92 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: medication_log
+    title: Medication Log
     pages:
     - id: 1
-      name: medication_log_form
-      label: medication_log
-      hint: null
+      name: medication_name
+      label: Medication Name
+      hint: Enter the medication name exactly as shown on the label or prescription.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medication_date
-      label: medication_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
       name: medication_dose
-      label: medication_dose
-      hint: null
+      label: Dose
+      hint: How much you take at each dose, for example 25.
       type: number
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: dosage_units
+      label: Dose Units
+      hint: The unit of measurement, for example mg, mL, tablet, or puff.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: medication_frequency
-      label: medication_frequency
-      hint: null
-      type: number
+      label: How Often You Take It
+      hint: How often you take this medication, for example once daily, twice daily, or every 6 hours.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: medication_start_date
-      label: start_date
-      hint: null
+      label: Start Date
+      hint: The date you started or will start taking this medication.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: medication_end_date
-      label: end_date
-      hint: null
+      label: End Date
+      hint: The date you stopped taking this medication. Leave blank if you are still taking it.
       type: date
       options: []
       required: false
     - id: 7
-      name: medication_log_frequency
-      label: how_often
-      hint: null
+      name: reason_for_use
+      label: Reason for Use
+      hint: Why you take this medication, as your prescriber explained it, for example blood pressure or anxiety.
       type: text
       options: []
       required: false
     - id: 8
-      name: dosage_units
-      label: units
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: medication_side_effects
-      label: side_effects
-      hint: null
+      label: Side Effects Experienced
+      hint: Select any side effects you have experienced. Leave blank if you have not noticed any.
       type: select_multiple
       options:
-      - Side effects
+      - Drowsiness
       - Fatigue
       - Dizziness
-      - Sleep disturbances
       - Nausea
       - Vomiting
+      - Headache
+      - Sleep disturbances
       - Anxiety
       - Confusion
       - Depression
       - Hallucinations
-      required: false
-    - id: 10
-      name: medication_log_frequency
-      label: frequency
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: reason_for_use
-      label: reason_for_use
-      hint: null
-      type: text
-      options: []
       required: false

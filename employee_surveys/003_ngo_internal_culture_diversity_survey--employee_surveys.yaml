@@ -5,188 +5,121 @@ inputSchema:
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: About This Survey
+      hint: Thank you for taking part. Your responses are confidential and will be reviewed as a group, not individually.
       type: note
       options: []
       required: false
     - id: 2
-      name: feel_at_work
-      label: feel-at-work
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: feel_at_home
-      label: feel-at-home
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: feel_included
-      label: feel-included
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: feel_valued
-      label: feel-valued
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: feel_respected
-      label: feel-respected
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: inclusion_in_policy
-      label: inclusion-in-policy
-      hint: null
-      type: select_multiple
+      name: policy_clarity
+      label: Diversity and Inclusion Policy
+      hint: Our organization's diversity and inclusion policy is clear and effective.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
+      - 1 - Strongly Disagree
+      - 2 - Disagree
+      - 3 - Agree
+      - 4 - Strongly Agree
+      required: true
+    - id: 3
+      name: leadership_commitment
+      label: Leadership Commitment
+      hint: Leaders and managers demonstrate a real commitment to diversity and inclusion.
+      type: select_one
+      options:
+      - 1 - Strongly Disagree
+      - 2 - Disagree
+      - 3 - Agree
+      - 4 - Strongly Agree
+      required: true
+    - id: 4
+      name: respectful_culture
+      label: Respectful Culture
+      hint: I am treated with respect by my colleagues and managers.
+      type: select_one
+      options:
+      - 1 - Strongly Disagree
+      - 2 - Disagree
+      - 3 - Agree
+      - 4 - Strongly Agree
+      required: true
+    - id: 5
+      name: valued_contributions
+      label: Valued Contributions
+      hint: I feel that my contributions are valued and recognized.
+      type: select_one
+      options:
+      - 1 - Strongly Disagree
+      - 2 - Disagree
+      - 3 - Agree
+      - 4 - Strongly Agree
+      required: true
+    - id: 6
+      name: sense_of_belonging
+      label: Sense of Belonging
+      hint: I feel a sense of belonging in this organization.
+      type: select_one
+      options:
+      - 1 - Strongly Disagree
+      - 2 - Disagree
+      - 3 - Agree
+      - 4 - Strongly Agree
+      required: true
+    - id: 7
+      name: comfort_speaking_up
+      label: Comfort Speaking Up
+      hint: I feel comfortable sharing my thoughts and opinions, even when they differ from the majority.
+      type: select_one
+      options:
+      - 1 - Strongly Disagree
+      - 2 - Disagree
+      - 3 - Agree
+      - 4 - Strongly Agree
       required: true
     - id: 8
-      name: inclusion_in_practice
-      label: inclusion-in-practice
-      hint: null
-      type: select_multiple
+      name: growth_opportunities
+      label: Growth Opportunities
+      hint: Opportunities for growth and development are open to all staff regardless of background.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
+      - 1 - Strongly Disagree
+      - 2 - Disagree
+      - 3 - Agree
+      - 4 - Strongly Agree
       required: true
     - id: 9
-      name: inclusion_in_context
-      label: inclusion-in-context
-      hint: null
-      type: select_multiple
+      name: fair_decisions
+      label: Fair Hiring and Promotion
+      hint: Hiring and promotion decisions in this organization are fair and unbiased.
+      type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
+      - 1 - Strongly Disagree
+      - 2 - Disagree
+      - 3 - Agree
+      - 4 - Strongly Agree
       required: true
     - id: 10
-      name: feel_sure
-      label: feel-sure
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: reporting_confidence
+      label: Reporting Concerns
+      hint: I know how to report a concern about discrimination or harassment, and I trust the process.
+      type: select_one
+      options:
+      - 1 - Strongly Disagree
+      - 2 - Disagree
+      - 3 - Agree
+      - 4 - Strongly Agree
+      required: true
     - id: 11
-      name: feel_secure
-      label: feel-secure
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: feel_confident
-      label: feel-confident
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: feel_able
-      label: feel-able
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: feel_supported
-      label: feel-supported
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: feel_connected
-      label: feel-connected
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: feel_valued
-      label: feel-valued
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: feel_safe
-      label: feel-safe
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: feel_happy
-      label: feel-happy
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: feel_engaged
-      label: feel-engaged
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: feel_fulfilled
-      label: feel-fulfilled
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: feel_proud
-      label: feel-proud
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: feel_free
-      label: feel-free
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: feel_respected
-      label: feel-respected
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
       name: suggestions
-      label: suggestions
-      hint: null
+      label: Suggestions
+      hint: What could the organization do to make its culture more inclusive?
       type: text
       options: []
       required: false
-    - id: 25
+    - id: 12
       name: comments
-      label: comments
-      hint: null
+      label: Comments
+      hint: Any other comments about the workplace culture.
       type: text
       options: []
       required: false

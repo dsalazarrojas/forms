@@ -1,192 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: Emergency Services Medical Course Leave Of Absence Form
+    title: Emergency Services Medical Course Leave of Absence Request
     pages:
     - id: 1
-      name: emergency_services_medical_course_leave_request
-      label: Request Information
-      hint: null
+      name: student_name
+      label: Student Full Name
+      hint: Enter your full legal name as it appears on your enrollment record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: student_name
-      label: Student Name
-      hint: null
+      name: student_id
+      label: Student ID Number
+      hint: Enter your student ID from your enrollment or badge
       type: text
       options: []
       required: true
     - id: 3
-      name: leave_start_date
-      label: Start Date
-      hint: null
-      type: date
+      name: student_email
+      label: Student Email Address
+      hint: Enter the best email to reach you about this request
+      type: email
       options: []
       required: true
     - id: 4
-      name: leave_end_date
-      label: End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 5
-      name: leave_type
-      label: Leave Type
-      hint: null
-      type: select_one
-      options:
-      - medical
-      - other
-      - emergency
-      - personal
-      required: true
-    - id: 6
-      name: reason_for_leave
-      label: Reason For Leave
-      hint: null
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Enter a daytime phone number where you can be reached
       type: text
       options: []
       required: false
+    - id: 5
+      name: program_name
+      label: Program Name
+      hint: Enter the emergency services or medical program you are enrolled in
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: course_name
+      label: Course Name
+      hint: Enter the specific course you are requesting leave from
+      type: text
+      options: []
+      required: true
     - id: 7
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: course_section
+      label: Course Section
+      hint: Enter your course section or cohort identifier if applicable
+      type: text
       options: []
       required: false
     - id: 8
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: semester
+      label: Semester or Term
+      hint: Enter the semester or term for this leave request
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: instructor_approval_date
-      label: Instructor Approval Date
-      hint: null
+      name: leave_start_date
+      label: Leave Start Date
+      hint: Select the first day you will be absent
       type: date
       options: []
       required: true
     - id: 10
-      name: instructor_comment
-      label: Instructor Comment
-      hint: null
-      type: note
+      name: leave_end_date
+      label: Expected Return Date
+      hint: Select the date you expect to return to coursework
+      type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_multiple
+      name: leave_type
+      label: Reason Category
+      hint: Select the category that best describes your reason for leave
+      type: select_one
       options:
-      - student
-      - program staff
+      - Medical
+      - Family emergency
+      - Personal
+      - Clinical or field placement conflict
+      - Other
       required: true
     - id: 12
-      name: course_name
-      label: Course Name
-      hint: null
+      name: reason_details
+      label: Details of Request
+      hint: Briefly describe the circumstances and any supporting documentation you can provide
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: course_section
-      label: Section
-      hint: null
-      type: text
-      options: []
+      name: supporting_documentation
+      label: Supporting Documentation Available
+      hint: Indicate whether you can provide supporting documentation such as a medical note
+      type: select_one
+      options:
+      - Yes, documentation attached or available on request
+      - No documentation available
+      - Will provide after submission
       required: false
     - id: 14
-      name: course_status
-      label: Course Status
-      hint: null
+      name: submitted_by
+      label: Form Submitted By
+      hint: Select who is submitting this request
       type: select_one
       options:
-      - active
-      - completed
-      - inactive
-      - pending
+      - Student
+      - Program staff on behalf of student
       required: true
     - id: 15
-      name: leave_start_date
-      label: Leave Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 16
-      name: leave_end_date
-      label: Leave End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: student_id
-      label: Student ID
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: student_grade
-      label: Student Grade
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: student_section
-      label: Section
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: program
-      label: Program
-      hint: null
+      name: acknowledgment
+      label: Acknowledgment
+      hint: Confirm that the information provided is accurate and you understand makeup work is subject to program policy
       type: select_one
       options:
-      - A
-      - B
+      - I confirm the information is accurate and I will coordinate makeup requirements with my instructor
       required: true
-    - id: 21
-      name: student_program
-      label: Program
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: student_course
-      label: Student Course
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: student_semester
-      label: Semester
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: student_year
-      label: Year
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submitted_at
-      label: Submitted At
-      hint: null
-      type: date
-      options: []
-      required: false

@@ -1,185 +1,188 @@
 inputSchema:
   type: object
   properties:
-    title: emotional_resilience_program_filming_consent
+    title: Emotional Resilience Program Filming Consent Form
     pages:
     - id: 1
       name: participant_permission
-      label: Participant Permission
-      hint: null
+      label: Program Session
+      hint: Name and date of the emotional resilience session you attended and are agreeing to have filmed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: use_of_recorded_data
-      label: Use of Recorded Data
-      hint: null
+      label: Approved Uses of Footage
+      hint: Tick every way the recording may be used; leave blank to decline all uses.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Internal facilitator training
+      - Promotional videos
+      - Social media clips
+      - Educational archive
       required: false
     - id: 3
       name: filming_participants
-      label: Filming Participants
-      hint: null
+      label: Who May Appear On Camera
+      hint: Tick every shot type that may include you; leave blank to decline appearing on camera.
       type: select_multiple
       options:
-      - Participant
-      - Instructor
-      - Both
+      - Me only when I speak
+      - Group activities including me
+      - Instructor demonstrations
+      - Wide shots of the room
       required: false
     - id: 4
       name: filming_location
       label: Filming Location
-      hint: null
+      hint: Room or venue where cameras will be present.
       type: text
       options: []
       required: false
     - id: 5
       name: filming_equipment
       label: Filming Equipment
-      hint: null
+      hint: Cameras, microphones, or other gear that will be used during the session.
       type: text
       options: []
       required: false
     - id: 6
       name: recording_media
-      label: Recording Media
-      hint: null
+      label: Recording Types
+      hint: Formats being captured, such as video, audio-only, or photography.
       type: text
       options: []
       required: false
     - id: 7
       name: filming_purpose
       label: Filming Purpose
-      hint: null
+      hint: What the footage is for, such as training future facilitators.
       type: text
       options: []
       required: false
     - id: 8
       name: filming_duration
       label: Filming Duration
-      hint: null
+      hint: How long recording runs during each session.
       type: text
       options: []
       required: false
     - id: 9
       name: filming_scheduling
-      label: Filming Scheduling
-      hint: null
+      label: Filming Schedule
+      hint: Which dates or sessions will be recorded.
       type: text
       options: []
       required: false
     - id: 10
       name: participant_privacy
-      label: Participant Privacy
-      hint: null
+      label: Privacy Protections
+      hint: How faces, names, or personal stories will be protected, such as blurring or pseudonyms.
       type: text
       options: []
       required: false
     - id: 11
       name: participant_photo_release
-      label: Participant Photo Release
-      hint: null
+      label: Photo Release Statement
+      hint: Type "I grant" or "I decline" permission for still photographs taken during the session.
       type: text
       options: []
       required: false
     - id: 12
       name: participant_video_release
-      label: Participant Video Release
-      hint: null
+      label: Video Release Statement
+      hint: Type "I grant" or "I decline" permission for video recording of your participation.
       type: text
       options: []
       required: false
     - id: 13
       name: participant_audio_release
-      label: Participant Audio Release
-      hint: null
+      label: Audio Release Statement
+      hint: Type "I grant" or "I decline" permission for audio-only recording of your voice.
       type: text
       options: []
       required: false
     - id: 14
       name: filming_facilities
       label: Filming Facilities
-      hint: null
+      hint: Any facilities beyond the main room where recording takes place.
       type: text
       options: []
       required: false
     - id: 15
       name: participant_notification
-      label: Participant Notification
-      hint: null
+      label: Notification Method
+      hint: How you will be told about schedule changes or newly added filming dates.
       type: text
       options: []
       required: false
     - id: 16
       name: filming_cancellation
-      label: Filming Cancellation
-      hint: null
+      label: Cancellation Policy
+      hint: What happens if a filming date is cancelled or moved.
       type: text
       options: []
       required: false
     - id: 17
       name: filming_completion
-      label: Filming Completion
-      hint: null
+      label: After Filming Ends
+      hint: When footage is edited, where finished pieces may appear, and how long raw recordings are kept.
       type: text
       options: []
       required: false
     - id: 18
       name: participant_signature
-      label: Participant Signature
-      hint: null
+      label: Participant Signature (Type Your Full Name)
+      hint: Typing your full name confirms you understood what will be filmed and how it will be used.
       type: text
       options: []
-      required: false
+      required: true
     - id: 19
       name: participant_dob
-      label: Participant Date of Birth
-      hint: null
+      label: Date of Birth
+      hint: Used only to confirm eligibility and identify signers under 18, who need a guardian's consent.
       type: date
       options: []
       required: false
     - id: 20
       name: participant_email
-      label: Participant Email
-      hint: null
+      label: Email Address
+      hint: For copies of this consent and any updates about the footage.
       type: email
       options: []
       required: false
     - id: 21
       name: participant_phone
-      label: Participant Phone
-      hint: null
+      label: Phone Number
+      hint: Alternate contact for the filming coordinator.
       type: text
       options: []
       required: false
     - id: 22
       name: participant_address
-      label: Participant Address
-      hint: null
+      label: Street Address
+      hint: Optional mailing address if printed releases are sent to you.
       type: text
       options: []
       required: false
     - id: 23
       name: participant_city_state
-      label: Participant City, State
-      hint: null
+      label: City and State
+      hint: City and state portion of your address.
       type: text
       options: []
       required: false
     - id: 24
       name: participant_postalcode
-      label: Participant Postal Code
-      hint: null
+      label: Postal Code
+      hint: Postal or ZIP code portion of your address.
       type: text
       options: []
       required: false
     - id: 25
       name: submission
-      label: Submission
-      hint: null
-      type: text
+      label: Questions or Concerns
+      hint: Anything you want noted before signing, or questions for the program coordinator.
+      type: note
       options: []
       required: false

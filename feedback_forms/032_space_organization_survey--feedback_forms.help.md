@@ -1,57 +1,45 @@
 # Space Organization Survey - Help Guide
+
 ## Purpose
-This survey is designed to gather information about your experience and preferences regarding the office space. Your feedback is crucial in helping us create a more comfortable and efficient work environment.
+
+This survey collects employee feedback on how the office space is actually used, so the facilities team can reorganize the layout around real working patterns. It is filled out by employees who work at the office at least part of the week, including hybrid and remote-flexible staff. It gathers how many hours and days people spend in the office, arrival and departure times, whether they work from home or at night, and their suggestions for improving the layout.
 
 ## How To Complete This Form
-1. Please answer each question honestly and to the best of your ability.
-2. Make sure to provide as much detail as possible for each question.
-3. Save your answers before submitting the form, in case you need to refer back to them.
+
+1. Answer each question about your typical, current routine rather than your ideal one.
+2. For time questions, use the time picker to select your usual arrival and departure times.
+3. For number questions, enter whole numbers only (for example, 30 hours or 3 days).
+4. Use the open text fields to give specific, actionable suggestions about the space.
+5. Review your answers before submitting, then click Submit.
 
 ## Field-by-Field Explanation
 
-* **What is your favorite color?** (`main_page_questions`, text): This is the first question on the main page.
-* **How do you feel about the new office layout?** (`main_page_questions`, text): We want to know about your opinions regarding the new layout.
-* **Do you have any suggestions?** (`main_page_questions`, text): Share any suggestions or ideas you have to improve the office space.
-* **How many hours per week do you spend in the office?** (`main_page_questions`, number): This question helps us understand your work hours and habits.
-* **Would you like to provide feedback on any other matter not listed above?** (`main_page_questions`, text): If you have any other comments or feedback, please use this opportunity to share them.
-* **What time of day do you usually arrive at the office?** (`main_page_questions`, time): Please answer this question as accurately as possible.
-* **How many hours per week do you usually spend in the office?** (`main_page_questions`, number): This question aims to understand your typical work hours.
-* **Do you work from home?** (`main_page_questions`, select_one):
-	+ Home office: If you work from your home office.
-	+ Office: If you come to the office for work.
-	+ Other: If you have other arrangements for work.
-* **Do you work from home on a regular basis?** (`main_page_questions`, select_one):
-	+ True: If you regularly work from home.
-	+ False: If you do not work from home regularly.
-* **How many days a week do you usually work from home?** (`main_page_questions`, number): This question helps us understand how often you work from home.
-* **What is the primary purpose of your visit to the office?** (`main_page_questions`, select_one):
-	+ Meeting: If you come to the office for meetings.
-	+ Lunch break: If you come to the office for a lunch break.
-	+ Other: If you have other reasons for visiting the office.
-* **How many days a week do you usually work from the office?** (`main_page_questions`, number): This question aims to understand your attendance in the office.
-* **Do you work at night?** (`main_page_questions`, select_one):
-	+ True: If you work at night.
-	+ False: If you do not work at night.
-* **What time do you usually leave the office?** (`main_page_questions`, time): Please answer this question as accurately as possible.
-* **Do you usually eat at your desk?** (`main_page_questions`, select_one):
-	+ True: If you eat at your desk.
-	+ False: If you do not eat at your desk.
-* **Do you usually take breaks during the workday?** (`main_page_questions`, select_one):
-	+ True: If you take breaks.
-	+ False: If you do not take breaks.
-* **Do you usually take long breaks?** (`main_page_questions`, select_one):
-	+ True: If you take long breaks.
-	+ False: If you do not take long breaks.
-* **What is your favorite type of coffee or beverage?** (`main_page_questions`, text): Share your favorite drink or snack.
-* **Do you usually drink coffee during the workday?** (`main_page_questions`, select_one):
-	+ True: If you drink coffee during the workday.
-	+ False: If you do not drink coffee during the workday.
-* **What time do you usually drink water during the workday?** (`main_page_questions`, time): Please answer this question as accurately as possible.
-* **Do you usually bring food to work?** (`main_page_questions`, select_one):
-	+ True: If you bring food to work.
-	+ False: If you do not bring food to work.
-* **What time do you usually take your lunch?** (`main_page_questions`, time): Please answer this question as accurately as possible.
-* **Do you usually eat at your desk?** (`main_page_questions`, select_one):
-	+ True: If you eat at your desk.
-	+ False: If you do not eat at your desk.
-* **Do you have any further comments or suggestions?** (`main_page_questions`, note): If you have any additional comments or suggestions, use this opportunity to share them.
+* **About This Survey** (note): A short introduction. No action needed; read this to understand the purpose of the survey.
+* **How do you feel about the current office layout?** (text, optional): Your honest opinion on the current seating, zones, and layout.
+* **What would make the office space more comfortable or productive for you?** (text, optional): Concrete ideas such as more quiet zones, adjustable desks, better meeting rooms, or more natural light.
+* **How many hours per week do you usually spend in the office?** (number, required): A whole number of hours you typically spend at the office each week.
+* **What time do you usually arrive at the office?** (time, optional): Your typical arrival time for the day.
+* **What time do you usually leave the office?** (time, optional): Your typical departure time.
+* **Where do you primarily work?** (select one, required): Whether your main workspace is the office, home, or a mix of both.
+* **Do you work from home on a regular basis?** (select one, optional): Yes if you work from home on at least one set day per week.
+* **How many days per week do you usually work from home?** (number, optional): A whole number from 0 to 7.
+* **How many days per week do you usually work from the office?** (number, optional): A whole number from 0 to 7.
+* **What is the primary purpose of your visit to the office?** (select one, optional): The main reason you come into the office, such as focused work, meetings, collaboration, or social breaks.
+* **Do you work at night?** (select one, optional): Yes if you regularly work outside typical daytime hours.
+* **Do you usually take breaks during the workday?** (select one, optional): Yes if you step away from your desk during the day.
+* **Do you usually take long breaks?** (select one, optional): Yes if your breaks are usually 30 minutes or longer.
+* **Do you have any other feedback about the office space?** (text, optional): Anything else you would like the facilities team to know.
+* **Thank You** (note): A closing note. No action needed.
+
+## Tips
+
+* Be specific in the open-ended questions; concrete suggestions are easier for the facilities team to act on.
+* Answer based on how you actually work today, not how you would like the office to be.
+* You can leave optional questions blank if they do not apply to your situation.
+
+## Before publishing
+
+* **Privacy of responses:** This form collects personal work patterns, which can identify an individual even without a name. Decide in advance whether responses are anonymous or attributed, and tell respondents so they know what they are consenting to.
+* **Aggregate reporting:** Present results at the team or department level, and avoid singling out individual respondents in any report.
+* **Routing:** Make sure completed responses go to the person or team that actually owns the office layout (facilities, office management, or people ops), not just to whoever set up the form.
+* **Scope check:** Keep the questions focused on space and work patterns. If you add questions about compensation, performance, or health, treat the form as sensitive HR data and follow your organization's rules for handling it.

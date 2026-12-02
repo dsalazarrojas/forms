@@ -1,190 +1,128 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: digital_accessibility_campaign_feature_consent_form
+    title: Digital Accessibility Story Feature Consent
     pages:
     - id: 1
+      name: about_the_campaign
+      label: About This Campaign Feature
+      hint: We publish real stories about digital accessibility — what works, what does not, and why it matters. This form collects your story and your written permission to feature it.
+      type: note
+      options: []
+      required: false
+    - id: 2
       name: first_name
       label: First Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      hint: Your given name as you would like the team to address you.
       type: text
       options: []
       required: true
     - id: 3
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: last_name
+      label: Last Name
+      hint: Used for attribution only if you choose full-name credit below.
+      type: text
       options: []
       required: true
     - id: 4
-      name: phone
-      label: Phone Number
-      hint: 10 digits
-      type: number
+      name: email_address
+      label: Email Address
+      hint: We confirm receipt and send your draft for review here.
+      type: email
       options: []
       required: true
     - id: 5
-      name: participant_details
-      label: Participant Details
-      hint: Brief description of participant
+      name: phone_number
+      label: Phone Number
+      hint: Optional — only if you are open to a short interview call.
       type: text
       options: []
       required: false
     - id: 6
-      name: featured
-      label: Featured
-      hint: null
+      name: participation_role
+      label: Which Describes You?
+      hint: Pick the closest match so we frame your story correctly.
       type: select_one
       options:
-      - 'yes'
-      - 'no'
+      - I use assistive technology myself
+      - I advocate for digital accessibility
+      - My organization improved its accessibility
+      - Other
       required: true
     - id: 7
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - 'yes'
-      - 'no'
-      required: true
-    - id: 8
-      name: campaign_contributions
-      label: Campaign Contributions
-      hint: null
+      name: story_summary
+      label: Your Story In A Few Sentences
+      hint: What experience do you want to share? Screen reader wins, captioning fails, redesign successes — all perspectives welcome.
       type: text
       options: []
       required: true
+    - id: 8
+      name: impact_statement
+      label: Why It Matters To You
+      hint: How has accessible — or inaccessible — technology affected your daily life or work?
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: contribution_details
+      label: Work You Have Done
+      hint: Audits, advocacy, design changes, training, testing — anything concrete you contributed.
+      type: text
       options: []
       required: false
     - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: media_permissions
+      label: What May We Use?
+      hint: Select every asset you are comfortable with the campaign publishing.
       type: select_multiple
       options:
-      - chatjimmy
-      - Other
+      - My written story
+      - My photograph
+      - My video recording
+      - My audio recording
+      - Direct quotes from my submission
       required: true
     - id: 11
-      name: date
-      label: Date
-      hint: YYYY-MM-DD
-      type: date
-      options: []
+      name: attribution_preference
+      label: How Should We Credit You?
+      hint: You control how your name appears alongside the feature.
+      type: select_one
+      options:
+      - Full name
+      - First name and last initial
+      - Keep me anonymous
       required: true
     - id: 12
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
+      name: draft_review_request
+      label: Review Before Publishing?
+      hint: We can send the finished piece to you before it goes live.
+      type: select_one
+      options:
+      - 'Yes, send me a draft first'
+      - 'No, publish without a preview'
       required: false
     - id: 13
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: interview_accommodations
+      label: Accommodations For Follow-Up
+      hint: If we contact you, what formats or accommodations work best — captions, transcripts, extra time, specific channels?
+      type: text
       options: []
       required: false
     - id: 14
-      name: categories
-      label: Categories
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 15
-      name: tags
-      label: Tags
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: custom_1
-      label: Custom 1
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: custom_2
-      label: Custom 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: custom_3
-      label: Custom 3
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: custom_4
-      label: Custom 4
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: custom_5
-      label: Custom 5
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: custom_6
-      label: Custom 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: custom_7
-      label: Custom 7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: custom_8
-      label: Custom 8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: custom_9
-      label: Custom 9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: custom_10
-      label: Custom 10
-      hint: null
+      name: additional_comments
+      label: Anything Else?
+      hint: Context, links, or requests the editorial team should know about.
       type: text
       options: []
       required: false

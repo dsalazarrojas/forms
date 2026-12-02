@@ -1,34 +1,34 @@
-# one_on_one_meeting_focus_sheet_form - Help Guide
+# One-On-One Meeting Focus Sheet — Help Guide
 
 ## Purpose
-This form is used to document and track progress of one-on-one meetings between employees, managers, or other stakeholders.
+
+This sheet helps a manager and direct report make a 1:1 meeting focused and actionable. It is used before the meeting to align on a single priority topic and after to capture notes, decisions, and owners for next steps. The form collects participants, duration, purpose, outcomes, and accountable follow-ups so both people leave with the same understanding.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
 
-* Fill out the form for each meeting, providing the required information.
-* Ensure that you are not duplicating an existing record or meeting.
+1. Before the meeting, fill in the participants, planned duration, meeting purpose, main topic, and desired outcome.
+2. During or immediately after the conversation, record discussion notes, the agreed next-steps summary, details for each action, the due date, and who owns it.
+3. Share the completed sheet with the other participant so both sides can confirm and follow through.
 
 ## Field-by-Field Explanation
-* **Meeting Focus Sheet**: A brief description of the meeting, including the topic, outcome, and next steps.
-	+ Enter a short summary of the meeting, including the discussion and key points.
-* **Meeting Participants**: Identify the participants in the meeting, including yourself.
-	+ Select 'Yes' if the participant is present, 'No' otherwise.
-* **Meeting Duration**: Enter the duration of the meeting in minutes.
-	+ Enter the total minutes spent on the meeting.
-* **Meeting Topic**: A brief description of the meeting's subject or main topic.
-	+ Enter a short description of the meeting's main topic or subject.
-* **Meeting Outcome**: Indicate if the meeting outcome was positive or negative.
-	+ Select 'Yes' for a positive outcome, 'No' otherwise.
-* **Meeting Notes**: Any additional comments or observations from the meeting.
-	+ Enter any relevant notes or comments from the meeting.
-* **Meeting Next Steps**: List any action items or tasks assigned to you or other participants.
-	+ Enter any tasks or action items assigned to you or other participants.
-* **Meeting Next Steps Details**: Provide a detailed description of the next steps, including deadlines and responsible parties.
-	+ Enter a detailed description of the next steps, including deadlines and responsible parties.
-* **Meeting Next Steps Action Due Date**: Enter the date by which the next steps are due.
-	+ Enter the date by which the next steps are due.
-* **Meeting Next Steps Responsible**: Identify the person responsible for the next steps.
-	+ Select 'Yes' if you are responsible, 'No' otherwise.
-* **Meeting Next Steps Responsible (if not yourself)**: If you are not responsible, select the person responsible.
-	+ Select the person responsible for the next steps if it is not you.
+
+* **Meeting Purpose** (required): One-line focus for this session, e.g. "Monthly growth conversation" or "Unblock Atlas launch."
+* **Participants** (required): Full names and roles. Example: "Maya Chen (engineer) and Jordan Lee (engineering manager)."
+* **Duration in Minutes** (optional): Planned length. Typically 30 or 60.
+* **Main Topic** (required): Single primary subject for this meeting — career, project, feedback, or wellbeing.
+* **Desired Outcome** (optional): What a good meeting achieves, e.g. "Two prioritized actions and a check-in date."
+* **Discussion Notes** (optional): Key points raised, context, and any decisions made.
+* **Next Steps Summary** (optional): Short bulleted list of commitments from both parties.
+* **Next Steps Details** (optional): Expanded context for each step, including dependencies or resources.
+* **Next Steps Due Date** (optional): Deadline for completing the agreed actions.
+* **Responsible Owner** (optional): Person accountable — use a name, not Yes/No.
+
+## Before Publishing
+
+Decide whether you want this sheet to be manager-owned, employee-owned, or shared. Many teams make Participants, Purpose, and Main Topic required and leave the rest optional to keep the form lightweight. Consider whether you want separate sheets per 1:1 or a running log — if running, duplicate this form per meeting date rather than overwriting. This form supports coaching and documentation; it is not a performance rating or disciplinary record, so avoid language that implies formal evaluation. If you store completed sheets, apply the same access controls you use for other personnel discussions.
+
+## Tips
+
+* Keep the Main Topic to one thing — a focused 1:1 beats a scattered status update.
+* Write next steps as verb-led actions with an owner and date: "Maya to share draft roadmap by Aug 30."
+* Review the previous sheet at the start of the next 1:1 to close the loop.

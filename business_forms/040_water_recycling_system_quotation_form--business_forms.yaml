@@ -1,95 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: water_recycling_system_quotation_form
+    title: Water Recycling System Quotation Request
     pages:
     - id: 1
-      name: quotation_request
-      label: Quotation request
-      hint: null
-      type: note
+      name: requester_name
+      label: Your Full Name
+      hint: Full name of the person requesting the quotation
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: customer_info
-      label: Customer information
-      hint: null
+      name: company_name
+      label: Company or Organization Name
+      hint: Business or site that needs the system
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: contact_person
-      label: Contact person
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Email where the quotation should be sent
+      type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone_number
-      label: Phone number
-      hint: null
+      label: Phone Number
+      hint: Best number for follow-up about the quotation
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: email_address
-      label: Email address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: system_type
-      label: System type
-      hint: null
+      label: System Type Needed
+      hint: Select the system type you are interested in
       type: select_one
       options:
-      - System A
-      - System B
-      - System C
-      required: false
-    - id: 7
-      name: system_capacity
-      label: System capacity
-      hint: null
+      - Greywater Recycling
+      - Rainwater Harvesting and Recycling
+      - Industrial Process Water Recycling
+      - Combined Greywater and Rainwater
+      - Not Sure - Need Recommendation
+      required: true
+    - id: 6
+      name: daily_capacity
+      label: Estimated Daily Water Volume
+      hint: Approx. litres per day to be recycled, e.g. 5000
       type: number
       options: []
-      required: false
-    - id: 8
-      name: system_location
-      label: System location
-      hint: null
+      required: true
+    - id: 7
+      name: installation_location
+      label: Installation Location
+      hint: City, site address, or facility name
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: intended_use
+      label: Intended Use of Recycled Water
+      hint: Select all that apply
+      type: select_multiple
+      options:
+      - Irrigation
+      - Toilet Flushing
+      - Industrial Process
+      - Cooling
+      - Cleaning and Washdown
+      - Other
+      required: true
     - id: 9
-      name: quotation_deadline
-      label: Quotation deadline
-      hint: null
+      name: desired_delivery_date
+      label: Desired Installation or Delivery Date
+      hint: When do you ideally need the system?
       type: date
       options: []
       required: false
     - id: 10
-      name: quotation_price
-      label: Quotation price
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: quotation_status
-      label: Quotation status
-      hint: null
+      name: budget_range
+      label: Budget Range
+      hint: Select your approximate budget for the system
       type: select_one
       options:
-      - Pending
-      - Approved
-      - Rejected
+      - Under $10,000
+      - $10,000 - $25,000
+      - $25,000 - $75,000
+      - $75,000 - $150,000
+      - Over $150,000
+      - Not sure yet
       required: false
-    - id: 12
-      name: additional_comments
-      label: Additional comments
-      hint: null
+    - id: 11
+      name: additional_details
+      label: Additional Details
+      hint: Site constraints, existing plumbing, or other context (optional)
       type: text
       options: []
       required: false

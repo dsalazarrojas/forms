@@ -1,40 +1,33 @@
 # Handling Instructions Checklist - Help Guide
-
 ## Purpose
-The purpose of this form is to collect information and instructions related to item handling, including item status, confirmations, and special instructions. This form is used to ensure that items are handled correctly and efficiently in the warehouse.
+
+This checklist lets warehouse and logistics staff record how an item should be handled, including its location, status, dimensions, and any special steps. It is used to make sure items are moved and stored correctly and that the person recording the instructions has reviewed them. It collects the item ID and name, date, location, status, optional handling steps and special instructions, dimensions, and a confirmation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review the item handling steps and special instructions.
-2. Confirm the status of the item, including whether it is Active or Inactive.
-3. Select the warehouse where the item is located.
-4. Enter the item's weight, width, and height.
-5. Enter the date and time for any confirmations.
-6. Confirm or deny any special instructions.
+1. Enter the item ID and name, and the date the instructions are recorded.
+2. Select where the item is held or handled and whether the item is active or inactive.
+3. Optionally, list the handling steps and any special instructions for the item.
+4. Optionally, enter the item's weight, width, and height using the unit your team uses.
+5. Select Yes in the confirmation question to confirm you have reviewed the instructions.
 
 ## Field-by-Field Explanation
 
-* **Item Handling Steps (item_handling_steps)** (`item_handling_steps`, `text`, required: false): This field is a text field where you can enter any special steps or instructions related to handling the item.
-* **Special Instructions (special_instructions)** (`special_instructions`, `text`, required: false): This field is a text field where you can enter any special instructions or notes related to the item.
-* **Confirmations (confirmations)** (`confirmations`, `text`, required: false): This field is a text field where you can enter any confirmations or comments related to the item.
-* **Warehouse (warehouse_id)** (`Warehouse`, `select_one`, required: false): This field is a dropdown menu where you can select the warehouse where the item is located. The options are "Yes" or "No".
-* **Lab (lab_id)** (`Lab`, `select_one`, required: false): This field is a dropdown menu where you can select whether the item is related to the lab or not. The options are "Yes" or "No".
-* **Manufacturer (manufacturer_id)** (`Manufacturer`, `select_one`, required: false): This field is a dropdown menu where you can select whether the item is manufactured or not. The options are "Yes" or "No".
-* **Logistics (logistics_id)** (`Logistics`, `select_one`, required: false): This field is a dropdown menu where you can select whether the item is related to logistics or not. The options are "Yes" or "No".
-* **Item (item_id)** (`item_id`, `text`, required: false): This field is a text field where you can enter the item's ID or reference number.
-* **Date (date)** (`date`, `date`, required: false): This field is a date field where you can enter the date related to the item.
-* **Time (time)** (`time`, `time`, required: false): This field is a time field where you can enter the time related to the item.
-* **Status (item_status_id)** (`Status`, `select_multiple`, required: false): This field is a dropdown menu where you can select the status of the item. The options are "Active" or "Inactive".
-* **Warehouse (warehouse_id)** (`Warehouse`, `select_one`, required: false): This field is a dropdown menu where you can select the warehouse where the item is located. The options are "Yes" or "No".
-* **Weight (item_weight)** (`Weight`, `number`, required: false): This field is a numeric field where you can enter the item's weight.
-* **Width (item_width)** (`Width`, `number`, required: false): This field is a numeric field where you can enter the item's width.
-* **Height (item_height)** (`Height`, `number`, required: false): This field is a numeric field where you can enter the item's height.
+* **Item ID** (text, required): Enter the item ID or reference number.
+* **Item Name** (text, required): Enter the name of the item being handled.
+* **Date** (date, required): Enter the date these handling instructions are recorded.
+* **Item Location** (select one, required): Select where the item is held or handled.
+* **Item Status** (select one, required): Select whether the item is active or inactive.
+* **Handling Steps** (text, optional): List the steps required to handle this item correctly.
+* **Special Instructions** (text, optional): Enter any special instructions or notes about handling this item.
+* **Weight** (number, optional): Enter the item's weight using the unit your team uses.
+* **Width** (number, optional): Enter the item's width using the unit your team uses.
+* **Height** (number, optional): Enter the item's height using the unit your team uses.
+* **I confirm that I have reviewed these handling instructions.** (select one, required): Select Yes to confirm you have reviewed the instructions for this item.
 
-## Tips
-* Make sure to review the item handling steps and special instructions carefully before submitting the form.
-* Double-check the item's status and warehouse location to ensure accurate information.
-* Enter the correct weight, width, and height of the item.
-* Confirm or deny special instructions as needed.
-* Enter dates and times accurately.
-* Select the correct status and warehouse location from the dropdown menus.
+## Before Publishing
+
+- This is an internal operational checklist and does not replace the safety or regulatory labeling on the items themselves. Always follow the manufacturer's or your site's official handling requirements.
+- The weight, width, and height fields have no units. Decide whether to add units to the hints or labels (for example kg, lb, cm, or in) so the numbers are recorded consistently.
+- The confirmation is a staff self-attestation that they reviewed the instructions. It is not a substitute for safety training or supervision.
+- Check that the location options cover every place items can be held in your operation, and add options if needed.

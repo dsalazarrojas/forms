@@ -1,33 +1,29 @@
-# prophets - Help Guide
-## Purpose
+# Records Destruction Certification Form
 
-The "prophets" form is used to document the destruction of records. This form helps in tracking the type and method of destruction, as well as other relevant details.
+## Purpose
+This form is for records custodians, compliance staff, or authorized vendors to certify that specific records have been destroyed in accordance with an approved retention schedule or authorization. It documents what was destroyed, when and how, who performed and witnessed the destruction, and who is certifying the record so the organization has a defensible audit trail.
 
 ## How To Complete This Form
-
-- Select the **Records Destruction Form**: Choose one of the available options from the dropdown list.
-- Fill out the **Destroyed By** field: Select the type of destruction from the list (Electronic Destruction, Physical Destruction, or Other).
-- Fill out the **Who Destroyed Records** field: Enter the person or entity responsible for the destruction.
-- Fill out the **Date Destroyed** field: Enter the date the records were destroyed.
-- Fill out the **Method Destroyed** field: Select the method of destruction from the list (Pulped (pulled apart), Shredded, Burned, or Other).
-- Fill out the **Type of Records Destroyed** field: Select multiple types of records destroyed from the list (Paper documents, Electronic documents, Audio/video files, or Other documents).
-- Fill out the **Reason For Destruction** field: Enter the reason for the destruction.
-- Fill out the **Number of Records Destroyed** field: Enter the quantity of records destroyed.
-- Fill out the **Number of Records Remaining** field: Enter the quantity of records remaining.
+Describe the records clearly enough that an auditor could identify the batch without seeing the originals. Record the actual destruction date and method, name the person or vendor who performed it, and cite the authorization that permitted destruction (retention schedule ID, approval ticket, or policy reference). Have the certifier sign by typing their full name only after verifying the details.
 
 ## Field-by-Field Explanation
 
-* **Destroyed By**: The type of destruction, which can be Electronic Destruction, Physical Destruction, or Other.
-* **Who Destroyed Records**: The person or entity responsible for destroying the records.
-* **Date Destroyed**: The date the records were destroyed.
-* **Method Destroyed**: The method of destruction, which can be Pulped (pulled apart), Shredded, Burned, or Other.
-* **Type of Records Destroyed**: Multiple types of records destroyed, which can be Paper documents, Electronic documents, Audio/video files, or Other documents.
-* **Reason For Destruction**: The reason the records were destroyed.
-* **Number of Records Destroyed**: The quantity of records destroyed.
-* **Number of Records Remaining**: The quantity of records remaining.
+- **Certification Date**: Date you are completing this certification.
+- **Records Description**: Human-readable description of the batch (e.g., "Accounts payable invoices, FY 2016").
+- **Type of Records Destroyed**: Check all formats that were destroyed.
+- **Date Destroyed**: When the destruction was carried out.
+- **Destruction Method**: How it was destroyed — shredding, pulping, burning/incineration, secure wiping, or Other.
+- **Destroyed By — Name**: Person or vendor who performed the work.
+- **Quantity Destroyed**: Count or volume such as "12 boxes" or "1,200 electronic files".
+- **Authorization Reference**: The schedule, policy, or approval that authorized destruction.
+- **Witness Name**: Person who witnessed it; write "N/A" if no witness was required.
+- **Certifier Name / Certifier Signature**: Person certifying the record; type your full name as your signature.
+
+## Before publishing
+
+Destruction must be authorized under your organization's retention schedule and applicable legal or regulatory holds — do not destroy records that are subject to litigation hold, audit, or statutory retention. This form alone does not make a destruction lawful; coordinate with legal, compliance, or records management before publishing destruction workflows. Customize the method list and required approvals to match your policy, and restrict access to completed certifications that may describe sensitive record categories. Retain the certification itself per your schedule as evidence of compliant disposition.
 
 ## Tips
 
-- Ensure that all fields are filled out correctly to ensure accurate record keeping.
-- Review the form carefully before submitting to avoid errors.
-- If a field is unclear or requires more information, refer to the form's purpose and available options.
+- Be specific in the authorization reference (e.g., "Retention Schedule HR-04 Rev 3" rather than "per policy").
+- If "Other" is selected for type or method, describe it in the Records Description.

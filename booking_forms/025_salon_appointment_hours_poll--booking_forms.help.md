@@ -1,35 +1,27 @@
-# salon_appointment_hours_poll - Help Guide
+# Salon Appointment Hours Poll - Help Guide
+
 ## Purpose
-The salon_appointment_hours_poll form is designed to help salon clients confirm their availability and preferences for an appointment. It consists of a series of questions that gather crucial information to ensure a smooth booking experience.
+This poll helps a salon learn when clients are generally available so it can set hours and offer appointment slots that match real demand. It is used by clients to share their preferred days and times for services like haircuts or colour, and by salon staff to analyse demand and invite clients to book a specific date.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. **Select Time Slot**: Check the box next to "Yes" to indicate if you are available to book a time slot.
-2. **Select Available Hours**: Choose the hours of operation that you are available to visit the salon.
-3. **Select Preferred Hours**: Select your preferred hours for the appointment.
-4. **Provide Note**: If you have any specific requests or comments, enter them in the text area.
-5. **Enter Email Address**: Enter your email address so we can keep you updated on your appointment schedule.
-6. **Enter Salon Phone Number**: Enter the phone number of the salon you are interested in visiting.
-7. **Select Date and Time**: Enter the date and time you would like to schedule your appointment.
+Enter your name, email, and the service you want, then select all days and time windows that work for you. Add a preferred date and an alternate if you have one, note any stylist preference, and include additional requests before submitting.
 
 ## Field-by-Field Explanation
-* **Select Time Slot**: 
-	+ This question asks if you are available to book a time slot for your appointment.
-* **Select Available Hours**: 
-	+ Choose the hours of operation that you are available to visit the salon.
-* **Select Preferred Hours**: 
-	+ Select your preferred hours for the appointment.
-* **Note**: 
-	+ Enter any specific requests or comments you have regarding your appointment.
-* **Client Email**: 
-	+ Enter your email address so we can keep you updated on your appointment schedule.
-* **Salon Phone Number**: 
-	+ Enter the phone number of the salon you are interested in visiting.
-* **Select Date and Time**: 
-	+ Enter the date and time you would like to schedule your appointment.
 
-## Tips
-* Please ensure that the information you provide is accurate to avoid scheduling conflicts.
-* If you have any questions or concerns, contact the salon directly.
-* We will get back to you with your appointment schedule as soon as possible.
+* **Your Full Name (text, required):** Name the booking will be held under.
+* **Email Address (email, required):** Where you will receive poll follow-ups and the actual booking confirmation.
+* **Phone Number (text, optional):** For reminders if you opt in.
+* **Service Requested (select_one, required):** Haircut, colour, styling/blow-dry, manicure/pedicure, or other.
+* **Which Days Work Best for You? (select_multiple, required):** Tick every day you could generally attend.
+* **Which Times of Day Do You Prefer? (select_multiple, required):** Morning, early afternoon, late afternoon, or evening.
+* **Preferred Date for Next Appointment (date, optional):** First-choice date for your next visit.
+* **Alternate Date (date, optional):** Second-choice date if the first is full.
+* **Preferred Stylist (text, optional):** Name of a stylist you prefer; leave blank with no preference.
+* **Additional Notes or Requests (text, optional):** Accessibility needs, reference photos, or other requests.
+
+## Before Publishing
+
+* **This poll is not a confirmed appointment.** State clearly that responses help set hours and that clients will receive an invitation to book a specific slot — no slot is held until confirmed by the salon.
+* **Make hours and time zone explicit.** List current opening hours alongside the poll and ensure all time windows use the salon's local time zone.
+* **Protect contact data.** Email and phone numbers are for scheduling only — limit access to booking staff, do not share, and allow clients to opt out of marketing use of the poll data.
+* **Customise for your salon.** Replace the generic service list with your actual menu and prices, and add a note about cancellation or late-arrival policy before sending the poll.

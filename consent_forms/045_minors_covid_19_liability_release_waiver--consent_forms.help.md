@@ -1,43 +1,42 @@
-# minors_covid_19_liability_release_waiver - Help Guide
+# Minor COVID-19 Liability Release Waiver - Help Guide
 
 ## Purpose
-This form is intended to collect information about a minor's COVID-19 vaccination status and related contact information. It's essential to provide accurate and complete information to ensure the minor's safety and well-being.
+This waiver lets a parent or legal guardian acknowledge the risks of COVID-19 exposure before their child joins a camp, class, league, or other in-person program, and release the organizing program from certain related claims. It records who is signing, which activity is covered, a same-day symptom check, and an emergency contact staff can reach. Complete it once per child before the program starts, or again whenever the program asks for a renewed copy.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in the minor's COVID-19 vaccination status and the number of doses they have received.
-2. Provide the required contact information for the minor's parents or guardians, including their names, email addresses, and phone numbers.
-3. Enter any relevant medical information, such as any medical conditions or allergies the minor may have.
-4. Answer the question about whether the minor has received the COVID-19 vaccine.
-5. Enter the number of doses of the COVID-19 vaccine the minor has received.
-6. Enter the type of COVID-19 vaccine the minor has received.
-7. Enter the dosing information for the COVID-19 vaccine, including the number of doses administered and the dosage amount.
+1. Enter the minor's full name and date of birth, then your own name as parent or legal guardian.
+2. Name the specific program or activity covered so staff know which roster this waiver applies to.
+3. Answer the vaccination and symptom questions as they apply on the day you sign; vaccination status is optional.
+4. List any health conditions staff should know about and give an emergency contact reachable during program hours.
+5. Read the program's written COVID-19 safety notice and the full waiver text, then record your acknowledgement and release decision.
+6. Type your full legal name as your electronic signature and enter today's date.
 
 ## Field-by-Field Explanation
 
-* **minor_covid_19_liability** (1, text, required): This field is for the minor's COVID-19 vaccination status.
-* **consent** (2, text, required): This field requires the parent or guardian's consent for the minor's vaccination information.
-* **contact_information** (3, select_multiple, required): Select the contact information for the minor's parents or guardians, including their names, email addresses, and phone numbers.
-* **medical_conditions** (4, text, optional): Enter any relevant medical conditions or allergies the minor may have.
-* **insurance** (5, text, optional): Enter any relevant insurance information for the minor.
-* **vaccine_info** (6, text, required): Enter any relevant information about the minor's COVID-19 vaccination, such as any reactions or side effects.
-* **emergency_contact** (7, text, optional): Enter any emergency contact information for the minor.
-* **emergency_contact_info** (8, text, optional): Enter any additional information about the emergency contact.
-* **medical_info** (9, text, optional): Enter any relevant medical information for the minor.
-* **insurance_info** (10, text, optional): Enter any relevant insurance information for the minor.
-* **contact_info** (11, select_multiple, optional): Select any additional contact information for the minor, such as their parent's name, email address, and phone number.
-* **minor_covid_status** (12, select_one, optional): Select whether the minor has received the COVID-19 vaccine, is unknown, or has not received it.
-* **emergency_contact_relationship** (13, text, optional): Enter the relationship between the emergency contact and the minor.
-* **emergency_contact_phone** (14, text, optional): Enter the phone number for the emergency contact.
-* **emergency_contact_emergency_contact_name** (15, text, optional): Enter the name of the emergency contact.
-* **vaccine_side_effects** (16, text, optional): Enter any relevant information about any side effects from the COVID-19 vaccine.
-* **emergency_contact_address** (17, text, optional): Enter the address of the emergency contact.
-* **emergency_contact_relationship_name** (18, text, optional): Enter the name of the relationship between the emergency contact and the minor.
-* **minor_covid_19_vaccine** (19, text, required): Enter the name of the COVID-19 vaccine the minor has received.
-* **minor_covid_19_vaccine_dose** (20, text, required): Enter the number of doses of the COVID-19 vaccine the minor has received.
-* **vaccine_info_2** (21, text, optional): Enter any additional information about the minor's COVID-19 vaccination.
-* **minor_covid_vaccine_doses** (22, select_multiple, optional): Select whether the minor has received multiple doses of the COVID-19 vaccine.
-* **minor_covid_19_dose_number** (23, text, required): Enter the number of doses of the COVID-19 vaccine the minor has received.
-* **minor_covid_19_vaccine_type** (24, text, required): Enter the type of COVID-19 vaccine the minor has received.
-* **minor_covid_19_dosage** (25, number, required): Enter the dosage amount of the COVID-19 vaccine the minor has received.
+* **Minor Full Name** (text, required): The child this waiver covers, exactly as it should appear on program rosters.
+* **Minor Date of Birth** (date, required): Confirms the participant is a minor and that you are authorized to sign for them.
+* **Parent or Guardian Full Name** (text, required): The adult signing. Must be a parent or legal guardian, not another relative or caregiver.
+* **Program or Activity Covered** (text, required): The camp, class, league, or event name plus session dates if known, so the waiver applies to the right activity.
+* **COVID-19 Vaccination Status** (select_one, optional): For planning only where permitted. Choosing "Prefer not to answer" should not affect participation unless rules in your area require otherwise.
+* **Current Symptom Check** (select_one, required): How the minor feels today. A child with symptoms stays home regardless of what this waiver says.
+* **Health Conditions Staff Should Know About** (text, optional): Conditions that raise COVID-19 risk, such as asthma or diabetes. Leave blank if none.
+* **Emergency Contact Name** (text, required): An adult other than the signing guardian who can pick up the minor if needed.
+* **Emergency Contact Relationship** (text, required): How the emergency contact relates to the minor, such as grandparent or neighbor.
+* **Emergency Contact Phone** (text, required): A number staff can reach during program hours.
+* **Insurance Provider** (text, optional): Insurer name only. Never enter policy or member ID numbers on a public form.
+* **Risk Acknowledgement** (select_one, required): Confirm only after reading the program's written COVID-19 safety notice.
+* **Release of Claims** (select_one, required): Your decision on giving up certain legal claims tied to COVID-19 exposure during the activity. Read the full waiver text first.
+* **Parent or Guardian Signature** (text, required): Type your full legal name exactly as entered above; typing it acts as your electronic signature.
+* **Date Signed** (date, required): The date you signed, used to track when renewal is needed.
+* **Questions or Notes for Staff** (text, optional): Pickup restrictions, accommodation requests, or anything else the program should know.
+
+## Tips
+- Sign with your information, not the other parent's, unless you are authorized to sign for the minor.
+- If the program changes its COVID-19 notice after you sign, ask whether a new waiver is needed.
+- Keep a copy of the signed waiver and the notice it references together for your records.
+
+## Before Publishing
+- Attach or link the actual waiver text and the COVID-19 safety notice. This form records decisions but does not contain the legal language itself, so neither is complete without the other.
+- Have counsel review the acknowledgement and release wording for enforceability in your state, including limits on pre-injury releases signed on behalf of minors, and never present this form as guaranteeing protection from liability.
+- Do not state or imply that vaccination status affects entry unless your posted policy genuinely requires it, and keep vaccination and health-condition answers confidential under your privacy policy.
+- State plainly that a "Symptoms present" answer means the child may not attend until cleared; the waiver does not override exclusion rules.

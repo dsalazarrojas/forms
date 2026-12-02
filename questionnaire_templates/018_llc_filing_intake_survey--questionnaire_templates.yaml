@@ -1,186 +1,127 @@
 inputSchema:
   type: object
   properties:
-    title: LLC Filing Intake Survey
+    title: LLC Formation Intake Questionnaire
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: organizer_full_name
+      label: Organizer Full Name
+      hint: Person completing this intake, as it should appear on filings.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
-      type: text
+      name: organizer_email
+      label: Organizer Email Address
+      hint: Where to send drafts and filing confirmations.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: business_name
-      label: Business Name
-      hint: null
+      name: organizer_phone
+      label: Organizer Phone Number
+      hint: Best number to reach you with questions.
       type: text
       options: []
       required: false
     - id: 4
-      name: entity_type
-      label: Entity Type
-      hint: null
+      name: desired_llc_name
+      label: Desired LLC Name
+      hint: Include the required ending, e.g., 'Acme Ventures LLC'.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: entity_type
-      label: Business Entity Type
-      hint: null
-      type: select_multiple
-      options:
-      - Corporation
-      - Partnership
-      - LLC
+      name: alternate_llc_name
+      label: Alternate LLC Name (If First Choice Is Unavailable)
+      hint: Second choice in case of name conflict.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: address
-      label: Address
-      hint: null
+      name: formation_state
+      label: State of Formation
+      hint: State where you want to file the LLC.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: city
-      label: City
-      hint: null
+      name: principal_address
+      label: Principal Business Address
+      hint: Street, city, state, and ZIP for the LLC's main location.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
+      name: registered_agent_option
+      label: Registered Agent Arrangement
+      hint: How you plan to meet the state requirement for a registered agent.
+      type: select_one
+      options:
+      - I will serve as registered agent at the principal address
+      - Another member will serve as registered agent
+      - I will hire a commercial registered agent service
+      - I need help choosing an agent
       required: false
     - id: 9
-      name: zip_code
-      label: Zip Code
-      hint: null
-      type: text
-      options: []
+      name: member_count
+      label: Number of Members
+      hint: How many owners will the LLC have at formation?
+      type: select_one
+      options:
+      - Single member
+      - Two members
+      - Three or more members
       required: false
     - id: 10
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: management_structure
+      label: Management Structure
+      hint: Who will run the day-to-day business?
+      type: select_one
+      options:
+      - Member-managed
+      - Manager-managed
+      - Not sure — need guidance
       required: false
     - id: 11
-      name: phone
-      label: Phone
-      hint: null
+      name: business_purpose
+      label: Brief Business Purpose
+      hint: One-sentence description of what the LLC will do.
       type: text
       options: []
       required: false
     - id: 12
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: industry_sector
+      label: Industry or Sector
+      hint: e.g., Consulting, e-commerce, food service, real estate.
+      type: text
       options: []
       required: false
     - id: 13
-      name: purpose_of_form
-      label: Purpose of Form
-      hint: null
-      type: text
-      options: []
+      name: effective_date_preference
+      label: Desired Effective Date
+      hint: When should the LLC become effective?
+      type: select_one
+      options:
+      - As soon as the state processes it
+      - Specific future date (note it in comments)
+      - Not sure
       required: false
     - id: 14
-      name: entity_address
-      label: Entity Address
-      hint: null
-      type: text
-      options: []
+      name: attorney_or_cpa_involved
+      label: Are an Attorney or CPA Assisting You?
+      hint: So we can coordinate drafts if needed.
+      type: select_one
+      options:
+      - No outside professional yet
+      - Yes — attorney
+      - Yes — CPA or accountant
+      - Yes — both
       required: false
     - id: 15
-      name: entity_city
-      label: Entity City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: entity_state
-      label: Entity State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: entity_zip_code
-      label: Entity Zip Code
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: attorney_name
-      label: Attorney Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: attorney_phone
-      label: Attorney Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: attorney_email
-      label: Attorney Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: business_description
-      label: Business Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: business_industry
-      label: Business Industry
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: business_entity_type
-      label: Business Entity Type
-      hint: null
-      type: select_multiple
-      options:
-      - Corporation
-      - Partnership
-      - LLC
-      required: false
-    - id: 24
-      name: entity_dob
-      label: Entity Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: entity_dob
-      label: Entity Date of Birth
-      hint: null
-      type: date
+      name: additional_filing_notes
+      label: Additional Notes for the Filing Team
+      hint: Anything else relevant —DBA needs, expedited processing, or questions.
+      type: note
       options: []
       required: false

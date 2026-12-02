@@ -1,59 +1,29 @@
-<thinking>
-This form is likely for inspectors or maintenance personnel to document the status of a septic system. This form might be used in the context of routine maintenance, troubleshooting, or compliance checks. The fields on this form suggest a focus on system condition, inspection details, and maintenance or status information. To confirm, let's review the form fields to ensure we understand their purpose correctly.
-- System description appears to be a brief note about the septic system.
-- System condition (id: 3) might be for grading or assessing the system's current state.
-- Inspector notes are for the inspector to record any comments or observations during the inspection.
-- Inspector details (name, phone, email) are likely for contact information for follow-up or future reference.
-- Inspection date and time would be when the inspection took place.
-- System status seems to be a select option for the overall state of the system (Active, Inactive, Abandoned).
-- System status other is a text field for any other status not included in the select options.
-
-After reviewing the form and considering the fields, the likely purpose of this form is to document and track the status of septic systems for maintenance, troubleshooting, or compliance.
-
-This form is for documenting and tracking septic system inspections. To complete this form, follow these steps:
-1. Enter a brief description of the septic system (id: 1).
-2. Provide information about the system's condition (id: 2).
-3. Enter any notes or comments about the system (id: 4).
-4. Enter your contact information as the inspector (id: 5, 6, and 7).
-5. Record the date and time of the inspection (id: 8 and 9).
-6. Select the current status of the system from the provided options (id: 10).
-7. Enter any additional status information not captured in the select option (id: 11).
-
-# septic_system_inspection_form - Help Guide
+# Septic System Inspection Report - Help Guide
 
 ## Purpose
-This form is for documenting and tracking septic system inspections. It captures information about the system's description, condition, inspection details, and status.
+
+This form documents the results of an on-site septic system inspection for homeowners, buyers, and local health departments. It is used by licensed inspectors to record system type, condition, findings, and recommended follow-up. The form captures property location, technical observations, and inspector credentials.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-1. Enter a brief description of the septic system.
-2. Provide information about the system's condition.
-3. Enter any notes or comments about the system.
-4. Enter your contact information.
-5. Record the date and time of the inspection.
-6. Select the current status of the system.
-7. Enter any additional status information not included in the select option.
+1. Enter the property address, select the septic system type, and assess the overall condition.
+2. Describe your inspection findings for the tank, drain field, and related components.
+3. Enter your inspector credentials, inspection date, status recommendation, and any follow-up steps before submitting.
 
 ## Field-by-Field Explanation
 
-* **septic_system_inspection_form** (1): Enter a brief description of the septic system.
-* **system_description** (2): Provide a brief note about the septic system.
-* **system_condition** (3): Rate or grade the current condition of the septic system.
-* **inspector_notes** (4): Enter any comments or notes about the system during the inspection.
-* **inspector_name** (5): Enter your name as the inspector.
-* **inspector_phone** (6): Enter your phone number for follow-up.
-* **inspector_email** (7): Enter your email address for follow-up.
-* **inspection_date** (8): Record the date of the inspection.
-* **inspection_time** (9): Record the time of the inspection.
-* **system_status** (10): Select the current status of the system (Active, Inactive, Abandoned).
-* **system_status_other** (11): Enter any additional status information not included in the select option.
+* **Property Address** (`property_address`, text, required): Location of the septic system being inspected.
+* **Septic System Type** (`system_type`, select_one, required): The installed system configuration.
+* **Overall System Condition** (`system_condition`, select_one, required): Condition tier observed during the inspection.
+* **Inspection Findings** (`findings`, note, required): Detailed observations of tank, drain field, and component state.
+* **Inspector Name** (`inspector_name`, text, required): Licensed inspector performing the inspection.
+* **Inspector License or Certification Number** (`inspector_license`, text, optional): Professional credential number where applicable.
+* **Inspector Phone** (`inspector_phone`, text, optional): Phone for follow-up questions.
+* **Inspector Email** (`inspector_email`, email, optional): Email for report delivery or clarification.
+* **Inspection Date** (`inspection_date`, date, required): Date of the on-site inspection.
+* **System Status Recommendation** (`system_status`, select_one, required): Recommended disposition for the system.
+* **Follow-Up Recommendations** (`follow_up_notes`, note, optional): Repairs, pumping schedule, or monitoring guidance.
 
-## Tips
-- Be as detailed as possible when describing the septic system.
-- Use the system condition field to rate or grade the system's current state.
-- Use the inspector notes field for any comments or observations during the inspection.
-- Make sure to enter accurate contact information for follow-up.
-- Record the inspection date and time accurately.
-- Select the correct status of the system from the provided options.
-- If the system status is not included in the select option, enter it in the system status other field.
+## Before Publishing
+
+Confirm that system type and status options match inspection standards in your jurisdiction — update terminology to align with your local health department's report format and permit language. This form records an inspector's observations and recommendations; it does not by itself certify code compliance or replace an official approval from the authority having jurisdiction. Ensure only licensed or qualified personnel submit reports, and restrict distribution of completed reports to authorized parties such as the property owner and reviewing agency.

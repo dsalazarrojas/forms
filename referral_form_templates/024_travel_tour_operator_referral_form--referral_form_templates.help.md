@@ -1,36 +1,36 @@
-</thinking>
-
 # Travel Tour Operator Referral Form - Help Guide
+
 ## Purpose
-This form is for referring a travel tour operator to the travel agency. The form is used to collect information from the travel tour operator, including their contact details and referral information. The form will help the travel agency to track and manage referrals.
+
+This form lets anyone refer a tour operator to a travel agency for potential partnership or client bookings. It is used by the person making the referral to share their own contact information, the operator's details, and why the operator is worth considering, so the agency can verify the recommendation and follow up with both parties.
 
 ## How To Complete This Form
 
-1. Fill in the Travel Agency Information section with your travel agency's details.
-2. Select the Referral option to indicate if there is a referral.
-3. Enter the travel tour operator's contact details in the Travel Tour Operator section.
-4. Choose the Referral Source from the options provided.
-5. Provide the Referral Date and Referral Time if available.
-6. Add any additional comments or notes about the referral.
-7. Fill in the Referral Reason if applicable.
+Enter your name and contact information, then add the tour operator's business name, contact details, location, and website if known. Select your relationship to the operator, describe the reason for the referral, check the services they offer, and indicate whether the agency may share your information to facilitate an introduction.
 
 ## Field-by-Field Explanation
 
-* **Travel Agency Information** (`travel_tour_operator_referral_form`): Enter your travel agency's name and address.
-* **Travel Tour Operator** (`travel_tour_operator`): Enter the name of the travel tour operator.
-* **Referral** (`tour_operator_referral`): Select "Referral" to indicate if there is a referral.
-* **Email** (`tour_operators_email`): Enter the travel tour operator's email address.
-* **Phone** (`tour_operators_phone`): Enter the travel tour operator's phone number.
-* **New Client Referrals** (`new_client_referrals`): Select "New Referral" if the travel tour operator refers a new client.
-* **Referral Date** (`referral_date`): Enter the date of the referral.
-* **Referral Time** (`referral_time`): Enter the time of the referral.
-* **Note** (`note`): Add any additional comments or notes about the referral.
-* **Additional Comments** (`form_comments`): Add any additional comments about the referral.
-* **Travel Agency Website** (`travel_agency_website`): Enter the travel agency's website.
-* **Referral Reason** (`referral_reason`): Enter the reason for the referral.
-* **Referral Source** (`referral_source`): Select the source of the referral from the options provided.
-* **Referral Source Other** (`referral_source_other`): Enter the source of the referral if not listed in the options.
-* **New Client Phone** (`new_client_phone`): Enter the phone number of the new client.
-* **Referral Source Referral from Other** (`referral_source_referral_from_other`): Select "Referral from Other" if the referral is from another source.
-* **Referral Source Other Source** (`referral_source_other_source`): Enter the source of the other referral.
-* **Referral Source Other Other** (`referral_source_other_other`): Enter any other source of the referral.
+* **Your Full Name** (`referrer_name`, `text`, required): The person submitting the referral.
+* **Your Email Address** (`referrer_email`, `email`, required): Where the agency can confirm receipt and ask follow-up questions.
+* **Your Phone Number** (`referrer_phone`, `text`, optional): For urgent clarification about the referral.
+* **Referring Agency or Company Name** (`referring_agency_name`, `text`, optional): Your agency or company if the referral is on behalf of an organization.
+* **Tour Operator Being Referred** (`tour_operator_name`, `text`, required): Full business name of the operator.
+* **Tour Operator Email Address** (`tour_operator_email`, `email`, optional): Business email for direct follow-up.
+* **Tour Operator Phone Number** (`tour_operator_phone`, `text`, optional): Business phone number.
+* **Tour Operator Location or Base City** (`tour_operator_location`, `text`, optional): Where the operator primarily runs tours.
+* **Tour Operator Website** (`tour_operator_website`, `text`, optional): Website or profile link for review.
+* **Your Relationship to the Tour Operator** (`referral_relationship`, `select_one`, required): How you know the operator, such as past client or industry colleague.
+* **Reason for Referral** (`referral_reason`, `text`, required): A brief, specific reason for the recommendation — for example, reliability, safety record, or client feedback.
+* **Services You Are Referring Them For** (`services_referred`, `select_multiple`, optional): Check the relevant service types.
+* **Date of Referral** (`referral_date`, `date`, optional): Submission date for tracking.
+* **Permission to Share Your Information** (`permission_to_share`, `select_one`, required): Whether the agency may share your contact details with the operator to make the introduction.
+* **Additional Notes** (`additional_notes`, `text`, optional): Any other context, such as preferred travel dates or client needs this operator fits well.
+
+## Tips
+
+* Be specific in the reason for referral — vague praise is harder to verify than a concrete example, such as "led a 12-person group with excellent logistics in Costa Rica last March."
+* Only include contact details you have permission to share; confirm with the operator before listing a personal email or phone.
+
+## Before Publishing
+
+This form collects a referral, not a booking, partnership agreement, or endorsement. Make clear that submission does not guarantee the agency will work with the referred operator or that any commission or booking will result. Verify your process for handling personal data — store referral details according to your privacy policy, keep operator contact information only as long as needed for evaluation, and honor the permission-to-share choice before contacting the operator. Do not present the form as a vetted or approved-operator list.

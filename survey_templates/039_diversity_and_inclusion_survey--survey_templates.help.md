@@ -1,26 +1,36 @@
 # Diversity and Inclusion Survey - Help Guide
+
 ## Purpose
-The "Diversity and Inclusion Survey" is designed to gather information on employees' perceptions, experiences, and actions regarding diversity and inclusion within the organization. Your input will help the diversity and inclusion team better understand the current state of diversity and inclusion and identify areas for improvement.
+Employees use this survey to share their experience of inclusion, fairness, and belonging in the organization. It captures anonymous perceptions and experiences — how included people feel, whether they can speak up and be themselves, and whether they see fair opportunities for growth — along with optional demographics so results can be broken down by role, level, or tenure. HR and the diversity team use the responses, reported only in aggregate, to identify where inclusion is working and where it needs attention.
 
 ## How To Complete This Form
-To complete this survey, follow these steps:
-
-1. Answer each question honestly and thoroughly.
-2. Select the most appropriate response for each question.
-3. Provide additional comments if you want to elaborate on any of the questions.
-4. Review your responses carefully before submitting the survey.
+1. Read the introduction, then answer the six core inclusion questions — each is a single best-fit choice.
+2. Complete the optional sections (demographics, experiences, actions, and comments) only if you are comfortable doing so.
+3. You can skip any question or choose "Prefer not to say" — no question about you is mandatory.
+4. Review your answers and submit. The form does not collect your name, so your responses cannot be traced to you.
 
 ## Field-by-Field Explanation
+* **About This Survey**: An introduction explaining that answers are anonymous and reported in aggregate. Not a question.
+* **What Is Your Job Title**: Optional — free text so results can be viewed by role.
+* **What Is Your Department**: Optional — free text if you are comfortable sharing it.
+* **What Is Your Job Level**: Individual contributor, Team lead or supervisor, Manager, Director or above, or Prefer not to say. Optional.
+* **Years at This Organization**: Tenure bands from under 1 year to more than 10 years, plus Prefer not to say. Optional.
+* **How Included Do You Feel at Work**: Overall inclusion rating. Required.
+* **Comfortable When Different From the Team**: Agreement with "I feel comfortable being on a team where I am different from most members." Required.
+* **How Often Do You Share Opinions and Ideas**: Frequency of speaking up. Required.
+* **How Often Can You Be Your True Self**: Frequency of feeling authentic at work. Required.
+* **Treated With Respect and Dignity**: Frequency of respectful treatment. Required.
+* **Equal Opportunities for Growth**: Whether advancement opportunities feel fair. Required.
+* **Experienced Unfair Treatment**: Yes, No, or Prefer not to say. Optional.
+* **Were Your Concerns Heard**: Whether raised concerns were taken seriously. Optional.
+* **Actions That Promote Diversity and Inclusion**: Multi-select of mentoring, challenging bias, ERG membership, training, or other. Optional.
+* **One Suggestion to Improve Inclusion**: Open suggestion. Optional.
+* **Outcomes You Have Seen From Diversity Efforts**: Open comments on observed outcomes. Optional.
+* **Additional Comments**: Anything else. Optional.
 
-* **What is this survey about** (1): This question serves as an introduction to the survey, providing context and background information. You can briefly describe the purpose and goals of the survey.
-* **What is your job title** (2): This question helps to understand your role and position within the organization. Please select the option that best represents your job title.
-* **What is your department** (3): This question aims to capture your departmental affiliation. Select all departments that apply to your role.
-* **What is your job level** (4): This question is about your current job level or position within the organization. Select the level that best describes your role.
-* **What is your years of service** (5): Please provide your number of years of service within the organization. This information will help in understanding the diversity of the workforce.
-* **How do you feel about being in a team where you are different** (6): This question is about your comfort level with being part of a team that may have different backgrounds, cultures, or perspectives. Please select the option that best describes your feelings.
-* **How often do you share your opinions and ideas** (7): This question is about your willingness to share your thoughts and ideas within the team. Select all options that apply to your behavior.
-* **How often do you feel you are able to be yourself** (8): This question is about feeling comfortable expressing your thoughts, feelings, and opinions within the team. Select the option that best describes your feelings.
-* **What actions have you taken recently that promote diversity and inclusion** (9): This question is about specific actions you've taken to promote diversity and inclusion. Select all options that apply to your behavior.
-* **What is your suggestion to promote diversity and inclusion** (10): This is an opportunity to provide a specific idea or suggestion on how to improve diversity and inclusion.
-* **Have you experienced any negative or positive outcomes from diversity and inclusion actions** (11): This question is about any notable outcomes or events that you've experienced as a result of diversity and inclusion efforts.
-* **Additional comments** (12-17): These questions provide an open-ended space for you to elaborate on any of the previous questions or share any additional thoughts or concerns you may have. Please use these fields to provide any additional context or information that may be helpful in improving diversity and inclusion within the organization.
+## Before Publishing
+- **Anonymity must be real before you promise it.** The form collects no name, but free-text answers (job title plus detailed comments) can still identify someone in a small team. If you promise anonymity, use free text carefully, aggregate before sharing, and consider suppressing cells with very small counts in any breakdown.
+- **Demographics must be optional and meaningful.** Job level and tenure include "Prefer not to say" and every demographic is optional — keep them that way. Only collect the demographics you will actually use in reporting, and drop anything that is not needed.
+- **Treat this as an employment-sensitive survey.** Responses touch on experiences of unfair treatment and belonging, which can have legal and workplace-relations implications. Have HR review the wording and the reporting plan, and confirm there is a no-retaliation statement if the survey is ever distributed with names.
+- **Communicate how the results will be used and by whom.** State who sees the raw responses, whether results are shared organization-wide, and the retention period, before people fill it out.
+- **"Required" means required for everyone.** The six core questions are required of all respondents; the experience and comment questions are optional so people are not forced to disclose personal or potentially identifying experiences.

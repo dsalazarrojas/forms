@@ -1,108 +1,35 @@
 # Online Popularity Survey - Help Guide
+
 ## Purpose
-The Online Popularity Survey is a tool designed to collect user feedback and opinions on the online popularity of various products or services.
+
+This survey helps marketers and content teams understand what makes content, brands, and products popular online by asking consumers directly about their habits and preferences. It is filled out by social media users of any age who are willing to share how they use platforms, follow trends, and decide what to like or share. It collects usage frequency, platform choices, and opinions on what drives online popularity.
 
 ## How To Complete This Form
-To complete this form, simply follow the instructions below:
 
-1. Fill in the required information for each field according to the guidelines below.
+Read the intro note, then answer each question about your own behavior - there are no right or wrong answers. For the multi-select questions, choose every option that applies to you. Select the age range that matches you so responses can be grouped by audience segment. The email field is strictly optional and only for receiving a summary of the results; you can leave it blank and still submit.
 
 ## Field-by-Field Explanation
 
-* **Survey Questions (`survey_questions`):**
-	+ Label: survey_questions
-	+ Type: text
-	+ Description: Enter your thoughts on the online popularity of various products or services.
-* **Email (`email`):**
-	+ Label: email
-	+ Type: email
-	+ Description: Enter your email address to confirm your identity or to receive updates on the results of this survey.
-* **Phone (`phone`):**
-	+ Label: phone
-	+ Type: text
-	+ Description: Enter your phone number if you want to be contacted for further information.
-* **Select One (`select_one`):**
-	+ Label: select_one
-	+ Type: select_one
-	+ Description: Choose the option that best describes your opinion on the online popularity of various products or services.
-* **Select Multiple (`select_multiple`):**
-	+ Label: select_multiple
-	+ Type: select_multiple
-	+ Description: Choose all the options that apply to your opinion on the online popularity of various products or services.
-* **Date (`date`):**
-	+ Label: date
-	+ Type: date
-	+ Description: Enter a date if it is relevant to your opinion.
-* **Time (`time`):**
-	+ Label: time
-	+ Type: time
-	+ Description: Enter a time if it is relevant to your opinion.
-* **Note (`note`):**
-	+ Label: note
-	+ Type: note
-	+ Description: Add any additional notes or comments you have on the online popularity of various products or services.
-* **Email Confirmation (`email_confirmation`):**
-	+ Label: confirm_email
-	+ Type: email
-	+ Description: Re-enter your email address to confirm it.
-* **Phone Confirmation (`phone_confirmation`):**
-	+ Label: confirm_phone
-	+ Type: text
-	+ Description: Re-enter your phone number to confirm it.
-* **Select One Confirmation (`select_one_confirmation`):**
-	+ Label: confirm_select_one
-	+ Type: select_one
-	+ Description: Re-select the option that best describes your opinion on the online popularity of various products or services.
-* **Select Multiple Confirmation (`select_multiple_confirmation`):**
-	+ Label: confirm_select_multiple
-	+ Type: select_multiple
-	+ Description: Re-select all the options that apply to your opinion on the online popularity of various products or services.
-* **Date Confirmation (`date_confirmation`):**
-	+ Label: confirm_date
-	+ Type: date
-	+ Description: Re-enter a date if it is relevant to your opinion.
-* **Time Confirmation (`time_confirmation`):**
-	+ Label: confirm_time
-	+ Type: time
-	+ Description: Re-enter a time if it is relevant to your opinion.
-* **Note Confirmation (`note_confirmation`):**
-	+ Label: confirm_note
-	+ Type: note
-	+ Description: Re-add any additional notes or comments you have on the online popularity of various products or services.
-* **Select One Other (`select_one_other`):**
-	+ Label: select_one_other
-	+ Type: select_one
-	+ Description: Choose the option that best describes your other opinion on the online popularity of various products or services.
-* **Select Multiple Other (`select_multiple_other`):**
-	+ Label: select_multiple_other
-	+ Type: select_multiple
-	+ Description: Choose all the options that apply to your other opinion on the online popularity of various products or services.
-* **Date Other (`date_other`):**
-	+ Label: date_other
-	+ Type: date
-	+ Description: Enter a date if it is relevant to your other opinion.
-* **Time Other (`time_other`):**
-	+ Label: time_other
-	+ Type: time
-	+ Description: Enter a time if it is relevant to your other opinion.
-* **Note Other (`note_other`):**
-	+ Label: note_other
-	+ Type: note
-	+ Description: Add any additional notes or comments you have on the online popularity of various products or services.
-* **Email Other (`email_other`):**
-	+ Label: email_other
-	+ Type: email
-	+ Description: Enter your email address if it is relevant to your other opinion.
-* **Phone Other (`phone_other`):**
-	+ Label: phone_other
-	+ Type: text
-	+ Description: Enter your phone number if it is relevant to your other opinion.
-* **Select One Final (`select_one_final`):**
-	+ Label: select_one_final
-	+ Type: select_one
-	+ Description: Choose the option that best describes your final opinion on the online popularity of various products or services.
+- **About This Survey**: An intro note explaining the survey's purpose.
+- **How Often Do You Use Social Media?**: Your typical daily social media usage.
+- **Which Platforms Do You Use Regularly?**: Every platform you check or post to at least once a week.
+- **How Often Do You Follow Trending Topics?**: How closely you keep up with what is trending.
+- **What Makes Content Popular to You?**: The factors that make you engage with content.
+- **How Often Do You Share or Repost Content?**: How frequently you share posts, articles, or videos.
+- **Do You Follow Influencers or Creators?**: Whether you follow individual creators.
+- **What Makes a Brand or Product Popular Online?**: Your opinion on what drives product popularity.
+- **How Important Is an Online Presence to You?**: How much you value businesses having an online presence.
+- **Age Group**: Your age range, used for audience segmentation.
+- **Additional Comments**: Optional space for any further thoughts.
+- **Email (Optional)**: Only if you want the survey summary sent to you.
 
 ## Tips
-* Please take your time to fill out this form carefully and accurately.
-* If you have any questions or need further clarification on any field, please contact us.
-* Thank you for taking the time to participate in this survey. Your feedback is valuable to us!
+
+- Answer based on your actual habits rather than how you think you should use social media - accuracy matters more than what sounds good.
+- If you use a platform for work only, count it in the Platforms Used question since it still shapes what you encounter.
+- There is no need to re-enter your email anywhere; one optional entry at the end is all that is needed.
+- Feel free to add specific examples in the Additional Comments field, such as a brand you think does social media well.
+
+## Before Publishing
+
+Decide before publishing how the results will be used and who will have access to the raw responses. If you plan to email a summary to respondents, make the Email field a clear opt-in and use it only for that stated purpose, never for unrelated marketing. Since the survey asks for age and opinions rather than personal identifiers, keep the email optional to preserve anonymity for most respondents. Consider adding a brief privacy note on the published page stating how long responses are kept. Review the option lists against your research goals so each question produces data you can actually act on.

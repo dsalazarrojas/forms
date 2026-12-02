@@ -5,52 +5,52 @@ inputSchema:
     pages:
     - id: 1
       name: parent_name
-      label: parent_name
-      hint: null
+      label: Parent/Guardian Name
+      hint: Enter the full name of the parent or guardian who is authorizing the camper's participation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: parent_phone
-      label: parent_phone
-      hint: null
+      label: Parent/Guardian Phone
+      hint: Enter a phone number where the parent or guardian can be reached during camp hours.
       type: text
       options: []
       required: false
     - id: 3
       name: parent_email
-      label: parent_email
-      hint: null
+      label: Parent/Guardian Email
+      hint: Enter an email address for camp communications and emergency updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: participant_name
-      label: participant_name
-      hint: null
+      label: Camper Name
+      hint: Enter the full name of the camper attending the football camp.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: participant_dob
-      label: participant_dob
-      hint: null
+      label: Camper Date of Birth
+      hint: Select the camper's date of birth so we can confirm they are within the camp's age range.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: participant_gender
-      label: participant_gender
-      hint: null
+      label: Camper Gender
+      hint: Select the camper's gender as it appears on camp registration records.
       type: select_one
       options:
-      - male
-      - female
+      - Male
+      - Female
       required: false
     - id: 7
       name: participant_school
-      label: participant_school
-      hint: null
+      label: Camper School Type
+      hint: Select whether the camper attends a Public, Private, or Home School.
       type: select_one
       options:
       - Public
@@ -59,127 +59,127 @@ inputSchema:
       required: false
     - id: 8
       name: guardian_name
-      label: guardian_name
-      hint: null
+      label: Guardian Name
+      hint: If someone other than the parent is bringing the camper, enter that guardian's full name.
       type: text
       options: []
       required: false
     - id: 9
       name: guardian_phone
-      label: guardian_phone
-      hint: null
+      label: Guardian Phone
+      hint: Enter the phone number of the guardian who will be present with the camper.
       type: text
       options: []
       required: false
     - id: 10
       name: guardian_email
-      label: guardian_phone
-      hint: null
-      type: text
+      label: Guardian Email
+      hint: Enter the email address of the guardian if different from the parent's.
+      type: email
       options: []
       required: false
     - id: 11
       name: parent_address
-      label: parent_address
-      hint: null
+      label: Parent/Guardian Address
+      hint: Enter the street address where the parent or guardian can be reached.
       type: text
       options: []
       required: false
     - id: 12
       name: participant_medical_notes
-      label: participant_medical_notes
-      hint: null
+      label: Medical Notes
+      hint: Add any general medical notes the camp staff should be aware of.
       type: text
       options: []
       required: false
     - id: 13
       name: participant_medical_conditions
-      label: participant_medical_conditions
-      hint: null
+      label: Medical Conditions
+      hint: List any medical conditions the camp staff should know about, such as asthma or diabetes.
       type: text
       options: []
       required: false
     - id: 14
       name: participant_medical_allergies
-      label: participant_medical_allergies
-      hint: null
+      label: Allergies
+      hint: List any allergies — food, medication, or insect — the camp staff should know about.
       type: text
       options: []
       required: false
     - id: 15
       name: participant_medical_medications
-      label: participant_medical_medications
-      hint: null
+      label: Medications
+      hint: List any medications the camper takes and when they should be administered during camp hours.
       type: text
       options: []
       required: false
     - id: 16
       name: risk_acknowledgement
-      label: risk_acknowledgement
-      hint: null
+      label: Risk Acknowledgement
+      hint: By signing, you acknowledge that football camp involves physical activity with inherent risks, including injury, and you accept those risks.
       type: note
       options: []
       required: false
     - id: 17
       name: liability_waiver
-      label: liability_waiver
-      hint: null
+      label: Liability Waiver
+      hint: By signing, you release the camp organizers from liability for injuries sustained during normal camp activities, to the fullest extent permitted by law.
       type: note
       options: []
       required: false
     - id: 18
       name: camp_rules
-      label: camp_rules
-      hint: null
+      label: Camp Rules
+      hint: Please read the camp rules, including check-in and check-out procedures and equipment requirements.
       type: note
       options: []
       required: false
     - id: 19
       name: camp_code_of_conduct
-      label: camp_code_of_conduct
-      hint: null
+      label: Code of Conduct
+      hint: Please review the code of conduct for campers, including expectations for behavior toward coaches and other campers.
       type: note
       options: []
       required: false
     - id: 20
       name: participant_consent
-      label: participant_consent
-      hint: null
+      label: Participant Consent
+      hint: The camper confirms they understand the rules and agree to participate in the football camp.
       type: text
       options: []
-      required: false
+      required: true
     - id: 21
       name: parent_consent
-      label: parent_consent
-      hint: null
+      label: Parent/Guardian Consent
+      hint: The parent or guardian types their full name to confirm they have read and agree to the release, waiver, and camp rules above.
       type: text
       options: []
-      required: false
+      required: true
     - id: 22
       name: release_date
-      label: release_date
-      hint: null
+      label: Release Date
+      hint: Select today's date as the date this release form is signed.
       type: date
       options: []
-      required: false
+      required: true
     - id: 23
       name: camp_name
-      label: camp_name
-      hint: null
+      label: Camp Name
+      hint: Enter the name of the football camp, such as "Summer Skills Camp 2026".
       type: text
       options: []
-      required: false
+      required: true
     - id: 24
       name: camp_director
-      label: camp_director
-      hint: null
+      label: Camp Director
+      hint: Enter the name of the camp director responsible for this camp.
       type: text
       options: []
       required: false
     - id: 25
       name: camp_address
-      label: camp_address
-      hint: null
+      label: Camp Address
+      hint: Enter the address where the camp is held.
       type: text
       options: []
       required: false

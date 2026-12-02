@@ -1,61 +1,61 @@
 inputSchema:
   type: object
   properties:
-    title: Mental Health Team
+    title: Mental Health Appointment Intake Form
     pages:
     - id: 1
-      name: mental_health_team_form
-      label: What is your name
-      hint: null
+      name: client_name
+      label: What Is Your Full Name?
+      hint: Enter your full name as it appears on your identification documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: mental_health_team_form
-      label: What is your email
-      hint: null
+      name: client_email
+      label: What Is Your Email Address?
+      hint: Enter your email address so the care team can confirm your appointment.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: mental_health_team_form
-      label: What is your phone number
-      hint: null
+      name: client_phone
+      label: What Is Your Phone Number?
+      hint: Enter the phone number where the care team can reach you.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: mental_health_team_form
-      label: When is your appointment date
-      hint: null
+      name: appointment_date
+      label: What Is Your Appointment Date?
+      hint: Select the date of your scheduled appointment.
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: mental_health_team_form
-      label: What is your symptoms
-      hint: null
+      name: symptoms
+      label: What Are Your Current Symptoms?
+      hint: Describe the symptoms or concerns you are currently experiencing, in your own words.
       type: text
       options: []
       required: false
     - id: 6
-      name: mental_health_team_form
-      label: What is your medical history
-      hint: null
+      name: medical_history
+      label: What Is Your Relevant Medical History?
+      hint: Share any past mental health concerns, medical conditions, or treatments that may be relevant. Only share what you are comfortable with.
       type: text
       options: []
       required: false
     - id: 7
-      name: mental_health_team_form
-      label: What is your medications
-      hint: null
+      name: medications
+      label: What Medications Are You Currently Taking?
+      hint: List any current medications, including dosage and frequency, if you are comfortable sharing this information.
       type: text
       options: []
       required: false
     - id: 8
-      name: mental_health_team_form
-      label: What is your mental health provider
-      hint: null
+      name: mental_health_provider
+      label: Who Is Your Mental Health Provider?
+      hint: Enter the name of your current provider or clinic, if you have one.
       type: text
       options: []
       required: false

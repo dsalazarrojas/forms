@@ -4,61 +4,65 @@ inputSchema:
     title: Student Council Voting Survey
     pages:
     - id: 1
-      name: student_survey_form
-      label: What is your grade level?
-      hint: null
+      name: grade_level
+      label: What Is Your Grade Level?
+      hint: Select the grade you are currently in.
       type: select_one
       options:
-      - High
-      - Low
-      required: false
+      - Freshman
+      - Sophomore
+      - Junior
+      - Senior
+      - Other
+      required: true
     - id: 2
-      name: student_survey_form
-      label: What is your student status?
-      hint: null
+      name: student_status
+      label: What Is Your Student Status?
+      hint: Select the option that best describes your enrollment.
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Full-Time Student
+      - Part-Time Student
+      - Other
+      required: true
     - id: 3
-      name: candidate_survey_form
-      label: Which candidate would you like to vote for?
-      hint: null
-      type: select_multiple
+      name: vote
+      label: Who Are You Voting For in the Student Council Election?
+      hint: Choose one candidate. Your choice is kept confidential.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Candidate A
+      - Candidate B
+      - Candidate C
+      - I choose not to vote
+      required: true
     - id: 4
-      name: survey_survey_form
-      label: Do you support this candidate?
-      hint: null
+      name: candidate_support
+      label: Do You Support the Candidate You Selected?
+      hint: Answer yes or no. If you chose not to vote, select no.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 5
-      name: survey_survey_form
-      label: Why do you support this candidate?
-      hint: null
+      name: support_reason
+      label: Why Do You Support This Candidate?
+      hint: Optional. Share the main reasons for your choice so candidates know what students value.
       type: text
       options: []
       required: false
     - id: 6
-      name: survey_survey_form
-      label: Do you support this other candidate?
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: concern_reason
+      label: What Concerns Do You Have About This Candidate?
+      hint: Optional. Note any concerns so the council can address them.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: survey_survey_form
-      label: What is the reason you do not support this candidate?
-      hint: null
+      name: election_comments
+      label: Additional Comments About the Election
+      hint: Optional. Anything else you want the election organizers to know.
       type: text
       options: []
       required: false

@@ -1,60 +1,32 @@
-# video_game_quiz - Help Guide
+# Video Game Catalog Entry Form - Help Guide
+
 ## Purpose
-This form is designed to collect information about video games, including their genre, title, release date, developer, and other relevant details. This information will help in understanding gamer preferences and behavior.
+This form lets you add a video game to a shared catalog or collection database. Gamers, collectors, or catalog staff use it to record a game's metadata so the collection can be searched and organized by genre, platform, developer, and release date. The form collects the title, release date, genre, developer and publisher, platforms, player modes, language, age rating, price, and any catalog notes.
 
 ## How To Complete This Form
-1. Select the game genre from the options provided.
-2. Enter the game title.
-3. Enter the release date of the game.
-4. Select the game type (2D, 3D, puzzle, etc.).
-5. Choose the player type (solo, multi-player, online, offline).
-6. Select the player level (easy, medium, hard).
-7. Choose the game language (English, Japanese, French, etc.).
-8. Select the game platform (PC, Console, Mobile, Handheld).
-9. Enter the game publisher.
-10. Enter the game genre subcategory (optional).
-11. Select the game rating (ESRB, PEGI, USK).
-12. Choose the game age group (0-3, 4-6, 7-10, 11-13).
-13. Select the game category (Adventure, Strategy, Puzzle, etc.).
-14. Choose the player gender (Male, Female, Other).
-15. Select the game rating ages (E - 6, E10+ - 10, E11 - 11, etc.).
-16. Enter the player age (optional).
-17. Enter the game price range (10 - 50, 50 - 100, 100-500).
-18. Enter the minimum game price.
-19. Enter the maximum game price.
-20. Enter the game rating (optional).
-21. Enter the game language ID (optional).
-22. Enter the game platform ID (optional).
-23. Enter the game publisher ID (optional).
+To complete this form, follow these steps:
+
+1. Enter the game's full title as it appears on the box or store page.
+2. Add the release date if you know it, then select the genre and enter the developer and publisher.
+3. Mark every platform and player mode the game supports.
+4. Fill in the optional fields (difficulty, language, rating system, price) only when you have the information, then add any catalog notes before submitting.
 
 ## Field-by-Field Explanation
+* **Game Title**: (`game_title`, text, required): The full title of the game, exactly as shown on the box or store page.
+* **Release Date**: (`release_date`, date, optional): The release date in your region, if known. Leave blank rather than guessing.
+* **Genre**: (`genre`, single choice, required): The genre that best describes the game, such as Action, Role-Playing, or Strategy.
+* **Developer**: (`developer`, text, required): The studio that made the game.
+* **Publisher**: (`publisher`, text, optional): The company that released the game, if known.
+* **Platform**: (`platform`, multiple choice, required): Every platform the game is available on. Select all that apply.
+* **Player Mode**: (`player_mode`, multiple choice, required): How the game can be played, such as single-player, multi-player, or local co-op. Select all that apply.
+* **Difficulty Level**: (`difficulty_level`, single choice, optional): The game's typical difficulty, if you have played or reviewed it.
+* **Game Language**: (`game_language`, single choice, optional): The language the game is available in or best known for.
+* **Age Rating System**: (`age_rating_system`, single choice, optional): The rating system used for the game (ESRB, PEGI, USK, CERO), if applicable.
+* **Price (USD)**: (`price_usd`, number, optional): The typical retail price in US dollars, if known.
+* **Catalog Notes**: (`notes`, text, optional): Extra details worth recording, such as special editions, regional differences, or condition notes.
 
-* **Game Genre** (`game_genre`, `select_one`): Select the genre of the game (action, adventure, role-playing, etc.).
-* **Game Title** (`game_title`, `text`): Enter the title of the game.
-* **Release Date** (`release_date`, `date`): Enter the release date of the game.
-* **Developer** (`developer`, `text`): Enter the game developer's name.
-* **Game Type** (`game_type`, `select_multiple`): Select the type of game (2D, 3D, puzzle, etc.).
-* **Player Type** (`player_type`, `select_one`): Choose the player type (solo, multi-player, online, offline).
-* **Player Level** (`player_level`, `select_multiple`): Select the player level (easy, medium, hard).
-* **Game Language** (`game_language`, `select_one`): Choose the game language (English, Japanese, French, etc.).
-* **Game Platform** (`game_platform`, `select_multiple`): Select the game platform (PC, Console, Mobile, Handheld).
-* **Game Publisher** (`game_publisher`, `text`): Enter the game publisher's name.
-* **Game Genre Subcategory** (`game_genre_sub`, `text`): Enter the subcategory of the game genre (optional).
-* **Game Rating** (`game_rating`, `select_one`): Select the game rating (ESRB, PEGI, USK).
-* **Game Age Group** (`game_age_group`, `select_multiple`): Choose the game age group (0-3, 4-6, 7-10, 11-13).
-* **Game Category** (`game_category`, `select_multiple`): Select the game category (Adventure, Strategy, Puzzle, etc.).
-* **Player Gender** (`player_gender`, `select_one`): Choose the player gender (Male, Female, Other).
-* **Game Rating Ages** (`game_rating_ages`, `select_one`): Select the game rating ages (E - 6, E10+ - 10, E11 - 11, etc.).
-* **Player Age** (`player_age`, `number`): Enter the player age (optional).
-* **Game Price Range** (`game_price_range`, `select_multiple`): Select the game price range (10 - 50, 50 - 100, 100-500).
-* **Game Price Min** (`game_price_min`, `number`): Enter the minimum game price.
-* **Game Price Max** (`game_price_max`, `number`): Enter the maximum game price.
-* **Game Rating** (`game_rating`, `number`): Enter the game rating (optional).
-* **Game Language ID** (`game_language_id`, `text`): Enter the game language ID (optional).
-* **Game Platform ID** (`game_platform_id`, `text`): Enter the game platform ID (optional).
-* **Game Publisher ID** (`game_publisher_id`, `text`): Enter the game publisher ID (optional).
-
-## Tips
-* Please fill out the form carefully, ensuring that all fields are accurate.
-* If you're unsure about any field, use your best judgment or research the information.
-* You can use this form for market research, user profiling, or game cataloging purposes.
+## Before Publishing
+- This form collects factual game metadata, so encourage accurate entries: a release date or price typed from memory is often wrong, and an incomplete field beats an incorrect one.
+- Game titles, characters, and logos are the trademarks of their respective publishers. Keep this catalog clearly non-commercial and add a line stating you are not affiliated with or endorsed by any game company.
+- The form does not need to collect any personal data; keep it that way so the catalog stays easy to share and to comply with privacy expectations.
+- If prices are collected, state the currency clearly and decide whether they should reflect original retail price or current market value.

@@ -4,220 +4,97 @@ inputSchema:
     title: Eco Documentary Interview Consent Form
     pages:
     - id: 1
-      name: project_name
-      label: Project Name
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Enter your full name as the person being interviewed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: project_description
-      label: Project Description
-      hint: null
-      type: text
+      name: contact_email
+      label: Email
+      hint: Optional. Provide an email so the production team can reach you about the interview.
+      type: email
       options: []
       required: false
     - id: 3
-      name: project_location
-      label: Project Location
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Optional. Provide a phone number so the production team can reach you about the interview.
       type: text
       options: []
       required: false
     - id: 4
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: project_name
+      label: Documentary Project Name
+      hint: Optional. Enter the name of the documentary you are participating in, if you know it.
       type: text
       options: []
       required: false
     - id: 5
-      name: interview_details
-      label: Interview Details
-      hint: null
-      type: text
+      name: interview_date
+      label: Interview Date
+      hint: Enter the date the interview is scheduled to take place.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: interview_location
       label: Interview Location
-      hint: null
+      hint: Optional. Enter where the interview will be filmed.
       type: text
       options: []
       required: false
     - id: 7
-      name: interview_date
-      label: Interview Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: interview_time
-      label: Interview Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 9
       name: interview_duration
-      label: Interview Duration
-      hint: null
+      label: Expected Interview Length
+      hint: Optional. Enter the expected length of the interview in minutes.
       type: number
       options: []
       required: false
+    - id: 8
+      name: age_group
+      label: Age Group
+      hint: Choose the age group that applies to you so the production team can confirm the correct consent process.
+      type: select_one
+      options:
+      - Under 18
+      - 18 to 24
+      - 25 to 54
+      - 55 or older
+      required: true
+    - id: 9
+      name: guardian_consent
+      label: Parent or Guardian Consent
+      hint: Confirm who is giving consent for this interview.
+      type: select_one
+      options:
+      - I am 18 or older and give my own consent
+      - I am a parent or guardian giving consent for a participant under 18
+      required: true
     - id: 10
-      name: contact_consent
-      label: Contact Consent
-      hint: null
-      type: select_one
+      name: footage_use
+      label: How the Footage May Be Used
+      hint: Select all the ways the production team may use your interview footage.
+      type: select_multiple
       options:
-      - I am a minor (less than 18)
-      - I am 18-24
-      - I am 25-54
-      - I am 55+
-      required: false
+      - Broadcast on television
+      - Online streaming
+      - Social media
+      - Promotional or fundraising materials
+      - Educational or archival use
+      required: true
     - id: 11
-      name: project_terms
-      label: Project Terms
-      hint: null
-      type: select_multiple
-      options:
-      - Terms and Conditions
-      - Release Forms
-      - Model/Actor Release Form
-      - Location Release Form
-      required: false
+      name: participant_signature
+      label: Participant Name Acknowledgment
+      hint: Type your full name to confirm you have read and agree to the consent terms described in the help guide.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: date_signed
+      label: Date Signed
+      hint: Enter today's date, the date this consent is given.
+      type: date
       options: []
-      required: false
-    - id: 13
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: project_terms_2
-      label: Project Terms 2
-      hint: null
-      type: select_multiple
-      options:
-      - Terms and Conditions
-      - Release Forms
-      required: false
-    - id: 15
-      name: model_release
-      label: Model Release
-      hint: null
-      type: select_multiple
-      options:
-      - Model/Actor Release Form
-      - Location Release Form
-      required: false
-    - id: 16
-      name: consent_2
-      label: Consent 2
-      hint: null
-      type: select_multiple
-      options:
-      - I am 18-24
-      - I am 25-54
-      - I am 55+
-      required: false
-    - id: 17
-      name: contact_consent_2
-      label: Contact Consent 2
-      hint: null
-      type: select_one
-      options:
-      - I am 18-24
-      - I am 25-54
-      - I am 55+
-      required: false
-    - id: 18
-      name: contact_terms
-      label: Contact Terms
-      hint: null
-      type: select_multiple
-      options:
-      - Terms and Conditions
-      - Release Forms
-      required: false
-    - id: 19
-      name: contact_email_2
-      label: Contact Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 20
-      name: contact_phone_2
-      label: Contact Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: consent
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - I am a minor (less than 18)
-      - I am 18-24
-      - I am 25-54
-      - I am 55+
-      required: false
-    - id: 22
-      name: contact_consent_2
-      label: Contact Consent 2
-      hint: null
-      type: select_one
-      options:
-      - I am 18-24
-      - I am 25-54
-      - I am 55+
-      required: false
-    - id: 23
-      name: contact_terms_2
-      label: Contact Terms 2
-      hint: null
-      type: select_multiple
-      options:
-      - Terms and Conditions
-      - Release Forms
-      required: false
-    - id: 24
-      name: project_terms_3
-      label: Project Terms 3
-      hint: null
-      type: select_multiple
-      options:
-      - Terms and Conditions
-      - Release Forms
-      required: false
-    - id: 25
-      name: consent_2
-      label: Consent 2
-      hint: null
-      type: select_multiple
-      options:
-      - I am 18-24
-      - I am 25-54
-      - I am 55+
-      required: false
-    - id: 26
-      name: contact_terms_3
-      label: Contact Terms 3
-      hint: null
-      type: select_multiple
-      options:
-      - Terms and Conditions
-      - Release Forms
-      required: false
+      required: true

@@ -1,189 +1,139 @@
 inputSchema:
   type: object
   properties:
-    title: teaching_methods_quality_assessment_form
+    title: Teaching Methods Quality Assessment Form
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
-      type: note
+      name: course_name
+      label: Course Name
+      hint: Name of the course or class you are evaluating.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: teacher_name
-      label: teacher_name
-      hint: null
+      label: Teacher Name
+      hint: Name of the teacher whose teaching you are assessing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: teacher_id
-      label: teacher_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
-      name: teaching_method
-      label: teaching_method
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: teaching_method_1
-      label: teaching_method_1
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: teaching_method_2
-      label: teaching_method_2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 7
-      name: teaching_method_3
-      label: teaching_method_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: date
-      label: date
-      hint: null
+      name: evaluation_date
+      label: Evaluation Date
+      hint: Date you are completing this assessment.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: teaching_method_rating
+      label: Teaching Methods Rating
+      hint: Rate the overall quality of the teaching methods used.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 5
+      name: clarity_rating
+      label: Clarity of Explanations
+      hint: How clearly the teacher explained concepts and instructions.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 6
+      name: engagement_rating
+      label: Student Engagement
+      hint: How well the lessons held students' interest and participation.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 7
+      name: materials_rating
+      label: Quality of Teaching Materials
+      hint: How useful the handouts, slides, and resources were.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
+    - id: 8
+      name: pacing_rating
+      label: Pacing of the Lessons
+      hint: Whether the lessons moved at a pace that suited your learning.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 9
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: feedback_helpfulness
+      label: Feedback Helpfulness
+      hint: How helpful the teacher's feedback on your work was.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      required: true
     - id: 10
-      name: results
-      label: results
-      hint: null
-      type: number
+      name: strengths
+      label: What Worked Well?
+      hint: Describe the teaching approaches that worked well for you.
+      type: text
       options: []
       required: false
     - id: 11
-      name: results_over_time
-      label: results_over_time
-      hint: null
-      type: time
+      name: improvements
+      label: What Could Be Improved?
+      hint: Suggest specific changes that would improve the teaching.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: better_learning_experience
-      label: better_learning_experience
-      hint: null
+      name: overall_satisfaction
+      label: Overall Satisfaction
+      hint: Your overall satisfaction with the teaching in this course.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - Very Satisfied
+      - Somewhat Satisfied
+      - Not Satisfied
+      required: true
     - id: 13
-      name: better_learning_experience_2
-      label: better_learning_experience_2
-      hint: null
-      type: select_multiple
+      name: recommend
+      label: Would You Recommend This Course?
+      hint: Whether you would recommend this course to other students.
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: comments
-      label: comments
-      hint: null
-      type: text
+      name: reviewer_email
+      label: Your Email
+      hint: Optional email address if the instructor may contact you about your feedback.
+      type: email
       options: []
       required: false
     - id: 15
-      name: evaluation_comments
-      label: evaluation_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: overall_satisfaction
-      label: overall_satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Not Satisfied
-      required: false
-    - id: 17
-      name: overall_satisfaction_2
-      label: overall_satisfaction_2
-      hint: null
-      type: select_one
-      options:
-      - Very Satisfied
-      - Somewhat Satisfied
-      - Not Satisfied
-      required: false
-    - id: 18
-      name: teacher_comments
-      label: teacher_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: date_submitted
-      label: date_submitted
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 21
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
       name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: submit
-      label: submit
-      hint: null
+      label: Additional Comments
+      hint: Anything else you would like to share about the teaching.
       type: text
       options: []
       required: false

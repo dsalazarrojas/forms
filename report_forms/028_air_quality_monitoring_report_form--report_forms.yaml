@@ -62,14 +62,14 @@ inputSchema:
     - id: 8
       name: monitoring_period_start
       label: Monitoring Period Start
-      hint: Start date and time
+      hint: Start date of monitoring
       type: date
       options: []
       required: true
     - id: 9
       name: monitoring_period_end
       label: Monitoring Period End
-      hint: End date and time
+      hint: End date of monitoring
       type: date
       options: []
       required: true
@@ -223,11 +223,11 @@ inputSchema:
     - id: 26
       name: health_advisory
       label: Health Advisory Issued
-      hint: Was advisory issued
+      hint: Was an advisory issued
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Pending
       required: true
     - id: 27
@@ -272,8 +272,8 @@ inputSchema:
       hint: Are there supporting documents
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 32
       name: reviewer_name

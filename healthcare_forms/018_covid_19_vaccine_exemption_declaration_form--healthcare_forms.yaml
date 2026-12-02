@@ -4,183 +4,112 @@ inputSchema:
     title: Covid 19 Vaccine Exemption Declaration Form
     pages:
     - id: 1
-      name: patient_information
-      label: Patient Information
-      hint: null
+      name: patient_name
+      label: Patient Full Name
+      hint: The full legal name of the person requesting the exemption.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason_for_exemption
-      label: Reason For Exemption
-      hint: null
+      name: patient_dob
+      label: Date of Birth
+      hint: Used to identify the patient's record.
+      type: date
+      options: []
+      required: true
+    - id: 3
+      name: patient_phone
+      label: Phone Number
+      hint: Best number to reach you about this declaration.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: exemption_status
-      label: Exemption Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: false
     - id: 4
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
+      name: patient_email
+      label: Email Address
+      hint: Where you want any correspondence about this declaration sent.
+      type: email
       options: []
       required: false
     - id: 5
-      name: contact_information
-      label: Contact Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: exemption_basis
+      label: Basis of the Exemption Request
+      hint: Select the reason this exemption is being requested.
+      type: select_one
+      options:
+      - medical contraindication
+      - religious belief
+      - personal or philosophical belief
+      - other
+      required: true
     - id: 6
-      name: patient_phone
-      label: Patient Phone
-      hint: null
-      type: text
+      name: exemption_reason
+      label: Reason for the Exemption
+      hint: Describe in your own words why you are requesting the exemption.
+      type: textarea
       options: []
-      required: false
+      required: true
     - id: 7
-      name: doctor_signature
-      label: Doctor Signature
-      hint: null
-      type: date
+      name: supporting_documentation
+      label: Supporting Documentation
+      hint: List any documents you are providing to support this request (e.g., a clinician's letter or medical records).
+      type: text
       options: []
       required: false
     - id: 8
-      name: date_signed
-      label: Date Signed
-      hint: null
-      type: time
+      name: medical_assessor_name
+      label: Assessing Clinician Name
+      hint: If a clinician assessed this request, enter their name. Leave blank if this does not apply.
+      type: text
       options: []
       required: false
     - id: 9
-      name: date_completed
-      label: Date Completed
-      hint: null
-      type: date
+      name: medical_assessor_license
+      label: Clinician License or Registration Number
+      hint: The clinician's professional license or registration number, if one was involved.
+      type: text
       options: []
       required: false
     - id: 10
-      name: time_completed
-      label: Time Completed
-      hint: null
-      type: time
+      name: medical_assessor_contact
+      label: Clinician Contact Information
+      hint: Phone or email where the assessing clinician can be reached for verification.
+      type: text
       options: []
       required: false
     - id: 11
-      name: patient_signature
-      label: Patient Signature
-      hint: null
+      name: assessment_date
+      label: Date of Clinical Assessment
+      hint: The date the clinician assessed the request, if applicable.
       type: date
       options: []
       required: false
     - id: 12
-      name: assessor_signature
-      label: Assessor Signature
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      name: declaration_statement
+      label: Declaration Statement
+      hint: "Confirm you understand and agree to the declaration: the information you provided is true and accurate to the best of your knowledge."
+      type: textarea
+      options: []
+      required: true
     - id: 13
-      name: completed_by
-      label: Completed By
-      hint: null
+      name: review_acknowledgement
+      label: Acknowledgement That Exemption Is Not Guaranteed
+      hint: "Confirm you understand this form is a request and does not itself approve an exemption."
+      type: select_one
+      options:
+      - "Yes, I understand submitting this form does not guarantee approval"
+      required: true
+    - id: 14
+      name: signature
+      label: Signature (Type Full Name)
+      hint: Type your full name as your electronic signature.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: date_completed_by
-      label: Date Completed By
-      hint: null
+      required: true
+    - id: 15
+      name: signature_date
+      label: Date Signed
+      hint: Today's date, when this declaration is signed.
       type: date
       options: []
-      required: false
-    - id: 15
-      name: time_completed_by
-      label: Time Completed By
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: doctor
-      label: Doctor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: doctor_phone
-      label: Doctor Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: doctor_signature
-      label: Doctor Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: assessor
-      label: Assessor
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: assessor_phone
-      label: Assessor Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: assessor_signature
-      label: Assessor Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_practitioner
-      label: Medical Practitioner
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: medical_practitioner_phone
-      label: Medical Practitioner Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: medical_practitioner_signature
-      label: Medical Practitioner Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: patient
-      label: Patient
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -5,190 +16,192 @@ inputSchema:
     pages:
     - id: 1
       name: mask_type
-      label: mask_type
-      hint: null
+      label: Mask Type
+      hint: Choose the style of mask you want to order.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Reusable cloth mask
+      - Disposable mask
+      - KN95-style mask
+      - N95-style mask
+      - Neck gaiter
+      - Custom or other
+      required: true
     - id: 2
-      name: face_shape
-      label: face_shape
-      hint: null
-      type: select_multiple
+      name: mask_size
+      label: Mask Size
+      hint: Select the size that will fit the wearer best.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Small or Child
+      - Medium
+      - Large or XL
+      - One size fits most
+      required: true
     - id: 3
-      name: face_shape_id
-      label: face_id
-      hint: null
+      name: quantity
+      label: Quantity
+      hint: Enter how many masks you want to order.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: mask_size
-      label: mask_size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: color_preference
+      label: Color Preference
+      hint: Enter any preferred colors (for example, black, navy, or a pattern).
+      type: text
+      options: []
       required: false
     - id: 5
-      name: face_mask_size_id
-      label: face_mask_size_id
-      hint: null
-      type: number
-      options: []
+      name: material_preference
+      label: Material Preference
+      hint: Choose the fabric or material you prefer.
+      type: select_one
+      options:
+      - Cotton
+      - Cotton-blend
+      - Moisture-wicking
+      - Breathable mesh
+      - No preference
       required: false
     - id: 6
-      name: quantity
-      label: quantity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: order_type
-      label: order_type
-      hint: null
+      name: custom_print
+      label: Custom Print or Logo?
+      hint: Let us know if you want a custom print, logo, or design on the masks.
       type: select_one
       options:
       - 'Yes'
       - 'No'
+      required: true
+    - id: 7
+      name: print_details
+      label: Custom Print Details
+      hint: Describe the design, logo, or text you want printed, or upload a reference.
+      type: text
+      options: []
       required: false
     - id: 8
-      name: shipping
-      label: shipping
-      hint: null
+      name: personalization
+      label: Name or Initials
+      hint: Enter the name or initials you want printed on each mask, if any.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: nose_wire
+      label: Adjustable Nose Wire?
+      hint: Indicate whether you want an adjustable nose bridge for a better fit.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 9
-      name: customer_name
-      label: customer_name
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 10
-      name: customer_email
-      label: customer_email
-      hint: null
-      type: email
-      options: []
+      name: strap_preference
+      label: Strap Preference
+      hint: Choose the strap style that is most comfortable for you.
+      type: select_one
+      options:
+      - Standard elastic ear loops
+      - Adjustable ear loops
+      - Headband style
       required: false
     - id: 11
-      name: customer_phone
-      label: customer_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: intended_use
+      label: Intended Use
+      hint: Tell us how you plan to use the masks so we can suggest the right fit.
+      type: select_one
+      options:
+      - Everyday wear
+      - Work
+      - Outdoor activity
+      - Medical or workplace requirement
+      required: true
     - id: 12
-      name: order_comments
-      label: order_comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: order_type
+      label: Order Type
+      hint: Choose whether this is a new order or a reorder of a previous purchase.
+      type: select_one
+      options:
+      - New order
+      - Reorder
+      required: true
     - id: 13
-      name: customer_address
-      label: customer_address
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: shipping_required
+      label: Do You Need This Shipped?
+      hint: Choose whether the masks should be shipped or picked up.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 14
-      name: customer_zip
-      label: customer_zip
-      hint: null
+      name: customer_name
+      label: Customer Name
+      hint: Enter the name of the person placing the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: customer_city
-      label: customer_city
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: customer_country
-      label: customer_country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_state
-      label: customer_state
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_state_ab
-      label: customer_state_ab
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: customer_zip_ab
-      label: customer_zip_ab
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: customer_phone
-      label: customer_phone_ab
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
       name: customer_email
-      label: customer_email_ab
-      hint: null
+      label: Email Address
+      hint: Enter a valid email for order confirmation and updates.
       type: email
       options: []
-      required: false
+      required: true
+    - id: 16
+      name: customer_phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about the order.
+      type: text
+      options: []
+      required: true
+    - id: 17
+      name: shipping_address
+      label: Shipping Address
+      hint: Enter the street address where the masks should be delivered (if shipping).
+      type: text
+      options: []
+      required: true
+    - id: 18
+      name: shipping_city
+      label: City
+      hint: Enter the city for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 19
+      name: shipping_state
+      label: State or Province
+      hint: Enter the state or province for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 20
+      name: shipping_postal_code
+      label: Postal or ZIP Code
+      hint: Enter the postal or ZIP code for the shipping address.
+      type: text
+      options: []
+      required: true
+    - id: 21
+      name: shipping_country
+      label: Country
+      hint: Enter the country for the shipping address.
+      type: text
+      options: []
+      required: true
     - id: 22
-      name: order_comments_ab
-      label: order_comments_ab
-      hint: null
-      type: note
+      name: order_comments
+      label: Order Comments
+      hint: Add any additional instructions or notes about your order.
+      type: text
       options: []
       required: false
     - id: 23
-      name: customer_name
-      label: customer_name_ab
-      hint: null
+      name: order_confirmation
+      label: Order Confirmation
+      hint: Type your full name to confirm the order details are correct.
       type: text
       options: []
-      required: false
-    - id: 24
-      name: mask_type
-      label: mask_type_ab
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: face_shape
-      label: face_shape_ab
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true

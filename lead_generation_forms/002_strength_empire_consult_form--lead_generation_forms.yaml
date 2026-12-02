@@ -1,104 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: strength_empire_consult_form
+    title: Strength Empire Coaching Consultation Form
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Info
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your name so the coach can prepare for your consultation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: goal_obj
-      label: Goal Object
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: We will send your consultation confirmation and follow-up here.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: goal_scope
-      label: Goal Scope
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional. A number where we can reach you if scheduling changes.
       type: text
       options: []
       required: false
     - id: 4
-      name: goal_obj
-      label: How do you want to get started?
-      hint: null
-      type: select_multiple
-      options:
-      - get a plan
-      - get some help
-      - start small
-      required: false
-    - id: 5
-      name: goal_obj
-      label: Why do you want to get started with this goal?
-      hint: null
-      type: select_multiple
-      options:
-      - for personal reasons
-      - for professional reasons
-      - for financial reasons
-      required: false
-    - id: 6
-      name: goal_scope
-      label: Goal Scope
-      hint: null
-      type: select_one
-      options:
-      - short-term
-      - long-term
-      required: false
-    - id: 7
-      name: goal_scope
-      label: How long are you willing to work on your goals?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 8
-      name: email
-      label: Email
-      hint: example@example.com
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: phone
-      label: Phone
-      hint: 123-456-7890
+      name: main_goal
+      label: Your Main Goal
+      hint: Tell us what you want to achieve, such as building muscle, improving strength, or getting leaner.
       type: text
       options: []
+      required: true
+    - id: 5
+      name: goal_timeline
+      label: Goal Timeline
+      hint: Are you thinking short term or long term for this goal?
+      type: select_one
+      options:
+      - Short term
+      - Long term
+      required: true
+    - id: 6
+      name: how_get_started
+      label: How Do You Want to Get Started?
+      hint: Pick the option that sounds most like you.
+      type: select_multiple
+      options:
+      - Get a plan
+      - Get some help
+      - Start small
+      required: true
+    - id: 7
+      name: why_get_started
+      label: Why Do You Want to Get Started With This Goal?
+      hint: What is driving you to work toward this goal?
+      type: select_multiple
+      options:
+      - Personal reasons
+      - Professional reasons
+      - Financial reasons
+      required: true
+    - id: 8
+      name: commitment_time
+      label: How Long Are You Willing to Work on Your Goal?
+      hint: How many weeks or months you can realistically commit to coaching.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: current_experience
+      label: Current Training Experience
+      hint: How much experience you have with strength training.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
     - id: 10
-      name: lead_source
-      label: Lead Source
-      hint: null
+      name: weekly_availability
+      label: Typical Weekly Availability
+      hint: Days and times you are usually available to train or meet with your coach.
       type: text
       options: []
       required: false
     - id: 11
-      name: lead_info
-      label: Lead Info
-      hint: null
+      name: training_history
+      label: Training History or Injuries
+      hint: Anything the coach should know about past training, limitations, or injuries.
       type: text
       options: []
       required: false
     - id: 12
-      name: lead_info
-      label: More Lead Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: lead_comments
-      label: Lead Comments
-      hint: null
+      name: questions
+      label: Questions or Comments
+      hint: Anything you want to ask or mention before the consultation.
       type: text
       options: []
       required: false

@@ -4,225 +4,214 @@ inputSchema:
     title: University Research Program Referral Form
     pages:
     - id: 1
-      name: program_referral_form
-      label: Program Referral Form
-      hint: null
+      name: faculty_name
+      label: Faculty Name
+      hint: Enter the name of the faculty member or researcher you are referring.
       type: text
       options: []
       required: false
     - id: 2
-      name: faculty_name
-      label: Faculty Name
-      hint: null
+      name: faculty_title
+      label: Faculty Title
+      hint: Enter the faculty member's title, e.g. Professor, Associate Professor, or Research Fellow.
       type: text
       options: []
       required: false
     - id: 3
-      name: faculty_title
-      label: Faculty Title
-      hint: null
+      name: faculty_institution
+      label: Faculty Institution
+      hint: Enter the university or organization where the faculty member works.
       type: text
       options: []
       required: false
     - id: 4
-      name: faculty_institution
-      label: Faculty Institution
-      hint: null
+      name: faculty_department
+      label: Faculty Department
+      hint: Enter the department or research group the faculty member belongs to.
       type: text
       options: []
       required: false
     - id: 5
-      name: faculty_department
-      label: Faculty Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: faculty_email
       label: Faculty Email
-      hint: null
+      hint: Enter the faculty member's institutional email address.
       type: email
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: faculty_phone
       label: Faculty Phone
-      hint: null
+      hint: Enter a phone number where the faculty member can be reached, if available.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: department_name
+      label: Department Name
+      hint: Enter the name of the department hosting or leading the research.
       type: text
       options: []
       required: false
     - id: 8
-      name: department_name
-      label: Department Name
-      hint: null
+      name: department_institution
+      label: Department Institution
+      hint: Enter the institution that the department belongs to.
       type: text
       options: []
       required: false
     - id: 9
-      name: department_institution
-      label: Department Institution
-      hint: null
+      name: department_location
+      label: Department Location
+      hint: Enter the building or campus location of the department, if known.
       type: text
       options: []
       required: false
     - id: 10
-      name: department_department
-      label: Department Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: department_email
       label: Department Email
-      hint: null
+      hint: Enter the department's contact email address, if available.
       type: email
       options: []
       required: false
-    - id: 12
+    - id: 11
       name: department_phone
       label: Department Phone
-      hint: null
+      hint: Enter the department's contact phone number, if available.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: research_title
+      label: Research Title
+      hint: Enter a brief title for the research project.
       type: text
       options: []
       required: false
     - id: 13
-      name: research_title
-      label: Research Title
-      hint: null
+      name: research_summary
+      label: Research Summary
+      hint: Summarize the research project in a few sentences.
       type: text
       options: []
       required: false
     - id: 14
-      name: research_summary
-      label: Research Summary
-      hint: null
-      type: text
+      name: research_start_date
+      label: Research Start Date
+      hint: Enter the expected start date of the research project.
+      type: date
       options: []
       required: false
     - id: 15
-      name: research_start_date
-      label: Research Start Date
-      hint: null
+      name: research_end_date
+      label: Research End Date
+      hint: Enter the expected end date, if known.
       type: date
       options: []
       required: false
     - id: 16
-      name: research_end_date
-      label: Research End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
       name: research_status
       label: Research Status
-      hint: null
+      hint: Select whether the research project is currently active.
       type: select_one
       options:
       - Active
       - Inactive
       required: false
-    - id: 18
+    - id: 17
       name: research_category
       label: Research Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      hint: Enter the research area or discipline, e.g. biology, computer science, or economics.
+      type: text
+      options: []
       required: false
-    - id: 19
+    - id: 18
       name: research_location
       label: Research Location
-      hint: null
+      hint: Enter where the research will take place.
       type: text
+      options: []
+      required: false
+    - id: 19
+      name: research_budget
+      label: Research Budget
+      hint: Enter the total budget allocated for the research project, if known.
+      type: number
       options: []
       required: false
     - id: 20
-      name: research_budget
-      label: Research Budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
       name: research_funding_agency
       label: Research Funding Agency
-      hint: null
+      hint: Enter the agency or organization providing the funding.
       type: text
       options: []
       required: false
-    - id: 22
+    - id: 21
       name: research_funding_amount
       label: Research Funding Amount
-      hint: null
+      hint: Enter the amount of funding awarded, if known.
       type: number
       options: []
       required: false
-    - id: 23
+    - id: 22
       name: research_funding_notes
       label: Research Funding Notes
-      hint: null
+      hint: Add any notes about the funding, such as grant numbers or conditions.
+      type: text
+      options: []
+      required: false
+    - id: 23
+      name: research_collaborators
+      label: Research Collaborators
+      hint: List the names of any collaborators, or enter None.
       type: text
       options: []
       required: false
     - id: 24
-      name: research_collaborators
-      label: Research Collaborators
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
       name: submitter_name
       label: Submitter Name
-      hint: null
+      hint: Enter your full name as the person submitting the referral.
       type: text
       options: []
       required: true
-    - id: 26
+    - id: 25
       name: submitter_email
       label: Submitter Email
-      hint: null
+      hint: Enter your email address so we can follow up about the referral.
       type: email
       options: []
       required: false
-    - id: 27
+    - id: 26
       name: submitter_affiliation
       label: Submitter Affiliation
-      hint: null
+      hint: Enter your university or organization.
+      type: text
+      options: []
+      required: false
+    - id: 27
+      name: submitter_department
+      label: Submitter Department
+      hint: Enter your department.
       type: text
       options: []
       required: false
     - id: 28
-      name: submitter_department
-      label: Submitter Department
-      hint: null
+      name: submitter_phone
+      label: Submitter Phone
+      hint: Enter your phone number, if available.
       type: text
       options: []
       required: false
     - id: 29
-      name: submitter_phone
-      label: Submitter Phone
-      hint: null
+      name: submitter_title
+      label: Submitter Title
+      hint: Enter your title, e.g. Graduate Student, Research Assistant, or Faculty.
       type: text
       options: []
       required: false
     - id: 30
-      name: submitter_title
-      label: Submitter Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 31
       name: submitter_notes
       label: Submitter Notes
-      hint: null
+      hint: Add any additional notes about the referral.
       type: text
       options: []
       required: false

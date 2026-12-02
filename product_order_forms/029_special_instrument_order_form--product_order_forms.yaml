@@ -1,105 +1,102 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Special Instrument Order Form
     pages:
     - id: 1
-      name: customer_info
-      label: customer info
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Enter your full name for order confirmation and shipping.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: instrument_details
-      label: Instrument Details
-      hint: null
+      name: customer_email
+      label: Email Address
+      hint: Enter your email for order updates and receipt.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: customer_phone
+      label: Phone Number
+      hint: Enter a phone number where we can reach you about your order.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 4
       name: instrument_type
       label: Instrument Type
-      hint: null
+      hint: Select the type of instrument you want to order.
       type: select_one
       options:
       - Guitar
       - Bass
       - Ukulele
+      - Violin
+      - Other
       required: true
-    - id: 4
-      name: instrument_type_other
-      label: Other (please specify)
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 5
       name: instrument_name
-      label: Instrument Name
-      hint: null
+      label: Instrument Model or Name
+      hint: Enter the specific model, brand, or custom name of the instrument.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: delivery_details
-      label: Delivery Details
-      hint: null
+      name: customization_details
+      label: Customization Details
+      hint: Describe any custom finishes, engravings, setup, or modifications you need.
       type: text
       options: []
       required: false
     - id: 7
-      name: delivery_address
-      label: delivery address
-      hint: null
-      type: text
+      name: quantity
+      label: Quantity
+      hint: Enter how many units you want to order.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 8
-      name: shipping_details
-      label: Shipping Details
-      hint: null
+      name: delivery_address
+      label: Delivery Address
+      hint: Enter the full street address, city, and postal code for delivery.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
+      name: shipping_method
+      label: Preferred Shipping Method
+      hint: Select how you would like the instrument shipped.
+      type: select_one
+      options:
+      - Standard Shipping
+      - Expedited Shipping
+      - In-Store Pickup
+      required: true
+    - id: 10
       name: payment_method
       label: Payment Method
-      hint: null
-      type: select_multiple
+      hint: Select how you will pay for this order.
+      type: select_one
       options:
       - Credit Card
       - PayPal
+      - Bank Transfer
       required: true
-    - id: 10
-      name: upload_files
-      label: Upload files
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 11
-      name: upload_other_files
-      label: other files
-      hint: null
+      name: special_instructions
+      label: Special Instructions
+      hint: Add any delivery notes, gift messages, or additional requests.
       type: text
       options: []
       required: false
     - id: 12
-      name: file_uploads
-      label: File Uploads
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: order_agreement
+      label: I agree to the order and return terms
+      hint: Select Yes to confirm you have reviewed the pricing, lead time, and return policy.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true

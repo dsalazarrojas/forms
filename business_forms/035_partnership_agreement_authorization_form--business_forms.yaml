@@ -4,185 +4,134 @@ inputSchema:
     title: Partnership Agreement Authorization Form
     pages:
     - id: 1
-      name: agreement_name
-      label: Partnership Agreement Authorization Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
       name: business_name
       label: Business Name
-      hint: null
+      hint: Enter the legal name of the business entering the agreement.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: business_description
       label: Business Description
-      hint: null
+      hint: Describe what the business does and how the agreement fits into it.
       type: text
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: business_address
       label: Business Address
-      hint: null
+      hint: Enter the registered or principal address of the business.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 4
       name: business_email
       label: Business Email
-      hint: null
+      hint: Enter the business email address to be used for agreement correspondence.
       type: email
+      options: []
+      required: true
+    - id: 5
+      name: business_phone
+      label: Business Phone
+      hint: Enter a phone number where the business can be reached.
+      type: text
       options: []
       required: false
     - id: 6
-      name: business_phone
-      label: Business Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: partner_name
       label: Partner Name
-      hint: null
+      hint: Enter the full legal name of the partner or partner organization.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: partner_email
+      label: Partner Email
+      hint: Enter the email address where the partner should receive the agreement.
+      type: email
+      options: []
+      required: true
     - id: 8
-      name: partner_description
-      label: Partner Description
-      hint: null
+      name: partner_phone
+      label: Partner Phone
+      hint: Enter a phone number where the partner can be reached.
       type: text
       options: []
       required: false
     - id: 9
-      name: partner_address
-      label: Partner Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: partner_email
-      label: Partner Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: partner_phone
-      label: Partner Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: agreement_type
       label: Agreement Type
-      hint: null
+      hint: Select the type of agreement this form authorizes.
       type: select_one
       options:
       - Partnership Agreement
       - Shareholders Agreement
       - Joint Venture Agreement
       - Memorandum of Understanding
-      required: false
-    - id: 13
+      required: true
+    - id: 10
       name: agreement_date
       label: Agreement Date
-      hint: null
+      hint: Enter the date the agreement is dated.
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: agreement_start_date
+      label: Start Date
+      hint: Enter the date the agreement takes effect, if it is set.
       type: date
       options: []
       required: false
-    - id: 14
-      name: agreement_start_date
-      label: Start Date
-      hint: null
+    - id: 12
+      name: agreement_end_date
+      label: End Date
+      hint: Enter the date the agreement ends, if it has a fixed term.
       type: date
+      options: []
+      required: false
+    - id: 13
+      name: partner_contribution
+      label: Partner Contribution
+      hint: Describe the capital, assets, services, or other contributions the partner provides.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: partner_percentage
+      label: Partner Ownership Percentage
+      hint: Enter the ownership or profit share the partner holds, if it is defined by the agreement.
+      type: number
       options: []
       required: false
     - id: 15
-      name: agreement_end_date
-      label: End Date
-      hint: null
-      type: date
+      name: contribution_value
+      label: Contribution Value
+      hint: Enter the estimated monetary value of the partner's contribution, if it is known.
+      type: number
       options: []
       required: false
     - id: 16
+      name: authorization
+      label: Authorization to Sign
+      hint: Confirm that the person signing is authorized to execute this agreement on behalf of their business.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 17
+      name: signature
+      label: Signature
+      hint: Sign to confirm this form is an accurate record of the authorization granted.
+      type: text
+      options: []
+      required: true
+    - id: 18
       name: signature_date
       label: Signature Date
-      hint: null
+      hint: Enter today's date.
       type: date
       options: []
-      required: false
-    - id: 17
-      name: review_date
-      label: Review Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: approval_date
-      label: Approval Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: agreement_status
-      label: Agreement Status
-      hint: null
-      type: select_multiple
-      options:
-      - Draft
-      - Active
-      - Inactive
-      - Expired
-      required: false
-    - id: 20
-      name: agreement_version
-      label: Agreement Version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: agreement_number
-      label: Agreement Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: partner_percentage
-      label: Partner Percentage
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: partner_value
-      label: Partner Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: partner_contribution
-      label: Partner Contribution
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: partner_terminated_date
-      label: Terminated Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true

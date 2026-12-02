@@ -1,88 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: naturalization_program_support_donation_form
+    title: Naturalization Program Support Donation
     pages:
     - id: 1
       name: donor_info
-      label: donor_info
-      hint: null
+      label: Full Name
+      hint: Your name as it should appear on the donation receipt.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: donation_amount
-      label: donation_amount
-      hint: null
+      label: Donation Amount
+      hint: Your gift in US dollars (numbers only).
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: donation_date
-      label: donation_date
-      hint: null
+      label: Donation Date
+      hint: The date your gift takes effect - usually today.
       type: date
       options: []
       required: false
     - id: 4
       name: donation_note
-      label: donation_note
-      hint: null
+      label: Donation Note
+      hint: Optional dedication or message, such as giving in honor of a new citizen.
       type: note
       options: []
       required: false
     - id: 5
       name: donor_organization
-      label: donor_organization
-      hint: null
+      label: Organization (if applicable)
+      hint: Only if you are giving on behalf of a company, foundation, or community group.
       type: text
       options: []
       required: false
     - id: 6
       name: contact_info
-      label: contact_info
-      hint: null
+      label: Phone Number
+      hint: Optional - so we can call you about your gift or program updates.
       type: text
       options: []
       required: false
     - id: 7
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where we will send your receipt and program impact updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 8
       name: donation_frequency
-      label: donation_frequency
-      hint: null
+      label: Donation Frequency
+      hint: How often you would like this gift to repeat.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - One-time
+      - Monthly
+      - Quarterly
+      - Annually
       required: true
     - id: 9
       name: donor_type
-      label: donor_type
-      hint: null
+      label: Donor Type
+      hint: Select all that describe who is giving.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Individual
+      - Family foundation
+      - Corporation
+      - Nonprofit organization
+      - Small business
       required: true
     - id: 10
       name: payment_gateway
-      label: payment_gateway
-      hint: null
+      label: Payment Method
+      hint: How you would like to complete your donation.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Credit Card
+      - PayPal
+      - Stripe
+      - Bank Transfer
       required: true
     - id: 11
       name: custom_fields
-      label: custom_fields
-      hint: null
+      label: Additional Details
+      hint: Anything else you would like us to know about your gift.
       type: text
       options: []
       required: false

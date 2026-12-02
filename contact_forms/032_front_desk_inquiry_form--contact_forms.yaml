@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: front_desk_inquiry_form
+    title: Hotel Front Desk Inquiry Form
     pages:
     - id: 1
       name: stay_length
-      label: Stay length
-      hint: null
+      label: Length of Stay (Nights)
+      hint: How many nights you're staying, or plan to stay; enter 0 if you're asking about a future booking.
       type: number
       options: []
       required: true
     - id: 2
       name: services
-      label: Which services can we help you with?
-      hint: null
+      label: Which Service Can We Help With?
+      hint: Pick the department best able to answer your question.
       type: select_one
       options:
       - Hotel Front Desk
@@ -24,8 +24,8 @@ inputSchema:
       required: true
     - id: 3
       name: inquiry_type
-      label: What type of inquiry is this?
-      hint: null
+      label: Inquiry Type
+      hint: Categorizing your request gets it to the right team faster.
       type: select_one
       options:
       - General Inquiry
@@ -36,22 +36,22 @@ inputSchema:
       required: true
     - id: 4
       name: inquiry_details
-      label: Inquiry details
-      hint: null
+      label: Inquiry Details
+      hint: Describe exactly what you need — include your room number and any relevant dates or times.
       type: text
       options: []
       required: true
     - id: 5
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Optional — for questions we can resolve faster with a quick call.
       type: text
       options: []
       required: false
     - id: 6
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where we send the response to your inquiry.
       type: email
       options: []
       required: true

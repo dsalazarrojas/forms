@@ -1,84 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: service_cancellation_request_form
+    title: Service Cancellation Request
     pages:
     - id: 1
-      name: customer_request
-      label: Request from customer
-      hint: null
+      name: account_holder_name
+      label: Account Holder Name
+      hint: Enter the full name on the account as it appears in your records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason_for_cancellation
-      label: reason for cancellation
-      hint: null
+      name: account_number
+      label: Account or Service ID
+      hint: Enter the account number, membership ID, or service identifier you want to cancel.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: service_details
-      label: Service details
-      hint: null
+      name: service_to_cancel
+      label: Service to Cancel
+      hint: Describe the specific service, subscription, or plan you are requesting to cancel.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: cancellation_date
-      label: Cancellation date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: reason_for_cancellation
+      label: Reason for Cancellation
+      hint: Briefly explain why you are cancelling — for example, no longer needed, cost, or switching providers.
+      type: select_one
+      options:
+      - No longer needed
+      - Cost or pricing
+      - Switching to another provider
+      - Service quality issue
+      - Moving or relocation
+      - Other
+      required: true
     - id: 5
-      name: expected_cancellation_date
-      label: Expected cancellation date
-      hint: null
-      type: date
+      name: reason_details
+      label: Additional Details
+      hint: If you selected Other or want to add context, provide more detail here.
+      type: text
       options: []
       required: false
     - id: 6
-      name: contact_person
-      label: Contact person
-      hint: null
-      type: text
+      name: cancellation_date
+      label: Requested Cancellation Date
+      hint: Select the date you want the cancellation to take effect.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: contact_phone
-      label: Contact phone
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where confirmation of the cancellation should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 8
-      name: note
-      label: Note
-      hint: null
-      type: note
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where you can be reached about this request.
+      type: text
       options: []
       required: false
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: Choose how you would like to receive confirmation.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either email or phone
       required: false
     - id: 10
       name: confirm_cancellation
-      label: Confirm cancellation
-      hint: null
+      label: I confirm I want to cancel the service described above
+      hint: Select Yes to confirm this is an intentional cancellation request.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
     - id: 11
-      name: confirm_cancellation_reason
-      label: Confirm cancellation reason
-      hint: null
-      type: text
+      name: acknowledgement
+      label: Cancellation Acknowledgement
+      hint: Submitting this form requests cancellation; it does not guarantee immediate termination. You will receive a confirmation once processed.
+      type: note
       options: []
       required: false

@@ -1,23 +1,25 @@
-# project_timeline_overview_form - Help Guide
+# Project Timeline Overview - Help Guide
 ## Purpose
-The "project_timeline_overview_form" form is used to provide an overview of projects, collecting essential information about project details, milestones, deadlines, and other important project aspects.
+This form captures a high-level timeline for a project, including its goals, key milestones, and planned dates. It is used by project managers, team leads, and stakeholders to align on what will be delivered and when. Each submission provides a snapshot that can be shared for planning and status review.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Ensure you have all necessary information about the project.
-2. Fill out the form completely and accurately.
-3. Review each field carefully to ensure you are providing the correct information.
+Enter the project name, a brief description, and the manager responsible, then set the start and deadline dates. Select the milestones that apply and the current status, and add any notes about dependencies or risks that affect timing.
 
 ## Field-by-Field Explanation
+* **Project Name** (Text, required): Name of the project.
+* **Project Description** (Text, required): Goals and scope of the project.
+* **Project Manager** (Text, required): Person accountable for the timeline.
+* **Contact Email** (Email, required): Best contact for timeline questions.
+* **Contact Phone** (Text, optional): Number for urgent follow-up.
+* **Start Date** (Date, required): Planned start date.
+* **Deadline** (Date, required): Planned completion date.
+* **Key Milestones** (Select Multiple, optional): Phases that apply to this project.
+* **Current Status** (Select One, optional): Where the project stands today.
+* **Additional Notes** (Note, optional): Dependencies, risks, or other context.
 
-* **Project Details** (`project_details`): Enter a brief description of the project, including its name, objectives, and scope. This field is a required field and should be filled out carefully.
-* **Milestones** (`milestones`): Select all relevant milestones for the project from the provided options. This field is used to track project progress and deadlines. You can select multiple options.
-* **Deadline** (`deadline`): Enter the project's deadline date. This field is required and should be filled out accurately.
-* **Project Manager** (`project_manager`): Enter the name of the person responsible for managing the project. This field is required and should be filled out with the correct information.
-* **Description** (`description`): Briefly describe the project. This field is required and should be filled out accurately.
-* **Start Time** (`start_time`): Enter the project's start time. This field is required and should be filled out accurately.
-* **End Time** (`end_time`): Enter the project's end time. This field is required and should be filled out accurately.
-* **Notes** (`notes`): Enter any additional information about the project, such as comments or observations. This field is optional but can be useful for project team members to share important details.
-* **Email** (`email`): Enter the contact email of the project manager or team members. This field is required and should be filled out accurately.
-* **Phone** (`phone`): Enter the phone number of the project manager or team members. This field is optional but can be useful for project team members to contact each other.
+## Tips
+* Keep the description focused on outcomes and scope rather than task lists — detailed schedules belong in your project plan.
+* Choose only the milestones that are meaningful for this project; an overview with every phase checked is harder to scan.
+
+## Before Publishing
+Confirm that the milestone and status options match your team's actual project lifecycle so submissions map cleanly to your tracking tool. Make clear who can update the timeline after submission and how deadline changes are communicated. This overview is a planning aid and does not replace a detailed schedule or imply committed delivery dates on its own.

@@ -1,89 +1,101 @@
 inputSchema:
   type: object
   properties:
-    title: secure_your_strategy_consultation
+    title: Strategy Consultation Booking Request
     pages:
     - id: 1
-      name: consultant_details
-      label: Consultant Details
-      hint: null
+      name: full_name
+      label: Your Full Name
+      hint: Enter your full name for the consultation booking
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: consultant_details_email
-      label: Email
-      hint: null
+      name: email
+      label: Email Address
+      hint: Enter the email where confirmation and meeting details should be sent
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: consultant_details_phone
-      label: Phone
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Optional number for scheduling updates or video-call troubleshooting
       type: text
       options: []
       required: false
     - id: 4
-      name: lead_details
-      label: Lead Details
-      hint: null
+      name: company_name
+      label: Company or Organization
+      hint: Enter your company name, or Individual if not booking on behalf of a company
       type: text
       options: []
       required: false
     - id: 5
-      name: lead_details_lead_name
-      label: Lead Name
-      hint: null
+      name: role
+      label: Your Role
+      hint: Example Founder, Marketing Manager, Operations Lead
       type: text
       options: []
       required: false
     - id: 6
-      name: lead_details_company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consultation_topic
+      label: Consultation Topic
+      hint: Select the area you would most like to discuss
+      type: select_one
+      options:
+      - Business Strategy
+      - Marketing and Growth
+      - Operations
+      - Other
+      required: true
     - id: 7
-      name: lead_details_contact_info
-      label: Contact Info
-      hint: null
+      name: goals
+      label: What Do You Hope to Achieve?
+      hint: Briefly describe your main goals or questions for the session
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: lead_details_notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: appointment_details
-      label: Appointment Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: appointment_details_appointment_date
-      label: Appointment Date
-      hint: null
+      name: preferred_date
+      label: Preferred Date
+      hint: Select your first-choice date for the consultation
       type: date
+      options: []
+      required: true
+    - id: 9
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred time; final time will be confirmed by email
+      type: time
+      options: []
+      required: true
+    - id: 10
+      name: timezone
+      label: Time Zone
+      hint: Enter your time zone so we can avoid scheduling confusion
+      type: text
       options: []
       required: false
     - id: 11
-      name: appointment_details_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      name: meeting_preference
+      label: Meeting Preference
+      hint: Select how you would like to meet
+      type: select_one
+      options:
+      - Video Call
+      - Phone Call
+      - In Person
+      required: true
     - id: 12
-      name: appointment_details_location
-      label: Location
-      hint: null
-      type: text
-      options: []
+      name: referral_source
+      label: How Did You Hear About Us?
+      hint: Select the option that best describes how you found this service
+      type: select_one
+      options:
+      - Referral
+      - Website or Search
+      - Social Media
+      - Previous Client
+      - Other
       required: false

@@ -4,196 +4,124 @@ inputSchema:
     title: Digital Humanities Collaboration Registration
     pages:
     - id: 1
-      name: workshop_title
-      label: Workshop Title
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name, as you want it listed for the workshop.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: role
-      label: role
-      hint: null
-      type: select_one
-      options:
-      - Director
-      - Manager
-      - Team Member
-      required: false
-    - id: 4
-      name: research_interests
-      label: Research Interests
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: collaboration_preferences
-      label: Collaboration Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: Email address for the workshop confirmation and follow-up materials.
       type: email
       options: []
-      required: false
-    - id: 7
-      name: email_hint
-      label: Contact Email
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 3
       name: phone
       label: Phone Number
-      hint: null
+      hint: Phone number in case the organizers need to reach you on the day.
       type: text
       options: []
       required: false
-    - id: 9
-      name: collaboration_preferences_hint
-      label: Collaboration Preferences Hint
-      hint: null
+    - id: 4
+      name: affiliation
+      label: Institution or Organization
+      hint: Your university, research lab, library, or organization.
       type: text
       options: []
-      required: false
-    - id: 10
-      name: workshop_date
-      label: Workshop Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: workshop_time
-      label: Workshop Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: workshop_location
-      label: Workshop Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: workshop_durations
-      label: Workshop Duration
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: workshop_capacity
-      label: Workshop Capacity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: participant_details
-      label: Participant Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: research_partners
-      label: Research Partners
-      hint: null
+      required: true
+    - id: 5
+      name: role
+      label: Your Role
+      hint: Choose the role that best describes you.
       type: select_one
       options:
-      - Lab
-      - Center
-      - Network
-      required: false
-    - id: 17
+      - Faculty or Researcher
+      - Graduate Student
+      - PhD Candidate
+      - Postdoctoral Researcher
+      - Librarian or Archivist
+      - Research Staff
+      - Digital Humanities Practitioner
+      - Other
+      required: true
+    - id: 6
       name: research_focus
       label: Research Focus
-      hint: null
+      hint: The broad area of your research work.
       type: select_one
       options:
       - Humanities
       - Social Sciences
       - Natural Sciences
+      - Interdisciplinary
       required: false
-    - id: 18
-      name: research_objectives
-      label: Research Objectives
-      hint: null
+    - id: 7
+      name: research_interests
+      label: Research Interests
+      hint: Briefly describe your research interests and why this collaboration is relevant to you.
+      type: note
+      options: []
+      required: true
+    - id: 8
+      name: workshop_date
+      label: Workshop Date
+      hint: The date of the workshop you are registering for.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: workshop_time
+      label: Workshop Time
+      hint: The start time of the workshop.
+      type: time
+      options: []
+      required: true
+    - id: 10
+      name: workshop_location
+      label: Workshop Location
+      hint: Where the workshop will take place, including room or venue if known.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: collaboration_preferences
+      label: How Would You Like to Collaborate?
+      hint: Select the ways you want to take part in the collaboration.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Join a working group
+      - Present my research
+      - Share datasets or tools
+      - Contribute to a joint publication
+      - Mentoring or peer feedback
+      - Not sure yet
+      required: true
+    - id: 12
+      name: participation_contribution
+      label: What Could You Contribute?
+      hint: Select what you could bring to the collaboration.
+      type: select_multiple
+      options:
+      - Data and datasets
+      - Code and tools
+      - Writing and editing
+      - Teaching and workshops
+      - Project management
+      - Fundraising or outreach
       required: false
-    - id: 19
-      name: participant_requirements
-      label: Participant Requirements
-      hint: null
+    - id: 13
+      name: dietary_or_access_needs
+      label: Dietary or Access Needs
+      hint: Any dietary requirements or access needs the organizers should know about.
       type: text
       options: []
       required: false
-    - id: 20
-      name: workshop_outcomes
-      label: Workshop Outcomes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: workshop_evaluations
-      label: Workshop Evaluations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: participant_contribution
-      label: Participant Contribution
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: workshop_fees
-      label: Workshop Fees
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: workshop_notes
-      label: Workshop Notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: workshop_follow_up
-      label: Follow-up Information
-      hint: null
-      type: text
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the organizers should know before the workshop.
+      type: note
       options: []
       required: false

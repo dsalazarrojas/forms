@@ -1,87 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: event-table-setup-checklist
+    title: Event Table Setup Checklist
     pages:
     - id: 1
-      name: event_table_setup_checklist_page_1
-      label: event-table-setup-checklist-page-1
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: Enter the name of the event being prepared.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: tables_and_chairs_form_1
-      label: tables-and-chairs
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: tables_and_chairs_form_2
-      label: chairs
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: audio_visuals_form
-      label: audio-visuals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: power_form
-      label: power
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: tables_and_chairs_form_3
-      label: table-settings
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: event_stage_form
-      label: event-stage
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: event_stage_form
-      label: stage-setting
-      hint: null
-      type: text
+      name: event_date
+      label: Event Date
+      hint: Enter the date the event takes place.
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: tables_set
+      label: Tables Set Up
+      hint: Confirm the required tables are in place and stable.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 4
+      name: chairs_arranged
+      label: Chairs Arranged
+      hint: Confirm the chairs are arranged to match the seating plan.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 5
+      name: table_settings
+      label: Table Settings Complete
+      hint: Confirm linens, place settings, and signage are ready.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 6
+      name: audio_visuals
+      label: Audio-Visual Equipment Working
+      hint: Confirm projectors, speakers, and microphones are tested.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: power_outlets
+      label: Power Outlets Available
+      hint: Confirm power is available at each station that needs it.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: stage_setup
+      label: Stage Set Up
+      hint: Confirm the stage, podium, and backdrop are ready.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: power_form
-      label: power-outlet
-      hint: null
+      name: setup_notes
+      label: Setup Notes
+      hint: Optional. Note anything still outstanding or unusual about the setup.
       type: text
       options: []
       required: false
     - id: 10
-      name: power_form
-      label: power-outlet-2
-      hint: null
+      name: completed_by
+      label: Completed By
+      hint: Enter the name of the staff member confirming the checklist.
       type: text
       options: []
-      required: false
+      required: true

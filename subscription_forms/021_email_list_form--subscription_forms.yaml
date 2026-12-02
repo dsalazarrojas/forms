@@ -1,94 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: email_list_form
+    title: Email List Subscription Management Form
     pages:
     - id: 1
-      name: subscribe_to_list
-      label: Subscribe to List
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: subscribe_to_category
-      label: Subscribe to Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
       name: email_address
       label: Email Address
-      hint: null
+      hint: Enter the email address you want to subscribe or unsubscribe.
       type: email
+      options: []
+      required: true
+    - id: 2
+      name: confirm_email
+      label: Confirm Email Address
+      hint: Re-enter your email address to make sure it is spelled correctly.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: full_name
+      label: Full Name
+      hint: Optional. Helps us personalize the messages we send you.
+      type: text
       options: []
       required: false
     - id: 4
-      name: confirm_email
-      label: Confirm Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: email_type
-      label: Email Type
-      hint: null
+      name: subscription_action
+      label: What Would You Like to Do?
+      hint: Choose whether you want to join our lists or stop receiving messages.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Subscribe to email lists
+      - Unsubscribe from email lists
+      required: true
+    - id: 5
+      name: news_lists
+      label: Which Email Lists?
+      hint: Select every list you want to manage with this request.
+      type: select_multiple
+      options:
+      - News and Updates
+      - Product Announcements
+      - Promotions and Offers
+      - Events and Webinars
+      - Research and Insights
+      required: true
+    - id: 6
+      name: content_categories
+      label: Content Categories of Interest
+      hint: Optional. Pick topics you would like to hear about most.
+      type: select_multiple
+      options:
+      - Industry News
+      - How-To Guides
+      - Customer Stories
+      - Company News
+      - Career Opportunities
       required: false
     - id: 7
-      name: email_list_name
-      label: Email List Name
-      hint: null
+      name: frequency
+      label: How Often Would You Like to Hear From Us?
+      hint: Choose how frequently you want to receive emails.
+      type: select_one
+      options:
+      - As they are published
+      - Daily digest
+      - Weekly digest
+      - Monthly digest
+      required: false
+    - id: 8
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Only needed if you would also like text message updates.
       type: text
       options: []
       required: false
-    - id: 8
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 9
-      name: email_list
-      label: Email List
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: email_type
-      label: Email Type
-      hint: null
+      name: consent
+      label: I Agree to Receive Email Communications
+      hint: Select "Yes" to confirm your subscription request. You can unsubscribe at any time.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 11
-      name: email_list
-      label: Email List
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

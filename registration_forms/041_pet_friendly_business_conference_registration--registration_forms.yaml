@@ -5,93 +5,60 @@ inputSchema:
     pages:
     - id: 1
       name: registration_form
-      label: Registration Form
-      hint: null
-      type: text
+      label: Conference Registration
+      hint: Register yourself and your pet for the pet friendly business conference.
+      type: note
       options: []
       required: false
     - id: 2
-      name: pet_details
-      label: Pet Details
-      hint: null
+      name: owner_name
+      label: Owner Name
+      hint: Your full name. Required.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: session_interests
-      label: Session Interests
-      hint: null
-      type: select_one
-      options:
-      - Session A
-      - Session B
-      - Session C
-      - Session D
-      - Session E
-      required: false
+      name: owner_email
+      label: Owner Email
+      hint: The email where your registration confirmation and event updates are sent. Required.
+      type: email
+      options: []
+      required: true
     - id: 4
-      name: owner_contact
-      label: Owner Contact
-      hint: null
+      name: owner_phone
+      label: Owner Phone
+      hint: A phone number for the event organizers to reach you during the day (optional).
       type: text
       options: []
       required: false
     - id: 5
-      name: pet_contact
-      label: Pet Contact
-      hint: null
+      name: pet_name
+      label: Pet Name
+      hint: Your pet's name, for the badge and your record. Required.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: pet_type
       label: Pet Type
-      hint: null
+      hint: What kind of pet is joining you? Required.
       type: select_one
       options:
       - Dog
       - Cat
       - Other
-      required: false
+      required: true
     - id: 7
-      name: pet_name
-      label: Pet Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
       name: pet_dob
-      label: Pet DOB
-      hint: null
+      label: Pet Date of Birth
+      hint: Your pet's date of birth if the venue asks for it (optional).
       type: date
       options: []
       required: false
-    - id: 9
-      name: owner_name
-      label: Owner Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: owner_email
-      label: Owner Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 11
-      name: owner_phone
-      label: Owner Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
+    - id: 8
       name: session_preferences
-      label: Session Preferences
-      hint: null
+      label: Session Choices
+      hint: Which sessions do you plan to attend? Choose all that apply. Required.
       type: select_multiple
       options:
       - Session A
@@ -99,11 +66,18 @@ inputSchema:
       - Session C
       - Session D
       - Session E
+      required: true
+    - id: 9
+      name: pet_contact
+      label: Pet Emergency Contact
+      hint: A name and number for the person to reach if your pet needs a pick-up (optional).
+      type: text
+      options: []
       required: false
-    - id: 13
+    - id: 10
       name: special_requests
       label: Special Requests
-      hint: null
+      hint: Diet needs, access requirements, or anything the organizers should arrange for you or your pet.
       type: text
       options: []
       required: false

@@ -1,70 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_inspection_authorization_form
+    title: Vehicle Inspection Authorization Form
     pages:
     - id: 1
       name: vehicle_owner_info
-      label: Vehicle Owner Info
-      hint: null
+      label: Vehicle Owner Name
+      hint: Enter the full name of the person who owns the vehicle being inspected.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: vehicle_year
-      label: vehicle year
-      hint: null
+      label: Vehicle Year
+      hint: Enter the four-digit year the vehicle was manufactured.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: vehicle_make
-      label: vehicle make
-      hint: null
+      label: Vehicle Make
+      hint: Enter the manufacturer, such as Toyota or Ford.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: vehicle_model
-      label: vehicle model
-      hint: null
+      label: Vehicle Model
+      hint: Enter the model, such as Camry or Mustang.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: vehicle_color
-      label: vehicle color
-      hint: null
+      label: Vehicle Color
+      hint: Enter the exterior color to help the inspector identify the vehicle.
       type: text
       options: []
       required: false
     - id: 6
       name: vehicle_registration
-      label: vehicle registration
-      hint: null
+      label: Vehicle Registration
+      hint: Enter the license plate or registration number shown on the vehicle.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: vehicle_inspection_type
       label: Vehicle Inspection Type
-      hint: null
+      hint: Select the kind of inspection being authorized.
       type: select_one
       options:
-      - Inspection 1
-      - Inspection 2
-      required: false
+      - Pre-purchase inspection
+      - Safety inspection
+      - Emissions testing
+      - Insurance assessment
+      - Other
+      required: true
     - id: 8
       name: contact_info
-      label: contact info
-      hint: null
-      type: text
+      label: Owner Email
+      hint: Enter your email address so the shop can send the inspection report and reach you with questions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: vehicle_notes
-      label: vehicle notes
-      hint: null
+      label: Vehicle Notes
+      hint: A space for the inspector's reminders about the vehicle, such as known issues to check.
       type: note
       options: []
       required: false
+    - id: 10
+      name: inspection_authorization
+      label: Inspection Authorization
+      hint: Select "I authorize this inspection" to give the shop permission to carry out the work described above.
+      type: select_one
+      options:
+      - I authorize this inspection
+      - I do not authorize
+      required: true
+    - id: 11
+      name: signature_date
+      label: Signature Date
+      hint: Enter the date you sign this authorization.
+      type: date
+      options: []
+      required: true

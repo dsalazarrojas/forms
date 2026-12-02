@@ -1,22 +1,21 @@
-# Simple Business Contact Form Freelancer - Help Guide
+# Simple Business Contact Form Freelancer
+
 ## Purpose
-The Simple Business Contact Form Freelancer is a form designed to gather contact information and status updates from freelancers. It allows potential clients to easily contact freelancers to discuss projects or collaborations.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This contact form lets potential clients reach a freelancer and learn their current availability in one step. Freelancers embed it on their site or portfolio so people interested in hiring them can leave their details and see whether new work is being accepted. It collects the freelancer's name, contact email, optional website link, and current work status.
 
-1. Enter your Name in the designated text field.
-2. Provide your Email address in the correct format (e.g., "user@example.com").
-3. If you have a Website, enter the URL in the text field.
-4. Select your current Status from the dropdown menu, indicating whether you are Active, On vacation, On sick leave, On business trip, or Not available.
+## Field guide
 
-## Field-by-Field Explanation
-* **Name**: Enter your name as you would like it to be displayed in the contact list.
-* **Email**: Enter your business or contact email address. This will be used for future communication.
-* **Website**: If you have a website or online presence, enter the URL here. This is an optional field.
-* **Status**: Select your current status from the dropdown menu. This helps potential clients understand your availability for new projects.
+- **Name** — Your name as clients should address you (required).
+- **Email** — The email address where clients can reach you (required). Double-check it for typos before submitting.
+- **Website** — Optional link to your portfolio, profile, or website.
+- **Current Availability** — Your current status so clients know whether you can take on new work (Active / On vacation / On sick leave / On business trip / Not available).
 
-## Tips
-* Make sure to fill out the form completely to ensure that potential clients can easily contact you.
-* Double-check your email address for accuracy before submission.
-* If you're unsure about your status, select "Not available" to avoid miscommunication.
+The name, email, and availability fields are required so every submission is actionable; the website field is optional for freelancers who only want to be contacted by email.
+
+## Before publishing
+
+- Decide whether the email addresses collected here go into a mailing list. If they will be used for marketing, add a clear consent statement and an opt-in box rather than assuming consent.
+- Review the availability options to match how you actually manage your calendar — for example, whether "On business trip" and "On vacation" mean the same thing for your workflow.
+- If you automate replies, make sure the confirmation email tells clients how quickly they can expect a response, so expectations match reality.
+- If you post this publicly, be aware that a public contact form can attract spam; consider a confirmation step or spam filter before publishing.

@@ -1,58 +1,37 @@
 # Industrial Energy Distribution Report Form - Help Guide
 ## Purpose
-The Industrial Energy Distribution Report Form is a tool to collect data on industrial energy distribution systems. This form helps in tracking energy sources, operational issues, and maintenance schedules to optimize system performance and energy usage.
+
+This form collects period-end operating data for industrial energy distribution systems, such as factory or plant electrical and thermal distribution. It is filled in by facilities or operations staff who know the system's energy readings and equipment status. The form captures energy sources and channels, energy distributed and used, demand, capacity, operational issues, and maintenance activity so the engineering team can track performance and plan improvements.
 
 ## How To Complete This Form
-1. Select the energy sources that are used in your industrial energy distribution system. You can choose from Utility, Generator, or Other options.
-2. Enter the total energy distributed, if available.
-3. Describe any operational issues with the equipment or process.
-4. Enter the total energy capacity of your system.
-5. Enter the peak demand of your system.
-6. Enter the average demand of your system.
-7. Select the energy distribution channels used in your system, such as Pipe, Wire, or Other.
-8. Enter the energy transmission capacity of your system.
-9. Select the factors affecting energy consumption, such as Temperature, Humidity, or Other.
-10. Choose the operational status of your system, which can be Active, Inactive, or Offline.
-11. Select the maintenance schedules for your system, such as Planned or Unscheduled.
-12. Enter the operational capacity of your system.
-13. Enter the total energy returned, if applicable.
-14. Enter the energy returned rate, if applicable.
-15. Enter the energy consumption rate, if applicable.
-16. Enter the operational performance of your system.
-17. Describe any maintenance cost associated with operational equipment.
-18. Select the maintenance schedules for your system.
-19. Describe any operational issues with equipment or process.
-20. Enter any comments or remarks about your system.
-21. Enter the name of the person who created the report.
-22. Enter the date the report was created.
-23. Enter the name of the person who updated the report.
-24. Enter the date the report was last updated.
-25. Enter the total energy used by your system, if available.
+
+1. Gather your figures from utility bills, meters, and SCADA or building-management reports before you start, so the numbers are consistent.
+2. Report energy amounts in kilowatt-hours (kWh) and demand in kilowatts (kW) unless your site uses another unit - state which unit in the Comments field if it differs.
+3. Answer the four required numeric questions for the same reporting period; do not mix figures from different dates.
+4. Use the open-ended fields to describe what the numbers do not show, such as the cause of a peak or a recurring fault.
 
 ## Field-by-Field Explanation
 
-* **Energy Sources**: Select the energy sources used in your industrial energy distribution system. This helps in understanding the different types of energy used and their respective capacities.
-* **Total Energy Distributed**: Enter the total energy distributed by your system, if available.
-* **Operational Issues**: Describe any issues with operational equipment or process that may affect energy distribution.
-* **Total Energy Capacity**: Enter the total energy capacity of your system.
-* **Peak Demand**: Enter the peak demand of your system.
-* **Average Demand**: Enter the average demand of your system.
-* **Energy Distribution Channels**: Select the energy distribution channels used in your system, such as Pipe, Wire, or Other.
-* **Energy Transmission Capacity**: Enter the energy transmission capacity of your system.
-* **Energy Consumption Factors**: Select the factors affecting energy consumption, such as Temperature, Humidity, or Other.
-* **Operational Status**: Choose the operational status of your system, which can be Active, Inactive, or Offline.
-* **Maintenance Schedules**: Select the maintenance schedules for your system, such as Planned or Unscheduled.
-* **Operational Capacity**: Enter the operational capacity of your system.
-* **Total Energy Returned**: Enter the total energy returned, if applicable.
-* **Energy Returned Rate**: Enter the energy returned rate, if applicable.
-* **Energy Consumption Rate**: Enter the energy consumption rate, if applicable.
-* **Operational Performance**: Enter the operational performance of your system.
-* **Maintenance Cost**: Describe any maintenance cost associated with operational equipment.
-* **Maintenance Schedules**: Select the maintenance schedules for your system.
-* **Operational Issues**: Describe any operational issues with equipment or process.
-* **Comments**: Enter any comments or remarks about your system.
-* **Created By**: Enter the name of the person who created the report.
-* **Created Date**: Enter the date the report was created.
-* **Updated By**: Enter the name of the person who updated the report.
-* **Updated Date**: Enter the date the report was last updated.
-* **Total Energy Used**: Enter the total energy used by your system, if available.
+* **Reporting Date** (Date, Required): The date the report is submitted.
+* **Facility Name** (Text, Required): The plant or facility this report covers, so results can be grouped by site.
+* **Reported By** (Text, Required): The name of the person completing the report.
+* **Energy Sources** (Select Multiple, Required): All sources that supplied energy during the period, such as utility supply, on-site generator, or solar.
+* **Distribution Channels** (Select One, Required): The main channel used to distribute energy inside the facility (pipe, wire, or other).
+* **Total Energy Distributed** (Number, Required): Total energy delivered by the system during the period, in kWh.
+* **Total Energy Used** (Number, Required): Total energy consumed by facility loads during the period, in kWh.
+* **Peak Demand** (Number, Required): The highest instantaneous demand recorded, in kW.
+* **Average Demand** (Number, Optional): The average demand over the period, in kW.
+* **System Capacity** (Number, Optional): Installed distribution capacity, in kWh.
+* **Energy Consumption Factors** (Select Multiple, Optional): Conditions such as temperature, humidity, or production volume that influenced consumption this period.
+* **Operational Status** (Select One, Required): Whether the distribution system was running normally, at reduced operation, or offline at reporting time.
+* **Operational Issues** (Text, Optional): Equipment or process problems that affected distribution, with dates where possible.
+* **Maintenance Completed** (Select Multiple, Optional): Whether no maintenance, planned maintenance, or unscheduled maintenance took place during the period.
+* **Maintenance Cost** (Number, Optional): Total maintenance cost for the period, in your reporting currency.
+* **Comments** (Text, Optional): Anything else the operations or facilities team should know.
+
+## Before Publishing
+
+* Pull the figures from meters, bills, or monitoring systems rather than estimates, and label any estimated values in the Comments field.
+* Confirm which unit (kWh, MWh, or kW) your audience expects before publishing, since mixing units across periods makes trend comparisons unreliable.
+* This form is an internal operational record. It is not a substitute for any regulatory, utility, or environmental reporting your facility is required to file, so do not describe it that way to stakeholders.
+* Decide who should approve the report before it is shared outside the operations team, since peak-demand and outage entries may feed into engineering and planning decisions.

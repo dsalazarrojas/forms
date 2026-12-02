@@ -5,82 +5,75 @@ inputSchema:
     pages:
     - id: 1
       name: intro
-      label: introduction
-      hint: null
+      label: Introduction
+      hint: Tell us a little about yourself so we can set up your study app
       type: note
       options: []
       required: false
     - id: 2
-      name: name
-      label: first_name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your first name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: name
-      label: last_name
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your last name
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: email
-      label: email
-      hint: null
+      label: Email
+      hint: We'll use this to send your study reminders and account updates
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: phone
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Optional, in case you'd like SMS reminders
       type: text
       options: []
       required: false
     - id: 6
       name: plan
-      label: study_plan
-      hint: null
+      label: Study Plan
+      hint: Select the study pace that fits your schedule
       type: select_one
       options:
-      - plan A
-      - plan B
-      - plan C
-      required: false
+      - Light
+      - Balanced
+      - Intensive
+      required: true
     - id: 7
       name: preference
-      label: reminder_preferences
-      hint: null
+      label: Reminder Preferences
+      hint: Select all ways you'd like to be reminded
       type: select_multiple
       options:
-      - pref A
-      - pref B
-      - pref C
-      - pref D
+      - Daily reminder
+      - Weekly summary
+      - Push notifications
+      - Email digests
       required: false
     - id: 8
       name: accessibility
-      label: accessibility_needs
-      hint: null
+      label: Accessibility Needs
+      hint: Select any accessibility features you need
       type: select_multiple
       options:
-      - access A
-      - access B
-      - access C
-      - access D
+      - Screen reader support
+      - Larger text
+      - Reduced animations
+      - Audio captions
       required: false
     - id: 9
       name: note
-      label: other_needs
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: note
-      label: other_needs
-      hint: null
+      label: Other Needs
+      hint: Tell us about any other needs or requests
       type: text
       options: []
       required: false

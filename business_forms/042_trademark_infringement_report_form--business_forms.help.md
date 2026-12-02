@@ -1,36 +1,43 @@
 # Trademark Infringement Report Form - Help Guide
+
 ## Purpose
-The Trademark Infringement Report Form is designed to collect information from parties reporting potential trademark infringements. This form helps us gather necessary details to evaluate the case and take appropriate action.
+This form is used by a company or brand owner to collect information from people reporting a suspected trademark infringement. The reporting party describes who is allegedly using the mark, which trademark is affected, and what the infringer is doing, so the brand team can evaluate the case and decide on next steps. The form collects the reported party's details, trademark information, a description of the infringement, and the reporting party's contact information.
 
 ## How To Complete This Form
-1. Fill in the form's general information sections, including the reported party's and reporting party's details.
-2. Select the correct trademark and infringement type from the provided options.
-3. Provide accurate descriptions and URLs if applicable.
-4. Enter the correct trademark status and reported date/time.
-5. Complete the reporting party's contact information.
+
+To complete this form, follow these steps:
+
+1. Enter the **Reported Party Name** and, if known, their **Address** — this is the person or company allegedly using the trademark without permission.
+2. Enter the **Trademark Name** that you believe is being infringed and its **Registration Number** if you have it.
+3. Select the **Trademark Type** (Goods, Service, or both) and the **Trademark Status** (Registered, Published, Renewal, Applied, Abandoned, Canceled, or Dead).
+4. Select the **Reported Infringement Type** — Counterfeiting, Dilution, Use as a Service Mark, or Other.
+5. Enter the **Date of Infringement** if you know when it started.
+6. Describe the infringement in **Infringement Details**: what the alleged infringer is doing and why it conflicts with the trademark.
+7. (Optional) Describe the **Reported Item**, paste the **Reported Item URL** where it can be found, and add a **Trademark Image URL** if you have a picture of the mark.
+8. Enter your **Reporting Party Name**, **Email**, and optional **Phone** and **Address** so the team can follow up.
 
 ## Field-by-Field Explanation
 
-* **Report Form**:
-  - **Reported Party**: Enter the name or entity that is allegedly infringing on the trademark (e.g., a company or individual).
-  - **Reported Party Address**: Enter the address of the reported party.
-  - **Trademark**: Choose the correct trademark from the list (e.g., Trademark 1, Trademark 2, etc.).
-  - **Trademark Type**: Select the type of trademark (e.g., Goods, Service, Service & Goods).
-  - **Trademark Description**: Enter a brief description of the trademark.
-* **Reporting Party**:
-  - **Reporting Party**: Enter the name or entity filing the report (e.g., a company or individual).
-  - **Reporting Party Address**: Enter the address of the reporting party.
-  - **Reporting Party Email**: Enter the email address of the reporting party.
-  - **Reporting Party Phone**: Enter the phone number of the reporting party.
-  - **Reporting Party Fax**: Enter the fax number of the reporting party.
-* **Reported Infringement Details**:
-  - **Infringement Type**: Choose the type of infringement (e.g., Counterfeiting, Dilution, etc.).
-  - **Infringement Details**: Enter a detailed description of the infringement.
-  - **Trademark Status**: Select the status of the trademark (e.g., Registered, Applied, Abandoned, etc.).
-  - **Reported Date/Time**: Enter the date and time of the reported infringement.
-  - **Reported Time Zone**: Enter the time zone of the reported time.
-  - **Trademark Registration Number**: Enter any applicable trademark registration number.
-  - **Trademark Image**: Attach or enter the URL for the trademark image.
-  - **Reported Item Description**: Enter a description of the item being reported.
-  - **Reported Item Image**: Attach or enter the URL for the reported item image.
-  - **Reported Item URL**: Enter the URL of the reported item.
+* **Reported Party Name**: The person or business allegedly using the trademark without authorization. Be as specific as possible (legal entity name, DBA, or individual).
+* **Reported Party Address**: The address of the reported party, if known.
+* **Trademark Name**: The word, symbol, or phrase you believe is being infringed.
+* **Trademark Registration Number**: The number from your registration certificate or application, which helps confirm ownership.
+* **Trademark Type**: Whether the mark protects goods, services, or both.
+* **Trademark Status**: The current legal status of the mark as of the date of the report.
+* **Reported Infringement Type**: The category of infringement you are reporting.
+* **Date of Infringement**: When the infringing activity began or was first noticed.
+* **Infringement Details**: A factual description of what the alleged infringer is doing — who, what, where, and since when.
+* **Reported Item Description**: A description of the product or service that is infringing.
+* **Reported Item URL**: A direct link to the infringing listing, page, or product.
+* **Trademark Image URL**: A link to an image of the registered trademark for comparison.
+* **Reporting Party Name / Email / Phone / Address**: Your contact details so the review team can reach you with questions or updates.
+
+## Before Publishing
+
+- **This form collects facts for internal review; it is not a legal filing.** Submitting this form does not by itself initiate a court action or a formal legal process, so do not present it as such in the form's introduction or confirmation text.
+- **Keep the infringement details factual.** Ask reporters to describe what they observed rather than to draw legal conclusions (for example, "the listing uses our exact logo" rather than "this is a clear violation"), so the review can be assessed objectively.
+- **Confirm the trademark list before publishing.** If the form lets reporters select from a trademark list, make sure the choices match the marks your team actually owns or administers.
+- **Set expectations for the reported party's privacy.** Let reporters know whether their contact details are shared with the reported party or kept confidential, in line with your organization's policies.
+- **Review legal-adjacent claims with counsel.** Any wording that promises action, takedowns, or enforcement outcomes should be approved by your legal team before the form goes live.
+
+Note: This help guide reflects the current form fields. If you add or remove fields, update this guide to match.

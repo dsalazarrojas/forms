@@ -1,46 +1,28 @@
-# corporate_leadership_readiness_survey - Help Guide
+# Corporate Leadership Readiness Survey — Help Guide
+
 ## Purpose
-The corporate leadership readiness survey is designed to gauge an individual's potential for leadership roles within a corporate setting. It consists of a series of questions that cover various aspects such as executive sponsorship, leadership potential, strengths and weaknesses, development needs, and coaching opportunities.
+Human resources teams, managers, and leadership development programs use this survey to assess how ready an employee is to step into a leadership role. It collects a single rater's view of the person's overall readiness, the visible executive sponsorship behind their development, their key strengths, priority development areas, and the coaching support currently available. The results are meant to inform development planning — not to serve as a performance review or a promotion decision on its own.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Read each question carefully and consider your honest opinion or response.
-2. Choose the most appropriate answer for each question from the provided options.
-3. Make sure to review your answers carefully before submitting the form.
+Choose the option for each rating question that best reflects the person's current behavior, not their potential. Use the numeric readiness question to give an overall score from 1 (not ready) to 5 (fully ready). For the two multiple-choice questions, select every option that applies. Support your ratings with concrete examples in the open-ended fields, since written context is what makes the survey useful for planning.
 
 ## Field-by-Field Explanation
 
-* **Introduction** (`1`, `text`, required: false): This field is a brief introduction to the form, and you can use it to express your thoughts on your current or future leadership roles.
-* **Executive Sponsorship** (`2`, `select_one`, required: false): This question gauges your opinion on the level of executive sponsorship you receive or need to excel in a leadership role. Choose Strongly Agree if you believe you receive strong executive sponsorship, or Disagree if you feel otherwise.
-* **Leadership Potential** (`3`, `number`, required: false): This question inquires about your perception of your leadership potential. Rate your potential on a scale of 1-5, where 1 is the lowest and 5 is the highest.
-* **Strengths Development Needs** (`4`, `select_multiple`, required: false): Select all the strengths you believe you need to develop or improve for effective leadership. You can choose multiple options.
-* **Feedback** (`5`, `note`, required: false): Use this field to provide any additional feedback you may have about your current or future leadership roles.
-* **Executive Sponsorship** (`6`, `select_multiple`, required: false): This question is similar to question 2, but it also allows you to select multiple options for your level of executive sponsorship.
-* **Coaching** (`7`, `text`, required: false): Briefly describe any coaching or mentorship opportunities you believe you need to excel in a leadership role.
-* **Feedback** (`8`, `email`, required: false): This field is similar to question 5, but it also allows you to provide feedback via email.
-* **Development Needs** (`9`, `number`, required: false): Rate your development needs for effective leadership on a scale of 1-5, where 1 is the lowest and 5 is the highest.
-* **Strengths** (`10`, `select_one`, required: false): Choose an option that best describes your current strengths as a leader.
-* **Weaknesses** (`11`, `select_multiple`, required: false): Select all the weaknesses you believe you have or need to work on for effective leadership.
-* **Development Needs 2** (`12`, `select_multiple`, required: false): Select all the development needs you believe you have for effective leadership.
-* **Strengths 2** (`13`, `select_one`, required: false): Choose an option that best describes your current strengths for leadership.
-* **Coaching 2** (`14`, `text`, required: false): Briefly describe any additional coaching or mentorship opportunities you believe you need for effective leadership.
-* **Feedback** (`15`, `note`, required: false): This field is similar to question 5, but it also allows you to provide feedback via note.
-* **Executive Sponsorship 2** (`16`, `select_multiple`, required: false): This question is similar to question 6, but it also allows you to select multiple options for your level of executive sponsorship.
-* **Coaching 3** (`17`, `note`, required: false): This field is similar to question 14, but it also allows you to provide feedback via note.
-* **Development Needs 3** (`18`, `number`, required: false): Rate your development needs for effective leadership on a scale of 1-5, where 1 is the lowest and 5 is the highest.
-* **Strengths 3** (`19`, `select_one`, required: false): Choose an option that best describes your current strengths for leadership.
-* **Weaknesses 2** (`20`, `select_multiple`, required: false): Select all the weaknesses you believe you have or need to work on for effective leadership.
-* **Development Needs 4** (`21`, `select_multiple`, required: false): Select all the development needs you believe you have for effective leadership.
-* **Coaching 4** (`22`, `text`, required: false): Briefly describe any additional coaching or mentorship opportunities you believe you need for effective leadership.
-* **Feedback** (`23`, `email`, required: false): This field is similar to question 15, but it also allows you to provide feedback via email.
-* **Executive Sponsorship 3** (`24`, `select_multiple`, required: false): This question is similar to question 16, but it also allows you to select multiple options for your level of executive sponsorship.
-* **Coaching 5** (`25`, `note`, required: false): This field is similar to question 22, but it also allows you to provide feedback via note.
-* **Feedback** (`26`, `note`, required: false): This field is similar to question 23, but it also allows you to provide feedback via note.
-* **Development Needs 5** (`27`, `number`, required: false): Rate your development needs for effective leadership on a scale of 1-5, where 1 is the lowest and 5 is the highest.
+* **Your Role (1)**: Your relationship to the person being rated, so responses can be interpreted in context.
+* **Overall Leadership Readiness (2)**: A single overall rating of readiness for a leadership role, from 1 (not ready) to 5 (fully ready).
+* **Executive Sponsorship (3)**: Whether senior leadership visibly supports this person's leadership development.
+* **Key Strengths (4)**: The competencies the person demonstrates most clearly. Select all that apply.
+* **Priority Development Areas (5)**: The areas that would most improve this person's readiness. Select all that apply.
+* **Coaching And Mentorship (6)**: How much coaching or mentorship support is currently in place.
+* **Supporting Feedback (7)**: Optional. Specific examples or observations that back up your ratings.
+* **Recommended Actions (8)**: Optional. Development steps, assignments, or support that would help this person reach full readiness.
+* **Submitted By (9)**: Optional. Your name, if you would like a follow-up conversation about your responses.
 
-## Tips
-- Be honest in your answers and provide clear and concise responses.
-- Review your answers carefully before submitting the form.
-- If you are unsure about any field, choose the "Not Applicable" or "Unsure" option as needed.
-- Use the feedback fields to provide any additional information or comments you believe are relevant to your answers.
+## Before Publishing
+Before you distribute this survey, review the following:
+
+- **Clarify how responses are used.** State up front whether responses are anonymous and whether results will be shared with the rated employee, so raters can answer honestly.
+- **Do not frame it as a performance review or promotion input.** A single survey is not a defensible basis for a hiring or promotion decision. Position it as input to development planning and combine it with other evidence before any personnel decision.
+- **Explain the rating scale.** Make sure everyone sees that 1 means not ready and 5 means fully ready, so scores are comparable across raters.
+- **Protect sensitive responses.** Feedback about an individual is personal data; store it securely and limit access to those who need it for development planning.
+- **Set expectations on follow-up.** If you ask raters to identify themselves, plan how you will use that contact — do not collect names unless you intend to follow up.

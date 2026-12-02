@@ -1,76 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: winch_system_inspection_checklist
+    title: Winch System Safety Inspection Checklist
     pages:
     - id: 1
-      name: winch_system_inspection_checklist_1
-      label: winch_system_inspection_checklist_1_label
-      hint: null
-      type: select_multiple
-      options:
-      - Checklist 1 1
-      - Checklist 1 2
-      - Checklist 1 3
+      name: inspection_date
+      label: Inspection Date
+      hint: Date this inspection is being performed.
+      type: date
+      options: []
       required: true
     - id: 2
-      name: winch_system_inspection_checklist_2
-      label: winch_system_inspection_checklist_2_label
-      hint: null
+      name: inspector_name
+      label: Inspector Name
+      hint: Full name of the person performing the inspection.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: winch_system_inspection_checklist_3
-      label: winch_system_inspection_checklist_3_label
-      hint: null
-      type: time
+      name: equipment_id
+      label: Winch Equipment ID
+      hint: Asset tag, serial number, or location identifier for the winch.
+      type: text
       options: []
       required: true
     - id: 4
-      name: winch_system_inspection_checklist_4
-      label: winch_system_inspection_checklist_4_label
-      hint: null
+      name: wire_rope_condition
+      label: Wire Rope and Cable Condition
+      hint: Select the observed condition of the rope, cable, and drum spooling.
       type: select_one
       options:
-      - Checklist 4 1
-      - Checklist 4 2
-      - Checklist 4 3
-      - Checklist 4 4
-      - Checklist 4 5
+      - Good — no damage or wear
+      - Minor wear — monitor and recheck next interval
+      - Damaged — remove from service
       required: true
     - id: 5
-      name: winch_system_inspection_checklist_5
-      label: winch_system_inspection_checklist_5_label
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: brake_function
+      label: Brake and Clutch Function
+      hint: Test the brake hold and clutch engagement under no load and report the result.
+      type: select_one
+      options:
+      - Pass — holds and releases correctly
+      - Fail — slips or does not engage
+      - Not tested — explain in notes
+      required: true
     - id: 6
-      name: winch_system_inspection_checklist_6
-      label: winch_system_inspection_checklist_6_label
-      hint: null
-      type: text
-      options: []
+      name: safety_devices
+      label: Safety Devices Checked
+      hint: Check all that apply during this inspection.
+      type: select_multiple
+      options:
+      - Limit switch
+      - Overload guard
+      - Hook latch and safety pin
+      - Emergency stop
+      - Guards and covers in place
       required: true
     - id: 7
-      name: winch_system_inspection_checklist_7
-      label: winch_system_inspection_checklist_7_label
-      hint: null
-      type: number
+      name: deficiencies_found
+      label: Deficiencies or Issues Found
+      hint: Describe any defects, unusual noise, corrosion, or leaks. Write "none found" if clear.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 8
-      name: winch_system_inspection_checklist_8
-      label: winch_system_inspection_checklist_8_label
-      hint: null
+      name: corrective_action
+      label: Corrective Action Taken
+      hint: What was done — repaired, tagged out, scheduled for service — or "none required".
       type: text
       options: []
       required: false
     - id: 9
-      name: winch_system_inspection_checklist_9
-      label: winch_system_inspection_checklist_9_label
-      hint: null
+      name: overall_result
+      label: Overall Inspection Result
+      hint: Final determination for this winch at the time of inspection.
+      type: select_one
+      options:
+      - Pass — safe to operate
+      - Conditional pass — operate with restrictions noted
+      - Fail — do not operate, tag out
+      required: true
+    - id: 10
+      name: next_inspection_due
+      label: Next Inspection Due Date
+      hint: Follow manufacturer and site interval requirements.
       type: date
       options: []
       required: false

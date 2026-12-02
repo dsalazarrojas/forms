@@ -1,67 +1,60 @@
-# Home Medical Device Order Form - Help Guide
+# Home Medical Device Order Form — Help Guide
+
 ## Purpose
 
-This form is used to create an order for home medical devices. It helps healthcare providers and patients provide information about the patient's medical device needs.
+This form is used to place and track orders for home medical devices such as wheelchairs, blood glucose monitors, oxygen concentrators, and insulin pumps. Healthcare providers and supplier staff fill it out to record which device a patient needs, who the order is for, and where the device should be delivered. The form also captures the order date and time, the current order status, patient contact details, and any notes or signatures associated with the order.
 
 ## How To Complete This Form
 
-1. **Patient Info**:
-	* Enter the patient's personal details in this section.
-2. **Device Info**:
-	* Select the medical device you want to order from the provided options.
-3. **Order Date and Time**:
-	* Enter the date and time the order was made.
-4. **Status**:
-	* Choose the current status of the order (Ordered, Cancelled, Delivered, or Pending).
-5. **Comments**:
-	* Enter any additional comments or notes related to the order.
-6. **Patient Contact Info**:
-	* Enter the patient's email address, phone number, and address.
-7. **Healthcare Provider Info**:
-	* Enter any notes from the healthcare provider.
-8. **Signatures**:
-	* Enter the patient and healthcare provider signatures.
-9. **Order Notes**:
-	* Enter any additional notes related to the order.
-10. **Total**:
-	* Enter the total cost of the medical device.
-11. **Status Comments**:
-	* Enter any additional comments related to the order status.
-12. **Date and Time**:
-	* Enter the date and time the order was received.
+1. **Patient Info**: Enter the patient's name and contact and delivery details in this section.
+2. **Device Info**: Select the medical device being ordered for the patient.
+3. **Order Date and Time**: Enter the date and time the order was placed.
+4. **Order Status**: Choose the current status of the order (Ordered, Cancelled, Delivered, or Pending).
+5. **Contact Details**: Provide an email address or phone number for order updates.
+6. **Delivery Address**: Enter the address where the device will be delivered.
+7. **Notes**: Add any patient, provider, or fulfillment notes that are relevant.
+8. **Signatures**: Collect the patient and provider signatures if required by your process.
+9. **Total**: Enter the total cost of the device, if you track pricing on the order.
 
 ## Field-by-Field Explanation
 
-* **Patient Info** (1) (patient_info) - This section is for entering patient details.
-* **Device Info** (6) (order_device) - Choose the medical device to order from the list.
-	+ Ambulatory Walker
-	+ Blood Glucose Monitor
-	+ Blood Pressure Monitor
-	+ Continuous Positive Airway Pressure
-	+ Hearing Aid
-	+ Insulin Pump
-	+ Nebuliser
-	+ Oxygen Concentrator
-	+ Portable Defibrillator
-	+ Sleep Apnea Machine
-	+ Wheelchair
-* **Order Date** (24) (order_date) - Enter the date the order was made.
-* **Order Time** (25) (order_time) - Enter the time the order was made.
-* **Status** (8) (order_status) - Choose the current status of the order (Ordered, Cancelled, Delivered, or Pending).
-* **Comments** (9) (order_comments) - Enter any additional comments or notes related to the order.
-* **Email** (10) (patient_email) - Enter the patient's email address.
-* **Phone** (11) (patient_phone) - Enter the patient's phone number.
-* **Address** (12) (patient_address) - Enter the patient's address.
-* **City** (13) (patient_city) - Enter the patient's city.
-* **State** (14) (patient_state) - Enter the patient's state.
-* **Zip** (15) (patient_zip) - Enter the patient's zip code.
-* **Country** (16) (patient_country) - Enter the patient's country.
-* **Notes** (17) (patient_notes) - Enter any additional notes related to the patient.
-* **Healthcare Provider Notes** (18) (healthcare_provider_notes) - Enter any notes from the healthcare provider.
-* **Patient Signature** (19) (patient_signature) - Enter the patient's signature.
-* **Healthcare Provider Signature** (20) (healthcare_provider_signature) - Enter the healthcare provider's signature.
-* **Order Notes** (21) (order_notes) - Enter any additional notes related to the order.
-* **Total** (22) (order_total) - Enter the total cost of the medical device.
-* **Status Comments** (23) (order_status_comments) - Enter any additional comments related to the order status.
-* **Date** (24) (order_date) - Enter the date the order was received.
-* **Time** (25) (order_time) - Enter the time the order was received.
+* **Patient Info** (patient_info) - Section heading for the patient's details.
+* **Device Info** (device_info) - Section heading for the device order details.
+* **Order Date** (order_date) - Required. The date the order was placed.
+* **Order Time** (order_time) - Required. The time the order was placed.
+* **Medical Device** (order_device) - Required. Choose the device to order:
+  + Ambulatory Walker
+  + Blood Glucose Monitor
+  + Blood Pressure Monitor
+  + Continuous Positive Airway Pressure
+  + Hearing Aid
+  + Insulin Pump
+  + Nebuliser
+  + Oxygen Concentrator
+  + Portable Defibrillator
+  + Sleep Apnea Machine
+  + Wheelchair
+* **Patient Name** (patient) - Required. Full name of the patient the device is ordered for.
+* **Order Status** (order_status) - Required. Current status: Ordered, Cancelled, Delivered, or Pending.
+* **Comments** (order_comments) - General comments about the order.
+* **Email** (patient_email) - Email address for order updates and delivery notifications.
+* **Phone** (patient_phone) - Best phone number to reach the patient or caregiver.
+* **Address** (patient_address) - Required. Street address for home delivery of the device.
+* **City** (patient_city) - City for the delivery address.
+* **State** (patient_state) - State for the delivery address.
+* **Zip** (patient_zip) - ZIP or postal code for the delivery address.
+* **Country** (patient_country) - Country for the delivery address.
+* **Notes** (patient_notes) - Additional notes about the patient that help with the order.
+* **Healthcare Provider Notes** (healthcare_provider_notes) - Notes from the prescribing or referring provider.
+* **Patient Signature** (patient_signature) - Signature confirming the patient agrees to the device order.
+* **Healthcare Provider Signature** (healthcare_provider_signature) - Signature from the prescribing or referring provider.
+* **Order Notes** (order_notes) - Internal notes about fulfillment or delivery.
+* **Total** (order_total) - Total cost of the device and accessories, if applicable.
+* **Status Comments** (order_status_comments) - Notes explaining the current order status.
+
+## Before publishing
+
+- This form collects protected health information: the patient's name, medical device needs, and contact details. Keep completed forms and the data they collect private, share them only with staff who need them to fulfill the order, and follow your organization's existing privacy and record-keeping policies.
+- Several devices on the list (insulin pumps, oxygen concentrators, portable defibrillators) may be regulated medical devices or require a prescription. This form records an order request; it does not authorize a prescription, verify insurance coverage, or confirm Medicare or insurance approval. Do not use it to imply a device is covered or approved for a specific patient.
+- If you record a **Total**, treat it as an internal price quote only and do not present it as a final insurance or billing determination.
+- Review the device list before publishing and update the options to match the devices your organization actually supplies and services.

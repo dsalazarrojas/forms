@@ -1,213 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: salon_consultation_form
+    title: Salon Consultation Form
     pages:
     - id: 1
-      name: salon_consultation_form
-      label: salon_consultation_form
-      hint: null
+      name: client_name
+      label: Client Name
+      hint: Enter the client's name as it appears on the salon's booking.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: consultation_date
+      label: Consultation Date
+      hint: Select the date the consultation takes place.
+      type: date
+      options: []
+      required: true
+    - id: 3
       name: hair_type
-      label: hair_type
-      hint: null
+      label: Hair Type
+      hint: Select the client's natural hair type based on the curl pattern.
       type: select_one
       options:
-      - Curly
       - Straight
       - Wavy
-      required: false
-    - id: 3
+      - Curly
+      - Coily
+      required: true
+    - id: 4
       name: hair_texture
-      label: hair_texture
-      hint: null
-      type: select_multiple
+      label: Hair Texture
+      hint: Select the thickness of the individual hair strands.
+      type: select_one
       options:
       - Fine
       - Medium
       - Coarse
-      required: false
-    - id: 4
-      name: preferred_style
-      label: preferred_style
-      hint: null
+      required: true
+    - id: 5
+      name: desired_style
+      label: Desired Style
+      hint: Select the hairstyle the client is interested in.
       type: select_one
       options:
       - Bob
       - Pixie
-      - Pixie Cut
-      required: false
-    - id: 5
-      name: preferred_length
-      label: preferred_length
-      hint: null
-      type: number
-      options: []
+      - Long Layers
+      - Short Crop
+      - Updo
+      - Other
       required: false
     - id: 6
-      name: hair_problem_area
-      label: hair_problem_area
-      hint: null
+      name: desired_length
+      label: Desired Length
+      hint: Select the length the client wants to keep or move to.
+      type: select_one
+      options:
+      - Short
+      - Chin-Length
+      - Shoulder-Length
+      - Mid-Back
+      - Long
+      required: false
+    - id: 7
+      name: hair_concerns
+      label: Current Hair Concerns
+      hint: Select any issues the client wants to address in this appointment.
       type: select_multiple
       options:
       - Roots
       - Length
       - Color
-      required: false
-    - id: 7
-      name: preferred_color
-      label: preferred_color
-      hint: null
-      type: select_one
-      options:
-      - Natural
-      - Artificial
-      - Balayage
+      - Breakage
+      - Dryness
       required: false
     - id: 8
-      name: face_shape
-      label: face_shape
-      hint: null
-      type: select_multiple
+      name: color_preference
+      label: Color Preference
+      hint: Select the color service the client is interested in, if any.
+      type: select_one
       options:
-      - Round
-      - Oval
-      - Heart
+      - No Color
+      - Natural Coverage
+      - Full Color
+      - Highlights
+      - Balayage
       required: false
     - id: 9
-      name: neck_shape
-      label: neck_shape
-      hint: null
-      type: select_multiple
-      options:
-      - Oval
-      - Heart
-      - Square
-      required: false
-    - id: 10
       name: skin_tone
-      label: skin_tone
-      hint: null
-      type: select_multiple
+      label: Skin Tone
+      hint: Select the client's skin tone to help choose flattering shades.
+      type: select_one
       options:
       - Fair
+      - Light
       - Medium
       - Olive
+      - Tan
+      - Deep
+      required: false
+    - id: 10
+      name: allergies_or_sensitivities
+      label: Product Allergies Or Sensitivities
+      hint: Note any known allergies or reactions to hair products so they can be avoided.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: eye_color
-      label: eye_color
-      hint: null
-      type: select_multiple
-      options:
-      - Blue
-      - Brown
-      - Green
+      name: treatment_preferences
+      label: Treatment Preferences
+      hint: Describe any treatments the client is interested in, such as conditioning or smoothing.
+      type: text
+      options: []
       required: false
     - id: 12
-      name: hair_problem
-      label: hair_problem
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Record any other details about the client or the appointment.
       type: text
-      options: []
-      required: false
-    - id: 13
-      name: skin_condition
-      label: skin_condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: allergy
-      label: allergy
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 15
-      name: treatment_preferences
-      label: treatment_preferences
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: notes
-      label: notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: consultation_complete
-      label: consultation_complete
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: submit_form
-      label: submit_form
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 19
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: category
-      label: category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: category_id
-      label: category_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: title
-      label: title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: form_id
-      label: form_id
-      hint: null
-      type: number
       options: []
       required: false

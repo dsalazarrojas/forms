@@ -1,70 +1,80 @@
 inputSchema:
   type: object
   properties:
-    title: door_collection_request_form
+    title: Door Collection or Delivery Request
     pages:
     - id: 1
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 2
-      name: time_of_day
-      label: Time of Day
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 3
-      name: pickup_location
-      label: Pickup Location
-      hint: null
+      name: requester_name
+      label: Your Full Name
+      hint: The person responsible for this collection or delivery request.
       type: text
+      options: []
+      required: true
+    - id: 2
+      name: contact_number
+      label: Contact Number
+      hint: A phone number the driver can call on arrival or if there is a problem.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: requester_email
+      label: Email Address
+      hint: Optional — used to send your booking confirmation and tracking updates.
+      type: email
       options: []
       required: false
     - id: 4
-      name: delivery_name
-      label: Delivery Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: pickup_time
-      label: Pickup Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: pickup_date
-      label: Pickup Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: delivery_method
-      label: Delivery Method
-      hint: null
+      name: request_type
+      label: Request Type
+      hint: Choose whether we should collect a parcel from your door or deliver one to it.
       type: select_one
       options:
-      - Pickup
-      - Delivery
-      required: false
+      - Door collection
+      - Door delivery
+      required: true
+    - id: 5
+      name: service_address
+      label: Full Address
+      hint: Street address, apartment or unit number, city, and postcode for the door visit.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: preferred_date
+      label: Preferred Date
+      hint: The date you would like the collection or delivery to happen.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: preferred_time_window
+      label: Preferred Time Window
+      hint: When someone will be available at the door. We aim to arrive within the chosen window.
+      type: select_one
+      options:
+      - Morning (8am - 12pm)
+      - Afternoon (12pm - 4pm)
+      - Evening (4pm - 7pm)
+      required: true
     - id: 8
-      name: contact_number
-      label: Contact Number
-      hint: null
+      name: package_description
+      label: Parcel Description
+      hint: What is being collected or delivered, including approximate size and weight.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: recipient_name
+      label: On-Site Person
+      hint: Optional — the name of the person who will hand over or receive the parcel if different from you.
       type: text
       options: []
       required: false
-    - id: 9
+    - id: 10
       name: notes
-      label: Additional Notes
-      hint: null
-      type: note
+      label: Access Instructions
+      hint: Optional — gate codes, parking, stairs, or anything else the driver needs to know.
+      type: text
       options: []
       required: false

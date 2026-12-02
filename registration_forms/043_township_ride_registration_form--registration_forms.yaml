@@ -1,81 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: Township Ride Registration Form
+    title: Township Community Ride Registration Form
     pages:
     - id: 1
-      name: form_data
-      label: Registration Form Data
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Full name of the person taking the ride.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: ride_date
-      label: Ride Date
-      hint: null
-      type: date
+      name: phone_number
+      label: Phone Number
+      hint: Best number to reach you for ride confirmation and scheduling.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: ride_time
-      label: Ride Time
-      hint: null
-      type: time
+      name: email
+      label: Email Address
+      hint: Optional. We will email your confirmation and any schedule changes.
+      type: email
       options: []
       required: false
     - id: 4
-      name: ride_start_time
-      label: Start Time
-      hint: null
-      type: time
+      name: ride_date
+      label: Ride Date
+      hint: The date you need the ride.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: end_time
-      label: End Time
-      hint: null
+      name: pickup_time
+      label: Pickup Time
+      hint: The time the driver should pick you up.
       type: time
       options: []
-      required: false
+      required: true
     - id: 6
-      name: ride_location
-      label: Ride Location
-      hint: null
-      type: text
+      name: return_time
+      label: Return Time
+      hint: Optional. Only fill this in if you also need a return trip.
+      type: time
       options: []
       required: false
     - id: 7
-      name: ride_distance
-      label: Ride Distance
-      hint: null
-      type: number
+      name: pickup_location
+      label: Pickup Location
+      hint: Street address or landmark where the driver should find you.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
+      name: destination
+      label: Destination
+      hint: Where you are going, such as an appointment address or store name.
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: ride_type
       label: Ride Type
-      hint: null
+      hint: Choose the purpose that best describes this trip.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: ride_capacity
-      label: Ride Capacity
-      hint: null
-      type: select_multiple
-      options:
-      - Option 4
-      - Option 5
-      - Option 6
-      required: false
+      - Medical appointment
+      - Grocery shopping
+      - Community event
+      - Work or volunteering
+      - Other
+      required: true
     - id: 10
-      name: participant_name
-      label: Participant Name
-      hint: null
+      name: number_of_riders
+      label: Number of Riders
+      hint: Total number of people in your party, including yourself.
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: accessibility_needs
+      label: Accessibility Needs
+      hint: Optional. Let us know if you need a wheelchair-accessible vehicle or help boarding.
+      type: select_one
+      options:
+      - No special needs
+      - Wheelchair-accessible vehicle
+      - Assistance boarding
+      - Other
+      required: false
+    - id: 12
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Optional. Name of someone to reach in case of an emergency.
       type: text
       options: []
       required: false
+    - id: 13
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Phone number for the emergency contact.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: consent_to_terms
+      label: Consent to Ride Program Terms
+      hint: Confirm you agree to the township ride program terms and liability release.
+      type: select_one
+      options:
+      - Yes, I agree
+      - No, I do not agree
+      required: true

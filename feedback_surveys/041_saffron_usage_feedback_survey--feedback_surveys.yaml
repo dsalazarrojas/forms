@@ -4,260 +4,127 @@ inputSchema:
     title: Saffron Usage Feedback Survey
     pages:
     - id: 1
-      name: user_info
-      label: User Information
-      hint: null
-      type: text
-      options: []
+      name: respondent_role
+      label: How Would You Describe Yourself?
+      hint: Choose the role that best fits your saffron use.
+      type: select_one
+      options:
+      - Home cook
+      - Professional chef
+      - Retail buyer or reseller
+      - Occasional user
       required: false
     - id: 2
-      name: saffron_use
-      label: How often do you use saffron?
-      hint: null
+      name: cooking_frequency
+      label: How Often Do You Cook With Saffron?
+      hint: Consider the last three months.
       type: select_one
       options:
-      - Slightly
-      - Occasionally
-      - Very frequently
-      required: false
+      - Never — I am curious but have not tried it yet
+      - A few times a year
+      - Once or twice a month
+      - Weekly
+      - Several times a week
+      required: true
     - id: 3
-      name: saffron_satisfaction
-      label: How satisfied are you with saffron?
-      hint: null
-      type: select_one
+      name: primary_use
+      label: What Do You Mainly Use Saffron For?
+      hint: Select all that apply.
+      type: select_multiple
       options:
-      - Very satisfied
-      - Somewhat satisfied
-      - Neutral
-      - Somewhat dissatisfied
-      - Very dissatisfied
+      - Flavor and aroma in cooking
+      - Natural coloring
+      - Traditional or cultural recipes
+      - Health or wellness routine
+      - Gifting or resale
       required: false
     - id: 4
-      name: benefits
-      label: What benefits do you get from using saffron?
-      hint: null
-      type: select_multiple
+      name: satisfaction_overall
+      label: Overall, How Satisfied Are You With Your Saffron?
+      hint: Think about aroma, color, and flavor.
+      type: select_one
       options:
-      - Mood improvement
-      - Skin care
-      - Culinary
-      - Other (please specify)
+      - Very satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Very dissatisfied
       required: false
     - id: 5
-      name: challenges
-      label: What challenges do you face while using saffron?
-      hint: null
-      type: select_multiple
+      name: purchase_source
+      label: Where Do You Usually Buy Saffron?
+      hint: Choose your most common source.
+      type: select_one
       options:
-      - Limited availability
-      - High cost
-      - Difficulty preparing
-      - Other (please specify)
+      - Local grocery or spice shop
+      - Specialty or ethnic market
+      - Online marketplace
+      - Direct from farm or importer
+      - I have not purchased saffron yet
       required: false
     - id: 6
-      name: comments
-      label: Any comments or suggestions
-      hint: null
-      type: note
-      options: []
+      name: purchase_frequency
+      label: How Often Do You Purchase Saffron?
+      hint: How often you buy a new supply.
+      type: select_one
+      options:
+      - Less than once a year
+      - Once or twice a year
+      - Every few months
+      - Monthly or more often
+      - Never
       required: false
     - id: 7
-      name: saffron_usage_frequency
-      label: How often do you use saffron in cooking?
-      hint: null
+      name: price_sensitivity
+      label: How Important Is Price When You Choose Saffron?
+      hint: How much price influences your decision.
       type: select_one
       options:
-      - Never
-      - Less than once a week
-      - 1-2 times a week
-      - 3-4 times a week
-      - 5-6 times a week
-      - Daily
+      - Very important
+      - Somewhat important
+      - Not very important
+      - Not at all important
       required: false
     - id: 8
-      name: saffron_purchasing_frequency
-      label: How often do you purchase saffron?
-      hint: null
+      name: price_satisfaction
+      label: How Satisfied Are You With the Price You Pay?
+      hint: Considering quality and quantity received.
       type: select_one
       options:
-      - Never
-      - Less than once a month
-      - Once a month
-      - 2-3 times a month
-      - More often than once a week
+      - Very satisfied
+      - Somewhat satisfied
+      - Neutral
+      - Somewhat dissatisfied
+      - Very dissatisfied
       required: false
     - id: 9
-      name: saffron_recommend
-      label: Would you recommend saffron to friends and family?
-      hint: null
-      type: select_one
+      name: challenges
+      label: What Challenges Have You Experienced?
+      hint: Select all that apply.
+      type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - High cost
+      - Hard to find authentic product
+      - Unsure how much to use
+      - Inconsistent quality
+      - Short shelf life concerns
+      - No challenges
       required: false
     - id: 10
-      name: saffron_importance
-      label: How important is saffron for you?
-      hint: null
+      name: likelihood_to_recommend
+      label: How Likely Are You to Recommend Saffron to Others?
+      hint: Would you suggest it to friends or family?
       type: select_one
       options:
-      - Not at all
-      - Somewhat
-      - Very
+      - Very likely
+      - Somewhat likely
+      - Not very likely
+      - Not at all likely
       required: false
     - id: 11
-      name: saffron_source
-      label: Where do you usually get your saffron?
-      hint: null
-      type: select_one
-      options:
-      - Local store
-      - Online
-      - Other
-      required: false
-    - id: 12
-      name: saffron_cost
-      label: How much do you pay for 1 gram of saffron?
-      hint: null
-      type: number
+      name: additional_feedback
+      label: Additional Comments or Suggestions
+      hint: Optional — share ideas to improve saffron quality, packaging, or education.
+      type: note
       options: []
-      required: false
-    - id: 13
-      name: saffron_satisfaction_rating
-      label: What do you usually pay for 1 gram of saffron?
-      hint: null
-      type: select_one
-      options:
-      - 0-50
-      - 50-75
-      - 75-100
-      - 100-150
-      - 150-200
-      - 200+
-      required: false
-    - id: 14
-      name: saffron_purchasing_frequency_important
-      label: How important is the price when you purchase saffron?
-      hint: null
-      type: select_one
-      options:
-      - Not at all important
-      - Slightly important
-      - Somewhat important
-      - Very important
-      required: false
-    - id: 15
-      name: saffron_price_satisfaction
-      label: Are you satisfied with the price of saffron?
-      hint: null
-      type: select_one
-      options:
-      - Very satisfied
-      - Somewhat satisfied
-      - Neutral
-      - Somewhat dissatisfied
-      - Very dissatisfied
-      required: false
-    - id: 16
-      name: saffron_purchasing_satisfaction
-      label: How satisfied are you with your saffron purchasing experience?
-      hint: null
-      type: select_one
-      options:
-      - Very satisfied
-      - Somewhat satisfied
-      - Neutral
-      - Somewhat dissatisfied
-      - Very dissatisfied
-      required: false
-    - id: 17
-      name: saffron_satisfaction_important
-      label: How important is saffron satisfaction to you?
-      hint: null
-      type: select_one
-      options:
-      - Not at all important
-      - Slightly important
-      - Somewhat important
-      - Very important
-      required: false
-    - id: 18
-      name: saffron_purchasing_frequency_important
-      label: How important is the frequency of saffron purchasing to you?
-      hint: null
-      type: select_one
-      options:
-      - Not at all important
-      - Slightly important
-      - Somewhat important
-      - Very important
-      required: false
-    - id: 19
-      name: saffron_recommends
-      label: How likely is it that you recommend saffron to others?
-      hint: null
-      type: select_one
-      options:
-      - Not at all likely
-      - Somewhat likely
-      - Very likely
-      required: false
-    - id: 20
-      name: saffron_importance
-      label: How would you describe the importance of saffron in your life?
-      hint: null
-      type: select_one
-      options:
-      - Not at all
-      - Slightly
-      - Somewhat
-      - Very important
-      required: false
-    - id: 21
-      name: saffron_importance_of_saffron
-      label: How much would you say saffron adds to your life?
-      hint: null
-      type: select_one
-      options:
-      - Not at all
-      - A little
-      - Somewhat
-      - Very much
-      required: false
-    - id: 22
-      name: saffron_happiness
-      label: How happy do you feel when you use saffron?
-      hint: null
-      type: select_one
-      options:
-      - Not at all
-      - Somewhat
-      - Very happy
-      required: false
-    - id: 23
-      name: saffron_health
-      label: Do you use saffron for health reasons?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 24
-      name: saffron_wellness
-      label: Do you use saffron for wellness reasons?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 25
-      name: saffron_culinary
-      label: Do you use saffron for culinary reasons?
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
       required: false

@@ -1,27 +1,42 @@
-# tape_in_hair_extension_placement_checklist - Help Guide
+# Tape-In Hair Extension Placement Checklist - Help Guide
+
 ## Purpose
-The Tape In Hair Extension Placement Checklist is a tool used by professionals in the hair industry to ensure accurate and consistent placement of tape-in hair extensions. This form helps in identifying the type of hair, length, and other relevant details of the client's hair, enabling a more precise and personalized hair extension placement process.
+This checklist lets a stylist document the key decisions of a tape-in hair extension appointment: the client's natural hair texture, length, and density, how many wefts were placed and where, and whether color match and aftercare were confirmed. It is filled out by the styling professional during the service and kept with the client's record. The result is a consistent placement history that makes move-up appointments faster and keeps every stylist who works with the client on the same page.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1.  Enter the client's information in the `client_info` field.
-2.  Select the type of hair you are working with by choosing one of the options in the `hair_type` field.
-3.  Indicate the length of the hair by selecting one or more options in the `hair_length` field.
-4.  If you're using a numerical value, enter the hair thickness in the `hair_thickness` field.
-5.  Choose the type of tape-in hair extension method you'll be using by selecting one of the options in the `tape_in_type` field.
-6.  Determine if the hair section is sectioned or not by selecting one of the options in the `sectioned` field.
-7.  Identify the hair section that will be receiving the hair extension by selecting one or more options in the `hair_section` field.
-8.  If necessary, add additional comments or notes in the `comments` field.
+1. Enter the client's name, the date, and their natural hair details before you start sectioning.
+2. Confirm the color match in natural light and record it, along with the brand or line you are using.
+3. As you work, log the number of wefts, the areas receiving extensions, and any row plan notes.
+4. Before the client leaves, complete the scalp check and aftercare confirmations and set the suggested move-up date.
 
 ## Field-by-Field Explanation
 
-* **Client Info** (`client_info`, text, required: false): Enter the client's name and contact information.
-* **Hair Type** (`hair_type`, select_one, required: false): Select the type of hair you're working with. Options include Micro Loop, Tape in, and Hair Bond.
-* **Hair Length** (`hair_length`, select_multiple, required: false): Select one or more lengths of the client's hair.
-* **Hair Thickness** (`hair_thickness`, number, required: false): Enter the thickness of the client's hair using a numerical value.
-* **Tape In Type** (`tape_in_type`, select_one, required: false): Choose the type of tape-in hair extension method you'll be using. Options include Hand-tied, Root, Micro, and Stick-Tie.
-* **Sectioned** (`sectioned`, select_one, required: false): Determine if the hair section is sectioned or not. Select 'True' for sectioned or 'False' for non-sectioned.
-* **Hair Section** (`hair_section`, select_multiple, required: false): Identify the hair section that will be receiving the hair extension by selecting one or more options.
-* **Hair Length Section** (`hair_length_section`, text, required: false): Add any additional comments or notes about the hair length section.
-* **Comments** (`comments`, text, required: false): Enter any additional comments or notes about the client's hair or the hair extension placement process.
+* **Client name** (text, required): Who received the service; ties this record to their history.
+* **Appointment date** (date, required): When the placement was done.
+* **Natural hair texture** (Straight/Wavy/Curly/Coily, required): Drives how the wefts are distributed and how the blend will fall.
+* **Natural hair length** (Short/Medium/Long, required): Current length before extensions, measured to shoulder, armpit, or past.
+* **Hair density** (Fine/Medium/Thick, required): How much natural hair the tapes must support; fine hair usually means smaller panels placed higher.
+* **Color match confirmed?** (Yes/No, required): Whether you checked the extension shade against the client's ends in natural light before applying.
+* **Extension brand or line** (text, optional): The product used, so reorders match exactly.
+* **Number of wefts placed** (number, required): Total pieces applied during this appointment.
+* **Placement areas** (Back rows/Sides/Crown framing/Full head, required): Which zones received wefts.
+* **Row plan notes** (text, optional): Row-by-row detail such as counts per row or spacing adjustments for this client's head shape.
+* **Scalp checked before placement?** (Yes/No, required): Confirms you inspected for irritation, sores, or product buildup and found the scalp suitable for adhesive panels.
+* **Aftercare explained?** (Yes/No, required): Whether you covered the wash-wait period, recommended products, and brushing habits with the client.
+* **Suggested move-up date** (date, optional): Typically six to eight weeks out, adjusted to the client's growth rate.
+* **Stylist name** (text, required): Who performed the placement.
+* **Notes** (text, optional): Anything else worth remembering for the next visit.
+
+### Tips
+
+- Write the row plan while you work, not from memory at the end of the day; future move-ups depend on knowing where each panel sits.
+- Photograph the finished placement with the client's permission and attach it to their record alongside this checklist.
+- If the scalp shows redness, broken skin, or recent chemical burn, reschedule rather than applying tape over it.
+
+## Before Publishing
+
+- This checklist is an internal salon record. It does not replace the manufacturer's application instructions for the specific tape and hair line you use, and it does not create any guarantee of wear time or hair condition outcomes.
+- Follow the adhesive manufacturer's guidance on sensitivity testing before first-time clients, and record the result in your client file.
+- Decline or postpone placement when the scalp or hair condition makes adhesive panels unsuitable, and note the reason here.
+- Adjust the density, length, and area options to match the terminology your salon actually uses before rolling this out to the team.

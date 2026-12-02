@@ -1,206 +1,137 @@
 inputSchema:
   type: object
   properties:
-    title: professional-risk-assessment-questionnaire
+    title: Professional Workplace Risk Assessment Questionnaire
     pages:
     - id: 1
-      name: introduction
-      label: What is your name
-      hint: null
+      name: assessor_name
+      label: Assessor Name
+      hint: Enter the full name of the person completing this assessment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: job_title
-      label: job title
-      hint: null
+      label: Job Title
+      hint: Enter the role or job title of the person or group being assessed.
       type: text
       options: []
       required: true
     - id: 3
-      name: risk_areas
-      label: What are the main areas of your workplace?
-      hint: null
-      type: select_multiple
-      options:
-      - Area 1
-      - Area 2
-      - Area 3
-      - Area 4
-      - Area 5
-      - Area 6
-      - Area 7
-      - Area 8
-      required: false
-    - id: 4
-      name: training_procedure
-      label: Training Procedure
-      hint: null
-      type: select_one
-      options:
-      - Procedure 1
-      - Procedure 2
-      - Procedure 3
-      - Procedure 4
-      - Procedure 5
-      - Procedure 6
-      required: true
-    - id: 5
-      name: prophets
-      label: Prophets
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: risk_management_process
-      label: risk management process
-      hint: null
+      name: department
+      label: Department or Work Area
+      hint: Enter the department, team, or physical work area this assessment covers.
       type: text
       options: []
       required: true
-    - id: 7
-      name: hazard_areas
-      label: hazard areas
-      hint: null
+    - id: 4
+      name: risk_areas
+      label: Workplace Areas Assessed
+      hint: Select all areas included in this assessment.
       type: select_multiple
       options:
-      - Hazard 1
-      - Hazard 2
-      - Hazard 3
-      - Hazard 4
-      - Hazard 5
-      - Hazard 6
-      - Hazard 7
-      - Hazard 8
+      - Office or Desk Work
+      - Warehouse or Stockroom
+      - Production or Workshop Floor
+      - Laboratory
+      - Kitchen or Food Preparation
+      - Outdoor or Field Work
+      - Driving or Vehicle Operation
+      - Client Homes or Remote Sites
       required: false
+    - id: 5
+      name: hazard_areas
+      label: Hazard Categories Present
+      hint: Select all hazard types observed in the assessed area.
+      type: select_multiple
+      options:
+      - Manual Handling and Ergonomics
+      - Slips, Trips, and Falls
+      - Machinery and Equipment
+      - Hazardous Substances
+      - Electrical
+      - Fire and Explosion
+      - Psychosocial and Workload
+      - Biological or Infection Risk
+      required: false
+    - id: 6
+      name: risk_management_process
+      label: Current Risk Controls in Place
+      hint: Briefly describe existing controls, e.g., training, guards, PPE, procedures.
+      type: note
+      options: []
+      required: true
+    - id: 7
+      name: training_status
+      label: Relevant Training Completed
+      hint: Select the most recent training status for the affected staff.
+      type: select_one
+      options:
+      - Fully Trained — All Required Courses Current
+      - Partially Trained — Some Refresher Due
+      - Not Yet Trained
+      - Training Not Applicable to This Role
+      required: true
     - id: 8
       name: risk_level
-      label: risk level
-      hint: null
-      type: number
-      options: []
+      label: Overall Risk Level
+      hint: Select the assessed risk level before additional controls.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Very High
       required: true
     - id: 9
       name: risk_assessment_date
-      label: Date of risk assessment
-      hint: null
+      label: Assessment Date
+      hint: Select the date this assessment was completed.
       type: date
       options: []
       required: true
     - id: 10
-      name: risk_assessment_employee_count
-      label: Number of employees
-      hint: null
-      type: number
+      name: risk_assessment_review_date
+      label: Planned Review Date
+      hint: Select the date this assessment should be reviewed.
+      type: date
       options: []
       required: true
     - id: 11
       name: risk_assessment_comments
-      label: Comments
-      hint: null
+      label: Additional Observations
+      hint: Add any observations, photos referenced, or follow-up actions needed.
       type: note
       options: []
       required: false
     - id: 12
       name: risk_assessment_signoff_approval
-      label: Signoff/Approval
-      hint: null
+      label: Assessment Outcome
+      hint: Select the outcome after review by the responsible manager.
       type: select_one
       options:
-      - Approved
-      - Not Approved
+      - Approved — No Further Action Needed
+      - Approved with Actions
+      - Not Approved — Reassessment Required
       required: true
     - id: 13
-      name: risk_assessment_review_date
-      label: Review Date
-      hint: null
-      type: date
+      name: risk_assessment_reviewer_name
+      label: Reviewer Name
+      hint: Enter the name of the manager or safety lead reviewing this assessment.
+      type: text
       options: []
       required: true
     - id: 14
-      name: risk_assessment_reviewer_signature
-      label: Reviewer Signature
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: risk_assessment_reviewer_name
-      label: Reviewer Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: risk_assessment_reviewer_title
-      label: Reviewer Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: risk_assessment_reviewer_email
       label: Reviewer Email
-      hint: null
+      hint: Enter the reviewer's email for follow-up.
       type: email
       options: []
       required: true
-    - id: 18
-      name: risk_assessment_reviewer_department
-      label: Reviewer Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: risk_assessment_reviewer_phone
-      label: Reviewer Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: risk_assessment_reviewer_location
-      label: Reviewer Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: risk_assessment_reviewer_remarks
-      label: Reviewer Remarks
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
+    - id: 15
       name: risk_assessment_reviewer_signature_date
       label: Reviewer Signature Date
-      hint: null
+      hint: Select the date the reviewer signed off.
       type: date
-      options: []
-      required: false
-    - id: 23
-      name: risk_assessment_reviewer_signature_title
-      label: Reviewer Signature Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: risk_assessment_reviewer_signature_name
-      label: Reviewer Signature Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: risk_assessment_reviewer_signature_remark
-      label: Reviewer Signature Remark
-      hint: null
-      type: text
       options: []
       required: false

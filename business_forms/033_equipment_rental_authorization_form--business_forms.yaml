@@ -1,64 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: equipment_rental_authorization_form
+    title: Equipment Rental Authorization Form
     pages:
     - id: 1
-      name: rental_date
-      label: Rental Date
-      hint: null
-      type: date
+      name: requester_name
+      label: Requester Full Name
+      hint: Person who will be responsible for the rented equipment.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: equipment_description
-      label: Equipment Description
-      hint: Provide detailed information about the equipment being rented.
+      name: requester_email
+      label: Requester Email
+      hint: Email for the rental confirmation and return instructions.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: requester_phone
+      label: Requester Phone
+      hint: Phone number for coordination of pickup or delivery.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 4
       name: equipment_type
       label: Equipment Type
-      hint: null
+      hint: Category of equipment you are requesting.
       type: select_one
       options:
-      - equipment type 1
-      - equipment type 2
-      required: false
-    - id: 4
+      - Heavy Machinery
+      - Power Tools
+      - Audio / Visual Equipment
+      - Vehicles / Trailers
+      - Other
+      required: true
+    - id: 5
+      name: equipment_description
+      label: Equipment Description
+      hint: Specific model, quantity, and any accessories needed.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: rental_start_date
+      label: Rental Start Date
+      hint: Date you need the equipment.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: rental_end_date
+      label: Rental End Date
+      hint: Expected return date per your rental agreement.
+      type: date
+      options: []
+      required: true
+    - id: 8
       name: rental_term
       label: Rental Term
-      hint: null
+      hint: Choose the term that matches your dates.
       type: select_one
       options:
-      - rental term 1
-      - rental term 2
-      - rental term 3
-      - rental term 4
-      - rental term 5
+      - Daily
+      - Weekly
+      - Monthly
+      - Custom dates
+      required: true
+    - id: 9
+      name: pickup_method
+      label: Pickup or Delivery
+      hint: How you will receive the equipment.
+      type: select_one
+      options:
+      - Customer pickup
+      - Company delivery
       required: false
-    - id: 5
-      name: rental_term_length
-      label: Rental Term Length
-      hint: null
-      type: number
+    - id: 10
+      name: authorization_acknowledgment
+      label: Authorization Acknowledgment
+      hint: Confirm you have read the rental terms, accept responsibility for the equipment, and will return it in the same condition.
+      type: select_one
+      options:
+      - I understand and agree to the rental terms and accept responsibility
+      - I do not agree
+      required: true
+    - id: 11
+      name: authorizer_name
+      label: Authorizer Name
+      hint: Name of the manager or rental agent authorizing the rental if approval is required.
+      type: text
       options: []
       required: false
-    - id: 6
-      name: equipment_status
-      label: Equipment Status
-      hint: null
-      type: select_one
-      options:
-      - equipment status 1
-      - equipment status 2
-      - equipment status 3
-      required: false
-    - id: 7
-      name: customer_signature
+    - id: 12
+      name: authorizer_signature
       label: Customer Signature
-      hint: null
-      type: note
+      hint: Type your full name as an acknowledgment of the terms above.
+      type: text
       options: []
-      required: false
+      required: true

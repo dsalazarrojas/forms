@@ -1,197 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: travel_expense_claim_form
+    title: Business Travel Expense Claim Form
     pages:
     - id: 1
-      name: travel_expense_claim_form
-      label: Travel Expense Claim
-      hint: null
+      name: claimant_name
+      label: Employee Name
+      hint: Your full name as it appears in payroll
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: travel_expense_date
-      label: Travel Date
-      hint: null
-      type: date
+      name: employee_id
+      label: Employee ID
+      hint: Your employee or staff ID number
+      type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: travel_expense_start_date
-      label: Travel Start Date
-      hint: null
-      type: date
+      name: department
+      label: Department
+      hint: Your department or cost center
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: travel_expense_end_date
-      label: Travel End Date
-      hint: null
+      name: travel_destination
+      label: Destination
+      hint: City and country or cities visited
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: travel_purpose
+      label: Purpose of Travel
+      hint: Reason for the trip (e.g., client meeting, conference, site visit)
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: travel_start_date
+      label: Travel Start Date
+      hint: First day of travel
       type: date
       options: []
-      required: false
-    - id: 5
-      name: travel_expense_start_time
-      label: Travel Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 6
-      name: travel_expense_end_time
-      label: Travel End Time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 7
-      name: travel_expense_destination
-      label: Travel Destination
-      hint: null
-      type: text
+      name: travel_end_date
+      label: Travel End Date
+      hint: Last day of travel
+      type: date
       options: []
-      required: false
+      required: true
     - id: 8
-      name: travel_expense_reason
-      label: Travel Reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: travel_expense_claimed_by
-      label: Travel Expense Claimed By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: travel_expense_approved_by
-      label: Travel Expense Approved By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: travel_expense_approved_status
-      label: Travel Expense Approved Status
-      hint: null
-      type: select_one
-      options:
-      - Approved
-      - Rejected
-      - Pending
-      required: false
-    - id: 12
-      name: travel_expense_category
-      label: Travel Expense Category
-      hint: null
+      name: expense_category
+      label: Expense Categories
+      hint: Select all categories you are claiming
       type: select_multiple
       options:
       - Airfare
-      - Car Rental
+      - Train or Ground Transport
+      - Car Rental and Fuel
       - Accommodation
-      - Food
+      - Meals and Per Diem
+      - Conference or Registration Fees
       - Other
-      required: false
-    - id: 13
-      name: travel_expense_currency
-      label: Travel Expense Currency
-      hint: null
+      required: true
+    - id: 9
+      name: total_amount
+      label: Total Amount Claimed
+      hint: Total of all receipts in this claim
+      type: number
+      options: []
+      required: true
+    - id: 10
+      name: currency
+      label: Currency
+      hint: Currency of the total amount
       type: select_one
       options:
       - USD
       - EUR
+      - GBP
       - JPY
+      - Other
+      required: true
+    - id: 11
+      name: reimbursement_method
+      label: Preferred Reimbursement Method
+      hint: How you would like to be reimbursed
+      type: select_one
+      options:
+      - Bank transfer — payroll account
+      - Bank transfer — other account (provide details to finance separately)
+      - Company card credit
+      required: false
+    - id: 12
+      name: receipt_notes
+      label: Receipt Details
+      hint: List receipt numbers or attach receipts through your expense system — do not paste banking details here
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: approver_name
+      label: Manager or Approver Name
+      hint: Person authorized to approve this claim
+      type: text
+      options: []
       required: false
     - id: 14
-      name: travel_expense_currency_rate
-      label: Travel Expense Currency Rate
-      hint: null
-      type: number
+      name: approver_email
+      label: Approver Email
+      hint: Email of the approving manager for follow-up
+      type: email
       options: []
       required: false
     - id: 15
-      name: travel_expense_amount
-      label: Travel Expense Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: travel_expense_reimbursed_by
-      label: Travel Expense Reimbursed By
-      hint: null
-      type: select_one
-      options:
-      - Employee
-      - Company
-      - Other
-      required: false
-    - id: 17
-      name: travel_expense_reimbursment_method
-      label: Travel Expense Reimbursment Method
-      hint: null
-      type: select_one
-      options:
-      - Cash
-      - Bank Transfer
-      - Other
-      required: false
-    - id: 18
-      name: travel_expense_additional_notes
-      label: Travel Expense Additional Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: travel_expense_attachment
-      label: Travel Expense Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: travel_expense_submitter
-      label: Travel Expense Submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: travel_expense_approved_by_date
-      label: Travel Expense Approved By Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: travel_expense_approved_by_time
-      label: Travel Expense Approved By Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: travel_expense_reimbursed_by_date
-      label: Travel Expense Reimbursed By Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: travel_expense_reimbursed_by_time
-      label: Travel Expense Reimbursed By Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 25
-      name: travel_expense_submitted_by
-      label: Travel Expense Submitted By
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else finance should know about this claim
       type: text
       options: []
       required: false

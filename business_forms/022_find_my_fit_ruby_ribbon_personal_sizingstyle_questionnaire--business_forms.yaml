@@ -1,175 +1,125 @@
 inputSchema:
   type: object
   properties:
-    title: find-my-fit-ruby-ribbon-personal-sizingstyle-questionnaire
+    title: Find My Fit Ruby Ribbon Personal Sizing and Style Questionnaire
     pages:
     - id: 1
-      name: customer_info
-      label: Customer Info
-      hint: null
-      type: note
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as you would like your stylist to address you.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: size_preference
-      label: Size Preference
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: date_of_birth
-      label: Date of Birth
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: Enter the email where you would like to receive your fit recommendations.
+      type: email
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 3
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: Enter your mobile number in case your stylist needs to follow up.
       type: text
       options: []
       required: false
+    - id: 4
+      name: preferred_contact
+      label: Preferred Contact Method
+      hint: Choose how you would like your stylist to contact you.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Text Message
+      required: false
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: height
+      label: Height
+      hint: Enter your height (e.g., 5'6" or 168 cm).
+      type: text
       options: []
       required: false
     - id: 6
-      name: height
-      label: Height
-      hint: null
-      type: number
+      name: current_bra_size
+      label: Current Bra Size
+      hint: Enter your current bra size if known (e.g., 36C). Leave blank if unsure.
+      type: text
       options: []
       required: false
     - id: 7
-      name: waist
-      label: Waist
-      hint: null
-      type: number
-      options: []
+      name: usual_dress_size
+      label: Usual Dress Size
+      hint: Select the size you most often wear in dresses or tops.
+      type: select_one
+      options:
+      - XS (0-2)
+      - S (4-6)
+      - M (8-10)
+      - L (12-14)
+      - XL (16-18)
+      - 1X (20-22)
+      - 2X (24-26)
+      - 3X (28-30)
+      - Not Sure
       required: false
     - id: 8
-      name: hips
-      label: Hips
-      hint: null
+      name: bust_measurement
+      label: Bust Measurement
+      hint: Measure around the fullest part of your bust in inches (optional).
       type: number
       options: []
       required: false
     - id: 9
-      name: measurements
-      label: Measurements
-      hint: null
-      type: note
+      name: waist_measurement
+      label: Waist Measurement
+      hint: Measure around your natural waistline in inches (optional).
+      type: number
       options: []
       required: false
     - id: 10
-      name: bust_measurement
-      label: Bust Measurement
-      hint: null
+      name: hip_measurement
+      label: Hip Measurement
+      hint: Measure around the fullest part of your hips in inches (optional).
       type: number
       options: []
       required: false
     - id: 11
-      name: hip_waist_ratio
-      label: Hip Waist Ratio
-      hint: null
-      type: number
-      options: []
+      name: fit_preference
+      label: Fit Preference
+      hint: What kind of fit and support are you looking for?
+      type: select_one
+      options:
+      - Maximum Support and Shaping
+      - Light Support and Comfort
+      - Balanced Support and Comfort
+      - Not Sure - Recommend for Me
       required: false
     - id: 12
-      name: girth
-      label: Girth
-      hint: null
-      type: number
-      options: []
+      name: style_interests
+      label: Styles You Are Interested In
+      hint: Select all styles you would like to learn more about.
+      type: select_multiple
+      options:
+      - Cami Collection
+      - Demiette Collection
+      - Leggings and Bottoms
+      - Shapewear
+      - Activewear
+      - Layering Pieces
       required: false
     - id: 13
-      name: inseam
-      label: Inseam
-      hint: null
-      type: number
+      name: fit_challenge
+      label: Biggest Fit Challenge
+      hint: Describe any fit issues you currently experience, such as gaping, rolling, or discomfort.
+      type: text
       options: []
       required: false
     - id: 14
-      name: inseam_hem
-      label: Inseam Hem
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: inseam_waist
-      label: Inseam Waist
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 16
-      name: sleeve_length
-      label: Sleeve Length
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 17
-      name: sleeve_slope
-      label: Sleeve Slope
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: shoulder_slope
-      label: Shoulder Slope
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: arm_slope
-      label: Arm Slope
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: sleeve_cap
-      label: Sleeve Cap
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: sleeve_hem
-      label: Sleeve Hem
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: arm_hole
-      label: Arm Hole
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: neck_slope
-      label: Neck Slope
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: neck_hole
-      label: Neck Hole
-      hint: null
-      type: number
+      name: color_style_preferences
+      label: Color and Style Preferences
+      hint: Tell your stylist about colors, fabrics, or styles you love or want to avoid.
+      type: text
       options: []
       required: false

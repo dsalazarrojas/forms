@@ -1,61 +1,87 @@
 inputSchema:
   type: object
   properties:
-    title: free-dj-contract
+    title: DJ Service Contract
     pages:
     - id: 1
       name: dj_name
       label: DJ Name
-      hint: null
+      hint: Name of the DJ or DJ company providing the music.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: client_name
       label: Client Name
-      hint: null
+      hint: Name of the person or organization booking the DJ.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: date
-      label: Event Date
-      hint: null
-      type: date
+      name: client_email
+      label: Client Email
+      hint: Email address for sending the contract and invoice.
+      type: email
       options: []
       required: false
     - id: 4
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
+      name: client_phone
+      label: Client Phone
+      hint: Best phone number to reach the client.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
+      name: event_type
+      label: Event Type
+      hint: What kind of event is the DJ playing?
+      type: select_one
+      options:
+      - Wedding
+      - Corporate event
+      - Private party
+      - School or community event
+      - Other
       required: false
     - id: 6
+      name: event_date
+      label: Event Date
+      hint: Date of the event.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: start_time
+      label: Start Time
+      hint: Time the DJ's set is scheduled to begin.
+      type: time
+      options: []
+      required: true
+    - id: 8
+      name: end_time
+      label: End Time
+      hint: Time the DJ's set is scheduled to end.
+      type: time
+      options: []
+      required: true
+    - id: 9
       name: venue
       label: Venue
-      hint: null
+      hint: Address or location where the event takes place.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: payment
-      label: Payment
-      hint: null
+      required: true
+    - id: 10
+      name: payment_amount
+      label: Agreed Payment
+      hint: Total fee agreed for the DJ's services, in your local currency.
       type: number
+      options: []
+      required: true
+    - id: 11
+      name: agreed_terms
+      label: Other Agreed Terms
+      hint: Deposit, cancellation, or other terms agreed by both parties.
+      type: text
       options: []
       required: false

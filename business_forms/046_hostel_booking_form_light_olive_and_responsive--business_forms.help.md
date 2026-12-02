@@ -1,39 +1,37 @@
-# hostel_booking_form_light_olive_and_responsive - Help Guide
+# Hostel Room Booking Request - Help Guide
+
 ## Purpose
-This form is used for booking a room at the hostel.
+
+Use this form to request a room at the hostel for specific dates. It is for travelers booking directly with the hostel who need to specify dates, room preferences, and contact details. Each submission creates a booking inquiry that staff review and confirm based on availability.
 
 ## How To Complete This Form
-1. Fill out the checkin and checkout dates in the format mm/dd/yyyy.
-2. Select your room type from the dropdown menu.
-3. Enter your room number (if applicable).
-4. Enter your name.
-5. Enter your email address.
-6. Enter your phone number.
-7. Choose a payment method.
-8. Enter any additional comments or messages in the "Message" field.
-9. Confirm your phone number and email address.
-10. Confirm your arrival and departure dates (this may be necessary for each date field).
-11. Click the "Submit" button to complete the form.
+
+1. Select your check-in and check-out dates and choose the room type you prefer.
+2. Enter the guest name, email, and phone — these are used for the confirmation.
+3. Add a preferred room number if you have one, plus the number of guests and estimated arrival time.
+4. Select your payment method and use the special requests field for accessibility needs or questions.
+5. Re-enter your email to confirm it and submit the request.
 
 ## Field-by-Field Explanation
-* **Checkin** (`checkin`, `date`, optional): Enter your checkin date in the format mm/dd/yyyy.
-* **Checkout** (`checkout`, `date`, optional): Enter your checkout date in the format mm/dd/yyyy.
-* **Room Type** (`room_type`, `select_one`, optional): Select your desired room type (single, double, or triple).
-* **Room Number** (`room_number`, `number`, optional): Enter your room number (if applicable).
-* **Name** (`name`, `text`, optional): Enter your name.
-* **Email** (`email`, `email`, optional): Enter your email address.
-* **Phone** (`phone`, `text`, optional): Enter your phone number.
-* **Arrival Date** (`arrival_date`, `date`, optional): Confirm your arrival date in the format mm/dd/yyyy.
-* **Departure Date** (`departure_date`, `date`, optional): Confirm your departure date in the format mm/dd/yyyy.
-* **Payment Method** (`payment_method`, `select_multiple`, optional): Choose a payment method (card, transfer, or other).
-* **Message** (`message`, `note`, optional): Enter any additional comments or messages.
-* **Confirm Phone** (`confirm_phone`, `text`, optional): Confirm your phone number.
-* **Confirm Email** (`confirm_email`, `email`, optional): Confirm your email address.
-* **Confirm Message** (`confirm_message`, `note`, optional): Confirm any additional comments or messages.
-* **Confirm Arrival Date** (`confirm_arrival_date`, `date`, optional): Confirm your arrival date in the format mm/dd/yyyy.
-* **Confirm Departure Date** (`confirm_departure_date`, `date`, optional): Confirm your departure date in the format mm/dd/yyyy.
-* **Confirm Arrival Date 2**, **Confirm Departure Date 2**, **...**, **Confirm Arrival Date 9**, **Confirm Departure Date 9** (`confirm_arrival_date2`, `date`, optional), (`confirm_departure_date2`, `date`, optional), ... (`confirm_arrival_date9`, `date`, optional), (`confirm_departure_date9`, `date`, optional): Confirm your arrival and departure dates for each of the multiple confirm fields.
+
+* **Check-In Date** (`checkin`, date, required): Planned arrival date.
+* **Check-Out Date** (`checkout`, date, required): Planned departure date.
+* **Room Type** (`room_type`, select_one, required): Preference — Single Bed, Double Room, Triple Room, or Dormitory Bed.
+* **Preferred Room Number** (`room_number`, text, optional): Specific room request, if any; leave blank if flexible.
+* **Guest Full Name** (`name`, text, required): Full name for the reservation holder.
+* **Guest Email** (`email`, email, required): Email where booking confirmation will be sent.
+* **Guest Phone** (`phone`, text, required): Phone number for booking contact.
+* **Estimated Arrival Time** (`arrival_time`, time, optional): Expected arrival time on check-in day.
+* **Number of Guests** (`guest_count`, number, required): Total guests included in this booking.
+* **Payment Method** (`payment_method`, select_one, optional): Preference — Credit Card, Bank Transfer, Pay in Person, or Other.
+* **Special Requests** (`message`, note, optional): Accessibility needs, late check-in notes, or questions for staff.
+* **Confirm Email Address** (`confirm_email`, email, required): Re-enter email to ensure it is correct.
+
+## Before Publishing
+
+Update room types, pricing, and cancellation terms to match your current offering and link to the full booking policy. Remove the "light olive and responsive" style label from any public title — it describes a theme, not the use case. If you take payments online, add a clear statement about when payment is charged and how confirmations are sent. Do not guarantee availability on submission; state that bookings are confirmed by staff reply.
 
 ## Tips
-* Make sure to double-check your dates and phone number.
-* If you have any questions or concerns, you can ask the hostel staff for assistance.
+
+* Check that your check-out date is after your check-in date before submitting.
+* Add an estimated arrival time if you expect to arrive late so staff can arrange check-in.

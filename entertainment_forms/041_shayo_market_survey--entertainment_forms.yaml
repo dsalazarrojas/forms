@@ -1,66 +1,72 @@
 inputSchema:
   type: object
   properties:
-    title: shayo_market_survey
+    title: Shayo Entertainment Audience Survey
     pages:
     - id: 1
       name: home_screen
-      label: Home Screen
-      hint: null
+      label: How Did You Hear About Shayo?
+      hint: For example, a friend, social media, an event, or an advertisement — one short phrase is plenty.
       type: text
       options: []
       required: false
     - id: 2
       name: user_preferences
-      label: user_preferences
-      hint: null
+      label: Which Types of Entertainment Do You Enjoy?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - music
-      - sports
-      - movies
-      required: false
+      - Music
+      - Sports
+      - Movies
+      - TV series
+      - Live events & concerts
+      - Comedy
+      - Gaming
+      required: true
     - id: 3
       name: location
-      label: location
-      hint: null
+      label: Where Do You Usually Watch or Stream?
+      hint: Pick the setting where you consume most of your entertainment.
       type: select_one
       options:
-      - home
-      - office
+      - At home
+      - At work or school
+      - While commuting
+      - Somewhere else
       required: false
     - id: 4
       name: time_of_day
-      label: time_of_day
-      hint: null
+      label: Usual Viewing or Listening Time
+      hint: Roughly when you tune in most often — an approximate time like 20:30 is perfect.
       type: time
       options: []
-      required: true
+      required: false
     - id: 5
       name: date_of_birth
-      label: date_of_birth
-      hint: null
+      label: Date of Birth
+      hint: Used only for age-group statistics so programming matches our audience.
       type: date
       options: []
       required: true
     - id: 6
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: If you'd like survey results and updates from Shayo, enter the best address for that.
       type: email
       options: []
       required: true
     - id: 7
       name: phone_number
-      label: phone_number
-      hint: null
+      label: Phone Number
+      hint: Completely optional. Only needed if you want to join future in-person focus groups.
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
       name: notes
-      label: notes
-      hint: null
-      type: note
+      label: Anything Else You'd Like to Tell Us?
+      hint: Suggestions, complaints, or content you wish Shayo offered — we read every response.
+      type: text
       options: []
       required: false

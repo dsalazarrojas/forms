@@ -1,93 +1,41 @@
-# unit_control_checklist - Help Guide
+# Unit Control Checklist - Help Guide
+
 ## Purpose
-The unit_control_checklist form is used to collect information about unit control checklists, which are essential for assessing and managing the control environment of an organization.
+
+This checklist records a structured control review of a single operational unit — such as a production line, building system, or equipment group. It is used by supervisors, facility managers, or quality leads who need to verify that the unit meets control standards, compliance items, and maintenance requirements. The form documents who inspected the unit, its current status, and any corrective actions so follow-up is traceable.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Start by filling out the required fields, indicated by a asterisk (\*).
-2. Provide information for each field according to its label and options.
-3. Make sure to provide accurate and detailed information for each field.
-4. Review your responses before submitting the form.
+1. Identify the unit by name and location, then enter the inspection date and your name.
+2. Assess the unit's operational status and whether control standards and compliance items are met.
+3. Confirm maintenance currency, review frequency, and the next scheduled review date.
+4. Record the responsible manager for accountability and note any corrective actions.
+5. Submit one form per unit per inspection cycle.
 
 ## Field-by-Field Explanation
-### Introduction (1)
-* Introduction (`text`, optional): Enter a brief introduction or description of the unit control checklist.
 
-### Section 1 (2)
-* Section 1 (`text`, required): Provide a detailed description of the section.
-
-### Unit Control Standards (3)
-* Unit Control Standards (`select_one`, required): Select "Yes" or "No" indicating whether the unit control standards are met.
-
-### Task Management (4)
-* Task Management (`select_multiple`, required): Select all the task management options that apply to the unit.
-
-### Compliance Checklists (5)
-* Compliance Checklists (`select_multiple`, optional): Select all the compliance checklists that apply to the unit.
-
-### Review Processes (6)
-* Review Processes (`select_one`, required): Select "Yes" or "No" indicating whether the review processes are in place.
-
-### Unit Control Status (7)
-* Unit Control Status (`date`, required): Enter the current date of the unit control status.
-
-### Review Frequency (8)
-* Review Frequency (`select_one`, required): Select "Yes" or "No" indicating whether review frequency is applicable to the unit.
-
-### Review Date (9)
-* Review Date (`date`, required): Enter the date of the most recent review.
-
-### Review Time (10)
-* Review Time (`time`, optional): Enter the time of the most recent review.
-
-### Comments (11)
-* Comments (`note`, optional): Enter any additional comments about the unit control checklist.
-
-### Assigned (12)
-* Assigned (`select_one`, required): Select "Yes" or "No" indicating whether the unit is assigned.
-
-### Created By (13)
-* Created By (`select_one`, optional): Select "Yes" or "No" indicating whether the unit was created by the current user.
-
-### Modified By (14)
-* Modified By (`select_one`, optional): Select "Yes" or "No" indicating whether the unit was modified by the current user.
-
-### Date (15)
-* Date (`select_one`, required): Select "Yes" or "No" indicating whether the unit is up to date.
-
-### Time (16)
-* Time (`select_one`, required): Select "Yes" or "No" indicating whether the unit is up to time.
-
-### Unit Name (17)
-* Unit Name (`text`, required): Enter the name of the unit.
-
-### Unit Status (18)
-* Unit Status (`text`, required): Enter the status of the unit.
-
-### Unit Location (19)
-* Unit Location (`select_multiple`, optional): Select all the locations where the unit operates.
-
-### Manager (20)
-* Manager (`select_one`, required): Select "Yes" or "No" indicating whether the manager is responsible for the unit.
-
-### Manager Email (21)
-* Manager Email (`email`, required): Enter the email of the manager.
-
-### Manager Phone (22)
-* Manager Phone (`text`, required): Enter the phone number of the manager.
-
-### Review Frequency Unit (23)
-* Review Frequency Unit (`select_multiple`, optional): Select all the review frequencies for the unit.
-
-### Review Date Unit (24)
-* Review Date Unit (`date`, required): Enter the date of the most recent review.
-
-### Review Time Unit (25)
-* Review Time Unit (`time`, required): Enter the time of the most recent review.
+* **Unit Name or Identifier** (`unit_name`, text, required): Which unit this check covers.
+* **Unit Location** (`unit_location`, text, required): Where the unit operates.
+* **Inspection Date** (`inspection_date`, date, required): Date of this check.
+* **Inspected By** (`inspected_by`, text, required): Person performing the review.
+* **Unit Operational Status** (`unit_status`, select_one, required): Current state of the unit.
+* **Control Standards Met** (`control_standards_met`, select_one, required): Degree to which standards are met.
+* **Compliance Items Verified** (`compliance_verified`, select_one, required): Completion of compliance verification.
+* **Maintenance Up to Date** (`maintenance_up_to_date`, select_one, required): Whether maintenance is current.
+* **Review Frequency** (`review_frequency`, select_one, optional): Scheduled cadence for this unit.
+* **Next Review Date** (`next_review_date`, date, optional): Next planned check.
+* **Responsible Manager** (`manager_name`, text, required): Accountable manager.
+* **Manager Email** (`manager_email`, email, optional): Contact for follow-up.
+* **Corrective Actions or Comments** (`corrective_actions`, text, optional): Issues and required actions.
 
 ## Tips
-* Make sure to review and double-check your responses before submitting the form.
-* If you are unsure about any field, ask a colleague or supervisor for clarification.
-* Use the options provided to ensure accurate and consistent data collection.
-* If you need to add or modify any fields, please contact the form administrator.
+
+* Complete the form at the unit's location when possible — visual confirmation is more reliable than recall.
+* Be specific in corrective actions: who does what, by when.
+
+## Before publishing
+
+* This checklist documents an internal review; it does not replace formal compliance audits, safety inspections, or regulatory certifications. Do not label a completed checklist as proof of compliance.
+* Tailor control standards and compliance items to your organization's actual policies and jurisdiction — remove generic placeholders and link to your standards where possible.
+* Restrict access to completed checks if they contain sensitive operational assessments.
+* Ensure review frequency and next-review dates create a consistent inspection cycle rather than one-off submissions.

@@ -1,184 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: late_paperwork_submission_form
+    title: Late Paperwork Submission Form
     pages:
     - id: 1
-      name: late_paperwork_submission_form
-      label: overdue_documents
-      hint: null
-      type: text
+      name: introduction
+      label: About This Form
+      hint: Use this form to submit paperwork that was due earlier than today. Be honest about the original due date and the reason for the delay so the right team can review and close it out.
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
       name: employee_name
-      label: employee_name
-      hint: null
+      label: Employee Name
+      hint: Enter your full name as it appears on your employee badge or ID.
       type: text
       options: []
       required: true
     - id: 3
       name: employee_id
-      label: employee_id
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 4
-      name: overdue_document_type
-      label: document_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: document_description
-      label: document_description
-      hint: null
+      label: Employee ID
+      hint: Enter your employee ID number for reference.
       type: text
       options: []
       required: true
-    - id: 6
-      name: due_date
-      label: due_date
-      hint: null
-      type: date
+    - id: 4
+      name: department
+      label: Department or Team
+      hint: Enter the department or team you work in.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: work_email
+      label: Work Email
+      hint: Enter the email address you use for work so the review team can reach you.
+      type: email
       options: []
       required: true
+    - id: 6
+      name: contact_number
+      label: Contact Number
+      hint: Enter a phone number in case the review team needs to follow up.
+      type: text
+      options: []
+      required: false
     - id: 7
-      name: submitter
-      label: submitter
-      hint: null
+      name: document_type
+      label: Document Type
+      hint: Choose the type of paperwork you are submitting late.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Timesheet
+      - Expense report
+      - Reimbursement request
+      - Compliance or HR form
+      - Leave or time-off form
+      - Training certification
+      - Other
       required: true
     - id: 8
-      name: contact_number
-      label: contact_number
-      hint: null
+      name: document_title
+      label: Document Title
+      hint: Enter the name of the document, such as the form title or reference on the original request.
       type: text
       options: []
       required: true
     - id: 9
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: original_due_date
+      label: Original Due Date
+      hint: Enter the date the paperwork was originally due.
+      type: date
       options: []
       required: true
     - id: 10
-      name: late_paperwork_submission_form_notes
-      label: late_paperwork_submission_form_notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: reason_for_delay
+      label: Reason for Delay
+      hint: Choose the reason the paperwork is late. If you select a personal or medical reason, you will not be asked to provide details here.
+      type: select_one
+      options:
+      - Missed the deadline
+      - Waiting on information from another person
+      - System or technical issue
+      - Personal or medical circumstances
+      - Unaware of the requirement
+      - Other
+      required: true
     - id: 11
-      name: submission_form_id
-      label: submission_form_id
-      hint: null
+      name: explanation
+      label: Explanation
+      hint: Briefly explain the situation. Do not include private medical details; the review team will follow up privately if they need more.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: document_id
-      label: document_id
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else that will help the review team process the submission.
       type: text
       options: []
       required: false
     - id: 13
       name: submission_date
-      label: submission_date
-      hint: null
+      label: Submission Date
+      hint: Enter today's date, when you are submitting this form.
       type: date
       options: []
-      required: false
-    - id: 14
-      name: submitter_id
-      label: submitter_id
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: late_paperwork_submission_form_comments
-      label: late_paperwork_submission_form_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: late_paperwork_submission_form_attachments
-      label: late_paperwork_submission_form_attachments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: submission_status
-      label: submission_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submission_status_description
-      label: submission_status_description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: late_paperwork_submission_form_submitter
-      label: late_paperwork_submission_form_submitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: late_paperwork_submission_form_date
-      label: late_paperwork_submission_form_date
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: late_paperwork_submission_form_time
-      label: late_paperwork_submission_form_time
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: late_paperwork_submission_form_location
-      label: late_paperwork_submission_form_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: late_paperwork_submission_form_comments
-      label: late_paperwork_submission_form_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: late_paperwork_submission_form_submission_form
-      label: late_paperwork_submission_form_submission_form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: late_paperwork_submission_form_form_version
-      label: late_paperwork_submission_form_form_version
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

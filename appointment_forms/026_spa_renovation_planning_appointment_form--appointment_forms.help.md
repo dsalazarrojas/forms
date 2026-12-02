@@ -1,38 +1,40 @@
-# Spa Renovation Planning Appointment Form - Help Guide
+# Spa Renovation Planning Appointment Form
+
 ## Purpose
-The Spa Renovation Planning Appointment Form is used to schedule and track appointments for spa renovations. It gathers essential information from clients, including their project details, budget, and appointment preferences.
 
-## How To Complete This Form
-1. Fill out the form with accurate and complete information.
-2. Ensure that all required fields are filled out, as indicated by the required field label (e.g., **Required**).
-3. For select fields, choose the most relevant option for your appointment.
-4. Enter your contact information so that the spa team can get in touch with you.
+This form lets clients book a planning appointment with a spa renovation team before work begins. Clients use it to provide their contact details, choose a location, describe their renovation project, and pick a preferred date and time. The spa team reviews the requests and confirms the appointment, so this form is the first step in turning a renovation idea into a scheduled consultation.
 
-## Field-by-Field Explanation
+## How to Complete This Form
 
-* **Client Info** (required): Enter your full name and contact information so that the spa team can communicate with you efficiently.
-* **Project Details** (optional): Describe your project in a brief and clear manner. This will help the spa team understand your vision and needs.
-* **Project Budget** (required): Enter the total budget for your project.
-* **Appointment Requests** (optional, multiple selection): Choose the services you would like to schedule for your appointment.
-* **Spa Manager** (optional): If applicable, enter the spa manager's name, email, and phone number to ensure that they are aware of your appointment.
-* **Contact Info** (required): Enter your email address so that the spa team can contact you with updates and follow-up information.
-* **Email** (optional): Enter your email address (if different from the contact info above).
-* **Meeting Request** (optional, single selection): Indicate if you would like to schedule a meeting with the spa manager.
-* **Follow-up** (optional, multiple selection): Choose how you would like the spa team to follow up with you after your appointment.
-* **Spa Details** (optional): Enter any additional information about your spa that you think would be helpful for the spa team.
-* **Notes** (optional): Add any notes or comments about your appointment.
-* **Spa Manager's Email** (optional): Enter the email address of the spa manager (if different from the contact info above).
-* **Spa Manager's Phone** (optional): Enter the phone number of the spa manager (if different from the contact info above).
-* **Spa Manager's Phone Ext** (optional): Enter the phone extension for the spa manager (if applicable).
-* **Appointment Status** (optional): Indicate the status of your appointment (e.g., Active, Inactive).
-* **Follow-up Status** (optional, single selection): Choose how you would like the spa team to follow up with you after your appointment.
-* **Meeting Status** (optional, single selection): Indicate the status of your meeting with the spa manager.
-* **Next Step** (optional): Enter the next step or task to be completed for your appointment.
-* **Appointment Date** (required): Enter the date of your appointment.
-* **Appointment Time** (required): Enter the time of your appointment.
-* **Spa Location** (optional, single selection): Choose the location of your spa.
-* **Spa Manager's Name** (optional): Enter the name of the spa manager (if different from the contact info above).
-* **Spa Manager's Email** (optional): Enter the email address of the spa manager (if different from the contact info above).
-* **Spa Manager's Phone** (optional): Enter the phone number of the spa manager (if different from the contact info above).
+1. Enter your name, email address, and phone number so the team can confirm the appointment.
+2. Select the spa location you prefer and the type of renovation you are planning.
+3. Describe your project and, if you have one, an approximate budget.
+4. Pick a preferred appointment date and time, tell us whether you want to meet the spa manager, and choose how you would like to be contacted afterward.
 
-Note: This help guide is intended to be a general explanation of the form's purpose and fields. Please refer to the actual form for specific field instructions and validation requirements.
+## Field-by-Field Guide
+
+* **Client Name** (text, required): Enter your full name.
+* **Client Email** (email, required): Enter your email address so the spa team can confirm your appointment and send follow-up details.
+* **Client Phone Number** (text, required): Enter a phone number where the spa team can reach you if they need to confirm the appointment.
+* **Preferred Spa Location** (single choice, required): Select the spa location where you would like to hold the planning appointment.
+* **Renovation Type** (single choice, required): Select the kind of renovation or refresh you are planning.
+* **Project Details** (text, optional): Describe the renovation work you have in mind, including any areas of concern.
+* **Approximate Project Budget** (number, optional): Enter your approximate budget for the project in dollars, if you have one.
+* **Preferred Appointment Date** (date, required): Select the date you would prefer for the planning appointment.
+* **Preferred Appointment Time** (time, required): Select the time you would prefer for the planning appointment.
+* **Meet With the Spa Manager** (single choice, required): Let us know whether you would like to meet with the spa manager during the appointment.
+* **Follow-Up Preference** (multiple choice, optional): Choose how you would like the spa team to follow up with you after the appointment.
+* **Additional Notes** (text, optional): Add any other details or questions you would like the team to know before the appointment.
+
+## Tips
+
+* Choose a date and time when you are available, since the team will confirm the booking against those preferences.
+* Include the most important details about your project so the consultant can prepare before the appointment.
+* Only the fields marked required are mandatory; you can leave budget or follow-up blank if they do not apply.
+
+## Before Publishing
+
+* Update the location options in the spa location question to match your actual spa branches before sending the form out.
+* Confirm whether the team offers evening or weekend slots. If not, add a note so clients do not request times that will have to be declined.
+* Make sure your privacy notice explains how client contact details are stored and how long they are kept.
+* This form books a planning consultation only. It does not confirm pricing or a renovation contract, so avoid stating that budget figures guarantee a final quote.

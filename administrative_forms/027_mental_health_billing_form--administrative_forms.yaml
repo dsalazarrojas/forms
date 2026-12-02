@@ -1,85 +1,91 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_billing_form
+    title: Mental Health Billing Form
     pages:
     - id: 1
       name: client_name
       label: Client Name
-      hint: null
+      hint: Enter the client's full name as it appears in the clinical record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: billing_date
-      label: Billing Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
       name: client_id
       label: Client ID
-      hint: null
+      hint: Enter the client chart or record number.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: service_date
+      label: Date of Service
+      hint: Select the date the mental health service was provided.
+      type: date
+      options: []
+      required: true
     - id: 4
+      name: billing_date
+      label: Billing Date
+      hint: Select the date this billing entry is being submitted.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: service_type
+      label: Service Type
+      hint: Select the type of service being billed.
+      type: select_one
+      options:
+      - Individual Therapy
+      - Group Therapy
+      - Family Therapy
+      - Assessment or Evaluation
+      - Medication Management
+      - Other
+      required: true
+    - id: 6
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select how the service will be paid.
       type: select_one
       options:
       - Client Credit Card
       - Electronic Funds Transfer
       - Check
       - Insurance
-      required: false
-    - id: 5
+      - Self-Pay
+      required: true
+    - id: 7
       name: payment_status
       label: Payment Status
-      hint: null
-      type: select_multiple
+      hint: Select the current status of this payment.
+      type: select_one
       options:
       - Pending
       - Approved
       - Denied
       - Refunded
-      required: false
-    - id: 6
+      - Partially Paid
+      required: true
+    - id: 8
       name: payment_total
-      label: Payment Total
-      hint: null
+      label: Total Amount Billed
+      hint: Enter the total amount billed for this service, e.g., 150.00
       type: number
       options: []
-      required: false
-    - id: 7
-      name: payment_frequency
-      label: Payment Frequency
-      hint: null
-      type: select_one
-      options:
-      - One-time
-      - Recurring
-      required: false
-    - id: 8
+      required: true
+    - id: 9
       name: billing_provider_name
       label: Billing Provider Name
-      hint: null
+      hint: Enter the name of the clinician or organization submitting the bill.
       type: text
       options: []
-      required: false
-    - id: 9
-      name: billing_provider_address
-      label: Billing Provider Address
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 10
-      name: billing_provider_phone
-      label: Billing Provider Phone
-      hint: null
+      name: billing_notes
+      label: Billing Notes
+      hint: Add any notes such as authorization number, session duration, or denial reason if applicable.
       type: text
       options: []
       required: false

@@ -1,97 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: false_alarm_incident_form
+    title: False Alarm Incident Report Form
     pages:
     - id: 1
-      name: form_title
-      label: False Alarm Incident Form
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: incident_description
-      label: Incident Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Select the date the alarm or reported incident occurred
       type: date
       options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 2
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Enter the time the alarm was triggered or the incident was reported
       type: time
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: incident_location
       label: Incident Location
-      hint: null
+      hint: Enter the building, address, or area where the alarm occurred
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: incident_description
+      label: What Happened
+      hint: Briefly describe what was reported and what was actually found
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: alarm_type
+      label: Alarm or System Type
+      hint: Choose the system that triggered the alarm
+      type: select_one
+      options:
+      - Intrusion or Burglar Alarm
+      - Fire or Smoke Alarm
+      - Panic or Duress Alarm
+      - Environmental or Equipment Alarm
+      - Other
+      required: true
+    - id: 6
+      name: cause_category
+      label: Likely Cause Category
+      hint: Select the best explanation for why this was a false alarm
+      type: select_one
+      options:
+      - User or Operator Error
+      - Equipment Malfunction
+      - Environmental Factor
+      - Testing or Maintenance Activity
+      - Unknown
+      required: false
+    - id: 7
+      name: cause_details
+      label: Cause Details
+      hint: Add specifics such as which sensor, door, or action caused the trigger
       type: text
       options: []
       required: false
-    - id: 6
-      name: incident_type
-      label: Incident Type
-      hint: null
-      type: select_one
-      options:
-      - Type 1
-      - Type 2
-      required: false
-    - id: 7
-      name: incident_category
-      label: Incident Category
-      hint: null
-      type: select_multiple
-      options:
-      - Category 1
-      - Category 2
-      required: false
     - id: 8
-      name: incident_subcategory
-      label: Incident Subcategory
-      hint: null
-      type: select_one
-      options:
-      - Subcategory 1
-      - Other
-      required: false
-    - id: 9
       name: incident_reporter
-      label: Incident Reporter
-      hint: null
+      label: Reported By
+      hint: Enter the name of the person who reported or responded to the alarm
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: responder_action
+      label: Response and Action Taken
+      hint: Describe what was done to verify the alarm and reset the system
       type: text
       options: []
       required: false
     - id: 10
       name: incident_status
-      label: Incident Status
-      hint: null
+      label: Current Status
+      hint: Choose the current status of this report
       type: select_one
       options:
-      - Status 1
-      - Status 2
-      required: false
+      - Under Review
+      - Resolved - No Action Needed
+      - Follow-Up Required
+      - Referred for Maintenance
+      required: true
     - id: 11
-      name: incident_priority
-      label: Incident Priority
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: incident_comments
-      label: Incident Comments
-      hint: null
+      name: preventive_notes
+      label: Preventive Measures
+      hint: Note any steps to reduce future false alarms such as retraining or repairs
       type: text
       options: []
       required: false

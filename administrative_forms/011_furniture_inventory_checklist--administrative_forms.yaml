@@ -1,87 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: furniture_inventory_checklist
+    title: Furniture Inventory Checklist
     pages:
     - id: 1
-      name: general_information
-      label: General Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: items_list
-      label: Items List
-      hint: null
+      name: inventory_location
+      label: Inventory Location
+      hint: Room, building, or site where this inventory was taken
       type: text
       options: []
       required: true
+    - id: 2
+      name: inventory_date
+      label: Inventory Date
+      hint: Date this count was performed (MM/DD/YYYY)
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: item_details
-      label: Item Details
-      hint: null
+      name: counted_by
+      label: Counted By
+      hint: Name of the person who performed the inventory
       type: text
       options: []
       required: true
     - id: 4
-      name: material_and_condition
-      label: Material and Condition
-      hint: null
-      type: select_one
-      options:
-      - new
-      - used
-      - refurbished
-      - damaged
-      - repaired
+      name: item_name
+      label: Furniture Item Name
+      hint: E.g., Executive desk, Conference chair, Filing cabinet
+      type: text
+      options: []
       required: true
     - id: 5
-      name: purchase_date
-      label: Purchase Date
-      hint: null
-      type: date
-      options: []
+      name: item_category
+      label: Item Category
+      hint: Choose the category that best fits this piece
+      type: select_one
+      options:
+      - Desk / Table
+      - Chair / Seating
+      - Storage / Cabinet
+      - Shelving
+      - Other
       required: true
     - id: 6
-      name: quantity
-      label: Quantity
-      hint: null
-      type: number
-      options: []
+      name: material_condition
+      label: Material and Condition
+      hint: Select current condition of the item
+      type: select_one
+      options:
+      - New
+      - Good — Used
+      - Fair — Refurbished
+      - Damaged — Repairable
+      - Damaged — Replace
       required: true
     - id: 7
-      name: price
-      label: Price
-      hint: null
+      name: quantity
+      label: Quantity
+      hint: Number of identical items at this location
       type: number
       options: []
       required: true
     - id: 8
-      name: seller
-      label: Seller
-      hint: null
-      type: text
+      name: purchase_date
+      label: Purchase Date
+      hint: Approximate or exact date item was acquired
+      type: date
       options: []
-      required: true
+      required: false
     - id: 9
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: unit_value
+      label: Unit Value
+      hint: Estimated current value per item in local currency
+      type: number
       options: []
       required: false
     - id: 10
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: supplier
+      label: Supplier or Vendor
+      hint: Where the item was purchased or who supplied it
+      type: text
       options: []
       required: false
     - id: 11
-      name: contact_phone
-      label: Contact Phone
-      hint: null
+      name: contact_email
+      label: Contact Email for Inventory Queries
+      hint: Email for follow-up about this inventory entry
+      type: email
+      options: []
+      required: false
+    - id: 12
+      name: notes
+      label: Notes on Condition or Location
+      hint: Any damage details, serial numbers, or placement notes
       type: text
       options: []
       required: false

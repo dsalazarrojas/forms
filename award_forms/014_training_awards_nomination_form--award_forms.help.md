@@ -1,41 +1,33 @@
-# training_awards_nomination_form - Help Guide
+# Training Awards Nomination Form - Help Guide
 
 ## Purpose
-The training awards nomination form is used to collect information about an employee's achievements and nominate them for a training award. It is essential to provide accurate and complete details to help the review committee evaluate the nomination.
 
-## How To Complete This Form
+This form lets employees nominate a colleague for a company training award. The review committee uses the nominations to evaluate achievements across categories such as Excellence, Innovation, and Teamwork. The form collects the nominee's details, a description of the award-worthy work, and the nominator's contact information so the committee can follow up.
 
-To complete this form, follow these steps:
+## Before publishing
 
-1. Fill in the required fields (Employee Name, Employee Email, Nominator, Nominator Email, Award Description, and Nomination Date) with the correct information.
-2. If applicable, select the correct Award Category from the dropdown list.
-3. Provide a detailed description of the award-worthy achievement or behavior.
-4. Ensure that the submission date and time are accurate.
+- Confirm the award categories listed in this form match what your review committee has actually approved for the current cycle.
+- State the nomination deadline in your invitation email, since the form does not enforce a cutoff date.
+- Keep nominations confidential and visible only to the review committee; include your company's nomination privacy policy in the instructions if one exists.
+- Submitting a nomination does not guarantee an award. Recipients are selected at the committee's discretion, and this form is not a formal employment contract or HR record on its own.
 
-## Field-by-Field Explanation
+## How to complete this form
 
-* **Nomination Form** (`nomination_form`, text, required): This is the main section where you can provide a detailed description of the employee's achievements or behaviors that warrant an award.
-* **Employee Name** (`employee_name`, text, required): Enter the name of the employee being nominated.
-* **Employee Email** (`employee_email`, email, required): Enter the email address of the employee being nominated.
-* **Award Category** (`award_category`, select_one, optional): Select the category that best fits the award-worthy achievement or behavior. (Award for Excellence, Award for Innovation, Award for Teamwork)
-* **Award Recipient** (`award_recipient`, text, required): Enter the name of the employee receiving the award.
-* **Nominator** (`nominator`, text, required): Enter the name of the person nominating the employee.
-* **Nominator Email** (`nominator_email`, email, required): Enter the email address of the person nominating the employee.
-* **Nominator Phone** (`nominator_phone`, text, optional): Enter the phone number of the person nominating the employee (if applicable).
-* **Award Description** (`award_description`, note, required): Provide a detailed description of the award-worthy achievement or behavior.
-* **Submission Date** (`submission_date`, date, optional): Enter the date the submission was made (if applicable).
-* **Nomination Date** (`nomination_date`, date, required): Enter the date the nomination was made.
-* **Submission Status** (`submission_status`, select_multiple, optional): Select the current status of the submission (Pending, Approved, Rejected).
-* **Submission Comments** (`submission_comments`, note, optional): Add any additional comments about the submission.
-* **Assigned Tool** (`assigned_tool`, text, optional): Enter the tool assigned to the reviewer (if applicable).
-* **Reviewer Comments** (`reviewer_comments`, note, optional): Add any comments from the reviewer.
-* **Award Recipient Notes** (`award_recipient_notes`, note, optional): Add any notes about the award recipient.
-* **Submission Status Date** (`submission_status_date`, date, optional): Enter the date the submission status was updated (if applicable).
-* **Submission Status Time** (`submission_status_time`, time, optional): Enter the time the submission status was updated (if applicable).
-* **Submission Date/Time** (`submission_date_time`, text, optional): Enter the date and time the submission was made (if applicable).
-* **Submission Status Updated** (`submission_status_updated`, date, optional): Enter the date the submission status was updated (if applicable).
-* **Submission Status Updated By** (`submission_status_updated_by`, text, optional): Enter the person who updated the submission status.
-* **Submission Status Updated Reason** (`submission_status_updated_reason`, text, optional): Enter the reason for updating the submission status.
-* **Submission Status Comment** (`submission_status_comment`, note, optional): Add any comments about the submission status.
+1. Select the award category that best fits the achievement.
+2. Enter the employee's full name and work email, plus their department if you know it.
+3. Describe the achievement in your own words and give the date you are submitting the nomination.
+4. Provide your own name and email so the committee can confirm receipt.
+5. Add any supporting context in the Additional comments field before submitting.
 
-Note: Some fields are optional, but it is highly recommended to fill them in for a more complete understanding of the nomination.
+## Field guide
+
+- **Award category**: Choose the award this nomination is for. Required.
+- **Employee being nominated**: The full name of the person you are nominating. Required.
+- **Employee email**: The work email of the person being nominated. Required.
+- **Department or team**: Optional context to help the committee locate the nominee.
+- **Description of the achievement**: The core of the nomination. Be specific about what the employee did and why it stands out. Required.
+- **Nomination date**: The date you submit this nomination. Required.
+- **Your name (nominator)**: Your full name. Required.
+- **Your email**: Your work email, used to confirm receipt. Required.
+- **Your phone number**: Optional contact detail for the committee.
+- **Additional comments**: Optional supporting information.

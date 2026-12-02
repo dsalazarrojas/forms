@@ -1,54 +1,184 @@
 inputSchema:
   type: object
   properties:
-    title: theme_cake_order_form
+    title: Custom Theme Cake Order Form
     pages:
     - id: 1
-      name: order_details
-      label: Order Details
-      hint: null
-      type: text
+      name: contact_note
+      label: Contact details
+      hint: Tell us who you are and how to reach you with your quote.
+      type: note
       options: []
       required: false
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Your name
+      hint: The name your order will be listed under.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: email
-      label: Email
-      hint: null
+      label: Email address
+      hint: Where we send your quote and order confirmation.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone number
+      hint: For quick questions during event week, such as delivery timing.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: order_date
-      label: Date
-      hint: null
-      type: date
+      name: cake_details_note
+      label: Cake details
+      hint: Describe the celebration and what the cake should look and taste like.
+      type: note
       options: []
       required: false
     - id: 6
-      name: order_time
-      label: Time
-      hint: null
-      type: time
+      name: cake_theme
+      label: Theme or design description
+      hint: The look you are after in your own words, for example jungle safari with fondant animals.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: occasion
+      label: Occasion
+      hint: What the cake celebrates.
+      type: select_one
+      options:
+      - Birthday
+      - Wedding
+      - Baby shower
+      - Graduation
+      - Corporate event
+      - Other
+      required: true
+    - id: 8
+      name: servings_needed
+      label: Number of guests to serve
+      hint: How many people you need the cake to feed; this drives the size we recommend.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: cake_size
+      label: Preferred cake size
+      hint: Choose Not sure, please advise if you would rather have us pick based on your guest count.
+      type: select_one
+      options:
+      - 6-inch
+      - 8-inch
+      - 10-inch
+      - 12-inch
+      - Multi-tier
+      - Not sure, please advise
+      required: true
+    - id: 10
+      name: cake_flavor
+      label: Cake flavor
+      hint: Sponge flavor; describe combinations like half-and-half trays in the notes field.
+      type: select_one
+      options:
+      - Vanilla
+      - Chocolate
+      - Lemon
+      - Red velvet
+      - Carrot
+      - Marble
+      - Other (see notes)
+      required: true
+    - id: 11
+      name: filling_and_frosting
+      label: Filling and frosting preferences
+      hint: Pairings you like, such as raspberry filling with vanilla buttercream.
+      type: text
       options: []
       required: false
-    - id: 7
-      name: order_notes
-      label: Notes
-      hint: null
+    - id: 12
+      name: dietary_restrictions
+      label: Dietary needs
+      hint: Select all that apply so we can propose a recipe that works for your guests.
+      type: select_multiple
+      options:
+      - None
+      - Nut-free
+      - Gluten-free
+      - Dairy-free
+      - Egg-free
+      - Vegan
+      required: true
+    - id: 13
+      name: decoration_requests
+      label: Decoration requests
+      hint: Colors, toppers, writing on the cake, or figurines you want included.
+      type: textarea
+      options: []
+      required: false
+    - id: 14
+      name: inspiration_link
+      label: Inspiration photo link
+      hint: Paste a link to a reference image if you have one; it helps us match your vision.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: logistics_note
+      label: Pickup and delivery
+      hint: Tell us when and how you need the cake.
       type: note
+      options: []
+      required: false
+    - id: 16
+      name: pickup_or_delivery
+      label: Pickup or delivery
+      hint: How you would like to receive your cake.
+      type: select_one
+      options:
+      - Pickup
+      - Delivery
+      required: true
+    - id: 17
+      name: needed_by_date
+      label: Date needed
+      hint: The day the cake must be ready. Aim for at least two weeks' notice where possible.
+      type: date
+      options: []
+      required: true
+    - id: 18
+      name: needed_by_time
+      label: Time needed
+      hint: Time of day the cake must be ready for pickup or delivered.
+      type: time
+      options: []
+      required: true
+    - id: 19
+      name: delivery_address
+      label: Delivery address
+      hint: Street address including venue details if applicable. Only fill this in if you chose delivery.
+      type: text
+      options: []
+      required: false
+    - id: 20
+      name: budget_range
+      label: Budget range
+      hint: Helps us propose a design that fits; this is guidance only and not a final price.
+      type: select_one
+      options:
+      - Under $50
+      - $50-$100
+      - $100-$200
+      - $200+
+      - Flexible
+      required: false
+    - id: 21
+      name: additional_notes
+      label: Additional notes
+      hint: Anything else we should know, including severe allergies or venue setup details.
+      type: textarea
       options: []
       required: false

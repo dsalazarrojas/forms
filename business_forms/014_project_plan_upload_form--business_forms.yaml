@@ -1,88 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: project_plan_upload_form
+    title: Project Plan Submission Form
     pages:
     - id: 1
-      name: project_plan_name
-      label: Upload Project Plan
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: Enter the official name of the project
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: plan_title
+      label: Plan Title
+      hint: Title of the plan you are submitting
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: description
       label: Project Description
-      hint: null
+      hint: Briefly describe the project purpose in 2-3 sentences
       type: text
       options: []
-      required: false
-    - id: 3
-      name: project_plan_upload
-      label: Select Project Plan File
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 4
-      name: file_size
-      label: File Size (MB)
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: uploaded_by
-      label: Uploaded By
-      hint: null
+      name: plan_type
+      label: Plan Type
+      hint: Choose the type that best describes this plan
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: upload_date
-      label: Upload Date
-      hint: null
-      type: date
+      - Timeline and Milestones
+      - Budget and Resources
+      - Scope and Deliverables
+      - Risk and Mitigation
+      - Combined Plan
+      required: true
+    - id: 5
+      name: document_link
+      label: Document Link or File Location
+      hint: Paste a shared-drive link or repository path to the plan file
+      type: text
       options: []
+      required: true
+    - id: 6
+      name: file_format
+      label: File Format
+      hint: Select the format of the uploaded file
+      type: select_one
+      options:
+      - PDF
+      - Microsoft Project
+      - Excel
+      - Word
+      - Other
       required: false
     - id: 7
-      name: upload_time
-      label: Upload Time
-      hint: null
-      type: time
+      name: version_number
+      label: Version Number
+      hint: E.g., 1.0, 2.1
+      type: text
       options: []
       required: false
     - id: 8
-      name: project_plan_comments
-      label: Project Plan Comments
-      hint: null
-      type: note
+      name: submitted_by
+      label: Submitted By
+      hint: Your full name
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: For review feedback and approval updates
       type: email
       options: []
-      required: false
+      required: true
     - id: 10
-      name: phone
-      label: Phone
-      hint: null
+      name: submission_date
+      label: Submission Date
+      hint: Date you are submitting the plan
+      type: date
+      options: []
+      required: true
+    - id: 11
+      name: comments
+      label: Comments for Reviewers
+      hint: Anything reviewers should focus on, or write None
       type: text
       options: []
       required: false
-    - id: 11
-      name: project_plan_status
-      label: Project Plan Status
-      hint: null
+    - id: 12
+      name: plan_status
+      label: Plan Status
+      hint: Current stage of this plan
       type: select_one
       options:
-      - Active
-      - Inactive
-      required: false
+      - Draft
+      - Ready for Review
+      - Approved
+      - Archived
+      required: true

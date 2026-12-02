@@ -1,39 +1,34 @@
-# press_release_writing_checklist - Help Guide
+# Press Release Writing Checklist - Help Guide
+
 ## Purpose
-This form is designed to guide internal teams or external collaborators in filling out the required information for a press release. Please fill out the form accurately and thoroughly to ensure that the press release is properly formatted and meets the necessary requirements.
+
+This form is a pre-distribution checklist for drafting and submitting a press release. It is used by staff, marketing teams, and external contributors to ensure every release has the required elements — a clear headline, dateline, body text, media contacts, and timing instructions — before it moves to editorial review and distribution. The completed checklist helps the PR team catch missing pieces early and maintain a consistent publication standard.
 
 ## How To Complete This Form
-- Start by filling out the contact information, including your name, contact number, and email address.
-- Choose the correct press contact from the list of options provided.
-- Select the category for the press release (Business, News, or Sports).
-- Choose the type of press release (Company Press Release, Product Release, Event Release, or Financial Release).
-- Enter the deadline and published date and time for the press release.
-- Upload any necessary files or images for the press release.
-- Provide additional information as needed in the text field.
+
+Enter the submitter and public media-contact details, write the headline and summary, select the release type and distribution category, and paste the full body text. Specify the dateline location, attach or describe any supporting images or documents, set the desired publish date and any embargo notes, and name the approver who has cleared the release for distribution. Review the body for accuracy and tone before submitting.
 
 ## Field-by-Field Explanation
-* **Contact Info** (1): Enter your name, contact number, and email address to ensure we can reach out to you for further clarification or information.
-* **Headline** (2): A brief and descriptive title of the press release.
-* **Summary** (3): A short summary of the press release.
-* **Date** (4): Enter the date for the published press release.
-* **Author Info** (5): Enter your name and title for the press release author.
-* **Location** (6): Enter the location of the event or press release.
-* **Image Info** (7): Provide any image or file related to the press release.
-* **Image** (8): Upload or enter the URL for the image or file.
-* **Press Contacts** (9): Choose the correct press contact from the provided list.
-* **Email Address** (10): Ensure your email address is accurate and up-to-date.
-* **Contact Number** (11): Enter your contact number for further information.
-* **File Upload** (12): Upload any files related to the press release.
-* **File Name** (13): Enter the name of the file.
-* **Category** (14): Select the category for the press release (Business, News, or Sports).
-* **Keywords** (15): Enter any relevant keywords for the press release.
-* **Press Release** (16): Enter a detailed description of the press release.
-* **Description** (17): Enter a brief description of the press release.
-* **Deadline** (18): Enter the deadline for the press release.
-* **Published Date** (19): Enter the published date for the press release.
-* **Published Time** (20): Enter the published time for the press release.
-* **Press Release Type** (21): Choose the correct type of press release from the options provided.
-* **Published By** (22): Enter the name of the person or department responsible for publishing the press release.
-* **Published To** (23): Enter where the press release was published (e.g., newspaper, website).
-* **Published At** (24): Enter the publication date and time.
-* **Additional Info** (25): Enter any additional information related to the press release.
+
+* **Submitter Name** (text, required): Person submitting the checklist for internal tracking.
+* **Submitter Email** (email, required): Editorial contact for questions during review.
+* **Contact Phone** (text, optional): Phone for urgent editorial follow-up.
+* **Media Contact Name** (text, required): Public name to appear on the distributed release.
+* **Media Contact Role** (select_one, required): Role of the listed contact.
+* **Media Contact Email** (email, required): Public email included in the release header.
+* **Press Release Headline** (text, required): Factual, concise headline — keep it under one line if possible.
+* **Summary or Deck** (text, required): One to two sentences that convey the core news.
+* **Press Release Type** (select_one, required): Category of announcement.
+* **Target Distribution Category** (select_one, required): Editorial section or audience for distribution.
+* **Dateline Location** (text, required): City and state or country for the release dateline.
+* **Press Release Body** (text, required): Full release text in standard format, including quotes and boilerplate.
+* **Keywords** (text, optional): Search and distribution keywords, comma-separated.
+* **Supporting Files or Image Description** (text, optional): Description of accompanying visuals or documents — upload files separately through your approved file-sharing method.
+* **Desired Publish Date** (date, required): Intended distribution date.
+* **Embargo or Timing Notes** (text, optional): Embargo conditions, time zone, and any timing constraints.
+* **Approved By** (text, required): Name of the person who authorized this release.
+* **Additional Notes** (text, optional): Other instructions for the editorial or PR team.
+
+## Before Publishing
+
+This checklist is an internal drafting aid — it does not verify factual accuracy, legal clearance, or media acceptance of the release. Ensure every claim, quote, and financial figure in the body has been fact-checked and approved by the relevant stakeholders and, for material announcements, by legal counsel. Confirm that any named individuals have consented to being quoted, that images carry appropriate usage rights, and that embargo details comply with your distribution service's terms. Customize timing, category, and contact fields to your organization's actual workflow, and route completed checklists through a defined editorial-approval step before any external distribution.

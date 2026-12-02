@@ -1,94 +1,107 @@
 inputSchema:
   type: object
   properties:
-    title: supervisor_readiness_assessment
+    title: Supervisor Readiness Assessment
     pages:
     - id: 1
-      name: confidence_in_leadership
-      label: confidence_in_leadership
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 2
-      name: development_planning
-      label: development_planning
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: performance_reviews
-      label: performance_reviews
-      hint: null
+      name: supervisor_name
+      label: Supervisor Name
+      hint: Enter the name of the supervisor being assessed.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: strengths_identification
-      label: strengths_identification
-      hint: null
+      required: true
+    - id: 2
+      name: assessor_role
+      label: Your Relationship to This Person
+      hint: Select your role relative to the person being assessed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Manager
+      - Peer
+      - Self-Assessment
+      - Human Resources
+      required: true
+    - id: 3
+      name: overall_readiness
+      label: Overall Readiness
+      hint: Choose the rating that best describes this person's readiness to lead a team.
+      type: select_one
+      options:
+      - Ready for a Supervisory Role
+      - Almost Ready
+      - Needs Development
+      - Not Ready
+      required: true
+    - id: 4
+      name: communication_skills
+      label: Communication Skills
+      hint: Rate communication skills such as active listening and giving clear instructions.
+      type: select_one
+      options:
+      - Strong
+      - Adequate
+      - Needs Improvement
+      required: true
     - id: 5
-      name: development_needs
-      label: development_needs
-      hint: null
+      name: leadership_skills
+      label: Leadership Skills
+      hint: Rate leadership skills such as giving feedback and managing team dynamics.
+      type: select_one
+      options:
+      - Strong
+      - Adequate
+      - Needs Improvement
+      required: true
+    - id: 6
+      name: problem_solving
+      label: Problem-Solving Skills
+      hint: Rate problem-solving skills such as analyzing issues and making sound decisions.
+      type: select_one
+      options:
+      - Strong
+      - Adequate
+      - Needs Improvement
+      required: true
+    - id: 7
+      name: confidence_in_leadership
+      label: Confidence in This Person's Leadership
+      hint: Rate how confident you are in this person's ability to lead a team.
+      type: select_one
+      options:
+      - Very Confident
+      - Confident
+      - Somewhat Confident
+      - Not Confident
+      required: true
+    - id: 8
+      name: strengths
+      label: Key Strengths
+      hint: List the person's strengths that are most relevant to leading a team.
       type: text
       options: []
-      required: false
-    - id: 6
-      name: next_steps
-      label: next_steps
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: first_page_notes
-      label: first_page_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: communication_skills
-      label: communication_skills
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 9
-      name: leadership_skills
-      label: leadership_skills
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: development_needs
+      label: Development Needs
+      hint: Describe the areas the person should develop before or while taking on a supervisory role.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: problem_solving
-      label: problem_solving
-      hint: null
+      name: recommended_next_steps
+      label: Recommended Development Actions
+      hint: Optional. Select the development actions you would recommend.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Leadership Training
+      - Mentorship Program
+      - Shadowing an Experienced Supervisor
+      - Additional Feedback Sessions
       required: false
     - id: 11
-      name: next_steps
-      label: next_steps
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add any other feedback or context for the assessment.
       type: text
       options: []
       required: false

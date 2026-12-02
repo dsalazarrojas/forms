@@ -1,52 +1,48 @@
-# holiday_video_submission_form - Help Guide
+# Holiday Video Submission Form - Help Guide
+
 ## Purpose
-This form is designed to collect information about holiday videos or content from users. It's meant to be used for submitting holiday-related media, such as videos, images, and audio files.
+
+This form is for people submitting original holiday-themed videos to be considered for our seasonal showcase. Families, hobbyist creators, students, and community groups use it to send in their entries along with contact details and a description of their video. It collects your name, email, the video itself or a link to it, a short description, and your category so that each submission can be reviewed and grouped for the showcase.
 
 ## How To Complete This Form
 
 To complete this form, follow these steps:
 
-1. Fill in the title of your holiday video in the "holiday_video_entry" field.
-2. If you have a video, click "upload_video" and select the video file from your device or computer.
-3. Alternatively, if you have the URL of your holiday video, enter it in the "video_url" field.
-4. Add a brief description of your holiday video or content in the "description" field.
-5. Select the categories for your holiday video by checking or unchecking the "Yes" and "No" options under the "categories" field.
-6. Enter your email address in the "email" field.
-7. If you have any additional information or context, you can provide it in the "phone" field.
-8. If you have an image related to your holiday video, click "image" and select the image file from your device or computer.
-9. Alternatively, if you have the URL of your holiday image, enter it in the "image_url" field.
-10. If you have an audio file related to your holiday video, click "audio_file" and select the audio file from your device or computer.
-11. Alternatively, if you have the URL of your audio file, enter it in the "audio_url" field.
-12. For videos with a specific length, enter the length in the "video_length" field.
-13. For videos with a maximum length, enter the maximum length in the "video_length_max" field.
-14. Select the tags for your holiday video by checking or unchecking the "Yes" and "No" options under the "tags_2", "tags_3", "tags_4", "tags_5", and "tags_6" fields.
-15. Finally, enter your name in the "name" field.
+1. Enter your full name so we know who submitted the video.
+2. Enter the email address you want us to use to confirm your submission and reach you if your video is selected.
+3. Give your video a short, catchy title.
+4. Upload your video file, or paste a link to it if you are hosting it somewhere like YouTube or Vimeo.
+5. Write a brief description of what happens in your video.
+6. Choose the category that best fits your entry.
+7. Tell us whether we have your permission to feature your video on our website and social channels.
+8. Review your answers and submit.
 
 ## Field-by-Field Explanation
 
-* **holiday_video_entry**: This is the title of your holiday video.
-* **video**: Upload a holiday video file from your device or computer.
-* **video_url**: Enter the URL of your holiday video.
-* **description**: Add a brief description of your holiday video or content.
-* **categories**: Select the categories for your holiday video by checking or unchecking the "Yes" and "No" options.
-* **email**: Enter your email address.
-* **phone**: Provide additional information or context about your holiday video.
-* **image**: Upload a holiday image file from your device or computer.
-* **image_url**: Enter the URL of your holiday image.
-* **audio_file**: Upload a holiday audio file from your device or computer.
-* **audio_url**: Enter the URL of your holiday audio file.
-* **video_length**: Enter the length of your holiday video.
-* **video_length_max**: Enter the maximum length of your holiday video.
-* **tags_2**: Select the tags for your holiday video by checking or unchecking the "Yes" and "No" options.
-* **tags_3**: Select the tags for your holiday video by checking or unchecking the "Yes" and "No" options.
-* **tags_4**: Select the tags for your holiday video by checking or unchecking the "Yes" and "No" options.
-* **tags_5**: Select the tags for your holiday video by checking or unchecking the "Yes" and "No" options.
-* **tags_6**: Select the tags for your holiday video by checking or unchecking the "Yes" and "No" options.
-* **name**: Enter your name.
+* **Full name**: Your first and last name, so we know who sent us the video.
+* **Email address**: Where we will send the submission confirmation and any selection news.
+* **Phone number (optional)**: A contact number, only if you want to be reachable by phone.
+* **Video title**: The name that will appear with your video if it is featured.
+* **Upload video file**: Attach your video file directly. Most common formats are accepted.
+* **Video URL (optional)**: A link to your video if you are hosting it elsewhere instead of uploading.
+* **Video description**: A few sentences about what your video shows and why you made it.
+* **Video category**: The category that best matches your video, from the list provided.
+* **Video length (minutes)**: Approximately how long your video is, in minutes.
+* **Permission to feature your video**: Choose "Yes" if we may show your entry publicly, or "No" if you prefer it stay private.
+
+## Before Publishing
+
+Before this form goes live, confirm the details in it match your actual contest or collection rules:
+
+* Verify the file size and format limits you accept for uploads match what your hosting or form backend can handle, and state them in the hints or your rules page.
+* Confirm the submission deadline and how people will be notified (the form itself does not send follow-up emails on its own).
+* If entries may include children, review your local consent and guardianship requirements before displaying any submitted footage publicly.
+* Make sure your team has a process to act on the "Permission to feature your video" answer — never feature an entry marked "No."
+* Add a short privacy note or link explaining how you will use the names and emails collected here.
 
 Tips:
 
-* Make sure to fill in all the required fields to ensure successful submission.
-* Double-check the categories and tags to ensure they accurately represent your holiday video.
-* If you're experiencing issues with file uploads, ensure your browser and device are configured to allow file uploads.
-* If you're unsure about any field, refer back to this guide for clarification.
+* Make sure your email address is correct — it is how we confirm your submission and tell you if your video is selected.
+* Choose the category that best matches your video so your entry is reviewed with similar ones.
+* If your video is larger than the upload limit, use the Video URL field and link to it instead.
+* Only submit videos you created or have the rights to share.

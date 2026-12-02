@@ -4,214 +4,234 @@ inputSchema:
     title: Personal Yearly Forecast Survey
     pages:
     - id: 1
-      name: past_year_experience
-      label: past_year_experience
-      hint: null
+      name: survey_intro
+      label: About This Survey
+      hint: Reflect honestly — there are no wrong answers. Your responses help you set a clear direction for the year ahead.
       type: note
       options: []
       required: false
     - id: 2
-      name: past_year_learning
-      label: past_year_learning
-      hint: null
-      type: number
-      options: []
+      name: overall_year_rating
+      label: How Would You Describe Your Past Year Overall?
+      hint: Pick the option that feels closest to how the whole year went for you.
+      type: select_one
+      options:
+      - A positive year
+      - A mixed year
+      - A difficult year
       required: false
     - id: 3
-      name: past_year_growth
-      label: past_year_growth
-      hint: null
+      name: learning_area
+      label: Where Did You Learn The Most Last Year?
+      hint: Choose the area of life where you picked up the most experience or skill.
+      type: select_one
+      options:
+      - Career and skills
+      - Relationships
+      - Health and wellbeing
+      - Finances
+      - Hobbies
+      required: false
+    - id: 4
+      name: growth_feeling
+      label: Did You Grow As A Person Last Year?
+      hint: Select the answer that best matches how much personal growth you felt.
       type: select_one
       options:
       - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: past_year_achievements
-      label: past_year_achievements
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
+      - Somewhat
       - 'No'
       required: false
     - id: 5
-      name: past_year_relationships
-      label: past_year_relationships
-      hint: null
-      type: note
+      name: highlight_achievement
+      label: Name One Highlight From The Past Year
+      hint: Type one moment or achievement from the past year you are proud of.
+      type: text
       options: []
       required: false
     - id: 6
-      name: past_year_goals
-      label: past_year_goals
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: key_learning
+      label: What Lesson Will You Carry Forward?
+      hint: Write the most important lesson or takeaway from the past year.
+      type: text
+      options: []
       required: false
     - id: 7
-      name: upcoming_year_goals
-      label: upcoming_year_goals
-      hint: null
-      type: select_one
+      name: achievements_checked
+      label: Which Kinds Of Achievements Did You Have?
+      hint: Tick every category where you achieved or finished something meaningful.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Education
+      - Career
+      - Health
+      - Relationships
+      - Personal development
       required: false
     - id: 8
-      name: new_year_resolution
-      label: new_year_resolution
-      hint: null
-      type: select_multiple
+      name: relationships_outcome
+      label: How Did Your Relationships Change Last Year?
+      hint: Choose the answer that describes how your friendships and family ties shifted.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 'Strengthened'
+      - Stayed about the same
+      - More distant
       required: false
     - id: 9
-      name: past_year_pain_points
-      label: past_year_pain_points
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: relationship_what
+      label: Note On Relationships
+      hint: Optional — briefly describe how an important relationship changed (positive or not).
+      type: text
+      options: []
       required: false
     - id: 10
-      name: upcoming_year_focus
-      label: upcoming_year_focus
-      hint: null
+      name: past_goals_met
+      label: Did You Meet The Goals You Set For Last Year?
+      hint: Choose the closest answer based on the goals you had set.
       type: select_one
       options:
       - 'Yes'
+      - Mostly
       - 'No'
       required: false
     - id: 11
-      name: upcoming_year_obstacles
-      label: upcoming_year_obstacles
-      hint: null
+      name: past_year_pain_points
+      label: What Was Hardest About The Past Year?
+      hint: Select all the areas that felt difficult or draining during the past year.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Work or studies
+      - Health
+      - Money
+      - Relationships
+      - Lack of time
       required: false
     - id: 12
-      name: new_year_pain_points
-      label: new_year_pain_points
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: biggest_challenge
+      label: Describe Your Biggest Challenge
+      hint: If comfortable, describe the main hardship you faced, so your forecast reflects it.
+      type: text
+      options: []
       required: false
     - id: 13
-      name: personal_growth
-      label: personal_growth
-      hint: null
-      type: select_one
+      name: upcoming_goals
+      label: What Do You Want To Work Toward In The Upcoming Year?
+      hint: Pick every column of life you would like to improve in the next 12 months.
+      type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Career
+      - Finances
+      - Health
+      - Relationships
+      - Learning
+      - Hobbies
       required: false
     - id: 14
-      name: new_year_goals
-      label: new_year_goals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: priority_goal
+      label: What Is Your Single Most Important Goal For The New Year?
+      hint: Write the one goal you most want to make progress on before the year ends.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: upcoming_year_focus_areas
-      label: upcoming_year_focus_areas
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: resolution_plan
+      label: What Can You Do In The First Month To Start It?
+      hint: Name one concrete first step you can take within the next 30 days.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: new_year_focus_points
-      label: new_year_focus_points
-      hint: null
-      type: select_multiple
+      name: upcoming_month_focus
+      label: Which Area Needs Focus In The Upcoming Year?
+      hint: The single area you plan to pay the most attention to over the next year.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Career
+      - Health
+      - Relationships
+      - Finances
+      - Inner growth
       required: false
     - id: 17
-      name: relationships
-      label: relationships
-      hint: null
+      name: upcoming_obstacles
+      label: What Might Stand In Your Way?
+      hint: Select likely obstacles so your plan can prepare for them.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Not enough time
+      - Money constraints
+      - Low motivation
+      - Change of circumstances
+      - Other
       required: false
     - id: 18
-      name: upcoming_year_pain_points
-      label: upcoming_year_pain_points
-      hint: null
-      type: select_multiple
+      name: upcoming_relationships
+      label: What Kind Of Relationships Do You Want Next Year?
+      hint: Choose the relationship quality you would like to move toward.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Deeper connections
+      - More supportive friends
+      - More time with family
+      - Healthier boundaries
       required: false
     - id: 19
-      name: past_year_focus
-      label: past_year_focus
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: habits_to_add
+      label: List One New Habit You Want To Build
+      hint: Write a single specific habit you will begin (e.g. "walk daily", "save 50 a week").
+      type: text
+      options: []
       required: false
     - id: 20
-      name: upcoming_year_focus_points
-      label: upcoming_year_focus_points
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: habits_to_drop
+      label: What Habit Would You Like To Reduce Or Stop?
+      hint: Name an old habit you want to cut back on in the coming year.
+      type: text
+      options: []
       required: false
     - id: 21
-      name: relationships
-      label: relationships
-      hint: null
-      type: note
-      options: []
+      name: personal_growth_focus
+      label: How Do You Want To Grow Over The Next Year?
+      hint: Check which self-improvement areas feel important for the year ahead.
+      type: select_multiple
+      options:
+      - Confidence
+      - Discipline
+      - Wellbeing
+      - Creativity
+      - Communication
       required: false
     - id: 22
-      name: relationships
-      label: relationships
-      hint: null
-      type: note
-      options: []
+      name: reward_or_celebration
+      label: How Will You Celebrate Your Progress?
+      hint: Describe a simple way you will acknowledge wins along the year (or select if none).
+      type: select_one
+      options:
+      - Quiet night in
+      - Out with friends
+      - Trip or getaway
+      - Not sure yet
       required: false
     - id: 23
-      name: relationships
-      label: relationships
-      hint: null
-      type: note
+      name: forecast_pattern
+      label: What Pattern Do You Expect For The Year?
+      hint: A single sentence describing the overall feeling you think the next year will have for you.
+      type: text
       options: []
       required: false
     - id: 24
-      name: upcoming_year_goals
-      label: upcoming_year_goals
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: yearly_theme
+      label: Give The Year A Theme Or Word
+      hint: A one-word or short-phrase theme (e.g. "steady", "bolder", "recovery") that sums up your outlook.
+      type: text
+      options: []
       required: false
     - id: 25
-      name: new_year_focus_areas
-      label: new_year_focus_areas
-      hint: null
-      type: select_multiple
+      name: response_confirmation
+      label: Can We Keep Your Forecast On File?
+      hint: Select Yes if you are comfortable saving a summary of your answers for your own future review.
+      type: select_one
       options:
       - 'Yes'
       - 'No'

@@ -1,57 +1,51 @@
-# needle_aspirate_treatment_plan--consent_forms - Help Guide
+# Fine Needle Aspirate Treatment Plan - Help Guide
 
 ## Purpose
-The needle aspirate treatment plan consent form is designed to collect relevant information for patients who have undergone or will undergo a needle aspirate procedure. It is essential to understand that this form should only be filled out by a medical professional.
+
+The Fine Needle Aspirate Treatment Plan form documents the who, what, and when of a planned needle aspiration, including the site, the performing provider, and the consent discussion before the patient proceeds. It is used by a clinic or imaging practice to record the aspirate plan, capture that the patient was informed about risks and alternatives, and schedule the follow-up. The completed form becomes part of the patient's procedural record and supports billing and care coordination.
 
 ## How To Complete This Form
 
-To complete this form, follow these steps:
-
-1.  Review the form carefully and understand the purpose and requirements.
-2.  Ensure you are a qualified medical professional before filling out the form.
-3.  Enter the relevant information in each field as it applies to the patient's case.
-4.  Make sure to sign and date the form when it's complete.
+1. Read this help guide carefully before starting the form, and have the patient or their legal guardian present for the consent discussion.
+2. Enter the practice name and the patient's name, date of birth, and medical record number.
+3. Record the performing provider and the site to be aspirated, along with any imaging guidance planned.
+4. Enter the scheduled procedure date and time, and the planned anesthesia or sedation.
+5. After the consent discussion, confirm that risks and alternatives were explained, then have the patient or guardian sign and date the form.
+6. If a follow-up is planned, add the appointment date, type, and provider.
+7. Add brief outcome notes after the procedure, and enter who prepared the plan.
 
 ## Field-by-Field Explanation
-* **Practice** (`practice`, `text`, required: false): This field should be used for the patient's practice information.
-* **Patient** (`patient_info`, `text`, required: false): Enter the patient's information such as name, date of birth, and contact number.
-* **Prophets** (`prophets`, `select_multiple`, required: false): This field allows you to select multiple prophets relevant to the patient's case.
-*   - Option 1, Option 2, and Option 3 are available choices for this field.
-* **Follow-up Plans** (`follow_up_plans`, `note`, required: false): Use this field to note any follow-up plans for the patient.
-* **Procedure Date** (`procedure_date`, `date`, required: false): Enter the date of the procedure.
-* **Follow-up Procedure Date** (`follow_up_procedure_date`, `date`, required: false): Enter the date of the follow-up procedure.
-* **Follow-up Plan** (`follow_up_plan`, `note`, required: false): This field is for any additional follow-up plans.
-* **Procedure Time** (`procedure_time`, `time`, required: false): Enter the time of the procedure.
-* **Follow-up Time** (`follow_up_time`, `time`, required: false): Enter the time of the follow-up procedure.
-* **Doctor** (`procedure_doctor`, `text`, required: false): Enter the name of the doctor involved in the procedure.
-* **Follow-up Doctor** (`follow_up_doctor`, `text`, required: false): This field is for the follow-up doctor's information.
-* **Follow-up Status** (`follow_up_status`, `select_one`, required: false): Select the status of the follow-up procedure.
-*   - Option 1, Option 2, and Option 3 are available choices for this field.
-* **Follow-up Notes** (`follow_up_notes`, `note`, required: false): Use this field for any additional follow-up notes.
-* **Follow-up Procedure Notes** (`follow_up_procedure_notes`, `note`, required: false): Enter any notes about the follow-up procedure.
-* **Follow-up Doctor Notes** (`follow_up_doctor_notes`, `note`, required: false): This field is for the follow-up doctor's notes.
-* **Follow-up Contact** (`follow_up_contact`, `text`, required: false): Enter the contact information for the follow-up appointment.
-* **Follow-up Contact Method** (`follow_up_contact_method`, `select_one`, required: false): Select the method of contact for the follow-up.
-*   - Option 1, Option 2, and Option 3 are available choices for this field.
-* **Follow-up Procedure Method** (`follow_up_procedure_method`, `select_one`, required: false): Select the method of the follow-up procedure.
-*   - Option 1, Option 2, and Option 3 are available choices for this field.
-* **Follow-up Procedure Location** (`follow_up_procedure_location`, `select_one`, required: false): Select the location of the follow-up procedure.
-*   - Option 1, Option 2, and Option 3 are available choices for this field.
-* **Follow-up Status** (`follow_up_status`, `select_one`, required: false): Select the status of the follow-up procedure.
-*   - Option 1, Option 2, and Option 3 are available choices for this field.
-* **Follow-up Procedure** (`follow_up_procedure`, `select_multiple`, required: false): Select whether a follow-up procedure is needed.
-*   - Option 1 and Option 2 are available choices for this field.
-* **Follow-up Procedure Type** (`follow_up_procedure_type`, `select_multiple`, required: false): Select the type of follow-up procedure.
-*   - Option 1 and Option 2 are available choices for this field.
-* **Follow-up Procedure Status** (`follow_up_procedure_status`, `select_multiple`, required: false): Select the status of the follow-up procedure.
-*   - Option 1 and Option 2 are available choices for this field.
-* **Follow-up Last Prophets** (`follow_up_last_prophets`, `text`, required: false): Enter any last prothets information.
-* **Follow-up Last Procedure Date** (`follow_up_last_procedure_date`, `date`, required: false): Enter the last procedure date. 
 
-Tips: 
+- **Practice Name** (text, required): The clinic, hospital, or imaging practice performing the aspirate.
+- **Patient Name** (text, required): The patient's full legal name.
+- **Medical Record Number** (text, optional): The patient's internal medical record number, if used.
+- **Date of Birth** (date, required): The patient's date of birth.
+- **Performing Provider** (text, required): The physician or advanced practitioner performing the aspiration.
+- **Provider NPI** (text, optional): The performing provider's 10-digit National Provider Identifier.
+- **Aspirate Site** (text, required): The anatomical site, such as thyroid, breast, or lymph node.
+- **Imaging Guidance** (select, optional): Ultrasound, CT, palpation only, or not specified.
+- **Procedure Date / Time** (date, time, required): When the aspirate is scheduled.
+- **Anesthesia / Sedation** (select, optional): None, local anesthesia, sedation, or general.
+- **Risks Explained** (select, required): Confirmation that bleeding, infection, site pain, and other risks were reviewed.
+- **Alternatives Discussed** (select, required): Confirmation that alternatives to the aspiration were explained.
+- **Patient / Legal Guardian Signature** (text, required): Signature consenting to the procedure.
+- **Consent Date** (date, required): The date the signature was given.
+- **Follow-Up Required** (select, required): Whether a follow-up appointment is planned.
+- **Follow-Up Date / Time** (date, time, optional): The booked follow-up appointment.
+- **Follow-Up Type** (select, optional): Result review, repeat aspirate, imaging review, or specialist referral.
+- **Follow-Up Provider** (text, optional): The provider who will see the patient next.
+- **Follow-Up Status** (select, optional): Scheduled, completed, cancelled, or not required.
+- **Follow-Up Notes** (text, optional): Lab ordering or referral details for the follow-up.
+- **Procedure Outcome Notes** (text, optional): Number of passes and immediate findings.
+- **Additional Notes** (text, optional): Other clinical or scheduling notes.
+- **Plan Prepared By** (text, optional): The staff member who documented the plan.
 
-- Always fill out the form with accuracy and attention to detail.
-- Review the form before submission to ensure all necessary information is included.
-- Make sure to save a copy of the form for reference and documentation. 
+## Tips
 
-Please note that these guidelines are based on the provided YAML fields.
+- Complete the consent fields in the same visit as the consent discussion, so the record reflects what was actually explained.
+- Check that the aspirate site and laterality are labeled exactly as ordered — a mismatch with the imaging request is a common cause of delay.
+- Keep the completed signed form in the patient record, since it may be a necessary component of the billing file and of subsequent care.
+
+## Before Publishing
+
+This is a documentation template, not a substitute for a physician-reviewed informed consent process, and it does not by itself satisfy any specific medical, regulatory, or billing requirement. Have a qualified clinician review it, warning that your clinic's own procedural protocols and consent policies should be followed, and apply any jurisdictional requirements where you practice. The form holds protected health information, so configure it so only authorized staff can access responses, and store and retain the data in accordance with HIPAA or the applicable privacy law. Review the wording with your legal or compliance team before you publish the form.

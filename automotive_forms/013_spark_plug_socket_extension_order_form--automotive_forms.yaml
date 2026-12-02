@@ -4,68 +4,93 @@ inputSchema:
     title: Spark Plug Socket Extension Order Form
     pages:
     - id: 1
-      name: form_spark_plug_socket_extension_order_form
-      label: Spark Plug Socket Extension Order Form
-      hint: null
-      type: note
+      name: customer_name
+      label: Customer Name
+      hint: Enter the name for the order and delivery.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: form_spark_plug_socket_extension_size
-      label: spark_plug_socket_extension_size
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: customer_email
+      label: Customer Email
+      hint: We will send the order confirmation to this address.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: form_spark_plug_socket_extension_type
-      label: spark_plug_socket_extension_type
-      hint: null
+      name: socket_size
+      label: Socket Size
+      hint: Choose the spark plug socket size you need.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 5/8 inch
+      - 13/16 inch
+      - 3/4 inch
+      - 14 mm
+      - 16 mm
+      - Not sure
+      required: true
     - id: 4
-      name: form_spark_plug_socket_extension_size
-      label: spark_plug_socket_extension_size
-      hint: null
-      type: select_multiple
+      name: drive_size
+      label: Drive Size
+      hint: Choose the drive size that matches your ratchet.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 1/4 inch
+      - 3/8 inch
+      - 1/2 inch
+      required: true
     - id: 5
-      name: form_spark_plug_socket_extension_type
-      label: spark_plug_socket_extension_type
-      hint: null
+      name: extension_length
+      label: Extension Length
+      hint: Choose the extension length you need.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 2 inch
+      - 3 inch
+      - 6 inch
+      - 10 inch
+      - Other
+      required: true
     - id: 6
-      name: form_spark_plug_socket_extension_color
-      label: spark_plug_socket_extension_color
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: form_spark_plug_socket_extension_quantity
-      label: spark_plug_socket_extension_quantity
-      hint: null
+      name: quantity
+      label: Quantity
+      hint: Number of extensions to order.
       type: number
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: shipping_address
+      label: Shipping Address
+      hint: Street address for delivery.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: form_spark_plug_socket_extension_notes
-      label: spark_plug_socket_extension_notes
-      hint: null
+      name: city
+      label: City
+      hint: City for delivery.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: state
+      label: State
+      hint: Two-letter state abbreviation.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: zip_code
+      label: ZIP Code
+      hint: Postal code for delivery.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: order_notes
+      label: Order Notes
+      hint: Any special instructions, such as a custom length or brand preference.
       type: note
       options: []
       required: false

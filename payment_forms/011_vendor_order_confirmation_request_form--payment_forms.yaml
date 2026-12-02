@@ -4,44 +4,72 @@ inputSchema:
     title: Vendor Order Confirmation Request Form
     pages:
     - id: 1
-      name: order_details
-      label: Order Details
-      hint: null
+      name: purchase_order_number
+      label: Purchase Order Number
+      hint: The reference number from your purchase order so the vendor can find the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: delivery_date
-      label: Delivery Date
-      hint: null
-      type: date
+      name: vendor_name
+      label: Vendor Name
+      hint: The company supplying the goods or services, if you know it.
+      type: text
       options: []
       required: false
     - id: 3
-      name: payment_terms
-      label: Payment Terms
-      hint: null
+      name: order_details
+      label: Order Details
+      hint: Briefly describe the goods or services included in this order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: shipping_address
-      label: Shipping Address
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: contact_details
-      label: Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: order_amount
       label: Order Amount
-      hint: null
+      hint: The total value of the order in your billing currency.
       type: number
+      options: []
+      required: true
+    - id: 5
+      name: delivery_date
+      label: Expected Delivery Date
+      hint: The date the order needs to arrive or be delivered.
+      type: date
+      options: []
+      required: true
+    - id: 6
+      name: shipping_address
+      label: Shipping Address
+      hint: The full address where the order should be delivered.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: payment_terms
+      label: Payment Terms
+      hint: Optional. The agreed terms, such as Net 30 or payment on delivery.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: contact_email
+      label: Contact Email
+      hint: Where the vendor should send the order confirmation.
+      type: email
+      options: []
+      required: true
+    - id: 9
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional. A phone number in case the vendor needs to clarify order details.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: confirmation_notes
+      label: Confirmation Notes
+      hint: Optional. Anything you want the vendor to check or confirm about the order.
+      type: note
       options: []
       required: false

@@ -5,8 +5,8 @@ inputSchema:
     pages:
     - id: 1
       name: section_header_customer
-      label: -- Customer Information --
-      hint: null
+      label: Customer Information
+      hint: How we reach you about your booking
       type: note
       options: []
       required: false
@@ -40,8 +40,8 @@ inputSchema:
       required: true
     - id: 6
       name: section_header_service
-      label: -- Service Details --
-      hint: null
+      label: Service Details
+      hint: The property and the cleaning work you need
       type: note
       options: []
       required: false
@@ -96,8 +96,8 @@ inputSchema:
       required: true
     - id: 12
       name: section_header_frequency
-      label: -- Service Frequency --
-      hint: null
+      label: Service Frequency
+      hint: How often you want the service and when to start
       type: note
       options: []
       required: false
@@ -148,8 +148,8 @@ inputSchema:
       required: true
     - id: 17
       name: section_header_areas
-      label: -- Areas to Clean --
-      hint: null
+      label: Areas to Clean
+      hint: Which parts of the property need attention
       type: note
       options: []
       required: false
@@ -178,8 +178,8 @@ inputSchema:
       required: false
     - id: 20
       name: section_header_pricing
-      label: -- Pricing Quote --
-      hint: null
+      label: Pricing Quote
+      hint: The expected scope and cost of the service
       type: note
       options: []
       required: false
@@ -225,15 +225,15 @@ inputSchema:
       required: false
     - id: 26
       name: section_header_access
-      label: -- Property Access --
-      hint: null
+      label: Property Access
+      hint: How the cleaning crew will get into the property
       type: note
       options: []
       required: false
     - id: 27
       name: access_method
       label: How Will We Access the Property?
-      hint: null
+      hint: How we can get into the property for the service
       type: select_one
       options:
       - I will be home
@@ -252,7 +252,7 @@ inputSchema:
     - id: 29
       name: pets
       label: Pets in the Home
-      hint: null
+      hint: Whether there are pets in the home so we can prepare
       type: select_one
       options:
       - No Pets
@@ -262,15 +262,15 @@ inputSchema:
       required: true
     - id: 30
       name: section_header_confirmation
-      label: -- Booking Confirmation --
-      hint: null
+      label: Booking Confirmation
+      hint: Review your details and confirm the booking
       type: note
       options: []
       required: false
     - id: 31
       name: confirm_details
       label: I confirm the above information is accurate
-      hint: null
+      hint: Confirm that the information you entered is accurate
       type: select_one
       options:
       - Yes, I Confirm
@@ -279,7 +279,7 @@ inputSchema:
     - id: 32
       name: agree_terms
       label: I agree to our service terms and conditions
-      hint: null
+      hint: You must agree to the service terms to complete the booking
       type: select_one
       options:
       - I Agree

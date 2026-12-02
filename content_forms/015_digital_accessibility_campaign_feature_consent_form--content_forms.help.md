@@ -1,42 +1,38 @@
-# digital_accessibility_campaign_feature_consent_form - Help Guide
+# Digital Accessibility Story Feature Consent — Help Guide
+
 ## Purpose
-This form is used to collect information for the digital accessibility campaign feature. Please fill out this form to participate in the campaign.
+This form collects personal stories about digital accessibility and the written permission needed to feature them in campaign materials such as our website, social channels, and printed pieces. It is for people who use assistive technology, advocates, and organizations that have improved their digital products. You describe your experience, choose exactly which assets (story, photo, video, audio, quotes) may be published, and control how — or whether — you are credited. Nothing is published without the permissions you record here.
 
 ## How To Complete This Form
-1. Fill out the form with your name, email address, and phone number.
-2. Check the "Featured" section to select the feature you are interested in.
-3. Provide a brief description of your participation in the "Participant Details" field.
-4. Choose your consent in the "Consent" section.
-5. List your campaign contributions in the "Campaign Contributions" field.
-6. Add any additional comments in the "Comments" field (optional).
-7. Select the tools you are interested in using for the campaign feature in the "Assigned Tool" field.
-8. Provide the date of your participation in the "Date" field (YYYY-MM-DD format).
-9. If desired, add notes in the "Notes" field.
-10. Select the categories and tags relevant to your participation in the "Categories" and "Tags" fields.
+1. Enter your name, email address, and optionally a phone number if you are open to an interview.
+2. Choose which description fits you best so we frame the feature correctly.
+3. Write a few sentences about your experience, why it matters to you, and any concrete work you have done.
+4. Select every asset we may publish and decide how you want to be credited — full name, initials, or anonymously.
+5. Tell us if you want to review a draft first, note any accommodations for follow-up, add final comments, and submit.
 
 ## Field-by-Field Explanation
-- **First Name** (`first_name`, text, required): Enter your first name.
-- **Last Name** (`last_name`, text, required): Enter your last name.
-- **Email** (`email`, email, required): Enter your email address.
-- **Phone Number** (`phone`, number, required): Enter your phone number (10 digits).
-- **Participant Details** (`participant_details`, text, optional): Briefly describe your participation in the campaign.
-- **Featured** (`featured`, select_one, required): Select the feature you are interested in.
-- **Consent** (`consent`, select_one, required): Check the box to indicate your consent.
-- **Campaign Contributions** (`campaign_contributions`, text, required): List your campaign contributions.
-- **Comments** (`comments`, note, optional): Add any additional comments.
-- **Assigned Tool** (`assigned_tool`, select_multiple, required): Select the tools you are interested in using for the campaign feature.
-- **Date** (`date`, date, required): Enter the date of your participation in the YYYY-MM-DD format.
-- **Time** (`time`, time, optional): Enter the time of your participation (format: HH:MM).
-- **Notes** (`notes`, note, optional): Add any notes about your participation.
-- **Categories** (`categories`, select_multiple, optional): Select the categories relevant to your participation.
-- **Tags** (`tags`, select_multiple, optional): Select the tags relevant to your participation.
-- **Custom 1** (`custom_1`, text, required): Enter information for custom field 1.
-- **Custom 2** (`custom_2`, text, required): Enter information for custom field 2.
-- **Custom 3** (`custom_3`, text, required): Enter information for custom field 3.
-- **Custom 4** (`custom_4`, text, required): Enter information for custom field 4.
-- **Custom 5** (`custom_5`, text, required): Enter information for custom field 5.
-- **Custom 6** (`custom_6`, text, optional): Enter information for custom field 6.
-- **Custom 7** (`custom_7`, text, optional): Enter information for custom field 7.
-- **Custom 8** (`custom_8`, text, optional): Enter information for custom field 8.
-- **Custom 9** (`custom_9`, text, optional): Enter information for custom field 9.
-- **Custom 10** (`custom_10`, text, optional): Enter information for custom field 10.
+
+* **About This Campaign Feature** (note): What the campaign publishes and what this form does.
+* **First Name** (required): How the team addresses you.
+* **Last Name** (required): Used only for attribution if you select full-name credit.
+* **Email Address** (required): Where confirmations and drafts are sent.
+* **Phone Number** (optional): For optional interview calls.
+* **Which Describes You?** (required): Frames the story's perspective.
+* **Your Story In A Few Sentences** (required): The core experience you are sharing.
+* **Why It Matters To You** (optional): The personal impact behind the story.
+* **Work You Have Done** (optional): Concrete contributions worth highlighting.
+* **What May We Use?** (required): The specific assets you consent to publishing.
+* **How Should We Credit You?** (required): Your attribution choice, including anonymity.
+* **Review Before Publishing?** (optional): Whether you see a draft before it goes live.
+* **Accommodations For Follow-Up** (optional): Formats and support you need from us.
+* **Anything Else?** (optional): Links, context, or requests.
+
+## Tips
+* You can grant partial permission — for example, allow your written story but no photos — by selecting only what you are comfortable with.
+* If you ask for anonymity, double-check your story text for details that could identify you anyway (employer names, small towns, rare job titles).
+
+## Before Publishing
+* This form must itself be accessible: test it with screen readers and keyboard-only navigation against WCAG 2.1 AA before promoting it — an inaccessible consent form would undercut the entire campaign.
+* Have legal counsel review the consent language; checking boxes here is a documented preference, not a complete model release or waiver of rights.
+* Honor draft-review requests before every publication, and treat withdrawal of consent as urgent: remove the feature promptly when asked.
+* Caption all videos, transcribe all audio, and write meaningful alt text for every image used in the resulting features.

@@ -1,52 +1,79 @@
 inputSchema:
   type: object
   properties:
-    title: disaster_recovery_plan_form
+    title: Disaster Recovery Plan Form
     pages:
     - id: 1
-      name: contact_details
-      label: Contact Details
-      hint: null
+      name: plan_title
+      label: Plan Title
+      hint: Enter a descriptive title for this recovery plan.
       type: text
       options: []
       required: true
     - id: 2
-      name: recovery_planning
-      label: Recovery Planning
-      hint: null
+      name: department
+      label: Department or Business Unit
+      hint: Which team or location does this plan cover?
       type: text
       options: []
       required: true
     - id: 3
-      name: service1
-      label: Service 1
-      hint: null
+      name: plan_owner_name
+      label: Plan Owner Name
+      hint: Person responsible for maintaining this plan.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: plan_owner_contact
+      label: Plan Owner Email
+      hint: Best email to reach the plan owner.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: critical_services
+      label: Critical Services Covered
+      hint: List the essential systems or services this plan protects.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: recovery_objective
+      label: Recovery Time Objective
+      hint: Target time to restore critical services, for example 4 hours or 24 hours.
       type: select_one
       options:
-      - Service A
-      - Service B
-      - Service C
+      - Less than 4 hours
+      - 4 to 24 hours
+      - 1 to 3 days
+      - More than 3 days
       required: false
-    - id: 4
-      name: service2
-      label: Service 2
-      hint: null
-      type: select_multiple
-      options:
-      - Service D
-      - Service E
-      required: false
-    - id: 5
-      name: notes
-      label: Notes
-      hint: null
+    - id: 7
+      name: backup_strategy
+      label: Backup Strategy
+      hint: Briefly describe where backups are stored and how often they run.
       type: text
       options: []
       required: false
-    - id: 6
-      name: submitter
-      label: Submitter
-      hint: null
+    - id: 8
+      name: communication_plan
+      label: Emergency Communication Plan
+      hint: How will staff and stakeholders be notified?
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: last_tested_date
+      label: Last Test Date
+      hint: When was this plan last tested or drilled?
+      type: date
+      options: []
+      required: false
+    - id: 10
+      name: notes
+      label: Additional Notes
+      hint: Any assumptions, gaps, or next steps for this plan.
       type: text
       options: []
       required: false

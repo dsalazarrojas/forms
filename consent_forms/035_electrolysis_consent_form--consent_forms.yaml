@@ -1,114 +1,105 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: electrolysis_consent_form
+    title: Electrolysis Treatment Consent Form
     pages:
     - id: 1
       name: introduction
-      label: What is the electrology procedure?
-      hint: null
+      label: Treatment Area
+      hint: Where on your body electrolysis will be performed today, e.g. upper lip or chin.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: risk_factors
-      label: What are the risk factors I should be aware of?
-      hint: null
+      label: Known Skin Sensitivities
+      hint: Any reactions you have had to waxing, tweezing, or previous hair removal.
       type: text
       options: []
       required: false
     - id: 3
       name: contraindications
-      label: Do you have any contraindications?
-      hint: null
+      label: Conditions That May Affect Treatment
+      hint: Conditions such as diabetes, pregnancy, or a pacemaker that your electrologist should know about.
       type: text
       options: []
       required: false
     - id: 4
       name: medical_history
-      label: Please list your medical history
-      hint: null
+      label: Medical History
+      hint: Relevant health history, including skin conditions like eczema or recent cosmetic procedures on the area.
       type: text
       options: []
       required: false
     - id: 5
       name: allergy
-      label: Do you have any allergies?
-      hint: null
+      label: Allergies
+      hint: Allergies to metals, adhesives, antiseptics, numbing creams, or anything else used during treatment.
       type: text
       options: []
       required: false
     - id: 6
       name: previous_injuries
-      label: Have you had any injuries or past medical conditions?
-      hint: null
+      label: Previous Skin Injuries or Treatments
+      hint: Burns, scarring, or prior hair removal treatments in the area being treated.
       type: text
       options: []
       required: false
     - id: 7
       name: medications
-      label: Are you taking any medications?
-      hint: null
+      label: Current Medications
+      hint: Medications and supplements you take, since some affect healing or skin sensitivity.
       type: text
       options: []
       required: false
     - id: 8
       name: electrologist
-      label: What is your electrologist?
-      hint: null
+      label: Electrologist Name
+      hint: The licensed professional performing today's treatment.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: informed_consent
-      label: Provide informed consent
-      hint: null
-      type: text
-      options: []
-      required: false
+      label: Informed Consent
+      hint: Your decision after the procedure, its risks such as temporary redness or scabbing, and aftercare were explained and your questions answered.
+      type: select_one
+      options:
+      - I Consent
+      - I Do Not Consent
+      required: true
     - id: 10
       name: signature
-      label: Client signature
-      hint: null
+      label: Client Signature (Type Full Name)
+      hint: Typing your full legal name signs this consent.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
       name: date
       label: Date
-      hint: null
+      hint: The date you sign this form.
       type: date
       options: []
-      required: false
+      required: true
     - id: 12
       name: time
       label: Time
-      hint: null
+      hint: The time you sign, useful when forms are filed by appointment.
       type: time
       options: []
       required: false
     - id: 13
       name: electrologist_signature
-      label: Electrologist Signature
-      hint: null
+      label: Electrologist Countersignature (Type Full Name)
+      hint: Studio use only. Confirms the explanation and health screening took place.
       type: text
       options: []
       required: false
     - id: 14
       name: note
-      label: Additional notes
-      hint: null
+      label: Additional Notes
+      hint: Anything else you or the electrologist want recorded about today's session.
       type: text
       options: []
       required: false

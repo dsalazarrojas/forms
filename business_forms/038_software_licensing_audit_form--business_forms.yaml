@@ -1,76 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: software_licensing_audit_form
+    title: Software Licensing Audit Form
     pages:
     - id: 1
-      name: company_info
-      label: Company Info
-      hint: null
+      name: company_name
+      label: Company or Organization Name
+      hint: Legal name of the organization being audited
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: software_licenses
-      label: Software Licenses
-      hint: List all software licenses used by the company
+      name: auditor_name
+      label: Auditor Name
+      hint: Full name of the person conducting or completing this audit
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: audit_date
+      label: Audit Date
+      hint: Date this licensing review is being performed
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: software_inventory
+      label: Software in Use
+      hint: Select all software products currently installed or in use
       type: select_multiple
       options:
-      - Microsoft Excel
-      - Adobe Photoshop
-      - Microsoft Word
-      required: false
-    - id: 3
-      name: license_agreements
-      label: License Agreements
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 4
-      name: license_numbers
-      label: License Numbers
-      hint: List all license numbers for the listed software
+      - Microsoft 365 / Office Suite
+      - Adobe Creative Cloud
+      - Accounting or ERP Software
+      - CRM Software
+      - Development Tools or IDEs
+      - Other — Describe in Notes
+      required: true
+    - id: 5
+      name: software_details
+      label: Software Details
+      hint: For each product above, list version, number of installations, and where it is deployed
       type: text
       options: []
-      required: false
-    - id: 5
-      name: compliance_status
-      label: Compliance Status
-      hint: null
+      required: true
+    - id: 6
+      name: license_agreements_available
+      label: License Agreements on File
+      hint: Are signed license agreements or proof of purchase available for the listed software?
       type: select_one
       options:
-      - compliant
-      - non compliant
-      - pending
-      required: false
-    - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
+      - Yes — All Agreements on File
+      - Partial — Some Agreements Missing
+      - No — No Agreements Located
+      required: true
     - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: license_numbers
+      label: License Keys or Agreement Numbers
+      hint: Reference numbers for the licenses, if available — do not paste full license keys
+      type: text
       options: []
       required: false
     - id: 8
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: installations_vs_licenses
+      label: Installations Compared to Licenses
+      hint: Are current installations within the number of licensed seats or copies?
+      type: select_one
+      options:
+      - Within Licensed Count
+      - Over Licensed Count — Action Needed
+      - Under Licensed Count
+      - Unable to Determine
+      required: true
     - id: 9
-      name: signature
-      label: Signature
-      hint: null
+      name: compliance_status
+      label: Compliance Status
+      hint: Overall assessment of licensing compliance for this audit
+      type: select_one
+      options:
+      - Compliant
+      - Non-Compliant — See Notes
+      - Pending Verification
+      required: true
+    - id: 10
+      name: findings
+      label: Audit Findings and Notes
+      hint: Describe any unlicensed installations, expired licenses, or other findings
       type: text
       options: []
       required: false
+    - id: 11
+      name: corrective_actions
+      label: Recommended Corrective Actions
+      hint: Steps recommended to address any compliance gaps, such as purchasing licenses or uninstalling software
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: auditor_email
+      label: Auditor Email
+      hint: Email address of the person responsible for this audit
+      type: email
+      options: []
+      required: true
+    - id: 13
+      name: auditor_phone
+      label: Auditor Phone
+      hint: Phone number for follow-up questions about this audit
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: authorized_signature
+      label: Authorized Signature
+      hint: Type your full name to confirm this audit accurately reflects your findings
+      type: text
+      options: []
+      required: true

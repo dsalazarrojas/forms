@@ -6,190 +6,176 @@ inputSchema:
     - id: 1
       name: intro_text
       label: Shareholder Rights Knowledge Quiz
-      hint: null
+      hint: This quiz tests your understanding of the rights and responsibilities
+        of a company shareholder, such as voting, dividends, and access to information.
+        It is an educational exercise, not legal advice.
       type: note
       options: []
       required: false
     - id: 2
-      name: rights_list
-      label: shareholder_rights
-      hint: null
+      name: q_fundamental_rights
+      label: Which of the following are fundamental shareholder rights?
+      hint: Select all of the rights that shareholders typically hold in a company.
       type: select_multiple
       options:
-      - right of first refusal
-      - ประก
-      - right of preemption
-      - pre-emptive right
-      - right to vote
-      - right to inspect
-      - right to information
-      required: false
+      - Right to vote at shareholder meetings
+      - Right to receive declared dividends
+      - Right to inspect certain corporate records
+      - Right to a guaranteed yearly profit
+      required: true
     - id: 3
-      name: voting_process
-      label: shareholder_voting_process
-      hint: null
+      name: q_preemptive_right
+      label: What does a pre-emptive right allow a shareholder to do?
+      hint: Choose the option that best describes a pre-emptive (pre-emption) right.
       type: select_one
       options:
-      - Majority Voting
-      - Simple Majority Voting
-      - Single Shareholder Voting
-      - Proxy Voting
-      - Electronic Voting
-      required: false
+      - Buy newly issued shares before they are offered to the public
+      - Veto any board decision
+      - Receive a salary from the company
+      - Demand a refund of their investment at any time
+      required: true
     - id: 4
-      name: voting_process_info
-      label: shareholder_voting_process_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: meeting_info
-      label: shareholder_meeting_info
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: meeting_time
-      label: shareholder_meeting_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: meeting_location
-      label: shareholder_meeting_location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: meeting_date
-      label: shareholder_meeting_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: meeting_time
-      label: meeting_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: meeting_details
-      label: meeting_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: meeting_attendance
-      label: shareholder_meeting_attendance
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: meeting_outcome
-      label: shareholder_meeting_outcome
-      hint: null
+      name: q_voting_process
+      label: How is voting at a shareholder meeting usually conducted?
+      hint: Select the most common way votes are counted at shareholder meetings.
       type: select_one
       options:
-      - approved
-      - declined
-      - adjourned
-      required: false
+      - One vote per share held
+      - One vote per shareholder regardless of shares
+      - Only the chairman can vote
+      - Voting is always anonymous
+      required: true
+    - id: 5
+      name: q_proxy_voting
+      label: What does voting by proxy mean?
+      hint: Choose the option that best describes a proxy.
+      type: select_one
+      options:
+      - Authorizing another person to vote on your behalf
+      - Casting multiple votes by holding shares in trust
+      - Voting by mail without any authorization
+      - Voting for a candidate not on the ballot
+      required: true
+    - id: 6
+      name: q_agenda_items
+      label: On which matters do shareholders typically vote?
+      hint: Select all of the matters that are normally put to a shareholder vote.
+      type: select_multiple
+      options:
+      - Electing the board of directors
+      - Approving major mergers or acquisitions
+      - Choosing the company's auditor
+      - Setting the company's day-to-day operations
+      required: true
+    - id: 7
+      name: q_dividend
+      label: What is a dividend?
+      hint: Choose the option that best defines a dividend.
+      type: select_one
+      options:
+      - A share of the company's profits distributed to shareholders
+      - A fee shareholders pay to vote
+      - A loan from the company to its directors
+      - The company's total annual revenue
+      required: true
+    - id: 8
+      name: q_liability
+      label: In a limited company, a shareholder's liability is generally limited to what?
+      hint: Select the option that best describes the extent of a shareholder's financial
+        exposure.
+      type: select_one
+      options:
+      - The amount they invested or agreed to pay for their shares
+      - All of the company's debts
+      - The salary of the directors
+      - Nothing at all, under any circumstances
+      required: true
+    - id: 9
+      name: q_documents
+      label: Which documents usually describe the specific rights attached to shares?
+      hint: Select the option that best identifies where share rights are typically
+        defined.
+      type: select_one
+      options:
+      - The articles of incorporation and the shareholders' agreement
+      - The company's marketing materials
+      - The employees' handbook
+      - The director's personal emails
+      required: true
+    - id: 10
+      name: q_inspection_right
+      label: The right to review certain company records is known as what?
+      hint: Choose the term used for a shareholder's right to examine company books
+        and records.
+      type: select_one
+      options:
+      - Right of inspection
+      - Right of first refusal
+      - Right of eminent domain
+      - Right of publicity
+      required: true
+    - id: 11
+      name: q_agm
+      label: What typically happens at an annual general meeting (AGM)?
+      hint: Select the option that best describes the purpose of an AGM.
+      type: select_one
+      options:
+      - Directors report to shareholders and votes are held
+      - Only the board of directors meets
+      - The company is automatically sold
+      - Shareholders personally run daily operations
+      required: true
+    - id: 12
+      name: q_quorum
+      label: What is a quorum for a shareholder meeting?
+      hint: Choose the option that best defines a quorum.
+      type: select_one
+      options:
+      - The minimum number of shares or shareholders needed to hold a valid meeting
+      - The maximum number of attendees allowed
+      - A special committee that audits the meeting
+      - The record date for dividend payments
+      required: true
     - id: 13
-      name: shareholder_rights
-      label: share_right
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_dividend_share
+      label: If a company declares a dividend, how is it typically distributed?
+      hint: Select how dividends are normally divided among shareholders.
+      type: select_one
+      options:
+      - In proportion to the number of shares each shareholder owns
+      - Equally to every shareholder regardless of shares
+      - Only to employees of the company
+      - In random order chosen by the board
+      required: true
     - id: 14
-      name: shareholder_obligation
-      label: shareholder_obligation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_minority_protection
+      label: Which mechanism is designed to protect minority shareholders from unfair treatment?
+      hint: Select the option that best describes a common protection for minority
+        shareholders.
+      type: select_one
+      options:
+      - Fiduciary duties owed by directors and majority shareholders
+      - The right to set board salaries
+      - The right to sell the whole company
+      - Automatic control over all board decisions
+      required: true
     - id: 15
-      name: shareholder_liability
-      label: shareholder.reportable_liability
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: q_shares_vs_debt
+      label: Compared with a lender, a shareholder generally...
+      hint: Choose the option that best describes a key difference between shareholders
+        and lenders.
+      type: select_one
+      options:
+      - Bears ownership risk but shares in profits if the company does well
+      - Is guaranteed repayment before all other creditors
+      - Has no right to vote in any circumstance
+      - Receives a fixed interest payment every year
+      required: true
     - id: 16
-      name: shareholder_capital
-      label: shareholder.reportable_capital
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: shareholder_liability
-      label: share_liability.reportable
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: shareholder_capital
-      label: share_capital.reportable
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: shareholder_rights_info
-      label: share.rights_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: investor_info
-      label: investor.info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: corporate_info
-      label: corporate_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: student_info
-      label: student_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: team_info
-      label: team_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: other_info
-      label: other_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: additional_notes
-      label: Additional Notes
-      hint: null
+      label: Additional notes or questions
+      hint: Optional. Use this space to ask a question or note anything the quiz did
+        not cover.
       type: text
       options: []
       required: false

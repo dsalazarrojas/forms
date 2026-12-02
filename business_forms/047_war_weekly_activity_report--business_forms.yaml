@@ -1,47 +1,124 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
-    title: war Weekly Activity Report
+    title: Weekly Sales Activity Report
     pages:
     - id: 1
-      name: weekly_activity_report_form
-      label: weekly_activity_report
-      hint: null
+      name: reporter_name
+      label: Your Name
+      hint: Full name of the rep submitting this report.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: team_or_region
+      label: Team or Region
+      hint: Optional if your organization does not split teams this way.
       type: text
       options: []
       required: false
-    - id: 2
-      name: sales
-      label: sales
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 3
-      name: appointments
-      label: appointments
-      hint: null
-      type: number
+      name: week_starting
+      label: Week Starting
+      hint: Monday date of the week being reported.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: recruiting
-      label: recruiting
-      hint: null
+      name: new_leads_contacted
+      label: New Leads Contacted
+      hint: First-touch outreach only; repeat touches count as follow-ups.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: follow_ups_made
+      label: Follow-Ups Made
+      hint: Repeat contacts with existing prospects during the week.
+      type: number
+      options: []
+      required: true
+    - id: 6
+      name: appointments_held
+      label: Appointments Held
+      hint: Meetings that actually took place, not ones merely booked.
+      type: number
+      options: []
+      required: true
+    - id: 7
+      name: presentations_delivered
+      label: Presentations or Demos Delivered
+      hint: Full pitches given this week; leave blank if your cycle has none.
       type: number
       options: []
       required: false
-    - id: 5
-      name: weekly_activity_report
-      label: weekly_activity_report
-      hint: null
-      type: note
+    - id: 8
+      name: deals_closed
+      label: Deals Closed
+      hint: Number of agreements signed this week.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: revenue_closed
+      label: Revenue Closed
+      hint: Combined dollar value of the deals closed, in whole dollars.
+      type: number
       options: []
       required: false
-    - id: 6
-      name: additional_comments
-      label: additional comments
-      hint: null
-      type: note
+    - id: 10
+      name: recruiting_conversations
+      label: Recruiting Conversations
+      hint: Candidate conversations held if recruiting is part of your role.
+      type: number
       options: []
+      required: false
+    - id: 11
+      name: new_team_members_started
+      label: New Team Members Started
+      hint: People who actually began this week, not just signed.
+      type: number
+      options: []
+      required: false
+    - id: 12
+      name: wins_of_the_week
+      label: Wins of the Week
+      hint: Achievements worth celebrating or repeating across the team.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: blockers_and_challenges
+      label: Blockers and Challenges
+      hint: Obstacles your manager can act on, such as stuck approvals or tooling gaps.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: next_week_focus
+      label: Next Week Focus
+      hint: Your top two or three priorities for the coming week.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: manager_support_needed
+      label: Manager Support Needed
+      hint: Flags how much manager time you need before next week starts.
+      type: select_one
+      options:
+      - Nothing needed this week
+      - Quick question by email is fine
+      - Please schedule a check-in
       required: false

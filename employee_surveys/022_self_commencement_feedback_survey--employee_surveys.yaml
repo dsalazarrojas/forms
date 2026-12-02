@@ -1,88 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: self_commencement_feedback_survey
+    title: Self-Commenancement Feedback Survey
     pages:
     - id: 1
-      name: self_commencement_feedback_survey_first_page
-      label: self_commencement_feedback_survey_first_page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: self_commencement_feedback_survey_rating
-      label: self_commencement_feedback_rating
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: self_commencement_feedback_survey_rating
-      label: self_commencement_feedback_rating
-      hint: null
+      name: respondent_role
+      label: Who Is Completing This Survey
+      hint: Select who is filling out this feedback.
       type: select_one
       options:
+      - New employee
+      - Colleague
+      - Manager
+      required: true
+    - id: 2
+      name: overall_rating
+      label: Overall Experience Rating
+      hint: How would you rate the overall self-commencement experience?
+      type: select_one
+      options:
+      - Very positive
       - Positive
-      - Negative
       - Neutral
-      required: false
+      - Negative
+      - Very negative
+      required: true
+    - id: 3
+      name: clear_guidance
+      label: Clear Guidance
+      hint: I received clear guidance about what was expected of me in the first weeks.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 4
-      name: self_commencement_feedback_survey_text_area
-      label: self_commencement_feedback_survey_text_area
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: available_resources
+      label: Available Resources
+      hint: I had the tools, accounts, and information I needed to start work.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 5
-      name: self_commencement_feedback_survey_select_multiple
-      label: self_commencement_feedback_survey_select_multiple
-      hint: null
+      name: support_level
+      label: Support Received
+      hint: I felt supported when I had questions during my first weeks.
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
+    - id: 6
+      name: improvement_areas
+      label: Areas To Improve
+      hint: Select the areas that most need improvement.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 6
-      name: self_commencement_feedback_survey_date
-      label: self_commencement_feedback_survey_date
-      hint: null
-      type: date
-      options: []
+      - More structured onboarding
+      - Better equipment access
+      - More frequent check-ins
+      - Clearer expectations
+      - Additional training
       required: false
     - id: 7
-      name: self_commencement_feedback_survey_time
-      label: self_commencement_feedback_survey_time
-      hint: null
-      type: time
+      name: comments
+      label: Feedback and Suggestions
+      hint: Share specific suggestions for improving the self-commencement experience.
+      type: note
       options: []
-      required: false
+      required: true
     - id: 8
-      name: self_commencement_feedback_survey_email
-      label: self_commencement_feedback_survey_email
-      hint: null
-      type: email
+      name: employee_name
+      label: Your Name
+      hint: Optional. Only add your name if you are comfortable being identified.
+      type: text
       options: []
       required: false
     - id: 9
-      name: self_commencement_feedback_survey_phone
-      label: self_commencement_feedback_survey_phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: self_commencement_feedback_survey_note
-      label: self_commencement_feedback_survey_note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 11
-      name: self_commencement_feedback_survey_note_2
-      label: self_commencement_feedback_survey_note_2
-      hint: null
-      type: note
+      name: contact_email
+      label: Contact Email
+      hint: Optional. Add an email if you would like a follow-up about your feedback.
+      type: email
       options: []
       required: false

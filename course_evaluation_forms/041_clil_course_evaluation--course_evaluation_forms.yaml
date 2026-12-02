@@ -1,7 +1,7 @@
 inputSchema:
   type: object
   properties:
-    title: Clil Course Evaluation
+    title: CLIL Course Evaluation
     pages:
     - id: 1
       name: intro_section
@@ -13,77 +13,77 @@ inputSchema:
     - id: 2
       name: participant_info
       label: -- Participant Information --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 3
       name: full_name
       label: Full Name
-      hint: null
+      hint: Your full name, so the course coordinator can follow up if needed.
       type: text
       options: []
       required: true
     - id: 4
       name: email
       label: Email Address
-      hint: null
+      hint: We use this only to confirm your feedback and to reply if you ask a question.
       type: email
       options: []
       required: true
     - id: 5
       name: organization
       label: Organization or School
-      hint: null
+      hint: Optional; the school or institution you work with.
       type: text
       options: []
       required: false
     - id: 6
       name: course_info
       label: -- Course Information --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 7
       name: course_title
       label: Course Title
-      hint: null
+      hint: The exact title of the course you attended.
       type: text
       options: []
       required: true
     - id: 8
       name: instructor_name
       label: Instructor Name
-      hint: null
+      hint: Optional; the name of the instructor who taught your course.
       type: text
       options: []
       required: false
     - id: 9
       name: course_date
       label: Course Date or Period
-      hint: null
+      hint: Optional; when the course took place, for example March 2025 or Spring term.
       type: text
       options: []
       required: false
     - id: 10
       name: course_duration
       label: Course Duration
-      hint: Hours or days
+      hint: Hours or days the course lasted.
       type: text
       options: []
       required: false
     - id: 11
       name: satisfaction_section
       label: -- Course Satisfaction --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 12
       name: overall_satisfaction
       label: Overall Satisfaction with Course
-      hint: null
+      hint: Your overall impression of the course as a whole.
       type: select_one
       options:
       - Very Dissatisfied
@@ -102,7 +102,7 @@ inputSchema:
     - id: 14
       name: would_recommend
       label: I Would Recommend This Course to Others
-      hint: null
+      hint: Whether you would suggest this course to a colleague.
       type: select_one
       options:
       - Strongly Disagree
@@ -114,14 +114,14 @@ inputSchema:
     - id: 15
       name: learning_section
       label: -- Learning and Content --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 16
       name: learning_objectives
       label: Course Learning Objectives Were Clear
-      hint: null
+      hint: Whether you understood what you were expected to learn.
       type: select_one
       options:
       - Strongly Disagree
@@ -133,7 +133,7 @@ inputSchema:
     - id: 17
       name: content_quality
       label: Quality of Course Content
-      hint: null
+      hint: Your opinion of the accuracy, depth, and usefulness of the material covered.
       type: select_one
       options:
       - Poor
@@ -145,7 +145,7 @@ inputSchema:
     - id: 18
       name: content_relevance
       label: Content Was Relevant to Your Needs
-      hint: null
+      hint: Whether the content matched what you need for your teaching or work.
       type: select_one
       options:
       - Strongly Disagree
@@ -157,7 +157,7 @@ inputSchema:
     - id: 19
       name: new_learning
       label: You Gained New Knowledge or Skills
-      hint: null
+      hint: Whether you feel you learned something you did not already know or could not already do.
       type: select_one
       options:
       - Strongly Disagree
@@ -169,14 +169,14 @@ inputSchema:
     - id: 20
       name: instruction_section
       label: -- Instruction Quality --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 21
       name: instructor_quality
       label: Instructor Quality
-      hint: null
+      hint: Your overall rating of how the instructor delivered the course.
       type: select_one
       options:
       - Poor
@@ -188,7 +188,7 @@ inputSchema:
     - id: 22
       name: instructor_knowledge
       label: Instructor Demonstrated Subject Expertise
-      hint: null
+      hint: Whether the instructor seemed knowledgeable about the topics taught.
       type: select_one
       options:
       - Strongly Disagree
@@ -200,7 +200,7 @@ inputSchema:
     - id: 23
       name: teaching_methods
       label: Teaching Methods Were Effective
-      hint: null
+      hint: Whether the activities and techniques helped you learn.
       type: select_one
       options:
       - Strongly Disagree
@@ -212,7 +212,7 @@ inputSchema:
     - id: 24
       name: communication
       label: Instructor Communicated Effectively
-      hint: null
+      hint: Whether explanations and answers were clear and easy to follow.
       type: select_one
       options:
       - Strongly Disagree
@@ -224,14 +224,14 @@ inputSchema:
     - id: 25
       name: pacing_section
       label: -- Course Pacing and Organization --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 26
       name: course_organization
       label: Course Was Well-Organized
-      hint: null
+      hint: Whether the schedule, sessions, and materials were arranged clearly.
       type: select_one
       options:
       - Strongly Disagree
@@ -243,7 +243,7 @@ inputSchema:
     - id: 27
       name: pacing
       label: Course Pacing Was Appropriate
-      hint: null
+      hint: Whether the speed of the course felt right for you.
       type: select_one
       options:
       - Too Slow
@@ -255,7 +255,7 @@ inputSchema:
     - id: 28
       name: materials_section
       label: -- Materials and Resources --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -274,7 +274,7 @@ inputSchema:
     - id: 30
       name: materials_usefulness
       label: Materials Will Be Useful After Course
-      hint: null
+      hint: Whether you will refer back to the materials in your own teaching or work.
       type: select_one
       options:
       - Strongly Disagree
@@ -286,7 +286,7 @@ inputSchema:
     - id: 31
       name: engagement_section
       label: -- Engagement and Interactivity --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
@@ -317,28 +317,28 @@ inputSchema:
     - id: 34
       name: feedback_section
       label: -- Feedback and Improvements --
-      hint: null
+      hint: ""
       type: note
       options: []
       required: false
     - id: 35
       name: best_aspects
       label: What Was the Best Aspect of This Course?
-      hint: null
+      hint: Tell us what worked well so we can keep it.
       type: text
       options: []
       required: false
     - id: 36
       name: improvements
       label: What Could Be Improved?
-      hint: null
+      hint: Suggest changes that would make the course better next time.
       type: text
       options: []
       required: false
     - id: 37
       name: additional_comments
       label: Additional Comments or Suggestions
-      hint: null
+      hint: Anything else you would like the course team to know.
       type: text
       options: []
       required: false

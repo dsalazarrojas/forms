@@ -15,300 +15,213 @@ inputSchema:
     title: Hardware Issue Report Form
     pages:
     - id: 1
-      name: user_input
-      label: User Input
-      hint: null
+      name: reporter_name
+      label: Reporter Name
+      hint: Your full name, or the name of the person reporting the issue.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: technical_details
-      label: Technical Details
-      hint: Provide detailed description of the problem
-      type: text
-      options: []
-      required: false
+      name: reporter_role
+      label: Reporter Role
+      hint: Choose who is reporting the issue so the right team responds.
+      type: select_one
+      options:
+      - Technician
+      - Client
+      - End user
+      - Other
+      required: true
     - id: 3
-      name: product_details
-      label: Product Details
-      hint: null
+      name: reporter_department
+      label: Department
+      hint: Your team or department, if applicable.
       type: text
       options: []
       required: false
     - id: 4
-      name: product_model
-      label: Product Model
-      hint: null
-      type: text
+      name: reporter_email
+      label: Reporter Email
+      hint: Where the support team can send updates about this issue.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: serial_number
-      label: Serial Number
-      hint: null
+      name: reporter_phone
+      label: Reporter Phone
+      hint: Optional phone number if the team needs to reach you quickly.
       type: text
       options: []
       required: false
     - id: 6
-      name: date_of_purchase
-      label: Date Of Purchase
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Today's date. Used for tracking how long the issue stays open.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
-      name: description_of_issue
-      label: Description Of Issue
-      hint: null
-      type: text
+      name: report_time
+      label: Report Time
+      hint: Optional time of day so the team can see when problems occur.
+      type: time
       options: []
       required: false
     - id: 8
-      name: steps_to_reproduce
-      label: Steps To Reproduce
-      hint: null
+      name: product_name
+      label: Product Name
+      hint: The make and model family of the hardware, for example "Company Laptop" or "Xerox Printer".
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: expected_revised_behavior
-      label: Expected Revised Behavior
-      hint: null
+      name: product_model
+      label: Product Model
+      hint: The exact model number printed on the device label.
       type: text
       options: []
       required: false
     - id: 10
+      name: serial_number
+      label: Serial Number
+      hint: The unique serial or service tag number, usually on the bottom or back of the device.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: date_of_purchase
+      label: Date of Purchase
+      hint: When the device was purchased, to check warranty status. Optional.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: equipment_location
+      label: Equipment Location
+      hint: Where the device is, for example "Room 204" or "North office, desk 12".
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: issue_type
+      label: Issue Type
+      hint: Pick the category that best fits the problem.
+      type: select_one
+      options:
+      - Hardware failure
+      - Software problem
+      - Network or connectivity
+      - Power issue
+      - Physical damage
+      - Other
+      required: true
+    - id: 14
+      name: description_of_issue
+      label: Description of Issue
+      hint: Describe what is wrong, what you were doing when it happened, and any error messages shown.
+      type: text
+      options: []
+      required: true
+    - id: 15
+      name: steps_to_reproduce
+      label: Steps to Reproduce
+      hint: List the exact steps someone can follow to make the problem happen again, or write "Not reproducible".
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: expected_behavior
+      label: Expected Behavior
+      hint: What the device should have done instead.
+      type: text
+      options: []
+      required: false
+    - id: 17
+      name: impact_level
+      label: Impact Level
+      hint: How much this issue disrupts your work, so the team can prioritize.
+      type: select_one
+      options:
+      - Low - minor inconvenience
+      - Medium - noticeable disruption
+      - High - cannot do important work
+      - Critical - completely blocked
+      required: true
+    - id: 18
+      name: attachment_notes
+      label: Photo or Attachment Notes
+      hint: Mention any photos or files you are attaching and what they show.
+      type: text
+      options: []
+      required: false
+    - id: 19
+      name: priority
+      label: Priority
+      hint: Your suggested priority. The support team decides the final priority.
+      type: select_one
+      options:
+      - Low
+      - Medium
+      - High
+      - Urgent
+      required: true
+    - id: 20
       name: current_status
       label: Current Status
-      hint: null
+      hint: For technicians updating the issue; leave as New when you first submit.
       type: select_one
       options:
       - New
       - Open
       - In Progress
       - Resolved
+      - Closed
       required: false
-    - id: 11
+    - id: 21
       name: resolution_method
       label: Resolution Method
-      hint: null
+      hint: How the issue was or will be handled.
       type: select_one
       options:
       - Phone
       - Email
-      - Live Chat
-      - In Person
+      - Live chat
+      - In person
+      - Remote support
       - Other
-      - Other (please specify)
-      required: false
-    - id: 12
-      name: reported_by
-      label: Reported By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: reported_by_title
-      label: Reported By Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: reported_by_department
-      label: Reported By Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: reported_by_position
-      label: Reported By Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: reported_by_phone
-      label: Reported By Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: reported_by_email
-      label: Reported By Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: reported_by_date
-      label: Reported By Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: reported_by_time
-      label: Reported By Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: reported_to
-      label: Reported To
-      hint: null
-      type: select_multiple
-      options:
-      - Tech Support
-      - Quality Assurance
-      - Management
-      required: false
-    - id: 21
-      name: reported_to_title
-      label: Reported To Title
-      hint: null
-      type: text
-      options: []
       required: false
     - id: 22
-      name: reported_to_department
-      label: Reported To Department
-      hint: null
+      name: assigned_to
+      label: Assigned To
+      hint: Name of the technician or team handling this issue, if assigned.
       type: text
       options: []
       required: false
     - id: 23
-      name: reported_to_position
-      label: Reported To Position
-      hint: null
+      name: assigned_department
+      label: Assigned Department
+      hint: Which team is responsible, for example Tech Support or Quality Assurance.
       type: text
       options: []
       required: false
     - id: 24
-      name: reported_to_phone
-      label: Reported To Phone
-      hint: null
+      name: resolution_notes
+      label: Resolution Notes
+      hint: What was done to fix the issue, including any part replacements or settings changes.
       type: text
       options: []
       required: false
     - id: 25
-      name: reported_to_email
-      label: Reported By To Email
-      hint: null
-      type: email
+      name: resolved_by
+      label: Resolved By
+      hint: Name of the person who resolved the issue.
+      type: text
       options: []
       required: false
     - id: 26
-      name: issue_description
-      label: Issue Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 27
-      name: attachment
-      label: Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 28
-      name: attachment_description
-      label: Attachment Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 29
-      name: attachment_upload
-      label: Attachment Upload
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 30
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: select_one
-      options:
-      - Technician
-      - Client
-      required: false
-    - id: 31
-      name: submitted_title
-      label: Submitted Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 32
-      name: submitted_department
-      label: Submitted Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 33
-      name: submitted_position
-      label: Submitted Position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 34
-      name: submitted_phone
-      label: Submitted Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 35
-      name: submitted_email
-      label: Submitted Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 36
-      name: submitted_date
-      label: Submitted Date
-      hint: null
+      name: resolved_date
+      label: Resolved Date
+      hint: Date the issue was resolved.
       type: date
       options: []
-      required: false
-    - id: 37
-      name: submitted_time
-      label: Submitted Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 38
-      name: submitted_comment
-      label: Submitted Comment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 39
-      name: submitted_by
-      label: Submitted By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 40
-      name: submitted_to
-      label: Submitted To
-      hint: null
-      type: select_multiple
-      options:
-      - Tech Support
-      - Quality Assurance
-      - Management
       required: false

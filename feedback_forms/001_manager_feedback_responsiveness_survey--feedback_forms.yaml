@@ -1,224 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: manager_feedback_responsiveness_survey
+    title: Manager Feedback and Responsiveness Survey
     pages:
     - id: 1
-      name: employee_feedback
-      label: Employee Feedback
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: manager_response
-      label: Manager Response
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Enter the name of the manager you are giving feedback on.
       type: text
       options: []
+      required: true
+    - id: 2
+      name: communication
+      label: How well does your manager communicate?
+      hint: Rate how clearly your manager shares information with you.
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
       required: true
     - id: 3
-      name: time_to_response
-      label: Time to Response
-      hint: null
-      type: date
-      options: []
+      name: responsiveness
+      label: How quickly does your manager respond to your requests?
+      hint: Rate how fast your manager gets back to you.
+      type: select_one
+      options:
+      - 1 - Very Slow
+      - 2 - Slow
+      - 3 - Moderate
+      - 4 - Quick
+      - 5 - Very Quick
       required: true
     - id: 4
-      name: communication
-      label: Communication
-      hint: null
+      name: helpfulness
+      label: How helpful is your manager in resolving issues?
+      hint: Rate your manager's willingness and ability to help.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
       required: true
     - id: 5
-      name: feedback_frequency
-      label: Feedback Frequency
-      hint: null
-      type: number
-      options: []
+      name: attitude
+      label: How would you describe your manager's attitude?
+      hint: Rate how positive and encouraging your manager is toward you.
+      type: select_one
+      options:
+      - 1 - Very Negative
+      - 2 - Negative
+      - 3 - Neutral
+      - 4 - Positive
+      - 5 - Very Positive
       required: true
     - id: 6
-      name: manager_attitude
-      label: Manager Attitude
-      hint: null
+      name: timeliness
+      label: How on time is your manager in meetings and follow-ups?
+      hint: Rate how punctual and dependable your manager is.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
       required: true
     - id: 7
-      name: employee_satisfaction
-      label: Employee Satisfaction
-      hint: null
-      type: number
-      options: []
+      name: feedback_frequency
+      label: How often do you receive feedback from your manager?
+      hint: Tell us how regularly your manager gives you feedback.
+      type: select_one
+      options:
+      - Rarely or Never
+      - Occasionally
+      - Regularly
+      - Very Often
       required: true
     - id: 8
-      name: employee_confidence
-      label: Employee Confidence
-      hint: null
+      name: manager_support
+      label: How supported do you feel by your manager?
+      hint: Rate how much your manager supports your work and growth.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 1 - Not Supported
+      - 2 - Slightly Supported
+      - 3 - Neutral
+      - 4 - Supported
+      - 5 - Very Supported
       required: true
     - id: 9
-      name: feedback_given
-      label: Feedback Given
-      hint: null
-      type: number
-      options: []
+      name: overall_experience
+      label: How would you rate your overall experience with your manager?
+      hint: Choose the rating that best reflects your experience.
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Neutral
+      - 4 - Good
+      - 5 - Excellent
       required: true
     - id: 10
-      name: overall_experience
-      label: Overall Experience
-      hint: null
+      name: employee_satisfaction
+      label: Overall, how satisfied are you with working under this manager?
+      hint: Rate your overall satisfaction.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 1 - Very Dissatisfied
+      - 2 - Dissatisfied
+      - 3 - Neutral
+      - 4 - Satisfied
+      - 5 - Very Satisfied
       required: true
     - id: 11
-      name: suggestions
-      label: Suggestions
-      hint: null
-      type: text
-      options: []
+      name: follow_up
+      label: Did your manager follow up after you gave feedback previously?
+      hint: Select whether your manager addressed your earlier feedback.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not Applicable
       required: false
     - id: 12
-      name: follow_up
-      label: Follow-up
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: suggestions
+      label: Suggestions
+      hint: Share any thoughts on how your manager could improve.
+      type: note
+      options: []
       required: false
-    - id: 13
-      name: manager_helpfulness
-      label: Manager Helpfulness
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 14
-      name: manager_timeliness
-      label: Manager Timeliness
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 15
-      name: employee_feeling
-      label: Employee Feeling
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: feedback_quality
-      label: Feedback Quality
-      hint: null
-      type: select_multiple
-      options:
-      - Good
-      - Poor
-      required: true
-    - id: 17
-      name: manager_effectiveness
-      label: Manager Effectiveness
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: manager_response_rate
-      label: Manager Response Rate
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 19
-      name: feedback_frequency
-      label: Feedback Frequency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 20
-      name: time_to_respond
-      label: Time to Respond
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 21
-      name: manager_support
-      label: Manager Support
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 22
-      name: employee_support
-      label: Employee Support
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 23
-      name: employee_satisfaction_score
-      label: Employee Satisfaction Score
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: manager_satisfaction_score
-      label: Manager Satisfaction Score
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: manager_responsiveness_score
-      label: Manager Responsiveness Score
-      hint: null
-      type: number
-      options: []
-      required: true

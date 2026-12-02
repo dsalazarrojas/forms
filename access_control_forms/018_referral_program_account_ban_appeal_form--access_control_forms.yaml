@@ -1,112 +1,95 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: referral_program_account_ban_appeal_form
+    title: Referral Program Account Ban Appeal Form
     pages:
     - id: 1
-      name: form_submission
-      label: Form Submission
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name as it appears on the banned account.
       type: text
       options: []
       required: true
     - id: 2
-      name: account_information
-      label: Account Information
-      hint: null
-      type: text
+      name: account_email
+      label: Account Email Address
+      hint: Enter the email address linked to the banned referral account.
+      type: email
       options: []
       required: true
     - id: 3
-      name: reason_for_ban
-      label: Reason for Ban
-      hint: null
+      name: account_username
+      label: Account Username or Referral Code
+      hint: Enter your username or referral code, for example REF-12345.
       type: text
       options: []
       required: true
     - id: 4
       name: date_of_ban
-      label: Date of Ban
-      hint: null
+      label: Date You Were Notified of the Ban
+      hint: Select the date on the ban notification email or in-app message.
       type: date
       options: []
       required: true
     - id: 5
-      name: user_comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: reason_given_for_ban
+      label: Reason Given for the Ban
+      hint: Copy the reason shown in your ban notice, or select the closest match.
+      type: select_one
+      options:
+      - Suspected self-referrals
+      - Spam or misleading promotion
+      - Incentivized or fake referrals
+      - Terms of service violation
+      - Other or unclear
+      required: true
     - id: 6
-      name: fileupload_1
-      label: Document 1
-      hint: null
+      name: appeal_explanation
+      label: Why Should This Ban Be Reconsidered?
+      hint: Briefly explain what happened and why you believe the ban was a mistake or should be waived.
       type: text
       options: []
       required: true
     - id: 7
-      name: fileupload_2
-      label: Document 2
-      hint: null
+      name: corrective_action
+      label: What Will You Do Differently Going Forward?
+      hint: Describe how you will follow the referral program rules in the future.
       type: text
       options: []
       required: false
     - id: 8
-      name: fileupload_3
-      label: Document 3
-      hint: null
+      name: supporting_evidence
+      label: Supporting Evidence
+      hint: List any evidence you can provide, for example campaign screenshots or email headers. Do not upload sensitive IDs here.
       type: text
       options: []
       required: false
     - id: 9
-      name: fileupload_4
-      label: Document 4
-      hint: null
+      name: evidence_link
+      label: Link to Supporting Documents (Optional)
+      hint: If you host screenshots or documents elsewhere, paste a shareable link here.
       type: text
       options: []
       required: false
     - id: 10
-      name: fileupload_5
-      label: Document 5
-      hint: null
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Enter a phone number where the review team can reach you if they need clarification.
       type: text
       options: []
       required: false
     - id: 11
-      name: fileupload_6
-      label: Document 6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: form_submission_status
-      label: Form Submission Status
-      hint: null
+      name: attestation
+      label: Attestation
+      hint: Confirm that the information you provided is accurate and you understand that filing this appeal does not guarantee reinstatement.
       type: select_one
       options:
-      - pending
-      - reviewed
-      - approved
-      - rejected
-      - cancelled
+      - I confirm the information is true and I understand this appeal does not guarantee the ban will be lifted
       required: true
-    - id: 13
-      name: form_comments
-      label: Comments
-      hint: null
-      type: note
+    - id: 12
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other context the reviewer should know.
+      type: text
       options: []
       required: false

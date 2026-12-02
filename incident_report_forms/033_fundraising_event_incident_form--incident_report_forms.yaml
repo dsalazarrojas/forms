@@ -16,36 +16,36 @@ inputSchema:
     pages:
     - id: 1
       name: event_name
-      label: event_name
-      hint: null
+      label: Event Name
+      hint: Enter the name of the fundraising event where the incident happened, for example the Annual Gala or Spring Auction.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: event_date
-      label: event_date
-      hint: null
+      label: Event Date
+      hint: Select the date the event was held.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: event_time
-      label: event_time
-      hint: null
+      label: Event Start Time
+      hint: Select the time the event officially began.
       type: time
       options: []
       required: false
     - id: 4
       name: incident_description
-      label: incident_description
-      hint: null
+      label: Describe What Happened
+      hint: Write a factual, step-by-step account of the incident, including who was involved, what occurred, and where it took place.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: incident_type
-      label: incident_type
-      hint: null
+      label: Type of Incident
+      hint: Select the category that best describes the incident. Choose "Other (please specify)" if none of the options fit.
       type: select_one
       options:
       - Bullying/Hazing
@@ -59,46 +59,46 @@ inputSchema:
       - Lost or stolen items
       - Other (please specify)
       - Safety hazards or concerns
-      required: false
+      required: true
     - id: 6
       name: incident_date
-      label: incident_date
-      hint: null
+      label: Date of Incident
+      hint: Select the date the incident actually happened, which may differ from the event date.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: incident_time
-      label: incident_time
-      hint: null
+      label: Time of Incident
+      hint: Select the approximate time the incident occurred.
       type: time
       options: []
-      required: false
+      required: true
     - id: 8
       name: response_action_taken
-      label: response_action_taken
-      hint: null
+      label: Immediate Action Taken
+      hint: Describe the immediate response, such as first aid given, security notified, or the situation defused.
       type: text
       options: []
       required: false
     - id: 9
       name: response_details
-      label: response_details
-      hint: null
+      label: Follow-Up Required
+      hint: Note any follow-up still needed, such as a phone call to the attendee, a repair, or a staff meeting to review policy.
       type: text
       options: []
       required: false
     - id: 10
       name: additional_information
       label: Additional Information
-      hint: null
+      hint: Optional. Add witness names, contact details, or any other detail that helps a reviewer understand the incident.
       type: text
       options: []
       required: false
     - id: 11
       name: submit_form
       label: Submit
-      hint: null
+      hint: Review your report for accuracy before submitting. You can keep a copy for your own records if needed.
       type: note
       options: []
       required: false

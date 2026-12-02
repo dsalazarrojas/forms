@@ -1,30 +1,29 @@
-# self_commencement_feedback_survey - Help Guide
+# Self-Commenancement Feedback Survey - Help Guide
 ## Purpose
-This form is designed to gather feedback on the new employee's self-commencement experience. It is meant to be completed by the new employee, their colleagues, or manager, to provide valuable insights and suggestions for improvement.
+This survey collects feedback on a new employee's self-commencement, meaning a start that does not follow a formal onboarding program. It is filled out by the new employee and, optionally, by a colleague or manager who observed the process. It gathers ratings of the overall experience, the clarity of expectations, the resources available, and concrete suggestions for improvement so HR can strengthen future onboarding.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-* Fill in the relevant information on the first page.
-* Select your rating for the self-commencement experience on the second page.
-* Choose one or more of the options on the third page for any additional feedback.
-* Enter any additional feedback or comments in the text area on the fourth page.
-* Select multiple options on the fifth page as needed.
-* Select a date for the feedback on the sixth page (this is likely for tracking purposes).
-* Select a time for the feedback on the seventh page (this is likely for tracking purposes).
-* Enter your email address on the eighth page (this may be used for follow-up or notification purposes).
-* Enter your phone number on the ninth page (this may be used for follow-up or notification purposes).
-* Add any additional notes on the tenth and eleventh pages.
+To complete this form, follow the steps below:
+
+1. Select who is completing the survey (New employee, Colleague, or Manager).
+2. Rate the overall self-commencement experience.
+3. Answer whether guidance was clear, resources were available, and support was received.
+4. Optionally, select the areas that most need improvement.
+5. Share specific feedback and suggestions in the comments.
+6. Optionally, add your name or email if you would like a follow-up.
 
 ## Field-by-Field Explanation
-* **self_commencement_feedback_survey_first_page** (`<name>`, `text`, required: false): This is the first page of the form, where you can enter any relevant information about your self-commencement experience.
-* **self_commencement_feedback_rating** (`<name>`, `number`, required: false): This page allows you to rate your self-commencement experience on a scale. Choose one of the three options: Positive, Negative, or Neutral.
-* **self_commencement_feedback_rating** (`<name>`, `select_one`, required: false): This page allows you to provide more specific feedback on your self-commencement experience. Choose one of the three options: Positive, Negative, or Neutral.
-* **self_commencement_feedback_survey_text_area** (`<name>`, `text`, required: false): This page is for providing any additional feedback or comments about your self-commencement experience.
-* **self_commencement_feedback_survey_select_multiple** (`<name>`, `select_multiple`, required: false): This page allows you to select multiple options as needed for providing additional feedback on your self-commencement experience.
-* **self_commencement_feedback_survey_date** (`<name>`, `date`, required: false): This page is for selecting a date for the feedback, likely for tracking purposes.
-* **self_commencement_feedback_survey_time** (`<name>`, `time`, required: false): This page is for selecting a time for the feedback, likely for tracking purposes.
-* **self_commencement_feedback_survey_email** (`<name>`, `email`, required: false): This page is for entering your email address, which may be used for follow-up or notification purposes.
-* **self_commencement_feedback_survey_phone** (`<name>`, `text`, required: false): This page is for entering your phone number, which may be used for follow-up or notification purposes.
-* **self_commencement_feedback_survey_note** (`<name>`, `note`, required: false): This page is for adding any additional notes or comments about your self-commencement experience.
-* **self_commencement_feedback_survey_note_2** (`<name>`, `note`, required: false): This page is for adding any further notes or comments about your self-commencement experience.
+
+* **Who Is Completing This Survey**: Your role in relation to the employee starting work.
+* **Overall Experience Rating**: Your rating of the overall self-commencement experience, from very positive to very negative.
+* **Clear Guidance**: Whether expectations for the first weeks were clearly communicated.
+* **Available Resources**: Whether the tools, accounts, and information needed to start work were in place.
+* **Support Received**: Whether you felt supported when questions came up.
+* **Areas To Improve**: The areas most in need of improvement, if any.
+* **Feedback and Suggestions**: Your specific suggestions for improving the self-commencement experience.
+* **Your Name**: Optional. Only include your name if you are comfortable being identified.
+* **Contact Email**: Optional. Add an email if you would like a follow-up about your feedback.
+
+## Before publishing
+Before making this form live, decide whether responses will be anonymous, and if you collect names or emails, say who can see them and how long they are kept. Tell respondents whether feedback is reviewed individually or aggregated, and reassure them that honest answers will not affect their employment standing. Send the survey only to people who recently self-commenced so the results are relevant, and confirm that the person who receives the responses is ready to act on them.

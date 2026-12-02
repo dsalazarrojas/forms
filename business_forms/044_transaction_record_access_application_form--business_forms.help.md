@@ -1,27 +1,29 @@
-# transaction_record_access_application_form - Help Guide
+# Transaction Record Access Application - Help Guide
+
 ## Purpose
-The transaction record access application form is designed to request access to specific company transaction records. This form helps employees access the necessary information to complete their work tasks efficiently and maintain data accuracy and integrity.
+This form lets employees request temporary access to specific company transaction records held by Finance, IT, or Accounting. It is used by staff who need to audit, reconcile, or verify a transaction and by managers who must approve that access. The form collects identity, role, and transaction details so reviewers can confirm authorization and limit access to the minimum necessary window.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review the form carefully to ensure you have all the necessary information and authorization to access the records.
-2. Fill out the form with accurate and complete information.
-3. Ensure that all required fields are completed.
+1. Confirm you have a legitimate business need and, if required, verbal approval from your manager before submitting.
+2. Enter your full name, work email, department, and job title exactly as they appear in the employee directory.
+3. Provide the Transaction ID and, if known, the transaction date so the records team can locate the correct entry quickly.
+4. State the number of days you need access and a concise reason for the request, then submit. Your manager will complete the Manager Decision field.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, text, required/optional): Enter your first name to identify yourself in the system.
-* **Last Name** (`last_name`, text, required/optional): Enter your last name to identify yourself in the system.
-* **Date of Birth** (`date_of_birth`, date, required/optional): Enter your date of birth to ensure you are authorized to access the records.
-* **Email** (`email`, email, required/optional): Enter your company email address to receive notifications and updates about your request.
-* **Phone Number** (`phone_number`, text, required/optional): Enter your company phone number for internal communication.
-* **Department** (`department`, select_one, required/optional): Select your department from the list provided to determine which team is responsible for the transaction.
-* **Job Title** (`job_title`, text, required/optional): Enter your job title to confirm your role within the company.
-* **Job Description** (`job_description`, text, required/optional): Enter a brief description of your job duties to ensure you are authorized to access the records.
-* **Transaction ID** (`transaction_id`, text, required/optional): Enter the ID of the transaction record you are requesting access to.
-* **Transaction Date** (`transaction_date`, date, required/optional): Enter the date of the transaction to ensure you are accessing the correct record.
-* **Access Duration** (`access_duration`, number, required/optional): Select the duration of time you need access to the record.
-* **Reason for Request** (`reason_for_request`, text, required/optional): Provide a brief explanation for your request to ensure the request is processed correctly.
-* **Manager Approval** (`manager_approval`, select_multiple, required/optional): Select the approval status from the list provided to indicate the manager's decision.
-* **Comments** (`comments`, text, required/optional): Add any additional comments or notes about your request.
-* **Submit** (`submit`, note, required/optional): Click this button to submit your request.
+* **First Name** (`first_name`, text, required): Your legal first name.
+* **Last Name** (`last_name`, text, required): Your legal last name.
+* **Date of Birth** (`date_of_birth`, date, optional): Identity check for restricted records only.
+* **Work Email** (`email`, email, required): Where approval or follow-up will be sent.
+* **Work Phone Number** (`phone_number`, text, optional): Best contact number.
+* **Department** (`department`, select_one, required): Which team owns or requested the transaction.
+* **Job Title** (`job_title`, text, required): Your current official title.
+* **Role Summary** (`job_description`, text, optional): One sentence on your duties relevant to this record.
+* **Transaction ID** (`transaction_id`, text, required): Exact ledger or system ID.
+* **Transaction Date** (`transaction_date`, date, optional): When the transaction was posted.
+* **Access Duration (Days)** (`access_duration`, number, required): How long access is needed.
+* **Reason for Request** (`reason_for_request`, text, required): Why you need the record and intended use.
+* **Manager Decision** (`manager_approval`, select_one, optional): Completed by your manager — Approve, Reject, or Hold for More Information.
+* **Additional Comments** (`comments`, text, optional): Extra context for the reviewer.
+
+## Before Publishing
+This form handles access to sensitive financial records, so do not imply it grants automatic approval — every request must be reviewed and access must expire on the date approved. Remove the Date of Birth field if your privacy policy prohibits collecting it, and route completed submissions to a restricted Finance or records team rather than a shared inbox. Retain completed forms only as long as your audit and data-retention policy requires, then archive or delete them.

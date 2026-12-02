@@ -1,190 +1,82 @@
 inputSchema:
   type: object
   properties:
-    title: Drawing Entry Form Template
+    title: Prize Drawing Entry Form
     pages:
     - id: 1
-      name: contact_info
-      label: First Name
-      hint: null
-      type: text
+      name: contact_header
+      label: -- Your Contact Information --
+      hint: ""
+      type: note
       options: []
-      required: true
+      required: false
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Enter your first name
       type: text
       options: []
       required: true
     - id: 3
-      name: email_address
-      label: Email Address
-      hint: null
-      type: email
+      name: last_name
+      label: Last Name
+      hint: Enter your last name
+      type: text
       options: []
       required: true
     - id: 4
+      name: email_address
+      label: Email Address
+      hint: Your entry confirmation and winner notification are sent here
+      type: email
+      options: []
+      required: true
+    - id: 5
       name: contact_phone
       label: Phone Number
-      hint: null
+      hint: Optional, in case we need to reach you about your entry
       type: text
       options: []
       required: false
-    - id: 5
+    - id: 6
+      name: entry_header
+      label: -- Entry Information --
+      hint: ""
+      type: note
+      options: []
+      required: false
+    - id: 7
       name: drawing_id
       label: Drawing ID
-      hint: null
+      hint: The name or ID of the drawing you are entering
       type: text
       options: []
       required: true
-    - id: 6
+    - id: 8
       name: entry_date
       label: Entry Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 7
-      name: entry_time
-      label: Entry Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: entry_date_time
-      label: Entry Date/Time
-      hint: null
+      hint: The date you are submitting this entry
       type: date
       options: []
       required: true
     - id: 9
-      name: entry_details
-      label: Entry Details
-      hint: null
-      type: note
+      name: entry_time
+      label: Entry Time
+      hint: Optional, if you need to record the time of entry
+      type: time
       options: []
       required: false
     - id: 10
-      name: winner_details
-      label: Winner Details
-      hint: null
-      type: note
+      name: entry_details
+      label: Entry Details
+      hint: Optional, such as an entry code or where you heard about the drawing
+      type: text
       options: []
       required: false
     - id: 11
-      name: winner_name
-      label: Winner Name
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you want to include with your entry
       type: text
-      options: []
-      required: false
-    - id: 12
-      name: winner_phone
-      label: Winner Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: winner_address
-      label: Winner Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: drawing_details
-      label: Drawing Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: drawing_type
-      label: Drawing Type
-      hint: null
-      type: select_one
-      options:
-      - Free Drawings
-      - Sponsored Drawings
-      - Both
-      - None
-      required: true
-    - id: 16
-      name: entry_status
-      label: Entry Status
-      hint: null
-      type: select_one
-      options:
-      - Confirmed
-      - Not Confirmed
-      - Pending
-      required: true
-    - id: 17
-      name: winner_status
-      label: Winner Status
-      hint: null
-      type: select_one
-      options:
-      - Confirmed
-      - Not Confirmed
-      - Pending
-      required: true
-    - id: 18
-      name: drawing_location
-      label: Drawing Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: prize_details
-      label: Prize Details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 20
-      name: entry_date_time_note
-      label: Entry Date/Time Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: winner_date_time_note
-      label: Winner Date/Time Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: drawing_date_time_note
-      label: Drawing Date/Time Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 24
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: note
       options: []
       required: false

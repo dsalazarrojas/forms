@@ -1,32 +1,23 @@
-# new_customer_investment_registration_form - Help Guide
+# New Customer Investment Registration Form - Help Guide
 ## Purpose
-This form is designed to gather registration information from new customers interested in investing in a particular category.
+This form registers a prospective customer's interest in investment services so an advisor can schedule a consultation. It is completed by individuals exploring investment options before any account is opened. The form collects identity and contact details, the type of investment of interest, an approximate amount and timeline, and any questions for the introductory meeting.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your First Name and Last Name in their respective fields.
-2. Enter your Email address accurately, as it will be used for communication.
-3. Enter your Phone number for contact purposes.
-4. Select the type of investment you are interested in from the dropdown menu.
-5. Enter the amount of your investment.
-6. Choose your preferred investment frequency from the dropdown menu.
-7. If necessary, provide your Date Of Birth and Time Of Birth for identification purposes.
-8. Add any additional comments or notes regarding your investment preferences or requirements.
-9. Select the category you are interested in investing in from the dropdown menu.
-10. Review your information before submitting the form.
+1. Enter your full name, email, and phone number so the advisory team can contact you.
+2. Select your investment type, amount range, and timeline, then add your date of birth, mailing address, referral source, and any notes before submitting.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, `text`, required): This field is for your first name.
-* **Last Name** (`last_name`, `text`, required): This field is for your last name.
-* **Email** (`email`, `email`, required): Enter your email address accurately.
-* **Phone** (`phone`, `text`, required): Enter your contact phone number.
-* **Investment Type** (`investment_type`, `select_one`, required): Choose the type of investment you are interested in.
-* **Investment Amount** (`investment_amount`, `number`, required): Enter the amount of your investment.
-* **Investment Frequency** (`investment_frequency`, `select_multiple`, optional): Choose how often you plan to invest.
-* **Date Of Birth** (`date_of_birth`, `date`, optional): If necessary, enter your date of birth for identification purposes.
-* **Time Of Birth** (`time_of`, `time`, optional): If necessary, enter your time of birth for identification purposes.
-* **Address** (`address`, `note`, optional): Add any additional comments or notes regarding your investment preferences or requirements.
-* **Notes** (`notes`, `note`, optional): Add any additional comments or notes regarding your investment preferences or requirements.
-* **Assigned Tool** (`assigned_tool`, `text`, required): This field is not clearly labeled and is assumed to be a required field. Please enter the name of the tool assigned to you.
-* **Category** (`category`, `select_one`, required): Choose the category you are interested in investing in.
+* **First Name** (`first_name`, text, required): Your legal first name for the registration record.
+* **Last Name** (`last_name`, text, required): Your legal last name for the registration record.
+* **Email Address** (`email`, email, required): The email where you will receive confirmation and next steps.
+* **Phone Number** (`phone`, text, required): A number the advisor can use for scheduling.
+* **Investment Type of Interest** (`investment_type`, select_one, required): The category you want to learn more about. Choose "Other" and clarify below if not listed.
+* **Approximate Investment Amount** (`investment_amount_range`, select_one, optional): The range for your planned initial investment. Exact funding is handled later with the advisor.
+* **Investment Timeline** (`investment_timeline`, select_one, optional): When you expect to make the investment.
+* **Date of Birth** (`date_of_birth`, date, optional): Used for identity verification when required by your compliance process.
+* **Mailing Address** (`mailing_address`, text, optional): The address for any mailed disclosures or correspondence.
+* **How Did You Hear About Us?** (`how_did_you_hear`, select_one, optional): The channel that brought you to our services.
+* **Additional Notes** (`additional_notes`, text, optional): Questions, constraints, or preferences you want the advisor to know before the consultation.
+
+## Before publishing
+This is a marketing and scheduling intake form — it does not open an account, execute a transaction, or constitute investment advice, and you must not imply guaranteed returns, approval, or regulatory coverage. Tailor the investment-type and amount options to the products you are actually licensed to offer, link to your privacy notice and required risk disclosures, and restrict access to personal data to licensed advisory staff only. Collect sensitive identifiers (such as government ID numbers, full account numbers, or tax IDs) only through your secure account-opening channel, not this form, and avoid implying that a submission creates a fiduciary relationship or that an advisor will be assigned immediately.

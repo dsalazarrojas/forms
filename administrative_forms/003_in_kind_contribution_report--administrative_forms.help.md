@@ -1,65 +1,29 @@
 # In-Kind Contribution Report - Help Guide
+
 ## Purpose
-The In-Kind Contribution Report form is used to report non-cash donations made to a political campaign or committee. This form is required for individuals and organizations that have made in-kind contributions, which include goods and services provided by a donor to support a campaign or committee.
+
+The In-Kind Contribution Report records non-cash donations — goods or services — given to a campaign or committee. A donor or a staff member fills it out to describe the contribution, its estimated value, and who received it. The report is used to keep accurate records of in-kind support for disclosure and reporting purposes.
+
+## Before publishing
+
+Campaign finance disclosure requirements vary by jurisdiction, and this form is a record-keeping tool, not an official filing. Before publishing, review the applicable campaign finance rules with legal counsel and confirm which in-kind contributions must be reported, in what timeframe, and to which authority. Do not present this form as satisfying a legal reporting obligation on its own, value contributions at fair market value, and keep supporting records for the contribution.
 
 ## How To Complete This Form
-1. Review the form to understand what information is required.
-2. Determine if you have made any in-kind contributions that need to be reported.
-3. Fill out the form with the required information, including:
-	* Non-Cash Donations (field 1): Indicate if you have made any non-cash contributions.
-	* Contribution Date (field 2): Provide the date of the contribution.
-	* Prophets (field 3): This field may not be directly relevant for most users. If you are unsure, leave it blank.
-	* Non-Cash Donations Value (field 4): Enter the value of the non-cash contribution.
-	* In-Kind Description (field 5): Provide a brief description of the in-kind contribution.
-	* Non-Cash Donations Type (field 6): Indicate the type of non-cash contribution (Cash, Other, In-Kind).
-	* Non-Cash Donations Source (field 7): Indicate the source of the non-cash contribution (Cash, In-Kind, Other).
-	* Non-Cash Donations Destination (field 8): Indicate the destination of the non-cash contribution (In-Kind, Other, Public).
-	* Non-Cash Donations Recipient (field 9): Indicate if the non-cash contribution was received by the recipient (Yes, No).
-	* Non-Cash Donations (field 10): Indicate if the contribution is non-cash (Yes, No).
-	* In-Kind Contribution Report Date (field 11): Provide the date of the contribution.
-	* Administrative (field 12): Indicate if the contribution is administrative (In-Kind, Other, Non-Cash).
-	* Other Administrative (field 13): Indicate if the contribution is administrative (Yes, No).
-	* Non-Cash Donations Total (field 14): Enter the total value of non-cash contributions.
-	* In-Kind (field 15): Indicate if the contribution is in-kind (Cash, In-Kind, Other).
-	* Other In-Kind (field 16): Indicate if the contribution is other in-kind (Yes, No).
-	* Non-Cash Donations Other (field 17): Provide any additional information about the non-cash contribution.
-	* In-Kind Contribution Total (field 18): Enter the total value of in-kind contributions.
-	* In-Kind Report (field 19): This is a text field for any additional comments.
-	* In-Kind Report 2 (field 20): This is a text field for any additional comments.
-	* In-Kind Report 2 (field 21): Indicate the type of in-kind report (Cash, In-Kind, Other).
-	* In-Kind Report 2 Value (field 22): Enter the value of the in-kind report 2.
-	* In-Kind Report 2 Value 2 (field 23): Enter the value of the in-kind report 2.
-	* In-Kind Report 2 Value 3 (field 24): This is a text field for any additional comments.
-4. Review your answers for accuracy and completeness.
+
+To complete this form, follow these steps:
+
+1. **Identify the contributor**: Enter the name of the person or organization making the in-kind contribution and, if relevant, the contributor type.
+2. **Describe the contribution**: Enter the date the goods or services were provided, a description of them, and their estimated fair market value.
+3. **Add recipient and purpose details**: Enter who received the contribution and how it supported the campaign or committee.
+4. **Review and submit**: Check that the description and value are accurate before submitting the report.
 
 ## Field-by-Field Explanation
-* **Non Cash Donations** (field 1): Indicate if you have made any non-cash contributions (Yes, No).
-* **Contribution Date** (field 2): Provide the date of the contribution.
-* **Prophets** (field 3): This field may not be directly relevant for most users. If you are unsure, leave it blank.
-* **Non Cash Donations Value** (field 4): Enter the value of the non-cash contribution.
-* **In Kind Description** (field 5): Provide a brief description of the in-kind contribution.
-* **Non Cash Donations Type** (field 6): Indicate the type of non-cash contribution (Cash, Other, In-Kind).
-* **Non Cash Donations Source** (field 7): Indicate the source of the non-cash contribution (Cash, In-Kind, Other).
-* **Non Cash Donations Destination** (field 8): Indicate the destination of the non-cash contribution (In-Kind, Other, Public).
-* **Non Cash Donations Recipient** (field 9): Indicate if the non-cash contribution was received by the recipient (Yes, No).
-* **Non Cash Donations** (field 10): Indicate if the contribution is non-cash (Yes, No).
-* **In Kind Contribution Report Date** (field 11): Provide the date of the contribution.
-* **Administrative** (field 12): Indicate if the contribution is administrative (In-Kind, Other, Non-Cash).
-* **Other Administrative** (field 13): Indicate if the contribution is administrative (Yes, No).
-* **Non Cash Donations Total** (field 14): Enter the total value of non-cash contributions.
-* **In Kind** (field 15): Indicate if the contribution is in-kind (Cash, In-Kind, Other).
-* **Other In-Kind** (field 16): Indicate if the contribution is other in-kind (Yes, No).
-* **Non Cash Donations Other** (field 17): Provide any additional information about the non-cash contribution.
-* **In Kind Contribution Total** (field 18): Enter the total value of in-kind contributions.
-* **In Kind Report** (field 19): This is a text field for any additional comments.
-* **In Kind Report 2** (field 20): This is a text field for any additional comments.
-* **In Kind Report 2** (field 21): Indicate the type of in-kind report (Cash, In-Kind, Other).
-* **In Kind Report 2 Value** (field 22): Enter the value of the in-kind report 2.
-* **In Kind Report 2 Value 2** (field 23): Enter the value of the in-kind report 2.
-* **In Kind Report 2 Value 3** (field 24): This is a text field for any additional comments.
 
-## Tips
-* Double-check the form for accuracy and completeness before submitting.
-* If you are unsure about any field, contact the relevant authorities for guidance.
-* Ensure that you have all necessary information before completing the form.
-* Keep in mind that incomplete or inaccurate forms may lead to delays or errors in the reporting process.
+* **Contributor Name**: Enter the name of the person or organization making the in-kind contribution.
+* **Contributor Type**: Select the type of contributor — individual, organization, committee, or other.
+* **Contribution Date**: Enter the date the goods or services were provided.
+* **Description of Goods or Services**: Describe the goods or services provided, such as catering, printing, or office space.
+* **Estimated Value**: Enter the fair market value of the goods or services, in dollars.
+* **Recipient of Contribution**: Enter who received the contribution — the campaign, committee, or other recipient.
+* **Purpose or Use**: Explain how the contribution supported the campaign or committee.
+* **Additional Notes**: Add any other information relevant to this contribution.

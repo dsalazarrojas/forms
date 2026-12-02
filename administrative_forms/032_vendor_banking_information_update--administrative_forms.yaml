@@ -1,191 +1,107 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: vendor_banking_information_update
+    title: Vendor Banking Information Update Form
     pages:
     - id: 1
       name: vendor_name
-      label: vendor_name
-      hint: null
+      label: Vendor Name
+      hint: The legal name of the company or vendor on file.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: banking_institution
-      label: banking_institution
-      hint: null
+      name: vendor_id
+      label: Vendor ID
+      hint: Your vendor or supplier identification number, if you have one.
       type: text
       options: []
       required: false
     - id: 3
-      name: branch
-      label: branch
-      hint: null
+      name: contact_name
+      label: Contact Name
+      hint: The name of the person submitting this update.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: account_number
-      label: account_number
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: The work email we should use to confirm the change.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: account_type
-      label: account_type
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: A phone number we can use if we need to verify the request.
       type: text
       options: []
       required: false
     - id: 6
-      name: routing_number
-      label: routing_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
       name: bank_name
-      label: bank_name
-      hint: null
+      label: Bank Name
+      hint: The name of the bank that holds the account.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: account_type
+      label: Account Type
+      hint: Whether the account is a checking or savings account.
+      type: select_one
+      options:
+      - Checking
+      - Savings
+      required: true
     - id: 8
-      name: address
-      label: address
-      hint: null
+      name: account_holder_name
+      label: Account Holder Name
+      hint: The exact name on the account, as printed on the account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: city
-      label: city
-      hint: null
+      name: account_number
+      label: Account Number
+      hint: The full bank account number. This information is encrypted in storage.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: state
-      label: state
-      hint: null
+      name: routing_number
+      label: Routing Number
+      hint: The bank routing (ABA) number, usually nine digits.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: zip
-      label: zip
-      hint: null
+      name: confirm_account_number
+      label: Confirm Account Number
+      hint: Enter the account number again so we can catch any typos.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: email
-      label: email
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: authorization
+      label: Authorization
+      hint: I confirm that I am authorized to make this change on behalf of the vendor.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: phone
-      label: phone
-      hint: null
-      type: text
+      name: effective_date
+      label: Effective Date
+      hint: The date the change should take effect, if not immediately.
+      type: date
       options: []
       required: false
     - id: 14
-      name: fax
-      label: fax
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: note
-      label: note
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: bank_account_type
-      label: bank_account_type
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: bank_account_number
-      label: bank_account_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: bank_routing_number
-      label: bank_routing_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: bank_branch
-      label: bank_branch
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: bank_name
-      label: bank_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: bank_aba
-      label: bank_aba
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: bank_acount_status
-      label: bank_acount_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: bank_aba_status
-      label: bank_aba_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: bank_routing_status
-      label: bank_routing_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: bank_acount_verification
-      label: bank_acount_verification
-      hint: null
+      name: notes
+      label: Notes
+      hint: Any additional information for the accounts payable team.
       type: text
       options: []
       required: false

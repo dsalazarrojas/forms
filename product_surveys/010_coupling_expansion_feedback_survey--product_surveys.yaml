@@ -5,71 +5,72 @@ inputSchema:
     pages:
     - id: 1
       name: survey_start
-      label: survey_start
-      hint: null
+      label: Coupling Expansion Feedback
+      hint: Thank you for trying the coupling expansion. Your answers help us improve future releases.
       type: note
       options: []
       required: false
     - id: 2
       name: expansion_experience
-      label: how_was_your_experience
-      hint: null
+      label: How was your overall experience with the expansion?
+      hint: Rate your experience from 1 (poor) to 5 (excellent).
       type: number
       options: []
       required: false
     - id: 3
       name: expansion_satisfaction
-      label: satisfaction_level
-      hint: null
+      label: How satisfied are you with the expansion?
+      hint: Rate your satisfaction from 1 (very dissatisfied) to 5 (very satisfied).
       type: number
       options: []
       required: false
     - id: 4
       name: expansion_value
-      label: how_much_value
-      hint: null
-      type: select_multiple
+      label: How valuable did you find the expansion?
+      hint: Choose the option that best describes how much value the expansion added for you.
+      type: select_one
       options:
-      - Expansion was very much value to me
-      - Expansion was somewhat value to me
-      - Expansion was not value to me
+      - Of great value
+      - Of some value
+      - Of little value
+      - Not valuable
       required: false
     - id: 5
       name: expansion_usefulness
-      label: how_useful
-      hint: null
+      label: How useful is the expansion for your work?
+      hint: Choose the option that best describes how useful the expansion is in practice.
       type: select_one
       options:
-      - very
-      - somewhat
-      - not
-      - not at all
+      - Very useful
+      - Somewhat useful
+      - Not very useful
+      - Not at all useful
       required: false
     - id: 6
       name: feedback
-      label: feedback
-      hint: null
+      label: What other feedback do you have about the expansion?
+      hint: Share anything that worked well or did not work for you.
       type: text
       options: []
       required: false
     - id: 7
       name: suggestions
-      label: suggestions
-      hint: null
+      label: What improvements would you suggest?
+      hint: Tell us what would make a future expansion more useful to you.
       type: text
       options: []
       required: false
     - id: 8
       name: email
-      label: contact_info
-      hint: null
+      label: Email Address
+      hint: Optional - enter your email if you would like to be contacted about your feedback.
       type: email
       options: []
       required: false
     - id: 9
       name: phone
-      label: contact_number
-      hint: null
+      label: Phone Number
+      hint: Optional - enter a phone number if you prefer to be reached by phone.
       type: text
       options: []
       required: false

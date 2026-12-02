@@ -12,47 +12,47 @@
 inputSchema:
   type: object
   properties:
-    title: thanksgiving_potluck_survey
+    title: Thanksgiving Potluck Guest Survey
     pages:
     - id: 1
       name: event_info
-      label: Event Information
-      hint: null
+      label: Your Name
+      hint: The name your reservation is under.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: host_info
-      label: Host Information
-      hint: null
-      type: text
+      label: Email Address
+      hint: Used only for potluck updates like time changes or menu gaps.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: potluck_details
-      label: Potluck Details
-      hint: null
+      label: Dish You Are Bringing
+      hint: One dish or platter per household keeps the table balanced.
       type: text
       options: []
       required: false
     - id: 4
       name: dish_info
-      label: Dishes
-      hint: null
+      label: Key Ingredients or Allergens in Your Dish
+      hint: List the main ingredients so guests with allergies can scan quickly.
       type: text
       options: []
       required: false
     - id: 5
       name: guest_info
-      label: Guest Information
-      hint: null
+      label: How Many People Are Coming From Your Party?
+      hint: Include yourself; note adults versus kids if the counts differ.
       type: text
       options: []
       required: false
     - id: 6
       name: food_preferences
-      label: Food Preferences
-      hint: null
+      label: What Would You Like to See on the Table?
+      hint: Choose all that apply so organizers can fill menu gaps.
       type: select_multiple
       options:
       - Turkey
@@ -60,12 +60,12 @@ inputSchema:
       - Vegetarian
       - Vegan
       - Gluten-free
-      - None of the above
+      - No Preference
       required: false
     - id: 7
       name: dietary_restrictions
-      label: Dietary Restrictions
-      hint: null
+      label: Allergies or Restrictions We Should Plan Around
+      hint: Select everything that applies to people in your party.
       type: select_multiple
       options:
       - None
@@ -79,8 +79,8 @@ inputSchema:
       required: false
     - id: 8
       name: contact_info
-      label: Contact Information
-      hint: null
+      label: Questions or Notes for the Organizers
+      hint: Anything else we should know, such as needing outlet access for a slow cooker.
       type: text
       options: []
       required: false

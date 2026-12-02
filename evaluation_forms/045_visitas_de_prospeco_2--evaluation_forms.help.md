@@ -1,43 +1,44 @@
-# Visitas De Prospeco 2 - Help Guide
+This guide explains the Visitas de Prospecção form and how to fill it out.
 
 ## Purpose
-The "Visitas De Prospeco 2" form is designed to gather information about store visits, including details about the visited store, the customer, and the visit itself.
+The Visitas de Prospecção form records prospecting visits made to stores and business partners, including their contact details and the outcome of each visit. It is used by sales representatives and sales managers to log which store or partner was visited, when, and whether the visit was satisfactory. The form keeps a single record of each visit so the sales team can follow up and track results over time.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill out the required fields, indicated by an asterisk (*).
-2. Enter the necessary information in each field, taking care to enter the correct type of information (e.g., email for email fields, date or time for date/time fields, etc.).
-3. Review your entries carefully to ensure accuracy before submitting the form.
+1. Enter the name of the visited store in the "Loja" field.
+2. Enter the store's email in the "E-mail da Loja" field, if available.
+3. Enter the store's phone number in the "Telefone da Loja" field, if available.
+4. Enter the name of the partner or customer visited in the "Nome do Parceiro" field.
+5. Enter the partner's email, phone, and address in the corresponding fields, if available.
+6. Add any notes about the partner in the "Observações do Parceiro" field.
+7. Enter the visit date in the "Data da Visita" field in AAAA-MM-DD format.
+8. Enter the visit time in the "Hora da Visita" field.
+9. Enter the name of the sales representative in the "Responsável pela Visita" field.
+10. Enter the resulting deal or purchase amount in the "Montante da Visita" field, if any.
+11. Indicate whether the visit was satisfactory in the "Satisfação da Visita" field.
+12. Add any notes about how the visit went in the "Observações da Visita" field.
 
 ## Field-by-Field Explanation
-
-* **Loja** (`loja_name`, text, optional): Enter the name of the store that was visited.
-* **Loja E-mail** (`loja_email`, email, optional): Enter the email address of the store (if available).
-* **Loja Telefone** (`loja_telefone`, text, optional): Enter the phone number of the store (if available).
-* **Nome do Parceiro** (`parceiro_nome`, text, optional): Enter the name of the customer or partner.
-* **Parceiro E-mail** (`parceiro_email`, email, optional): Enter the email address of the customer or partner (if available).
-* **Parceiro Telefone** (`parceiro_telefone`, text, optional): Enter the phone number of the customer or partner (if available).
-* **Parceiro Endereço** (`parceiro_endereco`, text, optional): Enter the address of the customer or partner (if available).
-* **Parceiro Obervações** (`parceiro_obs`, note, optional): Enter any additional comments or notes about the customer or partner.
-* **Ano da Visita** (`visita_ano`, text, optional): Enter the year of the visit.
-* **Mês da Visita** (`visita_mes`, text, optional): Enter the month of the visit.
-* **Dia da Visita** (`visita_dia`, text, optional): Enter the day of the visit.
-* **Hora da Visita** (`visita_hora`, time, optional): Enter the time of the visit.
-* **Obervações da Visita** (`visita_obs`, note, optional): Enter any additional comments or notes about the visit.
-* **Lojas Visitas** (`visita_lojas`, select_multiple, optional): Check the boxes to indicate whether or not each store was visited.
-* **Parceiros Visitas** (`parceiro_lojas`, select_multiple, optional): Check the boxes to indicate whether or not each partner was visited.
-* **Data da Visita** (`visita_data`, date, optional): Enter the date of the visit.
-* **Hora da Visita** (`visita_hora`, time, optional): Enter the hour of the visit.
-* **Hora do Parceiro** (`parceiro_hora`, time, optional): Enter the hour of the partner.
-* **Data do Parceiro** (`parceiro_data`, date, optional): Enter the date of the partner.
-* **Ano da Visita** (`visita_ano`, number, optional): Enter the year of the visit.
-* **Ano do Parceiro** (`parceiro_ano`, number, optional): Enter the year of the partner.
-* **Montante da Visita** (`visita_montante`, number, optional): Enter the amount of the visit.
-* **Montante do Parceiro** (`parceiro_montante`, number, optional): Enter the amount of the partner.
-* **Satisfação da Visita** (`visita_satisfa_o`, select_one, optional): Check the box to indicate whether or not the visit was satisfactory.
+- **Loja (text, required)**: The name of the store that was visited.
+- **E-mail da Loja (email)**: The store's email address, if available.
+- **Telefone da Loja (text)**: The store's phone number, if available.
+- **Nome do Parceiro (text, required)**: The name of the partner or customer visited.
+- **E-mail do Parceiro (email)**: The partner's email address, if available.
+- **Telefone do Parceiro (text)**: The partner's phone number, if available.
+- **Endereço do Parceiro (text)**: The partner's address, if applicable.
+- **Observações do Parceiro (note)**: Additional notes about the partner.
+- **Data da Visita (date, required)**: The date of the visit.
+- **Hora da Visita (time, required)**: The time of the visit.
+- **Responsável pela Visita (text, required)**: The sales representative who made the visit.
+- **Montante da Visita (number)**: The deal or purchase amount resulting from the visit, if any.
+- **Satisfação da Visita (select_one)**: Whether the visit was satisfactory (Sim or Não).
+- **Observações da Visita (note)**: Notes about how the visit went and next steps.
 
 ## Tips
-* Be sure to enter accurate and complete information in each field.
-* Review your entries carefully before submitting the form.
-* If you have any questions or need assistance, please contact your supervisor or support team.
+- Fill in the required fields (Loja, Nome do Parceiro, Data da Visita, Hora da Visita, and Responsável pela Visita); the form will prompt you if anything is missing.
+- Enter the visit date and time right after the visit while the details are fresh.
+- Add the deal amount in the "Montante da Visita" field whenever a purchase or negotiation happened.
+
+## Before publishing
+- This form is for internal sales tracking only; do not publish contact details of stores or partners without authorization, as this may violate privacy rules.
+- If you use the form across multiple sales regions, keep the store and partner names consistent so reports can be grouped by region.
+- Do not present "Satisfação da Visita" as a formal customer-satisfaction score; it is a quick internal record of how the visit went.

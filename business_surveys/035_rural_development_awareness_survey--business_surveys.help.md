@@ -1,40 +1,30 @@
-# rural_development_awareness_survey - Help Guide
+# Rural Development Awareness Survey
 
 ## Purpose
-This form is designed to gather information from respondents about their awareness and knowledge of rural development programs, schemes, and initiatives. It is intended to collect data on the respondents' understanding of these programs and provide insights on the impact and progress of rural development initiatives.
+This survey measures awareness and knowledge of rural development programs, government schemes, and related initiatives among staff, students, or community members. It is used by program coordinators or researchers to baseline understanding and identify informational gaps. Results inform outreach, training, and suggestions for program improvement.
 
-## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in your name in the "name" field.
-2. Select the department that you work for or are affiliated with in the "department" field.
-3. Provide your designation or job title in the "designation" field.
-4. Enter your email address in the "email" field.
-5. Provide your phone number in the "phone" field.
-6. Select your level of awareness about rural development programs in the "awareness" field.
-7. Provide a brief description of your knowledge about rural development in the "knowledge" field.
-8. Share any suggestions you might have in the "suggestion" field.
-9. Enter the date of submission in the "submission" field.
-10. Provide the time of follow-up in the "follow_up" field.
-11. Leave any additional comments in the "comments" field (optional).
+## How to Complete This Form
+1. Enter your name, department, designation, email, and phone so responses can be acknowledged or followed up.
+2. Select your awareness level and describe your knowledge and suggestions in the text fields.
+3. Enter the submission date and preferred follow-up time, then add optional comments and submit.
 
 ## Field-by-Field Explanation
+* **Full Name** (`name`, text, required): Your name as you would like it recorded.
+* **Department or Organization** (`department`, text, required): Affiliation or department.
+* **Designation or Job Title** (`designation`, text, required): Your current role or title.
+* **Email Address** (`email`, email, required): Contact email for follow-up.
+* **Phone Number** (`phone`, text, required): Contact phone number.
+* **Awareness of Rural Development Programs** (`awareness`, select_one, required): Level or area of awareness from the provided options.
+* **Knowledge of Rural Development** (`knowledge`, text, required): Brief description of what you know about rural development efforts.
+* **Suggestions for Rural Development** (`suggestion`, text, required): Ideas or recommendations you would like to share.
+* **Submission Date** (`submission`, date, required): Date you are submitting the response.
+* **Preferred Follow-Up Time** (`follow_up`, time, required): Best time to reach you.
+* **Additional Comments** (`comments`, text): Any other observations.
+* **Assigned Tool** (`assigned_tool`, select_one): Internal tool assignment for processing, if applicable.
+* **Output File Name** (`output_file`, text): File name for exported data, if your team tracks one.
+* **Form Reference ID** (`form_ids`, number, required): Internal reference ID for this response batch.
+* **Assigned User** (`assigned_user`, text): Staff member assigned to follow up, if any.
+* **Additional Description** (`description`, text): Any extra context not covered elsewhere.
 
-* **name** (`name`, required): Please enter your name as it appears on your identification.
-* **department** (`department`, required): Please select the department or organization you work for or are affiliated with.
-* **designation** (`designation`, required): Please enter your job title or position.
-* **email** (`email`, required): Please enter your email address for contact purposes.
-* **phone** (`phone`, required): Please enter your phone number for easy communication.
-* **awareness** (`awareness`, required): Select one of the options to indicate your level of awareness about rural development programs.
-	+ rural development program
-	+ government schemes
-	+ other
-* **knowledge** (`knowledge`, required): Please provide a brief description of your knowledge about rural development.
-* **suggestion** (`suggestion`, required): Share any suggestions you might have about rural development.
-* **submission** (`submission`, required): Enter the date of submission of your response.
-* **follow_up** (`follow_up`, required): Provide the time of follow-up for any further communication.
-* **comments** (`comments`, optional): Leave any additional comments you might have.
-* **assigned_tool** (`assigned_tool`, optional): Select the tool assigned to you for this task (e.g., jotform, jotpad).
-* **output_file** (`output_file`, optional): Please provide the name of the output file (if any).
-* **form_ids** (`form_ids`, required): Please enter a unique identifier for this form response.
-* **assigned_user** (`assigned_user`, optional): Please provide the name of the user assigned to you for this task.
-* **description** (`description`, optional): Leave any additional description or context.
+## Before Publishing
+This survey collects personal contact information and opinions for program research purposes. Add a privacy notice explaining who will see responses, whether participation is voluntary, and how contact details will be used for follow-up. Remove internal tracking fields like Assigned Tool or Output File if respondents should not see them, and avoid implying government endorsement of the survey findings.

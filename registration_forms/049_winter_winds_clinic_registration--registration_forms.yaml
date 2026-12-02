@@ -1,84 +1,89 @@
 inputSchema:
   type: object
   properties:
-    title: winter_winds_clinic_registration
+    title: Winter Winds Clinic Registration Form
     pages:
     - id: 1
-      name: form_header
-      label: Registration form
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: name
-      label: participant_name
-      hint: null
+      name: participant_name
+      label: Participant Name
+      hint: Enter the full name of the person registering for the clinic.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: instrument
-      label: instrument
-      hint: null
+      label: Primary Instrument
+      hint: Select the wind instrument you will bring to the clinic.
       type: select_one
       options:
-      - alto saxophone
-      - alto clarinet
-      - baritone saxophone
-      - bass clarinet
-      - bass saxophone
-      - contrabass
-      - flute
-      - oboe
-      - soprano saxophone
-      - tenor saxophone
-      - tenor tuba
-      - trombone
-      - trumpet
-      required: false
-    - id: 4
+      - Alto Saxophone
+      - Alto Clarinet
+      - Baritone Saxophone
+      - Bass Clarinet
+      - Bass Saxophone
+      - Contrabass
+      - Flute
+      - Oboe
+      - Soprano Saxophone
+      - Tenor Saxophone
+      - Tenor Tuba
+      - Trombone
+      - Trumpet
+      required: true
+    - id: 3
       name: teacher_name
-      label: teacher
-      hint: null
+      label: Teacher Or Ensemble
+      hint: Optional. Enter the name of your band director or the ensemble you play with.
       type: text
       options: []
       required: false
-    - id: 5
-      name: email
-      label: email
-      hint: null
+    - id: 4
+      name: email_address
+      label: Email Address
+      hint: Enter the email where you would like to receive your clinic confirmation.
       type: email
+      options: []
+      required: true
+    - id: 5
+      name: phone_number
+      label: Phone Number
+      hint: Optional. Enter a phone number in case we need to reach you about the clinic.
+      type: text
       options: []
       required: false
     - id: 6
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
+      name: preferred_workshop
+      label: Preferred Workshop Date
+      hint: Select the clinic session you plan to attend.
+      type: select_one
+      options:
+      - Saturday, January 24
+      - Sunday, January 25
+      - No Preference
       required: false
     - id: 7
-      name: workshop_date
-      label: workshop_date
-      hint: null
-      type: date
-      options: []
+      name: experience_level
+      label: Experience Level
+      hint: Select your experience level so coaches can group players appropriately.
+      type: select_one
+      options:
+      - Beginner
+      - Intermediate
+      - Advanced
       required: false
     - id: 8
       name: consent
-      label: consent
-      hint: null
-      type: select_multiple
+      label: Participation Consent
+      hint: Select the statement that matches your decision about participating in the clinic.
+      type: select_one
       options:
-      - I consent to participate in the workshop.
-      - I do not consent to participate in the workshop.
-      - None
-      required: false
+      - I Consent To Participate
+      - I Do Not Consent To Participate
+      required: true
     - id: 9
       name: additional_comments
-      label: additional_comments
-      hint: null
+      label: Additional Comments
+      hint: Add any questions, accessibility needs, or details the organizers should know.
       type: text
       options: []
       required: false

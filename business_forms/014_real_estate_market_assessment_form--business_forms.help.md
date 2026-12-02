@@ -1,43 +1,35 @@
-To start, let's break down the form's purpose: **real_estate_market_assessment_form** is designed to collect data on properties in the real estate market, including their type, listing status, location, size, and more. This form will help users assess the market trends and analyze the properties in the area.
+# Real Estate Market Assessment Form - Help Guide
 
-# real_estate_market_assessment_form - Help Guide
 ## Purpose
-The **real_estate_market_assessment_form** is designed to collect data on properties in the real estate market. This form will help you assess the market trends and analyze the properties in the area.
+This form helps real estate agents and analysts document a market assessment for a specific property. It is completed by the assessor and used to record property characteristics, listing status, and local market conditions in one place. The assessment supports pricing discussions and comparative market analysis but is based on the assessor's observations at the time of entry.
 
 ## How To Complete This Form
-- To complete this form, navigate through the pages using the navigation buttons at the top.
-- Each page will ask you to fill in a specific piece of information about the property.
-- Fill in the required and optional fields as prompted.
+1. Enter your name and the property's address, city and state, and postal code.
+2. Select the property type and current listing status.
+3. Fill in physical details such as living area, bedrooms, bathrooms, year built, lot size, and condition as known.
+4. Record your read on local market trend and condition, along with listing and sold prices where applicable.
+5. Add comparable sales or days-on-market context in the notes field before submitting.
 
 ## Field-by-Field Explanation
-- **Property Type** (`property_type`, text, optional): Enter the type of property, such as "house", "condo", "townhouse", etc.
-- **Listing Type** (`listing_type`, select_one, optional): Choose the current listing type of the property, such as "Active", "Pending", "Sold", etc.
-- **Location** (`location`, text, optional): Enter the location of the property, such as a city, state, or region.
-- **Property Status** (`property_status`, select_one, optional): Choose the current status of the property, such as "Act of sale", "Active", "Sold", etc.
-- **Property Use** (`property_use`, select_multiple, optional): Select the use of the property, such as "Single", "Multi", "Mixed", etc.
-- **Property Size** (`property_size`, number, optional): Enter the size of the property, such as 1000, 2000, etc.
-- **Property Bedrooms** (`property_bedrooms`, number, optional): Enter the number of bedrooms in the property.
-- **Property Bathrooms** (`property_bathrooms`, number, optional): Enter the number of bathrooms in the property.
-- **Property Year Built** (`property_year_built`, number, optional): Enter the year the property was built.
-- **Property Year Renovated** (`property_year_renovated`, number, optional): Enter the year the property was renovated.
-- **Property Lot Size** (`property_lot_size`, number, optional): Enter the size of the property's lot.
-- **Property Lot Type** (`property_lot_type`, text, optional): Enter the type of property lot, such as "land", "waterfront", etc.
-- **Property Address** (`property_address`, text, optional): Enter the address of the property.
-- **Property City** (`property_city`, text, optional): Enter the city of the property.
-- **Property State** (`property_state`, text, optional): Enter the state of the property.
-- **Property Country** (`property_country`, text, optional): Enter the country of the property.
-- **Property Postal Code** (`property_postal_code`, text, optional): Enter the postal code of the property.
-- **Market Trend** (`market_trend`, select_one, optional): Choose the current market trend, such as "Increasing", "Decreasing", "Stable", etc.
-- **Listing Price** (`listing_price`, number, optional): Enter the listing price of the property.
-- **Sold Price** (`sold_price`, number, optional): Enter the sold price of the property.
-- **Market Condition** (`market_condition`, select_one, optional): Choose the current market condition, such as "Hot", "Cold", "New", etc.
-- **Property Type of Use** (`property_type_of_use`, text, optional): Enter the type of property use, such as "residential", "commercial", etc.
-- **Listing Agent** (`listing_agent`, text, optional): Enter the listing agent's name.
-- **Property Description** (`property_description`, text, optional): Enter a brief description of the property.
-- **Property Additional Info** (`property_additional_info`, text, optional): Enter any additional information about the property.
+* **Assessor Name** — Who completed the assessment. Required.
+* **Assessor Email** — For follow-up questions.
+* **Property Address** — Street address of the subject property. Required.
+* **City and State** — For market-area matching. Required.
+* **Postal Code** — Helps pull accurate comparables.
+* **Property Type** — Single-family, condo, townhouse, multi-family, commercial, or land. Required.
+* **Listing Status** — Active, pending, sold, or off-market. Required.
+* **Living Area (sq ft)** — Finished interior area.
+* **Bedrooms / Bathrooms** — Counts as known.
+* **Year Built** — Four-digit year.
+* **Lot Size (sq ft)** — Total lot area if known.
+* **Property Condition** — From move-in ready to major renovation needed.
+* **Local Market Trend** — Direction over the recent months.
+* **Market Condition** — Seller's, balanced, or buyer's market.
+* **Listing Price / Sold Price** — Use whichever applies.
+* **Comparables and Notes** — Recent comps, days on market, or caveats.
 
-**Tips:**
-- Make sure to fill in all required fields.
-- Use the correct format for each field, such as numbers for numerical fields and text for text fields.
-- If a field is optional, you can leave it blank if it's not applicable to your property.
-- If you're unsure about a field, try to use your best judgment or ask for help.
+## Before publishing
+* This form records an internal assessment opinion, not an appraisal, valuation, or guarantee of sale price or market outcome. State the data sources and date of the assessment and advise readers to verify with current MLS or comparable sales.
+* Do not present trend or condition selections as authoritative market forecasts; they reflect the assessor's judgment at a point in time.
+* Handle property and client information per your privacy and data-retention policy; listing and sold prices may be sensitive in some jurisdictions.
+* Confirm whether your brokerage requires a licensed review or disclaimer before this assessment is shared externally.

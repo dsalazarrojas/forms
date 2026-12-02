@@ -12,61 +12,76 @@
 inputSchema:
   type: object
   properties:
-    title: workforce_productivity_consulting_contact_form
+    title: Workforce Productivity Consulting Contact Form
     pages:
     - id: 1
-      name: form_page_1
-      label: Contact Form
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your first and last name
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: Email
-      hint: null
+      label: Work Email
+      hint: Enter your business email address
       type: email
       options: []
       required: true
     - id: 3
-      name: name
-      label: Name
-      hint: null
+      name: phone
+      label: Phone Number
+      hint: Include country code if outside your local area
       type: text
       options: []
-      required: true
+      required: false
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: organization
+      label: Organization Name
+      hint: Enter your company or organization name
       type: text
       options: []
       required: true
     - id: 5
-      name: organization
-      label: Organization
-      hint: Contact Organization
+      name: organization_size
+      label: Organization Size
+      hint: Select the number of employees in your organization
+      type: select_one
+      options:
+      - 1-10 employees
+      - 11-50 employees
+      - 51-200 employees
+      - 201-1000 employees
+      - 1000+ employees
+      required: false
+    - id: 6
+      name: productivity_challenges
+      label: Productivity Challenges
+      hint: Briefly describe the workforce or workflow issues you would like help with
       type: text
       options: []
       required: true
-    - id: 6
-      name: challenge_description
-      label: Productivity Challenges
-      hint: null
-      type: note
-      options: []
-      required: true
     - id: 7
-      name: date
-      label: Date
-      hint: null
+      name: preferred_date
+      label: Preferred Contact Date
+      hint: Choose your preferred date for a follow-up conversation
       type: date
       options: []
-      required: true
+      required: false
     - id: 8
-      name: follow_up
-      label: Scheduling a follow-up
-      hint: null
+      name: preferred_time
+      label: Preferred Contact Time
+      hint: Choose your preferred time window for the follow-up
       type: time
       options: []
-      required: true
+      required: false
+    - id: 9
+      name: contact_method
+      label: Preferred Contact Method
+      hint: How would you like us to reach you?
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either is fine
+      required: false

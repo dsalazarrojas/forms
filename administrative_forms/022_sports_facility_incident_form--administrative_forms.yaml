@@ -1,185 +1,138 @@
 inputSchema:
   type: object
   properties:
-    title: sports_facility_incident_form
+    title: Sports Facility Incident Report Form
     pages:
     - id: 1
       name: incident_date
       label: Incident Date
-      hint: null
+      hint: Date the incident occurred (e.g., 2026-08-18).
       type: date
       options: []
-      required: false
+      required: true
     - id: 2
       name: incident_time
       label: Incident Time
-      hint: null
+      hint: Approximate time the incident occurred.
       type: time
       options: []
-      required: false
+      required: true
     - id: 3
       name: facility_name
       label: Facility Name
-      hint: null
+      hint: Name of the sports facility where the incident occurred.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: incident_type
-      label: Incident Type
-      hint: null
-      type: select_one
-      options:
-      - accident
-      - injury
-      required: false
-    - id: 5
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: facility_address
       label: Facility Address
-      hint: null
+      hint: Street address of the facility.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 5
       name: incident_location
-      label: Incident Location
-      hint: null
+      label: Specific Location Within Facility
+      hint: e.g., Main basketball court, locker room, north parking lot.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 6
+      name: incident_type
+      label: Incident Type
+      hint: Select the category that best fits this incident.
+      type: select_one
+      options:
+      - Injury to participant
+      - Injury to spectator
+      - Equipment failure
+      - Facility hazard (slip, trip, fall)
+      - Altercation or conduct issue
+      - Medical emergency
+      - Other
+      required: true
+    - id: 7
+      name: incident_description
+      label: Description of Incident
+      hint: Describe what happened in factual, chronological order.
+      type: text
+      options: []
+      required: true
     - id: 8
-      name: incident_reporter
-      label: Incident Reporter
-      hint: null
+      name: injured_persons
+      label: Persons Involved or Injured
+      hint: Names and roles (player, coach, spectator) of anyone injured or directly involved.
       type: text
       options: []
       required: false
     - id: 9
-      name: incident_reporter_relationship
-      label: Incident Reporter Relationship
-      hint: null
+      name: witnesses
+      label: Witnesses
+      hint: Names and contact details of witnesses, if any.
       type: text
       options: []
       required: false
     - id: 10
-      name: incident_reporter_contact
-      label: Incident Reporter Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: incident_status
-      label: Incident Status
-      hint: null
+      name: severity_level
+      label: Severity Level
+      hint: Select the severity at the time of reporting.
       type: select_one
       options:
-      - pending
-      - resolved
-      - ongoing
-      required: false
+      - Minor - first aid only
+      - Moderate - medical attention recommended
+      - Major - emergency services called
+      - No injury - near miss or property only
+      required: true
+    - id: 11
+      name: immediate_action
+      label: Immediate Actions Taken
+      hint: First aid provided, area secured, emergency services contacted, etc.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: incident_nature
-      label: Incident Nature
-      hint: null
+      name: reported_by_name
+      label: Reported By Name
+      hint: Full name of the person completing this report.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: incident_nature_other
-      label: Other (please specify)
-      hint: null
-      type: text
+      name: reported_by_email
+      label: Reported By Email
+      hint: Work email for follow-up questions.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 14
-      name: incident_summary
-      label: Incident Summary
-      hint: null
+      name: reported_by_role
+      label: Reported By Role
+      hint: Your relationship to the facility (staff, coach, manager, etc.).
       type: text
       options: []
       required: false
     - id: 15
-      name: incident_summary_other
-      label: Incident Summary Other
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: incident_status
+      label: Incident Status
+      hint: Current status of this report.
+      type: select_one
+      options:
+      - Reported - pending review
+      - Under investigation
+      - Resolved
+      - Referred to insurance or legal
+      required: true
     - id: 16
-      name: facility_contact_person
-      label: Facility Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: facility_contact_details
-      label: Facility Contact Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: incident_injured_participants
-      label: Injured Participants
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: incident_injured_participants_other
-      label: Incident Injured Participants Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: facility_response
-      label: Facility Response
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: incident_location_other
-      label: Incident Location Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: incident_cause
-      label: Incident Cause
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: incident_cause_other
-      label: Incident Cause Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: incident_cause_details
-      label: Incident Cause Details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: incident_cause_other_details
-      label: Incident Cause Other Details
-      hint: null
-      type: text
-      options: []
+      name: follow_up_needed
+      label: Follow Up Required
+      hint: Select any follow-up that is needed.
+      type: select_multiple
+      options:
+      - Contact injured party
+      - Review security footage
+      - Facility repair or hazard remediation
+      - Staff briefing or retraining
+      - Insurance notification
+      - None
       required: false

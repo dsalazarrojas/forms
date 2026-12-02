@@ -1,33 +1,38 @@
-# dental_narrative_submission_form - Help Guide
+# Dental Narrative Submission Form - Help Guide
 ## Purpose
-The dental_narrative_submission_form is a comprehensive document that collects detailed information from patients about their dental health and history. This form should be filled out by patients to provide their healthcare providers with a clear understanding of their current dental status, medical history, and treatment plans.
+This form captures a dentist's written clinical narrative of a patient's dental condition, treatment, and prognosis. It is completed by the treating dentist or clinical staff when a narrative is required for a specialist referral, an insurance preauthorization, or the patient's own records. The form collects patient identification, relevant medical and dental history, examination findings, diagnosis, treatment details, and the provider's attestation.
 
 ## How To Complete This Form
-1. Review each section carefully and answer the questions honestly.
-2. For fields with multiple forms, use the provided space to describe each form in detail.
-3. Do not leave any fields blank without an explanation.
-4. Double-check your answers for accuracy before submitting the form.
+1. Gather the patient's identification and any existing dental or medical records before you start.
+2. Enter the patient's name, date of birth, and contact details, then set the date the narrative is being prepared.
+3. State the reason for the narrative and the patient's chief complaint, then work through the clinical sections in order: history, findings, diagnosis, treatment, and prognosis.
+4. Complete the provider fields and attestation, then review the full narrative for accuracy before submitting.
 
 ## Field-by-Field Explanation
-* **Patient Information** (`patient_info`, text, required/optional): Enter your name, date of birth, and contact information.
-* **Medical History** (`medical_history`, text, required/optional): Describe any medical conditions you have, including allergies, medications, or previous medical procedures.
-* **Current Disease State** (`current_disease_state`, text, required/optional): Describe your current health status, including any dental conditions, pain, or discomfort.
-* **Dental Condition** (`dental_condition`, text, required/optional): Describe your dental condition, including any issues with your teeth, gums, or overall oral health.
-* **Patient Medication** (`patient_medication`, text, required/optional): List any medications you are currently taking, including dosages and frequency.
-* **Allergy Info** (`allergy_info`, text, required/optional): List any allergies or sensitivities you have, including medications, foods, or environmental factors.
-* **Treatment Plan** (`treatment_plan`, text, required/optional): Describe any treatment plans you are currently following, including diets, exercises, or therapies.
-* **Dental Procedure** (`dental_procedure`, text, required/optional): Describe any dental procedures you have undergone, including surgeries, fillings, or extractions.
-* **Patient Outcome** (`patient_outcome`, text, required/optional): Describe your desired outcome for your dental health, including goals or expectations.
-* **Doctor Info** (`doctor_info`, text, required/optional): Provide information about your current healthcare provider, including their name and contact information.
-* **Dental History** (`dental_history`, text, required/optional): Describe your dental history, including any significant events or procedures.
-* **Dental Narrative** (`dental_narrative`, text, required/optional): Write a detailed description of your dental situation, including any issues or concerns.
-* **Medical History** (`medical_history`, text, required/optional): Describe any medical conditions that may affect your dental health.
-* **Allergy Info** (`allergy_info`, text, required/optional): List any allergies or sensitivities you have.
-* **Dental Narrative Submission Form 1** (`dental_narrative_submission_form_1`, text, required/optional) to **Dental Narrative Submission Form 11** (`dental_narrative_submission_form_11`, text, required/optional): These fields are for additional information or descriptions that may not fit into the previous fields.
+* **Patient First Name** (`patient_first_name`, text, required): Enter the patient's legal first name as it appears on their records.
+* **Patient Last Name** (`patient_last_name`, text, required): Enter the patient's legal last name as it appears on their records.
+* **Date of Birth** (`patient_date_of_birth`, date, required): Select the patient's date of birth.
+* **Patient Phone Number** (`patient_phone`, text, optional): Provide a contact number for the patient, if available.
+* **Narrative Date** (`narrative_date`, date, required): Select the date this dental narrative was prepared.
+* **Reason for Narrative** (`reason_for_narrative`, text, required): Explain why this narrative is being submitted, such as a referral, insurance preauthorization, or a patient request for records.
+* **Chief Complaint** (`chief_complaint`, text, required): Describe the patient's primary dental concern, ideally in the patient's own words.
+* **Medical History Summary** (`medical_history_summary`, text, optional): Summarize relevant medical conditions that could affect dental care.
+* **Current Medications** (`current_medications`, text, optional): List medications the patient takes that could influence dental treatment, including dosages.
+* **Known Allergies** (`allergies`, text, optional): Note any drug or material allergies, such as penicillin or latex, that are relevant to dental care.
+* **Dental History** (`dental_history`, text, optional): Describe prior dental treatments, surgeries, or significant events.
+* **Clinical Findings** (`clinical_findings`, text, required): Record the objective findings from the dental examination.
+* **Diagnosis** (`diagnosis`, text, required): State the dental diagnosis or diagnoses based on the examination.
+* **Treatment Provided** (`treatment_provided`, text, optional): Describe treatment already completed, including dates where applicable.
+* **Treatment Plan** (`treatment_plan`, text, optional): Describe the proposed or ongoing treatment plan for the patient.
+* **Prognosis** (`prognosis`, text, optional): Describe the expected outcome of treatment for the patient's condition.
+* **Dentist Name** (`dentist_name`, text, required): Enter the full name and credentials of the dentist preparing this narrative.
+* **Dentist License Number** (`dentist_license_number`, text, optional): Enter the dentist's state license number, if required by your organization.
+* **Provider Attestation** (`provider_attestation`, text, required): Type your full name to confirm this narrative is accurate and complete to the best of your knowledge.
+
+## Before publishing
+This form collects protected health information, so make sure submissions are sent over a secure connection and stored according to your organization's privacy and records-retention policies. Only a licensed dentist should complete the diagnosis and attestation fields; this narrative is not a substitute for an in-person clinical examination and does not guarantee insurance approval or coverage. Keep a signed copy of the narrative in the patient's record in line with your jurisdiction's requirements.
 
 ## Tips
-
-* Take your time to complete the form carefully.
-* Review your answers for accuracy before submitting.
-* If you are unsure about any field, ask your healthcare provider for guidance.
-* Use clear and concise language when describing your dental situation.
+* Complete the clinical sections in a clear, chronological order so the narrative reads well for whoever reviews it.
+* Include dates and specific findings wherever possible - vague descriptions weaken the document.
+* If you are not the treating dentist, confirm the clinical details with the clinician who examined the patient before submitting.

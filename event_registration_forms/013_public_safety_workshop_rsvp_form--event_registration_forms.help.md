@@ -28,7 +28,7 @@ To complete the form, follow these steps:
 * **Emergency Contact Name (`emergency_contact_name`, text, optional)**: Enter the name of your emergency contact person.
 * **Emergency Contact Phone (`emergency_contact_phone`, text, optional)**: Enter the phone number of your emergency contact person.
 * **Additional Info (`additional_info`, text, optional)**: If you have any specific needs or requirements, please provide them in this section.
-* **Confirmed (`confirmed`, select_one, optional)**: Indicate whether you are attending the workshop (`True`) or not (`False`).
+* **Confirmed (`confirmed`, select_one, optional)**: Indicate whether you are attending the workshop (Yes) or not (No).
 * **Participant Notes (`participant_notes`, text, optional)**: Write any additional notes or comments you'd like to share about your participation.
 * **Participant Signature (`participant_signature`, text, optional)**: Please sign and date this form to confirm your participation.
 * **Number of Participants (`workshop_participants`, number, optional)**: If you're bringing guests, indicate how many are attending.

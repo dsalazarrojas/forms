@@ -1,44 +1,67 @@
-# voice_placement_form - Help Guide
+# Voice Placement Registration Form - Help Guide
 ## Purpose
-This form is used to submit information and data related to voice placement.
+This form registers voice talent for placement with studios, agencies, or production companies. It is completed by the voice actor or singer and reviewed by the casting or talent team. It collects contact details, the type of voice work the talent performs, years of experience, past studios, and links to demo reels, samples, and resumes.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-*   To complete this form, start by filling out the required fields. If any field is marked as "required", it must be filled out.
-*   For the "voice type" field, select the relevant option from the dropdown menu.
-*   For the "years of experience" field, enter the number of years you have experience in the voice placement industry.
-*   For the "previous studios" field, list the studios or production companies you have worked with.
-*   For the "demo reels" field, upload or paste a link to your demo reel.
-*   For the "voice samples" field, upload or paste a link to your voice samples.
-*   For the "resume" field, upload or paste a link to your resume.
-*   Once you have filled out all the required fields, click the "Submit" button to submit your information.
-*   If you need to cancel the form, click the "Cancel" button.
+1. Enter your **Full Name**, **Email Address**, and optionally a **Phone Number**.
+2. Select your **Voice Work Type** and enter your **Years of Experience**.
+3. Optionally list **Previous Studios or Productions** you have worked with.
+4. Paste links to your **Demo Reel**, **Voice Samples**, and **Resume**.
+5. Add any **Additional Comments**, then submit the form.
 
 ## Field-by-Field Explanation
+- **Full Name**: Enter your full name.
+  * Required: true
+  * Type: text
+  * Explanation: Identifies the talent submitting the registration.
+- **Email Address**: Enter your email address so we can contact you about placement opportunities.
+  * Required: true
+  * Type: email
+  * Explanation: The primary channel for casting notifications and follow-ups.
+- **Phone Number**: Optional. Enter a phone number if you prefer to be contacted by phone.
+  * Required: false
+  * Type: text
+  * Explanation: An optional alternative contact channel.
+- **Voice Work Type**: Select the type of voice work you are interested in or experienced with.
+  * Required: true
+  * Type: select_one
+  * Options: Voice Over, ADR, Dubbing, Singing, Voice Talent
+  * Explanation: Determines which roles and opportunities you are matched with.
+- **Years of Experience**: Enter the number of years you have worked in voice acting or related fields.
+  * Required: true
+  * Type: number
+  * Explanation: Helps the team gauge experience level for casting decisions.
+- **Previous Studios or Productions**: Optional. List the studios, agencies, or production companies you have worked with.
+  * Required: false
+  * Type: text
+  * Explanation: Provides casting context about your professional background.
+- **Demo Reel Link**: Optional. Paste a link to your demo reel.
+  * Required: false
+  * Type: text
+  * Explanation: Lets the team listen to your work.
+- **Voice Samples Link**: Optional. Paste a link to your voice samples or portfolio.
+  * Required: false
+  * Type: text
+  * Explanation: Additional samples of your range and style.
+- **Resume Link**: Optional. Paste a link to your resume or CV.
+  * Required: false
+  * Type: text
+  * Explanation: Details your training and credits.
+- **Additional Comments**: Optional. Add any other information about your experience or availability.
+  * Required: false
+  * Type: text
+  * Explanation: Space for notes not covered by the structured fields.
 
-*   **Submit Information** (text): Enter a brief description of why you are submitting this form.
-*   **Name** (text): Enter your name.
-*   **Email** (email): Enter your email address.
-*   **Phone Number** (text): Enter your phone number.
-*   **Voice Type** (select_one): Select the type of voice work you are interested in, such as Voice Over, ADR, Dubbing, Singing, or Voice Talent.
-*   **Years of Experience** (number): Enter the number of years you have experience in the voice placement industry.
-*   **Previous Studios** (note): List the studios or production companies you have worked with.
-*   **Demo Reels** (text): Upload or paste a link to your demo reel.
-*   **Voice Samples** (text): Upload or paste a link to your voice samples.
-*   **Resume** (text): Upload or paste a link to your resume.
-*   **Submit** (text): Click to submit your information.
-*   **Cancel** (text): Click to cancel the form.
-*   **error_message** (note): Displayed if an error occurs.
-*   **success_message** (note): Displayed if the submission is successful.
-*   **warning_message** (note): Displayed if a warning occurs.
-*   **Comments** (note): Enter any additional comments or information you want to provide.
-*   **comments** (note): Enter any additional comments or information you want to provide.
-*   **voice_placement_form_comments** (note): Enter any additional comments or information you want to provide.
-*   **voice_placement_form_comments_hint** (note): Enter any additional comments or information you want to provide.
-*   **voice_placement_form_comments_hint_2** (note): Enter any additional comments or information you want to provide.
-*   **voice_placement_form_comments_hint_3** (note): Enter any additional comments or information you want to provide.
-*   **voice_placement_form_comments_hint_4** (note): Enter any additional comments or information you want to provide.
-*   **voice_placement_form_comments_hint_5** (note): Enter any additional comments or information you want to provide.
-*   **voice_placement_form_comments_hint_6** (note): Enter any additional comments or information you want to provide.
-*   **voice_placement_form_comments_hint_7** (note): Enter any additional comments or information you want to provide.
-*   **voice_placement_form_comments_hint_8** (note): Enter any additional comments or information you want to provide.
+## Before Publishing
+- State whether links must be publicly accessible; if you cannot access private or permission-restricted files, say so so talent uploads a working link.
+- Publish how the information will be used, who will see the submissions, and how long the registration stays on file.
+- If demo reels or samples are your property and may be shown to clients, explain that in a privacy or terms note before the talent submits.
+- Tell talent how to update or remove their registration if they want to leave the pool.
+- Do not promise placement or booking as a result of submitting this form; it only adds the talent to the review pool.
+
+## Tips
+- Use a stable link for your demo reel so it does not expire before review.
+- Enter your email correctly — that is where casting opportunities are sent.
+- List your most relevant studio credits in **Previous Studios or Productions**.

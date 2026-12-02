@@ -41,7 +41,7 @@ inputSchema:
     - id: 6
       name: section_header_business_operations
       label: -- Business Operations --
-      hint: null
+      hint: Tell us about your business structure and day-to-day operations.
       type: note
       options: []
       required: false
@@ -95,7 +95,7 @@ inputSchema:
     - id: 11
       name: section_header_property_details
       label: -- Property Details --
-      hint: null
+      hint: Describe the building and property you need covered.
       type: note
       options: []
       required: false
@@ -153,7 +153,7 @@ inputSchema:
     - id: 18
       name: section_header_liability
       label: -- Liability Exposure --
-      hint: null
+      hint: Who interacts with your business and what risks that creates.
       type: note
       options: []
       required: false
@@ -166,25 +166,25 @@ inputSchema:
       - Yes Frequently
       - Yes Occasionally
       - Rarely
-      - 'False'
+      - 'No'
       required: true
     - id: 20
       name: products_sold
       label: Products Sold
-      hint: Do you sell products
+      hint: Do you sell products to customers
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: services_provided
       label: Services Provided
-      hint: Do you provide services
+      hint: Do you provide services to customers
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: professional_advice
@@ -192,13 +192,13 @@ inputSchema:
       hint: Consulting or advisory services
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: section_header_vehicles
       label: -- Business Vehicles --
-      hint: null
+      hint: Which vehicles are owned or leased for business use.
       type: note
       options: []
       required: false
@@ -225,7 +225,7 @@ inputSchema:
     - id: 26
       name: section_header_employees
       label: -- Employees --
-      hint: null
+      hint: Your workforce size and payroll, used to assess workers compensation needs.
       type: note
       options: []
       required: false
@@ -246,7 +246,7 @@ inputSchema:
     - id: 29
       name: section_header_claims_history
       label: -- Claims History --
-      hint: null
+      hint: Your prior claims in the last five years, if any.
       type: note
       options: []
       required: false
@@ -271,7 +271,7 @@ inputSchema:
     - id: 32
       name: section_header_coverage_preferences
       label: -- Coverage Preferences --
-      hint: null
+      hint: Which coverages and deductibles you are shopping for.
       type: note
       options: []
       required: false

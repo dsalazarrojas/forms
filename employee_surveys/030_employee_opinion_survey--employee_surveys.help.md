@@ -1,30 +1,38 @@
-# employee_opinion_survey - Help Guide
+# Employee Opinion Survey - Help Guide
+
 ## Purpose
-The employee_opinion_survey form is designed to gather feedback from employees on their experience and opinions about the company's management, job satisfaction, company culture, and other aspects of their work environment.
+
+This survey collects confidential feedback from employees about management, job satisfaction, company culture, and work-life balance. It is used by HR and leadership to understand how the workforce really feels and to identify areas for improvement. Responses are anonymous and are summarized at the group level rather than attributed to individuals.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Read each question carefully and respond thoughtfully.
-2. Choose the options that best fit your opinions and experiences.
-3. Provide clear and concise answers in the text fields.
-4. Ensure you have answered all required fields.
+1. Answer honestly; the survey is anonymous, so your responses cannot be traced back to you.
+2. Read each question carefully and select the option that best matches your experience.
+3. Use the text fields for specific examples, as concrete feedback is more useful than general comments.
+4. Answer the required rating questions; the text questions are optional but valuable.
+5. Submit once you have given feedback on each area you feel strongly about.
 
 ## Field-by-Field Explanation
-* **How do you rate our company's management** (`employee_feedback`, select_one): Rate our company's management from Excellent, Good, Fair, or Poor.
-* **What do you feel about your job satisfaction** (`job_satisfaction`, select_multiple): Choose between High, Neutral, and Low to express your opinion on your job satisfaction.
-* **How would you rate our company culture?** (`company_culture`, number): Select a number from 1 to 10 to rate our company culture.
-* **Communication with team members** (`communication`, select_one): Rate our communication with team members from Excellent, Good, Fair, or Poor.
-* **How secure do you feel about your job?** (`job_security`, select_multiple): Choose between High and Low to express your opinion on your job security.
-* **How do you balance work and personal life?** (`work_life_balance`, text): Describe how you balance work and personal life, considering any challenges or successes you have faced.
-* **What do you like about our management?** (`feedback_on_management`, select_one): Rate your positive opinions on our management from Excellent, Good, Fair, or Poor.
-* **What do you dislike about our management?** (`feedback_on_management`, select_multiple): Choose between High, Low to express your negative opinions on our management.
-* **What do you like about our company culture?** (`feedback_on_company`, select_multiple): Choose between High, Low to express your positive opinions on our company culture.
-* **What do you feel about your job satisfaction?** (`job_satisfaction`, text): Describe your feelings on your job satisfaction, considering any challenges or successes you have faced.
-* **How secure do you feel about your job?** (`job_security`, select_multiple): Choose between High and Low to express your opinions on your job security.
-* **How do you balance work and personal life?** (`work_life_balance`, text): Describe how you balance work and personal life, considering any challenges or successes you have faced.
+
+* **How would you rate our company's management?** (select_one, required): Overall rating of how management leads the team.
+* **How satisfied are you with your job overall?** (select_one, required): Overall job satisfaction level.
+* **How would you rate our company culture?** (number, optional): Rating of the workplace culture from 1 (very poor) to 10 (excellent).
+* **How do you rate communication with your team members?** (select_one, required): How well information and feedback flow within your team.
+* **How secure do you feel about your job?** (select_one, optional): How stable you feel your position is.
+* **How do you balance work and personal life?** (text, optional): How your schedule and workload allow you to manage personal responsibilities.
+* **What do you like about our management?** (text, optional): Specific things management does well that you want to continue.
+* **What would you improve about our management?** (text, optional): Areas where management could change or improve.
+* **What do you like about our company culture?** (text, optional): Aspects of the culture you value and want to keep.
+* **What changes would improve your experience at work?** (text, optional): Changes to processes, benefits, or environment that would help you most.
+* **Do you feel your work is recognized and valued?** (select_one, optional): How appreciated you feel for your contributions.
+* **Additional comments** (text, optional): Any other feedback you would like the company to consider.
+
+## Before Publishing
+
+Before sharing this survey with employees, confirm that responses are genuinely anonymous or that you have stated otherwise in the introduction, and tell employees how the results will be used. Avoid wording that could identify an individual through their comments, and remove any identifiable details before publishing results. If your organization has a works council or union, check whether such a survey requires their involvement or approval first. Do not use the results as a basis for individual performance decisions.
 
 ## Tips
-* Be honest and thoughtful in your responses.
-* Ensure you have answered all required fields.
-* If you have any suggestions or ideas for improvement, feel free to share them with us.
+
+* Give specific, constructive examples in the text fields so leadership can act on your feedback.
+* If you are unsure how a question applies to you, select the most neutral option rather than skipping it.
+* Remember that change takes time; focus on the changes that would matter most to you.

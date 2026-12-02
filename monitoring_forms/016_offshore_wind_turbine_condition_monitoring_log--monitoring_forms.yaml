@@ -1,12 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: offshore_wind_turbine_condition_monitoring_log
+    title: Offshore Wind Turbine Condition Monitoring Log
     pages:
     - id: 1
+      name: turbine_id
+      label: Turbine ID
+      hint: Enter the identifier of the turbine being logged so the record can be tied to the correct asset.
+      type: text
+      options: []
+      required: true
+    - id: 2
       name: turbine_status
-      label: turbine_status
-      hint: null
+      label: Turbine Status
+      hint: Select the turbine's current operating status.
       type: select_one
       options:
       - Online
@@ -14,70 +21,73 @@ inputSchema:
       - In Maintenance
       - In Repair
       required: true
-    - id: 2
+    - id: 3
       name: comments
-      label: comments
-      hint: null
+      label: General Comments
+      hint: Add any notes about the turbine's overall condition that do not fit elsewhere in the log.
       type: note
       options: []
       required: false
-    - id: 3
+    - id: 4
       name: issues
-      label: issues
-      hint: null
+      label: Issues Detected
+      hint: Select every type of issue detected on this turbine, or leave blank if no issues were found.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Blade damage
+      - Gearbox vibration
+      - Generator fault
+      - Bearing wear
+      - Hydraulic leak
+      - Electrical fault
+      - Tower corrosion
+      - Other
       required: false
-    - id: 4
+    - id: 5
       name: issue_date
-      label: issue_date
-      hint: null
+      label: Issue Date
+      hint: Enter the date the issue was detected or reported.
       type: date
       options: []
       required: true
-    - id: 5
+    - id: 6
       name: issue_description
-      label: issue_description
-      hint: null
+      label: Issue Description
+      hint: Describe the detected issue in enough detail that a technician can act on it.
       type: note
       options: []
       required: false
-    - id: 6
+    - id: 7
       name: resolution_status
-      label: resolution_status
-      hint: null
+      label: Resolution Status
+      hint: Select the current resolution state of the issue.
       type: select_one
       options:
       - Not Resolved
-      - Resolved
       - In Progress
-      required: true
-    - id: 7
-      name: resolved_by
-      label: resolved_by
-      hint: null
-      type: select_one
-      options:
-      - None
-      - John Doe
-      - Jane Doe
+      - Resolved
       required: true
     - id: 8
+      name: resolved_by
+      label: Resolved By
+      hint: Enter the name of the person or crew who resolved the issue, if it has been resolved.
+      type: text
+      options: []
+      required: false
+    - id: 9
       name: issue_priority
-      label: issue_priority
-      hint: null
+      label: Issue Priority
+      hint: Select how urgent the issue is so the right resources are assigned.
       type: select_one
       options:
       - Low
       - Medium
       - High
       required: true
-    - id: 9
+    - id: 10
       name: maintenance_status
-      label: maintenance_status
-      hint: null
+      label: Maintenance Status
+      hint: Select the current maintenance state of the turbine.
       type: select_one
       options:
       - Not Scheduled
@@ -85,55 +95,38 @@ inputSchema:
       - In Progress
       - Done
       required: true
-    - id: 10
-      name: maintenance_date
-      label: maintenance_date
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 11
-      name: maintenance_description
-      label: maintenance_description
-      hint: null
-      type: note
+      name: maintenance_date
+      label: Maintenance Date
+      hint: Enter the date maintenance is scheduled or was completed.
+      type: date
       options: []
       required: false
     - id: 12
-      name: inspection_date
-      label: inspection_date
-      hint: null
-      type: date
+      name: maintenance_description
+      label: Maintenance Description
+      hint: Describe the maintenance work performed or planned for the turbine.
+      type: note
       options: []
       required: false
     - id: 13
-      name: inspector_name
-      label: inspector_name
-      hint: null
-      type: select_one
-      options:
-      - None
-      - John Smith
-      - Jane Smith
-      required: true
+      name: inspection_date
+      label: Inspection Date
+      hint: Enter the date the turbine was inspected.
+      type: date
+      options: []
+      required: false
     - id: 14
-      name: inspection_notes
-      label: inspection_notes
-      hint: null
-      type: note
+      name: inspector_name
+      label: Inspector Name
+      hint: Enter the name of the inspector or inspection team that performed the inspection.
+      type: text
       options: []
       required: false
     - id: 15
-      name: comments
-      label: comments
-      hint: null
+      name: inspection_notes
+      label: Inspection Notes
+      hint: Record findings from the inspection, including any observations that need follow-up.
       type: note
-      options: []
-      required: false
-    - id: 16
-      name: page_2
-      label: page_2
-      hint: null
-      type: text
       options: []
       required: false

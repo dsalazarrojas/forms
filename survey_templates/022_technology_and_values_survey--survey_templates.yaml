@@ -15,72 +15,120 @@ inputSchema:
     title: Technology And Values Survey
     pages:
     - id: 1
-      name: question_1
-      label: what-is-tech-survey
-      hint: null
-      type: text
-      options: []
+      name: age_group
+      label: Age Group
+      hint: Optional — helps us see whether views differ by generation.
+      type: select_one
+      options:
+      - Under 18
+      - 18-24
+      - 25-34
+      - 35-44
+      - 45-54
+      - 55-64
+      - 65+
       required: false
     - id: 2
-      name: question_2
-      label: societal-impact
-      hint: null
-      type: text
-      options: []
+      name: tech_usage
+      label: How Often Do You Use Technology Daily?
+      hint: Roughly how much of your day involves digital devices.
+      type: select_one
+      options:
+      - Almost constantly
+      - Several hours a day
+      - A couple of hours a day
+      - Less than an hour a day
       required: false
     - id: 3
-      name: question_3
-      label: ethics-and-regulation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: positive_impact
+      label: Technology Has A Mostly Positive Impact On Society
+      hint: How much do you agree with this statement?
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 4
-      name: question_4
-      label: future-impact
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: regulation_pace
+      label: Technology Innovation Outpaces Society's Ability To Regulate It
+      hint: How much do you agree with this statement?
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 5
-      name: question_5
-      label: tech-society
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: ethics_central
+      label: Ethics Should Play A Central Role In Technology Development
+      hint: How much do you agree with this statement?
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 6
-      name: question_6
-      label: innovation
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: stronger_regulation
+      label: Stronger Regulation Of Technology Companies Is Needed
+      hint: How much do you agree with this statement?
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 7
-      name: question_7
-      label: regulation-1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: future_optimism
+      label: I Am Optimistic About The Future Of Technology
+      hint: How much do you agree with this statement?
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 8
-      name: question_8
-      label: ethics-1
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: data_transparency
+      label: Tech Companies Should Be More Transparent About Data Use
+      hint: How much do you agree with this statement?
+      type: select_one
+      options:
+      - Strongly agree
+      - Agree
+      - Neutral
+      - Disagree
+      - Strongly disagree
+      required: true
     - id: 9
-      name: question_9
-      label: future-1
-      hint: null
+      name: most_important_issue
+      label: What Technology Issue Matters Most To You?
+      hint: In your own words — privacy, jobs, AI, access, or anything else.
       type: text
       options: []
       required: false
     - id: 10
-      name: question_10
-      label: tech-regulation
-      hint: null
+      name: guiding_values
+      label: What Values Should Guide Technology Development?
+      hint: Share the principles you think developers and companies should follow.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you would like to add about technology and values.
       type: text
       options: []
       required: false

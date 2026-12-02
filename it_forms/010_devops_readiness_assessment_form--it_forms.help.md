@@ -1,40 +1,39 @@
 # DevOps Readiness Assessment Form - Help Guide
+
 ## Purpose
-This form is designed to help assess an organization's DevOps readiness.
+
+This form helps an engineering team or a DevOps consulting practice gauge how ready an organization is to adopt or expand DevOps practices. It is filled out by team leads, engineers, or anyone responsible for software delivery, and it collects information about team size, current tooling, automation practices, culture, and delivery metrics. The answers produce a snapshot of where the team stands so that a follow-up can recommend focused next steps.
 
 ## How To Complete This Form
-1. Please answer each question honestly, providing as much detail as possible.
-2. For team size, select the number of team members that you have in your team.
-3. For experience, select the type of experience you have in implementing DevOps practices.
-4. For tools, select the tools you are currently using or have experience with.
-5. For processes, select the processes you are currently using or have experience with.
-6. For culture, select the characteristics of your team culture.
-7. For metrics, select the metrics you use to measure DevOps performance.
-8. For feedback, enter any feedback or comments you have about your DevOps implementation.
-9. For comments, enter any additional comments or questions.
-10. Finally, enter your name, email address, phone number, location, company, department, job title, and role. This information is required for contact purposes.
+
+Read the intro note first, then answer every question about the team as it works today, not how you hope it will work after the next initiative. For the multi-select questions, pick every option that currently applies - leave out tools or practices you have only evaluated or used once. The contact fields at the end are used to send you a tailored summary of your results, so make sure your name, work email, and company are accurate.
 
 ## Field-by-Field Explanation
-* **Team Size (2)**: How large is your team? Please select the number of team members.
-* **Experience (3)**: What type of experience do you have in implementing DevOps practices? Please select one of the options.
-* **Tools (4)**: What tools are you using or have experience with? Select all that apply.
-* **Processes (5)**: What processes are you using or have experience with? Select all that apply.
-* **Culture (6)**: What characteristics of team culture do you have? Select all that apply.
-* **Metrics (7)**: What metrics do you use to measure DevOps performance? Select all that apply.
-* **Feedback (8)**: Enter any feedback or comments you have about your DevOps implementation.
-* **Comments (9)**: Enter any additional comments or questions.
-* **Name (11)**: Enter your name.
-* **Email (12)**: Enter your email address.
-* **Phone (13)**: Enter your phone number.
-* **Location (14)**: Enter your location.
-* **Company (15)**: Enter your company name.
-* **Department (16)**: Enter your department name.
-* **Job Title (17)**: Enter your job title.
-* **Role (18)**: Enter your role.
-* **Feedback (19)**: Enter any feedback or comments about your experience.
-* **Additional Feedback (20)**: Enter any additional feedback or comments.
-* **Rating (21)**: Rate your overall experience with DevOps practices. Select one of the options.
-* **Comment (22)**: Enter any additional comments about your experience.
-* **Rating Reason (23)**: Enter the reason for your rating.
-* **Name (24)**: Enter your name (again).
-* **Date (25)**: Enter the date.
+
+- **About This Assessment**: An intro note explaining that the form is a self-assessment with no right or wrong answers.
+- **Team Size**: The number of people responsible for building and delivering software.
+- **DevOps Experience**: How long the team has practiced continuous delivery, automation, and related DevOps habits.
+- **Tools Currently in Use**: Version control, CI/CD, containers, orchestration, infrastructure as code, and monitoring tools actually in the pipeline today.
+- **CI/CD Practices**: The automation steps currently running, from builds on every commit to rollback strategies.
+- **Team Culture**: How the team collaborates, runs postmortems, and shares ownership.
+- **Delivery Metrics Tracked**: The performance indicators the team measures, such as deployment frequency and change failure rate.
+- **Infrastructure as Code**: How much infrastructure is managed with versioned, repeatable code.
+- **Primary Infrastructure Environment**: Where the majority of workloads run, from public cloud to on-premises.
+- **Biggest Challenge**: The single area that most holds the team back.
+- **Additional Comments**: Optional context about goals or environment.
+- **Full Name**: Your name, used to personalize the follow-up.
+- **Work Email**: Where your readiness summary will be sent.
+- **Job Title**: Your role, such as DevOps Engineer or Engineering Manager.
+- **Company**: The organization your team belongs to.
+- **Assessment Date**: The date you complete the form, so results can be compared across time.
+
+## Tips
+
+- Have one person per team fill out the form, then discuss any disagreements as a group - a single viewpoint skews the snapshot.
+- Treat multi-select fields as an inventory of what exists today; uncheck anything that is not working or has been abandoned.
+- Keep a copy of your answers before submitting if you want to compare your readiness six months from now.
+- Pair the numeric answers with the Additional Comments field to explain edge cases, like a small team already doing advanced work or a large team still fully manual.
+
+## Before Publishing
+
+Decide who owns the results before you put this form online - designate the mailbox or database that receives submissions and confirm the follow-up workflow that turns answers into recommendations. If you are a consulting firm, do not frame the assessment as a certification or a guarantee of delivery success; it is a self-reported snapshot used to start a conversation. Keep the contact information secure and avoid using it for anything the respondent did not opt into. Review the option lists against your own service offerings so the Biggest Challenge and Tools questions reflect the real categories your follow-up can address.

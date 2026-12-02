@@ -1,57 +1,52 @@
 # Hardware Issue Report Form - Help Guide
+
 ## Purpose
-The Hardware Issue Report Form is designed to collect information about hardware issues that need to be reported to the technical team. This form helps to streamline the process of reporting and resolving hardware issues, ensuring that all necessary details are captured and communicated effectively.
+
+The Hardware Issue Report Form is used by technicians, clients, and end users to report broken or malfunctioning hardware so the support team can track, prioritize, and resolve it. It captures the device's identity (product, model, serial number, and location), a description of the problem with steps to reproduce it, and the reporter's contact details for follow-up. Technicians then use the same record to update status, assign ownership, and record the resolution.
 
 ## How To Complete This Form
-To complete the form, follow these steps:
 
-1. Please ensure that you have permission from the reported-by section to report the issue on their behalf.
-2. Fill in the user-input fields (e.g., user input, technical details, product details, product model, serial number).
-3. Select the correct current status and resolution method for the issue.
-4. Provide a detailed description of the issue and steps to reproduce it.
-5. Attach any relevant files or images related to the issue.
-6. Enter the submitted-by section details (e.g., submitted by, submitted title, submitted department, submitted position, submitted phone, submitted email).
-7. Select the submitted-to section details (e.g., submitted to, submitted to title, submitted to department, submitted to position).
+1. Enter your name, role, and contact details so the team knows who reported the issue and can reply.
+2. Identify the affected hardware by product name, model, serial number, and location.
+3. Choose the issue type and impact level, then describe the problem and how to reproduce it.
+4. Suggest a priority; the support team sets the final priority.
+5. Technicians: update current status, assignment, resolution method, and resolution notes as work progresses.
 
 ## Field-by-Field Explanation
 
-* **User Input**: This is the initial input from the person reporting the issue.
-* **Technical Details**: Provide detailed description of the problem.
-* **Product Details**: Enter the product details (model number).
-* **Product Model**: Enter the product model.
-* **Serial Number**: Enter the product serial number.
-* **Date Of Purchase**: Enter the date of purchase of the hardware.
-* **Description Of Issue**: Describe the problem in detail.
-* **Steps To Reproduce**: Describe the steps to reproduce the issue.
-* **Expected Revised Behavior**: Describe the expected outcome after resolution.
-* **Current Status**: Select the current status of the issue (e.g., New, Open, In Progress, Resolved).
-* **Resolution Method**: Select the method of resolution (e.g., Phone, Email, Live Chat, In Person, Other).
-* **Reported By**: Enter the name of the person reporting the issue.
-* **Reported By Title**: Enter the title of the person reporting the issue.
-* **Reported By Department**: Enter the department of the person reporting the issue.
-* **Reported By Position**: Enter the position of the person reporting the issue.
-* **Reported By Phone**: Enter the phone number of the person reporting the issue.
-* **Reported By Email**: Enter the email of the person reporting the issue.
-* **Reported By Date**: Enter the date of reporting the issue.
-* **Reported By Time**: Enter the time of reporting the issue.
-* **Reported To**: Select the department to which the issue is reported (e.g., Tech Support, Quality Assurance, Management).
-* **Reported To Title**: Enter the title of the person receiving the issue.
-* **Reported To Department**: Enter the department of the person receiving the issue.
-* **Reported To Position**: Enter the position of the person receiving the issue.
-* **Reported To Phone**: Enter the phone number of the person receiving the issue.
-* **Reported To Email**: Enter the email of the person receiving the issue.
-* **Issue Description**: Describe the issue in detail.
-* **Attachment**: Attach any relevant files or images related to the issue.
-* **Attachment Description**: Describe the attached file or image.
-* **Attachment Upload**: Upload the attached file or image.
-* **Submitted By**: Select the person submitting the issue (e.g., Technician, Client).
-* **Submitted Title**: Enter the title of the person submitting the issue.
-* **Submitted Department**: Enter the department of the person submitting the issue.
-* **Submitted Position**: Enter the position of the person submitting the issue.
-* **Submitted Phone**: Enter the phone number of the person submitting the issue.
-* **Submitted Email**: Enter the email of the person submitting the issue.
-* **Submitted Date**: Enter the date of submission.
-* **Submitted Time**: Enter the time of submission.
-* **Submitted Comment**: Enter any additional comments related to the issue.
-* **Submitted By**: Enter the name of the person submitting the issue.
-* **Submitted To**: Select the department to which the issue is submitted (e.g., Tech Support, Quality Assurance, Management).
+- **Reporter Name**: Your full name, or the name of the person reporting the issue. (Required)
+- **Reporter Role**: Whether you are a technician, client, end user, or other. (Required)
+- **Department**: Your team or department, if applicable. (Optional)
+- **Reporter Email**: Where the support team can send updates about this issue. (Required)
+- **Reporter Phone**: Optional phone number for quick contact. (Optional)
+- **Report Date / Report Time**: When the issue was reported; used to track how long it stays open. (Required / Optional)
+- **Product Name**: The make and model family of the hardware. (Required)
+- **Product Model**: The exact model number on the device label. (Optional)
+- **Serial Number**: The unique serial or service tag number for warranty and inventory checks. (Optional)
+- **Date of Purchase**: Purchase date, to check warranty coverage. (Optional)
+- **Equipment Location**: Where the device is, such as a room or desk number. (Optional)
+- **Issue Type**: Category that best fits the problem, such as hardware failure or network issue. (Required)
+- **Description of Issue**: What is wrong, what you were doing, and any error messages. (Required)
+- **Steps to Reproduce**: Exact steps to make the problem happen again, or "Not reproducible." (Optional)
+- **Expected Behavior**: What the device should have done instead. (Optional)
+- **Impact Level**: How much the issue disrupts your work, so the team can prioritize. (Required)
+- **Photo or Attachment Notes**: Mention any photos or files you are attaching and what they show. (Optional)
+- **Priority**: Your suggested priority; the support team decides the final one. (Required)
+- **Current Status**: Workflow state (New, Open, In Progress, Resolved, Closed). Leave as New on first submission. (Optional)
+- **Resolution Method**: How the issue was handled, such as remote support or in person. (Optional)
+- **Assigned To / Assigned Department**: Who is responsible for the issue. (Optional)
+- **Resolution Notes**: What was done to fix the issue. (Optional)
+- **Resolved By / Resolved Date**: Who resolved it and when. (Optional)
+
+## Before Publishing
+
+- Decide who is allowed to open a report versus only update it: reporter contact details are personal information, so restrict access to staff who need them and follow your organization's data-retention policy.
+- Confirm whether warranty information (purchase date, serial number) can be collected and shared internally; some suppliers treat serial numbers as restricted data.
+- Make the workflow explicit to users before publishing: define who triages new reports, which statuses exist, and what priority actually means, so the Current Status and Priority fields are used consistently.
+- If you let clients submit directly, add a short notice telling them their contact details are used only to follow up on this report, and decide whether they can see resolution notes.
+
+## Tips
+
+- The more specific the description and steps to reproduce, the faster the issue can be diagnosed; include exact error messages verbatim.
+- Take a photo of any error screen or physical damage and note it in the attachment field.
+- Update the status and resolution notes as work happens so the record stays useful for follow-up and reporting.

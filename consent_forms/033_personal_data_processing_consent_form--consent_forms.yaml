@@ -1,221 +1,97 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
     title: Personal Data Processing Consent Form
     pages:
     - id: 1
-      name: personal_data_processing_consent
-      label: Data Processing
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your first and last name as you would sign a document.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: data_protection_regulations
-      label: Data Protection Regulations
-      hint: null
+      name: email_address
+      label: Email Address
+      hint: Where we can reach you about this consent and any data requests.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: organization_name
+      label: Organization or Company Name
+      hint: Add this only if you are giving consent on behalf of a business.
       type: text
       options: []
       required: false
-    - id: 3
-      name: data_processing_purposes
-      label: Data Processing Purposes
-      hint: null
-      type: select_one
+    - id: 4
+      name: data_processing_purpose
+      label: Purpose of Data Processing
+      hint: Select every purpose you are giving consent for.
+      type: select_multiple
       options:
-      - For direct marketing
-      - For direct sales
-      - For customer service
+      - Customer Service and Support
+      - Order and Billing
+      - Marketing Communications
+      - Analytics and Product Improvement
+      - Sharing With Partner Companies
       - Other
       required: true
-    - id: 4
-      name: data_processing_duration
-      label: Data Processing Duration
-      hint: null
-      type: date
-      options: []
-      required: false
     - id: 5
-      name: data_storage_location
-      label: Data Storage Location
-      hint: null
-      type: select_multiple
-      options:
-      - On-premises
-      - Cloud
-      - Other
-      required: false
+      name: data_collected
+      label: Data Covered by This Consent
+      hint: List the categories of personal data this consent covers, such as contact details, purchase history, or account information.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: data_security_measurements
-      label: Data Security Measures
-      hint: null
-      type: select_multiple
-      options:
-      - Encryption
-      - Access controls
-      - Pseudonymization
-      - Anonymization
-      - Other
-      required: false
-    - id: 7
-      name: data_breach_notification
-      label: Data Breach Notification
-      hint: null
+      name: consent_duration
+      label: Consent Duration
+      hint: Choose how long this consent remains valid.
       type: select_one
       options:
-      - Email
-      - Phone
-      - Other
-      required: false
-    - id: 8
-      name: data_subjects_rights
-      label: Data Subjects Rights
-      hint: null
-      type: select_multiple
+      - Until I Withdraw Consent
+      - One Year
+      - Ongoing While We Have a Business Relationship
+      required: true
+    - id: 7
+      name: consent_decision
+      label: Consent Decision
+      hint: Your answer records whether you accept or decline this consent request.
+      type: select_one
       options:
-      - Right to access
-      - Right to rectification
-      - Right to objection
-      - Right to erasure
-      - Other
+      - 'Yes, I Consent'
+      - 'No, I Do Not Consent'
+      required: true
+    - id: 8
+      name: signature_date
+      label: Date of Consent
+      hint: Today's date, when you are signing this consent.
+      type: date
+      options: []
       required: true
     - id: 9
-      name: data_processing_gdpr_compliance
-      label: GDPR Compliance
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: signature
+      label: Signature
+      hint: Type your full name as your electronic signature to confirm the details above.
+      type: text
+      options: []
       required: true
     - id: 10
-      name: data_subjects_age
-      label: Age of Data Subjects
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: data_processing_termination
-      label: Data Processing Termination
-      hint: null
-      type: select_one
-      options:
-      - On demand
-      - On data protection regulation expiration
-      required: false
-    - id: 12
-      name: data_storage_capacity
-      label: Data Storage Capacity
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: data_subjects_residence
-      label: Data Subjects Residence
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else you want to record about this consent.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: data_subjects_country
-      label: Data Subjects Country
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: data_subjects_state
-      label: Data Subjects State
-      hint: null
-      type: select_multiple
-      options:
-      - State A
-      - State B
-      required: false
-    - id: 16
-      name: data_breach_notification_channel
-      label: Data Breach Notification Channel
-      hint: null
-      type: select_one
-      options:
-      - Email
-      - Phone
-      - Other
-      required: false
-    - id: 17
-      name: data_processing_start_date
-      label: Data Processing Start Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: data_processing_end_date
-      label: Data Processing End Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: data_storage_device
-      label: Data Storage Device
-      hint: null
-      type: select_multiple
-      options:
-      - Laptop
-      - Smartphone
-      - Other
-      required: false
-    - id: 20
-      name: data_subjects_gender
-      label: Data Subjects Gender
-      hint: null
-      type: select_multiple
-      options:
-      - Male
-      - Female
-      - Other
-      required: false
-    - id: 21
-      name: data_subjects_marital_status
-      label: Data Subjects Marital Status
-      hint: null
-      type: select_multiple
-      options:
-      - Married
-      - Single
-      - Other
-      required: false
-    - id: 22
-      name: data_subjects_income
-      label: Data Subjects Income
-      hint: null
-      type: select_multiple
-      options:
-      - Low
-      - Medium
-      - High
-      required: false
-    - id: 23
-      name: data_subjects_job_title
-      label: Data Subjects Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: data_subjects_company
-      label: Data Subjects Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: data_subjects_email
-      label: Data Subjects Email
-      hint: null
-      type: email
       options: []
       required: false

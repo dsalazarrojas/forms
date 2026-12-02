@@ -4,214 +4,136 @@ inputSchema:
     title: PCOS Health Assessment Questionnaire
     pages:
     - id: 1
-      name: menstrual_history
-      label: Menstrual History
-      hint: null
+      name: introduction
+      label: Introduction
+      hint: Please complete this questionnaire about your health history and any symptoms you have noticed. Your clinician will review your answers before your appointment. This questionnaire is not a diagnosis.
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: patient_name
+      label: Patient Name
+      hint: Enter your full name so your responses can be matched to your health record.
       type: text
       options: []
       required: true
-    - id: 2
-      name: symptoms
-      label: Symptoms
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 3
-      name: family_history
-      label: Family History
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select your date of birth.
+      type: date
       options: []
       required: true
     - id: 4
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Optional - enter your email in case the clinic needs to contact you about this questionnaire.
+      type: email
       options: []
-      required: true
+      required: false
     - id: 5
-      name: medications
-      label: Medications
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 6
-      name: allergies
-      label: Allergies
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: medical_conditions
-      label: Medical Conditions
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: menstrual_cycles
-      label: Menstrual Cycles
-      hint: null
+      name: cycle_regularity
+      label: Menstrual Cycle Regularity
+      hint: Choose the option that best describes your typical menstrual cycle over the last few months.
       type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Not Applicable
+      - Regular
+      - Irregular
+      - Absent
+      - Not applicable
       required: true
-    - id: 9
+    - id: 6
+      name: symptoms
+      label: Symptoms
+      hint: Select all symptoms you have experienced recently.
+      type: select_multiple
+      options:
+      - Irregular periods
+      - Acne
+      - Excess hair growth
+      - Hair loss
+      - Fatigue
+      - Mood changes
+      - Weight gain
+      - Other
+      required: true
+    - id: 7
       name: menstrual_pain
-      label: Menstrual Pain
-      hint: null
-      type: select_multiple
+      label: Do You Experience Severe Menstrual Pain?
+      hint: Select 'Yes' if your periods are often painful enough to affect your daily activities.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
-    - id: 10
+    - id: 8
       name: pelvic_pressure
-      label: Pelvic Pressure
-      hint: null
-      type: select_multiple
+      label: Do You Experience Pelvic Pressure or Discomfort?
+      hint: Select 'Yes' if you have noticed ongoing pressure or discomfort in your pelvic area.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: true
-    - id: 11
-      name: fatigue
-      label: Fatigue
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 12
-      name: mood_changes
-      label: Mood Changes
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 13
-      name: hair_loss
-      label: Hair Loss
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: acne
-      label: Acne
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: weight_change
-      label: Weight Change
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: skin_issues
-      label: Skin Issues
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 17
-      name: hair_growth
-      label: Hair Growth
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 18
-      name: hair_thickness
-      label: Hair Thickness
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 19
-      name: skin_color
-      label: Skin Color
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 20
-      name: hair_loss
-      label: Hair Loss
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 21
-      name: acne
-      label: Acne
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 22
-      name: thyroid
-      label: Thyroid
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 23
-      name: polycystic_ovary
-      label: Polycystic Ovary
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 24
-      name: polycystic_ovary_surgery
-      label: Polycystic Ovary Surgery
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 25
-      name: polycystic_ovary_surgery_count
-      label: Polycystic Ovary Surgery Count
-      hint: null
-      type: number
+      required: false
+    - id: 9
+      name: other_symptoms
+      label: Other Symptoms
+      hint: Describe any other symptoms you have noticed that are not listed above.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: family_history
+      label: Family History
+      hint: Describe any family history of PCOS, diabetes, or other hormone-related conditions.
+      type: text
       options: []
       required: true
+    - id: 11
+      name: medical_history
+      label: Medical History
+      hint: List any previous or current medical conditions, illnesses, or surgeries.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: current_medications
+      label: Current Medications
+      hint: List any prescription or over-the-counter medications, supplements, or contraceptives you are taking.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: allergies
+      label: Allergies
+      hint: List any allergies you have, including allergies to medications.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: thyroid_or_diabetes
+      label: Have You Been Told You Have Thyroid Problems or Diabetes?
+      hint: Choose the option that best describes your history.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 15
+      name: pregnancy_possible
+      label: Could You Be Pregnant?
+      hint: Choose the option that applies, so your clinician can interpret your responses safely.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not applicable
+      required: true
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else you would like your clinician to know before your appointment.
+      type: text
+      options: []
+      required: false

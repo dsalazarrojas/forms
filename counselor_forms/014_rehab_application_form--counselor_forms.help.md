@@ -1,113 +1,38 @@
-# rehab_application_form - Help Guide
+# Rehabilitation Program Application Form - Help Guide
+
 ## Purpose
-The rehab_application_form is designed to gather information from patients, including their details, medical history, treatment plans, and contact information. This form helps healthcare professionals collect relevant data to provide effective treatment and ensure patient care.
+
+This application starts the admissions process for a rehabilitation program by collecting who you are, how to reach you, your medical background, and what you want to achieve. It is completed by the person applying for the program - or by a family member or case manager helping them - and is reviewed by the program's admissions team. It gathers identity and contact details, an emergency contact, medical history and current medications, treatment goals, insurance information, and a signed statement that the answers are accurate.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in your personal details, including your name, contact information, and any relevant medical history.
-2. Select your treatment plan and treatment start date.
-3. Provide your contact information, including your address and preferred contact method.
-4. Answer any additional questions regarding your treatment goals, medical information, and discharge plans.
-5. Review and submit the form once you have completed all the required fields.
+1. Enter your full legal name, date of birth, and today's date.
+2. Add the phone number and email where you can be reached, plus your home address if you have it handy.
+3. Name the person to contact in an emergency, and mention any doctor or counselor who referred you.
+4. Summarize your medical history, current medications, and any earlier rehabilitation programs.
+5. Describe your treatment goals in your own words and give a realistic preferred start date.
+6. Fill in insurance details (or "self-pay"), your preferred location, and anything else staff should know.
+7. Choose how you consent to be contacted, type your full name to sign, and submit.
 
 ## Field-by-Field Explanation
-### 1. **Patient Details** (`patient_details`)
-* A brief description of the patient's personal details.
-* (No additional explanation needed, as it's a generic text field.)
 
-### 2. **Application Date** (`application_date`)
-* The date when you submitted this application.
-* (No specific explanation needed, as it's automatically populated.)
+*   **Applicant Full Name / Date of Birth / Application Date**: Identifies you and dates the request.
+*   **Phone Number / Email Address**: Required so admissions can respond; check both regularly after submitting.
+*   **Home Address**: Optional at this stage but useful for scheduling and mailings.
+*   **Emergency Contact Name and Number**: The person staff would call in an urgent situation involving you.
+*   **Referring Professional**: Who sent you to the program, if anyone.
+*   **Medical History**: Conditions, injuries, surgeries, and allergies the clinical team needs before admission decisions.
+*   **Current Medications**: Everything you take now, with doses.
+*   **Previous Rehabilitation Episodes**: Earlier programs and how they went, so staff can plan appropriate care.
+*   **Treatment Goals**: What success looks like for you personally.
+*   **Preferred Start Date**: When you could begin if accepted.
+*   **Insurance Details**: How the stay might be paid; "self-pay" is a valid answer.
+*   **Preferred Program Location**: Which site you are applying to.
+*   **Additional Notes**: Accessibility needs, transport constraints, or other context.
+*   **Contact Consent**: Your instructions for how staff may contact you about this application.
+*   **Applicant Typed Signature**: Your signed confirmation that the information is accurate.
+*   **Office Use - Application Status / Follow-Up Date**: Internal tracking fields; leave them blank.
 
-### 3. **Intake Form** (`intake_form`)
-* A text field to provide any additional information about your medical history.
-* Please keep your answer brief and focused on your medical history.
+## Before Publishing
 
-### 4. **Medical History** (`medical_history`)
-* A numeric field to provide a numerical value representing your medical history.
-* Please ensure the value entered is accurate and relevant to your condition.
-
-### 5. **Contact Info** (`contact_info`)
-* A text field to provide your contact information.
-* Please enter your name, phone number, and email address to ensure we can reach you effectively.
-
-### 6. **Treatment Plan** (`treatment_plan`)
-* A select-one field to indicate whether you have a treatment plan in place.
-* Please select 'Yes' if you have a treatment plan, and 'No' otherwise.
-
-### 7. **Treatment Start Date** (`treatment_start_date`)
-* The date when your treatment started.
-* (No specific explanation needed, as it's automatically populated.)
-
-### 8. **Treatment End Date** (`treatment_end_date`)
-* The date when your treatment ended.
-* (No specific explanation needed, as it's automatically populated.)
-
-### 9. **Follow Up Date** (`follow_up_date`)
-* The date for your follow-up appointment.
-* (No specific explanation needed, as it's automatically populated.)
-
-### 10. **Notes** (`notes`)
-* A text field to provide any additional information.
-* Please keep your answer brief and focused on your condition.
-
-### 11. **Contact Person** (`contact_person`)
-* A text field to provide the name and contact information of the person who referred you.
-* Please ensure you enter accurate contact information for your referring person.
-
-### 12. **Rehab Center Address** (`rehab_center_address`)
-* A text field to provide the address of the rehab center.
-* Please enter the address accurately, as it will be used for future appointments.
-
-### 13. **Contact Info 2** (`contact_info_2`)
-* A text field to provide your contact information.
-* Please enter your phone number and email address for future communication.
-
-### 14. **Medical History 2** (`medical_history_2`)
-* A text field to provide any additional medical information.
-* Please keep your answer brief and focused on your medical history.
-
-### 15. **Rehab Center Info** (`rehab_center_info`)
-* A text field to provide any additional information about the rehab center.
-* Please keep your answer brief and focused on the rehab center.
-
-### 16. **Treatment Goals** (`treatment_goals`)
-* A text field to provide your treatment goals.
-* Please be specific and focused on your treatment objectives.
-
-### 17. **Patient Status Update** (`patient_status_update`)
-* A text field to provide an update on your patient status.
-* Please keep your answer brief and focused on your current status.
-
-### 18. **Discharge Date** (`discharge_date`)
-* The date when you were discharged from the rehab center.
-* (No specific explanation needed, as it's automatically populated.)
-
-### 19. **Contact Info 3** (`contact_info_3`)
-* A text field to provide your contact information.
-* Please enter your phone number and email address for future communication.
-
-### 20. **Medical Info** (`medical_info`)
-* A text field to provide any additional medical information.
-* Please keep your answer brief and focused on your medical information.
-
-### 21. **Discharge Info** (`discharge_info`)
-* A text field to provide any additional information about your discharge.
-* Please keep your answer brief and focused on your discharge.
-
-### 22. **Contact** (`contact`)
-* A text field to provide any additional contact information.
-* Please enter your phone number and email address for future communication.
-
-### 23. **Treatment Outcome** (`treatment_outcome`)
-* A select-one field to indicate the outcome of your treatment.
-* Please select 'Yes' if you achieved the desired outcome, and 'No' otherwise.
-
-### 24. **Contact Info 4** (`contact_info_4`)
-* A text field to provide your contact information.
-* Please enter your phone number and email address for future communication.
-
-### 25. **Notes 2** (`notes_2`)
-* A text field to provide any additional information.
-* Please keep your answer brief and focused on your condition.
+Submitting this form is not admission: acceptance decisions are made by licensed clinical staff after review, and nothing here provides medical advice or guarantees a place in the program. Medical details collected are sensitive health information - publish only alongside a privacy notice stating who reviews submissions, how long records are kept, and how they are protected, and confirm your handling practices with qualified counsel rather than claiming compliance with any specific regulation. State expected review timelines and what happens next (assessment call, documents needed) so applicants are not left waiting in silence. If your program serves people in crisis, publish crisis-line and emergency contacts next to this form, since an application form is never the right channel for urgent help.

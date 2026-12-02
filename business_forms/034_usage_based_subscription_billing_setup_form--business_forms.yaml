@@ -4,226 +4,139 @@ inputSchema:
     title: Usage Based Subscription Billing Setup Form
     pages:
     - id: 1
-      name: plan_id
-      label: plan id
-      hint: null
-      type: number
+      name: customer_name
+      label: Customer Name
+      hint: Name of the customer account this billing setup is for.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: billing_type
-      label: billing type
-      hint: null
-      type: select_one
-      options:
-      - Plan
-      - Usage
-      - Metered
+      name: account_number
+      label: Account Number
+      hint: The customer's account number in your system.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: plan_type
-      label: plan type
-      hint: null
-      type: select_one
-      options:
-      - One-Off
-      - Subscription
-      - Recurring
+      name: plan_name
+      label: Plan Name
+      hint: Name of the subscription plan the customer is on.
+      type: text
+      options: []
       required: true
     - id: 4
-      name: usage_plan_price
-      label: usage plan price
-      hint: null
+      name: plan_id
+      label: Plan ID
+      hint: Internal identifier of the plan, if your system uses one.
       type: number
       options: []
       required: false
     - id: 5
-      name: billing_frequency
-      label: billing frequency
-      hint: null
+      name: billing_type
+      label: Billing Type
+      hint: Select how this account will be billed.
+      type: select_one
+      options:
+      - Plan-Based
+      - Usage-Based (Metered)
+      - Hybrid
+      required: true
+    - id: 6
+      name: usage_metric
+      label: Usage Metric
+      hint: Select what the customer's usage is measured by.
+      type: select_one
+      options:
+      - API Calls
+      - Data Stored (GB)
+      - Seats / Users
+      - Messages Sent
+      - Other
+      required: true
+    - id: 7
+      name: unit_price
+      label: Price Per Unit
+      hint: The rate charged per unit of usage, before any volume discounts.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: billing_interval
-      label: billing interval
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: payment_frequency
-      label: payment frequency
-      hint: null
-      type: select_one
-      options:
-      - Monthly
-      - Annually
-      - Quarterly
       required: true
     - id: 8
-      name: payment_term
-      label: payment term
-      hint: null
+      name: billing_frequency
+      label: Billing Frequency
+      hint: How often the customer is billed.
       type: select_one
       options:
       - Monthly
-      - Annually
       - Quarterly
+      - Annually
       required: true
     - id: 9
-      name: payment_due_date
-      label: payment due date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 10
-      name: payment_gateway
-      label: payment gateway
-      hint: null
-      type: select_one
-      options:
-      - Stripe
-      - PayPal
-      - Authorize
-      required: true
-    - id: 11
-      name: internal_reference
-      label: internal reference
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: internal_status
-      label: internal status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Cancelled
-      required: true
-    - id: 13
-      name: account_id
-      label: account id
-      hint: null
-      type: select_one
-      options:
-      - Primary
-      - Secondary
-      - Tertiary
-      required: true
-    - id: 14
-      name: account_number
-      label: account number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: usage_based_calculation
-      label: usage based calculation
-      hint: null
-      type: select_one
-      options:
-      - Total
-      - Per-Unit
-      required: true
-    - id: 16
-      name: usage_based_calculation_1
-      label: usage based calculation 1
-      hint: null
-      type: select_one
-      options:
-      - Total
-      - Per-Unit
-      required: true
-    - id: 17
-      name: usage_based_calculation_2
-      label: usage based calculation 2
-      hint: null
-      type: select_one
-      options:
-      - Total
-      - Per-Unit
-      required: true
-    - id: 18
       name: billing_currency
-      label: billing currency
-      hint: null
+      label: Billing Currency
+      hint: The currency used for invoices.
       type: select_one
       options:
       - USD
       - EUR
-      - JPY
+      - GBP
+      - CAD
       required: true
-    - id: 19
-      name: billing_frequency
-      label: billing frequency
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: billing_period
-      label: billing period
-      hint: null
+    - id: 10
+      name: payment_gateway
+      label: Payment Gateway
+      hint: The gateway used to charge the customer.
       type: select_one
       options:
-      - Monthly
-      - Annually
-      - Quarterly
+      - Stripe
+      - PayPal
+      - Authorize.Net
+      - Other
       required: true
-    - id: 21
+    - id: 11
+      name: payment_due_date
+      label: Payment Due Date
+      hint: Day of the billing period when payment is due, if applicable.
+      type: date
+      options: []
+      required: false
+    - id: 12
+      name: billing_start_date
+      label: Billing Start Date
+      hint: The date this billing setup takes effect.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: usage_calculation
+      label: Usage Calculation Method
+      hint: How the usage total is turned into an invoice amount.
+      type: select_one
+      options:
+      - Total Usage
+      - Per-Unit
+      - Tiered
+      required: true
+    - id: 14
+      name: internal_reference
+      label: Internal Reference
+      hint: Optional internal reference or ticket number for this setup.
+      type: text
+      options: []
+      required: false
+    - id: 15
       name: billing_status
-      label: billing status
-      hint: null
+      label: Billing Status
+      hint: The status of the customer's billing account.
       type: select_one
       options:
       - Active
-      - Inactive
+      - Paused
       - Cancelled
       required: true
-    - id: 22
-      name: billing_type
-      label: billing type
-      hint: null
-      type: select_one
-      options:
-      - Plan
-      - Usage
-      - Metered
-      required: true
-    - id: 23
-      name: payment_terms
-      label: payment terms
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: internal_reference_1
-      label: internal reference 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: internal_status_1
-      label: internal status 1
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      - Cancelled
-      required: true
-    - id: 26
-      name: internal_reference_2
-      label: internal reference 2
-      hint: null
+    - id: 16
+      name: notes
+      label: Notes
+      hint: Any notes for the billing team about this account.
       type: text
       options: []
       required: false

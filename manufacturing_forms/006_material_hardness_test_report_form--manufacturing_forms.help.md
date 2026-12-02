@@ -1,34 +1,24 @@
-# Material Hardness Test Report Form - Help Guide
+# Material Hardness Test Report Form
 
 ## Purpose
-The Material Hardness Test Report Form is used to collect and record information about material hardness tests. This form helps to ensure consistency and accuracy in reporting test results.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form records the results of a hardness test on a manufactured material or part, so quality control can track whether a batch meets its hardness specification. A technician fills it out during inspection, identifying the sample, the test method used, the date, and the measured readings. It collects the sample ID, material, method, five readings, their average, and any notes about the test.
 
-1. Fill in the information for Testing Information on page 2.
-2. Enter the test results for each Testing Results field on pages 3-10.
-3. Review and update any additional information on Additional Information on page 4.
-4. Save your completed form.
+## Field Guide
 
-## Field-by-Field Explanation
+- **Sample ID** — The identification number or part number of the material tested. Required.
+- **Material Type** — The material tested, such as 1045 carbon steel or 6061 aluminum. Required.
+- **Test Method** — The hardness scale used, such as Rockwell, Brinell, Vickers, or Shore. Required — readings mean nothing without their scale.
+- **Test Date** — The date the test was performed. Required.
+- **Technician Name** — The person who performed the test. Required.
+- **Reading 1–3** — The first three hardness readings from the test. Required.
+- **Reading 4–5** — Additional readings if more than three were taken. Optional.
+- **Average Hardness** — The average of the readings, for comparison against the specification. Required.
+- **Result Notes** — Notes on test conditions, equipment, or whether the result met the specification. Optional.
 
-* **Material Hardness Test Report Form** (Page 1): This page is a placeholder for the form title.
-* **Testing Information** (Page 2): Enter the details of the testing process, including any relevant notes or conditions.
-* **Testing Results 1** (Page 3): Enter the test result for this specific test.
-* **Testing Results 2** (Page 4): Enter the test result for this specific test.
-* **Testing Results 3** (Page 5): Enter the test result for this specific test.
-* **Testing Results 4** (Page 6): Enter the test result for this specific test.
-* **Testing Results 5** (Page 7): Enter the test result for this specific test.
-* **Testing Results 6** (Page 8): Enter the test result for this specific test.
-* **Testing Results 7** (Page 9): Enter the test result for this specific test.
-* **Testing Results 8** (Page 10): Enter the test result for this specific test.
-* **Material Hardness Test Report Form 2** (Page 11): This page is a placeholder for additional information.
-* **Material Hardness Test Report Form 3** (Page 12): This page is a placeholder for additional information.
-* **Material Hardness Test Report Form 4** (Page 13): This page is a placeholder for additional information.
-* **Material Hardness Test Report Form 5** (Page 14): This page is a placeholder for additional information.
-* **Material Hardness Test Report Form 6** (Page 15): This page is a placeholder for additional information.
-* **Material Hardness Test Report Form 7** (Page 16): This page is a placeholder for additional information.
-* **Material Hardness Test Report Form 8** (Page 17): This page is a placeholder for additional information.
-* **Material Hardness Test Report Form 9** (Page 18): This page is a placeholder for additional information.
-* **Material Hardness Test Report Form 10** (Page 19): This page is a placeholder for additional information.
+## Before Publishing
+
+- Confirm the **Test Method** options match the hardness scales your lab actually uses.
+- Adjust the **Required** settings on the readings to match your QC procedure (for example, some procedures always take five readings).
+- This form records results for internal quality control; it does not certify compliance with any external material standard unless you attach that standard's requirements.
+- Remind technicians to record the same scale for every reading, since hardness scales are not directly comparable.

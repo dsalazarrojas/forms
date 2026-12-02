@@ -4,152 +4,106 @@ inputSchema:
     title: Restaurant POS System Feedback Poll
     pages:
     - id: 1
-      name: location
-      label: What is the location of your store?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 2
-      name: role
-      label: What is your role in the store?
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 3
-      name: feedback
-      label: What is your feedback on POS performance?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: date_time
-      label: Date and Time
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: rating
-      label: How would you rate your overall experience?
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      required: false
-    - id: 6
-      name: note
-      label: Additional Comments
-      hint: null
+      name: form_header
+      label: Restaurant POS Feedback
+      hint: Share your experience with the restaurant POS system so we can improve it.
       type: note
       options: []
       required: false
-    - id: 7
+    - id: 2
+      name: name
+      label: Your Name
+      hint: Optional. Your name, if you are happy to be identified.
+      type: text
+      options: []
+      required: false
+    - id: 3
       name: email
-      label: Contact E-mail
-      hint: null
+      label: Contact Email
+      hint: Optional. Email address, used only to follow up on your feedback.
       type: email
       options: []
       required: false
-    - id: 8
+    - id: 4
       name: phone
       label: Contact Phone
-      hint: null
+      hint: Optional. Phone number, used only to follow up on your feedback.
       type: text
       options: []
       required: false
-    - id: 9
-      name: category
-      label: Which of the following categories do you belong to?
-      hint: null
-      type: select_multiple
-      options:
-      - category1
-      - category2
-      - category3
-      required: false
-    - id: 10
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: role
-      label: Role
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
+    - id: 5
       name: store
-      label: Store
-      hint: null
+      label: Store Name
+      hint: The name of the store where you work.
       type: text
       options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 6
       name: location
-      label: Location
-      hint: null
+      label: Store Location
+      hint: Optional. The store's city or address, if you manage more than one location.
       type: text
       options: []
       required: false
-    - id: 16
-      name: experience
-      label: How long do you have experience with our POS system?
-      hint: null
+    - id: 7
+      name: role
+      label: Your Role
+      hint: Your main role in the store.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - Cashier
+      - Server
+      - Kitchen Staff
+      - Manager
+      - Owner
+      - Other
+      required: true
+    - id: 8
+      name: experience
+      label: How Long Have You Used the POS System?
+      hint: Optional. How long you have been working with the system.
+      type: select_one
+      options:
+      - Less Than 1 Month
+      - 1-6 Months
+      - 6-12 Months
+      - More Than 1 Year
       required: false
-    - id: 17
-      name: comments
-      label: Comments
-      hint: null
+    - id: 9
+      name: rating
+      label: Overall Rating
+      hint: Rate your overall experience with the POS system.
+      type: select_one
+      options:
+      - 1 - Very Poor
+      - 2 - Poor
+      - 3 - Fair
+      - 4 - Good
+      - 5 - Excellent
+      required: true
+    - id: 10
+      name: feedback
+      label: POS Performance Feedback
+      hint: What has worked well and what issues have you run into?
       type: text
       options: []
-      required: false
-    - id: 18
-      name: rating2
-      label: How would you rate our POS system?
-      hint: null
+      required: true
+    - id: 11
+      name: category
+      label: Issues Experienced
+      hint: Optional. Select the types of problems you have come across.
       type: select_multiple
       options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
+      - Payment Errors
+      - Slow Checkout
+      - Print Failures
+      - Inventory Sync
+      - Other
+      required: false
+    - id: 12
+      name: comments
+      label: Additional Comments
+      hint: Optional. Anything else you would like the operations team to know.
+      type: text
+      options: []
       required: false

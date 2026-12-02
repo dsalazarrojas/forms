@@ -1,19 +1,19 @@
 inputSchema:
   type: object
   properties:
-    title: sop_maturity_survey
+    title: Standard Operating Procedure Maturity Survey
     pages:
     - id: 1
       name: introduction
-      label: Introduction
-      hint: null
+      label: About This Survey
+      hint: This survey benchmarks how mature your team's standard operating procedures (SOPs) are — review habits, communication, documentation, and adherence. It takes about ten minutes and should be completed by the person responsible for SOPs in your team.
       type: note
       options: []
       required: false
     - id: 2
       name: review_cadence
-      label: Review Cadence
-      hint: null
+      label: How Often Is Your SOP Library Reviewed As A Whole?
+      hint: Cadence for reviewing the entire SOP library, not individual documents.
       type: select_one
       options:
       - Monthly
@@ -24,8 +24,8 @@ inputSchema:
       required: true
     - id: 3
       name: communication
-      label: Communication
-      hint: null
+      label: Which Channels Do You Use To Announce SOP Updates?
+      hint: Select every channel used to tell staff that an SOP has changed.
       type: select_multiple
       options:
       - Email
@@ -37,8 +37,8 @@ inputSchema:
       required: false
     - id: 4
       name: adherence_trends
-      label: Adherence Trends
-      hint: null
+      label: How Is Adherence To SOPs Trending?
+      hint: Your best judgment of whether staff follow the current SOPs more, less, or about the same as one year ago.
       type: select_one
       options:
       - Increasing
@@ -47,8 +47,8 @@ inputSchema:
       required: false
     - id: 5
       name: review_process
-      label: Review Process
-      hint: null
+      label: What Kind Of Review Process Is In Place?
+      hint: Formal means scheduled reviews with named owners and sign-off; informal means reviews happen when someone raises them.
       type: select_one
       options:
       - Formal
@@ -57,8 +57,8 @@ inputSchema:
       required: false
     - id: 6
       name: review_documentation
-      label: Review Documentation
-      hint: null
+      label: How Are Reviews Documented?
+      hint: Formal means dated review records are kept for each SOP; informal means notes exist but not consistently.
       type: select_one
       options:
       - Formal
@@ -67,15 +67,15 @@ inputSchema:
       required: false
     - id: 7
       name: sop_maturity_index
-      label: SOP Maturity Index
-      hint: null
+      label: SOP Maturity Index Score
+      hint: Your team's current score on your organization's maturity index, for example 3 on a 1-to-5 scale.
       type: number
       options: []
       required: true
     - id: 8
       name: review_frequency
-      label: Review Frequency
-      hint: null
+      label: How Often Are Individual SOPs Reviewed?
+      hint: Typical interval between reviews of a single SOP document.
       type: select_one
       options:
       - Monthly
@@ -86,8 +86,8 @@ inputSchema:
       required: false
     - id: 9
       name: communication_channels
-      label: Communication Channels
-      hint: null
+      label: Which Channels Communicate Review Outcomes And Schedules?
+      hint: Select every channel used to share review results and upcoming review dates.
       type: select_multiple
       options:
       - Email
@@ -99,71 +99,71 @@ inputSchema:
       required: false
     - id: 10
       name: adherence_trends_description
-      label: Adherence Trends Description
-      hint: null
+      label: Adherence Trends - Additional Detail
+      hint: Optional. Explain what is driving the trend, such as new training or higher staff turnover.
       type: text
       options: []
       required: false
     - id: 11
       name: review_process_description
-      label: Review Process Description
-      hint: null
+      label: Review Process - Additional Detail
+      hint: Optional. Describe who runs reviews and how they are triggered.
       type: text
       options: []
       required: false
     - id: 12
       name: review_documentation_description
-      label: Review Documentation Description
-      hint: null
+      label: Review Documentation - Additional Detail
+      hint: Optional. Say where review records are kept and who can access them.
       type: text
       options: []
       required: false
     - id: 13
       name: sop_maturity_index_description
-      label: SOP Maturity Index Description
-      hint: null
+      label: SOP Maturity Index - Additional Detail
+      hint: Optional. Explain how the score was calculated or what the level means in your organization.
       type: text
       options: []
       required: false
     - id: 14
       name: review_frequency_description
-      label: Review Frequency Description
-      hint: null
+      label: Individual Review Frequency - Additional Detail
+      hint: Optional. Note exceptions, such as critical SOPs reviewed more often than the rest.
       type: text
       options: []
       required: false
     - id: 15
       name: communication_channels_description
-      label: Communication Channels Description
-      hint: null
+      label: Outcome Communication - Additional Detail
+      hint: Optional. Describe how well each selected channel works in practice.
       type: text
       options: []
       required: false
     - id: 16
       name: review_cadence_description
-      label: Review Cadence Description
-      hint: null
+      label: Program Review Cadence - Additional Detail
+      hint: Optional. Explain why this cadence was chosen or what delays it.
       type: text
       options: []
       required: false
     - id: 17
       name: review_cycle
-      label: Review Cycle
-      hint: null
+      label: Completed Review Cycles In The Last 12 Months
+      hint: Count each full pass over your SOP library as one cycle, for example 4 if you complete quarterly passes.
       type: number
       options: []
       required: true
     - id: 18
       name: review_cycle_description
-      label: Review Cycle Description
-      hint: null
+      label: Review Cycles - Additional Detail
+      hint: Optional. Mention any cycles that were skipped or partially completed and why.
       type: text
       options: []
       required: false
     - id: 19
       name: review_cycle_frequency
-      label: Review Cycle Frequency
-      hint: null
+      label: How Often Does Your Team Plan To Run A Full Assessment Cycle?
+      hint: Target cadence for complete assessments like this survey, which may differ from today's actual pace.
       type: select_one
       options:
       - Monthly
@@ -174,43 +174,43 @@ inputSchema:
       required: false
     - id: 20
       name: cycle_duration
-      label: Cycle Duration
-      hint: null
+      label: Average Days Per Full Review Cycle
+      hint: Typical number of days from starting a full review pass to closing it out.
       type: number
       options: []
       required: false
     - id: 21
       name: cycle_duration_description
-      label: Cycle Duration Description
-      hint: null
+      label: Cycle Duration - Additional Detail
+      hint: Optional. Note what typically slows the cycle down, such as approval bottlenecks.
       type: text
       options: []
       required: false
     - id: 22
       name: total_sop_count
-      label: Total SOP Count
-      hint: null
+      label: Total SOPs In Your Library
+      hint: Every SOP document your team owns, active or not.
       type: number
       options: []
       required: false
     - id: 23
       name: active_sop_count
-      label: Active SOP Count
-      hint: null
+      label: Active SOPs Currently In Use
+      hint: SOPs staff are expected to follow today.
       type: number
       options: []
       required: false
     - id: 24
       name: inactive_sop_count
-      label: Inactive SOP Count
-      hint: null
+      label: Inactive Or Retired SOPs
+      hint: SOPs no longer in use but still kept for reference or audit history.
       type: number
       options: []
       required: false
     - id: 25
       name: total_pages
-      label: Total Pages
-      hint: null
+      label: Total Pages Of SOP Documentation
+      hint: Approximate page count across your whole SOP library; estimate if exact count is unavailable.
       type: number
       options: []
       required: false

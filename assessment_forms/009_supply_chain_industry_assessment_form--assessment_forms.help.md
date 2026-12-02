@@ -1,33 +1,31 @@
-# supply_chain_industry_assessment_form - Help Guide
+# Supply Chain Industry Assessment Form - Help Guide
+
 ## Purpose
-The supply chain industry assessment form is designed to collect information about a specific business or company's supply chain practices and operations. It is used to evaluate the industry's overall assessment.
+
+This form captures a structured snapshot of a company's supply chain posture for benchmarking or advisory purposes. It is used by assessors, consultants, or internal operations teams to record company context, supply chain maturity, and current challenges. The data helps prioritize follow-up recommendations and compare maturity across sites or sectors.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Fill in the required fields, marked with an *.
-2. Provide the business name, location, and contact information (name, phone number, and email).
-3. Select the industry sector and type (Yes/No) as it relates to the supply chain.
-4. Choose the industry type (Yes/No) that applies to the company.
-5. Enter the company size (Yes/No) based on the number of employees.
-6. Add any additional comments or notes about the assessment.
+1. Enter the company name, primary operating location, and assessment date.
+2. Select the primary industry sector and describe the company in a sentence or two if helpful.
+3. Enter the supply chain contact person and their email and phone.
+4. Choose the company size, supply chain maturity level, and any key challenges that apply, then add assessor comments.
 
 ## Field-by-Field Explanation
-* **supply_chain_industry_assessment** (`supply_chain_industry_assessment`, text, required): Enter a brief description of the company's supply chain practices and operations.
-* **business_name** (`business_name`, text, required): Enter the name of the company being assessed.
-* **supply_chain_industry_sector** (`supply_chain_industry_sector`, select_one, required): Select "Yes" if the company's primary industry sector is related to the supply chain, otherwise select "No".
-* **location** (`location`, text, required): Enter the location of the company's operations, including the country, state or province, and city.
-* **assessment_date** (`assessment_date`, date, required): Enter the date of the assessment.
-* **contact_person** (`contact_person`, text, required): Enter the name of the contact person responsible for the assessment.
-* **contact_phone** (`contact_phone`, text, required): Enter the phone number of the contact person.
-* **contact_email** (`contact_email`, email, optional): Enter the email address of the contact person (leave blank if not applicable).
-* **industry_type** (`industry_type`, select_multiple, required): Select "Yes" if the company's operations are related to the industry, otherwise select "No".
-* **company_description** (`company_description`, text, optional): Enter a brief description of the company and its operations.
-* **company_size** (`company_size`, select_one, required): Select "Yes" if the company has a size that is applicable for the industry.
-* **assessment_comments** (`assessment_comments`, text, optional): Enter any comments or notes about the assessment.
-* **notes** (`notes`, note, optional): Add any additional information or notes about the form (e.g. any issues or concerns). 
 
-## Tips
-* Make sure to fill out all required fields before submitting the form.
-* Double-check the information you enter, as accuracy is important for a thorough assessment.
-* If you have any questions or concerns about the form, please contact the relevant authorities.
+* **Company Name** (text, required): Legal or trading name of the company being assessed.
+* **Primary Industry Sector** (select_one, required): Manufacturing, Retail and Distribution, Food and Beverage, Pharmaceuticals and Healthcare, Electronics and Technology, Automotive, or Other.
+* **Primary Operating Location** (text, required): City and country of the main facility or headquarters.
+* **Assessment Date** (date, required): Date the assessment is conducted.
+* **Contact Person Name** (text, required): Person responsible for supply chain operations at the site.
+* **Contact Email** (email, required): Email address of the contact person.
+* **Contact Phone** (text, optional): Phone number for follow-up.
+* **Brief Company Description** (text, optional): One or two sentences on what the company produces or distributes.
+* **Company Size** (select_one, required): Fewer Than 50 through More Than 1,000 Employees.
+* **Supply Chain Maturity** (select_one, required): Ad Hoc through Optimized.
+* **Key Supply Chain Challenges** (select_multiple, optional): Supplier Reliability, Transportation Costs, Inventory Management, Demand Forecasting, Regulatory/Customs, Technology/Visibility.
+* **Assessor Comments** (text, optional): Observations, risks, or recommendations.
+
+## Before publishing
+
+This is a self-reported maturity snapshot, not an audit against any supply chain standard such as ISO 28000 or SCOR, and it does not certify compliance or readiness. Verify that contact details are collected with consent and stored according to your privacy policy, especially if the assessment is conducted across borders. Tailor the sector list and challenge options to the industries you actually serve so respondents are not forced into an ill-fitting "Other." If results will be shared as a benchmark, explain the methodology and the limits of self-assessment to readers.

@@ -1,81 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: st_patrick_s_day_pub_crawl_sign_up_form
+    title: St. Patrick's Day Pub Crawl Sign-Up
     pages:
     - id: 1
-      name: start_time
-      label: start_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 2
       name: participant_name
-      label: participant_name
-      hint: null
+      label: Full Name
+      hint: Enter the name of the person registering for the pub crawl.
       type: text
       options: []
-      required: false
-    - id: 3
+      required: true
+    - id: 2
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Enter your email so we can send your confirmation and event updates.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone_number
+      label: Phone Number
+      hint: Enter a phone number we can use to reach you on the day of the event.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone_number
-      label: phone_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: select_one
-      label: select_one
-      hint: null
+      name: age_confirmation
+      label: Age Confirmation
+      hint: Confirm you are at least 21 years old, as each venue requires ID at check-in.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Yes, I am 21 or older
+      - No, I am under 21
+      required: true
+    - id: 5
+      name: number_of_guests
+      label: Number of Guests
+      hint: Enter the total number of people in your group, including yourself.
+      type: number
+      options: []
       required: true
     - id: 6
-      name: select_multiple
-      label: select_multiple
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 7
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: participant_name
-      label: participant_name
-      hint: null
+      name: guest_names
+      label: Guest Names
+      hint: List the names of the guests joining you so staff can check the whole group in.
       type: text
       options: []
       required: false
+    - id: 7
+      name: start_location
+      label: Starting Location
+      hint: Enter the first pub or meeting point where your group plans to start.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: start_time
+      label: Preferred Start Time
+      hint: Select the time your group would like to begin the crawl.
+      type: select_one
+      options:
+      - 5:00 PM
+      - 6:00 PM
+      - 7:00 PM
+      - 8:00 PM
+      required: true
     - id: 9
-      name: note
-      label: note
-      hint: null
-      type: note
+      name: dietary_requirements
+      label: Dietary Requirements
+      hint: Note any dietary needs so we can alert the venues that serve food on the route.
+      type: text
       options: []
       required: false
     - id: 10
-      name: participant_number
-      label: participant_number
-      hint: null
-      type: number
+      name: t_shirt_size
+      label: T-Shirt Size
+      hint: Select your size if the event includes a commemorative t-shirt.
+      type: select_one
+      options:
+      - S
+      - M
+      - L
+      - XL
+      - XXL
+      required: false
+    - id: 11
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone we can contact in an emergency.
+      type: text
       options: []
       required: false
+    - id: 12
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number for your emergency contact.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: photo_consent
+      label: Photo Consent
+      hint: Tell us whether we may include you in photos taken during the event.
+      type: select_one
+      options:
+      - Yes, I consent to event photos
+      - No, please do not include me in photos
+      required: true
+    - id: 14
+      name: responsible_behavior_acknowledgment
+      label: Responsible Behavior Acknowledgment
+      hint: Confirm you understand that each guest is responsible for their own conduct and drinking during the event.
+      type: select_one
+      options:
+      - I agree
+      - I do not agree
+      required: true

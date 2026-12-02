@@ -1,19 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: mah_jongg_participation_survey
+    title: "Mah Jongg Participation Survey"
     pages:
     - id: 1
       name: player_name
       label: Player Name
-      hint: null
+      hint: Enter your name so the club can follow up if needed.
       type: text
       options: []
       required: true
     - id: 2
+      name: email
+      label: Email Address
+      hint: Only if you would like the club to contact you about upcoming games.
+      type: email
+      options: []
+      required: false
+    - id: 3
       name: club_name
-      label: What is your club?
-      hint: null
+      label: Which club do you play with?
+      hint: Choose your mah jongg club from the list, if you belong to one.
       type: select_one
       options:
       - Jubilee
@@ -21,185 +28,74 @@ inputSchema:
       - Jazz
       - Java
       - Jam
-      - Jammin'Jazz
-      required: false
-    - id: 3
-      name: event_type
-      label: Event Type
-      hint: null
-      type: select_one
-      options:
-      - Mah Jongg
-      - Other
+      - Jammin' Jazz
       required: false
     - id: 4
-      name: feedback
-      label: Feedback
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: event_type
+      label: What kind of event did you attend?
+      hint: Pick the option that best describes the event you took part in.
+      type: select_one
+      options:
+      - Mah Jongg Tournament
+      - Social Mah Jongg Game
+      - Club Meeting
+      - Other
+      required: true
     - id: 5
       name: event_date
       label: Event Date
-      hint: null
+      hint: Enter the date of the event if you remember it.
       type: date
       options: []
       required: false
     - id: 6
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: attended
-      label: Attended
-      hint: null
+      label: Did you attend this event?
+      hint: Let the club know whether you were present.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      - Not Sure
+      required: true
+    - id: 7
+      name: attended_count
+      label: How many players attended?
+      hint: Roughly how many people were at the event, if you know.
+      type: number
+      options: []
+      required: false
+    - id: 8
+      name: player_feedback
+      label: How was your experience?
+      hint: Choose the answer that best matches how you felt.
+      type: select_multiple
+      options:
+      - Enjoyed it
+      - It was okay
+      - Did not enjoy it
+      required: true
+    - id: 9
+      name: event_preferences
+      label: What would make future events more fun?
+      hint: Select everything you would like to see more of.
+      type: select_multiple
+      options:
+      - Easy going
+      - Competitive
+      - Social time
+      - Learn new variations
       required: false
     - id: 10
-      name: attended_other
-      label: Attended Other
-      hint: null
-      type: select_one
-      options:
-      - Other - Specify
-      - Not Applicable
-      required: false
-    - id: 11
-      name: attended_count
-      label: How many attended
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: comments
-      label: Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 14
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: player_feedback
-      label: Player Feedback
-      hint: null
-      type: select_multiple
-      options:
-      - I had fun
-      - I did not have fun
-      - I had some fun
-      required: false
-    - id: 16
-      name: event_preferences
-      label: Event Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Easy going
-      - Challenging
-      - Easy
-      - Fun
-      required: false
-    - id: 17
-      name: club_preferences
-      label: Club Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Easy going
-      - Challenging
-      - Easy
-      - Fun
-      required: false
-    - id: 18
-      name: host_preferences
-      label: Host Preferences
-      hint: null
-      type: select_multiple
-      options:
-      - Easy going
-      - Challenging
-      - Easy
-      - Fun
-      required: false
-    - id: 19
-      name: other_preferences
-      label: Other
-      hint: null
-      type: select_multiple
-      options:
-      - Easy going
-      - Challenging
-      - Easy
-      - Fun
-      required: false
-    - id: 20
-      name: attended_count
-      label: How many attended
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 21
-      name: player_comments
-      label: Player Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: event_host
-      label: Event Host
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: event_coordinators
-      label: Event Coordinators
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: event_suggestions
       label: Event Suggestions
-      hint: null
+      hint: Share any ideas for games, formats, or venues you would enjoy.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: comments
+      label: Additional Comments
+      hint: Anything else you want the club to know about this event.
       type: text
       options: []
       required: false

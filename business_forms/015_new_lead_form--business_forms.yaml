@@ -1,194 +1,146 @@
 inputSchema:
   type: object
   properties:
-    title: new_lead_form
+    title: New Sales Lead Form
     pages:
     - id: 1
-      name: lead_details
-      label: Lead Details
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Lead's first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reference
-      label: Reference
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Lead's last name.
       type: text
       options: []
       required: true
     - id: 3
-      name: location
-      label: location
-      hint: null
+      name: email
+      label: Email Address
+      hint: Work email where sales follow-up should be sent.
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: phone
+      label: Phone Number
+      hint: Best phone number to reach the lead.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: company_name
+      label: Company Name
+      hint: Optional. The company the lead works for or represents.
       type: text
       options: []
       required: false
-    - id: 4
-      name: potential_behavior
-      label: Potential Behavior
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: prophets
-      label: Prophets
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
     - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: job_title
+      label: Job Title
+      hint: Optional. The lead's role at their company.
+      type: text
       options: []
       required: false
     - id: 7
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: country
+      label: Country or Region
+      hint: Optional. Country or region of the lead.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: lead_source
+      label: Where Did This Lead Come From?
+      hint: The channel that brought the lead to you, for reporting on which sources perform.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 8
-      name: assigned_tool_id
-      label: Assigned Tool Id
-      hint: null
-      type: number
-      options: []
+      - Website
+      - Referral
+      - Social Media
+      - Email Campaign
+      - Trade Show or Event
+      - Cold Call
+      - Other
       required: true
     - id: 9
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 10
-      name: lead_status
-      label: Lead Status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: true
-    - id: 11
-      name: lead_status_id
-      label: Lead Status Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: form_ids
-      label: Form Ids
-      hint: null
+      name: interest
+      label: What Are They Interested In?
+      hint: Select all that apply, such as a demo, pricing, consultation, or partnership.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Product Demo
+      - Pricing Quote
+      - Consultation
+      - Partnership
+      - Support
+      - Other
+      required: true
+    - id: 10
+      name: budget_range
+      label: Estimated Budget Range
+      hint: Optional. Approximate budget, if the lead has shared one.
+      type: select_one
+      options:
+      - Under $1,000
+      - $1,000 to $10,000
+      - $10,000 to $50,000
+      - More Than $50,000
+      - Not Discussed
       required: false
+    - id: 11
+      name: timeline
+      label: Purchase Timeline
+      hint: Optional. How soon the lead is looking to buy.
+      type: select_one
+      options:
+      - Immediate
+      - Within 3 Months
+      - Within 6 Months
+      - Just Exploring
+      required: false
+    - id: 12
+      name: lead_priority
+      label: Lead Priority
+      hint: How important this lead is to pursue.
+      type: select_one
+      options:
+      - High
+      - Medium
+      - Low
+      required: true
     - id: 13
-      name: form_id
-      label: Form Id
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: lead_status
+      label: Lead Status
+      hint: Where the lead stands in your sales process.
+      type: select_one
+      options:
+      - New
+      - Contacted
+      - Qualified
+      - Unqualified
+      required: true
     - id: 14
-      name: lead_source
-      label: Lead Source
-      hint: null
+      name: assigned_owner
+      label: Assigned Sales Owner
+      hint: Optional. The salesperson responsible for following up.
       type: text
       options: []
       required: false
     - id: 15
-      name: lead_type
-      label: Lead Type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: message
+      label: Message From the Lead
+      hint: Optional. What the lead said they need help with.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: customer
-      label: Customer
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Optional. Anything else the sales team should know about this lead.
       type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_id
-      label: Customer Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: contact
-      label: Contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: contact_id
-      label: Contact Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: company
-      label: Company
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: company_id
-      label: Company Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: lead_owner
-      label: Lead Owner
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: lead_owner_id
-      label: Lead Owner Id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: created_by
-      label: Created By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: created_by_id
-      label: Created By Id
-      hint: null
-      type: number
       options: []
       required: false

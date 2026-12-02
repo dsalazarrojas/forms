@@ -4,66 +4,71 @@ inputSchema:
     title: Volunteer Needs Assessment Survey
     pages:
     - id: 1
-      name: volunteer_needs_assessment_survey
+      name: volunteer_intro
       label: Volunteer Needs Assessment Survey
-      hint: null
-      type: text
+      hint: Complete this short survey so we can match you with a volunteer role that fits your availability and interests.
+      type: note
       options: []
       required: false
     - id: 2
-      name: volunteer_availability
-      label: volunteer_availability
-      hint: null
+      name: volunteer_availability_hours
+      label: Hours Available per Week
+      hint: Enter the total hours you can give to volunteering in a typical week.
       type: number
       options: []
       required: false
     - id: 3
       name: volunteer_role_interests
-      label: volunteer_role_interests
-      hint: null
+      label: Volunteer Roles of Interest
+      hint: Select every role you would be interested in taking on.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Event Support
+      - Community Outreach
+      - Fundraising
+      - Mentoring
+      - Administrative Support
       required: false
     - id: 4
       name: volunteer_support_feedback
-      label: volunteer_support_feedback
-      hint: null
+      label: What Support Do You Need?
+      hint: Optional — describe any support, training, or accommodations that would help you volunteer.
       type: text
       options: []
       required: false
     - id: 5
-      name: volunteer_support_feedback
-      label: volunteer_support_feedback
-      hint: null
+      name: availability_schedule
+      label: Schedule Preferences
+      hint: Your answers here tell us what time of day and kind of shift would suit you best.
       type: note
       options: []
       required: false
     - id: 6
-      name: volunteer_availability
-      label: volunteer_availability
-      hint: null
+      name: preferred_shift_time
+      label: Preferred Shift Time of Day
+      hint: Choose the time of day you are most often free to volunteer.
       type: time
       options: []
       required: false
     - id: 7
-      name: volunteer_needs_assessment_survey
-      label: Volunteer Needs Assessment Survey
-      hint: null
+      name: preferred_shift_type
+      label: Preferred Shift Type
+      hint: Select the kind of volunteer shift that fits you best.
       type: select_one
       options:
-      - Volunteer Needs Assessment 1
-      - Volunteer Needs Assessment 2
-      - Volunteer Needs Assessment 3
+      - Weekday
+      - Weekend
+      - Evening
       required: false
     - id: 8
       name: volunteer_training_placement
-      label: volunteer_training_placement
-      hint: null
+      label: Training Topics
+      hint: Select any training you would be interested in to build your volunteer skills.
       type: select_multiple
       options:
-      - Training 1
-      - Training 2
-      - Training 3
+      - Orientation
+      - First Aid
+      - Event Safety
+      - Fundraising Basics
+      - Public Speaking
       required: false

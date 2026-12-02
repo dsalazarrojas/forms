@@ -1,183 +1,102 @@
 inputSchema:
   type: object
   properties:
-    title: easter_basket_registration_form
+    title: Easter Basket Registration Form
     pages:
     - id: 1
-      name: school_name
-      label: School Name
-      hint: null
+      name: organization_name
+      label: Organization Name
+      hint: Enter the name of the school or non-profit organization registering for the Easter basket program.
       type: text
       options: []
       required: true
     - id: 2
-      name: student_name
-      label: Student Name
-      hint: null
+      name: organization_type
+      label: Organization Type
+      hint: Select the type of organization you represent.
+      type: select_one
+      options:
+      - School
+      - Non-Profit Organization
+      - Other
+      required: true
+    - id: 3
+      name: contact_name
+      label: Contact Name
+      hint: Enter the name of the person we should contact about this registration.
       type: text
       options: []
       required: true
-    - id: 3
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email address for the contact person.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number for the contact person.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: organization_address
+      label: Organization Address
+      hint: Enter the street address of the organization, if applicable.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: organization_city
+      label: City
+      hint: Enter the city where the organization is located.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: organization_state
+      label: State
+      hint: Enter the state or province where the organization is located.
+      type: text
+      options: []
+      required: false
+    - id: 9
+      name: organization_zip
+      label: Zip Code
+      hint: Enter the postal code for the organization.
+      type: number
+      options: []
+      required: false
+    - id: 10
+      name: student_name
+      label: Student Name
+      hint: If registering for a specific student, enter their name here.
+      type: text
+      options: []
+      required: false
+    - id: 11
       name: grade_level
       label: Grade Level
-      hint: null
+      hint: Select the student's grade level if the registration is for a specific student.
       type: select_one
       options:
       - Elementary
       - Middle School
       - High School
-      required: true
-    - id: 4
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 6
-      name: student_address
-      label: Student Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: student_city
-      label: City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: student_state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: student_zip
-      label: Zip
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: school_city
-      label: School City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: school_state
-      label: School State
-      hint: null
-      type: text
-      options: []
       required: false
     - id: 12
-      name: school_zip
-      label: School Zip
-      hint: null
+      name: baskets_needed
+      label: Number of Baskets
+      hint: Enter how many Easter baskets your organization needs.
       type: number
       options: []
       required: false
     - id: 13
-      name: school_phone
-      label: School Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: school_email
-      label: School Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
-      name: non_profit_organization_name
-      label: Non Profit Organization Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: school_address
-      label: School Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: non_profit_organization_address
-      label: Non Profit Organization Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: non_profit_organization_city
-      label: Non Profit Organization City
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: non_profit_organization_state
-      label: Non Profit Organization State
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: non_profit_organization_phone
-      label: Non Profit Organization Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: non_profit_organization_email
-      label: Non Profit Organization Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 25
       name: notes
       label: Notes
-      hint: null
+      hint: Add any additional comments about your registration.
       type: note
       options: []
       required: false

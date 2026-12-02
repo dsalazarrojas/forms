@@ -4,67 +4,59 @@ inputSchema:
     title: Digital Assessment Feedback Quality Survey
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
+      name: about_this_survey
+      label: About This Survey
+      hint: Please read this section before continuing. Your responses help us improve question clarity, scoring accuracy, and the overall test-taking experience.
       type: note
       options: []
       required: false
     - id: 2
-      name: questions
-      label: questions
-      hint: null
+      name: question_clarity
+      label: Question Clarity
+      hint: Were the assessment questions clear and easy to understand?
+      type: select_one
+      options:
+      - 'Yes, all of them'
+      - 'Mostly, a few were unclear'
+      - 'No, many were unclear'
+      required: true
+    - id: 3
+      name: issues_encountered
+      label: Issues Encountered
+      hint: Which of the following did you experience while taking the assessment? Select all that apply.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - 'Technical glitches'
+      - 'Unclear instructions'
+      - 'Scoring seemed incorrect'
+      - 'Could not go back to a question'
+      - 'None - everything worked smoothly'
       required: false
-    - id: 3
+    - id: 4
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate the overall quality of this assessment on a scale from 1 to 5, where 1 is poor and 5 is excellent.
+      type: number
+      options: []
+      required: true
+    - id: 5
       name: comments
-      label: comments
-      hint: null
+      label: Comments
+      hint: Use this space for any additional comments or suggestions you have about the assessment.
       type: text
       options: []
       required: false
-    - id: 4
-      name: score
-      label: overall-score
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: feedback
-      label: feedback
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 6
-      name: email
-      label: email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Optional. Enter your email address if you would like the team to follow up with you about a specific issue.
       type: email
       options: []
       required: false
     - id: 7
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: name
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 9
-      name: score
-      label: overall-score
-      hint: null
-      type: number
+      name: thank_you
+      label: Thank You
+      hint: Thank you for taking the time to share your feedback. Your responses will be reviewed by the assessment team.
+      type: note
       options: []
       required: false

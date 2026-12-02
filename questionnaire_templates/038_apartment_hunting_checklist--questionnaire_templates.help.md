@@ -1,6 +1,6 @@
 # Apartment Hunting Checklist - Help Guide
 ## Purpose
-This form is designed to help us understand your needs and preferences when searching for a new apartment. Please answer all questions accurately and honestly, and don't hesitate to ask if you have any questions or concerns.
+This checklist captures a renter's apartment requirements — budget, location, bedrooms, amenities, and application readiness — so the renter (or a real estate agent helping them) can compare properties against the same criteria every time. It also records pet, smoking, accessibility, and lease-term preferences that shape which apartments are realistic options.
 
 ## How To Complete This Form
 1. Start by carefully reading each question and ensuring you understand what is being asked.
@@ -14,7 +14,7 @@ This form is designed to help us understand your needs and preferences when sear
     Your name is the first piece of information we need to know. Please enter your full name as you would like it to be displayed in our records.
 *   **Search Start Date** (`search_start_date`, `date`, required):
     This is the date you started looking for an apartment. Please enter the date in the format MM/DD/YYYY.
-*   **Target Move-in Date** (`target_move_in_date`, `date`, required):
+*   **Target Move-in Date** (`target_move_date`, `date`, required):
     This is the date you plan to move into your new apartment. Please enter the date in the format MM/DD/YYYY.
 *   **Maximum Monthly Budget** (`budget_monthly`, `number`, required):
     This is your maximum monthly budget, including rent and utilities. Please enter the amount as a number, using decimal points for dollars and cents.
@@ -34,7 +34,7 @@ This form is designed to help us understand your needs and preferences when sear
     Please select all amenities that are absolutely necessary for you.
 *   **Nice-to-Have Amenities** (`nice_to_have_amenities`, `select_multiple`, required):
     Please select all amenities that are highly preferred.
-*   **Pet Ownership** (`pet_ownership`, `select_one`, required):
+*   **Do you have pets?** (`pet_ownership`, `select_one`, required):
     Please select your pet ownership status.
 *   **Pet Details** (`pet_details`, `text`, optional):
     If you have pets, please provide more information about them.
@@ -62,13 +62,13 @@ This form is designed to help us understand your needs and preferences when sear
     Please select how prepared you are to apply for an apartment.
 *   **Documents Available** (`documents_available`, `select_multiple`, required):
     Please select all documents you have available.
-*   **Guarantor Needed** (`guarantor_needed`, `select_one`, required):
+*   **Will you need a guarantor?** (`guarantor_needed`, `select_one`, required):
     Please select if you need a guarantor.
 *   **Current Housing Situation** (`current_housing`, `select_one`, required):
     Please select your current housing situation.
 *   **Reason for Moving** (`reason_for_moving`, `select_one`, required):
     Please select the reason for your move.
-*   **Working with an Agent** (`real_estate_agent`, `select_one`, required):
+*   **Are you working with an agent?** (`real_estate_agent`, `select_one`, required):
     Please select if you are working with a real estate agent.
 *   **Agent Contact Information** (`agent_contact`, `text`, optional):
     If applicable, please enter your agent's contact information.
@@ -76,6 +76,13 @@ This form is designed to help us understand your needs and preferences when sear
     If you have any other important requirements, please describe them here.
 *   **Additional Notes** (`notes`, `text`, optional):
     If you have any other comments or preferences, please share them here.
+
+## Before publishing
+
+*   This checklist collects personal and financial details — name, budget, deposit capacity, income documents, bank statements, and credit report status. If the form is shared beyond the renter, secure the responses and collect only what the search or application actually needs.
+*   Keep the checklist in step with housing laws: do not add questions about race, religion, national origin, family status, or disability, and confirm with your local rules before treating any answer as a screening factor rather than a preference.
+*   The checklist is a planning tool, not a lease, a rental application, or a guarantee that any apartment will be available. It should not be presented as a binding document or a promise of housing.
+*   If a real estate agent or brokerage uses this form, make sure the "are you working with an agent" and agent-contact fields comply with your local agency and disclosure rules.
 
 ## Tips
 - Please answer all questions accurately to ensure we can better understand your needs.

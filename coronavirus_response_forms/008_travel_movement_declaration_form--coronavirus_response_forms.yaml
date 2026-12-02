@@ -1,67 +1,73 @@
 inputSchema:
   type: object
   properties:
-    title: travel_movement_declaration_form
+    title: 'COVID-19 Travel And Movement Declaration Form'
     pages:
+    - id: 9
+      name: full_name
+      label: Full Name
+      hint: The name of the person making this declaration.
+      type: text
+      options: []
+      required: true
     - id: 1
       name: daily_health_temperature_check
-      label: Daily health temperature checks
-      hint: null
+      label: Temperature Check
+      hint: Your most recent temperature reading today (for example 36.8C or 98.6F). Enter "Not taken" if you have not measured it.
       type: text
       options: []
       required: false
     - id: 2
       name: have_you_traveled_outside
-      label: Have you traveled outside
-      hint: null
+      label: Have You Traveled Outside Your Local Area In The Past 14 Days?
+      hint: Answer for any trip that took you beyond your usual daily routine.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - 'Yes'
+      - 'No'
       required: true
     - id: 3
       name: travel_date
-      label: Travel date
-      hint: null
+      label: Travel Date
+      hint: The date you left on your most recent trip. Leave blank if you did not travel.
       type: date
       options: []
       required: false
     - id: 4
       name: travel_location
-      label: Travel location
-      hint: null
+      label: Destination Type
+      hint: Choose the option closest to where you traveled, then give the specific place in the Notes field.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      - Within my region
+      - Out of region (domestic)
+      - International
+      required: false
     - id: 5
       name: return_time
-      label: Return time
-      hint: null
+      label: Return Time
+      hint: The time you returned, or plan to return, from your most recent trip.
       type: time
       options: []
       required: false
     - id: 6
       name: reason_for_travel
-      label: Reason for travel
-      hint: null
+      label: Reason For Travel
+      hint: Briefly describe why you traveled, for example work, family care, or an essential errand.
       type: text
       options: []
       required: false
     - id: 7
       name: travel_frequency
-      label: Travel frequency
-      hint: null
+      label: Trips In The Past 14 Days
+      hint: Roughly how many separate trips outside your local area you have taken in the past two weeks.
       type: text
       options: []
       required: false
     - id: 8
       name: notes
       label: Notes
-      hint: null
+      hint: Destinations, cities or countries visited, transport used, or anything else relevant to this declaration.
       type: note
       options: []
       required: false

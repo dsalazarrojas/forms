@@ -1,188 +1,122 @@
 inputSchema:
   type: object
   properties:
-    title: LEATHER_HEAVENSFeedbackForm
+    title: Leather Heavens Customer Feedback Form
     pages:
     - id: 1
-      name: feedback_form_fields
-      label: feedback_form_fields
-      hint: null
+      name: first_name
+      label: First name
+      hint: Your first name.
       type: text
       options: []
       required: true
     - id: 2
-      name: submit_form
-      label: submit_form
-      hint: null
-      type: text
+      name: email
+      label: Email
+      hint: Your email address in case we need to reply to your feedback.
+      type: email
       options: []
       required: true
     - id: 3
-      name: name
-      label: name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 5
       name: phone
-      label: phone
-      hint: null
+      label: Phone number
+      hint: Optional. Only if you are happy to be reached by phone.
       type: text
       options: []
-      required: true
-    - id: 6
-      name: feedback
-      label: feedback
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: select_one
-      label: how_did_you_hear_from_us
-      hint: null
+      required: false
+    - id: 4
+      name: purchase_type
+      label: What did you purchase recently?
+      hint: Select the item most relevant to your feedback.
       type: select_one
       options:
-      - social media
-      - friend
-      - ad
-      - other
+      - Handbag
+      - Wallet
+      - Belt
+      - Jacket
+      - Custom order
+      - Accessories
+      - Other
       required: false
-    - id: 8
-      name: select_multiple
-      label: how_would_you_rate_your_experience
-      hint: null
-      type: select_multiple
+    - id: 5
+      name: product_quality
+      label: How would you rate the quality of your purchase?
+      hint: Consider the craftsmanship, materials, and finish.
+      type: select_one
       options:
-      - very satisfied
-      - satisfied
-      - unsatisfied
-      - none
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      required: true
+    - id: 6
+      name: customer_service
+      label: How would you rate our customer service?
+      hint: Consider how you were helped in store, online, or by phone.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Poor
+      required: true
+    - id: 7
+      name: overall_satisfaction
+      label: Overall, how satisfied are you with Leather Heavens?
+      hint: Tell us how you feel about your overall experience.
+      type: select_one
+      options:
+      - Very satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very dissatisfied
+      required: true
+    - id: 8
+      name: would_recommend
+      label: How likely are you to recommend us to a friend?
+      hint: Tell us how likely you are to suggest Leather Heavens to others.
+      type: select_one
+      options:
+      - Very likely
+      - Likely
+      - Neutral
+      - Unlikely
+      - Very unlikely
       required: true
     - id: 9
-      name: date
-      label: date
-      hint: null
-      type: date
+      name: feedback
+      label: Tell us about your experience
+      hint: Share what you liked or what we could do better in your own words.
+      type: text
       options: []
       required: true
     - id: 10
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: true
+      name: how_heard
+      label: How did you hear about us?
+      hint: Optional. Helps us understand where our customers come from.
+      type: select_one
+      options:
+      - Social media
+      - Friend or family
+      - Online ad
+      - Search engine
+      - Walked in
+      - Other
+      required: false
     - id: 11
-      name: note
-      label: additional_feedback
-      hint: null
-      type: note
+      name: improvements
+      label: What could we do better?
+      hint: Optional. Suggest products, services, or experiences you would like to see.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 12
-      name: email
-      label: confirm_email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 13
-      name: phone
-      label: confirm_phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: error_message
-      label: error_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: error_title
-      label: error_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: success_message
-      label: success_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: success_title
-      label: success_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: success_message
-      label: success_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: error_message
-      label: error_message
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: feedback_form_fields_1
-      label: feedback_form_fields_1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: feedback_form_fields_2
-      label: feedback_form_fields_2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: feedback_form_fields_3
-      label: feedback_form_fields_3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: feedback_form_fields_4
-      label: feedback_form_fields_4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: feedback_form_fields_5
-      label: feedback_form_fields_5
-      hint: null
-      type: text
-      options: []
+      name: follow_up_consent
+      label: May we contact you about your feedback?
+      hint: Choose whether you would like a response to your feedback.
+      type: select_one
+      options:
+      - Yes, please follow up
+      - No, no need to respond
       required: false

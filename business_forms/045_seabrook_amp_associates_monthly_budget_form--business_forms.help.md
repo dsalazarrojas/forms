@@ -1,41 +1,29 @@
-<thinking>
-This help guide is intended to assist users in completing the "seabrook_and_associates_monthly_budget_form" accurately and efficiently. To use this form, users must first review the instructions carefully to understand the purpose and requirements of the form. This form is designed to collect information about an individual's monthly income and expenses, including categories of expense types. It is essential to fill out the form accurately to ensure that the reported data is reliable and relevant.
+# Seabrook and Associates Monthly Budget - Help Guide
+## Purpose
+This form is used by clients of Seabrook and Associates to share their monthly income and expenses so the firm can prepare a personal monthly budget report. It collects the client's income, housing, utilities, and other recurring costs, along with a contact email and the date the report staff should deliver the report. The figures entered here are the basis for the budget plan the firm will build, so they should be realistic monthly averages rather than one-off amounts.
 
-The form is divided into several sections, each with its own specific fields and instructions. Before starting, review the entire form to understand the overall structure and what information is being requested.
+## How To Complete This Form
+To complete this form, follow these steps:
 
-To complete this form, follow these general steps:
-
-1.  Enter your monthly income, including any other income streams.
-2.  Indicate if you have any other living expenses.
-3.  Specify how much you spend on utilities.
-4.  Indicate if you have other utility expenses.
-5.  Report how much you spend on food and beverages.
-6.  Indicate if you have other food and beverage expenses.
-7.  Specify if you have other expenses.
-8.  Provide a note about your other expenses.
-9.  Select categories that you need to report.
-10.  Enter your email address so that we can contact you.
-11.  Provide any other email address we can reach you at.
-12.  Choose a date to receive the budget report.
-
-The following is a detailed explanation of each field in the "seabrook_and_associates_monthly_budget_form":
+1.  Gather your recent bank statements or records so the amounts you enter reflect what you actually earn and spend each month.
+2.  Enter your take-home income and any regular additional income in the income fields.
+3.  Fill in each expense category with a monthly average; use 0 for categories that do not apply to you.
+4.  Add your contact email, choose the date you want the report, and submit when everything looks right.
 
 ## Field-by-Field Explanation
+- **Monthly Take-Home Income** (`income`, `number`, required): Enter the total income you receive each month after taxes and deductions.
+- **Other Monthly Income** (`other_income`, `number`, optional): Enter any additional regular income, such as freelance, rental, or investment income. Enter 0 if you have none.
+- **Rent or Mortgage Payment** (`rent_or_mortgage`, `number`, required): Enter the amount you pay each month for housing. Enter 0 if you do not pay rent or a mortgage and it is not applicable.
+- **Other Housing Costs** (`other_living_expenses`, `number`, optional): Enter other housing-related costs, such as maintenance, insurance, or utilities. Enter 0 if you have none.
+- **Monthly Utility Costs** (`utilities`, `number`, required): Enter your average monthly cost for electricity, gas, water, and internet.
+- **Monthly Food and Beverage Costs** (`food_and_beverages`, `number`, required): Enter your average monthly spending on groceries, dining out, and beverages.
+- **Monthly Transportation Costs** (`transportation`, `number`, optional): Enter your average monthly cost for fuel, public transit, parking, or a car payment.
+- **Other Monthly Expenses** (`other_expenses`, `number`, optional): Enter any other recurring costs, such as insurance premiums, subscriptions, or medical bills.
+- **List Your Other Expenses** (`other_expenses_details`, `text`, optional): If you entered an amount above, list what those costs are so the plan is clear.
+- **Contact Email** (`email`, `email`, required): Enter the email address where the budget report should be sent.
+- **Report Date** (`report_date`, `date`, required): Enter the date by which you would like to receive the budget report.
 
-* **What is your monthly income?** (`income`, `number`, required): This field asks for your monthly income, which is the amount you earn from your job or other income streams. Please enter the exact amount.
-* **Do you have any other income streams?** (`other_income`, `select_one`, required): This question is meant to determine if you have any other sources of income, such as investments, freelancing, or other businesses. Choose "Yes" if you have other income streams.
-* **Do you pay rent or mortgage?** (`rent_or_mortage`, `select_one`, required): This field is asking if you are currently paying rent or mortgage. Choose "Yes" if you pay rent or mortgage.
-* **Do you have other living expenses?** (`other_living_expenses`, `select_one`, required): Indicate if you have other living expenses, such as rent, mortgage, or other housing-related costs.
-* **How much do you spend on utilities?** (`utilities`, `number`, required): Enter the exact amount you spend on utilities, including electricity, gas, and other household services.
-* **Do you have other utility expenses?** (`other_utilities`, `select_one`, required): This question is meant to determine if you have other utility expenses, such as internet, TV, or phone bills. Choose "Yes" if you have other utility expenses.
-* **How much do you spend on food and beverages?** (`food_and_beverages`, `number`, required): Enter the exact amount you spend on food and beverages.
-* **Do you have other food and beverage expenses?** (`other_food_and_beverages`, `select_one`, required): Indicate if you have other food and beverage expenses.
-* **Do you have other expenses?** (`other_expenses`, `select_one`, required): Specify if you have other expenses not covered by the previous categories.
-* **What are your other expenses?** (`notes`, `note`, required): Provide a brief description of your other expenses.
-* **Category 1 - Do you need to report this category?** (`category_1`, `select_multiple`, required): Select all categories that you need to report.
-* **Category 2 - Do you need to report this category?** (`category_2`, `select_multiple`, required): Select all categories that you need to report.
-* **Do you have an email we can reach you at?** (`email`, `email`, required): Enter your email address so that we can contact you regarding the budget report.
-* **Do you have any other email addresses we can reach you at?** (`other_email`, `email`, required): Provide any other email addresses where we can reach you at.
-* **What date do you need to receive the budget report?** (`date`, `date`, required): Choose a specific date to receive the budget report.
-
-By following these instructions and explanations, users can accurately complete the "seabrook_and_associates_monthly_budget_form" and provide reliable data for the intended analysis.
+## Before Publishing
+- Seabrook does not give regulated financial advice through this form; make clear the budget report that follows is a planning summary, not a guarantee of financial results or a substitute for a licensed financial adviser.
+- Personal financial data is sensitive: confirm how the income and expense figures are stored, who can access them, and how long they are kept, so the form delivery matches your data protection and retention policy.
+- Let clients know what they get (a budget report at the date they choose) and how the data will not be shared beyond the person preparing their plan, so trust in the process is maintained.

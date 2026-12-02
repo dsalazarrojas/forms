@@ -1,78 +1,78 @@
 inputSchema:
   type: object
   properties:
-    title: subscription_cancellation_claim_form
+    title: Subscription Cancellation Request Form
     pages:
     - id: 1
-      name: cancellation_request
-      label: Cancellation Request
-      hint: null
+      name: cancellation_reference
+      label: Cancellation Reference
+      hint: Enter the subscription ID, order number, or account reference so we can locate the correct subscription quickly.
       type: text
       options: []
       required: false
     - id: 2
       name: reason_for_cancellation
-      label: Reason for Cancellation
-      hint: null
+      label: Primary Reason for Cancellation
+      hint: Briefly state the main reason you are cancelling, such as cost, service, or no longer needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: subscription_type
       label: Subscription Type
-      hint: null
+      hint: Choose the billing cycle for the subscription you want to cancel.
       type: select_one
       options:
       - Monthly
       - Quarterly
       - Yearly
-      required: false
+      required: true
     - id: 4
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: Enter the email address linked to the subscription where the confirmation should be sent.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
       name: customer_phone
       label: Customer Phone
-      hint: null
+      hint: Enter a phone number where we can reach you if we need to clarify the cancellation.
       type: text
       options: []
       required: false
     - id: 6
       name: cancellation_date
-      label: Cancellation Date
-      hint: null
+      label: Requested Cancellation Date
+      hint: Choose when you want the cancellation to take effect. Select today for immediate cancellation or a future date for end-of-cycle.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: reason_for_cancellation_details
-      label: Reason for Cancellation Details
-      hint: null
+      label: Additional Details About the Reason
+      hint: Add any context that helps us process your request, such as billing questions or service feedback.
       type: text
       options: []
       required: false
     - id: 8
       name: customer_name
       label: Customer Name
-      hint: null
+      hint: Enter your full name exactly as it appears on the account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
       name: comments
-      label: Comments
-      hint: null
-      type: note
+      label: Additional Comments
+      hint: Add any extra notes, such as refund requests or confirmation preferences. Leave blank if none.
+      type: text
       options: []
       required: false
     - id: 10
       name: customer_id
       label: Customer ID
-      hint: null
+      hint: Enter your customer or account ID if you have it. Leave blank if you do not know it.
       type: text
       options: []
       required: false

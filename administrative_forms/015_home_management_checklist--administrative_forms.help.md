@@ -1,111 +1,34 @@
-# home_management_checklist - Help Guide
+# Home Management Checklist - Help Guide
+
 ## Purpose
-The Home Management Checklist is a form designed to collect essential information for managing home maintenance, rent payments, and property records. This guide will walk you through each step of the process.
+
+This checklist helps homeowners, property managers, and tenants track routine upkeep, rent, and safety items for a single property. It is used at a regular interval — weekly or monthly — to confirm tasks are done, maintenance is scheduled, and emergency information is current. The completed checklist creates a simple dated record for household or rental management.
 
 ## How To Complete This Form
-To complete the Home Management Checklist, follow these steps:
 
-1. Review each page carefully and ensure you have all necessary information ready.
-2. For each page, complete the required and optional fields with the corresponding information.
-3. Use the provided options to select the correct answers for each field.
-4. Double-check your answers before submitting the form.
+1. Enter the property address, type, current status, the date you are completing the check, and your name.
+2. Review household and maintenance task sections and select the status that best reflects current conditions.
+3. List any pending maintenance requests, set the next maintenance due date, and update rent payment and emergency contact sections.
+4. Note insurance status, monthly maintenance budget if you track one, and any additional observations before saving.
 
 ## Field-by-Field Explanation
-### 1. Household Tasks (Page 1)
-* **Household Tasks** (`household_tasks`, `text`, optional): Enter any ongoing or pending household tasks.
 
-### 2. Maintenance Schedules (Page 1)
-* **Maintenance Schedules** (`maintenance_schedules`, `select_multiple`, optional): Select whether there are maintenance schedules in place.
-* **Yes**: Schedules are in place.
-* **No**: Schedules are not in place.
+* **Property Address** (text, required): Street address of the home being managed.
+* **Home Type** (select_one, required): Single-family, apartment/condo, townhouse, multi-family, or vacation/rental.
+* **Property Status** (select_one, required): Owner-occupied, rented, vacant, or under renovation.
+* **Checklist Date** (date, required): Date of this review.
+* **Completed By** (text, required): Person completing the checklist.
+* **Household Tasks Reviewed** (select_one, required): Yes and up to date, needs attention, or not applicable.
+* **Maintenance Tasks Status** (select_one, required): All completed, some pending, or overdue.
+* **Pending Maintenance Requests** (text, optional): Open repairs or "None."
+* **Next Maintenance Due Date** (date, optional): Next scheduled upkeep date.
+* **Rent Payment Status** (select_one, optional): Paid/current, partially paid, overdue, or not applicable.
+* **Emergency Contacts Updated** (select_one, required): Verified or update needed.
+* **Emergency Contact Details** (text, optional): Names and phone numbers for property emergencies.
+* **Insurance Status** (select_one, optional): Active, renewal due, or lapsed.
+* **Monthly Maintenance Budget** (number, optional): Budgeted amount for routine maintenance.
+* **Additional Notes** (text, optional): Other observations or reminders.
 
-### 3. Rent Information (Page 1)
-* **Rent Information** (`rent_info`, `text`, optional): Enter any relevant rent-related information.
+## Before publishing
 
-### 4. Rent Payment History (Page 2)
-* **Rent Payment History** (`rent_payment_history`, `select_one`, optional): Select whether rent payments are up-to-date.
-* **Yes**: Rent payments are up-to-date.
-* **No**: Rent payments are not up-to-date.
-
-### 5. Maintenance Calendar (Page 2)
-* **Maintenance Calendar** (`maintenance_calendar`, `date`, optional): Enter the date of the next maintenance appointment.
-
-### 6. Home Information (Page 3)
-* **Home Information** (`home_info`, `text`, optional): Enter any relevant home-related information.
-
-### 7. Maintenance Requests (Page 3)
-* **Maintenance Requests** (`maintenance_requests`, `select_multiple`, optional): Select whether any maintenance requests are pending.
-* **Yes**: Requests are pending.
-* **No**: Requests are not pending.
-
-### 8. Maintenance Tasks (Page 4)
-* **Maintenance Tasks** (`maintenance_tasks`, `select_multiple`, optional): Select the types of maintenance tasks performed.
-* **Yes**: Tasks are completed.
-* **No**: Tasks are not completed.
-
-### 9. Emergency Contacts (Page 4)
-* **Emergency Contacts** (`emergency_contacts`, `select_multiple`, optional): Select whether emergency contacts are set up.
-* **Yes**: Contacts are set up.
-* **No**: Contacts are not set up.
-
-### 10. Maintenance Budget (Page 5)
-* **Maintenance Budget** (`maintenance_budget`, `number`, optional): Enter the estimated maintenance budget for the property.
-
-### 11. Household Members (Page 5)
-* **Household Members** (`household_members`, `select_multiple`, optional): Select the number of household members.
-* **Yes**: Members are present.
-* **No**: Members are not present.
-
-### 12. Maintenance Schedule (Page 6)
-* **Maintenance Schedule** (`maintenance_schedule`, `date`, optional): Enter the next scheduled maintenance date.
-
-### 13. Contact Information (Page 6)
-* **Contact Information** (`contact_info`, `text`, optional): Enter the contact person's information.
-
-### 14. Maintenance Records (Page 7)
-* **Maintenance Records** (`maintenance_records`, `select_one`, optional): Select whether records are up-to-date.
-* **Yes**: Records are up-to-date.
-* **No**: Records are not up-to-date.
-
-### 15. Maintenance Status (Page 7)
-* **Maintenance Status** (`maintenance_status`, `select_one`, optional): Select the maintenance status.
-* **Active**: Maintenance is active.
-* **Inactive**: Maintenance is inactive.
-
-### 16. Notes (Page 8)
-* **Notes** (`notes`, `note`, optional): Enter any additional notes.
-
-### 17. Emergency Information (Page 8)
-* **Emergency Information** (`emergency_info`, `text`, optional): Enter any emergency-related information.
-
-### 18. Home Type (Page 9)
-* **Home Type** (`home_type`, `select_one`, optional): Select the type of home.
-* **Yes**: Home type is relevant.
-* **No**: Home type is not relevant.
-
-### 19. Property Address (Page 9)
-* **Property Address** (`property_address`, `text`, optional): Enter the property address.
-
-### 20. Property Status (Page 10)
-* **Property Status** (`property_status`, `select_multiple`, optional): Select the property status.
-* **Active**: Property is active.
-* **Inactive**: Property is inactive.
-
-### 21. Property Details (Page 10)
-* **Property Details** (`property_details`, `text`, optional): Enter any property-related information.
-
-### 22. Property Information (Page 11)
-* **Property Information** (`property_info`, `text`, optional): Enter any property-related information.
-
-### 23. Emergency Status (Page 11)
-* **Emergency Status** (`emergency_status`, `select_one`, optional): Select the emergency status.
-* **Active**: Emergency status is active.
-* **Inactive**: Emergency status is inactive.
-
-### 24. Property Insurance (Page 12)
-* **Property Insurance** (`property_insurance`, `text`, optional): Enter any property insurance information.
-
-### 25. Property Mortgage (Page 12)
-* **Property Mortgage** (`property_mortgage`, `number`, optional): Enter the property mortgage amount.
-
-This help guide aims to provide a clear and concise explanation of the Home Management Checklist, helping end-users navigate the form efficiently and effectively.
+Customize the status options and budget fields to match how you actually manage the property — remove rent-related fields if the home is owner-occupied, or insurance/budget fields if handled elsewhere. This checklist is a personal organizational aid, not a legal inspection report, lease compliance document, or financial statement, so avoid language suggesting formal certification. Store completed checklists where household members or co-managers can find them and limit access to personal address and contact details per your privacy practices. If you collect tenant rent information, ensure handling complies with your local data-protection obligations.

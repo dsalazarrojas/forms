@@ -12,47 +12,58 @@
 inputSchema:
   type: object
   properties:
-    title: pr_campaign_permission_form
+    title: PR Campaign Permission Form
     pages:
     - id: 1
       name: participant_name
-      label: Participant Name
-      hint: null
+      label: Your Name
+      hint: Your name exactly as you would want it shown in campaign materials.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: participant_email
-      label: Participant Email
-      hint: null
+      label: Email Address
+      hint: Used to send your copy of this permission record and any campaign updates that affect you.
       type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: public_relations_campagne_id
-      label: Public Relations Campagne ID
-      hint: null
+      name: pr_campaign_id
+      label: Campaign ID
+      hint: The reference code from your invitation letter or email, if one was provided.
       type: text
       options: []
       required: false
     - id: 4
+      name: usage_permission
+      label: What You Are Permitting
+      hint: Choose how far your permission extends. You can change or withdraw it later by contacting us.
+      type: select_one
+      options:
+      - Name only
+      - Name and photos/video
+      - Name, photos/video, and quotes
+      - I do not give permission
+      required: true
+    - id: 5
       name: consent_date
-      label: Consent Date
-      hint: null
+      label: Date Given
+      hint: The date on which you are giving this permission.
       type: date
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 6
       name: consent_time
-      label: Consent Time
-      hint: null
+      label: Time Given
+      hint: Optional — for organisations that log the exact time of consent.
       type: time
       options: []
       required: false
-    - id: 6
+    - id: 7
       name: consent_note
-      label: Consent Note
-      hint: null
-      type: note
+      label: Notes Or Restrictions
+      hint: Any conditions you want to attach, such as channels where your details may not appear.
+      type: text
       options: []
       required: false

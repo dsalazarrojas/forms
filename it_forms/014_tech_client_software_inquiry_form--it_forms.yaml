@@ -1,192 +1,143 @@
 inputSchema:
   type: object
   properties:
-    title: tech_client_software_inquiry_form
+    title: Tech Client Software Inquiry Form
     pages:
     - id: 1
-      name: software_inquiry
-      label: Software Inquiry
-      hint: null
+      name: first_name
+      label: First name
+      hint: Your first name.
       type: text
       options: []
-      required: false
-    - id: 2
-      name: client_info
-      label: Client Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: project_info
-      label: Project Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: software_request
-      label: Software Request
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: preferred_contact_method
-      label: Preferred Contact Method
-      hint: null
-      type: select_one
-      options:
-      - Email
-      - Phone
-      - Chat
       required: true
-    - id: 6
-      name: email
-      label: Email
-      hint: null
+    - id: 2
+      name: last_name
+      label: Last name
+      hint: Your last name.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: work_email
+      label: Work email
+      hint: A work email address where we can send our response.
       type: email
+      options: []
+      required: true
+    - id: 4
+      name: company
+      label: Company
+      hint: The company or organization you are inquiring on behalf of.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: job_title
+      label: Job title
+      hint: Your role, for example CTO, Product Manager, or IT Director.
+      type: text
+      options: []
+      required: false
+    - id: 6
+      name: phone
+      label: Phone number
+      hint: The best number to reach you at, if you prefer a call.
+      type: text
       options: []
       required: false
     - id: 7
-      name: phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: project_status
-      label: Project Status
-      hint: null
+      name: product_of_interest
+      label: Software you are interested in
+      hint: Which type of software service are you inquiring about?
       type: select_one
       options:
-      - Active
-      - Inactive
-      - Unknown
+      - Custom software development
+      - Web application development
+      - Mobile app development
+      - System integration
+      - Ongoing support and maintenance
+      - Not sure yet
+      required: true
+    - id: 8
+      name: project_type
+      label: Project type
+      hint: What kind of project do you have in mind?
+      type: select_one
+      options:
+      - New build
+      - Upgrade or enhancement
+      - Integration with existing systems
+      - Bug fix or support
+      - Other
       required: true
     - id: 9
-      name: project_manager
-      label: Project Manager
-      hint: null
+      name: project_description
+      label: Project description
+      hint: Describe the software you need and the problem it should solve.
       type: text
       options: []
       required: false
     - id: 10
-      name: project_manager_email
-      label: Project Manager Email
-      hint: null
-      type: email
-      options: []
+      name: timeline
+      label: Desired start time
+      hint: When would you like the project to begin?
+      type: select_one
+      options:
+      - As soon as possible
+      - Within a month
+      - Within 3 months
+      - Just exploring
       required: false
     - id: 11
-      name: project_manager_phone
-      label: Project Manager Phone
-      hint: null
-      type: text
-      options: []
+      name: budget_range
+      label: Budget range
+      hint: An approximate budget helps us recommend the right engagement model.
+      type: select_one
+      options:
+      - Under $10,000
+      - $10,000 - $50,000
+      - $50,000 - $100,000
+      - Over $100,000
+      - Not sure yet
       required: false
     - id: 12
-      name: follow_up_method
-      label: Follow-up Method
-      hint: null
-      type: select_multiple
+      name: preferred_contact_method
+      label: Preferred contact method
+      hint: How would you like us to get in touch?
+      type: select_one
       options:
       - Email
       - Phone
       - Chat
       required: true
     - id: 13
-      name: follow_up_status
-      label: Follow-up Status
-      hint: null
+      name: preferred_contact_time
+      label: Preferred contact time
+      hint: When is the best time to reach you?
       type: select_one
       options:
-      - Completed
-      - In Progress
-      - Not Started
-      required: true
+      - Morning
+      - Afternoon
+      - Evening
+      - Any time
+      required: false
     - id: 14
-      name: follow_up_date
-      label: Follow-up Date
-      hint: null
-      type: date
-      options: []
+      name: how_heard
+      label: How did you hear about us?
+      hint: Let us know how you found our services.
+      type: select_one
+      options:
+      - Search engine
+      - Social media
+      - Referral
+      - Conference or event
+      - Advertisement
+      - Other
       required: false
     - id: 15
-      name: follow_up_time
-      label: Follow-up Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 16
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 17
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 21
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 24
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: project_manager_note
-      label: Project Manager Note
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional notes
+      hint: Any other details that would help us prepare for your inquiry.
+      type: text
       options: []
       required: false

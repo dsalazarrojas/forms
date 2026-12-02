@@ -12,40 +12,111 @@
 inputSchema:
   type: object
   properties:
-    title: Imported Form Sdct Parent Input And Developmental History Form
+    title: Special Education Parent Development History Form
     pages:
     - id: 1
-      name: initial_evaluation_request
-      label: Initial Evaluation Request
-      hint: null
+      name: child_name
+      label: Child's Name
+      hint: The full legal name of the child the evaluation is about.
       type: text
       options: []
       required: true
     - id: 2
-      name: signed_written_notice
-      label: Signed Written Notice
-      hint: null
-      type: text
+      name: child_dob
+      label: Child's Date of Birth
+      hint: Enter the child's date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: consent_form
-      label: Consent Form
-      hint: null
+      name: school_name
+      label: School or District
+      hint: The school or district the child currently attends.
       type: text
       options: []
       required: true
     - id: 4
-      name: contact_school
-      label: Contact School
-      hint: null
+      name: grade_level
+      label: Current Grade Level
+      hint: Select the child's current grade or year in school.
+      type: select_one
+      options:
+      - Preschool
+      - Kindergarten
+      - 1st grade
+      - 2nd grade
+      - 3rd grade
+      - 4th grade
+      - 5th grade
+      - Middle school
+      - High school
+      - Not attending school
+      required: true
+    - id: 5
+      name: parent_guardian
+      label: Parent or Guardian Name
+      hint: Enter the name of the parent or guardian completing this form.
       type: text
       options: []
       required: true
-    - id: 5
-      name: re_evaluation_request
-      label: Reevaluation Request
-      hint: null
+    - id: 6
+      name: contact_email
+      label: Email Address
+      hint: The best email to reach the parent or guardian.
+      type: email
+      options: []
+      required: false
+    - id: 7
+      name: contact_phone
+      label: Phone Number
+      hint: The best phone number to reach the parent or guardian.
+      type: text
+      options: []
+      required: false
+    - id: 8
+      name: relationship_to_child
+      label: Your Relationship to the Child
+      hint: Select how you are related to the child.
+      type: select_one
+      options:
+      - Mother
+      - Father
+      - Legal guardian
+      - Grandparent
+      - Other
+      required: true
+    - id: 9
+      name: primary_concerns
+      label: What Are Your Primary Concerns?
+      hint: Describe the child's current strengths and the areas that concern you most.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: developmental_milestones
+      label: Developmental Milestones
+      hint: Describe when your child reached major milestones, such as first words, walking, toilet training, or self-care.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: medical_history
+      label: Medical History
+      hint: List any relevant medical conditions, medications, or hospital stays. Healthcare details are shared only with staff involved in your child's plan.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: past_services
+      label: Past or Current Services
+      hint: List any prior or current services, such as speech therapy, occupational therapy, or tutoring.
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: additional_information
+      label: Additional Information
+      hint: Anything else you think the evaluation team should know, such as home language or custody arrangements.
       type: text
       options: []
       required: false

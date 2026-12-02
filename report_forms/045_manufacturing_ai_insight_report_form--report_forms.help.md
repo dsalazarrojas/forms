@@ -1,64 +1,31 @@
-# manufacturing_ai_insight_report_form - Help Guide
-## Purpose
-This form is designed to collect information about a manufacturing AI insight report in the manufacturing industry.
-## How To Complete This Form
-To complete this form, follow the steps below:
+# Manufacturing AI Insight Report Form - Help Guide
 
-1. Start by filling in the "Project" field with a brief description of your project.
-2. In the "Project Info" field, provide more details about your project.
-3. If you have any specific project details, you can provide them in the "Project Details" field.
-4. If your project has any impact or consequences, you can describe them in the "Project Impact" field.
-5. If there are any challenges faced by your project, you can mention them in the "Project Challenges" field.
-6. If you have any additional information about the project impact or challenges, you can provide it in the "Project Impact and Impact" fields.
-7. Finally, review and submit the form once you have provided all the necessary information.
+## Purpose
+This form collects a structured write-up of an AI project completed in a manufacturing setting. It is filled out by engineers, data scientists, or plant managers who want to record what their project did and what it achieved. The form captures the project goal, the problem it addressed, the data and methods used, the measured impact, and the challenges and lessons learned, so the results can be shared internally and reviewed.
+
+## How To Complete This Form
+1. Start with the project name, your own contact details, and the department or plant involved.
+2. Explain the goal and the manufacturing problem the project addressed.
+3. Describe the data sources and the AI or analytics methods you used.
+4. Report the measured impact honestly, with real figures where you have them.
+5. Add challenges, lessons learned, and next steps, then set today's date and submit.
+
 ## Field-by-Field Explanation
-* **Project**:
-	+ A brief description of your project.
-* **Project Info**:
-	+ More details about your project.
-* **Project Details**:
-	+ Specific project details.
-* **Project Impact**:
-	+ Description of the project's impact or consequences.
-* **Project Challenges**:
-	+ Challenges faced by your project.
-* **Project Insight**:
-	+ Additional insights about your project.
-* **Project Impact and Impact**:
-	+ Description of the project's impact and its impact's impact.
-* **Project Impact and Impact Details**:
-	+ Details about the project's impact and its impact.
-* **Project Impact and Impact Challenges**:
-	+ Challenges faced by the project's impact.
-* **Project Impact and Impact Insight**:
-	+ Insights about the project's impact and its impact.
-* **Impact and Impact Info**:
-	+ Information about the project's impact and its impact.
-* **Project Impact Info**:
-	+ Information about the project's impact.
-* **Project Details Info**:
-	+ Information about project details.
-* **Project Impact Project**:
-	+ The project's impact project.
-* **Impact and Impact Project**:
-	+ The impact's impact project.
-* **Project Info Project**:
-	+ The project's info project.
-* **Impact and Impact Project Info**:
-	+ The impact's info project.
-* **Project Challenges Info**:
-	+ The project's challenges info.
-* **Impact and Impact Info**:
-	+ The impact's info.
-* **Project Details Project**:
-	+ The project's details project.
-* **Project Challenges Project**:
-	+ The project's challenges project.
-* **Project Insight Project**:
-	+ The project's insight project.
-* **Project Info Project**:
-	+ The project's info project.
-## Tips
-* All fields are optional and can be filled in as per your requirement.
-* There is no right or wrong answers, and you can provide as much or as little information as you need.
-* If you need further clarification on any field, please don't hesitate to reach out to me.
+
+* **Project name** (`text`, required): A short name for the AI project or initiative.
+* **Submitter name** (`text`, required): Your name, so we can follow up about the report.
+* **Submitter email** (`email`, required): Where we can reach you with questions about this report.
+* **Department or plant** (`text`, optional): The team, department, or plant that ran the project.
+* **Project goal** (`text`, required): What the AI project was meant to achieve.
+* **Problem addressed** (`text`, required): The manufacturing problem the project set out to solve.
+* **Data sources** (`text`, optional): The production, sensor, or system data used in the project.
+* **Methods and models** (`text`, optional): The AI or analytics approach used, such as predictive maintenance or quality inspection.
+* **Implementation notes** (`text`, optional): How the solution was deployed on the production line.
+* **Measured impact** (`text`, required): What changed after implementation, such as downtime, yield, or cost figures.
+* **Challenges and limitations** (`text`, optional): Obstacles, data gaps, or limits of the approach.
+* **Lessons learned** (`text`, optional): What the team would do differently or recommend to others.
+* **Next steps** (`text`, optional): Planned follow-up work or plans to scale the solution.
+* **Report date** (`date`, required): The date this report is submitted.
+
+## Before publishing
+Ask reporters to give measured impact figures that are real and verifiable rather than estimates presented as facts, and explain how each number was measured. Do not let the form imply that an AI model guarantees machine safety or regulatory compliance; reports about predictive maintenance, for example, should describe results and limits rather than claim that the system prevents accidents. Make clear how submissions will be shared, and whether the reports will be visible across departments or kept internal to a review group.

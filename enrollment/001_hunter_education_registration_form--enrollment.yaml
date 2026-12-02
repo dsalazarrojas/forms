@@ -1,100 +1,103 @@
 inputSchema:
   type: object
   properties:
-    title: hunter_education_registration_form
+    title: Hunter Education Course Registration
     pages:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Your legal first name as it should appear on your hunter education records.
       type: text
       options: []
       required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Your legal last name as it should appear on your hunter education records.
       type: text
       options: []
       required: true
     - id: 3
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Used to verify minimum-age requirements for your state's program.
       type: date
       options: []
       required: true
     - id: 4
       name: phone
-      label: Phone
-      hint: null
+      label: Phone Number
+      hint: A number instructors can reach you at about schedule changes or range details.
       type: text
       options: []
       required: true
     - id: 5
       name: email
-      label: Email
-      hint: null
+      label: Email Address
+      hint: Where your confirmation, course materials, and completion notice will be sent.
       type: email
       options: []
       required: true
     - id: 6
-      name: hunter_number
-      label: Hunter Number
-      hint: null
+      name: home_state
+      label: State or Province
+      hint: Where you plan to hunt - certification requirements differ by state and province.
       type: text
       options: []
       required: false
     - id: 7
-      name: certificate_number
-      label: Certificate Number
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: utah_hunter_education_registration
-      label: Utah Hunter Education Registration
-      hint: null
+      name: hunter_number
+      label: Existing Hunter or License Number
+      hint: If a wildlife agency has already issued you a hunter or license number, enter it here. Leave blank if you have never had one.
       type: text
       options: []
       required: false
+    - id: 8
+      name: certificate_number
+      label: Online Course Certificate Number
+      hint: If you already completed online coursework, enter the certificate or field-day qualifier number it gave you.
+      type: text
+      options: []
+      required: true
     - id: 9
       name: field_day
-      label: Field Day
-      hint: null
+      label: Enrollment Type
+      hint: Choose how you are taking the program - the full instructor-led course, just the in-person field day after finishing online work, or the online course only.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Full Instructor-Led Course
+      - Field Day Only (online coursework completed)
+      - Online Course Only
       required: true
     - id: 10
       name: hunter_education_completion_status
-      label: Hunter Education Completion Status
-      hint: null
+      label: Current Progress
+      hint: Tell us where you are right now so instructors can plan the session.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Coursework complete - awaiting field day
+      - Coursework in progress
+      - Transferring certification from another state
       required: true
     - id: 11
-      name: additional_info
-      label: Additional Information
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone number of someone to contact during in-person sessions.
       type: text
       options: []
       required: false
     - id: 12
-      name: signature
-      label: Signature
-      hint: null
-      type: note
+      name: additional_info
+      label: Additional Information
+      hint: Anything organizers should know - accessibility needs, questions about equipment, or scheduling constraints.
+      type: text
       options: []
       required: false
     - id: 13
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
+      name: signature
+      label: Accuracy Acknowledgment
+      hint: Confirm that everything you entered is accurate. This acknowledgment is not a legal signature.
+      type: select_one
+      options:
+      - I confirm the information above is accurate
       required: true

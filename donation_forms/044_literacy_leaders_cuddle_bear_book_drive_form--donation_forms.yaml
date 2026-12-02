@@ -1,56 +1,81 @@
 inputSchema:
   type: object
   properties:
-    title: literacy_leaders_cuddle_bear_book_drive_form
+    title: Literacy Leaders Cuddle Bear Book Drive Form
     pages:
     - id: 1
-      name: form_title
-      label: Literacy Leaders Cuddle Bear Book Drive Form
-      hint: null
+      name: donor_name
+      label: Donor Name
+      hint: Your name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Donation Forms
-      - other
-      required: false
+      name: donor_email
+      label: Donor Email
+      hint: So we can confirm your donation and send any follow-up about the book drive.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: description
-      label: Description
-      hint: null
+      name: donor_phone
+      label: Donor Phone
+      hint: Only if we may call you about your donation.
       type: text
       options: []
       required: false
     - id: 4
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: donation_type
+      label: Donation Type
+      hint: What you are donating to the book drive.
+      type: select_one
+      options:
+      - New Children's Books
+      - Gently Used Children's Books
+      - Financial Donation
+      - Other
+      required: true
     - id: 5
-      name: form_id
-      label: Form ID
-      hint: null
+      name: book_quantity
+      label: Number of Books Donated
+      hint: Approximate count is fine; leave blank for a financial donation.
       type: number
       options: []
       required: false
     - id: 6
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
+      name: book_categories
+      label: Book Categories Donated
+      hint: Select the age groups or formats of the books you are donating.
+      type: select_multiple
+      options:
+      - Board Books
+      - Picture Books
+      - Early Readers
+      - Chapter Books
+      - Young Adult
+      - Other
       required: false
     - id: 7
-      name: category_id
-      label: Category ID
-      hint: null
-      type: number
+      name: delivery_method
+      label: Delivery Method
+      hint: How you plan to get the donation to us.
+      type: select_one
+      options:
+      - Drop Off at Collection Site
+      - Request a Pickup
+      - Other
+      required: true
+    - id: 8
+      name: drop_off_date
+      label: Drop Off Date
+      hint: The date you plan to drop off your donation, if you know it yet.
+      type: date
+      options: []
+      required: false
+    - id: 9
+      name: comments
+      label: Comments
+      hint: Titles, condition notes, or anything else we should know about your donation.
+      type: text
       options: []
       required: false

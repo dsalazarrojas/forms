@@ -1,75 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: Early_Booking_Reservation_Request_Form
+    title: Early Booking Reservation Request Form
     pages:
     - id: 1
-      name: early_booking_reservation_request_form_1
-      label: First_Name
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your name as you want it on the reservation
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: early_booking_date
-      label: Booking_Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: early_booking_time
-      label: Booking_Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: early_booking_phone
-      label: Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: early_booking_email
-      label: Email
-      hint: null
+      name: email
+      label: Email Address
+      hint: We will send the early-booking confirmation here
       type: email
       options: []
-      required: false
-    - id: 6
-      name: early_booking_note
-      label: Note
-      hint: null
-      type: note
+      required: true
+    - id: 3
+      name: phone
+      label: Phone Number
+      hint: Include country code if outside the venue region
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: requested_date
+      label: Requested Reservation Date
+      hint: Choose the date you would like to book early
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: requested_time
+      label: Requested Time
+      hint: Select your preferred arrival or start time
+      type: time
+      options: []
+      required: true
+    - id: 6
+      name: party_size
+      label: Party Size
+      hint: Number of guests including yourself
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: early_booking_availability
-      label: Availability
-      hint: null
+      name: service_or_venue
+      label: What Are You Booking?
+      hint: E.g., restaurant table, hotel room, tour, event space
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: early_booking_reason
+      label: Reason for Early Booking
+      hint: E.g., want the best rate, limited availability, special occasion
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: early_booking_status
-      label: Status
-      hint: null
-      type: select_multiple
-      options:
-      - Pending
-      - Approved
-      - Declined
+      - Best Rate or Discount
+      - Limited Availability
+      - Special Occasion
+      - Group Coordination
+      - Other
       required: false
     - id: 9
-      name: early_booking_source
-      label: Source
-      hint: null
+      name: special_requests
+      label: Special Requests
+      hint: Dietary needs, seating preference, or accessibility notes
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: hear_about_us
+      label: How Did You Hear About Us?
+      hint: Select the option that best applies
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Website
+      - Social Media
+      - Referral
+      - Previous Guest
+      - Advertisement
+      - Other
       required: false
+    - id: 11
+      name: agree_to_terms
+      label: I Understand This Is a Request and Early Booking Is Subject to Availability and Pricing Terms
+      hint: You must agree to submit
+      type: select_one
+      options:
+      - Yes, I understand
+      required: true

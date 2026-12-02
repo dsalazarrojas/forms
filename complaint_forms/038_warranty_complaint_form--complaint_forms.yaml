@@ -1,189 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: warranty_complaint_form
+    title: Warranty Claim Form
     pages:
     - id: 1
       name: product_name
       label: Product Name
-      hint: null
+      hint: Enter the name of the product you are having a problem with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_description
-      label: Product Description
-      hint: null
+      name: product_model
+      label: Model or Serial Number
+      hint: Enter the model or serial number if it is printed on the product.
       type: text
       options: []
       required: false
     - id: 3
-      name: complaint_date
-      label: Complaint Date
-      hint: null
+      name: purchase_date
+      label: Purchase Date
+      hint: Enter the date you bought the product.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: customer_message
-      label: Customer Message
-      hint: null
+      name: warranty_number
+      label: Warranty Number
+      hint: Enter your warranty or registration number if you have one.
       type: text
       options: []
       required: false
     - id: 5
-      name: complaint_type
-      label: Complaint Type
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: order_number
+      label: Order Number
+      hint: Enter the order number from your original purchase, if available.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: warranty_status
-      label: Warranty Status
-      hint: null
+      name: complaint_type
+      label: Complaint Type
+      hint: Choose the type of problem you are reporting.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Product defect
+      - Damage in transit
+      - Missing parts or accessories
+      - Does not work as described
+      - Wear or premature failure
+      - Other
+      required: true
     - id: 7
-      name: customer_name
-      label: Customer Name
-      hint: null
+      name: issue_description
+      label: Issue Description
+      hint: Describe the problem, when it started, and how it affects the product.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: customer_email
-      label: Customer Email
-      hint: null
-      type: email
+      name: issue_date
+      label: Date Issue First Noticed
+      hint: Enter the date you first noticed the problem.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 9
-      name: customer_phone
-      label: Customer Phone
-      hint: null
-      type: text
-      options: []
+      name: resolution_requested
+      label: Resolution Requested
+      hint: Choose what outcome you are hoping for.
+      type: select_one
+      options:
+      - Repair
+      - Replacement
+      - Refund
+      - Store credit
+      - Other
       required: false
     - id: 10
-      name: customer_address
-      label: Customer Address
-      hint: null
+      name: product_image
+      label: Photo of the Issue
+      hint: Provide a link or reference to a photo of the problem, if you have one.
       type: text
       options: []
       required: false
     - id: 11
-      name: product_price
-      label: Product Price
-      hint: null
-      type: number
+      name: customer_name
+      label: Customer Name
+      hint: Enter your full name so we can reach you.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: customer_note
-      label: Customer Note
-      hint: null
-      type: note
+      name: customer_email
+      label: Customer Email
+      hint: Enter the email address where we should send updates.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 13
-      name: customer_message2
-      label: Message
-      hint: null
+      name: customer_phone
+      label: Customer Phone
+      hint: Enter a phone number where you can be reached, if helpful.
       type: text
       options: []
       required: false
     - id: 14
-      name: product_image
-      label: Product Image
-      hint: null
+      name: customer_address
+      label: Customer Address
+      hint: Enter your address in case we need to send parts or a replacement.
       type: text
       options: []
       required: false
     - id: 15
-      name: product_image2
-      label: Product Image 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: product_image3
-      label: Product Image 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: customer_name2
-      label: Customer Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: customer_email2
-      label: Customer Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 19
-      name: customer_phone2
-      label: Customer Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: customer_message3
-      label: Message 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: customer_note2
-      label: Customer Note 2
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 22
-      name: warranty_number
-      label: Warranty Number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: warranty_date
-      label: Warranty Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 24
-      name: warranty_status
-      label: Warranty Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 25
-      name: customer_message3
-      label: Message 3
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information that helps us review your claim.
       type: text
       options: []
       required: false

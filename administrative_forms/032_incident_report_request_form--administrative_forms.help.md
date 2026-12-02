@@ -1,40 +1,32 @@
-# incident_report_request_form - Help Guide
+# Incident Report Request Form - Help Guide
+
 ## Purpose
-This form is designed to collect information about incident reports from various types of incidents that involve parties such as witnesses, incident reporters, or those involved.
+This form is used to request a written incident report after an event such as an injury, near miss, property damage, or security issue has occurred. It is completed by supervisors, staff, or administrators who need an official summary for review, insurance, or records, and by the team that compiles and issues the report. The form collects who is requesting, what incident is involved, when and where it happened, who was involved, and why the report is needed.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Select the type of incident that occurred by choosing one of the options provided in the "What type of incident" field.
-2. Enter the date when the incident occurred in the "What date did it occur" field.
-3. Provide the location of the incident in the "Where did it occur" field.
-4. Select the party(ies) involved in the incident from the "Who was involved" field.
-5. Give a detailed description of the incident in the "Incident description" field.
-6. If applicable, describe the actions taken in response to the incident in the "Actions taken" field.
-7. Specify any safety measures taken to mitigate the incident in the "Safety measures taken" field.
-8. Enter your name and other relevant details about yourself in the "Incident reporter" field.
-9. Enter the date the incident was reported in the "Incident reported" field.
-10. If the incident has been updated, enter the date of the update in the "Incident updated" field.
+1. Enter your name, email, and phone so the records team can confirm and deliver the report.
+2. Choose the incident type, then enter the date, location, and names/roles of persons involved or witnesses.
+3. Write a factual description of what happened, note any immediate actions taken and safety measures recommended, and enter the date you need the report back.
+4. State the purpose of your request (insurance, compliance, internal review) and submit.
 
 ## Field-by-Field Explanation
+* **Requester Name** (text, required): Full name of the person asking for the report.
+* **Email Address** (email, required): Email where the report or status updates will be sent.
+* **Phone Number** (text, optional): Daytime phone for clarification about the request.
+* **Type of Incident** (select_one, required): Choose Workplace Injury or Illness, Safety Hazard or Near Miss, Property Damage, Security or Behavioral Incident, or Other.
+* **Date of Incident** (date, required): Date the incident occurred.
+* **Location of Incident** (text, required): Building, floor, or address where it happened.
+* **Persons Involved** (text, required): Names and roles of those involved or who witnessed the event.
+* **Description of Incident** (text, required): Concise, factual summary — what happened, in what order, and what was affected.
+* **Actions Taken** (text, optional): Immediate response steps (first aid provided, area cordoned, supervisor notified, etc.).
+* **Safety Measures Taken or Recommended** (text, optional): Steps to prevent recurrence (e.g., signage posted, equipment inspected).
+* **Report Needed By Date** (date, optional): Deadline for receiving the compiled report.
+* **Purpose of Request** (text, optional): Reason for the report so preparers can tailor content and distribution appropriately.
 
-* **What type of incident** (`incident_type`, `select_one`, required):
-	+ Select the type of incident from the given options (Incident or Accident).
-* **What date did it occur** (`incident_date`, `date`, required):
-	+ Enter the date when the incident occurred.
-* **Where did it occur** (`incident_location`, `text`, required):
-	+ Provide the exact location where the incident occurred.
-* **Who was involved** (`involved_party`, `select_multiple`, required):
-	+ Choose one or more of the options (Involved, Witness, Reporter).
-* **Incident description** (`incident_description`, `text`, optional):
-	+ Give a clear and detailed description of the incident.
-* **Actions taken** (`actions_taken`, `text`, optional):
-	+ Describe any actions taken in response to the incident.
-* **Safety measures taken** (`safety_measures`, `text`, optional):
-	+ Specify any safety measures taken to mitigate the incident.
-* **Incident reporter** (`incident_reporter`, `text`, required):
-	+ Provide your name and any other relevant details about yourself.
-* **Incident reported** (`incident_reported`, `date`, required):
-	+ Enter the date the incident was reported.
-* **Incident updated** (`incident_updated`, `date`, optional):
-	+ Enter the date the incident was updated if it has been revised.
+## Before Publishing
+Route this form to the correct records or safety office before making it public, and state expected turnaround and who is authorized to receive incident reports — do not make reports broadly accessible. This form requests an administrative summary; it does not replace immediate incident reporting to a supervisor, emergency services, or regulatory bodies, and it does not imply a legal investigation or compliance determination. Ensure personal and health information in requests is handled under your privacy and retention policies, with access limited to authorized staff. Clarify that requesters should first ensure any injuries have received appropriate care and that the scene has been made safe.
+
+## Tips
+* Be factual — describe what you observed, not assumed causes or fault.
+* Include the incident date and location exactly as recorded in the original incident log so the correct file is pulled.
+* If you need the report for an external party (insurer, regulator), note that in Purpose so any required approvals can be obtained.

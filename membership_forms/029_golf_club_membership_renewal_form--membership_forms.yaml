@@ -4,137 +4,104 @@ inputSchema:
     title: Golf Club Membership Renewal Form
     pages:
     - id: 1
-      name: membership_renewal
-      label: Membership Renewal
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: member_full_name
+      label: Member Full Name
+      hint: Enter your name exactly as it appears on your membership.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: name
-      label: name
-      hint: null
+      name: membership_number
+      label: Membership Number
+      hint: Found on your membership card or last invoice.
       type: text
       options: []
       required: false
     - id: 3
-      name: email
-      label: email
-      hint: null
+      name: contact_email
+      label: Contact Email Address
+      hint: Where we will send renewal confirmation and receipts.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Include area code for any urgent course notices.
       type: text
       options: []
       required: false
     - id: 5
-      name: payment_method
-      label: Payment Method
-      hint: null
+      name: membership_category
+      label: Membership Category
+      hint: Select the category you are renewing.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Full Individual
+      - Family
+      - Junior (Under 26)
+      - Senior
+      - Corporate
+      - Social / Non-Playing
+      required: true
     - id: 6
-      name: payment_details
-      label: Payment Details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: renewal_term
+      label: Renewal Term
+      hint: Choose how long you want to renew for.
+      type: select_one
+      options:
+      - Annual (12 months)
+      - Half-year (6 months)
+      - Monthly rolling
+      required: true
     - id: 7
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: intend_to_renew
+      label: Do You Intend to Renew at This Time?
+      hint: Let us know if you are renewing now or discussing options.
+      type: select_one
+      options:
+      - Yes, please renew my membership
+      - Not at this time — please contact me
+      - I wish to change category — please contact me
+      required: true
     - id: 8
-      name: note
-      label: Note
-      hint: null
+      name: payment_method
+      label: Preferred Payment Method
+      hint: How you would like to pay the renewal fee.
+      type: select_one
+      options:
+      - Bank transfer
+      - Credit or debit card
+      - Direct debit
+      - Pay in pro shop
+      required: false
+    - id: 9
+      name: auto_renew_consent
+      label: Automatic Renewal Consent
+      hint: Choose whether to enable auto-renewal next year.
+      type: select_one
+      options:
+      - Yes, enable auto-renewal
+      - No, I will renew manually
+      required: false
+    - id: 10
+      name: handicap_update
+      label: Handicap or Playing Information Update
+      hint: Optional — note any handicap changes or playing preferences.
       type: note
       options: []
       required: false
-    - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 11
-      name: output_file
-      label: Output File
-      hint: null
-      type: text
+      name: guest_or_family_additions
+      label: Family Members or Guests to Add
+      hint: Optional — list names to be added to a family or corporate membership.
+      type: note
       options: []
       required: false
     - id: 12
-      name: form_id
-      label: Form ID
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: form_category
-      label: Form Category
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: form_title
-      label: Form Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: form_description
-      label: Form Description
-      hint: null
-      type: text
+      name: additional_notes
+      label: Additional Notes for the Membership Office
+      hint: Anything else the office should know about your renewal.
+      type: note
       options: []
       required: false

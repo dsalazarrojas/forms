@@ -6,193 +6,212 @@ inputSchema:
     - id: 1
       name: first_name
       label: First Name
-      hint: null
+      hint: Enter your first name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: last_name
       label: Last Name
-      hint: null
+      hint: Enter your last name as it appears on official documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email_address
+      name: email
       label: Email Address
-      hint: null
+      hint: We use this to send you volunteer confirmations and updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
-      name: phone_number
+      name: phone
       label: Phone Number
-      hint: null
+      hint: Optional. Include your area code so coordinators can reach you.
       type: text
       options: []
       required: false
     - id: 5
-      name: volunteer_role
-      label: Volunteer Role
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: city
+      label: City
+      hint: Enter the city where you live or where you plan to volunteer.
+      type: text
+      options: []
       required: false
     - id: 6
-      name: skills
-      label: Skills
-      hint: null
-      type: select_multiple
+      name: state
+      label: State
+      hint: Select your state. Some volunteer sites require local availability.
+      type: select_one
       options:
-      - Skill 1
-      - Skill 2
-      - Skill 3
+      - New York
+      - California
+      - Illinois
+      - Texas
+      - Florida
+      - Pennsylvania
+      - Ohio
       required: false
     - id: 7
-      name: availability
-      label: Availability
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: volunteer_role
+      label: Volunteer Role
+      hint: Select the role you are most interested in. You can change it later if a better fit comes up.
+      type: select_one
+      options:
+      - Event Support
+      - Mentoring and Tutoring
+      - Administrative Support
+      - Fundraising
+      - Community Outreach
+      - Other
+      required: true
     - id: 8
-      name: available_time
-      label: Available Time
-      hint: null
-      type: time
-      options: []
+      name: skills
+      label: Skills
+      hint: Select the skills you can bring to a volunteer project.
+      type: select_multiple
+      options:
+      - Communication
+      - Event Planning
+      - Teaching and Tutoring
+      - Fundraising
+      - Social Media
+      - Data Entry
+      - Customer Service
+      - Other
       required: false
     - id: 9
-      name: volunteer_hours
-      label: Volunteer Hours
-      hint: null
+      name: volunteer_type
+      label: Volunteer Type
+      hint: Choose whether you want an ongoing commitment, a one-time event, or a short-term project.
+      type: select_one
+      options:
+      - Ongoing Volunteer
+      - One-Time Event
+      - Seasonal or Short-Term
+      required: false
+    - id: 10
+      name: volunteer_frequency
+      label: Volunteer Frequency
+      hint: Select how often you can commit to volunteering.
+      type: select_one
+      options:
+      - Weekly
+      - Monthly
+      - As Needed
+      - One Time
+      required: false
+    - id: 11
+      name: available_days
+      label: Available Days
+      hint: Select the days of the week you are typically available.
+      type: select_multiple
+      options:
+      - Weekdays
+      - Weekends
+      - Evenings
+      - Mornings
+      - Flexible
+      required: false
+    - id: 12
+      name: available_times
+      label: Available Times
+      hint: Select the time windows that work best for you.
+      type: select_multiple
+      options:
+      - Morning (8am to 12pm)
+      - Afternoon (12pm to 5pm)
+      - Evening (5pm to 9pm)
+      - Flexible
+      required: false
+    - id: 13
+      name: hours_per_week
+      label: Hours Per Week
+      hint: Enter the maximum number of hours you can volunteer each week. Leave blank if unsure.
       type: number
       options: []
       required: false
-    - id: 10
-      name: organization
-      label: Organization
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: work_experience
-      label: Work Experience
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 14
-      name: education
-      label: Education
-      hint: null
+      name: volunteer_experience
+      label: Volunteer Experience
+      hint: Briefly describe any previous volunteering you have done, if any.
       type: text
       options: []
       required: false
     - id: 15
-      name: volunteer_experience
-      label: Volunteer Experience
-      hint: null
+      name: why_volunteer
+      label: Why Do You Want to Volunteer?
+      hint: A short note about what you hope to contribute helps us place you well.
       type: text
       options: []
       required: false
     - id: 16
-      name: volunteer_type
-      label: Volunteer Type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Optional. Name of someone we can contact in case of an emergency while you are on site.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: volunteer_shift
-      label: Volunteer Shift
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Optional. Phone number for your emergency contact.
+      type: text
+      options: []
       required: false
     - id: 18
-      name: volunteer_frequency
-      label: Volunteer Frequency
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: organization
+      label: Organization
+      hint: If you are volunteering through a school, employer, or group, list its name here.
+      type: text
+      options: []
       required: false
     - id: 19
-      name: volunteer_committee
-      label: Volunteer Committee
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: department
+      label: Department
+      hint: Optional. The department or team within the organization above, if known.
+      type: text
+      options: []
       required: false
     - id: 20
-      name: comments
-      label: Comments
-      hint: null
-      type: note
+      name: job_title
+      label: Job Title
+      hint: Optional. Your current job title, if relevant to your volunteer interests.
+      type: text
       options: []
       required: false
     - id: 21
-      name: submit
-      label: Submit
-      hint: null
+      name: education
+      label: Education
+      hint: Optional. Your highest level of education or any training relevant to volunteering.
       type: text
       options: []
       required: false
     - id: 22
-      name: first_name
-      label: First Name
-      hint: null
+      name: work_experience
+      label: Work Experience
+      hint: Optional. Briefly describe work experience that could support a volunteer role.
       type: text
       options: []
       required: false
     - id: 23
-      name: last_name
-      label: Last Name
-      hint: null
+      name: comments
+      label: Comments
+      hint: Add any other information you want the volunteer coordinator to know.
       type: text
       options: []
       required: false
     - id: 24
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: application_date
+      label: Application Date
+      hint: Enter today's date. This records when you submitted your registration.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 25
-      name: phone
-      label: Phone
-      hint: null
+      name: signature
+      label: Signature
+      hint: Type your full name to confirm the information above is accurate and you consent to be contacted about volunteer opportunities.
       type: text
       options: []
-      required: false
+      required: true

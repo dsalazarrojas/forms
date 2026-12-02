@@ -1,28 +1,26 @@
-# excellence_in_customer_service_nomination_form - Help Guide
+# Customer Service Excellence Nomination - Help Guide
+
 ## Purpose
-The purpose of this form is to collect customer service excellence nominations for recognition or rewards within your organization. This form gathers information from users about a deserving employee or team member who provides outstanding customer service.
+Customers and colleagues use this form to nominate an employee whose customer service went beyond the ordinary. A good nomination names the person, describes the specific moment or pattern of service, and places it in a category the recognition committee can act on. Nominations feed directly into the monthly excellence awards, so concrete detail makes a real difference to who gets considered.
 
 ## How To Complete This Form
-1. To complete this form, start by filling in the User Input section with a brief description of the nominee's exceptional service.
-2. Next, enter the User's Name who is submitting the nomination.
-3. Provide the Nominee's Email address.
-4. Select the Department where the nominee works from the list of available options.
-5. Choose the type of recognition or award the nominee deserves (Recognition, Award, or Acknowledgment).
-6. If applicable, choose all types of recognition the nominee deserves (All of the Above).
-7. Enter the Nominee's Name.
-8. Provide the Nominee's Job Title.
+1. Describe what the nominee did, when it happened, and the impact it had.
+2. Pick the excellence category that best fits the story.
+3. Enter the nominee's full name, and their job title if you know it.
+4. Choose the department where the nominee works.
+5. Sign the nomination with your own name and email so the committee can follow up if needed.
 
 ## Field-by-Field Explanation
-- **User Input** (`User Input`, `text`, optional): A brief description of the nominee's exceptional service. Please keep it concise and descriptive.
-- **User Name** (`User Name`, `text`, optional): The name of the person submitting the nomination.
-- **Email** (`Email`, `email`, optional): The email address of the person submitting the nomination.
-- **Department** (`Department`, `select_one`, required): Select the department where the nominee works from the available options.
-- **Nomination Type** (`Nomination Type`, `select_multiple`, required): Choose the type of recognition the nominee deserves. You can select one or more from the options.
-- **Nominee's Name** (`Nominee's Name`, `text`, optional): Enter the name of the person being nominated.
-- **Nominee's Job Title** (`Nominee's Job Title`, `text`, optional): Enter the nominee's job title or position.
+* **Why Are They Nominated?** (`nomination_reason`, text, required): The story itself - what happened, when, and why it mattered.
+* **Your Name** (`name`, text, required): Named submissions only; anonymous entries are not reviewed.
+* **Your Email** (`email`, email, required): For follow-up questions from the committee.
+* **Nominee's Department** (`department`, select one, required): Administration, Customer Service, Finance, HR, Marketing, Operations, Sales, or Other.
+* **Excellence Category** (`excellence_category`, select one, required): Going above and beyond, turning a problem around, consistently excellent service, outstanding team support, or other.
+* **Nominee's Full Name** (`nominee_name`, text, required): Who is being nominated.
+* **Nominee's Job Title** (`nominee_job`, text, optional): Their role, if you know it - a best guess is fine.
 
-## Tips
-- Make sure to keep your nomination concise and clear.
-- Ensure that you're submitting a new nomination and not a duplicate.
-- Double-check that all required fields are filled out correctly.
-- If you need further assistance, contact [form@gic.mx](mailto:form@gic.mx).
+## Before publishing
+- State the eligibility rules next to the form: who can be nominated, whether self-nominations are allowed, and whether contractors or team leads qualify.
+- Publish the review calendar (for example, nominations close on the last day of each month) so submitters know when decisions happen.
+- Decide whether submitters' names are shared with nominees and say so before launch; do not promise anonymity unless the process guarantees it.
+- A nomination is a recommendation, not an award - make clear that submitting does not guarantee recognition, and never attach prizes to the form that have not been approved.

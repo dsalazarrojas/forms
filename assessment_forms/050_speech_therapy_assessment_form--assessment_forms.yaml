@@ -1,88 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: speechTherapyAssessmentForm
+    title: Speech Therapy Initial Assessment Form
     pages:
     - id: 1
-      name: patientname
-      label: Patient Name
-      hint: null
+      name: patient_name
+      label: Patient Full Name
+      hint: Enter the patient's full name as it appears on their record
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: age
-      label: Age
-      hint: null
-      type: number
+      name: date_of_birth
+      label: Date of Birth
+      hint: Select the patient's date of birth
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
       name: gender
       label: Gender
-      hint: null
+      hint: Select the patient's gender identity
       type: select_one
       options:
       - Male
       - Female
-      - Other
+      - Non-binary
+      - Prefer to self-describe
+      - Prefer not to say
       required: false
     - id: 4
-      name: date
-      label: Date
-      hint: null
+      name: assessment_date
+      label: Assessment Date
+      hint: Select the date this assessment was conducted
       type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: time
-      label: Time
-      hint: null
-      type: time
+      name: referral_reason
+      label: Reason for Referral
+      hint: Briefly describe why the patient was referred for speech therapy
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: note
-      label: Note
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: communication_concerns
+      label: Areas of Communication Concern
+      hint: Select all areas where difficulty has been observed
+      type: select_multiple
+      options:
+      - Speech sound production / articulation
+      - Language comprehension
+      - Expressive language
+      - Fluency / stuttering
+      - Voice quality or resonance
+      - Swallowing
+      - Social communication
+      required: true
     - id: 7
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: relevant_history
+      label: Relevant Medical and Developmental History
+      hint: Summarize any history relevant to communication (e.g., hearing, developmental milestones, prior therapy)
+      type: text
       options: []
       required: false
     - id: 8
-      name: phone
-      label: Phone
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List current medications that may affect communication or swallowing, or write None
       type: text
       options: []
       required: false
     - id: 9
-      name: category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - Assessment
-      - Evaluation
-      - Treatment
+      name: guardian_name
+      label: Parent or Guardian Name (if applicable)
+      hint: Enter the name of the parent or guardian for minors or supported patients
+      type: text
+      options: []
       required: false
     - id: 10
-      name: description
-      label: Description
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter an email where the care team can send follow-up instructions
+      type: email
       options: []
       required: false
     - id: 11
-      name: assignedtool
-      label: Assigned Tool
-      hint: null
+      name: contact_phone
+      label: Contact Phone Number
+      hint: Enter the best phone number for scheduling and follow-up
       type: text
       options: []
       required: false
+    - id: 12
+      name: assessment_notes
+      label: Clinician Assessment Notes
+      hint: Record observations from the assessment session, including screening results
+      type: text
+      options: []
+      required: false
+    - id: 13
+      name: clinician_name
+      label: Clinician Name
+      hint: Enter the name of the clinician conducting the assessment
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: next_steps
+      label: Recommended Next Steps
+      hint: Note any referrals, further evaluation, or therapy recommendations
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: consent_acknowledgment
+      label: Consent and Privacy Acknowledgment
+      hint: Confirm that the patient or guardian consents to this assessment and understands how information will be stored
+      type: select_one
+      options:
+      - I consent to this assessment and to secure storage of the information provided
+      - I do not consent at this time
+      required: true

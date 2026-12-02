@@ -1,50 +1,34 @@
-thinking
-... 
-This form is used to assess a schema, which is a set of rules and definitions that determine the structure and format of data. The purpose of this form is to collect information about a schema, including its name, type, description, version, data source, and other relevant details. This information is crucial for schema owners to track and manage their schemas effectively.
+# Data Schema Assessment Questionnaire - Help Guide
 
-The form consists of multiple pages with various fields to input different types of information.
+## Purpose
 
-### schema_assessment_questionnaire - Help Guide
+This questionnaire is used by data owners, engineers, or analysts to record a point-in-time assessment of a data schema — what it models, where its data comes from, how often it changes, its current quality and lifecycle status, and what should happen next. Each submission assesses one schema so reviews can be compared over time.
 
-#### Purpose
+## How To Complete This Form
 
-The form is used to gather information about a schema, which will be used for assessment and management purposes.
+Enter the schema's name, version, and a brief description of what it models, then select its type, data source, update frequency, quality, owner, and status. Add the last and next review dates if known, and use the findings and recommendations fields to record what the assessment concluded and what actions should follow.
 
-#### How To Complete This Form
+## Field-by-Field Explanation
 
-1.  To start, select a schema name from the first page.
-2.  On the second page, select the schema type.
-3.  On the following pages, input the schema description, version, data source, and other relevant information.
-4.  For fields like data frequency, quality, and status, select the appropriate options from the dropdown menu.
-5.  If you want to add any comments or recommendations, you can do so on the designated fields.
-6.  On the last pages, input the last reviewed and next reviewed dates and times, and select the last and next reviewed by names.
+* **Schema Name** (`schema_name`, text, required): The name or identifier of the schema being assessed.
+* **Schema Version** (`schema_version`, text, required): The current version, for example 2.1.
+* **Brief Description of the Schema** (`schema_description`, text, required): What the schema models and where it is used.
+* **Schema Type** (`schema_type`, select_one, required): Relational, API or message, warehouse or analytics, or other.
+* **Primary Data Source** (`data_source`, text, required): Where the data comes from.
+* **How often does the data change?** (`update_frequency`, select_one, required): Real-time, daily, weekly, monthly, or on demand.
+* **Overall Data Quality** (`data_quality`, select_one, required): High, moderate, or low.
+* **Schema Owner or Owning Team** (`schema_owner`, text, required): The responsible person or team.
+* **Current Status** (`schema_status`, select_one, required): Active, draft, deprecated, or retired.
+* **Last Review Date** (`review_date`, date, optional): When the schema was last reviewed.
+* **Next Planned Review Date** (`next_review_date`, date, optional): When the next review is scheduled.
+* **Key Findings From This Assessment** (`assessment_findings`, text, optional): Main findings — what is working and what needs attention.
+* **Recommendations and Next Steps** (`recommendations`, text, optional): Concrete actions or decisions from the assessment.
 
-#### Field-by-Field Explanation
+## Before Publishing
 
-* **Schema Name** (1, text, required): Enter a unique and descriptive name for the schema.
-* **Schema Type** (2, select_one, required): Select whether the schema is 'Yes' or 'No'.
-* **Schema Description** (3, text, required): Provide a detailed description of the schema.
-* **Schema Version** (4, text, required): Enter the version number of the schema.
-* **Data Source** (5, text, required): Specify the source of the data.
-* **Data Frequency** (6, select_one, required): Select whether data is 'Yes' or 'No'.
-* **Data Quality** (7, select_multiple, required): Choose one or multiple options for data quality: 'Good', 'Poor'.
-* **Schema Owner** (8, select_multiple, required): Select one or multiple options for schema owner: 'Yes', 'No'.
-* **Schema Status** (9, select_multiple, required): Choose one or multiple options for schema status: 'Active', 'Inactive'.
-* **Schema Category** (10, select_multiple, required): Select one or multiple options for schema category: 'Yes', 'No'.
-* **Schema Priority** (11, select_one, required): Select whether the schema is 'Yes' or 'No'.
-* **Schema Comments** (12, text, optional): Enter any comments or feedback about the schema.
-* **Schema Recommendations** (13, text, optional): Provide any recommendations for the schema.
-* **Schema Reviewers** (14, text, optional): List the names of reviewers for the schema.
-* **Schema Review Comments** (15, text, optional): Enter any review comments about the schema.
-* **Schema Last Reviewed** (16, date, optional): Input the date of the last review.
-* **Schema Last Reviewed By** (17, text, optional): Select the name of the last reviewer.
-* **Schema Last Reviewed At** (18, time, optional): Input the time of the last review.
-* **Schema Last Reviewed Time** (19, time, optional): Input the time of the last review.
-* **Schema Last Reviewed Date** (20, date, optional): Input the date of the last review.
-* **Schema Last Reviewed By Name** (21, text, optional): Select the name of the last reviewer.
-* **Schema Next Reviewed Date** (22, date, optional): Input the date of the next review.
-* **Schema Next Reviewed By** (23, text, optional): Select the name of the next reviewer.
-* **Schema Next Reviewed At** (24, time, optional): Input the time of the next review.
-* **Schema Next Reviewed Time** (25, time, optional): Input the time of the next review.
+This form supports internal data governance; it does not by itself certify that a schema is correct, compliant, or production-ready. Make clear who will see the assessments and how they feed into change control, and do not promise downstream guarantees from a single questionnaire. The Yes and No placeholders that previously appeared for type, frequency, and status have been replaced with real categories — verify they match the types and statuses your organization actually uses before publishing, and adjust the option lists if needed.
 
-This form is designed to help schema owners to assess and manage their schemas effectively. Please fill in the form accurately and provide as much detail as possible. If you have any questions or need help, feel free to ask.
+## Tips
+
+* Complete one form per schema version so the version field remains a reliable audit trail.
+* Schedule the next review date at the time you submit the assessment — overdue reviews are a common source of schema drift.

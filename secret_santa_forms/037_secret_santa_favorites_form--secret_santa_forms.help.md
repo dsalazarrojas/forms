@@ -1,36 +1,32 @@
 # Secret Santa Favorites Form - Help Guide
 ## Purpose
-This form is designed to collect information about each participant's favorite items for the Secret Santa gift exchange.
+The Secret Santa Favorites Form lets each participant in a Secret Santa gift exchange share the gifts they would actually like to receive. It collects gift ideas, interests, sizes, budget preferences, and things to avoid so each participant's assigned Secret Santa can pick a thoughtful gift within the group's limits. It is filled out by every participant, one form per person.
 
 ## How To Complete This Form
+To complete this form, please follow these steps:
 
-To complete this form, follow these steps:
-
-*   Fill out your name in the "Your Gift Giver Name" field.
-*   For each gift receiver, fill out their name in the corresponding field (e.g., "Gift Receiver 1 Name", "Gift Receiver 2 Name", etc.).
-*   After filling out each gift receiver's name, select their favorite items from the options provided.
+1. Enter your name so your list can be matched to you.
+2. List a few gifts you would be excited to receive; specific ideas help your Santa most.
+3. Add optional details like hobbies, favorite stores, sizes, and things to avoid.
+4. If your group has a gift budget, select the matching range so your Santa stays within it.
+5. Submit the form by your organizer's deadline so your Santa has time to shop.
 
 ## Field-by-Field Explanation
 
-*   **Gift Receiver Name** (`gift_receiver_name`, text, optional): Enter the name of the gift receiver for whom you are selecting a gift.
-*   **Favorite Item 1** (`gift_receiver_1_favorite_item`, select multiple, optional): Select the favorite items of Gift Receiver 1. You can choose more than one item.
-*   **Favorite Item 2** (`gift_receiver_2_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 2.
-*   **Favorite Item 3** (`gift_receiver_3_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 3.
-*   **Favorite Item 4** (`gift_receiver_4_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 4.
-*   **Favorite Item 5** (`gift_receiver_5_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 5.
-*   **Favorite Item 6** (`gift_receiver_6_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 6.
-*   **Favorite Item 7** (`gift_receiver_7_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 7.
-*   **Favorite Item 8** (`gift_receiver_8_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 8.
-*   **Favorite Item 9** (`gift_receiver_9_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 9.
-*   **Favorite Item 10** (`gift_receiver_10_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 10.
-*   **Favorite Item 11** (`gift_receiver_11_favorite_item`, select one, optional): Select the favorite item of Gift Receiver 11.
-*   **Your Gift Giver Name** (`gift_giver_name`, text, optional): Enter your name as the gifter. 
+* **Your Name**: Required. This is how your Secret Santa finds your list.
+* **Your Email**: Optional. Only used by the organizer if they need to reach you about the exchange.
+* **Gift Ideas**: Required. List a few specific gifts you would genuinely enjoy. The more specific, the better.
+* **Hobbies and Interests**: Optional. Hobbies that could inspire a thoughtful gift.
+* **Favorite Colors**: Optional. Useful for accessories, mugs, or clothing.
+* **Favorite Stores**: Optional. Stores or brands you like shopping at.
+* **Clothing or Shoe Size**: Optional. Only include this if your group exchanges clothing or accessories.
+* **Would You Enjoy a Gift Card?**: Optional. Answer Yes, No, or No Preference so your Santa knows if a gift card is welcome.
+* **Gift Card Store Preference**: Optional. If you would enjoy a gift card, name a store or brand you like.
+* **Gift Budget Range**: Optional. Select the range that matches your group's gift limit.
+* **Things to Avoid**: Optional. Allergies, aversions, or items you do not want to receive.
+* **Favorite Snacks or Drinks**: Optional. Snacks, candy, coffee, or drinks you enjoy.
+* **One Item on Your Wishlist**: Optional. A single specific item you would be thrilled to receive.
+* **Notes for Your Secret Santa**: Optional. Anything else that helps your Santa pick a great gift.
 
-## Tips
-
-*   Double-check each field to ensure accuracy and relevance.
-*   Fill out each field carefully to avoid data duplication and errors.
-*   Review each gift receiver's field to select their correct favorite item.
-*   Ensure you fill out your name as the gifter accurately.
-*   If you're unsure about any field, review the form again or ask for clarification.
-*   Remember, this form is designed to facilitate the Secret Santa gift exchange, so fill out the fields carefully to make it successful.
+## Before publishing
+Before you publish this form, set a submission deadline that gives everyone time to shop before your exchange date, and share that deadline on your page. Decide who can see the responses: the organizer, the participant, and that participant's assigned giver usually need access, and your published page should say so. Since the form can reveal personal details like sizes, allergies, and store preferences, keep responses private and do not post them where the whole group can see them. If your group has a fixed gift budget, make sure the budget options on the form match that limit.

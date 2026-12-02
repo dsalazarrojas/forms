@@ -1,23 +1,31 @@
-# oppositional_defiant_disorder_odd_assessment_questionnaire - Help Guide
+# Oppositional Defiant Disorder Intake Questionnaire - Help Guide
 
 ## Purpose
-The Oppositional Defiant Disorder (ODD) Assessment Questionnaire is a tool used to evaluate an individual's behavior and symptoms associated with Oppositional Defiant Disorder. This form is designed to help healthcare professionals assess the severity of ODD symptoms and develop a treatment plan.
+This questionnaire is a structured intake aid for mental health professionals who are gathering information during an initial evaluation of a child or adolescent. It collects the respondent's observations of behavior patterns, how long the behaviors have been present, where they occur, and any supports already being considered. The results are meant to support a clinician's professional evaluation, not to diagnose on their own.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Answer all required fields (marked as "required" in the form).
-2. For select_multiple fields (e.g., "odd_symptoms", "behavior_patterns", "emotional_response", "treatment_plan", "follow_up"), select all applicable options that apply to the individual being assessed.
-3. For select_one fields (e.g., "social_interactions"), select only one option that best describes the individual's behavior.
+1. Enter the patient's name, age, the date, and who is completing the questionnaire.
+2. For each behavior group, select every option that has been observed in the past six months.
+3. Indicate how long the behaviors have been present and, if known, where they appear.
+4. Note any prior assessment and select the interventions and follow-up steps being considered.
+5. Clinicians may add their own notes in the final field before saving the record.
 
 ## Field-by-Field Explanation
+* **Patient or Client Name**: Full name of the child or adolescent being assessed.
+* **Patient or Client Age**: Age of the person being assessed, in years.
+* **Respondent Relationship to Patient**: Who is completing the questionnaire.
+* **Assessment Date**: Date the questionnaire is completed.
+* **Angry or Irritable Mood - Select All That Apply**: Behavior such as losing temper, being easily annoyed, or being often angry.
+* **Argumentative or Defiant Behavior - Select All That Apply**: Behavior such as arguing with authority, refusing rules, provoking others, or blaming others.
+* **Vindictiveness - Select All That Apply**: Behavior such as being spiteful, holding grudges, or seeking revenge.
+* **How Long Have These Behaviors Been Present?**: Whether the behaviors have lasted less than or more than six months.
+* **Approximate Age When Behaviors First Started**: Optional age of onset.
+* **Where Do the Behaviors Appear? - Select All That Apply**: Settings such as home, school, the community, or with peers.
+* **Family History Notes**: Optional notes on relevant family history.
+* **Has the Patient Had a Prior Assessment for These Behaviors?**: Whether the person was formally assessed or diagnosed before.
+* **Interventions Being Considered - Select All That Apply**: Supports such as training, therapy, school help, or behavioral plans.
+* **Follow-Up Plans - Select All That Apply**: Agreed next steps such as follow-up appointments or referrals.
+* **Clinician Notes**: Optional observations for the clinical record.
 
-* **What is the Oppositonal Defiant Disorder (ODD) / What is the Oppositonal Defiant Disorder (ODD)** (`title`, text, required/true): This field is an opportunity to briefly describe Oppositional Defiant Disorder and its relevance to the assessment.
-* **odd_symptoms** (`oodd_symptoms`, select_multiple, false): Select all applicable symptoms of Oppositional Defiant Disorder that apply to the individual being assessed. These symptoms can help identify the severity and specific characteristics of the disorder.
-* **Behavior Patterns** (`behavior_patterns`, select_multiple, false): Select all applicable behavior patterns that are associated with Oppositional Defiant Disorder. These patterns can help healthcare professionals understand the individual's behavior and develop a treatment plan.
-* **Social Interactions** (`social_interactions`, select_one, true): Select one option that best describes the individual's social interactions. This field helps healthcare professionals understand how the individual interacts with others and how this may be related to their Oppositional Defiant Disorder symptoms.
-* **Emotional Response** (`emotional_response`, select_multiple, true): Select all applicable emotional responses that are associated with Oppositional Defiant Disorder. These responses can help healthcare professionals understand how the individual responds emotionally to situations and how this may be related to their symptoms.
-* **Family History** (`family_history`, text, false): This field is not required, but providing information about the individual's family history can be helpful in understanding their Oppositional Defiant Disorder.
-* **Treatment Plan** (`treatment_plan`, select_multiple, true): Select all applicable treatment plans that may be beneficial for the individual with Oppositional Defiant Disorder. This field helps healthcare professionals develop a comprehensive treatment plan.
-* **Follow-up** (`follow_up`, select_multiple, false): Select all applicable follow-up plans that may be beneficial for the individual with Oppositional Defiant Disorder. This field helps healthcare professionals schedule follow-up appointments and ensure the individual receives ongoing care.
-* **Review** (`review`, text, false): This field is for any additional comments or notes about the individual's Oppositional Defiant Disorder.
+## Before publishing
+This questionnaire is a general intake aid and is not a validated diagnostic instrument. It does not produce a diagnosis of Oppositional Defiant Disorder and must never be used to diagnose, to score symptom severity, or to determine treatment on its own. Before publishing, have a qualified professional review the items against the diagnostic criteria and practices they actually use, and only share the form through channels that protect confidential health information. Remove or replace any items that do not fit your practice's scope, and follow your jurisdiction's rules for storing and retaining patient records.

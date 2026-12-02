@@ -1,39 +1,29 @@
-# Homework Help Order Form - Help Guide
+# Homework Help Request Form - Help Guide
+
 ## Purpose
-The Homework Help Order Form is used by students to submit requests for assistance with homework problems or questions. The form collects personal details, problem descriptions, and submission information to enable teachers or administrators to provide help with homework.
+This form lets students request targeted help with a specific homework assignment. It collects the student's contact details, class and subject, the exact question or problem, and the due date so a teacher or tutor can prioritize and respond with an explanation, worked example, or feedback — not a completed assignment on the student's behalf.
 
 ## How To Complete This Form
-To fill out the form, follow these steps:
-
-1. Enter your first name in the "First Name" field.
-2. Enter your last name in the "Last Name" field.
-3. Enter your email address in the "Email" field.
-4. Enter your phone number in the "Phone" field.
-5. Describe the problem or question you need help with in the "Question" field.
-6. Select the relevant subject(s) (e.g., math, science, history) in the "Subject" field.
-7. Select the class you are in (e.g., 2A, 3B, 4C) in the "Class" field.
-8. Upload any attachments related to the problem in the "Attachment" fields.
-9. Select who submitted the request (e.g., student, teacher) in the "Submitted By" field.
-10. Enter the date and time the request was submitted in the "Submitted Date" and "Submitted Time" fields.
+Enter your name and school email, select your class and subject area, and describe the specific question you are stuck on. Include the assignment title and due date, choose the type of help you need, and add any extra context in the notes field. Submit one form per question so each request can be tracked separately.
 
 ## Field-by-Field Explanation
+* **Student First Name** — Your first name. Required.
+* **Student Last Name** — Your last name. Required.
+* **Student Email** — School email where the response will be sent. Required.
+* **Student Phone** — Optional number for urgent follow-up.
+* **Class** — Your section (2A, 3B, 4C, or Other). Required.
+* **Subject Area** — Which subject the homework belongs to (Mathematics, Science, etc.). Required.
+* **Teacher Name** — Teacher who assigned the work, if known.
+* **Assignment Title** — Title or chapter of the assignment.
+* **Question or Problem Details** — The specific problem or question you need help with. Required.
+* **Due Date** — When the homework is due. Required.
+* **Type of Help Needed** — Whether you want a concept explanation, step-by-step walkthrough, review of your attempt, or study resources. Required.
+* **Additional Notes** — Anything else the tutor should know.
 
-* **First Name (Text, Required)**: Enter your first name here.
-* **Last Name (Text, Optional)**: Enter your last name here.
-* **Email (Email, Optional)**: Enter your email address here.
-* **Phone (Text, Optional)**: Enter your phone number here.
-* **Question (Text, Optional)**: Describe the problem or question you need help with.
-* **Subject (Select Multiple, Optional)**: Select the relevant subject(s) for your request.
-* **Class (Select One, Optional)**: Select the class you are in.
-* **Attachment (Text, Optional)**: Upload any attachments related to the problem.
-* **Teacher's Name (Text, Optional)**: Enter your teacher's name (if applicable).
-* **Teacher's Email (Email, Optional)**: Enter your teacher's email (if applicable).
-* **Assigned to (Select One, Optional)**: Select the person or tool assigned to assist with the request (e.g., "chatjimmy", "other").
-* **Submitter (Text, Optional)**: Enter a name for the person or group submitting the request (e.g., "student", "teacher").
-* **Submitter Email (Email, Optional)**: Enter the email address of the person or group submitting the request.
-* **Due Date (Date, Optional)**: Enter the date by which the request should be completed.
-* **Due Time (Time, Optional)**: Enter the time by which the request should be completed.
-* **Notes (Note, Optional)**: Enter any additional notes or comments about the request.
-* **Submitted By (Select One, Optional)**: Select who submitted the request (e.g., "student", "teacher").
-* **Submitted Date (Date, Optional)**: Enter the date the request was submitted.
-* **Submitted Time (Time, Optional)**: Enter the time the request was submitted.
+## Before Publishing
+Decide who will answer requests and publish an expected turnaround time (e.g., within one school day) so students plan accordingly. This form is for learning support — make clear in your course policy that tutors will explain and guide rather than complete work for the student, and that academic-integrity rules still apply. Limit student contact data to the tutoring team, and align any phone-number collection with your school's privacy policy and parental-consent requirements for minors. Replace the example class codes (2A, 3B, 4C) with your real roster if different.
+
+## Tips
+* Copy the exact problem statement rather than paraphrasing, so the tutor addresses the right question.
+* If you have already attempted the problem, describe what you tried and where you got stuck.
+* Submit early — requests sent the night before the due date may not be answered in time.

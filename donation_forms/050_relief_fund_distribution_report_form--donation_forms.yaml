@@ -4,120 +4,145 @@ inputSchema:
     title: Relief Fund Distribution Report Form
     pages:
     - id: 1
-      name: donor_id
-      label: Donor Id
-      hint: null
+      name: distribution_id
+      label: Distribution Reference Number
+      hint: Enter your fund's internal reference number for this distribution, if one is used.
       type: text
       options: []
       required: false
     - id: 2
-      name: donation_date
-      label: Donation Date
-      hint: null
+      name: distribution_date
+      label: Distribution Date
+      hint: Enter the date the funds were sent to the recipient.
       type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: amount
-      label: Amount
-      hint: null
-      type: number
+      name: donor_name
+      label: Donor Name
+      hint: Enter the name of the donor or donating organization whose funds are being distributed.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: recipient_name
-      label: Recipient Name
-      hint: null
+      name: donor_id
+      label: Donor ID
+      hint: Enter your internal donor identifier, if you keep one on file.
       type: text
       options: []
       required: false
     - id: 5
-      name: recipient_email
-      label: Recipient Email
-      hint: null
+      name: donor_email
+      label: Donor Email Address
+      hint: Enter the donor's email if you may need to send a distribution acknowledgment.
       type: email
       options: []
       required: false
     - id: 6
-      name: recipient_phone
-      label: Recipient Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: total_donations
-      label: Total Donations
-      hint: null
+      name: distribution_amount
+      label: Amount Distributed (USD)
+      hint: Enter the exact amount of funds distributed in this transaction.
       type: number
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: fund_program
+      label: Relief Program
+      hint: Select the program or purpose these funds were distributed under.
+      type: select_one
+      options:
+      - General relief
+      - Housing assistance
+      - Medical assistance
+      - Food assistance
+      - Utility assistance
+      - Disaster response
+      - Other
+      required: true
+    - id: 8
+      name: recipient_name
+      label: Recipient Name
+      hint: Enter the full name of the person or family receiving the funds.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: form_submitted_by
-      label: Form Submitted By
-      hint: null
+      name: recipient_id
+      label: Recipient ID
+      hint: Enter your internal identifier for the recipient, if you keep one on file.
       type: text
       options: []
       required: false
     - id: 10
-      name: form_submitted_on
-      label: Form Submitted On
-      hint: null
-      type: date
+      name: recipient_email
+      label: Recipient Email Address
+      hint: Enter the recipient's email if they need to be contacted about this distribution.
+      type: email
       options: []
       required: false
     - id: 11
-      name: submitted_by
-      label: Submitted By
-      hint: null
+      name: recipient_phone
+      label: Recipient Phone Number
+      hint: Enter a phone number for the recipient if contact is needed.
       type: text
       options: []
       required: false
     - id: 12
-      name: submitted_on
-      label: Submitted On
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: disbursement_method
+      label: Disbursement Method
+      hint: Select how the funds were delivered to the recipient.
+      type: select_one
+      options:
+      - Bank transfer
+      - Check
+      - Cash
+      - Gift card
+      - Direct payment to vendor
+      - Other
+      required: true
     - id: 13
-      name: donor_id
-      label: Donor Id
-      hint: null
+      name: payment_reference
+      label: Payment Reference
+      hint: Enter the check number, transfer reference, or receipt number so the payment can be traced.
       type: text
       options: []
       required: false
     - id: 14
-      name: donation_status
-      label: Donation Status
-      hint: null
-      type: select_multiple
+      name: approval_status
+      label: Approval Status
+      hint: Select the current approval status of this distribution.
+      type: select_one
       options:
-      - Active
-      - Inactive
-      - Archived
-      required: false
+      - Approved
+      - Pending
+      - Rejected
+      - Needs follow-up
+      required: true
     - id: 15
-      name: recipient_status
-      label: Recipient Status
-      hint: null
-      type: select_multiple
-      options:
-      - Active
-      - Inactive
-      - Archived
-      required: false
+      name: approved_by
+      label: Approved By
+      hint: Enter the name of the person who approved or rejected this distribution.
+      type: text
+      options: []
+      required: true
     - id: 16
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: distribution_notes
+      label: Distribution Notes
+      hint: Add any context about the recipient, the approval, or the payment.
+      type: text
       options: []
       required: false
+    - id: 17
+      name: reporting_period
+      label: Reporting Period
+      hint: Enter the reporting period this distribution belongs to, such as July 2026, if your fund tracks periods.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: reported_by
+      label: Report Completed By
+      hint: Enter the name of the staff member completing this report.
+      type: text
+      options: []
+      required: true

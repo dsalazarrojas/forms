@@ -1,192 +1,124 @@
 inputSchema:
   type: object
   properties:
-    title: weekly_lunch_order_form
+    title: Weekly Lunch Order Form
     pages:
     - id: 1
-      name: name
-      label: first_name
-      hint: null
-      type: text
+      name: introduction
+      label: Place your lunch order for the upcoming week. Fill in your details, pick your meal, and submit before the weekly cutoff so the kitchen can prepare your order.
+      hint: Orders close Thursday at 5:00 PM. You will receive a confirmation email once your order is accepted.
+      type: note
       options: []
       required: true
     - id: 2
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 3
-      name: phone
-      label: phone
-      hint: null
+      name: employee_name
+      label: Full name
+      hint: Your name as it appears on your employee record, so the kitchen can match your order at pickup.
       type: text
       options: []
       required: true
-    - id: 4
-      name: note
-      label: special_instructions
-      hint: null
-      type: note
+    - id: 3
+      name: email
+      label: Work email address
+      hint: Confirmation and any changes to your order will be sent to this address.
+      type: email
       options: []
-      required: false
-    - id: 5
-      name: select_one
-      label: select_one
-      hint: Select an option
+      required: true
+    - id: 4
+      name: department
+      label: Department or team
+      hint: Optional. Helps the office track orders by team.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 6
-      name: select_multiple
-      label: select_multiple
-      hint: Select multiple options
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 7
-      name: date
-      label: date
-      hint: null
+      - Sales
+      - Marketing
+      - Engineering
+      - Operations
+      - Finance
+      - HR
+      - Other
+      required: false
+    - id: 5
+      name: delivery_date
+      label: Which day is this order for?
+      hint: Select the weekday this lunch should be delivered to the office.
       type: date
       options: []
       required: true
-    - id: 8
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
+    - id: 6
+      name: meal_selection
+      label: Which meal would you like?
+      hint: Choose one meal. Today's menu rotates, so check the weekly menu board for this week's options.
+      type: select_one
+      options:
+      - Chicken Caesar Wrap
+      - Turkey Club Sandwich
+      - Veggie Buddha Bowl
+      - Pasta with Marinara
+      - Grilled Chicken Rice Bowl
+      - Soup and Salad Combo
+      - Other
       required: true
+    - id: 7
+      name: sides
+      label: Add any sides (select all that apply)
+      hint: Optional. Choose as many sides as you like.
+      type: select_multiple
+      options:
+      - Chips
+      - Cookie
+      - Fruit
+      - Drink
+      - No side
+      required: false
+    - id: 8
+      name: dietary_restrictions
+      label: Do you have any dietary needs or allergies?
+      hint: Optional. Select all that apply so the kitchen can prepare your meal safely.
+      type: select_multiple
+      options:
+      - Vegetarian
+      - Vegan
+      - Gluten-free
+      - Nut allergy
+      - Dairy-free
+      - No restrictions
+      required: false
     - id: 9
-      name: decimal
-      label: price
-      hint: null
+      name: quantity
+      label: How many lunches are you ordering?
+      hint: Enter a whole number. Most people order one; use a higher number only if you are ordering for a group.
       type: number
       options: []
       required: true
     - id: 10
-      name: integer
-      label: quantity
-      hint: null
-      type: number
+      name: special_instructions
+      label: Special instructions or allergy notes
+      hint: Optional. Write any allergy or preparation details here so the kitchen is aware before they cook.
+      type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: note
-      label: special_instructions_2
-      hint: null
-      type: note
+      name: cost_center
+      label: Cost center or billing code
+      hint: Optional. Only needed if your team charges lunches to a specific cost code.
+      type: text
       options: []
       required: false
     - id: 12
-      name: email
-      label: email_2
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 13
-      name: phone
-      label: phone_2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: select_one
-      label: select_one_2
-      hint: Select an option
+      name: payment_choice
+      label: How will this order be paid for?
+      hint: Optional. Select how the meal is billed if it affects your team's accounting.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 15
-      name: select_multiple
-      label: select_multiple_2
-      hint: Select multiple options
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 16
-      name: decimal
-      label: price_2
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: integer
-      label: quantity_2
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: note
-      label: special_instructions_3
-      hint: null
-      type: note
+      - Company account
+      - Personal expense
+      - Not sure
+      required: false
+    - id: 13
+      name: comments
+      label: Anything else we should know?
+      hint: Optional. For example, a preferred pickup time or a change you would like to see in the menu.
+      type: text
       options: []
       required: false
-    - id: 19
-      name: email
-      label: email_3
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 20
-      name: phone
-      label: phone_3
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: select_one
-      label: select_one_3
-      hint: Select an option
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 22
-      name: select_multiple
-      label: select_multiple_3
-      hint: Select multiple options
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 23
-      name: decimal
-      label: price_3
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: integer
-      label: quantity_3
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: true

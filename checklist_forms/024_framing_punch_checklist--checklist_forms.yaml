@@ -1,70 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: framing_punch_checklist
+    title: Framing Punch List Inspection
     pages:
     - id: 1
-      name: task_list
-      label: task_list
-      hint: null
+      name: project_name
+      label: Project Name
+      hint: The job site or development this inspection belongs to.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: required_tools
-      label: required_tools
-      hint: null
+      name: building_or_unit
+      label: Building Or Unit Inspected
+      hint: The precise building, floor, or unit walked during this inspection.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: inspector_name
+      label: Inspector Name
+      hint: Who performed the walkthrough and is accountable for the findings.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: inspection_date
+      label: Inspection Date
+      hint: When the walkthrough took place.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: areas_inspected
+      label: Areas Inspected
+      hint: Check every framing element covered by this walk.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: equipment_used
-      label: equipment_used
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: task_requirements
-      label: task_requirements
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: additional_notes
-      label: additional_notes
-      hint: null
-      type: note
-      options: []
+      - Exterior walls
+      - Interior walls
+      - Ceilings
+      - Floors and subfloor
+      - Door and window openings
+      - Stairs
+      - Attic or roof framing
+      - Other
       required: false
     - id: 6
-      name: tools_used
-      label: tools_used
-      hint: null
-      type: text
-      options: []
+      name: defect_types_found
+      label: Defect Types Found
+      hint: Check the categories of problems observed during the walk.
+      type: select_multiple
+      options:
+      - Missing or damaged studs
+      - Twisted or crowned studs
+      - Missing or undersized headers
+      - Improper nailing or fasteners
+      - Missing fire blocking
+      - Out-of-plumb or out-of-level walls
+      - Incorrect on-center spacing
+      - Other
       required: false
     - id: 7
-      name: equipment_notes
-      label: equipment_notes
-      hint: null
-      type: text
-      options: []
+      name: overall_severity
+      label: Overall Severity
+      hint: The worst rating among the items found on this walk.
+      type: select_one
+      options:
+      - None found
+      - Cosmetic only
+      - Minor, fix before drywall
+      - Major, possible structural concern
       required: false
     - id: 8
-      name: assigned_tool
-      label: assigned_tool
-      hint: null
-      type: text
+      name: items_count
+      label: Number Of Punch Items Recorded
+      hint: Total count of individual items written up for this area.
+      type: number
       options: []
       required: false
     - id: 9
-      name: assigned_technician
-      label: assigned_technician
-      hint: null
+      name: responsible_trade
+      label: Trade Responsible For Corrections
+      hint: The crew that will perform the fixes.
+      type: select_one
+      options:
+      - Framing crew
+      - General contractor
+      - Electrical
+      - Plumbing
+      - HVAC
+      - Other
+      required: false
+    - id: 10
+      name: correction_deadline
+      label: Correction Deadline
+      hint: The agreed date for completing the repairs so downstream trades are not delayed.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: reinspection_required
+      label: Reinspection Required
+      hint: Whether a verification walk is needed once corrections are complete.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not yet determined
+      required: false
+    - id: 12
+      name: reinspection_date
+      label: Scheduled Reinspection Date
+      hint: The booked date for the follow-up walk, if known.
+      type: date
+      options: []
+      required: false
+    - id: 13
+      name: punch_notes
+      label: Punch Notes
+      hint: Exact locations, dimensions, and photo references for each item.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: supervisor_name
+      label: Supervisor Reviewing This List
+      hint: The supervisor or superintendent who reviewed and issued the list.
       type: text
       options: []
       required: false

@@ -1,80 +1,75 @@
 inputSchema:
   type: object
   properties:
-    title: recipe_ingredients_cost_report_form
+    title: Recipe Ingredient Cost Report
     pages:
     - id: 1
       name: recipe_title
-      label: Recipe Title
-      hint: null
+      label: Recipe Name
+      hint: The dish exactly as it appears on your menu or production sheet.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: ingredients
-      label: Ingredients
-      hint: null
-      type: select_multiple
-      options:
-      - Ingredient 1
-      - Ingredient 2
-      - Ingredient 3
-      required: false
+      label: Ingredient List
+      hint: List every ingredient with its quantity and unit, for example "500 g flour, 250 ml milk, 4 eggs".
+      type: text
+      options: []
+      required: true
     - id: 3
       name: ingredient_cost
-      label: Cost
-      hint: null
+      label: Total Ingredient Cost for the Batch
+      hint: Add up what the full ingredient list cost at your latest purchase prices.
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: recipe_yield
       label: Recipe Yield
-      hint: null
-      type: number
+      hint: What one batch produces, with units - for example "24 portions", "2 loaves", or "5 liters".
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: ingredient_cost_per_unit
-      label: Cost Per Unit
-      hint: null
+      label: Cost per Yield Unit
+      hint: Batch cost divided by yield - for example 18.40 divided by 24 portions equals about 0.77 per portion.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: cost
-      label: Cost
-      hint: null
+      label: Additional Costs (Labor, Packaging)
+      hint: Any costs you include beyond ingredients, such as packaging or prep labor, for this batch.
       type: number
       options: []
       required: false
     - id: 7
       name: ingredient_weight
-      label: Ingredient Weight
-      hint: null
+      label: Finished Batch Weight or Volume
+      hint: Total finished weight or volume of the batch, if your kitchen tracks it.
       type: number
       options: []
       required: false
     - id: 8
       name: recipe_cost
-      label: Recipe Cost
-      hint: null
+      label: Total Recipe Cost
+      hint: Ingredient cost plus any additional costs entered above.
       type: number
       options: []
-      required: false
+      required: true
     - id: 9
       name: ingredient_notes
-      label: Ingredient Notes
-      hint: null
-      type: note
+      label: Notes
+      hint: Anything affecting these numbers - price swings, supplier changes, seasonal substitutions, or waste observed.
+      type: text
       options: []
       required: false
     - id: 10
-      name: submit
-      label: Submit
-      hint: null
-      type: select_one
-      options:
-      - Submit
-      - Cancel
-      required: false
+      name: prepared_by
+      label: Prepared By
+      hint: Name of the chef or cook who costed this recipe.
+      type: text
+      options: []
+      required: true

@@ -1,92 +1,97 @@
 inputSchema:
   type: object
   properties:
-    title: outreach-guest-post-submission
+    title: Guest Post Pitch Submission Form
     pages:
     - id: 1
       name: title
-      label: guest-post-submission
-      hint: null
+      label: Article Title
+      hint: The headline as you'd like it to appear — editors may tweak it for clarity and SEO.
       type: text
       options: []
       required: true
     - id: 2
       name: description
-      label: description
-      hint: Briefly describe the guest post.
+      label: Article Summary
+      hint: Two or three sentences on the post's main points and why they fit our readers.
       type: text
       options: []
       required: true
     - id: 3
       name: author_bio
-      label: author-bio
-      hint: null
+      label: Author Bio
+      hint: Short bio with your name, role, and credentials, published beneath the post.
       type: text
       options: []
       required: true
     - id: 4
       name: bio_link
-      label: author-blog
-      hint: null
+      label: Author Website or Portfolio
+      hint: Blog, portfolio, or company URL linked from your byline.
       type: text
       options: []
       required: false
     - id: 5
       name: email
-      label: email
-      hint: null
+      label: Email Address
+      hint: Where editorial feedback and publication updates are sent.
       type: email
       options: []
       required: true
     - id: 6
       name: phone
-      label: phone
-      hint: null
+      label: Phone Number
+      hint: Only if you prefer urgent editorial questions handled by phone.
       type: text
       options: []
       required: false
     - id: 7
       name: article_link
-      label: article-link
-      hint: null
+      label: Article Link
+      hint: Shared Google Doc, Word file, or hosted page where editors can read the full piece.
       type: text
       options: []
       required: true
     - id: 8
       name: categories_selected
-      label: categories
-      hint: null
+      label: Categories
+      hint: Pick every section of our blog this post would fit.
       type: select_multiple
       options:
-      - category-one
-      - category-two
-      - category-three
+      - Digital Marketing
+      - SEO
+      - Content Strategy
+      - Social Media
+      - E-commerce
+      - Web Design
+      - Business Growth
+      - Technology
       required: true
     - id: 9
       name: tags
-      label: tags
-      hint: null
+      label: Tags
+      hint: Extra keywords for readers and search, comma-separated.
       type: text
       options: []
       required: false
     - id: 10
       name: file
-      label: file
-      hint: null
+      label: Supporting Files
+      hint: File names or links for images, charts, or screenshots to include in the post.
       type: text
       options: []
       required: false
     - id: 11
       name: draft
-      label: draft
-      hint: null
+      label: Draft Notes
+      hint: Status and timing — for example complete, in revision, or pitched on spec.
       type: text
       options: []
       required: false
     - id: 12
       name: bio_image
-      label: bio-image
-      hint: null
+      label: Author Headshot URL
+      hint: Link to a professional headshot shown alongside your bio.
       type: text
       options: []
       required: false

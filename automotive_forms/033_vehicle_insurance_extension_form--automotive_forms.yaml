@@ -1,138 +1,132 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle-insurance-extension-form
+    title: Vehicle Insurance Extension Request
     pages:
     - id: 1
-      name: vehicle_insurance_extension_form
-      label: Vehicle Insurance Extension Form
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: policyholder_full_name
+      label: Policyholder Full Name
+      hint: Enter your full legal name as it appears on the policy
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: vehicle_insurance_vehicle_identification
-      label: Vehicle Identification
-      hint: null
+      name: policy_number
+      label: Policy Number
+      hint: Enter your current vehicle insurance policy number
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: contact_email
+      label: Contact Email
+      hint: Where we should send the extension confirmation
+      type: email
+      options: []
+      required: true
+    - id: 4
+      name: contact_phone
+      label: Contact Phone
+      hint: Best number to reach you about this request
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: vehicle_identification_number
+      label: Vehicle Identification Number (VIN)
+      hint: 17-character VIN from your registration or dashboard plate
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: vehicle_make_model
+      label: Vehicle Make and Model
+      hint: For example, Toyota Camry or Ford F-150
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: vehicle_year
+      label: Vehicle Year
+      hint: Four-digit model year
       type: number
       options: []
-      required: false
-    - id: 3
-      name: policy_coverage_period
-      label: policy-coverage-period
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: new_coverage_start_date
-      label: new-coverage-start-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: policy_start_date
-      label: policy-start-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: policy_end_date
-      label: policy-end-date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: new_policy_coverage
-      label: new-policy-coverage
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      required: true
     - id: 8
-      name: coverage_type
-      label: coverage-type
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 9
-      name: vehicle_insurance_policy_number
-      label: vehicle-insurance-policy-number
-      hint: null
-      type: text
+      name: current_policy_end_date
+      label: Current Policy End Date
+      hint: When your existing coverage expires
+      type: date
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: requested_extension_start_date
+      label: Requested Extension Start Date
+      hint: First day you want the extended coverage to begin
+      type: date
+      options: []
+      required: true
     - id: 10
-      name: insurance_agents_name
-      label: insurance-agents-name
-      hint: null
-      type: text
+      name: requested_extension_end_date
+      label: Requested Extension End Date
+      hint: Last day of the requested extended coverage
+      type: date
       options: []
       required: false
     - id: 11
-      name: vehicle_identification_document
-      label: vehicle-identification-document
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: vehicle_make
-      label: vehicle-make
-      hint: null
+      name: extension_duration
+      label: Extension Duration
+      hint: Select how long you want to extend coverage
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 1 month
+      - 3 months
+      - 6 months
+      - 12 months
+      - Other duration (explain in notes)
+      required: true
+    - id: 12
+      name: coverage_type_requested
+      label: Coverage Type Requested
+      hint: Choose the coverage you want for the extension period
+      type: select_one
+      options:
+      - Liability only
+      - Comprehensive
+      - Collision
+      - Full coverage (liability + comprehensive + collision)
+      - Uninsured/underinsured motorist add-on
+      required: true
     - id: 13
-      name: vehicle_model
-      label: vehicle-model
-      hint: null
+      name: additional_coverage_options
+      label: Additional Coverage Options
+      hint: Select any add-ons you want included
+      type: select_multiple
+      options:
+      - Roadside assistance
+      - Rental car reimbursement
+      - Gap coverage
+      - Personal injury protection
+      - No additional coverage needed
+      required: false
+    - id: 14
+      name: reason_for_extension
+      label: Reason for Extension
+      hint: Briefly explain why you need the extension
       type: text
       options: []
       required: false
-    - id: 14
-      name: vehicle_year_of_manufacture
-      label: vehicle-year-of-manufacture
-      hint: null
-      type: number
-      options: []
-      required: false
     - id: 15
-      name: vehicle_ownership_status
-      label: vehicle-ownership-status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
+      name: insurance_agent_name
+      label: Insurance Agent Name
+      hint: Your assigned agent, if you have one
+      type: text
+      options: []
       required: false
     - id: 16
-      name: vehicle_ownership_duration
-      label: vehicle-ownership-duration
-      hint: null
-      type: number
+      name: supporting_document_note
+      label: Supporting Documents
+      hint: List any documents you will attach separately, such as proof of registration or prior policy declarations page
+      type: note
       options: []
-      required: false
-    - id: 17
-      name: vehicle_usage_status
-      label: vehicle-usage-status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
       required: false

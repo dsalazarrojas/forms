@@ -1,91 +1,96 @@
 inputSchema:
   type: object
   properties:
-    title: fuel_expense_reimbursement_intake_form
+    title: Fuel Expense Reimbursement Intake Form
     pages:
     - id: 1
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name as it appears in HR records.
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: employee_id
+      label: Employee ID
+      hint: Enter your employee ID, for example EMP-1284.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Select the department that should be charged for this expense.
+      type: select_one
+      options:
+      - Human Resources
+      - Operations
+      - Engineering
+      - Sales
+      - Finance
+      - Other
+      required: true
+    - id: 4
       name: fuel_expense_date
-      label: Fuel Date
-      hint: null
+      label: Fuel Purchase Date
+      hint: Select the date the fuel was purchased.
       type: date
       options: []
-      required: false
-    - id: 2
-      name: mileage
-      label: Mileage
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 3
-      name: odometer_reading
-      label: Odometer Reading
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 4
+      required: true
+    - id: 5
       name: fuel_type
       label: Fuel Type
-      hint: null
+      hint: Select the type of fuel purchased.
       type: select_one
       options:
       - Gasoline
       - Diesel
       - Alternative
-      required: false
-    - id: 5
+      required: true
+    - id: 6
       name: amount
-      label: Amount
-      hint: null
+      label: Amount Paid
+      hint: Enter the total amount paid, for example 45.80.
       type: number
       options: []
-      required: false
-    - id: 6
-      name: purpose
-      label: Purpose
-      hint: null
-      type: select_multiple
-      options:
-      - Personal
-      - Business
-      - Both
-      required: false
+      required: true
     - id: 7
-      name: reimbursement_request
-      label: Reimbursement Request
-      hint: null
-      type: text
+      name: mileage
+      label: Miles Driven for Business
+      hint: Enter miles driven for the business purpose, if mileage reimbursement applies.
+      type: number
       options: []
       required: false
     - id: 8
-      name: receipt_attachment
-      label: Receipt Attachment
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: employee_name
-      label: Employee Name
-      hint: Please ensure this is your actual employee name
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: employee_id
-      label: Employee ID
-      hint: Please ensure this is your actual employee ID
+      name: odometer_reading
+      label: Odometer Reading at Fill-Up
+      hint: Enter the odometer reading when you fueled, if your policy requires it.
       type: number
       options: []
       required: false
-    - id: 11
-      name: department
-      label: Department
-      hint: null
-      type: select_multiple
+    - id: 9
+      name: purpose
+      label: Business Purpose
+      hint: Select the business purpose for this fuel expense.
+      type: select_one
       options:
-      - Human Resources
-      - Operations
-      - Engineering
-      required: false
+      - Client Visit
+      - Site Visit
+      - Delivery or Field Work
+      - Commute Between Work Sites
+      - Other Business Purpose
+      required: true
+    - id: 10
+      name: reimbursement_request
+      label: Reimbursement Description
+      hint: Briefly describe the trip or reason, for example client meeting in Riverside on May 3.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: receipt_reference
+      label: Receipt Reference
+      hint: Enter the receipt number or attach a reference if uploads are handled separately.
+      type: text
+      options: []
+      required: true

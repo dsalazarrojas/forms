@@ -1,13 +1,66 @@
 inputSchema:
   type: object
   properties:
-    title: dreams_delivery_feedback_form
+    title: Dreams Delivery Experience Feedback Survey
     pages:
     - id: 1
-      name: delivery_timeliness
+      name: order_number
+      label: What is your order number?
+      hint: Find this in your order confirmation email or receipt (e.g. DRM-10234).
+      type: text
+      options: []
+      required: true
+    - id: 2
+      name: customer_name
+      label: What is your name?
+      hint: First and last name, so we can match feedback to your account.
+      type: text
+      options: []
+      required: false
+    - id: 3
+      name: email
+      label: What is your email address?
+      hint: We will only use this to follow up on your feedback if needed.
+      type: email
+      options: []
+      required: false
+    - id: 4
+      name: phone
+      label: What is your phone number?
+      hint: Optional — only if you would prefer a callback about your delivery.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: order_date
+      label: What date did you place your order?
+      hint: Select from the calendar picker.
+      type: date
+      options: []
+      required: false
+    - id: 6
+      name: delivery_due_date
+      label: What date was your delivery due?
+      hint: The promised date shown at checkout or in your confirmation email.
+      type: date
+      options: []
+      required: false
+    - id: 7
+      name: timeliness
+      label: How timely was your delivery?
+      hint: Compare actual arrival against the scheduled delivery window.
+      type: select_one
+      options:
+      - Early
+      - On time
+      - Late
+      - Not delivered on the scheduled day
+      required: false
+    - id: 8
+      name: informed_frequency
       label: How often were you kept informed of your delivery status?
-      hint: null
-      type: select_multiple
+      hint: How frequently you received tracking or status updates.
+      type: select_one
       options:
       - Never
       - Rarely
@@ -15,21 +68,10 @@ inputSchema:
       - Often
       - Always
       required: false
-    - id: 2
-      name: product_condition
-      label: What was the condition of your delivery product?
-      hint: null
-      type: select_one
-      options:
-      - Bad
-      - Average
-      - Good
-      - Great
-      required: false
-    - id: 3
-      name: communication
+    - id: 9
+      name: communication_rating
       label: How would you rate the communication from the delivery team?
-      hint: null
+      hint: Courteousness and clarity of updates from drivers or support staff.
       type: select_one
       options:
       - Poor
@@ -37,160 +79,28 @@ inputSchema:
       - Good
       - Excellent
       required: false
-    - id: 4
-      name: timeliness
-      label: How would you rate the timeliness of your delivery?
-      hint: null
+    - id: 10
+      name: product_condition
+      label: What was the condition of your delivered items?
+      hint: State of packaging and contents when they arrived.
       type: select_one
       options:
-      - Late
-      - On Time
-      - Early
-      required: false
-    - id: 5
-      name: comments
-      label: Any comments about your delivery experience?
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 6
-      name: rating
-      label: Overall rating of your delivery experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: What is your email address?
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: phone
-      label: What is your phone number?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: order_number
-      label: What is your order number?
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 10
-      name: order_date
-      label: What was the date of your order?
-      hint: null
-      type: date
-      options: []
+      - Bad
+      - Average
+      - Good
+      - Great
       required: false
     - id: 11
-      name: order_time
-      label: What was the time of your order?
-      hint: null
-      type: time
+      name: overall_rating
+      label: Overall, how would you rate your delivery experience?
+      hint: Enter a number from 1 (very poor) to 5 (excellent).
+      type: number
       options: []
-      required: false
+      required: true
     - id: 12
-      name: delivery_time
-      label: What was the delivery time?
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 13
-      name: product_name
-      label: What is your product name?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: product_description
-      label: What is your product description?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: product_price
-      label: What was the price of your product?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: product_condition_2
-      label: What was the condition of your product?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: delivery_date
-      label: What was the delivery date?
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 18
-      name: delivery_time_2
-      label: Delivery Time 2
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 19
-      name: order_date_2
-      label: What is your order date?
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: order_time_2
-      label: What is your order time?
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
-      name: customer_name
-      label: What is your name?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: customer_email
-      label: What is your email?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: customer_phone
-      label: What is your phone?
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: order_number_2
-      label: Order Number 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: product_name_2
-      label: Product Name 2
-      hint: null
+      name: comments
+      label: Any other comments about your delivery?
+      hint: Tell us what went well or what we could improve.
       type: text
       options: []
       required: false

@@ -1,88 +1,93 @@
 inputSchema:
   type: object
   properties:
-    title: real_estate_referral_form
+    title: Real Estate Client Referral Form
     pages:
     - id: 1
       name: real_estate_agent
-      label: real_estate_agent
-      hint: null
+      label: Referring Agent & Brokerage
+      hint: Your name and brokerage so the receiving agent knows who sent the referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: real_estate_property
-      label: real_estate_property
-      hint: null
+      label: Property Address (If Specific)
+      hint: Leave blank if the client is still exploring and hasn't settled on a property.
       type: text
       options: []
       required: false
     - id: 3
       name: referral_reason
-      label: why_referring
-      hint: null
+      label: Referral Reason & Client Needs
+      hint: Why you're referring this client — their situation, timeline, budget range, and anything the receiving agent should know up front.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: client_info
-      label: client_info
-      hint: null
+      label: Client Name(s)
+      hint: Full name of the person (or couple/family) being referred.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: agent_referrals
-      label: referrals
-      hint: null
+      label: Client Is Looking To
+      hint: Select everything that applies to this client's move.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Buy a home
+      - Sell a home
+      - Both buy and sell
+      - Invest
+      - Relocate from out of area
+      required: true
     - id: 6
       name: real_estate_property_type
-      label: real_estate_property_type
-      hint: null
+      label: Property Type of Interest
+      hint: The kind of property the client wants, or "Not sure yet" if undecided.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Single-family home
+      - Condo or townhouse
+      - Multi-family
+      - Land
+      - Commercial
+      - Not sure yet
       required: false
     - id: 7
       name: real_estate_address
-      label: real_estate_address
-      hint: null
+      label: Target Area or Market
+      hint: The city, neighborhood, or region where the client wants to buy or sell.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: email
-      label: email
-      hint: null
+      label: Client Email Address
+      hint: Best email for the receiving agent to reach the client.
       type: email
       options: []
-      required: false
+      required: true
     - id: 9
       name: phone
-      label: phone
-      hint: null
+      label: Client Phone Number
+      hint: Best daytime number for the receiving agent to reach the client.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
       name: note
-      label: note
-      hint: null
+      label: Consent Notice
+      hint: By submitting this referral you confirm the client has agreed to be contacted by the receiving agent about their real estate needs.
       type: note
       options: []
       required: false
     - id: 11
       name: assigned_to
-      label: assigned_to
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      label: Receiving Agent Name
+      hint: The agent who will take this referral; leave blank to have the office assign one.
+      type: text
+      options: []
       required: false

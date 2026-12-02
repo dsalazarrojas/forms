@@ -1,26 +1,26 @@
 inputSchema:
   type: object
   properties:
-    title: COVID 19 Liability Waiver Form
+    title: COVID-19 Liability Waiver Form
     pages:
     - id: 1
       name: section_participant_details
       label: -- Participant Details --
-      hint: null
+      hint: Who is signing this waiver
       type: note
       options: []
       required: false
     - id: 2
       name: participant_name
       label: Full Name
-      hint: null
+      hint: Your full legal name
       type: text
       options: []
       required: true
     - id: 3
       name: participant_role
       label: Role
-      hint: Employee, Customer, Visitor, etc.
+      hint: Your relationship to the organization, e.g. employee, customer, or visitor
       type: select_one
       options:
       - Employee
@@ -33,85 +33,85 @@ inputSchema:
     - id: 4
       name: participant_email
       label: Email Address
-      hint: null
+      hint: Where we can reach you about this agreement
       type: email
       options: []
       required: true
     - id: 5
       name: participant_phone
       label: Phone Number
-      hint: null
+      hint: A contact number in case we need to confirm details
       type: text
       options: []
-      required: true
+      required: false
     - id: 6
       name: date_of_birth
       label: Date of Birth
-      hint: null
+      hint: Your date of birth, used to confirm you are of legal age to sign
       type: date
       options: []
       required: true
     - id: 7
       name: organization
       label: Organization or Department
-      hint: null
+      hint: The organization or department you are interacting with, if applicable
       type: text
       options: []
       required: false
     - id: 8
       name: section_covid_acknowledgment
       label: -- COVID-19 Risk Acknowledgment --
-      hint: null
+      hint: Please read each statement carefully before answering
       type: note
       options: []
       required: false
     - id: 9
       name: acknowledge_transmission
       label: I acknowledge the risk of COVID-19 transmission
-      hint: null
+      hint: Select True to confirm you understand exposure to COVID-19 is possible
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: acknowledge_symptoms
       label: I acknowledge I am free of COVID-19 symptoms
-      hint: null
+      hint: Confirm that you have no known COVID-19 symptoms at the time of signing
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: acknowledge_no_diagnosis
       label: I have not been diagnosed with COVID-19 in the past 14 days
-      hint: null
+      hint: Confirm this statement accurately reflects your situation
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: acknowledge_no_exposure
       label: I have not been exposed to a confirmed COVID-19 case in the past 14 days
-      hint: null
+      hint: Confirm this statement accurately reflects your situation
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: section_waiver_terms
       label: -- Waiver Terms --
-      hint: null
+      hint: These clauses describe what you are agreeing to
       type: note
       options: []
       required: false
     - id: 14
       name: assume_risk
       label: I voluntarily assume all risk related to COVID-19
-      hint: null
+      hint: Choose whether you accept this clause
       type: select_one
       options:
       - I assume risk
@@ -120,7 +120,7 @@ inputSchema:
     - id: 15
       name: release_hold_harmless
       label: I release and hold harmless the organization from COVID-19 claims
-      hint: null
+      hint: Choose whether you agree to this clause
       type: select_one
       options:
       - I agree
@@ -129,7 +129,7 @@ inputSchema:
     - id: 16
       name: defend_indemnify
       label: I agree to defend and indemnify the organization
-      hint: null
+      hint: Choose whether you agree to this clause
       type: select_one
       options:
       - I agree
@@ -138,23 +138,23 @@ inputSchema:
     - id: 17
       name: section_signature
       label: -- Agreement Signature --
-      hint: null
+      hint: Signing confirms you have read and accepted the terms
       type: note
       options: []
       required: false
     - id: 18
       name: signature_date
       label: Date of Agreement
-      hint: null
+      hint: Today's date
       type: date
       options: []
       required: true
     - id: 19
       name: signature_confirmation
       label: I have read and understand all terms of this waiver
-      hint: null
+      hint: Select True to sign and submit this agreement
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true

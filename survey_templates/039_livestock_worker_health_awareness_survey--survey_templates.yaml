@@ -4,230 +4,165 @@ inputSchema:
     title: Livestock Worker Health Awareness Survey
     pages:
     - id: 1
-      name: farm_location
-      label: Farm location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: worker_type
-      label: Worker type
-      hint: null
-      type: select_multiple
+      name: role
+      label: Your Role
+      hint: Select the role that best describes your work
+      type: select_one
       options:
-      - Farm worker
       - Livestock handler
+      - Farm worker
       - Farm equipment operator
-      - Other (please specify)
-      required: false
-    - id: 3
-      name: health_issues
-      label: Health issues experienced
-      hint: Check all that apply
-      type: select_multiple
+      - Supervisor or manager
+      - Other
+      required: true
+    - id: 2
+      name: farm_type
+      label: Type of Livestock Operation
+      hint: Select the primary type of operation where you work
+      type: select_one
       options:
-      - Musculoskeletel
-      - Cardiovascular
-      - Respiratory
-      - Mental health
-      - Other (please specify)
+      - Cattle (beef or dairy)
+      - Pigs
+      - Poultry
+      - Sheep or goats
+      - Horses
+      - Mixed livestock
+      - Other
+      required: true
+    - id: 3
+      name: years_experience
+      label: Years Working With Livestock
+      hint: Total time in livestock work
+      type: select_one
+      options:
+      - Less than 1 year
+      - 1 - 3 years
+      - 4 - 10 years
+      - More than 10 years
       required: false
     - id: 4
-      name: safety_practices
-      label: Safety practices followed on the farm
-      hint: null
-      type: select_multiple
+      name: hours_per_day
+      label: Average Hours Worked Per Day
+      hint: Typical shift length during busy season
+      type: select_one
       options:
-      - Always follow safety rules
-      - Sometimes follow safety rules
-      - Rarely follow safety rules
+      - Less than 6 hours
+      - 6 - 8 hours
+      - 9 - 12 hours
+      - More than 12 hours
       required: false
     - id: 5
-      name: access_care
-      label: Have access to care
-      hint: null
+      name: health_concerns
+      label: Health Issues You Have Experienced or Are Concerned About
+      hint: Select all that apply
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      - Undecided
+      - Musculoskeletal pain or injury (back, joints, strains)
+      - Respiratory issues (dust, allergies, breathing difficulty)
+      - Skin conditions or infections
+      - Hearing concerns
+      - Fatigue or heat-related illness
+      - Mental health or stress
+      - None of the above
+      - Other
       required: false
     - id: 6
-      name: training_programs
-      label: Have access to training programs
-      hint: null
-      type: select_multiple
+      name: zoonotic_awareness
+      label: How Familiar Are You With Zoonotic Diseases (Diseases Spread From Animals to People)?
+      hint: Choose one
+      type: select_one
       options:
-      - 'True'
-      - 'False'
-      - Undecided
-      required: false
+      - Very familiar — I can name examples and prevention steps
+      - Somewhat familiar
+      - Not very familiar
+      - Not familiar at all
+      required: true
     - id: 7
-      name: emergency_plan
-      label: Have an emergency plan in place
-      hint: null
+      name: ppe_use
+      label: Personal Protective Equipment You Regularly Use
+      hint: Select all that you use consistently
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      - Undecided
+      - Gloves
+      - Boots or protective footwear
+      - Coveralls or protective clothing
+      - Mask or respirator
+      - Eye protection
+      - Hearing protection
+      - None of the above
       required: false
     - id: 8
-      name: farm_size
-      label: Farm size
-      hint: null
-      type: number
-      options: []
+      name: hand_hygiene
+      label: How Often Do You Wash Hands or Change Gloves After Animal Contact?
+      hint: Choose one
+      type: select_one
+      options:
+      - Always
+      - Usually
+      - Sometimes
+      - Rarely or never
       required: false
     - id: 9
-      name: farm_income
-      label: Farm income
-      hint: null
-      type: number
-      options: []
-      required: false
+      name: safety_training
+      label: Have You Received Health and Safety Training for Livestock Work?
+      hint: Choose one
+      type: select_one
+      options:
+      - Yes, within the last 12 months
+      - Yes, but more than 12 months ago
+      - No, never received formal training
+      - Not sure
+      required: true
     - id: 10
-      name: worker_experience
-      label: Worker experience
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 11
-      name: worker_hours
-      label: Worker hours per day
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: worker_ages
-      label: Worker ages
-      hint: null
+      name: training_topics_needed
+      label: Topics You Would Like More Training On
+      hint: Select all that interest you
       type: select_multiple
       options:
-      - <18, 65
-      - 18 - 29
-      - 30 - 45
-      - 46 - 65
-      - Other (please specify)
+      - Safe animal handling
+      - Zoonotic disease prevention
+      - Proper use of protective equipment
+      - Emergency and first-aid procedures
+      - Chemical and medication safety
+      - Heat, fatigue, and ergonomics
+      required: false
+    - id: 11
+      name: access_to_care
+      label: How Easy Is It for You to Access Health Care When Needed?
+      hint: Choose one
+      type: select_one
+      options:
+      - Very easy
+      - Somewhat easy
+      - Somewhat difficult
+      - Very difficult
+      - Prefer not to answer
+      required: false
+    - id: 12
+      name: emergency_plan_aware
+      label: Does Your Workplace Have an Emergency Plan and Do You Know Where to Find It?
+      hint: Choose one
+      type: select_one
+      options:
+      - Yes, I know where it is
+      - Yes, but I am not sure where it is
+      - No, not that I know of
+      - Not sure
       required: false
     - id: 13
-      name: worker_languages
-      label: Worker languages
-      hint: null
-      type: select_multiple
+      name: preferred_language
+      label: Preferred Language for Health Information
+      hint: Materials can be provided in your preferred language
+      type: select_one
       options:
       - English
       - Spanish
-      - Other
+      - Other (please specify in comments)
       required: false
     - id: 14
-      name: farm_equipment
-      label: Farm equipment used
-      hint: null
-      type: select_multiple
-      options:
-      - Tractors
-      - Tractors and other farm equipment
-      - Other
-      required: false
-    - id: 15
-      name: farm_species
-      label: Farm species
-      hint: null
-      type: select_multiple
-      options:
-      - Cattle
-      - Pigs
-      - Horses
-      - Other (please specify)
-      required: false
-    - id: 16
-      name: farm_products
-      label: Farm products
-      hint: null
-      type: select_multiple
-      options:
-      - Livestock
-      - Grains and seeds
-      - Fruits and vegetables
-      - Other (please specify)
-      required: false
-    - id: 17
-      name: health_services
-      label: Health services used
-      hint: null
-      type: select_multiple
-      options:
-      - Medical services
-      - Mental health services
-      - Other (please specify)
-      required: false
-    - id: 18
-      name: farm_products
-      label: Farm products sold
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      - Undecided
-      required: false
-    - id: 19
-      name: farm_equipment_used
-      label: Farm equipment used on farm
-      hint: null
-      type: select_multiple
-      options:
-      - Tractors
-      - Trucks
-      - Other
-      required: false
-    - id: 20
-      name: farm_species_sold
-      label: Farm species sold
-      hint: null
-      type: select_multiple
-      options:
-      - Cattle
-      - Pigs
-      - Horses
-      - Other
-      required: false
-    - id: 21
-      name: worker_hours_per_day
-      label: Average worker hours per day
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 22
-      name: worker_income
-      label: Worker income
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 23
-      name: worker_languages
-      label: Average worker languages
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: farm_products_sold
-      label: Average farm products sold per week
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 25
-      name: total_farm_income
-      label: Total farm income
-      hint: null
-      type: number
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other health or safety concerns you want to share
+      type: text
       options: []
       required: false

@@ -1,24 +1,48 @@
-# halloween decorating contest form - Help Guide
-## Purpose
-This form is used to collect information and register entries for the Halloween decorating contest. Fill it out carefully to provide your entry details.
+# Halloween Home Decorating Contest Entry - Help Guide
 
-## How to Complete This Form
-To complete this form, start by entering your entry details in the first field, including your name, email address, and phone number. This information will help us keep you updated with contest updates and rules.
+## Purpose
+
+This form enters your home, balcony, or storefront into the neighborhood
+Halloween decorating contest. Residents fill it out once per display,
+providing the location judges should visit, the category they are competing
+in, and a short description for the public entry list. The contest team uses
+these entries to build the judging route and the community display map.
+Entries close on the date announced in the contest notice — displays must be
+up and lit during the published judging window.
+
+## How To Complete This Form
+
+To complete this form, follow the steps below:
+
+1. Give your display a name or theme that will appear on the entry list.
+2. Enter your contact details so we can confirm your entry and reach you about judging.
+3. Provide the full street address where judges will see the display.
+4. Choose the category that best fits your display — one category per entry.
+5. Describe what visitors will see; this text is shown publicly next to your display name.
+6. Optionally paste a link to a photo of the finished display.
+7. Read the contest rules linked in the announcement, then confirm your agreement and submit.
 
 ## Field-by-Field Explanation
-* **Entry Details**: This field is the first step in registering your Halloween decoration entry. Please provide your first name, last name, email address, and phone number.
-* **First Name**: Enter your first name as you want it to be displayed in the contest.
-* **Last Name**: Enter your last name as you want it to be displayed in the contest.
-* **Email**: Enter the email address where you want to receive contest updates and rules.
-* **Phone**: Enter your phone number to allow us to contact you if needed.
-* **House Number**: Enter the number of the house where your Halloween decoration is located. This information is only needed if you're decorating a private residence.
-* **Address Street**: Enter the street address of your Halloween decoration.
-* **Address City**: Enter the city where your Halloween decoration is located.
-* **Address State**: Enter the state where your Halloween decoration is located.
-* **Address Zip**: Enter the zip code of your Halloween decoration location.
-* **Entry Type**: Choose the type of entry your decoration is for example, front door, back door, window, or yard.
-* **Entry Description**: Provide a brief description of your decoration. This can be as simple as "a spooky graveyard" or "a giant pumpkin" and will be displayed on our contest page.
 
-## Tips
-* Make sure to fill out the form carefully as all the fields are not required.
-* If you're unsure about a field, please ask our contest team for clarification.
+* **Display Name Or Theme** (text, required): The title judges and neighbors will see on the entry list.
+* **First Name** (text, required): Contact person's first name for this entry.
+* **Last Name** (text, required): Contact person's last name.
+* **Email Address** (email, required): Where confirmation, judging schedules, and winner announcements are sent.
+* **Phone Number** (text, optional): Used only if judges cannot locate your display.
+* **Street Number** (text, required): House or unit number of the display location, such as 141 or 7B.
+* **Street Name** (text, required): Street where the display is set up.
+* **City** (text, required): City of the display location.
+* **State** (text, required): State of the display location.
+* **ZIP Code** (text, required): 5-digit ZIP or ZIP+4 of the display location.
+* **Entry Category** (select one, required): Front Door, Windows, Yard Display, Full House, Balcony Or Apartment, or Other.
+* **Describe Your Display** (text, required): What visitors will see, including lighting or sound effects; displayed publicly with your entry.
+* **Link To A Photo Of Your Display** (text, optional): A URL to a photo, giving judges a backup view in bad weather.
+* **Contest Rules Acknowledgment** (select one, required): Confirms you have read and agree to the official rules. Entries that do not agree cannot be judged.
+
+## Before publishing
+
+* Publish the judging date, time window, and whether judges view from the street or approach doors before entries open — entrants need to know when displays must be ready and lit.
+* Entries contain home addresses. Keep the entry list and map restricted to participants and judges; do not post addresses publicly without each entrant's consent.
+* The rules acknowledgment is not a liability waiver. If judges will enter private property, arrange separate property-owner permission; judging from the street avoids the issue entirely.
+* Make sure the category options match what judges actually score, and update them if this year's contest adds or drops a category.
+* Decide the bad-weather policy now and mention the photo backup in the announcement rather than improvising on judging night.

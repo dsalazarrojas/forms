@@ -57,3 +57,11 @@ To complete this form accurately and effectively, please follow these steps:
 *   **Where Was Animal Found?** (`found_location`, text, optional): Location.
 *   **Staff Member Completing Intake** (`staff_name`, text, required): Name of the staff member.
 *   **Staff Signature** (`staff_signature`, text, required): Type name.
+
+## Before Publishing
+
+* **This is not a medical record**: The Health Assessment, Body Condition Score, and Vaccination fields record observations taken at intake by shelter staff. Do not present this form as a veterinary diagnosis or as proof that an animal was examined by a veterinarian — medical evaluation and vaccine administration still require the shelter's licensed vet process.
+* **Medical treatment answers must be real**: The Deworming, Flea Treatment, and Vaccines Given fields record whether treatment was actually administered at intake. Only mark these once the treatment has truly been given or scheduled, so the shelter's records are accurate and an animal is never assumed protected when it is not.
+* **Match intake types to your workflows**: The Type of Intake options (owner surrender, stray, seizure, transfer, and so on) often carry different legal and hold-period obligations. Confirm the options match how your shelter actually classifies intakes and that staff know what each one triggers.
+* **Keep surrenderer and finder contact details restricted**: The form can collect contact information from people surrendering or finding animals. Treat these as sensitive shelter records and restrict them to shelter staff — do not publish or expose them on the live form.
+* **The Staff Signature confirms the record**: Only the staff member who completed the intake should sign, and the signature should confirm the observations were actually made at intake time, not filled in later from memory.

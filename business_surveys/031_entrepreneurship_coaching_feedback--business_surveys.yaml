@@ -6,104 +6,83 @@ inputSchema:
     - id: 1
       name: session_topic
       label: Session Topic
-      hint: null
+      hint: Topic or focus of this coaching session
       type: text
       options: []
       required: true
     - id: 2
       name: topic_relevance
       label: Relevance
-      hint: null
-      type: number
-      options: []
-      required: false
+      hint: How relevant was the session to your business needs?
+      type: select_one
+      options:
+      - 1 - Not relevant
+      - 2 - Slightly relevant
+      - 3 - Somewhat relevant
+      - 4 - Relevant
+      - 5 - Very relevant
+      required: true
     - id: 3
       name: coach_guidance
       label: Coach Guidance
-      hint: null
-      type: number
-      options: []
-      required: false
+      hint: How helpful was the coach's guidance during the session?
+      type: select_one
+      options:
+      - 1 - Not helpful
+      - 2 - Slightly helpful
+      - 3 - Somewhat helpful
+      - 4 - Helpful
+      - 5 - Very helpful
+      required: true
     - id: 4
       name: client_feedback
-      label: Client Feedback
-      hint: null
+      label: Session Feedback
+      hint: What went well during this session?
       type: text
       options: []
       required: false
     - id: 5
       name: areas_for_improvement
-      label: Areas For Improvement
-      hint: null
+      label: Areas for Improvement
+      hint: What could be improved in future sessions?
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - Session pacing
+      - More practical examples
+      - More actionable exercises
+      - More follow-up support
+      - Clearer structure
+      - Other
       required: false
     - id: 6
       name: session_outcome
       label: Session Outcome
-      hint: null
+      hint: Did the session meet the goals you set?
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Goals met
+      - Goals partially met
+      - Goals not met
+      - Too soon to tell
+      required: true
     - id: 7
       name: follow_up
-      label: Follow Up
-      hint: null
-      type: time
+      label: Follow-Up Date
+      hint: Date of a follow-up session, if one is scheduled
+      type: date
       options: []
       required: false
     - id: 8
       name: next_steps
       label: Next Steps
-      hint: null
+      hint: What steps will you take as a result of this session?
       type: text
       options: []
       required: true
     - id: 9
       name: comments
       label: Comments
-      hint: null
+      hint: Any other feedback or comments about the coaching
       type: text
       options: []
-      required: false
-    - id: 10
-      name: session_topic_2
-      label: Session Topic 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: topic_relevance_2
-      label: Relevance 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: coach_guidance_2
-      label: Coach Guidance 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: client_feedback_2
-      label: Client Feedback 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: areas_for_improvement_2
-      label: Areas For Improvement 2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
       required: false

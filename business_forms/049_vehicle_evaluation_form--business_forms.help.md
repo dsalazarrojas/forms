@@ -1,108 +1,49 @@
-# vehicle_evaluation_form - Help Guide
-## Purpose
+# Vehicle Trade-In Appraisal Form - Help Guide
 
-The purpose of this form is to collect detailed information about a vehicle, including its characteristics and condition.
+## Purpose
+This form is used by a dealership's appraisal desk to evaluate a vehicle a customer wants to trade in or sell. The current owner provides the vehicle's identity (make, model, year, VIN), its condition and equipment, and their contact details, so an appraiser can price it before the in-person inspection. It collects ownership and purchase history alongside the mechanical basics, which speeds up the trade-in paperwork if you proceed. Submitting the form gets you a preliminary appraisal — the final offer is confirmed after the physical inspection.
 
 ## How To Complete This Form
 
-1. Select the type of vehicle you are evaluating (Sedan, SUV, Truck).
-2. Enter the engine size of the vehicle (in cubic centimeters or liters).
-3. Choose the transmission type (Manual, Automatic, Continuously Variable Transmission).
-4. Select the drive type (Front Wheel Drive, Rear Wheel Drive, All Wheel Drive).
-5. Choose the fuel type (Gasoline, Diesel, Hybrid).
-6. Enter the mileage of the vehicle (in kilometers or miles).
-7. Enter the price of the vehicle (in currency of your choice).
-8. Enter the year of the vehicle.
-9. Select the condition of the vehicle (New, Used).
-10. Enter the make and model of the vehicle.
-11. Select any relevant features of the vehicle (Low mileage, High performance, Comfortable, Low maintenance).
-12. Select any safety features of the vehicle (Airbag system, Anti-lock braking system, Electronic stability system).
-13. Choose the warranty period (1 year or less, 2-3 years, 4-5 years).
-14. Enter any notes about the vehicle.
-15. Enter your email address.
-16. Enter your phone number.
-17. Enter your address.
-18. Upload an image of the vehicle.
-19. Enter the date the vehicle was purchased.
-20. Enter the location where the vehicle was purchased.
-21. Enter the owner's name.
-22. Enter the vehicle's number (if applicable).
+1. Identify the vehicle: make and model, model year, body style, VIN, and current odometer reading.
+2. Describe how it is equipped: transmission, drive type, fuel type, engine size, color, features, and safety equipment.
+3. Add history and condition: when and where you bought it, warranty remaining, and honest notes about dents, warning lights, or repairs.
+4. Tell us who you are: name as it appears on the title, plus email (required) and phone so we can send your appraisal.
 
 ## Field-by-Field Explanation
 
-### Vehicle Type
-* **Vehicle Type** (Sedan, SUV, Truck): This field asks you to select the type of vehicle you are evaluating. Choose the correct type from the available options.
+* **Vehicle Type** (`vehicle_type`, select_one): Body style — sedan, SUV, truck, coupe, hatchback, van, or other.
+* **Engine Size** (`engine_size`, number): Displacement in liters, e.g. 2.5; leave blank if unknown.
+* **Transmission** (`transmission`, select_one): Manual, automatic, or CVT.
+* **Drive Type** (`drive_type`, select_one): Front wheel, rear wheel, or all wheel drive.
+* **Fuel Type** (`fuel_type`, select_one): Gasoline, diesel, hybrid, or electric.
+* **Mileage** (`mileage`, number, required): Current odometer reading in miles.
+* **Asking Price** (`price`, number, optional): Your target value in US dollars, if you have one.
+* **Model Year** (`year`, number, required): The year on the registration, e.g. 2019.
+* **Overall Condition** (`vehicle_condition`, select_one): New or used, per your own assessment.
+* **Make and Model** (`make_model`, text, required): For example, Toyota Camry or Ford F-150.
+* **Vehicle Highlights** (`description`, select_multiple): Selling points such as low mileage or low maintenance.
+* **Features** (`features`, select_multiple): Comfort and technology equipment like navigation, sunroof, heated seats.
+* **Exterior Color** (`color`, select_one): Main exterior color.
+* **Safety Features** (`safety_features`, select_multiple): Airbags, ABS, stability control, backup camera, blind spot monitoring.
+* **Warranty Coverage Remaining** (`warranty`, select_one): Time left on manufacturer or extended warranty, or None.
+* **Condition Notes** (`notes`, note): Damage, warning lights, mechanical issues, recent repairs.
+* **Email Address** (`email`, email, required): Where the completed appraisal is sent.
+* **Phone Number** (`phone`, text): For questions while we prepare the appraisal.
+* **Address** (`address`, text): Your mailing address, used for trade-in paperwork if you proceed.
+* **Vehicle Photo Links** (`vehicle_image`, text): Links to photos of exterior, interior, and odometer.
+* **Date Purchased** (`date_purchased`, date): Purchase date from your title or bill of sale.
+* **Purchased From** (`purchased_at`, text): The dealership or person you bought it from.
+* **Current Owner Name** (`owner`, text, required): The name on the vehicle title.
+* **VIN** (`vehicle_number`, text): The 17-character Vehicle Identification Number.
+* **Additional Comments** (`comments`, text): Anything else about the vehicle's history or your trade-in plans.
 
-### Engine Size
-* **Engine Size** (number): Enter the engine size of the vehicle in cubic centimeters or liters. If you're unsure, you can leave this field blank.
+## Before publishing
+- State clearly that the appraisal produced from this form is preliminary and non-binding until a physical inspection and title verification are completed; do not present submitted values as a certified valuation.
+- Confirm which fields feed your pricing tool so required fields match what appraisers actually need, and remove any that do not.
+- Review privacy handling for VINs, titles, and owner addresses before publishing, and say how long appraisal records are kept.
 
-### Transmission
-* **Transmission** (Manual, Automatic, Continuously Variable Transmission): Select the type of transmission used in the vehicle. Choose from the available options.
-
-### Drive Type
-* **Drive Type** (Front Wheel Drive, Rear Wheel Drive, All Wheel Drive): Select the drive type of the vehicle. Choose from the available options.
-
-### Fuel Type
-* **Fuel Type** (Gasoline, Diesel, Hybrid): Choose the type of fuel used in the vehicle. Select from the available options.
-
-### Mileage
-* **Mileage** (number): Enter the mileage of the vehicle. This is the total mileage of the vehicle.
-
-### Price
-* **Price** (number): Enter the price of the vehicle in the currency of your choice.
-
-### Year
-* **Year** (number): Enter the year of the vehicle.
-
-### Vehicle Condition
-* **Vehicle Condition** (New, Used): Select the condition of the vehicle (New or Used). If the vehicle is new, select New. If it's used, select Used.
-
-### Make/Model
-* **Make/Model** (text): Enter the make and model of the vehicle. For example, "Toyota Camry".
-
-### Description
-* **Description** (Select Multiple): Choose any relevant features of the vehicle from the available options. Select all that apply.
-
-### Features
-* **Features** (Select Multiple): Choose any relevant safety features of the vehicle from the available options. Select all that apply.
-
-### Color
-* **Color** (Select One): Select the color of the vehicle from the available options.
-
-### Safety Features
-* **Safety Features** (Select Multiple): Choose any safety features of the vehicle from the available options. Select all that apply.
-
-### Warranty
-* **Warranty** (Select Multiple): Choose the warranty period from the available options.
-
-### Notes
-* **Notes** (text): Enter any notes about the vehicle.
-
-### Email
-* **Email** (text): Enter your email address.
-
-### Phone
-* **Phone** (text): Enter your phone number.
-
-### Address
-* **Address** (text): Enter your address.
-
-### Vehicle Image
-* **Vehicle Image** (text): Upload an image of the vehicle.
-
-### Date Purchased
-* **Date Purchased** (date): Enter the date the vehicle was purchased.
-
-### Purchased At
-* **Purchased At** (time): Enter the location where the vehicle was purchased.
-
-### Owner
-* **Owner** (text): Enter the owner's name.
-
-### Vehicle Number
-* **Vehicle Number** (text): Enter the vehicle's number (if applicable).
-
-### Comments
-* **Comments** (text): Enter any comments about the vehicle.
-
-Note: This guide is based on the provided YAML and assumes that the form fields are as described. If there are any discrepancies or changes in the form structure, this guide may need to be updated accordingly.
+## Tips
+* Pull the VIN from the driver-side door jamb or dashboard so the appraisal matches the exact vehicle.
+* Be upfront about warning lights or accident history — surprises found at inspection only delay the offer.
+* Photos of the odometer and both sides of the vehicle usually shorten the appraisal turnaround.

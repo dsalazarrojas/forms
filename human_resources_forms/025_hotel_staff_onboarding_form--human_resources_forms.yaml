@@ -1,37 +1,65 @@
 inputSchema:
   type: object
   properties:
-    title: hotel_staff_onboarding_form
+    title: Hotel Staff Onboarding Form
     pages:
     - id: 1
-      name: employee_info
-      label: Employee Info
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter the full name of the new employee, as it should appear on their personnel records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
-      type: text
+      name: employee_id
+      label: Employee ID
+      hint: Enter the employee ID assigned to the new hire, if one has been issued yet.
+      type: number
       options: []
       required: false
     - id: 3
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: null
+      name: date_of_joining
+      label: Date of Joining
+      hint: Enter the date the employee starts or started with the hotel.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: department
+      label: Department
+      hint: Enter the department the employee will work in, such as Front Office, Housekeeping, or Food and Beverage.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: job_title
+      label: Job Title
+      hint: Enter the employee's job title, such as Front Desk Agent or Housekeeping Supervisor.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: employee_status
+      label: Employee Status
+      hint: Choose the employee's current status during onboarding.
       type: select_one
       options:
-      - John
-      - Jane
-      - Jim
+      - New hire
+      - Onboarding in progress
+      - Onboarded
       required: false
-    - id: 4
+    - id: 7
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the full name of the person to contact in an emergency.
+      type: text
+      options: []
+      required: true
+    - id: 8
       name: emergency_contact_relationship
-      label: relationship
-      hint: null
-      type: select_multiple
+      label: Emergency Contact Relationship
+      hint: Choose how the emergency contact is related to the employee.
+      type: select_one
       options:
       - Mother
       - Father
@@ -41,153 +69,90 @@ inputSchema:
       - Partner
       - Grandparent
       - Other
-      required: false
-    - id: 5
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: emergency_contact_email
-      label: Emergency Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 7
-      name: emergency_contact_address
-      label: Emergency Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 9
       name: emergency_contact_relationship_other
       label: Relationship Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
-      name: manager_info
-      label: Manager Info
-      hint: null
+      hint: If you chose "Other", describe the relationship.
       type: text
       options: []
       required: false
     - id: 10
-      name: manager_name
-      label: Manager Name
-      hint: null
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter a phone number where the emergency contact can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: manager_phone
-      label: Manager Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: manager_email
-      label: Manager Email
-      hint: null
+      name: emergency_contact_email
+      label: Emergency Contact Email
+      hint: Optional. Enter an email address for the emergency contact.
       type: email
       options: []
       required: false
+    - id: 12
+      name: emergency_contact_address
+      label: Emergency Contact Address
+      hint: Optional. Enter the emergency contact's home address.
+      type: text
+      options: []
+      required: false
     - id: 13
+      name: manager_name
+      label: Manager Name
+      hint: Enter the full name of the employee's manager.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: manager_phone
+      label: Manager Phone
+      hint: Enter a phone number for the manager.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: manager_email
+      label: Manager Email
+      hint: Enter the manager's email address.
+      type: email
+      options: []
+      required: true
+    - id: 16
       name: manager_relationship
       label: Manager Relationship
-      hint: null
+      hint: Choose whether the manager is the employee's direct or indirect supervisor.
       type: select_one
       options:
       - Direct
       - Indirect
       required: false
-    - id: 14
-      name: manager_relationship_other
-      label: Relationship Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: emergency_contact_note
-      label: Emergency Contact Note
-      hint: Note about the emergency contact
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: manager_note
-      label: Manager Note
-      hint: Note about the manager
-      type: note
-      options: []
-      required: false
     - id: 17
-      name: employee_signature
-      label: Employee Signature
-      hint: null
+      name: manager_relationship_other
+      label: Manager Relationship Other
+      hint: If the reporting relationship is not direct or indirect, describe it here.
       type: text
       options: []
       required: false
     - id: 18
+      name: employee_signature
+      label: Employee Signature
+      hint: Enter the employee's name to confirm the details provided are accurate.
+      type: text
+      options: []
+      required: true
+    - id: 19
       name: manager_signature
       label: Manager Signature
-      hint: null
+      hint: Enter the manager's name to confirm the details provided are accurate.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: date_of_joining
-      label: Date of Joining
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 20
-      name: date_of_termination
-      label: Date of Termination
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: job_title
-      label: Job Title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: employee_id
-      label: Employee ID
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 24
-      name: employee_status
-      label: Employee Status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
       name: employee_notes
       label: Employee Notes
-      hint: Notes about the employee
-      type: note
+      hint: Optional. Add any additional notes about the employee or the onboarding process.
+      type: text
       options: []
       required: false

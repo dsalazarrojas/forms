@@ -1,191 +1,145 @@
 inputSchema:
   type: object
   properties:
-    title: government_assistance_records_release_form
+    title: Government Assistance Records Release Authorization
     pages:
     - id: 1
-      name: form_title
-      label: Government Assistance Records Release Form
-      hint: null
+      name: applicant_name
+      label: Applicant Full Name
+      hint: Legal name of the person authorizing the release
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: category
-      label: category
-      hint: null
-      type: select_multiple
-      options:
-      - Administrative Forms
-      - Other
-      required: false
-    - id: 3
-      name: description
-      label: description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: form_title_2
-      label: Form Title 2
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
-      name: form_title_3
-      label: Is this a new or renewal application?
-      hint: null
-      type: select_one
-      options:
-      - New
-      - Renewal
-      required: true
-    - id: 6
-      name: form_title_4
-      label: What type of assistance is being applied for?
-      hint: null
-      type: select_multiple
-      options:
-      - General Assistance
-      - Other
-      required: true
-    - id: 7
-      name: form_title_5
-      label: Government Agency/Office
-      hint: null
-      type: select_multiple
-      options:
-      - Department of Education
-      - Department of Health and Human Services
-      - Other
-      required: true
-    - id: 8
-      name: form_title_6
-      label: Date
-      hint: null
+      name: applicant_date_of_birth
+      label: Applicant Date of Birth
+      hint: As shown on official identification (MM/DD/YYYY)
       type: date
       options: []
       required: true
-    - id: 9
-      name: form_title_7
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: form_title_8
-      label: Contact Information
-      hint: null
+    - id: 3
+      name: application_type
+      label: Application Type
+      hint: Whether this is a first-time request or a renewal
+      type: select_one
+      options:
+      - New Application
+      - Renewal
+      required: true
+    - id: 4
+      name: assistance_type
+      label: Type of Assistance
+      hint: Select the benefit or program related to these records
+      type: select_multiple
+      options:
+      - General / Financial Assistance
+      - Housing Assistance
+      - Medical / Health Benefits
+      - Food / Nutrition Benefits
+      - Other (describe in notes)
+      required: true
+    - id: 5
+      name: government_agency
+      label: Government Agency or Office
+      hint: Agency that holds or will receive the records
+      type: select_one
+      options:
+      - Department of Health and Human Services
+      - Department of Education
+      - Housing Authority
+      - Social Services Office
+      - Other
+      required: true
+    - id: 6
+      name: records_to_release
+      label: Records to Be Released
+      hint: Briefly describe which records you are authorizing for release
       type: text
       options: []
       required: true
-    - id: 11
-      name: form_title_9
-      label: Organization's Address
-      hint: null
+    - id: 7
+      name: purpose_of_release
+      label: Purpose of Release
+      hint: Why these records are needed, e.g., eligibility verification
       type: text
+      options: []
+      required: true
+    - id: 8
+      name: recipient_organization
+      label: Receiving Organization Name
+      hint: Organization or office that will receive the released records
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: recipient_address
+      label: Receiving Organization Address
+      hint: Street address, city, and state of the recipient
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: contact_person
+      label: Recipient Contact Person
+      hint: Name of the person at the receiving organization
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: contact_email
+      label: Contact Email
+      hint: Email where confirmation of the release can be sent
+      type: email
       options: []
       required: true
     - id: 12
-      name: form_title_10
-      label: Organization's Contact Person's Name
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Best phone number for questions about this authorization
       type: text
       options: []
       required: true
     - id: 13
-      name: form_title_11
-      label: Organization's Contact Person's Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 14
-      name: form_title_12
-      label: Organization's Contact Person's Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: form_title_13
-      label: Form Title 13
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 16
-      name: form_title_14
-      label: Is this a minor's record?
-      hint: null
+      name: is_minor_record
+      label: Is This Authorization for a Minor
+      hint: Select Yes if the records belong to someone under 18
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 14
+      name: parent_guardian_name
+      label: Parent or Guardian Full Name
+      hint: Required only if authorizing for a minor — leave blank otherwise
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: parent_guardian_relationship
+      label: Relationship to Minor
+      hint: E.g., Parent, Legal Guardian — leave blank if not a minor
+      type: text
+      options: []
+      required: false
+    - id: 16
+      name: authorization_date
+      label: Authorization Date
+      hint: Date you are signing this release (MM/DD/YYYY)
+      type: date
+      options: []
       required: true
     - id: 17
-      name: form_title_15
-      label: Parent/Guardian's Name
-      hint: null
+      name: signature
+      label: Electronic Signature
+      hint: Type your full legal name as your signature to authorize the release
       type: text
       options: []
       required: true
     - id: 18
-      name: form_title_16
-      label: Parent/Guardian's Phone
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Any limits on the release, expiration date, or other instructions
       type: text
-      options: []
-      required: true
-    - id: 19
-      name: form_title_17
-      label: Parent/Guardian's Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 20
-      name: form_title_18
-      label: Date of Birth
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 21
-      name: form_title_19
-      label: Age of Minor
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: form_title_20
-      label: Signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 23
-      name: form_title_21
-      label: Organization's Signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: form_title_22
-      label: Form Title 22
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: form_title_23
-      label: Form Title 23
-      hint: null
-      type: time
       options: []
       required: false

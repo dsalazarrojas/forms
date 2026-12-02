@@ -1,72 +1,40 @@
 # Healthy Shake Request Form - Help Guide
 ## Purpose
-This form is designed to help customers place orders for healthy shakes at our establishment. It allows customers to select their preferred pickup or delivery option, provide contact information, and specify their shake preferences.
+
+This form lets customers place an order for a shake at our shop and choose pickup or delivery. It is filled out by the customer and reviewed by the counter or kitchen staff, who use it to prepare the order and confirm the pickup or delivery time. The form collects contact details, the shake selection (type, flavor, size, toppings, and extras), the delivery address when needed, and a final confirmation that the order details are correct.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select your preferred pickup or delivery option from the dropdown menu.
-2. Enter your customer name and email address in the required fields.
-3. Enter your phone number in the required field.
-4. Select your preferred shake flavor from the dropdown menu.
-5. Choose your shake size from the dropdown menu.
-6. Enter the time you would like to pick up or have your shake delivered.
-7. Select your preferred payment method and enter the payment amount.
-8. Enter any additional notes or comments about your order.
-9. Select your preferred shake type (e.g. yogurt, fruit, milkshake).
-10. Choose any additional toppings or extra ingredients you would like to add to your shake.
-11. Enter your preferred shake preferred time, if different from the order time.
-12. Enter your signature to confirm your order.
-13. Agree to our terms and conditions by typing "yes" in the text field.
+1. Enter your contact details first so we can confirm your order by phone or email.
+2. If you choose Delivery, fill in the delivery address, city, and zip code; these are not needed for pickup.
+3. Pick one shake type, one flavor, and one size, then add any toppings or extra ingredients you want blended in.
+4. Choose the date and time you want your shake ready so we can schedule it with the kitchen.
+5. List any allergies in Allergies or Dietary Notes, and confirm the order at the end before submitting.
 
 ## Field-by-Field Explanation
 
-* **Pickup or Delivery**: Select either "Pickup" or "Delivery" to determine how you would like to receive your shake.
-  * **Pickup or Delivery**: (`pickup_type`, select_one, required: false)
-    * Choose the option that best suits your needs.
-* **Customer Name**: Enter your full name. (customer_name, text, required: false)
-  * This is the name by which we will address you.
-* **Customer Email**: Enter your email address. (customer_email, email, required: true)
-  * We will use this to contact you about your order and other promotions.
-* **Customer Phone**: Enter your phone number. (customer_phone, text, required: true)
-  * This is how we will contact you to confirm your order and answer any questions.
-* **Shake Flavor**: Select your preferred shake flavor. (shake_flavor, select_multiple, required: false)
-  * Choose one or more flavors from the dropdown menu.
-* **Shake Size**: Choose your preferred shake size. (shake_size, select_one, required: false)
-  * Select the size that best suits your needs.
-* **Order Time**: Enter the time you would like to pick up or have your shake delivered. (order_time, time, required: true)
-  * Enter the exact time you would like to pick up or have your shake delivered.
-* **Additional Notes**: Enter any additional notes or comments about your order. (notes, text, required: false)
-  * Use this field to include any special requests or instructions.
-* **Payment Method**: Select your preferred payment method. (payment_method, select_one, required: false)
-  * Choose the method that best suits your needs.
-* **Payment Amount**: Enter the payment amount. (payment_amount, number, required: true)
-  * Enter the exact amount you would like to pay.
-* **Customer Address**: Enter your address. (customer_address, text, required: false)
-  * This is your shipping address.
-* **Customer City**: Enter your city. (customer_city, text, required: false)
-  * This is the city where we will deliver your shake.
-* **Customer Zip**: Enter your zip code. (customer_zip, text, required: false)
-  * This is the zip code of your delivery address.
-* **Customer State**: Enter your state. (customer_state, text, required: false)
-  * This is the state where we will deliver your shake.
-* **Customer Country**: Enter your country. (customer_country, text, required: false)
-  * This is the country where we will deliver your shake.
-* **Shake Type**: Select your preferred shake type. (shake_type, select_one, required: false)
-  * Choose the type that best suits your needs.
-* **Shake Toppings**: Select any additional toppings or extra ingredients you would like to add to your shake. (shake_toppings, select_multiple, required: false)
-  * Choose one or more toppings from the dropdown menu.
-* **Shake Extra Ingredients**: Select any additional toppings or extra ingredients you would like to add to your shake. (shake_extra_ingredients, select_multiple, required: false)
-  * Choose one or more ingredients from the dropdown menu.
-* **Shake Preferred Time**: Enter your preferred shake preferred time. (shake_preferred_time, time, required: false)
-  * Enter the exact time you would like to have your shake prepared.
-* **Customer Signature**: Enter your signature to confirm your order. (customer_signature, text, required: true)
-  * This confirms that you have read and agree to our terms and conditions.
-* **Customer Agreement**: Check the box to agree to our terms and conditions. (customer_agreement, text, required: true)
-  * This confirms that you have read and agree to our terms and conditions.
+* **Customer Name** (Text, Required): Your full name, so we can call out or confirm your order.
+* **Customer Email** (Email, Required): Used for order confirmation and updates about your order.
+* **Customer Phone** (Text, Required): Used to contact you if we have a question about your order.
+* **Pickup or Delivery** (Select One, Required): How you would like to receive your shake.
+* **Delivery Address** (Text, Optional): Street address for delivery, only needed if you chose Delivery.
+* **Delivery City** (Text, Optional): City for delivery, only needed if you chose Delivery.
+* **Delivery Zip Code** (Text, Optional): Zip or postal code for delivery, only needed if you chose Delivery.
+* **Shake Type** (Select One, Required): The base of your shake (yogurt, fruit, milkshake, or protein).
+* **Shake Flavor** (Select One, Required): Your preferred flavor for this shake.
+* **Shake Size** (Select One, Required): Small, medium, large, or extra large.
+* **Shake Toppings** (Select Multiple, Optional): Toppings added on top of the shake.
+* **Extra Ingredients** (Select Multiple, Optional): Extras blended into the shake.
+* **Pickup or Delivery Date** (Date, Required): The date you want your shake ready.
+* **Pickup or Delivery Time** (Time, Required): The time you want your shake ready.
+* **Payment Method** (Select One, Optional): How you plan to pay when the order is ready.
+* **Allergies or Dietary Notes** (Text, Optional): Allergies, intolerances, or dietary requests.
+* **Additional Notes** (Text, Optional): Any special requests or instructions.
+* **Order Confirmation** (Select One, Required): Confirms the order details above are correct.
 
-## Tips
+## Before Publishing
 
-* Make sure to fill out all required fields to ensure that your order is processed correctly.
-* Double-check your information for accuracy before submitting your order.
-* If you have any questions or concerns, please don't hesitate to contact us.
+* Food allergens are a real risk. Make clear on the page that the shop cannot guarantee an allergen-free environment and encourage customers to mention allergies and confirm with staff in person, especially if the form is the only point of contact.
+* If you process card payments, never collect full card numbers in a text field; run payment through a compliant payment processor. If payment happens on pickup, say so.
+* Confirm that menu options (flavors, sizes, toppings, extras) match what the kitchen can actually make before publishing, and update the form whenever the menu changes.
+* Tell customers how their phone and email are used, and keep them only for order-related contact. Avoid "healthy" marketing claims that could read as medical or nutritional advice.

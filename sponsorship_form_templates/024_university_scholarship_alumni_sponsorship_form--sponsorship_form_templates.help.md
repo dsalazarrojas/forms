@@ -1,45 +1,30 @@
-# university_scholarship_alumni_sponsorship_form - Help Guide
+# University Scholarship Alumni Sponsorship Form - Help Guide
+
 ## Purpose
-The University Scholarship Alumni Sponsorship Form is designed for alumni or university representatives to provide financial support for scholarships to students. This form helps in collecting essential information required for sponsorship commitments.
+This form lets alumni and other supporters commit funding to a university scholarship. It collects the sponsor's identity and contact details, the university and department the gift will support, and the pledge amount, payment frequency, and preferred payment method. The university's development office uses the responses to record the commitment, arrange billing, and follow up with a confirmation.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Review each section carefully and answer all required fields.
-2. Enter your general information, including your name, and any other relevant details.
-3. Provide your contact information, such as email and phone number.
-4. Specify the commitment amount and frequency you're willing to sponsor.
-5. Choose the payment method you'd like to use for the sponsorship.
-6. Select the donation frequency that suits your schedule.
-7. Enter any additional comments or notes about your sponsorship.
-8. Confirm your sponsor's name, title, and contact information.
-9. Specify the university and department related to the sponsorship.
-10. Choose the team or group you're representing.
-11. Set a follow-up date and method for communication.
+Enter your full name, email, and phone, then indicate how you are connected to the university. Choose the department or scholarship fund you want to support and the type of scholarship (academic merit, financial need, or general). Enter the total dollar amount you are committing and how you would like it paid. Do not enter a credit card number anywhere in this form - you will arrange the actual payment separately with the development office.
 
 ## Field-by-Field Explanation
+* **Sponsor Full Name** (`sponsor_name`, text, required): The person making the commitment, so the university can acknowledge the gift correctly.
+* **Sponsor Email** (`sponsor_email`, email, required): Where the confirmation and billing schedule will be sent.
+* **Sponsor Phone** (`sponsor_phone`, text, optional): A backup number for the development office.
+* **Company or Organization** (`sponsor_company`, text, optional): Your employer, useful if the gift is corporate-sponsored or eligible for a matching program.
+* **Job Title or Role** (`sponsor_title`, text, optional): Your title at the company, if one is listed.
+* **Relationship to the University** (`relationship_to_university`, multiple choice, required): How you are connected, which helps the university target its thank-you and follow-up correctly.
+* **University Name** (`university`, text, required): The university receiving the sponsorship.
+* **Department or School** (`department`, text, optional): The department, school, or program that should benefit from the gift.
+* **Scholarship Fund Name** (`scholarship_fund`, text, optional): A specific named fund, if your gift should be directed there.
+* **Scholarship Type** (`scholarship_type`, multiple choice, required): Whether the support is for academic merit, financial need, or the general scholarship fund.
+* **Pledge Amount** (`pledge_amount`, number, required): The total dollar amount you are committing.
+* **Pledge Frequency** (`pledge_frequency`, multiple choice, required): How the pledge will be paid: one time, monthly, quarterly, or annually.
+* **Preferred Payment Method** (`payment_method`, multiple choice, required): How you prefer to pay. Choosing an option here only records your preference; the university will contact you to complete the payment.
+* **Comments** (`comments`, free text, optional): Any notes about the gift, such as a preferred use or dedication.
 
-* **General Information** (1) (`text`, optional): Enter your name and any other relevant details about yourself.
-* **Contact Information** (2) (`text`, optional): Provide your contact details, such as email and phone number, to facilitate communication.
-* **Commitment Amount** (3) (`number`, optional): Specify the amount you're willing to sponsor.
-* **Commitment Frequency** (4) (`select_one`, optional): Choose how often you'd like to sponsor, e.g., monthly, quarterly, or annually.
-* **Payment Method** (5) (`select_multiple`, optional): Select the payment method you'd like to use, e.g., cash, check, or credit/debit card.
-* **Donation Frequency** (6) (`select_one`, optional): Choose how frequently you'd like to make donations, e.g., monthly, quarterly, or annually.
-* **Email** (7) (`email`, optional): Enter your email address for communication.
-* **Phone** (8) (`text`, optional): Provide your phone number for additional contact.
-* **Address** (9) (`text`, optional): Enter your address for any mail or package delivery.
-* **Comments** (10) (`note`, optional): Add any additional comments or notes about your sponsorship.
-* **Scholarship Fund** (11) (`number`, optional): Enter the specific amount of the scholarship fund.
-* **Scholarship Type** (12) (`select_one`, optional): Choose the type of scholarship you'd like to sponsor, e.g., academic or financial.
-* **Sponsor Name** (13) (`text`, optional): Enter your name as the sponsor.
-* **Sponsor Title** (14) (`text`, optional): Enter your title or position.
-* **Sponsor Company** (15) (`text`, optional): Enter your company name.
-* **Sponsor Contact** (16) (`text`, optional): Enter your contact information as the sponsor.
-* **Sponsor Email** (17) (`email`, optional): Enter your email address as the sponsor.
-* **Sponsor Phone** (18) (`text`, optional): Enter your phone number as the sponsor.
-* **University** (19) (`text`, optional): Enter the university related to the sponsorship.
-* **Department** (20) (`text`, optional): Enter the department related to the sponsorship.
-* **Team** (21) (`text`, optional): Enter the team or group you're representing.
-* **Follow-up** (22) (`date`, optional): Set a date for follow-up communication.
-* **Follow-up Method** (23) (`select_one`, optional): Choose the method for follow-up communication, e.g., email, phone, or mail.
-* **Additional Comments** (24) (`note`, optional): Enter any additional comments or notes about your sponsorship.
+## Before Publishing
+* **Never collect card details in this form.** The form records a payment-method preference only. State clearly that billing is arranged separately, and do not add fields for card numbers, expiration dates, or security codes, since a web form is not a secure payment channel.
+* **Do not promise tax benefits.** Whether a gift is tax-deductible depends on the organization's tax status and local law. Do not claim deductibility in the form or the confirmation; direct sponsors to the university's development office for tax guidance.
+* **Be clear about what the submission means.** A submitted pledge should be treated as a commitment the university follows up on, not an automatic payment. Add a note explaining what happens next (who contacts the sponsor, when billing starts) so sponsors are not surprised.
+* **Confirm gift acceptance and minimums.** Check with the university whether there are minimum pledge amounts or specific funds you are allowed to name on a public form before publishing.
+* **Keep sponsorship data private.** The form collects contact details and giving intentions that should be visible only to the development office. Follow the university's donor-privacy policies, including how long records are kept.

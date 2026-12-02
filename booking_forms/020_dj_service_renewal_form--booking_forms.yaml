@@ -1,88 +1,84 @@
 inputSchema:
   type: object
   properties:
-    title: dj_service_renewal_form
+    title: DJ Service Renewal Form
     pages:
     - id: 1
-      name: contact_info
-      label: Contact Info
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 2
-      name: client_info
-      label: Client Info
-      hint: null
+      name: client_name
+      label: Client Full Name
+      hint: Enter your full name as it appears on the current contract
       type: text
+      options: []
+      required: true
+    - id: 2
+      name: client_email
+      label: Client Email
+      hint: Email for renewal confirmation and updated agreement
+      type: email
       options: []
       required: true
     - id: 3
-      name: services_offered
-      label: Services Offered
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: contract_info
-      label: Contract Info
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: additional_comments
-      label: Additional Comments
-      hint: null
+      name: client_phone
+      label: Client Phone
+      hint: Best phone for scheduling the renewed service
       type: text
       options: []
-      required: false
+      required: true
+    - id: 4
+      name: original_event_date
+      label: Original Event or Contract Date
+      hint: Date of the service you are renewing
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: renewal_event_date
+      label: Renewal Event Date
+      hint: Date for the renewed DJ service
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: payment_terms
-      label: Payment Terms
-      hint: null
-      type: number
+      name: venue_location
+      label: Venue or Location
+      hint: Where the renewed event will be held
+      type: text
       options: []
       required: true
     - id: 7
-      name: cancellation_policies
-      label: Cancellation Policies
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: contract_start_date
-      label: Contract Start Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 9
-      name: contract_end_date
-      label: Contract End Date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 10
-      name: assigned_tool
-      label: Assigned Tool
-      hint: null
+      name: service_package
+      label: Service Package
+      hint: Select the package you want for the renewal
       type: select_one
       options:
-      - chatjim
-      - chatbot
+      - Essential (DJ and Sound)
+      - Premium (DJ, Sound, and Lighting)
+      - Ultimate (DJ, Sound, Lighting, and MC)
+      - Custom (describe in notes)
       required: true
-    - id: 11
-      name: form_id
-      label: Form ID
-      hint: null
-      type: number
+    - id: 8
+      name: renewal_term
+      label: Renewal Term
+      hint: How long should the renewal cover?
+      type: select_one
+      options:
+      - Single Event
+      - Monthly Residency
+      - Seasonal Package
+      - Annual Contract
+      required: true
+    - id: 9
+      name: special_requests
+      label: Special Requests or Updates
+      hint: Music preferences, equipment, or timeline changes for the renewal
+      type: text
       options: []
       required: false
+    - id: 10
+      name: agreement_acknowledgment
+      label: Agreement Acknowledgment
+      hint: Confirm you have reviewed the updated terms and pricing
+      type: select_one
+      options:
+      - I have reviewed the updated terms and request renewal on that basis
+      required: true

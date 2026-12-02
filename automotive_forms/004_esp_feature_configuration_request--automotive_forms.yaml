@@ -1,104 +1,109 @@
 inputSchema:
   type: object
   properties:
-    title: esp-feature-configuration-request
+    title: ESP Stability Control Feature Configuration Request
     pages:
     - id: 1
       name: stability_control_feature_configuration
-      label: Stability Control Feature Configuration
-      hint: null
+      label: Request Summary — What Are You Asking to Configure?
+      hint: In one sentence, summarize the ESP or stability control change you need.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: requestor_info
-      label: Requestor Info
-      hint: null
+      label: Requestor Name and Contact
+      hint: Enter your full name, team, and email or phone where you can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: vehicle_make
       label: Vehicle Make
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      hint: Enter the make, e.g., Toyota, Ford, or Volkswagen.
+      type: text
+      options: []
+      required: true
     - id: 4
       name: vehicle_model
       label: Vehicle Model
-      hint: null
+      hint: Enter the model, e.g., Camry, F-150, or Golf.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: vehicle_year
-      label: Vehicle Year
-      hint: null
+      label: Vehicle Model Year
+      hint: Enter the four-digit year, e.g., 2024.
       type: number
       options: []
-      required: false
+      required: true
     - id: 6
       name: description
-      label: Description
-      hint: null
+      label: Detailed Description of the Requested Change
+      hint: Explain the current behavior, the desired configuration, and why it is needed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: feature_request_type
-      label: Feature Request Type
-      hint: null
+      label: Request Type
+      hint: Choose the category that best describes this request.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Enable or Activate Feature
+      - Disable or Deactivate Feature
+      - Adjust Threshold or Calibration
+      - Fix or Bug Correction
+      required: true
     - id: 8
       name: feature_configuration_type
-      label: Feature Configuration Type
-      hint: null
+      label: ESP Subsystem(s) Affected
+      hint: Select all subsystems this change touches.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
+      - ABS Integration
+      - Traction Control
+      - Yaw and Roll Stability
+      - Sensor Calibration
+      - Warning Indicator Logic
       required: false
     - id: 9
       name: feature_configuration_date
-      label: Feature Configuration Date
-      hint: null
+      label: Requested Implementation Date
+      hint: Date you would like this configuration to be applied or tested (YYYY-MM-DD).
       type: date
       options: []
       required: false
     - id: 10
       name: feature_configuration_time
-      label: Feature Configuration Time
-      hint: null
+      label: Preferred Test or Deployment Time (Optional)
+      hint: Local time window for a test drive or deployment, if relevant.
       type: time
       options: []
       required: false
     - id: 11
       name: follow_up
-      label: Follow-up
-      hint: null
+      label: Follow-Up Contact or Ticket Reference
+      hint: Add a ticket ID, related request number, or who should be notified on completion.
       type: text
       options: []
       required: false
     - id: 12
       name: review_status
-      label: Review Status
-      hint: null
+      label: Review Status (Staff Use)
+      hint: Leave blank on submission. Reviewers will set this during triage.
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Submitted — Awaiting Review
+      - Under Review
+      - Approved for Testing
+      - Closed
       required: false
     - id: 13
       name: reviewer_remark
-      label: Reviewer Remark
-      hint: null
+      label: Reviewer Remarks (Staff Use)
+      hint: Reviewers add decision notes here. Requestors may leave blank.
       type: text
       options: []
       required: false

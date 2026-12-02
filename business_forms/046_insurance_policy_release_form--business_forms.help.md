@@ -1,34 +1,30 @@
-# insurance_policy_release_form - Help Guide
+# Insurance Policy Release Authorization - Help Guide
+
 ## Purpose
-This form is used to document the release of an insurance policy. It captures information about the policyholder and the agent involved in the release process.
+
+This form documents a policyholder's request to authorize release of insurance policy information to a designated recipient. It is used by agents, brokers, and carrier operations teams to process releases with a clear audit trail. The form captures policy identification, release timing, recipient details, and explicit authorization.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter the policyholder's information, including their policy number, policy date, and address.
-2. Enter the agent's information, including their address.
-3. Select the policy status (Active, Inactive, or Canceled).
-4. Select whether the policyholder and agent have signed the policy release.
-5. Enter any release notes or reason for the release.
-6. Select the type of policy (Type A, Type B, or Type C).
+1. Enter the policyholder's full legal name, policy number, policy type, and effective date.
+2. Specify the requested release date and the reason for the release.
+3. Identify the authorized recipient and their organization, provide your contact information, and confirm the authorization acknowledgment before submitting.
 
 ## Field-by-Field Explanation
-* **Policyholder Information** (`policy_number`, `title`, `policy_date`, `address`): Enter the policyholder's information, including their policy number, policy date, and address.
-* **Policy Number** (`policy_number`): Enter the policy number of the insurance policy.
-* **Policy Date** (`policy_date`): Enter the date when the policy was originally issued.
-* **Agent Information** (`agent_info`): Enter the agent's name and address.
-* **Release Date** (`release_date`): Enter the date when the policy was released.
-* **Policy Status** (`policy_status`): Select the current status of the policy (Active, Inactive, or Canceled).
-* **Policy Notes** (`policy_notes`): Enter any notes or comments about the policy release.
-* **Policyholder Signature** (`policyholder_signature`): Indicate whether the policyholder has signed the policy release.
-* **Agent Signature** (`agent_signature`): Indicate whether the agent has signed the policy release.
-* **Release Reason** (`release_reason`): Enter the reason for the policy release.
-* **Policyholder Address** (`policyholder_address`): Select the address where the policyholder can be contacted.
-* **Agent Address** (`agent_address`): Select the address where the agent can be contacted.
-* **Release Notes** (`release_notes`): Enter any notes or comments about the policy release.
-* **Policy Type** (`policy_type`): Select the type of policy (Type A, Type B, or Type C).
 
-## Tips
-* Make sure to enter accurate and up-to-date information to ensure a smooth release process.
-* If you are unsure about any of the information, please contact the insurance company for clarification.
-* This form is intended for internal use only and should not be shared with external parties.
+* **Policyholder Full Name** (`policyholder_name`, text, required): Legal name of the insured as it appears on the policy.
+* **Policy Number** (`policy_number`, text, required): Unique policy identifier from your insurance documents.
+* **Policy Type** (`policy_type`, select_one, required): Category of insurance being released.
+* **Policy Effective Date** (`policy_effective_date`, date, required): Original start date of the policy.
+* **Requested Release Date** (`release_date`, date, required): Date you want the release to take effect.
+* **Reason for Release** (`release_reason`, note, required): Explanation such as switching carriers or property transfer.
+* **Release Recipient Name** (`recipient_name`, text, required): Individual authorized to receive the policy information.
+* **Release Recipient Organization** (`recipient_organization`, text, optional): Company or agency receiving the information.
+* **Policyholder Mailing Address** (`policyholder_address`, text, optional): Current mailing address for correspondence.
+* **Policyholder Phone** (`policyholder_phone`, text, optional): Phone for questions about the release.
+* **Policyholder Email** (`policyholder_email`, email, required): Email for confirmation and follow-up.
+* **Authorization Acknowledgment** (`authorization_acknowledgment`, select_one, required): Explicit consent to release the information as described.
+
+## Before Publishing
+
+Have your legal or compliance team review the authorization language — this template provides a general acknowledgment and does not replace carrier-specific release wording or e-signature requirements in your jurisdiction. Confirm how recipient information will be verified and how long signed releases are retained before publishing, and restrict access to completed forms to authorized staff only. Do not imply that submission alone effects policy cancellation or transfer; clarify next steps and processing time in your confirmation message.

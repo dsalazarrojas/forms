@@ -4,185 +4,131 @@ inputSchema:
     title: Pediatrician Referral Form
     pages:
     - id: 1
-      name: patient_information
-      label: Patient Information
-      hint: null
+      name: patient_first_name
+      label: Patient First Name
+      hint: Enter the child's first name as it appears on their records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: patient_last_name
+      label: Patient Last Name
+      hint: Enter the child's last name as it appears on their records.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: medications
-      label: Medications
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: patient_date_of_birth
+      label: Patient Date of Birth
+      hint: Select the child's date of birth so the receiving office can match the referral to the correct chart.
+      type: date
+      options: []
+      required: true
     - id: 4
-      name: allergies
-      label: Allergies
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: parent_guardian_name
+      label: Parent or Guardian Name
+      hint: Enter the name of the parent or guardian accompanying the patient.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: medical_referrals
-      label: Medical Referrals
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: parent_guardian_phone
+      label: Parent or Guardian Phone
+      hint: Enter a phone number where the parent or guardian can be reached.
+      type: text
+      options: []
+      required: true
     - id: 6
-      name: patient_contact
-      label: Patient Contact
-      hint: null
+      name: parent_guardian_email
+      label: Parent or Guardian Email
+      hint: Optional. Add an email if appointment confirmations should be sent electronically.
       type: email
       options: []
       required: false
     - id: 7
-      name: doctor_info
-      label: Doctor Information
-      hint: null
+      name: referring_provider_name
+      label: Referring Provider Name
+      hint: Enter the full name of the provider making the referral.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: patient_address
-      label: Patient Address
-      hint: null
+      name: referring_provider_phone
+      label: Referring Provider Phone
+      hint: Enter the referring provider's office phone number for coordination.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: doctor_phone
-      label: Doctor Phone
-      hint: null
+      name: referring_provider_fax
+      label: Referring Provider Fax
+      hint: Optional. Enter the fax number if records should be returned by fax.
       type: text
       options: []
       required: false
     - id: 10
-      name: doctor_email
-      label: Doctor Email
-      hint: null
-      type: email
+      name: referral_reason
+      label: Reason for Referral
+      hint: Briefly state why the child is being referred, such as a concern the primary provider wants evaluated.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: patient_phone
-      label: Patient Phone
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List any medications the child currently takes, including dose and frequency. Enter None if no medications.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: patient_address
-      label: Patient Address
-      hint: null
+      name: allergies
+      label: Known Allergies
+      hint: List any known allergies, especially medication allergies. Enter None if there are no known allergies.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: doctor_address
-      label: Doctor Address
-      hint: null
+      name: relevant_medical_history
+      label: Relevant Medical History
+      hint: Optional. Summarize any history the receiving pediatrician should know, such as chronic conditions or prior surgeries.
       type: text
       options: []
       required: false
     - id: 14
-      name: doctor_notes
-      label: Doctor Notes
-      hint: null
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Enter the child's insurance company name, if known.
       type: text
       options: []
       required: false
     - id: 15
-      name: patient_notes
-      label: Patient Notes
-      hint: null
+      name: insurance_member_id
+      label: Insurance Member ID
+      hint: Optional. Enter the member ID from the insurance card, if available.
       type: text
       options: []
       required: false
     - id: 16
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 18
-      name: medical_condition
-      label: Medical Condition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: medical_history
-      label: Medical History
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: medical_procedure
-      label: Medical Procedure
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: medical_specialties
-      label: Medical Specialties
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: medical_diagnosis
-      label: Medical Diagnosis
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: doctor_signature
-      label: Doctor Signature
-      hint: null
+      name: referral_urgency
+      label: Referral Urgency
+      hint: Choose how soon the child needs to be seen. Use urgent only for concerns that need quick attention.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: doctor_license
-      label: Doctor License
-      hint: null
-      type: number
+      - Routine
+      - Within two weeks
+      - Urgent
+      required: true
+    - id: 17
+      name: referral_date
+      label: Referral Date
+      hint: Select the date the referral is being made.
+      type: date
       options: []
-      required: false
-    - id: 25
-      name: doctor_id
-      label: Doctor ID
-      hint: null
-      type: number
+      required: true
+    - id: 18
+      name: provider_notes
+      label: Additional Notes for the Pediatrician
+      hint: Optional. Add any other context or specific questions the pediatrician should consider.
+      type: text
       options: []
       required: false

@@ -1,113 +1,74 @@
 inputSchema:
   type: object
   properties:
-    title: lyon_questionnaire
+    title: Lyon Customer Experience Questionnaire
     pages:
     - id: 1
       name: introduction
-      label: introduction
-      hint: null
+      label: About This Questionnaire
+      hint: Thank you for visiting Lyon. Your answers help us improve our service.
       type: note
       options: []
       required: false
     - id: 2
-      name: rating
-      label: how_would_you_rate_lyon
-      hint: null
+      name: overall_rating
+      label: Overall Rating
+      hint: Rate your overall experience at Lyon on a scale from 1 to 10, where 10 is excellent.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
-      name: satisfaction
-      label: how_satisfied_with_your_visit_to_lyon
-      hint: null
+      name: visit_satisfaction
+      label: Satisfaction With Your Visit
+      hint: How satisfied were you with your visit to Lyon, on a scale from 1 to 10?
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: recommendation
-      label: recommend_lyon_to_a_friend
-      hint: null
+      name: recommend
+      label: Would You Recommend Lyon?
+      hint: Select whether you would recommend Lyon to a friend or colleague.
       type: select_one
       options:
-      - 'yes'
-      - 'no'
-      - not interested
-      required: false
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
     - id: 5
-      name: email
-      label: email
-      hint: null
-      type: email
+      name: visit_feedback
+      label: What Did You Like or Dislike?
+      hint: Tell us what went well and what could be improved.
+      type: text
       options: []
       required: false
     - id: 6
-      name: contact_info
-      label: your_contact_info
-      hint: null
-      type: text
-      options: []
+      name: follow_up_permission
+      label: May We Contact You About This Feedback?
+      hint: Choose how we may follow up, if at all.
+      type: select_one
+      options:
+      - Yes, email is fine
+      - Yes, phone is fine
+      - No, do not contact me
       required: false
     - id: 7
-      name: feedback
-      label: any_other_feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
       name: email
-      label: email_2
-      hint: null
+      label: Email (Optional)
+      hint: Enter your email only if you chose to be contacted by email.
       type: email
       options: []
       required: false
-    - id: 12
-      name: contact_info_2
-      label: contact_info_2
-      hint: null
+    - id: 8
+      name: phone
+      label: Phone Number (Optional)
+      hint: Enter a phone number only if you chose to be contacted by phone.
       type: text
       options: []
       required: false
-    - id: 13
-      name: feedback_2
-      label: feedback_2
-      hint: null
+    - id: 9
+      name: additional_comments
+      label: Additional Comments
+      hint: Any other comments you would like to share with us.
       type: text
-      options: []
-      required: false
-    - id: 14
-      name: rating_2
-      label: rating_2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 15
-      name: satisfaction_2
-      label: satisfaction_2
-      hint: null
-      type: number
       options: []
       required: false

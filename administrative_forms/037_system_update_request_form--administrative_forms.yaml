@@ -1,115 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: system_update_request_form
+    title: System Update Request Form
     pages:
     - id: 1
       name: user_id
       label: User ID
-      hint: null
-      type: number
+      hint: Your employee or system account ID, e.g. EMP-00482
+      type: text
       options: []
       required: false
     - id: 2
       name: name
-      label: Name
-      hint: null
+      label: Full Name
+      hint: Your full name as it appears in the directory
       type: text
       options: []
       required: true
     - id: 3
       name: role
-      label: Role
-      hint: null
+      label: Department / Role
+      hint: Select the department submitting the request
       type: select_one
       options:
       - IT Department
       - HR
-      - Admin
+      - Administration
+      - Operations
+      - Other
       required: true
     - id: 4
       name: update_type
       label: Update Type
-      hint: null
+      hint: Select all categories that apply to this update
       type: select_multiple
       options:
       - Software
       - Hardware
       - Network
+      - Security Patch
       required: true
     - id: 5
       name: description
-      label: Description
-      hint: null
+      label: Update Description
+      hint: Briefly describe what needs to be updated and why
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: software_version
-      label: Software Version
-      hint: null
+      label: Current Software Version
+      hint: e.g. v4.2.1 — leave blank if not a software update
       type: text
       options: []
       required: false
     - id: 7
       name: hardware_type
-      label: Hardware Type
-      hint: null
+      label: Affected System or Hardware
+      hint: e.g. Workstation Lab B, Printer Floor 3, Server SRV-02
       type: text
       options: []
       required: false
     - id: 8
       name: update_date
-      label: Update Date
-      hint: null
+      label: Requested Update Date
+      hint: When you would like this update to be scheduled
       type: date
       options: []
       required: true
     - id: 9
       name: status
-      label: Status
-      hint: null
+      label: Current Request Status
+      hint: Leave as Pending Review — approvers will update this field
       type: select_one
       options:
       - Pending Review
-      - Approved
-      - Denied
+      - Approved — Scheduled
+      - Approved — Completed
+      - Denied — See Comments
       required: true
     - id: 10
       name: priority
       label: Priority
-      hint: null
-      type: select_multiple
+      hint: How urgent is this update for your work?
+      type: select_one
       options:
       - Low
       - Medium
       - High
-      required: false
+      - Critical — System Down
+      required: true
     - id: 11
       name: notes
-      label: Notes
-      hint: null
-      type: note
+      label: Business Justification
+      hint: What will this update fix or enable? Any deadline or compliance driver?
+      type: text
       options: []
       required: false
     - id: 12
       name: comments
-      label: Comments
-      hint: null
+      label: Additional Comments
+      hint: Attach related ticket numbers or any extra context for IT
       type: text
       options: []
       required: false
     - id: 13
       name: email
-      label: Email
-      hint: null
+      label: Contact Email
+      hint: Your work email for follow-up questions
       type: email
       options: []
       required: true
     - id: 14
       name: phone
-      label: Phone
-      hint: null
+      label: Contact Phone
+      hint: Best phone number to reach you during work hours
       type: text
       options: []
-      required: true
+      required: false

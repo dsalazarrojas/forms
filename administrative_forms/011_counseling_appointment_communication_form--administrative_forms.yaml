@@ -1,61 +1,76 @@
 inputSchema:
   type: object
   properties:
-    title: counseling_appointment_communication_form
+    title: Counseling Appointment Request
     pages:
     - id: 1
-      name: session_details
-      label: session_details
-      hint: null
+      name: client_name
+      label: Your Full Name
+      hint: Enter your full name as it should appear on the appointment record.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: appointment_date
-      label: appointment_date
-      hint: null
-      type: date
+      name: client_email
+      label: Email Address
+      hint: Enter the email where appointment confirmation should be sent.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: appointment_time
-      label: appointment_time
-      hint: null
-      type: time
+      name: client_phone
+      label: Phone Number
+      hint: Enter a phone number where you can be reached about scheduling.
+      type: text
       options: []
       required: false
     - id: 4
-      name: client_name
-      label: client_name
-      hint: null
-      type: text
+      name: preferred_date
+      label: Preferred Date
+      hint: Select your first-choice date for the counseling appointment.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: client_email
-      label: client_email
-      hint: Please enter client email
-      type: email
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred time. Availability will be confirmed by the counselor.
+      type: time
       options: []
-      required: false
+      required: true
     - id: 6
-      name: client_phone
-      label: client_phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: session_type
+      label: Type of Session
+      hint: Choose the kind of counseling session you are requesting.
+      type: select_one
+      options:
+      - Individual counseling
+      - Couples or relationship counseling
+      - Family counseling
+      - Group session
+      - Initial consultation
+      required: true
     - id: 7
-      name: notes
-      label: notes
-      hint: null
-      type: note
-      options: []
+      name: contact_preference
+      label: Preferred Contact Method
+      hint: Choose how the counselor should contact you about this appointment.
+      type: select_one
+      options:
+      - Email
+      - Phone
+      - Either email or phone
       required: false
     - id: 8
-      name: submit
-      label: submit
-      hint: null
+      name: reason_for_visit
+      label: Reason for Visit
+      hint: Briefly describe what you would like to discuss. Share only what you are comfortable including in a scheduling request.
       type: text
+      options: []
+      required: false
+    - id: 9
+      name: privacy_note
+      label: Privacy Notice
+      hint: This form is for scheduling only. Do not include highly sensitive details you prefer to share in person. Messages are handled by administrative and counseling staff.
+      type: note
       options: []
       required: false

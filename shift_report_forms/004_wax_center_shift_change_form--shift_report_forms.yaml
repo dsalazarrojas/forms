@@ -4,81 +4,92 @@ inputSchema:
     title: Wax Center Shift Change Form
     pages:
     - id: 1
-      name: employee_id
-      label: Employee Id
-      hint: null
-      type: number
+      name: employee_name
+      label: Your Name
+      hint: Full name of the employee requesting the shift change.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: client_id
-      label: client_id
-      hint: null
-      type: number
+      name: employee_email
+      label: Your Work Email
+      hint: Used to confirm the shift change with you.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
       name: shift_date
       label: Shift Date
-      hint: null
+      hint: The date of the shift you want to change.
       type: date
       options: []
-      required: false
+      required: true
     - id: 4
       name: shift_start_time
-      label: shift_start_time
-      hint: null
+      label: Current Shift Start Time
+      hint: The scheduled start time of the shift being changed.
       type: time
       options: []
-      required: false
+      required: true
     - id: 5
       name: shift_end_time
-      label: shift_end_time
-      hint: null
+      label: Current Shift End Time
+      hint: The scheduled end time of the shift being changed.
       type: time
       options: []
-      required: false
+      required: true
     - id: 6
-      name: client_notes
-      label: client_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: employee_notes
-      label: employee_notes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: employee_id
-      label: assigned_employees
-      hint: null
-      type: select_multiple
-      options:
-      - assigned tool 1
-      - assigned tool 2
-      - assigned tool 3
-      required: false
-    - id: 9
-      name: client_id
-      label: assigned_clients
-      hint: null
-      type: select_multiple
-      options:
-      - assigned client 1
-      - assigned client 2
-      - assigned client 3
-      required: false
-    - id: 10
-      name: shift
-      label: shift
-      hint: null
+      name: current_shift_type
+      label: Shift Type
+      hint: Which kind of shift this is in your normal schedule.
       type: select_one
       options:
-      - shift 1
-      - shift 2
-      - shift 3
+      - opening shift
+      - mid-day shift
+      - closing shift
+      - full-day shift
+      required: true
+    - id: 7
+      name: change_requested
+      label: What Change Are You Requesting?
+      hint: Select the kind of change you need.
+      type: select_one
+      options:
+      - swap shifts with another employee
+      - drop this shift
+      - change the shift time
+      - take on an additional shift
+      required: true
+    - id: 8
+      name: replacement_employee_name
+      label: Proposed Replacement or Swap Partner
+      hint: If you are swapping or arranging coverage, name the employee who would take the shift.
+      type: text
+      options: []
       required: false
+    - id: 9
+      name: change_reason
+      label: Reason for the Change
+      hint: Select the main reason for the shift change request.
+      type: select_one
+      options:
+      - illness
+      - family emergency
+      - scheduling conflict
+      - personal request
+      - other
+      required: true
+    - id: 10
+      name: change_details
+      label: Additional Details
+      hint: Explain the situation, especially if the reason is not listed above.
+      type: textarea
+      options: []
+      required: false
+    - id: 11
+      name: submitted_date
+      label: Request Submitted Date
+      hint: Today's date, when the request is submitted.
+      type: date
+      options: []
+      required: true

@@ -1,48 +1,46 @@
-# lash_extension_consent_form - Help Guide
+# Lash Extension Consent Form - Help Guide
 ## Purpose
-The purpose of this form is to obtain client consent and collect relevant information for lash extension services.
+
+This form records the agreement of a client to receive eyelash extension services — classic sets, individual extensions, or a lash lift — and captures any health or allergy information the technician needs before treating them. It is signed by both the client and the lash technician at the time of service, on the date and time the procedure happens. The completed form stays in the studio as part of the client's service record and supports a safer, better-documented appointment.
 
 ## How To Complete This Form
-To complete this form, follow the instructions below:
 
-1. Fill in all required fields marked with an asterisk (*) as indicated in the "Field-by-Field Explanation" section.
-2. Review each field to ensure accuracy and completeness.
-3. Sign and date the form to confirm your agreement to the terms and conditions of your service.
+Work through the form with the client before the service begins:
+
+1. Enter the client's name, phone, email, service location, and service provider.
+2. Ask the client about eye health, prior reactions to adhesive, and other allergies, and record their answers.
+3. Choose the selected lash service and any size/style details.
+4. The client types their name as their signature to confirm consent.
+5. The technician types their name and, after the service, adds the date and time of treatment.
 
 ## Field-by-Field Explanation
 
-* **Client Consent** (`client_consent`, text, required): A statement of your agreement to the terms of your lash extension service.
-* **Medical Clearance** (`medical_clearance`, text, required): A confirmation that you have received clearance from a medical professional before receiving lash services.
-* **Lash Technician Name** (`lash_technician_name`, text, optional): The name of the lash technician performing your service.
-* **Allergic Reactions** (`allergic_reactions`, text, required): A statement of any allergic reactions you have experienced related to lash services.
-* **Lash Extensions Previously Worn** (`lash_extensions_worn`, select multiple, required): A confirmation of any previous lash extensions you have worn.
-* **Lash Extension Type Details** (`lash_extension_type_details`, text, optional): Additional information about your lash extensions.
-* **Lash Technician Signature** (`lash_technician_signature`, date, required): A date and time stamp of the lash technician's agreement to perform services.
-* **Client Signature** (`client_signature`, date, required): A date and time stamp of your agreement to receive services.
-* **Date of Service** (`date_of_service`, date, required): A confirmation of the date and time of the service.
-* **Client Name** (`client_name`, text, required): Your name and contact information.
-* **Location** (`location`, text, optional): The location where the service is being performed.
-* **Contact** (`contact`, text, required): Emergency contact information.
-* **Email** (`email`, email, optional): Your email address.
-* **Medical Notes** (`medical_notes`, text, optional): Any relevant medical information related to the service.
-* **Allergies** (`allergies`, text, optional): A list of any allergies you have.
-* **Insurance** (`insurance`, text, optional): Insurance information related to the service.
-* **Client Notes** (`client_note`, text, optional): Additional comments or notes related to your service.
-* **Medical Clearance**: A confirmation that you have received clearance from a medical professional before receiving lash services.
-* **Allergic Reactions**: A statement of any allergic reactions you have experienced related to lash services.
-* **Lash Extensions Previously Worn**: A confirmation of any previous lash extensions you have worn.
-* **Lash Extension Type Details**: Additional information about your lash extensions.
-* **Lash Technician Signature**: A date and time stamp of the lash technician's agreement to perform services.
-* **Client Signature**: A date and time stamp of your agreement to receive services.
-* **Date of Service**: A confirmation of the date and time of the service.
-* **Client Name**: Your name and contact information.
-* **Service Provider**: The name of the service provider.
-* **Date**: A confirmation of the date of the service.
-* **Time**: A confirmation of the time of the service.
-* **Location**: The location where the service is being performed.
-* **Contact**: Emergency contact information.
-* **Email**: Your email address.
-* **Medical Notes**: Any relevant medical information related to the service.
-* **Allergies**: A list of any allergies you have.
-* **Insurance**: Insurance information related to the service.
-* **Client Notes**: Additional comments or notes related to your service.
+* **Client Consent** (`client_consent`, text, required): The client's full typed name, confirming they read and agree to the consent and aftercare terms.
+* **Medical Clearance** (`medical_clearance`, text, required): Note if the client is under medical care for an eye condition or allergy and what clearance or "no condition" applies.
+* **Lash Technician Name** (`lash_technician_name`, text, required): The name of the technician performing the service.
+* **Lash Extension Type** (`lash_extension_type`, select_one, required): Classic full set, individual eyelash extensions, or lash lift.
+* **Lash Size (mm)** (`lash_size`, number, optional): The curl length in millimeters used for the set, if recorded.
+* **Eye Condition** (`eye_condition`, text, required): Any eye irritation, infection, or recent eye surgery the client discloses. If none, report "none".
+* **Known Reactions To Lash Adhesives** (`allergic_reactions`, text, required): Whether the client has ever reacted to lash glue, with what symptoms.
+* **Lash Extensions Previously Worn** (`lash_extensions_worn`, select_multiple, required): Whether and where the client has previously worn it (upper, lower, both, or none).
+* **Lash Service Notes** (`lash_extension_type_details`, text, optional): Style details like natural vs. dramatic volume or session length.
+* **Lash Technician Signature** (`lash_technician_signature`, text, required): Technician's typed name confirming the service performed as documented.
+* **Client Signature** (`client_signature`, text, required): The client's typed name signing agreement to the procedure.
+* **Date of Service** (`date_of_service`, date, required): The date the lash service happened.
+* **Service Provider** (`service_provider`, text, optional): The studio or brand responsible, when different from the technician.
+* **Client Name** (`client_name`, text, required): The client's legal name for the appointment record.
+* **Verifying Tech Name (if different)** (`verifying_technician_name`, text, optional): Leave blank unless a second technician reviews the consent later.
+* **Date Imprinted** (`date`, date, required): The date the form was completed.
+* **Time of Consent** (`time`, time, required): The time the consent was signed.
+* **Service Location** (`location`, text, optional): The branch where the service took place.
+* **Phone Number** (`contact`, text, required): A phone number where the client is reachable for scheduling.
+* **Email Address** (`email`, email, optional): An email to send the receipt and aftercare notes.
+* **Questions Before Service** (`client_questions`, text, optional): Any questions the client asked before agreeing.
+* **Medical Notes** (`medical_notes`, text, optional): Brief notes on a condition relevant to the treatment (e.g., dry eye, contact lenses).
+* **Other Allergies** (`allergies`, text, optional): Allergies beyond adhesive — to medications, cosmetics, or latex.
+* **Insurance Details** (`insurance_details`, text, optional): Only set if a policy covers the service; otherwise leave blank.
+* **Client Notes** (`client_note`, text, optional): Anything else, such as a preferred style reference photo.
+
+## Before Publishing
+
+Lash extensions and lash lifts are cosmetic services, not medical treatment. Do not represent this form as medical clearance, an eye-health check, or a license-sanctioned claim — it only records consent and what the client told you. If the client reports an active eye infection, conjunctivitis, or recent eye surgery, the professional response is to decline the service and refer them to a doctor; this form is not a substitute. Name the treatment rather than claiming a guarantee of "medical status." Store the completed consent form securely in the client's record and keep copies for as long as your local beauty-industry regulations require, so any later inquiry about the consent still has a record behind it. If you use the field label "Medical Clearance," it must mean a clearance you actually obtain and record, or the wording is misleading.

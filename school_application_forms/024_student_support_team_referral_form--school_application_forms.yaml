@@ -1,208 +1,114 @@
 inputSchema:
   type: object
   properties:
-    title: student_support_team_referral_form
+    title: Student Support Team Referral Form
     pages:
     - id: 1
-      name: school_id
-      label: school
-      hint: null
-      type: number
+      name: referrer_name
+      label: Your Name (Referrer)
+      hint: Enter your full name as the person submitting this referral.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: referrer_email
+      label: Your Email
+      hint: A working email address so the support team can follow up with you.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: referrer_role
+      label: Your Role
+      hint: Select the role that best describes you.
+      type: select_one
+      options:
+      - Teacher
+      - Counselor
+      - Administrator
+      - Support Staff
+      - Parent or Guardian
+      - Other
+      required: true
+    - id: 4
       name: student_name
-      label: student_name
-      hint: null
+      label: Student Name
+      hint: Full name of the student you are referring for support.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: student_grade
+      label: Student Grade or Class
+      hint: Grade level, homeroom, or class name to help locate the student.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 6
       name: student_email
-      label: student_email
-      hint: null
+      label: Student Email
+      hint: The student's school email address, if you have it.
       type: email
       options: []
       required: false
-    - id: 4
-      name: referral_reason
-      label: referral_reason
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: referral_source
-      label: referral_source
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
+    - id: 7
       name: referral_date
-      label: referral_date
-      hint: null
+      label: Referral Date
+      hint: The date this referral is being submitted (MM/DD/YYYY).
       type: date
       options: []
-      required: false
-    - id: 7
-      name: support_team_member
-      label: support_team_member
-      hint: null
+      required: true
+    - id: 8
+      name: concern_area
+      label: Areas of Concern
+      hint: Select all areas that apply to the student's situation.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: resource_id
-      label: resource
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Academic
+      - Behavioral
+      - Social-Emotional
+      - Attendance
+      - Physical Health
+      - Other
+      required: true
     - id: 9
-      name: resource_name
-      label: resource_name
-      hint: null
+      name: referral_reason
+      label: Describe the Reason for Referral
+      hint: Explain the situation in your own words, including specific examples you have observed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: additional_comments
-      label: additional_comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      name: urgency
+      label: Urgency
+      hint: How soon does the support team need to respond?
+      type: select_one
+      options:
+      - Low (routine review)
+      - Medium (respond this week)
+      - High (as soon as possible)
+      required: true
     - id: 11
-      name: submitted_by
-      label: submitted_by
-      hint: null
+      name: parent_notified
+      label: Has a Parent or Guardian Been Notified?
+      hint: Let the support team know whether a family member has already been contacted.
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      - Not sure
+      required: true
     - id: 12
-      name: submitted_on
-      label: submitted_on
-      hint: null
-      type: date
+      name: previous_interventions
+      label: Support Already Tried
+      hint: List any classroom supports, conversations, or strategies already attempted.
+      type: text
       options: []
       required: false
     - id: 13
-      name: updated_by
-      label: updated_by
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 14
-      name: updated_on
-      label: updated_on
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: status
-      label: status
-      hint: null
-      type: select_one
-      options:
-      - Active
-      - Inactive
-      required: false
-    - id: 16
-      name: comments
-      label: comments
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else the support team should know about this student or situation.
       type: text
       options: []
-      required: false
-    - id: 17
-      name: submitted_by_school
-      label: submitted_by_school
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: updated_by_school
-      label: updated_by_school
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: school_id
-      label: school_id
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: student_school_id
-      label: student_school_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
-      name: resource_school_id
-      label: resource_school_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 22
-      name: submitted_by_id
-      label: submitted_by_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 23
-      name: updated_by_id
-      label: updated_by_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 24
-      name: submitted_by_school_id
-      label: submitted_by_school_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 25
-      name: updated_by_school_id
-      label: updated_by_school_id
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
       required: false

@@ -12,47 +12,92 @@
 inputSchema:
   type: object
   properties:
-    title: mental_health_counseling_renewal_form
+    title: Mental Health Counseling Renewal and Consent Form
     pages:
     - id: 1
-      name: client_info
-      label: Client Information
-      hint: null
+      name: client_full_name
+      label: Full Legal Name
+      hint: Enter your name exactly as it appears on your insurance card or your original intake paperwork.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_info
-      label: Contact Information
-      hint: null
-      type: text
+      name: date_of_birth
+      label: Date of Birth
+      hint: Used to match this renewal to your existing client record.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 3
-      name: insurance_info
-      label: Insurance Information
-      hint: null
+      name: contact_details
+      label: Phone Number and Email Address
+      hint: Provide the best phone number and email for appointment scheduling and reminders.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: service_info
-      label: Service Information
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How may the practice reach you about appointments and billing? Choose one.
+      type: select_one
+      options:
+      - Phone call
+      - Text message
+      - Email
+      - Postal mail
+      required: true
     - id: 5
-      name: billing_info
-      label: Billing Information
-      hint: null
+      name: insurance_updates
+      label: Insurance Updates
+      hint: List any changes to your insurance provider, plan, policy number, or member ID since your last session series. Write "No changes" if none apply.
       type: text
       options: []
       required: false
     - id: 6
-      name: payment_info
-      label: Payment Information
-      hint: null
+      name: payment_responsibility
+      label: Payment Arrangement for the Renewal Period
+      hint: Select how sessions will be paid for during this renewal term.
+      type: select_one
+      options:
+      - Bill my insurance first
+      - Self-pay
+      - Employee Assistance Program (EAP)
+      - Existing sliding-scale arrangement
+      required: true
+    - id: 7
+      name: services_requested
+      label: Services Requested This Term
+      hint: Describe the counseling you want to continue or begin, for example weekly 50-minute individual sessions.
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: preferred_times
+      label: Preferred Appointment Times
+      hint: Note the days and times that generally work for you. The scheduler will confirm actual availability.
       type: text
       options: []
       required: false
+    - id: 9
+      name: renewal_consent
+      label: Renewal Consent
+      hint: Confirm whether you agree to continue counseling services under the practice's current policies and fees.
+      type: select_one
+      options:
+      - I consent to continue counseling services
+      - I do not consent at this time - please contact me
+      required: true
+    - id: 10
+      name: electronic_signature
+      label: Electronic Signature
+      hint: Type your full legal name to sign this renewal request.
+      type: text
+      options: []
+      required: true
+    - id: 11
+      name: signature_date
+      label: Date Signed
+      hint: The date you completed this form.
+      type: date
+      options: []
+      required: true

@@ -1,170 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: cybersecurity_awareness_survey_form
+    title: Cybersecurity Awareness Survey Form
     pages:
     - id: 1
-      name: employee_knowledge
-      label: Employee Knowledge
-      hint: null
-      type: text
+      name: survey_intro
+      label: About This Survey
+      hint: This short, anonymous survey asks about your awareness of security threats, how you would report an incident, and what training would help you most. It takes about five minutes.
+      type: note
       options: []
       required: false
     - id: 2
-      name: threat_practices
-      label: Threat and Practices
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: training_improvement
-      label: Training and Improvement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: cybersecurity_threats
-      label: Cybersecurity Threats
-      hint: null
+      name: known_threats
+      label: Which of the following security threats are you aware of?
+      hint: Select all that apply. There are no wrong answers — this helps us tailor training.
       type: select_multiple
       options:
-      - phishing
-      - ransomware
-      - social engineering
-      - malware
-      - spyware
-      required: false
-    - id: 5
-      name: reporting_procedure
-      label: Reporting Procedure
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: reporting_frequency
-      label: Reporting Frequency
-      hint: null
+      - Phishing
+      - Ransomware
+      - Social engineering
+      - Malware
+      - Spyware
+      required: true
+    - id: 3
+      name: phishing_confidence
+      label: How confident are you in spotting a phishing email?
+      hint: Consider emails that impersonate a coworker or a known service to trick you into clicking or sharing information.
       type: select_one
       options:
-      - daily
-      - weekly
-      - monthly
-      - never
-      required: false
-    - id: 7
-      name: reporting_channels
-      label: Reporting Channels
-      hint: null
+      - Very confident
+      - Somewhat confident
+      - Not very confident
+      - Not at all confident
+      required: true
+    - id: 4
+      name: reporting_knowledge
+      label: Do you know how to report a suspected security incident at work?
+      hint: For example, a suspicious email, a lost device, or a possible breach.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 5
+      name: reporting_channel
+      label: How would you prefer to report a security incident?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - email
-      - phone
-      - in person
-      - other
+      - Email
+      - Phone
+      - In person
+      - Other
       required: false
-    - id: 8
+    - id: 6
       name: reporting_responsible
-      label: Reporting Responsible
-      hint: null
+      label: Who do you think handles security incidents in your organization?
+      hint: Select the option you believe is responsible.
       type: select_one
       options:
       - IT
       - HR
-      - management
-      - other
+      - Management
+      - Not sure
       required: false
-    - id: 9
-      name: training_topics
-      label: Training Topics
-      hint: null
+    - id: 7
+      name: recent_training
+      label: Have you completed security awareness training in the last 12 months?
+      hint: This includes online modules, onboarding training, or team sessions.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 8
+      name: training_topic_interests
+      label: Which topics would you most like training on?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - phishing
-      - password management
-      - data protection
-      - software security
+      - Phishing
+      - Password management
+      - Data protection
+      - Software security
+      required: true
+    - id: 9
+      name: known_security_measures
+      label: Which security measures do you know your organization has in place?
+      hint: Select all that apply, or leave blank if you are not sure.
+      type: select_multiple
+      options:
+      - Firewalls
+      - Antivirus
+      - Data backups
+      - Software updates
       required: false
     - id: 10
-      name: reporting_procedure
-      label: Reporting Procedure
-      hint: null
+      name: improvement_suggestions
+      label: What would make it easier for you to follow secure practices at work?
+      hint: Optional. For example, clearer guidance, quicker support, or shorter training.
       type: text
       options: []
       required: false
     - id: 11
-      name: feedback
-      label: Feedback
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: security_policies
-      label: Security Policies
-      hint: null
-      type: select_multiple
-      options:
-      - accept
-      - use
-      - share
-      - report
-      required: false
-    - id: 13
-      name: data_breach
-      label: Data Breach
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 14
-      name: security_training
-      label: Security Training
-      hint: null
-      type: select_multiple
-      options:
-      - phishing
-      - password management
-      - data protection
-      - software security
-      required: false
-    - id: 15
-      name: incident_response
-      label: Incident Response
-      hint: null
-      type: select_multiple
-      options:
-      - phishing
-      - malware
-      - social engineering
-      - software security
-      required: false
-    - id: 16
-      name: security_measures
-      label: Security Measures
-      hint: null
-      type: select_multiple
-      options:
-      - firewalls
-      - antivirus
-      - backups
-      - updates
-      required: false
-    - id: 17
-      name: security_budget
-      label: Security Budget
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: reporting_frequency_aware
-      label: Reporting Frequency Aware
-      hint: null
+      name: additional_comments
+      label: Any other comments about security at your organization?
+      hint: Optional. Share anything else that would help us improve awareness and training.
       type: text
       options: []
       required: false

@@ -1,102 +1,130 @@
 inputSchema:
   type: object
   properties:
-    title: foundation-damage-incident-form
+    title: Foundation Damage Incident Report
     pages:
     - id: 1
-      name: incident_summary
-      label: Incident Summary
-      hint: null
+      name: report_intro
+      label: About This Report
+      hint: Use this form to document observed foundation damage promptly. This is an internal incident record, not an engineering assessment.
+      type: note
+      options: []
+      required: false
+    - id: 2
+      name: reporter_name
+      label: Reporter Full Name
+      hint: Your full name as the person submitting this report
       type: text
       options: []
       required: true
-    - id: 2
-      name: date_found
-      label: Date Found
-      hint: null
-      type: date
-      options: []
-      required: true
     - id: 3
-      name: location_found
-      label: Location Found
-      hint: null
+      name: reporter_role
+      label: Reporter Role
+      hint: For example Property Manager, Maintenance Staff, Tenant, or Inspector
       type: text
       options: []
       required: true
     - id: 4
-      name: damage_description
-      label: Damage Description
-      hint: null
-      type: text
+      name: date_found
+      label: Date Damage Was Found
+      hint: When the damage was first observed
+      type: date
       options: []
       required: true
     - id: 5
-      name: contractor_info
-      label: Contractor Information
-      hint: null
+      name: property_address
+      label: Property Address
+      hint: Full address of the building where damage was found
       type: text
       options: []
       required: true
     - id: 6
-      name: repair_status
-      label: Repair Status
-      hint: null
+      name: damage_location
+      label: Location of Damage on Property
+      hint: For example "Northwest corner of basement wall" or "Garage slab, east side"
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: damage_description
+      label: Description of Damage
+      hint: What you observed — cracks, displacement, water intrusion — with approximate size and extent
+      type: text
+      options: []
+      required: true
+    - id: 8
+      name: severity_estimate
+      label: Estimated Severity
+      hint: Your initial impression only — a qualified professional will make the formal assessment
       type: select_one
       options:
-      - Pending
+      - Minor — Cosmetic or Hairline Cracking
+      - Moderate — Noticeable Cracking or Displacement
+      - Severe — Structural Concern or Safety Risk
+      - Unknown — Needs Professional Evaluation
+      required: true
+    - id: 9
+      name: contractor_info
+      label: Contractor or Inspector Contact (if any)
+      hint: Name and contact of any contractor or inspector already involved, or leave blank
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: repair_status
+      label: Repair Status
+      hint: Current status of any repair work
+      type: select_one
+      options:
+      - Not Yet Assessed
+      - Assessment Scheduled
+      - Repair Pending
       - In Progress
       - Completed
       required: true
-    - id: 7
-      name: insurance_claim
-      label: Insurance Claim
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
+    - id: 11
       name: insurance_provider
       label: Insurance Provider
-      hint: null
+      hint: Name of the insurer if a claim is involved, or leave blank
       type: text
-      options: []
-      required: false
-    - id: 9
-      name: claim_status
-      label: Claim Status
-      hint: null
-      type: select_one
-      options:
-      - Pending
-      - Approved
-      - Denied
-      required: false
-    - id: 10
-      name: claim_date
-      label: Claim Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: claim_total
-      label: Claim Total
-      hint: null
-      type: number
       options: []
       required: false
     - id: 12
-      name: incident_images
-      label: Incident Images
-      hint: null
+      name: claim_status
+      label: Insurance Claim Status
+      hint: Where the claim stands, if one has been filed
+      type: select_one
+      options:
+      - No Claim Filed
+      - Claim Pending
+      - Claim Approved
+      - Claim Denied
+      required: false
+    - id: 13
+      name: claim_date
+      label: Claim Filing Date
+      hint: Date the insurance claim was filed, if applicable
+      type: date
+      options: []
+      required: false
+    - id: 14
+      name: claim_amount
+      label: Claim Amount
+      hint: Total amount claimed, if known
+      type: number
+      options: []
+      required: false
+    - id: 15
+      name: safety_actions
+      label: Immediate Safety Actions Taken
+      hint: For example "Area cordoned off" or "Occupants notified" — leave blank if none yet
       type: text
       options: []
       required: false
-    - id: 13
-      name: incident_video
-      label: Incident Video
-      hint: null
+    - id: 16
+      name: photo_evidence
+      label: Photo or Video Evidence
+      hint: Describe or list any photos or videos you have captured — upload separately per your organization's process
       type: text
       options: []
       required: false

@@ -1,41 +1,41 @@
 # Corporate Success Metrics Forum Registration Form - Help Guide
+
 ## Purpose
-This form is for registration for the Corporate Success Metrics Forum. It is designed to collect information from attendees to facilitate event organization and communication.
+This form registers attendees for the Corporate Success Metrics Forum, an event focused on how organizations measure and improve business performance. It collects attendee contact details, company information, the sessions they want to attend, and any dietary or accessibility needs. The organizers use the responses to plan capacity, seating, materials, and on-site support.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-1. Fill in your conference name.
-2. Enter your name.
-3. Provide your contact email.
-4. Enter your phone number.
-5. Select your preferred language.
-6. Choose your company size.
-7. Select your industry.
-8. Enter your job title.
-9. Select your attendee type.
-10. Fill in any additional comments or preferences you may have.
+Follow these steps:
+
+1. Enter your **Full Name** and **Email**, where your confirmation and event updates are sent.
+2. Add your optional **Phone Number**, then your **Company Name**, **Job Title**, **Industry**, and **Company Size**.
+3. Select your **Attendee Type** and **Preferred Language**.
+4. In **Sessions You're Interested In**, select the sessions or topics you want to attend.
+5. Note any **Dietary Requirements** and **Accessibility Needs** (enter "None" where not applicable), optionally add your **Company Website**, and use **Comments or Questions** for anything else.
+6. Review your details and submit.
 
 ## Field-by-Field Explanation
-* **Conference Name** (`conference_name`, text, required): Enter the name of the conference you are attending.
-* **Attendee Name** (`attendee_name`, text, required): Enter your name.
-* **Contact Email** (`contact_email`, email, required): Enter your contact email address.
-* **Attendee Phone** (`attendee_phone`, text, required): Enter your phone number.
-* **Preferred Language** (`preferred_language`, select_multiple, required): Select your preferred language from the list: English, Spanish, French.
-* **Attendance Date** (`attendance_date`, date, required): Enter the date you plan to attend the event.
-* **Attendance Time** (`attendance_time`, time, required): Enter the time you plan to attend the event.
-* **Event Preferences** (`event_preferences`, note, required): Provide any comments or preferences related to the event.
-* **Registration Date** (`registration_date`, date, required): Enter the date you registered for the event.
-* **Company Name** (`company_name`, text, required): Enter your company name.
-* **Company Size** (`company_size`, select_one, required): Select your company size from the list: Micro, Small, Medium, Large.
-* **Job Title** (`job_title`, text, required): Enter your job title.
-* **Industry** (`industry`, select_one, required): Select your industry from the list: Finance, Marketing, Technology.
-* **Company Website** (`company_website`, text, required): Enter your company website.
-* **Attendee Type** (`attendee_type`, select_one, required): Select your attendee type from the list: Employee, Client.
-* **Submission Comments** (`submission_comments`, note, required): Provide any additional comments or feedback.
-* **Company Address** (`company_address`, text, required): Enter your company address.
-* **City-State-Region** (`city_state_region`, select_one, required): Select your city from the list: New York, Los Angeles, Chicago.
-* **Zip** (`zip`, text, required): Enter your zip code.
-* **Company Phone** (`company_phone`, text, required): Enter your company phone number.
-* **Contact** (`contact`, text, required): Enter the contact person's name and phone number.
-* **Attendee Comments** (`attendee_comments`, note, required): Provide any additional comments or feedback related to your attendance.
-* **Registration Preferences** (`registration_preferences`, note, required): Provide any preferences or requests related to your registration.
+
+* **Full Name**: Your full name.
+* **Email**: Where your registration confirmation and event updates are sent.
+* **Phone Number**: Optional, used only for urgent event-day communication.
+* **Company Name**: The organization you represent.
+* **Job Title**: Your role at the organization.
+* **Industry**: The industry your organization operates in.
+* **Company Size**: Approximate number of employees.
+* **Attendee Type**: How you are attending, such as employee, client, partner, or press.
+* **Preferred Language**: The language you prefer for materials and communication.
+* **Sessions You're Interested In**: The forum sessions you most want to attend.
+* **Dietary Requirements**: Any meal requirements for forum catering.
+* **Accessibility Needs**: Any accommodations needed to participate fully.
+* **Company Website**: Optional link to your organization's website.
+* **Comments or Questions**: Anything you want the organizers to know or address.
+
+## Before publishing
+- Match the **Sessions You're Interested In** options to the actual forum agenda, so registrations reflect real sessions you can plan capacity for.
+- Confirm the **Industry**, **Company Size**, and **Attendee Type** options cover the audiences you expect; missing options push attendees into "Other" and weaken the registration data.
+- Be transparent about how attendee data will be used. If you plan to share attendee lists with sponsors or send marketing afterward, state that and provide an opt-out, in line with your privacy policy.
+- Decide whether dietary and accessibility needs are mandatory or optional, and route them to the catering and accessibility teams before the event.
+
+## Tips
+* Use a business email address so event communications are not missed.
+* Register with the name and details that match your badge or event credential, if one is issued.

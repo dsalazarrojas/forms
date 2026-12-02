@@ -1,192 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: Post Test On Safety And Performance
+    title: Post Test on Safety and Performance
     pages:
     - id: 1
-      name: post_test_on_safety_and_performance
-      label: Post Test On Safety And Performance
-      hint: null
+      name: employee_name
+      label: Employee Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: employee_safety_knowledge
-      label: employee_safety_knowledge
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 3
-      name: employee_confidence
-      label: employee_confidence
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: safety_concerns
-      label: safety_concerns
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 5
-      name: safety_procedure
-      label: safety_procedure
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 6
-      name: safety_equipment
-      label: safety_equipment
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: safety_training
-      label: safety_training
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 8
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: note
+      name: department
+      label: Department
+      hint: Enter the department or work area you are assigned to.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: test_date
+      label: Test Date
+      hint: Enter today's date.
+      type: date
+      options: []
+      required: true
+    - id: 4
+      name: safety_knowledge
+      label: Do You Understand the Safety Procedures for Your Role?
+      hint: Select the answer that best reflects your understanding of your role's safety procedures.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Not sure
+      required: true
+    - id: 5
+      name: safety_procedure_follow
+      label: Do You Always Follow the Required Safety Procedures?
+      hint: Answer honestly about whether you follow the safety procedures every time you work.
+      type: select_one
+      options:
+      - Always
+      - Mostly
+      - Sometimes
+      - Rarely
+      required: true
+    - id: 6
+      name: safety_equipment_access
+      label: Do You Have Access to the Required Safety Equipment?
+      hint: Tell us whether the safety equipment needed for your tasks is available.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 7
+      name: safety_training_completed
+      label: Have You Completed the Required Safety Training?
+      hint: Confirm whether you have completed the safety training required for your role.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 8
+      name: safety_concerns
+      label: Do You Have Any Safety Concerns?
+      hint: Tell us if you have any current safety concerns in your work area.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: safety_concern_details
+      label: Safety Concern Details
+      hint: Describe any safety concerns you reported, or enter "None."
+      type: text
       options: []
       required: false
     - id: 10
-      name: phone_number
-      label: Phone Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: performance_self_rating
+      label: Rate Your Overall Performance
+      hint: Rate your overall job performance from 1 (needs improvement) to 5 (excellent).
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Average
+      - Below average
+      - Needs improvement
+      required: true
     - id: 11
-      name: submit
-      label: Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: cancel
-      label: Cancel
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: back
-      label: Back
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: next
-      label: Next
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: save_draft
-      label: Save Draft
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: clear_answers
-      label: Clear Answers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: save_and_submit
-      label: Save and Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: submit_and_save
-      label: Submit and Save
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: save_and_clear
-      label: Save and Clear
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: save
-      label: Save
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: cancel_submit
-      label: Cancel/Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: save_submit
-      label: Save/Submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: save_and_exit
-      label: Save and Exit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: save
-      label: Save
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
-      type: text
+      name: additional_comments
+      label: Additional Comments
+      hint: Add any other comments about your safety training or work performance.
+      type: note
       options: []
       required: false

@@ -1,188 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: gas_turbine_knowledge_assessment
+    title: Gas Turbine Knowledge Assessment
     pages:
     - id: 1
-      name: gas_turbine_knowledge
-      label: gas_turbine_knowledge
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: training_teams
-      label: training_teams
-      hint: null
-      type: select_one
-      options:
-      - Team A
-      - Team B
-      required: false
-    - id: 3
       name: participant_name
-      label: participant_name
-      hint: Please enter your name
+      label: Participant Name
+      hint: Enter the name of the engineer completing the assessment.
       type: text
       options: []
-      required: false
-    - id: 4
-      name: gas_turbine_knowledge_assessment
-      label: gas_turbine_knowledge_assessment
-      hint: null
-      type: select_multiple
-      options:
-      - Correct answer 1
-      - Correct answer 2
-      required: false
-    - id: 5
-      name: correct_answer
-      label: correct_answer
-      hint: null
+      required: true
+    - id: 2
+      name: training_team
+      label: Training Team
+      hint: Select the team or area you work in so results can be grouped by discipline.
       type: select_one
       options:
-      - Correct 1
-      - Correct 2
-      required: false
-    - id: 6
-      name: correct_answear
-      label: correct_answear
-      hint: null
-      type: select_multiple
+      - Engineering
+      - Maintenance
+      - Operations
+      - Combined Cycle
+      - Other
+      required: true
+    - id: 3
+      name: cycle_principle
+      label: Which thermodynamic cycle is the basis for the operation of a modern gas turbine?
+      hint: Choose the single best answer about how gas turbines convert fuel into power.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Brayton cycle
+      - Rankine cycle
+      - Stirling cycle
+      - Otto cycle
+      required: true
+    - id: 4
+      name: section_order
+      label: Which of the following lists the main sections of a gas turbine in the correct operating order?
+      hint: Select the sequence that matches the actual flow of air and gas through the machine.
+      type: select_one
+      options:
+      - Compressor, combustion chamber, turbine
+      - Turbine, compressor, combustion chamber
+      - Combustion chamber, compressor, turbine
+      - Compressor, turbine, combustion chamber
+      required: true
+    - id: 5
+      name: compressor_purpose
+      label: What is the purpose of the compressor in a gas turbine?
+      hint: Pick the statement that correctly describes the compressor's role.
+      type: select_one
+      options:
+      - Raise the pressure and temperature of the incoming air before combustion
+      - Recover waste heat from the exhaust to drive a secondary cycle
+      - Cool the combustion chamber walls during operation
+      - Reduce the exhaust velocity leaving the stack
+      required: true
+    - id: 6
+      name: combustion_role
+      label: What is the primary role of the combustion chamber?
+      hint: Select the correct description of what happens in the combustor.
+      type: select_one
+      options:
+      - Mix flame, fuel, and compressed air to produce hot gas at high temperature
+      - Compress the fuel before injection
+      - Convert mechanical energy into electrical energy
+      - Condense the turbine exhaust back to liquid
+      required: true
     - id: 7
-      name: gas_turbine_knowledge
-      label: gas_turbine_knowledge
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: turbine_energy
+      label: How does the turbine section generate power?
+      hint: Choose the correct statement about the turbine's function.
+      type: select_one
+      options:
+      - Hot gas expands across the blades, turning the rotor and creating shaft power
+      - Hot gas is pumped out of the exhaust to spin a flywheel
+      - Compressed air drives the blades directly
+      - Fuel combustion pushes the blades sideways
+      required: true
     - id: 8
-      name: gas_turbine_knowledge_2
-      label: gas_turbine_knowledge_2
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: performance_factor
+      label: Which of the following has the greatest effect on simple gas turbine efficiency?
+      hint: Pick the factor that most strongly drives cycle efficiency.
+      type: select_one
+      options:
+      - Turbine inlet temperature
+      - Compressor discharge volume
+      - Exhaust noise level
+      - Bearing lubrication speed
+      required: true
     - id: 9
-      name: gas_turbine_knowledge_3
-      label: gas_turbine_knowledge_3
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: cogen_recovery
+      label: Which system typically uses the turbine exhaust to improve overall plant efficiency?
+      hint: Identify the common heat recovery setup alongside the gas turbine.
+      type: select_one
+      options:
+      - Heat recovery steam generator, driving a steam turbine downstream
+      - A second compressor on the same shaft
+      - A large air-cooled condensate pump
+      - A fuel pre-header vessel
+      required: true
     - id: 10
-      name: gas_turbine_knowledge_4
-      label: gas_turbine_knowledge_4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: readiness
+      label: How confident are you working with gas turbine operations?
+      hint: Rate your experience level - this helps the trainer calibrate the session.
+      type: select_one
+      options:
+      - Very confident
+      - Somewhat confident
+      - Limited experience
+      - No direct experience
+      required: true
     - id: 11
-      name: gas_turbine_knowledge_5
-      label: gas_turbine_knowledge_5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: gas_turbine_knowledge_6
-      label: gas_turbine_knowledge_6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: gas_turbine_knowledge_7
-      label: gas_turbine_knowledge_7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: gas_turbine_knowledge_8
-      label: gas_turbine_knowledge_8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: gas_turbine_knowledge_9
-      label: gas_turbine_knowledge_9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: gas_turbine_knowledge_10
-      label: gas_turbine_knowledge_10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: gas_turbine_knowledge_11
-      label: gas_turbine_knowledge_11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: gas_turbine_knowledge_12
-      label: gas_turbine_knowledge_12
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: gas_turbine_knowledge_13
-      label: gas_turbine_knowledge_13
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: gas_turbine_knowledge_14
-      label: gas_turbine_knowledge_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: gas_turbine_knowledge_15
-      label: gas_turbine_knowledge_15
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: gas_turbine_knowledge_16
-      label: gas_turbine_knowledge_16
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: gas_turbine_knowledge_17
-      label: gas_turbine_knowledge_17
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: gas_turbine_knowledge_18
-      label: gas_turbine_knowledge_18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: gas_turbine_knowledge_19
-      label: gas_turbine_knowledge_19
-      hint: null
+      name: knowledge_notes
+      label: Knowledge Notes
+      hint: Optional - add notes on topics you found challenging or want to drill into.
       type: text
       options: []
       required: false

@@ -1,201 +1,160 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
     title: Special Education Intake Form
     pages:
     - id: 1
-      name: student_information
-      label: Student Information
-      hint: null
-      type: text
+      name: intro
+      label: Special Education Intake
+      hint: Please complete this form so we can understand the student's needs and begin the eligibility review. Information is kept confidential and shared only with the team working on this intake.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_information
-      label: Contact Information
-      hint: null
+      name: student_first_name
+      label: Student First Name
+      hint: Enter the student's legal first name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: student_details
-      label: Student Details
-      hint: null
+      name: student_last_name
+      label: Student Last Name
+      hint: Enter the student's legal last name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: family_members
-      label: Family Members
-      hint: null
-      type: text
+      name: student_date_of_birth
+      label: Student Date of Birth
+      hint: Format as month, day, and year.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: services_needed
-      label: Services Needed
-      hint: null
-      type: select_multiple
-      options:
-      - Physical Therapy
-      - Occupational Therapy
-      - Speech Therapy
-      required: true
-    - id: 6
-      name: additional_services
-      label: Additional Services
-      hint: null
-      type: select_multiple
-      options:
-      - Adaptive Technology
-      - Assistive Technology
-      - Augmentative
-      required: true
-    - id: 7
-      name: special_education_services
-      label: Special Education Services
-      hint: null
+      name: grade_level
+      label: Current Grade or Program
+      hint: Select the grade or program the student is currently in.
       type: select_one
       options:
-      - General Special Education
       - Early Childhood
+      - Elementary
+      - Middle School
       - High School
-      - Other
+      - Transition or Adult Program
+      required: true
+    - id: 6
+      name: parent_name
+      label: Parent or Guardian Name
+      hint: Enter the full name of the parent or guardian completing this form.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: parent_email
+      label: Parent or Guardian Email
+      hint: We'll use this address for correspondence about the intake process.
+      type: email
+      options: []
       required: true
     - id: 8
-      name: education_background
-      label: Education Background
-      hint: null
+      name: parent_phone
+      label: Parent or Guardian Phone
+      hint: Optional. A number where we can reach you if email does not work.
       type: text
       options: []
       required: false
     - id: 9
-      name: medical_history
-      label: Medical History
-      hint: null
+      name: referral_reason
+      label: Reason for Referral
+      hint: Describe in your own words why this referral is being made and what concerns you have.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: student_performance
-      label: Student Performance
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: services_needed
+      label: Services Being Considered
+      hint: Select every service you believe should be evaluated. Required so we know which specialists to involve.
+      type: select_multiple
+      options:
+      - Speech Therapy
+      - Occupational Therapy
+      - Physical Therapy
+      - Adaptive Technology
+      - Behavioral Support
+      - Not sure yet
+      required: true
     - id: 11
-      name: behavioral_concerns
-      label: Behavioral Concerns
-      hint: null
+      name: education_background
+      label: Education Background
+      hint: Optional. Describe prior schooling, including any previous special education services or evaluations.
       type: text
       options: []
       required: false
     - id: 12
-      name: student_behavior
-      label: Student Behavior
-      hint: null
+      name: medical_history
+      label: Relevant Medical History
+      hint: Optional. Note diagnoses, medications, or medical conditions that affect learning. This information is kept confidential.
       type: text
       options: []
       required: false
     - id: 13
-      name: parent_participation
-      label: Parent Participation
-      hint: null
+      name: current_supports
+      label: Current Supports
+      hint: Optional. List any help the student already receives at school or outside school.
       type: text
       options: []
       required: false
     - id: 14
-      name: student_goals
-      label: Student Goals
-      hint: null
+      name: behavioral_concerns
+      label: Behavioral Concerns
+      hint: Optional. Describe any behaviors that affect the student's learning or the learning of others.
       type: text
       options: []
       required: false
     - id: 15
-      name: progress_tracking
-      label: Progress Tracking
-      hint: null
+      name: student_strengths
+      label: Student Strengths
+      hint: Optional. Tell us what the student does well, so goals can build on their strengths.
       type: text
       options: []
       required: false
     - id: 16
-      name: communication_methods
-      label: Communication Methods
-      hint: null
+      name: student_goals
+      label: Goals for This Year
+      hint: Optional. What do you hope the student will achieve with support?
       type: text
       options: []
       required: false
     - id: 17
-      name: school_participation
-      label: School Participation
-      hint: null
-      type: text
-      options: []
+      name: communication_preference
+      label: Preferred Way to Communicate
+      hint: Select how you would prefer to receive updates about the intake.
+      type: select_one
+      options:
+      - Email
+      - Phone call
+      - In person
+      - No preference
       required: false
     - id: 18
-      name: school_supports
-      label: School Supports
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional. Add anything else that will help us understand the student's needs.
       type: text
       options: []
       required: false
     - id: 19
-      name: teacher_supports
-      label: Teacher Supports
-      hint: null
+      name: completed_by
+      label: Form Completed By
+      hint: Enter your full name and relationship to the student, for example "Maria Lopez, mother."
       type: text
       options: []
-      required: false
+      required: true
     - id: 20
-      name: student_supports
-      label: Student Supports
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: date_completed
       label: Date Completed
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 23
-      name: time_completed
-      label: Time Completed
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 24
-      name: completed_by
-      label: Completed By
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: completed_on
-      label: Completed On
-      hint: null
+      hint: Today's date.
       type: date
       options: []
       required: false

@@ -1,179 +1,181 @@
 inputSchema:
   type: object
   properties:
-    title: process_simulation_software_registration
+    title: Process Simulation Software Registration Form
     pages:
     - id: 1
-      name: title
-      label: Software Title
-      hint: null
+      name: software_name
+      label: Software Name
+      hint: Exact product name of the simulation software being registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: vendor_name
-      label: Vendors Name
-      hint: null
+      label: Vendor Name
+      hint: Company that develops or sells the software.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: software_version
+      label: Software Version
+      hint: Version or build number you are registering, if known.
       type: text
       options: []
       required: false
-    - id: 3
+    - id: 4
       name: license_type
       label: License Type
-      hint: null
+      hint: Kind of license your organization holds for this software.
       type: select_one
       options:
-      - Software
+      - Single-User License
+      - Multi-User License
+      - Site License
+      - Academic License
+      - Trial or Evaluation
       - Other
       required: true
-    - id: 4
-      name: use_details
-      label: Use Details
-      hint: null
-      type: text
-      options: []
-      required: false
     - id: 5
-      name: use_type
-      label: Intended Use Type
-      hint: null
-      type: select_one
-      options:
-      - Software
-      - Engineering
-      - Education
-      - Other
-      required: true
-    - id: 6
-      name: team_info
-      label: Team Information
-      hint: null
+      name: license_key
+      label: License Key or Serial Number
+      hint: Optional - the license key, if you are allowed to store it here.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: tool_type
       label: Tool Type
-      hint: null
+      hint: Best description of what the tool does.
       type: select_one
       options:
-      - Simulation Software
+      - Process Simulation
       - Model Simulation
       - Other
       required: true
-    - id: 8
-      name: team_members
-      label: Team Members
-      hint: null
-      type: select_multiple
+    - id: 7
+      name: use_type
+      label: Intended Use Type
+      hint: Main way your organization plans to use the software.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Engineering Design
+      - Research
+      - Education
+      - Other
       required: true
-    - id: 9
-      name: email
-      label: Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 10
-      name: phone
-      label: Phone
-      hint: null
+    - id: 8
+      name: use_details
+      label: Intended Use Details
+      hint: Optional - a short description of how the software will be used.
       type: text
+      options: []
+      required: false
+    - id: 9
+      name: team_info
+      label: Department or Team
+      hint: Name of the department or team that will use the software.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: number_of_users
+      label: Number of Users
+      hint: How many people will use the software.
+      type: number
       options: []
       required: true
     - id: 11
-      name: address
-      label: Address
-      hint: null
-      type: text
+      name: registration_date
+      label: Registration Date
+      hint: Date this registration is submitted.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 12
-      name: country
-      label: Country
-      hint: null
+      name: contact_person
+      label: Contact Person
+      hint: Name of the person responsible for this software.
       type: text
       options: []
-      required: false
+      required: true
     - id: 13
-      name: consigned
-      label: Consent
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: contact_email
+      label: Contact Email
+      hint: Work email where software notices should be sent.
+      type: email
+      options: []
       required: true
     - id: 14
-      name: consigned_terms
-      label: Consent Terms
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number where the contact person can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 15
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
       name: company
       label: Company
-      hint: null
+      hint: Name of your organization.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: company_address
+      label: Company Address
+      hint: Street address of the organization.
       type: text
       options: []
       required: false
     - id: 17
-      name: contact_person
-      label: Contact Person
-      hint: null
+      name: city
+      label: City
+      hint: City where the organization is located.
       type: text
       options: []
       required: false
     - id: 18
-      name: company_address
-      label: Company Address
-      hint: null
+      name: state
+      label: State or Province
+      hint: State or province of the organization.
       type: text
       options: []
       required: false
     - id: 19
       name: zip
-      label: Zip
-      hint: null
+      label: ZIP or Postal Code
+      hint: Postal code of the organization.
       type: text
       options: []
       required: false
     - id: 20
-      name: city
-      label: City
-      hint: null
+      name: country
+      label: Country
+      hint: Country where the organization is located.
       type: text
       options: []
       required: false
     - id: 21
-      name: state
-      label: State
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: has_authority
+      label: Confirmation of Authority
+      hint: Do you have the authority to register this software for your organization?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 22
-      name: country
-      label: Country
-      hint: null
+      name: purchase_order
+      label: Purchase Order or Authorization Reference
+      hint: Optional - internal reference for the purchase or approval.
       type: text
       options: []
       required: false
     - id: 23
-      name: additional_terms
-      label: Additional Terms
-      hint: null
+      name: additional_comments
+      label: Additional Comments
+      hint: Optional - anything else the software team should know.
       type: text
       options: []
       required: false

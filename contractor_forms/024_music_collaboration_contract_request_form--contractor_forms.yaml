@@ -12,82 +12,82 @@
 inputSchema:
   type: object
   properties:
-    title: music_collaboration_contract_request_form
+    title: Music Collaboration Contract Request
     pages:
     - id: 1
       name: music_contract_request
-      label: music_contract_request
-      hint: null
+      label: Collaboration Request Summary
+      hint: In a sentence or two, describe the collaboration you are proposing and what you'd like the contract to cover.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: artist_info
-      label: artist_info
-      hint: null
+      label: Artist Name and Contact Details
+      hint: The artist's full name plus phone or email where they can be reached about this request.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: project_details
-      label: project_details
-      hint: null
+      label: Project Details
+      hint: Genre, number of tracks or sessions, recording location, and your target start and finish dates.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: producer_info
-      label: producer_info
-      hint: null
+      label: Producer Name and Contact Details
+      hint: The producer's full name plus phone or email. If you are the producer, enter your own details.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: collaboration_terms
-      label: collaboration_terms
-      hint: null
+      label: Proposed Collaboration Terms
+      hint: Outline scope of work, creative control, songwriting or master rights splits, and credit as you propose them.
       type: text
       options: []
       required: false
     - id: 6
       name: payment_terms
-      label: payment_terms
-      hint: null
+      label: Proposed Payment Terms
+      hint: Rate or fee, payment schedule, and method you are proposing. Do not include bank account or card numbers.
       type: text
       options: []
       required: false
     - id: 7
       name: artist_signature
-      label: artist_signature
-      hint: null
+      label: Artist Typed Acknowledgment
+      hint: Typing the artist's legal name confirms the details above are accurate as of the date given. It is not a legal signature.
       type: text
       options: []
       required: false
     - id: 8
       name: producer_signature
-      label: producer_signature
-      hint: null
+      label: Producer Typed Acknowledgment
+      hint: Typing the producer's legal name confirms the details above are accurate as of the date given. It is not a legal signature.
       type: text
       options: []
       required: false
     - id: 9
       name: date
-      label: date
-      hint: null
+      label: Request Date
+      hint: The date this request is being submitted.
       type: date
       options: []
-      required: false
+      required: true
     - id: 10
       name: time
-      label: time
-      hint: null
+      label: Best Time to Reach You
+      hint: Optional - a time of day when you are usually available to discuss the request.
       type: time
       options: []
       required: false
     - id: 11
       name: email
-      label: email
-      hint: null
+      label: Your Email Address
+      hint: Where the response and draft agreement should be sent. Use an inbox you check regularly.
       type: email
       options: []
-      required: false
+      required: true

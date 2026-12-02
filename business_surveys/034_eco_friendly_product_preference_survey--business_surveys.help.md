@@ -1,30 +1,28 @@
-> # eco_friendly_product_preference_survey - Help Guide
+# Eco-Friendly Product Preference Survey
+
 ## Purpose
-The purpose of this form is to gather information about your shopping habits, preferences, and behaviors related to eco-friendly products. Your input will help us improve our products and services to better meet your needs.
 
-## How To Complete This Form
-1. Please fill out the form completely and honestly.
-2. Select all applicable options for the "sustainable shopping habits" question.
-3. Choose one option for the "decision drivers" question.
-4. Enter your email address in the "contact info" field (if you have any additional comments, you can optionally provide it).
+This survey gathers consumer attitudes and habits around eco-friendly products for a business researching what customers actually look for when they shop sustainably. Product and marketing teams use the responses to understand how much price, availability, and labeling influence purchase decisions, and what would encourage more sustainable buying. It collects how often you choose eco-friendly options, which features you seek out, your price sensitivity, and what you trust in sustainability claims.
 
-## Field-by-Field Explanation
+## Field guide
 
-* **Do you practice sustainable shopping habits?** (`sustainable_shopping_habits`, `select_multiple`, required): This question asks about your shopping habits in relation to eco-friendly products. Please select all that apply:
-	+ Sustainable products: Products that are environmentally friendly and sustainable.
-	+ Eco-friendly products: Products that are environmentally friendly but may not be sustainable.
-	+ Locally sourced products: Products that are sourced locally.
-	+ Certified products: Products that have been certified as eco-friendly.
-* **How sensitive are you to price?** (`pricing_sensitivity`, `number`, required): This question asks about your price sensitivity in relation to eco-friendly products. Please enter a number between 1 and 10, where 1 means you are very sensitive to price and 10 means you are not sensitive to price at all.
-* **What drives your purchasing decision?** (`decision_drivers`, `select_one`, required): This question asks about what drives your purchasing decision when buying eco-friendly products. Please choose one of the following:
-	+ Quality
-	+ Price
-	+ Brand
-	+ Reviews
-* **Contact info** (`contact_info`, `email`, optional): If you have any contact information (email), please enter it here. This will help us reach out to you with any follow-up questions or offers.
-* **Any additional comments** (`additional_comments`, `text`, optional): If you have any additional comments or thoughts about your shopping habits or preferences, please enter them here.
+- **How Often Do You Choose Eco-Friendly Products?** — How regularly you opt for eco-friendly products when shopping (Always / Often / Sometimes / Rarely / Never).
+- **Which Eco-Friendly Features Do You Actively Seek Out?** — Select all the features you look for, such as recycled packaging, organic ingredients, or certified eco-labels.
+- **What Drives Your Purchasing Decision Most?** — The single factor that most influences which product you buy.
+- **Price Sensitivity** — How much a higher price for eco-friendly options affects your choice, from 1 (very sensitive) to 5 (not sensitive at all).
+- **Would You Pay More for Eco-Friendly Products?** — How much more, if anything, you'd pay compared with a standard alternative.
+- **What Would Make You Buy Eco-Friendly More Often?** — Optional — the changes (price, availability, clearer labeling, wider range) that would increase how often you choose eco-friendly options.
+- **Where Do You Usually Buy Eco-Friendly Products?** — Optional — the type of store where you most often find them.
+- **Which Sustainability Claims Do You Trust?** — Optional — the sources of environmental claims you generally believe.
+- **Additional Comments** — Optional — anything else about your shopping habits or preferences.
+- **Follow-Up Email** — Optional — leave your email only if you're open to being contacted for follow-up research.
 
-## Tips
-* Please answer all required questions honestly and thoroughly.
-* If you have any questions or concerns, don't hesitate to reach out to us.
-* This form is a one-time survey, and you will not receive any follow-up forms or emails.
+The core habit and preference questions are required because they drive the analysis; the follow-up and comment fields are optional so respondents can stay anonymous.
+
+## Before publishing
+
+- Add a short consent or terms-of-use statement at the top if your business requires one — but write actual terms rather than leaving a placeholder note.
+- Tell respondents how their answers will be used (product research, internal reporting) and whether any results will be published or shared.
+- Do not present the results as proof of a verified sustainability advantage for your products — this survey captures self-reported attitudes, not independently measured environmental impact.
+- Only collect the Follow-Up Email field if you genuinely intend to contact respondents, and make clear it is for research follow-up, not marketing.
+- Remember that people often overstate sustainable behavior in surveys; report results as intentions and preferences rather than as accurate market-share figures.

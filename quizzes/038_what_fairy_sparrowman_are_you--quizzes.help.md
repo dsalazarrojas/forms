@@ -1,32 +1,37 @@
-<thinking>... thinking>
+# What Fairy Sparrowman Are You? - Help Guide
 
-The purpose of this form is to help determine which type of fairy sparrowman you are. The form is designed to collect information from users to provide a fun and playful personality assessment.
-
-To complete this form, follow the steps below:
-
-## what_fairy_sparrowman_are_you - Help Guide
+## Purpose
+This light-hearted personality quiz helps you discover which fairy sparrowman matches your personality. It is for anyone who wants a playful break, a fun result to share, or an excuse to think about which tiny woodland creature they would be. You answer five short multiple-choice questions about your preferences and personality, and the answers reveal your fairy sparrowman type. The name and email fields are optional and only used to send you your result.
 
 ## How To Complete This Form
+To complete this form, follow these steps:
 
-1. Answer the questions as accurately as you can, and choose the best fitting option for each one.
-2. If you need to add any additional information, you can use the note field.
+1. Read the short introduction on the first page.
+2. Answer each of the five questions by picking the option that fits you best.
+3. Optionally, add your name so your result can be addressed to you.
+4. Optionally, add your email if you would like your result emailed.
+5. Review your answers and submit the form.
 
 ## Field-by-Field Explanation
 
-* **1. what_fairy_sparrowman_are_you** (Text, Optional)
-	+ This field is a text input where you can describe yourself as a fairy sparrowman. Be creative and have fun with it!
-* **2. select** (Select One, Optional)
-	+ Choose "Yes" if you identify with being a fairy sparrowman, and "No" if you don't think you fit the description.
-* **3. select_1** (Select Multiple, Optional)
-	+ Select all the qualities that you think describe you as a fairy sparrowman. You can choose multiple options if you identify with multiple traits.
-* **4. note** (Note, Optional)
-	+ If you have anything additional to say about yourself as a fairy sparrowman, you can type it in here.
-* **5. email** (Email, Optional)
-	+ If you'd like to receive more information about fairy sparrowmen, you can enter your email address here.
-* **6. phone** (Text, Optional)
-	+ This field is not used for the fairy sparrowman assessment, but you can enter your phone number if you'd like to receive more information.
+- **About this quiz** (note, optional): A short welcome message; nothing to fill in here.
+- **Your ideal afternoon looks like...** (select_one, required): Choose the afternoon that sounds most like you.
+- **Choose a favorite sound** (select_one, required): Pick the sound that makes you happiest.
+- **Your best quality is...** (select_one, required): Choose the quality you are proudest of.
+- **Choose a woodland treat** (select_one, required): Pick the treat you would reach for first.
+- **Where would you live?** (select_one, required): Choose your dream fairy sparrowman home.
+- **Your name** (text, optional): Add your name so your result can be addressed to you.
+- **Email** (email, optional): Add your email if you would like your result emailed to you.
 
 ## Tips
 
-* Be honest with yourself when answering the questions. The more accurate your answers, the better the assessment will be.
-* Don't worry if you don't think you fit any of the descriptions. It's all about having fun and exploring your personality!
+- Answer with the first option that feels right; there are no wrong answers.
+- The quiz is for fun, so do not overthink your choices.
+- If you share your result, share the whole thing so the fairy sparrowman community stays accurate.
+
+## Before publishing
+
+- This quiz is entertainment, not a personality, psychological, or medical assessment. Do not present its results as scientific or diagnostic.
+- Keep the name and email fields optional and only collect them with consent.
+- If you plan to use collected emails for marketing, disclose that clearly and follow your local spam and data-protection rules, such as CAN-SPAM or GDPR.
+- Make sure your privacy policy explains how any personal data you collect is stored and used.

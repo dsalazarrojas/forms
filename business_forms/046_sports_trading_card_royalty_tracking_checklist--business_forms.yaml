@@ -1,114 +1,144 @@
 inputSchema:
   type: object
   properties:
-    title: sports_trading_card_royalty_tracking_checklist
+    title: Sports Trading Card Royalty Tracking Checklist
     pages:
     - id: 1
-      name: sports_trading_card_royalty_tracking_checklist_title
-      label: Sports Trading Card Royalty Tracking Checklist
-      hint: null
-      type: text
+      name: checklist_date
+      label: Checklist Date
+      hint: Enter the date this checklist entry is created.
+      type: date
       options: []
       required: true
     - id: 2
-      name: sports_trading_card_royalty_tracking_checklist_category
-      label: Category
-      hint: null
-      type: select_one
-      options:
-      - sports
-      - business
-      - other
+      name: licensee_name
+      label: Licensee / Company
+      hint: Enter the name of the company or brand that owes royalties for the card line.
+      type: text
+      options: []
       required: true
     - id: 3
-      name: sports_trading_card_royalty_tracking_checklist_description
-      label: Description
-      hint: null
+      name: licensee_contact
+      label: Licensee Contact
+      hint: Enter the name and email of the licensee's contact person, if known.
       type: text
       options: []
       required: false
     - id: 4
-      name: sports_trading_card_royalty_tracking_checklist_output_file
-      label: Output File
-      hint: null
-      type: select_multiple
-      options:
-      - pdf
-      - csv
-      - email
-      required: false
+      name: license_agreement
+      label: License Agreement Reference
+      hint: Enter the agreement or contract number for the royalty terms.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: sports_trading_card_royalty_tracking_checklist_form_id
-      label: Form ID
-      hint: null
+      name: product_line
+      label: Product Line
+      hint: Select the sport or product line the royalties relate to.
+      type: select_one
+      options:
+      - Baseball
+      - Basketball
+      - Football
+      - Hockey
+      - Soccer
+      - Other
+      required: false
+    - id: 6
+      name: licensed_period
+      label: Licensed Period
+      hint: Enter the sales period covered by this royalty statement, for example Q1 2025.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: units_sold
+      label: Units Sold
+      hint: Enter the number of cards sold during the licensed period.
+      type: number
+      options: []
+      required: true
+    - id: 8
+      name: net_sales
+      label: Net Sales
+      hint: Enter the net sales amount reported for the period, if provided in the statement.
       type: number
       options: []
       required: false
-    - id: 6
-      name: sports_trading_card_royalty_tracking_checklist_category
-      label: Category
-      hint: null
-      type: select_multiple
-      options:
-      - sports
-      - business
-      - other
-      required: false
-    - id: 7
-      name: sports_trading_card_royalty_tracking_checklist_description
-      label: Description
-      hint: null
+    - id: 9
+      name: royalty_rate
+      label: Royalty Rate
+      hint: Enter the royalty percentage or per-card rate stated in the agreement (for example, 8%).
       type: text
       options: []
       required: false
-    - id: 8
-      name: sports_trading_card_royalty_tracking_checklist_reporting_progress
-      label: Reporting Progress
-      hint: null
-      type: select_one
-      options:
-      - pending
-      - complete
-      - overdue
-      required: true
-    - id: 9
-      name: sports_trading_card_royalty_tracking_checklist_licensed_period
-      label: Licensed Period
-      hint: null
-      type: date
-      options: []
-      required: true
     - id: 10
-      name: sports_trading_card_royalty_tracking_checklist_reporting_status
-      label: Reporting Status
-      hint: null
-      type: select_one
-      options:
-      - pending
-      - complete
-      - overdue
+      name: royalty_amount_due
+      label: Royalty Amount Due
+      hint: Enter the total royalty amount due for this period.
+      type: number
+      options: []
       required: true
     - id: 11
-      name: sports_trading_card_royalty_tracking_checklist_last_progress_update
-      label: Last Progress Update
-      hint: null
+      name: statement_received
+      label: Royalty Statement Received
+      hint: Confirm whether the licensee's royalty statement has been received.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Overdue
+      required: true
+    - id: 12
+      name: payment_due_date
+      label: Payment Due Date
+      hint: Enter the date the royalty payment is due per the agreement.
+      type: date
+      options: []
+      required: true
+    - id: 13
+      name: payment_status
+      label: Royalty Payment Status
+      hint: Select the current status of the royalty payment for this period.
+      type: select_one
+      options:
+      - Pending
+      - Received
+      - Overdue
+      - Disputed
+      required: true
+    - id: 14
+      name: amount_received
+      label: Amount Received
+      hint: Enter the amount actually received, once the payment arrives.
+      type: number
+      options: []
+      required: false
+    - id: 15
+      name: payment_received_date
+      label: Payment Received Date
+      hint: Enter the date the royalty payment was received.
       type: date
       options: []
       required: false
-    - id: 12
-      name: sports_trading_card_royalty_tracking_checklist_last_progress_update_by
-      label: Last Progress Update By
-      hint: null
+    - id: 16
+      name: last_updated
+      label: Last Updated
+      hint: Enter the date this checklist entry was last updated.
+      type: date
+      options: []
+      required: false
+    - id: 17
+      name: updated_by
+      label: Updated By
+      hint: Enter the name of the person who last updated this entry.
       type: text
       options: []
       required: false
-    - id: 13
-      name: sports_trading_card_royalty_tracking_checklist_royalty_payment_status
-      label: Royalty Payment Status
-      hint: null
-      type: select_one
-      options:
-      - pending
-      - complete
-      - overdue
-      required: true
+    - id: 18
+      name: notes
+      label: Notes
+      hint: Add any follow-up notes, such as follow-up emails sent or discrepancies found.
+      type: text
+      options: []
+      required: false

@@ -1,3 +1,4 @@
+# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.
 inputSchema:
   type: object
   properties:
@@ -5,301 +6,118 @@ inputSchema:
     pages:
     - id: 1
       name: full_name
-      label: Full Name
-      hint: First and last name
+      label: Volunteer name
+      hint: Enter the name to use in volunteer records.
       type: text
       options: []
       required: true
     - id: 2
       name: email
-      label: Email Address
-      hint: Primary contact email
+      label: Email address
+      hint: Orientation and scheduling updates will be sent here.
       type: email
       options: []
       required: true
     - id: 3
       name: phone
-      label: Phone Number
-      hint: Contact phone
+      label: Phone number
+      hint: Enter a number reachable during a scheduled shift.
       type: text
       options: []
       required: true
     - id: 4
-      name: date_of_birth
-      label: Date of Birth
-      hint: Must be 18 or older
-      type: date
-      options: []
+      name: age_eligibility
+      label: Age eligibility
+      hint: Confirm that you meet the shelter's published minimum age or guardian requirements.
+      type: select_one
+      options:
+      - I meet the requirement
+      - Guardian process needed
+      - Not sure
       required: true
     - id: 5
-      name: address
-      label: Street Address
-      hint: Current address
-      type: text
-      options: []
+      name: availability
+      label: Regular availability
+      hint: Select every period you could usually volunteer.
+      type: select_multiple
+      options:
+      - Weekday mornings
+      - Weekday afternoons
+      - Weekday evenings
+      - Weekend mornings
+      - Weekend afternoons
       required: true
     - id: 6
-      name: city
-      label: City
-      hint: null
-      type: text
-      options: []
+      name: interests
+      label: Volunteer interests
+      hint: Select roles you would like to learn about.
+      type: select_multiple
+      options:
+      - Animal care
+      - Dog walking
+      - Cat socialization
+      - Cleaning and laundry
+      - Adoption support
+      - Events or fundraising
+      - Administrative support
       required: true
     - id: 7
-      name: state
-      label: State or Province
-      hint: null
+      name: relevant_experience
+      label: Relevant experience
+      hint: Describe animal, customer-service, maintenance, event, or administrative experience.
       type: text
       options: []
-      required: true
+      required: false
     - id: 8
-      name: zip_code
-      label: ZIP or Postal Code
-      hint: null
-      type: text
+      name: preferred_start
+      label: Preferred start date
+      hint: Choose when you could begin orientation or training.
+      type: date
       options: []
-      required: true
+      required: false
     - id: 9
-      name: emergency_contact_name
-      label: Emergency Contact Name
-      hint: Full name
-      type: text
-      options: []
+      name: orientation
+      label: Orientation attendance
+      hint: Confirm your ability to complete required orientation before volunteering.
+      type: select_one
+      options:
+      - 'Yes'
+      - Need scheduling help
       required: true
     - id: 10
-      name: emergency_contact_phone
-      label: Emergency Contact Phone
-      hint: Phone number
-      type: text
-      options: []
+      name: screening_consent
+      label: Required screening
+      hint: Acknowledge that some roles may require approved screening or additional training.
+      type: select_one
+      options:
+      - I understand
       required: true
     - id: 11
-      name: emergency_contact_relationship
-      label: Emergency Contact Relationship
-      hint: Relationship to you
-      type: text
-      options: []
+      name: conduct_agreement
+      label: Volunteer conduct
+      hint: Confirm you will follow staff direction, safety rules, confidentiality, and animal-handling limits.
+      type: select_one
+      options:
+      - I agree
       required: true
     - id: 12
-      name: start_date_preference
-      label: Preferred Start Date
-      hint: When can you begin
-      type: date
+      name: emergency_contact_name
+      label: Emergency contact name
+      hint: Enter the person staff should contact in an emergency.
+      type: text
       options: []
       required: true
     - id: 13
-      name: availability_schedule
-      label: Weekly Availability
-      hint: Select all that apply
-      type: select_multiple
-      options:
-      - Monday Morning
-      - Monday Afternoon
-      - Monday Evening
-      - Tuesday Morning
-      - Tuesday Afternoon
-      - Tuesday Evening
-      - Wednesday Morning
-      - Wednesday Afternoon
-      - Wednesday Evening
-      - Thursday Morning
-      - Thursday Afternoon
-      - Thursday Evening
-      - Friday Morning
-      - Friday Afternoon
-      - Friday Evening
-      - Saturday Morning
-      - Saturday Afternoon
-      - Saturday Evening
-      - Sunday Morning
-      - Sunday Afternoon
-      - Sunday Evening
+      name: emergency_contact_phone
+      label: Emergency contact phone
+      hint: Include country and area code.
+      type: text
+      options: []
       required: true
     - id: 14
-      name: volunteer_programs
-      label: Programs of Interest
-      hint: Select all that apply
-      type: select_multiple
-      options:
-      - Dog Walking Program
-      - Cat Socialization
-      - Small Animal Care
-      - Foster Care Program
-      - Adoption Ambassador
-      - Event Volunteer
-      - Administrative Support
-      - Transport Team
-      - Cleaning Crew
-      - Medical Support
-      - Training Assistant
-      - Photography Team
-      - Other
-      required: true
-    - id: 15
-      name: time_commitment
-      label: Expected Time Commitment
-      hint: Hours per week
-      type: select_one
-      options:
-      - 1-5 hours
-      - 6-10 hours
-      - 11-15 hours
-      - 16-20 hours
-      - 20+ hours
-      required: true
-    - id: 16
-      name: commitment_duration
-      label: Commitment Duration
-      hint: How long can you volunteer
-      type: select_one
-      options:
-      - 1-3 months
-      - 3-6 months
-      - 6-12 months
-      - 1+ years
-      - Indefinitely
-      required: true
-    - id: 17
-      name: animal_experience
-      label: Experience with Animals
-      hint: Describe your background
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: volunteer_experience
-      label: Previous Volunteer Experience
-      hint: Describe any previous volunteering
+      name: accommodations
+      label: Accessibility or placement needs
+      hint: Describe accommodations, allergies, lifting limits, or role restrictions relevant to safe placement.
       type: text
       options: []
       required: false
-    - id: 19
-      name: special_skills
-      label: Special Skills or Certifications
-      hint: Select all that apply
-      type: select_multiple
-      options:
-      - Veterinary Technician
-      - Animal Trainer
-      - Behaviorist
-      - Photographer
-      - Writer
-      - Social Media Manager
-      - Graphic Designer
-      - Event Planner
-      - Teacher or Educator
-      - Counselor
-      - None
-      - Other
-      required: false
-    - id: 20
-      name: physical_capabilities
-      label: Physical Capabilities
-      hint: Can you perform required tasks
-      type: select_one
-      options:
-      - No Limitations
-      - Some Limitations
-      - Prefer Light Duty
-      required: true
-    - id: 21
-      name: limitations_description
-      label: Please Describe Limitations
-      hint: If applicable
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: allergies
-      label: Do You Have Any Allergies
-      hint: Animals cleaning products etc
-      type: select_one
-      options:
-      - No Allergies
-      - Mild - Manageable
-      - Severe - Need Accommodation
-      required: true
-    - id: 23
-      name: allergy_details
-      label: Allergy Details
-      hint: If yes describe
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: background_check_consent
-      label: I Consent to a Background Check
-      hint: Required for all volunteers
-      type: select_one
-      options:
-      - Yes I Consent
-      - No I Do Not Consent
-      required: true
-    - id: 25
-      name: reference_1
-      label: Reference 1 - Name and Contact
-      hint: Full name phone and email
-      type: text
-      options: []
-      required: true
-    - id: 26
-      name: reference_2
-      label: Reference 2 - Name and Contact
-      hint: Full name phone and email
-      type: text
-      options: []
-      required: true
-    - id: 27
-      name: how_heard
-      label: How Did You Hear About Us
-      hint: null
-      type: select_one
-      options:
-      - Website
-      - Social Media
-      - Friend or Family
-      - Current Volunteer
-      - Event
-      - Search Engine
-      - Advertisement
-      - Other
-      required: false
-    - id: 28
-      name: motivation_statement
-      label: Why Do You Want to Volunteer
-      hint: Share your motivation
-      type: text
-      options: []
-      required: true
-    - id: 29
-      name: policy_agreement
-      label: I Agree to Follow All Shelter Policies
-      hint: Including safety and confidentiality
-      type: select_one
-      options:
-      - Yes I Agree
-      - No I Do Not Agree
-      required: true
-    - id: 30
-      name: liability_waiver
-      label: I Accept the Liability Waiver
-      hint: Understanding risks involved
-      type: select_one
-      options:
-      - Yes I Accept
-      - No I Do Not Accept
-      required: true
-    - id: 31
-      name: applicant_signature
-      label: Electronic Signature
-      hint: Type your full name
-      type: text
-      options: []
-      required: true
-    - id: 32
-      name: registration_date
-      label: Registration Date
-      hint: null
-      type: date
-      options: []
-      required: true

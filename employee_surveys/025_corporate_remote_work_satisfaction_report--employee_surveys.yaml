@@ -12,159 +12,124 @@
 inputSchema:
   type: object
   properties:
-    title: corporate_remote_work_satisfaction_report
+    title: Corporate Remote Work Satisfaction Survey
     pages:
     - id: 1
-      name: employee_survey_form
-      label: Employee Survey Form
-      hint: null
+      name: remote_work_satisfaction
+      label: Overall, how do you feel about working remotely?
+      hint: A sentence or two summarizing your experience so far
       type: text
       options: []
       required: false
     - id: 2
-      name: remote_work_satisfaction
-      label: How do you feel about working remotely
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
       name: work_from_home_frequency
-      label: How many days do you work from home per week
-      hint: null
+      label: Days per week you work remotely
+      hint: Your typical number; enter 5 if you are fully remote
+      type: number
+      options: []
+      required: true
+    - id: 3
+      name: collaboration_with_team_members
+      label: Collaboration with team members
+      hint: What works well and what gets harder when the team is distributed?
       type: text
       options: []
       required: false
     - id: 4
-      name: collaboration_with_team_members
-      label: Collaboration with team members
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 5
       name: communication_with_management
       label: Communication with management
-      hint: null
+      hint: How clearly leadership shares priorities, decisions, and changes with remote staff
       type: text
       options: []
-      required: true
+      required: false
+    - id: 5
+      name: communication_with_colleagues
+      label: Communication with colleagues
+      hint: Day-to-day information flow with peers, including anything that gets lost when remote
+      type: text
+      options: []
+      required: false
     - id: 6
-      name: work_life_balance
-      label: Work life balance
-      hint: null
+      name: support_from_manager
+      label: Support from manager
+      hint: Do you get the guidance, check-ins, and backing you need without being in an office?
       type: text
       options: []
       required: false
     - id: 7
-      name: company_culture
-      label: Company culture
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: remote_work_policies
-      label: Remote work policies
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 9
-      name: support_from_manager
-      label: Support from manager
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
       name: support_from_team
       label: Support from team
-      hint: null
+      hint: Whether teammates pull their weight and help each other across locations
       type: text
       options: []
-      required: true
-    - id: 11
+      required: false
+    - id: 8
       name: technology_support
       label: Technology support
-      hint: null
+      hint: Equipment, internet, software access, and how quickly IT resolves issues
       type: text
       options: []
-      required: true
+      required: false
+    - id: 9
+      name: work_life_balance
+      label: Work-life balance while remote
+      hint: Describe how boundaries between work and personal time actually hold up
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: work_life_balance_score
+      label: Work-life balance rating (1-5)
+      hint: 1 means unbalanced, 3 means workable, 5 means healthy boundaries most weeks
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: company_culture
+      label: Connection to company culture
+      hint: Do you still feel part of the culture — its rituals, recognition, and social life — when remote?
+      type: text
+      options: []
+      required: false
     - id: 12
-      name: communication_with_colleagues
-      label: Communication with colleagues
-      hint: null
+      name: remote_work_policies
+      label: Remote work policies
+      hint: Are expectations about hours, availability, and office days clear and applied fairly?
       type: text
       options: []
-      required: true
+      required: false
     - id: 13
       name: feedback_and_contribution
-      label: Feedback and contribution
-      hint: null
+      label: Visibility of your contributions
+      hint: Does your work get noticed and credited when you are not physically present?
       type: text
       options: []
-      required: true
+      required: false
     - id: 14
-      name: work_satisfaction
-      label: Overall work satisfaction
-      hint: null
-      type: text
+      name: team_satisfaction
+      label: Team satisfaction rating (1-5)
+      hint: 1 is frustrated, 3 is mixed, 5 is very satisfied with how your team works remotely
+      type: number
       options: []
       required: false
     - id: 15
+      name: work_satisfaction
+      label: Overall job satisfaction rating (1-5)
+      hint: 1 is dissatisfied, 3 is neutral, 5 is highly satisfied with remote work overall
+      type: number
+      options: []
+      required: true
+    - id: 16
       name: suggestions_for_improvement
       label: Suggestions for improvement
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: additional_comments
-      label: Additional comments
-      hint: null
+      hint: Concrete changes that would improve remote work — tools, meetings, policies, stipends
       type: text
       options: []
       required: false
     - id: 17
-      name: manager_survey
-      label: Manager Survey
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 18
-      name: team_satisfaction
-      label: Team satisfaction
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 19
-      name: work_life_balance_scale
-      label: Work life balance scale
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: work_life_balance_score
-      label: Work life balance score
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: employee_survey_form_rating
-      label: Employee survey form rating
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: corporate_remote_work_satisfaction_report
-      label: Corporate Remote Work Satisfaction Report
-      hint: null
+      name: additional_comments
+      label: Additional comments
+      hint: Anything the questions above did not cover
       type: text
       options: []
       required: false

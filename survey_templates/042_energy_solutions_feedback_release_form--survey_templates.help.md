@@ -1,66 +1,29 @@
-To confirm that the user understands the purpose and requirements of this form, a reminder that the Energy Solutions Feedback Release Form is designed to collect feedback and information from customers, which will be used to improve services and products.
-
-This form should only be completed by customers who are providing feedback or information about the energy solutions they've encountered, ensuring that the form is not duplicated by multiple users. The form is not intended for general inquiries or comments.
-
-</thinking>
-
 # Energy Solutions Feedback Release Form - Help Guide
 
 ## Purpose
-This form is used to collect feedback and information from customers about their energy solutions experiences. Please provide your honest feedback and comments to help us improve our services and products.
+This form collects customer feedback on a recent energy product or service and records explicit permission to quote or share that feedback. It is used by energy solutions providers with residential and small-business customers who want to describe their experience in their own words. The feedback helps improve service, and the consents control whether quotes may appear in promotional or informational materials.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Enter your First Name.
-2. Enter your Last Name.
-3. Enter your Email address.
-4. Provide Comments about your energy solutions experience.
-5. Indicate your Permission to Reuse Comments for various purposes, including:
-	* Promotional Materials.
-	* Info Materials.
-6. Enter Date and Time of your energy solutions experience, if applicable.
-7. Provide additional Notes, if needed.
-8. Enter other contact information (e.g., Phone) if necessary.
-9. Specify other Email addresses if necessary.
-10. Enter other Comments if needed.
-11. Confirm your Permission to Share with various groups, including:
-	* Other Organizations.
-	* Energy Providers.
-	* Other Groups.
-	* Customers.
+Enter your first name, last name, email, optional phone, and the date the service was provided. Write your feedback in your own words and optionally rate overall satisfaction, then choose whether you permit quoting, promotional use, informational use, and sharing with energy partners. Select how you prefer to be attributed and add today's date as your signature. Leave any consent as No if you are unsure — you can grant permission later in writing.
 
 ## Field-by-Field Explanation
+* **First Name** (`first_name`, text, required): Author of the feedback, used for identifying the consent.
+* **Last Name** (`last_name`, text, required): Required to match consent to the correct customer record.
+* **Email Address** (`email`, email, required): For verifying the feedback and sending a copy of the release if requested.
+* **Phone Number** (`phone`, text, optional): Optional follow-up number; leave blank if you prefer email only.
+* **Date Of Service Or Installation** (`service_date`, date, optional): When the referenced work was completed — helps staff locate the job record.
+* **Your Feedback** (`feedback_comments`, text, required): Honest description of what went well or could be improved; avoid including account numbers or meter IDs.
+* **Overall Satisfaction** (`overall_satisfaction`, select one, optional): Quick rating to accompany your written comments.
+* **Permission To Quote Your Feedback** (`permission_to_reuse`, select one, required): Master permission — if No, no quoting or sharing will occur regardless of later answers.
+* **Consent For Promotional Use** (`promotional_use_consent`, select one, required): Separate consent for brochures, website testimonials, or social posts.
+* **Consent For Informational Materials** (`informational_use_consent`, select one, optional): Consent for internal case studies or customer informational handouts.
+* **Permission To Share With Energy Partners** (`share_with_partners`, select one, optional): Allows sharing with vetted installation or utility partners for quality purposes only, not for general marketing.
+* **How Should We Attribute Your Quote** (`attribution_preference`, select one, optional): Whether to use first name plus last initial, anonymous, or full name if you consented to quoting.
+* **Date** (`signature_date`, date, required): Today's date confirming when you granted these permissions.
 
-* **First Name** (Text, Required): Enter your first name.
-* **Last Name** (Text, Required): Enter your last name.
-* **Email** (Email, Required): Enter your email address.
-* **Comments** (Note, Optional): Provide any comments about your energy solutions experience.
-* **Permission to Reuse Comments** (Select One, Required): Confirm if you allow us to reuse your comments for various purposes.
-* **Permission for Promotional Materials** (Select One, Required): Confirm if you allow us to reuse your comments for promotional materials.
-* **Permission for Info Materials** (Select One, Required): Confirm if you allow us to reuse your comments for info materials.
-* **Date** (Date, Required): If applicable, enter the date of your energy solutions experience.
-* **Time** (Time, Optional): Enter the time of your energy solutions experience, if needed.
-* **Note** (Note, Optional): Provide additional information if needed.
-* **Phone** (Text, Optional): Enter your phone number.
-* **Email** (Email, Optional): Enter an email address, if you want to provide a different one than what you already entered.
-* **Comments** (Note, Optional): Enter any additional comments if needed.
-* **Permission to Reuse Comments for Promotional Materials** (Select One, Required): Confirm if you allow us to reuse your comments for promotional materials.
-* **Permission to Reuse Comments for Info Materials** (Select One, Required): Confirm if you allow us to reuse your comments for info materials.
-* **Permission to Reuse Comments for Other Materials** (Select One, Optional): Confirm if you allow us to reuse your comments for other materials.
-* **Other Materials** (Text, Optional): Enter other materials that are not listed above.
-* **Description of Other Materials** (Note, Optional): Provide a description of other materials that are not listed above.
-* **Permission to Share with Other Organizations** (Select One, Optional): Confirm if you allow us to share your comments with other organizations.
-* **Permission to Share with Energy Providers** (Select One, Optional): Confirm if you allow us to share your comments with energy providers.
-* **Permission to Share with Other Groups** (Select One, Optional): Confirm if you allow us to share your comments with other groups.
-* **Other Groups** (Text, Optional): Enter other groups that are not listed above.
-* **Description of Other Groups** (Note, Optional): Provide a description of other groups that are not listed above.
-* **Permission to Share with Customers** (Select One, Optional): Confirm if you allow us to share your comments with customers.
-* **Description of Customers** (Note, Optional): Provide a description of customers that are not listed above.
+## Before publishing
+Do not treat this form as a general inquiry channel — route questions and complaints to your support process instead. Consents must be freely given, specific, and revocable: store signed releases with access controls, honor withdrawals promptly, and do not pre-check Yes. Tailor retention language to your jurisdiction and add your privacy notice explaining who may see the data, how long it is kept, and how to withdraw consent. Never promise that sharing guarantees publication, and redact any sensitive identifiers before reuse. If you plan to share feedback outside your organization, confirm partner handling meets your privacy commitments.
 
-**Tips**
-
-* Make sure to fill out all required fields.
-* Use the same email address for all email fields.
-* Enter a valid email address for email fields.
-* Confirm your permission settings carefully.
+## Tips
+* Read each consent separately — promotional, informational, and partner sharing are independent choices.
+* Keep feedback factual and avoid including financial account or utility account numbers.

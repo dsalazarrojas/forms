@@ -4,101 +4,84 @@ inputSchema:
     title: Customer Retention Post Campaign Report
     pages:
     - id: 1
-      name: customer_retention_post_campaign_report_form
+      name: campaign_intro
       label: Customer Retention Post Campaign Report
-      hint: null
-      type: text
+      hint: Report how a completed marketing or outreach campaign affected customer retention. This report is used by the marketing and analytics teams to evaluate results and plan future campaigns.
+      type: note
       options: []
       required: false
     - id: 2
       name: customer_retention_campaign_id
       label: Campaign ID
-      hint: null
+      hint: The unique identifier for the campaign you are reporting on.
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: customer_segment
-      label: customer_segment
-      hint: null
+      label: Customer Segment Targeted
+      hint: Which customer group the campaign was aimed at.
+      type: select_one
+      options:
+      - New customers
+      - Returning customers
+      - High-value accounts
+      - All customers
+      - Other
+      required: true
+    - id: 4
+      name: customer_segment_id
+      label: Customer Segment ID
+      hint: Optional - the internal code your system uses for this segment, if any.
       type: text
       options: []
       required: false
-    - id: 4
-      name: customer_segment
-      label: customer_segment
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
     - id: 5
-      name: customer_segment_id
-      label: customer_segment_id
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 6
-      name: customer_segment_id
-      label: customer_segment_id
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 7
       name: start_date
-      label: start_date
-      hint: null
+      label: Campaign Start Date
+      hint: The date the campaign went live.
       type: date
+      options: []
+      required: true
+    - id: 6
+      name: end_date
+      label: Campaign End Date
+      hint: The date the campaign ended.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: campaign_outcomes
+      label: Campaign Outcomes
+      hint: Optional - describe notable results, events, or observations from the campaign.
+      type: text
       options: []
       required: false
     - id: 8
-      name: end_date
-      label: end_date
-      hint: null
-      type: date
+      name: customer_retention_rate
+      label: Customer Retention Rate (%)
+      hint: The percentage of targeted customers retained after the campaign ended.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 9
-      name: campaign_outcomes
-      label: campaign_outcomes
-      hint: null
-      type: note
+      name: customer_acquisition_cost
+      label: Customer Acquisition Cost
+      hint: Optional - the average cost to acquire each customer during the campaign.
+      type: number
       options: []
       required: false
     - id: 10
-      name: customer_retention_rate
-      label: customer_retention_rate
-      hint: null
+      name: customer_engagement_rate
+      label: Customer Engagement Rate (%)
+      hint: Optional - the percentage of targeted customers who engaged with the campaign.
       type: number
       options: []
       required: false
     - id: 11
-      name: customer_acquisition_cost
-      label: customer_acquisition_cost
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: customer_engagement_rate
-      label: customer_engagement_rate
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
       name: customer_satisfaction_rate_goals
-      label: customer_satisfaction_rate_goals
-      hint: null
+      label: Customer Satisfaction Rate Goal (%)
+      hint: Optional - the target satisfaction rate your team set for this campaign.
       type: number
       options: []
       required: false

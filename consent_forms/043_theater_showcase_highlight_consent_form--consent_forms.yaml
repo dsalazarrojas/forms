@@ -12,70 +12,112 @@
 inputSchema:
   type: object
   properties:
-    title: theater_showcase_highlight_consent_form
+    title: Theater Showcase Highlight Consent Form
     pages:
     - id: 1
-      name: participant_information
-      label: participant_information
-      hint: null
-      type: note
+      name: participant_name
+      label: Performer Full Name
+      hint: Whose performance and image this consent covers.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: recording_consent
-      label: recording_consent
-      hint: null
-      type: select_multiple
-      options:
-      - Consent to Record
-      - Consent to Share
-      - Consent to Edit
+      name: performer_role
+      label: Role in the Showcase
+      hint: Cast member, crew, or band — helps match the form to the right scenes.
+      type: text
+      options: []
       required: false
     - id: 3
-      name: promotional_use
-      label: promotional_use
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: school_group_name
+      label: School or Group Name
+      hint: Fill in when the showcase is part of a school or community program.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: archival_use
-      label: archival_use
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: Required whenever the performer is under 18; the guardian signs alongside the performer.
+      type: text
+      options: []
       required: false
     - id: 5
-      name: educational_use
-      label: educational_use
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Where we send confirmation and answer questions about your consent.
+      type: email
+      options: []
+      required: true
+    - id: 6
+      name: recording_consent
+      label: Recording Consent
+      hint: The core decision — whether cameras may capture your performance at all.
+      type: select_one
+      options:
+      - Yes, my performance may be recorded
+      - No, please film around me
+      required: true
+    - id: 7
+      name: highlight_reel_use
+      label: Highlight Reel Uses
+      hint: Check every public use you approve — unchecked means never used that way.
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 6
-      name: participant_name
-      label: participant_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: school_group_name
-      label: school_group_name
-      hint: null
-      type: text
-      options: []
-      required: false
+      - Social media clips
+      - Company website
+      - Fundraising presentations
+      - Next season's promotional trailer
+      required: true
     - id: 8
-      name: contact_information
-      label: contact_information
-      hint: null
+      name: archival_use
+      label: Archival Use
+      hint: What the company may keep after the run ends.
+      type: select_one
+      options:
+      - Full recording may be kept in the company archive
+      - Highlights only
+      - No archival use
+      required: true
+    - id: 9
+      name: educational_use
+      label: Educational Use
+      hint: Whether footage may appear in internal workshops and coaching sessions.
+      type: select_one
+      options:
+      - Yes, may be used in workshops and coaching
+      - No educational use
+      required: true
+    - id: 10
+      name: on_screen_credit
+      label: On-Screen Credit
+      hint: How your name appears when clips are published.
+      type: select_one
+      options:
+      - Full name in credits
+      - First name and role only
+      - No credit
+      required: true
+    - id: 11
+      name: compensation_acknowledgment
+      label: Compensation Acknowledgment
+      hint: Confirms showcase participation is unpaid and footage use carries no payment unless separately agreed.
+      type: select_one
+      options:
+      - I understand this participation is unpaid
+      - I have a separate written agreement with the company
+      required: true
+    - id: 12
+      name: signature
+      label: Signature
+      hint: The performer signs; a guardian also signs for performers under 18.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 13
+      name: consent_date
+      label: Date Signed
+      hint: When consent was given, so the company knows it covers this production.
+      type: date
+      options: []
+      required: true

@@ -1,131 +1,131 @@
 inputSchema:
   type: object
   properties:
-    title: metals quality assessment survey
+    title: Metal Sample Quality Assessment Survey
     pages:
     - id: 1
       name: sample_id
       label: Sample ID
-      hint: null
+      hint: The unique laboratory number assigned to this sample in the intake log, not the customer's reference number.
       type: number
       options: []
-      required: false
+      required: true
     - id: 2
       name: customer_name
-      label: customer name
-      hint: null
+      label: Customer Name
+      hint: The company or individual that submitted the sample, exactly as it appears on their account.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: metal_type
-      label: metal type
-      hint: null
+      label: Metal Type
+      hint: The base metal as described at intake, for example aluminum, copper, brass, or stainless steel.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: sample_weight
-      label: sample weight
-      hint: null
+      label: Sample Weight (kg)
+      hint: Weight as measured on the receiving scale, in kilograms, to the precision the scale supports.
       type: number
       options: []
-      required: false
+      required: true
     - id: 5
       name: customer_id
-      label: customer id
-      hint: null
+      label: Customer Account Number
+      hint: The account number from the customer database, so results attach to the right billing record.
       type: number
       options: []
       required: false
     - id: 6
       name: metal_grade
-      label: metal grade
-      hint: null
+      label: Declared Grade or Specification
+      hint: The grade the customer declared, such as ASTM A36 or UNS C11000, copied verbatim from the paperwork.
       type: text
       options: []
       required: false
     - id: 7
       name: customer_phone
-      label: customer phone
-      hint: null
+      label: Customer Phone
+      hint: Number to call if the sample arrives damaged, mislabeled, or different from its declaration.
       type: text
       options: []
       required: false
     - id: 8
       name: sample_received_date
-      label: sample received date
-      hint: null
+      label: Date Received
+      hint: The date the sample physically arrived at the receiving desk.
       type: date
       options: []
-      required: false
+      required: true
     - id: 9
       name: customer_email
-      label: customer email
-      hint: null
+      label: Customer Email
+      hint: Address where the customer wants the assessment notification sent.
       type: email
       options: []
       required: false
     - id: 10
       name: sample_received_time
-      label: sample received time
-      hint: null
+      label: Time Received
+      hint: Time of arrival in 24-hour format, for the chain-of-custody record.
       type: time
       options: []
       required: false
     - id: 11
       name: metal_quality
-      label: metal quality
-      hint: null
+      label: Quality Score (0-100)
+      hint: The assessor's score against the internal visual and physical rubric. Enter a whole number between 0 and 100.
       type: number
       options: []
       required: false
     - id: 12
       name: customer_note
-      label: customer note
-      hint: null
+      label: Intake Checklist
+      hint: Before scoring, confirm the container is labeled, the weight is recorded, and intake photos are attached to the sample folder.
       type: note
       options: []
       required: false
     - id: 13
       name: sample_id_2
-      label: sample id 2
-      hint: null
+      label: Second Sample ID
+      hint: Laboratory number of a second sample arriving in the same shipment. Leave blank if there is only one.
       type: number
       options: []
       required: false
     - id: 14
       name: customer_phone_2
-      label: customer phone 2
-      hint: null
+      label: Second Sample Contact Phone
+      hint: Phone for the second sample if its contact differs from the primary customer contact above.
       type: text
       options: []
       required: false
     - id: 15
       name: customer_email_2
-      label: customer email 2
-      hint: null
+      label: Second Sample Contact Email
+      hint: Email for the second sample's contact, if different from the primary.
       type: email
       options: []
       required: false
     - id: 16
       name: sample_received_date_2
-      label: sample received date 2
-      hint: null
+      label: Second Sample Date Received
+      hint: Arrival date of the second sample.
       type: date
       options: []
       required: false
     - id: 17
       name: sample_received_time_2
-      label: sample received time 2
-      hint: null
+      label: Second Sample Time Received
+      hint: Arrival time of the second sample, in 24-hour format.
       type: time
       options: []
       required: false
     - id: 18
       name: customer_note_2
-      label: customer note 2
-      hint: null
+      label: Second Sample Reminder
+      hint: Log a second sample here only when it arrived in the same shipment as the first. Anything else needs its own form.
       type: note
       options: []
       required: false

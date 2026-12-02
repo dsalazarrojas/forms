@@ -1,65 +1,140 @@
 inputSchema:
   type: object
   properties:
-    title: literacy_program_filming_consent_form
+    title: Literacy Program Filming Consent
     pages:
     - id: 1
-      name: filming_location
-      label: filming_location
-      hint: null
+      name: program_name
+      label: Literacy Program Or Class Name
+      hint: The program whose sessions this consent covers.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: filming_date
-      label: filming_date
-      hint: null
+      name: session_location
+      label: Filming Location
+      hint: Where recording will take place, e.g. Main Branch, Room 2.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: session_date
+      label: Filming Date
+      hint: Date of the class or event being recorded.
       type: date
       options: []
-      required: false
-    - id: 3
-      name: filming_time
-      label: filming_time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true
     - id: 4
-      name: name
-      label: name
-      hint: null
+      name: participant_name
+      label: Participant To Be Filmed
+      hint: Full name of the learner who may appear on camera.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: contact_number
-      label: contact_number
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: relationship
-      label: relationship
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 7
-      name: permission
-      label: permission
-      hint: null
+      name: participant_is_minor
+      label: Participant Under 18
+      hint: If yes, a parent or legal guardian must sign this form.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: true
+    - id: 6
+      name: signer_role
+      label: Signer Role
+      hint: Your relationship to the participant.
+      type: select_one
+      options:
+      - I am the participant (adult)
+      - Parent of the participant
+      - Legal guardian of the participant
+      required: true
+    - id: 7
+      name: contact_email
+      label: Contact Email
+      hint: For questions and delivery of your signed copy.
+      type: email
+      options: []
+      required: true
     - id: 8
-      name: filming_consent
-      label: filming_consent
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Optional number for quick follow-up.
       type: text
       options: []
       required: false
+    - id: 9
+      name: recording_types
+      label: What May Be Recorded
+      hint: Select every capture type you approve.
+      type: select_multiple
+      options:
+      - Photos during class activities
+      - Video during class activities
+      - Testimonial or interview footage
+      - Audio only
+      required: true
+    - id: 10
+      name: usage_purposes
+      label: Approved Uses
+      hint: Select every place the material may appear.
+      type: select_multiple
+      options:
+      - Program newsletter and website
+      - Social media posts
+      - Grant reports and funder updates
+      - Printed flyers and posters
+      - Internal staff training
+      required: true
+    - id: 11
+      name: usage_duration
+      label: Usage Period
+      hint: How long this permission stays in effect.
+      type: select_one
+      options:
+      - One year from signing
+      - Three years from signing
+      - Until I withdraw it in writing
+      required: true
+    - id: 12
+      name: name_display_preference
+      label: Name Display Preference
+      hint: How your name may appear alongside footage.
+      type: select_one
+      options:
+      - First name only
+      - No name shown
+      - Full name shown
+      required: true
+    - id: 13
+      name: compensation_acknowledgment
+      label: Voluntary Appearance Acknowledgment
+      hint: Confirms appearance is voluntary with no payment.
+      type: select_one
+      options:
+      - I understand appearing is voluntary and unpaid
+      required: true
+    - id: 14
+      name: consent_decision
+      label: Consent Decision
+      hint: Your decision about the recording described above.
+      type: select_one
+      options:
+      - I consent to the filming and uses selected
+      - I do not consent
+      required: true
+    - id: 15
+      name: signer_name
+      label: Electronic Signature
+      hint: Type your full legal name to sign.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: signature_date
+      label: Signature Date
+      hint: Date you completed this consent.
+      type: date
+      options: []
+      required: true

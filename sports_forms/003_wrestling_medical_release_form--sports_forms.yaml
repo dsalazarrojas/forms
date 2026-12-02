@@ -1,44 +1,44 @@
 inputSchema:
   type: object
   properties:
-    title: wrestling_medical_release_form
+    title: Wrestling Medical Release and Consent Form
     pages:
     - id: 1
       name: wrestler_info
-      label: wrestler_info
-      hint: null
+      label: Wrestler Name
+      hint: Enter the wrestler's full legal name as it appears on their birth certificate.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: medical_conditions
-      label: medical_conditions
-      hint: null
+      label: Medical Conditions
+      hint: List any current or past medical conditions, illnesses, or injuries that could affect the wrestler's participation.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: concussion_concussion
-      label: concussion_concussion
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 4
-      name: head_injury
-      label: head_injury
-      hint: null
+      name: concussion_history
+      label: Concussion History
+      hint: Has the wrestler ever been diagnosed with or suspected of having a concussion?
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
+      required: true
+    - id: 4
+      name: head_injury
+      label: Head Injury History
+      hint: Has the wrestler ever sustained a head injury that required medical attention?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 5
       name: knee_injury
-      label: knee_injury
-      hint: null
+      label: Knee Injury History
+      hint: Select all that apply. Choose "Neither" only if the wrestler has not injured either knee.
       type: select_multiple
       options:
       - Left
@@ -47,15 +47,15 @@ inputSchema:
       required: false
     - id: 6
       name: medical_providers
-      label: medical_providers
-      hint: null
+      label: Medical Providers Seen
+      hint: List any doctors, physical therapists, or other providers the wrestler has seen in the past 12 months.
       type: text
       options: []
       required: false
     - id: 7
       name: allergies
-      label: allergies
-      hint: null
+      label: Allergies
+      hint: Select any allergies the wrestler has, or choose "None" if there are no known allergies.
       type: select_multiple
       options:
       - None
@@ -65,106 +65,62 @@ inputSchema:
       - Latex
       required: false
     - id: 8
-      name: medical_conditions
-      label: medical_conditions
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 9
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
+      name: emergency_name
+      label: Emergency Contact Name
+      hint: Enter the full name of the person to contact in an emergency during practice or competition.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 9
+      name: emergency_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number where the emergency contact can be reached during practice hours.
+      type: text
+      options: []
+      required: true
     - id: 10
-      name: emergency_name
-      label: emergency_name
-      hint: null
+      name: emergency_address
+      label: Emergency Contact Address
+      hint: Enter the street address of the emergency contact in case a coach needs to reach them.
       type: text
       options: []
       required: false
     - id: 11
-      name: emergency_phone
-      label: emergency_phone
-      hint: null
+      name: emergency_relationship
+      label: Relationship to Wrestler
+      hint: Describe how the emergency contact is related to the wrestler, for example parent, grandparent, or aunt.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: emergency_address
-      label: emergency_address
-      hint: null
+      name: emergency_other
+      label: Additional Emergency Details
+      hint: Add any other details the coaching staff should know about reaching the emergency contact.
       type: text
       options: []
       required: false
     - id: 13
-      name: emergency_relationship
-      label: emergency_relationship
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: emergency_other
-      label: emergency_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
       name: signature
-      label: signature
-      hint: null
+      label: Wrestler or Parent/Guardian Signature
+      hint: Sign here, or have a parent or guardian sign for a minor, to confirm the information above is accurate.
       type: text
       options: []
-      required: false
-    - id: 16
-      name: medical_providers
-      label: medical_providers
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: medical_provider
-      label: medical_provider
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: medical_notes
-      label: medical_notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
+      required: true
+    - id: 14
       name: consent
-      label: consent
-      hint: null
+      label: Consent to Medical Treatment
+      hint: Do you consent to emergency medical treatment for the wrestler if they are injured during a wrestling activity?
       type: select_one
       options:
       - 'Yes'
       - 'No'
-      required: false
-    - id: 20
-      name: parent_or_guardian_signature
-      label: parent_or_guardian_signature
-      hint: null
+      required: true
+    - id: 15
+      name: signature_role
+      label: Signer Role
+      hint: Select whether the person signing this form is the wrestler's parent or legal guardian.
       type: select_one
       options:
       - Parent
       - Guardian
-      required: false
-    - id: 21
-      name: emergency_parent_or_guardian_signature
-      label: emergency_parent_or_guardian_signature
-      hint: null
-      type: select_one
-      options:
-      - Parent
-      - Guardian
-      required: false
+      required: true

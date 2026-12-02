@@ -5,178 +5,15 @@ inputSchema:
     pages:
     - id: 1
       name: institution_name
-      label: institution_name
-      hint: null
+      label: Institution Name
+      hint: The university or program being evaluated.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: contact_person
-      label: contact_person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: contact_info
-      label: contact_info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: department_name
-      label: department_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: review_type
-      label: review_type
-      hint: null
-      type: select_one
-      options:
-      - Accreditation Committee Review
-      - Self-Study Review
-      - Peer Review
-      - Advisory Review
-      required: false
-    - id: 6
-      name: submitted_by
-      label: submitted_by
-      hint: null
-      type: select_multiple
-      options:
-      - Program Chair
-      - Committee Member
-      - University Representative
-      - Accreditation Committee
-      required: false
-    - id: 7
-      name: submitted_to
-      label: submitted_to
-      hint: null
-      type: select_one
-      options:
-      - University Board of Trustees
-      - Accreditation Committee
-      - Dean
-      - Department Chair
-      required: false
-    - id: 8
-      name: date_submitted
-      label: date_submitted
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: time_submitted
-      label: time_submitted
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 10
-      name: evaluation_date
-      label: evaluation_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 11
-      name: evaluation_time
-      label: evaluation_time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 12
-      name: evaluation_status
-      label: evaluation_status
-      hint: null
-      type: select_one
-      options:
-      - Complete
-      - Partial
-      - Incomplete
-      - No Action
-      required: false
-    - id: 13
-      name: evaluation_result
-      label: evaluation_result
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 14
-      name: recommendation
-      label: recommendation
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: institution_evaluated
-      label: institution_evaluated
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 17
-      name: institution_satisfies
-      label: institution_satisfies
-      hint: null
-      type: select_multiple
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 18
-      name: evaluation_criteria
-      label: evaluation_criteria
-      hint: null
-      type: select_multiple
-      options:
-      - Criteria 1
-      - Criteria 2
-      - Criteria 3
-      required: false
-    - id: 19
-      name: review_comments
-      label: review_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: submitted_by_name
-      label: submitted_by_name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: submitted_by_title
-      label: submitted_by_title
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
       name: department
-      label: department
-      hint: null
+      label: Department or Program
+      hint: Select the department or program under review.
       type: select_one
       options:
       - Computer Science
@@ -188,29 +25,117 @@ inputSchema:
       - Geology
       - Astronomy
       - Environmental Science
+      - Other
+      required: true
+    - id: 3
+      name: review_type
+      label: Review Type
+      hint: Select the type of review being conducted.
+      type: select_one
+      options:
+      - Accreditation Committee Review
+      - Self-Study Review
+      - Peer Review
+      - Advisory Review
+      required: true
+    - id: 4
+      name: review_date
+      label: Review Date
+      hint: The date the review was conducted.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Your name.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: reviewer_title
+      label: Reviewer Title
+      hint: Your role or title, for example Program Chair or Committee Member.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: reviewer_email
+      label: Reviewer Email
+      hint: A contact email in case the committee needs to follow up.
+      type: email
+      options: []
       required: false
-    - id: 23
+    - id: 8
       name: submitted_to
-      label: submitted_to
-      hint: null
+      label: Review Submitted To
+      hint: Select who this review will be submitted to.
       type: select_one
       options:
       - University Board of Trustees
       - Accreditation Committee
       - Dean
       - Department Chair
-      required: false
-    - id: 24
-      name: institution_name
-      label: institution_name
-      hint: null
+      required: true
+    - id: 9
+      name: evaluation_status
+      label: Evaluation Status
+      hint: The current status of this evaluation.
+      type: select_one
+      options:
+      - Complete
+      - In Progress
+      - Needs Follow-Up
+      - No Action
+      required: true
+    - id: 10
+      name: criteria_met
+      label: Criteria Assessed
+      hint: Select the accreditation criteria the institution satisfied in this review.
+      type: select_multiple
+      options:
+      - Curriculum and Standards
+      - Faculty Qualifications
+      - Student Learning Outcomes
+      - Governance and Administration
+      - Facilities and Resources
+      required: true
+    - id: 11
+      name: overall_rating
+      label: Overall Rating
+      hint: Your overall rating of how the institution or program meets accreditation standards.
+      type: select_one
+      options:
+      - Strong
+      - Meets Standards
+      - Needs Improvement
+      - Does Not Meet Standards
+      required: true
+    - id: 12
+      name: recommendation
+      label: Recommendation
+      hint: Summarize the committee's recommendation for the institution or program.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: comments
+      label: Additional Comments
+      hint: Add any other notes from the review team.
       type: text
       options: []
       required: false
-    - id: 25
+    - id: 14
       name: institution_url
-      label: institution_url
-      hint: null
+      label: Institution or Program URL
+      hint: A link to the institution or program's public page, if available.
+      type: text
+      options: []
+      required: false
+    - id: 15
+      name: submit
+      label: Submit
+      hint: Submits the review evaluation for record.
       type: text
       options: []
       required: false

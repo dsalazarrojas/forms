@@ -6,7 +6,7 @@ inputSchema:
     - id: 1
       name: student_information_section
       label: Student Information
-      hint: null
+      hint: Provide the enrolled student's details.
       type: note
       options: []
       required: false
@@ -61,7 +61,7 @@ inputSchema:
     - id: 7
       name: program_selection_section
       label: Program Selection
-      hint: null
+      hint: Select the program your child will join and the schedule that works for you.
       type: note
       options: []
       required: false
@@ -123,7 +123,7 @@ inputSchema:
     - id: 12
       name: parent_guardian_information_section
       label: Parent/Guardian Information
-      hint: null
+      hint: Provide your contact details as the enrolling parent or guardian.
       type: note
       options: []
       required: false
@@ -164,7 +164,7 @@ inputSchema:
     - id: 17
       name: secondary_contact_information
       label: Secondary Contact Information
-      hint: null
+      hint: Provide an optional second adult who can be reached if needed.
       type: note
       options: []
       required: false
@@ -192,7 +192,7 @@ inputSchema:
     - id: 21
       name: emergency_contact_information_section
       label: Emergency Contact Information
-      hint: null
+      hint: Provide someone to contact in case of an emergency during program hours.
       type: note
       options: []
       required: false
@@ -220,7 +220,7 @@ inputSchema:
     - id: 25
       name: medical_information_section
       label: Medical Information
-      hint: null
+      hint: Share any health information program staff need to keep your child safe.
       type: note
       options: []
       required: false
@@ -252,13 +252,13 @@ inputSchema:
         if needed?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 30
       name: transportation_information_section
       label: Transportation Information
-      hint: null
+      hint: Tell us how your child will get home and who is authorized to pick them up.
       type: note
       options: []
       required: false
@@ -291,7 +291,7 @@ inputSchema:
     - id: 34
       name: program_policies_section
       label: Program Policies
-      hint: null
+      hint: Review and confirm the program's policies and agreements.
       type: note
       options: []
       required: false
@@ -301,8 +301,8 @@ inputSchema:
       hint: I agree to the terms and conditions of the after-school program
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 36
       name: photo_release_agreement
@@ -310,13 +310,13 @@ inputSchema:
       hint: I give permission for my child to be photographed during program activities
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 37
       name: payment_information_section
       label: Payment Information
-      hint: null
+      hint: Confirm how you will pay for the program.
       type: note
       options: []
       required: false
@@ -327,8 +327,8 @@ inputSchema:
         materials
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 39
       name: payment_method

@@ -1,139 +1,98 @@
 inputSchema:
   type: object
   properties:
-    title: e_commerce_complaint_form
+    title: E-Commerce Complaint Form
     pages:
     - id: 1
-      name: customer_details
-      label: Customer Details
-      hint: null
+      name: customer_name
+      label: Full Name
+      hint: Your name as it appears on the order.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: product_info
-      label: Product Info
-      hint: null
-      type: text
+      name: email
+      label: Email Address
+      hint: Where we should send updates about your complaint.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: complaint_description
-      label: Complaint Description
-      hint: Describe your issue
+      name: phone
+      label: Phone Number
+      hint: Optional number for follow-up calls.
       type: text
       options: []
       required: false
     - id: 4
-      name: attach_files
-      label: Attach Files
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 5
-      name: email
-      label: Email Address
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 6
-      name: phone
-      label: Phone Number
-      hint: null
+      name: order_number
+      label: Order Number
+      hint: Found in your order confirmation email.
       type: text
+      options: []
+      required: true
+    - id: 5
+      name: product_name
+      label: Product or Service
+      hint: Name or description of the item related to the complaint.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: purchase_date
+      label: Purchase Date
+      hint: When you placed the order.
+      type: date
       options: []
       required: false
     - id: 7
-      name: complaint_date
-      label: Complaint Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 8
-      name: select_complaint_type
-      label: Select Complaint Type
-      hint: null
+      name: complaint_type
+      label: Complaint Type
+      hint: Choose the category that best matches your issue.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
+      - Damaged or defective product
+      - Wrong item received
+      - Missing item
+      - Delivery problem
+      - Billing or refund issue
+      - Customer service issue
+      - Other
+      required: true
+    - id: 8
+      name: complaint_description
+      label: Description of the Issue
+      hint: Clearly describe what went wrong and what you expected to happen.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: select_complaint_category
-      label: Select Complaint Category
-      hint: null
-      type: select_multiple
+      name: desired_resolution
+      label: Desired Resolution
+      hint: What outcome would resolve this for you?
+      type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Replacement
+      - Refund
+      - Store credit
+      - Repair or fix
+      - Apology and explanation
+      - Other - describe below
       required: false
     - id: 10
-      name: select_complaint_subcategory
-      label: Select Complaint Subcategory
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      name: additional_comments
+      label: Additional Details
+      hint: Include order details, dates, or reference numbers that help us investigate.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: additional_comments
-      label: Additional Comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: customer_signature
-      label: Customer Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: retailer_signature
-      label: Retailer Signature
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: review_status
-      label: Review Status
-      hint: null
+      name: preferred_contact_method
+      label: Preferred Contact Method
+      hint: How would you like us to follow up?
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: false
-    - id: 15
-      name: resolution
-      label: Resolution
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: resolution_date
-      label: Resolution Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 17
-      name: resolution_status
-      label: Resolution Status
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Email
+      - Phone
+      - Either is fine
       required: false

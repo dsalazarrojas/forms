@@ -4,303 +4,223 @@ inputSchema:
     title: Emotional Wellness Client Intake Form
     pages:
     - id: 1
-      name: client_information
-      label: client_information
-      hint: null
-      type: text
+      name: note_welcome
+      label: Welcome
+      hint: This form helps us understand your needs before your first appointment. Your answers are private and are seen only by your care team. If you are in crisis right now, do not use this form - call 911 or your local crisis line.
+      type: note
       options: []
       required: false
     - id: 2
-      name: contact_info
-      label: contact_info
-      hint: null
+      name: client_full_name
+      label: Client Full Name
+      hint: Enter your full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: emotional_wellness_history
-      label: emotional_wellness_history
-      hint: null
-      type: text
+      name: client_dob
+      label: Date of Birth
+      hint: Select your date of birth.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 4
-      name: goals_and_objectives
-      label: goals_and_objectives
-      hint: null
+      name: preferred_name
+      label: Preferred Name and Pronouns
+      hint: Enter what you would like us to call you, if different from your legal name.
       type: text
       options: []
       required: false
     - id: 5
-      name: medical_history
-      label: medical_history
-      hint: null
-      type: text
+      name: client_email
+      label: Email Address
+      hint: Enter the email you want us to use for scheduling and reminders.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: mental_health_history
-      label: mental_health_history
-      hint: null
+      name: client_phone
+      label: Phone Number
+      hint: Enter the phone number where you can be reached.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: substance_use
-      label: substance_use
-      hint: null
+      name: emergency_contact_name
+      label: Emergency Contact Name
+      hint: Enter the name of someone who can be reached in an emergency.
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: emergency_contact
-      label: emergency_contact
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 9
       name: emergency_contact_relationship
-      label: emergency_contact_relationship
-      hint: null
+      label: Emergency Contact Relationship
+      hint: Select how the emergency contact is related to you.
+      type: select_one
+      options:
+      - Spouse or partner
+      - Parent
+      - Sibling
+      - Adult child
+      - Friend
+      - Other
+      required: true
+    - id: 9
+      name: emergency_contact_phone
+      label: Emergency Contact Phone
+      hint: Enter the phone number of your emergency contact.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: medical_conditions
-      label: medical_conditions
-      hint: 'null'
+      name: presenting_concerns
+      label: What Brings You In Today?
+      hint: Briefly describe what you would like support with.
       type: text
       options: []
-      required: false
+      required: true
     - id: 11
-      name: mental_health_conditions
-      label: mental_health_conditions
-      hint: null
+      name: wellness_goals
+      label: What Are Your Goals?
+      hint: Describe what you would like to feel or do differently through our work together.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: medication
-      label: medication
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: previous_counseling
+      label: Have You Been in Counseling Before?
+      hint: Select "Yes" if you have previously received counseling or therapy.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 13
-      name: medication_list
-      label: medication_list
-      hint: null
+      name: previous_counseling_details
+      label: Details of Previous Counseling
+      hint: If you answered "Yes", briefly describe your past experience and what was helpful.
       type: text
       options: []
       required: false
     - id: 14
-      name: medication_dosage
-      label: medication_dosage
-      hint: null
-      type: number
+      name: medical_conditions
+      label: Medical Conditions
+      hint: List any medical conditions your care team should know about.
+      type: text
       options: []
       required: false
     - id: 15
-      name: medication_frequency
-      label: medication_frequency
-      hint: 'null'
-      type: number
+      name: current_medications
+      label: Current Medications
+      hint: List the medications you currently take, including the dose if you know it.
+      type: text
       options: []
       required: false
     - id: 16
-      name: medication_side_effects
-      label: medication_side_effects
-      hint: null
+      name: mental_health_history
+      label: Mental Health History
+      hint: Describe any past mental health conditions, treatment, or hospitalizations. Share only what you are comfortable with.
       type: text
       options: []
       required: false
     - id: 17
-      name: medication_side_effects_list
-      label: medication_side_effects_list
-      hint: null
+      name: substance_use
+      label: Substance Use
+      hint: Optional. Describe any alcohol or substance use. This helps us support you safely and is kept confidential.
       type: text
       options: []
       required: false
     - id: 18
-      name: mental_health_providers
-      label: mental_health_providers
-      hint: null
+      name: self_harm_safety
+      label: Have You Had Thoughts of Harming Yourself?
+      hint: Please answer honestly. Your answer helps us plan for your safety.
       type: select_one
       options:
-      - Provider 1
-      - Provider 2
-      - Provider 3
-      - Provider 4
-      - Provider 5
-      required: false
+      - 'No'
+      - Yes, in the past
+      - Yes, occasionally
+      - Yes, currently
+      required: true
     - id: 19
-      name: mental_health_specialties
-      label: mental_health_specialties
-      hint: null
-      type: select_one
-      options:
-      - Specialty 1
-      - Specialty 2
-      - Specialty 3
-      - Specialty 4
-      - Specialty 5
+      name: note_crisis
+      label: If You Are in Crisis
+      hint: If you answered "Yes, currently", a staff member will reach out to you promptly. If you are in immediate danger, call 911 or go to your nearest emergency room.
+      type: note
+      options: []
       required: false
     - id: 20
-      name: mental_health_providers_list
-      label: mental_health_providers_list
-      hint: null
-      type: select_multiple
+      name: consent_to_services
+      label: Consent to Services
+      hint: Select "Yes" if you consent to receiving emotional wellness services from our team.
+      type: select_one
       options:
-      - Provider 1
-      - Provider 2
-      - Provider 3
-      - Provider 4
-      - Provider 5
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 21
-      name: mental_health_specialties_list
-      label: mental_health_specialties_list
-      hint: null
-      type: select_multiple
+      name: consent_to_communication
+      label: Communication Consent
+      hint: Select "Yes" if we may leave messages or send emails about appointments. You can change this at any time.
+      type: select_one
       options:
-      - Specialty 1
-      - Specialty 2
-      - Specialty 3
-      - Specialty 4
-      - Specialty 5
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 22
-      name: emergency_contact_relationship_status
-      label: emergency_contact_relationship_status
-      hint: null
+      name: privacy_acknowledgement
+      label: Privacy Acknowledgement
+      hint: Select "Yes" to confirm you understand how your information will be handled. Ask our staff to explain before signing if you have questions.
       type: select_one
       options:
-      - Status 1
-      - Status 2
-      - Status 3
-      - Status 4
-      - Status 5
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 23
-      name: medication_effectiveness
-      label: medication_effectiveness
-      hint: null
-      type: select_one
-      options:
-      - Effectiveness 1
-      - Effectiveness 2
-      - Effectiveness 3
-      - Effectiveness 4
-      - Effectiveness 5
-      required: false
+      name: client_signature
+      label: Client Signature
+      hint: Type your full name as your electronic signature to confirm the information is accurate.
+      type: text
+      options: []
+      required: true
     - id: 24
-      name: medication_effectiveness_list
-      label: medication_effectiveness_list
-      hint: null
-      type: select_multiple
-      options:
-      - Effectiveness 1
-      - Effectiveness 2
-      - Effectiveness 3
-      - Effectiveness 4
-      - Effectiveness 5
-      required: false
-    - id: 25
-      name: date_last_medication_administered
-      label: date_last_medication_administered
-      hint: null
+      name: intake_date
+      label: Date Completed
+      hint: Select today's date.
       type: date
+      options: []
+      required: true
+    - id: 25
+      name: note_staff
+      label: For Staff Use Only
+      hint: The remaining fields are completed by clinic staff after reviewing this intake.
+      type: note
       options: []
       required: false
     - id: 26
-      name: time_last_medication_administered
-      label: time_last_medication_administered
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 27
-      name: date_next_medication_administered
-      label: date_next_medication_administered
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 28
-      name: time_next_medication_administered
-      label: time_next_medication_administered
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 29
-      name: dosage_last_medication_administered
-      label: dosage_last_medication_administered
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 30
-      name: dosage_next_medication_administered
-      label: dosage_next_medication_administered
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 31
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 32
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 33
-      name: phone
-      label: phone
-      hint: null
+      name: assigned_counselor
+      label: Assigned Counselor
+      hint: Enter the name of the counselor assigned to this client.
       type: text
       options: []
       required: false
-    - id: 34
-      name: date_last_contact
-      label: date_last_contact
-      hint: null
+    - id: 27
+      name: intake_reviewed_by
+      label: Intake Reviewed By
+      hint: Enter the name of the staff member who reviewed this intake.
+      type: text
+      options: []
+      required: false
+    - id: 28
+      name: review_date
+      label: Review Date
+      hint: Select the date the intake was reviewed.
       type: date
       options: []
       required: false
-    - id: 35
-      name: time_last_contact
-      label: time_last_contact
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 36
-      name: date_next_contact
-      label: date_next_contact
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 37
-      name: time_next_contact
-      label: time_next_contact
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 38
-      name: note_last_contact
-      label: note_last_contact
-      hint: null
-      type: note
+    - id: 29
+      name: staff_notes
+      label: Staff Notes
+      hint: Internal notes for the care team. These are not part of the client's treatment plan.
+      type: text
       options: []
       required: false

@@ -1,88 +1,119 @@
 inputSchema:
   type: object
   properties:
-    title: local_artist_engagement_form
+    title: Local Artist Engagement Application
     pages:
     - id: 1
-      name: festival_application
-      label: Apply to which festival
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 2
-      name: first_name
-      label: First Name
-      hint: null
+      name: event_name
+      label: Event Name
+      hint: The festival, market, or event you are applying to.
       type: text
       options: []
       required: true
+    - id: 2
+      name: event_date
+      label: Event Date
+      hint: Scheduled date, if it has been announced.
+      type: date
+      options: []
+      required: false
     - id: 3
-      name: last_name
-      label: Last Name
-      hint: null
+      name: artist_name
+      label: Artist Name
+      hint: The name you perform or exhibit under.
       type: text
       options: []
       required: true
     - id: 4
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: contact_name
+      label: Contact Name
+      hint: Person organizers should reach, if different from the artist name.
+      type: text
       options: []
       required: true
     - id: 5
-      name: phone
-      label: Phone
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Where booking decisions and schedules are sent.
+      type: email
       options: []
       required: true
     - id: 6
-      name: artist_name
-      label: Artist Name
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Backup contact during the event weekend.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: city_region
+      label: City Or Region
+      hint: Where you are based. Many events prioritize local artists.
       type: text
       options: []
       required: true
-    - id: 7
-      name: bio
-      label: Bio
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 8
-      name: performance_type
-      label: Performance Type
-      hint: null
+      name: art_discipline
+      label: Art Discipline
+      hint: The category your work falls into.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Live music
+      - Dance
+      - Theater or spoken word
+      - Visual art or mural
+      - Craft demonstration
+      - Comedy
+      - Other
       required: true
     - id: 9
-      name: performance_details
-      label: Performance Details
-      hint: null
+      name: proposal_description
+      label: Proposal Description
+      hint: What you will present, how long it runs, and why it fits this event.
       type: text
       options: []
       required: true
     - id: 10
-      name: contact_address
-      label: Contact Address
-      hint: null
+      name: portfolio_link
+      label: Portfolio Link
+      hint: Link to recordings, photos, press, or your website.
       type: text
       options: []
-      required: true
+      required: false
     - id: 11
-      name: contact_city
-      label: Contact City
-      hint: null
+      name: space_requirements
+      label: Space And Equipment Needs
+      hint: Stage size, power, tables, shade, or anything else you need provided.
       type: text
       options: []
-      required: true
+      required: false
+    - id: 12
+      name: preferred_compensation
+      label: Preferred Compensation
+      hint: How you prefer to be paid or supported.
+      type: select_one
+      options:
+      - Set fee
+      - Percentage of sales
+      - Stipend plus promotion
+      - Open to discussion
+      required: false
+    - id: 13
+      name: availability_window
+      label: Availability Window
+      hint: Which part of the event day or days you can commit to.
+      type: select_one
+      options:
+      - Anytime on event day
+      - Morning only
+      - Afternoon only
+      - Evening only
+      - Multiple days available
+      required: false
+    - id: 14
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else organizers should know about your act.
+      type: note
+      options: []
+      required: false

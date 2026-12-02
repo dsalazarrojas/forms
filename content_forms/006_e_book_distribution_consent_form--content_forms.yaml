@@ -1,188 +1,95 @@
 inputSchema:
   type: object
   properties:
-    title: E Book Distribution Consent Form
+    title: E-Book Distribution Consent Form
     pages:
     - id: 1
-      name: title
-      label: e book distribution consent form
-      hint: null
+      name: author_name
+      label: Author or Content Creator Name
+      hint: Enter your full legal name as the rights holder of the e-book.
       type: text
       options: []
       required: true
     - id: 2
-      name: title
-      label: e book
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 3
-      name: title
-      label: digital publication approval
-      hint: null
-      type: select_multiple
-      options:
-      - 'yes'
-      - 'no'
-      - maybe
-      required: false
-    - id: 4
-      name: platform
-      label: platform
-      hint: null
-      type: select_multiple
-      options:
-      - platform1
-      - platform2
-      required: false
-    - id: 5
-      name: title
-      label: distribution preferences
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
-    - id: 6
-      name: title
-      label: e book information
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 7
-      name: title
-      label: signature
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 8
-      name: title
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: true
-    - id: 9
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 10
-      name: title
-      label: email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address where you want to receive distribution notifications.
       type: email
       options: []
       required: true
+    - id: 3
+      name: ebook_title
+      label: E-Book Title
+      hint: Enter the exact title of the e-book you are consenting to distribute.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: ebook_description
+      label: E-Book Description
+      hint: Provide a short summary of the e-book so the distribution team can identify it.
+      type: text
+      options: []
+      required: false
+    - id: 5
+      name: consent_to_distribution
+      label: I Consent to Distribution
+      hint: Select Yes to confirm you consent to the distribution described in your agreement. Select No to decline.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 6
+      name: distribution_platforms
+      label: Approved Distribution Platforms
+      hint: Select the platforms on which you approve your e-book to be distributed.
+      type: select_multiple
+      options:
+      - Amazon Kindle
+      - Apple Books
+      - Google Play Books
+      - Kobo
+      - Barnes & Noble
+      - Other
+      required: false
+    - id: 7
+      name: distribution_model
+      label: Distribution Model
+      hint: Choose how your e-book should be made available.
+      type: select_one
+      options:
+      - Free
+      - Paid
+      - Both free and paid
+      required: false
+    - id: 8
+      name: rights_confirmation
+      label: I Confirm I Hold the Rights
+      hint: Select Yes to confirm you own the rights to this e-book and are authorized to give consent.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 9
+      name: digital_signature
+      label: Signature
+      hint: Type your full name to sign this consent form.
+      type: text
+      options: []
+      required: true
+    - id: 10
+      name: signature_date
+      label: Date of Consent
+      hint: Select the date you are signing this consent form.
+      type: date
+      options: []
+      required: true
     - id: 11
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 12
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 13
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 14
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 15
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 16
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 17
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 18
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 19
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 20
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 21
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 22
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 23
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: true
-    - id: 24
-      name: title
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 25
-      name: title
-      label: note
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any comments, special conditions, or questions about the distribution.
+      type: text
       options: []
       required: false

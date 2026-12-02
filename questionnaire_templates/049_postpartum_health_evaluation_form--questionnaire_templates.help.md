@@ -1,45 +1,42 @@
-To provide a comprehensive guide to completing the postpartum health evaluation form, it's essential to consider that this form is designed to collect information from new mothers to assess their postpartum health, focusing on various aspects of recovery, medical history, and complications that may arise. It's crucial that this form is filled out by a medical professional, such as a healthcare provider, and not by the mother herself. This form will help healthcare providers evaluate the mother's postpartum status and provide targeted care and support.
-
-The purpose of this form is to collect and record information about the mother's postpartum health, including any medical history, medication allergies, breastfeeding support, and any complications or issues that may have arisen during the postpartum period.
-
-Before proceeding, please ensure that you are authorized to collect this information and that the mother's confidentiality and consent have been respected.
-
-</thinking>
-
-# postpartum_health_evaluation_form - Help Guide
+# Postpartum Health Evaluation Form - Help Guide
 ## Purpose
-
-The postpartum health evaluation form is designed to collect and record information about a new mother's postpartum health, allowing healthcare providers to assess her recovery and provide targeted care and support.
+This form is used by healthcare providers to record a structured evaluation of a patient's health after childbirth. It captures the patient's identifying details, the status of their postpartum checkup, recovery trends, and any complications such as bleeding, mood concerns, or breastfeeding issues. Providers use the completed form to document the visit and plan follow-up care.
 
 ## How To Complete This Form
-
-1. Review the form carefully and ensure you have all necessary information before proceeding.
-2. Answer all questions truthfully and to the best of your ability.
-3. If you are unsure about any question, please consult with the healthcare provider or other medical experts.
-4. Complete each section thoroughly and accurately, as this information will help healthcare providers assess your postpartum health.
+1. Enter the patient's name, date of birth, the evaluation date, and your own name and role.
+2. Work through the clinical sections in order: checkup status, recovery trend, bleeding, mood signs, urinary concerns, and breastfeeding support.
+3. Record any relevant medical history, medications, allergies, and complications in the free-text fields.
+4. State whether follow-up care is needed, describe it, then review the form for completeness before submitting.
 
 ## Field-by-Field Explanation
+* **Patient First Name** (`patient_first_name`, text, required): Enter the patient's first name.
+* **Patient Last Name** (`patient_last_name`, text, required): Enter the patient's last name.
+* **Date of Birth** (`date_of_birth`, date, required): Select the patient's date of birth.
+* **Evaluation Date** (`evaluation_date`, date, required): Select the date this evaluation was completed.
+* **Evaluated By** (`evaluated_by`, text, required): Enter the name and role of the healthcare provider completing this evaluation.
+* **Postpartum Checkup Status** (`postpartum_checkup`, select one, required): Select whether the patient's postpartum checkup is Completed, Scheduled, or Not Yet Scheduled.
+* **Recovery Trend** (`recovery_trend`, select one, required): Select the overall trend of the patient's recovery - Improving, Stable, or Deteriorating.
+* **Postpartum Bleeding Level** (`postpartum_bleeding`, select one, required): Select the current level of postpartum bleeding - None, Light, Moderate, or Heavy.
+* **Bleeding Frequency** (`bleeding_frequency`, select one, optional): Select how often the patient is experiencing bleeding.
+* **Bleeding Duration** (`bleeding_duration`, select one, optional): Select how long the bleeding has lasted.
+* **Signs of Postpartum Depression** (`depression_signs`, select one, required): Indicate whether signs of postpartum depression are present.
+* **Signs of Postpartum Anxiety** (`anxiety_signs`, select one, required): Indicate whether signs of postpartum anxiety are present.
+* **Urinary Tract Concern** (`uti_concern`, select one, required): Indicate whether there is a concern about a urinary tract infection.
+* **Breastfeeding Support Needed** (`breastfeeding_support_needed`, select one, required): Select whether the patient needs breastfeeding support.
+* **Breastfeeding Care Notes** (`breastfeeding_care_notes`, text, optional): Describe any breastfeeding concerns or care provided.
+* **Medication Allergies** (`medication_allergies`, text, optional): List any known medication allergies.
+* **Medication Side Effects** (`medication_side_effects`, text, optional): Describe any side effects from current medications.
+* **Medical History** (`medical_history`, text, optional): Note relevant medical history that could affect postpartum recovery.
+* **Current Medical Conditions** (`current_conditions`, text, optional): List any current medical conditions.
+* **Postpartum Complications** (`postpartum_complications`, text, optional): Describe any complications observed during the postpartum period.
+* **Follow-Up Care Needed** (`follow_up_care_needed`, select one, required): Select whether follow-up care is required.
+* **Follow-Up Care Details** (`follow_up_care_details`, text, optional): Describe the follow-up care that is needed.
+* **Additional Notes** (`additional_notes`, text, optional): Add any other observations relevant to the patient's recovery.
 
-* **Maternal Postpartum Checkup** (id: 2, label: Maternal Postpartum Checkup, type: select_one, required: true): This question assesses whether the mother has had a postpartum checkup. Please answer with 'True' if she has, and 'False' otherwise.
-* **Recovery Trend** (id: 3, label: Recovery Trend, type: select_multiple, required: true): This question evaluates the mother's recovery trend. Select from the options 'Improving', 'Stable', or 'Deteriorating' to best describe her condition.
-* **Follow-Up Care** (id: 5, label: Follow-Up Care, type: text, required: false): If the mother requires follow-up care, please provide details about the type of care she needs.
-* **Medical History** (id: 6, label: Medical History, type: text, required: false): Please provide any relevant medical history that may affect the mother's postpartum health.
-* **Medication Allergies** (id: 6, label: Medication Allergies, type: select_multiple, required: false): If the mother has medication allergies, please select the relevant options.
-* **Medication Side Effects** (id: 7, label: Medication Side Effects, type: text, required: false): If the mother experiences any side effects from medication, please describe them in detail.
-* **Breastfeeding Support** (id: 8, label: Breastfeeding Support, type: select_one, required: true): Answer with 'True' if the mother needs breastfeeding support, and 'False' otherwise.
-* **Postpartum Depression** (id: 9, label: Postpartum Depression, type: select_multiple, required: false): If the mother experiences postpartum depression, select 'True' to indicate it.
-* **Postpartum Anxiety** (id: 10, label: Postpartum Anxiety, type: select_multiple, required: false): If the mother experiences postpartum anxiety, select 'True' to indicate it.
-* **Postpartum Uti** (id: 11, label: Postpartum Uti, type: select_multiple, required: false): If the mother has postpartum uti, select 'True' to indicate it.
-* **Postpartum Bleeding** (id: 12, label: Postpartum Bleeding, type: select_multiple, required: false): If the mother experiences postpartum bleeding, select from the options 'Daily', 'Less than 4 times in a week', 'Less than 2 times in a week', 'Less than 1 time in a week', or 'None'.
-* **Postpartum Bleeding Frequency** (id: 13, label: Postpartum Bleeding Frequency, type: select_multiple, required: false): If the mother experiences postpartum bleeding, select from the options 'Daily', 'Less than 4 times in a week', 'Less than 2 times in a week', 'Less than 1 time in a week', or 'None'.
-* **Postpartum Bleeding Amount** (id: 14, label: Postpartum Bleeding Amount, type: select_multiple, required: false): If the mother experiences postpartum bleeding, select from the options 'Less than 2 weeks', '2-4 weeks', or 'More than 4 weeks'.
-* **Postpartum Complications** (id: 16, label: Postpartum Complications, type: text, required: false): If the mother experiences any postpartum complications, describe them in detail.
-* **Breastfeeding Care** (id: 17, label: Breastfeeding Care, type: text, required: false): If the mother requires breastfeeding care, please describe the type of care needed.
-* **Lactation Support** (id: 18, label: Lactation Support, type: text, required: false): If the mother requires lactation support, please describe the type of support needed.
-* **Postpartum Support** (id: 19, label: Postpartum Support, type: text, required: false): If the mother requires postpartum support, please describe the type of support needed.
-* **Medical History** (id: 20, label: Medical History, type: text, required: false): Please provide any relevant medical history that may affect the mother's postpartum health.
-* **Allergies** (id: 21, label: Allergies, type: select_multiple, required: false): If the mother has allergies, select the relevant options.
-* **Medical Condition** (id: 22, label: Medical Condition, type: text, required: false): If the mother has a medical condition, please describe it in detail.
-* **Medical Condition Support** (id: 23, label: Medical Condition Support, type: text, required: false): If the mother requires medical condition support, please describe the type of support needed.
-* **Postpartum Checkup** (id: 24, label: Postpartum Checkup, type: date, required: true): Please select the date of the postpartum checkup.
-* **Follow-Up Care** (id: 25, label: Follow-Up Care, type: select_one, required: true): Answer with 'True' if the mother requires follow-up care, and 'False' otherwise.
+## Before publishing
+This form records protected health information and should only be completed by authorized healthcare staff. Store submissions in systems that meet the privacy and security requirements that apply to your practice and jurisdiction, and retain the records for as long as your organization's policy requires. This form is a documentation tool - it records observations and does not establish a diagnosis or replace your clinical judgment, standard screening instruments, or facility protocols. Make sure patients have given consent for their information to be collected, and only share the form with staff involved in the patient's care.
+
+## Tips
+* Complete the evaluation during or immediately after the postpartum visit so observations are current.
+* Record objective details (frequency, duration, level) in the structured fields and add context in Additional Notes.
+* If follow-up care is needed, describe the referral or next appointment clearly so care is not delayed.

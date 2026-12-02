@@ -1,195 +1,128 @@
 inputSchema:
   type: object
   properties:
-    title: social_media_management_agreement
+    title: Social Media Management Agreement
     pages:
     - id: 1
       name: business_name
       label: Business Name
-      hint: null
+      hint: Enter the legal name of the business contracting for social media management.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: owner_name
-      label: Owner Name
-      hint: null
+      label: Owner or Representative Name
+      hint: Enter the name of the owner or person authorized to sign for the business.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_email
       label: Contact Email
-      hint: null
+      hint: Enter the email address where the agency should send invoices and updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 4
       name: contact_phone
       label: Contact Phone
-      hint: null
+      hint: Enter a phone number where the agency can reach the business.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
       name: start_date
-      label: Start Date
-      hint: null
+      label: Agreement Start Date
+      hint: Select the date the management services begin.
       type: date
       options: []
-      required: false
+      required: true
     - id: 6
       name: end_date
-      label: End Date
-      hint: null
+      label: Agreement End Date
+      hint: Select the date the management services end, or the end of the initial term.
       type: date
       options: []
-      required: false
+      required: true
     - id: 7
       name: social_media_platforms
-      label: Social Media Platforms
-      hint: null
-      type: select_one
+      label: Platforms Covered by This Agreement
+      hint: Select every platform the agency will manage on the business's behalf.
+      type: select_multiple
       options:
       - Instagram
       - Facebook
-      - Twitter
       - TikTok
       - YouTube
-      - Pinterest
       - LinkedIn
-      - Reddit
+      - Pinterest
+      - X (Twitter)
       - Snapchat
-      required: false
+      - Reddit
+      required: true
     - id: 8
-      name: manager_name
-      label: Manager Name
-      hint: null
+      name: scope_of_services
+      label: Scope of Services
+      hint: Describe what the agency will do, such as content creation, scheduling, community management, or paid advertising.
       type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: agreement_term
-      label: Agreement Term
-      hint: null
-      type: text
+      name: monthly_fee
+      label: Monthly Fee
+      hint: Enter the agreed monthly fee in whole dollars, if a fixed retainer applies.
+      type: number
       options: []
       required: false
     - id: 10
-      name: signature_date
-      label: Signature Date
-      hint: null
-      type: date
+      name: special_terms
+      label: Additional Terms
+      hint: Note any special conditions, deliverables, or expectations not covered by the questions above.
+      type: text
       options: []
       required: false
     - id: 11
-      name: signed
-      label: Signed
-      hint: null
-      type: select_multiple
-      options:
-      - I have read and agreed to the terms of this agreement
-      - I understand that this agreement is between me and [Business Name]
-      required: false
+      name: manager_name
+      label: Account Manager Name
+      hint: Enter the name of the person who will manage the account at the agency.
+      type: text
+      options: []
+      required: true
     - id: 12
-      name: contract_date
-      label: Contract Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: agreement_status
-      label: Agreement Status
-      hint: null
-      type: select_multiple
-      options:
-      - Signed and agreed
-      - Not Signed
-      - Under review
-      - Cancelled
-      required: false
-    - id: 14
-      name: termination_date
-      label: Termination Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: business_name
-      label: Business Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
       name: manager_signature
-      label: Manager Signature
-      hint: null
+      label: Agency Representative Signature
+      hint: Enter the typed name of the agency representative. Typing your name serves as an electronic signature.
       type: text
       options: []
-      required: false
-    - id: 18
+      required: true
+    - id: 13
       name: business_signature
       label: Business Signature
-      hint: null
+      hint: Enter the typed name of the business representative. Typing your name serves as an electronic signature.
       type: text
       options: []
-      required: false
-    - id: 19
-      name: business_name_2
-      label: Business Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: manager_name_2
-      label: Manager Name 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: contact_email_2
-      label: Contact Email 2
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 22
-      name: contact_phone_2
-      label: Contact Phone 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: start_date_2
-      label: Start Date 2
-      hint: null
+      required: true
+    - id: 14
+      name: signature_date
+      label: Signature Date
+      hint: Select the date this agreement is signed.
       type: date
       options: []
-      required: false
-    - id: 24
-      name: end_date_2
-      label: End Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: agreement_term_2
-      label: Agreement Term 2
-      hint: null
+      required: true
+    - id: 15
+      name: agreement_acknowledgment
+      label: Acknowledgment
+      hint: Select each statement you agree to before submitting.
+      type: select_multiple
+      options:
+      - I have read and agree to the terms of this agreement.
+      - I understand the services and fees described above.
+      required: true
+    - id: 16
+      name: additional_notes
+      label: Additional Notes
+      hint: Add any other information relevant to the agreement.
       type: text
       options: []
       required: false

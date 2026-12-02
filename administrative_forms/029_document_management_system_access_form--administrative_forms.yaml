@@ -1,138 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: document_management_system_access_form
+    title: Document Management System Access Request
     pages:
     - id: 1
-      name: first_name
-      label: First name
-      hint: null
+      name: requester_name
+      label: Requester Full Name
+      hint: Your full name as in the directory
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: email
-      label: Email
-      hint: null
+      name: requester_email
+      label: Work Email
+      hint: Your company email address
       type: email
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: department
+      label: Department
+      hint: Team or department requesting access
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: phone
-      label: Phone
-      hint: null
+      name: job_title
+      label: Job Title
+      hint: Your current role title
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: user_name
-      label: User name
-      hint: null
+      name: manager_name
+      label: Manager Name
+      hint: Supervisor who can approve this request
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: role
-      label: Role
-      hint: null
+      name: access_level
+      label: Requested Access Level
+      hint: Select the level needed for your duties
       type: select_one
       options:
-      - Manager
-      - Admin
-      - User
-      - Moderator
+      - View Only
+      - Edit and Upload
+      - Approve and Publish
+      - Administrator
       required: true
     - id: 7
-      name: user_department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: date_of_birth
-      label: Date of birth
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 9
-      name: user_job_position
-      label: Job position
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 10
-      name: access_level
-      label: Access level
-      hint: null
+      name: document_categories
+      label: Document Categories Needed
+      hint: Check all categories you need to access
       type: select_multiple
       options:
-      - High
-      - Medium
-      - Low
+      - Human Resources
+      - Finance and Accounting
+      - Legal and Compliance
+      - Operations
+      - Project Archives
       required: true
-    - id: 11
+    - id: 8
+      name: business_justification
+      label: Business Justification
+      hint: Briefly explain why you need this access
+      type: text
+      options: []
+      required: true
+    - id: 9
       name: access_start_date
-      label: Start date
-      hint: null
+      label: Access Start Date
+      hint: When access should begin
       type: date
-      options: []
-      required: false
-    - id: 12
-      name: access_end_date
-      label: End date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: assigned_tool
-      label: Tool
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: category
-      label: Category
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: description
-      label: Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: form_id
-      label: ID
-      hint: null
-      type: number
       options: []
       required: true
-    - id: 17
-      name: assigned_tool_2
-      label: Assigned Tool 2
-      hint: null
-      type: text
+    - id: 10
+      name: access_end_date
+      label: Access End Date
+      hint: End date or leave blank if ongoing until revoked
+      type: date
       options: []
       required: false
-    - id: 18
-      name: description_2
-      label: Description 2
-      hint: null
+    - id: 11
+      name: prior_access
+      label: Prior System Training
+      hint: Confirm relevant training status
+      type: select_one
+      options:
+      - Completed required DMS training
+      - Training scheduled
+      - Need training assignment
+      required: true
+    - id: 12
+      name: manager_approval
+      label: Manager Approval
+      hint: For manager use — leave as Pending when submitting
+      type: select_one
+      options:
+      - Pending
+      - Approved
+      - Not Approved
+      required: true
+    - id: 13
+      name: it_comments
+      label: IT Administrator Comments
+      hint: IT to add provisioning details or conditions
       type: text
       options: []
       required: false

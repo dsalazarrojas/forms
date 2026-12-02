@@ -1,63 +1,65 @@
 # Web Hosting Contract Form - Help Guide
 ## Purpose
-This form is used to create and manage multiple web hosting contracts. Each section of the form corresponds to a contract and collects different information for each contract.
+Customers use this form to place a web hosting contract order with a hosting provider. It captures the account holder's contact details, the domain to be hosted, the chosen service level and contract term, and the billing and payment preferences for the agreement. The provider's sales and billing teams use the completed form to provision the service and set up recurring billing.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your contact information in the "First Name", "Last Name", and "Email" fields.
-2. Select the service level for each contract from the "Service Level" field.
-3. Choose the contract start and end dates from the "Contract Start Date" and "Contract End Date" fields.
-4. Select the payment term for each contract from the "Payment Term" field.
-5. Choose the payment method for each contract from the "Payment Method" field.
-6. Select the billing cycle for each contract from the "Billing Cycle" field.
-7. Choose the billing frequency for each contract from the "Billing Frequency" field.
-8. Select the hosting provider for each contract from the "Hosting Provider" field.
-9. Fill in any additional notes for each contract in the "Notes" field.
-10. If applicable, fill in the "Service Level Agreement" field for each contract.
+1. Enter the contact details of the person who will own the hosting account.
+2. Enter the domain the contract will cover and choose the hosting plan you want.
+3. Select the contract term and the date the service should start.
+4. Choose how and how often you will be billed, then submit.
 
 ## Field-by-Field Explanation
 
-* **First Name** (Text): Enter your first name.
-* **Last Name** (Text): Enter your last name.
-* **Email** (Email): Enter your email address.
-* **Service Level** (Select One): Select the service level for each contract.
-* **Contract Start Date** (Date): Choose the start date for each contract.
-* **Contract End Date** (Date): Choose the end date for each contract.
-* **Payment Term** (Select Multiple): Select the payment term for each contract.
-* **Payment Method** (Select Multiple): Select the payment method for each contract.
-* **Billing Cycle** (Select One): Select the billing cycle for each contract.
-* **Billing Frequency** (Select One): Choose the billing frequency for each contract.
-* **Hosting Provider** (Select Multiple): Select the hosting provider for each contract.
-* **Notes** (Text): Enter any additional notes for each contract.
-* **Service Level Agreement** (Text): If applicable, fill in the service level agreement for each contract.
-* **Contract Start Date 2** (Date): Choose the start date for the second contract.
-* **Contract End Date 2** (Date): Choose the end date for the second contract.
-* **Payment Term 2** (Select Multiple): Select the payment term for the second contract.
-* **Payment Method 2** (Select Multiple): Select the payment method for the second contract.
-* **Billing Cycle 2** (Select One): Select the billing cycle for the second contract.
-* **Billing Frequency 2** (Select One): Choose the billing frequency for the second contract.
-* **Hosting Provider 2** (Select Multiple): Select the hosting provider for the second contract.
-* **Notes 2** (Text): Enter any additional notes for the second contract.
-* **Service Level Agreement 2** (Text): If applicable, fill in the service level agreement for the second contract.
-* **Contract Start Date 3** (Date): Choose the start date for the third contract.
-* **Contract End Date 3** (Date): Choose the end date for the third contract.
-* **Payment Term 3** (Select Multiple): Select the payment term for the third contract.
-* **Payment Method 3** (Select Multiple): Select the payment method for the third contract.
-* **Billing Cycle 3** (Select One): Select the billing cycle for the third contract.
-* **Billing Frequency 3** (Select One): Choose the billing frequency for the third contract.
-* **Hosting Provider 3** (Select Multiple): Select the hosting provider for the third contract.
-* **Notes 3** (Text): Enter any additional notes for the third contract.
-* **Service Level Agreement 3** (Text): If applicable, fill in the service level agreement for the third contract.
-* **Service Level Agreement 4** (Text): If applicable, fill in the service level agreement.
-* **Service Level Agreement 5** (Text): If applicable, fill in the service level agreement.
-* **Service Level Agreement 6** (Text): If applicable, fill in the service level agreement.
-* **Service Level Agreement 7** (Text): If applicable, fill in the service level agreement.
-* **Service Level Agreement 8** (Text): If applicable, fill in the service level agreement.
-* **Service Level Agreement 9** (Text): If applicable, fill in the service level agreement.
-* **Service Level Agreement 10** (Text): If applicable, fill in the service level agreement.
+### First Name
+Enter the given name of the person responsible for the hosting account.
+
+### Last Name
+Enter the family name of the account holder.
+
+### Email Address
+Use an address you check regularly. Service notices and invoices will be sent here.
+
+### Phone Number
+Include your area code. We may call this number if there is a problem with the account.
+
+### Domain to Host
+Enter the domain name this contract covers, for example, example.com. Hosting plans are usually tied to a single domain, so confirm the domain before submitting.
+
+### Service Level
+Choose the hosting plan you want to order. Options range from shared hosting for small sites to a dedicated server for high-traffic applications.
+
+### Contract Term
+Select how long you want to commit to the plan. Longer terms often carry lower monthly rates but commit you for the full period.
+
+### Contract Start Date
+Choose the date the hosting service should begin. Billing usually starts on this date.
+
+### Contract End Date
+Optional. Leave blank if the contract should renew automatically until you cancel.
+
+### Payment Term
+Choose how the fees will be paid over the life of the contract, for example monthly or paid upfront annually.
+
+### Payment Method
+Select how you will pay for the service. If you choose Invoice, an accounts team member will contact you with invoicing details.
+
+### Billing Cycle
+Select how often the account will be charged. This should match the payment term you chose.
+
+### Service Level Agreement Requirements
+Optional. Describe any uptime, support, or performance commitments you need, such as a 99.9% uptime target. Custom commitments usually need a written agreement before the contract is confirmed.
+
+### Additional Notes
+Optional. Add anything else the hosting team should know about this order.
 
 ## Tips
-* Make sure to fill in all required fields for each contract.
-* Double-check your information before submitting the form.
-* If you are unsure about any field, feel free to contact us for assistance.
+- Double-check the domain name before submitting; typos here delay provisioning.
+- Choose a contract term that matches the site's expected lifetime to avoid overpaying.
+- Keep the contract start date at least a few days out so setup can be completed in time.
+
+## Before publishing
+- Verify that the Service Level options and their prices match the plans you actually sell, so the form never commits to a plan or rate you cannot honor.
+- Check that the Payment Term and Billing Cycle options are internally consistent with your billing system (for example, Annual Upfront should not pair with a Monthly billing cycle).
+- Be explicit about auto-renewal: publish a note or terms link explaining that contracts renew automatically unless the customer cancels, and how to cancel.
+- This form captures billing and contact data; confirm your checkout flow collects card details through a PCI-compliant processor rather than in the form itself, and add a privacy statement telling customers how their data is used.
+- This form is an order request, not a contract on its own. Have a lawyer review your full terms of service and make clear in your confirmation email which terms apply before the customer is bound.

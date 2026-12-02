@@ -1,35 +1,23 @@
 # Halal Investment Consultation Booking - Help Guide
 ## Purpose
-This form is designed to collect user information for a halal investment consultation. The form is not intended for users who are not seeking investment consultations or who are not interested in halal investments.
+This form books a one-on-one consultation with a financial advisor about halal (Shariah-compliant) investment options. Prospective clients use it to share their contact details, the investment areas they are interested in, and a preferred date and time for the appointment. It is intended for people who are actively considering halal investments and want to discuss options with an advisor before making any decisions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Provide your user details, including your name and any other relevant information.
-2. Select your interests from the list of options provided.
-3. Choose your preferred time slot for the consultation.
-4. Select a date for the consultation from the calendar.
-5. Confirm your phone number to ensure accurate contact information.
-6. Review and agree to the terms of service.
+Enter your name and contact details, select the investment areas you want to discuss, and choose a preferred date and time for the consultation. If you have a specific advisor in mind, select them; otherwise choose "Any available." Provide consent to be contacted so the advisor can confirm your appointment, then submit the form.
 
 ## Field-by-Field Explanation
+* **Full Name** (Required, text): Your full name.
+* **Email** (Required, email): An email for the consultation confirmation and follow-up.
+* **Phone** (Required, text): A phone number for confirming your appointment.
+* **Investment Interests** (Required, select multiple): Choose all areas you want to discuss, such as Real Estate, Equities, Sukuk and Islamic Bonds, Commodities, Business and Startups, or Retirement Planning.
+* **Preferred Consultation Date** (Required, date): The date you would like for the consultation.
+* **Preferred Consultation Time** (Required, time): Your preferred time slot for the consultation.
+* **Preferred Advisor** (Optional, select one): Choose a specific advisor if you have one in mind, or "Any available."
+* **Additional Comments** (Optional, text): Any questions or context you want the advisor to know in advance.
+* **Do you consent to be contacted about this consultation?** (Required, select one): Select Yes so the advisor can contact you to schedule the appointment.
 
-* **User Details** (`user_details`, text, required): This field is for you to provide your name and any other relevant information.
-* **Interests** (`interests`, select_multiple, optional): Select any or all of the interests that apply to you, such as 'Yes' for halal investments or 'No' for non-halal investments.
-* **Preferred Time** (`preferred_time`, select_one, optional): Choose your preferred time slot for the consultation, such as 'Yes' for morning or 'No' for afternoon.
-* **Schedule Date** (`schedule_date`, date, optional): Select a date for the consultation from the calendar.
-* **Schedule Time** (`schedule_time`, time, optional): Choose the time slot for the consultation.
-* **Contact Details** (`contact_details`, text, optional): Provide any additional contact information, such as an address or phone number.
-* **Additional Comments** (`additional_comments`, note, optional): Leave any additional comments or questions you have about the consultation.
-* **Client Interests** (`client_interests`, select_multiple, optional): Select your client's interests, such as 'Yes' for halal investments or 'No' for non-halal investments.
-* **Financial Advisor** (`financial_advisor`, select_one, optional): Select the financial advisor you would like to consult with, such as 'Advisor 1' or 'Advisor 2'.
-* **Email** (`email`, email, optional): Provide your email address to facilitate communication.
-* **Phone** (`phone`, text, optional): Provide your phone number to facilitate communication.
-* **Confirm Phone** (`confirm_phone`, select_one, optional): Confirm your phone number by selecting 'Phone 1' or 'Phone 2'.
-* **Confirm Email** (`confirm_email`, select_one, optional): Confirm your email address by selecting 'Email 1' or 'Email 2'.
-* **Terms of Service** (`terms`, note, optional): Review and agree to the terms of service before proceeding.
-
-## Tips
-* Make sure to provide accurate and up-to-date contact information to ensure successful communication.
-* Select the relevant interests and preferences to receive personalized consultation and investment advice.
-* Review and agree to the terms of service before submitting the form.
+## Before Publishing
+- Be clear that this form only schedules a consultation; it does not provide investment advice, recommend specific products, or guarantee that a product is Shariah-compliant. Individual investments must be evaluated on their own merits by the client and the advisor.
+- Confirm that your advisors are appropriately qualified and, where applicable, registered to give investment advice in the jurisdictions you serve. Do not imply that regulatory approval or licensing covers areas where it does not.
+- State how personal and financial information will be stored and who can access it, and define how long it is kept.
+- Explain that no returns or performance outcomes are promised or implied by requesting a consultation.

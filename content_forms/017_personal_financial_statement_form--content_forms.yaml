@@ -1,182 +1,193 @@
 inputSchema:
   type: object
   properties:
-    title: personal_financial_statement_form
+    title: Personal Financial Statement Form
     pages:
     - id: 1
-      name: financial_status
-      label: Financial Status
-      hint: null
+      name: applicant_name
+      label: Your Full Name
+      hint: Your legal name as it appears on tax or bank documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: assets
-      label: Assets
-      hint: null
-      type: select_multiple
-      options:
-      - Cash
-      - Investments
-      - Real estate
-      - Vehicles
-      - Other
-      required: false
+      name: statement_date
+      label: Statement Date
+      hint: The date as of which this financial snapshot is accurate.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: liabilities
-      label: Liabilities
-      hint: null
-      type: select_multiple
-      options:
-      - Credit card debt
-      - Mortgages
-      - Loans
-      - Alimony
-      - Other
+      name: statement_period
+      label: Statement Period
+      hint: Optional. The period this statement covers, such as a quarter or tax year.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: assets_value
-      label: Assets Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 5
-      name: liabilities_value
-      label: Liabilities Value
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: assets_currency
-      label: Asset Currency
-      hint: null
+      name: currency
+      label: Currency
+      hint: The currency used for all amounts on this statement, e.g. USD.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 5
+      name: asset_categories
+      label: Asset Categories
+      hint: Select the types of assets you own.
+      type: select_multiple
+      options:
+      - Cash and Savings
+      - Investments
+      - Retirement Accounts
+      - Real Estate
+      - Vehicles
+      - Business Interests
+      - Other
+      required: true
+    - id: 6
+      name: total_assets_value
+      label: Total Assets Value
+      hint: Total combined market value of all your assets in the currency selected.
+      type: number
+      options: []
+      required: true
     - id: 7
-      name: financial_statement_date
-      label: Financial Statement Date
-      hint: null
-      type: date
+      name: cash_value
+      label: Cash and Near-Cash Value
+      hint: Cash, checking, and easily accessible savings.
+      type: number
       options: []
       required: false
     - id: 8
-      name: financial_statement_period
-      label: Financial Statement Period
-      hint: null
-      type: text
+      name: investment_value
+      label: Investment / Retirement Value
+      hint: Market value of stocks, bonds, mutual funds, and retirement accounts.
+      type: number
       options: []
       required: false
     - id: 9
-      name: financial_statement_total_value
-      label: Financial Statement Total Value
-      hint: null
+      name: real_estate_value
+      label: Real Estate Value
+      hint: Current market value of any property you own, before mortgages are subtracted.
       type: number
       options: []
       required: false
     - id: 10
-      name: financial_status
-      label: Financial Status
-      hint: null
-      type: select_one
-      options:
-      - Current
-      - Potential
-      - Other
+      name: vehicle_value
+      label: Vehicles Value
+      hint: Current resale value of any cars, boats, or other vehicles you own.
+      type: number
+      options: []
       required: false
     - id: 11
-      name: financial_status_note
-      label: Financial Status Note
-      hint: null
-      type: note
+      name: other_assets_value
+      label: Other Assets Value
+      hint: Value of any other assets, such as collectibles or business interests.
+      type: number
       options: []
       required: false
     - id: 12
-      name: assets_notes
-      label: Assets Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 13
-      name: liabilities_notes
-      label: Liabilities Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 14
-      name: other_assets
-      label: Other Assets
-      hint: null
+      name: liabilities_categories
+      label: Liability Categories
+      hint: Select the types of debts you owe and includes their balances.
       type: select_multiple
       options:
-      - Cash
-      - Investments
-      - Real estate
-      - Vehicles
-      - Other
+      - Credit Card Balances
+      - Mortgages
+      - Auto Loans
+      - Personal Loans
+      - Student Loans
+      - Other Debts
+      required: true
+    - id: 13
+      name: total_liabilities_value
+      label: Total Liabilities Value
+      hint: Total of all outstanding debt balances in the currency selected.
+      type: number
+      options: []
+      required: true
+    - id: 14
+      name: mortgage_balance
+      label: Mortgage Balance
+      hint: Total outstanding amount owed on all mortgages.
+      type: number
+      options: []
       required: false
     - id: 15
-      name: other_liabilities
-      label: Other Liabilities
-      hint: null
-      type: select_multiple
-      options:
-      - Credit card debt
-      - Mortgages
-      - Loans
-      - Alimony
-      - Other
+      name: loan_balance
+      label: Auto / Personal / Student Loan Balance
+      hint: Combined outstanding balances on other installment loans.
+      type: number
+      options: []
       required: false
     - id: 16
-      name: notes
-      label: Notes
-      hint: null
-      type: note
+      name: credit_card_balance
+      label: Credit Card Balance
+      hint: Combined outstanding balance on all credit cards.
+      type: number
       options: []
       required: false
     - id: 17
-      name: other
-      label: Other
-      hint: null
-      type: text
+      name: other_debt_balance
+      label: Other Debt Balance
+      hint: Any other debt not collected above.
+      type: number
       options: []
       required: false
     - id: 18
-      name: asset_currency_other
-      label: Asset Currency Other
-      hint: null
-      type: text
+      name: monthly_income
+      label: Monthly Income
+      hint: Your gross monthly income before taxes, including salary and other sources.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 19
-      name: financial_statement_other
-      label: Financial Statement Other
-      hint: null
-      type: text
+      name: monthly_expenses
+      label: Monthly Expenses
+      hint: Your typical monthly expenses, including housing, utilities, and debt payments.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 20
-      name: financial_statement_other_notes
-      label: Financial Statement Other Notes
-      hint: null
-      type: note
+      name: net_worth
+      label: Net Worth (Assets Minus Liabilities)
+      hint: Total asset value minus total liabilities.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 21
-      name: financial_statement_other_assets_notes
-      label: Financial Statement Other Assets Notes
-      hint: null
-      type: note
+      name: income_source
+      label: Primary Income Source
+      hint: Where your income comes from, e.g. employer name or self-employment.
+      type: text
       options: []
       required: false
     - id: 22
-      name: financial_statement_other_liabilities_notes
-      label: Financial Statement Other Liabilities Notes
-      hint: null
-      type: note
+      name: assets_notes
+      label: Assets Notes
+      hint: Optional. Explain anything unusual about your assets or their valuation.
+      type: text
       options: []
       required: false
+    - id: 23
+      name: liabilities_notes
+      label: Liabilities Notes
+      hint: Optional. Order or back-up for any debts, such as sold debts or joint accounts.
+      type: text
+      options: []
+      required: false
+    - id: 24
+      name: declaration_signature
+      label: Signature
+      hint: Type your full name to certify the information is true, complete, and current.
+      type: text
+      options: []
+      required: true
+    - id: 25
+      name: declaration_date
+      label: Date Signed
+      hint: The date you signed and certified this statement.
+      type: date
+      options: []
+      required: true

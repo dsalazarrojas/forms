@@ -1,196 +1,153 @@
 inputSchema:
   type: object
   properties:
-    title: extended_stay_accommodation_form
+    title: Extended Stay Accommodation Booking Form
     pages:
     - id: 1
       name: guest_name
-      label: guest_name
-      hint: null
+      label: Guest Full Name
+      hint: Enter your full legal name as it appears on your ID.
       type: text
       options: []
       required: true
     - id: 2
-      name: check_in_date
-      label: check_in_date
-      hint: null
-      type: date
+      name: email
+      label: Email Address
+      hint: We will send your booking confirmation here.
+      type: email
       options: []
       required: true
     - id: 3
-      name: check_in_time
-      label: check_in_time
-      hint: null
-      type: time
+      name: phone
+      label: Phone Number
+      hint: Include country code if outside the property's country.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: check_out_date
-      label: check_out_date
-      hint: null
+      name: check_in_date
+      label: Check-In Date
+      hint: Select your planned arrival date.
       type: date
       options: []
       required: true
     - id: 5
-      name: accommodation_type
-      label: accommodation_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: check_out_date
+      label: Check-Out Date
+      hint: Select your planned departure date.
+      type: date
+      options: []
       required: true
     - id: 6
-      name: accommodation_id
-      label: accommodation
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
+      name: check_in_time
+      label: Estimated Arrival Time
+      hint: Helps us prepare your room (e.g., 3:00 PM).
+      type: time
+      options: []
+      required: false
     - id: 7
-      name: room_type
-      label: room_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: number_of_guests
+      label: Number of Guests
+      hint: Total guests staying, including yourself.
+      type: number
+      options: []
       required: true
     - id: 8
-      name: room_number
-      label: room_number
-      hint: null
-      type: number
-      options: []
+      name: accommodation_type
+      label: Accommodation Type
+      hint: Choose the accommodation that fits your extended stay.
+      type: select_one
+      options:
+      - Studio Apartment
+      - One-Bedroom Suite
+      - Two-Bedroom Suite
+      - Corporate Apartment
       required: true
     - id: 9
-      name: guest_comment
-      label: guest_comment
-      hint: null
-      type: text
-      options: []
+      name: room_preference
+      label: Room Preference
+      hint: Select any preference to help us assign your unit.
+      type: select_one
+      options:
+      - Standard
+      - Deluxe
+      - Accessible
+      - No Preference
       required: false
     - id: 10
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
+      name: stay_purpose
+      label: Purpose of Stay
+      hint: e.g., work assignment, relocation, medical treatment.
+      type: select_one
+      options:
+      - Business / Work Assignment
+      - Relocation
+      - Medical / Family Care
+      - Tourism / Extended Vacation
+      - Other
+      required: false
     - id: 11
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
-      name: guest_message
-      label: guest_message
-      hint: null
+      name: special_requests
+      label: Special Requests or Accessibility Needs
+      hint: Housekeeping frequency, accessibility, pet, or other requests.
       type: text
       options: []
       required: false
-    - id: 13
-      name: payment_method
-      label: payment_method
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 14
-      name: payment_card_type
-      label: payment_card_type
-      hint: null
+    - id: 12
+      name: payment_preference
+      label: Preferred Payment Method
+      hint: How you plan to pay; card details are collected securely at check-in or via a payment link.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Credit Card
+      - Debit Card
+      - Bank Transfer
+      - Corporate Billing
+      required: true
+    - id: 13
+      name: billing_address
+      label: Billing Address
+      hint: Street address for billing correspondence.
+      type: text
+      options: []
+      required: false
+    - id: 14
+      name: city
+      label: City
+      hint: City for billing address.
+      type: text
+      options: []
       required: false
     - id: 15
-      name: payment_card_number
-      label: payment_card_number
-      hint: null
+      name: state_province
+      label: State / Province
+      hint: State, province, or region.
       type: text
       options: []
-      required: true
+      required: false
     - id: 16
-      name: cvv
-      label: cvv
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: zip_code
+      label: ZIP / Postal Code
+      hint: Postal code for billing address.
+      type: text
+      options: []
       required: false
     - id: 17
-      name: cvv_type
-      label: cvv_type
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      name: country
+      label: Country
+      hint: Country for billing address.
+      type: text
+      options: []
       required: false
     - id: 18
-      name: address
-      label: address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: zip
-      label: zip
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: city
-      label: city
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 21
-      name: country
-      label: country
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: state
-      label: state
-      hint: null
+      name: how_heard
+      label: How Did You Hear About Us?
+      hint: Optional — helps us improve our outreach.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Search Engine
+      - Referral
+      - Corporate Partner
+      - Social Media
+      - Other
       required: false
-    - id: 23
-      name: country_code
-      label: country_code
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 24
-      name: state_code
-      label: state_code
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 25
-      name: zip_code
-      label: zip_code
-      hint: null
-      type: text
-      options: []
-      required: true

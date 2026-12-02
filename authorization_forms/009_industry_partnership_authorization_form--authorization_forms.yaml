@@ -1,58 +1,100 @@
 inputSchema:
   type: object
   properties:
-    title: industry_partnership_authorization_form
+    title: Industry Partnership Authorization Form
     pages:
     - id: 1
-      name: general_info
-      label: General Information
-      hint: null
+      name: requesting_organization
+      label: Requesting Organization Name
+      hint: Enter the legal name of your organization requesting the partnership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: business_partner_name
-      label: business_partner_name
-      hint: null
+      name: partner_organization
+      label: Partner Organization Name
+      hint: Enter the partner company or institution name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: partner_details
-      label: partner_details
-      hint: null
+      name: contact_person
+      label: Primary Contact Name
+      hint: Enter the full name of the primary contact for this partnership.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_info
-      label: contact_info
-      hint: null
+      name: contact_title
+      label: Contact Title or Role
+      hint: Enter the contact person's job title or role.
       type: text
       options: []
       required: false
     - id: 5
-      name: email
-      label: email
-      hint: null
+      name: contact_email
+      label: Contact Email
+      hint: Enter the best email for partnership correspondence.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: agreement
-      label: agreement
-      hint: null
-      type: select_one
-      options:
-      - Partner Agreement
-      - Confidentiality Agreement
-      - Non-Disclosure Agreement
-      - Other
-      required: false
-    - id: 7
-      name: partnership_terms
-      label: partnership_terms
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where you can be reached.
       type: text
       options: []
       required: false
+    - id: 7
+      name: partnership_type
+      label: Partnership Type
+      hint: Select the type that best describes this partnership.
+      type: select_one
+      options:
+      - Strategic alliance
+      - Joint research or development
+      - Sponsorship
+      - Workforce or training collaboration
+      - Other (describe below)
+      required: true
+    - id: 8
+      name: partnership_description
+      label: Partnership Purpose and Scope
+      hint: Briefly describe the purpose, goals, and scope of the partnership.
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: authorization_type
+      label: Authorization Requested
+      hint: Select the authorization or agreement type you are requesting.
+      type: select_one
+      options:
+      - Partnership authorization
+      - Confidentiality agreement
+      - Non-disclosure agreement
+      - Other (specify in description)
+      required: true
+    - id: 10
+      name: effective_date
+      label: Requested Effective Date
+      hint: Select the date you would like the authorization to take effect.
+      type: date
+      options: []
+      required: false
+    - id: 11
+      name: authorized_signatory
+      label: Authorized Signatory Name
+      hint: Enter the full name of the person authorized to sign on behalf of the requesting organization.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: terms_acknowledgment
+      label: Terms Acknowledgment
+      hint: Confirm that you have authority to request this partnership and will provide supporting documents if requested.
+      type: select_one
+      options:
+      - I confirm I have authority to submit this request and the information provided is accurate.
+      - I do not have signatory authority and am submitting on behalf of someone who does.
+      required: true

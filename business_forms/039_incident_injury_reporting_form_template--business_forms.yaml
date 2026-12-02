@@ -1,100 +1,101 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: incident_injury_reporting_form_template
+    title: Workplace Incident and Injury Report Form
     pages:
     - id: 1
-      name: accident
-      label: accident
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: incident_date
-      label: incident_date
-      hint: null
+      name: report_date
+      label: Report Date
+      hint: Date you are completing this report.
       type: date
       options: []
-      required: false
+      required: true
+    - id: 2
+      name: incident_date
+      label: Incident Date
+      hint: Date the incident occurred.
+      type: date
+      options: []
+      required: true
     - id: 3
       name: incident_time
-      label: incident_time
-      hint: null
+      label: Incident Time
+      hint: Approximate time the incident occurred.
       type: time
       options: []
       required: false
     - id: 4
       name: location
-      label: location
-      hint: null
+      label: Location of Incident
+      hint: Building, floor, room, or outdoor area where it happened.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: incident_details
-      label: incident_details
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: incident_type
+      label: Type of Incident
+      hint: Select the category that best describes what happened.
+      type: select_one
+      options:
+      - Injury to person
+      - Near miss with no injury
+      - Property damage
+      - Environmental or chemical exposure
+      - Other
+      required: true
     - id: 6
-      name: injured_person
-      label: injured_person
-      hint: null
+      name: incident_description
+      label: Description of What Happened
+      hint: Describe what happened, in order, including any equipment or materials involved.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
-      name: witness
-      label: witness
-      hint: null
+      name: injured_person_name
+      label: Name of Injured Person
+      hint: Full name of the person injured, or enter N/A if no injury.
       type: text
       options: []
       required: false
     - id: 8
-      name: reporting_officer
-      label: reporting_officer
-      hint: null
+      name: injury_description
+      label: Nature and Extent of Injury
+      hint: Describe the injury and the body part affected, or enter None.
       type: text
       options: []
       required: false
     - id: 9
-      name: employer
-      label: employer
-      hint: null
+      name: treatment_provided
+      label: First Aid or Medical Treatment Provided
+      hint: What care was given and by whom.
       type: text
       options: []
       required: false
     - id: 10
-      name: supervisor
-      label: supervisor
-      hint: null
+      name: witnesses
+      label: Witnesses
+      hint: Names and contact details of anyone who saw the incident.
       type: text
       options: []
       required: false
     - id: 11
-      name: witness_details
-      label: witness_details
-      hint: null
+      name: reported_by_name
+      label: Reported By
+      hint: Your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 12
-      name: reporting_officer_comments
-      label: reporting_officer_comments
-      hint: null
+      name: supervisor_name
+      label: Supervisor or Manager Notified
+      hint: Name of the supervisor or manager who was informed.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: corrective_action
+      label: Immediate Corrective Action Taken
+      hint: What was done right after the incident to make the area safe.
       type: text
       options: []
       required: false

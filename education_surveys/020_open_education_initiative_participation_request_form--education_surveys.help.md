@@ -1,34 +1,56 @@
-# open_education_initiative_participation_request_form - Help Guide
+# Open Education Initiative Participation Request - Help Guide
 
 ## Purpose
-This form is designed to collect information from individuals interested in participating in the open education initiative. It helps the program team understand who is interested in participating and how they can be contacted.
+
+This form tells the Open Education Initiative team that you want to join and how you would like to help. The program uses your answers to connect you with the right workstream, whether that is creating course content, reviewing open materials, translating resources, or testing resources in your own class. It also collects your contact details, education levels covered, and availability.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
 
-1. Fill out the form with your true and correct information.
-2. Make sure to provide your username and email address correctly.
-3. Select the correct participation method and education level that apply to you.
-4. If you have selected "Other" for the participation method, please provide more information in the "participation_education_level_other" field.
-5. You can leave the "comments" field blank if you do not have any additional comments or questions.
-6. Fill out the "name" field with your real name.
-7. Enter a valid email address in the "email" field.
-8. Enter your phone number in the "phone" field.
-9. If you are affiliated with an institution, you can provide it in the "institution" field.
-10. If you have any additional comments or questions, please use the "question_1", "question_2", and "question_3" fields.
+Fill this form in once, using the name and email you want the initiative to reach you through.
+
+1. Read the short **Introduction** note, then enter your **full name** and **email address**.
+2. Add an optional **phone number** and your **school or organization** if you belong to one.
+3. In **How Do You Want to Participate**, choose the role you want to take.
+4. In **Education Level Covered**, pick the levels your contribution is aimed at, and use **Other Level Covered** if your audience differs.
+5. Share any **prior open education experience** and a note about your **motivation** for joining.
+6. Pick an **availability** that matches how often you expect to contribute.
+7. Add any **additional comments** and submit.
 
 ## Field-by-Field Explanation
 
-* **username** (text, required): Enter your username, which will be used to identify you in the initiative.
-* **email** (email, required): Enter your email address, which will be used to contact you about the initiative.
-* **participation_method** (select_one, required): Select how you would like to participate in the initiative (Yes/No).
-* **participation_education_level** (select_multiple, required): Select the education level(s) you are interested in (High/Low).
-* **participation_education_level_other** (text, optional): If you selected "Other" for the participation method, provide more information about your education level.
-* **comments** (note, optional): Add any additional comments or questions you have.
-* **name** (text, required): Enter your real name.
-* **email** (email, required): Enter your email address again for verification purposes.
-* **phone** (text, required): Enter your phone number.
-* **institution** (text, optional): If you are affiliated with an institution, enter it here.
-* **question_1**, **question_2**, **question_3** (text, optional): Add any additional comments or questions you have.
+### Full Name (`user\_name`):
+Your first and last name so the team can address you properly.
 
-Note: The form is designed to be completed by one person at a time. Please do not fill out the form multiple times.
+### Email Address (`email`):
+Where the initiative sends confirmation and next steps.
+
+### Phone Number (`phone`):
+An optional contact number if email needs a follow-up.
+
+### School or Organization (`institution`):
+Your institution, if your participation is through one.
+
+### How Do You Want to Participate? (`participation\_method`):
+The role you want to take, such as contributing, reviewing, translating, or evaluating materials.
+
+### Education Level Covered (`education\_level`):
+Select every level your contribution is aimed at.
+
+### Other Education Level (`education\_level\_other`):
+Describe an audience not in the list above.
+
+### Prior Open Education Experience (`prior\_experience`):
+Your background with open licenses, remixing, or open courseware.
+
+### Motivation (`motivation`):
+Why you want to join the initiative.
+
+### Availability (`availability`):
+How often you can realistically contribute.
+
+### Additional Comments (`comments`):
+Anything else the initiative team should know about your interest.
+
+## Before publishing
+
+This form shares personal contact details, so confirm the email and phone requests are copied to a monitored inbox and that the collected data has the correct retention and privacy settings. Make sure the role options and level choices match what the initiative actually offers, and remove any open workstream that is not active anymore. If the form stays live for a long intake, add an expected response time at the top so participants know when to hear back. Do not promise a selection, stipend, or specific assignment unless the team can guarantee that outcome.

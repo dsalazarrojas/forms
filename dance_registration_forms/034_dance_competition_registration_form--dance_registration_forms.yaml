@@ -4,72 +4,77 @@ inputSchema:
     title: Dance Competition Registration Form
     pages:
     - id: 1
-      name: competition_details
-      label: dance_competition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: dancer_details
-      label: dancer_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: performance_details
-      label: performance_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: payment_details
-      label: payment_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: contact_details
-      label: contact_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: submit
-      label: submit
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: notes
-      label: notes
-      hint: null
+      name: section_entry_info
+      label: Competition Details
+      hint: Tell us which competition you're entering.
       type: note
       options: []
       required: false
-    - id: 8
-      name: email
-      label: email
-      hint: null
-      type: email
+    - id: 2
+      name: competition_name
+      label: Competition Name
+      hint: The name of the competition or event.
+      type: text
+      options: []
+      required: true
+    - id: 3
+      name: competition_type
+      label: Competition Level
+      hint: The level of this competition.
+      type: select_one
+      options:
+      - Local
+      - Regional
+      - National
+      - International
+      required: true
+    - id: 4
+      name: section_dancer
+      label: Dancer or Group Information
+      hint: Who is competing in this entry.
+      type: note
       options: []
       required: false
-    - id: 9
-      name: phone
-      label: phone
-      hint: null
+    - id: 5
+      name: entry_type
+      label: Entry Type
+      hint: The type of entry you are registering.
+      type: select_one
+      options:
+      - Solo
+      - Duet
+      - Group
+      required: true
+    - id: 6
+      name: dancer_name
+      label: Dancer Name
+      hint: The competing dancer's full name. For groups, the lead dancer or captain.
+      type: text
+      options: []
+      required: true
+    - id: 7
+      name: group_name
+      label: Group or Studio Name
+      hint: The group, team, or studio name for group entries.
       type: text
       options: []
       required: false
-    - id: 10
+    - id: 8
+      name: age_group
+      label: Age Group
+      hint: The age group this entry competes in.
+      type: select_one
+      options:
+      - Under 8
+      - Ages 8-10
+      - Ages 11-13
+      - Ages 14-16
+      - Ages 17 and Over
+      required: true
+    - id: 9
       name: dance_style
-      label: dance style
-      hint: null
+      label: Dance Style
+      hint: The style of the routine.
       type: select_one
       options:
       - Ballet
@@ -77,132 +82,122 @@ inputSchema:
       - Hip Hop
       - Tap
       - Ballroom
+      - Jazz
+      - Lyrical
       - Other
-      required: false
-    - id: 11
-      name: age_group
-      label: age_group
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-      - '6'
-      - '7'
-      - '8'
-      - '9'
-      - '10'
-      - '11'
-      - '12'
-      - '13'
-      - '14'
-      - '15'
-      required: false
-    - id: 12
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 13
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 14
-      name: performance_name
-      label: performance name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: competition_type
-      label: competition type
-      hint: null
-      type: select_one
-      options:
-      - Local
-      - Regional
-      - National
-      required: false
-    - id: 16
-      name: dancer_name
-      label: dancer name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
+      required: true
+    - id: 10
       name: competition_level
-      label: competition level
-      hint: null
+      label: Skill Level
+      hint: The skill level you are registering for.
       type: select_one
       options:
       - Beginner
       - Intermediate
       - Advanced
       - Professional
+      required: true
+    - id: 11
+      name: section_performance
+      label: Performance Details
+      hint: About the routine itself.
+      type: note
+      options: []
       required: false
-    - id: 18
-      name: group_name
-      label: group name
-      hint: null
+    - id: 12
+      name: performance_name
+      label: Routine Title
+      hint: The title of the routine being performed.
+      type: text
+      options: []
+      required: true
+    - id: 13
+      name: performance_length
+      label: Routine Length
+      hint: Routine length in minutes, if known.
+      type: number
+      options: []
+      required: false
+    - id: 14
+      name: performance_notes
+      label: Performance Notes
+      hint: Music, prop, or staging details the organizers should know.
       type: text
       options: []
       required: false
-    - id: 19
-      name: group_description
-      label: group description
-      hint: null
-      type: text
+    - id: 15
+      name: section_contact
+      label: Contact Information
+      hint: Who we'll contact about this entry.
+      type: note
       options: []
       required: false
-    - id: 20
+    - id: 16
       name: contact_first_name
-      label: contact first name
-      hint: null
+      label: Contact First Name
+      hint: First name of the person responsible for this entry.
       type: text
+      options: []
+      required: true
+    - id: 17
+      name: contact_last_name
+      label: Contact Last Name
+      hint: Last name of the person responsible for this entry.
+      type: text
+      options: []
+      required: true
+    - id: 18
+      name: contact_phone
+      label: Contact Phone
+      hint: Phone number where we can reach you.
+      type: text
+      options: []
+      required: true
+    - id: 19
+      name: contact_email
+      label: Contact Email
+      hint: Email address for registration confirmations.
+      type: email
+      options: []
+      required: true
+    - id: 20
+      name: section_payment
+      label: Registration Fee
+      hint: How you'll pay the entry fee.
+      type: note
       options: []
       required: false
     - id: 21
-      name: contact_last_name
-      label: contact last name
-      hint: null
-      type: text
+      name: fee_amount
+      label: Fee Amount
+      hint: The entry fee you were quoted, if applicable.
+      type: number
       options: []
       required: false
     - id: 22
-      name: contact_phone
-      label: contact phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: payment_method
+      label: Payment Method
+      hint: How you'll pay the entry fee.
+      type: select_one
+      options:
+      - Credit Card
+      - Check
+      - Cash at Event
+      - Bank Transfer
+      required: true
     - id: 23
-      name: contact_email
-      label: contact email
-      hint: null
-      type: email
-      options: []
-      required: false
+      name: waiver_acknowledge
+      label: Waiver Acknowledgement
+      hint: I acknowledge the release and waiver requirements for this competition.
+      type: select_one
+      options:
+      - I Acknowledge
+      - I Do Not Acknowledge
+      required: true
     - id: 24
-      name: group_phone
-      label: group phone
-      hint: null
+      name: additional_notes
+      label: Additional Notes
+      hint: Anything else the organizers should know.
       type: text
-      options: []
-      required: false
-    - id: 25
-      name: group_email
-      label: group email
-      hint: null
-      type: email
       options: []
       required: false

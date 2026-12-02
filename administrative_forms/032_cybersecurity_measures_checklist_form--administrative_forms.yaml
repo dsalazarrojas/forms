@@ -1,89 +1,111 @@
 inputSchema:
   type: object
   properties:
-    title: cybersecurity_measures_checklist_form
+    title: Cybersecurity Measures Checklist
     pages:
     - id: 1
       name: organization_name
-      label: organization_name
-      hint: null
+      label: Organization Name
+      hint: Legal name of the organization being assessed.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: measures_used
-      label: security_measures_used
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      - Option 6
-      required: false
+      name: assessment_date
+      label: Assessment Date
+      hint: Date this checklist is being completed.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: controls_used
-      label: security_controls_used
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
-      required: false
+      name: assessed_by
+      label: Assessed By
+      hint: Name and role of the person completing this checklist.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: access_controls
-      label: access_controls
-      hint: null
+      name: security_measures
+      label: Security Measures in Place
+      hint: Check all measures currently implemented.
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+      - Firewall and network segmentation
+      - Endpoint antivirus or EDR
+      - Email filtering and phishing protection
+      - Encryption for data at rest and in transit
+      - Regular backups and tested restores
+      - Vulnerability scanning and patching
       required: false
     - id: 5
-      name: incident_response
-      label: incident_response
-      hint: null
-      type: select_one
+      name: access_controls
+      label: Access Controls
+      hint: Check all access controls currently enforced.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
+      - Multi-factor authentication
+      - Role-based access control
+      - Least-privilege enforcement
+      - Password policy and manager
+      - Regular access reviews
       required: false
     - id: 6
-      name: risk_assessment
-      label: risk_assessment
-      hint: null
-      type: select_one
+      name: monitoring_detection
+      label: Monitoring and Detection
+      hint: Check all monitoring capabilities in use.
+      type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Centralized logging (SIEM)
+      - Intrusion detection or prevention
+      - 24/7 monitoring or SOC coverage
+      - Alerting for anomalous activity
+      - Quarterly log reviews
       required: false
     - id: 7
-      name: monitoring
-      label: monitoring
-      hint: null
+      name: incident_response_plan
+      label: Incident Response Plan Status
+      hint: Select the status of your incident response planning.
+      type: select_one
+      options:
+      - Documented and tested within 12 months
+      - Documented but not tested
+      - In development
+      - No formal plan
+      required: true
+    - id: 8
+      name: risk_assessment_frequency
+      label: Risk Assessment Frequency
+      hint: How often formal risk assessments are conducted.
+      type: select_one
+      options:
+      - Continuous
+      - Annually
+      - Every 2 years
+      - Ad hoc or never
+      required: true
+    - id: 9
+      name: training_programs
+      label: Security Training Programs
+      hint: Check all training offered to staff in the last 12 months.
+      type: select_multiple
+      options:
+      - Phishing awareness training
+      - General security awareness
+      - Role-specific secure development training
+      - Incident reporting training
+      - Compliance and privacy training
+      required: false
+    - id: 10
+      name: gaps_identified
+      label: Gaps or Priorities Identified
+      hint: Summarize top gaps or improvement priorities from this review.
       type: text
       options: []
       required: false
-    - id: 8
-      name: training
-      label: training_programs
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      - Option 4
-      - Option 5
+    - id: 11
+      name: next_review_date
+      label: Next Review Date
+      hint: When this checklist should be reviewed again.
+      type: date
+      options: []
       required: false

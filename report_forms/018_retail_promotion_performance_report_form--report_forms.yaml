@@ -1,115 +1,121 @@
 inputSchema:
   type: object
   properties:
-    title: ประก Retail Promotion Performance Report Form
+    title: Retail Promotion Performance Report
     pages:
     - id: 1
-      name: form_title
-      label: form_title
-      hint: null
+      name: report_title
+      label: Report Title
+      hint: A short name for this report, such as the campaign name and the period it covers.
       type: text
       options: []
       required: true
     - id: 2
-      name: campaign_start
-      label: Campaign Start
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: campaign_end
-      label: Campaign End
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
       name: campaign_name
       label: Campaign Name
-      hint: null
+      hint: Name of the retail promotion this report covers.
       type: text
       options: []
-      required: false
-    - id: 5
+      required: true
+    - id: 3
       name: campaign_type
       label: Campaign Type
-      hint: null
+      hint: The kind of promotion you are reporting on.
       type: select_one
       options:
-      - option 1
-      - option 2
-      - option 3
-      - option 4
-      required: false
+      - Discount
+      - Bundle or multi-buy
+      - Loyalty reward
+      - Clearance or seasonal
+      required: true
+    - id: 4
+      name: campaign_start
+      label: Campaign Start Date
+      hint: First day the promotion was live.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: campaign_end
+      label: Campaign End Date
+      hint: Last day the promotion was live.
+      type: date
+      options: []
+      required: true
     - id: 6
-      name: product_name_goals
-      label: Product Name Goals
-      hint: null
+      name: campaign_location
+      label: Campaign Location
+      hint: Store, region, or online storefront where the promotion ran.
       type: text
       options: []
-      required: false
+      required: true
     - id: 7
       name: target_audience
       label: Target Audience
-      hint: null
+      hint: Who the promotion was aimed at, such as a customer segment or membership tier.
       type: text
       options: []
       required: false
     - id: 8
-      name: campaign_location
-      label: Campaign Location
-      hint: null
+      name: campaign_budget
+      label: Campaign Budget
+      hint: Total budget allocated to this promotion, in your local currency.
+      type: number
+      options: []
+      required: true
+    - id: 9
+      name: campaign_media_channels
+      label: Media Channels
+      hint: Where the promotion was advertised (select all that apply).
+      type: select_multiple
+      options:
+      - Social media
+      - Email
+      - Print
+      - In-store signage
+      - TV or radio
+      - Paid search
+      required: false
+    - id: 10
+      name: promotion_channels
+      label: Promotion Mechanics
+      hint: How the offer was applied at the point of purchase (select all that apply).
+      type: select_multiple
+      options:
+      - Price reduction
+      - Buy-one-get-one
+      - Free sample or trial
+      - Point-of-purchase display
+      required: false
+    - id: 11
+      name: promotion_message
+      label: Promotion Message
+      hint: The headline offer or call to action shown to customers.
       type: text
       options: []
       required: false
-    - id: 9
-      name: campaign_budget
-      label: Campaign Budget
-      hint: null
+    - id: 12
+      name: sales_growth
+      label: Sales Growth (%)
+      hint: Estimated percent change in sales during the campaign compared with a similar period before it.
       type: number
       options: []
       required: false
-    - id: 10
-      name: campaign_media_channels
-      label: Campaign Media Channels
-      hint: null
-      type: select_multiple
-      options:
-      - option 5
-      - option 6
-      - option 7
-      - option 8
-      required: false
-    - id: 11
-      name: product_promotion_channels
-      label: Product Promotion Channels
-      hint: null
-      type: select_multiple
-      options:
-      - option 9
-      - option 10
-      - option 11
-      - option 12
-      required: false
-    - id: 12
-      name: promotion_message
-      label: Promotion Message
-      hint: null
-      type: note
-      options: []
-      required: false
     - id: 13
-      name: additional_info
-      label: Additional Info
-      hint: null
-      type: text
-      options: []
-      required: true
+      name: goal_achievement
+      label: Goal Achievement
+      hint: How the campaign performed against its stated goals.
+      type: select_one
+      options:
+      - On track or exceeded
+      - Partially met
+      - Not met
+      - Too early to tell
+      required: false
     - id: 14
       name: notes
       label: Notes
-      hint: null
+      hint: Anything else worth capturing for the post-campaign review.
       type: text
       options: []
       required: false

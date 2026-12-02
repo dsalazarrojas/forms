@@ -1,45 +1,30 @@
-# cost_audit_support_request_form - Help Guide
+# Cost Audit Support Request Form - Help Guide
 ## Purpose
-The cost audit support request form is used to request support for the cost audit process. It helps gather necessary information from users who need assistance with cost classification or tracking.
+This form collects requests for help with cost auditing and cost-related support. Accounting, finance, and operations staff use it to ask for a cost audit review, clarify how costs are classified, or get help reconciling budgets. It gathers the requester's contact details, the cost categories involved, an estimated cost amount, and the period to be reviewed so the team can scope and respond.
 
 ## How To Complete This Form
-To complete this form:
-
-1. Select the type of request you are submitting (cost audit or support request).
-2. Enter your organization's name.
-3. Choose the relevant cost category (category a, b, or c).
-4. Provide an estimate of the cost involved.
-5. Enter your email address and phone number so we can contact you.
-6. Optionally, add any additional notes.
-7. Click the "submit" button to complete the form.
+1. Select the type of request you are submitting.
+2. Enter your organization name and your own contact details.
+3. Select the cost categories your request relates to.
+4. Enter your best estimate of the cost amount involved.
+5. Provide the start and end dates of the period the request covers, if known.
+6. Describe your request and choose how you would like us to follow up.
+7. Submit the form.
 
 ## Field-by-Field Explanation
 
-* **request_type** (select one): This field allows you to select the type of request you are submitting. Choose "cost audit" if you need help with cost classification, or choose "support request" if you need assistance with any other cost-related issue.
-* **organization_name** (text): Enter your organization's name here. This will help us understand which department or team the request is related to.
-* **cost_category** (select multiple): Choose the relevant cost category (category a, b, or c) that aligns with your request.
-* **cost_estimate** (number): Provide an estimate of the cost involved in your request.
-* **notes** (note): Add any additional notes or comments about your request.
-* **email** (email): Enter your email address so we can contact you for further questions or updates.
-* **phone** (text): Enter your phone number so we can contact you for further questions or updates.
-* **submit** (time): Click this button to complete and submit your request.
-* **submitted_by** (text): Enter your name as it will appear on the submitted request.
-* **submitted_at** (date): This field will automatically be populated with the date and time the request was submitted.
-* **submitted_via** (text): This field will automatically be populated with the method you used to submit the request.
-* **submitted_by_user** (text): Enter your name as it will appear on the submitted request.
-* **submitted_by_title** (text): Enter your job title or position as it will appear on the submitted request.
-* **submitted_by_department** (text): Enter your department or team as it will appear on the submitted request.
-* **submitted_by_phone** (text): Enter your phone number as it will appear on the submitted request.
-* **submitted_by_email** (email): Enter your email address as it will appear on the submitted request.
-* **submitted_by_notes** (note): Add any additional notes or comments that will appear on the submitted request.
-* **submitted_by_phone_1** (text): This field is a duplicate of the "phone" field and should be avoided.
-* **submitted_by_email_1** (email): This field is a duplicate of the "email" field and should be avoided.
-* **submitted_by_notes_1** (note): This field is a duplicate of the "notes" field and should be avoided.
-* **submitted_by_phone_2** (text): This field is a duplicate of the "phone" field and should be avoided.
-* **submitted_by_email_2** (email): This field is a duplicate of the "email" field and should be avoided.
-* **submitted_by_notes_2** (note): This field is a duplicate of the "notes" field and should be avoided.
-* **submitted_by_phone_3** (text): This field is a duplicate of the "phone" field and should be avoided.
-* **submitted_by_email_3** (email): This field is a duplicate of the "email" field and should be avoided.
-* **submitted_by_notes_3** (note): This field is a duplicate of the "notes" field and should be avoided.
+* **Request Type** (select one): Choose "Cost audit" if you need a review of costs or cost classifications, "Support request" for other cost-related help, or "Other" if neither fits.
+* **Organization Name** (text): Enter the full name of your organization or the entity the request belongs to.
+* **Your Name** (text): Enter your full name so the team knows who to contact.
+* **Your Email** (email): We will use this address to follow up about your request.
+* **Your Phone** (text): Optional. Add a phone number only if you would like to be reached by phone.
+* **Cost Categories Involved** (select multiple): Select every cost category the request relates to, such as labor, materials, equipment, or travel and expense.
+* **Estimated Cost Amount** (number): Enter your best estimate of the cost or budget amount involved in your request.
+* **Audit Period Start Date** (date): Optional. The first day of the period the request covers.
+* **Audit Period End Date** (date): Optional. The last day of the period the request covers.
+* **Describe Your Request** (text): Explain what you need help with and any context that would help the team assist you.
+* **Preferred Contact Method** (select one): Choose whether you would prefer to be contacted by email or phone.
+* **Additional Notes** (note): Optional. Add anything else the team should know about your request.
 
-Please note that some of the fields at the end of the form are duplicates and should be avoided.
+## Before publishing
+This form captures financial estimates and requester contact information, so restrict access to the finance or audit staff who will act on it and avoid publishing submissions where they can be viewed by the whole organization. Cost estimates here are informal planning figures, not audited financial statements, and the form does not substitute for a formal audit engagement or regulatory filing. Decide in advance who will respond to each request and how long a response typically takes, since completing the form does not guarantee a specific turnaround time. Review submitted data periodically to make sure cost classifications stay consistent with your current chart of accounts.

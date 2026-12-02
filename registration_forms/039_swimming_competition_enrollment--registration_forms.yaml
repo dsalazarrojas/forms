@@ -4,179 +4,95 @@ inputSchema:
     title: Swimming Competition Enrollment
     pages:
     - id: 1
-      name: first_name
-      label: First Name
-      hint: null
+      name: swimmer_first_name
+      label: What is the swimmer's first name?
+      hint: Enter the first name as it appears on the swimmer's registration documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: last_name
-      label: Last Name
-      hint: null
+      name: swimmer_last_name
+      label: What is the swimmer's last name?
+      hint: Enter the last name as it appears on the swimmer's registration documents.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: school_name
-      label: School Name
-      hint: null
-      type: text
+      name: swimmer_age
+      label: What is the swimmer's age?
+      hint: Enter the age the swimmer will be on the day of the competition.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 4
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
+      name: school_or_team
+      label: What school or club does the swimmer represent?
+      hint: The name of the school, team, or club entered on the heat sheets.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: events_entered
+      label: Which events is the swimmer entering?
+      hint: Select every event the swimmer will compete in.
+      type: select_multiple
+      options:
+      - 50m Freestyle
+      - 100m Freestyle
+      - 200m Freestyle
+      - 50m Backstroke
+      - 100m Backstroke
+      - 50m Breaststroke
+      - 100m Breaststroke
+      - 50m Butterfly
+      - 100m Butterfly
+      - 200m Individual Medley
+      - Relay
+      required: true
     - id: 6
-      name: event_name
-      label: Event Name
-      hint: null
-      type: text
-      options: []
+      name: experience_level
+      label: What is the swimmer's experience level?
+      hint: Helps officials place swimmers in the right heats.
+      type: select_one
+      options:
+      - Novice
+      - Intermediate
+      - Advanced
       required: false
     - id: 7
-      name: date
-      label: Date
-      hint: null
-      type: date
+      name: emergency_contact_name
+      label: Who should we contact in an emergency?
+      hint: Enter the name of the person to reach during the meet.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: start_time
-      label: Start Time
-      hint: null
-      type: time
+      name: emergency_contact_phone
+      label: What is the emergency contact's phone number?
+      hint: Enter a number that will be answered during the competition.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 9
-      name: end_time
-      label: End Time
-      hint: null
-      type: time
+      name: parent_email
+      label: What email should receive the confirmation and schedule?
+      hint: The meet schedule and confirmation will be sent to this address.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 10
-      name: location
-      label: Location
-      hint: null
+      name: medical_notes
+      label: Any medical conditions or allergies officials should know about?
+      hint: For example, asthma or allergies. Only share what you are comfortable having meet officials know.
       type: text
       options: []
       required: false
     - id: 11
-      name: competition_type
-      label: Type of Competition
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: number_of_participants
-      label: Number of Participants
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 13
-      name: event_description
-      label: Event Description
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: rules
-      label: Rules
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: event_website
-      label: Event Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: event_facebook
-      label: Event Facebook
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: event_twitter
-      label: Event Twitter
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: event_instagram
-      label: Event Instagram
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: event_linkedin
-      label: Event LinkedIn
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: event_youtube
-      label: Event YouTube
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: event_other
-      label: Other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: Submit
-      hint: null
+      name: waiver_confirmation
+      label: Has the liability waiver been reviewed and signed?
+      hint: Check the meet registration rules to see how the waiver must be handled.
       type: select_one
       options:
-      - Swimming Competition
-      - Other
-      required: false
+      - Yes, signed online
+      - Yes, will sign at check-in
+      required: true

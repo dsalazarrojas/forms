@@ -1,72 +1,84 @@
-# AI-Generated Form
-# Not affiliated with, endorsed by, or derived from any form platform
-# This form was created by AI using only public survey topic metadata
-# (title + industry/category) as inspiration. It is an original adaptation
-# and does not copy, extract, or use proprietary content from Jotform,
-# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
-# form creation, data collection, or survey platform.
-# Released under CC BY 4.0. You are free to use, modify, and even sell
-# forms derived from it - just give credit.
-# Contact: form@gic.mx
-
 inputSchema:
   type: object
   properties:
-    title: head_spa_intake_form
+    title: Head Spa Intake Form
     pages:
     - id: 1
-      name: client_details
-      label: client_details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Enter your full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: appointment_preferences
-      label: appointment_preferences
-      hint: null
-      type: text
+      name: email_address
+      label: Email Address
+      hint: Enter your email for appointment confirmation and follow-up.
+      type: email
       options: []
-      required: false
+      required: true
     - id: 3
-      name: head_spas_preferences
-      label: head_spas_preferences
-      hint: null
+      name: phone_number
+      label: Phone Number
+      hint: Enter your phone number in case we need to confirm or adjust your appointment.
       type: text
       options: []
       required: false
     - id: 4
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 5
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: date
-      label: date
-      hint: null
+      name: preferred_date
+      label: Preferred Date
+      hint: Select the date you would like for your head spa appointment.
       type: date
       options: []
-      required: false
-    - id: 7
-      name: time
-      label: time
-      hint: null
+      required: true
+    - id: 5
+      name: preferred_time
+      label: Preferred Time
+      hint: Select your preferred time for the appointment.
       type: time
       options: []
       required: false
+    - id: 6
+      name: scalp_concerns
+      label: Scalp or Hair Concerns
+      hint: Select any concerns you would like the treatment to address.
+      type: select_multiple
+      options:
+      - Dryness or flaking
+      - Oiliness
+      - Sensitivity or itching
+      - Hair thinning or shedding
+      - Product buildup
+      - No specific concern
+      required: false
+    - id: 7
+      name: allergies_or_sensitivities
+      label: Allergies or Sensitivities
+      hint: List any allergies to fragrances, oils, or hair products, or write None.
+      type: text
+      options: []
+      required: false
     - id: 8
-      name: note
-      label: note
-      hint: null
+      name: previous_head_spa_experience
+      label: Have You Had a Head Spa Treatment Before?
+      hint: Select the option that best describes your experience.
+      type: select_one
+      options:
+      - First time
+      - Yes, occasionally
+      - Yes, regularly
+      required: false
+    - id: 9
+      name: treatment_preferences
+      label: Treatment Preferences
+      hint: Share any preferences for pressure, scents, or areas you would like the therapist to focus on.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: additional_notes
+      label: Additional Notes
+      hint: Add anything else you would like your therapist to know before the visit.
       type: text
       options: []
       required: false

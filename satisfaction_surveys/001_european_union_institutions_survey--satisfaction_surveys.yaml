@@ -1,20 +1,20 @@
 inputSchema:
   type: object
   properties:
-    title: european_union_institutions_survey
+    title: European Union Institutions Survey
     pages:
     - id: 1
       name: general_feedback
       label: General feedback
-      hint: null
+      hint: Share any general feedback about working with EU institutions.
       type: text
       options: []
       required: false
     - id: 2
-      name: eubodies
-      label: EU Bodies
-      hint: Please select all the European Union bodies you work with
-      type: select_one
+      name: eu_bodies
+      label: EU bodies you work with
+      hint: Select all the EU institutions or bodies you currently work with.
+      type: select_multiple
       options:
       - Agricultural Committee
       - European Council
@@ -26,9 +26,9 @@ inputSchema:
       required: true
     - id: 3
       name: satisfaction_level
-      label: Satisfaction level
-      hint: null
-      type: select_multiple
+      label: Overall satisfaction
+      hint: How satisfied are you overall with the EU institutions you work with?
+      type: select_one
       options:
       - Very dissatisfied
       - Dissatisfied
@@ -39,158 +39,87 @@ inputSchema:
     - id: 4
       name: frequency_of_contact
       label: Frequency of contact
-      hint: null
-      type: number
-      options: []
-      required: false
+      hint: How often do you interact with these institutions?
+      type: select_one
+      options:
+      - Less than once a month
+      - About once a month
+      - Weekly
+      - Daily
+      required: true
     - id: 5
-      name: email
-      label: Email
-      hint: null
-      type: email
+      name: name
+      label: Your name
+      hint: So we know who is providing feedback.
+      type: text
       options: []
       required: true
     - id: 6
-      name: phone
-      label: Phone
-      hint: null
+      name: email
+      label: Email
+      hint: In case we need to follow up on your feedback.
+      type: email
+      options: []
+      required: true
+    - id: 7
+      name: institution
+      label: Institution
+      hint: The institution you represent.
       type: text
       options: []
-      required: false
-    - id: 7
-      name: comments
-      label: Comments
-      hint: null
-      type: note
-      options: []
-      required: false
+      required: true
     - id: 8
-      name: additional_comments
-      label: Additional comments
-      hint: null
+      name: department
+      label: Department
+      hint: Your department within the institution, if relevant.
       type: text
       options: []
       required: false
     - id: 9
-      name: name
-      label: Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 10
-      name: institution
-      label: Institution
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 11
-      name: department
-      label: Department
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 12
       name: position
       label: Position
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: contact_name
-      label: Contact Name
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 15
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 16
-      name: institution_address
-      label: Institution Address
-      hint: null
+      hint: Your role at the institution.
       type: text
       options: []
       required: false
-    - id: 17
-      name: department_address
-      label: Department Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: contact_address
-      label: Contact Address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 21
+    - id: 10
       name: institution_type
       label: Institution type
-      hint: null
-      type: select_multiple
+      hint: Which best describes your institution?
+      type: select_one
       options:
       - European Institution
       - International Organisation
+      - National government body
+      - Other
       required: true
-    - id: 22
+    - id: 11
       name: institution_size
       label: Institution size
-      hint: What type of institution are you representing?
+      hint: Approximate number of staff at your institution.
       type: select_one
       options:
-      - Small (less than 50 employees
-      - Medium (50-200 employees
-      - Large (more than 200 employees
+      - Small (fewer than 50 staff)
+      - Medium (50 to 200 staff)
+      - Large (more than 200 staff)
       - Other
       required: true
-    - id: 23
+    - id: 12
       name: region
       label: Region
-      hint: null
-      type: select_multiple
+      hint: The region your institution is based in.
+      type: select_one
       options:
-      - North
-      - South
-      - East
-      - West
+      - Northern Europe
+      - Western Europe
+      - Southern Europe
+      - Eastern Europe
       - Other
       required: true
-    - id: 24
-      name: language
-      label: Language
-      hint: null
+    - id: 13
+      name: languages_used
+      label: Languages used
+      hint: Select the languages you use when working with EU institutions.
       type: select_multiple
       options:
       - English
@@ -199,10 +128,17 @@ inputSchema:
       - Italian
       - Other
       required: true
-    - id: 25
+    - id: 14
+      name: date_completed
+      label: Date completed
+      hint: The date you are completing this survey.
+      type: date
+      options: []
+      required: false
+    - id: 15
       name: comments
-      label: Comments
-      hint: null
+      label: Additional comments
+      hint: Anything else you would like to add about your experience.
       type: note
       options: []
       required: false

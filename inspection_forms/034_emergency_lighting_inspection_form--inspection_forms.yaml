@@ -1,218 +1,150 @@
 inputSchema:
   type: object
   properties:
-    title: emergency_lighting_inspection_form
+    title: Emergency Lighting Inspection
     pages:
     - id: 1
-      name: emergency_lighting_inspection_form
-      label: emergency_lighting_inspection_form
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: facility_name
+      label: Facility Name
+      hint: The name of the building or facility being inspected.
+      type: text
+      options: []
+      required: true
     - id: 2
-      name: emergency_lighting_type
-      label: emergency_lighting_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: inspection_date
+      label: Inspection Date
+      hint: The date this inspection was carried out.
+      type: date
+      options: []
+      required: true
     - id: 3
-      name: installed_lighting_systems
-      label: installed_lighting_systems
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: inspector_name
+      label: Inspector Name
+      hint: The name of the person who performed the inspection.
+      type: text
+      options: []
+      required: true
     - id: 4
-      name: emergency_lighting_systems
-      label: emergency_lighting_systems
-      hint: null
+      name: emergency_lighting_type
+      label: Emergency Lighting Types Present
+      hint: Select every type of emergency lighting found in the facility.
       type: select_multiple
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Self-contained exit lights
+      - Central battery system
+      - Generator-backed lighting
+      - Remote-headed emergency lights
+      - Twin-spot emergency fittings
+      required: true
     - id: 5
-      name: installed_lighting_systems_1
-      label: installed_lighting_systems_1
-      hint: null
-      type: select_multiple
+      name: emergency_lighting_visual_check
+      label: Visual Condition Check
+      hint: Overall condition of the units, such as damage, loose fixings, or heavy dirt.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Pass
+      - Fail
+      - Needs attention
+      required: true
     - id: 6
-      name: emergency_exit_paths
-      label: emergency_exit_paths
-      hint: null
+      name: exit_signs_illumination
+      label: Exit Signs Illuminate Correctly
+      hint: Whether the exit signs light up correctly and are visible along the escape routes.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Pass
+      - Fail
+      - Needs attention
+      required: true
     - id: 7
-      name: emergency_exit_paths_1
-      label: emergency_exit_paths_1
-      hint: null
+      name: emergency_lights_illumination
+      label: Emergency Lights Illuminate Correctly
+      hint: Whether the emergency luminaires come on and light the escape routes when tested.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Pass
+      - Fail
+      - Needs attention
+      required: true
     - id: 8
-      name: emergency_exit_paths_2
-      label: emergency_exit_paths_2
-      hint: null
+      name: battery_condition
+      label: Battery Condition
+      hint: Whether the batteries hold charge and the units stay lit for the full test duration.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Pass
+      - Fail
+      - Needs attention
+      required: true
     - id: 9
-      name: emergency_exit_paths_3
-      label: emergency_exit_paths_3
-      hint: null
+      name: charger_indicator_light
+      label: Charger Indicator Light Functioning
+      hint: Whether each unit's charger indicator shows the correct state. Choose Not applicable if the system has no indicator.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Pass
+      - Fail
+      - Needs attention
+      - Not applicable
       required: false
     - id: 10
-      name: emergency_exit_paths_4
-      label: emergency_exit_paths_4
-      hint: null
+      name: exit_paths_clear
+      label: Emergency Exit Paths Clear
+      hint: Whether the escape routes served by the emergency lighting are unobstructed.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Pass
+      - Fail
+      - Needs attention
       required: false
     - id: 11
-      name: exit_signs
-      label: exit_signs
-      hint: null
-      type: select_multiple
+      name: monthly_test_completed
+      label: Monthly Functional Test Completed
+      hint: Whether the routine monthly test of the emergency lighting has been carried out.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 12
-      name: exit_signs_1
-      label: exit_signs_1
-      hint: null
-      type: select_multiple
+      name: annual_duration_test_completed
+      label: Annual Duration Test Completed
+      hint: Whether the full-duration annual test has been carried out by qualified personnel.
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 13
-      name: exit_signs_2
-      label: exit_signs_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: defects_identified
+      label: Defects Identified
+      hint: Describe any defects or failed items found, and their locations.
+      type: text
+      options: []
       required: false
     - id: 14
-      name: emergency_exit_paths_5
-      label: emergency_exit_paths_5
-      hint: null
+      name: corrective_action_required
+      label: Corrective Action Required
+      hint: Whether defects were found that need to be fixed and re-tested.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 15
-      name: electrical_systems
-      label: electrical_systems
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 16
-      name: electrical_systems_1
-      label: electrical_systems_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 17
-      name: electrical_systems_2
-      label: electrical_systems_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 18
-      name: emergency_lighting_inspection_form_1
-      label: emergency_lighting_inspection_form_1
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 19
-      name: inspection_date
-      label: inspection_date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 20
-      name: inspector_comments
-      label: inspector_comments
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
-    - id: 21
       name: inspector_signature
-      label: inspector_signature
-      hint: null
+      label: Inspector Signature
+      hint: Type your full name to confirm this inspection record is accurate and complete.
       type: text
       options: []
-      required: false
-    - id: 22
-      name: emergency_inspection_form_version
-      label: emergency_inspection_form_version
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: form_completed_by
-      label: form_completed_by
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: emergency_inspection_status
-      label: emergency_inspection_status
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: inspection_date
-      label: inspection_date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
+    - id: 16
+      name: inspection_status
+      label: Inspection Result
+      hint: The overall result of this inspection.
+      type: select_one
+      options:
+      - Pass
+      - Pass with conditions
+      - Fail
+      required: true

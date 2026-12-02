@@ -1,59 +1,35 @@
-# staff_longevity_and_attrition_survey - Help Guide
+# Staff Longevity and Attrition Survey
+
 ## Purpose
-This form is designed to collect information on employee satisfaction, retention, and attrition to help the organization improve its workplace policies and practices.
+This survey helps the HR team understand why employees stay, what pushes them toward leaving, and where the day-to-day experience falls short. It collects tenure, satisfaction ratings across job, manager, department, work-life balance, and benefits, plus the factors most often behind turnover. Results are compiled into a summary for leadership and used to prioritize retention initiatives — not to evaluate individuals.
 
 ## How To Complete This Form
-1.  Complete each page thoroughly, answering all required questions.
-2.  Be honest and accurate in your responses, as they will contribute to improving the work environment.
-3.  If a page has multiple questions, answer each one before moving on to the next page.
+1. Answer each question honestly; candid answers are what make the results useful.
+2. Three ratings (manager, department, and work-life balance) are required — everything else is optional.
+3. For "select all that apply" questions, choose every option that fits your experience.
+4. The final question is free text: one concrete suggestion is more useful than a long essay.
 
 ## Field-by-Field Explanation
 
-*  **How Long Employees Stay (page 1)** (`how_long_employees_stay`, `number`, **optional**):
-    Enter the number of years an employee has been with the company.
-*  **Job Satisfaction (page 2)** (`job_satisfaction`, `select_one`, **optional**):
-    Select your level of satisfaction with your current job.
-    *   -   **Satisfied**
-        *   -   A measure of how satisfied you are with your job.
-*  **Reasons for Employees Leaving (page 2)** (`turnover_reasons`, `select_multiple`, **optional**):
-    Check the box(es) that apply to why you're thinking about leaving or have left the company.
-    *   -   **Yes**
-        *   -   You are considering or have considered leaving.
-        *   -   You are not considering leaving.
-*  **Manager Satisfaction (page 4)** (`manager_satisfaction`, `number`, **required**):
-    Enter a value representing your level of satisfaction with your manager.
-*  **Department Satisfaction (page 4)** (`department_satisfaction`, `number`, **required**):
-    Enter a value representing your level of satisfaction with your department.
-*  **Work-Life Balance (page 5)** (`work_life_balance`, `number`, **required**):
-    Enter a value representing your level of satisfaction with your work-life balance.
-*  **Company Culture (page 6)** (`company_culture`, `select_multiple`, **optional**):
-    Check the box(es) that apply to your level of satisfaction with the company culture.
-    *   -   **Yes**
-        *   -   You are satisfied with the company culture.
-        *   -   You are not satisfied with the company culture.
-*  **Communication (page 6)** (`communication`, `select_one`, **optional**):
-    Select your level of satisfaction with communication within the company.
-    *   -   **Yes**
-        *   -   You are satisfied with communication.
-        *   -   You are not satisfied with communication.
-*  **Team Support (page 6)** (`team_support`, `select_multiple`, **optional**):
-    Check the box(es) that apply to your level of satisfaction with your team support.
-    *   -   **Yes**
-        *   -   You are satisfied with team support.
-        *   -   You are not satisfied with team support.
-*  **Benefits (page 7)** (`benefits`, `select_one`, **optional**):
-    Select your level of satisfaction with company benefits.
-    *   -   **Yes**
-        *   -   You are satisfied with benefits.
-        *   -   You are not satisfied with benefits.
-*  **Feedback (page 7)** (`feedback`, `select_multiple`, **optional**):
-    Check the box(es) that apply to your level of satisfaction with feedback opportunities within the company.
-    *   -   **Yes**
-        *   -   You are satisfied with feedback opportunities.
-        *   -   You are not satisfied with feedback opportunities.
-*  **Manager Satisfaction 2 (page 7)** (`manager_satisfaction_2`, `number`, **required**):
-    Enter a value representing your level of satisfaction with your manager 2.
+*  **Years at the organization** (`tenure_years`, `number`, optional): How long you have worked here, in years. Decimals are fine for partial years.
+*  **Job satisfaction** (`job_satisfaction`, `select_one`, optional): Your overall feeling about the job itself, separate from pay or your manager.
+*  **Reasons for considering leaving** (`turnover_reasons`, `select_multiple`, optional): The main factors behind any thought of leaving — select all that apply, or skip if you have never considered it.
+*  **Manager support** (`manager_satisfaction`, `select_one`, **required**): Satisfaction with coaching, recognition, and how your manager handles blockers.
+*  **Department management** (`department_satisfaction`, `select_one`, **required**): Satisfaction with how your department sets priorities and communicates decisions.
+*  **Work-life balance** (`work_life_balance`, `select_one`, **required**): Satisfaction with hours, schedule predictability, and after-hours expectations.
+*  **Culture improvements needed** (`company_culture`, `select_multiple`, optional): The parts of company culture you think need the most work.
+*  **Communication flow** (`communication`, `select_one`, optional): How well important information travels between leadership and staff.
+*  **Team support** (`team_support`, `select_one`, optional): How supported you feel by immediate teammates day to day.
+*  **Benefits satisfaction** (`benefits`, `select_one`, optional): Overall rating of health coverage, leave, and retirement benefits as a package.
+*  **Feedback usefulness** (`feedback`, `select_one`, optional): How useful the performance feedback you receive is, including reviews and one-on-ones.
+*  **One change that would keep you** (`additional_comments`, `text`, optional): The single change that would most encourage you to stay long term.
+
+## Before publishing
+- Decide whether responses are anonymous and state that clearly in your invitation. This form records each submission, so do not promise anonymity unless your form platform is configured to store responses without identifiers.
+- Do not use individual responses for performance evaluations, disciplinary decisions, or staffing actions — doing so undermines trust in future surveys and may create legal exposure under local employment rules.
+- Review the turnover-reason and culture options against your organization's known issues before distributing; edit them so results map to actions leadership can actually take.
+- This survey is an internal listening tool, not a validated research instrument; treat results as directional signals rather than statistically proven findings.
+
 ## Tips
-- Be honest and accurate in your responses.
-- Answer all required questions thoroughly.
-- If a field is not required, answer it only if you feel it's relevant to your experience.
+- If a question does not apply to you, skip it rather than forcing an answer.
+- Required ratings use the same five-point scale throughout, so compare them honestly against each other.

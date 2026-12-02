@@ -4,72 +4,125 @@ inputSchema:
     title: Neighborhood Environmental Quality Survey
     pages:
     - id: 1
-      name: neighborhood_environmental_quality_survey_page_1
-      label: What is your zip code?
-      hint: null
+      name: zip_code
+      label: What Is Your ZIP Code?
+      hint: Enter the ZIP code of your neighborhood so results can be grouped by area.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: neighborhood_environmental_quality_survey_page_2
-      label: What is your name?
-      hint: null
-      type: text
-      options: []
+      name: neighborhood_length
+      label: How Long Have You Lived Here?
+      hint: Select how long you have lived in this neighborhood.
+      type: select_one
+      options:
+      - Less Than 1 Year
+      - 1 to 5 Years
+      - 6 to 10 Years
+      - More Than 10 Years
       required: true
     - id: 3
-      name: neighborhood_environmental_quality_survey_page_2
-      label: What is your email address?
-      hint: null
-      type: email
-      options: []
+      name: air_quality_rating
+      label: How Would You Rate the Air Quality?
+      hint: Select the rating that best matches your experience of the air where you live.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
       required: true
     - id: 4
-      name: neighborhood_environmental_quality_survey_page_2
-      label: What is your phone number?
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: noise_level_rating
+      label: How Would You Rate the Noise Level?
+      hint: Select the rating that best matches the noise in your neighborhood.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
     - id: 5
-      name: neighborhood_environmental_quality_survey_page_2
-      label: When did you move into this neighborhood?
-      hint: null
-      type: date
-      options: []
+      name: green_space_rating
+      label: How Would You Rate Access to Parks and Green Space?
+      hint: Select the rating that best matches the parks and green space available nearby.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
       required: true
     - id: 6
-      name: neighborhood_environmental_quality_survey_page_6
-      label: Have you noticed any problems or concerns with your neighborhood?
-      hint: null
-      type: text
-      options: []
+      name: litter_and_waste_rating
+      label: How Would You Rate the Level of Litter and Waste?
+      hint: Select the rating that best matches how clean your neighborhood looks.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
       required: true
     - id: 7
-      name: neighborhood_environmental_quality_survey_page_7
-      label: What are the problems or concerns you have about your neighborhood?
-      hint: null
-      type: text
-      options: []
+      name: traffic_rating
+      label: How Would You Rate Traffic and Road Safety?
+      hint: Select the rating that best matches traffic conditions and road safety.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
       required: true
     - id: 8
-      name: neighborhood_environmental_quality_survey_page_8
-      label: How many children under the age of 12 live in your house?
-      hint: null
-      type: number
-      options: []
+      name: water_quality_rating
+      label: How Would You Rate the Water Quality?
+      hint: Select the rating that best matches your experience of local water quality.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
       required: true
     - id: 9
-      name: neighborhood_environmental_quality_survey_page_9
-      label: What is the total square footage of your home?
-      hint: null
-      type: number
+      name: overall_environmental_quality
+      label: Overall Environmental Quality of Your Neighborhood
+      hint: Select the rating that best captures the overall environmental quality where you live.
+      type: select_one
+      options:
+      - Excellent
+      - Good
+      - Fair
+      - Poor
+      - Very Poor
+      required: true
+    - id: 10
+      name: biggest_concern
+      label: What Is Your Biggest Environmental Concern?
+      hint: Describe the environmental issue that concerns you most in your neighborhood.
+      type: text
       options: []
       required: false
-    - id: 10
-      name: neighborhood_environmental_quality_survey_page_10
-      label: How many stories are in your house?
-      hint: null
-      type: number
+    - id: 11
+      name: suggested_improvements
+      label: What Would Improve Your Neighborhood?
+      hint: Suggest changes or improvements you would like to see.
+      type: text
+      options: []
+      required: false
+    - id: 12
+      name: contact_email
+      label: Contact Email (Optional)
+      hint: Enter an email if you are willing to be contacted about your responses.
+      type: email
       options: []
       required: false

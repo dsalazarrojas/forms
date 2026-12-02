@@ -12,209 +12,160 @@
 inputSchema:
   type: object
   properties:
-    title: it_infrastructure_audit_verification_form
+    title: IT Infrastructure Audit Verification Form
     pages:
     - id: 1
-      name: it_infrastructure_audit_status
-      label: it_infrastructure_audit_status
-      hint: null
+      name: it_infrastructure_status
+      label: Infrastructure Status Summary
+      hint: Briefly describe the current state of your IT infrastructure.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: servers_used
-      label: servers_used
-      hint: null
+      label: Hosting Environment
+      hint: Select where your systems are hosted.
       type: select_multiple
       options:
       - AWS
       - Azure
       - Google Cloud Platform
       - On-premises
+      - Hybrid
       - Other
-      required: false
+      required: true
     - id: 3
-      name: network_segments
-      label: network_segments
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 4
-      name: firewalls
-      label: firewalls
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
       name: virtualization
-      label: virtualization
-      hint: null
+      label: Virtualization
+      hint: Select how your servers run.
       type: select_one
       options:
       - Virtual
       - Physical
       - No Virtualization
-      required: false
-    - id: 6
-      name: backup
-      label: backup
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: disaster_recovery
-      label: disaster_recovery
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 8
-      name: monitoring
-      label: monitoring
-      hint: null
+      - Mixed
+      required: true
+    - id: 4
+      name: network_segments
+      label: Network Segments
+      hint: Describe how your network is segmented, for example separate zones for web, database, and internal users.
       type: text
       options: []
       required: false
-    - id: 9
-      name: compliance
-      label: compliance
-      hint: null
-      type: select_multiple
-      options:
-      - Compliance 1
-      - Compliance 2
-      - Compliance 3
-      - Compliance 4
-      required: false
-    - id: 10
-      name: remediation
-      label: remediation
-      hint: null
-      type: note
+    - id: 5
+      name: firewalls
+      label: Firewall Protection
+      hint: Describe the firewalls or security appliances protecting the network.
+      type: text
       options: []
       required: false
+    - id: 6
+      name: last_backup_date
+      label: Date of Last Backup
+      hint: The most recent date on which backups were completed.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: backup_frequency
+      label: Backup Frequency
+      hint: How often backups are taken.
+      type: select_one
+      options:
+      - Daily
+      - Weekly
+      - Monthly
+      - No Backups
+      required: true
+    - id: 8
+      name: disaster_recovery
+      label: Disaster Recovery Plan
+      hint: Is a documented disaster recovery plan in place?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - In Development
+      required: true
+    - id: 9
+      name: disaster_recovery_details
+      label: Disaster Recovery Details
+      hint: Briefly describe the recovery plan and the target recovery time.
+      type: text
+      options: []
+      required: false
+    - id: 10
+      name: monitoring
+      label: System Monitoring
+      hint: Are your systems actively monitored?
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      - Partial
+      required: true
     - id: 11
-      name: it_infrastructure_changes
-      label: it_infrastructure_changes
-      hint: null
+      name: monitoring_details
+      label: Monitoring Details
+      hint: Name the monitoring tools used and what they cover.
       type: text
       options: []
       required: false
     - id: 12
-      name: it_infrastructure_security
-      label: it_infrastructure_security
-      hint: null
-      type: select_one
+      name: compliance
+      label: Compliance Frameworks
+      hint: Select the compliance frameworks your organization aims to meet. These are self-reported, not certifications.
+      type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - GDPR
+      - ISO 27001
+      - PCI DSS
+      - SOC 2
+      - HIPAA
+      - SOX
       required: false
     - id: 13
-      name: it_infrastructure_compliance
-      label: it_infrastructure_compliance
-      hint: null
-      type: select_multiple
-      options:
-      - Compliance 1
-      - Compliance 2
-      - Compliance 3
-      - Compliance 4
-      required: false
+      name: security_patches
+      label: Security Patch Status
+      hint: Describe how security patches are applied, including frequency and any outstanding items.
+      type: text
+      options: []
+      required: true
     - id: 14
-      name: it_infrastructure_backup
-      label: it_infrastructure_backup
-      hint: null
-      type: select_multiple
+      name: decommissioning
+      label: Decommissioning Process
+      hint: Do you have a process for retiring old hardware or systems?
+      type: select_one
       options:
-      - Backup 1
-      - Backup 2
-      - Backup 3
+      - 'Yes'
+      - 'No'
+      - Partial
       required: false
     - id: 15
-      name: it_infrastructure_disaster_recovery
-      label: it_infrastructure_disaster_recovery
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
+      name: infrastructure_changes
+      label: Notable Changes
+      hint: Describe any recent infrastructure changes that should be recorded in the audit.
+      type: text
+      options: []
       required: false
     - id: 16
-      name: it_infrastructure_monitoring
-      label: it_infrastructure_monitoring
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
+      name: audit_date
+      label: Verification Date
+      hint: Date this infrastructure audit verification is completed.
+      type: date
+      options: []
+      required: true
     - id: 17
-      name: it_infrastructure_security_patches
-      label: it_infrastructure_security_patches
-      hint: null
+      name: verified_by
+      label: Verified By
+      hint: Name and role of the person verifying this information.
       type: text
       options: []
-      required: false
+      required: true
     - id: 18
-      name: it_infrastructure_security_updates
-      label: it_infrastructure_security_updates
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: it_infrastructure_patches
-      label: it_infrastructure_patches
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: it_infrastructure_updates
-      label: it_infrastructure_updates
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: it_infrastructure_decommissioning
-      label: it_infrastructure_decommissioning
-      hint: null
-      type: select_one
-      options:
-      - 'True'
-      - 'False'
-      required: false
-    - id: 22
-      name: it_infrastructure_remediation
-      label: it_infrastructure_remediation
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 23
-      name: it_infrastructure_changes
-      label: it_infrastructure_changes
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
       name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: submit
-      label: submit
-      hint: null
+      label: Comments
+      hint: Anything else the audit team should know.
       type: text
       options: []
       required: false

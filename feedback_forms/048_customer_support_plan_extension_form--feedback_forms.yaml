@@ -1,204 +1,120 @@
 inputSchema:
   type: object
   properties:
-    title: customer_support_plan_extension_form
+    title: Customer Support Plan Feedback Form
     pages:
     - id: 1
-      name: customer_support_plan_extension_form
-      label: customer_support_plan_extension_form
-      hint: null
+      name: customer_name
+      label: Your Name
+      hint: Optional. Enter your name so we can follow up about your feedback.
       type: text
       options: []
       required: false
     - id: 2
-      name: customer_support_plan_extension_form_1
-      label: customer_support_plan_extension_form_1
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      name: customer_email
+      label: Email Address
+      hint: Enter your email address so we can confirm your feedback and respond to any extension request.
+      type: email
+      options: []
+      required: true
     - id: 3
-      name: customer_support_plan_extension_form_2
-      label: customer_support_plan_extension_form_2
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
+      name: account_reference
+      label: Account or Plan Reference
+      hint: Optional. Enter your account or plan number if you know it.
+      type: text
+      options: []
       required: false
     - id: 4
-      name: customer_support_plan_extension_form_3
-      label: customer_support_plan_extension_form_3
-      hint: null
-      type: text
-      options: []
+      name: plan_usage_duration
+      label: How Long Have You Used the Support Plan?
+      hint: Optional. Choose the length of time you have been on your current support plan.
+      type: select_one
+      options:
+      - Less than a month
+      - 1-3 months
+      - 4-12 months
+      - More than a year
       required: false
     - id: 5
-      name: customer_support_plan_extension_form_4
-      label: customer_support_plan_extension_form_4
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: satisfaction_rating
+      label: Overall Satisfaction
+      hint: Rate your overall satisfaction with the support plan you receive.
+      type: select_one
+      options:
+      - Very Satisfied
+      - Satisfied
+      - Neutral
+      - Dissatisfied
+      - Very Dissatisfied
+      required: true
     - id: 6
-      name: customer_support_plan_extension_form_5
-      label: customer_support_plan_extension_form_5
-      hint: null
-      type: date
-      options: []
+      name: helpful_aspects
+      label: What Has Been Most Helpful?
+      hint: Optional. Select all the aspects of the support plan that have helped you.
+      type: select_multiple
+      options:
+      - Quick response times
+      - Clear communication
+      - Effective issue resolution
+      - Proactive guidance
+      - Other
       required: false
     - id: 7
-      name: customer_support_plan_extension_form_6
-      label: customer_support_plan_extension_form_6
-      hint: null
-      type: time
-      options: []
+      name: unhelpful_aspects
+      label: What Has Been Least Helpful?
+      hint: Optional. Select all the aspects of the support plan that have not met your expectations.
+      type: select_multiple
+      options:
+      - Slow response times
+      - Unclear communication
+      - Inadequate issue resolution
+      - Limited availability
+      - Other
       required: false
     - id: 8
-      name: customer_support_plan_extension_form_7
-      label: customer_support_plan_extension_form_7
-      hint: null
-      type: text
-      options: []
+      name: services_used
+      label: Which Services Have You Used?
+      hint: Optional. Select all the support services you have used under your plan.
+      type: select_multiple
+      options:
+      - Phone support
+      - Email support
+      - Live chat
+      - On-site support
+      - Other
       required: false
     - id: 9
-      name: customer_support_plan_extension_form_8
-      label: customer_support_plan_extension_form_8
-      hint: null
-      type: number
+      name: improvements
+      label: Suggested Improvements
+      hint: Optional. Describe how we could improve the support plan for you.
+      type: text
       options: []
       required: false
     - id: 10
-      name: customer_support_plan_extension_form_9
-      label: customer_support_plan_extension_form_9
-      hint: null
-      type: number
+      name: overall_comments
+      label: Additional Comments
+      hint: Optional. Share any other thoughts about your support plan experience.
+      type: text
       options: []
       required: false
     - id: 11
-      name: customer_support_plan_extension_form_10
-      label: customer_support_plan_extension_form_10
-      hint: null
+      name: extension_requested
+      label: Would You Like to Extend Your Plan?
+      hint: Tell us whether you are interested in extending your current support plan.
       type: select_one
       options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 12
-      name: customer_support_plan_extension_form_11
-      label: customer_support_plan_extension_form_11
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 13
-      name: customer_support_plan_extension_form_12
-      label: customer_support_plan_extension_form_12
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 14
-      name: customer_support_plan_extension_form_13
-      label: customer_support_plan_extension_form_13
-      hint: null
+      name: extension_term
+      label: Preferred Extension Term
+      hint: Optional. If you want to extend your plan, choose the term you are considering.
       type: select_one
       options:
-      - '1'
-      - '2'
-      required: false
-    - id: 15
-      name: customer_support_plan_extension_form_14
-      label: customer_support_plan_extension_form_14
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: customer_support_plan_extension_form_15
-      label: customer_support_plan_extension_form_15
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 17
-      name: customer_support_plan_extension_form_16
-      label: customer_support_plan_extension_form_16
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 18
-      name: customer_support_plan_extension_form_17
-      label: customer_support_plan_extension_form_17
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 19
-      name: customer_support_plan_extension_form_18
-      label: customer_support_plan_extension_form_18
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: customer_support_plan_extension_form_19
-      label: customer_support_plan_extension_form_19
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 21
-      name: customer_support_plan_extension_form_20
-      label: customer_support_plan_extension_form_20
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 22
-      name: customer_support_plan_extension_form_21
-      label: customer_support_plan_extension_form_21
-      hint: null
-      type: select_one
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 23
-      name: customer_support_plan_extension_form_22
-      label: customer_support_plan_extension_form_22
-      hint: null
-      type: select_multiple
-      options:
-      - '1'
-      - '2'
-      - '3'
-      required: false
-    - id: 24
-      name: customer_support_plan_extension_form_23
-      label: customer_support_plan_extension_form_23
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: customer_support_plan_extension_form_24
-      label: customer_support_plan_extension_form_24
-      hint: null
-      type: time
-      options: []
+      - 1 month
+      - 3 months
+      - 6 months
+      - 12 months
+      - Not sure
       required: false

@@ -1,26 +1,25 @@
-# pest_control_appointment_form - Help Guide
+# Pest Control Appointment Request Form - Help Guide
+
 ## Purpose
-This form is used to collect information from customers regarding pest control services, including contact information, service details, and appointment schedules.
+This form lets customers request a visit from a pest control provider. It is used by homeowners, renters, or business managers to schedule service and by office staff to assign and confirm the appointment. It collects contact details, service address, pest type, and preferred timing.
 
 ## How To Complete This Form
-1. Fill out the form with the required information for your appointment.
-2. Ensure that all required fields are filled out before submitting the form.
-3. If you have any questions or need assistance, do not hesitate to contact our team.
+1. Enter your name, phone, and service address so the technician can find and contact you.
+2. Select the pest types and your preferred date and time window.
+3. Choose a service type and add details about the infestation, pets, or gate codes.
+4. Add a follow-up date only if you want to request a return visit, then submit.
 
 ## Field-by-Field Explanation
-* **Contact Information (Contact Information)**: Enter your contact information, including name and phone number, so we can get in touch with you about your appointment.
-* **Service Information (Service Information)**: Please provide us with any relevant service information, such as the type of pest control service you require.
-* **Appointment Time (Appointment Time)**: Select the time of your preferred appointment schedule.
-* **Appointment Date (Appointment Date)**: Select the date of your preferred appointment schedule.
-* **Pest Type (Pest Type)**: Please select the type of pest you need service for (if applicable).
-* **Customer Name (Customer Name)**: Enter your name as it appears on your records or identification.
-* **Phone Number (Phone Number)**: Enter your phone number so we can get in touch with you.
-* **Email (Email)**: Enter your email address so we can send you any updates or reminders.
-* **Address (Address)**: Enter your address for service delivery.
-* **Notes (Notes)**: Provide any additional information about your appointment or service request.
-* **Assigned To (Assigned To)**: If you are assigned to a specific technician or team member, please select "Yes" here.
-* **Appointment Status (Appointment Status)**: Select the status of your appointment (Active or Inactive).
-* **Service Status (Service Status)**: Select the status of your service (Active or Inactive).
-* **Follow-up Status (Follow-up Status)**: Select the follow-up status of your appointment (Active or Inactive).
-* **Appointment Notes (Appointment Notes)**: Provide any additional notes about your appointment.
-* **Next Appointment (Next Appointment)**: Select the date of your next appointment (if applicable).
+* **Full Name**: Your name for the appointment record.
+* **Phone Number**: Best number for scheduling updates.
+* **Email Address**: For confirmation and reminders (optional).
+* **Service Address**: Full address where treatment is needed.
+* **Pest Type**: Select all that apply — ants, cockroaches, rodents, wasps/bees, spiders, termites, bed bugs, mosquitoes, or other.
+* **Preferred Date**: Date you would like service.
+* **Preferred Time**: Morning, afternoon, evening, or anytime.
+* **Service Type**: One-time treatment, recurring service, inspection only, or follow-up visit.
+* **Service Details**: Describe where you see activity, how severe it is, and any access notes.
+* **Next Appointment Date**: Suggested follow-up date, if you want one.
+
+## Before publishing
+Confirm that service areas, pricing, and cancellation terms are shown alongside the form so customers know what to expect. This form schedules a visit — it does not promise same-day service or guarantee pest elimination. List any preparation instructions (vacating rooms, covering food, pet safety) and note whether a technician will call to confirm the window. Keep address and phone data access-limited and clarify how long appointment records are retained.

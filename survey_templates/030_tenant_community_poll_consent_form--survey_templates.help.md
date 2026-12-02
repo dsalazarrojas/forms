@@ -1,38 +1,32 @@
-# tenant_community_poll_consent_form - Help Guide
+# Tenant Community Poll Consent Form - Help Guide
+
 ## Purpose
-This form is designed to collect consent from tenants for a poll or event organized by the property management.
+This form collects a tenant's response to a community poll or event organized by property management, along with explicit consent for management to contact them about it. Tenants fill it out to vote on the poll question and say whether management may reach out with results or event details. It collects the tenant's name and unit number, their poll answer, optional event information, and their contact preferences and consent.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Enter your Tenant ID in the "Tenant ID" field.
-2. Provide your answer to the "Poll Question" by typing your response in the text field.
-3. Select your answer choices for the "Poll Answer" field.
-4. If applicable, enter the date of the event in the "Event Date" field and select the time of the event in the "Event Time" field.
-5. Enter any relevant details about the event in the "Event Details" field.
-6. Select your preferred contact method (Email or Phone) in the "Contact Method" field.
-7. Enter the name of the person to contact in the "Contact Person" field.
-8. Enter the contact email in the "Contact Email" field.
-9. Enter the contact phone number in the "Contact Phone" field.
-10. Provide any additional comments in the "Tenant Comments" field.
-11. If desired, provide comments from the manager in the "Manager Comments" fields.
-12. Finally, submit the form by clicking the "Submit" button.
+1. Enter your name and apartment or unit number.
+2. Enter the poll question from your management office so your answer is matched to the right question.
+3. Choose your answer to the poll.
+4. If the poll is about an event, add its date and any details you want management to know.
+5. Say whether you consent to management contacting you about the poll or event.
+6. If you gave consent, choose your contact method and enter the relevant email or phone number.
+7. Add any comments and submit.
 
 ## Field-by-Field Explanation
 
-* **Tenant ID** (`tenant_id`, `number`, required): Enter your unique Tenant ID number. This will help the property management track your responses and ensure they are associated with you.
-* **Poll Question** (`poll_question`, `text`, required): Provide your answer to the poll question by typing it in this text field.
-* **Poll Answer** (`poll_answer`, `select_multiple`, required): Select your answer choices for the poll question from the options provided.
-* **Event Date** (`event_date`, `date`, required): If applicable, enter the date of the event. This will help the property management schedule the event accordingly.
-* **Event Time** (`event_time`, `time`, required): Select the time of the event from the options provided.
-* **Event Details** (`event_details`, `text`, required): Enter any additional details about the event that you would like to share with the property management.
-* **Contact Method** (`contact_method`, `select_one`, required): Select how you would like to be contacted (Email or Phone).
-* **Contact Person** (`contact_person`, `text`, required): Enter the name of the person to contact for any further questions or concerns.
-* **Contact Email** (`contact_email`, `email`, required): Enter your contact email address.
-* **Contact Phone** (`contact_phone`, `text`, required): Enter your contact phone number.
-* **Tenant Comments** (`tenant_comments`, `text`, required): Provide any additional comments or feedback you have about the event or poll.
-* **Manager Comments** (`manager_comments`, `text`, required): If you are the property manager, provide comments or feedback about the event or poll.
-* **Submit** (`submit_button`, `text`, required): Click this button to submit your form and provide your consent.
-* **Cancel** (`cancel_button`, `text`, required): Click this button to cancel your submission and start over.
+- **Tenant Name** (`tenant_name`, text, required): Enter your name as it appears on your lease.
+- **Apartment or Unit Number** (`unit_number`, text, required): Enter your apartment or unit number so responses can be matched to your household.
+- **Poll Question** (`poll_question`, text, required): Enter the poll question from your management office so your answer is tied to the right question.
+- **Poll Answer** (`poll_answer`, select_one, required): Choose your response to the poll question.
+- **Event Date** (`event_date`, date, optional): If the poll relates to an event, enter its date.
+- **Event Details** (`event_details`, text, optional): Add any details about the event you want management to know.
+- **Do you consent to management contacting you about the poll or event?** (`consent`, select_one, required): Choose Yes to allow management to contact you; participation is voluntary either way.
+- **Contact Method** (`contact_method`, select_one, optional): Choose how you prefer to be contacted if you gave consent.
+- **Contact Email** (`contact_email`, email, optional): Enter the email management may use to contact you.
+- **Contact Phone** (`contact_phone`, text, optional): Enter the phone number management may use to contact you.
+- **Tenant Comments** (`tenant_comments`, text, optional): Add any questions or comments for management.
 
-Note: This form is designed to be completed by tenants or individuals associated with a property or community.
+## Before publishing
+
+Make sure tenants understand that participation is voluntary and that their answers stay confidential. Only contact a tenant or use their contact details when they chose Yes on the consent question — never treat a blank consent field as agreement. If this poll could influence decisions with legal or financial consequences, such as changes to lease terms or community rules, check your jurisdiction's requirements first; a poll like this records opinions but is not a binding vote unless your governance documents say otherwise. Review the poll question wording before publishing so tenants are answering exactly what management intends to ask.

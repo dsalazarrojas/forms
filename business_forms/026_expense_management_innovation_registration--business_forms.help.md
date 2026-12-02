@@ -1,29 +1,25 @@
-# expense-management-innovation-registration - Help Guide
+# Expense Management Innovation Registration Form — Help Guide
+
 ## Purpose
-This form is used to register innovations related to expense management. The data collected will help categorize and filter information for future reference and analysis.
+This form lets employees submit an idea for improving how the company manages expenses, such as a process change, a tool, or a cost-saving measure. It is filled out by the employee who came up with the idea, and it collects their contact details, the idea's title and category, a description, and the expected benefit and estimated value. Submissions are reviewed so promising ideas can be evaluated, piloted, and recognized.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Select a category for your innovation from the options provided in the "Category" field.
-2. Provide a brief description of your innovation in the "Description" field.
-3. Assign the innovation to a tool or resource from the options provided in the "Assigned Tool" field.
-4. Repeat the same category selection process for the second category.
-5. Choose the person who submitted the innovation from the options provided in the "Submitted By" field.
-6. Select the team or department that the innovation was submitted to from the options provided in the "Submitted To" field.
-7. Enter the date when the innovation was submitted in the "Submitted On" field.
-8. Generate a unique identifier for the form in the "Form Id" field.
-9. Choose a file to output in the "Output File" field.
+1. Enter your name, work email, and department so the review team can reach you.
+2. Give your idea a short title and pick the category that best fits.
+3. Describe the idea, how things work today, and what would change.
+4. Choose the main expected benefit and, if you can, enter an estimated annual value, then confirm and submit.
 
 ## Field-by-Field Explanation
-* **Category** (`Category`, select_multiple): Select one or more categories for your innovation. This will help categorize and filter the data later.
-* **Description** (`Description`, text): Provide a brief description of your innovation. This field should be as clear and concise as possible.
-* **Assigned Tool** (`Assigned Tool`, select_multiple): Select one or more tools or resources associated with your innovation.
-* **Category 2** (`Category 2`, select_one): Select a category for your innovation. This field is similar to "Category" and may be used for secondary categorization.
-* **Submitted By** (`Submitted By`, select_one): Choose the person who submitted the innovation. This field is used to track authorship and ownership.
-* **Submitted To** (`Submitted To`, select_multiple): Select the team or department that received the submitted innovation.
-* **Submitted On** (`Submitted On`, date): Enter the date when the innovation was submitted. This field helps track timelines and history.
-* **Form Id** (`Form Id`, number): Generate a unique identifier for the form. This field is used for internal reference and tracking.
-* **Output File** (`Output File`, select_one): Choose a file to output with your innovation. This field is used to attach relevant files or documents.
-* **Category** (`Category`, select_multiple): Select one or more categories for your innovation. This field is a duplicate of the "Category" field and may be used for additional categorization.
-* **Output File** (`Output File`, select_one): This field is similar to the "Output File" field and may be used for attaching additional files or documents.
+* **Your Name** (text, required): The name of the employee submitting the idea.
+* **Work Email** (email, required): Where confirmation and follow-up questions are sent.
+* **Department** (text, optional): The department you work in.
+* **Innovation Title** (text, required): A short, descriptive name for the idea.
+* **Category** (select one, required): Process Improvement, Cost Reduction, Technology or Tool, Customer Experience, Employee Experience, or Other.
+* **Describe Your Innovation** (text, required): The idea, how it works today, and what would change.
+* **Expected Benefit** (select one, optional): Cost Savings, Time Savings, Quality Improvement, Customer Satisfaction, or Other.
+* **Estimated Annual Value** (number, optional): Estimated annual savings or value in dollars, if you can estimate it.
+* **Additional Notes** (text, optional): Anything else the review team should know.
+* **Confirmation** (select one, required): Confirms the details are correct and you want to submit the idea.
+
+## Before publishing
+Define who reviews the submissions and what happens after submission before this form goes live, and tell employees how the review works so the program keeps their trust. Make it clear that any estimated value is the submitter's rough estimate and is not a commitment or guarantee. If this form feeds an existing innovation or suggestion program, align the category options and review criteria with the program's official rules. Decide how you will acknowledge every submission — a simple auto-reply that the idea was received — and confirm the submissions land in the right inbox so ideas are not lost.

@@ -1,63 +1,53 @@
 inputSchema:
   type: object
   properties:
-    title: paypal_clothing_order_form
+    title: PayPal Clothing Order Form
     pages:
     - id: 1
       name: shipping_address
       label: Shipping Address
-      hint: null
+      hint: Full delivery address, including street, city, state, and postal code.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: order_total
       label: Order Total
-      hint: null
+      hint: Total amount charged for the order in dollars and cents (for example, 49.99).
       type: number
       options: []
-      required: false
+      required: true
     - id: 3
       name: payment_method
       label: Payment Method
-      hint: null
+      hint: Select the payment method the customer used for this order.
       type: select_one
       options:
       - Credit
       - Debit
       - PayPal
-      required: false
+      required: true
     - id: 4
       name: customer_email
       label: Customer Email
-      hint: null
+      hint: Email address for the order confirmation and shipping updates.
       type: email
       options: []
-      required: false
+      required: true
     - id: 5
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - Credit
-      - Debit
-      - PayPal
-      required: false
-    - id: 6
       name: transaction_id
       label: Transaction ID
-      hint: null
+      hint: PayPal transaction ID associated with this order, if one was provided.
       type: text
       options: []
       required: false
-    - id: 7
+    - id: 6
       name: payment_status
       label: Payment Status
-      hint: null
+      hint: Current status of the payment for this order.
       type: select_one
       options:
       - Paid
       - Pending
       - Refunded
-      required: false
+      required: true

@@ -1,158 +1,118 @@
 inputSchema:
   type: object
   properties:
-    title: product_onboarding_form
+    title: Product Onboarding Form
     pages:
     - id: 1
-      name: first_name
-      label: FirstName
-      hint: null
-      type: text
+      name: onboarding_intro
+      label: Welcome to Product Onboarding
+      hint: Tell us about yourself, your team, and how you plan to use the product so we can tailor your setup.
+      type: note
       options: []
       required: false
     - id: 2
-      name: last_name
-      label: lastName
-      hint: null
+      name: first_name
+      label: First Name
+      hint: Your given name
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
-      name: email
-      label: email
-      hint: null
+      name: last_name
+      label: Last Name
+      hint: Your family name
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: work_email
+      label: Work Email
+      hint: Company email where we should send onboarding materials
       type: email
       options: []
-      required: false
-    - id: 4
-      name: phone
-      label: phone
-      hint: null
+      required: true
+    - id: 5
+      name: company_name
+      label: Company Name
+      hint: Legal or trading name of your organization
       type: text
       options: []
-      required: false
-    - id: 5
-      name: date
-      label: date
-      hint: null
-      type: date
-      options: []
-      required: false
+      required: true
     - id: 6
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 7
-      name: note
-      label: note
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: select_one
-      label: selectOne
-      hint: null
+      name: role
+      label: Your Role
+      hint: Your role in the onboarding decision
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
+      - Founder or Owner
+      - Operations Manager
+      - IT or Product
+      - Marketing or Sales
+      - Other
+      required: true
+    - id: 7
+      name: team_size
+      label: Team Size
+      hint: Approximate number of people who will use the product
+      type: select_one
+      options:
+      - Just Me
+      - 2 to 10
+      - 11 to 50
+      - 51 to 200
+      - More than 200
+      required: true
+    - id: 8
+      name: product_interest
+      label: Product Area of Interest
+      hint: Which part of the product you want to start with
+      type: select_one
+      options:
+      - Getting Started and Setup
+      - Core Features Tour
+      - Integrations
+      - Advanced Configuration
+      - Account Migration
+      required: true
     - id: 9
-      name: select_multiple
-      label: selectMultiple
-      hint: null
+      name: use_cases
+      label: Primary Use Cases
+      hint: Select all ways you plan to use the product
       type: select_multiple
       options:
-      - Option 1
-      - Option 2
-      - Option 3
+      - Customer Management
+      - Internal Workflow
+      - Reporting and Analytics
+      - Automation and Integrations
+      - Other
       required: false
     - id: 10
-      name: decimal
-      label: decimal
-      hint: null
-      type: number
+      name: preferred_start_date
+      label: Preferred Start Date
+      hint: When you would like to begin onboarding
+      type: date
       options: []
       required: false
     - id: 11
-      name: integer
-      label: integer
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 12
-      name: select_one_required
-      label: selectOneRequired
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 13
-      name: select_multiple_required
-      label: selectMultipleRequired
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: true
-    - id: 14
-      name: date_2
-      label: Date 2
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 15
-      name: time_2
-      label: Time 2
-      hint: null
+      name: preferred_time
+      label: Preferred Contact Time
+      hint: Best time to reach you for an onboarding call
       type: time
       options: []
       required: false
-    - id: 16
-      name: note_2
-      label: Note 2
-      hint: null
-      type: note
+    - id: 12
+      name: additional_notes
+      label: Anything Else We Should Know
+      hint: Goals, constraints, or questions that will help us plan your onboarding
+      type: text
       options: []
       required: false
-    - id: 17
-      name: select_one_2
-      label: Select One 2
-      hint: null
+    - id: 13
+      name: onboarding_consent
+      label: Onboarding Communications Consent
+      hint: I agree to receive onboarding emails and calls related to this request.
       type: select_one
       options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 18
-      name: select_multiple_2
-      label: Select Multiple 2
-      hint: null
-      type: select_multiple
-      options:
-      - Option 1
-      - Option 2
-      required: false
-    - id: 19
-      name: decimal_2
-      label: Decimal 2
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 20
-      name: integer_2
-      label: Integer 2
-      hint: null
-      type: number
-      options: []
-      required: false
+      - I agree
+      - I do not agree — contact me only about this submission
+      required: true

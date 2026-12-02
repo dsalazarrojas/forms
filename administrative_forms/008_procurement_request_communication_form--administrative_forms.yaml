@@ -1,82 +1,92 @@
 inputSchema:
   type: object
   properties:
-    title: procurement_request_communication_form
+    title: Procurement Request Form
     pages:
     - id: 1
-      name: request_details
-      label: Request Details
-      hint: null
+      name: request_title
+      label: Request Title
+      hint: Short summary of what you need to procure
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
+      name: request_details
+      label: Detailed Description
+      hint: Describe the goods or services needed, quantity, and specifications
+      type: text
+      options: []
+      required: true
+    - id: 3
       name: procurement_type
       label: Procurement Type
-      hint: null
+      hint: Whether you are requesting goods, services, or both
       type: select_one
       options:
       - Goods
-      - Service
-      required: false
-    - id: 3
-      name: procurement_value
-      label: Procurement Value
-      hint: null
+      - Services
+      - Goods and Services
+      required: true
+    - id: 4
+      name: procurement_category
+      label: Category
+      hint: Select the category that best fits this request
+      type: select_one
+      options:
+      - IT Equipment and Software
+      - Office Supplies
+      - Furniture and Fixtures
+      - Facilities and Maintenance
+      - Professional Services
+      - Marketing and Events
+      - Other
+      required: true
+    - id: 5
+      name: estimated_value
+      label: Estimated Value
+      hint: Approximate total cost and currency (e.g., 2500 USD)
       type: text
       options: []
       required: false
-    - id: 4
-      name: procurement_status
-      label: Procurement Status
-      hint: null
-      type: select_multiple
-      options:
-      - Draft
-      - Approved
-      required: false
-    - id: 5
-      name: procurement_category
-      label: Procurement Category
-      hint: null
-      type: select_multiple
-      options:
-      - IT
-      - Office Supplies
-      - Furniture
-      required: false
     - id: 6
-      name: procurement_requester
-      label: Procurement Requester
-      hint: null
-      type: text
+      name: needed_by_date
+      label: Needed By Date
+      hint: When the goods or services must be available
+      type: date
       options: []
       required: false
     - id: 7
-      name: procurement_contact
-      label: Procurement Contact
-      hint: null
+      name: requester_name
+      label: Requester Name
+      hint: Your full name
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
-      name: procurement_email
-      label: Procurement Email
-      hint: null
+      name: requester_department
+      label: Department
+      hint: Department or team submitting the request
+      type: text
+      options: []
+      required: true
+    - id: 9
+      name: requester_email
+      label: Contact Email
+      hint: Email where procurement can reach you with questions
       type: email
       options: []
-      required: false
-    - id: 9
-      name: procurement_phone
-      label: Procurement Phone
-      hint: null
+      required: true
+    - id: 10
+      name: requester_phone
+      label: Contact Phone
+      hint: Optional phone number for urgent follow-up
       type: text
       options: []
       required: false
-    - id: 10
-      name: note
-      label: Note
-      hint: null
-      type: note
+    - id: 11
+      name: justification
+      label: Business Justification
+      hint: Why this procurement is needed and what happens if it is not approved
+      type: text
       options: []
       required: false

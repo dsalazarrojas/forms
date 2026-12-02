@@ -1,22 +1,32 @@
-# street_law_legal_diversity_pipeline_program_student_reflection_form - Help Guide
-## Purpose
-The Street Law Legal Diversity Pipeline Program Student Reflection Form is designed to gather student feedback on the program's effectiveness, impact, and areas for improvement. This form is typically used by program administrators to assess student engagement and gather insights that inform future program development.
-## How To Complete This Form
-To complete this form, follow these steps:
+# Street Law Legal Diversity Pipeline Program Student Reflection - Help Guide
 
-1. Answer each question truthfully and thoroughly.
-2. Ensure you provide enough detail in your responses to give program administrators a clear understanding of your thoughts and experiences.
+## Purpose
+
+This end-of-program reflection captures what students gained from the Street Law Legal Diversity Pipeline Program and what should change for the next cohort. Program coordinators use it to evaluate sessions, keep the elements students found most valuable, and report outcomes to supporters. It collects your session details, ratings, which activities helped most, skills you feel you built, and open-ended reflections.
+
+## How To Complete This Form
+
+1. Answer based on your whole experience in the program, not just the last session.
+2. Rate honestly. Critical answers improve the program; uniformly polite ones do not.
+3. Name specific activities when you can. "The mock trial in week three" is more actionable than "the workshops."
+4. Your name is optional. Leave it blank if you prefer to reflect anonymously.
 
 ## Field-by-Field Explanation
-* **Student Reflection** (`student_reflection`, text, optional): Please share your thoughts and experiences about the Street Law Legal Diversity Pipeline Program. Describe what you found valuable or challenging about the program.
-* **Name** (`name`, text, optional): Please enter your name so that we can associate your response with your identity.
-* **Email** (`email`, email, optional): If you'd like to be contacted about your submission, please enter your email address.
-* **Phone** (`phone`, text, optional): Enter your phone number if you'd like to be contacted about your submission.
-* **Street Law Reflection** (`street_law_reflection`, text, optional): Please share any additional reflections on the program that you feel are important.
-* **Diversity Pipeline Program** (`diversity_pipeline_program`, text, optional): Describe your understanding of the program's goals and objectives.
-* **Why is This Important?** (`why_is_this_important`, text, optional): Share your thoughts on why you think this program is important or valuable.
 
-## Tips
-* Be honest and thorough in your responses.
-* If you have any concerns or suggestions, don't hesitate to share them.
-* Program administrators are here to support you and your growth; your feedback is invaluable to them.
+* **Your Name** (text, optional): Leave blank to submit anonymously.
+* **Email Address** (email, optional): Only needed if you want a reply or want to stay involved.
+* **Cohort or Session** (text, required): Which program cohort or session you took part in.
+* **Overall Experience Rating** (select one, required): Your bottom-line assessment of the program.
+* **Most Valuable Activities** (select all that apply, required): Shows organizers what to protect when they revise the schedule.
+* **Skills You Feel You Gained** (select all that apply): Measures outcomes beyond enjoyment.
+* **What Worked Well** (text, required): Describe moments, people, or sessions that made a difference.
+* **What Could Be Better** (text, required): Concrete suggestions carry more weight than general criticism.
+* **Effect on Your Career Interest** (select one, required): Whether the program moved you toward or away from legal careers.
+* **Would You Recommend It?** (select one): A quick read on whether peers should join.
+* **Staying Involved** (select one, optional): Lets coordinators invite interested alumni to future opportunities.
+* **Permission to Quote You** (select one): Controls whether your words appear in reports, with or without your name.
+* **Anything Else** (text, optional): Anything the questions did not cover.
+
+## Before Publishing
+
+Decide and publish whether reflections are anonymous, then honor it: do not require names for submissions meant to be candid. Use the quote-permission answer exactly as written; anonymous quotes must stay anonymous even in internal decks. Clarify who runs the program on the intro screen so students are not confused about any affiliation with similarly named national organizations. Tell students how their feedback will be shared back to them, since a visible "you said, we did" summary raises participation next cohort. Reflections may mention sensitive personal circumstances, so limit access to program staff, set a retention period, and delete identifiable responses once reporting is complete.

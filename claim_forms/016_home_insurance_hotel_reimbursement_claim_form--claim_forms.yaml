@@ -1,154 +1,147 @@
 inputSchema:
   type: object
   properties:
-    title: home_insurance_hotel_reimbursement_claim_form
+    title: Home Insurance Hotel Stay Reimbursement Claim
     pages:
     - id: 1
-      name: claimant_info
-      label: Claimant Information
-      hint: null
-      type: text
+      name: claimant_note
+      label: Claimant details
+      hint: Tell the claims team who you are and how to reach you about this request.
+      type: note
       options: []
       required: false
     - id: 2
       name: claimant_name
-      label: Claimant Name
-      hint: null
+      label: Full name
+      hint: Name of the policyholder or authorized claimant.
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: claimant_address
-      label: Claimant Address
-      hint: null
+      label: Mailing address
+      hint: Where correspondence and reimbursement checks can be sent while you are displaced.
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
-      name: claimant_city
-      label: Claimant City
-      hint: null
+      name: claimant_email
+      label: Email address
+      hint: Used for claim updates and document requests.
+      type: email
+      options: []
+      required: true
+    - id: 5
+      name: claimant_phone
+      label: Phone number
+      hint: For time-sensitive questions while your claim is processed.
       type: text
       options: []
-      required: false
-    - id: 5
-      name: claimant_state
-      label: Claimant State
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: false
+      required: true
     - id: 6
-      name: claimant_zip
-      label: Claimant Zip
-      hint: null
-      type: text
+      name: policy_loss_note
+      label: Policy and loss details
+      hint: Identify the policy and explain why you could not stay in your home.
+      type: note
       options: []
       required: false
     - id: 7
-      name: claimant_email
-      label: Claimant E-mail
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 8
-      name: claimant_phone
-      label: Claimant Phone
-      hint: null
+      name: insurance_provider_name
+      label: Insurance provider name
+      hint: Company that issued your home policy.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 8
+      name: insurance_policy_number
+      label: Policy number
+      hint: Found on your declarations page; links this request to your coverage.
+      type: text
+      options: []
+      required: true
     - id: 9
-      name: claimant_date_of_loss
-      label: Date of Loss
-      hint: null
-      type: date
+      name: adjuster_contact
+      label: Adjuster name and contact
+      hint: Who is handling your claim, with phone or email, if one has been assigned yet.
+      type: text
       options: []
       required: false
     - id: 10
-      name: claimant_description
-      label: Describe Loss
-      hint: null
-      type: text
+      name: date_of_loss
+      label: Date of loss
+      hint: When the damaging event occurred.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 11
-      name: claimant_attachments
-      label: Attachments
-      hint: null
-      type: text
+      name: loss_description
+      label: What happened
+      hint: Briefly describe the event and why your home was not safe or practical to live in.
+      type: textarea
       options: []
-      required: false
+      required: true
     - id: 12
-      name: claimant_agreed
-      label: Agreed
-      hint: null
+      name: hotel_stay_note
+      label: Hotel stay details
+      hint: Record exactly where you stayed and what it cost.
       type: note
       options: []
       required: false
     - id: 13
-      name: claimant_agreed_date
-      label: Agreed Date
-      hint: null
+      name: hotel_name_and_address
+      label: Hotel name and address
+      hint: Property where you stayed, including city.
+      type: text
+      options: []
+      required: true
+    - id: 14
+      name: check_in_date
+      label: Check-in date
+      hint: First night of the stay being claimed.
       type: date
       options: []
-      required: false
-    - id: 14
-      name: insurance_policy_number
-      label: Insurance Policy Number
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 15
-      name: insurance_provider_name
-      label: Insurance Provider Name
-      hint: null
-      type: text
+      name: check_out_date
+      label: Check-out date
+      hint: Last day of the stay being claimed.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 16
-      name: insurance_provider_phone
-      label: Insurance Provider Phone
-      hint: null
-      type: text
+      name: nights_claimed
+      label: Number of nights claimed
+      hint: Should match the check-in and check-out dates above.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 17
-      name: insurance_provider_address
-      label: Insurance Provider Address
-      hint: null
-      type: text
+      name: total_amount_claimed
+      label: Total amount claimed
+      hint: Room charges in US dollars, excluding incidentals your policy does not list.
+      type: number
       options: []
-      required: false
+      required: true
     - id: 18
-      name: adjuster_name
-      label: Adjuster Name
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: receipts_available
+      label: Do you have itemized receipts?
+      hint: Reimbursement normally requires the hotel's itemized folio, not just a card statement.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
     - id: 19
-      name: adjuster_company
-      label: Adjuster Company
-      hint: null
-      type: text
+      name: other_expenses
+      label: Other expenses claimed
+      hint: Extra costs such as increased meal or laundry expenses, if your policy includes them.
+      type: textarea
       options: []
       required: false
     - id: 20
-      name: adjuster_phone
-      label: Adjuster Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: adjuster_email
-      label: Adjuster E-mail
-      hint: null
-      type: email
+      name: additional_notes
+      label: Additional notes
+      hint: Anything the processor should know, such as an extended stay already approved by phone.
+      type: textarea
       options: []
       required: false

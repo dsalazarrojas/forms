@@ -1,3 +1,14 @@
+# AI-Generated Form
+# Not affiliated with, endorsed by, or derived from any form platform
+# This form was created by AI using only public survey topic metadata
+# (title + industry/category) as inspiration. It is an original adaptation
+# and does not copy, extract, or use proprietary content from Jotform,
+# Google Forms, ODK Collect, Tally, Formbricks, Cloudflare, or any other
+# form creation, data collection, or survey platform.
+# Released under CC BY 4.0. You are free to use, modify, and even sell
+# forms derived from it - just give credit.
+# Contact: form@gic.mx
+
 inputSchema:
   type: object
   properties:
@@ -5,106 +16,78 @@ inputSchema:
     pages:
     - id: 1
       name: user_info_form
-      label: User Info Form
-      hint: null
+      label: Your Details
+      hint: "Enter your name (and any other details your instructor requests) before starting the quiz. Optional."
       type: text
       options: []
       required: false
     - id: 2
-      name: user_response_1
-      label: User Response 1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: user_response_2
-      label: User Response 2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: user_response_3
-      label: User Response 3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 5
-      name: user_response_4
-      label: User Response 4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: quiz_question_1
-      label: What is the meaning of "Brot" in German?
-      hint: null
+      label: What does the German word "Brot" mean in English?
+      hint: "Type the English meaning of this German noun in one word."
       type: text
       options: []
-      required: false
-    - id: 7
+      required: true
+    - id: 3
       name: quiz_question_2
-      label: What is the meaning of "Kaffeemaschine" in German?
-      hint: null
+      label: What does the German word "Kaffeemaschine" mean in English?
+      hint: "Type the English meaning of this compound German noun."
       type: text
       options: []
-      required: false
-    - id: 8
+      required: true
+    - id: 4
       name: quiz_question_3
-      label: What is the meaning of "Schloss" in German?
-      hint: null
+      label: What does the German word "Schloss" mean in English?
+      hint: "This word has more than one common English meaning; any correct translation is accepted."
       type: text
       options: []
-      required: false
-    - id: 9
+      required: true
+    - id: 5
       name: quiz_question_4
-      label: What is the meaning of "Kirschen" in German?
-      hint: null
+      label: What does the German word "Kirschen" mean in English?
+      hint: "Type the English meaning of this German plural noun."
       type: text
       options: []
-      required: false
-    - id: 10
+      required: true
+    - id: 6
       name: quiz_question_5
-      label: What is the meaning of "Hamburger" in German?
-      hint: null
+      label: What does the German word "Hamburger" mean in English?
+      hint: "Type the English meaning of this German noun."
       type: text
       options: []
-      required: false
-    - id: 11
+      required: true
+    - id: 7
       name: quiz_question_6
-      label: What is the meaning of "Auto" in German?
-      hint: null
+      label: What does the German word "Auto" mean in English?
+      hint: "Type the English meaning of this German noun."
       type: text
       options: []
-      required: false
-    - id: 12
+      required: true
+    - id: 8
       name: quiz_question_7
-      label: What is the meaning of "Computer" in German?
-      hint: null
+      label: What does the German word "Computer" mean in English?
+      hint: "Type the English meaning of this German noun."
       type: text
       options: []
-      required: false
-    - id: 13
+      required: true
+    - id: 9
       name: quiz_question_8
-      label: What is the meaning of "Kleiner" in German?
-      hint: null
+      label: What does the German word "Kleiner" mean in English?
+      hint: "Type the English meaning of this German adjective."
       type: text
       options: []
-      required: false
-    - id: 14
+      required: true
+    - id: 10
       name: quiz_question_9
-      label: What is the meaning of "Bilder" in German?
-      hint: null
+      label: What does the German word "Bilder" mean in English?
+      hint: "Type the English meaning of this German plural noun."
       type: text
       options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 11
       name: quiz_duration
-      label: Quiz Duration
-      hint: null
+      label: Time Taken to Complete
+      hint: "Record how long the quiz took to finish (optional, for the organizer's records)."
       type: text
       options: []
       required: false

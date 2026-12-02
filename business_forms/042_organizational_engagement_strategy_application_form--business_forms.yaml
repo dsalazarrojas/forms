@@ -1,126 +1,136 @@
 inputSchema:
   type: object
   properties:
-    title: organizational_engagement_strategy_application_form
+    title: Organizational Engagement Strategy Application
     pages:
     - id: 1
-      name: applicant_info
-      label: Business Details
-      hint: null
+      name: business_name
+      label: Organization Name
+      hint: Enter the legal name of your organization as it appears on official documents
       type: text
       options: []
       required: true
     - id: 2
-      name: business_name
-      label: Business Name
-      hint: null
+      name: contact_person
+      label: Primary Contact Name
+      hint: Enter the full name of the person responsible for this application
       type: text
       options: []
       required: true
     - id: 3
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email where we should send updates about this application
+      type: email
       options: []
       required: true
     - id: 4
-      name: business_address
-      label: Business Address
-      hint: null
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a daytime phone number for the primary contact
       type: text
       options: []
-      required: true
+      required: false
     - id: 5
-      name: business_description
-      label: Business Description
-      hint: null
+      name: business_address
+      label: Organization Address
+      hint: Enter the headquarters street address, city, state, and ZIP code
       type: text
       options: []
       required: true
     - id: 6
-      name: engagement_strategy
-      label: Engagement Strategy
-      hint: null
+      name: business_description
+      label: Organization Description
+      hint: Briefly describe your organization, mission, and primary services or products
       type: text
       options: []
       required: true
     - id: 7
       name: years_in_business
-      label: Years in Business
-      hint: null
+      label: Years in Operation
+      hint: Enter the number of years your organization has been operating
       type: number
       options: []
-      required: true
+      required: false
     - id: 8
-      name: revenue_range
-      label: Revenue Range
-      hint: null
-      type: number
-      options: []
-      required: true
+      name: annual_revenue_range
+      label: Annual Revenue Range
+      hint: Select the range that best reflects your most recent annual revenue
+      type: select_one
+      options:
+      - Under $100,000
+      - $100,000 - $500,000
+      - $500,000 - $1M
+      - $1M - $5M
+      - Over $5M
+      - Prefer not to disclose
+      required: false
     - id: 9
-      name: strategy_info
-      label: Engagement Info
-      hint: null
+      name: engagement_strategy
+      label: Proposed Engagement Strategy
+      hint: Describe the strategy or approach you want to propose, including goals and target audience
       type: text
       options: []
       required: true
     - id: 10
-      name: communication_frequencies
-      label: Communication Frequencies
-      hint: null
+      name: engagement_goals
+      label: Engagement Goals
+      hint: Select all goals that apply to this engagement
       type: select_multiple
       options:
-      - Monday
-      - Tuesday
-      - Wednesday
-      - Thursday
-      - Friday
-      required: true
+      - Community Outreach
+      - Partnership Development
+      - Workforce Development
+      - Brand Awareness
+      - Social Impact
+      - Knowledge Sharing
+      required: false
     - id: 11
       name: communication_channels
-      label: Communication Channels
-      hint: null
+      label: Preferred Communication Channels
+      hint: Choose how you prefer to communicate with our team
       type: select_multiple
       options:
       - Email
       - Phone
-      - In-person
-      - Video call
-      - Chat
+      - Video Call
+      - In Person
+      - Messaging Platform
       required: true
     - id: 12
-      name: payment_frequency
-      label: Payment Frequency
-      hint: null
-      type: select_multiple
+      name: communication_frequency
+      label: Preferred Communication Frequency
+      hint: Select how often you would like check-ins during the engagement
+      type: select_one
       options:
+      - Weekly
+      - Biweekly
       - Monthly
       - Quarterly
-      - Yearly
-      required: true
+      - As Needed
+      required: false
     - id: 13
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
+      name: proposed_timeline
+      label: Proposed Timeline
+      hint: Select the expected duration for this engagement
+      type: select_one
       options:
-      - Credit card
-      - Bank transfer
-      - Invoice
-      required: true
+      - Less than 3 months
+      - 3 to 6 months
+      - 6 to 12 months
+      - Ongoing / 12+ months
+      required: false
     - id: 14
-      name: payment_amount
-      label: Payment Amount
-      hint: null
+      name: budget_estimate
+      label: Estimated Budget (USD)
+      hint: Enter the estimated budget for this engagement, numbers only, or leave blank if not yet determined
       type: number
       options: []
-      required: true
+      required: false
     - id: 15
       name: additional_info
-      label: Additional Info
-      hint: null
+      label: Additional Information
+      hint: Share any other details that will help us evaluate your application
       type: text
       options: []
       required: false

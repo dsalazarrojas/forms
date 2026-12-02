@@ -4,189 +4,123 @@ inputSchema:
     title: Event Facility Rental Agreement Form
     pages:
     - id: 1
-      name: event_facility_rental_agreement_form
-      label: Rental Information
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: event_facility_rental_agreement_form_date
-      label: Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 3
-      name: event_facility_rental_agreement_form_time
-      label: Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 4
-      name: event_facility_rental_agree_to_terms
-      label: Agree to Terms
-      hint: null
-      type: select_one
-      options:
-      - Agree
-      - Disagree
-      required: false
-    - id: 5
-      name: event_facility_rental_agr
-      label: Agreement Number
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 6
-      name: event_facility_rental_agr_date
-      label: Date of Agreement
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 7
-      name: event_facility_rental_agr_time
-      label: Time of Agreement
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 8
-      name: event_facility_rental_agr_agree
-      label: Agree to Rental
-      hint: null
-      type: select_one
-      options:
-      - Agree
-      - Disagree
-      required: false
-    - id: 9
-      name: event_facility_rental_agreement_form_comments
-      label: Comments
-      hint: null
+      name: rental_intro
+      label: Event Facility Rental Agreement
+      hint: Complete this form to book an event facility and acknowledge the rental terms. This form records the agreement; a staff member will confirm availability and finalize the contract.
       type: note
       options: []
       required: false
-    - id: 10
-      name: event_facility_rental_agreement_form_phone
-      label: Phone
-      hint: null
+    - id: 2
+      name: organization_name
+      label: Organization Name
+      hint: Enter the name of the organization or individual renting the facility.
       type: text
       options: []
-      required: false
-    - id: 11
-      name: event_facility_rental_agreement_form_email
-      label: Email
-      hint: null
+      required: true
+    - id: 3
+      name: contact_name
+      label: Primary Contact Name
+      hint: Enter the name of the person responsible for the booking.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_email
+      label: Contact Email
+      hint: Enter the email address for the rental confirmation and contract.
       type: email
       options: []
-      required: false
-    - id: 12
-      name: event_facility_rental_agreement_form_agreement_date
-      label: Agreement Date
-      hint: null
+      required: true
+    - id: 5
+      name: contact_phone
+      label: Contact Phone
+      hint: Enter a phone number where the primary contact can be reached.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: event_type
+      label: Event Type
+      hint: Select the type of event being held at the facility.
+      type: select_one
+      options:
+      - Conference
+      - Wedding
+      - Birthday Party
+      - Corporate Meeting
+      - Concert
+      - Community Event
+      - Other
+      required: true
+    - id: 7
+      name: event_date
+      label: Event Date
+      hint: Select the date of the event.
       type: date
       options: []
-      required: false
-    - id: 13
-      name: event_facility_rental_agreement_form_agreement_time
-      label: Agreement Time
-      hint: null
+      required: true
+    - id: 8
+      name: event_start_time
+      label: Event Start Time
+      hint: Enter the time the event will begin.
       type: time
+      options: []
+      required: true
+    - id: 9
+      name: event_end_time
+      label: Event End Time
+      hint: Enter the time the event will end.
+      type: time
+      options: []
+      required: false
+    - id: 10
+      name: expected_attendees
+      label: Expected Number Of Attendees
+      hint: Enter the approximate number of people expected to attend.
+      type: number
+      options: []
+      required: true
+    - id: 11
+      name: facility_name
+      label: Facility Name
+      hint: Enter the name of the facility being rented.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: rental_fee
+      label: Rental Fee
+      hint: Enter the agreed rental fee for the facility.
+      type: number
+      options: []
+      required: true
+    - id: 13
+      name: deposit_paid
+      label: Deposit Paid
+      hint: Enter the amount of any deposit already paid to hold the date.
+      type: number
       options: []
       required: false
     - id: 14
-      name: event_facility_rental_agreement_form_agreement_agr
-      label: Agreement Agreement
-      hint: null
-      type: select_one
-      options:
-      - Agree
-      - Disagree
-      required: false
+      name: agreement_date
+      label: Agreement Date
+      hint: Select the date this agreement is being signed.
+      type: date
+      options: []
+      required: true
     - id: 15
-      name: event_facility_rental_agreement_form_agreement_agr_date
-      label: Agreement Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: agree_to_terms
+      label: I Agree To The Rental Terms
+      hint: Confirm that you have read and accept the facility's rental terms, fees, and cancellation policy.
+      type: select_one
+      options:
+      - Agree
+      - Disagree
+      required: true
     - id: 16
-      name: event_facility_rental_agreement_form_agreement_agr_time
-      label: Agreement Agreement Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 17
-      name: event_facility_rental_agreement_form_agreement_agr_agr
-      label: Agreement Agreement Agreement
-      hint: null
-      type: select_one
-      options:
-      - Agree
-      - Disagree
-      required: false
-    - id: 18
-      name: event_facility_rental_agreement_form_agreement_agr_agr_date
-      label: Agreement Agreement Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 19
-      name: event_facility_rental_agreement_form_agreement_agr_agr_time
-      label: Agreement Agreement Agreement Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 20
-      name: event_facility_rental_agreement_form_agreement_agr_agr_agr
-      label: Agreement Agreement Agreement Agreement
-      hint: null
-      type: select_one
-      options:
-      - Agree
-      - Disagree
-      required: false
-    - id: 21
-      name: event_facility_rental_agreement_form_agreement_agr_agr_agr_date
-      label: Agreement Agreement Agreement Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 22
-      name: event_facility_rental_agreement_form_agreement_agr_agr_agr_time
-      label: Agreement Agreement Agreement Agreement Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 23
-      name: event_facility_rental_agreement_form_agreement_agr_agr_agr_agr
-      label: Agreement Agreement Agreement Agreement Agreement
-      hint: null
-      type: select_one
-      options:
-      - Agree
-      - Disagree
-      required: false
-    - id: 24
-      name: event_facility_rental_agreement_form_agreement_agr_agr_agr_agr_date
-      label: Agreement Agreement Agreement Agreement Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 25
-      name: event_facility_rental_agreement_form_agreement_agr_agr_agr_agr_time
-      label: Agreement Agreement Agreement Agreement Agreement Time
-      hint: null
-      type: time
+      name: comments
+      label: Comments
+      hint: Add any notes about the event, setup needs, or special requests.
+      type: text
       options: []
       required: false

@@ -1,26 +1,22 @@
-# promotional_material_delivery_form - Help Guide
+# Promotional Material Delivery Form - Help Guide
 ## Purpose
-The promotional_material_delivery_form is designed to collect and document the details of promotional materials delivered to customers or partners.
+This form documents the delivery of promotional materials to a customer, partner, or event location. It is used by marketing and logistics teams and by recipients to confirm what was sent, where it went, and when it arrived. The form captures recipient contact details, the type and description of the materials, and the delivery schedule.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Ensure that you have all the necessary information ready, including contact details, delivery date, time of day, promotional material type, and any other relevant details.
-2. Select the correct promotional material type from the drop-down list.
-3. Enter the promotional material details in the notes field.
-4. Enter the promotional material URL if applicable.
-5. Enter the promotional material size.
-6. Review the form carefully to ensure accuracy and completeness.
+Enter the recipient name, company, and contact email and phone so delivery can be confirmed. Add the delivery address, select the material type, and describe the items, quantities, or campaign they belong to. Choose the delivery date and time, add any handling or placement notes, and include a digital link if the material is online.
 
 ## Field-by-Field Explanation
-* **Contact Information** (`contact_information`, text, required/optional): Enter the contact information of the person responsible for delivering the promotional material.
-* **Promotional Material** (`promotional_material`, text, required/optional): Enter a brief description of the promotional material being delivered.
-* **Delivery Date** (`delivery_date`, date, required/optional): Enter the date on which the promotional material was delivered.
-* **Time of Day** (`time_of_day`, time, required/optional): Enter the time of day when the promotional material was delivered.
-* **Contact Person** (`contact_person`, text, required/optional): Enter the name of the person responsible for delivering the promotional material.
-* **Contact Email** (`contact_email`, email, required/optional): Enter the email address of the person responsible for delivering the promotional material.
-* **Contact Phone** (`contact_phone`, text, required/optional): Enter the phone number of the person responsible for delivering the promotional material.
-* **Promotional Material Details** (`promotional_material_details`, note, required/optional): Enter any additional details about the promotional material being delivered.
-* **Promotional Material Type** (`promotional_material_type`, select_one, required/optional): Select the type of promotional material being delivered (e.g., Printed Materials, Digital Materials, Other).
-* **Promotional Material URL** (`promotional_material_url`, text, required/optional): Enter the URL of the promotional material if applicable.
-* **Promotional Material Size** (`promotional_material_size`, number, required/optional): Enter the size of the promotional material.
+* **Recipient Name** (`recipient_name`, text, required): Full name of the person receiving the materials.
+* **Recipient Company or Organization** (`recipient_company`, text, optional): Company or organization for the delivery.
+* **Contact Email** (`contact_email`, email, required): Email for confirmation and follow-up.
+* **Contact Phone** (`contact_phone`, text, optional): Phone for coordination on delivery day.
+* **Delivery Address** (`delivery_address`, text, required): Street address, city, state, and postal code.
+* **Material Type** (`material_type`, select_one, required): Printed Materials, Digital Materials, Samples or Giveaways, Signage or Displays, or Other.
+* **Material Description** (`material_description`, text, required): Items, quantities, versions, or campaign name.
+* **Delivery Date** (`delivery_date`, date, required): Date materials were or will be delivered.
+* **Delivery Time** (`delivery_time`, time, optional): Time or window for the delivery.
+* **Additional Details** (`material_details`, note, optional): Handling, placement, or follow-up instructions.
+* **Material Link or URL** (`material_url`, text, optional): Download or preview link for digital materials.
+
+## Before Publishing
+This form is a delivery record, not proof of acceptance or compliance with brand or distribution agreements — confirm receipt separately where required. Verify that delivery addresses and material types match campaigns you are actually running, and that any digital links point to the correct, publicly shareable assets. Handle recipient contact information per your privacy policy and clarify who is responsible for confirming delivery and resolving missing or damaged items.

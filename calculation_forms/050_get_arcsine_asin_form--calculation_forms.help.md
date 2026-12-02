@@ -1,47 +1,28 @@
-# get-arcsine-asin-form - Help Guide
+# Arcsine And Arccosine Calculator - Help Guide
+
 ## Purpose
-This form is designed to compute various trigonometric calculations related to arcsine functions, particularly angles and acos values.
+This calculator form finds the two inverse trigonometric angles for a single ratio value: the arcsine (the angle whose sine equals the value) and the arccosine (the angle whose cosine equals the same value). It is meant for students checking homework, engineers and technicians doing quick trig work, and anyone who needs both inverse angles without opening a full math package. You supply one value between -1 and 1, pick degrees or radians, and the form records the two resulting angles at your preferred precision.
 
 ## How To Complete This Form
-1. Select the input angle from the drop-down menu provided.
-2. Choose the calculation option from the "Calculate ASIN" dropdown menu.
-3. Click on the "Calculate" button to initiate the calculation.
-4. Review the results in the "Result ASIN" field.
+1. Type your ratio value into **Input Value**. It must be between -1 and 1.
+2. Choose **Degrees** or **Radians** under **Angle Unit**.
+3. Optionally pick how many decimal places you want under **Decimal Places**.
+4. Read the computed angles from **Arcsine Result** and **Arccosine Result**.
 
 ## Field-by-Field Explanation
 
-* **Input Angle** (`input_angle`, number, required): Enter the input angle for the arcsine calculation.
-* **Calculate ASIN** (`calculate_asin`, select_one, optional): Select the calculation option for the arcsine function. Available options are ASIN, ASIN-1, ASIN-2, and ASIN-3.
-* **Result ASIN** (`result_asin`, number, optional): The result of the arcsine calculation.
-* **Result Angle** (`result_angle`, number, optional): The result angle of the calculation.
-* **Calculate ACOs** (`calculate_acos`, select_multiple, optional): Select one or more ACOs options for the calculation.
-* **Result ACOs** (`result_acos`, number, optional): The result of the ACOs calculation.
-* **Result Arcos** (`result_arcos`, number, optional): The result arcos of the calculation.
-* **Calculate ACOs1** (`calculate_acos1`, select_multiple, optional): Select one or more ACOs1 options for the calculation.
-* **Result ACOs1** (`result_acos1`, number, optional): The result ACOs1 of the calculation.
-* **Calculate ACOs2** (`calculate_acos2`, select_multiple, optional): Select one or more ACOs2 options for the calculation.
-* **Result ACOs2** (`result_acos2`, number, optional): The result ACOs2 of the calculation.
-* **Calculate ACOs3** (`calculate_acos3`, select_multiple, optional): Select one or more ACOs3 options for the calculation.
-* **Result ACOs3** (`result_acos3`, number, optional): The result ACOs3 of the calculation.
-* **Calculate ACOs4** (`calculate_acos4`, select_multiple, optional): Select one or more ACOs4 options for the calculation.
-* **Result ACOs4** (`result_acos4`, number, optional): The result ACOs4 of the calculation.
-* **Calculate ACOs5** (`calculate_acos5`, select_multiple, optional): Select one or more ACOs5 options for the calculation.
-* **Result ACOs5** (`result_acos5`, number, optional): The result ACOs5 of the calculation.
-* **Result ACOs (3)** (`result_acos`, number, optional): The result of the ACOs calculation.
-* **Result Arcsine** (`result_arcsine`, number, optional): The result of the arcsine calculation.
-* **Result Arcos 2** (`result_arcos_2`, number, optional): The result arcos of the calculation.
-* **Calculate ACOs6** (`calculate_acos6`, select_multiple, optional): Select one or more ACOs6 options for the calculation.
-* **Result ACOs6** (`result_acos6`, number, optional): The result ACOs6 of the calculation.
-* **Result Acos7** (`result_acos7`, number, optional): The result Acos of the calculation.
-* **Result Arcsine Asin** (`result_arcsine_asin`, number, optional): The result of the arcsine and asin calculation.
-* **Result ASIN 1** (`result_asin_1`, number, optional): The result asin 1 of the calculation.
-* **Calculate ACOs6** (`calculate_acos6`, select_multiple, optional): Select one or more ACOs6 options for the calculation.
-* **Result ACOs6** (`result_acos6`, number, optional): The result ACOs6 of the calculation.
-* **Result Acos7** (`result_acos7`, number, optional): The result Acos of the calculation.
-* **Result Arcsine Asin** (`result_arcsine_asin_1`, number, optional): The result arcsine and asin of the calculation.
+* **Input Value** (`input_value`, number, required): The ratio between -1 and 1 that you want to invert.
+* **Angle Unit** (`angle_unit`, select_one, required): Whether results are expressed in degrees or radians.
+* **Decimal Places** (`decimal_places`, select_one, optional): Rounding preference applied to both results.
+* **Arcsine Result** (`arcsine_result`, number, optional): The angle whose sine equals the input value.
+* **Arccosine Result** (`arccosine_result`, number, optional): The angle whose cosine equals the input value.
 
 ## Tips
-* Double-check your input angle to ensure it's correct.
-* Review the results carefully to understand their meaning and significance.
-* If you're unsure about any of the calculations, refer to the form's purpose and instructions.
-* If you need further assistance, contact the form administrator or support team.
+* Values outside -1 to 1 have no real arcsine or arccosine; double-check your entry if a result looks wrong.
+* Degrees and radians differ by a factor of about 57.3, so make sure the unit matches the rest of your work.
+* For exact symbolic answers or complex-number inputs, use a full computer algebra tool instead.
+
+## Before Publishing
+* This form performs display-level rounding only; confirm the decimal-place setting meets the precision needs of your workflow before relying on the output.
+* Results assume real-valued inputs between -1 and 1; add an input validation rule on your form platform to reject out-of-range entries before publishing.
+* If you embed this calculator on an educational site, pair it with your own curriculum guidance rather than presenting it as a substitute for learning the underlying math.

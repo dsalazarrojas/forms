@@ -1,6 +1,6 @@
 # Art Inventory Information Record Form - Help Guide
 ## Purpose
-The Art Inventory Information Record Form is used to collect and record information about art pieces in your collection. This form helps to ensure accurate and up-to-date information about each artwork, making it easier to manage and maintain your inventory.
+The Art Inventory Information Record Form is used to collect and record the details of each artwork in a collection — artist, medium, dimensions, condition, provenance, value, insurance, and rights. Museum staff, gallery registrars, and collection managers use it to keep an accurate, up-to-date record of every piece for care, insurance, and planning. The completed record also supports future research, loan, and conservation decisions.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
@@ -50,4 +50,8 @@ To complete this form, follow these steps:
 * **Notes**: Additional notes or comments about the artwork (if applicable).
 * **Recorded By**: The name of the person recording the artwork's information.
 
-Note: This documentation is based on the provided YAML and should be adjusted according to your specific needs and requirements.
+## Before Publishing
+- This form records collection values, insurance figures, and location details that are sensitive. Keep completed records accessible only to registrars and staff who need them, and store them in line with your organization's security and data-protection policies.
+- Values entered here (acquisition cost, current value, insurance value) are your own records, not certified appraisals. Do not present them as formal appraisals — a professional appraisal is a separate document.
+- Provenance, attribution, and copyright or reproduction-rights fields are the owner's information and are not verified legal title or a guarantee of authenticity. Have legal or a provenance specialist review entries that affect ownership claims before publishing records publicly.
+- Confirm the condition scale and artwork categories match how your collection actually classifies works, and keep the artist, exhibition, and bibliography fields ready for the research your collection undertakes.

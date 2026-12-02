@@ -1,44 +1,26 @@
-# Reopening Attendance Confirmation Form - Help Guide
+# Reopening Attendance Confirmation Form
+
 ## Purpose
-The Reopening Attendance Confirmation Form is used to confirm the presence of a student or staff member at a school or workplace setting after an initial absence.
 
-## How To Complete This Form
-To complete this form, follow these steps:
+This form confirms that a student or staff member is returning to a school or workplace after an absence, and records when and where the return happens. Administrators and attendance coordinators use it to keep a clear, timely record of who is back and in what mode (in person or remote). It collects the type of site, location, return date and time, physical presence, and contact details for follow-up.
 
-1. Select the school or workplace from the provided options.
-2. Enter the location where the student or staff member was present.
-3. Choose the date they returned.
-4. Select the time of their return.
-5. Confirm if the student or staff member is physically present.
-6. Enter any additional comments or notes.
-7. If applicable, select the tool assigned to them and provide the tool's name and version.
-8. Confirm if the form is true or false.
-9. Enter the submitter's name or select from the provided options.
-10. Enter any additional comments or submitter's information.
+## Field guide
 
-## Field-by-Field Explanation
-* **School or Workplace**: Select the school or workplace the student or staff member attended. This field is required.
-* **Location**: Enter the specific location within the school or workplace where the student or staff member was present. This field is optional.
-* **Date**: Enter the date the student or staff member returned to the school or workplace. This field is optional.
-* **Time**: Enter the time the student or staff member returned to the school or workplace. This field is optional.
-* **Physical Attendance**: Confirm if the student or staff member is physically present at the school or workplace. This field is optional.
-* **Notes**: Enter any additional comments or notes about the attendance. This field is optional.
-* **Email**: Enter the student's or staff member's email address. This field is optional.
-* **Phone**: Enter the student's or staff member's phone number. This field is optional.
-* **Confirmation**: Confirm if the form is true or false. This field is optional.
-* **Assigned Tool**: Select the tool assigned to the student or staff member. This field is optional.
-* **Other Tool**: Enter the tool name and version if not listed in the assigned tools. This field is optional.
-* **Other Tool Name**: Enter the tool name. This field is optional.
-* **Tool Version**: Enter the tool version. This field is optional.
-* **Comments**: Enter any additional comments or feedback. This field is optional.
-* **Submitted at**: Enter the date the form was submitted. This field is optional.
-* **Submitted by**: Select the submitter's name or choose from the provided options. This field is optional.
-* **Submitter Info**: Enter the submitter's information. This field is optional.
-* **Created at**: Enter the date the form was created. This field is optional.
-* **Updated at**: Enter the date the form was last updated. This field is optional.
-* **Deleted at**: Enter the date the form was deleted. This field is optional.
-* **Deleted by**: Select the deleted user's name or choose from the provided options. This field is optional.
-* **Deleted Reason**: Enter the reason for deletion. This field is optional.
-* **Deleted user info**: Enter the deleted user's information. This field is optional.
-* **Comments**: Enter any additional comments or feedback. This field is optional.
-* **Confirmation**: Confirm if the form is true or false. This field is optional.
+- **School or Workplace** — Whether the person is returning to a school or a workplace (required).
+- **Location** — The building or site where the person is returning (required).
+- **Return Date** — The date the person returned (required).
+- **Return Time** — Optional time of return on that date, if your records track it.
+- **Will the Person Be Physically Present?** — Confirm whether attendance is in person or remote (required).
+- **Name of Person Confirming** — The student, staff member, or representative submitting the confirmation (required).
+- **Contact Email** — Optional email for follow-up questions.
+- **Contact Phone** — Optional phone number for follow-up.
+- **Additional Notes** — Optional notes such as schedule changes or accommodations.
+
+The identifying and presence fields are required so the record is complete and unambiguous; contact and notes fields are optional so submitters can share only what is needed.
+
+## Before publishing
+
+- Clarify whether the form is only for confirmed returns, or also for planned returns ahead of time — the field wording ("returned" vs. "returning") should match the intended workflow.
+- Decide what "physical presence" means for your site (for example, whether remote attendance still counts as present for record-keeping) and explain that in the field hint before publishing.
+- If the form is used in a health or reopening context, do not imply that completing it confirms medical clearance or compliance with any public-health requirement unless your institution has explicitly required it.
+- If contact details are stored in a student or personnel record system, confirm the storage and retention rules that apply before going live.

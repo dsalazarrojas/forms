@@ -1,9 +1,7 @@
-> <thinking> This form, "Clinical Workflow Research Recording Consent Form", is intended to obtain informed consent from participants in clinical research studies. The form is designed to cover various aspects of the recording process, from consent to use of the recordings, to the handling of participant's data, to the protection of their rights. It ensures participants understand the purpose and scope of the recordings and gives them an opportunity to opt out or withdraw consent if needed. The form must be completed accurately by both the participant and the investigator to establish a legal and ethical basis for the recordings. This guide will cover each section of the form, explaining the required information, and providing examples to aid in the completion process.
-
 # Clinical Workflow Research Recording Consent Form - Help Guide
 
 ## Purpose
-This form is used to obtain informed consent for audio or video recordings of clinical workflow for research purposes. It ensures that participants understand the scope and purpose of the recordings and provides a legal and ethical basis for the recordings.
+This form is used to obtain informed consent from clinical staff before audio or video recordings of their clinical workflow are made for research purposes. It documents that the participant understands what will be recorded, how the recordings and any protected health information will be handled, and what their rights are. The signed form records the participant's consent for the research team and becomes part of the study record.
 
 ## How To Complete This Form
 To complete this form, please follow these steps:
@@ -64,7 +62,7 @@ To complete this form, please follow these steps:
 - **Have All Your Questions Been Answered** (`questions_answered`, `select_one`, required): Select 'Yes All Questions Answered' to confirm your understanding.
   - This ensures you understand your rights and responsibilities.
 - **Please List Remaining Questions** (`remaining_questions`, `text`, optional): If you still have questions, list them here.
-- **Have You Received a Copy of This Form** (`copy_of_form`, `select_one`, required): Select 'True' to confirm you have received a copy of this form.
+- **Have You Received a Copy of This Form** (`copy_of_form`, `select_one`, required): Select 'Yes' to confirm you have received a copy of this form.
   - This ensures you have a record of your consent.
 - **Your Decision** (`participant_decision`, `select_one`, required): Select 'I Agree to Participate' to confirm your decision.
   - This ensures you are aware of your rights and responsibilities.
@@ -91,3 +89,10 @@ To complete this form, please follow these steps:
 - Sign and date the form to confirm your consent.
 - Ensure a witness (if applicable) signs and dates the form as well.
 - Return the form to the investigator for review and processing.
+
+## Before publishing
+- Review this form with your institution's research ethics board (IRB) and make sure the consent language matches the approved protocol before it is used with participants.
+- This is a research-consent template, not legal advice, and completing it does not by itself guarantee the recordings comply with HIPAA, GDPR, or other applicable privacy and research rules for your jurisdiction.
+- Configure the form so that any "No I Need More Information" answer blocks submission and routes the record to the investigator; consent is only valid once questions have been answered.
+- Make the storage, access, retention, and destruction details in the form match the study's actual data management plan before participants sign, and keep a process to pause or delete recordings when a participant withdraws consent.
+- If the participant selects "I Do Not Agree to Participate," the workflow must prevent them from being recorded at all.

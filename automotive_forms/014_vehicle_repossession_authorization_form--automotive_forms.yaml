@@ -1,170 +1,171 @@
 inputSchema:
   type: object
   properties:
-    title: vehicle_repossession_authorization_form
+    title: Vehicle Repossession Authorization
     pages:
     - id: 1
       name: vehicle_year
       label: Vehicle Year
-      hint: null
+      hint: Four-digit model year from the title or registration
       type: number
       options: []
       required: true
     - id: 2
       name: vehicle_make
       label: Vehicle Make
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
+      hint: Manufacturer such as Toyota, Ford, or Honda
+      type: text
+      options: []
       required: true
     - id: 3
       name: vin
-      label: VIN
-      hint: null
-      type: number
+      label: Vehicle Identification Number
+      hint: 17-character VIN from the dashboard or door jamb
+      type: text
       options: []
       required: true
     - id: 4
       name: vehicle_model
       label: Vehicle Model
-      hint: null
+      hint: Model name such as Camry or Civic
       type: text
       options: []
       required: true
     - id: 5
       name: vehicle_color
       label: Vehicle Color
-      hint: null
+      hint: Exterior color as listed on the registration
       type: text
       options: []
       required: true
     - id: 6
       name: vehicle_year_purchased
-      label: Year Purchased
-      hint: null
+      label: Date of Purchase or Loan Origination
+      hint: Date the loan or lease began
       type: date
       options: []
-      required: true
+      required: false
     - id: 7
       name: vehicle_current_value
-      label: Vehicle Current Value
-      hint: null
+      label: Estimated Current Value
+      hint: Approximate market value in US dollars, numbers only
       type: number
       options: []
-      required: true
+      required: false
     - id: 8
       name: repossession_reason
-      label: Repossession Reason
-      hint: null
+      label: Reason for Repossession
+      hint: Brief factual basis such as payment default — keep it objective
       type: text
       options: []
       required: true
     - id: 9
       name: repossession_date
-      label: Repossession Date
-      hint: null
-      type: time
+      label: Requested Repossession Date
+      hint: Date the lender authorizes recovery to proceed
+      type: date
       options: []
       required: true
     - id: 10
       name: repo_status
-      label: Repo Status
-      hint: null
+      label: Current Account Status
+      hint: Status of the loan account at the time of authorization
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Active Default
+      - In Cure Period
+      - Pending Review
       required: true
     - id: 11
       name: lender_name
-      label: Lender Name
-      hint: null
+      label: Lender or Lienholder Name
+      hint: Legal name of the financial institution authorizing the action
       type: text
       options: []
       required: true
     - id: 12
       name: lender_phone
       label: Lender Phone
-      hint: null
+      hint: Direct line for the lender contact handling this account
       type: text
       options: []
       required: true
     - id: 13
       name: notes
-      label: Notes
-      hint: null
+      label: Recovery Instructions
+      hint: Approved locations, time restrictions, or safety notes
       type: note
       options: []
       required: false
     - id: 14
       name: repo_service
-      label: Repo Service
-      hint: null
-      type: select_multiple
+      label: Type of Recovery Service Authorized
+      hint: What is being authorized for this assignment
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - Full Repossession
+      - Field Visit and Contact Attempt Only
+      - Voluntary Surrender Coordination
       required: true
     - id: 15
       name: assigned_to
-      label: Assigned To
-      hint: null
+      label: Assigned Agency or Agent
+      hint: Licensed recovery company or individual assigned
       type: text
       options: []
       required: true
     - id: 16
       name: assigned_date
-      label: Assigned Date
-      hint: null
+      label: Assignment Date
+      hint: Date this authorization was issued to the agent
       type: date
       options: []
       required: true
     - id: 17
       name: assigned_time
-      label: Assigned Time
-      hint: null
+      label: Assignment Time
+      hint: Time the assignment was authorized, if tracked separately
       type: time
       options: []
       required: false
     - id: 18
       name: lender_email
       label: Lender Email
-      hint: null
+      hint: Email for the lender contact to receive updates
       type: email
       options: []
       required: true
     - id: 19
       name: report
-      label: Report
-      hint: null
-      type: select_multiple
+      label: Reporting Required?
+      hint: Whether the agent must file a condition or status report
+      type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
     - id: 20
       name: repo_status2
-      label: Repo Status 2
-      hint: null
+      label: Authorization Status
+      hint: Whether this authorization is currently active or withdrawn
       type: select_one
       options:
-      - Active
-      - Inactive
+      - Authorized — Active
+      - On Hold
+      - Withdrawn or Cancelled
       required: true
     - id: 21
       name: lender_notes
-      label: Lender Notes
-      hint: null
+      label: Lender Additional Notes
+      hint: Any extra conditions or limits from the lienholder
       type: note
       options: []
       required: false
     - id: 22
       name: comments
-      label: Comments
-      hint: null
-      type: select_multiple
+      label: Agent Acknowledgment Required?
+      hint: Does the assigned agent need to confirm acceptance in writing
+      type: select_one
       options:
       - 'Yes'
       - 'No'

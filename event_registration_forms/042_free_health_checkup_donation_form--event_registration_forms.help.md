@@ -1,58 +1,33 @@
-# free_health_checkup_donation_form - Help Guide
+# Free Health Checkup Donation Form - Help Guide
 ## Purpose
-This form collects information from donors and event organizers for donations and events.
+This form registers attendees for a free community health checkup event and optionally collects donations that help keep the checkups free. Health screening staff and event volunteers use the responses to plan appointment slots, confirm attendance, and process donor pledges. It collects the attendee's contact details, preferred checkup date and location, and donation information if they choose to give.
 
 ## How To Complete This Form
 To complete this form, follow these steps:
-1. Fill in your First Name and Last Name in the corresponding fields.
-2. Enter your Email address for communication purposes.
-3. Specify the Donation Amount you want to donate.
-4. Choose the Frequency of Donation (Monthly, Quarterly, Annually) and the Frequency of Donation Frequency (Monthly, Quarterly, Annually).
-5. Select the Donation Method (Cash, Online, In-person).
-6. Enter the Notes if you have any additional information.
-7. Choose the Contact Method (Phone, Email, In-person).
-8. Enter the Contact Info for the person you want to contact.
-9. Specify the Event Date and Event Time for the event.
-10. Enter the Donor Name.
-11. Enter the Event Location.
-12. Enter the Event Description.
-13. Enter the Contact Person's name.
-14. Enter the Contact Phone number.
-15. Enter the Contact Email.
-16. Select the Payment Method (Cash, Credit Card, Mobile Payment).
-17. Choose the Payment Frequency (Monthly, Quarterly, Annually).
-18. Enter the Additional Details if you have any.
-19. Select the Donor Frequency (Single, One-time, Ongoing).
-20. Enter the Notes for any additional information.
-21. Enter the Event Date 2 and Event Time 2 (if the event has a second date and time).
-22. Fill in all the fields accurately and thoroughly.
+1. Enter your First Name and Last Name as they should appear on your event badge.
+2. Provide your Email address so the organizers can confirm your appointment and send reminders.
+3. Pick your Preferred Checkup Date. Choose a Preferred Checkup Time and Preferred Event Location if you have a preference.
+4. If you would like to support the program, enter a Donation Amount, then choose a Donation Frequency and Donation Method.
+5. Tell us your Contact Preference so we know how to reach you with updates.
+6. Add any questions or accessibility needs in Additional Details.
+7. Review your answers before submitting so your appointment details are correct.
 
 ## Field-by-Field Explanation
 
-* **First Name** (`First Name`, `text`, required): Please enter your first name.
-* **Last Name** (`Last Name`, `text`, required): Please enter your last name.
-* **Email** (`Email`, `email`, required): Enter your email address for communication purposes.
-* **Donation Amount** (`Donation Amount`, `number`, required): Specify the amount you want to donate.
-* **Frequency of Donation** (`Frequency of Donation`, `select_multiple`, optional): Choose how often you would like to donate (Monthly, Quarterly, Annually).
-* **Frequency of Donation Frequency** (`Frequency of Donation Frequency`, `select_one`, optional): Choose the frequency of your donation (Monthly, Quarterly, Annually).
-* **Donation Method** (`Donation Method`, `select_one`, optional): Select the method of your donation (Cash, Online, In-person).
-* **Notes** (`Notes`, `note`, optional): Enter any additional information you want to provide.
-* **Contact Method** (`Contact Method`, `select_one`, optional): Choose the method of contact (Phone, Email, In-person).
-* **Contact Info** (`Contact Info`, `text`, optional): Enter the contact information for the person you want to contact.
-* **Event Date** (`Event Date`, `date`, optional): Enter the date of the event.
-* **Event Time** (`Event Time`, `time`, optional): Enter the time of the event.
-* **Donor Name** (`Donor Name`, `text`, optional): Enter your name as a donor.
-* **Event Location** (`Event Location`, `text`, optional): Enter the location of the event.
-* **Event Description** (`Event Description`, `text`, optional): Enter a brief description of the event.
-* **Contact Person** (`Contact Person`, `text`, optional): Enter the name of the contact person.
-* **Contact Phone** (`Contact Phone`, `text`, optional): Enter the phone number of the contact person.
-* **Contact Email** (`Contact Email`, `email`, optional): Enter the email of the contact person.
-* **Payment Method** (`Payment Method`, `select_multiple`, optional): Select the payment method (Cash, Credit Card, Mobile Payment).
-* **Payment Frequency** (`Payment Frequency`, `select_one`, optional): Choose the payment frequency (Monthly, Quarterly, Annually).
-* **Additional Details** (`Additional Details`, `text`, optional): Enter any additional details you want to provide.
-* **Donor Frequency** (`Donor Frequency`, `select_one`, optional): Select the donor frequency (Single, One-time, Ongoing).
-* **Notes** (`Notes`, `note`, optional): Enter any additional information you want to provide.
-* **Event Date 2** (`Event Date 2`, `date`, optional): Enter the date of the second event.
-* **Event Time 2** (`Event Time 2`, `time`, optional): Enter the time of the second event.
+* **First Name** (`First Name`, `text`, required): Your first name as it should appear on your event badge.
+* **Last Name** (`Last Name`, `text`, required): Your last name as it should appear on your event badge.
+* **Email** (`Email`, `email`, required): The address we will use to confirm your appointment and send reminders.
+* **Phone Number** (`Phone Number`, `text`, optional): A number the organizers can use if they need to reach you on the day of the checkup.
+* **Preferred Checkup Date** (`Preferred Checkup Date`, `date`, required): The day you would like to attend the free health checkup.
+* **Preferred Checkup Time** (`Preferred Checkup Time`, `time`, optional): A preferred slot if you have one; availability is confirmed by the organizers.
+* **Preferred Event Location** (`Preferred Event Location`, `text`, optional): The venue or location you plan to visit.
+* **Donation Amount** (`Donation Amount`, `number`, optional): The amount you wish to contribute. Enter 0 to attend without donating.
+* **Donation Frequency** (`Donation Frequency`, `select_one`, optional): Whether this is a One-time, Monthly, or Annually recurring gift.
+* **Donation Method** (`Donation Method`, `select_one`, optional): Whether you prefer to give by Cash, Online, or In-person.
+* **Contact Preference** (`Contact Preference`, `select_one`, optional): How the organizers should reach you: Email, Phone, or In-person.
+* **Additional Details** (`Additional Details`, `text`, optional): Questions, accessibility needs, or any other information you want the organizers to know.
 
-Tips: Please ensure to fill in all required fields carefully and accurately to avoid any errors. If you are unsure about any field, please consult with the event organizers or contact persons.
+Tips: Double-check your email and preferred date before submitting, since appointment confirmations go out by email. If you are unsure about anything, contact the event organizers directly before filling out the form.
+
+## Before publishing
+This form collects contact details and donation pledges for a health checkup event, so handle the information accordingly. Do not ask for or store detailed medical histories or diagnoses on this form; it is for registration and donations only, and the checkup itself is a screening opportunity rather than a diagnosis or a substitute for a visit to your doctor. Keep all responses confidential, limit who can see the submitted data, and follow your local health-data privacy requirements (for example, HIPAA where it applies) before storing or sharing any information collected here. If you use a third-party payment processor for online donations, confirm the processor meets payment card industry standards and that donation amounts are handled securely. Re-check that the event date, location, and any sponsor or partner names you mention in your promotional copy are accurate before going live.

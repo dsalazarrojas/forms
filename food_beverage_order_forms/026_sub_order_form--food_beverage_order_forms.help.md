@@ -1,71 +1,34 @@
-<thinking>
-
-To create a help guide for this form, I will need to understand the purpose of the form and how the user can complete it. Based on the provided YAML, it appears that this form is used for sub-orders, likely in a food or beverage ordering context. 
-
-The form appears to collect information related to sub-orders, including order details, customer information, payment method, order status, and order items. This form is likely used by a business that sells subs and other food items, and the sub-order form is used to place and manage orders.
-
-Here is the help guide for the form:
-
-# sub_order_form - Help Guide
+# Sub Order Form - Help Guide
 
 ## Purpose
-This form is used to place sub-orders for our business. You can use this form to provide us with the necessary information to complete your order.
+This form lets customers place a sub sandwich order for pickup, including their contact details, the type and size of sub they want, bread, condiments, and any special instructions. The shop's staff uses the submitted orders to build and schedule the food so it is ready when the customer arrives. The form collects the customer's name, email, phone number, sub selection, quantity, optional pickup date and time, payment preference, and special instructions.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Enter your name in the "Name" field.
-2. Enter your email address in the "Email" field. This will be used to contact you with order updates.
-3. Enter your phone number in the "Phone" field.
-4. Select your payment method from the "Payment Method" field. You can choose from Stripe, PayPal, or Cash.
-5. Select your payment gateway from the "Payment Gateway" field. You can choose from Stripe, PayPal, or Cash.
-6. Enter the total cost of your order in the "Order Total" field. This is optional but will help us process your order accurately.
-7. Enter any additional notes about your order in the "Order Notes" field.
-8. Select a date for your order in the "Date" field.
-9. Select a time for your order in the "Time" field.
-10. Enter any comments about your order in the "Order Comments" field.
-11. Select the status of your order from the "Order Status" field. You can choose from Pending, Processing, or Completed.
-12. Select a date for your order in the "Order Date" field.
-13. Select a time for your order in the "Order Time" field.
-14. Enter a message to the customer in the "Customer Message" field.
-15. Enter the number of sub-orders you are placing in the "Sub Count" field. This is optional but will help us process your order accurately.
-16. Select the size of your sub-order from the "Sub Size" field. You can choose from Small, Medium, or Large.
-17. Select the type of sub-order from the "Sub Type" field. You can choose from Veggie, Meat, Turkey, Tuna, Chicken, or Fish.
-18. Select the type of bread from the "Bread" field. You can choose from Whole Wheat, White, Rye, or Gluten Free.
-19. Select any condiments you would like on your sub-order from the "Condiment" field. You can choose from Mayonnaise, Mustard, Ketchup, Relish, or Ranch.
-20. Enter any special instructions for your order in the "Special Instructions" field.
+1. Enter your name, email address, and phone number so we can confirm the order.
+2. Choose the type of sub, the size, and the bread for your order.
+3. Select any condiments you would like, or skip this if you prefer none.
+4. Enter how many subs of this type you are ordering.
+5. Optionally pick the date and time you would like to pick up your order.
+6. Choose how you will pay, then add any special instructions before submitting.
 
 ## Field-by-Field Explanation
-* **Order Details** (`1`, `text`, required/optional): Enter a brief description of your order.
-* **Name** (`2`, `text`, required/optional): Enter your name.
-* **Email** (`3`, `email`, required/optional): Enter your email address.
-* **Phone** (`4`, `text`, required/optional): Enter your phone number.
-* **Payment Method** (`5`, `select_one`, required/true): Select your payment method from the dropdown list.
-* **Payment Gateway** (`6`, `select_one`, required/true): Select your payment gateway from the dropdown list.
-* **Order Total** (`7`, `number`, required/optional): Enter the total cost of your order.
-* **Order Notes** (`8`, `note`, required/optional): Enter any additional notes about your order.
-* **Date** (`9`, `date`, required/optional): Select a date for your order.
-* **Time** (`10`, `time`, required/optional): Select a time for your order.
-* **Order Comments** (`11`, `text`, required/optional): Enter any comments about your order.
-* **Order Status** (`12`, `select_one`, required/true): Select the status of your order from the dropdown list.
-* **Order Date** (`13`, `date`, required/optional): Select a date for your order.
-* **Order Time** (`14`, `time`, required/optional): Select a time for your order.
-* **Customer Message** (`15`, `text`, required/optional): Enter a message to the customer.
-* **Order Number** (`16`, `number`, required/optional): Enter the number of sub-orders you are placing.
-* **Total Sub Total** (`17`, `number`, required/optional): Enter the total cost of your sub-orders.
-* **Order Items** (`18`, `select_multiple`, required/true): Select the items to be included in your sub-order from the dropdown list.
-* **Customer Message** (`19`, `text`, required/optional): Enter a message to the customer.
-* **Sub Count** (`20`, `number`, required/optional): Enter the number of sub-orders you are placing.
-* **Sub Size** (`21`, `select_one`, required/true): Select the size of your sub-order from the dropdown list.
-* **Sub Type** (`22`, `select_multiple`, required/true): Select the type of sub-order from the dropdown list.
-* **Bread** (`23`, `select_multiple`, required/true): Select the type of bread from the dropdown list.
-* **Condiment** (`24`, `select_multiple`, required/true): Select any condiments you would like on your sub-order from the dropdown list.
-* **Special Instructions** (`25`, `text`, required/optional): Enter any special instructions for your order.
+* **Full Name**: Enter the name the order should be placed under.
+* **Email Address**: Enter an email address so we can send your order confirmation.
+* **Phone Number**: Enter a phone number in case we need to reach you about your order.
+* **Sub Type**: Choose the type of sub you would like, such as Veggie, Turkey, or Tuna.
+* **Sub Size**: Choose the size of your sub: Small, Medium, or Large.
+* **Bread**: Choose the bread for your sub. Gluten-free bread is prepared with care but in the same kitchen as other breads.
+* **Condiments**: Optional. Choose any condiments, such as Mayonnaise or Mustard. Leave blank if you want none.
+* **Quantity**: Enter how many subs of this type you are ordering.
+* **Pickup Date**: Optional. Choose the date you plan to pick up the order.
+* **Pickup Time**: Optional. Choose the time you plan to pick up the order.
+* **Payment Method**: Choose whether you will pay when you pick up the order or pay online.
+* **Special Instructions**: Optional. Add any special instructions, such as allergies or a specific request.
 
 ## Tips
-* Make sure to complete all required fields.
-* Double-check your order details before submitting.
-* Enter accurate and complete information in all fields.
-* If you have any questions or concerns, contact us directly.
+* Double-check your sub type, size, and bread before submitting so your order is made correctly.
+* If you have a food allergy, mention it in Special Instructions and confirm in person at pickup.
+* Provide a phone number you actually check, in case we need to call about a delay or substitution.
 
-Please note that this help guide is based on the provided YAML fields, and the explanations are concrete and practical. If there are any discrepancies or inconsistencies, please let me know.
+## Before Publishing
+Before you publish this form, confirm the shop's actual menu items, prices, sizes, and available pickup windows so the options match what your staff can fulfill. If you collect payment online, make sure the payment integration is set up and tested before linking it, and do not claim PCI compliance or a specific card processor unless the shop has actually contracted one. Since food is prepared in a shared kitchen, include an allergen cross-contamination disclaimer rather than guaranteeing a gluten-free or allergy-safe meal. Confirm the order confirmation workflow, including who receives submissions and how the customer learns their order is ready.

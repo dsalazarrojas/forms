@@ -1,186 +1,86 @@
 inputSchema:
   type: object
   properties:
-    title: coxswain_application_form
+    title: Rowing Club Coxswain Application Form
     pages:
     - id: 1
-      name: club_details
-      label: club_details
-      hint: null
+      name: full_name
+      label: Full Name
+      hint: Your full name as it appears on your ID.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: personal_details
-      label: personal_details
-      hint: null
+      name: email
+      label: Email
+      hint: Email address for all application correspondence.
+      type: email
+      options: []
+      required: true
+    - id: 3
+      name: phone
+      label: Phone
+      hint: Best phone number to reach you.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: availability
-      label: availability
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
       required: true
     - id: 4
-      name: experience
-      label: experience
-      hint: null
+      name: club_name
+      label: Rowing Club
+      hint: Name of the club you are applying to cox for.
       type: text
       options: []
-      required: false
+      required: true
     - id: 5
-      name: availability
-      label: availability
-      hint: null
-      type: time
+      name: experience
+      label: Coxing Experience
+      hint: Describe your experience as a coxswain, including any boats or crews you have coxed.
+      type: text
       options: []
       required: true
     - id: 6
-      name: coxswain_details
-      label: coxswain_details
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 7
-      name: emergency_contacts
-      label: emergency_contacts
-      hint: null
+      name: qualifications
+      label: Qualifications and Training
+      hint: Any certifications or training relevant to coxing, such as safety or first aid courses.
       type: text
       options: []
       required: false
+    - id: 7
+      name: availability
+      label: Availability
+      hint: When you are generally available for training and regattas.
+      type: select_one
+      options:
+      - Weekday mornings
+      - Weekday evenings
+      - Weekends
+      - Flexible or all times
+      required: true
     - id: 8
-      name: additional_comments
-      label: additional_comments
-      hint: null
+      name: availability_notes
+      label: Availability Notes
+      hint: Times or days you cannot cover, if any.
       type: text
       options: []
       required: false
     - id: 9
-      name: submit
-      label: submit
-      hint: null
+      name: emergency_contact
+      label: Emergency Contact
+      hint: Name and phone number of someone to reach in an emergency during training.
       type: text
       options: []
-      required: false
+      required: true
     - id: 10
-      name: confirm
-      label: confirm
-      hint: null
-      type: select_one
-      options:
-      - Option 1
-      - Option 2
-      - Option 3
-      required: true
+      name: additional_comments
+      label: Additional Comments
+      hint: Anything else that supports your application.
+      type: text
+      options: []
+      required: false
     - id: 11
-      name: confirm_details
-      label: confirm_details
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
-      name: email
-      label: email
-      hint: null
-      type: email
-      options: []
-      required: true
-    - id: 13
-      name: phone
-      label: phone
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: file1
-      label: file1
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: file2
-      label: file2
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: file3
-      label: file3
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: file4
-      label: file4
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: file5
-      label: file5
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: file6
-      label: file6
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: file7
-      label: file7
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: file8
-      label: file8
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: file9
-      label: file9
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: file10
-      label: file10
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: file11
-      label: file11
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: file12
-      label: file12
-      hint: null
+      name: supporting_documents
+      label: Supporting Documents
+      hint: Links or file paths to any supporting documents, such as a resume or references.
       type: text
       options: []
       required: false

@@ -1,46 +1,31 @@
-# withdrawal Authorization Form - Help Guide
-## Purpose
+# Student Early Departure Authorization
 
-The **withdrawal Authorization Form** is a document used for authorizing a student's early departure from school due to unforeseen circumstances. This form is typically completed by the parent or guardian of the student and requires their signature of consent.
+## Purpose
+This form authorizes a student's early departure from school when a parent or guardian cannot be present for in-person pickup. It is used by parents or legal guardians to request that the school release the student at a specific time for an appointment or family reason, and by school staff to verify identity and document approval. The record links the student, the authorizing adult, and the staff who approved the release.
 
 ## How To Complete This Form
-
-To complete this form, follow these steps:
-
-1. Fill in the **Parent or Guardian** section with your name and relationship to the student.
-2. Select the **Relationship to Student** field to indicate your relationship to the student (e.g., Mother, Father, Grandparent, Guardian, or Other).
-3. Enter the **Name**, **Student Date of Birth**, and **Student Contact Information** (email, phone, address) if applicable.
-4. Provide a brief **Reason for Early Departure**.
-5. Sign the **Parent or Guardian Signature** field to confirm your agreement.
-6. If applicable, sign the **Teacher Signature** field to confirm the teacher's knowledge of the early departure.
-7. Fill in the **School ID** and **School Name** fields, if applicable.
-8. Verify the accuracy of the information provided.
+Enter your full name, relationship to the student, and the student's legal name and date of birth, then state the reason and the planned departure time and date. Provide a contact phone where the office can verify the request, type your name as the parent or guardian signature, and add the school name. School staff will complete the teacher and administrative sections to confirm and approve the dismissal.
 
 ## Field-by-Field Explanation
+* **Parent or Guardian Full Name** (`withdrawal_authorization_form`, text, required): Legal name of the adult authorizing the departure.
+* **Relationship to Student** (`parent_relationship`, select_one, required): Your relationship for verification against enrollment records.
+* **Student Legal Name** (`name`, text, required): As listed in the student information system.
+* **Parent or Guardian Signature** (`signature`, text, required): Type your full name; this acts as your signature authorizing release.
+* **Authorization Date** (`date`, date, required): Date you make the request.
+* **Departure Time** (`time`, time, required): When the student should be released.
+* **Reason for Early Departure** (`reason`, text, required): Short reason such as medical appointment or family matter.
+* **Student Acknowledgment** (`student_signature`, text, optional): For older students to acknowledge, if your school requires it.
+* **Student Name Printed** (`student_name`, text, optional): Confirms the student referenced for filing.
+* **Student Date of Birth** (`student_date`, date, optional): Helps avoid confusion between students with similar names.
+* **Classroom Teacher Signature** (`teacher_signature`, text, optional): Classroom teacher confirms awareness.
+* **Classroom Teacher Printed Name** (`teacher_name`, text, optional): Printed name to match the signature.
+* **School ID Number** (`school_id`, text, optional): Use if your district tracks by site code.
+* **School Name** (`school_name`, text, required): Full school name.
+* **Student Email, Phone, Address** (`student_email`, `student_phone`, `student_address`, optional): Contact and address on file, used only if verification is needed.
+* **Parent Contact Email and Phone** (`parent_email`, `parent_phone`, required phone): School will call the phone on file to verify before release; email is a backup.
+* **Office Staff Name, Title, Email** (`student_teacher_name`, `student_teacher_title`, `student_teacher_email`, optional): Staff member who processed the request for audit trail.
+* **Administrative Approval Signature and Approved By Name** (`teacher_signature_2`, `teacher_teacher`, optional): Administrator who approved the early dismissal.
+* **School Office Email** (`school_email`, email, optional): General contact for follow-up.
 
-* **Parent or Guardian**: Enter your name and relationship to the student.
-* **Relationship to Student**: Select one of the following options:
-	+ Mother
-	+ Father
-	+ Grandparent
-	+ Guardian
-	+ Other
-* **Name**: Enter the student's full name.
-* **Date of Birth**: Enter the student's date of birth.
-* **Student Contact Information**: Enter student email, phone number, and address if applicable.
-* **Reason for Early Departure**: Enter a brief explanation for the student's early departure.
-* **Parent or Guardian Signature**: Provide your electronic signature to confirm your agreement.
-* **Teacher Signature**: If applicable, provide a teacher's signature to confirm their knowledge of the early departure.
-* **School ID**: Enter the school's identification number, if applicable.
-* **School Name**: Enter the school's name, if applicable.
-* **Student Email**: Enter the student's email address.
-* **Student Phone**: Enter the student's phone number.
-* **Parent Contact Email**: Enter the parent contact email.
-* **Parent Contact Phone**: Enter the parent contact phone number.
-* **Student Address**: Enter the student's address.
-* **Teacher Name**: Enter the teacher's name.
-* **Title**: Enter the teacher's title.
-* **Email**: Enter the teacher's email address.
-* **Teacher Signature 2**: Provide a teacher's signature to confirm their knowledge of the early departure.
-* **Teacher**: Enter the teacher's name.
-* **School Email**: Enter the school's email address.
+## Before Publishing
+Confirm your district's release policy — many require phone verification against the authorized pickup list and a photo ID at pickup, not just a signed form. Limit collection of sensitive data such as full home address or birthdate if your system can verify identity another way, and set a short retention period for these authorization records with access limited to the office. This form does not override custody orders or medical consent; ensure staff are trained to check custody documents before relying on this authorization, and do not treat a typed name as valid where a wet signature or in-person verification is required.

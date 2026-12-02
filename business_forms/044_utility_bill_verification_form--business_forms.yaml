@@ -1,33 +1,33 @@
 inputSchema:
   type: object
   properties:
-    title: utility_bill_verification_form
+    title: Utility Bill Verification Request
     pages:
     - id: 1
       name: customer_name
-      label: customer name
-      hint: null
+      label: Customer Name
+      hint: Enter the full name exactly as it appears on the utility bill
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: bill_date
-      label: bill date
-      hint: null
+      label: Bill Date
+      hint: Select the statement date shown on the bill
       type: date
       options: []
       required: false
     - id: 3
       name: bill_amount
-      label: bill amount
-      hint: null
+      label: Bill Amount
+      hint: Enter the total amount due, including currency (e.g. 125.50)
       type: number
       options: []
-      required: false
+      required: true
     - id: 4
       name: service_provider
-      label: service provider
-      hint: null
+      label: Service Provider
+      hint: Choose the utility type this bill covers
       type: select_one
       options:
       - Electricity
@@ -39,36 +39,38 @@ inputSchema:
       required: true
     - id: 5
       name: customer_email
-      label: customer email
-      hint: null
+      label: Customer Email
+      hint: Enter the email where verification confirmation should be sent
       type: email
       options: []
       required: false
     - id: 6
       name: customer_phone
-      label: customer phone
-      hint: null
+      label: Customer Phone
+      hint: Enter a contact phone number for verification follow-up
       type: text
       options: []
       required: false
     - id: 7
       name: billing_address
-      label: billing address
-      hint: null
-      type: note
+      label: Billing Address
+      hint: Enter the full billing address printed on the statement
+      type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: service_address
-      label: service address
-      hint: null
-      type: note
+      label: Service Address
+      hint: Enter the address where the utility service is delivered, if different
+        from billing address
+      type: text
       options: []
       required: false
     - id: 9
       name: bill_details
-      label: bill details
-      hint: null
+      label: Additional Bill Details
+      hint: Add any reference numbers, meter readings, or notes that will help verify
+        the bill
       type: note
       options: []
       required: false

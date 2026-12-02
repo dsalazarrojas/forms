@@ -12,180 +12,229 @@
 inputSchema:
   type: object
   properties:
-    title: promotions-and-inventory-survey
+    title: Promotions and Inventory Survey
     pages:
     - id: 1
-      name: page_one
-      label: page-one-label
-      hint: null
+      name: store_name
+      label: Store Name and Number
+      hint: Your location's official name and store number as used in the merchandising calendar.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: page_two
-      label: page-two-label
-      hint: page-two-hint
+      name: manager_name
+      label: Completed By
+      hint: Name of the store manager or duty manager filling this out.
       type: text
       options: []
       required: true
     - id: 3
-      name: page_three
-      label: page-three-label
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 4
-      name: page_four
-      label: page-four-label
-      hint: null
+      name: promotion_name
+      label: Promotion Name
+      hint: The campaign name exactly as it appears in the promotion calendar.
       type: text
       options: []
       required: true
+    - id: 4
+      name: promotion_start_date
+      label: Promotion Start Date
+      hint: First day the promotion was live in your store.
+      type: date
+      options: []
+      required: true
     - id: 5
-      name: page_five
-      label: page-five-label
-      hint: null
-      type: text
+      name: promotion_end_date
+      label: Promotion End Date
+      hint: Last day the promotion ran. If it ended early, use the actual stop date and explain below.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 6
-      name: page_six
-      label: page-six-label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: promotion_type
+      label: Promotion Type
+      hint: The main mechanic customers saw.
+      type: select_one
+      options:
+      - Percentage discount
+      - Fixed amount off
+      - Buy one get one
+      - Bundle deal
+      - Free gift with purchase
+      - Loyalty points multiplier
+      required: true
     - id: 7
-      name: page_seven
-      label: page-seven-label
-      hint: null
-      type: text
-      options: []
+      name: channels_used
+      label: Advertising Channels Used
+      hint: Select every channel that advertised the promotion for your store.
+      type: select_multiple
+      options:
+      - Email
+      - SMS
+      - Social media
+      - In-store signage
+      - Website banner
+      - App push notification
       required: false
     - id: 8
-      name: page_eight
-      label: page-eight-label
-      hint: null
+      name: featured_categories
+      label: Featured Product Categories
+      hint: The product categories included in the promotion, for example dairy, seasonal garden, small electronics.
       type: text
       options: []
       required: false
     - id: 9
-      name: page_nine
-      label: page-nine-label
-      hint: null
-      type: text
+      name: units_sold_promo
+      label: Units Sold During Promotion
+      hint: Total units of promoted items sold during the promotion window, from your POS report.
+      type: number
       options: []
       required: false
     - id: 10
-      name: page_ten
-      label: page-ten-label
-      hint: null
-      type: text
+      name: baseline_units
+      label: Baseline Units (Comparable Period)
+      hint: Units of the same items in a comparable non-promotion period, so lift can be calculated.
+      type: number
       options: []
       required: false
     - id: 11
-      name: page_eleven
-      label: page-eleven-label
-      hint: null
-      type: text
+      name: revenue_during_promo
+      label: Promoted-Item Revenue
+      hint: Total revenue from promoted items during the window, in local currency, from your POS report.
+      type: number
       options: []
       required: false
     - id: 12
-      name: page_twelve
-      label: page-twelve-label
-      hint: null
-      type: text
+      name: discount_cost
+      label: Total Discount Value Given
+      hint: Sum of all discounts granted under the promotion, in local currency.
+      type: number
       options: []
       required: false
     - id: 13
-      name: page_thirteen
-      label: page-thirteen-label
-      hint: null
-      type: text
-      options: []
+      name: stockouts
+      label: Did Any Promoted Item Sell Out?
+      hint: Whether any promoted item went out of stock while the promotion was live.
+      type: select_one
+      options:
+      - Yes, within the first day
+      - Yes, later in the promotion
+      - 'No'
+      - Not sure
       required: false
     - id: 14
-      name: page_fourteen
-      label: page-fourteen-label
-      hint: null
-      type: text
+      name: days_out_of_stock
+      label: Days Out of Stock (Total)
+      hint: Across all promoted items, the combined number of days anything was unavailable. Enter 0 if none.
+      type: number
       options: []
       required: false
     - id: 15
-      name: page_fifteen
-      label: page-fifteen-label
-      hint: null
-      type: text
+      name: overstock_leftover
+      label: Leftover Promo Stock Needing Markdown
+      hint: Units of promotional stock remaining that will need clearance pricing.
+      type: number
       options: []
       required: false
     - id: 16
-      name: page_sixteen
-      label: page-sixteen-label
-      hint: null
-      type: text
-      options: []
+      name: inventory_accuracy
+      label: Pre-Promotion Count Accuracy
+      hint: How accurate was the shelf/backroom count when the promotion started?
+      type: select_one
+      options:
+      - Accurate
+      - Minor discrepancies
+      - Major discrepancies
+      - Not counted
       required: false
     - id: 17
-      name: page_seventeen
-      label: page-seventeen-label
-      hint: null
-      type: text
-      options: []
+      name: replenishment_speed
+      label: Replenishment Speed During Promotion
+      hint: How fast sold-through shelves were refilled from the backroom or warehouse.
+      type: select_one
+      options:
+      - Same day
+      - Within 2 to 3 days
+      - A week or more
+      - Restock was not needed
       required: false
     - id: 18
-      name: page_eighteen
-      label: page-eighteen-label
-      hint: null
-      type: text
-      options: []
+      name: supplier_issues
+      label: Supplier Problems Encountered
+      hint: Select any supply problems during the promotion window.
+      type: select_multiple
+      options:
+      - None
+      - Late delivery
+      - Short shipment
+      - Wrong items received
+      - Quality problems
       required: false
     - id: 19
-      name: page_nineteen
-      label: page-nineteen-label
-      hint: null
-      type: text
-      options: []
+      name: customer_response
+      label: Customer Response
+      hint: Overall customer reaction to the promotion in your store.
+      type: select_one
+      options:
+      - Better than expected
+      - As expected
+      - Underwhelming
+      - Mostly negative feedback
       required: false
     - id: 20
-      name: page_twenty
-      label: page-twenty-label
-      hint: null
-      type: text
-      options: []
+      name: foot_traffic_change
+      label: Foot Traffic Change
+      hint: Store traffic during the promotion compared with the weeks before.
+      type: select_one
+      options:
+      - Up noticeably
+      - Slightly up
+      - Unchanged
+      - Down
       required: false
     - id: 21
-      name: page_twenty_one
-      label: page-twenty-one-label
-      hint: null
-      type: text
-      options: []
+      name: staff_workload
+      label: Staff Workload During Promotion
+      hint: How manageable the promotion period was for your team.
+      type: select_one
+      options:
+      - Manageable
+      - Busy but manageable
+      - Overwhelming at peak times
+      - We were understaffed
       required: false
     - id: 22
-      name: page_twenty_two
-      label: page-twenty-two-label
-      hint: null
-      type: text
-      options: []
+      name: shrinkage_issues
+      label: Loss or Damage Issues
+      hint: Any shrinkage — theft, damage, spoilage — noticed among promoted items.
+      type: select_one
+      options:
+      - None noticed
+      - Minor
+      - Significant
+      - Not checked
       required: false
     - id: 23
-      name: page_twenty_three
-      label: page-twenty-three-label
-      hint: null
+      name: biggest_problem
+      label: Biggest Problem Encountered
+      hint: The single biggest operational problem this promotion caused, in a sentence or two.
       type: text
       options: []
       required: false
     - id: 24
-      name: page_twenty_four
-      label: page-twenty-four-label
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: would_repeat
+      label: Run This Promotion Again?
+      hint: Knowing what you know now, should merchandising repeat this campaign?
+      type: select_one
+      options:
+      - Definitely
+      - Yes, with changes
+      - Probably not
+      - Definitely not
+      required: true
     - id: 25
-      name: page_twenty_five
-      label: page-twenty-five-label
-      hint: null
+      name: suggestions
+      label: Suggestions for Merchandising
+      hint: What would you change about timing, mechanics, stock allocation, or advertising next time?
       type: text
       options: []
       required: false

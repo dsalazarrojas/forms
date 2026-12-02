@@ -1,25 +1,32 @@
-# zero_discrimination_policy_declaration_form - Help Guide
+# Zero Discrimination Policy Declaration Form - Help Guide
+
 ## Purpose
-The purpose of this form is for employees to declare their commitment to our organization's zero-discrimination policy. This form will be used to gather information about employee's declarations, which will be reviewed and documented by the relevant authorities.
+
+This form lets employees declare that they have received, read, and commit to uphold the organization's zero-discrimination policy. Employees use it during onboarding, annual policy refresh, or when the policy is updated. It collects the declarant's identity, their acknowledgement of the policy, a personal commitment statement, and a dated signature for the compliance file.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Review each field carefully to ensure you have completed all required fields.
-2. Fill in the fields as instructed, using the correct format for each field type (e.g., email, date, time).
+Read the actual zero-discrimination policy document before filling out this form — the declaration is about that text, not the form itself. Enter your name, role, and organization as they appear in HR records, then select the acknowledgement that matches your situation and write a short personal commitment in your own words. Type your full legal name and date to complete the declaration, and keep the confirmation copy.
 
 ## Field-by-Field Explanation
 
-* **Declare your commitment** (`Declare your commitment`, text, required): This field is where you will declare your commitment to our organization's zero-discrimination policy.
-* **Organization name** (`organization_name`, text, optional): If you are representing an organization, please enter the name of your organization.
-* **Employee name** (`employee_name`, text, optional): If you are an employee, please enter your name as it appears on your identification documents.
-* **Email** (`email`, email, optional): If you have an email address, please enter it. This will be used to contact you if necessary.
-* **Phone** (`phone`, text, optional): If you have a phone number, please enter it. This will be used to contact you if necessary.
-* **Date** (`date`, date, optional): If you have a specific date in mind for the declaration, please enter it in the correct format (e.g., 2022-02-20).
-* **Time** (`time`, time, optional): If you have a specific time in mind for the declaration, please enter it in the correct format (e.g., 14:30).
-* **Note** (`note`, note, optional): If you have any additional comments or explanations, please enter them here.
+* **Employee Full Name** (`employee_full_name`, required): Legal name matching your employment record so the declaration files to the correct person.
+* **Job Title** (`job_title`, optional): Current role — helps HR verify the record if names overlap.
+* **Department** (`department`, optional): Team or department you work in.
+* **Organization Name** (`organization_name`, required): Employer or entity that issued the policy you are acknowledging.
+* **Work Email** (`work_email`, required): Work address for confirmation and any follow-up from HR.
+* **Policy Acknowledgement** (`acknowledgement`, required): Whether you commit as written or have questions to discuss first — choose the second option if you need clarification before committing.
+* **Personal Commitment Statement** (`commitment_statement`, required): A brief sentence in your own words affirming your commitment to a discrimination-free workplace. Example: "I commit to treating all colleagues and clients with respect and to report discrimination I witness."
+* **Signature** (`signature`, required): Type your full legal name. On a digital form this is an acknowledgement, not a handwritten or notarized signature.
+* **Declaration Date** (`declaration_date`, required): Date you are making the declaration.
+* **Additional Comments** (`additional_comments`, optional): Questions about the policy or remarks you want HR to see with your declaration.
+
+## Before publishing
+
+Provide the actual zero-discrimination policy alongside the form — link the current version or hand it out — so the declaration references a specific document and version date. This form records a personal commitment; it does not adjudicate complaints, certify compliance with any employment or civil-rights law, or create a legal finding, and the form and confirmation page must not claim it does. Store completed declarations as confidential HR records with access controls, and follow up promptly with anyone who selected "have questions" before filing their form as complete. Have HR or counsel review the policy version date and acknowledgement wording before you publish so the text matches what employees actually received.
 
 ## Tips
-- Ensure all required fields are filled in before submitting the form.
-- If you are unsure about any field, please ask your supervisor or HR representative for clarification.
-- Please review your declaration carefully before submitting it to ensure it accurately represents your commitment.
+
+* Read the full policy before you sign — a commitment you have not read has little standing.
+* Write the commitment statement yourself rather than copying a generic line — a personal sentence signals genuine engagement.
+* If you need a copy of the policy in another language or accessible format, note that in Additional Comments instead of delaying the declaration entirely.

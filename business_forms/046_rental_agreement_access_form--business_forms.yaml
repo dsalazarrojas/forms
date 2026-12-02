@@ -4,190 +4,187 @@ inputSchema:
     title: Rental Agreement Access Form
     pages:
     - id: 1
-      name: tenant_info
-      label: Tenant Info
-      hint: null
+      name: tenant_full_name
+      label: Tenant Full Name
+      hint: Enter the tenant's full legal name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: property_info
-      label: Property Info
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 3
-      name: agreement_date
-      label: Agreement Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 4
-      name: move_in_date
-      label: Move-In Date
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 5
-      name: move_out_date
-      label: Move-Out prophets
-      hint: null
-      type: date
-      options: []
-      required: false
-    - id: 6
-      name: tenant_signature
-      label: Tenant Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: landlord_signature
-      label: Landlord Signature
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 8
-      name: rent_amount
-      label: Rent Amount
-      hint: null
-      type: number
-      options: []
-      required: false
-    - id: 9
-      name: rent_term
-      label: Rent Term
-      hint: null
-      type: select_one
-      options:
-      - '6'
-      - '12'
-      - '18'
-      - '24'
-      required: false
-    - id: 10
-      name: payment_method
-      label: Payment Method
-      hint: null
-      type: select_multiple
-      options:
-      - Credit Card
-      - Bank Transfer
-      - Cash
-      required: false
-    - id: 11
-      name: tenant_phone
-      label: Tenant Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 12
       name: tenant_email
       label: Tenant Email
-      hint: null
+      hint: Enter the tenant's email address for agreement correspondence.
       type: email
       options: []
-      required: false
-    - id: 13
-      name: landlord_phone
-      label: Landlord Phone
-      hint: null
+      required: true
+    - id: 3
+      name: tenant_phone
+      label: Tenant Phone
+      hint: Enter the tenant's phone number.
       type: text
       options: []
-      required: false
-    - id: 14
-      name: landlord_email
-      label: Landlord Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 15
+      required: true
+    - id: 4
       name: tenant_address
       label: Tenant Address
-      hint: null
+      hint: Enter the tenant's current mailing address.
       type: text
       options: []
-      required: false
-    - id: 16
+      required: true
+    - id: 5
       name: property_address
       label: Property Address
-      hint: null
+      hint: Enter the full address of the rental property.
       type: text
       options: []
-      required: false
-    - id: 17
+      required: true
+    - id: 6
       name: property_type
       label: Property Type
-      hint: null
+      hint: Choose the type of rental property.
       type: select_one
       options:
       - Apartment
       - House
       - Duplex
+      - Condo
+      required: true
+    - id: 7
+      name: agreement_date
+      label: Agreement Date
+      hint: Select the date the rental agreement is signed.
+      type: date
+      options: []
+      required: true
+    - id: 8
+      name: move_in_date
+      label: Move-In Date
+      hint: Select the date the tenant moves into the property.
+      type: date
+      options: []
+      required: true
+    - id: 9
+      name: move_out_date
+      label: Move-Out Date
+      hint: Select the date the tenant moves out, if the lease has a fixed end date.
+      type: date
+      options: []
       required: false
-    - id: 18
+    - id: 10
+      name: lease_term_months
+      label: Lease Term
+      hint: Enter the lease length in months, for example 12.
+      type: number
+      options: []
+      required: false
+    - id: 11
+      name: rent_amount
+      label: Monthly Rent Amount
+      hint: Enter the rent amount per month in the local currency.
+      type: number
+      options: []
+      required: true
+    - id: 12
       name: rent_frequency
       label: Rent Frequency
-      hint: null
+      hint: Choose how often rent is due.
       type: select_one
       options:
       - Weekly
       - Bi-Weekly
       - Monthly
-      required: false
-    - id: 19
-      name: move_in
-      label: Move-in Requirements
-      hint: null
-      type: note
+      required: true
+    - id: 13
+      name: payment_method
+      label: Payment Method
+      hint: Choose how the tenant will pay rent.
+      type: select_one
+      options:
+      - Credit Card
+      - Bank Transfer
+      - Cash
+      - Check
+      required: true
+    - id: 14
+      name: security_deposit_amount
+      label: Security Deposit
+      hint: Enter the security deposit amount required at move-in.
+      type: number
       options: []
+      required: false
+    - id: 15
+      name: landlord_full_name
+      label: Landlord Full Name
+      hint: Enter the landlord's or property manager's full name.
+      type: text
+      options: []
+      required: true
+    - id: 16
+      name: landlord_email
+      label: Landlord Email
+      hint: Enter the landlord's email address.
+      type: email
+      options: []
+      required: true
+    - id: 17
+      name: landlord_phone
+      label: Landlord Phone
+      hint: Enter the landlord's phone number.
+      type: text
+      options: []
+      required: false
+    - id: 18
+      name: utilities_included
+      label: Utilities Included
+      hint: Choose whether utilities are included in the rent.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
+      required: true
+    - id: 19
+      name: parking_included
+      label: Parking Included
+      hint: Choose whether parking is included with the property.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 20
-      name: move_out_report
-      label: Move-out Requirements
-      hint: null
-      type: note
-      options: []
+      name: pets_allowed
+      label: Pets Allowed
+      hint: Choose whether pets are permitted on the property.
+      type: select_one
+      options:
+      - 'Yes'
+      - 'No'
       required: false
     - id: 21
-      name: rent_frequency
-      label: Rent Frequency
-      hint: null
-      type: select_multiple
-      options:
-      - Weekly
-      - Bi-Weekly
-      - Monthly
+      name: move_in_requirements
+      label: Move-In Requirements
+      hint: List any conditions the tenant must meet before moving in.
+      type: text
+      options: []
       required: false
     - id: 22
-      name: move_in_date
-      label: Move-In Date
-      hint: null
-      type: date
+      name: move_out_requirements
+      label: Move-Out Requirements
+      hint: List any conditions the tenant must meet when moving out.
+      type: text
       options: []
       required: false
     - id: 23
-      name: move_out_date
-      label: Move-Out Date
-      hint: null
-      type: date
+      name: tenant_signature
+      label: Tenant Signature
+      hint: Type the tenant's full name as their electronic signature.
+      type: text
       options: []
-      required: false
+      required: true
     - id: 24
-      name: rent_term
-      label: Rent TermchartInstance
-      hint: null
-      type: select_one
-      options:
-      - '6'
-      - '12'
-      - '18'
-      - '24'
-      required: false
+      name: landlord_signature
+      label: Landlord Signature
+      hint: Type the landlord's full name as their electronic signature.
+      type: text
+      options: []
+      required: true

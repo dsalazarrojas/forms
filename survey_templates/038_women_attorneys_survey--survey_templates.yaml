@@ -4,135 +4,131 @@ inputSchema:
     title: Women Attorneys Survey
     pages:
     - id: 1
-      name: intro_page
-      label: intro_page
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 2
-      name: demographics_page
-      label: demographic_information
-      hint: null
+      name: intro
+      label: About this survey
+      hint: This survey is voluntary and anonymous and takes about five minutes to complete. Answer based on your current role.
       type: note
       options: []
       required: false
+    - id: 2
+      name: employment_setting
+      label: What best describes your current employment setting?
+      hint: Select the one option that best fits where you work.
+      type: select_one
+      options:
+      - Private law firm
+      - In-house counsel
+      - Government
+      - Nonprofit or public interest
+      - Academia
+      - Solo practice
+      - Other
+      required: true
     - id: 3
-      name: work_experience_page
-      label: work_experience
-      hint: null
-      type: select_multiple
+      name: firm_size
+      label: About how many lawyers work at your organization?
+      hint: Count lawyers only, not support staff.
+      type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - 1 (solo)
+      - 2 to 9
+      - 10 to 49
+      - 50 to 249
+      - 250 or more
+      required: true
     - id: 4
-      name: work_experience_questions_page
-      label: work_experience_questions
-      hint: null
-      type: select_one
-      options:
-      - option 1
-      - option 2
-      - option 3
-      required: false
-    - id: 5
-      name: firm_size_page
-      label: firm_size
-      hint: null
-      type: select_one
-      options:
-      - small
-      - medium
-      - large
-      required: false
-    - id: 6
-      name: practice_areas_page
-      label: practice_areas
-      hint: null
+      name: practice_areas
+      label: Which practice areas best describe your work?
+      hint: Select all that apply.
       type: select_multiple
       options:
-      - option 1
-      - option 2
-      required: false
-    - id: 7
-      name: work_type_page
-      label: work_type
-      hint: null
+      - Corporate and commercial
+      - Litigation
+      - Family law
+      - Criminal law
+      - Real estate
+      - Intellectual property
+      - Employment and labor
+      - Tax
+      - Immigration
+      - Health care
+      - Other
+      required: true
+    - id: 5
+      name: years_of_practice
+      label: How many years have you practiced law?
+      hint: Count years since your admission to the bar.
       type: select_one
       options:
-      - option 1
-      - option 2
+      - 0 to 4
+      - 5 to 9
+      - 10 to 14
+      - 15 to 19
+      - 20 or more
+      required: true
+    - id: 6
+      name: primary_role
+      label: Which best describes your current role?
+      hint: Select the option closest to your current title.
+      type: select_one
+      options:
+      - Partner
+      - Associate
+      - Of counsel
+      - Staff attorney
+      - General counsel or associate general counsel
+      - Judge or law clerk
+      - Law professor
+      - Other
+      required: true
+    - id: 7
+      name: challenges_experienced
+      label: Which challenges have you experienced in your legal career?
+      hint: Optional. Select all that apply, or leave blank if none fit.
+      type: select_multiple
+      options:
+      - Work-life balance
+      - Advancement opportunities
+      - Compensation equity
+      - Access to mentorship
+      - Bias or discrimination
+      - Career interruptions
+      - Other
       required: false
     - id: 8
-      name: work_type_other_page
-      label: work_type_other
-      hint: null
-      type: text
-      options: []
+      name: retention_factors
+      label: What most supports your long-term retention in the profession?
+      hint: Optional. Select all that apply, or leave blank if none fit.
+      type: select_multiple
+      options:
+      - Flexible work arrangements
+      - Mentorship and sponsorship
+      - Clear promotion paths
+      - Equitable compensation
+      - Inclusive workplace culture
+      - Pro bono and community work
+      - Other
       required: false
     - id: 9
-      name: work_type_other_other
-      label: work_type_other_other
-      hint: null
+      name: additional_feedback
+      label: Is there anything else you would like to share?
+      hint: Optional. Use this space for comments the questions above did not cover.
       type: text
       options: []
       required: false
     - id: 10
-      name: work_type_other_other_other
-      label: work_type_other_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 11
-      name: firm_size_other_page
-      label: firm_size_other
-      hint: null
+      name: follow_up_interest
+      label: Are you open to being contacted for a follow-up conversation?
+      hint: Optional. Answering no will keep your response fully anonymous.
       type: select_one
       options:
       - 'Yes'
       - 'No'
       required: false
-    - id: 12
-      name: firm_size_other_other
-      label: firm_size_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: work_type_other_other_other
-      label: work_type_other_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: work_type_other_other_other_other
-      label: work_type_other_other_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: firm_size_other_other
-      label: firm_size_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: firm_size_other_other_other
-      label: firm_size_other_other_other
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: firm_size_other_other_other_other
-      label: firm_size_other_other_other_other
-      hint: null
-      type: text
+    - id: 11
+      name: follow_up_email
+      label: Email address for follow-up
+      hint: Optional. Provide this only if you said yes to a follow-up conversation.
+      type: email
       options: []
       required: false

@@ -1,59 +1,50 @@
-# workers_profile_form - Help Guide
+# Worker Profile Form - Help Guide
+
 ## Purpose
-This form is used to create or edit worker profiles, which are used by HR or personnel management teams to manage worker information in a database or system.
+
+This form is for employees and contractors to create or update their worker profile in the company directory. It collects your name, work email and phone, job title, department, manager details, and start date so your HR team and colleagues can see accurate contact and role information. You can also add your work location, a short job description, and a profile photo so your directory entry is complete.
 
 ## How To Complete This Form
-1. Start by reviewing the form and understanding the fields and their corresponding labels.
-2. Enter your first name in the "First Name" field.
-3. Enter your last name in the "Last Name" field.
-4. Enter your email address in the "Email" field.
-5. Select your department status in the "Department" field.
-6. Enter your job title in the "Job Title" field.
-7. Select a date in the "Hire Date" field for when you were hired.
-8. Enter the name of your manager in the "Manager Name" field.
-9. Enter your manager's email address in the "Manager Email" field.
-10. Enter your departmental email address in the "Departmental Email" field.
-11. Select your employee status in the "Employee Status" field.
-12. Select whether you report to a manager in the "Reporting Manager" field.
-13. Enter your manager's email address in the "Reporting Manager Email" field.
-14. If you have a profile picture, you can upload it in the "Employee Profile Picture" field.
-15. Enter a brief description of your job in the "Job Description" field.
-16. Enter your departmental phone number in the "Departmental Phone" field.
-17. Enter your job title (again) in the "Job Title" field (this field is likely a duplicate and can be removed).
-18. Enter your reporting manager's phone number in the "Reporting Manager Phone" field.
-19. Enter your departmental phone number in the "Departmental Phone Number" field (this field is likely a duplicate and can be removed).
-20. Enter your reporting manager's phone number in the "Reporting Manager Phone Number" field (this field is likely a duplicate and can be removed).
-21. Select whether you are part of a department in the "Department" field.
-22. Select your job level (high or low) in the "Job Level" field.
-23. Select your job function (yes or no) in the "Job Function" field.
-24. Select whether you are part of a team in the "Team" field.
-25. Select whether your reporting manager is part of a team in the "Reporting Manager Team" field.
-26. Select the job level of your reporting manager in the "Reporting Manager Job Level" field.
+
+To complete this form, follow these steps:
+
+1. Enter your first and last name as they appear on your employment records.
+2. Add your work email address and phone number.
+3. Enter your job title and select your department.
+4. Add the name and work email of your manager.
+5. Select your start date and employment status.
+6. Optionally add your work location, a short job description, and a profile photo.
+7. Review your answers and submit so your profile can be updated.
 
 ## Field-by-Field Explanation
 
-* **First Name (1)**: Enter your first name.
-* **Last Name (2)**: Enter your last name.
-* **Email (3)**: Enter your email address.
-* **Department (4)**: Select whether you are part of a department.
-* **Job Title (5)**: Enter your job title.
-* **Hire Date (6)**: Select a date for when you were hired.
-* **Manager Name (7)**: Enter the name of your manager.
-* **Manager Email (8)**: Enter your manager's email address.
-* **Departmental Email (9)**: Enter your departmental email address.
-* **Employee Status (10)**: Select your employee status (active or inactive).
-* **Reporting Manager (11)**: Select whether you report to a manager.
-* **Reporting Manager Email (12)**: Enter your manager's email address.
-* **Employee Profile Picture (13)**: Upload your profile picture (this field is optional).
-* **Job Description (14)**: Enter a brief description of your job.
-* **Departmental Phone (15)**: Enter your departmental phone number (this field is likely a duplicate and can be removed).
-* **Job Title (16)**: This field is a duplicate of field 5 and can be removed.
-* **Reporting Manager Phone (17)**: Enter your manager's phone number (this field is likely a duplicate and can be removed).
-* **Departmental Phone Number (18)**: This field is a duplicate of field 15 and can be removed).
-* **Reporting Manager Phone Number (19)**: This field is a duplicate of field 17 and can be removed).
-* **Department (20)**: Select whether you are part of a department (this field is a duplicate of field 4).
-* **Job Level (21)**: Select your job level (high or low).
-* **Job Function (22)**: Select whether you are part of a job function (yes or no).
-* **Team (23)**: Select whether you are part of a team.
-* **Reporting Manager Team (24)**: Select whether your reporting manager is part of a team.
-* **Reporting Manager Job Level (25)**: Select the job level of your reporting manager (high or low).
+* **First name**: Your legal first name as it appears on your employment records.
+* **Last name**: Your legal last name as it appears on your employment records.
+* **Work email address**: The email address your company issued to you.
+* **Phone number**: The number you want listed on your profile for colleagues to reach you.
+* **Job title**: Your title in the organization, such as "Sales Associate" or "Field Technician."
+* **Department**: The department you work in.
+* **Manager name**: The full name of the person you report to.
+* **Manager email**: The work email of the person you report to.
+* **Start date**: The date you started in your current role.
+* **Employment status**: Full-time, part-time, contractor, or intern.
+* **Work location**: Your office city or site, or "Remote" if you work from home.
+* **Job description**: A short summary of your main responsibilities.
+* **Profile photo**: A recent head-and-shoulders photo to display on your profile.
+* **Additional notes**: Anything else you want on your profile.
+
+## Before Publishing
+
+Before this form goes live, check these points with your HR or people team:
+
+* Decide who is allowed to see and edit profiles, and confirm only the person themselves (or an HR admin) should submit changes.
+* Review how the personal data collected here (name, email, phone, photo) will be stored and who can access it, and link your privacy or data-handling notice.
+* Confirm the department list and employment status options match how your organization is actually structured; remove any options you do not use.
+* Let people know whether the manager name and email fields are required - if some workers do not have a manager, make those fields optional or allow "None."
+* Verify that the form or its process records who submitted a change and when, so profile edits are traceable.
+
+Tips:
+
+* Use the email address your company issued to you, not a personal one.
+* Make sure your manager's email is spelled correctly - it is used for the reporting line on your profile.
+* Keep your job description to two or three sentences so colleagues get a quick sense of your role.

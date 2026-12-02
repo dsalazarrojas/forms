@@ -1,150 +1,113 @@
 inputSchema:
   type: object
   properties:
-    title: retail_tech_integration_partner_registration
+    title: Retail Technology Integration Partner Registration
     pages:
     - id: 1
-      name: integration_partner
-      label: Integration Partner
-      hint: null
+      name: company_name
+      label: Company Legal Name
+      hint: Enter your company's full legal name as registered.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: integration_interests
-      label: Integration Interests
-      hint: null
-      type: select_multiple
-      options:
-      - Partner API
-      - Other
-      required: false
-    - id: 3
-      name: consent_given
-      label: Consent Given
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'False'
-      - Decline
-      required: false
-    - id: 4
-      name: partner_details
-      label: Partner Details
-      hint: null
-      type: note
+      name: partner_name
+      label: Partner Program Display Name
+      hint: Enter the name as it should appear in the partner directory if approved.
+      type: text
       options: []
-      required: false
+      required: true
+    - id: 3
+      name: website
+      label: Company Website
+      hint: Enter your homepage URL including https://.
+      type: text
+      options: []
+      required: true
+    - id: 4
+      name: contact_person
+      label: Primary Contact Full Name
+      hint: Enter the full name of the person managing this partnership.
+      type: text
+      options: []
+      required: true
     - id: 5
-      name: email_address
-      label: Email Address
-      hint: null
+      name: contact_email
+      label: Primary Contact Email
+      hint: Enter the work email for partnership communications and onboarding.
       type: email
       options: []
-      required: false
+      required: true
     - id: 6
-      name: phone_number
-      label: Phone Number
-      hint: null
+      name: contact_phone
+      label: Primary Contact Phone
+      hint: Enter the phone number including area code for integration discussions.
       type: text
       options: []
       required: false
     - id: 7
-      name: onboarding_process
-      label: Onboarding Process
-      hint: null
-      type: time
+      name: location
+      label: Company Headquarters Location
+      hint: Enter city, state, and country of your headquarters.
+      type: text
       options: []
       required: false
     - id: 8
       name: integration_platforms
       label: Integration Platforms
-      hint: null
+      hint: Select the e-commerce or retail platforms you currently support.
       type: select_multiple
       options:
       - Magento
       - Shopify
       - WooCommerce
       - BigCommerce
-      required: false
+      - Salesforce Commerce Cloud
+      - Other
+      required: true
     - id: 9
-      name: consent_date
-      label: Consent Date
-      hint: null
-      type: date
-      options: []
-      required: false
+      name: integration_interests
+      label: Integration Capabilities
+      hint: Select the integration types you offer to retail partners.
+      type: select_multiple
+      options:
+      - Partner API
+      - POS Integration
+      - Inventory Sync
+      - Payments Integration
+      - Analytics and Reporting
+      - Other
+      required: true
     - id: 10
-      name: consent_time
-      label: Consent Time
-      hint: null
-      type: time
-      options: []
-      required: false
-    - id: 11
       name: integration_process
-      label: Integration Process
-      hint: null
+      label: Integration Approach
+      hint: Choose how you typically deliver integrations to merchants.
       type: select_one
       options:
-      - Manual
-      - Automated
-      - Hybrid
-      required: false
-    - id: 12
-      name: partner_name
-      label: Partner Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 13
-      name: company_name
-      label: Company Name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: website
-      label: Website
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: location
-      label: Location
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: contact_person
-      label: Contact Person
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: contact_email
-      label: Contact Email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 18
-      name: contact_phone
-      label: Contact Phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
+      - Manual Implementation
+      - Automated Connector
+      - Hybrid Implementation
+      required: true
+    - id: 11
       name: company_description
       label: Company Description
-      hint: null
+      hint: Describe your solution and ideal retail partner profile in 1-2 sentences.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 12
+      name: consent_given
+      label: Listing and Privacy Consent
+      hint: Confirm you consent to be evaluated for listing and to the processing of this data per the privacy notice.
+      type: select_one
+      options:
+      - Yes, I Consent
+      - No, Do Not List Yet
+      required: true
+    - id: 13
+      name: consent_date
+      label: Consent Date
+      hint: Select the date you provide this consent.
+      type: date
+      options: []
+      required: true

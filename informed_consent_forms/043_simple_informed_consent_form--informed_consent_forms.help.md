@@ -1,35 +1,32 @@
-<thinking>
-This help guide is designed to assist end users in understanding the purpose and completion of the "simple_informed_consent_form". The form is intended to collect information from users for informed consent purposes, likely for research, data collection, or other applications. Before proceeding, please note that this form may only be applicable in specific contexts or situations, and its purpose might not be immediately clear to all users. To confirm the relevance of this form, consider the following questions:
-- Are you participating in a research study or data collection project?
-- Do you require consent for a specific action or process?
-- Are you collecting personal or sensitive information from users?
-
-If you've answered yes to any of these questions, this form may be relevant to your use case. If you're unsure, please consult with your project lead or administrator to confirm the form's applicability.
-
-Please proceed to complete the form according to the instructions below.
-# simple_informed_consent_form - Help Guide
+# Simple Informed Consent Form - Help Guide
 ## Purpose
-The simple informed consent form is a straightforward document intended to ensure users understand and agree to the terms of a particular process or project. Its primary goal is to gather informed consent from users, ensuring they have all the necessary information to make informed decisions.
+This form records a person's informed consent to participate in a specific study, procedure, or activity. The organization requesting consent uses it to document that the participant understood what they were agreeing to, and the participant uses it to confirm their decision in writing. It collects the participant's name, the activity they are consenting to, the date, and their explicit confirmation.
 
 ## How To Complete This Form
-1. **Title**: Enter a brief title for the form, describing the purpose of the form.
-2. **Informed Consent Form Template**: Type in a short description of the form, outlining what the user is consenting to.
-3. **Category**: Choose a category from the provided options (Option 1, Option 2, Option 3) to best describe the form's purpose. If none of the options match, type in a category description or provide an optional "other" category field.
-4. **Other Category (if applicable)**: Enter a detailed description of the custom category you've selected.
-5. **Category Example (if applicable)**: Provide a brief example of what the custom category might look like in practice.
-6. **Description**: Write a clear and concise description of the form's purpose and the information it collects.
-7. **Example**: Enter a brief example of what the form might look like in practice.
-8. **Notes**: Use this field for any additional comments or notes related to the form.
+To complete this form, follow these steps:
+
+1. Enter your full legal name in the "Full Name" field.
+2. Enter your date of birth in the "Date of Birth" field (optional).
+3. Enter the name of the activity you are consenting to in the "Activity You Are Consenting To" field.
+4. Enter the name of the organization requesting your consent in the "Organization Requesting Consent" field (optional).
+5. Enter today's date in the "Date of Consent" field.
+6. Choose your decision in the "Consent Confirmation" dropdown menu.
+7. Enter a contact email in the "Contact Email" field (optional) if you may have follow-up questions.
+8. Add any questions or concerns in the "Questions or Comments" field, then submit the form.
 
 ## Field-by-Field Explanation
-* **Form Title** (`form_title`, `text`, required: false): Enter a brief title for the form, describing the purpose of the form.
-* **Informed Consent Form Template** (`form_description`, `text`, required: false): Type in a short description of the form, outlining what the user is consenting to.
-* **Category** (`form_category`, `select_one`, required: false): Choose a category from the provided options (Option 1, Option 2, Option 3) to best describe the form's purpose. If none of the options match, type in a category description.
-* **Other Category (if applicable)** (`form_category_other`, `text`, required: false): Enter a detailed description of the custom category you've selected.
-* **Category Description (if applicable)** (`form_category_description`, `text`, required: false): Provide a brief description of the custom category.
-* **Category Example (if applicable)** (`form_category_example`, `text`, required: false): Provide a brief example of what the custom category might look like in practice.
-* **Description** (`form_description`, `text`, required: false): Write a clear and concise description of the form's purpose and the information it collects.
-* **Example** (`form_example`, `text`, required: false): Enter a brief example of what the form might look like in practice.
-* **Notes** (`form_notes`, `note`, required: false): Use this field for any additional comments or notes related to the form.
 
-Please fill out the form with accurate and relevant information to ensure users understand the purpose and terms of the form. If you're unsure about any field, please refer to your project lead or administrator for guidance.
+* **Full Name** (text, required): Enter your full legal name.
+* **Date of Birth** (date, optional): Enter your date of birth so your records can be matched.
+* **Activity You Are Consenting To** (text, required): Enter the name of the study, procedure, or activity you are agreeing to participate in.
+* **Organization Requesting Consent** (text, optional): Enter the organization or person who asked for your consent.
+* **Date of Consent** (date, required): Enter today's date, the date you are giving your consent.
+* **Consent Confirmation** (select_one, required): Choose whether you agree to participate after reading the information you were provided.
+* **Contact Email** (email, optional): Enter an email address where questions about your consent can be sent to you.
+* **Questions or Comments** (note, optional): Write any questions or concerns you want answered before or after you give your consent.
+
+## Before Publishing
+* This template records consent but does not guarantee that consent is legally valid. Before using it, have someone qualified in the relevant field review the wording against the requirements for your specific activity and jurisdiction, and ensure the participant received full information before signing.
+* For medical procedures, research involving minors, or other high-risk activities, an in-person witnessed signature is often required; a plain digital form may not be sufficient.
+* Keep the "Activity You Are Consenting To" field required and make sure participants understand exactly what that activity involves before they complete the form.
+* Review this template with your legal or compliance contact before publishing; it is not a substitute for professional legal advice.

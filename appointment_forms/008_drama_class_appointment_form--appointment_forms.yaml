@@ -1,91 +1,99 @@
 inputSchema:
   type: object
   properties:
-    title: drama_class_appointment_form
+    title: Drama Class Appointment Form
     pages:
     - id: 1
-      name: form_header
-      label: Form Header
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: class_date
-      label: Class Date
-      hint: null
-      type: date
+      name: student_name
+      label: Student Full Name
+      hint: Name of the person attending the drama class
+      type: text
       options: []
       required: true
+    - id: 2
+      name: guardian_name
+      label: Parent or Guardian Name
+      hint: If student is under 18, enter the guardian contact name
+      type: text
+      options: []
+      required: false
     - id: 3
-      name: class_start_time
-      label: Class Start Time
-      hint: null
-      type: time
+      name: contact_email
+      label: Email Address
+      hint: For appointment confirmation and class details
+      type: email
       options: []
       required: true
     - id: 4
-      name: class_end_time
-      label: Class End Time
-      hint: null
-      type: time
-      options: []
-      required: true
-    - id: 5
-      name: class_duration
-      label: Class Duration
-      hint: null
+      name: contact_phone
+      label: Phone Number
+      hint: Best number for schedule changes
       type: text
+      options: []
+      required: false
+    - id: 5
+      name: class_date
+      label: Preferred Class Date
+      hint: Choose your first-choice date
+      type: date
       options: []
       required: true
     - id: 6
-      name: class_max_enroll
-      label: Maximum Enroll
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 7
-      name: class_max_students
-      label: Maximum Students
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 8
-      name: instructor
-      label: Instructor
-      hint: null
-      type: text
+      name: class_start_time
+      label: Preferred Start Time
+      hint: e.g. 4:00 PM — we will confirm availability
+      type: time
       options: []
       required: true
-    - id: 9
-      name: workshop_type
-      label: Workshop Type
-      hint: null
+    - id: 7
+      name: class_duration
+      label: Session Length
+      hint: How long each class session runs
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - 60 Minutes
+      - 90 Minutes
+      - 2 Hours
+      - Half-Day Workshop (3-4 Hours)
       required: true
+    - id: 8
+      name: class_level
+      label: Class Level or Workshop Focus
+      hint: Choose the best fit for the student
+      type: select_one
+      options:
+      - Beginner — Introduction to Acting
+      - Intermediate — Scene Study
+      - Advanced — Performance Lab
+      - Audition Preparation
+      - Improvisation Workshop
+      - Youth Drama (Ages 8-12)
+      required: true
+    - id: 9
+      name: instructor_preference
+      label: Instructor Preference
+      hint: Leave blank if no preference
+      type: text
+      options: []
+      required: false
     - id: 10
-      name: workshop_description
-      label: Workshop Description
-      hint: null
+      name: experience
+      label: Prior Experience
+      hint: Briefly describe any drama or theatre experience, or write None
       type: text
       options: []
       required: false
     - id: 11
       name: workshop_location
-      label: Workshop Location
-      hint: null
+      label: Preferred Location
+      hint: Studio name or campus, if you have a preference
       type: text
       options: []
       required: false
     - id: 12
-      name: form_footer
-      label: Form Footer
-      hint: null
-      type: note
+      name: additional_notes
+      label: Additional Notes
+      hint: Accessibility needs, scheduling constraints, or other details
+      type: text
       options: []
       required: false

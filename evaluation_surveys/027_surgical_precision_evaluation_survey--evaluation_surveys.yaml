@@ -4,193 +4,99 @@ inputSchema:
     title: Surgical Precision Evaluation Survey
     pages:
     - id: 1
-      name: introduction
-      label: introduction
-      hint: null
-      type: note
+      name: evaluator_name
+      label: Evaluator Name
+      hint: Optional. Your name; leave blank for an anonymous response.
+      type: text
       options: []
       required: false
     - id: 2
       name: case_type
-      label: case_type
-      hint: null
+      label: Case Type
+      hint: The type of case being evaluated.
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
-      required: false
+      - Simple
+      - Complex
+      - Emergency
+      required: true
     - id: 3
-      name: rating
-      label: rating
-      hint: null
+      name: case_duration
+      label: Case Duration
+      hint: How long the case took.
+      type: select_one
+      options:
+      - Less than 30 minutes
+      - 30-60 minutes
+      - More than 1 hour
+      required: true
+    - id: 4
+      name: precision_rating
+      label: Precision Rating
+      hint: Your rating of surgical precision for this case.
       type: select_one
       options:
       - Not rated
       - Satisfactory
       - Unsatisfactory
       - Not assessed
-      required: false
-    - id: 4
-      name: comments
-      label: comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true
     - id: 5
       name: rating_reason
-      label: rating_reason
-      hint: null
+      label: Rating Reason
+      hint: Explain the basis for your rating.
       type: text
       options: []
-      required: false
+      required: true
     - id: 6
-      name: surgical_precisoin
-      label: surgical_precisoin
-      hint: null
-      type: number
-      options: []
+      name: self_satisfaction
+      label: Self Satisfaction
+      hint: Your own satisfaction with how the case went.
+      type: select_one
+      options:
+      - Satisfied
+      - Neutral
+      - Dissatisfied
       required: true
     - id: 7
-      name: surgical_precision_out
-      label: surgical_precision_out
-      hint: null
-      type: number
-      options: []
+      name: peer_satisfaction
+      label: Peer Satisfaction
+      hint: The satisfaction level of peers reviewing the case.
+      type: select_one
+      options:
+      - Satisfied
+      - Neutral
+      - Dissatisfied
       required: true
     - id: 8
-      name: case_type
-      label: case_type
-      hint: null
-      type: select_one
-      options:
-      - None
-      - Simple
-      - Complex
+      name: technique_feedback
+      label: Technique Feedback
+      hint: Optional. Specific observations about technique and precision.
+      type: text
+      options: []
       required: false
     - id: 9
-      name: case_duration
-      label: case_duration
-      hint: null
+      name: recommended_action
+      label: Recommended Follow-Up
+      hint: Optional. What should happen next for this case or surgeon.
       type: select_one
       options:
-      - Less than 30 minutes
-      - 30-60 minutes
-      - More than 1 hour
+      - No follow-up needed
+      - Additional practice recommended
+      - Review with mentor or supervisor
+      - Discuss in morbidity and mortality review
       required: false
     - id: 10
-      name: peer_satisfaction
-      label: peer_satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
+      name: comments
+      label: Additional Comments
+      hint: Optional. Any other feedback relevant to the review.
+      type: text
+      options: []
       required: false
     - id: 11
-      name: self_satisfaction
-      label: self_satisfaction
-      hint: null
-      type: select_one
-      options:
-      - Satisfied
-      - Dissatisfied
-      required: false
-    - id: 12
-      name: peer_comments
-      label: peer_comments
-      hint: null
-      type: text
+      name: review_date
+      label: Review Date
+      hint: Today's date when the evaluation is completed.
+      type: date
       options: []
-      required: false
-    - id: 13
-      name: self_comments
-      label: self_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: surgical_precision_out_comments
-      label: surgical_precision_out_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: case_duration_comments
-      label: case_duration_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 16
-      name: case_type_comments
-      label: case_type_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 17
-      name: rating_reason_comments
-      label: rating_reason_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 18
-      name: surgical_precisoin_comments
-      label: surgical_precisoin_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 19
-      name: peer_satisfaction_comments
-      label: peer_satisfaction_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 20
-      name: self_satisfaction_comments
-      label: self_satisfaction_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 21
-      name: surgical_precision_out_comments
-      label: surgical_precision_out_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 22
-      name: case_duration_out_comments
-      label: case_duration_out_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 23
-      name: case_type_out_comments
-      label: case_type_out_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 24
-      name: rating_out_comments
-      label: rating_out_comments
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 25
-      name: other_comments
-      label: other_comments
-      hint: null
-      type: text
-      options: []
-      required: false
+      required: true

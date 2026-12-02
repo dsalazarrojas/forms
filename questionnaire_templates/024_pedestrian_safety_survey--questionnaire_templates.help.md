@@ -1,59 +1,34 @@
-# Pedestrian_Safety_Survey - Help Guide
+# Pedestrian Safety Survey - Help Guide
 
 ## Purpose
-The Pedestrian_Safety_Survey form is designed to collect data about users' feelings of safety while walking in their community. This information will help us understand how safe people feel and identify areas for improvement.
+This survey collects residents' views on how safe they feel walking in their community. It asks how often people walk, what makes them feel safe or unsafe, and where their main concerns are. Local planners, transportation departments, and community groups can use the answers to prioritize pedestrian improvements.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
+To complete this form, follow these steps:
 
-1. Review the form carefully and answer each question to the best of your ability.
-2. Select the options that best match your feelings and opinions.
-3. If you have additional comments or thoughts, please use the text fields to provide more information.
-4. Make sure to enter your email address and phone number so we can follow up with you if needed.
+1. Tell us which neighborhood you typically walk in and how often you walk.
+2. Rate your overall sense of safety and select what makes you feel safe or unsafe.
+3. Name the specific areas that worry you and suggest improvements if you have ideas.
+4. Add your age group and an optional email only if you are open to follow-up, then review before submitting.
 
 ## Field-by-Field Explanation
-### Introduction
-* **Introduction**: This is the first page of the form. Please read it carefully and make sure you understand the purpose of the form.
-### do_you_feel_safely_in_your_community
-* **do_you_feel_safely_in_your_community**: Please select one of the options that best describes how you feel about pedestrian safety in your community.
-	+ Very Likely
-	+ Likely
-	+ Not Likely
-	+ Not Very Likely
-	+ Not at All Likely
-### how_do_you_feel_about_your_safety
-* **how_do_you_feel_about_your_safety**: Please select one of the options that best describes how you feel about your safety while walking in your community.
-	+ Very Safe
-	+ Somewhat Safe
-	+ Not very Safe
-	+ Not Safe at All
-### reasons_why_your_feel_safe
-* **reasons_why_your_feel_safe**: Please select all the reasons that make you feel safe while walking in your community.
-	+ Good road lighting
-	+ Good traffic flow
-	+ Good road maintenance
-	+ Good pedestrian signage
-	+ Good pedestrian infrastructure
-	+ Good police presence
-	+ Good community spirit
-	+ Good traffic calming
-	+ Good road user behavior
-	+ Other (please specify)
-### other_reasons
-* **other_reasons**: If you selected "Other" in the previous question, please specify why you feel safe in your community.
-### specify_other_reasons
-* **specify_other_reasons**: This is a text field for you to provide more information about why you feel safe in your community.
-### additional_comments
-* **additional_comments**: Do you have any additional comments or thoughts about pedestrian safety in your community?
-### comments_to_follow_up
-* **comments_to_follow_up**: Do you have any comments or thoughts that you would like to follow up on?
-*   Please enter your email address so we can contact you if needed.
-*   This field is optional.
-### your_email
-* **your_email**: Please enter your email address so we can follow up with you if needed.
-*   This field is optional.
-### comments_to_follow_up_phone
-* **comments_to_follow_up_phone**: This field is not used in this version of the form.
-*   It is here to be used in a future version of the form.
-*   Please disregard this field for now.
-*   Please note that this field is not required.
+* **Your Neighborhood or Area** (`id: 1`, `type: text`, required: no): Which neighborhood or part of town you typically walk in.
+* **How Often Do You Walk in Your Community?** (`id: 2`, `type: select_one`, required: yes): Your usual walking habits.
+* **How Safe Do You Feel Walking in Your Community?** (`id: 3`, `type: select_one`, required: yes): Your overall impression of pedestrian safety.
+* **What Makes You Feel Safe?** (`id: 4`, `type: select_multiple`, required: no): Everything that contributes to your sense of safety.
+* **What Makes You Feel Unsafe?** (`id: 5`, `type: select_multiple`, required: no): Everything that reduces your sense of safety.
+* **Where Do You Feel Unsafe?** (`id: 6`, `type: text`, required: no): Specific streets, intersections, or areas that worry you.
+* **What Would Improve Pedestrian Safety?** (`id: 7`, `type: text`, required: no): Changes you think would make walking safer.
+* **Have You Had a Safety Concern or Close Call While Walking?** (`id: 8`, `type: select_one`, required: no): Whether you have experienced a worrying situation on foot.
+* **Describe the Concern or Close Call** (`id: 9`, `type: text`, required: no): What happened and where, if you answered yes above.
+* **Age Group** (`id: 10`, `type: select_one`, required: no): Helps understand responses across age groups.
+* **Additional Comments** (`id: 11`, `type: text`, required: no): Anything else you would like to share.
+* **Email Address for Follow-Up** (`id: 12`, `type: email`, required: no): Only if you are open to being contacted about your responses.
+
+## Tips
+* Be as specific as you can when naming unsafe locations, since precise details make the survey more actionable.
+* Skip the follow-up email if you prefer to stay anonymous; the survey can be completed without it.
+* If you have never had a close call, select No and move on to the final comments.
+
+## Before publishing
+Tell respondents how the survey results will be used and whether they will be published or shared with local authorities. If the survey will be shared publicly or used for planning, decide whether you will collect and store email addresses at all, and explain retention. Note that the survey collects opinions, not official safety statistics, and that incidents described by residents should be directed to the appropriate emergency or reporting channels when they involve immediate danger.

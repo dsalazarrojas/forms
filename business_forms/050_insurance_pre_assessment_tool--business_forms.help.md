@@ -1,115 +1,33 @@
-# insurance_pre_assessment_tool - Help Guide
+# Insurance Pre-Assessment Intake
+
 ## Purpose
-The insurance_pre_assessment_tool is a form designed to help users assess their insurance needs and provide relevant information to make informed decisions.
+This intake helps individuals and small businesses get an initial estimate of insurance needs before speaking with a licensed advisor. It is used by the person seeking coverage to share contact details, current insurance status, and preferences for type, coverage level, and budget. The form collects screening information only — it does not generate a quote or bind coverage.
 
 ## How To Complete This Form
-To complete this form, please follow these steps:
-
-1. Review each page carefully and fill out all required fields.
-2. For multiple-choice fields, select the relevant option that best describes your situation.
-3. For date fields, enter dates in the format MM/DD/YYYY.
-4. For text fields, enter your information accurately and clearly.
-5. For note fields, enter any additional information that may be helpful for the insurance provider.
+1. Enter your name, date of birth, email, and phone so the advisor can follow up.
+2. Select the insurance type you need and describe your current provider, policy number, and status if you have coverage now.
+3. Choose your desired coverage level, priorities, preferred deductible, monthly budget, and when you want coverage to start.
+4. Add any details about your household, property, vehicle, or business that affect risk, then submit.
 
 ## Field-by-Field Explanation
-### User Input (page 1)
-- **User Input** (`User Input`, `select_multiple`, required/optional): Select all that apply regarding your insurance needs.
 
-  * Yes: You need some form of insurance.
-  * No: You do not need any insurance.
+- **Full Name** — Your legal name as it would appear on a policy.
+- **Date of Birth** — Used for rating. You may leave it blank and share it later with the advisor if you prefer.
+- **Email Address** — Required for follow-up. Double-check spelling.
+- **Phone Number** — Optional alternate contact.
+- **Insurance Type Needed** — The line of coverage you are exploring. Choose Other and explain in Additional Details if it is not listed.
+- **Current Insurance Provider** — Your present insurer, if any. Leave blank if you are uninsured.
+- **Current Policy Number** — Helps the advisor look up existing terms. Never include payment card numbers here.
+- **Current Policy Status** — Whether you have no coverage, active coverage, or a policy that has expired or is up for renewal.
+- **Desired Coverage Level** — How much protection you think you need, or select Not Sure for a recommendation.
+- **Coverage Priorities** — What you value most (price, deductible, scope, claims speed, bundling). Check all that apply.
+- **Preferred Deductible (USD)** — The out-of-pocket amount you prefer before insurance pays. Choose No Preference if you want guidance.
+- **Monthly Budget (USD)** — An estimate to focus the recommendation. Leave blank if you are unsure.
+- **Desired Coverage Start Date** — When you need the new policy to begin. Allow time for underwriting.
+- **Additional Details** — Free text for relevant context — e.g., property age, vehicle year/make, number of employees, health notes you are comfortable sharing, or questions.
 
-### Insurance Type (page 1)
-- **Insurance Type** (`Insurance Type`, `select_one`, required/optional): Select the type of insurance you are interested in, such as health, life, or property insurance.
-
-### Date of Birth (page 1)
-- **Date of Birth** (`Date of Birth`, `date`, required/optional): Enter your date of birth in the format MM/DD/YYYY.
-
-### Age (page 1)
-- **Age** (`Age`, `number`, required/optional): Enter your age in years.
-
-### Contact Info (page 1)
-- **Contact Info** (`Contact Info`, `text`, required/optional): Enter your contact information, such as phone number or address.
-
-### Email (page 1)
-- **Email** (`Email`, `email`, required/optional): Enter your email address.
-
-### Note (page 1)
-- **Note** (`Note`, `note`, required/optional): Enter any additional information that may be helpful for the insurance provider.
-
-### Insurance Provider (page 1)
-- **Insurance Provider** (`Insurance Provider`, `select_one`, required/optional): Select the insurance provider you are interested in, such as Blue Cross or Red Shield.
-
-### Insurance Deductible (page 1)
-- **Insurance Deductible** (`Insurance Deductible`, `number`, required/optional): Enter the deductible amount for your insurance policy.
-
-### Insurance Coverage (page 1)
-- **Insurance Coverage** (`Insurance Coverage`, `select_multiple`, required/optional): Select all that apply regarding your insurance coverage needs.
-
-  * Yes: You need some form of insurance coverage.
-  * No: You do not need any insurance coverage.
-
-### Coverage Type (page 1)
-- **Coverage Type** (`Coverage Type`, `select_one`, required/optional): Select the type of coverage you are interested in, such as health, life, or property insurance.
-
-### Premium (page 1)
-- **Premium** (`Premium`, `number`, required/optional): Enter the premium amount for your insurance policy.
-
-### Start Date (page 2)
-- **Start Date** (`Start Date`, `date`, required/optional): Enter the start date for your insurance policy.
-
-### End Date (page 2)
-- **End Date** (`End Date`, `date`, required/optional): Enter the end date for your insurance policy.
-
-### Policy Period (page 2)
-- **Policy Period** (`Policy Period`, `time`, required/optional): Enter the policy period in hours, minutes, or days.
-
-### Policy Start Date (page 2)
-- **Policy Start Date** (`Policy Start Date`, `date`, required/optional): Enter the policy start date.
-
-### Policy End Date (page 2)
-- **Policy End Date** (`Policy End Date`, `date`, required/optional): Enter the policy end date.
-
-### Coverage Area (page 2)
-- **Coverage Area** (`Coverage Area`, `select_multiple`, required/optional): Select all that apply regarding your coverage area.
-
-  * Yes: You need some form of coverage in this area.
-  * No: You do not need any coverage in this area.
-
-### Coverage Type 2 (page 2)
-- **Coverage Type 2** (`Coverage Type 2`, `select_one`, required/optional): Select the type of coverage you are interested in, such as health, life, or property insurance.
-
-### Policy Number (page 2)
-- **Policy Number** (`Policy Number`, `select_multiple`, required/optional): Enter your policy number.
-
-### Status (page 3)
-- **Status** (`Status`, `select_multiple`, required/optional): Select your insurance status.
-
-  * Active: Your insurance is active.
-  * Inactive: Your insurance is inactive.
-
-### Coverage Status (page 3)
-- **Coverage Status** (`Coverage Status`, `select_multiple`, required/optional): Select your coverage status.
-
-  * Active: Your coverage is active.
-  * Inactive: Your coverage is inactive.
-
-### Policy Start Date 2 (page 3)
-- **Policy Start Date 2** (`Policy Start Date 2`, `date`, required/optional): Enter the policy start date.
-
-### Policy End Date 2 (page 3)
-- **Policy End Date 2** (`Policy End Date 2`, `date`, required/optional): Enter the policy end date.
-
-### Coverage Area 2 (page 3)
-- **Coverage Area 2** (`Coverage Area 2`, `select_multiple`, required/optional): Select all that apply regarding your coverage area.
-
-  * Yes: You need some form of coverage in this area.
-  * No: You do not need any coverage in this area.
-
-### Tips
-* Please review each field carefully and fill out all required fields.
-* Enter dates in the format MM/DD/YYYY.
-* Select all that apply for multiple-choice fields.
-* Enter numbers accurately and clearly.
-* For date fields, enter dates in the format MM/DD/YYYY.
-* For text fields, enter your information accurately and clearly.
-* For note fields, enter any additional information that may be helpful for the insurance provider.
+## Before publishing
+- This is a screening intake, not a quote, application, or binder of insurance. Do not describe it as an approval, guaranteed rate, or formal assessment — final terms require a licensed advisor and underwriting. Include your advisor's license disclosure and state availability near the form.
+- Do not collect full SSNs, payment card numbers, or detailed medical histories in this pre-assessment. Keep sensitive underwriting to a secure, compliant channel after initial contact. Limit access to submissions to licensed staff and encrypt stored data.
+- Customize the Insurance Type and Coverage Level options to match what you actually sell, and replace the generic deductible amounts with the tiers your carriers offer.
+- Retain submissions per your records policy and provide a clear privacy notice explaining how contact and DOB data will be used and how long it will be kept.

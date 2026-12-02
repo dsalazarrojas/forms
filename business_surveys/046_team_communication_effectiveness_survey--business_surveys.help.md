@@ -1,52 +1,39 @@
-# team_communication_effectiveness_survey - Help Guide
-## Purpose
-The Team Communication Effectiveness Survey is designed to assess how well team members communicate with each other and with their team leader. It will help identify areas of improvement and provide insights for team development.
+# Team Communication Effectiveness Survey
 
-## How To Complete This Form
-1. Select the rating that best describes your experience with the team's communication.
-2. Choose the option that best fits your experience with the team's collaboration.
-3. Select the option that best describes your experience with how often you are included in team meetings.
-4. Choose the option that best describes your experience with how often you receive feedback from your team.
-5. Select the option that best describes your experience with how often you communicate with your team.
-6. Choose the option that best describes your experience with the team's collaboration quality.
-7. Select the option that best describes your experience with feeling left out or uninformed about important information.
-8. Choose the option that best describes your experience with sharing information with your team.
-9. Select the option that best describes your experience with having a disagreement with a team member.
-10. Choose the option that best describes your experience with feeling frustrated or overwhelmed while working with your team.
-11. Select the option that best describes your experience with feeling undervalued or unappreciated by your team.
-12. Choose the option that best describes your experience with feeling unsupported or uninformed while working on a project.
-13. Select the option that best describes your experience with feeling unheard or unlistened to in meetings.
-14. Choose the option that best describes your experience with feeling unvalued or unappreciated while working on a project.
-15. Select the option that best describes your experience with feeling unheard or unlistened to while working on a project.
-16. Choose the option that best describes your experience with feeling unvalued or unappreciated while working on a project.
-17. Select the option that best describes your experience with having a disagreement with a team member.
-18. Choose the option that best describes your experience with feeling frustrated or overwhelmed while working on a project.
-19. Select the option that best describes your experience with feeling unsupported or uninformed while working on a project.
-20. Choose the option that best describes your experience with feeling unheard or unlistened to while working on a project.
+## Purpose
+This survey measures how team members experience communication, collaboration, and inclusion in day-to-day work. It is used by team leads or HR to assess feedback frequency, information sharing, and psychological safety. Results point to specific communication habits or meeting practices worth reinforcing or changing.
+
+## How to Complete This Form
+1. Rate overall team communication, collaboration, and how often you feel included in meetings and receive feedback.
+2. Answer how often you communicate and share information, and rate clarity of goals and recognition.
+3. Indicate how often you have felt left out, unheard, unsupported, or in conflict, then submit.
 
 ## Field-by-Field Explanation
-* **Team Communication (Section 1)**: Rate your experience with the team's communication. How well do you feel the team communicates with each other? This question is used to gauge the effectiveness of internal team communication.
-* **Team Collaboration (Section 2)**: Rate your experience with the team's collaboration. How well do team members work together on projects? This question is used to gauge the effectiveness of team collaboration.
-* **How often do you feel included in team meetings (Section 3)**: Rate how often you feel included in team meetings. This question is used to gauge how well team members feel included and valued.
-* **How often do you receive feedback from your team (Section 4)**: Rate how often you receive feedback from your team. This question is used to gauge how well team members are supported and informed.
-* **Communication Frequency (Section 5)**: Rate how often you communicate with your team. This question is used to gauge the frequency of communication between team members.
-* **Question 1 (Section 6)**: Rate your experience with how well your team communicates with each other. This question is similar to Section 1.
-* **Question 2 (Section 7)**: Rate your experience with how often you feel left out or uninformed about important information. This question is used to gauge how well team members feel included and informed.
-* **Question 3 (Section 8)**: Rate your experience with how often you share information with your team. This question is used to gauge how well team members collaborate and share information.
-* **Question 4 (Section 9)**: Rate your experience with having a disagreement with a team member. This question is used to gauge conflicts within the team.
-* **Question 5 (Section 10)**: Rate your experience with feeling frustrated or overwhelmed while working with your team. This question is used to gauge how well team members handle conflicts.
-* **Question 6 (Section 11)**: Rate your experience with feeling undervalued or unappreciated by your team. This question is used to gauge how well team members are valued and appreciated.
-* **Question 7 (Section 12)**: Rate your experience with feeling unsupported or uninformed while working on a project. This question is used to gauge how well team members are supported and informed.
-* **Question 8 (Section 13)**: Rate your experience with feeling unheard or unlistened to in meetings. This question is used to gauge how well team members feel heard and valued.
-* **Question 9 (Section 14)**: Rate your experience with feeling unvalued or unappreciated while working on a project. This question is used to gauge how well team members are valued and appreciated.
-* **Question 10 (Section 15)**: Rate your experience with feeling unheard or unlistened to while working on a project. This question is used to gauge how well team members feel heard and valued.
-* **Question 11 (Section 16)**: Rate your experience with feeling unvalued or unappreciated while working on a project. This question is used to gauge how well team members are valued and appreciated.
-* **Question 12 (Section 17)**: Rate your experience with having a disagreement with a team member. This question is used to gauge conflicts within the team.
-* **Question 13 (Section 18)**: Rate your experience with feeling frustrated or overwhelmed while working on a project. This question is used to gauge how well team members handle conflicts.
-* **Question 14 (Section 19)**: Rate your experience with feeling unsupported or uninformed while working on a project. This question is used to gauge how well team members are supported and informed.
-* **Question 15 (Section 20)**: Rate your experience with feeling unheard or unlistened to while working on a project. This question is used to gauge how well team members feel heard and valued.
+* **About This Survey** (`team_communication_effectiveness_survey_page_1`, text, required): Introductory acknowledgement for the survey.
+* **Overall Team Communication Rating** (`section_1`, select_one): Your overall rating of team communication.
+* **How would you rate your team's communication quality?** (`question_1`, select_one): Rating of communication quality.
+* **Team Collaboration Rating** (`section_2`, select_multiple): Agreement that collaboration is effective.
+* **How often do you feel included in team meetings?** (`question_2`, select_one): Frequency of feeling included.
+* **Inclusion and Feedback Rating** (`section_3`, select_one): Rating tied to team feedback quality.
+* **How often do you receive feedback from your team?** (`question_3`, select_one): Frequency of receiving feedback.
+* **Communication Frequency Rating** (`section_4`, select_one): Rating of communication frequency.
+* **How often do you communicate with your team?** (`question_4`, select_one): How often you initiate communication.
+* **How would you rate clarity of team goals and priorities?** (`question_5`, select_one): Clarity of goals.
+* **How would you rate your team's collaboration quality?** (`question_6`, select_one): Collaboration quality rating.
+* **Have you ever felt left out or uninformed?** (`question_7`, select_one): Whether you have had that experience.
+* **How often do you share information with your team?** (`question_8`, select_one): Frequency of sharing.
+* **Have you ever had a disagreement with a team member?** (`question_9`, select_one): Whether disagreements have occurred.
+* **Have you felt frustrated or overwhelmed while working with your team?** (`question_10`, select_one): Emotional strain indicator.
+* **Have you ever felt undervalued or unappreciated by your team?** (`question_11`, select_one): Feeling valued.
+* **Have you felt unsupported or uninformed while working on a project?** (`question_12`, select_one): Support and information adequacy.
+* **Have you felt unheard in meetings?** (`question_13`, select_one): Being heard in discussions.
+* **Have you felt unvalued while working on a project?** (`question_14`, select_one): Value during project work.
+* **Have you felt unheard in team meetings?** (`question_15`, select_one): Voice in team meetings specifically.
+* **Have you felt unvalued while working on a project?** (`question_16`, select_one): Recognition during projects.
+* **Have you felt unheard while working on a project?** (`question_17`, select_one): Being heard during project execution.
+* **How often do you receive clear action items after meetings?** (`question_18`, select_one): Clarity of next steps after meetings.
+* **How often does your team resolve disagreements constructively?** (`question_19`, select_one): Constructive conflict resolution.
+* **How often do you receive recognition for your contributions?** (`question_20`, select_one): Frequency of recognition.
 
-## Tips
-* Please answer the questions as honestly and accurately as possible.
-* The questions are designed to be subjective, so choose the option that best fits your experience.
-* If you have any suggestions or feedback, please contact your team leader or manager.
+## Before Publishing
+This survey asks about interpersonal experiences that respondents may consider sensitive. Clarify that participation is voluntary, whether answers are anonymous, and who will see aggregated results. Encourage honest responses and note that acknowledging conflict or feeling unheard is expected in any team and will be used for improvement, not discipline. Do not present results as a clinical or compliance-validated team health diagnosis.

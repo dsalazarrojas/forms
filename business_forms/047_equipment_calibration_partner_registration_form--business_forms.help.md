@@ -1,33 +1,23 @@
-# equipment_calibration_partner_registration_form - Help Guide
+# Equipment Calibration Partner Registration - Help Guide
 ## Purpose
-The purpose of this form is to register a partner that provides equipment calibration services. This form is used for internal purposes only and is not intended for public access.
+This form collects applications from companies that want to register as equipment calibration partners. It is used by operations or procurement teams to vet external vendors who will calibrate instruments, gauges, and measurement equipment. The form captures contact details, company identity, service category, location, and a brief capability summary for review.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
-
-1. Fill in your First Name and Last Name in the "First Name" and "Last Name" fields.
-2. Enter your Email and Phone Number in the "Email" and "Phone Number" fields.
-3. Provide your Company Name in the "Company Name" field.
-4. Select your Business Category from the dropdown menu in the "Business Category" field. This should match the category of services your company provides.
-5. Enter your Company Website in the "Website" field.
-6. Provide your Location in the "Location" field.
-7. Add any additional information about yourself/your company in the "Description" field. 
+1. Enter your First Name and Last Name and a business Email Address where partnership decisions can be sent.
+2. Provide your Company Name and select the Business Category that matches your primary service offering.
+3. Add your Company Website and Business Location so reviewers can verify credentials and coverage area.
+4. Use Company Description to summarize relevant accreditations, scope, and experience, then submit.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, `text`, required/optional): Enter your name.
-* **Last Name** (`last_name`, `text`, required/optional): Enter the surname.
-* **Email** (`email`, `email`, required/optional): Enter your contact email address.
-* **Phone Number** (`phone_number`, `text`, required/optional): Enter your contact phone number.
-* **Company Name** (`company_name`, `text`, required/optional): Enter the name of your company.
-* **Business Category** (`business_category`, `select_one`, required/optional): Select the category of services you provide from the dropdown menu. Options are:
-	+ Equipment Calibration Services
-	+ Calibration Services
-	+ Testing and Inspection
-	+ Other
-* **Website** (`website`, `text`, required/optional): Enter your company website.
-* **Location** (`location`, `text`, required/optional): Enter your company location.
-* **Description** (`description`, `text`, required/optional): Provide any additional information about yourself/your company.
+* **First Name** (`first_name`, `text`, required): Your given name for the partnership contact.
+* **Last Name** (`last_name`, `text`, required): Your family name for the partnership contact.
+* **Email Address** (`email`, `email`, required): Business email used for all follow-up about the application.
+* **Phone Number** (`phone_number`, `text`, optional): Direct phone where you can be reached during business hours.
+* **Company Name** (`company_name`, `text`, required): Full legal or trading name of the applying organization.
+* **Business Category** (`business_category`, `select_one`, required): Choose one — Equipment Calibration Services, Calibration Services, Testing and Inspection, or Other.
+* **Company Website** (`website`, `text`, optional): Public URL where reviewers can verify services and credentials.
+* **Business Location** (`location`, `text`, optional): City and state of headquarters or primary service region.
+* **Company Description** (`description`, `text`, optional): Short overview of equipment types calibrated, standards followed, and relevant certifications.
 
-## Tips
-* Make sure to fill in all required fields to ensure your partner information is complete and up-to-date.
-* You can leave optional fields blank if not applicable.
+## Before Publishing
+Tailor the Business Category options to the calibration scopes you actually accept and link the form to your vendor vetting workflow. This form collects self-reported information only — it does not verify ISO/IEC 17025 accreditation, traceability, or regulatory compliance; require supporting certificates and a written agreement before authorizing any partner to perform calibrations. Review privacy and retention for vendor contact data and remove location or website fields if you do not need them.

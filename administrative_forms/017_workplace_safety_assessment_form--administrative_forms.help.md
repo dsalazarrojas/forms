@@ -1,37 +1,31 @@
-# Workplace Safety Assessment Form - Help Guide
+# Workplace Safety Assessment - Help Guide
+
 ## Purpose
-The Workplace Safety Assessment Form is designed to help employees and supervisors assess and document the current state of workplace safety measures and protocols.
+This form documents a workplace safety assessment for a specific area on a given date. It is used by the assessor conducting the walkthrough and by supervisors and safety staff who review findings and assign corrective actions. It collects location, assessment type, hazards observed, overall risk, current controls, and follow-up details.
 
 ## How To Complete This Form
-1. Answer all questions thoroughly and accurately.
-2. For each section, provide as much detail as possible.
-3. If a section is not relevant, indicate that it is not applicable.
+1. Enter your name, the assessment date, and the work area or location being assessed.
+2. Select the type of assessment and all hazards observed. Choose the overall risk level.
+3. Describe current controls and equipment, list recommended actions with owners, and set a follow-up date and responsible person.
 
 ## Field-by-Field Explanation
-* **General Safety Information**: This field is for providing general information about workplace safety. Please enter any relevant details about the workplace, such as emergency procedures, first aid kits, and safety equipment.
-	+ Type: `text` (`general_safety_info`)
-* **Hazards Identified**: Check all hazards that have been identified in the workplace. This includes hazards such as slippery floors, uneven surfaces, and sharp objects.
-	+ Type: `select_multiple` (`hazards_identified`)
-* **Safety Protocols**: Describe the safety protocols that are in place at the workplace, such as procedures for emergency situations and regular safety checks.
-	+ Type: `text` (`safety_protocols`)
-* **Safety Measures**: Describe the safety measures that are currently in place at the workplace, such as guards, warning signs, and safety nets.
-	+ Type: `text` (`safety_measures`)
-* **Safety Equipment**: Describe the safety equipment available at the workplace, such as fire extinguishers, first aid kits, and hard hats.
-	+ Type: `text` (`safety_equipment`)
-* **Training Programs**: Describe any training programs in place for employees, such as safety training, emergency response training, and first aid training.
-	+ Type: `text` (`training_programs`)
-* **Employee Information**: This field is for recording any relevant information about employees, such as their names, job titles, and training status.
-	+ Type: `note` (`employee_info`)
-* **Supervisor Information**: This field is for recording any relevant information about supervisors, such as their names, job titles, and areas of responsibility.
-	+ Type: `note` (`supervisor_info`)
-* **Emergency Plan**: Describe the emergency plan in place at the workplace, including procedures for evacuation, emergency contact numbers, and emergency kit locations.
-	+ Type: `note` (`emergency_plan`)
-* **Incident Information**: Record any incidents that have occurred at the workplace, including dates, times, and descriptions of what happened.
-	+ Type: `note` (`incident_info`)
-* **Review of Safety Measures**: Summarize the effectiveness of the safety measures in place and provide recommendations for improvement.
-	+ Type: `note` (`review_safety_measures`)
+
+* **Assessor Name** (`assessor_name`, text, required): Person conducting the assessment.
+* **Assessment Date** (`assessment_date`, date, required): Date the walkthrough was performed.
+* **Work Area or Location** (`work_area`, text, required): Specific area — for example, "Warehouse B" or "3rd floor east wing."
+* **Type of Assessment** (`assessment_type`, select_one, required): Routine inspection, incident follow-up, new equipment/layout review, pre-shift/daily check, or Other.
+* **Hazards Observed** (`hazards_observed`, select_multiple, required): Slippery/uneven surfaces, electrical issues, improper storage, missing guards/signage, lighting/ventilation, PPE gaps, or None.
+* **Overall Risk Level** (`risk_level`, select_one, required): Low, Medium, High, or Critical — immediate action required.
+* **Current Controls and Equipment** (`safety_controls`, text, optional): Existing measures such as signage, guards, PPE, or emergency equipment.
+* **Recommended Actions** (`recommended_actions`, text, optional): Corrective actions with owner and target date.
+* **Responsible Person for Follow-Up** (`responsible_person`, text, optional): Person accountable for completing actions.
+* **Follow-Up Date** (`follow_up_date`, date, optional): When re-inspection or verification should occur.
+* **Additional Notes** (`assessment_notes`, text, optional): Other relevant observations.
+* **Assessment Scope Note** (`scope_note`, note): Reminder that the form records observed conditions at the time of assessment and does not certify compliance.
 
 ## Tips
-* Please answer all questions thoroughly and accurately.
-* If a section is not relevant, indicate that it is not applicable.
-* If you have any questions or concerns, please contact [insert contact information].
+* Record what you actually observed at the time — avoid guessing about past conditions or future risk.
+* Assign every corrective action to a specific person and date so follow-up is traceable.
+
+## Before publishing
+Align hazard categories, risk levels, and follow-up timelines with your organization's safety program and any site-specific procedures. This form is an operational record, not a certification of compliance with OSHA, ISO, or other safety standards, and must not be described as such — formal compliance requires qualified inspection and documented controls beyond a single form submission. Store assessments securely with access limited to safety and management staff and retain them per your safety-record policy.

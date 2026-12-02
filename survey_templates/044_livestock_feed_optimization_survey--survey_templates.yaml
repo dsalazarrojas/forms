@@ -1,190 +1,123 @@
 inputSchema:
   type: object
   properties:
-    title: livestock_feed_optimization_survey
+    title: Livestock Feed Optimization Survey
     pages:
     - id: 1
-      name: minimalist_livestock_production
-      label: Livestock Production
-      hint: null
+      name: farm_name
+      label: Farm or Operation Name
+      hint: Enter the name of your farm or livestock operation.
       type: text
       options: []
       required: true
     - id: 2
-      name: feed_type
-      label: feed_type
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 3
-      name: current_feed_formulations
-      label: current_feed_formulations
-      hint: List the different feed formulations you currently offer.
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 4
-      name: feed_formulations
-      label: feed_formulations
-      hint: null
-      type: select_one
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 5
-      name: feed_additives
-      label: feed_additives
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 6
-      name: current_feed_formulation
-      label: current_feed_formulations
-      hint: null
-      type: select_multiple
-      options:
-      - 'Yes'
-      - 'No'
-      required: true
-    - id: 7
-      name: feed_formulations_description
-      label: feed_formulations_description
-      hint: null
-      type: note
+      name: contact_name
+      label: Your Name
+      hint: Enter the name of the person completing this survey.
+      type: text
       options: []
       required: true
+    - id: 3
+      name: livestock_types
+      label: What types of livestock do you raise?
+      hint: Select all that apply.
+      type: select_multiple
+      options:
+      - Cattle
+      - Pigs
+      - Sheep
+      - Goats
+      - Poultry
+      - Other
+      required: true
+    - id: 4
+      name: herd_size
+      label: How many animals do you currently raise?
+      hint: Enter the total number of animals on your operation.
+      type: number
+      options: []
+      required: true
+    - id: 5
+      name: current_feed_types
+      label: What types of feed do you currently use?
+      hint: Select all feed types you give your animals.
+      type: select_multiple
+      options:
+      - Grain
+      - Hay
+      - Silage
+      - Concentrates
+      - Pasture
+      - Other
+      required: true
+    - id: 6
+      name: feed_formulation
+      label: How is your feed formulated?
+      hint: Choose the option that best matches how your feed is prepared.
+      type: select_one
+      options:
+      - Dry mix
+      - Pelleted
+      - Mash
+      - Liquid
+      - Custom blend
+      required: true
+    - id: 7
+      name: feed_additives
+      label: Which feed additives do you use?
+      hint: Select all additives used in your feed program.
+      type: select_multiple
+      options:
+      - Vitamins
+      - Minerals
+      - Probiotics
+      - Enzymes
+      - None
+      required: true
     - id: 8
-      name: current_livestock_production
-      label: current_livestock_production
-      hint: null
+      name: current_feed_conversion
+      label: What is your current feed conversion rate?
+      hint: Enter the pounds of feed needed to produce one pound of animal, for example 3.5.
       type: number
       options: []
       required: true
     - id: 9
-      name: target_livestock_production
-      label: target_livestock_production
-      hint: null
+      name: average_feed_cost
+      label: What is your average daily feed cost per animal?
+      hint: Enter the dollar amount, for example 1.75.
       type: number
       options: []
       required: true
     - id: 10
-      name: production_goal
-      label: production_goal
-      hint: null
+      name: target_feed_conversion
+      label: What feed conversion rate would you like to reach?
+      hint: Enter your target, for example 3.0.
       type: number
       options: []
-      required: true
+      required: false
     - id: 11
-      name: average_feed_conversion
-      label: average_feed_conversion
-      hint: null
+      name: target_feed_cost
+      label: What daily feed cost per animal are you aiming for?
+      hint: Enter your target dollar amount, for example 1.50.
       type: number
       options: []
-      required: true
+      required: false
     - id: 12
-      name: average_feed_cost
-      label: average_feed_cost
-      hint: null
-      type: number
-      options: []
+      name: optimization_goal
+      label: What is your main optimization goal?
+      hint: Choose the outcome that matters most to you.
+      type: select_one
+      options:
+      - Lower feed cost
+      - Improve feed conversion
+      - Increase production
+      - Better animal health
+      - Reduce waste
       required: true
     - id: 13
-      name: current_reported_feed_cost
-      label: current_reported_feed_cost
-      hint: null
-      type: number
+      name: additional_comments
+      label: Any additional comments?
+      hint: Optional. Share anything else about your feed program or goals.
+      type: text
       options: []
-      required: true
-    - id: 14
-      name: feed_conversion_goal
-      label: feed_conversion_goal
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 15
-      name: current_reported_conversion
-      label: current_reported_conversion
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 16
-      name: average_reported_feed_cost
-      label: average_reported_feed_cost
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 17
-      name: current_reported_feed_conversion
-      label: current_reported_feed_conversion
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 18
-      name: total_livestock_value
-      label: total_livestock_value
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 19
-      name: total_livestock_value_goal
-      label: total_livestock_value_goal
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 20
-      name: total_livestock_value
-      label: total_livestock_value
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 21
-      name: average_livestock_value
-      label: average_livestock_value
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 22
-      name: feed_cost_goal
-      label: feed_cost_goal
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 23
-      name: current_reported_feed_cost_per_livestock
-      label: current_reported_feed_cost_per_livestock
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 24
-      name: feed_conversion_cost_goal
-      label: feed_conversion_cost_goal
-      hint: null
-      type: number
-      options: []
-      required: true
-    - id: 25
-      name: feed_conversion_cost
-      label: feed_conversion_cost
-      hint: null
-      type: number
-      options: []
-      required: true
+      required: false

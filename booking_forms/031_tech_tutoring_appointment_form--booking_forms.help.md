@@ -1,39 +1,33 @@
-# tech_tutoring_appointment_form - Help Guide
+# Tech Tutoring Appointment Form - Help Guide
 
 ## Purpose
-This form is used to schedule appointments for tech tutoring sessions. Please fill out this form to book a session with a tutor.
+This form lets students (or parents booking for a student) request a one-on-one tech tutoring session. It is used by learners to propose a date, time, topic, and format, and by tutors to confirm availability, prepare relevant materials, and follow up with joining instructions. The form collects student contact, scheduling, and learning-goal information.
 
 ## How To Complete This Form
-To complete this form, follow the steps below:
-
-1. Fill in the appointment date.
-2. Enter your student's name.
-3. Provide the tutor's name.
-4. Choose a start and end time for the session.
-5. Specify the total session time.
-6. Select the type of session (tech support or other).
-7. Add any additional notes for the session.
-8. Enter your email address.
-9. Provide your phone number.
-10. Enter your student's email address.
-11. Enter your student's phone number.
+Enter the student's name, email, and phone number, and add a parent email if the student is under 18. Choose your preferred session date, start, and end time, describe the topic you need help with, and select your session format and experience level. Add any notes about goals or equipment before submitting — the tutor will confirm the appointment by email.
 
 ## Field-by-Field Explanation
 
-* **appointment_date** (1, date, required: false): Enter the date of the tech tutoring session.
-* **student_name** (2, text, required: false): Enter your student's name.
-* **tutor_name** (3, text, required: false): Enter your name as the tutor.
-* **start_time** (4, time, required: false): Choose the start time for the session.
-* **end_time** (5, time, required: false): Choose the end time for the session.
-* **appointment_time** (6, number, required: false): Enter the total duration of the session.
-* **session_type** (7, select_one, required: false): Choose the type of session (tech support or other).
-* **notes** (8, note, required: false): Add any additional notes for the session.
-* **email** (9, email, required: false): Enter your email address.
-* **phone** (10, text, required: false): Enter your phone number.
-* **student_email** (11, email, required: false): Enter your student's email address.
-* **student_phone** (12, text, required: false): Enter your student's phone number.
+* **Student Full Name (text, required):** Learner who will attend the session.
+* **Student Email Address (email, required):** For confirmation and session materials.
+* **Student Phone Number (text, optional):** For day-of contact if plans change.
+* **Parent or Guardian Email (email, optional):** Required only if the student is a minor.
+* **Preferred Session Date (date, required):** Date you would like the session to take place.
+* **Preferred Start Time (time, required):** When you would like to start.
+* **Preferred End Time (time, required):** When you would like to finish; must be after start time.
+* **Topic or Skill You Need Help With (text, required):** Specific software, language, or skill you want covered.
+* **Session Format (select_one, required):** In Person, Video Call, or Phone Call.
+* **Your Current Experience Level (select_one, optional):** Beginner, intermediate, or advanced.
+* **Additional Notes for the Tutor (text, optional):** Goals, device/model, or accessibility needs.
+
+## Before Publishing
+
+* **Confirm availability before holding a slot.** This form collects a request — respond with a confirmed time or alternative, and state your response window and tutor working hours (including time zone).
+* **Handle minors' data carefully.** If you serve under-18s, collect parent contact only when needed, explain why, and ensure you have appropriate consent for storing a minor's information. Collect minimal phone data.
+* **Set tutoring boundaries.** Note what you can and cannot provide (e.g., homework help vs. completed assignments, certification scope), and link to your cancellation or rescheduling policy.
+* **Customise options for your service.** Replace the generic topic examples with your actual subjects, add pricing or duration guidance, and include joining instructions for video-call sessions.
 
 ## Tips
-* Please ensure that you have filled out the form correctly to avoid duplicate bookings.
-* If you have any questions or need help, contact the tech tutoring team.
-* Sessions are subject to tutor availability, so you may be contacted to confirm the session time and details.
+* Be specific about your topic (e.g., "Excel pivot tables for sales data") so the tutor can prepare targeted exercises.
+* Check that end time is after start time and that both fall within published tutoring hours.
+* Watch your email after submitting for confirmation and any pre-session setup steps.

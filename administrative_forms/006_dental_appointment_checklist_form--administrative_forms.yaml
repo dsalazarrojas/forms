@@ -1,110 +1,88 @@
 inputSchema:
   type: object
   properties:
-    title: dental_appointment_checklist_form
+    title: Dental Appointment Checklist Form
     pages:
     - id: 1
-      name: patient_info
-      label: patient info
-      hint: null
+      name: patient_name
+      label: Patient Name
+      hint: Enter the patient's full name.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: patient_name
-      label: patient name
-      hint: null
+      name: patient_phone
+      label: Patient Phone
+      hint: Enter a phone number where the patient can be reached.
       type: text
       options: []
       required: false
     - id: 3
-      name: appointment_date
-      label: appointment date
-      hint: null
-      type: date
+      name: patient_email
+      label: Patient Email
+      hint: Enter the patient's email address for appointment reminders.
+      type: email
       options: []
       required: false
     - id: 4
-      name: dentist_info
-      label: dentist info
-      hint: null
-      type: text
+      name: appointment_date
+      label: Appointment Date
+      hint: Select the scheduled date of the dental appointment.
+      type: date
       options: []
-      required: false
+      required: true
     - id: 5
-      name: dentist_name
-      label: dentist name
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
       name: appointment_time
-      label: appointment time
-      hint: null
+      label: Appointment Time
+      hint: Select the scheduled time of the dental appointment.
       type: time
       options: []
-      required: false
-    - id: 7
-      name: medical_history
-      label: medical history
-      hint: null
+      required: true
+    - id: 6
+      name: dentist_name
+      label: Dentist or Provider Name
+      hint: Enter the name of the dentist or hygienist for this visit.
       type: text
       options: []
-      required: false
+      required: true
+    - id: 7
+      name: visit_reason
+      label: Reason for Visit
+      hint: Select the primary reason for this appointment.
+      type: select_one
+      options:
+      - Routine Cleaning and Exam
+      - Tooth Pain or Sensitivity
+      - Filling or Restoration
+      - Orthodontic Follow-Up
+      - Other
+      required: true
     - id: 8
       name: allergies
-      label: allergies
-      hint: null
+      label: Allergies
+      hint: List any known allergies, especially to medications or latex, or write None.
       type: text
       options: []
       required: false
     - id: 9
-      name: medical_procedure
-      label: medical procedure
-      hint: null
+      name: current_medications
+      label: Current Medications
+      hint: List current medications or write None.
       type: text
       options: []
       required: false
     - id: 10
-      name: medications
-      label: medications
-      hint: null
+      name: insurance_provider
+      label: Insurance Provider
+      hint: Enter the dental insurance provider name, or write Self-Pay.
       type: text
       options: []
       required: false
     - id: 11
-      name: medical_notes
-      label: medical notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 12
-      name: patient_email
-      label: patient email
-      hint: null
-      type: email
-      options: []
-      required: false
-    - id: 13
-      name: patient_phone
-      label: patient phone
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 14
-      name: patient_address
-      label: patient address
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 15
-      name: medical_insurance
-      label: medical insurance
-      hint: null
-      type: text
-      options: []
-      required: false
+      name: consent_acknowledgment
+      label: Information Confirmation
+      hint: Confirm that the information provided is accurate to the best of your knowledge.
+      type: select_one
+      options:
+      - I confirm the information above is accurate
+      required: true

@@ -1,47 +1,94 @@
 inputSchema:
   type: object
   properties:
-    title: training_completion_declaration_form
+    title: Training Completion Declaration Form
     pages:
     - id: 1
-      name: training_completion_declaration_form_page_1
-      label: first_page
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 2
-      name: contact_info
-      label: contact_info
-      hint: null
+      name: participant_name
+      label: Participant Full Name
+      hint: Enter your full legal name as enrolled in the training.
       type: text
       options: []
-      required: false
-    - id: 3
-      name: email
-      label: email
-      hint: null
+      required: true
+    - id: 2
+      name: participant_email
+      label: Participant Email
+      hint: Email where your completion confirmation will be sent.
       type: email
+      options: []
+      required: true
+    - id: 3
+      name: participant_phone
+      label: Participant Phone
+      hint: Phone number for follow-up about your declaration, if needed.
+      type: text
       options: []
       required: false
     - id: 4
-      name: phone
-      label: phone
-      hint: null
+      name: training_title
+      label: Training Title
+      hint: Official name of the training program or course you completed.
+      type: text
+      options: []
+      required: true
+    - id: 5
+      name: training_provider
+      label: Training Provider
+      hint: Organization or instructor that delivered the training.
+      type: text
+      options: []
+      required: true
+    - id: 6
+      name: training_completion_date
+      label: Training Completion Date
+      hint: Date you finished the training.
+      type: date
+      options: []
+      required: true
+    - id: 7
+      name: training_duration
+      label: Training Duration
+      hint: Total length of the training (e.g., '8 hours', '3 days').
       type: text
       options: []
       required: false
-    - id: 5
-      name: date
-      label: date
-      hint: null
+    - id: 8
+      name: declaration_statement
+      label: Completion Declaration
+      hint: Confirm that you attended and completed the training as described.
+      type: select_one
+      options:
+      - I declare that I completed the training as described above
+      - I partially completed the training - details in comments
+      required: true
+    - id: 9
+      name: supporting_document
+      label: Supporting Document Available
+      hint: Do you have a certificate, attendance sheet, or other proof?
+      type: select_one
+      options:
+      - Yes - Certificate Available
+      - Yes - Attendance Record Available
+      - No Supporting Document
+      required: false
+    - id: 10
+      name: additional_comments
+      label: Additional Comments
+      hint: Any context about attendance, make-up sessions, or materials completed.
+      type: text
+      options: []
+      required: false
+    - id: 11
+      name: declarant_signature
+      label: Signature (Type Full Name)
+      hint: Type your full legal name as your declaration signature.
+      type: text
+      options: []
+      required: true
+    - id: 12
+      name: declaration_date
+      label: Declaration Date
+      hint: Date you are signing this declaration.
       type: date
       options: []
-      required: false
-    - id: 6
-      name: time
-      label: time
-      hint: null
-      type: time
-      options: []
-      required: false
+      required: true

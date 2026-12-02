@@ -1,63 +1,70 @@
 inputSchema:
   type: object
   properties:
-    title: tire_loading_information_label_request_form
+    title: Tire and Loading Label Replacement Request
     pages:
     - id: 1
       name: vehicle_info
-      label: Vehicle Info
-      hint: null
+      label: Vehicle Year, Make, and Model
+      hint: As shown on the registration or door jamb, for example 2021 Ford F-150 XLT
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
       name: owner_info
-      label: owner_info
-      hint: null
+      label: Registered Owner Full Name
+      hint: Legal name of the person requesting the replacement label
       type: text
       options: []
-      required: false
+      required: true
     - id: 3
       name: contact_info
-      label: contact_info
-      hint: null
+      label: Contact Email and Phone
+      hint: Email and phone where we can send the label proof and shipping update
       type: text
       options: []
-      required: false
+      required: true
     - id: 4
       name: tire_type
-      label: tire_type
-      hint: null
+      label: Original Tire Type
+      hint: Type listed on the placard or owner manual if known
       type: select_one
       options:
-      - 'Yes'
-      - 'No'
+      - All Season
+      - All Terrain
+      - Performance or Summer
+      - Winter or Snow
+      - Not Sure
       required: false
     - id: 5
       name: tire_size
-      label: tire_size
-      hint: null
-      type: number
+      label: Tire Size
+      hint: Size from the sidewall or door placard, for example P265/70R17
+      type: text
       options: []
-      required: false
+      required: true
     - id: 6
       name: loading_label_info
-      label: loading_info
-      hint: null
-      type: time
-      options: []
-      required: false
+      label: Reason for Replacement
+      hint: Tell us if the label is missing, faded, or damaged
+      type: select_one
+      options:
+      - Missing
+      - Faded or unreadable
+      - Damaged or peeling
+      - Other
+      required: true
     - id: 7
       name: submit
-      label: submit
-      hint: null
+      label: Vehicle Identification Number
+      hint: 17-character VIN from the dashboard or driver door jamb
       type: text
       options: []
-      required: false
+      required: true
     - id: 8
       name: tracking_number
-      label: tracking_number
-      hint: null
+      label: Preferred Shipping Address
+      hint: Street, city, state, ZIP where the replacement label should be mailed
       type: text
       options: []
-      required: false
+      required: true

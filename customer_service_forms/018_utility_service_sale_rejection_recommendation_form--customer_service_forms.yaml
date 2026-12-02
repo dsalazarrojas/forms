@@ -5,159 +5,107 @@ inputSchema:
     pages:
     - id: 1
       name: sales_leader
-      label: Sales Leader
-      hint: null
+      label: Sales Leader Name
+      hint: Enter the name of the sales leader accountable for this sale.
       type: text
       options: []
-      required: false
+      required: true
     - id: 2
-      name: reason_for_rejection
-      label: reason_for_rejection
-      hint: null
+      name: sales_person
+      label: Sales Person
+      hint: Enter the name of the sales person who handled the sale.
       type: text
       options: []
       required: true
     - id: 3
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 4
-      name: internal_recommendation
-      label: Internal Recommendation
-      hint: null
-      type: select_one
-      options:
-      - Utility Service is not available in the area
-      - Utility Service is not compliant with industry standards
-      - Utility Service is not compliant with company policies
-      - Other (please specify)
-      required: false
-    - id: 5
-      name: other_internal_recommendation
-      label: Other (Internal Recommendation)
-      hint: null
-      type: text
-      options: []
-      required: false
-    - id: 6
-      name: notes
-      label: Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 7
-      name: email
-      label: Email
-      hint: null
+      name: sales_person_email
+      label: Sales Person Email
+      hint: Enter the sales person's work email so they can follow up on the recommendation.
       type: email
       options: []
       required: true
-    - id: 8
-      name: phone
-      label: Phone
-      hint: null
+    - id: 4
+      name: sale_date
+      label: Sale Date
+      hint: Enter the date the sale was made.
+      type: date
+      options: []
+      required: true
+    - id: 5
+      name: service_type
+      label: Service Type
+      hint: Enter the utility service involved in the sale, such as electricity, gas, or water.
       type: text
       options: []
       required: true
+    - id: 6
+      name: service_details
+      label: Service Details
+      hint: Provide details about the service and sale that are relevant to the rejection, such as the customer, location, or contract terms.
+      type: text
+      options: []
+      required: false
+    - id: 7
+      name: rejection_reason
+      label: Rejection Reason
+      hint: Select the main reason the sale should be rejected.
+      type: select_one
+      options:
+      - Utility service not available in the area
+      - Service does not meet our quality requirements
+      - Sale does not align with company policy
+      - Customer requested rejection
+      - Other (please specify)
+      required: true
+    - id: 8
+      name: other_rejection_reason
+      label: Other Reason Details
+      hint: If you selected "Other", describe the reason here.
+      type: text
+      options: []
+      required: false
     - id: 9
-      name: sales_person
-      label: Sales Person
-      hint: null
+      name: rejection_details
+      label: Rejection Details
+      hint: Explain the situation and the evidence behind the rejection so the reviewer can evaluate it.
       type: text
       options: []
       required: true
     - id: 10
-      name: sales_date
-      label: Sales Date
-      hint: null
-      type: date
+      name: next_steps
+      label: Recommended Next Steps
+      hint: Outline the follow-up actions you recommend, such as contacting the customer or referring the case to another team.
+      type: text
       options: []
       required: true
     - id: 11
-      name: sales_time
-      label: Sales Time
-      hint: null
-      type: time
+      name: reviewer_name
+      label: Reviewer Name
+      hint: Enter the name of the person reviewing this recommendation.
+      type: text
       options: []
       required: true
     - id: 12
-      name: service_type
-      label: Service Type
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 13
-      name: service_status
-      label: Service Status
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 14
-      name: sales_status
-      label: Sales Status
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 15
-      name: sales_notes
-      label: Sales Notes
-      hint: null
-      type: note
-      options: []
-      required: false
-    - id: 16
-      name: quality_person
-      label: Quality Person
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 17
-      name: quality_date
-      label: Quality Date
-      hint: null
+      name: review_date
+      label: Review Date
+      hint: Enter the date the review is completed.
       type: date
       options: []
       required: true
-    - id: 18
-      name: quality_time
-      label: Quality Time
-      hint: null
-      type: time
-      options: []
+    - id: 13
+      name: review_decision
+      label: Review Decision
+      hint: Select the outcome of the review of this recommendation.
+      type: select_one
+      options:
+      - Approve Rejection
+      - Request More Information
+      - Reject Recommendation
       required: true
-    - id: 19
-      name: quality_status
-      label: Quality Status
-      hint: null
+    - id: 14
+      name: reviewer_notes
+      label: Reviewer Notes
+      hint: Add any notes about the review decision.
       type: text
-      options: []
-      required: true
-    - id: 20
-      name: quality_notes
-      label: Quality Notes
-      hint: null
-      type: note
       options: []
       required: false
-    - id: 21
-      name: reason_for_rejection
-      label: Reason for Rejection
-      hint: null
-      type: text
-      options: []
-      required: true
-    - id: 22
-      name: next_steps
-      label: Next Steps
-      hint: null
-      type: text
-      options: []
-      required: true

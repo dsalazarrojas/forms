@@ -1,64 +1,86 @@
 # Usage Based Subscription Billing Setup Form - Help Guide
+
 ## Purpose
-The "Usage Based Subscription Billing Setup Form" is used to configure billing settings for a customer account, ensuring that the customer is correctly billed for their usage of a product or service.
+
+This form is used by billing administrators to configure usage-based subscription billing for a customer account. It records the customer's plan, the metric that usage is measured by, the per-unit price, and the billing frequency, currency, and gateway. The information is used to set up metering and invoicing so the customer is billed correctly for what they use.
 
 ## How To Complete This Form
-To complete this form, follow these steps:
 
-1. Select the "Plan" option from the "Billing Type" field, as this form is designed for usage-based billing.
-2. Choose the "Recurring" option from the "Plan Type" field, as this form is for subscription-based billing.
-3. Enter the "Usage Plan Price" for the customer's usage-based pricing.
-4. Set the "Billing Frequency" to the desired interval for billing (e.g., monthly, quarterly, etc.).
-5. Select the "Billing Interval" to the desired date for billing (e.g., the next billing date).
-6. Choose the "Payment Frequency" (e.g., monthly, annually, etc.).
-7. Select the "Payment Term" (e.g., monthly, annually, etc.).
-8. Enter the "Payment Due Date" for the next payment (if applicable).
-9. Select the "Payment Gateway" (e.g., Stripe, PayPal, Authorize).
-10. Enter "Internal Reference" if required.
-11. Select the "Internal Status" of the billing account (e.g., Active, Inactive, Cancelled).
-12. Choose the "Account ID" (Primary, Secondary, Tertiary).
-13. Enter "Account Number" if required.
-14. Select the "Usage Based Calculation" method (e.g., Total, Per-Unit).
-15. Select the "Billing Currency" (e.g., USD, EUR, JPY).
-16. Set the "Billing Period" (e.g., monthly, quarterly, etc.).
-17. Select the "Billing Status" (e.g., Active, Inactive, Cancelled).
-18. Select the "Billing Type" (e.g., Plan, Usage, Metered).
-19. Enter "Payment Terms" if required.
-20. Enter "Internal Reference 1" if required.
-21. Select the "Internal Status 1" of the billing account (e.g., Active, Inactive, Cancelled).
-22. Enter "Internal Reference 2" if required.
+Enter the customer's name and account number, then select the plan and billing type. Choose the usage metric, enter the price per unit, and set the billing frequency, currency, and payment gateway. Confirm the billing start date and usage calculation method, set the account status, and submit the form to apply the billing configuration.
 
 ## Field-by-Field Explanation
 
-* **plan_id** (`1`, `number`, required: false): Enter the ID of the plan to be used for billing.
-* **billing_type** (`2`, `select_one`, required: true): Select the type of billing (Plan, Usage, Metered).
-* **plan_type** (`3`, `select_one`, required: true): Choose the type of plan (One-Off, Subscription, Recurring).
-* **usage_plan_price** (`4`, `number`, required: false): Enter the price for the usage-based plan.
-* **billing_frequency** (`5`, `number`, required: false): Set the frequency of billing (e.g., monthly, quarterly, etc.).
-* **billing_interval** (`6`, `date`, required: false): Enter the interval for billing (e.g., the next billing date).
-* **payment_frequency** (`7`, `select_one`, required: true): Select the frequency of payment (Monthly, Annually, Quarterly).
-* **payment_term** (`8`, `select_one`, required: true): Choose the payment term (Monthly, Annually, Quarterly).
-* **payment_due_date** (`9`, `date`, required: false): Enter the due date for payment.
-* **payment_gateway** (`10`, `select_one`, required: true): Select the payment gateway (Stripe, PayPal, Authorize).
-* **internal_reference** (`11`, `text`, required: false): Enter any internal reference for the billing account.
-* **internal_status** (`12`, `select_one`, required: true): Select the internal status of the billing account (Active, Inactive, Cancelled).
-* **account_id** (`13`, `select_one`, required: true): Choose the account ID (Primary, Secondary, Tertiary).
-* **account_number** (`14`, `text`, required: false): Enter the account number if required.
-* **usage_based_calculation** (`15`, `select_one`, required: true): Select the usage-based calculation method (Total, Per-Unit).
-* **usage_based_calculation_1** (`16`, `select_one`, required: true): Select the usage-based calculation method for the first calculation (Total, Per-Unit).
-* **usage_based_calculation_2** (`17`, `select_one`, required: true): Select the usage-based calculation method for the second calculation (Total, Per-Unit).
-* **billing_currency** (`18`, `select_one`, required: true): Choose the billing currency (USD, EUR, JPY).
-* **billing_frequency** (`19`, `number`, required: false): Set the frequency of billing (e.g., monthly, quarterly, etc.).
-* **billing_period** (`20`, `select_one`, required: true): Select the billing period (Monthly, Annually, Quarterly).
-* **billing_status** (`21`, `select_one`, required: true): Select the billing status (Active, Inactive, Cancelled).
-* **billing_type** (`22`, `select_one`, required: true): Choose the billing type (Plan, Usage, Metered).
-* **payment_terms** (`23`, `text`, required: false): Enter any payment terms if required.
-* **internal_reference_1** (`24`, `text`, required: false): Enter any internal reference 1 if required.
-* **internal_status_1** (`25`, `select_one`, required: true): Select the internal status 1 of the billing account (Active, Inactive, Cancelled).
-* **internal_reference_2** (`26`, `text`, required: false): Enter any internal reference 2 if required.
+* **Customer Name** (1):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the name of the customer account this billing setup is for.
+* **Account Number** (2):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the customer's account number in your system.
+* **Plan Name** (3):
+  * Type: text
+  * Required: true
+  * Purpose: Enter the name of the subscription plan the customer is on.
+* **Plan ID** (4):
+  * Type: number
+  * Required: false
+  * Purpose: Enter the internal identifier of the plan, if your system uses one.
+* **Billing Type** (5):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select how this account will be billed.
+* **Usage Metric** (6):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select what the customer's usage is measured by.
+* **Price Per Unit** (7):
+  * Type: number
+  * Required: true
+  * Purpose: Enter the rate charged per unit of usage, before any volume discounts.
+* **Billing Frequency** (8):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select how often the customer is billed.
+* **Billing Currency** (9):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select the currency used for invoices.
+* **Payment Gateway** (10):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select the gateway used to charge the customer.
+* **Payment Due Date** (11):
+  * Type: date
+  * Required: false
+  * Purpose: Enter the day of the billing period when payment is due, if applicable.
+* **Billing Start Date** (12):
+  * Type: date
+  * Required: true
+  * Purpose: Enter the date this billing setup takes effect.
+* **Usage Calculation Method** (13):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select how the usage total is turned into an invoice amount.
+* **Internal Reference** (14):
+  * Type: text
+  * Required: false
+  * Purpose: Enter an optional internal reference or ticket number for this setup.
+* **Billing Status** (15):
+  * Type: select_one
+  * Required: true
+  * Purpose: Select the status of the customer's billing account.
+* **Notes** (16):
+  * Type: text
+  * Required: false
+  * Purpose: Add any notes for the billing team about this account.
 
 ## Tips
 
-* Double-check the values entered in each field to ensure they are correct and consistent with the customer's usage.
-* Verify that the billing settings are correctly configured for the customer's plan and account.
-* If unsure about any field, consult with the relevant personnel or refer to the documentation for further clarification.
+* Verify the per-unit price and usage metric against the customer's signed agreement before enabling metering.
+* Double-check the billing frequency and start date — changing them later means a prorated invoice.
+* Confirm the payment gateway matches the account's payment method on file.
+
+## Before publishing
+
+This is an internal setup form, so restrict access to authorized billing staff and do not expose it publicly. Confirm that prices, rates, and the usage calculation method match the customer's agreement before enabling billing, and make sure the form does not imply tax, fee, or surcharge details that are not included. Handle account and billing data in line with your data-security practices, and route the setup through a review step so no invoice is produced before the configuration is verified.
